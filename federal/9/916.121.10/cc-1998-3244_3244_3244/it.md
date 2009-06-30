@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione e l'esportazione di verdura, frutta e prodotti della floricoltura (OIEVFF)"
 short: "OIEVFF"
 lang: "it"
-version: "2008-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20081101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20081101-it-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20090701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di verdura, frutta e prodotti della floricoltura
 916.121.10
 
 (OIEVFF)
-del 7 dicembre 1998 (Stato 1° novembre 2008)
+del 7 dicembre 1998 (Stato 1° luglio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10, 21 capoversi 2 e 4, 177, 180 capoverso 3, 181 capoverso 3 e 185
@@ -122,9 +122,6 @@ stesso genere soltanto per i prodotti delle voci di tariffa 0705.1911 e 0709.904
 merce indigena dello stesso genere e di qualità commerciale basta a coprire il fabbisogno settimanale presunto. In questo periodo è applicata l’ADFC ridotta di cui
 nell’allegato 1 dell’ordinanza del 7 dicembre 199810 sulle importazioni agricole.
 Essa può essere modificata dal Dipartimento federale dell’economia (Dipartimento).
-3 In deroga al capoverso 2, l’Ufficio federale può liberare per l’importazione:
-
-a.
 
 7
 8
@@ -133,9 +130,6 @@ a.
 
 2
 
-parti del contingente doganale, se l’offerta di frutta o verdura indigene non è
-in grado di coprire il fabbisogno dell’industria di trasformazione in vista della fabbricazione dei prodotti delle voci di tariffa 0710/0713, 0811/0813,
-2001/2009 e 2202;
 RS 632.10, All.
 Nuovo testo del per. giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007
 (RU 2006 2527).
@@ -144,13 +138,19 @@ RS 916.01
 
 Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
-b.
-
 916.121.10
+
+3 In deroga al capoverso 2, l’Ufficio federale può liberare per l’importazione:
+
+a.11 parti del contingente doganale, se l’offerta di frutta o verdura indigene non è
+in grado di coprire il fabbisogno dell’industria di trasformazione in vista
+della fabbricazione dei prodotti delle voci di tariffa 0710/0713, 0811/0813,
+2001/2009 e 2202 e dei capitoli 16, 19 e 21 della tariffa doganale;
+b.
 
 dal 1° aprile al 14 giugno, parti del contingente doganale di mele delle voci
 di tariffa 0808.1022 e 0808.1032, nel limite di 2500 t, per ampliare la varietà
-dell’offerta.11
+dell’offerta.12
 
 Art. 6
 
@@ -164,24 +164,22 @@ a.
 i pomodori, i cetrioli per insalata, le cipolline da semina, la cicoria Witloof e
 le mele: in funzione delle quote di mercato degli aventi diritto; per quota di
 mercato di un avente diritto s’intende la proporzione della merce importata
-da quest’ultimo all’ADC e all’ADFC nell’anno precedente e della prestazione all’interno del Paese fornita l’anno precedente rispetto alle importazioni
-all’ADC e all’ADFC e alle prestazioni all’interno del Paese dell’insieme
-degli aventi diritto; l’avente diritto può annunciare la sua prestazione
+da quest’ultimo all’ADC e all’ADFC nell’anno precedente e della prestazione all’interno del Paese fornita l’anno precedente rispetto alle importazioni all’ADC e all’ADFC e alle prestazioni all’interno del Paese dell’insieme degli aventi diritto; l’avente diritto può annunciare la sua prestazione
 all’interno del Paese entro i termini stabiliti dall’Ufficio federale;
 
 b.
 
 le altre merci: in funzione delle importazioni all’ADC e all’ADFC effettuate
-dagli aventi diritto nell’anno precedente.12
+dagli aventi diritto nell’anno precedente.13
 
 2 Le parti di contingente doganale liberate per l’importazione secondo l’articolo 5
 
-capoverso 3 lettera a sono assegnate proporzionalmente ai quantitativi richiesti.13
+capoverso 3 lettera a sono assegnate proporzionalmente ai quantitativi richiesti.14
 L’Ufficio federale può vincolare l’assegnazione delle quote a oneri intesi a garantire
 che le merci importate siano destinate alla trasformazione industriale. Le importazioni effettuate seguendo la suddivisione in funzione dei quantitativi richiesti non
 sono tenute in considerazione ai fini della ripartizione secondo i criteri di cui al
 capoverso 1.
-Art. 714
+Art. 715
 
 Prodotti agricoli in commercio all’inizio del periodo amministrato
 
@@ -189,21 +187,14 @@ Prodotti agricoli in commercio all’inizio del periodo amministrato
 
 dell’articolo 15 della legge del 18 marzo 2005 sulle dogane si intendono quantitativi
 di frutta fresca e di verdura fresca in commercio:
-
 11
 12
 13
 14
+15
 
-a.
-
-all’inizio del periodo amministrato;
-
-b.
-
-il giorno seguente la data stabilita giusta l’articolo 4 capoverso 1 lettera b,
-oppure
-
+Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° lug. 2009
+(RU 2009 2591).
 Nuovo testo giusta il n. I dell’O del 12 gen. 2000, in vigore dal 1° mar. 2000
 (RU 2000 392).
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004
@@ -216,12 +207,22 @@ Nuovo testo giusta il n. 51 dell’all. 4 all’O del 1° nov. 2006 sulle dogane
 3
 
 916.121.10
-c.
 
 Agricoltura
 
+a.
+
+all’inizio del periodo amministrato;
+
+b.
+
+il giorno seguente la data stabilita giusta l’articolo 4 capoverso 1 lettera b,
+oppure
+
+c.
+
 il giorno seguente la fine del periodo, di durata limitata, durante il quale
-l’importazione della parte di contingente doganale è autorizzata senza attribuzioni (allegato 2 dell’O del 12 gen. 200015 sulla liberazione secondo
+l’importazione della parte di contingente doganale è autorizzata senza attribuzioni (allegato 2 dell’O del 12 gen. 200016 sulla liberazione secondo
 l’OIEVFF).
 
 2 Dai quantitativi di cui al capoverso 1 sono detratti i quantitativi di merce situati nei
@@ -229,15 +230,15 @@ l’OIEVFF).
 locali di vendita per il consumo finale dei commerci al dettaglio.
 3 Per le scorte in commercio che non vengono esaurite entro due giorni è necessaria
 
-una nuova dichiarazione doganale giusta l’articolo 55 dell’ordinanza del 1° novembre 200616 sulle dogane.17
-Art. 7a18
+una nuova dichiarazione doganale giusta l’articolo 55 dell’ordinanza del 1° novembre 200617 sulle dogane.18
+Art. 7a19
 
 Computo sulle quote del contingente doganale dei prodotti agricoli
 in commercio all’inizio del periodo amministrato
 
 1 La persona soggetta all’obbligo di dichiarazione secondo l’articolo 55 dell’ordi-
 
-nanza del 1° novembre 200619 sulle dogane, che è titolare di quote di contingenti
+nanza del 1° novembre 200620 sulle dogane, che è titolare di quote di contingenti
 doganali, può fare computare sulla sua quota del contingente doganale, all’inizio del
 periodo corrispondente di cui all’articolo 7 capoverso 1, prodotti agricoli importati
 durante il periodo non amministrato e ancora in commercio presso di essa all’inizio
@@ -247,8 +248,8 @@ un’applicazione sicura il quantitativo di merce computabile prima di presentar
 dichiarazione doganale di cui all’articolo 59 dell’ordinanza del 1° novembre 2006
 sulle dogane.
 
-Art. 820
-Art. 921
+Art. 821
+Art. 922
 
 Controllo della conformità per l’esportazione
 
@@ -256,20 +257,14 @@ Controllo della conformità per l’esportazione
 
 delle norme fissate nei regolamenti della Comunità europea di cui all’allegato 2.
 Essa sottostà al controllo della conformità.
-2 L’esportatore è tenuto a notificare tempestivamente all’organizzazione incaricata
 
-giusta l’articolo 20 il luogo di controllo e la voce di tariffa del prodotto, la quantità
-nonché la data prevista per la spedizione.
-3 L’Ufficio federale può adeguare le indicazioni dell’allegato 2 allo stato in vigore
-dei regolamenti della Comunità europea.
-
-15
 16
 17
 18
 19
 20
 21
+22
 
 4
 
@@ -286,6 +281,15 @@ Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 
 
 Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
+916.121.10
+
+2 L’esportatore è tenuto a notificare tempestivamente all’organizzazione incaricata
+
+giusta l’articolo 20 il luogo di controllo e la voce di tariffa del prodotto, la quantità
+nonché la data prevista per la spedizione.
+3 L’Ufficio federale può adeguare le indicazioni dell’allegato 2 allo stato in vigore
+dei regolamenti della Comunità europea.
+
 Sezione 2
 
 Verdure congelate
@@ -293,8 +297,6 @@ Verdure congelate
 Art. 10
 
 Aumento del contingente doganale
-
-916.121.10
 
 L’Ufficio federale può aumentare temporaneamente il contingente doganale numero 16 :
 a.
@@ -312,12 +314,15 @@ c.
 
 per garantire l’assegnazione di un quantitativo minimo a nuovi richiedenti.
 
-Art. 1122
+Art. 1123
 
 Attribuzione di quote del contingente doganale
 
 L’Ufficio federale attribuisce le quote del contingente doganale in base ai seguenti
 criteri:
+
+23
+
 a.
 
 35 per cento conformemente alle importazioni all’ADFC e all’ADC effettuate durante un periodo di tre anni che termina il 30 settembre dell’anno precedente il periodo di contingentamento;
@@ -330,6 +335,15 @@ anni che termina il 30 settembre dell’anno precedente il periodo di contingent
 trasformazione. L’Ufficio federale fissa il termine entro il quale devono
 essere notificati i quantitativi di prodotti indigeni che sono stati ritirati.
 
+Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ott. 2006
+(RU 2006 2527).
+
+5
+
+916.121.10
+
+Agricoltura
+
 Sezione 3
 
 Fiori recisi
@@ -341,33 +355,17 @@ Contingente doganale
 1 Il periodo di contingente va dal 1° maggio al 25 ottobre.
 1bis Per lo scaglionamento temporale (art. 13) e per la ripartizione (art. 14), i contin-
 
-genti doganali n. 13 e n. 105 secondo l’allegato 2 dell’ordinanza dell’8 marzo 200223
-sul libero scambio sono computati assieme (parte di contingente doganale aggregata).24
+genti doganali n. 13 e n. 105 secondo l’allegato 2 dell’ordinanza dell’8 marzo 200224
+sul libero scambio sono computati assieme (parte di contingente doganale aggregata).25
 2 I fiori freschi recisi possono essere importati all’ADC, sempre che l’Ufficio fede-
 
 rale liberi parti del contingente doganale per l’importazione.
-
-22
-23
-24
-
-Nuovo testo giusta il n. I dell’O del 9 giu. 2006, in vigore dal 1° ott. 2006
-(RU 2006 2527).
-RS 632.421.0
-Introdotto dal n. I dell’O dell’ 8 mar. 2002 (RU 2002 936). Nuovo testo giusta il n. I
-dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004 (RU 2004 3443).
-
-5
-
-916.121.10
-
-Agricoltura
-
 3 A seconda del fabbisogno del mercato e dell’offerta indigena, l’Ufficio federale
-può aumentare il contingente doganale n. 13.
-4 ...25
 
-Art. 1326
+può aumentare il contingente doganale n. 13.
+4 …26
+
+Art. 1327
 
 Scaglionamento temporale del contingente doganale
 
@@ -380,35 +378,28 @@ Ripartizione delle quote del contingente doganale
 1 L’Ufficio federale assegna la parte di contingente doganale aggregata agli aventi
 
 diritto a quote di contingente doganale in base alle importazioni all’ADC e
-all’ADFC da essi effettuate durante i periodi dell’anno precedente fissati nell’articolo 13.27
+all’ADFC da essi effettuate durante i periodi dell’anno precedente fissati nell’articolo 13.28
 2 Esso attribuisce le quote del contingente doganale n. 13 nel corso del mese di
 
 aprile. Se il peso totale delle quote di un avente diritto è inferiore a 3000 kg lordi,
 queste possono essere utilizzate liberamente nel periodo dal 1° maggio al 25 ottobre.
-3 ...28
+3 …29
 4 I quantitativi supplementari di cui all’articolo 12 capoverso 3 sono ripartiti in
 
 funzione:
-a.29 della procedura di aggiudicazione per 200 tonnellate lorde;
-b.30 della prestazione all’interno del Paese; l’Ufficio federale stabilisce una chiave di riparto delle quote del contingente doganale per contratti di compravendita di merci svizzere. I contratti di compra-vendita devono riferirsi al
-periodo di contingentamento preso in considerazione e devono pervenire
-all’Ufficio federale entro il termine fissato dallo stesso.
-5 Se la somma delle quote di contingente doganale assegnate ai sensi dei capoversi 1
 
-e 4 lettera b, addizionata di 200 tonnellate lorde, è inferiore alla media delle importazioni all’ADC e all’ADFC dei tre periodi di contingentamento precedenti, la
-differenza viene compensata con un aumento del quantitativo fissato nel capoverso 4
-lettera a. Il quantitativo supplementare è assegnato secondo la procedura d’aggiudicazione.31
-
+24
 25
 26
 27
 28
 29
-30
-31
 
 6
 
+RS 632.421.0
+Introdotto dal n. I dell’O dell’ 8 mar. 2002 (RU 2002 936). Nuovo testo giusta il n. I
+dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004 (RU 2004 3443).
 Introdotto dal n. I dell’O dell’ 8 mar. 2002 (RU 2002 936). Abrogato n. III 2 dell’O
 del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4599).
 Nuovo testo giusta il n. I dell’O dell’ 8 marzo 2002, in vigore dal 1° giu. 2002
@@ -416,13 +407,20 @@ Nuovo testo giusta il n. I dell’O dell’ 8 marzo 2002, in vigore dal 1° giu.
 Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002
 (RU 2002 936).
 Abrogato n. I dell’O del 23 giu. 2004, con effetto dal 1° nov. 2004 (RU 2004 3443).
-Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004
-(RU 2004 3443).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6265).
-Introdotto dal n. I dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004 (RU 2004 3443).
 
 Importazione e esportazione di verdura, frutta e prodotti della floricoltura
+
+916.121.10
+
+a.30 della procedura di aggiudicazione per 200 tonnellate lorde;
+b.31 della prestazione all’interno del Paese; l’Ufficio federale stabilisce una chiave di riparto delle quote del contingente doganale per contratti di compravendita di merci svizzere. I contratti di compra-vendita devono riferirsi al
+periodo di contingentamento preso in considerazione e devono pervenire
+all’Ufficio federale entro il termine fissato dallo stesso.
+5 Se la somma delle quote di contingente doganale assegnate ai sensi dei capoversi 1
+
+e 4 lettera b, addizionata di 200 tonnellate lorde, è inferiore alla media delle importazioni all’ADC e all’ADFC dei tre periodi di contingentamento precedenti, la
+differenza viene compensata con un aumento del quantitativo fissato nel capoverso 4
+lettera a. Il quantitativo supplementare è assegnato secondo la procedura d’aggiudicazione.32
 
 Sezione 4
 
@@ -431,8 +429,6 @@ Frutta da sidro e prodotti di frutta
 Art. 15
 
 Aumento del contingente doganale
-
-916.121.10
 
 1 Il Dipartimento può aumentare provvisoriamente i contingenti doganali n. 20 e 21
 
@@ -452,14 +448,38 @@ Attribuzione delle quote dei contingenti doganali n. 20 e 21
 d’asta.
 2 Esso attribuisce le quote del contingente doganale n. 20 nel corso del secondo
 
-semestre.32
-Art. 1733
+semestre.33
+Art. 1734
 
 Attribuzione delle quote del contingente doganale n. 31
 
 1 L’ufficio federale attribuisce le quote del contingente doganale n. 31 secondo la
 
 prestazione all’interno del Paese fornita nell’ambito dell’esportazione.
+30
+31
+32
+33
+34
+
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004
+(RU 2004 3443).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6265).
+Introdotto dal n. I dell’O del 23 giu. 2004, in vigore dal 1° nov. 2004 (RU 2004 3443).
+Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5551).
+Nuovo testo giusta il n. 7 dell’all. all’O del 22 dic. 2004 concernente la modifica della
+tariffa doganale allegata alla L sulla tariffa delle dogane e altri decreti in correlazione con
+l’Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti i prodotti agricoli trasformati,
+in vigore dal 1° feb. 2005 (RU 2005 503).
+
+7
+
+916.121.10
+
+Agricoltura
+
 2 Le quote del contingente doganale n. 31 sono assegnate soltanto ai richiedenti, che
 
 hanno effettuato preliminarmente e per proprio conto le esportazioni compensatorie
@@ -469,38 +489,14 @@ Sezione 5
 
 Piantimi di alberi da frutta
 
-Art. 1834
-Art. 18a35
+Art. 1835
+Art. 18a36
 
 Liberazione del contingente di piantimi di alberi da frutta
 
 Il contingente doganale n. 104 (piantimi di alberi da frutta) secondo l’allegato 2
-dell’ordinanza dell’8 marzo 200236 sul libero scambio è liberato per l’importazione
+dell’ordinanza dell’8 marzo 200237 sul libero scambio è liberato per l’importazione
 nella misura delle parti seguenti:
-32
-33
-
-34
-35
-36
-
-Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5551).
-Nuovo testo giusta il n. 7 dell’all. all’O del 22 dic. 2004 concernente la modifica della
-tariffa doganale allegata alla L sulla tariffa delle dogane e altri decreti in correlazione con
-l’Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti i prodotti agricoli trasformati,
-in vigore dal 1° feb. 2005 (RU 2005 503).
-Abrogato dal n. I dell’O del 26 giu. 2002 (RU 2002 2509).
-Introdotto dal n. I dell’O dell’ 8 mar. 2002 (RU 2002 936). Nuovo testo giusta il n. I
-dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5551).
-RS 632.421.0
-
-7
-
-916.121.10
-
-Agricoltura
-
 Parte del contingente doganale
 
 Periodo per l’importazione all’aliquota di dazio del contingente
@@ -527,7 +523,7 @@ Sezione 1
 Disposizioni d’esecuzione
 Compiti e competenze
 
-Art. 1937
+Art. 1938
 
 Ufficio federale dell’agricoltura
 
@@ -538,13 +534,32 @@ uffici doganali. Può inoltre diffonderle mediante mezzi elettronici. Le modific
 dell’ordinanza non sono pubblicate nella Raccolta ufficiale delle leggi federali, ma
 vi sono menzionate a scadenze mensili. Il testo completo delle modifiche può essere
 consultato o ottenuto presso l’Ufficio federale.
+
+35
+36
+37
+38
+
+8
+
+Abrogato dal n. I dell’O del 26 giu. 2002 (RU 2002 2509).
+Introdotto dal n. I dell’O dell’ 8 mar. 2002 (RU 2002 936). Nuovo testo giusta il n. I
+dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5551).
+RS 632.421.0
+Nuovo testo giusta il n. 51 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RS 631.01).
+
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
+
 Art. 20
+
+916.121.10
 
 Servizio del controllo di conformità
 
 1 L’Ufficio federale affida ad un’organizzazione privata l’esecuzione del controllo di
 
-conformità alle norme della Comunità europea.38
+conformità alle norme della Comunità europea.39
 2 Tale mandato di prestazione è attribuito mediante contratto per un periodo mas-
 
 simo di quattro anni. Non sussiste alcun diritto alla conclusione di un mandato di
@@ -559,18 +574,6 @@ riscuotere tasse. Il loro importo dev’essere uguale per tutti gli assoggettati
 
 trolli.
 
-37
-38
-
-8
-
-Nuovo testo giusta il n. 51 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
-Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002
-(RU 2002 936).
-
-Importazione e esportazione di verdura, frutta e prodotti della floricoltura
-
 Sezione 2
 
 Dati necessari
@@ -579,9 +582,7 @@ Art. 21
 
 Rilevazione dei dati
 
-916.121.10
-
-I Cantoni sono responsabili della rilevazione dei dati giusta l’articolo 28 dell’ordinanza del 7 dicembre 199839 sulle importazioni agricole.
+I Cantoni sono responsabili della rilevazione dei dati giusta l’articolo 28 dell’ordinanza del 7 dicembre 199840 sulle importazioni agricole.
 Art. 22
 
 Servizi di coordinazione
@@ -591,7 +592,7 @@ Servizi di coordinazione
 Cantoni conformemente all’articolo 21 e assegnare loro altri compiti.
 2 Può incaricare i servizi di coordinazione della rilevazione dei dati conformemente
 
-all’articolo 28 dell’ordinanza del 7 dicembre 199840 sulle importazioni agricole.
+all’articolo 28 dell’ordinanza del 7 dicembre 199841 sulle importazioni agricole.
 3 Tale mandato di prestazione è attribuito mediante contratto per un periodo mas-
 
 simo di quattro anni. Non sussiste alcun diritto alla conclusione di un tale mandato
@@ -599,11 +600,26 @@ di prestazione.
 4 L’Ufficio federale può versare a tale scopo indennità.
 5 Esso sorveglia i servizi di cui al capoverso 1.
 
+39
+40
+41
+
+Nuovo testo giusta il n. I dell’O dell’ 8 mar. 2002, in vigore dal 1° giu. 2002
+(RU 2002 936).
+RS 916.01
+RS 916.01
+
+9
+
+916.121.10
+
 Sezione 3
+
+Agricoltura
 
 Provvedimenti amministrativi
 
-Art. 2341
+Art. 2342
 Il titolare del PGI che non osserva gli oneri di cui all’articolo 6 capoverso 2 deve
 versare l’ADFC sulla merce importata.
 
@@ -616,32 +632,28 @@ Art. 24
 Esecuzione
 
 L’Ufficio federale è incaricato di eseguire la presente ordinanza.
-Art. 2542
+Art. 2543
 Art. 26
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-39
-40
-41
 42
+43
 
-RS 916.01
-RS 916.01
+10
+
 Nuovo testo giusta il n. 51 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RS 631.01).
 Abrogato dal n. IV 65 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
-9
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 916.121.10
 
-Agricoltura
-
-Allegato 143
+Allegato 144
 (art. 1 e 2)
 Organizzazione del mercato Designazione della merce
 Voce di tariffa
@@ -656,22 +668,22 @@ anche innestati:
 – – – – innestati:
 0602.2011
 – – – – – con radici nude
-0602.2019
 – – – – – altri
+0602.2019
 – – – – altri:
 0602.2021
 – – – – – con radici nude
-0602.2029
 – – – – altri
+0602.2029
 – – – portinnesto di frutta a nocciolo:
 – – – – innestati:
-0602.2031
 – – – – – con radici nude
+0602.2031
 0602.2039
 – – – – – altri
 – – – – altri:
-0602.2041
 – – – – – con radici nude
+0602.2041
 0602.2049
 – – – – – altri
 – – altri:
@@ -695,9 +707,7 @@ Fiori recisi
 
 0603.1911
 
-43
-
-10
+44
 
 Fiori e boccioli di fiori, recisi, per mazzi o per ornamento, freschi,
 essiccati, imbianchiti, tinti, impregnati o altrimenti preparati:
@@ -721,9 +731,11 @@ dal n. 4 dell’all. all’O del 22 dic. 2004 (RU 2005 503), dal n. II cpv. 1 de
 9 giu. 2006 (RU 2006 2527) e dal n. II 14 dell’all. 4 all’O del 28 giu. 2006, in vigore dal
 1° gen. 2007 (RU 2006 2995).
 
-Importazione e esportazione di verdura, frutta e prodotti della floricoltura
+11
 
 916.121.10
+
+Agricoltura
 
 Organizzazione del mercato Designazione della merce
 Voce di tariffa
@@ -738,8 +750,8 @@ Voce di tariffa
 – – – – – altri
 
 Ortaggi e legumi freschi e frutta fresche
-0702.
 Pomodori, freschi o refrigerati:
+0702.
 0702.0010/0019
 – pomodori ciliegia (cherry)
 0702.0020/0029
@@ -752,8 +764,8 @@ peretti per sugo importati tra il 20 agosto e il 23 settembre
 0703.
 Cipolle, porri e altri ortaggi agliacei, freschi o refrigerati:
 – cipolle:
-0703.1011/1019
 – – cipolline da semina
+0703.1011/1019
 – – altre cipolle:
 0703.1020/1029
 – – – cipolle mangerecce, bianche con gambo verde (cipollotte
@@ -761,8 +773,8 @@ e cipolle primavera)
 0703.1030/1039
 – – – cipolle mangerecce, bianche, piatte, con diametro non
 superiore a 35 mm
-0703.1040/1049
 – – – lampagioni
+0703.1040/1049
 0703.1050/1059
 – – – cipolle mangerecce con un diametro di 70 mm e più
 0703.1060/1069
@@ -771,12 +783,12 @@ rossa e bianca, diverse da quelle delle voci 0703.1030/1039
 0703.1070/1079
 – – – altre (esclusi gli scalogni della voce 0703.1080)
 – porri e altri ortaggi agliacei:
-0703.9010/9019
 – – porro allungato (parte verde, al massimo, 1/6 della lunghezza
+0703.9010/9019
 del gambo, se tagliato solo bianco), da imballare in vaschette
 per la vendita
-0703.9020/9029
 – – altri porri
+0703.9020/9029
 0704.
 Cavoli, cavolfiori, cavoli ricci, cavoli rapa e prodotti commestibili
 simili del genere Brasicca, freschi o refrigerati:
@@ -785,31 +797,31 @@ simili del genere Brasicca, freschi o refrigerati:
 – – cimone
 0704.1020/1029
 – – romanesco
-0704.1090/1099
 – – altri
+0704.1090/1099
 0704.2010/2019
 – cavoletti di Bruxelles
 – altri:
-0704.9011/9019
 – – cavoli rossi
+0704.9011/9019
 0704.9020/9029
 – – cavoli bianchi
 0704.9030/9039
 – – cavoli a punta
-0704.9040/9049
 – – cavoli di Milano
+0704.9040/9049
 0704.9050/9059
 – – broccoli
 0704.9060/9062
 – – cavoli cinesi
-0704.9063/9069
 – – Pak-Choi
+0704.9063/9069
 0704.9070/9079
 – – cavoli rapa
 0704.9080/9089
 – – cavoli ricci senza testa
-0705.
 Lattughe (Lactuca sativa) e cicorie (Cichorium spp.), fresche o
+0705.
 refrigerate:
 – lattughe:
 – – a cappuccio:
@@ -817,14 +829,14 @@ refrigerate:
 – – – lattuga iceberg, senza corona
 0705.1120/1129
 – – – Batavia e altre lattughe iceberg
-0705.1191/1199
 – – – altre
+0705.1191/1199
 
-11
+12
+
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 916.121.10
-
-Agricoltura
 
 Organizzazione del mercato Designazione della merce
 Voce di tariffa
@@ -868,8 +880,6 @@ Voce di tariffa
 0708.9080/9089
 0709.
 0709.2010/2019
-
-12
 
 – – altre:
 – – – lattuga romana
@@ -927,9 +937,11 @@ Altri ortaggi, freschi o refrigerati:
 – asparagi:
 – – asparagi verdi
 
-Importazione e esportazione di verdura, frutta e prodotti della floricoltura
+13
 
 916.121.10
+
+Agricoltura
 
 Organizzazione del mercato Designazione della merce
 Voce di tariffa
@@ -1015,8 +1027,8 @@ Ortaggi o legumi, anche cotti in acqua o al vapore, congelati:
 – – piselli (Pisum sativum)
 0710.2291/2299
 – – fagioli (Vigna spp., Phaseolus spp.)
-0710.3011/3019
 – – spinaci, tetragonie (spinaci della Nuova Zelanda)
+0710.3011/3019
 – altri ortaggi o legumi:
 0710.8011/8019
 – – carote, cavolfiori, cavoletti di Bruxelles, broccoli, cavoli rapa,
@@ -1024,11 +1036,11 @@ scorzonera, coste, lattuga romana, porri, rabarbaro, sedano,
 cipolle mangerecce e zucchine
 – miscele di ortaggi o di legumi:
 
-13
+14
+
+Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 916.121.10
-
-Agricoltura
 
 Organizzazione del mercato Designazione della merce
 Voce di tariffa
@@ -1048,16 +1060,16 @@ Mele, pere e cotogne, fresche:
 0808.1011/1019
 – – da sidro e da distillazione
 – pere:
-ex 0808.2011/2019
 – – da sidro e da distillazione
+ex 0808.2011/2019
 2009.
 Succhi di frutta (compresi i mosti di uva) o di ortaggi o legumi
 non fermentati, senza aggiunta di alcole, con o senza aggiunta
 di zuccheri o di altri dolcificanti:
 – succhi di mela:
 – – d’un valore Brix non eccedente 20:
-2009.7111/7119
 – – – in recipienti di capacità eccedente 3 l
+2009.7111/7119
 2009.7121/7129
 – – – in recipienti di capacità non eccedente 3 l
 2009.7910/7990
@@ -1067,12 +1079,12 @@ di zuccheri o di altri dolcificanti:
 – – non concentrati, in recipienti di capacità eccedente 3 l
 2009.8031/8039
 – – non concentrati, in recipienti di capacità non eccedente 3 l
-2009.8041/8049
 – – concentrati
+2009.8041/8049
 – miscugli di succhi:
 – – succhi di ortaggi o legumi:
-2009.9011/9019
 – – – contenenti succhi di frutta a granella:
+2009.9011/9019
 – – altri:
 2009.9031/9039
 – – – a base di succhi di frutta a granella, concentrati
@@ -1086,15 +1098,15 @@ di zuccheri o di altri dolcificanti:
 – – – – contenenti succhi di frutta a granella, concentrati
 2009.9081/9089
 – – – – contenenti succhi di frutta a granella, non concentrati
-2202.
 Acque, comprese le acque minerali e le acque gassate, con aggiunta
+2202.
 di zuccheri o di altri dolcificanti o aromatizzate, e altre bevande non
 alcoliche, esclusi i succhi di frutta o di ortaggi o legumi della voce
 2009:
 – altri:
 – – succhi di frutta o di ortaggi o legumi, diluiti con acqua o gassati:
-2202.9021/9029
 – – – succhi di frutta a granelli, in recipienti di capacità non
+2202.9021/9029
 eccedente 2l
 – – – altri, esclusi i succhi di ortaggi o legumi:
 – – – – senza aggiunta di zuccheri o di altri dolcificanti:
@@ -1111,321 +1123,157 @@ e di bevande non alcoliche, non nominati né compresi altrove:
 2206.0011/0019
 – sidro di mele o di pere
 
-14
-
-Importazione e esportazione di verdura, frutta e prodotti della floricoltura
-
-916.121.10
-
-Allegato 244
-(art. 1 e 9)
-Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
-Voce di tariffa
-
-Legumi freschi e frutti freschi
-0702.0010/0099
-
-Regolamento (CE) n. 790/2000 della Commissione,
-del 14 aprile 2000, che fissa la norma di commercializzazione
-per i pomodori (GU L 95 15.04.00 pag. 24).
-Modificato l’ultima volta dal regolamento n. 907/2004
-(GU L 163 30.04.04 pag. 50)
-
-0703.1020/1079
-
-Regolamento (CE) n. 1508/2001 della Commissione,
-del 24 luglio 2001, che fissa la norma di commercializzazione
-applicabile alle cipolle e che modifica il regolamento (CEE)
-n. 2213/83 (GU L 200 25.07.01 pag. 14).
-Modificato l’ultima volta dal regolamento n. 907/2004
-(GU L 163 30.04.04 pag. 50)
-
-0703.2000
-
-Regolamento (CE) n. 2288/97 della Commissione,
-del 18 novembre 1997, recante norme di commercializzazione
-per gli agli (GU L 315 19.11.97 pag. 3).
-Modificato l’ultima volta dal regolamento n. 907/2004
-(GU L 163 30.04.04 pag. 50)
-
-0703.9010/9029
-
-Regolamento (CE) n. 2396/2001 della Commissione,
-del 7 dicembre 2001, che stabilisce le norme di qualità per i
-porri (GU L 325 08.12.01 pag. 11).
-Modificato l’ultima volta dal regolamento n. 907/2004
-(GU L 163 30.04.04 pag. 50)
-
-0704.1010/1099
-
-Regolamento (CE) n. 963/98 della Commissione,
-del 7 maggio 1998, recante norme di commercializzazione per
-i cavolfiori (GU L 135 08.05.98 pag. 18).
-Modificato l’ultima volta dal regolamento n. 907/2004
-(GU L 163 30.04.04 pag. 50)
-
-0704.2010/2019 e
-0709.4010/4099 e
-0709.7010/7019
-
-Regolamento (CEE) n. 1591/87 della Commissione,
-del 5 giugno 1987, che stabilisce norme di qualità per i cavoli
-di Bruxelles, i sedani da coste e gli spinaci (GU L 146
-06.06.87 pag. 36).
-Modificato l’ultima volta dal regolamento n. 634/2006
-(GU L 112 26.04.06 pag. 3)
-
-0704.9011/9049
-
-Regolamento (CE) n. 634/2006 della Commissione,
-del 25 aprile 2006, che stabilisce la norma di commercializzazione applicabile ai cavoli cappucci e verzotti e che modifica
-
-44
-
-Nuovo testo giusta il n. I dell’O dell’UFAG del 7 ott. 2008, in vigore dal 1° nov. 2008
-(RU 2008 4789).
-
 15
 
 916.121.10
 
 Agricoltura
 
-Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
+Allegato 245
+(art. 1 e 9)
+Legumi e frutti
+Le norme di commercializzazione comunitarie per le merci di seguito elencate sono
+fissate nel regolamento (CE) n. 1580/2007 della Commissione, del 21 dicembre
+200746, recante modalità di applicazione dei regolamenti (CE) n. 2200/96, (CE)
+n. 2201/96 e (CE) n. 1182/2007 nel settore degli ortofrutticoli.
 Voce di tariffa
 
-il regolamento (CEE) n. 1591/87 (GU L 112 26.04.06 pag. 3)
-Modificato l’ultima volta dal regolamento n. 782/2007
-(GU L 174 04.07.07 pag. 7)
-0705.1111/1999 e
-0705.2910/2929
+Designazione delle merci
 
-Regolamento (CE) n. 1543/2001 della Commissione,
-del 27 luglio 2001, che stabilisce la norma di
-commercializzazione applicabile alle lattughe, alle indivie
-ricce e alle scarole (GU L 203 28.07.01 pag. 9).
-Modificato l’ultima volta dal regolamento n. 907/2004
-(GU L 163 30.04.04 pag. 50)
+0702
 
-0705.2110/2119
+Pomodori freschi o refrigerati
 
-Regolamento (CEE) n. 2213/83 della Commissione,
-del 28 luglio 1983, che stabilisce norme di qualità per la
-cicoria (GU L 213 04.08.83 pag. 13).
-Modificato l’ultima volta dal regolamento n. 907/2004
-(GU L 163 30.04.04 pag. 50)
+0703
 
-0706.1010/1029
+Cipolle, scalogni, agli, porri ed altri ortaggi agliacei, freschi o
+refrigerati
 
-Regolamento (CE) n. 730/1999 della Commissione,
-del 7 aprile 1999, che stabilisce la norma di commercializzazione applicabile alle carote (GU L 93 08. 4.99 pag. 14).
-Modificato l’ultima volta dal regolamento n. 907/2004
-(GU L 163 30.04.04 pag. 50)
+0704
 
-0707.0010/0049
+Cavoli, cavolfiori, cavoli ricci, cavoli rapa e simili prodotti
+commestibili del genere Brassica, freschi o refrigerati
 
-Regolamento (CEE) n. 1677/88 della Commissione,
-del 15 giugno 1988, che stabilisce norme di qualità per i
-cetrioli (GU L 150 16.06.88 pag. 21).
-Modificato l’ultima volta dal regolamento n. 386/2005
-(GU L 62 09.03.05 pag. 3)
+0705
 
-0708.1010/1029
+Lattughe (Lactuca sativa) e cicorie (Cichorium spp.), fresche
+o refrigerate
 
-Regolamento (CE) n. 2561/1999 della Commissione,
-del 3 dicembre 1999, che stabilisce la norma di commercializzazione per i piselli (GU L 310 04.12.99 pag. 7).
-Modificato l’ultima volta dal regolamento n. 907/2004
-(GU L 163 30.04.04 pag. 50)
+0706
 
-0708.2021/2099
+Carote, navoni, barbabietole da insalata, salsefrica o barba di
+becco, sedani-rapa, ravanelli e simili radici commestibili,
+freschi o refrigerati
 
-Regolamento (CE) n. 912/2001 della Commissione,
-del 10 maggio 2001, che fissa la norma di commercializzazione per i fagiolini (GU L 129 11.05.01 pag. 4).
-Modificato l’ultima volta dal regolamento n. 907/2004
-(GU L 163 30.04.04 pag. 50)
+0707
 
-0709.1010/1019
+Cetrioli e cetriolini, freschi o refrigerati
 
-Regolamento (CE) n. 1466/2003 della Commissione,
-del 19 agosto 2003, che stabilisce la norma di commercializzazione applicabile ai carciofi e modifica il regolamento (CE)
-n. 963/98 (GU L 210 20.08.03 pag. 6).
-Modificato l’ultima volta dal regolamento n. 1212/2007
-(GU L 274 18.10.07 pag. 7)
+0708
+
+Legumi da granella, anche sgranati, freschi o refrigerati
+
+ex 0709
+
+Altri ortaggi, freschi o refrigerati, esclusi i funghi diversi dai
+funghi di coltivazione della voce 0709.5900, i pimenti del
+genere Capsicum o del genere Pimenta della voce 0709.6090,
+il mais dolce delle voci 0709.9091 e 0709.9099, le olive e i
+capperi della voce 0709.9099
+
+ex 0802
+
+Altre frutta a guscio, fresche o secche, anche sgusciate o
+decorticate, escluse le mandorle amare della voce 0802.1100,
+le mandorle sgusciate della voce 0802.1200, le nocciole
+sgusciate della voce 0802.22, le noci comuni sgusciate della
+voce 0802.32, le noci di arec (o di betel) e le noci di cola della
+voce 0802.9020 e i pinoli della voce 0802.9090
+
+ex 0803.0000
+
+Banane da cuocere, fresche o essiccate
+
+0804.2010
+
+Fichi, freschi
+
+0804.3000
+
+Ananassi
+
+0804.4000
+
+Avocadi
+
+45
+46
 
 16
+
+Nuovo testo giusta il n. I dell’O dell’UFAG del 12 giu. 2009, in vigore dal 1° lug. 2009
+(RU 2009 2841).
+GU L 350 del 31.12.2007, pag. 1; modificato l’ultima volta dal regolamento (CE)
+n. 441/2009 del 27 maggio 2009, GU L 129 del 28.5.2009, pag. 10
 
 Importazione e esportazione di verdura, frutta e prodotti della floricoltura
 
 916.121.10
 
-Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
 Voce di tariffa
 
-0709.2010/2090
+Designazione delle merci
 
-Regolamento (CE) n. 2377/1999 della Commissione,
-del 9 novembre 1999, che fissa la norma di commercializzazione per gli asparagi (GU L 287 10.11.99 pag. 6).
-Modificato l’ultima volta dal regolamento n. 1050/2005
-(GU L 173 06.07.05 pag. 3)
+0804.5000
 
-0709.3010/3019
+Guaiave, manghi e mangostani
 
-Regolamento (CEE) n. 1292/81 della Commissione,
-del 12 maggio 1981, che stabilisce la norma di
-commercializzazione applicabile alle zucchine (GU L 129
-15.05.81 pag. 38).
-Modificato l’ultima volta dal regolamento n. 907/2004
-(GU L 163 30.04.04 pag. 50)
+0806.1011-1012
 
-0709.5100
+Uve da tavola, fresche
 
-Regolamento (CE) n. 1863/2004 della Commissione,
-del 26 ottobre 2004, che stabilisce la norma di
-commercializzazione applicabile ai funghi di coltivazione
-(GU L 325 28.10.04 pag. 23)
+0807
 
-0709.6011/6012
+Meloni (compresi i cocomeri) e papaie, freschi
 
-Regolamento (CE) n. 1455/1999 della Commissione,
-del 1o luglio 1999, che stabilisce la norma di
-commercializzazione applicabile ai peperoni (dolci)
-(GU L 167 02.07.99 pag. 22).
-Modificato l’ultima volta dal regolamento n. 907/2004
-(GU L 163 30.04.04 pag. 50)
+0808
 
-0709.9050/9059
+Mele, pere e cotogne, fresche
 
-Regolamento (CE) n. 1757/2003 della Commissione,
-del 3 ottobre 2003, che stabilisce la norma di commercializzazione applicabile alle zucchine e che modifica il
-regolamento (CEE) n. 1292/81 (GU L 252 04.10.03 pag. 11).
-Modificato l’ultima volta dal regolamento n. 907/2004
-(GU L 163 30.04.04 pag. 50)
+0809
 
-0802.2190
+Albicocche, ciliege, pesche (comprese le pesche noci), prugne
+e prugnole, fresche
 
-Regolamento (CE) n. 1284/2002 della Commissione,
-del 15 luglio 2002, che stabilisce la norma di commercializzazione applicabile alle nocciole in guscio
-(GU L 187 16.07.02 pag. 14).
-Modificato l’ultima volta dal regolamento n. 907/2004
-(GU L 163 30.04.04 pag. 50)
+0810
 
-0802.3190
+Altra frutta fresca
 
-Regolamento (CE) n. 175/2001 della Commissione,
-del 26 gennaio 2001, che stabilisce la norma di
-commercializzazione applicabile alle noci comuni con guscio
-(GU L 26 27.01.01 pag. 24).
-Modificato l’ultima volta dal regolamento n. 907/2004
-(GU L 163 30.04.04 pag. 50)
+0813.5012-5029
 
-0804.4000
+Miscugli formati esclusivamente di frutta a guscio delle voci
+0801 e 0802
 
-Regolamento (CE) n. 831/97 della Commissione,
-del 7 maggio 1997, che stabilisce le norme di commercializzazione per gli avocadi (GU L 119 08.05.97 pag. 13).
+ex 0910.9900
+
+Timo, fresco o refrigerato
+
+ex 1211.9000
+
+Basilico, melissa, menta, origano/maggiorana selvatica
+(origanum vulgare), rosmarino, salvia, freschi o refrigerati
+
+1212.9921-9929
+
+Carrube
+
 17
 
 916.121.10
 
 Agricoltura
 
-Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
-Voce di tariffa
-
-Modificato l’ultima volta dal regolamento n. 387/2005
-(GU L 62 09.03.05 pag. 5)
-0806.1011/1012
-
-Regolamento (CE) n. 2789/1999 della Commissione,
-del 22 dicembre 1999, che stabilisce la norma di
-commercializzazione applicabile all’uva da tavola
-(GU L 336 29.12.99 pag. 13).
-Modificato l’ultima volta dal regolamento n. 907/2004
-(GU L 163 30.04.04 pag. 50)
-
-0807.1100
-
-Regolamento (CE) n. 1862/2004 della Commissione,
-del 26 ottobre 2004, che stabilisce la norma di commercializzazione applicabile ai cocomeri (GU L 325 28.10.04 pag. 17)
-
-0807.1900
-
-Regolamento (CE) n. 1615/2001 della Commissione,
-del 7 agosto 2001, che stabilisce la norma di commercializzazione applicabile ai meloni e che modifica il regolamento
-(CE) n. 1093/97 (GU L 214 08.08.01 pag. 21).
-Modificato l’ultima volta dal regolamento n. 1016/2006
-(GU L 183 05.07.06 pag. 9)
-
-0808.1021/1039
-
-Regolamento (CE) n. 85/2004 della Commissione,
-del 15 gennaio 2004, che stabilisce la norma di commercializzazione applicabile alle mele (GU L 13 20.01.04 pag. 3).
-Modificato l’ultima volta dal regolamento n. 460/2008
-(GU L 138 28.05.08 pag. 3)
-
-0808.2021/2039
-
-Regolamento (CE) n. 86/2004 della Commissione,
-del 15 gennaio 2004, che stabilisce la norma di commercializzazione applicabile alle pere (GU L 13 20.01.04 pag. 19).
-Modificato l’ultima volta dal regolamento n. 907/2004
-(GU L 163 30.04.04 pag. 50)
-
-0809.1011/1099
-
-Regolamento (CE) n. 851/2000 della Commissione,
-del 27 aprile 2000, che stabilisce la norma di commercializzazione applicabile alle albicocche (GU L 103 28.04.00 pag. 22).
-Modificato l’ultima volta dal regolamento n. 907/2004
-(GU L 163 30.04.04 pag. 50)
-
-0809.2010/2019
-
-Regolamento (CE) n. 214/2004 della Commissione,
-del 6 febbraio 2004, che stabilisce la norma di commercializzazione applicabile alle ciliegie (GU L 36 07.02.04 pag. 6).
-Modificato l’ultima volta dal regolamento n. 907/2004
-(GU L 163 30.04.04 pag. 50)
-
-0809.3010/3020
-
-Regolamento (CE) n. 1861/2004 della Commissione,
-del 26 ottobre 2004, che stabilisce la norma di
-commercializzazione applicabile alle pesche e alle nettarine
-(GU L 325 28.10.04 pag. 10)
-
-18
-
-Importazione e esportazione di verdura, frutta e prodotti della floricoltura
-
-916.121.10
-
-Organizzazione del mercato Norme CE concernenti la frutta e la verdura fresche
-Voce di tariffa
-
-0809.4012/4094
-
-Regolamento (CE) n. 1168/1999 della Commissione,
-del 3 giugno 1999, che stabilisce la norma di commercializzazione applicabile alle prugne (GU L 141 04.06.99 pag. 5).
-Modificato l’ultima volta dal regolamento n. 379/2005
-(GU L 59 05.03.05 pag. 16)
-
-0810.1010/1019
-
-Regolamento (CE) n. 843/2002 della Commissione,
-del 21 maggio 2002, che stabilisce la norma di commercializzazione applicabile alle fragole e che modifica il regolamento
-(CEE) n. 899/87 (GU L 134 22.05.02 pag. 24).
-Modificato l’ultima volta dal regolamento n. 907/2004
-(GU L 163 30.04.04 pag. 50)
-
-0810.5000
-
-Regolamento (CE) n. 1673/2004 della Commissione,
-del 24 settembre 2004, che stabilisce la norma di commercializzazione applicabile ai kiwi (GU L 300 25.09.04 pag. 5)
-
-19
-
-916.121.10
-
-Agricoltura
-
-Allegato 345
+Allegato 347
 (art. 4)
 Organizzazione del mercato
 Gruppo delle voci di tariffa (designazione)
@@ -1453,9 +1301,9 @@ Legumi freschi e frutti freschi
 0709.4010/4019
 0709.4020/4029
 
-45
+47
 
-20
+18
 
 Introdotto dal n. II cpv. 2 dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007
 (RU 2006 2527).
