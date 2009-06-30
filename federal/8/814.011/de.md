@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Verordnung vom 19. Oktober 1988 über die Umweltverträglichkeitsprüfung (UVPV)"
 short: "UVPV"
 lang: "de"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20081201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20081201-de-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20090701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.011
 
 (UVPV)
-vom 19. Oktober 1988 (Stand am 1. Dezember 2008)
+vom 19. Oktober 1988 (Stand am 1. Juli 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10a Absatz 3, 10c und 39 Absatz 1
@@ -208,8 +208,7 @@ b.
 Schutz des ökologischen Gleichgewichts
 
 ein Pflichtenheft, das aufzeigt, welche Umweltauswirkungen der Anlage im
-Bericht untersucht werden müssen, und das die vorgesehenen Untersuchungsmethoden sowie den örtlichen und zeitlichen Rahmen für die
-Untersuchungen nennt.
+Bericht untersucht werden müssen, und das die vorgesehenen Untersuchungsmethoden sowie den örtlichen und zeitlichen Rahmen für die Untersuchungen nennt.
 
 2 Der Gesuchsteller legt der zuständigen Behörde Voruntersuchung und Pflichtenheft
 
@@ -547,7 +546,7 @@ Umweltverträglichkeitsprüfung
 
 814.011
 
-Vorbehalten bleiben die gesetzlichen Geheimhaltungspflichten sowie das Akteneinsichtsrecht 30
+Vorbehalten bleiben die gesetzlichen Geheimhaltungspflichten sowie das Akteneinsichtsrecht30
 2 Die Unterlagen nach Absatz 1 können während 30 Tagen eingesehen werden; vor-
 
 behalten bleiben abweichende Fristen über die Auflage im massgeblichen Verfahren.
@@ -727,8 +726,8 @@ der Freisetzungsverordnung vom 25. Aug. 1999 (SR 814.912), Ziff. II 7 der V vom
 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von
 Entscheidverfahren (AS 2000 703), Anhang 7 Ziff. 2 der Kernenergieverordnung vom
 10. Dez. 2004 (SR 732.11), Art. 71 Ziff. 2 der Seilbahnverordnung vom 21. Dez. 2006
-(SR 743.011) und Ziff. II der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
-(AS 2008 4621).
+(SR 743.011), Ziff. II der V vom 19. Sept. 2008 (AS 2008 4621) und Ziff. III 1 der V vom
+13. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2525).
 SR 725.11
 SR 725.116.2
 
@@ -794,7 +793,7 @@ neuer Eisenbahnstrecken
 (Art. 4 Abs. 3 BG vom 20. März
 1998 über die Schweizerischen
 Bundesbahnen)
-b. Konzessionierte Bauunternehmungen
+b. Konzessionierte Bahnunternehmungen
 Beschlussfassung durch den
 Bundesrat betreffend die Erteilung der Konzession (Art. 6 BG
 vom 20. Dez. 1957 über die
@@ -846,7 +845,7 @@ oder
 beschriebenen Anlagetyp entsprechen
 12.3
 
-...
+…
 
 13
 
@@ -863,9 +862,9 @@ Massgebliches Verfahren
 Hafenanlagen für Schifffahrtsunternehmungen des öffentlichen
 Verkehrs
 
-Plangenehmigung durch das BAFU
-für Verkehr (Art. 8 Abs. 1 BG vom
-3. Okt. 197547 über die Binnenschifffahrt)
+Plangenehmigung durch das Bundesamt für Verkehr (Art. 8 Abs. 1
+BG vom 3. Okt. 197547 über die
+Binnenschifffahrt)
 
 13.2
 
@@ -1043,8 +1042,8 @@ bestimmen52
 21.4
 
 Anlagen zur Nutzung der Erdwärme (einschliesslich der Wärme
-von Grundwasser) mit mehr als 5
-MWth
+von Grundwasser) mit mehr als
+5 MWth
 
 21.5
 
@@ -1278,6 +1277,13 @@ Reaktordeponien
 Durch das kantonale Recht zu
 bestimmen
 
+40.6
+
+Reststoffdeponien
+
+Durch das kantonale Recht zu
+bestimmen
+
 17
 
 814.011
@@ -1476,9 +1482,9 @@ SR 743.01
 
 814.011
 
-7
-
 Schutz des ökologischen Gleichgewichts
+
+7
 
 Industrielle Betriebe
 
@@ -1540,20 +1546,16 @@ bestimmen
 
 Anlagen mit mehr als 5000 m2
 Betriebsfläche oder einer Produktionskapazität von mehr als
-10 000 t pro Jahr für die Verarbeitung von chemischen Produkten
+10 000 t pro Jahr für die Verarbeitung von chemischen
+Produkten nach den Anlagetypen
+Nrn. 70.5 und 70.5a
 
 Durch das kantonale Recht zu
 bestimmen
 
 70.6a
 
-Anlagen mit einer Produktionskapazität von mehr als 10 000 t
-pro Jahr für die Verarbeitung von
-chemischen Produkten mit Pflanzenschutzmittel-, Biozid- und
-Arzneimittelwirkstoffen
-
-Durch das kantonale Recht zu
-bestimmen
+…
 
 70.7
 
@@ -1577,6 +1579,13 @@ Schlächtereien und fleischverarbeitende Betriebe mit einer Produktionskapazitä
 Durch das kantonale Recht zu
 bestimmen
 
+70.10
+
+Zementfabriken
+
+Durch das kantonale Recht zu
+bestimmen
+
 20
 
 814.011
@@ -1588,13 +1597,6 @@ Nr.
 Anlagetypa)
 
 Massgebliches Verfahren
-
-70.10
-
-Zementfabriken
-
-Durch das kantonale Recht zu
-bestimmen
 
 70.10a
 
@@ -1672,6 +1674,14 @@ von mehr als 400 ha
 Durch das kantonale Recht zu
 bestimmen
 
+80.3
+
+Kies- und Sandgruben, Steinbrüche und andere nicht der Energiegewinnung dienende Materialentnahmen aus dem Boden mit
+einem abbaubaren Gesamtvolumen von mehr als 300 000 m3
+
+Durch das kantonale Recht zu
+bestimmen
+
 21
 
 814.011
@@ -1683,14 +1693,6 @@ Nr.
 Anlagetyp
 
 Massgebliches Verfahren
-
-80.3
-
-Kies- und Sandgruben, Steinbrüche und andere nicht der Energiegewinnung dienende Materialentnahmen aus dem Boden mit
-einem abbaubaren Gesamtvolumen von mehr als 300 000 m3
-
-Durch das kantonale Recht zu
-bestimmen
 
 80.4
 
