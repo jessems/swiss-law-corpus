@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.112"
 title: "Personalverordnung der Zürcher Fachhochschule"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/128526/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/128533/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22905"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ der Zürcher Fachhochschule (PVF)
 (vom 16. Juli 2008)1
 Der Regierungsrat,
 gestützt auf §§ 14, 15 und 16 des Fachhochschulgesetzes vom 2. April
-20074,
+20073,
 beschliesst:
 
 1. Teil: Grundlagen
@@ -38,10 +38,10 @@ rolling durch.
 2. Teil: Arbeitsverhältnis
 A. Allgemeines
 § 5. 1 Das Arbeitsverhältnis ist in der Regel öffentlichrechtlich. Rechtsnatur
-2 Die privatrechtliche Anstellung ist insbesondere zulässig für des Arbeitsverhältnisses
-Personal, dessen Lohn durch Drittmittel finanziert wird.
+2 Die privatrechtliche Anstellung ist insbesondere zulässig für Per- des Arbeitsverhältnisses
+sonal, dessen Lohn durch Drittmittel finanziert wird.
 
-1. 10. 08 - 62
+1. 7. 15 - 89
 
 1
 
@@ -58,13 +58,11 @@ b. es nach Massgabe der Bestimmungen von Abschnitt B zulässig ist.
 
 Versicherungskasse
 
-§ 7. Das Personal der Hochschulen wird bei der Versicherungskasse für das Staatspersonal3 versichert.
+§ 7. Das Personal der Hochschulen wird bei der Versicherungskasse für das Staatspersonal6 versichert.
 
 Sozialplan
 
-§ 8. Die Hochschulleitung arbeitet unter Beizug der Personalverbände den Sozialplan gemäss § 27 des Personalgesetzes vom
-27. September 19982 aus. Sie stellt dem Fachhochschulrat Antrag auf
-Genehmigung.
+§ 8. Die Hochschulleitung arbeitet unter Beizug der Personalverbände den Sozialplan gemäss § 27 des Personalgesetzes vom 27. September 19982 aus. Sie stellt dem Fachhochschulrat Antrag auf Genehmigung.
 
 Diskriminierung
 
@@ -133,7 +131,7 @@ von Überzeit und legt deren Höhe fest.
 § 18. Die Hochschulleitung sorgt für die Einhaltung der Bestim- Überzeitkontrolle
 mungen über die Überzeit und deren Abbau.
 
-1. 10. 08 - 62
+1. 7. 15 - 89
 
 3
 
@@ -145,17 +143,13 @@ Weiterbildungsoder
 Forschungssemester
 
 § 19. 1 Unbefristet angestellte Dozierende können erstmals nach
-zehn Jahren und danach jeweils nach frühestens acht Jahren für
-begründete Vorhaben ein bezahltes Weiterbildungs- oder Forschungssemester beziehen, soweit der Hochschulbetrieb es gestattet.
-2 Es werden höchstens drei Weiterbildungs- oder Forschungssemester gewährt. Sie sind bis zur Vollendung des 58. Altersjahrs zu
-beziehen.
+zehn Jahren und danach jeweils nach frühestens acht Jahren für begründete Vorhaben ein bezahltes Weiterbildungs- oder Forschungssemester beziehen, soweit der Hochschulbetrieb es gestattet.
+2 Es werden höchstens drei Weiterbildungs- oder Forschungssemester gewährt. Sie sind bis zur Vollendung des 58. Altersjahrs zu beziehen.
 
 Professorinnenund
 Professorentitel
 
-§ 20. Der Fachhochschulrat regelt die Voraussetzungen für die
-Verleihung und den Verlust des Titels einer Professorin oder eines
-Professors der Zürcher Fachhochschule.
+§ 20. Der Fachhochschulrat regelt die Voraussetzungen für die Verleihung und den Verlust des Titels einer Professorin oder eines Professors der Zürcher Fachhochschule.
 
 2. Lehrbeauftragte
 Anforderungen
@@ -192,9 +186,7 @@ Anforderungen
 Befristete
 Anstellung
 
-§ 26. Die Hochschulleitung stellt Assistierende befristet auf
-höchstens drei Jahre an. Sie kann eine Verlängerung der Anstellung
-um höchstens zwei Jahre bewilligen.
+§ 26. Die Hochschulleitung stellt Assistierende befristet auf höchstens drei Jahre an. Sie kann eine Verlängerung der Anstellung um höchstens zwei Jahre bewilligen.
 
 Aufgaben
 
@@ -239,7 +231,7 @@ baus. Der Fachhochschulrat genehmigt die Regelungen.
 2 Er legt das Vorgehen für die Beurteilung der Mitglieder der
 Hochschulleitung fest.
 
-1. 10. 08 - 62
+1. 7. 15 - 89
 
 5
 
@@ -262,7 +254,7 @@ keine Funktionszulage.
 
 Erfolgsbeteiligung
 
-§ 34.5 1 Der Ertrag aus Forschungs-, Entwicklungs- und Dienstleistungsaufträgen steht der Hochschule zu. Die Hochschulleitung
+§ 34.4 1 Der Ertrag aus Forschungs-, Entwicklungs- und Dienstleistungsaufträgen steht der Hochschule zu. Die Hochschulleitung
 kann Angestellten eine Erfolgsbeteiligung von höchstens 10% eines
 Jahresgrundlohns von Erfahrungsstufe 8 der Lohnklasse 22 ausrichten.
 2 Der Fachhochschulrat regelt die Einzelheiten.
@@ -335,7 +327,7 @@ d. den Umfang der Inanspruchnahme von Personal und Infrastruktur
 der Hochschule,
 e. die Entstehung weiterer Kosten für die Hochschule.
 
-1. 10. 08 - 62
+1. 7. 15 - 89
 
 7
 
@@ -369,11 +361,9 @@ b. im Bewilligungsgesuch unzutreffende Angaben gemacht wurden.
 B. Öffentliche Ämter
 Zuständigkeit
 
-§ 45. 1 Der Fachhochschulrat bewilligt die Übernahme eines
-Mandats als Mitglied der Bundesversammlung oder des Kantonsrates.
-Die übrigen Bewilligungen erteilt die Hochschulleitung.
-2 Die Bewilligung kann mit Auflagen zur Kompensation beanspruchter Arbeitszeit verbunden werden. Ausnahmsweise kann die
-Herabsetzung des Beschäftigungsgrades oder die Abgabe eines angemessenen Teils der Nebeneinkünfte verlangt werden.
+§ 45. 1 Der Fachhochschulrat bewilligt die Übernahme eines Mandats als Mitglied der Bundesversammlung oder des Kantonsrates. Die
+übrigen Bewilligungen erteilt die Hochschulleitung.
+2 Die Bewilligung kann mit Auflagen zur Kompensation beanspruchter Arbeitszeit verbunden werden. Ausnahmsweise kann die Herabsetzung des Beschäftigungsgrades oder die Abgabe eines angemessenen Teils der Nebeneinkünfte verlangt werden.
 
 4. Teil: Immaterialgüterrechte und Preisgelder
 A. Erfindungen, Designs und urheberrechtlich geschützte Werke
@@ -413,9 +403,9 @@ zu.
 § 50. 1 Die Hochschulen sorgen für den vollständigen Abbau oder KontokorrentAusgleich eines positiven oder negativen Saldos von Kontokorrent- und
 Überzeitstunden
 und Überzeitstunden, die am 31. Juli 2008 ausgewiesen werden.
-2 Der Abbau oder Ausgleich hat bis spätestens 31. Juli 2010 zu
+2 Der Abbau oder Ausgleich hat bis spätestens 31. Juli 2012 zu
 erfolgen. Ist dies aus zwingenden Gründen nicht möglich, erfolgt eine
-finanzielle Abgeltung.
+finanzielle Abgeltung.5
 § 51. Ansprüche auf ein Weiterbildungs- oder Forschungssemes- Weiterbildungster nach bisherigem Recht können bis Ende des Studienjahrs 2009/10 oder
 Forschungsgeltend gemacht werden.
 semester
@@ -423,7 +413,7 @@ semester
 reiht sind, verbleiben für die Dauer ihrer Anstellung als Assistierende
 in dieser Lohnklasse.
 
-1. 10. 08 - 62
+1. 7. 15 - 89
 
 9
 
@@ -440,9 +430,11 @@ Personalverordnung der Zürcher Fachhochschule (PVF)
 
 OS 63, 428; Begründung siehe ABl 2008, 1327. Inkrafttreten: 1. August 2008.
 LS 177.10.
-3 LS 177.201, LS 177.21.
-4 LS 414.20.
-5 Inkrafttreten von § 34: 1. August 2009.
+3 LS 414.10.
+4 Inkrafttreten von § 34: 1. August 2009.
+5 Fassung gemäss RRB vom 29. April 2009 (OS 64, 241; ABl 2009, 665). In Kraft
+seit 1. Juli 2009.
+6 Heute: BVK Personalvorsorge des Kantons Zürich.
 2
 
 10
