@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20090101-fr-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20090701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 1er janvier 2009)
+du 25 novembre 1998 (Etat le 1er juillet 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43, 47 et 57f, al. 1, 2e phrase, de la loi du 21 mars 1997 sur
@@ -49,7 +49,6 @@ Planification des affaires
 (art. 25, al. 2, let. a, 32, let. b, et 33 LOGA)
 
 1 La planification des affaires vise à assurer que les affaires sont traitées au Conseil
-
 fédéral en tenant compte de leur importance et de leur urgence.
 2 Le président de la Confédération détermine avec la Chancellerie fédérale et les
 
@@ -623,9 +622,9 @@ ponsables ou la Chancellerie fédérale concluent une convention de prestations 
 2 Ils peuvent s’abstenir de à conclure une convention de prestations avec les unités
 
 GMEB qui fournissent des prestations dans le domaine des technologies de l’information et de la communication.
-3 Si une partie seulement d’un office est gérée par mandat de prestations et enve-
+3 Si une partie seulement d’un office est gérée par mandat de prestations et envelop-
 
-loppe budgétaire, la conclusion de la convention de prestations peut être déléguée à
+pe budgétaire, la conclusion de la convention de prestations peut être déléguée à
 l’office; l’approbation de la convention par le département est réservée.
 Art. 10c
 
@@ -705,9 +704,9 @@ f.
 elle veille à ce que l’activité soit orientée sur les résultats et tienne compte de
 la dimension interdisciplinaire des affaires.
 
-2 Au surplus, la législation relative au personnel et les principes directeurs en ma-
+2 Au surplus, la législation relative au personnel et les principes directeurs en matiè-
 
-tière de politique du personnel, édictés par le Conseil fédéral, sont applicables.
+re de politique du personnel, édictés par le Conseil fédéral, sont applicables.
 Art. 13
 
 Attribution des compétences décisionnelles dans l’administration
@@ -1212,13 +1211,7 @@ susceptible de les exposer à une procédure pénale ou disciplinaire.
 3 Il informe les personnes extérieures à l’administration fédérale, qui seront interro-
 
 gées, qu’elles sont libres de refuser de témoigner.
-Art. 27i
 
-Protection des données personnelles
-
-Tout service administratif appelé à communiquer des données personnelles à
-l’organe chargé de l’enquête doit s’assurer de lui-même que les exigences fixées
-dans la loi fédérale du 19 juin 1992 sur la protection des données31 sont remplies.
 30
 
 RS 172.021
@@ -1226,9 +1219,16 @@ RS 172.021
 17
 
 172.010.1
-Art. 27j
+Art. 27i
 
 Organisation de l’administration fédérale
+
+Protection des données personnelles
+
+Tout service administratif appelé à communiquer des données personnelles à
+l’organe chargé de l’enquête doit s’assurer de lui-même que les exigences fixées
+dans la loi fédérale du 19 juin 1992 sur la protection des données31 sont remplies.
+Art. 27j
 
 Résultats
 
@@ -1276,14 +1276,7 @@ compétent.
 
 Chancellerie fédérale désigne le département chargé du dossier et en informe les
 autres départements concernés.
-Art. 27m
 
-Approbation en l’absence de litige
-(art. 61b, al. 2, LOGA)
-
-En l’absence de litige, le département compétent donne son approbation dans les
-deux mois qui suivent la remise. Il communique son approbation au canton et à la
-Chancellerie fédérale.
 31
 32
 
@@ -1295,16 +1288,22 @@ Introduit par le ch. I de l’O du 5 avril 2006, en vigueur depuis le 1er juin 2
 
 Organisation du gouvernement et de l’administration – O
 
-Art. 27n
+Art. 27m
 
 172.010.1
+
+Approbation en l’absence de litige
+(art. 61b, al. 2, LOGA)
+
+En l’absence de litige, le département compétent donne son approbation dans les
+deux mois qui suivent la remise. Il communique son approbation au canton et à la
+Chancellerie fédérale.
+Art. 27n
 
 Approbation en cas de litige
 (art. 61b, al. 3, LOGA)
 
-1 Si le département arrive à la conclusion que l’acte législatif ne peut pas être ap-
-
-prouvé, ou qu’il ne peut l’être que sous réserve, parce qu’il n’est pas conforme au
+1 Si le département arrive à la conclusion que l’acte législatif ne peut pas être approuvé, ou qu’il ne peut l’être que sous réserve, parce qu’il n’est pas conforme au
 droit fédéral, il prend une décision provisoire dans les deux mois qui suivent la
 remise. Il transmet sa décision brièvement motivée au canton en lui fixant un délai
 pour faire part de ses observations.
@@ -1346,7 +1345,18 @@ Examen préalable des conventions passées entre les cantons
 
 Les cantons peuvent remettre à la Chancellerie fédérale, pour examen préalable, les
 conventions qu’ils passent entre eux.
+
+33
+
+Introduit par le ch. I de l’O du 5 avril 2006, en vigueur depuis le 1er juin 2006
+(RO 2006 1269).
+
+19
+
+172.010.1
 Art. 27q
+
+Organisation de l’administration fédérale
 
 Information des cantons tiers
 (art. 62, al. 1, LOGA)
@@ -1356,17 +1366,6 @@ Information des cantons tiers
 tiers) de la convention portée à sa connaissance; cette information est effectuée dans
 les 14 jours suivant la réception de la convention sous la forme d’une publication
 dans la Feuille fédérale.
-33
-
-Introduit par le ch. I de l’O du 5 avril 2006, en vigueur depuis le 1er juin 2006
-(RO 2006 1269).
-
-19
-
-172.010.1
-
-Organisation de l’administration fédérale
-
 2 Elle
 
 mentionne dans cette publication les cantons contractants, le titre de la
@@ -1414,6 +1413,12 @@ Réclamation devant l’Assemblée fédérale
 Si la contradiction avec le droit ou les intérêts de la Confédération subsiste, le département propose au Conseil fédéral d’élever une réclamation devant l’Assemblée
 fédérale contre la convention.
 
+20
+
+Organisation du gouvernement et de l’administration – O
+
+172.010.1
+
 Chapitre 4
 Section 1
 
@@ -1428,12 +1433,6 @@ et de la Chancellerie fédérale
 
 Le Conseil fédéral édicte une ordonnance sur l’organisation de chaque département
 et de la Chancellerie fédérale. Cette ordonnance règle notamment:
-20
-
-Organisation du gouvernement et de l’administration – O
-
-172.010.1
-
 a.
 
 les objectifs, les principes et les compétences décisionnelles du département
@@ -1473,10 +1472,7 @@ c.
 
 la délégation de signature;
 
-d.34
-
-le recours des groupements et des offices à des consultants externes.
-
+d.34 le recours des groupements et des offices à des consultants externes.
 2 Les
 
 départements responsables ou la Chancellerie fédérale peuvent arrêter un
@@ -1493,10 +1489,19 @@ Instructions et documents auxiliaires
 
 Chancellerie fédérale assurent le bon fonctionnement de l’administration au moyen
 d’instructions et de documents auxiliaires.
-2 Les instructions et les documents auxiliaires portent notamment sur:
 
 34
-35
+
+Introduite par le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
+(RO 2002 2827).
+
+21
+
+172.010.1
+
+Organisation de l’administration fédérale
+
+2 Les instructions et les documents auxiliaires portent notamment sur:
 
 a.
 
@@ -1517,16 +1522,6 @@ la préparation et l’établissement d’actes législatifs fédéraux;
 e.
 
 les principes de l’attribution des compétences décisionnelles au niveau adéquat;
-
-Introduite par le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
-(RO 2002 2827).
-Abrogée par le ch. I de l’O du 21 août 2002 (RO 2002 2827).
-
-21
-
-172.010.1
-
-Organisation de l’administration fédérale
 
 f.
 
@@ -1570,6 +1565,25 @@ Art. 31
 
 risations de procéder pour un Etat étranger à des actes qui relèvent des pouvoirs
 publics, prévues à l’art. 271, ch. 1, du code pénal38 (CP).
+
+35
+36
+37
+38
+
+22
+
+Abrogée par le ch. I de l’O du 21 août 2002 (RO 2002 2827).
+[RO 1991 1632, 1996 1651 art. 22. RO 2005 4103 art. 22]. Voir actuellement l’O du
+17 août 2005 sur la consultation (RS 172.061.1).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 19 déc. 2003, en vigueur depuis le
+1er fév. 2004 (RO 2004 433).
+RS 311.0
+
+Organisation du gouvernement et de l’administration – O
+
+172.010.1
+
 1bis Les autorisations selon l’art. 22 de l’arrêté fédéral du 21 décembre 1995 relatif à
 la coopération avec les tribunaux internationaux chargés de poursuivre les violations
 graves du droit international humanitaire39 sont octroyées par l’Office fédéral de la
@@ -1581,31 +1595,7 @@ au Conseil fédéral.
 
 et aux départements concernés.41
 
-36
-37
-38
-39
-40
-41
-
-22
-
-[RO 1991 1632, 1996 1651 art. 22. RO 2005 4103 art. 22]. Voir actuellement l’O du
-17 août 2005 sur la consultation (RS 172.061.1).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 19 déc. 2003, en vigueur depuis le
-1er fév. 2004 (RO 2004 433).
-RS 311.0
-RS 351.20
-Introduit par le ch. 2 de l’annexe à l’O du 19 déc. 2003, en vigueur depuis le 1er fév. 2004
-(RO 2004 433).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 19 déc. 2003, en vigueur depuis le
-1er fév. 2004 (RO 2004 433).
-
-Organisation du gouvernement et de l’administration – O
-
 Section 342
-
-172.010.1
 
 …
 
@@ -1637,6 +1627,27 @@ Art. 35
 2 Les art. 26 et 27 entrent en vigueur en même temps que l’ordonnance du 5 mai
 
 1999 sur l’organisation de la chancellerie fédérale45.
+39
+40
+41
+42
+43
+44
+
+RS 351.20
+Introduit par le ch. 2 de l’annexe à l’O du 19 déc. 2003, en vigueur depuis le 1er fév. 2004
+(RO 2004 433).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 19 déc. 2003, en vigueur depuis le
+1er fév. 2004 (RO 2004 433).
+Abrogée par le ch. I de l’O du 21 août 2002 (RO 2002 2827).
+Abrogée par le ch. I de l’O du 16 janv. 2008 (RO 2008 191).
+[RO 1971 1053]
+
+23
+
+172.010.1
+
+Organisation de l’administration fédérale
 
 Disposition transitoire de la modification du 26 novembre 200846
 1 Jusqu’au renouvellement intégral des commissions extraparlementaires en 2011,
@@ -1647,24 +1658,18 @@ ont instituées avant le 1er janvier 2009.
 
 l’art. 8f ne s’applique qu’aux membres des commissions nouvellement instituées
 
-42
-43
-44
 45
 46
 
-Abrogée par le ch. I de l’O du 21 août 2002 (RO 2002 2827).
-Abrogée par le ch. I de l’O du 16 janv. 2008 (RO 2008 191).
-[RO 1971 1053]
+24
+
 [RO 1999 1757, 2002 2827 ch. III, 2004 4521, 2007 349 4477 ch. IV 7. RO 2008 5153
 art. 11]. Cette ordonnance est entrée en vigueur le 1er juin 1999.
 RO 2008 5949
 
-23
-
 172.010.1
 
-Organisation de l’administration fédérale
+Organisation du gouvernement et de l’administration – O
 
 Annexe47
 (art. 6, al. 3)
@@ -1678,47 +1683,45 @@ Chanzlia federala:
 1. Unités de l’administration fédérale centrale:
 Aucune
 2. Unités de l’administration fédérale décentralisée:
-Préposé fédéral à la protection des données et à la transparence48
+Préposé fédéral à la protection des données et à la transparence
 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter
 Incaricato federale della protezione dei dati e della trasparenza
 Incumbensà federal per la protecziun da datas e per la transparenza
 
 47
 
-48
+Mise à jour selon l’art. 17 al. 4 de l’O du 14 juin 1999 sur l’organisation du DFE
+(RS 172.216.1), le ch. 2 de l’annexe à l’O du 6 déc. 1999 sur l’organisation du DETEC
+(RS 172.217.1), le ch. II 5 de l’annexe à l’O du 17 nov. 1999 sur l’organisation du DFJP
+(RS 172.213.1), l’art. 19 de l’O du 23 fév. 2000 sur la météorologie et la climatologie
+[RO 2000 1163], le ch. II de l’O du 28 juin 2000 (RO 2000 1849), l’art. 19 ch. 3 de l’O du
+28 juin 2000 sur l’organisation du DFI (RS 172.212.1), l’art. 13 de l’O du 25 oct. 2000
+sur la promotion de l’image de la Suisse à l’étranger (RS 194.11), le ch. II de l’O du
+4 déc. 2000 (RO 2001 265), l’art. 33 ch. 1 de l’O du 11 déc. 2000 sur l’organisation du
+DFF (RS 172.215.1), l’art. 13 ch. 1 de l’O du 28 sept. 2001 sur l’organisation de l’Institut
+suisse des produits pharmaceutiques (RS 812.216), le ch. II des O du 10 avril 2002
+(RO 2002 1155), du 21 août 2002 (RO 2002 2827), le ch. II 1 de l’O du 25 juin 2003
+(RO 2003 2122), l’annexe à l’O du 7 mars 2003 sur l’organisation du DDPS
+(RS 172.214.1), l’art. 2 de l’O du 19 déc. 2003 (RO 2004 301), le ch. II 1 de l’annexe à
+l’O du 19 nov. 2003 sur le domaine des EPF ( RS 414.110.3), le ch. II de l’O du 18 août
+2004 (RO 2004 4123), le ch. 7 de l’annexe à l’O du 3 nov. 2004 (RO 2004 4813), le ch. II
+1 de l’O du 10 déc. 2004 (RO 2004 5257), le ch. 2 de l’annexe à l’O du 27 avril 2005
+(RO 2005 2885), le ch. II 1 de l’O du 26 oct. 2005 (RO 2005 5441), le ch. III 1 de l’O du
+10 mars 2006 (RO 2006 1089), le ch. II 1 de l’O du 22 août 2007 (RO 2007 3967), de
+l’annexe à l’O du 22 août 2007 sur la surveillance de la révision (RS 221.302.3), le ch. 1
+de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers (RS 956.161), le
+ch. 4 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection fédérale de la sécurité nucléaire
+(RS 732.21), le ch. II des O du 12. déc. 2008 (RO 2008 6401 6405) l’art. 8 ch. 1 de l’O
+du 12 déc. 2008 sur la communication internationale (RS 194.11) et le ch. II de l'O du
+24 juin 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 3131).
+La désignation de certaines unités administratives a été adaptée en application de l’art. 16
+al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
-24
-
-Mise à jour selon l’art. 17 al. 4 de l’O du 14 juin 1999 sur l’organisation du DFE (RS
-172.216.1), le ch. 2 de l’annexe à l’O du 6 déc. 1999 sur l’organisation du DETEC (RS
-172.217.1), le ch. II 5 de l’annexe à l’O du 17 nov. 1999 sur l’organisation du DFJP (RS
-172.213.1), l’art. 19 de l’O du 23 fév. 2000 sur la météorologie et la climatologie [RO
-2000 1163], le ch. II de l’O du 28 juin 2000 (RO 2000 1849), l’art. 19 ch. 3 de l’O du 28
-juin 2000 sur l’organisation du DFI (RS 172.212.1), l’art. 13 de l’O du 25 oct. 2000 sur la
-promotion de l’image de la Suisse à l’étranger (RS 194.11), le ch. II de l’O du 4 déc. 2000
-(RO 2001 265), l’art. 33 ch. 1 de l’O du 11 déc. 2000 sur l’organisation du DFF (RS
-172.215.1), l’art. 13 ch. 1 de l’O du 28 sept. 2001 sur l’organisation de l’Institut suisse
-des produits pharmaceutiques (RS 812.216), le ch. II des O du 10 avril 2002 (RO 2002
-1155), du 21 août 2002 (RO 2002 2827), le ch. II 1 de l’O du 25 juin 2003 (RO 2003
-2122), l’annexe à l’O du 7 mars 2003 sur l’organisation du DDPS (RS 172.214.1), l’art. 2
-de l’O du 19 déc. 2003 (RO 2004 301), le ch. II 1 de l’annexe à l’O du 19 nov. 2003 sur le
-domaine des EPF ( RS 414.110.3), le ch. II de l’O du 18 août 2004 (RO 2004 4123), le ch.
-7 de l’annexe à l’O du 3 nov. 2004 (RO 2004 4813), le ch. II 1 de l’O du 10 déc. 2004
-(RO 2004 5257), le ch. 2 de l’annexe à l’O du 27 avril 2005 (RO 2005 2885), le ch. II 1
-de l’O du 26 oct. 2005 (RO 2005 5441), le ch. III 1 de l’O du 10 mars 2006 (RO 2006
-1089), le ch. II 1 de l’O du 22 août 2007 (RO 2007 3967), de l’annexe à l’O du 22 août
-2007 sur la surveillance de la révision (RS 221.302.3), le ch. 1 de l’annexe à l’O du 15
-oct. 2008 sur les audits des marchés financiers (RS 956.161), le ch. 4 de l’annexe à l’O du
-12 nov. 2008 sur l’Inspection fédérale de la sécurité nucléaire (RS 732.21), le ch. II des O
-du 12. déc. 2008 (RO 2008 6401 6405) et l’art. 8 ch. 1 de l’O du 12 déc. 2008 sur la
-communication internationale, en vigueur depuis le 1er janv. 2009 (RS 194.11).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
-
-Organisation du gouvernement et de l’administration – O
+25
 
 172.010.1
+
+Organisation de l’administration fédérale
 
 B. Départements:
 Die Departemente:
@@ -1744,33 +1747,23 @@ Direcziun politica
 Direction du droit international public
 Direktion für Völkerrecht
 Direzione del diritto internazionale pubblico
-Direcziun da dretg internaziunal public49
+Direcziun da dretg internaziunal public
 Direction du développement et de la coopération
 Direktion für Entwicklung und Zusammenarbeit
 Direzione dello sviluppo e della cooperazione
-Direcziun da svilup e da cooperaziun50
+Direcziun da svilup e da cooperaziun
 Direction des ressources et du réseau extérieur
 Direktion für Ressourcen und Aussennetz
 Direzione delle risorse e della rete esterna
-Direcziun da resursas e da la rait exteriura51
+Direcziun da resursas e da la rait exteriura
 2. Unités de l’administration fédérale décentralisée:
 Aucune
-49
-50
-51
 
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+26
 
-25
+Organisation du gouvernement et de l’administration – O
 
 172.010.1
-
-Organisation de l’administration fédérale
 
 Département fédéral de l’intérieur
 Eidgenössisches Departement des Innern
@@ -1789,10 +1782,10 @@ Office fédéral de la culture
 Bundesamt für Kultur
 Ufficio federale della cultura
 Uffizi federal da cultura
-Archives fédérales suisses52
+Archives fédérales suisses
 Schweizerisches Bundesarchiv
-Archivio federale svizzero53
-Archiv federal svizzer54
+Archivio federale svizzero
+Archiv federal svizzer
 Office fédéral de météorologie et de climatologie (MétéoSuisse)
 Bundesamt für Meteorologie und Klimatologie (MeteoSchweiz)
 Ufficio federale di meteorologia e climatologia (MeteoSvizzera)
@@ -1800,40 +1793,26 @@ Uffizi federal per meteorologia e climatologia (MeteoSvizra)
 Office fédéral de la santé publique
 Bundesamt für Gesundheit
 Ufficio federale della sanità pubblica
-Uffizi federal da sanadad publica55
+Uffizi federal da sanadad publica
 Office fédéral de la statistique
 Bundesamt für Statistik
 Ufficio federale di statistica
 Uffizi federal da statistica
-
-52
-53
-54
-55
-
-26
-
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-
-Organisation du gouvernement et de l’administration – O
-
-172.010.1
-
 Office fédéral des assurances sociales
-Bundesamt für Sozialversicherungen56
+Bundesamt für Sozialversicherungen
 Ufficio federale delle assicurazioni sociali
 Uffizi federal d’assicuranzas socialas
 Secrétariat d’Etat à l’éducation et à la recherche
 Staatssekretariat für Bildung und Forschung
 Segreteria di Stato per l’educazione e la ricerca
 Secretariat da stadi per furmaziun e perscrutaziun
+
+27
+
+172.010.1
+
+Organisation de l’administration fédérale
+
 2. Unités de l’administration fédérale décentralisée:
 En font notamment partie les unités suivantes:
 Domaine des écoles polytechniques fédérales
@@ -1843,11 +1822,11 @@ Sectur da las scolas politecnicas federalas
 Ecole polytechnique fédérale de Zurich (EPFZ)
 Eidgenössische Technische Hochschule Zürich
 Politecnico federale di Zurigo
-Scola politecnica federala da Turitg
+Scola politecnica federala Turitg
 Ecole polytechnique fédérale de Lausanne (EPFL)
 Eidgenössische Technische Hochschule Lausanne
 Politecnico federale di Losanna
-Scola politecnica federala da Losanna
+Scola politecnica federala Losanna
 Institut Paul Scherrer (IPS)
 Paul-Scherrer-Institut
 Istituto Paul Scherrer
@@ -1856,22 +1835,10 @@ Institut fédéral de recherches sur la forêt, la neige et le paysage (FNP)
 Eidgenössische Forschungsanstalt für Wald, Schnee und Landschaft
 Istituto federale di ricerca per la foresta, la neve e il paesaggio
 Institut federal per la perscrutaziun da guaud, naiv e cuntrada
-Laboratoire fédéral d’essai des matériaux et de recherches (LFEM)
+Laboratoire fédéral d’essai des matériaux et de recherche (LFEM)
 Eidgenössische Materialprüfunga- und Forschungsanstalt
 Laboratorio federale di prova dei materiali e di ricerca
 Institut federal da controlla da material e da perscrutaziun
-
-56
-
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-
-27
-
-172.010.1
-
-Organisation de l’administration fédérale
-
 Institut fédéral pour l’aménagement, l’épuration et la protection des eaux
 (IFAEPE)
 Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und
@@ -1885,6 +1852,12 @@ Swissmedic, Istituto svizzero per gli agenti terapeutici
 Swissmedic, Institut svizzer per products terapeutics
 Swissmedic, Swiss Agency for Therapeutic Products
 
+28
+
+Organisation du gouvernement et de l’administration – O
+
+172.010.1
+
 Département fédéral de justice et police
 Eidgenössisches Justiz-und Polizeidepartement
 Dipartimento federale di giustizia e polizia
@@ -1897,7 +1870,7 @@ Secretariat general
 Office fédéral de la justice
 Bundesamt für Justiz
 Ufficio federale di giustizia
-Uffizi federal da guistia
+Uffizi federal da giustia
 Office fédéral de la police
 Bundesamt für Polizei
 Ufficio federale di polizia
@@ -1910,13 +1883,6 @@ Office fédéral de métrologie (METAS)
 Bundesamt für Metrologie (METAS)
 Ufficio federale di metrologia (METAS)
 Uffizi federal da metrologia (METAS)
-
-28
-
-Organisation du gouvernement et de l’administration – O
-
-172.010.1
-
 2. Unités de l’administration fédérale décentralisée:
 En font notamment partie les unités suivantes:
 Autorité fédérale de surveillance en matière de révision (ASR)
@@ -1935,10 +1901,18 @@ Ministère public de la Confédération
 Bundesanwaltschaft
 Ministero pubblico della Confederazione
 Procura publica federala
-Service chargé de la surveillance de la correspondance par poste et télécommunication
+29
+
+172.010.1
+
+Organisation de l’administration fédérale
+
+Service chargé de la surveillance de la correspondance par poste et
+télécommunication
 Dienst für die Überwachung des Post- und Fernmeldeverkehrs
-Servizio di sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
-Servetsch da surveglianza de la correspundenza per posta e telecommunicaziun
+Servizio di sorveglianza della corrispondenza postale e del traffico delle
+telecomunicazioni
+Servetsch da surveglianza dal traffic da posta e da telecommunicaziun
 
 Département fédéral de la défense, de la protection de la population
 et des sports
@@ -1951,25 +1925,11 @@ Secrétariat général
 Generalsekretariat
 Segreteria generale
 Secretariat general
-Direction de la politique de sécurité57
-Direktion für Sicherheitspolitik
-Direzione della politica di sicurezza
-Direcziun da la politica da securezza
-57
-
-état-major
-
-29
-
-172.010.1
-
-Organisation de l’administration fédérale
-
-Direction du Service d’analyse et de prévention58
+Direction du Service d’analyse et de prévention48
 Direktion Dienst für Analyse und Prävention
 Direzione del Servizio di analisi e prevenzione
 Direcziun dal servetsch d’analisa e prevenziun
-Direction du renseignement stratégique59
+Direction du renseignement stratégique49
 Direktion Strategischer Nachrichtendienst
 Direzione del Servizio informazioni strategico
 Direcziun dal servetsch d’infurmaziun strategic
@@ -1981,10 +1941,23 @@ Groupement Défense
 Gruppe Verteidigung
 Aggruppamento Difesa
 Gruppa da defensiun
-Etat-major de planification de l’armée
-Planungsstab der Armee
-Stato maggiore di pianificazione dell’esercito
-Stab da planisaziun da l’armada
+Etat-major de l’armée
+Armeestab
+Stato maggiore dell’esercito
+Stab da l’armada
+
+48
+49
+
+30
+
+Fonction d’état-major
+Fonction d’état-major
+
+Organisation du gouvernement et de l’administration – O
+
+172.010.1
+
 Etat-major de conduite de l’armée
 Führungsstab der Armee
 Stato maggiore di condotta dell’esercito
@@ -1996,7 +1969,7 @@ Instrucziun superiura dal cader da l’armada
 Forces terrestres
 Heer
 Forze terrestri
-Truppas terrestras
+Forzas terrestras
 Forces aériennes
 Luftwaffe
 Forze aeree
@@ -2005,18 +1978,6 @@ Base logistique de l’armée
 Logistikbasis der Armee
 Base logistica dell’esercito
 Basa da logistica da l’armada
-58
-59
-
-30
-
-Fonction d’état-major
-Fonction d’état-major
-
-Organisation du gouvernement et de l’administration – O
-
-172.010.1
-
 Base d’aide au commandement
 Führungsunterstützungsbasis
 Base d’aiuto alla condotta
@@ -2037,6 +1998,13 @@ Office fédéral de la protection de la population
 Bundesamt für Bevölkerungsschutz
 Ufficio federale della protezione della popolazione
 Uffizi federal da protecziun da la populaziun
+
+31
+
+172.010.1
+
+Organisation de l’administration fédérale
+
 Office fédéral du sport
 Bundesamt für Sport
 Ufficio federale dello sport
@@ -2057,17 +2025,10 @@ Administration fédérale des finances
 Eidgenössische Finanzverwaltung
 Amministrazione federale delle finanze
 Administraziun federala da finanzas
-
-31
-
-172.010.1
-
-Organisation de l’administration fédérale
-
 Office fédéral du personnel
 Eidgenössisches Personalamt
 Ufficio federale del personale
-Uffizi federal dal persunal
+Uffizi federal da persunal
 Administration fédérale des contributions
 Eidgenössische Steuerverwaltung
 Amministrazione federale delle contribuzioni
@@ -2079,16 +2040,23 @@ Administraziun federala da duana
 Office fédéral de l’informatique et de la télécommunication
 Bundesamt für Informatik und Telekommunikation
 Ufficio federale dell’informatica e della telecomunicazione
-Uffizi federal da l’informatica e dalla telecommunicaziun
+Uffizi federal d’informatica e da telecommunicaziun
 Office fédéral des constructions et de la logistique
 Bundesamt für Bauten und Logistik
 Ufficio federale delle costruzioni e della logistica
 Uffizi federal per edifizis e logistica
+
+32
+
+Organisation du gouvernement et de l’administration – O
+
+172.010.1
+
 2. Unités de l’administration fédérale décentralisée:
 En font notamment partie les unités suivantes:
 Régie fédérale des alcools
 Eidgenössische Alkoholverwaltung
-Regia federale degli alcool
+Regìa federale degli alcool
 Administraziun federala d’alcohol
 Contrôle fédéral des finances
 Eidgenössische Finanzkontrolle
@@ -2103,12 +2071,6 @@ Pensionskasse des Bundes PUBLICA
 Cassa pensioni della Confederazione PUBLICA
 Cassa federala da pensiun PUBLICA
 
-32
-
-Organisation du gouvernement et de l’administration – O
-
-172.010.1
-
 Département fédéral de l’économie
 Eidgenössisches Volkswirtschaftsdepartement
 Dipartimento federale dell’economia
@@ -2121,15 +2083,22 @@ Secretariat general
 Surveillance des prix
 Preisüberwachung
 Sorveglianza dei prezzi
-Surveglianza da pretschs
+Surveglianza dals pretschs
 Secrétariat d’Etat à l’économie
 Staatssekretariat für Wirtschaft
-Segretariato di Stato dell’economia
+Segreteria di Stato dell’economia
 Secretariat da stadi per l’economia
 Office fédéral de la formation professionnelle et de la technologie
 Bundesamt für Berufsbildung und Technologie
 Ufficio federale della formazione professionale e della tecnologia
-Uffizi federal per la furmaziun professiunala e per la tecnologia
+Uffizi federal da furmaziun professiunala e da tecnologia
+
+33
+
+172.010.1
+
+Organisation de l’administration fédérale
+
 Office fédéral de l’agriculture
 Bundesamt für Landwirtschaft
 Ufficio federale dell’agricoltura
@@ -2137,7 +2106,7 @@ Uffizi federal d’agricultura
 Office vétérinaire fédéral
 Bundesamt für Veterinärwesen
 Ufficio federale di veterinaria
-Uffizi federal per veterinaria
+Uffizi federal veterinar
 Office fédéral pour l’approvisionnement économique du pays
 Bundesamt für wirtschaftliche Landesversorgung
 Ufficio federale per l’approvvigionamento economico del Paese
@@ -2151,12 +2120,7 @@ En fait notamment partie l’unité suivante:
 Commission de la concurrence
 Wettbewerbskommission
 Commissione della concorrenza
-Cummissiun da concurrenza
-33
-
-172.010.1
-
-Organisation de l’administration fédérale
+Cumissiun da concurrenza
 
 Département fédéral de l’environnement, des transports, de l’énergie
 et de la communication
@@ -2174,6 +2138,13 @@ Office fédéral des transports
 Bundesamt für Verkehr
 Ufficio federale dei trasporti
 Uffizi federal da traffic
+
+34
+
+Organisation du gouvernement et de l’administration – O
+
+172.010.1
+
 Office fédéral de l’aviation civile
 Bundesamt für Zivilluftfahrt
 Ufficio federale dell’aviazione civile
@@ -2198,13 +2169,6 @@ Office fédéral du développement territorial
 Bundesamt für Raumentwicklung
 Ufficio federale dello sviluppo territoriale
 Uffizi federal da svilup dal territori
-
-34
-
-Organisation du gouvernement et de l’administration – O
-
-172.010.1
-
 2. Unités de l’administration fédérale décentralisée:
 En font notamment partie les unités suivantes:
 Bureau d’enquête sur les accidents d’aviation et Bureau d’enquête sur les
@@ -2217,11 +2181,18 @@ Biro per examinar accidents d’aviun e biro per examinar accidents da viafier
 Autorité indépendante d’examen des plaintes en matière de radio-télévision
 Unabhängige Beschwerdeinstanz für Radio und Fernsehen
 Autorità indipendente di ricorso in materia radiotelevisiva
-Autoritad independenta da recurs en dumondas da radio e televisiun
+Autoritad independenta da recurs davart radio e televisiun
 Commission fédérale sur les accidents d’aviation
 Eidgenössische Flugunfallkommission
 Commissione federale sugli infortuni aeronautici
-Cumissiun federala davart accidents d’aviun
+Cumissiun federala per accidents d’aviatica
+
+35
+
+172.010.1
+
+Organisation de l’administration fédérale
+
 Commission fédérale de la communication
 Eidgenössische Kommunikationskommission
 Commissione federale delle comunicazioni
@@ -2229,16 +2200,10 @@ Cumissiun federala da communicaziun
 Commission d’arbitrage dans le domaine des chemins de fer
 Schiedskommission im Eisenbahnverkehr
 Commissione d’arbitrato in materia ferroviaria
-Cumissiun da cumpromiss per il traffic da viafier
+Cumissiun da cumpromiss concernent la viafier
 Inspection fédérale de la sécurité nucléaire
 Eidgenössisches Nuklearsicherheitsinspektorat
 Ispettorato federale della sicurezza nucleare
 Inspecturat federal per la segirezza nucleara
 
-35
-
-172.010.1
-
 36
-
-Organisation de l’administration fédérale
