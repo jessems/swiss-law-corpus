@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.151"
 title: "Verordnung über die Gebühren in den Bereichen Gesundheit, Soziales und Zivilschutz"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/751/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/752/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/195"
 format: "pdf"
 ---
@@ -634,7 +634,7 @@ Fr.
 f) Hausgeflügel, Hauskaninchen je Tier
 Fr.
 0.08
-g) Zuchtschalenwild je Tier
+g) 1) Gehegewild je Tier
 Fr.
 5.60
 1
@@ -670,7 +670,7 @@ i) Trichinenuntersuchung bei Schlachttieren
 Fr. 15.––
 4
 Die Gebühren für die Schlachttier- und Fleischuntersuchung in Betrieben mit geringer Kapazität durch tierärztliche Fleischkontrolleurinnen und
-Fleischkontrolleure betragen: 1)
+Fleischkontrolleure betragen: 2)
 a) Grundtaxe je Gang
 Fr. 20.––
 b) Grossvieh (Rinder älter als 6 Monate, Pferde) je Tier
@@ -687,7 +687,7 @@ Fr.
 f) Hausgeflügel, Hauskaninchen je Tier
 Fr.
 0.08
-g) Zuchtschalenwild je Tier
+g) 3) Gehegewild je Tier
 Fr.
 8.––
 h) Federwild, Hasen, anderes Wild nach
@@ -697,36 +697,43 @@ i) Trichinenuntersuchung bei Schlachttieren
 Fr. 15.––
 5
 Die Gebühren für die Schlachttieruntersuchung im Herkunftsbestand
-durch tierärztliche Fleischkontrolleurinnen und Fleischkontrolleure richten sich nach Aufwand und betragen Fr. 150.– pro Stunde. 2)
+durch tierärztliche Fleischkontrolleurinnen und Fleischkontrolleure betragen: 4)
+a) Grundtaxe je Gang
+Fr. 30.––
+b) Schweine je Tier
+Fr.
+1.50
+c) Hausgeflügel, Hauskaninchen je Tier
+Fr.
+0.01
+d) Gehegewild je Tier
+Fr.
+0.75
 6
 Bei Schlachttier- und Fleischuntersuchungen ausserhalb der ordentlichen
-Arbeitszeiten (zwischen 20.00 bis 07.00 Uhr sowie an Sonn- und Feiertagen) wird zusätzlich eine Pauschalgebühr von Fr. 50.– erhoben. 3)
+Arbeitszeiten (zwischen 20.00 bis 06.00 Uhr sowie an Sonn- und Feiertagen) wird zusätzlich eine Pauschalgebühr von Fr. 50.– erhoben. 5)
 7
 Die Gebühren für die Schlachttier- und Fleischuntersuchung, die ausserhalb der vereinbarten Termine stattfinden, richten sich nach Aufwand und
-betragen Fr. 150.– pro Stunde. 4)
-§ 11a 5)
-1
-Die Gebühren für Dienstleistungen zum Vollzug der Verordnung über Vollzug der
-die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV) vom Tierseuchengesetzgebung
-18. April 2007 6) betragen nach Massgabe des Zeitaufwandes Fr. 150.– pro
-Stunde.
+betragen Fr. 150.– pro Stunde. 6)
 
-1) Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. September 2007
+1) Fassung gemäss Verordnung vom 25. März 2009, in Kraft seit 1. Juli 2009
 
-(AGS 2007 S. 129).
+(AGS 2009 S. 135).
 2) Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. September 2007
 
 (AGS 2007 S. 129).
-3) Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. September 2007
+3) Fassung gemäss Verordnung vom 25. März 2009, in Kraft seit 1. Juli 2009
+
+(AGS 2009 S. 135).
+4) Fassung gemäss Verordnung vom 25. März 2009, in Kraft seit 1. Juli 2009
+
+(AGS 2009 S. 135).
+5) Fassung gemäss Verordnung vom 25. März 2009, in Kraft seit 1. Juli 2009
+
+(AGS 2009 S. 135).
+6) Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. September 2007
 
 (AGS 2007 S. 129).
-4) Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. September 2007
-
-(AGS 2007 S. 129).
-5) Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. September 2007
-
-(AGS 2007 S. 129).
-6) SR 916.443.10
 
 11
 
@@ -734,11 +741,22 @@ Stunde.
 
 Gebühren im Gesundheits- und Zivilschutzwesen
 
+Vollzug der
+Tierseuchengesetzgebung
+
+1
+
+§ 11a 1)
+Die Gebühren für Dienstleistungen zum Vollzug der Verordnung über
+die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV) vom
+18. April 2007 2) betragen nach Massgabe des Zeitaufwandes Fr. 150.– pro
+Stunde.
+2
 Die Gebühr für die Erstellung einer Ausfuhrbescheinigung beträgt Fr.
 80.–.
 3
 Die Gebühren für Dienstleistungen und Massnahmen beim Vollzug der
-Tierseuchenverordnung (TSV) vom 27. Juni 1995 betragen 1):
+Tierseuchenverordnung (TSV) vom 27. Juni 1995 betragen 3):
 a) Bewilligung gemäss Art. 27 Abs. 1 TSV
 Fr. 50.– bis Fr. 100.–
 b) Ausfuhrkontrollen für Märkte,
@@ -765,33 +783,24 @@ Fr. 200.– bis Fr. 500.–
 h) weitere Kontrollen im Vollzugsbereich
 der TSV, die zu Beanstandungen führen
 Fr. 50.– bis Fr. 1'500.–
-2)
-i) Aufwendungen der tierseuchenpolizeilichen Organe
+i) 4) Aufwendungen der tierseuchenpolizeilichen Organe
 als Folge der Unterlassung der Mitwirkungspflicht
 gemäss Art. 59 Abs. 2 TSV nach Massgabe
 des verursachten Zeitaufwands
 Fr. 50.– bis Fr. 3'000.–.
-2
 
-Projektgenehmigungen
-Schwimmbäder
+1) Eingefügt durch Verordnung vom 4. Juli 2007, in Kraft seit 1. September 2007
 
-§ 12 3)
-Die Gebühren für Projektgenehmigungen gemäss den Bestimmungen der
-Verordnung über die öffentlichen Bäder (Bäderverordnung, BäV) vom
-21. März 2001 4) betragen Fr. 200.– bis Fr. 800.–.
-
-1) Fassung
+(AGS 2007 S. 129).
+2) SR 916.443.10
+3) Fassung
 
 des Einleitungssatzes gemäss Ziff. II. der Verordnung über die
 Bekämpfung der Bovinen Virus-Diarrhoe (Verordnung BVD) vom
 19. Dezember 2007, in Kraft seit 1. März 2008 (AGS 2008 S. 15).
-2) Eingefügt durch Ziff. II. der Verordnung über die Bekämpfung der Bovinen
+4) Eingefügt durch Ziff. II. der Verordnung über die Bekämpfung der Bovinen
 Virus-Diarrhoe (Verordnung BVD) vom 19. Dezember 2007, in Kraft seit 1.
 März 2008 (AGS 2008 S. 15).
-3) Fassung gemäss Verordnung vom 4. Juli 2007, in Kraft seit 1. September 2007
-(AGS 2007 S. 129).
-4) SAR 325.211
 
 12
 
@@ -799,8 +808,11 @@ Gebühren im Gesundheits- und Zivilschutzwesen
 
 301.151
 
-§ 13 1)
-1
+§ 12 1)
+Die Gebühren für Projektgenehmigungen gemäss den Bestimmungen der ProjektVerordnung über die öffentlichen Bäder (Bäderverordnung, BäV) vom genehmigungen
+Schwimmbäder
+21. März 2001 2) betragen Fr. 200.– bis Fr. 800.–.
+§ 13 3)
 Für die Prüfung und Genehmigung von Schutzraumprojekten durch die ProjektAbteilung Militär und Bevölkerungsschutz wird eine nach der Grösse des genehmigungen
 Zivilschutz
 Bauprojekts abgestufte Gebühr erhoben.
@@ -827,24 +839,41 @@ inklusive Nachkontrolle, richten sich nach Aufwand und betragen
 Fr. 200.– bis Fr. 2'500.–.
 4
 Die Gebühr für den Entscheid der Abteilung Militär und Bevölkerungsschutz über die Befreiung vom Schutzraumbau sowie für die Neubeurteilung aufgrund von Projektänderungen beträgt pro Baugesuch Fr. 225.–.
-§ 13a 2)
+1
+
+§ 13a 4)
 § 14
 Bei Rückzug eines Bewilligungsgesuches kann auf die Erhebung einer Verzicht auf
 Gebühren
 Gebühr verzichtet werden.
-§ 15
-1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Inkrafttreten
-am 1. August 1991 in Kraft.
-2
-Die Verordnung über die Gebühren auf dem Gebiete des Gesundheitswesens vom 17. März 1975 3) ist aufgehoben.
 
 1) Fassung gemäss Verordnung vom 4. Juli 2007, in Kraft seit 1. September 2007
 
 (AGS 2007 S. 129).
-2) Aufgehoben durch Verordnung vom 4. Juli 2007, in Kraft seit 1. September
+2) SAR 325.211
+3) Fassung gemäss Verordnung vom 4. Juli 2007, in Kraft seit 1. September 2007
+
+(AGS 2007 S. 129).
+4) Aufgehoben durch Verordnung vom 4. Juli 2007, in Kraft seit 1. September
 
 2007 (AGS 2007 S. 129).
-3) AGS Bd. 9 S. 82; Bd. 13 S. 321
 
 13
+
+301.151
+
+Gebühren im Gesundheits- und Zivilschutzwesen
+
+Inkrafttreten
+
+1
+
+§ 15
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
+am 1. August 1991 in Kraft.
+2
+Die Verordnung über die Gebühren auf dem Gebiete des Gesundheitswesens vom 17. März 1975 1) ist aufgehoben.
+
+1) AGS Bd. 9 S. 82; Bd. 13 S. 321
+
+14
