@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.630"
 title: "Verordnung betreffend Fernwärmetarife"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/12164/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/12165/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3063"
 format: "pdf"
 ---
@@ -37,13 +37,14 @@ der Netzbelastung der angeschlossenen Apparate richtet.
 
 1.2.1.
 
-Einheitspreis . . . . . . . . . . . . . . . . . . . . . . . . . 9,65 Rp./kWh
-zuzüglich der jeweils geltenden CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO2-Emissionen vom 8. Oktober 1999.
+Einheitspreis . . . . . . . . . . . . . . . . . . . . . . . 7.00 Rp./kWh
+zuzüglich der jeweils geltenden CO2-Abgabe gemäss Bundesgesetz über die Reduktion der CO2-Emissionen vom 8. Oktober
+1999.
 
 1.2.2.
 
-Grundpreis . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 15.–/kW/Jahr
-im Minimum . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 180.–/Jahr
+Grundpreis . . . . . . . . . . . . . . . . . . . . . . . . CHF 15.–/kW/Jahr
+im Minimum . . . . . . . . . . . . . . . . . . . . . . . CHF 180.–/Jahr
 
 1.3.
 
@@ -63,10 +64,10 @@ Zusätzlich sind Akontozahlungen zu leisten.
 SG 772.300.
 § 1: Ziff. 1.2, 1.3.1 und 1.3.2 in der Fassung des RRB vom 13. 2. 1996 (wirksam
 seit 1. 1. 1996, publiziert am 24. 2. 1996). Abschn. II enthält folgende Übergangsbestimmung: Für die Aufteilung des Verbrauchs vor und nach dem Zeitpunkt der Tarifänderung wird ein gleichmässiger Verbrauch vorausgesetzt.
-Ziff. 1.2.1 in der Fassung des RRB vom 16. 12. 2008 (wirksam seit 1. 1. 2009).
+Ziff. 1.2.1 in der Fassung des RRB vom 30. 6. 2009 (wirksam seit 1. 7. 2009, publiziert am 4. 7. 2009).
 
 1
-1. 1. 2009 81
+1. 7. 2009 82
 
 772.630
 
