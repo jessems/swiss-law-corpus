@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "251.100"
 title: "Gesetz über die Strafrechtspflege"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/403/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/405/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/85"
 format: "pdf"
 ---
@@ -40,8 +40,9 @@ lizei ausgeübt.
 Die Gemeindepolizei unterstützt die kantonalen Amtsstellen bei deren
 gerichtspolizeilichen Obliegenheiten. Sie nimmt unter der Leitung der
 
-AGS Bd. 4 S. 642
-1) Fassung gemäss Ziff. 1. des Gesetzes über die Umsetzung der neuen
+1) Fassung
+
+gemäss Ziff. 1. des Gesetzes über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 18. März 2008,
 in Kraft seit 1. Januar 2009 (AGS 2008 S. 397).
 2) Aufgehoben durch § 64 Abs. 2 des Gesetzes über die Gewährleistung der
@@ -344,7 +345,7 @@ angefochten werden, dessen Entscheid endgültig ist.
 1
 Das Jugendgericht ist zuständig für:
 a) 5) den Entscheid über die Unterbringung gemäss Art. 15 JStG,
-b) 1) …
+b) … 1)
 
 3. Das Jugendgericht
 a) Zuständigkeit
@@ -375,7 +376,7 @@ c) 2) die Bestrafung mit Freiheitsentzug von mehr als drei Monaten
 gemäss Art. 25 Abs. 1 und 2 JStG,
 d) die Beurteilung von Einsprachen gegen im Strafbefehlsverfahren
 erlassene Entscheide der Jugendanwaltschaft,
-e) 3) …
+e) … 3)
 f) 4) die endgültige Beurteilung von Beschwerden gegen Beschlüsse und
 Urteile der Schulpflegen,
 g) 5) Strafbefreiung gemäss Art. 21 Abs. 1 und 2 JStG.
@@ -1765,6 +1766,10 @@ e) Entscheid
 über Verfall und
 Freigabe
 
+5. Ersatzmassnahmen
+
+6. Freies Geleite
+
 Strafprozessordnung
 
 § 80
@@ -1791,32 +1796,25 @@ Kosten verwendet werden.
 Über die Freigabe oder den Verfall, die Verwendung und die allfällige
 Rückerstattung der Sicherheit entscheidet die Behörde, bei der die Strafsache hängig ist oder zuletzt hängig war.
 § 83
-Lässt sich der Zweck der Verhaftung durch eine mildere Massnahme,
-wie Schriftensperre, regelmässige persönliche Meldung bei einer Amtsstelle, Nichtverlassen eines bestimmten Ortes, erreichen, so ist diese
-Massnahme zu verfügen.
+Lässt sich der Zweck der Verhaftung durch eine mildere Massnahme wie
+Schriftensperre, regelmässige persönliche Meldung bei einer Amtsstelle,
+Nichtverlassen eines bestimmten Ortes oder therapeutische Begleitung
+erreichen, so ist diese Massnahme zu verfügen. 1)
 2
 Die Ersatzmassnahme kann mit Sicherheitsleistung verbunden werden.
-
-5. Ersatzmassnahmen
-
 1
 
-6. Freies Geleite
-
-1
-
-§ 84 1)
+§ 84 2)
 Der Untersuchungsrichter, die Staatsanwaltschaft oder das Gericht, bei
 welchem die Strafsache hängig ist, kann einem landesabwesenden
-Beschuldigten oder Zeugen unter bestimmten Bedingungen freies Geleit
-zusichern. 2)
-1) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
+1
+
+1) Fassung gemäss Ziff. 3. des Gesetzes über die Massnahmen gegen häusliche
+
+Gewalt vom 8. Januar 2008, in Kraft seit 1. Juli 2009 (AGS 2009 S. 101).
+2) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
 
 (AGS Bd. 9 S. 489).
-gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
-(AGS 2002 S. 355).
-
-2) Fassung
 
 34
 
@@ -1824,11 +1822,13 @@ Strafprozessordnung
 
 251.100
 
-Das freie Geleit erlischt, wenn der Vorgeladene die gestellten Bedingungen nicht einhält.
+Beschuldigten oder Zeugen unter bestimmten Bedingungen freies Geleit
+zusichern. 1)
 2
+Das freie Geleit erlischt, wenn der Vorgeladene die gestellten Bedingungen nicht einhält.
 
 K. Beschlagnahme, Durchsuchung und andere Zwangsmittel
-§ 85 1)
+§ 85 2)
 1
 Gegenstände, die als Beweismittel von Bedeutung sein können, deren 1. BeschlagEinziehung oder Verfall an den Staat in Frage kommt oder die sich nahme
 a) Vorausjemand durch strafbare Handlung angeeignet hat, sind mit Beschlag zu setzungen
@@ -1855,9 +1855,11 @@ bekannt ist und der Wert der Gegenstände es rechtfertigt, erfolgt eine
 Ist der Anspruch auf einen zurückzugebenden Gegenstand streitig, so
 trifft die Untersuchungsbehörde oder das Gericht die gut scheinende Verfügung und setzt dem abgewiesenen Ansprecher eine Frist zur zivilrechtlichen Klage an. Benützt er diese Frist nicht, so wird der Gegenstand dem
 durch die Verfügung bezeichneten Ansprecher ausgehändigt.
+1) Fassung
 
-1) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
-
+gemäss Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003
+(AGS 2002 S. 355).
+2) Fassung gemäss Gesetz vom 24. Januar 1977, in Kraft seit 31. Dezember 1977
 (AGS Bd. 9 S. 489).
 
 35
