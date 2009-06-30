@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.2"
 title: "Gesetz über die Agglomerationen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/20117/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/20119/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4627"
 format: "pdf"
 ---
@@ -72,10 +72,10 @@ fraction de 5000 habitants donne droit à un délégué supplémentaire.
 membres. Le ou les autres délégués éventuels sont élus par l’assemblée
 communale ou le conseil général au scrutin de liste (art. 19 et 46 de la loi
 sur les communes, LCo).
-3 Le mandat des délégués est limité à la période administrative
-communale ; si les travaux se poursuivent au-delà d’une période
-administrative, leur mandat doit être renouvelé. Les délégués restent en
-fonction jusqu’à l’entrée en fonction de leurs successeurs.
+3 Le mandat des délégués est limité à la législature communale ; si les
+travaux se poursuivent au-delà d’une législature, leur mandat doit être
+renouvelé. Les délégués restent en fonction jusqu’à l’entrée en fonction de
+leurs successeurs.
 Art. 5
 b) Organisation
 préfet préside l’assemblée constitutive. Si plusieurs districts sont
@@ -186,6 +186,7 @@ prendre des décisions envers les membres de son personnel et les
 administrés.
 2 Les décisions prises par les organes de l’agglomération dans le cadre de
 leurs attributions légales ou statutaires obligent les communes membres.
+
 4
 
 Agglomérations – L
@@ -255,10 +256,10 @@ b) Election
 
 conseillers d’agglomération.
 2 Les conseillers d’agglomération sont élus par l’assemblée communale ou
-le conseil général au scrutin de liste (art. 19 et 46 LCo), pour la période
-administrative ou le reste de celle-ci. Toutefois, les statuts peuvent prévoir
-l’élection populaire ; les règles de la loi sur l’exercice des droits politiques
-relatives à l’élection au conseil général sont applicables par analogie.
+le conseil général au scrutin de liste (art. 19 et 46 LCo), pour la législature
+ou le reste de celle-ci. Toutefois, les statuts peuvent prévoir l’élection
+populaire ; les règles de la loi sur l’exercice des droits politiques relatives à
+l’élection au conseil général sont applicables par analogie.
 3 Les fonctionnaires et les employés de l’agglomération ne sont pas
 éligibles.
 Art. 21
@@ -314,7 +315,7 @@ a) Composition
 Art. 23
 b) Election
 1 Le comité d’agglomération est élu par le conseil d’agglomération pour la
-période administrative ou pour le reste de celle-ci.
+législature ou pour le reste de celle-ci.
 2 Toutefois, les statuts peuvent prévoir l’élection populaire ; à défaut
 d’indication, celle-ci a lieu selon le mode de scrutin majoritaire, à moins
 que l’application du mode de scrutin proportionnel ne soit demandée par
@@ -344,8 +345,8 @@ les statuts à un autre organe.
 Art. 25
 Commission financière
 1 La commission financière est composée d’au moins cinq membres élus
-par le conseil d’agglomération, parmi ses membres, pour la période
-administrative ou le reste de celle-ci.
+par le conseil d’agglomération, parmi ses membres, pour la législature ou
+le reste de celle-ci.
 2 La commission désigne son président et son secrétaire. Pour le reste, elle
 s’organise librement.
 Art. 25a Organe de révision
@@ -418,7 +419,6 @@ la majorité des citoyens votants. L’article 110 de la loi sur les communes
 s’applique par analogie. Dans l’application de l’article 110 de la loi sur les
 communes, le Conseil d’Etat tient dûment compte des collaborations
 intercommunales et des associations de communes existantes.
-
 Art. 30
 Referendum facultatif
 Le dixième des citoyens actifs de l’agglomération ou les conseils

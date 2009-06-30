@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.2"
 title: "Gesetz über die Agglomerationen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/20117/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/20119/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4627"
 format: "pdf"
 ---
@@ -75,16 +75,20 @@ zwei Vertreter. Den Gemeinden mit über 1000 Einwohnern steht für je
 Der oder die übrigen Vertreter werden von der Gemeindeversammlung
 oder vom Generalrat durch Listenwahl gewählt (Art. 19 und 46 des
 Gesetzes über die Gemeinden, GG).
-3 Das Mandat der Vertreter beschränkt sich auf eine Amtsperiode der
-Gemeinde. Wenn die Arbeiten länger als eine Amtsperiode dauern, muss
-ihr Mandat erneuert werden. Die Vertreter bleiben bis zum Amtsantritt
-ihrer Nachfolger im Amt.
+3 Das Mandat der Vertreter beschränkt sich auf eine Legislaturperiode der
+Gemeinde. Wenn die Arbeiten länger als eine Legislaturperiode dauern,
+muss ihr Mandat erneuert werden. Die Vertreter bleiben bis zum
+Amtsantritt ihrer Nachfolger im Amt.
 Art. 5
+
 b) Organisation
+
 1 Der Oberamtmann führt den Vorsitz der konstituierenden Versammlung.
+
 Sind mehrere Bezirke betroffen, so ist der Oberamtmann des Bezirks
 zuständig, dem die meisten der im provisorischen Perimeter der
 Agglomeration gelegenen Gemeinden angehören. Der oder die anderen
+
 2
 
 Agglomerationen – G
@@ -230,6 +234,7 @@ c) weitere Änderungen der Statuten, sofern ein Referendum zustande
 kommt;
 d) die allgemeinverbindlichen Reglemente, sofern ein Referendum
 zustande kommt;
+
 5
 
 Agglomerationen – G
@@ -261,7 +266,7 @@ Die Gemeinden bilden die Wahlkreise für die Wahl der
 Agglomerationsräte.
 2 Die Agglomerationsräte werden von der Gemeindeversammlung oder
 vom Generalrat durch Listenwahl (Art. 19 und 46 GG) für die
-Amtsperiode oder deren Rest gewählt. Die Statuten können jedoch die
+Legislaturperiode oder deren Rest gewählt. Die Statuten können jedoch die
 Volkswahl vorsehen; die Bestimmungen des Gesetzes über die Ausübung
 der politischen Rechte in Bezug auf die Wahl des Generalrates gelten
 sinngemäss .
@@ -317,7 +322,7 @@ zusammen.
 Art. 23
 b) Wahl
 1 Der Agglomerationsvorstand wird vom Agglomerationsrat für eine
-Amtsperiode oder deren Rest gewählt.
+Legislaturperiode oder deren Rest gewählt.
 2 Die Statuten können jedoch die Volkswahl vorsehen; ist nichts anderes
 vorgesehen, so findet diese nach dem Majorzsystem statt, sofern nicht
 7
@@ -356,8 +361,8 @@ nicht einem anderen Organ übertragen.
 Art. 25
 Finanzkommission
 1 Die Finanzkommission setzt sich aus mindestens fünf Mitgliedern
-zusammen, die vom Agglomerationsrat für eine Amtsperiode oder deren
-Rest aus seiner Mitte gewählt werden.
+zusammen, die vom Agglomerationsrat für eine Legislaturperiode oder
+deren Rest aus seiner Mitte gewählt werden.
 2 Die Kommission wählt ihren Präsidenten und ihren Sekretär. Sie
 organisiert sich selbst.
 Art. 25a Revisionsstelle
@@ -370,6 +375,7 @@ Obligatorischer Inhalt
 Die Statuten bestimmen:
 a) den Namen und den Sitz der Agglomeration;
 b) die Mitgliedgemeinden;
+
 8
 
 Agglomerationen – G
