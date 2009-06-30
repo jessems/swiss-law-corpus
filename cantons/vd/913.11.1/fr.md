@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "913.11.1"
 title: "RÈGLEMENT d'application de la loi du 29 novembre 1961 sur les améliorations foncières"
 lang: "fr"
-version: "2006-10-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/26a31713-a07f-4ca0-b2c1-465644c4d69b/html"
+version: "2009-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2cdfb6b2-3253-4286-b061-56e04d655db6/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22710"
 format: "portal-html"
 ---
@@ -47,15 +47,17 @@ arrête
 
 ###### Art. 2c c) Consultation publique[^5]
 
-<sup>1</sup> La consultation publique est organisée par le service. Le résultat de cette consultation sert de base au préavis que le service élabore à l'intention des initiateurs.
+<sup>1</sup> Sous réserve de l'article 85g, la consultation publique est organisée par le service.
 
-###### Art. 3 Signature de la commission de classification[^6]
+###### Art. 3 Commission de classification[^6]
 
 <sup>1</sup> Le président, à défaut le vice-président, et le secrétaire engagent la commission de classification par leur signature collective.
 
+<sup>2</sup> L'âge limite pour exercer l'activité de commissaire est fixé en principe à 70 ans.
+
 ###### Art. 4 Organisation des enquêtes[^7]
 
-<sup>1</sup> Les enquêtes incombant aux syndicats d'améliorations foncières en vertu de l'article 63 LAF[^1] sont organisées par le service après examen des dossiers.
+<sup>1</sup> Les enquêtes incombant aux syndicats d'améliorations foncières en vertu des articles 63 et 85p LAF[^1] sont organisées par le service après examen des dossiers.
 
 <sup>2</sup> La mise à l'enquête de l'avant-projet des travaux est précédée d'une consultation des services de l'Etat, organisée par le service.
 
@@ -106,12 +108,13 @@ arrête
 
 ###### Art. 9 Acte authentique lors de mutations de la propriété[^11]
 
-<sup>1</sup> Le notaire précise dans l'acte que, sous réserve du sort des versements anticipés, le ou les acquéreurs reprennent dans le syndicat les droits et obligations du vendeur, à savoir :
+<sup>1</sup> Le notaire précise dans l'acte que, sous réserve du sort des versements anticipés, l'acquéreur reprend dans le syndicat les droits et obligations du vendeur, notamment que l'acquéreur :
 
-- que l'acquéreur est responsable du paiement des frais du syndicat tant que l'enquête sur la répartition des frais n'est pas liquidée ;
-- que les soultes complémentaires, résultant des mutations provoquées par l'exécution des travaux, sont calculées à la valeur d'estimation d'enquête.
+- est bénéficiaire ou responsable du paiement de la soulte résultant du nouvel état de propriété ;
+- est responsable du paiement des frais du syndicat ;
+- est bénéficiaire ou responsable du paiement des soultes complémentaires, résultant des mutations provoquées par l'exécution des travaux, celles-ci étant calculées à la valeur d'estimation d'enquête.
 
-<sup>2</sup> Lorsque la mutation porte sur un chapitre cadastral entier, l'acte précise si les versements anticipés doivent être remboursés au vendeur ou portés au compte de l'acquéreur. Sur la base d'une pièce justificative remise par les parties au caissier du syndicat, celui-ci rembourse les versements anticipés au vendeur ou les transfère sur le compte de l'acquéreur.
+<sup>2</sup> En cas de mutation, sur la base d'une pièce justificative remise par les parties au caissier du syndicat, celui-ci rembourse les versements anticipés au vendeur ou les transfère sur le compte de l'acquéreur.
 
 ###### Art. 10 Mutations avant le transfert de propriété (remaniement parcellaire)[^12]
 
@@ -488,13 +491,13 @@ arrête
 [^2]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 2; entrée en vigueur au 01.10.2006)
 [^3]: Historique: Modif. 3 du 01.12.1999 (Introduction Art. 2a; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Art. 2a; entrée en vigueur au 01.10.2006)
 [^4]: Historique: Modif. 3 du 01.12.1999 (Introduction Art. 2b; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Art. 2b; entrée en vigueur au 01.10.2006)
-[^5]: Historique: Modif. 3 du 01.12.1999 (Introduction Art. 2c; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Art. 2c; entrée en vigueur au 01.10.2006) / Modif. 5 du 01.07.2009 (Modification Al. 1; entrée en vigueur au 01.07.2009; Introduction Art. 3, Al. 2; entrée en vigueur au 01.07.2009) / Modif. 6 du 16.06.2010 (Modification Art. 2c; entrée en vigueur au 25.06.2010; Introduction Art. 59a; entrée en vigueur au 25.06.2010)
+[^5]: Historique: Modif. 3 du 01.12.1999 (Introduction Art. 2c; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Art. 2c; entrée en vigueur au 01.10.2006) / Modif. 5 du 01.07.2009 (Modification Al. 1; entrée en vigueur au 01.07.2009) / Modif. 6 du 16.06.2010 (Modification Art. 2c; entrée en vigueur au 25.06.2010; Introduction Art. 59a; entrée en vigueur au 25.06.2010)
 [^6]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 3; entrée en vigueur au 01.10.2006) / Modif. 5 du 01.07.2009 (Modification Al. t; entrée en vigueur au 01.07.2009; Introduction Al. 2; entrée en vigueur au 01.07.2009)
-[^7]: Historique: Modif. 2 du 29.01.1993 (Modification Al. 2; entrée en vigueur au 29.01.1993; Introduction Al. 6; entrée en vigueur au 29.01.1993) / Modif. 4 du 09.08.2006 (Modification Art. 4; entrée en vigueur au 01.10.2006) / Modif. 5 du 01.07.2009 (Introduction Art. 3, Al. 2; entrée en vigueur au 01.07.2009; Modification Al. 1; entrée en vigueur au 01.07.2009)
+[^7]: Historique: Modif. 2 du 29.01.1993 (Modification Al. 2; entrée en vigueur au 29.01.1993; Introduction Al. 6; entrée en vigueur au 29.01.1993) / Modif. 4 du 09.08.2006 (Modification Art. 4; entrée en vigueur au 01.10.2006) / Modif. 5 du 01.07.2009 (Modification Al. 1; entrée en vigueur au 01.07.2009)
 [^8]: Historique: Modif. 1 du 06.12.1991 (Modification Al. 3; entrée en vigueur au 06.12.1991; Introduction Al. 7; entrée en vigueur au 06.12.1991) / Modif. 3 du 01.12.1999 (Modification Al. 1,7; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Al. 1-4,6; entrée en vigueur au 01.10.2006)
 [^9]: Ordonnance du 19.10.1988 relative à l’étude de l’impact sur l’environnement (RS 814.011)
 [^10]: Historique: Modif. 1 du 06.12.1991 (Introduction Al. 5; entrée en vigueur au 06.12.1991) / Modif. 2 du 29.01.1993 (Modification Al. 1,4; entrée en vigueur au 29.01.1993) / Modif. 3 du 01.12.1999 (Introduction Al. 1bis; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Al. 1,3,4,7; entrée en vigueur au 01.10.2006) / Modif. 6 du 16.06.2010 (Modification Al. 3; entrée en vigueur au 25.06.2010; Introduction Art. 59a; entrée en vigueur au 25.06.2010)
-[^11]: Historique: Modif. 1 du 06.12.1991 (Modification Art. 9; entrée en vigueur au 06.12.1991) / Modif. 5 du 01.07.2009 (Introduction Art. 3, Al. 2; entrée en vigueur au 01.07.2009; Modification Art. 9; entrée en vigueur au 01.07.2009)
+[^11]: Historique: Modif. 1 du 06.12.1991 (Modification Art. 9; entrée en vigueur au 06.12.1991) / Modif. 5 du 01.07.2009 (Modification Art. 9; entrée en vigueur au 01.07.2009)
 [^12]: Historique: Modif. 4 du 09.08.2006 (Modification Al. 3; entrée en vigueur au 01.10.2006)
 [^13]: Historique: Modif. 3 du 01.12.1999 (Introduction Art. 11a; entrée en vigueur au 01.12.1999) / Modif. 4 du 09.08.2006 (Modification Al. 1; entrée en vigueur au 01.10.2006)
 [^14]: Historique: Modif. 3 du 01.12.1999 (Introduction Art. 11b; entrée en vigueur au 01.12.1999)
