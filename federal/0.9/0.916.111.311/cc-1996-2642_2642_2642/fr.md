@@ -4,8 +4,8 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Accord international sur les céréales de 1995"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20080701-fr-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20090701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Texte original
 
 Accord international
 sur les céréales de 1995
-(Etat le 1er juillet 2008)
+(Etat le 1er juillet 2009)
 
 Préambule
 Les signataires du présent Accord,
@@ -706,9 +706,9 @@ période de l’exercice restant à courir au moment de l’adhésion; toutefois
 6) Si un membre ne verse pas intégralement sa cotisation dans un délai de six mois
 à compter de la date à laquelle sa cotisation est exigible en vertu du par. 5 du présent
 article, le Directeur exécutif lui demande d’en effectuer le paiement le plus tôt
-possible. Si, à expiration d’un délai de six mois à compter de la date de cette demande du Directeur exécutif, ledit membre n’a toujours pas versé sa cotisation, ses
-droits de vote au Conseil et au Comité exécutif sont suspendus jusqu’au versement
-intégral de la cotisation.
+possible. Si, à expiration d’un délai de six mois à compter de la date de cette demande du Directeur exécutif, ledit membre n’a toujours pas versé sa cotisation, ses droits
+de vote au Conseil et au Comité exécutif sont suspendus jusqu’au versement intégral
+de la cotisation.
 7) Un membre dont les droits de vote ont été suspendus conformément au par. 6 du
 présent article n’est privé d’aucun de ses autres droits ni déchargé d’aucune de ses
 obligations découlant de la présente Convention, à moins que le Conseil n’en décide
@@ -891,8 +891,9 @@ céréales de 1995.
 6
 
 Prorogée jusqu’au 30 juin 2007 par la D du Conseil international des céréales des
-13/14 juin 2005 (RO 2005 2597) et jusqu’au 30 juin 2009 par la D du Conseil
-international des céréales du 11 juin 2007 (RO 2007 3349).
+13/14 juin 2005 (RO 2005 2597), jusqu’au 30 juin 2009 par la D du Conseil
+international des céréales du 11 juin 2007 (RO 2007 3349) et jusqu'au 30 juin 2011 par la
+D du Conseil international des céréales du 8 juin 2009 (RO 2009 5385).
 
 17
 
@@ -1417,8 +1418,7 @@ f)
 
 Les coûts de transport et autres coûts opérationnels, lorsqu’ils sont pris en
 compte dans l’engagement d’un membre, doivent être encourus dans le cadre
-d’une opération d’aide alimentaire elle-même autorisée à être prise en
-compte dans l’engagement d’un membre.
+d’une opération d’aide alimentaire elle-même autorisée à être prise en compte dans l’engagement d’un membre.
 
 g)
 
@@ -1927,8 +1927,7 @@ nationale, régionale, locale et au niveau des ménages.
 
 e)
 
-Les membres doivent indiquer à l’avance au Comité le montant de leur engagement qui n’est pas faite sous forme de dons et les modalités de toute
-aide qui n’est pas fournie sous cette forme.
+Les membres doivent indiquer à l’avance au Comité le montant de leur engagement qui n’est pas faite sous forme de dons et les modalités de toute aide qui n’est pas fournie sous cette forme.
 
 Partie III
 Administration
@@ -2163,7 +2162,7 @@ Entrée en vigueur
 La présente Convention entrera en vigueur le 1er juillet 1999 si, au 30 juin
 1999, des gouvernements dont les engagements cumulés, tels que visés au
 par. e) de l’art. III, représentent au moins 75 pour cent du total des engagements de tous les gouvernements mentionnés dans ledit paragraphe, ont déposé des instruments de ratification, d’acceptation, d’approbation ou
-d’adhésion, ou des déclarations d’application à titre provisoire, et sous ré-
+d’adhésion, ou des déclarations d’application à titre provisoire, et sous réser-
 
 37
 
@@ -2171,7 +2170,7 @@ d’adhésion, ou des déclarations d’application à titre provisoire, et sous
 
 Agriculture
 
-serve que la Convention sur le commerce des céréales de 199512 soit en vigueur.
+ve que la Convention sur le commerce des céréales de 199512 soit en vigueur.
 b)
 
 Si la présente Convention n’entre pas en vigueur conformément aux dispositions du par. a) du présent article, les gouvernements qui auront déposé des
@@ -2220,8 +2219,9 @@ de toute nouvelle convention.
 RO 1996 2643
 Prorogée jusqu’au 30 juin 2007 par la D du Conseil international des céréales des
 13/14 juin 2005 (RO 2005 2597), jusqu’au 30 juin 2008 par la D du Conseil
-international des céréales du 11 juin 2007 (RO 2007 3349) et jusqu’au 30 juin 2009 par la
-D du Comité de l’aide alimentaire du 6 juin 2008 (RO 2008 3763).
+international des céréales du 11 juin 2007 (RO 2007 3349), jusqu’au 30 juin 2009 par la D
+du Comité de l’aide alimentaire du 6 juin 2008 (RO 2008 3763) et jusqu'au 30 juin 2010
+par la D du Comité de l'aide alimentaire du 5 juin 2009 (RO 2009 5385).
 
 Ac. international sur les céréales
 
