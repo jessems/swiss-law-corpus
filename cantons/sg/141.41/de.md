@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/79308/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/79311/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -1915,99 +1915,122 @@ gesetzliche Grundlage
 
 Amt für
 Verfügungen über
-Art. 77 Abs. 2 des Baugesetzes
-Leiter Abteilung Ortsplanung
 Raumentwicklung Ausnahmebewilligungen nach
 und
 dem Baugesetz
 Geoinformation
 Amt für
 Verfügungen über Bauten und
-Art. 25 Abs. 2 des Bundesgesetzes
-Leiter Abteilung Bauen
-Raumentwicklung Anlagen ausserhalb der Bauzonen über die Raumplanung;
-ausserhalb der Bauzonen
+Raumentwicklung Anlagen ausserhalb der
 und
-Art. 87bis des Baugesetzes
+Bauzonen
 Geoinformation
 Amt für
 Verfügungen nach der
-Verordnung zum Gesetz über die
-Kantonsgeometer
-Raumentwicklung Verordnung zum Gesetz über die amtliche Vermessung
+Raumentwicklung Verordnung zum Gesetz über
 und
-amtliche Vermessung
+die amtliche Vermessung
 Geoinformation
 Tiefbauamt
 Abschluss der Verträge für das
-Wasserbaugesetz
-Leiter der Abteilung
 Rheinunternehmen
-Gewässer
 Tiefbauamt
 Wasserbaupolizeiliche
-Art. 37 f. des eidgenössischen
-Leiter der Sektion Wasserbau
 Bewilligungen und
-Gewässerschutzgesetzes;
 Ausnahmebewilligungen
+
+Art. 77 Abs. 2 des Baugesetzes
+
+Leiter Abteilung
+Ortsplanung
+
+Art. 25 Abs. 2 des Bundesgesetzes über die
+Raumplanung;
+Art. 87bis des Baugesetzes
+
+Leiter Abteilung Bauen
+ausserhalb der Bauzonen
+
+Verordnung zum Gesetz über die amtliche
+Vermessung
+
+Kantonsgeometer
+
+Wasserbaugesetz
+
+Leiter der Abteilung
+Gewässer
+Leiter der Sektion
+Wasserbau
+
+Amt für Umwelt Stellungnahmen und Anträge
+und Energie
+der Umweltschutzfachstelle
+
+Art. 9 Abs. 5 des eidgenössischen
+Umweltschutzgesetzes;
+Art. 8 Abs. 3 und Art. 13 der
+eidgenössischen Verordnung über die
+Umweltverträglichkeitsprüfung;
+Art. 1 des Regierungsbeschlusses zum
+Grossratsbeschluss über die
+Umweltverträglichkeitsprüfung
+
+Art. 37 f. des eidgenössischen
+Gewässerschutzgesetzes;
 Art. 50 des Wasserbaugesetzes;
-Art. 1 des Regierungsbeschlusses
-über die Bezeichnung der
-zuständigen Stelle des Staates nach
-dem Wasserbaugesetz
+Art. 1 des Regierungsbeschlusses über die
+Bezeichnung der zuständigen Stelle des
+Staates nach dem Wasserbaugesetz
 Tiefbauamt
-Sondernutzungsbewilligungen für Art. 9 des Gesetzes über die
-Leiter der Sektion Wasserbau
-Bauten und Anlagen auf oder über Gewässernutzung;
-Strand- oder Seeboden
-Art. 18 Abs. 3 der
-Vollzugsverordnung zum Gesetz
-über die Gewässernutzung
+Sondernutzungsbewilligungen Art. 9 des Gesetzes über die
+Leiter der Sektion
+für Bauten und Anlagen auf
+Wasserbau
+Gewässernutzung;
+oder über Strand- oder
+Art. 18 Abs. 3 der Vollzugsverordnung zum
+Seeboden
+Gesetz über die Gewässernutzung
 Tiefbauamt
 Bewilligungen für den
 Art. 1 der Verordnung über den
-Leiter der Sektion Wasserbau
+Leiter der Sektion
 Materialbezug aus
-Materialbezug aus öffentlichen
+Materialbezug aus öffentlichen Gewässern; Wasserbau
 Oberflächengewässern
-Gewässern;
 Art. 5 Bst. c der Verordnung zum
 Vollzugsgesetz zur eidgenössischen
 Gewässerschutzgesetzgebung
 Tiefbauamt
 Verfügungen nach dem
 Art. 1 der Strassenverordnung
-Strasseninspektor und Leiter
-Strassengesetz für Kantonsstrassen
-Büro für Landerwerb
-Amt für Umwelt Verfügungen sowie Kontroll- und Umwelt-, Gewässerschutz- und
-Abteilungsleiter/Sektionsleiter
+Strasseninspektor und
+Strassengesetz für
+Leiter Büro für
+Kantonsstrassen
+Landerwerb
+Amt für Umwelt Verfügungen sowie KontrollUmwelt-, Gewässerschutz- und
+Abteilungsleiter /
 und Energie
-Abnahmeberichte im
-Energiegesetzgebung; Gesetzgebung des Amtes für Umwelt und
-Zuständigkeitsbereich des Amtes über die Gewässernutzung;
-Energie
+und Abnahmeberichte im
+Energiegesetzgebung; Gesetzgebung über
+Sektionsleiter des Amtes
+Zuständigkeitsbereich des
+die Gewässernutzung;
 für Umwelt und Energie
-Rohrleitungsgesetzgebung
-Amt für Umwelt Stellungnahmen und Anträge der Art. 9 Abs. 5 des eidgenössischen
-Leiter der Abteilung Recht
-und Energie
-Umweltschutzfachstelle
-Umweltschutzgesetzes;
-und UVP sowie Leiter der
-Art. 8 Abs. 3 und Art. 13 der
-Sektion UVP und
-eidgenössischen Verordnung über die Planbeurteilung
-Umweltverträglichkeitsprüfung;
-Art. 1 des Regierungsbeschlusses
-zum Grossratsbeschluss über die
-Umweltverträglichkeitsprüfung
+Amtes für Umwelt und Energie Rohrleitungsgesetzgebung;
+Landwirtschaftsgesetzgebung17
 
-Anhang 717
+Anhang 718
 Sicherheits- und Justizdepartement
 
 Ermächtigte Beamte und Angestellte nach Art. 27 des Staatsverwaltungsgesetzes
+
+Leiter der Abteilung
+Recht und UVP sowie
+Leiter der Sektion UVP
+und Planbeurteilung
 
 Departement
 Departement, in
@@ -2367,7 +2390,7 @@ Zivilschutz
 Leiter der Abteilung
 Infrastruktur Zivilschutz
 
-Anhang 818
+Anhang 819
 Gesundheitsdepartement
 
 Ermächtigte Beamte und Angestellte nach Art. 27 des Staatsverwaltungsgesetzes
@@ -2489,12 +2512,12 @@ und -kontrolleure
 Sachbearbeiter der
 Abteilung Gifte und Stoffe
 
-1 nGS 39-65; nGS 41-38. In Vollzug ab 1. Oktober2004. Geändert durch Abschnitt II des IV. Nachtrags
-zum GeschR vom 31. Mai 2005, nGS 40-48, (sGS 141.3); Nachtrag vom 31. Januar 2006, nGS 41-23; II.
-Nachtrag vom 9. Mai 2006, nGS 41-37; Abschnitt II Ziff. 1 des VI. Nachtrags zum GeschR vom
-30. Oktober 2007, nGS 42-101 (sGS 141.3); III. Nachtrag vom 12. Februar 2008, nGS 43-48IV. Nachtrag
-vom 23. Dezember 2008, nGS 44-2; Art. 31 der Fischereiverordnung vom 2. Dezember 2008, nGS 44-32
-(sGS 854.11).
+1 nGS 39-65; nGS 41-38; nGS 42-103. In Vollzug ab 1. Oktober 2004. Geändert durch Abschnitt II des
+IV. Nachtrags zum GeschR vom 31. Mai 2005, nGS 40-48, (sGS 141.3); Nachtrag vom 31. Januar 2006,
+nGS 41-23; II. Nachtrag vom 9. Mai 2006, nGS 41-37; Abschnitt II Ziff. 1 des VI. Nachtrags zum GeschR
+vom 30. Oktober 2007, nGS 42-101 (sGS 141.3); III. Nachtrag vom 12. Februar 2008, nGS 43-48; IV.
+Nachtrag vom 23. Dezember 2008, nGS 44-2; Art. 31 der Fischereiverordnung vom 2. Dezember 2008,
+nGS 44-32 (sGS 854.11); Ziff. 2 des II. Nachtrags zur LaV vom 16. Juni 2009, nGS 44-84 (sGS 610.11).
 2 sGS 140.1.
 3 sGS 951.1.
 4 sGS 151.2.
@@ -2509,6 +2532,7 @@ vom 23. Dezember 2008, nGS 44-2; Art. 31 der Fischereiverordnung vom 2. Dezember
 13 Fassung gemäss III. Nachtrag.
 14 Geändert durch VI. Nachtrag zum GeschR
 15 Geändert durch IV. Nachtrag.
-16 Geändert durch VI. Nachtrag zum GeschR
-17 Geändert durch VI. Nachtrag zum GeschR.
+16 Geändert durch VI. Nachtrag zum GeschR.
+17 Geändert durch II. Nachtrag zur LaV.
 18 Geändert durch VI. Nachtrag zum GeschR.
+19 Geändert durch VI. Nachtrag zum GeschR.
