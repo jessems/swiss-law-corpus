@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/133"
 title: "Verordnung des EDI vom 14. Februar 2007 über genetische Untersuchungen beim Menschen (GUMV-EDI)"
 short: "GUMV-EDI"
 lang: "de"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/133/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-133-20070401-de-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/133/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-133-20090701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des EDI
 über genetische Untersuchungen beim Menschen
 (GUMV-EDI)
-vom 14. Februar 2007 (Stand am 1. April 2007)
+vom 14. Februar 2007 (Stand am 1. Juli 2009)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 11 Absatz 2 der Verordnung vom 14. Februar 20071
@@ -43,7 +43,7 @@ SR 810.122.1
 
 Medizin und Menschenwürde
 
-Anhang
+Anhang2
 (Art. 1)
 
 Bezeichnung der genetischen Untersuchungen,
@@ -123,9 +123,9 @@ Mutationsanalyse bei Thalassämien, Sichelzellanämie
 Hämostasestörungen; direkte oder indirekte
 Mutationsanalyse bei Hämophilien A und B,
 Faktor II-, Faktor V-Störung
-Immunmangelkrankheiten, erbliche; direkte oder
-indirekte Mutationsanalyse bei chronischer
-Granulomatose, SCID, Wiskott-Aldrich-Syndrom
+
+2
+
 2
 
 MP
@@ -136,11 +136,8 @@ x
 
 x
 
-x
-
-x
-
-x
+Bereinigt gemäss Ziff. I der V des EDI vom 15. Juni 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2803).
 
 x
 
@@ -153,16 +150,25 @@ Untersuchung
 Zugelassen für
 C
 
+Immunmangelkrankheiten, erbliche; direkte oder
+indirekte Mutationsanalyse bei chronischer
+Granulomatose, SCID, Wiskott-Aldrich-Syndrom
 Kohlenhydratstoffwechselkrankheiten; direkte
 oder indirekte Mutationsanalyse bei FruktoseIntoleranz, Galaktosämie, Glukose-GalaktoseIntoleranz, Glykogenosen, Mucopolysacharidosen
+
+x
 
 H
 
 I
 
+P
+
 x
 
-P
+x
+
+x
 
 x
 
@@ -191,24 +197,9 @@ oder indirekte Mutationsanalyse bei AlphaGalaktosidase-Mangel (M. Fabry),
 Beta-Glucosidase-Mangel (M. Gaucher),
 Hexosaminidase-A- und B-Mangel
 (M. Sandhoff)
-
-x
-
-x
-
 McCune-Albright-Syndrom, fibröse Dysplasie
-Metabolische und endokrine Störungen;
-direkte oder indirekte Mutationsanalyse bei
-Alpha-1-Antitrypsin-Mangel, Acyl-CoA
-(medium chain)-Dehydrogenase-Mangel,
-Diabetes insipidus, Glycerol-Kinase-Mangel,
-21-Hydroxylase-Mangel, M. Wilson, OrnithinTranscarbamylase-Mangel, Porphyrien,
-testikuläre Feminisierung, Steroid-SulfataseMangel, Wachstumshormonmangel
 
 MP
-
-x
-x
 
 x
 
@@ -222,16 +213,41 @@ x
 
 Untersuchung
 
-Medizin und Menschenwürde
-
 Zugelassen für
 C
+
+H
 
 I
 
 P
 
+Metabolische und endokrine Störungen;
+direkte oder indirekte Mutationsanalyse bei
+Alpha-1-Antitrypsin-Mangel, Acyl-CoA
+(medium chain)-Dehydrogenase-Mangel,
+Diabetes insipidus, Glycerol-Kinase-Mangel,
+21-Hydroxylase-Mangel, M. Wilson, OrnithinTranscarbamylase-Mangel, Porphyrien,
+testikuläre Feminisierung, Steroid-SulfataseMangel, Wachstumshormonmangel
+
+x
+
+x
+
+x
+
+x
+
+Methylentetrahydrofolat-Reduktase-Mangel
+(MTHFR); Homocysteinämie
+
+x
+
+x
+
 MP
+
+x
 
 Morbus Hirschsprung
 
@@ -247,7 +263,7 @@ thanatophorem Zwergwuchs
 
 4
 
-H
+Medizin und Menschenwürde
 
 x
 
