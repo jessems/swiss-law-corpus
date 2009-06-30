@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/692"
 title: "Ordonnance du 26 novembre 2003 sur la poste (OPO)"
 short: "OPO"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20080101-fr-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20090701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la poste
 783.01
 
 (OPO)
-du 26 novembre 2003 (Etat le 1er janvier 2008)
+du 26 novembre 2003 (Etat le 1er juillet 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 3, 4, al. 2, 5, al. 1, 6, al. 1 et 5, 7, al. 2, 9, al. 2, et 21
@@ -62,16 +62,15 @@ g.
 colis: tout autre envoi pesant jusqu’à 30 kg;
 
 h.2 envois de la poste aux lettres en courrier accéléré: les envois de la poste aux
-lettres transportés pour un prix trois fois plus élevé que celui appliqué par la
-Poste au transport en courrier A d’une lettre du premier échelon de poids et
-de format;
+lettres transportés pour un prix deux fois et demie plus élevé que celui appliqué par la Poste au transport en courrier A d’une lettre du premier échelon
+de poids et de format;
 
 RO 2003 4753
 1
 RS 783.0
 2
-Nouvelle teneur selon le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1er avril 2006
-(RO 2006 3).
+Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le
+1er juillet 2009 (RO 2009 1665).
 
 1
 
@@ -82,7 +81,8 @@ Poste
 i.
 
 envois de colis en courrier accéléré: les colis transportés pour un prix deux
-fois plus élevé que le prix de base appliqué par la Poste au transport d’un colis du premier échelon de poids;
+fois plus élevé que le prix de base appliqué par la Poste au transport d’un
+colis du premier échelon de poids;
 
 j.
 
@@ -96,10 +96,10 @@ Art. 2
 
 Services réservés
 
-1 Les services réservés comprennent l’acheminement des envois adressés de la poste
+1 Les services réservés comprennent l’acheminement d’envois adressés de la poste
 
-aux lettres postés en Suisse ou en provenance de l’étranger dont le poids n’est pas
-supérieur à 100 grammes.3
+aux lettres postés en Suisse ou en provenance de l’étranger et dont le poids n’excède
+pas 50 grammes.3
 2 En sont exclus le transport d’envois par l’expéditeur lui-même ou par une personne
 
 qu’il a mandatée, lorsque ce transport n’est pas effectué à titre professionnel, et le
@@ -109,11 +109,8 @@ Art. 34
 Services non réservés
 
 Les services non réservés comprennent:
-a.
-
-l’acheminement des envois adressés de la poste aux lettres postés en Suisse
-ou en provenance de l’étranger dont le poids est supérieur à 100 grammes.
-
+a.5 l’acheminement d’envois adressés de la poste aux lettres postés en Suisse ou
+en provenance de l’étranger et dont le poids est supérieur à 50 grammes.
 b.
 
 le transport des envois de la poste aux lettres à destination de l’étranger;
@@ -140,13 +137,16 @@ de l’énergie et de la communication (département).
 
 3
 4
+5
 
 2
 
+Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le
+1er juillet 2009 (RO 2009 1665).
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1er avril 2006
 (RO 2006 3).
-Nouvelle teneur selon le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1er avril 2006
-(RO 2006 3).
+Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le
+1er juillet 2009 (RO 2009 1665).
 
 783.01
 
@@ -249,7 +249,7 @@ proposées en sus du service universel et les prestations préalables et accesso
 connexes telles que les cartes de paiement et le service des chèques.
 2 La Poste peut également offrir sur le marché monétaire des placements pour les-
 
-quels la loi du 24 mars 1995 sur les bourses5 n’exige pas d’autorisation. Les conditions relatives aux offres de placement sur le marché monétaire sont fixées dans la
+quels la loi du 24 mars 1995 sur les bourses6 n’exige pas d’autorisation. Les conditions relatives aux offres de placement sur le marché monétaire sont fixées dans la
 convention de trésorerie conclue entre la Poste et l’Administration fédérale des
 finances.
 3 Elle est autorisée à gérer pour sa clientèle des comptes assortis ou non de restric-
@@ -273,7 +273,7 @@ Font également partie des services libres la télétransmission de messages ass
 la fourniture de services postaux et de services de paiement ainsi que les prestations
 préalables et accessoires connexes telles que la remise de logiciels.
 
-5
+6
 
 4
 
@@ -310,7 +310,8 @@ Dénonciations à l’autorité de surveillance
 
 1 Toute personne est autorisée à présenter des réclamations à l’autorité de régulation
 
-au sujet de la qualité du service universel et de l’accès à ce dernier.
+au sujet du service universel. Sont exceptées les réclamations au sujet des prix du
+service universel. 7
 2 L’autorité de régulation examine les faits incriminés et répond à l’auteur de la
 
 réclamation. La Poste et les entreprises concessionnaires fournissent tous les renseignements nécessaires et autorisent l’autorité de régulation à consulter leurs dossiers
@@ -331,15 +332,11 @@ et revenus de chaque prestation et produit.
 2 L’autorité de régulation peut encore définir des critères supplémentaires pour le
 
 calcul des coûts du service universel.
-Art. 18
 
-Interdiction des subventions croisées
+7
 
-1 Il incombe à la Poste de prouver qu’elle respecte l’interdiction des subventions
-
-croisées. A cet effet, elle fournit chaque année à l’autorité de régulation la preuve
-que les recettes du service universel ne sont pas utilisées pour réduire le prix des
-services libres.
+Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le
+1er juillet 2009 (RO 2009 1665).
 
 5
 
@@ -347,24 +344,51 @@ services libres.
 
 Poste
 
-2 En sus de la preuve ordinaire visée à l’al. 1, la Poste est également tenue, dans le
+Art. 188
 
-cas d’espèce, de fournir la preuve d’office ou suite à une plainte. L’autorité de régulation peut ordonner un contrôle indépendant.
-3 La Poste peut soumettre au Conseil fédéral, pour décision, une constatation de
+Interdiction des subventions croisées
 
-l’autorité de régulation selon l’al. 2.
-Art. 19
+1 La Poste fournit chaque année à l’autorité de régulation la preuve que les recettes
+
+du service universel ne sont pas utilisées pour réduire le prix des services libres.
+2 Elle est également tenue, dans le cas d’espèce, de fournir la preuve d’office ou
+
+suite à une plainte.
+Art. 18a9
+
+Compétences
+
+1 Le département statue sur le respect de l’interdiction des subventions croisées.
+2 L’autorité de régulation instruit la procédure et exécute les décisions du départe-
+
+ment.
+Art. 1910
 
 Contrôle indépendant
 
-1 Un organe de révision externe qualifié et indépendant contrôle chaque année, pour
+1 Un organe de révision externe qualifié et indépendant contrôle pour le compte de
 
-le compte de l’autorité de régulation, les informations de la Poste relatives aux coûts
-du service universel, le respect des principes de la comptabilité analytique et le respect de l’interdiction des subventions croisées. L’autorité de régulation informe le
-département du résultat de l’examen de conformité.
-2 La Poste autorise l’autorité de régulation et l’organe de révision à consulter ses
+l’autorité de régulation:
+a.
 
-dossiers et leur fournit tous les renseignements nécessaires.
+les informations de la Poste relatives aux coûts du service universel selon
+l’art. 17, al. 1;
+
+b.
+
+le respect des principes comptables visés à l’art. 17, al. 1;
+
+c.
+
+la preuve de la Poste relative au respect de l’interdiction des subventions
+croisées visée à l’art. 18, al. 1.
+
+2 L’autorité de régulation peut charger un organe de révision de contrôler une preuve
+
+fournie par la Poste dans le cas d’espèce selon l’art. 18, al. 2.
+3 La Poste autorise le département, l’autorité de régulation et l’organe de révision à
+
+consulter ses dossiers et leur fournit tous les renseignements nécessaires.
 
 Section 7
 
@@ -382,6 +406,24 @@ moins.
 2 Est réputé agir à titre professionnel celui qui, pour le compte d’autrui, transporte
 
 des envois selon l’al. 1 pour en retirer un gain.
+
+8
+9
+10
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le
+1er juillet 2009 (RO 2009 1665).
+Introduit par le ch. I de l’O du 22 avril 2009, en vigueur depuis le
+1er juillet 2009 (RO 2009 1665).
+Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le
+1er juillet 2009 (RO 2009 1665).
+
+783.01
+
+Ordonnance
+
 3 Est réputé transporter régulièrement des envois selon l’al. 1 celui qui, en règle
 
 générale, accepte et transporte de tels envois tous les jours ouvrables.
@@ -400,13 +442,6 @@ la valeur ajoutée.
 2 Celui qui, pendant deux années consécutives, dépasse le chiffre d’affaires minimal
 
 doit déposer spontanément une demande de concession.
-
-6
-
-783.01
-
-Ordonnance
-
 Art. 22
 
 Conditions d’octroi de la concession
@@ -461,6 +496,13 @@ usuelles dans la branche seront respectés et précisant les moyens mis en place
 
 pour la compléter. Si la demande n’est pas complétée dans ce délai, le département
 n’entre pas en matière.
+
+7
+
+783.01
+
+Poste
+
 Art. 24
 
 Octroi de la concession, renouvellement, charges et retrait
@@ -485,12 +527,7 @@ une autre personne.
 2 Le concessionnaire informe l’autorité de régulation par écrit s’il renonce à faire
 
 usage de la concession.
-7
-
-783.01
 Art. 26
-
-Poste
 
 Compétences
 
@@ -511,6 +548,9 @@ dont elle a besoin pour exercer son mandat et l’autorisent à consulter leurs 
 2 Ils fournissent en particulier, sur papier et sous forme électronique et au plus tard le
 
 1er avril, les documents ci-après pour l’année précédente:
+
+8
+
 a.
 
 la déclaration relative au respect du droit applicable, des dispositions liées à
@@ -540,7 +580,12 @@ la liste des offres;
 
 g.
 
-les principes applicables au calcul des tarifs et les prix de référence des offres.
+les principes applicables au calcul des tarifs et les prix de référence des
+offres.
+
+783.01
+
+Ordonnance
 
 3 Ils établissent en outre chaque année des statistiques selon les prescriptions de
 
@@ -557,13 +602,6 @@ de renonciation.
 3 L’émolument est calculé en fonction du temps consacré, selon un tarif horaire de
 
 290 francs. L’autorité de régulation adapte chaque année ce tarif au renchérissement.
-
-8
-
-783.01
-
-Ordonnance
-
 Art. 29
 
 Redevances
@@ -605,7 +643,13 @@ l’année précédente et qui provient des prestations faisant l’objet d’un
 2 Si l’autorité de régulation ne reçoit pas les informations requises dans les délais,
 
 elle fixe le montant des redevances dans les limites de son pouvoir d’appréciation.
+
+9
+
+783.01
 Art. 33
+
+Poste
 
 Exonération de la redevance
 
@@ -621,13 +665,7 @@ indépendant.
 
 du rapport sur les normes de qualité mentionnées à l’al. 2, doit être présentée sur
 papier et sous forme électronique au plus tard le 1er avril pour l’année civile écoulée.
-
-9
-
-783.01
 Art. 34
-
-Poste
 
 Financement spécial et sûretés
 
@@ -647,7 +685,7 @@ Système de contrôle externe
 
 L’autorité de régulation peut prévoir un système de contrôle externe pour vérifier
 l’exactitude des données fournies par les concessionnaires.
-Art. 366
+Art. 3611
 
 Voies de droit
 
@@ -663,24 +701,20 @@ Art. 37
 2 Le département règle l’émission de timbres-poste spéciaux avec ou sans supplé-
 
 ment.
-
-Section 97 ...
-Art. 38
-
-6
-
-7
+11
 
 10
 
 Nouvelle teneur selon le ch. II 78 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
 du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
 1er janv. 2007 (RO 2006 4705).
-Abrogée par le ch. I de l'O du 31 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5649).
 
 783.01
 
 Ordonnance
+
+Section 912 …
+Art. 38
 
 Section 10
 Traitement et fourniture à des tiers d’adresses postales
@@ -719,13 +753,14 @@ b.
 garantit le contrôle indépendant du respect des principes de la comptabilité
 analytique et de l’interdiction des subventions croisées;
 
-c.
-
-traite les dénonciations à l’autorité de surveillance relatives au service universel.
-
+c.13 traite les dénonciations à l’autorité de surveillance visées à l'art. 16.
 2 Elle accomplit en outre pour le compte du département les tâches qui, en matière
 
 de poste, relèvent de la souveraineté de l’Etat; en particulier, elle:
+
+12
+13
+
 a.
 
 répond de l’exécution en matière de concessions;
@@ -738,16 +773,9 @@ c.
 
 évalue la libéralisation progressive du marché.
 
-3 Elle publie chaque année un rapport d’activité dans lequel elle rend compte no-
-
-tamment des évolutions importantes du service universel et du secteur postal.
-Art. 42
-
-Devoir d’information de la Poste
-
-1 Le 1er avril au plus tard, la Poste présente à l’autorité de régulation sur papier et
-
-sous forme électronique les informations ci-après concernant l’année précédente:
+Abrogée par le ch. I de l'O du 31 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5649).
+Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le
+1er juillet 2009 (RO 2009 1665).
 
 11
 
@@ -755,6 +783,17 @@ sous forme électronique les informations ci-après concernant l’année préc�
 
 Poste
 
+3 Elle
+
+publie chaque année un rapport d’activité dans lequel elle rend compte
+notamment des évolutions importantes du service universel et du secteur postal.
+Art. 42
+
+Devoir d’information de la Poste
+
+1 Le 1er avril au plus tard, la Poste présente à l’autorité de régulation sur papier et
+
+sous forme électronique les informations ci-après concernant l’année précédente:
 a.
 
 le nombre et la nature des modifications apportées dans les offices de poste
@@ -766,7 +805,8 @@ la densité du réseau d’offices de poste;
 
 c.
 
-le nombre de zones desservies par un service à domicile ou par d’autres solutions de substitution et les modifications apportées dans ces zones;
+le nombre de zones desservies par un service à domicile ou par d’autres
+solutions de substitution et les modifications apportées dans ces zones;
 
 d.
 
@@ -784,7 +824,8 @@ l’ensemble du territoire;
 
 g.
 
-la liste des prestations et produits des services réservés, des services non réservés et des services libres;
+la liste des prestations et produits des services réservés, des services non
+réservés et des services libres;
 
 h.
 
@@ -822,18 +863,19 @@ poste et de la présente ordonnance le requiert.
 2 Le traitement de données personnelles est soumis à la législation sur la protection
 
 des données.
-Art. 44
-
-Publication de données
-
-Si l’accomplissement des tâches prescrites par la législation sur la poste et la présente ordonnance le requiert, les données relatives au service universel, à la production et au rendement ainsi que les valeurs financières de la Poste et des concessionnaires peuvent être publiées dans le rapport d’activité de l’autorité de régulation ou
-dans le rapport sur l’évaluation de l’ouverture progressive du marché.
 
 12
 
 783.01
 
 Ordonnance
+
+Art. 44
+
+Publication de données
+
+Si l’accomplissement des tâches prescrites par la législation sur la poste et la présente ordonnance le requiert, les données relatives au service universel, à la production et au rendement ainsi que les valeurs financières de la Poste et des concessionnaires peuvent être publiées dans le rapport d’activité de l’autorité de régulation ou
+dans le rapport sur l’évaluation de l’ouverture progressive du marché.
 
 Section 12
 
@@ -843,16 +885,16 @@ Art. 45
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 29 octobre 1997 sur la poste8 est abrogée.
+L’ordonnance du 29 octobre 1997 sur la poste14 est abrogée.
 Art. 46
 
 Modification du droit en vigueur
 
 L’ordonnance du 6 décembre 1999 sur l’organisation du Département fédéral de
-l’environnement, des transports, de l’énergie et de la communication9 est modifiée
+l’environnement, des transports, de l’énergie et de la communication15 est modifiée
 comme suit:
 Art. 13a
-...
+…
 Art. 47
 
 Premier octroi d’une concession
@@ -866,8 +908,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-8
-9
+14
+15
 
 [RO 1997 2461, 2000 1662]
 RS 172.217.1. La modification mentionnée ci-dessous est insérée dans ladite
