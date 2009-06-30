@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111"
 title: "Verordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/114629/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/114650/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21072"
 format: "pdf"
 ---
@@ -203,30 +203,44 @@ den Lernenden angemessene Mitspracherechte ein.
 2 Das Nähere wird in der Bildungsbewilligung und im Schulreglement geregelt.
 
 2.2 Brückenangebote
-Art. 13
+Art. 13 [Fassung vom 8. 4. 2009]
 Allgemeine Bestimmungen
 1. Organisation
-Die Erziehungsdirektion bestimmt die Anzahl Klassen und Anbieter von Brückenangeboten im Rahmen
+1 Die Erziehungsdirektion bestimmt die Anzahl Klassen und Anbieter von Brückenangeboten im Rahmen
+
 der verfügbaren Mittel. Sie berücksichtigt dabei insbesondere die Anzahl der Volksschulabgängerinnen
 und -abgänger, die Anzahl fremdsprachiger Jugendlicher, das wirtschaftliche Umfeld und das
 Gesamtangebot an Ausbildungsplätzen auf der Sekundarstufe II.
-Art. 14
+2 Die Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamts legt die Einzugsgebiete der
+
+Brückenangebote fest.
+Art. 14 [Fassung vom 8. 4. 2009]
 2. Schulort
-1 Die Lernenden besuchen grundsätzlich das ihrem Wohnort nächstgelegene geeignete Brückenangebot.
+1 Die Lernenden besuchen grundsätzlich
 
-Im Interesse von ausgeglichenen Klassenbeständen oder zur Sicherstellung eines sinnvollen regionalen
-Angebots kann von diesem Grundsatz abgewichen werden.
-2 In strittigen Fällen verfügt die Abteilung Berufsschulen des Mittelschul- und Berufsbildungsamts.
+a
 
+das ihrem Wohnort zugeteilte geeignete berufsvorbereitende Schuljahr oder
+
+b
+
+die ihrem Wohnort nächstgelegene geeignete Vorlehrklasse.
+
+2 Im Interesse von ausgeglichenen Klassenbeständen oder zur Sicherstellung des regionalen Angebots
+
+kann von diesem Grundsatz abgewichen werden.
+3 Die zuständige Berufsschulinspektorin oder der zuständige Berufsschulinspektor des Mittelschul- und
+
+Berufsbildungsamts verfügt den ausserordentlichen Schulort auf Gesuch hin oder von Amtes wegen.
 Art. 15
 3. Ergänzendes Recht
 Die Bestimmungen für die Berufsfachschulen gelten sinngemäss.
+
 Art. 16
 4. Aufnahme, Abschluss
 Die Erziehungsdirektion regelt das Weitere zum Aufnahmeverfahren und die Beurteilung durch
 Verordnung.
 Art. 17
-
 Berufsvorbereitendes Schuljahr (BVS)
 1 Das berufsvorbereitende Schuljahr wird mit folgenden Schwerpunkten angeboten:
 
@@ -242,31 +256,81 @@ c
 
 Berufsvorbereitung mit Schwerpunkt in der Allgemeinbildung (BSA).
 
-2 Das berufsvorbereitende Schuljahr darf nicht wiederholt werden. Die Abteilung Berufsschulen des
+2 In ein entsprechendes berufsvorbereitendes Schuljahr wird aufgenommen, wer [Absatz 2 Fassung vom 8.
 
-Mittelschul- und Berufsbildungsamts kann zur Integration fremdsprachiger Lernenden Ausnahmen
-bewilligen.
-3 In ein entsprechendes berufsvorbereitendes Schuljahr wird aufgenommen, wer einen zusätzlichen
+4. 2009]
 
-Bildungsbedarf hat sowie Berufswahlunreife und Lernmotivation aufweist. Die Beurteilung erfolgt aufgrund
-eines Berichts der abgebenden Schule, einer Selbstbeurteilung und falls notwendig in einem
-Aufnahmegespräch.
-Art. 18
+in der Regel die obligatorische Schulzeit vollendet hat und direkt aus dieser entlassen wird,
+einen zusätzlichen Bildungsbedarf hat sowie
+Berufswahlunreife und Lernmotivation aufweist.
+3 Die Beurteilung erfolgt aufgrund eines Berichts der abgebenden Schule und falls notwendig aufgrund
+
+eines Aufnahmegesprächs. [Fassung vom 8. 4. 2009]
+4 Das berufsvorbereitende Schuljahr kann nicht wiederholt werden. Die zuständige Berufsschulinspektorin
+
+oder der zuständige Berufsschulinspektor des Mittelschul- und Berufsbildungsamts kann zur Integration
+fremdsprachiger Lernenden Ausnahmen bewilligen. [Eingefügt am 8. 4. 2009]
+Art. 18 [Fassung vom 8. 4. 2009]
 Vorlehren
-1 Vorlehren bereiten Schulabgängerinnen und Schulabgänger ohne Lehrstelle und Erwachsene ohne
+1. Organisation und Aufnahme
+1 Vorlehren bereiten Jugendliche ohne Lehrstelle und Erwachsene ohne Abschluss auf der Sekundarstufe
 
-Erstausbildung auf die berufliche Grundbildung vor. Sie bestehen aus einem Anteil Unterricht und einem
-überwiegenden Praxisanteil in einem Vorlehrbetrieb.
-2 Als Voraussetzung für die Aufnahme muss in der Regel zwischen dem Vorlehrbetrieb, den Lernenden
+II auf die berufliche Grundbildung vor. Sie bestehen aus einem Anteil Unterricht und einem überwiegenden
+Praxisanteil in einem Vorlehrbetrieb.
+2 In eine Vorlehre für Jugendliche wird aufgenommen, wer
 
-und der Berufsfachschule ein Ausbildungsvertrag abgeschlossen werden. Zudem müssen die Lernenden
-genügende Kenntnisse der Unterrichtssprache aufweisen.
-3 Bei fehlenden Ausbildungsplätzen in der Arbeitswelt können Vorlehren an Lehrwerkstätten angeboten
+a
 
-werden.
-4 Die zuständige Berufsfachschule unterstützt die Lernenden bei der Lehrstellensuche und ist Anlaufstelle
+in der Regel die obligatorische Schulzeit abgeschlossen hat und höchstens 20 Jahre alt ist,
 
-bei Schwierigkeiten im Vorlehrbetrieb.
+b
+
+während höchstens zwei Jahren ein BVS besucht hat,
+
+c
+
+über genügend Kenntnisse der Unterrichtssprache verfügt und
+
+d
+
+einen Vorlehrvertrag abgeschlossen hat.
+
+3 In eine Vorlehre für Erwachsene wird aufgenommen, wer
+
+a
+
+in der Regel mindestens 20 Jahre alt ist,
+
+b
+
+über genügend Kenntnisse der Unterrichtssprache verfügt und
+
+c
+
+einen Vorlehrvertrag oder einen Arbeitsvertrag abgeschlossen hat.
+
+4 Eine Vorlehre kann nicht wiederholt werden. Die Schulleitung kann in begründeten Fällen nach
+
+Rücksprache mit der zuständigen Berufsschulinspektorin oder dem zuständigen Berufsschulinspektor
+Ausnahmen bewilligen.
+Art. 18a [Eingefügt am 8. 4. 2009]
+2. Begleitung und Aufsicht
+Die zuständige Ausbildungsberaterin oder der zuständige Ausbildungsberater der Abteilung Betriebliche
+Bildung des Mittelschul- und Berufsbildungsamts
+a
+
+begleitet und berät die Vorlehrvertragsparteien,
+
+b
+
+erteilt den Vorlehrbetrieben die Bildungsbewilligung, sofern keine solche gemäss Artikel 21
+Absatz 1 Buchstabe d vorhanden ist und die fachgerechte Betreuung der Lernenden
+sichergestellt ist und
+
+c
+
+genehmigt die Vorlehrverträge.
+
 Art. 19
 Vorkurse
 1 Vorkurse bereiten auf eine gestalterische Ausbildung vor.
@@ -280,9 +344,10 @@ zeitlich begrenzte weitere Brückenangebote führen.
 2.3 Bildung in beruflicher Praxis
 Art. 21
 Begleitung und Aufsicht
-1 Die zuständige Stelle der Abteilung Betriebliche Bildung des Mittelschul- und Berufsbildungsamts
+1 Die zuständige Ausbildungsberaterin oder der zuständige Ausbildungsberater des Mittelschul- und
 
-begleitet und überwacht die Bildung in beruflicher Praxis. Sie ist insbesondere zuständig für
+Berufsbildungsamts begleitet und überwacht die Bildung in beruflicher Praxis. Sie oder er ist insbesondere
+zuständig für [Einleitungssatz Fassung vom 8. 4. 2009]
 a
 
 die Genehmigung und die Aufhebung der Lehr- und Praktikumsverträge,
@@ -340,13 +405,14 @@ den Entscheid über eine fachkundige individuelle Begleitung in der zweijährige
 (Art. 10 Abs. 4 der Verordnung des Bundesrates vom 19. November 2003 über die Berufsbildung
 [Berufsbildungsverordnung, BBV] [SR 412.101]
 
-2 Sie erfüllt diese Aufgaben in Zusammenarbeit mit den Organisationen der Arbeitswelt und den
+2 Sie oder er [Fassung vom 8. 4. 2009] erfüllt diese Aufgaben in Zusammenarbeit mit den Organisationen
 
-Berufsfachschulen.
+der Arbeitswelt und den Berufsfachschulen.
 Art. 22
 Übertragung an Organisationen der Arbeitswelt
 Die Abteilung Betriebliche Bildung des Mittelschul- und Berufsbildungsamts kann die Aufgaben gemäss
 Artikel 21 Absatz 1 Buchstaben b, c und h mit einem Leistungsvertrag an Organisationen der Arbeitswelt
+
 übertragen. In den übrigen Fällen stellen diese Antrag an die Abteilung Betriebliche Bildung des
 Mittelschul- und Berufsbildungsamts.
 Art. 23
@@ -384,7 +450,6 @@ Anforderungen erfüllt.
 
 höheren Berufsbildung erforderlich ist, so kann die Bildungsbewilligung aus wichtigen Gründen,
 insbesondere bei einem Mangel an Ausbildungsplätzen in der beruflichen Praxis und nach Anhörung der
-
 zuständigen Organisation der Arbeitswelt auf Gesuch hin trotz fehlendem Abschluss erteilt werden, wenn
 die für die Bildung in beruflicher Praxis zuständige Person
 a
@@ -413,6 +478,7 @@ gegenüber den Vorgaben der jeweiligen Bildungsverordnung in begründeten Fälle
 zuständigen Organisation der Arbeitswelt erhöht werden.
 Art. 28
 Individuelle Begleitung von Lernenden in der zweijährigen beruflichen Grundbildung
+
 1 Ist der Bildungserfolg von Lernenden in der zweijährigen beruflichen Grundbildung gefährdet,
 
 entscheidet die Abteilung Betriebliche Bildung des Mittelschul- und Berufsbildungsamts auf Antrag einer
@@ -451,7 +517,6 @@ Finanzierung des Angebots. Sie stellt den Lehrbetrieben die Kurskosten in Rechnu
 3 Bei besonderen Verhältnissen, wie eine geringe Anzahl Lehrverhältnisse in einem Lehrberuf, kann das
 
 Mittelschul- und Berufsbildungsamt andere geeignete Lösungen treffen.
-
 Art. 32
 2. Koordination
 1 Das Mittelschul- und Berufsbildungsamt unterstützt Massnahmen zur zeitlichen Koordination der
@@ -473,6 +538,7 @@ Standorte
 1 Für die Wahl der Standorte von Berufsfachschulen stehen bildungspolitische und bildungsökonomische
 
 Aspekte im Vordergrund.
+
 2 Die Standortgemeinde und die betroffenen Organisationen der Arbeitswelt sind vor einem Entscheid
 
 über die Errichtung oder Aufhebung von Berufsfachschulen anzuhören.
@@ -545,15 +611,18 @@ den Erlass weiterer Reglemente. [Eingefügt am 28. 3. 2007]
 
 Art. 39
 Beratung und Aufsicht
-1 Die Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamts berät und beaufsichtigt die
+1 Die zuständige Berufsschulinspektorin oder der zuständige Berufsschulinspektor des Mittelschul- und
 
-Berufsfachschulen.
-2 Sie bereitet den Abschluss von Leistungsvereinbarungen und Leistungsverträgen mit den Schulen und
+Berufsbildungsamts berät und beaufsichtigt die Berufsfachschulen. [Fassung vom 8. 4. 2009]
+2 Sie oder er [Fassung vom 8. 4. 2009] bereitet den Abschluss von Leistungsvereinbarungen und
 
-Institutionen der Berufsbildung vor und ist für die periodische Zielüberprüfung verantwortlich.
-3 Als Aufsichtsbehörde hat sie jederzeit Zutritt zu den Berufsfachschulen und Institutionen und ist
+Leistungsverträgen mit den Schulen und Institutionen der Berufsbildung vor und ist für die periodische
+Zielüberprüfung verantwortlich.
+3 Als Aufsichtsbehörde hat sie oder er [Fassung vom 8. 4. 2009] jederzeit Zutritt zu den Berufsfachschulen
 
-berechtigt, in die von den Berufsfachschulen und Institutionen geführten Akten Einsicht zu nehmen.
+und Institutionen und ist berechtigt, in die von den Berufsfachschulen und Institutionen geführten Akten
+Einsicht zu nehmen.
+
 Art. 40 [Fassung vom 28. 3. 2007]
 Schulrat
 1. Ernennung, Zusammensetzung und Organisation
@@ -575,9 +644,13 @@ ernannt werden. Die Mitglieder vertreten in der Regel mehrheitlich die Organisat
 sowie die Region. Die Geschlechter sollen ausgewogen vertreten sein. Die Organisationen der Arbeitswelt
 und die Standortgemeinden haben ein Vorschlagsrecht.
 3 Er konstituiert sich selbst. Er bestimmt das Präsidium und das Vizepräsidium.
-4 Die Schulleitung und eine angemessene Vertretung der Lehrkräfte nehmen mit beratender Stimme an
+4 Die Schulleitung und eine angemessene Vertretung der Lehrkräfte nehmen an den Sitzungen mit
 
-den Sitzungen teil.
+beratender Stimme teil. Das Schulreglement kann die Teilnahme der Lernenden oder weiterer
+Vertretungen mit beratender Stimme vorsehen. [Fassung vom 8. 4. 2009]
+5 Die Mitglieder mit beratender Stimme können bei der Beratung von Personalgeschäften von der
+
+Teilnahme ausgeschlossen werden. [Eingefügt am 8. 4. 2009]
 Art. 41
 2. Aufgaben
 1 Der Schulrat
@@ -612,7 +685,6 @@ Schulleitung dafür verantwortlich ist.
 2 Das Schulreglement kann dem Schulrat weitere Aufgaben übertragen.
 
 Art. 42
-
 3. Fachkommissionen
 1 An grossen Berufsfachschulen mit komplexen Strukturen kann das Schulreglement Fachkommissionen
 
@@ -632,6 +704,7 @@ Landwirten sowie Bäuerinnen, landwirtschaftlichen Berufsbildnerinnen und Berufs
 Fachleuten. Die Direktorin oder der Direktor der Schule sowie eine angemessene Vertretung der
 Lehrkräfte nehmen mit beratender Stimme teil.
 3 Den Organisationen gemäss Absatz 2 steht ein Vorschlagsrecht für ihre Vertretung zu.
+
 4 Das LANAT kann die Führung des Sekretariats einer Organisation gemäss Absatz 2 übertragen.
 5 Der Schulrat der landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Schule mit kantonaler
 
@@ -669,6 +742,9 @@ Leistungsvertrag bilden die Konferenz der Berufsfachschulen des Kantons Bern. Di
 Interessen der Schulen wahr und ist beratendes Organ des Mittelschul- und Berufsbildungsamts.
 2 Die KBB kann Unterkonferenzen bilden.
 3 Sie gibt sich ein Geschäftsreglement, das vom Mittelschul- und Berufsbildungsamt genehmigt wird.
+4 Eine Vertretung des Mittelschul- und Berufsbildungsamts nimmt an den Sitzungen teil. [Eingefügt am 8.
+
+4. 2009]
 
 Art. 49
 Lehrerkonferenz
@@ -685,6 +761,7 @@ kleinen Pensen, können von der Teilnahme befreit werden.
 Art. 50
 Lernende
 1. Schulort
+
 1 Die Lernenden besuchen grundsätzlich die ihrem Lehrort nächstgelegene Berufsfachschule mit dem
 
 entsprechenden Angebot. Aus wichtigen Gründen kann von diesem Grundsatz abgewichen werden.
@@ -702,10 +779,11 @@ c
 
 gewichtige Interessen des Lernenden.
 
-3 Die Berufsfachschule, die die Anmeldung entgegennimmt, bestimmt im Einvernehmen mit den übrigen
+3 Die zuständige Berufsschulinspektorin oder der zuständige Berufsschulinspektor des Mittelschul- und
 
-betroffenen Berufsfachschulen den Schulort.
-4 In strittigen Fällen verfügt die Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamts.
+Berufsbildungsamts verfügt den ausserordentlichen Schulort auf Gesuch hin oder von Amtes wegen.
+[Fassung vom 8. 4. 2009]
+4 ... [Aufgehoben am 8. 4. 2009]
 
 Art. 51
 2. Absenzen
@@ -739,7 +817,6 @@ gesetzlichen Vertretung der Lernenden und zieht die Aufsichtsbehörde der berufl
 beantragen.
 Art. 54
 5. Disziplin, Massnahmen
-
 1 Die Schulleitung und die Lehrkräfte ergreifen zur Aufrechterhaltung eines geordneten Schulbetriebs in
 
 erster Linie pädagogische Massnahmen. Sie benachrichtigen spätestens bei wiederholten
@@ -753,16 +830,10 @@ Ausschluss vom Unterricht oder den Ausschluss von der Schule androhen.
 
 Wochen vom Unterricht ausschliessen. Die Betroffenen arbeiten in dieser Zeit im Lehrbetrieb. In
 Vollzeitschulen muss die Schulleitung für eine andere zweckmässige Beschäftigung sorgen.
-4 In schwer wiegenden Fällen kann die Schulleitung auch ohne vorhergehenden temporären Ausschluss
+4 In schwerwiegenden Fällen kann die Schulleitung auch ohne vorhergehenden temporären Ausschluss
 
-a
-
-der Abteilung Betriebliche Bildung des Mittelschul- und Berufsbildungsamts beantragen, den
-Lehrvertrag aufzuheben,
-
-b
-
-in Vollzeitschulen den Ausschluss der oder des Lernenden von der Schule verfügen.
+den Ausschluss der oder des Lernenden von der Schule verfügen bzw. der zuständigen Behörde den
+Entzug der Genehmigung des Vorlehrvertrags oder Lehrvertrags beantragen. [Fassung vom 8. 4. 2009]
 
 5 Die Parteien sind vorgängig anzuhören. Allfällige Beschwerden haben keine aufschiebende Wirkung,
 
@@ -973,6 +1044,7 @@ c
 organisieren den Einsatz der Expertinnen und Experten für die Berufsmaturitätsprüfungen.
 
 2.5 Nicht subventionierte private Berufsfachschulen
+
 Art. 73
 Bildungsbewilligung
 1 Gesuche um Erteilung der Bildungsbewilligung sind dem Mittelschul- und Berufsbildungsamt
@@ -1060,14 +1132,15 @@ Qualifikationsverfahren
 1. Organisation
 1 Die Abteilung Betriebliche Bildung des Mittelschul- und Berufsbildungsamts ist verantwortlich für die
 
-Qualifikationsverfahren im Rahmen der Grundbildung. Sie
+Qualifikationsverfahren im Rahmen der Grundbildung. [Fassung vom 8. 4. 2009] Sie
+
 a
 
 organisiert die Prüfungen,
 
 b
 
-legt den Prüfungszeitraum fest,
+legt den Prüfungszeitraum und den Prüfungsort fest, [Fassung vom 8. 4. 2009]
 
 c
 
@@ -1083,14 +1156,17 @@ e
 nimmt mit einer Vertretung mit beratender Stimme an den Sitzungen der Prüfungskommissionen
 teil.
 
-2 Die Prüfungen sind nicht öffentlich. Die Aufsichtsbehörden haben Zutritt.
+2 Die Prüfungen sind nicht öffentlich. Zutritt haben die Prüfungs- und Aufsichtsbehörden. Die
+
+Prüfungskommission kann weitere Zutrittsbewilligungen erteilen. [Fassung vom 8. 4. 2009]
 3 Die Prüfungen werden zentral oder regional durchgeführt.
 
 Art. 78
-2. Prüfungskommissionen
-1 Das Mittelschul- und Berufsbildungsamt setzt eine oder mehrere Prüfungskommissionen ein und
+2. Kantonale Prüfungskommissionen [Fassung vom 8. 4. 2009]
+1 Das Mittelschul- und Berufsbildungsamt setzt eine oder mehrere kantonale Prüfungskommissionen ein
 
-bestimmt deren Zuständigkeit. Diese setzen sich mindestens wie folgt zusammen:
+und bestimmt deren Zuständigkeit. [Fassung vom 8. 4. 2009] Diese setzen sich mindestens wie folgt
+zusammen:
 a
 
 sechs Vertreterinnen oder Vertreter der Organisationen der Arbeitswelt sowie
@@ -1099,7 +1175,7 @@ b
 
 eine Vertreterin oder ein Vertreter der Berufsfachschulen.
 
-2 Die Prüfungskommissionen
+2 Die kantonalen Prüfungskommissionen [Fassung vom 8. 4. 2009]
 
 a
 
@@ -1115,11 +1191,15 @@ c
 
 d
 
-ernennen die Chefexpertinnen und Chefexperten und
+ernennen die Chefexpertinnen und Chefexperten,
 
 e
 
-ziehen Fachpersonen bei, wenn inhaltliche Fragen zu den Prüfungen zu klären sind.
+ziehen Fachpersonen bei, wenn inhaltliche Fragen zu den Prüfungen zu klären sind und
+
+f
+
+verfügen Massnahmen nach Artikel 83 Absatz 3. [Eingefügt am 8. 4. 2009]
 
 3 Sie konstituieren sich selbst.
 
@@ -1137,11 +1217,11 @@ Reglement.
 
 ernennt eine Kantonsvertretung in die Prüfungskommissionen.
 Art. 80
-
 4. Chefexpertinnen und Chefexperten
-1 Die Chefexpertinnen und Chefexperten sind verantwortlich für die Rekrutierung, die Aus- und
+1 Die Chefexpertinnen und Chefexperten sind verantwortlich für die Ernennung, die Aus- und
 
-Weiterbildung, den Einsatz und die Überwachung der Prüfungsexpertinnen und -experten.
+Weiterbildung, den Einsatz und die Überwachung der Prüfungsexpertinnen und -experten. [Fassung vom 8.
+4. 2009]
 2 Sie regeln und koordinieren die Prüfungsinhalte und das Prüfungsverfahren.
 
 Art. 81
@@ -1206,7 +1286,6 @@ Qualifikationsverfahren bei nicht formal erworbener Bildung
 
 zuständigen Organisation der Arbeitswelt über die Anerkennung nicht formal erworbener Bildung und die
 Zulassung zum Qualifikationsverfahren.
-
 2 Das Mittelschul- und Berufsbildungsamt erteilt einen Ausweis für die nicht formal erworbene Bildung
 
 (Validierung), wenn
@@ -1305,6 +1384,7 @@ eidgenössischen höheren Fachprüfungen vor.
 
 Institutionen angeboten und als vollzeitliche, berufsbegleitende oder modular aufgebaute Lehrgänge
 geführt werden.
+
 3.3 Bildungsgänge an einer höheren Fachschule
 Art. 92
 Anwendbares Recht
@@ -1336,10 +1416,10 @@ Lerninhalte, die Promotionsbestimmungen und das Qualifikationsverfahren regelt.
 der Schule.
 Art. 96
 Ausbildungs-, Fach- und Prüfungskommission
-1 Die Erziehungsdirektion ernennt bei kantonalen Schulen auf Antrag des Schulrats eine Ausbildungs-,
+1 Die Erziehungsdirektion kann bei kantonalen Schulen auf Antrag der Schulleitung eine Ausbildungs-,
 
-Fach- und Prüfungskommission, die sich aus Vertreterinnen und Vertretern der betroffenen
-Organisationen der Arbeitswelt zusammensetzt.
+Fach- und Prüfungskommission ernennen, die sich aus Vertreterinnen und Vertretern der betroffenen
+Organisationen der Arbeitswelt zusammensetzt. [Fassung vom 8. 4. 2009]
 2 Die Zusammensetzung, die Aufgaben und die Kompetenzen der Ausbildungs-, Fach- und
 
 Prüfungskommission sind im Studienreglement festgehalten.
@@ -1352,13 +1432,13 @@ aufgrund der Eignung der Lernenden.
 
 3.4 Nachdiplomstudiengänge
 Art. 98
-
 Angebot
 Die höheren Fachschulen können Nachdiplomstudiengänge anbieten. Die Bestimmungen zu den
 Bildungsgängen an höheren Fachschulen gelten analog, soweit nachfolgend nichts Abweichendes
 geregelt wird.
 Art. 99
 Förderung
+
 1 Die Kosten der Angebote sind grundsätzlich durch die Teilnehmenden zu tragen.
 2 In Ausnahmefällen kann der Kanton Angebote fördern, die
 
@@ -1484,9 +1564,8 @@ e
 
 Wirtschaftlichkeit des Angebots.
 
-3 Die Abteilung Weiterbildung des Mittelschul- und Berufsbildungsamts führt ein Akkreditierungsverfahren
+3 ... [Aufgehoben am 8. 4. 2009]
 
-durch. Die Akkreditierung ist zeitlich befristet.
 5. Berufs-, Studien- und Laufbahnberatung
 Art. 106
 Aufgabe
@@ -1524,71 +1603,14 @@ der Sekundarstufen I und II, der Tertiärstufe und der Weiterbildung zusammen.
 
 Massnahmen, die von anderen Behörden und Institutionen im Bereich der beruflichen Integration getragen
 werden.
-Art. 108
+Art. 108 [Fassung vom 8. 4. 2009]
 Organisation
-1 Die Abteilung Berufs-, Studien- und Laufbahnberatung des Amtes für Kindergarten, Volksschule und
-
-Beratung führt eine Zentralstelle für Berufs-, Studien- und Laufbahnberatung und die regionalen
-Berufsberatungs- und Informationszentren (BIZ) in den Beratungsregionen Oberland, Bern-Mittelland,
-Emmental-Oberaargau, Biel/Bienne-Seeland sowie Berner Jura.
-2 Das Grundangebot der Berufs-, Studien- und Laufbahnberatung ist in jeder Region sicherzustellen.
+Das Grundangebot der Berufs-, Studien- und Laufbahnberatung wird regional angeboten.
 
 Art. 109
-Aufgaben der Zentralstelle für Berufs-, Studien- und Laufbahnberatung (ZBSL)
-Die Zentralstelle für Berufs-, Studien- und Laufbahnberatung
-a
-
-führt die fünf Beratungsregionen und schliesst mit den Regionalleitungen eine
-Leistungsvereinbarung ab,
-
-b
-
-sorgt für ein Qualitätsentwicklungssystem in der Berufs-, Studien- und Laufbahnberatung, berät
-und unterstützt die BIZ in fachlichen Fragen, entwickelt, fördert und erprobt neue Formen und
-Methoden,
-
-c
-
-koordiniert den Beratungs- und Informationsauftrag zwischen den Regionen,
-
-d
-
-kann erweiterte Leistungsangebote anbieten,
-
-e
-
-schliesst in ihrem Zuständigkeitsbereich Leistungsverträge mit Dritten ab,
-
-f
-
-sorgt in Zusammenarbeit mit den Organisationen der Arbeitswelt und den Bildungsinstitutionen
-für die notwendigen fachlichen Grundlagen für die Information und die Beratung,
-
-g
-
-erarbeitet schriftliche und elektronische Medien für den Einsatz in den BIZ, in Schulen und in
-weiteren Bereichen,
-
-h
-
-vereinbart und koordiniert die kantonale und interkantonale Zusammenarbeit mit anderen
-Institutionen, insbesondere mit den Fachorganisationen, den Organisationen der Arbeitswelt und
-den Arbeitsmarktbehörden,
-
-i
-
-arbeitet auf nationaler Ebene mit Zentralstellen anderer Kantone, mit interkantonalen
-Fachorganisationen und mit den Bundesbehörden zusammen.
-
+... [Aufgehoben am 8. 4. 2009]
 Art. 110
-Beratungsregionen
-1 Die regionalen Berufsberatungs- und Informationszentren stellen in ihrem Einzugsgebiet das
-
-Grundangebot der Berufs-, Studien- und Laufbahnberatung sicher. Sie können ein erweitertes Angebot
-führen.
-2 Die Beraterinnen und Berater der Berufsberatungs- und Informationszentren verfügen über eine vom
-
-Bund anerkannte Ausbildung.
+... [Aufgehoben am 8. 4. 2009]
 Art. 111
 Grundangebot
 1 Folgende Dienstleistungen gehören zum Grundangebot der Berufs-, Studien- und Laufbahnberatung:
@@ -1665,6 +1687,7 @@ durchgeführt. Die Erziehungsdirektion regelt das Nähere durch Verordnung.
 6.2 Leistungsvereinbarungen und Leistungsverträge
 Art. 114
 Abschluss
+
 1 Das Mittelschul- und Berufsbildungsamt schliesst mit kantonalen Anbietern Leistungsvereinbarungen
 
 und mit privaten Anbietern Leistungsverträge ab.
@@ -1765,6 +1788,7 @@ Controlling
 1 Mit einem regelmässigen Controlling überprüft die zuständige Abteilung des Mittelschul- und
 
 Berufsbildungsamts die Zielerreichung, die Wirtschaftlichkeit und Ordnungsmässigkeit der Angebote. Sie
+
 orientiert sich dabei an den kantonalen Qualitätsstandards.
 2 Sie hält das Ergebnis mit den vereinbarten Zielsetzungen und Massnahmen in einem Bericht fest.
 
@@ -1783,7 +1807,6 @@ Schul- und Kursgebühren und weiterer Erlöse.
 2 Wird nachfolgend für subventionierte Anbieterinnen und Anbieter ein prozentualer Höchstbeitrag
 
 festgelegt, gilt für die kantonalen Anbieterinnen und Anbieter ein entsprechender minimaler
-
 Kostendeckungsgrad.
 3 Für einzelne Angebote können Pauschalen vereinbart werden.
 
@@ -1794,9 +1817,9 @@ Subventionierte Anbieterinnen und Anbieter
 
 Schul- und Kursgebühren und weiterer Erlöse, sofern nachfolgend nicht eine prozentuale
 Kostenbeteiligung des Kantons vorgesehen wird.
-2 Als Kosten werden insbesondere Personal-, Sach- und Dienstleistungskosten, Raumkosten sowie
+2 Als Kosten werden Personalkosten, Sachkosten (inkl. Dienstleistungs- und Raumkosten) sowie effektive
 
-kalkulatorische Zinsen und Rückstellungen anerkannt. Vorbehalten bleibt Artikel 123.
+Zinskosten anerkannt. Vorbehalten bleibt Artikel 123. [Fassung vom 8. 4. 2009]
 3 Als Obergrenze für die Anerkennung von Kosten gelten die Vorgaben des Kantons für die kantonalen
 
 Anbieterinnen und Anbieter.
@@ -1845,7 +1868,6 @@ transitorisch verbucht.
 7.2 Finanzierung einzelner Leistungen von subventionierten Anbietern
 Art. 126
 Ausbildung von Berufsbildnerinnen und Berufsbildnern
-
 Es wird eine Pauschale pro Kursstunde ausgerichtet. Die Pauschalbeiträge decken höchstens 30 Prozent
 der Kosten.
 Art. 127
@@ -1854,14 +1876,14 @@ Werden Aufgaben der Lehraufsicht von Organisationen der Arbeitswelt wahrgenommen
 Beiträge des Kantons nicht höher sein als die Kosten bei einer Durchführung durch den Kanton.
 Art. 128
 Überbetriebliche Kurse
-1 Es werden Pauschalbeiträge aufgrund der Anzahl der vorgeschriebenen Kursstunden ausgerichtet. Die
+1 Es werden Pauschalbeiträge aufgrund der Anzahl der vorgeschriebenen Kurstage ausgerichtet. Die
 
 Pauschalen richten sich nach interkantonal ausgehandelten Ansätzen. Sie decken höchstens 50 Prozent
-der Kosten und betragen mindestens 20 Franken pro Lektion.
+der Kosten. [Fassung vom 8. 4. 2009]
 2 Pro Beruf oder Berufsfeld können verschiedene Pauschalen festgelegt werden.
-3 Das Mittelschul- und Berufsbildungsamt kann aus wichtigen Gründen befristet höhere Pauschalen
+3 Das Mittelschul- und Berufsbildungsamt kann aus wichtigen Gründen, insbesondere bei zweisprachigen
 
-bewilligen, wenn namentlich wegen Investitionen höhere Kosten entstehen.
+Angeboten oder hohen Investitionskosten, höhere Pauschalen bewilligen. [Fassung vom 8. 4. 2009]
 Art. 129
 Qualifikationsverfahren
 1 Die Lehrbetriebe übernehmen die Kosten für die Infrastrukturbenützung, das Werkzeug und das Material
@@ -1885,6 +1907,7 @@ Anerkennungs- und Validierungsverfahren
 führt, ist für Personen ohne EFZ oder Mittelschulabschluss unentgeltlich. Die Materialkosten sind zu
 verrechnen.
 2 Die übrigen Kandidatinnen und Kandidaten übernehmen höchstens 60 Prozent der Kosten.
+
 3 Werden die Validierungsverfahren von Dritten durchgeführt, wird ein Pauschalbeitrag an die Kosten
 
 ausgerichtet. Die Pauschalen werden so bemessen, dass sie die Kosten decken und das Verfahren nicht
@@ -1914,7 +1937,6 @@ d
 höchstens 80 Prozent für Massnahmen gemäss Artikel 104 Absatz 1 Buchstaben e und f.
 
 2 Die Finanzierung erfolgt in Form von Pauschalen.
-
 3 Die Erziehungsdirektion legt durch Verordnung die jeweiligen Pauschalen fest.
 
 Art. 132
@@ -1996,7 +2018,6 @@ gebührenfrei.
 2 Der Besuch von Vorlehren ist gebührenfrei.
 
 Art. 136
-
 Gebührenerlass
 1 In Härtefällen kann die Schulleitung auf Gesuch hin die Gebühren für den Besuch von kostenpflichtigen
 
@@ -2045,6 +2066,7 @@ berücksichtigt, sofern eine solche geführt wird.
 8. Interkantonaler Schulbesuch
 Art. 140
 Als ausserkantonale Lernende gelten
+
 a
 
 solche, deren Standort des Lehrbetriebs gemäss Artikel 9 BBV [SR 412.101] nicht im Kanton
@@ -2136,6 +2158,7 @@ Anbieter von Bildungsgängen der höheren Berufsbildung ohne eidgenössische ode
 Anerkennung, die vom Kanton nach bisherigem Recht unterstützt worden sind, haben bis spätestens 31.
 Dezember 2010 ein Gesuch um Anerkennung einzureichen.
 Art. 145
+
 Leistungsvereinbarungen
 Die nach bisherigem Recht abgeschlossenen Leistungsvereinbarungen sind bis spätestens 1. Januar
 2007 anzupassen.
@@ -2160,7 +2183,6 @@ Ende Schuljahr 2005/06.
 
 Art. 147
 Vorkurse für Gesundheitsberufe
-
 1 Zur Vorbereitung auf altrechtliche Ausbildungsgänge für Gesundheitsberufe kann der Kanton Vorkurse
 
 für Gesundheitsberufe anbieten oder Dritte mit der Durchführung beauftragen.
@@ -2191,6 +2213,7 @@ Erziehungsdirektion (Organisationsverordnung, OrV ERZ): [BSG 152.221.181]
 5. Kantonale Waldverordnung vom 29. Oktober 1997 (KwaV): [BSG 921.111]
 Art. 152
 Aufhebung von Erlassen
+
 1. Verordnung vom 19. August 1992 über die Förderung der Erwachsenenbildung (EFV) (BSG
 434.111),
 2. Verordnung vom 25. Oktober 2000 über die Berufsbildung und die Berufsberatung (BerV) (BSG
@@ -2203,9 +2226,8 @@ Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
 Anhang 1
-zu Artikel 47
+zu Artikel 47 (BerV)
 1. Ressourcen für Schulleitungen
-
 1.1 Der Schulleitungspool stellt einen Bestandteil des Globalbudgets der Schulen dar. Die
 Festlegung der Beschäftigungsgradprozente für den Schulleitungspool erfolgt im Rahmen der
 Leistungsvereinbarungen zwischen dem Mittelschul- und Berufsbildungsamt und den Schulen.
@@ -2224,7 +2246,7 @@ der Anzahl Mitarbeitenden pro Schule sowie
 
 d
 
-der Anzahl Angebote.
+... [Aufgehoben am 8. 4. 2009]
 
 1.3 Dem Schulleitungspool zugewiesene Ressourcen können durch die Anstellungsbehörde auf
 Antrag der Schulleitung anders als für die Schulleitung und nicht in Form von
@@ -2250,6 +2272,7 @@ anstellungsrechtlichen Ansprüche der die entsprechenden Beschäftigungsgrade in
 Person.
 2.4 Die Schulleitung entscheidet über die Aufteilung der zur Verfügung stehenden
 Beschäftigungsgrade auf die einzelnen Lehrkräfte.
+
 2.5 Zur Abgeltung der Klassenleitung wird der Schulpool um eine Lektion für Klassen der
 Vollzeitausbildung und um eine halbe Lektion für Klassen der dualen Berufsbildung erhöht.
 Massgebend ist dabei die im Rahmen der Berufsschulorganisation bewilligte Anzahl Klassen.
@@ -2266,9 +2289,16 @@ Schulleitungs- und der Schulpool um höchstens 50 Prozent vergrössert werden.
 Anhang 2
 9.11.2005 V
 BAG 05–136, in Kraft am 1. 1. 2006
-
 Änderungen
 28.3.2007 V
 über die Anstellung der Lehrkräfte, BAG 07–57 (Art. 104), in Kraft am 1. 8. 2007
 7.11.2007 V
 Mittelschulverordnung, BAG 08–9 (Art. 93), in Kraft am 1. 8. 2008
+8.4.2009 V
+BAG 09–46, in Kraft am 1. 7. 2009
+Übergangsbestimmungen
+1. Artikel 121 Absatz 2 der BerV gilt erstmals für die Jahresrechnung 2009 der subventionierten
+Anbieter.
+2. Bei Lehrkräften an Kaufmännischen Berufsfachschulen gemäss Anhang 1 der LAV, welche mit
+Lizentiat/Master/Staatsexamen/Diplom Universität bei fehlender Vorbildung ohne Vorstufenabzug
+eingereiht worden sind, wird die Einreihung nicht korrigiert.
