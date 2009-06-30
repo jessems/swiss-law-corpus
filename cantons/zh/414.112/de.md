@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.112"
 title: "Personalverordnung der Zürcher Fachhochschule"
 lang: "de"
-version: "2008-08-01"
-source: "https://zh.odat.ch/cc/414.112-062.html"
+version: "2009-07-01"
+source: "https://zh.odat.ch/cc/414.112-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22905"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -358,7 +358,7 @@ Preisgelder, die Angestellte für Leistungen im Rahmen ihrer Tätigkeit an der H
 
 <sup>1</sup> Die Hochschulen sorgen für den vollständigen Abbau oder Ausgleich eines positiven oder negativen Saldos von Kontokorrent- und Überzeitstunden, die am 31. Juli 2008 ausgewiesen werden.
 
-<sup>2</sup> Der Abbau oder Ausgleich hat bis spätestens 31. Juli 2010 zu erfolgen. Ist dies aus zwingenden Gründen nicht möglich, erfolgt eine finanzielle Abgeltung.
+<sup>2</sup> Der Abbau oder Ausgleich hat bis spätestens 31. Juli 2012 zu erfolgen. Ist dies aus zwingenden Gründen nicht möglich, erfolgt eine finanzielle Abgeltung.[^6]
 
 ###### § 51 Weiterbildungs- oder Forschungssemester
 
@@ -375,7 +375,8 @@ Assistierende, die am 31. Juli 2008 in Lohnklasse 17 eingereiht sind, verbleiben
 <sup>2</sup> § 34 tritt am 1. August 2009 in Kraft.
 
 [^1]: OS 63, 428; Begründung siehe ABl 2008, 1327. Inkrafttreten: 1. August 2008.
-[^2]: LS 414.20.
-[^3]: LS 177.201, LS 177.21.
+[^2]: LS 414.10.
+[^3]: Heute: BVK Personalvorsorge des Kantons Zürich.
 [^4]: LS 177.10.
 [^5]: Inkrafttreten von § 34: 1. August 2009.
+[^6]: Fassung gemäss RRB vom 29. April 2009 (OS 64, 241; ABl 2009, 665). In Kraft seit 1. Juli 2009.
