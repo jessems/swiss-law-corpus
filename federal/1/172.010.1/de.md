@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20090101-de-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20090701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 1. Januar 2009)
+vom 25. November 1998 (Stand am 1. Juli 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43, 47 und 57f Absatz 1 zweiter Satz des
@@ -789,7 +789,8 @@ Organisation der Bundesverwaltung
 a.
 
 Gesamtplanungen, die alle Politikbereiche des Bundes umfassen; dazu gehören die Richtlinien der Regierungspolitik nach Artikel 18 und die Jahresziele
-des Bundesrates nach Artikel 19 als Sachplanungen sowie die Finanzplanungen nach Finanzhaushaltsgesetz vom 6. Oktober 198921 und nach Finanzhaushaltsverordnung vom 11. Juni 199022;
+des Bundesrates nach Artikel 19 als Sachplanungen sowie die Finanzplanungen nach Finanzhaushaltsgesetz vom 6. Oktober 198921 und nach
+Finanzhaushaltsverordnung vom 11. Juni 199022;
 
 b.
 
@@ -1621,14 +1622,12 @@ Chanzlia federala
 1. Verwaltungseinheiten der zentralen Bundesverwaltung:
 Keine
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
-Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter50
+Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter
 Préposé fédéral à la protection des données et à la transparence
 Incaricato federale della protezione dei dati e della trasparenza
 Incumbensà federal per la protecziun da datas e per la transparenza
 
 49
-
-50
 
 24
 
@@ -1653,11 +1652,11 @@ der V vom 27. April 2005 (AS 2005 2885), Ziff. II 1 der V vom 26. Okt. 2005
 vom 22. Aug. 2007 (AS 2007 3967), Anhang Ziff. II 1 der Revisionsaufsichtsverordnung
 vom 22. Aug. 2007 (SR 221.302.3), Anhang Ziff. 1 der Finanzmarktprüfverordnung vom
 15. Okt. 2008 (SR 956.161), Anhang Ziff. 4 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat (SR 732.21), Ziff. II der V vom 12. Dez. 2008
-(AS 2008 6401 6405) und Art. 8 Ziff. 1 der Landeskommunikationsverordnung vom
-12. Dez. 2008, in Kraft seit 1. Jan. 2009 (SR 194.11).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
+(AS 2008 6401 6405), Art. 8 Ziff. 1 der Landeskommunikationsverordnung vom
+12. Dez. 2008 (SR 194.11) und Ziff. II der V vom 24. Juni 2009, in Kraft seit 1. Juli 2009
+(AS 2009 3131).
+Die Bezeichnung diverser Verwaltungseinheiten wurde in Anwendung von Art. 16 Abs. 3
+der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
@@ -1687,27 +1686,17 @@ Direcziun politica
 Direktion für Völkerrecht
 Direction du droit international public
 Direzione del diritto internazionale pubblico
-Direcziun da dretg internaziunal public51
+Direcziun da dretg internaziunal public
 Direktion für Entwicklung und Zusammenarbeit
 Direction du développement et de la coopération
 Direzione dello sviluppo e della cooperazione
-Direcziun da svilup e da cooperaziun52
+Direcziun da svilup e da cooperaziun
 Direktion für Ressourcen und Aussennetz
 Direction des ressources et du réseau extérieur
 Direzione delle risorse et della rete esterna
-Direcziun da resursas e da la rait exteriura53
+Direcziun da resursas e da la rait exteriura
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Keine
-51
-52
-53
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 25
 
@@ -1733,9 +1722,9 @@ Office fédéral de la culture
 Ufficio federale della cultura
 Uffizi federal da cultura
 Schweizerisches Bundesarchiv
-Archives fédérales suisses54
-Archivio federale svizzero55
-Archiv federal svizzer56
+Archives fédérales suisses
+Archivio federale svizzero
+Archiv federal svizzer
 Bundesamt für Meteorologie und Klimatologie (MeteoSchweiz)
 Office fédéral de météorologie et de climatologie (MétéoSuisse)
 Ufficio federale di meteorologia e climatologia (MeteoSvizzera)
@@ -1743,39 +1732,25 @@ Uffizi federal per meteorologia e climatologia (MeteoSvizra)
 Bundesamt für Gesundheit
 Office fédéral de la santé publique
 Ufficio federale della sanità pubblica
-Uffizi federal da sanadad publica57
+Uffizi federal da sanadad publica
 Bundesamt für Statistik
 Office fédéral de la statistique
 Ufficio federale di statistica
 Uffizi federal da statistica
-
-54
-55
-56
-57
+Bundesamt für Sozialversicherungen
+Office fédéral des assurances sociales
+Ufficio federale delle assicurazioni sociali
+Uffizi federal d’assicuranzas socialas
 
 26
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
 
-Bundesamt für Sozialversicherungen58
-Office fédéral des assurances sociales
-Ufficio federale delle assicurazioni sociali
-Uffizi federal d’assicuranzas socialas
 Staatssekretariat für Bildung und Forschung
 Secrétariat d’Etat à l’éducation et à la recherche
-Segreteria di Stato per l’educazione e la ricerca59
+Segreteria di Stato per l’educazione e la ricerca
 Secretariat da stadi per furmaziun e perscrutaziun
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Darunter fallen insbesondere:
@@ -1785,12 +1760,12 @@ Settore dei politecnici federali
 Sectur da las scolas politecnicas federalas
 Eidgenössische Technische Hochschule Zürich (ETHZ)
 Ecole polytechnique fédérale de Zürich
-Politecnico federalie di Zurigo
-Scola politecnica federala da Turitg
+Politecnico federale di Zurigo
+Scola politecnica federala Turitg
 Eidgenössische Technische Hochschule Lausanne (ETHL)
 Ecole polytechnique fédérale de Lausanne
 Politecnico federale di Losanna
-Scola politecnica federala da Losanna
+Scola politecnica federala Losanna
 Paul-Scherrer-Institut (PSI)
 Institut Paul Scherrer
 Istituto Paul Scherrer
@@ -1800,24 +1775,9 @@ Institut fédéral de recherches sur la forêt, la neige et le paysage
 Istituto federale di ricerca per la foresta, la neve e il paesaggio
 Institut federal per la perscrutaziun da guaud, naiv e cuntrada
 Eidgenössische Materialprüfungs- und Forschungsanstalt (EMPA)
-Laboratoire fédéral d’essai des matériaux et de recherches
+Laboratoire fédéral d’essai des matériaux et de recherche
 Laboratorio federale di prova dei materiali e di ricerca
 Institut federal da controlla da material e da perscrutaziun
-
-58
-59
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-
-27
-
-172.010.1
-
-Organisation der Bundesverwaltung
-
 Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und
 Gewässerschutz (EAWAG)
 Institut fédéral pour l’aménagement, l’épuration et la protection des eaux
@@ -1829,6 +1789,13 @@ Swissmedic, Institut suisse des produits thérapeutiques
 Swissmedic, Istituto svizzero per gli agenti terapeutici
 Swissmedic, Institut svizzer per products terapeutics
 Swissmedic, Swiss Agency for Therapeutic Products
+
+27
+
+172.010.1
+
+Organisation der Bundesverwaltung
+
 Eidgenössisches Justiz- und Polizeidepartement
 Département fédéral de justice et police
 Dipartimento federale di giustizia e polizia
@@ -1841,7 +1808,7 @@ Secretariat general
 Bundesamt für Justiz
 Office fédéral de la justice
 Ufficio federale di giustizia
-Uffizi federal da guistia
+Uffizi federal da giustia
 Bundesamt für Polizei
 Office fédéral de la police
 Ufficio federale di polizia
@@ -1854,13 +1821,6 @@ Bundesamt für Metrologie (METAS)
 Office fédéral de métrologie (METAS)
 Ufficio federale di metrologia (METAS)
 Uffizi federal da metrologia (METAS)
-
-28
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
-172.010.1
-
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Darunter fallen insbesondere:
 Bundesanwaltschaft
@@ -1875,12 +1835,19 @@ Eidgenössisches Institut für Geistiges Eigentum
 Institut Fédéral de la Propriété Intellectuelle
 Istituto Federale della Proprietà Intellettuale
 Institut Federal da Proprietad Intellectuala
+
+28
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
+
 Dienst für die Überwachung des Post- und Fernmeldeverkehrs
 Service chargé de la surveillance de la correspondance par poste et
 télécommunication
 Servizio di sorveglianza della corrispondenza postale e del traffico delle
 telecomunicazioni
-Servetsch da surveglianza de la correspundenza per posta e telecommunicaziun
+Servetsch da surveglianza dal traffic da posta e da telecommunicaziun
 Eidgenössische Revisionsaufsichtsbehörde (RAB)
 Autorité fédérale de surveillance en matière de révision (ASR)
 Autorità federale di sorveglianza dei revisori (ASR)
@@ -1896,25 +1863,11 @@ Generalsekretariat
 Secrétariat général
 Segreteria generale
 Secretariat general
-Direktion für Sicherheitspolitik60
-Direction de la politique de sécurité
-Direzione della politica di sicurezza
-Direcziun da la politica da securezza
-60
-
-Stabsstelle
-
-29
-
-172.010.1
-
-Organisation der Bundesverwaltung
-
-Direktion Dienst für Analyse und Prävention61
+Direktion Dienst für Analyse und Prävention50
 Direction du Service d’analyse et de prévention
 Direzione del Servizio di analisi e prevenzione
 Direcziun dal servetsch d’analisa e prevenziun
-Direktion Strategischer Nachrichtendienst62
+Direktion Strategischer Nachrichtendienst51
 Direction du renseignement stratégique
 Direzione del Servizio informazioni strategico
 Direcziun dal servetsch d’infurmaziun strategic
@@ -1926,10 +1879,21 @@ Gruppe Verteidigung
 Groupement Défense
 Aggruppamento Difesa
 Gruppa da defensiun
-Planungsstab der Armee
-Etat-major de planification de l’armée
-Stato maggiore di pianificazione dell’esercito
-Stab da planisaziun da l’armada
+
+50
+51
+
+Stabsstelle
+Stabsstelle
+
+29
+
+172.010.1
+
+Armeestab
+Etat-major de l’armée
+Stato maggiore dell’esercito
+Stab da l’armada
 Führungsstab der Armee
 Etat-major de conduite de l’armée
 Stato maggiore di condotta dell’esercito
@@ -1941,7 +1905,7 @@ Instrucziun superiura dal cader da l’armada
 Heer
 Forces terrestres
 Forze terrestri
-Truppas terrestras
+Forzas terrestras
 Luftwaffe
 Forces aériennes
 Forze aeree
@@ -1950,18 +1914,6 @@ Logistikbasis der Armee
 Base logistique de l’armée
 Base logistica dell’esercito
 Basa da logistica da l’armada
-61
-62
-
-30
-
-Stabsstelle
-Stabsstelle
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
-172.010.1
-
 Führungsunterstützungsbasis
 Base d’aide au commandement
 Base d’aiuto alla condotta
@@ -1978,6 +1930,15 @@ Bundesamt für Landestopografie (swisstopo)
 Office fédéral de topographie (swisstopo)
 Ufficio federale di topografia (swisstopo)
 Uffizi federal da topografia (swisstopo)
+
+30
+
+Organisation der Bundesverwaltung
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
+
 Bundesamt für Bevölkerungsschutz
 Office fédéral de la protection de la population
 Ufficio federale della protezione della popolazione
@@ -2001,17 +1962,10 @@ Eidgenössische Finanzverwaltung
 Administration fédérale des finances
 Amministrazione federale delle finanze
 Administraziun federala da finanzas
-
-31
-
-172.010.1
-
-Organisation der Bundesverwaltung
-
 Eidgenössisches Personalamt
 Office fédéral du personnel
 Ufficio federale del personale
-Uffizi federal dal persunal
+Uffizi federal da persunal
 Eidgenössische Steuerverwaltung
 Administration fédérale des contributions
 Amministrazione federale delle contribuzioni
@@ -2023,7 +1977,14 @@ Administraziun federala da duana
 Bundesamt für Informatik und Telekommunikation
 Office fédéral de l’informatique et de la télécommunication
 Ufficio federale dell’informatica e della telecomunicazione
-Uffizi federal da l’informatica e dalla telecommunicaziun
+Uffizi federal d’informatica e da telecommunicaziun
+
+31
+
+172.010.1
+
+Organisation der Bundesverwaltung
+
 Bundesamt für Bauten und Logistik
 Office fédéral des constructions et de la logistique
 Ufficio federale delle costruzioni e della logistica
@@ -2032,7 +1993,7 @@ Uffizi federal per edifizis e logistica
 Darunter fallen insbesondere:
 Eidgenössische Alkoholverwaltung
 Régie fédérale des alcools
-Regia federale degli alcool
+Regìa federale degli alcool
 Administraziun federala d’alcohol
 Eidgenössische Finanzkontrolle
 Contrôle fédéral des finances
@@ -2040,19 +2001,12 @@ Controllo federale delle finanze
 Controlla federala da finanzas
 Eidgenössische Finanzmarktaufsicht
 Autorité fédérale de surveillance des marchés financiers
-Autorità federale vigilanza sui mercati finanziari
+Autorità federale di vigilanza sui mercati finanziari
 Autoritad federala per la surveglianza dals martgads da finanzas
 Pensionskasse des Bundes PUBLICA
 Caisse fédérale de pensions PUBLICA
 Cassa pensioni della Confederazione PUBLICA
 Cassa federala da pensiun PUBLICA
-
-32
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
-172.010.1
-
 Eidgenössisches Volkswirtschaftsdepartement
 Département fédéral de l’économie
 Dipartimento federale dell’economia
@@ -2065,15 +2019,22 @@ Secretariat general
 Preisüberwachung
 Surveillance des prix
 Sorveglianza dei prezzi
-Surveglianza da pretschs
+Surveglianza dals pretschs
 Staatssekretariat für Wirtschaft
 Secrétariat d’Etat à l’économie
-Segretariato di Stato dell’economia
+Segreteria di Stato dell’economia
 Secretariat da stadi per l’economia
+
+32
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
+
 Bundesamt für Berufsbildung und Technologie
 Office fédéral de la formation professionnelle et de la technologie
 Ufficio federale della formazione professionale e della tecnologia
-Uffizi federal per la furmaziun professiunala e per la tecnologia
+Uffizi federal da furmaziun professiunala e da tecnologia
 Bundesamt für Landwirtschaft
 Office fédéral de l’agriculture
 Ufficio federale dell’agricoltura
@@ -2081,7 +2042,7 @@ Uffizi federal d’agricultura
 Bundesamt für Veterinärwesen
 Office vétérinaire fédéral
 Ufficio federale di veterinaria
-Uffizi federal per veterinaria
+Uffizi federal veterinar
 Bundesamt für wirtschaftliche Landesversorgung
 Office fédéral pour l’approvisionnement économique du pays
 Ufficio federale per l’approvvigionamento economico del Paese
@@ -2090,19 +2051,12 @@ Bundesamt für Wohnungswesen
 Office fédéral du logement
 Ufficio federale delle abitazioni
 Uffizi federal d’abitaziuns
-
-33
-
-172.010.1
-
-Organisation der Bundesverwaltung
-
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Darunter fällt insbesondere:
 Wettbewerbskommission
 Commission de la concurrence
 Commissione della concorrenza
-Cummissiun da concurrenza
+Cumissiun da concurrenza
 Eidgenössisches Departement für Umwelt, Verkehr, Energie
 und Kommunikation
 Département fédéral de l’environnement, des transports, de l’énergie
@@ -2115,6 +2069,13 @@ Generalsekretariat
 Secrétariat général
 Segreteria generale
 Secretariat general
+
+33
+
+172.010.1
+
+Organisation der Bundesverwaltung
+
 Bundesamt für Verkehr
 Office fédéral des transports
 Ufficio federale dei trasporti
@@ -2135,13 +2096,6 @@ Bundesamt für Kommunikation
 Office fédéral de la communication
 Ufficio federale delle comunicazioni
 Uffizi federal da communicaziun
-
-34
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
-172.010.1
-
 Bundesamt für Umwelt
 Office fédéral de l’environnement
 Ufficio federale dell’ambiente
@@ -2162,11 +2116,18 @@ Biro per examinar accidents d’aviun e biro per examinar accidents da viafier
 Unabhängige Beschwerdeinstanz für Radio und Fernsehen
 Autorité indépendante d’examen des plaintes en matière de radio-télévision
 Autorità indipendente di ricorso in materia radiotelevisiva
-Autoritad independenta da recurs en dumondas da radio e televisiun
+Autoritad independenta da recurs davart radio e televisiun
+
+34
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
+
 Eidgenössische Flugunfallkommission
 Commission fédérale sur les accidents d’avion
 Commissione federale sugli infortuni aeronautici
-Cumissiun federala davart accidents d’aviun
+Cumissiun federala per accidents d’aviatica
 Eidgenössische Kommunikationskommission
 Commission fédérale de la communication
 Commissione federale delle comunicazioni
@@ -2174,7 +2135,7 @@ Cumissiun federala da communicaziun
 Schiedskommission im Eisenbahnverkehr
 Commission d’arbitrage dans le domaine des chemins de fer
 Commissione d’arbitrato in materia ferroviaria
-Cumissiun da cumpromiss per il traffic da viafier
+Cumissiun da cumpromiss concernent la viafier
 Eidgenössisches Nuklearsicherheitsinspektorat
 Inspection fédérale de la sécurité nucléaire
 Ispettorato federale della sicurezza nucleare

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20090101-it-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20090701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 1° gennaio 2009)
+del 25 novembre 1998 (Stato 1° luglio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43, 47 e 57f capoverso 1, secondo periodo della legge del
@@ -582,7 +582,8 @@ retta con GEMAP;
 
 b.
 
-l’unità amministrativa non è fortemente coinvolta nella preparazione e nell’elaborazione di progetti politici.
+l’unità amministrativa non è fortemente coinvolta nella preparazione e
+nell’elaborazione di progetti politici.
 
 c.
 
@@ -617,7 +618,8 @@ leria federale concludono con le unità amministrative GEMAP convenzioni annuali
 sulle prestazioni.
 2 I dipartimenti o la Cancelleria federale possono rinunciare a una convenzione sulle
 
-prestazioni con un fornitore di prestazioni nell’ambito delle tecnologie dell’informazione e della comunicazione.
+prestazioni con un fornitore di prestazioni nell’ambito delle tecnologie
+dell’informazione e della comunicazione.
 3 Se soltanto una parte di un ufficio è retta con GEMAP, il dipartimento può delega-
 
 re all’ufficio la conclusione della convenzione sulle prestazioni; è fatta salva l’approvazione della convenzione da parte del dipartimento.
@@ -766,9 +768,7 @@ Art. 17
 Pianificazione
 (art. 6 cpv. 1, 25 cpv. 2 lett. a, 32 lett. a, 36 cpv. 1, 51, 52 LOGA)
 
-1 Il Consiglio federale stabilisce le priorità, gli obiettivi e i mezzi delle pianifica-
-
-zioni.
+1 Il Consiglio federale stabilisce le priorità, gli obiettivi e i mezzi delle pianificazioni.
 2 Le pianificazioni del Consiglio federale constano di:
 
 a.
@@ -1610,15 +1610,13 @@ Chancellerie fédérale:
 Chanzlia federala:
 1. Unità dell’Amministrazione federale centrale:
 Nessuna
-2. Unità dell’Amministrazione federale decentralizzata:49
+2. Unità dell’Amministrazione federale decentralizzata:
 Incaricato federale della protezione dei dati e della trasparenza
 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter
 Préposé fédéral à la protection des données et à la transparence
 Incumbensà federal per la protecziun da datas e per la transparernza
 
 48
-
-49
 
 24
 
@@ -1644,12 +1642,12 @@ in vigore dal 1° gen. 2006 (RU 2005 5441), dal n. III 1 dell’O del 10 mar. 20
 all’O del 22 ago. 2007 sull’abilitazione e la sorveglianza dei revisori (RS 221.302.3),
 dal n. 1 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari (RS 956.161),
 dal n. 4 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare
-(RS 732.21), dal n. 1 dell’art. 8 dell’O del 12 dic. 2008 sulla comunicazione
-dell’immagine nazionale (RS 194.11), dal n. II dell’O del 12 dic. 2008 (RU 2008 6401) e
-dal n. II dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6405).
-La designazione dell’unità amministrativa è stata adattata in applicazione
+(RS 732.21), dai n. II delle O del 12 dic. 2008 (RU 2008 6401), del 12 dic. 2008
+(RU 2008 6405), dal n. 1 dell’art. 8 dell’O del 12 dic. 2008 sulla comunicazione
+dell’immagine nazionale (RS 194.11), e dal n. II dell'O del 24 giu. 2009, in vigore dal
+1° lug. 2009 (RU 2009 3131).
+La designazione di alcune unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-Di detta modifica è stato tenuto conto in tutto il presente testo.
 
 Organizzazione del Governo e dell’Amministrazione. O
 
@@ -1679,35 +1677,23 @@ Direcziun politica
 Direzione del diritto internazionale pubblico
 Direktion für Völkerrecht
 Direction du droit international public
-Direcziun da dretg internaziunal public50
+Direcziun da dretg internaziunal public
 Direzione dello sviluppo e della cooperazione
 Direktion für Entwicklung und Zusammenarbeit
 Direction du développement et de la coopération
-Direcziun da svilup e da cooperaziun51
+Direcziun da svilup e da cooperaziun
 Direzione delle risorse e della rete esterna
 Direktion für Ressourcen und Aussennetz
 Direction des ressources et du réseau extérieur
-Direcziun da resursas e da la rait exteriura52
-
-50
-51
-52
-
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Direcziun da resursas e da la rait exteriura
+2. Unità amministrative dell’Amministrazione federale decentralizzata
+Nessuna
 
 25
 
 172.010.1
 
 Organizzazione dell’Amministrazione federale
-
-2. Unità amministrative dell’Amministrazione federale decentralizzata
-Nessuna
 
 Dipartimento federale dell’interno
 Eidgenössisches Departement des Innern
@@ -1726,10 +1712,10 @@ Ufficio federale della cultura
 Bundesamt für Kultur
 Office fédéral de la culture
 Uffizi federal da cultura
-Archivio federale svizzero53
+Archivio federale svizzero
 Schweizerisches Bundesarchiv
-Archives fédérales suisses54
-Archiv federal svizzer55
+Archives fédérales suisses
+Archiv federal svizzer
 Ufficio federale di meteorologia e climatologia (MeteoSvizzera)
 Bundesamt für Meteorologie und Klimatologie (MeteoSchweiz)
 Office fédéral de météorologie et de climatologie (MétéoSuisse)
@@ -1737,40 +1723,26 @@ Uffizi federal per meteorologia e climatologia (MeteoSvizra)
 Ufficio federale della sanità pubblica
 Bundesamt für Gesundheit
 Office fédéral de la santé publique
-Uffizi federal da sanadad publica56
-
-53
-54
-55
-56
-
-26
-
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-
-Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
-
+Uffizi federal da sanadad publica
 Ufficio federale di statistica
 Bundesamt für Statistik
 Office fédéral de la statistique
 Uffizi federal da statistica
 Ufficio federale delle assicurazioni sociali
-Bundesamt für Sozialversicherungen57
+Bundesamt für Sozialversicherungen
 Office fédéral des assurances sociales
 Uffizi federal d’assicuranzas socialas
 Segreteria di Stato per l’educazione e la ricerca
 Staatssekretariat für Bildung und Forschung
 Secrétariat d’Etat à l’éducation et à la recherche
 Secretariat da stadi per furmaziun e perscrutaziun
+
+26
+
+Organizzazione del Governo e dell’Amministrazione. O
+
+172.010.1
+
 2. Unità dell’Amministrazione federale decentralizzata:
 Ne fanno parte segnatamente:
 Settore dei politecnici federali
@@ -1780,11 +1752,11 @@ Sectur da las scolas politecnicas federalas
 Politecnico federale di Zurigo (PFZ)
 Eidgenössische Technische Hochschule Zürich
 Ecole polytechnique fédérale de Zurich
-Scola politecnica federala da Turitg
+Scola politecnica federala Turitg
 Politecnico federale di Losanna (PFL)
 Eidgenössische Technische Hochschule Lausanne
 Ecole polytechnique fédérale de Lausanne
-Scola politecnica federala da Losanna
+Scola politecnica federala Losanna
 Istituto Paul Scherrer (IPS)
 Paul Scherrer Institut
 Institut Paul Scherrer
@@ -1795,20 +1767,8 @@ Institut fédéral de recherches sur la forêt, la neige et le paysage
 Institut federal per la perscrutaziun da guaud, naiv e cuntrada
 Laboratorio federale di prova dei materiali e di ricerca (LPMR)
 Eidgenössische Materialprüfungs- und Forschungsanstalt
-Laboratoire fédéral d’essai des matériaux et de recherches
+Laboratoire fédéral d’essai des matériaux et de recherche
 Institut federal da controlla da material e da perscrutaziun
-
-57
-
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-
-27
-
-172.010.1
-
-Organizzazione dell’Amministrazione federale
-
 Istituto federale per l’approvvigionamento, la depurazione e
 la protezione delle acque (IFADPA)
 Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und
@@ -1820,6 +1780,12 @@ Swissmedic, Schweizerisches Heilmittelinstitut
 Swissmedic, Institut Suisse des produits thérapeutiques
 Swissmedic, Institut svizzer per products terapeutics
 Swissmedic, Swiss Agency for Therapeutic Products
+
+27
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
 
 Dipartimento federale di giustizia e polizia
 Eidgenössisches Justiz- und Polizeidepartement
@@ -1833,7 +1799,7 @@ Secretariat general
 Ufficio federale di giustizia
 Bundesamt für Justiz
 Office fédéral de la justice
-Uffizi federal da guistia
+Uffizi federal da giustia
 Ufficio federale di polizia
 Bundesamt für Polizei
 Office fédéral de la police
@@ -1846,13 +1812,6 @@ Ufficio federale di metrologia (METAS)
 Bundesamt für Metrologie (METAS)
 Office fédéral de métrologie (METAS)
 Uffizi federal da metrologia (METAS)
-
-28
-
-Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
-
 2. Unità dell’Amministrazione federale decentralizzata:
 Ne fanno parte segnatamente:
 Ministero pubblico della Confederazione
@@ -1867,10 +1826,17 @@ Istituto Federale della Proprietà Intellettuale
 Eidgenössisches Institut für Geistiges Eigentum
 Institut Fédéral de la Propriété Intellectuelle
 Institut Federal da Proprietad Intellectuala
+
+28
+
+Organizzazione del Governo e dell’Amministrazione. O
+
+172.010.1
+
 Servizio di sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
 Dienst für die Überwachung des Post- und Fernmeldeverkehrs
 Service chargé de la surveillance de la correspondance par poste et télécommunication
-Servetsch da surveglianza de la correspundenza per posta e telecommunicaziun
+Servetsch da surveglianza dal traffic da posta e da telecommunicaziun
 Autorità federale di sorveglianza dei revisori (ASR)
 Eidgenössische Revisionsaufsichtsbehörde (RAB)
 Autorité fédérale de surveillance en matière de révision (ASR)
@@ -1887,22 +1853,11 @@ Segreteria generale
 Generalsekretariat
 Secrétariat général
 Secretariat general
-
-29
-
-172.010.1
-
-Organizzazione dell’Amministrazione federale
-
-Direzione della politica di sicurezza58
-Direktion für Sicherheitspolitik
-Direction de la politique de sécurité
-Direcziun da la politica da securezza
-Direzione del Servizio di analisi e prevenzione59
+Direzione del Servizio di analisi e prevenzione49
 Direktion Dienst für Analyse und Prävention
 Direction du Service d’analyse et de prévention
 Direcziun dal servetsch d’analisa e prevenziun
-Direzione del Servizio informazioni strategico60
+Direzione del Servizio informazioni strategico50
 Direktion Strategischer Nachrichtendienst
 Direction du renseignement stratégique
 Direcziun dal servetsch d’infurmaziun strategic
@@ -1914,10 +1869,23 @@ Aggruppamento Difesa
 Gruppe Verteidigung
 Groupement Défense
 Gruppa da defensiun
-Stato maggiore di pianificazione dell’esercito
-Planungsstab der Armee
-Etat-major de planification de l’armée
-Stab da planisaziun da l’armada
+
+49
+50
+
+Stato maggiore
+Stato maggiore
+
+29
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
+
+Stato maggiore dell’esercito
+Armeestab
+Etat-major de l’armée
+Stab da l’armada
 Stato maggiore di condotta dell’esercito
 Führungsstab der Armee
 Etat-major de conduite de l’armée
@@ -1929,25 +1897,11 @@ Instrucziun superiura dal cader da l’armada
 Forze terrestri
 Heer
 Forces terrestres
-Truppas terrestras
+Forzas terrestras
 Forze aeree
 Luftwaffe
 Forces aériennes
 Aviatica militara
-58
-59
-60
-
-30
-
-Stato maggiore
-Stato maggiore
-Stato maggiore
-
-Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
-
 Base logistica dell’esercito
 Logistikbasis der Armee
 Base logistique de l’armée
@@ -1968,6 +1922,13 @@ Ufficio federale di topografia (swisstopo)
 Bundesamt für Landestopografie (swisstopo)
 Office fédéral de topographie (swisstopo)
 Uffizi federal da topografia (swisstopo)
+
+30
+
+Organizzazione del Governo e dell’Amministrazione. O
+
+172.010.1
+
 Ufficio federale della protezione della popolazione
 Bundesamt für Bevölkerungsschutz
 Office fédéral de la protection de la population
@@ -1987,13 +1948,6 @@ Segreteria generale
 Generalsekretariat
 Secrétariat général
 Secretariat general
-
-31
-
-172.010.1
-
-Organizzazione dell’Amministrazione federale
-
 Amministrazione federale delle finanze
 Eidgenössische Finanzverwaltung
 Administration fédérale des finances
@@ -2001,7 +1955,7 @@ Administraziun federala da finanzas
 Ufficio federale del personale
 Eidgenössisches Personalamt
 Office fédéral du personnel
-Uffizi federal dal persunal
+Uffizi federal da persunal
 Amministrazione federale delle contribuzioni
 Eidgenössische Steuerverwaltung
 Administration fédérale des contributions
@@ -2013,7 +1967,14 @@ Administraziun federala da duana
 Ufficio federale dell’informatica e della telecomunicazione
 Bundesamt für Informatik und Telekommunikation
 Office fédéral de l’informatique et de la télécommunication
-Uffizi federal da l’informatica e dalla telecommunicaziun
+Uffizi federal d’informatica e da telecommunicaziun
+
+31
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
+
 Ufficio federale delle costruzioni e della logistica
 Bundesamt für Bauten und Logistik
 Office fédéral des constructions et de la logistique
@@ -2036,12 +1997,6 @@ Cassa pensioni della Confederazione PUBLICA
 Pensionskasse des Bundes PUBLICA
 Caisse fédérale de pensions PUBLICA
 Cassa federala da pensiun PUBLICA
-32
-
-Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
-
 Dipartimento federale dell’economia
 Eidgenössisches Volkswirtschaftsdepartement
 Département fédéral de l’économie
@@ -2054,15 +2009,22 @@ Secretariat general
 Sorveglianza dei prezzi
 Preisüberwachung
 Surveillance des prix
-Surveglianza da pretschs
-Segretariato di Stato dell’economia
+Surveglianza dals pretschs
+Segreteria di Stato dell’economia
 Staatssekretariat für Wirtschaft
 Secrétariat d’Etat à l’économie
 Secretariat da stadi per l’economia
+
+32
+
+Organizzazione del Governo e dell’Amministrazione. O
+
+172.010.1
+
 Ufficio federale della formazione professionale e della tecnologia
 Bundesamt für Berufsbildung und Technologie
 Office fédéral de la formation professionnelle et de la technologie
-Uffizi federal per la furmaziun professiunala e per la tecnologia
+Uffizi federal da furmaziun professiunala e da tecnologia
 Ufficio federale dell’agricoltura
 Bundesamt für Landwirtschaft
 Office fédéral de l’agriculture
@@ -2070,7 +2032,7 @@ Uffizi federal d’agricultura
 Ufficio federale di veterinaria
 Bundesamt für Veterinärwesen
 Office vétérinaire fédéral
-Uffizi federal per veterinaria
+Uffizi federal veterinar
 Ufficio federale per l’approvvigionamento economico del Paese
 Bundesamt für wirtschaftliche Landesversorgung
 Office fédéral pour l’approvisionnement économique du pays
@@ -2079,19 +2041,12 @@ Ufficio federale delle abitazioni
 Bundesamt für Wohnungswesen
 Office fédéral du logement
 Uffizi federal d’abitaziuns
-
-33
-
-172.010.1
-
-Organizzazione dell’Amministrazione federale
-
 2. Unità dell’Amministrazione federale decentralizzata:
 Ne fa parte segnatamente:
 Commissione della concorrenza
 Wettbewerbskommission
 Commission de la concurrence
-Cummissiun da concurrenza
+Cumissiun da concurrenza
 
 Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni
@@ -2105,6 +2060,13 @@ Segreteria generale
 Generalsekretariat
 Secrétariat général
 Secretariat general
+
+33
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
+
 Ufficio federale dei trasporti
 Bundesamt für Verkehr
 Office fédéral des transports
@@ -2125,13 +2087,6 @@ Ufficio federale delle comunicazioni
 Bundesamt für Kommunikation
 Office fédéral de la communication
 Uffizi federal da communicaziun
-
-34
-
-Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
-
 Ufficio federale dell’ambiente
 Bundesamt für Umwelt
 Office fédéral de l’environnement
@@ -2152,11 +2107,18 @@ Biro per examinar accidents d’aviun e biro per examinar accidents da viafier
 Autorità indipendente di ricorso in materia radiotelevisiva
 Unabhängige Beschwerdeinstanz für Radio und Fernsehen
 Autorité indépendante d’examen des plaintes en matière de radio-télévision
-Autoritad independenta da recurs en dumondas da radio e televisiun
+Autoritad independenta da recurs davart radio e televisiun
+
+34
+
+Organizzazione del Governo e dell’Amministrazione. O
+
+172.010.1
+
 Commissione federale sugli infortuni aeronautici
 Eidgenössische Flugunfallkommission
 Commission fédérale sur les accidents d’avion
-Cumissiun federala davart accidents d’aviun
+Cumissiun federala per accidents d’aviatica
 Commissione federale delle comunicazioni
 Eidgenössische Kommunikationskommission
 Commission fédérale de la communication
@@ -2164,7 +2126,7 @@ Cumissiun federala da communicaziun
 Commissione d’arbitrato in materia ferroviaria
 Schiedskommission im Eisenbahnverkehr
 Commission d’arbitrage dans le domaine des chemins de fer
-Cumissiun da cumpromiss per il traffic da viafier
+Cumissiun da cumpromiss concernent la viafier
 Ispettorato federale della sicurezza nucleare
 Eidgenössisches Nuklear-Sicherheitsinspektorat
 Inspection fédérale de la sécurité nucléaire
