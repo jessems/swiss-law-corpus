@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.213"
 title: "Reglement über Spesenvergütungen an der Universität Zürich"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/122507/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/122509/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22098"
 format: "pdf"
 ---
@@ -22,28 +22,28 @@ Die Universitätsleitung beschliesst:
 I. Allgemeines
 § 1. Das Spesenreglement der Universität Zürich stützt sich auf Grundlagen
 §§ 64 ff. VVO2 sowie auf die Vorgaben des Kantonalen Steueramtes.
-§ 2. Dieses Reglement gilt für alle Angestellten der Universität Geltungsbereich
+§ 2. 1 Dieses Reglement gilt für alle Angestellten der Universität Geltungsbereich
 Zürich.
-§ 3. Als Spesen gelten die Auslagen, die den Angestellten in Aus- Definition des
-Spesenbegriffs
-übung ihrer Tätigkeit am Arbeitsort oder auf Dienstreisen anfallen.
-Die Angestellten sind verpflichtet, ihre Spesen möglichst tief zu
+2 Die aus Nationalfondsbeiträgen entlöhnten Angestellten der Universität Zürich haben die Reglemente des Schweizerischen Nationalfonds zu beachten.3
+§ 3. 1 Als Spesen gelten die Auslagen, die den Angestellten in Definition des
+Ausübung ihrer Tätigkeit am Arbeitsort oder auf Dienstreisen an- Spesenbegriffs
+fallen.
+2 Die Angestellten sind verpflichtet, ihre Spesen möglichst tief zu
 halten. Aufwendungen, die für die Arbeitsausführung nicht notwendig
 sind, sind von den Angestellten selbst zu tragen.
-Grundsätzlich werden die anfallenden Spesen nach Spesenereignis
-und gegen Originalbeleg abgerechnet und vergütet.
-Es werden den Angestellten folgende geschäftlich bedingten Auslagen ersetzt:
-a) Fahrkosten,
-b) Verpflegungskosten,
-c) Übernachtungskosten,
-d) Übrige Kosten.
+3 Grundsätzlich werden die anfallenden Spesen nach Spesenereignis und gegen Originalbeleg abgerechnet und vergütet.
+4 Es werden den Angestellten folgende geschäftlich bedingten Auslagen ersetzt:
+a. Fahrkosten,
+b. Verpflegungskosten,
+c. Übernachtungskosten,
+d. Übrige Kosten.
 
 II. Fahrkosten
-§ 4. Im Bereich des Zürcher Verkehrsverbundes können Billette Öffentliche
+§ 4. 1 Im Bereich des Zürcher Verkehrsverbundes können Billette Öffentliche
 zweiter Klasse, ausserhalb des Verbundgebietes solche erster Klasse Verkehrsmittel
 verrechnet werden.
 
-1. 1. 06 - 51
+1. 7. 09 - 65
 
 1
 
@@ -51,58 +51,59 @@ verrechnet werden.
 
 Spesenreglement
 
-Wer regelmässig dienstlich öffentliche Verkehrsmittel benützt
+2 Wer regelmässig dienstlich öffentliche Verkehrsmittel benützt
 (mindestens doppelter Betrag des Jahres-Halbtaxabonnements pro
 Jahr), erhält die Kosten eines Halbtaxabonnements (maximal 2-JahresAbo) vergütet. In diesen Fällen werden nur noch die effektiven halben
 Kosten vergütet.
+
 Flugreisen
 
-§ 5. Bei Flugreisen werden grundsätzlich die Kosten der Economy Klasse entschädigt. Die Vergütung der Business-Klasse ist in
+§ 5. 1 Bei Flugreisen werden grundsätzlich die Kosten der Economy Klasse entschädigt. Die Vergütung der Business-Klasse ist in
 Ausnahmefällen zulässig. Es sind die günstigsten Flugverbindungen zu
 wählen.
-Meilengutschriften, Bonuspunkte und Prämien usw., die den Angestellten anlässlich von Geschäftsreisen von den Luftverkehrsgesellschaften gutgeschrieben werden, sind wieder für geschäftliche Zwecke
+2 Meilengutschriften, Bonuspunkte und Prämien usw., die den Angestellten anlässlich von Geschäftsreisen von den Luftverkehrsgesellschaften gutgeschrieben werden, sind wieder für geschäftliche Zwecke
 zu verwenden.
 
 Privates Fahrzeug und Taxifahrten
 
-§ 6. Grundsätzlich sind für Dienstfahrten die öffentlichen Verkehrsmittel zu benützen.
-Wird trotz guter öffentlicher Verkehrsverbindung das eigene Fahrzeug oder ein Taxi benützt, werden nur die Kosten des öffentlichen
-Verkehrsmittels vergütet.
-Die Kosten für den Gebrauch eines privaten Fahrzeuges oder Taxis
-werden nur vergütet, wenn durch deren Benützung eine wesentliche
-Zeit- oder Kostenersparnis erzielt wird oder die Verwendung der
+§ 6. 1 Grundsätzlich sind für Dienstfahrten die öffentlichen Verkehrsmittel zu benützen.
+2 Wird trotz guter öffentlicher Verkehrsverbindung das eigene
+Fahrzeug oder ein Taxi benützt, werden nur die Kosten des öffentlichen Verkehrsmittels vergütet.
+3 Die Kosten für den Gebrauch eines privaten Fahrzeuges oder
+Taxis werden nur vergütet, wenn durch deren Benützung eine wesentliche Zeit- oder Kostenersparnis erzielt wird oder die Verwendung der
 öffentlichen Verkehrsmittel unzumutbar ist oder solche nicht zur Verfügung stehen.
-Die Kilometerentschädigung für die Benützung eines privaten
-Fahrzeuges beträgt Fr. 0.60.
-Massgebend für die Kilometerentschädigung ist der kürzeste oder
-schnellste Weg vom Arbeits- oder Wohnort zum auswärtigen
-Dienstort.
-Schäden an den anlässlich von Dienstreisen verwendeten Privatfahrzeugen und der Bonusverlust in der Haftpflichtversicherung werden nach Massgabe der Bestimmungen der von der Finanzdirektion
+4 Die Kilometerentschädigung für die Benützung eines privaten
+Fahrzeuges beträgt Fr. 0.70.4
+5 Massgebend für die Kilometerentschädigung ist der kürzeste oder
+schnellste Weg vom Arbeits- oder Wohnort zum auswärtigen Dienstort.
+6 Schäden an den anlässlich von Dienstreisen verwendeten Privatfahrzeugen und der Bonusverlust in der Haftpflichtversicherung werden nach Massgabe der Bestimmungen der von der Finanzdirektion
 des Kantons Zürich abgeschlossenen Versicherung gedeckt.
 
 Geschäftswagen
 
 § 7. Wird von der Universität Zürich für Dienstfahrten ein Fahrzeug zur Verfügung gestellt, so darf dieses ausschliesslich für Dienstfahrten benutzt werden.
 
+III. Verpflegungs- und Übernachtungskosten
+Auswärtige
+Verpflegung
+
+§ 8. 1 Ein genereller Anspruch auf Entschädigung der auswärtigen Verpflegung besteht nicht.
 2
 
 Spesenreglement
 
 415.213
 
-III. Verpflegungs- und Übernachtungskosten
-§ 8. Ein genereller Anspruch auf Entschädigung der auswärtigen Auswärtige
-Verpflegung
-Verpflegung besteht nicht.
-Bei Auslagen für die Verpflegung im Zusammenhang mit dienstlichen Tätigkeiten werden die tatsächlichen Kosten, welche Fr. 15
+2 Bei Auslagen für die Verpflegung im Zusammenhang mit dienstlichen Tätigkeiten werden die tatsächlichen Kosten, welche Fr. 15
 übersteigen, höchstens aber Fr. 30 pro Hauptmahlzeit und Angestellten vergütet.
-Im Flugpreis und im Hotel-Übernachtungspreis eingeschlossene
+3 Im Flugpreis und im Hotel-Übernachtungspreis eingeschlossene
 Mahlzeiten werden nicht zusätzlich vergütet.
-Wenn es im dienstlichen Interesse liegt, können Angestellte Drittpersonen einladen. Es werden die Gesamtkosten vergütet.
-§ 9. Für Übernachtungen werden in der Regel die Ansätze für ÜbernachtungsHotels mittlerer Preislage vergütet. Auf Grund örtlicher Gegebenhei- kosten
+4 Wenn es im dienstlichen Interesse liegt, können Angestellte Drittpersonen einladen. Es werden die Gesamtkosten vergütet.
+
+§ 9. 1 Für Übernachtungen werden in der Regel die Ansätze für ÜbernachtungsHotels mittlerer Preislage vergütet. Aufgrund örtlicher Gegebenhei- kosten
 ten können ausnahmsweise die Kosten einer höheren Preiskategorie
 entschädigt werden.
-Vergütet werden die tatsächlichen Hotelkosten einschliesslich
+2 Vergütet werden die tatsächlichen Hotelkosten einschliesslich
 Frühstück, aber ohne Privatauslagen. Bei privater Unterkunft bei
 Verwandten oder Freunden werden die effektiven Kosten bis Fr. 80
 pro Nacht für ein Geschenk für die Gastgeber vergütet.
@@ -121,8 +122,11 @@ Spezialisten».
 V. Administrative Bestimmungen
 § 12. Allfällige Spesenvorschüsse sind durch die zuständige Vor- Spesenvorschuss
 gesetzte oder den zuständigen Vorgesetzten zu genehmigen.
-
-1. 1. 06 - 51
+§ 13. 1 Die Abrechnungen über Spesenvergütungen sind in der SpesenRegel am Ende jeden Monats zusammen mit den Originalbelegen und abrechnung
+mit folgenden Angaben einzureichen:
+a. Ort und Zweck des auswärtigen Aufenthaltes,
+b. Dauer der Dienstreise,
+1. 7. 09 - 65
 
 3
 
@@ -130,37 +134,27 @@ gesetzte oder den zuständigen Vorgesetzten zu genehmigen.
 
 Spesenreglement
 
-Spesenabrechnung
-
-§ 13. Die Abrechnungen über Spesenvergütungen sind in der
-Regel am Ende jeden Monats zusammen mit den Originalbelegen und
-mit folgenden Angaben einzureichen:
-a) Ort und Zweck des auswärtigen Aufenthaltes,
-b) Dauer der Dienstreise,
-c) Höhe der vergütungsberechtigten Mehrauslagen für Hauptmahlzeiten,
-d) Nebenauslagen,
-e) Fahrkosten bzw. Kilometerzahl,
-f) weitere Auslagen,
-g) Vergütungen für das Übernachten,
-h) Personalien und Zahlungsverbindung für die Überweisung.
-Sämtliche Spesenabrechnungen müssen von der oder vom Vorgesetzten geprüft und visiert werden.
-
+c. Höhe der vergütungsberechtigten Mehrauslagen für Hauptmahlzeiten,
+d. Nebenauslagen,
+e. Fahrkosten bzw. Kilometerzahl,
+f. weitere Auslagen,
+g. Vergütungen für das Übernachten,
+h. Personalien und Zahlungsverbindung für die Überweisung.
+2 Sämtliche Spesenabrechnungen müssen von der oder vom Vorgesetzten geprüft und visiert werden. Mit der Unterzeichnung bestätigt die oder der Vorgesetze die Einhaltung des Spesenreglements.4
 Besondere Fälle
 
-§ 14. Die Verwaltungsdirektion der Universität Zürich informiert
-über Regelungen, die sie zum Vollzug der Vorschriften über den Ersatz
-von Barauslagen erlässt.
-Sonderfälle, die durch die vorstehenden Bestimmungen nicht
+§ 14. 1 Die Verwaltungsdirektion der Universität Zürich informiert über Regelungen, die sie zum Vollzug der Vorschriften über den
+Ersatz von Barauslagen erlässt.
+2 Sonderfälle, die durch die vorstehenden Bestimmungen nicht
 erfasst sind, werden durch die Verwaltungsdirektion der Universität
 Zürich geregelt.
 
 VI. Schlussbestimmungen
 Genehmigung
 
-§ 15. Dieses Spesenreglement wurde dem kantonalen Steueramt
-Zürich zur Prüfung unterbreitet und von diesem am 27. Oktober 2005
-genehmigt.
-Auf Grund dieser Genehmigung ist die Universität Zürich von der
+§ 15. 1 Dieses Spesenreglement wurde dem kantonalen Steueramt Zürich zur Prüfung unterbreitet und von diesem am 27. Oktober
+2005 genehmigt.
+2 Aufgrund dieser Genehmigung ist die Universität Zürich von der
 betragsmässigen Bescheinigung der nach tatsächlichem Aufwand
 abgerechneten Spesen in den Lohnausweisen entbunden.
 
@@ -170,9 +164,13 @@ Inkrafttreten
 Kraft.
 
 1
+
+OS 60, 459.
+LS 177.111.
+3 Eingefügt durch URB vom 26. Februar 2009 (OS 64, 303). In Kraft seit 1. Juli
+2009.
+4 Fassung gemäss URB vom 26. Februar 2009 (OS 64, 303). In Kraft seit 1. Juli
+2009.
 2
 
 4
-
-OS 60, 459.
-177.111.
