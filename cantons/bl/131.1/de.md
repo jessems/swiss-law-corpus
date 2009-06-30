@@ -3,22 +3,13 @@ jurisdiction: "BL"
 number: "131.1"
 title: "Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/13086/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/13089/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3212"
 format: "pdf"
 ---
 
-1
-
-131.1
-
-> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den
-Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu
-finden sind. > Mehr
-Erlasstitel
+Erlasstitel:
 
 Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats (Geschäftsordnung des Landrats)
 
@@ -30,21 +21,34 @@ GS-Nr.
 
 32.77
 
-Erlassdatum 21. November 1994 (Landratsprotokoll nicht elektronisch)
-In Kraft seit
+1
+
+131.1
 
 Dekret
 zum Gesetz über die Organisation und die Geschäftsführung des Landrats (Geschäftsordnung des Landrats)
+
+Erlassdatum 21. November 1994 (Landratsprotokoll nicht elektronisch)
+In Kraft seit
+
+1. Juli 1995
+
 Vom 21. November 1994
+
+> Übersicht Systematische Gesetzessammlung des Kantons BL
 GS 32.77
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
+woselbst weitere Links auf die entsprechende Landratsvorlage, auf den
+Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu
+finden sind. > Mehr
 
 Der Landrat des Kantons Basel-Landschaft, gestützt auf § 70 Absatz 2 der
 Kantonsverfassung 1 , beschliesst:
 
-1. Juli 1995
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
 A.
 
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
@@ -52,6 +56,22 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+29.01.2009
+
+36.1129
+
+01.07.2009
+
+mit Ombudsmangesetz
+
+10.12.2008
+
+36.1127
+
+01.07.2009
+
+mit Finanzkontrollgesetz
 
 10.04.2008
 
@@ -103,31 +123,12 @@ LRV 2004/080
 
 01.07.2002
 
-LRV 2002/058
-
 07.02.2002
 
 34.514
 
-01.07.2002
-
-LRV 2001/295
-
 20.09.2001
-
-34.328
-
-01.01.2002
-
-LRV 2001/182
-
 25.01.2001
-
-34.29
-
-01.02.2002
-
-LRV 2000/233
 
 LRV 2007/021
 
@@ -152,9 +153,27 @@ B.
 
 Rechte und Pflichten der Ratsmitglieder
 
+LRV 2002/058
+
 I.
 
 Offenlegung der Interessenbindungen
+
+01.07.2002
+
+LRV 2001/295
+
+34.328
+
+01.01.2002
+
+LRV 2001/182
+
+34.29
+
+01.02.2002
+
+LRV 2000/233
 
 §3
 Äusserung
@@ -162,22 +181,22 @@ Ratsmitglieder, deren persönliche Interessen von einem Geschäft unmittelbar
 betroffen sind, weisen auf diese Interessenbindung hin, wenn sie sich im Landrat,
 im Büro, in der Ratskonferenz, in einer Kommission oder in einer Fraktion dazu
 äussern.
-
+§4
+Kontrolle
+1
+Das Büro des Landrats wacht über die Einhaltung der Offenlegungspflicht.
 1
 
 GS 29.276, SGS 100
 
-81 - 1.9.2008
+83 - 1.9.2009
 
 2
 
 131.1
 
-§4
-Kontrolle
-1
-Das Büro des Landrats wacht über die Einhaltung der Offenlegungspflicht.
 2
+
 Es kann Ratsmitglieder dazu auffordern, sich im Register der Interessenbindungen eintragen zu lassen.
 3
 Das Register der Interessenbindungen wird im Internet publiziert.1
@@ -220,21 +239,10 @@ parlamentarische Arbeit und zur politischen W eiterbildung.
 Es kann Ratsmitgliedern die Teilnahme an Kursen ermöglichen, die von anderer
 Seite durchgeführt werden.
 
-1
-
-Ergänzung vom 1. Dezember 2005 (GS 35.762), in Kraft seit 1. Januar 2006.
-
-3
+IV.
 
 131.1
 
-IV.
-
-Entschädigungen
-
-§9
-Zusammensetzung und Höhe der Entschädigung
-Die Entschädigung setzt sich zusammen aus einem jährlichen Grundbetrag von
 4400 Fr., einem Sitzungsgeld von 50 Fr. pro Stunde und einer W egentschädigung
 von 70 Rp. pro Kilometer.1
 2
@@ -247,8 +255,6 @@ für die Ausarbeitung von Kommissionsberichten ausgerichtet. Jede angebrochene
 Stunde wird als ganze entschädigt.
 4
 Als W egentschädigung kann ein Jahresabonnement des regionalen Tarifverbundes bezogen werden.
-1
-
 § 10
 Ausserordentliche Entschädigungen
 1
@@ -269,6 +275,8 @@ Den Fraktionen werden folgende Beiträge ausgerichtet:
 a. Grundbetrag pro Fraktion und Jahr
 b. Zusatzbetrag pro Mitglied und Jahr
 
+Ergänzung vom 1. Dezember 2005 (GS 35.762), in Kraft seit 1. Januar 2006.
+
 10'000 Fr.
 500 Fr.
 
@@ -276,6 +284,16 @@ b. Zusatzbetrag pro Mitglied und Jahr
 Anpassung der Entschädigungen
 Zu Beginn jeder Amtsperiode kann das Büro dem Landrat eine Anpassung der
 Entschädigungen an die Teuerung beantragen.
+
+Entschädigungen
+
+§9
+Zusammensetzung und Höhe der Entschädigung
+1
+Die Entschädigung setzt sich zusammen aus einem jährlichen Grundbetrag von
+1
+
+3
 
 1
 2
@@ -289,7 +307,7 @@ Fassung vom 1. Dezember 2005 (GS 35.762), in Kraft seit 1. Januar 2006.
 Fassung vom 1. Dezember 2005 (GS 35.762), in Kraft seit 1. Januar 2006.
 Ergänzung vom 1. Dezember 2005 (GS 35.762), in Kraft seit 1. Januar 2006.
 
-81 - 1.9.2008
+83 - 1.9.2009
 
 4
 
@@ -401,7 +419,7 @@ Ergänzung vom 7. Februar 2002 (GS 34.515), in Kraft seit 1. Juli 2002.
 
 Ergänzung vom 23. September 2004 (GS 35.251), in Kraft seit 1. Januar 2005.
 
-81 - 1.9.2008
+83 - 1.9.2009
 
 6
 
@@ -514,7 +532,7 @@ W enn kantonale Beamtinnen und Beamte oder Angestellte zu einem Hearing
 
 1
 
-81 - 1.9.2008
+83 - 1.9.2009
 
 8
 
@@ -640,7 +658,7 @@ Fassung vom 1. Dezember 2005 (GS 35.762), in Kraft seit 1. Januar 2006.
 Fassung vom 1. Dezember 2005 (GS 35.762), in Kraft seit 1. Januar 2006.
 Fassung vom 25. Januar 2001 (GS 34.29), in Kraft seit 1. Februar 2001.
 
-81 - 1.9.2008
+83 - 1.9.2009
 
 10
 
@@ -773,7 +791,7 @@ Fassung vom 1. Dezember 2005 (GS 35.762), in Kraft seit 1. Januar 2006.
 Aufgehoben am 1. Dezember 2005 (GS 35.762), mit Wirkung ab 1. Januar 2006.
 Aufgehoben am 1. Dezember 2005 (GS 35.762), mit Wirkung ab 1. Januar 2006.
 
-81 - 1.9.2008
+83 - 1.9.2009
 
 12
 f.
@@ -834,10 +852,10 @@ als möglich auch die Fraktionen, indem sie:
 a. administrative Aufgaben, insbesondere im Versandwesen, übernimmt;
 b. für Präsidenten und Präsidentinnen sowie für Berichterstatter und Berichterstatterinnen Bürogeräte bereitstellt;
 c. bei der Erstellung von Kommissionsberichten mitwirkt.
-§ 44
+§ 44 1
 Finanzkontrolle
-Die Kommissionen können der Finanzkontrolle unter Mitteilung an die Präsidentin
-oder den Präsidenten der Finanzkommission, an das Büro und an den Regierungsrat Aufträge im Rahmen des Finanzhaushaltsgesetzes erteilen.
+Die Kommissionen können der Finanzkontrolle unter Mitteilung an die Finanzkommission, an das Büro und an den Regierungsrat resp. an das Kantonsgericht
+Aufträge im Rahmen des Finanzkontrollgesetzes erteilen.
 
 Parlamentarische Untersuchungskommissionen (PUK)
 
@@ -883,13 +901,15 @@ Postulat umwandeln.
 6
 Ein Antrag auf Verkürzung der Behandlungsfrist einer Motion oder eines
 Postulats muss bei der Einreichung im W ortlaut des Vorstosses enthalten sein.
-Über den Antrag ist unmittelbar nach dem Überweisungsbeschluss abzustimmen.1
+Über den Antrag ist unmittelbar nach dem Überweisungsbeschluss abzustimmen.2
 
 1
+2
 
+Fassung vom 10. Dezember 2008 (GS 36.1127), in Kraft seit 1. Juli 2009.
 Ergänzung vom 20. September 2001 (GS 34.329), in Kraft seit 1. Januar 2002.
 
-81 - 1.9.2008
+83 - 1.9.2009
 
 14
 
@@ -937,6 +957,20 @@ Dringlichkeit
 Motionen, Postulate und Interpellationen können auf Antrag sofort nach ihrer
 Begründung behandelt werden, sofern zwei Drittel der anwesenden Ratsmitglieder sie für dringlich erklären. In diesem Fall hat der Regierungsrat an der
 gleichen Sitzung Stellung zu nehmen.
+§ 50
+Resolution
+Resolutionsbegehren sind bis zum Beginn der Landratssitzung schriftlich und
+unterzeichnet beim Ratspräsidenten oder bei der Ratspräsidentin einzureichen.
+
+1
+
+1
+2
+3
+
+Fassung vom 16. Februar 2006 (GS 35.900), in Kraft seit 1. April 2006.
+Fassung vom 1. Dezember 2005 (GS 35.762), in Kraft seit 1. Januar 2006.
+Aufgehoben am 1. Dezember 2005 (GS 35.762), mit Wirkung ab 1. Januar 2006.
 
 15
 
@@ -981,11 +1015,6 @@ II.
 
 Parlamentarische Initiative
 
-§ 50
-Resolution
-Resolutionsbegehren sind bis zum Beginn der Landratssitzung schriftlich und
-unterzeichnet beim Ratspräsidenten oder bei der Ratspräsidentin einzureichen.
-
 § 53
 Einreichung und Überweisung
 1
@@ -997,21 +1026,11 @@ werden soll.
 
 1
 2
-3
-
-1
-2
-
-1
-
-Fassung vom 16. Februar 2006 (GS 35.900), in Kraft seit 1. April 2006.
-Fassung vom 1. Dezember 2005 (GS 35.762), in Kraft seit 1. Januar 2006.
-Aufgehoben am 1. Dezember 2005 (GS 35.762), mit Wirkung ab 1. Januar 2006.
 
 Fassung vom 1. Dezember 2005 (GS 35.762), in Kraft seit 1. Januar 2006.
 Fassung vom 1. Dezember 2005 (GS 35.762), in Kraft seit 1. Januar 2006.
 
-81 - 1.9.2008
+83 - 1.9.2009
 
 16
 
@@ -1052,6 +1071,21 @@ eine Vorlage des Regierungsrats und der Gerichte.
 2
 Der Regierungsrat nimmt in der Beratung Stellung zur Vorlage.
 
+g.
+h.1
+2 2
+
+Vorlagen zu Informatikprojekten müssen Auskunft geben über:
+a. die federführende Direktion, die Projektleitung und den Steuerungsausschuss;
+b. die Zusammenstellung der Vollkosten samt Nachweis der eigenen Personalressourcen;
+c. den Projektterminplan mit Anfangstermin, Endtermin und Meilensteinen;
+d. die Begründung des Evaluationsergebnisses;
+e. das interne und externe Kommunikationskonzept;
+f. das Ausbildungskonzept;
+g. das interne und externe Projektcontrolling;
+h. die Risiken und den Umgang mit Risiken.
+
+IV.
 III.
 
 Vorlagen
@@ -1062,6 +1096,13 @@ Vorlagen können beraten werden, wenn sie den Ratsmitgliedern acht Tage
 vorher zugestellt worden sind.
 2
 Der Landrat kann mit der Mehrheit von zwei Dritteln der anwesenden Ratsmitglieder Ausnahmen von Absatz 1 beschliessen.
+
+Regierungsplanung und Rechenschaftsberichte
+
+§ 59
+Grundlegende Pläne staatlicher Tätigkeiten
+Der Landrat kann bei der Genehmigung grundlegender Pläne staatlicher Tätigkeiten Richtlinien für die weitere Bearbeitung erlassen.
+
 1
 
 § 58
@@ -1087,27 +1128,6 @@ Vorlage auf die Gemeinden;
 
 Ergänzung vom 21. Juni 2007 (GS 36.263), in Kraft seit 1. Januar 2008.
 
-g.
-h.1
-2 2
-
-Vorlagen zu Informatikprojekten müssen Auskunft geben über:
-a. die federführende Direktion, die Projektleitung und den Steuerungsausschuss;
-b. die Zusammenstellung der Vollkosten samt Nachweis der eigenen Personalressourcen;
-c. den Projektterminplan mit Anfangstermin, Endtermin und Meilensteinen;
-d. die Begründung des Evaluationsergebnisses;
-e. das interne und externe Kommunikationskonzept;
-f. das Ausbildungskonzept;
-g. das interne und externe Projektcontrolling;
-h. die Risiken und den Umgang mit Risiken.
-
-IV.
-
-Regierungsplanung und Rechenschaftsberichte
-
-§ 59
-Grundlegende Pläne staatlicher Tätigkeiten
-Der Landrat kann bei der Genehmigung grundlegender Pläne staatlicher Tätigkeiten Richtlinien für die weitere Bearbeitung erlassen.
 § 60
 Amtsbericht
 1
@@ -1117,6 +1137,7 @@ Vorstösse sowie über den Stand begonnener Gesetzgebungsarbeiten, Planungen
 und Vertragsverhandlungen.
 2
 Der Amtsbericht ist dem Landrat bis spätestens 15. Februar vorzulegen.3
+
 § 61
 
 Rechenschaftsbericht über den Vollzug des
@@ -1131,7 +1152,7 @@ Ergänzung vom 1. Dezember 2005 (GS 35.762), in Kraft seit 1. Januar 2006.
 Ergänzung vom 1. Dezember 2005 (GS 35.762), in Kraft seit 1. Januar 2006.
 Fassung vom 1. Dezember 2005 (GS 35.762), in Kraft seit 1. Januar 2006.
 
-81 - 1.9.2008
+83 - 1.9.2009
 
 18
 V.
@@ -1239,25 +1260,38 @@ Kenntnisnahme überweisen.
 
 1
 
+§ 69a 2
+Koordination mit dem Ombudsman
+Gelangt eine Person mit einem Anliegen, das auch den Zuständigkeitsbereich des
+Ombudsman berührt, an den Landrat oder eine Kommission des Landrats, ist das
+Vorgehen im Sinne von § 8a des Gesetzes über den Ombudsman 3 zu koordinieren.
+
+1
+2
+3
+
+Ergänzung vom 25. Januar 2001 (GS 34.40), in Kraft seit 1. März 2001.
+Ergänzung vom 29. Januar 2009 (GS 36.1130), in Kraft seit 1. Juli 2009.
+GS 29.704, SGS 160
+
+83 - 1.9.2009
+
+20
+
+131.1
+
+21
+
 § 70
 Berichte
+1
 Der Regierungsrat und die Kommissionen können dem Landrat Berichte
 zuleiten, die lediglich der Orientierung und der Standortbestimmung dienen und
 keine Anträge enthalten.
 2
 Der Landrat kann darüber auf Beschluss der Ratskonferenz eine Debatte führen.
 
-1
-
-1
-
-Ergänzung vom 25. Januar 2001 (GS 34.40), in Kraft seit 1. März 2001.
-
-81 - 1.9.2008
-
-20
-
-131.1
+II.
 
 § 71
 Erklärungen
@@ -1276,12 +1310,41 @@ I.
 
 Einberufung und Beschlussfähigkeit
 
-21
+§ 72
+Sitzungsort
+Findet eine Sitzung des Landrats ausnahmsweise nicht im Landratssaal in Liestal
+statt, so gibt die Landeskanzlei den Sitzungsort öffentlich bekannt.
+§ 73
+Sitzungstage und Sitzungszeiten
+1
+Die Sitzungen des Landrats finden in der Regel vierzehntäglich an einem
+Donnerstag statt. Der Ratspräsident oder die Ratspräsidentin lädt die Ratsmitglieder und die Mitglieder des Regierungsrats schriftlich unter Beilage der
+Traktandenliste mindestens acht Tage vorher ein.
+2
+In der Sitzungseinladung sind die Sitzungszeiten verbindlich festgelegt. In
+Ausnahmefällen, insbesondere zur Beendigung der Beratung eines Geschäfts,
+kann der Ratspräsident oder die Ratspräsidentin eine Verlängerung um höchstens
+eine halbe Stunde anordnen. Eine darüber hinausgehende Verlängerung bedarf
+der Zustimmung von zwei Dritteln der anwesenden Ratsmitglieder.
+§ 74
+Verhandlungsfähigkeit
+W ird während der Landratssitzung die Verhandlungsfähigkeit bezweifelt, so
+muss sie der Ratspräsident oder die Ratspräsidentin feststellen lassen. Ist der
+Landrat nicht verhandlungsfähig, so hebt der Ratspräsident oder die Ratspräsidentin die Sitzung auf.
+2
+Die Präsenz und die Verhandlungsfähigkeit werden durch den Landschreiber
+oder die Landschreiberin festgestellt.
+
+1
 
 131.1
+Sitzungsordnung, Beratung und Protokoll
 
+§ 75
+Traktandenliste
+Die Ratskonferenz legt Inhalt und Reihenfolge der Traktandenliste für die
+nächste Landratssitzung nach der vorangehenden Landratssitzung fest.
 1bis 1
-
 In zwingenden Fällen kann die Landratspräsidentin oder der Landratspräsident am Sitzungstag eine Änderung der Reihenfolge der Traktandenliste
 anordnen.
 2
@@ -1292,6 +1355,9 @@ Am Sitzungstag können Geschäfte mit einfachem Mehr von der Traktandenliste
 abgesetzt werden. Parlamentarische Vorstösse können unter derselben
 Bedingung nur abgesetzt werden, wenn der Urheber oder die Urheberin des
 Vorstosses abwesend ist und keine Stellvertretung bestimmt worden ist.
+
+1
+
 § 76
 Redeordnung
 W er in der Beratung das W ort ergreifen will, hat sich beim Vizepräsidenten oder
@@ -1303,35 +1369,6 @@ c. die Vertreterinnen und Vertreter der Fraktionen;
 d. die weiteren Ratsmitglieder.
 
 1
-
-§ 72
-Sitzungsort
-Findet eine Sitzung des Landrats ausnahmsweise nicht im Landratssaal in Liestal
-statt, so gibt die Landeskanzlei den Sitzungsort öffentlich bekannt.
-§ 73
-Sitzungstage und Sitzungszeiten
-Die Sitzungen des Landrats finden in der Regel vierzehntäglich an einem
-Donnerstag statt. Der Ratspräsident oder die Ratspräsidentin lädt die Ratsmitglieder und die Mitglieder des Regierungsrats schriftlich unter Beilage der
-Traktandenliste mindestens acht Tage vorher ein.
-2
-In der Sitzungseinladung sind die Sitzungszeiten verbindlich festgelegt. In
-Ausnahmefällen, insbesondere zur Beendigung der Beratung eines Geschäfts,
-kann der Ratspräsident oder die Ratspräsidentin eine Verlängerung um höchstens
-eine halbe Stunde anordnen. Eine darüber hinausgehende Verlängerung bedarf
-der Zustimmung von zwei Dritteln der anwesenden Ratsmitglieder.
-1
-
-§ 74
-Verhandlungsfähigkeit
-1
-W ird während der Landratssitzung die Verhandlungsfähigkeit bezweifelt, so
-muss sie der Ratspräsident oder die Ratspräsidentin feststellen lassen. Ist der
-Landrat nicht verhandlungsfähig, so hebt der Ratspräsident oder die Ratspräsidentin die Sitzung auf.
-2
-Die Präsenz und die Verhandlungsfähigkeit werden durch den Landschreiber
-oder die Landschreiberin festgestellt.
-
-II.
 
 2
 
@@ -1349,41 +1386,29 @@ er oder sie sich ebenfalls in die Rednerliste eintragen.
 Zur Geschäftsordnung wird das W ort auf Verlangen ausserhalb der Reihenfolge
 erteilt. Der Redner oder die Rednerin muss sich auf Bemerkungen zur formellen
 Behandlung des Beratungsgegenstandes oder zur Anwendung der Geschäftsordnung beschränken.
-
 3
 
 § 77
 Verbundene Beratung
 Der Landrat kann mehrere Geschäfte miteinander beraten, wenn sie sachlich
 zusammengehören.
-
-Sitzungsordnung, Beratung und Protokoll
-
-§ 75
-Traktandenliste
-1
-Die Ratskonferenz legt Inhalt und Reihenfolge der Traktandenliste für die
-nächste Landratssitzung nach der vorangehenden Landratssitzung fest.
-
-§ 78
-Sachanträge
-Sachanträge haben die Annahme, Änderung oder Verwerfung einer Vorlage
-oder einzelner Teile einer Vorlage zum Gegenstand.
-2
-Sachanträge sind dem Ratspräsidenten oder der Ratspräsidentin schriftlich und
-
-1
-
 1
 
 Ergänzung vom 1. Dezember 2005 (GS 35.762), in Kraft seit 1. Januar 2006.
 
-81 - 1.9.2008
+83 - 1.9.2009
 
 22
 
 131.1
 
+§ 78
+Sachanträge
+1
+Sachanträge haben die Annahme, Änderung oder Verwerfung einer Vorlage
+oder einzelner Teile einer Vorlage zum Gegenstand.
+2
+Sachanträge sind dem Ratspräsidenten oder der Ratspräsidentin schriftlich und
 unterzeichnet einzureichen. Sie werden nach Möglichkeit durch die Landeskanzlei
 vervielfältigt und ausgeteilt.
 § 79
@@ -1422,16 +1447,35 @@ f. Unterbrechung oder Aufhebung der Landratssitzung.
 W ird ein Ordnungsantrag während der Beratung eines Sachgeschäftes gestellt,
 so ist die Beratung auf diesen Ordnungsantrag zu beschränken und darüber
 abzustimmen, bevor die allgemeine Beratung weitergeführt wird.
+§ 81
+Persönliche Erklärung und Fraktionserklärung
+1
+Jedes Ratsmitglied kann eine persönliche Erklärung abgeben, um Angriffe auf
+seine Person zurückzuweisen.
+2
+Die Fraktionen können Erklärungen zu bestimmten Vorkommnissen abgeben.
+
+1
+2
+
+Fassung vom 2. Mai 2002 (GS 34.521), in Kraft seit 1. Juli 2002.
+Fassung vom 1. Dezember 2005 (GS 35.762), in Kraft seit 1. Januar 2006.
 
 23
 
 131.1
 
+§ 82
+Schluss der Beratung
+Der Ratspräsident oder die Ratspräsidentin schliesst die Beratung, wenn die
+Rednerliste erschöpft ist.
 2
-
 Schluss der Beratung kann auf Antrag beschlossen werden, sofern die Vertreter
 oder Vertreterinnen der Fraktionen gesprochen haben und alle Anträge begründet
 sind.
+
+1
+
 § 83
 Protokoll der Landratssitzungen
 Das Protokoll soll unter Hinweis auf die Akten der beratenen Geschäfte die
@@ -1448,7 +1492,6 @@ Einsprachen sind unverzüglich beim Büro einzureichen. W enn das Büro einen
 4
 Der Antragsteller oder die Antragstellerin kann den Entscheid des Büros innert
 fünf Tagen seit Bekanntgabe beim Landrat anfechten.
-
 1
 
 III.
@@ -1466,12 +1509,6 @@ zu erledigen.
 Unterabänderungsanträge sind vor den Änderungsanträgen und diese vor den
 Hauptanträgen zur Abstimmung zu bringen. Bei einer Abstimmung dürfen nie
 mehr als zwei Anträge einander gegenübergestellt werden.
-
-§ 82
-Schluss der Beratung
-Der Ratspräsident oder die Ratspräsidentin schliesst die Beratung, wenn die
-Rednerliste erschöpft ist.
-
 § 85 1
 Abstimmungsregeln
 1
@@ -1483,40 +1520,22 @@ Abstimmungsergebnis und Abstimmungsverhalten werden auf Bildschirmen
 angezeigt.
 4
 Die Präsidentin oder der Präsident gibt das Abstimmungsergebnis bekannt.
-5
-Abstimmungsergebnis und Abstimmungsverhalten werden in Form einer
-Namensliste im Internet öffentlich zugänglich gemacht.2
-6
-Durch Handerheben wird abgestimmt:
-
-1
-2
-
-1
-2
-
-§ 81
-Persönliche Erklärung und Fraktionserklärung
-1
-Jedes Ratsmitglied kann eine persönliche Erklärung abgeben, um Angriffe auf
-seine Person zurückzuweisen.
-2
-Die Fraktionen können Erklärungen zu bestimmten Vorkommnissen abgeben.
-
 1
 
-Fassung vom 2. Mai 2002 (GS 34.521), in Kraft seit 1. Juli 2002.
 Fassung vom 1. Dezember 2005 (GS 35.762), in Kraft seit 1. Januar 2006.
 
-Fassung vom 1. Dezember 2005 (GS 35.762), in Kraft seit 1. Januar 2006.
-Fassung vom 15. Februar 2007 (GS 36.26), in Kraft seit 1. Juli 2007 (berichtigt am 22. März 2007 (GS 36.67).
-
-81 - 1.9.2008
+83 - 1.9.2009
 
 24
 
 131.1
 
+5
+
+Abstimmungsergebnis und Abstimmungsverhalten werden in Form einer
+Namensliste im Internet öffentlich zugänglich gemacht.1
+6
+Durch Handerheben wird abgestimmt:
 a. in besonderen Fällen auf Anordnung der Präsidentin oder des Präsidenten;
 b. wenn die elektronische Abstimmungsanlage ihren Dienst versagt.
 7
@@ -1527,7 +1546,22 @@ Jedes Ratsmitglied kann die Zählung verlangen.
 8
 Die Ratspräsidentin oder der Ratspräsident kann mitstimmen und gibt bei
 Stimmengleichheit den Stichentscheid.
-§ 86 1
+
+25
+3
+
+Erreichen mehr Personen, als zu wählen sind, das absolute Mehr, so sind jene
+mit der höheren Stimmenzahl gewählt. Ergeben sich wegen gleicher Stimmenzahl
+überzählige Gewählte, so findet ein zweiter W ahlgang statt, bei dem das relative
+Mehr gilt. Ergibt sich erneut Stimmengleichheit, so entscheidet das vom
+Ratspräsidenten oder der Ratspräsidentin gezogene Los.
+4
+Erreichen weniger Personen, als zu wählen sind, das absolute Mehr, so findet
+ein zweiter W ahlgang statt, bei dem das relative Mehr gilt. Ergibt sich dabei
+Stimmengleichheit, so entscheidet das vom Ratspräsidenten oder der Ratspräsidentin gezogene Los.
+
+V.
+§ 86 2
 Abstimmungen mit Namensliste
 Bei einer Abstimmung gemäss § 85 Absatz 5 sind die Namen mit dem Entscheid
 der Stimmenden zu protokollieren.
@@ -1546,49 +1580,7 @@ Stimmen erhalten hat.
 Mit dem relativen Mehr ist gewählt, wer am meisten gültige Stimmen erhalten
 hat.
 
-1
-
-§ 88
-Einzelwahl
-Bei Stimmengleichheit im zweiten W ahlgang findet ein dritter W ahlgang statt.
-Sind auch dann die Stimmen gleich, so entscheidet das vom Ratspräsidenten
-oder der Ratspräsidentin gezogene Los.
-2
-Sind mehrere gleichartige Einzelwahlen vorzunehmen, so kann der Landrat die
-Durchführung aller W ahlen in einem Wahlakt beschliessen.
-
-1
-
-§ 89
-Listenwahl
-1
-Die W ahl mehrerer Mitglieder eines Organs erfolgt gleichzeitig auf einer Liste.
-Diese darf höchstens so viele Namen aufweisen, als Personen zu wählen sind.
-Überzählige Namen werden am Ende der Liste gestrichen.
-2
-Das absolute Mehr wird errechnet, indem die Zahl der gültigen Stimmen durch
-die doppelte Zahl der zu W ählenden geteilt wird. Die auf den Quotienten folgende
-höhere ganze Zahl ist das absolute Mehr.
-3
-Erreichen mehr Personen, als zu wählen sind, das absolute Mehr, so sind jene
-mit der höheren Stimmenzahl gewählt. Ergeben sich wegen gleicher Stimmenzahl
-1
-
-Fassung vom 15. Februar 2007 (GS 36.26), in Kraft seit 1. Juli 2007.
-
-25
-
 131.1
-
-überzählige Gewählte, so findet ein zweiter Wahlgang statt, bei dem das relative
-Mehr gilt. Ergibt sich erneut Stimmengleichheit, so entscheidet das vom
-Ratspräsidenten oder der Ratspräsidentin gezogene Los.
-4
-Erreichen weniger Personen, als zu wählen sind, das absolute Mehr, so findet
-ein zweiter W ahlgang statt, bei dem das relative Mehr gilt. Ergibt sich dabei
-Stimmengleichheit, so entscheidet das vom Ratspräsidenten oder der Ratspräsidentin gezogene Los.
-
-V.
 
 Medien
 
@@ -1603,19 +1595,46 @@ a. die Pressetribüne;
 b. Arbeitsräume;
 c. Schreibgeräte, Telephon, Fax und dergleichen.
 
+1
+
 F.
 
 Schlussbestimmungen
 
 § 91
 Auslegung und Ergänzung
-1
 Der Ratspräsident oder die Ratspräsidentin legt die Geschäftsordnung im
 Einzelfall aus.
 2
 Der Landrat kann mit der Mehrheit von zwei Dritteln der anwesenden Ratsmitglieder ausserordentliche, im Landratsgesetz und in der Geschäftsordnung
 nicht vorgesehene Verfahren beschliessen. Diese dürfen nicht im W iderspruch
 zum Landratsgesetz stehen.
+
+1
+
+§ 88
+Einzelwahl
+Bei Stimmengleichheit im zweiten W ahlgang findet ein dritter W ahlgang statt.
+Sind auch dann die Stimmen gleich, so entscheidet das vom Ratspräsidenten
+oder der Ratspräsidentin gezogene Los.
+2
+Sind mehrere gleichartige Einzelwahlen vorzunehmen, so kann der Landrat die
+Durchführung aller W ahlen in einem Wahlakt beschliessen.
+1
+
+§ 89
+Listenwahl
+1
+Die W ahl mehrerer Mitglieder eines Organs erfolgt gleichzeitig auf einer Liste.
+Diese darf höchstens so viele Namen aufweisen, als Personen zu wählen sind.
+Überzählige Namen werden am Ende der Liste gestrichen.
+2
+Das absolute Mehr wird errechnet, indem die Zahl der gültigen Stimmen durch
+die doppelte Zahl der zu W ählenden geteilt wird. Die auf den Quotienten folgende
+höhere ganze Zahl ist das absolute Mehr.
+1
+2
+
 § 92
 Revision der Geschäftsordnung
 Das Büro, die Kommissionen, die Fraktionen und die Ratsmitglieder können
@@ -1627,16 +1646,19 @@ unterbreiten.
 
 1
 
+Fassung vom 15. Februar 2007 (GS 36.26), in Kraft seit 1. Juli 2007 (berichtigt am 22. März 2007 (GS 36.67).
+Fassung vom 15. Februar 2007 (GS 36.26), in Kraft seit 1. Juli 2007.
+
+83 - 1.9.2009
+
+26
 § 93
 Inkrafttreten
 Die Geschäftsordnung tritt zusammen mit dem Landratsgesetz in Kraft1 .
+www.bl.ch/lex
 
 1
 
 In Kraft seit 1. Juli 1995.
-
-81 - 1.9.2008
-
-26
 
 131.1
