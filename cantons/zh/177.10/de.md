@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.10"
 title: "Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2008-10-01"
-source: "https://zh.odat.ch/cc/177.10-062.html"
+version: "2009-07-01"
+source: "https://zh.odat.ch/cc/177.10-065.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22345"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -177,7 +177,7 @@ Das Arbeitsverhältnis endet durch
 
 ###### § 19[^2] 2. Kündigung im Zusammenhang mit der Leistung oder mit dem Verhalten
 
-<sup>1</sup> Bevor die Anstellungsbehörde eine Kündigung auf Grund mangelnder Leistung oder unbefriedigenden Verhaltens ausspricht, räumt sie der oder dem Angestellten eine angemessene Bewährungsfrist von längstens sechs Monaten ein. Von einer Bewährungsfrist kann ausnahmsweise abgesehen werden, wenn feststeht, dass sie ihren Zweck nicht erfüllen kann.
+<sup>1</sup> Bevor die Anstellungsbehörde eine Kündigung aufgrund mangelnder Leistung oder unbefriedigenden Verhaltens ausspricht, räumt sie der oder dem Angestellten eine angemessene Bewährungsfrist von längstens sechs Monaten ein. Von einer Bewährungsfrist kann ausnahmsweise abgesehen werden, wenn feststeht, dass sie ihren Zweck nicht erfüllen kann.
 
 <sup>2</sup> Vorwürfe, die zu einer Kündigung Anlass geben, müssen durch eine Mitarbeiterbeurteilung oder durch ein gleichwertiges Verfahren belegt werden.
 
@@ -187,9 +187,9 @@ Das Arbeitsverhältnis endet durch
 
 <sup>2</sup> Eine fortgesetzte Kündigungsfrist verlängert sich bis zum nächstfolgenden Monatsende.
 
-###### § 21[^2] 4. Kündigungsschutz bei Diskriminierung auf Grund des Geschlechts
+###### § 21[^2] 4. Kündigungsschutz bei Diskriminierung aufgrund des Geschlechts
 
-Der Kündigungsschutz bei Diskriminierung auf Grund des Geschlechts richtet sich nach dem Gleichstellungsgesetz[^4].
+Der Kündigungsschutz bei Diskriminierung aufgrund des Geschlechts richtet sich nach dem Gleichstellungsgesetz[^4].
 
 ###### § 22 Fristlose Auflösung aus wichtigen Gründen
 
@@ -343,11 +343,11 @@ Die Einsicht in Personendaten kann zur Wahrung überwiegender öffentlicher oder
 
 <sup>4</sup> Die Löhne und weiteren Vergütungen können unter Beachtung der Kündigungsfristen für das Personal gemäss § 17 jederzeit auf dem Verordnungsweg geändert werden.
 
-###### § 41 Teuerungszulagen und Kinderzulagen
+###### § 41 Teuerungszulagen und Familienzulagen
 
 <sup>1</sup> Der Regierungsrat regelt den Anspruch auf Teuerungszulagen. Diese werden in den Grundlohn eingebaut und versichert.
 
-<sup>2</sup> Die Angestellten haben Anspruch auf Kinderzulagen. Der Regierungsrat regelt das Nähere.
+<sup>2</sup> Die Angestellten haben Anspruch auf Familienzulagen. Der Regierungsrat regelt das Nähere.[^9]
 
 ###### § 42 Dienstliche Auslagen, Sachschaden
 
@@ -397,7 +397,7 @@ Die Vereinsfreiheit der Angestellten ist im Rahmen des Verfassungsrechts gewähr
 
 <sup>3</sup> Die Vorgesetzten informieren die Angestellten unter Wahrung von persönlichen und betrieblichen Interessen möglichst frühzeitig über Tatsachen und Vorhaben, die für ihre Tätigkeit von Bedeutung sind.
 
-<sup>4</sup> Dem Personal der Gerichte und Notariate steht ein Mitspracherecht in den es betreffenden Geschäften der Justizverwaltung zu.[^9]
+<sup>4</sup> Dem Personal der Gerichte und Notariate steht ein Mitspracherecht in den es betreffenden Geschäften der Justizverwaltung zu.[^10]
 
 <sup>5</sup> Der Regierungsrat regelt das betriebliche Vorschlagswesen.
 
@@ -415,7 +415,7 @@ Die Angestellten haben sich rechtmässig zu verhalten, die Rechte und Freiheiten
 
 ###### § 51 Amtsgeheimnis
 
-<sup>1</sup> Die Angestellten sind zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, soweit an der Geheimhaltung ein überwiegendes öffentliches oder privates Interesse gemäss § 23 des Gesetzes über die Information und den Datenschutz[^8] besteht oder wenn eine besondere Vorschrift dies vorsieht.[^10]
+<sup>1</sup> Die Angestellten sind zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, soweit an der Geheimhaltung ein überwiegendes öffentliches oder privates Interesse gemäss § 23 des Gesetzes über die Information und den Datenschutz[^8] besteht oder wenn eine besondere Vorschrift dies vorsieht.[^11]
 
 <sup>2</sup> Diese Verpflichtung bleibt nach Beendigung des Arbeitsverhältnisses bestehen.
 
@@ -467,13 +467,13 @@ Die Angestellten können in begründeten Fällen verpflichtet werden, sich einer
 
 ###### § 58 Änderung bisherigen Rechts
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^11]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^12]
 
 ###### § 59 Inkrafttreten
 
 Dieses Gesetz untersteht der Volksabstimmung.
 
-Ein Inkrafttreten dieses Gesetzes setzt die Annahme der Verfassungsbestimmungen über die Änderung des Personalrechts in der Volksabstimmung voraus. Der Regierungsrat bestimmt den Zeitpunkt[^12].
+Ein Inkrafttreten dieses Gesetzes setzt die Annahme der Verfassungsbestimmungen über die Änderung des Personalrechts in der Volksabstimmung voraus. Der Regierungsrat bestimmt den Zeitpunkt[^13].
 
 [^1]: OS 54, 752.
 [^2]: Fassung gemäss G vom 26. September 2005 (OS 60, 517; ABl 2005, 4). In Kraft seit 1. Januar 2006.
@@ -483,7 +483,8 @@ Ein Inkrafttreten dieses Gesetzes setzt die Annahme der Verfassungsbestimmungen 
 [^6]: LS 177.21.
 [^7]: LS 175.2.
 [^8]: LS 170.4.
-[^9]: Fassung gemäss G über die Teilrevision der Strafprozessgesetzgebung vom 27. Januar 2003 (OS 59, 22; ABl 2001, 504). In Kraft seit 1. Januar 2005 (OS 59, 302).
-[^10]: Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
-[^11]: Text siehe OS 54, 765.
-[^12]: In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^9]: Fassung gemäss EG FamZG vom 19. Januar 2009 (OS 64, 142; ABl 2008, 1046). In Kraft seit 1. Juli 2009.
+[^10]: Fassung gemäss G über die Teilrevision der Strafprozessgesetzgebung vom 27. Januar 2003 (OS 59, 22; ABl 2001, 504). In Kraft seit 1. Januar 2005 (OS 59, 302).
+[^11]: Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
+[^12]: Text siehe OS 54, 765.
+[^13]: In Kraft seit 1. Juli 1999 (OS 55, 62).
