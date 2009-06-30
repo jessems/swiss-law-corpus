@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "913.11.1"
 title: "RÈGLEMENT d'application de la loi du 29 novembre 1961 sur les améliorations foncières"
 lang: "fr"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/127134/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/127143/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22710"
 format: "pdf"
 ---
 
-Adopté le 13.01.1988, entrée en vigueur le 09.05.1988 - Etat au 01.10.2006 (en vigueur)
+Adopté le 13.01.1988, entrée en vigueur le 09.05.1988 - Etat au 01.07.2009 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi du 29 novembre 1961 sur les améliorations foncières
@@ -60,21 +60,24 @@ Le service juge de l'opportunité de convoquer les organismes pouvant avoir un i
 (municipalités, services de l'Etat, entreprises et services publics et autres associations habilitées à se prononcer). Lors de
 cette réunion, chaque intéressé communique les renseignements nécessaires à la poursuite de l'étude et indique les
 contraintes à prendre en compte.
-c) Consultation publique 3, 4
+c) Consultation publique 3, 4, 5
 Art. 2c
 1
-La consultation publique est organisée par le service. Le résultat de cette consultation sert de base au préavis que le
-service élabore à l'intention des initiateurs.
+Sous réserve de l'article 85g, la consultation publique est organisée par le service.
 Art. 3
-Signature de la commission de classification 4
+Commission de classification 4, 5
 1
 Le président, à défaut le vice-président, et le secrétaire engagent la commission de classification par leur signature
 collective.
+2
+
+L'âge limite pour exercer l'activité de commissaire est fixé en principe à 70 ans.
+
 Art. 4
-Organisation des enquêtes 2, 4
+Organisation des enquêtes 2, 4, 5
 1
-Les enquêtes incombant aux syndicats d'améliorations foncières en vertu de l'article 63 LAF Asont organisées par le
-service après examen des dossiers.
+Les enquêtes incombant aux syndicats d'améliorations foncières en vertu des articles 63 et 85p LAF Asont organisées par
+le service après examen des dossiers.
 2
 
 La mise à l'enquête de l'avant-projet des travaux est précédée d'une consultation des services de l'Etat, organisée par le
@@ -170,25 +173,28 @@ Mutations de la propriété
 1
 Sous réserve des articles 34 et 53 à 55 du présent règlement, fondés sur l'article 36 de la loi du 23 mai 1972 sur le registre
 foncier A, les mutations de la propriété sont soumises à la forme authentique.
+Art. 9
+Acte authentique lors de mutations de la propriété 1, 5
+1
+Le notaire précise dans l'acte que, sous réserve du sort des versements anticipés, l'acquéreur reprend dans le syndicat les
+droits et obligations du vendeur, notamment que l'acquéreur :
+–
+–
+
+est bénéficiaire ou responsable du paiement de la soulte résultant du nouvel état de propriété ;
+est responsable du paiement des frais du syndicat ;
 
 Améliorations et remembrements fonciers agricoles
 
 913.11.1
 
-Art. 9
-Acte authentique lors de mutations de la propriété 1
-1
-Le notaire précise dans l'acte que, sous réserve du sort des versements anticipés, le ou les acquéreurs reprennent dans le
-syndicat les droits et obligations du vendeur, à savoir:
-– que l'acquéreur est responsable du paiement des frais du syndicat tant que l'enquête sur la répartition des frais
-n'est pas liquidée;
-– que les soultes complémentaires, résultant des mutations provoquées par l'exécution des travaux, sont calculées
-à la valeur d'estimation d'enquête.
-2
+–
 
-Lorsque la mutation porte sur un chapitre cadastral entier, l'acte précise si les versements anticipés doivent être
-remboursés au vendeur ou portés au compte de l'acquéreur. Sur la base d'une pièce justificative remise par les parties au
-caissier du syndicat, celui-ci rembourse les versements anticipés au vendeur ou les transfère sur le compte de l'acquéreur.
+est bénéficiaire ou responsable du paiement des soultes complémentaires, résultant des mutations provoquées
+par l'exécution des travaux, celles-ci étant calculées à la valeur d'estimation d'enquête.
+2
+En cas de mutation, sur la base d'une pièce justificative remise par les parties au caissier du syndicat, celui-ci rembourse
+les versements anticipés au vendeur ou les transfère sur le compte de l'acquéreur.
 Art. 10
 Mutations avant le transfert de propriété (remaniement parcellaire) 4
 1
@@ -267,11 +273,6 @@ Constitution d'un syndicat par la commune 3, 4
 1
 Avant d'ordonner un syndicat d'améliorations foncières en application de l'article 85k LAF A, la municipalité requiert le
 préavis du service.
-
-913.11.1
-
-R. d'applic. LAF
-
 2
 
 Elle communique sa décision au service chargé de procéder à toutes les opérations nécessaires à la constitution et au suivi
@@ -282,7 +283,10 @@ Règles générales d'application 3
 Sous réserve des articles 11a à 11d, les dispositions générales régissant les opérations d'améliorations foncières sont au
 surplus applicables par analogie pour les terrains à bâtir.
 
+913.11.1
 Chapitre II
+
+R. d'applic. LAF
 
 Création du syndicat
 
@@ -363,11 +367,6 @@ Relevé des servitudes
 1
 Le registre foncier dresse, sur demande de l'ingénieur géomètre du syndicat, une liste des numéros des servitudes, des
 charges foncières et des droits annotés.
-
-Améliorations et remembrements fonciers agricoles
-
-913.11.1
-
 Art. 20
 Modifications ultérieures du périmètre 3, 4
 1
@@ -381,6 +380,10 @@ d'application de l'article 85k, alinéa 1 LAF B.
 3
 
 Toutes les modifications de périmètre sont mises à l'enquête.
+
+Améliorations et remembrements fonciers agricoles
+
+913.11.1
 
 4
 
@@ -456,11 +459,6 @@ Emprise supplémentaire
 1
 L'article 97 LAF As'applique par analogie à l'acquisition de l'emprise nécessaire à la correction de routes cantonales et de
 cours d'eau, ou aux élargissements de chemins communaux hors gabarit «améliorations foncières».
-
-913.11.1
-
-R. d'applic. LAF
-
 Art. 29
 Prétention 4
 1
@@ -470,7 +468,10 @@ sous-périmètre.
 
 La valeur nette des immeubles est obtenue en soustrayant la valeur d'emprise de la valeur foncière de l'ancien état.
 
+913.11.1
 SECTION II
+
+R. d'applic. LAF
 
 RÉPARTITION DES IMMEUBLES 4
 
@@ -536,6 +537,8 @@ f.
 g.
 h.
 
+2
+
 Propriétaires inconnus d'un chapitre peu important
 Lorsque la valeur des immeubles ne dépasse pas Fr. 5'000.-, y compris les valeurs passagères et que la
 commission de classification constate qu'un propriétaire demeure inconnu malgré les recherches effectuées, elle
@@ -556,11 +559,6 @@ Lorsque la valeur d'un chapitre, y compris les valeurs passagères, ne dépasse 
 propriétaire(s) font la demande de cession, la commission de classification ne fait pas d'attribution dans le
 nouvel état.
 
-Améliorations et remembrements fonciers agricoles
-2
-
-913.11.1
-
 La valeur de la prétention est versée dans le cadre du paiement des soultes.
 
 Art. 35
@@ -568,6 +566,11 @@ Attribution 4
 1
 Le périmètre dans lequel la commisiion de classification attribue le nouvel état doit correspondre exactement au périmètre
 du syndicat ou du secteur intéressé.
+
+Améliorations et remembrements fonciers agricoles
+
+913.11.1
+
 Art. 36
 Protection des sources 3
 1
@@ -648,16 +651,16 @@ Mise en culture des nouveaux immeubles (secteur agricole ou viticole) 3, 4
 1
 La mise en culture des nouveaux immeubles est autorisée par le département en charge des améliorations foncières Aaux
 conditions prévues par l'article 67 LAF B.
-
-913.11.1
-
-R. d'applic. LAF
-
 Art. 44
 Mise en exploitation des nouveaux immeubles (secteur forestier) 4
 1
 La commission de classification notifie la date de mise en exploitation des forêts aux conditions prévues par l'article 80
 LAF A.
+
+913.11.1
+
+R. d'applic. LAF
+
 Art. 45
 Transfert de propriété des autres droits 3, 4
 1
@@ -749,11 +752,6 @@ Les travaux doivent être exécutés conformément aux documents d'enquête.
 Toutefois, si une modification doit être apportée au moment de la réalisation, commission de classification doit en être
 informée et l'accord des services de l'Etat intéressés (art. 7) doit être obtenu. Lorsqu'une modification implique des charges
 financières, le comité de direction, le service et, le cas échéant, l'entreprise de grands travaux doivent être consultés.
-
-Améliorations et remembrements fonciers agricoles
-
-913.11.1
-
 3
 
 Les modifications comprenant - en cas de changements importants aux limites - un tableau des surfaces et valeurs avant et
@@ -762,7 +760,10 @@ après l'opération sont soumises à tous les propriétaires concernés. Faute d
 
 Le tableau des soultes complémentaires est établi dans la règle après les travaux, conformément aux articles 54 et 55.
 
+Améliorations et remembrements fonciers agricoles
 5
+
+913.11.1
 
 L'article 56 est applicable pour l'inscription au registre foncier.
 
@@ -830,14 +831,14 @@ Disposition d'exécution 3, 4
 1
 Le département en charge des améliorations foncières Aest chargé de l'exécution du présent règlement qui entre
 immédiatement en vigueur.
-Approbation du Conseil fédéral: 09.05.1988.
+Approbation du Conseil fédéral : 09.05.1988.
 
 Tableau des modifications ( RLAF )
 
 913.11.1
 
 en vigueur
-Etat au 01.10.2006
+Etat au 01.07.2009
 
 Règlement d'application de la loi du 29 novembre 1961 sur les
 améliorations foncières (RLAF)
@@ -1090,6 +1091,47 @@ C4, S2
 58
 61
 
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+Modification
+
 1-4,6
 1,3,4,7
 3
@@ -1112,46 +1154,11 @@ t,1
 1-2
 1
 
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
+913.11.1-05
+
+acte
+
+(RA/FAO 17.07.2009)
 
 historique
 historique
@@ -1188,6 +1195,40 @@ historique
 historique
 historique
 historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.07.2009
+
+(RA/FAO 17.07.2009)
+
+abrogé le 01.07.2009
+Actes liés
+Art.
+2c
+3
+3
+4
+9
+
+Alinéa(s)
+1
+t
+2
+1
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Introduction
+Modification
+Modification
+
 historique
 historique
 historique
@@ -1219,6 +1260,7 @@ Art. 4
 
 lien vers article
 
+Comm. A : Loi du 29.11.1961 sur les améliorations foncières ( RSV 913.11)
 Comm. A : Loi du 29.11.1961 sur les améliorations foncières ( RSV 913.11)
 
 Art. 5
@@ -1348,15 +1390,14 @@ Art. 45
 lien vers article
 
 Comm. A : Département des infrastructures
-
 Comm. B : Loi du 29.11.1961 sur les améliorations foncières ( RSV 913.11)
 
 Art. 49
 
 lien vers article
 
-Comm. A : Loi du 23.05.1972 sur le registre foncier, le cadastre et le système de l'information sur le
-territoire ( RSV 211.61)
+Comm. A : Loi du 23.05.1972 sur le registre foncier, le cadastre et le système d'information sur le territoire
+( RSV 211.61)
 
 Art. 51
 
