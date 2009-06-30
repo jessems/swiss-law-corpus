@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.114"
 title: "Vollzugsverordnung zum Personalgesetz betreffend die Aus-, Fort- und Weiterbildung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/67648/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/67650/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13186"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ ALLGEMEINE BESTIMMUNGEN
 
 Geltungsbereich
 
-Diese Verordnung gilt im Rahmen der Art. 1-3 des Personalgesetzes für alle im öffentlichrechtlichen Arbeitsverhältnis
+Diese Verordnung gilt im Rahmen der Art. 1–3 des Personalgesetzes für alle im öffentlichrechtlichen Arbeitsverhältnis
 beschäftigten Personen, soweit die Spezialgesetzgebung für einzelne Personalkategorien keine abweichenden
 Bestimmungen enthält.
 § 2
@@ -106,9 +106,9 @@ Entlöhnung und Entschädigung
 2 Die Originalrechnung der Kurskosten ist mit dem Visum der direkt vorgesetzten Stelle zur Bezahlung dem
 Personalamt zuzustellen. Der Anteil der Kurskosten zu Lasten der Mitarbeiterin oder des Mitarbeiters wird in Rechnung
 gestellt. 6
-3 Die Zeit, die für den Besuch eines bewilligten Weiterbildungskurses oder Seminars benötigt wird, gilt als Arbeitszeit.
-
-6
+3 Die Zeit, die für den Besuch eines bewilligten Weiterbildungskurses oder Seminars benötigt wird, gilt dann als
+Arbeitszeit, wenn sie in die mit der Mitarbeiterin oder dem Mitarbeiter vereinbarte ordentliche Arbeitszeit fällt und wenn
+die Weiterbildung im Interesse der Arbeitgeberin oder des Arbeitgebers ist. Ausnahmen bewilligt der Regierungsrat. 7
 
 IV.
 
@@ -223,3 +223,7 @@ Fassung gemäss Regierungsratsbeschluss vom 28. November 2000, A 2000, 1663; in 
 6
 
 Fassung gemäss Regierungsratsbeschluss vom 13. November 2007, A 2007, 1875; in Kraft seit 1. Januar 2008
+
+7
+
+Fassung gemäss Regierungsratsbeschluss vom 9. Juni 2009, A 2009, 1107; in Kraft seit 1. Juli 2009
