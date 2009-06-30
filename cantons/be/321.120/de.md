@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "321.120"
 title: "Einführungsverordnung zum Bundesgesetz vom 20. Juni 2003 über die verdeckte Ermittlung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/119797/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/119803/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21708"
 format: "pdf"
 ---
@@ -120,9 +120,10 @@ g
 Haftung für Personen- und Sachschäden, welche die eingesetzte Person im Zusammenhang mit
 der Durchführung der Leistung verursacht.
 
-Art. 12
+Art. 12 [Fassung vom 25. 3. 2009]
 Inkrafttreten
-Diese Verordnung tritt am 1. Januar 2005 in Kraft und gilt bis zum 31. Dezember 2009.
+Diese Verordnung tritt am 1. Januar 2005 in Kraft und gilt bis zum Inkrafttreten der Schweizerischen
+Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) [BBl 2007 6977] .
 Bern, 20. Oktober 2004
 Im Namen des Regierungsrates
 Die Präsidentin: Egger-Jenzer
@@ -130,3 +131,7 @@ Der Staatsschreiber: Nuspliger
 Anhang
 20.10.2004 V
 BAG 04–85, in Kraft am 1. 1. 2005
+Änderungen
+
+25.3.2009 EV
+BAG 09–40, in Kraft am 1. 7. 2009
