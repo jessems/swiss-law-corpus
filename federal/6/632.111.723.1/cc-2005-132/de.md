@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Verordnung des EFD vom 27. Januar 2005 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20090501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20090501-de-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20090701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 27. Januar 2005 (Stand am 1. Mai 2009)
+vom 27. Januar 2005 (Stand am 1. Juli 2009)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 4 Absatz 1 und 6 Absätze 1 und 2 der Ausfuhrbeitragsverordnung vom 22. Dezember 20041
@@ -32,14 +32,16 @@ Ausfuhren nach bestimmten Ländern
 
 1 Ausfuhren nach Andorra, San Marino, die Vatikanstadt, Ceuta und Melilla sowie
 
-nach den schweizerischen Zollausschlussgebieten werden den Ausfuhren nach EUMitgliedstaaten gleichgestellt.
-2 Für Ausfuhren nach SACU-Staaten3 werden keine Ausfuhrbeiträge gewährt.
+nach den schweizerischen Zollausschlussgebieten werden den Ausfuhren nach
+EU-Mitgliedstaaten gleichgestellt.
+2 Für ausgeführte Waren, die im Rahmen eines bilateralen Abkommens mit der
 
+Schweiz ins Bestimmungsland eingeführt werden, unterliegen die Ausfuhrbeitragsansätze den Bestimmungen des betreffenden Abkommens.
 Art. 3
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 26. Oktober 19954 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe wird aufgehoben.
+Die Verordnung vom 26. Oktober 19953 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe wird aufgehoben.
 Art. 4
 
 Inkrafttreten
@@ -52,11 +54,9 @@ AS 2005 1045
 1
 SR 632.111.722
 2
-Fassung gemäss Ziff. I der V des EFD vom 9. März 2009, in Kraft seit 1. März 2009
-(AS 2009 1083).
+Fassung gemäss Ziff. I der V des EFD vom 1. Juli 2009, in Kraft seit 1. Juli 2009
+(AS 2009 3465).
 3
-Siehe SR 0.632.311.181
-4
 [AS 1995 4665, 2004 4267]
 
 1
@@ -65,7 +65,7 @@ Siehe SR 0.632.311.181
 
 Schweizerischer Zolltarif
 
-Anhang5
+Anhang4
 (Art. 1)
 
 A
@@ -74,7 +74,7 @@ Die Methoden zur Berechnung
 der Ausfuhrbeitragsansätze für Milchgrundstoffe
 
 1. Zur Berechnung der Ausfuhrbeitragsansätze für Milchgrundstoffe gelten folgende Anteile an Milchfett und Milchprotein:
-Zolltarifnummer6
+Zolltarifnummer5
 
 Referenzprodukt (Kurzbezeichnung)
 
@@ -136,7 +136,7 @@ Kurzbezeichnung
 
 Preisunterschied
 Schweiz – EU
-Fr./100 kg7
+Fr./100 kg6
 
 Preisunterschied
 Schweiz –
@@ -167,34 +167,34 @@ BUT
 291.80
 607.30
 
-283.75
-446.05
-868.70
-
-0.00
-0.00
-60.00
+255.45
+407.00
+858.95
 
 233.80
 291.80
-667.30
+607.30
 
-283.75
-446.05
-928.70
+255.45
+407.00
+858.95
 
 EU
 
+0.00
+0.00
+0.00
+
 ?
 
+4
 5
 6
-7
 
 2
 
 Bereinigt gemäss Ziff. I der V des EFD vom 26. Febr. 2009 (AS 2009 861) und vom
-6. Mai 2009, in Kraft seit 1. Mai 2009 (AS 2009 1839).
+1. Juli 2009, in Kraft seit 1. Juli 2009 (AS 2009 3465).
 SR 632.10 Anhang
 Die Preisunterschiede Schweiz – EU entsprechen den Preisdifferenzen für Magermilchpulver, Vollmilchpulver und Butter gemäss Prot. Nr. 2 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse vom 22. Juli 1972 (SR 0.632.401.2).
 
@@ -239,7 +239,7 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 678.80
 
-Andere Ausfuhren
+Andere Ausfuhren7
 
 Ansatz Milchfett Welt =
 
@@ -267,11 +267,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-926.90
+855.60
 
 =
 
-820.20
+738.20
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
@@ -304,13 +304,13 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-809.80
+735.70
 
 =
 
-325.00
+402.10
 
-Andere Ausfuhren
+Andere Ausfuhren8
 
 Ansatz Milchfett Welt =
 
@@ -336,11 +336,19 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-1125.10
+1040.80
 
 =
 
-614.10
+545.50
+
+?
+
+7
+8
+
+Unter Vorbehalt von Artikel 2 Absatz 2.
+Unter Vorbehalt von Artikel 2 Absatz 2.
 
 3
 
@@ -378,37 +386,21 @@ Ausfuhrbeitragsansätze für andere als Milchgrundstoffe
 Die Ausfuhrbeitragsansätze für folgende landwirtschaftliche Grundstoffe betragen:
 Zolltarifnummer
 
-Ansatz in Fr. je 100 kg
-Für Ausfuhren
-nach EU-Mitgliedstaaten
-
-Für Ausfuhren
-nach anderen Ländern
-
 0408. 1110/1190
 1910/1990
 9110/9190
 ex
 9910/9990
-
-215.15
-82.95
-156.73
-43.23
-
-215.15
-82.95a
-156.73
-43.23
-
-1101. 0049
+1101. 0043
+0048
 1102. 1049
 1103. 1199
 ex
 1919
 ex 1104. 1919
+2913
 ex
-2919
+2918
 ex
 3089
 1701. 1200
@@ -429,7 +421,23 @@ ex
 6028
 9019
 9022
+ex
 
+4
+
+Ansatz in Fr. je 100 kg
+Für Ausfuhren
+nach EU-Mitgliedstaaten
+
+Für Ausfuhren
+nach anderen Ländern
+
+215.15
+82.95
+156.73
+43.23
+65.25b
+65.25b
 65.25b
 65.25b
 65.25b
@@ -456,12 +464,18 @@ ex
 0
 0
 
-57.70
-57.70
-57.70
-57.70
-57.70
-57.70
+215.15
+82.95a
+156.73
+43.23
+58.55
+58.55
+58.55
+58.55
+58.55
+58.55
+58.55
+58.55
 28.80
 17.17c
 17.09c
@@ -478,13 +492,9 @@ ex
 23.21c
 18.89c
 53.55c
-11.00c
+0.00c
 17.17c
 3.33c
-
-ex
-
-4
 
 632.111.723.1
 
