@@ -3,20 +3,20 @@ jurisdiction: "ZH"
 number: "551.1"
 title: "Polizeiorganisationsgesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://zh.odat.ch/cc/551.1-055.html"
+version: "2009-07-01"
+source: "https://zh.odat.ch/cc/551.1-065.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23258"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Polizeiorganisationsgesetz
+Polizeiorganisationsgesetz (POG)[^1]
 
-(vom 29. November 2004)[^1]
+(vom 29. November 2004)[^2]
 
 Der Kantonsrat,
 
-nach Einsichtnahme in die Anträge des Regierungsrates vom 22. Januar 2003[^2] und der Kommission für Justiz und öffentliche Sicherheit vom 2. März 2004,
+nach Einsichtnahme in die Anträge des Regierungsrates vom 22. Januar 2003[^3] und der Kommission für Justiz und öffentliche Sicherheit vom 2. März 2004,
 
 beschliesst:
 
@@ -50,23 +50,7 @@ Der Kanton verfügt über eine Kantonspolizei. Ihr Kommando untersteht der zust�
 
 <sup>2</sup> Polizeiliche Zwangsmassnahmen und strafprozessuale Ermittlungshandlungen bleiben den Angehörigen der Polizei vorbehalten. Transport und Betreuung von bereits arretierten Personen können durch Hilfskräfte und beauftragte Dritte erfolgen.
 
-###### § 6 Private Sicherheitsdienste
-
-<sup>1</sup> Private, die gewerbsmässig Personen schützen oder Grundstücke, Gebäude, gefährliche Güter oder Werttransporte bewachen, sind verpflichtet:
-
-- a. der Polizei Auskunft über getroffene oder geplante Massnahmen zu erteilen und alle besonderen Vorkommnisse zu melden,
-- b. über ihre Wahrnehmungen aus dem Bereich der Tätigkeit der Polizei Stillschweigen zu bewahren,
-- c. alles zu unterlassen, was zu ihrer Verwechslung mit Polizeiorganen führen oder die Erfüllung der Aufgabe der Polizei beeinträchtigen könnte.
-
-<sup>2</sup> Wer die Verhaltenspflichten gemäss Abs. 1 verletzt, wird mit Haft oder Busse bestraft. Für die Strafverfolgung sind die Statthalterämter zuständig.
-
-<sup>3</sup> Die zuständige Direktion des Regierungsrates kann Personen verbieten, im privaten Sicherheitsgewerbe tätig zu sein, wenn:
-
-- a. sie wegen eines Verbrechens oder Vergehens verurteilt worden sind,
-- b. sie wiederholt gegen die Verhaltenspflichten gemäss Abs. 1 verstossen haben,
-- c. die öffentliche Sicherheit und Ordnung dies erfordert.
-
-<sup>4</sup> Der Erwerb und Besitz von Waffen sowie das Waffentragen richten sich für Personen, die im Sicherheitsgewerbe tätig sind, nach der Bundesgesetzgebung über Waffen, Waffenzubehör und Munition[^3] sowie den entsprechenden kantonalen Ausführungsbestimmungen[^4].
+###### § 6[^4]
 
 # II. Polizeiliche Aufgaben
 
@@ -161,13 +145,15 @@ Die Gemeindepolizei nimmt die sicherheitspolizeilichen Aufgaben wahr, soweit sie
 
 ###### § 18 Verkehrspolizeiliche Aufgaben
 
-Die Gemeindepolizei nimmt folgende verkehrspolizeiliche Aufgaben wahr:
+<sup>1</sup> Die Gemeindepolizei nimmt folgende verkehrspolizeiliche Aufgaben wahr:
 
 - a. Überwachung des ruhenden Verkehrs sowie der Fussgänger und Radfahrer,
 - b. Überwachung des Verkehrs auf Gemeindestrassen,
 - c. Feststellung und Ahndung von Verstössen gegen die Verkehrsregeln, ausgenommen Unfälle mit Verletzungs- oder Todesfolgen,
 - d. Verkehrsregelung bei Veranstaltungen,
-- e. Verkehrsunterricht an der Volksschule und am Kindergarten. Vorbehalten bleiben die §§ 353 und 356 der Strafprozessordnung[^6].
+- e. Verkehrsunterricht an der Volksschule und am Kindergarten.
+
+<sup>2</sup> Vorbehalten bleiben die §§ 353 und 356 der Strafprozessordnung[^6].
 
 ###### § 19 Übertretungen
 
@@ -260,7 +246,7 @@ Die Kantonspolizei und die kommunalen Polizeien unterstützen sich gegenseitig b
 
 <sup>2</sup> Der Regierungsrat legt die Entschädigungsgrundsätze und den Entschädigungsumfang fest. Er berücksichtigt dabei namentlich die Aufwendungen der Kantonspolizei und die Kosten der Gemeinden, die ihre Aufgaben selber wahrnehmen.
 
-<sup>3</sup> Vorbehalten bleibt die Entschädigung auf Grund einer Leistungsvereinbarung gemäss § 3 Abs. 3.
+<sup>3</sup> Vorbehalten bleibt die Entschädigung aufgrund einer Leistungsvereinbarung gemäss § 3 Abs. 3.
 
 ###### § 32 Kosten bei ausserkantonalen Einsätzen
 
@@ -306,12 +292,14 @@ Das Gerichtsverfassungsgesetz vom 13. Juni 1976, in der Fassung vom 27. Januar 2
 
 An Stelle der Übernahme der ärztlichen Behandlungskosten durch den Staat wird den am 1. Juli 1999 aktiven Korpsangehörigen im Sinne einer befristeten und degressiven Übergangslösung ein jährlich abnehmender Betrag ausgerichtet. Im ersten Jahr werden 2000 Franken ausgerichtet. Dieser Betrag reduziert sich in jedem Folgejahr um 200 Franken. Dieser Betrag ist nicht Bestandteil der versicherten Besoldung. Der Regierungsrat regelt die Einzelheiten.
 
-[^1]: OS 60, 463. Inkrafttreten: 1. Januar 2006 (OS 60, 472).
-[^2]: ABl 2003, 263.
-[^3]: SR 514.54.
-[^4]: LS 552.1.
+[^1]: Fassung gemäss Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006, 856). In Kraft seit 1. Juli 2009.
+[^2]: OS 60, 463. Inkrafttreten: 1. Januar 2006 (OS 60, 472).
+[^3]: ABl 2003, 263.
+[^4]: Aufgehoben durch Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006, 856). In Kraft seit 1. Juli 2009.
 [^5]: LS 211.1.
 [^6]: LS 321.
 [^7]: LS 551.151.
 [^8]: LS 741.2.
 [^9]: Text siehe OS 60, 471.
+[^10]: LS 552.1.
+[^11]: SR 514.54.
