@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "321.120"
 title: "Einführungsverordnung zum Bundesgesetz vom 20. Juni 2003 über die verdeckte Ermittlung"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/119797/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/119803/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21708"
 format: "pdf"
 ---
@@ -14,10 +14,10 @@ format: "pdf"
 
 Ordonnance
 portant introduction de la loi fédérale du 20 juin 2003 sur
-l’investigation secrète (OiLFIS)
+l'investigation secrète (OiLFIS)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 88, alinéa 3 de la Constitution cantonale [RSB 101.1] et l’article 9, alinéa 3 de la loi fédérale du
-20 juin 2003 sur l’investigation secrète (LFIS) [RS 312.8],
+vu l'article 88, alinéa 3 de la Constitution cantonale [RSB 101.1] et l'article 9, alinéa 3 de la loi fédérale du
+20 juin 2003 sur l'investigation secrète (LFIS) [RS 312.8],
 arrête:
 
 Art. 1
@@ -121,9 +121,11 @@ g
 la responsabilité lors de dommages corporels et matériels qui sont causés par la personne
 engagée dans le cadre de l’accomplissement de sa mission.
 
-Art. 12
+Art. 12 [Teneur du 25. 3. 2009]
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er janvier 2005 et reste valable jusqu’au 31 décembre 2009.
+La présente ordonnance entre en vigueur le 1er janvier 2005 et reste valable jusqu'à l'entrée en vigueur
+du Code de procédure pénale suisse du 5 octobre 2007 (Code de procédure pénale, CPP) [RS 312.0;
+entrée en vigueur 1. 1. 2011].
 Berne, le 20 octobre 2004
 Au nom du Conseil-exécutif,
 la présidente: Egger-Jenzer
@@ -131,3 +133,7 @@ le chancelier: Nuspliger
 Appendice
 20.10.2004 Oi
 ROB 04–85; en vigueur dès le 1. 1. 2005
+
+Modification
+25.3.2009 Oi
+ROB 09–40; en vigueur dès le 1. 7. 2009
