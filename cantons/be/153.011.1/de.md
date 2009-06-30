@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/125838/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/125849/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -693,8 +693,8 @@ Akademische Direktorin oder Akademischer Direktor der Universität,
 
 e
 
-Dozentinnen und Dozenten der Universität sowie der Berner Fachhochschule und der
-Pädagogischen Hochschule,
+Dozentinnen und Dozenten der Universität, der Berner Fachhochschule, der Pädagogischen
+Hochschule sowie der Technikerschulen Höhere Fachschule Holz Biel, [Fassung vom 8. 4. 2009]
 
 f
 
@@ -2901,7 +2901,8 @@ Folgende Erlasse werden geändert:
 436.111.1]
 
 2. Verordnung vom 22. März 2000 über die Anstellungsverhältnisse des ärztlichen Spitalpersonals:
-[BSG 811.123]
+[Aufgehoben durch V vom 27. 1. 2010 über die Anstellung der Assistenzärztinnen und Assistenzärzte
+sowie der Oberärztinnen und Oberärzte an den kantonalen Psychiatrieinstitutionen, BSG 811.123]
 
 Art. 225
 Aufhebung von bisherigem Recht
@@ -2919,8 +2920,8 @@ Die Präsidentin: Egger-Jenzer
 Der Staatsschreiber: Nuspliger
 Anhang I [Fassung vom 15. 10. 2008]
 Einreihung der Stellen in die Gehaltsklassen
-Mit * ergänzte Funktionen werden nach Artikel 34a durch die Bewertungskommission begleitet.
 
+Mit * ergänzte Funktionen werden nach Artikel 34a durch die Bewertungskommission begleitet.
 GK Stellenbezeichnung
 30 Direktor(in) Lehrerinnen- und Lehrerbildung I
 30 Direktor(in) Universitäre Psychiatrische Dienste
@@ -2962,8 +2963,8 @@ GK Stellenbezeichnung
 28 Vorsteher(in) Amt für Sozialversicherung und Stiftungsaufsicht
 28 Vorsteher(in) Amt für Wald
 28 Vorsteher(in) Finanzverwaltung
-28 Vorsteher(in) Kantonales Jugendamt
 
+28 Vorsteher(in) Kantonales Jugendamt
 28 Vorsteher(in) Kantonales Laboratorium
 28 Vorsteher(in) Kantonsapothekeramt
 28 Vorsteher(in) Mittelschul- und Berufsbildungsamt
@@ -3005,8 +3006,8 @@ GK Stellenbezeichnung
 26 Fachspezialist(in) la *
 26 Institutsleiter(in) II PH
 26 Leitende(r) Arzt, Ärztin
-26 Leiter(in) Finanzen la
 
+26 Leiter(in) Finanzen la
 26 Leiter(in) Recht Direktion II
 26 Ober-/Verwaltungsgerichtsschreiber(in)
 26 Projektleiter(in) lII*
@@ -3047,8 +3048,8 @@ GK Stellenbezeichnung
 24 Leitende(r) Psychologe, Psychologin I
 24 Leitende(r) Revisor(in)
 24 Leiter(in) Pflegedienst I
-24 Leiter(in) Verkehrsprüfzentrum l
 
+24 Leiter(in) Verkehrsprüfzentrum l
 24 Oberarzt, -ärztin II
 24 Projektleiter(in) V *
 24 Schulinspektor(in)
@@ -3090,8 +3091,8 @@ GK Stellenbezeichnung
 23 Stv. Oberarzt, -ärztin
 23 Vorsteher(in) Berufsschule für Pflege, Schwerpunkt Psychiatrie
 23 Vorsteher(in) Staatskasse I
-23 Wissenschaftliche(r) Mitarbeiter(in) I
 
+23 Wissenschaftliche(r) Mitarbeiter(in) I
 22 Abteilungsleiter(in) / Fachlehrer(in) GSO II
 22 Abteilungsvorsteher(in) V
 22 Abteilungsvorsteher(in) V Polizei
@@ -3133,8 +3134,8 @@ GK Stellenbezeichnung
 21 Dienstchef(in) I Stationierte / Mobile Polizei
 21 Dienstchef(in) Ia
 21 Direktions-/Bereichsrevisor(in) ll
-21 Dozent(in) V
 
+21 Dozent(in) V
 21 Fachsteuerexperte, -expertin I
 21 HR-Fachspezialist(in) lI
 21 Informatiker(in) lII
@@ -3175,8 +3176,8 @@ GK Stellenbezeichnung
 20 HR-Fachspezialist(in) lII
 20 Informatiker(in) lV
 20 Landwirtschaftslehrer(in) / -berater(in) III
-20 Leiter(in) Rechnungswesen l
 
+20 Leiter(in) Rechnungswesen l
 20 Leitende(r) Sozialpädagoge, -pädagogin II
 20 Leiter(in) geschützte Werkstätten I
 20 Leiter(in) Haushaltungsschule III
@@ -3218,8 +3219,8 @@ GK Stellenbezeichnung
 19 Sozialpädagoge, -pädagogin I
 19 Strasseninspektor-Stellvertreter(in) I
 19 Stv. Oberschwester, -pfleger
-19 Technische(r) Inspektor(in) I
 
+19 Technische(r) Inspektor(in) I
 19 Terminolog(in)-Übersetzer(in)
 19 Übersetzer(in)-Terminologe / -Terminologin II
 19 Verwalter(in) Schule III
@@ -3261,8 +3262,8 @@ GK Stellenbezeichnung
 18 Sozialarbeiter(in) II
 18 Sozialpädagoge, -pädagogin II
 18 Stationsschwester, -pfleger
-18 Strasseninspektor-Stellvertreter(in) II
 
+18 Strasseninspektor-Stellvertreter(in) II
 18 Verkehrsexperte, -expertin l
 18 Werkstattleiter(in) I
 18 Zivilstandsbeamter, -beamtin I
@@ -3304,8 +3305,8 @@ GK Stellenbezeichnung
 17 Stv. Stationsschwester, -pfleger
 17 Techniker(in) I
 17 Technische(r) Inspektor(in) II
-17 Verkehrsexperte, -expertin lI
 
+17 Verkehrsexperte, -expertin lI
 17 Werkstattleiter(in) II
 17 Wildhüter(in) I
 16 Assistent(in) II BFH
@@ -3346,8 +3347,8 @@ GK Stellenbezeichnung
 16 Unterrichtsassistent(in) Dentalhygiene
 16 Verkehrsexperte, -expertin lII
 16 Wildhüter(in) II
-16 Zivilstandsbeamter, -beamtin II
 
+16 Zivilstandsbeamter, -beamtin II
 15 Betreuer(in) I
 15 Buchhalter(in) III
 15 Dipl. Krankenschwester, -pfleger DN II
@@ -3389,8 +3390,8 @@ GK Stellenbezeichnung
 14 Informatiker(in) X
 14 Krippenleiter(in) II
 14 Küchenchef(in) IV
-14 Laborant(in) I
 
+14 Laborant(in) I
 14 Leitende(r) Tierpfleger(in)
 14 Leiter(in) Teilbereich Hotellerie IV
 14 Mitarbeiter(in) III Polizei mit besonderen Aufgaben
@@ -3432,8 +3433,8 @@ GK Stellenbezeichnung
 13 Zahntechniker(in) I
 13 Zivilstandsbeamter, -beamtin III
 12 Berufsarbeiter(in) Hotellerie II
-12 Berufsarbeiter(in) I
 
+12 Berufsarbeiter(in) I
 12 Hausdienstleiter(in) III
 12 Hilfsassistent(in)
 12 Hilfsassistent(in) BFH
@@ -3942,7 +3943,6 @@ bis 20
 80
 
 Anhang IV [Eingefügt am 28. 11. 2007]
-
 Zuständigkeit für vertragliche Anstellungen nach Artikel 19 Absatz 1 Buchstaben b bis d und zur
 Bestimmung des individuellen Gehaltsbestandteils bei der Festlegung des Anfangsgehalts nach Artikel 38
 Absatz 6:
@@ -4264,8 +4264,8 @@ abschliessend fest, auf welche Art der Abbau zu erfolgen hat.
 28.11.2007 V
 BAG 08–10, in Kraft am 1. 3. 2008
 2.7.2008 V
-über die Organisation und die Aufgaben der Staatskanzlei, BAG 08–73 (II.), in Kraft am 1. 8. 2008
 
+über die Organisation und die Aufgaben der Staatskanzlei, BAG 08–73 (II.), in Kraft am 1. 8. 2008
 15.10.2008 V
 BAG 08–114, in Kraft am 1. 1. 2009
 III.
@@ -4282,3 +4282,5 @@ ohne Weiteres von der Bewertungskommission weiter bearbeitet.
 29.10.2008 V
 über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 08–125 (II.), im
 Kraft am 1. 1. 2009
+8.4.2009 V
+über die Berufsbildung, die Weiterbildung und die Berufsberatung, BAG 09–46 (II.), in Kraft am 1. 7. 2009
