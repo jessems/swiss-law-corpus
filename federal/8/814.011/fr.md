@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Ordonnance du 19 octobre 1988 relative à l'étude de l'impact sur l'environnement (OEIE)"
 short: "OEIE"
 lang: "fr"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20081201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20081201-fr-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20090701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à l’étude de l’impact sur l’environnement
 814.011
 
 (OEIE)
-du 19 octobre 1988 (Etat le 1er décembre 2008)
+du 19 octobre 1988 (Etat le 1er juillet 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 10a, al. 3, 10c, et 39, al. 1, de la loi du 7 octobre 1983 sur la protection
@@ -172,8 +172,7 @@ l’Office fédéral de l’environnement (OFEV):
 b.
 
 l’autorité compétente au sens de l’art. 5, al. 1, qui statuerait sur le projet en
-Suisse, pour ce qui est des autres droits et obligations; si l’autorité compétente au sens de l’art. 5, al. 1, est une autorité cantonale, les cantons peuvent
-désigner une autre compétence.
+Suisse, pour ce qui est des autres droits et obligations; si l’autorité compétente au sens de l’art. 5, al. 1, est une autorité cantonale, les cantons peuvent désigner une autre compétence.
 
 2 Lorsqu’une autorité compétente au sens de l’art. 5, al. 1, statue sur un projet dont il
 
@@ -603,17 +602,6 @@ sens des art. 55 et 55f LPE.29
 
 positions spéciales prévues dans la loi régissant la procédure décisive.
 
-Chapitre 5
-Coordination avec les autres autorisations et les décisions
-en matière de subventions
-Art. 21
-
-Coordination avec les autres autorisations nécessaires
-pour la réalisation d’un projet
-
-1 Si la réalisation d’un projet est soumise à l’une des autorisations ci-dessous, l’auto-
-
-rité compétente communique à l’autorité concernée toutes les pièces utiles, lui
 27
 28
 29
@@ -630,6 +618,17 @@ Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1
 
 Protection de l’équilibre écologique
 
+Chapitre 5
+Coordination avec les autres autorisations et les décisions
+en matière de subventions
+Art. 21
+
+Coordination avec les autres autorisations nécessaires
+pour la réalisation d’un projet
+
+1 Si la réalisation d’un projet est soumise à l’une des autorisations ci-dessous, l’auto-
+
+rité compétente communique à l’autorité concernée toutes les pièces utiles, lui
 demande de se prononcer et transmet son avis au service spécialisé de la protection
 de l’environnement:30
 a.31 autorisation de défricher (base légale: loi du 4 oct. 1991 sur les forêts32);
@@ -664,13 +663,6 @@ Coordination avec les décisions en matière de subventions
 
 être réalisé sans une subvention de la Confédération octroyée au cas par cas, elle
 demande, avant de prendre sa décision, l’avis de l’autorité fédérale compétente en
-matière de subventions. Celle-ci consulte l’OFEV et tient compte de son point de vue
-dans son avis. L’OFEV se prononce dans un délai de trois mois.
-2 En ce qui concerne les projets soumis à l’EIE, l’autorité fédérale compétente en
-
-matière de subventions n’octroie une subvention au cas par cas qu’une fois l’EIE
-achevée (art. 18).
-
 30
 31
 32
@@ -705,6 +697,12 @@ Etude de l’impact sur l’environnement
 
 814.011
 
+matière de subventions. Celle-ci consulte l’OFEV et tient compte de son point de vue
+dans son avis. L’OFEV se prononce dans un délai de trois mois.
+2 En ce qui concerne les projets soumis à l’EIE, l’autorité fédérale compétente en
+
+matière de subventions n’octroie une subvention au cas par cas qu’une fois l’EIE
+achevée (art. 18).
 3 Dès l’instant où l’autorité fédérale compétente en matière de subventions a com-
 
 muniqué son avis à l’autorité cantonale compétente, elle doit s’y tenir, sauf si des
@@ -723,8 +721,7 @@ Art. 23
 
 Modification du droit en vigueur
 
-L’ordonnance du 14 novembre 1973 sur la navigation aérienne42 est modifiée
-comme il suit:
+L’ordonnance du 14 novembre 1973 sur la navigation aérienne42 est modifiée comme il suit:
 Art. 37, al. 2, let. c
 Abrogée
 Art. 2443
@@ -805,8 +802,9 @@ de l’O du 25 nov. 1998 (RO 1999 704), le ch. 1 de l’annexe 5 à l’O du 25 
 l’utilisation confinée (RS 814.912), le ch. II 7 de l’O 2 fév. 2000 relative à la loi fédérale
 sur la coordination et la simplification des procédures de décision (RO 2000 703), le
 ch. 2 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire (RS 732.11),
-l’art. 71 ch. 2 de l’O du 21 déc. 2006 sur les installations à câbles (RS 743.011) et le ch. II
-de l’O du 19 sept. 2008, en vigueur depuis le 1er déc. 2008 (RO 2008 4621).
+l’art. 71 ch. 2 de l’O du 21 déc. 2006 sur les installations à câbles (RS 743.011), le ch. II
+de l’O du 19 sept. 2008 (RO 2008 4621) et le ch. III 1 de l'O du 13 mai 2009, en vigueur
+depuis le 1er juillet 2009 (RO 2009 2525).
 RS 725.11
 
 814.011
@@ -1195,8 +1193,8 @@ A déterminer par le droit cantonal
 21.9
 
 Installations photovoltaïques
-d’une puissance installée supérieure à 5 MW, qui ne sont pas
-fixées sur des bâtiments
+d’une puissance installée supérieure à 5 MW, qui ne sont pas fixées
+sur des bâtiments
 
 A déterminer par le droit cantonal
 
@@ -1586,8 +1584,6 @@ No
 
 Type d’installationa
 
-Procédure décisive
-
 70.1
 
 * Usines d’aluminium
@@ -1599,6 +1595,8 @@ A déterminer par le droit cantonal
 Aciéries
 
 A déterminer par le droit cantonal
+
+Procédure décisive
 
 70.3
 
@@ -1654,21 +1652,15 @@ d’exploitation supérieure à
 5000 m2 ou d’une capacité de
 production supérieure à 10 000 t
 par an pour la transformation
-de produits chimiques
+de produits chimiques selon les
+types d’installation no 70.5 et
+70.5a
 
 A déterminer par le droit cantonal
 
 70.6a
 
-Installations d’une capacité de
-production supérieure à 10 000 t
-par an pour la transformation
-de produits chimiques avec
-des substances actives de produits
-phytosanitaires, de biocides et
-de médicaments
-
-A déterminer par le droit cantonal
+…
 
 70.7
 
@@ -1732,27 +1724,22 @@ A déterminer par le droit cantonal
 Usines fabriquant des panneaux
 d’aggloméré
 
+70.15
+
+…
+
+a
+
 22
 
 A déterminer par le droit cantonal
 
+Lorsque le projet concerne un type d’installation marqué d’un astérisque *, l’OFEV doit
+être consulté dans le cadre de la procédure décisive (art. 12, al. 3).
+
 814.011
 
 Etude de l’impact sur l’environnement
-
-Type d’installationa
-
-No
-
-70.15
-a
-
-Procédure décisive
-
-…
-
-Lorsque le projet concerne un type d’installation marqué d’un astérisque *, l’OFEV doit
-être consulté dans le cadre de la procédure décisive (art. 12, al. 3).
 
 8
 
@@ -1790,7 +1777,9 @@ A déterminer par le droit cantonal
 Gravières, sablières, carrières et
 autres exploitations d’extraction
 de matériaux non utilisés à des
-productions d’énergie, d’un volume global d’exploitation supérieur à 300 000 m3
+productions d’énergie, d’un
+volume global d’exploitation
+supérieur à 300 000 m3
 
 A déterminer par le droit cantonal
 
@@ -1809,6 +1798,14 @@ grossiers est de 0,5 (O du 7 déc.
 
 A déterminer par le droit cantonal
 
+80.5
+
+Centres commerciaux et magasins
+spécialisés d’une surface de vente
+supérieure à 7500 m2
+
+A déterminer par le droit cantonal
+
 60
 
 RS 910.91
@@ -1824,14 +1821,6 @@ No
 Type d’installation
 
 Procédure décisive
-
-80.5
-
-Centres commerciaux et magasins
-spécialisés d’une surface de vente
-supérieure à 7500 m2
-
-A déterminer par le droit cantonal
 
 80.6
 

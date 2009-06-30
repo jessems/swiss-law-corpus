@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Ordinanza del 19 ottobre 1988 concernente l'esame dell'impatto sull'ambiente (OEIA)"
 short: "OEIA"
 lang: "it"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20081201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20081201-it-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20090701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’esame dell’impatto sull’ambiente
 814.011
 
 (OEIA)
-del 19 ottobre 1988 (Stato 1° dicembre 2008)
+del 19 ottobre 1988 (Stato 1° luglio 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10a capoverso 3, 10c e 39 capoverso 1 della legge del
@@ -69,10 +69,10 @@ RS 814.01
 2
 RS 0.814.06
 3
-Nuovo testo giusta il n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4621).
 4
-Nuovo testo giusta il n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4621).
 
 1
@@ -131,7 +131,7 @@ non sia accertato nella misura necessaria per la decisione corrispondente.
 
 2
 
-Nuovo testo giusta il n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4621).
 Per. introdotto dal n. II 7 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
@@ -194,10 +194,10 @@ un capitolato d’oneri che designa gli effetti dell’impianto sull’ambiente 
 dovranno essere analizzati nel rapporto e fissa i metodi previsti e i limiti di
 spazio e tempo per le indagini.
 
-Introdotta dal n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
-Nuovo testo giusta il n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008
+Introdotta dal n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4621).
-Nuovo testo giusta il n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4621).
 
 3
@@ -267,14 +267,14 @@ c.
 il servizio cantonale della protezione dell’ambiente non ha emanato proprie
 direttive.
 
-Introdotto dal n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
-Nuovo testo giusta il n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008
+Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4621).
-Nuovo testo giusta il n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4621).
-Nuovo testo giusta il n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4621).
-Nuovo testo giusta il n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4621).
 
 Esame dell’impatto sull’ambiente
@@ -332,13 +332,13 @@ capitolato d’oneri.
 17
 18
 
-Nuovo testo giusta il n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4621).
-Nuovo testo giusta il n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4621).
-Nuovo testo giusta il n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4621).
-Introdotto dal n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
+Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
 
 5
 
@@ -403,11 +403,11 @@ l’impatto del progetto sull’ambiente. Se il progetto viene esaminato da un�
 
 6
 
-Introdotto dal n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
-Nuovo testo giusta il n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008
+Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4621).
-Introdotto dal n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
-Introdotto dal n. I dell’O del 5 set. 1995 (RU 1995 4261). Abrogato dal n. I dell'O del
+Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
+Introdotto dal n. I dell’O del 5 set. 1995 (RU 1995 4261). Abrogato dal n. I dell’O del
 19 set. 2008, con effetto dal 1° dic. 2008 (RU 2008 4621).
 
 Esame dell’impatto sull’ambiente
@@ -466,7 +466,7 @@ prima che il rapporto sia reso accessibile al pubblico.
 24
 
 Per. introdotto dal n. I dell’O del 5 set. 1995 (RU 1995 4261).
-Introdotto dal n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
+Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
 
 7
 
@@ -538,10 +538,10 @@ concerna i risultati dell’esame. Restano salvi gli obblighi legali di tutela d
 
 8
 
-Nuovo testo giusta il n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4621).
 Nuovo testo giusta il n. I dell’O del 5 set. 1995 (RU 1995 4261).
-Introdotto dal n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
+Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
 RS 172.010
 
 Esame dell’impatto sull’ambiente
@@ -598,7 +598,7 @@ torità decisionale a meno che, nel frattempo, siano mutate le premesse per la v
 36
 37
 
-Nuovo testo giusta il n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4621).
 Nuovo testo giusta il n. I dell’O del 5 set. 1995 (RU 1995 4261).
 RS 921.0
@@ -669,7 +669,7 @@ Nuovo testo giusta il n. I 12 dell’O del 7 nov. 2007 sulla nuova impostazione 
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
 in vigore dal 1° gen. 2008 (RU 2007 5823).
 RS 748.01
-Nuovo testo giusta il n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4621).
 
 814.011
@@ -729,8 +729,9 @@ dell’O del 25 nov. 1998 (RU 1999 704), dal n. 1 dell’all. 5 dell’O del 25 
 sull’impiego confinato (RS 814.912), dal n. II 7 dell’O del 2 feb. 2000 relativa alla legge
 federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani
 (RU 2000 703), dal n. 2 dell’all. 7 all’O del 10 dic. 2004 sull’energia nucleare
-(RS 732.11), dall’art. 71 n. 2 dell’O sugli impianti a fune del 21 dic. 2006 (RS 743.011)
-e dal n. II dell'O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4621).
+(RS 732.11), dall’art. 71 n. 2 dell’O sugli impianti a fune del 21 dic. 2006 (RS 743.011),
+dal n. II dell’O del 19 set. 2008 (RU 2008 4621) e dal n. III 1 dell’O del 13 mag. 2009,
+in vigore dal 1° lug. 2009 (RU 2009 2525).
 RS 725.11
 
 11
@@ -937,16 +938,16 @@ Campo d’aviazione (esclusi gli
 eliporti) con più di 15 000 movimentib) all’anno
 
 Procedura d’approvazione dei piani
-(art. 37 cpv. 1 LNA) e approvazione del regolamento d’esercizio (art.
-36c cpv. 1 e 36d cpv. 1 LNAa))
+(art. 37 cpv. 1 LNA) e approvazione del regolamento d’esercizio
+(art. 36c cpv. 1 e 36d cpv. 1 LNAa))
 
 14.3
 
 Eliporto con più di 1000 movimentib) all’anno
 
 Procedura d’approvazione dei piani
-(art. 37 cpv. 1 LNA) e approvazione del regolamento d’esercizio (art.
-36c cpv. 1 e 36d cpv. 1 LNAa))
+(art. 37 cpv. 1 LNA) e approvazione del regolamento d’esercizio
+(art. 36c cpv. 1 e 36d cpv. 1 LNAa))
 
 a)
 
@@ -955,7 +956,8 @@ b)
 Se la procedura d’approvazione dei piani e la procedura d’approvazione del regolamento
 d’esercizio sono svolte congiuntamente o se viene svolta una sola procedura, lo stesso
 vale anche per l’EIA.
-Sono considerati movimenti di volo ogni atterraggio e ogni decollo; le manovre di riattaccata contano come due movimenti di volo.
+Sono considerati movimenti di volo ogni atterraggio e ogni decollo; le manovre di
+riattaccata contano come due movimenti di volo.
 
 2
 21
@@ -1054,7 +1056,7 @@ delle acque sotterranee) di più di
 
 21.5
 
-...
+…
 *) Raffineria di petrolio
 
 21.6
@@ -1141,8 +1143,9 @@ interrato ad alta tensione, dimensionati per tensioni pari a 220 kV
 e più
 
 L’autorità competente approva i
-piani (art. 16 cpv. 1 della LF del 24
-giu. 190254 sugli impianti elettrici)
+piani (art. 16 cpv. 1 della LF del
+24 giu. 190254 sugli impianti
+elettrici)
 
 22.3
 
@@ -1304,7 +1307,8 @@ trattamento meccanico con una
 capacità superiore a 10 000 t di
 rifiuti all’anno
 b. impianto per il trattamento
-biologico con una capacità superiore a 5000 t di rifiuti
+biologico con una capacità
+superiore a 5000 t di rifiuti
 all’anno
 c. impianto per il trattamento
 termico o chimico con una
@@ -1475,9 +1479,9 @@ RS 743.01
 
 814.011
 
-7
-
 Protezione dell’equilibrio ecologico
+
+7
 
 Industria
 
@@ -1542,19 +1546,14 @@ d’esercizio superiore a 5000 m2 o
 con una capacità di produzione
 superiore a 10 000 t all’anno per
 la lavorazione di prodotti chimici
+secondo i tipi d’impianto n. 70.5 e
+70.5a
 
 Determinata dal diritto cantonale
 
 70.6a
 
-Impianto con una capacità di
-produzione superiore a 10 000 t
-all’anno per la lavorazione di
-prodotti chimici con principi attivi
-di prodotti fitosanitari, biocidi e
-farmaceutici
-
-Determinata dal diritto cantonale
+...
 
 70.7
 
@@ -1585,6 +1584,14 @@ Cementificio
 
 Determinata dal diritto cantonale
 
+70.10a
+
+Fabbrica di rivestimenti stradali
+con una capacità di produzione
+superiore a 20 000 t all’anno
+
+Determinata dal diritto cantonale
+
 20
 
 814.011
@@ -1596,14 +1603,6 @@ N.
 Tipo d’impiantoa)
 
 Procedura
-
-70.10a
-
-Fabbrica di rivestimenti stradali
-con una capacità di produzione
-superiore a 20 000 t all’anno
-
-Determinata dal diritto cantonale
 
 70.11
 
