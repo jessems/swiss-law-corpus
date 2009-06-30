@@ -1,171 +1,234 @@
 ---
 jurisdiction: "VD"
 number: "800.01.5"
-title: "RÈGLEMENT sur le Fonds pour le développement de la prévention de la santé et de la promotion de la santé"
+title: "RÈGLEMENT sur le fonds pour le développement de la prévention et de la promotion de la santé"
 lang: "fr"
-version: "1999-11-24"
-source: "https://www.lexfind.ch/tolv/101881/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/101891/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19809"
 format: "pdf"
 ---
 
-Adopté le 24.11.1999, entrée en vigueur le 24.11.1999 - Etat au 01.04.2004 (en vigueur)
+Adopté le 10.06.2009, entrée en vigueur le 01.07.2009 - Etat au 01.07.2009 (en vigueur)
 
 RÈGLEMENT
 800.01.5
-sur le Fonds pour le développement de la prévention de la santé et de la promotion de la
-santé
+sur le fonds pour le développement de la prévention et de la promotion de la santé
 (RF-DPS)
-du 24 novembre 1999
+du 10 juin 2009
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu les articles 28 et suivants, en particulier l'article 29, de la loi du 29 mai 1985 sur la santé publique A
+vu les articles 28 et suivants de la loi du 29 mai 1985 sur la santé publique A
 vu le préavis du Département de la santé et de l'action sociale (ci-après : le département)
 arrête
 
 Chapitre I
 
-Constitution et but du fonds
+Objet et but du fonds
 
 Art. 1
-Constitution
+Objet
 1
-Il est créé un Fonds pour le développement de la prévention et de la promotion de la santé (ci-après: le fonds).
+Il est créé un Fonds pour le développement de la prévention et de la promotion de la santé (ci-après : le fonds) destiné à
+soutenir des actions de prévention et de promotion de la santé ou des institutions qui remplissent des missions de cette
+nature.
 Art. 2
 But
 1
-Le fonds a pour but de soutenir des projets pilotes en matière de prévention dans le domaine de la santé.
+Le fonds a pour but de soutenir financièrement :
+a.
+
+des projets pilotes, des actions ponctuelles, des recherches ou le démarrage de programmes (ci-après : les
+projets) dans les domaines citées à l'article 1 ;
+b. des mandats permettant à la Commission de promotion de la santé et de lutte contre les addictions (ci-après : la
+commission) de remplir la mission et les tâches qui lui sont confiées.
+2
+Par "action ponctuelle", on entend une intervention unique, limitée dans le temps, avec un rayon d'action et une ampleur
+modestes et qui nécessite des moyens limités.
 
 Chapitre II
 
-Alimentation du fonds
+Alimentation et gestion du fonds
 
 Art. 3
 Principe
 1
 Le fonds est alimenté annuellement par les ressources accordées par le Grand Conseil, éventuellement par des dons et des
-legs. Le montant du fonds, à disposition en fin d'exercice, est limité à la somme cumulée des engagements fermes ou en
-cours de signature (soit finalisés dans les 15 jours qui suivent la date de clôture), augmentée d'une année d'allocation au
-fonds. Le montant excédentaire, s'il y a lieu, sera enregistré au compte 4801 « prélèvement sur les fonds du bilan » de
-l'exercice en cours.
+legs. Les montants octroyés sont inscrits au budget du département.
 2
 
-Le fonds est incorporé au bilan de l'Etat.
+Le fonds figure dans les comptes ainsi qu'au bilan de l'Etat.
 
 Art. 4
-Procédure budgétaire
+Gestion du fonds
 1
-Les montants octroyés pour l'alimentation du fonds sont inscrits au budget du département.
+Le département, par l'intermédiaire du Service de la santé publique, est chargé de la gestion financière du fonds.
 
 Chapitre III
 
-Accès au fonds
-
-Art. 5
-Bénéficiaires
-1
-Peuvent bénéficier du fonds :
-a. les communes;
-b. les institutions sanitaires ou de prévention subventionnées;
-c. les réseaux de soins reconnus d'intérêt public;
-d. les associations qui remplissent des missions de nature préventive;
-e. le Service de la santé publique dans le cadre de projets intercantonaux;
-f. les professionnels des secteurs sanitaires et sociaux.
-Art. 6
-Conditions de financement
-1
-Les conditions d'octroi des subventions:
-a. les projets de prévention doivent répondre aux priorités définies par l'Etat de Vaud;
-b. les projets de prévention doivent répondre aux conditions d'une gestion par programme, explicitant les buts, les
-objectifs poursuivis et les modalités d'évaluation. Ces demandes doivent préciser la durée du programme
-(nécessairement limitée), son coût, les partenaires engagés dans son financement ainsi que la part sollicitée sur
-le fonds;
-c. le Service de la santé publique statue de façon discrétionnaire sur les demandes de subventions.
-
-800.01.5
-
-R. prévention et promotion de la santé
-
-Art. 7
-Procédure
-1
-La présentation des demandes de subventions :
-a. chaque demande de financement de projet de prévention est adressée au Service de la santé publique, Secteur
-prévention;
-b. le Service de la santé publique statue sur l'acceptation des projets. Il obtient préalablement le préavis de la
-Commission cantonale de prévention;
-c. si le projet est accepté, une convention est signée entre les différentes parties concernées, fixant les règles du
-financement sur toute la durée du projet de prévention.
-Art. 8
-Projets pilotes de plus d'un an
-1
-Lorsque les projets pilotes doivent être subventionnés pendant plus d'une année, les ressources sont attribuées par le
-Service de la santé publique par tranches annuelles.
-
-Chapitre IV
-
 Organes du fonds
 
-Art. 9
+Art. 5
 Principe
 1
 Le fonctionnement du fonds est assuré par les organes suivants :
-a. Commission cantonale de prévention;
-b. Service de la santé publique.
-Art. 10
-Commission cantonale de prévention
+a.
+b.
+
+la commission ;
+le Service de la santé publique.
+
+Art. 6
+Commission de promotion de la santé et de lutte contre les addictions
 1
-La Commission cantonale de prévention exerce les compétences suivantes:
-a. préaviser sur le financement de projets de prévention, en veillant sur la cohérence de l'ensemble des
-programmes et sur la distribution des moyens alloués;
-b. assurer un rôle d'organe consultatif en matière de prévention, sur demande du Service de la santé publique;
-c. informer le chef du département sur l'avancement des projets de prévention.
-Art. 11
+La commission préavise à l'attention des autorités mentionnées à l'article 11, alinéa 1 sur le financement des projets cités à
+l'article 2, alinéa 1, lettre a) en veillant à la cohérence de l'ensemble.
+Art. 7
 Service de la santé publique
 1
 Le Service de la santé publique exerce les compétences suivantes :
-a. assurer l'application du règlement du fonds;
-b. gérer le fonds;
-c. fournir périodiquement une information sur l'état de santé de la population ou de groupes cibles en vue de
-déterminer les priorités en matière de prévention;
-d. présenter les projets de prévention à la Commission cantonale de prévention pour préavis;
-e. valider et signer les conventions;
-f. suivre les activités de prévention financées par le fonds;
-g. informer la Commission cantonale de prévention sur l'avancement des travaux;
-h. intervenir pour susciter, si nécessaire, des initiatives;
-i. verser les subventions aux bénéficiaires.
+a.
+b.
+c.
+d.
+e.
+
+assurer l'application du règlement du fonds ;
+gérer le fonds ;
+communiquer les priorités définies par l'Etat de Vaud dans les domaines cités à l'article 1 afin que les demandes
+de financement de projets répondent aux conditions définies ;
+présenter à la commission, pour préavis, les demandes de financement relatives aux activités citées à l'article 2,
+alinéa 1, lettre a) ;
+octroyer les mandats à des experts externes conformément à l'article 2, alinéa 1, lettre b) et décider, dans les
+
+800.01.5
+f.
+g.
+h.
+i.
+j.
+k.
+l.
+
+R. prévention et promotion de la santé
+
+limites de ses compétences selon l'article 11, alinéa 1, des montants à prélever sur le fonds pour les financer ;
+rédiger, valider et signer les conventions de financement conformément à l'article 10, alinéa 3 ;
+suivre les projets et les mandats financés par le fonds ;
+informer la commission sur l'avancement des travaux ;
+faire des appels d'offre pour la mise sur pied de projets ;
+gérer les relations avec les bénéficiaires des aides financières ;
+établir un rapport annuel à l'attention du département sur l'utilisation des montants du fonds ;
+établir à l'attention du Conseil d'Etat, en fin de législature, un rapport circonstancié sur l'utilisation des
+montants du fonds.
+
+Chapitre IV
+
+Accès au fonds
+
+Art. 8
+Bénéficiaires du fonds
+1
+Peuvent bénéficier du fonds :
+a.
+b.
+c.
+
+toute personne morale, ainsi que les communes du Canton de Vaud, dont la demande de financement remplit
+les conditions énumérées à l'article 9, alinéa 1 du présent règlement ;
+le Service de la santé publique dans le cadre de projets intercantonaux et de mandats qu'il octroie à des experts
+externes concernant les domaines de compétences de la commission ;
+les services de l'administration cantonale vaudoise dont les demandes de soutien concernent des projets au sens
+de l'article 2, alinéa 1, lettre a).
+
+Art. 9
+Conditions de financement
+1
+Les conditions d'octroi d'aides financières sont les suivantes :
+a.
+b.
+c.
+
+d.
+
+les projets doivent répondre aux priorités définies par l'Etat de Vaud dans les domaines cités à l'article 1, avoir
+une application directe et/ou présenter un caractère innovant ;
+les dossiers accompagnant les demandes de financement doivent répondre aux directives définies par le Service
+de la santé publique, avalisées par la commission ;
+les bénéficiaires d'un financement doivent appliquer les procédures et les règles relatives à l'octroi, au suivi, au
+contrôle et à l'examen des subventions en suivant les principes d'efficacité et d'efficience, telles que définies
+dans la loi du 22 février 2005 sur les subventions Aet son règlement d'application du 22 novembre 2006 B, et
+précisées dans la convention signée avec le Service de la santé publique conformément à l'article 10, alinéa 3 ;
+un même projet ne peut pas être soutenu financièrement via le fonds plus de 3 ans.
+
+Art. 10
+Procédure
+1
+Chaque demande de financement de projet au sens de l'article 2, alinéa 1, lettre a) est adressée au Service de la santé
+publique, division Promotion de la santé et prévention.
+2
+
+Le Service de la santé publique statue sur la conformité des demandes par rapport aux buts du fonds et les soumet à la
+commission pour préavis.
+3
+
+Si la demande est acceptée par l'autorité compétente, une convention est signée entre les parties concernées, fixant les
+règles du financement sur toute la période visée, ainsi que les modalités de contrôle et de suivi.
+Art. 11
+Décision
+1
+Sous réserve des montants disponibles sur le fonds, les décisions prises en vertu de l'article 2, alinéa 1 sont de la
+compétence:
+a.
+b.
+c.
+
+du Service de la santé publique jusqu'à CHF 200'000.– ;
+du Chef du département entre CHF 200'000.– et CHF 500'000.– ;
+du Conseil d'Etat au-delà de CHF 500'000.–.
+
+Art. 12
+Renouvellement de la demande de financement
+1
+Les responsables d'un projet ayant déjà obtenu un premier soutien financier de la part du fonds peuvent renouveler la
+demande pour le même projet auprès du Service de la santé publique au maximum deux fois, sous réserve des conditions
+citées à l'article 9, alinéa 1, lettre d).
+2
+
+La demande de renouvellement du financement doit être accompagnée des résultats et du rapport d'activités de l'exercice
+précédent ou en cours. Ceux-ci font l'objet d’une évaluation par le Service de la santé publique.
 
 Chapitre V
 
-Disposition finale
+Dispositions transitoires
 
-Art. 12
-Disposition finale
+Art. 13
+Abrogation
 1
-Le département est chargé de l'exécution du présent règlement qui entre immédiatement en vigueur.
+Le règlement du 24 novembre 1999 sur le fonds pour le développement de la prévention et de la promotion de la santé est
+abrogé.
 
-Tableau des modifications ( RF-DPS )
+Organisation de la santé en général
 
 800.01.5
 
+Art. 14
+Entrée en vigueur
+1
+Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui entre en vigueur le 1er
+juillet 2009.
+
+800.01.5
+
+Tableau des modifications ( RF-DPS )
+
 en vigueur
-Etat au 01.04.2004
+Etat au 01.07.2009
 
-Règlement sur le Fonds pour le développement de la prévention de
-la santé et de la promotion de la santé (RF-DPS)
-
-800.01.5-99
-
-du 24.11.1999
-
-(RA/FAO 1999 719)
-
-ev le 24.11.1999
-
-(RA/FAO 1999 719)
-
-acte
+Règlement sur le fonds pour le développement de la prévention et
+de la promotion de la santé (RF-DPS)
+du 10.06.2009
 
 (RA/FAO 26.06.2009)
 
@@ -173,27 +236,24 @@ ev le 01.07.2009
 
 (RA/FAO 26.06.2009)
 
-abrogé le 10.06.2009
-Art.
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
+800.01.5
 
 Tableau des commentaires (RF-DPS)
-
-800.01.5
 
 en vigueur
 
 lien vers acte en vigueur
 
-Règlement sur le Fonds pour le développement de la prévention de la santé et
-de la promotion de la santé (RF-DPS)
-du 24.11.1999
+Règlement sur le fonds pour le développement de la prévention et de la
+promotion de la santé (RF-DPS)
+du 10.06.2009
 Préambule
-Comm. A :
+Comm. A : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
 
-Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Art. 9
+
+lien vers article
+
+Comm. A : Loi du 22.02.2005 sur les subventions (RSV 610.15)
+Comm. B : Règlement du 22.11.2006 d'application de la loi du 22.02.2005 sur les subventions (
+RSV 610.15.1)
