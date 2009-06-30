@@ -4,8 +4,8 @@ sr: "642.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/595_595_595"
 title: "Ordonnance du DFF du 19 décembre 1994 concernant le traitement des demandes en remise de l'impôt fédéral direct (Ordonnance sur les demandes en remise d'impôt)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/595_595_595/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-595_595_595-20070101-fr-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/595_595_595/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-595_595_595-20090701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ en remise de l’impôt fédéral direct
 642.121
 
 (Ordonnance sur les demandes en remise d’impôt)1
-du 19 décembre 1994 (Etat le 24 octobre 2006)
+du 19 décembre 1994 (Etat le 1er juillet 2009)
 
 Le Département fédéral des finances,
-vu les art. 102, al. 2 et 4, et 167 de la loi fédérale du 14 décembre 1990
-sur l’impôt fédéral direct (LIFD)2,
+vu l'art. 102, al. 4, de la loi fédérale du 14 décembre 1990
+sur l’impôt fédéral direct (LIFD)2, 3
 arrête:
 
 Section 1
@@ -59,6 +59,9 @@ Nouvelle teneur selon le ch. I de l'O du DFF du 29 sept. 2006, en vigueur depuis
 1er janv. 2007 (RO 2006 4181).
 2
 RS 642.11
+3
+Nouvelle teneur selon le ch. I de l'O du DFF du 2 juin 2009, en vigueur depuis le
+1er juillet 2009 (RO 2009 2621).
 
 1
 
@@ -81,20 +84,24 @@ indiquées et si elles peuvent ou auraient pu être exigées. De telles restrict
 principe considérées comme raisonnables si les dépenses en question dépassent les
 frais d’entretien déterminés selon les directives pour le calcul du minimum vital au
 sens du droit de poursuite (art. 93 de la LF du 11 avril 1889 sur la poursuite pour
-dettes et la faillite, LP3).
+dettes et la faillite, LP4).
 3 Si le contribuable était en mesure, au moment de l’échéance, de s’acquitter de la
 
 somme due dans un délai convenable, l’autorité de remise en tient compte.
-Art. 4
+Art. 45
 
 Compétence
 
-1 La Commission fédérale de remise (CFR) statue sur les requêtes tendant à la re-
+1 La Commission fédérale de remise de l’impôt fédéral direct (CFR) statue sur les
 
-mise de l’impôt fédéral direct d’un montant égal ou supérieur à 5000 francs par année.
+requêtes tendant à la remise de l’impôt fédéral direct d’un montant égal ou supérieur
+à 25 000 francs par année fiscale.
 2 L’autorité cantonale de remise statue sur les requêtes tendant à la remise de l’impôt
 
-fédéral direct d’un montant inférieur à 5000 francs par année.
+fédéral direct d’un montant inférieur à 25 000 francs par année fiscale.
+3 La CFR statue sur les requêtes portant sur plusieurs années fiscales si le montant de
+
+l’impôt pour une de ces années atteint au moins 25 000 francs.
 Art. 5
 
 Secrétariat de la CFR
@@ -109,11 +116,14 @@ Les cantons règlent l’organisation de leur autorité de remise ainsi que la p
 dans la mesure où le droit fédéral ne le fait pas. Il en va de même en particulier pour
 la procédure de remise dans les cas d’imposition à la source.
 
-3
+4
+5
 
 2
 
 RS 281.1
+Nouvelle teneur selon le ch. I de l'O du DFF du 2 juin 2009, en vigueur depuis le
+1er juillet 2009 (RO 2009 2621). Voir aussi l'art. 29.
 
 Demandes en remise de l'impôt
 
@@ -246,10 +256,10 @@ capital seront acquittés, au besoin par prélèvement sur la fortune.
 
 voyance-vieillesse, l’autorité de remise peut remettre l’impôt dans sa totalité ou partiellement ou bien accorder un sursis et demander des sûretés pour la créance fiscale.
 Les droits d’expectative et les prestations de sortie non librement disponibles au sens
-de la loi du 17 décembre 19934 sur le libre passage ne sont pas pris en compte pour
+de la loi du 17 décembre 19936 sur le libre passage ne sont pas pris en compte pour
 le calcul de la fortune.
 
-4
+6
 
 4
 
@@ -280,7 +290,7 @@ Art. 13
 Remise au stade de la poursuite
 
 L’autorité de remise n’entre pas en matière sur les demandes en remise déposées
-après notification du commandement de payer (art. 38, al. 2, LP5).
+après notification du commandement de payer (art. 38, al. 2, LP7).
 Art. 14
 
 Faillite, concordat, liquidation
@@ -296,18 +306,18 @@ pour six mois.
 d’impôt est considérée comme remise. S’il tombe en faillite, une remise est exclue.
 3 Si le requérant se trouve en liquidation, sa demande sera rejetée.
 
-Art. 156
+Art. 158
 
 Concordat extrajudiciaire
 
 L’autorité de perception n’adhérera à un concordat extrajudiciaire que si la majorité
 des autres créanciers de même rang y adhère également et si les créances de ceux-ci
 représentent au moins la moitié de l’ensemble des créances de la 3e classe (art. 219
-LP7). La part non couverte du montant d’impôt est considérée comme remise.
+LP9). La part non couverte du montant d’impôt est considérée comme remise.
 
-5
-6
 7
+8
+9
 
 RS 281.1
 Nouvelle teneur selon le ch. I de l'O du DFF du 29 sept. 2006, en vigueur depuis le
@@ -332,11 +342,11 @@ Décès du requérant
 
 Art. 17
 1 Le décès du contribuable rend caduque la demande en remise.
-2 Les héritiers (art. 12 et 179 LIFD), de leur côté, sont libres de déposer une de-
+2 De leur côté, les héritiers (art. 12 LIFD) sont libres de déposer une demande en
 
-mande en remise aux conditions fixées à l’art. 167 LIFD. Une remise peut être
-accordée dans la mesure où les héritiers ont besoin du produit net de la succession
-pour assurer leur entretien.
+remise aux conditions fixées à l’art. 167 LIFD. Une remise peut être accordée dans
+la mesure où les héritiers ont besoin du produit net de la succession pour assurer leur
+entretien. 10
 
 Section 6
 
@@ -374,7 +384,12 @@ la CFR procède aux investigations nécessaires. Il élabore un projet de décis
 transmet ce dernier, avec la proposition du canton et celle du représentant de l’AFC,
 au président ou au vice-président.
 
+10
+
 6
+
+Nouvelle teneur selon le ch. I de l'O du DFF du 2 juin 2009, en vigueur depuis le
+1er juillet 2009 (RO 2009 2621).
 
 Demandes en remise de l'impôt
 
@@ -423,9 +438,9 @@ Notification de la décision
 
 La décision de la CFR, motivée par écrit et signée par le président ou par le viceprésident, est notifiée à l’AFC et, en deux exemplaires, au canton intéressé, qui en
 remettra un au requérant.
-Art. 268
+Art. 2611
 
-8
+11
 
 Abrogé par le ch. I de l'O du DFF du 29 sept. 2006, avec effet au 1er janv. 2007
 (RO 2006 4181).
@@ -460,41 +475,41 @@ Abrogation du droit en vigueur
 Sont abrogées:
 a.
 
-l’ordonnance du Département fédéral des finances du 15 novembre 19829
+l’ordonnance du Département fédéral des finances du 15 novembre 198212
 concernant les demandes en remise de l’impôt fédéral direct;
 
 b.
 
-les Directives de la CFR du 1er juillet 198310 concernant le traitement des
+les Directives de la CFR du 1er juillet 198313 concernant le traitement des
 demandes en remise de l’impôt fédéral direct;
 
 c.
 
-l’ordonnance du Département fédéral des finances du 30 juillet 199311 concernant le traitement des demandes en remise de l’impôt fédéral direct.
+l’ordonnance du Département fédéral des finances du 30 juillet 199314
+concernant le traitement des demandes en remise de l’impôt fédéral direct.
 
-Art. 29
+Art. 2915
 
-Dispositions transitoires
+Disposition transitoire à la modification du 2 juin 2009
 
-L’ordonnance du Département fédéral des finances du 15 novembre 198212 concernant les demandes en remise de l’impôt fédéral direct et les Directives de la CFR du
-1er juillet 198313 concernant le traitement des demandes en remise de l’impôt fédéral
-direct sont applicables aux demandes en remise déposées avant le 1er janvier 1995.
+L’art. 416 de l’ancien droit s’applique aux requêtes déposées avant le 1er juillet 2009.
 Art. 30
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
-9
-10
-11
 12
 13
+14
+15
+16
 
 8
 
 [RO 1982 2245]
 Non publiées au RO.
 [RO 1993 2576]
-[RO 1982 2245]
-Non publiées au RO.
+Nouvelle teneur selon le ch. I de l'O du DFF du 2 juin 2009, en vigueur depuis le
+1er juillet 2009 (RO 2009 2621).
+RO 1995 595
