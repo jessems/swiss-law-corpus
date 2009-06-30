@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Legge federale del 15 dicembre 2000 sui medicamenti e i dispositivi medici (Legge sugli agenti terapeutici, LATer)"
 short: "LATer"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20090101-it-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-422-20090701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui medicamenti e i dispositivi medici
 812.21
 
 (Legge sugli agenti terapeutici, LATer)
-del 15 dicembre 2000 (Stato 1° gennaio 2009)
+del 15 dicembre 2000 (Stato 1° luglio 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1 e 118 capoverso 2 della Costituzione federale1;
@@ -192,7 +192,7 @@ ticolare:
 a.
 
 sottoporre a un’autorizzazione cantonale o all’obbligo di notifica la fabbricazione di medicamenti secondo la formula magistralis, la formula officinalis, una formula propria, la Farmacopea o un altro libro dei medicamenti o
-Formularium riconosciuto dall’Istituto (art. 9 cpv. 2 lett. a-c, 14 cpv. 1
+Formularium riconosciuto dall’Istituto (art. 9 cpv. 2 lett. a–c, 14 cpv. 1
 lett. c);
 
 b.
@@ -476,11 +476,8 @@ tale altro richiedente dell’immissione in commercio è in grado di garantire i
 modo durevole che i medicamenti omologati da lui distribuiti adempiono le
 medesime esigenze di sicurezza e di qualità poste al primo richiedente.
 
-3 Il medicamento non può essere omologato secondo il capoverso 2 finché il medi-
+3 ...5
 
-camento oggetto di un’omologazione a favore del primo richiedente (preparato originale) è protetto mediante brevetto. Il Consiglio federale disciplina la procedura per
-far valere la protezione mediante brevetto. Sono inoltre fatte salve le norme della
-legislazione sulla proprietà intellettuale.
 Art. 15
 
 Obbligo di notifica
@@ -518,6 +515,12 @@ ciale delle partite nonché i requisiti e la procedura.
 3 Pubblica un elenco dei medicamenti per il cui smercio è richiesta una liberazione
 
 delle partite.
+
+5
+
+Abrogato dal n. II della LF del 19 dic. 2008, con effetto dal 1° lug. 2007
+(RU 2009 2615 2616; FF 2008 247).
+
 7
 
 812.21
@@ -558,7 +561,7 @@ le organizzazioni internazionali.
 
 4 L’immagazzinamento in un deposito doganale o in un deposito franco doganale è
 
-considerato importazione.5
+considerato importazione.6
 5 Il Consiglio federale può emanare disposizioni speciali per il transito.
 6 Se un altro Paese esige certificati d’esportazione e attestati per i medicamenti da
 
@@ -593,7 +596,7 @@ Disposizioni speciali relative all’importazione
 
 di omologazione.
 
-5
+6
 
 8
 
@@ -844,9 +847,10 @@ Autorizzazione del commercio al dettaglio di medicamenti
 1 Chi dispensa medicamenti in una farmacia, una drogheria o in un altro negozio di
 
 commercio al dettaglio, necessita di un’autorizzazione cantonale.
-2 I Cantoni disciplinano le condizioni e la procedura per il rilascio dell’autoriz-
+2I
 
-zazione per il commercio al dettaglio. Effettuano controlli periodici presso le aziende.
+Cantoni disciplinano le condizioni e la procedura per il rilascio dell’autorizzazione per il commercio al dettaglio. Effettuano controlli periodici presso le
+aziende.
 
 Sezione 5: Pubblicità e confronti di prezzi
 Art. 31
@@ -904,7 +908,7 @@ possono essere dispensati solo su prescrizione medica;
 b.
 
 contengono stupefacenti o sostanze psicotrope ai sensi della legge federale
-del 3 ottobre 19516 Lstup;
+del 3 ottobre 19517 Lstup;
 
 c.
 
@@ -963,7 +967,7 @@ esiste un adeguato sistema di garanzia della qualità.
 verifica, per mezzo di un’ispezione, se le condizioni per il rilascio
 dell’autorizzazione sono adempiute.
 
-6
+7
 
 RS 812.121
 
@@ -1163,7 +1167,7 @@ Art. 43
 
 Obbligo di tenere un registro
 
-Chi importa, esporta, smercia, dispensa o somministra o fa somministrare7 a animali
+Chi importa, esporta, smercia, dispensa o somministra o fa somministrare8 a animali
 medicamenti per uso veterinario deve tenere un registro sulle loro entrate e uscite e
 conservare le pezze giustificative.
 Art. 44
@@ -1197,9 +1201,9 @@ le lingue per l’informazione relativa al prodotto.
 4 L’Istituto indica le norme tecniche atte a concretare i requisiti fondamentali. Per
 
 quanto possibile indica norme armonizzate sul piano internazionale. Le deroghe
-devono essere approvate dall’autorità competente8.
-7
+devono essere approvate dall’autorità competente9.
 8
+9
 
 16
 
@@ -1417,11 +1421,11 @@ Sostanze terapeutiche
 condizioni qualora i requisiti stabiliti dalla presente legge non siano adempiuti.
 L’Istituto può in ogni momento verificare lo svolgimento di una sperimentazione
 clinica per mezzo di un’ispezione.
-5 Il Consiglio federale può introdurre un obbligo di autorizzazione al posto dell’ob-
+5 Il Consiglio federale può introdurre un obbligo di autorizzazione al posto del-
 
-bligo di notifica per determinate sperimentazioni quali le sperimentazioni di terapia
-genica o le sperimentazioni secondo l’articolo 55 che non apportano alcun beneficio
-diretto alle persone ad esse sottoposte.
+l’obbligo di notifica per determinate sperimentazioni quali le sperimentazioni di
+terapia genica o le sperimentazioni secondo l’articolo 55 che non apportano alcun
+beneficio diretto alle persone ad esse sottoposte.
 6 L’interruzione o la fine di una sperimentazione clinica deve essere notificata
 all’Istituto.
 7 Il Consiglio federale può emanare disposizioni sulla pubblicazione delle speri-
@@ -1467,7 +1471,8 @@ stessa malattia o le stesse caratteristiche;
 
 b.
 
-i rischi e i fastidi che le persone sottoposte alle sperimentazioni devono subire sono minimi.
+i rischi e i fastidi che le persone sottoposte alle sperimentazioni devono
+subire sono minimi.
 
 Art. 56
 
@@ -1537,9 +1542,9 @@ Sorveglianza del mercato da parte delle autorità
 
 1 L’Istituto e i Cantoni sorvegliano, nei limiti delle loro competenze, la legalità della
 
-fabbricazione, dello smercio9, della dispensazione e della pubblicità di agenti terapeutici. Verificano, per mezzo di ispezioni periodiche, se i requisiti per le autorizzazioni sono ancora adempiti.
+fabbricazione, dello smercio10, della dispensazione e della pubblicità di agenti terapeutici. Verificano, per mezzo di ispezioni periodiche, se i requisiti per le autorizzazioni sono ancora adempiti.
 
-9
+10
 
 Rettificato dalla Commissione di redazione dell’AF [art. 33 LREC – RU 1974 1051].
 
@@ -1581,7 +1586,7 @@ b.
 potrebbero mettere in pericolo o pregiudicare la salute dei consumatori, dei
 pazienti, nonché di terzi o di animali trattati.
 
-2 Chi fabbrica o smercia10 agenti terapeutici deve inoltre notificare all’Istituto eventuali vizi di qualità nonché ulteriori conoscenze e valutazioni in grado di influenzare
+2 Chi fabbrica o smercia11 agenti terapeutici deve inoltre notificare all’Istituto eventuali vizi di qualità nonché ulteriori conoscenze e valutazioni in grado di influenzare
 i criteri di giudizio.
 3 Chi, a titolo professionale, utilizza agenti terapeutici su persone o animali o li
 
@@ -1599,7 +1604,7 @@ Competenza in materia di ispezioni
 coli 30 e 34 capoverso 4.
 2 È competente per le ispezioni di cui agli articoli 6, 19 e 28 nei seguenti ambiti:
 
-10
+11
 
 22
 
@@ -1876,9 +1881,9 @@ Medicamenti e dispositivi medici
 
 812.21
 
-bri. L’articolo 6a capoversi 1–5 della legge del 24 marzo 200011 sul personale
+bri. L’articolo 6a capoversi 1–5 della legge del 24 marzo 200012 sul personale
 federale (LPers) si applica per analogia all’onorario dei membri del Consiglio
-d’Istituto e alle altre condizioni contrattuali convenute con queste persone.12
+d’Istituto e alle altre condizioni contrattuali convenute con queste persone.13
 3 Il Consiglio federale nomina il Direttore dell’Istituto dopo avere sentito il Consi-
 
 glio d’Istituto e designa l’Ufficio di revisione.
@@ -1937,8 +1942,8 @@ Direttore
 
 Il Direttore:
 
-11
 12
+13
 
 a.
 
@@ -1994,12 +1999,12 @@ Condizioni d’impiego
 
 1 L’Istituto assume il suo personale secondo il diritto pubblico. Nei casi motivati
 
-possono essere conclusi contratti secondo il Codice delle obbligazioni13.
+possono essere conclusi contratti secondo il Codice delle obbligazioni14.
 2 Il Consiglio federale emana le necessarie disposizioni. Esso tiene conto dell’auto-
 
-nomia di cui l’Istituto necessita per adempire i suoi compiti. L’articolo 6a capoversi 1–5 della LPers14 sul personale federale si applica per analogia allo stipendio dei
-quadri dirigenti dell’Istituto e del personale retribuito in modo analogo e alle altre
-condizioni contrattuali convenute con queste persone.15
+nomia di cui l’Istituto necessita per adempire i suoi compiti. L’articolo 6a capoversi 1–5 della LPers15 sul personale federale si applica per analogia allo stipendio
+dei quadri dirigenti dell’Istituto e del personale retribuito in modo analogo e alle
+altre condizioni contrattuali convenute con queste persone.16
 Art. 76
 
 Cassa pensioni
@@ -2022,9 +2027,9 @@ all’Istituto.
 2 Il Consiglio d’Istituto può decidere che il capitale di dotazione sia produttivo
 d’interessi.
 
-13
 14
 15
+16
 
 28
 
@@ -2081,7 +2086,7 @@ Art. 80
 Responsabilità
 
 L’Istituto risponde dei suoi impegni. Per il resto si applica per analogia l’articolo 19
-della legge del 14 marzo 195816 sulla responsabilità.
+della legge del 14 marzo 195817 sulla responsabilità.
 Art. 81
 
 Esenzione fiscale
@@ -2106,7 +2111,7 @@ Confederazione
 
 dichiari competente la Confederazione. Il Consiglio federale può trasmettere singoli
 compiti dell’Istituto ad altre autorità.
-16
+17
 
 RS 170.32
 
@@ -2138,28 +2143,29 @@ non espressamente affidati alla Confederazione.
 Capitolo 7: Procedura amministrativa e protezione giuridica
 Art. 84
 
-…17
+…18
 
 1 Per quanto la presente legge non preveda disposizioni derogatorie, la procedura
 
-amministrativa e la protezione giuridica sono rette dalla legge federale del 20 dicembre 196818 sulla procedura amministrativa, dalla legge del 17 giugno 200519 sul
-Tribunale amministrativo federale e dalla legge del 17 giugno 200520 sul Tribunale
-federale.21
+amministrativa e la protezione giuridica sono rette dalla legge federale del
+20 dicembre 196819 sulla procedura amministrativa, dalla legge del 17 giugno
+200520 sul Tribunale amministrativo federale e dalla legge del 17 giugno 200521 sul
+Tribunale federale.22
 2 L’Istituto è autorizzato a impugnare le decisioni delle autorità cantonali e del Tri-
 
 bunale amministrativo federale in applicazione della presente legge e della sua
 legislazione d’esecuzione, mediante i rimedi giuridici del diritto cantonale o del
-diritto federale.22
-Art. 8523
+diritto federale.23
+Art. 8524
 
-17
 18
 19
 20
 21
 22
-
 23
+
+24
 
 30
 
@@ -2179,14 +2185,14 @@ Medicamenti e dispositivi medici
 
 812.21
 
-Capitolo 8: Disposizioni penali24
+Capitolo 8: Disposizioni penali25
 Art. 86
 
 Delitti
 
 1 È punito con la detenzione o con la multa fino a 200 000 franchi, sempreché non si
 
-tratti d’un reato più grave secondo il Codice penale25 o la LStup26, chi intenzionalmente, mettendo in pericolo la salute di persone:
+tratti d’un reato più grave secondo il Codice penale26 o la LStup27, chi intenzionalmente, mettendo in pericolo la salute di persone:
 a.
 
 viola obblighi di diligenza trattando agenti terapeutici;
@@ -2231,10 +2237,10 @@ Contravvenzioni
 
 1 È punito con l’arresto o con la multa fino a 50 000 franchi chi, intenzionalmente:
 
-24
-
 25
+
 26
+27
 
 a.
 
@@ -2269,7 +2275,7 @@ Sostanze terapeutiche
 e.
 
 viola l’obbligo del segreto, per quanto non siano violati gli articoli 162, 320
-o 321 del Codice penale27;
+o 321 del Codice penale28;
 
 f.
 
@@ -2298,14 +2304,14 @@ Applicabilità di altre sanzioni penali
 
 Per falsificazioni, false attestazioni, conseguimento fraudolento di false attestazioni,
 uso di attestazioni false o non veritiere, rilascio non autorizzato di dichiarazioni di
-conformità, applicazione e uso non autorizzato di marchi di conformità e per vantaggi patrimoniali illeciti ai sensi degli articoli 23–29 della legge federale del 6 ottobre 199528 sugli ostacoli tecnici al commercio, si applicano le pene comminate in
+conformità, applicazione e uso non autorizzato di marchi di conformità e per vantaggi patrimoniali illeciti ai sensi degli articoli 23–29 della legge federale del 6 ottobre 199529 sugli ostacoli tecnici al commercio, si applicano le pene comminate in
 quegli articoli.
 Art. 89
 
 Diritto penale amministrativo
 
 Gli articoli 6 e 7 (Infrazioni commesse nell’azienda) della legge federale del
-22 marzo 197429 sul diritto penale amministrativo (DPA) si applicano anche in caso
+22 marzo 197430 sul diritto penale amministrativo (DPA) si applicano anche in caso
 di procedimento penale da parte di autorità cantonali.
 Art. 90
 
@@ -2313,13 +2319,13 @@ Perseguimento penale
 
 1 Il perseguimento penale nell’ambito di competenza della Confederazione è con-
 
-dotto dall’Istituto in virtù delle disposizioni della DPA30.
+dotto dall’Istituto in virtù delle disposizioni della DPA31.
 2 Il perseguimento penale nell’ambito di esecuzione dei Cantoni spetta ai Cantoni.
 
-27
 28
 29
 30
+31
 
 32
 
@@ -2401,7 +2407,7 @@ l’entrata in vigore della presente legge.
 2 Le omologazioni cantonali di medicamenti rimangono valide sino al 31 dicembre
 
 2013; i medicamenti possono essere omologati dall’Istituto entro due anni dopo la
-scadenza del termine transitorio.31 Sono fatte salve:
+scadenza del termine transitorio.32 Sono fatte salve:
 a.
 
 la revoca di un’omologazione da parte del Cantone;
@@ -2430,7 +2436,7 @@ federale può tuttavia prevedere deroghe per le persone che forniscono la prova 
 disporre della formazione sufficiente.
 7 Sono fatti salvi i provvedimenti amministrativi dell’Istituto di cui all’articolo 66.
 
-31
+32
 
 34
 
@@ -2446,10 +2452,10 @@ Art. 96
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:32 1° gennaio 2002
+Data dell’entrata in vigore:33 1° gennaio 2002
 art. 71 e 72: 1° ottobre 2001
 
-32
+33
 
 DCF del 28 set. 2001 (RU 2001 2823).
 
@@ -2463,11 +2469,11 @@ Allegato
 
 Abrogazione e modifica del diritto vigente
 I
-La legge del 6 ottobre 198933 sulla farmacopea è abrogata.
+La legge del 6 ottobre 198934 sulla farmacopea è abrogata.
 II
 I seguenti testi di legge sono modificati come segue:
 
-1. Legge federale del 17 marzo 197234 che promuove la ginnastica e
+1. Legge federale del 17 marzo 197235 che promuove la ginnastica e
 lo sport
 Ingresso
 …
@@ -2484,8 +2490,8 @@ Art. 11e
 …
 Art. 11f
 …
-33
 34
+35
 
 36
 
@@ -2496,13 +2502,13 @@ Medicamenti e dispositivi medici
 
 812.21
 
-2. Legge federale del 21 giugno 199135 sulla radiotelevisione
+2. Legge federale del 21 giugno 199136 sulla radiotelevisione
 Ingresso
 …
 Art. 18 cpv. 5 e 6
 …
 
-3. Legge federale del 3 ottobre 195136 sugli stupefacenti
+3. Legge federale del 3 ottobre 195137 sugli stupefacenti
 Ingresso
 …
 Sostituzione di termini:
@@ -2518,9 +2524,9 @@ Art. 17 cpv. 2
 Art. 31 cpv. 1
 …
 
-35
-
 36
+
+37
 
 [RU 1992 601, 1993 3354, 1997 2187 all. n. 4, 2000 1891 n. VIII 2, 2001 2790 all. n. 2,
 2002 1904 art. 36 n. 2, 2004 297 n. I 3 1633 n. I 9 4929 art. 21 n. 3, 2006 1039 art. 2.
@@ -2533,13 +2539,13 @@ RS 812.121. Le modifiche qui appresso sono inserite nella L menzionata.
 
 Sostanze terapeutiche
 
-4. Legge federale del 7 ottobre 198337 sulla protezione dell’ambiente
+4. Legge federale del 7 ottobre 198338 sulla protezione dell’ambiente
 Ingresso
 …
 Art. 44 cpv. 3
 …
 
-5. Legge federale del 9 ottobre 199238 sulle derrate alimentari e gli
+5. Legge federale del 9 ottobre 199239 sulle derrate alimentari e gli
 oggetti d’uso
 Ingresso
 …
@@ -2550,7 +2556,7 @@ Art. 8 cpv. 6
 Art. 36 cpv. 5
 …
 
-6. Legge federale del 18 dicembre 197039 per la lotta contro le malattie
+6. Legge federale del 18 dicembre 197040 per la lotta contro le malattie
 trasmissibili all’uomo
 Ingresso
 ...
@@ -2558,9 +2564,9 @@ Art. 5 cpv. 1bis, 1ter e 2
 …
 Art. 30 e 30a
 Abrogati
-37
 38
 39
+40
 
 38
 
@@ -2582,8 +2588,8 @@ Abrogata
 Art. 38a
 Abrogato
 
-7. Decreto federale del 22 marzo 199640 concernente il controllo del
-sangue, dei suoi derivati e degli espianti
+7. Decreto federale del 22 marzo 199641 concernente il controllo
+del sangue, dei suoi derivati e degli espianti
 Titolo
 …
 Ingresso
@@ -2601,7 +2607,7 @@ Art. 4
 Capitolo 2: (art. 5–16)
 Abrogato
 
-40
+41
 
 [RU 1996 2296, 2001 1505 2790 all. n. 7, 2002 3335 art. 1, 2005 4779. RU 2007 1935
 art. 72]
@@ -2652,7 +2658,7 @@ Art. 37 cpv. 3
 Allegato
 Abrogato
 
-8. Legge federale del 18 marzo 199441 sull’assicurazione malattie
+8. Legge federale del 18 marzo 199442 sull’assicurazione malattie
 Ingresso
 …
 Art. 83 cpv. 2
@@ -2660,22 +2666,22 @@ Art. 83 cpv. 2
 Art. 92 lett. d
 …
 
-9. Legge federale del 1° luglio 196642 sulle epizoozie
+9. Legge federale del 1° luglio 196643 sulle epizoozie
 Ingresso
 ...
 Art. 27 cpv. 1 e 3
 1 Abrogato
 3…
 
-10. Legge federale del 5 ottobre 199043 sull’informazione dei
+10. Legge federale del 5 ottobre 199044 sull’informazione dei
 consumatori
 Ingresso
 …
 Art. 2 cpv. 5
 …
-41
 42
 43
+44
 
 RS 832.10. Le modifiche qui appresso sono inserite nella L menzionata.
 RS 916.40. Le modifiche qui appresso sono inserite nella L menzionata.
