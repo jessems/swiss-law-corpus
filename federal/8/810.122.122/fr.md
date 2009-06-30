@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/133"
 title: "Ordonnance du DFI du 14 février 2007 sur l'analyse génétique humaine (OAGH-DFI)"
 short: "OAGH-DFI"
 lang: "fr"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/133/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-133-20070401-fr-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/133/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-133-20090701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’analyse génétique humaine
 810.122.122
 
 (OAGH-DFI)
-du 14 février 2007 (Etat le 1er avril 2007)
+du 14 février 2007 (Etat le 1er juillet 2009)
 
 Le Département fédéral de l’intérieur,
 vu l’art. 11, al. 2, de l’ordonnance du 14 février 2007 sur l’analyse génétique
@@ -45,7 +45,7 @@ RS 810.122.1
 
 Médecine et dignité humaine
 
-Annexe
+Annexe2
 (art. 1)
 
 Description des analyses génétiques qui peuvent être effectuées
@@ -56,7 +56,6 @@ H:
 I:
 P:
 PM:
-x:
 
 spécialiste FAMH en analyses de chimie clinique
 spécialiste FAMH en analyses d’hématologie
@@ -66,6 +65,7 @@ spécialiste FMH en pathologie au bénéfice d’une formation approfondie en
 pathologie moléculaire
 analyse autorisée
 
+x:
 Analyse
 
 Est autorisé à l’effectuer
@@ -131,11 +131,16 @@ et B, troubles du facteur II et du facteur V
 
 2
 
+2
+
 PM
 
 x
 
 x
+
+Mise à jour selon le ch. I de l'O du DFI du 15 juin 2009, en vigueur depuis le
+1er juillet 2009 (RO 2009 2803).
 
 x
 x
@@ -153,9 +158,16 @@ Déficits immunitaires, héréditaires; recherche
 d’une mutation ou d’un polymorphisme lié lors
 de maladie granulomateuse chronique, SCID,
 syndrome de Wiskott-Aldrich
+Déficit de la méthylène tétrahydrofolate-réductase
+(MTHFR); homocystéinémie
+
+x
+
 Maladies du métabolisme des hydrates de
 carbone; recherche d’une mutation ou d’un polymorphisme lié dans les cas suivants: intolérance
 au fructose, galactosémie, intolérance au glucosegalactose, glycogénose, mucopolysacharidose
+
+x
 
 H
 
@@ -171,6 +183,7 @@ x
 
 x
 
+x
 x
 
 x
@@ -196,24 +209,9 @@ ou d’un polymorphisme lié lors de déficit en
 alpha-galactosidase (maladie de Fabry), déficit en
 bêtaglucosidase (maladie de Gaucher), déficit en
 hexosaminidase A et B (maladie de Sandhoff)
-
-x
-
-x
-
 Syndrome de McCune-Albright, dysplasie fibreuse
-Troubles métaboliques et endocriniens; recherche
-d’une mutation ou d’un polymorphisme lié lors de
-déficit en alpha 1-antitrypsine, déficit en acyl-CoA
-(medium chain)-dehydrogenase, diabète insipide,
-déficit en glycerolkinase, déficit en 21-hydroxylase,
-maladie de Wilson, déficit en ornithinetranscarbamylase, porphyrines, testicule féminisant, déficit en
-stéroïde sulfatase, déficit en hormone de croissance
 
 PM
-
-x
-x
 
 x
 
@@ -227,14 +225,30 @@ x
 
 Analyse
 
-Médecine et dignité humaine
+Troubles métaboliques et endocriniens; recherche
+d’une mutation ou d’un polymorphisme lié lors de
+déficit en alpha 1-antitrypsine, déficit en acyl-CoA
+(medium chain)-dehydrogenase, diabète insipide,
+déficit en glycerolkinase, déficit en 21-hydroxylase,
+maladie de Wilson, déficit en ornithinetranscarbamylase, porphyrines, testicule féminisant, déficit en
+stéroïde sulfatase, déficit en hormone de croissance
 
 Est autorisé à l’effectuer
 C
 
+H
+
 I
 
 P
+
+x
+
+x
+
+x
+
+x
 
 PM
 
@@ -254,7 +268,7 @@ thanatophorique
 
 4
 
-H
+Médecine et dignité humaine
 
 x
 

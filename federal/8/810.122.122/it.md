@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/133"
 title: "Ordinanza del DFI del 14 febbraio 2007 sugli esami genetici sull'essere umano (OEGU-DFI)"
 short: "OEGU-DFI"
 lang: "it"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/133/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-133-20070401-it-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/133/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-133-20090701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sugli esami genetici sull’essere umano
 810.122.122
 
 (OEGU-DFI)
-del 14 febbraio 2007 (Stato 1° aprile 2007)
+del 14 febbraio 2007 (Stato 1° luglio 2009)
 
 Il Dipartimento federale dell’interno,
-visto l’articolo 11 capoverso 2 dell’ordinanza del 14 febbraio 20071 sugli esami
-genetici sull’essere umano,
+visto l’articolo 11 capoverso 2 dell’ordinanza del 14 febbraio 20071
+sugli esami genetici sull’essere umano,
 ordina:
 Art. 1
 
@@ -36,8 +36,9 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1º aprile 2007.
 
 RU 2007 665
-1
 RS 810.122.1
+
+1
 
 1
 
@@ -45,7 +46,7 @@ RS 810.122.1
 
 Medicina e dignità umana
 
-Allegato
+Allegato2
 (art. 1)
 
 Designazione degli esami genetici che possono essere eseguiti
@@ -56,7 +57,6 @@ H:
 I:
 P:
 MP:
-x:
 
 Specialista FAMH in analisi clinico-chimica
 Specialista FAMH in analisi ematologica
@@ -66,6 +66,7 @@ Medico specialista FMH in patologia, principalmente in patologia
 molecolare
 esame autorizzato
 
+x:
 Esame
 
 Autorizzato per
@@ -93,6 +94,17 @@ x
 
 Malattie di Creutzfeldt-Jakob, insonnia familiare fatale, malattia di Gerstmann-Sträussler
 
+2
+
+2
+
+x
+
+Deficit di metilentetraidrofolatoreduttasi
+(MTHFR), omocisteinemia
+
+x
+
 x
 
 Determinazione del sesso nelle malattie
@@ -115,48 +127,45 @@ x
 
 x
 
-x
-
-x
-
 Emoglobinopatie; analisi diretta o indiretta
 delle mutazioni in caso di talassemie, anemia
 drepanocitica
-Disturbi della emostasi; analisi diretta o
-indiretta delle mutazioni in caso di emofilie A
-e B, disturbi al fattore II e V
-Malattie immunodeficitarie, ereditarie; analisi
-diretta o indiretta delle mutazioni in caso
-di granulomatosi cronica, SCID, sindrome
-di Wiskott-Aldrich
-
-2
 
 MP
 
 x
-
 x
 
 x
 
-x
-
-x
-
-x
+Aggiornato dal n. I dell’O del DFI del 15 giu. 2009, in vigore dal 1° lug. 2009
+(RU 2009 2803).
 
 x
 
 810.122.122
 
-Esami genetici sull’essere umano - O del DFI
+Esami genetici sull’essere umano. O del DFI
 
 Esame
+
+Disturbi della emostasi; analisi diretta o
+indiretta delle mutazioni in caso di emofilie A
+e B, disturbi al fattore II e V
 
 Autorizzato per
 C
 
+H
+
+x
+
+x
+
+Malattie immunodeficitarie, ereditarie; analisi
+diretta o indiretta delle mutazioni in caso
+di granulomatosi cronica, SCID, sindrome
+di Wiskott-Aldrich
 Malattie di metabolismo dei carboidrati;
 analisi diretta o indiretta delle mutazioni in
 caso di intolleranza al fruttosio, galattosemia,
@@ -164,11 +173,17 @@ intolleranza al glucosio
 
 x
 
-H
+x
 
 I
 
 P
+
+x
+
+x
+
+x
 
 x
 
