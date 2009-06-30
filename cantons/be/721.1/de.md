@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/108253/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/108267/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -1320,9 +1320,14 @@ Kinderspielraum) nicht nach Norden orientiert sein.
 
 Geschäftshäusern, Spitälern und dergleichen, die nicht oder nur mit unverhältnismässigem Aufwand
 natürlich belichtet und belüftet werden könnten.
-4 Ausschankräume von Gastgewerbebetrieben sind mit einer ausreichenden mechanischen Be- und
+4 Ausschankräume von Gastgewerbebetrieben und Fumoirs [Fassung vom 1. 4. 2009] von
 
-Entlüftungsanlage zu versehen. [Eingefügt am 9. 4. 2008]
+Gastgewerbebetrieben sind mit einer ausreichenden mechanischen Be- und Entlüftungsanlage zu
+versehen. [Eingefügt am 9. 4. 2008]
+5 Für Räume ohne mechanische Zu- und Abluftanlage genügt ein Luftreiniger mit HEPA-Schwebstofffilter.
+
+[Eingefügt am 1. 4. 2009]
+
 Art. 65
 3.2 Heizung und Wärmeisolation
 1 Wohn- und Arbeitsräume sind mit einer Heizeinrichtung oder -möglichkeit zu versehen. Sie müssen
@@ -1365,12 +1370,12 @@ einer Gemeinschaftsküche angeschlossene Wohnungen.
 2 Die Artikel 64 Absatz 1, 65, 66 und 67 Absätze 1 und 2 gelten auch für Küchen. Vorbehalten bleibt
 
 Absatz 3 hienach.
+
 3 Küchen dürfen nicht als gefangene Räume ausgestaltet werden. Zurückversetzte Küchen müssen durch
 
 den vorgelagerten Raum genügend Tageslicht erhalten und sind künstlich gut zu entlüften; ihre
 Bodenfläche ist für die Berechnung der erforderlichen Fenstergrösse zur Fläche des vorgelagerten
 Raumes hinzuzurechnen.
-
 Art. 69
 5. Sanitäre Einrichtungen
 1 Jedes Gebäude mit Wohn- und Arbeitsräumen muss mit einwandfreiem Trinkwasser versehen sein.
@@ -1429,10 +1434,10 @@ Art. 72
 1 Bei Hoch- und Tiefbauarbeiten, die länger als 15 Arbeitstage dauern, sind den Arbeitnehmern bei der
 
 Baustelle Aufenthaltsbaracken oder -räume zur Verfügung zu halten.
+
 2 Die Aufenthaltsbaracken und -räume müssen den allgemeinen Anforderungen (Art. 71) und den
 
 nachstehenden Vorschriften genügen:
-
 a
 
 die mittlere Höhe des Aufenthaltsraums soll mindestens 2,2 m und die Bodenfläche je
@@ -1521,8 +1526,8 @@ Dach zu ergänzen.
 3 Das unbefugte Betreten von Baustellen ist untersagt. Dieses Verbot ist durch die nach den Umständen
 
 notwendige Anzahl von Tafeln anzuzeigen.
-Art. 76
 
+Art. 76
 4.2 Inanspruchnahme des öffentlichen Verkehrsraums
 1 Die Inanspruchnahme des öffentlichen Verkehrsraums und des darüber befindlichen Luftraums durch
 
@@ -1602,10 +1607,10 @@ Art. 79
 
 möglichst keine Personen unter schwebenden Lasten aufhalten. Der Durchgang oder Aufenthalt von
 Personen im Schwenkbereich der Löffel von Baggern und ähnlichen Aushubmaschinen ist untersagt.
+
 2 Wo Arbeiten, wie Reinigung oder Reparaturen, unter gehobenen Löffeln, Schaufeln, Behältern und
 
 dergleichen ausgeführt werden müssen, sind diese gegen ein Herunterfallen zu sichern.
-
 3 Das Auf- und Abspringen auf fahrende oder drehende Maschinen ist verboten.
 
 Art. 80
@@ -1671,9 +1676,9 @@ Bei Abbrucharbeiten sind die Abbruchstellen und der Bauschutt hinreichend zu bef
 2 In Rohbauten beschäftigte Arbeitnehmer sind in der kalten Jahreszeit gegen Zugluft zu schützen.
 
 XII. Vorkehren für Behinderte
+
 Art. 85
 1. Im allgemeinen
-
 1 Bauten und Anlagen sind möglichst so zu gestalten, dass sie für ältere und für behinderte Personen gut
 
 erreichbar und benützbar sind und keine vermeidbaren Verletzungsgefahren schaffen.
@@ -2704,3 +2709,5 @@ Strassenverordnung, BAG 08–124 (Art. 62), in Kraft am 1. 1. 2009
 29.10.2008 V
 über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 08–125 (II.), in
 Kraft am 1. 1. 2009
+1.4.2009 V
+zum Schutz vor Passivrauchen, BAG 09–44 (Art. 6), in Kraft am 1. 7. 2009
