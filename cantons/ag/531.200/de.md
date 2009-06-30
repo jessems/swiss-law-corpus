@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "531.200"
 title: "Gesetz über die Gewährleistung der öffentlichen Sicherheit"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/4484/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/4486/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1260"
 format: "pdf"
 ---
@@ -836,15 +836,14 @@ dies zur Erfüllung der Aufgaben erforderlich ist.
 2
 Der Zugriff auf polizeiliche Daten im Abrufverfahren ist der Kantonspolizei sowie den Polizeikräften der Gemeinden vorbehalten und nur
 zulässig, soweit dies zur Erfüllung der polizeilichen Aufgaben erforderlich ist.
-3
-Die Bekanntgabe von polizeilichen Daten an Dritte ist zulässig, soweit
-dies der Erfüllung der Aufgabe dient und im erklärten oder, wenn eine
-Erklärung innert nützlicher Frist nicht eingeholt werden kann, vermuteten
-Interesse der betroffenen Personen ist.
+2bis
+In Fällen häuslicher Gewalt informieren die Polizeistellen die zuständigen Fachstellen von Amtes wegen. 2)
 1) Fassung gemäss Ziff. II./19. des Gesetzes über die Verwaltungsrechtspflege
 
 (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1.
 Januar 2009 (AGS 2008 S. 367).
+2) Eingefügt durch Ziff. 2. des Gesetzes über die Massnahmen gegen häusliche
+Gewalt vom 8. Januar 2008, in Kraft seit 1. Juli 2009 (AGS 2009 S. 100).
 
 16
 
@@ -852,6 +851,11 @@ Polizeigesetz (PolG)
 
 531.200
 
+3
+Die Bekanntgabe von polizeilichen Daten an Dritte ist zulässig, soweit
+dies der Erfüllung der Aufgabe dient und im erklärten oder, wenn eine
+Erklärung innert nützlicher Frist nicht eingeholt werden kann, vermuteten
+Interesse der betroffenen Personen ist.
 4
 Für die Bekanntgabe von polizeilichen Daten an Dritte kann ein Entgelt
 verlangt werden.
@@ -895,20 +899,20 @@ d) der Gesuchstellerin oder dem Gesuchsteller für den Schutz von überwiegend p
 Der Umfang des Kostenersatzes entspricht in der Regel den Vollkosten
 des Aufwands. Der Regierungsrat legt die Ansätze für die kantonalen
 Gebühren durch Verordnung fest.
-3
-Für die kommunalen Gebühren erlassen die Gemeinden ein Reglement.
-
 17
 
 531.200
 
 Polizeigesetz (PolG)
 
+3
+
 Verantwortlichkeit
 
-1
+Für die kommunalen Gebühren erlassen die Gemeinden ein Reglement.
 
 § 56
+1
 Für die Haftung bei Schäden, die bei polizeilichen Tätigkeiten entstehen,
 gelten die Bestimmungen der Kantonsverfassung, des Verantwortlichkeitsgesetzes vom 21. Dezember 1939 1) und des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000.
 2
@@ -942,8 +946,6 @@ d) die Wahrnehmung von Sicherheitsaufgaben im Auftrag des Kantons
 oder von Gemeinden.
 2
 Die Bewilligung ist erforderlich für Selbständigerwerbende, Personengesellschaften und juristische Personen. Die Anstellung von Arbeitnehmerinnen und Arbeitnehmern mit Sicherheitsaufgaben unterliegt der Meldepflicht an die Aufsichtsstelle.
-3
-Voraussetzungen für die Erteilung der Bewilligung sind die Handlungsfähigkeit und der gute Leumund der geschäftsführenden Person.
 
 1) SAR 150.100; Gesetz über die Verantwortlichkeit der öffentlichen Beamten und
 
@@ -956,13 +958,15 @@ Polizeigesetz (PolG)
 
 531.200
 
+3
+Voraussetzungen für die Erteilung der Bewilligung sind die Handlungsfähigkeit und der gute Leumund der geschäftsführenden Person.
+4
 Die Bewilligung wird durch das zuständige Departement für die Dauer
 von maximal vier Jahren mit der Auflage erteilt, dass die vom Kanton
 anerkannten Qualitätsstandards, insbesondere der Branchen-GAV, eingehalten werden.
 5
 Gleichwertige nicht aargauische Bewilligungen werden anerkannt. Über
 die Anerkennung entscheidet das zuständige Departement.
-4
 
 § 58
 1
