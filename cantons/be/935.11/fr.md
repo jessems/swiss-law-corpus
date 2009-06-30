@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.11"
 title: "Gastgewerbegesetz"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/99864/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/99867/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19510"
 format: "pdf"
 ---
@@ -536,9 +536,35 @@ représentante légale à fréquenter l'établissement.
 
 3 L'accès des boîtes de nuit est interdit aux jeunes de moins de 18 ans.
 
-Art. 27
-Zones non-fumeurs
-Il convient de tenir compte des intérêts des non-fumeurs, par exemple en aménageant une zone réservée.
+Art. 27 [Teneur du 10. 9. 2008]
+Protection contre le tabagisme passif [Teneur du 10. 9. 2008]
+1 Il est interdit de fumer dans les espaces intérieurs accessibles au public des établissements qui
+
+nécessitent une autorisation d’exploiter ou une autorisation unique selon la présente loi.
+2 Il est permis de fumer en plein air et dans les fumoirs (lieux clos équipés d’un système de ventilation
+
+distinct).
+3 La personne responsable d’espaces intérieurs accessibles au public ainsi que les employés et autres
+
+auxiliaires instruits par elle mettent en oeuvre l’interdiction de fumer
+a
+
+en aménageant ces espaces intérieurs de sorte qu’ils soient exempts de fumée;
+
+b
+
+en signalant l’interdiction de fumer, par exemple par des affichettes;
+
+c
+
+en enjoignant aux usagers de ne pas fumer;
+
+d
+
+en excluant, le cas échéant, les personnes qui ne respectent pas l’interdiction.
+
+4 La protection des travailleurs et des travailleuses est régie par la législation fédérale sur le travail.
+
 Art. 28
 Boissons sans alcool
 Les établissements d'hôtellerie et de restauration avec débit d'alcool proposent un choix d'au moins trois
@@ -596,6 +622,7 @@ Art. 30
 Action en justice
 Si les boissons alcooliques sont consommées sur incitation ou vendues à des personnes en état
 d'ébriété, les créances qui en résultent ne peuvent pas faire l'objet d'une action en justice.
+
 VI. Compétences et procédure
 Art. 31
 Procédure relevant de l'hôtellerie et de la restauration [Teneur du 10. 4. 2000]
@@ -608,7 +635,6 @@ demandes avec son préavis à l'autorité qui délivre les autorisations. [Teneu
 3 ... [Abrogé le 10. 4. 2000]
 
 Art. 32
-
 Transmission [Teneur du 10. 4. 2000]
 1 L'autorité qui délivre les autorisations transmet l'autorisation d'exploiter à la personne responsable si
 
@@ -672,6 +698,7 @@ Fermeture temporaire
 1 La commune [Teneur du 21. 11. 2007] ou les organes de contrôle peuvent ordonner par voie de décision
 
 [Teneur du 21. 11. 2007] la fermeture temporaire d'un établissement s'il y a danger imminent ou que la
+
 tranquillité et l'ordre soient sérieusement troublés.
 2 L’autorité qui délivre les autorisations doit être immédiatement informée. [Teneur du 21. 11. 2007]
 3 Celle-ci lève la mesure ou édicte une décision selon l’article 38 ou 40. [Teneur du 21. 11. 2007]
@@ -837,6 +864,7 @@ de restauration.
 
 procédure et la juridiction administratives (LPJA) [RSB 155.21] sont applicables. [Teneur du 10. 4. 2000]
 Art. 49
+
 Dispositions pénales
 1 Sera puni d'une amende de 200 [Teneur du 21. 11. 2007] à 20 000 francs quiconque
 
@@ -866,9 +894,10 @@ f
 
 ... [Abrogée le 21. 11. 2007]
 
-2 Sera puni d'une amende de 20 à 2000 francs quiconque, en tant que client ou cliente, n’a pas quitté un
+2 Sera puni d’une amende de 40 à 2000 francs quiconque, en tant que client ou cliente, n’a pas quitté un
 
-établissement d’hôtellerie et de restauration à l’heure de fermeture. [Teneur du 21. 11. 2007]
+établissement d’hôtellerie et de restauration à l’heure de fermeture ou ne respecte pas l’interdiction de
+fumer selon l’article 27, alinéa 1. [Teneur du 10. 9. 2008]
 3 ... [Abrogé le 21. 11. 2007]
 
 Art. 50
@@ -928,6 +957,7 @@ Validité
 Art. 53
 Droit applicable
 Les procédures en cours à l'entrée en vigueur de la présente loi sont soumises au nouveau droit.
+
 Art. 54
 Fonds de l'hôtellerie et de la restauration
 1 L'avoir du Fonds de l'hôtellerie et de la restauration est transféré au Fonds de l'hôtellerie conformément
@@ -944,7 +974,6 @@ Adaptation au nouveau droit
 1 Le Conseil-exécutif fixe des délais transitoires pour adapter les catégories d'établissements ainsi que les
 
 redevances de patente et de permis.
-
 2 Les catégories d'établissements qui disparaissent avec le nouveau droit doivent en général être
 
 adaptées à ce dernier.
@@ -980,6 +1009,7 @@ Modifications
 29.10.1997 O
 ROB 97–94; en vigueur dès le 1. 1. 1998
 10.4.2000 L
+
 ROB 00–74; en vigueur dès le 1. 12. 2000
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
@@ -990,3 +1020,5 @@ ROB 08–51; en vigueur dès le 1. 7. 2008
 29.10.2008 O
 ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
+10.9.2008 L
+ROB 09–26 (art. 8); L sur la protection contre le tabagisme passif (LPTP); en vigueur dès le 1. 7. 2009

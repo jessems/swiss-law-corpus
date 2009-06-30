@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.11"
 title: "Gastgewerbegesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/99864/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/99867/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19510"
 format: "pdf"
 ---
@@ -518,14 +518,40 @@ Vertreter zum Besuch des Betriebs ermächtigt sind.
 2 Jugendlichen unter 16 Jahren ist der Zutritt zu Dancings verboten.
 3 Jugendlichen unter 18 Jahren ist der Zutritt zu Nachtlokalen verboten.
 
-Art. 27
-Nichtraucherzonen
-Auf die Anliegen der Nichtraucherinnen und Nichtraucher ist Rücksicht zu nehmen, beispielsweise durch
-die Ausscheidung von Nichtraucherzonen.
+Art. 27 [Fassung vom 10. 9. 2008]
+Schutz vor dem Passivrauchen
+1 In öffentlich zugänglichen Innenräumen von Betrieben, die eine Betriebs- oder Einzelbewilligung nach
+
+diesem Gesetz benötigen, ist das Rauchen verboten.
+2 Im Freien und in Fumoirs (abgeschlossene Räume mit einer eigenen Lüftung) bleibt das Rauchen
+
+gestattet.
+3 Die verantwortliche Person und die von ihr instruierten Angestellten und weiteren Hilfspersonen setzen
+
+das Rauchverbot um, indem sie
+
+a
+
+die Innenräume rauchfrei einrichten,
+
+b
+
+über das Rauchverbot informieren, beispielsweise mit Verbotstafeln,
+
+c
+
+die Gäste anhalten, das Rauchen zu unterlassen,
+
+d
+
+nötigenfalls Personen wegweisen, die das Verbot missachten.
+
+4 Der Schutz der Arbeitnehmerinnen und Arbeitnehmer richtet sich nach der eidgenössischen
+
+Arbeitsgesetzgebung.
 Art. 28
 Alkoholfreie Getränke
 Gastgewerbebetriebe mit Alkoholausschank haben mindestens drei alkoholfreie Getränke billiger
-
 anzubieten als das billigste alkoholhaltige Getränk in der gleichen Menge.
 Art. 29
 Alkoholabgabeverbote
@@ -666,6 +692,7 @@ wenn Gefahr im Verzug ist oder Ruhe und Ordnung schwerwiegend gestört sind.
 
 Art. 40 [Fassung vom 21. 11. 2007]
 Verwaltungszwang
+
 Die Bewilligungsbehörde kann im Rahmen von Artikel 1 Absatz 2 insbesondere Folgendes verfügen:
 a
 
@@ -764,6 +791,7 @@ jährliche Betriebszeit.
 Art. 44
 Bezug
 1 Die Bewilligungsbehörde bezieht die Abgaben oder beauftragt die Standortgemeinde mit dem Bezug.
+
 2 Für die Abgabe eines Jahres haften solidarisch
 
 a
@@ -782,7 +810,6 @@ Nachforderung
 1 Werden diesem Gesetz unterstellte Tätigkeiten ohne die erforderlichen Bewilligungen ausgeübt, wird die
 
 Abgabe nachträglich erhoben.
-
 2 Zusätzlich zur Abgabe kann eine Strafabgabe bis zum fünffachen des ordentlichen Betrags erhoben
 
 werden.
@@ -852,16 +879,15 @@ f
 
 ... [Aufgehoben am 21. 11. 2007]
 
-2 Mit Busse von 20 Franken bis 2000 Franken wird bestraft, wer als Gast einen Gastgewerbebetrieb zur
+2 Mit Busse von 40 Franken bis 2000 Franken wird bestraft, wer als Gast einen Gastgewerbebetrieb zur
 
-Schliessungsstunde nicht verlassen hat. [Fassung vom 21. 11. 2007]
-3 ... [Aufgehoben am 21. 11. 2007]
+Schliessungsstunde nicht verlassen hat oder das Rauchverbot gemäss Artikel 27 Absatz 1 missachtet.
+[Fassung vom 10. 9. 2008]
 
 Art. 50
 ... [Aufgehoben am 21. 11. 2007]
 Art. 51 [Fassung vom 21. 11. 2007]
 Orientierungen
-
 1 Die gestützt auf die vorliegende Gesetzgebung ausgefällten Strafurteile sind dem örtlich zuständigen
 
 Regierungsstatthalteramt mitzuteilen.
@@ -926,6 +952,7 @@ Anpassung an das neue Recht
 
 Bewilligungsabgaben Übergangsfristen fest.
 2 Bisherige, nicht mehr vorgesehene Betriebsarten sind in der Regel dem neuen Recht anzupassen.
+
 3 Ist eine Anpassung aus besonderen Gründen ausgeschlossen, bleiben sie im bisherigen Umfang
 
 gestattet.
@@ -936,7 +963,6 @@ Folgende Erlasse werden geändert:
 Tourismusentwicklungsgesetz vom 20. 6. 2005, BSG 935.211]
 
 2. Gesetz vom 3. Dezember 1961 über das Fürsorgewesen (BSG 860.1)
-
 Art. 57
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
@@ -969,3 +995,5 @@ BAG 00–74, in Kraft am 1. 12. 2000
 BAG 08–51, in Kraft am 1. 7. 2008
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
+10.9.2008 G
+zum Schutz vor Passivrauchen, BAG 09–26 (Art. 8), in Kraft am 1. 7. 2009
