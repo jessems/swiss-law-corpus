@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.14"
 title: "Reglement über die Ausübung der Jagd"
 lang: "fr"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/20246/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/20250/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4660"
 format: "pdf"
 ---
@@ -39,18 +39,19 @@ application des dispositions fédérales et cantonales.
 2 Elles s’appliquent aux titulaires de permis de chasse et, par analogie, aux
 bénéficiaires d’autorisations délivrées conformément à l’article 21 al. 2
 LCha.
+Art. 2
 
+Droits conférés aux titulaires de permis (art. 21 LCha)
+
+Un arrêté particulier désigne en détail les espèces d’animaux dont la chasse
+est autorisée aux titulaires des permis généraux et spéciaux ainsi que,
+lorsqu’il y a lieu, les territoires, secteurs ou endroits de chasse.
 1
 
 Exercice de la chasse – R
 
 922.14
 
-Art. 2
-Droits conférés aux titulaires de permis (art. 21 LCha)
-Un arrêté particulier désigne en détail les espèces d’animaux dont la chasse
-est autorisée aux titulaires des permis généraux et spéciaux ainsi que,
-lorsqu’il y a lieu, les territoires, secteurs ou endroits de chasse.
 CHAPITRE 2
 Restrictions
 Art. 3
@@ -59,8 +60,8 @@ Restrictions de temps (art. 24 LCha)
 a) Jours d’interdiction de chasse
 La chasse est interdite :
 a) le dimanche ;
-b) à Nouvel-An (1er janvier), à la Toussaint (1er novembre), à
-l’Immaculée Conception (8 décembre), à Noël (25 décembre) ;
+b) à Nouvel-An (1er janvier), à la Toussaint (1er novembre), à l’Immaculée
+Conception (8 décembre), à Noël (25 décembre) ;
 c) les mardis et vendredis des mois de septembre et d’octobre pour la
 chasse en plaine avec le permis B, C ou pour le cerf ainsi que les
 vendredis des mois de novembre, décembre, janvier et février pour la
@@ -91,24 +92,21 @@ de 6 h 30 à 20 h 30 (heure d’été)
 – en octobre :
 de 7 h 00 à 20 h 00 (heure d’été)
 de 6 h 00 à 19 h 00 (heure d’hiver)
+– durant les autres mois : aux heures indiquées à l’alinéa 1 du présent
+article.
+3 ...
+4 En dehors des heures indiquées dans le présent article, les armes doivent
+être déchargées.
 2
 
 Exercice de la chasse – R
 
-–
+Art. 5
 
 922.14
 
-durant les autres mois : aux heures indiquées à l’alinéa 1 du présent
-article.
-
-3 ...
-4 En dehors des heures indiquées dans le présent article, les armes doivent
-
-être déchargées.
-
-Art. 5
 c) Déplacements en dehors de la période de chasse
+
 Il est permis de se rendre, par les voies habituelles, dans les territoires de
 montagne, avec l’arme non chargée, la veille de l’ouverture de la chasse
 ainsi que les dimanches pendant la période de chasse.
@@ -117,8 +115,8 @@ Art. 6
 Restrictions de lieu
 a) Généralités
 1 Toute chasse et tout tir sont interdits :
-a) dans les zones protégées mentionnées dans l’arrêté concernant les
-zones protégées pour les animaux sauvages, sauf exception autorisée ;
+a) dans les zones protégées mentionnées dans l’arrêté concernant les zones
+protégées pour les animaux sauvages, sauf exception autorisée ;
 b) dans les secteurs temporairement fermés à la chasse par arrêté
 particulier ;
 c) hors des territoires, secteurs et endroits pour lesquels le chasseur est
@@ -134,48 +132,43 @@ animaux domestiques ou causer des dommages aux biens d’autrui,
 notamment :
 a) à moins de 100 mètres des habitations, sauf autorisation du
 propriétaire ;
-b) dans les ports publics et, sur les lacs, à moins de 200 mètres des ports
-et débarcadères assurant un service public.
-3 La chasse aux oiseaux d’eau depuis les bords et sur les lacs et étangs
-gelés est interdite dès que plus de la moitié de leur surface est gelée.
+b) dans les ports publics et, sur les lacs, à moins de 200 mètres des ports et
+débarcadères assurant un service public.
+3 La chasse aux oiseaux d’eau depuis les bords et sur les lacs et étangs gelés
+est interdite dès que plus de la moitié de leur surface est gelée.
+Art. 7
 
+b) Traversée des lieux où la chasse est interdite
+
+Dans l’exercice de la chasse, les personnes qui prennent une part active à la
+chasse n’ont le droit de traverser les lieux où la chasse est interdite,
+mentionnés à l’article 6 al. 1 let. a, b et c du présent règlement, que s’il
+n’existe pas de plus court chemin et aux conditions suivantes :
+a) les personnes ne doivent pas quitter les routes et chemins ;
+b) les armes ne doivent pas être chargées ;
 3
 
 Exercice de la chasse – R
 
 922.14
 
-Art. 7
-b) Traversée des lieux où la chasse est interdite
-Dans l’exercice de la chasse, les personnes qui prennent une part active à
-la chasse n’ont le droit de traverser les lieux où la chasse est interdite,
-mentionnés à l’article 6 al. 1 let. a, b et c du présent règlement, que s’il
-n’existe pas de plus court chemin et aux conditions suivantes :
-a) les personnes ne doivent pas quitter les routes et chemins ;
-b) les armes ne doivent pas être chargées ;
 c) les chiens doivent être tenus en laisse.
 Art. 8
 c) Ramassage d’animaux tirés et recherche d’animaux blessés
 1 Il est permis de ramasser partout les animaux régulièrement tirés.
-2 Les chasseurs qui recherchent un animal blessé qui s’est enfui dans un
-lieu où la chasse est interdite doivent l’y poursuivre, mais sans porter
-d’autre arme que le pistolet mentionné à l’article 23 du présent règlement
-pour achever l’animal.
+2 Les chasseurs qui recherchent un animal blessé qui s’est enfui dans un lieu
+où la chasse est interdite doivent l’y poursuivre, mais sans porter d’autre
+arme que le pistolet mentionné à l’article 23 du présent règlement pour
+achever l’animal.
 Art. 9
 
 Chasse en montagne et en plaine
 
-1 Il est interdit de pratiquer le même jour la chasse en montagne et la
-
-chasse en plaine.
-
-2 Durant la période de la chasse au chamois, le chasseur doit, chaque jour
-
-où il chasse et dès qu’il se trouve sur le terrain de chasse, inscrire dans son
-carnet de contrôle la date du jour et, dans la colonne prévue à cet effet, la
-lettre A s’il chasse en montagne ou la lettre B s’il chasse en plaine.
+…
 Art. 10
+
 Distances de tir
+
 Les distances maximales de tir sont :
 a) 40 mètres pour le tir à grenaille et à balles pour canons lisses ;
 b) 250 mètres pour le tir à balle (sauf pour la marmotte) ;
@@ -185,13 +178,6 @@ Essais d’armes
 Les essais d’armes de chasse ne sont autorisés que sur les places de tir
 reconnues par l’officier fédéral de tir et sous réserve de l’accord des
 responsables desdites places et des propriétaires des terrains.
-
-4
-
-Exercice de la chasse – R
-
-922.14
-
 Art. 12
 
 Moyens de transport (art. 24 LCha)
@@ -209,7 +195,14 @@ places de parc aménagées à l’entrée des forêts.
 3 Les prescriptions sur la circulation et la signalisation routières ainsi que
 celles de la législation forestière qui concernent la circulation des véhicules
 sont réservées.
+
+4
+
+Exercice de la chasse – R
+
 Art. 13
+
+922.14
 
 b) Circulation dans les territoires de montagne
 
@@ -233,15 +226,10 @@ L’emploi de tout aéronef pour se rendre sur le terrain de chasse, pour en
 revenir, pour l’exercice de la chasse elle-même ainsi que pour le transport
 des animaux abattus est interdit.
 Art. 16
+
 e) Remontées mécaniques
+
 Le tir à partir d’une installation de remontée mécanique est interdit.
-
-5
-
-Exercice de la chasse – R
-
-922.14
-
 Art. 17
 f) Embarcations
 1 Seuls les titulaires d’un permis pour la chasse en bateau peuvent utiliser
@@ -255,39 +243,40 @@ autorisé.
 CHAPITRE 3
 Modes et moyens de chasse
 Art. 18
+
 Modes et moyens de chasse interdits (art. 24 LCha)
+
 1 Les modes et moyens de chasse suivants sont interdits :
+
 a) la chasse en ligne, en battue ou en râteau par plus de deux chasseurs ;
-b) l’encerclement d’une culture par plus de quatre chasseurs ;
-c) la construction et l’usage d’affûts et de miradors fixes ; ces
-installations doivent être démontées chaque jour ; le Service des forêts
-et de la faune (ci-après : le Service) peut accorder des dérogations dans
-les cas où la régulation des ongulés doit être particulièrement efficace ;
-d) la chasse à skis et à raquettes ;
-e) la poursuite, dans la neige, des traces d’un animal protégé ou d’un
-animal dont la chasse n’est pas ouverte ;
-f) la poursuite, en dehors des heures de chasse, de la piste d’un animal
-dont la chasse est ouverte ;
-g) l’usage de moyens artificiels destinés à déloger ou à attirer les
-animaux, à l’exception des formes pour la chasse aux oiseaux d’eau et
-des appeaux de rapaces nocturnes (oiseaux en matière synthétique ou
-autre) pour la chasse des corneilles noires ;
-h) l’usage de pétards ou le tir de coups de feu pour déloger les animaux ;
-i) le déterrage des animaux, sauf pour rechercher les chiens ; le creusage
-des terriers n’est cependant permis qu’avec l’accord du propriétaire ou
-de l’exploitant du terrain.
-2 L’utilisation de tout moyen de transmission, notamment d’appareils
-radio-émetteurs et de téléphones mobiles, est interdite pour l’exercice de la
-chasse.
-6
+
+5
 
 Exercice de la chasse – R
 
 922.14
 
-3
-
-L’usage de sources lumineuses artificielles, d’appareils de vision
+b) …
+c) la construction et l’usage d’affûts et de miradors fixes ; ces installations
+doivent être démontées chaque jour ; le Service des forêts et de la faune
+(ci-après : le Service) peut accorder des dérogations dans les cas où la
+régulation des ongulés doit être particulièrement efficace ;
+d) la chasse à skis et à raquettes ;
+e) la poursuite, dans la neige, des traces d’un animal protégé ou d’un
+animal dont la chasse n’est pas ouverte ;
+f) la poursuite, en dehors des heures de chasse, de la piste d’un animal
+dont la chasse est ouverte ;
+g) l’usage de moyens artificiels destinés à déloger ou à attirer les animaux,
+à l’exception des formes pour la chasse aux oiseaux d’eau et des
+appeaux de rapaces nocturnes (oiseaux en matière synthétique ou autre)
+pour la chasse des corneilles noires ;
+h) l’usage de pétards ou le tir de coups de feu pour déloger les animaux ;
+i) le déterrage des animaux, sauf pour rechercher les chiens ; le creusage
+des terriers n’est cependant permis qu’avec l’accord du propriétaire ou
+de l’exploitant du terrain.
+2 L’utilisation de tout moyen de transmission, notamment d’appareils radioémetteurs et de téléphones mobiles, est interdite pour l’exercice de la
+chasse.
+3 L’usage de sources lumineuses artificielles, d’appareils de vision
 nocturne, d’appareils reproducteurs de son ou d’autres moyens
 électroniques pour chasser ou pour rechercher des animaux sauvages ou
 leurs traces est interdit.
@@ -304,6 +293,13 @@ grenaille :
 a) les fusils à balle à un ou plusieurs canons ;
 b) les carabines de chasse à répétition ou semi-automatiques avec magasin
 à deux coups ;
+
+6
+
+Exercice de la chasse – R
+
+922.14
+
 c) les armes combinées comprenant un ou deux canons à balle et un ou
 deux canons à grenaille ;
 d) les fusils de chasse à un ou plusieurs canons à grenaille ;
@@ -324,37 +320,43 @@ Toutefois, pour le tir du sanglier et du cerf, cette énergie doit être d’au
 moins 1962 joules à une distance de 200 mètres.
 2 Sous réserve des dispositions concernant l’achèvement des animaux,
 l’utilisation de balles blindées est interdite, sauf pour le tir de la marmotte.
-
-7
-
-Exercice de la chasse – R
-
-922.14
-
 Art. 21
+
 bb) Cartouches à grenaille
+
 1 La munition à grenaille ne peut être utilisée que dans des armes dont le
+
 calibre est de 18,2 mm (calibre 12) au plus et de 15,7 mm (calibre 20) au
 moins.
 2 L’utilisation de grenaille d’un diamètre supérieur à 4,5 mm est interdite.
-3 L’utilisation de grenaille en plomb est interdite pour la chasse aux
-oiseaux d’eau. Toutefois, l’utilisation de grenaille en plomb nickelé est
-autorisée.
+3 L’utilisation de grenaille en plomb est interdite pour la chasse aux oiseaux
+d’eau. Toutefois, l’utilisation de grenaille en plomb nickelé est autorisée.
 4 L’utilisation de la grenaille est interdite pour le tir du sanglier, du cerf, du
 chamois, du bouquetin et de la marmotte.
-5 Seul le tir à grenaille est autorisé pour les espèces qui ne sont
-mentionnées ni à l’alinéa 4 ci-dessus ni à l’article 22 du présent règlement.
+5 Seul le tir à grenaille est autorisé pour les espèces qui ne sont mentionnées
+ni à l’alinéa 4 ci-dessus ni à l’article 22 du présent règlement.
 6 L’utilisation de balles pour canons lisses n’est autorisée que pour le tir du
 sanglier.
 Art. 22
 bc) Tir à balle ou à grenaille
 Sous réserve des dispositions annuelles sur l’exercice de la chasse, il est
 permis de tirer le chevreuil, le renard et le blaireau à balle ou à grenaille.
+
+7
+
+Exercice de la chasse – R
+
 Art. 23
+
+922.14
+
 c) Armes pour achever les animaux
+
 1 Il est permis d’utiliser un pistolet ou un canon réducteur de calibre .22
+
 long rifle au minimum pour achever à courte distance un animal blessé.
 2 La longueur du canon et de la chambre à cartouche du pistolet ou celle du
+
 réducteur pour canon lisse ne doit pas dépasser 90 millimètres.
 3 Les cartouches à percussion annulaire et les balles blindées pour armes de
 poing peuvent être utilisées à cet effet.
@@ -369,13 +371,6 @@ dans une housse fermée et placée à l’arrière du véhicule. Conformément �
 la législation fédérale sur les armes, les armes et les munitions doivent être
 entreposées séparément ; les magasins ne doivent pas contenir de
 munitions.
-
-8
-
-Exercice de la chasse – R
-
-922.14
-
 Art. 25
 
 Chiens de chasse (art. 27 LCha)
@@ -389,38 +384,46 @@ c) chiens courants et de recherche au sang (groupe 6) ;
 d) chiens d’arrêt (groupe 7) ;
 e) chiens rapporteurs, chiens leveurs de gibier, chiens d’eau (groupe 8).
 Art. 26
+
 b) Droit d’utiliser
+
 1 Les titulaires d’un permis pour la saison de chasse en cours ou pour la
+
 prochaine saison peuvent laisser chasser des chiens.
 2 Pendant la période de chasse, ils doivent être titulaires d’un permis pour
 une chasse autorisée au moment donné et à l’endroit où ils se trouvent.
 3 Les personnes qui ont été titulaires d’un permis B ou C durant la
 précédente saison de chasse peuvent laisser chasser des chiens avant
-l’ouverture de la prochaine saison de chasse aux conditions mentionnées à
-l’article 28 al. 2 et 3 du présent règlement.
-Art. 27
-c) Vaccination
-Les chiens utilisés à la chasse doivent être vaccinés contre la rage,
-conformément à la législation en la matière.
-Art. 28
-d) Utilisation et interdictions
-1 Les personnes qui remplissent les conditions mentionnées à l’article 26
-al. 1 et 2 du présent règlement peuvent laisser chasser des chiens tous les
-jours de chasse et durant les heures de chasse.
-2 Les personnes qui remplissent les conditions mentionnées à l’article 26
-al. 1, 2 et 3 du présent règlement peuvent laisser chasser des chiens durant
-les quatre semaines précédant l’ouverture de la chasse d’automne, sauf les
-mardis et vendredis.
-3 Il est toutefois interdit de laisser chasser des chiens :
-a) dans les lieux où la chasse est interdite ;
-b) dans les territoires de montagne, sauf dans les bâtiments durant la
-chasse d’hiver ;
-9
+
+8
 
 Exercice de la chasse – R
 
 922.14
 
+l’ouverture de la prochaine saison de chasse aux conditions mentionnées à
+l’article 28 al. 2 et 3 du présent règlement.
+Art. 27
+
+c) Vaccination
+
+Les chiens utilisés à la chasse doivent être vaccinés contre la rage,
+conformément à la législation en la matière.
+Art. 28
+
+d) Utilisation et interdictions
+
+1 Les personnes qui remplissent les conditions mentionnées à l’article 26 al.
+
+1 et 2 du présent règlement peuvent laisser chasser des chiens tous les jours
+de chasse et durant les heures de chasse.
+2 Les personnes qui remplissent les conditions mentionnées à l’article 26 du
+présent règlement peuvent laisser chasser des chiens à partir du 1er
+septembre, sauf les mardis et vendredis.
+3 Il est toutefois interdit de laisser chasser des chiens :
+a) dans les lieux où la chasse est interdite ;
+b) dans les territoires de montagne, sauf dans les bâtiments durant la
+chasse d’hiver ;
 c) en dehors des périodes prévues aux alinéas 1 et 2.
 4 Le chasseur dont le chien blesse ou tue un animal de quelque espèce que
 ce soit, pendant la période où cet animal peut être chassé, doit appliquer les
@@ -430,8 +433,11 @@ limité en nombre, des dommages-intérêts sont dus. Si l’incident a lieu en
 dehors de la période où cet animal peut être chassé ou s’il s’agit d’une
 espèce protégée, des dommages-intérêts sont également dus.
 Art. 29
+
 e) Chiens de rouge
+
 1 Celui qui utilise un chien de rouge pour la recherche du gibier blessé ou
+
 mort doit être porteur d’un certificat attestant la réussite des épreuves y
 relatives organisées par les associations cynologiques et cynégétiques
 reconnues.
@@ -442,13 +448,24 @@ en laisse courte, sauf pour la recherche d’un animal.
 dérogations aux dispositions du présent règlement concernant les moyens
 de transport, les moyens de transmission et les armes pour achever les
 animaux.
+
+9
+
+Exercice de la chasse – R
+
 Art. 30
+
+922.14
+
 f) Chasse d’automne
+
 Pour la chasse d’automne dans les territoires de plaine, les titulaires du
 permis B peuvent se servir de tous les chiens qui font partie des groupes
 mentionnés à l’article 25 du présent règlement.
 Art. 31
+
 g) Chasse aux carnassiers et au sanglier en hiver
+
 Pour la chasse aux carnassiers et au sanglier en hiver, les titulaires du
 permis D ne peuvent se servir que de chiens dont la hauteur au garrot ne
 dépasse pas 45 centimètres. Il est interdit de faire des battues en lâchant
@@ -462,15 +479,7 @@ h) Chiens pour la chasse du gibier à plume
 leveurs de gibier (broussailleurs) est obligatoire.
 2 Pour la chasse des oiseaux d’eau, l’emploi d’un chien dressé au rapport
 sur terre et dans l’eau est obligatoire, sauf pour la chasse depuis un bateau.
-
-10
-
-Exercice de la chasse – R
-
-922.14
-
 3 Dans les cas prévus par le présent article, deux chasseurs peuvent utiliser
-
 le même chien s’ils ne sont pas distants de plus de 100 mètres l’un de
 l’autre.
 Art. 33
@@ -485,17 +494,26 @@ récupérés immédiatement.
 d’arme.
 CHAPITRE 4
 Obligations
-
 Art. 34
+
 Recherche des animaux blessés (art. 29 LCha)
+
 1 Tout animal sur lequel le chasseur a tiré doit être recherché.
 2 Si l’ongulé sur lequel il a tiré ne tombe pas sur place, le chasseur doit
+
 marquer, immédiatement après le tir et de façon claire, le lieu où il se
-trouvait lui-même, l’emplacement de l’animal ainsi que la direction de
-fuite de ce dernier. Le chasseur doit faire appel à un conducteur de chien
-de rouge.
+trouvait lui-même, l’emplacement de l’animal ainsi que la direction de fuite
+de ce dernier. Le chasseur doit faire appel à un conducteur de chien de
+rouge.
 3 Si, malgré les recherches avec un chien de rouge, l’ongulé n’a pu être
 retrouvé, le garde-faune de la région doit être avisé le même jour. Il en va
+
+10
+
+Exercice de la chasse – R
+
+922.14
+
 de même si la recherche a lieu un jour où la chasse est interdite ou en
 dehors des heures de chasse.
 Art. 35
@@ -515,17 +533,10 @@ principe de recouvrir les viscères avec des pierres.
 contrôle ou de rendre celui-ci impossible, notamment d’enlever les
 mamelles des chamois et des chevreuils sur le terrain de chasse ainsi que
 des cerfs et des sangliers avant leur présentation aux organes de contrôle.
-11
-
-Exercice de la chasse – R
-
-922.14
-
 Art. 36
 Marques de contrôle (art. 30 LCha)
-1 Immédiatement après qu’un cerf, un chamois, un chevreuil, un lièvre ou
-un faisan a été abattu, il doit être muni sur place de la marque de contrôle
-correspondante.
+1 Immédiatement après qu’un cerf, un chamois ou un chevreuil a été abattu,
+il doit être muni sur place de la marque de contrôle correspondante.
 2 La marque de contrôle doit être fixée au jarret des mammifères et au cou
 des oiseaux et être fermée de manière à ne plus pouvoir être ouverte.
 Auparavant, les plaquettes du mois et du jour du tir doivent être enlevées
@@ -533,53 +544,60 @@ des marques de contrôle du type bracelet.
 3 La marque de contrôle doit rester fixée à l’animal jusqu’au moment du
 dépeçage.
 Art. 37
+
 Formules de contrôle (art. 30 LCha)
-1 Sur le terrain de chasse et avant tout déplacement d’un cerf, d’un
-chamois, d’un chevreuil ou d’un sanglier, le chasseur doit inscrire de façon
-indélébile sur la formule de contrôle les nom, prénom et domicile du
-chasseur, le numéro de la marque de contrôle, la date et l’heure auxquelles
-l’animal a été abattu, le secteur de faune où il a été abattu, le genre
-d’animal (sexe) et, le cas échéant, le type de tir (grenaille ou balle) et s’il
-s’agit d’un tir par erreur.
-2 Il est facultatif de remplir les autres rubriques de la formule de contrôle.
+
+1 Sur le terrain de chasse et avant tout déplacement d’un cerf, d’un chamois,
+
+d’un chevreuil ou d’un sanglier, le chasseur doit remplir obligatoirement et
+de façon indélébile toutes les rubriques de la formule de contrôle, à
+l’exception du poids. Le poids doit obligatoirement être ajouté avant
+l’envoi ou la remise de la formule au garde-faune.
+2…
 3 La formule de contrôle pour le chamois et le chevreuil doit être remise ou
 envoyée au garde-faune du secteur de faune dans lequel l’animal a été
 abattu. La remise ou le dépôt à la poste de la formule doit se faire dans les
 septante-deux heures après le tir de ces animaux dans les territoires de
 montagne et dans les quarante-huit heures après le tir dans les territoires de
 plaine. Les dispositions du présent alinéa ne sont pas applicables aux
+
+11
+
+Exercice de la chasse – R
+
+922.14
+
 animaux abattus par erreur ; ces animaux doivent être présentés
 conformément aux dispositions de l’article 41 du présent règlement.
 Art. 38
+
 Carnet de contrôle et de statistique (art. 30 LCha)
+
 Sur le terrain de chasse et avant tout déplacement d’un animal de quelque
 espèce que ce soit, le chasseur doit inscrire de façon indélébile dans son
 carnet de contrôle et de statistique (ci-après : le carnet) le nom de l’espèce,
 la date à laquelle l’animal a été abattu ainsi que le lieu ou le secteur de
 faune où il a été abattu.
 Art. 39
+
 Tir pour le compte d’un autre chasseur (art. 30 LCha)
-1 Le tir d’animaux pour le compte d’un autre chasseur ainsi que la
+
+1
+
+Le tir d’animaux pour le compte d’un autre chasseur ainsi que la
 transmission des marques et formules de contrôle sont interdits.
-
-12
-
-Exercice de la chasse – R
-
-922.14
-
-2 Toutefois, dans les territoires de plaine, le tir du chevreuil, du cerf, du
-
-lièvre et du faisan pour le compte d’un autre chasseur ainsi que la
-transmission des marques et formules de contrôle correspondantes sont
-autorisés aux conditions suivantes :
+2 Toutefois, le tir, pour le compte d’un autre chasseur, du cerf dans les
+territoires de montagne et du chevreuil et du cerf dans les territoires de
+plaine ainsi que la transmission des marques et formules de contrôle
+correspondantes sont autorisés aux conditions suivantes :
 a) la transmission des marques et formules de contrôle ne peut avoir lieu
 qu’entre des chasseurs qui ont le droit de tirer ces animaux et qui se
 trouvent sur le terrain de chasse à proximité les uns des autres ;
 b) la transmission des marques et formules de contrôle doit avoir lieu,
 immédiatement après le tir, sur le terrain de chasse en présence de leur
 détenteur ;
-c) …
+c) un chasseur peut tirer au maximum un cerf pour le compte d’un autre
+chasseur.
 Art. 40
 
 Présentation, modification, perte et restitution des documents
@@ -596,6 +614,12 @@ remplacés par le Service, contre paiement d’un émolument administratif de
 4 Le carnet doit être restitué à la préfecture qui l’a délivré, le 1er mars
 suivant au plus tard. Si ce carnet n’est pas restitué en temps voulu ou s’il
 contient des indications manifestement incomplètes ou fausses, le montant
+12
+
+Exercice de la chasse – R
+
+922.14
+
 déposé lors de sa délivrance n’est pas restitué à son titulaire mais versé au
 fonds de la faune.
 5 Les marques et feuilles de contrôle inutilisées doivent être restituées à la
@@ -612,37 +636,38 @@ immédiatement à un garde-faune du district dans lequel l’animal a été
 abattu.
 2 L’agent de la police de la faune auquel le chasseur présente un animal
 conformément aux dispositions des articles 37 al. 3, 40 al. 1 ou 41 al. 1 du
+présent règlement examine l’animal, vérifie la marque de contrôle, la
+formule de contrôle et le carnet. Le cas échéant, il encaisse l’indemnité due.
+Il conserve l’original ; une copie de la formule de contrôle est laissée au
+chasseur.
+3 Le Service peut conférer à d’autres personnes assermentées la compétence
+de procéder au contrôle des animaux abattus.
+Art. 42
+
+Animaux inutilisables (art. 29 LCha)
+
+1 Les animaux abattus inutilisables, malades ou blessés sont imputés sur le
+
+contingent de la personne qui les a tirés. Ils doivent être inscrits dans son
+carnet et, le cas échéant, munis de la marque de contrôle ; la formule de
+contrôle doit être remplie.
+2 Lorsqu’il s’agit d’animaux en mauvais état, le garde-faune peut remplacer
+la marque et la formule de contrôle. Dans ce cas, les animaux, y compris
+leur trophée, sont confisqués.
+Art. 43
+Animaux marqués (art. 29 LCha)
+1 Le chasseur qui abat un animal muni d’une marque distinctive (marque
+auriculaire, bague, etc.) doit remettre cette marque au Service ou à un
+garde-faune.
+2 Il est interdit de tirer tout animal muni d’un appareil émetteur ou de
+localisation.
+
 13
 
 Exercice de la chasse – R
 
 922.14
 
-présent règlement examine l’animal, vérifie la marque de contrôle, la
-formule de contrôle et le carnet. Le cas échéant, il encaisse l’indemnité
-due. Il conserve l’original ; une copie de la formule de contrôle est laissée
-au chasseur.
-3 Le Service peut conférer à d’autres personnes assermentées la
-compétence de procéder au contrôle des animaux abattus.
-Art. 42
-Animaux inutilisables (art. 29 LCha)
-1 Les animaux abattus inutilisables, malades ou blessés sont imputés sur le
-contingent de la personne qui les a tirés. Ils doivent être inscrits dans son
-carnet et, le cas échéant, munis de la marque de contrôle ; la formule de
-contrôle doit être remplie.
-2 Lorsqu’il s’agit d’animaux en mauvais état, le garde-faune peut
-remplacer la marque et la formule de contrôle. Dans ce cas, les animaux, y
-compris leur trophée, sont confisqués.
-Art. 43
-
-Animaux marqués (art. 29 LCha)
-
-1 Le chasseur qui abat un animal muni d’une marque distinctive (marque
-
-auriculaire, bague, etc.) doit remettre cette marque au Service ou à un
-garde-faune.
-2 Il est interdit de tirer tout animal muni d’un appareil émetteur ou de
-localisation.
 CHAPITRE 5
 Sanctions administratives et dispositions pénales
 Art. 44
@@ -656,15 +681,7 @@ d) article 36 concernant les marques de contrôle ;
 e) article 37 al. 1 et 3 concernant les formules de contrôle ;
 f) article 38 concernant le carnet de contrôle et de statistique ;
 g) article 39 concernant le tir pour le compte d’un autre chasseur.
-
-14
-
-Exercice de la chasse – R
-
-922.14
-
 2 Le tir par erreur d’un animal entraîne son séquestre, sauf si les conditions
-
 suivantes sont remplies :
 a) le chasseur est titulaire d’un permis qui lui donne le droit de tirer cette
 espèce ;
@@ -677,23 +694,37 @@ d) le chasseur effectue les formalités prévues par les articles 36, 37, 38 et
 e) le chasseur paie une indemnité dont le montant est fixé par l’arrêté sur
 l’exercice de la chasse.
 Art. 45
+
 Saisie du permis (art. 20 LCha)
+
 En cas de non-respect des articles 36, 37 al. 1 et 3, 38 et 39 du présent
-règlement, le permis est saisi conformément aux dispositions de l’article
-20 al. 3 et 4 LCha.
+règlement, le permis est saisi conformément aux dispositions de l’article 20
+al. 3 et 4 LCha.
 Art. 46
 Négligence
 En cas de négligence de peu de gravité, il peut être renoncé au séquestre
 des animaux et à la saisie du permis prévus par les articles 44 et 45 du
 présent règlement.
+
+14
+
+Exercice de la chasse – R
+
 Art. 47
+
+922.14
+
 Contraventions (art. 54 LCha)
+
 Les infractions aux dispositions des articles 3 à 43 (à l’exception de
 l’article 40 al. 5) du présent règlement constituent des contraventions au
 sens de l’article 54 al. 1 let. b et al. 3 LCha.
 Art. 48
+
 Exécution, entrée en vigueur et publication
+
 1 La Direction des institutions, de l’agriculture et des forêts est chargée de
+
 l’exécution du présent règlement.
 2 Ce règlement entre en vigueur le 1er août 2000.
 3 Il est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
