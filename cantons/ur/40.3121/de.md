@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "40.3121"
 title: "REGLEMENT über die Ausübung der Jagd"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/89795/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/89796/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18111"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Ausübung der Jagd
 (Jagdbetriebsvorschriften)
-(vom 19. Juni 2001 1 ; Stand am 1. Juni 2008)
+(vom 19. Juni 2001 1 ; Stand am 1. Juli 2009)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 25 und 36 Absatz 3 der Verordnung vom 14. Dezember
@@ -44,13 +44,16 @@ erlegt werden
 auf 2 Tiere
 b) das Niederwildjagdpatent bezüglich der Jagd auf:
 1. Rehe:
-auf 2 Tiere
 pro Patent dürfen höchstens 1 Bock und 1 Geiss
 erlegt werden
 2. Schneehühner
-auf 3 Tiere
 3. Schneehasen
+
 auf 2 Tiere
+
+auf 3 Tiere
+auf 2 Tiere
+
 ___________
 1
 
@@ -87,17 +90,22 @@ Artikel 2
 Verwaltungsgebühren
 
 Bei der Ausstellung des Jagdpatentes werden folgende Verwaltungsgebühren erhoben:
-a) für die Ausfertigung des Jagdpatentes
+a)
+für die Ausfertigung des Jagdpatentes
 Fr. 20.–
-b) für Drucksachen
+b)
+für Drucksachen
 Fr. 20.–
-c) für den Hundeausweis
+c)
+für den Hundeausweis
 Fr. 10.–
-d) für das Depot der Abschusskarte 7
+d)
+für das Depot der Abschusskarte 7
 Fr. 10.–
 8
-e) für den Ersatz der Abschusskarte
 Fr. 50.–
+e)
+für den Ersatz der Abschusskarte
 Artikel 3
 
 Abschussgebühren und Rückerstattung
@@ -106,10 +114,9 @@ bei irrtümlich erlegtem Wild
 1 Es werden folgende Abschussgebühren erhoben:
 
 a) für einen Hirschstier pro kg des Gesamtgewichtes
-Fr. 2.–
-2 Wer geschütztes Wild im Sinne von Artikel 15a der Jagdverordnung irrtümlich erlegt, hat folgende Beträge zu bezahlen:
-a) für eine Hirschkuh pro kg des Gesamtgewichtes 9
-Fr. 6.–
+
+Fr.
+
 ___________
 5
 
@@ -124,13 +131,17 @@ Fassung gemäss RRB vom 10. Juni 2002, in Kraft gesetzt auf den 1. August 2002
 8
 Fassung gemäss RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
 (AB vom 4. Juli 2003).
-9
-Fassung gemäss RRB vom 10. Juni 2002, in Kraft gesetzt auf den 1. August 2002
-(AB vom 21. Juni 2002).
 
 2
 
+2.–
+
 40.3121
+2 Wer geschütztes Wild im Sinne von Artikel 15a der Jagdverordnung irr-
+
+tümlich erlegt, hat folgende Beträge zu bezahlen:
+a) für eine Hirschkuh pro kg des Gesamtgewichtes 9
+Fr. 6.–
 b) für ein Hirschkalb pro kg des Gesamtgewichtes 10
 Fr. 6.–
 c) für die übrigen Tiere pro kg des Gesamtgewichtes
@@ -172,10 +183,12 @@ g) melke Rehgeissen;
 h) Murmeltiere unter 1 ½ Jahren;
 i) Albinos.
 2 Geschützt sind überdies alle Tiere, die nicht zu einer jagdbaren Art gehören.
-
 ___________
-10
+9
 
+Fassung gemäss RRB vom 10. Juni 2002, in Kraft gesetzt auf den 1. August 2002
+(AB vom 21. Juni 2002).
+10
 Fassung gemäss RRB vom 10. Juni 2002, in Kraft gesetzt auf den 1. August 2002
 (AB vom 21. Juni 2002).
 11
@@ -240,15 +253,21 @@ Artikel 12
 Abschusszeiten
 
 Der Abschuss darf nur zu folgenden Tageszeiten erfolgen:
-a) auf der Hochwildjagd
+a)
+auf der Hochwildjagd
 von 06.00 bis 20.00 Uhr
-b) auf der Niederwildjagd
+b)
+auf der Niederwildjagd
 von 07.00 bis 19.00 Uhr
 4
 
 40.3121
-c) auf der Passjagd
-d) auf der Wasserwildjagd
+c)
+d)
+
+auf der Passjagd
+auf der Wasserwildjagd
+
 Artikel 13
 
 von 17.30 bis 06.30 Uhr
@@ -332,14 +351,16 @@ Artikel 20
 Maximale Schussdistanzen
 
 Für den Abschuss von Tieren gelten folgende maximale Schussdistanzen:
-a) Kugel:
+a)
+Kugel:
 für Rothirsche, Gämsen und Steinwild
 250 m
 für Murmeltiere
 100 m
 für Rehe, Dachse und Füchse
 150 m
-b) Schrotschuss:
+b)
+Schrotschuss:
 alles Wild
 40 m
 Artikel 21
@@ -348,15 +369,16 @@ Einschiessen der Jagdwaffen
 
 Ausserhalb der Jagdzeiten und ausserhalb öffentlicher Schiessanlagen dürfen Jagdwaffen nur auf Schiessplätzen eingeschossen werden, welche vom
 Amt für Forst und Jagd bezeichnet werden.
+
+6
+
+40.3121
 Artikel 22
 
 Betreten des Jagdgebietes mit der Jagdwaffe
 
 Erlaubt ist, sich am Tag vor der Jagd mit der Jagdwaffe zu Häusern, Jagdhütten und jagdlich bewilligten Unterständen zu begeben und die Waffen
-während der Zeit der Hochwildjagd und der Jagd auf Rehwild sowie wäh6
-
-40.3121
-rend der Schontage innerhalb dieser Jagdzeiten in Häusern, Jagdhütten
+während der Zeit der Hochwildjagd und der Jagd auf Rehwild sowie während der Schontage innerhalb dieser Jagdzeiten in Häusern, Jagdhütten
 und bewilligten Unterständen aufzubewahren.
 Artikel 23
 
@@ -397,15 +419,16 @@ Passjagd
 Passjagd höchstens von sechs anerkannten Bauten aus betreiben. Die Bauten dürfen nur in genügendem Abstand voneinander genehmigt werden.
 2 Für die Passjagd von fremden Bauten aus ist dem Amt für Forst und Jagd
 die Zustimmung des Eigentümers oder der Eigentümerin vorzuweisen.
+
+7
+
+40.3121
 Artikel 27
 
 Verletztes und krankes Wild
 
 Während der Hoch- und Niederwildjagd ist der Jäger oder die Jägerin berechtigt, offensichtlich verletztes und krankes Hirsch-, Reh- und Gämswild
-zu erlegen. Solches Wild muss dem gebietszuständigen Wildhutorgan gleichentags vorgewiesen werden. Solche Stücke können aber auch zu we7
-
-40.3121
-sentlich reduziertem Preis vom Jäger oder von der Jägerin zurückgekauft
+zu erlegen. Solches Wild muss dem gebietszuständigen Wildhutorgan gleichentags vorgewiesen werden. Solche Stücke können aber auch zu wesentlich reduziertem Preis vom Jäger oder von der Jägerin zurückgekauft
 werden. Die Trophäen sind in zweifelhaften Fällen abzuliefern.
 Artikel 28
 
@@ -445,15 +468,6 @@ Artikel 31
 Kontrollmarke
 
 Das Kontrollorgan kennzeichnet das erlegte Tier mit einer Kontrollmarke.
-Artikel 32
-
-Abschusskarte
-
-1 Der Jäger oder die Jägerin hat jedes erlegte Tier auf der Abschusskarte
-
-einzutragen und zwar:
-a) Hirsche, Gämsen, Murmeltiere, Rehe, Schneehühner und Schneehasen
-unmittelbar nach dem Aufbrechen oder dem Abschuss;
 ___________
 12
 
@@ -463,6 +477,15 @@ Fassung gemäss RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
 8
 
 40.3121
+Artikel 32
+
+Abschusskarte
+
+1 Der Jäger oder die Jägerin hat jedes erlegte Tier auf der Abschusskarte
+
+einzutragen und zwar:
+a) Hirsche, Gämsen, Murmeltiere, Rehe, Schneehühner und Schneehasen
+unmittelbar nach dem Aufbrechen oder dem Abschuss;
 b) das übrige erlegte Wild spätestens vor Ende des Abschusstages.
 2 In der Abschusskarte sind Tierart, Geschlecht, trocken oder nass, Geweih,
 Alter, Ort der Erlegung mit Lokalname und Gemeinde, Tag und Zeit, einzutragen. Das Gewicht kann später nachgeführt werden.
@@ -493,13 +516,17 @@ Höhe
 
 1 Der Kanton richtet folgende Abschussprämien aus:
 
-a) für einen Fuchs
-Fr. 30.–
-b) für eine Krähe oder eine Elster
-Fr. 5.–
-2 Zur Einlösung der Abschussprämien sind die Tiere den Wildhutorganen
-vorzuweisen. Diese stellen dem Jäger oder der Jägerin Gutscheine aus, die
-er oder sie beim Amt für Forst und Jagd in der gleichen Jagdsaison bis spätestens 31. Mai einlösen kann.
+a)
+b)
+
+für einen Fuchs
+für eine Krähe oder eine Elster
+
+Fr.
+Fr.
+
+30.–
+5.–
 
 ___________
 13
@@ -513,103 +540,20 @@ Eingefügt durch RRB vom 10. Juni 2002, in Kraft gesetzt auf den 1. August 2002
 9
 
 40.3121
+2 Zur Einlösung der Abschussprämien sind die Tiere den Wildhutorganen
+
+vorzuweisen. Diese stellen dem Jäger oder der Jägerin Gutscheine aus, die
+er oder sie beim Amt für Forst und Jagd in der gleichen Jagdsaison bis spätestens 31. Mai einlösen kann.
 6. Abschnitt:
 
 Ordnungsbussen
 
-Artikel 35
-
-Grundsatz
-
-Übertretungen der Jagdvorschriften werden im Ordnungsbussenverfahren
-geahndet, sofern die Voraussetzungen des Artikels 44a der Jagdverordnung
-erfüllt sind.
-Artikel 36
-
-Bussenliste
-
-Die Übertretungen von Jagdvorschriften, die mit Ordnungsbussen geahndet
-werden, sind mit den entsprechenden Bussenbeträgen im Anhang 5 enthalten.
-Artikel 37
-
-Zusammentreffen mehrerer Übertretungen
-
-1 Erfüllt der Täter oder die Täterin durch eine oder mehrere Widerhandlun-
-
-gen mehrere Ordnungsbussentatbestände, so werden die Bussen zusammengezählt und es wird eine Gesamtbusse auferlegt.
-2 Übersteigt die so bemessene Gesamtbusse den Betrag von Fr. 300.–,
-wird für alle Übertretungen statt des Ordnungsbussenverfahrens das ordentliche Strafverfahren eingeleitet.
-Artikel 38
-
-Zuständige Polizeiorgane
-
-Die Wildhutorgane und Angehörige des Polizeikorps sind zuständig, Ordnungsbussen zu erheben.
-Artikel 39
-
-Ablehnung und Verzeigung
-
-1 Die Polizeiorgane sind verpflichtet, dem Täter oder der Täterin mitzuteilen,
-
-dass er oder sie das Ordnungsbussenverfahren ablehnen kann.
-2 Lehnt der Täter oder die Täterin das Verfahren ab, so wird das ordentliche
-
-Strafverfahren eingeleitet.
-Artikel 40
-
-Bussenformulare und Einzahlungsschein
-
-1 Die Bussenformulare müssen mindestens folgende Angaben enthalten:
-
-a) Name, Vorname, Geburtsdatum und Wohnort des Täters oder der Täterin;
-b) Art, Zeit und Ort der Widerhandlung sowie die einschlägige(n) Ziffer(n)
-der Bussenliste;
-c) Bussenbetrag;
-d) Hinweis, dass bei Nichtbezahlung innert dreissig Tagen das ordentliche
-Verfahren durchgeführt wird;
-10
-
-40.3121
-e) Bedenkfrist;
-f) Datum der Abgabe des Formulars;
-g) Unterschrift des Polizeiorgans.
-2 Zusammen mit dem Formular ist ein Einzahlungsschein zur Überweisung
-des Bussenbetrages abzugeben.
-Artikel 41
-
-Bezahlung
-
-1 Der Täter oder die Täterin kann die Busse sofort oder innert dreissig Ta-
-
-gen bezahlen.
-2 Bei sofortiger Bezahlung wird eine Quittung ausgestellt, die den Namen
-
-des Täters nicht nennt.
-3 Bezahlt der Täter oder die Täterin die Busse nicht sofort, so erhält er oder
-
-sie eine Bedenkfrist von dreissig Tagen. Zahlt er oder sie innert dieser Frist,
-so wird das ausgestellte Bussenformular vernichtet. Andernfalls wird das ordentliche Verfahren eingeleitet.
-Artikel 42
-
-Kosten
-
-Im Ordnungsbussenverfahren dürfen keine Kosten erhoben werden.
-Artikel 43
-
-Rechtskraft
-
-1 Mit der Bezahlung wird die Busse unter Vorbehalt von Absatz 2 rechts-
-
-kräftig.
-2 Stellt die richterliche Behörde auf Veranlassung einer von der Tat betroffe-
-
-nen Person oder des Täters oder der Täterin fest, dass Artikel 44a Absatz 2
-der Jagdverordnung missachtet wurde, so hebt sie die Ordnungbusse auf
-und wendet das ordentliche Verfahren an.
+Artikel 35 - 43 15
 7. Abschnitt:
 
 Schlussbestimmungen
 
-Artikel 44 15
+Artikel 44 16
 
 Anhänge
 
@@ -620,16 +564,6 @@ Strafbarkeit
 
 Die Strafbarkeit von Widerhandlungen gegen dieses Reglement richtet sich
 nach Artikel 44 Absatz 2 Buchstabe h der Jagdverordnung.
-
-___________
-15
-
-Fassung gemäss RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
-(AB vom 4. Juli 2003).
-
-11
-
-40.3121
 Artikel 46
 
 Vorbehaltenes Recht
@@ -640,12 +574,27 @@ Artikel 47
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 10. Juli 1989 über die Ausübung der Jagd (Jagdbetriebsvorschriften) 16 wird aufgehoben.
+Das Reglement vom 10. Juli 1989 über die Ausübung der Jagd (Jagdbetriebsvorschriften) 17 wird aufgehoben.
+
+___________
+15
+
+Aufgehoben durch RRB vom 9. Juni 2009, in Kraft gesetzt auf den 1. Juli 2009
+(AB vom 26. Juni 2009).
+16
+Fassung gemäss RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
+(AB vom 4. Juli 2003).
+17
+RB 40.3121
+
+10
+
+40.3121
 Artikel 48
 
 Inkrafttreten
 
-Dieses Reglement tritt am 1. August 2001 in Kraft. Es bedarf der Genehmigung des Bundes 17 .
+Dieses Reglement tritt am 1. August 2001 in Kraft. Es bedarf der Genehmigung des Bundes 18 .
 
 Im Namen des Regierungsrates
 Der Landammann: Martin Furrer
@@ -655,21 +604,22 @@ Anhänge
 – eidgenössische Banngebiete (Anhang 1)
 – kantonale Banngebiete (Anhang 2)
 – Liste der verbotenen Seilbahnen (Anhang 3)
-– Wildkontrollstellen (Anhang 4) 18
-– Bussenliste (Anhang 5)
+– Wildkontrollstellen (Anhang 4) 19
+– Bussenliste (Anhang 5) 20
 – Liste des Wertersatzes (Anhang 6)
 
 ___________
-16
-
-RB 40.3121
-Vom Bund genehmigt am 19. Dezember 2002.
 18
+
+Vom Bund genehmigt am 19. Dezember 2002.
 Aufgehoben durch RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
 (AB vom 4. Juli 2003).
-17
+20
+Aufgehoben durch RRB vom 9. Juni 2009, in Kraft gesetzt auf den 1. Juli 2009
+(AB vom 26. Juni 2009).
+19
 
-12
+11
 
 40.3121
 Anhang 1
@@ -696,24 +646,25 @@ zum Hinterschwändelenbach, dem Bach entlang abwärts zum Chlitalbach,
 diesem entlang abwärts zur Mündung des Roseggbaches, diesem entlang
 aufwärts bis zur Höhenkote 1140 m ü.M., von dort der markierten Linie dem
 Waldrand entlang um die Waldlichtung der «Heulegi» hinunter zur Chlitalstrasse, dem bergseitigem Strassenrand abwärts bis zur Brücke über den
-Chlitalbach, dem Bach entlang abwärts zum Ursprung. 19
+Chlitalbach, dem Bach entlang abwärts zum Ursprung. 21
 1.2 Partielles Banngebiet Urirotstock
 Grenze: Von der Einmündung des Chlitalbaches in den Isenthalerbach, dem
 Isenthalerbach entlang aufwärts bis zur Brücke der Grosstalstrasse, P. 969,
 im Schattenberg der Grosstalstrasse entlang aufwärts bis zur Brücke Chimiboden, P. 1206, von dort dem Fussweg (in die Biwaldalp) entlang aufwärts bis ins Witental, dem Witental aufwärts ins Jäntli, von dort in nördlicher Richtung auf den oberen Rand des Abbruchs gegen das Ricktal, dem
 oberen Abbruchrand entlang bis zum Gebiet Rick, von dort am Fusse der
-Felswand unter der Chulm entlang bis unter die Felswand unter Rappenegg, unter der Felswand weiter bis zum Gebiet Sattel, weiter unter der Felswand unterhalb Platten, von dort in direkter östlicher Fortsetzung unter die
-Felswand unterhalb der Wandflue, dieser entlang weiter bis ins Rosegg___________
-19
+Felswand unter der Chulm entlang bis unter die Felswand unter Rappenegg, unter der Felswand weiter bis zum Gebiet Sattel, weiter unter der
+Felswand unterhalb Platten, von dort in direkter östlicher Fortsetzung unter
+die Felswand unterhalb der Wandflue, dieser entlang weiter bis ins Rosegg___________
+21
 
 Fassung gemäss RRB vom 7. Januar 2003, in Kraft gesetzt auf den 1. Januar 2003
 (AB vom 17. Januar 2003).
 
-13
+12
 
 40.3121
 tobel, dem Roseggtobel entlang in den Chlitalbach, dem Chlitalbach entlang
-abwärts bis zur Einmündung in den Isenthalerbach. 20
+abwärts bis zur Einmündung in den Isenthalerbach. 22
 1.3 Banngebiet Fellital
 Grenze: Von der Einmündung des Teiftalbaches in die Reuss, dem Teiftalbach entlang aufwärts, über das Grosstal, P. 2406, zum Bristen, P. 3072.5,
 von hier über P. 3026, P. 2808, Chlüserlücke, P. 2824, P. 2812, Ruchen,
@@ -721,8 +672,9 @@ P. 2506, Börtlilücke, P. 2810, P. 2911.2, Sunnig Wichel, P. 2700, P. 2683,
 P. 3000, P. 3096.2, Schattig Wichel, P. 3084, P. 2966, P. 3061, P. 3011,
 P. 2773, P. 2985, Fedenstock, P. 2852, P. 2969, P. 2826, P. 2918, P. Tiarms, über den südlichen Grat zur Fellilücke, P. 2478 (rote Markierung),
 dem Grat entlang aufwärts zum Schneehühnerstock, P. 2773.3, über P.
-2700 zum Schijenstock, P. 2885, über die Rientallücke, P. 2700, Bächenstock, P. 2944, Rienenstock, P. 2957, auf P. 2624, von hier über den West/Nordwest abfallenden Grat in den Standeltalbach, diesem entlang bis zur
-Reuss und von hier der Reuss abwärts bis zur Einmündung des Teiftalbaches.
+2700 zum Schijenstock, P. 2885, über die Rientallücke, P. 2700, Bächenstock, P. 2944, Rienenstock, P. 2957, auf P. 2624, von hier über den
+West-/Nordwest abfallenden Grat in den Standeltalbach, diesem entlang bis
+zur Reuss und von hier der Reuss abwärts bis zur Einmündung des Teiftalbaches.
 1.4 Partielles Banngebiet Fellital
 Grenze: Von der Einmündung des Teiftalbaches in die Reuss dem Teiftalbach entlang aufwärts bis in den Fussweg Langlaui-Bristenberg (Mittelegg),
 dem Fussweg entlang abwärts gegen den Bristenberg bis zur Querung des
@@ -742,12 +694,12 @@ Standeltal entlang hinunter zur Reuss, der Reuss entlang abwärts bis zur
 Mündung des Teiftalbaches.
 
 ___________
-20
+22
 
 Fassung gemäss RRB vom 7. Januar 2003, in Kraft gesetzt auf den 1. Januar 2003
 (AB vom 17. Januar 2003).
 
-14
+13
 
 40.3121
 Anhang 2
@@ -762,10 +714,11 @@ Grenze: Von Alplen dem markierten Fussweg entlang nach Spilau, bis unter
 das Gebiet Zingeli, von dort direkt in südlicher Richtung aufwärts, über
 P. 2018, auf den Hundstock, Siwfass, westlich dem Wanderweg entlang bis
 zum Wegweiser auf der Schön Chulm, von dort in nordwestlicher Richtung
-auf den Diepen, weiter zum Rophaien, von dort über den Grat auf das Blutstöckli, P. 1884, vom Blutstöckli in nördlicher Richtung über die Krete auf
-den Butzenstock, P. 1757, von dort durch das nord-nordwestlich abfallende
-Tal bis auf den Fussweg vom Buggi in den Butzen, dem Weg entlang in das
-Gebiet Butzen, von dort über den Fussweg Butzen-Alplen bis zum Ursprung. 21
+auf den Diepen, weiter zum Rophaien, von dort über den Grat auf das
+Blutstöckli, P. 1884, vom Blutstöckli in nördlicher Richtung über die Krete
+auf den Butzenstock, P. 1757, von dort durch das nord-nordwestlich abfallende Tal bis auf den Fussweg vom Buggi in den Butzen, dem Weg entlang
+in das Gebiet Butzen, von dort über den Fussweg Butzen-Alplen bis zum
+Ursprung. 23
 2.2 Banngebiet Urnersee
 Grenze: Von der Mündung des Isenthalerbaches der Bauerstrasse entlang
 südwärts bis zur Unterführung unter der N2 in Seedorf, von dort dem Nordrand der N2 bis zur Unterführung der Giessenstrasse, dieser entlang um
@@ -785,12 +738,12 @@ südöstlicher Richtung auf P. 1845, von dort in südsüdöstlicher Richtung auf
 P. 2009, P. 2164, ob den Chammlisiten auf Chammlihöreli, P. 2342.7, auf
 P. 2386, von dort in gleicher Richtung auf den Tierälpligrat, von dort in südlicher Richtung auf P. 2633 und von dort weiter zum Chammliberg,
 ___________
-21
+23
 
 Fassung gemäss RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
 (AB vom 4. Juli 2003).
 
-15
+14
 
 40.3121
 P. 3169.3, über P. 3214, Chammlilücke, P. 2854, zum Schärhorn,
@@ -827,7 +780,7 @@ Chäle in den Stäfelbach (Grenze markiert), dem Stäfelbach entlang abwärts
 bis zum Fussweg Golzeren-Windgällenhütte, von dort dem Fussweg entlang
 abwärts bis zu den Nossplatten, von dort durch die Chiächäle in direkter
 Richtung auf den Golzersteg.
-16
+15
 
 40.3121
 2.8 Banngebiet Schöllenen
@@ -840,7 +793,7 @@ Uss. Tüfeltal entlang aufwärts bis zum oberen Ende auf 2000 m.ü.M., von
 dort in direkter, nordwestlicher Linie auf P. 1821.2 unter der Gotthardleitung
 der ATEL AG, von dort der ATEL-Leitung in nördlicher Richtung entlang bis
 zum südlichen Ast des Steglauibaches, diesem Bach entlang abwärts zur
-Reuss und der Reuss entlang abwärts 22 bis zum FO-Depot.
+Reuss und der Reuss entlang abwärts 24 bis zum FO-Depot.
 2.9 Banngebiet Göscheneralp
 Grenze: Von der Jäntelbrücke dem Weg ins Börtli entlang aufwärts bis zum
 Jänteltal, von dort dem Bach entlang aufwärts auf den Hinteren Lockstock,
@@ -857,26 +810,26 @@ Grenze: Von Torli über den Höhenweg Zuglegni aufwärts bis Twären,
 P 1878, von dort am westlichen Waldrand abwärts durch den Chängel (gelbe Markierung) bis Stall Staldi, weiter über den Fussweg Richtung Oberchäseren, von dort dem Fussweg entlang aufwärts bis zur Wichelhütte, von
 dort über den Südgrad aufwärts zum Mittelstock, P. 2584, von dort auf den
 Furtstock, P. 2413, von dort über den Südostgrat auf P. 2208, von dort abwärts durch die vordere Rosschelen zum Leitschach Fussweg, dem Fussweg entlang zum Heitersbüelstall, von dort dem Fussweg entlang abwärts
-bis zum Ursprung. 23
+bis zum Ursprung. 25
 3.
 3.1
-... 24
+... 26
 
 Banngebiet für Niederwild
 Banngebiet Leitschach-Rostwald-Intschialp
 
 ___________
-22
+24
 
 Richtig: aufwärts
 Eingefügt durch RRB vom 8. Juni 2004, in Kraft gesetzt auf den 1. Juli 2004
 (AB vom 18. Juni 2004).
-24
+26
 Aufgehoben durch RRB vom 8. Juni 2004, in Kraft gesetzt auf den 1. Juli 2004
 (AB vom 18. Juni 2004).
-23
+25
 
-17
+16
 
 40.3121
 3.2 Banngebiet Sewen-Färnigwald-Meiental
@@ -905,7 +858,7 @@ bis zu den Alpgebäuden beim Gurschenbach, von dort dem Weg entlang
 über die Gurschenalp zum Mändli, P. 2034.1, von dort dem Fussweg entlang auf P. 1907, bis in den St. Annabach, dem St. Annabach entlang aufwärts bis zum Seitenbach aus dem Gebiet Vorder Älpetli, dem Bach entlang
 aufwärts auf das Vorder Älpetli auf Höhenkote 2180, von dort in nordwestlicher Richtung über P. 2037, von dort in südwestlicher Richtung ins Steibental, diesem entlang zum Ursprung.
 
-18
+17
 
 40.3121
 Anhang 3
@@ -928,348 +881,7 @@ Holzboden-Sulbach (EWA)
 Meien-Rinistock (Einwohnergemeinde)
 7. Alle Seilbahnen der Armee
 
-19
-
-40.3121
-Anhang 5 (zu Art. 36)
-
-Bussenliste
-Ausweispflicht
-1.
-Wer das Jagdpatent nicht auf sich trägt
-(Art. 15 KJSV)
-2.
-Wer die Abschusskarte nicht auf sich trägt
-(Art. 15 KJSV)
-
-Fr.
-
-30.00
-
-Fr.
-
-50.00
-
-Abschusszeiten/Tageszeiten
-3.
-Wer die erlaubte Abschusszeit/Tageszeit nicht einhält
-(Art. 14 KJSV und Art. 12 Jagdbetriebsvorschriften) Fr.
-Treibschüsse
-4.
-Wer Treibschüsse abgibt
-(Art. 14 KJSV und Art. 17 Jagdbetriebsvorschriften) Fr.
-
-50.00
-
-30.00
-
-Nachsuche
-5.
-Wer den Anschussplatz von beschossenem Wild
-nicht kontrolliert (Art. 14 KJSV und Art. 28
-Jagdbetriebsvorschriften)
-Fr.
-6.
-Wer keinen Schweisshund anfordert
-(Art. 14 KJSV und Art. 28 Jagdbetriebsvorschriften) Fr.
-
-100.00
-
-Passjagd
-7.
-Wer die Passjagd ausserhalb von Bauten oder von
-nicht anerkannten Bauten aus betreibt (Art. 7 Abs. 2
-Bst. c KJSV und Art. 26 Jagdbetriebsvorschriften)
-Fr.
-
-100.00
-
-Abtransport von Wild an Schon-, Sonn- und Feiertagen
-8.
-Wer Wild ohne Bewilligung an Schon-, Sonn- und
-Feiertagen aus dem Jagdgebiet bringt
-(Art. 25 KJSV und Art. 25 Jagdbetriebsvorschriften) Fr.
-9.
-Wer vorweisungspflichtiges, geschütztes Wild nicht
-selber aus dem Jagdgebiet bringt
-(Art. 25 KJSV und Art. 25 Jagdbetriebsvorschriften) Fr.
-10.
-
-20
-
-Wer vorweisungspflichtiges, nicht geschütztes Wild
-ohne Abschusskarte aus dem Jagdgebiet bringen lässt
-(Art. 25 KJSV und Art. 25 Jagdbetriebsvorschriften) Fr.
-
-100.00
-
-50.00
-
-50.00
-
-50.00
-
-40.3121
-Zeitliche Beschränkung zur Benützung von Fahrzeugen
-11. Wer auf der Hochwildjagd auf öffentlichen Strassen
-mit Motorfahrzeugen zwischen 7.30 und 18.00 Uhr
-zu Jagdzwecken ins Jagdgebiet fährt oder von einem
-Jagdgebiet in ein anderes fährt oder sich fahren lässt
-(Art. 17 Abs. 1 KJSV und Art. 14
-Jagdbetriebsvorschriften)
-Fr.
-12. Wer auf der Rehjagd auf öffentlichen Strassen
-mit Motorfahrzeugen zwischen 8.30 und 16.00 Uhr
-zu Jagdzwecken ins Jagdgebiet fährt oder von
-einem Jagdgebiet in ein anderes fährt oder sich
-fahren lässt (Art. 17 Abs. 1 KJSV und
-Art. 14 Jagdbetriebsvorschriften)
-Fr.
-13. Wer während der Jagdzeit Strassen und Fahrwege
-mit Fahrverbot unberechtigterweise mit Motorfahrzeugen benützt (Art. 17 Abs. 2 KJSV und
-Art. 15 Jagdbetriebsvorschriften)
-Fr.
-14. Wer das zur Jagd benützte Motorfahrzeug mit der
-von der Standeskanzlei abgegebenen Karte (Kleber)
-nicht kennzeichnet (Art. 17 KJSV und Art. 13
-Jagdbetriebsvorschriften)
-Fr.
-15. Wer eine verbotene Seilbahn für die Zufahrt ins
-Jagdgebiet benützt (Art. 17 KJSV und
-Art. 16 Jagdbetriebsvorschriften)
-Fr.
-
-100.00
-
-100.00
-
-100.00
-
-30.00
-
-100.00
-
-Abschusskontrollen und Vorweisungspflicht
-16. Wer Gämsen, Murmeltiere und Rehe am Ort der
-Erlegung mit der Abschussmarke nicht kennzeichnet
-(Art. 24 KJSV und Art. 29 Abs. 1
-Jagdbetriebsvorschriften)
-Fr.
-17. Wenn sich der Jäger, der die Abschussmarken
-abgibt, nicht an der Jagd persönlich beteiligt
-(Art. 24 KJSV und 29 Abs. 2
-Jagdbetriebsvorschriften)
-Fr.
-
-150.00
-
-Vorweisungspflicht
-18. Wer jagdbare Rothirsche nicht am gleichen Tag
-einem vom Amt für Forst und Jagd bezeichneten
-Wildhutorgan oder einer vom Amt für Forst und
-Jagd bezeichneten Wildkontrollstelle vorweist.
-(Art. 24 KJSV und Art. 30 Abs. 1
-Jagdbetriebsvorschriften) 25
-
-100.00
-
-Fr.
-
-50.00
-
-___________
-25
-
-Fassung gemäss RRB vom 17. Juni 2003, in Kraft gesetzt auf den 1. August 2003
-(AB vom 4. Juli 2003).
-
-21
-
-40.3121
-19.
-
-20.
-
-21.
-
-22.
-
-Wer irrtümlich erlegte Tiere nicht unverzüglich
-vorweist (Art. 24 KJSV und Art. 30 Abs. 1
-Jagdbetriebsvorschriften)
-Wer bei vorweisungspflichtigem Wild vor der Kontrolle das Geweih oder das Gehörn entfernt
-(Art. 24 KJSV und Art. 30 Abs. 2
-Jagdbetriebsvorschriften)
-Wer bei vorweisungspflichtigem Wild vor der Kontrolle die Milchdrüsen entfernt (Art. 24 KJSV und
-Art. 30 Abs. 2 Jagdbetriebsvorschriften)
-Wer vorweisungspflichtiges Wild nicht in der Decke
-vorweist (Art. 24 KJSV und Art. 30 Abs. 3
-Jagdbetriebsvorschriften)
-
-Fr.
-
-100.00
-
-Fr.
-
-200.00
-
-Fr.
-
-200.00
-
-Fr.
-
-50.00
-
-Abschusskarte
-23. Wer Hirsche, Gämsen, Murmeltiere und Rehe
-nicht am Ort der Erlegung in die Abschusskarte
-einträgt (Art. 24 KJSV und Art. 32 Abs. 1 Bst. a
-Jagdbetriebsvorschriften)
-Fr.
-24. Wer Schneehühner und Schneehasen nicht sofort
-am Ort der Erlegung in die Abschusskarte einträgt
-(Art. 24 KJSV und Art. 32 Abs. 1 Bst. a Jagdbetriebsvorschriften)
-Fr.
-25. Wer anderes Wild nicht spätestens vor Ende des
-Abschusstages in die Abschusskarte einträgt
-(Art. 24 KJSV und Art. 32 Abs. 1 Bst. b Jagdbetriebsvorschriften)
-Fr.
-26. Wer beim Hirsch-, Gäms- und Rehwild in der Abschusskarte das falsche Geschlecht oder keines
-einträgt (Art. 24 KJSV und Art. 32 Abs. 2
-Jagdbetriebsvorschriften)
-Fr.
-27. Wer beim weiblichen Hirsch-, Gäms- und Rehwild
-in der Abschusskarte die Rubrik trocken oder nass
-falsch oder nicht einträgt (Art. 24 KJSV und Art. 32
-Abs. 2 Jagdbetriebsvorschriften)
-Fr.
-28. Wer beim Gämswild in der Abschusskarte kein oder
-ein falsches Krickelmass einträgt (Art. 24 KJSV und
-Art. 32 Abs. 2 Jagdbetriebsvorschriften)
-Fr.
-29. Wer beim Rehwild in der Abschusskarte kein oder
-ein falsches Gehörn einträgt (Art. 24 KJSV und
-Art. 32 Abs. 2 Jagdbetriebsvorschriften)
-Fr.
-30. Wer beim Hirsch-, Gäms- und Rehwild in der
-Abschusskarte das Alter nicht einträgt oder falsche
-Angaben macht (Art. 24 KJSV und Art. 32 Abs. 2
-Jagdbetriebsvorschriften)
-Fr.
-22
-
-100.00
-
-30.00
-
-30.00
-
-100.00
-
-100.00
-
-100.00
-
-100.00
-
-30.00
-
-40.3121
-31.
-
-32.
-
-33.
-
-Wer den Ort der Erlegung in der Abschusskarte
-nicht einträgt oder falsche Angaben macht (Art. 24
-KJSV und Art. 32 Abs. 2 Jagdbetriebsvorschriften) Fr.
-Wer Tag und Zeit in der Abschusskarte nicht einträgt
-oder falsche Angaben macht (Art. 24 KJSV und
-Art. 32 Abs. 2 Jagdbetriebsvorschriften)
-Fr.
-Wer beim Hirsch-, Gäms- und Rehwild das Gewicht
-in der Abschusskarte nicht einträgt oder falsche
-Angaben macht (Art. 24 KJSV und Art. 32 Abs. 2
-Jagdbetriebsvorschriften)
-Fr.
-
-30.00
-
-50.00
-
-30.00
-
-Hunde
-34. Wer auf der Niederwildjagd andere als spurlaute
-Jagdgebrauchs- und Erdhunde verwendet
-(Art. 23 Abs. 2 KJSV)
-Fr.
-35. Wer für die Wasserwildjagd andere als Vorsteh- und
-Apportierhunde verwendet (Art. 23 Abs. 2 KJSV)
-Fr.
-
-100.00
-
-Fallwild
-36. Wer sich Fallwild oder deren Trophäe aneignet, ohne
-es einem Wildhutorgan vorzuweisen
-(Art. 43 Abs. 2 KJSV)
-36.1 Schalenwild
-Fr.
-36.2 übriges Wild
-Fr.
-
-200.00
-30.00
-
-Wildruhezonen
-37. Wer in den vom Regierungsrat verfügten Wildruhezonen und während der geschützten Zeit folgende
-Sportaktivitäten betreibt (Art. 28 KJSV)
-37.1 Skifahren
-37.2 Snowboarden
-37.3 Skiwandern
-37.4 Schneeschuhlaufen
-37.5 Wandern
-37.6 Deltasegler
-
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-
-150.00
-150.00
-100.00
-100.00
-100.00
-100.00
-
-Einschiessen der Jagdwaffen 26
-38. Wer ausserhalb der Jagdzeiten und ausserhalb
-öffentlicher Schiessanlagen Jagdwaffen auf einem
-Schiessplatz einschiesst, der vom Amt für Forst und
-Fr.
-Jagd nicht bewilligt worden ist 27
-
-100.00
-
-100.00
-
-___________
-26
-
-Eingefügt durch RRB vom 10. Juni 2002, in Kraft gesetzt auf den 1. August 2002
-(AB vom 21. Juni 2002).
-27
-Eingefügt durch RRB vom 10. Juni 2002, in Kraft gesetzt auf den 1. August 2002
-(AB vom 21. Juni 2002).
-
-23
+18
 
 40.3121
 Anhang 6
@@ -1309,8 +921,6 @@ Schneehuhn
 Schnepfe
 Schwan
 
-24
-
 Wertersatz in Fr.
 1 000.00
 3 000.00
@@ -1344,6 +954,8 @@ Wertersatz in Fr.
 200.00
 200.00
 
+19
+
 40.3121
 Steinadler
 Steinbock
@@ -1360,6 +972,8 @@ Wasservögel nicht geschützt
 Wildkatze
 Wildschwein
 
+20
+
 1 000.00
 2 000.00
 1 500.00
@@ -1374,5 +988,3 @@ Wildschwein
 100.00
 500.00
 500.00
-
-25
