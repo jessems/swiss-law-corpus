@@ -4,8 +4,8 @@ sr: "818.141.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/145"
 title: "Verordnung des EDI vom 13. Januar 1999 über Arzt- und Labormeldungen"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20090101-de-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/145/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-145-20090701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 
 818.141.11
 
-vom 13. Januar 1999 (Stand am 1. Januar 2009)
+vom 13. Januar 1999 (Stand am 1. Juli 2009)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 3 Absatz 3 der Melde-Verordnung vom 13. Januar 19992,
@@ -45,7 +45,8 @@ Art. 4
 Ergänzungsmeldungen
 
 Die Ergänzungsmeldungen, welche die Kantonsärztinnen oder Kantonsärzte nach
-einer Erst- oder Labormeldung bei den Ärztinnen oder Ärzten einholen, sind in Anhang 4 aufgeführt.
+einer Erst- oder Labormeldung bei den Ärztinnen oder Ärzten einholen, sind in
+Anhang 4 aufgeführt.
 Art. 4a3
 
 Übergangsbestimmung zur Änderung vom 16. Januar 2006
@@ -76,7 +77,7 @@ Anhang 14
 (Art. 1)
 
 Personenidentifizierende Meldungen
-(Stand Januar 2009)
+(Stand Juni 2009)
 Liste der Meldungen, bei denen Ärztinnen oder Ärzte und Laboratorien immer personenidentifizierende Angaben (mit Name und Vorname der betroffenen Person)
 machen müssen.
 Arzt-Erstmeldung
@@ -105,6 +106,10 @@ botulinum-Toxin
 – Haemophilus influenzae
 
 – Invasive Meningokokken-Erkrankung – Neisseria meningitidis
+– Influenza A(H1N1) 2009a
+
+– Influenza A(H1N1) 2009-Virusa
+
 – Influenza A HxNy (neuer Subtyp)
 
 – Influenza A-Virus HxNy (neuer Subtyp)
@@ -151,8 +156,8 @@ Fieber/Gelbfieber
 
 2
 
-Fassung gemäss Ziff. I der V des EDI vom 28. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5807).
+Fassung gemäss Ziff. I der V des EDI vom 18. Juni 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2809).
 
 818.141.11
 
@@ -170,6 +175,9 @@ Labormeldung
 – Salmonella
 – Trichinella spiralis
 – West-Nile-Virus
+a
+
+erstmals im April 2009 aufgetretene Influenza A(H1N1)
 
 3
 
@@ -181,7 +189,7 @@ Anhang 25
 (Art. 2)
 
 Erstmeldungen durch Ärztinnen und Ärzte
-(Stand Januar 2009)
+(Stand Juni 2009)
 Liste der Beobachtungen, welche die in Spitälern tätigen Ärztinnen oder Ärzte von
 sich aus den zuständigen Kantonsärztinnen oder Kantonsärzten melden müssen.
 Was
@@ -191,35 +199,35 @@ Meldekriterien und benötigte Zusatzangaben
 Innert zwei Stunden melden; telefonisch
 Anthrax
 
-Klinischer Verdacht nach Rücksprache* und
+Klinischer Verdacht nach Rücksprachea und
 Veranlassung einer erregerspezifischen Labordiagnostik.
 
 Botulismus
 
 Klinischer Verdacht mit Veranlassung einer Labordiagnostik (kein Wund- und Säuglingsbotulismus).
 
-Influenza A HxNy
+Influenza A HxNyb
 (neuer Subtyp)
 
-Klinischer Verdacht nach Rücksprache* und
+Klinischer Verdacht nach Rücksprachea und
 Veranlassung einer erregerspezifischen Labordiagnostik;
 Epidemiologischer Link.
 
 Pest
 
-Klinischer Verdacht nach Rücksprache* und
+Klinischer Verdacht nach Rücksprachea und
 Veranlassung einer erregerspezifischen Labordiagnostik.
 
 Pocken
 
-Klinischer Verdacht nach Rücksprache* und
+Klinischer Verdacht nach Rücksprachea und
 Veranlassung einer erregerspezifischen Labordiagnostik.
 
 SARS (Schweres
 Akutes Respiratorisches
 Syndrom)
 
-Klinischer Verdacht nach Rücksprache* und
+Klinischer Verdacht nach Rücksprachea und
 Veranlassung einer erregerspezifischen Labordiagnostik;
 Epidemiologischer Link.
 
@@ -229,20 +237,22 @@ Krim-Kongo-Fieber,
 Lassa- und andere
 Arenaviren
 
-Klinischer Verdacht nach Rücksprache* und
+Klinischer Verdacht nach Rücksprachea und
 Veranlassung einer erregerspezifischen Labordiagnostik.
 
-*
-
-mit einer Kollegin/einem Kollegen mit einem FMH Facharzt-Titel in Infektiologie
-(oder Tropen- und Reisemedizin)
+a
+b
 
 5
 
-Fassung gemäss Ziff. I der V des EDI vom 28. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5807).
-
 4
+
+mit einer Kollegin/einem Kollegen mit einem FMH Facharzt-Titel in Infektiologie
+(oder Tropen- und Reisemedizin)
+ohne die erstmals im April 2009 aufgetretene Influenza A(H1N1)
+
+Fassung gemäss Ziff. I der V des EDI vom 18. Juni 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2809).
 
 818.141.11
 
@@ -264,10 +274,15 @@ Epiglottitis
 Trias: 1. Fieber, 2. Halsweh, 3. inspiratorischer Stridor
 (Pseudokrupp nicht melden).
 
-Häufung von Beobachtun- Krankheits- und Todesfälle über dem für den betreffengen oder besonderes Er- den Zeitpunkt und Ort zu erwartenden Niveau, die sonst
-eignis
+Häufung von
+Beobachtungen oder
+besonderes Ereignis
+
+Krankheits- und Todesfälle über dem für den betreffenden Zeitpunkt und Ort zu erwartenden Niveau, die sonst
 nicht innerhalb von 24 Stunden oder gar nicht gemeldet
 werden müssen.
+
+Influenza A(H1N1) 2009 Erstmals im April 2009 aufgetretene Variante
 Masern
 
 Trias: 1. Fieber, 2. makulopapulöses Exanthem,
@@ -333,7 +348,7 @@ Anhang 36
 (Art. 3)
 
 Labormeldungen
-(Stand Januar 2009)
+(Stand Juni 2009)
 Liste der Beobachtungen, die Laboratorien von sich aus den zuständigen Kantonsärztinnen oder Kantonsärzten und dem BAG melden müssen.
 Methodea
 
@@ -371,6 +386,18 @@ S
 IgM oder Serokonversion; Erreger,
 Entnahmedatum.
 
+Influenza A(H1N1)
+2009-Virus
+
+C GA
+
+S
+
+Nachweise der erstmals im April 2009
+aufgetretenen Variante, gemäss Laborkonzept BAG; Entnahmedatum, Methode
+(angeben, ob H-, N- oder M-Nachweis),
+Proben sind an das vom BAG bezeichnete Referenzzentrum zu senden.
+
 Influenza-A-Virus
 (neuer Subtyp mit
 pandemischem
@@ -400,15 +427,6 @@ negative Laborresultate (innerhalb eines
 Tages) sind zu melden; Proben sind an
 das vom BAG bezeichnete Referenzzentrum zu senden.
 
-Y. pestis
-
-C GA
-
-S
-
-Serologische Methode, IgM, Titeranstieg IgG > 4× oder Serokonversion,
-Entnahmedatum, Material.
-
 6
 
 6
@@ -417,8 +435,8 @@ Entnahmedatum, Material, Typ; Proben
 sind an das vom BAG bezeichnete
 Referenzzentrum zu senden.
 
-Fassung gemäss Ziff. I der V des EDI vom 28. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5807).
+Fassung gemäss Ziff. I der V des EDI vom 18. Juni 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2809).
 
 818.141.11
 
@@ -426,7 +444,16 @@ Arzt- und Labormeldungen
 
 Methodea
 
+Y. pestis
+
 Kommentar und benötigte Zusatzangaben
+
+C GA
+
+S
+
+Serologische Methode, IgM, Titeranstieg IgG > 4× oder Serokonversion,
+Entnahmedatum, Material.
 
 Innerhalb eines Tages melden
 C. diphtheriae
@@ -457,7 +484,9 @@ S
 IgM oder Serokonversion, Erreger,
 Entnahmedatum.
 
-Häufung von Beobachtungen oder besonderes Ereignis
+Häufung von
+Beobachtungen oder
+besonderes Ereignis
 
 Beobachtungen über dem für den betreffenden Zeitpunkt und Ort zu erwartenden Niveau, die sonst nicht innerhalb
 von 24 Stunden oder gar nicht gemeldet
@@ -466,6 +495,11 @@ werden müssen.
 H. influenzae
 
 C
+
+Influenza A(H1N1)
+2009-Virus
+
+C GA
 
 L. monocytogenes
 
@@ -487,21 +521,16 @@ Rabiesvirus
 
 C
 
-Rötelnvirus
-
-C G
-
-V. cholerae
-
-C
-
-Verotoxin-pos. EHEC
-
-C G
-
 Nur von normalerweise sterilem Ort;
 Entnahmedatum, Material, Typ.
+S
+
+Negative spezifische Tests beim Nachweis der erstmals im April 2009 aufgetretenen Variante, gemäss Laborkonzept
+BAG; Entnahmedatum, Methode
+(angeben, ob auf H, N oder M getestet
+wurde).
 Entnahmedatum, Material.
+
 S
 
 M
@@ -517,6 +546,28 @@ S
 
 Titeranstieg > 4×, Serokonversion;
 Entnahmedatum.
+
+7
+
+818.141.11
+
+Krankheitsbekämpfung
+
+Methodea
+
+Rötelnvirus
+
+C G
+
+V. cholerae
+
+C
+
+Verotoxin-pos. EHEC
+
+C G
+
+Kommentar und benötigte Zusatzangaben
 
 S
 
@@ -540,15 +591,6 @@ Campylobacter
 C
 
 Entnahmedatum, Species.
-7
-
-818.141.11
-
-Krankheitsbekämpfung
-
-Methodea
-
-Kommentar und benötigte Zusatzangaben
 
 C. trachomatis
 
@@ -611,6 +653,17 @@ bestätigt positiver Tests. Statistik über
 diagnostische Tests (ohne Blutspende)
 und Tests im Rahmen der Blutspende
 getrennt aufführen.
+
+8
+
+818.141.11
+
+Arzt- und Labormeldungen
+
+Methodea
+
+Kommentar und benötigte Zusatzangaben
+
 Influenzaviren (saisonale, C G A
 nicht-pandemische Typen
 und Subtypen)
@@ -632,17 +685,7 @@ Jahres durchgeführten Tests (nach
 Methode und Entnahmematerial), davon
 Anzahl positiver Tests.
 
-8
-
 C GA
-
-818.141.11
-
-Arzt- und Labormeldungen
-
-Methodea
-
-Kommentar und benötigte Zusatzangaben
 
 M. tuberculosis-Komplex C
 
@@ -684,16 +727,14 @@ Shigella
 
 C
 
+Entnahmedatum, Species.
+
 T. pallidum
 
-Entnahmedatum, Species.
 G
 
 Trichinella spiralis
 West-Nile-Virus (WNV)
-
-Zeckenenzephalitisvirus
-a
 
 G
 
@@ -718,6 +759,21 @@ WNV/Kunjiin, Angabe zur
 Abstammungslinie (I oder II) falls
 WNV.
 
+9
+
+818.141.11
+
+Krankheitsbekämpfung
+
+Methodea
+
+Zeckenenzephalitisvirus
+a
+
+10
+
+Kommentar und benötigte Zusatzangaben
+
 S
 
 IgM, Titeranstieg > 4×, Serokonversion;
@@ -726,17 +782,15 @@ Entnahmedatum, Methode, Resultat.
 C=Kultur/Isolat; G=Genom (DNA/RNA); A=Antigen; E=Elektronenmikroskopie;
 M=Mikroskopie, S=serologische Antikörpernachweise.
 
-9
-
 818.141.11
 
-Krankheitsbekämpfung
+Arzt- und Labormeldungen
 
 Anhang 47
 (Art. 4)
 
 Ergänzungsmeldungen durch Ärztinnen und Ärzte
-(Stand Januar 2009)
+(Stand Juni 2009)
 Liste der Ergänzungsmeldungen, die Kantonsärztinnen oder Kantonsärzte bei Ärztinnen oder Ärzten einholen.a
 Nach Arzt-Erstmeldung
 
@@ -761,12 +815,14 @@ botulinum-Toxin
 – Haemophilus influenzae
 
 – Häufung von Beobachtungen oder
-besonderes Ereignis (wenn
-Abklärungsbedarf)
+besonderes Ereignis (wenn Abklärungsbedarf)
 
 – Häufung von Beobachtungen oder
-besonderes Ereignis (wenn
-Abklärungsbedarf)
+besonderes Ereignis (wenn Abklärungsbedarf)
+
+– Influenza A(H1N1) 2009b
+
+– Influenza A(H1N1) 2009-Virusb
 
 – Influenza A HxNy (neuer Subtyp)
 
@@ -804,27 +860,27 @@ Respiratorisches Syndrom)
 
 – Francisella tularensis
 
+7
+
+Fassung gemäss Ziff. I der V des EDI vom 18. Juni 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2809).
+
+11
+
+818.141.11
+
+Krankheitsbekämpfung
+
+Nach Arzt-Erstmeldung
+
+Nach Labormeldung
+
 – Virale hämorrhagische
 Fieber/Gelbfieber
 
 – Hämorrhagische Fieberviren/Gelbfiebervirus
 – Verotoxin-pos. EHEC
 – Vibrio cholerae
-
-7
-
-10
-
-Fassung gemäss Ziff. I der V des EDI vom 28. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5807).
-
-818.141.11
-
-Arzt- und Labormeldungen
-
-Nach Arzt-Erstmeldung
-
-Nach Labormeldung
 
 Innerhalb einer Woche melden
 – HI-Virus/Aids (nach positivem HIVTest und/oder erster Aids-definierender
@@ -857,14 +913,10 @@ auf Tetanus
 – Zeckenenzephalitisvirus
 
 a
-
-Im Fall von HIV schicken die Bestätigungslaboratorien das Ergänzungsformular
-an die auftraggebende Ärztin oder den auftraggebenden Arzt .
-
-11
-
-818.141.11
+b
 
 12
 
-Krankheitsbekämpfung
+Im Fall von HIV schicken die Bestätigungslaboratorien das Ergänzungsformular
+an die auftraggebende Ärztin oder den auftraggebenden Arzt.
+erstmals im April 2009 aufgetretene Influenza A(H1N1)
