@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.830"
 title: "Verordnung betreffend Wassertarife"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/15940/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/15942/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3722"
 format: "pdf"
 ---
@@ -33,8 +33,8 @@ Wasserpreis
 Der Wasserpreis besteht aus einem Einheitspreis pro bezogenen
 Kubikmeter Wasser und einem Grundpreis, der von der Nenngrösse des Wasserzählers bestimmt wird.
 
-1.2.1. Einheitspreis . . . . . . . . . . . . . . . . . . . . . . CHF 1.40/m3
-1.2.2. Grundpreis . . . . . . . . . . . . . . . . . . . . . . . . CHF 40.–/(m3/h)/Jahr
+1.2.1. Einheitspreis . . . . . . . . . . . . . . . . . . . . . . CHF 1.46/m3
+1.2.2. Grundpreis . . . . . . . . . . . . . . . . . . . . . . . . CHF 60.–/(m3/h)/Jahr
 Für Einfamilienhäuser mit bis zu fünf Räumen mit Wasseranschluss wird eine Zählerleistung von 3 m3/h verrechnet.
 1.3.
 
@@ -49,10 +49,12 @@ monatlich erfolgen.
 2)
 
 SG 772.300.
-§§ 1 und 2 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 1. 1. 2007).
-
+§ 1: Ziff. 1.1., 1.2., 1.3.1. und 1.3.2. in der Fassung des RRB vom 5. 12. 2006
+(wirksam seit 1. 1. 2007); Ziff. 1.2.1. und 1.2.2. in der Fassung des RRB vom
+23. 6. 2009 (wirksam seit 1. 7. 2009).
 1
-1. 1. 2007 75
+
+1. 7. 2009 82
 
 772.830
 
@@ -69,15 +71,15 @@ Wasserversorgung, die Wasser für besondere Zwecke einsetzen.
 
 Temporäre Wasserabgabe
 
-2.2.1. Einheitspreis . . . . . . . . . . . . . . . . . . . . . . CHF 1.40/m3
+2.2.1. Einheitspreis . . . . . . . . . . . . . . . . . . . . . . CHF 1.46/m3
 2.2.2. Grundpreis: Zählermiete . . . . . . . . . . . . CHF 1.25/Zähler/Tag
 Fixkostenanteil (pro Ausleihung oder Jahr) . . . . . . . CHF 150.–
 2.3.
 
 Wasserabgabe für Kleingärten
 
-2.3.1. Einheitspreis . . . . . . . . . . . . . . . . . . . . . . CHF 1.40/m3
-2.3.2. Grundpreis . . . . . . . . . . . . . . . . . . . . . . . . CHF 100.–/Jahr
+2.3.1. Einheitspreis . . . . . . . . . . . . . . . . . . . . . . CHF 1.46/m3
+2.3.2. Grundpreis . . . . . . . . . . . . . . . . . . . . . . . . CHF 150.–/Jahr
 (Die Entleerung der Leitung zum Schutz
 des Zählers vor dem Einfrieren hat die
 Benützerin oder der Benützer vorzunehmen.)
@@ -88,34 +90,37 @@ Sprinkleranlagen
 2.4.1. Einheitspreis . . . . . . . . . . . . . . . . . . . . . . CHF –.–
 (Zur Brandverhütung und -bekämpfung
 verwendetes Wasser wird nicht verrechnet.)
-2.4.2. Grundpreis . . . . . . . . . . . . . . . . . . . . . . . . CHF 50.–/(m3/h)/Jahr
+2.4.2. Grundpreis . . . . . . . . . . . . . . . . . . . . . . . . CHF 65.–/(m3/h)/Jahr
 (Nach Anschlussleistung der Anlage)
 2.5.
 
 Klima- und Kühlanlagen
 
-2.5.1. Einheitspreis . . . . . . . . . . . . . . . . . . . . . . CHF 1.40/m3
-2.5.2. Grundpreis . . . . . . . . . . . . . . . . . . . . . . . . CHF 40.–/(m3/h)/Jahr
+2.5.1. Einheitspreis . . . . . . . . . . . . . . . . . . . . . . CHF 1.46/m3
+2.5.2. Grundpreis . . . . . . . . . . . . . . . . . . . . . . . . CHF 60.–/(m3/h)/Jahr
 (Nach Anschlussleistung der Anlage,
 Minimalpreis . . . . . . . . . . . . . . . . . . . . . . CHF 600.– pro Anlage)
-2.6.
-
-Rohwasserabgabe
-
-2.6.1. Einheitspreis . . . . . . . . . . . . . . . . . . . . . . CHF –.55/m3
-2.6.2. Grundpreis . . . . . . . . . . . . . . . . . . . . . . . . CHF 40.–/(m3/h)/Jahr
 
 3)
 
 2
 
-§ 2: Siehe Fussnote 2.
+§ 2: Ziff. 2.1., 2.2.2., 2.4.1., 2.7.1., 2.7.3. und 2.7.4. in der Fassung des RRB vom
+5. 12. 2006 (wirksam seit 1. 1. 2007); Ziff. 2.2.1., 2.3.1., 2.3.2., 2.4.2., 2.5.1., 2.5.2.,
+2.6.1., 2.6.2. und 2.7.2. in der Fassung des RRB vom 23. 6. 2009 (wirksam seit
+1. 7. 2009).
 
 Wassertarife: V
 
-2.7.
+2.6.
 
 772.830
+
+Rohwasserabgabe
+
+2.6.1. Einheitspreis . . . . . . . . . . . . . . . . . . . . . . CHF –.60/m3
+2.6.2. Grundpreis . . . . . . . . . . . . . . . . . . . . . . . . CHF 60.–/(m3/h)/Jahr
+2.7.
 
 Brauchwasserabgabe
 
@@ -123,7 +128,7 @@ Brauchwasserabgabe
 50'000 m3 . . . . . . . . . . . . . . . . . . . . . . . . . CHF 50'000.–/Jahr
 Einheitspreis: ab 50'000 bis 100'000 m3 . CHF 1.00/ m3
 ab 100'000 m3 . . . . . . . . . gemäss Spezialvertrag
-2.7.2. Grundpreis . . . . . . . . . . . . . . . . . . . . . . . . CHF 40.–/(m3/h)/Jahr
+2.7.2. Grundpreis . . . . . . . . . . . . . . . . . . . . . . . . CHF 60.–/(m3/h)/Jahr
 2.7.3. Bedingungen für die Brauchwasser-Lieferung:
 – Mindestbezug von 50'000 m3/Jahr
 – Separates Brauchwassernetz mit Brauchwasserzählern in den
@@ -152,18 +157,15 @@ Industriellen Werke Basel zuständige Departement.
 4)
 
 § 3 in der Fassung des RRB vom 21. 11. 2006 (wirksam seit 26. 11. 2006).
-
 3
-1. 1. 2007 75
+
+1. 7. 2009 82
 
 772.830
 
 Energie- und Wasserversorgung
 
-§ 4.
-
-Spezielle Bestimmungen
-
+§ 4.5) Spezielle Bestimmungen
 4.1.
 
 Wasserverbrauch für öffentliche Zwecke
@@ -172,7 +174,7 @@ Wasserverbrauch für öffentliche Zwecke
 Schwemmen der Strassen und das Begiessen oder Spülen anderer
 öffentlicher Anlagen werden dem jeweiligen Gemeinwesen nach
 § 43 des IWB-Gesetzes in Rechnung gestellt.
-4.1.2. Dieser Wasserverbrauch ist den IWB mit 40% des Einheitspreises nach § 1 zu vergüten.
+4.1.2. Dieser Wasserverbrauch ist den IWB mit 75% des Einheitspreises nach § 1 zu vergüten.
 4.2.
 
 Brunnbriefe
@@ -184,7 +186,7 @@ der Abonnent sich bereit erklärt, auf seine Kosten einen Wasserzähler einzubau
 4.2.2. Neben dem Grundpreis nach § 1 ist in diesem Fall für jeden über
 800 m3 (½ Helbling) pro Jahr hinaus bezogenen m3 der Einheitspreis nach § 1 zu bezahlen.
 
-§ 5.5) Allgemeine Bestimmungen
+§ 5.6) Allgemeine Bestimmungen
 5.1.
 
 Ablesung und Verrechnung
@@ -198,9 +200,11 @@ vom 18. März 1986. Sie ist zu publizieren. Die neuen Tarife sind, beginnend mit
 Dezember 1990 folgt, anzuwenden.
 
 5)
+6)
 
 4
 
+§ 4 Ziff. 4.1.2. in der Fassung des RRB vom 23. 6. 2009 (wirksam seit 1. 7. 2009).
 § 5 Ziff. 5.1.3 beigefügt durch RRB vom 29. 11. 1994 (wirksam seit 1. 1. 1995);
 Abschn. II dieses RRB enthält folgende Übergangsbestimmung: Die Einheitspreise und die Mehrwertsteuer für Abrechnungsperioden, die früher begonnen
 haben, werden ermittelt, indem ein gleichmässiger Verbrauch vorausgesetzt
