@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/125838/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/125849/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 
 Ordonnance
 sur le personnel (OPers)
-Le Conseil-exécutif du canton de Berne, []vu l’article 109, alinéa 1 de la loi du 16 septembre 2004 sur le
+Le Conseil-exécutif du canton de Berne, []vu l'article 109, alinéa 1 de la loi du 16 septembre 2004 sur le
 personnel (LPers) [RSB 153.01],
 sur proposition de la Direction des finances,
 arrête:
@@ -320,7 +320,7 @@ L’Université, la Haute école spécialisée bernoise et la Haute école péda
 devoir d’information.
 Art. 19 à 21
 ... [Abrogés le 15. 10. 2008]
-3.3 Rapports de travail des membres d’autorité à titre principal et des ecclésiastiques
+3.3 Rapports de travail des membres d'autorité à titre principal et des ecclésiastiques
 Art. 22
 Principe
 1 Les rapports de travail des membres d’autorité à titre principal et des ecclésiastiques sont établis par
@@ -411,7 +411,7 @@ avant la fin de la période de libération de ses fonctions.
 
 des fonctions sont pris en compte. L’autorité d'engagement [Teneur du 15. 10. 2008] peut
 exceptionnellement renoncer à les imputer.
-3.6 Résiliation des rapports de travail d’un commun accord [Introduit le 15. 10. 2008]
+3.6 Résiliation des rapports de travail d'un commun accord [Introduit le 15. 10. 2008]
 Art. 30a [Introduit le 15. 10. 2008]
 1 L’autorité d’engagement peut résilier les rapports de travail d’un commun accord avec la personne
 
@@ -517,7 +517,7 @@ Application de la réglementation relative aux traitements du corps enseignant
 Le Conseil-exécutif peut déclarer applicables à certaines fonctions les dispositions relatives aux
 traitements du corps enseignant. Il réglemente à cet égard les autres conditions d’engagement telles que
 le droit aux vacances, les cotisations à la caisse de pension et les délais de résiliation.
-4.2 Fixation du traitement à l’entrée en fonction
+4.2 Fixation du traitement à l'entrée en fonction
 Art. 38
 Compétence
 1 Les Directions, la Chancellerie d’Etat ou les unités administratives par elles habilitées fixent le traitement
@@ -713,8 +713,8 @@ directeur ou directrice académique de l'Université,
 
 e
 
-membres du corps enseignant de l’Université, ainsi que de la Haute école spécialisée bernoise et
-de la Haute Ecole pédagogique,
+membres du corps enseignant de l’Université, de la Haute école spécialisée bernoise, de la
+Haute école pédagogique et des Ecoles techniques ES Bois Bienne, [Teneur du 8. 4. 2009]
 
 f
 
@@ -824,7 +824,7 @@ l’article 39, alinéa 2. [Teneur du 13. 9. 2006]
 
 exceptionnelle à un agent ou une agente, d’entente avec l’Office du personnel, lorsque des circonstances
 particulières le justifient.
-4.5 Versement du traitement en cas de maladie ou d’accident
+4.5 Versement du traitement en cas de maladie ou d'accident
 Art. 52
 Membres d’autorités et employés [Teneur du 13. 9. 2006]
 1 En cas d’empêchement de travailler pour cause de maladie ou d’accident des membres d’autorités et
@@ -1210,7 +1210,7 @@ e
 valoir ce droit pour le même enfant sont régies par les dispositions de deux cantons différents, la seconde
 a droit au versement de la différence lorsque le taux minimal légal est plus élevé dans son canton que
 dans l’autre.
-5.1.1a Allocations d’entretien [Introduit le 15. 10. 2008]
+5.1.1a Allocations d'entretien [Introduit le 15. 10. 2008]
 Art. 79a [Introduit le 15. 10. 2008]
 1 L’allocation d’entretien s’élève aux montants annuels suivants:
 
@@ -1295,7 +1295,7 @@ Art. 82
 Suppression de l’allocation
 L’allocation est totalement ou partiellement supprimée lorsque les conditions de son attribution ont disparu
 en totalité ou en partie.
-5.1.3 Allocation liée au marché de l’emploi
+5.1.3 Allocation liée au marché de l'emploi
 Art. 83
 Compétence; conditions
 1 Les Directions et la Chancellerie d'Etat peuvent soumettre au Conseil-exécutif une proposition motivée
@@ -1385,7 +1385,7 @@ de répartition se fonde sur leurs budgets de personnel respectifs.
 3 Les primes sont versées par l’Office du personnel conformément à l’annonce des Directions et de la
 
 Chancellerie d'Etat.
-5.2.2 Prime d’innovation
+5.2.2 Prime d'innovation
 Art. 89
 Principe
 1 Les agents et agentes sont invités à proposer des améliorations de l’administration ou du service au
@@ -2198,7 +2198,7 @@ Art. 160e [Introduit le 13. 9. 2006]
 Assurance
 L’utilisation du CET ne modifie en rien les conditions d’assurance.
 7. Promotion des agents et des agentes
-7.1 Entretien d’évaluation périodique
+7.1 Entretien d'évaluation périodique
 Art. 161
 Principe
 1 Les supérieurs et supérieures hiérarchiques dressent chaque année un bilan avec leur collaborateurs et
@@ -2454,7 +2454,7 @@ professionnelles déterminées, des réglementations dérogatoires quant aux com
 
 d’autorisation et de remboursement.
 8. Autres aspects des rapports de travail
-8.1 Couverture d’assurance
+8.1 Couverture d'assurance
 8.1.1 Assurance-accidents
 Art. 184
 Principe
@@ -2579,8 +2579,8 @@ les occupants et occupantes du logement de service en sont informés trois mois 
 3 L’ajustement éventuel des mensualités en vertu de l’alinéa 2 prend effet à l’avenir. Il n’entraîne ni
 
 remboursement ni paiement d’arriérés.
-9. Commission d’évaluation et commissions des divisions administratives [Teneur du 15. 10. 2008]
-9.1 Commission d’évaluation [Teneur du 15. 10. 2008]
+9. Commission d'évaluation et commissions des divisions administratives [Teneur du 15. 10. 2008]
+9.1 Commission d'évaluation [Teneur du 15. 10. 2008]
 Art. 195 [Teneur du 15. 10. 2008]
 Constitution [Teneur du 15. 10. 2008]
 La commission d’évaluation se compose de représentants et de représentantes des Directions et de la
@@ -2633,7 +2633,7 @@ Art. 198
 
 des membres et la composition des commissions des divisions administratives.
 10. Activités extérieures au service
-10.1 Exercice d’une charge publique
+10.1 Exercice d'une charge publique
 Art. 199
 
 Définition
@@ -2953,11 +2953,12 @@ directeur/trice V
 2 Les fonctions de la formation du corps enseignant selon l'alinéa 1 sont supprimées au 31 août 2005.
 
 Art. 224
-Modification d’actes législatifs
+Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
-1. Ordonnance du 27 mai 1998 sur l’Université (OUni): [RSB 436.111.1]
-2. Ordonnance du 22 mars 2000 sur les conditions d’engagement des médecins d’hôpitaux: [RSB
-811.123]
+1. Ordonnance du 27 mai 1998 sur l'Université (OUni): [RSB 436.111.1]
+2. Ordonnance du 22 mars 2000 sur les conditions d'engagement des médecins d'hôpitaux:
+[Abrogée par O du 27. 1. 2010 sur les rapports de travail des médecins-assistants et médecinsassistantes ainsi que des chefs et cheffes de clinique dans les institutions psychiatriques cantonales
+(OTACP); RSB 811.123]
 
 Art. 225
 Abrogation d’actes législatifs
@@ -2973,12 +2974,12 @@ Berne, le 18 mai 2005
 Au nom du Conseil-exécutif,
 la présidente: Egger-Jenzer
 le chancelier: Nuspliger
-Annexe I [Teneur du 15. 10. 2008]
 
+Annexe I [Teneur du 15. 10. 2008]
 Classement des postes dans les classes de traitement
-Les fonctions repérées par * sont suivies par la commission d’évaluation conformément à l’article 34a.
+Les fonctions repérées par * sont suivies par la commission d'évaluation conformément à l'article 34a.
 CT Intitulé du poste
-30 Directeur/trice d’institut de formation du corps enseignant I
+30 Directeur/trice d'institut de formation du corps enseignant I
 30 Directeur/trice des Services psychiatriques universitaires
 30 Secrétaire général(e)
 30 Professeur(e) ordinaire
@@ -2988,15 +2989,15 @@ CT Intitulé du poste
 29 Directeur(trice) des Services psychiatriques du Jura bernois-Bienne-Seelandl
 29 Recteur/trice de la Haute école spécialisée bernoise (HESB)
 29 Recteur/trice de la Haute Ecole Pédagogique (HEP)
-29 Directeur administratif/directrice administrative de l’Université
+29 Directeur administratif/directrice administrative de l'Université
 29 Vice-directeur de clinique I
-29 Chef(fe) de l’Office de l’économie bernoise
-29 Chef(fe) de l’Office de la privation de liberté et des mesures d’encadrement
-29 Chef(fe) de l’Office des immeubles et des constructions
-29 Chef(fe) de l’Office du médecin cantonal
-29 Chef(fe) de l’Office du personnel
-29 Chef(fe) de l’Intendance des impôts
-29 Chef(fe) de l’Office des ponts et chaussées
+29 Chef(fe) de l'Office de l'économie bernoise
+29 Chef(fe) de l'Office de la privation de liberté et des mesures d'encadrement
+29 Chef(fe) de l'Office des immeubles et des constructions
+29 Chef(fe) de l'Office du médecin cantonal
+29 Chef(fe) de l'Office du personnel
+29 Chef(fe) de l'Intendance des impôts
+29 Chef(fe) de l'Office des ponts et chaussées
 28 Médecin-chef(fe)
 28 Procureur(e) général(e) suppléant(e)
 28 Chef(fe) de service juridique de Direction Ia
@@ -3005,73 +3006,73 @@ CT Intitulé du poste
 28 Secrétaire général(e) suppléant(e) I
 28 Vice-directeur/trice de clinique II
 28 Vice chancelier/chancelière
-28 Chef(fe) de l’Office de gestion et de surveillance
-28 Chef(fe) de l’Office de la sécurité civile, du sport et des affaires militaires
-28 Chef(fe) de l’Office des affaires communales et de l’aménagement du territoire
-28 Chef(fe) de l’Office d’informatique et d’organisation
-28 Chef(fe) de l’Office de l’enseignement supérieur
-28 Chef(fe) de l’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation
-28 Chef(fe) de l’Office de l’agriculture et de la nature
-28 Chef(fe) de l’Office de la population et des migrations
-28 Chef(fe) de l’Office des transports publics
-28 Chef(fe) de l’Office des assurances sociales et de la surveillance des fondations
-28 Chef(fe) de l’Office des forêts
-28 Chef(fe) de l’Administration des finances
+28 Chef(fe) de l'Office de gestion et de surveillance
+28 Chef(fe) de l'Office de la sécurité civile, du sport et des affaires militaires
+28 Chef(fe) de l'Office des affaires communales et de l'aménagement du territoire
+28 Chef(fe) de l'Office d'informatique et d'organisation
+28 Chef(fe) de l'Office de l'enseignement supérieur
+28 Chef(fe) de l'Office de l'enseignement préscolaire et obligatoire, du conseil et de l'orientation
+28 Chef(fe) de l'Office de l'agriculture et de la nature
+28 Chef(fe) de l'Office de la population et des migrations
+28 Chef(fe) de l'Office des transports publics
+28 Chef(fe) de l'Office des assurances sociales et de la surveillance des fondations
+28 Chef(fe) de l'Office des forêts
 
-28 Chef(fe) de l’Office des mineurs du canton de Berne
+28 Chef(fe) de l'Administration des finances
+28 Chef(fe) de l'Office des mineurs du canton de Berne
 28 Chef(fe) du Laboratoire cantonal
-28 Chef(fe) de l’Office du pharmacien cantonal
-28 Chef(fe) de l’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle
-28 Chef(fe) de l’Office des affaires sociales
-28 Chef(fe) de l’Office des hôpitaux
-28 Chef(fe) de l’Office de la circulation routière et de la navigation
-28 Chef(fe) de l’Office des eaux et des déchets [Teneur du 29. 10. 2008]
+28 Chef(fe) de l'Office du pharmacien cantonal
+28 Chef(fe) de l'Office de l'enseignement secondaire du 2e degré et de la formation professionnelle
+28 Chef(fe) de l'Office des affaires sociales
+28 Chef(fe) de l'Office des hôpitaux
+28 Chef(fe) de l'Office de la circulation routière et de la navigation
+28 Chef(fe) de l'Office des eaux et des déchets [Teneur du 29. 10. 2008]
 28 Chef(fe) de projet l *
 27 Chef(fe) de division de clinique
 27 Chef(fe) de projet Il *
 27 Chef(fe) de section Ia
 27 Chef(fe) de section Ia Police
-27 Directeur/trice académique de l’Université
+27 Directeur/trice académique de l'Université
 27 Responsable de département HESB
-27 Directeur/trice d’établissement I
-27 Directeur/trice d’institut de formation du corps enseignant II
+27 Directeur/trice d'établissement I
+27 Directeur/trice d'institut de formation du corps enseignant II
 27 Président(e) du tribunal
-27 Directeur/trice d’institut I HEP
+27 Directeur/trice d'institut I HEP
 27 Chef(fe) de service juridique de Direction I
 27 Chef(fe) des ressources de Direction II
 27 Procureur(e)
 27 Préfet(e)
 27 Archiviste cantonal(e)
 27 Secrétaire général(e) suppléant(e) II
-27 Juge d’instruction
+27 Juge d'instruction
 27 Professeur(e) extraordinaire
-27 Chef(fe) de l’Office des personnes âgées et handicapées
-27 Chef(fe) de l’Office de la communication [Teneur du 2. 7. 2008]
-27 Chef(fe) de l’Office de la culture
-27 Chef(fe) de l’Office des services centralisés de la Direction de l’instruction publique
-27 Chef(fe) de l’Office de la coordination environnementale et de l'énergie [Teneur du 26. 10. 2005]
+27 Chef(fe) de l'Office des personnes âgées et handicapées
+27 Chef(fe) de l'Office de la communication [Teneur du 2. 7. 2008]
+27 Chef(fe) de l'Office de la culture
+27 Chef(fe) de l'Office des services centralisés de la Direction de l'instruction publique
+27 Chef(fe) de l'Office de la coordination environnementale et de l'énergie [Teneur du 26. 10. 2005]
 27 Secrétaire du parlement
-27 Chef(fe) de l’Office de l’information géographique
+27 Chef(fe) de l'Office de l'information géographique
 27 Chargé-e de communication du Conseil-exécutif [Introduit le 16. 5. 2007]
 27 Planificateur/trice des finances
 26 Chef(fe) de projet IlI *
 26 Chef(fe) de section I
 26 Chef(fe) de section I Police
 26 Délégué(e) aux affaires ecclésiastiques
-26 Directeur/trice d’établissement II
+26 Directeur/trice d'établissement II
 
-26 Directeur/trice d’institut II HEP
+26 Directeur/trice d'institut II HEP
 26 Médecin principal(e)
 26 Chef(fe) de service juridique de Direction II
 26 Greffier/greffière de la Cour suprême/du Tribunal administratif
-26 Directeur/trice de l’Ecole cantonale de logopédie
+26 Directeur/trice de l'Ecole cantonale de logopédie
 26 Spécialiste la *
 26 Chef(fe) des finances la
 25 Chef(fe) de projet IV *
 25 Chef(fe) de projet de construction l *
 25 Chef(fe) de section II
 25 Chef(fe) de section II Police
-25 Directeur/trice d’établissement III
+25 Directeur/trice d'établissement III
 25 Directeur/trice d'institut de formation du corps enseignant III
 25 Enseignant(e) I
 25 Responsable de secteur spécialisé d'un Inforama I
@@ -3082,7 +3083,7 @@ CT Intitulé du poste
 25 Médecin hospitalier principal(e) ou spécialisé(e)
 25 Inspecteur/trice de la protection de la nature
 25 Chef(fe) de clinique I
-25 Chef(fe) d’office régional des poursuites et des faillites I
+25 Chef(fe) d'office régional des poursuites et des faillites I
 25 Directeur/trice de foyer scolaire
 25 Spécialiste l *
 25 Chef(fe) des finances l
@@ -3102,32 +3103,32 @@ CT Intitulé du poste
 24 Inspecteur/trice scolaire
 24 Médecin hospitalier
 
-24 Chef(fe) du Bureau cantonal de l’égalité entre la femme et l’homme
-24 Chef(fe) d’office régional des poursuites et faillites II
+24 Chef(fe) du Bureau cantonal de l'égalité entre la femme et l'homme
+24 Chef(fe) d'office régional des poursuites et faillites II
 24 Spécialiste ll *
 24 Personne déléguée à la protection de l'enfant [Introduit le 24. 5. 2006]
 24 Chef(fe) des finances ll
 24 Chef(fe) des ressources humaines ll
-24 Chef(fe) de centre d’expertises et d’examens l
+24 Chef(fe) de centre d'expertises et d'examens l
 24 Enseignant(e) ll
 24 Réviseur/réviseuse en chef
-23 Chef(fe) de division / enseignant(e) spécialisé(e) de l’Ecole d'horticulture d'Oeschberg I
+23 Chef(fe) de division / enseignant(e) spécialisé(e) de l'Ecole d'horticulture d'Oeschberg I
 23 Chef(fe) de projet VI *
 23 Chef(fe) de section IV
 23 Chef(fe) de section IV Police
 23 Chef(fe) de section IV de la Brigade spéciale, Police
 23 Architecte I/Ingénieur(e) I
-23 Responsable de secteur d’établissement I
+23 Responsable de secteur d'établissement I
 23 Responsable de secteur de la pêche I
-23 Responsable de secteur de l’économie forestière
+23 Responsable de secteur de l'économie forestière
 23 Responsable de secteur de la chasse
 23 Responsable de secteur de la protection de la nature I
 23 Préposé(e) aux poursuites et faillites I
-23 Directeur/trice d’institut de formation du corps enseignant V
-23 Responsable de secteur spécialisé d’un Inforama III
+23 Directeur/trice d'institut de formation du corps enseignant V
+23 Responsable de secteur spécialisé d'un Inforama III
 23 Greffier/greffière
 23 Greffier/greffière du tribunal des mineurs
-23 Conservateur/trice du registre foncier d’arrondissement II
+23 Conservateur/trice du registre foncier d'arrondissement II
 23 Psychologue-chef(fe) II
 23 Educateur/trice spécialisé(e) en chef I
 23 Directeur/trice des soins infirmiers II
@@ -3136,40 +3137,40 @@ CT Intitulé du poste
 23 Praticien formateur/praticienne formatrice avec mandat élargi I HEP
 23 Expert(e) fiscal(e) en chef
 23 Expert(e) fiscal(e) I
-23 Chef(fe) d’une équipe d’expert(e)s fiscaux
+23 Chef(fe) d'une équipe d'expert(e)s fiscaux
 23 Suppléant(e) du/de la chef(fe) de clinique
-23 Directeur/trice de l’Ecole préparant aux soins infirmiers en psychiatrie
-23 Chef(fe) de Caisse de l’Etat I
+23 Directeur/trice de l'Ecole préparant aux soins infirmiers en psychiatrie
+23 Chef(fe) de Caisse de l'Etat I
 23 Collaborateur/trice scientifique I
 23 Chef(fe) des finances lll
 23 Chef(fe) des ressources humaines lll
-
 23 Informaticien(ne) I
-23 Chef(fe) de centre d’expertises et d’examens ll
+
+23 Chef(fe) de centre d'expertises et d'examens ll
 23 Enseignant(e) llI
 23 Pasteur(e) de région
-22 Chef(fe) de division/enseignant(e) spécialisé(e) de l’Ecole d’horticulture d’Oeschberg II
+22 Chef(fe) de division/enseignant(e) spécialisé(e) de l'Ecole d'horticulture d'Oeschberg II
 22 Chef(fe) de projet VIl *
 22 Chef(fe) de section V
 22 Chef(fe) de section V Police
 22 Architecte II / Ingénieur(e) II
-22 Responsable de secteur d’établissement II
+22 Responsable de secteur d'établissement II
 22 Responsable de secteur de la pêche II
 22 Responsable de secteur de la protection de la nature II
 22 Préposé(e) aux poursuites et faillites II
-22 Responsable de secteur spécialisé d’un Inforama IV
-22 Chef(fe) d’une équipe d’expert(e)s fiscaux spécialisés
+22 Responsable de secteur spécialisé d'un Inforama IV
+22 Chef(fe) d'une équipe d'expert(e)s fiscaux spécialisés
 22 Enseignant(e)/ Conseiller/ère en agriculture I
-22 Chef(fe) de l’économie de la pêche
-22 Directeur/trice d’école d’enseignement ménager I
+22 Chef(fe) de l'économie de la pêche
+22 Directeur/trice d'école d'enseignement ménager I
 22 Maître-assistant(e)
 22 Praticien formateur/praticienne formatrice avec mandat élargi II HEP
 22 Psychologue I
-22 Médecin chef(fe) d’unité de soins
+22 Médecin chef(fe) d'unité de soins
 22 Expert(e) fiscal(e) II
 22 Inspecteur/trice des routes
-22 Administrateur/trice d’école I
-22 Chef(fe) de Caisse de l’Etat II
+22 Administrateur/trice d'école I
+22 Chef(fe) de Caisse de l'Etat II
 22 Collaborateur/trice scientifique II
 22 Chef(fe) des finances lV
 22 Responsable du controlling l
@@ -3183,23 +3184,23 @@ CT Intitulé du poste
 21 Chef(fe) de section VI Police
 21 Architecte IIa / Ingénieur(e) IIa
 21 Médecin-assistant(e) I
-21 Responsable de secteur d’établissement III
+21 Responsable de secteur d'établissement III
 21 Préposé(e) aux poursuites et faillites III
 21 Chef(fe) de service I de la Police de sûreté
-
 21 Chef(fe) de service I de la Police territoriale/Police mobile
+
 21 Chef(fe) de service Ia
 21 Expert(e) fiscal(e) spécialisé(e) I
 21 Enseignant(e)/Conseiller/ère en agriculture II
 21 Inspecteur/trice des denrées alimentaires
-21 Directeur/trice d’école d’enseignement ménager II
-21 Chef(fe) d’hôtellerie I
+21 Directeur/trice d'école d'enseignement ménager II
+21 Chef(fe) d'hôtellerie I
 21 Chef(fe) du Service central de terminologie
 21 Chef(fe) du Service central de traduction
 21 Desservant(e) I
 21 Psychologue II
 21 Suppléant(e) du directeur/de la directrice des soins infirmiers
-21 Chef(fe) de Caisse d’Etat III
+21 Chef(fe) de Caisse d'Etat III
 21 Directeur/trice de bibliothèque
 21 Collaborateur/trice scientifique III
 21 Chef(fe) des finances V
@@ -3215,33 +3216,33 @@ CT Intitulé du poste
 20 Assistant(e) I
 20 Médecin-assistant(e) II
 20 Enseignant(e) dans une école professionnelle du domaine sanitaire I
-20 Chef(fe) d'exploitation agricole / enseignant(e) spécialisé(e) de l’Ecole d'horticulture d'Oeschberg
+20 Chef(fe) d'exploitation agricole / enseignant(e) spécialisé(e) de l'Ecole d'horticulture d'Oeschberg
 I
-20 Chef(fe) de l’administration, Police
+20 Chef(fe) de l'administration, Police
 20 Chef(fe) de service Formation et perfectionnement, Police
 20 Chef(fe) de service I
-20 Chef(fe) de service I d’établissement
+20 Chef(fe) de service I d'établissement
 20 Chef(fe) de service II de la Police de sûreté
 20 Chef(fe) de service II de la Police territoriale/Police mobile
-20 Chef(fe) de service de la Centrale d’engagement régionale, Police
+20 Chef(fe) de service de la Centrale d'engagement régionale, Police
 20 Chef(fe) de service de la Brigade des accidents, Police
 20 Psychologue diplômé(e) I
 20 Expert(e) fiscal(e) spécialisé(e) II
 20 Auxiliaire ecclésiastique I
 20 Collaborateur/trice spécialisé(e) supérieur(e) I
-
 20 Enseignant(e)/Conseiller/ère en agriculture III
+
 20 Educateur/trice spécialisé(e) en chef II
-20 Directeur/trice d’ateliers protégés I
-20 Directeur/trice d’école d’enseignement ménager III
+20 Directeur/trice d'ateliers protégés I
+20 Directeur/trice d'école d'enseignement ménager III
 20 Infirmier/ère chef(fe) de service
 20 Desservant(e) II
 20 Psychologue III
-20 Urbaniste d’arrondissement
+20 Urbaniste d'arrondissement
 20 Assistant(e) social(e) Ia
 20 Assistant(e) social(e)-thérapeute
 20 Traducteur/trice-terminologue I
-20 Administrateur/trice d’école II
+20 Administrateur/trice d'école II
 20 Collaborateur/trice scientifique IV HESB
 20 Chef(fe) de la comptabilité l
 20 Spécialiste des finances et de la comptabilité l
@@ -3251,11 +3252,11 @@ I
 19 Assistant(e) II
 19 Médecin-assistant(e) III
 19 Enseignant(e) dans une école professionnelle du domaine sanitaire II
-19 Chef(fe) d'exploitation agricole / enseignant(e) spécialisé(e) de l’Ecole d'horticulture d'Oeschberg
+19 Chef(fe) d'exploitation agricole / enseignant(e) spécialisé(e) de l'Ecole d'horticulture d'Oeschberg
 II
 19 Bibliothécaire spécialiste
 19 Chef(fe) de service II
-19 Chef(fe) de service d’établissement II
+19 Chef(fe) de service d'établissement II
 19 Chef(fe) de service III de la Police territoriale/Police mobile
 19 Psychologue diplômé(e) II
 19 Secrétaire de tribunal I
@@ -3272,8 +3273,8 @@ II
 19 Inspecteur/trice des routes suppléant(e) I
 19 Suppléant(e) de l'infirmier/ère chef(fe) de service
 19 Inspecteur/trice technique I
-
 19 Terminologue-traducteur/trice
+
 19 Traducteur/trice-terminologue II
 19 Administrateur/trice d'école III
 19 Collaborateur/trice scientifique V HESB
@@ -3281,7 +3282,7 @@ II
 19 Spécialiste des finances et de la comptabilité ll
 19 Chef(fe) du service du personnel lll
 19 Informaticien(ne) V
-19 Responsable de secteur de centre d’expertises et d’examens
+19 Responsable de secteur de centre d'expertises et d'examens
 18 Assistant/assistante I HESB
 18 Assistant(e) III
 18 Enseignant(e) dans une école professionnelle du domaine sanitaire III
@@ -3291,7 +3292,7 @@ II
 18 Chef(fe) de service Technique, Police
 18 Chef(fe) de service Circulation, Police
 18 Psychologue diplômé(e) III
-18 Enseignant(e) spécialisé(e) de l’Ecole d'horticulture d'Oeschberg I
+18 Enseignant(e) spécialisé(e) de l'Ecole d'horticulture d'Oeschberg I
 18 Thérapeute de famille
 18 Forestier/ère I
 18 Chef(fe) de groupe de la Brigade des accidents, Police
@@ -3315,14 +3316,14 @@ II
 18 Educateur/trice spécialisé(e) II
 18 Infirmier/ère chef(fe) d'unité de soins
 18 Inspecteur/trice des routes suppléant(e) II
-
 18 Chef(fe) d'atelier I
+
 18 Spécialiste des finances et de la comptabilité lll
 18 Spécialiste du personnel l
 18 Informaticien(ne) VI
 18 Expert(e) de la circulation l
 18 Médecin-assistant(e) lV
-18 Officier/officière de l’état civil I
+18 Officier/officière de l'état civil I
 17 Chef(fe) d'atelier
 17 Chef(fe) d'exploitation agricole II
 17 Chef(fe) de service IV
@@ -3358,8 +3359,8 @@ d'opération, etc.
 17 Inspecteur/trice des routes suppléant(e) III
 17 Suppléant(e) de l'infirmier/ère chef(fe) d'unité de soins
 17 Technicien(ne) I
-
 17 Inspecteur/trice technique II
+
 17 Chef(fe) d'atelier II
 17 Garde-faune I
 17 Comptable l
@@ -3373,7 +3374,7 @@ d'opération, etc.
 16 Chef(fe) de service V
 16 Infirmier/ère DN II, chef(fe) d'équipe
 16 Ergothérapeute II
-16 Enseignant(e) spécialisé(e) de l’Ecole d'horticulture d'Oeschberg II
+16 Enseignant(e) spécialisé(e) de l'Ecole d'horticulture d'Oeschberg II
 16 Surveillant(e) de la pêche II
 16 Secrétaire de tribunal II
 16 Chef(fe) de groupe de la Police territoriale/Police mobile
@@ -3398,14 +3399,14 @@ d'opération, etc.
 16 Cantonnier/ère chef(fe) de groupe
 16 Collaborateur/trice spécialisé(e) technique Ia
 16 Préparateur/trice
-16 Maître/sse de formation en hygiène dentaire à l’Université
+16 Maître/sse de formation en hygiène dentaire à l'Université
 16 Garde-faune II
 16 Comptable lI
-
 16 Spécialiste du personnel lll
+
 16 Informaticien(ne) VIII
 16 Expert(e) de la circulation lll
-16 Officier/officière de l’état civil II
+16 Officier/officière de l'état civil II
 15 Assistant(e) social(e) dans un établissement pénitentiaire I
 15 Infirmier/ère DN II
 15 Infirmier/ère diplômé(e) ayant 3 années de formation SIG, Psy, HMP
@@ -3444,8 +3445,8 @@ d'opération, etc.
 14 Forestier/ère-bûcheron(ne)
 14 Chef(fe) d'équipe II
 14 Chef(fe) de conciergerie I
-
 14 Directeur/trice de crèche II
+
 14 Chef(fe) de cuisine IV
 14 Laborantin(e) I
 14 Gardien(ne) d'animaux en chef
@@ -3485,11 +3486,11 @@ d'opération, etc.
 13 Ouvrier/ère spécialisé(e) dans l'entretien des routes II
 13 Collaborateur/trice technique spécialisé(e) II
 13 Responsable de secteur agricole III
-
 13 Technicien(ne)-dentiste I
 13 Collaborateur/trice de comptabilité lI
+
 13 Assistant(e) du personnel lll
-13 Officier/officière de l’état civil III
+13 Officier/officière de l'état civil III
 12 Collaborateur/trice qualifié(e) d'hôtellerie II
 12 Ouvrier/ère qualifié(e) I
 12 Chef(fe) de conciergerie III
@@ -3528,9 +3529,9 @@ d'opération, etc.
 11 Assistant(e) en médecine vétérinaire
 11 Assistant(e) dentaire
 10 Ouvrier/ère qualifié(e) III
-
 10 Employé(e) de bibliothèque
 10 Surveillant(e) III
+
 10 Collaborateur/trice spécialisé(e) IIb
 10 Secrétaire III
 10 Collaborateur/trice technique spécialisé(e) V
@@ -3709,20 +3710,20 @@ Collaborateur/trice du service de nettoyage
 Employé(e) de bureau III
 
 Annexe II
-Compétence pour les engagements par contrat conformément à l’article 19, alinéa 1, lettres b à d et pour
+Compétence pour les engagements par contrat conformément à l'article 19, alinéa 1, lettres b à d et pour
 la détermination de la composante individuelle du traitement lors de la fixation du traitement de départ
-conformément à l’article 38, alinéa 1: [Teneur du 13. 9. 2006]
-L’accord de l’Office du personnel est nécessaire pour fixer la composante individuelle du traitement
-lorsque les échelons octroyés par les Directions, la Chancellerie d’Etat ou les unités administratives par
+conformément à l'article 38, alinéa 1: [Teneur du 13. 9. 2006]
+L'accord de l'Office du personnel est nécessaire pour fixer la composante individuelle du traitement
+lorsque les échelons octroyés par les Directions, la Chancellerie d'Etat ou les unités administratives par
 elles habilitées s'écartent des plages de valeurs suivantes:
 
 Annexe IV [Introduite le 28. 11. 2007]
-Compétence pour les engagements par contrat conformément à l’article 19, alinéa 1, lettres b à d et pour
+Compétence pour les engagements par contrat conformément à l'article 19, alinéa 1, lettres b à d et pour
 la détermination de la composante individuelle du traitement lors de la fixation du traitement de départ
-conformément à l’article 38, alinéa 6:
-L’accord de l’Office du personnel est nécessaire pour fixer la composante individuelle du traitement du
-personnel de nettoyage avec progression du traitement au sens de l’article 49 lorsque les échelons
-octroyés par la Direction ou les unités administratives par elle habilitées s’écartent des plages de valeurs
+conformément à l'article 38, alinéa 6:
+L'accord de l'Office du personnel est nécessaire pour fixer la composante individuelle du traitement du
+personnel de nettoyage avec progression du traitement au sens de l'article 49 lorsque les échelons
+octroyés par la Direction ou les unités administratives par elle habilitées s'écartent des plages de valeurs
 suivantes:
 
 Appendice
@@ -3730,8 +3731,8 @@ Appendice
 ROB 05–42; en vigueur dès le 1. 7. 2005
 Modifications
 26.10.2005 O
-ROB 05–129 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
-de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
+ROB 05–129 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et
+de l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
 2.11.2005 O
 ROB 05–132; en vigueur dès le 1. 7. 2005
 22.2.2006 O
@@ -3741,15 +3742,15 @@ ROB 06–69 (art. 13); O sur la Commission cantonale de la protection de l'enfan
 le 1. 8. 2006
 13.9.2006 O
 ROB 06–100; en vigueur dès le 1. 1. 2007
-1. Les soldes de vacances dépassant 25 jours et les soldes d’heures supplémentaires des agents
-et des agentes doivent tous être résorbés dans les trois ans par le biais d’une rémunération ou
-d’une compensation, ou transférés sur le compte épargne-temps.
+1. Les soldes de vacances dépassant 25 jours et les soldes d'heures supplémentaires des agents
+et des agentes doivent tous être résorbés dans les trois ans par le biais d'une rémunération ou
+d'une compensation, ou transférés sur le compte épargne-temps.
 2. Ces soldes sont représentés individuellement au 31 décembre 2006.
-3. Les personnes concernées ont jusqu’au 31 mars 2007 pour communiquer définitivement à leur
-unité administrative la solution (ch. 1) qu’elles ont choisie pour résorber leur solde.
+3. Les personnes concernées ont jusqu'au 31 mars 2007 pour communiquer définitivement à leur
+unité administrative la solution (ch. 1) qu'elles ont choisie pour résorber leur solde.
 
-4. Les chefs et les cheffes d’office déterminent en dernier ressort, en tenant raisonnablement
-compte des besoins personnels du collaborateur ou de la collaboratrice et de l’intérêt du service,
+4. Les chefs et les cheffes d'office déterminent en dernier ressort, en tenant raisonnablement
+compte des besoins personnels du collaborateur ou de la collaboratrice et de l'intérêt du service,
 la façon dont le solde doit être résorbé.
 5. La présente modification entre en vigueur le 1er janvier 2007.
 16.5.2007 O
@@ -3762,18 +3763,21 @@ ROB 08–73 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat
 CHA); en vigueur dès le 1. 8. 2008
 15.10.2008 O
 ROB 08–114; en vigueur dès le 1. 1. 2009
-1. Les prétentions qui portent sur une différence de montants d’allocations découlant de la nouvelle
-réglementation des allocations familiales et des allocations d’entretien peuvent être présentées
+1. Les prétentions qui portent sur une différence de montants d'allocations découlant de la nouvelle
+réglementation des allocations familiales et des allocations d'entretien peuvent être présentées
 par écrit et dûment motivées lorsque la personne concernée quitte le service du canton ou lors
-de l’extinction complète du droit aux allocations, la période prise en compte étant de dix ans au
+de l'extinction complète du droit aux allocations, la période prise en compte étant de dix ans au
 maximum.
-Ces demandes doivent être adressées à l’Office du personnel jusqu’au 31 décembre 2018 au
+Ces demandes doivent être adressées à l'Office du personnel jusqu'au 31 décembre 2018 au
 plus tard.
 2. Les obligations de remboursement contractées avant le 31 décembre 2008 sont à faire valoir
-conformément à l’ancien droit.
+conformément à l'ancien droit.
 3. Les demandes de reclassement en attente à la commission du personnel le 31 décembre 2008
-continuent d’être traitées de plein droit par la commission d’évaluation.
+continuent d'être traitées de plein droit par la commission d'évaluation.
 4. La présente modification entre en vigueur le 1er janvier 2009.
 29.10.2008 O
-ROB 08–125 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
-de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
+ROB 08–125 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et
+de l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
+8.4.2009 O
+ROB 09–46 (II.); O sur la formation professionnelle, la formation continue et l'orientation professionnelle
+(OFOP); en vigueur dès le 1. 7. 2009
