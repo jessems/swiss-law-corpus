@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "130.1"
 title: "Staatsverwaltungsgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/66814/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/66816/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12992"
 format: "pdf"
 ---
@@ -54,11 +54,11 @@ Die Staatsverwaltung erfüllt die Aufgaben im öffentlichen Interesse nach
 den Grundsätzen der Gesetzmässigkeit, der Zweckmässigkeit, der
 Verhältnismässigkeit und der Wirtschaftlichkeit.
 2
+
 Ihre Organe (Behörden, Departemente und Amtsstellen) arbeiten bei
 gemeinsamen Aufgaben zusammen und wenden moderne Führungs- und
 Organisationsinstrumente an. Sie handeln im Rahmen ihrer Zuständigkeit
 selbständig.
-
 Art. 3
 
 Information
@@ -109,8 +109,8 @@ Stabsstellen
 
 1
 
-Die Staatskanzlei ist allgemeine Stabsstelle des Kantonsrates. Das
-Kantonsratsgesetz bestimmt die Aufgaben der Staatskanzlei im einzelnen.8
+Das Kantonsratsgesetz bestimmt die Aufgaben der Staatskanzlei und des
+Ratssekretariats.8
 2
 
 Die Finanzkontrolle steht als fachlich unabhängiges Fachorgan der
@@ -194,6 +194,7 @@ der
 Befugnisse
 
 1
+
 Der Regierungsrat übt seine verfassungsmässigen Befugnisse (Art. 76 KV)
 namentlich aus, indem er:
 a. die Staatstätigkeit leitet, plant und koordiniert;
@@ -219,6 +220,7 @@ bestimmen. Er kann die Erfüllung öffentlicher Aufgaben Dritten übertragen
 oder hiefür eine privatrechtliche Trägerschaft gründen, wenn eine
 wirtschaftliche und wirksame Aufgabenerfüllung gewährleistet ist und die
 öffentlichen Interessen gewahrt sind.11
+
 4
 
 Der Regierungsrat sorgt für eine geeignete Verwaltungssteuerung, um die
@@ -294,10 +296,10 @@ Departementsvorsteher.
 Der Regierungsrat bezeichnet ein stellvertretendes Departement, wenn das
 zuständige Departement befangen oder Vorinstanz ist.
 3
+
 Ist die Departementsvorsteherin oder der Departementsvorsteher im
 Ausstand oder verhindert, so tritt an deren Stelle die Departementsvorsteherin oder der Departementsvorsteher des stellvertretenden
 Departementes.
-
 Art. 25
 
 Organisationsverordnung
@@ -556,6 +558,7 @@ weiter.
 Die Departementsvorsteherin oder der Departementsvorsteher kann die
 Bekanntgabe von Angelegenheiten, die dem Amtsgeheimnis unterliegen,
 bewilligen oder anordnen.
+
 Art. 37
 
 Verbot der Geschenkannahme
@@ -759,6 +762,7 @@ Auflösung
 Bei Vorliegen wichtiger Gründe, die eine Fortsetzung des Dienstverhältnisses nach Treu und Glauben unzumutbar machen, kann das
 Dienstverhältnis beidseitig fristlos aufgelöst werden.
 2
+
 Im gegenseitigen Einvernehmen kann das Dienstverhältnis jederzeit
 schriftlich aufgelöst werden. Allfällige Entschädigungen an die Angestellten
 dürfen höchstens der Entschädigung bei ungerechtfertigter Beendigung des
@@ -798,12 +802,12 @@ eine Überbrückungsrente im Umfang von 90 Prozent der maximalen
 einfachen AHV-Altersrente. Bei Teilzeitbeschäftigung vermindert sich die
 Überbrückungsrente anteilmässig.
 3
+
 Während der Dauer der vorzeitigen Pensionierung wird die
 Überbrückungsrente gekürzt, sofern das Gesamteinkommen aufgrund von
 Ansprüchen an Sozialversicherungen und haftpflichtige Dritte oder aus
 einem Ersatzerwerb zusammen mit der Überbrückungsrente mehr als
 90 Prozent des früheren Einkommens beträgt.
-
 Art. 52
 
 b. Versetzung in den Ruhestand
@@ -904,9 +908,9 @@ Erfüllung besonderer Aufgaben über den Rahmen der allgemeinen
 Kommissionstätigkeit hinaus ein Dienstverhältnis oder ein Auftragsverhältnis
 begründen.
 3
+
 Das Dienstverhältnis untersteht, soweit im Einzelfall nicht etwas anderes
 bestimmt wird, den Vorschriften über den Staatsdienst.
-
 Art. 58
 
 Behördenverordnung
@@ -1089,6 +1093,7 @@ In dringenden Fällen ist die Präsidentin oder der Präsident bzw. das mit der
 Instruktion der Beschwerde betraute Mitglied der Beschwerdeinstanz
 ermächtigt, die aufschiebende Wirkung zu entziehen, zu erteilen oder eine
 andere vorsorgliche Massnahme zu ergreifen.
+
 Art. 69
 
 Überprüfungsbefugnis
@@ -1413,7 +1418,7 @@ Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März
 Neuverteilung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und
 Kantonen (NFA) vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (ABl 2007, 1114), das
 Gesetz über den Datenschutz (Datenschutzgesetz) vom 25. Januar 2008, in Kraft seit
-1. November 2008 (ABl 2008, 146 und 1847), und die Ausführungsbestimmungen über
+1. November 2008 (ABl 2008, 146 und 1847), die Ausführungsbestimmungen über die
 
 Staatsverwaltungsgesetz
 
@@ -1465,7 +1470,6 @@ Staatsverwaltungsgesetz
 
 130.1
 
-die
 Umsetzung
 der
 Rechtsweggarantie
@@ -1473,7 +1477,8 @@ sowie
 der
 Bundesrechtspflege
 (Übergangsrechtliche Anpassung von Erlassen) vom 25. November 2008, in Kraft seit
-1. Januar 2009 (ABl 2008, 1987)
+1. Januar 2009 (ABl 2008, 1987), und den Nachtrag zum Kantonsratsgesetz vom
+26. Juni 2009, in Kraft seit 1. Juli 2009 (ABl 2009, 1078)
 GDB 101
 Gesetz über die Obwaldner Kantonalbank (Kantonalbankgesetz) vom 27. Januar 2006
 (GDB 661.1); Gesetz über das Elektrizitätswerk Obwalden vom 22. September 2004
@@ -1487,7 +1492,7 @@ Geändert durch Anhang zum Datenschutzgesetz (Ziff. 1.) (ABl 2008, 152) sowie
 Berichtigung (ABl 2008, 1847)
 Aufgehoben durch Art. 66 Bst. a des Kantonsratsgesetzes vom 21. April 2005
 Aufgehoben durch Art. 66 Bst. a des Kantonsratsgesetzes vom 21. April 2005
-Geändert durch Art. 66 Bst. b des Kantonsratsgesetzes vom 21. April 2005
+Geändert durch Nachtrag zum Kantonsratsgesetz vom 26. Juni 2009
 Aufgehoben durch Anhang zum Datenschutzgesetz (Ziff. 1.)
 Aufgehoben durch Anhang zum Datenschutzgesetz (Ziff. 1.)
 Geändert durch Nachtrag zur Kantonsverfassung vom 2. Dezember 2001
