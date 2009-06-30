@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "131.0.16"
 title: "Beschluss betreffend die Festsetzung der Entschädigungen der Mitglieder der Gerichtsbehörden"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/19345/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/19347/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4485"
 format: "pdf"
 ---
@@ -74,12 +74,11 @@ demi-journée.
 1
 
 Art. 2bis
-Pour les personnes visées à l’article premier let. a et b, l’indemnité pour la
-préparation des séances et la rédaction de rapports est fixée conformément
-au tarif prévu par l’arrêté du 28 décembre 1984 fixant la rémunération
-horaire pour les travaux hors séance des membres de certaines
-commissions de l’Etat et les travaux de personnes chargées d’exécuter un
-mandat.
+Les juges suppléants, les assesseurs et les assesseurs suppléants du
+Tribunal cantonal reçoivent un forfait horaire pour la préparation des
+séances et la rédaction de rapports. Celui-ci s’élève à 180 francs s’ils
+exercent une activité lucrative indépendante et à 110 francs s’ils sont
+salariés.
 
 2
 

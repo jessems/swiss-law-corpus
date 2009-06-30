@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "131.0.16"
 title: "Beschluss betreffend die Festsetzung der Entschädigungen der Mitglieder der Gerichtsbehörden"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/19345/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/19347/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4485"
 format: "pdf"
 ---
@@ -74,23 +74,26 @@ wird nach den Prinzipien, die für halbtägige Sitzungen gelten, entschädigt.
 1
 
 Art. 2bis
-Für die in Artikel 1 Bst. a und b genannten Personen richtet sich die
-Entschädigung für das Vorbereiten der Sitzungen und das Verfassen von
-Berichten nach dem im Beschluss vom 28. Dezember 1984 festgelegten
-Tarif über die Stundenentschädigungen der Mitglieder gewisser
-Kommissionen des Staates für die ausserhalb von Sitzungen geleisteten
-Arbeiten sowie der mit einem Auftrag betrauten Personen.
-
+Die Ersatzrichter, die Beisitzer und die Ersatzbeisitzer des Kantonsgerichts
+erhalten für das Vorbereiten der Sitzungen und das Verfassen von
+Berichten
+eine
+Stundenpauschale.
+Diese
+beträgt
+bei
+Selbständigerwerbenden 180 Franken und bei Unselbständigerwerbenden
+110 Franken.
+Art. 3
+Die nichtständigen Mitglieder der Gerichtsbehörden haben Anspruch auf
+die gleiche Entschädigung, wenn sie den Präsidenten in seinen Funktionen
+ersetzen.
 2
 
 Gerichtsbehörden, Entschädigungen der Mitglieder – B
 
 131.0.16
 
-Art. 3
-Die nichtständigen Mitglieder der Gerichtsbehörden haben Anspruch auf
-die gleiche Entschädigung, wenn sie den Präsidenten in seinen Funktionen
-ersetzen.
 Art. 4
 1 Um sich an Sitzungen oder gesetzliche Inspektionen der Friedensgerichte
 zu begeben, haben die nicht ständigen Mitglieder der Gerichtsbehörden für
@@ -128,19 +131,16 @@ Art. 7
 Sitzungsgelder nur für Sitzungen, die im Gewerbegerichtsverfahren auf
 den Abend, in den anderen Verfahren nach dem Nachtessen angesetzt
 werden.
+2 Die Teilnahme an diesen Sitzungen gibt Anspruch auf eine
+Entschädigung von 122 Franken, sofern die Sitzung mindestens drei
+Stunden gedauert hat. Diese Entschädigung wird für jede fehlende Stunde
+um 29 Franken herabgesetzt.
 
 3
 
 Gerichtsbehörden, Entschädigungen der Mitglieder – B
 
 131.0.16
-
-2
-
-Die Teilnahme an diesen Sitzungen gibt Anspruch auf eine
-Entschädigung von 122 Franken, sofern die Sitzung mindestens drei
-Stunden gedauert hat. Diese Entschädigung wird für jede fehlende Stunde
-um 29 Franken herabgesetzt.
 
 Art. 8
 1 Die Entschädigungen für Dienstreisen und Verpflegung der ständigen
@@ -176,6 +176,10 @@ aufgehoben, insbesondere:
 a) der Beschluss vom 29. Dezember 1972 betreffend die Festsetzung der
 Entschädigungen der ständigen und nichtständigen Mitglieder der
 Gerichtsbehörden;
+b) der Beschluss vom 18. Juni 1974 betreffend die Änderung des
+Beschlusses vom 29. Dezember 1972 betreffend die Festsetzung der
+Entschädigungen der ständigen und nichtständigen Mitglieder der
+Gerichtsbehörden.
 
 4
 
@@ -183,10 +187,6 @@ Gerichtsbehörden, Entschädigungen der Mitglieder – B
 
 131.0.16
 
-b) der Beschluss vom 18. Juni 1974 betreffend die Änderung des
-Beschlusses vom 29. Dezember 1972 betreffend die Festsetzung der
-Entschädigungen der ständigen und nichtständigen Mitglieder der
-Gerichtsbehörden.
 Art. 11
 1 Der vorliegende Beschluss tritt am 1. Januar 1978 in Kraft.
 2
