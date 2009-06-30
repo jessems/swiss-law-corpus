@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/24/719_735_717"
 title: "Loi fédérale du 2 avril 1908 sur le contrat d'assurance (Loi sur le contrat d'assurance, LCA)"
 short: "LCA"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/719_735_717/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-24-719_735_717-20090101-fr-pdf-a.pdf"
+version: "2009-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/719_735_717/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-24-719_735_717-20090701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le contrat d’assurance
 221.229.1
 
 (Loi sur le contrat d’assurance, LCA)1
-du 2 avril 1908 (Etat le 1er janvier 2009)
+du 2 avril 1908 (Etat le 1er juillet 2009)
 
 L’Assemblée fédérale de la Confédération suisse,
 en exécution de l’art. 64 de la constitution2,3
@@ -305,7 +305,8 @@ incendie relatives à des objets situés à l’étranger et aux assurancestrans
 savaient que le risque avait disparu ou que le sinistre était survenu.
 2 Si, lors de la conclusion du contrat, l’assureur seul savait que le ris-
 
-que avait déjà disparu, le preneur d’assurance n’est pas lié par le contrat. L’assureur n’a droit ni à la prime ni au remboursement de ses
+que avait déjà disparu, le preneur d’assurance n’est pas lié par le
+contrat. L’assureur n’a droit ni à la prime ni au remboursement de ses
 frais.
 3 Si, lors de la conclusion du contrat, le preneur seul savait que le
 
@@ -370,9 +371,10 @@ mesure répondant au degré de la faute.
 
 par une personne qui fait ménage commun avec le preneur d’assurance
 ou l’ayant droit, soit par une personne des actes de laquelle le preneur
-ou l’ayant droit est responsable, et si le preneur ou l’ayant droit a commis une faute grave dans la surveillance de cette personne ou en engageant ses services ou en l’admettant chez lui, l’assureur est autorisé à
-réduire sa prestation dans la mesure répondant au degré de la faute du
-preneur ou de l’ayant droit.
+ou l’ayant droit est responsable, et si le preneur ou l’ayant droit a
+commis une faute grave dans la surveillance de cette personne ou en
+engageant ses services ou en l’admettant chez lui, l’assureur est autorisé à réduire sa prestation dans la mesure répondant au degré de la
+faute du preneur ou de l’ayant droit.
 4 Si le sinistre est dû à une faute légère du preneur d’assurance ou de
 
 l’ayant droit, ou si ces personnes se sont rendues coupables d’une faute
@@ -496,10 +498,13 @@ paiement;
 prime portable;
 prime quérable
 
-1 La prime est payable, pour l’assureur suisse, à son siège, pour l’as-
+1 La
 
-sureur étranger, au siège qu’il entretient pour l’ensemble de ses affaires suisses, lorsque l’assureur n’a pas désigné au preneur d’assurance
-un autre lieu de paiement en Suisse.
+prime est payable, pour l’assureur suisse, à son siège, pour
+l’assureur étranger, au siège qu’il entretient pour l’ensemble de ses
+affaires suisses, lorsque l’assureur n’a pas désigné au preneur
+d’assurance un autre lieu de paiement en Suisse.
+
 2 Si l’assureur, sans y être obligé, a fait régulièrement encaisser la
 
 prime chez le débiteur, il doit s’en tenir à cette pratique tant qu’il ne l’a
@@ -629,15 +634,17 @@ si elle était imposée par un devoir d’humanité;
 
 4.
 
-si l’assureur a renoncé expressément ou tacitement à se départir du contrat, notamment si, après avoir reçu du preneur d’assurance l’avis écrit de l’aggravation du risque, il ne lui a pas
-notifié dans les quatorze jours la résiliation du contrat.
+si l’assureur a renoncé expressément ou tacitement à se départir du contrat, notamment si, après avoir reçu du preneur
+d’assurance l’avis écrit de l’aggravation du risque, il ne lui a
+pas notifié dans les quatorze jours la résiliation du contrat.
 
 Art. 33
 Etendue
 du risque
 
 Sauf disposition contraire de la présente loi, l’assureur répond de tous
-les événements qui présentent le caractère du risque contre les conséquences duquel l’assurance a été conclue, à moins que le contrat n’exclue certains événements d’une manière précise, non équivoque.
+les événements qui présentent le caractère du risque contre les conséquences duquel l’assurance a été conclue, à moins que le contrat
+n’exclue certains événements d’une manière précise, non équivoque.
 Art. 3415
 
 Responsabilité
@@ -710,7 +717,8 @@ après la publication de la faillite.20
 la présente loi.
 3 Si, pour la période d’assurance en cours, il a une indemnité à récla-
 
-mer à l’assureur, il peut faire valoir, à son choix, ou son droit à l’indemnité ou les droits sus-rappelés.
+mer à l’assureur, il peut faire valoir, à son choix, ou son droit à
+l’indemnité ou les droits sus-rappelés.
 4 Demeurent en outre réservés ses droits à des dommages-intérêts.
 
 Art. 38
@@ -985,7 +993,8 @@ Numéro d’assuré
 AVS
 
 Les entreprises d’assurances privées soumises à la LSA32 ne sont
-habilitées à utiliser systématiquement le numéro d’assuré AVS conformément à la loi fédérale du 20 décembre 1946 sur l’assurancevieillesse et survivants33 que pour l’accomplissement de leur tâches
+habilitées à utiliser systématiquement le numéro d’assuré AVS
+conformément à la loi fédérale du 20 décembre 1946 sur l’assurancevieillesse et survivants33 que pour l’accomplissement de leur tâches
 dans le cadre de l’assurance complémentaire à l’assurance-maladie ou
 à l’assurance-accident, aux conditions suivantes:
 a.
@@ -1086,28 +1095,31 @@ Art. 5436
 Changement
 de propriétaire
 
-1 Si l’objet du contrat d’assurance change de propriétaire, le contrat
+1 Si l’objet du contrat change de propriétaire, les droits et obligations
 
-prend fin à la date de la mutation. L’al. 2 et l’art. 67, al. 1 et 2, de la loi
-fédérale du 19 décembre 1958 sur la circulation routière37 est réservé.
-2 Dans les cantons qui prescrivent une obligation d’assurer auprès des
+découlant du contrat passent au nouveau propriétaire.
+2 Le nouveau propriétaire peut refuser le transfert du contrat par écrit
 
-assureurs privés les bâtiments contre le feu et les dommages dus à des
-événements naturels, le contrat d’assurance sera retransmis à l’acquéreur tant que celui-ci ou l’assureur ne résilie pas le contrat dans un
-délai de 14 jours après le changement de propriétaire.
+dans les 30 jours suivant le changement de propriétaire.
+3 L’entreprise d’assurances peut résilier le contrat dans les 14 jours
+
+après avoir eu connaissance de l’identité du nouveau propriétaire. Le
+contrat prend fin au plus tôt 30 jours après sa résiliation.
+
 36
-37
 
 16
 
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006
-(RO 2005 5245 5250; FF 2003 3353).
-RS 741.01
+Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le
+1er juillet 2009 (RO 2009 2799 2800; FF 2008 7009 7019).
 
 Loi sur le contrat d’assurance
 
 221.229.1
 
+4 Les art. 28 à 32 s’appliquent par analogie si le changement de pro-
+
+priétaire provoque une aggravation du risque.
 Art. 55
 Faillite
 du preneur
@@ -1115,11 +1127,11 @@ d’assurance
 
 1 En cas de faillite du preneur d’assurance, le contrat prend fin à la
 
-date d’ouverture de la faillite.38
+date d’ouverture de la faillite.37
 2 Si
 
 parmi les objets assurés se trouvent des biens insaisissables
-(art. 92 de la LF du 11 avril 1889 sur la poursuite pour dettes et la faillite39), le bénéfice de l’assurance reste acquis pour ces objets au débiteur et à sa famille.
+(art. 92 de la LF du 11 avril 1889 sur la poursuite pour dettes et la faillite38), le bénéfice de l’assurance reste acquis pour ces objets au débiteur et à sa famille.
 Art. 56
 
 Saisie;
@@ -1156,8 +1168,8 @@ responsabilité
 civile
 a. Etendue
 
+37
 38
-39
 
 Lorsque le preneur d’assurance s’est assuré contre les conséquences de
 la responsabilité à laquelle il est soumis légalement en raison d’une
@@ -1307,8 +1319,6 @@ désignés par l’autorité judiciaire.
 
 enlève pas les exceptions qu’il peut opposer à la prétention de l’ayant
 droit.
-4 Est nulle la clause qui interdit à l’ayant droit de se faire assister dans
-l’évaluation du dommage.
 
 19
 
@@ -1316,6 +1326,8 @@ l’évaluation du dommage.
 
 Dispositions complémentaires et d’exécution de CO
 
+4 Est nulle la clause qui interdit à l’ayant droit de se faire assister dans
+l’évaluation du dommage.
 5 Les frais de l’évaluation du dommage incombent aux parties par
 
 parts égales.
@@ -1368,8 +1380,7 @@ double assurance montant total des sommes assurées.
 2 Si l’un des assureurs est devenu insolvable, les autres assureurs sont
 
 tenus, sous réserve des dispositions de l’art. 70, al. 2, de la présente
-loi, pour la part qui incombe à l’assureur insolvable, proportionnellement aux sommes assurées et jusqu’à concurrence de la somme assurée par chacun d’eux. La prétention de l’ayant droit contre l’assureur
-insolvable passe aux assureurs qui acquittent l’indemnité.
+loi, pour la part qui incombe à l’assureur insolvable, proportionnellement aux sommes assurées et jusqu’à concurrence de la somme assu-
 
 20
 
@@ -1377,6 +1388,8 @@ Loi sur le contrat d’assurance
 
 221.229.1
 
+rée par chacun d’eux. La prétention de l’ayant droit contre l’assureur
+insolvable passe aux assureurs qui acquittent l’indemnité.
 3 En cas de sinistre, l’ayant droit ne peut pas renoncer ou apporter des
 
 modifications à l’une quelconque des assurances au préjudice des
@@ -1477,7 +1490,7 @@ a. Principe;
 
 1 Le preneur d’assurance a le droit de désigner un tiers comme béné-
 
-ficiaire sans l’assentiment de l’assureur.40
+ficiaire sans l’assentiment de l’assureur.39
 2 La clause bénéficiaire peut comprendre tout ou partie du droit qui
 
 découle de l’assurance.
@@ -1490,14 +1503,14 @@ d’assurance
 1 Le preneur d’assurance, même lorsqu’un tiers est désigné comme
 
 bénéficiaire, peut disposer librement, soit entre vifs soit pour cause de
-mort, du droit qui découle de l’assurance.41
+mort, du droit qui découle de l’assurance.40
 2 Le droit de révoquer la désignation du bénéficiaire ne cesse que si le
 
 preneur a renoncé par écrit signé à la révocation dans la police même
 et a remis celle-ci au bénéficiaire.
 
+39
 40
-41
 
 22
 
@@ -1533,7 +1546,7 @@ tombe ou si la faillite est révoquée.
 
 désignation du bénéficiaire, le droit à l’assurance qui découle de cette
 désignation n’est pas soumis à l’exécution forcée au profit des créanciers du preneur.
-Art. 8042
+Art. 8041
 e. Exclusion
 de l’exécution
 forcée par saisie
@@ -1547,7 +1560,7 @@ sous réserve toutefois des droits de gage existants.
 Art. 81
 
 f. Droit
-d’intervention43
+d’intervention42
 
 1 Dès
 
@@ -1555,7 +1568,7 @@ qu’un acte de défaut de biens est délivré contre le preneur
 d’assurance ou dès que celui-ci est en faillite, le conjoint, le partenaire
 enregistré ou les descendants désignés comme bénéficiaires d’une
 assurance sur la vie sont substitués au preneur dans le contrat, à moins
-qu’ils ne récusent expressément cette substitution.44
+qu’ils ne récusent expressément cette substitution.43
 
 2 Les bénéficiaires sont tenus de notifier à l’assureur le transfert de
 
@@ -1563,9 +1576,9 @@ l’assurance en produisant une attestation de l’office des poursuites ou
 de l’administration de la faillite. S’il y a plusieurs bénéficiaires, ils
 doivent désigner un mandataire commun pour recevoir les communications qui incombent à l’assureur.
 
+41
 42
 43
-44
 
 Nouvelle teneur selon le ch. 13 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
 en vigueur depuis le 1er janv. 2007 (RS 211.231).
@@ -1587,7 +1600,7 @@ révocatoire
 
 Sont réservées, en ce qui concerne les dispositions de la présente loi
 sur la clause bénéficiaire, les prescriptions des art. 285 ss de la loi
-fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite45.
+fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite44.
 
 h. Interprétation
 de la clause
@@ -1605,11 +1618,11 @@ bénéficiaires, il faut entendre par ces enfants les descendants successibles.
 survivant.
 2bis Par le partenaire enregistré désigné comme bénéficiaire, il faut
 
-entendre le partenaire enregistré survivant.46
+entendre le partenaire enregistré survivant.45
 3 Par les héritiers ou ayant cause désignés comme bénéficiaires, il faut
 
 entendre d’abord les descendants successibles et le conjoint ou le
-partenaire enregistré survivant, puis, s’il n’y a ni descendants successibles, ni conjoint ou partenaire enregistré survivant, les autres personnes ayant droit à la succession.47
+partenaire enregistré survivant, puis, s’il n’y a ni descendants successibles, ni conjoint ou partenaire enregistré survivant, les autres personnes ayant droit à la succession.46
 Art. 84
 bb. En ce qui
 a trait aux parts
@@ -1618,7 +1631,7 @@ a trait aux parts
 
 sibles et au conjoint ou au partenaire enregistré survivant comme
 bénéficiaires, il revient pour moitié au conjoint ou au partenaire enregistré survivant et pour moitié aux descendants suivant leur droit de
-succession.48
+succession.47
 2 Lorsque d’autres héritiers sont désignés comme bénéficiaires, ils ont
 
 droit à l’assurance suivant leur droit de succession.
@@ -1629,10 +1642,10 @@ bénéficiaires sans indication précise de la part qui leur revient, l’assura
 
 aux autres bénéficiaires.
 
+44
 45
 46
 47
-48
 
 24
 
@@ -1648,7 +1661,7 @@ Loi sur le contrat d’assurance
 
 221.229.1
 
-Art. 8549
+Art. 8548
 i. Répudiation
 de la succession
 
@@ -1656,7 +1669,7 @@ Lorsque les bénéficiaires se trouvent être les descendants successibles,
 le conjoint ou le partenaire enregistré survivant, le père ou la mère, les
 grands-parents, les frères ou sœurs, l’assurance leur échoit, même s’ils
 répudient la succession.
-Art. 8650
+Art. 8649
 
 Réalisation
 de l’assurance
@@ -1679,7 +1692,7 @@ contre paiement de cette valeur.
 conjoint, le partenaire enregistré ou les descendants doivent
 présenter leur demande à l’office des poursuites ou à l’administration
 de la faillite avant la réalisation de la créance.
-Art. 8751
+Art. 8750
 
 Assurance
 collective contre
@@ -1705,9 +1718,9 @@ définitivement constatées.
 2 Il peut être convenu que des rentes seront payées dans l’intervalle et
 
 déduites de l’indemnité.
+48
 49
 50
-51
 
 Nouvelle teneur selon le ch. 13 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
 en vigueur depuis le 1er janv. 2007 (RS 211.231).
@@ -1735,7 +1748,7 @@ de se départir du contrat d’assurance sur la vie et de refuser le paiement de
 2 Le contrat doit être dénoncé à l’assureur, par écrit, avant le commen-
 
 cement d’une nouvelle période d’assurance.
-Art. 89a52
+Art. 89a51
 Droit du preneur
 d’assurance de
 se départir du
@@ -1743,8 +1756,8 @@ contrat conclu en
 prestation de
 services transfrontière
 
+51
 52
-53
 
 26
 
@@ -1755,7 +1768,7 @@ contractant) avec lequel la Suisse a conclu, sur une base de réciprocité,
 un accord de droit international public prévoyant la reconnaissance de
 dispositions et de mesures de droit de surveillance et garantissant que
 cet Etat applique des règles équivalentes à celles de la Suisse, tant que
-cet accord est en vigueur:53
+cet accord est en vigueur:52
 a.
 
 le preneur d’assurance qui conclut un contrat d’assurance sur
@@ -1781,7 +1794,8 @@ d.
 
 l’assureur doit renseigner le proposant sur le droit de se départir du contrat, sur le délai et la forme d’exercice de ce droit et
 lui indiquer l’adresse de l’établissement avec lequel le contrat
-est conclu dans le formulaire de proposition et dans les conditions générales de l’assurance. S’il n’est pas remis de formulaire de proposition, ces indications doivent figurer dans la police et dans les conditions générales de l’assurance. Si cette
+est conclu dans le formulaire de proposition et dans les conditions générales de l’assurance. S’il n’est pas remis de formulaire de proposition, ces indications doivent figurer dans la
+police et dans les conditions générales de l’assurance. Si cette
 prescription n’est pas respectée, le client peut se départir en
 tout temps du contrat.
 
@@ -1805,7 +1819,7 @@ pour laquelle les primes ont été payées pour trois ans au moins.
 
 2 L’assureur doit de plus, à la demande de l’ayant droit et si les primes
 
-ont été payées pour trois ans au moins, racheter, totalement ou partiellement, toute assurance sur la vie pour laquelle il est certain que l’événement assuré se réalisera.54
+ont été payées pour trois ans au moins, racheter, totalement ou partiellement, toute assurance sur la vie pour laquelle il est certain que l’événement assuré se réalisera.53
 Art. 91
 b. Fixation
 des valeurs
@@ -1819,14 +1833,14 @@ réduction et de la valeur de rachat.
 conditions générales d’assurance.
 3 L’Autorité fédérale de surveillance des marchés financiers (FINMA)
 
-décide si les valeurs de règlement prévues sont équitables.55
+décide si les valeurs de règlement prévues sont équitables.54
 Art. 92
 c. Obligation
 de l’assureur;
 vérification par
 la FINMA;
 échéance du
-prix de rachat56
+prix de rachat55
 
 1 Si
 
@@ -1837,17 +1851,17 @@ calculer la valeur de réduction ou de rachat.
 
 2 A la demande de l’ayant droit, la FINMA revise gratuitement ces
 
-calculs. 57
+calculs. 56
 3 Si l’ayant droit demande le rachat, le prix de rachat est échu trois
 
 mois après que la demande est parvenue à l’assureur.
 Art. 93
 d. Nondéchéance
 
+53
 54
 55
 56
-57
 
 1 Si
 
@@ -1886,7 +1900,7 @@ Les dispositions de la présente loi concernant la réduction et le rachat
 des assurances sur la vie sont aussi applicables aux prestations que
 l’assureur a accordées à l’ayant droit comme participation aux bénéfices de l’entreprise sous la forme d’une augmentation des prestations
 d’assurance.
-Art. 94a58
+Art. 94a57
 Art. 95
 
 Droit de gage
@@ -1904,7 +1918,8 @@ Exclusion
 du recours
 de l’assureur
 
-Dans l’assurance des personnes, les droits que l’ayant droit aurait contre des tiers en raison du sinistre ne passent pas à l’assureur.
+Dans l’assurance des personnes, les droits que l’ayant droit aurait
+contre des tiers en raison du sinistre ne passent pas à l’assureur.
 
 IV. Dispositions impératives
 Art. 97
@@ -1915,15 +1930,15 @@ qui ne peuvent
 1 Ne peuvent pas être modifiées par convention les dispositions sui-
 
 vantes: art. 9, 10, 13, 24, 41, al. 2, 46a, 47, 51, 53, 62, 63, 65, al. 2, 67,
-al. 4, 71, al. 1, 73 et 74, al. 1.59
+al. 4, 71, al. 1, 73 et 74, al. 1.58
 2 Cette
 
 règle n’est pas applicable aux assurances-transport, en tant
 qu’elle concerne les art. 47 et 71, al. 1, de la présente loi.
 
-58
+57
 
-59
+58
 
 28
 
@@ -1951,7 +1966,7 @@ de l’ayant droit
 d’assurance ou de l’ayant droit, les dispositions suivantes: art. 1, 2, 3,
 al. 1 à 3, 3a, 6, 11, 12, 14, al. 4, 15, 19, al. 2, 20 à 22, 28, 29, al. 2, 30,
 32, 34, 39, al. 2, ch. 2, 2e phrase, 42, al. 1 à 3, 44 à 46, 54 à 57, 59, 60,
-72, al. 3, 76, al. 1, 77, al. 1, 87, 88, al. 1, 89, 89a, 90 à 94, 95 et 96.60
+72, al. 3, 76, al. 1, 77, al. 1, 87, 88, al. 1, 89, 89a, 90 à 94, 95 et 96.59
 2 Cette règle n’est pas applicable aux assurances-transport.
 
 Art. 99
@@ -1974,13 +1989,13 @@ des obligations
 ce qui n’est pas réglé par la présente loi.
 2 Pour les preneurs d’assurance et les assurés qui, en vertu de l’art. 10
 
-de la loi du 25 juin 1982 sur l’assurance-chômage61 sont réputés chômeurs, les art. 71, al. 1 et 2, et 73, LAMal 62 sont en outre applicables
-par analogie.63
+de la loi du 25 juin 1982 sur l’assurance-chômage60 sont réputés chômeurs, les art. 71, al. 1 et 2, et 73, LAMal 61 sont en outre applicables
+par analogie.62
 
+59
 60
 61
 62
-63
 
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006
 (RO 2005 5245 5250; FF 2003 3353).
@@ -1996,7 +2011,7 @@ Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1
 
 Dispositions complémentaires et d’exécution de CO
 
-Art. 10164
+Art. 10163
 Rapports de
 droit échappant
 à la loi
@@ -2007,13 +2022,13 @@ droit échappant
 
 aux contrats de réassurance;
 
-2.65 aux rapports de droit privé entre les entreprises d’assurance qui
+2.64 aux rapports de droit privé entre les entreprises d’assurance qui
 ne sont pas soumises à la surveillance en vertu de l’art. 2, al. 2,
-LSA66 et leurs assurés, à l’exception des rapports de droit pour
+LSA65 et leurs assurés, à l’exception des rapports de droit pour
 l’exécution desquels les entreprises sont soumises à la surveillance des assurances.
-2 Ces rapports de droit sont régis par le code des obligations67.
+2 Ces rapports de droit sont régis par le code des obligations66.
 
-Art. 101a68
+Art. 101a67
 Disposition
 particulière
 concernant la loi
@@ -2023,7 +2038,7 @@ contractants
 
 Les art. 101b et 101c de la présente loi sont applicables aussi longtemps qu’est en vigueur un accord de droit international public prévoyant la reconnaissance de prescriptions et de mesures de droit de
 surveillance et garantissant que cet Etat applique des règles équivalentes à celles de la Suisse.
-Art. 101b69
+Art. 101b68
 
 Loi applicable
 dans le domaine
@@ -2032,6 +2047,7 @@ directe autre que
 l’assurance sur
 la vie
 
+63
 64
 65
 66
@@ -2039,7 +2055,6 @@ la vie
 68
 69
 70
-71
 
 30
 
@@ -2047,20 +2062,22 @@ la vie
 
 dispositions suivantes s’appliquent aux contrats d’assurance
 portant sur des branches d’assurance directe autres que l’assurance sur
-la vie désignées par le Conseil fédéral en vertu de l’art. 6 LSA70 lorsqu’ils couvrent des risques situés sur le territoire d’un Etat contractant
-au sens de l’al. 5:71
+la vie désignées par le Conseil fédéral en vertu de l’art. 6 LSA69 lorsqu’ils couvrent des risques situés sur le territoire d’un Etat contractant
+au sens de l’al. 5:70
 a.
 
 lorsque le preneur d’assurance a sa résidence habituelle ou son
 administration centrale sur le territoire de l’Etat contractant où
 le risque est situé, la loi applicable au contrat d’assurance est
-celle de cet Etat. Toutefois, lorsque le droit de cet Etat contractant le permet, les parties peuvent choisir la loi d’un autre
-pays;
+celle de cet Etat. Toutefois, lorsque le droit de cet Etat
+contractant le permet, les parties peuvent choisir la loi d’un
+autre pays;
 
 b.
 
 lorsque le preneur d’assurance n’a pas sa résidence habituelle
-ou son administration centrale sur le territoire de l’Etat contractant où le risque est situé, les parties au contrat d’assurance
+ou son administration centrale sur le territoire de l’Etat
+contractant où le risque est situé, les parties au contrat
 
 Nouvelle teneur selon le ch. 3 de l’annexe à la loi du 23 juin 1978 sur la surveillance des
 assurances, en vigueur depuis le 1er janv. 1979 [RO 1978 1836].
@@ -2080,8 +2097,8 @@ Loi sur le contrat d’assurance
 
 221.229.1
 
-peuvent choisir d’appliquer soit la loi de l’Etat contractant où
-le risque est situé, soit la loi du pays où le preneur a sa résidence habituelle ou son administration centrale;
+d’assurance peuvent choisir d’appliquer soit la loi de l’Etat
+contractant où le risque est situé, soit la loi du pays où le preneur a sa résidence habituelle ou son administration centrale;
 c.
 
 lorsque le preneur d’assurance exerce une activité commerciale, industrielle ou libérale et que le contrat couvre deux ou
@@ -2102,7 +2119,7 @@ sinistres qui peuvent survenir dans un Etat contractant autre
 que celui où le risque est situé, les parties peuvent choisir le
 droit du premier Etat;
 
-f.72 pour l’assurance des grands risques au sens de l’al. 6, les parties peuvent choisir n’importe quelle loi;
+f.71 pour l’assurance des grands risques au sens de l’al. 6, les parties peuvent choisir n’importe quelle loi;
 g.
 
 lorsque les éléments essentiels de la situation tels que le preneur d’assurance, le lieu où le risque est situé, sont localisés
@@ -2126,10 +2143,10 @@ contrat. Il est présumé que le contrat présente les liens les plus
 2 Sont réservées les dispositions du droit suisse impératives quel que
 
 soit le droit applicable, au sens de l’art. 18 de la loi fédérale du
-18 décembre 1987 sur le droit international privé73.
+18 décembre 1987 sur le droit international privé72.
 
+71
 72
-73
 
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006
 (RO 2005 5245 5250; FF 2003 3353).
@@ -2169,12 +2186,12 @@ d’un voyage ou de vacances, nonobstant la branche concernée;
 d.
 
 le preneur d’assurance a sa résidence habituelle ou, si le preneur est une personne morale, l’établissement auquel le contrat
-se rapporte.74
+se rapporte.73
 
 6 Par grands risques on entend:
 
+73
 74
-75
 
 32
 
@@ -2198,7 +2215,7 @@ deux des trois critères suivants:
 1. total du bilan: 6,2 millions d’euros;
 2. montant net du chiffre d’affaires: 12,8 millions d’euros;
 3. nombre de membres du personnel employé en moyenne
-au cours de l’exercice: 250.75
+au cours de l’exercice: 250.74
 
 Introduit par le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006
 (RO 2005 5245 5250; FF 2003 3353).
@@ -2209,7 +2226,7 @@ Loi sur le contrat d’assurance
 
 221.229.1
 
-Art. 101c76
+Art. 101c75
 Loi applicable
 dans le domaine
 de l’assurance
@@ -2217,24 +2234,25 @@ sur la vie
 
 1 La loi applicable aux contrats d’assurance sur la vie désignés par le
 
-Conseil fédéral en vertu de l’art. 6 LSA77 est la loi de l’Etat contractant dans lequel le preneur d’assurance a sa résidence habituelle ou, si
+Conseil fédéral en vertu de l’art. 6 LSA76 est la loi de l’Etat contractant dans lequel le preneur d’assurance a sa résidence habituelle ou, si
 le preneur est une personne morale, l’établissement auquel le contrat se
 rapporte. Toutefois, lorsque le droit de l’Etat contractant le permet, les
-parties peuvent choisir la loi d’un autre pays.78
+parties peuvent choisir la loi d’un autre pays.77
 2 Lorsque le preneur est une personne physique ayant sa résidence
 
 habituelle dans un Etat contractant autre que celui dont il est ressortissant, les parties peuvent choisir la loi de l’Etat contractant dont il est
 ressortissant.
-3 …79
+3 …78
 4 Sont réservées les dispositions du droit suisse impératives quel que
 
 soit le droit applicable au contrat, au sens de l’art. 18 de la loi fédérale
-du 18 décembre 1987 sur le droit international privé80.
-5 Sont également réservées les dispositions impératives au sens de l’ar-
+du 18 décembre 1987 sur le droit international privé79.
+5 Sont
 
-t. 19 de la loi fédérale du 18 décembre 1987 sur le droit international
-privé, du droit de l’Etat contractant de l’engagement.
+également réservées les dispositions impératives au sens de
+l’art. 19 de la loi fédérale du 18 décembre 1987 sur le droit international privé, du droit de l’Etat contractant de l’engagement.
 Art. 102
+
 Rapport entre
 le nouveau
 droit et l’ancien
@@ -2257,11 +2275,11 @@ présente loi, mais qui, après l’entrée en vigueur, peuvent être dénoncés
 à teneur des conventions, sont soumis de plus aux dispositions énumérées dans les art. 97 et 98 à partir de la date pour laquelle ils pouvaient
 être dénoncés.
 
+75
 76
 77
 78
 79
-80
 
 Introduit par le ch.I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1994
 (RO 1993 3175 3179; FF 1993 I 757).
@@ -2280,31 +2298,31 @@ Dispositions complémentaires et d’exécution de CO
 
 4 Au surplus, les art. 882 et 883 du code fédéral des obligations du
 
-14 juin 188181 sont applicables par analogie.
+14 juin 188180 sont applicables par analogie.
 Art. 103
 Abrogation
 
 1 Sous réserve de l’art. 102, al. 4, de la présente loi, seront abrogés, dès
 
-l’entrée en vigueur de celle-ci, l’art. 896 du code fédéral des obligations du 14 juin 188182, ainsi que toutes les prescriptions contraires des
+l’entrée en vigueur de celle-ci, l’art. 896 du code fédéral des obligations du 14 juin 188181, ainsi que toutes les prescriptions contraires des
 lois et ordonnances cantonales.
-2 Sont toutefois réservées les règles de droit cantonal qui régissent l’as-
+2 Sont toutefois réservées les règles de droit cantonal qui régissent
 
-surance dans les établissements d’assurance organisés par les cantons.
+l’assurance dans les établissements d’assurance organisés par les cantons.
 Art. 104
 Mise en vigueur
 de la loi
 
 Le Conseil fédéral est chargé, conformément à la loi fédérale du
 17 juin 1874 concernant les votations populaires sur les lois et arrêtés
-fédéraux83, de publier la présente loi et de fixer la date de son entrée en
+fédéraux82, de publier la présente loi et de fixer la date de son entrée en
 vigueur.
-Date de l’entrée en vigueur: 1er janvier 191084
+Date de l’entrée en vigueur: 1er janvier 191083
 
+80
 81
 82
 83
-84
 
 34
 
