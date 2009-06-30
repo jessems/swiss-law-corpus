@@ -1,0 +1,102 @@
+---
+jurisdiction: "FR"
+number: "122.90.21"
+title: "Verordnung über die Nachführung und die Veröffentlichung der Leistungskataloge"
+lang: "de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/220173/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/6354"
+format: "pdf"
+---
+
+122.90.21
+Verordnung über die Nachführung und die
+Veröffentlichung der Leistungskataloge
+vom 09.06.2009 (Fassung in Kraft getreten am 01.07.2009)
+
+Der Staatsrat des Kantons Freiburg
+gestützt auf den Artikel 55a Abs. 3 des Gesetzes vom 16. Oktober 2001 über
+die Organisation des Staatsrates und der Verwaltung (SVOG);
+auf Antrag der Finanzdirektion,
+
+beschliesst:
+Art. 1
+Zweck
+1
+Diese Verordnung regelt die Nachführung und die Veröffentlichung der
+Leistungskataloge der Verwaltungseinheiten des Staates.
+Art. 2
+Geltungsbereich
+1
+Diese Verordnung gilt für alle Direktionen und Verwaltungseinheiten.
+2
+Sie gilt auch für die den Gerichtsbehörden unterstellten Einheiten, die beschliessen, die Leistungskataloge, die sie im Rahmen des Projekts «Analyse
+der staatlichen Leistungen (ASL)» erstellt haben, zu führen und nachzuführen.
+Art. 3
+Inhalt, Darstellung und Nachführung der Kataloge
+1
+Inhalt und Darstellung der Leistungskataloge entsprechen dem, was im Rahmen des ASL-Projekts definiert und vom Staatsrat für jede Verwaltungseinheit genehmigt worden ist.
+2
+Die Modalitäten für die Nachführung des Leistungskatalogs und den Zugriff
+zur Datenbank sind in der vom Staatsrat genehmigten und vom Amt für Personal und Organisation herausgegebenen Richtlinie geregelt.
+Art. 4
+Veröffentlichung der Angaben
+1
+Die Veröffentlichung der in den Leistungskatalogen enthaltenen Angaben
+bedarf der Zustimmung des Staatsrates,
+
+1
+
+122.90.21
+Die Direktionen veröffentlichen auf ihrer Website einen Auszug aus dem
+Leistungskatalog ihrer Verwaltungseinheiten. Sie halten sich dabei an die
+vom Staatsrat beschlossenen Modalitäten.
+2
+
+Art. 5
+Sonderfälle
+1
+Die LoF-Einheiten (Einheiten mit leistungsorientierter Führung) führen ihre
+Leistungskataloge nach den von der Finanzverwaltung validierten Führungsregeln und führen sie dementsprechend nach.
+2
+Das freiburger spital, das Freiburger Netz für die Pflege im Bereich psychische Gesundheit, die Fachhochschule Westschweiz – Freiburg, die Pädagogische Hochschule, die Universität, die Kantonale Sozialversicherungsanstalt,
+die Kantonale Gebäudeversicherung und das Amt für Strassenverkehr und
+Schifffahrt weisen ihre Leistungen in der ihnen eigenen, von der jeweiligen
+Direktion validierten Form aus und führen sie entsprechend nach.
+Art. 6
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. Juli 2009 in Kraft.
+
+2
+
+122.90.21
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+09.06.2009
+
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.07.2009
+2009_064
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Beschluss
+09.06.2009
+
+3
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.07.2009
+2009_064
