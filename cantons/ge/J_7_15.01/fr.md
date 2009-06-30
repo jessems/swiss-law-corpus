@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 15.01"
 title: "Règlement d’application de la loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/170023/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/170024/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30902"
 format: "pdf"
 ---
@@ -64,8 +64,8 @@ k) 4 109 F, à partir du 5 e enfant ou orphelin et pour les suivants. (10)
 2 Lorsque le bénéficiaire d'une prestation d'invalidité atteint l'âge de la retraite, son revenu minimum cantonal d'aide sociale est calculé avec les montants prévus pour la couverture
 des besoins vitaux des invalides. S'il est marié ou lié par un partenariat enregistré, le montant prévu pour la couverture des besoins vitaux du couple correspond aux montants prévus
 sous lettres g ou h, mentionnés ci-dessus.(5)
-3 Le forfait pour dépenses personnelles s'élève à 3 600 F par an pour les personnes âgées et à 4 800 F par an pour les personnes invalides. Il est versé par mensualités avec la
-prestation. Il est de 120 F par an lorsque la personne dispose d'un montant capitalisé de 1 200 F pour les personnes âgées, respectivement 1 600 F pour les personnes invalides. (8)
+3 Le forfait pour dépenses personnelles s'élève à 3 600 F par an pour les personnes âgées et à 5 400 F par an pour les personnes invalides. Il est versé par mensualités avec la
+prestation. Il est de 120 F par an lorsque la personne dispose d'un montant capitalisé de 1 200 F pour les personnes âgées, respectivement 1 800 F pour les personnes invalides. (11)
 Art. 4 (8)
 Art. 5 Calcul de la fortune
 La vente d’une exploitation agricole est admise à sa valeur de rendement lorsque l’acheteur est un membre de la famille.
@@ -211,6 +211,7 @@ survivants et à l’assurance-invalidité
 20.02.2008
 11.11.2008
 26.11.2008
+17.06.2009
 
 01.01.2005
 01.01.2007
@@ -219,6 +220,7 @@ survivants et à l’assurance-invalidité
 01.01.2008
 11.11.2008
 01.01.2009
+01.07.2009
 
 Modifications :
 1. n.t. : 3/1, 4/1, 13
@@ -233,3 +235,4 @@ n.t. : 9/4, 14, chap. IV
 8. n.t. : 1°cons., 3/3; a. : 4
 9. n.t. : rectification selon 7C/1, B 2 05 (6/2b, 7A/2, 7A/4, 8/1, 9/3, 11, 14/1, 14/3, 14/4, 17/1, 17/2, 17/3, 18/2, 19/1, 19/2)
 10. n.t. : 2°cons., 3/1
+11. n.t. : 3/3
