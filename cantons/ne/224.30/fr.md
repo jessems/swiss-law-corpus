@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "224.30"
 title: "Arrêté d'exécution de la loi d'introduction de la loi fédérale sur le bail à ferme agricole"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57732/fr"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/57733/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10928"
 format: "pdf"
 ---
@@ -17,9 +17,11 @@ décembre
 Arrêté
 d'exécution de la loi d'introduction de la loi fédérale
 sur le bail à ferme agricole
+§
 
 Etat au
-24 mai 2006
+er
+1 juillet 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi d'introduction de la loi fédérale sur le bail à ferme agricole, du 14
@@ -51,6 +53,7 @@ La commission choisit le vice-président parmi ses membres.
 
 La commission peut constituer dans son sein une ou plusieurs souscommissions, composées de trois membres au moins, permanentes ou
 occasionnelles, pour examiner certaines affaires.
+
 5
 
 Le président ou le vice-président en font d'office partie.
@@ -63,10 +66,13 @@ Les sous-commissions ont les compétences de l'autorité d'opposition.
 
 La commission dispose d'un secrétariat qui est confié à la chambre
 neuchâteloise d'agriculture et de viticulture.
+
 b) tâches du
 président
 
-Art. 3 1Le président, le cas échéant le vice-président, prend toutes les
+1
+
+Art. 3 Le président, le cas échéant le vice-président, prend toutes les
 mesures qu'il juge utiles pour que les tâches confiées par la loi à l'autorité
 d'opposition soient exécutées.
 2
@@ -82,11 +88,8 @@ Art. 4 1Les délibérations sont dirigées par le président ou par le viceprés
 
 Cinq membres au moins doivent être présents pour que la commission puisse
 délibérer et statuer valablement.
-3
 
-Le quorum est de trois membres au moins pour les sous-commissions.
-
-RLN XII 184
+§RLN XII 184
 1)
 RSN 224.3
 2)
@@ -95,17 +98,24 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 1
 
 224.30
+3
+
+Le quorum est de trois membres au moins pour les sous-commissions.
+
 4
 
 La commission et les sous-commissions statuent sur l'opportunité de faire
 opposition à la majorité des membres présents.
+
 5
 
 Le président ou le vice-président ne vote pas, mais il départage en cas
 d'égalité des voix.
 d) indemnités
 
-Art. 5 1L'indemnité due aux membres est celle prévue pour les membres des
+1
+
+Art. 5 L'indemnité due aux membres est celle prévue pour les membres des
 commissions du Grand Conseil.
 2
 
@@ -130,8 +140,8 @@ Commission de
 conciliation
 a) composition
 
-Art. 7 1La commission de conciliation prévue à l'article 15 de la loi se
-compose de trois membres et de deux suppléants.
+Art. 73) 1La commission de conciliation prévue à l'article 15 de la loi se
+compose de trois membres et de quatre suppléants.
 2
 
 Le Conseil d'Etat choisit le président parmi les membres de la commission.
@@ -148,6 +158,7 @@ se présenter personnellement.
 
 Il peut dispenser une partie de se présenter, si celle-ci est assistée par un
 mandataire autorisé à plaider devant le Tribunal de district.
+
 3
 
 En règle générale, la conciliation doit être tentée au cours d'une unique
@@ -165,6 +176,7 @@ Seuls les documents et la visite des lieux sont admis à titre de preuve.
 
 La partie qui entend faire usage d'un document dans la procédure judiciaire
 est tenue de le communiquer à la commission de conciliation.
+
 d) délibérations
 
 Art. 10
@@ -181,20 +193,28 @@ présents.
 
 L'audience a lieu à huis clos en la seule présence des parties, le cas échéant
 de leur mandataire.
+
 4
 
 Les déclarations des parties ne sont pas consignées dans un procès-verbal et
 ne peuvent être invoquées dans la procédure judiciaire.
+
+3)
+
+2
+
+er
+
+Teneur selon A du 1 juillet 2009 (FO 2009 N° 26)
+
+224.30
 e) défaut de
 comparution
 d'une partie
 
-2
-
 Art. 11 Si une partie ne se présente pas, la conciliation est présumée avoir
 échoué.
 
-224.30
 f) constatation
 
 Art. 12 1La commission constate par écrit le résultat de la procédure de
@@ -217,10 +237,12 @@ des commissions du Grand Conseil.
 
 Les frais de secrétariat sont à la charge de l'Etat et couverts à raison de 150
 francs par dossier.
+
 Abrogation
 
 Art. 15 L'arrêté d'exécution de l'ordonnance concernant le contrôle des
-fermages agricoles, du 12 janvier 19543), est abrogé.
+4)
+fermages agricoles, du 12 janvier 1954 , est abrogé.
 
 Entrée en vigueur
 
@@ -235,7 +257,7 @@ Le présent arrêté entre en vigueur le 1er janvier 1987.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-3)
+4)
 
 RLN II 512
 
