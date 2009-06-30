@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "211.51.1.1"
 title: "ARRÊTÉ concernant l'acquisition d'immeubles par des personnes à l'étranger sur le territoire de la Commune de Chardonne"
 lang: "fr"
-version: "1998-02-25"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/163895c6-41df-4099-850b-b29e625db714/html"
+version: "2009-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6bc16cb3-2709-48b8-9114-c62c48bccbbc/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24210"
 format: "portal-html"
 ---
@@ -47,12 +47,12 @@ arrête
 
 <sup>1</sup> L'acquisition n'est autorisée qu'à concurrence d'une quote-part déterminée des locaux d'habitation (art. 13, al. 1, litt c LFAIE[^1] ) en limitant les autorisations comme suit :
 
-- a. concernant les zones d'habitation moyenne densité. faible densité A et B ainsi que la zone de Beaumaroche
+- a. concernant les zones d'habitation moyenne densité, faible densité A et B ainsi que la zone de Beaumaroche
   - 1 autorisation pour les bâtiments de 2 à 4 logements ;
   - 2 autorisations pour les bâtiments de 5 à 6 logements.
 - b. concernant les PPA et PPE existants
   - PPA de Paudille
-    - 8 autorisations pour les bâtiments, A, B, C, D, E ;
+    - 8 autorisations pour les bâtiments A, B, C, D, E ;
     - 9 autorisations pour les bâtiments F, G, H, I, J, K ;
     - 9 autorisations pour les bâtiments M, N, L, O.
   - PPA La Garde (au maximum 2 autorisations par bâtiment)
@@ -63,6 +63,8 @@ arrête
   - PPE La Grangette (au maximum 1 autorisation par bâtiment)
     - 4 autorisations pour le secteur 5 ;
     - 4 autorisations pour le secteur 2.
+  - PPA Hôtel Le Mirador
+    - 4 autorisations pour l'aile est (bâtiment ECA No 1339a).
 
 ###### Art. 5
 
