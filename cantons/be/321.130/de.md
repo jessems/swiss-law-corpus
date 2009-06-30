@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "321.130"
 title: "Kantonale Verordnung über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/119786/de"
+version: "2009-07-01"
+source: "https://www.lexfind.ch/tolv/119789/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21704"
 format: "pdf"
 ---
@@ -86,9 +86,10 @@ nach ihr mit der gleichen Sache befasst war.
 4 Anordnungen, die nach dem 1. Januar 2005, aber vor Inkrafttreten dieser Verordnung vorgenommen
 
 wurden, sind in Anwendung von Artikel 5, 6 und 7 bis spätestens 28. Februar 2006 zu melden.
-Art. 10
+Art. 10 [Fassung vom 25. 3. 2009]
 Inkrafttreten
-Diese Verordnung tritt am 1. September 2005 in Kraft und gilt bis zum 31. Mai 2010.
+Diese Verordnung tritt am 1. September 2005 in Kraft und gilt bis zum Inkrafttreten der Schweizerischen
+Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) [BBl 2007 6977] .
 Bern, 29. Juni 2005
 Im Namen des Regierungsrates
 Der Präsident: Annoni
@@ -99,3 +100,5 @@ BAG 05–67, in Kraft am 1. 9. 2005
 Änderungen
 17.10.2007 V
 Polizeiverordnung, BAG 07–107 (Art. 17), in Kraft am 1. 1. 2008
+25.3.2009 V
+BAG 09–41, in Kraft am 1. 7. 2009
