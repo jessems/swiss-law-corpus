@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Ordinanza del 25 ottobre 2006 che istituisce provvedimenti nei confronti della Repubblica popolare democratica di Corea"
 lang: "it"
-version: "2009-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20090515/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20090515-it-pdf-a.pdf"
+version: "2009-07-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20090702/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20090702-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,12 +13,12 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica popolare democratica di Corea
-del 25 ottobre 2006 (Stato 15 maggio 2009)
+del 25 ottobre 2006 (Stato 2 luglio 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
-in esecuzione della risoluzione 1718 (2006)2 del Consiglio di sicurezza delle
-Nazioni Unite,
+in esecuzione delle risoluzioni 1718 (2006) e 1874 (2009)2 del Consiglio
+di sicurezza delle Nazioni Unite,3
 ordina:
 
 Sezione 1: Misure coercitive
@@ -29,9 +29,8 @@ di distruzione di massa
 
 1 Sono vietati la fornitura, la vendita e il transito a destinazione della Repubblica
 
-popolare democratica di Corea di carri armati da combattimento, veicoli da combattimento corazzati, sistemi d’artiglieria di grosso calibro, velivoli da combattimento,
-elicotteri d’attacco, navi da guerra, missili e sistemi di missili, nonché i relativi
-accessori e pezzi di ricambio.
+popolare democratica di Corea di materiale d’armamento d’ogni genere, compresi
+armi e munizioni, veicoli ed equipaggiamento militari, attrezzature paramilitari, nonché i relativi accessori e pezzi di ricambio.4
 2 Sono vietati la fornitura, la vendita e il transito a destinazione della Repubblica
 
 popolare democratica di Corea dei beni, comprese le tecnologie e i software, di cui
@@ -41,29 +40,45 @@ all’allegato 1.
 provenienti dalla Repubblica popolare democratica di Corea.
 4 Sono vietati la fornitura e l’ottenimento di servizi di ogni genere, compresi il
 
-finanziamento, la mediazione e la formazione tecnica, connessi con la fornitura,
-l’acquisizione, la produzione, la manutenzione e l’utilizzazione dei beni di cui ai
-capoversi 1 e 2.
-5 Sono fatte salve le disposizioni della legge del 13 dicembre 19963 sul controllo dei
-beni a duplice impiego e della legge del 13 dicembre 19964 sul materiale bellico.
+finanziamento, la mediazione, la formazione e la consulenza tecniche, connessi con
+la fornitura, la vendita, il transito, l’acquisizione, la produzione, la manutenzione o
+l’utilizzazione dei beni di cui ai capoversi 1 e 2.5
+4bis Sono vietate la fornitura e l’accettazione di mezzi finanziari di ogni genere connessi con la fornitura, la vendita, il transito, l’acquisizione, la produzione, la manutenzione o l’utilizzazione dei beni di cui ai capoversi 1 e 2.6
 
 RU 2006 4237
 RS 946.231
-S/RES/1718 (2006); disponibile al seguente indirizzo Internet dell’ONU:
-www.un.org/documents/scres.htm
+S/RES/1718 (2006) e S/RES/1874 (2009); accessibile al seguente indirizzo elettronico
+dell’ONU: www.un.org/documents/scres.htm
 3
-RS 946.202
+Nuovo testo giusta il n. I dell'O del 1° lug. 2009, in vigore dal 2 lug. 2009
+(RU 2009 3179).
 4
-RS 514.51
+Nuovo testo giusta il n. I dell'O del 1° lug. 2009, in vigore dal 2 lug. 2009
+(RU 2009 3179).
+5
+Nuovo testo giusta il n. I dell'O del 1° lug. 2009, in vigore dal 2 lug. 2009
+(RU 2009 3179).
+6
+Introdotto dal n. I dell'O del 1° lug. 2009, in vigore dal 2 lug. 2009 (RU 2009 3179).
 1
 2
 
 1
 
 946.231.127.6
-Art. 2
 
 Commercio con l'estero
+
+4ter D’intesa con gli uffici competenti del Dipartimento federale degli affari esteri
+
+(DFAE) e previa notifica al competente comitato del Consiglio di sicurezza
+dell’ONU, la Segreteria di Stato dell’economia (SECO) può autorizzare deroghe ai
+capoversi 1, 4 e 4bis per armi di piccolo calibro e armi leggere nonché per il relativo
+materiale.7
+5 Sono fatte salve le disposizioni della legge del 13 dicembre 19968 sul controllo dei
+beni a duplice impiego e della legge del 13 dicembre 19969 sul materiale bellico.
+
+Art. 2
 
 Divieto di fornire beni di lusso
 
@@ -90,6 +105,13 @@ Art. 4
 Definizioni
 
 Nella presente ordinanza si intende per:
+
+7
+8
+9
+
+2
+
 a.
 
 averi: valori patrimoniali, compresi denaro contante, assegni, crediti
@@ -105,6 +127,14 @@ b.
 blocco degli averi: l’impedimento di ogni atto che permetta la gestione o
 l’utilizzazione degli averi, fatte salve le normali operazioni amministrative
 effettuate dagli istituti finanziari;
+
+Introdotto dal n. I dell'O del 1° lug. 2009, in vigore dal 2 lug. 2009 (RU 2009 3179).
+RS 946.202
+RS 514.51
+
+Provvedimenti nei confronti della Corea (Nord)
+
+946.231.127.6
 
 c.
 
@@ -125,13 +155,6 @@ Divieto di entrata e di transito
 1 L’entrata in Svizzera o il transito attraverso la Svizzera sono vietati alle persone
 
 fisiche elencate nell’allegato 4.
-
-2
-
-Provvedimenti nei confronti della Corea (Nord)
-
-946.231.127.6
-
 2 L’Ufficio federale della migrazione (UFM) può concedere deroghe in conformità
 
 alle decisioni del competente Comitato del Consiglio di sicurezza delle Nazioni
@@ -176,14 +199,15 @@ mente all’articolo 9 LEmb.
 
 viola l’articolo 7 della presente ordinanza è punito conformemente
 all’articolo 10 LEmb.
+3
+
+946.231.127.6
+
+Commercio con l'estero
 
 3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla
 
 SECO; essa può ordinare sequestri e confische.
-
-3
-
-946.231.127.6
 
 Sezione 3: Entrata in vigore
 Art. 9
@@ -191,26 +215,24 @@ La presente ordinanza entra in vigore il 26 ottobre 2006.
 
 4
 
-Commercio con l'estero
-
 Provvedimenti nei confronti della Corea (Nord)
 
 946.231.127.6
-Allegato 15
+Allegato 110
 (art. 1 cpv. 2)
 
 Beni, compresi tecnologie e software, ai quali si applica il divieto
 di cui all’articolo 1 capoversi 2 e 3
 
-5
-6
+10
+11
 
-7
-8
+12
+13
 
 1.
 
-I beni di cui all’allegato 2, parte 1 dell’ordinanza del 25 giugno 19976 sul
+I beni di cui all’allegato 2, parte 1 dell’ordinanza del 25 giugno 199711 sul
 controllo dei beni a duplice impiego (OBDI).
 
 2.
@@ -220,7 +242,7 @@ all’esportazione recanti i codici 001–099.
 
 3.
 
-Materiali nucleari giusta l’articolo 1 dell’ordinanza del 10 dicembre 20047
+Materiali nucleari giusta l’articolo 1 dell’ordinanza del 10 dicembre 200412
 sull’energia nucleare.
 
 4.
@@ -234,7 +256,7 @@ Tutti i beni rimanenti che possono essere impiegati in relazione con sistemi
 di razzi e con aeromobili senza pilota nonché con programmi di produzione
 di armi di distruzione di massa e quelli contemplati dall’allegato 2, parte 2
 OBDI, dall’allegato 3 OBDI o dall’allegato 1 dell’ordinanza del 25 febbraio
-19988 concernente il materiale bellico (OMB).
+199813 concernente il materiale bellico (OMB).
 
 Nuovo testo giusta il n. I dell'O del DFE del 12 mag. 2009, in vigore dal 15 mag. 2009
 (RU 2009 2461).
@@ -309,7 +331,7 @@ ottici
 
 Provvedimenti nei confronti della Corea (Nord)
 
-Allegato 39
+Allegato 314
 (art. 3 cpv. 1)
 
 Persone fisiche, imprese e organizzazioni alle quali si applicano i
@@ -395,7 +417,7 @@ assembly and manufacture of such weapons.
 Abbreviazioni:
 DPRK
 
-9
+14
 
 Democratic People’s Republic of Korea
 
