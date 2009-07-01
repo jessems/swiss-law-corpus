@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Verordnung vom 25. Oktober 2006 über Massnahmen gegenüber der Demokratischen Volksrepublik Korea"
 lang: "de"
-version: "2009-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20090515/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20090515-de-pdf-a.pdf"
+version: "2009-07-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20090702/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20090702-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ Demokratischen Volksrepublik Korea
 
 946.231.127.6
 
-vom 25. Oktober 2006 (Stand am 15. Mai 2009)
+vom 25. Oktober 2006 (Stand am 2. Juli 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
-in Ausführung der Resolution 1718 (2006)2 des Sicherheitsrates der
-Vereinten Nationen,
+in Ausführung der Resolutionen 1718 (2006) und 1874 (2009)2 des Sicherheitsrates
+der Vereinten Nationen,3
 verordnet:
 
 1. Abschnitt: Zwangsmassnahmen
@@ -29,10 +29,10 @@ Art. 1
 Verbot der Lieferung und Beschaffung von Rüstungsgütern und
 Massenvernichtungswaffen
 
-1 Die Lieferung, der Verkauf und die Durchfuhr von Kampfpanzern, gepanzerten
+1 Die Lieferung, der Verkauf und die Durchfuhr von Rüstungsgütern jeder Art,
 
-Kampffahrzeugen, grosskalibrigen Artilleriesystemen, Kampfflugzeugen, Angriffshelikoptern, Kriegsschiffen, Raketen und Raketensystemen sowie von Zubehör und
-Ersatzteilen dafür nach der Demokratischen Volksrepublik Korea sind verboten.
+einschliesslich Waffen und Munition, Militärfahrzeuge und -ausrüstung, paramilitärische Ausrüstung sowie Zubehör und Ersatzteile dafür, nach der Demokratischen
+Volksrepublik Korea sind verboten.4
 2 Die Lieferung, der Verkauf und die Durchfuhr von Gütern, einschliesslich Tech-
 
 nologien und Software, nach Anhang 1 nach der Demokratischen Volksrepublik
@@ -42,31 +42,44 @@ Korea sind verboten.
 2 aus der Demokratischen Volksrepublik Korea sind verboten.
 4 Die Gewährung und die Inanspruchnahme von Dienstleistungen aller Art, ein-
 
-schliesslich Finanzierung, Vermittlungsdienste und technische Ausbildung, im
-Zusammenhang mit der Lieferung, der Beschaffung, der Herstellung, dem Unterhalt
-oder der Verwendung von Gütern nach den Absätzen 1 und 2 sind verboten.
-5 Vorbehalten
-
-bleiben die Bestimmungen des Güterkontrollgesetzes vom
-13. Dezember 19963 und des Kriegsmaterialgesetzes vom 13. Dezember 19964.
+schliesslich Finanzdienstleistungen, Vermittlungsdienste, technischer Ausbildung
+und Beratung, im Zusammenhang mit der Lieferung, dem Verkauf, der Durchfuhr,
+der Beschaffung, der Herstellung, dem Unterhalt oder der Verwendung von Gütern
+nach den Absätzen 1 und 2 sind verboten.5
+4bis Die Gewährung und die Entgegennahme von Finanzmitteln im Zusammenhang
+mit der Lieferung, dem Verkauf, der Durchfuhr, der Beschaffung, der Herstellung,
+dem Unterhalt oder der Verwendung von Gütern nach den Absätzen 1 und 2 sind
+verboten.6
 
 AS 2006 4237
 1
 SR 946.231
 2
-S/RES/1718 (2006); abrufbar unter folgender Internet-Adresse der UNO:
-www.un.org/documents/scres.htm
+S/RES/1718 (2006) und S/RES/1874 (2009); abrufbar unter folgender Internet-Adresse der
+UNO: www.un.org/documents/scres.htm
 3
-SR 946.202
+Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 2. Juli 2009 (AS 2009 3179).
 4
-SR 514.51
+Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 2. Juli 2009 (AS 2009 3179).
+5
+Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 2. Juli 2009 (AS 2009 3179).
+6
+Eingefügt durch Ziff. I der V vom 1. Juli 2009, in Kraft seit 2. Juli 2009 (AS 2009 3179).
 
 1
 
 946.231.127.6
-Art. 2
 
 Aussenhandel
+
+4ter Das Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den
+
+zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) und nach Meldung an das zuständige Komitee des UNO-Sicherheitsrates für Kleinwaffen und leichte Waffen sowie dazugehöriges Material Ausnahmen
+von den Absätzen 1, 4 und 4bis bewilligen.7
+5 Vorbehalten bleiben die Bestimmungen des Güterkontrollgesetzes vom 13. De-
+
+zember 19968 und des Kriegsmaterialgesetzes vom 13. Dezember 19969.
+Art. 2
 
 Verbot der Lieferung von Luxusgütern
 
@@ -96,10 +109,13 @@ Art. 4
 Begriffsbestimmungen
 
 In dieser Verordnung bedeuten:
+a.
+
+7
+8
+9
 
 2
-
-a.
 
 Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
 Geldforderungen, Wechsel, Geldanweisungen oder andere Zahlungsmittel,
@@ -110,6 +126,14 @@ Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen;
 Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur
 Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen
 und jedes andere Finanzierungsinstrument für Exporte;
+
+Eingefügt durch Ziff. I der V vom 1. Juli 2009, in Kraft seit 2. Juli 2009 (AS 2009 3179).
+SR 946.202
+SR 514.51
+
+Massnahmen gegenüber Korea (Nord-)
+
+946.231.127.6
 
 b.
 
@@ -127,11 +151,7 @@ Sperrung wirtschaftlicher Ressourcen: die Verhinderung ihrer Verwendung
 zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des
 Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen.
 
-Massnahmen gegenüber Korea (Nord-)
-
 Art. 5
-
-946.231.127.6
 
 Ein- und Durchreiseverbot
 
@@ -175,6 +195,13 @@ Strafbestimmungen
 
 1 Wer gegen Artikel 1, 2, 3 oder 5 verstösst, wird nach Artikel 9 EmbG bestraft.
 2 Wer gegen Artikel 7 verstösst, wird nach Artikel 10 EmbG bestraft.
+
+3
+
+946.231.127.6
+
+Aussenhandel
+
 3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
@@ -183,30 +210,27 @@ beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 Art. 9
 Diese Verordnung tritt am 26. Oktober 2006 in Kraft.
 
-3
+4
+
+Massnahmen gegenüber Korea (Nord-)
 
 946.231.127.6
-
-Aussenhandel
-
-Anhang 15
+Anhang 110
 (Art. 1 Abs. 2)
 
 Güter, einschliesslich Technologien und Software, die von den
 Verboten nach Artikel 1 Absätze 2 und 3 erfasst werden
 
-5
-6
+10
+11
 
-7
-8
-
-4
+12
+13
 
 1.
 
-Güter nach Anhang 2 Teil 1 der Güterkontrollverordnung vom 25. Juni 19976
-(GKV).
+Güter nach Anhang 2 Teil 1 der Güterkontrollverordnung vom 25. Juni
+199711 (GKV).
 
 2.
 
@@ -214,7 +238,7 @@ Güter nach Anhang 2 Teil 2 GKV. Ausgenommen sind die Exportkontrollnummern mit 
 
 3.
 
-Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom 10. Dezember 20047.
+Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom 10. Dezember 200412.
 
 4.
 
@@ -226,8 +250,8 @@ werden.
 
 Alle übrigen Güter, die im Zusammenhang mit Raketen- und unbemannten
 Luftfahrzeugsystemen sowie Massenvernichtungswaffenprogrammen verwendet werden können und die von Anhang 2 Teil 2 GKV, Anhang 3 GKV
-oder Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 19988 (KMV)
-erfasst werden.
+oder Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998 13
+(KMV) erfasst werden.
 
 Fassung gemäss Ziff. I der V des EVD vom 12. Mai 2009, in Kraft seit 15. Mai 2009
 (AS 2009 2461).
@@ -236,9 +260,12 @@ www.seco.admin.ch (> Themen > Aussenwirtschaft > Exportkontrollen > Industriepro
 SR 732.11
 SR 514.511
 
-Massnahmen gegenüber Korea (Nord-)
+5
 
 946.231.127.6
+
+Aussenhandel
+
 Anhang 2
 (Art. 2)
 
@@ -291,13 +318,13 @@ Zubehör dazu
 16. hochwertige Musikinstrumente
 17. Kunstgegenstände, Sammlungsstücke und Antiquitäten
 
-5
+6
 
 946.231.127.6
 
-Aussenhandel
+Massnahmen gegenüber Korea (Nord-)
 
-Anhang 39
+Anhang 314
 (Art. 3 Abs. 1)
 
 Natürliche Personen, Unternehmen und Organisationen,
@@ -381,18 +408,19 @@ assembly and manufacture of such weapons.
 Abkürzungen:
 DPRK
 
-9
-
-6
+14
 
 Democratic People’s Republic of Korea
 
 Fassung gemäss Ziff. I der V des EVD vom 12. Mai 2009, in Kraft seit 15. Mai 2009
 (AS 2009 2461).
 
-Massnahmen gegenüber Korea (Nord-)
+7
 
 946.231.127.6
+
+Aussenhandel
+
 Anhang 4
 (Art. 5 Abs. 1)
 
@@ -402,10 +430,4 @@ Dieser Anhang enthält zurzeit keine Einträge, da das zuständige Sanktionskomi
 des UNO-Sicherheitsrates bzw. der Sicherheitsrat selbst noch keine Namensliste
 veröffentlicht hat.
 
-7
-
-946.231.127.6
-
 8
-
-Aussenhandel

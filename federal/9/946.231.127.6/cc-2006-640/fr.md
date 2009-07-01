@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Ordonnance du 25 octobre 2006 instituant des mesures à l'encontre de la République populaire démocratique de Corée"
 lang: "fr"
-version: "2009-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20090515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20090515-fr-pdf-a.pdf"
+version: "2009-07-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20090702/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20090702-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,13 +13,12 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de la République
 populaire démocratique de Corée
-du 25 octobre 2006 (Etat le 15
-
-mai 2009)
+du 25 octobre 2006 (Etat le 2 juillet 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
-vu la résolution 1718 (2006)2 du Conseil de sécurité des Nations Unies,
+en exécution des résolutions 1718 (2006) et 1874 (2009)2 du Conseil de sécurité
+des Nations Unies,3
 arrête:
 
 Section 1
@@ -33,10 +32,8 @@ d’équipement militaires et des armes de destruction massive
 
 1 La fourniture, la vente et le transit à destination de la République populaire démo-
 
-cratique de Corée de chars de combat, de véhicules blindés de combat, de systèmes
-d’artillerie de gros calibre, d’avions de combat, d’hélicoptères d’attaque, de navires
-de guerre, de missiles et lanceurs de missiles ainsi que de leurs accessoires et pièces
-de rechange, sont interdits.
+cratique de Corée de biens d’équipement militaires de toute sorte, y compris les
+armes et les munitions, les véhicules et les équipements militaires, le matériel paramilitaire, de même que leurs accessoires et pièces de rechange, sont interdits. 4
 2 La fourniture, la vente et le transit à destination de la République populaire démo-
 
 cratique de Corée des biens, y compris les technologies et les logiciels, cités à
@@ -44,35 +41,51 @@ l’annexe 1 sont interdits.
 3 L’acquisition, l’achat et le transit en provenance de la République populaire démo-
 
 cratique de Corée des biens cités aux al. 1 et 2 sont interdits.
-4 La fourniture et l’obtention de services de toute sorte, y compris le financement, le
+4 La fourniture et l’obtention de services de toute sorte, y compris les services finan-
 
-courtage et la formation technique, liés à la fourniture, à l’acquisition, à la fabrication, à l’entretien et à l’utilisation des biens cités aux al. 1 et 2 sont interdits.
-5 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens3 et de la
-
-loi fédérale du 13 décembre 1996 sur le matériel de guerre4 sont réservées.
-Art. 2
-
-Interdiction de fournir des articles de luxe
-
-La fourniture, la vente et le transit à destination de la République populaire démocratique de Corée d’articles de luxe cités à l’annexe 2 sont interdits.
+ciers, les services de courtage, la formation et les conseils techniques, liés à la
+livraison, à la vente, au transit, à l’acquisition, à la fabrication, à l’entretien et à
+l’utilisation des biens cités aux al. 1 et 2 sont interdits. 5
 
 RO 2006 4237
 1
 RS 946.231
 2
-S/RES/1718 (2006); accessible sur le site de l’ONU à l’adresse:
-www.un.org./french/documents/scres.htm
+S/RES/1718 (2006) et S/RES/1874 (2009); accessibles sur le site de l’ONU à l’adresse:
+www.un.org/french/documents/scres.htm.
 3
-RS 946.202
+Nouvelle teneur selon le ch. I de l'O du 1er juillet 2009, en vigueur depuis le 2 juillet 2009
+(RO 2009 3179).
 4
-RS 514.51
+Nouvelle teneur selon le ch. I de l'O du 1er juillet 2009, en vigueur depuis le 2 juillet 2009
+(RO 2009 3179).
+5
+Nouvelle teneur selon le ch. I de l'O du 1er juillet 2009, en vigueur depuis le 2 juillet 2009
+(RO 2009 3179).
 
 1
 
 946.231.127.6
-Art. 3
 
 Commerce extérieur
+
+4bis L’octroi et la réception de moyens financiers liés à la livraison, à la vente, au
+transit, à l’acquisition, à la fabrication, à l’entretien et à l’utilisation des biens cités
+aux al. 1 et 2 sont interdits. 6
+4ter Le Secrétariat d’Etat à l’économie (SECO) peut, après consultation des services
+
+compétents du Département fédéral des affaires étrangères (DFAE) et après avoir
+avisé le comité compétent du Conseil de sécurité de l’ONU, autoriser des exceptions
+aux interdictions prévues aux al. 1, 4 et 4bis pour les armes légères et de petit calibre.7
+5 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens8 et de la
+
+loi fédérale du 13 décembre 1996 sur le matériel de guerre9 sont réservées.
+Art. 2
+
+Interdiction de fournir des articles de luxe
+
+La fourniture, la vente et le transit à destination de la République populaire démocratique de Corée d’articles de luxe cités à l’annexe 2 sont interdits.
+Art. 3
 
 Gel des avoirs et des ressources économiques
 
@@ -96,14 +109,31 @@ Définitions
 Au sens de la présente ordonnance, on entend par:
 a.
 
+6
+7
+8
+9
+
+2
+
 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
 créances monétaires, les lettres de change, les mandats ou autres moyens de
 paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les
 options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes
 ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution
+Introduit par le ch. I de l'O du 1er juillet 2009, en vigueur depuis le 2 juillet 2009
+(RO 2009 3179).
+Introduit par le ch. I de l'O du 1er juillet 2009, en vigueur depuis le 2 juillet 2009
+(RO 2009 3179).
+RS 946.202
+RS 514.51
+
+Mesures à l'encontre de la Corée (Nord)
+
+946.231.127.6
+
 de contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à des
 fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
-
 b.
 
 gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
@@ -131,10 +161,6 @@ citées à l’annexe 4.
 mité avec les décisions du comité compétent du Conseil de sécurité des Nations
 Unies ou si la protection d’intérêts suisses l’exige.
 
-2
-
-Mesures à l'encontre de la Corée (Nord)
-
 Section 2
 
 Exécution et dispositions pénales
@@ -142,8 +168,6 @@ Exécution et dispositions pénales
 Art. 6
 
 Contrôle et exécution
-
-946.231.127.6
 
 1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 1, 2 et 3.
 2 L’ODM
@@ -167,7 +191,13 @@ coup du gel prévu à l’art. 3, al. 1, doivent les déclarer sans délai au SE
 2 La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des
 
 avoirs et des ressources économiques gelés.
+
+3
+
+946.231.127.6
 Art. 8
+
+Commerce extérieur
 
 Dispositions pénales
 
@@ -188,30 +218,27 @@ Entrée en vigueur
 Art. 9
 La présente ordonnance entre en vigueur le 26 octobre 2006.
 
-3
+4
+
+Mesures à l'encontre de la Corée (Nord)
 
 946.231.127.6
-
-Commerce extérieur
-
-Annexe 15
+Annexe 110
 (art. 1, al. 2)
 
 Biens, y compris les technologies et les logiciels, visés par
 les interdictions prévues à l’art. 1, al. 2 et 3
 
-5
-6
+10
+11
 
-7
-8
-
-4
+12
+13
 
 1.
 
 Biens cités à l’annexe 2, partie 1 de l’ordonnance du 25 juin 1997 sur le
-contrôle des biens (OCB)6.
+contrôle des biens (OCB)11.
 
 2.
 
@@ -221,7 +248,7 @@ l’exportation portant les codes 001 à 099 sont exclus.
 3.
 
 Les matières nucléaires citées à l’art 1 de l’ordonnance du 10 décembre
-2004 sur l’énergie nucléaire7.
+2004 sur l’énergie nucléaire12.
 
 4.
 
@@ -230,7 +257,7 @@ Les systèmes complets de fusées et de véhicules aériens sans pilote, y compr
 5.
 
 Tous les autres biens cités à l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou
-à l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre8,
+à l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre13,
 pouvant être utilisés en relation avec des systèmes de fusées et de véhicules
 aériens sans pilote ainsi que des programmes d’armes de destruction massive.
 
@@ -242,9 +269,12 @@ l’exportation > Produits industriels [Dual-Use] > Bases légales/Listes des bi
 RS 732.11
 RS 514.511
 
-Mesures à l'encontre de la Corée (Nord)
+5
 
 946.231.127.6
+
+Commerce extérieur
+
 Annexe 2
 (art. 2)
 
@@ -299,13 +329,13 @@ leurs accessoires et pièces de rechange
 16. Instruments de musique de haute valeur
 17. Objets d’art, de collection ou d’antiquité
 
-5
+6
 
 946.231.127.6
 
-Commerce extérieur
+Mesures à l'encontre de la Corée (Nord)
 
-Annexe 39
+Annexe 314
 (art. 3, al. 1)
 
 Personnes physiques, entreprises et entités soumises aux
@@ -391,18 +421,19 @@ assembly and manufacture of such weapons.
 Abréviations:
 DPRK
 
-9
-
-6
+14
 
 Democratic People’s Republic of Korea
 
 Nouvelle teneur selon le ch. I de l'O du DFE du 12 mai 2009, en vigueur depuis le
 15 mai 2009 (RO 2009 2461).
 
-Mesures à l'encontre de la Corée (Nord)
+7
 
 946.231.127.6
+
+Commerce extérieur
+
 Annexe 4
 (art. 5, al. 1)
 
@@ -412,10 +443,4 @@ La présente annexe sera complétée dès que le comité de sanctions compétent
 Conseil de sécurité de l’ONU ou le Conseil de sécurité lui-même aura publié une
 liste de noms.
 
-7
-
-946.231.127.6
-
 8
-
-Commerce extérieur
