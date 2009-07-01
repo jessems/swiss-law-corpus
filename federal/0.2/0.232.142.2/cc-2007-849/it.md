@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/849"
 title: "Convenzione del 5 ottobre 1973 sul brevetto europeo, riveduta a Monaco il 29 novembre 2000 (CBE 2000)"
 short: "CBE 2000"
 lang: "it"
-version: "2007-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/849/20071213/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-849-20071213-it-pdf-a.pdf"
+version: "2009-07-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/849/20090702/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-849-20090702-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 16 dicembre 20052
 Strumento di ratifica depositato dalla Svizzera il 12 giugno 2006
 Entrata in vigore per la Svizzera il 13 dicembre 2007
 
-(Stato 13 dicembre 2007)
+(Stato 2 luglio 2009)
 
 Parte prima
 Disposizioni generali e istituzionali
@@ -3118,7 +3118,7 @@ RU 2007 7133
 
 Brevetto europeo. Conv.
 
-Campo d’applicazione il 13 dicembre 200718
+Campo d'applicazione il 2 luglio 200918
 Stati partecipanti
 
 Ratifica
@@ -3133,21 +3133,26 @@ Croazia
 Danimarca
 Estonia
 Finlandia
+Francia
 Germania
 Grecia
 Irlanda
 Islanda
+Italia
 Lettonia
 Liechtenstein
 Lituania
 Lussemburgo
+Macedonia
 Malta
 Monaco
 Norvegia
 Paesi Bassi
 Polonia
+Portogallo
 Regno Unito
 Romania
+San Marino
 Slovacchia
 Slovenia
 Spagna
@@ -3165,21 +3170,26 @@ Ungheria
 20 novembre
 30 aprile
 23 dicembre
+5 dicembre
 31 ottobre
 13 dicembre
 16 luglio
 31 agosto
+6 dicembre
 5 aprile
 23 novembre
 3 settembre
 18 settembre
+28 ottobre
 1° dicembre
 12 novembre
 5 ottobre
 4 ottobre
 30 dicembre
+12 dicembre
 26 maggio
 12 dicembre
+21 aprile
 17 aprile
 18 settembre
 12 agosto
@@ -3202,20 +3212,25 @@ Entrata in vigore
 2002 A
 2005 A
 2007
+2007
 2005
 2007 A
 2004 A
+2007
 2005 A
 2006
 2004 A
 2007
+2008 A
 2006 A
 2003
 2007
 2006
 2003 A
+2007
 2005
 2002 A
+2009 A
 2002 A
 2002 A
 2003
@@ -3246,8 +3261,13 @@ Entrata in vigore
 1° gennaio
 13 dicembre
 13 dicembre
+1° gennaio
 13 dicembre
 13 dicembre
+13 dicembre
+13 dicembre
+13 dicembre
+1° luglio
 13 dicembre
 13 dicembre
 13 dicembre
@@ -3275,11 +3295,16 @@ Entrata in vigore
 2007
 2007
 2007
+2009
+2007
+2007
 2008
 2007
 2007
 2007
 2007
+2007
+2009
 2007
 2007
 2007
@@ -3288,8 +3313,8 @@ Entrata in vigore
 2007
 2007
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 55
 
