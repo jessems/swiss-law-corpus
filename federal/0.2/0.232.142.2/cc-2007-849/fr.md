@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/849"
 title: "Convention du 5 octobre 1973 sur le brevet européen, revisée à Munich le 29 novembre 2000 (CBE 2000)"
 short: "CBE 2000"
 lang: "fr"
-version: "2007-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/849/20071213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-849-20071213-fr-pdf-a.pdf"
+version: "2009-07-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/849/20090702/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-849-20090702-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 16 décembre 20051
 Instrument de ratification déposé par la Suisse le 12 juin 2006
 Entrée en vigueur pour la Suisse le 13 décembre 2007
 
-(Etat le 13 décembre 2007)
+(Etat le 2 juillet 2009)
 
 Première partie
 Dispositions générales et institutionnelles
@@ -1942,7 +1942,8 @@ Révision préjudicielle
 (1) Si l’instance dont la décision est attaquée considère le recours comme recevable
 et fondé, elle doit y faire droit. Cette disposition ne s’applique pas lorsque la procédure oppose le requérant à une autre partie.
 (2) S’il n’est pas fait droit au recours dans un délai d’un mois après réception du
-mémoire exposant les motifs, le recours doit être immédiatement déféré à la chambre de recours, sans avis sur le fond.
+mémoire exposant les motifs, le recours doit être immédiatement déféré à la
+chambre de recours, sans avis sur le fond.
 Art. 110
 
 Examen du recours
@@ -2354,8 +2355,7 @@ Art. 132
 
 Echange de publications
 
-(1) L’Office européen des brevets et les services centraux de la propriété industrielle des Etats contractants échangent sur requête, pour leurs propres besoins et
-gratuitement, un ou plusieurs exemplaires de leurs publications respectives.
+(1) L’Office européen des brevets et les services centraux de la propriété industrielle des Etats contractants échangent sur requête, pour leurs propres besoins et gratuitement, un ou plusieurs exemplaires de leurs publications respectives.
 (2) L’Office européen des brevets peut conclure des accords portant sur l’échange
 ou l’envoi de publications.
 
@@ -2697,8 +2697,8 @@ Pour autant qu’un groupe d’Etats contractants ait attribué des tâches supp
 à l’Office européen des brevets au sens de l’art. 143, il prend à sa charge les frais
 qu’entraîne pour l’Organisation l’exécution de ces tâches. Si des instances spéciales
 ont été instituées au sein de l’Office européen des brevets pour l’exécution de ces
-tâches supplémentaires, le groupe d’Etats contractants prend à sa charge les dépenses de personnel, de locaux et de matériel imputables auxdites instances. Les art. 39,
-par. 3 et 4, 41 et 47 sont applicables.
+tâches supplémentaires, le groupe d’Etats contractants prend à sa charge les dépenses de personnel, de locaux et de matériel imputables auxdites instances. Les
+art. 39, par. 3 et 4, 41 et 47 sont applicables.
 Art. 147
 
 Versements au titre des taxes de maintien en vigueur du brevet
@@ -2853,8 +2853,8 @@ let. a).
 (2) Une demande internationale pour laquelle l’Office européen des brevets est
 office désigné ou élu et à laquelle une date de dépôt internationale a été attribuée a la
 valeur d’une demande européenne régulière (demande euro-PCT).
-(3) La publication internationale d’une demande euro-PCT dans une langue officielle de l’Office européen des brevets remplace la publication de la demande de
-brevet européen et elle est mentionnée au Bulletin européen des brevets.
+(3) La publication internationale d’une demande euro-PCT dans une langue officielle de l’Office européen des brevets remplace la publication de la demande de brevet
+européen et elle est mentionnée au Bulletin européen des brevets.
 (4) Si la demande euro-PCT est publiée dans une autre langue, une traduction dans
 une des langues officielles doit être produite auprès de l’Office européen des brevets, qui la publie. Sous réserve de l’art. 67, par. 3, la protection provisoire prévue à
 l’art. 67, par. 1 et 2, n’est assurée qu’à partir de la date de cette publication.
@@ -3205,7 +3205,7 @@ RO 2007 7133
 
 Propriété industrielle
 
-Champ d’application le 13 décembre 200717
+Champ d’application le 2 juillet 200917
 Etats parties
 
 Ratification
@@ -3221,26 +3221,31 @@ Danemark
 Espagne
 Estonie
 Finlande
+France
 Grèce
 Hongrie
 Irlande
 Islande
+Italie
 Lettonie
 Liechtenstein
 Lituanie
 Luxembourg
+Macédoine
 Malte
 Monaco
 Norvège
 Pays-Bas
 Pologne
+Portugal
 République tchèque
 Roumanie
 Royaume-Uni
+Saint-Marin
 Slovaquie
 Slovénie
-Suisse
 Suède
+Suisse
 Turquie
 
 31 octobre
@@ -3253,26 +3258,31 @@ Turquie
 13 août
 30 avril
 23 décembre
+5 décembre
 13 décembre
 28 octobre
 16 juillet
 31 août
+6 décembre
 5 avril
 23 novembre
 3 septembre
 18 septembre
+28 octobre
 1er décembre
 12 novembre
 5 octobre
 4 octobre
 30 décembre
+12 décembre
 30 avril
 12 décembre
 26 mai
+21 avril
 17 avril
 18 septembre
-12 juin
 21 septembre
+12 juin
 12 novembre
 
 17
@@ -3291,27 +3301,32 @@ Entrée en vigueur
 2003
 2002 A
 2005 A
+2007
 2005
 2002 A
 2007 A
 2004 A
+2007
 2005 A
 2006
 2004 A
 2007
+2008 A
 2006 A
 2003
 2007
 2006
 2003 A
+2007
 2002 A
 2002 A
 2005
+2009 A
 2002 A
 2002 A
+2007
 2006
 2007
-2007
 
 13 décembre
 13 décembre
@@ -3336,9 +3351,14 @@ Entrée en vigueur
 1er janvier
 13 décembre
 13 décembre
+1er janvier
 13 décembre
 13 décembre
 13 décembre
+13 décembre
+13 décembre
+13 décembre
+1er juillet
 13 décembre
 13 décembre
 13 décembre
@@ -3365,12 +3385,17 @@ Entrée en vigueur
 2007
 2007
 2007
+2009
+2007
+2007
 2008
 2007
 2007
 2007
 2007
 2007
+2007
+2009
 2007
 2007
 2007
@@ -3378,4 +3403,4 @@ Entrée en vigueur
 2007
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-((http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).

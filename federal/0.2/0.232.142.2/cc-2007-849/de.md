@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/849"
 title: "Europäisches Patentübereinkommen vom 5. Oktober 1973, revidiert in München am 29. November 2000 (EPÜ 2000)"
 short: "EPÜ 2000"
 lang: "de"
-version: "2007-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/849/20071213/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-849-20071213-de-pdf-a.pdf"
+version: "2009-07-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/849/20090702/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-849-20090702-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 16. Dezember 20051
 Schweizerische Ratifikationsurkunde hinterlegt am 12. Juni 2006
 In Kraft getreten für die Schweiz am 13. Dezember 2007
 
-(Stand am 13. Dezember 2007)
+(Stand am 2. Juli 2009)
 
 Erster Teil
 Allgemeine und institutionelle Vorschriften
@@ -994,8 +994,7 @@ Pflanzensorten oder Tierrassen sowie im Wesentlichen biologische Verfahren zur Z
 
 c)
 
-Verfahren zur chirurgischen oder therapeutischen Behandlung des menschlichen oder tierischen Körpers und Diagnostizierverfahren, die am menschlichen oder tierischen Körper vorgenommen werden. Dies gilt nicht für Erzeugnisse, insbesondere Stoffe oder Stoffgemische, zur Anwendung in
-einem dieser Verfahren.
+Verfahren zur chirurgischen oder therapeutischen Behandlung des menschlichen oder tierischen Körpers und Diagnostizierverfahren, die am menschlichen oder tierischen Körper vorgenommen werden. Dies gilt nicht für Erzeugnisse, insbesondere Stoffe oder Stoffgemische, zur Anwendung in einem dieser Verfahren.
 
 Art. 54
 
@@ -1018,6 +1017,7 @@ Art. 55
 Unschädliche Offenbarungen
 
 (1) Für die Anwendung des Artikels 54 bleibt eine Offenbarung der Erfindung ausser Betracht, wenn sie nicht früher als sechs Monate vor Einreichung der europäischen Patentanmeldung erfolgt ist und unmittelbar oder mittelbar zurückgeht:
+
 18
 
 Europäisches Patentübereinkommen
@@ -1096,8 +1096,8 @@ Art. 61
 
 Anmeldung europäischer Patente durch Nichtberechtigte
 
-(1) Wird durch rechtskräftige Entscheidung der Anspruch auf Erteilung des europäischen Patents einer Person zugesprochen, die nicht der Anmelder ist, so kann diese
-Person nach Massgabe der Ausführungsordnung
+(1) Wird durch rechtskräftige Entscheidung der Anspruch auf Erteilung des europäischen Patents einer Person zugesprochen, die nicht der Anmelder ist, so kann
+diese Person nach Massgabe der Ausführungsordnung
 a)
 
 die europäische Patentanmeldung anstelle des Anmelders als eigene Anmeldung weiterverfolgen,
@@ -1279,10 +1279,10 @@ b)
 Gewerblicher Rechtsschutz
 
 kann vorsehen, dass derjenige, der in diesem Staat in gutem Glauben eine
-Erfindung in Benutzung genommen oder wirkliche und ernsthafte Veranstaltungen zur Benutzung einer Erfindung getroffen hat, deren Benutzung keine
-Verletzung der Anmeldung oder des Patents in der Fassung der ursprünglichen Übersetzung darstellen würde, nach Eintritt der rechtlichen Wirkung
-der berichtigten Übersetzung die Benutzung in seinem Betrieb oder für die
-Bedürfnisse seines Betriebs unentgeltlich fortsetzen darf.
+Erfindung in Benutzung genommen oder wirkliche und ernsthafte Veranstaltungen zur Benutzung einer Erfindung getroffen hat, deren Benutzung
+keine Verletzung der Anmeldung oder des Patents in der Fassung der ursprünglichen Übersetzung darstellen würde, nach Eintritt der rechtlichen
+Wirkung der berichtigten Übersetzung die Benutzung in seinem Betrieb oder
+für die Bedürfnisse seines Betriebs unentgeltlich fortsetzen darf.
 
 Kapitel IV
 Die europäische Patentanmeldung als Gegenstand des Vermögens
@@ -1540,7 +1540,8 @@ Art. 89
 
 Wirkung des Prioritätsrechts
 
-Das Prioritätsrecht hat die Wirkung, dass für die Anwendung des Artikels 54 Absätze 2 und 3 und des Artikels 60 Absatz 2 der Prioritätstag als Anmeldetag der europäischen Patentanmeldung gilt.
+Das Prioritätsrecht hat die Wirkung, dass für die Anwendung des Artikels 54 Absätze 2 und 3 und des Artikels 60 Absatz 2 der Prioritätstag als Anmeldetag der
+europäischen Patentanmeldung gilt.
 
 28
 
@@ -1920,11 +1921,9 @@ Entscheidung auf und ordnet nach Massgabe der Ausführungsordnung die Wiederaufn
 Gewerblicher Rechtsschutz
 
 (6) Wer in einem benannten Vertragsstaat in gutem Glauben die Erfindung, die
-Gegenstand einer veröffentlichten europäischen Patentanmeldung oder eines europäischen Patents ist, in der Zeit zwischen dem Erlass der Beschwerdekammerentscheidung und der Bekanntmachung des Hinweises auf die Entscheidung der Grossen
-Beschwerdekammer über den Überprüfungsantrag im Europäischen Patentblatt in
-Benutzung genommen oder wirkliche und ernsthafte Veranstaltungen zur Benutzung
-getroffen hat, darf die Benutzung in seinem Betrieb oder für die Bedürfnisse seines
-Betriebs unentgeltlich fortsetzen.
+Gegenstand einer veröffentlichten europäischen Patentanmeldung oder eines europäischen Patents ist, in der Zeit zwischen dem Erlass der Beschwerdekammerentscheidung und der Bekanntmachung des Hinweises auf die Entscheidung der Grossen Beschwerdekammer über den Überprüfungsantrag im Europäischen Patentblatt
+in Benutzung genommen oder wirkliche und ernsthafte Veranstaltungen zur Benutzung getroffen hat, darf die Benutzung in seinem Betrieb oder für die Bedürfnisse
+seines Betriebs unentgeltlich fortsetzen.
 
 Siebenter Teil
 Gemeinsame Vorschriften
@@ -2314,8 +2313,7 @@ Europäisches Patentübereinkommen
 (6) Jede Person, die in der Liste der zugelassenen Vertreter eingetragen ist, ist
 berechtigt, zur Ausübung ihrer Tätigkeit als zugelassener Vertreter einen Geschäftssitz in jedem Vertragsstaat zu begründen, in dem die Verfahren durchgeführt werden, die durch dieses Übereinkommen unter Berücksichtigung des dem Übereinkommen beigefügten Zentralisierungsprotokolls7 geschaffen worden sind. Die
 Behörden dieses Staats können diese Berechtigung nur im Einzelfall in Anwendung
-der zum Schutz der öffentlichen Sicherheit und Ordnung erlassenen Rechtsvorschriften entziehen. Vor einer solchen Massnahme ist der Präsident des Europäischen
-Patentamts zu hören.
+der zum Schutz der öffentlichen Sicherheit und Ordnung erlassenen Rechtsvorschriften entziehen. Vor einer solchen Massnahme ist der Präsident des Europäischen Patentamts zu hören.
 (7) Der Präsident des Europäischen Patentamts kann Befreiung erteilen:
 a)
 
@@ -2340,8 +2338,7 @@ Institut der beim Europäischen Patentamt zugelassenen Vertreter
 (1) Der Verwaltungsrat ist befugt, Vorschriften zu erlassen und zu ändern über:
 a)
 
-das Institut der beim Europäischen Patentamt zugelassenen Vertreter, im
-folgenden Institut genannt;
+das Institut der beim Europäischen Patentamt zugelassenen Vertreter, im folgenden Institut genannt;
 
 b)
 
@@ -3041,7 +3038,7 @@ AS 2007 7133
 
 Europäisches Patentübereinkommen
 
-Geltungsbereich am 13. Dezember 200717
+Geltungsbereich am 2. Juli 200917
 Vertragsstaaten
 
 Ratifikation
@@ -3055,21 +3052,26 @@ Deutschland
 Dänemark
 Estland
 Finnland
+Frankreich
 Griechenland
 Irland
 Island
+Italien
 Kroatien
 Lettland
 Liechtenstein
 Litauen
 Luxemburg
 Malta
+Mazedonien
 Monaco
 Niederlande
 Norwegen
 Österreich
 Polen
+Portugal
 Rumänien
+San Marino
 Schweden
 Schweiz
 Slowakei
@@ -3091,11 +3093,13 @@ Zypern
 30. April
 2002 B
 23. Dezember 2005 B
+5. Dezember 2007
 13. Dezember 2005
 16. Juli
 2007 B
 31. August
 2004 B
+6. Dezember 2007
 31. Oktober
 2007 B
 5. April
@@ -3104,6 +3108,8 @@ Zypern
 3. September 2004 B
 18. September 2007
 1. Dezember 2006 B
+28. Oktober
+2008 B
 12. November 2003
 4. Oktober
 2006
@@ -3112,7 +3118,10 @@ Zypern
 6. Juni
 2006
 30. Dezember 2003 B
+12. Dezember 2007
 12. Dezember 2002 B
+21. April
+2009 B
 21. September 2007
 12. Juni
 2006
@@ -3140,13 +3149,6 @@ Zypern
 13. Dezember 2007
 13. Dezember 2007
 13. Dezember 2007
-1. Januar
-2008
-13. Dezember 2007
-13. Dezember 2007
-13. Dezember 2007
-13. Dezember 2007
-13. Dezember 2007
 13. Dezember 2007
 13. Dezember 2007
 1. Januar
@@ -3154,6 +3156,20 @@ Zypern
 13. Dezember 2007
 13. Dezember 2007
 13. Dezember 2007
+13. Dezember 2007
+13. Dezember 2007
+1. Januar
+2009
+13. Dezember 2007
+13. Dezember 2007
+1. Januar
+2008
+13. Dezember 2007
+13. Dezember 2007
+13. Dezember 2007
+13. Dezember 2007
+1. Juli
+2009
 13. Dezember 2007
 13. Dezember 2007
 13. Dezember 2007
@@ -3167,8 +3183,8 @@ Zypern
 
 17
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 57
 
