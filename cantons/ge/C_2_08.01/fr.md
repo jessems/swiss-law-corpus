@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 08.01"
 title: "Règlement d’application de la loi sur la formation continue des adultes"
 lang: "fr"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/170033/fr"
+version: "2009-07-02"
+source: "https://www.lexfind.ch/tolv/170034/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30903"
 format: "pdf"
 ---
@@ -183,8 +183,11 @@ professionnelle, du 17 mars 2008.(5)
 Titre IV Chèque annuel de formation, analyse et évaluation
 Chapitre I Chèque annuel de formation
 Art. 21(3) Nombre d’heures de cours par année
-Les cours de formation continue dont la fréquentation peut donner lieu à la délivrance d’un chèque annuel de formation au sens de l’article 9, alinéa 1, de la loi, ont une durée de 40
+1 Les cours de formation continue dont la fréquentation peut donner lieu à la délivrance d’un chèque annuel de formation au sens de l’article 9, alinéa 1, de la loi, ont une durée de 40
 heures au minimum.
+2 Exceptionnellement, il est possible de déroger à cette exigence, dans la mesure où le cours proposé :
+a) fait partie intégrante d’une formation qualifiante conduisant à l’obtention d’un titre reconnu officiellement;
+b) a une durée minimum de 20 heures. (7)
 Art. 22(3) Liste des établissements agréés
 Chaque année, l’office établit :
 a) la liste des établissements et institutions habilités à dispenser les cours de formation continue au sens de la loi dont la fréquentation peut donner lieu à la délivrance d’un
@@ -251,9 +254,33 @@ b) le type de cours suivis selon le domaine choisi : langues, informatique, gest
 artistique;
 c) le nombre des titres délivrés;
 d) la durée des formations suivies.
+Art. 33(7) Vérification du suivi effectif des cours
+1 Les établissements et institutions agréés au sens de l'article 22 du présent règlement tiennent à la disposition de l'office :
+a) les feuilles de présence contenant le nom des personnes ayant suivi un cours qu'ils dispensent et dont la fréquentation a donné lieu à la délivrance d'un chèque annuel de
+formation;
+b) l'évaluation-qualité dûment complétée en fin de formation.
+
+2 Chaque année, l'office organise l'audit d'un ou de plusieurs établissements et institutions visés à l'alinéa 1. L'office définit par la voie d’une directive les modalités de l'audit et le
+référentiel.
+3 A l'aide du référentiel, l'office procède à la vérification en particulier des points suivants :
+a) la conformité du contenu de la formation assurée;
+b) la conformité des heures de cours financées avec celles effectivement dispensées (vérification des feuilles de présences);
+c) la qualité de la formation dispensée.
+4 Lorsque les résultats de l'audit mettent en évidence des dysfonctionnements, l'office requiert de l'établissement concerné une mise en conformité.
+5 En cas d'absences répétées au cours ou d'interruption de la formation, l'institution informe l'office et rembourse le chèque annuel de formation.
+6 Le recours de l'office envers le bénéficiaire du chèque ou l'institution demeure réservé.
+Art. 34(7) Evaluation des objectifs à atteindre
+1 Il est tenu compte des objectifs généraux suivants pour l'évaluation du chèque annuel de formation :
+a) donner une priorité aux personnes les plus faiblement qualifiées;
+b) favoriser la fréquentation des cours permettant d'obtenir une qualification professionnelle;
+c) encourager les adultes à se former tout au long de leur vie;
+d) offrir des formations adaptées aux besoins des publics concernés;
+e) assurer un dispositif de qualité.
+2 L’office fait procéder chaque année à l’évaluation des objectifs mentionnés à l’alinéa 1.
+3 L'office définit les modalités de cette évaluation, les critères d'évaluation et les indicateurs de réussite, analyse les résultats, et procède aux mises en conformité.
 
 Titre V Entrée en vigueur
-Art. 33(3) Entrée en vigueur
+Art. 35(7) Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 2001.
 
 RSG
@@ -290,6 +317,10 @@ Entrée en vigueur
 
 01.05.2009
 
+24.06.2009
+
+02.07.2009
+
 Modifications :
 1. n.t. : 14/3
 2. n.t. : 5/3
@@ -301,3 +332,4 @@ n.t. : 20/3, 23, 27/2, 28/1
 a. : 14, 15
 6. n.t. : 19/3;
 Remplacement de « fonds » par « fondation » : 20/1, 20/2a, 20/3
+7. n. : 21/2, (d. : 33 >> 35) 33, 34
