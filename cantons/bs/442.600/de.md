@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "442.600"
 title: "Ordnung betreffend die Erhebung von Gebühren an der Universität Basel"
 lang: "de"
-version: "2008-05-11"
-source: "https://www.lexfind.ch/tolv/10259/de"
+version: "2009-07-02"
+source: "https://www.lexfind.ch/tolv/10260/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2792"
 format: "pdf"
 ---
@@ -20,25 +20,23 @@ Der Universitätsrat der Universität Basel beschliesst gestützt auf
 § 25 lit. i des Vertrages zwischen den Kantonen Basel-Stadt und BaselLandschaft über die gemeinsame Trägerschaft der Universität Basel
 vom 27. Juni 20062) folgende Ordnung.3)
 Semestergebühr
-§ 1.4) Die Semestergebühr beträgt Fr. 700.– für die immatrikulierten
-Studierenden.
+§ 1.4) Die Semestergebühr beträgt CHF 700.– für die immatrikulierten Studierenden.
 2
 Für Studierende, die ordnungsgemäss vom Belegen der Lehrveranstaltungen dispensiert sind, für Medizinstudierende im Wahlstudienjahr sowie für Doktorierende, gilt die reduzierte Semestergebühr von
-Fr. 150.–.
+CHF 150.–.
 3
 Doktorierende, die in der Graduiertenausbildung eingeschrieben
-sind, bezahlen zusätzlich zur reduzierten Semestergebühr von Fr. 150.–
-eine Gebühr von Fr. 550.–.
+sind, bezahlen zusätzlich zur reduzierten Semestergebühr von CHF
+150.– eine Gebühr von CHF 550.–.
 4
 Die Semestergebühr ist innert der festgelegten Frist zu entrichten.
 Reduzierte Semestergebühren
 § 2.5)
 Gebühr für Hörerinnen und Hörer
 § 3.6) Die Hörerinnen und Hörer haben innerhalb der festgelegten
-Frist eine Gebühr von Fr. 50.– pro belegter Wochenstunde im Semester
-zu entrichten.
+Frist eine Gebühr von CHF 50.– pro belegter Wochenstunde im Semester zu entrichten.
 2
-Hörerinnen und Hörer, die vierzehn Wochenstunden oder mehr belegen, entrichten eine Pauschale von Fr. 700.– pro Semester.
+Hörerinnen und Hörer, die vierzehn Wochenstunden oder mehr belegen, entrichten eine Pauschale von CHF 700.– pro Semester.
 Versicherungsprämie
 § 4.7)
 1)
@@ -61,7 +59,7 @@ seit 11. 5. 2008).
 2)
 
 1
-1. 10. 2008 80
+1. 1. 2010 83
 
 442.600
 
@@ -71,12 +69,14 @@ Prüfungsgebühren
 § 5.8)
 Besondere Gebühren
 § 6.9) Besondere Gebühren werden erhoben
-a) bei der Anmeldung zur Immatrikulation Fr. 100.–. Bei einer verspäteten Anmeldung zur Immatrikulation wird eine zusätzliche
+a) bei der Anmeldung zur Immatrikulation CHF 100.–. Bei einer verspäteten Anmeldung zur Immatrikulation wird eine zusätzliche
 Gebühr erhoben.
-b) für den Ersatz eines Testatheftes mit Nachschrift Fr. 100.–
+b) für den Ersatz eines Testatheftes mit Nachschrift CHF 100.–
 c) für das Ausstellen von zusätzlichen Studienbescheinigungen,
-Ersatzdokumenten, Beglaubigungen etc. pro Exemplar Fr. 10.–
-d) für die Semestereinschreibung während der Nachfrist Fr. 50.–
+Ersatzdokumenten, Beglaubigungen etc. pro Exemplar CHF 10.–
+d) für die Semestereinschreibung während der Nachfrist CHF 50.–
+e) für das Belegen von Lehrveranstaltungen nach Ablauf der Frist
+CHF 100.–
 2
 Die Gebühren unter Abs. 1 lit. a sind mit dem Einreichen der Anmeldung fällig und werden in keinem Fall zurückerstattet oder angerechnet.
 3
@@ -97,13 +97,12 @@ Keine Hörergebühren gemäss § 3 bezahlt, wer
 – an einer anderen Höheren Lehranstalt der Kantone Basel-Stadt
 oder Basel-Landschaft mit vollem Pensum eingeschrieben ist,
 – an einer anderen schweizerischen Hochschule oder einer oberrheinischen Partneruniversität immatrikuliert ist, dort die vollen Gebühren bezahlt hat und an der Universität Basel nur einige Stunden belegt.
-
 8)
 
 § 5: Siehe Fussnote 5.
-§ 6: Abs. 1 lit. b–c in der Fassung des Universitätsratsbeschlusses vom 23. 1.
-2003 (wirksam seit 15. 6. 2003); Abs. 1 lit. a in der Fassung des Universitätsratsbeschlusses vom 3. 4. 2008 (wirksam seit 11. 5. 2008); Abs. 2 und 3 beigefügt
-durch denselben Beschluss vom 3. 4. 2008.
+§ 6: Abs. 1 lit. a in der Fassung des Universitätsratsbeschlusses vom 3. 4. 2008
+(wirksam seit 11. 5. 2008); Abs. 1 lit. b–c in der Fassung des Universitätsratsbeschlusses vom 23. 1. 2003 (wirksam seit 15. 6. 2003); Abs. 1 lit. e in der Fassung des Universitätsratsbeschlusses vom 18. 6. 2009 (wirksam seit 2. 7. 2009);
+Abs. 2 und 3 beigefügt durch vorgenannten Beschluss vom 3. 4. 2008.
 10)
 § 7: Siehe Fussnote 5.
 11)
@@ -143,4 +142,4 @@ in Wirksamkeit.
 13)
 
 3
-1. 10. 2008 80
+1. 1. 2010 83
