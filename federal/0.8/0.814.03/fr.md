@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convention de Stockholm du 22 mai 2001 sur les polluants organiques persistants (Convention POP) (avec annexes)"
 lang: "fr"
-version: "2007-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20070927/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20070927-fr-pdf-a.pdf"
+version: "2009-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20090703/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20090703-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 2 juin 20031
 Instrument de ratification déposé par la Suisse le 30 juillet 2003
 Entrée en vigueur pour la Suisse le 17 mai 2004
 
-(Etat le 24 décembre 2007)
+(Etat le 3 juillet 2009)
 
 Les Parties à la présente Convention,
 reconnaissant que les polluants organiques persistants possèdent des propriétés toxiques, résistent à la dégradation, s’accumulent dans les organismes vivants et sont
@@ -173,10 +173,10 @@ vertu de l’annexe A ou de l’annexe B;
 
 b.
 
-que toute substance chimique inscrite à l’annexe A bénéficiant d’une dérogation spécifique concernant la production ou l’utilisation, ou toute substance chimique inscrite à l’annexe B bénéficiant d’une dérogation spécifique
-ou dans un but acceptable concernant la production ou l’utilisation, compte
-tenu de toutes dispositions pertinentes des instruments internationaux en vigueur sur le consentement préalable en connaissance de cause, est exportée
-uniquement:
+que toute substance chimique inscrite à l’annexe A bénéficiant d’une dérogation spécifique concernant la production ou l’utilisation, ou toute substance chimique inscrite à l’annexe B bénéficiant d’une dérogation spécifique ou
+dans un but acceptable concernant la production ou l’utilisation, compte tenu
+de toutes dispositions pertinentes des instruments internationaux en vigueur
+sur le consentement préalable en connaissance de cause, est exportée uniquement:
 i) en vue d’une élimination écologiquement rationnelle telle que prévue à
 l’al. d) du par. 1 de l’art. 6;
 ii) vers une Partie qui est autorisée à utiliser cette substance chimique en
@@ -350,7 +350,9 @@ sources nouvelles à l’intérieur des catégories de sources qu’une Partie a
 se concentrant initialement sur les catégories de sources énumérées dans la
 partie II de l’annexe C. En tout état de cause, l’utilisation des meilleures
 techniques disponibles pour les sources nouvelles à l’intérieur des catégories
-énumérées dans la partie II de ladite annexe sera introduite aussitôt que possible et au plus tard quatre ans après l’entrée en vigueur de la présente Convention pour cette Partie. Pour les catégories ainsi recensées, les Parties encourageront le recours aux meilleures pratiques environnementales. Pour
+énumérées dans la partie II de ladite annexe sera introduite aussitôt que possible et au plus tard quatre ans après l’entrée en vigueur de la présente
+Convention pour cette Partie. Pour les catégories ainsi recensées, les Parties
+encourageront le recours aux meilleures pratiques environnementales. Pour
 l’application des meilleures techniques disponibles et des meilleures pratiques environnementales, les Parties devraient tenir compte des directives
 générales sur les mesures de prévention et de réduction des rejets figurant à
 l’annexe C ainsi que des directives sur les meilleures techniques disponibles
@@ -398,7 +400,8 @@ construire ou que l’on entreprend de modifier substantiellement au
 moins un an après la date d’entrée en vigueur:
 a. de la présente Convention à l’égard de la Partie concernée, ou
 b. d’un amendement à l’annexe C pour la Partie concernée, lorsque la
-source est soumise aux dispositions de la présente Convention uniquement en vertu de cet amendement.
+source est soumise aux dispositions de la présente Convention
+uniquement en vertu de cet amendement.
 
 g.
 
@@ -436,8 +439,7 @@ contaminés par cette substance;
 b.
 
 identifie, dans la mesure du possible, les stocks constitués de substances
-chimiques inscrites à l’annexe A ou à l’annexe B, ou en contenant, sur la
-base des stratégies visées à l’al. a);
+chimiques inscrites à l’annexe A ou à l’annexe B, ou en contenant, sur la base des stratégies visées à l’al. a);
 
 c.
 
@@ -466,8 +468,9 @@ compte des règles, normes et directives internationales pertinentes;
 
 e.
 
-s’efforce d’élaborer des stratégies appropriées pour identifier les sites contaminés par des substances chimiques inscrites à l’annexe A, B ou C; si la
-décontamination de ces sites est entreprise, elle doit être effectuée de manière écologiquement rationnelle.
+s’efforce d’élaborer des stratégies appropriées pour identifier les sites
+contaminés par des substances chimiques inscrites à l’annexe A, B ou C; si
+la décontamination de ces sites est entreprise, elle doit être effectuée de manière écologiquement rationnelle.
 
 2 La Conférence des Parties coopère étroitement avec les organes appropriés de la
 
@@ -792,7 +795,8 @@ Assistance technique
 1 Les Parties reconnaissent que la fourniture en temps utile d’une assistance techni-
 
 que appropriée à la demande de Parties qui sont des pays en développement ou à
-économie en transition est essentielle pour appliquer avec succès la présente Convention.
+économie en transition est essentielle pour appliquer avec succès la présente
+Convention.
 2 Les Parties coopèrent pour fournir en temps utile une assistance technique appro-
 
 priée aux Parties qui sont des pays en développement ou à économie en transition
@@ -1322,8 +1326,10 @@ ouverte à l’adhésion des Etats et des organisations régionales d’intégra
 sente Convention sans qu’aucun de ses Etats membres n’y soit Partie est liée par
 toutes les obligations énoncées dans la Convention. Lorsqu’un ou plusieurs Etats
 membres d’une de ces organisations sont Parties à la Convention, l’organisation et
-ses Etats membres conviennent de leurs responsabilités respectives en ce qui concerne l’exécution des obligations qui leur incombent en vertu de la Convention. En
-pareil cas, l’organisation et ses Etats membres ne sont pas habilités à exercer concurremment leurs droits au titre de la Convention.
+ses Etats membres conviennent de leurs responsabilités respectives en ce qui
+concerne l’exécution des obligations qui leur incombent en vertu de la Convention.
+En pareil cas, l’organisation et ses Etats membres ne sont pas habilités à exercer
+concurremment leurs droits au titre de la Convention.
 3 Dans leurs instruments de ratification, d’acceptation, d’approbation ou d’adhésion,
 
 les organisations régionales d’intégration économique indiquent l’étendue de leur
@@ -1489,8 +1495,8 @@ Activité
 
 Dérogation spécifique
 
-Mirex*
 Production
+Mirex*
 Nº de CAS: 2385-85-5
 Utilisation
 
@@ -2018,7 +2024,8 @@ ii) date de mise en service des installations nouvelles ou existantes;
 iii) délai nécessaire pour introduire les meilleures techniques disponibles;
 iv) nature et consommation des matières premières utilisées pour le procédé considéré, et efficacité énergétique de ce procédé;
 v) nécessité de prévenir ou de réduire au minimum l’impact global des rejets dans l’environnement et les risques pour l’environnement;
-vi) nécessité de prévenir les accidents ou d’en réduire au minimum les conséquences pour l’environnement;
+vi) nécessité de prévenir les accidents ou d’en réduire au minimum les
+conséquences pour l’environnement;
 vii) nécessité de protéger la santé des travailleurs et d’assurer leur sécurité
 sur le lieu de travail;
 viii) procédés, installations ou modes d’exploitation comparables qui ont été
@@ -2274,9 +2281,11 @@ se trouver au service de l’une d’elles, ou s’être déjà occupé de l’a
 5. Si les parties ne s’accordent pas sur l’objet du litige avant la désignation du
 Président du tribunal arbitral, c’est ce tribunal qui le détermine.
 Art. 3
-1. Si, dans un délai de deux mois après la date de réception de la notification d’arbitrage par la partie défenderesse, l’une des parties au différend ne procède pas à la
-nomination d’un arbitre, l’autre partie peut saisir le Secrétaire général de l’Organisation des Nations Unies, qui procède à cette désignation dans un nouveau délai de
-deux mois.
+1. Si, dans un délai de deux mois après la date de réception de la notification
+d’arbitrage par la partie défenderesse, l’une des parties au différend ne procède pas à
+la nomination d’un arbitre, l’autre partie peut saisir le Secrétaire général de
+l’Organisation des Nations Unies, qui procède à cette désignation dans un nouveau
+délai de deux mois.
 5
 
 Introduite par la D. n. SC-1/2 de la Conférence des Parties du 6 mai 2005, en vigueur
@@ -2425,7 +2434,7 @@ et en fournit un état final aux parties.
 
 Protection de l'équilibre écologique
 
-Champ d’application le 24 décembre 20076
+Champ d’application le 3 juillet 20096
 Etats parties
 
 Ratification
@@ -2456,6 +2465,7 @@ Bulgarie
 Burkina Faso
 Burundi
 Cambodge
+Cameroun
 Canada*
 Cap-Vert
 Chili
@@ -2463,14 +2473,13 @@ Chine*
 Hong Kong
 Macao
 Chypre
+Colombie
 Communauté européenne
 (CE/UE/CEE)*
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
-Corée (Sud)*
-Costa Rica
 
 4 septembre
 4 octobre
@@ -2497,6 +2506,7 @@ Costa Rica
 31 décembre
 2 août
 25 août
+19 mai
 23 mai
 1er mars
 20 janvier
@@ -2504,6 +2514,7 @@ Costa Rica
 13 août
 13 août
 7 mars
+22 octobre
 
 2002
 2004
@@ -2530,6 +2541,7 @@ Costa Rica
 2004
 2005
 2006
+2009
 2001
 2006 A
 2005
@@ -2537,6 +2549,7 @@ Costa Rica
 2004
 2004
 2005 A
+2008
 
 17 mai
 2 janvier
@@ -2563,6 +2576,7 @@ Costa Rica
 31 mars
 31 octobre
 23 novembre
+17 août
 17 mai
 30 mai
 20 avril
@@ -2570,6 +2584,7 @@ Costa Rica
 11 novembre
 11 novembre
 5 juin
+20 janvier
 
 2004
 2005
@@ -2596,6 +2611,7 @@ Costa Rica
 2005
 2005
 2006
+2009
 2004
 2006
 2005
@@ -2603,38 +2619,31 @@ Costa Rica
 2004
 2004
 2005
+2009
 
 16 novembre
 23 février
 12 février
 23 mars
 26 août
-25 janvier
-6 février
 
 2004
 2007
 2007
 2005 A
 2002 A
-2007
-2007
 
 14 février
 24 mai
 13 mai
 21 juin
 17 mai
-25 avril
-7 mai
 
 2005
 2007
 2007
 2005
 2004
-2007
-2007
 
 6
 
@@ -2643,7 +2652,7 @@ Costa Rica
 Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html.)
+(http://www.dfae.admin.ch/traites).
 
 0.814.03
 
@@ -2654,16 +2663,21 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Corée (Sud)*
+Costa Rica
 Côte d’Ivoire
 Croatie
+Cuba
 Danemarka
 Djibouti
 Dominique
 Egypte
+El Salvador*
 Emirats arabes unis
 Equateur
 Erythrée
 Espagne
+Estonie*
 Ethiopie
 Fidji
 Finlande
@@ -2673,8 +2687,12 @@ Gambie
 Géorgie
 Ghana
 Grèce
+Guatemala*
+Guinée
+Guinée-Bissau
 Guyana
 Honduras
+Hongrie
 Iles Cook
 Iles Marshall
 Iles Salomon
@@ -2684,32 +2702,28 @@ Islande
 Jamaïque
 Japon
 Jordanie
+Kazakhstan
 Kenya
-Kiribati
 Kirghizistan
+Kiribati
 Koweït
 Laos
-Lesotho
-Lettonie
-Liban
-Libéria
-Libye
-Liechtenstein*
-Lituanie
-Luxembourg
-Macédoine
-Madagascar
 
+25 janvier
+6 février
 20 janvier
 30 janvier
+21 décembre
 17 décembre
 11 mars
 8 août
 2 mai
+27 mai
 11 juillet
 7 juin
 10 mars
 28 mai
+7 novembre
 9 janvier
 20 juin
 3 septembre
@@ -2719,8 +2733,12 @@ Madagascar
 4 octobre
 30 mai
 3 mai
+30 juillet
+11 décembre
+6 août
 12 septembre
 23 mai
+14 mars
 29 juin
 27 janvier
 28 juillet
@@ -2730,34 +2748,30 @@ Madagascar
 1er juin
 30 août
 8 novembre
+9 novembre
 24 septembre
-7 septembre
 12 décembre
+7 septembre
 12 juin
 28 juin
-23 janvier
-28 octobre
-3 janvier
-23 mai
-14 juin
-3 décembre
-5 décembre
-7 février
-27 mai
-18 novembre
 
 Entrée en vigueur
 
+2007
+2007
 2004
+2007
 2007
 2003
 2004
 2003 A
 2003
+2008
 2002
 2004
 2005 A
 2004
+2008 A
 2003
 2001
 2002
@@ -2767,8 +2781,12 @@ Entrée en vigueur
 2006
 2003
 2006
+2008
+2007
+2008
 2007 A
 2005
+2008
 2004 A
 2003 A
 2004 A
@@ -2778,32 +2796,28 @@ Entrée en vigueur
 2007
 2002 A
 2004
+2007
 2004
+2006
 2004
 2006
 2006
-2006
-2002
-2004
-2003
-2002 A
-2005 A
-2004
-2006
-2003
-2004
-2005
 
+25 avril
+7 mai
 17 mai
 30 avril
+20 mars
 17 mai
 9 juin
 17 mai
 17 mai
+25 août
 17 mai
 5 septembre
 8 juin
 26 août
+5 février
 17 mai
 17 mai
 17 mai
@@ -2813,8 +2827,12 @@ Entrée en vigueur
 2 janvier
 17 mai
 1er août
+28 octobre
+10 mars
+4 novembre
 11 décembre
 21 août
+12 juin
 27 septembre
 17 mai
 26 octobre
@@ -2824,32 +2842,28 @@ Entrée en vigueur
 30 août
 17 mai
 6 février
+7 février
 23 décembre
-6 décembre
 12 mars
+6 décembre
 10 septembre
 26 septembre
-17 mai
-26 janvier
-17 mai
-17 mai
-12 septembre
-3 mars
-5 mars
-17 mai
-25 août
-16 février
 
-2004
+2007
 2007
 2004
+2007
+2008
 2004
 2004
 2004
+2004
+2008
 2004
 2004
 2005
 2004
+2009
 2004
 2004
 2004
@@ -2859,8 +2873,12 @@ Entrée en vigueur
 2007
 2004
 2006
+2008
+2008
+2008
 2007
 2005
+2008
 2004
 2004
 2004
@@ -2870,20 +2888,11 @@ Entrée en vigueur
 2007
 2004
 2005
-2004
+2008
 2004
 2007
+2004
 2006
-2006
-2004
-2005
-2004
-2004
-2005
-2005
-2007
-2004
-2004
 2006
 47
 
@@ -2896,6 +2905,17 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Lesotho
+Lettonie
+Liban
+Libéria
+Libye
+Liechtenstein*
+Lituanie
+Luxembourg
+Macédoine
+Madagascar
+Malawi
 Maldives
 Mali
 Maroc
@@ -2919,29 +2939,29 @@ Norvège
 Nouvelle-Zélandeb
 Oman
 Ouganda
+Pakistan
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Basc
 Pérou
 Philippines
+Pologne
 Portugal
 Qatar
-République dominicaine
-République tchèque
-Roumanie
-Royaume-Uni
-Rwanda
-Sao Tomé-et-Principe
-Sainte-Lucie
-Saint-Kitts-et-Nevis
-Saint-Vincent-et-les
-Grenadines
-Samoa
-Sénégal
-Sierra Leone
-Singapour
+République centrafricaine
 
+23 janvier
+28 octobre
+3 janvier
+23 mai
+14 juin
+3 décembre
+5 décembre
+7 février
+27 mai
+18 novembre
+27 février
 17 octobre
 5 septembre
 15 juin
@@ -2965,23 +2985,33 @@ Singapour
 24 septembre
 19 janvier
 20 juillet
+17 avril
 5 mars
 7 octobre
 1er avril
 28 janvier
 14 septembre
 27 février
+23 octobre
 15 juillet
 10 décembre
-4 mai
-6 août
-28 octobre
-17 janvier
-5 juin
-12 avril
-4 octobre
-21 mai
+12 février
 
+48
+
+Entrée en vigueur
+
+2002
+2004
+2003
+2002 A
+2005 A
+2004
+2006
+2003
+2004
+2005
+2009
 2006 A
 2003
 2004
@@ -3005,23 +3035,29 @@ Singapour
 2004
 2005
 2004 A
+2008
 2003
 2003
 2004
 2002
 2005
 2004
+2008
 2004
 2004 A
-2007
-2002
-2004
-2005
-2002 A
-2006
-2002 A
-2004 A
+2008
 
+17 mai
+26 janvier
+17 mai
+17 mai
+12 septembre
+3 mars
+5 mars
+17 mai
+25 août
+16 février
+28 mai
 15 janvier
 17 mai
 13 septembre
@@ -3045,23 +3081,29 @@ Singapour
 23 décembre
 19 avril
 18 octobre
+16 juillet
 17 mai
 17 mai
 30 juin
 17 mai
 13 décembre
 27 mai
+21 janvier
 13 octobre
 10 mars
-2 août
-17 mai
-26 janvier
-17 avril
-17 mai
-11 juillet
-17 mai
-19 août
+12 mai
 
+2004
+2005
+2004
+2004
+2005
+2005
+2007
+2004
+2004
+2006
+2009
 2007
 2004
 2004
@@ -3085,50 +3127,17 @@ Singapour
 2004
 2005
 2004
+2008
 2004
 2004
 2004
 2004
 2005
 2004
+2009
 2004
 2005
-2007
-2004
-2005
-2005
-2004
-2006
-2004
-2004
-
-15 septembre
-4 février
-8 octobre
-26 septembre
-24 mai
-
-2005 A
-2002
-2003
-2003 A
-2005
-
-14 décembre
-17 mai
-17 mai
-17 mai
-22 août
-
-2005
-2004
-2004
-2004
-2005
-
-48
-
-Entrée en vigueur
+2008
 
 0.814.03
 
@@ -3139,6 +3148,20 @@ Etats parties
 Ratification
 Adhésion (A)
 
+République dominicaine
+République tchèque
+Roumanie
+Royaume-Uni
+Rwanda
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Vincent-et-les Grenadines
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Seychelles
+Sierra Leone
+Singapour
 Slovaquie*
 Slovénie*
 Soudan
@@ -3163,6 +3186,20 @@ Vietnam
 Yémen
 Zambie
 
+4 mai
+6 août
+28 octobre
+17 janvier
+5 juin
+4 octobre
+21 mai
+15 septembre
+4 février
+12 avril
+8 octobre
+3 juin
+26 septembre
+24 mai
 5 août
 4 mai
 29 août
@@ -3195,6 +3232,20 @@ c
 
 Entrée en vigueur
 
+2007
+2002
+2004
+2005
+2002 A
+2002 A
+2004 A
+2005 A
+2002
+2006
+2003
+2008
+2003 A
+2005
 2002
 2004
 2006
@@ -3219,6 +3270,20 @@ Entrée en vigueur
 2004
 2006
 
+2 août
+17 mai
+26 janvier
+17 avril
+17 mai
+17 mai
+19 août
+14 décembre
+17 mai
+11 juillet
+17 mai
+1er septembre
+17 mai
+22 août
 17 mai
 2 août
 27 novembre
@@ -3243,6 +3308,20 @@ Entrée en vigueur
 17 mai
 5 octobre
 
+2007
+2004
+2005
+2005
+2004
+2004
+2004
+2005
+2004
+2006
+2004
+2008
+2004
+2005
 2004
 2004
 2006
@@ -3270,9 +3349,9 @@ Entrée en vigueur
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-Exclusion territoriale à l’égard des îles Féroés et du Groenland.
+La Convention ne s’applique pas aux îles Féroés et au Groenland.
 La Convention ne s’applique pas aux Tokélaou.
 Pour le Royaume en Europe.
 
