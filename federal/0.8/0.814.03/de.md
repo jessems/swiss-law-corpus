@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Stockholmer Übereinkommen vom 22. Mai 2001 über persistente organische Schadstoffe (POP-Konvention) (mit Anlagen)"
 lang: "de"
-version: "2007-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20070927/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20070927-de-pdf-a.pdf"
+version: "2009-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20090703/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20090703-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Juni 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 30. Juli 2003
 In Kraft getreten für die Schweiz am 17. Mai 2004
 
-(Stand am 24. Dezember 2007)
+(Stand am 3. Juli 2009)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass persistente organische Schadstoffe toxische Eigenschaften
@@ -59,8 +59,7 @@ SR 0.916.21
 
 Schutz des ökologischen Gleichgewichts
 
-Entsorgung4 einschliesslich der im Rahmen des Artikels 11 des letztgenannten
-Übereinkommens ausgearbeiteten regionalen Übereinkünfte,
+Entsorgung4 einschliesslich der im Rahmen des Artikels 11 des letztgenannten Übereinkommens ausgearbeiteten regionalen Übereinkünfte,
 ferner unter Hinweis auf die entsprechenden Bestimmungen der Erklärung von Rio
 über Umwelt und Entwicklung und der Agenda 21,
 in Anerkennung der Tatsache, dass der Gedanke der Vorsorge den Belangen aller
@@ -216,7 +215,8 @@ POP-Konvention
 
 d.
 
-im Sinne dieses Absatzes umfasst der Begriff «Staat, der nicht Vertragspartei dieses Übereinkommens ist» in Bezug auf eine bestimmte Chemikalie einen Staat oder eine Organisation der regionalen Wirtschaftsintegration,
+im Sinne dieses Absatzes umfasst der Begriff «Staat, der nicht Vertragspartei dieses Übereinkommens ist» in Bezug auf eine bestimmte Chemikalie
+einen Staat oder eine Organisation der regionalen Wirtschaftsintegration,
 der/die in Bezug auf diese Chemikalie nicht zugestimmt hat, durch das
 Übereinkommen gebunden zu sein.
 
@@ -1194,6 +1194,8 @@ Sekretariat
 1 Hiermit wird ein Sekretariat eingerichtet.
 2 Das Sekretariat hat folgende Aufgaben:
 
+22
+
 a.
 
 Es veranstaltet die Tagungen der Konferenz der Vertragsparteien und ihrer
@@ -1225,17 +1227,14 @@ f.
 
 es nimmt die anderen in diesem Übereinkommen vorgesehenen Sekretariatsaufgaben sowie sonstige Aufgaben wahr, die von der Konferenz der Vertragsparteien festgelegt werden.
 
-3 Die Sekretariatsaufgaben im Rahmen dieses Übereinkommens werden vom Exeku-
-
-tivdirektor des Umweltprogramms der Vereinten Nationen wahrgenommen, sofern
-die Konferenz der Vertragsparteien nicht mit Dreiviertelmehrheit der anwesenden
-
-22
-
 0.814.03
 
 POP-Konvention
 
+3 Die Sekretariatsaufgaben im Rahmen dieses Übereinkommens werden vom Exeku-
+
+tivdirektor des Umweltprogramms der Vereinten Nationen wahrgenommen, sofern
+die Konferenz der Vertragsparteien nicht mit Dreiviertelmehrheit der anwesenden
 und abstimmenden Vertragsparteien beschliesst, eine oder mehrere andere internationale Organisationen mit den Sekretariatsaufgaben zu betrauen.
 Art. 21
 
@@ -1285,19 +1284,20 @@ a.
 
 Weitere Anlagen werden nach dem in Artikel 21 Absätze 1, 2 und 3 festgelegten Verfahren vorgeschlagen und beschlossen;
 
-b.
-
-eine Vertragspartei, die eine weitere Anlage nicht anzunehmen vermag, notifiziert dies schriftlich dem Verwahrer innerhalb eines Jahres nach dem Zeitpunkt, zu dem dieser mitgeteilt hat, dass die weitere Anlage beschlossen
-worden ist. Der Verwahrer verständigt unverzüglich alle Vertragsparteien
 23
 
 0.814.03
 
 Schutz des ökologischen Gleichgewichts
 
+b.
+
+eine Vertragspartei, die eine weitere Anlage nicht anzunehmen vermag, notifiziert dies schriftlich dem Verwahrer innerhalb eines Jahres nach dem Zeitpunkt, zu dem dieser mitgeteilt hat, dass die weitere Anlage beschlossen
+worden ist. Der Verwahrer verständigt unverzüglich alle Vertragsparteien
 vom Empfang jeder derartigen Notifikation. Eine Vertragspartei kann ihre
 Notifikation über die Nichtannahme einer etwaigen weiteren Anlage jederzeit zurücknehmen, und die Anlage tritt daraufhin für diese Vertragspartei
 nach Buchstabe c in Kraft;
+
 c.
 
 nach Ablauf eines Jahres nach dem Zeitpunkt, zu dem der Verwahrer mitgeteilt hat, dass eine weitere Anlage beschlossen worden ist, tritt diese für alle
@@ -1346,18 +1346,18 @@ Stimme.
 die in ihrer Zuständigkeit liegen, ihr Stimmrecht mit der Anzahl von Stimmen aus,
 die der Anzahl ihrer Mitgliedstaaten entspricht, die Vertragsparteien dieses Übereinkommens sind. Eine solche Organisation übt ihr Stimmrecht nicht aus, wenn einer
 ihrer Mitgliedstaaten sein Stimmrecht ausübt, und umgekehrt.
-Art. 24
-
-Unterzeichnung
-
-Dieses Übereinkommen liegt für alle Staaten und Organisationen der regionalen
-Wirtschaftsintegration am 23. Mai 2001 in Stockholm und vom 24. Mai 2001 bis
 24
 
 0.814.03
 
 POP-Konvention
 
+Art. 24
+
+Unterzeichnung
+
+Dieses Übereinkommen liegt für alle Staaten und Organisationen der regionalen
+Wirtschaftsintegration am 23. Mai 2001 in Stockholm und vom 24. Mai 2001 bis
 zum 22. Mai 2002 am Hauptsitz der Vereinten Nationen in New York zur Unterzeichnung auf.
 Art. 25
 
@@ -1404,17 +1404,18 @@ beitritt, tritt das Übereinkommen am neunzigsten Tag nach dem Zeitpunkt der
 Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde
 durch den betreffenden Staat oder die betreffende Organisation der regionalen
 Wirtschaftsintegration in Kraft.
-3 Für die Zwecke der Absätze 1 und 2 zählt eine von einer Organisation der regiona-
-
-len Wirtschaftsintegration hinterlegte Urkunde nicht als zusätzliche Urkunde zu den
-von den Mitgliedstaaten der Organisation hinterlegten Urkunden.
 
 25
 
 0.814.03
-Art. 27
 
 Schutz des ökologischen Gleichgewichts
+
+3 Für die Zwecke der Absätze 1 und 2 zählt eine von einer Organisation der regiona-
+
+len Wirtschaftsintegration hinterlegte Urkunde nicht als zusätzliche Urkunde zu den
+von den Mitgliedstaaten der Organisation hinterlegten Urkunden.
+Art. 27
 
 Vorbehalte
 
@@ -1998,15 +1999,15 @@ gebildet werden, welche bei polychlorierten Dibenzo-p-dioxinen durch zwei
 Sauerstoffatome und bei polychlorierten Dibenzofuranen durch ein Sauerstoffatom und eine Kohlenstoff-Kohlenstoff-Bindung verbunden sind, wobei
 die Wasserstoffatome durch bis zu acht Chloratome ersetzt werden können.
 
-2 In dieser Anlage wird die Toxizität polychlorierter Dibenzo-p-dioxine und Diben-
-
-zofurane durch den Begriff der Toxizitätsäquivalenz ausgedrückt, welcher die rela37
+37
 
 0.814.03
 
 Schutz des ökologischen Gleichgewichts
 
-tive dioxin-ähnliche toxische Aktivität unterschiedlicher Kongenere polychlorierter
+2 In dieser Anlage wird die Toxizität polychlorierter Dibenzo-p-dioxine und Diben-
+
+zofurane durch den Begriff der Toxizitätsäquivalenz ausgedrückt, welcher die relative dioxin-ähnliche toxische Aktivität unterschiedlicher Kongenere polychlorierter
 Dibenzo-p-dioxine und Dibenzofurane und koplanarer polychlorierter Biphenyle im
 Vergleich zu 2,3,7,8-Tetrachlordibenzo-p-dioxin ausdrückt. Die für die Zwecke
 dieses Übereinkommens zu verwendenden Werte für den Toxizitätsäquivalenzfaktor
@@ -2054,15 +2055,15 @@ Verbesserungen bei der Abfallbehandlung mit dem Ziel der Einstellung offener und
 Verbrennung auf Deponien. Bei der Prüfung von Vorschlägen zum Bau neuer Abfallentsorgungsanlagen sollen Alternativen wie Massnahmen zur Minimierung der Erzeugung von Siedlungsabfällen und Abfällen aus dem medizinischen Bereich in Betracht gezogen werden, darunter die Wiedergewinnung, Wiederverwendung und Verwertung von Ressourcen, die Abfalltrennung und die Förderung von Produkten, die weniger Abfall erzeugen.
 Bei dieser Vorgehensweise sollen Belange der öffentlichen Gesundheit sorgfältig in Betracht gezogen werden;
 
+POP-Konvention
+
+0.814.03
+
 g.
 
 Minimierung dieser Chemikalien als Verunreinigungen in Produkten;
 
-POP-Konvention
-
 h.
-
-0.814.03
 
 Vermeidung von elementarem Chlor oder von Chemikalien, bei denen elementares Chlor erzeugt wird, für Bleichzwecke.
 
@@ -2100,7 +2101,6 @@ und Freisetzung dieser Chemikalien vermieden wird. In Fällen, in denen diese An
 den in Teil V Abschnitt A umrissenen Vermeidungsmassnahmen folgende
 Verringerungsmassnahmen bei der Bestimmung der besten verfügbaren
 Techniken ebenfalls in Betracht gezogen werden:
-
 39
 
 0.814.03
@@ -2346,7 +2346,8 @@ ist, zu bezeichnen.
 Schiedsverfahren zu unterwerfen. Die schriftliche Notifikation ist durch die Klageschrift der Antrag stellenden Vertragspartei sowie durch die sachdienlichen Unterlagen im Sinne von Absatz 1 zu ergänzen. Das Sekretariat leitet die auf diesem Weg
 erhaltenen Informationen an alle Vertragsparteien des Übereinkommens weiter.
 Art. 2
-1. Bei Streitigkeiten gemäss Artikel 1 wird ein Schiedsgericht bestellt. Das Schiedsgericht besteht aus drei Mitgliedern.
+1. Bei Streitigkeiten gemäss Artikel 1 wird ein Schiedsgericht bestellt. Das
+Schiedsgericht besteht aus drei Mitgliedern.
 2. Jede an der Streitigkeit beteiligte Vertragspartei bestellt einen Schiedsrichter, und
 die beiden so bestellten Schiedsrichter ernennen einvernehmlich den dritten Schiedsrichter zum Vorsitzenden des Gerichts. Dieser darf nicht Staatsangehöriger einer der
 Streitparteien sein, nicht seinen ständigen Aufenthalt im Hoheitsgebiet einer dieser
@@ -2501,7 +2502,7 @@ und legt den Streitparteien eine Schlussabrechnung vor.
 
 POP-Konvention
 
-Geltungsbereich am 24. Dezember 20077
+Geltungsbereich am 3. Juli 20097
 Vertragsstaaten
 
 Ratifikation
@@ -2545,10 +2546,8 @@ Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
+El Salvador*
 Eritrea
-Europäische Gemeinschaft
-(EG/EU/EWG)*
-Fidschi
 
 2. Mai
 2003
@@ -2616,6 +2615,8 @@ Fidschi
 2004
 7. Juni
 2004
+27. Mai
+2008
 10. März
 2005 B
 
@@ -2683,23 +2684,15 @@ Fidschi
 9. Juni
 2004
 5. September 2004
+25. August
+2008
 8. Juni
 2005
 
-16. November 2004
-20. Juni
-2001
-
-14. Februar
-17. Mai
-
 7
 
-2005
-2004
-
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 51
 
@@ -2714,6 +2707,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Estland*
+Europäische Gemeinschaft
+(EG/EU/EWG)*
+Fidschi
 Finnland
 Frankreich
 Gabun
@@ -2721,6 +2718,9 @@ Gambia
 Georgien
 Ghana
 Griechenland
+Guatemala*
+Guinea
+Guinea-Bissau
 Guyana
 Honduras
 Indien*
@@ -2731,35 +2731,34 @@ Japan
 Jemen
 Jordanien
 Kambodscha
+Kamerun
 Kanada*
 Kap Verde
+Kasachstan
 Katar
 Kenia
 Kirgisistan
 Kiribati
+Kolumbien
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)*
 Kroatien
+Kuba
 Kuwait
 Laos
 Lesotho
 Lettland
-Libanon
-Liberia
-Libyen
-Liechtenstein*
-Litauen
-Luxemburg
-Madagaskar
-Malediven
-Mali
-Marokko
-Marshallinseln
-Mauretanien
 
+7. November 2008 B
+
+5. Februar
+
+16. November 2004
+20. Juni
+2001
 3. September 2002
 17. Februar
 2004
@@ -2773,6 +2772,11 @@ Mauretanien
 2003
 3. Mai
 2006
+30. Juli
+2008
+11. Dezember 2007
+6. August
+2008
 12. September 2007 B
 23. Mai
 2005
@@ -2791,14 +2795,19 @@ Mauretanien
 8. November 2004
 25. August
 2006
+19. Mai
+2009
 23. Mai
 2001
 1. März
 2006 B
+9. November 2007
 10. Dezember 2004 B
 24. September 2004
 12. Dezember 2006
 7. September 2004
+22. Oktober
+2008
 23. Februar
 2007
 12. Februar
@@ -2811,6 +2820,7 @@ Mauretanien
 2007
 30. Januar
 2007
+21. Dezember 2007
 12. Juni
 2006
 28. Juni
@@ -2819,27 +2829,11 @@ Mauretanien
 2002
 28. Oktober
 2004
-3. Januar
-2003
-23. Mai
-2002 B
-14. Juni
-2005 B
-3. Dezember 2004
-5. Dezember 2006
-7. Februar
-2003
-18. November 2005
-17. Oktober
-2006 B
-5. September 2003
-15. Juni
-2004
-27. Januar
-2003 B
-22. Juli
-2005
 
+14. Februar
+2005
+17. Mai
+2004
 17. Mai
 2004
 17. Mai
@@ -2854,6 +2848,11 @@ Mauretanien
 2004
 1. August
 2006
+28. Oktober
+2008
+10. März
+2008
+4. November 2008
 11. Dezember 2007
 21. August
 2005
@@ -2872,16 +2871,22 @@ Mauretanien
 6. Februar
 2005
 23. November 2006
+17. August
+2009
 17. Mai
 2004
 30. Mai
 2006
+7. Februar
+2008
 10. März
 2005
 23. Dezember 2004
 12. März
 2007
 6. Dezember 2004
+20. Januar
+2009
 24. Mai
 2007
 13. Mai
@@ -2894,36 +2899,18 @@ Mauretanien
 2007
 30. April
 2007
+20. März
+2008
 10. September 2006
 26. September 2006
 17. Mai
 2004
 26. Januar
 2005
-17. Mai
-2004
-17. Mai
-2004
-12. September 2005
-3. März
-2005
-5. März
-2007
-17. Mai
-2004
-16. Februar
-2006
-15. Januar
-2007
-17. Mai
-2004
-13. September 2004
-17. Mai
-2004
-20. Oktober
-2005
 
 52
+
+2009
 
 0.814.03
 
@@ -2936,6 +2923,19 @@ Beitritt (B)
 
 Inkrafttreten
 
+Libanon
+Liberia
+Libyen
+Liechtenstein*
+Litauen
+Luxemburg
+Madagaskar
+Malawi
+Malediven
+Mali
+Marokko
+Marshallinseln
+Mauretanien
 Mauritius*
 Mazedonien
 Mexiko
@@ -2957,31 +2957,39 @@ Niue
 Norwegen
 Oman
 Österreich*
+Pakistan
 Panama
 Papua-Neuguinea
 Paraguay
 Peru
 Philippinen
+Polen
 Portugal
 Ruanda
 Rumänien
-Salomoninseln
-São-Tomé und Principe
-Sambia
-Samoa
-Schweden
-Schweiz
-Senegal
-Sierra Leone
-Singapur
-Slowakei*
-Slowenien*
-Spanien
-Sri Lanka
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
 
+3. Januar
+2003
+23. Mai
+2002 B
+14. Juni
+2005 B
+3. Dezember 2004
+5. Dezember 2006
+7. Februar
+2003
+18. November 2005
+27. Februar
+2009
+17. Oktober
+2006 B
+5. September 2003
+15. Juni
+2004
+27. Januar
+2003 B
+22. Juli
+2005
 13. Juli
 2004
 27. Mai
@@ -3021,6 +3029,8 @@ St. Vincent und die Grenadinen
 2005
 27. August
 2002
+17. April
+2008
 5. März
 2003
 7. Oktober
@@ -3030,42 +3040,39 @@ St. Vincent und die Grenadinen
 14. September 2005
 27. Februar
 2004
+23. Oktober
+2008
 15. Juli
 2004
 5. Juni
 2002 B
 28. Oktober
 2004
-28. Juli
-2004 B
-12. April
-2006
-7. Juli
-2006
-4. Februar
-2002
-8. Mai
-2002
-30. Juli
-2003
-8. Oktober
-2003
-26. September 2003 B
-24. Mai
-2005
-5. August
-2002
-4. Mai
-2004
-28. Mai
-2004
-22. Dezember 2005
-21. Mai
-2004 B
-4. Oktober
-2002 B
-15. September 2005 B
 
+17. Mai
+2004
+17. Mai
+2004
+12. September 2005
+3. März
+2005
+5. März
+2007
+17. Mai
+2004
+16. Februar
+2006
+28. Mai
+2009
+15. Januar
+2007
+17. Mai
+2004
+13. September 2004
+17. Mai
+2004
+20. Oktober
+2005
 11. Oktober
 2004
 25. August
@@ -3105,6 +3112,8 @@ St. Vincent und die Grenadinen
 2005
 17. Mai
 2004
+16. Juli
+2008
 17. Mai
 2004
 17. Mai
@@ -3114,43 +3123,15 @@ St. Vincent und die Grenadinen
 13. Dezember 2005
 27. Mai
 2004
+21. Januar
+2009
 13. Oktober
 2004
 17. Mai
 2004
 26. Januar
 2005
-26. Oktober
-2004
-11. Juli
-2006
-5. Oktober
-2006
-17. Mai
-2004
-17. Mai
-2004
-17. Mai
-2004
-17. Mai
-2004
-17. Mai
-2004
-22. August
-2005
-17. Mai
-2004
-2. August
-2004
-26. August
-2004
-22. März
-2006
-19. August
-2004
-17. Mai
-2004
-14. Dezember 2005
+
 53
 
 0.814.03
@@ -3164,6 +3145,23 @@ Beitritt (B)
 
 Inkrafttreten
 
+Salomoninseln
+São-Tomé und Principe
+Sambia
+Samoa
+Schweden
+Schweiz
+Senegal
+Seychellen
+Sierra Leone
+Singapur
+Slowakei*
+Slowenien*
+Spanien
+Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
 Südafrika
 Sudan
 Swasiland
@@ -3179,14 +3177,45 @@ Tunesien
 Tuvalu
 Uganda
 Ukraine
+Ungarn
 Uruguay
 Vanuatu*
 Venezuela*
 Vereinigte Arabische Emirate
 Vereinigtes Königreich
 Vietnam
-Zypern
 
+28. Juli
+2004 B
+12. April
+2006
+7. Juli
+2006
+4. Februar
+2002
+8. Mai
+2002
+30. Juli
+2003
+8. Oktober
+2003
+3. Juni
+2008
+26. September 2003 B
+24. Mai
+2005
+5. August
+2002
+4. Mai
+2004
+28. Mai
+2004
+22. Dezember 2005
+21. Mai
+2004 B
+4. Oktober
+2002 B
+15. September 2005 B
 4. September 2002
 29. August
 2006
@@ -3214,6 +3243,8 @@ Zypern
 20. Juli
 2004 B
 25. September 2007
+14. März
+2008
 9. Februar
 2004
 16. September 2005
@@ -3225,9 +3256,39 @@ Zypern
 2005
 22. Juli
 2002
-7. März
-2005 B
 
+26. Oktober
+2004
+11. Juli
+2006
+5. Oktober
+2006
+17. Mai
+2004
+17. Mai
+2004
+17. Mai
+2004
+17. Mai
+2004
+1. September 2008
+17. Mai
+2004
+22. August
+2005
+17. Mai
+2004
+2. August
+2004
+26. August
+2004
+22. März
+2006
+19. August
+2004
+17. Mai
+2004
+14. Dezember 2005
 17. Mai
 2004
 27. November 2006
@@ -3254,6 +3315,8 @@ Zypern
 18. Oktober
 2004
 24. Dezember 2007
+12. Juni
+2008
 17. Mai
 2004
 15. Dezember 2005
@@ -3265,8 +3328,23 @@ Zypern
 2005
 17. Mai
 2004
-5. Juni
-2005
+
+54
+
+0.814.03
+
+POP-Konvention
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Zentralafrikanische Republik
+Zypern
+
+12. Februar
+7. März
 
 *
 
@@ -3274,13 +3352,29 @@ a
 b
 c
 
-54
+Inkrafttreten
+
+2008
+2005 B
+
+12. Mai
+5. Juni
+
+2008
+2005
 
 Vorbehalte und Erklärungen.
 Die Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
-Texte können auf der Internet-Seite der Vereinten Nationen: http://untreaty.un.org/
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
-bezogen werden
-Das Übereink. ist nicht auf die Färöerinsel und Grönland anwendbar.
+Texte können auf der Internetseite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
+werden
+Das Übereink. ist nicht auf die Färöer-Inseln und Grönland anwendbar.
 Das Übereink. gilt nicht für Tokelau.
 Für das Königreich in Europa.
+
+55
+
+0.814.03
+
+56
+
+Schutz des ökologischen Gleichgewichts
