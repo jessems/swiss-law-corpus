@@ -4,8 +4,8 @@ sr: "0.515.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499"
 title: "Übereinkommen vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können (mit Prot. I-IV)"
 lang: "de"
-version: "2005-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20050928/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20050928-de-pdf-a.pdf"
+version: "2009-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20090706/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20090706-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 19. März 19822
 Schweizerische Ratifikationsurkunde hinterlegt am 20. August 1982
 In Kraft getreten für die Schweiz am 2. Dezember 1983
 
-(Stand am 25. Oktober 2005)
+(Stand am 6. Juli 2009)
 
 Die Hohen Vertragsparteien,
 eingedenk dessen, dass jeder Staat im Einklang mit der Charta der Vereinten Nationen3 die Pflicht hat, in seinen internationalen Beziehungen jede gegen die Souveränität, die territoriale Unversehrtheit oder die politische Unabhängigkeit eines Staates
@@ -46,13 +46,13 @@ in dem Wunsch, zur internationalen Entspannung, zur Beendigung des Wettrüstens
 und zur Vertrauensbildung unter den Staaten und damit zur Verwirklichung der
 Bestrebungen aller Völker, in Frieden zu leben, beizutragen,
 AS 1983 1499; BBl 1981 III 301
+1
 Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
 Ausgabe dieser Sammlung.
 2
 AS 1983 1497
 3
 SR 0.120
-1
 
 1
 
@@ -239,8 +239,7 @@ jederzeit zusätzliche Protokolle über andere Kategorien konventioneller
 Waffen vorschlagen, die durch die bestehenden dazugehörigen Protokolle
 nicht erfasst sind. Jeder Vorschlag für ein zusätzliches Protokoll wird dem
 Depositar mitgeteilt, der ihn allen Hohen Vertragsparteien nach Absatz 1
-Buchstabe a notifiziert. Stimmt eine Mehrheit, die mindestens achtzehn
-Hohe Vertragsparteien umfassen muss, dem zu, so beruft der Depositar umgehend eine Konferenz ein, zu der alle Staaten eingeladen werden.
+Buchstabe a notifiziert. Stimmt eine Mehrheit, die mindestens achtzehn Hohe Vertragsparteien umfassen muss, dem zu, so beruft der Depositar umgehend eine Konferenz ein, zu der alle Staaten eingeladen werden.
 
 b)
 
@@ -411,6 +410,10 @@ Neutralisierung unter den zu dem betreffenden Zeitpunkt gegebenen Umständen ein
 
 bedeutet «zivile Objekte» alle Objekte, die keine militärischen Ziele im Sinne der Nummer 4 sind;
 
+6.
+
+bedeutet «Aufzeichnung» eine physische, verwaltungsmässige und technische Massnahme, die dazu bestimmt ist, zum Zweck der Registrierung in
+
 Siehe jedoch die Fassung vom 3. Mai 1996 (SR 0.515.091.2).
 
 9
@@ -419,12 +422,8 @@ Siehe jedoch die Fassung vom 3. Mai 1996 (SR 0.515.091.2).
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-6.
-
-bedeutet «Aufzeichnung» eine physische, verwaltungsmässige und technische Massnahme, die dazu bestimmt ist, zum Zweck der Registrierung in
 den amtlichen Unterlagen alle verfügbaren Informationen zur Erleichterung
 der Auffindung von Minenfeldern, Minen und Sprengfallen zu erlangen.
-
 Art. 3
 
 Allgemeine Beschränkungen des Einsatzes von Minen, Sprengfallen
@@ -473,9 +472,6 @@ Minen sind, von Sprengfallen und anderen Vorrichtungen
 in bevölkerten Gebieten
 
 1. Dieser Artikel findet Anwendung auf
-
-10
-
 a)
 
 Minen, die keine fernverlegten Minen sind,
@@ -488,13 +484,17 @@ c)
 
 andere Vorrichtungen.
 
+2. Es ist verboten, die Waffen, auf die dieser Artikel Anwendung findet, in einer
+Stadt, einem Dorf oder einem sonstigen Gebiet, in dem Zivilpersonen ähnlich kon-
+
+10
+
 Verbot oder Beschränkung des Einsatzes bestimmter
 konventioneller Waffen – Übereink.
 
 0.515.091
 
-2. Es ist verboten, die Waffen, auf die dieser Artikel Anwendung findet, in einer
-Stadt, einem Dorf oder einem sonstigen Gebiet, in dem Zivilpersonen ähnlich konzentriert sind, einzusetzen, in denen eine Kampfhandlung zwischen Landstreitkräften nicht stattfindet oder nicht unmittelbar bevorzustehen scheint, es sei denn,
+zentriert sind, einzusetzen, in denen eine Kampfhandlung zwischen Landstreitkräften nicht stattfindet oder nicht unmittelbar bevorzustehen scheint, es sei denn,
 a)
 
 sie werden an oder in unmittelbarer Nähe von militärischen Zielen, die einer
@@ -529,8 +529,7 @@ dient, für den sie verlegt worden ist, oder ein Fernbedienungsmechanismus,
 der dazu bestimmt ist, eine Mine unschädlich zu machen oder zu zerstören,
 wenn die Mine nicht mehr dem militärischen Zweck dient, für den sie verlegt worden ist.
 
-2. Der Verlegung oder dem Abwurf fernverlegter Minen, durch welche die Zivilbevölkerung in Mitleidenschaft gezogen werden kann, muss eine wirksame Warnung
-vorausgehen, es sei denn, die gegebenen Umstände erlaubten dies nicht.
+2. Der Verlegung oder dem Abwurf fernverlegter Minen, durch welche die Zivilbevölkerung in Mitleidenschaft gezogen werden kann, muss eine wirksame Warnung vorausgehen, es sei denn, die gegebenen Umstände erlaubten dies nicht.
 Art. 6
 
 Verbot des Einsatzes bestimmter Sprengfallen
@@ -549,13 +548,14 @@ verbunden sind mit
 i) international anerkannten Schutz verleihenden Kennzeichen, Abzeichen
 oder Signalen;
 ii) Kranken, Verwundeten oder Toten;
+iii) Beerdigungsstätten, Krematorien oder Gräbern;
+
 11
 
 0.515.091
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-iii) Beerdigungsstätten, Krematorien oder Gräbern;
 iv) Sanitätseinrichtungen, medizinischem Gerät, medizinischen Versorgungsgütern oder Sanitätstransporten;
 v) Kinderspielzeug oder anderen beweglichen Gegenständen oder Erzeugnissen, die eigens für die Ernährung, Gesundheit, Hygiene, Bekleidung
 oder Erziehung von Kindern bestimmt sind;
@@ -594,7 +594,8 @@ Verwendung solcher Aufzeichnungen zu treffen, um Zivilpersonen vor
 den Wirkungen von Minenfeldern, Minen und Sprengfallen zu schützen, und entweder
 ii) in Fällen, in denen die Streitkräfte keiner Partei sich im Hoheitsgebiet
 der gegnerischen Partei befinden, einander und dem Generalsekretär der
-Vereinten Nationen alle in ihrem Besitz befindlichen Informationen über die Lage von Minenfeldern, Minen und Sprengfallen im Hoheitsgebiet der gegnerischen Partei zur Verfügung zu stellen, oder,
+Vereinten Nationen alle in ihrem Besitz befindlichen Informationen
+über die Lage von Minenfeldern, Minen und Sprengfallen im Hoheitsgebiet der gegnerischen Partei zur Verfügung zu stellen, oder,
 iii) sobald sich die Streitkräfte der Parteien aus dem Hoheitsgebiet der gegnerischen Partei vollständig zurückgezogen haben, der gegnerischen
 Partei und dem Generalsekretär der Vereinten Nationen alle in ihrem
 Besitz befindlichen Informationen über die Lage von Minenfeldern,
@@ -628,14 +629,12 @@ Mission der Vereinten Nationen in dem Gebiet darum ersucht wird, soweit es in
 ihren Kräften steht,
 a)
 
-alle Minen oder Sprengfallen in dem Gebiet beseitigen oder unschädlich
-machen;
+alle Minen oder Sprengfallen in dem Gebiet beseitigen oder unschädlich machen;
 
 b)
 
 alle gegebenenfalls erforderlichen Massnahmen treffen, um die Truppe oder
-Mission während der Erfüllung ihrer Pflichten vor den Wirkungen von
-Minenfeldern, Minen und Sprengfallen zu schützen, und
+Mission während der Erfüllung ihrer Pflichten vor den Wirkungen von Minenfeldern, Minen und Sprengfallen zu schützen, und
 
 c)
 
@@ -736,20 +735,16 @@ Neutralisierung unter den zu dem betreffenden Zeitpunkt gegebenen Umständen ein
 bedeutet «zivile Objekte» alle Objekte, die nicht militärische Ziele im Sinne
 der Nummer 3 sind;
 
-5.
-
-bedeutet «praktisch mögliche Vorsichtsmassnahmen» Massnahmen, die
-unter Berücksichtigung aller zu dem betreffenden Zeitpunkt gegebenen Um-
-
 15
 
 0.515.091
+5.
+
+Art. 2
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-stände einschliesslich humanitärer und militärischer Erwägungen durchführbar oder praktisch möglich sind.
-Art. 2
-
+bedeutet «praktisch mögliche Vorsichtsmassnahmen» Massnahmen, die unter Berücksichtigung aller zu dem betreffenden Zeitpunkt gegebenen Umstände einschliesslich humanitärer und militärischer Erwägungen durchführbar oder praktisch möglich sind.
 Schutz von Zivilpersonen und zivilen Objekten
 
 1. Es ist unter allen Umständen verboten, die Zivilbevölkerung als solche, einzelne
@@ -791,15 +786,14 @@ Siehe SR 0.515.091.1
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 Geltungsbereich des Übereinkommens und der Protokolle
-am 28. September 2005
+am 6. Juli 200910
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Albanien
 Argentinien*
@@ -824,24 +818,21 @@ El Salvador
 Estlandb
 Finnland
 Frankreich*
+Gabunb
 Georgien
 Griechenland
 Guatemala
+Guinea-Bissau
 Heiliger Stuhl*
 Honduras
 Indien
 Irland
+Island
 Israel* c
 Italien*
+Jamaikab
 Japan
 Jordanienb
-Kambodscha
-Kanada*
-Kap Verde
-Kolumbien
-Korea (Süd-)b c
-Kroatien
-Kuba
 
 28. August
 2002 B
@@ -882,12 +873,16 @@ Kuba
 1982
 4. März
 1988
+1. Oktober
+2007 B
 29. April
 1996 B
 28. Januar
 1992
 21. Juli
 1983 B
+6. August
+2008 B
 22. Juli
 1997 B
 30. Oktober
@@ -896,26 +891,17 @@ Kuba
 1984
 13. März
 1995
+22. August
+2008
 22. März
 1995 B
 20. Januar
 1995
+25. September 2008 B
 9. Juni
 1982
 19. Oktober
 1995 B
-25. März
-1997 B
-24. Juni
-1994
-16. September 1997 B
-6. März
-2000 B
-9. Mai
-2001 B
-2. Dezember 1993 N
-2. März
-1987
 
 28. Februar
 2003
@@ -955,35 +941,39 @@ Kuba
 2000
 2. Dezember 1983
 4. September 1988
+1. April
+2008
 29. Oktober
 1996
 28. Juli
 1992
 21. Januar
 1984
+6. Februar
+2009
 22. Januar
 1998
 30. April
 2004
 1. September 1984
 13. September 1995
+22. Februar
+2009
 22. September 1995
 20. Juli
 1995
+25. März
+2009
 2. Dezember 1983
 19. April
 1996
-25. September 1997
-24. Dezember 1994
-16. März
-1998
-6. September 2000
-9. November 2001
-8. Oktober
-1991
-2. September 1987
+
+10
 
 18
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.515.091
 
@@ -994,17 +984,26 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Kambodscha
+Kamerun
+Kanada*
+Kap Verde
+Kolumbien
+Korea (Süd-)b c
+Kroatien
+Kuba
 Laos
 Lesotho
 Lettland
+Liberia
 Liechtenstein
 Litauenb
 Luxemburg
+Madagaskar
 Maledivenb
 Mali
 Malta
@@ -1014,11 +1013,12 @@ Mazedonien
 Mexiko
 Moldau
 Monacob c
-Mongoleia
+Mongolei
+Montenegro
 Nauru
 Neuseeland
 Nicaraguab
-Niederlande*
+Niederlande* d
 Niger
 Norwegen
 Österreich
@@ -1031,30 +1031,35 @@ Polen
 Portugal
 Rumänien*
 Russland
-Schweden
-Schweiz
-Senegala b
-Serbien und Montenegro
-Seychellen
-Sierra Leoneb
-Slowakei
-Slowenien
-Spanien
-Sri Lankaa b
-Südafrika
 
+25. März
+1997 B
+7. Dezember 2006 B
+24. Juni
+1994
+16. September 1997 B
+6. März
+2000 B
+9. Mai
+2001 B
+2. Dezember 1993 N
+2. März
+1987
 3. Januar
 1983 B
 6. September 2000 B
 4. Januar
 1993 B
+16. September 2005
 16. August
 1989
 3. Juni
 1998 B
 21. Mai
 1996
-7. September 2000
+14. März
+2008 B
+7. September 2000 B
 24. Oktober
 2001 B
 26. Juni
@@ -1071,6 +1076,8 @@ Südafrika
 1997 B
 8. Juni
 1982
+23. Oktober
+2006 N
 12. November 2001 B
 18. Oktober
 1993
@@ -1099,33 +1106,30 @@ Südafrika
 1995
 10. Juni
 1982
-7. Juli
-1982
-20. August
-1982
-29. November 1999 B
-12. März
-2001 N
-8. Juni
-2000 B
-30. September 2004
-28. Mai
-1993 N
-6. Juli
-1992 N
-29. Dezember 1993
-24. September 2004 B
-13. September 1995 B
 
+25. September 1997
+7. Juni
+2007
+24. Dezember 1994
+16. März
+1998
+6. September 2000
+9. November 2001
+8. Oktober
+1991
+2. September 1987
 2. Dezember 1983
 6. März
 2001
 4. Juli
 1993
+16. März
+2006
 16. Februar
 1990
 3. Dezember 1998
 21. November 1996
+14. September 2008
 7. März
 2001
 24. April
@@ -1140,6 +1144,8 @@ Südafrika
 12. Februar
 1998
 2. Dezember 1983
+3. Juni
+2006
 12. Mai
 2002
 18. April
@@ -1166,25 +1172,6 @@ Südafrika
 26. Januar
 1996
 2. Dezember 1983
-2. Dezember 1983
-2. Dezember 1983
-29. Mai
-2000
-27. April
-1992
-8. Dezember 2000
-30. März
-2005
-1. Januar
-1993
-25. Juni
-1991
-29. Juni
-1994
-24. März
-2005
-13. März
-1996
 19
 
 0.515.091
@@ -1195,11 +1182,22 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Saudi-Arabienb
+Schweden
+Schweiz
+Senegala b
+Serbien
+Seychellen
+Sierra Leoneb
+Slowakei
+Slowenien
+Spanien
+Sri Lankaa b
+Südafrika
 Tadschikistan
 Togo
 Tschechische Republik
@@ -1212,10 +1210,29 @@ Ungarn
 Uruguay
 Usbekistan
 Venezuela
-Vereinigte Staaten* c
+Vereinigte Arabische Emirateb
+Vereinigte Staaten*
 Vereinigtes Königreich*
 Zypern*
 
+7. Dezember 2007 B
+7. Juli
+1982
+20. August
+1982
+29. November 1999 B
+12. März
+2001 N
+8. Juni
+2000 B
+30. September 2004
+28. Mai
+1993 N
+6. Juli
+1992 N
+29. Dezember 1993
+24. September 2004 B
+13. September 1995 B
 12. Oktober
 1999 B
 4. Dezember 1995
@@ -1237,12 +1254,35 @@ Zypern*
 29. September 1997 B
 19. April
 2005 B
+26. Februar
+2009 B
 24. März
 1995
 13. Februar
 1995
 12. Dezember 1988 B
 
+7. Juni
+2008
+2. Dezember 1983
+2. Dezember 1983
+29. Mai
+2000
+27. April
+1992
+8. Dezember 2000
+30. März
+2005
+1. Januar
+1993
+25. Juni
+1991
+29. Juni
+1994
+24. März
+2005
+13. März
+1996
 12. April
 2000
 4. Juni
@@ -1262,6 +1302,8 @@ Zypern*
 1998
 19. Oktober
 2005
+26. August
+2009
 24. September 1995
 13. August
 1995
@@ -1273,16 +1315,19 @@ Zypern*
 a
 b
 c
+d
 
 20
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Dieser Vertragsstaat hat seine Zustimmung, durch Protokoll I gebunden zu sein, nicht
-gegeben.
-Dieser Vertragsstaat hat seine Zustimmung, durch Protokoll II gebunden zu sein, nicht
-gegeben.
-Dieser Vertragsstaat hat seine Zustimmung, durch Protokoll III gebunden zu sein, nicht
-gegeben.
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern bezogen werden.
+Dieser Vertragsstaat hat seine Zustimmung, durch Protokoll I gebunden zu sein,
+nicht gegeben.
+Dieser Vertragsstaat hat seine Zustimmung, durch Protokoll II gebunden zu sein,
+nicht gegeben.
+Dieser Vertragsstaat hat seine Zustimmung, durch Protokoll III gebunden zu sein,
+nicht gegeben.
+Für das Königreich in Europa
