@@ -4,8 +4,8 @@ sr: "0.515.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499"
 title: "Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato (con Protocolli I-IV)"
 lang: "it"
-version: "2005-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20050928/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20050928-it-pdf-a.pdf"
+version: "2009-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20090706/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20090706-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 19 marzo 19822
 Istrumenti di ratificazione depositati dalla Svizzera il 20 agosto 1982
 Entrata in vigore per la Svizzera il 2 dicembre 1983
 
-(Stato 25 ottobre 2005)
+(Stato 6 luglio 2009)
 
 Le Alte Parti contraenti,
 Ricordando che ogni Stato ha il dovere, in conformità della Carta delle Nazioni
@@ -47,24 +47,23 @@ Desiderando contribuire alla distensione internazionale alla cessazione della co
 agli armamenti e alla instaurazione della fiducia fra gli Stati e, quindi, alla realizzazione dell’aspirazione di tutti i popoli a vivere in pace,
 Riconoscendo l’importanza di continuare a fare ogni sforzo sulla via del disarmo
 generale e completo, sotto controllo internazionale stretto ed efficace.
-
-RU 1983 1499; FF 1981 III 253
+Riaffermando la necessità di continuare la codificazione e lo sviluppo progressivo
+delle regole del diritto internazionale applicabili nei conflitti armati,
 1
+2
+3
+
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
-2
 RU 1983 1497
-3
 RS 0.120
 
 1
 
 0.515.091
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra – Diritto e consuetudini della guerra – Neutralità
 
-Riaffermando la necessità di continuare la codificazione e lo sviluppo progressivo
-delle regole del diritto internazionale applicabili nei conflitti armati,
 Desiderando vietare o maggiormente limitare l’impiego di talune armi classiche, e
 ritenendo che i risultati positivi ottenuti in tale campo potrebbero facilitare i principali negoziati sul disarmo intesi a porre fine alla produzione, stoccaggio e proliferazione di tali armi,
 Sottolineando l’interesse a che tutti gli Stati, specialmente quelli militarmente
@@ -106,6 +105,8 @@ Ratifica, accettazione, approvazione, adesione
 parte dei Firmatari. Ogni Stato che non abbia firmato la Convenzione potrà aderirvi.
 2. Gli strumenti di ratifica, accettazione, approvazione o adesione saranno depositati
 presso il Depositario.
+3. Ogni Stato potrà accettare di essere legato da uno qualsiasi dei Protocolli allegati
+alla presente Convenzione, a condizione che al momento del deposito del proprio
 4
 5
 6
@@ -116,12 +117,10 @@ Vedi anche RS 0.515.091.3.
 RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
 RS 0.518.521
 
-Divieto e limitazione dell’impiego di talune armi classiche - Conv.
+Divieto e limitazione dell’impiego di talune armi classiche. Conv.
 
 0.515.091
 
-3. Ogni Stato potrà accettare di essere legato da uno qualsiasi dei Protocolli allegati
-alla presente Convenzione, a condizione che al momento del deposito del proprio
 strumento di ratifica, accettazione, approvazione o adesione della presente Convenzione, notifichi al Depositario il proprio consenso ad essere legato da due almeno di
 detti Protocolli.
 4. In qualsiasi momento dopo il deposito del proprio strumento di ratifica, accettazione, approvazione o adesione della presente Convenzione, uno Stato può notificare
@@ -161,14 +160,14 @@ della Convenzione
 presente Convenzione, le parti legate dalla presente Convenzione e dal detto Protocollo allegato restano legate dai documenti in questione nei loro reciproci rapporti.
 2. Un’Alta Parte contraente è legata dalla presente Convenzione e da qualsiasi
 Protocollo allegato che sia in vigore per essa, in qualsiasi situazione contemplata
+nell’articolo 1, nei riguardi di qualsiasi Stato che non sia parte della presente
+Convenzione o che non sia legato dal Protocollo allegato pertinente, se quest’ultimo
 3
 
 0.515.091
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra – Diritto e consuetudini della guerra – Neutralità
 
-nell’articolo 1, nei riguardi di qualsiasi Stato che non sia parte della presente
-Convenzione o che non sia legato dal Protocollo allegato pertinente, se quest’ultimo
 Stato accetta e applica la presente Convenzione o il Protocollo pertinente e ne dà
 notifica al Depositario.
 3. Il Depositario informa immediatamente le Alte Parti contraenti interessate di
@@ -189,7 +188,8 @@ b)
 quando l’Alta Parte contraente non sia parte del I Protocollo aggiuntivo ed
 una autorità del tipo indicato nel comma a) suddetto accetta ed applica, per
 ciò che riguarda il detto conflitto, gli obblighi delle Convenzioni di Ginevra,
-della presente Convenzione e dei Protocolli pertinenti allegati. Tale accettazione e tale applicazione hanno, nei riguardi del detto conflitto, i seguenti effetti:
+della presente Convenzione e dei Protocolli pertinenti allegati. Tale accettazione e tale applicazione hanno, nei riguardi del detto conflitto, i seguenti
+effetti:
 i) le Convenzioni di Ginevra, la presente Convenzione ed i suoi Protocolli
 pertinenti allegati prendono effetto immediato per le parti del conflitto;
 ii) la detta autorità esercita gli stessi diritti e assolve gli stessi obblighi di
@@ -214,31 +214,26 @@ presente Convenzione o ad uno qualsiasi dei Protocolli allegati dal quale
 essa sia legata. Ogni proposta di emendamento è comunicata al Depositario,
 che la notifica a tutte le Alte Parti contraenti, chiedendo loro se sia il caso di
 convocare una conferenza per esaminarla. Se vi è l’accordo di una maggioranza di almeno 18 Alte Parti contraenti, il Depositario convocherà al più
+presto possibile una conferenza, cui saranno invitate tutte le Alte Parti con-
 
 RS 0.518.521
 
-Divieto e limitazione dell’impiego di talune armi classiche - Conv.
+Divieto e limitazione dell’impiego di talune armi classiche. Conv.
 
 0.515.091
 
-presto possibile una conferenza, cui saranno invitate tutte le Alte Parti
-contraenti. Gli Stati che non siano parti della presente Convenzione saranno
+traenti. Gli Stati che non siano parti della presente Convenzione saranno
 invitati alla conferenza in qualità di osservatori.
 b)
 
 Detta conferenza potrà concordare emendamenti, che saranno adottati ed
 entreranno in vigore nello stesso modo della presente Convenzione e dei
-Protocolli allegati, restando inteso che gli emendamenti alla presente
-Convenzione potranno essere adottati soltanto dalle Alte Parti contraenti e
-che gli emendamenti ad uno dei Protocolli allegati potranno essere adottati
-soltanto dalle Alte Parti contraenti che siano legate da detto Protocollo.
+Protocolli allegati, restando inteso che gli emendamenti alla presente Convenzione potranno essere adottati soltanto dalle Alte Parti contraenti e che
+gli emendamenti ad uno dei Protocolli allegati potranno essere adottati soltanto dalle Alte Parti contraenti che siano legate da detto Protocollo.
 
 2. a)
 
-Dopo l’entrata in vigore della presente Convenzione, ogni Alta Parte
-contraente potrà, in qualsiasi momento, proporre dei protocolli aggiuntivi
-concernenti altre categorie di armi convenzionali che non siano regolate dai
-Protocolli allegati esistenti. Ogni proposta di protocollo aggiuntivo sarà
+Dopo l’entrata in vigore della presente Convenzione, ogni Alta Parte contraente potrà, in qualsiasi momento, proporre dei protocolli aggiuntivi concernenti altre categorie di armi convenzionali che non siano regolate dai Protocolli allegati esistenti. Ogni proposta di protocollo aggiuntivo sarà
 comunicata al Depositario, che la notificherà a tutte le Alte Parti contraenti
 conformemente al comma a) del paragrafo 1 del presente articolo. Se vi è
 l’accordo di una maggioranza di almeno 18 Alte Parti contraenti, il Depositario convocherà, al più presto possibile, una conferenza cui saranno invitati
@@ -262,25 +257,25 @@ comma b) del paragrafo 1 del presente articolo.
 
 b)
 
-La conferenza potrà anche esaminare proposte di protocolli aggiuntivi
-concernenti altre categorie di armi convenzionali che non siano regolate dai
-Protocolli allegati esistenti. Tutti gli Stati rappresentati alla conferenza
-potranno partecipare pienamente a tale esame. I Protocolli aggiuntivi saranno adottati nello stesso modo della presente Convenzione, saranno ad essa
-allegati ed entreranno in vigore conformemente alle disposizioni dei paragrafi 3 e 4 dell’articolo 5 della presente Convenzione.
+La conferenza potrà anche esaminare proposte di protocolli aggiuntivi concernenti altre categorie di armi convenzionali che non siano regolate dai Protocolli allegati esistenti. Tutti gli Stati rappresentati alla conferenza potranno
+partecipare pienamente a tale esame. I Protocolli aggiuntivi saranno adottati
+nello stesso modo della presente Convenzione, saranno ad essa allegati ed
+entreranno in vigore conformemente alle disposizioni dei paragrafi 3 e 4
+dell’articolo 5 della presente Convenzione.
 
-5
-
-0.515.091
 c)
-
-Art. 9
-
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
 
 Detta conferenza potrà considerare se si debba o no convocare una nuova
 conferenza su richiesta di un’Alta Parte contraente, nel caso in cui, dopo un
 periodo similare a quello indicato nel comma a) del paragrafo 3 del presente
 articolo, nessuna conferenza fosse stata convocata conformemente al comma a) del paragrafo 1 o al comma a) del paragrafo 2 del presente articolo.
+5
+
+0.515.091
+Art. 9
+
+Prevenzione della guerra – Diritto e consuetudini della guerra – Neutralità
+
 Denunzia
 
 1. Ogni Alta Parte contraente può denunziare la presente Convenzione o uno qualsiasi dei Protocolli allegati, notificando la sua decisione al Depositario.
@@ -324,10 +319,6 @@ c)
 le notifiche di accettazione degli obblighi derivanti dai Protocolli allegati
 alla presente Convenzione, conformemente all’articolo 4;
 
-Divieto e limitazione dell’impiego di talune armi classiche - Conv.
-
-0.515.091
-
 d)
 
 le date di entrata in vigore della presente Convenzione e di ciascuno dei Protocolli allegati, conformemente all’articolo 5;
@@ -337,7 +328,11 @@ e)
 le notifiche di denunzia ricevute conformemente all’articolo 9 e le date
 d’inizio del loro effetto.
 
+Divieto e limitazione dell’impiego di talune armi classiche. Conv.
+
 Art. 11
+
+0.515.091
 
 Testi autentici
 
@@ -350,7 +345,7 @@ Stati.
 
 0.515.091
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra – Diritto e consuetudini della guerra – Neutralità
 
 Protocollo
 relativo alle schegge non localizzabili
@@ -360,7 +355,7 @@ schegge che non siano localizzabili nel corpo umano con i raggi X.
 
 8
 
-Divieto e limitazione dell’impiego di talune armi classiche - Conv.
+Divieto e limitazione dell’impiego di talune armi classiche. Conv.
 
 0.515.091
 
@@ -394,7 +389,8 @@ sganciata da un aeromobile.
 
 2.
 
-Per «trappola», qualsiasi dispositivo o materiale concepito, costruito o adattato per uccidere o ferire, e che funziona di sopresa quando si sposta un oggetto apparentemente inoffensivo o ci si avvicina ad esso, o si compie un
+Per «trappola», qualsiasi dispositivo o materiale concepito, costruito o adattato per uccidere o ferire, e che funziona di sopresa quando si sposta un
+oggetto apparentemente inoffensivo o ci si avvicina ad esso, o si compie un
 atto apparentemente privo di pericolo.
 
 3.
@@ -430,7 +426,7 @@ Vedi anche RS 0.515.091.2
 0.515.091
 Art. 3
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra – Diritto e consuetudini della guerra – Neutralità
 
 Restrizioni generali circa l’impiego di mine, trappole
 e altri dispositivi
@@ -502,7 +498,7 @@ esse non siano collocate su un obiettivo militare o nelle vicinanze immediate
 di un obiettivo militare appartenente ad una parte avversaria o che sia sotto il
 suo controllo; o
 
-Divieto e limitazione dell’impiego di talune armi classiche - Conv.
+Divieto e limitazione dell’impiego di talune armi classiche. Conv.
 
 0.515.091
 
@@ -567,7 +563,7 @@ x) animali o loro carcasse.
 
 0.515.091
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra – Diritto e consuetudini della guerra – Neutralità
 
 2. È vietato in qualsiasi circostanza di impiegare trappole che siano concepite per
 provocare mali superflui o sofferenze inutili.
@@ -625,7 +621,7 @@ a)
 
 rimuovere o rendere inoffensive tutte le trappole o mine nella zona in questione;
 
-Divieto e limitazione dell’impiego di talune armi classiche - Conv.
+Divieto e limitazione dell’impiego di talune armi classiche. Conv.
 
 0.515.091
 
@@ -661,7 +657,7 @@ mine e le trappole installate durante il conflitto.
 
 0.515.091
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra – Diritto e consuetudini della guerra – Neutralità
 
 Allegato tecnico al Protocollo II
 Principi per la registrazione
@@ -688,7 +684,7 @@ campi minati, mine e trappole.
 
 14
 
-Divieto e limitazione dell’impiego di talune armi classiche - Conv.
+Divieto e limitazione dell’impiego di talune armi classiche. Conv.
 
 0.515.091
 
@@ -746,13 +742,12 @@ Si intende per «precauzioni possibili» le precauzioni che sono praticabili o
 che è praticamente possibile prendere, tenuto conto di tutte le condizioni del
 momento, in particolare delle considerazioni di ordine umanitario e di ordine
 militare.
-
 15
 
 0.515.091
 Art. 2
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra – Diritto e consuetudini della guerra – Neutralità
 
 Protezione dei civili e dei beni di carattere civile
 
@@ -773,7 +768,7 @@ essi stessi degli obiettivi militari.
 
 16
 
-Divieto e limitazione dell’impiego di talune armi classiche - Conv.
+Divieto e limitazione dell’impiego di talune armi classiche. Conv.
 
 0.515.091
 
@@ -789,10 +784,10 @@ Il Prot. IV è pubblicato nella presente Raccolta con il numero RS 0.515.091.1.
 
 0.515.091
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra – Diritto e consuetudini della guerra – Neutralità
 
-Campo d'applicazione della convenzione e dei protocolli
-il 28 settembre 2005
+Campo d’applicazione della convenzione e dei protocolli
+il 6 luglio 200910
 Stati partecipanti
 
 Ratifica
@@ -801,47 +796,45 @@ Dichiarazione di
 successione (S)
 
 Albania
+Arabia Sauditaa
 Argentina*
 Australia
 Austria
 Bangladesh
 Belarus
 Belgio
-Beninb
+Benina
 Bolivia
 Bosnia e Erzegovina
 Brasile
 Bulgaria
 Burkina Faso
 Cambogia
+Camerun
 Canada*
 Capo Verde
-Cileb
+Ceca, Repubblica
+Cilea
 Cina*
 Cipro*
 Colombia
-Corea (Sud)b c
+Corea (Sud) a b
 Costa Rica
 Croazia
 Cuba
 Danimarca
 Ecuador
 El Salvador
-Estoniab
+Emirati Arabi Unitia
+Estoniaa
 Filippine
 Finlandia
 Francia*
+Gabona
 Georgia
-Germania
-Giappone
-Gibuti
-Giordaniab
-Grecia
-Guatemala
-Honduras
-India
 
 28 agosto
+7 dicembre
 2 ottobre
 29 settembre
 14 marzo
@@ -855,8 +848,10 @@ India
 15 ottobre
 26 novembre
 25 marzo
+7 dicembre
 24 giugno
 16 settembre
+22 febbraio
 15 ottobre
 7 aprile
 12 dicembre
@@ -868,25 +863,22 @@ India
 7 luglio
 4 maggio
 26 gennaio
+26 febbraio
 20 aprile
 15 luglio
 8 aprile
 4 marzo
+1° ottobre
 29 aprile
-25 novembre
-9 giugno
-29 luglio
-19 ottobre
-28 gennaio
-21 luglio
-30 ottobre
-1° marzo
+
+10
 
 18
 
 Entrata in vigore
 
 2002 A
+2007 A
 1995
 1983
 1983
@@ -900,8 +892,10 @@ Entrata in vigore
 1982
 2003 A
 1997 A
+2006 A
 1994
 1997 A
+1993 S
 2003
 1982
 1988 A
@@ -913,21 +907,16 @@ Entrata in vigore
 1982
 1982
 2000 A
+2009 A
 2000 A
 1996
 1982
 1988
+2007 A
 1996 A
-1992
-1982
-1996 A
-1995 A
-1992
-1983 A
-2003 A
-1984
 
 28 febbraio
+7 giugno
 2 aprile
 29 marzo
 2 dicembre
@@ -941,8 +930,10 @@ Entrata in vigore
 2 dicembre
 26 maggio
 25 settembre
+7 giugno
 24 dicembre
 16 marzo
+1° gennaio
 15 aprile
 2 dicembre
 12 giugno
@@ -954,21 +945,19 @@ Entrata in vigore
 2 dicembre
 2 dicembre
 26 luglio
+26 agosto
 20 ottobre
 15 gennaio
 2 dicembre
 4 settembre
+1° aprile
 29 ottobre
-25 maggio
-2 dicembre
-29 gennaio
-19 aprile
-28 luglio
-21 gennaio
-30 aprile
-1° settembre
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 2003
+2008
 1996
 1984
 1983
@@ -982,8 +971,10 @@ Entrata in vigore
 1983
 2004
 1997
+2007
 1994
 1998
+1993
 2004
 1983
 1989
@@ -995,23 +986,15 @@ Entrata in vigore
 1983
 1983
 2000
+2009
 2000
 1997
 1983
 1988
+2008
 1996
-1993
-1983
-1997
-1996
-1992
-1984
-2004
-1984
 
-0.515.091
-
-Divieto e limitazione dell’impiego di talune armi classiche - Conv.
+Divieto e limitazione dell’impiego di talune armi classiche. Conv.
 
 Stati partecipanti
 
@@ -1020,52 +1003,63 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Germania
+Giamaicaa
+Giappone
+Gibuti
+Giordaniaa
+Grecia
+Guatemala
+Guinea-Bissau
+Honduras
+India
 Irlanda
-Israele* c
+Islanda
+Israele*b
 Italia*
 Laos
 Lesotho
 Lettonia
 Liberia
 Liechtenstein
-Lituaniab
+Lituaniaa
 Lussemburgo
 Macedonia
-Maldiveb
+Madagascar
+Maldivea
 Mali
 Malta
-Maroccoa c
+Maroccob c
 Maurizio
 Messico
 Moldova
-Monacob c
-Mongoliaa
+Monacoa b
+Mongolia
+Montenegro
 Nauru
-Nicaraguab
+Nicaraguaa
 Niger
 Norvegia
 Nuova Zelanda
-Paesi Bassi*
+Paesi Bassi*d
 Pakistan
 Panama
 Paraguay
-Perùb
+Perùa
 Polonia
-Portogallo
-Regno Unito*
-Repubblica Ceca
-Romania*
-Russia
-Santa Sede*
-Seicelle
-Senegala b
-Serbia e Montenegro
-Sierra Leone b
-Slovacchia
-Slovenia
-Spagna
 
+25 novembre
+25 settembre
+9 giugno
+29 luglio
+19 ottobre
+28 gennaio
+21 luglio
+6 agosto
+30 ottobre
+1° marzo
 13 marzo
+22 agosto
 22 marzo
 20 gennaio
 3 gennaio
@@ -1076,7 +1070,8 @@ Spagna
 3 giugno
 21 maggio
 30 dicembre
-7 settembre
+14 marzo
+7 luglio
 24 ottobre
 26 giugno
 19 marzo
@@ -1085,6 +1080,7 @@ Spagna
 8 settembre
 12 agosto
 8 giugno
+23 ottobre
 12 novembre
 5 dicembre
 10 novembre
@@ -1096,23 +1092,23 @@ Spagna
 22 settembre
 3 luglio
 2 giugno
-4 aprile
-13 febbraio
-22 febbraio
-26 luglio
-10 giugno
-22 luglio
-8 giugno
-29 novembre
-12 marzo
-30 settembre
-28 maggio
-6 luglio
-29 dicembre
+
+0.515.091
 
 Entrata in vigore
 
+1992
+2008 A
+1982
+1996 A
+1995 A
+1992
+1983 A
+2008 A
+2003 A
+1984
 1995
+2008
 1995 A
 1995
 1983 A
@@ -1123,7 +1119,8 @@ Entrata in vigore
 1998 A
 1996
 1996 S
-2000
+2008 A
+2000 A
 2001 A
 1995 A
 2002
@@ -1132,6 +1129,7 @@ Entrata in vigore
 2000 A
 1997 A
 1982
+2006 S
 2001 A
 2000
 1992 A
@@ -1143,21 +1141,19 @@ Entrata in vigore
 2004 A
 1997 A
 1983
-1997
-1995
-1993 S
-1995
-1982
-1997 A
-2000 A
-1999 A
-2001 S
-2004
-1993 S
-1992 S
-1993
 
+25 maggio
+25 marzo
+2 dicembre
+29 gennaio
+19 aprile
+28 luglio
+21 gennaio
+6 febbraio
+30 aprile
+1° settembre
 13 settembre
+22 febbraio
 22 settembre
 20 luglio
 2 dicembre
@@ -1168,6 +1164,7 @@ Entrata in vigore
 3 dicembre
 21 novembre
 17 novembre
+14 settembre
 7 marzo
 24 aprile
 26 dicembre
@@ -1177,6 +1174,7 @@ Entrata in vigore
 8 marzo
 12 febbraio
 2 dicembre
+3 giugno
 12 maggio
 5 giugno
 10 maggio
@@ -1188,21 +1186,19 @@ Entrata in vigore
 22 marzo
 3 gennaio
 2 dicembre
-4 ottobre
-13 agosto
-1° gennaio
-26 gennaio
-2 dicembre
-22 gennaio
-8 dicembre
-29 maggio
-27 aprile
-30 marzo
-1° gennaio
-25 giugno
-29 giugno
 
+1993
+2009
+1983
+1997
+1996
+1992
+1984
+2009
+2004
+1984
 1995
+2009
 1995
 1995
 1983
@@ -1213,6 +1209,7 @@ Entrata in vigore
 1998
 1996
 1991
+2008
 2001
 2002
 1995
@@ -1222,6 +1219,7 @@ Entrata in vigore
 2001
 1998
 1983
+2006
 2002
 2001
 1993
@@ -1233,24 +1231,11 @@ Entrata in vigore
 2005
 1998
 1983
-1997
-1995
-1993
-1996
-1983
-1998
-2000
-2000
-1992
-2005
-1993
-1991
-1994
 19
 
 0.515.091
 
-Prevenzione della guerra - Diritto e consuetudini della guerra - Neutralità
+Prevenzione della guerra – Diritto e consuetudini della guerra – Neutralità
 
 Stati partecipanti
 
@@ -1259,16 +1244,28 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Sri Lankaa b
-Stati Uniti* c
+Portogallo
+Regno Unito*
+Romania*
+Russia
+Santa Sede*
+Seicelle
+Senegala c
+Serbia
+Sierra Leonea
+Slovacchia
+Slovenia
+Spagna
+Sri Lankaa c
+Stati Uniti*
 Sudafrica
 Svezia
 Svizzera
 Tagikistan
 Togo
 Tunisia
-Turchia* b c
-Turkmenistanc
+Turchia*a b
+Turkmenistanb
 Ucraina
 Uganda
 Ungheria
@@ -1276,6 +1273,18 @@ Uruguay
 Uzbekistan
 Venezuela
 
+4 aprile
+13 febbraio
+26 luglio
+10 giugno
+22 luglio
+8 giugno
+29 novembre
+12 marzo
+30 settembre
+28 maggio
+6 luglio
+29 dicembre
 24 settembre
 24 marzo
 13 settembre
@@ -1298,11 +1307,24 @@ Venezuela
 a
 b
 c
+d
 
 20
 
 Entrata in vigore
 
+1997
+1995
+1995
+1982 A
+1997 A
+2000 A
+1999 A
+2001 S
+2004
+1993 S
+1992 S
+1993
 2004 A
 1995
 1995 A
@@ -1320,6 +1342,18 @@ Entrata in vigore
 1997 A
 2005 A
 
+4 ottobre
+13 agosto
+26 gennaio
+2 dicembre
+22 gennaio
+8 dicembre
+29 maggio
+27 aprile
+30 marzo
+1° gennaio
+25 giugno
+29 giugno
 24 marzo
 24 settembre
 13 marzo
@@ -1337,14 +1371,18 @@ Entrata in vigore
 29 marzo
 19 ottobre
 
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese
-possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Questo Stato non si ritiene legato dal Prot. I.
-Questo Stato non si ritiene legato dal Prot. II.
-Questo Stato non si ritiene legato dal Prot. III.
-
+1997
+1995
+1996
+1983
+1998
+2000
+2000
+1992
+2005
+1993
+1991
+1994
 2005
 1995
 1996
@@ -1361,3 +1399,12 @@ Questo Stato non si ritiene legato dal Prot. III.
 1995
 1998
 2005
+
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Questo Stato non si ritiene legato dal Protocollo II.
+Questo Stato non si ritiene legato dal Protocollo III.
+Questo Stato non si ritiene legato dal Protocollo I.
+Al Regno in Europa.
