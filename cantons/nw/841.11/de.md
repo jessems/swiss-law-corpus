@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "841.11"
 title: "Vollzugsverordnung zum kantonalen Jagdgesetz"
 lang: "de"
-version: "2008-06-15"
-source: "https://www.lexfind.ch/tolv/63634/de"
+version: "2009-07-07"
+source: "https://www.lexfind.ch/tolv/63637/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12141"
 format: "pdf"
 ---
@@ -262,14 +262,20 @@ Hochjagd:
 2.
 
 Niederjagd:
-- Rehe
 
 1. September bis 30. September;
 
+–
+
+Rehe
+
 15. Oktober bis 4. November;
 
-- auf alles übrige, nicht geschützte Niederwild:
+–
+
+auf alles übrige, nicht geschützte Niederwild:
 15. Oktober bis 30. November;
+
 3.
 
 Winterjagd:
@@ -336,11 +342,10 @@ in eidgenössischen Banngebieten, unter Vorbehalt allfälliger Spezialbewilligun
 
 in kantonalen Wildschutzgebieten, soweit keine Ausnahmen gelten oder Spezialbewilligungen erteilt werden;
 
-5.
-
-in den Wildruhegebieten ab 15. Dezember bis 15. Juni;
-
+5. 11
 6.
+
+in den Wildruhegebieten gemäss der Verordnung über die Wildruhegebiete 12 ;
 
 in Gebieten, die gemäss den Jagdbetriebsvorschriften aus überwiegenden öffentlichen Interessen von der Jagd
 gesperrt werden.
@@ -358,7 +363,7 @@ ungeladener Waffe gestattet.
 Jagdgast
 
 1 Die jagdberechtigte Person hat für ihren Jagdgast beim Amt eine persönliche Gästekarte zu beantragen. Dem Antrag
-ist eine Kopie des Jagdfähigkeitsausweises, der Schiessnachweis gemäss § 11 Abs. 2-5 sowie der Nachweis der
+ist eine Kopie des Jagdfähigkeitsausweises, der Schiessnachweis gemäss § 11 Abs. 2–5 sowie der Nachweis der
 Versicherungsdeckung des Jagdgastes beizulegen.
 2 Vor Betreten des Jagdgebietes muss die Inhaberin oder der Inhaber der Gästekarte das Tagesdatum mit
 Kugelschreiber auf der Gästekarte eintragen.
@@ -1148,7 +1153,7 @@ die Leistung des Wertersatzes bleibt vorbehalten.
 
 4. Registrierung
 
-Ordnungsbussen gemäss Anhang 1 Ziff. 3, 5-12 sowie 15-18 werden gestützt auf Art. 46 kJSG 2 registriert.
+Ordnungsbussen gemäss Anhang 1 Ziff. 3, 5–12 sowie 15–18 werden gestützt auf Art. 46 kJSG 2 registriert.
 § 62
 
 5. Weisungen
@@ -1218,3 +1223,11 @@ NG 841.113
 10
 
 NG 841.114
+
+11
+
+Fassung gemäss Regierungsratsbeschluss vom 7. Juli 2009, A 2009, 1293, 1330
+
+12
+
+NG 841.15
