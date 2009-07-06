@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "332.21"
 title: "Verordnung über die Landschaftsschutzzonen"
 lang: "de"
-version: "2001-03-14"
-source: "https://www.lexfind.ch/tolv/65765/de"
+version: "2009-07-07"
+source: "https://www.lexfind.ch/tolv/65766/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12747"
 format: "pdf"
 ---
@@ -15,11 +15,9 @@ Der Landrat,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 6 des Gesetzes vom 24. April 1988 über den Naturund Heimatschutz (Heimatschutzgesetz) 2 sowie der Bundesgesetzgebung über die Moorlandschaften 3 ,
 beschliesst:
 I.
-
-GESCHÜTZTES GEBIET
-
 § 1
 
+GESCHÜTZTES GEBIET
 Gegenstand
 
 1 Die besonders schützenswerten Landschaften werden zu ihrer Sicherung vor unerwünschten Eingriffen im Sinne von
@@ -85,9 +83,11 @@ Feldmoos (Gemeinde Wolfenschiessen).
 
 § 4
 
-Zonenabgrenzung 8
+Zonenabgrenzung 10
 
-1 Die Zonengrenzen sind auf den Plänen vom 2. März 1998 und für die Landschaftsschutzzone ObbürgenBürgenstock dem Plan vom 21. Dezember 2000 im Massstab 1:5'000 erfasst.
+1 Die Zonengrenzen sind auf den Plänen vom 2. März 1998, für die Landschaftsschutzzone Obbürgen-Bürgenstock
+dem Plan vom 9. Juni 2009 und für die Landschaftsschutzzone Hergiswil-Fräkmünt dem Plan vom 7. Juli 2009 im
+Massstab 1:5'000 erfasst.
 2 Die Pläne können bei der zuständigen Direktion und bei den Gemeindekanzleien der betreffenden Gemeinden
 eingesehen werden. Die verkleinerten Pläne sind im Anhang enthalten.
 
@@ -105,6 +105,7 @@ Grundsatz
 
 1 Die Landschaftsschutzzone dient der Erhaltung schöner sowie naturkundlich und kulturgeschichtlich wertvoller
 Landschaften; die ordentliche landwirtschaftliche und forstwirtschaftliche Nutzung ist grundsätzlich gewährleistet.
+
 2 Die Landschaftsschutzzone kann andere Schutzgebiete gemäss Heimatschutzgesetz sowie Nutzungszonen gemäss
 
 dem Gesetz über die Raumplanung und das öffentliche Baurecht (Baugesetz) 5 überlagern.
@@ -184,6 +185,7 @@ In der Landschaftsschutzzone Wilgass-Ennerberg kann der gewerbsmässige Material
 aufgrund der kantonalen und kommunalen Nutzungsplanung vorgesehen und ein Abbau- und Rekultivierungskonzept
 genehmigt ist. Das Konzept hat aufzuzeigen, wie das ursprüngliche Landschaftsbild im Grundsatz wieder hergestellt
 wird.
+
 § 15
 
 Landschaftsschutzzone Scheidegg
@@ -217,8 +219,8 @@ VOLLZUG UND VERFAHREN
 
 Vollzug
 
-Der Vollzug dieser Verordnung obliegt der zuständigen Direktion nach Anhörung der kantonalen Fachkommissionen und
-Ämtern.
+Der Vollzug dieser Verordnung obliegt der zuständigen Direktion nach Anhörung der kantonalen Fachkommissionen
+und Ämtern.
 § 17
 
 Verfügungen und Ausnahmebewilligungen gemäss Raumplanungsrecht
@@ -287,3 +289,11 @@ NG 132.2
 8
 
 Fassung gemäss Landratsbeschluss vom 14. März 2001, A 2001, 385
+
+9
+
+Fassung gemäss Regierungsratsbeschluss vom 9. Juni 2009, A 2009, 1291
+
+10
+
+Fassung gemäss Regierungsratsbeschluss vom 7. Juli 2009, A 2009, 1289
