@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Zusatzprotokoll vom 15. November 2000 gegen die Schleusung von Migranten auf dem Land-, See- und Luftweg zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2008-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20080619/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20080619-de-pdf-a.pdf"
+version: "2009-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20090709/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20090709-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 20063
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 In Kraft getreten für die Schweiz am 26. November 2006
 
-(Stand am 19. Juni 2008)
+(Stand am 9. Juli 2009)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -54,7 +54,7 @@ entsprechenden Ausgabe dieser Sammlung.
 2
 Für Österreich und die Schweiz (durchgehend): Schlepperei
 3
-Art.1 Abs.1 Bst. c des BB vom 23. Juni 2006 (AS 2006 5859)
+Art. 1 Abs. 1 Bst. c des BB vom 23. Juni 2006 (AS 2006 5859)
 
 1
 
@@ -65,8 +65,7 @@ Unterdrückung von bestimmten Verbrechen und Vergehen
 sowie besorgt darüber, dass die Schleusung von Migranten das Leben oder die
 Sicherheit der betroffenen Migranten gefährden kann,
 im Hinblick auf die Resolution 53/111 der Generalversammlung vom 9. Dezember
-1998, in der die Versammlung beschloss, einen allen Mitgliedstaaten offen stehenden zwischenstaatlichen Ad-hoc-Ausschuss einzusetzen mit dem Auftrag, ein
-umfassendes internationales Übereinkommen gegen die grenzüberschreitende organisierte Kriminalität auszuarbeiten und unter anderem die Ausarbeitung einer internationalen Übereinkunft zur Bekämpfung der Schleusung von Migranten und ihrer
+1998, in der die Versammlung beschloss, einen allen Mitgliedstaaten offen stehenden zwischenstaatlichen Ad-hoc-Ausschuss einzusetzen mit dem Auftrag, ein umfassendes internationales Übereinkommen gegen die grenzüberschreitende organisierte Kriminalität auszuarbeiten und unter anderem die Ausarbeitung einer internationalen Übereinkunft zur Bekämpfung der Schleusung von Migranten und ihrer
 unerlaubten4 Beförderung, einschliesslich auf dem Seeweg, zu erörtern,
 überzeugt, dass die Ergänzung des Übereinkommens der Vereinten Nationen gegen
 die grenzüberschreitende organisierte Kriminalität5 durch eine internationale Übereinkunft gegen die Schleusung von Migranten auf dem Land-, See- und Luftweg für
@@ -92,20 +91,11 @@ Zweck
 Zweck dieses Protokolls ist es, die Schleusung von Migranten zu verhüten und zu
 bekämpfen sowie die diesbezügliche Zusammenarbeit zwischen den Vertragsstaaten
 zu fördern und dabei gleichzeitig die Rechte der geschleusten Migranten zu schützen.
-Art. 3
-
-Begriffsbestimmungen
-
-Im Sinne dieses Protokolls:
-a)
 
 4
 5
 
 2
-
-bezeichnet der Ausdruck «Schleusung von Migranten» die Herbeiführung
-der unerlaubten Einreise einer Person in einen Vertragsstaat, dessen Staats-
 
 Für Österreich und die Schweiz: rechtswidrigen
 SR 0.311.54
@@ -113,11 +103,20 @@ SR 0.311.54
 Grenzüberschreitende organisierte Kriminalität. Schleusung von Migranten
 auf dem Land-, See- und Luftweg - Zusatzprotokoll
 
+Art. 3
+
 0.311.541
 
-angehörige sie nicht ist oder in dem sie keinen ständigen Aufenthalt hat, mit
+Begriffsbestimmungen
+
+Im Sinne dieses Protokolls:
+a)
+
+bezeichnet der Ausdruck «Schleusung von Migranten» die Herbeiführung
+der unerlaubten Einreise einer Person in einen Vertragsstaat, dessen Staatsangehörige sie nicht ist oder in dem sie keinen ständigen Aufenthalt hat, mit
 dem Ziel, sich unmittelbar oder mittelbar einen finanziellen oder sonstigen
 materiellen Vorteil zu verschaffen;
+
 b)
 
 bezeichnet der Ausdruck «unerlaubte Einreise» das Überschreiten von Grenzen, ohne die erforderlichen Voraussetzungen für die erlaubte Einreise in
@@ -127,8 +126,7 @@ c)
 
 bezeichnet der Ausdruck «gefälschtes Reise- oder Identitätsdokument» ein
 Reise- oder Identitätsdokument:
-i) das von jemand anderem als der Person oder Stelle, die rechtmässig
-befugt ist, das Reise- oder Identitätsdokument im Namen eines Staates
+i) das von jemand anderem als der Person oder Stelle, die rechtmässig befugt ist, das Reise- oder Identitätsdokument im Namen eines Staates
 anzufertigen oder auszustellen, als Fälschung angefertigt oder in substantieller Weise verändert wurde,
 ii) das auf Grund falscher Angaben, durch Korruption, Nötigung oder auf
 andere unrechtmässige Weise unbefugt ausgestellt oder erlangt wurde,
@@ -158,7 +156,13 @@ Strafrechtliche Verantwortlichkeit der Migranten
 
 Migranten können nicht nach diesem Protokoll strafrechtlich dafür verfolgt werden,
 dass sie Gegenstand der in Artikel 6 genannten Handlungen wurden.
+
+3
+
+0.311.541
 Art. 6
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Kriminalisierung
 
@@ -166,13 +170,6 @@ Kriminalisierung
 Massnahmen, um folgende Handlungen, wenn vorsätzlich und zur unmittelbaren
 oder mittelbaren Erlangung eines finanziellen oder sonstigen materiellen Vorteils
 begangen, als Straftaten zu umschreiben:
-
-3
-
-0.311.541
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 a)
 
 die Schleusung von Migranten;
@@ -182,8 +179,7 @@ b)
 wenn die Handlung begangen wurde, um die Schleusung von Migranten zu
 ermöglichen:
 i) die Herstellung eines gefälschten Reise- oder Identitätsdokuments,
-ii) die Beschaffung, die Bereitstellung oder den Besitz eines solchen
-Dokuments;
+ii) die Beschaffung, die Bereitstellung oder den Besitz eines solchen Dokuments;
 
 c)
 
@@ -202,13 +198,11 @@ b)
 
 die Beteiligung als Mittäter oder Gehilfe an einer in Übereinstimmung mit
 Absatz 1 Buchstabe a), Buchstabe b) Ziffer i) oder Buchstabe c) umschriebenen Straftat sowie, vorbehaltlich der Grundzüge seiner Rechtsordnung, die
-Beteiligung als Mittäter oder Gehilfe an einer in Übereinstimmung mit
-Absatz 1 Buchstabe b) Ziffer ii) umschriebenen Straftat;
+Beteiligung als Mittäter oder Gehilfe an einer in Übereinstimmung mit Absatz 1 Buchstabe b) Ziffer ii) umschriebenen Straftat;
 
 c)
 
-die Organisation der Begehung einer in Übereinstimmung mit Absatz 1
-umschriebenen Straftat oder die Anleitung anderer zu ihrer Begehung.
+die Organisation der Begehung einer in Übereinstimmung mit Absatz 1 umschriebenen Straftat oder die Anleitung anderer zu ihrer Begehung.
 
 (3) Jeder Vertragsstaat trifft die erforderlichen gesetzgeberischen und sonstigen
 Massnahmen, um folgende erschwerende Umstände für die in Übereinstimmung mit
@@ -368,8 +362,7 @@ einer organisierten kriminellen Gruppe benutzt werden, welche die in Artikel 6 g
 
 b)
 
-der Identität und den Methoden von Organisationen oder organisierten kriminellen Gruppen, die bekanntlich oder mutmasslich die in Artikel 6
-genannten Handlungen begehen;
+der Identität und den Methoden von Organisationen oder organisierten kriminellen Gruppen, die bekanntlich oder mutmasslich die in Artikel 6 genannten Handlungen begehen;
 
 c)
 
@@ -429,6 +422,9 @@ Sicherheit und Kontrolle von Dokumenten
 
 Jeder Vertragsstaat trifft im Rahmen der verfügbaren Mittel die erforderlichen
 Massnahmen:
+
+8
+
 a)
 
 um sicherzustellen, dass die Qualität der von ihm ausgestellten Reise- oder
@@ -440,19 +436,16 @@ b)
 um die Unversehrtheit und Sicherheit der Reise- oder Identitätsdokumente
 zu gewährleisten, die von dem Vertragsstaat oder in seinem Namen ausgestellt wurden, und ihre rechtswidrige Herstellung, Ausstellung und Verwendung zu verhindern.
 
+Grenzüberschreitende organisierte Kriminalität. Schleusung von Migranten
+auf dem Land-, See- und Luftweg - Zusatzprotokoll
+
 Art. 13
+
+0.311.541
 
 Rechtmässigkeit und Gültigkeit von Dokumenten
 
 Auf Ersuchen eines anderen Vertragsstaats überprüft ein Vertragsstaat in Übereinstimmung mit seinem innerstaatlichen Recht innerhalb eines angemessenen Zeitraums die Rechtmässigkeit und Gültigkeit von Reise- oder Identitätsdokumenten,
-
-8
-
-Grenzüberschreitende organisierte Kriminalität. Schleusung von Migranten
-auf dem Land-, See- und Luftweg - Zusatzprotokoll
-
-0.311.541
-
 die tatsächlich oder angeblich in seinem Namen ausgestellt wurden und die mutmasslich für die in Artikel 6 genannten Handlungen benutzt werden.
 Art. 14
 
@@ -463,11 +456,9 @@ die Bediensteten der Einwanderungs- und sonstigen zuständigen Behörden auf dem
 Gebiet der Verhütung der in Artikel 6 genannten Handlungen und der menschlichen
 Behandlung der Migranten, die Gegenstand dieser Handlungen geworden sind, bei
 gleichzeitiger Achtung ihrer in diesem Protokoll festgelegten Rechte.
-(2) Die Vertragsstaaten arbeiten untereinander sowie gegebenenfalls mit den
-zuständigen internationalen Organisationen, nichtstaatlichen Organisationen, anderen in Betracht kommenden Organisationen und sonstigen Teilen der Zivilgesellschaft zusammen, um sicherzustellen, dass das Personal in ihrem Hoheitsgebiet eine
-angemessene Ausbildung in der Verhütung, Bekämpfung und Unterbindung der in
-Artikel 6 genannten Handlungen und zum Schutz der Rechte der Migranten, die
-Gegenstand dieser Handlungen geworden sind, erhält. Diese Ausbildung umfasst:
+(2) Die Vertragsstaaten arbeiten untereinander sowie gegebenenfalls mit den zuständigen internationalen Organisationen, nichtstaatlichen Organisationen, anderen
+in Betracht kommenden Organisationen und sonstigen Teilen der Zivilgesellschaft
+zusammen, um sicherzustellen, dass das Personal in ihrem Hoheitsgebiet eine angemessene Ausbildung in der Verhütung, Bekämpfung und Unterbindung der in Artikel 6 genannten Handlungen und zum Schutz der Rechte der Migranten, die Gegenstand dieser Handlungen geworden sind, erhält. Diese Ausbildung umfasst:
 a)
 
 die Verbesserung der Sicherheit und der Qualität von Reisedokumenten;
@@ -479,10 +470,11 @@ das Erkennen und Aufdecken gefälschter Reise- oder Identitätsdokumente;
 c)
 
 die Gewinnung von strafrechtlich bedeutsamen Informationen, insbesondere
-in Bezug auf die Identifizierung organisierter krimineller Gruppen, die
-bekanntlich oder mutmasslich die in Artikel 6 genannten Handlungen begehen, die bei der Schleusung von Migranten angewandten Beförderungsmethoden, den Missbrauch von Reise- oder Identitätsdokumenten für die in
-Artikel 6 genannten Handlungen und die bei der Schleusung von Migranten
-benutzten Mittel zum Verdunkeln dieser Handlungen;
+in Bezug auf die Identifizierung organisierter krimineller Gruppen, die bekanntlich oder mutmasslich die in Artikel 6 genannten Handlungen begehen,
+die bei der Schleusung von Migranten angewandten Beförderungsmethoden,
+den Missbrauch von Reise- oder Identitätsdokumenten für die in Artikel 6
+genannten Handlungen und die bei der Schleusung von Migranten benutzten
+Mittel zum Verdunkeln dieser Handlungen;
 
 d)
 
@@ -498,11 +490,7 @@ Protokoll festgelegten Rechte.
 Gewährung technischer Hilfe an die Staaten, die häufig Herkunfts- oder Transitländer für Personen sind, die Gegenstand der in Artikel 6 genannten Handlungen sind.
 Die Vertragsstaaten bemühen sich nach Kräften, die erforderlichen Mittel wie Fahrzeuge, Computersysteme und Dokumentenlesegeräte zur Verfügung zu stellen, um
 die in Artikel 6 genannten Handlungen zu bekämpfen.
-Art. 15
 
-Sonstige Verhütungsmassnahmen
-
-(1) Jeder Vertragsstaat sorgt durch entsprechende Massnahmen für die Bereitstellung oder Verstärkung von Aufklärungsprogrammen, um der Öffentlichkeit bewusster zu machen, dass die in Artikel 6 genannten Handlungen eine kriminelle Tätigkeit
 6
 
 Für Österreich und die Schweiz: geschleppter
@@ -510,9 +498,13 @@ Für Österreich und die Schweiz: geschleppter
 9
 
 0.311.541
+Art. 15
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+Sonstige Verhütungsmassnahmen
+
+(1) Jeder Vertragsstaat sorgt durch entsprechende Massnahmen für die Bereitstellung oder Verstärkung von Aufklärungsprogrammen, um der Öffentlichkeit bewusster zu machen, dass die in Artikel 6 genannten Handlungen eine kriminelle Tätigkeit
 darstellen, die häufig von organisierten kriminellen Gruppen zu Gewinnzwecken
 betrieben wird und die mit schwerwiegenden Risiken für die betroffenen Migranten
 verbunden ist.
@@ -544,11 +536,6 @@ Wiener Übereinkommen über konsularische Beziehungen7, sofern anwendbar,
 einschliesslich der Verpflichtung, die betroffene Person unverzüglich über die
 Bestimmungen betreffend die Benachrichtigung der Konsularbeamten und den
 Verkehr mit diesen zu unterrichten.
-Art. 17
-
-Übereinkünfte
-
-Die Vertragsstaaten erwägen den Abschluss zweiseitiger oder regionaler Übereinkünfte oder operativer Vereinbarungen oder Absprachen mit dem Ziel:
 
 7
 
@@ -559,8 +546,13 @@ SR 0.191.02
 Grenzüberschreitende organisierte Kriminalität. Schleusung von Migranten
 auf dem Land-, See- und Luftweg - Zusatzprotokoll
 
+Art. 17
+
 0.311.541
 
+Übereinkünfte
+
+Die Vertragsstaaten erwägen den Abschluss zweiseitiger oder regionaler Übereinkünfte oder operativer Vereinbarungen oder Absprachen mit dem Ziel:
 a)
 
 die geeignetsten und wirksamsten Massnahmen zur Verhütung und Bekämpfung der in Artikel 6 genannten Handlungen zu ergreifen; oder
@@ -600,7 +592,6 @@ genannten Handlungen wurden, unberührt.
 (8) Dieser Artikel berührt nicht die Verpflichtungen aus anderen anwendbaren
 zwei- oder mehrseitigen Verträgen oder anderen anwendbaren operativen Übereinkünften, welche die Rückführung von Personen ganz oder teilweise regeln, die
 Gegenstand der in Artikel 6 genannten Handlungen wurden.
-
 11
 
 0.311.541
@@ -643,7 +634,6 @@ Unterzeichnung, Ratifikation, Annahme, Genehmigung und Beitritt
 
 (1) Dieses Protokoll liegt für alle Staaten vom 12. bis 15. Dezember 2000 in Palermo (Italien) und danach bis zum 12. Dezember 2002 am Sitz der Vereinten Nationen
 in New York zur Unterzeichnung auf.
-
 8
 9
 10
@@ -679,8 +669,7 @@ Inkrafttreten
 (1) Dieses Protokoll tritt am neunzigsten Tag nach Hinterlegung der vierzigsten
 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft, jedoch
 nicht vor Inkrafttreten des Übereinkommens. Für die Zwecke dieses Absatzes zählt
-eine von einer Organisation der regionalen Wirtschaftsintegration hinterlegte
-Urkunde nicht als zusätzliche Urkunde zu den von den Mitgliedstaaten der betreffenden Organisation hinterlegten Urkunden.
+eine von einer Organisation der regionalen Wirtschaftsintegration hinterlegte Urkunde nicht als zusätzliche Urkunde zu den von den Mitgliedstaaten der betreffenden Organisation hinterlegten Urkunden.
 (2) Für jeden Staat und jede Organisation der regionalen Wirtschaftsintegration, der
 beziehungsweise die dieses Protokoll nach Hinterlegung der vierzigsten entsprechenden Urkunde ratifiziert, annimmt, genehmigt oder ihm beitritt, tritt das Protokoll am dreissigsten Tag nach Hinterlegung der entsprechenden Urkunde durch
 diesen Staat beziehungsweise diese Organisation oder zum Zeitpunkt des Inkrafttretens dieses Protokolls nach Absatz 1 in Kraft, je nachdem, welcher Zeitpunkt der
@@ -690,9 +679,8 @@ Art. 23
 Änderung
 
 (1) Nach Ablauf von fünf Jahren nach Inkrafttreten dieses Protokolls kann ein
-Vertragsstaat des Protokolls eine Änderung vorschlagen und sie beim Generalsekretär der Vereinten Nationen einreichen; dieser leitet die vorgeschlagene Änderung
-den Vertragsstaaten und der Konferenz der Vertragsparteien des Übereinkommens
-zu, damit diese den Vorschlag prüfen und darüber beschliessen können. Die Ver11
+Vertragsstaat des Protokolls eine Änderung vorschlagen und sie beim Generalsekretär der Vereinten Nationen einreichen; dieser leitet die vorgeschlagene Änderung den Vertragsstaaten und der Konferenz der Vertragsparteien des Übereinkommens zu, damit diese den Vorschlag prüfen und darüber beschliessen können. Die
+11
 
 Für Österreich (durchgehend): Depositär
 
@@ -702,8 +690,8 @@ Für Österreich (durchgehend): Depositär
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-tragsstaaten dieses Protokolls, die in der Konferenz der Vertragsparteien zusammentreten, bemühen sich nach Kräften um eine Einigung durch Konsens über jede
-Änderung. Sind alle Bemühungen um einen Konsens erschöpft und wird keine
+Vertragsstaaten dieses Protokolls, die in der Konferenz der Vertragsparteien zusammentreten, bemühen sich nach Kräften um eine Einigung durch Konsens über
+jede Änderung. Sind alle Bemühungen um einen Konsens erschöpft und wird keine
 Einigung erzielt, so ist als letztes Mittel eine Zweidrittelmehrheit der auf der Sitzung
 der Konferenz der Vertragsparteien anwesenden und abstimmenden Vertragsstaaten
 dieses Protokolls erforderlich, um die Änderung zu beschliessen.
@@ -749,13 +737,12 @@ auf dem Land-, See- und Luftweg - Zusatzprotokoll
 
 0.311.541
 
-Geltungsbereich am 19. Juni 200813
+Geltungsbereich am 9. Juli 200913
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -766,6 +753,7 @@ Argentinien
 Armenien
 Aserbaidschan*
 Australien
+Bahamas*
 Bahrain*
 Belarus
 Belgien*
@@ -795,8 +783,6 @@ Grenada
 Guatemala
 Guinea
 Guyana
-Italien
-Jamaika
 
 1. März
 2005 B
@@ -811,6 +797,7 @@ Jamaika
 2003
 27. Mai
 2004
+26. September 2008
 7. Juni
 2004 B
 25. Juni
@@ -858,6 +845,8 @@ Jamaika
 2004
 26. Juni
 2004
+26. Oktober
+2008
 7. Juli
 2004
 28. Januar
@@ -909,33 +898,28 @@ Jamaika
 2005 B
 16. April
 2008 B
-2. August
-2006
-29. September 2003
 
 6. Oktober
-2006
 7. Oktober
-2006
 28. Januar
-2004
 28. Januar
-2004
 5. Oktober
-2006
 20. Juni
-2004
 1. Mai
-2004
 8. Juli
-2005
 16. Mai
-2008
-1. September 2006
-28. Januar
-2004
 
 13
+
+2006
+2006
+2004
+2004
+2006
+2004
+2004
+2005
+2008
 
 Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
 (http://www.eda.admin.ch/vertraege).
@@ -950,15 +934,19 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Honduras
+Irak
+Italien
+Jamaika
 Kambodscha
 Kamerun
 Kanada
 Kap Verde
+Kasachstan
 Kenia
 Kirgisistan
 Kiribati
@@ -983,6 +971,7 @@ Mazedonien
 Mexiko
 Moldau*
 Monaco
+Mongolei
 Montenegro
 Mosambik
 Myanmar*
@@ -991,14 +980,13 @@ Neuseelandb
 Nicaragua
 Niederlandec
 Aruba
-Nigeria
-Norwegen
-Oman
-Österreich
-Panama
-Peru
-Philippinen
 
+18. November 2008 B
+9. Februar
+2009 B
+2. August
+2006
+29. September 2003
 12. Dezember 2005
 6. Februar
 2006
@@ -1006,6 +994,8 @@ Philippinen
 2002
 15. Juli
 2004
+31. Juli
+2008 B
 5. Januar
 2005 B
 2. Oktober
@@ -1045,6 +1035,8 @@ Philippinen
 16. September 2005
 5. Juni
 2001
+27. Juni
+2008 B
 23. Oktober
 2006 N
 20. September 2006
@@ -1060,18 +1052,13 @@ Philippinen
 2005
 18. Januar
 2007
-27. September 2001
-23. September 2003
-13. Mai
-2005 B
-30. November 2007
-18. August
-2004
-23. Januar
-2002
-28. Mai
-2002
 
+18. Dezember 2008
+11. März
+2009
+1. September 2006
+28. Januar
+2004
 11. Januar
 2006
 8. März
@@ -1080,6 +1067,8 @@ Philippinen
 2004
 14. August
 2004
+30. August
+2008
 4. Februar
 2005
 28. Januar
@@ -1126,6 +1115,8 @@ Philippinen
 2005
 28. Januar
 2004
+27. Juli
+2008
 3. Juni
 2006
 20. Oktober
@@ -1142,18 +1133,6 @@ Philippinen
 2005
 18. Januar
 2007
-28. Januar
-2004
-28. Januar
-2004
-12. Juni
-2005
-30. Dezember 2007
-17. September 2004
-28. Januar
-2004
-28. Januar
-2004
 
 16
 
@@ -1166,11 +1145,19 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Niger
+Nigeria
+Norwegen
+Oman
+Österreich
+Panama
+Paraguay
+Peru
+Philippinen
 Polen
 Portugal
 Ruanda
@@ -1190,6 +1177,7 @@ Spanien
 St. Kitts und Nevis
 Südafrika*
 Suriname
+Syrien*
 Tadschikistan
 Tansania
 Trinidad und Tobago
@@ -1202,9 +1190,21 @@ Uruguay
 Venezuela*
 Vereinigte Staaten*
 Vereinigtes Königreich
-Zentralafrikanische Republik
-Zypern
 
+18. März
+2009 B
+27. September 2001
+23. September 2003
+13. Mai
+2005 B
+30. November 2007
+18. August
+2004
+23. September 2008 B
+23. Januar
+2002
+28. Mai
+2002
 26. September 2003
 10. Mai
 2004
@@ -1238,6 +1238,8 @@ Zypern
 2004
 25. Mai
 2007 B
+8. April
+2009
 8. Juli
 2002 B
 24. Mai
@@ -1259,11 +1261,23 @@ Zypern
 3. November 2005
 9. Februar
 2006
-6. Oktober
-2006 B
-6. August
-2003
 
+17. April
+2009
+28. Januar
+2004
+28. Januar
+2004
+12. Juni
+2005
+30. Dezember 2007
+17. September 2004
+23. Oktober
+2008
+28. Januar
+2004
+28. Januar
+2004
 28. Januar
 2004
 9. Juni
@@ -1300,6 +1314,8 @@ Zypern
 2004
 24. Juni
 2007
+8. Mai
+2009
 28. Januar
 2004
 23. Juni
@@ -1322,9 +1338,24 @@ Zypern
 3. Dezember 2005
 11. März
 2006
-5. November 2006
-28. Januar
-2004
+
+17
+
+0.311.541
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Zentralafrikanische Republik
+Zypern
+
+6. Oktober
+6. August
 
 *
 
@@ -1332,20 +1363,21 @@ a
 b
 c
 
+2006 B
+2003
+
+5. November 2006
+28. Januar
+2004
+
 Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Das Protokoll findet keine Anwendung auf die Färöer und Grönland.
 Das Protokoll gilt nicht für Tokelau.
 Für das Königreich in Europa.
-
-17
-
-0.311.541
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Erklärung
 Schweiz
@@ -1357,3 +1389,5 @@ Tel. +41 61 270 91 20
 gemäss Artikel 8 Absatz 6 als Behörde bestimmt.
 
 18
+
+Inkrafttreten

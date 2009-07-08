@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Protocollo addizionale del 15 novembre 2000 della Convenzione delle Nazioni Unite contro la Criminalità organizzata transnazionale per combattere il traffico di migranti via terra, via mare e via aria"
 lang: "it"
-version: "2008-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20080619/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20080619-it-pdf-a.pdf"
+version: "2009-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20090709/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20090709-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 23 giugno 20062
 Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrato in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 19 giugno 2008)
+(Stato 9 luglio 2009)
 
 Preambolo
 Gli Stati Parte del presente Protocollo,
@@ -445,9 +445,10 @@ c)
 
 la raccolta d’informazioni nel settore della criminalità, relative in particolare
 all’identificazione di gruppi criminali organizzati noti per essere dediti o
-sospettati d’essere dediti a commettere infrazioni di cui all’articolo 6 del presente Protocollo, al traffico di migranti, ai metodi utilizzati per il trasporto
-dei migranti, all’uso improprio dei documenti di viaggio o di identità per il
-traffico di migranti ed ai mezzi di occultamento utilizzati nel traffico di migranti;
+sospettati d’essere dediti a commettere infrazioni di cui all’articolo 6 del
+presente Protocollo, al traffico di migranti, ai metodi utilizzati per il trasporto dei migranti, all’uso improprio dei documenti di viaggio o di identità per
+il traffico di migranti ed ai mezzi di occultamento utilizzati nel traffico di
+migranti;
 
 d)
 
@@ -709,7 +710,7 @@ rispettivi Governi, hanno sottoscritto il presente Protocollo.
 
 Repressione di taluni reati
 
-Campo d’applicazione il 19 giugno 20088
+Campo d’applicazione il 9 luglio 20098
 Stati partecipanti
 
 Ratifica
@@ -724,6 +725,7 @@ Armenia
 Australia
 Austria
 Azerbaigian*
+Bahama*
 Bahrein*
 Belarus
 Belgio*
@@ -751,10 +753,6 @@ Ecuador*
 Egitto
 El Salvador*
 Estonia
-Filippine
-Finlandia
-Francia
-Gambia
 
 21 agosto
 9 marzo
@@ -764,6 +762,7 @@ Gambia
 27 maggio
 30 novembre
 30 ottobre
+26 settembre
 7 giugno
 25 giugno
 11 agosto
@@ -789,6 +788,7 @@ Gambia
 2004
 2007
 2003
+2008
 2004 A
 2003
 2004
@@ -814,6 +814,7 @@ Gambia
 26 giugno
 30 dicembre
 28 gennaio
+26 ottobre
 7 luglio
 28 gennaio
 10 settembre
@@ -839,6 +840,7 @@ Gambia
 2004
 2007
 2004
+2008
 2004
 2004
 2004
@@ -866,10 +868,6 @@ Gambia
 1° marzo
 18 marzo
 12 maggio
-28 maggio
-7 settembre
-29 ottobre
-5 maggio
 
 2006
 2005 A
@@ -881,10 +879,6 @@ Gambia
 2005 A
 2004
 2004
-2002
-2006
-2002
-2003
 
 6 ottobre
 27 novembre
@@ -896,10 +890,6 @@ Gambia
 31 marzo
 17 aprile
 11 giugno
-28 gennaio
-7 ottobre
-28 gennaio
-28 gennaio
 
 2006
 2005
@@ -911,10 +901,6 @@ Gambia
 2005
 2004
 2004
-2004
-2006
-2004
-2004
 
 8
 
@@ -922,8 +908,8 @@ Gambia
 
 Entrata in vigore
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 0.311.541
 
@@ -936,6 +922,10 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Filippine
+Finlandia
+Francia
+Gambia
 Georgia
 Germania
 Giamaica
@@ -944,7 +934,10 @@ Grenada
 Guatemala
 Guinea
 Guyana
+Honduras
+Iraq
 Italia
+Kazakistan
 Kenya
 Kirghizistan
 Kiribati
@@ -967,19 +960,13 @@ Maurizio
 Messico
 Moldova*
 Monaco
+Mongolia
 Montenegro
-Mozambico
-Myanmar*
-Namibia
-Nicaragua
-Nigeria
-Norvegia
-Nuova Zelandab
-Oman
-Paesi Bassic
-Aruba
-Panama
 
+28 maggio
+7 settembre
+29 ottobre
+5 maggio
 5 settembre
 14 giugno
 29 settembre
@@ -988,7 +975,10 @@ Panama
 1° aprile
 8 giugno
 16 aprile
+18 novembre
+9 febbraio
 2 agosto
+31 luglio
 5 gennaio
 2 ottobre
 15 settembre
@@ -1011,21 +1001,15 @@ Panama
 4 marzo
 16 settembre
 5 giugno
+27 giugno
 23 ottobre
-20 settembre
-30 marzo
-16 agosto
-15 febbraio
-27 settembre
-23 settembre
-19 luglio
-13 maggio
-27 luglio
-18 gennaio
-18 agosto
 
 Entrata in vigore
 
+2002
+2006
+2002
+2003
 2006
 2006
 2003
@@ -1034,7 +1018,10 @@ Entrata in vigore
 2004 A
 2005 A
 2008 A
+2008 A
+2009 A
 2006
+2008 A
 2005 A
 2003
 2005 A
@@ -1057,19 +1044,13 @@ Entrata in vigore
 2003
 2005
 2001
+2008 A
 2006 S
-2006
-2004 A
-2002
-2006 A
-2001
-2003
-2002
-2005 A
-2005
-2007
-2004
 
+28 gennaio
+7 ottobre
+28 gennaio
+28 gennaio
 5 ottobre
 14 luglio
 28 gennaio
@@ -1078,7 +1059,10 @@ Entrata in vigore
 1° maggio
 8 luglio
 16 maggio
+18 dicembre
+11 marzo
 1° settembre
+30 agosto
 4 febbraio
 28 gennaio
 15 ottobre
@@ -1101,19 +1085,13 @@ Entrata in vigore
 28 gennaio
 16 ottobre
 28 gennaio
+27 luglio
 3 giugno
-20 ottobre
-29 aprile
-28 gennaio
-17 marzo
-28 gennaio
-28 gennaio
-28 gennaio
-12 giugno
-26 agosto
-18 gennaio
-17 settembre
 
+2004
+2006
+2004
+2004
 2006
 2006
 2004
@@ -1122,7 +1100,10 @@ Entrata in vigore
 2004
 2005
 2008
+2008
+2009
 2006
+2008
 2005
 2004
 2005
@@ -1145,18 +1126,9 @@ Entrata in vigore
 2004
 2005
 2004
+2008
 2006
-2006
-2004
-2004
-2006
-2004
-2004
-2004
-2005
-2005
-2007
-2004
+
 15
 
 0.311.541
@@ -1169,6 +1141,19 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Mozambico
+Myanmar*
+Namibia
+Nicaragua
+Niger
+Nigeria
+Norvegia
+Nuova Zelandab
+Oman
+Paesi Bassic
+Aruba
+Panama
+Paraguay
 Perù
 Polonia
 Portogallo
@@ -1182,6 +1167,7 @@ São Tomé e Príncipe
 Seicelle
 Senegal
 Serbia
+Siria*
 Slovacchia
 Slovenia
 Spagna
@@ -1196,12 +1182,20 @@ Trinidad e Tobago
 Tunisia*
 Turchia
 Turkmenistan
-Ucraina
-Ungheria
-Uruguay
-Venezuela*
-Zambia
 
+20 settembre
+30 marzo
+16 agosto
+15 febbraio
+18 marzo
+27 settembre
+23 settembre
+19 luglio
+13 maggio
+27 luglio
+18 gennaio
+18 agosto
+23 settembre
 23 gennaio
 26 settembre
 10 maggio
@@ -1215,6 +1209,7 @@ Zambia
 22 giugno
 27 ottobre
 6 settembre
+8 aprile
 21 settembre
 21 maggio
 1° marzo
@@ -1229,22 +1224,24 @@ Zambia
 14 luglio
 25 marzo
 28 marzo
-21 maggio
-22 dicembre
-4 marzo
-19 aprile
-24 aprile
-
-*
-
-a
-b
-c
 
 16
 
 Entrata in vigore
 
+2006
+2004 A
+2002
+2006 A
+2009 A
+2001
+2003
+2002
+2005 A
+2005
+2007
+2004
+2008 A
 2002
 2003
 2004
@@ -1258,6 +1255,7 @@ Entrata in vigore
 2004
 2003
 2001
+2009
 2004
 2004
 2002
@@ -1272,12 +1270,20 @@ Entrata in vigore
 2003
 2003
 2005 A
-2004
-2006
-2005
-2005
-2005 A
 
+20 ottobre
+29 aprile
+28 gennaio
+17 marzo
+17 aprile
+28 gennaio
+28 gennaio
+28 gennaio
+12 giugno
+26 agosto
+18 gennaio
+17 settembre
+23 ottobre
 28 gennaio
 28 gennaio
 9 giugno
@@ -1291,6 +1297,7 @@ Entrata in vigore
 22 luglio
 28 gennaio
 28 gennaio
+8 maggio
 21 ottobre
 20 giugno
 28 gennaio
@@ -1305,6 +1312,86 @@ Entrata in vigore
 28 gennaio
 28 gennaio
 27 aprile
+
+2006
+2004
+2004
+2006
+2009
+2004
+2004
+2004
+2005
+2005
+2007
+2004
+2008
+2004
+2004
+2004
+2006
+2006
+2004
+2006
+2004
+2004
+2006
+2004
+2004
+2004
+2009
+2004
+2004
+2004
+2005
+2004
+2007
+2006
+2006
+2004
+2006
+2007
+2004
+2004
+2005
+
+0.311.541
+
+Criminalità organizzata transnazionale. Traffico di migranti.
+Prot. add.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Successione (S)
+
+Ucraina
+Ungheria
+Uruguay
+Venezuela*
+Zambia
+
+21 maggio
+22 dicembre
+4 marzo
+19 aprile
+24 aprile
+
+*
+
+a
+b
+c
+
+Entrata in vigore
+
+2004
+2006
+2005
+2005
+2005 A
+
 20 giugno
 21 gennaio
 3 aprile
@@ -1312,51 +1399,19 @@ Entrata in vigore
 24 maggio
 
 2004
-2004
-2004
-2006
-2006
-2004
-2006
-2004
-2004
-2006
-2004
-2004
-2004
-2004
-2004
-2004
-2005
-2004
-2007
-2006
-2006
-2004
-2006
-2007
-2004
-2004
-2005
-2004
 2007
 2005
 2005
 2005
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
 Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Il Prot. non si applica alle Isole Faeröer e alla Groenlandia.
 Il Prot. non vale per il Tokelau.
 Per il Regno in Europa.
-
-Criminalità organizzata transnazionale. Traffico di migranti.
-Prot. add.
-
-0.311.541
 
 Dichiarazione
 Svizzera

@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Protocole du 15 novembre 2000 contre le trafic illicite de migrants par terre, air et mer, additionnel à la Convention des Nations Unies contre la criminalité transnationale organisée"
 lang: "fr"
-version: "2008-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20080619/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20080619-fr-pdf-a.pdf"
+version: "2009-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20090709/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20090709-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification déposé par la Suisse le 27 octobre 2006
 Entré en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 19 juin 2008)
+(Etat le 9 juillet 2009)
 
 Préambule
 Les Etats parties au présent Protocole,
@@ -128,9 +128,8 @@ d)
 
 le terme «navire» désigne tout type d’engin aquatique, y compris un engin
 sans tirant d’eau et un hydravion, utilisé ou capable d’être utilisé comme
-moyen de transport sur l’eau, à l’exception d’un navire de guerre, d’un navire de guerre auxiliaire ou autre navire appartenant à un gouvernement ou
-exploité par lui, tant qu’il est utilisé exclusivement pour un service public
-non commercial.
+moyen de transport sur l’eau, à l’exception d’un navire de guerre, d’un navire de guerre auxiliaire ou autre navire appartenant à un gouvernement ou exploité par lui, tant qu’il est utilisé exclusivement pour un service public non
+commercial.
 
 Art. 4
 
@@ -482,11 +481,11 @@ Criminalité transnationale organisée. Trafic illicite de migrants - Prot. add.
 
 0.311.541
 
-3. Les Etats parties ayant l’expertise appropriée envisagent d’apporter une assistance technique aux Etats qui sont fréquemment des pays d’origine ou de transit
-pour les personnes ayant été l’objet des actes énoncés à l’art. 6 du présent Protocole.
-Les Etats parties font tout leur possible pour fournir les ressources nécessaires, telles
-que véhicules, systèmes informatiques et lecteurs de documents, afin de combattre
-les actes énoncés à l’art. 6.
+3. Les Etats parties ayant l’expertise appropriée envisagent d’apporter une assistance technique aux Etats qui sont fréquemment des pays d’origine ou de transit pour
+les personnes ayant été l’objet des actes énoncés à l’art. 6 du présent Protocole. Les
+Etats parties font tout leur possible pour fournir les ressources nécessaires, telles que
+véhicules, systèmes informatiques et lecteurs de documents, afin de combattre les
+actes énoncés à l’art. 6.
 Art. 15
 
 Autres mesures de prévention
@@ -747,7 +746,7 @@ Criminalité transnationale organisée. Trafic illicite de migrants - Prot. add.
 
 0.311.541
 
-Champ d’application le 19 juin 20087
+Champ d’application le 9 juillet 20097
 Etats parties
 
 Ratification
@@ -765,6 +764,7 @@ Arménie
 Australie
 Autriche
 Azerbaïdjan*
+Bahamas*
 Bahreïn*
 Bélarus
 Belgique*
@@ -791,9 +791,6 @@ Djibouti
 Egypte
 El Salvador*
 Equateur*
-Espagne
-Estonie
-Etats-Unis*
 
 20 février
 21 août
@@ -805,6 +802,7 @@ Etats-Unis*
 27 mai
 30 novembre
 30 octobre
+26 septembre
 7 juin
 25 juin
 11 août
@@ -832,6 +830,7 @@ Etats-Unis*
 2004
 2007
 2003
+2008
 2004 A
 2003
 2004
@@ -859,6 +858,7 @@ Etats-Unis*
 26 juin
 30 décembre
 28 janvier
+26 octobre
 7 juillet
 28 janvier
 10 septembre
@@ -886,6 +886,7 @@ Etats-Unis*
 2004
 2007
 2004
+2008
 2004
 2004
 2004
@@ -912,9 +913,6 @@ Etats-Unis*
 1er mars
 18 mars
 17 septembre
-1er mars
-12 mai
-3 novembre
 
 2006
 2005 A
@@ -925,9 +923,6 @@ Etats-Unis*
 2005 A
 2004
 2002
-2002
-2004
-2005
 
 6 octobre
 27 novembre
@@ -938,9 +933,6 @@ Etats-Unis*
 31 mars
 17 avril
 28 janvier
-28 janvier
-11 juin
-3 décembre
 
 2006
 2005
@@ -951,9 +943,6 @@ Etats-Unis*
 2005
 2004
 2004
-2004
-2004
-2005
 
 7
 
@@ -975,6 +964,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Espagne
+Estonie
+Etats-Unis*
 Finlande
 France
 Gambie
@@ -983,9 +975,12 @@ Grenade
 Guatemala
 Guinée
 Guyana
+Honduras
 Hongrie
+Iraq
 Italie
 Jamaïque
+Kazakhstan
 Kenya
 Kirghizistan
 Kiribati
@@ -1008,17 +1003,12 @@ Mauritanie
 Mexique
 Moldova*
 Monaco
+Mongolie
 Monténégro
-Mozambique
-Myanmar*
-Namibie
-Nicaragua
-Nigéria
-Norvège
-Nouvelle-Zélandea
-Oman
-Panama
 
+1er mars
+12 mai
+3 novembre
 7 septembre
 29 octobre
 5 mai
@@ -1027,9 +1017,12 @@ Panama
 1er avril
 8 juin
 16 avril
+18 novembre
 22 décembre
+9 février
 2 août
 29 septembre
+31 juillet
 5 janvier
 2 octobre
 15 septembre
@@ -1052,21 +1045,16 @@ Panama
 4 mars
 16 septembre
 5 juin
+27 juin
 23 octobre
-20 septembre
-30 mars
-16 août
-15 février
-27 septembre
-23 septembre
-19 juillet
-13 mai
-18 août
 
 16
 
 Entrée en vigueur
 
+2002
+2004
+2005
 2006
 2002
 2003
@@ -1075,9 +1063,12 @@ Entrée en vigueur
 2004 A
 2005 A
 2008 A
+2008 A
 2006
+2009 A
 2006
 2003
+2008 A
 2005 A
 2003
 2005 A
@@ -1100,17 +1091,12 @@ Entrée en vigueur
 2003
 2005
 2001
+2008 A
 2006 S
-2006
-2004 A
-2002
-2006 A
-2001
-2003
-2002
-2005 A
-2004
 
+28 janvier
+11 juin
+3 décembre
 7 octobre
 28 janvier
 28 janvier
@@ -1119,9 +1105,12 @@ Entrée en vigueur
 1er mai
 8 juillet
 16 mai
+18 décembre
 21 janvier
+11 mars
 1er septembre
 28 janvier
+30 août
 4 février
 28 janvier
 15 octobre
@@ -1144,17 +1133,12 @@ Entrée en vigueur
 28 janvier
 16 octobre
 28 janvier
+27 juillet
 3 juin
-20 octobre
-29 avril
-28 janvier
-17 mars
-28 janvier
-28 janvier
-28 janvier
-12 juin
-17 septembre
 
+2004
+2004
+2005
 2006
 2004
 2004
@@ -1162,10 +1146,13 @@ Entrée en vigueur
 2004
 2004
 2005
+2008
 2008
 2007
+2009
 2006
 2004
+2008
 2005
 2004
 2005
@@ -1188,16 +1175,8 @@ Entrée en vigueur
 2004
 2005
 2004
+2008
 2006
-2006
-2004
-2004
-2006
-2004
-2004
-2004
-2005
-2004
 
 Criminalité transnationale organisée. Trafic illicite de migrants - Prot. add.
 
@@ -1208,7 +1187,18 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Pays-Bas
+Mozambique
+Myanmar*
+Namibie
+Nicaragua
+Niger
+Nigéria
+Norvège
+Nouvelle-Zélandeb
+Oman
+Panama
+Paraguay
+Pays-Bas c
 Aruba
 Pérou
 Philippines
@@ -1230,6 +1220,7 @@ Slovénie
 Suède
 Suisse*
 Suriname
+Syrie*
 Tadjikistan
 Tanzanie
 Trinité-et-Tobago
@@ -1237,10 +1228,18 @@ Tunisie*
 Turkménistan
 Turquie
 Ukraine
-Uruguay
-Venezuela*
-Zambie
 
+20 septembre
+30 mars
+16 août
+15 février
+18 mars
+27 septembre
+23 septembre
+19 juillet
+13 mai
+18 août
+23 septembre
 27 juillet
 18 janvier
 23 janvier
@@ -1263,6 +1262,7 @@ Zambie
 6 septembre
 27 octobre
 25 mai
+8 avril
 8 juillet
 24 mai
 6 novembre
@@ -1270,18 +1270,22 @@ Zambie
 28 mars
 25 mars
 21 mai
-4 mars
-19 avril
-24 avril
-
-*
-
-a
 
 0.311.541
 
 Entrée en vigueur
 
+2006
+2004 A
+2002
+2006 A
+2009 A
+2001
+2003
+2002
+2005 A
+2004
+2008 A
 2005
 2007
 2002
@@ -1304,6 +1308,7 @@ Entrée en vigueur
 2006
 2006
 2007 A
+2009
 2002 A
 2006
 2007
@@ -1311,10 +1316,18 @@ Entrée en vigueur
 2005 A
 2003
 2004
-2005
-2005
-2005 A
 
+20 octobre
+29 avril
+28 janvier
+17 mars
+17 avril
+28 janvier
+28 janvier
+28 janvier
+12 juin
+17 septembre
+23 octobre
 26 août
 18 janvier
 28 janvier
@@ -1337,6 +1350,7 @@ Entrée en vigueur
 6 octobre
 26 novembre
 24 juin
+8 mai
 28 janvier
 23 juin
 6 décembre
@@ -1344,10 +1358,18 @@ Entrée en vigueur
 27 avril
 28 janvier
 20 juin
-3 avril
-19 mai
-24 mai
 
+2006
+2004
+2004
+2006
+2009
+2004
+2004
+2004
+2005
+2004
+2008
 2005
 2007
 2004
@@ -1370,6 +1392,7 @@ Entrée en vigueur
 2006
 2006
 2007
+2009
 2004
 2006
 2007
@@ -1377,9 +1400,43 @@ Entrée en vigueur
 2005
 2004
 2004
+
+17
+
+0.311.541
+
+Répression de certains délits
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Uruguay
+Venezuela*
+Zambie
+
+4 mars
+19 avril
+24 avril
+
+*
+
+a
+b
+c
+
+Entrée en vigueur
+
 2005
 2005
-2005
+2005 A
+
+3 avril
+19 mai
+24 mai
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
@@ -1387,12 +1444,8 @@ RO. Les textes en français et en anglais pourront être consultés à l’adres
 des Nations Unies : http://untreaty.un.org/ ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
 Le protocole ne s’applique pas aux îles Féroé et au Groënland.
-
-17
-
-0.311.541
-
-Répression de certains délits
+Le protocole ne s’applique pas à Tokélaou.
+Pour le Royaume en Europe.
 
 Déclaration
 Suisse
@@ -1404,3 +1457,7 @@ Tél. +41 61 270 91 20
 comme autorité aux fins du par. 6 de l’art. 8 du présent Protocole.
 
 18
+
+2005
+2005
+2005
