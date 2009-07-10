@@ -3,286 +3,220 @@ jurisdiction: "ZG"
 number: "154.25"
 title: "Gesetz über die Entschädigung der nebenamtlichen Behördenmitglieder"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/113510/de"
+version: "2009-07-11"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.25/versions/860/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20961"
-format: "pdf"
+format: "lexwork"
 ---
 
 154.25
 
-Gesetz über die Entschädigung
-der nebenamtlichen Behördenmitglieder
+Gesetz<br>über die Entschädigung der nebenamtlichen Behördenmitglieder
+
 (Nebenamtsgesetz)
-vom 27. Januar 19941)
+
+Vom 27. Januar 1994 (Stand 11. Juli 2009)
+
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 41 Bst. b und e der Kantonsverfassung2),
+
+gestützt auf § 41 Bst. b und e der Kantonsverfassung[^1],
+
 beschliesst:
-I. Allgemeines
-§1
-Geltungsbereich
-Dieses Gesetz regelt die Entschädigung der Personen, die in einer
-Behörde, Kommission oder einzeln einen öffentlichen Auftrag im Nebenamt
-erfüllen.
-§ 23)
-Verhältnis zum Gesetz über das Arbeitsverhältnis
-des Staatspersonals (Personalgesetz)
-Die Vorschriften des Gesetzes über das Arbeitsverhältnis des Staatspersonals (Personalgesetz)4) gelten für das Nebenamt nur insoweit, als das vorliegende Gesetz einzelne Bestimmungen des Personalgesetzes ausdrücklich für
-anwendbar erklärt.
+
+# 1. Allgemeines
+
+###### § 1 Geltungsbereich
+
+<sup>1</sup> Dieses Gesetz regelt die Entschädigung der Personen, die in einer Behörde, Kommission oder einzeln einen öffentlichen Auftrag im Nebenamt erfüllen.
+
+###### § 2 \* Verhältnis zum Gesetz über das Arbeitsverhältnis des Staatspersonals (Personalgesetz)
+
+<sup>1</sup> Die Vorschriften des Gesetzes über das Arbeitsverhältnis des Staatspersonals (Personalgesetz)[^2] gelten für das Nebenamt nur insoweit, als das vorliegende Gesetz einzelne Bestimmungen des Personalgesetzes ausdrücklich für anwendbar erklärt.
+
+# 2. Entschädigungen für die einzelnen Tätigkeiten
+
+## 2.1. Ständerat
+
+###### § 3 Verweis auf Bundesrecht
+
+<sup>1</sup> Die Mitglieder des Ständerates erhalten die gleiche feste Jahresentschädigung, für die Ratssitzungen das gleiche Taggeld und für die Sessionen die gleiche Reise-, Mahlzeiten- und Übernachtungsentschädigung wie die Mitglieder des Nationalrates. Im Übrigen werden sie vom Bund wie die Mitglieder des Nationalrates entschädigt[^3].
+
+<sup>2</sup> Die Vergütung der Reise-, Mahlzeiten- und Übernachtungskosten durch den Kanton entfällt, sofern der Bund ein Generalabonnement der SBB zur Verfügung stellt bzw. regelmässig für Verpflegung und Unterkunft aufkommt.
+
+## 2.2. Kantonsrat
+
+###### § 4 \* Kantonsratssitzungen
+
+<sup>1</sup> Für Sitzungen des Kantonsrates beziehen pro Halbtag:
+
+- a) das Präsidium: Fr. 307.–
+- b) die Mitglieder: Fr. 184.–.
+
+###### § 5 \* Kantonsrätliche Kommissionen
+
+<sup>1</sup> Für Sitzungen und Visitationen von kantonsrätlichen Kommissionen werden folgende Entschädigungen ausbezahlt:
+
+- a) die Präsidien und die Mitglieder für Sitzungen bis zu 2 Stunden beziehen Fr. 104.–, darüber hinaus Fr. 26.– pro halbe Stunde;
+- b) Sitzungen vor und nach Kantonsratssitzungen werden pro halbe Stunde gemäss den Ansätzen von Bst. a) entschädigt.
+
+<sup>2</sup> Für das Präsidium aller Kommissionen beträgt die Vergütung für Vor- und Nachbereitung Fr. 43.– pro halbe Stunde nach effektivem Zeitaufwand.
+
+<sup>3</sup> Für die Mitglieder aller Kommissionen beträgt die Vergütung für Vor- und Nachbereitung Fr. 26.– pro halbe Stunde nach Zeitaufwand. Das Kommissionspräsidium hat den Zeitaufwand zu genehmigen und gegebenenfalls zu kürzen.
+
+## 2.3. Nebenamtliche Mitglieder der Gerichte
+
+###### § 6 \* Sitzungen, Augenscheine, Referententätigkeit
+
+<sup>1</sup> Die nebenamtlichen Richterinnen und Richter beziehen pro Halbtag für eine Sitzung oder einen Augenschein:
+
+- a) bis zu 2 Std.: Fr. 166.–
+- b) bis zu 3 Std.: Fr. 184.–
+- c) über 3 Std.: Fr. 221.–
+
+<sup>2</sup> Für Aktenstudium werden pro Stunde Fr. 49.– vergütet.
+
+<sup>3</sup> Für Referententätigkeit und besondere Aufträge, soweit es sich nicht um amtliche Missionen handelt, werden einschliesslich Aktenstudium pro Stunde Fr. 86.– vergütet.
+
+## 2.4. Andere Behörden, Kommissionen und Funktionen
+
+###### § 7 \* Generalklausel
+
+<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt oder besondere Verhältnisse keine abweichende Regelung erfordern, beziehen für amtliche Inanspruchnahme pro Halbtag:
+
+- a) das Präsidium: Fr. 246.–
+- b) die Mitglieder: Fr. 147.–.
+
+<sup>2</sup> Für die Ausarbeitung von Kommissionsberichten sowie für besondere Aufträge, soweit es sich nicht um amtliche Missionen handelt, werden pro Stunde Fr. 86.– vergütet.
+
+## 2.5. Amtliche Missionen
+
+###### § 8 \* Abordnungen
+
+<sup>1</sup> Für die Vertretung des Kantons bzw. kantonaler Behörden an besonderen Anlässen wird ein Taggeld von Fr. 184.– für den halben und Fr. 369.– für den ganzen Tag vergütet.
+
+## 2.6. Teuerungsausgleich, Spesenersatz und Weiterbildungskosten \*
+
+###### § 9 \* Teuerungsausgleich
+
+<sup>1</sup> Die Entschädigungen basieren auf einem Landesindex der Konsumentenpreise von 100,28 Indexpunkten (Ende Mai 1993 = 100).
+
+<sup>2</sup> Die nebenamtlichen Behördenmitglieder haben denselben Anspruch auf Teuerungszulagen wie das Staatspersonal.
+
+<sup>3</sup> Der Teuerungsausgleich auf den Entschädigungen der Mitglieder des Ständerates richtet sich nicht nach dem kantonalen Recht, sondern nach der Entschädigungsregelung des Bundes für die Mitglieder der eidgenössischen Räte.
+
+###### § 10 Spesenvergütung
+
+<sup>1</sup> Die nebenamtlichen Behördenmitglieder haben Anspruch auf Vergütung ihrer Barauslagen sowie auf die gleiche Spesenentschädigung wie das Staatspersonal. Reisekosten innerhalb des Kantons werden jedoch nicht vergütet. \*
+
+<sup>2</sup> Die Spesenvergütung für die Mitglieder des Ständerates richtet sich nach § 3 dieses Gesetzes.
+
+###### § 10a \* Weiterbildungskosten
+
+<sup>1</sup> Der Kanton kann die zur Ausübung des Nebenamts notwendigen Weiterbildungskosten übernehmen.
+
+## 2.7. Besondere Verhältnisse
+
+###### § 11 Zuständigkeit des Regierungsrates und der Gerichte
+
+<sup>1</sup> Für nebenamtliche Funktionen, die in diesem Gesetz nicht oder nicht vollständig geregelt sind, setzen der Regierungsrat bzw. – im Bereiche der Justizverwaltung – das Obergericht bzw. das Verwaltungsgericht die Entschädigung fest. Dabei lassen sie sich von den Grundsätzen leiten, die in diesem Gesetz niedergelegt sind.
+
+<sup>2</sup> Bei besonderen Verhältnissen oder bei einer Veränderung der bestehenden Verhältnisse können der Regierungsrat bzw. die Gerichte von den Entschädigungsregelungen, wie sie in diesem Gesetz festgelegt sind, abweichen.
+
+<sup>3</sup> Besondere Verhältnisse liegen insbesondere vor bei regelmässiger zeitlicher Beanspruchung mit einem bestimmten Teilpensum sowie fester Präsenzzeit oder wenn die Ausübung des Amtes eine besonders qualifizierte Berufsausbildung und spezielle Fachkenntnisse voraussetzt (Experten/Expertinnen).
+
+<sup>4</sup> Der Regierungsrat kann insbesondere eine Pauschalvergütung oder die stundenweise bzw. anteilsmässige Besoldung auf der Basis der Einreihung in eine der Funktion entsprechende Gehaltsklasse gemäss Personalgesetz anordnen. Dabei kann das Nebenamt (Auftragsverhältnis) unter Vorbehalt des Stellenplanes in ein Arbeitsverhältnis gemäss den Bestimmungen des Personalgesetzes umgewandelt werden. \*
+
+<sup>5</sup> Zur Abgeltung unzumutbarer Einbussen, die Selbständigerwerbenden durch Stillstand des Betriebes, des Büros oder der Praxis während der amtlichen Beanspruchung entstehen, kann in begründeten Ausnahmefällen eine pauschale Stillstandskosten-Entschädigung festgesetzt werden.
+
+<sup>6</sup> Falls die Ausübung eines Nebenamtes die dauernde Bereitstellung eines privaten Büros notwendig macht, kann hiefür eine angemessene Entschädigung ausgerichtet werden.
+
+<sup>7</sup> Soweit erforderlich, sind die Aufgaben- und Verantwortungsbereiche, die zeitliche Beanspruchung sowie die Präsenzzeit der nebenamtlichen Behördenmitglieder vom Regierungsrat bzw. von den Gerichten in einem Pflichtenheft zu regeln.
+
+# 3. Vorsorgeregelung für die ehemaligen nebenamtlichen Mitglieder des Regierungsrates
+
+###### § 12 Ruhegehalt
+
+<sup>1</sup> Die ehemaligen Mitglieder des Regierungsrates, die vor dem 1. Januar 1983 aus dem Amte ausgeschieden sind, haben Anspruch auf ein Ruhegehalt. Seine Höhe richtet sich nach den im Zeitpunkt des Ausscheidens erreichten Amts- und Lebensjahren im Sinne der nachstehenden Bestimmungen, wobei angebrochene Jahre voll berechnet werden. Berechnungsgrundlage für das Ruhegehalt bildet der Betrag von Fr. 51 000.– zuzüglich Teuerungszulage ab 1. Januar 1976 (anrechenbares Gehalt).
+
+<sup>2</sup> Beim Ausscheiden vor Vollendung des 8. Amtsjahres beträgt das jährliche Ruhegehalt 2,5 Prozent des anrechenbaren Gehaltes pro Amtsjahr.
+
+<sup>3</sup> Beim Ausscheiden nach dem 8. Amtsjahr beträgt das Ruhegehalt ebenfalls 2,5 Prozent pro Amtsjahr, jedoch mit einem Zuschlag von 0,4 Prozent des anrechenbaren Gehaltes pro Lebensjahr.
+
+<sup>4</sup> Falls das Ruhegehalt zusammen mit anderen Pensionen aus öffentlichrechtlichen Dienstverhältnissen sowie mit der AHV-Rente das um die Teuerung aufgewertete anrechenbare Gehalt übersteigt, wird es entsprechend gekürzt. Bei Änderung der Verhältnisse ist das Ruhegehalt neu festzulegen.
+
+<sup>5</sup> Die Witwe eines ehemaligen, vor dem 1. Januar 1983 aus dem Amte ausgeschiedenen Mitgliedes des Regierungsrates hat für die Dauer ihres Witwenstandes Anspruch auf eine Witwenrente. Diese beträgt
+
+- a) im Falle des Todes eines amtierenden Regierungsrates die Hälfte desjenigen Ruhegehaltes, das der Verstorbene bei zurückgelegtem 20. Amtsjahr erhalten hätte;
+- b) \* im Falle des Todes eines aus dem Amte ausgeschiedenen Regierungsrates die Hälfte desjenigen Ruhegehaltes, das dem Verstorbenen zugestanden hat. In diesem Falle ist die Witwe jedoch nur dann anspruchsberechtigt, wenn sie schon vor dem Ausscheiden ihres Ehegatten aus dem Amte mit ihm verheiratet war. Den gleichen Anspruch hat sinngemäss auch die überlebende Partnerin oder der überlebende Partner einer eingetragenen Partnerschaft.
+
+Berechnungsgrundlage bildet das Ruhegehalt vor einer allfälligen Kürzung. Die Kürzungsbestimmung findet auf die Witwenrente sinngemäss Anwendung.
+
+<sup>6</sup> Auf die Ruhegehälter der aus dem Amte ausgeschiedenen Mitglieder des Regierungsrates und auf die Renten ihrer Hinterlassenen wird eine Teuerungszulage im gleichen Umfange ausgerichtet, wie sich nach Beginn des Rentenbezuges die an die Behörden, Beamten und Angestellten ausgerichteten Teuerungszulagen verändern.
+
+###### § 13 Pensionskassenleistungen
+
+<sup>1</sup> Die ehemaligen Mitglieder des Regierungsrates, deren Ausscheiden aus dem Amt nach dem 1. Januar 1983, jedoch vor dem 1. Januar 1991, erfolgt ist, sind bei der Pensionskasse des Kantons Zug versichert. Dabei gelten die Vorschriften des Pensionskassengesetzes mit den folgenden Abweichungen:
+
+- a) Das für die Bestimmung des versicherten Gehaltes massgebende Beitragsgehalt setzt sich aus dem zuletzt bezogenen Jahresgehalt und den darauf ausgerichteten Teuerungszulagen zusammen. Für Mitglieder des Regierungsrates, die vor ihrer Wahl bereits bei der Pensionskasse des Kantons Zug versichert waren, gilt als Beitragsgehalt jedoch mindestens die vor Amtsantritt zuletzt massgebend gewesene beitragspflichtige Besoldung.
+- b) Ein Versicherter, der vor Vollendung des 62. Altersjahres, jedoch nach Vollendung des 55. Altersjahres aus anderen Gründen als Invalidität aus dem Amte ausgeschieden ist, hat Anspruch auf eine Rente in Höhe der Invalidenrente zuzüglich 10 Prozent
+  -  nach mindestens 8 Amtsjahren, wenn der Rücktritt ohne sein Verschulden und nicht auf seine Veranlassung erfolgt ist,
+  -  nach mindestens 12 Amtsjahren bei freiwilligem Rücktritt.
+- c) Erfolgte der Rücktritt nach Vollendung des 62. Altersjahres, so besteht unabhängig von der Mindestamtsdauer Anspruch auf eine Rente in Höhe der Invalidenrente zuzüglich 10 Prozent.
+- d) Der Kanton erstattet der Kasse nach Massgabe der versicherungstechnischen Berechnungen die Ausfälle sowie die Versicherungsleistungen zurück, die über die im Pensionskassengesetz vorgesehenen Leistungen hinausgehen.
+
+# 4. Schlussbestimmungen
+
+###### § 14 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt unter Vorbehalt des Referendums am 1. Januar 1995 in Kraft; § 6 am 1. Januar 1994.
+
+<sup>2</sup> Auf den 1. Januar 1995 werden das Gesetz über die Besoldung der Behörden, Beamten und Angestellten im Nebenamt vom 2. Oktober 1975[^4] mit den Änderungen vom 29. Oktober 1981[^5], 28. Januar 1982[^6], 24. November 1988[^7] und 26. April 1990[^8] sowie der Kantonsratsbeschluss betreffend Entschädigung von Praxis-Stillstandskosten für den Kantonsarzt und den Kantonsarzt-Adjunkten I vom 23. Mai 1991[^9] aufgehoben; § 15 des Nebenamtsgesetzes in der Fassung vom 24. November 1988[^10] bereits auf den 1. Januar 1994.
 
 GS 24, 375
-BGS 111.1
-3)
-Fassung gemäss Änderung durch § 74 Abs. 2 lit. f) Personalgesetz vom 1. Sept. 1994 (GS 24, 535).
-4)
-BGS 154.21
-1)
-2)
 
-1
-2. A. – 10. 4. 2008 – 4
+# Änderungstabelle - Nach Beschluss
 
-154.25
-II. Entschädigungen für die einzelnen Tätigkeiten
-A. Ständerat
-§3
-Verweis auf Bundesrecht
-1
-Die Mitglieder des Ständerates erhalten die gleiche feste Jahresentschädigung, für die Ratssitzungen das gleiche Taggeld und für die Sessionen
-die gleiche Reise-, Mahlzeiten- und Übernachtungsentschädigung wie die
-Mitglieder des Nationalrates. Im Übrigen werden sie vom Bund wie die Mitglieder des Nationalrates entschädigt1).
-2
-Die Vergütung der Reise-, Mahlzeiten- und Übernachtungskosten durch
-den Kanton entfällt, sofern der Bund ein Generalabonnement der SBB zur
-Verfügung stellt bzw. regelmässig für Verpflegung und Unterkunft aufkommt.
-B. Kantonsrat
-§ 42)
-Kantonsratssitzungen
-Für Sitzungen des Kantonsrates beziehen pro Halbtag:
-das Präsidium
-Fr. 307.–
-die Mitglieder
-Fr. 184.–.
-§ 53)
-Kantonsrätliche Kommissionen
-1
-Für Sitzungen und Visitationen von kantonsrätlichen Kommissionen
-werden folgende Entschädigungen ausbezahlt:
-a) die Präsidien und die Mitglieder für Sitzungen bis zu 2 Stunden
-beziehen Fr. 104.–, darüber hinaus Fr. 26.– pro halbe Stunde;
-b) Sitzungen vor und nach Kantonsratssitzungen werden pro halbe Stunde
-gemäss den Ansätzen von Bst. a) entschädigt.
-2
-Für das Präsidium aller Kommissionen beträgt die Vergütung für Vorund Nachbereitung Fr. 43.– pro halbe Stunde nach effektivem Zeitaufwand.
-3
-Für die Mitglieder aller Kommissionen beträgt die Vergütung für Vorund Nachbereitung Fr. 26.– pro halbe Stunde nach Zeitaufwand. Das Kommissionspräsidium hat den Zeitaufwand zu genehmigen und gegebenenfalls
-zu kürzen.
-SR 171.21 und 171.211
-Fassung gemäss Änderung durch § 74 Abs. 2 lit. f) Personalgesetz vom 1. Sept. 1994 (GS 24, 535).
-3)
-Fassung gemäss Änderung vom 31. Jan. 2008 (GS 29, 691); in Kraft am 1. Jan. 2008.
-1)
-2)
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 27.01.1994 | 01.01.1995 | Erlass | Erstfassung | GS 24, 375 |
+| 01.09.1994 | 01.01.1995 | § 2 | totalrevidiert | GS 24, 535 |
+| 01.09.1994 | 01.01.1995 | § 4 | totalrevidiert | GS 24, 535 |
+| 01.09.1994 | 01.01.1995 | § 6 | totalrevidiert | GS 24, 535 |
+| 01.09.1994 | 01.01.1995 | § 7 | totalrevidiert | GS 24, 535 |
+| 01.09.1994 | 01.01.1995 | § 8 | totalrevidiert | GS 24, 535 |
+| 01.09.1994 | 01.01.1995 | § 9 | totalrevidiert | GS 24, 535 |
+| 01.09.1994 | 01.01.1995 | § 10 Abs. 1 | geändert | GS 24, 535 |
+| 01.09.1994 | 01.01.1995 | § 11 Abs. 4 | geändert | GS 24, 535 |
+| 29.03.2007 | 01.01.2007 | § 12 Abs. 5, b) | geändert | GS 29, 203 |
+| 31.01.2008 | 01.01.2008 | § 5 | totalrevidiert | GS 29, 691 |
+| 30.04.2009 | 11.07.2009 | Titel 2.6. | geändert | GS 30, 213 |
+| 30.04.2009 | 11.07.2009 | § 10a | totalrevidiert | GS 30, 213 |
 
-2
+# Änderungstabelle - Nach Artikel
 
-154.25
-C. Nebenamtliche Mitglieder der Gerichte
-§ 61)
-Sitzungen, Augenscheine, Referententätigkeit
-1
-Die nebenamtlichen Richterinnen und Richter beziehen pro Halbtag für
-eine Sitzung oder einen Augenschein:
-bis zu 2 Std.
-bis zu 3 Std.
-über 3 Std.
-Fr. 166.–
-Fr. 184.–
-Fr. 221.–
-2
-Für Aktenstudium werden pro Stunde Fr. 49.– vergütet.
-3
-Für Referententätigkeit und besondere Aufträge, soweit es sich nicht um
-amtliche Missionen handelt, werden einschliesslich Aktenstudium pro Stunde Fr. 86.– vergütet.
-D. Andere Behörden, Kommissionen und Funktionen
-§ 71)
-Generalklausel
-1
-Soweit dieses Gesetz nichts anderes bestimmt oder besondere Verhältnisse keine abweichende Regelung erfordern, beziehen für amtliche Inanspruchnahme pro Halbtag:
-das Präsidium
-Fr. 246.–
-die Mitglieder
-Fr. 147.–.
-2
-Für die Ausarbeitung von Kommissionsberichten sowie für besondere
-Aufträge, soweit es sich nicht um amtliche Missionen handelt, werden pro
-Stunde Fr. 86.– vergütet.
-E. Amtliche Missionen
-§ 81)
-Abordnungen
-Für die Vertretung des Kantons bzw. kantonaler Behörden an besonderen
-Anlässen wird ein Taggeld von Fr. 184.– für den halben und Fr. 369.– für den
-ganzen Tag vergütet.
-F. Teuerungsausgleich und Spesenersatz
-§ 91)
-Teuerungsausgleich
-1
-Die Entschädigungen basieren auf einem Landesindex der Konsumentenpreise von 100,28 Indexpunkten (Ende Mai 1993 = 100).
-3)
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.01.1994 | 01.01.1995 | Erstfassung | GS 24, 375 |
+| § 2 | 01.09.1994 | 01.01.1995 | totalrevidiert | GS 24, 535 |
+| § 4 | 01.09.1994 | 01.01.1995 | totalrevidiert | GS 24, 535 |
+| § 5 | 31.01.2008 | 01.01.2008 | totalrevidiert | GS 29, 691 |
+| § 6 | 01.09.1994 | 01.01.1995 | totalrevidiert | GS 24, 535 |
+| § 7 | 01.09.1994 | 01.01.1995 | totalrevidiert | GS 24, 535 |
+| § 8 | 01.09.1994 | 01.01.1995 | totalrevidiert | GS 24, 535 |
+| Titel 2.6. | 30.04.2009 | 11.07.2009 | geändert | GS 30, 213 |
+| § 9 | 01.09.1994 | 01.01.1995 | totalrevidiert | GS 24, 535 |
+| § 10 Abs. 1 | 01.09.1994 | 01.01.1995 | geändert | GS 24, 535 |
+| § 10a | 30.04.2009 | 11.07.2009 | totalrevidiert | GS 30, 213 |
+| § 11 Abs. 4 | 01.09.1994 | 01.01.1995 | geändert | GS 24, 535 |
+| § 12 Abs. 5, b) | 29.03.2007 | 01.01.2007 | geändert | GS 29, 203 |
 
-Fassung gemäss Änderung durch § 74 Abs. 2 lit. f) Personalgesetz vom 1. Sept. 1994 (GS 24, 535).
-
-3
-2. A. – 10. 4. 2008 – 4
-
-154.25
-2
-Die nebenamtlichen Behördenmitglieder haben denselben Anspruch auf
-Teuerungszulagen wie das Staatspersonal.
-3
-Der Teuerungsausgleich auf den Entschädigungen der Mitglieder des
-Ständerates richtet sich nicht nach dem kantonalen Recht, sondern nach der
-Entschädigungsregelung des Bundes für die Mitglieder der eidgenössischen
-Räte.
-
-§ 10
-Spesenvergütung
-1
-Die nebenamtlichen Behördenmitglieder haben Anspruch auf Vergütung
-ihrer Barauslagen sowie auf die gleiche Spesenentschädigung wie das Staatspersonal. Reisekosten innerhalb des Kantons werden jedoch nicht vergütet.1)
-2
-Die Spesenvergütung für die Mitglieder des Ständerates richtet sich nach
-§ 3 dieses Gesetzes.
-
-G. Besondere Verhältnisse
-§ 11
-Zuständigkeit des Regierungsrates und der Gerichte
-1
-Für nebenamtliche Funktionen, die in diesem Gesetz nicht oder nicht
-vollständig geregelt sind, setzen der Regierungsrat bzw. – im Bereiche der
-Justizverwaltung – das Obergericht bzw. das Verwaltungsgericht die Entschädigung fest. Dabei lassen sie sich von den Grundsätzen leiten, die in diesem
-Gesetz niedergelegt sind.
-2
-Bei besonderen Verhältnissen oder bei einer Veränderung der bestehenden Verhältnisse können der Regierungsrat bzw. die Gerichte von den Entschädigungsregelungen, wie sie in diesem Gesetz festgelegt sind, abweichen.
-3
-Besondere Verhältnisse liegen insbesondere vor bei regelmässiger zeitlicher Beanspruchung mit einem bestimmten Teilpensum sowie fester Präsenzzeit oder wenn die Ausübung des Amtes eine besonders qualifizierte Berufsausbildung und spezielle Fachkenntnisse voraussetzt (Experten/Expertinnen).
-4
-Der Regierungsrat kann insbesondere eine Pauschalvergütung oder die
-stundenweise bzw. anteilsmässige Besoldung auf der Basis der Einreihung in
-eine der Funktion entsprechende Gehaltsklasse gemäss Personalgesetz anordnen. Dabei kann das Nebenamt (Auftragsverhältnis) unter Vorbehalt des
-Stellenplanes in ein Arbeitsverhältnis gemäss den Bestimmungen des Personalgesetzes umgewandelt werden.1)
-
-3)
-
-4
-
-Fassung gemäss Änderung durch § 74 Abs. 2 lit. f) Personalgesetz vom 1. Sept. 1994 (GS 24, 535).
-
-154.25
-5
-Zur Abgeltung unzumutbarer Einbussen, die Selbständigerwerbenden
-durch Stillstand des Betriebes, des Büros oder der Praxis während der amtlichen Beanspruchung entstehen, kann in begründeten Ausnahmefällen eine
-pauschale Stillstandskosten-Entschädigung festgesetzt werden.
-6
-Falls die Ausübung eines Nebenamtes die dauernde Bereitstellung eines
-privaten Büros notwendig macht, kann hiefür eine angemessene Entschädigung ausgerichtet werden.
-7
-Soweit erforderlich, sind die Aufgaben- und Verantwortungsbereiche,
-die zeitliche Beanspruchung sowie die Präsenzzeit der nebenamtlichen Behördenmitglieder vom Regierungsrat bzw. von den Gerichten in einem Pflichtenheft zu regeln.
-
-III. Vorsorgeregelung für die ehemaligen nebenamtlichen
-Mitglieder des Regierungsrates
-§ 12
-Ruhegehalt
-1
-Die ehemaligen Mitglieder des Regierungsrates, die vor dem 1. Januar
-1983 aus dem Amte ausgeschieden sind, haben Anspruch auf ein Ruhegehalt.
-Seine Höhe richtet sich nach den im Zeitpunkt des Ausscheidens erreichten
-Amts- und Lebensjahren im Sinne der nachstehenden Bestimmungen, wobei
-angebrochene Jahre voll berechnet werden. Berechnungsgrundlage für das
-Ruhegehalt bildet der Betrag von Fr. 51 000.– zuzüglich Teuerungszulage ab
-1. Januar 1976 (anrechenbares Gehalt).
-2
-Beim Ausscheiden vor Vollendung des 8. Amtsjahres beträgt das jährliche Ruhegehalt 2,5 Prozent des anrechenbaren Gehaltes pro Amtsjahr.
-3
-Beim Ausscheiden nach dem 8. Amtsjahr beträgt das Ruhegehalt ebenfalls 2,5 Prozent pro Amtsjahr, jedoch mit einem Zuschlag von 0,4 Prozent
-des anrechenbaren Gehaltes pro Lebensjahr.
-4
-Falls das Ruhegehalt zusammen mit anderen Pensionen aus öffentlichrechtlichen Dienstverhältnissen sowie mit der AHV-Rente das um die Teuerung aufgewertete anrechenbare Gehalt übersteigt, wird es entsprechend gekürzt. Bei Änderung der Verhältnisse ist das Ruhegehalt neu festzulegen.
-5
-Die Witwe eines ehemaligen, vor dem 1. Januar 1983 aus dem Amte ausgeschiedenen Mitgliedes des Regierungsrates hat für die Dauer ihres Witwenstandes Anspruch auf eine Witwenrente. Diese beträgt
-a) im Falle des Todes eines amtierenden Regierungsrates die Hälfte desjenigen Ruhegehaltes, das der Verstorbene bei zurückgelegtem 20. Amtsjahr
-erhalten hätte;
-5
-2. A. – 10. 4. 2008 – 4
-
-154.25
-b) im Falle des Todes eines aus dem Amte ausgeschiedenen Regierungsrates
-die Hälfte desjenigen Ruhegehaltes, das dem Verstorbenen zugestanden
-hat. In diesem Falle ist die Witwe jedoch nur dann anspruchsberechtigt,
-wenn sie schon vor dem Ausscheiden ihres Ehegatten aus dem Amte mit
-ihm verheiratet war.
-Den gleichen Anspruch hat sinngemäss auch die überlebende Partnerin
-oder der überlebende Partner einer eingetragenen Partnerschaft.1)
-Berechnungsgrundlage bildet das Ruhegehalt vor einer allfälligen Kürzung. Die Kürzungsbestimmung findet auf die Witwenrente sinngemäss Anwendung.
-6
-Auf die Ruhegehälter der aus dem Amte ausgeschiedenen Mitglieder des
-Regierungsrates und auf die Renten ihrer Hinterlassenen wird eine Teuerungszulage im gleichen Umfange ausgerichtet, wie sich nach Beginn des
-Rentenbezuges die an die Behörden, Beamten und Angestellten ausgerichteten Teuerungszulagen verändern.
-§ 13
-Pensionskassenleistungen
-Die ehemaligen Mitglieder des Regierungsrates, deren Ausscheiden aus
-dem Amt nach dem 1. Januar 1983, jedoch vor dem 1. Januar 1991, erfolgt ist,
-sind bei der Pensionskasse des Kantons Zug versichert. Dabei gelten die Vorschriften des Pensionskassengesetzes mit den folgenden Abweichungen:
-a) Das für die Bestimmung des versicherten Gehaltes massgebende
-Beitragsgehalt setzt sich aus dem zuletzt bezogenen Jahresgehalt und den
-darauf ausgerichteten Teuerungszulagen zusammen. Für Mitglieder des
-Regierungsrates, die vor ihrer Wahl bereits bei der Pensionskasse des
-Kantons Zug versichert waren, gilt als Beitragsgehalt jedoch mindestens
-die vor Amtsantritt zuletzt massgebend gewesene beitragspflichtige Besoldung.
-b) Ein Versicherter, der vor Vollendung des 62. Altersjahres, jedoch nach
-Vollendung des 55. Altersjahres aus anderen Gründen als Invalidität aus
-dem Amte ausgeschieden ist, hat Anspruch auf eine Rente in Höhe der
-Invalidenrente zuzüglich 10 Prozent
-– nach mindestens 8 Amtsjahren, wenn der Rücktritt ohne sein Verschulden und nicht auf seine Veranlassung erfolgt ist,
-– nach mindestens 12 Amtsjahren bei freiwilligem Rücktritt.
-c) Erfolgte der Rücktritt nach Vollendung des 62. Altersjahres, so besteht unabhängig von der Mindestamtsdauer Anspruch auf eine Rente in Höhe der
-Invalidenrente zuzüglich 10 Prozent.
-3)
-
-6
-
-Fassung gemäss Ziff. III PartG vom 29. März 2007 (GS 29, 203); in Kraft am 1. Jan. 2007.
-
-154.25
-d) Der Kanton erstattet der Kasse nach Massgabe der versicherungstechnischen Berechnungen die Ausfälle sowie die Versicherungsleistungen
-zurück, die über die im Pensionskassengesetz vorgesehenen Leistungen
-hinausgehen.
-
-IV. Schlussbestimmungen
-§ 14
-Inkrafttreten
-1
-Dieses Gesetz tritt unter Vorbehalt des Referendums am 1. Januar 1995
-in Kraft; § 6 am 1. Januar 1994.
-2
-Auf den 1. Januar 1995 werden das Gesetz über die Besoldung der Behörden, Beamten und Angestellten im Nebenamt vom 2. Oktober 19751) mit
-den Änderungen vom 29. Oktober 19812), 28. Januar 19823), 24. November
-19884) und 26. April 19905) sowie der Kantonsratsbeschluss betreffend Entschädigung von Praxis-Stillstandskosten für den Kantonsarzt und den
-Kantonsarzt-Adjunkten I vom 23. Mai 19916) aufgehoben; § 15 des Nebenamtsgesetzes in der Fassung vom 24. November 19884) bereits auf den 1. Januar 1994.
-
-GS 20, 595
-GS 22, 179
-3)
-GS 22, 225
-4)
-GS 23, 261
-5)
-GS 23, 541
-6)
-GS 23, 773
-1)
-2)
-
-7
-2. A. – 10. 4. 2008 – 4
+[^1]: BGS 111.1
+[^2]: BGS 154.21
+[^3]: SR 171.21 und 171.211
+[^4]: GS 20, 595
+[^5]: GS 22, 179
+[^6]: GS 22, 225
+[^7]: GS 23, 261
+[^8]: GS 23, 541
+[^9]: GS 23, 773
+[^10]: GS 23, 261
