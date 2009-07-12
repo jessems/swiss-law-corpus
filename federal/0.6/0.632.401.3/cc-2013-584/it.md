@@ -4,8 +4,8 @@ sr: "0.632.401.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/584"
 title: "Protocollo n. 3 del 15 dicembre 2005 relativo alla definizione della nozione di «prodotti originari» e ai metodi di cooperazione amministrativa (con all. e dichiarazioni comuni)"
 lang: "it"
-version: "2005-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/584/20051215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-584-20051215-it-pdf-a.pdf"
+version: "2009-07-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/584/20090713/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-584-20090713-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,252 +13,13 @@ format: "pdf"
 
 Testo originale
 
-Protocollo n. 3
+Protocollo 3
 relativo alla definizione della nozione di «prodotti
 originari» e ai metodi di cooperazione amministrativa
-Firmato il 15 dicembre 20051
-Entrato in vigore il 15 dicembre 2005
+Firmato il 28 aprile 20041
+Entrato in vigore il 28 aprile 2004
 
-(Stato 15 dicembre 2005)
-
-Sommario
-Titolo I
-Disposizioni di carattere generale
-Articolo 1
-
-Definizioni
-
-Titolo II
-Definizione della nozione di «prodotti originari»
-Articolo 2
-
-Requisiti di carattere generale
-
-Articolo 3
-
-Cumulo nella Comunità
-
-Articolo 4
-
-Cumulo in Svizzera
-
-Articolo 5
-
-Prodotti interamente ottenuti
-
-Articolo 6
-
-Prodotti sufficientemente lavorati o trasformati
-
-Articolo 7
-
-Lavorazioni o trasformazioni insufficienti
-
-Articolo 8
-
-Unità da prendere in considerazione
-
-Articolo 9
-
-Accessori, pezzi di ricambio e utensili
-
-Articolo 10
-
-Assortimenti
-
-Articolo 11
-
-Elementi neutri
-
-Titolo III
-Requisiti territoriali
-Articolo 12
-
-Principio della territorialità
-
-Articolo 13
-
-Trasporto diretto
-
-Articolo 14
-
-Esposizioni
-
-RU 2013 2833
-1
-Dec. n. 3/ 2005 del Comitato misto CE-Svizzera, applicabile a partire dal 1° gen. 2006
-(RS 0.632.401.31).
-
-1
-
-0.632.401.3
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Titolo IV
-Restituzione o esenzione
-Articolo 15
-
-Divieto di restituzione dei dazi doganali o di esenzione da tali dazi
-
-Titolo V
-Prova dell’origine
-Articolo 16
-
-Requisiti di carattere generale
-
-Articolo 17
-
-Procedura di rilascio dei certificati di circolazione delle merci EUR.1
-o EUR-MED
-
-Articolo 18
-
-Rilascio a posteriori dei certificati di circolazione delle merci EUR.1
-o EUR-MED
-
-Articolo 19
-
-Rilascio di un duplicato del certificato di circolazione delle merci
-EUR.1 o EUR-MED
-
-Articolo 20
-
-Rilascio dei certificati di circolazione delle merci EUR.1 o EURMED sulla base di una prova dell’origine rilasciata o compilata in
-precedenza
-
-Articolo 21
-
-Separazione contabile
-
-Articolo 22
-
-Condizioni per il rilascio di una dichiarazione su fattura o di una
-dichiarazione su fattura EUR-MED
-
-Articolo 23
-
-Esportatore autorizzato
-
-Articolo 24
-
-Validità della prova dell’origine
-
-Articolo 25
-
-Presentazione della prova dell’origine
-
-Articolo 26
-
-Importazione con spedizioni scaglionate
-
-Articolo 27
-
-Esonero dalla prova dell’origine
-
-Articolo 28
-
-Documenti giustificativi
-
-Articolo 29
-
-Conservazione delle prove dell’origine e dei documenti giustificativi
-
-Articolo 30
-
-Discordanze ed errori formali
-
-Articolo 31
-
-Importi espressi in euro
-
-Titolo VI
-Misure di cooperazione amministrativa
-Articolo 32
-
-Assistenza reciproca
-
-Articolo 33
-
-Controllo delle prove dell’origine
-
-Articolo 34
-
-Composizione delle controversie
-
-2
-
-0.632.401.3
-
-Prot. n. 3
-
-Articolo 35
-
-Sanzioni
-
-Articolo 36
-
-Zone franche
-
-Titolo VII
-Ceuta e Melilla
-Articolo 37
-
-Applicazione del protocollo
-
-Articolo 38
-
-Condizioni particolari
-
-Titolo VIII
-Disposizioni finali
-Articolo 39
-
-Modifiche del protocollo
-
-Articolo 40
-
-Disposizioni transitorie per le merci in transito o in deposito
-
-Elenco degli allegati
-Allegato I
-
-Note introduttive all’elenco dell’allegato II
-
-Allegato II
-
-Elenco delle lavorazioni o trasformazioni a cui devono essere sottoposti i materiali non originari affinché il prodotto trasformato possa
-avere il carattere di prodotto originario
-
-Allegato IIIa
-
-Modello del certificato di circolazione delle merci EUR.1 e della
-domanda per ottenere un certificato di circolazione delle merci
-EUR.1
-
-Allegato IIIb
-
-Modello del certificato di circolazione delle merci EUR-MED e
-della domanda per ottenere un certificato di circolazione delle merci
-EUR-MED
-
-Allegato IVa
-
-Testo della dichiarazione su fattura
-
-Allegato IVb
-
-Testo della dichiarazione su fattura EUR-MED
-
-Dichiarazioni comuni
-Dichiarazione comune relativa al Principato di Andorra
-Dichiarazione comune relativa alla Repubblica di San Marino
-
-3
-
-0.632.401.3
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+(Stato 13 luglio 2009)
 
 Titolo I
 Disposizioni di carattere generale
@@ -266,21 +27,16 @@ Art. 1
 
 Definizioni
 
-Ai fini del presente protocollo:
-
-2
-
-4
-
+Ai fini del presente Protocollo:
 a)
 
 per «fabbricazione» si intende qualsiasi tipo di lavorazione o trasformazione,
-compresi il montaggio e le operazioni specifiche;
+compreso il montaggio e le operazioni specifiche;
 
 b)
 
 per «materiale» si intende qualsiasi ingrediente, materia prima, componente
-o parte, ecc., impiegato nella fabbricazione del prodotto;
+o parte ecc., impiegato nella fabbricazione del prodotto;
 
 c)
 
@@ -289,19 +45,19 @@ destinato ad essere successivamente impiegato in un’altra operazione di fabbri
 
 d)
 
-per «merci» si intendono sia i materiali che i prodotti;
+per «merci» si intendono sia i materiali, che i prodotti;
 
 e)
 
 per «valore in dogana» si intende il valore determinato conformemente
-all’accordo del 1994 relativo all’applicazione dell’articolo VII dell’Accordo
-generale sulle tariffe doganali e sul commercio2 (accordo OMC sul valore in
+all’accordo relativo all’applicazione dell’articolo VII dell’accordo generale
+del 19942 sulle tariffe doganali e sul commercio (accordo OMC sul valore in
 dogana);
 
 f)
 
 per «prezzo franco fabbrica» si intende il prezzo franco fabbrica pagato per
-il prodotto al fabbricante, della Comunità o della Svizzera, nel cui stabilimento è stata effettuata l’ultima lavorazione o trasformazione, a condizione
+il prodotto al fabbricante – nella Comunità o in Svizzera – nel cui stabilimento è stata effettuata l’ultima lavorazione o trasformazione, a condizione
 che esso comprenda il valore di tutti i materiali utilizzati, previa detrazione
 di eventuali imposte interne che vengano o possano essere rimborsate al
 momento dell’esportazione del prodotto ottenuto;
@@ -310,36 +66,42 @@ g)
 
 per «valore dei materiali» si intende il valore in dogana al momento
 dell’importazione dei materiali non originari impiegati o, qualora tale valore
-non sia noto né verificabile, il primo prezzo verificabile pagato per detti
-materiali nella Comunità o in Svizzera;
+non sia noto né verificabile, il primo prezzo verificabile pagato per detti materiali nella Comunità o in Svizzera;
 
 h)
 
-per «valore dei materiali originari» si intende il valore di detti materiali definito, mutatis mutandis, alla lettera g);
+per «valore dei materiali originari» si intende il valore di detti materiali definito in applicazione, mutatis mutandis, alla lettera g);
+
+RU 2005 3599
+1
+Dec. n. 1/2004 del Comitato misto Svizzera - UE applicable a partire dal 1° lug. 2002
+(RS 0.632.401.31).
+2
+RS 0.632.20 all. 1A.1
+
+1
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
 i)
 
 per «valore aggiunto» si intende la differenza tra il prezzo franco fabbrica e
-il valore in dogana di ciascuno dei materiali utilizzati originari degli altri paesi di cui agli articoli 3 e 4 con cui si applica il cumulo oppure, se il valore in
-dogana non è noto o non può essere stabilito, il primo prezzo verificabile
-corrisposto per i materiali nella Comunità o in Svizzera;
+il valore in dogana di ciascuno dei materiali utilizzati originario degli altri
+paesi di cui agli articoli 3 e 4 o, se il valore in dogana non è noto o non può
+essere stabilito, il primo prezzo verificabile corrisposto per i materiali nella
+Comunità o in Svizzera;
 
 j)
 
-per «capitoli» e «voci» si intendono i capitoli e le voci (codici a quattro
-cifre) utilizzati nella nomenclatura che costituisce il sistema armonizzato di
-designazione e di codificazione delle merci, denominato nel presente protocollo «sistema armonizzato» o «SA»;
+per «capitoli» e «voci» si intendono i capitoli e le voci (codici a quattro cifre) utilizzati nella nomenclatura che costituisce il sistema armonizzato di
+designazione e di codificazione delle merci, denominato nel presente Protocollo «sistema armonizzato» o «SA»;
 
 k)
 
 il termine «classificato» si riferisce alla classificazione di un prodotto o di un
 materiale in una determinata voce;
-
-RS 0.632.20 all. 1.A.9
-
-0.632.401.3
-
-Prot. n. 3
 
 l)
 
@@ -369,10 +131,13 @@ dell’articolo 6;
 
 c)
 
-le merci originarie dello Spazio economico europeo (SEE) ai sensi del protocollo n. 4 dell’accordo sullo Spazio economico europeo.
+le merci originarie dello Spazio economico europeo (SEE) ai sensi del Protocollo 4 dell’accordo sullo Spazio economico europeo
 
 2. Ai fini dell’applicazione dell’accordo, si considerano prodotti originari della
 Svizzera:
+
+2
+
 a)
 
 i prodotti interamente ottenuti in Svizzera ai sensi dell’articolo 5;
@@ -383,154 +148,99 @@ i prodotti ottenuti in Svizzera in cui sono incorporati materiali non interament
 oggetto in Svizzera di lavorazioni o trasformazioni sufficienti ai sensi
 dell’articolo 6.
 
+0.632.401.3
+
+Prot. n. 3
+
 Art. 3
 
 Cumulo nella Comunità
 
-1. Fatto salvo l’articolo 2, paragrafo 1, sono considerati originari della Comunità i
-prodotti fabbricati al suo interno utilizzando materiali originari della Bulgaria, della
-Svizzera (compreso il Liechtenstein)3, dell’Islanda, della Norvegia, della Romania,
-della Turchia o della Comunità, a condizione che tali materiali siano stati sottoposti
-ad altre lavorazioni o trasformazioni, oltre a quelle di cui all’articolo 7, all’interno
-della Comunità. Non si richiede che questi materiali abbiano subito lavorazioni o
-trasformazioni sufficienti.
-2. Fatto salvo l’articolo 2, paragrafo 1, sono considerati originari della Comunità i
-prodotti fabbricati al suo interno utilizzando materiali originari delle Isole Færøer o
-di un qualsiasi paese del partenariato euromediterraneo in base alla dichiarazione di
-Barcellona adottata in occasione della conferenza euromediterranea del 27 e
-3
-
-Il Principato del Liechtenstein ha un’unione doganale con la Svizzera ed è una delle parti
-contraenti dell’accordo sullo Spazio economico europeo.
-
-5
-
-0.632.401.3
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-28 novembre 1995, esclusa la Turchia4, a condizione che tali materiali siano stati
-sottoposti ad altre operazioni, oltre a quelle di cui all’articolo 7, all’interno della
-Comunità. Non si richiede che questi materiali abbiano subito lavorazioni o trasformazioni sufficienti.
-3. Quando le lavorazioni o le trasformazioni effettuate all’interno della Comunità
-non vanno oltre le operazioni di cui all’articolo 7, il prodotto ottenuto è considerato
-originario della Comunità soltanto se il valore aggiunto è superiore al valore dei
-materiali utilizzati originari di uno degli altri paesi di cui ai paragrafi 1 e 2. In caso
-contrario, il prodotto ottenuto è considerato originario del paese che ha conferito il
-maggior valore ai materiali originari utilizzati in occasione della fabbricazione nella
-Comunità.
-4. I prodotti originari di uno dei paesi di cui ai paragrafi 1 e 2 che non sono sottoposti ad alcuna lavorazione o trasformazione nella Comunità conservano la loro origine
-quando vengono esportati in uno di questi paesi.
-5. Il cumulo di cui al presente articolo può essere applicato soltanto a condizione
-che:
-a)
-
-un accordo commerciale preferenziale ai sensi dell’articolo XXIV dell’Accordo generale sulle tariffe doganali e sul commercio5 (GATT) sia in vigore
-tra i paesi coinvolti nell’acquisizione del carattere originario e il paese di destinazione;
-
-b)
-
-i materiali e i prodotti abbiano acquisito il carattere originario mediante
-l’applicazione di norme di origine identiche a quelle previste dal presente
-protocollo;
-e
-
-c)
-
-siano stati pubblicati nella Gazzetta ufficiale dell’Unione europea (serie C) e
-in Svizzera, secondo le procedure di questo paese, avvisi da cui risulti che
-sussistono i requisiti necessari per l’applicazione del cumulo.
-
-Il cumulo di cui al presente articolo si applica dalla data indicata nell’avviso pubblicato nella Gazzetta ufficiale dell’Unione europea (serie C).
-La Comunità fornisce alla Svizzera, per il tramite della Commissione delle Comunità europee, informazioni dettagliate sugli accordi, comprese le date di entrata in
-vigore, e sulle norme di origine corrispondenti, applicati agli altri paesi di cui ai
-paragrafi 1 e 2.
+1.3 Fatte salve le disposizioni dell’articolo 2, paragrafo 1, i prodotti sono considerati
+originari della Comunità se sono fabbricati al suo interno utilizzando materiali
+originari della Svizzera (compreso il Liechtenstein)4, dell’Islanda, della Norvegia,
+della Turchia5 o della Comunità, conformemente alle disposizioni del Protocollo
+relativo alle norme di origine allegato agli accordi tra la Comunità e ciascuno di
+questi paesi, a condizione che tali materiali siano stati sottoposti ad altre operazioni,
+oltre a quelle di cui all’articolo 7, all’interno della Comunità. Non si richiede che
+questi materiali abbiano subito lavorazioni o trasformazioni sufficienti.
+2. Quando le lavorazioni o le trasformazioni effettuate all’interno della Comunità
+non vanno oltre alle operazioni di cui all’articolo 7, il prodotto ottenuto è considerato originario della Comunità soltanto quando il valore aggiunto apportato è superiore
+al valore dei materiali utilizzati originari di uno degli altri paesi di cui al paragrafo 1.
+In caso contrario, il prodotto ottenuto è considerato originario del paese che ha
+conferito il maggior valore ai materiali originari utilizzati in occasione della fabbricazione nella Comunità.
+3. I prodotti originari di uno dei paesi elencati al paragrafo 1 che non sono sottoposti ad alcuna operazione nella Comunità conservano la loro origine quando vengono
+esportati in uno di questi paesi.
+4. Il cumulo di cui al presente articolo può essere applicato soltanto ai materiali e ai
+prodotti che hanno acquisito il loro carattere di prodotto originario con l’applicazione di norme di origine identiche a quelle previste dal presente Protocollo.
+La Comunità fornirà alla Svizzera, per il tramite della Commissione europea, informazioni dettagliate sugli accordi e sulle norme di origine corrispondenti, applicati
+agli altri paesi elencati al paragrafo 1. La Commissione europea pubblicherà nella
+Gazzetta ufficiale delle Comunità europee (serie C) la data a partire dalla quale il
+cumulo previsto dal presente articolo può essere applicato dai paesi elencati al
+paragrafo 1 che hanno rispettato le condizioni necessarie.
 Art. 4
 
 Cumulo in Svizzera
 
-1. Fatto salvo l’articolo 2, paragrafo 2, sono considerati originari della Svizzera i
-prodotti fabbricati al suo interno utilizzando materiali originari della Bulgaria, della
-Svizzera (compreso il Liechtenstein)6, dell’Islanda, della Norvegia, della Romania,
+1.6 Fatte salve le disposizioni dell’articolo 2, paragrafo 2, i prodotti sono considerati
+originari della Svizzera se sono fabbricati al suo interno utilizzando materiali originari della Svizzera (compreso il Liechtenstein)7, dell’Islanda, della Norvegia, della
+
+3
+
 4
 5
 6
 
-6
+7
 
-Algeria, Cisgiordania e Striscia di Gaza, Egitto, Giordania, Israele, Libano, Marocco,
-Siria, Tunisia.
-RS 0.632.21
-Il Principato del Liechtenstein ha un’unione doganale con la Svizzera ed è una delle parti
+Aggiornato dall'art. 1 n. 1 delle Dec. n. 2/2005 del Comitato misto Svizzera – CE del
+17 mar. 2005 (RS 0.632.401.32) e n. 2/2009 del Comitato misto Svizzera – CE del
+13 lug. 2009, in vigore dal 13 lug. 2009 e applicato dal 1° gen. 2007 (RS 0.632.401.33).
+Il Principato del Liechtenstein ha un’unione doganale con la Svizzera ed è una delle Parti
+contraenti dell’accordo sullo Spazio economico europeo.
+Il cumulo previsto in questo articolo non si applica ai materiali originari della Turchia
+riportati nell’elenco dell’all. V.
+Aggiornato dall'art. 1 n. 1 delle Dec. n. 2/2005 del Comitato misto Svizzera – CE del
+17 mar. 2005 (RS 0.632.401.32) e n. 2/2009 del Comitato misto Svizzera – CE del
+13 lug. 2009, in vigore dal 13 lug. 2009 e applicato dal 1° gen. 2007 (RS 0.632.401.33).
+Il Principato del Liechtenstein ha un’unione doganale con la Svizzera ed è una delle Parti
 contraenti dell’accordo sullo Spazio economico europeo.
 
-Prot. n. 3
-
-0.632.401.3
-
-della Turchia o della Comunità, a condizione che tali materiali siano stati sottoposti
-ad altre operazioni, oltre a quelle di cui all’articolo 7, all’interno della Svizzera. Non
-si richiede che questi materiali abbiano subito lavorazioni o trasformazioni sufficienti.
-2. Fatto salvo l’articolo 2, paragrafo 2, sono considerati originari della Svizzera i
-prodotti fabbricati al suo interno utilizzando materiali originari delle Isole Færøer o
-di un qualsiasi paese del partenariato euromediterraneo in base alla dichiarazione
-di Barcellona adottata in occasione della conferenza euromediterranea del 27 e
-28 novembre 1995, esclusa la Turchia7, a condizione che tali materiali siano stati
-sottoposti ad altre operazioni, oltre a quelle di cui all’articolo 7, all’interno della
-Svizzera. Non si richiede che questi materiali abbiano subito lavorazioni o trasformazioni sufficienti.
-3. Quando le lavorazioni o le trasformazioni effettuate all’interno della Svizzera non
-vanno oltre le operazioni previste dall’articolo 7, il prodotto ottenuto è considerato
-originario della Svizzera soltanto se il valore aggiunto è superiore al valore dei
-materiali utilizzati originari di uno degli altri paesi di cui ai paragrafi 1 e 2. In caso
-contrario, il prodotto ottenuto è considerato originario del paese che ha conferito il
-maggior valore ai materiali originari utilizzati in occasione della fabbricazione in
-Svizzera.
-4. I prodotti originari di uno dei paesi di cui ai paragrafi 1 e 2 che non sono sottoposti ad alcuna lavorazione o trasformazione in Svizzera conservano la loro origine
-quando vengono esportati in uno di questi paesi.
-5. Il cumulo di cui al presente articolo può essere applicato soltanto a condizione
-che:
-a)
-
-un accordo commerciale preferenziale ai sensi dell’articolo XXIV dell’Accordo generale sulle tariffe doganali e sul commercio8 (GATT) sia in vigore
-tra i paesi coinvolti nell’acquisizione del carattere originario e il paese di
-destinazione;
-
-b)
-
-i materiali e i prodotti abbiano acquisito il carattere originario mediante
-l’applicazione di norme di origine identiche a quelle previste dal presente
-protocollo;
-e
-
-c)
-
-siano stati pubblicati nella Gazzetta ufficiale dell’Unione europea (serie C) e
-in Svizzera, secondo le procedure di questo paese, avvisi da cui risulti che
-sussistono i requisiti necessari per l’applicazione del cumulo.
-
-Il cumulo di cui al presente articolo si applica dalla data indicata nell’avviso pubblicato nella Gazzetta ufficiale dell’Unione europea (serie C).
-La Svizzera fornisce alla Comunità, per il tramite della Commissione delle Comunità europee, informazioni dettagliate sugli accordi, comprese le date di entrata in
-
-7
-8
-
-Algeria, Cisgiordania e Striscia di Gaza, Egitto, Giordania, Israele, Libano, Marocco,
-Siria, Tunisia.
-RS 0.632.21
-
-7
+3
 
 0.632.401.3
 
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
-vigore, e sulle norme di origine corrispondenti, applicati agli altri paesi di cui ai
-paragrafi 1 e 2.
+Turchia8 o della Comunità, conformemente alle disposizioni del Protocollo relativo
+alle norme di origine allegato agli accordi tra la Svizzera e ciascuno di questi paesi, a
+condizione che tali materiali siano stati sottoposti ad altre operazioni, oltre a quelle
+previste dall’articolo 7. Non si richiede che questi materiali abbiano subito lavorazioni o trasformazioni sufficienti.
+2. Quando le lavorazioni o le trasformazioni effettuate all’interno della Svizzera non
+vanno oltre alle operazioni previste dall’articolo 7, il prodotto ottenuto è considerato
+originario della Svizzera soltanto quando il valore aggiunto apportato è superiore al
+valore dei materiali utilizzati originari di uno degli altri paesi di cui al paragrafo 1. In
+caso contrario, il prodotto ottenuto è considerato originario del paese che ha conferito il maggior valore ai materiali originari utilizzati in occasione della fabbricazione
+in Svizzera.
+3. I prodotti, originari di uno dei paesi elencati al paragrafo 1, che non sono sottoposti ad alcuna operazione in Svizzera, conservano la loro origine quando sono esportati in uno di questi paesi.
+4. Il cumulo di cui al presente articolo può essere applicato soltanto ai materiali e ai
+prodotti che hanno acquisito il carattere di prodotto originario con l’applicazione di
+norme di origine identiche a quelle previste dal presente Protocollo.
+La Svizzera fornirà alla Comunità, per il tramite della Commissione europea informazioni dettagliate sugli accordi e sulle norme di origine corrispondenti, applicati
+agli altri paesi elencati al paragrafo 1. La Commissione europea pubblicherà nella
+Gazzetta ufficiale delle Comunità europee (serie C) la data a partire dalla quale il
+cumulo previsto dal presente articolo può essere applicato dai paesi menzionati al
+paragrafo 1 che hanno rispettato le condizioni necessarie.
 Art. 5
 
 Prodotti interamente ottenuti
 
 1. Si considerano «interamente ottenuti» nella Comunità o in Svizzera:
+
+8
+
+4
+
 a)
 
 i prodotti minerari estratti dal loro suolo o dal loro fondo marino;
@@ -554,7 +264,7 @@ i prodotti della caccia o della pesca ivi praticate;
 f)
 
 i prodotti della pesca marittima e altri prodotti estratti dal mare, al di fuori
-delle acque territoriali della Comunità o della Svizzera, dalle loro navi;
+delle acque territoriali della Comunità o della Svizzera, con le loro navi;
 
 g)
 
@@ -563,7 +273,15 @@ dai prodotti di cui alla lettera f);
 
 h)
 
-gli articoli usati, a condizione che siano ivi raccolti e possano servire soltanto al recupero delle materie prime, compresi gli pneumatici usati che possono servire solo per la rigenerazione o essere utilizzati come cascami;
+gli articoli usati, a condizione che siano ivi raccolti e possano servire soltanto al recupero delle materie prime, compresi i pneumatici usati che possono
+servire solo per la rigenerazione o essere utilizzati come cascami;
+
+Il cumulo previsto in questo articolo non si applica ai materiali originari della Turchia
+riportati nell’elenco dell’all. V.
+
+0.632.401.3
+
+Prot. n. 3
 
 i)
 
@@ -571,16 +289,15 @@ gli scarti e i residui provenienti da operazioni manifatturiere ivi effettuate;
 
 j)
 
-i prodotti estratti dal suolo o dal sottosuolo marino al di fuori delle loro
-acque territoriali, purché abbiano diritti esclusivi per lo sfruttamento di detto
-suolo o sottosuolo;
+i prodotti estratti dal suolo o dal sottosuolo marino al di fuori delle loro acque territoriali, purché la Comunità o la Svizzera abbiano diritti esclusivi per
+lo sfruttamento di detto suolo o sottosuolo;
 
 k)
 
-le merci ivi ottenute esclusivamente a partire dai prodotti di cui alle lettere
-da a) a j).
+le merci ivi ottenute esclusivamente a partire dai prodotti di cui alle lettere a)–j).
 
-2. Le espressioni «le loro navi» e «le loro navi officina» di cui al paragrafo 1, lettere f) e g), si applicano soltanto nei confronti delle navi e delle navi officina:
+2. Le espressioni «le loro navi» e «le loro navi officina» di cui al paragrafo 1,
+lettere f) e g), si applicano soltanto nei confronti delle navi e delle navi officina:
 a)
 
 che sono immatricolate o registrate in uno Stato membro della Comunità o in
@@ -596,49 +313,50 @@ che appartengono, in misura non inferiore al 50 %, a cittadini di Stati membri d
 situata in uno di tali Stati, di cui il dirigente o i dirigenti, il presidente del
 consiglio di amministrazione o di vigilanza e la maggioranza dei membri di
 tali consigli sono cittadini di Stati membri della Comunità o della Svizzera e
-di cui, inoltre, per quanto riguarda le società di persone o le società a responsabilità limitata, almeno metà del capitale appartiene a tali Stati o a enti pubblici o cittadini di detti Stati;
+di cui, inoltre, per quanto riguarda la società di persone o le società a responsabilità limitata, almeno metà del capitale appartiene a tali Stati o a enti pubblici o cittadini di detti Stati;
 
 d)
 
 il cui comandante e i cui ufficiali sono tutti cittadini di Stati membri della
 Comunità o della Svizzera;
-e
-
-8
-
-0.632.401.3
-
-Prot. n. 3
 
 e)
 
+e il cui equipaggio è composto, almeno per il 75 %, di cittadini di Stati
+membri della Comunità o della Svizzera.
+
 Art. 6
 
-il cui equipaggio è composto, almeno per il 75 %, da cittadini di Stati membri della Comunità o della Svizzera.
 Prodotti sufficientemente lavorati o trasformati
 
 1. Ai fini dell’articolo 2, i prodotti che non sono interamente ottenuti si considerano
-sufficientemente lavorati o trasformati, quando sono soddisfatte le condizioni stabilite nell’elenco dell’allegato II.
+sufficientemente lavorati o trasformati quando sono soddisfatte le condizioni stabilite nell’elenco dell’allegato II.
 Dette condizioni stabiliscono, per tutti i prodotti contemplati dall’accordo, la lavorazione o la trasformazione cui devono essere sottoposti i materiali non originari
-impiegati nella fabbricazione e si applicano solo a detti materiali. Ne consegue
+impiegati nella fabbricazione, e si applicano solo a detti materiali. Ne consegue
 pertanto che, se un prodotto che ha acquisito il carattere originario perché soddisfa le
 condizioni indicate nell’elenco è impiegato nella fabbricazione di un altro prodotto,
-le condizioni applicabili al prodotto in cui esso è incorporato non gli si applicano e
+le condizioni applicabili al prodotto in cui esso è incorporato non gli si applicano, e
 non si tiene alcun conto dei materiali non originari eventualmente impiegati nella
 sua fabbricazione.
 2. In deroga al paragrafo 1, i materiali non originari che, in base alle condizioni
-indicate nell’elenco dell’allegato II, non sono utilizzati nella fabbricazione di un
-prodotto, possono essere ugualmente utilizzati, a condizione che:
+indicate nell’elenco, non dovrebbero essere utilizzati nella fabbricazione di un
+prodotto, possono essere ugualmente utilizzati a condizione che:
 a)
 
 il loro valore totale non superi il 10 % del prezzo franco fabbrica del prodotto;
 
+5
+
+0.632.401.3
 b)
 
-in virtù del presente paragrafo non si superi alcuna delle percentuali indicate
-nell’elenco relativo al valore massimo dei materiali non originari.
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
-Il presente paragrafo non si applica ai prodotti contemplati dai capitoli da 50 a 63 del
+l’applicazione del presente paragrafo non comporti il superamento di una
+qualsiasi delle percentuali indicate nell’elenco relative al valore massimo dei
+materiali non originari.
+
+Il presente paragrafo non si applica ai prodotti contemplati dai capitoli 50–63 del
 sistema armonizzato.
 3. I paragrafi 1 e 2 si applicano fatte salve le disposizioni dell’articolo 7.
 Art. 7
@@ -658,7 +376,7 @@ la scomposizione e composizione di confezioni;
 
 c)
 
-il lavaggio, la pulitura; la rimozione di polvere, ossido, olio, pittura o altri
+il lavaggio, la pulitura, la rimozione di polvere, ossido, olio, pittura o altri
 rivestimenti;
 
 d)
@@ -667,7 +385,7 @@ la stiratura o la pressatura di prodotti tessili;
 
 e)
 
-le semplici operazioni di pittura e lucidatura;
+semplici operazioni di pittura e lucidatura;
 
 f)
 
@@ -676,13 +394,7 @@ cereali e riso;
 
 g)
 
-le operazioni per colorare lo zucchero o formare zollette di zucchero;
-
-9
-
-0.632.401.3
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+operazioni per colorare lo zucchero o formare zollette di zucchero;
 
 h)
 
@@ -694,18 +406,18 @@ l’affilatura, la semplice macinatura o il semplice taglio;
 
 j)
 
-il vaglio, la cernita, la selezione, la classificazione, la gradazione, l’assortimento (ivi compresa la costituzione di assortimenti di articoli);
+il vaglio, la cernita, la selezione, la classificazione, la gradazione,
+l’assortimento (ivi compresa la costituzione di assortimenti di articoli);
 
 k)
 
 le semplici operazioni di inserimento in bottiglie, lattine, boccette, borse,
-casse o scatole, o di fissaggio a supporti di cartone o a tavolette e ogni altra
+casse o scatole, o di fissaggio a supporti di cartone o tavolette e ogni altra
 semplice operazione di imballaggio;
 
 l)
 
-l’apposizione o la stampa di marchi, etichette, loghi o altri segni distintivi
-analoghi sui prodotti o sui loro imballaggi;
+l’apposizione o la stampa di marchi, etichette, logo o altri segni distintivi analoghi sui prodotti o sui lori imballaggi;
 
 m) la semplice miscela di prodotti anche di specie diverse;
 n)
@@ -715,7 +427,7 @@ completo o lo smontaggio di prodotti in parti;
 
 o)
 
-il cumulo di due o più operazioni di cui alle lettere da a) a n);
+il cumulo di due o più operazioni di cui alle lettere a)–n);
 
 p)
 
@@ -723,6 +435,13 @@ la macellazione degli animali.
 
 2. Nel determinare se la lavorazione o trasformazione cui è stato sottoposto un
 determinato prodotto debba essere considerata insufficiente ai sensi del paragrafo 1,
+
+6
+
+0.632.401.3
+
+Prot. n. 3
+
 si tiene complessivamente conto di tutte le operazioni eseguite nella Comunità o in
 Svizzera su quel prodotto.
 Art. 8
@@ -730,7 +449,7 @@ Art. 8
 Unità da prendere in considerazione
 
 1. L’unità da prendere in considerazione per l’applicazione delle disposizioni del
-presente protocollo è lo specifico prodotto adottato come unità di base per determinare la classificazione secondo la nomenclatura del sistema armonizzato.
+presente Protocollo è lo specifico prodotto adottato come unità di base per determinare la classificazione secondo la nomenclatura del sistema armonizzato.
 Ne consegue che:
 a)
 
@@ -739,8 +458,8 @@ classificato, secondo il sistema armonizzato, in un’unica voce, l’intero com
 
 b)
 
-quando una spedizione consiste in un certo numero di prodotti fra loro identici, classificati nella medesima voce del sistema armonizzato, ogni prodotto
-va considerato singolarmente nell’applicare le disposizioni del presente protocollo.
+quando una spedizione consiste in un certo numero di prodotti fra loro identici, classificati nella medesima voce del sistema armonizzato, nell’applicare
+le disposizioni del presente Protocollo ogni prodotto va considerato singolarmente.
 
 2. Ogniqualvolta, conformemente alla regola generale 5 del sistema armonizzato, si
 considera che l’imballaggio formi un tutto unico con il prodotto ai fini della classificazione, detto imballaggio viene preso in considerazione anche per la determinazione dell’origine.
@@ -750,14 +469,8 @@ Accessori, pezzi di ricambio e utensili
 
 Gli accessori, i pezzi di ricambio e gli utensili che vengono consegnati con
 un’attrezzatura, una macchina, un apparecchio o un veicolo, che fanno parte del suo
-normale equipaggiamento e il cui prezzo è compreso nel prezzo di questi ultimi o
-10
-
-0.632.401.3
-
-Prot. n. 3
-
-che non sono fatturati separatamente, si considerano un tutto unico con l’attrezzatura, la macchina, l’apparecchio o il veicolo in questione.
+normale equipaggiamento e il cui prezzo è compreso nel suo o per i quali non viene
+emessa una fattura distinta si considerano un tutto unico con l’attrezzatura, la macchina, l’apparecchio o il veicolo in questione.
 Art. 10
 
 Assortimenti
@@ -785,7 +498,12 @@ c)
 
 macchine e utensili;
 
+7
+
+0.632.401.3
 d)
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
 merci che non entrano, né sono destinate a entrare, nella composizione finale
 dello stesso.
@@ -799,9 +517,9 @@ Principio della territorialità
 1. Le condizioni enunciate al titolo II relative all’acquisizione del carattere di prodotto originario devono essere rispettate senza interruzione nella Comunità o in
 Svizzera, fatto salvo il disposto dell’articolo 2, paragrafo 1, lettera c), degli articoli 3
 e 4 e del paragrafo 3 del presente articolo.
-2. Fatti salvi gli articoli 3 e 4, le merci originarie esportate dalla Comunità o dalla
-Svizzera verso un altro paese e successivamente reimportate nella Comunità o in
-Svizzera sono considerate non originarie, a meno che non si fornisca alle autorità
+2. Le merci originarie esportate dalla Comunità o dalla Svizzera verso un altro
+paese e successivamente reimportate nella Comunità o in Svizzera, fatti salvi gli
+articoli 3 e 4, sono considerate non originarie, a meno che si fornisca alle autorità
 doganali la prova soddisfacente:
 a)
 
@@ -809,88 +527,79 @@ che le merci reimportate sono le stesse merci che erano state esportate;
 
 b)
 
-che esse non sono state sottoposte ad alcuna operazione oltre a quelle necessarie per conservarle in buono stato durante la loro permanenza nel paese in
+che esse non sono state sottoposte ad alcuna operazione, oltre a quelle necessarie per conservarle in buono stato durante la loro permanenza nel paese in
 questione o nel corso dell’esportazione.
 
-e
-
 3. L’acquisizione del carattere di prodotto originario alle condizioni enunciate al
-titolo II non è condizionata da una lavorazione o trasformazione effettuata al di fuori
-della Comunità o della Svizzera sui materiali esportati dalla Comunità o dalla Svizzera e successivamente reimportati, purché:
-11
-
-0.632.401.3
+titolo II non deriva da una lavorazione o trasformazione effettuata al di fuori della
+Comunità o in Svizzera sui materiali esportati dalla Comunità o dalla Svizzera e
+successivamente reimportati, a condizione che:
 a)
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
 i suddetti materiali siano interamente ottenuti nella Comunità o in Svizzera o
-siano stati sottoposti a lavorazioni o trasformazioni che vanno oltre le operazioni di cui all’articolo 7 prima della loro esportazione;
-e
+siano stati sottoposti a una lavorazione o trasformazione che vanno oltre alle
+operazioni insufficienti enumerate all’articolo 7, prima della loro esportazione;
 
 b)
 
 si possa dimostrare alle autorità doganali che:
 i) le merci reimportate derivano dalla lavorazione o dalla trasformazione
-dei materiali esportati,
-e
+dei materiali esportati;
 ii) il valore aggiunto totale acquisito al di fuori della Comunità o della
-Svizzera non supera il 10 % del prezzo franco fabbrica del prodotto
-finale per il quale è addotto il carattere originario.
+Svizzera non supera il 10 % del prezzo franco fabbrica del prodotto finale per il quale è addotto il carattere originario.
 
 4. Per l’applicazione del paragrafo 3, le condizioni enumerate al titolo II concernenti l’acquisizione del carattere di prodotto originario non si applicano alle lavorazioni
 o trasformazioni effettuate al di fuori della Comunità o della Svizzera. Tuttavia, se
 all’elenco dell’allegato II si applica una norma che fissa il valore massimo di tutti i
 materiali non originari utilizzati per la determinazione del carattere originario del
-prodotto finale in questione, il valore totale dei materiali non originari utilizzati nel
-territorio della parte interessata e il valore aggiunto totale acquisito al di fuori della
-Comunità o della Svizzera con l’applicazione del presente articolo non superano la
+prodotto finale in questione, il valore totale dei materiali non originari utilizzati nella
+parte interessata e il valore aggiunto totale acquisito al di fuori della Comunità o
+della Svizzera con l’applicazione del presente articolo, non devono superare la
 percentuale indicata.
+8
+
+0.632.401.3
+
+Prot. n. 3
+
 5. Ai fini dell’applicazione dei paragrafi 3 e 4, per «valore aggiunto totale» si intendono tutti i costi accumulati al di fuori della Comunità o della Svizzera, compreso il
 valore dei materiali aggiunti.
 6. I paragrafi 3 e 4 non si applicano ai prodotti che non soddisfano le condizioni
 enunciate nell’elenco dell’allegato II e che si possono considerare sufficientemente
-lavorati o trasformati soltanto in applicazione della tolleranza generale di cui
-all’articolo 6, paragrafo 2.
-7. I paragrafi 3 e 4 non si applicano ai prodotti di cui ai capitoli da 50 a 63 del
-sistema armonizzato.
+lavorati o trasformati soltanto in applicazione della tolleranza generale dell’articolo
+6, paragrafo 2.
+7. I paragrafi 3 e 4 non si applicano ai prodotti di cui ai capitoli 50–63 del sistema
+armonizzato.
 8. Le lavorazioni o trasformazioni di cui al presente articolo effettuate al di fuori
 della Comunità o della Svizzera sono realizzate in regime di perfezionamento passivo o nell’ambito di un sistema analogo.
 Art. 13
 
 Trasporto diretto
 
-1. Il trattamento preferenziale previsto dall’accordo si applica unicamente ai prodotti che soddisfano i requisiti del presente protocollo trasportati tra la Comunità e la
-Svizzera direttamente o attraverso i territori degli altri paesi di cui agli articoli 3 e 4
-con cui si applica il cumulo. Tuttavia, il trasporto dei prodotti in una sola spedizione
-non frazionata può effettuarsi con attraversamento di altri territori, all’occorrenza
-con trasbordo o deposito temporaneo in tali territori, a condizione che i prodotti
-rimangano sotto la sorveglianza delle autorità doganali dello Stato di transito o di
-deposito e non vi subiscano altre operazioni a parte lo scarico e il ricarico o le operazioni destinate a garantirne la conservazione in buono stato.
-12
-
-0.632.401.3
-
-Prot. n. 3
-
+1. Il trattamento preferenziale previsto dall’accordo si applica unicamente ai prodotti
+che soddisfano i requisiti del presente Protocollo trasportati tra la Comunità e la
+Svizzera direttamente o attraverso i territori degli altri paesi di cui agli articoli 3 e 4.
+Tuttavia, il trasporto dei prodotti in una sola spedizione non frazionata può effettuarsi con attraversamento di altri territori, all’occorrenza con trasbordo o deposito
+temporaneo in tali territori, a condizione che i prodotti rimangano sotto la sorveglianza delle autorità doganali dello Stato di transito o di deposito e non vi subiscano
+altre operazioni a parte lo scarico e il ricarico o le operazioni destinate a garantirne
+la conservazione in buono stato.
 I prodotti originari possono essere trasportati mediante tubazioni attraverso territori
 diversi da quelli della Comunità o della Svizzera.
 2. La prova che sono state soddisfatte le condizioni di cui al paragrafo 1 viene
 fornita alle autorità doganali del paese importatore presentando:
 a)
 
-un titolo di trasporto unico per il passaggio dal paese esportatore attraverso il
-paese di transito; oppure
+un titolo di trasporto unico per il passaggio dal paese esportatore fino
+all’uscita dal paese di transito; oppure
 
 b)
 
 un certificato rilasciato dalle autorità doganali del paese di transito contenente:
-i) un’esatta descrizione dei prodotti,
+i) una descrizione esatta dei prodotti,
 ii) la data di scarico e ricarico dei prodotti e, se del caso, il nome delle navi
-o degli altri mezzi di trasporto utilizzati,
-e
-iii) la certificazione delle condizioni in cui è avvenuta la sosta dei prodotti
-nel paese di transito; oppure
+o degli altri mezzi di trasporto utilizzati, e
+iii) la certificazione delle condizioni in cui è avvenuta la sosta delle merci
+nel paese di transito; oppure,
 
 c)
 
@@ -901,12 +610,19 @@ Art. 14
 Esposizioni
 
 1. I prodotti originari spediti per un’esposizione in un paese diverso da quelli di cui
-agli articoli 3 e 4 con cui si applica il cumulo e venduti, dopo l’esposizione, per
-essere importati nella Comunità o in Svizzera beneficiano, all’importazione, delle
-disposizioni dell’accordo, purché sia fornita alle autorità doganali la prova soddisfacente che:
+agli articoli 3 e 4 e venduti, dopo l’esposizione, per essere importati nella Comunità
+
+9
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+o in Svizzera beneficiano, all’importazione, delle disposizioni dell’accordo, purché
+sia fornita alle autorità doganali la prova soddisfacente che:
 a)
 
-un esportatore ha spedito detti prodotti dalla Comunità o dalla Svizzera nel
+un esportatore ha inviato detti prodotti dalla Comunità o dalla Svizzera nel
 paese dell’esposizione e ve li ha esposti;
 
 b)
@@ -916,29 +632,21 @@ in Svizzera;
 
 c)
 
-i prodotti sono stati spediti nel corso dell’esposizione o subito dopo, nello
-stato in cui erano stati inviati all’esposizione;
+i prodotti sono stati consegnati nel corso dell’esposizione o subito dopo, nello stato in cui erano stati inviati all’esposizione;
 
 d)
 
 dal momento in cui sono stati inviati all’esposizione, i prodotti non sono stati
 utilizzati per scopi diversi dalla presentazione all’esposizione stessa.
 
-e
-
-2. Alle autorità doganali del paese d’importazione è presentata, secondo le normali
-procedure, una prova dell’origine rilasciata o compilata conformemente alle disposizioni del titolo V, con l’indicazione della denominazione e dell’indirizzo dell’esposizione. All’occorrenza, può essere richiesta un’ulteriore prova documentale delle
-condizioni in cui sono stati esposti i prodotti.
+2. Alle autorità doganali del paese d’importazione deve essere presentata, secondo
+le normali procedure, una prova dell’origine rilasciata o compilata conformemente
+alle disposizioni del titolo V, con indicazione della denominazione e dell’indirizzo
+dell’esposizione. All’occorrenza, può essere richiesta un’ulteriore prova documentale delle condizioni in cui sono stati esposti i prodotti.
 3. Il paragrafo 1 si applica a tutte le esposizioni, fiere o manifestazioni pubbliche
 analoghe di natura commerciale, industriale, agricola o artigianale, diverse da quelle
 organizzate a fini privati in negozi o locali commerciali per la vendita di prodotti
 stranieri, durante le quali i prodotti rimangono sotto il controllo della dogana.
-
-13
-
-0.632.401.3
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
 Titolo IV
 Restituzione o esenzione
@@ -949,43 +657,46 @@ Divieto di restituzione dei dazi doganali o di esenzione da tali dazi
 1. a)
 
 I materiali non originari utilizzati nella fabbricazione di prodotti originari
-della Comunità, della Svizzera o di uno degli altri paesi di cui agli articoli 3
-e 4, per i quali viene rilasciata o compilata una prova dell’origine conformemente alle disposizioni del titolo V, non sono soggetti, nella Comunità o
-in Svizzera, ad alcun tipo di restituzione dei dazi doganali o di esenzione da
-tali dazi.
+della Comunità, della Svizzera o di uno degli altri paesi previsti dagli articoli 3 e 4, per i quali viene rilasciata o compilata una prova dell’origine conformemente alle disposizioni del titolo V non sono soggetti, nella Comunità
+o in Svizzera, ad alcun tipo di restituzione dei dazi doganali o di esenzione
+da tali dazi.
 
 b)
 
-I prodotti di cui al capitolo 3 e alle voci 1604 e 1605 del sistema armonizzato originari della Comunità ai sensi dell’articolo 2, paragrafo 1, lettera c), per
-i quali viene rilasciata o compilata una prova dell’origine conformemente alle disposizioni del titolo V, non sono soggetti, nella Comunità, ad alcun tipo
-di restituzione dei dazi doganali o di esenzione da tali dazi.
+I prodotti di cui al capitolo 3 e alle voci 1604 e 1605 del sistema armonizzato originari della Comunità ai sensi del presente Protocollo come previsto
+nell’articolo 2, paragrafo 1, lettera c) per i quali viene rilasciata o compilata
+una prova dell’origine conformemente alle disposizioni del titolo V non sono
+soggetti, nella Comunità, ad alcun tipo di restituzione dei dazi doganali o di
+esenzione da tali dazi.
 
 2. Il divieto di cui al paragrafo 1 si applica a tutti gli accordi relativi a rimborsi,
-sgravi o mancati pagamenti, parziali o totali, di dazi doganali od oneri di effetto
+sgravi o mancati pagamenti, parziali o totali, di dazi doganali o tasse di effetto
 equivalente applicabili nella Comunità o in Svizzera ai materiali utilizzati nella
 fabbricazione e ai prodotti di cui al paragrafo 1, lettera b), qualora tali rimborsi,
-sgravi o mancati pagamenti si applichino, espressamente o di fatto, quando i prodotti
-ottenuti da detti materiali sono esportati, ma non quando sono destinati al consumo
-interno.
-3. L’esportatore di prodotti coperti da una prova dell’origine è pronto a presentare
-in qualsiasi momento, su richiesta dell’autorità doganale, tutti i documenti atti a
-comprovare che non è stata ottenuta alcuna restituzione per quanto riguarda i materiali non originari utilizzati nella fabbricazione dei prodotti in questione e che tutti i
-dazi doganali o gli oneri di effetto equivalente applicabili a tali materiali sono stati
-effettivamente pagati.
-4. Le disposizioni dei paragrafi da 1 a 3 si applicano anche agli imballaggi definiti a
-norma dell’articolo 8, paragrafo 2, agli accessori, ai pezzi di ricambio e agli utensili
-definiti a norma dell’articolo 9 e ai prodotti degli assortimenti definiti a norma
-dell’articolo 10, se tali articoli sono non originari.
-5. Le disposizioni dei paragrafi da 1 a 4 si applicano unicamente ai materiali dei tipi
-cui si applica l’accordo. Inoltre, esse non escludono l’applicazione di un sistema di
-rimborso all’esportazione per quanto riguarda i prodotti agricoli, applicabile
-all’esportazione conformemente alle disposizioni dell’accordo.
+sgravi o mancati pagamenti si applichino, di diritto o di fatto, quando i prodotti
 
-14
+10
 
 0.632.401.3
 
 Prot. n. 3
+
+ottenuti da detti materiali sono esportati, ma non quando sono destinati al consumo
+interno.
+3. L’esportatore di prodotti coperto da una prova dell’origine deve essere pronto a
+presentare in qualsiasi momento, su richiesta dell’autorità doganale, tutti i documenti
+atti a comprovare che non è stata ottenuta alcuna restituzione per quanto riguarda i
+materiali non originari utilizzati nella fabbricazione dei prodotti in questione e che
+tutti i dazi doganali o le tasse di effetto equivalente applicabili a tali materiali sono
+stati effettivamente pagati.
+4. Le disposizioni dei paragrafi 1–3 si applicano anche agli imballaggi definiti ai
+sensi dell’articolo 8, paragrafo 2, agli accessori, ai pezzi di ricambio e agli utensili
+definiti ai sensi dell’articolo 9, e degli assortimenti definiti ai sensi dell’articolo 10,
+se tali articoli sono non originari.
+5. Le disposizioni dei paragrafi 1–4 si applicano unicamente ai materiali dei tipi cui
+si applica l’accordo. Inoltre, esse non escludono l’applicazione di un sistema di
+rimborso all’esportazione per quanto riguarda i prodotti agricoli, applicabile
+all’esportazione conformemente alle disposizioni dell’accordo.
 
 Titolo V
 Prova dell’origine
@@ -995,405 +706,353 @@ Requisiti di carattere generale
 
 1. I prodotti originari della Comunità importati in Svizzera e i prodotti originari
 della Svizzera importati nella Comunità beneficiano delle disposizioni dell’accordo
-su presentazione di una delle seguenti prove dell’origine:
+su presentazione:
 a)
 
-di un certificato di circolazione delle merci EUR.1, il cui modello figura
-nell’allegato IIIa;
+di un certificato di circolazione EUR.1, il cui modello figura nell’allegato III; oppure
 
 b)
 
-di un certificato di circolazione delle merci EUR-MED, il cui modello figura
-nell’allegato IIIb;
+nei casi di cui all’articolo 21, paragrafo 1, di una dichiarazione, il cui testo è
+riportato nell’allegato IV, rilasciata dall’esportatore su una fattura, una bolletta di consegna o qualsiasi altro documento commerciale (in appresso denominata «dichiarazione su fattura») che descriva i prodotti in questione in
+maniera sufficientemente dettagliata da consentirne l’identificazione.
 
-c)
-
-nei casi di cui all’articolo 22, paragrafo 1, di una dichiarazione (di seguito
-«dichiarazione su fattura» o «dichiarazione su fattura EUR-MED»), rilasciata dall’esportatore su una fattura, una bolletta di consegna o qualsiasi altro
-documento commerciale che descriva i prodotti in questione in maniera sufficientemente dettagliata da consentirne l’identificazione; il testo delle
-dichiarazioni su fattura è riportato negli allegati IVa e IVb.
-
-2. In deroga al paragrafo 1, nei casi di cui all’articolo 27 i prodotti originari ai sensi
-del presente protocollo beneficiano delle disposizioni dell’accordo senza che sia
-necessario presentare alcuna delle prove dell’origine di cui al paragrafo 1.
+2. In deroga al paragrafo 1, nei casi di cui all’articolo 26 i prodotti originari ai sensi
+del presente Protocollo beneficiano delle disposizioni dell’accordo senza che sia
+necessario presentare alcuno dei documenti di cui sopra.
 Art. 17
 
-Procedura di rilascio dei certificati di circolazione delle merci EUR.1
-o EUR-MED
+Procedura di rilascio dei certificati di circolazione EUR.1
 
-1. Il certificato di circolazione delle merci EUR.1 o EUR-MED viene rilasciato
-dalle autorità doganali del paese esportatore su richiesta scritta compilata
-dall’esportatore o, sotto la responsabilità di quest’ultimo, dal suo rappresentante
-autorizzato.
-2. A tale scopo, l’esportatore o il suo rappresentante autorizzato compila il certificato di circolazione delle merci EUR.1 o EUR-MED e il formulario di domanda, i cui
-modelli figurano negli allegati IIIa e IIIb. Detti formulari sono compilati in una delle
-lingue in cui è redatto l’accordo e conformemente alle disposizioni di diritto interno
-del paese d’esportazione. Se i formulari vengono compilati a mano, sono scritti con
-inchiostro e in stampatello. La descrizione dei prodotti è redatta senza spaziature.
-Qualora lo spazio della casella non sia completamente utilizzato, si traccia una linea
-orizzontale sotto l’ultima riga e si sbarra la parte non riempita.
-3. L’esportatore che richiede il rilascio di un certificato di circolazione delle merci
-EUR.1 o EUR-MED è pronto a presentare in qualsiasi momento, su richiesta delle
-autorità doganali del paese di esportazione in cui viene rilasciato il certificato di
-circolazione delle merci EUR.1 o EUR-MED, tutti i documenti atti a comprovare il
-carattere originario dei prodotti in questione e l’adempimento degli altri obblighi di
-cui al presente protocollo.
-4. Fatto salvo il paragrafo 5, le autorità doganali di uno Stato membro della Comunità o della Svizzera rilasciano un certificato di circolazione delle merci EUR.1:
-15
+1. Il certificato di circolazione EUR.1 viene rilasciato dalle autorità doganali del
+paese esportatore su richiesta scritta compilata dall’esportatore o, sotto la responsabilità di quest’ultimo, dal suo rappresentante autorizzato.
+2. A tale scopo, l’esportatore o il suo rappresentante autorizzato compila il formulario del certificato di circolazione EUR.1 e il formulario di domanda, i cui modelli
+figurano all’allegato III. Detti formulari sono compilati in una delle lingue in cui è
+11
 
 0.632.401.3
 
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
-–
+redatto l’accordo e conformemente alle disposizioni di diritto interno del paese
+d’esportazione. Se vengono compilati a mano, devono essere scritti con inchiostro e
+in stampatello. La descrizione dei prodotti dev’essere redatta senza spaziature.
+Qualora lo spazio della casella non sia completamente utilizzato, si deve tracciare
+una linea orizzontale sotto l’ultima riga e si deve sbarrare la parte non riempita.
+3. L’esportatore che richiede il rilascio di un certificato di circolazione EUR.1 deve
+essere pronto a presentare in qualsiasi momento, su richiesta delle autorità doganali
+del paese di esportazione in cui viene rilasciato il certificato di circolazione EUR.1,
+tutti i documenti atti a comprovare il carattere originario dei prodotti in questione e
+l’adempimento degli altri obblighi di cui al presente Protocollo.
+4. Il certificato di circolazione EUR.1 è rilasciato dalle autorità doganali di uno
+Stato membro della Comunità europea o della Svizzera se i prodotti in questione
+possono essere considerati prodotti originari della Comunità, della Svizzera o di uno
+degli altri paesi di cui agli articoli 3 e 4 e soddisfano gli altri requisiti del presente
+Protocollo.
+5. Le autorità doganali che rilasciano il certificato prendono tutte le misure necessarie per verificare il carattere originario dei prodotti e l’osservanza degli altri requisiti
+di cui al presente Protocollo. A tale scopo esse hanno facoltà di richiedere qualsiasi
+documento giustificativo e di procedere a qualsiasi verifica dei conti dell’esportatore
+o ad ogni altro controllo che ritengano utile. Le autorità doganali che rilasciano il
+certificato devono inoltre accertarsi che i formulari di cui al paragrafo 2 siano debitamente compilati. Esse verificano in particolare che la parte riservata alla descrizione dei prodotti sia stata compilata in modo da rendere impossibile qualsiasi aggiunta
+fraudolenta.
+6. La data di rilascio del certificato di circolazione delle merci EUR.1 dev’essere
+indicata nella casella 11 del certificato.
+7. Il certificato di circolazione delle merci EUR.1 è rilasciato dalle autorità doganali
+e tenuto a disposizione dell’esportatore dal momento in cui l’esportazione ha effettivamente luogo o è assicurata.
+Art. 18
 
-se i prodotti in questione possono essere considerati prodotti originari della
-Comunità o della Svizzera o di uno degli altri paesi di cui all’articolo 3,
-paragrafo 1, e all’articolo 4, paragrafo 1, con cui si applica il cumulo, senza
-applicazione del cumulo con i materiali originari di uno dei paesi di cui
-all’articolo 3, paragrafo 2, e all’articolo 4, paragrafo 2, e soddisfano gli altri
-requisiti del presente protocollo;
+Rilascio a posteriori del certificato di circolazione EUR.1
 
-–
+1. In deroga all’articolo 17, paragrafo 7, il certificato di circolazione EUR.1 può
+essere rilasciato, in via eccezionale, dopo l’esportazione dei prodotti cui si riferisce se:
+a)
 
-se i prodotti in questione possono essere considerati prodotti originari di uno
-dei paesi di cui all’articolo 3, paragrafo 2, e all’articolo 4, paragrafo 2, con
-cui si applica il cumulo, senza applicazione del cumulo con i materiali originari di uno dei paesi di cui agli articoli 3 e 4, e soddisfano gli altri requisiti
-del presente protocollo, purché nel paese di origine sia stato rilasciato un certificato EUR-MED o una dichiarazione su fattura EUR-MED.
+non è stato rilasciato al momento dell’esportazione a causa di errori, omissioni involontarie o circostanze particolari; oppure se
 
-5. Il certificato di circolazione delle merci EUR-MED è rilasciato dalle autorità
-doganali di uno Stato membro della Comunità o della Svizzera, se i prodotti in
-questione possono essere considerati prodotti originari della Comunità, della Svizzera o di uno degli altri paesi di cui agli articoli 3 e 4 con i quali si applica il cumulo,
-se soddisfano gli altri requisiti del presente protocollo e se:
-–
+b)
 
-il cumulo è stato applicato con materiali originari di uno dei paesi di cui
-all’articolo 3, paragrafo 2, e all’articolo 4, paragrafo 2; oppure
+viene fornita alle autorità doganali la prova soddisfacente che un certificato
+di circolazione EUR.1 è stato rilasciato ma non è stato accettato
+all’importazione per motivi tecnici.
 
-–
+2. Ai fini dell’applicazione del paragrafo 1, l’esportatore deve indicare nella sua
+domanda il luogo e la data di spedizione dei prodotti cui si riferisce il certificato di
+circolazione EUR.1, nonché i motivi della sua richiesta.
 
-i prodotti possono essere utilizzati come materiali nell’ambito del cumulo
-per la fabbricazione di prodotti da esportare in uno dei paesi di cui
-all’articolo 3, paragrafo 2, e all’articolo 4, paragrafo 2; oppure
+12
 
-–
+0.632.401.3
 
-i prodotti possono essere riesportati dal paese di destinazione in uno dei
-paesi di cui all’articolo 3, paragrafo 2, e all’articolo 4, paragrafo 2.
+Prot. n. 3
 
-6. Nella casella 7 dei certificati di circolazione delle merci EUR-MED figura una
-delle seguenti dichiarazioni in inglese:
-–
+3. Le autorità doganali possono rilasciare a posteriori un certificato EUR.1 solo
+dopo aver verificato che le indicazioni contenute nella domanda dell’esportatore
+sono conformi a quelle della pratica corrispondente.
+4.9 I certificati di circolazione EUR.1 rilasciati a posteriori devono recare una delle
+seguenti diciture:
+ES
+CS
+DA
+DE
+ET
+EL
+EN
+FR
+IT
+LV
+LT
+HU
+MT
+NL
+PL
+PT
+SL
+SH
+FI
+SV
 
-se il carattere originario è stato ottenuto applicando il cumulo con materiali
-originari di uno o più paesi di cui agli articoli 3 e 4:
+«EXPEDIDO A POSTERIORI»
+«VYSTAVENO DODATEČNĔ»
+«UDSTEDT EFTERFØLGENDE»
+«NACHTRÄGLICH AUSGESTELLT»
+«TAGANTJÄRELE VÄLJA ANTUD»
+«ΕΚΔΟΘΕΝ ΕΚ ΤΩΝ ΥΣΤΕΡΩΝ»
+«ISSUED RETROSPECTIVELY»
+«DÉLIVRÉ A POSTERIORI»
+«RILASCIATO A POSTERIORI»
+«IZSNIEGTS RETROSPEKTĪVI»
+«RETROSPEKTYVUSIS IŠDAVIMAS»
+«KIADVA VISSZAMENŐLEGES HATÁLLYAL»
+«MAĦRUĠ RETROSPETTIVAMENT»
+«AFGEGEVEN A POSTERIORI»
+«WYSTAWIONE RETROSPEKTYWNIE»
+«EMITIDO A POSTERIORI»
+«IZDANO NAKNADNO»
+«VYSTAVENÉ DODATOČNE»
+«ANNETTU JÄLKIKÄTEEN»
+«UTFÄRDAT I EFTERHAND»›
 
-–
+5. Le diciture di cui al paragrafo 4 devono figurare nella casella «Osservazioni» del
+certificato EUR.1.
+Art. 19
 
-se il carattere originario è stato ottenuto senza applicare il cumulo con materiali originari di uno o più paesi di cui agli articoli 3 e 4:
+Rilascio di duplicati del certificato di circolazione EUR.1
 
-«CUMULATION APPLIED WITH … (nome del paese/dei paesi)»;
+1. In caso di furto, perdita o distruzione di un certificato EUR.1, l’esportatore può
+richiedere alle autorità doganali che l’hanno rilasciato un duplicato, compilato sulla
+base dei documenti d’esportazione in loro possesso
+2.10 Il duplicato così rilasciato deve recare una delle seguenti diciture:
+ES
+CS
+DA
+9
+10
 
-«NO CUMULATION APPLIED».
-7. Le autorità doganali che rilasciano i certificati di circolazione delle merci EUR.1
-o EUR-MED prendono tutte le misure necessarie per verificare il carattere originario
-dei prodotti e l’osservanza degli altri requisiti di cui al presente protocollo. A tal
-fine, esse hanno la facoltà di richiedere qualsiasi prova e di procedere a qualsiasi
-controllo dei conti dell’esportatore nonché a tutte le altre verifiche che ritengano
-opportune. Le autorità doganali che rilasciano il certificato si accertano inoltre che i
-formulari di cui al paragrafo 2 siano debitamente compilati. Esse verificano in
-particolare che la parte riservata alla descrizione dei prodotti sia stata compilata in
-modo da rendere impossibile qualsiasi aggiunta fraudolenta.
-8. La data di rilascio del certificato di circolazione delle merci EUR.1 o EUR-MED
-è indicata nella casella 11 del certificato.
+«DUPLICADO»
+«DUPLIKÁT»
+«DUPLIKAT»
+Nuovo testo giusta l'art. 1 n. 2 della Dec. n. 2/2005 del Comitato misto Svizzera – CE
+del 17 mar. 2005 (RS 0.632.401.32).
+Nuovo testo giusta l'art. 1 n. 3 della Dec. n. 2/2005 del Comitato misto Svizzera – CE
+del 17 mar. 2005 (RS 0.632.401.32).
+
+13
+
+0.632.401.3
+
+DE
+ET
+EL
+EN
+FR
+IT
+LV
+LT
+HU
+MT
+NL
+PL
+PT
+SL
+SK
+FI
+SV
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+«DUPLIKAT»
+«DUPLIKAAT»
+«ΑΝΤΙΓΡΑΦΟ»
+«DUPLICATE»
+«DUPLICATA»
+«DUPLICATO»
+«DUBLIKĀTS»
+«DUBLIKATAS»
+«MÁSODLAT»
+«DUPLIKAT»
+«DUPLICAAT»
+«DUPLIKAT»
+«SEGUNDA VIA»
+«DVOJNIK»
+«DUPLIKÁT»
+«KAKSOISKAPPALE»
+«DUPLIKAT»›
+
+3. Le diciture di cui al paragrafo 2 devono figurare nella casella «Osservazioni» del
+duplicato del certificato di circolazione EUR.1.
+4. Il duplicato, sul quale deve figurare la data di rilascio del certificato di circolazione EUR.1 originale, è valido a decorrere da tale data.
+Art. 20
+
+Rilascio dei certificati di circolazione EUR.1 sulla base di una prova
+dell’origine rilasciata o compilata in precedenza
+
+Se i prodotti originari sono posti sotto il controllo di un ufficio doganale nella Comunità o in Svizzera, si può sostituire l’originale della prova dell’origine con uno o
+più certificati EUR.1 al fine di inviare tutti i prodotti, o parte di essi, altrove nella
+Comunità o in Svizzera. I certificati di circolazione EUR.1 sostitutivi sono rilasciati
+dall’ufficio doganale sotto il cui controllo sono posti i prodotti.
+Art. 20bis
+
+Contabilità separata
+
+1. Se la detenzione di scorte separate di materiali originari e non originari identici e
+intercambiabili comporta costi notevoli o difficoltà pratiche, su richiesta scritta degli
+interessati, le autorità doganali possono autorizzare per la gestione di tali scorte l’uso
+della cosiddetta «separazione contabile».
+2. Questo metodo deve poter garantire che, su un determinato periodo di riferimento, il numero di prodotti ottenuti che possono essere considerati «originari» coincida
+con il numero che si sarebbe ottenuto se vi fosse stata una divisione fisica delle
+scorte.
+3. Le autorità doganali possono concedere tale autorizzazione alle condizioni che
+esse considerano appropriate.
+14
+
+0.632.401.3
+
+Prot. n. 3
+
+4. Il metodo è registrato e mantenuto conformemente ai principi contabili generalmente accettati applicabili nel paese in cui il prodotto è stato fabbricato.
+5. Il beneficiario di questa agevolazione può emettere prove dell’origine o farne
+richiesta, a seconda del caso, per la quantità di prodotti che possono essere considerati originari. Su richiesta delle autorità doganali, il beneficiario fornisce una dichiarazione relativa al modo in cui i quantitativi sono stati gestiti.
+6. Le autorità doganali controllano il modo in cui l’autorizzazione viene utilizzata e
+possono ritirarla in qualsiasi momento, qualora il beneficiario ne faccia un qualunque uso improprio o non rispetti qualunque altra condizione fissata nel presente
+Protocollo.
+Art. 21
+
+Condizioni per la compilazione di una dichiarazione su fattura
+
+1. La dichiarazione su fattura di cui all’articolo 16, paragrafo 1, lettera b), può
+essere compilata:
+a)
+
+da un esportatore autorizzato ai sensi dell’articolo 22, oppure
+
+b)
+
+da qualsiasi esportatore per qualsiasi spedizione consistente in uno o più colli contenenti prodotti originari il cui valore totale non superi i 6 000 euro.
+
+2. La dichiarazione su fattura può essere compilata se i prodotti in questione possono essere considerati prodotti originari della Comunità, della Svizzera o di uno degli
+altri paesi previsti dagli articoli 3 e 4 e soddisfano gli altri requisiti del presente
+Protocollo.
+3. L’esportatore che compila una dichiarazione su fattura dovrà essere pronto a
+presentare in qualsiasi momento, su richiesta dell’autorità doganale del paese
+d’esportazione, tutti i documenti atti a comprovare il carattere originario dei prodotti
+in questione e l’osservanza degli altri requisiti di cui al presente Protocollo.
+4. La dichiarazione su fattura dev’essere compilata dall’esportatore a macchina,
+stampigliando o stampando sulla fattura, sulla bolletta di consegna o su altro documento commerciale la dichiarazione il cui testo figura nell’allegato IV, utilizzando
+una delle versioni linguistiche stabilite in tale allegato e conformemente alle disposizioni di diritto interno del paese d’esportazione. Se compilata a mano, la dichiarazione deve essere scritta con inchiostro e in stampatello.
+5. Le dichiarazioni su fattura recano la firma manoscritta originale dell’esportatore.
+Un esportatore autorizzato ai sensi dell’articolo 22, tuttavia, non è tenuto a firmare
+tali dichiarazioni, purché egli consegni all’autorità doganale del paese d’esportazione un impegno scritto in cui accetta la piena responsabilità di qualsiasi dichiarazione su fattura che lo identifichi come se questa recasse effettivamente la sua firma
+manoscritta.
+6. La dichiarazione su fattura può essere compilata dall’esportatore al momento
+dell’esportazione dei prodotti cui si riferisce o successivamente, purché sia presentata nel paese d’importazione non più tardi di due anni dall’importazione dei prodotti
+cui si riferisce.
+
+15
+
+0.632.401.3
+Art. 22
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Esportatore autorizzato
+
+1. Le autorità doganali del paese d’esportazione possono autorizzare qualsiasi
+esportatore, qui di seguito denominato «esportatore autorizzato», che effettui frequenti esportazioni di prodotti ai sensi dell’accordo a compilare dichiarazioni su
+fattura indipendentemente dal valore dei prodotti in questione. L’esportatore che
+richiede tale autorizzazione deve offrire alle autorità doganali soddisfacenti garanzie
+per l’accertamento del carattere originario dei prodotti e per quanto riguarda
+l’osservanza degli altri requisiti del presente Protocollo.
+2. Le autorità doganali possono conferire lo status di esportatore autorizzato alle
+condizioni che esse considerano appropriate.
+3. Le autorità doganali attribuiscono all’esportatore autorizzato un numero di autorizzazione doganale da riportare sulla dichiarazione su fattura.
+4. Le autorità doganali controllano l’uso dell’autorizzazione da parte dell’esportatore autorizzato.
+5. Le autorità doganali possono ritirare l’autorizzazione in qualsiasi momento. Esse
+lo faranno se l’esportatore autorizzato non offre più le garanzie di cui al paragrafo 1,
+non soddisfa le condizioni di cui al paragrafo 2 o fa comunque un uso scorretto
+dell’autorizzazione.
+Art. 23
+
+Validità della prova dell’origine
+
+1. La prova dell’origine ha una validità di quattro mesi dalla data di rilascio nel
+paese di esportazione e dev’essere presentata entro tale termine alle autorità doganali
+del paese d’importazione.
+2. Le prove dell’origine presentate alle autorità doganali del paese d’importazione
+dopo la scadenza del termine di presentazione di cui al paragrafo 1 possono essere
+accettate, ai fini dell’applicazione del trattamento preferenziale, quando l’inosservanza del termine è dovuta a circostanze eccezionali.
+3. Negli altri casi di presentazione tardiva, le autorità doganali del paese d’importazione possono accettare le prove dell’origine se i prodotti sono stati presentati prima
+della scadenza di tale termine.
+Art. 24
+
+Presentazione della prova dell’origine
+
+Le prove dell’origine sono presentate alle autorità doganali del paese d’importazione
+conformemente alle procedure applicabili in tale paese. Dette autorità possono
+richiedere che la prova dell’origine sia tradotta e che la dichiarazione di importazione sia accompagnata da una dichiarazione dell’importatore secondo la quale i prodotti soddisfano le condizioni previste per l’applicazione dell’accordo.
+Art. 25
+
+Importazioni con spedizioni scaglionate
+
+Quando, su richiesta dell’importatore e alle condizioni stabilite dalle autorità doganali del paese d’importazione, vengono importati con spedizioni scaglionate prodotti
+smontati o non assemblati ai sensi della regola generale 2, lettera a) del sistema
 16
 
 0.632.401.3
 
 Prot. n. 3
 
-9. Il certificato di circolazione delle merci EUR.1 o EUR-MED è rilasciato dalle
-autorità doganali e tenuto a disposizione dell’esportatore dal momento in cui
-l’esportazione ha effettivamente luogo o è assicurata.
-Art. 18
-
-Rilascio a posteriori dei certificati di circolazione delle merci EUR.1
-o EUR-MED
-
-1. In deroga all’articolo 17, paragrafo 9, il certificato di circolazione delle merci
-EUR.1 o EUR-MED può essere rilasciato, in via eccezionale, dopo l’esportazione
-dei prodotti cui si riferisce se:
-a)
-
-non è stato rilasciato al momento dell’esportazione a causa di errori, omissioni involontarie o circostanze particolari;
-
-oppure se
-b)
-
-viene fornita alle autorità doganali la prova soddisfacente che un certificato
-di circolazione delle merci EUR.1 o EUR-MED è stato rilasciato, ma non è
-stato accettato all’importazione per motivi tecnici.
-
-2. Fatto salvo l’articolo 17, paragrafo 9, un certificato di circolazione delle merci
-EUR-MED può essere rilasciato dopo l’esportazione dei prodotti cui si riferisce e
-per i quali al momento dell’esportazione è stato rilasciato un certificato di circolazione delle merci EUR.1, purché si possa dimostrare alle autorità doganali che sono
-soddisfatti i requisiti di cui all’articolo 17, paragrafo 5.
-3. Ai fini dell’applicazione dei paragrafi 1 e 2, l’esportatore indica nella sua
-domanda il luogo e la data di spedizione dei prodotti cui si riferisce il certificato di
-circolazione delle merci EUR.1 o EUR-MED nonché i motivi della sua richiesta.
-4. Le autorità doganali possono rilasciare a posteriori un certificato di circolazione
-delle merci EUR.1 o EUR-MED solo dopo aver verificato che le indicazioni contenute nella domanda dell’esportatore sono conformi a quelle della pratica corrispondente.
-5. I certificati di circolazione delle merci EUR.1 o EUR-MED rilasciati a posteriori
-recano la seguente dicitura in inglese:
-«ISSUED RETROSPECTIVELY».
-I certificati di circolazione delle merci EUR-MED rilasciati a posteriori in applicazione del paragrafo 2 recano la seguente dicitura in inglese:
-«ISSUED RETROSPECTIVELY (Original EUR.1 no …) [data e luogo del rilascio]».
-6. Le diciture di cui al paragrafo 5 figurano nella casella 7 del certificato di circolazione delle merci EUR.1 o EUR-MED.
-Art. 19
-
-Rilascio di un duplicato del certificato di circolazione delle merci
-EUR.1 o EUR-MED
-
-1. In caso di furto, perdita o distruzione di un certificato di circolazione delle merci
-EUR.1 o EUR-MED, l’esportatore può richiedere alle autorità doganali che l’hanno
-
-17
-
-0.632.401.3
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-rilasciato un duplicato, compilato sulla base dei documenti d’esportazione in loro
-possesso.
-2. Il duplicato così rilasciato reca la seguente dicitura in inglese:
-«DUPLICATE».
-3. La dicitura di cui al paragrafo 2 figura nella casella 7 del duplicato del certificato
-di circolazione delle merci EUR.1 o EUR-MED.
-4. Il duplicato, sul quale figura la data di rilascio del certificato di circolazione delle
-merci EUR.1 o EUR-MED originale, è valido a decorrere da tale data.
-Art. 20
-
-Rilascio dei certificati di circolazione delle merci EUR.1 o
-EUR-MED sulla base di una prova dell’origine rilasciata o compilata
-in precedenza
-
-Se i prodotti originari sono posti sotto il controllo di un ufficio doganale nella
-Comunità o in Svizzera, si può sostituire l’originale della prova dell’origine con uno
-o più certificati di circolazione delle merci EUR.1 o EUR-MED, al fine di inviare
-tutti i prodotti, o parte di essi, altrove nella Comunità o in Svizzera. I certificati di
-circolazione delle merci EUR.1 o EUR-MED sostitutivi sono rilasciati dall’ufficio
-doganale sotto il cui controllo sono posti i prodotti.
-Art. 21
-
-Separazione contabile
-
-1. Se la detenzione di scorte separate di materiali originari e non originari identici e
-intercambiabili comporta costi notevoli o difficoltà pratiche, su richiesta scritta degli
-interessati le autorità doganali possono autorizzare per la gestione di tali scorte l’uso
-del cosiddetto metodo della «separazione contabile» (di seguito «il metodo»).
-2. Il metodo deve poter garantire che, su un determinato periodo di riferimento, il
-numero di prodotti ottenuti che possono essere considerati «originari» coincida con
-il numero che si sarebbe ottenuto se vi fosse stata una separazione fisica delle scorte.
-3. Le autorità doganali possono subordinare la concessione dell’autorizzazione di
-cui al paragrafo 1 alle condizioni che giudicano appropriate.
-4. Il metodo è applicato e l’applicazione è registrata conformemente ai principi
-contabili generali in vigore nel paese in cui il prodotto è stato fabbricato.
-5. Il beneficiario del metodo può emettere prove dell’origine o farne richiesta, a
-seconda del caso, per la quantità di prodotti che possono essere considerati originari.
-Su richiesta delle autorità doganali, il beneficiario fornisce una dichiarazione relativa
-al modo in cui i quantitativi sono stati gestiti.
-6. Le autorità doganali controllano il modo in cui l’autorizzazione viene utilizzata e
-possono ritirarla qualora il beneficiario ne faccia un qualunque uso improprio o non
-rispetti qualunque altra condizione fissata nel presente protocollo.
-
-18
-
-0.632.401.3
-
-Prot. n. 3
-
-Art. 22
-
-Condizioni per il rilascio di una dichiarazione su fattura o di una
-dichiarazione su fattura EUR-MED
-
-1. Le dichiarazioni su fattura e le dichiarazioni su fattura EUR-MED di cui
-all’articolo 16, paragrafo 1, lettera c), possono essere compilate:
-a)
-
-da un esportatore autorizzato ai sensi dell’articolo 23;
-oppure
-
-b)
-
-da qualsiasi esportatore per qualsiasi spedizione consistente in uno o più colli contenenti prodotti originari il cui valore totale non superi 6000 EUR.
-
-2. Fatto salvo il paragrafo 3, può essere rilasciata una dichiarazione su fattura nei
-seguenti casi:
-–
-
-se i prodotti in questione possono essere considerati prodotti originari della
-Comunità, della Svizzera, o di uno degli altri paesi di cui all’articolo 3,
-paragrafo 1, e all’articolo 4, paragrafo 1, con cui si applica il cumulo, senza
-applicazione del cumulo con i materiali originari di uno dei paesi di cui
-all’articolo 3, paragrafo 2, e all’articolo 4, paragrafo 2, e soddisfano gli altri
-requisiti del presente protocollo;
-
-–
-
-se i prodotti in questione possono essere considerati originari di uno dei paesi di cui all’articolo 3, paragrafo 2, e all’articolo 4, paragrafo 2, con cui si
-applica il cumulo, senza applicazione del cumulo con i materiali originari di
-uno dei paesi di cui agli articoli 3 e 4, e soddisfano gli altri requisiti del presente protocollo, purché nel paese di origine siano stati rilasciati un certificato EUR-MED o una dichiarazione su fattura EUR-MED.
-
-3. La dichiarazione su fattura EUR-MED può essere compilata se i prodotti in
-questione possono essere considerati prodotti originari della Comunità, della Svizzera o di uno degli altri paesi di cui agli articoli 3 e 4 con cui si applica il cumulo,
-soddisfano i requisiti del presente protocollo e:
-–
-
-il cumulo è stato applicato con materiali originari di uno dei paesi di cui
-all’articolo 3, paragrafo 2, e all’articolo 4, paragrafo 2; oppure
-
-–
-
-i prodotti possono essere utilizzati come materiali nell’ambito del cumulo
-per la fabbricazione di prodotti da esportare in uno dei paesi di cui
-all’articolo 3, paragrafo 2, e all’articolo 4, paragrafo 2; oppure
-
-–
-
-i prodotti possono essere riesportati dal paese di destinazione in uno dei
-paesi di cui all’articolo 3, paragrafo 2, e all’articolo 4, paragrafo 2.
-
-4. Le dichiarazioni su fattura EUR-MED contengono una delle seguenti dichiarazioni in inglese:
-–
-
-se il carattere originario è stato ottenuto applicando il cumulo con materiali
-originari di uno o più paesi di cui agli articoli 3 e 4:
-«CUMULATION APPLIED WITH … (nome del paese/dei paesi)»;
-
-–
-
-se il carattere originario è stato ottenuto senza applicare il cumulo con materiali originari di uno o più paesi di cui agli articoli 3 e 4:
-«NO CUMULATION APPLIED».
-19
-
-0.632.401.3
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-5. L’esportatore che compila una dichiarazione su fattura o una dichiarazione su
-fattura EUR-MED è pronto a presentare in qualsiasi momento, su richiesta
-dell’autorità doganale del paese d’esportazione, tutti i documenti atti a comprovare il
-carattere originario dei prodotti in questione e l’osservanza degli altri requisiti di cui
-al presente protocollo.
-6. La dichiarazione su fattura o la dichiarazione su fattura EUR-MED è compilata
-dall’esportatore a macchina, stampigliando o stampando sulla fattura, sulla bolletta
-di consegna o su altro documento commerciale la dichiarazione i cui testi figurano
-negli allegati IVa e IVb, utilizzando una delle versioni linguistiche stabilite in tali
-allegati e conformemente alle disposizioni di diritto interno del paese d’esportazione. Se compilata a mano, la dichiarazione è scritta con inchiostro e in stampatello.
-7. Le dichiarazioni su fattura e le dichiarazioni su fattura EUR-MED recano la firma
-manoscritta originale dell’esportatore. Un esportatore autorizzato ai sensi dell’articolo 23, tuttavia, non è tenuto a firmare tali dichiarazioni purché consegni all’autorità doganale del paese d’esportazione un impegno scritto in cui accetta la piena
-responsabilità di qualsiasi dichiarazione su fattura che lo identifichi come se questa
-recasse effettivamente la sua firma manoscritta.
-8. La dichiarazione su fattura o la dichiarazione su fattura EUR-MED può essere
-compilata dall’esportatore al momento dell’esportazione dei prodotti cui si riferisce
-o successivamente, purché sia presentata nel paese d’importazione entro due anni
-dall’importazione dei prodotti cui si riferisce.
-Art. 23
-
-Esportatore autorizzato
-
-1. Le autorità doganali del paese d’esportazione possono autorizzare qualsiasi
-esportatore (di seguito «esportatore autorizzato»), che effettui frequenti esportazioni
-di prodotti ai sensi dell’accordo, a compilare dichiarazioni su fattura o dichiarazioni
-su fattura EUR-MED indipendentemente dal valore dei prodotti in questione.
-L’esportatore che richiede tale autorizzazione offre alle autorità doganali soddisfacenti garanzie per l’accertamento del carattere originario dei prodotti e per quanto
-riguarda l’osservanza degli altri requisiti del presente protocollo.
-2. Le autorità doganali possono conferire lo status di esportatore autorizzato alle
-condizioni che considerano appropriate.
-3. Le autorità doganali attribuiscono all’esportatore autorizzato un numero di autorizzazione doganale da riportare sulla dichiarazione su fattura o sulla dichiarazione
-su fattura EUR-MED.
-4. Le autorità doganali controllano l’uso dell’autorizzazione da parte dell’esportatore autorizzato.
-5. Le autorità doganali possono ritirare l’autorizzazione in qualsiasi momento. Esse
-lo fanno se l’esportatore autorizzato non offre più le garanzie di cui al paragrafo 1,
-non soddisfa più le condizioni di cui al paragrafo 2 o fa comunque un uso scorretto
-dell’autorizzazione.
-
-20
-
-0.632.401.3
-
-Prot. n. 3
-
-Art. 24
-
-Validità della prova dell’origine
-
-1. La prova dell’origine ha una validità di quattro mesi dalla data di rilascio nel
-paese di esportazione ed è presentata entro tale termine alle autorità doganali del
-paese d’importazione.
-2. Le prove dell’origine presentate alle autorità doganali del paese d’importazione
-dopo la scadenza del termine di presentazione di cui al paragrafo 1 possono essere
-accettate, ai fini dell’applicazione del trattamento preferenziale, quando l’inosservanza del termine è dovuta a circostanze eccezionali.
-3. Negli altri casi di presentazione tardiva, le autorità doganali del paese d’importazione possono accettare le prove dell’origine se i prodotti sono stati presentati prima
-della scadenza di tale termine.
-Art. 25
-
-Presentazione della prova dell’origine
-
-Le prove dell’origine sono presentate alle autorità doganali del paese d’importazione
-conformemente alle procedure applicabili in tale paese. Dette autorità possono
-chiedere che la prova dell’origine sia tradotta e che la dichiarazione di importazione
-sia accompagnata da una dichiarazione dell’importatore secondo la quale i prodotti
-soddisfano le condizioni previste per l’applicazione dell’accordo.
-Art. 26
-
-Importazione con spedizioni scaglionate
-
-Quando, su richiesta dell’importatore e alle condizioni stabilite dalle autorità doganali del paese d’importazione, vengono importati con spedizioni scaglionate prodotti
-smontati o non assemblati ai sensi della regola generale 2, lettera a), del sistema
-armonizzato, di cui alle sezioni XVI e XVII o alle voci 7308 e 9406 del sistema
+armonizzato, di cui alle sezioni XVI e XVII o alle voci nn. 7308 e 9406 del sistema
 armonizzato, per tali prodotti viene presentata alle autorità doganali un’unica prova
 dell’origine al momento dell’importazione della prima spedizione parziale.
-Art. 27
+Art. 26
 
 Esonero dalla prova dell’origine
 
 1. Sono ammessi come prodotti originari, senza che occorra presentare una prova
 dell’origine, i prodotti oggetto di piccole spedizioni da privati a privati o contenuti
 nei bagagli personali dei viaggiatori, purché si tratti di importazioni prive di qualsiasi carattere commerciale e i prodotti siano stati dichiarati rispondenti ai requisiti del
-presente protocollo e laddove non sussistano dubbi circa la veridicità di tale dichiarazione. Nel caso di prodotti spediti per posta, detta dichiarazione può essere effettuata sulla dichiarazione in dogana CN22/CN23 o su un foglio ad essa allegato.
+presente Protocollo e laddove non sussistano dubbi circa la veridicità di tale dichiarazione. Nel caso di prodotti spediti per posta, detta dichiarazione può essere effettuata sulla dichiarazione in dogana CN22/CN23 o su un foglio ad essa allegato.
 2. Si considerano prive di qualsiasi carattere commerciale le importazioni che
 presentano un carattere occasionale e riguardano esclusivamente prodotti riservati
 all’uso personale dei destinatari, dei viaggiatori o dei loro familiari quando, per loro
 natura e quantità, consentano di escludere ogni fine commerciale.
-3. Inoltre, il valore complessivo dei prodotti non deve superare 500 EUR, se si tratta
-di piccole spedizioni, oppure 1200 EUR, se si tratta del contenuto dei bagagli personali dei viaggiatori.
-
-21
-
-0.632.401.3
-Art. 28
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+3. Inoltre, il valore complessivo dei prodotti non deve superare i 500 euro se si tratta
+di piccole spedizioni, oppure i 1 200 euro se si tratta del contenuto dei bagagli personali dei viaggiatori.
+Art. 27
 
 Documenti giustificativi
 
-I documenti di cui all’articolo 17, paragrafo 3, e all’articolo 22, paragrafo 5, utilizzati per dimostrare che i prodotti coperti da un certificato di circolazione delle merci
-EUR.1 o EUR-MED, da una dichiarazione su fattura o da una dichiarazione su
-fattura EUR-MED possono essere considerati prodotti originari della Comunità,
-della Svizzera o di uno degli altri paesi di cui agli articoli 3 e 4 e soddisfano gli altri
-requisiti del presente protocollo, possono consistere, tra l’altro, in:
+I documenti di cui all’articolo 17, paragrafo 3, e all’articolo 21, paragrafo 3, utilizzati per provare che i prodotti coperti da un certificato di circolazione EUR.1 o da una
+dichiarazione su fattura possono essere considerati prodotti originari della Comunità,
+della Svizzera o di uno degli altri paesi previsti dagli articoli 3 e 4 e soddisfano gli
+altri requisiti del presente Protocollo possono consistere, tra l’altro, in:
 a)
 
-una prova diretta dei processi eseguiti dall’esportatore o dal fornitore per
-ottenere le merci in questione, contenuta per esempio nella sua contabilità
-interna;
+una prova diretta dei processi svolti dall’esportatore o dal fornitore per ottenere le merci in questione, contenuta per esempio nella sua contabilità interna;
 
 b)
 
-documenti comprovanti il carattere originario dei materiali utilizzati, rilasciati o compilati nella Comunità o in Svizzera, dove tali documenti sono
-utilizzati conformemente al diritto interno;
+documenti comprovanti il carattere originario dei materiali utilizzati, rilasciati o compilati nella Comunità o in Svizzera, dove tali documenti sono utilizzati conformemente al diritto interno;
 
 c)
 
@@ -1404,277 +1063,254 @@ al diritto interno;
 
 d)
 
-certificati di circolazione delle merci EUR.1 o EUR-MED, dichiarazioni su
-fattura o dichiarazioni su fattura EUR-MED comprovanti il carattere originario dei materiali utilizzati, rilasciati o compilati nella Comunità o in Svizzera
-in conformità del presente protocollo, o in uno degli altri paesi di cui agli
-articoli 3 e 4, secondo norme di origine identiche alle norme del presente
-protocollo;
+certificati di circolazione EUR.1 o dichiarazioni su fattura comprovanti il
+carattere originario dei materiali utilizzati, rilasciati o compilati nella Comunità o in Svizzera in conformità del presente Protocollo, o in uno degli altri
+paesi di cui all’articolo 4, in conformità di norme di origine identiche alle
+norme del presente Protocollo;
 
 e)
 
-prove sufficienti relative alla lavorazione o alla trasformazione effettuata al
-di fuori della Comunità o della Svizzera in applicazione dell’articolo 12, da
-cui risulti che sono stati soddisfatti i requisiti di tale articolo.
-
-Art. 29
-
-Conservazione delle prove dell’origine e dei documenti giustificativi
-
-1. L’esportatore che richiede il rilascio di un certificato di circolazione delle merci
-EUR.1 o EUR-MED conserva per almeno tre anni i documenti di cui all’articolo 17,
-paragrafo 3.
-2. L’esportatore che compila una dichiarazione su fattura o una dichiarazione su
-fattura EUR-MED conserva per almeno tre anni una copia di tale dichiarazione su
-fattura e i documenti di cui all’articolo 22, paragrafo 5.
-3. Le autorità doganali del paese d’esportazione che rilasciano un certificato di
-circolazione delle merci EUR.1 o EUR-MED conservano per almeno tre anni il
-formulario di richiesta di cui all’articolo 17, paragrafo 2.
-4. Le autorità doganali del paese d’importazione conservano per almeno tre anni i
-certificati di circolazione delle merci EUR.1 e EUR-MED, le dichiarazioni su fattura
-e le dichiarazioni su fattura EUR-MED loro presentati.
-
-22
+adeguate prove relative alla lavorazione o alla trasformazione effettuate al di
+fuori dei territori della Comunità e della Svizzera in applicazione dell’arti17
 
 0.632.401.3
 
-Prot. n. 3
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
-Art. 30
+colo 12, che dimostrino che sono stati soddisfatti i requisiti previsti da tale
+articolo.
+Art. 28
+
+Conservazione delle prove dell’origine e dei documenti giustificativi
+
+1. L’esportatore che richiede il rilascio di un certificato di circolazione EUR.1 deve
+conservare per almeno tre anni i documenti di cui all’articolo 17, paragrafo 3.
+2. L’esportatore che compila una dichiarazione su fattura deve conservare per
+almeno tre anni una copia di tale dichiarazione su fattura e i documenti di cui
+all’articolo 21, paragrafo 3.
+3. Le autorità doganali del paese d’esportazione che rilasciano un certificato di
+circolazione EUR.1 devono conservare per almeno tre anni il formulario di richiesta
+di cui all’articolo 17, paragrafo 2.
+4. Le autorità doganali del paese d’importazione devono conservare per almeno tre
+anni i certificati di circolazione EUR.1 e le dichiarazioni su fattura loro presentati.
+Art. 29
 
 Discordanze ed errori formali
 
 1. La constatazione di lievi discordanze tra le diciture che figurano sulla prova
 dell’origine e quelle contenute nei documenti presentati all’ufficio doganale per
 l’espletamento delle formalità d’importazione dei prodotti non comporta di per sé
-l’invalidità della prova dell’origine, se viene regolarmente accertato che tale documento corrisponde ai prodotti presentati.
+l’invalidità della prova dell’origine se viene regolarmente accertato che tale documento corrisponde ai prodotti presentati.
 2. In caso di errori formali evidenti, come errori di battitura, sulla prova
-dell’origine, il documento non viene respinto, se detti errori non sono tali da destare
+dell’origine, il documento non viene respinto se detti errori non sono tali da destare
 dubbi sulla correttezza delle indicazioni in esso riportate.
-Art. 31
+Art. 30
 
 Importi espressi in euro
 
-1. Per l’applicazione delle disposizioni dell’articolo 22, paragrafo 1, lettera b), e
-dell’articolo 27, paragrafo 3, qualora i prodotti siano fatturati in una moneta diversa
-dall’euro, gli importi espressi nella moneta nazionale degli Stati membri della
-Comunità, della Svizzera o degli altri paesi di cui agli articoli 3 e 4, equivalenti a
-quelli espressi in euro, sono fissati annualmente da ciascuno dei paesi interessati.
-2. Una spedizione beneficia delle disposizioni dell’articolo 22, paragrafo 1, lettera b), o dell’articolo 27, paragrafo 3, in base alla valuta utilizzata nella fattura,
-secondo l’importo fissato dal paese in questione.
-3. Gli importi da utilizzare in una determinata moneta nazionale sono il controvalore in questa moneta nazionale degli importi espressi in euro al primo giorno
-lavorativo del mese di ottobre di ogni anno. Tali importi sono comunicati alla Commissione delle Comunità europee entro il 15 ottobre e si applicano a decorrere dal
-1° gennaio dell’anno successivo. La Commissione delle Comunità europee notifica
-gli importi a tutti i paesi interessati.
+1. Per l’applicazione delle disposizioni dell’articolo 21, paragrafo 1, lettera b) e
+dell’articolo 26, paragrafo 3, qualora i prodotti siano fatturati in una moneta diversa
+dall’euro, gli importi espressi nella moneta nazionale dei paesi di cui agli articoli 3
+e 4, equivalenti a quelli espressi in euro, sono fissati annualmente da ciascuno dei
+paesi interessati.
+2. Una spedizione beneficia delle disposizioni dell’articolo 21, paragrafo 1, lettera b) o dell’articolo 26, paragrafo 3 in base alla valuta utilizzata nella fattura, secondo l’importo fissato dal paese in questione.
+3. Gli importi da utilizzare in una determinata moneta nazionale sono il controvalore in questa moneta nazionale degli importi espressi in euro al primo giorno lavorativo del mese di ottobre. Tali importi sono comunicati alla Commissione europea
+entro il 15 ottobre e si applicano a decorrere dal 1° gennaio dell’anno successivo. La
+Commissione europea notifica gli importi a tutti i paesi interessati.
 4. Un paese può arrotondare per eccesso o per difetto l’importo risultante dalla
 conversione nella moneta nazionale di un importo espresso in euro. L’importo
 arrotondato non può differire di più del 5 % dal risultato della conversione. Un paese
-può lasciare invariato il controvalore nella moneta nazionale di un importo espresso
-in euro purché, all’atto dell’adeguamento annuale di cui al paragrafo 3, la conversione dell’importo, prima di qualsiasi arrotondamento, si traduca in un aumento inferiore al 15 % del controvalore in moneta nazionale. Il controvalore in moneta nazionale
-può restare invariato se la conversione dà luogo a una diminuzione del controvalore
-stesso.
-5. Gli importi espressi in euro vengono riveduti dal Comitato misto su richiesta
-della Comunità o della Svizzera. Nel procedere a detta revisione, il Comitato misto
-tiene conto dell’opportunità di preservare in termini reali gli effetti dei valori limite
-stabiliti. A tal fine, esso può decidere di modificare gli importi espressi in euro.
-
-23
-
-0.632.401.3
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Titolo VI
-Misure di cooperazione amministrativa
-Art. 32
-
-Assistenza reciproca
-
-1. Le autorità doganali degli Stati membri della Comunità e della Svizzera si forniscono a vicenda, tramite la Commissione delle Comunità europee, il modello
-dell’impronta dei timbri utilizzati nei loro uffici doganali per il rilascio dei certificati
-di circolazione delle merci EUR.1 ed EUR-MED e l’indirizzo delle autorità doganali
-competenti per il controllo di detti certificati, delle dichiarazioni su fattura e delle
-dichiarazioni su fattura EUR-MED.
-2. Al fine di garantire la corretta applicazione del presente protocollo, la Comunità e
-la Svizzera si prestano reciproca assistenza, mediante le amministrazioni doganali
-competenti, nel controllo dell’autenticità dei certificati di circolazione delle merci
-EUR.1 ed EUR-MED, delle dichiarazioni su fattura e delle dichiarazioni su fattura
-EUR-MED e della correttezza delle informazioni riportate in tali documenti.
-Art. 33
-
-Controllo delle prove dell’origine
-
-1. Il controllo a posteriori delle prove dell’origine è effettuato per sondaggio od
-ogniqualvolta le autorità doganali dello Stato di importazione abbiano ragionevole
-motivo di dubitare dell’autenticità dei documenti, del carattere originario dei prodotti in questione o dell’osservanza degli altri requisiti del presente protocollo.
-2. Ai fini dell’applicazione del paragrafo 1, le autorità doganali del paese
-d’importazione rispediscono alle autorità doganali del paese di esportazione il certificato di circolazione delle merci EUR.1 o EUR-MED e la fattura, se è stata presentata, la dichiarazione su fattura o la dichiarazione su fattura EUR-MED, ovvero una
-copia di questi documenti, indicando, se del caso, i motivi che giustificano una
-richiesta di controllo. A corredo della richiesta di controllo, sono inviati tutti i
-documenti e le informazioni ottenute che facciano sospettare la presenza di inesattezze nelle informazioni relative alla prova dell’origine.
-3. Il controllo viene effettuato dalle autorità doganali del paese di esportazione. A
-tal fine, esse hanno il diritto di richiedere qualsiasi prova e di procedere a qualsiasi
-controllo dei conti dell’esportatore nonché a tutte le altre verifiche che ritengano
-opportune.
-4. Qualora le autorità doganali del paese d’importazione decidano di sospendere la
-concessione del trattamento preferenziale ai prodotti in questione in attesa dei risultati del controllo, esse offrono all’importatore la possibilità di ritirare i prodotti,
-riservandosi di applicare le misure cautelari ritenute necessarie.
-5. I risultati del controllo sono comunicati al più presto alle autorità doganali che lo
-hanno richiesto. Essi indicano chiaramente se i documenti sono autentici, se i prodotti in questione possono essere considerati originari della Comunità, della Svizzera
-o di uno degli altri paesi di cui agli articoli 3 e 4 e se soddisfano gli altri requisiti del
-presente protocollo.
-
-24
+18
 
 0.632.401.3
 
 Prot. n. 3
 
+può lasciare invariato il controvalore nella moneta nazionale di un importo espresso
+in euro se, all’atto dell’adeguamento annuale di cui al paragrafo 3, la conversione
+dell’importo, prima di qualsiasi arrotondamento, non si traduca in un aumento
+inferiore al 15 % del controvalore in moneta nazionale. Il controvalore in moneta
+nazionale può restare invariato se la conversione dà luogo a una diminuzione del
+controvalore stesso.
+5. Gli importi espressi in euro vengono riveduti dal comitato misto su richiesta della
+Comunità o della Svizzera. Nel procedere a detta revisione, il comitato misto tiene
+conto dell’opportunità di preservare in termini reali gli effetti dei valori limite stabiliti. A tal fine, esso può decidere di modificare gli importi espressi in euro.
+
+Titolo VI
+Misure di cooperazione amministrativa
+Art. 31
+
+Assistenza reciproca
+
+1. Le autorità doganali degli Stati membri della Comunità europea e della Svizzera
+si comunicano a vicenda, tramite la Commissione europea, il facsimile dell’impronta
+dei timbri utilizzati nei loro uffici doganali per il rilascio dei certificati di circolazione EUR.1 e l’indirizzo delle autorità doganali competenti per il controllo di detti
+certificati e delle dichiarazioni su fattura.
+2. Al fine di garantire la corretta applicazione del presente Protocollo, la Comunità e
+la Svizzera si prestano reciproca assistenza, mediante le amministrazioni doganali
+competenti, nel controllo dell’autenticità dei certificati di circolazione EUR.1 o delle
+dichiarazioni su fattura e della correttezza delle informazioni riportate in tali documenti.
+Art. 32
+
+Controllo delle prove dell’origine
+
+1. Il controllo a posteriori delle prove dell’origine è effettuato per sondaggio o
+ogniqualvolta le autorità doganali dello Stato di importazione abbiano ragionevole
+motivo di dubitare dell’autenticità dei documenti, del carattere originario dei prodotti in questione o dell’osservanza degli altri requisiti del presente Protocollo.
+2. Ai fini dell’applicazione delle disposizioni del paragrafo 1, le autorità doganali
+del paese d’importazione rispediscono alle autorità doganali del paese di esportazione il certificato di circolazione EUR.1 e la fattura, se è stata presentata, la dichiarazione su fattura, ovvero una copia di questi documenti, indicando, se del caso, i
+motivi che giustificano un’inchiesta. A corredo della richiesta di controllo, devono
+essere inviati tutti i documenti e le informazioni ottenute che facciano sospettare la
+presenza di inesattezze nelle informazioni relative alla prova dell’origine.
+3. Il controllo viene effettuato dalle autorità doganali del paese di esportazione. A
+tal fine, esse hanno la facoltà di richiedere qualsiasi prova e di procedere a qualsiasi
+controllo dei conti dell’esportatore nonché a tutte le altre verifiche che ritengano
+opportune.
+
+19
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+4. Qualora le autorità doganali del paese d’importazione decidano di sospendere la
+concessione del trattamento preferenziale ai prodotti in questione in attesa dei risultati del controllo, esse offrono all’importatore la possibilità di ritirare i prodotti,
+riservandosi di applicare le misure cautelari ritenute necessarie.
+5. I risultati del controllo devono essere comunicati al più presto alle autorità doganali che lo hanno richiesto, indicando chiaramente se i documenti sono autentici, se i
+prodotti in questione possono essere considerati originari della Comunità, della
+Svizzera o di uno degli altri paesi di cui all’articolo 4, e se soddisfano gli altri requisiti del presente Protocollo.
 6. Qualora, in caso di ragionevole dubbio, non sia pervenuta alcuna risposta entro
 dieci mesi dalla data della richiesta di controllo o qualora la risposta non contenga
 informazioni sufficienti per determinare l’autenticità del documento in questione o
 l’effettiva origine dei prodotti, le autorità doganali che hanno richiesto il controllo li
 escludono dal trattamento preferenziale, salvo circostanze eccezionali.
-Art. 34
+Art. 33
 
 Composizione delle controversie
 
-Le controversie riguardanti le procedure di controllo di cui all’articolo 33, che non
+Le controversie riguardanti le procedure di controllo di cui all’articolo 32 che non
 sia possibile dirimere tra le autorità doganali che richiedono il controllo e le autorità
-doganali incaricate di effettuarlo, nonché i problemi di interpretazione del presente
-protocollo, vengono sottoposti al Comitato misto.
+doganali incaricate di effettuarlo e i problemi di interpretazione del presente Protocollo vengono sottoposti al Comitato misto.
 La composizione delle controversie tra l’importatore e le autorità doganali del paese
-d’importazione ha comunque luogo secondo la legislazione di tale paese.
-Art. 35
+d’importazione è comunque soggetta alla legislazione del suddetto paese.
+Art. 34
 
 Sanzioni
 
 Chiunque compili o faccia compilare un documento contenente dati non rispondenti
 a verità allo scopo di ottenere un trattamento preferenziale per i prodotti è assoggettato a sanzioni.
-Art. 36
+Art. 35
 
 Zone franche
 
 1. La Comunità e la Svizzera adottano tutte le misure necessarie per evitare che i
-prodotti scambiati accompagnati da una prova dell’origine, che sostano durante il
-trasporto in una zona franca situata nel loro territorio, siano oggetto di sostituzioni o
+prodotti scambiati sotto la scorta di una prova dell’origine che sostano durante il
+trasporto in una zona franca situata nel loro territorio siano oggetto di sostituzioni o
 di trasformazioni diverse dalle normali operazioni destinate ad evitarne il deterioramento.
-2. In deroga al paragrafo 1, qualora prodotti originari della Comunità o della Svizzera portati in una zona franca accompagnati da una prova dell’origine siano oggetto di
-lavorazioni o trasformazioni, le autorità competenti rilasciano, su richiesta
-dell’esportatore, un nuovo certificato di circolazione delle merci EUR.1 o EURMED, se la lavorazione o la trasformazione subita è conforme alle disposizioni del
-presente protocollo.
+2. In deroga alle disposizioni del paragrafo 1, qualora prodotti originari della Comunità o della Svizzera importati in una zona franca sotto la scorta di una prova
+dell’origine siano oggetto di lavorazioni o trasformazioni, le autorità competenti
+rilasciano, su richiesta dell’esportatore, un nuovo certificato EUR.1 se la lavorazione
+o la trasformazione subita è conforme alle disposizioni del presente Protocollo.
 
-Titolo VII
-Ceuta e Melilla
-Art. 37
-
-Applicazione del protocollo
-
-1. L’espressione «la Comunità» utilizzata nell’articolo 2 non comprende Ceuta e
-Melilla.
-2. I prodotti originari della Svizzera importati a Ceuta o a Melilla beneficiano sotto
-ogni aspetto del regime doganale applicato ai prodotti originari del territorio doganale della Comunità, ai sensi del protocollo 2 dell’atto di adesione del Regno di
-Spagna e della Repubblica portoghese alle Comunità europee. La Svizzera riconosce
-25
-
-0.632.401.3
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-alle importazioni dei prodotti contemplati dall’accordo e originari di Ceuta e Melilla
-lo stesso regime doganale riconosciuto ai prodotti importati provenienti dalla Comunità e originari della Comunità.
-3. Ai fini dell’applicazione del paragrafo 2 per quanto riguarda i prodotti originari
-di Ceuta e Melilla, il presente protocollo si applica mutatis mutandis, fatte salve le
-condizioni particolari di cui all’articolo 38.
-Art. 38
-
-Condizioni particolari
-
-1. Purché siano stati trasportati direttamente conformemente all’articolo 13, si
-considerano:
-1)
-
-prodotti originari di Ceuta e Melilla:
-a) i prodotti interamente ottenuti a Ceuta e Melilla;
-b) i prodotti ottenuti a Ceuta e Melilla nella cui produzione si utilizzano
-prodotti diversi da quelli di cui alla lettera a), a condizione che:
-i) tali prodotti siano stati oggetto di lavorazioni o trasformazioni sufficienti ai sensi dell’articolo 6,
-oppure
-ii) tali prodotti siano originari della Svizzera o della Comunità, purché siano stati oggetto di lavorazioni o trasformazioni che vanno
-oltre le operazioni di cui all’articolo 7;
-
-2)
-
-prodotti originari della Svizzera:
-a) i prodotti interamente ottenuti in Svizzera;
-b) i prodotti ottenuti in Svizzera nella cui fabbricazione si utilizzano prodotti diversi da quelli di cui alla lettera a), a condizione che:
-i) tali prodotti siano stati oggetto di lavorazioni o trasformazioni sufficienti ai sensi dell’articolo 6,
-oppure
-ii) tali prodotti siano originari di Ceuta e Melilla o della Comunità,
-purché siano stati oggetto di lavorazioni o trasformazioni che
-vanno oltre le operazioni di cui all’articolo 7.
-
-2. Ceuta e Melilla sono considerate un unico territorio.
-3. L’esportatore o il suo rappresentante autorizzato appone le diciture «Svizzera» e
-«Ceuta e Melilla» nella casella 2 dei certificati di circolazione delle merci EUR.1 o
-EUR-MED, sulle dichiarazioni su fattura o sulle dichiarazioni su fattura EUR-MED.
-Nel caso dei prodotti originari di Ceuta e Melilla, inoltre, tale indicazione va
-riportata nella casella 4 dei certificati di circolazione delle merci EUR.1 o EURMED, sulle dichiarazioni su fattura o sulle dichiarazioni su fattura EUR-MED.
-4. Le autorità doganali spagnole sono responsabili dell’applicazione del presente
-protocollo a Ceuta e Melilla.
-
-26
+20
 
 0.632.401.3
 
 Prot. n. 3
 
-Titolo VIII
-Disposizioni finali
-Art. 39
+Titolo VII
+Ceuta e Melilla
+Art. 36
 
-Modifiche del protocollo
+Applicazione del Protocollo
 
-Il Comitato misto può decidere di modificare le disposizioni del presente protocollo.
-Art. 40
+1. L’espressione «la Comunità» utilizzata nell’articolo 2 non comprende Ceuta e
+Melilla.
+2. I prodotti originari della Svizzera importati a Ceuta o a Melilla beneficiano sotto
+ogni aspetto del regime doganale applicato ai prodotti originari del territorio doganale della Comunità, ai sensi del Protocollo 2 dell’atto di adesione alle Comunità
+europee del Regno di Spagna e della Repubblica portoghese. La Svizzera riconosce
+alle importazioni dei prodotti contemplati dall’accordo e originari di Ceuta e Melilla
+lo stesso regime doganale riconosciuto ai prodotti importati provenienti dalla Comunità e originari della Comunità.
+3. Ai fini dell’applicazione del paragrafo 2 per quanto riguarda i prodotti originari
+di Ceuta e Melilla, il presente Protocollo si applica, mutatis mutandis, fatte salve le
+condizioni particolari di cui all’articolo 37.
+Art. 37
 
-Disposizioni transitorie per le merci in transito o in deposito
+Condizioni particolari
 
-Le disposizioni dell’accordo possono applicarsi alle merci rispondenti alle disposizioni del presente protocollo che, alla data dell’entrata in vigore del presente protocollo, si trovano in transito nel territorio della Comunità o della Svizzera oppure in
-regime di deposito provvisorio, di deposito doganale o di zona franca, a condizione
-che, entro un termine di quattro mesi a decorrere da tale data, vengano presentati alle
-autorità doganali dello Stato di importazione un certificato EUR.1 o EUR-MED,
-rilasciato a posteriori dalle autorità doganali dello Stato di esportazione, nonché i
-documenti dai quali risulta che le merci sono state trasportate direttamente ai sensi
-dell’articolo 13.
+1. Purché siano stati trasportati direttamente conformemente alle disposizioni
+dell’articolo 13, si considerano:
+1)
 
-27
+prodotti originari di Ceuta e Melilla::
+a) i prodotti interamente ottenuti a Ceuta e Melilla;
+b) i prodotti ottenuti a Ceuta e Melilla nella cui fabbricazione si utilizzano
+prodotti diversi da quelli di cui alla lettera a), a condizione:
+i) che tali prodotti siano stati oggetto di lavorazioni o trasformazioni
+sufficienti ai sensi dell’articolo 6, oppure
+ii) che tali prodotti siano originari della Svizzera o della Comunità ai
+sensi del presente Protocollo e che siano stati oggetto di lavorazioni o trasformazioni superiori alle lavorazioni o trasformazioni insufficienti di cui all’articolo 7;
+
+2)
+
+prodotti originari della Svizzera:
+a) i prodotti interamente ottenuti in Svizzera;
+b) i prodotti ottenuti in Svizzera nella cui fabbricazione si utilizzano prodotti diversi da quelli di cui alla lettera a), a condizione:
+i) che tali prodotti siano stati oggetto di lavorazioni o trasformazioni
+sufficienti ai sensi dell’articolo 6, oppure
+ii) che tali prodotti siano originari di Ceuta e Melilla o della Comunità ai sensi del presente Protocollo e che siano stati oggetto di lavorazioni o trasformazioni superiori alle lavorazioni o trasformazioni
+insufficienti di cui all’articolo 7.
+
+2. Ceuta e Melilla sono considerate un unico territorio.
+3. L’esportatore o il suo rappresentante autorizzato deve apporre le diciture «Svizzera» o «Ceuta e Melilla» nella casella 2 del certificato di circolazione EUR.1 o
+21
 
 0.632.401.3
 
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
-Allegato I
+sulla dichiarazione su fattura. Nel caso dei prodotti originari di Ceuta e Melilla,
+inoltre, tale indicazione va riportata nella casella 4 del certificato di circolazione
+EUR.1 o sulle dichiarazioni su fattura.
+4. Le autorità doganali spagnole sono responsabili dell’applicazione del presente
+Protocollo a Ceuta e Melilla.
+
+Titolo VIII
+Disposizioni finali
+Art. 38
+
+Modifiche del Protocollo
+
+Il comitato misto può decidere di modificare le disposizioni del presente Protocollo.
+
+22
+
+Prot. n. 3
+
+0.632.401.3
+Appendice I
 
 Note introduttive all’elenco dell’allegato II
+Note introduttive
 Nota 1
 L’elenco stabilisce, per tutti i prodotti, le condizioni richieste affinché si possa
-considerare che sono stati oggetto di lavorazioni o trasformazioni sufficienti ai sensi
-dell’articolo 6 del protocollo.
+considerare che detti prodotti sono stati oggetto di lavorazioni o trasformazioni
+sufficienti ai sensi dell’articolo 6.
 Nota 2
 2.1
 
 Le prime due colonne dell’elenco descrivono il prodotto ottenuto. La prima
 colonna indica la voce o il numero del capitolo del sistema armonizzato,
 mentre la seconda riporta la designazione delle merci usata in detto sistema
-per tale voce o capitolo. Ad ogni prodotto menzionato nelle prime due
-colonne corrisponde una regola nelle colonne 3 o 4. In alcuni casi, la voce
-che figura nella prima colonna è preceduta da «ex»; ciò significa che le
-regole delle colonne 3 o 4 si applicano soltanto alla parte di voce o di capitolo descritta nella colonna 2.
+per tale voce o capitolo. Ad ogni prodotto menzionato nelle prime due colonne corrisponde una regola nella colonna 3 (Capitoli 1–24 del Sistema
+Armonizzato) rispettivamente una regola nelle colonne 3 o 4 (Capitoli 25–97
+del Sistema Armonizzato). In alcuni casi, la voce che figura nella prima colonna è preceduta da «ex»; ciò significa che le regole delle colonne 3 o 4 si
+applicano soltanto alla parte di voce o di capitolo descritta nella colonna 2.
 
 2.2
 
 Quando nella colonna 1 compaiono più voci raggruppate insieme, o il numero di un capitolo, e di conseguenza la designazione dei prodotti nella colonna 2 è espressa in termini generali, le corrispondenti regole delle colonne 3
-o 4 si applicano a tutti i prodotti che nel sistema armonizzato sono classificati nelle voci del capitolo o in una delle voci raggruppate nella colonna 1.
+o 4 si applicano a tutti i prodotti che nel sistema armonizzato sono classificati nelle diverse voci del capitolo o in una delle voci raggruppate nella colonna 1.
 
 2.3
 
@@ -1685,44 +1321,40 @@ parte di voce cui si applicano le corrispondenti regole delle colonne 3 o 4.
 2.4
 
 Se a un prodotto menzionato nelle prime due colonne corrisponde una regola
-sia nella colonna 3, sia nella colonna 4, l’esportatore può scegliere di applicare la regola della colonna 3 o quella della colonna 4. Se nella colonna 4
-non è riportata alcuna norma d’origine, si deve applicare la regola della
-colonna 3.
+sia nella colonna 3, sia nella colonna 4, l’esportatore può scegliere, in alternativa, di applicare la regola della colonna 3 o quella della colonna 4. Se nella colonna 4 non è riportata alcuna regola d’origine, si deve applicare la regola della colonna 3.
 
 Nota 3
 3.1
 
-Le disposizioni dell’articolo 6 del protocollo, relative ai prodotti che hanno
+Le disposizioni dell’articolo 6 del Protocollo relative ai prodotti che hanno
 acquisito il carattere di prodotto originario utilizzati nella fabbricazione di
-altri prodotti, si applicano indipendentemente dal fatto che tale carattere sia
+altri prodotti si applicano indipendentemente dal fatto che tale carattere sia
 stato acquisito nello stabilimento industriale ove sono utilizzati tali prodotti
-o in un altro stabilimento in una delle parti contraenti.
-Esempio:
-un motore della voce 8407, per il quale la regola impone che il valore dei
-materiali non originari incorporati non deve superare il 40 % del prezzo
-franco fabbrica, è ottenuto da «sbozzi di forgia di altri acciai legati» della
-voce ex7224.
+o in un altro stabilimento nel paese beneficiario o in Svizzera.
 
-28
-
-Prot. n. 3
+23
 
 0.632.401.3
 
-Se la forgiatura è stata effettuata nella Comunità a partire da un lingotto non
-originario, il pezzo forgiato ha già ottenuto il carattere di prodotto originario
-conformemente alla regola dell’elenco per la voce ex7224. Pertanto esso si
-può considerare originario nel calcolo del valore del motore, indipendentemente dal fatto che sia stato ottenuto nello stesso stabilimento industriale o
-in un altro stabilimento nella Comunità. Nell’addizionare il valore dei materiali non originari utilizzati, quindi, non si tiene conto del valore del lingotto
-non originario.
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Ad esempio:
+Un motore della voce 8407, per il quale la regola d’origine impone che il
+valore dei materiali non originari incorporati non deve superare il 40 % del
+prezzo franco fabbrica, è ottenuto da «sbozzi di forgia di altri acciai legati»
+della voce ex 7224.
+Se la forgiatura è stata effettuata nel paese beneficiario o in Svizzera a partire da un lingotto non originario, il pezzo forgiato ha già ottenuto il carattere
+di prodotto originario conformemente alla regola dell’elenco per la voce ex 7224. Pertanto esso si può considerare originario nel calcolo del valore
+del motore, indipendentemente dal fatto che sia stato ottenuto nello stesso
+stabilimento industriale o in un altro stabilimento nel paese o repubblica beneficiari. Nell’addizionare il valore dei materiali non originari utilizzati,
+quindi, non si tiene conto del valore del lingotto non originario.
 3.2
 
 La regola dell’elenco specifica la lavorazione o trasformazione minima
 richiesta; anche l’esecuzione di lavorazioni o trasformazioni più complesse,
 quindi, conferisce il carattere di prodotto originario, mentre l’esecuzione di
 lavorazioni o trasformazioni inferiori non può conferire tale carattere. Pertanto, se una regola autorizza l’impiego di un materiale non originario a un
-certo stadio della lavorazione, l’impiego di tale materiale negli stadi di lavorazione precedenti è autorizzato, ma l’impiego del materiale in uno stadio
-successivo non lo è.
+certo stadio di lavorazione, l’impiego di tale materiale negli stadi di lavorazione precedenti è autorizzato, ma l’impiego del materiale in uno stadio successivo non lo è.
 
 3.3
 
@@ -1731,51 +1363,49 @@ l’espressione «Fabbricazione a partire da materiali di qualsiasi voce», tutt
 materiali di qualsiasi voce (compresi i materiali della stessa designazione e
 della stessa voce del prodotto) possono essere utilizzati, fatte comunque salve le limitazioni eventualmente indicate nella regola stessa.
 Tuttavia, quando una regola utilizza l’espressione «Fabbricazione a partire
-da materiali di qualsiasi voce, compresi gli altri materiali della voce …»
-oppure «Fabbricazione a partire da materiali di qualsiasi voce, compresi gli
-altri materiali della stessa voce del prodotto», significa che si possono utilizzare materiali di qualsiasi voce, esclusi quelli corrispondenti alla stessa designazione del prodotto riportata nella colonna 2 dell’elenco.
+da materiali di qualsiasi voce, compresi gli altri materiali della voce …» oppure «Fabbricazione a partire da materiali di qualsiasi voce, compresi gli altri materiali della stessa voce del prodotto», significa che si possono utilizzare materiali di qualsiasi voce, esclusi quelli corrispondenti alla stessa
+designazione del prodotto riportata nella colonna 2 dell’elenco.
 
 3.4
 
 Quando una regola dell’elenco specifica che un prodotto può essere fabbricato a partire da più materiali, ciò significa che è ammesso l’uso di uno o più
-materiali, e non che è necessario utilizzare tutti i materiali.
-Esempio:
-la regola per i tessuti di cui alle voci da 5208 a 5212 autorizza l’impiego di
+materiali, e non che si devono utilizzare tutti i materiali.
+Ad esempio:
+La regola per i tessuti di cui alle voci da 5208–5212 autorizza l’impiego di
 fibre naturali nonché tra l’altro, di sostanze chimiche. Ciò non significa che
-si devono utilizzare le une e le altre, bensì che si possono usare le une, le
-altre, oppure le une e le altre.
+si devono utilizzare le une e le altre, bensì che si possono usare le une o le
+altre, oppure entrambe insieme.
+
+24
+
+Prot. n. 3
 
 3.5
 
-Se una regola dell’elenco specifica che un prodotto deve essere fabbricato a
-partire da un determinato materiale, tale condizione non vieta l’impiego di
-altri materiali che, per loro natura, non possono rispettare questa regola (cfr.
-anche la successiva nota 6.2 per quanto riguarda i tessili).
-Esempio:
-la regola per le preparazioni alimentari della voce 1904, che esclude specificamente l’uso di cereali e loro derivati, non impedisce l’uso di sali minerali,
-sostanze chimiche e altri additivi che non sono prodotti a partire da cereali.
-
-29
-
 0.632.401.3
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
+Se una regola dell’elenco specifica che un prodotto dev’essere fabbricato a
+partire da un determinato materiale, tale condizione non vieta ovviamente
+l’impiego di altri materiali che, per loro natura, non possono rispettare questa regola (cfr. anche la nota 6.2 per quanto riguarda i tessili).
+Ad esempio:
+La regola relativa ai prodotti alimentari preparati del n. 1904 che esclude esplicitamente l’impiego dei cereali e dei loro derivati non vieta evidentemente l’uso di sali minerali, prodotti chimici o altri additivi nella misura in cui
+non siano ottenuti a partire da cereali.
 Tuttavia, ciò non si applica ai prodotti che, pur non potendo essere ottenuti a
 partire dal particolare materiale specificato nell’elenco, possono essere prodotti a partire da un materiale della stessa natura ad uno stadio di lavorazione
 precedente.
-Esempio:
-nel caso di un capo di abbigliamento dell’ex capitolo 62 fabbricato con
-materiali non tessuti, se la regola prescrive che per tale categoria l’unico
-materiale non originario autorizzato è il filato, non è permesso partire da
-«tessuti non tessuti», nemmeno se questi ultimi non possono essere normalmente ottenuti da filati. In tal caso, il materiale di partenza dovrebbe normalmente trovarsi ad uno stadio precedente al filato, cioè allo stadio di fibra.
+Ad esempio:
+Nel caso di un capo di abbigliamento dell’ex capitolo 62 fabbricato con
+materiali non tessuti, se la regola prescrive che per tale categoria l’unico materiale non originario autorizzato è il filato, non è permesso partire da «tessuti non tessuti», nemmeno se questi ultimi non possono essere normalmente
+ottenuti da filati. In tal caso, il materiale di partenza dovrebbe normalmente
+trovarsi ad uno stadio precedente al filato, cioè allo stadio di fibra.
+
 3.6
 
 Se una regola dell’elenco autorizza l’impiego di materiali non originari,
 indicando due percentuali del loro tenore massimo, tali percentuali non sono
 cumulabili. In altri termini, il tenore massimo di tutti i materiali non originari
 impiegati non può mai eccedere la percentuale più elevata fra quelle indicate. Inoltre, non devono essere superate le singole percentuali in relazione ai
-materiali specifici cui si riferiscono.
+materiali cui si riferiscono.
 
 Nota 4
 4.1
@@ -1789,20 +1419,24 @@ filatura, compresi i cascami; salvo diversa indicazione, inoltre, l’espression
 
 Il termine «fibre naturali» comprende i crini della voce 0503, la seta delle
 voci 5002 e 5003 nonché le fibre di lana, i peli fini o grossolani di animali
-delle voci da 5101 a 5105, le fibre di cotone delle voci da 5201 a 5203 e le
-altre fibre vegetali delle voci da 5301 a 5305.
+delle voci da 5101–5105, le fibre di cotone delle voci da 5201–5203 e le altre fibre vegetali delle voci da 5301–5305.
 
 4.3
 
 Nell’elenco, le espressioni «pasta tessile», «sostanze chimiche» e «materiali
-per la fabbricazione della carta» designano i materiali che non sono classificati nei capitoli da 50 a 63 e che possono essere utilizzati per fabbricare fibre
+per la fabbricazione della carta» designano i materiali che non sono classificati nei capitoli da 50–63 e che possono essere utilizzati per fabbricare fibre
 e filati sintetici o artificiali e filati o fibre di carta.
 
+25
+
+0.632.401.3
 4.4
 
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
 Nell’elenco, per «fibre in fiocco sintetiche o artificiali» si intendono i fasci
-di filamenti, le fibre in fiocco o i cascami sintetici o artificiali delle voci da
-5501 a 5507.
+di filamenti, le fibre in fiocco o i cascami sintetici o artificiali delle voci
+da 5501–5507.
 
 Nota 5
 5.1
@@ -1814,86 +1448,85 @@ usati (cfr. anche le note 5.3 e 5.4).
 5.2
 
 Tuttavia, la tolleranza di cui alla nota 5.1 si applica esclusivamente ai prodotti misti nella cui composizione entrano due o più materiali tessili di base.
+Per materiali tessili di base si intendono i seguenti:
+– seta;
+– lana;
+– peli grossolani di animali;
+– peli fini di animali;
+– crine di cavallo;
+– cotone;
+– carta e materiali per la fabbricazione della carta;
+– lino;
+– canapa;
+– iuta ed altre fibre tessili liberiane;
+– sisal ed altre fibre tessili del genere Agave;
+– cocco, abaca, ramiè ed altre fibre tessili vegetali;
+– filamenti sintetici;
+– filamenti artificiali;
+– filamenti conduttori elettrici;
+– fibre sintetiche in fiocco di polipropilene;
+– fibre sintetiche in fiocco di poliestere;
+– fibre sintetiche in fiocco di poliammide;
+– fibre sintetiche in fiocco di poliacrilonitrile;
+– fibre sintetiche in fiocco di poliimmide;
+– fibre sintetiche in fiocco di politetrafluoroetilene;
+– fibre sintetiche in fiocco di poli(solfuro di fenilene);
+– fibre sintetiche in fiocco di poli(cloruro di vinile);
+– altre fibre sintetiche in fiocco;
+– fibre artificiali in fiocco di viscosa;,
+– altre fibre artificiali in fiocco;
 
-30
+26
 
 Prot. n. 3
 
 0.632.401.3
 
-Per materiali tessili di base si intendono i seguenti:
-– seta,
-– lana,
-– peli grossolani di animali,
-– peli fini di animali,
-– crine di cavallo,
-– cotone,
-– carta e materiali per la fabbricazione della carta,
-– lino,
-– canapa,
-– iuta ed altre fibre tessili liberiane,
-– sisal ed altre fibre tessili del genere Agave,
-– cocco, abaca, ramiè ed altre fibre tessili vegetali,
-– filamenti sintetici,
-– filamenti artificiali,
-– filamenti conduttori elettrici,
-– fibre sintetiche in fiocco di polipropilene,
-– fibre sintetiche in fiocco di poliestere,
-– fibre sintetiche in fiocco di poliammide,
-– fibre sintetiche in fiocco di poliacrilonitrile,
-– fibre sintetiche in fiocco di poliimmide,
-– fibre sintetiche in fiocco di politetrafluoroetilene,
-– fibre sintetiche in fiocco di poli(solfuro di fenilene),
-– fibre sintetiche in fiocco di poli(cloruro di vinile),
-– altre fibre sintetiche in fiocco,
-– fibre artificiali in fiocco di viscosa,
-– altre fibre artificiali in fiocco,
-– filati di poliuretano segmentato con segmenti flessibili di polietere,
-anche rivestiti,
-– filati di poliuretano segmentato con segmenti flessibili di poliestere,
-anche rivestiti,
-– prodotti di cui alla voce 5605 (filati metallizzati) nella cui composizione entra un nastro consistente di un’anima di lamina di alluminio,
-oppure di un’anima di pellicola di materia plastica, anche ricoperta di
-polvere di alluminio, di larghezza non superiore a 5 mm, inserita
-mediante incollatura con adesivo trasparente o colorato tra due pellicole
-di plastica,
-– altri prodotti di cui alla voce 5605.
+–
 
-31
+filati di poliuretano segmentato con segmenti flessibili di polietere, anche rivestiti;
+filati di poliuretano segmentato con segmenti flessibili di poliestere, anche rivestiti;
+prodotti di cui alla voce 5605 (filati metallizzati) nella cui composizione entra un nastro consistente di un’anima di lamina di alluminio, oppure di un’anima di pellicola di materia plastica, anche ricoperta di polvere di alluminio, di larghezza non superiore a 5 mm, inserita mediante
+incollatura con adesivo trasparente o colorato tra due pellicole di plastica;
+altri prodotti di cui alla voce 5605.
 
-0.632.401.3
+–
+–
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+–
 
-Esempio:
-un filato della voce 5205, ottenuto da fibre di cotone della voce 5203 e da
-fibre sintetiche in fiocco della voce 5506, è un filato misto. La massima percentuale utilizzabile di fibre sintetiche in fiocco non originarie che non soddisfano le norme di origine (che richiedono una fabbricazione a partire da
+Ad esempio:
+Un filato della voce 5205 ottenuto da fibre di cotone della voce 5203 e da
+fibre sintetiche in fiocco della voce 5506 è un filato misto. La massima percentuale utilizzabile di fibre sintetiche in fiocco non originarie che non soddisfano le norme di origine (che richiedono una fabbricazione a partire da
 sostanze chimiche o da pasta tessile) corrisponde pertanto al 10 %, in peso,
 del filato.
-Esempio:
-un tessuto di lana della voce 5112, ottenuto da filati di lana della voce 5107 e
-da filati di fibre sintetiche in fiocco della voce 5509, è un tessuto misto. Si
+Ad esempio:
+Un tessuto di lana della voce 5112 ottenuto da filati di lana della voce 5107 e
+da filati di fibre sintetiche in fiocco della voce 5509 è un tessuto misto. Si
 possono quindi utilizzare filati sintetici che non soddisfano le norme di origine (che richiedono una fabbricazione a partire da sostanze chimiche o da
 pasta tessile), o filati di lana che non soddisfano le norme di origine (che richiedono una fabbricazione a partire da fibre naturali, non cardate né pettinate né altrimenti preparate per la filatura), o una combinazione di entrambi,
 purché il loro peso totale non superi il 10 % del peso del tessuto.
-Esempio:
-una superficie tessile «tufted» della voce 5802, ottenuta da filati di cotone
-della voce 5205 e da tessuti di cotone della voce 5210, è un prodotto misto
+Ad esempio:
+Una superficie tessile «tufted» della voce 5802 ottenuta da filati di cotone
+della voce 5205 e da tessuti di cotone della voce 5210 è un prodotto misto
 solo se il tessuto di cotone è esso stesso un tessuto misto ottenuto da filati
 classificati in due voci separate, oppure se i filati di cotone usati sono essi
 stessi misti.
-Esempio:
-ovviamente, se la stessa superficie tessile «tufted» fosse stata ottenuta da
-filati di cotone della voce 5205 e da tessuti sintetici della voce 5407, la
-superficie tessile «tufted» sarebbe un prodotto misto, poiché si tratta di due
-materiali tessili di base diversi.
+Ad esempio:
+Ovviamente, se la stessa superficie tessile «tufted» fosse stata ottenuta da
+filati di cotone della voce 5205 e da tessuti sintetici della voce 5407, la superficie tessile «tufted» sarebbe un prodotto misto poiché si tratta di due materiali tessili di base diversi.
 5.3
 
 Nel caso di prodotti nella cui composizione entrano «filati di poliuretano
 segmentato con segmenti flessibili di polietere, anche rivestiti», la tolleranza
 è del 20 % per tali filati.
 
+27
+
+0.632.401.3
 5.4
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
 Nel caso di prodotti nella cui composizione entra del «nastro consistente di
 un’anima di lamina di alluminio, oppure di un’anima di pellicola di materia
@@ -1904,56 +1537,32 @@ due pellicole di plastica», la tolleranza per tale nastro è del 30 %.
 Nota 6
 6.1
 
-32
-
 Nel caso dei prodotti tessili in corrispondenza dei quali figura nell’elenco
 una nota a piè di pagina che rinvia alla presente nota, si possono utilizzare
 materiali tessili, escluse le fodere e le controfodere, che non soddisfano la
-regola indicata nella colonna 3 per il prodotto finito in questione, purché
+regola indicata nella colonna 3 per il prodotto finito in questione, purché siano classificati in una voce diversa da quella del prodotto e il loro valore non
+superi l’8 % del prezzo franco fabbrica del prodotto.
 
-Prot. n. 3
-
-0.632.401.3
-
-siano classificati in una voce diversa da quella del prodotto e il loro valore
-non superi l’8 % del prezzo franco fabbrica del prodotto.
 6.2
 
 Fatto salvo quanto disposto alla nota 6.3, i materiali non classificati nei
-capitoli da 50 a 63, contenenti o meno materiali tessili, possono essere utilizzati liberamente nella fabbricazione di prodotti tessili.
-Esempio:
-se una regola dell’elenco richiede per un prodotto tessile specifico, come i
-pantaloni, l’utilizzazione di filati, ciò non vieta l’uso di articoli metallici
-come i bottoni, poiché questi non sono classificati nei capitoli da 50 a 63, né
+capitoli da 50–63, contenenti o meno materiali tessili, possono essere utilizzati liberamente nella fabbricazione di prodotti tessili.
+Ad esempio:
+Se una regola dell’elenco richiede per un prodotto tessile specifico, come i
+pantaloni, l’utilizzazione di filati, ciò non vieta l’uso di articoli metallici come i bottoni, poiché questi non sono classificati nei capitoli da 50 a 63, né
 l’uso di cerniere lampo, anche se normalmente le chiusure lampo contengono tessili.
 
 6.3
 
 Qualora si applichi una regola di percentuale, nel calcolo del valore dei
 materiali non originari incorporati si deve tener conto del valore dei materiali
-non classificati nei capitoli da 50 a 63.
+non classificati nei capitoli da 50–63.
 
 Nota 7
 7.1
 
-I«trattamenti specifici» relativi alle voci ex2707, da 2713 a 2715, ex2901,
-ex2902 ed ex3403 consistono nelle seguenti operazioni:
-a) distillazione sotto vuoto;
-b) ridistillazione mediante un processo di frazionamento molto spinto;
-c) cracking;
-d) reforming;
-e) estrazione mediante solventi selettivi;
-f) trattamento costituito da tutte le operazioni seguenti: trattamento
-all’acido solforico concentrato o all’oleum o all’anidride solforica, neutralizzazione mediante agenti alcalini, decolorazione e depurazione
-mediante terre attive per natura, terre attivate, carbone attivo o bauxite;
-g) polimerizzazione;
-h) alchilazione;
-i) isomerizzazione.
-
-7.2
-
-I «trattamenti specifici» relativi alle voci 2710, 2711 e 2712 consistono nelle
-seguenti operazioni:
+I «trattamenti specifici» relativi alle voci ex 2707, 2713–2715, ex 2901,
+ex 2902 ed ex 3403 consistono nelle seguenti operazioni:
 a) distillazione sotto vuoto;
 b) ridistillazione mediante un processo di frazionamento molto spinto;
 c) cracking;
@@ -1962,54 +1571,72 @@ e) estrazione mediante solventi selettivi;
 f) trattamento costituito da tutte le operazioni seguenti: trattamento
 all’acido solforico concentrato o all’oleum o all’anidride solforica, neutralizzazione mediante agenti alcalini, decolorazione e depurazione mediante terre attive per natura, terre attivate, carbone attivo o bauxite;
 g) polimerizzazione;
-33
+h) alchilazione;
+i) isomerizzazione.
+
+7.2
+
+I «trattamenti specifici» relativi alle voci 2710, 2711 e 2712 consistono nelle
+seguenti operazioni:
+
+28
+
+Prot. n. 3
+
+0.632.401.3
+
+a)
+b)
+c)
+d)
+e)
+f)
+
+distillazione sotto vuoto.
+ridistillazione mediante un processo di frazionamento molto spinto.
+cracking.
+reforming.
+estrazione mediante solventi selettivi.
+trattamento costituito da tutte le operazioni seguenti: trattamento
+all’acido solforico concentrato o all’oleum o all’anidride solforica, neutralizzazione mediante agenti alcalini, decolorazione e depurazione mediante terre attive per natura, terre attivate, carbone attivo o bauxite.
+g) polimerizzazione.
+h) alchilazione.
+i) isomerizzazione.
+k) solo per gli oli pesanti della voce ex 2710, desulfurazione con impiego
+di idrogeno che riduca almeno dell’85 % il tenore di zolfo dei prodotti
+trattati (metodo ASTM D 1266-59 T).
+l) solo per i prodotti della voce 2710, deparaffinazione mediante un processo diverso dalla semplice filtrazione.
+m) solo per gli oli pesanti della voce ex 2710, trattamento all’idrogeno, diverso dalla desolforazione, in cui l’idrogeno partecipa attivamente ad
+una reazione chimica realizzata ad una pressione superiore a 20 bar e ad
+una temperatura superiore a 250 °C in presenza di un catalizzatore. Non
+sono invece considerati trattamenti specifici i trattamenti di rifinitura
+all’idrogeno di oli lubrificanti della voce ex 2710, aventi in particolare
+lo scopo di migliorare il colore o la stabilità (ad esempio l’«hydrofinishing» o la decolorazione).
+n) solo per gli oli combustibili della voce ex 2710, distillazione atmosferica, purché tali prodotti distillino in volume, comprese le perdite, meno
+di 30 % a 300 °C, secondo il metodo ASTM D 86.
+o) solo per gli oli pesanti diversi dal gasolio e dagli oli combustibili della
+voce ex 2710, voltolizzazione ad alta frequenza.
+p) solo per i prodotti greggi (diversi dalla vaselina, dell’ozocerite, della cera
+di lignite o di torba, della paraffina contenente, in peso, meno di 0,75 %
+di olio) della voce ex 2712, disoleatura mediante cristallizzazione frazionata.
+7.3
+
+Ai sensi delle voci ex 2707, da 2713–2715, ex 2901, ex 2902 e ex 3403, le
+operazioni semplici quali la pulitura, la decantazione, la desalificazione, la
+disidratazione, il filtraggio, la colorazione, la marcatura, l’ottenimento di un
+tenore di zolfo mescolando prodotti con tenori di zolfo diversi, qualsiasi
+combinazione di queste operazioni o di operazioni analoghe non conferiscono l’origine.
+
+29
 
 0.632.401.3
 
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
-h)
-ij)
-k)
+Appendice II11
 
-alchilazione;
-isomerizzazione;
-solo per gli oli pesanti della voce ex2710, desulfurazione con impiego
-di idrogeno che riduca almeno dell’85 % il tenore di zolfo dei prodotti
-trattati (metodo ASTM D 1266-59 T);
-l) solo per i prodotti della voce 2710, deparaffinazione mediante un processo diverso dalla semplice filtrazione;
-m) solo per gli oli pesanti della voce ex2710, trattamento all’idrogeno,
-diverso dalla desolforazione, in cui l’idrogeno partecipa attivamente ad
-una reazione chimica realizzata ad una pressione superiore a 20 bar e ad
-una temperatura superiore a 250 °C in presenza di un catalizzatore. Non
-sono invece considerati trattamenti specifici i trattamenti di rifinitura
-all’idrogeno di oli lubrificanti della voce ex2710, aventi in particolare
-lo scopo di migliorare il colore o la stabilità (ad esempio l’«hydrofinishing» o la decolorazione);
-n) solo per gli oli combustibili della voce ex2710, distillazione atmosferica, purché tali prodotti distillino in volume, comprese le perdite, meno
-di 30 % a 300 °C, secondo il metodo ASTM D 86;
-o) solo per gli oli pesanti diversi dal gasolio e dagli oli combustibili della
-voce ex2710, voltolizzazione ad alta frequenza;
-p) solo per i prodotti greggi (diversi dalla vaselina, dell’ozocerite, della
-cera di lignite o di torba, della paraffina contenente, in peso, meno dello
-0,750,75 % di olio) della voce ex2712, disoleatura mediante cristallizzazione frazionata.
-7.3
-
-34
-
-Ai sensi delle voci ex2707, da 2713 a 2715, ex2901, ex2902 ed ex3403, le
-operazioni semplici quali la pulitura, la decantazione, la dissalazione, la
-disidratazione, il filtraggio, la colorazione, la marcatura, l’ottenimento di un
-tenore di zolfo mescolando prodotti con tenori di zolfo diversi, qualsiasi
-combinazione di queste operazioni o di operazioni analoghe non conferiscono l’origine.
-
-0.632.401.3
-
-Prot. n. 3
-
-Allegato II
-
-Elenco delle lavorazioni o trasformazioni a cui devono
-essere sottoposti i materiali non originari affinché il prodotto
+Elenco delle lavorazioni o trasformazioni a cui devono essere
+sottoposti i materiali non originari affinché il prodotto
 trasformato possa avere il carattere di prodotto originario
 Non tutti i prodotti elencati sono contemplati dall’accordo. È pertanto necessario
 consultare le altre parti dell’accordo.
@@ -2020,6 +1647,12 @@ Designazione delle merci
 Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
+
+(1)
+
+(2)
+
+(3)
 
 capitolo 1
 
@@ -2054,9 +1687,9 @@ Latte e derivati del latte;
 uova di volatili; miele
 naturale; prodotti commestibili di origine animale,
 non nominati né compresi
-altrove, esclusi:
+altrove; esclusi:
 Latticello, latte e crema
-coagulati, iogurt, chefir e
+coagulati, yogurt, chefir e
 altri tipi di latte e creme
 fermentati o acidificati,
 anche concentrati o con
@@ -2072,6 +1705,14 @@ ottenuti
 
 0403
 
+11
+
+30
+
+o
+
+(4)
+
 Fabbricazione in cui:
 – tutti i materiali del
 capitolo 4 utilizzati
@@ -2082,19 +1723,18 @@ ananasso, di limetta e
 di pompelmo) della
 voce 2009 utilizzati
 sono originari, e
-– il valore di tutti i
-materiali del capitolo 17 utilizzati non
-ecceda il 30 % del
-prezzo franco fabbrica
-del prodotto
+– il valore di tutti i materiali del capitolo 17
+utilizzati non ecceda il
+30 % del prezzo franco
+fabbrica del prodotto
 
-–
-
-35
+Nuovo testo giusta l'art. 1 n. 2 della Dec. n. 2/2009 del Comitato misto Svizzera –
+CE del 13 lug. 2009, in vigore dal 13 lug. 2009 e applicato dal 1° gen. 2007
+(RS 0.632.401.33).
 
 0.632.401.3
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Prot. n. 3
 
 Voce SA
 
@@ -2104,13 +1744,19 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
+(1)
+
+(2)
+
+(3)
+
 ex capitolo 5
 
 Altri prodotti di origine
 animale, non nominati né
-compresi altrove, esclusi:
+compresi altrove; esclusi:
 
-ex0502
+ex 0502
 
 Setole di maiale o di
 cinghiale, preparate
@@ -2127,7 +1773,9 @@ cinghiale
 capitolo 6
 
 Piante vive e prodotti
-della floricoltura
+della floricoltura; bulbi,
+radici e affini; fiori recisi
+e piante ornamentali
 
 capitolo 7
 
@@ -2147,19 +1795,17 @@ Fabbricazione in cui:
 è interamente ottenuta,
 e
 – il valore di tutti i
-materiali del capitolo
-17 utilizzati non ecceda il 30 % del prezzo
-franco fabbrica del
-prodotto
+materiali del capitolo 17 utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
 
 ex capitolo 9
 
-Caffè, tè, mate e spezie,
+Caffè, tè, mate e spezie;
 esclusi:
 
 0901
-
-0902
 
 Caffè, anche torrefatto o
 decaffeinizzato; bucce e
@@ -2174,11 +1820,11 @@ ottenuti
 Fabbricazione a partire da
 materiali di qualsiasi voce
 
-ex0910
+0902
 
-Miscugli di spezie
+o
 
-36
+(4)
 
 Fabbricazione in cui:
 – tutti i materiali del
@@ -2192,12 +1838,12 @@ del prodotto
 
 Fabbricazione a partire da
 materiali di qualsiasi voce
-Fabbricazione a partire da
-materiali di qualsiasi voce
+
+31
 
 0.632.401.3
 
-Prot. n. 3
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
 Voce SA
 
@@ -2206,6 +1852,19 @@ Designazione delle merci
 Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+ex 0910
+
+Miscugli di spezie
+
+Fabbricazione a partire da
+materiali di qualsiasi voce
 
 capitolo 10
 
@@ -2216,9 +1875,8 @@ materiali del capitolo 10
 utilizzati sono interamente
 ottenuti
 
-ex capitolo 11 Prodotti della macinazione; malto; amidi e
-fecole; inulina; glutine di
-frumento, esclusi:
+ex capitolo 11 Prodotti della macinazione; malto; amidi e fecole;
+inulina; glutine di frumento; esclusi:
 
 Fabbricazione in cui tutti i
 cereali, ortaggi, legumi,
@@ -2228,7 +1886,7 @@ sono interamente ottenuti
 Essiccazione e macinazione di legumi della voce
 0708
 
-ex1106
+ex 1106
 
 Farine, semolini e polveri
 dei legumi da granella
@@ -2249,13 +1907,24 @@ balsami), naturali
 
 1302
 
+capitolo 14
+
+32
+
 Succhi ed estratti vegetali;
 sostanze pectiche, pectinati e pectati; agar-agar ed
 altre mucillagini ed
 ispessenti derivati da
 vegetali, anche modificati:
-– mucillagini ed ispessenti derivati da vegetali, modificati
+– Mucillagini ed ispessenti derivati da vegetali, modificati
 – altri
+
+Materie da intreccio ed
+altri prodotti di origine
+vegetale, non nominati né
+compresi altrove
+
+o
 
 Fabbricazione in cui tutti i
 materiali del capitolo 12
@@ -2276,107 +1945,12 @@ valore di tutti i materiali
 utilizzati non ecceda il
 50 % del prezzo franco
 fabbrica del prodotto
-
-Materie da intreccio ed
-altri prodotti di origine
-vegetale, non nominati né
-compresi altrove
-
 Fabbricazione in cui tutti i
 materiali del capitolo 14
 utilizzati sono interamente
 ottenuti
 
-ex capitolo 15 Grassi e oli animali o
-vegetali; prodotti della
-loro scissione; grassi
-alimentari lavorati; cere di
-origine animale o vegetale, esclusi:
-
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto
-
-capitolo 14
-
-37
-
-0.632.401.3
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Voce SA
-
-Designazione delle merci
-
-1501
-
-Grassi di maiale (compreso lo strutto) e grassi di
-volatili, diversi da quelli
-delle voci 0209 o 1503:
-– grassi di ossa o grassi
-Fabbricazione a partire da
-di cascami
-materiali di qualsiasi
-voce, esclusi quelli delle
-voci 0203, 0206 o 0207
-oppure da ossa della voce
-0506
-– altri
-Fabbricazione a partire da
-carni o frattaglie commestibili di animali della
-specie suina delle voci
-0203 o 0206, oppure da
-carni e frattaglie commestibili di pollame della
-voce 0207
-Grassi di animali delle
-specie bovina, ovina o
-caprina, diversi da quelli
-della voce 1503:
-– grassi di ossa o grassi
-Fabbricazione a partire da
-di cascami
-materiali di qualsiasi
-voce, esclusi quelli delle
-voci 0201, 0202, 0204 o
-0206 oppure da ossa della
-voce 0506
-– altri
-Fabbricazione in cui tutti i
-materiali del capitolo 2
-utilizzati sono interamente
-ottenuti
-Grassi ed oli e loro
-frazioni, di pesci o di
-mammiferi marini, anche
-raffinati, ma non modificati chimicamente:
-– frazioni solide
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, compresi gli altri
-materiali della voce 1504
-– altri
-Fabbricazione in cui tutti i
-materiali dei capitoli 2 e 3
-utilizzati sono interamente
-ottenuti
-Lanolina raffinata
-Fabbricazione a partire
-dal grasso di lana greggio
-(untume) della voce 1505
-
-1502
-
-1504
-
-ex1505
-
-38
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
+(4)
 
 0.632.401.3
 
@@ -2386,65 +1960,87 @@ Voce SA
 
 Designazione delle merci
 
-1506
-
-Altri grassi e oli animali e
-loro frazioni, anche
-raffinati, ma non modificati chimicamente:
-– frazioni solide
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, compresi gli altri
-materiali della voce 1506
-– altri
-Fabbricazione in cui tutti i
-materiali del capitolo 2
-utilizzati sono interamente
-ottenuti
-Oli vegetali e loro frazioni:
-– oli di soia, di arachide, Fabbricazione a partire da
-di palma, di cocco (di materiali di qualsiasi
-copra), di palmisti o di voce, esclusi quelli della
-babassù, di tung (di
-stessa voce del prodotto
-abrasin), di oleococca e
-di oiticica, cera di mirica e cera del Giappone, frazioni di olio di
-jojoba e oli destinati ad
-usi tecnici o industriali
-diversi dalla fabbricazione di prodotti per
-l’alimentazione umana
-– frazioni solide, escluse Fabbricazione a partire da
-quelle dell’olio di jojo- altri materiali delle voci
-ba
-da 1507 a 1515
-– altri
-Fabbricazione in cui tutti i
-materiali vegetali utilizzati sono interamente
-ottenuti
-Grassi e oli animali o
-Fabbricazione in cui:
-vegetali e loro frazioni,
-– tutti i materiali del
-parzialmente o totalmente
-capitolo 2 utilizzati
-idrogenati, interesterificasono interamente otteti, riesterificati o elaidinuti e
-nizzati, anche raffinati,
-ma non altrimenti prepa- – tutti i materiali vegetali
-utilizzati sono interarati
-mente ottenuti. Tuttavia, possono essere
-utilizzati materiali delle voci 1507, 1508,
-1511 e 1513
-
-da 1507
-a 1515
-
-1516
-
 Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-39
+(1)
+
+(2)
+
+(3)
+
+ex capitolo 15 Grassi e oli animali o
+vegetali; prodotti della
+loro scissione; grassi
+alimentari lavorati; cere di
+origine animale o vegetale; esclusi:
+1501
+Grassi di maiale (compreso lo strutto) e grassi di
+volatili, diversi da quelli
+delle voci 0209 o 1503:
+– Grassi di ossa o grassi
+di cascami
+
+– altri
+
+1502
+
+Grassi di animali delle
+specie bovina, ovina o
+caprina, diversi da quelli
+della voce 1503:
+– Grassi di ossa o grassi
+di cascami
+
+– altri
+
+1504
+
+Grassi ed oli e loro
+frazioni, di pesci o di
+mammiferi marini, anche
+raffinati, ma non modificati chimicamente:
+– Frazioni solide
+
+o
+
+(4)
+
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto
+
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli delle
+voci 0203, 0206 o 0207 o
+le ossa della voce 0506
+Fabbricazione a partire da
+carni o frattaglie commestibili di animali della
+specie suina delle voci
+0203 o 0206, oppure da
+carni e frattaglie commestibili di pollame della
+voce 0207
+
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli delle
+voci 0201, 0202, 0204 o
+0206 o le ossa della voce
+0506
+Fabbricazione in cui tutti i
+materiali del capitolo 2
+utilizzati sono interamente
+ottenuti
+
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, compresi gli altri
+materiali della voce 1504
+
+33
 
 0.632.401.3
 
@@ -2458,14 +2054,123 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
+(1)
+
+(2)
+
+(3)
+
+– altri
+
+Fabbricazione in cui tutti i
+materiali dei capitoli 2 e 3
+utilizzati sono interamente
+ottenuti
+Fabbricazione a partire
+dal grasso di lana greggio
+(untume) della voce 1505
+
+o
+
+ex 1505
+
+Lanolina raffinata
+
+1506
+
+Altri grassi e oli animali e
+loro frazioni, anche
+raffinati, ma non modificati chimicamente:
+– Frazioni solide
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, compresi gli altri
+materiali della voce 1506
+– altri
+Fabbricazione in cui tutti i
+materiali del capitolo 2
+utilizzati sono interamente
+ottenuti
+Oli vegetali e loro
+frazioni:
+– Olio di soia, di arachi- Fabbricazione a partire da
+de, di palma, di cocco materiali di qualsiasi
+(di copra), di palmisti o voce, esclusi quelli della
+di babassù, di tung (di stessa voce del prodotto
+abrasin) e di oiticica,
+cera di mirica, cera del
+Giappone; frazioni di
+olio di jojoba e oli
+destinati ad usi tecnici
+o industriali diversi
+dalla fabbricazione di
+prodotti per l’alimentazione umana
+– Frazioni solide, escluse Fabbricazione a partire da
+altri materiali delle voci
+quelle dell’olio di
+jojoba
+da 1507–1515
+– altri
+Fabbricazione in cui tutti i
+materiali vegetali utilizzati sono interamente
+ottenuti
+Fabbricazione in cui:
+Grassi e oli animali o
+vegetali e loro frazioni,
+– tutti i materiali del
+parzialmente o totalmente
+capitolo 2 utilizzati
+idrogenati, interesterificasono interamente otteti, riesterificati o elaidinuti e
+nizzati, anche raffinati,
+– tutti i materiali vegetali
+ma non altrimenti
+utilizzati sono interapreparati
+mente ottenuti. Tutta-
+
+da 1507 a
+1515
+
+1516
+
+34
+
+(4)
+
+0.632.401.3
+
+Prot. n. 3
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
 1517
 
+capitolo 16
+
+o
+
+(4)
+
+via, possono essere
+utilizzati materiali delle voci 1507, 1508,
+1511 e 1513
 Margarina; miscele o
 Fabbricazione in cui:
 preparazioni alimentari di – tutti i materiali dei
 grassi o di oli animali o
 capitoli 2 e 4 utilizzati
-vegatali o di frazioni di
+vegetali o di frazioni di
 sono interamente ottedifferenti grassi o oli di
 nuti, e
 questo capitolo, diversi
@@ -2476,9 +2181,6 @@ mente ottenuti. Tuttafrazioni della voce 1516
 via, possono essere
 utilizzati materiali delle voci 1507, 1508,
 1511 e 1513
-
-capitolo 16
-
 Preparazioni di carne, di
 pesci o di crostacei, di
 molluschi o di altri
@@ -2496,7 +2198,7 @@ di zuccheri, esclusi:
 materiali di qualsiasi
 voce, esclusi quelli della
 stessa voce del prodotto
-ex1701
+ex 1701
 Zuccheri di canna o di
 Fabbricazione in cui il
 barbabietola e saccarosio valore di tutti i materiali
@@ -2518,19 +2220,20 @@ aggiunta di aromatizzanti
 o di coloranti; succedanei
 del miele, anche mescolati
 con miele naturale;
-zuccheri e melassi caramellati:
-– maltosio o fruttosio
+zuccheri e melassi
+caramellati:
+– Maltosio o fruttosio
 Fabbricazione a partire da
 chimicamente puri
 materiali di qualsiasi
 voce, compresi gli altri
 materiali della voce 1702
 
-40
+35
 
 0.632.401.3
 
-Prot. n. 3
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
 Voce SA
 
@@ -2540,15 +2243,25 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-– altri zuccheri, allo stato
-solido, con aggiunta di
-aromatizzanti o di coloranti
+(1)
 
-ex1703
+(2)
+
+(3)
+
+o
+
+– Altri zuccheri, allo
+stato solido, con aggiunta di aromatizzanti
+o di coloranti
+
+ex 1703
 
 1704
 
 capitolo 18
+
+36
 
 Fabbricazione in cui il
 valore di tutti i materiali
@@ -2565,11 +2278,10 @@ Fabbricazione in cui il
 dall’estrazione o dalla
 valore di tutti i materiali
 raffinazione dello zucche- del capitolo 17 utilizzati
-ro, senza aggiunta di
-non ecceda il 30 % del
+ro, con aggiunta di aroma- non ecceda il 30 % del
 prezzo franco fabbrica del
-aromatizzanti o di coloprodotto
-ranti
+tizzanti o di coloranti
+prodotto
 Prodotti a base di zuccheri Fabbricazione:
 non contenenti cacao
 – a partire da materiali di
@@ -2596,15 +2308,25 @@ materiali del capitolo
 franco fabbrica del
 prodotto
 
-41
+(4)
 
 0.632.401.3
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Prot. n. 3
 
 Voce SA
 
 Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
 
 1901
 
@@ -2618,13 +2340,13 @@ su una base completamente sgrassata, non nominate
 né comprese altrove;
 preparazioni alimentari di
 prodotti delle voci da
-0401 a 0404, non contenenti cacao o contenenti
+0401–0404, non contenenti cacao o contenenti
 meno di 5 %, in peso, di
 cacao calcolato su una
 base completamente
 sgrassata, non nominate
 né comprese altrove:
-– estratti di malto
+– Estratti di malto
 Fabbricazione a partire da
 cereali del capitolo 10
 – altri
@@ -2648,33 +2370,28 @@ gnocchi, ravioli, cannelloni; cuscus, anche
 preparato:
 – contenenti, in peso,
 Fabbricazione in cui tutti i
-20 % o meno di carne, cereali e i loro derivati
+20 % o meno di carni, cereali e i loro derivati
 di frattaglie, di pesce,
 utilizzati (esclusi il
-di crostacei o di mollu- frumento duro e i suoi
-schi
+di crostacei o di
+frumento duro e i suoi
+molluschi
 derivati) sono interamente
 ottenuti
 
 1902
 
-42
+o
 
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
+(4)
+
+37
 
 0.632.401.3
 
-Prot. n. 3
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
 Voce SA
-
-1903
-
-1904
-
-1905
 
 Designazione delle merci
 
@@ -2682,29 +2399,41 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
+(1)
+
+(2)
+
+(3)
+
+1903
+
+1904
+
+1905
+
 – contenenti, in peso, più Fabbricazione in cui:
-di 20 % di carne, di
+di 20 % di carni, di
 – tutti i cereali e i loro
-frattaglie, di pesce, di
-derivati utilizzati
-crostacei o di mollu(esclusi il frumento
-schi
-duro e i suoi derivati)
-sono interamente ottenuti, e
+frattaglie, di pesce,
+derivati utilizzati (edi crostacei o di
+sclusi il frumento duro
+molluschi
+e i suoi derivati) sono
+interamente ottenuti, e
 – tutti i materiali dei
 capitoli 2 e 3 utilizzati
 sono interamente ottenuti
 Tapioca e suoi succedanei Fabbricazione a partire da
 preparati a partire da
 materiali di qualsiasi
-fecola, in forma di fiocvoce, esclusa la fecola di
+fecole, in forma di fiocvoce, esclusa la fecola di
 patate della voce 1108
 chi, grumi, granelli
 perlacei, scarti di setacciature o forme simili
 Prodotti a base di cereali Fabbricazione:
 ottenuti per soffiatura o
 – a partire da materiali di
-tostatura (per esempio,
+tostatura (per esempio:
 qualsiasi voce, esclusi
 «corn flakes»); cereali
 quelli della voce 1806,
@@ -2712,12 +2441,12 @@ quelli della voce 1806,
 grani o in forma di fiocchi – in cui tutti i cereali e la
 farina (esclusi il fruoppure di altri grani
 mento duro e il granlavorati (escluse le farine,
-turco «Zea indurata» e
+turco Zea indurata e i
 le semole e i semolini),
-i loro derivati) utilizprecotti o altrimenti
-zati sono interamente
-preparati, non nominati né
-ottenuti, e
+loro derivati) utilizzati
+precotti o altrimenti
+sono interamente ottepreparati, non nominati né
+nuti, e
 compresi altrove
 – in cui il valore di tutti i
 materiali del capitolo
@@ -2742,16 +2471,20 @@ di legumi, di frutta o di
 altre parti di piante,
 esclusi:
 
+38
+
+o
+
 Fabbricazione in cui tutti
 gli ortaggi, i legumi e la
 frutta utilizzati sono
 interamente ottenuti
 
-43
+(4)
 
 0.632.401.3
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Prot. n. 3
 
 Voce SA
 
@@ -2761,22 +2494,28 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-ex2001
+(1)
+
+(2)
+
+(3)
+
+ex 2001
 
 Ignami, patate dolci e
 parti commestibili simili
 di piante aventi tenore, in
-peso, di amido o di fecola
+peso, di amido o di fecole
 uguale o superiore a 5 %,
 preparati o conservati
 nell’aceto o nell’acido
 acetico
-Patate sotto forma di
-farine, semolini o fiocchi,
-preparate o conservate ma
-non nell’aceto o acido
+Patate, sotto forma di
+farina, semolino o fiocchi,
+preparate o conservate,
+ma non nell’aceto o acido
 acetico
-Ortaggi e legumi, frutta,
+Ortaggi o legumi, frutta,
 scorze di frutta ed altre
 parti di piante, cotte negli
 zuccheri o candite (sgocciolate, diacciate o cristallizzate)
@@ -2791,14 +2530,14 @@ materiali di qualsiasi
 voce, esclusi quelli della
 stessa voce del prodotto
 
-ex2004 e
-ex2005
+ex 2004 ed
+ex 2005
 
 2006
 
 2007
 
-ex2008
+ex 2008
 
 – Frutta a guscio, senza
 aggiunta di zuccheri o
@@ -2807,13 +2546,10 @@ di alcole
 – Burro di arachidi;
 miscugli a base di cereali; cuori di palma;
 granturco
-– altre, escluse le frutta
-(comprese le frutta a
-guscio), cotte ma non
-in acqua o al vapore,
-senza aggiunta di zuccheri, congelate
 
-44
+o
+
+(4)
 
 Fabbricazione a partire da
 materiali di qualsiasi
@@ -2836,10 +2572,10 @@ ecceda il 30 % del
 prezzo franco fabbrica
 del prodotto
 Fabbricazione in cui il
-valore di tutti la frutta a
+valore di tutta la frutta a
 guscio e semi oleosi
 originari delle voci 0801,
-0802 e da 1202 a 1207
+0802 e da 1202–1207
 utilizzati ecceda il 60 %
 del prezzo franco fabbrica
 del prodotto
@@ -2847,19 +2583,14 @@ Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli della
 stessa voce del prodotto
-Fabbricazione:
-– a partire da materiali di
-qualsiasi voce, esclusi
-quelli della stessa voce
-del prodotto, e
+
+39
 
 0.632.401.3
 
-Prot. n. 3
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
 Voce SA
-
-2009
 
 Designazione delle merci
 
@@ -2867,13 +2598,28 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
+(1)
+
+(2)
+
+(3)
+
+2009
+
+– Altre, escluse le frutta Fabbricazione:
+(comprese le frutta a
+– a partire da materiali di
+guscio) cotte ma non in
+qualsiasi voce, esclusi
+acqua o al vapore, senquelli della stessa voce
+za aggiunta di zucchedel prodotto, e
+ri, congelate
 – in cui il valore di tutti i
 materiali del capitolo
 17 utilizzati non ecceda il 30 % del prezzo
 franco fabbrica del
 prodotto
 Succhi di frutta (compresi Fabbricazione:
-–
 i mosti di uva) o di
 – a partire da materiali di
 ortaggi e legumi, non
@@ -2882,8 +2628,7 @@ fermentati, senza aggiunta
 quelli della stessa voce
 di alcole, anche addiziodel prodotto, e
 nati di zuccheri o di altri
-–
-in cui il valore di tutti i
+– in cui il valore di tutti i
 dolcificanti
 materiali del capitolo
 17 utilizzati non ecceda il 30 % del prezzo
@@ -2896,11 +2641,14 @@ diverse, esclusi:
 
 2103
 
+40
+
+o
+
 Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli della
 stessa voce del prodotto
-–
 Estratti, essenze e concen- Fabbricazione:
 trati di caffè, di tè o di
 – a partire da materiali di
@@ -2909,7 +2657,7 @@ qualsiasi voce, esclusi
 di questi prodotti o a base
 quelli della stessa voce
 di caffè, tè o mate; cicoria
-del prodotto,
+del prodotto, e
 torrefatta ed altri succedanei torrefatti del caffè e – in cui tutta la cicoria
 utilizzata è interamente
 loro estratti, essenze e
@@ -2917,21 +2665,111 @@ ottenuta
 concentrati
 Preparazioni per salse e
 salse preparate; condimenti composti; farina di
-senapa e senapa preparata:
-– preparazioni per salse e Fabbricazione a partire da
-salse preparate; condi- materiali di qualsiasi
-menti composti
+senapa e senapa preparata
+– Preparazioni per salse Fabbricazione a partire da
+e salse preparate; con- materiali di qualsiasi
+dimenti composti;
 voce, esclusi quelli della
 stessa voce del prodotto.
-Tuttavia, la farina di
-senapa o la senapa preparata possono essere
-utilizzate
-– farina di senapa e
-Fabbricazione a partire da
-senapa preparata
-materiali di qualsiasi voce
+Si possono tuttavia
+utilizzare farina di senapa
+o senapa preparata
 
-45
+(4)
+
+0.632.401.3
+
+Prot. n. 3
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+ex 2104
+
+– Farina di senapa e
+senapa preparata:
+Preparazioni per zuppe,
+minestre o brodi; zuppe,
+minestre o brodi, preparati
+
+Produzione a partire da
+materiali di qualsiasi voce
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi gli ortaggi
+o legumi preparati o
+conservati delle voci da
+2002–2005
+Fabbricazione:
+– a partire da materiali di
+qualsiasi voce, esclusi
+quelli della stessa voce
+del prodotto, e
+– in cui il valore di tutti i
+materiali del capitolo
+17 utilizzati non ecceda il 30 % del prezzo
+franco fabbrica del
+prodotto
+
+2106
+
+Preparazioni alimentari
+non nominate né comprese altrove
+
+o
+
+(4)
+
+ex capitolo 22 Bevande, liquidi alcolici
+ed aceti, esclusi:
+
+2202
+
+Fabbricazione:
+– a partire da materiali di
+qualsiasi voce, esclusi
+quelli della stessa voce
+del prodotto, e
+– in cui tutta l’uva o i
+materiali derivati
+dall’uva utilizzati sono
+interamente ottenuti
+Acque, comprese le acque Fabbricazione:
+minerali e le acque
+– a partire da materiali di
+gassate, con aggiunta di
+qualsiasi voce, esclusi
+zucchero o di altri dolcifiquelli della stessa voce
+canti o di aromatizzanti,
+del prodotto,
+ed altre bevande non
+–
+in cui il valore di tutti i
+alcoliche, esclusi i succhi
+materiali del capitolo
+di frutta o di ortaggi della
+17 utilizzati non eccevoce 2009
+da il 30 % del prezzo
+franco fabbrica del
+prodotto, e
+– in cui tutti i succhi di
+frutta utilizzati (esclusi
+i succhi di ananasso, di
+limetta e di pompelmo)
+sono originari
+
+41
 
 0.632.401.3
 
@@ -2941,71 +2779,18 @@ Voce SA
 
 Designazione delle merci
 
-ex2104
-
-Preparazioni per zuppe,
-Fabbricazione a partire da
-minestre o brodi; zuppe,
-materiali di qualsiasi
-minestre o brodi, preparati voce, esclusi gli ortaggi o
-legumi preparati o conservati delle voci da 2002
-a 2005
-–
-Preparazioni alimentari
-Fabbricazione:
-non nominate né compre- – a partire da materiali di
-se altrove
-qualsiasi voce, esclusi
-quelli della stessa voce
-del prodotto, e
-– in cui il valore di tutti i
-materiali del capitolo 17 utilizzati non
-ecceda il 30 % del
-prezzo franco fabbrica
-del prodotto
-
-2106
-
 Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-ex capitolo 22 Bevande, liquidi alcolici e Fabbricazione:
-–
-aceti, esclusi:
-– a partire da materiali di
-qualsiasi voce, esclusi
-quelli della stessa voce
-del prodotto, e
-– in cui tutti l’uva o i
-materiali derivati
-dall’uva utilizzati sono
-interamente ottenuti
-2202
-Acque, comprese le acque Fabbricazione:
-–
-minerali e le acque
-– a partire da materiali di
-gassate, con aggiunta di
-qualsiasi voce, esclusi
-zucchero o di altri dolcifiquelli della stessa voce
-canti o di aromatizzanti,
-del prodotto,
-ed altre bevande non
-alcoliche, esclusi i succhi – in cui il valore di tutti i
-materiali del capidi frutta o di ortaggi della
-tolo 17 utilizzati non
-voce 2009
-ecceda il 30 % del
-prezzo franco fabbrica
-del prodotto, e
-– in cui tutti i succhi di
-frutta utilizzati (esclusi
-i succhi di ananasso, di
-limetta e di pompelmo)
-sono originari
-–
+(1)
+
+(2)
+
+(3)
+
 2207
+
 Alcole etilico non denatu- Fabbricazione:
 rato con titolo alcolome- – a partire da materiali di
 trico volumico uguale o
@@ -3015,25 +2800,8 @@ quelli delle voci 2207 o
 alcole etilico ed acquaviti,
 2208, e
 denaturati, di qualsiasi
+– in cui tutta l’uva o i
 titolo
-
-46
-
-0.632.401.3
-
-Prot. n. 3
-
-Voce SA
-
-2208
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-– in cui tutti l’uva o i
 materiali derivati
 dall’uva utilizzati sono
 interamente ottenuti o
@@ -3043,16 +2811,15 @@ già originari, l’arak
 può essere utilizzato in
 proporzione non superiore al 5 % in volume
 Alcole etilico non denatu- Fabbricazione:
-rato, con titolo alcolome- – a partire da materiali di
+rato con titolo alcolome- – a partire da materiali di
 trico volumico inferiore a
 qualsiasi voce, esclusi
 80 % vol; acquaviti,
 quelli delle voci 2207 o
 liquori ed altre bevande
 2208, e
-contenente alcole di
-–
-in cui tutti l’uva o i
+contenenti alcole di
+– in cui tutta l’uva o i
 distillazione
 materiali derivati
 dall’uva utilizzati sono
@@ -3063,25 +2830,31 @@ già originari, l’arak
 può essere utilizzato in
 proporzione non superiore al 5 % in volume
 
+2208
+
 ex capitolo 23 Residui e cascami delle
 industrie alimentari;
 alimenti preparati per gli
-animali, esclusi:
-ex2301
-Farine di balene; farine,
+animali; esclusi:
+ex 2301
+Farina di balena; farine,
 polveri e agglomerati in
-forma di pellet, di pesci o
+forma di pellets, di pesci o
 di crostacei, di molluschi
 o di altri invertebrati
 acquatici, non adatti
 all’alimentazione umana
-ex2303
+ex 2303
 Residui della fabbricazione degli amidi di granturco (escluse le acque di
 macerazione concentrate),
-avente tenore di proteine,
+aventi tenore di proteine,
 calcolato sulla sostanza
-secca, superiore al 40 %
-in peso
+secca, superiore a 40 % in
+peso
+
+42
+
+o
 
 Fabbricazione a partire da
 materiali di qualsiasi
@@ -3096,11 +2869,11 @@ Fabbricazione in cui tutto
 il granturco utilizzato è
 interamente ottenuto
 
-47
+(4)
 
 0.632.401.3
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Prot. n. 3
 
 Voce SA
 
@@ -3110,13 +2883,19 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-ex2306
+(1)
+
+(2)
+
+(3)
+
+ex 2306
 
 Panelli e altri residui
 solidi dell’estrazione
-dell’olio d’oliva, con
+dell’olio di oliva, con
 tenore di olio d’oliva
-superiore al 3 %
+superiore a 3 %
 Preparazioni dei tipi
 utilizzati per
 l’alimentazione degli
@@ -3128,8 +2907,11 @@ interamente ottenute
 
 2309
 
+o
+
+(4)
+
 Fabbricazione in cui:
-–
 – tutti i cereali, lo zucchero, i melassi, le carni e il latte utilizzati
 sono originari, e
 – tutti i materiali del
@@ -3146,47 +2928,139 @@ Fabbricazione in cui
 spuntati), sigaretti e
 almeno il 70 % in peso
 sigarette, di tabacco o di
-del tabacco non lavorato o
+dei tabacchi greggi o non
 succedanei del tabacco
-dei cascami di tabacco
-della voce 2401 utilizzati
-sono originari
-ex2403
+lavorati o dei cascami di
+tabacco della voce 2401
+utilizzati è originario
+ex 2403
 Tabacco da fumo
 Fabbricazione in cui
 almeno il 70 % in peso
-del tabacco non lavorato o
-dei cascami del tabacco
-della voce 2401 utilizzati
-sono originari
+dei tabacchi greggi o non
+lavorati o dei cascami di
+tabacco della voce 2401
+utilizzati sono originari
 ex capitolo 25 Sale; zolfo; terre e pietre;
-gessi, calce e cementi,
+gessi, calce e cementi;
 esclusi:
-ex2504
+ex 2504
 
-Grafite naturale cristallina, arricchita di carbonio,
-purificata e frantumata
-
-ex2515
-
-Marmi semplicemente
-segati o altrimenti tagliati
-in blocchi o in lastre di
-forma quadrata o rettangolare, di spessore uguale
-o inferiore a 25 cm
-
-48
+ex 2515
 
 Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli della
 stessa voce del prodotto
-Arricchimento del contenuto di carbonio, purificazione e frantumazione
+Grafite naturale cristalli- Arricchimento del contena, arricchita di carbonio, nuto di carbonio, purificapurificata e frantumata
+zione e frantumazione
 della grafite cristallina
 greggia
-Segamento, o altra operazione di taglio, di marmi
+Marmi, semplicemente
+Segamento, o altra operasegati o altrimenti tagliati, zione di taglio, di marmi
+in blocchi o in lastre di
 (anche precedentemente
-segati) di spessore superiore a 25 cm
+forma quadrata o rettansegati) di spessore supegolare, di spessore uguale riore a 25 cm
+o inferiore a 25 cm
+
+43
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+ex 2516
+
+Granito, porfido, basalto,
+arenaria ed altre pietre da
+taglio o da costruzione,
+semplicemente segati o
+altrimenti tagliati, in
+blocchi o in lastre di
+forma quadrata o rettangolare, di spessore uguale
+o inferiore a 25 cm
+Dolomite calcinata
+
+Segamento, o altra operazione di taglio, della
+pietra (anche precedentemente segata) di spessore
+superiore a 25 cm
+
+Minerali, scorie e ceneri
+
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto
+
+ex capitolo 27 Combustibili minerali, oli
+minerali e prodotti della
+loro distillazione; sostanze bituminose; cere
+minerali; esclusi:
+
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto
+
+ex 2518
+ex 2519
+
+ex 2520
+
+ex 2524
+ex 2525
+ex 2530
+capitolo 26
+
+44
+
+o
+
+Calcinazione della dolomite non calcinata
+Carbonato di magnesio
+Fabbricazione a partire da
+naturale (magnesite),
+materiali di qualsiasi
+frantumato, riposto in
+voce, esclusi quelli della
+recipienti ermetici, e
+stessa voce del prodotto.
+ossido di magnesio, anche Tuttavia, il carbonato di
+puro, diverso dalla mamagnesio naturale (magnesia fusa elettricamente gnesite) può essere
+o dalla magnesia calcinata utilizzato.
+a morte (sinterizzata)
+Fabbricazione in cui il
+Gessi specialmente
+preparati per
+valore di tutti i materiali
+l’odontoiatria
+utilizzati non ecceda il
+50 % del prezzo franco
+fabbrica del prodotto
+Fibre di amianto naturali Fabbricazione a partire
+dal minerale di amianto
+(concentrato di asbesto)
+Mica in polvere
+Triturazione della mica o
+dei cascami di mica
+Terre coloranti, calcinate Calcinazione o triturazione di terre coloranti
+o polverizzate
+
+(4)
 
 0.632.401.3
 
@@ -3200,80 +3074,467 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-ex2516
+(1)
 
-Granito, porfido, basalto,
-arenaria ed altre pietre da
-taglio o da costruzione,
-semplicemente segati o
-altrimenti tagliati, in
-blocchi o in lastre di
-forma quadrata o rettangolare, di spessore uguale
-o inferiore a 25 cm
-Dolomite calcinata
+(2)
 
-Segamento, o altra operazione di taglio, di pietre
-(anche precedentemente
-segate) di spessore superiore a 25 cm
+(3)
 
-Minerali, scorie e ceneri
+ex 2707
 
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
+Oli nei quali i costituenti
+aromatici superano, in
+peso, i costituenti non
+aromatici, analoghi agli
+oli minerali provenienti
+dalla distillazione dei
+catrami di carbon fossile
+ottenuti ad alta temperatura, distillanti più del 65 %
+del loro volume fino a
+250 °C (comprese le
+miscele di benzine e di
+benzolo), destinati ad
+essere utilizzati come
+carburanti o come combustibili
+
+ex 2709
+2710
+
+2711
+
+12
+13
+14
+
+o
+
+(4)
+
+Operazioni di raffinazione
+e/o uno o diversi trattamenti specifici12
+o
+Altre operazioni in cui
+tutti i materiali utilizzati
+devono essere classificati
+in una voce diversa da
+quella del prodotto.
+Tuttavia, materiali della
 stessa voce del prodotto
-
-ex capitolo 27 Combustibili minerali, oli
-minerali e prodotti della
-loro distillazione; sostanze bituminose; cere
-minerali, esclusi:
-
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
+possono essere utilizzati a
+condizione che il loro
+valore totale non ecceda il
+50 % del prezzo franco
+fabbrica del prodotto
+Distillazione pirogenica
+Oli greggi di minerali
+bituminosi
+dei minerali bituminosi
+Oli di petrolio o di mine- Operazioni di raffinazione
+rali bituminosi, diversi
+e/o uno o diversi trattadagli oli greggi; prepara- menti specifici13
+zioni non nominate né
+o
+comprese altrove, contenenti, in peso, 70 % o più Altre operazioni in cui
+tutti i materiali utilizzati
+di oli di petrolio o di
+devono essere classificati
+minerali bituminosi e
+delle quali tali oli costitui- in una voce diversa da
+scono il componente base; quella del prodotto.
+Tuttavia, materiali della
+residui di oli
 stessa voce del prodotto
+possono essere utilizzati a
+condizione che il loro
+valore totale non ecceda il
+50 % del prezzo franco
+fabbrica del prodotto
+Gas di petrolio ed altri
+Operazioni di raffinazione
+idrocarburi gassosi
+e/o uno o diversi trattamenti specifici14
+o
 
-ex2518
-ex2519
+Le condizioni particolari relative ai «trattamenti specifici» sono esposte nelle note
+introduttive 7.1 e 7.3.
+Le condizioni particolari relative ai «trattamenti specifici» sono esposte nella nota
+introduttiva 7.2.
+Le condizioni particolari relative ai «trattamenti specifici» sono esposte nella nota
+introduttiva 7.2.
 
-ex2520
+45
 
-ex2524
-ex2525
-ex2530
-capitolo 26
+0.632.401.3
 
-Calcinazione della dolomite non calcinata
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+2712
+
+2713
+
+15
+16
+
+46
+
+o
+
+(4)
+
+Altre operazioni in cui
+tutti i materiali utilizzati
+devono essere classificati
+in una voce diversa da
+quella del prodotto.
+Tuttavia, materiali della
+stessa voce del prodotto
+possono essere utilizzati a
+condizione che il loro
+valore totale non ecceda il
+50 % del prezzo franco
+fabbrica del prodotto
+Operazioni di raffinazione
+e/o uno o diversi trattamenti specifici15
+o
+
+Vaselina; paraffina, cera
+di petrolio microcristallina, «slack wax», ozocerite, cera di lignite, cera di
+torba, altre cere minerali e
+prodotti simili ottenuti per Altre operazioni in cui
+tutti i materiali utilizzati
+sintesi o con altri procedevono essere classificati
+dimenti, anche colorati
+in una voce diversa da
+quella del prodotto.
+Tuttavia, materiali della
+stessa voce del prodotto
+possono essere utilizzati a
+condizione che il loro
+valore totale non ecceda il
+50 % del prezzo franco
+fabbrica del prodotto
+Coke di petrolio, bitume
+Operazioni di raffinazione
+di petrolio ed altri residui e/o uno o diversi trattadegli oli di petrolio o di
+menti specifici16
+minerali bituminosi
+o
+Altre operazioni in cui
+tutti i materiali utilizzati
+devono essere classificati
+in una voce diversa da
+quella del prodotto.
+Tuttavia, materiali della
+stessa voce del prodotto
+possono essere utilizzati a
+condizione che il loro
+valore totale non ecceda il
+50 % del prezzo franco
+fabbrica del prodotto
+
+Le condizioni particolari relative ai «trattamenti specifici» sono esposte nella nota
+introduttiva 7.2.
+Le condizioni particolari relative ai «trattamenti specifici» sono esposte nelle note
+introduttive 7.1 e 7.3.
+
+0.632.401.3
+
+Prot. n. 3
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+2714
+
+Bitumi ed asfalti, naturali; Operazioni di raffinazione
+scisti e sabbie bituminosi; e/o uno o diversi trattaasfaltiti e rocce asfaltiche menti specifici17
+o
+Altre operazioni in cui
+tutti i materiali utilizzati
+devono essere classificati
+in una voce diversa da
+quella del prodotto.
+Tuttavia, materiali della
+stessa voce del prodotto
+possono essere utilizzati a
+condizione che il loro
+valore totale non ecceda il
+50 % del prezzo franco
+fabbrica del prodotto
+Miscele bituminose a base Operazioni di raffinazione
+e/o uno o diversi trattadi asfalto o di bitume
+menti specifici18
+naturali, di bitume di
+petrolio, di catrame
+o
+minerale o di pece di
+Altre operazioni in cui
+catrame minerale (per
+esempio: mastici bitumi- tutti i materiali utilizzati
+devono essere classificati
+nosi, «cut-backs»)
+in una voce diversa da
+quella del prodotto.
+Tuttavia, materiali della
+stessa voce del prodotto
+possono essere utilizzati a
+condizione che il loro
+valore totale non ecceda il
+50 % del prezzo franco
+fabbrica del prodotto
+
+2715
+
+ex capitolo 28 Prodotti chimici inorganici; composti inorganici od
+organici di metalli preziosi, di elementi radioattivi,
+di metalli delle terre rare
+o di isotopi, esclusi:
+
+17
+18
+
+o
+
 Fabbricazione a partire da
-Carbonato di magnesio
 materiali di qualsiasi
-naturale (magnesite),
 voce, esclusi quelli della
-macinato, riposto in
 stessa voce del prodotto.
-recipienti ermetici e
-ossido di magnesio, anche Tuttavia, il carbonato di
-puro, diverso dalla mamagnesio naturale
-gnesia fusa elettricamente (magnesite) può essere
-o dalla magnesia calcinata utilizzato
-a morte (sinterizzata)
+Tuttavia, materiali della
+stessa voce del prodotto
+possono essere utilizzati a
+condizione che il loro
+valore totale non ecceda il
+20 % del prezzo franco
+fabbrica del prodotto
+
+(4)
+
 Fabbricazione in cui il
-Gessi specialmente
-preparati per
+valore di tutti i materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
+
+Le condizioni particolari relative ai «trattamenti specifici» sono esposte nelle note
+introduttive 7.1 e 7.3.
+Le condizioni particolari relative ai «trattamenti specifici» sono esposte nelle note
+introduttive 7.1 e 7.3.
+
+47
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+ex 2805
+
+«Mischmetall»
+
+ex 2811
+
+ex 2833
+
+ex 2840
+
+ex 2852
+
+(4)
+
+Fabbricazione per trattamento termico o elettrolitico in cui il valore di tutti
+i materiali utilizzati non
+ecceda il 50 % del prezzo
+franco fabbrica del
+prodotto
+Triossido di zolfo
+Fabbricazione a partire
+Fabbricazione in cui il
+da diossido di zolfo
+valore di tutti i materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
+Solfato di alluminio
+Fabbricazione in cui il
 valore di tutti i materiali
-l’odontoiatria
 utilizzati non ecceda il
 50 % del prezzo franco
 fabbrica del prodotto
-Fibre di amianto
+Perborato di sodio
+Fabbricazione a partire da Fabbricazione in cui il
+tetraborato di disodio
+valore di tutti i matepentaidrato
+riali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
+Composti del mercurio di Fabbricazione a partire da Fabbricazione in cui il
+valore di tutti i mateeteri interni e loro derivati materiali di qualsiasi
+alogenati, solfonati, nitrati voce. Tuttavia, il valore di riali utilizzati non
+o nitrosi
+tutti i materiali della voce ecceda il 40 % del
+prezzo franco fabbrica
+2909 utilizzati non deve
+del prodotto
+eccedere il 20 % del
+prezzo franco fabbrica del
+prodotto
+Composti del mercurio di
+acidi nucleici e loro sali,
+di costituzione chimica
+definita o no; altri composti eterociclici
+
+48
+
+o
+
 Fabbricazione a partire da
-minerale di amianto
-(concentrato di asbesto)
-Mica in polvere
-Triturazione della mica o
-dei residui di mica
-Terre coloranti, calcinate Calcinazione o triturazione di terre coloranti
-o polverizzate
+materiali di qualsiasi
+voce. Tuttavia, il valore di
+tutti i materiali delle voci
+2852, 2932, 2933 e 2934
+utilizzati non deve eccedere il 20 % del prezzo
+franco fabbrica del
+prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
+
+0.632.401.3
+
+Prot. n. 3
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+ex capitolo 29 Prodotti chimici organici,
+esclusi:
+
+ex 2901
+
+Idrocarburi aciclici
+utilizzati come carburanti
+o come combustibili
+
+ex 2902
+
+Cicloparaffinici e cicloolefinici (diversi dagli
+azuleni), benzene, toluene, xileni, destinati ad
+essere utilizzati come
+carburanti o come
+combustibili
+
+19
+20
+
+o
+
+Fabbricazione a partire
+da materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto.
+Tuttavia, materiali della
+stessa voce del prodotto
+possono essere utilizzati a
+condizione che il loro
+valore totale non ecceda il
+20 % del prezzo franco
+fabbrica del prodotto
+Operazioni di raffinazione
+e/o uno o diversi trattamenti specifici19
+o
+Altre operazioni in cui
+tutti i materiali utilizzati
+devono essere classificati
+in una voce diversa da
+quella del prodotto.
+Tuttavia, materiali della
+stessa voce del prodotto
+possono essere utilizzati a
+condizione che il loro
+valore totale non ecceda il
+50 % del prezzo franco
+fabbrica del prodotto
+Operazioni di raffinazione
+e/o uno o diversi trattamenti specifici20
+o
+Altre operazioni in cui
+tutti i materiali utilizzati
+devono essere classificati
+in una voce diversa da
+quella del prodotto.
+Tuttavia, materiali della
+stessa voce del prodotto
+possono essere utilizzati a
+condizione che il loro
+valore totale non ecceda il
+50 % del prezzo franco
+fabbrica del prodotto
+
+(4)
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
+
+Le condizioni particolari relative ai «trattamenti specifici» sono esposte nelle note
+introduttive 7.1 e 7.3.
+Le condizioni particolari relative ai «trattamenti specifici» sono esposte nelle note
+introduttive 7.1 e 7.3.
 
 49
 
@@ -3289,385 +3550,17 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-ex2707
+(1)
 
-Oli in cui i costituenti
-aromatici superano, in
-peso, i costituenti non
-aromatici, trattandosi di
-prodotti analoghi agli oli
-di minerali provenienti
-dalla distillazione dei
-catrami di carbon fossile
-ottenuti ad alta temperatura distillanti più del 65 %
-del loro volume fino a
-250 °C (comprese le
-miscele di benzine e di
-benzolo), destinati ad
-essere utilizzati come
-carburanti o come combustibili
-Oli greggi di minerali
-bituminosi
-Oli di petrolio o di minerali bituminosi, diversi
-dagli oli greggi; preparazioni non nominate né
-comprese altrove, contenenti, in peso, 70 % o più
-di oli di petrolio e di
-minerali bituminosi e
-delle quali tali oli costituiscono il componente base;
-residui di oli
+(2)
 
-Operazioni di raffinazione
-e/o uno o diversi trattamenti specifici9
-o
-Altre operazioni in cui
-tutti i materiali utilizzati
-sono classificati in una
-voce diversa da quella del
-prodotto. Tuttavia, materiali della stessa voce del
-prodotto possono essere
-utilizzati a condizione che
-il loro valore totale non
-ecceda il 50 % del prezzo
-franco fabbrica del
-prodotto
+(3)
 
-ex2709
-2710
-
-9
-10
-
-50
-
-Distillazione pirogenica
-dei minerali bituminosi
-Operazioni di raffinazione
-e/o uno o diversi trattamenti specifici10
-o
-Altre operazioni in cui
-tutti i materiali utilizzati
-sono classificati in una
-voce diversa da quella del
-prodotto. Tuttavia, materiali della stessa voce del
-prodotto possono essere
-utilizzati a condizione che
-il loro valore totale non
-ecceda il 50 % del prezzo
-franco fabbrica del
-prodotto
-
-Le condizioni particolari relative ai «trattamenti specifici» sono esposte nelle note introduttive 7.1 e 7.3.
-Le condizioni particolari relative ai «trattamenti specifici» sono esposte nella nota introduttiva 7.2.
-
-0.632.401.3
-
-Prot. n. 3
-
-Voce SA
-
-Designazione delle merci
-
-2711
-
-Gas di petrolio ed altri
-idrocarburi gassosi
-
-2712
-
-11
-12
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-Operazioni di raffinazione
-e/o uno o diversi trattamenti specifici11
-o
-Altre operazioni in cui
-tutti i materiali utilizzati
-sono classificati in una
-voce diversa da quella del
-prodotto. Tuttavia, materiali della stessa voce del
-prodotto possono essere
-utilizzati a condizione che
-il loro valore totale non
-ecceda il 50 % del prezzo
-franco fabbrica del
-prodotto
-Vaselina; paraffina, cera
-Operazioni di raffinazione
-di petrolio microcristalli- e/o uno o diversi trattana, «slack wax», ozoceri- menti specifici12
-te, cera di lignite, cera di o
-torba, altre cere minerali e
-prodotti simili ottenuti per Altre operazioni in cui
-tutti i materiali utilizzati
-sintesi o con altri procesono classificati in una
-dimenti, anche colorati
-voce diversa da quella del
-prodotto. Tuttavia, materiali della stessa voce del
-prodotto possono essere
-utilizzati a condizione che
-il loro valore totale non
-ecceda il 50 % del prezzo
-franco fabbrica del
-prodotto
-
-Le condizioni particolari relative ai «trattamenti specifici» sono esposte nella nota introduttiva 7.2.
-Le condizioni particolari relative ai «trattamenti specifici» sono esposte nella nota introduttiva 7.2.
-
-51
-
-0.632.401.3
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Voce SA
-
-Designazione delle merci
-
-2713
-
-Coke di petrolio, bitume
-di petrolio ed altri residui
-degli oli di petrolio o di
-minerali bituminosi
-
-2714
-
-13
-14
-
-52
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-Operazioni di raffinazione
-e/o uno o diversi trattamenti specifici13
-o
-Altre operazioni in cui
-tutti i materiali utilizzati
-sono classificati in una
-voce differente da quella
-del prodotto. Tuttavia,
-materiali della stessa voce
-del prodotto possono
-essere utilizzati a condizione che il loro valore
-totale non ecceda il 50 %
-del prezzo franco fabbrica
-del prodotto
-Bitumi ed asfalti, naturali; Operazioni di raffinazione
-scisti e sabbie bituminosi; e/o uno o diversi trattaasfaltiti e rocce asfaltiche menti specifici14
-o
-Altre operazioni in cui
-tutti i materiali utilizzati
-sono classificati in una
-voce diversa da quella del
-prodotto. Tuttavia, materiali della stessa voce del
-prodotto possono essere
-utilizzati a condizione che
-il loro valore totale non
-ecceda il 50 % del prezzo
-franco fabbrica del
-prodotto
-
-Le condizioni particolari relative ai «trattamenti specifici» sono esposte nelle note introduttive 7.1 e 7.3.
-Le condizioni particolari relative ai «trattamenti specifici» sono esposte nelle note introduttive 7.1 e 7.3.
-
-0.632.401.3
-
-Prot. n. 3
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-2715
-
-Miscele bituminose a base
-di asfalto o di bitume
-naturali, di bitume di
-petrolio, di catrame
-minerale o di pece di
-catrame minerale (per
-esempio: mastici bituminosi, «cut-backs»)
-
-Operazioni di raffinazione
-e/o uno o diversi trattamenti specifici15
-o
-Altre operazioni in cui
-tutti i materiali utilizzati
-sono classificati in una
-voce diversa da quella del
-prodotto. Tuttavia, materiali della stessa voce del
-prodotto possono essere
-utilizzati a condizione che
-il loro valore totale non
-ecceda il 50 % del prezzo
-franco fabbrica del
-prodotto
-
-ex capitolo 28 Prodotti chimici inorganici; composti inorganici od
-organici di metalli preziosi, di elementi radioattivi,
-di metalli delle terre rare
-o di isotopi, esclusi:
-
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto.
-Tuttavia, materiali della
-stessa voce del prodotto
-possono essere utilizzati a
-condizione che il loro
-valore totale non ecceda il
-20 % del prezzo franco
-fabbrica del prodotto
-Fabbricazione per trattamento termico o elettrolitico in cui il valore di tutti
-i materiali utilizzati non
-ecceda il 50 % del prezzo
-franco fabbrica del
-prodotto
-Fabbricazione a partire da
-diossido di zolfo
-
-ex2805
-
-«Mischmetall»
-
-ex2811
-
-Triossido di zolfo
-
-ex2833
-
-Solfato di alluminio
-
-15
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
-
-Fabbricazione in cui il
-valore di tutti i materiali
-utilizzati non ecceda il
-50 % del prezzo franco
-fabbrica del prodotto
-
-Le condizioni particolari relative ai «trattamenti specifici» sono esposte nelle note introduttive 7.1 e 7.3.
-
-53
-
-0.632.401.3
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-ex2840
-
-Perborato di sodio
-
-Fabbricazione a partire da Fabbricazione in cui il
-valore di tutti i matetetraborato bisodico
-pentaidrato
-riali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
-
-ex capitolo 29 Prodotti chimici organici,
-esclusi:
-
-ex2901
-
-16
-
-54
-
-Idrocarburi aciclici
-utilizzati come carburanti
-o come combustibili
-
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto.
-Tuttavia, materiali della
-stessa voce del prodotto
-possono essere utilizzati a
-condizione che il loro
-valore totale non ecceda il
-20 % del prezzo franco
-fabbrica del prodotto
-Operazioni di raffinazione
-e/o uno o diversi trattamenti specifici16
-o
-Altre operazioni in cui
-tutti i materiali utilizzati
-sono classificati in una
-voce differente da quella
-del prodotto. Tuttavia,
-materiali della stessa voce
-del prodotto possono
-essere utilizzati a condizione che il loro valore
-totale non ecceda il 50 %
-del prezzo franco fabbrica
-del prodotto
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
-
-Le condizioni particolari relative ai «trattamenti specifici» sono esposte nelle note introduttive 7.1 e 7.3.
-
-0.632.401.3
-
-Prot. n. 3
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-ex2902
-
-Cicloparaffinici e cicloolefinici (diversi
-dall’azulene), benzene,
-toluene e xileni, destinati
-ad essere utilizzati come
-carburanti o come combustibili
-
-ex2905
+ex 2905
 
 Alcolati metallici di
-questa voce e di etanolo
+alcoli di questa voce e
+di etanolo
 
 2915
 
@@ -3678,36 +3571,22 @@ perossidi e perossiacidi;
 loro derivati alogenati,
 solfonati, nitrati o nitrosi
 
-ex2932
+ex 2932
 
 – Eteri interni e loro
-derivati alogenati, solfonati, nitrati o nitrosi
+derivati alogenati,
+solfonati, nitrati o
+nitrosi
 
-Operazioni di raffinazione
-e/o uno o diversi trattamenti specifici17
-o
-Altre operazioni in cui
-tutti i materiali utilizzati
-sono classificati in una
-voce differente da quella
-del prodotto. Tuttavia,
-materiali della stessa voce
-del prodotto possono
-essere utilizzati a condizione che il loro valore
-totale non ecceda il 50 %
-del prezzo franco fabbrica
-del prodotto
 Fabbricazione a partire da
 materiali di qualsiasi
-voce, compresi gli altri
-materiali della voce 2905.
-Tuttavia, gli alcolati
-metallici di questa voce
-possono essere utilizzati a
-condizione che il loro
-valore totale non ecceda il
-20 % del prezzo franco
-fabbrica del prodotto
+voce, inclusi altri materiali della voce 2905. Si
+possono tuttavia utilizzare
+gli alcolati metallici di
+questa voce purché il loro
+valore non ecceda il 20 %
+del prezzo franco fabbrica
+del prodotto
 Fabbricazione a partire da
 materiali di qualsiasi
 voce. Tuttavia, il valore di
@@ -3731,124 +3610,58 @@ materiali di qualsiasi voce
 emiacetali interni; loro
 derivati alogenati, solfonati, nitrati o nitrosi
 
-17
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
-
-Le condizioni particolari relative ai «trattamenti specifici» sono esposte nelle note introduttive 7.1 e 7.3.
-
-55
-
-0.632.401.3
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Voce SA
-
-Designazione delle merci
-
 2933
-
-Composti eterociclici con
-uno o più eteroatomi di
-solo azoto
 
 2934
 
-ex2939
+50
 
-Fabbricazione a partire da
+o
+
+(4)
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
+Composti eterociclici con Fabbricazione a partire da Fabbricazione in cui il
+valore di tutti i mateuno o più eteroatomi di
 materiali di qualsiasi
-voce. Tuttavia, il valore di
-tutti i materiali delle voci
-2932 e 2933 utilizzati non
-deve eccedere il 20 % del
+solo azoto
+voce. Tuttavia, il valore di riali utilizzati non
+tutti i materiali delle voci ecceda il 40 % del
+2932 e 2933 utilizzati non prezzo franco fabbrica
+deve eccedere il 20 % del del prodotto
 prezzo franco fabbrica del
 prodotto
-Acidi nucleici e loro sali, Fabbricazione a partire da
-di costituzione chimica
+Acidi nucleici e loro sali, Fabbricazione a partire da Fabbricazione in cui il
+valore di tutti i matedi costituzione chimica
 materiali di qualsiasi
-definita o no; altri compo- voce. Tuttavia, il valore di
+definita o no; altri compo- voce. Tuttavia, il valore di riali utilizzati non
 sti eterociclici
-tutti i materiali delle voci
-2932, 2933 e 2934 utilizzati non deve eccedere il
+tutti i materiali delle voci ecceda il 40 % del
+2932, 2933 e 2934 utiliz- prezzo franco fabbrica
+zati non deve eccedere il del prodotto
 20 % del prezzo franco
 fabbrica del prodotto
-Fabbricazione in cui il
-Concentrati di paglia di
-papavero contenenti, in
-valore di tutti i materiali
-peso, 50 % o più di
-utilizzati non ecceda il
-alcaloidi
-50 % del prezzo franco
-fabbrica del prodotto
-
-ex capitolo 30 Prodotti farmaceutici,
-esclusi:
-
-3002
-
-56
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-Sangue umano; sangue
-animale preparato per usi
-terapeutici, profilattici o
-diagnostici; sieri specifici,
-altre frazioni del sangue,
-prodotti immunologici
-modificati, anche ottenuti
-mediante procedimenti
-biotecnologici; vaccini,
-tossine, colture di microorganismi (esclusi i
-lieviti) e prodotti simili:
-
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto.
-Tuttavia, materiali della
-stessa voce del prodotto
-possono essere utilizzati a
-condizione che il loro
-valore totale non ecceda il
-20 % del prezzo franco
-fabbrica del prodotto
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
 
 0.632.401.3
 
@@ -3862,75 +3675,82 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-– Prodotti composti da
+(1)
+
+(2)
+
+(3)
+
+ex 2939
+
+Concentrati di paglia di
+papavero contenenti, in
+peso, 50 % o più di
+alcaloidi
+
+Fabbricazione in cui il
+valore di tutti i materiali
+utilizzati non ecceda il
+50 % del prezzo franco
+fabbrica del prodotto
+
+ex capitolo 30 Prodotti farmaceutici,
+esclusi:
+
+3002
+
+Sangue umano; sangue
+animale preparato per usi
+terapeutici, profilattici o
+diagnostici; sieri specifici,
+altre frazioni del sangue,
+prodotti immunologici
+modificati, anche ottenuti
+mediante procedimenti
+biotecnologici; vaccini,
+tossine, colture di microorganismi (esclusi i
+lieviti) e prodotti simili:
+– Prodotti costituiti da
 due o più elementi mescolati per uso terapeutico o profilattico oppure da prodotti non
 mescolati per la stessa
 utilizzazione, presentati sotto forma di dosi o
 condizionati per la
 vendita al minuto
 
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, compresi gli altri
-materiali della voce 3002.
-Tuttavia, materiali corrispondenti alla presente
-descrizione possono
-essere utilizzati a condizione che il loro valore
-totale non ecceda il 20 %
-del prezzo franco fabbrica
-del prodotto
+o
 
-– altri:
-– Sangue umano
+(4)
 
 Fabbricazione a partire da
 materiali di qualsiasi
-voce, compresi gli altri
-materiali della voce 3002.
-Tuttavia, materiali corrispondenti alla presente
-descrizione possono
-essere utilizzati a condizione che il loro valore
-totale non ecceda il 20 %
-del prezzo franco fabbrica
-del prodotto
-– Sangue animale
-Fabbricazione a partire da
-preparato per usi te- materiali di qualsiasi
-rapeutici o profilat- voce, compresi gli altri
-tici
-materiali della voce 3002.
-Tuttavia, materiali corrispondenti alla presente
-descrizione possono
-essere utilizzati a condizione che il loro valore
-totale non ecceda il 20 %
-del prezzo franco fabbrica
-del prodotto
-– Frazioni di sangue
-Fabbricazione a partire da
-diverse da antisieri, materiali di qualsiasi
-emoglobina, globu- voce, compresi gli altri
-line del sangue e
-materiali della voce 3002.
-siero-globuline
-Tuttavia, materiali corrispondenti alla presente
-descrizione possono
-essere utilizzati a condizione che il loro valore
-totale non ecceda il 20 %
-del prezzo franco fabbrica
-del prodotto
+voce, esclusi quelli della
+stessa voce del prodotto.
+Tuttavia, materiali della
+stessa voce del prodotto
+possono essere utilizzati a
+condizione che il loro
+valore totale non ecceda il
+20 % del prezzo franco
+fabbrica del prodotto
 
-57
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, inclusi altri materiali della voce 3002. Possono tuttavia essere utilizzati materiali corrispondenti
+alla stessa designazione
+del prodotto purché il loro
+valore totale non ecceda il
+20 % del prezzo franco
+fabbrica del prodotto
+
+– altri
+
+51
 
 0.632.401.3
 
-Voce SA
-
-3003 e
-3004
-
-58
-
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
 
 Designazione delle merci
 
@@ -3938,37 +3758,109 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
+(1)
+
+(2)
+
+(3)
+
+– Sangue umano
+
+o
+
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, inclusi altri materiali della voce 3002.
+Possono tuttavia essere
+utilizzati materiali corrispondenti alla stessa
+designazione del prodotto
+purché il loro valore totale
+non ecceda il 20 % del
+prezzo franco fabbrica del
+prodotto
+– Sangue animale
+Fabbricazione a partire da
+preparato per usi te- materiali di qualsiasi
+rapeutici o profilat- voce, inclusi altri materiatici
+li della voce 3002. Possono tuttavia essere utilizzati materiali corrispondenti
+alla stessa designazione
+del prodotto purché il loro
+valore totale non ecceda il
+20 % del prezzo franco
+fabbrica del prodotto
+– Frazioni di sangue
+Fabbricazione a partire da
+diverse da sieri spe- materiali di qualsiasi
+cifici, emoglobina, voce, inclusi altri materiaglobuline del sangue li della voce 3002. Possoe siero-globuline
+no tuttavia essere utilizzati materiali corrispondenti
+alla stessa designazione
+del prodotto purché il loro
+valore totale non ecceda il
+20 % del prezzo franco
+fabbrica del prodotto
 – Emoglobina, globu- Fabbricazione a partire da
 line del sangue e
 materiali di qualsiasi
 siero-globuline
-voce, compresi gli altri
-materiali della voce 3002.
-Tuttavia, materiali corrispondenti alla presente
-descrizione possono
-essere utilizzati a condizione che il loro valore
-totale non ecceda il 20 %
-del prezzo franco fabbrica
-del prodotto
+voce, inclusi altri materiali della voce 3002. Possono tuttavia essere utilizzati materiali corrispondenti
+alla stessa designazione
+del prodotto purché il loro
+valore totale non ecceda il
+20 % del prezzo franco
+fabbrica del prodotto
 – altri
 Fabbricazione a partire da
 materiali di qualsiasi
-voce, compresi gli altri
+voce, inclusi altri
 materiali della voce 3002.
-Tuttavia, materiali corrispondenti alla presente
-descrizione possono
-essere utilizzati a condizione che il loro valore
-totale non ecceda il 20 %
-del prezzo franco fabbrica
-del prodotto
+Possono tuttavia essere
+utilizzati materiali
+corrispondenti alla stessa
+designazione del prodotto
+purché il loro valore totale
+
+52
+
+(4)
+
+0.632.401.3
+
+Prot. n. 3
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+o
+
+(4)
+
+non ecceda il 20 % del
+prezzo franco fabbrica del
+prodotto
+3003 e 3004
+
+ex 3006
+
 Medicamenti (esclusi i
 prodotti delle voci 3002,
 3005 o 3006):
 – ottenuti a partire da
-Fabbricazione a partire da
 amicacina della voce
-materiali di qualsiasi
 2941
+
+Fabbricazione a partire da
+materiali di qualsiasi
 voce, esclusi quelli della
 stessa voce del prodotto.
 Tuttavia, materiali delle
@@ -3985,14 +3877,45 @@ quelli della stessa voce
 del prodotto. Tuttavia,
 materiali delle voci
 3003 o 3004 possono
-essere utilizzati a condizione che il loro
-valore totale non ecceda il 20 % del prezzo
+essere utilizzati a condizione che il loro valore totale non ecceda
+il 20 % del prezzo
 franco fabbrica del
 prodotto, e
+– in cui il valore di tutti i
+materiali utilizzati non
+ecceda il 50 % del
+prezzo franco fabbrica
+del prodotto
+Rifiuti farmaceutici di cui L’origine del prodotto
+alla nota 4 k) di questo
+nella sua classificazione
+capitolo
+originaria deve essere
+conservata
+– Barriere antiaderenziali
+sterili per la chirurgia o
+l’odontoiatria,
+riassorbibili o non
+riassorbibili
+– di plastica
+Fabbricazione in cui il
+valore di tutti i materiali
+del capitolo 39 utilizzati
+non ecceda il 20 % del
+prezzo franco fabbrica del
+prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 25 % del
+prezzo franco fabbrica
+del prodotto
+
+53
 
 0.632.401.3
 
-Prot. n. 3
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
 Voce SA
 
@@ -4002,18 +3925,54 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-– in cui il valore di tutti i
-materiali utilizzati non
-ecceda il 50 % del
+(1)
+
+(2)
+
+(3)
+
+– in tessuto
+
+Fabbricazione a partire
+da21:
+– fibre naturali,
+– fibre sintetiche o
+artificiali, in fiocco,
+non cardate né pettinate,
+né altrimenti preparate per
+la filatura
+o
+– materiali chimici o
+paste tessili
+Fabbricazione in cui il
+valore di tutti i materiali
+utilizzati non ecceda il
+50 % del prezzo franco
+fabbrica del prodotto
+
+Dispositivi per stomia
+
+o
+
+ex capitolo 31 Concimi, esclusi:
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto
-ex3006
 
-Rifiuti farmaceutici
-elencati nella nota 4 k) di
-questo capitolo
+ex 3105
 
-ex capitolo 31 Concimi; esclusi:
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
+
+21
+
+54
 
 Fabbricazione a partire da
 materiali di qualsiasi
@@ -4048,35 +4007,88 @@ prodotti:
 franco fabbrica del
 – nitrato di sodio
 prodotto, e
-– calciocianammide
+– calciocianamide
 – in cui il valore di tutti i
 materiali utilizzati non
 – solfato di potassio
 ecceda il 50 % del
-– solfato di magnesio e
+– solfato di potassio e di
 prezzo franco fabbrica
-di potassio
+magnesio
 del prodotto
 
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
+(4)
 
-ex3105
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
 
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
+0.632.401.3
+
+Prot. n. 3
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
 
 ex capitolo 32 Estratti per concia o per
 tinta; tannini e loro
-derivati; pigmenti ed altre
+derivati; pigmenti e altre
 sostanze coloranti; pitture
-e vernici; mastici; inchiostri, esclusi:
+e vernici; mastici; inchiostri; esclusi:
+
+ex 3201
+
+Tannini e loro sali, eteri,
+esteri e altri derivati
+
+3205
+
+Lacche coloranti; preparazioni a base di lacche
+coloranti, previste nella
+nota 3 di questo capitolo22
+
+ex capitolo 33 Oli essenziali e resinoidi;
+prodotti per profumeria o
+per toletta preparati e
+preparazioni cosmetiche,
+esclusi:
+
+22
+
+o
+
+(4)
+
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto.
+Tuttavia, materiali della
+stessa voce del prodotto
+possono essere utilizzati a
+condizione che il loro
+valore totale non ecceda il
+20 % del prezzo franco
+fabbrica del prodotto
+Fabbricazione a partire da
+estratti per concia di
+origine vegetale
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
 
 Fabbricazione a partire da
 materiali di qualsiasi
@@ -4096,7 +4108,31 @@ ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto
 
-59
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
+Fabbricazione a partire da Fabbricazione in cui il
+materiali di qualsiasi
+valore di tutti i matevoce, esclusi quelli delle
+riali utilizzati non
+voci 3203, 3204 e 3205.
+ecceda il 40 % del
+prezzo franco fabbrica
+Tuttavia, materiali della
+voce 3205 possono essere del prodotto
+utilizzati a condizione che
+il loro valore totale non
+ecceda il 20 % del prezzo
+franco fabbrica del
+prodotto
+
+La nota 3 del capitolo 32 precisa che si tratta di preparazioni dei tipi utilizzati per colorare
+qualsiasi materiale, o di preparazioni utilizzate quali ingredienti nella fabbricazione di
+preparazioni coloranti, purché non siano classificate in un’altra voce del capitolo 32.
+
+55
 
 0.632.401.3
 
@@ -4110,111 +4146,47 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-ex3201
+(1)
 
-Tannini e loro sali, eteri,
-esteri e altri derivati
+(2)
 
-3205
-
-Lacche coloranti; preparazioni a base di lacche
-coloranti, previste nella
-nota 3 di questo capitolo18
-
-Fabbricazione a partire da Fabbricazione in cui il
-estratti per concia di
-valore di tutti i mateorigine vegetale
-riali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
-Fabbricazione a partire da Fabbricazione in cui il
-materiali di qualsiasi
-valore di tutti i matevoce, esclusi quelli delle riali utilizzati non
-voci 3203, 3204 e 3205.
-ecceda il 40 % del
-prezzo franco fabbrica
-Tuttavia, materiali della
-voce 3205 possono essere del prodotto
-utilizzati a condizione che
-il loro valore totale non
-ecceda il 20 % del prezzo
-franco fabbrica del
-prodotto
-
-ex capitolo 33 Oli essenziali e resinoidi;
-prodotti per profumeria o
-per toletta preparati e
-preparazioni cosmetiche,
-esclusi:
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
+(3)
 
 3301
 
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
-
-18
-
-19
-
-60
-
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto.
-Tuttavia, materiali della
-stessa voce del prodotto
-possono essere utilizzati a
-condizione che il loro
-valore totale non ecceda il
-20 % del prezzo franco
-fabbrica del prodotto
-Oli essenziali (deterpenati Fabbricazione a partire da
-o no) compresi quelli detti materiali di qualsiasi
-«concreti»o «assoluti»;
-voce, compresi materiali
-resinoidi; oleoresine
-di un «gruppo»19 diverso
-di questa stessa voce.
+Oli essenziali (deterpenati
+o no) compresi quelli detti
+«concreti» o «assoluti»;
+resinoidi; oloresine
 d’estrazione; soluzioni
-Tuttavia, materiali dello
-concentrate di oli essenstesso gruppo del prodotto
-ziali nei grassi, negli oli
-possono essere utilizzati a
+concentrate di oli essenziali nei grassi, negli oli
 fissi, nelle cere o nei
-prodotti analoghi, ottenute condizione che il loro
-per «enfleurage» o mace- valore totale non ecceda il
-razione; sottoprodotti
-20 % del prezzo franco
+prodotti analoghi, ottenute
+per «enfleurage» o macerazione; sottoprodotti
 terpenici residuali della
-fabbrica del prodotto
 deterpenazione degli oli
 essenziali; acque distillate
 aromatiche e soluzioni
 acquose di oli essenziali
 
-La nota 3 del capitolo 32 precisa che si tratta di preparazioni del tipo utilizzato per colorare qualsiasi materiale, o di preparazioni utilizzate quali ingredienti nella fabbricazione di
-coloranti, purché non siano classificate in un’altra voce del capitolo 32.
-Per «gruppo» si intende una parte della descrizione della voce separata dal resto da un
-punto e virgola.
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, compresi i materiali
+di un «gruppo»23 diverso
+di questa stessa voce.
+Tuttavia, materiali dello
+stesso gruppo del prodotto
+possono essere utilizzati a
+condizione che il loro
+valore totale non ecceda il
+20 % del prezzo franco
+fabbrica del prodotto
 
-0.632.401.3
-
-Prot. n. 3
-
-Voce SA
-
-Designazione delle merci
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
 
 ex capitolo 34 Saponi, agenti organici di
 superficie, preparazioni
@@ -4226,29 +4198,12 @@ paste per modelli; «cere
 per l’odontoiatria» e
 composizioni per
 l’odontoiatria a base di
-gesso, esclusi:
-ex3403
+gesso; esclusi:
+ex 3403
 Preparazioni lubrificanti
 contenenti meno del 70 %
 in peso di oli di petrolio o
 di minerali bituminosi
-
-3404
-
-Cere artificiali e cere
-preparate:
-– a base di paraffine, di
-cere di petrolio o di
-minerali bituminosi, di
-residui paraffinici
-
-– altri
-
-20
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
 
 Fabbricazione a partire da
 materiali di qualsiasi
@@ -4268,8 +4223,17 @@ ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto
 
+23
+24
+
+56
+
+o
+
+(4)
+
 Operazioni di raffinazione
-e/o uno o diversi trattamenti specifici20
+e/o uno o diversi trattamenti specifici24
 o
 Altre operazioni in cui
 tutti i materiali utilizzati
@@ -4283,6 +4247,47 @@ condizione che il loro
 valore totale non ecceda il
 50 % del prezzo franco
 fabbrica del prodotto
+
+Per «gruppo» si intende una parte della designazione della voce separata dal resto da un
+punto e virgola.
+Le condizioni particolari relative ai «trattamenti specifici» sono esposte nelle note
+introduttive 7.1 e 7.3.
+
+0.632.401.3
+
+Prot. n. 3
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+3404
+
+Cere artificiali e cere
+preparate:
+– a base di paraffina, di
+cere di petrolio o di
+minerali bituminosi, di
+residui paraffinici
+
+– altre
+
+ex capitolo 35 Sostanze albuminoidi;
+prodotti a base di amidi o
+di fecole modificati; colle;
+enzimi; esclusi:
+
+o
 
 Fabbricazione a partire da
 materiali di qualsiasi
@@ -4301,29 +4306,6 @@ voce, esclusi:
 – gli oli idrogenati aventi
 il carattere delle cere
 della voce 1516,
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
-
-Le condizioni particolari relative ai «trattamenti specifici» sono esposte nelle note introduttive 7.1 e 7.3.
-
-61
-
-0.632.401.3
-
-Voce SA
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
 – gli acidi grassi non
 definiti chimicamente
 o gli alcoli grassi industriali della voce 3823,
@@ -4336,33 +4318,6 @@ condizione che il loro
 valore totale non ecceda il
 20 % del prezzo franco
 fabbrica del prodotto
-ex capitolo 35 Sostanze albuminoidi;
-prodotti a base di amidi o
-di fecole modificati; colle;
-enzimi, esclusi:
-
-3505
-
-Destrina ed altri amidi e
-fecole modificati (per
-esempio: amidi e fecole,
-pregelatinizzati od esterificati); colle a base di
-amidi o di fecole, di
-destrina o di altri amidi o
-fecole modificati:
-– eteri ed esteri di amidi
-o di fecole
-
-– altri
-
-ex3507
-
-62
-
-Enzimi preparati non
-nominati né compresi
-altrove
-
 Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli della
@@ -4375,6 +4330,58 @@ valore totale non ecceda il
 20 % del prezzo franco
 fabbrica del prodotto
 
+(4)
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
+
+57
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+3505
+
+Destrina ed altri amidi e
+fecole modificati (per
+esempio: amidi e fecole
+pregelatinizzati od esterificati); colle a base di
+amidi o di fecole, di
+destrina o di altri amidi o
+fecole modificati:
+– Eteri ed esteri di amidi
+o di fecole
+
+– altri
+
+o
+
+(4)
+
 Fabbricazione a partire da
 materiali di qualsiasi
 voce, compresi gli altri
@@ -4385,15 +4392,10 @@ valore di tutti i materiali utilizzati non
 ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
 Fabbricazione a partire da Fabbricazione in cui il
 materiali di qualsiasi
-valore di tutti i matevoce, esclusi quelli della riali utilizzati non
+valore di tutti i matevoce, esclusi quelli della
+riali utilizzati non
 voce 1108
 ecceda il 40 % del
 prezzo franco fabbrica
@@ -4404,17 +4406,11 @@ utilizzati non ecceda il
 50 % del prezzo franco
 fabbrica del prodotto
 
-0.632.401.3
+ex 3507
 
-Prot. n. 3
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
+Enzimi preparati non
+nominati né compresi
+altrove
 
 capitolo 36
 
@@ -4462,47 +4458,13 @@ ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto
 
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli delle
-voci 3701 e 3202. Tuttavia, materiali della voce
-3702 possono essere
-utilizzati a condizione che
-il loro valore totale non
-ecceda il 30 % del prezzo
-franco fabbrica del
-prodotto
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
-
-3701
-
-Lastre e pellicole fotografiche piane, sensibilizzate,
-non impressionate, di
-materie diverse dalla
-carta, dal cartone o dai
-tessili; pellicole fotografiche piane a sviluppo e
-stampa istantanei, sensibilizzate, non impressionate, anche in caricatori:
-– pellicole a colori per
-apparecchi fotografici
-a sviluppo istantaneo,
-in caricatori
-
-63
+58
 
 0.632.401.3
 
+Prot. n. 3
+
 Voce SA
-
-3702
-
-3704
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
 Designazione delle merci
 
@@ -4510,8 +4472,55 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-– altri
+(1)
 
+(2)
+
+(3)
+
+3701
+
+Lastre e pellicole fotografiche piane, sensibilizzate,
+non impressionate, di
+materie diverse dalla
+carta, dal cartone o dai
+tessili, pellicole fotografiche piane a sviluppo e
+stampa istantanei, sensibilizzate, non impressionate, anche in caricatori:
+– Pellicole a sviluppo e
+stampa istantanei per la
+fotografia a colori (policromia), in caricatori
+
+– altre
+
+3702
+
+3704
+
+Pellicole fotografiche
+sensibilizzate, non impressionate, in rotoli, di
+materie diverse dalla
+carta, dal cartone o dai
+tessili; pellicole fotografiche a sviluppo e a stampa
+istantanei, in rotoli,
+sensibilizzate, non impressionate
+Lastre, pellicole, carte,
+cartoni e tessili, fotografici, impressionati ma non
+sviluppati
+
+o
+
+(4)
+
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli delle
+voci 3701 e 3702. Tuttavia, materiali della voce
+3702 possono essere
+utilizzati a condizione che
+il loro valore totale non
+ecceda il 30 % del prezzo
+franco fabbrica del
+prodotto
 Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli delle
@@ -4524,7 +4533,7 @@ del prodotto
 Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli delle
-voci 3701 o 3702
+voci 3701 e 3702
 
 Fabbricazione in cui il
 valore di tutti i materiali utilizzati non
@@ -4535,13 +4544,51 @@ del prodotto
 Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli delle
-voci da 3701 a 3704
+voci da 3701–3704
 
 Fabbricazione in cui il
 valore di tutti i materiali utilizzati non
 ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
+
+59
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+ex capitolo 38 Prodotti vari delle industrie chimiche, esclusi:
+
+ex 3801
+
+ex 3803
 
 Fabbricazione a partire da
 materiali di qualsiasi
@@ -4556,21 +4603,45 @@ valore totale non ecceda il
 fabbrica del prodotto
 – Grafite colloidale in
 Fabbricazione in cui il
-sospensione nell’olio e valore di tutti i materiali
+sospensione in olio e
+valore di tutti i materiali
 grafite semicolloidale; utilizzati non ecceda il
-pasta di carbonio per
+paste di carbonio per
 50 % del prezzo franco
 elettrodi
 fabbrica del prodotto
 – Grafite in forma di
 Fabbricazione in cui il
-pasta, costituite da una valore di tutti i materiali
+pasta, costituita da una valore di tutti i materiali
 miscela di più del
 della voce 3403 utilizzati
-30 %, in peso, di granon ecceda il 20 % del
+30 %, in peso, di grafi- non ecceda il 20 % del
 prezzo franco fabbrica del
-fite, e di oli minerali
+te, e di oli minerali
 prodotto
+Tallol raffinato
+Raffinazione di tallol
+greggio
+
+ex 3805
+
+Essenza di trementina al
+solfato, depurata
+
+ex 3806
+
+«Gomme-esteri»
+
+ex 3807
+
+Pece nera (pece di
+catrame di legno)
+
+60
+
+o
+
+(4)
 
 Fabbricazione in cui il
 valore di tutti i materiali utilizzati non
@@ -4578,30 +4649,32 @@ ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto
 
-Pellicole fotografiche
-sensibilizzate, non impressionate, in rotoli, di
-materie diverse dalla
-carta, dal cartone o dai
-tessili; pellicole fotografiche a sviluppo e a stampa
-istantanei, in rotoli,
-sensibilizzate, non impressionate
-Lastre, pellicole, carte,
-cartoni e tessili, fotografici, impressionati ma non
-sviluppati
-
-ex capitolo 38 Prodotti vari delle industrie chimiche, esclusi:
-
-ex3801
-
-64
-
 Fabbricazione in cui il
 valore di tutti i materiali utilizzati non
 ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto
-
 Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
+Depurazione consistente
+Fabbricazione in cui il
+nella distillazione o nella valore di tutti i materaffinazione dell’essenza riali utilizzati non
+di trementina al solfato,
+ecceda il 40 % del
+prezzo franco fabbrica
+greggia
+del prodotto
+Fabbricazione a partire da Fabbricazione in cui il
+acidi resinici
+valore di tutti i materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
+Distillazione del catrame Fabbricazione in cui il
+di legno
 valore di tutti i materiali utilizzati non
 ecceda il 40 % del
 prezzo franco fabbrica
@@ -4619,61 +4692,18 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-ex3803
+(1)
 
-Tallol raffinato
+(2)
 
-Raffinazione di tallol
-greggio
-
-ex3805
-
-ex3806
-
-ex3807
+(3)
 
 3808
 
-3809
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
-Essenza di trementina al
-Depurazione consistente
-Fabbricazione in cui il
-solfato, depurata
-nella distillazione o nella valore di tutti i materaffinazione dell’essenza riali utilizzati non
-di trementina al solfato,
-ecceda il 40 % del
-prezzo franco fabbrica
-greggia
-del prodotto
-«Gomme-esteri»
-Fabbricazione a partire da Fabbricazione in cui il
-acidi resinici
-valore di tutti i materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
-Pece nera (pece di catra- Distillazione del catrame Fabbricazione in cui il
-me vegetale)
-di legno
-valore di tutti i materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
 Insetticidi, rodenticidi,
-Fabbricazione in cui il
-fungicidi, erbicidi, inibito- valore di tutti i materiali
-ri di germinazione e
-utilizzati non ecceda il
+fungicidi, erbicidi, inibitori di germinazione e
 regolatori di crescita per
-50 % del prezzo franco
 piante, disinfettanti e
-fabbrica del prodotto
 prodotti simili presentati
 in forme o in imballaggi
 per la vendita al minuto
@@ -4681,15 +4711,11 @@ oppure allo stato di
 preparazioni o in forma di
 oggetti quali nastri,
 stoppini e candele solforati e carte moschicide
-Agenti d’apprettatura o di Fabbricazione in cui il
-valore di tutti i materiali
+Agenti d’apprettatura o di
 finitura, acceleranti di
-utilizzati non ecceda il
 tintura o di fissaggio di
-50 % del prezzo franco
 materie coloranti e altri
 prodotti e preparazioni
-fabbrica del prodotto
 (per esempio: bozzime
 preparate e preparazioni
 per la mordenzatura), dei
@@ -4697,23 +4723,6 @@ tipi utilizzati nelle industrie tessili, della carta,
 del cuoio o in industrie
 simili, non nominati né
 compresi altrove
-
-65
-
-0.632.401.3
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-3810
-
 Preparazioni per il decapaggio dei metalli; preparazioni disossidanti per
 saldare o brasare ed altre
 preparazioni ausiliarie per
@@ -4733,10 +4742,7 @@ altri additivi preparati, per
 oli minerali (compresa la
 benzina) o per altri liquidi
 adoperati per gli stessi
-scopi degli oli minerali:
-– additivi preparati per
-oli lubrificanti, contenenti oli di petrolio o
-di minerali bituminosi
+scopi degli oli minerali
 
 Fabbricazione in cui il
 valore di tutti i materiali
@@ -4744,13 +4750,65 @@ utilizzati non ecceda il
 50 % del prezzo franco
 fabbrica del prodotto
 
+3809
+
+3810
+
 3811
+
+o
+
+(4)
+
+Fabbricazione in cui il
+valore di tutti i materiali
+utilizzati non ecceda il
+50 % del prezzo franco
+fabbrica del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali
+utilizzati non ecceda il
+50 % del prezzo franco
+fabbrica del prodotto
+
+61
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+– Additivi preparati per
+oli lubrificanti, contenenti oli di petrolio o
+di minerali bituminosi
 
 3812
 
 3813
 
-66
+3814
+
+3818
+
+3819
+
+62
+
+o
 
 Fabbricazione in cui il
 valore di tutti i materiali
@@ -4780,6 +4838,35 @@ valore di tutti i materiali
 granate e bombe estintrici utilizzati non ecceda il
 50 % del prezzo franco
 fabbrica del prodotto
+Solventi e diluenti organi- Fabbricazione in cui il
+ci composti, non nominati valore di tutti i materiali
+né compresi altrove;
+utilizzati non ecceda il
+preparazioni per togliere 50 % del prezzo franco
+pitture o vernici
+fabbrica del prodotto
+Elementi chimici drogati Fabbricazione in cui il
+per essere utilizzati in
+valore di tutti i materiali
+elettronica, in forma di
+utilizzati non ecceda il
+dischi, piastrine o forme
+50 % del prezzo franco
+analoghe; composti
+fabbrica del prodotto
+chimici drogati per essere
+utilizzati in elettronica
+Liquidi per freni idraulici Fabbricazione in cui il
+valore di tutti i materiali
+ed altri liquidi preparati
+per trasmissioni idrauliutilizzati non ecceda il
+che, non contenenti o
+50 % del prezzo franco
+contenenti meno di 70 %, fabbrica del prodotto
+in peso, di oli di petrolio o
+di minerali bituminosi
+
+(4)
 
 0.632.401.3
 
@@ -4793,86 +4880,97 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-3814
+(1)
 
-Solventi e diluenti organici composti, non nominati
-né compresi altrove;
-preparazioni per togliere
-pitture o vernici
-Elementi chimici drogati
-per essere utilizzati in
-elettronica, in forma di
-dischi, piastrine o forme
-analoghe; composti
-chimici drogati per essere
-utilizzati in elettronica
-Liquidi per freni idraulici
-ed altri liquidi preparati
-per trasmissioni idrauliche, non contenenti o
-contenenti meno di 70 %,
-in peso, di oli di petrolio o
-di minerali bituminosi
+(2)
+
+(3)
+
+3820
+
 Preparazioni antigelo e
 liquidi preparati per lo
 sbrinamento
 
-Fabbricazione in cui il
-valore di tutti i materiali
-utilizzati non ecceda il
-50 % del prezzo franco
-fabbrica del prodotto
-Fabbricazione in cui il
-valore di tutti i materiali
-utilizzati non ecceda il
-50 % del prezzo franco
-fabbrica del prodotto
-
-3818
-
-3819
-
-3820
+ex 3821
 
 3822
 
 3823
 
-Fabbricazione in cui il
-valore di tutti i materiali
-utilizzati non ecceda il
-50 % del prezzo franco
-fabbrica del prodotto
+3824
+
+o
 
 Fabbricazione in cui il
 valore di tutti i materiali
 utilizzati non ecceda il
 50 % del prezzo franco
 fabbrica del prodotto
+Mezzi di coltura preparati Fabbricazione in cui il
+per lo sviluppo e la
+valore di tutti i materiali
+conservazione dei micror- utilizzati non ecceda il
+ganismi (compresi i virus 50 % del prezzo franco
+e gli organismi simili) o
+fabbrica del prodotto
+delle cellule vegetali,
+umane o animali
 Reattivi per diagnostica o Fabbricazione in cui il
 da laboratorio su qualsiasi valore di tutti i materiali
-supporto e reattivi per
 utilizzati non ecceda il
+supporto e reattivi per
 diagnostica o da laborato- 50 % del prezzo franco
-rio preparati, anche
 fabbrica del prodotto
+rio preparati, anche
 presentati su supporto,
 diversi da quelli delle voci
 3002 o 3006; materiali di
 riferimento certificati
 Acidi grassi monocarbossilici industriali; oli acidi
 di raffinazione; alcoli
-grassi industriali:
-– acidi grassi monocarFabbricazione a partire da
+grassi industriali
+– Acidi grassi monocar- Fabbricazione a partire da
 bossilici industriali; oli materiali di qualsiasi
 acidi di raffinazione
 voce, esclusi quelli della
 stessa voce del prodotto
-– alcoli grassi industriali Fabbricazione a partire da
+– Alcoli grassi industriali Fabbricazione a partire da
 materiali di qualsiasi
 voce, compresi gli altri
 materiali della voce 3823
+Leganti preparati per
+forme o per anime da
+fonderia; prodotti chimici
+e preparazioni delle
+industrie chimiche o delle
+industrie connesse (comprese quelle costituite da
+miscele di prodotti naturali), non nominati né
+compresi altrove:
+– I seguenti prodotti di
+Fabbricazione a partire da
+questa voce:
+materiali di qualsiasi
+– Leganti preparati
+voce, esclusi quelli della
+per forme o per
+stessa voce del prodotto.
+anime da fonderia, a Tuttavia, materiali della
+partire da prodotti
+stessa voce del prodotto
+possono essere utilizzati a
+resinosi naturali
+– Acidi naftenici, loro condizione che il loro
 
-67
+(4)
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
+
+63
 
 0.632.401.3
 
@@ -4882,75 +4980,67 @@ Voce SA
 
 Designazione delle merci
 
-3824
-
-Leganti preparati per
-forme o per anime da
-fonderia; prodotti chimici
-e preparazioni delle
-industrie chimiche o delle
-industrie connesse (comprese quelle costituite da
-miscele di prodotti naturali), non nominati né
-compresi altrove:
-– i seguenti prodotti
-della presente voce:
-– leganti preparati per
-forme o per anime
-da fonderia, a partire da prodotti resinosi naturali
-– acidi naftenici, loro
-sali insolubili in acqua e loro esteri
-– sorbitolo diverso da
-quello della voce
-2905
-– solfonati di petrolio,
-esclusi i solfonati di
-petrolio di metalli
-alcalini, d’ammonio
-o d’etanolammine;
-acidi solfonici di oli
-minerali bituminosi,
-tiofenici, e loro sali
-– scambiatori di ioni
-– composizioni assorbenti per completare
-il vuoto nei tubi o
-nelle valvole elettriche
-– ossidi di ferro alcalinizzati per la depurazione dei gas
-– acque ammoniacali
-e masse depuranti
-esaurite provenienti
-dalla depurazione
-del gas illuminante
-– acidi solfonaftenici
-e loro sali insolubili
-in acqua e loro
-esteri
-– oli di flemma e di
-Dippel
-– miscele di sali aventi differenti anioni
-
-68
-
 Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto.
-Tuttavia, materiali della
-stessa voce del prodotto
-possono essere utilizzati a
-condizione che il loro
+(1)
+
+(2)
+
+(3)
+
+sali insolubili in
+acqua e loro esteri
+– Sorbitolo diverso da
+quello della voce
+2905
+– Solfonati di petrolio, esclusi i solfonati di petrolio di
+metalli alcalini,
+d’ammonio o
+d’etanolammine; acidi solfonici di oli
+minerali bituminosi,
+tiofenici, e loro sali
+– Scambiatori di ioni
+– Composizioni assorbenti per completare
+il vuoto nei tubi o
+nelle valvole elettriche
+– Ossidi di ferro alcalinizzati per la depurazione dei gas
+– Acque ammoniacali
+e masse depuranti
+esaurite provenienti
+dalla depurazione
+del gas illuminante
+– Acidi solfonaftenici,
+loro sali insolubili
+in acqua e loro
+esteri
+– Olio di flemma e
+olio di Dippel
+– Miscele di sali
+aventi differenti
+anioni
+– Paste da copiatura a
+base gelatinosa,
+anche su supporto di
+carta o di tessuto
+– altri
+
 valore totale non ecceda il
 20 % del prezzo franco
 fabbrica del prodotto
 
+64
+
+o
+
 Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
+valore di tutti i materiali
+utilizzati non ecceda il
+50 % del prezzo franco
+fabbrica del prodotto
+
+(4)
 
 0.632.401.3
 
@@ -4960,36 +5050,27 @@ Voce SA
 
 Designazione delle merci
 
-– paste da copiatura a
-base gelatinosa, anche su supporto di
-carta o di tessuto
-– altri
-
-da 3901
-a 3915
-
-21
-
-22
-
 Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-Fabbricazione in cui il
-valore di tutti i materiali
-utilizzati non ecceda il
-50 % del prezzo franco
-fabbrica del prodotto
+(1)
 
-Materie plastiche in forme
-primarie; cascami, ritagli
-e rottami di plastica
-esclusi i prodotti delle
-voci ex3907 e 3912 per i
-quali la relativa regola è
-specificata in appresso:
-– prodotti addizionali
+(2)
+
+(3)
+
+o
+
+da 3901–3915 Materie plastiche in forme
+primarie, cascami, ritagli
+e avanzi di materie
+plastiche; esclusi i
+prodotti delle voci ex
+3907 e 3912, per i quali le
+relative regole sono
+specificate in appresso:
+– Prodotti addizionali
 Fabbricazione in cui:
 omopolimerizzati nei
 – il valore di tutti i
@@ -5006,14 +5087,37 @@ polimero
 il valore di tutti i materiali del capitolo 39
 utilizzati non ecceda il
 20 % del prezzo franco
-fabbrica del prodotto21
+fabbrica del prodotto25
 – altri
 Fabbricazione in cui il
 valore di tutti i materiali
 del capitolo 39 utilizzati
 non ecceda il 20 % del
 prezzo franco fabbrica del
-prodotto22
+prodotto26
+ex 3907
+– Copolimeri ottenuti da Fabbricazione a partire da
+policarbonati e copomateriali di qualsiasi
+limeri di acrilonitrilevoce, esclusi quelli della
+butadiene-stirene
+stessa voce del prodotto.
+(ABS)
+Tuttavia, materiali della
+stessa voce del prodotto
+possono essere utilizzati
+a condizione che il loro
+valore totale non ecceda
+il 50 % del prezzo
+franco fabbrica del
+prodotto27
+
+25
+
+26
+
+27
+
+(4)
 
 Fabbricazione in cui il
 valore di tutti i materiali utilizzati non
@@ -5027,14 +5131,17 @@ ecceda il 25 % del
 prezzo franco fabbrica
 del prodotto
 
-Nel caso di prodotti composti di materiali delle voci da 3901 a 3906, da un lato, e da 3907
-a 3911, dall’altro, la restrizione riguarda solo il gruppo di materiali predominante, per
+Nel caso di prodotti composti di materiali delle voci da 3901–3906, da un lato, e da
+3907–3911, dall’altro, la restrizione riguarda solo il gruppo di materiali predominante, per
 peso, nel prodotto.
-Nel caso di prodotti composti di materiali delle voci da 3901 a 3906, da un lato, e da 3907
-a 3911, dall’altro, la restrizione riguarda solo il gruppo di materiali predominante, per
+Nel caso di prodotti composti di materiali delle voci da 3901–3906, da un lato, e da
+3907–3911, dall’altro, la restrizione riguarda solo il gruppo di materiali predominante, per
+peso, nel prodotto.
+Nel caso di prodotti composti di materiali delle voci da 3901–3906, da un lato, e da
+3907–3911, dall’altro, la restrizione riguarda solo il gruppo di materiali predominante, per
 peso, nel prodotto.
 
-69
+65
 
 0.632.401.3
 
@@ -5044,45 +5151,28 @@ Voce SA
 
 Designazione delle merci
 
-ex3907
-
-– Copolimeri, ottenuti da
-policarbonati e copolimeri acrilonitrilebutadiene-stirene
-(ABS)
-
-3912
-
-da 3916
-a 3921
-
-23
-
-70
-
 Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto.
-Tuttavia, materiali della
-stessa voce del prodotto
-possono essere utilizzati a
-condizione che il loro
-valore totale non ecceda il
-50 % del prezzo franco
-fabbrica del prodotto23
-– Poliestere
+(1)
+
+(2)
+
+(3)
+
+o
+
 Fabbricazione in cui il
 valore di tutti i materiali
 del capitolo 39 utilizzati
 non ecceda il 20 % del
 prezzo franco fabbrica
-del prodotto e/o fabbricazione a partire da policarbonato di tetrabromo
-(bisfenolo A)
+del prodotto e/o fabbricazione a partire da
+policarbonato di
+tetrabromo (bisfenolo A)
 Fabbricazione in cui il
+3912
 Cellulosa e suoi derivati
 chimici, non nominati né valore di tutti i materiali
 compresi altrove, in forme della stessa voce del
@@ -5091,24 +5181,47 @@ prodotto utilizzati non
 ecceda il 20 % del prezzo
 franco fabbrica del
 prodotto
-Semilavorati e lavori di
-plastica, esclusi quelli
-delle voci ex3916,
-ex3917, ex3920 e ex3921,
-per i quali le relative
-regole sono specificate in
-appresso:
-– prodotti piatti, non
+da 3916–3921 Semilavorati e lavori di
+plastica, escluse le voci
+ex 3916, ex 3917, ex 3920
+ed ex 3921, per le quali
+valgono le regole
+seguenti:
+– Prodotti piatti, non
 Fabbricazione in cui il
 solamente lavorati in
 valore di tutti i materiali
 superficie o tagliati in del capitolo 39 utilizzati
 forma diversa da quella non ecceda il 50 % del
-prezzo franco fabbrica del
-quadrata o rettangolare; altri prodotti, non prodotto
+quadrata o rettangola- prezzo franco fabbrica del
+prodotto
+re; altri prodotti, non
 semplicemente lavorati
 in superficie
 – altri:
+– Prodotti addizionali Fabbricazione in cui:
+omopolimerizzati
+nei quali la parte di – il valore di tutti i
+materiali utilizzati non
+un monomero rapecceda il 50 % del
+presenta oltre il
+prezzo franco fabbrica
+99 %, in peso, del
+del prodotto, e
+tenore totale del polimero
+– entro il predetto limite,
+il valore di tutti i materiali del capitolo 39
+utilizzati non ecceda il
+20 % del prezzo franco
+fabbrica del prodotto28
+
+(4)
+
+– Poliestere
+
+28
+
+66
 
 Fabbricazione in cui il
 valore di tutti i materiali utilizzati non
@@ -5116,8 +5229,15 @@ ecceda il 25 % del
 prezzo franco fabbrica
 del prodotto
 
-Nel caso di prodotti composti di materiali delle voci da 3901 a 3906, da un lato, e
-da 3907 a 3911, dall’altro, la restrizione riguarda solo il gruppo di materiali predominante, per peso, nel prodotto.
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 25 % del
+prezzo franco fabbrica
+del prodotto
+
+Nel caso di prodotti composti di materiali delle voci da 3901–3906, da un lato, e da
+3907–3911, dall’altro, la restrizione riguarda solo il gruppo di materiali predominante, per
+peso, nel prodotto.
 
 0.632.401.3
 
@@ -5125,45 +5245,50 @@ Prot. n. 3
 
 Voce SA
 
-ex3916 e
-ex3917
-
-ex3920
-
-24
-
-25
-
 Designazione delle merci
 
 Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-– prodotti addizionali Fabbricazione in cui:
-omopolimerizzati
-– il valore di tutti i
-nei quali la parte di
-materiali utilizzati non
-un monomero rapecceda il 50 % del
-presenta oltre il
-prezzo franco fabbrica
-99 %, in peso, del
-del prodotto, e
-tenore totale del po– entro il predetto limite,
-limero
-il valore di tutti i materiali del capitolo 39
-utilizzati non ecceda il
-20 % del prezzo franco
-fabbrica del prodotto24
+(1)
+
+(2)
+
+(3)
+
 – altri
+
+ex 3916 ed
+ex 3917
+
+Profilati e tubi
+
+ex 3920
+
+– Lastre o pellicole
+ionomere
+
+– Fogli di cellulosa
+rigenerata, di poliammidi o di polietilene
+
+ex 3921
+
+29
+
+30
+
+Fogli di plastica,
+metallizzati
+
+o
+
 Fabbricazione in cui il
 valore di tutti i materiali
 del capitolo 39 utilizzati
 non ecceda il 20 % del
 prezzo franco fabbrica del
-prodotto25
-Profilati e tubi
+prodotto29
 Fabbricazione in cui:
 – il valore di tutti i
 materiali utilizzati non
@@ -5176,21 +5301,31 @@ del prodotto utilizzati
 non ecceda il 20 % del
 prezzo franco fabbrica
 del prodotto
-– Fogli e pellicole di
 Fabbricazione a partire da
-ionomeri
 un sale parziale di termoplastica, che è un copolimero d’etilene e
 dell’acido metacrilico
 parzialmente neutralizzato
 con ioni metallici, principalmente di zinco e sodio
-– Fogli di cellulosa
 Fabbricazione in cui il
-rigenerata, di poliamvalore di tutti i materiali
-midi o di polietilene
-della stessa voce del prodotto utilizzati non ecceda
-il 20 % del prezzo franco
-fabbrica del prodotto
+valore di tutti i materiali
+della stessa voce del
+prodotto utilizzati non
+ecceda il 20 % del prezzo
+franco fabbrica del
+prodotto
+Fabbricazione a partire
+da fogli di poliestere
+altamente trasparenti di
+spessore inferiore a
+23 micron30
 
+(4)
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 25 % del
+prezzo franco fabbrica
+del prodotto
 Fabbricazione in cui il
 valore di tutti i materiali utilizzati non
 ecceda il 25 % del
@@ -5202,11 +5337,6 @@ valore di tutti i materiali utilizzati non
 ecceda il 25 % del
 prezzo franco fabbrica
 del prodotto
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 25 % del
-prezzo franco fabbrica
-del prodotto
 
 Fabbricazione in cui il
 valore di tutti i materiali utilizzati non
@@ -5214,14 +5344,14 @@ ecceda il 25 % del
 prezzo franco fabbrica
 del prodotto
 
-Nel caso di prodotti composti di materiali delle voci da 3901 a 3906, da un lato, e da
-3907 a 3911, dall’altro, la restrizione riguarda solo il gruppo di materiali predominante,
-per peso, nel prodotto.
-Nel caso di prodotti composti di materiali delle voci da 3901 a 3906, da un lato, e da
-3907 a 3911, dall’altro, la restrizione riguarda solo il gruppo di materiali predominante,
-per peso, nel prodotto.
+Nel caso di prodotti composti di materiali delle voci da 3901–3906, da un lato, e da
+3907–3911, dall’altro, la restrizione riguarda solo il gruppo di materiali predominante, per
+peso, nel prodotto.
+Si considerano ad alta trasparenza i fogli il cui assorbimento ottico – misurato secondo
+l’ASTM-D 1003-16 dal trasmissometro di Gardner (fattore di opacità) – è inferiore
+al 2 %.
 
-71
+67
 
 0.632.401.3
 
@@ -5235,15 +5365,15 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-ex3921
+(1)
 
-Fogli di plastica, metalliz- Fabbricazione a partire da
-zati
-fogli di poliestere altamente trasparenti di
-spessore inferiore a 23
-micron26
+(2)
 
-da 3922 a 3926 Articoli di plastica
+(3)
+
+o
+
+da 3922–3926 Articoli di plastica
 
 Fabbricazione in cui il
 valore di tutti i materiali
@@ -5268,7 +5398,7 @@ ecceda il 50 % del prezzo
 franco fabbrica del
 prodotto
 
-ex4001
+ex 4001
 
 Lastre «crêpe» di gomma
 per suole
@@ -5283,15 +5413,15 @@ o nastri
 4012
 
 Pneumatici rigenerati o
-usati di gomma; gomme
+usati, di gomma; gomme
 piene o semipiene, battistrada per pneumatici e
 protettori («flaps»), di
 gomma:
-– pneumatici, gomme
-piene o semipiene, rigenerate, di gomma
+– Pneumatici rigenerati,
+gomme piene o semipiene, di gomma
 – altri
 
-ex4017
+ex 4017
 
 Lavori di gomma indurita
 
@@ -5299,31 +5429,36 @@ ex capitolo 41 Pelli (diverse da quelle
 per pellicceria) e cuoio,
 esclusi:
 
-26
-
-72
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 25 % del
-prezzo franco fabbrica
-del prodotto
-
-Rigenerazione di pneumatici usati o di gomme
-piene o semipiene usate
+Rigenerazione di pneumatici usati
 Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli delle
 voci 4011 e 4012
 Fabbricazione a partire da
 gomma indurita
+
 Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli della
 stessa voce del prodotto
+ex 4102
+Pelli gregge di ovini,
+Slanatura di pelli di
+depilate o senza vello
+pecora o di agnello
+Riconciatura di cuoio e
+da 4104–4106 Cuoi e pelli depilati e
+pelli di animali senza peli, pelli preconciati
+conciati o in crosta, anche o
+spaccati, ma non altrimenFabbricazione a partire da
+ti preparati
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto
 
-Sono considerati altamente trasparenti i fogli il cui assorbimento ottico – misurato
-secondo l’ASTM-D 1003-16 dal trasmissometro di Gardner (fattore di opacità) – è inferiore al 2 %.
+68
+
+(4)
 
 0.632.401.3
 
@@ -5337,64 +5472,49 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-ex4102
+(1)
 
-Pelli gregge di ovini,
-senza vello
-Cuoi e pelli depilate e
-pelli di animali senza peli,
-conciati o in crosta, anche
-spaccati, ma non altrimenti preparati
+(2)
 
-Slanatura di pelli di ovini
+(3)
 
-da 4104
-a 4106
-
-4107, 4112
-e 4113
-
-ex4114
-
-capitolo 42
-
-Riconciatura di cuoio e
-pelli preconciati
-o
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli delle
-voci da 4104 a 4113
+4107, 4112 e
+4113
 
 Cuoi preparati dopo la
 concia o dopo
 l’essiccazione e cuoi e
-pelli pergamenati, depilati, e cuoi preparati dopo la
-concia e cuoi e pelli
-pergamenati, di animali
-senza peli, anche spaccati,
-diversi da quelli della
-voce 4114
-Cuoi e pelli, verniciati o
-Fabbricazione a partire da
-laccati; cuoi e pelli,
-cuoio e pelli delle voci da
+pelli pergamenati, depilati, anche spaccati, diversi
+da quelli della voce 4114
+Cuoio e pelli, verniciati o
+laccati; cuoi e pelli
 metallizzati
-4104 a 4106, 4107, 4112
-o 4113 a condizione che il
+
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli delle
+voci da 4104–4113
+
+ex 4114
+
+capitolo 42
+
+o
+
+Fabbricazione a partire da
+materiali delle voci da
+4104–4106, 4107, 4112 o
+4113 a condizione che il
 loro valore totale non
 ecceda il 50 % del prezzo
 franco fabbrica del
 prodotto
+
 Lavori di cuoio o di pelli;
 oggetti di selleria e
 finimenti; oggetti da
-viaggio, borse, borsette e
-simili contenitori; lavori
+viaggio; borse, borsette e
+contenitori simili; lavori
 di budella
 
 Fabbricazione a partire da
@@ -5403,7 +5523,7 @@ voce, esclusi quelli della
 stessa voce del prodotto
 
 ex capitolo 43 Pelli da pellicceria e loro
-lavori; pellicce artificiali,
+lavori; pellicce artificiali;
 esclusi:
 
 Fabbricazione a partire da
@@ -5411,22 +5531,44 @@ materiali di qualsiasi
 voce, esclusi quelli della
 stessa voce del prodotto
 
-ex4302
+ex 4302
 
 Pelli da pellicceria conciate o preparate, riunite:
-– tavole, croci e manufatti simili
+– Tavole, croci e manufatti simili
 
 – altri
+4303
+
+Indumenti, accessori di
+abbigliamento ed altri
+oggetti di pelli da pellicceria
+
+(4)
 
 Imbianchimento o tintura,
-oltre al taglio ed alla
+oltre al taglio e alla
 confezione di pelli da
 pellicceria conciate o
-preparate
+preparate, non riunite
 Fabbricazione a partire da
-pelli da pellicceria conciate o preparate, non cucite
+pelli da pellicceria conciate o preparate, non riunite
+Fabbricazione a partire da
+pelli da pellicceria conciate o preparate, non riunite,
+della voce 4302
 
-73
+ex capitolo 44 Legno, carbone di legna e Fabbricazione a partire da
+lavori di legno, esclusi:
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto
+ex 4403
+Legno semplicemente
+Fabbricazione a partire da
+squadrato
+legno grezzo, anche
+scortecciato o semplicemente sgrossato
+
+69
 
 0.632.401.3
 
@@ -5440,43 +5582,23 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-4303
+(1)
 
-Indumenti, accessori di
-abbigliamento ed altri
-oggetti di pelli da pellicceria
+(2)
 
-Fabbricazione a partire da
-pelli da pellicceria conciate o preparate, non cucite,
-della voce 4302
+(3)
 
-ex capitolo 44 Legno, carbone di legna e Fabbricazione a partire da
-lavori di legno, esclusi:
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto
-ex4403
-Legno semplicemente
-Fabbricazione a partire da
-squadrato
-legno grezzo, anche
-scortecciato o semplicemente sgrossato
-ex4407
+ex 4407
+
 Legno segato o tagliato
-Piallatura, levigatura o
-incollatura con giunture di
 per il lungo, tranciato o
-sfogliato, piallato, leviga- testa
-to o incollato con giunture
+sfogliato, piallato, levigato o incollato con giunture
 di testa, di spessore
 superiore a 6 mm
-ex4408
-Fogli da impiallacciatura Assemblatura in parallelo,
+Fogli da impiallacciatura
 (compresi quelli ottenuti
-piallatura, levigatura o
 mediante tranciatura di
-incollatura con giunture di
-legno stratificato) e fogli testa
+legno stratificato) e fogli
 per compensati, di spessore inferiore o uguale a
 6 mm, assemblati in
 parallelo, ed altro legno
@@ -5486,47 +5608,57 @@ spessore inferiore o
 uguale a 6 mm, piallati,
 levigati o incollati con
 giunture di testa
-ex4409
 Legno, profilato, lungo
 uno o più orli o superfici,
 anche piallato, levigato o
 incollato con giunture di
 testa:
-– levigato o incollato con Levigatura o incollatura
-giunture di testa
+– Levigato o incollato
 con giunture di testa
-– liste e modanature
-Fabbricazione di liste o
+– Liste e modanature
+
+Piallatura, levigatura o
+incollatura con giunture di
+testa
+
+ex 4408
+
+ex 4409
+
+da ex 4410 a
+ex 4413
+ex 4415
+ex 4416
+
+ex 4418
+
+70
+
+o
+
+Assemblatura in parallelo,
+piallatura, levigatura o
+incollatura con giunture di
+testa
+
+Levigatura o incollatura
+con giunture di testa
+Fabbricazione di liste e
 modanature
-Fabbricazione di liste o
-da ex4410 a
+Fabbricazione di liste e
 Liste e modanature, per
-ex4413
 cornici, per la decorazione modanature
 interna di costruzioni, per
 impianti elettrici, e simili
-ex4415
 Casse, cassette, gabbie,
 Fabbricazione a partire da
 cilindri ed imballaggi
 tavole non tagliate per un
 simili, di legno
 uso determinato
-
-74
-
-0.632.401.3
-
-Prot. n. 3
-
-Voce SA
-
-Designazione delle merci
-
-ex4416
-
-Fusti, botti, tini, mastelli Fabbricazione a partire da
-ed altri lavori da bottaio, e legname da bottaio,
+Fusti, botti, tini, mastelli e Fabbricazione a partire da
+altri lavori da bottaio, e
+legname da bottaio,
 loro parti, di legno
 segato sulle due facce
 principali, ma non altrimenti lavorato
@@ -5541,24 +5673,45 @@ utilizzati pannelli cellulari
 o tavole di copertura
 («shingles» e «shakes») di
 legno
-– Liste e modanature
-Fabbricazione di liste e
-modanature
-Legno preparato per
-Fabbricazione a partire da
-fiammiferi; zeppe di
-legno di qualsiasi voce,
-legno per calzature
-escluso il legno in fuscelli
-della voce 4409
 
-ex4418
+(4)
 
-ex4421
+0.632.401.3
+
+Prot. n. 3
+
+Voce SA
+
+Designazione delle merci
 
 Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+– Liste e modanature
+
+Fabbricazione di liste e
+modanature
+Fabbricazione a partire da
+legno di qualsiasi voce,
+escluso il legno in fuscelli
+della voce 4409
+
+ex 4421
+
+Legno preparato per
+fiammiferi; zeppe di
+legno per calzature
+
+o
+
+(4)
 
 ex capitolo 45 Sughero e lavori di
 sughero, esclusi:
@@ -5568,7 +5721,7 @@ Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli della
 stessa voce del prodotto
-Lavori in sughero naturale Fabbricazione a partire da
+Lavori di sughero naturale Fabbricazione a partire da
 sughero naturale della
 voce 4501
 
@@ -5598,14 +5751,25 @@ pasta di cellulosa, di carta materiali di qualsiasi
 o di cartone, esclusi:
 voce, esclusi quelli della
 stessa voce del prodotto
-ex4811
+ex 4811
 Carta e cartoni semplice- Fabbricazione a partire da
 mente rigati, lineati o
 materiali per la fabbricaquadrettati
 zione della carta del
 capitolo 47
+4816
+Carta carbone, carta detta Fabbricazione a partire da
+«autocopiante» e altra
+materiali per la fabbricacarta per riproduzione di zione della carta del
+copie (diverse da quelle
+capitolo 47
+della voce 4809), matrici
+complete per duplicatori e
+lastre offset, di carta,
+anche condizionate in
+scatole
 
-75
+71
 
 0.632.401.3
 
@@ -5619,64 +5783,32 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-4816
+(1)
 
-Carta carbone, carta detta
-«autocopiante» e altra
-carta per riproduzione di
-copie (diverse da quelle
-della voce 4809), matrici
-complete per duplicatori e
-lastre offset, di carta,
-anche condizionate in
-scatole
-Buste, biglietti postali,
-cartoline postali non
-illustrate e cartoncini per
-corrispondenza, di carta o
-di cartone; scatole,
-involucri a busta e simili,
-di carta o di cartone,
-contenenti un assortimento di prodotti cartotecnici
-per corrispondenza
+(2)
 
-Fabbricazione a partire da
-materiali per la fabbricazione della carta del
-capitolo 47
-
-ex capitolo 49 Prodotti dell’editoria,
-della stampa o delle altre
-industrie grafiche; testi
-manoscritti o dattiloscritti
-e piani, esclusi:
-
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto
+(3)
 
 4817
 
-ex4818
-
-ex4819
-
-ex4820
-
-ex4823
-
-76
-
 Fabbricazione:
-–
+Buste, biglietti postali,
+cartoline postali non
 – a partire da materiali di
+illustrate e cartoncini per
 qualsiasi voce, esclusi
+corrispondenza, di carta o
 quelli della stessa voce
+di cartone; scatole,
 del prodotto, e
+involucri a busta e simili,
 – in cui il valore di tutti i
+di carta o di cartone,
 materiali utilizzati non
-ecceda il 50 % del
+contenenti un assortimenecceda il 50 % del
+to di prodotti cartotecnici
 prezzo franco fabbrica
+per corrispondenza
 del prodotto
 Carta igienica
 Fabbricazione a partire da
@@ -5705,6 +5837,48 @@ altra ovatta di cellulosa e materiali per la fabbricazione della carta del
 altri strati di fibre di
 cellulosa, tagliati a misura capitolo 47
 
+ex 4818
+
+ex 4819
+
+ex 4820
+
+ex 4823
+
+ex capitolo 49 Prodotti dell’editoria,
+della stampa o delle altre
+industrie grafiche; testi
+manoscritti o dattiloscritti
+e piani, esclusi:
+4909
+Cartoline postali stampate
+o illustrate, cartoline
+stampate con auguri o
+comunicazioni personali,
+anche illustrate, con o
+senza busta, guarnizioni
+od applicazioni
+4910
+Calendari di ogni genere,
+stampati, compresi i
+blocchi di calendari da
+sfogliare:
+
+72
+
+o
+
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli delle
+voci 4909 e 4911
+
+(4)
+
 0.632.401.3
 
 Prot. n. 3
@@ -5717,56 +5891,47 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-4909
+(1)
 
-Cartoline postali stampate
-o illustrate; cartoline
-stampate con auguri o
-comunicazioni personali,
-anche illustrate, con o
-senza busta, guarnizioni
-od applicazioni
-Calendari di ogni genere,
-stampati, compresi i
-blocchi di calendari da
-sfogliare:
-– calendari del genere
-«perpetuo», o muniti di
-blocchi di fogli sostituibili, montati su supporti di materia diversa
-dalla carta o dal cartone
+(2)
 
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli delle
-voci 4909 e 4911
+(3)
 
-4910
+o
 
-– altri
+(4)
 
+– Calendari del genere
 Fabbricazione:
-– a partire da materiali di
-qualsiasi voce, esclusi
-quelli della stessa voce
+«perpetuo», o muniti di – a partire da materiali di
+blocchi di fogli sostiqualsiasi voce, esclusi
+tuibili, montati su supquelli della stessa voce
+porti di materia diversa
 del prodotto, e
-– in cui il valore di tutti i
-materiali utilizzati non
-ecceda il 50 % del
-prezzo franco fabbrica
-del prodotto
+dalla carta o dal
+– in cui il valore
+cartone
+di tutti i materiali
+utilizzati non ecceda
+il 50 % del prezzo
+franco fabbrica del
+prodotto
+– altri
 Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli delle
 voci 4909 e 4911
-
 ex capitolo 50 Seta, esclusi:
 
-ex5003
+ex 5003
 
 da 5004 a
-ex5006
+ex 5006
 
-27
+5007
+
+31
+32
 
 Fabbricazione a partire da
 materiali di qualsiasi
@@ -5780,28 +5945,36 @@ filatura e gli sfilacciati),
 cardati o pettinati
 Filati di seta e filati di
 Fabbricazione a partire
-–
 cascami di seta
-da27:
+da31:
 – seta greggia o cascami
-di seta cardati, pettinati
-o altrimenti preparati
-per la filatura,
+di seta, cardati o pettinati o altrimenti preparati per la filatura,
 – altre fibre naturali, non
 cardate, né pettinate,
 né altrimenti preparate
 per la filatura,
+– materiali chimici o
+paste tessili, oppure
+– materiali per la fabbricazione della carta
+Tessuti di seta o di
+cascami di seta:
+Fabbricazione a partire da
+– contenenti fili di
+gomma
+filati semplici32
 
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
 
-77
+73
 
 0.632.401.3
 
-Voce SA
-
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
 
 Designazione delle merci
 
@@ -5809,32 +5982,26 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-– materiali chimici o
-paste tessili, o
-– materiali per la fabbricazione della carta
-5007
+(1)
 
-28
-29
+(2)
 
-78
+(3)
 
-Tessuti di seta o di cascami di seta:
-– contenenti fili di
-gomma
 – altri
 
-Fabbricazione a partire da
-filati semplici28
 Fabbricazione a partire
-da29:
+da33
 – filati di cocco,
 – fibre naturali,
 – fibre sintetiche o
-artificiali discontinue,
-non cardate, né pettinate né altrimenti preparate per la filatura
+artificiali in fiocco,
+non cardate né
+pettinate, né altrimenti
+preparate per la
+filatura,
 – materiali chimici o
-paste tessili, o
+paste tessili, oppure
 – carta
 o
 Stampa accompagnata da
@@ -5845,16 +6012,38 @@ termofissaggio, sollevamento del pelo, calandratura, trattamento per
 impartire stabilità dimensionale, finissaggio
 antipiega, decatissaggio,
 impregnazione superficiale, rammendo e slappolatura), a condizione che il
-valore dei tessili non
+valore dei tessuti non
 stampati utilizzati non
 ecceda il 47,5 % del
 prezzo franco fabbrica del
 prodotto
 
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
+o
+
+(4)
+
+ex capitolo 51 Lana, peli fini o grossolani, filati e tessuti di crine,
+esclusi:
+
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto
+da 5106–5110 Filati di lana, di peli fini o Fabbricazione a partire
+grossolani o di crine
+da34:
+– seta greggia o cascami
+di seta, cardati o pettinati o altrimenti preparati per la filatura,
+
+33
+34
+
+74
+
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
 
 0.632.401.3
 
@@ -5868,77 +6057,44 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-ex capitolo 51 Lana, peli fini o grossolani, filati e tessuti di crine,
-esclusi:
-da 5106
-a 5110
+(1)
 
-da 5111
-a 5113
+(2)
 
-30
-31
-32
+(3)
 
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto
-–
-Filati di lana, di peli fini o Fabbricazione a partire
-grossolani o di crine
-da30:
-– seta greggia o cascami
-di seta cardati, pettinati
-o altrimenti preparati
-per la filatura,
+o
+
+(4)
+
 – fibre naturali, non
-cardate, né pettinate,
-né altrimenti preparate
-per la filatura,
+cardate né pettinate né
+altrimenti preparate per
+la filatura,
 – materiali chimici o
-paste tessili, o
+paste tessili, oppure
 – materiali per la fabbricazione della carta
-Tessuti di lana, di peli fini
-o grossolani o di crine:
-– contenenti fili di
+da 5111–5113 Tessuti di lana, di peli fini
+o di peli grossolani o di
+crine:
 Fabbricazione a partire da
+– contenenti fili di
 gomma
-filati semplici31
+filati semplici35
 – altri
 Fabbricazione a partire
-da32:
+da36:
 – filati di cocco,
 – fibre naturali,
 – fibre sintetiche o
-artificiali discontinue,
-non cardate, né pettinate né altrimenti preparate per la filatura,
+artificiali in fiocco, non
+cardate né pettinate, né
+altrimenti preparate per
+la filatura,
 – materiali chimici o
-paste tessili, o
+paste tessili, oppure
 – carta
 o
-
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-
-79
-
-0.632.401.3
-
-Voce SA
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
 Stampa accompagnata da
 almeno due delle operazioni preparatorie o di
 finissaggio (quali purga,
@@ -5947,61 +6103,95 @@ termofissaggio, sollevamento del pelo, calandratura, trattamento per
 impartire stabilità dimensionale, finissaggio
 antipiega, decatissaggio,
 impregnazione superficiale, rammendo e slappolatura), a condizione che il
-valore dei tessili non
+valore dei tessuti non
 stampati utilizzati non
 ecceda il 47,5 % del
+35
+36
+
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+
+75
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+o
+
+(4)
+
 prezzo franco fabbrica del
 prodotto
 ex capitolo 52 Cotone, esclusi:
 
-da 5204
-a 5207
+da 5204–5207 Filati di cotone
 
-Filati di cotone
-
-da 5208
-a 5212
-
-Tessuti di cotone:
+da 5208–5212 Tessuti di cotone:
 – contenenti fili di
 gomma
 – altri
 
-33
-34
-35
+37
+38
+39
 
-80
+76
 
 Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli della
 stessa voce del prodotto
 Fabbricazione a partire
-–
-da33:
+da37:
 – seta greggia o cascami
-di seta cardati, pettinati
-o altrimenti preparati
-per la filatura,
+di seta, cardati o pettinati o altrimenti preparati per la filatura,
 – fibre naturali, non
-cardate, né pettinate,
-né altrimenti preparate
-per la filatura,
+cardate né pettinate né
+altrimenti preparate per
+la filatura,
 – materiali chimici o
-paste tessili, o
+paste tessili, oppure
 – materiali per la fabbricazione della carta
 Fabbricazione a partire da
-filati semplici34
+filati semplici38
 Fabbricazione a partire
-da35:
+da39
+– filati di cocco,
+– fibre naturali,
+– fibre sintetiche o
+artificiali in fiocco, non
+cardate né pettinate, né
+altrimenti preparate per
+la filatura,
+– materiali chimici o
+paste tessili, oppure
+– carta
+o
 
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
 
 0.632.401.3
 
@@ -6015,15 +6205,16 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-– filati di cocco,
-– fibre naturali,
-– fibre sintetiche o
-artificiali discontinue,
-non cardate, né pettinate né altrimenti preparate per la filatura,
-– materiali chimici o
-paste tessili, o
-– carta
+(1)
+
+(2)
+
+(3)
+
 o
+
+(4)
+
 Stampa accompagnata da
 almeno due delle operazioni preparatorie o di
 finissaggio (quali purga,
@@ -6032,7 +6223,7 @@ termofissaggio, sollevamento del pelo, calandratura, trattamento per
 impartire stabilità dimensionale, finissaggio
 antipiega, decatissaggio,
 impregnazione superficiale, rammendo e slappolatura), a condizione che il
-valore dei tessili non
+valore dei tessuti non
 stampati utilizzati non
 ecceda il 47,5 % del
 prezzo franco fabbrica del
@@ -6040,344 +6231,383 @@ prodotto
 ex capitolo 53 Altre fibre tessili vegetali; Fabbricazione a partire da
 filati di carta e tessuti di
 materiali di qualsiasi
-filati di carta, esclusi:
+filati di carta; esclusi:
 voce, esclusi quelli della
 stessa voce del prodotto
-da 5306 a 5308 Filati di altre fibre tessili Fabbricazione a partire
+da 5306–5308 Filati di altre fibre tessili Fabbricazione a partire
 vegetali; filati di carta
-da36:
+da40:
 – seta greggia o cascami
-di seta cardati, pettinati
-o altrimenti preparati
-per la filatura,
+di seta, cardati o pettinati o altrimenti preparati per la filatura,
 – fibre naturali, non
-cardate, né pettinate,
-né altrimenti preparate
-per la filatura,
+cardate né pettinate né
+altrimenti preparate per
+la filatura,
+– materiali chimici o
+paste tessili, oppure
+– materiali per la fabbricazione della carta
+da 5309–5311 Tessuti di altre fibre
+tessili vegetali; tessuti di
+filati di carta:
+Fabbricazione a partire da
+– contenenti fili di
+gomma
+filati semplici41
 
-36
+40
+41
 
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+
+77
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+– altri
+
+Fabbricazione a partire
+da42:
+– filati di cocco,
+– filati di iuta,
+– fibre naturali,
+– fibre sintetiche o
+artificiali in fiocco, non
+cardate né pettinate, né
+altrimenti preparate per
+la filatura,
+– materiali chimici o
+paste tessili, oppure
+– carta
+o
+Stampa accompagnata da
+almeno due delle operazioni preparatorie o di
+finissaggio (quali purga,
+sbianca, mercerizzo,
+termofissaggio, sollevamento del pelo, calandratura, trattamento per
+impartire stabilità dimensionale, finissaggio
+antipiega, decatissaggio,
+impregnazione superficiale, rammendo e slappolatura), a condizione che il
+valore dei tessuti non
+stampati utilizzati non
+ecceda il 47,5 % del
+prezzo franco fabbrica del
+prodotto
+Fabbricazione a partire
+da43:
+– seta greggia o cascami
+di seta, cardati o pettinati o altrimenti preparati per la filatura,
+– fibre naturali, non
+cardate né pettinate né
+altrimenti preparate per
+la filatura,
+
+da 5401–5406 Filati, monofilamenti e
+fili di filamenti sintetici
+o artificiali
+
+42
+43
+
+78
+
+o
+
+(4)
+
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+
+0.632.401.3
+
+Prot. n. 3
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+o
+
+(4)
+
+– materiali chimici o
+paste tessili, oppure
+– materiali per la fabbricazione della carta
+5407 e 5408
+
+44
+45
+
+Tessuti di filati di filamenti sintetici o artificiali:
+– contenenti fili di
+gomma
+– altri
+
+Fabbricazione a partire da
+filati semplici44
+Fabbricazione a partire
+da45
+– filati di cocco,
+– fibre naturali,
+– fibre sintetiche o
+artificiali in fiocco, non
+cardate né pettinate, né
+altrimenti preparate per
+la filatura,
+– materiali chimici o
+paste tessili, oppure
+– carta
+o
+Stampa accompagnata da
+almeno due delle operazioni preparatorie o di
+finissaggio (quali purga,
+sbianca, mercerizzo,
+termofissaggio, sollevamento del pelo, calandratura, trattamento per
+impartire stabilità dimensionale, finissaggio
+antipiega, decatissaggio,
+impregnazione superficiale, rammendo e slappolatura), a condizione che il
+valore dei tessuti non
+stampati utilizzati non
+ecceda il 47,5 % del
+prezzo franco fabbrica del
+prodotto
+
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+
+79
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+da 5501–5507 Fibre sintetiche o artificiali in fiocco
+da 5508–5511 Filati e filati per cucire
+di fibre sintetiche o
+artificiali in fiocco
+
+da 5512–5516 Tessuti di fibre sintetiche
+o artificiali in fiocco:
+– contenenti fili di
+gomma
+– Altri
+
+46
+47
+48
+
+80
+
+o
+
+(4)
+
+Fabbricazione a partire da
+materiali chimici o paste
+tessili
+Fabbricazione a partire
+da46:
+– seta greggia o cascami
+di seta, cardati o pettinati o altrimenti preparati per la filatura,
+– fibre naturali, non
+cardate né pettinate né
+altrimenti preparate per
+la filatura,
+– materiali chimici o
+paste tessili, oppure
+– materiali per la fabbricazione della carta
+
+Fabbricazione a partire da
+filati semplici47
+Fabbricazione a partire
+da48:
+– filati di cocco,
+– fibre naturali,
+– fibre sintetiche o
+artificiali in fiocco, non
+cardate né pettinate, né
+altrimenti preparate per
+la filatura,
+– materiali chimici o
+paste tessili, oppure
+– carta
+o
+
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+
+0.632.401.3
+
+Prot. n. 3
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+o
+
+(4)
+
+Stampa accompagnata da
+almeno due delle operazioni preparatorie o di
+finissaggio (quali purga,
+sbianca, mercerizzo,
+termofissaggio, sollevamento del pelo, calandratura, trattamento per
+impartire stabilità dimensionale, finissaggio
+antipiega, decatissaggio,
+impregnazione superficiale, rammendo e slappolatura), a condizione che il
+valore dei tessuti non
+stampati utilizzati non
+ecceda il 47,5 % del
+prezzo franco fabbrica del
+prodotto
+ex capitolo 56 Ovatte, feltri e stoffe non
+tessute; filati speciali;
+spago, corde e funi;
+manufatti di corderia;
+esclusi:
+
+5602
+
+49
+50
+
+Feltri, anche impregnati,
+spalmati, ricoperti o
+stratificati:
+– Feltri all’ago
+
+Fabbricazione a partire
+da49:
+– filati di cocco,
+– fibre naturali,
+– materiali chimici o
+paste tessili, oppure
+– materiali per la fabbricazione della carta
+
+Fabbricazione a partire
+da50:
+– fibre naturali, o
+– materiali chimici o
+paste tessili
+Tuttavia:
+– i filati di polipropilene
+della voce 5402,
+– le fibre di polipropilene delle voci 5503 e
+5506, o
+
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
 
 81
 
 0.632.401.3
 
-Voce SA
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-– materiali chimici o
-paste tessili, o
-– materiali per la fabbricazione della carta
-da 5309
-a 5311
-
-37
-38
-
-82
-
-Tessuti di altre fibre
-tessili vegetali; tessuti di
-filati di carta:
-– contenenti fili di
-gomma
-– altri
-
-Fabbricazione a partire da
-filati semplici37
-Fabbricazione a partire
-da38:
-– filati di cocco,
-– filati di iuta,
-– fibre naturali,
-– fibre sintetiche o
-artificiali discontinue,
-non cardate, né pettinate né altrimenti preparate per la filatura,
-– materiali chimici o
-paste tessili,
-– carta
-o
-Stampa accompagnata da
-almeno due delle operazioni preparatorie o di
-finissaggio (quali purga,
-sbianca, mercerizzo,
-termofissaggio, sollevamento del pelo, calandratura, trattamento per
-impartire stabilità dimensionale, finissaggio
-antipiega, decatissaggio,
-impregnazione superficiale, rammendo e slappolatura), a condizione che il
-valore dei tessili non
-stampati utilizzati non
-ecceda il 47,5 % del
-prezzo franco fabbrica del
-prodotto
-
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-
-0.632.401.3
-
-Prot. n. 3
-
-Voce SA
-
-Designazione delle merci
-
-da 5401
-a 5406
-
-Filati, monofilamenti e fili Fabbricazione a partire
-–
-di filamenti sintetici o
-da39:
-artificiali
-– seta greggia o cascami
-di seta cardati, pettinati
-o altrimenti preparati
-per la filatura,
-– fibre naturali, non
-cardate, né pettinate,
-né altrimenti preparate
-per la filatura,
-– materiali chimici o
-paste tessili, o
-– materiali per la fabbricazione della carta
-Tessuti di filati di filamenti sintetici o artificiali:
-– contenenti fili di
-Fabbricazione a partire da
-gomma
-filati semplici40
-– altri
-Fabbricazione a partire
-da41:
-– filati di cocco,
-– fibre naturali,
-– fibre sintetiche o
-artificiali discontinue,
-non cardate, né pettinate né altrimenti preparate per la filatura,
-– materiali chimici o
-paste tessili, o
-– carta
-o
-
-5407 e 5408
-
-39
-40
-41
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-
-83
-
-0.632.401.3
-
-Voce SA
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Designazione delle merci
-
-da 5501
-a 5507
-
-Fibre sintetiche o artificiali in fiocco
-
-da 5508
-a 5511
-
-Filati e filati per cucire
-
-da 5512
-a 5516
-
-Tessuti di fibre sintetiche
-o artificiali in fiocco:
-– contenenti fili di
-gomma
-
-42
-43
-
-84
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-Stampa accompagnata da
-almeno due delle operazioni preparatorie o di
-finissaggio (quali purga,
-sbianca, mercerizzo,
-termofissaggio, sollevamento del pelo, calandratura, trattamento per
-impartire stabilità dimensionale, finissaggio
-antipiega, decatissaggio,
-impregnazione superficiale, rammendo e slappolatura), a condizione che il
-valore dei tessili non
-stampati utilizzati non
-ecceda il 47,5 % del
-prezzo franco fabbrica del
-prodotto
-Fabbricazione a partire da
-materiali chimici o paste
-tessili
-–
-Fabbricazione a partire
-da42:
-– seta greggia o cascami
-di seta cardati, pettinati
-o altrimenti preparati
-per la filatura,
-– fibre naturali, non
-cardate, né pettinate,
-né altrimenti preparate
-per la filatura,
-– materiali chimici o
-paste tessili, o
-– materiali per la fabbricazione della carta
-
-Fabbricazione a partire da
-filati semplici43
-
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-
-0.632.401.3
-
-Prot. n. 3
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-– altri
-
-Fabbricazione a partire
-da44:
-– filati di cocco,
-– fibre naturali,
-– fibre sintetiche o
-artificiali discontinue,
-non cardate, né pettinate né altrimenti preparate per la filatura,
-– materiali chimici o
-paste tessili, o
-– carta
-o
-Stampa accompagnata da
-almeno due delle operazioni preparatorie o di
-finissaggio (quali purga,
-sbianca, mercerizzo,
-termofissaggio, sollevamento del pelo, calandratura, trattamento per
-impartire stabilità dimensionale, finissaggio
-antipiega, decatissaggio,
-impregnazione superficiale, rammendo e slappolatura), a condizione che il
-valore dei tessili non
-stampati utilizzati non
-ecceda il 47,5 % del
-prezzo franco fabbrica del
-prodotto
-
-ex capitolo 56 Ovatte, feltri e stoffe non
-tessute; filati speciali;
-spago, corde e funi;
-manufatti di corderia,
-esclusi:
-
-Fabbricazione a partire
-da45:
-– fibre naturali,
-– filati di cocco,
-– materiali chimici o
-paste tessili,
-– materiali per la fabbricazione della carta
-
-44
-45
-
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-
-85
-
-0.632.401.3
-
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
 Voce SA
 
 Designazione delle merci
 
-5602
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
 
-Feltri, anche impregnati,
-spalmati, ricoperti o
-stratificati:
-– feltri all’ago
+(1)
+
+(2)
+
+(3)
 
 – altri
 
 5604
 
-46
-47
+51
+52
 
-86
+82
 
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
+o
 
-Fabbricazione a partire
-–
-da46:
-– fibre naturali, o
-– materiali chimici o
-paste tessili
-Tuttavia:
-– il filato di polipropilene della voce 5402,
-– le fibre di polipropilene delle voci 5503 o
-5506, o
+(4)
+
 – i fasci di fibre di
 polipropilene della
 voce 5501,
-– nei quali la denominazione di un singolo
-filamento o di una singola fibra è comunque
-inferiore a 9 decitex,
-possono essere utilizzati a condizione che il
-loro valore totale non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
+nei quali la denominazione di un singolo filamento
+o di una singola fibra è
+comunque inferiore a 9
+decitex, possono essere
+utilizzati a condizione che
+il loro valore totale non
+ecceda il 40 % del prezzo
+franco fabbrica del
+prodotto
 Fabbricazione a partire
-–
-da47:
+da51:
 – fibre naturali,
 – fiocco artificiale
 ottenuto a partire dalla
@@ -6389,15 +6619,30 @@ Fili e corde di gomma,
 ricoperti di materie tessili;
 filati tessili, lamelle o
 forme simili delle voci
-5404 o 5405, impregnati,
-spalmati, ricoperti o
+NC 5404 o 5405, impregnati, spalmati, ricoperti o
 rivestiti di gomma o di
 materia plastica:
+– Fili e corde di gomma, Fabbricazione a partire da
+ricoperti di materie
+filati o corde di gomma,
+tessili
+non ricoperti di materie
+tessili
+– altri
+Fabbricazione a partire
+da52:
+– fibre naturali, non
+cardate, né pettinate,
+né altrimenti preparate
+per la filatura,
+– materiali chimici o
+paste tessili, oppure
+– materiali per la fabbricazione della carta
 
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
 
 0.632.401.3
 
@@ -6411,75 +6656,83 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-– fili e corde di gomma,
-ricoperti di materie
-tessili
-– altri
+(1)
+
+(2)
+
+(3)
 
 5605
 
-5606
+Filati metallici e filati
+metallizzati, anche spiralati (vergolinati), costituiti
+da filati tessili, lamelle o
+forme simili delle voci
+5404 o 5405, combinati
+con metallo in forma di
+fili, di lamelle o di polveri, oppure ricoperti di
+metallo
 
-48
-49
-50
+capitolo 57
 
-Fabbricazione a partire da
-fili o corde di gomma non
-ricoperti di materie tessili
+54
+55
+
+(4)
+
 Fabbricazione a partire
-–
-da48:
-– fibre naturali, non
+da53:
+– fibre naturali,
+– fibre sintetiche o
+artificiali in fiocco, non
 cardate, né pettinate,
 né altrimenti preparate
 per la filatura,
 – materiali chimici o
-paste tessili, o
+paste tessili, oppure
 – materiali per la fabbricazione della carta
-–
-Filati metallici e filati
-Fabbricazione a partire
-metallizzati, anche spira- da49:
-lati (vergolinati), costituiti – fibre naturali,
-da filati tessili, lamelle o
-– fibre sintetiche o
-forme simili delle voci
-artificiali discontinue,
-5404 o 5405, combinati
-non cardate, né pettinacon metallo in forma di
-te, né altrimenti prepafili, di lamelle o di polverate per la filatura,
-ri, oppure ricoperti di
-metallo
-– materiali chimici o
-paste tessili, o
-– materiali per la fabbricazione della carta
-–
 Filati spiralati (vergolina- Fabbricazione a partire
-ti) lamelle o forme simili da50:
+ti), lamelle o forme simili da54:
 delle voci 5404 o 5405
 – fibre naturali,
 rivestite (spiralate),
 – fibre sintetiche o
 diversi da quelle della
-artificiali discontinue,
+artificiali in fiocco, non
 voce 5605 e dai filati di
-non cardate, né pettinacrine rivestiti (spiralati);
-te, né altrimenti prepafilati di ciniglia; filati detti
-rate per la filatura,
+cardate, né pettinate,
+crine rivestiti (spiralati);
+né altrimenti preparate
+filati di ciniglia; filati detti
+per la filatura,
 «a catenella»
 – materiali chimici o
-paste tessili, o
-– materiali per la fabbricazione della carta
+paste tessili, oppure
+– materiali per la produzione della carta
 
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
+5606
 
-87
+53
+
+o
+
+Tappeti e altri rivestimenti del suolo di materie
+tessili:
+– di feltro ad ago
+Fabbricazione a partire
+da55:
+– fibre naturali, o
+– materiali chimici o
+paste tessili
+
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+
+83
 
 0.632.401.3
 
@@ -6489,17 +6742,29 @@ Voce SA
 
 Designazione delle merci
 
-capitolo 57
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
 
-Tappeti ed altri rivestimenti del suolo di materie
-tessili:
-– di feltro all’ago
-Fabbricazione a partire
-–
-da51:
-– fibre naturali, o
-– materiali chimici o
-paste tessili
+(1)
+
+(2)
+
+(3)
+
+– di altri feltri
+
+– altri
+
+56
+57
+
+84
+
+o
+
+(4)
+
 Tuttavia:
 – i filati di polipropilene
 della voce 5402,
@@ -6520,30 +6785,30 @@ prodotto
 Il tessuto di iuta può
 essere utilizzato come
 supporto
-– di altri feltri
 Fabbricazione a partire
-–
-da52:
+da56:
 – fibre naturali, non
 cardate, né pettinate,
 né altrimenti preparate
 per la filatura, o
 – materiali chimici o
 paste tessili
+Fabbricazione a partire
+da57:
+– filati di cocco o di iuta,
+– filati di filamenti
+sintetici o artificiali
+– fibre naturali, o
+– fibre sintetiche o
+artificiali in fiocco non
+cardate, né pettinate,
+né altrimenti preparate
+per la filatura
 
-51
-52
-
-88
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
 
 0.632.401.3
 
@@ -6557,224 +6822,32 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-– altri
+(1)
 
-Fabbricazione a partire
-da53:
-– filati di cocco o di iuta,
-– filati di filamenti
-sintetici o artificiali,
-– fibre naturali, o
-– fibre sintetiche o
-artificiali discontinue
-non cardate, né pettinate, né altrimenti preparate per la filatura
-– Il tessuto di iuta può
+(2)
+
+(3)
+
+o
+
+(4)
+
+Il tessuto di iuta può
 essere utilizzato come
 supporto
-
 ex capitolo 58 Tessuti speciali; superfici
 tessili «tufted»; pizzi;
 arazzi; passamaneria;
-ricami, esclusi:
+ricami; esclusi:
 – elastici, costituiti da fili Fabbricazione a partire da
-tessili associati a fili di filati semplici54
+tessili associati a fili di filati semplici58
 gomma
 – altri
 Fabbricazione a partire
-da55:
+da59:
 – fibre naturali,
 – fibre sintetiche o
-artificiali discontinue,
-non cardate, né pettinate, né altrimenti preparate per la filatura, o
-– materiali chimici o
-paste tessili
-o
-
-53
-54
-55
-
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-
-89
-
-0.632.401.3
-
-Voce SA
-
-5805
-
-5810
-
-5901
-
-90
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-Stampa accompagnata da
-almeno due delle operazioni preparatorie o di
-finissaggio (quali purga,
-sbianca, mercerizzo,
-termofissaggio, sollevamento del pelo, calandratura, trattamento per
-impartire stabilità dimensionale, finissaggio
-antipiega, decatissaggio,
-impregnazione superficiale, rammendo e slappolatura), a condizione che il
-valore dei tessuti non
-stampati utilizzati non
-ecceda il 47,5 % del
-prezzo franco fabbrica del
-prodotto
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto
-
-Arazzi tessuti a mano
-(tipo Gobelins, Fiandra,
-Aubusson, Beauvais e
-simili) ed arazzi fatti
-all’ago (per esempio a
-piccolo punto, a punto a
-croce), anche confezionati
-Ricami in pezza, in strisce Fabbricazione:
-o in motivi
-– a partire da materiali di
-qualsiasi voce, esclusi
-quelli della stessa voce
-del prodotto, e
-– in cui il valore di tutti i
-materiali utilizzati non
-ecceda il 50 % del
-prezzo franco fabbrica
-del prodotto
-Tessuti spalmati di colla o Fabbricazione a partire da
-di sostanze amidacee, dei filati
-tipi utilizzati in legatoria,
-per cartonaggi, nella
-fabbricazione di astucci o
-per usi simili; tele per
-decalco e trasparenti per il
-disegno; tele preparate per
-la pittura; bugrane e
-tessuti simili rigidi dei tipi
-utilizzati per cappelleria
-
-0.632.401.3
-
-Prot. n. 3
-
-Voce SA
-
-Designazione delle merci
-
-5902
-
-Nappe a trama per pneumatici ottenute da filati ad
-alta tenacità di nylon o di
-altre poliammidi, di
-poliesteri o di rayon
-viscosa:
-– contenenti, in peso,
-Fabbricazione a partire da
-non più del 90 % di
-filati
-materie tessili
-– altri
-Fabbricazione a partire da
-materiali chimici o paste
-tessili
-Tessuti impregnati,
-Fabbricazione a partire da
-spalmati o ricoperti di
-filati
-materia plastica o stratifi- o
-cati con materia plastica,
-Stampa accompagnata da
-diversi da quelli della
-almeno due delle operavoce 5902
-zioni preparatorie o di
-finissaggio (quali purga,
-sbianca, mercerizzo,
-termofissaggio, sollevamento del pelo, calandratura, trattamento per
-impartire stabilità dimensionale, finissaggio
-antipiega, decatissaggio,
-impregnazione superficiale, rammendo e slappolatura), a condizione che il
-valore dei tessuti non
-stampati utilizzati non
-ecceda il 47,5 % del
-prezzo franco fabbrica del
-prodotto
-Linoleum, anche tagliati; Fabbricazione a partire da
-filati56
-rivestimenti del suolo
-costituiti da una spalmatura o da una ricopertura
-applicata su un supporto
-tessile, anche tagliati
-Rivestimenti murali di
-materie tessili:
-– impregnati, spalmati,
-Fabbricazione a partire da
-ricoperti o stratificati
-filati
-con gomma, materie
-plastiche o altre materie
-
-5903
-
-5904
-
-5905
-
-56
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-
-91
-
-0.632.401.3
-
-Voce SA
-
-5906
-
-57
-58
-
-92
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-– altri
-
-Fabbricazione a partire
-da57:
-– filati di cocco,
-– fibre naturali,
-– fibre sintetiche o
-artificiali discontinue,
+artificiali, in fiocco,
 non cardate, né pettinate, né altrimenti preparate per la filatura, o
 – materiali chimici o
 paste tessili
@@ -6793,37 +6866,21 @@ ecceda il 47,5 % del
 prezzo franco fabbrica del
 prodotto
 
-Tessuti gommati, diversi
-da quelli della voce 5902:
-– tessuti a maglia
+58
+59
 
-Fabbricazione a partire
-–
-da58:
-– fibre naturali,
-– fibre sintetiche o
-artificiali discontinue,
-non cardate, né pettinate, né altrimenti preparate per la filatura, o
-– materiali chimici o
-paste tessili
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
 
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
+85
 
 0.632.401.3
 
-Prot. n. 3
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
 Voce SA
-
-5907
-
-5908
-
-da 5909
-a 5911
 
 Designazione delle merci
 
@@ -6831,7 +6888,244 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-– altri tessuti di filati
+(1)
+
+(2)
+
+(3)
+
+5805
+
+Arazzi tessuti a mano
+(tipo Gobelins, Fiandra,
+Aubusson, Beauvais e
+simili) ed arazzi fatti
+all’ago (per esempio a
+piccolo punto, a punto a
+croce), anche confezionati
+Ricami in pezza, in strisce
+o in motivi
+
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto
+
+5810
+
+5901
+
+5902
+
+86
+
+o
+
+Fabbricazione:
+– a partire da materiali di
+qualsiasi voce, esclusi
+quelli della stessa voce
+del prodotto, e
+– in cui il valore di tutti i
+materiali utilizzati non
+ecceda il 50 % del
+prezzo franco fabbrica
+del prodotto
+Tessuti spalmati di colla o Fabbricazione a partire da
+di sostanze amidacee, dei filati
+tipi utilizzati in legatoria,
+per cartonaggi, nella
+fabbricazione di astucci o
+per usi simili; tele per
+decalco o trasparenti per il
+disegno; tele preparate per
+la pittura; bugrane e
+tessuti simili rigidi dei tipi
+utilizzati per cappelleria
+Nappe a trama per pneumatici ottenute da filati ad
+alta tenacità di nylon o di
+altre poliammidi, di
+poliesteri o di rayon
+viscosa:
+– Contenenti, in peso,
+Fabbricazione a partire da
+non più di 90 % di
+filati
+materie tessili
+– altri
+Fabbricazione a partire da
+sostanze chimiche o da
+paste tessili
+
+(4)
+
+0.632.401.3
+
+Prot. n. 3
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+5903
+
+Tessuti impregnati,
+spalmati o ricoperti di
+materia plastica o stratificati con materia plastica,
+diversi da quelli della
+voce 5902
+
+5904
+
+Fabbricazione a partire da
+filati
+o
+Stampa accompagnata da
+almeno due delle operazioni preparatorie o di
+finissaggio (quali purga,
+sbianca, mercerizzo,
+termofissaggio, sollevamento del pelo, calandratura, trattamento per
+impartire stabilità dimensionale, finissaggio
+antipiega, decatissaggio,
+impregnazione superficiale, rammendo e slappolatura), a condizione che il
+valore dei tessuti non
+stampati utilizzati non
+ecceda il 47,5 % del
+prezzo franco fabbrica del
+prodotto
+Fabbricazione a partire da
+filati60
+
+Linoleum, anche tagliati;
+rivestimenti del suolo
+costituiti da una spalmatura o da una ricopertura
+applicata su un supporto
+tessile, anche tagliati
+Rivestimenti murali di
+materie tessili:
+– impregnati, spalmati,
+Fabbricazione a partire da
+ricoperti o stratificati
+filati
+con gomma, materie
+plastiche o altre
+materie
+
+5905
+
+60
+
+o
+
+(4)
+
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+
+87
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+– altri
+
+Fabbricazione a partire
+da61:
+– filati di cocco,
+– fibre naturali,
+– fibre sintetiche o
+artificiali, in fiocco,
+non cardate, né pettinate, né altrimenti preparate per la filatura, o
+– materiali chimici o
+paste tessili
+o
+Stampa accompagnata da
+almeno due delle operazioni preparatorie di
+finissaggio (quali purga,
+sbianca, mercerizzo,
+termofissaggio, sollevamento del pelo, calandratura, trattamento per
+impartire stabilità dimensionale, finissaggio
+antipiega, decatissaggio,
+impregnazione superficiale, rammendo e slappolatura), a condizione che il
+valore dei tessuti non
+stampati utilizzati non
+ecceda il 47,5 % del
+prezzo franco fabbrica del
+prodotto
+
+5906
+
+61
+62
+
+88
+
+Tessuti gommati, diversi
+da quelli della voce 5902:
+– Tessuti a maglia
+
+o
+
+(4)
+
+Fabbricazione a partire
+da62:
+– fibre naturali,
+– fibre sintetiche o
+artificiali, in fiocco,
+non cardate, né pettinate, né altrimenti preparate per la filatura, o
+– materiali chimici o
+paste tessili
+
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+
+0.632.401.3
+
+Prot. n. 3
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+– Altri tessuti di filati
 sintetici contenenti, in
 peso, più del 90 % di
 materie tessili
@@ -6840,17 +7134,25 @@ materie tessili
 Fabbricazione a partire da
 materiali chimici
 
+5907
+
+5908
+
+o
+
+(4)
+
 Fabbricazione a partire da
 filati
+Fabbricazione a partire da
 Altri tessuti impregnati,
-Fabbricazione a partire da
-spalmati o ricoperti; tele
 filati
+spalmati o ricoperti; tele
 dipinte per scenari di
 o
 teatri, per sfondi di studi o
 Stampa accompagnata da
-per usi simili
+per usi simili:
 almeno due delle operazioni preparatorie o di
 finissaggio (quali purga,
 sbianca, mercerizzo,
@@ -6868,7 +7170,7 @@ fornelli, accendini,
 candele o simili; reticelle
 ad incandescenza e stoffe
 tubolari a maglia occorrenti per la loro fabbricazione, anche impregnate:
-– reticelle ad incandeFabbricazione a partire da
+– Reticelle ad incandeFabbricazione a partire da
 scenza, impregnate
 stoffe tubolari a maglia
 – altri
@@ -6876,31 +7178,14 @@ Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli della
 stessa voce del prodotto
-Manufatti tessili per usi
-industriali:
-– dischi e corone per
-Fabbricazione a partire da
-lucidare, diversi da
-filati o da cascami di
-quelli di feltro della
-tessuti o da stracci della
-voce 5911
-voce 6310
 
-93
+89
 
 0.632.401.3
 
-Voce SA
-
-59
-60
-61
-62
-
-94
-
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
 
 Designazione delle merci
 
@@ -6908,7 +7193,19 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-– tessuti feltrati o non,
+(1)
+
+(2)
+
+(3)
+
+da 5909–5911 Manufatti tessili per usi
+industriali:
+– Dischi e corone per
+lucidare, diversi da
+quelli di feltro della
+voce 5911
+– Tessuti feltrati o non,
 dei tipi comunemente
 utilizzati nelle macchine per cartiere o per
 altri usi tecnici, anche
@@ -6919,44 +7216,50 @@ semplici o multiple, o a
 tessitura piana, a catene e/o a trame multiple
 della voce 5911
 
+63
+64
+65
+66
+
+90
+
+o
+
+(4)
+
+Fabbricazione a partire da
+filati o da cascami di
+tessuti o da stracci della
+voce 6310
 Fabbricazione a partire
-da59:
+da63:
 – filati di cocco,
-– i materiali seguenti:
-– filati di politetrafluoroetilene60,
-– filati di poliammide,
-ritorti e spalmati,
-impregnati o coperti
-di resina fenolica,
-– filati di poliammide
-aromatica ottenuta
-per policondensazione di metafenilendiammina e di
-acido isoftalico,
-– monofilati di politetrafluoroetilene61,
+– i seguenti materiali:
+– filato di politetrafluoroetilene64,
+– filati multipli di poliammide, spalmati,
+impregnati o ricoperti di resina fenolica
+– filati di fibre tessili
+sintetiche di poliammide aromatica,
+ottenuti per policondensazione di
+m-fenilendiammina
+e acido isoftalico
+– monofilato di politetrafluoroetilene65,
 – filati di fibre tessili
 sintetiche in poli(pfenilentereftalammide),
-– filati di fibre di vetro, spalmati di resina fenolica e spiralati di filati
-acrilici62,
-– monofilamenti di
-copoliestere di un
-poliestere, di una resina di acido tereftalico, di 1,4- cicloesandietanolo e di
-acido isoftalico,
-– fibre naturali,
-– fibre sintetiche o
-artificiali, discontinue, non cardate, né
-pettinate, né altrimenti preparate per
-la filatura, o
-– materiali chimici o
-paste tessili
+– filati di fibre di
+vetro, spalmati di
+resina fenolica e
+spiralati di filati
+acrilici66
 
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-L’uso di questo prodotto è limitato alla fabbricazione di tessuti del tipo utilizzato nelle
-macchine per cartiere.
-L’uso di questo prodotto è limitato alla fabbricazione di tessuti del tipo utilizzato nelle
-macchine per cartiere.
-L’uso di questo prodotto è limitato alla fabbricazione di tessuti del tipo utilizzato nelle
-macchine per cartiere.
+Per quanto riguarda le condizioni particolari relative ai prodotti fabbricati con miscugli di
+materiali tessili, cfr. la nota introduttiva 5.
+L’impiego di tale materiale è limitato alla produzione di tessuti del tipo utilizzato nei
+macchinari per la fabbricazione della carta.
+L’impiego di tale materiale è limitato alla produzione di tessuti del tipo utilizzato nei
+macchinari per la fabbricazione della carta.
+L’impiego di tale materiale è limitato alla produzione di tessuti del tipo utilizzato nei
+macchinari per la fabbricazione della carta.
 
 0.632.401.3
 
@@ -6970,10 +7273,38 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
+(1)
+
+(2)
+
+(3)
+
 – altri
 
+capitolo 60
+
+67
+68
+
+Stoffe a maglia
+
+o
+
+(4)
+
+– monofilamenti di
+copoliestere di un
+poliestere, di una resina di acido tereftalico, di 1,4 cicloesandictanolo e di
+acido isoftalico,
+– fibre naturali,
+– fibre sintetiche o
+artificiali, discontinue, non cardate, né
+pettinate, né altrimenti preparate per
+la filatura, o
+– materiali chimici o
+paste tessili
 Fabbricazione a partire
-da63:
+da67:
 – filati di cocco,
 – fibre naturali,
 – fibre sintetiche o
@@ -6981,23 +7312,41 @@ artificiali, discontinue,
 non cardate, né pettinate, né altrimenti preparate per la filatura, o
 – materiali chimici o
 paste tessili
-
-–
-
-capitolo 60
-
-Stoffe a maglia
-
 Fabbricazione a partire
-da64:
+da68:
 – fibre naturali,
 – fibre sintetiche o
-artificiali, discontinue,
-non cardate, né pettinate, né altrimenti preparate per la filatura, o
+artificiali in fiocco, non
+cardate, né pettinate,
+né altrimenti preparate
+per la filatura, o
 – materiali chimici o
 paste tessili
 
-–
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+
+91
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
 
 capitolo 61
 
@@ -7006,7 +7355,7 @@ abbigliamento, a maglia:
 – ottenuti riunendo
 Fabbricazione a partire da
 mediante cucitura, o
-filati65 66
+filati69 70
 altrimenti confezionati,
 due o più parti di stoffa
 a maglia, tagliate o
@@ -7014,36 +7363,72 @@ realizzate direttamente
 nella forma voluta
 – altri
 Fabbricazione a partire
-–
-da67:
+da71:
 – fibre naturali,
 – fibre sintetiche o
-artificiali, discontinue,
-non cardate, né pettinate, né altrimenti preparate per la filatura, o
+artificiali in fiocco, non
+cardate, né pettinate,
+né altrimenti preparate
+per la filatura, o
+– materiali chimici o
+paste tessili
 
-63
-64
-65
-66
-67
+ex capitolo 62 Indumenti ed accessori di
+abbigliamento, diversi da
+quelli a maglia, esclusi:
+ex 6202,
+Indumenti per donna,
+ex 6204,
+ragazza e bambini piccoli
+ex 6206,
+(bebè) ed accessori di
+ex 6209 ed
+abbigliamento confezioex 6211
+nati per bambini piccoli,
+ricamati
 
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Cfr. la nota introduttiva 6.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
+69
+70
+71
+72
+73
+74
+75
 
-95
+92
+
+o
+
+(4)
+
+Fabbricazione a partire da
+filati72 73
+Fabbricazione a partire da
+filati74
+o
+Fabbricazione a partire da
+tessuti non ricamati, a
+condizione che il loro
+valore non ecceda il 40 %
+del prezzo franco fabbrica
+del prodotto75
+
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Vedi la nota introduttiva 6.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Vedi la nota introduttiva 6.
+Vedi la nota introduttiva 6.
+Vedi la nota introduttiva 6.
 
 0.632.401.3
 
-Voce SA
+Prot. n. 3
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Voce SA
 
 Designazione delle merci
 
@@ -7051,28 +7436,28 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-– materiali chimici o
-paste tessili
-ex capitolo 62 Indumenti ed accessori di
-abbigliamento, diversi da
-quelli a maglia, esclusi:
-ex6202,
-Indumenti per donna,
-ex6204,
-ragazza e bambini piccoli
-ex6206,
-ed altri accessori per
-ex6209 e
-vestiario, confezionati per
-ex6211
-bambini piccoli, ricamati
+(1)
 
-ex6210 e
-ex6216
+(2)
+
+(3)
+
+ex 6210 ed
+ex 6216
 
 Equipaggiamenti ignifughi in tessuto ricoperto di
 un foglio di poliestere
 alluminizzato
+
+Fabbricazione a partire da
+filati76
+o
+Fabbricazione a partire da
+tessuti non spalmati, a
+condizione che il loro
+valore non ecceda il 40 %
+del prezzo franco fabbrica
+del prodotto77
 
 6213 e 6214
 
@@ -7083,73 +7468,50 @@ collo, sciarpette, mantiglie, veli e velette e
 manufatti simili:
 – ricamati
 
-68
-69
-70
-71
-72
-73
-74
-75
+– altri
+
 76
-
-96
-
-Fabbricazione a partire da
-filati68 69
-Fabbricazione a partire da
-filati70
-o
-Fabbricazione a partire da
-tessuti non ricamati, a
-condizione che il loro
-valore non ecceda il 40 %
-del prezzo franco fabbrica
-del prodotto71
-Fabbricazione a partire da
-filati72
-o
-Fabbricazione a partire da
-tessuti non spalmati, a
-condizione che il loro
-valore non ecceda il 40 %
-del prezzo franco fabbrica
-del prodotto73
-
-Fabbricazione a partire da
-filati semplici, greggi74 75
-o
-Fabbricazione a partire da
-tessuti non ricamati, a
-condizione che il loro
-valore non ecceda il 40 %
-del prezzo franco fabbrica
-del prodotto76
-
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Cfr. la nota introduttiva 6.
-Cfr. la nota introduttiva 6.
-Cfr. la nota introduttiva 6.
-Cfr. la nota introduttiva 6.
-Cfr. la nota introduttiva 6.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Cfr. la nota introduttiva 6.
-Cfr. la nota introduttiva 6.
-
-0.632.401.3
-
-Prot. n. 3
-
-Voce SA
-
-6217
-
 77
 78
 79
 80
+81
+82
+
+o
+
+(4)
+
+Fabbricazione a partire da
+filati semplici, greggi78 79
+o
+Fabbricazione a partire da
+tessuti non ricamati, a
+condizione che il loro
+valore non ecceda il 40 %
+del prezzo franco fabbrica
+del prodotto80
+Fabbricazione a partire da
+filati semplici, greggi81 82
+o
+
+Vedi la nota introduttiva 6.
+Vedi la nota introduttiva 6.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Vedi la nota introduttiva 6.
+Vedi la nota introduttiva 6.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Vedi la nota introduttiva 6.
+
+93
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
 
 Designazione delle merci
 
@@ -7157,11 +7519,14 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-– altri
+(1)
 
-Fabbricazione a partire da
-filati semplici, greggi77 78
+(2)
+
+(3)
+
 o
+
 Confezione seguita da una
 stampa accompagnata da
 almeno due delle operazioni preparatorie o di
@@ -7170,43 +7535,64 @@ sbianca, mercerizzo,
 termofissaggio, sollevamento del pelo, calandratura, trattamento per
 impartire stabilità dimensionale, finissaggio
 antipiega, decatissaggio,
-impregnazione superficiale, rammendo e slappolatura), a condizione che il
-valore di tutti i merci non
-stampate delle voci 6213
-e 6214 utilizzate non
-ecceda il 47,5 % del
-prezzo franco fabbrica del
-prodotto
+impregnazione superficiale, rammendo e
+slappolatura), a condizione che il valore di tutte le
+merci non stampate delle
+voci 6213 e 6214 utilizzate non ecceda il 47,5 %
+del prezzo franco fabbrica
+del prodotto
+6217
 
 Altri accessori di abbigliamento confezionati;
 parti di indumenti ed
 accessori di abbigliamento, diversi da quelli della
-voce 6212
+voce 6212:
 – ricamati
 
+– Equipaggiamenti
+ignifughi in tessuto
+ricoperto di un
+foglio di poliestere
+alluminizzato
+
+83
+84
+85
+86
+
+94
+
+Vedi la nota introduttiva 6.
+Vedi la nota introduttiva 6.
+Vedi la nota introduttiva 6.
+Vedi la nota introduttiva 6.
+
 Fabbricazione a partire da
-filati79
+filati83
 o
 Fabbricazione a partire da
 tessuti non ricamati, a
 condizione che il loro
 valore non ecceda il 40 %
 del prezzo franco fabbrica
-del prodotto80
+del prodotto84
+Fabbricazione a partire da
+filati85
+o
+Fabbricazione a partire da
+tessuti non spalmati, a
+condizione che il loro
+valore non ecceda il 40 %
+del prezzo franco fabbrica
+del prodotto86
 
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Cfr. la nota introduttiva 6.
-Cfr. la nota introduttiva 6.
-Cfr. la nota introduttiva 6.
-
-97
+(4)
 
 0.632.401.3
 
-Voce SA
+Prot. n. 3
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Voce SA
 
 Designazione delle merci
 
@@ -7214,20 +7600,16 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-– equipaggiamenti
-ignifughi in tessuto
-ricoperto di un foglio
-di poliestere alluminizzato
+(1)
 
-Fabbricazione a partire da
-filati81
-o
-Fabbricazione a partire da
-tessuti non spalmati, a
-condizione che il loro
-valore non ecceda il 40 %
-del prezzo franco fabbrica
-del prodotto82
+(2)
+
+(3)
+
+– Tessuti di rinforzo
+per colletti e polsini,
+tagliati
+
 Fabbricazione:
 – a partire da materiali di
 qualsiasi voce, esclusi
@@ -7239,29 +7621,29 @@ ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto
 Fabbricazione a partire da
-filati83
-
-– tessuti di rinforzo per
-colletti e polsini, tagliati
+filati87
 
 – altri
 ex capitolo 63 Altri manufatti tessili
 confezionati; assortimenti; oggetti da rigattiere e
-stracci, esclusi:
-da 6301
-Coperte; biancheria da
-a 6304
-letto, ecc.; tende, tendine,
+stracci; esclusi:
+da 6301–6304 Coperte; biancheria da
+letto ecc.; tende, tendine,
 ecc.; altri manufatti per
 l’arredamento:
 – in feltro, non tessuti
 
-81
-82
-83
-84
+– altri:
+– ricamati
 
-98
+87
+88
+89
+90
+
+o
+
+(4)
 
 Fabbricazione a partire da
 materiali di qualsiasi
@@ -7269,29 +7651,68 @@ voce, esclusi quelli della
 stessa voce del prodotto
 
 Fabbricazione a partire
-da84:
+da88:
 – fibre naturali, o
 – materiali chimici o
 paste tessili
+Fabbricazione a partire da
+filati semplici, greggi89 90
+o
+Fabbricazione a partire da
+tessuti non ricamati (ad
+esclusione di quelli a
+maglia e ad uncinetto) a
+condizione che il valore
+del tessuto non ricamato
+utilizzato non ecceda il
+40 % del prezzo franco
+fabbrica del prodotto
 
-Cfr. la nota introduttiva 6.
-Cfr. la nota introduttiva 6.
-Cfr. la nota introduttiva 6.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
+Vedi la nota introduttiva 6.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Vedi la nota introduttiva 6.
+Per gli articoli a maglia, non elastici né gommati, ottenuti cucendo o assemblando pezze
+di tessuto a maglia (tagliate o lavorate a maglia direttamente nella forma voluta), cfr. la
+nota introduttiva 6.
+
+95
 
 0.632.401.3
 
-Prot. n. 3
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
 Voce SA
 
 Designazione delle merci
 
-– altri:
-– ricamati
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
 
 – altri
+
+o
+
+Fabbricazione a partire da
+filati semplici, greggi91 92
+Fabbricazione a partire
+da93:
+– fibre naturali,
+– fibre sintetiche o
+artificiali in fiocco, non
+cardate, né pettinate,
+né altrimenti preparate
+per la filatura, o
+– materiali chimici o
+paste tessili
+
 6305
 
 Sacchi e sacchetti da
@@ -7304,63 +7725,55 @@ l’esterno; tende; vele per
 imbarcazioni, per tavole a
 vela o carri a vela; oggetti
 per campeggio:
-
-85
-
-86
-
-87
-88
-
-89
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-Fabbricazione da filati
-semplici, grezzi85 86
-o
-Fabbricazione a partire da
-tessuti non ricamati (ad
-esclusione di quelli a
-maglia e ad uncinetto), a
-condizione che il valore
-del tessuto non ricamato
-utilizzato non ecceda il
-40 % del prezzo franco
-fabbrica del prodotto
-Fabbricazione a partire da
-filati semplici, grezzi87 88
+– non tessuti
 Fabbricazione a partire
-da89:
-– fibre naturali,
-– fibre sintetiche o
-artificiali, discontinue,
-non cardate, né pettinate, né altrimenti preparate per la filatura, o
+da94 95:
+– fibre naturali, o
 – materiali chimici o
 paste tessili
+– altri
+Fabbricazione a partire da
+filati semplici, greggi96 97
+Altri manufatti confezio- Fabbricazione in cui il
+nati, compresi i modelli di valore di tutti i materiali
+vestiti
+utilizzati non ecceda il
+40 % del prezzo franco
+fabbrica del prodotto
 
+6307
+
+91
+92
+
+93
+94
+95
+96
+97
+
+96
+
+(4)
+
+Vedi la nota introduttiva 6.
 Per gli articoli a maglia, non elastici né gommati, ottenuti cucendo o assemblando pezze
 di tessuto a maglia (tagliate o lavorate a maglia direttamente nella forma voluta), cfr. la
 nota introduttiva 6.
-Per gli articoli a maglia, non elastici né gommati, ottenuti cucendo o assemblando pezze
-di tessuto a maglia (tagliate o lavorate a maglia direttamente nella forma voluta), cfr. la
-nota introduttiva 6.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
 Cfr. la nota introduttiva 6.
-Per gli articoli a maglia, non elastici né gommati, ottenuti cucendo o assemblando pezze
-di tessuto a maglia (tagliate o lavorate a maglia direttamente nella forma voluta), cfr. la
-nota introduttiva 6.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-
-99
+Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli
+di materiali tessili, vedere la nota introduttiva 5.
+Cfr. la nota introduttiva 6.
 
 0.632.401.3
 
-Voce SA
+Prot. n. 3
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Voce SA
 
 Designazione delle merci
 
@@ -7368,38 +7781,30 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-– non tessuti
+(1)
 
-6307
+(2)
+
+(3)
 
 6308
 
-Fabbricazione a partire
-–
-da90 91:
-– fibre naturali, o
-– materiali chimici o
-paste tessili
-– altri
-Fabbricazione a partire da
-filati semplici, greggi92 93
-Altri manufatti confezio- Fabbricazione in cui il
-nati, compresi i modelli di valore di tutti i materiali
-vestiti
-utilizzati non ecceda il
-40 % del prezzo franco
-fabbrica del prodotto
-Assortimenti costituiti da Ciascun articolo incorpopezzi di tessuto e di filati, rato nell’assortimento
+Assortimenti costituiti da
+pezzi di tessuto e di filati,
 anche con accessori, per
-deve rispettare le regole
 la confezione di tappeti,
-applicabili qualora non
-di arazzi, di tovaglie o di fosse presentato in assortovaglioli ricamati, o di
-timento. Tuttavia, articoli
-manufatti tessili simili, in non originari possono
-imballaggi per la vendita essere incorporati, a
+di arazzi, di tovaglie o di
+tovaglioli ricamati, o di
+manufatti tessili simili, in
+imballaggi per la vendita
 al minuto
-condizione che il loro
+
+Ogni articolo dell’assortimento deve soddisfare le
+condizioni che gli sarebbero applicabili qualora
+non fosse incluso
+nell’assortimento. Tuttavia, articoli non originari
+possono essere incorporati
+a condizione che il loro
 valore totale non ecceda il
 15 % del prezzo franco
 fabbrica dell’assortimento
@@ -7410,13 +7815,6 @@ questi oggetti, esclusi:
 
 6406
 
-90
-91
-92
-93
-
-100
-
 Parti di calzature (comprese le tomaie fissate a
 suole diverse dalle suole
 esterne); suole interne
@@ -7424,6 +7822,32 @@ amovibili, tallonetti ed
 oggetti simili amovibili;
 ghette, gambali ed oggetti
 simili, e loro parti
+
+ex capitolo 65 Cappelli, copricapo ed
+altre acconciature; loro
+parti; esclusi:
+6505
+
+Cappelli, copricapo ed
+altre acconciature a
+maglia, o confezionati con
+pizzi, feltro o altri prodotti tessili, in pezzi (ma non
+in strisce), anche guarniti;
+retine per capelli di
+qualsiasi materia, anche
+guarnite
+
+ex capitolo 66 Ombrelli (da pioggia o da
+sole), ombrelloni, bastoni,
+bastoni-sedile, fruste,
+frustini e loro parti,
+esclusi:
+
+98
+
+o
+
+(4)
 
 Fabbricazione a partire da
 materiali di qualsiasi
@@ -7437,78 +7861,56 @@ materiali di qualsiasi
 voce, esclusi quelli della
 stessa voce del prodotto
 
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto
+Fabbricazione a partire da
+filati o da fibre tessili98
+
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto
+
 Cfr. la nota introduttiva 6.
-Per le condizioni particolari relative a prodotti costituiti da materie tessili miste, cfr. la
-nota introduttiva 5.
-Cfr. la nota introduttiva 6.
+
+97
 
 0.632.401.3
 
-Prot. n. 3
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
 Voce SA
 
 Designazione delle merci
 
-ex capitolo 65 Cappelli, copricapo ed
-altre acconciature; loro
-parti, esclusi:
-6503
-
 Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto
-Fabbricazione a partire da
-filati o da fibre tessili94
+(1)
 
-Cappelli, copricapo ed
-altre acconciature, di
-feltro, fabbricati con le
-campane o con i dischi o
-piatti della voce 6501,
-anche guarniti
-Cappelli, copricapo ed
-Fabbricazione a partire da
-altre acconciature a
-filati o da fibre tessili95
-maglia, o confezionati con
-pizzi, feltro o altri prodotti tessili, in pezzi (ma non
-in strisce), anche guarniti;
-retine per capelli di
-qualsiasi materia, anche
-guarnite
+(2)
 
-6505
+(3)
 
-ex capitolo 66 Ombrelli (da pioggia o da
-sole), ombrelloni, bastoni,
-bastoni-sedile, fruste,
-frustini e loro parti,
-esclusi:
 6601
+
 Ombrelli (da pioggia o da
 sole), ombrelloni (compresi gli ombrelli-bastoni,
 gli ombrelloni da giardino
 e simili)
 
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto
 Fabbricazione in cui il
 valore di tutti i materiali
 utilizzati non ecceda il
 50 % del prezzo franco
 fabbrica del prodotto
 
-Piume e calugine preparate e oggetti di piume e di
+capitolo 67
+
+Piume e calugine preparate e oggetti di piume o di
 calugine; fiori artificiali;
 lavori di capelli
 
@@ -7530,13 +7932,12 @@ dall’ardesia lavorata
 Fabbricazione a partire da
 materiali di qualsiasi voce
 
-capitolo 67
+ex 6803
+ex 6812
 
-ex6803
-ex6812
+ex 6814
 
-94
-95
+capitolo 69
 
 Lavori di ardesia naturale
 o agglomerata
@@ -7545,84 +7946,41 @@ di miscele a base di
 amianto o a base di
 amianto e carbonato di
 magnesio
-
-Cfr. la nota introduttiva 6.
-Cfr. la nota introduttiva 6.
-
-101
-
-0.632.401.3
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-ex6814
-
 Lavori di mica, compresa
 la mica agglomerata o
-ricostituita, anche su
-supporto di carta, di
-cartone o di altri materiali
-
-Fabbricazione a partire da
-mica lavorata (compresa
-la mica agglomerata o
-ricostituita)
-
-capitolo 69
-
+ricostituita, su supporto di
+carta, di cartone o di altre
+materie
 Prodotti ceramici
-
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto
 
 ex capitolo 70 Vetro e lavori di vetro,
 esclusi:
-ex7003,
-ex7004 e
-ex7005
+ex 7003,
+ex 7004 ed
+ex 7005
 7006
 
-7007
+98
 
-7008
-7009
-
-96
-
-102
-
-Vetro con strati non
-riflettenti
+Vetro con uno strato non
+riflettente
 Vetro delle voci 7003,
 7004 o 7005, curvato,
 smussato, inciso, forato,
 smaltato o altrimenti
 lavorato, ma non incorniciato né combinato con
 altre materie:
-– lastre di vetro (substrati), ricoperte da uno
-strato di metallo dielettrico, semiconduttrici
-secondo gli standard
-del SEMII96
-– altri
-Vetro di sicurezza,
-costituito da vetri temperati o formati da fogli
-aderenti fra loro
-Vetri isolanti a pareti
-multiple
-Specchi di vetro, anche
-incorniciati, compresi gli
-specchi retrovisivi
 
+o
+
+Fabbricazione a partire da
+mica lavorata (compresa
+la mica agglomerata o
+ricostituita)
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto
 Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli della
@@ -7630,20 +7988,7 @@ stessa voce del prodotto
 Fabbricazione a partire da
 materiali della voce 7001
 
-Fabbricazione a partire da
-lastre di vetro (substrati)
-della voce 7006
-
-Fabbricazione a partire da
-materiali della voce 7001
-Fabbricazione a partire da
-materiali della voce 7001
-Fabbricazione a partire da
-materiali della voce 7001
-Fabbricazione a partire da
-materiali della voce 7001
-
-SEMII – Semiconductor Equipment and Materials Institute Incorporated.
+(4)
 
 0.632.401.3
 
@@ -7653,8 +7998,45 @@ Voce SA
 
 Designazione delle merci
 
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+– Lastre di vetro (substrati), ricoperte da uno
+strato di metallo dielettrico, semiconduttrici
+secondo gli standard
+del SEMII99
+– altri
+
+Fabbricazione a partire da
+lastre di vetro (substrati)
+non ricoperte della voce
+7006
+
+7007
+
+7008
+7009
 7010
 
+7013
+
+99
+
+Vetro di sicurezza,
+costituito da vetri temperati o formati da fogli
+aderenti fra loro
+Vetri isolanti a pareti
+multiple
+Specchi di vetro, anche
+incorniciati, compresi gli
+specchi retrovisivi
 Damigiane, bottiglie,
 boccette, barattoli, vasi,
 imballaggi tubolari,
@@ -7662,16 +8044,21 @@ ampolle ed altri recipienti
 per il trasporto o
 l’imballaggio, di vetro;
 barattoli per conserve, di
-vetro; tappi, coperchi e
+vetro; tappi, coperchi ed
 altri dispositivi di chiusura, di vetro
 
-7013
+o
 
-ex7019
+(4)
 
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
+Fabbricazione a partire da
+materiali della voce 7001
+Fabbricazione a partire da
+materiali della voce 7001
+Fabbricazione a partire da
+materiali della voce 7001
+Fabbricazione a partire da
+materiali della voce 7001
 
 Fabbricazione a partire da
 materiali di qualsiasi
@@ -7679,7 +8066,7 @@ voce, esclusi quelli della
 stessa voce del prodotto
 o
 Sfaccettatura di oggetti di
-vetro, a condizione che il
+vetro a condizione che il
 valore totale dell’oggetto
 di vetro non sfaccettato
 non ecceda il 50 % del
@@ -7695,13 +8082,59 @@ ti o per usi simili, diversi o
 dagli oggetti delle voci
 Sfaccettatura di oggetti di
 7010 o 7018
-vetro, a condizione che il
+vetro a condizione che il
 valore totale dell’oggetto
 di vetro non sfaccettato
 non ecceda il 50 % del
 prezzo franco fabbrica del
 prodotto
 o
+
+SEMII – Semiconductor Equipment and Materials Institute Incorporated.
+
+99
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+ex 7019
+
+Lavori di fibre di vetro,
+diversi dai filati
+
+ex capitolo 71 Perle fini o coltivate,
+pietre preziose (gemme),
+pietre semipreziose (fini)
+o simili, metalli preziosi,
+metalli placcati o ricoperti
+di metalli preziosi e lavori
+di queste materie; minuterie di fantasia; monete;
+esclusi:
+ex 7101
+Perle fini o coltivate,
+assortite, infilate temporaneamente per comodità
+di trasporto
+ex 7102,
+ex 7103 ed
+ex 7104
+7106, 7108 e
+7110
+
 Decorazione a mano (ad
 esclusione della stampa
 serigrafica) di oggetti di
@@ -7712,71 +8145,12 @@ vetro soffiato a mano non
 ecceda il 50 % del prezzo
 franco fabbrica del
 prodotto
-Lavori di fibre di vetro,
 Fabbricazione a partire
-diversi dai filati
 da:
 – stoppini greggi, filati
 accoppiati in parallelo
-senza torsione
-(roving), e
+senza torsione (roving), anche tagliati, o
 – lana di vetro
-
-103
-
-0.632.401.3
-
-Voce SA
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Designazione delle merci
-
-ex capitolo 71 Perle fini o coltivate,
-pietre preziose (gemme),
-pietre semipreziose (fini)
-o simili, metalli preziosi,
-metalli placcati o ricoperti
-di metalli preziosi e lavori
-di queste materie; minuterie di fantasia; monete,
-esclusi:
-ex7101
-Perle fini o coltivate,
-assortite e infilate temporaneamente per comodità
-di trasporto
-ex7102,
-ex7103 e
-ex7104
-7106, 7108 e
-7110
-
-ex7107,
-ex7109 e
-ex7111
-7116
-
-104
-
-Pietre preziose (gemme),
-semipreziose (fini),
-naturali, sintetiche o
-ricostituite, lavorate
-Metalli preziosi:
-– greggi
-
-– semilavorati o in
-polvere
-Metalli comuni ricoperti
-di metalli preziosi, semilavorati
-Lavori di perle fini o
-coltivate, di pietre preziose (gemme), di pietre
-semipreziose (fini) o di
-pietre sintetiche o ricostituite
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
 Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli della
@@ -7787,10 +8161,17 @@ valore di tutti i materiali
 utilizzati non ecceda il
 50 % del prezzo franco
 fabbrica del prodotto
-Fabbricazione a partire da
-pietre preziose (gemme),
-o semipreziose (fini), non
-lavorate
+Pietre preziose o semipre- Fabbricazione a partire da
+pietre preziose o semipreziose lavorate (naturali,
+ziose non lavorate
+sintetiche o ricostituite)
+Metalli preziosi:
+– greggi
+
+100
+
+o
+
 Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli delle
@@ -7801,20 +8182,8 @@ termica o chimica di
 metalli preziosi delle voci
 7106, 7108 o 7110
 o
-Fabbricazione di leghe di
-metalli preziosi delle voci
-7106, 7108 o 7110 tra di
-loro o con metalli comuni
-Fabbricazione a partire da
-metalli preziosi, greggi
-Fabbricazione a partire da
-metalli comuni ricoperti
-di metalli preziosi, greggi
-Fabbricazione in cui il
-valore di tutti i materiali
-utilizzati non ecceda il
-50 % del prezzo franco
-fabbrica del prodotto
+
+(4)
 
 0.632.401.3
 
@@ -7828,10 +8197,55 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
+(1)
+
+(2)
+
+(3)
+
+ex 7107,
+ex 7109 ed
+ex 7111
+7116
+
 7117
 
-Minuterie di fantasia
+Semiprodotti di ferro o di
+acciai non legati
 
+da 7208–7216 Prodotti laminati piatti,
+vergella o bordione, barre
+e profilati di ferro o di
+acciai non legati
+7217
+Fili di ferro o di acciai
+non legati
+ex 7218, da
+7219–7222
+
+(4)
+
+Fabbricazione di leghe di
+metalli preziosi delle voci
+7106, 7108 o 7110 tra di
+loro o con metalli comuni
+– semilavorati o in
+Produzione a partire da
+polvere
+metalli preziosi greggi
+Metalli comuni ricoperti
+Fabbricazione a partire da
+di metalli preziosi, semi- metalli comuni ricoperti
+lavorati
+di metalli preziosi, greggi
+Fabbricazione in cui il
+Lavori di perle fini o
+valore di tutti i materiali
+coltivate, di pietre preziose (gemme) o semipre- utilizzati non ecceda il
+ziose (naturali, sintetiche 50 % del prezzo franco
+fabbrica del prodotto
+o ricostituite)
+Minuterie di fantasia
 Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli della
@@ -7848,80 +8262,96 @@ prodotto
 
 ex capitolo 72 Ghisa, ferro e acciaio,
 esclusi:
+7207
+
+o
+
+Semiprodotti, prodotti
+laminati piatti, vergella o
+bordione, barre e profilati
+di acciai inossidabili
 
 Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli della
 stessa voce del prodotto
-7207
-Semiprodotti di ferro o di Fabbricazione a partire da
-acciai non legati
+Fabbricazione a partire da
 materiali delle voci 7201,
 7202, 7203, 7204 e 7205
 Fabbricazione a partire da
-da 7208 a 7216 Prodotti laminati piatti,
-vergella o bordione, barre, lingotti o altre forme
-profilati di ferro o di
+lingotti o altre forme
 primarie della voce 7206
-acciai non legati
-7217
-Fili di ferro o di acciai
 Fabbricazione a partire da
-non legati
 semiprodotti della voce
 7207
 Fabbricazione a partire da
-ex7218, da
-Semiprodotti, prodotti
 lingotti o altre forme
-7219 a 7222 laminati piatti, barre,
-profilati di acciai inossiprimarie della voce 7218
-dabili
-7223
-Fili di acciai inossidabili Fabbricazione a partire da
-semiprodotti della voce
-7218
-ex7224, da
-Semiprodotti, prodotti
-Fabbricazione a partire da
-7225 a 7228 laminati piatti e vergella o lingotti o altre forme
-bordione, barre e profilati primarie delle voci 7206,
-in altri acciai legati, barre 7218 o 7224
-forate per la perforazione,
-di acciai legati o non
-legati
-7229
-Fili di altri acciai legati
-Fabbricazione a partire da
-semiprodotti della voce
-7224
+primarie della voce 7218
 
-105
+101
 
 0.632.401.3
 
-Voce SA
-
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
+Voce SA
+
 Designazione delle merci
-
-ex capitolo 73 Lavori di ghisa, ferro o
-acciaio, esclusi:
-ex7301
-7302
-
-7304, 7305 e
-7306
-ex7307
-
-7308
-
-106
 
 Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+7223
+
+Fili di acciai inossidabili
+
+ex 7224, da
+7225–7228
+
+Semiprodotti, prodotti
+laminati piatti, barre e
+profilati laminati a caldo,
+arrotolati in spire non
+ordinate (in matasse);
+barre e profilati di altri
+acciai legati; barre forate
+per la perforazione, di
+acciai legati o non legati
+Fili di altri acciai legati
+
+Fabbricazione a partire da
+semiprodotti della voce
+7218
+Fabbricazione a partire da
+lingotti o altre forme
+primarie delle voci 7206,
+7218 o 7224
+
+7229
+
+ex capitolo 73 Lavori di ghisa, ferro o
+acciaio, esclusi:
+ex 7301
+7302
+
+7304, 7305 e
+7306
+ex 7307
+
+102
+
+o
+
+Fabbricazione a partire da
+semiprodotti della voce
+7224
 
 Fabbricazione a partire da
 materiali di qualsiasi
@@ -7933,7 +8363,7 @@ materiali della voce 7206
 Elementi per la costruzio- Fabbricazione a partire da
 materiali della voce 7206
 ne di strade ferrate, di
-ghisa, di ferro o di acciaio; rotaie, controrotaie e
+ghisa, di ferro o di acciaio: rotaie, controrotaie e
 rotaie a cremagliera, aghi,
 cuori, tiranti per aghi ed
 altri elementi per incroci o
@@ -7950,36 +8380,19 @@ Fabbricazione a partire da
 ferro o di acciaio
 materiali delle voci 7206,
 7207, 7218 o 7224
-Tornitura, trapanatura,
 Accessori per tubi di
-acciai inossidabili (ISO n. alesatura, filettatura,
+Tornitura, trapanatura,
+acciai inossidabili (ISO
+alesatura, filettatura,
+n. X5CrNiMo 1712),
 sbavatura e sabbiatura di
-X5CrNiMo 1712), composti di più parti
+composti di più parti
 abbozzi fucinati, a condizione che il loro valore
-non ecceda il 35 % del
-prezzo franco fabbrica del
-prodotto
-Costruzioni e parti di
-Fabbricazione a partire da
-costruzioni (per esempio: materiali di qualsiasi
-ponti ed elementi di ponti, voce, esclusi quelli della
-porte di cariche o chiuse, stessa voce del prodotto.
-torri, piloni, pilastri,
-Tuttavia, i profilati
-colonne, ossature, impal- ottenuti per saldatura
-cature, tettoie, porte e
-della voce 7301 non
-finestre e loro intelaiature, possono essere utilizzati
-stipiti e soglie, serrande di
-chiusura, balaustrate) di
-ghisa, ferro o acciaio,
-escluse le costruzioni
-prefabbricate della voce
-9406; lamiere, barre,
-profilati, tubi e simili, di
-ghisa, ferro o acciaio,
-predisposti per essere
-utilizzati nelle costruzioni
+totale non ecceda il 35 %
+del prezzo franco fabbrica
+del prodotto
+
+(4)
 
 0.632.401.3
 
@@ -7993,9 +8406,46 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-ex7315
+(1)
 
+(2)
+
+(3)
+
+7308
+
+Costruzioni e parti di
+costruzioni (per esempio:
+ponti ed elementi di ponti,
+porte di cariche o chiuse,
+torri, piloni, pilastri,
+colonne, ossature, impalcature, tettoie, porte e
+finestre e loro intelaiature,
+stipiti e soglie, serrande di
+chiusura, balaustrate) di
+ghisa, ferro o acciaio,
+escluse le costruzioni
+prefabbricate della voce
+9406; lamiere, barre,
+profilati, tubi e simili, di
+ferro o di acciaio, predisposti per essere utilizzati
+nelle costruzioni
 Catene antisdrucciolevoli
+
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto.
+Tuttavia, i profilati
+ottenuti per saldatura
+della voce 7301 non
+possono essere utilizzati
+
+ex 7315
+
+o
+
+(4)
 
 Fabbricazione in cui il
 valore di tutti i materiali
@@ -8013,10 +8463,6 @@ esclusi:
 
 7403
 
-7404
-
-7405
-
 Fabbricazione:
 – a partire da materiali di
 qualsiasi voce, esclusi
@@ -8033,7 +8479,7 @@ tato di rame)
 voce, esclusi quelli della
 stessa voce del prodotto
 Rame non raffinato; anodi Fabbricazione a partire da
-di rame per affinazione
+di rame per raffinazione
 materiali di qualsiasi
 elettrolitica
 voce, esclusi quelli della
@@ -8045,46 +8491,57 @@ Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli della
 stessa voce del prodotto
+
+103
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
 – leghe di rame e rame
-Fabbricazione a partire da
 raffinato contenente
-rame raffinato, grezzo, o
 altri elementi
-da cascami e rottami di
+
+Fabbricazione a partire da
+rame raffinato, grezzo, o
+da cascami ed avanzi di
 rame
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto
+
+7404
+
 Cascami ed avanzi di
-Fabbricazione a partire da
 rame
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto
+
+7405
+
 Leghe madri di rame
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto
 
 ex capitolo 75 Nichel e lavori di nichel,
 esclusi:
 
-Fabbricazione:
-–
-– a partire da materiali di
-qualsiasi voce, esclusi
-quelli della stessa voce
-del prodotto, e
-
-107
-
-0.632.401.3
-
-Voce SA
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Designazione delle merci
-
-da 7501 a 7503 Metalline di nichel,
+da 7501–7503 Metalline di nichel,
 «sinters» di ossidi di
 nichel ed altri prodotti
 intermedi della metallurgia del nichel; nichel
@@ -8093,21 +8550,15 @@ avanzi di nichel
 ex capitolo 76 Alluminio e lavori di
 alluminio, esclusi:
 
-7601
+104
 
-Alluminio greggio
+o
 
-7602
-
-Cascami ed avanzi di
-alluminio
-
-108
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
+Fabbricazione:
+– a partire da materiali di
+qualsiasi voce, esclusi
+quelli della stessa voce
+del prodotto, e
 – in cui il valore di tutti i
 materiali utilizzati non
 ecceda il 50 % del
@@ -8128,6 +8579,41 @@ materiali utilizzati non
 ecceda il 50 % del
 prezzo franco fabbrica
 del prodotto
+
+(4)
+
+0.632.401.3
+
+Prot. n. 3
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+7601
+
+Alluminio greggio
+
+7602
+
+ex 7616
+
+capitolo 77
+
+o
+
+(4)
+
 Fabbricazione:
 – a partire da materiali di
 qualsiasi voce, esclusi
@@ -8143,16 +8629,44 @@ Fabbricazione tramite
 trattamento termico o
 elettrolitico a partire da
 alluminio non legato o
-cascami e rottami di
+cascami ed avanzi di
 alluminio
+Cascami ed avanzi di
 Fabbricazione a partire da
+alluminio
 materiali di qualsiasi
 voce, esclusi quelli della
 stessa voce del prodotto
+Lavori di alluminio
+Fabbricazione:
+diversi dalle tele metalli- – a partire da materiali di
+che, griglie, reti e materiaqualsiasi voce, esclusi
+li simili di filo di allumiquelli della stessa voce
+nio (comprese le tele
+del prodotto. Si possocontinue o senza fine) e
+no tuttavia utilizzare
+dalle lamiere e lastre,
+tele metalliche (comincise e stirate, di allumiprese le tele continue o
+nio
+senza fine), griglie, reti
+e materiali simili, di
+fili di alluminio, e le
+lamiere e lastre, incise
+e stirate, di alluminio
+– in cui il valore di tutti i
+materiali utilizzati non
+ecceda il 50 % del
+prezzo franco fabbrica
+del prodotto
+Riservato a un eventuale
+uso futuro nel sistema
+armonizzato
+
+105
 
 0.632.401.3
 
-Prot. n. 3
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
 Voce SA
 
@@ -8162,52 +8676,43 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-ex7616
+(1)
 
-Lavori di alluminio
-diversi dalle tele metalliche (comprese le tele
-continue o senza fine),
-reti e griglie, di fili di
-alluminio e lamiere o
-nastri spiegati di alluminio
+(2)
 
-Fabbricazione:
-– a partire da materiali di
-qualsiasi voce, esclusi
-quelli della stessa voce
-del prodotto. Tuttavia,
-le tele metalliche
-(comprese le tele continue o senza fine), le
-reti e le griglie, di fili
-di alluminio e le lamiere o nastri spiegati di
-alluminio possono essere utilizzati, e
-– in cui il valore di tutti i
-materiali utilizzati non
-ecceda il 50 % del
-prezzo franco fabbrica
-del prodotto
+(3)
 
-capitolo 77
-
-Riservato a un eventuale
-uso futuro nel sistema
-armonizzato
-
-ex capitolo 78 Piombo e lavori di piombo, esclusi:
+ex capitolo 78 Piombo e lavori di
+piombo, esclusi:
 
 7801
 
 Piombo greggio:
-– piombo raffinato
-– altro
+– Piombo raffinato
+– altri
 
 7802
 
 Cascami ed avanzi di
 piombo
 
+ex capitolo 79 Zinco e lavori di zinco,
+esclusi:
+
+7901
+
+Zinco greggio
+
+7902
+
+Cascami ed avanzi di
+zinco
+
+106
+
+o
+
 Fabbricazione:
-–
 – a partire da materiali di
 qualsiasi voce, esclusi
 quelli della stessa voce
@@ -8223,81 +8728,15 @@ Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli della
 stessa voce del prodotto.
-Tuttavia, i cascami e i
-rottami di piombo della
-voce 7802 non possono
-essere utilizzati
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto
-
-109
-
-0.632.401.3
-
-Voce SA
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Designazione delle merci
-
-ex capitolo 79 Zinco e lavori di zinco,
-esclusi:
-
-7901
-
-Zinco greggio
-
-7902
-
-Cascami ed avanzi di
-zinco
-
-ex capitolo 80 Stagno e lavori di stagno,
-esclusi:
-
-8001
-
-Stagno greggio
-
-8002 e 8007
-
-Cascami ed avanzi di
-stagno; altri lavori di
-stagno
-
-110
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-Fabbricazione:
-–
-– a partire da materiali di
-qualsiasi voce, esclusi
-quelli della stessa voce
-del prodotto e
-– in cui il valore di tutti i
-materiali utilizzati non
-ecceda il 50 % del
-prezzo franco fabbrica
-del prodotto
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto.
-Tuttavia, i cascami e i
-rottami di zinco della
-voce 7902 non possono
-essere utilizzati
+Tuttavia, i cascami ed
+avanzi della voce 7802
+non possono essere
+utilizzati
 Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli della
 stessa voce del prodotto
 Fabbricazione:
-–
 – a partire da materiali di
 qualsiasi voce, esclusi
 quelli della stessa voce
@@ -8312,12 +8751,14 @@ materiali di qualsiasi
 voce, esclusi quelli della
 stessa voce del prodotto.
 Tuttavia, i materiali della
-voce 8002 non possono
+voce 7902 non possono
 essere utilizzati
 Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli della
 stessa voce del prodotto
+
+(4)
 
 0.632.401.3
 
@@ -8327,12 +8768,35 @@ Voce SA
 
 Designazione delle merci
 
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+ex capitolo 80 Stagno e lavori di stagno,
+esclusi:
+
+8001
+
+Stagno greggio
+
+8002 e 8007
+
+Cascami ed avanzi di
+stagno; altri lavori di
+stagno
+
 capitolo 81
 
-Altri metalli comuni;
+Altri metalli comuni,
 cermet; lavori di queste
 materie:
-– altri metalli comuni,
+– Altri metalli comuni,
 lavorati; lavori di queste materie
 
 – altri
@@ -8343,32 +8807,33 @@ posateria da tavola, di
 metalli comuni; parti di
 questi oggetti di metalli
 comuni, esclusi:
-8206
-Utensili compresi in
-almeno due delle voci da
-8202 a 8205, condizionati
-in assortimenti per la
-vendita al minuto
 
-8207
+o
 
-Utensili intercambiabili
-per utensileria a mano,
-anche meccanica o per
-macchine utensili (per
-esempio: per imbutire,
-stampare, punzonare,
-maschiare, filettare,
-forare, alesare, scanalare,
-fresare, tornire, avvitare)
-comprese le filiere per
-trafilare o estrudere i
-metalli, nonché gli utensili di perforazione o di
-sondaggio
+(4)
 
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
+Fabbricazione:
+– a partire da materiali di
+qualsiasi voce, esclusi
+quelli della stessa voce
+del prodotto, e
+– in cui il valore di tutti i
+materiali utilizzati non
+ecceda il 50 % del
+prezzo franco fabbrica
+del prodotto
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto.
+Tuttavia, i cascami ed
+avanzi della voce 8002
+non possono essere
+utilizzati
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto
 
 Fabbricazione in cui il
 valore di tutti i materiali
@@ -8385,17 +8850,47 @@ Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli della
 stessa voce del prodotto
+
+107
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+8206
+
+Utensili compresi in
+almeno due delle voci da
+8202–8205, condizionati
+in assortimenti per la
+vendita al minuto
+
+8207
+
 Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli delle
-voci da 8202 a 8205.
-Tuttavia, utensili delle
-voci da 8202 a 8205
-possono essere incorporati, a condizione che il loro
+voci 8202 e 8205. Tuttavia, utensili delle voci da
+8202–8205 possono
+essere incorporati a
+condizione che il loro
 valore totale non ecceda il
 15 % del prezzo franco
 fabbrica dell’assortimento
-–
 Fabbricazione:
 – a partire da materiali di
 qualsiasi voce, esclusi
@@ -8407,21 +8902,22 @@ ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto
 
-111
-
-0.632.401.3
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Voce SA
-
-Designazione delle merci
-
-8208
-
-Fabbricazione:
-–
-– a partire da materiali di
+Utensili intercambiabili
+per utensileria a mano,
+anche meccanica o per
+macchine utensili (per
+esempio: per imbutire,
+stampare, punzonare,
+maschiare, filettare,
+forare, alesare, scanalare,
+fresare, tornire, avvitare),
+comprese le filiere per
+trafilare o estrudere i
+metalli, nonché gli utensili di perforazione o di
+sondaggio
+Coltelli e lame trancianti Fabbricazione:
+per macchine o apparec– a partire da materiali di
+chi meccanici
 qualsiasi voce, esclusi
 quelli della stessa voce
 del prodotto, e
@@ -8435,76 +8931,23 @@ della voce 8208), a lama
 materiali di qualsiasi
 tranciante o dentata,
 voce, esclusi quelli della
-compresi i roncoli chiudi- stessa voce del prodotto.
-bili
-Tuttavia, le lame di
-coltello ed i manici di
-metalli comuni possono
-essere utilizzati
-Altri oggetti di coltelleria Fabbricazione a partire da
-materiali di qualsiasi
-(per esempio: tosatrici,
-fenditoi, coltellacci, scuri voce, esclusi quelli della
-da macellaio o da cucina e stessa voce del prodotto.
-Tuttavia, i manici di
-tagliacarte); utensili ed
-metalli comuni possono
-assortimenti di utensili
-per manicure o pedicure
-essere utilizzati
-(comprese le lime da
-unghie)
-Fabbricazione a partire da
-Cucchiai, forchette,
-materiali di qualsiasi
-mestoli, schiumarole,
-palette da torta, coltelli
-voce, esclusi quelli della
-speciali da pesce o da
+compresi i roncoli
 stessa voce del prodotto.
-burro, pinze da zucchero e Tuttavia, i manici di
-oggetti simili
-metalli comuni possono
-essere utilizzati
+chiudibili
+Si possono tuttavia
+utilizzare lame di coltello
+e manici di metalli
+comuni
 
-ex8211
+8208
 
-8214
+ex 8211
 
-8215
+108
 
-Coltelli e lame trancianti
-per macchine o apparecchi meccanici
+o
 
-ex capitolo 83 Lavori diversi di metalli
-comuni esclusi:
-ex8302
-
-112
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-Altre guarnizioni, ferramenta ed oggetti simili
-per edifici, e congegni di
-chiusura automatica per
-porte
-
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto.
-Tuttavia, gli altri materiali
-della voce 8302 possono
-essere utilizzati a condizione che il loro valore
-totale non ecceda il 20 %
-del prezzo franco fabbrica
-del prodotto
+(4)
 
 0.632.401.3
 
@@ -8518,11 +8961,79 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-ex8306
+(1)
 
-Statuette ed altri oggetti di Fabbricazione a partire da
-ornamento per interni, di materiali di qualsiasi
+(2)
+
+(3)
+
+8214
+
+Altri oggetti di coltelleria
+(per esempio: tosatrici,
+fenditoi, coltellacci, scuri
+da macellaio o da cucina e
+tagliacarte); utensili ed
+assortimenti di utensili
+per manicure o pedicure
+(comprese le lime da
+unghie)
+Cucchiai, forchette,
+mestoli, schiumarole,
+palette da torta, coltelli
+speciali da pesce o da
+burro, pinze da zucchero e
+oggetti simili
+
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto.
+Si possono tuttavia
+utilizzare manici di
 metalli comuni
+
+8215
+
+o
+
+(4)
+
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto.
+Si possono tuttavia
+utilizzare manici di
+metalli comuni
+
+ex capitolo 83 Lavori diversi di metalli
+comuni esclusi:
+ex 8302
+
+ex 8306
+
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto
+Fabbricazione a partire da
+Altre guarnizioni, ferramenta e oggetti simili, per materiali di qualsiasi
+voce, esclusi quelli della
+edifici, e congegni di
+stessa voce del prodotto.
+chiusura automatica per
+porte
+Tuttavia, gli altri materiali
+della voce 8302 possono
+essere utilizzati a condizione che il loro valore
+totale non ecceda il 20 %
+del prezzo franco fabbrica
+del prodotto
+Statuette ed altri oggetti di Fabbricazione a partire da
+ornamento, di metalli
+materiali di qualsiasi
+comuni
 voce, esclusi quelli della
 stessa voce del prodotto.
 Tuttavia, gli altri materiali
@@ -8532,22 +9043,48 @@ totale non ecceda il 30 %
 del prezzo franco fabbrica
 del prodotto
 
+109
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
 ex capitolo 84 Reattori nucleari, caldaie,
 macchine, apparecchi e
 congegni meccanici; parti
 di queste macchine o
-apparecchi, esclusi:
+apparecchi; esclusi:
 
-ex8401
+ex 8401
 
 8402
 
-8403 e
-ex8404
+8403 ed
+ex 8404
 
 8406
 
-97
+8407
+
+100
+
+110
+
+o
 
 Fabbricazione:
 – a partire da materiali di
@@ -8563,7 +9100,9 @@ Elementi combustibili per Fabbricazione a partire da
 reattori nucleari
 materiali di qualsiasi
 voce, esclusi quelli della
-stessa voce del prodotto97
+stessa voce del prodotto100
+
+(4)
 
 Fabbricazione in cui il
 valore di tutti i materiali utilizzati non
@@ -8586,15 +9125,7 @@ per produrre contemporaprezzo franco fabbrica
 del prodotto, e
 neamente acqua calda e
 del prodotto
-–
-in
-cui
-il
-valore
-di
-tutti
-i
-vapore a bassa pressione;
+vapore a bassa pressione; – in cui il valore di tutti i
 materiali utilizzati non
 caldaie dette «ad acqua
 ecceda il 40 % del
@@ -8603,28 +9134,34 @@ prezzo franco fabbrica
 del prodotto
 Caldaie per il riscaldaFabbricazione a partire da Fabbricazione in cui il
 mento centrale, diverse da materiali di qualsiasi
-valore di tutti i matequelle della voce 8402 e
-voce, esclusi quelli delle riali utilizzati non
+valore di tutti i matequelle della voce 8402, e voce, esclusi quelli delle
+riali utilizzati non
 apparecchi ausiliari per
 voci 8403 e 8404
 ecceda il 40 % del
 prezzo franco fabbrica
-caldaie per il riscaldamendel prodotto
-to
+caldaie per il riscaldadel prodotto
+mento
 Turbine a vapore
 Fabbricazione in cui il
 valore di tutti i materiali
 utilizzati non ecceda il
 40 % del prezzo franco
 fabbrica del prodotto
+Motori a pistone alterna- Fabbricazione in cui il
+tivo o rotativo, con
+valore di tutti i materiali
+accensione a scintilla
+utilizzati non ecceda il
+(motori a scoppio)
+40 % del prezzo franco
+fabbrica del prodotto
 
-Questa regola è applicabile fino al 31.12.2005.
-
-113
+Questa regola vale fino al 31.12.2005.
 
 0.632.401.3
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Prot. n. 3
 
 Voce SA
 
@@ -8634,11 +9171,11 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-8407
+(1)
 
-Motori a pistone alternativo o rotativo, con
-accensione a scintilla
-(motori a scoppio)
+(2)
+
+(3)
 
 8408
 
@@ -8656,11 +9193,6 @@ motori delle voci 8407 o
 Turboreattori, turbopropulsori e altre turbine a
 gas
 
-Fabbricazione in cui il
-valore di tutti i materiali
-utilizzati non ecceda il
-40 % del prezzo franco
-fabbrica del prodotto
 Fabbricazione in cui il
 valore di tutti i materiali
 utilizzati non ecceda il
@@ -8714,17 +9246,19 @@ del prodotto
 Altri motori e macchine
 motrici
 
-ex8413
+ex 8413
 
 Pompe volumetriche
 rotative
 
-ex8414
+ex 8414
 
 Ventilatori e simili, per
 usi industriali
 
-114
+o
+
+(4)
 
 Fabbricazione in cui il
 valore di tutti i materiali utilizzati non
@@ -8743,10 +9277,12 @@ valore di tutti i materiali utilizzati non
 ecceda il 25 % del
 prezzo franco fabbrica
 del prodotto
+
+111
 
 0.632.401.3
 
-Prot. n. 3
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
 Voce SA
 
@@ -8755,6 +9291,12 @@ Designazione delle merci
 Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
+
+(1)
+
+(2)
+
+(3)
 
 8415
 
@@ -8768,10 +9310,10 @@ nei quali il grado igrometrico non è regolabile
 separatamente
 Frigoriferi, congelatoriconservatori ed altro
 materiale, altre macchine
-ed apparecchi per la
+e apparecchi per la
 produzione del freddo,
 con attrezzatura elettrica o
-di altre specie; pompe di
+di altra specie; pompe di
 calore diverse dalle
 macchine ed apparecchi
 per il condizionamento
@@ -8785,26 +9327,23 @@ fabbrica del prodotto
 
 8418
 
-ex8419
+ex 8419
+
+112
 
 Macchine per l’industria
 del legno, della pasta per
 carta, della carta e del
 cartone
 
-8420
-
-Calandre e laminatoi,
-diversi da quelli per i
-metalli o per il vetro, e
-cilindri per dette macchine
+o
 
 Fabbricazione:
 – a partire da materiali di
 qualsiasi voce, esclusi
 quelli della stessa voce
 del prodotto,
-– in cui il valore di tutti i
+– il valore di tutti i
 materiali utilizzati non
 ecceda il 40 % del
 prezzo franco fabbrica
@@ -8825,126 +9364,12 @@ del prodotto utilizzati
 non ecceda il 25 % del
 prezzo franco fabbrica
 del prodotto
-Fabbricazione in cui:
-– il valore di tutti i
-materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto, e
-– entro il predetto limite,
-il valore di tutti i materiali della stessa voce
-del prodotto utilizzati
-non ecceda il 25 % del
-prezzo franco fabbrica
-del prodotto
+
+(4)
 
 Fabbricazione in cui il
 valore di tutti i materiali utilizzati non
 ecceda il 25 % del
-prezzo franco fabbrica
-del prodotto
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 30 % del
-prezzo franco fabbrica
-del prodotto
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 30 % del
-prezzo franco fabbrica
-del prodotto
-
-115
-
-0.632.401.3
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Voce SA
-
-Designazione delle merci
-
-8423
-
-Apparecchi e strumenti
-Fabbricazione:
-per pesare, comprese le
-– a partire da materiali di
-basculle e le bilance per
-qualsiasi voce, esclusi
-verificare i pezzi fabbricaquelli della stessa voce
-ti, ma escluse le bilance
-del prodotto, e
-sensibili ad un peso di 5
-– in cui il valore di tutti i
-cg o meno; pesi per
-materiali utilizzati non
-qualsiasi bilancia
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
-Macchine ed apparecchi
-Fabbricazione in cui:
-di sollevamento, di
-– il valore di tutti i
-movimentazione, di
-materiali utilizzati non
-carico o di scarico
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto, e
-– entro il predetto limite,
-il valore di tutti i materiali della voce 8431
-utilizzati non ecceda il
-10 % del prezzo franco
-fabbrica del prodotto
-Apripista (bulldozer,
-angledozer), livellatrici,
-ruspe, spianatrici, pale
-meccaniche, escavatori,
-caricatori e caricatricispalatrici, compattatori e
-rulli compressori, semoventi:
-– rulli compressori
-Fabbricazione in cui il
-valore di tutti i materiali
-utilizzati non ecceda il
-40 % del prezzo franco
-fabbrica del prodotto
-– altri
-Fabbricazione in cui:
-– il valore di tutti i
-materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto, e
-– entro il predetto limite,
-il valore di tutti i materiali della voce 8431
-utilizzati non ecceda il
-10 % del prezzo franco
-fabbrica del prodotto
-
-da 8425
-a 8428
-
-8429
-
-116
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 25 % del
-prezzo franco fabbrica
-del prodotto
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 30 % del
 prezzo franco fabbrica
 del prodotto
 
@@ -8962,10 +9387,150 @@ Voce SA
 
 Designazione delle merci
 
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+8420
+
+Calandre e laminatoi,
+diversi da quelli per i
+metalli o per il vetro,
+e cilindri per dette
+macchine
+
+o
+
+Fabbricazione in cui:
+– il valore di tutti i
+materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto, e
+– entro il predetto limite,
+il valore di tutti i materiali della stessa voce
+del prodotto utilizzati
+non ecceda il 25 % del
+prezzo franco fabbrica
+del prodotto
+8423
+Apparecchi e strumenti
+Fabbricazione:
+per pesare, comprese le
+– a partire da materiali di
+basculle e le bilance per
+qualsiasi voce, esclusi
+verificare i pezzi fabbricaquelli della stessa voce
+ti, ma escluse le bilance
+del prodotto, e
+sensibili ad un peso di 5
+– in cui il valore di tutti i
+cg o meno; pesi per
+materiali utilizzati non
+qualsiasi bilancia
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
+da 8425–8428 Macchine ed apparecchi
+Fabbricazione in cui:
+di sollevamento, di
+– il valore di tutti i
+movimentazione, di
+materiali utilizzati non
+carico o di scarico
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto, e
+– entro il predetto limite,
+il valore di tutti i materiali della voce 8431
+utilizzati non ecceda il
+10 % del prezzo franco
+fabbrica del prodotto
+8429
+Apripista (bulldozers,
+angledozers), livellatrici,
+ruspe, spianatrici, pale
+meccaniche, escavatori,
+caricatori e caricatricispalatrici, compattatori e
+rulli compressori, semoventi:
+– Rulli compressori
+Fabbricazione in cui il
+valore di tutti i materiali
+utilizzati non ecceda il
+40 % del prezzo franco
+fabbrica del prodotto
+
+(4)
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 25 % del
+prezzo franco fabbrica
+del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
+
+113
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+– altri
+
 8430
 
-Altre macchine ed appaFabbricazione in cui:
-recchi per lo sterramento, – il valore di tutti i
+ex 8431
+
+8439
+
+114
+
+o
+
+Fabbricazione in cui:
+– il valore di tutti i
+materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto, e
+– entro il predetto limite,
+il valore di tutti i materiali della voce 8431
+utilizzati non ecceda il
+10 % del prezzo franco
+fabbrica del prodotto
+Fabbricazione in cui:
+Altre macchine ed apparecchi per lo sterramento, – il valore di tutti i
 il livellamento, lo spiamateriali utilizzati non
 namento, la escavazione,
 ecceda il 40 % del
@@ -8975,16 +9540,16 @@ terreno, l’estrazione o la
 del prodotto, e
 perforazione della terra,
 dei minerali o dei minerali – entro il predetto limite,
-il valore di tutti i matemetalliferi, battipali e
+il valore di tutti i matemetalliferi; battipali e
 riali della voce 8431
 macchine per l’estrazione
 utilizzati non ecceda il
-dei pali, spazzaneve
+dei pali; spazzaneve
 10 % del prezzo franco
 fabbrica del prodotto
 Parti riconoscibili come
 Fabbricazione in cui il
-destinate esclusivamente valore di tutti i materiali
+destinate, esclusivamente valore di tutti i materiali
 o principalmente, ai rulli utilizzati non ecceda il
 compressori
 40 % del prezzo franco
@@ -9006,7 +9571,48 @@ del prodotto utilizzati
 non ecceda il 25 % del
 prezzo franco fabbrica
 del prodotto
-Altre macchine ed appaFabbricazione in cui:
+
+(4)
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
+
+0.632.401.3
+
+Prot. n. 3
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+8441
+
+Altre macchine e appaFabbricazione in cui:
 recchi per la lavorazione – il valore di tutti i
 della pasta per carta, della
 materiali utilizzati non
@@ -9022,46 +9628,61 @@ del prodotto utilizzati
 non ecceda il 25 % del
 prezzo franco fabbrica
 del prodotto
-Macchine per l’industria
+Stampanti per macchine
 Fabbricazione in cui il
-tessile delle voci da 8444 valore di tutti i materiali
-a 8447
+ed apparecchi per ufficio valore di tutti i materiali
+(ad esempio, macchine
+utilizzati non ecceda il
+automatiche per
+40 % del prezzo franco
+l’elaborazione
+fabbrica del prodotto
+dell’informazione, macchine per l’elaborazione
+di testi, ecc.)
+
+ex 8443
+
+da 8444–8447 Macchine di queste voci
+per l’industria tessile
+
+ex 8448
+
+Macchine ed apparecchi
+ausiliari per le macchine
+delle voci 8444 e 8445
+
+8452
+
+Macchine per cucire,
+escluse le macchine per
+cucire i fogli della voce
+8440; mobili, supporti e
+coperchi costruiti appositamente per macchine per
+cucire; aghi per macchine
+per cucire:
+
+o
+
+(4)
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali
+utilizzati non ecceda il
+40 % del prezzo franco
+fabbrica del prodotto
+Fabbricazione in cui il
+valore di tutti i materiali
 utilizzati non ecceda il
 40 % del prezzo franco
 fabbrica del prodotto
 
-ex8431
-
-8439
-
-8441
-
-da 8444
-a 8447
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 30 % del
-prezzo franco fabbrica
-del prodotto
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 30 % del
-prezzo franco fabbrica
-del prodotto
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 30 % del
-prezzo franco fabbrica
-del prodotto
-
-117
+115
 
 0.632.401.3
 
@@ -9075,47 +9696,24 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-ex8448
+(1)
 
-Macchine ed apparecchi
-ausiliari per le macchine
-delle voci 8444 e 8445
+(2)
 
-Fabbricazione in cui il
-valore di tutti i materiali
-utilizzati non ecceda il
-40 % del prezzo franco
-fabbrica del prodotto
+(3)
 
-8452
+o
 
-Macchine per cucire,
-escluse le macchine per
-cucire i fogli della voce
-8440; mobili, supporti e
-coperchi costruiti appositamente per macchine per
-cucire; aghi per macchine
-per cucire:
-– macchine per cucire
-unicamente con punto
-annodato la cui testa
-pesa al massimo 16 kg
-senza motore o 17 kg
-con il motore
-
-da 8456
-a 8466
-
-da 8469
-a 8472
-
-118
-
+– Macchine per cucire
 Fabbricazione in cui:
-– il valore di tutti i
+unicamente con punto – il valore di tutti i
+annodato la cui testa
 materiali utilizzati non
+pesa al massimo 16 kg,
 ecceda il 40 % del
+senza motore, o 17 kg
 prezzo franco fabbrica
+con il motore
 del prodotto,
 – il valore di tutti i
 materiali non originari
@@ -9134,21 +9732,38 @@ valore di tutti i materiali
 utilizzati non ecceda il
 40 % del prezzo franco
 fabbrica del prodotto
-Macchine utensili, appa- Fabbricazione in cui il
+da 8456–8466 Macchine utensili, appa- Fabbricazione in cui il
 recchi (loro parti di
 valore di tutti i materiali
 ricambio ed accessori)
 utilizzati non ecceda il
-delle voci da 8456 a 8466 40 % del prezzo franco
+delle voci da 8456–8466 40 % del prezzo franco
 fabbrica del prodotto
-Macchine per ufficio (ad Fabbricazione in cui il
+da 8469–8472 Macchine per ufficio (ad Fabbricazione in cui il
 esempio, macchine da
 valore di tutti i materiali
 scrivere, macchine calco- utilizzati non ecceda il
 latrici, macchine automa- 40 % del prezzo franco
-tiche per l’elaborazione di fabbrica del prodotto
-dati, duplicatori, cucitrici
-meccaniche)
+tiche per l’elaborazione
+fabbrica del prodotto
+dell’informazione, duplicatori, cucitrici meccaniche)
+Fabbricazione in cui il
+8480
+Staffe per fonderia;
+valore di tutti i materiali
+piastre di fondo per
+forme; modelli per forme; utilizzati non ecceda il
+forme per i metalli (diver- 50 % del prezzo franco
+fabbrica del prodotto
+se dalle lingotterie), i
+carburi metallici, il vetro,
+le materie minerali, la
+gomma o le materie
+plastiche
+
+116
+
+(4)
 
 0.632.401.3
 
@@ -9162,25 +9777,23 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-8480
+(1)
 
-Staffe per fonderia;
-piastre di fondo per
-forme; modelli per forme;
-forme per i metalli (diversi dalle lingotterie), i
-carburi metallici, il vetro,
-le materie minerali, la
-gomma o le materie
-plastiche
+(2)
+
+(3)
+
+8482
+
 Cuscinetti a rotolamento,
 a sfere, a cilindri, a rulli o
 ad aghi (a rullini)
 
-Fabbricazione in cui il
-valore di tutti i materiali
-utilizzati non ecceda il
-50 % del prezzo franco
-fabbrica del prodotto
+8484
+
+ex 8486
+
+o
 
 Fabbricazione:
 – a partire da materiali di
@@ -9202,18 +9815,30 @@ fabbrica del prodotto
 buste o imballaggi simili;
 giunti di tenuta stagna
 meccanici
-Parti di macchine o di
-Fabbricazione in cui il
-apparecchi non nominate valore di tutti i materiali
-né comprese altrove in
-utilizzati non ecceda il
-questo capitolo, non
-40 % del prezzo franco
-aventi congiunzioni
-fabbrica del prodotto
-elettriche, parti isolate
-elettricamente, avvolgimenti, contatti o altre
-caratteristiche elettriche
+– Macchine utensili che Fabbricazione in cui il
+operano con asportavalore di tutti i materiali
+zione di qualsiasi ma- utilizzati non ecceda il
+teria, operanti con laser 40 % del prezzo franco
+o altri fasci di luce o di fabbrica del prodotto
+fotoni, con ultrasuoni,
+per elettroerosione, con
+procedimenti elettrochimici, con fasci di
+elettroni, fasci ionici o
+a getto di plasma, loro
+parti e accessori
+– macchine (comprese le
+presse) rullatrici, centinatrici, piegatrici,
+raddrizzatrici, spianatrici per metalli, loro
+parti e accessori;
+– macchine utensili per
+la lavorazione delle
+pietre, dei prodotti ceramici, del calcestruzzo, dell’amiantocemento o di materie
+minerali simili o per la
+lavorazione a freddo
+del vetro, loro parti e
+accessori
+
+(4)
 
 Fabbricazione in cui il
 valore di tutti i materiali utilizzati non
@@ -9221,40 +9846,7 @@ ecceda il 25 % del
 prezzo franco fabbrica
 del prodotto
 
-ex capitolo 85 Macchine elettriche,
-Fabbricazione:
-apparecchi e materiale
-– a partire da materiali di
-elettrico e loro parti;
-qualsiasi voce, esclusi
-apparecchi per la registraquelli della stessa voce
-zione o la riproduzione
-del prodotto, e
-del suono, apparecchi per
-–
-in cui il valore di tutti i
-la registrazione o la
-materiali utilizzati non
-riproduzione delle immaecceda il 40 % del
-gini e del suono per la
-prezzo franco fabbrica
-televisione, e parti ed
-del prodotto
-accessori di questi apparecchi, esclusi:
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 30 % del
-prezzo franco fabbrica
-del prodotto
-
-8482
-
-8484
-
-8485
-
-119
+117
 
 0.632.401.3
 
@@ -9268,102 +9860,81 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-8501
+(1)
 
-Motori e generatori
-elettrici, esclusi i gruppi
-elettrogeni
+(2)
 
-8502
+(3)
 
-Gruppi elettrogeni e
-convertitori rotanti
-elettrici
+8487
 
-ex8504
+o
 
-Unità di alimentazione
-elettrica del tipo utilizzato
-con le macchine automatiche per l’elaborazione
-dell’informazione
-Microfoni e loro supporti;
-altoparlanti, anche montati nelle loro casse acustiche; amplificatori elettrici
-ad audiofrequenza;
-apparecchi elettrici di
-amplificazione del suono
-
-Fabbricazione in cui:
+– strumenti da traccia,
+che generano modelli
+per la produzione di
+maschere o reticoli a
+partire da substrati ricoperti di materiale
+fotoresistente, loro parti e accessori
+– forme, per formare ad Fabbricazione in cui il
+iniezione o per comvalore di tutti i materiali
+pressione
+utilizzati non ecceda il
+50 % del prezzo franco
+fabbrica del prodotto
+– macchine e apparecchi Fabbricazione in cui:
+di sollevamento, di
 – il valore di tutti i
+movimentazione, di
 materiali utilizzati non
+carico o di scarico
 ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto, e
 – entro il predetto limite,
-il valore di tutti i materiali della voce 8503
+il valore di tutti i materiali della voce 8431
 utilizzati non ecceda il
 10 % del prezzo franco
 fabbrica del prodotto
-Fabbricazione in cui:
-– il valore di tutti i
-materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto, e
-– entro il predetto limite,
-il valore di tutti i materiali delle voci 8501 e
-8503 utilizzati non ecceda il 10 % del prezzo
-franco fabbrica del
-prodotto
+Parti di macchine o di
 Fabbricazione in cui il
-valore di tutti i materiali
+apparecchi non nominate valore di tutti i materiali
+né comprese altrove in
 utilizzati non ecceda il
+questo capitolo, non
 40 % del prezzo franco
+aventi congiunzioni
 fabbrica del prodotto
-Fabbricazione in cui:
-– il valore di tutti i
+elettriche, parti isolate
+elettricamente, avvolgimenti, contatti o altre
+caratteristiche elettriche
+
+ex capitolo 85 Macchine, apparecchi e
+Fabbricazione:
+materiale elettrico e loro
+– a partire da materiali di
+parti; apparecchi per la
+qualsiasi voce, esclusi
+registrazione o la riproduquelli della stessa voce
+zione del suono, apparecdel prodotto, e
+chi per la registrazione o
+– in cui il valore di tutti i
+la riproduzione delle
 materiali utilizzati non
+immagini e del suono per
 ecceda il 40 % del
+la televisione, e parti ed
 prezzo franco fabbrica
-del prodotto, e
-– il valore di tutti i
-materiali non originari
-utilizzati non ecceda il
-valore di tutti i materiali originari utilizzati
-Fabbricazione in cui:
-– il valore di tutti i
-materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto, e
+accessori di questi appadel prodotto
+recchi, esclusi:
 
-ex8518
+118
 
-8519
-
-120
-
-Giradischi, elettrofoni,
-lettori di cassette ed altri
-apparecchi per la riproduzione del suono senza
-dispositivo incorporato
-per la registrazione del
-suono
+(4)
 
 Fabbricazione in cui il
 valore di tutti i materiali utilizzati non
 ecceda il 30 % del
-prezzo franco fabbrica
-del prodotto
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 30 % del
-prezzo franco fabbrica
-del prodotto
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 25 % del
 prezzo franco fabbrica
 del prodotto
 
@@ -9379,15 +9950,109 @@ Prot. n. 3
 
 Voce SA
 
-8520
+Designazione delle merci
 
-8521
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
 
-8522
+(1)
 
-8523
+(2)
 
-8524
+(3)
+
+8501
+
+Motori e generatori
+elettrici, esclusi i gruppi
+elettrogeni
+
+8502
+
+ex 8504
+
+ex 8517
+
+o
+
+Fabbricazione in cui:
+– il valore di tutti i
+materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto, e
+– entro il predetto limite,
+il valore di tutti i materiali della voce 8503
+utilizzati non ecceda il
+10 % del prezzo franco
+fabbrica del prodotto
+Gruppi elettrogeni e
+Fabbricazione in cui:
+convertitori rotanti
+– il valore di tutti i
+elettrici
+materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto, e
+– entro il predetto limite,
+il valore di tutti i materiali delle voci 8501 e
+8503 utilizzati non ecceda il 10 % del prezzo
+franco fabbrica del
+prodotto
+Unità di alimentazione
+Fabbricazione in cui il
+elettrica per le macchine
+valore di tutti i materiali
+automatiche per l’elaboutilizzati non ecceda il
+razione dell’informazione 40 % del prezzo franco
+fabbrica del prodotto
+Altri apparecchi per la
+Fabbricazione in cui:
+trasmissione o la ricezio- – il valore di tutti i
+ne della voce, di immagimateriali utilizzati non
+ni o di altri dati, compresi
+ecceda il 40 % del
+gli apparecchi per la
+prezzo franco fabbrica
+comunicazione in una rete
+del prodotto, e
+senza filo (come una rete
+locale o estesa) diversi da – il valore di tutti i
+materiali non originari
+quelli delle voci 8443,
+utilizzati non ecceda il
+8525, 8527 o 8528
+valore di tutti i materiali originari utilizzati
+
+(4)
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 25 % del
+prezzo franco fabbrica
+del prodotto
+
+119
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
 
 Designazione delle merci
 
@@ -9395,19 +10060,33 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
+(1)
+
+(2)
+
+(3)
+
+ex 8518
+
+Microfoni e loro supporti, Fabbricazione in cui:
+altoparlanti anche montati – il valore di tutti i
+nelle loro casse acustiche;
+materiali utilizzati non
+amplificatori elettrici ad
+ecceda il 40 % del
+audiofrequenza; apparecprezzo franco fabbrica
+chi elettrici di amplificadel prodotto, e
+zione del suono
 – il valore di tutti i
 materiali non originari
 utilizzati non ecceda il
 valore di tutti i materiali originari utilizzati
-Magnetofoni ed altri
-Fabbricazione in cui:
-apparecchi per la registra- – il valore di tutti i
-zione del suono, anche
+Apparecchi per la regiFabbricazione in cui:
+strazione e la riproduzio- – il valore di tutti i
+ne del suono:
 materiali utilizzati non
-con dispositivo incorporaecceda il 40 % del
-to per la riproduzione del
+ecceda il 40 % del
 prezzo franco fabbrica
-suono
 del prodotto, e
 – il valore di tutti i
 materiali non originari
@@ -9426,31 +10105,38 @@ materiali non originari
 utilizzati non ecceda il
 valore di tutti i materiali originari utilizzati
 Parti ed accessori ricono- Fabbricazione in cui il
-scibili come destinati,
 valore di tutti i materiali
-esclusivamente o princiutilizzati non ecceda il
-palmente, agli apparecchi 40 % del prezzo franco
-delle voci da 8519 a 8521 fabbrica del prodotto
-Supporti preparati per la
-Fabbricazione in cui il
-registrazione del suono o valore di tutti i materiali
-per simili registrazioni,
+scibili come destinati,
 utilizzati non ecceda il
-ma non registrati, diversi 40 % del prezzo franco
-dai prodotti del capitolo
-fabbrica del prodotto
-37
-Dischi, nastri ed altri
-supporti per la registrazione del suono o per
-simili registrazioni,
-registrati, comprese le
-matrici e le forme galvaniche per la fabbricazione
-di dischi, esclusi i prodotti
-del capitolo 37:
+esclusivamente o principalmente, agli apparecchi 40 % del prezzo franco
+delle voci da 8519–8521 fabbrica del prodotto
+– Dischi, nastri, disposi- Fabbricazione in cui il
+tivi di memorizzazione valore di tutti i materiali
+non volatile dei dati a utilizzati non ecceda il
+base di semiconduttori 40 % del prezzo franco
+ed altri supporti per la fabbrica del prodotto
+registrazione del suono
+o per simili registrazioni, non registrati,
+esclusi i prodotti del
+capitolo 37
+
+8519
+
+8521
+
+8522
+
+8523
+
+120
+
+o
+
+(4)
 
 Fabbricazione in cui il
 valore di tutti i materiali utilizzati non
-ecceda il 30 % del
+ecceda il 25 % del
 prezzo franco fabbrica
 del prodotto
 
@@ -9460,13 +10146,17 @@ ecceda il 30 % del
 prezzo franco fabbrica
 del prodotto
 
-121
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
 
 0.632.401.3
 
-Voce SA
+Prot. n. 3
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Voce SA
 
 Designazione delle merci
 
@@ -9474,24 +10164,36 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-– matrici e forme galvaniche per la fabbricazione di dischi
+(1)
 
-8525
+(2)
 
-8526
+(3)
 
-122
+o
 
-Fabbricazione in cui il
-valore di tutti i materiali
-utilizzati non ecceda il
-40 % del prezzo franco
-fabbrica del prodotto
-– altri
-Fabbricazione in cui:
-– il valore di tutti i
+– dischi, nastri, disposi- Fabbricazione in cui:
+tivi di memorizzazione – il valore di tutti i
+non volatile dei dati a
 materiali utilizzati non
+base di semiconduttori
 ecceda il 40 % del
+ed altri supporti per la
+prezzo franco fabbrica
+registrazione del suono
+del prodotto, e
+o per simili registrazioni, registrati, esclusi – entro il predetto limite,
+il valore di tutti i matei prodotti del capiriali della voce 8523
+tolo 37
+utilizzati non ecceda il
+10 % del prezzo franco
+fabbrica del prodotto
+– matrici e forme galva- Fabbricazione in cui:
+niche per la fabbrica– il valore di tutti i
+zione di dischi, esclusi
+materiali utilizzati non
+i prodotti del capiecceda il 40 % del
+tolo 37
 prezzo franco fabbrica
 del prodotto, e
 – entro il predetto limite,
@@ -9499,31 +10201,121 @@ il valore di tutti i materiali della voce 8523
 utilizzati non ecceda il
 10 % del prezzo franco
 fabbrica del prodotto
-Apparecchi trasmittenti
-Fabbricazione in cui:
-per la radiotelefonia, la
-– il valore di tutti i
-radiotelegrafia, la radiomateriali utilizzati non
-diffusione o la televisione,
-ecceda il 40 % del
-anche muniti di un appaprezzo franco fabbrica
-recchio ricevente o di un
+– schede di prossimità e Fabbricazione:
+«schede intelligenti»
+– a partire da materiali di
+con due o più circuiti
+qualsiasi voce, esclusi
+integrati elettronici
+quelli della stessa voce
 del prodotto, e
-apparecchio per la registrazione o la riproduzio- – il valore di tutti i
+– in cui il valore di tutti i
+materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
+– «schede intelligenti»
+Fabbricazione in cui:
+con un circuito integra- – il valore di tutti i
+to elettronico
+materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto, e
+– entro il predetto limite,
+il valore di tutti i materiali delle voci 8541 e
+8542 utilizzati non ecceda il 10 % del prezzo
+franco fabbrica del
+prodotto
+o
+
+(4)
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 25 % del
+prezzo franco fabbrica
+del prodotto
+
+121
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+8525
+
+8526
+
+8527
+
+122
+
+o
+
+Operazione di diffusione
+durante la quale i circuiti
+integrati sono formati su
+di un substrato semiconduttore attraverso l’introduzione selettiva di un
+drogante appropriato,
+anche se assemblati e/o
+testati in un paese non
+menzionato negli articoli 3 e 4
+Fabbricazione in cui:
+Apparecchi trasmittenti
+per la radiodiffusione o la – il valore di tutti i
+televisione, anche muniti
+materiali utilizzati non
+di un apparecchio riceecceda il 40 % del
+vente o di un apparecchio
+prezzo franco fabbrica
+per la registrazione o la
+del prodotto, e
+riproduzione del suono;
+– il valore di tutti i
+telecamere, fotocamere
 materiali non originari
-ne del suono; telecamere;
+digitali e videocamere
 utilizzati non ecceda il
-videoapparecchi per la
-valore di tutti i matepresa di immagini fisse e
-riali originari utilizzati
-altri «camescope»;
-apparecchi fotografici
-numerici
+digitali
+valore di tutti i materiali originari utilizzati
 Apparecchi di radiorileFabbricazione in cui:
 vamento e di radioscan– il valore di tutti i
 daglio (radar), apparecchi
 materiali utilizzati non
-di radionavigazione ed
+di radionavigazione e
 ecceda il 40 % del
 apparecchi di radioteleprezzo franco fabbrica
 comando
@@ -9532,10 +10324,25 @@ del prodotto, e
 materiali non originari
 utilizzati non ecceda il
 valore di tutti i materiali originari utilizzati
+Apparecchi riceventi per Fabbricazione in cui:
+la radiodiffusione, anche – il valore di tutti i
+combinati, in uno stesso
+materiali utilizzati non
+involucro, con un appaecceda il 40 % del
+recchio per la registrazioprezzo franco fabbrica
+ne o la riproduzione del
+del prodotto, e
+suono o con un apparec– il valore di tutti i
+chio di orologeria
+materiali non originari
+utilizzati non ecceda il
+valore di tutti i materiali originari utilizzati
+
+(4)
 
 Fabbricazione in cui il
 valore di tutti i materiali utilizzati non
-ecceda il 30 % del
+ecceda il 25 % del
 prezzo franco fabbrica
 del prodotto
 
@@ -9559,25 +10366,57 @@ Voce SA
 
 Designazione delle merci
 
-8527
-
-Apparecchi riceventi per
-la radiotelefonia, la
-radiotelegrafia o la
-radiodiffusione, anche
-combinati, in uno stesso
-involucro, con un apparecchio per la registrazione o la riproduzione del
-suono o con un apparecchio di orologeria
-
-8528
-
-8529
-
-8535 e 8536
-
 Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+8528
+
+– monitor e proiettori,
+senza apparecchio ricevente per la televisione incorporato, dei
+tipi esclusivamente o
+essenzialmente destinati ad una macchina
+automatica per l’elaborazione dell’informazione della voce
+8471
+– altri monitor e proiettori, senza apparecchio
+ricevente per la televisione incorporato; apparecchi riceventi per
+la televisione, anche
+incorporanti un apparecchio ricevente per la
+radiodiffusione o la
+registrazione o la riproduzione del suono o
+di immagini;
+Parti riconoscibili come
+destinate esclusivamente
+o principalmente agli
+apparecchi delle voci da
+8525–8528:
+– Destinate esclusivamente o principalmente
+agli apparecchi di registrazione o di riproduzione videofonica
+– Destinate esclusivamente o principalmente
+ai monitor e proiettori,
+senza apparecchio ricevente per la televisione incorporato, dei
+tipi esclusivamente o
+essenzialmente destinati ad una macchina
+automatica per
+l’elaborazione
+dell’informazione della
+voce 8471
+
+Fabbricazione in cui il
+valore di tutti i materiali
+utilizzati non ecceda il
+40 % del prezzo franco
+fabbrica del prodotto
+
+8529
+
+o
 
 Fabbricazione in cui:
 – il valore di tutti i
@@ -9589,36 +10428,67 @@ del prodotto, e
 materiali non originari
 utilizzati non ecceda il
 valore di tutti i materiali originari utilizzati
-Apparecchi riceventi per Fabbricazione in cui:
-la televisione, anche
-– il valore di tutti i
-incorporanti un apparecmateriali utilizzati non
-chio ricevente per la
-ecceda il 40 % del
-radiodiffusione o la
-prezzo franco fabbrica
-registrazione o la riprodudel prodotto, e
-zione del suono o di
-– il valore di tutti i
-immagini; televisori a
-materiali non originari
-circuito chiuso (videomoutilizzati non ecceda il
-nitor e videoproiettori)
-valore di tutti i materiali originari utilizzati
-Parti riconoscibili come
-destinate esclusivamente
-o principalmente agli
-apparecchi delle voci da
-8525 a 8528:
-– riconoscibili come
+
 Fabbricazione in cui il
-destinate esclusivavalore di tutti i materiali
-mente o principalmente utilizzati non ecceda il
-agli apparecchi per la
+valore di tutti i materiali
+utilizzati non ecceda il
 40 % del prezzo franco
-registrazione o la rifabbrica del prodotto
-produzione videofonici
-– altre
+fabbrica del prodotto
+Fabbricazione:
+– a partire da materiali di
+qualsiasi voce, esclusi
+quelli della stessa voce
+del prodotto, e
+in cui il valore di tutti i
+materiali utilizzati non
+ecceda il 40 % del prezzo
+franco fabbrica del
+prodotto
+
+(4)
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 25 % del
+prezzo franco fabbrica
+del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
+
+123
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+– Altre
+
+8535
+
+8536
+
+124
+
+o
+
 Fabbricazione in cui:
 – il valore di tutti i
 materiali utilizzati non
@@ -9640,19 +10510,47 @@ l’allacciamento o il
 prezzo franco fabbrica
 collegamento dei circuiti
 del prodotto, e
-elettrici
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 25 % del
+elettrici per una tensione
+– entro il predetto limite,
+superiore a 1000 V
+il valore di tutti i materiali della voce 8538
+utilizzati non ecceda il
+10 % del prezzo franco
+fabbrica del prodotto
+– Apparecchi per
+Fabbricazione in cui:
+l’interruzione, il sezio- – il valore di tutti i
+namento, la protezione,
+materiali utilizzati non
+la diramazione,
+ecceda il 40 % del
+l’allacciamento o il
 prezzo franco fabbrica
-del prodotto
+collegamento dei cirdel prodotto, e
+cuiti elettrici per una
+–
+entro il predetto limite,
+tensione inferiore o
+il valore di tutti i mateuguale a 1000 V
+riali della voce 8538
+utilizzati non ecceda il
+10 % del prezzo franco
+fabbrica del prodotto
+– connettori per fibre
+ottiche, fasci o cavi di
+fibre ottiche
+– di materie plastiche Fabbricazione in cui il
+valore di tutti i materiali
+utilizzati non ecceda il
+50 % del prezzo franco
+fabbrica del prodotto
+– di ceramica
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto
 
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 25 % del
-prezzo franco fabbrica
-del prodotto
+(4)
 
 Fabbricazione in cui il
 valore di tutti i materiali utilizzati non
@@ -9666,21 +10564,17 @@ ecceda il 30 % del
 prezzo franco fabbrica
 del prodotto
 
-123
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
 
 0.632.401.3
 
+Prot. n. 3
+
 Voce SA
-
-8537
-
-ex8541
-
-8542
-
-124
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
 Designazione delle merci
 
@@ -9688,11 +10582,32 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-– entro il predetto limite,
-il valore di tutti i materiali della voce 8538
-utilizzati non ecceda il
-10 % del prezzo franco
-fabbrica del prodotto
+(1)
+
+(2)
+
+(3)
+
+o
+
+– di rame
+
+8537
+
+ex 8541
+
+ex 8542
+
+Fabbricazione:
+– a partire da materiali di
+qualsiasi voce, esclusi
+quelli della stessa voce
+del prodotto, e
+– in cui il valore di tutti i
+materiali utilizzati non
+ecceda il 50 % del
+prezzo franco fabbrica
+del prodotto
 Quadri, pannelli, mensole, Fabbricazione in cui:
 banchi, armadi ed altri
 – il valore di tutti i
@@ -9713,11 +10628,12 @@ numerico, diversi dagli
 10 % del prezzo franco
 apparecchi di commutafabbrica del prodotto
 zione della voce 8517
-Diodi, transistori e simili Fabbricazione:
+Diodi, transistor e simili
+Fabbricazione:
 dispositivi a semicondut- – a partire da materiali di
 tore, esclusi i dischi
 qualsiasi voce, esclusi
-(wafer) non ancora
+(wafers) non ancora
 quelli della stessa voce
 tagliati in microplacchette
 del prodotto, e
@@ -9726,10 +10642,15 @@ materiali utilizzati non
 ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto
-Circuiti integrati e microassiemaggi elettronici:
-– circuiti integrati
-Fabbricazione in cui:
+Circuiti integrati
+elettronici
+
+(4)
+
+– Circuiti integrati
 monolitici
+
+Fabbricazione in cui:
 – il valore di tutti i
 materiali utilizzati non
 ecceda il 40 % del
@@ -9760,82 +10681,6 @@ ecceda il 25 % del
 prezzo franco fabbrica
 del prodotto
 
-0.632.401.3
-
-Prot. n. 3
-
-Voce SA
-
-8544
-
-8545
-
-8546
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-Operazione di diffusione
-durante la quale i circuiti
-integrati sono formati su
-di un substrato semiconduttore attraverso
-l’introduzione selettiva di
-un drogante appropriato,
-anche se assemblati e/o
-testati in un paese non
-menzionato negli articoli
-3e4
-– altri
-Fabbricazione in cui:
-– il valore di tutti i
-materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto, e
-– entro il predetto limite,
-il valore di tutti i materiali delle voci 8541 e
-8542 utilizzati non ecceda il 10 % del prezzo
-franco fabbrica del
-prodotto
-Fili, cavi (compresi i cavi Fabbricazione in cui il
-coassiali), ed altri condut- valore di tutti i materiali
-tori isolati per l’elettricità utilizzati non ecceda il
-(anche laccati od ossidati 40 % del prezzo franco
-fabbrica del prodotto
-anodicamente), muniti o
-meno di pezzi di congiunzione; cavi di fibre
-ottiche, costituiti di fibre
-rivestite individualmente
-anche dotati di conduttori
-elettrici o muniti di pezzi
-di congiunzione
-Fabbricazione in cui il
-Elettrodi di carbone,
-valore di tutti i materiali
-spazzole di carbone,
-carboni per lampade o per utilizzati non ecceda il
-pile ed altri oggetti di
-40 % del prezzo franco
-grafite o di altro carbonio, fabbrica del prodotto
-con o senza metallo, per
-usi elettrici
-Isolatori per l’elettricità,
-Fabbricazione in cui il
-di qualsiasi materia
-valore di tutti i materiali
-utilizzati non ecceda il
-40 % del prezzo franco
-fabbrica del prodotto
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 25 % del
-prezzo franco fabbrica
-del prodotto
-
 125
 
 0.632.401.3
@@ -9849,6 +10694,103 @@ Designazione delle merci
 Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+8544
+
+8545
+
+126
+
+o
+
+Operazione di diffusione
+durante la quale i circuiti
+integrati sono formati su
+di un substrato semiconduttore attraverso
+l’introduzione selettiva di
+un drogante appropriato,
+anche se assemblati e/o
+testati in un paese non
+menzionato negli articoli 3 e 4
+– multichip facenti parte Fabbricazione in cui il
+di macchine o di appa- valore di tutti i materiali
+recchi, non nominati né utilizzati non ecceda il
+compresi altrove in
+40 % del prezzo franco
+questo capitolo
+fabbrica del prodotto
+– altri
+Fabbricazione in cui:
+– il valore di tutti i
+materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto, e
+– entro il predetto limite,
+il valore di tutti i materiali delle voci 8541 e
+8542 utilizzati non
+ecceda il 10 % del
+prezzo franco fabbrica
+del prodotto
+Fili, cavi (compresi i cavi Fabbricazione in cui il
+coassiali), e altri condut- valore di tutti i materiali
+tori isolati per l’elettricità utilizzati non ecceda il
+(anche laccati od ossidati 40 % del prezzo franco
+fabbrica del prodotto
+anodicamente), muniti o
+meno di pezzi di congiunzione; cavi di fibre
+ottiche, costituiti di fibre
+rivestite individualmente,
+anche dotati di conduttori
+elettrici o muniti di pezzi
+di congiunzione
+Fabbricazione in cui il
+Elettrodi di carbone,
+valore di tutti i materiali
+spazzole di carbone,
+carboni per lampade o per utilizzati non ecceda il
+pile ed altri oggetti di
+40 % del prezzo franco
+grafite o di altro carbonio, fabbrica del prodotto
+con o senza metallo, per
+usi elettrici
+
+(4)
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 25 % del
+prezzo franco fabbrica
+del prodotto
+
+0.632.401.3
+
+Prot. n. 3
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+8546
+
+Isolatori per l’elettricità,
+di qualsiasi materia
 
 8547
 
@@ -9874,32 +10816,14 @@ elettriche di macchine o di
 apparecchi, non nominate
 né comprese altrove in
 questo capitolo
+– Microassiemaggi
+elettronici
 
 Fabbricazione in cui il
 valore di tutti i materiali
 utilizzati non ecceda il
 40 % del prezzo franco
 fabbrica del prodotto
-
-ex capitolo 86 Veicoli e materiale per
-strade ferrate o simili e
-loro parti; apparecchi
-meccanici (compresi
-quelli elettromeccanici) di
-segnalazione per vie di
-comunicazione, esclusi:
-8608
-Materiale fisso per strade
-ferrate o simili; apparecchi meccanici (compresi
-quelli elettromeccanici) di
-segnalazione, di sicurezza, di controllo o di
-comando per strade
-ferrate o simili, reti
-stradali o fluviali, aree di
-parcheggio, installazioni
-portuali o aerodromi; loro
-parti
-
 Fabbricazione in cui il
 valore di tutti i materiali
 utilizzati non ecceda il
@@ -9908,13 +10832,16 @@ fabbrica del prodotto
 
 8548
 
-ex capitolo 87 Vetture automobili,
-trattori, velocipedi,
-motocicli ed altri veicoli
-terrestri, loro parti ed
-accessori, esclusi:
+ex capitolo 86 Veicoli e materiale per
+strade ferrate o simili e
+loro parti; materiale fisso
+per strade ferrate o simili;
+apparecchi meccanici
+(compresi quelli elettromeccanici) di segnalazione per vie di comunicazione, esclusi:
 
-126
+o
+
+(4)
 
 Fabbricazione in cui il
 valore di tutti i materiali
@@ -9922,6 +10849,114 @@ utilizzati non ecceda il
 40 % del prezzo franco
 fabbrica del prodotto
 
+Fabbricazione in cui:
+– il valore di tutti i
+materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto, e
+– entro il predetto limite,
+il valore di tutti i materiali delle voci 8541 e
+8542 utilizzati non ecceda il 10 % del prezzo
+franco fabbrica del
+prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 25 % del
+prezzo franco fabbrica
+del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali
+utilizzati non ecceda il
+40 % del prezzo franco
+fabbrica del prodotto
+
+127
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+8608
+
+Materiale fisso per strade Fabbricazione:
+ferrate o simili; apparec- – a partire da materiali di
+chi meccanici (compresi
+qualsiasi voce, esclusi
+quelli elettromeccanici) di
+quelli della stessa voce
+segnalazione, di sicurezdel prodotto, e
+za, di controllo o di
+– in cui il valore di tutti i
+comando per strade
+materiali utilizzati non
+ferrate o simili, reti
+ecceda il 40 % del
+stradali o fluviali, aree di
+prezzo franco fabbrica
+parcheggio, installazioni
+del prodotto
+portuali o aerodromi; loro
+parti
+
+ex capitolo 87 Vetture automobili,
+trattori, velocipedi,
+motocicli ed altri veicoli
+terrestri, loro parti ed
+accessori, esclusi:
+8709
+Autocarrelli non muniti di
+un dispositivo di sollevamento, dei tipi utilizzati
+negli stabilimenti, nei
+depositi, nei porti o negli
+aeroporti, per il trasporto
+di merci su brevi distanze;
+carrelli-trattori dei tipi
+utilizzati nelle stazioni;
+loro parti
+8710
+
+Carri da combattimento e
+autoblinde, anche armati;
+loro parti
+
+8711
+
+Motocicli (compresi i
+ciclomotori) e velocipedi
+con motore ausiliario,
+anche con carrozzini
+laterali; carrozzini laterali
+(«side-car»):
+– con motore a pistone
+alternativo di
+cilindrata:
+
+128
+
+o
+
+Fabbricazione in cui il
+valore di tutti i materiali
+utilizzati non ecceda il
+40 % del prezzo franco
+fabbrica del prodotto
 Fabbricazione:
 – a partire da materiali di
 qualsiasi voce, esclusi
@@ -9932,11 +10967,30 @@ materiali utilizzati non
 ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto
+Fabbricazione:
+– a partire da materiali di
+qualsiasi voce, esclusi
+quelli della stessa voce
+del prodotto, e
+– in cui il valore di tutti i
+materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
+
+(4)
+
 Fabbricazione in cui il
-valore di tutti i materiali
-utilizzati non ecceda il
-40 % del prezzo franco
-fabbrica del prodotto
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
 
 Fabbricazione in cui il
 valore di tutti i materiali utilizzati non
@@ -9952,46 +11006,26 @@ Voce SA
 
 Designazione delle merci
 
-8709
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
 
-Autocarrelli non muniti di Fabbricazione:
-un dispositivo di solleva- – a partire da materiali di
-mento, dei tipi utilizzati
-qualsiasi voce, esclusi
-negli stabilimenti, nei
-quelli della stessa voce
-depositi, nei porti o negli
-del prodotto, e
-aeroporti, per il trasporto
-di merci su brevi distanze; – in cui il valore di tutti i
-materiali utilizzati non
-carrelli-trattori dei tipi
-ecceda il 40 % del
-utilizzati nelle stazioni;
-prezzo franco fabbrica
-loro parti
-del prodotto
-Carri da combattimento e Fabbricazione:
-autoblindo, anche armati; – a partire da materiali di
-loro parti
-qualsiasi voce, esclusi
-quelli della stessa voce
-del prodotto, e
-– in cui il valore di tutti i
-materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
-Motocicli (compresi i
-ciclomotori) e velocipedi
-con motore ausiliario,
-anche con carrozzini
-laterali; carrozzini laterali
-(«side car»):
-– con motore a pistone
-alternativo di cilindrata:
-– inferiore o uguale a Fabbricazione in cui:
+(1)
+
+(2)
+
+(3)
+
+– inferiore o uguale a
 50 cm3
+
+ex 8712
+
+8715
+
+o
+
+Fabbricazione in cui:
 – il valore di tutti i
 materiali utilizzati non
 ecceda il 40 % del
@@ -10013,61 +11047,7 @@ del prodotto, e
 materiali non originari
 utilizzati non ecceda il
 valore di tutti i materiali originari utilizzati
-
-8710
-
-8711
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 30 % del
-prezzo franco fabbrica
-del prodotto
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 30 % del
-prezzo franco fabbrica
-del prodotto
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 20 % del
-prezzo franco fabbrica
-del prodotto
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 25 % del
-prezzo franco fabbrica
-del prodotto
-
-127
-
-0.632.401.3
-
-Voce SA
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
 – altri
-
-ex8712
-
-8715
-
-8716
-
 Fabbricazione in cui:
 – il valore di tutti i
 materiali utilizzati non
@@ -10083,33 +11063,39 @@ a sfere
 materiali di qualsiasi
 voce, esclusi quelli della
 voce 8714
+Carrozzine, passeggini e
+veicoli simili per il
+trasporto dei bambini e
+loro parti
+
+(4)
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 20 % del
+prezzo franco fabbrica
+del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 25 % del
+prezzo franco fabbrica
+del prodotto
 
 Fabbricazione in cui il
 valore di tutti i materiali utilizzati non
 ecceda il 30 % del
 prezzo franco fabbrica
 del prodotto
-Carrozzine, passeggini e
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
 Fabbricazione:
 Fabbricazione in cui il
-veicoli simili per il
-– a partire da materiali di valore di tutti i matetrasporto dei bambini, e
-qualsiasi voce, esclusi riali utilizzati non
-loro parti
-quelli della stessa voce ecceda il 30 % del
-prezzo franco fabbrica
-del prodotto, e
-del prodotto
-– in cui il valore di tutti i
-materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
-Fabbricazione in cui il
-Rimorchi e semirimorchi Fabbricazione:
-per qualsiasi veicolo; altri – a partire da materiali di valore di tutti i mateveicoli non automobili;
-qualsiasi voce, esclusi riali utilizzati non
-loro parti
+– a partire da materiali di valore di tutti i matequalsiasi voce, esclusi riali utilizzati non
 quelli della stessa voce ecceda il 30 % del
 prezzo franco fabbrica
 del prodotto, e
@@ -10120,42 +11106,11 @@ ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto
 
-ex capitolo 88 Navigazione aerea o
-spaziale, esclusi:
-
-ex8804
-
-128
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 30 % del
-prezzo franco fabbrica
-del prodotto
-
-Rotochutes
-
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
-Fabbricazione a partire da Fabbricazione in cui il
-materiali di qualsiasi
-valore di tutti i matevoce, compresi gli altri
-riali utilizzati non
-materiali della voce 8804 ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
+129
 
 0.632.401.3
 
-Prot. n. 3
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
 Voce SA
 
@@ -10165,16 +11120,46 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
+(1)
+
+(2)
+
+(3)
+
+8716
+
+Rimorchi e semirimorchi Fabbricazione:
+per qualsiasi veicolo; altri – a partire da materiali di
+veicoli non automobili;
+qualsiasi voce, esclusi
+loro parti
+quelli della stessa voce
+del prodotto, e
+– in cui il valore di tutti i
+materiali utilizzati non
+ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
+
+ex capitolo 88 Veicoli aerei, veicoli
+spaziali, e loro parti,
+esclusi:
+
+ex 8804
+
 8805
 
-Apparecchi e dispositivi
-per il lancio di veicoli
-aerei; apparecchi e dispositivi per l’appontaggio di
-veicoli aerei e apparecchi
-e dispositivi simili;
-apparecchi al suolo di
-allenamento al volo; loro
-parti
+capitolo 89
+
+o
+
+(4)
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
 
 Fabbricazione a partire da
 materiali di qualsiasi
@@ -10183,12 +11168,29 @@ stessa voce del prodotto
 
 Fabbricazione in cui il
 valore di tutti i materiali utilizzati non
-ecceda il 30 % del
+ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto
-
-capitolo 89
-
+Rotochutes
+Fabbricazione a partire da Fabbricazione in cui il
+materiali di qualsiasi
+valore di tutti i matevoce, compresi gli altri
+riali utilizzati non
+materiali della voce 8804 ecceda il 40 % del
+prezzo franco fabbrica
+del prodotto
+Fabbricazione a partire da Fabbricazione in cui il
+Apparecchi e dispositivi
+per il lancio di veicoli
+materiali di qualsiasi
+valore di tutti i mateaerei; apparecchi e dispo- voce, esclusi quelli della
+riali utilizzati non
+sitivi per l’appontaggio di stessa voce del prodotto
+ecceda il 30 % del
+prezzo franco fabbrica
+veicoli aerei e apparecchi
+del prodotto
+e dispositivi simili; apparecchi al suolo di allenamento al volo; loro parti
 Navigazione marittima o
 fluviale
 
@@ -10212,7 +11214,7 @@ per cinematografia, di
 misura, di controllo o di
 precisione; strumenti ed
 apparecchi medicochirurgici; parti ed accessori di questi strumenti o
-apparecchi, esclusi:
+apparecchi; esclusi:
 
 Fabbricazione:
 – a partire da materiali di
@@ -10224,11 +11226,6 @@ materiali utilizzati non
 ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto
-Fabbricazione in cui il
-valore di tutti i materiali
-utilizzati non ecceda il
-40 % del prezzo franco
-fabbrica del prodotto
 
 Fabbricazione in cui il
 valore di tutti i materiali utilizzati non
@@ -10236,11 +11233,27 @@ ecceda il 30 % del
 prezzo franco fabbrica
 del prodotto
 
+130
+
+0.632.401.3
+
+Prot. n. 3
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
 9001
-
-9002
-
-9004
 
 Fibre ottiche e fasci di
 fibre ottiche; cavi di fibre
@@ -10268,45 +11281,39 @@ valore di tutti i materiali
 utilizzati non ecceda il
 40 % del prezzo franco
 fabbrica del prodotto
+
+9002
+
+9004
+
+ex 9005
+
+ex 9006
+
+o
+
+(4)
+
 Fabbricazione in cui il
 valore di tutti i materiali
 utilizzati non ecceda il
 40 % del prezzo franco
 fabbrica del prodotto
 
-129
-
-0.632.401.3
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Voce SA
-
-Designazione delle merci
-
-ex9005
-
+Fabbricazione in cui il
+valore di tutti i materiali
+utilizzati non ecceda il
+40 % del prezzo franco
+fabbrica del prodotto
 Binocoli, cannocchiali,
-telescopi ottici e loro
-sostegni
-
-ex9006
-
-9007
-
-9011
-
-130
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
 Fabbricazione:
-– a partire da materiali di
+cannocchiali astronomici, – a partire da materiali di
+telescopi ottici e loro
 qualsiasi voce, esclusi
-quelli della stessa voce
+sostegni, esclusi i telescoquelli della stessa voce
+pi astronomici a rifrazione
 del prodotto,
+e i loro sostegni
 – in cui il valore di tutti i
 materiali utilizzati non
 ecceda il 40 % del
@@ -10316,22 +11323,68 @@ del prodotto, e
 materiali non originari
 utilizzati non ecceda il
 valore di tutti i materiali originari utilizzati
-Apparecchi fotografici;
 Fabbricazione:
+Apparecchi fotografici;
 apparecchi e dispositivi,
 – a partire da materiali di
-compresi le lampade e
+comprese le lampade e
 qualsiasi voce, esclusi
 tubi, per la produzione di
 quelli della stessa voce
-lampi di luce in fotografidel prodotto, e
-a, esclusi le lampade e
-tubi a sistema elettrico di – in cui il valore di tutti i
+lampi di luce in fotografidel prodotto,
+a, diversi dalle lampade
+– in cui il valore di tutti i
+per lampi di luce
 materiali utilizzati non
-accensione
+elettriche
 ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto, e
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
+
+131
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+9007
+
+9011
+
+ex 9014
+
+9015
+
+132
+
+o
+
 – in cui il valore di tutti i
 materiali non originari
 utilizzati non ecceda il
@@ -10361,18 +11414,33 @@ crografia o la
 quelli della stessa voce
 microproiezione
 del prodotto,
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 30 % del
+– in cui il valore di tutti i
+materiali utilizzati non
+ecceda il 40 % del
 prezzo franco fabbrica
-del prodotto
-
+del prodotto, e
+– in cui il valore di tutti i
+materiali non originari
+utilizzati non ecceda il
+valore di tutti i materiali originari utilizzati
+Altri strumenti e apparec- Fabbricazione in cui il
+chi di navigazione
+valore di tutti i materiali
+utilizzati non ecceda il
+40 % del prezzo franco
+fabbrica del prodotto
+Strumenti ed apparecchi
 Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 30 % del
-prezzo franco fabbrica
-del prodotto
+di geodesia, topografia,
+valore di tutti i materiali
+agrimensura, livellazione, utilizzati non ecceda il
+fotogrammetria, idrogra- 40 % del prezzo franco
+fia, oceanografia, idrolo- fabbrica del prodotto
+gia, meteorologia o
+geofisica, escluse le
+bussole; telemetri
+
+(4)
 
 Fabbricazione in cui il
 valore di tutti i materiali utilizzati non
@@ -10392,65 +11460,34 @@ Prot. n. 3
 
 Voce SA
 
-ex9014
-
-9015
-
-9016
-
-9017
-
-9018
-
 Designazione delle merci
 
 Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-– in cui il valore di tutti i
-materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto, e
-– in cui il valore di tutti i
-materiali non originari
-utilizzati non ecceda il
-valore di tutti i materiali originari utilizzati
-Altri strumenti ed appaFabbricazione in cui il
-recchi di navigazione
-valore di tutti i materiali
-utilizzati non ecceda il
-40 % del prezzo franco
-fabbrica del prodotto
-Fabbricazione in cui il
-Strumenti ed apparecchi
-valore di tutti i materiali
-di geodesia, topografia,
-agrimensura, livellazione, utilizzati non ecceda il
-fotogrammetria, idrogra- 40 % del prezzo franco
-fia, oceanografia, idrolo- fabbrica del prodotto
-gia, meteorologia o
-geofisica, escluse le
-bussole; telemetri
-Fabbricazione in cui il
+(1)
+
+(2)
+
+(3)
+
+9016
+
 Bilance sensibili ad un
-peso di 5 cg o meno, con valore di tutti i materiali
+peso di 5 cg o meno, con
 o senza pesi
-utilizzati non ecceda il
-40 % del prezzo franco
-fabbrica del prodotto
-Strumenti da disegno, per Fabbricazione in cui il
-tracciare o per calcolo
-valore di tutti i materiali
-(per esempio: macchine
-utilizzati non ecceda il
-per disegnare, pantografi, 40 % del prezzo franco
+
+9017
+
+Strumenti da disegno, da
+traccia o da calcolo (per
+esempio: macchine per
+disegnare, pantografi,
 rapportatori, scatole di
-fabbrica del prodotto
 compassi, regoli e cerchi
 calcolatori); strumenti di
-misura di lunghezze, per
+misura di lunghezze per
 l’impiego manuale (per
 esempio: metri, micrometri, noni e calibri) non
 nominati né compresi
@@ -10462,32 +11499,29 @@ apparecchi di scintigrafia
 ed altri apparecchi elettromedicali, nonché gli
 apparecchi per controlli
 oftalmici:
+– Poltrone per gabinetti
+da dentista, munite
+di strumenti o di
+sputacchiera
 
-131
+Fabbricazione in cui il
+valore di tutti i materiali
+utilizzati non ecceda il
+40 % del prezzo franco
+fabbrica del prodotto
+Fabbricazione in cui il
+valore di tutti i materiali
+utilizzati non ecceda il
+40 % del prezzo franco
+fabbrica del prodotto
 
-0.632.401.3
+9018
 
-Voce SA
+– altri
 
-9019
+o
 
-9020
-
-9024
-
-132
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-– poltrone per gabinetti
-da dentista, munite di
-strumenti o di sputacchiera
+(4)
 
 Fabbricazione a partire da
 materiali di qualsiasi
@@ -10499,7 +11533,6 @@ valore di tutti i materiali utilizzati non
 ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto
-– altri
 Fabbricazione:
 Fabbricazione in cui il
 – a partire da materiali di valore di tutti i matequalsiasi voce, esclusi riali utilizzati non
@@ -10512,25 +11545,39 @@ materiali utilizzati non
 ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto
+
+133
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+9019
+
 Apparecchi di meccanote- Fabbricazione:
-Fabbricazione in cui il
 rapia; apparecchi per
-– a partire da materiali di valore di tutti i matemassaggio; apparecchi di
-qualsiasi voce, esclusi riali utilizzati non
+– a partire da materiali di
+massaggio; apparecchi di
+qualsiasi voce, esclusi
 psicotecnica; apparecchi
-quelli della stessa voce ecceda il 25 % del
-di ozonoterapia, di ossiprezzo franco fabbrica
-del prodotto, e
-genoterapia, di aerosoltedel prodotto
-–
-in
-cui
-il
-valore
-di
-tutti
-i
-rapia, apparecchi respiramateriali utilizzati non
+quelli della stessa voce
+di ozonoterapia, di ossidel prodotto, e
+genoterapia, di aerosolterapia, apparecchi respira- – in cui il valore di tutti i
+materiali utilizzati non
 tori di rianimazione ed
 ecceda il 40 % del
 altri apparecchi di terapia
@@ -10538,17 +11585,15 @@ prezzo franco fabbrica
 respiratoria
 del prodotto
 Altri apparecchi respirato- Fabbricazione:
-Fabbricazione in cui il
 ri e maschere antigas,
-– a partire da materiali di valore di tutti i mateescluse le maschere di
-qualsiasi voce, esclusi riali utilizzati non
+– a partire da materiali di
+escluse le maschere di
+qualsiasi voce, esclusi
 protezione prive del
-quelli della stessa voce ecceda il 25 % del
+quelli della stessa voce
 meccanismo e
-prezzo franco fabbrica
 del prodotto, e
 dell’elemento filtrante
-del prodotto
 – in cui il valore di tutti i
 amovibile
 materiali utilizzati non
@@ -10556,7 +11601,7 @@ ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto
 Fabbricazione in cui il
-Macchine ed apparecchi
+Macchine e apparecchi
 per prove di durezza, di
 valore di tutti i materiali
 trazione, di compressione, utilizzati non ecceda il
@@ -10566,6 +11611,63 @@ proprietà meccaniche dei fabbrica del prodotto
 materiali (per esempio:
 metalli, legno, tessili,
 carta, materie plastiche)
+Fabbricazione in cui il
+Densimetri, aerometri,
+pesaliquidi e strumenti
+valore di tutti i materiali
+simili a galleggiamento,
+utilizzati non ecceda il
+termometri, pirometri,
+40 % del prezzo franco
+barometri, igrometri e
+fabbrica del prodotto
+psicometri, registratori o
+no, anche combinati fra
+loro
+Strumenti ed apparecchi
+Fabbricazione in cui il
+di misura o di controllo
+valore di tutti i materiali
+della portata, del livello,
+utilizzati non ecceda il
+della pressione o di altre
+40 % del prezzo franco
+caratteristiche variabili
+fabbrica del prodotto
+dei liquidi e dei gas (per
+esempio: misuratori di
+portata, indicatori di
+livello, manometri,
+contatori di calore),
+esclusi gli strumenti ed
+apparecchi delle voci
+9014, 9015, 9028 o 9032
+
+9020
+
+9024
+
+9025
+
+9026
+
+134
+
+o
+
+(4)
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 25 % del
+prezzo franco fabbrica
+del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 25 % del
+prezzo franco fabbrica
+del prodotto
 
 0.632.401.3
 
@@ -10579,34 +11681,20 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-9025
+(1)
 
-Densimetri, aerometri,
-pesaliquidi e strumenti
-simili a galleggiamento,
-termometri, pirometri,
-barometri, igrometri e
-psicometri, registratori o
-non, anche combinati fra
-loro
-Strumenti ed apparecchi
-di misura o di controllo
-della portata, del livello,
-della pressione o di altre
-caratteristiche variabili
-dei liquidi o dei gas (per
-esempio: misuratori di
-portata, indicatori di
-livello, manometri,
-contatori di calore) esclusi
-gli strumenti ed apparecchi delle voci 9014, 9015,
-9028 o 9032
+(2)
+
+(3)
+
+9027
+
 Strumenti ed apparecchi
 per analisi fisiche o
 chimiche (per esempio:
 polarimetri, rifrattometri,
 spettrometri, analizzatori
-di gas o di fumi); strumenti ed apparecchi per
+di gas o di fumi); strumenti e apparecchi per
 prove di viscosità, di
 porosità, di dilatazione, di
 tensione superficiale o
@@ -10619,33 +11707,31 @@ Contatori di gas, di liquidi
 o di elettricità, compresi i
 contatori per la loro
 taratura:
-– parti ed accessori
+– Parti e accessori
 
 Fabbricazione in cui il
 valore di tutti i materiali
 utilizzati non ecceda il
 40 % del prezzo franco
 fabbrica del prodotto
-
-9026
-
-9027
 
 9028
 
 – altri
 
-Fabbricazione in cui il
-valore di tutti i materiali
-utilizzati non ecceda il
-40 % del prezzo franco
-fabbrica del prodotto
+9029
 
-Fabbricazione in cui il
-valore di tutti i materiali
-utilizzati non ecceda il
-40 % del prezzo franco
-fabbrica del prodotto
+Altri contatori [per
+esempio: contagiri,
+contatori di produzione,
+tassametri, totalizzatori
+del cammino percorso
+(contachilometri), pedometri]; indicatori di
+velocità e tachimetri,
+diversi da quelli delle voci
+9014 o 9015; stroboscopi
+
+o
 
 Fabbricazione in cui il
 valore di tutti i materiali
@@ -10658,60 +11744,6 @@ materiali utilizzati non
 ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto, e
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 30 % del
-prezzo franco fabbrica
-del prodotto
-
-133
-
-0.632.401.3
-
-Voce SA
-
-9029
-
-9030
-
-9031
-
-9032
-
-9033
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Designazione delle merci
-
-Altri contatori [per
-esempio: contagiri,
-contatori di produzione,
-tassametri, totalizzatore
-del cammino percorso
-(contachilometri), pedometri]; indicatori di
-velocità e tachimetri,
-diversi da quelli delle voci
-9014 o 9015; stroboscopi
-Oscilloscopi, analizzatori
-di spettro ed altri strumenti ed apparecchi per la
-misura o il controllo di
-grandezze elettriche;
-strumenti ed apparecchi
-per la misura o la rilevazione delle radiazioni alfa,
-beta, gamma, x, cosmiche
-o di altre radiazioni
-ionizzanti
-Strumenti, apparecchi e
-macchine di misura o di
-controllo, non nominati né
-compresi altrove in questo
-capitolo; proiettori di
-profili
-Strumenti ed apparecchi
-di regolazione o di controllo automatici
-
 – il valore di tutti i
 materiali non originari
 utilizzati non ecceda il
@@ -10722,11 +11754,72 @@ utilizzati non ecceda il
 40 % del prezzo franco
 fabbrica del prodotto
 
+(4)
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
+
+135
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+9030
+
+Oscilloscopi, analizzatori
+di spettro ed altri strumenti ed apparecchi per la
+misura o il controllo di
+grandezze elettriche,
+esclusi i contatori della
+voce 9028; strumenti ed
+apparecchi per la misura o
+la rilevazione delle
+radiazioni alfa, beta,
+gamma, X, cosmiche o di
+altre radiazioni ionizzanti
+Strumenti, apparecchi e
+macchine di misura o di
+controllo, non nominati né
+compresi altrove in questo
+capitolo; proiettori di
+profili
+Strumenti e apparecchi di
+regolazione o di controllo
+automatici
+
 Fabbricazione in cui il
 valore di tutti i materiali
 utilizzati non ecceda il
 40 % del prezzo franco
 fabbrica del prodotto
+
+9031
+
+9032
+
+9033
+
+o
+
+(4)
 
 Fabbricazione in cui il
 valore di tutti i materiali
@@ -10751,28 +11844,15 @@ capitolo 90
 
 ex capitolo 91 Orologeria, esclusi:
 
-134
+9105
 
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
+136
 
 Fabbricazione in cui il
 valore di tutti i materiali
 utilizzati non ecceda il
 40 % del prezzo franco
 fabbrica del prodotto
-
-0.632.401.3
-
-Prot. n. 3
-
-Voce SA
-
-Designazione delle merci
-
-9105
-
 Sveglie, pendole, orologi Fabbricazione in cui:
 e simili apparecchi di
 – il valore di tutti i
@@ -10786,12 +11866,39 @@ del prodotto, e
 materiali non originari
 utilizzati non ecceda il
 valore di tutti i materiali originari utilizzati
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
+
+0.632.401.3
+
+Prot. n. 3
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+9109
+
 Movimenti di orologeria, Fabbricazione in cui:
 completi e montati,
 – il valore di tutti i
-diversi da quelli degli
+diversi da quelli di orologi
 materiali utilizzati non
-orologi tascabili
+tascabili
 ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto, e
@@ -10804,7 +11911,7 @@ completi, non montati o
 – il valore di tutti i
 parzialmente montati
 materiali utilizzati non
-(chablon); movimenti di
+«chablons»; movimenti di
 ecceda il 40 % del
 orologeria incompleti,
 prezzo franco fabbrica
@@ -10828,55 +11935,8 @@ materiali utilizzati non
 ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto
-
-9109
-
-9110
-
-9111
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 30 % del
-prezzo franco fabbrica
-del prodotto
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 30 % del
-prezzo franco fabbrica
-del prodotto
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 30 % del
-prezzo franco fabbrica
-del prodotto
-
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 30 % del
-prezzo franco fabbrica
-del prodotto
-
-135
-
-0.632.401.3
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Voce SA
-
-Designazione delle merci
-
-9112
-
-Fabbricazione:
 Casse e gabbie e simili,
+Fabbricazione:
 per apparecchi di orologe- – a partire da materiali di
 ria e loro parti
 qualsiasi voce, esclusi
@@ -10887,33 +11947,88 @@ materiali utilizzati non
 ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto
+
+9110
+
+9111
+
+9112
+
+o
+
+(4)
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
+
+Fabbricazione in cui il
+valore di tutti i materiali utilizzati non
+ecceda il 30 % del
+prezzo franco fabbrica
+del prodotto
+
+137
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
+
+(1)
+
+(2)
+
+(3)
+
+9113
+
 Cinturini e braccialetti per
 orologi e loro parti:
-– di metalli comuni,
-Fabbricazione in cui il
-anche dorati o argenta- valore di tutti i materiali
-ti, o di metalli placcati utilizzati non ecceda il
+– Di metalli comuni,
+anche dorati o argentati, o di metalli placcati
 o ricoperti di metalli
-40 % del prezzo franco
 preziosi
-fabbrica del prodotto
 – altri
+
+o
+
+Fabbricazione in cui il
+valore di tutti i materiali
+utilizzati non ecceda il
+40 % del prezzo franco
+fabbrica del prodotto
 Fabbricazione in cui il
 valore di tutti i materiali
 utilizzati non ecceda il
 50 % del prezzo franco
 fabbrica del prodotto
 
-9113
-
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
-
 capitolo 92
 
 Strumenti musicali; parti
-ed accessori di questi
+e accessori di questi
 strumenti
 
 Fabbricazione in cui il
@@ -10939,9 +12054,18 @@ nominati né compresi
 altrove; insegne pubblicitarie, insegne luminose,
 targhette indicatrici
 luminose ed oggetti
-simili; costruzioni prefabbricate, esclusi:
+simili; costruzioni prefabbricate; esclusi:
+ex 9401 ed
+Mobili di metallo comune
+ex 9403
+in cui sono incorporati
+tessuti non imbottiti di
+cotone di peso non
+superiore ai 300 g/m²
 
-136
+138
+
+(4)
 
 Fabbricazione a partire da
 materiali di qualsiasi
@@ -10950,9 +12074,24 @@ stessa voce del prodotto
 
 Fabbricazione in cui il
 valore di tutti i materiali utilizzati non
-ecceda il 30 % del
+ecceda il 40 % del
 prezzo franco fabbrica
 del prodotto
+
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto
+o
+fabbricazione a partire da
+tessuto in cotone, confezionato e pronto all’uso,
+con materiali della voce
+9401 o 9403, a condizione
+che:
+– il valore del tessuto
+non ecceda il 25 % del
+prezzo franco fabbrica
+del prodotto, e
 
 Fabbricazione in cui il
 valore di tutti i materiali utilizzati non
@@ -10968,38 +12107,24 @@ Voce SA
 
 Designazione delle merci
 
-ex9401 e
-ex9403
+Lavorazione o trasformazione alla quale devono essere
+sottoposti i materiali non originari per ottenere il carattere di
+prodotti originari
 
-Mobili di metallo, muniti
-di tessuto in cotone, non
-imbottito, di peso non
-superiore ai 300 g/m2
+(1)
+
+(2)
+
+(3)
 
 9405
 
 9406
 
-Lavorazione o trasformazione alla quale devono essere
-sottoposti i materiali non originari per ottenere il carattere di
-prodotti originari
+(4)
 
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto
-o
-Fabbricazione a partire da
-tessuto in cotone, confezionato e pronto all’uso,
-della voce 9401 o 9403, a
-condizione che:
-– il suo valore non
-ecceda il 25 % del
-prezzo franco fabbrica
-del prodotto, e
 – tutti gli altri materiali
-utilizzati sono originari
-e classificati in una
+utilizzati siano originari e classificati in una
 voce diversa da 9401 o
 9403
 Apparecchi per l’illumiFabbricazione in cui il
@@ -11015,8 +12140,8 @@ luminose ed oggetti
 simili, muniti di una fonte
 di illuminazione fissata in
 modo definitivo, e loro
-parti non nominate né
-comprese altrove
+parti, non nominati né
+compresi altrove
 Costruzioni prefabbricate Fabbricazione in cui il
 valore di tutti i materiali
 utilizzati non ecceda il
@@ -11025,20 +12150,23 @@ fabbrica del prodotto
 
 ex capitolo 95 Giocattoli, giochi, oggetti
 per divertimenti o sport;
-loro parti ed accessori,
+loro parti e accessori,
 esclusi:
-9503
+ex 9503
 Altri giocattoli; modelli
 ridotti e modelli simili per
 il divertimento, anche
 animati; puzzle di ogni
 specie
 
-Fabbricazione in cui il
-valore di tutti i materiali utilizzati non
-ecceda il 40 % del
-prezzo franco fabbrica
-del prodotto
+ex 9506
+
+o
+
+Bastoni per golf e loro
+parti e pezzi staccati
+
+ex capitolo 96 Lavori diversi, esclusi:
 
 Fabbricazione a partire da
 materiali di qualsiasi
@@ -11054,8 +12182,20 @@ materiali utilizzati non
 ecceda il 50 % del
 prezzo franco fabbrica
 del prodotto
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto.
+Tuttavia, possono essere
+utilizzati sbozzi per la
+fabbricazione di teste di
+bastoni per golf
+Fabbricazione a partire da
+materiali di qualsiasi
+voce, esclusi quelli della
+stessa voce del prodotto
 
-137
+139
 
 0.632.401.3
 
@@ -11069,40 +12209,20 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-ex9506
+(1)
 
-Bastoni per golf e parti
-dei bastoni
+(2)
 
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto.
-Tuttavia, possono essere
-utilizzati sbozzi per la
-fabbricazione di teste di
-mazze da golf
+(3)
 
-ex capitolo 96 Lavori diversi, esclusi:
+ex 9601 ed
+ex 9602
 
-ex9601 e
-ex9602
-ex9603
-
-9605
-
-9606
-
-138
-
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto
 Lavori in materie animali, Fabbricazione a partire da
-materie da intaglio lavoravegetali o minerali da
+vegetali o minerali da
+materie da intaglio lavoraintaglio
 te, della medesima voce
-intaglio
+del prodotto
 Scope e spazzole (escluse Fabbricazione in cui il
 valore di tutti i materiali
 le granate ed articoli
@@ -11113,29 +12233,44 @@ pelo di martora o di
 scoiattolo), scope mecca- fabbrica del prodotto
 niche per l’impiego a
 mano, diverse da quelle a
-motore; tamponi e rulli
+motore, tamponi e rulli
 per dipingere; raschini di
 gomma o di simili materie
 flessibili
+Ogni articolo
 Assortimenti da viaggio
-Ciascun articolo incorpoper la toletta personale,
-rato nell’assortimento
+per la toletta personale,
+dell’assortimento deve
 per il cucito o la pulizia
-deve rispettare le regole
+soddisfare le condizioni
 delle calzature o degli
-applicabili qualora non
-indumenti
-fosse presentato in assortimento. Tuttavia, articoli
-non originari possono
-essere incorporati, a
-condizione che il loro
-valore totale non ecceda il
-15 % del prezzo franco
-fabbrica dell’assortimento
-Fabbricazione:
-Bottoni e bottoni a pressione; dischetti per
+che gli sarebbero applicaindumenti
+bili qualora non fosse
+incluso nell’assortimento.
+Tuttavia, articoli non
+originari possono essere
+incorporati a condizione
+che il loro valore totale
+non ecceda il 15 % del
+
+ex 9603
+
+9605
+
+9606
+
+9608
+
+140
+
+o
+
+prezzo franco fabbrica
+dell’assortimento
+Bottoni e bottoni a presFabbricazione:
+sione; dischetti per
 – a partire da materiali di
-bottoni ed altre parti di
+bottoni e altre parti di
 qualsiasi voce, esclusi
 bottoni o di bottoni a
 quelli della stessa voce
@@ -11145,7 +12280,27 @@ bottoni
 – in cui il valore di tutti i
 materiali utilizzati non
 ecceda il 50 % del
-prezzo franco del prodotto
+prezzo franco fabbrica
+del prodotto
+Fabbricazione a partire da
+Penne e matite a sfera;
+materiali di qualsiasi
+penne e stilografi con
+punta di feltro o con altre voce, esclusi quelli della
+punte porose; penne
+stessa voce del prodotto.
+stilografiche ed altre
+Tuttavia, possono essere
+penne; stili per duplicato- utilizzati pennini o punte
+ri; portamine; portapenne, di pennini della stessa
+portamatite ed oggetti
+voce
+simili; parti (compresi i
+cappucci e i fermagli) di
+questi oggetti, esclusi
+quelli della voce 9609
+
+(4)
 
 0.632.401.3
 
@@ -11159,239 +12314,317 @@ Lavorazione o trasformazione alla quale devono essere
 sottoposti i materiali non originari per ottenere il carattere di
 prodotti originari
 
-9608
+(1)
 
-Penne e matite a sfera;
-penne e stilografi con
-punta di feltro o con altre
-punte porose; penne
-stilografiche ed altre
-penne; stili per duplicatori; portamine; portapenne,
-portamatite ed oggetti
-simili; parti (compresi i
-cappucci e i fermagli) di
-questi oggetti, esclusi
-quelli della voce 9609
-Nastri inchiostratori per
-macchine da scrivere e
-nastri inchiostratori simili,
-inchiostrati o altrimenti
-preparati per lasciare
-impronte, anche montati
-su bobine o in cartucce;
-cuscinetti per timbri,
-anche impregnati, con o
-senza scatola
+(2)
 
-Fabbricazione a partire da
-materiali di qualsiasi
-voce, esclusi quelli della
-stessa voce del prodotto.
-Tuttavia, possono essere
-utilizzati pennini o punte
-di pennini della stessa
-voce
+(3)
 
 9612
 
-ex9613
-
-Accenditori ed accendini
-ad accensione piezoelettrica
-
-ex9614
-
-Pipe, comprese le teste di
-pipe
-
-capitolo 97
-
-Oggetti d’arte, da collezione o di antichità
-
+Nastri inchiostratori per
 Fabbricazione:
+macchine da scrivere e
 – a partire da materiali di
+nastri inchiostratori simili,
 qualsiasi voce, esclusi
+inchiostrati o altrimenti
 quelli della stessa voce
+preparati per lasciare
 del prodotto, e
+impronte, anche montati
 – in cui il valore di tutti i
+su bobine o in cartucce;
 materiali utilizzati non
+cuscinetti per timbri,
 ecceda il 50 % del
+anche impregnati, con o
 prezzo franco fabbrica
+senza scatola
 del prodotto
+Accendini piezoelettrici
 Fabbricazione in cui il
 valore di tutti i materiali
 della voce 9613 utilizzati
 non ecceda il 30 % del
 prezzo franco fabbrica del
 prodotto
-Fabbricazione a partire da
+Pipe, comprese le teste di Fabbricazione a partire da
+pipe
 sbozzi
+
+ex 9613
+
+ex 9614
+capitolo 97
+
+Oggetti d’arte, da collezione o di antichità
+
+o
+
+(4)
+
 Fabbricazione a partire da
 materiali di qualsiasi
 voce, esclusi quelli della
 stessa voce del prodotto
 
-139
-
-0.632.401.3
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Allegato IIIa
-
-Modello del certificato di circolazione delle merci EUR.1
-e della domanda per ottenere un certificato di circolazione
-delle merci eur.1
-Istruzioni per la stampa
-1. Il certificato deve avere un formato di mm 210 × 297; è ammessa una tolleranza
-di 5 mm in meno e di 8 mm in più sulla lunghezza. La carta da usare è carta collata
-bianca per scrittura, non contenente pasta meccanica, del peso minimo di 25 g/m2. Il
-certificato deve essere stampato con un fondo arabescato di colore verde, in modo da
-fare risaltare qualsiasi falsificazione eseguita con mezzi meccanici o chimici.
-2. Le autorità pubbliche delle parti contraenti possono riservarsi la stampa di certificati o affidare il compito a tipografie da esse autorizzate. In quest’ultimo caso, su
-ciascun certificato deve essere indicata tale autorizzazione. Su ogni certificato
-devono figurare il nome e l’indirizzo della tipografia oppure un segno che ne consenta l’identificazione. Il certificato deve recare inoltre un numero di serie, stampato
-o meno, destinato a contraddistinguerlo.
-
-140
-
-Prot. n. 3
-
-0.632.401.3
-
 141
 
 0.632.401.3
 
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Appendice III
+
+Certificato di circolazione delle merci EUR-1 e domanda per
+ottenere un certificato di circolazione delle merci EUR-1
+Istruzioni per la stampa
+1. Il certificato deve avere un formato di mm 210 x 297; è ammessa una tolleranza
+di 5 mm in meno e di 8 mm in più sulla lunghezza. La carta da usare è carta collata
+bianca per scritture, non contenente pasta meccanica, del peso minimo di 25 g/m2. Il
+certificato deve essere stampato con un fondo arabescato di colore verde in modo da
+fare risaltare qualsiasi falsificazione eseguita con mezzi meccanici o chimici.
+2. Le autorità competenti degli Stati membri della CE e della Svizzera possono
+riservarsi la stampa di certificati o affidare il compito a tipografie da essi autorizzate.
+In quest’ultimo caso, su ciascun certificato deve essere indicata tale autorizzazione.
+Su ogni certificato devono figurare il nome e l’indirizzo della tipografia oppure un
+segno che ne consenta l’identificazione. Il certificato deve recare inoltre un numero
+di serie, stampato o meno, destinato a contraddistinguerlo.
+
 142
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+0.632.401.3
 
 Prot. n. 3
 
-0.632.401.3
+CERTIFICATO DI CIRCOLAZIONE DELLE MERCI
+1. Esportatore (nome,indirizzo completo, paese)
+
+EUR.1
+
+Nr. A 000.000
+
+Prima di compilare il formulario consultare le note al retro
+2. Certificato utilizzato negli scambi preferenziali tra
+………………………………………………………………
+3. Destinatario (nome, indirizzo completo, paese)
+(indicazione facoltativa)
+
+e
+………………………………………………………………
+(indicare i paesi, gruppi di paesi o territori di cui trattasi)
+4. Paese, gruppo di paesi
+o territorio di cui i
+prodotti sono considerati
+originari
+
+6. Informazioni riguardanti il trasporto (indicazione facoltativa)
+
+7. Osservazioni
+
+8. Numero d’ordine; marche, numeri, numero e natura dei colli (1),
+designazione delle merci
+
+………………………………………………
+
+9. Massa lorda
+(kg) o altra
+misura
+(l, m3 ecc.)
+
+10. Fatture
+(indicazione
+facoltativa)
+
+12. DICHIARAZIONE DELL’ESPORTATORE
+
+11. VISTO DELLA DOGANA
+Dichiarazione certificata conforme.
+Documento d’esportazione (2)
+modello …………………………. n. ………
+del ……………………………………………
+Ufficio doganale: ……………………………
+Paese o territorio in cui il certificato è rilasciato
+………………………………………………
+
+5. Paese, gruppo di paesi o
+territorio di destinazione
+
+Timbro
+
+Io sottoscritto dichiaro che le merci di cui sopra soddisfano alle
+condizioni richieste per ottenere il presente certificato.
+Fatto a
+……………………………………………………………………
+addì
+……………………………………………………………………
+
+A ………………………, addì ……………
+………………………………………………
+(Firma)
+
+……………………………………………………………………
+(Firma)
 
 143
 
 0.632.401.3
 
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+13. DOMANDA DI CONTROLLO, da inviare a:
+
+14. RISULTATO DEL CONTROLLO
+
+Il controllo effettuato ha permesso di constatare che il presente
+certificato(1)
+è stato effettivamente rilasciato dall’ufficio doganale
+indicato e che i dati ivi contenuti sono esatti.
+non risponde alle condizioni di autenticità e di regolarità
+richieste (cfr. osservazioni allegate).
+
+È richiesto il controllo dell’autenticità e della regolarità del
+presente certificato.
+Fatto a……………………, addì ……………
+
+Fatto a……………………, addì …………
+
+Timbro
+
+………………………………………………
+(Firma)
+
+Timbro
+
+……………………………………………
+(Firma)
+(1) Segnare con una X la menzione applicabile.
+
+NOTE
+1. Il certificato non deve presentare né raschiature né correzioni sovrapposte. Le modifiche apportatevi devono essere effettuate
+cancellando le indicazioni errate ed aggiungendo, se del caso, quelle volute. Ogni modifica così apportata deve essere siglata da
+chi ha compilato il certificato e vistata dalle autorità doganali del paese o territorio in cui il certificato è rilasciato.
+2. Fra gli articoli indicati nel certificato non devono essere lasciate linee in bianco ed ogni articolo deve essere preceduto da un
+numero d’ordine. Immediatamente dopo l’ultima trascrizione deve essere tracciata una linea orizzontale. Gli spazi non utilizzati
+devono essere sbarrati in modo da rendere impossibile ogni ulteriore aggiunta.
+3. Le merci devono essere descritte secondo gli usi commerciali e con sufficiente precisione per permetterne l’identificazione.
+
+(1)
+(2)
+
 144
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Per le merci non imballate, indicare il numero degli oggetti o indicare «alla rinfusa»
+Da riempire solo quando le norme nazionali del paese o territorio d’esportazione lo
+richiedono
+
+0.632.401.3
 
 Prot. n. 3
 
-0.632.401.3
-Allegato IIIb
+DOMANDA PER OTTENERE UN CERTIFICATO DI CIRCOLAZIONE DELLE MERCI
+1. Esportatore (nome,indirizzo completo, paese)
 
-Modello del certificato di circolazione delle merci EUR-MED e
-della domanda per ottenere un certificato di circolazione delle
-merci EUR-MED
-Istruzioni per la stampa
-1. Il certificato deve avere un formato di mm 210 × 97; è ammessa una tolleranza di
-5 mm in meno e di 8 mm in più sulla lunghezza. La carta da usare è carta collata
-bianca per scrittura, non contenente pasta meccanica, del peso minimo di 25 g/m2. Il
-certificato deve essere stampato con un fondo arabescato di colore verde, in modo da
-fare risaltare qualsiasi falsificazione eseguita con mezzi meccanici o chimici.
-2. Le autorità pubbliche delle parti contraenti possono riservarsi la stampa di certificati o affidare il compito a tipografie da esse autorizzate. In quest’ultimo caso, su
-ciascun certificato deve essere indicata tale autorizzazione. Su ogni certificato
-devono figurare il nome e l’indirizzo della tipografia oppure un segno che ne consenta l’identificazione. Il certificato deve recare inoltre un numero di serie, stampato
-o meno, destinato a contraddistinguerlo.
+EUR.1
+
+Nr. A 000.000
+
+Prima di compilare il formulario consultare le note al retro
+2. Certificato utilizzato negli scambi preferenziali tra
+……………………………………………………………
+3. Destinatario (nome, indirizzo completo, paese)
+(indicazione facoltativa)
+
+e
+……………………………………………………………
+(indicare i paesi, gruppi di paesi o territori di cui trattasi)
+4. Paese, gruppo di paesi
+o territorio di cui i
+prodotti sono considerati
+originari
+
+6. Informazioni riguardanti il trasporto (indicazione facoltativa)
+
+7. Osservazioni
+
+8. Numero d’ordine; marche, numeri, numero e natura dei colli (1),
+designazione delle merci
+
+(1)
+
+5. Paese, gruppo di paesi o
+territorio di destinazione
+
+9. Massa lorda
+(kg) o altra
+misura
+(l, m3 ecc.)
+
+10. Fatture
+(indicazione
+facoltativa)
+
+Per le merci non imballate, indicare il numero degli oggetti o indicare «alla rinfusa»
 
 145
 
 0.632.401.3
 
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+DICHIARAZIONE DELL’ESPORTATORE
+
+Io sottoscritto, esportatore delle merci descritte a fronte,
+
+DICHIARO che queste merci rispondono alle condizioni richieste per ottenere il certificato qui allegato;
+
+PRECISO le circostanze che hanno permesso a queste merci di soddisfare a queste condizioni:
+
+PRESENTO i seguenti documenti giustificativi(1):
+
+M’IMPEGNO a presentare, su richiesta della autorità competenti, qualsiasi giustificazione supplementare che dette autorità ritenessero
+indispensabile per il rilascio del certificato qui allegato, come pure ad accettare qualunque controllo eventualmente richiesto da parte
+di dette autorità, della mia contabilità e delle circostanze relative alla fabbricazione delle merci di cui sopra;
+
+CHIEDO il rilascio del certificato qui allegato per queste merci.
+
+Fatto a……………………, addì ……………
+
+………………………………………………
+(Firma)
+
+(1)
+
 146
 
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+Ad esempio: documenti d’importazione, certificati di circolazione, fatture, dichiarazioni
+del fabbricante, ecc., relativi ai prodotti messi in opera o alle merci riesportate tal quali.
 
 Prot. n. 3
 
 0.632.401.3
-
-147
-
-0.632.401.3
-
-148
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Prot. n. 3
-
-0.632.401.3
-
-149
-
-0.632.401.3
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Allegato IVa
+Appendice IVa101
 
 Testo della dichiarazione su fattura
 La dichiarazione su fattura, il cui testo figura qui di seguito, deve essere redatta
-conformemente alle note a piè di pagina. Queste, tuttavia, non devono essere riprodotte.
+conformemente alle note a piè di pagina. Le note, tuttavia, non devono essere riprodotte.
+Versione bulgara
+Износителят на продуктите, обхванати от този документ (митническо
+разрешение № … 102) декларира, че освен кьдето е отбелязано друго, тези
+продукти са с … преференциален произход103.
 Versione spagnola
 El exportador de los productos incluidos en el presente documento (autorización
-aduanera no …98) declara que, salvo indicación en sentido contrario, estos productos
-gozan de un origen preferencial …99.
+aduanera n° …104) declara que, salvo indicación en sentido contrario, estos productos gozan de un origen preferencial …105.
 Versione ceca
-Vývozce výrobků uvedených v tomto dokumentu (číslo povolení …100) prohlašuje,
-že kromě zřetelně označených, mají tyto výrobky preferenční původ v …101.
-Versione danese
-Eksportøren af varer, der er omfattet af nærværende dokument, (toldmyndighedernes
-tilladelse nr. …102), erklærer, at varerne, medmindre andet tydeligt er angivet, har
-præferenceoprindelse i …103.
-
-98
-
-99
-
-100
+Vývozce výrobků uvedených v tomto dokumentu (číslo povolení …106) prohlašuje,
+že kromě zřetelně označených, mají tyto výrobky preferenční původ v …107.
 
 101
 
 102
 
 103
-
-150
-
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
-
-Prot. n. 3
-
-0.632.401.3
-
-Versione tedesca
-Der Ausführer (Ermächtigter Ausführer; Bewilligungs-Nr. …104) der Waren, auf die
-sich dieses Handelspapier bezieht, erklärt, dass diese Waren, soweit nicht anderes
-angegeben, präferenzbegünstigte …105 Ursprungswaren sind.
-Versione estone
-Käesoleva dokumendiga hõlmatud toodete eksportija (tolliameti kinnitus nr. …106)
-deklareerib, et need tooted on …107 sooduspäritoluga, välja arvatud juhul, kui on
-selgelt näidatud teisiti.
-Versione greca
-Ο εξαγωγέας των προϊόντων που καλύπτονται από το παρόν έγγραφο [άδεια
-τελωνείου υπ’αριθ. …108] δηλώνει ότι, εκτός εάν δηλώνεται σαφώς άλλως, τα
-προϊόντα αυτά είναι προτιμησιακής καταγωγής …109.
-Versione inglese
-The exporter of the products covered by this document (customs authorisation
-No …110) declares that, except where otherwise clearly indicated, these products are
-of …111 preferential origin.
 
 104
 
@@ -11401,6 +12634,47 @@ of …111 preferential origin.
 
 107
 
+Originaria Appendice IV. Nuovo testo giusta l'art. 1 n. 3 della Dec. n. 2/2009 del Comitato misto Svizzera – CE del 13 lug. 2009, in vigore dal 13 lug. 2009 e applicato dal 1° gen.
+2007 (RS 0.632.401.33).
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+
+147
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Versione danese
+Eksportøren af varer, der er omfattet af nærværende dokument, (toldmyndighedernes
+tilladelse nr. …108), erklærer, at varerne, medmindre andet tydeligt er angivet, har
+præferenceoprindelse i …109.
+Versione tedesca
+Der Ausführer (Ermächtigter Ausführer; Bewilligungs-Nr. …110) der Waren, auf die
+sich dieses Handelspapier bezieht, erklärt, dass diese Waren, soweit nicht anders
+angegeben, präferenzbegünstigte …111 Ursprungswaren sind.
+Versione estone
+Käesoleva dokumendiga hõlmatud toodete eksportija (tolliameti kinnitus nr. …112)
+deklareerib, et need tooted on …113 sooduspäritoluga, välja arvatud juhul kui on
+selgelt näidatud teisiti.
+Versione greca
+Ο εξαγωγέας των προϊόντων που καλύπτονται από το παρόν έγγραφο (άδεια
+τελωνείου υπ΄αριθ. …114) δηλώνει ότι, εκτός εάν δηλώνεται σαφώς άλλως, τα
+προϊόντα αυτά είναι προτιμησιακής καταγωγής …115.
+
 108
 
 109
@@ -11408,44 +12682,6 @@ of …111 preferential origin.
 110
 
 111
-
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
-
-151
-
-0.632.401.3
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Versione francese
-L’exportateur des produits couverts par le présent document (autorisation douanière
-no …112) déclare que, sauf indication claire du contraire, ces produits ont l’origine
-préférentielle …113.
-Versione italiana
-L’esportatore delle merci contemplate nel presente documento (autorizzazione
-doganale n. …114) dichiara che, salvo indicazione contraria, le merci sono di origine
-preferenziale …115.
-Versione lettone
-Eksportētājs produktiem, kuri ietverti šajā dokumentā (muitas pilnvara Nr. …116),
-deklarē, ka, izņemot tur, kur ir citādi skaidri noteikts, šiem produktiem ir priekšrocību izcelsme no …117.
-Versione lituana
-Šiame dokumente išvardytų prekių eksportuotojas (muitinės liudijimo Nr …118)
-deklaruoja, kad, jeigu kitaip nenurodyta, tai yra …119 preferencinės kilmės prekės.
 
 112
 
@@ -11455,6 +12691,49 @@ deklaruoja, kad, jeigu kitaip nenurodyta, tai yra …119 preferencinės kilmės 
 
 115
 
+148
+
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+
+Prot. n. 3
+
+0.632.401.3
+
+Versione inglese
+The exporter of the products covered by this document (customs authorization No
+…116) declares that, except where otherwise clearly indicated, these products are of
+…117 preferential origin.
+Versione francese
+L’exportateur des produits couverts par le présent document (autorisation douanière
+n° …118) déclare que, sauf indication claire du contraire, ces produits ont l’origine
+préférentielle …119.
+Versione italiana
+L’esportatore delle merci contemplate nel presente documento (autorizzazione
+doganale n. …120) dichiara che, salvo indicazione contraria, le merci sono di origine
+preferenziale …121.
+Versione lettone
+Eksportētājs produktiem, kuri ietverti šajā dokumentā (muitas pilnvara Nr. …122),
+deklarē, ka, iznemot tur, kur ir citādi skaidri noteikts, šiem produktiem ir priekšrocību izcelsme no …123.
+
 116
 
 117
@@ -11462,42 +12741,6 @@ deklaruoja, kad, jeigu kitaip nenurodyta, tai yra …119 preferencinės kilmės 
 118
 
 119
-
-152
-
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
-
-Prot. n. 3
-
-0.632.401.3
-
-Versione ungherese
-A jelen okmányban szereplő áruk exportőre (vámfelhatalmazási szám: …120) kijelentem, hogy eltérő jelzés hianyában az áruk kedvezményes …121 származásúak.
-Versione maltese
-L-esportatur tal-prodotti koperti b’dan id-dokument (awtorizzazzjoni tad-dwana
-nru. …122) jiddikjara li, ħlief fejn indikat b’mod ċar li mhux hekk, dawn il-prodotti
-huma ta’ oriġini preferenzjali …123.
-Versione neerlandese
-De exporteur van de goederen waarop dit document van toepassing is (douanevergunning nr. …124), verklaart dat, behoudens uitdrukkelijke andersluidende vermelding, deze goederen van preferentiële … oorsprong zijn125.
-Versione polacca
-Eksporter produktów objętych tym dokumentem (upoważnienie władz celnych
-nr …126) deklaruje, że, z wyjątkiem, gdzie jest to wyraźnie określone, produkty te
-mają …127 preferencyjne pochodzenie.
 
 120
 
@@ -11507,6 +12750,45 @@ mają …127 preferencyjne pochodzenie.
 
 123
 
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+
+149
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Versione lituana
+Šiame dokumente išvardintų prekių eksportuotojas (muitinès liudijimo Nr …124)
+deklaruoja, kad, jeigu kitaip nenurodyta, tai yra …125 preferencinès kilmés prekés.
+Versione ungherese
+A jelen okmányban szereplő áruk exportőre (vámfelhatalmazási szám: …126) kijelentem, hogy eltérő jelzés hianyában az áruk kedvezményes …127 származásúak.
+Versione maltese
+L-esportatur tal-prodotti koperti b’dan id-dokument (awtorizzazzjoni tad-dwana nru.
+…128) jiddikjara li, ħlief fejn indikat b’mod ċar li mhux hekk, dawn il-prodotti huma
+ta’ oriġini preferenzjali …129.
+Versione olandese
+De exporteur van de goederen waarop dit document van toepassing is (douanevergunning nr. …130), verklaart dat, behoudens uitdrukkelijke andersluidende vermelding, deze goederen van preferentiële … oorsprong zijn131.
+
 124
 
 125
@@ -11514,45 +12796,6 @@ mają …127 preferencyjne pochodzenie.
 126
 
 127
-
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
-
-153
-
-0.632.401.3
-
-Ordinamento tariffale secondo gli accordi con la CEE e la CECA
-
-Versione portoghese
-O exportador dos produtos cobertos pelo presente documento (autorização aduaneira
-no. …128) declara que, salvo expressamente indicado em contrário, estes produtos
-são de origem preferencial …129.
-Versione slovena
-Izvoznik blaga, zajetega s tem dokumentom (pooblastilo carinskih organov št …130)
-izjavlja, da, razen če ni drugače jasno navedeno, ima to blago preferencialno …131
-poreklo.
-Versione slovacca
-Vývozca výrobkov uvedených v tomto dokumente (číslo povolenia …132) vyhlasuje,
-že okrem zreteľne označených, majú tieto výrobky preferenčný pôvod v …133.
-Versione finnica
-Tässä asiakirjassa mainittujen tuotteiden viejä (tullin lupa n:o …134) ilmoittaa, että
-nämä tuotteet ovat, ellei toisin ole selvästi merkitty, etuuskohteluun oikeutettuja
-…135 alkuperätuotteita.
 
 128
 
@@ -11562,6 +12805,49 @@ nämä tuotteet ovat, ellei toisin ole selvästi merkitty, etuuskohteluun oikeut
 
 131
 
+150
+
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+
+Prot. n. 3
+
+0.632.401.3
+
+Versione polacca
+Eksporter produktów objętych tym dokumentem (upoważnienie władz celnych nr
+…132) deklaruje, że z wyjątkiem gdzie jest to wyraźnie określone, produkty te mają
+…133 preferencyjne pochodzenie.
+Versione portoghese
+O abaixo-assinado, exportador dos produtos abrangidos pelo presente documento
+(autorização aduaneira n°. …134), declara que, salvo indicação expressa em contrário, estes produtos são de origem preferencial …135.
+Versione rumena
+Exportatorul produselor ce fac obiectul acestui document (autorizaţia vamală nr.
+…136) declară că, exceptând cazul în care în mod expres este indicat altfel, aceste
+produse sunt de origine preferenţială …137.
+Versione slovena
+Izvoznik blaga, zajetega s tem dokumentom (pooblastilo carinskih organov št …138)
+izjavlja, da, razen če ni drugače jasno navedeno, ima to blago preferencialno …139
+poreklo.
+
 132
 
 133
@@ -11570,143 +12856,119 @@ nämä tuotteet ovat, ellei toisin ole selvästi merkitty, etuuskohteluun oikeut
 
 135
 
-154
-
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
-
-Prot. n. 3
-
-0.632.401.3
-
-Versione svedese
-Exportören av de varor som omfattas av detta dokument (tullmyndighetens tillstånd
-nr. …136) försäkrar att dessa varor, om inte annat tydligt markerats, har förmånsberättigande …137 ursprung.
-138
-
-(Luogo e data)
-139
-
-(Firma dell’esportatore; il cognome della persona che firma la dichiarazione deve essere scritto
-in modo leggibile)
-
 136
 
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-137 Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
-138 Queste indicazioni possono essere omesse se contenute nel documento stesso.
-139 Nei casi in cui l’esportatore non è tenuto a firmare, la dispensa dall’obbligo della firma
-implica anche la dispensa dall’obbligo di indicare il nome del firmatario.
+137
 
-155
+138
+
+139
+
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+
+151
 
 0.632.401.3
 
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
-Allegato IVb
+Versione slovacca
+Vývozca výrobkov uvedených v tomto dokumente (číslo povolenia …140) vyhlasuje,
+že okrem zreteľne označených, majú tieto výrobky preferenčný pôvod v …141.
+Versione finlandese
+Tässä asiakirjassa mainittujen tuotteiden viejä (tullin lupa n:o …142) ilmoittaa, että
+nämä tuotteet ovat, ellei toisin ole selvästi merkitty, etuuskohteluun oikeutettuja …
+alkuperätuotteita143.
+Versione svedese
+Exportören av de varor som omfattas av detta dokument (tullmyndighetens tillstånd
+nr. …144) försäkrar att dessa varor, om inte annat tydligt markerats, har förmånsberättigande … ursprung145.
+146
 
-Testo della dichiarazione su fattura EUR-MED
-La dichiarazione su fattura, il cui testo figura qui di seguito, deve essere redatta
-conformemente alle note a piè di pagina. Queste, tuttavia, non devono essere riprodotte.
-Versione spagnola
-El exportador de los productos incluidos en el presente documento (autorización
-aduanera no …140) declara que, salvo indicación en sentido contrario, estos productos gozan de un origen preferencial …141.
-–
+(Luogo e data)
+147
 
-cumulation applied with … (nome del paese/dei paesi)
-
-–
-
-no cumulation applied142
-
-Versione ceca
-Vývozce výrobků uvedených v tomto dokumentu (číslo povolení …143) prohlašuje,
-že kromě zřetelně označených, mají tyto výrobky preferenční původ v …144.
-–
-
-cumulation applied with … (nome del paese/dei paesi)
-
-–
-
-no cumulation applied145
+(Firma dell’esportatore, il cognome della persona che firma la dichiarazione deve essere scritto
+in modo leggibile)
 
 140
 
 141
 
 142
+
 143
 
 144
 
 145
 
-156
+146
+147
 
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
-Completare e cancellare all’occorrenza.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
-Completare e cancellare all’occorrenza.
+152
 
-Prot. n. 3
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+Queste indicazioni possono essere omesse se contenute nel documento stesso.
+Nei casi in cui l’esportatore non è tenuto a firmare, la dispensa dall’obbligo della firma
+implica anche la dispensa dall’obbligo di indicare il nome del firmatario.
 
 0.632.401.3
 
-Versione danese
-Eksportøren af varer, der er omfattet af nærværende dokument, (toldmyndighedernes
-tilladelse nr. …146), erklærer, at varerne, medmindre andet tydeligt er angivet, har
-præferenceoprindelse i …147.
+Prot. n. 3
+
+Appendice IVb148
+
+Testo della dichiarazione su fattura EUR-MED
+La dichiarazione su fattura, il cui testo figura qui di seguito, deve essere redatta
+conformemente alle note a piè di pagina. Le note, tuttavia, non devono essere riprodotte.
+Versione bulgara
+Износителят на продуктите, обхванати от този документ (митническо
+разрешение № …149) декларира, че освен кьдето е отбелязано друго, тези
+продукти са с … преференциален произход150.
 –
 
-cumulation applied with … (nome del paese/dei paesi)
-
-–
-
-no cumulation applied148
-
-Versione tedesca
-Der Ausführer (Ermächtigter Ausführer; Bewilligungs-Nr. …149) der Waren, auf die
-sich dieses Handelspapier bezieht, erklärt, dass diese Waren, soweit nicht anderes
-angegeben, präferenzbegünstigte …150 Ursprungswaren sind.
-–
-
-cumulation applied with … (nome del paese/dei paesi)
+cumulation applied with …… (name of the country/countries)
 
 –
 
 no cumulation applied151
 
-Versione estone
-Käesoleva dokumendiga hõlmatud toodete eksportija (tolliameti kinnitus nr …152)
-deklareerib, et need tooted on …153 sooduspäritoluga, välja arvatud juhul, kui on
-selgelt näidatud teisiti.
-
-146
-
-147
+Versione spagnola
+El exportador de los productos incluidos en el presente documento (autorización
+aduanera n° …152) declara que, salvo indicación en sentido contrario, estos productos gozan de un origen preferencial …153.
 
 148
 149
@@ -11722,65 +12984,63 @@ selgelt näidatud teisiti.
 
 –
 
-cumulation applied with … (nome del paese/dei paesi)
+cumulation applied with …… (name of the country/countries)
 
 –
 
 no cumulation applied154
 
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
+Introdotta dall'art. 1 n. 3 della Dec. n. 2/2009 del Comitato misto Svizzera – CE del
+13 lug. 2009, in vigore dal 13 lug. 2009 e applicato dal 1° gen. 2007 (RS 0.632.401.33).
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
 Completare e cancellare all’occorrenza.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
-Completare e cancellare all’occorrenza.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
 Completare e cancellare all’occorrenza.
 
-157
+153
 
 0.632.401.3
 
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
-Versione greca
-Ο εξαγωγέας των προϊόντων που καλύπτονται από το παρόν έγγραφο [άδεια
-τελωνείου υπ’αριθ. …155] δηλώνει ότι, εκτός εάν δηλώνεται σαφώς άλλως, τα
-προϊόντα αυτά είναι προτιμησιακής καταγωγής …156.
+Versione ceca
+Vývozce výrobků uvedených v tomto dokumentu (číslo povolení …155) prohlašuje,
+že kromě zřetelně označených, mají tyto výrobky preferenční původ v …156.
 –
 
-cumulation applied with … (nome del paese/dei paesi)
+cumulation applied with …… (name of the country/countries)
 
 –
 
 no cumulation applied157
 
-Versione inglese
-The exporter of the products covered by this document (customs authorisation
-No …158) declares that, except where otherwise clearly indicated, these products are
-of …159 preferential origin.
+Versione danese
+Eksportøren af varer, der er omfattet af nærværende dokument, (toldmyndighedernes
+tilladelse nr. …158), erklærer, at varerne, medmindre andet tydeligt er angivet, har
+præferenceoprindelse i …159.
 –
 
-cumulation applied with … (nome del paese/dei paesi)
+cumulation applied with …… (name of the country/countries)
 
 –
 
 no cumulation applied160
 
-Versione francese
-L’exportateur des produits couverts par le présent document (autorisation douanière
-no …161) déclare que, sauf indication claire du contraire, ces produits ont l’origine
-préférentielle …162.
+Versione tedesca
+Der Ausführer (Ermächtigter Ausführer; Bewilligungs-Nr. …161) der Waren, auf die
+sich dieses Handelspapier bezieht, erklärt, dass diese Waren, soweit nicht anderes
+angegeben, präferenzbegünstigte …162 Ursprungswaren sind.
 –
 
-cumulation applied with … (nome del paese/dei paesi)
+cumulation applied with …… (name of the country/countries)
 
 –
 
@@ -11802,54 +13062,59 @@ no cumulation applied163
 
 163
 
-158
+154
 
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
 Completare e cancellare all’occorrenza.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
 Completare e cancellare all’occorrenza.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
 Completare e cancellare all’occorrenza.
 
 Prot. n. 3
 
 0.632.401.3
 
-Versione italiana
-L’esportatore delle merci contemplate nel presente documento (autorizzazione
-doganale n. …164) dichiara che, salvo indicazione contraria, le merci sono di origine
-preferenziale …165.
+Versione estone
+Käesoleva dokumendiga hõlmatud toodete eksportija (tolliameti kinnitus nr. …164)
+deklareerib, et need tooted on …165 sooduspäritoluga, välja arvatud juhul kui on
+selgelt näidatud teisiti.
 –
 
-cumulation applied with … (nome del paese/dei paesi)
+cumulation applied with ……..(name of the country/countries)
 
 –
 
 no cumulation applied166
 
-Versione lettone
-Eksportētājs produktiem, kuri ietverti šajā dokumentā (muitas pilnvara Nr. …167),
-deklarē, ka, izņemot tur, kur ir citādi skaidri noteikts, šiem produktiem ir priekšrocību izcelsme no …168.
+Versione greca
+Ο εξαγωγέας των προϊόντων που καλύπτονται από το παρόν έγγραφο (άδεια
+τελωνείου υπ΄αριθ. …167) δηλώνει ότι, εκτός εάν δηλώνεται σαφώς άλλως, τα
+προϊόντα αυτά είναι προτιμησιακής καταγωγής …168.
 –
 
-cumulation applied with … (nome del paese/dei paesi)
+cumulation applied with …… (name of the country/countries)
 
 –
 
 no cumulation applied169
 
-Versione lituana
-Šiame dokumente išvardytų prekių eksportuotojas (muitinės liudijimo Nr …170)
-deklaruoja, kad, jeigu kitaip nenurodyta, tai yra …171 preferencinės kilmės prekės.
+Versione inglese
+The exporter of the products covered by this document (customs authorization No
+…170) declares that, except where otherwise clearly indicated, these products are of
+…171 preferential origin.
 
 164
 
@@ -11869,61 +13134,67 @@ deklaruoja, kad, jeigu kitaip nenurodyta, tai yra …171 preferencinės kilmės 
 
 –
 
-cumulation applied with …….. (nome del paese/dei paesi)
+cumulation applied with …… (name of the country/countries)
 
 –
 
 no cumulation applied172
 
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
 Completare e cancellare all’occorrenza.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
 Completare e cancellare all’occorrenza.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
 Completare e cancellare all’occorrenza.
 
-159
+155
 
 0.632.401.3
 
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
-Versione ungherese
-A jelen okmányban szereplő áruk exportőre (vámfelhatalmazási szám: …173) kijelentem, hogy eltérő jelzés hianyában az áruk kedvezményes …174 származásúak.
+Versione francese
+L’exportateur des produits couverts par le présent document (autorisation douanière
+n° …173) déclare que, sauf indication claire du contraire, ces produits ont l’origine
+préférentielle …174.
 –
 
-cumulation applied with … (nome del paese/dei paesi)
+cumulation applied with …… (name of the country/countries)
 
 –
 
 no cumulation applied175
 
-Versione maltese
-L-esportatur tal-prodotti koperti b’dan id-dokument (awtorizzazzjoni tad-dwana
-nru. …176) jiddikjara li, ħlief fejn indikat b’mod ċar li mhux hekk, dawn il-prodotti
-huma ta’ oriġini preferenzjali …177.
+Versione italiana
+L’esportatore delle merci contemplate nel presente documento (autorizzazione
+doganale n. …176) dichiara che, salvo indicazione contraria, le merci sono di origine
+preferenziale …177.
 –
 
-cumulation applied with … (nome del paese/dei paesi)
+cumulation applied with …… (name of the country/countries)
 
 –
 
 no cumulation applied178
 
-Versione neerlandese
-De exporteur van de goederen waarop dit document van toepassing is (douanevergunning nr. …179), verklaart dat, behoudens uitdrukkelijke andersluidende vermelding, deze goederen van preferentiële … oorsprong zijn180.
+Versione lettone
+Eksportētājs produktiem, kuri ietverti šajā dokumentā (muitas pilnvara Nr. …179),
+deklarē, ka, iznemot tur, kur ir citādi skaidri noteikts, šiem produktiem ir priekšrocību izcelsme no …180.
 –
 
-cumulation applied with … (nome del paese/dei paesi)
+cumulation applied with …… (name of the country/countries)
 
 –
 
@@ -11945,56 +13216,56 @@ no cumulation applied181
 
 181
 
-160
+156
 
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
 Completare e cancellare all’occorrenza.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
 Completare e cancellare all’occorrenza.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
 Completare e cancellare all’occorrenza.
 
 Prot. n. 3
 
 0.632.401.3
 
-Versione polacca
-Eksporter produktów objętych tym dokumentem (upoważnienie władz celnych nr
-…182) deklaruje, że, z wyjątkiem, gdzie jest to wyraźnie określone, produkty te mają
-…183 preferencyjne pochodzenie.
+Versione lituana
+Šiame dokumente išvardintų prekių eksportuotojas (muitinès liudijimo Nr …182)
+deklaruoja, kad, jeigu kitaip nenurodyta, tai yra …183 preferencinès kilmés prekés.
 –
 
-cumulation applied with … (nome del paese/dei paesi)
+cumulation applied with …… (name of the country/countries)
 
 –
 
 no cumulation applied184
 
-Versione portoghese
-O exportador dos produtos cobertos pelo presente documento (autorização aduaneira
-no. …185) declara que, salvo expressamente indicado em contrário, estes produtos
-são de origem preferencial …186.
+Versione ungherese
+A jelen okmányban szereplő áruk exportőre (vámfelhatalmazási szám: …185) kijelentem, hogy eltérő jelzés hianyában az áruk kedvezményes …186 származásúak.
 –
 
-cumulation applied with … (nome del paese/dei paesi)
+cumulation applied with …… (name of the country/countries)
 
 –
 
 no cumulation applied187
 
-Versione slovena
-Izvoznik blaga, zajetega s tem dokumentom (pooblastilo carinskih organov št …188)
-izjavlja, da, razen če ni drugače jasno navedeno, ima to blago preferencialno …189
-poreklo.
+Versione maltese
+L-esportatur tal-prodotti koperti b’dan id-dokument (awtorizzazzjoni tad-dwana nru.
+…188) jiddikjara li, ħlief fejn indikat b’mod ċar li mhux hekk, dawn il-prodotti huma
+ta’ oriġini preferenzjali …189.
 
 182
 
@@ -12014,56 +13285,70 @@ poreklo.
 
 –
 
-cumulation applied with … (nome del paese/dei paesi)
+cumulation applied with …… (name of the country/countries)
 
 –
 
 no cumulation applied190
 
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
 Completare e cancellare all’occorrenza.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
 Completare e cancellare all’occorrenza.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
 Completare e cancellare all’occorrenza.
 
-161
+157
 
 0.632.401.3
 
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
-Versione slovacca
-Vývozca výrobkov uvedených v tomto dokumente (číslo povolenia …191) vyhlasuje,
-že okrem zreteľne označených, majú tieto výrobky preferenčný pôvod v …192.
+Versione olandese
+De exporteur van de goederen waarop dit document van toepassing is (douanevergunning nr. …191), verklaart dat, behoudens uitdrukkelijke andersluidende vermelding, deze goederen van preferentiële … oorsprong zijn192.
 –
 
-cumulation applied with … (nome del paese/dei paesi)
+cumulation applied with …… (name of the country/countries)
 
 –
 
 no cumulation applied193
 
-Versione finnica
-Tässä asiakirjassa mainittujen tuotteiden viejä (tullin lupa n:o …194) ilmoittaa, että
-nämä tuotteet ovat, ellei toisin ole selvästi merkitty, etuuskohteluun oikeutettuja
-…195 alkuperätuotteita.
+Versione polacca
+Eksporter produktów objętych tym dokumentem (upoważnienie władz celnych nr
+…194) deklaruje, że z wyjątkiem gdzie jest to wyraźnie określone, produkty te mają
+…195 preferencyjne pochodzenie.
 –
 
-cumulation applied with … (nome del paese/dei paesi)
+cumulation applied with …… (name of the country/countries)
 
 –
 
 no cumulation applied196
+
+Versione portoghese
+O abaixo assinado, exportador dos produtos cobertos pelo presente documento
+(autorização aduaneira n°. …197), declara que, salvo expressamente indicado em
+contrário, estes produtos são de origem preferencial …198.
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied199
 
 191
 
@@ -12075,18 +13360,140 @@ no cumulation applied196
 195
 
 196
+197
 
-162
+198
 
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
+199
+
+158
+
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
 Completare e cancellare all’occorrenza.
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si
+riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è
+tenuto a indicarlo chiaramente mediante la sigla «CM».
+Completare e cancellare all’occorrenza.
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+Completare e cancellare all’occorrenza.
+
+Prot. n. 3
+
+0.632.401.3
+
+Versione rumena
+Exportatorul produselor ce fac obiectul acestui document (autorizaţia vamală nr.
+…200) declară că, exceptând cazul în care în mod expres este indicat altfel, aceste
+produse sunt de origine preferenţială …201.
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied202
+
+Versione slovena
+Izvoznik blaga, zajetega s tem dokumentom (pooblastilo carinskih organov št …203)
+izjavlja, da, razen če ni drugače jasno navedeno, ima to blago preferencialno …204
+poreklo.
+
+200
+
+201
+
+202
+203
+
+204
+
+205
+
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied205
+
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+Completare e cancellare all’occorrenza.
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+Completare e cancellare all’occorrenza.
+
+159
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Versione slovacca
+Vývozca výrobkov uvedených v tomto dokumente (číslo povolenia …206) vyhlasuje,
+že okrem zreteľne označených, majú tieto výrobky preferenčný pôvod v …207.
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied208
+
+Versione finlandese
+Tässä asiakirjassa mainittujen tuotteiden viejä (tullin lupa n:o …209) ilmoittaa, että
+nämä tuotteet ovat, ellei toisin ole selvästi merkitty, etuuskohteluun oikeutettuja …
+alkuperätuotteita210.
+–
+
+cumulation applied with …… (name of the country/countries)
+
+–
+
+no cumulation applied211
+
+206
+
+207
+
+208
+209
+
+210
+
+211
+
+160
+
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
+Completare e cancellare all’occorrenza.
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
 Completare e cancellare all’occorrenza.
 
 Prot. n. 3
@@ -12095,68 +13502,459 @@ Prot. n. 3
 
 Versione svedese
 Exportören av de varor som omfattas av detta dokument (tullmyndighetens tillstånd
-nr. …197) försäkrar att dessa varor, om inte annat tydligt markerats, har förmånsberättigande …198 ursprung.
+nr. …212) försäkrar att dessa varor, om inte annat tydligt markerats, har förmånsberättigande … ursprung.213
 –
 
-cumulation applied with … (nome del paese/dei paesi)
+cumulation applied with …… (name of the country/countries)
 
 –
 
-no cumulation applied199
+no cumulation applied214
+215
 
-...................................................................................................................................200
 (Luogo e data)
+216
 
-...................................................................................................................................201
-(Firma dell’esportatore; il cognome della persona che firma la dichiarazione deve essere scritto
+(Firma dell’esportatore, il cognome della persona che firma la dichiarazione deve essere scritto
 in modo leggibile)
 
-197
+212
 
-198
+213
 
-199
-200
-201
+214
+215
+216
 
-Se la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi possono essere omesse o lo spazio lasciato in bianco.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto
-a indicarlo chiaramente mediante la sigla CM.
+Quando la dichiarazione su fattura è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione su fattura non è compilata da un esportatore autorizzato, le parole tra parentesi
+possono essere omesse o lo spazio lasciato in bianco.
+Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione su fattura si riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a
+indicarlo chiaramente mediante la sigla «CM».
 Completare e cancellare all’occorrenza.
 Queste indicazioni possono essere omesse se contenute nel documento stesso.
 Nei casi in cui l’esportatore non è tenuto a firmare, la dispensa dall’obbligo della firma
 implica anche la dispensa dall’obbligo di indicare il nome del firmatario.
 
-163
+161
 
 0.632.401.3
 
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Appendice V
+
+Elenco dei prodotti originari dalla Turchia ai quali non sono
+applicabili le disposizioni degli articoli 3 e 4, per i capitoli e
+posizioni del Sistema armonizzato (SA)
+Capitolo 1
+Capitolo 2
+Capitolo 3
+0401–0402
+ex 0403
+
+– Latticello, latte e crema coagulati, yogurt, chefir e altri tipi di
+latte e creme fermentati o acidificati, anche concentrati, non
+aromatizzati, né addizionati di frutta o cacao, senza aggiunta di
+zuccheri o di altri dolcificanti
+
+0404–0410
+0504
+0511
+Capitolo 6
+0701–0709
+ex 0710
+
+Ortaggi o legumi, non cotti o cotti in acqua o al vapore, congelati,
+ad eccezione del granturco dolce di cui al codice 0704 40
+
+ex 0711
+
+– Ortaggi o legumi temporaneamente conservati (per esempio
+mediante anidride solforosa o in acqua salata, solforata o addizionata di altre sostanze atte ad assicurarne temporaneamente
+la conservazione), ma non atti per l’alimentazione nello stato
+in cui sono presentati, ad eccezione del granturco dolce di cui
+al codice 07119030
+
+0712–0714
+Capitolo 8
+ex Capitolo 9
+
+– Caffé, tè e spezie, ad eccezione del mate di cui al codice 0903
+
+Capitolo 10
+Capitolo 11
+Capitolo 12
+ex 1302
+
+– Sostanze pectiche, pectinati e pectati
+
+1501–1514
+ex 1515
+
+162
+
+– Altri grassi ed oli vegetali (ad eccezione dell’olio di jojoba e
+delle sue frazioni) e loro frazioni, fissi, anche raffinati, ma non
+modificati chimicamente
+
+Prot. n. 3
+
+0.632.401.3
+
+ex 1516
+
+– Grassi e oli animali o vegetali e loro frazioni, parzialmente o
+totalmente idrogenati, interesterificati, riesterificati o elaidinizzati, anche raffinati, ma non altrimenti preparati, ad eccezione
+degli oli di ricino idrogenati, detti «opalwax»
+
+ex 1517 e
+
+Margarina; «simili-saindoux» e altri grassi alimentari preparati
+
+ex 1518
+ex 1522
+
+– Residui provenienti dal trattamento delle sostanze grasse o
+delle cere animali o vegetali, ad eccezione dei «dégras»
+
+Capitolo 16
+1701
+ex 1702
+
+– Altri zuccheri, compresi il lattosio, il maltosio, il glucosio e il
+fruttosio (levulosio) chimicamente puri, allo stato solido; sciroppi di zuccheri senza aggiunta di aromatizzanti o di coloranti; succedanei del miele, anche mescolati con miele naturale;
+zuccheri e melassi caramellati, ad eccezione delle voci 1702 11
+00, 1702 30 51, 1702 30 59, 1702 50 00 e 1702 90 10
+
+1703
+1801 e 1802
+ex 1902
+
+– Paste alimentari farcite contenenti, in peso, più di 20 % di
+pesce, di crostacei, di molluschi e di altri invertebrati acquatici,
+di salsicce, di salami e simili, di carni e di frattaglie di ogni
+specie, compresi i grassi, qualunque sia la loro natura o la loro
+origine
+
+ex 2001
+
+– Cetrioli e cetriolini, cipolle, «Chutney» di manghi, frutti del
+genere Capsicum diversi dai peperoni, funghi e olive, preparati
+o conservati in aceto o in acido acetico
+
+2002 e 2003
+ex 2004
+
+– Altri ortaggi e legumi preparati o conservati ma non in aceto o
+in acido acetico, congelati, diversi dai prodotti della voce 2006,
+ad eccezione delle patate sotto forma di farina, semolino o
+fiocchi e del granturco dolce
+
+ex 2005
+
+– Altri ortaggi e legumi preparati o conservati ma non in aceto o
+in acido acetico, non congelati, diversi dai prodotti della voce
+2006, ad eccezione delle patate sotto forma di farina, semolino
+o fiocchi e del granturco dolce
+
+2006 e 2007
+
+163
+
+0.632.401.3
+
+ex 2008
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+– Frutta ed altre parti commestibili di piante, altrimenti preparate
+o conservate, con o senza aggiunta di zuccheri o di altri dolcificanti o di alcole, non nominate né comprese altrove, ad eccezione del burro di arachidi, dei cuori di palma, del granturco,
+degli ignami, delle patate dolci e delle parti commestibili di
+piante aventi tenore, in peso, di amido o di fecola uguale o superiore a 5 %, delle foglie di vite, dei germogli di luppolo e di
+altre parti commestibili simili di piante
+
+2009
+ex 2106
+
+– Sciroppi di zucchero, aromatizzati o colorati
+
+2204
+2206
+ex 2207
+
+– Alcole etilico non denaturato con titolo alcolometrico volumico uguale o superiore a 80 % vol, ottenuto a partire da prodotti
+agricoli che figurano nel presente elenco; alcole etilico denaturato di qualsiasi titolo ottenuto a partire da prodotti agricoli che
+figurano nel presente elenco
+
+ex 2208
+
+– Alcole etilico non denaturato con un titolo alcolometrico
+volumico inferiore a 80 % vol, ottenuto a partire da prodotti
+agricoli che figurano nel presente elenco
+
+2209
+Capitolo 23
+2401
+4501
+5301 e 5302
 
 Dichiarazione comune
 relativa al Principato di Andorra
 1.
 
 La Svizzera accetta come prodotti originari della Comunità entro i limiti del
-presente accordo i prodotti originari del Principato di Andorra contemplati ai
-capitoli da 25 a 97 del sistema armonizzato.
+presente Accordo i prodotti originari del Principato di Andorra contemplati
+ai capitoli 25–97 del sistema armonizzato.
 
 2.
 
-Il protocollo n. 3 si applica, mutatis mutandis, ai fini della definizione del
-carattere originario dei prodotti summenzionati.
+Il Protocollo 3 si applica, mutatis mutandis, ai fini della definizione del carattere originario dei prodotti summenzionati.
+
+164
+
+Prot. n. 3
+
+0.632.401.3
 
 Dichiarazione comune
 relativa alla Repubblica di San Marino
 1.
 
 La Svizzera accetta come prodotti originari della Comunità entro i limiti del
-presente accordo i prodotti originari della Repubblica di San Marino.
+presente Accordo i prodotti originari della Repubblica di San Marino.
 
 2.
 
-Il protocollo n. 3 si applica, mutatis mutandis, ai fini della definizione del
-carattere originario dei prodotti summenzionati.
+Il Protocollo 3 si applica, mutatis mutandis, ai fini della definizione del carattere originario dei prodotti summenzionati.
 
-164
+Dichiarazione comune
+riguardante il riesame dei cambiamenti delle norme di origine a seguito
+di modifiche del sistema armonizzato
+Qualora, a seguito delle modifiche della nomenclatura, i cambiamenti apportati alle
+norme d’origine con decisione 1/2004 modifichino nella sostanza una norma in
+vigore prima di detta decisione, e la conseguente situazione risulti nuocere agli
+interessi dei settori interessati, e qualora una Parte contraente lo richieda entro e non
+oltre il 31 dicembre 2004, il Comitato misto esamina con urgenza la necessità di
+restaurare la sostanza della norma in questione precedente alla decisione 1/2004.
+In ogni caso, il comitato misto decide di restaurare o meno la sostanza della norma
+in questione entro tre mesi dalla presentazione della domanda da una delle Parti
+dell’accordo.
+Qualora la sostanza della norma in questione venga restaurata, le Parti dell’accordo
+adottano anche il quadro giuridico necessario per garantire il rimborso dei dazi
+doganali eventualmente pagati sui prodotti in questione importati dopo il 1° gennaio
+2002.
+
+165
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Indice
+Titolo I: Disposizioni di carattere generale
+Art. 1
+
+Definizioni
+
+Titolo II: Definizione della nozione di «prodotti originari»
+Art. 2
+
+Requisiti di carattere generale
+
+Art. 3
+
+Cumulo nella Comunità
+
+Art. 4
+
+Cumulo in Svizzera
+
+Art. 5
+
+Prodotti interamente ottenuti
+
+Art. 6
+
+Prodotti sufficientemente lavorati o trasformati
+
+Art. 7
+
+Lavorazioni o trasformazioni insufficienti
+
+Art. 8
+
+Unità da prendere in considerazione
+
+Art. 9
+
+Accessori, pezzi di ricambio e utensili
+
+Art. 10
+
+Assortimenti
+
+Art. 11
+
+Elementi neutri
+
+Titolo III: Requisiti territoriali
+Art. 12
+
+Principio della territorialità
+
+Art. 13
+
+Trasporto diretto
+
+Art. 14
+
+Esposizioni
+
+Titolo IV: Restituzione o esenzione
+Art. 15
+
+Divieto di restituzione dei dazi doganali o di esenzione da tali dazi
+
+Titolo V: Prova dell’origine
+Art. 16
+
+Requisiti di carattere generale
+
+Art. 17
+
+Procedura di rilascio dei certificati di circolazione EUR.1
+
+Art. 18
+
+Rilascio a posteriori del certificato di circolazione EUR.1
+
+Art. 19
+
+Rilascio di duplicati del certificato di circolazione EUR.1
+
+Art. 20
+
+Rilascio dei certificati di circolazione EUR.1 sulla base di una prova
+dell’origine rilasciata o compilata in precedenza
+
+166
+
+0.632.401.3
+
+Prot. n. 3
+
+Art. 20bis
+
+Contabilità separata
+
+Art. 21
+
+Condizioni per la compilazione di una dichiarazione su fattura
+
+Art. 22
+
+Esportatore autorizzato
+
+Art. 23
+
+Validità della prova dell’origine
+
+Art. 24
+
+Presentazione della prova dell’origine
+
+Art. 25
+
+Importazioni con spedizioni scaglionate
+
+Art. 26
+
+Esonero dalla prova dell’origine
+
+Art. 27
+
+Documenti giustificativi
+
+Art. 28
+
+Conservazione delle prove dell’origine e dei documenti giustificativi
+
+Art. 29
+
+Discordanze ed errori formali
+
+Art. 30
+
+Importi espressi in euro
+
+Titolo VI: Misure di cooperazione amministrativa
+Art. 31
+
+Assistenza reciproca
+
+Art. 32
+
+Controllo delle prove dell’origine
+
+Art. 33
+
+Composizione delle controversie
+
+Art. 34
+
+Sanzioni
+
+Art. 35
+
+Zone franche
+
+Titolo VII: Ceuta e Melilla
+Art. 36
+
+Applicazione del Protocollo
+
+Art. 37
+
+Condizioni particolari
+
+Titolo VIII: Disposizioni finali
+Art. 38
+
+Modifiche del Protocollo
+
+Elenco degli allegati
+Allegato I:
+
+Note introduttive all’elenco dell’allegato II
+
+Allegato II:
+
+Elenco delle lavorazioni o trasformazioni a cui devono essere sottoposti i materiali non originari affinché il prodotto trasformato possa
+avere il carattere di prodotto originario
+
+167
+
+0.632.401.3
+
+Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Allegato III:
+
+Facsimile del certificato di circolazione EUR.1 e domanda di certificato di circolazione EUR.1
+
+Allegato IVa: Testo della dichiarazione su fattura
+Allegato IVb: Testo della dichiarazione su fattura EUR-MED
+Allegato V:
+
+Elenco dei prodotti originari dalla Turchia a cui non si applicano le
+disposizioni degli articoli 3 e 4, suddivisi per capitoli e voci del
+sistema armonizzato (SA)
+
+Dichiarazioni comuni
+Dichiarazione comune riguardante il Principato di Andorra
+Dichiarazione comune riguardante la Repubblica di San Marino
+Dichiarazione comune riguardante il riesame dei cambiamenti delle norme di origine
+seguito di modifiche del sistema armonizzato
+
+168
