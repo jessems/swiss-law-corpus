@@ -4,8 +4,8 @@ sr: "0.515.091.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/608"
 title: "Protocollo aggiuntivo del 13 ottobre 1995 alla Convenzione sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato. «Protocollo relativo alle armi laser accecanti» (Protocollo IV)"
 lang: "it"
-version: "2007-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/608/20070402/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-608-20070402-it-pdf-a.pdf"
+version: "2009-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/608/20090714/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-608-20090714-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale l’8 dicembre 19972
 Ratificato con strumenti depositati dalla Svizzera il 24 marzo 1998
 Entrato in vigore per la Svizzera il 24 settembre 1998
 
-(Stato 19 settembre 2007)
+(Stato 14 luglio 2009)
 
 Art. 1
 
@@ -51,7 +51,7 @@ RU 2003 4087; FF 1997 IV 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
-Art. 2 cpv. 1 del DF dell’ 8 dic. 1997 (RU 2003 4085)
+Art. 2 cpv. 1 del DF dell’8 dic. 1997 (RU 2003 4085)
 3
 RS 0.515.091
 
@@ -83,16 +83,19 @@ Il presente Protocollo entra in vigore come è previsto nei paragrafi 3 e 4 dell
 
 RS 0.515.091
 
-Divieto o limitazione dell’impiego di talune armi classiche - Prot. aggiuntivo
+Divieto o limitazione dell’impiego di talune armi classiche. Prot. aggiuntivo
 
 0.515.091.1
 
-Campo d’applicazione il 19 settembre 20075
+Campo d'applicazione il 14 luglio 20095
 Stati partecipanti
 
 Ratifica
+Dichiarazione di
+successione (S)
 
 Albania
+Arabia Saudita
 Argentina
 Australia*
 Austria*
@@ -124,14 +127,15 @@ Finlandia
 Francia
 Georgia
 Germania*
+Giamaica
 Giappone
 Grecia*
 Guatemala
+Guinea-Bissau
 Honduras
-India
-Irlanda*
 
 28 agosto
+7 dicembre
 21 ottobre
 22 agosto
 27 luglio
@@ -163,18 +167,19 @@ Irlanda*
 30 giugno
 14 luglio
 27 giugno
+25 settembre
 10 giugno
 5 agosto
 30 agosto
+6 agosto
 30 ottobre
-2 settembre
-27 marzo
 
 5
 
 Entrata in vigore
 
 2002
+2007
 1998
 1997
 1998
@@ -206,14 +211,15 @@ Entrata in vigore
 1998
 2006
 1997
+2008
 1997
 1997
 2002
+2008
 2003
-1999
-1997
 
 28 febbraio
+7 giugno
 21 aprile
 30 luglio
 27 gennaio
@@ -245,14 +251,15 @@ Entrata in vigore
 30 dicembre
 14 gennaio
 30 luglio
+25 marzo
 30 luglio
 30 luglio
 28 febbraio
+6 febbraio
 30 aprile
-2 marzo
-30 luglio
 
 2003
+2008
 1999
 1998
 1999
@@ -284,15 +291,15 @@ Entrata in vigore
 1998
 2007
 1998
+2009
 1998
 1998
 2003
+2009
 2004
-2000
-1998
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 3
 
@@ -303,15 +310,22 @@ Prevenzione della guerra
 Stati partecipanti
 
 Ratifica
+Dichiarazione di
+successione (S)
 
+India
+Irlanda*
+Islanda
 Israele*
 Italia*
+Kazakstan
 Lettonia
 Liberia
 Liechtenstein*
 Lituania
 Lussemburgo
 Macedonia
+Madagascar
 Maldive
 Mali
 Malta
@@ -323,11 +337,13 @@ Mongolia
 Montenegro
 Nauru
 Nicaragua
+Niger
 Norvegia
 Nuova Zelanda
-Paesi Bassia *
+Paesi Bassi* a
 Pakistan
 Panama
+Paraguay
 Perù
 Polonia*
 Portogallo
@@ -342,20 +358,20 @@ Slovacchia
 Slovenia
 Spagna
 Sri Lanka
-Sudafrica*
-Svezia*
-Svizzera*
-Tagikistan
-Tunisia
 
+2 settembre
+27 marzo
+22 agosto
 30 ottobre
 13 gennaio
+8 luglio
 11 marzo
 16 settembre
 19 novembre
 3 giugno
 5 agosto
 19 marzo
+14 marzo
 7 settembre
 24 ottobre
 24 settembre
@@ -367,11 +383,13 @@ Tunisia
 23 ottobre
 12 novembre
 5 dicembre
+18 settembre
 20 aprile
 8 gennaio
 25 marzo
 5 dicembre
 26 marzo
+3 dicembre
 3 luglio
 23 settembre
 12 novembre
@@ -386,24 +404,24 @@ Tunisia
 3 dicembre
 19 gennaio
 24 settembre
-26 giugno
-15 gennaio
-24 marzo
-12 ottobre
-23 marzo
 
 4
 
 Entrata in vigore
 
+1999
+1997
+2008
 2000
 1999
+2009
 1998
 2005
 1997
 1998
 1999
 2007
+2008
 2000
 2001
 2004
@@ -415,11 +433,13 @@ Entrata in vigore
 2006 S
 2001
 2000
+2007
 1998
 1998
 1999
 2000
 1997
+2008
 1997
 2004
 2001
@@ -434,20 +454,20 @@ Entrata in vigore
 2002
 1998
 2004
-1998
-1997
-1998
-1999
-2006
 
+2 marzo
+30 luglio
+22 febbraio
 30 aprile
 13 luglio
+8 gennaio
 11 settembre
 16 marzo
 30 luglio
 3 dicembre
 5 febbraio
 19 settembre
+14 settembre
 7 marzo
 24 aprile
 24 marzo
@@ -459,11 +479,13 @@ Entrata in vigore
 3 giugno
 12 maggio
 5 giugno
+18 marzo
 20 ottobre
 30 luglio
 25 settembre
 5 giugno
 30 luglio
+3 giugno
 30 luglio
 23 marzo
 12 maggio
@@ -478,20 +500,20 @@ Entrata in vigore
 3 giugno
 30 luglio
 24 marzo
-26 dicembre
-30 luglio
-24 settembre
-12 aprile
-23 settembre
 
+2000
+1998
+2009
 2001
 1999
+2010
 1998
 2006
 1998
 1998
 2000
 2007
+2008
 2001
 2002
 2005
@@ -503,11 +525,13 @@ Entrata in vigore
 2006
 2002
 2001
+2008
 1998
 1998
 1999
 2001
 1998
+2009
 1998
 2005
 2002
@@ -522,24 +546,33 @@ Entrata in vigore
 2003
 1998
 2005
-1998
-1998
-1998
-2000
-2006
 
-Divieto o limitazione dell’impiego di talune armi classiche - Prot. aggiuntivo
+Divieto o limitazione dell’impiego di talune armi classiche. Prot. aggiuntivo
 
 Stati partecipanti
 
 Ratifica
+Dichiarazione di
+successione (S)
 
+Stati Uniti*
+Sudafrica*
+Svezia*
+Svizzera*
+Tagikistan
+Tunisia
 Turchia
 Ucraina
 Ungheria
 Uruguay
 Uzbekistan
 
+21 gennaio
+26 giugno
+15 gennaio
+24 marzo
+12 ottobre
+23 marzo
 2 marzo
 28 maggio
 30 gennaio
@@ -554,18 +587,36 @@ a
 
 Entrata in vigore
 
+2009
+1998
+1997
+1998
+1999
+2006
 2005
 2003
 1998
 1998
 1997
 
+21 luglio
+26 dicembre
+30 luglio
+24 settembre
+12 aprile
+23 settembre
 2 settembre
 28 novembre
 30 luglio
 18 marzo
 30 luglio
 
+2009
+1998
+1998
+1998
+2000
+2006
 2005
 2003
 1998
@@ -573,9 +624,10 @@ Entrata in vigore
 1998
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
-nella RU. I testi francese e inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Al Regno in Europa.
 
 Dichiarazione svizzera6
@@ -584,7 +636,7 @@ accecanti devono essere applicate in ogni circostanza.
 
 6
 
-Art. 2 cpv. 1 del DF del 8 dic. 1997 (RU 2003 4085).
+Art. 2 cpv. 1 del DF dell'8 dic. 1997 (RU 2003 4085).
 
 5
 
