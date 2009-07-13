@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l’Etat de Genève"
 lang: "fr"
-version: "2008-07-29"
-source: "https://www.lexfind.ch/tolv/178462/fr"
+version: "2009-07-14"
+source: "https://www.lexfind.ch/tolv/178463/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31707"
 format: "pdf"
 ---
@@ -196,7 +196,11 @@ Les allocations à des tiers décalées dans le temps ne bénéficient pas d’i
 Art. 42(15) Remboursement
 Lorsque l’objectif visé par l’octroi d’une allocation à des tiers est modifié, l’Etat peut demander la rétrocession de tout ou partie de l'allocation versée.
 
-Section 4 L’établissement du budget
+Section 4 L’établissement et la présentation du budget (19)
+Art. 42A(19) Forme du budget
+1 Le budget est établi par prestation et par programme.
+2 Il est présenté et voté au Grand Conseil par programme. Un programme contient au minimum la liste des prestations et des indicateurs de performance permettant de mesurer
+l’efficacité et l’efficience de l’action publique.
 Art. 43 Justification
 1 Le budget est établi conformément aux normes IPSAS ou IFRS. Demeurent réservés la constitution, les lois et les règlements en vigueur. (13)
 2 Toute rubrique inscrite au budget doit être justifiée.
@@ -225,25 +229,25 @@ Art. 48 Crédit budgétaire
 3 Lorsqu’une dépense prévisible n’a pas encore de base légale au moment du vote du budget, les crédits budgétaires correspondants peuvent néanmoins, à titre exceptionnel, figurer
 au budget. Il ne pourra toutefois en être fait usage qu’après l’entrée en vigueur des dispositions légales précitées.
 Art. 49 Crédit supplémentaire
-1 Le Conseil d’Etat n’est pas autorisé à dépasser les crédits prévus au budget administratif.
+1 Le Conseil d’Etat n’est pas autorisé à dépasser les crédits prévus au budget par programme. (19)
 2 La commission des finances du Grand Conseil se prononce sur tout dépassement prévu, avant que des dépenses supplémentaires ne puissent être engagées.
 3 Ces dépassements font l’objet d’un projet de loi qui est soumis au Grand Conseil en fin d’exercice.
 4 Le solde des crédits non dépensés ne peut pas être reporté par le Conseil d’Etat sur d’autres postes du budget.
 5 Aucun dépassement de recette n’autorise un dépassement de dépense, sauf dans les cas où les recettes font l’objet d’une affectation légale.
 6 Les dispositions des alinéas 1 à 5 ne sont pas applicables :
 a) aux lois votées pour les investissements;
-b) aux dépenses générales, pour autant que la nature à deux positions 31 ne présente pas de dépassement au niveau d'un centre de responsabilité;
+b) aux dépenses générales, pour autant que la nature à deux positions 31 ne présente pas de dépassement au niveau d’un programme; (19)
 c) aux amortissements;
 d) aux dépréciations d'actifs;
 e) aux dotations à provisions;
 f) aux éléments d’ajustements. (16)
 7 Les dépassements de crédits concernant les lettres c à f de l’alinéa 6 sont présentés et régularisés par le Grand Conseil dans le cadre de la loi de bouclement des comptes. (16)
+
 8 Les tranches annuelles d’investissement votées par le Grand Conseil doivent être respectées. La commission des finances est informée des dépassements prévus, avant que de
 nouvelles dépenses ne puissent être engagées.(16)
 Art. 50 Crédit cadre
 1 Un crédit cadre est une dotation budgétaire générale pour un ou plusieurs exercices, en vue de fournir une ou plusieurs prestations publiques, dans le cadre d’un acte d’engagement
 pluriannuel.
-
 2 Un crédit cadre peut varier selon l’évolution de la production des quatre impôts de base :
 a) impôt sur le revenu de la personne physique;
 b) impôt sur la fortune de la personne physique;
@@ -324,13 +328,13 @@ e) la classification fonctionnelle;
 f) le mouvement des fonds spéciaux;
 g) les comptes des établissements et fondations de droit public.
 Art. 59 Clôture
+
 Lors du bouclement des comptes, il convient de présenter les soldes suivants :
 a) compte de fonctionnement : excédent de revenus ou de charges;
 b) compte d’investissement :
 1° accroissement ou diminution de l’investissement net,
 2° besoin ou excédent de financement,
 3° variation de la fortune nette ou du découvert.
-
 Art. 60(18) Délai
 1 Les comptes, accompagnés du rapport de gestion, sont présentés par les départements au Conseil d'Etat au plus tard à la fin du mois de février de l'année suivante.
 2 Le Conseil d'Etat transmet ces documents au Grand Conseil au plus tard le 31 mars.
@@ -408,15 +412,16 @@ e) l’instauration d’un contrôle interne transversal des flux financiers et 
 interne et de coordonner les systèmes de contrôle interne mis en place par les différents services de l’Etat, conformément à l’article 2, alinéa 2, de la loi sur la surveillance de la
 gestion administrative et financière et l’évaluation des politiques publiques, du 19 janvier 1995.(12)
 
-Titre VI(4) Dispositions transitoires et finales
+Titre VI(4) Dispositions finales et transitoires
 Art. 72(13) Dispositions transitoires
+
 1 L’Etat de Genève et les entités mentionnées à l’article 1, alinéa 2, doivent respecter, au plus tard pour l’exercice comptable 2008, les normes IPSAS ou IFRS.
 2 Les entités visées à l’article 72, alinéa 1, qui, à l’entrée en vigueur de la présente loi, appliquent les normes IAS/IFRS ou d’autres normes, restent soumises aux dites normes, jusqu’à
 l’application par celles-ci des normes IPSAS ou IFRS.
 3 Les entités visées à l’article 72, alinéa 1, qui, à l’entrée en vigueur de la présente loi, n’appliquent pas encore les normes IAS/IFRS, sont soumises aux dispositions constitutionnelles
 légales et réglementaires en vigueur, jusqu’à l’application par celles-ci des normes IPSAS ou IFRS.
 4 A des fins de comparaison, le budget ainsi que les comptes de l'année précédente doivent également être établis selon les normes IPSAS ou IFRS.
-
+5 Le budget est présenté et voté au Grand Conseil par programme au plus tard pour l’exercice comptable 2011. (19)
 Art. 73 Abrogation
 La loi générale sur le financement des travaux d’utilité publique, du 11 janvier 1964, est abrogée.
 Art. 74 Entrée en vigueur
@@ -481,9 +486,11 @@ Entrée en vigueur
 
 29.04.2008
 23.05.2008
+15.05.2009
 
 01.07.2008
 29.07.2008
+14.07.2009
 
 Modifications :
 1. n.t. : dénomination du département (44/1-2, 71 note, 71 phr. 1)
@@ -513,3 +520,5 @@ a. : 25/3, 57, 62/4, 64/2, 64/3, 64/5
 (d. : 64/4, 64/6 >> 64/2-3), 66, 67
 17. n.t. : 7
 18. n.t. : titre III, chap. I du titre III, 24/1, 24/2, 60
+19. n. : 42A, 72/5;
+n.t. : section 4 du chap. II du titre III, 49/1, 49/6b
