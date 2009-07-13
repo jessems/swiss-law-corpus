@@ -4,8 +4,8 @@ sr: "0.515.091.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/565"
 title: "Emendamento del 21 dicembre 2001 all'articolo 1 della Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato"
 lang: "it"
-version: "2007-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20071005/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20071005-it-pdf-a.pdf"
+version: "2009-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20090714/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20090714-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 15 dicembre 20032
 Ratificato con strumenti depositati dalla Svizzera il 19 gennaio 2004
 Entrato in vigore per la Svizzera il 19 luglio 2004
 
-(Stato 7 agosto 2009)
+(Stato 14 luglio 2009)
 
 Durante la loro seconda Conferenza d’esame, svoltasi dall’11 al 21 dicembre 2001,
 gli Stati Parte alla Convenzione hanno deciso di modificare come segue l’articolo 1
@@ -80,12 +80,12 @@ di modificarli.
 
 2
 
-Divieto e limitazione dell’impiego di talune armi classiche –
-Emendamento dell'art. 1 della Conv. del 10 ottobre 1980
-
 0.515.091.3
 
-Campo d'applicazione il 7 agosto 20086
+Divieto e limitazione dell’impiego di talune armi classiche.
+Emendamento dell'art. 1 della Conv. del 10 ottobre 1980
+
+Campo d'applicazione il 14 luglio 20096
 Stati partecipanti
 
 Ratifica
@@ -97,7 +97,9 @@ Albania
 Argentina
 Australia
 Austria
+Belarus
 Belgio
+Bosnia e Erzegovina
 Bulgaria
 Burkina Faso
 Canada
@@ -106,37 +108,37 @@ Cile
 Cina
 Hong Kong
 Macao
+Colombia
 Corea (Sud)
+Costa Rica
 Croazia
 Cuba
 Danimarca
+Ecuador
 El Salvador
 Estonia
 Finlandia
 Francia
+Georgia
 Germania
+Giamaica
 Giappone
 Grecia
+Guatemala
+Guinea-Bissau
 India
 Irlanda
+Islanda
 Italia
 Lettonia
-Liberia
-Liechtenstein
-Lituania
-Lussemburgo
-Macedonia
-Malta
-Messico*
-Moldova
-Montenegro
-Nicaragua
 
 12 maggio
 25 febbraio
 3 dicembre
 25 settembre
+27 marzo
 12 febbraio
+17 marzo
 28 febbraio
 26 novembre
 22 luglio
@@ -145,31 +147,29 @@ Nicaragua
 11 agosto
 11 agosto
 11 agosto
+20 maggio
 13 febbraio
+3 giugno
 27 maggio
 17 ottobre
 15 settembre
+10 marzo
 13 settembre
 12 maggio
 22 giugno
 10 dicembre
+8 giugno
 26 gennaio
+25 settembre
 10 luglio
 26 novembre
+13 febbraio
+6 agosto
 18 maggio
 8 novembre
+22 agosto
 1° settembre
 23 aprile
-16 settembre
-18 giugno
-12 maggio
-13 giugno
-11 luglio
-24 settembre
-22 maggio
-5 gennaio
-23 ottobre
-6 settembre
 
 6
 
@@ -179,7 +179,9 @@ Entrata in vigore
 2004 A
 2002
 2003
+2008
 2004
+2008 A
 2003
 2003 A
 2002
@@ -188,37 +190,37 @@ Entrata in vigore
 2003
 2003
 2003
+2009 A
 2003
+2009
 2003
 2007
 2004
+2009
 2007 A
 2003
 2004
 2002
+2009 A
 2005
+2008 A
 2003
 2004
+2009 A
+2008 A
 2005 A
 2006
+2008
 2004
 2003 A
-2005 A
-2004
-2003
-2005
-2007 A
-2004 A
-2003
-2005 A
-2006 S
-2007
 
 12 novembre
 25 agosto
 18 maggio
 18 maggio
+27 settembre
 12 agosto
+17 settembre
 18 maggio
 26 maggio
 18 maggio
@@ -227,37 +229,37 @@ Entrata in vigore
 18 maggio
 18 maggio
 18 maggio
+20 novembre
 18 maggio
+3 dicembre
 18 maggio
 17 aprile
 15 marzo
+10 settembre
 13 marzo
 18 maggio
 22 dicembre
 18 maggio
+8 dicembre
 26 luglio
+25 marzo
 18 maggio
 26 maggio
+13 agosto
+6 febbraio
 18 novembre
 8 maggio
+22 febbraio
 1° marzo
 18 maggio
-16 marzo
-18 dicembre
-18 maggio
-13 dicembre
-11 gennaio
-24 marzo
-18 maggio
-5 luglio
-3 giugno
-6 marzo
 
 2006
 2004
 2004
 2004
+2008
 2004
+2008
 2004
 2004
 2004
@@ -266,31 +268,29 @@ Entrata in vigore
 2004
 2004
 2004
+2009
 2004
+2009
 2004
 2008
 2005
+2009
 2008
 2004
 2004
 2004
+2009
 2005
+2009
 2004
 2005
+2009
+2009
 2005
 2007
+2009
 2005
 2004
-2006
-2004
-2004
-2005
-2008
-2005
-2004
-2005
-2006
-2008
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
@@ -308,12 +308,24 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Liberia
+Liechtenstein
+Lituania
+Lussemburgo
+Macedonia
+Malta
+Messico*
+Moldova
+Montenegro
+Nicaragua
 Niger
 Norvegia
 Paesi Bassia
 Panama
+Paraguay
 Perù
 Polonia
+Portogallo
 Regno Unito
 Romania
 Russia
@@ -324,18 +336,33 @@ Slovacchia
 Slovenia
 Spagna
 Sri Lanka
+Stati Uniti
 Svezia
 Svizzera
+Tunisia
 Turchia
 Ucraina
 Ungheria
+Uruguay
 
+16 settembre
+18 giugno
+12 maggio
+13 giugno
+11 luglio
+24 settembre
+22 maggio
+5 gennaio
+23 ottobre
+6 settembre
 18 settembre
 18 novembre
 19 maggio
 16 agosto
+3 dicembre
 14 febbraio
 15 settembre
+22 febbraio
 25 luglio
 25 agosto
 24 gennaio
@@ -346,20 +373,35 @@ Ungheria
 7 febbraio
 9 febbraio
 24 settembre
+21 gennaio
 3 dicembre
 19 gennaio
+11 marzo
 2 marzo
 29 giugno
 27 dicembre
+7 agosto
 
 Entrata in vigore
 
+2005 A
+2004
+2003
+2005
+2007 A
+2004 A
+2003
+2005 A
+2006 S
+2007
 2007
 2003
 2004
 2004 A
+2008 A
 2005
 2006
+2008
 2002
 2003 A
 2007
@@ -370,18 +412,33 @@ Entrata in vigore
 2008
 2004
 2004 A
+2009
 2002
 2004
+2009 A
 2005
 2005
 2002
+2007 A
 
+16 marzo
+18 dicembre
+18 maggio
+13 dicembre
+11 gennaio
+24 marzo
+18 maggio
+5 luglio
+3 giugno
+6 marzo
 18 marzo
 18 maggio
 19 novembre
 16 febbraio
+3 giugno
 14 agosto
 15 marzo
+22 agosto
 18 maggio
 18 maggio
 24 luglio
@@ -392,18 +449,33 @@ Entrata in vigore
 7 agosto
 9 agosto
 24 marzo
+21 luglio
 18 maggio
 19 luglio
+11 settembre
 2 settembre
 29 dicembre
 18 maggio
+7 febbraio
 
+2006
+2004
+2004
+2005
+2008
+2005
+2004
+2005
+2006
+2008
 2008
 2004
 2004
 2005
+2009
 2005
 2007
+2008
 2004
 2004
 2007
@@ -414,11 +486,14 @@ Entrata in vigore
 2008
 2004
 2005
+2009
 2004
 2004
+2009
 2005
 2005
 2004
+2008
 
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in francese e in inglese
