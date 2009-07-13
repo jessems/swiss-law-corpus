@@ -4,8 +4,8 @@ sr: "0.515.091.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/565"
 title: "Amendement du 21 décembre 2001 de l'article 1 de la Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination"
 lang: "fr"
-version: "2007-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20071005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20071005-fr-pdf-a.pdf"
+version: "2009-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20090714/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20090714-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,9 @@ Approuvé par l’Assemblée fédérale le 15 décembre 20031
 Instrument de ratification déposé par la Suisse le 19 janvier 2004
 Entré en vigueur pour la Suisse le 19 juillet 2004
 
-(Etat le 7 août 2008)
+(Etat le 14
+
+juillet 2009)
 
 A leur deuxième Conférence d’examen, tenue du 11 au 21 décembre 2001, les Etats
 parties à la convention ont décidé de modifier comme suit l’art. 1 de la convention2,
@@ -77,7 +79,7 @@ Interdiction ou limitation de l'emploi de certaines armes classiques Amendement 
 
 0.515.091.3
 
-Champ d’application le 7 août 20085
+Champ d’application le 14 juillet 20095
 Etats parties
 
 Ratification
@@ -90,7 +92,9 @@ Allemagne
 Argentine
 Australie
 Autriche
+Bélarus
 Belgique
+Bosnie et Herzégovine
 Bulgarie
 Burkina Faso
 Canada
@@ -98,32 +102,30 @@ Chili
 Chine
 Hong Kong
 Macao
+Colombie
 Corée (Sud)
+Costa Rica
 Croatie
 Cuba
 Danemark
 El Salvador
+Equateur
 Espagne
 Estonie
+Etats-Unis
 Finlande
 France
+Géorgie
 Grèce
+Guatemala
+Guinée-Bissau
 Hongrie
 Inde
 Irlande
+Islande
 Italie
+Jamaïque
 Japon
-Lettonie
-Libéria
-Liechtenstein
-Lituanie
-Luxembourg
-Macédoine
-Malte
-Mexique*
-Moldova
-Monténégro
-Nicaragua
 
 12 mai
 2006 A
@@ -133,8 +135,12 @@ Nicaragua
 2004 A
 3 décembre 2002
 25 septembre 2003
+27 mars
+2008
 12 février
 2004
+17 mars
+2008 A
 28 février
 2003
 26 novembre 2003 A
@@ -147,55 +153,55 @@ Nicaragua
 2003
 11 août
 2003
+20 mai
+2009 A
 13 février
 2003
+3 juin
+2009
 27 mai
 2003
 17 octobre
 2007
 15 septembre 2004
 13 septembre 2007 A
+10 mars
+2009
 9 février
 2004
 12 mai
 2003
+21 janvier
+2009
 22 juin
 2004
 10 décembre 2002
+8 juin
+2009 A
 26 novembre 2004
+13 février
+2009 A
+6 août
+2008 A
 27 décembre 2002
 18 mai
 2005 A
 8 novembre 2006
+22 août
+2008
 1er septembre 2004
+25 septembre 2008 A
 10 juillet
 2003
-23 avril
-2003 A
-16 septembre 2005 A
-18 juin
-2004
-12 mai
-2003
-13 juin
-2005
-11 juillet
-2007 A
-24 septembre 2004 A
-22 mai
-2003
-5 janvier
-2005 A
-23 octobre
-2006 S
-6 septembre 2007
 
 12 novembre
 26 juillet
 25 août
 18 mai
 18 mai
+27 septembre
 12 août
+17 septembre
 18 mai
 26 mai
 18 mai
@@ -203,32 +209,30 @@ Nicaragua
 18 mai
 18 mai
 18 mai
+20 novembre
 18 mai
+3 décembre
 18 mai
 17 avril
 15 mars
 13 mars
+10 septembre
 9 août
 18 mai
+21 juillet
 22 décembre
 18 mai
+8 décembre
 26 mai
+13 août
+6 février
 18 mai
 18 novembre
 8 mai
+22 février
 1er mars
+25 mars
 18 mai
-18 mai
-16 mars
-18 décembre
-18 mai
-13 décembre
-11 janvier
-24 mars
-18 mai
-5 juillet
-3 juin
-6 mars
 
 5
 
@@ -237,7 +241,9 @@ Nicaragua
 2004
 2004
 2004
+2008
 2004
+2008
 2004
 2004
 2004
@@ -245,32 +251,30 @@ Nicaragua
 2004
 2004
 2004
+2009
 2004
+2009
 2004
 2008
 2005
 2008
+2009
 2004
 2004
+2009
 2004
 2004
+2009
 2005
+2009
+2009
 2004
 2005
 2007
+2009
 2005
+2009
 2004
-2004
-2006
-2004
-2004
-2005
-2008
-2005
-2004
-2005
-2006
-2008
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
@@ -286,12 +290,25 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Lettonie
+Libéria
+Liechtenstein
+Lituanie
+Luxembourg
+Macédoine
+Malte
+Mexique*
+Moldova
+Monténégro
+Nicaragua
 Niger
 Norvège
 Panama
+Paraguay
 Pays-Basa
 Pérou
 Pologne
+Portugal
 République tchèque
 Roumanie
 Royaume-Uni
@@ -304,15 +321,30 @@ Slovénie
 Sri Lanka
 Suède
 Suisse
+Tunisie
 Turquie
 Ukraine
+Uruguay
 
+23 avril
+16 septembre
+18 juin
+12 mai
+13 juin
+11 juillet
+24 septembre
+22 mai
+5 janvier
+23 octobre
+6 septembre
 18 septembre
 18 novembre
 16 août
+3 décembre
 19 mai
 14 février
 15 septembre
+22 février
 6 juin
 25 août
 25 juillet
@@ -325,8 +357,10 @@ Ukraine
 24 septembre
 3 décembre
 19 janvier
+11 mars
 2 mars
 29 juin
+7 août
 
 *
 
@@ -336,12 +370,25 @@ a
 
 Entrée en vigueur
 
+2003 A
+2005 A
+2004
+2003
+2005
+2007 A
+2004 A
+2003
+2005 A
+2006 S
+2007
 2007
 2003
 2004 A
+2008 A
 2004
 2005
 2006
+2008
 2006
 2003 A
 2002
@@ -354,15 +401,30 @@ Entrée en vigueur
 2004 A
 2002
 2004
+2009 A
 2005
 2005
+2007 A
 
+18 mai
+16 mars
+18 décembre
+18 mai
+13 décembre
+11 janvier
+24 mars
+18 mai
+5 juillet
+3 juin
+6 mars
 18 mars
 18 mai
 16 février
+3 juin
 19 novembre
 14 août
 15 mars
+22 août
 6 décembre
 18 mai
 18 mai
@@ -375,8 +437,10 @@ Entrée en vigueur
 24 mars
 18 mai
 19 juillet
+11 septembre
 2 septembre
 29 décembre
+7 février
 
 Réserves et déclarations
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
@@ -385,12 +449,25 @@ http://untreaty.un.org/ ou obtenus à la Direction du droit international public
 Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
 
+2004
+2006
+2004
+2004
+2005
+2008
+2005
+2004
+2005
+2006
+2008
 2008
 2004
 2005
+2009
 2004
 2005
 2007
+2008
 2006
 2004
 2004
@@ -403,5 +480,7 @@ Pour le Royaume en Europe.
 2005
 2004
 2004
+2009
 2005
 2005
+2008

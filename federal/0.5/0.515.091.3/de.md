@@ -4,8 +4,8 @@ sr: "0.515.091.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/565"
 title: "Änderung vom 21. Dezember 2001 von Artikel 1 des Übereinkommens vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können"
 lang: "de"
-version: "2007-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20071005/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20071005-de-pdf-a.pdf"
+version: "2009-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/565/20090714/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-565-20090714-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 19. Januar 2004
 In Kraft getreten für die Schweiz am 19. Juli 2004
 
-(Stand am 7. August 2008)
+(Stand am 14. Juli 2009)
 
 Die Vertragsstaaten des Übereinkommens haben an der zweiten Überprüfungskonferenz, welche vom 11. bis 21. Dezember 2001 statt fand, entschieden, den Artikel 1
 des Übereinkommens3 wie folgt zu ändern, um seinen Anwendungsbereich auf nicht
@@ -49,8 +49,7 @@ Konflikt beteiligten Parteien verpflichtet, die Verbote und Beschränkungen dies
 
 AS 2004 3953; BBl 2003 3575
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 AS 2004 3951
 3
@@ -86,9 +85,9 @@ Zusatzprotokolle, die hinsichtlich ihres Anwendungsbereichs die Absätze 2–6 �
 0.515.091.3
 
 Verbot oder Beschränkung des Einsatzes bestimmter
-konventioneller Waffen – Änderung von Art. 1 des Übereink.
+konventioneller Waffen. Änderung von Art. 1 des Übereink.
 
-Geltungsbereich am 7. August 20086
+Geltungsbereich am 14. Juli 20096
 Vertragsstaaten
 
 Ratifikation
@@ -99,50 +98,54 @@ Inkrafttreten
 Albanien
 Argentinien
 Australien
+Belarus
 Belgien
+Bosnien und Herzegowina
 Bulgarien
 Burkina Faso
 Chile
 China
 Hongkong
 Macau
+Costa Rica
 Dänemark
 Deutschland
+Ecuador
 El Salvador
 Estland
 Finnland
 Frankreich
+Georgien
 Griechenland
+Guatemala
+Guinea-Bissau
 Heiliger Stuhl*
 Indien
 Irland
+Island
 Italien
+Jamaika
 Japan
 Kanada
+Kolumbien
 Korea (Süd-)
 Kroatien
 Kuba
 Lettland
 Liberia
 Liechtenstein
-Litauen
-Luxemburg
-Malta
-Mazedonien
-Mexiko*
-Moldau
-Montenegro
-Nicaragua
-Niederlandea
-Niger
 
 12. Mai
 2006 B
 25. Februar
 2004 B
 3. Dezember 2002
+27. März
+2008
 12. Februar
 2004
+17. März
+2008 B
 28. Februar
 2003
 26. November 2003 B
@@ -153,25 +156,40 @@ Niger
 2003
 11. August
 2003
+3. Juni
+2009
 15. September 2004
 26. Januar
 2005
+10. März
+2009
 13. September 2007 B
 12. Mai
 2003
 22. Juni
 2004
 10. Dezember 2002
+8. Juni
+2009 B
 26. November 2004
+13. Februar
+2009 B
+6. August
+2008 B
 9. Dezember 2002
 18. Mai
 2005 B
 8. November 2006
+22. August
+2008
 1. September 2004
+25. September 2008 B
 10. Juli
 2003
 22. Juli
 2002
+20. Mai
+2009 B
 13. Februar
 2003
 27. Mai
@@ -183,31 +201,16 @@ Niger
 16. September 2005 B
 18. Juni
 2004
-12. Mai
-2003
-13. Juni
-2005
-24. September 2004 B
-11. Juli
-2007 B
-22. Mai
-2003
-5. Januar
-2005 B
-23. Oktober
-2006 N
-6. September 2007
-19. Mai
-2004
-18. September 2007
 
 12. November 2006
 25. August
 2004
 18. Mai
 2004
+27. September 2008
 12. August
 2004
+17. September 2008
 18. Mai
 2004
 26. Mai
@@ -220,10 +223,12 @@ Niger
 2004
 18. Mai
 2004
+3. Dezember 2009
 15. März
 2005
 26. Juli
 2005
+10. September 2009
 13. März
 2008
 18. Mai
@@ -231,19 +236,29 @@ Niger
 22. Dezember 2004
 18. Mai
 2004
+8. Dezember 2009
 26. Mai
 2005
+13. August
+2009
+6. Februar
+2009
 18. Mai
 2004
 18. November 2005
 8. Mai
 2007
+22. Februar
+2009
 1. März
 2005
+25. März
+2009
 18. Mai
 2004
 18. Mai
 2004
+20. November 2009
 18. Mai
 2004
 18. Mai
@@ -255,24 +270,6 @@ Niger
 16. März
 2006
 18. Dezember 2004
-18. Mai
-2004
-13. Dezember 2005
-24. März
-2005
-11. Januar
-2008
-18. Mai
-2004
-5. Juli
-2005
-3. Juni
-2006
-6. März
-2008
-19. November 2004
-18. März
-2008
 
 6
 
@@ -292,11 +289,23 @@ Beitritt (B)
 
 Inkrafttreten
 
+Litauen
+Luxemburg
+Malta
+Mazedonien
+Mexiko*
+Moldau
+Montenegro
+Nicaragua
+Niederlandea
+Niger
 Norwegen
 Österreich
 Panama
+Paraguay
 Peru
 Polen
+Portugal
 Rumänien
 Russland
 Schweden
@@ -308,18 +317,41 @@ Slowenien
 Spanien
 Sri Lanka
 Tschechische Republik
+Tunesien
 Türkei
 Ukraine
 Ungarn
+Uruguay
 Vereinigtes Königreich
+Vereinigte Staaten
 
+12. Mai
+2003
+13. Juni
+2005
+24. September 2004 B
+11. Juli
+2007 B
+22. Mai
+2003
+5. Januar
+2005 B
+23. Oktober
+2006 N
+6. September 2007
+19. Mai
+2004
+18. September 2007
 18. November 2003
 25. September 2003
 16. August
 2004 B
+3. Dezember 2008 B
 14. Februar
 2005
 15. September 2006
+22. Februar
+2008
 25. August
 2003 B
 24. Januar
@@ -338,24 +370,52 @@ Vereinigtes Königreich
 24. September 2004 B
 6. Juni
 2006
+11. März
+2009 B
 2. März
 2005
 29. Juni
 2005
 27. Dezember 2002
+7. August
+2007 B
 25. Juli
 2002
+21. Januar
+2009
 
+18. Mai
+2004
+13. Dezember 2005
+24. März
+2005
+11. Januar
+2008
+18. Mai
+2004
+5. Juli
+2005
+3. Juni
+2006
+6. März
+2008
+19. November 2004
+18. März
+2008
 18. Mai
 2004
 18. Mai
 2004
 16. Februar
 2005
+3. Juni
+2009
 14. August
 2005
 15. März
 2007
+22. August
+2008
 18. Mai
 2004
 24. Juli
@@ -377,12 +437,17 @@ Vereinigtes Königreich
 24. März
 2005
 6. Dezember 2006
+11. September 2009
 2. September 2005
 29. Dezember 2005
 18. Mai
 2004
+7. Februar
+2008
 18. Mai
 2004
+21. Juli
+2009
 
 *
 
@@ -392,6 +457,6 @@ a
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Für das Königreich in Europa.
