@@ -4,8 +4,8 @@ sr: "0.784.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/442"
 title: "Instrument d'amendement du 24 novembre 2006 à la Constitution de l'Union internationale des télécommunications telle qu'amendée par les Conférences de plénipotentiaires de Kyoto 1994, de Minneapolis 1998 et de Marrakech 2002 (avec annexe)"
 lang: "fr"
-version: "2008-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/442/20080513/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-442-20080513-fr-pdf-a.pdf"
+version: "2009-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/442/20090716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-442-20090716-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Adopté à Antalya le 24 novembre 2006
 Instrument de ratification déposé par la Suisse le 13 mai 2008
 Entré en vigueur pour la Suisse le 13 mai 2008
 
-(Etat le 11 juin 2008)
+(Etat le 16
+
+juillet 2009)
 
 (Version consolidée)2
 Préambule
@@ -168,7 +170,7 @@ d)
 
 encourage la coopération et la solidarité internationales en vue
 d’assurer l’assistance technique aux pays en développement ainsi
-que la création, le développement et le perfectionnement des installations et des réseaux de télécommunication dans les pays en développement par tous les moyens à sa disposition, y compris sa participa-
+que la création, le développement et le perfectionnement des installations et des réseaux de télécommunication dans les pays en dévelop
 
 2
 
@@ -177,7 +179,7 @@ Antalya 2006
 
 0.784.012
 
-tion aux programmes appropriés des Nations Unies et l’utilisation de
+pement par tous les moyens à sa disposition, y compris sa participation aux programmes appropriés des Nations Unies et l’utilisation de
 ses propres ressources, selon les besoins;
 15
 
@@ -260,13 +262,13 @@ c)
 tout autre Etat, non Membre de l’Organisation des Nations Unies,
 qui demande à devenir Etat Membre de l’Union et qui, après que sa
 demande a été agréée par les deux tiers des Etats Membres de
-l’Union, adhère à la présente Constitution et à la Convention
 3
 
 0.784.012
 
 Télécommunications
 
+l’Union, adhère à la présente Constitution et à la Convention
 conformément aux dispositions de l’art. 53 de la présente Constitution. Si une telle demande d’admission en qualité d’Etat Membre est
 présentée pendant la période comprise entre deux Conférences de
 plénipotentiaires, le Secrétaire général consulte les Etats Membres de
@@ -375,6 +377,9 @@ de la Convention, est l’instrument fondamental de l’Union.
 PP-98 plus complétées par celles des Règlements administratifs énumérés ci-après,
 qui réglementent l’utilisation des télécommunications et lient tous les Etats
 Membres:
+
+32
+
 –
 
 le Règlement des télécommunications internationales;
@@ -383,19 +388,16 @@ le Règlement des télécommunications internationales;
 
 le Règlement des radiocommunications.
 
-32
-
 4. En cas de divergence entre une disposition de la présente Constitution et
 une disposition de la Convention ou des Règlements administratifs, la Constitution prévaut. En cas de divergence entre une disposition de la Convention
 et une disposition des Règlements administratifs, la Convention prévaut.
+Art. 5
 
 33
 
-A moins de contradiction avec le contexte:
-
-Art. 5
-
 Définitions
+
+A moins de contradiction avec le contexte:
 
 34
 
@@ -1690,9 +1692,8 @@ PP-98
 
 3)
 
-La Conférence de plénipotentiaires détermine, au cours de sa première semaine, la limite supérieure provisoire de l’unité contributive
-résultant des mesures prises par le Secrétaire général en application
-des numéros 161B et 161C ci-dessus, en tenant compte des éventuels
+La Conférence de plénipotentiaires détermine, au cours de sa première semaine, la limite supérieure provisoire de l’unité contributive résultant des mesures prises par le Secrétaire général en application des
+numéros 161B et 161C ci-dessus, en tenant compte des éventuels
 changements de classes de contribution notifiés par les Etats Membres au Secrétaire général ainsi que des classes de contribution qui
 restent inchangées.
 
@@ -2142,8 +2143,8 @@ Art. 49
 
 Relations avec l’Organisation des Nations Unies
 
-Les relations entre l’Organisation des Nations Unies et l’Union internationale des télécommunications sont définies dans l’Accord conclu entre ces
-deux organisations.
+Les relations entre l’Organisation des Nations Unies et l’Union internationale des télécommunications sont définies dans l’Accord conclu entre ces deux
+organisations.
 27
 
 0.784.012
@@ -2318,8 +2319,8 @@ Antalya 2006
 l’Etat Membre concerné pourrait avoir faite lors de la signature des Règlements administratifs ou de toute révision qui y est apportée, à condition que
 cet Etat Membre maintienne la réserve lorsqu’il notifie au Secrétaire général
 son consentement à être lié.
-222
 Abrogé
+222
 PP-98
 223
 7. Le Secrétaire général informe promptement les Etats Membres de toute
@@ -2350,8 +2351,8 @@ modifiée ou non, doit être approuvée, à une séance plénière, par au moins
 deux tiers des délégations accréditées à la Conférence de plénipotentiaires et
 ayant le droit de vote.
 
-5. Les Règles générales régissant les conférences, assemblées et réunions de
 228
+5. Les Règles générales régissant les conférences, assemblées et réunions de
 PP-98 l’Union s’appliquent, à moins que les paragraphes précédents du présent
 PP-02 article, qui prévalent, n’en disposent autrement.
 229
@@ -2615,60 +2616,132 @@ Télécommunications
 Téléphonie: Forme de télécommunication essentiellement destinée à
 l’échange d’informations sous la forme de parole.
 
-Champ d’application le 11 juin 2008
+Champ d’application le 16 juillet 20096
 Etats parties
 
 Ratification
 
 Australie
+Bahreïn*
 Bélarus*
+Bulgarie*
+Congo (Kinshasa)
+Danemark* **
+Espagne*
+Estonie
+Etats-Unis*
+France* **
+Japon
 Koweït*
+Liban*
+Libéria
+Myanmar*
 Qatar
+Roumanie* **
 Slovaquie
 Suisse*
 Vietnam*
 
 17 avril
+7 mai
 28 juin
+7 juillet
+25 mars
+5 novembre
+5 mai
+23 avril
+16 janvier
+10 octobre
+24 juin
 4 octobre
+3 mars
+8 octobre
+25 mars
 4 octobre
+17 juillet
 11 mars
 13 mai
 16 août
 
-*
-
-36
-
 Entrée en vigueur
 
 2008
+2009
 2007
+2008
+2009 A
+2008
+2009
+2009
+2009
+2008
+2008
 2007
+2009
+2008
+2009
 2007
+2008
 2008
 2008
 2007
 
 17 avril
+7 mai
 1er janvier
+7 juillet
+25 mars
+5 novembre
+5 mai
+23 avril
+16 janvier
+10 octobre
+24 juin
 1er janvier
+3 mars
+8 octobre
+25 mars
 1er janvier
+17 juillet
 11 mars
 13 mai
 1er janvier
 
 2008
+2009
 2008
+2008
+2009
+2008
+2009
+2009
+2009
+2008
+2008
+2008
+2009
+2008
+2009
 2008
 2008
 2008
 2008
 2008
 
+*
+**
+
 Réserves et déclarations.
-Les réserves et déclarations faites à la fin de la Conférence de plénipotentiaires
-additionnelle de l’Union internationale des télécommunications font partie des Actes
-finaux de la Conférence. Elles ne sont pas publiées au RO. Les textes en français,
-en allemand et en anglais pourront être obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
+Objections.
+Les réserves, déclarations et objections faites à la fin de la Conférence de
+plénipotentiaires additionnelle de l’Union internationale des télécommunications font
+partie des Actes finaux de la Conférence. Elles ne sont pas publiées au RO. Les textes en
+français, en allemand et en anglais pourront être obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
+
+6
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+36
