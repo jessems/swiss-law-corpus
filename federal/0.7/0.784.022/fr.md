@@ -4,8 +4,8 @@ sr: "0.784.022"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/443"
 title: "Instrument d'amendement du 24 novembre 2006 à la Convention de l'Union internationale des télécommunications telle qu'amendée par les Conférences de plénipotentiaires de Kyoto 1994, de Minneapolis 1998 et de Marrakech 2002 (avec annexe)"
 lang: "fr"
-version: "2008-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/443/20080513/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-443-20080513-fr-pdf-a.pdf"
+version: "2009-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/443/20090716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-443-20090716-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Adopté à Antalya le 24 novembre 2006
 Instrument de ratification déposé par la Suisse le 13 mai 2008
 Entré en vigueur pour la Suisse le 13 mai 2008
 
-(Etat le 11 juin 2008)
+(Etat le 16
+
+juillet 2009)
 
 (Version consolidée)2
 
@@ -202,8 +204,8 @@ Conseil reste en service pour la durée restant à courir du mandat de son préd
 Secrétaire général prend les mesures nécessaires pour que les
 fonctions du directeur soient assurées en attendant que le
 Conseil désigne un nouveau directeur à sa prochaine session
-ordinaire tenue après la date à laquelle la vacance s’est produite. Un directeur ainsi nommé reste en fonction jusqu’à la
-date fixée par la Conférence de plénipotentiaires suivante.
+ordinaire tenue après la date à laquelle la vacance s’est produite. Un directeur ainsi nommé reste en fonction jusqu’à la date
+fixée par la Conférence de plénipotentiaires suivante.
 
 18
 
@@ -681,8 +683,7 @@ de l’art. 27 de la Constitution;
 ajuste, s’il est nécessaire, les contributions de l’Union et du personnel à la Caisse commune des pensions du personnel des Nations
 Unies conformément aux Statut et Règlement de cette Caisse ainsi
 que les indemnités de cherté de vie à accorder aux bénéficiaires de la
-Caisse d’assurance du personnel de l’Union, selon la pratique de
-celle-ci;
+Caisse d’assurance du personnel de l’Union, selon la pratique de celle-ci;
 
 65
 
@@ -708,17 +709,17 @@ PP-06
 examine et arrête le budget biennal de l’Union et examine le budget
 prévisionnel (inclus dans le rapport de gestion financière élaboré par
 le Secrétaire général conformément au numéro 101 de la présente
-Convention) pour le cycle de deux ans suivant un exercice budgétaire donné, compte tenu des décisions de la Conférence de plénipotentiaires concernant le numéro 50 de la Constitution et des limites
-financières fixées par ladite Conférence conformément aux dispositions du numéro 51 de la Constitution; il réalise toutes les économies
-possibles, mais garde à l’esprit l’obligation faite à l’Union d’obtenir
-des résultats satisfaisants aussi rapidement que possible. Ce faisant,
-le Conseil tient compte des priorités fixées par la Conférence de plénipotentiaires, telles qu’elles sont exposées dans le plan stratégique
-de l’Union, des vues du Comité de coordination exposées dans le
-rapport du Secrétaire général dont il est question au numéro 86 de la
-présente Convention, et du rapport de gestion financière mentionné
-au numéro 101 de la présente Convention. Le Conseil procède à un
-examen annuel des recettes et des dépenses afin d’effectuer, au besoin, des ajustements conformément aux résolutions et aux décisions
-de la Conférence de plénipotentiaires;
+Convention) pour le cycle de deux ans suivant un exercice budgétaire donné, compte tenu des décisions de la Conférence de plénipotentiaires concernant le numéro 50 de la Constitution et des limites financières fixées par ladite Conférence conformément aux
+dispositions du numéro 51 de la Constitution; il réalise toutes les
+économies possibles, mais garde à l’esprit l’obligation faite à
+l’Union d’obtenir des résultats satisfaisants aussi rapidement que
+possible. Ce faisant, le Conseil tient compte des priorités fixées par
+la Conférence de plénipotentiaires, telles qu’elles sont exposées dans
+le plan stratégique de l’Union, des vues du Comité de coordination
+exposées dans le rapport du Secrétaire général dont il est question au
+numéro 86 de la présente Convention, et du rapport de gestion financière mentionné au numéro 101 de la présente Convention. Le
+Conseil procède à un examen annuel des recettes et des dépenses
+afin d’effectuer, au besoin, des ajustements conformément aux résolutions et aux décisions de la Conférence de plénipotentiaires;
 
 74
 
@@ -849,8 +850,8 @@ PP-02
 dbis) établit chaque année un plan opérationnel glissant de quatre ans des
 activités que doit entreprendre le personnel du Secrétariat général
 conformément au Plan stratégique, couvrant l’année suivante et les
-trois années d’après, assorti des incidences financières, compte dûment tenu du Plan financier tel qu’il a été approuvé par la Conférence de plénipotentiaires; ce plan opérationnel de quatre ans est
-examiné par les groupes consultatifs des trois Secteurs et est examiné et approuvé, chaque année, par le Conseil;
+trois années d’après, assorti des incidences financières, compte dûment tenu du Plan financier tel qu’il a été approuvé par la Conférence de plénipotentiaires; ce plan opérationnel de quatre ans est examiné par les groupes consultatifs des trois Secteurs et est examiné et
+approuvé, chaque année, par le Conseil;
 
 88
 
@@ -968,8 +969,8 @@ de budget biennal couvrant les dépenses de l’Union en tenant compte
 des limites financières fixées par la Conférence de plénipotentiaires.
 Ce projet de budget se compose d’un budget global, contenant des informations relatives au budget fondé sur les coûts et axé sur les résultats pour l’Union, établis conformément aux directives budgétaires
 émanant du Secrétaire général et comprenant deux versions. Une version correspond à une croissance zéro de l’unité contributive, l’autre à
-une croissance inférieure ou égale à toute limite fixée par la Conférence de plénipotentiaires, après prélèvement éventuel sur le compte
-de provision. La résolution relative au budget, après approbation par le
+une croissance inférieure ou égale à toute limite fixée par la Conférence de plénipotentiaires, après prélèvement éventuel sur le compte de
+provision. La résolution relative au budget, après approbation par le
 Conseil, est transmise à titre d’information à tous les Etats Membres;
 
 101
@@ -1047,8 +1048,8 @@ Le Comité examine les résultats des activités de l’Union et assiste le
 Secrétaire général dans la préparation du rapport, visé au numéro 86
 de la présente Convention, qui est soumis au Conseil.
 
-2. Le Comité doit s’efforcer de formuler ses conclusions par accord una109
-PP-98 nime. S’il n’est pas appuyé par la majorité du Comité, le président peut, dans
+2. Le Comité doit s’efforcer de formuler ses conclusions par accord unani109
+PP-98 me. S’il n’est pas appuyé par la majorité du Comité, le président peut, dans
 des circonstances exceptionnelles, prendre des décisions sous sa propre
 responsabilité, s’il estime que le règlement des questions en cause est urgent
 et ne peut attendre la session suivante du Conseil. Dans ces circonstances, il
@@ -1085,8 +1086,9 @@ Conférences mondiales des radiocommunications
 
 112
 
-1. Conformément au numéro 90 de la Constitution, une conférence mondiale des radiocommunications est convoquée pour examiner des questions
-de radiocommunication particulières. Une conférence mondiale des radiocommunications traite des points inscrits à l’ordre du jour adopté conformément aux dispositions pertinentes du présent article.
+1. Conformément au numéro 90 de la Constitution, une conférence mondiale des radiocommunications est convoquée pour examiner des questions de
+radiocommunication particulières. Une conférence mondiale des radiocommunications traite des points inscrits à l’ordre du jour adopté conformément
+aux dispositions pertinentes du présent article.
 
 113
 
@@ -1587,8 +1589,7 @@ Art. 12
 
 examine les priorités, les programmes, les opérations, les questions
 financières et les stratégies concernant les assemblées des radiocommunications, les commissions d’études et autres groupes et la
-préparation des conférences des radiocommunications, ainsi que
-toute question particulière que lui confie une conférence de l’Union,
+préparation des conférences des radiocommunications, ainsi que toute question particulière que lui confie une conférence de l’Union,
 une assemblée des radiocommunications ou le Conseil;
 
 Bureau des radiocommunications
@@ -1809,7 +1810,7 @@ Assemblée mondiale de normalisation des
 télécommunications
 
 184
-1. Conformément au numéro 104 de la Constitution, une assemblée monPP-98 diale de normalisation des télécommunications est convoquée pour examiner
+1. Conformément au numéro 104 de la Constitution, une assemblée mondiaPP-98 le de normalisation des télécommunications est convoquée pour examiner
 des questions spécifiques relatives à la normalisation des télécommunications.
 184A 1bis. L’assemblée mondiale de normalisation des télécommunications est
 PP-02 habilitée à adopter les méthodes de travail et procédures applicables à la
@@ -1837,9 +1838,8 @@ Antalya 2006
 
 0.784.022
 
-contiennent ces rapports et examine les rapports établis par le
-Groupe consultatif de la normalisation des télécommunications
-conformément aux dispositions des numéros 197H et 197I de la présente Convention;
+contiennent ces rapports et examine les rapports établis par le Groupe consultatif de la normalisation des télécommunications conformément aux dispositions des numéros 197H et 197I de la présente
+Convention;
 188
 
 b)
@@ -2413,8 +2413,8 @@ compte des directives du Conseil relatives à cette préparation;
 
 b)
 
-traite les informations communiquées par les administrations en application des résolutions et des décisions pertinentes de la Conférence de plénipotentiaires et des conférences de développement des
-télécommunications et les prépare, le cas échéant, aux fins de publication sous une forme appropriée;
+traite les informations communiquées par les administrations en application des résolutions et des décisions pertinentes de la Conférence de plénipotentiaires et des conférences de développement des télécommunications et les prépare, le cas échéant, aux fins de
+publication sous une forme appropriée;
 
 220
 PP-06
@@ -2512,8 +2512,8 @@ par le Conseil. La nomination de ce personnel est arrêtée par le Secrétaire
 général, en accord avec le directeur. La décision définitive de nomination ou
 de licenciement appartient au Secrétaire général.
 
-227
 Abrogé
+227
 PP-98
 
 228
@@ -2722,8 +2722,8 @@ prescrit dans la Constitution et la Convention, le directeur du Bureau de
 chaque Secteur, compte tenu des décisions de la conférence ou de
 l’assemblée compétente, établit le plan général des réunions des commissions d’études.
 
-246A 5bis. 1) Les Etats Membres et les Membres des Secteurs adoptent des Questions qui doivent être étudiées conformément aux procédures établies
-PP-98
+246A 5bis. 1) Les Etats Membres et les Membres des Secteurs adoptent des QuesPP-98
+tions qui doivent être étudiées conformément aux procédures établies
 par la conférence ou l’assemblée compétente, selon le cas, en indiquant notamment si une recommandation qui en découle doit faire
 l’objet d’une consultation formelle des Etats Membres.
 246B
@@ -2877,8 +2877,8 @@ Admission aux Conférences de plénipotentiaires
 266
 Abrogés
 PP-02
-267
 1. Sont admis aux Conférences de plénipotentiaires:
+267
 PP-02
 268
 
@@ -2959,8 +2959,8 @@ PP-02 Art. 24
 Admission aux conférences des radiocommunications
 
 270 à
-Abrogés
 275
+Abrogés
 PP-02
 276
 1. Sont admis aux conférences des radiocommunications:
@@ -2997,8 +2997,8 @@ d)
 
 les observateurs des Membres du Secteur des radiocommunications;
 
-281
 Abrogé
+281
 PP-02
 282
 PP-98
@@ -3006,8 +3006,8 @@ PP-02
 
 e)
 
-les observateurs des Etats Membres qui participent, sans droit de
-vote, à la conférence régionale des radiocommunications d’une région autre que celle à laquelle appartiennent lesdits Etats Membres;
+les observateurs des Etats Membres qui participent, sans droit de vote, à la conférence régionale des radiocommunications d’une région
+autre que celle à laquelle appartiennent lesdits Etats Membres;
 
 282A
 PP-02
@@ -3071,8 +3071,8 @@ PP-06
 298C
 ii) toute autre organisation régionale, ou autre organisation interPP-02
 nationale, s’occupant de questions qui intéressent l’assemblée
-PP-06
 ou la conférence
+PP-06
 298D à Abrogés
 298 F
 PP-06
@@ -3682,9 +3682,9 @@ PP-98 les Etats Membres à l’exception de ceux qui ont préalablement notifié
 l’intermédiaire du Secrétaire général, qu’ils n’admettent pas ce langage pour
 cette catégorie de correspondance.
 506
-3. Les Etats Membres qui n’admettent pas les télégrammes privés en lanPP-98 gage secret en provenance ou à destination de leur propre territoire doivent
-les accepter en transit, sauf dans le cas de suspension de service prévu à
-l’art. 35 de la Constitution.
+3. Les Etats Membres qui n’admettent pas les télégrammes privés en langaPP-98 ge secret en provenance ou à destination de leur propre territoire doivent les
+accepter en transit, sauf dans le cas de suspension de service prévu à l’art. 35
+de la Constitution.
 
 Chapitre VI Arbitrage et amendement
 Art. 41
@@ -3711,8 +3711,8 @@ est confié à des gouvernements.
 ressortissants d’un Etat partie au différend, ni avoir leur domicile dans un de
 ces Etats, ni être à leur service.
 
-510
 4. Si l’arbitrage est confié à des gouvernements ou à des administrations de
+510
 PP-98 ces gouvernements, ceux-ci doivent être choisis parmi les Etats Membres qui
 ne sont pas impliqués dans le différend, mais qui sont parties à l’accord dont
 l’application a provoqué le différend.
@@ -3811,7 +3811,8 @@ PP-98 l’Union s’appliquent, à moins que les paragraphes précédents du pr�
 PP-02 article, qui prévalent, n’en disposent autrement.
 524
 6. Tous les amendements à la présente Convention adoptés par une ConféPP-98 rence de plénipotentiaires entrent en vigueur, à une date fixée par la Conférence, dans leur totalité et sous la forme d’un instrument d’amendement
-unique, entre les Etats Membres qui ont déposé avant cette date leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion à la présente Convention et à l’instrument d’amendement. La ratification, l’acceptation, l’approbation ou l’adhésion à une partie seulement de cet instrument
+unique, entre les Etats Membres qui ont déposé avant cette date leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion à la présente Convention et à l’instrument d’amendement. La ratification, l’acceptation,
+l’approbation ou l’adhésion à une partie seulement de cet instrument
 d’amendement est exclue.
 525
 
@@ -3923,45 +3924,106 @@ Télécommunications
 le président du Conseil, le Secrétaire général, le Vice-Secrétaire général, les directeurs des Bureaux, les membres du Comité du Règlement des radiocommunications ou d’autres représentants ou fonctionnaires autorisés de l’Union, y compris ceux chargés de fonctions
 officielles hors du siège de l’Union.
 
-Champ d’application le 11 juin 2008
+Champ d’application le 16 juillet 20095
 Etats parties
 
 Ratification
 
 Australie
+Bahreïn*
 Bélarus*
+Bulgarie*
+Congo (Kinshasa)
+Danemark* **
+Espagne*
+Estonie
+Etats-Unis*
+France* **
+Japon
+Liban*
+Libéria
+Myanmar
 Qatar
+Roumanie* **
 Slovaquie
 Suisse*
 Vietnam*
 
 17 avril
+7 mai
 28 juin
+7 juillet
+25 mars
+5 novembre
+5 mai
+23 avril
+16 janvier
+10 octobre
+24 juin
+3 mars
+8 octobre
+25 mars
 4 octobre
+17 juillet
 11 mars
 13 mai
 16 août
 
-*
-
-54
-
 Entrée en vigueur
 
 2008
+2009
 2007
+2008
+2009
+2008
+2009
+2009
+2009
+2008
+2008
+2009
+2008
+2008
 2007
+2008
 2008
 2008
 2007
 
 17 avril
+7 mai
 1er janvier
+7 juillet
+25 mars
+5 novembre
+5 mai
+23 avril
+16 janvier
+10 octobre
+24 juin
+3 mars
+8 octobre
+25 mars
 1er janvier
+17 juillet
 11 mars
 13 mai
 16 août
 
+2008
+2009
+2008
+2008
+2009
+2008
+2009
+2009
+2009
+2008
+2008
+2009
+2008
 2008
 2008
 2008
@@ -3969,9 +4031,20 @@ Entrée en vigueur
 2008
 2007
 
+*
+**
+
 Réserves et déclarations.
-Les réserves et les déclarations faites à la fin de la Conférence de plénipotentiaires
-additionnelle de l’Union internationale des télécommunications font partie des Actes
-finaux de la Conférence. Elles ne sont pas publiées au RO. Les textes en français en
-allemand et en anglais pourront être obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
+Objections.
+Les réserves, déclarations et objections faites à la fin de la Conférence de
+plénipotentiaires additionnelle de l’Union internationale des télécommunications font
+partie des Actes finaux de la Conférence. Elles ne sont pas publiées au RO. Les textes en
+français, en allemand et en anglais pourront être obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
+
+5
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+54

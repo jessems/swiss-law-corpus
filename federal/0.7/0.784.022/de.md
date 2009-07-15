@@ -4,8 +4,8 @@ sr: "0.784.022"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/443"
 title: "Änderungsurkunde vom 24. November 2006 zu der von den Konferenzen der Bevollmächtigten in Kyoto 1994 und Minneapolis 1998 und Marrakesch 2002 geänderten Konvention der Internationalen Fernmeldeunion (mit Anlage)"
 lang: "de"
-version: "2008-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/443/20080513/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-443-20080513-de-pdf-a.pdf"
+version: "2009-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/443/20090716/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-443-20090716-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Angenommen in Antalya am 24. November 2006
 Schweizerische Ratifikationsurkunde hinterlegt am 13. Mai 2008
 In Kraft getreten für die Schweiz am 13. Mai 2008
 
-(Stand am 11. Juni 2008)
+(Stand am 16. Juli 2009)
 
 (Konsolidierte Fassung)3
 
@@ -35,11 +35,8 @@ PP-98
 
 Konferenz der Regierungsbevollmächtigten
 
-1. (1) Die Konferenz der Regierungsbevollmächtigten tritt nach den einschlägigen Bestimmungen des Artikels 8 der Konstitution der
-Internationalen Fernmeldeunion4 (nachstehend «die Konstitution»
-genannt) zusammen.
-(2) Der präzise Ort und der genaue Zeitpunkt einer Konferenz der
-Regierungsbevollmächtigten werden, wenn irgend möglich, von der
+1. (1) Die Konferenz der Regierungsbevollmächtigten tritt nach den einschlägigen Bestimmungen des Artikels 8 der Konstitution der Internationalen Fernmeldeunion4 (nachstehend «die Konstitution» genannt) zusammen.
+(2) Der präzise Ort und der genaue Zeitpunkt einer Konferenz der Regierungsbevollmächtigten werden, wenn irgend möglich, von der
 vorhergehenden Konferenz der Regierungsbevollmächtigten festgelegt; geschieht dies nicht, so bestimmt der Rat mit Zustimmung
 der Mehrheit der Mitgliedstaaten Ort und Zeitpunkt der nächsten
 Konferenz der Regierungsbevollmächtigten.
@@ -116,8 +113,7 @@ PP-02
 
 a)
 
-wenn ein Mitgliedstaat des Rates zu zwei aufeinander folgenden
-ordentlichen Tagungen des Rates keinen Vertreter entsandt hat;
+wenn ein Mitgliedstaat des Rates zu zwei aufeinander folgenden ordentlichen Tagungen des Rates keinen Vertreter entsandt hat;
 
 12
 PP-98
@@ -143,7 +139,7 @@ Zeitpunkt innehat, den die Konferenz der Regierungsbevollmächtigten bei
 ihrer nächsten Tagung festsetzt. Wenn der Vizegeneralsekretär das Amt des
 Generalsekretärs unter diesen Voraussetzungen als Nachfolger antritt, gilt
 
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
 
 0.784.022
@@ -184,9 +180,8 @@ hat.
 19
 
 7. Die Amtszeit eines Beamten, der unter den in den Nummern 14–18
-genannten Bedingungen in das Amt eines gewählten Beamten ernannt
-wurde, stellt keinen Hinderungsgrund für diesen Beamten dar, bei der Wahl
-oder der Wiederwahl für dieses Amt zu kandidieren.
+genannten Bedingungen in das Amt eines gewählten Beamten ernannt wurde, stellt keinen Hinderungsgrund für diesen Beamten dar, bei der Wahl oder
+der Wiederwahl für dieses Amt zu kandidieren.
 Mitglieder des Funkregulierungsausschusses
 
 20
@@ -277,20 +272,22 @@ PP-98
 darf ausnahmsweise eine zusätzliche weltweite Versammlung für die
 Standardisierung im Fernmeldewesen einberufen werden.
 
-31
-32
-
 4
 
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+31
+
+0.784.022
+
 3. Diese Massnahmen werden getroffen:
+
+32
+
 a)
 
 auf Beschluss einer Konferenz der Regierungsbevollmächtigten;
-
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
-0.784.022
 
 33
 PP-98
@@ -309,11 +306,12 @@ c)
 auf Antrag von mindestens einem Viertel der Mitgliedstaaten; diese
 Anträge sind einzeln an den Generalsekretär zu richten;
 
+35
+
 d)
 
 auf Vorschlag des Rates.
 
-35
 36
 
 4. Eine regionale Funkkonferenz wird einberufen:
@@ -371,31 +369,36 @@ der zu der betreffenden Region gehörenden Mitgliedstaaten,
 wenn es sich um eine regionale Konferenz handelt. Die Anträge
 sind einzeln an den Generalsekretär zu richten, der sie dem Rat
 zur Genehmigung vorlegt;
-b) auf Vorschlag des Rates.
+b)
+auf
+Vorschlag des Rates.
 45
+
+5
+
+0.784.022
+
 46
 PP-98
+
+Fernmeldeverkehr
 
 (2) In den Fällen der Nummern 44 und 45 werden die vorgeschlagenen
 Änderungen für eine weltweite Konferenz oder eine Versammlung
 eines Sektors nur mit Zustimmung der Mehrheit der Mitgliedstaaten,
 für eine regionale Konferenz nur mit Zustimmung der Mehrheit der
-5
-
-0.784.022
-
-Fernmeldeverkehr
-
 zu der betreffenden Region gehörenden Mitgliedstaaten endgültig
 angenommen, vorbehaltlich der Nummer 47.
+
 47
 7. Wenn ein Mitgliedstaat bei den in den Nummern 42, 46, 118, 123 und
-PP-98 138 dieser Konvention und den Nummern 26, 28, 29, 31 und 36 der
-PP-02 Geschäftsordnung der Konferenzen, Versammlungen und Tagungen der
-Union genannten Befragungen nicht binnen der vom Rat festgesetzten Frist
-geantwortet hat, wird so verfahren, als habe er sich an diesen Befragungen
-nicht beteiligt, und er wird bei der Berechnung der Mehrheit nicht berücksichtigt. Übersteigt die Zahl der eingegangenen Antworten nicht die Hälfte
-der Zahl der befragten Mitgliedstaaten, so kommt es zu einer zweiten Befragung, deren Ergebnis entscheidend ist, unabhängig von der Zahl der abgegebenen Stimmen.
+PP-98 138 dieser Konvention und den Nummern 26, 28, 29, 31 und 36 der GePP-02 schäftsordnung der Konferenzen, Versammlungen und Tagungen der Union
+genannten Befragungen nicht binnen der vom Rat festgesetzten Frist geantwortet hat, wird so verfahren, als habe er sich an diesen Befragungen nicht
+beteiligt, und er wird bei der Berechnung der Mehrheit nicht berücksichtigt.
+Übersteigt die Zahl der eingegangenen Antworten nicht die Hälfte der Zahl
+der befragten Mitgliedstaaten, so kommt es zu einer zweiten Befragung,
+deren Ergebnis entscheidend ist, unabhängig von der Zahl der abgegebenen
+Stimmen.
 48
 
 8. (1) Weltweite Konferenzen für internationale Fernmeldedienste werden
@@ -433,23 +436,22 @@ der Union zusammen.
 (2) Er kann im Laufe dieser Tagung beschliessen, ausnahmsweise eine
 zusätzliche Tagung abzuhalten.
 
-53
-PP-98
-
-(3) In der Zeit zwischen den ordentlichen Tagungen kann er auf Antrag
-der Mehrheit seiner Mitgliedstaaten von seinem Präsidenten oder,
-unter den in Nummer 18 dieser Konvention vorgesehenen Bedingungen, auf Anregung seines Präsidenten einberufen werden, und
-zwar in der Regel am Sitz der Union.
-
 6
 
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
+
+53
+PP-98
 
 54
 
 0.784.022
 
+(3) In der Zeit zwischen den ordentlichen Tagungen kann er auf Antrag
+der Mehrheit seiner Mitgliedstaaten von seinem Präsidenten oder,
+unter den in Nummer 18 dieser Konvention vorgesehenen Bedingungen, auf Anregung seines Präsidenten einberufen werden, und
+zwar in der Regel am Sitz der Union.
 3. Beschlüsse werden vom Rat nur während der Tagungen gefasst. In Ausnahmefällen kann der Rat während einer Tagung beschliessen, dass eine
 besondere Frage auf schriftlichem Wege geregelt wird.
 
@@ -476,8 +478,8 @@ PP-06
 
 8. Der Generalsekretär nimmt die Aufgaben eines Sekretärs des Rates wahr.
 
-9. Der Generalsekretär, der Vizegeneralsekretär und die Direktoren der
 60
+9. Der Generalsekretär, der Vizegeneralsekretär und die Direktoren der
 PP-98 Büros sind kraft ihres Amtes berechtigt, an den Beratungen des Rates teilzunehmen, jedoch ohne Stimmrecht. Der Rat darf aber auch Sitzungen abhalten, die den Vertretern seiner Mitgliedstaaten vorbehalten sind.
 60A 9bis. Ein Mitgliedstaat, der nicht Mitgliedstaat des Rates ist, kann auf seine
 PP-98 eigenen Kosten einen Beobachter zu den Sitzungen des Rates, seiner KomPP-02 missionen und seiner Arbeitsgruppen entsenden, wenn er den Generalsekretär vorher darüber unterrichtet. Ein Beobachter ist nicht stimmberechtigt.
@@ -491,17 +493,16 @@ Zahl und die Verfahren ihrer Benennung festgelegten Bedingungen an den
 Sitzungen des Rates, seiner Kommissionen und seiner Arbeitsgruppen als
 Beobachter teilnehmen.
 
-61
-10. Der Rat prüft jedes Jahr den Bericht des Generalsekretärs über die
-PP-98 Umsetzung des von der Konferenz der Regierungsbevollmächtigten angenommenen strategischen Plans und trifft die Massnahmen, die er für geeignet hält.
-61A 10bis. Solange der Rat zu jeder Zeit den von der Konferenz der RegierungsPP-02 bevollmächtigten verabschiedeten Finanzrahmen einhält, kann er im
-Bedarfsfalle den strategischen Plan, der die Grundlage der entsprechenden
 7
 
 0.784.022
 
 Fernmeldeverkehr
 
+61
+10. Der Rat prüft jedes Jahr den Bericht des Generalsekretärs über die
+PP-98 Umsetzung des von der Konferenz der Regierungsbevollmächtigten angenommenen strategischen Plans und trifft die Massnahmen, die er für geeignet hält.
+61A 10bis. Solange der Rat zu jeder Zeit den von der Konferenz der RegierungsPP-02 bevollmächtigten verabschiedeten Finanzrahmen einhält, kann er im Bedarfsfalle den strategischen Plan, der die Grundlage der entsprechenden
 operativen Pläne bildet, überprüfen und aktualisieren und die Mitgliedstaaten und Sektormitglieder davon entsprechend in Kenntnis setzen.
 61B 10ter. Der Rat beschliesst seine eigene Geschäftsordnung.
 PP-02
@@ -517,8 +518,7 @@ PP-02
 entgegen, prüft sie und leitet bei der vorletzten ordentlichen Tagung
 des Rates vor der nächsten Konferenz der Regierungsbevollmächtigten die Erarbeitung eines Entwurfs für einen neuen strategischen
 Plan für die Union ein, wobei er sich auf die Beiträge der Mitgliedstaaten und der Sektormitglieder wie auch auf die Beiträge der beratenden Gruppen für die Sektoren stützt, und erstellt bis spätestens
-vier Monate vor der Konferenz der Regierungsbevollmächtigten
-einen koordinierten Entwurf eines neuen strategischen Plans;
+vier Monate vor der Konferenz der Regierungsbevollmächtigten einen koordinierten Entwurf eines neuen strategischen Plans;
 
 62B
 PP-02
@@ -543,31 +543,38 @@ der Gehälter für die Stellen, die durch Wahl besetzt werden –,
 um sie laufend den Grundgehaltsstufen anzugleichen, die von
 den Vereinten Nationen für die entsprechenden Gruppen des
 gemeinsamen Systems festgelegt sind;
-b) die Grundgehaltsstufen für das Personal der allgemeinen
-Dienste, um sie laufend den Gehältern anzugleichen, die von
-den Vereinten Nationen und den Sonderorganisationen am Sitz
-der Union gezahlt werden;
-c) den Kaufkraftausgleich für die Gruppe der Fachbeamten und
+
+8
+
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+66
+
+b)
+
+67
+
+c)
+
+68
+
+d)
+
+0.784.022
+
+die Grundgehaltsstufen für das Personal der allgemeinen Dienste, um sie laufend den Gehältern anzugleichen, die von den
+Vereinten Nationen und den Sonderorganisationen am Sitz der
+Union gezahlt werden;
+den Kaufkraftausgleich für die Gruppe der Fachbeamten und
 die darüber liegenden Gruppen sowie den Kaufkraftausgleich
 für die Stellen, die durch Wahl besetzt werden, entsprechend
 den für den Sitz der Union gültigen Beschlüssen der Vereinten
 Nationen;
-d) die Zulagen, die das gesamte Personal der Union erhält, und
-
-66
-
-67
-
-68
-8
-
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
-0.784.022
-
+die Zulagen, die das gesamte Personal der Union erhält, und
 zwar in Übereinstimmung mit allen für das gemeinsame System
 der Vereinten Nationen angenommenen Änderungen;
+
 69
 PP-98
 
@@ -610,16 +617,16 @@ das voraussichtliche Budget für die beiden darauf folgenden Jahre
 Konvention erstellten Finanzberichts sind), wobei er die in Bezug
 auf Nummer 50 der Konstitution gefassten Beschlüsse der Konferenz der Regierungsbevollmächtigten und den von dieser Konferenz
 nach Nummer 51 der Konstitution festgesetzten finanziellen Rahmen
-berücksichtigt; er beachtet alle Einsparmöglichkeiten, trägt jedoch
-immer der Verpflichtung der Union Rechnung, so schnell wie möglich zufrieden stellende Ergebnisse zu erzielen. Dabei berücksichtigt
-der Rat die von der Konferenz der Regierungsbevollmächtigten aufgestellten Prioritäten, die im strategischen Plan der Union im Einzelnen erläutert werden, die Stellungnahmen des Koordinierungsausschusses, die in dem in Nummer 86 dieser Konvention genannten
-Bericht des Generalsekretärs dargelegt werden, sowie den in Nummer 101 dieser Konvention genannten Finanzbericht. Der Rat überprüft die Einnahmen und Ausgaben jährlich, um bei Bedarf Anpassungen nach Massgabe der Resolutionen und Entscheidungen der
 9
 
 0.784.022
 
 Fernmeldeverkehr
 
+berücksichtigt; er beachtet alle Einsparmöglichkeiten, trägt jedoch
+immer der Verpflichtung der Union Rechnung, so schnell wie möglich zufrieden stellende Ergebnisse zu erzielen. Dabei berücksichtigt
+der Rat die von der Konferenz der Regierungsbevollmächtigten aufgestellten Prioritäten, die im strategischen Plan der Union im Einzelnen erläutert werden, die Stellungnahmen des Koordinierungsausschusses, die in dem in Nummer 86 dieser Konvention genannten
+Bericht des Generalsekretärs dargelegt werden, sowie den in Nummer 101 dieser Konvention genannten Finanzbericht. Der Rat überprüft die Einnahmen und Ausgaben jährlich, um bei Bedarf Anpassungen nach Massgabe der Resolutionen und Entscheidungen der
 Konferenz der Regierungsbevollmächtigten vorzunehmen;
 74
 
@@ -631,12 +638,10 @@ Konferenz der Regierungsbevollmächtigten vorzulegen;
 75
 PP-98
 
-(9) er trifft die für die Einberufung der Konferenzen oder Versammlungen der Union erforderlichen Vorkehrungen und gibt dem Generalsekretariat und den Sektoren der Union geeignete Richtlinien in
-Bezug auf ihre fachliche und sonstige Unterstützung bei der Vorbereitung und Durchführung der Konferenzen oder Versammlungen,
-und zwar mit Zustimmung der Mehrheit der Mitgliedstaaten, wenn
-es sich um eine weltweite Konferenz oder Versammlung handelt,
-und mit Zustimmung der Mehrheit der zu der betreffenden Region
-gehörenden Mitgliedstaaten, wenn es sich um eine regionale Konferenz handelt;
+(9) er trifft die für die Einberufung der Konferenzen oder Versammlungen der Union erforderlichen Vorkehrungen und gibt dem Generalsekretariat und den Sektoren der Union geeignete Richtlinien in Bezug auf ihre fachliche und sonstige Unterstützung bei der
+Vorbereitung und Durchführung der Konferenzen oder Versammlungen, und zwar mit Zustimmung der Mehrheit der Mitgliedstaaten,
+wenn es sich um eine weltweite Konferenz oder Versammlung handelt, und mit Zustimmung der Mehrheit der zu der betreffenden Region gehörenden Mitgliedstaaten, wenn es sich um eine regionale
+Konferenz handelt;
 
 76
 
@@ -665,9 +670,19 @@ PP-06
 
 (14) er sorgt für die Koordinierung mit allen internationalen Organisationen, die in den Artikeln 49 und 50 der Konstitution erwähnt sind; zu
 diesem Zweck schliesst er im Namen der Union vorläufige Abkommen mit den in Artikel 50 der Konstitution und in den Nummern
-269B und 269C der Konvention erwähnten internationalen Organisationen und mit den Vereinten Nationen in Anwendung des Abkommens zwischen der Organisation der Vereinten Nationen und der
-Internationalen Fernmeldeunion; diese vorläufigen Abkommen müssen nach der einschlägigen Bestimmung des Artikels 8 der Konstitution der nächsten Konferenz der Regierungsbevollmächtigten vorgelegt werden;
+269B und 269C der Konvention erwähnten internationalen Organisationen und mit den Vereinten Nationen in Anwendung des Abkommens zwischen der Organisation der Vereinten Nationen und der In-
 
+10
+
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+0.784.022
+
+ternationalen Fernmeldeunion; diese vorläufigen Abkommen müssen
+nach der einschlägigen Bestimmung des Artikels 8 der Konstitution
+der nächsten Konferenz der Regierungsbevollmächtigten vorgelegt
+werden;
 81
 PP-98
 PP-02
@@ -679,16 +694,7 @@ ihm nützlich erscheinen;
 82
 
 (16) er legt der Konferenz der Regierungsbevollmächtigten einen Bericht
-über die Tätigkeit der Union seit der letzten Konferenz der Regierungsbevollmächtigten vor sowie die Empfehlungen, die er für
-
-10
-
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
-0.784.022
-
-geeignet hält.
+über die Tätigkeit der Union seit der letzten Konferenz der Regierungsbevollmächtigten vor sowie die Empfehlungen, die er für geeignet hält.
 
 Abschnitt 3
 Art. 5
@@ -702,8 +708,7 @@ Generalsekretariat
 
 a)
 
-ist verantwortlich für die allgemeine Verwaltung der Mittel der
-Union; er kann die Verwaltung eines Teils dieser Mittel dem Vizegeneralsekretär sowie den Direktoren der Büros übertragen, gegebenenfalls nach Beratung mit dem Koordinierungsausschuss;
+ist verantwortlich für die allgemeine Verwaltung der Mittel der Union; er kann die Verwaltung eines Teils dieser Mittel dem Vizegeneralsekretär sowie den Direktoren der Büros übertragen, gegebenenfalls nach Beratung mit dem Koordinierungsausschuss;
 
 85
 
@@ -718,8 +723,7 @@ PP-98
 
 c)
 
-erstellt, mit Unterstützung des Koordinierungsausschusses, einen
-Bericht über die Entwicklung des Telekommunikationsumfeldes seit
+erstellt, mit Unterstützung des Koordinierungsausschusses, einen Bericht über die Entwicklung des Telekommunikationsumfeldes seit
 der letzten Konferenz der Regierungsbevollmächtigten, in dem er
 auch Empfehlungen zur zukünftigen Politik und Strategie der Union
 sowie eine Einschätzung ihrer finanziellen Auswirkungen gibt, und
@@ -735,6 +739,14 @@ Prüfung vorlegt;
 87
 
 d)
+
+organisiert die Arbeit des Generalsekretariats und ernennt das Personal dieses Sekretariats, wobei er die von der Konferenz der Regierungsbevollmächtigten gegebenen Richtlinien und die vom Rat erarbeiteten Vorschriften beachtet;
+
+11
+
+0.784.022
+
+Fernmeldeverkehr
 
 87A
 PP-98
@@ -752,17 +764,10 @@ Rat geprüft und verabschiedet;
 
 e)
 
-organisiert die Arbeit des Generalsekretariats und ernennt das Personal dieses Sekretariats, wobei er die von der Konferenz der Regierungsbevollmächtigten gegebenen Richtlinien und die vom Rat erarbeiteten Vorschriften beachtet;
-
 trifft die administrativen Massnahmen für die Büros der Sektoren der
 Union und ernennt das Personal dieser Büros auf der Grundlage der
 vom Direktor des betreffenden Büros getroffenen Auswahl und seiner Vorschläge; die endgültige Entscheidung über Ernennung oder
 Entlassung liegt jedoch beim Generalsekretär;
-11
-
-0.784.022
-
-Fernmeldeverkehr
 
 89
 
@@ -809,8 +814,7 @@ Sitz der Union gerecht zu werden;
 k)
 
 trifft im Einvernehmen mit dem Direktor des betreffenden Büros alle
-für die Konferenzen und Tagungen der Sektoren erforderlichen
-administrativen und finanziellen Vorkehrungen;
+für die Konferenzen und Tagungen der Sektoren erforderlichen administrativen und finanziellen Vorkehrungen;
 
 95
 
@@ -825,6 +829,13 @@ PP-06
 m) bereitet Empfehlungen für die in Nummer 49 der Geschäftsordnung
 der Konferenzen, Versammlungen und Tagungen der Union genannte erste Sitzung der Delegationschefs vor, wobei er die Ergebnisse
 etwaiger regionaler Befragungen berücksichtigt;
+
+12
+
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+0.784.022
 
 97
 
@@ -846,26 +857,17 @@ o)
 trifft die notwendigen Massnahmen für die rechtzeitige Veröffentlichung und Verteilung der Dienstunterlagen, Informationsbulletins
 und anderen Unterlagen und Dokumente, die vom Generalsekretariat
 und von den Sektoren erstellt oder der Union bekannt gegeben wurden oder deren Veröffentlichung von den Konferenzen oder vom Rat
-
-12
-
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
-0.784.022
-
 verlangt wird. Der Rat bringt die Liste der für die Veröffentlichung
 vorgesehenen Unterlagen laufend auf den neuesten Stand, wobei er
 sich mit den betreffenden Konferenzen hinsichtlich der Dienstunterlagen und anderen Dokumente berät, deren Veröffentlichung von
 diesen Konferenzen verlangt wird;
+
 99
 
 p)
 
 gibt regelmässig anhand von gesammelten oder ihm zur Verfügung
-gestellten Informationen, einschliesslich solcher, die er etwa von
-anderen internationalen Organisationen erhält, eine Zeitschrift mit
-allgemeinen Nachrichten und Veröffentlichungen über das Fernmeldewesen heraus;
+gestellten Informationen, einschliesslich solcher, die er etwa von anderen internationalen Organisationen erhält, eine Zeitschrift mit allgemeinen Nachrichten und Veröffentlichungen über das Fernmeldewesen heraus;
 
 100
 PP-98
@@ -879,11 +881,11 @@ Union unter Berücksichtigung des von der Konferenz der Regierungsbevollmächtig
 Budgetentwurf besteht aus einem zusammengefassten Budget, das
 Informationen zum auf den Kosten beruhenden Budget enthält und
 auf die Ergebnisse für die Union ausgerichtet ist; er wird nach den
-Budgetrichtlinien des Generalsekretärs und in zwei Fassungen
-erstellt. Eine Fassung basiert auf dem Nullwachstum der Beitragseinheit, die andere – eventuell nach Entnahmen aus dem Reservefonds – auf dem Wachstum des Budgets, das unter der von der Konferenz der Regierungsbevollmächtigten festgelegten Höchstgrenze
-liegt oder ihr gleich ist. Die das Budget betreffende Entschliessung
-wird allen Mitgliedstaaten nach Genehmigung durch den Rat zur
-Kenntnisnahme zugeleitet;
+Budgetrichtlinien des Generalsekretärs und in zwei Fassungen erstellt. Eine Fassung basiert auf dem Nullwachstum der Beitragseinheit, die andere – eventuell nach Entnahmen aus dem Reservefonds
+– auf dem Wachstum des Budgets, das unter der von der Konferenz
+der Regierungsbevollmächtigten festgelegten Höchstgrenze liegt
+oder ihr gleich ist. Die das Budget betreffende Entschliessung wird
+allen Mitgliedstaaten nach Genehmigung durch den Rat zur Kenntnisnahme zugeleitet;
 
 101
 
@@ -892,6 +894,11 @@ r)
 erstellt mit Unterstützung des Koordinierungsausschusses, in Übereinstimmung mit den Finanzvorschriften, jährlich einen Finanzbericht und legt ihn dem Rat vor. Ein zusammenfassender Finanzbericht und ein zusammenfassender Rechenschaftsbericht werden
 erstellt und der nächsten Konferenz der Regierungsbevollmächtigten
 zur Prüfung und endgültigen Genehmigung vorgelegt;
+13
+
+0.784.022
+
+Fernmeldeverkehr
 
 102
 PP-98
@@ -920,12 +927,6 @@ u)
 
 übt alle sonstigen Tätigkeiten aus, die ihm der Rat überträgt.
 
-13
-
-0.784.022
-
-Fernmeldeverkehr
-
 105
 2. Der Generalsekretär oder der Vizegeneralsekretär darf an den KonferenPP-06 zen der Union in beratender Eigenschaft teilnehmen; der Generalsekretär
 oder sein Vertreter darf an allen anderen Tagungen der Union in beratender
@@ -949,8 +950,7 @@ dieser Organisationen zu sorgen.
 
 108
 
-(3) Der Ausschuss prüft die Ergebnisse der Tätigkeit der Union und
-unterstützt den Generalsekretär bei der Erstellung des in Nummer 86
+(3) Der Ausschuss prüft die Ergebnisse der Tätigkeit der Union und unterstützt den Generalsekretär bei der Erstellung des in Nummer 86
 dieser Konvention genannten Berichts, der dann dem Rat vorgelegt
 wird.
 
@@ -966,7 +966,14 @@ Standpunkte der anderen Mitglieder des Ausschusses mit. Wenn die unter
 solchen Umständen untersuchten Fragen nicht vordringlich, aber dennoch
 wichtig sind, müssen Sie dem Rat während seiner nächsten Tagung zur
 Prüfung vorgelegt werden.
+14
+
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
 110
+
+0.784.022
 
 3. Der Präsident beruft den Ausschuss mindestens einmal im Monat ein; im
 Bedarfsfall kann der Ausschuss auch auf Verlangen zweier seiner Mitglieder
@@ -976,13 +983,6 @@ zusammentreten.
 4. Über die Arbeit des Koordinierungsausschusses wird ein Bericht erstellt,
 PP-02 der den Mitgliedstaaten zur Verfügung gestellt wird.
 PP-06
-
-14
-
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
-0.784.022
 
 Abschnitt 5 Sektor für das Funkwesen
 Art. 7
@@ -1007,13 +1007,11 @@ für den Funkdienst;
 b) jede andere Frage von weltweitem Interesse, für welche die
 Konferenz zuständig ist;
 116
-c) einen Punkt, der sich auf Anweisungen bezieht, die dem Funkregulierungsausschuss und dem Büro für das Funkwesen in
-Bezug auf ihre Tätigkeit zu geben sind, und die Prüfung dieser
-Tätigkeit;
+c) einen Punkt, der sich auf Anweisungen bezieht, die dem Funkregulierungsausschuss und dem Büro für das Funkwesen in Bezug auf ihre Tätigkeit zu geben sind, und die Prüfung dieser Tätigkeit;
 117
 d) die Festlegung der Themen, welche die Funkversammlung und
-PP-98
 die Studienkommissionen für das Funkwesen behandeln sollen,
+PP-98
 sowie die Fragen, welche die Versammlung in Bezug auf die
 zukünftigen Funkkonferenzen untersuchen soll.
 118
@@ -1022,9 +1020,8 @@ PP-98
 
 (2) Der allgemeine Rahmen dieser Tagesordnung sollte vier bis sechs
 Jahre im Voraus festgesetzt werden; die endgültige Tagesordnung
-wird vorzugsweise zwei Jahre vor der Konferenz vom Rat, mit
-Zustimmung der Mehrheit der Mitgliedstaaten, festgesetzt, vorbehaltlich der Nummer 47 dieser Konvention. Diese beiden Fassungen
-der Tagesordnung werden auf der Grundlage der Empfehlungen der
+wird vorzugsweise zwei Jahre vor der Konferenz vom Rat, mit Zustimmung der Mehrheit der Mitgliedstaaten, festgesetzt, vorbehaltlich der Nummer 47 dieser Konvention. Diese beiden Fassungen der
+Tagesordnung werden auf der Grundlage der Empfehlungen der
 weltweiten Funkkonferenz in Anwendung der Nummer 126 dieser
 Konvention erstellt.
 
@@ -1032,6 +1029,12 @@ Konvention erstellt.
 
 (3) Diese Tagesordnung enthält alle Fragen, deren Aufnahme von einer
 Konferenz der Regierungsbevollmächtigten beschlossen worden ist.
+
+15
+
+0.784.022
+
+Fernmeldeverkehr
 
 120
 3. (1) Diese Tagesordnung kann geändert werden:
@@ -1045,16 +1048,10 @@ b) auf Vorschlag des Rates.
 123
 PP-98
 
-(2) Die zur Tagesordnung einer weltweiten Funkkonferenz vorgeschlagenen Änderungen werden nur mit Zustimmung der Mehrheit der
-Mitgliedstaaten endgültig angenommen, vorbehaltlich der Nummer 47 dieser Konvention.
-15
-
-0.784.022
-
 124
 
-Fernmeldeverkehr
-
+(2) Die zur Tagesordnung einer weltweiten Funkkonferenz vorgeschlagenen Änderungen werden nur mit Zustimmung der Mehrheit der
+Mitgliedstaaten endgültig angenommen, vorbehaltlich der Nummer 47 dieser Konvention.
 4. Die Konferenz hat ausserdem folgende Aufgaben:
 
 125
@@ -1076,18 +1073,17 @@ Jahren und schätzt die finanziellen Auswirkungen dieser Konferenzen ab;
 
 5. Der Präsident und die Vizepräsidenten der Funkversammlung und die
 Vorsitzenden und Vizevorsitzenden der einschlägigen Studienkommission(en) dürfen an der zugehörigen weltweiten Funkkonferenz teilnehmen.
+Art. 8
 
 129
+
+Funkversammlung
 
 1. Eine Funkversammlung behandelt Empfehlungen zu Fragen, die sie nach
 ihren eigenen Verfahren angenommen hat oder die ihr von der Konferenz
 der Regierungsbevollmächtigten, einer anderen Konferenz, vom Rat oder
 vom Funkregulierungsausschuss vorgelegt werden, und gibt gegebenenfalls
 zu diesen Fragen Empfehlungen heraus.
-
-Art. 8
-
-Funkversammlung
 
 129A 1bis. Die Funkversammlung ist befugt, die gemäss Nummer 145A der KonPP-02 stitution für die Abwicklung der Sektortätigkeiten geltenden Arbeitsmethoden und Verfahren zu verabschieden.
 130
@@ -1105,12 +1101,19 @@ Beratenden Gruppe für das Funkwesen;
 132
 
 (2) sie genehmigt das aufgrund der Prüfung der in Untersuchung befindlichen und der neuen Fragen erstellte Arbeitsprogramm, bestimmt
-die Reihenfolge und die Dringlichkeit dieser Fragen, schätzt die
-finanziellen Auswirkungen ihrer Untersuchung ab und legt die Frist
+die Reihenfolge und die Dringlichkeit dieser Fragen, schätzt die fi-
+
+16
+
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+0.784.022
+
+nanziellen Auswirkungen ihrer Untersuchung ab und legt die Frist
 fest, binnen deren die Studien abgeschlossen sein müssen, wobei sie
 darauf achten muss, dass die Anforderungen an die Ressourcen der
 Union auf ein Mindestmass begrenzt werden;
-
 133
 
 (3) sie entscheidet aufgrund des in Nummer 132 erwähnten genehmigten
@@ -1120,17 +1123,8 @@ werden sollen, und weist ihnen die zu untersuchenden Fragen zu;
 
 134
 
-(4) sie fasst so weit wie möglich die Fragen zusammen, die für die
+(4) sie fasst so weit wie möglich die Fragen zusammen, die für die Entwicklungsländer von Interesse sind, um ihre Beteiligung an der Untersuchung dieser Fragen zu erleichtern;
 
-16
-
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
-0.784.022
-
-Entwicklungsländer von Interesse sind, um ihre Beteiligung an der
-Untersuchung dieser Fragen zu erleichtern;
 135
 
 (5) sie berät in Angelegenheiten, die in ihre Zuständigkeit fallen und zu
@@ -1180,6 +1174,12 @@ werden sollen, vorausgesetzt, dass diese Richtlinien den Interessen anderer
 Regionen nicht zuwiderlaufen. Von einer solchen Konferenz dürfen nur die
 Fragen erörtert werden, die auf ihrer Tagesordnung stehen. Die Bestimmungen der Nummern 118–123 dieser Konvention gelten auch für die regionalen
 Funkkonferenzen, aber nur in Bezug auf die Mitgliedstaaten der betreffenden Region.
+17
+
+0.784.022
+
+Fernmeldeverkehr
+
 Art. 10
 
 Funkregulierungsausschuss
@@ -1190,16 +1190,10 @@ PP-98
 140
 2. Zusätzlich zu den in Artikel 14 der Konstitution genannten Aufgaben
 PP-02 prüft der Ausschuss:
-(1) die Berichte des Direktors des Büros für das Funkwesen über auf
-Ersuchen einer oder mehrerer betroffener Verwaltungen durchge17
-
-0.784.022
-
-Fernmeldeverkehr
-
-führte Untersuchungen von Fällen schädlicher Störungen und arbeitet die notwendigen Empfehlungen aus;
-(2) ferner unabhängig vom Büro auf Ersuchen einer oder mehrerer
-betroffener Verwaltungen die Einsprüche gegen die Entscheidungen
+(1) die Berichte des Direktors des Büros für das Funkwesen über auf Ersuchen einer oder mehrerer betroffener Verwaltungen durchgeführte
+Untersuchungen von Fällen schädlicher Störungen und arbeitet die
+notwendigen Empfehlungen aus;
+(2) ferner unabhängig vom Büro auf Ersuchen einer oder mehrerer betroffener Verwaltungen die Einsprüche gegen die Entscheidungen
 des Büros für das Funkwesen in Bezug auf Frequenzzuteilungen.
 141
 3. Die Mitglieder des Ausschusses sind verpflichtet, an den FunkkonferenPP-02 zen in beratender Eigenschaft teilzunehmen. In diesem Falle dürfen sie an
@@ -1225,7 +1219,14 @@ den geordneten Ablauf der Rechtsprechung behindern könnte und die Interessen de
 nehmen.
 143
 
+18
+
 5. Die Arbeitsweise des Ausschusses ist folgende:
+
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+0.784.022
 
 144
 
@@ -1240,17 +1241,9 @@ Sitz der Union höchstens vier Tagungen von maximal fünf Tagen ab,
 bei denen mindestens zwei Drittel der Mitglieder anwesend sein
 müssen. Er darf sich zur Erledigung seiner Aufgaben auch moderner
 Kommunikationsmittel bedienen. Sofern er es für erforderlich hält
-und je nach den anstehenden Fragen, kann er weitere Sitzungen an-
-
-18
-
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
-0.784.022
-
-beraumen, und die Sitzungen dürfen im Ausnahmefall bis zu zwei
+und je nach den anstehenden Fragen, kann er weitere Sitzungen anberaumen, und die Sitzungen dürfen im Ausnahmefall bis zu zwei
 Wochen dauern.
+
 146
 
 (3) Der Ausschuss muss bestrebt sein, seine Beschlüsse einstimmig zu
@@ -1285,22 +1278,37 @@ Themen, die in den Entschliessungen und Empfehlungen der weltweiten Funkkonferen
 
 150
 PP-98
-151
-PP-98
 
 (2) Vorbehaltlich der Nummer 158 erstreckt sich die Behandlung der
 oben erwähnten Fragen und Themen im Wesentlichen auf:
-a) die Nutzung des Funkfrequenzspektrums im terrestrischen
-Funkverkehr und im Weltraumfunkverkehr und die Nutzung
-der Umlaufbahn der geostationären Satelliten sowie anderer
-Umlaufbahnen;
-b) die Merkmale und die Leistungsfähigkeit von Funksystemen;
-c) das Betreiben von Funkstellen;
-d) die funktechnischen Aspekte bei Not- und Sicherheitsangelegenheiten.
+
+19
+
+0.784.022
+
+Fernmeldeverkehr
+
+151
+PP-98
+
+a)
 
 152
 153
 154
+
+b)
+c)
+d)
+
+die Nutzung des Funkfrequenzspektrums im terrestrischen
+Funkverkehr und im Weltraumfunkverkehr und die Nutzung
+der Umlaufbahn der geostationären Satelliten sowie anderer
+Umlaufbahnen;
+die Merkmale und die Leistungsfähigkeit von Funksystemen;
+das Betreiben von Funkstellen;
+die funktechnischen Aspekte bei Not- und Sicherheitsangelegenheiten.
+
 155
 PP-98
 
@@ -1312,14 +1320,9 @@ werden.
 156
 
 3. Die Studienkommissionen für das Funkwesen übernehmen auch die
-19
-
-0.784.022
-
-Fernmeldeverkehr
-
 vorbereitenden Studien zu technischen, betrieblichen und verfahrensmässigen Fragen, die von den weltweiten und den regionalen Funkkonferenzen
 behandelt werden sollen, und sie erstellen diesbezügliche Berichte entsprechend dem hierfür von einer Funkversammlung angenommenen Arbeitsprogramm oder nach den vom Rat gegebenen Richtlinien.
+
 157
 
 4. Jede Studienkommission erstellt für die Funkversammlung einen Bericht
@@ -1345,9 +1348,16 @@ sowohl im regionalen als auch im internationalen Bereich der Untersuchung
 der Fragen und der Ausarbeitung der Empfehlungen, die mit dem Aufbau,
 der Entwicklung und der Verbesserung des Fernmeldewesens in den Entwicklungsländern unmittelbar zusammenhängen, gebührende Aufmerksamkeit schenken. Unter Berücksichtigung dessen, dass die Union ihre Vorrangstellung auf dem Gebiet des Fernmeldewesens behaupten muss, tragen sie
 bei ihrer Arbeit der Arbeit der nationalen und regionalen sowie der anderen
+
+20
+
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+0.784.022
+
 internationalen Organisationen, die sich mit dem Funkwesen befassen,
 gebührend Rechnung und arbeiten mit ihnen zusammen.
-
 160
 
 7. Um die Überprüfung der Tätigkeit des Sektors für das Funkwesen zu
@@ -1363,13 +1373,6 @@ Beratende Gruppe für das Funkwesen
 160A 1. An den Arbeiten der Beratenden Gruppe für das Funkwesen können sich
 PP-98 die Vertreter der Verwaltungen der Mitgliedstaaten und die Vertreter der
 PP-02 Sektormitglieder sowie die Vorsitzenden der Studienkommissionen und der
-20
-
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
-0.784.022
-
 anderen Gruppen beteiligen; die Beratende Gruppe handelt durch ihren
 Direktor.
 160B 2. Die Beratende Gruppe für das Funkwesen:
@@ -1404,8 +1407,7 @@ PP-98
 160F
 PP-98
 
-(4) empfiehlt Massnahmen, die insbesondere darauf abzielen, die
-Zusammenarbeit und die Koordinierung mit anderen Standardisierungsgremien, mit dem Sektor für die Standardisierung im Fernmeldewesen, dem Sektor für die Entwicklung des Fernmeldewesens und
+(4) empfiehlt Massnahmen, die insbesondere darauf abzielen, die Zusammenarbeit und die Koordinierung mit anderen Standardisierungsgremien, mit dem Sektor für die Standardisierung im Fernmeldewesen, dem Sektor für die Entwicklung des Fernmeldewesens und
 mit dem Generalsekretariat zu fördern;
 
 160G
@@ -1417,9 +1419,14 @@ PP-98
 
 (6) erstellt für den Direktor des Büros für das Funkwesen einen Bericht
 über die hinsichtlich der genannten Punkte ergriffenen Massnahmen.
+21
+
+0.784.022
 
 160I
 PP-02
+
+Fernmeldeverkehr
 
 (7) erarbeitet einen für die Funkversammlung bestimmten Bericht über
 die Fragen, die ihm gemäss Nummer 137A dieser Konvention übertragen wurden, und übermittelt ihn an den Direktor zur Vorlage an
@@ -1442,25 +1449,12 @@ aufgeführt sind.
 163
 164
 PP-98
-
-(1) in Bezug auf die Funkkonferenzen:
-a) Er koordiniert die vorbereitenden Arbeiten der Studienkommissionen, der anderen Gruppen und des Büros, teilt den Mitglied21
-
-0.784.022
-
-Fernmeldeverkehr
-
 PP-02
 
 165
 PP-02
 
-b)
-
 166
-
-c)
-
 167
 168
 
@@ -1470,48 +1464,37 @@ PP-02
 170
 PP-02
 
-171
-
-172
-
 22
 
-staaten und den Sektorenmitgliedern die Ergebnisse dieser
-Arbeiten mit, sammelt ihre Stellungnahmen dazu und legt der
+(1) in Bezug auf die Funkkonferenzen:
+a) Er koordiniert die vorbereitenden Arbeiten der Studienkommissionen, der anderen Gruppen und des Büros, teilt den Mitgliedstaaten und den Sektorenmitgliedern die Ergebnisse dieser Arbeiten mit, sammelt ihre Stellungnahmen dazu und legt der
 Konferenz einen zusammenfassenden Bericht vor, der auch
 Vorschläge mit Regelungscharakter enthalten kann;
-er nimmt kraft seines Amtes an den Beratungen der Funkkonferenzen, der Funkversammlung sowie der Studienkommissionen
-für das Funkwesen und anderer Gruppen teil, jedoch nur in
-beratender Eigenschaft. Der Direktor trifft alle für die Vorbereitung der Funkkonferenzen und der Tagungen des Sektors für
+b) er nimmt kraft seines Amtes an den Beratungen der Funkkonferenzen, der Funkversammlung sowie der Studienkommissionen
+für das Funkwesen und anderer Gruppen teil, jedoch nur in beratender Eigenschaft. Der Direktor trifft alle für die Vorbereitung der Funkkonferenzen und der Tagungen des Sektors für
 das Funkwesen notwendigen Massnahmen, wobei er das Generalsekretariat nach Nummer 94 dieser Konvention sowie erforderlichenfalls die anderen Sektoren der Union befragt und die
 Richtlinien des Rates für die Durchführung dieser Vorbereitung
 gebührend berücksichtigt;
-er unterstützt die Entwicklungsländer bei den Vorbereitungsarbeiten zu den Funkkonferenzen;
-
+c) er unterstützt die Entwicklungsländer bei den Vorbereitungsarbeiten zu den Funkkonferenzen;
 (2) in Bezug auf den Funkregulierungsausschuss:
 a) Er arbeitet Entwürfe für Verfahrensregeln aus und legt sie dem
-Funkregulierungsausschuss zur Genehmigung vor; diese Entwürfe müssen unter anderem die für die Anwendung der
-Bestimmungen der Vollzugsordnung für den Funkdienst notwendigen Berechnungsverfahren und Daten enthalten;
+Funkregulierungsausschuss zur Genehmigung vor; diese Entwürfe müssen unter anderem die für die Anwendung der Bestimmungen der Vollzugsordnung für den Funkdienst notwendigen Berechnungsverfahren und Daten enthalten;
 b) er übermittelt allen Mitgliedstaaten die Verfahrensregeln des
 Ausschusses, sammelt die dazu von den Verwaltungen eingegangenen Stellungnahmen und legt sie dem Ausschuss vor;
 c) er bearbeitet in Anwendung der einschlägigen Bestimmungen
 der Vollzugsordnung für den Funkdienst, der regionalen Vereinbarungen und den zugehörigen Verfahrensregeln die von den
 Verwaltungen übermittelten Angaben und bereitet sie gegebenenfalls zur Veröffentlichung in geeigneter Form vor;
-d) er wendet die vom Ausschuss genehmigten Verfahrensregeln
-an, erarbeitet und veröffentlicht Beschlüsse auf der Grundlage
-dieser Verfahrensregeln und, falls eine Verwaltung eine Überprüfung eines Beschlusses beantragt, die nach den genannten
-Verfahrensregeln nicht durchgeführt werden kann, befasst er
-den Ausschuss mit dieser Überprüfung;
-e) er nimmt die systematische Eintragung und Registrierung der
-Frequenzzuteilungen und gegebenenfalls der zugehörigen
-Merkmale der Umlaufbahnen nach den einschlägigen Bestimmungen der Vollzugsordnung für den Funkdienst vor und bringt
-die Internationale Frequenzhauptkartei laufend auf den neuesten
-Stand; er überprüft die Eintragungen in dieser Frequenzhauptkartei, um diejenigen Eintragungen, die nicht die tatsächliche
-Benutzung des Funkfrequenzspektrums wiedergeben, im Einvernehmen mit der betreffenden Verwaltung je nach Fall zu
-berichtigen oder zu streichen;
 
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
+
+171
+
+d)
+
+172
+
+e)
 
 173
 
@@ -1523,6 +1506,17 @@ g)
 
 0.784.022
 
+er wendet die vom Ausschuss genehmigten Verfahrensregeln
+an, erarbeitet und veröffentlicht Beschlüsse auf der Grundlage
+dieser Verfahrensregeln und, falls eine Verwaltung eine Überprüfung eines Beschlusses beantragt, die nach den genannten
+Verfahrensregeln nicht durchgeführt werden kann, befasst er
+den Ausschuss mit dieser Überprüfung;
+er nimmt die systematische Eintragung und Registrierung der
+Frequenzzuteilungen und gegebenenfalls der zugehörigen
+Merkmale der Umlaufbahnen nach den einschlägigen Bestimmungen der Vollzugsordnung für den Funkdienst vor und bringt
+die Internationale Frequenzhauptkartei laufend auf den neuesten
+Stand; er überprüft die Eintragungen in dieser Frequenzhauptkartei, um diejenigen Eintragungen, die nicht die tatsächliche
+Benutzung des Funkfrequenzspektrums wiedergeben, im Einvernehmen mit der betreffenden Verwaltung je nach Fall zu berichtigen oder zu streichen;
 er hilft auf Antrag einer oder mehrerer beteiligter Verwaltungen
 bei der Lösung von Fällen schädlicher Störungen, führt erforderlichenfalls Untersuchungen durch und erstellt einen Bericht
 mit Empfehlungsentwürfen für die betreffenden Verwaltungen,
@@ -1532,15 +1526,13 @@ er handelt als leitender Sekretär des Ausschusses;
 175
 PP-02
 
-(3) er koordiniert die Arbeiten der Studienkommissionen für das Funkwesen und anderer Gruppen und ist für die Organisation dieser
-Arbeiten verantwortlich;
+(3) er koordiniert die Arbeiten der Studienkommissionen für das Funkwesen und anderer Gruppen und ist für die Organisation dieser Arbeiten verantwortlich;
 
 175A
 PP-98
 
 (3bis) er lässt der Beratenden Gruppe für das Funkwesen die erforderliche Unterstützung zukommen und erstattet den Mitgliedstaaten und
-den Sektormitgliedern sowie dem Rat jährlich Bericht über die
-Ergebnisse der Arbeiten der beratenden Gruppe;
+den Sektormitgliedern sowie dem Rat jährlich Bericht über die Ergebnisse der Arbeiten der beratenden Gruppe;
 
 175B
 PP-98
@@ -1555,37 +1547,11 @@ PP-98
 
 (4) Der Direktor hat ausserdem folgende Aufgaben:
 a) Er führt Untersuchungen durch, um unter Berücksichtigung der
-Bedürfnisse der um Hilfe ersuchenden Mitgliedstaaten, der
-besonderen Bedürfnisse der Entwicklungsländer sowie der besonderen geographischen Lage bestimmter Länder Ratschläge
-zu erteilen, die darauf abzielen, dass der Betrieb einer möglichst
+Bedürfnisse der um Hilfe ersuchenden Mitgliedstaaten, der besonderen Bedürfnisse der Entwicklungsländer sowie der besonderen geographischen Lage bestimmter Länder Ratschläge zu
+erteilen, die darauf abzielen, dass der Betrieb einer möglichst
 grossen Anzahl von Funkkanälen in denjenigen Teilen des
 Funkfrequenzspektrums, in denen schädliche Störungen auftreten können, sowie die gerechte, wirksame und wirtschaftliche
-Nutzung der Umlaufbahn der geostationären Satelliten und
-anderer Umlaufbahnen gewährleistet sind;
-b) er tauscht mit den Mitgliedstaaten und den Sektormitgliedern
-Daten in maschinenlesbarer Form und in anderen Formen aus,
-erstellt und aktualisiert laufend die Dokumente und Datenbanken des Sektors für das Funkwesen und sorgt erforderlichenfalls
-im Einvernehmen mit dem Generalsekretär für ihre Veröffentlichung in den Sprachen der Union nach Nummer 172 der Konstitution;
-c) er bringt die erforderlichen Unterlagen laufend auf den neuesten
-Stand;
-d) er gibt in einem der weltweiten Funkkonferenz vorgelegten
-Bericht Rechenschaft über die Tätigkeit des Sektors seit der
-letzten Konferenz; ist keine weltweite Funkkonferenz geplant,
-so wird dem Rat und – zur Information – auch den Mitgliedstaaten und den Sektormitgliedern ein Bericht über die Tätigkeit
-des Sektors seit der letzten Konferenz vorgelegt;
-e) er erstellt einen auf den Kosten beruhenden Budgetansatz, der
-dem Bedarf des Sektors für das Funkwesen entspricht, und
-
-178
-PP-98
-PP-06
-
-179
-180
-PP-98
-PP-02
-
-181
+Nutzung der Umlaufbahn der geostationären Satelliten und anderer Umlaufbahnen gewährleistet sind;
 
 23
 
@@ -1593,12 +1559,44 @@ PP-02
 
 Fernmeldeverkehr
 
+178
+PP-98
+PP-06
+
+b)
+
+179
+
+c)
+
+180
+PP-98
+PP-02
+
+d)
+
+181
+
+e)
+
 181A
 PP-98
 PP-02
 
 f)
 
+er tauscht mit den Mitgliedstaaten und den Sektormitgliedern
+Daten in maschinenlesbarer Form und in anderen Formen aus,
+erstellt und aktualisiert laufend die Dokumente und Datenbanken des Sektors für das Funkwesen und sorgt erforderlichenfalls
+im Einvernehmen mit dem Generalsekretär für ihre Veröffentlichung in den Sprachen der Union nach Nummer 172 der Konstitution;
+er bringt die erforderlichen Unterlagen laufend auf den neuesten
+Stand;
+er gibt in einem der weltweiten Funkkonferenz vorgelegten Bericht Rechenschaft über die Tätigkeit des Sektors seit der letzten Konferenz; ist keine weltweite Funkkonferenz geplant, so
+wird dem Rat und – zur Information – auch den Mitgliedstaaten
+und den Sektormitgliedern ein Bericht über die Tätigkeit des
+Sektors seit der letzten Konferenz vorgelegt;
+er erstellt einen auf den Kosten beruhenden Budgetansatz, der
+dem Bedarf des Sektors für das Funkwesen entspricht, und
 übermittelt ihn dem Generalsekretär, damit er vom Koordinierungsausschuss geprüft und in das Budget der Union übernommen wird;
 er erstellt jedes Jahr einen gleitenden operativen Vierjahresplan
 für das darauf folgende Jahr und die drei weiteren Jahre, in dem
@@ -1618,6 +1616,13 @@ Generalsekretär.
 4. Der Direktor leistet dem Sektor für die Entwicklung des Fernmeldewesens im Rahmen der Bestimmungen der Konstitution und dieser Konvention
 die notwendige technische Hilfe.
 
+24
+
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+0.784.022
+
 Abschnitt 6
 Sektor für die Standardisierung im Fernmeldewesen
 PP-98 Art. 13
@@ -1635,34 +1640,26 @@ zu verabschieden;
 2. Die Fragen, die eine weltweite Versammlung für die Standardisierung im
 PP-98 Fernmeldewesen zu untersuchen hat und über die Empfehlungen herausgegeben werden, sind diejenigen, die sie nach ihren eigenen Verfahren
 angenommen hat oder die ihr von der Konferenz der Regierungsbevollmächtigten, einer anderen Konferenz oder vom Rat vorgelegt werden.
-186
 3. Nach Nummer 104 der Konstitution hat die Versammlung folgende
+186
 PP-98 Aufgaben:
 187
 PP-98
 PP-02
-
-24
 
 a)
 
 Sie prüft die nach Nummer 194 dieser Konvention erstellten Berichte der Studienkommissionen und genehmigt, ändert oder verwirft die
 in diesen Berichten enthaltenen Empfehlungsentwürfe, und sie prüft
 die nach den Nummern 197H und 197I dieser Konvention erstellten
-
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
-0.784.022
-
 Berichte der Beratenden Gruppe für die Standardisierung im Fernmeldewesen;
+
 188
 
 b)
 
 sie genehmigt das aufgrund der Prüfung der in Untersuchung befindlichen und der neuen Fragen erstellte Arbeitsprogramm, bestimmt
-die Reihenfolge und die Dringlichkeit dieser Fragen, schätzt die
-finanziellen Auswirkungen ihrer Untersuchung ab und legt die Frist
+die Reihenfolge und die Dringlichkeit dieser Fragen, schätzt die finanziellen Auswirkungen ihrer Untersuchung ab und legt die Frist
 fest, binnen deren die Studien abgeschlossen sein müssen, wobei sie
 darauf achten muss, dass die Anforderungen an die Ressourcen der
 Union auf ein Mindestmass begrenzt werden;
@@ -1690,6 +1687,12 @@ e)
 
 sie prüft und genehmigt den Bericht des Direktors über die Tätigkeit
 des Sektors seit der letzten Konferenz.
+
+25
+
+0.784.022
+
+Fernmeldeverkehr
 
 191A
 PP-02
@@ -1723,13 +1726,7 @@ im Fernmeldewesen
 1. (1) Die Studienkommissionen für die Standardisierung im FernmeldePP-98
 wesen behandeln Fragen, die nach einem von der weltweiten Versammlung für die Standardisierung im Fernmeldewesen festgelegten
 Verfahren angenommen wurden, und arbeiten diesbezügliche Empfehlungsentwürfe aus, die nach dem in den Nummern 246A–247
-dieser Konvention dargelegten Verfahren angenommen werden müs25
-
-0.784.022
-
-Fernmeldeverkehr
-
-sen.
+dieser Konvention dargelegten Verfahren angenommen werden müssen.
 193
 
 (2) Vorbehaltlich der Nummer 195 behandeln die Studienkommissionen
@@ -1747,6 +1744,13 @@ die Standardisierung im Fernmeldewesen einen Bericht über den
 Fortgang der Arbeiten, über die in Übereinstimmung mit dem Befragungsverfahren nach Nummer 192 angenommenen Empfehlungen
 und über die Entwürfe für neue oder revidierte Empfehlungen, die
 von der Versammlung geprüft werden müssen.
+
+26
+
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+0.784.022
 
 195
 
@@ -1777,13 +1781,6 @@ ihnen zusammen.
 PP-98 im Fernmeldewesen zu erleichtern, sollten geeignete Massnahmen zur
 Förderung der Zusammenarbeit und der Koordinierung mit anderen Organisationen, die sich mit Standardisierung befassen, mit dem Sektor für das
 Funkwesen und dem Sektor für die Entwicklung des Fernmeldewesens
-26
-
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
-0.784.022
-
 getroffen werden. Eine weltweite Versammlung für die Standardisierung im
 Fernmeldewesen legt die besonderen Verpflichtungen, die Bedingungen für
 die Mitwirkung und die Verfahrensgrundsätze für die Durchführung solcher
@@ -1795,6 +1792,13 @@ PP-98 Fernmeldewesen können sich die Vertreter der Verwaltungen der MitgliedPP-
 Studienkommissionen und anderen Gruppen beteiligen.
 197B 2. Die Beratende Gruppe für die Standardisierung im Fernmeldewesen:
 PP-98
+
+27
+
+0.784.022
+
+Fernmeldeverkehr
+
 197C
 PP-98
 
@@ -1825,10 +1829,8 @@ PP-98
 197F
 PP-98
 
-(4) empfiehlt Massnahmen, die insbesondere darauf abzielen, die
-Zusammenarbeit und die Koordinierung mit anderen zuständigen
-Einrichtungen sowie mit dem Sektor für das Funkwesen, dem Sektor
-für die Entwicklung des Fernmeldewesens und mit dem Generalsekretariat zu fördern;
+(4) empfiehlt Massnahmen, die insbesondere darauf abzielen, die Zusammenarbeit und die Koordinierung mit anderen zuständigen Einrichtungen sowie mit dem Sektor für das Funkwesen, dem Sektor für
+die Entwicklung des Fernmeldewesens und mit dem Generalsekretariat zu fördern;
 
 197G
 PP-98
@@ -1851,16 +1853,6 @@ Fernmeldewesen einen Bericht über die Angelegenheiten, die ihr
 nach Nummer 191A zugewiesen wurden, und übermittelt ihn dann
 dem Direktor, der ihn der Versammlung vorlegt.
 
-27
-
-0.784.022
-
-Fernmeldeverkehr
-
-Art. 15
-
-Büro für die Standardisierung im Fernmeldewesen
-
 198
 
 1. Der Direktor des Büros für die Standardisierung im Fernmeldewesen
@@ -1870,6 +1862,10 @@ im Fernmeldewesen.
 199
 
 2. Der Direktor hat insbesondere folgende Aufgaben:
+
+Art. 15
+
+Büro für die Standardisierung im Fernmeldewesen
 
 200
 PP-98
@@ -1890,11 +1886,18 @@ b)
 
 er nimmt kraft seines Amtes an den Beratungen der weltweiten Versammlungen für die Standardisierung im Fernmeldewesen und der
 Studienkommissionen und anderen Gruppen teil, jedoch nur in beratender Eigenschaft. Der Direktor trifft alle für die Vorbereitung der
+
+28
+
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+0.784.022
+
 Versammlungen und Tagungen des Sektors für die Standardisierung
 im Fernmeldewesen erforderlichen Massnahmen, wobei er nach
 Nummer 94 dieser Konvention das Generalsekretariat und erforderlichenfalls die andern Sektoren der Union befragt und die Richtlinien
 des Rates für die Durchführung dieser Vorbereitung gebührend berücksichtigt;
-
 202
 PP-98
 
@@ -1928,20 +1931,12 @@ sowie den Mitgliedstaaten und den Sektormitgliedern einen Bericht
 über die Tätigkeit des Sektors während der zwei Jahre nach der letzten Versammlung vor, es sei denn, es wird eine zweite Versammlung
 einberufen;
 
-28
-
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
-0.784.022
-
 205
 
 f)
 
 er erstellt einen auf den Kosten beruhenden Budgetansatz, der dem
-Bedarf des Sektors für die Standardisierung im Fernmeldewesen entspricht, und übermittelt ihn dem Generalsekretär, damit er vom
-Koordinierungsausschuss geprüft und in das Budget der Union übernommen wird;
+Bedarf des Sektors für die Standardisierung im Fernmeldewesen entspricht, und übermittelt ihn dem Generalsekretär, damit er vom Koordinierungsausschuss geprüft und in das Budget der Union übernommen wird;
 
 205A
 PP-98
@@ -1951,8 +1946,8 @@ g)
 
 er erstellt jedes Jahr einen gleitenden operativen Vierjahresplan für
 das darauf folgende Jahr und die drei weiteren Jahre, in dem auch
-die finanziellen Auswirkungen der Tätigkeiten, die das Büro zur
-Unterstützung des Sektors ausführen muss, dargestellt werden; dieser operative Vierjahresplan wird von der Beratenden Gruppe für die
+die finanziellen Auswirkungen der Tätigkeiten, die das Büro zur Unterstützung des Sektors ausführen muss, dargestellt werden; dieser
+operative Vierjahresplan wird von der Beratenden Gruppe für die
 Standardisierung im Fernmeldewesen nach Artikel 14A dieser Konvention geprüft und jedes Jahr vom Rat geprüft und verabschiedet;
 
 205B
@@ -1963,8 +1958,14 @@ h)
 er lässt der Beratenden Gruppe für die Standardisierung im Fernmeldewesen die erforderliche Unterstützung zukommen und erstattet
 den Mitgliedstaaten und den Sektormitgliedern sowie dem Rat jährlich Bericht über die Ergebnisse ihrer Arbeiten;
 
+29
+
+0.784.022
+
 205C
 PP-98
+
+Fernmeldeverkehr
 
 i)
 
@@ -1993,21 +1994,15 @@ Konferenzen für die Entwicklung des Fernmeldewesens
 207A 1. Die weltweite Konferenz zur Entwicklung des Fernmeldewesens ist
 PP-02 befugt, die Arbeitsmethoden und Verfahren für die Abwicklung der Tätigkeiten ihres Sektors gemäss Nummer 145A der Konstitution festzulegen.
 208
-209
-PP-06
 
 1bis. Die Konferenzen für die Entwicklung des Fernmeldewesens haben nach
 Nummer 118 der Konstitution folgende Aufgaben:
+
+209
+PP-06
+
 a)
 
-Die weltweiten Konferenzen für die Entwicklung des Fernmeldewesens erstellen Arbeitsprogramme und Richtlinien für die Erarbeitung von Fragen und Prioritäten in Zusammenhang mit der Entwicklung des Fernmeldewesens und geben dem Sektor für die
-29
-
-0.784.022
-
-Fernmeldeverkehr
-
-Entwicklung des Fernmeldewesens Leitlinien für sein Arbeitsprogramm. Sie entscheiden aufgrund der oben genannten Arbeitsprogramme über die Weiterführung oder Auflösung bestehender Studienkommissionen oder über die Bildung neuer Studienkommissionen und weisen ihnen die zu prüfenden Fragen zu;
 209A
 PP-02
 
@@ -2025,8 +2020,18 @@ PP-02
 
 b)
 
+30
+
+Die weltweiten Konferenzen für die Entwicklung des Fernmeldewesens erstellen Arbeitsprogramme und Richtlinien für die Erarbeitung von Fragen und Prioritäten in Zusammenhang mit der Entwicklung des Fernmeldewesens und geben dem Sektor für die
+Entwicklung des Fernmeldewesens Leitlinien für sein Arbeitsprogramm. Sie entscheiden aufgrund der oben genannten Arbeitsprogramme über die Weiterführung oder Auflösung bestehender Studienkommissionen oder über die Bildung neuer Studienkommissionen und weisen ihnen die zu prüfenden Fragen zu;
+
 die regionalen Konferenzen für die Entwicklung des Fernmeldewesens prüfen die Fragen und Prioritäten mit Bezug auf die Entwicklung des Fernmeldewesens unter Berücksichtigung der Erfordernisse und Besonderheiten des Fernmeldewesens in der betroffenen Region; sie dürfen auch den weltweiten Konferenzen für die
 Entwicklung des Fernmeldewesens Empfehlungen vorlegen;
+
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+0.784.022
 
 211
 
@@ -2037,8 +2042,7 @@ Ziele und Strategien für eine ausgewogene Entwicklung des weltweiten und des re
 dem Ausbau und der Modernisierung der Netze und Dienste in den
 Entwicklungsländern sowie der Mobilisierung der hierfür erforderlichen Ressourcen besondere Aufmerksamkeit schenken. Auf diesen
 Konferenzen sollen allgemeinpolitische, organisatorische, betriebliche, ordnungspolitische, technische und finanzielle Fragen und
-damit verbundene Aspekte behandelt werden, einschliesslich der
-Erschliessung neuer Finanzierungsquellen und ihrer Nutzung;
+damit verbundene Aspekte behandelt werden, einschliesslich der Erschliessung neuer Finanzierungsquellen und ihrer Nutzung;
 
 212
 
@@ -2060,15 +2064,7 @@ Region gehörenden Mitgliedstaaten dem Rat zur Genehmigung vor, vorbehaltlich de
 PP-98 Fragen, die in ihre Zuständigkeit fallen, der Beratenden Gruppe für die
 PP-02 Entwicklung des Fernmeldewesens übertragen und auf die in Bezug auf
 diese Fragen empfohlenen Massnahmen hinweisen.
-
-30
-
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
 Art. 17
-
-0.784.022
 
 Studienkommissionen für die Entwicklung
 des Fernmeldewesens
@@ -2089,9 +2085,14 @@ Entwicklungsländer und arbeiten aufgabenorientiert.
 Fernmeldewesen und der Sektor für die Entwicklung des Fernmeldewesens
 überprüfen ständig, unter Berücksichtigung der Nummer 119 der Konstitution, die behandelten Fragen, um die Arbeit einvernehmlich aufzuteilen, die
 Bemühungen zu harmonisieren und die Koordinierung zu verbessern. Die
-Sektoren nehmen geeignete Verfahren an, damit sie rechtzeitig und wirkungsvoll die Arbeiten überprüfen und eine Einigung über die Aufteilung
-erzielen können.
+Sektoren nehmen geeignete Verfahren an, damit sie rechtzeitig und wir31
 
+0.784.022
+
+Fernmeldeverkehr
+
+kungsvoll die Arbeiten überprüfen und eine Einigung über die Aufteilung
+erzielen können.
 215A 3. Jede Studienkommission für die Entwicklung des Fernmeldewesens
 PP-98 erstellt für die weltweite Konferenz für die Entwicklung des Fernmeldewesens einen Bericht über den Fortgang der Arbeiten sowie über die Entwürfe für neue oder revidierte Empfehlungen, die von der Konferenz geprüft
 werden müssen.
@@ -2124,15 +2125,10 @@ PP-02
 
 (1bis) prüft die Durchführung des operativen Plans im vorausgegangenen
 Bezugszeitraum, um festzustellen, in welchen Bereichen das Büro
-31
-
-0.784.022
-
-Fernmeldeverkehr
-
 die in diesem Plan angegebenen Ziele nicht erreicht hat oder nicht
 erreichen konnte, und berät den Direktor hinsichtlich der zur Abhilfe
 notwendigen Massnahmen;
+
 215F
 PP-98
 
@@ -2147,9 +2143,8 @@ PP-98
 215H
 PP-98
 
-(4) empfiehlt Massnahmen, die insbesondere darauf abzielen, die
-Zusammenarbeit und die Koordinierung mit dem Sektor für das
-Funkwesen, dem Sektor für die Standardisierung im Fernmeldewesen und mit dem Generalsekretariat sowie mit anderen zuständigen Entwicklungs- und Finanzierungseinrichtungen zu fördern;
+(4) empfiehlt Massnahmen, die insbesondere darauf abzielen, die Zusammenarbeit und die Koordinierung mit dem Sektor für das Funkwesen, dem Sektor für die Standardisierung im Fernmeldewesen und
+mit dem Generalsekretariat sowie mit anderen zuständigen Entwicklungs- und Finanzierungseinrichtungen zu fördern;
 
 215I
 PP-98
@@ -2162,8 +2157,15 @@ PP-98
 (6) erstellt für den Direktor des Büros für die Entwicklung des Fernmeldewesens einen Bericht über die hinsichtlich der genannten Punkte
 ergriffenen Massnahmen.
 
+32
+
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
 215JA
 PP-02
+
+0.784.022
 
 (6bis) erarbeitet einen für die weltweite Konferenz für die Entwicklung
 des Fernmeldewesens bestimmten Bericht über die Fragen, die ihm
@@ -2187,8 +2189,6 @@ Fernmeldewesens.
 218
 PP-02
 
-32
-
 a)
 
 Er nimmt kraft seines Amtes an den Beratungen der Konferenzen für
@@ -2200,18 +2200,12 @@ Massnahmen, wobei er das Generalsekretariat nach Nummer 94 dieser Konvention sow
 Union befragt und die Richtlinien des Rates für diese Vorbereitung
 gebührend berücksichtigt;
 
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
-0.784.022
-
 219
 
 b)
 
-er bearbeitet die von den Verwaltungen in Anwendung der einschlägigen Entschliessungen und Entscheidungen der Konferenz der
-Regierungsbevollmächtigten und der Konferenzen für die Entwicklung des Fernmeldewesens mitgeteilten Angaben und bereitet sie
-gegebenenfalls in geeigneter Form zur Veröffentlichung vor;
+er bearbeitet die von den Verwaltungen in Anwendung der einschlägigen Entschliessungen und Entscheidungen der Konferenz der Regierungsbevollmächtigten und der Konferenzen für die Entwicklung
+des Fernmeldewesens mitgeteilten Angaben und bereitet sie gegebenenfalls in geeigneter Form zur Veröffentlichung vor;
 
 220
 PP-06
@@ -2228,11 +2222,14 @@ Fernmeldewesens, aktualisiert sie bei Bedarf und sorgt gegebenenfalls im Einvern
 d)
 
 er sammelt die Nachrichten technischer und administrativer Art, die
-besonders für die Entwicklungsländer nützlich sein könnten, um
-ihnen bei der Verbesserung ihrer Fernmeldenetze zu helfen, und
-bereitet sie zur Veröffentlichung vor, wobei er mit dem Generalsekretariat und den anderen Sektoren der Union zusammenarbeitet. Die
+besonders für die Entwicklungsländer nützlich sein könnten, um ihnen bei der Verbesserung ihrer Fernmeldenetze zu helfen, und bereitet sie zur Veröffentlichung vor, wobei er mit dem Generalsekretariat und den anderen Sektoren der Union zusammenarbeitet. Die
 Entwicklungsländer werden auch auf die Möglichkeiten hingewiesen, welche sich durch die unter der Schirmherrschaft der Organisation der Vereinten Nationen stehenden internationalen Programme
 bieten;
+33
+
+0.784.022
+
+Fernmeldeverkehr
 
 222
 PP-98
@@ -2251,8 +2248,7 @@ PP-98
 f)
 
 er erstellt einen auf den Kosten beruhenden Budgetansatz, der dem
-Bedarf des Sektors für die Entwicklung des Fernmeldewesens entspricht, und übermittelt ihn dem Generalsekretär, damit er vom
-Koordinierungsausschuss geprüft und in das Budget der Union übernommen wird;
+Bedarf des Sektors für die Entwicklung des Fernmeldewesens entspricht, und übermittelt ihn dem Generalsekretär, damit er vom Koordinierungsausschuss geprüft und in das Budget der Union übernommen wird;
 
 223A
 PP-98
@@ -2262,8 +2258,8 @@ g)
 
 er erstellt jedes Jahr einen gleitenden operativen Vierjahresplan für
 das darauf folgende Jahr und die drei weiteren Jahre, in dem auch
-die finanziellen Auswirkungen der Tätigkeiten, die das Büro zur
-Unterstützung des Sektors ausführen muss, dargestellt werden; dieser operative Vierjahresplan wird von der Beratenden Gruppe für das
+die finanziellen Auswirkungen der Tätigkeiten, die das Büro zur Unterstützung des Sektors ausführen muss, dargestellt werden; dieser
+operative Vierjahresplan wird von der Beratenden Gruppe für das
 Funkwesen nach Artikel 17A dieser Konvention geprüft und jedes
 Jahr vom Rat geprüft und verabschiedet;
 
@@ -2275,12 +2271,6 @@ h)
 er lässt der Beratenden Gruppe für die Entwicklung des Fernmeldewesens die erforderliche Unterstützung zukommen und erstattet den
 Mitgliedstaaten und den Sektormitgliedern sowie dem Rat jährlich
 Bericht über die Ergebnisse ihrer Arbeiten.
-
-33
-
-0.784.022
-
-Fernmeldeverkehr
 
 224
 3. Der Direktor arbeitet mit den anderen gewählten Beamten zusammen und
@@ -2306,6 +2296,13 @@ Ernennung oder Entlassung liegt beim Generalsekretär.
 227
 Aufgehoben
 PP-98
+
+34
+
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+0.784.022
 
 Abschnitt 8 Gemeinsame Bestimmungen für alle drei Sektoren
 Art. 19
@@ -2350,13 +2347,6 @@ Sektoren der Union zugelassen sind.
 3. Jeder nach den einschlägigen Bestimmungen der Konstitution und dieser
 PP-98 Konvention gestellte Antrag eines der in Nummer 229 genannten Gremien
 auf Teilnahme an den Arbeiten eines Sektors muss, nachdem er von dem
-34
-
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
-0.784.022
-
 betreffenden Mitgliedstaat genehmigt ist, von diesem an den Generalsekretär
 gerichtet werden.
 234
@@ -2373,13 +2363,18 @@ Gremien ermächtigt haben, sich unmittelbar an ihn zu wenden, regelmässig
 aktualisieren und veröffentlichen.
 234B 4ter. Erhält der Generalsekretär unmittelbar von einem Gremium einen
 PP-98 Antrag nach Nummer 234A, so achtet er unter Berücksichtigung der vom
-Rat definierten Kriterien darauf, dass Funktion und Zielsetzungen des
-Bewerbers mit dem Zweck der Union in Einklang stehen. Der Generalsekretär unterrichtet dann unverzüglich den Mitgliedstaat über diesen Antrag und
+Rat definierten Kriterien darauf, dass Funktion und Zielsetzungen des Bewerbers mit dem Zweck der Union in Einklang stehen. Der Generalsekretär
+unterrichtet dann unverzüglich den Mitgliedstaat über diesen Antrag und
+35
+
+0.784.022
+
+Fernmeldeverkehr
+
 fordert ihn auf, ihn zu genehmigen. Geht dem Generalsekretär binnen vier
 Monaten kein Einspruch des Mitgliedstaates zu, so schickt er ihm ein Erinnerungstelegramm. Geht dem Generalsekretär binnen vier Monaten nach
-Absendung des Erinnerungstelegramms kein Einspruch zu, so gilt der
-Antrag als genehmigt. Geht dem Generalsekretär ein Einspruch des Mitgliedstaates zu, so fordert der Generalsekretär den Antragsteller auf, sich mit
-dem betreffenden Mitgliedstaat in Verbindung zusetzen.
+Absendung des Erinnerungstelegramms kein Einspruch zu, so gilt der Antrag als genehmigt. Geht dem Generalsekretär ein Einspruch des Mitgliedstaates zu, so fordert der Generalsekretär den Antragsteller auf, sich mit dem
+betreffenden Mitgliedstaat in Verbindung zusetzen.
 234C 4quater. Erteilt ein Mitgliedstaat die Ermächtigung zur unmittelbaren ZusenPP-98 dung von Anträgen an den Generalsekretär, so kann er diesen darüber unterrichten, dass er ihm die Vollmacht überträgt, jeden Antrag zu genehmigen,
 den ein seiner Zuständigkeit oder seiner Souveränität unterliegendes Gremium gestellt hat.
 235
@@ -2394,13 +2389,7 @@ dem Generalsekretär übermittelt, und die betreffende Organisation wird in
 die in Nummer 237 erwähnten Listen eingetragen.
 237
 7. Der Generalsekretär erstellt für jeden Sektor Listen mit allen in den
-PP-98 Nummern 229–231 sowie 269B–269D dieser Konvention erwähnten Gre35
-
-0.784.022
-
-Fernmeldeverkehr
-
-PP-06 mien und Organisationen, die zur Teilnahme an den Arbeiten der Sektoren
+PP-98 Nummern 229–231 sowie 269B–269D dieser Konvention erwähnten GrePP-06 mien und Organisationen, die zur Teilnahme an den Arbeiten der Sektoren
 zugelassen sind, und bringt diese Listen laufend auf den neuesten Stand. Er
 veröffentlicht diese Listen in angemessenen Zeitabständen und übermittelt
 sie allen Mitgliedstaaten und den betreffenden Sektormitgliedern sowie dem
@@ -2408,8 +2397,8 @@ Direktor des betreffenden Büros. Der jeweilige Direktor teilt den betreffenden 
 worden ist, und unterrichtet die betroffenen Mitgliedstaaten entsprechend.
 238
 8. Die Bedingungen für die Teilnahme der Gremien und Organisationen, die
-PP-98 auf den in Nummer 237 erwähnten Listen stehen, an den Arbeiten der Sektoren sind in diesem Artikel, in Artikel 33 und in anderen einschlägigen
-Bestimmungen dieser Konvention enthalten. Die Bestimmungen der Nummern 25–28 der Konstitution finden keine Anwendung auf sie.
+PP-98 auf den in Nummer 237 erwähnten Listen stehen, an den Arbeiten der Sektoren sind in diesem Artikel, in Artikel 33 und in anderen einschlägigen Bestimmungen dieser Konvention enthalten. Die Bestimmungen der Nummern
+25–28 der Konstitution finden keine Anwendung auf sie.
 239
 9. Ein Sektormitglied darf im Namen des Mitgliedstaates handeln, der es
 PP-94 genehmigt hat, vorausgesetzt der Mitgliedstaat teilt dem Direktor des betrefPP-98 fenden Büros mit, dass es von ihm hierzu ermächtigt worden ist.
@@ -2421,7 +2410,14 @@ Falle eines nach Nummer 234C genehmigten Sektormitglieds, nach den vom
 Rat festgelegten Kriterien und Verfahren gekündigt werden. Die Kündigung
 wird wirksam nach Ablauf von sechs Monaten, vom Tag des Eingangs der
 Notifikation beim Generalsekretär an gerechnet.
+36
+
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
 241
+
+0.784.022
 
 11. Der Generalsekretär streicht von der Liste der Gremien und Organisationen die Namen derjenigen Gremien und Organisationen, die nicht mehr zur
 Teilnahme an den Arbeiten eines Sektors zugelassen sind, wobei er die vom
@@ -2443,28 +2439,18 @@ PP-98
 (2) Hat ein Sektor beschlossen, assoziierte Teilnehmer zuzulassen, so
 wendet der Generalsekretär die einschlägigen Bestimmungen dieses
 Artikels auf die Antragsteller an, wobei er die Grösse des Gremiums
-oder der Organisation und alle anderen sachdienlichen Kriterien
-berücksichtigt.
+oder der Organisation und alle anderen sachdienlichen Kriterien berücksichtigt.
 
 241D
 PP-98
 
-(3) Die zu den Arbeiten einer bestimmten Studienkommission zugelassenen assoziierten Teilnehmer werden in die in Nummer 237
-genannte Liste nicht aufgenommen.
+(3) Die zu den Arbeiten einer bestimmten Studienkommission zugelassenen assoziierten Teilnehmer werden in die in Nummer 237 genannte Liste nicht aufgenommen.
 
 241E
 PP-98
 
 (4) Die Bedingungen für die Teilnahme an den Arbeiten einer Studienkommission sind in den Nummern 248B und 483A dieser Konvention aufgeführt.
-
-36
-
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
 Art. 20
-
-0.784.022
 
 Arbeitsweise der Studienkommissionen
 
@@ -2487,9 +2473,14 @@ eine Studienkommission, für die mehrere Vizevorsitzende ernannt worden
 sind, so wählt die Studienkommission bei ihrer nächsten Tagung aus den
 Vizevorsitzenden ihren neuen Vorsitzenden und, wenn nötig, einen neuen
 Vizevorsitzenden aus ihren Mitgliedern. Sie wählt auch dann einen neuen
+37
+
+0.784.022
+
+Fernmeldeverkehr
+
 Vizevorsitzenden, wenn einer ihrer Vizevorsitzenden nicht in der Lage ist,
 seine Tätigkeit im betreffenden Zeitraum auszuüben.
-
 245
 
 4. Die den Studienkommissionen zugewiesenen Arbeiten werden so weit
@@ -2502,8 +2493,8 @@ Direktor des Büros eines jeden Sektors den allgemeinen Plan für die Tagungen d
 Konferenz oder Versammlung berücksichtigt.
 
 246A 5bis. (1) Die Mitgliedstaaten und die Sektormitglieder nehmen Fragen an, die
-nach den von der zuständigen Konferenz oder Versammlung festPP-98
-gelegten Verfahren untersucht werden müssen, wobei insbesondere
+PP-98
+nach den von der zuständigen Konferenz oder Versammlung festgelegten Verfahren untersucht werden müssen, wobei insbesondere
 anzugeben ist, ob eine daraus sich ergebende Empfehlung Gegenstand einer offiziellen Befragung der Mitgliedstaaten werden muss.
 246B
 PP-98
@@ -2513,49 +2504,36 @@ Empfehlungen werden von einer Studienkommission nach den von
 der zuständigen Konferenz oder Versammlung festgelegten Verfahren angenommen. Diejenigen Empfehlungen, bei denen eine offizielle Befragung der Mitgliedstaaten im Hinblick auf ihre Genehmigung nicht erforderlich ist, gelten als genehmigt.
 
 246C
-
-(3) Eine Empfehlung, für die eine offizielle Befragung der Mitgliedstaa37
-
-0.784.022
-
-Fernmeldeverkehr
-
 PP-98
 
-ten erforderlich ist, wird nach Nummer 247 behandelt oder der
-zuständigen Konferenz oder Versammlung zugeleitet.
+(3) Eine Empfehlung, für die eine offizielle Befragung der Mitgliedstaaten erforderlich ist, wird nach Nummer 247 behandelt oder der zuständigen Konferenz oder Versammlung zugeleitet.
 
 246D
 PP-98
 
 (4) Die Nummern 246A und 246B sind nicht auf Fragen und Empfehlungen mit allgemein- oder ordnungspolitischer Tragweite anzuwenden, zum Beispiel:
-a) vom Sektor für das Funkwesen genehmigte Fragen und Empfehlungen, die sich auf die Arbeiten der Funkkonferenzen
-beziehen, sowie andere Kategorien von Fragen und Empfehlungen, die von der Funkversammlung festgelegt werden können;
+a) vom Sektor für das Funkwesen genehmigte Fragen und Empfehlungen, die sich auf die Arbeiten der Funkkonferenzen beziehen, sowie andere Kategorien von Fragen und Empfehlungen, die von der Funkversammlung festgelegt werden können;
+b) vom Sektor für die Standardisierung im Fernmeldewesen genehmigte Fragen und Empfehlungen, die mit Tarifierungs- und
+Abrechnungsfragen sowie mit bestimmten Nummerierungsund Adressierungsplänen zusammenhängen;
+c) vom Sektor für die Entwicklung des Fernmeldewesens genehmigte Fragen und Empfehlungen, die sich auf ordnungs- oder
+allgemeinpolitische oder auf finanzielle Fragen beziehen;
+d) Fragen und Empfehlungen, bei denen hinsichtlich ihres Anwendungsbereichs Zweifel bestehen.
 
 246E
 PP-98
-
 246F
 PP-98
-
-b)
-
 246G
 PP-98
-
-c)
-
 246H
 PP-98
 
-d)
+38
 
-vom Sektor für die Standardisierung im Fernmeldewesen genehmigte Fragen und Empfehlungen, die mit Tarifierungs- und
-Abrechnungsfragen sowie mit bestimmten Nummerierungsund Adressierungsplänen zusammenhängen;
-vom Sektor für die Entwicklung des Fernmeldewesens genehmigte Fragen und Empfehlungen, die sich auf ordnungs- oder
-allgemeinpolitische oder auf finanzielle Fragen beziehen;
-Fragen und Empfehlungen, bei denen hinsichtlich ihres
-Anwendungsbereichs Zweifel bestehen.
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+0.784.022
 
 247
 6. Die Studienkommissionen dürfen Massnahmen einleiten, um für EmpfehPP-98 lungen, die in der Zeit zwischen zwei Versammlungen oder Konferenzen
@@ -2576,22 +2554,14 @@ wobei er sich jedoch weder an den Entscheidungsprozessen noch an den
 Verbindungstätigkeiten dieser Studienkommission beteiligen darf.
 249
 
-38
-
 8. Der Direktor des betreffenden Büros schickt die Schlussberichte der
 Studienkommissionen einschliesslich einer Liste der nach Nummer 247
 angenommenen Empfehlungen an die Verwaltungen, Organisationen und
-Gremien, die an den Arbeiten des Sektors teilnehmen. Diese Berichte wer-
-
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
-0.784.022
-
-den so bald wie möglich, auf jeden Fall aber so rechtzeitig versandt, dass sie
+Gremien, die an den Arbeiten des Sektors teilnehmen. Diese Berichte werden so bald wie möglich, auf jeden Fall aber so rechtzeitig versandt, dass sie
 den Empfängern mindestens einen Monat vor der nächsten zuständigen
 Konferenz zugehen.
 Art. 21
+
 250
 
 Empfehlungen einer Konferenz an eine andere
@@ -2604,20 +2574,21 @@ vorlegen, die in ihre Zuständigkeit fallen.
 Versammlungen und Tagungen der Union sammeln, koordinieren und
 bekannt geben kann.
 Art. 22
+252
 
 Beziehungen der Sektoren untereinander und
 zu internationalen Organisationen
 
-252
-
 1. Die Direktoren der Büros können nach entsprechender Beratung und
-Koordinierung, wie in der Konstitution, der Konvention und in den
-Beschlüssen der zuständigen Konferenzen oder Versammlungen vorgeschrieben, beschliessen, gemeinsame Tagungen von Studienkommissionen
-von zwei oder drei Sektoren zu veranstalten, bei denen zu Fragen von
-gemeinsamem Interesse Studien durchgeführt und Entwürfe für Empfehlungen vorbereitet werden sollen. Diese Empfehlungsentwürfe werden den
-zuständigen Konferenzen oder Versammlungen der betreffenden Sektoren
-vorgelegt.
+Koordinierung, wie in der Konstitution, der Konvention und in den Beschlüssen der zuständigen Konferenzen oder Versammlungen vorgeschrie39
 
+0.784.022
+
+Fernmeldeverkehr
+
+ben, beschliessen, gemeinsame Tagungen von Studienkommissionen von
+zwei oder drei Sektoren zu veranstalten, bei denen zu Fragen von gemeinsamem Interesse Studien durchgeführt und Entwürfe für Empfehlungen
+vorbereitet werden sollen. Diese Empfehlungsentwürfe werden den zuständigen Konferenzen oder Versammlungen der betreffenden Sektoren vorgelegt.
 253
 
 2. An den Konferenzen oder Tagungen eines Sektors können der Generalsekretär, der Vizegeneralsekretär, die Direktoren der Büros der anderen
@@ -2642,18 +2613,13 @@ Art. 23
 
 Zulassung zu den Konferenzen
 der Regierungsbevollmächtigten
-39
-
-0.784.022
-
-Fernmeldeverkehr
 
 255–
 266
 Aufgehoben
 PP-02
-267
 1. Zu den Konferenzen der Regierungsbevollmächtigten sind zugelassen:
+267
 PP-02
 268
 
@@ -2683,21 +2649,13 @@ PP-06
 PP-02
 269B
 PP-02
-269C
-PP-02
-269D
-PP-02
 
 d)
 
 die Beobachter der nachfolgend genannten Organisationen, Institutionen und Körperschaften, die in beratender Eigenschaft teilnehmen
 können:
 
-269E
-PP-02
-PP-06
-
-e)
+40
 
 i)
 
@@ -2706,10 +2664,24 @@ die Organisation der Vereinten Nationen,
 ii)
 
 die in Artikel 43 der Konstitution erwähnten regionalen Fernmeldeorganisationen,
+
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+269C
+PP-02
+269D
+PP-02
+269E
+PP-02
+PP-06
+
+0.784.022
+
 iii) die zwischenstaatlichen Organisationen, die Satellitensysteme
 betreiben,
-iv) die Sonderorganisationen der Vereinten Nationen sowie die
-Internationale Atomenergie-Organisation;
+iv) die Sonderorganisationen der Vereinten Nationen sowie die Internationale Atomenergie-Organisation;
+e)
 
 die Beobachter der in den Nummern 229 und 231 dieser Konvention
 erwähnten Sektormitglieder:
@@ -2745,25 +2717,18 @@ können;
 
 279
 PP-02
+PP-06
 
 c)
 
 die Beobachter anderer internationaler Organisationen, die nach den
 einschlägigen Bestimmungen aus Kapitel I der Geschäftsordnung
+der Konferenzen, Versammlungen und Tagungen der Union eingeladen wurden und die in beratender Eigenschaft teilnehmen können;
 
-40
-
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
-PP-06
 280
 PP-98
 PP-06
 
-0.784.022
-
-der Konferenzen, Versammlungen und Tagungen der Union eingeladen wurden und die in beratender Eigenschaft teilnehmen können;
 d)
 
 die Beobachter der Mitglieder des Sektors für das Funkwesen;
@@ -2777,9 +2742,8 @@ PP-02
 
 e)
 
-die Beobachter der Mitgliedstaaten, die ohne Stimmrecht an der
-regionalen Funkkonferenz einer anderen Region als derjenigen, der
-sie angehören, teilnehmen;
+die Beobachter der Mitgliedstaaten, die ohne Stimmrecht an der regionalen Funkkonferenz einer anderen Region als derjenigen, der sie
+angehören, teilnehmen;
 
 282A
 PP-02
@@ -2789,19 +2753,25 @@ f)
 in beratender Eigenschaft die gewählten Beamten, wenn die Konferenz Angelegenheiten behandelt, die in ihre Zuständigkeit fallen, und
 die Mitglieder des Funkregulierungsausschusses.
 
-PP-98
-PP-02 Art. 25
+PP-98 Art. 25
+PP-02
 
 Zulassung zu den Funkversammlungen, den weltweiten
 Versammlungen für die Standardisierung im Fernmeldewesen und den Konferenzen für die Entwicklung des
 Fernmeldewesens
 
+41
+
+0.784.022
+
+Fernmeldeverkehr
+
 283–
 294
 Aufgehoben
 PP-02
-1. Zu der Versammlung oder Konferenz sind zugelassen:
 295
+1. Zu der Versammlung oder Konferenz sind zugelassen:
 PP-02
 296
 
@@ -2837,18 +2807,12 @@ PP-06 Aufgehoben
 PP-06 Aufgehoben
 298B
 PP-06 Aufgehoben
-ii) die Beobachter jeder anderen regionalen oder internationalen
 298C
-PP-02
+ii) die Beobachter jeder anderen regionalen oder internationalen
 Organisation, die sich mit Angelegenheiten befasst, die für die
+PP-02
 PP-06
 Versammlung oder die Konferenz von Interesse sind;
-41
-
-0.784.022
-
-Fernmeldeverkehr
-
 298D−
 298F
 PP-06 Aufgehoben
@@ -2857,7 +2821,6 @@ PP-02 die Büros der Union bei der Versammlung oder der Konferenz in beratender
 Eigenschaft vertreten. An den Funkversammlungen müssen zwei Mitglieder
 des Funkregulierungsausschusses, die von diesem zu benennen sind, in
 beratender Eigenschaft teilnehmen.
-
 PP-02 Art. 26−30
 Aufgehoben
 Art. 31
@@ -2867,6 +2830,14 @@ Vollmachten bei den Konferenzen
 324
 1. Die von einem Mitgliedstaat zu einer Konferenz der RegierungsbevollPP-98 mächtigten, einer Funkkonferenz oder einer weltweiten Konferenz für internationale Fernmeldedienste entsandte Delegation muss entsprechend den
 Bestimmungen der Nummern 325–331 ordnungsgemäss akkreditiert sein.
+
+42
+
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+0.784.022
+
 325
 
 2. (1) Die Delegationen bei den Konferenzen der Regierungsbevollmächtigten werden durch Urkunden akkreditiert, die vom Staatsoberhaupt, vom Regierungschef oder vom Aussenminister unterzeichnet
@@ -2874,8 +2845,7 @@ sind.
 
 326
 
-(2) Die Delegationen bei den anderen in Nummer 324 genannten Konferenzen werden durch Urkunden akkreditiert, die vom Staatsoberhaupt, vom Regierungschef, vom Aussenminister oder von dem
-Minister, in dessen Zuständigkeit die auf der betreffenden Konferenz
+(2) Die Delegationen bei den anderen in Nummer 324 genannten Konferenzen werden durch Urkunden akkreditiert, die vom Staatsoberhaupt, vom Regierungschef, vom Aussenminister oder von dem Minister, in dessen Zuständigkeit die auf der betreffenden Konferenz
 behandelten Fragen fallen, unterzeichnet sind.
 
 327
@@ -2909,15 +2879,8 @@ Ermächtigung der Delegation zur uneingeschränkten Vertretung ihrer Regierung;
 –
 
 Ermächtigung der Delegation oder bestimmter Mitglieder derselben
-
-42
-
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
-0.784.022
-
 zur Unterzeichnung der Schlussakten.
+
 332
 4. (1) Eine Delegation, deren Vollmachten vom Plenum als ordnungsPP-98
 gemäss anerkannt worden sind, ist berechtigt, das Stimmrecht des
@@ -2925,8 +2888,7 @@ betreffenden Mitgliedstaates vorbehaltlich der Nummern 169 und
 210 der Konstitution auszuüben und die Schlussakten zu unterzeichnen.
 333
 
-(2) Eine Delegation, deren Vollmachten vom Plenum nicht als ordnungsgemäss anerkannt worden sind, ist nicht berechtigt, das Stimm
-recht auszuüben oder die Schlussakten zu unterzeichnen, solange
+(2) Eine Delegation, deren Vollmachten vom Plenum nicht als ordnungsgemäss anerkannt worden sind, ist nicht berechtigt, das Stimmrecht auszuüben oder die Schlussakten zu unterzeichnen, solange
 dieser Zustand andauert.
 
 334
@@ -2934,10 +2896,14 @@ dieser Zustand andauert.
 PP-02 vor Beginn der Konferenz dem Generalsekretariat zuleiten, das sie an das
 Konferenzsekretariat weiterleitet, sobald dieses gebildet ist. Der Ausschuss
 nach Nummer 68 der Geschäftsordnung der Konferenzen, Versammlungen
-und Tagungen der Union ist beauftragt, sie zu prüfen; er legt der Plenarsitzung innerhalb einer von dieser gesetzten Frist einen Bericht über das
-Ergebnis der Prüfung vor. Solange die Plenarversammlung noch keine
-Entscheidung getroffen hat, ist jede Delegation berechtigt, sich an den
-Arbeiten zu beteiligen und das Stimmrecht des betreffenden Staates auszuüben.
+und Tagungen der Union ist beauftragt, sie zu prüfen; er legt der Plenarsitzung innerhalb einer von dieser gesetzten Frist einen Bericht über das Ergebnis der Prüfung vor. Solange die Plenarversammlung noch keine Entscheidung getroffen hat, ist jede Delegation berechtigt, sich an den Arbeiten
+43
+
+0.784.022
+
+Fernmeldeverkehr
+
+zu beteiligen und das Stimmrecht des betreffenden Staates auszuüben.
 335
 6. Im Allgemeinen müssen die Mitgliedstaaten bestrebt sein, ihre eigenen
 PP-98 Delegationen zu den Konferenzen der Union zu entsenden. Wenn jedoch ein
@@ -2965,12 +2931,6 @@ werden jedoch anerkannt.
 339
 10. Mitgliedstaaten oder zugelassene Gremien bzw. Organisationen, die
 PP-98 beabsichtigen, eine Delegation oder Vertreter zu einer weltweiten Versammlung für die Standardisierung im Fernmeldewesen, zu einer Konferenz für
-43
-
-0.784.022
-
-Fernmeldeverkehr
-
 die Entwicklung des Fernmeldewesens oder zu einer Funkversammlung zu
 entsenden, teilen dies dem Direktor des Büros des betreffenden Sektors unter
 Angabe des Namens und der Funktion der Mitglieder der Delegation oder
@@ -2989,7 +2949,15 @@ Geschäftsordnung selbst enthalten.
 340
 2. Die Geschäftsordnung der Konferenzen, Versammlungen und Tagungen
 PP-98 der Union gilt unbeschadet der in Artikel 55 der Konstitution und in ArtiPP-02 kel 42 dieser Konvention enthaltenen Bestimmungen über das Änderungsverfahren.
+
+44
+
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
 PP-98 Art. 32A
+
+0.784.022
 
 Stimmrecht
 
@@ -3011,13 +2979,6 @@ PP-98 Art. 32B
 Vorbehalte
 
 340D 1. Im Allgemeinen sollen sich die Delegationen, deren Auffassung von den
-44
-
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
-0.784.022
-
 PP-98 übrigen Delegationen nicht geteilt wird, nach Möglichkeit bemühen, sich der
 Ansicht der Mehrheit anzuschliessen.
 340E 2. Jeder Mitgliedstaat, der sich bei einer Konferenz der RegierungsbevollPP-98 mächtigten das Recht vorbehält, Vorbehalte zu formulieren, indem er eine
@@ -3033,7 +2994,13 @@ zuständigen Konferenz nicht teilnimmt und der nach Artikel 31 dieser Konvention
 340G 4. Ein bei Abschluss einer Konferenz formulierter Vorbehalt ist nur dann
 PP-98 rechtswirksam, wenn der Mitgliedstaat, der ihn formuliert hat, ihn zu dem
 Zeitpunkt offiziell bestätigt, zu dem er notifiziert, dass er die Verbindlichkeit
-der geänderten oder revidierten Urkunde anerkennt, wie sie von der Konferenz, bei deren Abschluss er den betreffenden Vorbehalt formuliert hat,
+der geänderten oder revidierten Urkunde anerkennt, wie sie von der Konfe45
+
+0.784.022
+
+Fernmeldeverkehr
+
+renz, bei deren Abschluss er den betreffenden Vorbehalt formuliert hat,
 angenommen wurde.
 341–
 467
@@ -3074,11 +3041,6 @@ Klasse von 3 Einheiten
 Klasse von 23 Einheiten
 
 Klasse von 2 Einheiten
-45
-
-0.784.022
-
-Fernmeldeverkehr
 
 Klasse von 20 Einheiten
 
@@ -3120,6 +3082,13 @@ ist jedoch Sektormitgliedern aus denjenigen Entwicklungsländern
 vorbehalten, die in der vom Entwicklungsprogramm der Vereinten
 Nationen (UNDP) aufgestellten und vom Rat geprüften Liste aufgeführt sind.
 
+46
+
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+0.784.022
+
 469
 PP-98
 
@@ -3138,57 +3107,50 @@ Aufgehoben
 PP-98
 472
 2. (1) Jeder neue Mitgliedstaat und jedes neue Sektormitglied entrichtet für
-das Jahr seines Beitritts oder seiner Zulassung einen vom ersten Tag
 PP-98
+das Jahr seines Beitritts oder seiner Zulassung einen vom ersten Tag
 des Monats seines Beitritts oder seiner Zulassung an berechneten
 Beitrag.
 473
 PP-98
 
 (2) Kündigt ein Mitgliedstaat die Konstitution und diese Konvention
-oder kündigt ein Sektormitglied seine Teilnahme an den Arbeiten
-eines Sektors, so muss er bzw. es seinen Beitrag bis zum letzten Tag
+oder kündigt ein Sektormitglied seine Teilnahme an den Arbeiten eines Sektors, so muss er bzw. es seinen Beitrag bis zum letzten Tag
 des Monats, in dem die Kündigung nach Nummer 237 der Konstitution oder nach Nummer 240 dieser Konvention wirksam wird, entrichten.
 
 474
 3. Die geschuldeten Summen werden vom Beginn des vierten Monats eines
 PP-98 jeden Rechnungsjahres der Union an verzinst. Der Zinssatz wird für die drei
 folgenden Monate auf 3 % (drei vom Hundert) jährlich und vom Anfang des
-46
-
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
-0.784.022
-
 siebenten Monats an auf 6 % (sechs vom Hundert) jährlich festgesetzt.
 475
 Aufgehoben
 PP-98
-476
 4. (1)
+476
 PP-94
 PP-98
 PP-02
 PP-06
 
-477
-PP-98
-
 Die in den Nummern 269A–269E dieser Konvention erwähnten
-Organisationen sowie weitere in Kapitel II dieser Konvention
-genannte Organisationen (es sei denn, sie sind unter Vorbehalt der
-Gegenseitigkeit vom Rat befreit worden) und die in Nummer 230
-dieser Konvention erwähnten Sektormitglieder, die gemäss den
-Bestimmungen dieser Konvention an einer Konferenz der Regierungsbevollmächtigten, an einer Konferenz, Versammlung oder
-Tagung eines Sektors der Union oder an einer weltweiten Konferenz
-für internationale Fernmeldedienste teilnehmen, beteiligen sich an
-den Ausgaben der Konferenzen, Versammlungen und Tagungen, an
-denen sie teilnehmen, entsprechend den Kosten dieser Konferenzen
+Organisationen sowie weitere in Kapitel II dieser Konvention genannte Organisationen (es sei denn, sie sind unter Vorbehalt der Gegenseitigkeit vom Rat befreit worden) und die in Nummer 230 dieser
+Konvention erwähnten Sektormitglieder, die gemäss den Bestimmungen dieser Konvention an einer Konferenz der Regierungsbevollmächtigten, an einer Konferenz, Versammlung oder Tagung eines Sektors der Union oder an einer weltweiten Konferenz für
+internationale Fernmeldedienste teilnehmen, beteiligen sich an den
+Ausgaben der Konferenzen, Versammlungen und Tagungen, an denen sie teilnehmen, entsprechend den Kosten dieser Konferenzen
 und Tagungen und gemäss den Finanzvorschriften. Die Sektormitglieder beteiligen sich hingegen nicht in besonderer Weise an den
 mit ihrer Teilnahme an einer Konferenz, Versammlung oder Tagung
 ihres Sektors verbundenen Ausgaben, ausser im Falle regionaler
 Funkkonferenzen.
+
+47
+
+0.784.022
+
+477
+PP-98
+
+Fernmeldeverkehr
 
 (2) Ein Sektormitglied, das auf den in Nummer 237 dieser Konvention
 erwähnten Listen steht, beteiligt sich nach den Nummern 480 und
@@ -3228,12 +3190,6 @@ kann.
 Aufgehoben
 PP-98
 483A 4bis. Die assoziierten Teilnehmer im Sinne der Nummer 241A dieser KonPP-98 vention beteiligen sich nach den vom Rat festgelegten Modalitäten an den
-47
-
-0.784.022
-
-Fernmeldeverkehr
-
 Ausgaben des Sektors, der Studienkommission und der untergeordneten
 Gruppen, an deren Arbeiten sie teilnehmen.
 484
@@ -3241,37 +3197,45 @@ Gruppen, an deren Arbeiten sie teilnehmen.
 PP-94 Dienste Kostendeckung erreicht werden soll.
 PP-98
 485
-6. Die Union unterhält einen Reservefonds als Betriebskapital, der es
-PP-94 ermöglicht, die unerlässlichen Ausgaben zu decken und ausreichende Bargeldreserven zu halten, damit die Aufnahme von Darlehen möglichst vermieden wird. Der Rat setzt jährlich den Betrag des Reservefonds entsprechend dem voraussichtlichen Bedarf fest. Am Ende jedes Budgetzeitraums
-von zwei Jahren werden alle Budgetmittel, die nicht ausgegeben oder investiert worden sind, im Reservefonds angelegt. Weitere Einzelheiten über
-diesen Reservefonds sind in den Finanzvorschriften enthalten.
+6. Die Union unterhält einen Reservefonds als Betriebskapital, der es erPP-94 möglicht, die unerlässlichen Ausgaben zu decken und ausreichende Bargeldreserven zu halten, damit die Aufnahme von Darlehen möglichst vermieden
+wird. Der Rat setzt jährlich den Betrag des Reservefonds entsprechend dem
+voraussichtlichen Bedarf fest. Am Ende jedes Budgetzeitraums von zwei
+Jahren werden alle Budgetmittel, die nicht ausgegeben oder investiert worden sind, im Reservefonds angelegt. Weitere Einzelheiten über diesen Reservefonds sind in den Finanzvorschriften enthalten.
 486
 7. (1) Der Generalsekretär darf im Einvernehmen mit dem KoordiniePP-94
 rungsausschuss freiwillige Beiträge in Form von Geld oder Sachleistungen annehmen, unter dem Vorbehalt, dass die an diese Beiträge
 geknüpften Bedingungen gegebenenfalls mit dem Zweck und den
-Programmen der Union sowie mit den Finanzvorschriften in Einklang stehen, wobei in den Finanzvorschriften besondere Bestimmungen über die Annahme und die Verwendung dieser freiwilligen
+Programmen der Union sowie mit den Finanzvorschriften in Einklang stehen, wobei in den Finanzvorschriften besondere Bestim48
+
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+0.784.022
+
+mungen über die Annahme und die Verwendung dieser freiwilligen
 Beiträge enthalten sein müssen.
 487
 PP-94
 
 (2) Der Generalsekretär gibt dem Rat Rechenschaft über diese freiwilligen Beiträge im Finanzbericht und in einem Dokument, in dem kurz
 über die Herkunft und die vorgeschlagene Verwendung jedes einzelnen dieser Beiträge sowie über die getroffenen Massnahmen berichtet wird.
-Art. 34
-
-Verantwortlichkeit der Konferenzen im finanziellen Bereich
 
 488
 
 1. Bevor die Konferenzen der Union Vorschläge annehmen oder Beschlüsse
-fassen, die finanzielle Auswirkungen haben, berücksichtigen sie alle Budgetansätze der Union, um sicherzustellen, dass diese Vorschläge oder
-Beschlüsse keine Ausgaben nach sich ziehen, welche die Mittel übersteigen,
+fassen, die finanzielle Auswirkungen haben, berücksichtigen sie alle Budgetansätze der Union, um sicherzustellen, dass diese Vorschläge oder Beschlüsse keine Ausgaben nach sich ziehen, welche die Mittel übersteigen,
 die der Rat genehmigen darf.
 
 489
 
 2. Beschlüsse einer Konferenz werden dann nicht wirksam, wenn sie unmittelbar oder mittelbar dazu führen, dass die Ausgaben höher sind als die
 Mittel, die der Rat genehmigen darf.
+
+Art. 34
+
 Art. 35
+
+Verantwortlichkeit der Konferenzen im finanziellen Bereich
 
 Sprachen
 
@@ -3284,26 +3248,16 @@ a) wenn an den Generalsekretär der Antrag gestellt wird, ständig
 oder bei einer bestimmten Gelegenheit für die mündliche oder
 PP-98
 schriftliche Verwendung einer oder mehrerer zusätzlicher Sprachen zu sorgen, vorausgesetzt, dass die hierdurch entstehenden
-48
-
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
-b)
-
-492
-PP-98
-
-0.784.022
-
 zusätzlichen Kosten von den Mitgliedstaaten getragen werden,
 die diesen Antrag gestellt oder unterstützt haben;
-wenn eine Delegation bei Konferenzen oder Tagungen der Union, nach entsprechender Unterrichtung des Generalsekretärs
+b)
+wenn
+eine Delegation bei Konferenzen oder Tagungen der Uni492
+on, nach entsprechender Unterrichtung des Generalsekretärs
+PP-98
 oder des Direktors des betreffenden Büros, auf eigene Kosten
-für die mündliche Übersetzung aus ihrer eigenen Sprache in
-irgendeine der in der einschlägigen Bestimmung des Artikels 29
+für die mündliche Übersetzung aus ihrer eigenen Sprache in irgendeine der in der einschlägigen Bestimmung des Artikels 29
 der Konstitution angegebenen Sprachen sorgt.
-
 493
 PP-98
 
@@ -3313,11 +3267,15 @@ der Union die entstehenden Kosten ordnungsgemäss erstatten.
 
 494
 
-(3) In dem in Nummer 492 vorgesehenen Fall kann die betreffende
-Delegation ausserdem, wenn sie es wünscht, auf eigene Kosten für
-die mündliche Übersetzung aus einer der in der einschlägigen
-Bestimmung des Artikels 29 der Konstitution angegebenen Sprachen
-in ihre eigene Sprache sorgen.
+(3) In dem in Nummer 492 vorgesehenen Fall kann die betreffende Delegation ausserdem, wenn sie es wünscht, auf eigene Kosten für die
+mündliche Übersetzung aus einer der in der einschlägigen Bestimmung des Artikels 29 der Konstitution angegebenen Sprachen in ihre
+eigene Sprache sorgen.
+
+49
+
+0.784.022
+
+Fernmeldeverkehr
 
 495
 2. Alle in den einschlägigen Bestimmungen des Artikels 29 der Konstitution
@@ -3342,17 +3300,11 @@ Aufstellung und Begleichung von Rechnungen
 497
 1. Die Begleichung internationaler Rechnungen gilt als laufende TransaktiPP-98 on und wird in Übereinstimmung mit den laufenden internationalen Verpflichtungen der beteiligten Mitgliedstaaten und Sektormitglieder erledigt,
 wenn deren Regierungen diesbezügliche Abmachungen getroffen haben.
-Wenn Abmachungen dieser Art oder nach Artikel 42 der Konstitution
-getroffene besondere Vereinbarungen nicht bestehen, wird diese Begleichung nach den Bestimmungen der Vollzugsordnungen durchgeführt.
+Wenn Abmachungen dieser Art oder nach Artikel 42 der Konstitution getroffene besondere Vereinbarungen nicht bestehen, wird diese Begleichung
+nach den Bestimmungen der Vollzugsordnungen durchgeführt.
 498
 2. Die Verwaltungen der Mitgliedstaaten und die Sektormitglieder, die
 PP-98 internationale Fernmeldedienste wahrnehmen, müssen sich über den Betrag
-49
-
-0.784.022
-
-Fernmeldeverkehr
-
 ihrer Zahlungsverpflichtungen und -forderungen einigen.
 499
 
@@ -3364,8 +3316,7 @@ Währungseinheit
 
 500
 Wenn keine besonderen Vereinbarungen zwischen den Mitgliedstaaten
-PP-98 bestehen, wird bei der Festsetzung der Abrechnungsgebühren für die inter
-nationalen Fernmeldedienste und der Aufstellung der internationalen Rechnungen als Währungseinheit:
+PP-98 bestehen, wird bei der Festsetzung der Abrechnungsgebühren für die internationalen Fernmeldedienste und der Aufstellung der internationalen Rechnungen als Währungseinheit:
 –
 
 entweder die Währungseinheit des Internationalen Währungsfonds;
@@ -3377,7 +3328,14 @@ oder der Goldfranken,
 verwendet, wie sie in den Vollzugsordnungen näher bestimmt sind. Die
 Durchführungsbestimmungen sind in Anhang 1 der Vollzugsordnung für
 internationale Fernmeldedienste enthalten.
+50
+
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
 Art. 39
+
+0.784.022
 
 Gegenseitiger Verkehr
 
@@ -3413,13 +3371,6 @@ geheimer Sprache abgefasst werden.
 PP-98 Mitgliedstaaten zugelassen werden, mit Ausnahme der Mitgliedstaaten, die
 über den Generalsekretär im Voraus bekannt gegeben haben, dass sie für
 diese Telegrammart die geheime Sprache nicht zulassen.
-50
-
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
-0.784.022
-
 506
 3. Die Mitgliedstaaten, die abgehende oder ankommende Privattelegramme
 PP-98 in geheimer Sprache für ihr eigenes Hoheitsgebiet nicht zulassen, müssen
@@ -3429,14 +3380,19 @@ nach Artikel 35 der Konstitution eingestellt worden.
 Kapitel VI
 Schiedsgerichtsbarkeit und Änderung der Konvention
 Art. 41
+507
 
 Schiedsgerichtsbarkeit: Verfahren
 (s. Art. 56 der Konstitution)
 
-507
-
 1. Die Partei, die ein Schiedsgericht in Anspruch nehmen will, leitet das
 Verfahren ein, indem sie dies der anderen Partei mitteilt.
+
+51
+
+0.784.022
+
+Fernmeldeverkehr
 
 508
 
@@ -3476,15 +3432,10 @@ Einverständnis einen dritten Schiedsrichter; dieser muss, wenn die beiden
 ersten Schiedsrichter nicht Regierungen oder Verwaltungen, sondern Personen sind, den in Nummer 509 festgelegten Bestimmungen entsprechen und
 ferner eine andere Staatsangehörigkeit als die beiden anderen haben. Können
 sich die beiden Schiedsrichter über die Wahl des dritten Schiedsrichters
-51
-
-0.784.022
-
-Fernmeldeverkehr
-
 nicht einigen, so schlägt jeder Schiedsrichter einen dritten Schiedsrichter
 vor, der an dem Streitfall in keiner Weise beteiligt ist. Der Generalsekretär
 bestimmt dann den dritten Schiedsrichter durch das Los.
+
 514
 
 8. Die streitenden Parteien können übereinkommen, dass sie ihren Streitfall
@@ -3502,6 +3453,13 @@ anzuwendenden Verfahrensregeln.
 
 10. Die Entscheidung des Einzelschiedsrichters ist endgültig und bindend
 für die streitenden Parteien. Wenn das Schiedsgericht aus mehreren Schiedsrichtern besteht, ist die Entscheidung, welche die Schiedsrichter mit Stimmenmehrheit treffen, endgültig und für die Parteien bindend.
+
+52
+
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+0.784.022
 
 517
 
@@ -3526,8 +3484,8 @@ der Regierungsbevollmächtigten festgelegten Zeitpunkt eingehen. Der
 Generalsekretär übermittelt einen solchen Vorschlag allen Mitgliedstaaten so
 bald wie möglich, jedoch spätestens sechs Monate vor dem letztgenannten
 Zeitpunkt.
-2. Ein Vorschlag zur Änderung eines nach Nummer 519 eingereichten
 520
+2. Ein Vorschlag zur Änderung eines nach Nummer 519 eingereichten
 PP-98 Änderungsvorschlags kann jedoch jederzeit von einem Mitgliedstaat oder
 von seiner Delegation bei der Konferenz der Regierungsbevollmächtigten
 eingereicht werden.
@@ -3541,18 +3499,11 @@ dann erreicht, wenn mehr als die Hälfte der bei der Konferenz der Regierungsbev
 522
 
 4. Damit ein Vorschlag zur Änderung eines Änderungsvorschlags sowie der
-
-52
-
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
-0.784.022
-
 Änderungsvorschlag als Ganzes, ob er nun geändert worden ist oder nicht,
 angenommen wird, muss er in einer Plenarsitzung von mehr als der Hälfte
 der bei der Konferenz der Regierungsbevollmächtigten akkreditierten
 stimmberechtigten Delegationen genehmigt werden.
+
 523
 5. Sofern in den vorhergehenden Absätzen dieses Artikels, die massgebend
 PP-98 sind, nichts anderes bestimmt ist, gilt die Geschäftsordnung der KonferenPP-02 zen, Versammlungen und Tagungen der Union.
@@ -3562,7 +3513,13 @@ einzigen Änderungsurkunde zu einem von der Konferenz festgelegten Zeitpunkt zwi
 ihre Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu
 dieser Konvention und zur Änderungsurkunde hinterlegt haben. Die Ratifikation, die Annahme, die Genehmigung oder der Beitritt zu nur einem Teil
 dieser Änderungsurkunde ist ausgeschlossen.
+53
+
+0.784.022
+
 525
+
+Fernmeldeverkehr
 
 7. Ungeachtet der Nummer 524 kann die Konferenz der Regierungsbevollmächtigten beschliessen, dass eine Änderung dieser Konvention erforderlich
 ist, damit eine Änderung der Konstitution richtig durchgeführt werden kann.
@@ -3585,13 +3542,14 @@ der Konstitution gilt auch für jede Änderungsurkunde.
 
 5
 
+54
+
 SR 0.120
 
-53
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
 
 0.784.022
-
-Fernmeldeverkehr
 
 Anlage
 
@@ -3609,9 +3567,7 @@ der Regierung oder der Verwaltung ihres Landes; oder
 
 b)
 
-einem Gremium oder einer Organisation, das bzw. die nach den
-Bestimmungen des Artikels 19 dieser Konvention zugelassen ist;
-oder
+einem Gremium oder einer Organisation, das bzw. die nach den Bestimmungen des Artikels 19 dieser Konvention zugelassen ist; oder
 
 c)
 
@@ -3652,8 +3608,6 @@ sich ohne künstliche Führung im freien Raum ausbreiten.
 
 1006
 
-54
-
 Dienstfernmeldeverbindung: Fernmeldeverbindung, die sich auf die internationalen öffentlichen Fernmeldedienste bezieht und hergestellt wird zwischen
 –
 
@@ -3663,72 +3617,147 @@ Verwaltungen,
 
 anerkannten Betriebsunternehmen,
 
-0.784.022
-
-Konvention der Internationalne Fernmeldeunion - Änderungsurkunde
-Antalya 2006
-
 –
 
-dem Präsidenten des Rates, dem Generalsekretär, dem Vizegeneralsekretär, den Direktoren der Büros, den Mitgliedern des Funkregulierungsausschusses oder sonstigen Vertretern oder beauftragten
-Beamten der Union einschliesslich derjenigen, die einen offiziellen
+dem Präsidenten des Rates, dem Generalsekretär, dem Vizegeneral55
+
+0.784.022
+
+Fernmeldeverkehr
+
+sekretär, den Direktoren der Büros, den Mitgliedern des Funkregulierungsausschusses oder sonstigen Vertretern oder beauftragten Beamten der Union einschliesslich derjenigen, die einen offiziellen
 Auftrag der Union im Aussendienst erfüllen.
 
-Geltungsbereich am 11. Juni 2008
+56
+
+0.784.022
+
+Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
+Antalya 2006
+
+Geltungsbereich am 16. Juli 20096
 Vertragsstaaten
 
 Ratifikation
 
+Inkrafttreten
+
 Australien
+Bahrain*
 Belarus*
+Bulgarien*
+Dänemark* **
+Estland
+Frankreich* **
+Japan
 Katar
+Kongo (Kinshasa)
+Libanon*
+Liberia
+Myanmar
+Rumänien* **
 Schweiz*
 Slowakei
+Spanien*
+Vereinigte Staaten*
 Vietnam*
 
 17. April
+2008
+7. Mai
+2009
 28. Juni
+2007
+7. Juli
+2008
+5. November 2008
+23. April
+2009
+10. Oktober
+2008
+24. Juni
+2008
 4. Oktober
+2007
+25. März
+2009
+3. März
+2009
+8. Oktober
+2008
+25. März
+2008
+17. Juli
+2008
 13. Mai
+2008
 11. März
+2008
+5. Mai
+2009
+16. Januar
+2009
 16. August
-
-*
-
-Inkrafttreten
-
-2008
-2007
-2007
-2008
-2008
 2007
 
 17. April
+2008
+7. Mai
+2009
 1. Januar
+2008
+7. Juli
+2008
+5. November 2008
+23. April
+2009
+10. Oktober
+2008
+24. Juni
+2008
 1. Januar
+2008
+25. März
+2009
+3. März
+2009
+8. Oktober
+2008
+25. März
+2008
+17. Juli
+2008
 13. Mai
+2008
 11. März
+2008
+5. Mai
+2009
+16. Januar
+2009
 16. August
-
-2008
-2008
-2008
-2008
-2008
 2007
 
-Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen zum Abschluss der Zusätzlichen Konferenz der
-Regierungsbevollmächtigten der Internationalen Fernmeldeunion sind Bestandteil der
-Schlussakten. Sie werden in der AS nicht veröffentlicht. Die französischen, deutschen
-und englischen Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge,
-3003 Bern, bezogen werden.
+*
+**
 
-55
+Vorbehalte und Erklärungen.
+Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen zum Abschluss der Zusätzlichen
+Konferenz der Regierungsbevollmächtigten der Internationalen Fernmeldeunion sind
+Bestandteil der Schlussakten. Sie werden in der AS nicht veröffentlicht. Die
+französischen, deutschen und englischen Texte können bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern bezogen werden.
+
+6
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
+57
 
 0.784.022
 
-56
+58
 
 Fernmeldeverkehr
