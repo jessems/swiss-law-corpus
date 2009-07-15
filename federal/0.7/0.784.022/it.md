@@ -4,8 +4,8 @@ sr: "0.784.022"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/443"
 title: "Strumento di emendamento del 24 novembre 2006 alla Convenzione dell'Unione internazionale delle telecomunicazioni così come emendata dalle Conferenze di plenipotenziari di Kyoto 1994, di Minneapolis 1998 e di Marrakech 2002 (con annesso)"
 lang: "it"
-version: "2008-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/443/20080513/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-443-20080513-it-pdf-a.pdf"
+version: "2009-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/443/20090716/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-443-20090716-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Adottato ad Antalya il 24 novembre 2006
 Ratificato con strumenti depositati dalla Svizzera il 13 maggio 2008
 Entrato in vigore per la Svizzera il 13 maggio 2008
 
-(Stato 11 giugno 2008)
+(Stato 16 luglio 2009)
 
 (Versione consolidata)3
 
@@ -411,8 +411,8 @@ PP-98
 46
 PP-98
 
-7. Per quanto riguarda le consultazioni di cui ai numeri 42, 46, 118, 123 e
 47
+7. Per quanto riguarda le consultazioni di cui ai numeri 42, 46, 118, 123 e
 PP-98 138 della presente Convenzione e ai numeri 26, 28, 29, 31 e 36 delle Regole
 PP-02 generali per le conferenze, le assemblee e le riunioni dell’Unione, gli Stati
 membri che non hanno risposto entro il termine stabilito dal Consiglio
@@ -1089,10 +1089,6 @@ stata decisa da una Conferenza di plenipotenziari.
 
 3. 1)
 
-Tale ordine del giorno può essere modificato:
-a) su richiesta di almeno un quarto degli Stati membri, indirizzata
-individualmente al Segretario generale che ne informa il Consi-
-
 114
 115
 116
@@ -1100,16 +1096,22 @@ individualmente al Segretario generale che ne informa il Consi-
 117
 PP-98
 
-121
-PP-98
 14
+
+Tale ordine del giorno può essere modificato:
 
 Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
 Antalya 2006
 
-b)
+121
+PP-98
+
+a)
 
 122
+
+b)
+
 123
 PP-98
 
@@ -1119,7 +1121,8 @@ PP-98
 
 0.784.022
 
-glio per approvazione; oppure
+su richiesta di almeno un quarto degli Stati membri, indirizzata
+individualmente al Segretario generale che ne informa il Consiglio per approvazione; oppure
 su proposta del Consiglio.
 
 I progetti di modifica dell’ordine del giorno di una conferenza mondiale delle radiocomunicazioni sono adottati in via definitiva solo
@@ -1190,13 +1193,13 @@ numero 160H della presente Convenzione;
 
 tenendo presente la necessità di limitare ad un minimo gli oneri che
 gravano sull’Unione, approva il programma di lavoro derivante
-dall’esame dei problemi esistenti e di nuove questioni, valuta il grado di priorità e d’urgenza di tali questioni nonché l’incidenza finanziaria della procedura per esaminarle e stabilisce il termine per la
-15
+dall’esame dei problemi esistenti e di nuove questioni, valuta il gra15
 
 0.784.022
 
 Telecomunicazioni
 
+do di priorità e d’urgenza di tali questioni nonché l’incidenza finanziaria della procedura per esaminarle e stabilisce il termine per la
 relativa attuazione;
 133
 
@@ -1317,21 +1320,24 @@ dell’Unione e non per un loro vantaggio personale. L’unione potrà e dovrà
 levare l’immunità accordata a un membro del Comitato qualora ritenesse che
 tale immunità ostacola il buon funzionamento della giustizia e che è possibile levarla senza pregiudicare gli interessi dell’Unione.
 143
-144
 
 5. I metodi di lavoro del Comitato sono i seguenti:
-1)
 
-I membri del Comitato eleggono tra di loro un presidente ed un vicepresidente che esercitano le loro funzioni per una durata di un anno.
-In seguito, il vice-presidente succede ogni anno al presidente, ed un
-nuovo vice-presidente viene eletto. In caso di assenza del presidente
-e del vice-presidente, i membri del Comitato eleggono, per la circo17
+17
 
 0.784.022
 
 Telecomunicazioni
 
-stanza, un presidente temporaneo scelto tra di loro.
+144
+
+1)
+
+I membri del Comitato eleggono tra di loro un presidente ed un vicepresidente che esercitano le loro funzioni per una durata di un anno.
+In seguito, il vice-presidente succede ogni anno al presidente, ed un
+nuovo vice-presidente viene eletto. In caso di assenza del presidente
+e del vice-presidente, i membri del Comitato eleggono, per la circostanza, un presidente temporaneo scelto tra di loro.
+
 145
 PP-02
 
@@ -1391,10 +1397,6 @@ PP-98
 
 2)
 
-152
-153
-154
-
 18
 
 Fatte salve le disposizioni del numero 158, lo studio dei problemi e
@@ -1402,14 +1404,19 @@ temi summenzionati verte essenzialmente su:
 a) l’utilizzazione dello spettro delle frequenze radioelettriche nelle
 radiocomunicazioni di Terra e nelle radiocomunicazioni spaziali (e quella dell’orbita dei satelliti geostazionari e di altre
 orbite);
-b) le caratteristiche e la qualità di funzionamento dei sistemi
-radioelettrici;
-c) il funzionamento delle stazioni di radiocomunicazione;
-d) gli aspetti di «radiocomunicazione» delle questioni relative al
-soccorso ed alla sicurezza.
 
 Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
 Antalya 2006
+
+152
+
+b)
+
+153
+154
+
+c)
+d)
 
 155
 PP-98
@@ -1417,6 +1424,12 @@ PP-98
 3)
 
 0.784.022
+
+le caratteristiche e la qualità di funzionamento dei sistemi
+radioelettrici;
+il funzionamento delle stazioni di radiocomunicazione;
+gli aspetti di «radiocomunicazione» delle questioni relative al
+soccorso ed alla sicurezza.
 
 Di regola, tali studi non riguardano questioni di natura economica,
 ma qualora presuppongano comparazioni tra varie soluzioni tecniche
@@ -1461,15 +1474,14 @@ di radiocomunicazioni e cooperano con esse, in considerazione della necessità p
 
 160
 
-7. Al fine di agevolare l’esame delle attività dei Settore delle radiocomunicazioni, è opportuno adottare provvedimenti atti ad incoraggiare la cooperazione ed il coordinamento con altre organizzazioni che trattano le radiocomunicazioni, con il Settore di normalizzazione delle telecomunicazioni e con
-il Settore per lo sviluppo delle telecomunicazioni. L’assemblea delle radiocomunicazioni stabilisce gli obblighi specifici, le condizioni di partecipazione e le regole di applicazione di tali provvedimenti.
-
-19
+7. Al fine di agevolare l’esame delle attività dei Settore delle radiocomunicazioni, è opportuno adottare provvedimenti atti ad incoraggiare la cooperazione ed il coordinamento con altre organizzazioni che trattano le radioco19
 
 0.784.022
 
 Telecomunicazioni
 
+municazioni, con il Settore di normalizzazione delle telecomunicazioni e con
+il Settore per lo sviluppo delle telecomunicazioni. L’assemblea delle radiocomunicazioni stabilisce gli obblighi specifici, le condizioni di partecipazione e le regole di applicazione di tali provvedimenti.
 PP-98 Art. 11A
 
 Gruppo consultivo sulle radiocomunicazioni
@@ -1543,34 +1555,37 @@ redige un rapporto all’attenzione dell’assemblea delle radiocomunicazioni su
 numero 137A della presente Convenzione e lo trasmette al direttore
 affinché lo sottoponga all’assemblea.
 
-Art. 12
-161
-
 20
 
 esamina le priorità, i programmi, le operazioni, le questioni finanziarie e le strategie concernenti le assemblee delle radiocomunicazioni,
 le commissioni di studio e altri gruppi e la preparazione delle conferenze delle radiocomunicazioni, nonché tutte le questioni particolari
 affidategli da una conferenza dell’Unione, un’assemblea delle radiocomunicazioni o dal Consiglio;
 
-Ufficio delle radiocomunicazioni
-
-1. Il direttore dell’Ufficio delle radiocomunicazioni organizza e coordina i
-lavori del Settore delle radiocomunicazioni. Le funzioni dell’Ufficio sono
-
 Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
 Antalya 2006
 
+Art. 12
+
 0.784.022
 
+Ufficio delle radiocomunicazioni
+
+161
+
+1. Il direttore dell’Ufficio delle radiocomunicazioni organizza e coordina i
+lavori del Settore delle radiocomunicazioni. Le funzioni dell’Ufficio sono
 integrate con quelle specificate nelle disposizioni del Regolamento delle
 radiocomunicazioni.
+
 162
+
+2. In particolare il direttore:
+
 163
 164
 PP-98
 PP-02
 
-2. In particolare il direttore:
 1)
 
 trattandosi di conferenze delle radiocomunicazioni:
@@ -1602,10 +1617,7 @@ c) tratta le informazioni comunicate dalle amministrazioni in conformità con le
 radiocomunicazioni, degli accordi regionali e delle regole di
 procedura correlate e le prepara, se del caso, per la pubblicazione sotto forma appropriata;
 d) applica le regole procedurali approvate dal Comitato, elabora e
-pubblica conclusioni in base a tali regole e fornisce al Comitato il riesame di ogni conclusione richiesto da un’amministrazione e che non può essere attuato per via di tali regole di
-procedura;
-e) procede metodicamente, in conformità con le disposizioni pertinenti del Regolamento delle radiocomunicazioni, all’iscrizione
-ed alla registrazione delle assegnazioni di frequenza e se del
+pubblica conclusioni in base a tali regole e fornisce al Comitato il riesame di ogni conclusione richiesto da un’ammi-
 
 165
 PP-02
@@ -1622,13 +1634,15 @@ PP-02
 
 171
 
-172
-
 21
 
 0.784.022
 
 Telecomunicazioni
+
+172
+
+e)
 
 173
 
@@ -1638,6 +1652,10 @@ f)
 
 g)
 
+nistrazione e che non può essere attuato per via di tali regole di
+procedura;
+procede metodicamente, in conformità con le disposizioni pertinenti del Regolamento delle radiocomunicazioni, all’iscrizione
+ed alla registrazione delle assegnazioni di frequenza e se del
 caso delle caratteristiche orbitali abbinate e aggiorna lo Schedario di riferimento internazionale delle frequenze; rivede, di
 comune accordo con l’amministrazione interessata, le iscrizioni
 contenute in detto Schedario al fine di modificare o di eliminare, a seconda dei casi, le iscrizioni che non riflettono la reale
@@ -1678,10 +1696,6 @@ PP-98
 PP-06
 
 179
-180
-PP-98
-PP-02
-
 22
 
 coordina i lavori delle commissioni di studio delle radiocomunicazioni e di altri gruppi ed è responsabile dell’organizzazione di tali
@@ -1701,12 +1715,15 @@ generale, ogni misura utile, come necessario, affinché siano
 pubblicati nelle lingue dell’Unione secondo il numero 172 della
 Costituzione;
 c) tiene aggiornate le pratiche necessarie;
-d) rende conto, in un rapporto presentato alla conferenza mondiale
-delle radiocomunicazioni, dell’attività del Settore a decorrere
-dalla precedente conferenza; se non è prevista nessuna conferenza mondiale delle radiocomunicazioni, il rapporto sull’attività del Settore nel periodo successivo la precedente conferenza
 
 Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
 Antalya 2006
+
+180
+PP-98
+PP-02
+
+d)
 
 181
 
@@ -1720,6 +1737,9 @@ f)
 
 0.784.022
 
+rende conto, in un rapporto presentato alla conferenza mondiale
+delle radiocomunicazioni, dell’attività del Settore a decorrere
+dalla precedente conferenza; se non è prevista nessuna conferenza mondiale delle radiocomunicazioni, il rapporto sull’attività del Settore nel periodo successivo la precedente conferenza
 sarà presentato al Consiglio e, per informazione, agli Stati
 membri e ai Membri del Settore;
 istituisce un bilancio preventivo dei costi che corrispondono ai
@@ -1760,6 +1780,13 @@ delle telecomunicazioni.
 PP-02 è abilitata ad adottare i metodi di lavoro e di procedura applicabili alla
 gestione delle attività del Settore, conformemente al numero 145A della
 Costituzione.
+
+23
+
+0.784.022
+
+Telecomunicazioni
+
 185
 2. Le questioni da esaminare da parte di un’assemblea mondiale per la
 PP-98 normalizzazione delle telecomunicazioni, e che sono oggetto di raccomandazioni, sono quelle che l’assemblea ha selezionato in conformità al suo
@@ -1768,12 +1795,6 @@ di plenipotenziari, da un’altra conferenza o dal Consiglio.
 186
 3. In conformità con le disposizioni del numero 104 della Costituzione,
 PP-98 l’assemblea:
-23
-
-0.784.022
-
-Telecomunicazioni
-
 187
 PP-98
 PP-02
@@ -1840,23 +1861,26 @@ PP-98 presieduta da un presidente nominato dal Governo del Paese nel quale si
 PP-02 svolge la riunione oppure, se la riunione avviene alla sede dell’Unione, da
 un presidente eletto dall’assemblea stessa; il presidente viene assistito da
 vice-presidenti eletti dall’assemblea.
-Art. 14
-192
-1. 1)
-PP-98
 
 24
-
-Commissioni di studio per la normalizzazione
-delle telecomunicazioni
-Le commissioni di studio per la normalizzazione delle telecomunicazioni studiano i problemi adottati conformemente a una procedura
-stabilita dall’assemblea mondiale per la normalizzazione delle telecomunicazioni ed elaborano progetti di raccomandazione che devono essere adottati in conformità alla procedura di cui ai numeri
-246A–247 della presente Convezione.
 
 Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
 Antalya 2006
 
+Art. 14
+
 0.784.022
+
+Commissioni di studio per la normalizzazione
+delle telecomunicazioni
+
+192
+1. 1)
+PP-98
+
+Le commissioni di studio per la normalizzazione delle telecomunicazioni studiano i problemi adottati conformemente a una procedura
+stabilita dall’assemblea mondiale per la normalizzazione delle telecomunicazioni ed elaborano progetti di raccomandazione che devono essere adottati in conformità alla procedura di cui ai numeri
+246A–247 della presente Convezione.
 
 193
 
@@ -1895,21 +1919,19 @@ sullo studio dei problemi e sull’elaborazione di raccomandazioni direttamente 
 telecomunicazioni nei Paesi in via di sviluppo, a livello regionale ed
 internazionale. Esse svolgono i loro lavori tenendo debitamente conto del
 lavoro delle organizzazioni nazionali e regionali e cooperano con esse, in
-considerazione della necessità per l’Unione di mantenere la sua posizione preminente in materia di normalizzazione mondiale delle telecomunicazioni.
+considerazione della necessità per l’Unione di mantenere la sua posi25
 
+0.784.022
+
+Telecomunicazioni
+
+zione preminente in materia di normalizzazione mondiale delle telecomunicazioni.
 197
 4. In vista di agevolare l’esame delle attività del Settore di normalizzazione
 PP-98 delle telecomunicazioni, è opportuno adottare misure atte a promuovere la
 cooperazione e il coordinamento con altre organizzazioni che si occupano di
 normalizzazione, con il Settore delle radiocomunicazioni e con il Settore di
 sviluppo delle telecomunicazioni. Un’assemblea mondiale per la normalizzazione delle telecomunicazioni stabilisce gli obblighi specifici, le condizioni di partecipazione e le regole di attuazione di questi provvedimenti.
-
-25
-
-0.784.022
-
-Telecomunicazioni
-
 PP-98 Art. 14A
 
 Gruppo consultivo per la normalizzazione
@@ -1924,10 +1946,6 @@ PP-98
 PP-98
 
 1)
-
-valuta le priorità, i programmi, le operazioni, le questioni finanziarie
-e le strategie applicabili alle attività del Settore di normalizzazione
-delle telecomunicazioni;
 
 197CA
 PP-02
@@ -1983,7 +2001,18 @@ redige un rapporto all’attenzione dell’assemblea mondiale per la
 normalizzazione delle telecomunicazioni sulle questioni che gli sono
 state affidate conformemente al numero 191A e lo trasmette al direttore affinché lo sottoponga all’assemblea.
 
+26
+
+valuta le priorità, i programmi, le operazioni, le questioni finanziarie
+e le strategie applicabili alle attività del Settore di normalizzazione
+delle telecomunicazioni;
+
+Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
+Antalya 2006
+
 Art. 15
+
+0.784.022
 
 Ufficio di normalizzazione delle telecomunicazioni
 
@@ -1995,13 +2024,6 @@ organizza e coordina i lavori del Settore di normalizzazione delle telecomunicaz
 199
 
 2. In particolare il direttore:
-
-26
-
-Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
-Antalya 2006
-
-0.784.022
 
 200
 PP-98
@@ -2069,6 +2091,11 @@ elabora un bilancio preventivo basato sui costi corrispondenti alle
 esigenze del Settore di normalizzazione delle telecomunicazioni e lo
 trasmette al Segretario generale per esame da parte del Comitato di
 coordinamento e affinché sia incorporato nel bilancio dell’Unione;
+27
+
+0.784.022
+
+Telecomunicazioni
 
 205A
 PP-98
@@ -2080,12 +2107,6 @@ determina ogni anno un piano operativo quadriennale riguardante
 l’anno successivo e i tre anni seguenti, contenente le incidenze
 finanziarie e le attività che devono essere svolte dall’Ufficio per aiutare l’intero Settore; questo piano operativo quadriennale è esaminato dal Gruppo consultivo per la normalizzazione delle telecomunicazioni conformemente all’articolo 14A della presente Convenzione
 ed è esaminato e approvato ogni anno dal Consiglio;
-
-27
-
-0.784.022
-
-Telecomunicazioni
 
 205B
 PP-98
@@ -2138,6 +2159,18 @@ PP-02
 
 abis) decide se occorre mantenere, sciogliere o creare altri gruppi, dei quali nomina i presidenti e i vice-presidenti;
 
+28
+
+le conferenze mondiali per lo sviluppo delle telecomunicazioni elaborano programmi di lavoro e direttive in vista di definire i problemi
+e le priorità relative allo sviluppo delle telecomunicazioni e forniscono orientamenti al Settore di sviluppo delle telecomunicazioni per
+il suo programma di lavoro. Decidono, in base ai programmi di lavoro sopraccitati, se occorre mantenere o sciogliere le commissioni di
+studio esistenti o crearne nuove e attribuiscono temi di studio a ciascuna di esse;
+
+Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
+Antalya 2006
+
+0.784.022
+
 209B
 PP-02
 
@@ -2148,20 +2181,8 @@ PP-02
 
 b)
 
-28
-
-le conferenze mondiali per lo sviluppo delle telecomunicazioni elaborano programmi di lavoro e direttive in vista di definire i problemi
-e le priorità relative allo sviluppo delle telecomunicazioni e forniscono orientamenti al Settore di sviluppo delle telecomunicazioni per
-il suo programma di lavoro. Decidono, in base ai programmi di lavoro sopraccitati, se occorre mantenere o sciogliere le commissioni di
-studio esistenti o crearne nuove e attribuiscono temi di studio a ciascuna di esse;
-
 le conferenze regionali per lo sviluppo delle telecomunicazioni esaminano i problemi e le priorità relative allo sviluppo delle telecomunicazioni, tenendo conto dei bisogni e delle caratteristiche della
 regione in questione; esse possono inoltre sottoporre raccomandazioni alle conferenze mondiali per lo sviluppo delle telecomunicazioni;
-
-Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
-Antalya 2006
-
-0.784.022
 
 211
 
@@ -2181,8 +2202,8 @@ d)
 le conferenze mondiali e regionali per lo sviluppo delle telecomunicazioni, nei loro rispettivi settori di competenza, esaminano i rapporti loro sottoposti e valutano le attività del Settore; possono inoltre esaminare questioni di sviluppo delle telecomunicazioni relative alle
 attività degli altri Settori dell’Unione.
 
-2. Il progetto di ordine del giorno delle conferenze per lo sviluppo delle
 213
+2. Il progetto di ordine del giorno delle conferenze per lo sviluppo delle
 PP-98 telecomunicazioni è elaborato dal direttore dell’Ufficio di sviluppo delle
 telecomunicazioni; esso è sottoposto dal Segretario generale all’approvazione del Consiglio con il consenso di una maggioranza degli Stati membri
 nel caso di una conferenza mondiale o di una maggioranza degli Stati membri appartenenti alla regione interessata nel caso di una conferenza regionale,
@@ -2190,31 +2211,29 @@ fatte salve le disposizioni del numero 47 della presente Convenzione.
 213A 3. Una conferenza per lo sviluppo delle telecomunicazioni può affidare
 PP-98 questioni specifiche inerenti il suo settore di competenze al Gruppo consulPP-02 tivo per lo sviluppo delle telecomunicazioni, indicando le misure raccomandate in merito a tali questioni.
 Art. 17
+214
 
 Commissioni di studio per lo sviluppo
 delle telecomunicazioni
-
-214
 
 1. Le commissioni di studio per lo sviluppo delle telecomunicazioni studiano questioni inerenti specificamente alle telecomunicazioni, comprese le
 questioni di cui al numero 211 della presente Convenzione, che interessano i
 Paesi in via di sviluppo. Tali commissioni di studio sono in numero ristretto
 e sono create per un periodo limitato in considerazione delle risorse disponibili. Esse hanno mandati specifici, trattano di questioni e di problemi che
 presentano un interesse prioritario per i Paesi in via di sviluppo ed hanno
-come oggetto le mansioni.
+29
 
+0.784.022
+
+Telecomunicazioni
+
+come oggetto le mansioni.
 215
 
 2. In considerazione delle disposizioni del numero 119 della Costituzione, il
 Settore delle radiocomunicazioni, il Settore di normalizzazione delle telecomunicazioni ed il Settore di sviluppo delle telecomunicazioni rivedono in
 permanenza i problemi allo studio, in vista di raggiungere un accordo sulla
 ripartizione del lavoro, di armonizzare gli sforzi e di migliorare il coordinamento. Questi Settori adottano procedure adatte per effettuare tale revisione e per concludere questi accordi in tempo utile ed in maniera efficace.
-
-29
-
-0.784.022
-
-Telecomunicazioni
 
 215A 3. Ogni commissione di studio per lo sviluppo delle telecomunicazioni
 PP-98 prepara per la conferenza mondiale per lo sviluppo delle telecomunicazioni
@@ -2269,6 +2288,17 @@ PP-98
 
 fornisce linee guida relative ai lavori delle commissioni di studio;
 
+30
+
+valuta le priorità, i programmi, le operazioni, le questioni finanziarie
+e le strategie applicabili alle attività del Settore per lo sviluppo delle
+telecomunicazioni;
+
+Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
+Antalya 2006
+
+0.784.022
+
 215H
 PP-98
 
@@ -2293,19 +2323,8 @@ PP-98
 
 redige un rapporto all’attenzione del direttore dell’Ufficio per lo sviluppo delle telecomunicazioni, indicando le misure adottate in relazione ai punti sopraccitati;
 
-30
-
-valuta le priorità, i programmi, le operazioni, le questioni finanziarie
-e le strategie applicabili alle attività del Settore per lo sviluppo delle
-telecomunicazioni;
-
-Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
-Antalya 2006
-
 215JA
 PP-02
-
-0.784.022
 
 6bis) redige un rapporto all’attenzione della conferenza mondiale per lo
 sviluppo delle telecomunicazioni sulle questioni che gli sono state
@@ -2352,6 +2371,11 @@ c)
 scambia, con i membri, dati in forma accessibile mediante lettura automatica e sotto altre forme, elabora e, se del caso, aggiorna i documenti e le banche dati del Settore di sviluppo delle telecomunicazioni e adotta le misure richieste, di comune accordo con il Segretario
 generale, se del caso, in vista della loro pubblicazione nelle lingue
 dell’Unione, in conformità con il numero 172 della Costituzione;
+31
+
+0.784.022
+
+Telecomunicazioni
 
 221
 
@@ -2372,11 +2396,6 @@ rende conto, in un rapporto presentato alla Conferenza mondiale per
 lo sviluppo delle telecomunicazioni, dell’attività del Settore a decorrere dalla precedente conferenza e sottopone al Consiglio, nonché
 agli Stati membri e ai Membri del Settore, un rapporto sull’attività di
 questo Settore durante il biennio seguente la precedente conferenza;
-31
-
-0.784.022
-
-Telecomunicazioni
 
 223
 PP-98
@@ -2395,9 +2414,8 @@ g)
 
 determina ogni anno un piano operativo quadriennale riguardante
 l’anno successivo e i tre anni seguenti, contenente le incidenze
-finanziarie delle attività che devono essere svolte dall’Ufficio per
-aiutare l’intero Settore; questo piano operativo quadriennale è esaminato dal Gruppo consultivo per lo sviluppo delle telecomunicazioni conformemente all’articolo 17A della presente Convenzione ed è
-esaminato e approvato ogni anno dal Consiglio;
+finanziarie delle attività che devono essere svolte dall’Ufficio per aiutare l’intero Settore; questo piano operativo quadriennale è esaminato dal Gruppo consultivo per lo sviluppo delle telecomunicazioni
+conformemente all’articolo 17A della presente Convenzione ed è esaminato e approvato ogni anno dal Consiglio;
 
 223B
 PP-98
@@ -2416,7 +2434,15 @@ relative alle attività del Settore corrispondente.
 4. A richiesta degli Stati membri interessati, il direttore, con la partecipazioPP-98 ne dei direttori degli altri Uffici e se del caso del Segretario generale, compie
 degli studi e dà consigli riguardo alle questioni relative alle telecomunicazioni nazionali di tali Stati. Nel caso in cui tale studio implichi la comparazione di più soluzioni tecniche possibili, si potrà tener conto dei fattori
 economici.
+
+32
+
+Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
+Antalya 2006
+
 226
+
+0.784.022
 
 5. Il direttore sceglie il personale tecnico e amministrativo dell’Ufficio di
 sviluppo delle telecomunicazioni entro i limiti del bilancio preventivo
@@ -2431,19 +2457,12 @@ Sezione 8 Disposizioni comuni ai tre Settori
 Art. 19
 228
 
-32
-
 Partecipazione di enti e di organizzazioni diverse dalle
 amministrazioni alle attività dell’Unione
 
 1. Il Segretario generale ed i direttori degli Uffici incoraggiano gli enti e le
 organizzazioni appresso elencate qui di seguito a partecipare in maniera più
 ampia alle attività dell’Unione:
-
-Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
-Antalya 2006
-
-0.784.022
 
 229
 PP-98
@@ -2488,7 +2507,13 @@ direttamente al Segretario generale. Gli Stati membri che autorizzano questi
 enti ad inviare una domanda direttamente al Segretario generale devono
 informarne quest’ultimo. Gli enti il cui Stato membro non ha informato il
 Segretario generale non hanno la possibilità di rivolgersi direttamente a
-quest’ultimo. Il Segretario generale deve aggiornare e pubblicare periodicamente la lista degli Stati membri che hanno autorizzato enti di loro competenza o che sottostanno alla loro sovranità a rivolgersi direttamente a lui.
+quest’ultimo. Il Segretario generale deve aggiornare e pubblicare periodica33
+
+0.784.022
+
+Telecomunicazioni
+
+mente la lista degli Stati membri che hanno autorizzato enti di loro competenza o che sottostanno alla loro sovranità a rivolgersi direttamente a lui.
 234B 4ter. Se riceve direttamente da un ente una domanda conforme al numePP-98 ro 234A di cui sopra, il Segretario generale bada, tenendo conto dei criteri
 definiti dal Consiglio, che la funzione e gli obiettivi del candidato siano
 conformi all’obiettivo dell’Unione. In seguito il Segretario generale informa
@@ -2501,12 +2526,6 @@ a mettersi in contatto con lo Stato membro in questione.
 234C 4quarter. Nell’autorizzare l’invio di una domanda direttamente al Segretario
 PP-98 generale, uno Stato membro può informare quest’ultimo che gli conferisce
 facoltà di approvare ogni domanda proveniente da un ente di sua competenza o che sottostà alla sua sovranità.
-33
-
-0.784.022
-
-Telecomunicazioni
-
 235
 5. Ogni domanda di partecipazione ai lavori di un Settore formulata da un
 PP-06 ente o un’organizzazione di cui al numero 231 di cui sopra (ad eccezione
@@ -2534,6 +2553,14 @@ non sono loro applicabili.
 9. Un membro di Settore può agire a nome dello Stato membro che l’ha
 PP-94 riconosciuto, a condizione che quest’ultimo informi il direttore dell’Ufficio
 PP-98 interessato che l’ha debitamente autorizzato.
+
+34
+
+Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
+Antalya 2006
+
+0.784.022
+
 240
 10. Ogni Membro di un Settore ha diritto di denunciare la sua partecipaPP-98 zione con una notifica indirizzata al Segretario generale. Se del caso, tale
 PP-06 partecipazione può anche essere denunciata dallo Stato membro o, nel caso
@@ -2554,17 +2581,10 @@ base ai principi enunciati qui di seguito:
 241B
 PP-98
 
-34
-
 1)
 
 Un ente o un’organizzazione menzionato ai numeri 229–231 di cui
 sopra può domandare di partecipare ai lavori di una data commissione di studio in qualità di Associato.
-
-Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
-Antalya 2006
-
-0.784.022
 
 241C
 PP-98
@@ -2603,6 +2623,13 @@ sviluppo.
 243
 2. Qualora la mole di lavoro delle commissioni di studio lo esiga,
 PP-98 l’assemblea o la conferenza nominano tanti vice-presidenti quanti ne ritengono necessari.
+
+35
+
+0.784.022
+
+Telecomunicazioni
+
 244
 
 3. Se, nell’intervallo tra due assemblee o conferenze del Settore interessato,
@@ -2625,17 +2652,11 @@ dell’assemblea competente, stabilisce il piano generale delle riunioni delle
 commissioni di studio.
 
 246A 5bis. 1) Gli Stati membri e i Membri dei Settori adottano problemi che
-PP-98
 devono essere esaminati conformemente alle procedure stabilite,
+PP-98
 secondo i casi, dalla conferenza o dall’assemblea competente, in
 particolare indicando se una raccomandazione che ne deriva deve
 essere oggetto di una consultazione formale degli Stati membri.
-35
-
-0.784.022
-
-Telecomunicazioni
-
 246B
 PP-98
 
@@ -2669,20 +2690,34 @@ determinare;
 b) problemi e raccomandazioni approvati dal Settore per la normalizzazione delle telecomunicazioni che riguardano questioni di
 tariffazione e di contabilità e alcuni piani di numerazione e
 d’indirizzamento;
-c) problemi e raccomandazioni approvati dal Settore per lo sviluppo delle telecomunicazioni che riguardano questioni normative,
-politiche o finanziarie;
-d) problemi e raccomandazioni con un campo d’applicazione
-incerto.
 
 246E
 PP-98
 
 246F
 PP-98
+
+36
+
+Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
+Antalya 2006
+
 246G
 PP-98
+
+c)
+
 246H
 PP-98
+
+d)
+
+0.784.022
+
+problemi e raccomandazioni approvati dal Settore per lo sviluppo delle telecomunicazioni che riguardano questioni normative,
+politiche o finanziarie;
+problemi e raccomandazioni con un campo d’applicazione
+incerto.
 
 247
 6. Le commissioni di studio possono adottare provvedimenti in vista di
@@ -2703,13 +2738,6 @@ PP-98 di un Ufficio può, dopo aver consultato il presidente della commissione d
 studio in questione, invitare un’organizzazione che non partecipa ai lavori
 del Settore ad inviare rappresentanti per partecipare allo studio di una questione precisa in una determinata commissione di studio o nei gruppi che da
 essa dipendono.
-36
-
-Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
-Antalya 2006
-
-0.784.022
-
 248B 7ter. Un Associato ai sensi del numero 241A della presente Convenzione è
 PP-98 autorizzato a partecipare ai lavori di una determinata commissione di studio
 senza prendere parte al processo decisionale o alle attività di contatto di tale
@@ -2735,6 +2763,13 @@ raccomandazioni di sua competenza.
 2. Tali raccomandazioni sono indirizzate in tempo utile al Segretario genePP-06 rale in vista di essere raccolte, coordinate e comunicate alle condizioni
 previste al numero 44 delle Regole generali per le conferenze, le assemblee e
 le riunioni dell’Unione.
+
+37
+
+0.784.022
+
+Telecomunicazioni
+
 Art. 22
 
 Relazioni dei Settori tra di loro e con le organizzazioni
@@ -2759,12 +2794,6 @@ Segretariato generale o di ogni altro Settore che non hanno ritenuto necessario 
 
 3. Quando un Settore è invitato a partecipare ad una riunione di un’organizzazione internazionale, il suo direttore è autorizzato, in considerazione delle
 disposizioni del numero 107 della presente Convenzione, ad adottare disposizioni per assicurare la sua rappresentanza a titolo consultivo.
-
-37
-
-0.784.022
-
-Telecomunicazioni
 
 PP-98 Capitolo II
 PP-02 Disposizioni particolari concernenti le conferenze e le assemblee
@@ -2807,6 +2836,13 @@ d)
 
 gli osservatori delle organizzazioni, delle istituzioni e degli enti
 seguenti, che possono partecipare a titolo consultivo:
+
+38
+
+Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
+Antalya 2006
+
+0.784.022
 
 269A
 PP-02
@@ -2857,16 +2893,10 @@ PP-02
 1. Sono ammessi alle conferenze delle radiocomunicazioni:
 PP-02
 277
-38
 
 a)
 
 le delegazioni;
-
-Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
-Antalya 2006
-
-0.784.022
 
 278
 PP-02
@@ -2895,8 +2925,8 @@ d)
 
 gli osservatori dei Membri del Settore delle radiocomunicazioni;
 
-281
 Abrogat
+281
 PP-02
 282
 PP-98
@@ -2915,6 +2945,12 @@ f)
 
 a titolo consultivo, i funzionari eletti, quando la conferenza tratta di
 questioni di loro competenza, e i membri del Comitato del Regolamento delle radiocomunicazioni.
+
+39
+
+0.784.022
+
+Telecomunicazioni
 
 PP-98 Art. 25
 PP-02
@@ -2963,13 +2999,6 @@ delle organizzazioni e delle istituzioni di cui ai numeri 269A–
 298
 Abrogato
 PP-06
-
-39
-
-0.784.022
-
-Telecomunicazioni
-
 298A Abrogato
 PP-06
 298B Abrogato
@@ -2992,7 +3021,15 @@ consultivo. Due membri del Comitato del Regolamento delle radiocomunicazioni, de
 assemblee delle radiocomunicazioni.
 PP-02 Art. 26-30
 Abrogati
+
+40
+
+Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
+Antalya 2006
+
 Art. 31
+
+0.784.022
 
 Credenziali per le conferenze
 
@@ -3031,15 +3068,8 @@ a Ginevra.
 
 328
 
-40
-
 3. Le credenziali sono accettate se sono firmate da una delle autorità competenti enumerate ai numeri 325–327 di cui sopra e se corrispondono ad uno
 dei seguenti criteri:
-
-Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
-Antalya 2006
-
-0.784.022
 
 329
 
@@ -3079,9 +3109,15 @@ questo stato di cose.
 
 2)
 
-334
-5. Le credenziali devono essere depositate presso il segretariato della confePP-98 renza non appena possibile; a tale scopo, gli Stati membri dovrebbero inviaPP-02 re le loro credenziali prima della data d’apertura della conferenza al Segretario generale che le trasmette al segretariato della conferenza non appena
+5. Le credenziali devono essere depositate presso il segretariato della confe334
+PP-98 renza non appena possibile; a tale scopo, gli Stati membri dovrebbero inviaPP-02 re le loro credenziali prima della data d’apertura della conferenza al Segretario generale che le trasmette al segretariato della conferenza non appena
 istituito. La commissione prevista al numero 68 delle Regole generali per le
+41
+
+0.784.022
+
+Telecomunicazioni
+
 conferenze, le assemblee e le riunioni dell’Unione è incaricata di verificarle;
 essa presenta in seduta plenaria un rapporto sulle sue conclusioni entro il
 termine stabilito da quest’ultima. In attesa della decisione della seduta plenaria a tale riguardo, ogni delegazione è abilitata a partecipare ai lavori e ad
@@ -3114,12 +3150,6 @@ concernenti le credenziali.
 10. Uno Stato membro o ente o organizzazione abilitata che intende inviare
 PP-98 una delegazione o dei rappresentanti a un’assemblea mondiale per la normalizzazione delle telecomunicazioni, a una conferenza per lo sviluppo delle
 telecomunicazioni o a un’assemblea delle radiocomunicazioni informa a tale
-41
-
-0.784.022
-
-Telecomunicazioni
-
 riguardo il direttore dell’Ufficio del Settore interessato, indicando il nome e
 la funzione dei membri della delegazione o dei rappresentanti.
 PP-98 Capitolo III
@@ -3137,7 +3167,15 @@ vigore degli emendamenti sono contenute in tali Regole.
 PP-98 dell’Unione sono applicabili senza preclusioni alle disposizioni relative alla
 PP-02 procedura di emendamento contenute nell’articolo 55 della Costituzione e
 nell’articolo 42 della presente Convenzione.
+
+42
+
+Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
+Antalya 2006
+
 PP-98 Art. 32A
+
+0.784.022
 
 Diritto di voto
 
@@ -3162,13 +3200,6 @@ PP-98 punto di vista alle altre delegazioni devono sforzarsi, nella misura del p
 PP-98 riserva di diritto di formulare riserve, come indicato nella dichiarazione da
 esso fatta al momento della firma degli Atti finali, può formulare riserve in
 merito a un emendamento alla Costituzione e alla presente Convenzione,
-42
-
-Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
-Antalya 2006
-
-0.784.022
-
 fino a quando non avrà depositato al Segretario generale il suo strumento di
 ratifica, d’approvazione di tale emendamento o d’adesione ad esso.
 340F 3. Tuttavia, qualora sembri ad una delegazione che una decisione è di natura
@@ -3182,6 +3213,13 @@ Convenzione.
 PP-98 Stato membro che l’ha formulata la conferma ufficialmente al momento di
 notificare il suo consenso ad aderire allo strumento emendato o rivisto
 adottato dalla conferenza alla fine della quale ha formulato tale riserva.
+
+43
+
+0.784.022
+
+Telecomunicazioni
+
 341467
 Abrogati
 PP-98
@@ -3244,18 +3282,11 @@ classe di 1/8 unità
 classe di 10 unità
 
 classe di 1/16 unità
-43
-
-0.784.022
-
-Telecomunicazioni
 
 468A
 PP-98
 
 1bis) Solo gli Stati membri recensiti dall’Organizzazione delle Nazioni
-Unite quali Paesi meno avanzati e quelli determinati dal Consiglio
-possono scegliere le classi di contribuzione di 1/8 e 1/16 d’unità.
 
 468B
 PP-98
@@ -3271,14 +3302,24 @@ PP-98
 
 2)
 
+44
+
+Unite quali Paesi meno avanzati e quelli determinati dal Consiglio
+possono scegliere le classi di contribuzione di 1/8 e 1/16 d’unità.
+
 Oltre alle classi di contribuzione menzionate al numero 468 di cui
 sopra, ogni Stato membro o Membro del Settore può scegliere un
 numero di unità contributive superiore a 40.
+
+Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
+Antalya 2006
 
 470
 PP-98
 
 3)
+
+0.784.022
 
 Il Segretario generale notifica senza indugio a ciascuno Stato membro non rappresentato alla Conferenza di plenipotenziari la decisione
 di ciascuno Stato membro per quanto riguarda la classe di contribuzione prescelta da quest’ultimo.
@@ -3309,8 +3350,8 @@ del mese in cui la denuncia entra in vigore, conformemente al numero 237 della C
 PP-98 mese di ciascun anno finanziario dell’Unione. Questo interesse è stabilito ad
 un tasso del 3 % (tre per cento) annuo per i tre mesi seguenti e al tasso del
 6 % (sei per cento) annuo a decorrere dall’inizio del settimo mese.
-475
 Abrogato
+475
 PP-98
 476
 4. 1)
@@ -3319,35 +3360,33 @@ PP-98
 PP-02
 PP-06
 
-44
-
 Le organizzazioni di cui ai numeri 269A–269E della presente Convenzione, altre organizzazioni menzionate al Capitolo II della presente Convenzione (eccetto se sono esonerate dal Consiglio, su
 riserva di reciprocità) e i Membri dei Settori di cui al numero 230
 della presente che partecipano, conformemente alle disposizioni della presente Convenzione, a una Conferenza di plenipotenziari, a una
-conferenza, a un’assemblea, a una riunione di un Settore dell’Unio-
-
-Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
-Antalya 2006
-
-0.784.022
-
-ne, o a una conferenza mondiale delle telecomunicazioni internazionali, contribuiscono alle spese delle conferenze, delle assemblee e
+conferenza, a un’assemblea, a una riunione di un Settore dell’Unione, o a una conferenza mondiale delle telecomunicazioni internazionali, contribuiscono alle spese delle conferenze, delle assemblee e
 delle riunioni alle quali partecipano in funzione dei costi di tali conferenze e riunioni e conformemente al Regolamento finanziario. Tuttavia, i Membri dei Settori non contribuiranno in modo specifico alle
 spese legate alla loro partecipazione a una conferenza, a un’assemblea o a una riunione del loro rispettivo Settore, eccetto in caso di
 conferenze regionali delle radiocomunicazioni.
+
 477
 PP-98
-
-2)
 
 Ogni Membro di un Settore che figura sulle liste menzionate al
 numero 237 della presente Convenzione contribuisce alle spese del
 Settore in conformità con i numeri 480 e 480A.
 
+2)
+
 478 e
 479
 Abrogati
 PP-98
+45
+
+0.784.022
+
+Telecomunicazioni
+
 480
 PP-94
 PP-98
@@ -3391,13 +3430,7 @@ riserve in contanti sufficienti per evitare, nella misura del possibile, di dove
 ricorrere a prestiti. Il Consiglio stabilisce annualmente l’importo dei fondi di
 riserva in funzione delle esigenze previste. Alla fine di ciascun esercizio
 biennale, tutti i crediti iscritti nel bilancio preventivo, che non sono stati
-spesi o impegnati, sono collocati nel fondo di riserva. Gli altri dettagli rela45
-
-0.784.022
-
-Telecomunicazioni
-
-tivi a questi fondi di riserva sono descritti nel Regolamento finanziario.
+spesi o impegnati, sono collocati nel fondo di riserva. Gli altri dettagli relativi a questi fondi di riserva sono descritti nel Regolamento finanziario.
 486
 7. 1)
 PP-94
@@ -3416,9 +3449,16 @@ per mezzo del rapporto di gestione finanziaria e di un documento che
 indica brevemente l’origine e l’utilizzazione prevista di ciascuno di
 questi contributi e il seguito che è stato dato loro.
 
+46
+
 2)
 
+Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
+Antalya 2006
+
 Art. 34
+
+0.784.022
 
 Responsabilità finanziarie delle conferenze
 
@@ -3475,18 +3515,17 @@ Nel caso previsto al numero 492 di cui sopra, la delegazione interessata può in
 orale nella propria lingua da una delle lingue indicate nella norma
 pertinente dell’articolo 29 della Costituzione.
 
-46
-
-Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
-Antalya 2006
-
-0.784.022
-
 495
 2. Tutti i documenti elencati nelle norme pertinenti dell’articolo 29 della
 PP-98 Costituzione possono essere pubblicati in una lingua diversa da quelle che vi
 sono specificate, a condizione che gli Stati membri che chiedono tale pubblicazione s’impegnino ad assumere la totalità delle spese di traduzione e di
 pubblicazione.
+
+47
+
+0.784.022
+
+Telecomunicazioni
 
 Capitolo V
 Disposizioni varie relative alla gestione dei servizi di
@@ -3536,14 +3575,7 @@ sia il franco – oro,
 come definiti nei Regolamenti amministrativi. Le modalità di applicazione
 sono stabilite nell’appendice 1 del Regolamento delle telecomunicazioni
 internazionali.
-
-47
-
-0.784.022
-
 Art. 39
-
-Telecomunicazioni
 
 Intercomunicazione
 
@@ -3556,10 +3588,18 @@ reciprocamente le radiocomunicazioni a prescindere dal sistema radioelettrico ch
 502
 
 2. Tuttavia, in vista di non intralciare i progressi scientifici, le disposizioni
-del numero 501 di cui sopra non impediscono l’utilizzo di un sistema radioelettrico inabilitato a comunicare con altri sistemi, a condizione che tale
+del numero 501 di cui sopra non impediscono l’utilizzo di un sistema radioe-
+
+48
+
+Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
+Antalya 2006
+
+0.784.022
+
+lettrico inabilitato a comunicare con altri sistemi, a condizione che tale
 inabilità sia dovuta alla natura specifica di tale sistema e che non sia l’effetto
 di dispositivi adottati per il solo fine di impedire l’intercomunicazione.
-
 503
 
 3. Nonostante le disposizioni del numero 501 di cui sopra, una stazione può
@@ -3607,13 +3647,6 @@ un accordo su questo punto, l’arbitrato è affidato a governi.
 3. Se l’arbitrato è affidato a persone, gli arbitri non devono essere né cittadini di uno Stato parte alla controversia, né avere il loro domicilio in uno di
 questi Stati o essere al loro servizio.
 
-48
-
-Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
-Antalya 2006
-
-0.784.022
-
 510
 4. Se l’arbitrato è affidato a governi o ad amministrazioni di questi governi,
 PP-98 essi devono essere scelti tra gli Stati membri che non sono implicati nella
@@ -3623,6 +3656,12 @@ alla controversia.
 
 5. Entro un termine di tre mesi a decorrere dalla data di ricevimento della
 notifica, ciascuna delle due parti in causa nomina un arbitro.
+
+49
+
+0.784.022
+
+Telecomunicazioni
 
 512
 
@@ -3679,18 +3718,20 @@ PP-98 Convenzione. Per poter essere trasmessa a tutti gli Stati membri ed essere
 esaminata da essi in tempo utile, la proposta deve pervenire al Segretario
 generale al più tardi otto mesi prima della data di apertura stabilita per la
 Conferenza di plenipotenziari. Il Segretario generale trasmette tale proposta
-49
-
-0.784.022
-
-Telecomunicazioni
-
 a tutti gli Stati membri, il prima possibile e al più tardi sei mesi prima della
 data di cui sopra.
 520
 2. Ogni proposta di modifica di un emendamento proposto in conformità
 PP-98 con il numero 519 può tuttavia essere sottoposta in qualunque momento, da
 uno Stato membro o dalla sua delegazione, alla Conferenza di plenipotenziari.
+
+50
+
+Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
+Antalya 2006
+
+0.784.022
+
 521
 
 3. Il quorum necessario in ogni seduta plenaria della Conferenza di plenipotenziari per l’esame di qualunque proposta volta ad emendare detta Convenzione o di qualunque modifica di detta proposta è costituito da oltre la metà
@@ -3738,14 +3779,13 @@ strumento di emendamento.
 
 5
 
-50
-
 RS 0.120
 
-Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
-Antalya 2006
+51
 
 0.784.022
+
+Telecomunicazioni
 
 Annesso
 
@@ -3804,6 +3844,8 @@ spazio senza guida artificiale.
 
 1006
 
+52
+
 Telecomunicazione di servizio: Telecomunicazione relativa alle telecomunicazioni pubbliche internazionali, effettuata tra:
 –
 
@@ -3813,66 +3855,144 @@ le amministrazioni,
 
 le gestioni riconosciute,
 
-51
-
-0.784.022
-
-Telecomunicazioni
+Convenzione emendata dell’Unione internazionale delle telecomunicazioni.
+Antalya 2006
 
 –
+
+0.784.022
 
 il presidente del Consiglio, il Segretario generale, il Vice-Segretario
 generale, i direttori degli Uffici, i membri del Comitato del Regolamento delle radiocomunicazioni o altri rappresentanti o funzionari
 autorizzati dell’Unione, compresi quelli incaricati di funzioni ufficiali fuori dalla sede dell’Unione.
 
-Campo d’applicazione l’11 giugno 2008
+Campo d'applicazione il 16 luglio 20096
 Stati partecipanti
 
 Ratifica
 
 Australia
-Bielorussia*
+Bahrein*
+Belarus*
+Bulgaria*
+Congo (Kinshasa)
+Danimarca* **
+Estonia
+Francia* **
+Giappone
+Libano*
+Liberia
+Myanmar
 Qatar
+Romania* **
 Slovacchia
+Spagna*
+Stati Uniti*
 Svizzera*
 Vietnam*
 
 17 aprile
+7 maggio
 28 giugno
+7 luglio
+25 marzo
+5 novembre
+23 aprile
+10 ottobre
+24 giugno
+3 marzo
+8 ottobre
+25 marzo
 4 ottobre
+17 luglio
 11 marzo
+5 maggio
+16 gennaio
 13 maggio
 16 agosto
-
-*
-
-52
 
 Entrata in vigore
 
 2008
-2007
+2009
 2007
 2008
+2009
+2008
+2009
+2008
+2008
+2009
+2008
+2008
+2007
+2008
+2008
+2009
+2009
 2008
 2007
 
 17 aprile
+7 maggio
 1° gennaio
+7 luglio
+25 marzo
+5 novembre
+23 aprile
+10 ottobre
+24 giugno
+3 marzo
+8 ottobre
+25 marzo
 1° gennaio
+17 luglio
 11 marzo
+5 maggio
+16 gennaio
 13 maggio
 16 agosto
 
 2008
+2009
+2008
+2008
+2009
+2008
+2009
+2008
+2008
+2009
 2008
 2008
 2008
+2008
+2008
+2009
+2009
 2008
 2007
 
+*
+**
+
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni fatte al termine della Conferenza addizionale dei plenipotenziari dell’Unione internazionale delle telecomunicazioni sono parte integrante degli Atti
-finali della Conferenza. Esse non sono pubblicate nella RU. I testi francese, tedesco ed
-inglese possono essere ottenuti presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
+Obiezioni.
+Le riserve, le dichiarazioni e le obiezioni, fatte al termine della Conferenza addizionale
+dei plenipotenziari dell’Unione internazionale delle telecomunicazioni sono parte
+integrante degli Atti finali della Conferenza. Esse non sono pubblicate nella RU. I testi
+francese, tedesco ed inglese possono essere ottenuti presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+
+6
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+53
+
+0.784.022
+
+54
+
+Telecomunicazioni
