@@ -4,8 +4,8 @@ sr: "0.351.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/439_439_439"
 title: "Übereinkommen vom 14. Dezember 1973 über die Verhütung, Verfolgung und Bestrafung von Straftaten gegen völkerrechtlich geschützte Personen, einschliesslich Diplomaten"
 lang: "de"
-version: "2008-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20080207/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20080207-de-pdf-a.pdf"
+version: "2009-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20090716/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20090716-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 29. November 19842
 Schweizerische Beitrittsurkunde hinterlegt am 5. März 1985
 In Kraft getreten für die Schweiz am 4. April 1985
 
-(Stand am 7. Februar 2008)
+(Stand am 16. Juli 2009)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anbetracht der Ziele und Grundsätze der Charta der Vereinten Nationen3 betreffend die Wahrung des Weltfriedens und die Förderung freundschaftlicher Beziehungen und der Zusammenarbeit zwischen den Staaten,
@@ -144,10 +144,10 @@ Art. 5
 wurde und der Grund zu der Annahme hat, dass ein Verdächtiger aus seinem Hoheitsgebiet geflohen ist, übermittelt allen anderen in Betracht kommenden Staaten
 unmittelbar oder über den Generalsekretär der Vereinten Nationen alle sachdienlichen Angaben über die begangene Straftat und alle verfügbaren Informationen,
 welche die Identität des Verdächtigen betreffen.
-2. Ist eine der in Artikel 2 genannten Straftaten gegen eine völkerrechtlich geschützte Person begangen worden, so bemüht sich jeder Vertragsstaat, der Informationen
-über das Opfer und die Umstände der Straftat besitzt, diese Informationen unter den
-in seinem innerstaatlichen Recht vorgesehenen Voraussetzungen in vollem Umfang
-sofort dem Vertragsstaat zu übermitteln, für den die betreffende Person ihre Aufgaben wahrgenommen hat.
+2. Ist eine der in Artikel 2 genannten Straftaten gegen eine völkerrechtlich geschützte Person begangen worden, so bemüht sich jeder Vertragsstaat, der Informationen über das Opfer und die Umstände der Straftat besitzt, diese Informationen
+unter den in seinem innerstaatlichen Recht vorgesehenen Voraussetzungen in vollem
+Umfang sofort dem Vertragsstaat zu übermitteln, für den die betreffende Person ihre
+Aufgaben wahrgenommen hat.
 Art. 6
 1. Hält der Vertragsstaat, in dessen Hoheitsgebiet sich der Verdächtige befindet, es
 in Anbetracht der Umstände für gerechtfertigt, so trifft er nach seinem innerstaatlichen Recht die geeigneten Massnahmen, um die Anwesenheit des Verdächtigen zum
@@ -300,7 +300,7 @@ Unterzeichnung aufgelegt wurde, unterschrieben.
 Verhütung und Verfolgung von Straftaten gegen
 völkerrechtlich geschützte Personen
 
-Geltungsbereich am 7. Februar 20084
+Geltungsbereich am 16. Juli 20094
 Vertragsstaaten
 
 Ratifikation
@@ -345,8 +345,6 @@ Hongkong
 Macau
 Costa Rica
 Côte d'Ivoire
-Dänemark
-Deutschland* **
 
 24. September 2003 B
 25. Juni
@@ -408,10 +406,6 @@ Deutschland* **
 2. November 1977 B
 13. März
 2002 B
-1. Juli
-1975
-25. Januar
-1977
 
 24. Oktober
 2003
@@ -475,10 +469,6 @@ Deutschland* **
 2. Dezember 1977
 12. April
 2002
-20. Februar
-1977
-24. Februar
-1977
 
 4
 
@@ -500,12 +490,15 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Dänemark
+Deutschland* **
 Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador*
 Estland
+Fidschi
 Finnland*
 Frankreich*
 Gabun
@@ -515,6 +508,7 @@ Grenada
 Griechenland
 Guatemala
 Guinea
+Guinea-Bissau
 Guyana
 Haiti
 Honduras
@@ -538,13 +532,11 @@ Katar
 Kenia
 Kirgisistan
 Kiribati
-Kolumbien*
-Komoren
-Kongo (Kinshasa)*
-Korea (Nord-)*
-Korea (Süd-)
-Kroatien
 
+1. Juli
+1975
+25. Januar
+1977
 24. September 2004 B
 8. Juli
 1977 B
@@ -556,6 +548,8 @@ Kroatien
 1980 B
 21. Oktober
 1991 B
+15. Mai
+2008 B
 31. Oktober
 1978
 26. August
@@ -572,6 +566,8 @@ Kroatien
 18. Januar
 1983
 22. Dezember 2004 B
+6. August
+2008 B
 12. September 2007 B
 25. August
 1980 B
@@ -612,17 +608,11 @@ Kroatien
 2. Oktober
 2003 B
 15. September 2005 B
-16. Januar
-1996 B
-25. September 2003 B
-25. Juli
-1977 B
-1. Dezember 1982 B
-25. Mai
-1983 B
-12. Oktober
-1992 N
 
+20. Februar
+1977
+24. Februar
+1977
 24. Oktober
 2004
 7. August
@@ -633,6 +623,8 @@ Kroatien
 1977
 7. September 1980
 20. November 1991
+14. Juni
+2008
 30. November 1978
 25. September 2003
 13. November 1981
@@ -648,6 +640,7 @@ Kroatien
 1983
 21. Januar
 2005
+5. September 2008
 12. Oktober
 2007
 24. September 1980
@@ -689,17 +682,6 @@ Kroatien
 1. November 2003
 15. Oktober
 2005
-15. Februar
-1996
-25. Oktober
-2003
-24. August
-1977
-31. Dezember 1982
-24. Juni
-1983
-8. Oktober
-1991
 
 8
 
@@ -717,6 +699,12 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Kolumbien*
+Komoren
+Kongo (Kinshasa)*
+Korea (Nord-)*
+Korea (Süd-)
+Kroatien
 Kuba*
 Kuwait
 Laos*
@@ -750,17 +738,18 @@ Nauru
 Nepal
 Neuseeland*
 Cook-Inseln
-Niue
 Nicaragua
-Niederlande a * **
-Aruba
-Niederländische Antillen
-Niger
-Norwegen
-Oman
-Österreich
-Pakistan*
 
+16. Januar
+1996 B
+25. September 2003 B
+25. Juli
+1977 B
+1. Dezember 1982 B
+25. Mai
+1983 B
+12. Oktober
+1992 N
 10. Juni
 1998 B
 1. März
@@ -816,23 +805,20 @@ Pakistan*
 1990 B
 12. November 1985 B
 12. November 1985 B
-12. November 1985 B
 10. März
 1975
-6. Dezember 1988 B
-6. Dezember 1988 B
-6. Dezember 1988 B
-17. Juni
-1985 B
-28. April
-1980
-22. März
-1988 B
-3. August
-1977 B
-29. März
-1976 B
 
+15. Februar
+1996
+25. Oktober
+2003
+24. August
+1977
+31. Dezember 1982
+24. Juni
+1983
+8. Oktober
+1991
 10. Juli
 1998
 31. März
@@ -889,24 +875,9 @@ Pakistan*
 1990
 12. Dezember 1985
 12. Dezember 1985
-12. Dezember 1985
 20. Februar
 1977
-5. Januar
-1989
-5. Januar
-1989
-5. Januar
-1989
-17. Juli
-1985
-28. Mai
-1980
-21. April
-1988
-2. September 1977
-20. Februar
-1977
+
 9
 
 0.351.5
@@ -922,6 +893,15 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Niederlande a * **
+Aruba
+Niederländische Antillen
+Niger
+Niue
+Norwegen
+Oman
+Österreich
+Pakistan*
 Palau
 Panama
 Papua-Neuguinea
@@ -934,17 +914,19 @@ Ruanda
 Rumänien
 Russland
 São Tomé und Príncipe
-Saudi-Arabien
+Saudi-Arabien*
 Schweden
 Schweiz*
 Senegal
 Serbien
 Seychellen
 Sierra Leone
+Singapur*
 Slowakei
 Slowenien
 Spanien
 Sri Lanka
+St. Kitts und Nevis
 St. Vincent und die Grenadinen*
 Südafrika
 Sudan
@@ -952,21 +934,22 @@ Swasiland
 Syrien*
 Tadschikistan
 Thailand*
-Togo
-Tonga
-Trinidad und Tobago*
-Tschechische Republik
-Tunesien*
-Türkei
-Turkmenistan
-Uganda
-Ukraine*
-Ungarn
-Uruguay
-Usbekistan
-Venezuela*
-Vereinigte Arabische Emirate
 
+6. Dezember 1988 B
+6. Dezember 1988 B
+6. Dezember 1988 B
+17. Juni
+1985 B
+22. Juni
+2009 B
+28. April
+1980
+22. März
+1988 B
+3. August
+1977 B
+29. März
+1976 B
 14. November 2001 B
 17. Juni
 1980 B
@@ -997,6 +980,8 @@ Vereinigte Arabische Emirate
 29. Mai
 1980 B
 26. September 2003 B
+2. Mai
+2008 B
 28. Mai
 1993 N
 6. Juli
@@ -1005,6 +990,8 @@ Vereinigte Arabische Emirate
 1985 B
 27. Februar
 1991 B
+28. Juli
+2008 B
 12. September 2000 B
 23. September 2003 B
 10. Oktober
@@ -1017,32 +1004,24 @@ Vereinigte Arabische Emirate
 2001 B
 23. Februar
 2007 B
-30. Dezember 1980 B
-9. Dezember 2002 B
-15. Juni
-1979 B
-22. Februar
-1993 N
-21. Januar
-1977
-11. Juni
-1981 B
-25. Juni
-1999 B
-5. November 2003 B
-20. Januar
-1976
-26. März
-1975
-13. Juni
-1978 B
-19. Januar
-1998 B
-19. April
-2005 B
-25. Februar
-2003 B
 
+5. Januar
+1989
+5. Januar
+1989
+5. Januar
+1989
+17. Juli
+1985
+22. Juli
+2009
+28. Mai
+1980
+21. April
+1988
+2. September 1977
+20. Februar
+1977
 14. Dezember 2001
 17. Juli
 1980
@@ -1078,6 +1057,8 @@ Vereinigte Arabische Emirate
 1980
 26. Oktober
 2003
+1. Juni
+2008
 1. Januar
 1993
 25. Juni
@@ -1085,6 +1066,8 @@ Vereinigte Arabische Emirate
 7. September 1985
 29. März
 1991
+27. August
+2008
 12. Oktober
 2000
 23. Oktober
@@ -1097,6 +1080,119 @@ Vereinigte Arabische Emirate
 18. November 2001
 25. März
 2007
+
+10
+
+0.351.5
+
+Verhütung und Verfolgung von Straftaten gegen
+völkerrechtlich geschützte Personen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Togo
+30. Dezember 1980 B
+Tonga
+9. Dezember 2002 B
+Trinidad und Tobago*
+15. Juni
+1979 B
+Tschechische Republik
+22. Februar
+1993 N
+21. Januar
+1977
+Tunesien*
+Türkei
+11. Juni
+1981 B
+Turkmenistan
+25. Juni
+1999 B
+Uganda
+5. November 2003 B
+Ukraine*
+20. Januar
+1976
+Ungarn
+26. März
+1975
+Uruguay
+13. Juni
+1978 B
+Usbekistan
+19. Januar
+1998 B
+Venezuela*
+19. April
+2005 B
+Vereinigte Arabische Emirate
+25. Februar
+2003 B
+Vereinigte Staaten
+26. Oktober
+1976
+Vereinigtes Königreich**
+2. Mai
+1979
+Akrotiri und Dhekelia
+2. Mai
+1979
+Anguilla
+16. November 1989
+Bermudas
+2. Mai
+1979
+Britische Jungferninseln
+2. Mai
+1979
+Britisches Antarktis-Territorium 2. Mai
+1979
+Britisches Territorium im Indischen Ozean
+2. Mai
+1979
+Falkland-Inseln und abhängige
+Gebiete (Südgeorgien und Südliche Sandwich-Inseln)
+2. Mai
+1979
+Gibraltar
+2. Mai
+1979
+Guernsey
+2. Mai
+1979
+Insel Man
+2. Mai
+1979
+Jersey
+2. Mai
+1979
+Kaimaninseln
+2. Mai
+1979
+Montserrat
+2. Mai
+1979
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)
+2. Mai
+1979
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
+2. Mai
+1979
+Turks- und Caicosinseln
+2. Mai
+1979
+
+Inkrafttreten
+
 29. Januar
 1981
 8. Januar
@@ -1124,13 +1220,55 @@ Vereinigte Arabische Emirate
 2005
 27. März
 2003
+20. Februar
+1977
+1. Juni
+1979
+1. Juni
+1979
+26. März
+1987
+1. Juni
+1979
+1. Juni
+1979
+1. Juni
+1979
+1. Juni
 
-10
+1979
+
+1. Juni
+1. Juni
+1. Juni
+1. Juni
+1. Juni
+1. Juni
+1. Juni
+
+1979
+1979
+1979
+1979
+1979
+1979
+1979
+
+1. Juni
+
+1979
+
+1. Juni
+1. Juni
+
+1979
+1979
+
+11
 
 0.351.5
 
-Verhütung und Verfolgung von Straftaten gegen
-völkerrechtlich geschützte Personen
+Rechtshilfe
 
 Vertragsstaaten
 
@@ -1139,131 +1277,28 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-Vereinigte Staaten
-26. Oktober
-1976
-Vereinigtes Königreich**
-2. Mai
-1979
-Akrotiri und Dhekelia
-2. Mai
-1979
-Anguilla
-16. November 1989
-Bermudas
-2. Mai
-1979
-Britische Jungferninseln
-2. Mai
-1979
-Britisches Antarktis-Territorium 2. Mai
-1979
-Britisches Territorium im Indischen Ozean
-2. Mai
-1979
-Britisch-Honduras
-2. Mai
-1979
-Falkland-Inseln und abhängige
-Gebiete (Südgeorgien und Südliche Sandwich-Inseln)
-2. Mai
-1979
-Gibraltar
-2. Mai
-1979
-Gilbert- und Ellice-Inseln
-2. Mai
-1979
-Guernsey
-2. Mai
-1979
-Insel Man
-2. Mai
-1979
-Jersey
-2. Mai
-1979
-Kaimaninseln
-2. Mai
-1979
-Montserrat
-2. Mai
-1979
-Pitcairn-Inseln (Ducie, Oeno,
-2. Mai
-1979
-Henderson und Pitcairn)
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)
-2. Mai
-1979
-Turks- und Caicosinseln
-2. Mai
-1979
+Inkrafttreten
+
 Vietnam*
+Zentralafrikanische Republik
+Zypern
+
 2. Mai
 2002 B
-Zypern
+19. Februar
+2008 B
 24. Dezember 1975 B
+
+1. Juni
+20. März
+20. Februar
+
 a
 *
 **
 
-Inkrafttreten
-
-20. Februar
-1. Juni
-1. Juni
-26. März
-1. Juni
-1. Juni
-1. Juni
-
-1977
-1979
-1979
-1987
-1979
-1979
-1979
-
-1. Juni
-1. Juni
-
-1979
-1979
-
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-
-1979
-1979
-1979
-1979
-1979
-1979
-1979
-1979
-
-1. Juni
-
-1979
-
-1. Juni
-1. Juni
-1. Juni
-20. Februar
-
-1979
-1979
 2002
+2008
 1977
 
 Für das Königreich in Europa.
@@ -1273,12 +1308,6 @@ Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentl
 mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
 Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-
-11
-
-0.351.5
-
-Rechtshilfe
 
 Erklärung
 Schweiz5
