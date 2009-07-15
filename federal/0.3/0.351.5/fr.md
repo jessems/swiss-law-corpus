@@ -4,8 +4,8 @@ sr: "0.351.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/439_439_439"
 title: "Convention du 14 décembre 1973 sur la prévention et la répression des infractions contre les personnes jouissant d'une protection internationale, y compris les agents diplomatiques"
 lang: "fr"
-version: "2008-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20080207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20080207-fr-pdf-a.pdf"
+version: "2009-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20090716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20090716-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 29 novembre 19841
 Instrument d’adhésion déposé par la Suisse le 5 mars 1985
 Entrée en vigueur pour la Suisse le 4 avril 1985
 
-(Etat le 7 février 2008)
+(Etat le 16 juillet 2009)
 
 Les Etats parties à la présente Convention,
 Ayant présents à l’esprit les buts et principes de la Charte des Nations Unies2
@@ -311,7 +311,7 @@ ont signé la présente Convention ouverte à la signature à New York le 14 dé
 
 (Suivent les signatures)
 
-Champ d’application le 7 février 20083
+Champ d’application le 16 juillet 20093
 Etats parties
 
 Ratification
@@ -338,6 +338,8 @@ Bangladesh
 Barbade
 Bélarus*
 Belgique
+Belize
+Bénin
 
 24 septembre
 23 septembre
@@ -358,6 +360,8 @@ Belgique
 26 octobre
 5 février
 19 mai
+14 novembre
+31 juillet
 
 3
 
@@ -382,6 +386,8 @@ Entrée en vigueur
 1979 A
 1976
 2004 A
+2001 A
+2003 A
 
 24 octobre
 23 octobre
@@ -402,6 +408,8 @@ Entrée en vigueur
 25 novembre
 20 février
 18 juin
+14 décembre
+30 août
 
 2003
 2003
@@ -422,6 +430,8 @@ Entrée en vigueur
 1979
 1977
 2004
+2001
+2003
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
@@ -441,8 +451,6 @@ succession (S)
 
 Entrée en vigueur
 
-Belize
-Bénin
 Bhoutan
 Bolivie
 Bosnie et Herzégovine
@@ -463,8 +471,8 @@ Macao
 Chypre
 Colombie*
 Comores
-Congo (Kinshasa)*
-Corée (Nord)*
+Congo (Kinshasa) *
+Corée (Nord) *
 Corée (Sud)
 Costa Rica
 Côte d’Ivoire
@@ -481,12 +489,13 @@ Espagne
 Estonie
 Etats-Unis
 Ethiopie*
+Fidji
 Finlande*
 France*
+Gabon
+Géorgie
+Ghana*
 
-14 novembre 2001 A
-31 juillet
-2003 A
 16 janvier
 1989 A
 22 janvier
@@ -552,13 +561,19 @@ France*
 1976
 16 avril
 2003 A
+15 mai
+2008 A
 31 octobre
 1978
 26 août
 2003 A
+14 octobre
+1981 A
+18 février
+2004 A
+25 avril
+1975 A
 
-14 décembre
-30 août
 15 février
 21 février
 6 mars
@@ -597,13 +612,15 @@ France*
 20 novembre
 20 février
 16 mai
+14 juin
 30 novembre
 25 septembre
+13 novembre
+19 mars
+20 février
 
 8
 
-2001
-2003
 1989
 2002
 1992
@@ -642,8 +659,12 @@ France*
 1991
 1977
 2003
+2008
 1978
 2003
+1981
+2004
+1977
 
 0.351.5
 
@@ -657,13 +678,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Gabon
-Géorgie
-Ghana*
 Grèce
 Grenade
 Guatemala
 Guinée
+Guinée-Bissau
 Guinée équatoriale
 Guyana
 Haïti
@@ -699,14 +718,15 @@ Malaisie*
 Malawi*
 Maldives
 Mali
+Malte
+Maroc
+Maurice*
 
-14 octobre
-18 février
-25 avril
 3 juillet
 13 décembre
 18 janvier
 22 décembre
+6 août
 7 février
 12 septembre
 25 août
@@ -742,16 +762,17 @@ Mali
 14 mars
 21 août
 12 avril
+11 novembre
+9 janvier
+24 septembre
 
 Entrée en vigueur
 
-1981 A
-2004 A
-1975 A
 1984 A
 2001 A
 1983
 2004 A
+2008 A
 2003 A
 2007 A
 1980 A
@@ -787,12 +808,10 @@ Entrée en vigueur
 1977 A
 1990 A
 2002 A
+2001 A
+2002 A
+2003 A
 
-13 novembre 1981
-19 mars
-2004
-20 février
-1977
 2 août
 1984
 12 janvier
@@ -801,6 +820,7 @@ Entrée en vigueur
 1983
 21 janvier
 2005
+5 septembre 2008
 9 mars
 2003
 12 octobre
@@ -861,7 +881,11 @@ Entrée en vigueur
 20 septembre 1990
 12 mai
 2002
-
+11 décembre 2001
+8 février
+2002
+24 octobre
+2003
 9
 
 0.351.5
@@ -875,9 +899,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Malte
-Maroc
-Maurice*
 Mauritanie
 Mexique
 Micronésie
@@ -891,10 +912,10 @@ Nauru
 Népal
 Nicaragua
 Niger
+Nioué
 Norvège
 Nouvelle-Zélande*
 Iles Cook
-Nioué
 Oman
 Ouganda
 Ouzbékistan
@@ -903,7 +924,7 @@ Palaos
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
-Pays-Bas* **
+Pays-Bas* ** a
 Antilles néerlandaises
 Aruba
 Pérou*
@@ -911,17 +932,18 @@ Philippines
 Pologne
 Portugal*
 Qatar
+République centrafricaine
 République dominicaine
 République tchèque
-Roumanie*
+Roumanie
 Royaume-Uni**
 Akrotiri et Dhekelia
 Anguilla
 Bermudes
+Gibraltar
+Guernesey
+Ile de Man
 
-11 novembre
-9 janvier
-24 septembre
 9 février
 22 avril
 6 juillet
@@ -935,8 +957,8 @@ Bermudes
 9 mars
 10 mars
 17 juin
+22 juin
 28 avril
-12 novembre
 12 novembre
 12 novembre
 22 mars
@@ -955,6 +977,7 @@ Bermudes
 14 décembre
 11 septembre
 3 mars
+19 février
 8 juillet
 22 février
 15 août
@@ -962,14 +985,14 @@ Bermudes
 2 mai
 16 novembre
 2 mai
+2 mai
+2 mai
+2 mai
 
 10
 
 Entrée en vigueur
 
-2001 A
-2002 A
-2003 A
 1998 A
 1980 A
 2004 A
@@ -983,8 +1006,8 @@ Entrée en vigueur
 1990 A
 1975
 1985 A
+2009 A
 1980
-1985 A
 1985 A
 1985 A
 1988 A
@@ -1003,6 +1026,7 @@ Entrée en vigueur
 1982
 1995 A
 1997 A
+2008 A
 1977 A
 1993 S
 1978
@@ -1010,12 +1034,10 @@ Entrée en vigueur
 1979
 1989
 1979
+1979
+1979
+1979
 
-11 décembre 2001
-8 février
-2002
-24 octobre
-2003
 11 mars
 1998
 22 mai
@@ -1040,9 +1062,10 @@ Entrée en vigueur
 1977
 17 juillet
 1985
+22 juillet
+2009
 28 mai
 1980
-12 décembre 1985
 12 décembre 1985
 12 décembre 1985
 21 avril
@@ -1075,19 +1098,27 @@ Entrée en vigueur
 1995
 2 avril
 1997
+20 mars
+2008
 7 août
 1977
 1er janvier
 1993
 14 septembre 1978
-1er juin
 1979
+1er juin
 1er juin
 1979
 26 mars
 1987
 1er juin
 1979
+1er juin
+1979
+1er juin
+1979
+1979
+1er juin
 
 0.351.5
 
@@ -1101,12 +1132,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Gibraltar
-2 mai
-Guernesey
-2 mai
-Ile de Man
-2 mai
 Iles Cayman
 2 mai
 Iles Falkland et dépendances
@@ -1114,8 +1139,8 @@ Iles Falkland et dépendances
 Sandwich du Sud)
 2 mai
 Iles Pitcairn (Ducie, Oeno,
-2 mai
 Henderson et Pitcairn)
+2 mai
 Iles Turques et Caïques
 2 mai
 Iles Vierges britanniques
@@ -1132,12 +1157,13 @@ Territoire antarctique britannique 2 mai
 Territoire britannique de l’Océan
 Indien
 2 mai
-Russie*
+Russie
 15 janvier
 Rwanda
 29 novembre
-Saint-Vincent-et-les Grenadines*
-12 septembre
+Saint-Kitts-et-Nevis
+28 juillet
+Saint-Vincent-et-les Grenadines* 12 septembre
 Sao Tomé-et-Principe
 12 avril
 Sénégal
@@ -1148,6 +1174,8 @@ Seychelles
 29 mai
 Sierra Leone
 26 septembre
+Singapour*
+2 mai
 Slovaquie
 28 mai
 Slovénie
@@ -1178,22 +1206,17 @@ Tunisie*
 21 janvier
 Turkménistan
 25 juin
+Turquie
+11 juin
+Ukraine*
+20 janvier
 
 Entrée en vigueur
 
 1979
-1979
-1979
-1979
 
 1er juin
-1er juin
-1er juin
-1er juin
 
-1979
-1979
-1979
 1979
 
 1979
@@ -1232,12 +1255,14 @@ Entrée en vigueur
 1979
 1976
 1977
+2008 A
 2000 A
 2006 A
 2006 A
 2001 S
 1980 A
 2003 A
+2008 A
 1993 S
 1992 S
 1994 A
@@ -1253,16 +1278,20 @@ Entrée en vigueur
 1979 A
 1977
 1999 A
+1981 A
+1976
 
 1er juin
 20 février
 29 décembre
+27 août
 12 octobre
 12 mai
 7 mai
 27 avril
 28 juin
 26 octobre
+1er juin
 1er janvier
 25 juin
 9 novembre
@@ -1278,16 +1307,20 @@ Entrée en vigueur
 15 juillet
 20 février
 25 juillet
+11 juillet
+20 février
 
 1979
 1977
 1977
+2008
 2000
 2006
 2006
 1992
 1980
 2003
+2008
 1993
 1991
 1994
@@ -1303,7 +1336,8 @@ Entrée en vigueur
 1979
 1977
 1999
-
+1981
+1977
 11
 
 0.351.5
@@ -1317,15 +1351,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Turquie
-Ukraine*
 Uruguay
 Venezuela*
 Vietnam*
 Yémen*
 
-11 juin
-20 janvier
 13 juin
 19 avril
 2 mai
@@ -1334,24 +1364,20 @@ Yémen*
 *
 **
 
+a
+
 Entrée en vigueur
 
-1981 A
-1976
 1978 A
 2005 A
 2002 A
 1987 A
 
-11 juillet
-20 février
 13 juillet
 19 mai
 1er juin
 11 mars
 
-1981
-1977
 1978
 2005
 2002
@@ -1364,6 +1390,7 @@ ne sont pas publiées au RO. Les textes en français et en anglais pourront êtr
 à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la
 Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
+Pour le Royaume en Europe.
 
 Déclaration
 Suisse4
