@@ -4,14 +4,13 @@ sr: "0.351.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/439_439_439"
 title: "Convenzione del 14 dicembre 1973 sulla prevenzione e la repressione dei reati contro le persone che godono di una protezione internazionale, ivi compresi gli agenti diplomatici"
 lang: "it"
-version: "2008-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20080207/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20080207-it-pdf-a.pdf"
+version: "2009-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20090716/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20090716-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.351.5
+Traduzione1
 
 Convenzione
 sulla prevenzione e la repressione dei reati
@@ -22,7 +21,7 @@ Approvata dall’Assemblea federale il 29 novembre 19842
 Istrumento d’adesione depositato dalla Svizzera il 5 marzo 1985
 Entrata in vigore per la Svizzera il 4 aprile 1985
 
-(Stato 7 febbraio 2008)
+(Stato 16 luglio 2009)
 
 Gli Stati contraenti la presente Convenzione,
 Avendo presenti gli scopi e i principi della Carta delle Nazioni Unite3 concernenti il
@@ -45,8 +44,6 @@ che esplica le funzioni di capo di Stato in virtù della Costituzione dello
 Stato in questione; ogni capo di Governo o ogni ministro degli affari
 esteri quando tale persona si trova in uno Stato straniero, come pure i
 membri della sua famiglia che lo accompagnano;
-b) ogni rappresentante, funzionario o personalità ufficiale di uno Stato e
-ogni funzionario, personalità ufficiale o altro agente di un’organizza-
 
 RU 1985 439; FF 1984 I 461
 1
@@ -63,11 +60,15 @@ RS 0.120
 
 Assistenza giudiziaria
 
-zione intergovernativa che, al momento e nel luogo in cui un reato
+b)
+
+2.
+
+ogni rappresentante, funzionario o personalità ufficiale di uno Stato e
+ogni funzionario, personalità ufficiale o altro agente di un’organizzazione intergovernativa che, al momento e nel luogo in cui un reato
 viene commesso contro la sua persona, i suoi locali ufficiali, il suo
 domicilio privato o i suoi mezzi di trasporto, Può pretendere conformemente al diritto internazionale una protezione speciale contro ogni pregiudizio alla sua persona, alla sua libertà o alla sua dignità, come pure i
 membri della sua famiglia che fanno parte della sua comunità domestica;
-2.
 
 l’espressione «presunto autore del reato» comprende ogni persona contro la
 quale vi sono elementi di prova sufficienti per ritenere di primo acchito che
@@ -117,16 +118,16 @@ b)
 
 quando il presunto autore del reato è cittadino di detto Stato;
 
+Prevenzione e repressione dei reati contro le persone che godono
+di una protezione internazionale
+
 c)
+
+0.351.5
 
 quando il reato è commesso contro una persona che gode di una protezione
 internazionale ai sensi dell’articolo 1, la quale beneficia di questo statuto in
 virtù delle funzioni che esercita in nome di detto Stato.
-
-Prevenzione e repressione dei reati contro le persone che godono
-di una protezione internazionale
-
-0.351.5
 
 2. Ogni Stato contraente prende parimenti le misure necessarie per stabilire la propria competenza giurisdizionale in merito a questi reati quando il presunto autore del
 reato si trova sul suo territorio e non viene estradato, conformemente all’articolo 8,
@@ -165,16 +166,16 @@ a)
 
 allo Stato in cui il reato è stato commesso;
 
-b)
-
-allo Stato o agli Stati di cui il presunto autore del reato ha la cittadinanza o,
-se questi è apolide, allo Stato sul cui territorio risiede in permanenza;
-
 3
 
 0.351.5
 
 Assistenza giudiziaria
+
+b)
+
+allo Stato o agli Stati di cui il presunto autore del reato ha la cittadinanza o,
+se questi è apolide, allo Stato sul cui territorio risiede in permanenza;
 
 c)
 
@@ -219,9 +220,6 @@ procedura e alle altre condizioni previste dal diritto dello Stato richiesto.
 4. Tra gli Stati contraenti, questi reati sono considerati ai fini dell’estradizione come
 commessi sia nel luogo della loro perpetrazione sia sul territorio degli Stati tenuti a
 stabilire la loro competenza in virtù del paragrafo 1 dell’articolo 3.
-Art. 9
-A ogni persona contro la quale viene aperto un procedimento a causa di uno dei reati
-previsti all’articolo 2 è garantito un equo trattamento in ogni fase della procedura.
 
 4
 
@@ -230,6 +228,9 @@ di una protezione internazionale
 
 0.351.5
 
+Art. 9
+A ogni persona contro la quale viene aperto un procedimento a causa di uno dei reati
+previsti all’articolo 2 è garantito un equo trattamento in ogni fase della procedura.
 Art. 10
 1. Gli Stati contraenti si accordano l’assistenza giudiziaria più estesa possibile in
 ogni procedimento penale relativo ai reati previsti all’articolo 2, anche per quanto
@@ -257,8 +258,6 @@ disposizioni nei confronti di uno Stato contraente che abbia formulato tale rise
 3. Ogni Stato contraente che abbia formulato una riserva conformemente alle disposizioni del paragrafo 2 del presente articolo potrà in ogni momento ritirare questa
 riserva mediante notificazione indirizzata al Segretario generale dell’Organizzazione
 delle Nazioni Unite.
-Art. 14
-La presente Convenzione resterà aperta alla firma di tutti gli Stati fino al 31 dicembre 1974, presso la Sede dell’Organizzazione delle Nazioni Unite a Nuova York.
 
 5
 
@@ -266,6 +265,8 @@ La presente Convenzione resterà aperta alla firma di tutti gli Stati fino al 31
 
 Assistenza giudiziaria
 
+Art. 14
+La presente Convenzione resterà aperta alla firma di tutti gli Stati fino al 31 dicembre 1974, presso la Sede dell’Organizzazione delle Nazioni Unite a Nuova York.
 Art. 15
 La presente Convenzione sarà ratificata. Gli strumenti di ratificazione saranno depositati presso il Segretario generale dell’Organizzazione delle Nazioni Unite.
 Art. 16
@@ -302,9 +303,6 @@ all’articolo 17.
 Art. 20
 L’originale della presente Convenzione, i cui testi cinese, francese, inglese, russo e
 spagnolo fanno ugualmente fede, sarà depositato presso il Segretario generale
-dell’Organizzazione delle Nazioni Unite, che ne farà pervenire copia certificata
-conforme a tutti gli Stati.
-
 6
 
 Prevenzione e repressione dei reati contro le persone che godono
@@ -312,6 +310,8 @@ di una protezione internazionale
 
 0.351.5
 
+dell’Organizzazione delle Nazioni Unite, che ne farà pervenire copia certificata
+conforme a tutti gli Stati.
 In fede di che i sottoscritti, debitamente autorizzati dai loro governi rispettivi, hanno
 firmato la presente Convenzione, aperta alla firma a Nuova York il 14 dicembre
 1973.
@@ -323,10 +323,10 @@ firmato la presente Convenzione, aperta alla firma a Nuova York il 14 dicembre
 
 Assistenza giudiziaria
 
-Campo d’applicazione il 7 febbraio 20084
+Campo d'applicazione il 16 luglio 20094
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
@@ -336,7 +336,7 @@ Albania
 Algeria*
 Andorra*
 Antigua e Barbuda
-Arabia Saudita*
+Arabia Saudita
 Argentina*
 Armenia
 Australia
@@ -363,12 +363,12 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Cile
 Cina*
 Hong Kong
 Macao
 Cipro
-Colombia*
 
 24 settembre
 22 gennaio
@@ -402,12 +402,12 @@ Colombia*
 8 giugno
 4 agosto
 10 settembre
+22 febbraio
 21 gennaio
 5 agosto
 6 giugno
 13 dicembre
 24 dicembre
-16 gennaio
 
 4
 
@@ -447,12 +447,12 @@ Entrata in vigore
 1992 A
 1976
 2002 A
+1993 S
 1977 A
 1987 A
 1997
 1999
 1975 A
-1996 A
 
 24 ottobre
 21 febbraio
@@ -486,14 +486,14 @@ Entrata in vigore
 8 luglio
 20 febbraio
 10 ottobre
+1° gennaio
 20 febbraio
 4 settembre
 1° luglio
 20 dicembre
 20 febbraio
-15 febbraio
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
 2003
@@ -528,12 +528,12 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1992
 1977
 2002
+1993
 1977
 1987
 1997
 1999
 1977
-1996
 
 0.351.5
 
@@ -542,27 +542,30 @@ di una protezione internazionale
 
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Colombia*
 Comore
 Congo (Kinshasa)*
 Corea (Nord)*
 Corea (Sud)
 Costa Rica
-Côte d’Ivoire
+Côte d'Ivoire
 Croazia
 Cuba*
 Danimarca
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador*
 Emirati Arabi Uniti
 Estonia
 Etiopia*
+Figi
 Filippine
 Finlandia*
 Francia*
@@ -579,18 +582,14 @@ Grenada
 Guatemala
 Guinea
 Guinea equatoriale
+Guinea-Bissau
 Guyana
 Haiti
 Honduras
 India*
 Iran
-Iraq*
-Irlanda
-Islanda
-Isole Marshall
-Israele* **
-Italia**
 
+16 gennaio
 25 settembre
 25 luglio
 1° dicembre
@@ -601,12 +600,14 @@ Italia**
 10 giugno
 1° luglio
 24 settembre
+8 luglio
 12 marzo
 25 giugno
 8 agosto
 25 febbraio
 21 ottobre
 16 aprile
+15 maggio
 26 novembre
 31 ottobre
 26 agosto
@@ -623,20 +624,16 @@ Italia**
 18 gennaio
 22 dicembre
 7 febbraio
+6 agosto
 12 settembre
 25 agosto
 29 gennaio
 11 aprile
 12 luglio
-28 febbraio
-30 giugno
-2 agosto
-27 gennaio
-31 luglio
-30 agosto
 
 Entrata in vigore
 
+1996 A
 2003 A
 1977 A
 1982 A
@@ -647,12 +644,14 @@ Entrata in vigore
 1998 A
 1975
 2004 A
+1977 A
 1975
 1986 A
 1980 A
 2003 A
 1991 A
 2003 A
+2008 A
 1976 A
 1978
 2003 A
@@ -669,18 +668,14 @@ Entrata in vigore
 1983
 2004 A
 2003 A
+2008 A
 2007 A
 1980 A
 2003 A
 1978 A
 1978 A
-1978 A
-2005 A
-1977
-2003 A
-1980 A
-1985
 
+15 febbraio
 25 ottobre
 24 agosto
 31 dicembre
@@ -691,12 +686,14 @@ Entrata in vigore
 10 luglio
 20 febbraio
 24 ottobre
+7 agosto
 20 febbraio
 25 luglio
 7 settembre
 27 marzo
 20 novembre
 16 maggio
+14 giugno
 20 febbraio
 30 novembre
 25 settembre
@@ -713,18 +710,14 @@ Entrata in vigore
 17 febbraio
 21 gennaio
 9 marzo
+5 settembre
 12 ottobre
 24 settembre
 28 febbraio
 11 maggio
 11 agosto
-30 marzo
-30 luglio
-1° settembre
-26 febbraio
-30 agosto
-29 settembre
 
+1996
 2003
 1977
 1982
@@ -736,11 +729,13 @@ Entrata in vigore
 1977
 2004
 1977
+1977
 1986
 1980
 2003
 1991
 2003
+2008
 1977
 1978
 2003
@@ -757,17 +752,13 @@ Entrata in vigore
 1983
 2005
 2003
+2008
 2007
 1980
 2003
 1978
 1978
-1978
-2005
-1977
-2003
-1980
-1985
+
 9
 
 0.351.5
@@ -776,11 +767,17 @@ Assistenza giudiziaria
 
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Iraq*
+Irlanda
+Islanda
+Isole Marshall
+Israele* **
+Italia**
 Kazakstan
 Kenya
 Kirghizistan
@@ -816,16 +813,14 @@ Nauru
 Nepal
 Nicaragua
 Niger
-Norvegia
-Nuova Zelanda*
-Cook, Isole
 Niue
-Oman
-Paesi Bassi* **
-Antille Olandesi
-Aruba
-Pakistan*
 
+28 febbraio
+30 giugno
+2 agosto
+27 gennaio
+31 luglio
+30 agosto
 21 febbraio
 16 novembre
 2 ottobre
@@ -861,20 +856,18 @@ Pakistan*
 9 marzo
 10 marzo
 17 giugno
-28 aprile
-12 novembre
-12 novembre
-12 novembre
-22 marzo
-6 dicembre
-6 dicembre
-6 dicembre
-29 marzo
+22 giugno
 
 10
 
 Entrata in vigore
 
+1978 A
+2005 A
+1977
+2003 A
+1980 A
+1985
 1996 A
 2001 A
 2003 A
@@ -910,105 +903,80 @@ Entrata in vigore
 1990 A
 1975
 1985 A
-1980
-1985 A
-1985 A
-1985 A
-1988 A
-1988 A
-1988 A
-1988 A
-1976 A
+2009 A
 
+30 marzo
+1978
+30 luglio
+2005
+1° settembre 1977
+26 febbraio
+2003
+30 agosto
+1980
+29 settembre 1985
 22 marzo
-16 dicembre
-1° novembre
-15 ottobre
-31 marzo
-21 settembre
-14 maggio
-3 luglio
-20 febbraio
-25 ottobre
-28 dicembre
-22 novembre
-9 giugno
-17 novembre
-24 ottobre
-13 aprile
-24 ottobre
-20 settembre
-12 maggio
-11 dicembre
-8 febbraio
-11 marzo
-24 ottobre
-22 maggio
-5 agosto
-8 ottobre
-27 dicembre
-20 febbraio
-3 giugno
-13 febbraio
-4 luglio
-1° settembre
-8 aprile
-20 febbraio
-17 luglio
-28 maggio
-12 dicembre
-12 dicembre
-12 dicembre
-21 aprile
-5 gennaio
-5 gennaio
-5 gennaio
-20 febbraio
-
 1996
-2001
-2003
+16 dicembre 2001
+1° novembre 2003
+15 ottobre
 2005
+31 marzo
 1989
-2002
+21 settembre 2002
+14 maggio
 1992
+3 luglio
 1997
+20 febbraio
 1977
+25 ottobre
 2000
-1994
-2002
+28 dicembre 1994
+22 novembre 2002
+9 giugno
 2006
-1991
+17 novembre 1991
+24 ottobre
 2003
+13 aprile
 1977
+24 ottobre
 2003
-1990
+20 settembre 1990
+12 maggio
 2002
-2001
+11 dicembre 2001
+8 febbraio
 2002
+11 marzo
 1998
+24 ottobre
 2003
+22 maggio
 1980
+5 agosto
 2004
+8 ottobre
 1997
-2002
+27 dicembre 2002
+20 febbraio
 1977
+3 giugno
 2006
+13 febbraio
 2003
+4 luglio
 2004
-2005
+1° settembre 2005
+8 aprile
 1990
+20 febbraio
 1977
+17 luglio
 1985
-1980
-1985
-1985
-1985
-1988
-1989
-1989
-1989
-1977
+22 luglio
+2009
 
 0.351.5
 
@@ -1017,11 +985,27 @@ di una protezione internazionale
 
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Norvegia
+28 aprile
+Nuova Zelanda*
+12 novembre
+Isole Cook
+12 novembre
+Oman
+22 marzo
+Paesi Bassi* ** a
+6 dicembre
+Antille olandesi
+6 dicembre
+Aruba
+6 dicembre
+Pakistan*
+29 marzo
 Palau
 14 novembre
 Panama
@@ -1038,6 +1022,7 @@ Portogallo*
 11 settembre
 Qatar
 3 marzo
+2 maggio
 Regno Unito**
 Akrotiri e Dhekelia
 2 maggio
@@ -1046,6 +1031,9 @@ Anguilla
 Bermuda
 2 maggio
 Gibilterra
+2 maggio
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)
 2 maggio
 Guernesey
 2 maggio
@@ -1065,44 +1053,31 @@ Jersey
 2 maggio
 Montserrat
 2 maggio
-Sant’Elena e dipendenze
-(Ascension e Tristan da
-Cunha)
+Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
 2 maggio
 Terra antartica britannica
 2 maggio
-Territorio britannico
-dell’Oceano Indiano
-2 maggio
-gruppo Pitcairn (Ducie,
-Oeno, Henderson e
-Pitcairn)
-2 maggio
-Repubblica Ceca
-22 febbraio
-Repubblica Dominicana
-8 luglio
+Rep. Centrafricana
+19 febbraio
 Romania
 15 agosto
 Ruanda
 29 novembre
 Russia
 15 gennaio
-Saint Vincent e Grenadine*
-12 settembre
-São Tomé e Príncipe
-12 aprile
-Seicelle
-29 maggio
-Senegal
-7 aprile
-Serbia
-12 marzo
-Sierra Leone
-26 settembre
+Saint Kitts e Nevis
+28 luglio
 
 Entrata in vigore
 
+1980
+1985 A
+1985 A
+1988 A
+1988 A
+1988 A
+1988 A
+1976 A
 2001 A
 1980 A
 2003 A
@@ -1111,7 +1086,20 @@ Entrata in vigore
 1982
 1995 A
 1997 A
+1979
+1979
+1989
+1979
+1979
 
+28 maggio
+12 dicembre
+12 dicembre
+21 aprile
+5 gennaio
+5 gennaio
+5 gennaio
+20 febbraio
 14 dicembre
 17 luglio
 30 ottobre
@@ -1120,7 +1108,20 @@ Entrata in vigore
 13 gennaio
 11 ottobre
 2 aprile
+1° giugno
+1° giugno
+26 marzo
+1° giugno
+1° giugno
 
+1980
+1985
+1985
+1988
+1989
+1989
+1989
+1977
 2001
 1980
 2003
@@ -1129,27 +1130,23 @@ Entrata in vigore
 1983
 1995
 1997
-
 1979
-1989
-1979
-1979
-1979
-1979
-1979
-
-1° giugno
-26 marzo
-1° giugno
-1° giugno
-1° giugno
-1° giugno
-1° giugno
-
 1979
 1987
 1979
 1979
+
+1979
+1979
+1979
+1979
+
+1° giugno
+1° giugno
+1° giugno
+1° giugno
+
+1979
 1979
 1979
 1979
@@ -1174,57 +1171,28 @@ Entrata in vigore
 
 1979
 1979
-
-1° giugno
-1° giugno
-
-1979
-1979
-
-1979
-
-1° giugno
-
-1979
-
-1979
-1993 S
-1977 A
+2008 A
 1978
 1977
 1976
-2000 A
-2006 A
-1980 A
-2006 A
-2001 S
-2003 A
+2008 A
 
 1° giugno
-1° gennaio
-7 agosto
+1° giugno
+20 marzo
 14 settembre
 29 dicembre
 20 febbraio
-12 ottobre
-12 maggio
-28 giugno
-7 maggio
-27 aprile
-26 ottobre
+27 agosto
 
 1979
-1993
-1977
+1979
+2008
 1978
 1977
 1977
-2000
-2006
-1980
-2006
-1992
-2003
+2008
+
 11
 
 0.351.5
@@ -1233,11 +1201,18 @@ Assistenza giudiziaria
 
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Saint Vincent e Grenadine*
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia
+Sierra Leone
+Singapore*
 Siria*
 Slovacchia
 Slovenia
@@ -1264,8 +1239,15 @@ Uruguay
 Uzbekistan
 Venezuela*
 Vietnam*
-Yemen*
+Yemen *
 
+12 settembre
+12 aprile
+29 maggio
+7 aprile
+12 marzo
+26 settembre
+2 maggio
 25 aprile
 28 maggio
 6 luglio
@@ -1297,10 +1279,19 @@ Yemen*
 *
 **
 
+a
+
 12
 
 Entrata in vigore
 
+2000 A
+2006 A
+1980 A
+2006 A
+2001 S
+2003 A
+2008 A
 1988 A
 1993 S
 1992 S
@@ -1329,6 +1320,13 @@ Entrata in vigore
 2002 A
 1987 A
 
+12 ottobre
+12 maggio
+28 giugno
+7 maggio
+27 aprile
+26 ottobre
+1° giugno
 25 maggio
 1° gennaio
 25 giugno
@@ -1357,6 +1355,13 @@ Entrata in vigore
 1° giugno
 11 marzo
 
+2000
+2006
+1980
+2006
+1992
+2003
+2008
 1988
 1993
 1991
@@ -1387,11 +1392,9 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della
-Svizzera. I testi francese e inglese, possono essere consultati sul sito Internet
-dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuti presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003
-Berna.
+Le riserve, dichiarazioni ed obiezioni, ad ecc. di quelle della Svizzera, non sono pubblicate nella RU. I testi originali si possono consultare sotto: www.untreaty.un.org/ od ottenere
+presso il DDIP/DFAE, Sezione trattati internazionali, 3003 Berna.
+Al Regno in Europa.
 
 Prevenzione e repressione dei reati contro le persone che godono
 di una protezione internazionale
@@ -1406,7 +1409,7 @@ contenuti alle condizioni previste dalla sua legislazione interna.
 
 5
 
-Art. 1 cpv. del DF del 29 nov. 1984 (RU 1985 438).
+Art. 1 cpv. 1 del DF del 29 nov. 1984 (RU 1985 438).
 
 13
 
