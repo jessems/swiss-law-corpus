@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Zusatzprotokoll vom 15. November 2000 zur Verhütung, Bekämpfung und Bestrafung des Menschenhandels, insbesondere des Frauen- und Kinderhandels zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2008-11-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20081104/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20081104-de-pdf-a.pdf"
+version: "2009-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20090721/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20090721-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 20062
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 In Kraft getreten für die Schweiz am 26. November 2006
 
-(Stand am 4. November 2008)
+(Stand am 21. Juli 2009)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -82,8 +82,7 @@ Zweck
 Zweck dieses Protokolls ist es:
 a)
 
-den Menschenhandel zu verhüten und zu bekämpfen, wobei Frauen und
-Kindern besondere Aufmerksamkeit geschenkt wird;
+den Menschenhandel zu verhüten und zu bekämpfen, wobei Frauen und Kindern besondere Aufmerksamkeit geschenkt wird;
 
 b)
 
@@ -427,8 +426,7 @@ Art. 16
 
 Unterzeichnung, Ratifikation, Annahme, Genehmigung und Beitritt
 
-(1) Dieses Protokoll liegt für alle Staaten vom 12. bis 15. Dezember 2000 in Palermo (Italien) und danach bis zum 12. Dezember 2002 am Sitz der Vereinten Nationen
-in New York zur Unterzeichnung auf.
+(1) Dieses Protokoll liegt für alle Staaten vom 12. bis 15. Dezember 2000 in Palermo (Italien) und danach bis zum 12. Dezember 2002 am Sitz der Vereinten Nationen in New York zur Unterzeichnung auf.
 (2) Dieses Protokoll liegt auch für Organisationen der regionalen Wirtschaftsintegration zur Unterzeichnung auf, sofern mindestens ein Mitgliedstaat der betreffenden Organisation dieses Protokoll nach Absatz 1 unterzeichnet hat.
 (3) Dieses Protokoll bedarf der Ratifikation, Annahme oder Genehmigung. Die
 Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär der Vereinten Nationen hinterlegt. Eine Organisation der regionalen Wirtschaftsintegration kann ihre Ratifikations-, Annahme- oder Genehmigungsurkunde
@@ -526,7 +524,7 @@ Für Österreich: Das Original
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 4. November 20088
+Geltungsbereich am 21. Juli 20098
 Vertragsstaaten
 
 Ratifikation
@@ -721,14 +719,17 @@ Inkrafttreten
 
 Guyana
 Honduras
+Irak
 Israel
 Italien
 Jamaika
+Jordanien
 Kambodscha
 Kamerun
 Kanada
 Kap Verde
 Kasachstan
+Katar*
 Kenia
 Kirgisistan
 Kiribati
@@ -744,8 +745,10 @@ Liberia
 Libyen
 Liechtenstein
 Litauen*
+Luxemburg
 Madagaskar
 Malawi*
+Malaysia*
 Mali
 Malta
 Mauretanien
@@ -757,19 +760,19 @@ Monaco
 Mongolei
 Montenegro
 Mosambik
-Myanmar*
-Namibia
-Neuseelandb
-Nicaragua
 
 14. September 2004 B
 1. April
 2008 B
+9. Februar
+2009 B
 23. Juli
 2008
 2. August
 2006
 29. September 2003
+11. Juni
+2009 B
 2. Juli
 2007
 6. Februar
@@ -780,6 +783,8 @@ Nicaragua
 2004
 31. Juli
 2008 B
+29. Mai
+2009 B
 5. Januar
 2005 B
 2. Oktober
@@ -805,9 +810,13 @@ Nicaragua
 2008
 23. Juni
 2003
+20. April
+2009
 15. September 2005
 17. März
 2005 B
+26. Februar
+2009 B
 12. April
 2002
 24. September 2003
@@ -826,23 +835,19 @@ Nicaragua
 23. Oktober
 2006 N
 20. September 2006
-30. März
-2004 B
-16. August
-2002
-19. Juli
-2002
-12. Oktober
-2004 B
 
 14. Oktober
 2004
 1. Mai
 2008
+11. März
+2009
 22. August
 2008
 1. September 2006
 25. Dezember 2003
+11. Juli
+2009
 1. August
 2007
 8. März
@@ -852,6 +857,8 @@ Nicaragua
 2004
 30. August
 2008
+28. Juni
+2009
 4. Februar
 2005
 25. Dezember 2003
@@ -874,10 +881,14 @@ Nicaragua
 21. März
 2008
 25. Dezember 2003
+20. Mai
+2009
 15. Oktober
 2005
 16. April
 2005
+28. März
+2009
 25. Dezember 2003
 25. Dezember 2003
 21. August
@@ -895,12 +906,6 @@ Nicaragua
 2006
 20. Oktober
 2006
-29. April
-2004
-25. Dezember 2003
-25. Dezember 2003
-11. November 2004
-
 13
 
 0.311.542
@@ -916,6 +921,10 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Myanmar*
+Namibia
+Neuseelandb
+Nicaragua
 Niederlandec
 Aruba
 Niger
@@ -946,20 +955,24 @@ Spanien
 St. Kitts und Nevis
 Südafrika*
 Suriname
+Syrien*
 Tadschikistan
 Tansania
+Togo
 Trinidad und Tobago
 Tunesien*
 Türkei
 Turkmenistan
 Ukraine
-Ungarn
-Uruguay
-Usbekistan*
-Venezuela
-Vereinigte Staaten*
-Vereinigtes Königreich
 
+30. März
+2004 B
+16. August
+2002
+19. Juli
+2002
+12. Oktober
+2004 B
 27. Juli
 2005
 18. Januar
@@ -1011,10 +1024,14 @@ Vereinigtes Königreich
 2004
 25. Mai
 2007 B
+8. April
+2009
 8. Juli
 2002 B
 24. Mai
 2006
+8. Mai
+2009
 6. November 2007
 14. Juli
 2003
@@ -1024,17 +1041,12 @@ Vereinigtes Königreich
 2005 B
 21. Mai
 2004
-22. Dezember 2006
-4. März
-2005
-12. August
-2008
-13. Mai
-2002
-3. November 2005
-9. Februar
-2006
 
+29. April
+2004
+25. Dezember 2003
+25. Dezember 2003
+11. November 2004
 26. August
 2005
 18. Januar
@@ -1082,9 +1094,13 @@ Vereinigtes Königreich
 2004
 24. Juni
 2007
+8. Mai
+2009
 25. Dezember 2003
 23. Juni
 2006
+7. Juni
+2009
 6. Dezember 2007
 25. Dezember 2003
 25. Dezember 2003
@@ -1092,20 +1108,13 @@ Vereinigtes Königreich
 2005
 20. Juni
 2004
-21. Januar
-2007
-3. April
-2005
-11. September 2008
-25. Dezember 2003
-3. Dezember 2005
-11. März
-2006
 
 14
 
 Grenzüberschreitende organisierte Kriminalität. Verhütung, Bekämpfung
 und Bestrafung des Menschenhandels - Zusatzprotokoll
+
+0.311.542
 
 Vertragsstaaten
 
@@ -1114,11 +1123,48 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
+Inkrafttreten
+
+Ungarn
+Uruguay
+Usbekistan*
+Venezuela
+Vereinigte Arabische Emirate*
+Vereinigte Staaten*
+Vereinigtes Königreich
 Zentralafrikanische Republik
 Zypern
 
+22. Dezember 2006
+4. März
+2005
+12. August
+2008
+13. Mai
+2002
+21. Januar
+2009 B
+3. November 2005
+9. Februar
+2006
 6. Oktober
+2006 B
 6. August
+2003
+
+21. Januar
+2007
+3. April
+2005
+11. September 2008
+25. Dezember 2003
+20. Februar
+2009
+3. Dezember 2005
+11. März
+2006
+5. November 2006
+25. Dezember 2003
 
 *
 
@@ -1126,21 +1172,10 @@ a
 b
 c
 
-0.311.542
-
-Inkrafttreten
-
-2006 B
-2003
-
-5. November 2006
-25. Dezember 2003
-
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden mit Ausnahme derjenigen der Schweiz in der AS
-nicht veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite
-der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern bezogen werden.
 Das Protokoll gilt nicht für die Färöer und für Grönland.
 Das Protokoll gilt nicht für Tokelau.
 Für das Königreich in Europa.
