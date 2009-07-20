@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Protocole additionnel du 15 novembre 2000 à la Convention des Nations Unies contre la criminalité transnationale organisée visant à prévenir, réprimer et punir la traite des personnes, en particulier des femmes et des enfants"
 lang: "fr"
-version: "2008-11-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20081104/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20081104-fr-pdf-a.pdf"
+version: "2009-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20090721/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20090721-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification suisse déposé le 27 octobre 2006
 Entré en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 4 novembre 2008)
+(Etat le 21 juillet 2009)
 
 Préambule
 Les Etats parties au présent Protocole,
@@ -542,7 +542,7 @@ Criminalité transnationale organisée. Traite des personnes - Prot. add.
 
 0.311.542
 
-Champ d’application le 4 novembre 20085
+Champ d’application le 21 juillet 20095
 Etats parties
 
 Ratification
@@ -765,6 +765,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Emirats arabes unis*
 Equateur*
 Espagne
 Estonie
@@ -781,9 +782,11 @@ Guinée équatoriale
 Guyana
 Honduras
 Hongrie
+Iraq
 Israël
 Italie
 Jamaïque
+Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
@@ -797,17 +800,16 @@ Libéria
 Libye
 Liechtenstein
 Lituanie*
+Luxembourg
 Macédoine
 Madagascar
+Malaisie*
 Malawi*
 Mali
 Malte
 Maurice
-Mauritanie
-Mexique
-Moldova*
-Monaco
 
+21 janvier
 17 septembre
 1er mars
 12 mai
@@ -824,9 +826,11 @@ Monaco
 14 septembre
 1er avril
 22 décembre
+9 février
 23 juillet
 2 août
 29 septembre
+11 juin
 31 juillet
 5 janvier
 2 octobre
@@ -840,21 +844,20 @@ Monaco
 24 septembre
 20 février
 23 juin
+20 avril
 12 janvier
 15 septembre
+26 février
 17 mars
 12 avril
 24 septembre
 24 septembre
-22 juillet
-4 mars
-16 septembre
-5 juin
 
 12
 
 Entrée en vigueur
 
+2009 A
 2002
 2002
 2004
@@ -871,9 +874,11 @@ Entrée en vigueur
 2004 A
 2008 A
 2006
+2009 A
 2008
 2006
 2003
+2009 A
 2008 A
 2005 A
 2003
@@ -887,17 +892,16 @@ Entrée en vigueur
 2004
 2008
 2003
+2009
 2005
 2005
+2009 A
 2005 A
 2002
 2003
 2003 A
-2005 A
-2003
-2005
-2001
 
+20 février
 25 décembre
 25 décembre
 11 juin
@@ -914,9 +918,11 @@ Entrée en vigueur
 14 octobre
 1er mai
 21 janvier
+11 mars
 22 août
 1er septembre
 25 décembre
+11 juillet
 30 août
 4 février
 25 décembre
@@ -930,17 +936,16 @@ Entrée en vigueur
 24 octobre
 21 mars
 25 décembre
+20 mai
 11 février
 15 octobre
+28 mars
 16 avril
 25 décembre
 25 décembre
 25 décembre
-21 août
-25 décembre
-16 octobre
-25 décembre
 
+2009
 2003
 2003
 2004
@@ -957,9 +962,11 @@ Entrée en vigueur
 2004
 2008
 2007
+2009
 2008
 2006
 2003
+2009
 2008
 2005
 2003
@@ -973,15 +980,13 @@ Entrée en vigueur
 2004
 2008
 2003
+2009
 2005
 2005
-2005
-2003
-2003
-2003
+2009
 2005
 2003
-2005
+2003
 2003
 
 Criminalité transnationale organisée. Traite des personnes - Prot. add.
@@ -997,6 +1002,10 @@ succession (S)
 
 Entrée en vigueur
 
+Mauritanie
+Mexique
+Moldova*
+Monaco
 Mongolie
 Monténégro
 Mozambique
@@ -1017,6 +1026,7 @@ Pérou
 Philippines
 Pologne
 Portugal
+Qatar*
 République centrafricaine
 République dominicaine
 Roumanie
@@ -1033,13 +1043,13 @@ Slovénie
 Suède
 Suisse
 Suriname
+Syrie*
 Tadjikistan
-Tanzanie
-Trinité-et-Tobago
-Tunisie*
-Turkménistan
-Turquie
 
+22 juillet
+4 mars
+16 septembre
+5 juin
 27 juin
 23 octobre
 20 septembre
@@ -1055,6 +1065,10 @@ Turquie
 18 août
 22 septembre
 
+2005 A
+2003
+2005
+2001
 2008 A
 2006 S
 2006
@@ -1070,6 +1084,10 @@ Turquie
 2004
 2004
 
+21 août
+25 décembre
+16 octobre
+25 décembre
 27 juillet
 3 juin
 20 octobre
@@ -1085,6 +1103,10 @@ Turquie
 17 septembre
 22 octobre
 
+2005
+2003
+2005
+2003
 2008
 2006
 2006
@@ -1105,6 +1127,7 @@ Turquie
 28 mai
 26 septembre
 10 mai
+29 mai
 6 octobre
 5 février
 4 décembre
@@ -1121,18 +1144,15 @@ Turquie
 1er juillet
 27 octobre
 25 mai
+8 avril
 8 juillet
-24 mai
-6 novembre
-14 juillet
-28 mars
-25 mars
 
 2007
 2002
 2002
 2003
 2004
+2009 A
 2006 A
 2008
 2002
@@ -1149,18 +1169,15 @@ Turquie
 2004
 2006
 2007 A
+2009
 2002 A
-2006
-2007
-2003
-2005 A
-2003
 
 18 janvier
 25 décembre
 25 décembre
 25 décembre
 9 juin
+28 juin
 5 novembre
 6 mars
 25 décembre
@@ -1177,11 +1194,7 @@ Turquie
 31 juillet
 26 novembre
 24 juin
-25 décembre
-23 juin
-6 décembre
-25 décembre
-27 avril
+8 mai
 25 décembre
 
 2007
@@ -1189,6 +1202,7 @@ Turquie
 2003
 2003
 2004
+2009
 2006
 2008
 2003
@@ -1205,11 +1219,7 @@ Turquie
 2004
 2006
 2007
-2003
-2006
-2007
-2003
-2005
+2009
 2003
 
 13
@@ -1225,11 +1235,23 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Tanzanie
+Togo
+Trinité-et-Tobago
+Tunisie*
+Turkménistan
+Turquie
 Ukraine
 Uruguay
 Venezuela
 Zambie
 
+24 mai
+8 mai
+6 novembre
+14 juillet
+28 mars
+25 mars
 21 mai
 4 mars
 13 mai
@@ -1245,16 +1267,34 @@ c
 
 Entrée en vigueur
 
+2006
+2009
+2007
+2003
+2005 A
+2003
 2004
 2005
 2002
 2005 A
 
+23 juin
+7 juin
+6 décembre
+25 décembre
+27 avril
+25 décembre
 20 juin
 3 avril
 25 décembre
 24 mai
 
+2006
+2009
+2007
+2003
+2005
+2003
 2004
 2005
 2003

@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Protocollo addizionale del 15 novembre 2000 della Convenzione delle Nazioni Unite contro la criminalità organizzata transnazionale per prevenire, reprimere e punire la tratta di persone, in particolare di donne e bambini"
 lang: "it"
-version: "2008-11-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20081104/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20081104-it-pdf-a.pdf"
+version: "2009-07-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20090721/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20090721-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 23 giugno 20062
 Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrato in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 4 novembre 2008)
+(Stato 21 luglio 2009)
 
 Preambolo
 Gli Stati Parte del presente Protocollo,
@@ -309,8 +309,7 @@ Repressione di taluni reati
 a)
 
 se persone che varcano o cercano di varcare un confine internazionale con i
-documenti di viaggio appartenenti ad altre persone, o senza documenti di
-viaggio, siano autori o vittime della tratta di persone;
+documenti di viaggio appartenenti ad altre persone, o senza documenti di viaggio, siano autori o vittime della tratta di persone;
 
 b)
 
@@ -531,7 +530,7 @@ rispettivi Governi, hanno sottoscritto il presente Protocollo.
 Criminalità organizzata transnazionale. Tratta di persone,
 in particolare di donne e bambini. Prot. add.
 
-Campo di applicazione il 4 novembre 20086
+Campo d'applicazione il 21 luglio 20096
 Stati partecipanti
 
 Ratifica
@@ -575,6 +574,7 @@ Dominicana, Repubblica
 Ecuador*
 Egitto
 El Salvador*
+Emirati Arabi Uniti*
 Estonia
 
 21 agosto
@@ -613,6 +613,7 @@ Estonia
 17 settembre
 5 marzo
 18 marzo
+21 gennaio
 12 maggio
 
 6
@@ -655,6 +656,7 @@ Entrata in vigore
 2002
 2004
 2004
+2009 A
 2004
 
 25 dicembre
@@ -693,6 +695,7 @@ Entrata in vigore
 25 dicembre
 4 aprile
 17 aprile
+20 febbraio
 11 giugno
 
 2003
@@ -731,6 +734,7 @@ Entrata in vigore
 2003
 2004
 2004
+2009
 2004
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
@@ -757,6 +761,7 @@ Georgia
 Germania
 Giamaica
 Gibuti
+Giordania
 Grenada
 Guatemala
 Guinea
@@ -764,6 +769,7 @@ Guinea equatoriale
 Guinea-Bissau
 Guyana
 Honduras
+Iraq
 Israele
 Italia
 Kazakistan
@@ -779,18 +785,17 @@ Liberia
 Libia
 Liechtenstein
 Lituania*
+Lussemburgo
 Macedonia
 Madagascar
 Malawi*
+Malaysia*
 Mali
 Malta
 Mauritania
 Maurizio
 Messico
 Moldova*
-Monaco
-Mongolia
-Montenegro
 
 28 maggio
 7 settembre
@@ -800,6 +805,7 @@ Montenegro
 14 giugno
 29 settembre
 20 aprile
+11 giugno
 21 maggio
 1° aprile
 9 novembre
@@ -807,6 +813,7 @@ Montenegro
 10 settembre
 14 settembre
 1° aprile
+9 febbraio
 23 luglio
 2 agosto
 31 luglio
@@ -822,18 +829,17 @@ Montenegro
 24 settembre
 20 febbraio
 23 giugno
+20 aprile
 12 gennaio
 15 settembre
 17 marzo
+26 febbraio
 12 aprile
 24 settembre
 22 luglio
 24 settembre
 4 marzo
 16 settembre
-5 giugno
-27 giugno
-23 ottobre
 
 12
 
@@ -847,6 +853,7 @@ Entrata in vigore
 2006
 2003
 2005 A
+2009 A
 2004 A
 2004 A
 2004 A
@@ -854,6 +861,7 @@ Entrata in vigore
 2007
 2004 A
 2008 A
+2009 A
 2008
 2006
 2008 A
@@ -869,18 +877,17 @@ Entrata in vigore
 2004
 2008
 2003
+2009
 2005
 2005
 2005 A
+2009 A
 2002
 2003
 2005 A
 2003 A
 2003
 2005
-2001
-2008 A
-2006 S
 
 25 dicembre
 7 ottobre
@@ -890,6 +897,7 @@ Entrata in vigore
 14 luglio
 25 dicembre
 20 maggio
+11 luglio
 20 giugno
 1° maggio
 9 dicembre
@@ -897,6 +905,7 @@ Entrata in vigore
 10 ottobre
 14 ottobre
 1° maggio
+11 marzo
 22 agosto
 1° settembre
 30 agosto
@@ -912,18 +921,17 @@ Entrata in vigore
 24 ottobre
 21 marzo
 25 dicembre
+20 maggio
 11 febbraio
 15 ottobre
 16 aprile
+28 marzo
 25 dicembre
 25 dicembre
 21 agosto
 25 dicembre
 25 dicembre
 16 ottobre
-25 dicembre
-27 luglio
-3 giugno
 
 2003
 2006
@@ -933,6 +941,7 @@ Entrata in vigore
 2006
 2003
 2005
+2009
 2004
 2004
 2004
@@ -940,6 +949,7 @@ Entrata in vigore
 2007
 2004
 2008
+2009
 2008
 2006
 2008
@@ -955,18 +965,17 @@ Entrata in vigore
 2004
 2008
 2003
+2009
 2005
 2005
 2005
+2009
 2003
 2003
 2005
 2003
 2003
 2005
-2003
-2008
-2006
 
 0.311.542
 
@@ -980,6 +989,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Monaco
+Mongolia
+Montenegro
 Mozambico
 Myanmar*
 Namibia
@@ -996,6 +1008,7 @@ Paraguay
 Perù
 Polonia
 Portogallo
+Qatar*
 Regno Unito
 Rep. Centrafricana
 Romania
@@ -1006,6 +1019,7 @@ São Tomé e Príncipe
 Seicelle
 Senegal
 Serbia
+Siria*
 Slovacchia
 Slovenia
 Spagna
@@ -1016,13 +1030,12 @@ Svezia
 Svizzera
 Tagikistan
 Tanzania
+Togo
 Trinidad e Tobago
-Tunisia*
-Turchia
-Turkmenistan
-Ucraina
-Ungheria
 
+5 giugno
+27 giugno
+23 ottobre
 20 settembre
 30 marzo
 16 agosto
@@ -1039,6 +1052,7 @@ Ungheria
 23 gennaio
 26 settembre
 10 maggio
+29 maggio
 9 febbraio
 6 ottobre
 4 dicembre
@@ -1049,6 +1063,7 @@ Ungheria
 22 giugno
 27 ottobre
 6 settembre
+8 aprile
 21 settembre
 21 maggio
 1° marzo
@@ -1059,15 +1074,14 @@ Ungheria
 27 ottobre
 8 luglio
 24 maggio
+8 maggio
 6 novembre
-14 luglio
-25 marzo
-28 marzo
-21 maggio
-22 dicembre
 
 Entrata in vigore
 
+2001
+2008 A
+2006 S
 2006
 2004 A
 2002
@@ -1084,6 +1098,7 @@ Entrata in vigore
 2002
 2003
 2004
+2009 A
 2006
 2006 A
 2002
@@ -1094,6 +1109,7 @@ Entrata in vigore
 2004
 2003
 2001
+2009
 2004
 2004
 2002
@@ -1104,13 +1120,12 @@ Entrata in vigore
 2006
 2002 A
 2006
+2009
 2007
-2003
-2003
-2005 A
-2004
-2006
 
+25 dicembre
+27 luglio
+3 giugno
 20 ottobre
 29 aprile
 25 dicembre
@@ -1127,6 +1142,7 @@ Entrata in vigore
 25 dicembre
 25 dicembre
 9 giugno
+28 giugno
 11 marzo
 5 novembre
 25 dicembre
@@ -1137,6 +1153,7 @@ Entrata in vigore
 22 luglio
 25 dicembre
 25 dicembre
+8 maggio
 21 ottobre
 20 giugno
 25 dicembre
@@ -1147,13 +1164,12 @@ Entrata in vigore
 26 novembre
 25 dicembre
 23 giugno
+7 giugno
 6 dicembre
-25 dicembre
-25 dicembre
-27 aprile
-20 giugno
-21 gennaio
 
+2003
+2008
+2006
 2006
 2004
 2003
@@ -1170,6 +1186,7 @@ Entrata in vigore
 2003
 2003
 2004
+2009
 2006
 2006
 2003
@@ -1180,6 +1197,7 @@ Entrata in vigore
 2004
 2003
 2003
+2009
 2004
 2004
 2003
@@ -1190,13 +1208,8 @@ Entrata in vigore
 2006
 2003
 2006
+2009
 2007
-2003
-2003
-2005
-2004
-2007
-
 13
 
 0.311.542
@@ -1210,11 +1223,21 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Tunisia*
+Turchia
+Turkmenistan
+Ucraina
+Ungheria
 Uruguay
 Uzbekistan*
 Venezuela
 Zambia
 
+14 luglio
+25 marzo
+28 marzo
+21 maggio
+22 dicembre
 4 marzo
 12 agosto
 13 maggio
@@ -1230,26 +1253,41 @@ c
 
 Entrata in vigore
 
+2003
+2003
+2005 A
+2004
+2006
 2005
 2008
 2002
 2005 A
 
+25 dicembre
+25 dicembre
+27 aprile
+20 giugno
+21 gennaio
 3 aprile
 11 settembre
 25 dicembre
 24 maggio
 
+2003
+2003
+2005
+2004
+2007
 2005
 2008
 2003
 2005
 
-Riserve e dichiarazioni
+Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
 può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna.
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Il Prot. non vale per la Groenlandia né per le Isole Faeröer.
 Il Prot. non vale per il Tokelau.
 Per il Regno in Europa.
