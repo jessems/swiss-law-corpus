@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2009-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20090708/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20090708-de-pdf-a.pdf"
+version: "2009-07-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20090724/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20090724-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 8. Juli 2009)
+vom 2. Oktober 2000 (Stand am 24. Juli 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -290,8 +290,9 @@ http://www.un.org/sc/committees/1267/removed.shtml
 
 Fassung gemäss Ziff. I der V des EVD vom 1. Dez. 2008 (AS 2008 6155). Siehe auch die
 Änd. vom 17. Dez. 2008 (AS 2008 6515), 13. Febr. 2009 (AS 2009 747 857), 30. März
-2009 (AS 2009 1283), 27. April 2009 (AS 2009 1675), 11. Juni 2009 (AS 2009 3059) und
-vom 1. Juli 2009, in Kraft seit 8. Juli 2009 (AS 2009 3539).
+2009 (AS 2009 1283), 27. April 2009 (AS 2009 1675), 11. Juni 2009 (AS 2009 3059),
+1. Juli 2009 (AS 2009 3539) und vom 20. Juli 2009, in Kraft seit 24. Juli 2009
+(AS 2009 3707).
 Der aktualisierte Anhang 2 wird alle sechs Monate in der AS veröffentlicht. Der vollständige Text des Anhangs 2 in der letzten aktualisierten Fassung sowie nachfolgende
 Änderungen sind beim Staatssekretariat für Wirtschaft (SECO), Task Force Sanktionen,
 Effingerstrasse 27, 3003 Bern erhältlich. Anhang 2 und seine Änderungen sind auch
