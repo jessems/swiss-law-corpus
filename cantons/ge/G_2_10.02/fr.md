@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 2 10.02"
 title: "Règlement d’application des dispositions fédérales sur la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2008-06-10"
-source: "https://www.lexfind.ch/tolv/176110/fr"
+version: "2009-07-30"
+source: "https://www.lexfind.ch/tolv/176111/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31478"
 format: "pdf"
 ---
@@ -28,12 +28,12 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 (4) Autorité compétente
-Le département des constructions et des technologies de l'information (5) (ci‑après : le département) est chargé de l’application des dispositions fédérales sur la protection des biens
+Le département des constructions et des technologies de l'information (5) (ci‑après : département) est chargé de l’application des dispositions fédérales sur la protection des biens
 culturels en cas de conflit armé.
 Art. 2 Organes
 Le département dispose :
-a) d’une commission pour la protection des biens culturels en cas de conflit armé (ci-après : commission);
-b) de l’office cantonal pour la protection des biens culturels en cas de conflit armé (ci-après : office); (4)
+a) d’une commission pour la protection des biens culturels en cas de conflit armé (ci-après : la commission);
+b) de l’office cantonal pour la protection des biens culturels en cas de conflit armé (ci-après : l’office); (4)
 Art. 3 Commission
 La commission est chargée de proposer au département les mesures de sauvegarde des biens culturels en cas de conflit armé.
 Art. 4 Composition
@@ -48,8 +48,8 @@ g) un représentant des bibliothèques de la Ville de Genève désigné par le c
 h) un représentant des communes genevoises désigné par l’Association des communes genevoises. (6)
 Art. 5 Secrétariat
 Le secrétariat de la commission est assuré par l’office.
-Art. 6 (4) Organe d’exécution
-L’office, rattaché au service cantonal de la sécurité civile (5), est l’organe d’exécution du département.
+Art. 6 (7) Organe d’exécution
+L'office, rattaché à l'office de la sécurité civile, est l'organe d'exécution du département.
 
 Chapitre II Tâches du canton, des communes et des particuliers
 Art. 7 Tâches du canton
@@ -139,9 +139,11 @@ Entrée en vigueur
 
 30.05.2006
 02.06.2008
+22.07.2009
 
 30.05.2006
 10.06.2008
+30.07.2009
 
 Modifications :
 1. n.t. : 12/1
@@ -154,3 +156,4 @@ n.t. : 1, 2/b, 4/c, 6, 7/c 1° phr. 1,
 a. : 7/c 1° phr. 2-3
 5. n.t. : rectification selon 7C/1, B 2 05 (1, 4, 6)
 6. n. : (d. : 4/c-g >> 4/d-h) 4/c
+7. n.t. : 6
