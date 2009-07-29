@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 05.01"
 title: "Règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/174578/fr"
+version: "2009-07-30"
+source: "https://www.lexfind.ch/tolv/174579/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31343"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ du 25 juillet 1990
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
 vu la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier
-1990 (ci-après : loi),
+1990 (ci-après : la loi),
 arrête :
 
 Chapitre I Dispositions générales
@@ -29,10 +29,11 @@ Art. 1 Autorité de surveillance
 1 Le département des constructions et des technologies de l’information(11) (ci-après : département) est
 chargé de l’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurspompiers et du présent règlement (ci-après : règlement).
 2 Il agit en qualité d’autorité de surveillance.
-3 Il délègue tout ou partie de cette compétence à l’inspection cantonale du service du feu (ci-après :
 
-inspection).
+3 Il délègue tout ou partie de cette compétence à l'office de la sécurité civile (ci-après : la sécurité civile) et au
+service de la police du feu (ci-après : la police du feu).(15)
 4 La compétence des autres départements demeure réservée pour les services qui leur sont rattachés.
+
 Art. 2 Commission consultative
 1 La commission est convoquée par son président lorsque les circonstances le justifient, mais au moins une
 fois par année.
@@ -40,7 +41,7 @@ fois par année.
 des voix.
 3 Elle peut solliciter le concours d’experts.
 
-4 Le secrétariat est assuré par l’inspection.
+4 Le secrétariat est assuré par la sécurité civile.(15)
 Art. 3 Commission technique et financière
 1 La commission est convoquée par son président pour l’examen annuel du budget de fonctionnement et
 
@@ -74,15 +75,15 @@ public.
 
 3 Le département définit, à l’intention des propriétaires et utilisateurs, les mesures de protection incendie
 applicables, conformément aux directives du présent règlement, ainsi qu’à la norme et aux directives de
-l’Association des établissements cantonaux d’assurance incendie (AEAI); cas échéant, il dénonce aux
 
+l’Association des établissements cantonaux d’assurance incendie (AEAI); cas échéant, il dénonce aux
 départements concernés les carences constatées.(5)
 Art. 5A(8) Evacuation
 En vue de faciliter l’évacuation d’une salle de cinéma, l’exploitant doit inviter le public, par moyen audiovisuel ou
 système équivalent, à observer l’emplacement des sorties de secours et à les utiliser en fin de spectacle.
 Art. 6 Contrôle
 1 Le contrôle et la surveillance des mesures de prévention et de sécurité incendie dans les entreprises
-incombent à l’inspection.
+incombent à la police du feu.(15)
 2 Celle-ci peut contrôler en tout temps le respect des mesures prescrites.
 
 3 Les agents chargés de l’application du présent règlement ont accès aux locaux et installations qu’ils ont
@@ -90,8 +91,8 @@ mission d’inspecter, de contrôler ou de surveiller.
 4 Ils sont tenus de conserver le secret vis-à-vis des tiers sur ce qu’ils ont pu apprendre dans
 l’accomplissement de leur tâche.
 
-Art. 7 Frais et émoluments
-Le tarif des interventions de l’inspection est fixé par le Conseil d’Etat.
+Art. 7(15) Frais et émoluments
+Le tarif des interventions de la sécurité civile et de la police du feu est fixé par le Conseil d'Etat.
 Art. 8 Délégation aux communes
 1 Le département peut déléguer aux communes le contrôle de l’état de sécurité incendie d’entreprises de
 
@@ -137,21 +138,20 @@ Art. 14 Composition et effectifs
 chargé de l’évacuation ou du transfert.
 2 Les effectifs sont proportionnels à l’importance de l’entreprise et fixés en fonction des dangers auxquels elle
 est exposée ou qu’elle provoque pour le voisinage ou l’environnement.
-3 L’effectif minimum de chaque détachement doit être approuvé par l’inspection.
-
+3 L'effectif minimum de chaque détachement doit être approuvé par la sécurité civile.(15)
 Art. 15 Instruction et exercices(1)
 1 La formation dépend du type d’entreprise; des exercices sont organisés annuellement.
 
 2 Les entreprises peuvent être appelées à inscrire tout ou partie du personnel de leur service de défense à des
-cours d’instruction donnés par l’inspection.(1)
-3 L’instruction doit être conforme à la loi ainsi qu’aux directives de l’inspection et de la Fédération suisse des
-sapeurs-pompiers.(1)
+cours d'instruction donnés par la sécurité civile.(15)
+3 L'instruction doit être conforme à la loi ainsi qu'aux directives de la sécurité civile et de la Fédération suisse
+des sapeurs-pompiers.(15)
 
 Art. 16 Equipement et matériel
 1 L’entreprise acquiert à ses frais le matériel et les équipements nécessaires à son service de défense.
 
-2 Le matériel et les équipements doivent, en principe, répondre aux prescriptions de l’inspection et être en tout
-temps en parfait état de fonctionnement.
+2 Le matériel et les équipements doivent, en principe, répondre aux prescriptions de la sécurité civile et être en
+tout temps en parfait état de fonctionnement.(15)
 
 Chapitre III Corps de sapeurs-pompiers volontaires non
 permanents
@@ -171,8 +171,7 @@ Art. 18 Effectif
 a) un chef de corps, son remplaçant et un ou plusieurs officiers;
 b) un sergent-major et un fourrier;
 c) des sergents, caporaux, appointés et sapeurs.
-
-3 L’organigramme de chaque corps est soumis à l’inspection.
+3 L'organigramme de chaque corps est soumis à la sécurité civile.(15)
 Art. 19 Nominations
 
 Officiers
@@ -190,7 +189,7 @@ La proposition de nomination pour les officiers et les instructeurs comprend :
 a) le dossier du candidat sur formule ad hoc, dûment remplie et signée;
 b) pour les officiers sapeurs-pompiers, la proposition du grade et de la fonction;
 c) pour les instructeurs, le préavis du chef du corps concerné;
-d) le préavis de l’inspection.
+d) le préavis de la sécurité civile.(15)
 Art. 22 Délai
 Les propositions sont présentées au minimum un mois avant la date de la nomination souhaitée.
 Art. 23 Nomination des sapeurs-pompiers, des sous-officiers et des sous-officiers supérieurs
@@ -240,8 +239,8 @@ Dérogation
 10 Le département peut accorder une dérogation, sur demande du maire ou du conseil administratif.(4)
 Art. 25 Décision du Conseil d’Etat
 Le Conseil d’Etat décide, sur proposition du département, des grades correspondant à la fonction d’inspecteur
-cantonal, d’inspecteur cantonal adjoint, de chef de bataillon, de chef du service d’incendie et de secours; le
 
+cantonal, d’inspecteur cantonal adjoint, de chef de bataillon, de chef du service d’incendie et de secours; le
 grade tient compte des effectifs.
 Art. 26 Absences
 1 Toute absence à un exercice doit faire l’objet d’une excuse écrite auprès du chef de corps avec motif à
@@ -262,8 +261,8 @@ Art. 28 Démissions
 ou au conseil administratif.
 2 En cas de démission, radiation ou décès, l’équipement reçu doit être restitué au corps.
 
-Art. 29 Mutations
-Les communes doivent annoncer par écrit à l’inspection toutes les mutations (nominations, démissions,
+Art. 29(15) Mutations
+Les communes doivent annoncer par écrit à la sécurité civile toutes les mutations (nominations, démissions,
 transferts, notamment) des officiers, sous-officiers et sapeurs.
 Art. 30 Mesures disciplinaires
 1 Toute infraction à la loi, au présent règlement et aux règles de discipline entraîne les sanctions suivantes :
@@ -296,14 +295,15 @@ Art. 31 Cours, exercices et rapports
 corps mais au moins 4 exercices de 2 heures au minimum, dont un sous forme d’alarme.
 2 La convocation doit être adressée par écrit 15 jours à l’avance, au minimum.
 
-3 La planification des exercices de l’année, avec les dates et les heures, doit être adressée à l’inspection au
-plus tard le 15 février.
+3 La planification des exercices de l'année, avec les dates et les heures, doit être adressée à la sécurité civile
+
+au plus tard le 15 février.(15)
 4 Un rapport d’état-major est organisé régulièrement par le chef de corps.
 
 Art. 32 Inspection des services de défense
 1 Les services de défense sont inspectés périodiquement par l’inspecteur cantonal ou son remplaçant qui fixe
 la fréquence des contrôles.
-2 La date est arrêtée par l’inspection après consultation du chef de corps.
+2 La date est arrêtée par la sécurité civile après consultation du chef de corps.(15)
 
 Art. 33 Règlement communal
 Chaque commune peut établir un règlement de détail du corps qui est approuvé par le département.
@@ -315,26 +315,27 @@ uniformes pour les équipements, le matériel et les véhicules ainsi que pour l
 Art. 35 Composition
 1 La commission de l’équipement et du matériel est composée de :
 
-a) 2 représentants de l’inspection;
+a) 2 représentants de la sécurité civile;(15)
 b) 3 représentants de la fédération;
 c) le chef du service d’incendie et de secours ou son remplaçant.
 
-2 Elle est présidée par l’un des représentants de l’inspection; cette dernière assure le secrétariat.
+2 Elle est présidée par l'un des représentants de la sécurité civile; cette dernière assure le secrétariat.(15)
 Art. 36 Acquisitions
-La procédure pour les achats centralisés d’équipement, de matériel et de véhicules est fixée comme suit :
-a) l’inspection soumet à la commission de l’équipement et du matériel des propositions d’acquisition pour
 
-préavis;
+La procédure pour les achats centralisés d’équipement, de matériel et de véhicules est fixée comme suit :
+a) la sécurité civile soumet à la commission de l'équipement et du matériel des propositions d'acquisition
+pour préavis;(15)
 b) le département propose aux communes la liste des acquisitions centralisées possibles ainsi que les
 conditions d’achat;
-c) l’inspection est responsable de l’organisation de ces acquisitions et en contrôle l’utilisation.
+c) la sécurité civile est responsable de l'organisation de ces acquisitions et en contrôle l'utilisation.(15)
+
 Art. 37 Locaux
 1 Les locaux mis à disposition du corps doivent être affectés exclusivement à ses besoins propres et
 
 facilement accessibles en tout temps.
 2 Le nombre et la surface des locaux tiennent compte de l’importance de la population, de la superficie de la
 commune, des voies de communication, de la situation géographique et des risques.
-3 Les plans des nouveaux locaux sont soumis à l’inspection.
+3 Les plans des nouveaux locaux sont soumis à la sécurité civile.(15)
 
 Chapitre V Réseau hydraulique
 Art. 38 Dispositions générales
@@ -346,18 +347,19 @@ bonne exécution.
 3 En règle générale, les prises d’eau pour l’incendie sont distantes l’une de l’autre de 80 mètres.
 
 Art. 39 Nouvelles constructions
-1 L’inspection détermine, pour les nouvelles constructions, le nombre et l’emplacement des prises d’eau pour
-l’incendie.
+1 La sécurité civile détermine, pour les nouvelles constructions, le nombre et l'emplacement des prises d'eau
+pour l'incendie.(15)
 2 Elle communique sa décision à la commune.
 
 3 Celle-ci peut recourir dans un délai de 30 jours auprès du département qui tranche.
 Art. 40 Nouveaux aménagements
 Lors de nouvelles poses ou de réparations importantes sur des conduites d’eau, celles-ci sont adaptées afin
 d’assurer la quantité d’eau nécessaire à la lutte contre l’incendie.
-Art. 41 Travaux
-Les Services industriels avisent les autorités communales concernées, l’inspection et le service d’incendie et de
-secours avant tout début de travaux sur le réseau hydraulique entraînant une interruption, même
-momentanée, de l’alimentation en eau.
+
+Art. 41(15) Travaux
+Les Services industriels avisent les autorités communales concernées, la sécurité civile et le service d'incendie
+et de secours avant tout début de travaux sur le réseau hydraulique entraînant une interruption, même
+momentanée, de l'alimentation en eau.
 Art. 42 Diamètre et débit minimums des conduites
 1 Aucune prise d’eau pour l’incendie ne doit être posée sur une conduite d’un diamètre inférieur à 100 mm de
 même que les branchements et coudes d’entrée.
@@ -393,9 +395,10 @@ Chapitre VII Dispositions finales et transitoires
 Art. 46 Clause abrogatoire
 Les règlements suivants sont abrogés :
 a) le règlement d’exécution de la loi sur la défense contre les incendies et les sinistres dus aux éléments
-naturels, du 4 octobre 1960.
+naturels, du 4 octobre 1960;
 b) le règlement concernant les entreprises et exploitations publiques ou privées importantes ou
 présentant des risques spéciaux en matière de défense contre l’incendie, du 12 mai 1970.
+
 Art. 47 Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er août 1990.
@@ -403,7 +406,7 @@ Le présent règlement entre en vigueur le 1er août 1990.
 Directive No 1(9) Prévention et sécurité incendie
 Consignes
 1.1. Bases légales
-– Loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier
+– loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier
 1990, article 10, lettre d;
 – règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des
 sapeurs-pompiers, du 25 juillet 1990, articles 4, 5 et 45;
@@ -466,6 +469,7 @@ Moyens d’alarme
 ¤ Boutons-poussoirs
 
 – alarme directe aux sapeurs-pompiers et interne à l’entreprise (rouge)
+
 – alarme interne uniquement (jaune)
 Moyens de lutte contre le feu
 
@@ -530,7 +534,7 @@ Directive No 2(9) Prévention et sécurité incendie
 Systèmes d’alarmes internes
 Intervention et évacuation
 2.1. Bases légales
-– Loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier
+– loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier
 1990, article 10, lettre d;
 – règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des
 sapeurs-pompiers, du 25 juillet 1990, articles 4, 5, 12, alinéa 1, 13 et 45;
@@ -674,16 +678,13 @@ Directive No 3(9) Prévention et sécurité incendie
 Service de défense interne
 Intervention, évacuation
 3.1. Bases légales
-– Loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier
+– loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier
 1990, article 10, lettre d;
 – règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des
 sapeurs-pompiers, du 25 juillet 1990, articles 4, 5, 12, alinéa 1, 13 à 16 et 45;
-– directive no 2;
-
+– directive N° 2;
 – norme de protection incendie et directives de l’Association des établissements cantonaux d’assurance
-
 incendie (AEAI).(7)
-
 3.2. Champ d’application, généralités
 Tous les établissements publics, les entreprises et exploitations publiques ou privées, ainsi que les ouvrages
 particuliers (ci-après : entreprises) présentant des risques spéciaux en matière de défense contre l’incendie
@@ -699,14 +700,15 @@ L’office de la sécurité civile(14) met sur pied des cours de formation et de
 personnel des entreprises concernées peut être astreint à suivre.
 En matière d’assurance, chaque entreprise veille à ce que son personnel soit couvert pour les exercices
 susmentionnés.
+
 3.5. Composition
 Le service de défense interne est dirigé par un chargé de sécurité désigné au niveau de la direction de
 l’entreprise, assisté d’un ou plusieurs adjoints. Il est composé :
 – d’une équipe dite FEU, chargée de la première intervention en cas de sinistre,
 – d’une équipe chargée de l’évacuation du public et du personnel.
 Ces deux équipes sont distinctes; elles ont chacune à leur tête un chef et un ou plusieurs adjoints. De
-
 préférence, le choix des équipiers s’effectue dans le personnel stable et employé à un poste non itinérant.
+
 3.6. Cahier des charges, mission du chargé de sécurité
 Ce responsable élabore les plans de sécurité correspondant aux particularités de l’entreprise et définit les
 consignes :
@@ -776,7 +778,7 @@ Le matériel de lutte contre le feu comprend notamment :
 Ce matériel est contrôlé périodiquement et maintenu en état de fonctionnement.
 3.12. Alarme
 Les travailleurs incorporés à l’équipe d’intervention doivent pouvoir être alarmés rapidement pendant les
-heures d’exploitation de l’entreprise (directive no 2).
+heures d’exploitation de l’entreprise (directive N° 2).
 3.13. Instruction
 
 Hormis les cours d’information organisés par l’office de la sécurité civile(14), l’instruction est adaptée au genre
@@ -846,7 +848,7 @@ Directive No 4(9) Prévention et sécurité incendie
 Garde de préservation dans les salles de réunions et de
 spectacles
 4.1. Bases légales
-– Loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier
+– loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier
 1990, articles 6, alinéa 1, 9, alinéa 3, 10, lettre d;
 – règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des
 sapeurs-pompiers, du 25 juillet 1990, articles 5, lettres e à g, 8 et 45;
@@ -856,8 +858,8 @@ incendie (AEAI).
 Les communes assument la responsabilité de la préservation incendie des salles de réunions et de spectacles
 publiques sises sur leur territoire. Le service de garde nécessaire est assuré par le service du feu de la
 commune.
-
 Dans des cas exceptionnels et sur autorisation de l’office de la sécurité civile(14), le service de garde peut être
+
 assuré par du personnel dûment formé par cette dernière.
 Le personnel assurant le service de garde doit avoir une bonne connaissance des lieux dont il assure la garde.
 4.3. Obligation d’assurer une garde
@@ -865,7 +867,7 @@ Une garde doit être obligatoirement commandée :
 – pour les « scènes complètes » (> 150 m2) définie dans la norme de l’AEAI (art. 129);
 
 − lorsque les « petites scènes » (< 100 m2 ) et les « moyennes scènes » (< 150 m2) définies dans la
-norme AEAI (art. 42, alinéa 3 et art. 121) ne correspondent pas aux critères de construction de cette
+norme AEAI (art. 42, al. 3, et art. 121) ne correspondent pas aux critères de construction de cette
 dernière;
 – lors d’expositions importantes;
 – lorsque la manifestation est prévue avec des feux ouverts;
@@ -933,8 +935,8 @@ Les bâtiments scolaires et assimilés sont classés en deux catégories :
 Des dispositions particulières peuvent être exigées dans des constructions spéciales.
 5.3. Locaux scolaires ouverts au public
 Les locaux scolaires mis à disposition du public tels que salles de gymnastique, piscines, aulas, salles de
-
 conférence, salles polyvalentes, théâtres, etc. sont assimilés à la législation sur les établissements recevant du
+
 public. Les mêmes dispositions sont applicables pour les locaux d’enseignement occupés en dehors des heures
 normales d’exploitation (cours du soir, par exemple).
 5.4. Accès
@@ -946,20 +948,17 @@ Les portails ou les obstacles qui empêchent les enfants de sortir directement s
 pourvus d’un système d’ouverture pour clé SIG type « FEU », ouvrables en tout temps.
 5.5. Protection incendie
 a) Les bâtiments de la catégorie 1 doivent être équipés :
-– d’extincteurs appropriés en suffisance;
+– d’extincteurs appropriés en suffisance,
 – de consignes affichées dans le bâtiment, notamment à la salle des maîtres, au secrétariat et chez
-le concierge (directive no 1).
-
-b) Les bâtiments de la catégorie 2 doivent être équipés :
-– d’extincteurs appropriés en suffisance;
+le concierge (directive N° 1);
+b) les bâtiments de la catégorie 2 doivent être équipés :
+– d’extincteurs appropriés en suffisance,
 – de consignes affichées dans le bâtiment, notamment à la salle des maîtres, au secrétariat et chez
-le concierge (directive no 1);
-
-– d’un système d’alarme interne d’évacuation prioritaire sur toute diffusion (directive no 2).
-c) Pour les deux catégories doivent exister des possibilités d’appels des secours officiels (téléphone),
+le concierge (directive N° 1),
+– d’un système d’alarme interne d’évacuation prioritaire sur toute diffusion (directive N° 2);
+c) pour les deux catégories doivent exister des possibilités d’appels des secours officiels (téléphone),
 notamment dans les secrétariats, les salles des maîtres, les classes des maîtres principaux, les
 appartements des concierges.
-
 5.6. Aménagements intérieurs
 Les aménagements intérieurs, tels que décors, décorations, tentures, vélums et mobiliers notamment doivent
 être :
@@ -1012,8 +1011,8 @@ Expositions et manifestations
 6.1.(13) Bases légales
 Les expositions, kermesses et manifestations similaires publiques ou privées prévues à l'extérieur ou à
 l'intérieur de bâtiments ainsi que sous des tentes sont soumises notamment aux législations suivantes :
-
 – loi fédérale sur le commerce itinérant, du 23 mars 2001, et l'ordonnance fédérale sur le commerce
+
 itinérant, du 4 septembre 2002;
 – lois et règlements d’application du département de l'économie et de la santé;
 – prescriptions de la Ville de Genève et des communes en ce qui concerne l’empiètement sur le domaine
@@ -1090,8 +1089,8 @@ et ouvrables en tout temps, rapidement et sûrement, de l'intérieur vers l'ext�
 L’évacuation peut être ordonnée au moyen d’une installation de sonorisation. Cette dernière peut comprendre
 un message enregistré prêt à être diffusé. Un texte préparé peut être affiché près du micro, il est alors répété
 plusieurs fois.
-
 Exemple :
+
 « Pour des raisons techniques, nous vous demandons de quitter les lieux rapidement et calmement. »
 Cette installation doit pouvoir fonctionner de manière autonome pendant 30 minutes au moins (directive N°
 2).
@@ -1259,6 +1258,13 @@ sur décision du DJPS
 11.11.2008
 
 11.11.2008
+
+15. n.t. : 1/3, 2/4, 6/1, 7, 14/3, 15/2, 15/3, 16/2, 18/3, 21/d, 29, 31/3, 32/2, 35/1a, 35/2,
+36/a, 36/c, 37/3, 39/1, 41
+
+22.07.2009
+
+30.07.2009
 
 RSG
 
