@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05.01"
 title: "Règlement d’application de la loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/174493/fr"
+version: "2009-07-30"
+source: "https://www.lexfind.ch/tolv/174494/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31332"
 format: "pdf"
 ---
@@ -110,8 +110,8 @@ l'exception de son article 20.
 Art. 14 Prévention incendie
 1 Afin de garantir la protection des travailleurs, les compétences de l'office en matière de prévention incendie se limitent au contrôle du respect :
 a) des dispositions y relatives de l'ordonnance 4 relative à la loi sur le travail ainsi que des articles 36 et 40 OPA, s'agissant des entreprises industrielles ou assimilées, au sens
-de l'article 1, alinéa 2, OLT4. L'office peut requérir l'avis technique de l’office de la sécurité civile (9) dépendant du département des constructions et des technologies de
-l'information;(4)
+de l'article 1, alinéa 2, OLT4. L'office peut requérir l'avis technique du service de la police du feu dépendant du département des constructions et des technologies de
+l'information;(10)
 b) des articles 36 et 40 OPA uniquement, s'agissant des entreprises non-industrielles ou soumises à la loi sur l’assurance-accidents uniquement (mesures de protection des
 travailleurs contre un danger d'explosion ou d'incendie, accessibilité des dispositifs d'alarme et du matériel de lutte contre le feu, information des travailleurs).
 2 Les compétences du département des constructions et des technologies de l'information (2) ainsi que celles du département des institutions (2) sont réservées pour le surplus.
@@ -722,8 +722,8 @@ de ses ordonnances.
 Art. 69B(8) Lutte contre le travail au noir
 1 Des frais de contrôle sont mis à la charge des personnes contrôlées dans la mesure où celles-ci n'ont pas respecté leurs obligations en matière d'annonce et d'autorisation visées à
 l'article 6 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005.
-2 Un tarif horaire de 150 F est appliqué.
 
+2 Un tarif horaire de 150 F est appliqué.
 Art. 70(8) Protection de l'environnement des entreprises
 1 Pour les prestations qu'il effectue en application des articles 30 et suivants, l'office applique les tarifs prévus à l'article 67.
 2 Il applique également, par analogie, le règlement d'application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour
@@ -820,8 +820,10 @@ Entrée en vigueur
 10.04.2008
 
 11.11.2008
+22.07.2009
 
 11.11.2008
+30.07.2009
 
 Modifications :
 1. n.t. : 38/1a, 39
@@ -835,3 +837,4 @@ Modifications :
 n.t. : cons., 1/a, 34 (note), 34/2, 34/3, 54, 59/o, 59/p, 61/1, 62, 66, 70, 71/2a, 72;
 a. : 23, 24, 25, 67/4
 9. n.t. : rectification selon 7C/1, B 2 05 (14/1a, 70/2)
+10. n.t. : 14/1a phr. 2
