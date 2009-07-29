@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 05.03"
 title: "Règlement concernant les spectacles et divertissements"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/172697/fr"
+version: "2009-07-30"
+source: "https://www.lexfind.ch/tolv/172698/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31168"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ du 11 août 1993
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
 vu l’article 125 de la constitution de la République et canton de Genève, du 24 mai 1847;
-vu la loi sur les spectacles et les divertissements, du 4 décembre 1992 (ci‑après : loi),
+vu la loi sur les spectacles et les divertissements, du 4 décembre 1992 (ci‑après : la loi),
 arrête :
 
 Chapitre I Compétences(12)
@@ -95,7 +95,7 @@ Art. 12 Interdiction de fumer
 
 divertissements.(8)
 2 L’interdiction de fumer ne vise pas les foyers, corridors ou buvettes des salles de spectacles ou de divertissements.
-3 Les dérogations à l’alinéa 1 ne sont accordées que sur préavis de l’inspection du service du feu.
+3 Les dérogations à l’alinéa 1 ne sont accordées que sur préavis du service de l’inspection du feu. (15)
 Art. 13(12) Ordre public
 1 Lorsqu'un spectacle, un divertissement ou une grande manifestation est susceptible d'entraîner des troubles de l'ordre public (art. 18, al. 1, et 22, al. 3, de la loi), l'exploitant ou
 l'organisateur doit immédiatement en informer le service ou, en cas d'urgence, les services de police.
@@ -157,9 +157,11 @@ Chapitre V Emoluments
 Art. 27(10) Montant
 Les autorités mentionnées à l'article 1 du présent règlement sont habilitées, dans les limites de leurs compétences, à percevoir les émoluments suivants (art. 36 de la loi) :
 a) autorisation d'exploiter un salon de jeux
-b) autorisation d'organiser un spectacle ou un divertissement
 
 350 F
+
+b) autorisation d'organiser un spectacle ou un divertissement
+
 75 à 350 F
 
 c) autorisation de prolongation de l'horaire d'exploitation des salles de théâtre, d'opéra, de concert et de cinéma
@@ -175,9 +177,9 @@ Art. 28(12) Clause abrogatoire
 Sont abrogés :
 a) le règlement concernant les spectacles et les divertissements, ainsi que la perception du droit des pauvres, du 11 septembre 1953;
 b) le règlement concernant les salles de spectacle ou de réunion et, d’une manière générale, tous les grands établissements publics, du 23 novembre 1945;
+
 c) le règlement d’application des dispositions fédérales sur le cinéma, du 25 janvier 1963.
 Art. 29(12) Entrée en vigueur
-
 Le présent règlement entre en vigueur le 1 er septembre 1993.
 
 RSG
@@ -226,9 +228,11 @@ R concernant les spectacles et divertissements
 
 10.12.2007
 11.11.2008
+22.07.2009
 
 18.12.2007
 11.11.2008
+30.07.2009
 
 Modifications :
 1. n.t. : 16/2-3
@@ -248,3 +252,4 @@ n.t. : intitulé du règlement, chap. I du titre I, 1/1, 7, 8/1, chap. IV du tit
 a. : 3° cons., titre I, 1/2-1/3 ( d. : 1/4 >> 1/2), titre II, chap. I du titre II, 28, chap. II du titre II, 29, 30, 31, 32, chap. III du titre II, 40, 41, titre III
 13. n.t. : 27/d; a. : 26/c (d. : 26/d-e >> 26/c-d)
 14. n.t. : rectification selon 7C/1, B 2 05 (1/2, 8/1, 8/2, 15/3, 16/4, 19/2)
+15. n.t. : 12/3
