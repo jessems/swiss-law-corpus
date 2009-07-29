@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Ordonnance du 25 octobre 2006 instituant des mesures à l'encontre de la République populaire démocratique de Corée"
 lang: "fr"
-version: "2009-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20090702/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20090702-fr-pdf-a.pdf"
+version: "2009-07-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20090730/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20090730-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de la République
 populaire démocratique de Corée
-du 25 octobre 2006 (Etat le 2 juillet 2009)
+du 25 octobre 2006 (Etat le 30 juillet 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -261,9 +261,18 @@ Tous les autres biens cités à l’annexe 2, partie 2, OCB, à l’annexe 3 OCB
 pouvant être utilisés en relation avec des systèmes de fusées et de véhicules
 aériens sans pilote ainsi que des programmes d’armes de destruction massive.
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 12 mai 2009, en vigueur depuis le
-15 mai 2009 (RO 2009 2461).
-L’annexe 2, OCB (RS 946.202.1) peut être consultée sur le site du SECO à l’adresse:
+6.
+
+Graphite conçu ou prévu pour l’utilisation dans des machines à décharge
+électrique.
+
+7.
+
+Fibres para-aramide (Kevlar et similaires), filaments et bandes.
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 27 juillet 2009, en vigueur depuis le
+30 juillet 2009 (RO 2009 3857).
+RS 946.202.1. L’annexe 2 peut être consultée sur le site du SECO à l’adresse:
 www.seco.admin.ch (Thèmes > Politique économique extérieure > Contrôles à
 l’exportation > Produits industriels [Dual-Use] > Bases légales/Listes des biens).
 RS 732.11
@@ -340,93 +349,74 @@ Annexe 314
 
 Personnes physiques, entreprises et entités soumises aux
 mesures de coercition prévues à l’art. 3
+A. Entreprises et entités
 NOM
 
 ALIAS
 
-KOREA MINING
-DEVELOPMENT
-TRADING
-CORPORATION
-
-CHANGGWANG
-Central District,
-SINYONG
-Pyongyang, DPRK.
-CORPORATION;
-EXTERNAL
-TECHNOLOGY
 GENERAL
-CORPORATION;
-DPRKN MINING
-DEVELOPMENT
-TRADING
-COOPERATION;
-KOMID
-KOREA YONBONG Pot’onggang District,
-GENERAL
-Pyongyang, DPRK;
-CORPORATION;
-Rakwon-dong,
-Précédemment connue Pothonggang District,
-sous le nom de:
-Pyongyang, DPRK.
-LYONGAKSAN
-GENERAL TRADING
-CORPORATION
-Précédemment connue Saemul 1-Dong
-sous le nom de:
-Pyongchon District,
-Pyongyang, DPRK.
-CHANGGWANG
-CREDIT BANK;
-Précédemment connue
-sous le nom de:
-KOREA
-CHANGGWANG
-CREDIT BANK
+BUREAU OF
+ATOMIC
+ENERGY
+(GBAE)
 
-KOREA
-RYONBONG
 GENERAL
-CORPORATION
+DEPARTMENT OF
+ATOMIC ENERGY
+(GDAE)
 
-TANCHON
-COMMERCIAL
-BANK
+HONG KONG
+ELECTRONICS
+
+14
 
 ADRESSE
 
 JUSTIFICATION
 
-Primary arms dealer
-and main exporter of
-goods and equipment
-related to ballistic
-missiles and conventional weapons.
+Haeudong,
+The GBAE is responsiPyongchen District, ble for the DPRK’s
+Pyongyang, DPRK. nuclear program, which
+includes the Yongbyon
+Nuclear Research
+Centre and its 5 MWe
+(25 MWt) plutonium
+production research
+reactor, as well as its
+fuel fabrication and
+reprocessing facilities.
+The GBAE has held
+nuclear-related meetings and discussions
+with the IAEA. GBAE
+is the primary DPRK
+Government agency
+that oversees nuclear
+programs, including the
+operation of the Yongbyon Nuclear Research
+Centre.
+HONG KONG
+Sanaee St., Kish
+Owned or controlled
+ELECTRONICS KISH Island, Iran.
+by, or acts or purports
+CO.
+to act for or on behalf
+of Tanchon Commercial Bank and KOMID.
+Hong Kong Electronics
+has transferred millions
+of dollars of proliferation-related funds on
+behalf of Tanchon
+Commercial Bank and
+KOMID (both designated by the Committee in
+April 2009) since 2007.
+Hong Kong Electronics
+has facilitated the
+movement of money
+from Iran to the DPRK
+on behalf of KOMID.
 
-Defense conglomerate
-specializing in acquisition for DPRK defense
-industries and support
-to that country’s
-military-related sales.
-
-Main DPRK financial
-entity for sales of
-conventional arms,
-ballistic missiles, and
-goods related to the
-assembly and manufacture of such weapons.
-
-Abréviations:
-DPRK
-
-14
-
-Democratic People’s Republic of Korea
-
-Nouvelle teneur selon le ch. I de l'O du DFE du 12 mai 2009, en vigueur depuis le
-15 mai 2009 (RO 2009 2461).
+Nouvelle teneur selon le ch. I de l'O du DFE du 27 juillet 2009, en vigueur depuis le
+30 juillet 2009 (RO 2009 3857).
 
 7
 
@@ -434,13 +424,373 @@ Nouvelle teneur selon le ch. I de l'O du DFE du 12 mai 2009, en vigueur depuis l
 
 Commerce extérieur
 
-Annexe 4
+NOM
+
+ALIAS
+
+ADRESSE
+
+JUSTIFICATION
+
+KOREA
+HYOKSIN
+TRADING
+CORPORATION
+
+KOREA HYOKSIN
+EXPORT AND
+IMPORT
+CORPORATION
+
+Rakwon-dong,
+Pothonggang
+District,
+Pyong-yang,
+DPRK.
+
+KOREA MINING
+DEVELOPMENT
+TRADING
+CORPORATION
+
+CHANGGWANG
+SINYONG
+CORPORATION
+EXTERNAL
+TECHNOLOGY
+GENERAL
+CORPORATION
+DPRKN MINING
+DEVELOPMENT
+TRADING
+COOPERATION
+KOMID
+KOREA YONBONG
+GENERAL
+CORPORATION
+Précédemment connue
+sous le nom de:
+LYONGAKSAN
+GENERAL
+TRADING
+CORPORATION
+
+Central District,
+Pyongyang, DPRK.
+
+A DPRK company
+based in Pyongyang
+that is subordinate to
+Korea Ryonbong
+General Corporation
+(designated by the
+Committee in April
+2009) and is involved in
+the development of
+weapons of mass
+destruction.
+Primary arms dealer
+and main exporter of
+goods and equipment
+related to ballistic
+missiles and conventional weapons.
+
+KOREA
+RYONBONG
+GENERAL
+CORPORATION
+
+KOREAN
+TANGUN
+TRADING
+CORPORATION
+
+8
+
+Pot’onggang
+District,
+Pyong-yang,
+DPRK;
+Rakwon-dong,
+Pothonggang
+District,
+Pyong-yang,
+DPRK.
+
+Defense conglomerate
+specializing in acquisition for DPRK defense
+industries and support
+to that country’s military-related sales.
+
+Pyongyang, DPRK.
+
+Korean Tangun Trading
+Corporation is subordinate to DPRK’s Second
+Academy of Natural
+Sciences and is primarily responsible for the
+procurement of commodities and technologies to support DPRK’s
+defense research and
+development programs,
+including, but not
+limited to, weapons of
+mass destruction and
+delivery system programs and procurement,
+including materials that
+are controlled or prohibited under relevant
+multilateral control
+regimes.
+
+946.231.127.6
+
+Mesures à l'encontre de la Corée (Nord)
+
+NOM
+
+ALIAS
+
+NAMCHONGANG NCG
+TRADING
+NAMCHONGANG
+CORPORATION
+TRADING
+NAM CHON GANG
+CORPORATION
+NOMCHONGANG
+TRADING CO.
+NAM CHONG GAN
+TRADING
+CORPORATION
+
+TANCHON
+COMMERCIAL
+BANK
+
+Précédemment connue
+sous le nom de:
+CHANGGWANG
+CREDIT BANK
+Précédemment connue
+sous le nom de:
+KOREA
+CHANGGWANG
+CREDIT BANK
+
+ADRESSE
+
+JUSTIFICATION
+
+Pyongyang, DPRK.
+
+Namchongang is a
+DPRK trading company
+subordinate to the
+GBAE. Namchongang
+has been involved in the
+procurement of Japanese-origin vacuum
+pumps that were identified at a DPRK nuclear
+facility, as well as
+nuclear-related procurement associated with
+a German individual. It
+has further been involved in the purchase of
+aluminum tubes and
+other equipment specifically suitable for an
+uranium enrichment
+program from the late
+1990s. Its representative is a former diplomat
+who served as DPRK’s
+representative for the
+IAEA inspection of the
+Yongbyon nuclear
+facilities in 2007.
+Namchongang’s proliferation activities are of
+grave concern given the
+DPRK’s past proliferation activities.
+Saemul 1-Dong
+Main DPRK financial
+Pyongchon District, entity for sales of
+conventional arms,
+Pyong-yang,
+ballistic missiles, and
+DPRK.
+goods related to the
+assembly and manufacture of such weapons.
+
+9
+
+946.231.127.6
+
+Commerce extérieur
+
+B. Personnes physiques
+NOM
+
+ALIAS
+
+DATE DE
+NAISSANCE
+
+Han Yu-ro
+
+Hwang Sok-hwa
+
+Ri Hong-sop
+
+1940
+
+Ri Je-son
+
+Ri Che-son
+
+1938
+
+Yun Ho-jin
+
+Yun Ho-chin
+
+13 October 1944
+
+JUSTIFICATION
+
+Director of Korea
+Ryongaksan General
+Trading Corporation;
+involved in DPRK’s
+ballistic missile program.
+Director in the GBAE;
+involved in DPRK’s
+nuclear program; as
+Chief of the Scientific
+Guidance Bureau in the
+GBAE, served on the
+Science Committee
+inside the Joint Institute
+for Nuclear
+Research.
+Former director, Yongbyon Nuclear Research
+Centre, oversaw three
+core facilities that assist
+in the production of
+weapons-grade plutonium: the Fuel Fabrication Facility, the Nuclear Reactor, and the
+Reprocessing Plant.
+Director of the GBAE,
+chief agency directing
+DPRK’s nuclear program; facilitates several
+nuclear endeavors
+including GBAE’s
+management of Yongbyon Nuclear Research
+Centre and Namchongang Trading Corporation.
+Director of Namchongang Trading Corporation; oversees the
+import of items needed
+for the uranium enrichment program.
+
+Abréviations:
+DPRK
+
+Democratic People’s Republic of Korea
+
+GBAE
+
+General Bureau of Atomic Energy
+
+IAEA
+
+International Atomic Energy Agency
+
+KOMID
+
+Korea Mining Development Trading Corporation
+
+10
+
+946.231.127.6
+
+Mesures à l'encontre de la Corée (Nord)
+
+Annexe 415
 (art. 5, al. 1)
 
 Personnes physiques soumises aux mesures de coercition
 prévues à l’art. 5
-La présente annexe sera complétée dès que le comité de sanctions compétent du
-Conseil de sécurité de l’ONU ou le Conseil de sécurité lui-même aura publié une
-liste de noms.
+NOM
 
-8
+ALIAS
+
+DATE DE
+NAISSANCE
+
+Han Yu-ro
+
+Hwang Sok-hwa
+
+Ri Hong-sop
+
+1940
+
+Ri Je-son
+
+Ri Che-son
+
+1938
+
+Yun Ho-jin
+
+Yun Ho-chin
+
+13 October 1944
+
+15
+
+JUSTIFICATION
+
+Director of Korea Ryongaksan General Trading
+Corporation; involved in
+DPRK’s ballistic missile
+program.
+Director in the GBAE;
+involved in DPRK’s
+nuclear program; as Chief
+of the Scientific Guidance
+Bureau in the GBAE,
+served on the Science
+Committee inside the Joint
+Institute for Nuclear
+Research.
+Former director, Yongbyon Nuclear Research
+Centre, oversaw three core
+facilities that assist in the
+production of weaponsgrade plutonium: the Fuel
+Fabrication Facility, the
+Nuclear Reactor, and the
+Reprocessing Plant.
+Director of the GBAE,
+chief agency directing
+DPRK’s nuclear program;
+facilitates several nuclear
+endeavors including
+GBAE’s management of
+Yongbyon Nuclear Research Centre and Namchongang Trading Corporation.
+Director of Namchongang
+Trading Corporation;
+oversees the import of
+items needed for the
+uranium enrichment
+program.
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 27 juillet 2009, en vigueur depuis le
+30 juillet 2009 (RO 2009 3857).
+
+11
+
+946.231.127.6
+Abréviations:
+DPRK
+
+Democratic People’s Republic of Korea
+
+GBAE
+
+General Bureau of Atomic Energy
+
+12
+
+Commerce extérieur
