@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 30.10"
 title: "Règlement sur le rectorat de l'Université de Genève"
 lang: "fr"
-version: "2009-03-17"
-source: "https://www.lexfind.ch/tolv/179439/fr"
+version: "2009-07-30"
+source: "https://www.lexfind.ch/tolv/179440/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31815"
 format: "pdf"
 ---
@@ -94,9 +94,9 @@ c) le règlement sur les traitements du corps enseignant universitaire, du 10 ma
 
 Art. 16 Entrée en vigueur
 Le présent règlement entre en vigueur simultanément à la loi sur l’université, du 13 juin 2008.
-Art. 17 Disposition transitoire
-L’article 9, alinéa 2, ne s’applique pas aux membres du rectorat d’ores et déjà en fonction à l’entrée en vigueur du présent règlement et dont le mandat prend en principe fin en juillet
-2011.
+Art. 17(1) Disposition transitoire
+L’article 9 ne s’applique pas aux membres du rectorat d’ores et déjà en fonction à l’entrée en vigueur du présent règlement. Il s’applique en revanche en cas de renouvellement de leur
+mandat.
 
 RSG
 
@@ -106,10 +106,17 @@ C 1 30.10
 
 R sur le rectorat de l’Université de Genève
 
-Modification : néant
-
 Date d'adoption
-16.03.2009
 
 Entrée en vigueur
+
+16.03.2009
+
 17.03.2009
+
+22.07.2009
+
+30.07.2009
+
+Modification :
+1. n.t. : 17
