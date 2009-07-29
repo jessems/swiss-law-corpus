@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2008-11-20"
-source: "https://www.lexfind.ch/tolv/169762/fr"
+version: "2009-07-30"
+source: "https://www.lexfind.ch/tolv/169763/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -225,7 +225,8 @@ a) le secrétariat général, qui comprend :
 b) l'office des autorisations de construire, qui comprend :
 1° le service juridique,
 2° le service des autorisations de construire,
-3° le service d'inspection des chantiers;
+3° le service d'inspection des chantiers,
+4° le service de la police du feu; (3)
 c) l'office du logement, qui comprend :
 1° le service technique,
 2° le service immobilier,
@@ -250,8 +251,7 @@ g) l'office de la sécurité civile, qui comprend :
 2° le service de formation,
 3° le service de logistique,
 4° le service de l'inspection du feu,
-5° le service de la police du feu,
-6° le service de l'administration de la protection de la population;
+5° le service de l'administration de la protection de la population; (3)
 h) le centre des technologies de l'information, qui comprend :
 1° la direction de la production,
 2° la direction du développement;
@@ -421,9 +421,15 @@ Entrée en vigueur
 
 20.11.2008
 
+22.07.2009
+
+30.07.2009
+
 Modifications :
-1. n. : 8/2b, 6°;
-n.t. : 8/2b, 5°;
+1. n. : 8/2b 6°;
+n.t. : 8/2b 5°;
 a. : 9/2b 2° (d. : 9/2b 3°-4° >> 9/2b 2°-3°)
 2. n.t. : 2/a, 2/b, 3/1, 4/1b, 4/1c, 4/1f 1°,
 4/1f 2°, 5/1a, 6/1, 7/1a, 8/1a, 9/1
+3. n. : 6/1b 4°;
+a. : 6/1g 5° (d. : 6/1g 6° >> 6/1g 5°)
