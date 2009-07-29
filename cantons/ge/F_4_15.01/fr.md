@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 15.01"
 title: "Règlement sur les caisses de secours et primes d’ancienneté des sapeurs-pompiers des trois arrondissements ruraux du canton de Genève : lac et Arve, Arve et Rhône, Rhône et lac"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/170162/fr"
+version: "2009-07-30"
+source: "https://www.lexfind.ch/tolv/170163/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30916"
 format: "pdf"
 ---
@@ -105,8 +105,8 @@ Art. 16 Des déclarations
 a) les dates des décès en cours d’exercice;
 b) les dates des stages dans plusieurs compagnies.
 2 Pour les années de service, les fractions de moins de 6 mois ne comptent pas, celles de plus de 6 mois comptent pour l’année entière.
-Art. 17 Déclarations des inspecteurs d’arrondissements
-L’inspection cantonale du service du feu signale aux bureaux des caisses les sanctions appliquées à des contrevenants.
+Art. 17(10) Déclarations des inspecteurs d’arrondissements
+L'office de la sécurité civile signale aux bureaux des caisses les sanctions appliquées à des contrevenants.
 Art. 18 Déclaration pour l’assurance
 Les délégués fournissent un état nominatif de leur compagnie, arrêté au 31 décembre, avec les mutations en cours d’exercice. Cet état est contresigné par le chef de compagnie et visé
 par la mairie.
@@ -152,10 +152,12 @@ vigueur
 22.05.2002
 25.08.2004
 30.05.2006
+22.07.2009
 
 30.05.2002
 02.09.2004
 30.05.2006
+30.07.2009
 
 Modifications :
 1. n.t. : 5/2; a. : 5/3
@@ -168,3 +170,4 @@ n.t. : 3, 10/1
 7. n.t. : 10/1, 10A/2; a. : 10A/4
 8. n.t. : 10/5
 9. n.t. : rectification selon 7C/1, B 2 05 (10)
+10. n.t. : 17
