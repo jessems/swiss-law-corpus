@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 03.03"
 title: "Règlement sur l'organisation de l'intervention dans des situations exceptionnelles (dispositif Osiris)"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/173456/fr"
+version: "2009-07-30"
+source: "https://www.lexfind.ch/tolv/173457/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31240"
 format: "pdf"
 ---
@@ -56,8 +56,8 @@ b) d'une commission de la protection de la population composée :
 Le président de la commission de la protection de la population peut en outre y associer des responsables des cellules mentionnées à l'article 14 du présent règlement. (2)
 2 La police assure les moyens humains et logistiques qui ne relèvent pas d’une autre entité en vue de la mise en œuvre du présent règlement, en particulier l’ensemble des
 communications.
-3 Le département en charge de la sécurité civile assure les tâches degestion administrativeprévues à l'article 30, en étroite collaboration avec la police, et le cas échant, les autres
-services concernés.(2)
+3 Le département en charge de l'office de la sécurité civile assure les tâches de gestion administrative prévues à l'article 30, en étroite collaboration avec la police et, le cas échéant,
+les autres services concernés.(6)
 Art. 3 Principe de fonctionnement
 1 Lorsque la nature ou l’intensité d’un dommage réel ou potentiel excède la capacité d’intervention propre de la police, des sapeurs-pompiers, des services sanitaires ou d’un autre
 corps d’intervention, le dispositif prévu par le présent règlement pour l’organisation de l’intervention dans des situations exceptionnelles (dispositif Osiris) est mis sur pied.
@@ -166,7 +166,7 @@ Art. 16 Cellule police
 Art. 17 Cellule sauvetage
 1 Elle est chargée d’analyser la situation relative aux problèmes d’incendie, explosion, inondation, pollution par hydrocarbures, accident aérien ou ferroviaire.
 2 Elle planifie tous les moyens techniques supplémentaires nécessaires à l’intervention ou à la relève.
-3 Le responsable de cette cellule est le chef du service de la police du feu (5) de l’office de la sécurité civile (5) ou son remplaçant.
+3 Le responsable de cette cellule est un chef de service de l'office de la sécurité civile ou son remplaçant. (6)
 Art. 18 Cellule sanitaire
 1 Elle est chargée d’analyser la situation du point de vue sanitaire et de planifier tous les moyens supplémentaires nécessaires à l’intervention ou à la relève (notamment l’engagement
 et la conduite des samaritains) en vue :
@@ -181,7 +181,7 @@ Art. 19 Cellule secours
 a) mise en place des spécialistes et des formations d’intervention communales de la protection civile;
 b) mise en service d’installations sanitaires;
 c) organisation de l’hébergement et de l’assistance.
-2 Le responsable de cette cellule est le directeur adjoint de l’office de la sécurité civile (5) ou son remplaçant.
+2 Le responsable de cette cellule est un chef de service de l'office de la sécurité civile ou son remplaçant. (6)
 Art. 20 Cellule nucléaire-radiologique-biologique-chimique (4)
 1 La cellule nucléaire-radiologique-biologique-chimique est chargée d'analyser la situation nucléaire-radiologique-biologique-chimique et de déterminer les mesures adéquates pour
 lutter et se protéger contre une contamination radiologique-biologique-chimique.(4)
@@ -310,10 +310,12 @@ Entrée en vigueur
 30.05.2007
 27.08.2008
 11.11.2008
+22.07.2009
 
 07.06.2007
 04.09.2008
 11.11.2008
+30.07.2009
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2, 34)
@@ -323,3 +325,4 @@ a. : 32, 35
 3. n. : 37A; n.t. : cons.
 4. n.t. : 14/2f, 20 (note), 20/1, 20/2
 5. n.t. : rectification selon 7C/1, B 2 05 (2/1b 2°, 2/1b 8°, 14/1, 17/3, 19/2, 29/4)
+6. n.t. : 2/3, 17/3, 19/2
