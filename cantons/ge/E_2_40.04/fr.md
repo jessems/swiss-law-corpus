@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 40.04"
 title: "Règlement relatif à la prévoyance professionnelle des magistrats du pouvoir judiciaire"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/174524/fr"
+version: "2009-07-30"
+source: "https://www.lexfind.ch/tolv/174525/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31334"
 format: "pdf"
 ---
@@ -47,6 +47,15 @@ Art. 5 Rachats
 1 En application de la loi fédérale sur le libre-passage dans la prévoyance professionnelle, survivants et invalidité, du 17 décembre 1993, les magistrats affiliés à la caisse bénéficiant
 d’une prestation de libre-passage doivent la transférer à la caisse.
 2 Un magistrat ne disposant pas de prestation de libre-passage ne peut procéder à un rachat que s’il n’obtient pas un taux de rente de 64% à l’âge de 65 ans.
+Art. 5A (2) Liquidation partielle
+1 Compte tenu de son organisation particulière, la caisse ne peut afficher ni excédent, ni déficit de couverture. Elle ne peut donc ni disposer de fonds libres, ni se trouver en situation de
+découvert.
+2 Aucune procédure de liquidation partielle n’est déclenchée, même lorsque les conditions habituelles sont réalisées, soit en cas de :
+a) réduction sensible de l’effectif de la caisse;
+b) restructuration de la caisse;
+c) résiliation de conventions d’affiliation.
+3 Lors de la réalisation de l’une de ces conditions, les assurés sortants ne peuvent prétendre à aucune répartition de fortune libre, ni subir une éventuelle retenue proportionnelle du
+découvert sur leur prestation de sortie.
 Art. 6 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 2002.
 Art. 7 (1) Dispositions transitoires
@@ -74,8 +83,11 @@ Entrée en vigueur
 01.01.2002
 
 16.03.2009
+22.07.2009
 
 01.01.2009
+30.07.2009
 
 Modifications :
 1. n. : 7; n.t. : 3/1
+2. n. : 5A
