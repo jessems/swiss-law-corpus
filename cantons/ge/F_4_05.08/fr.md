@@ -1,17 +1,18 @@
 ---
 jurisdiction: "GE"
 number: "F 4 05.08"
-title: "Règlement fixant le tarif des émoluments applicables aux interventions effectuées par l'inspection cantonale du service du feu"
+title: "Règlement fixant le tarif des émoluments applicables aux interventions effectuées par l'office de la sécurité civile et le service de la police du feu"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/170492/fr"
+version: "2009-07-30"
+source: "https://www.lexfind.ch/tolv/170493/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30950"
 format: "pdf"
 ---
 
 Règlement fixant le tarif des émoluments
 applicables aux interventions effectuées par
-l'inspection cantonale du service du feu
+l'office de la sécurité civile et le service de la
+police du feu (5)
 (REmFeu)
 
 F 4 05.08
@@ -20,29 +21,32 @@ Tableau historique
 du 21 janvier 1991
 (Entrée en vigueur : 31 janvier 1991)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu l'article 40 de la loi sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers, du 25 janvier 1990;
-vu l'article 7 du règlement d'application de la loi sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers, du 25 juillet 1990;
-vu l'article 10 de la loi sur le ramonage et les contrôles spécifiques des émanations de fumée, du 17 décembre 1981, (2)
+Le CONSEIL D’ETAT de la République et canton de Genève,
+vu l’article 40 de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier 1990;
+vu l’article 7 du règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 juillet 1990;
+vu l’article 10 de la loi sur le ramonage et les contrôles spécifiques des émanations de fumée, du 17 décembre 1981, (2)
 arrête :
 Art. 1 (2) Tarif applicable
-Le tarif applicable par l'inspection cantonale du service du feu (ci-après : inspection) pour ses interventions est le suivant :
-a) intervention de l'inspecteur cantonal et de ses adjoints,
+Le tarif applicable par l'office de la sécurité civile (ci-après : la sécurité civile) et le service de la police du feu (ci-après : la police du feu) pour leurs interventions est le suivant :
+
+(5)
+
+a) intervention d'un chef de service,
 par heure :
 
-160 F
+160 F (5)
 
-b) intervention d'un chef de section,
+b) intervention d’un chef de section,
 par heure :
 
 135 F
 
-c) intervention d'un inspecteur,
+c) intervention d’un inspecteur,
 par heure :
 
 95 F
 
-d) intervention d'un instructeur,
+d) intervention d’un instructeur,
 par heure :
 
 95 F
@@ -52,32 +56,30 @@ par heure :
 
 80 F
 
-Art. 2 Gratuité
-Les inspections et les contrôles décidés par l'inspection ainsi que ceux demandés par des services et organismes officiels sont effectués gratuitement.
+Art. 2 (5) Gratuité
+Les inspections et les contrôles décidés par la sécurité civile et la police du feu ainsi que ceux demandés par des services et organismes officiels sont effectués gratuitement.
 Art. 3 Interventions ultérieures
-1 L'émolument pour les contrôles supplémentaires, déplacements compris, ainsi que pour chaque intervention qui n'a pu être effectuée du fait de l'exploitant, est en principe calculé sur
-la base du tarif fixé à l'article 1. (3)
+1 L’émolument pour les contrôles supplémentaires, déplacements compris, ainsi que pour chaque intervention qui n’a pu être effectuée du fait de l’exploitant, est en principe calculé sur
+la base du tarif fixé à l’article 1.(3)
 2 Toutefois, un émolument minimum est fixé à 150 F.
-Art. 3A (2) Cours d'instruction des équipes d'entreprises
-1 Les émoluments des cours d'instruction donnés par l'inspection sont calculés en fonction du type de cours et de sa durée, mais s'élèvent au minimum à 100 F.
-2 Un émolument supplémentaire est facturé à l'entreprise dont le personnel astreint ne s'est pas présenté au cours d'instruction; il correspond au minimum au montant du prix demandé
+Art. 3A (2) Cours d’instruction des équipes d’entreprises
+1 Les émoluments des cours d'instruction donnés par la sécurité civile sont calculés en fonction du type de cours et de sa durée, mais s'élèvent au minimum à 100 F. (5)
+2 Un émolument supplémentaire est facturé à l’entreprise dont le personnel astreint ne s’est pas présenté au cours d’instruction; il correspond au minimum au montant du prix demandé
 pour le cours.
 Art. 4 (2) Remboursement de frais
-Le département des constructions et des technologies de l'information (4) peut exiger des entreprises, des responsables ou des propriétaires d'établissements ou d'installations, le
-remboursement de tout ou partie des frais engagés pour des cours d'instruction, des travaux d'études, expertises, notamment, non prévus dans le présent règlement.
+Le département des constructions et des technologies de l'information (4) peut exiger des entreprises, des responsables ou des propriétaires d’établissements ou d’installations, le
+remboursement de tout ou partie des frais engagés pour des cours d’instruction, des travaux d’études, expertises, notamment, non prévus dans le présent règlement.
 
 RSG
 
 Intitulé
 
-Date d'adoption
-
-Entrée en vigueur
+Date d'adoption Entrée en vigueur
 
 F 4 05.08
 
-R fixant le tarif des émoluments applicables aux interventions effectuées par l’inspection cantonale
-du service du feu
+R fixant le tarif des émoluments applicables aux interventions effectuées par l'office de la sécurité civile
+et le service de la police du feu
 
 21.01.1991
 
@@ -87,14 +89,17 @@ du service du feu
 27.07.1994
 31.01.1996
 30.05.2006
+22.07.2009
 
 14.05.1992
 04.08.1994
 08.02.1996
 30.05.2006
+30.07.2009
 
 Modifications :
 1. n.t. : 4
 2. n. : 3°cons., 3A; n.t. : 1, 4
 3. n.t. : 3/1
 4. n.t. : rectification selon 7C/1, B 2 05 (4)
+5. n.t. : intitulé du règlement, 1 phr.1, 1/a, 2, 3A/1
