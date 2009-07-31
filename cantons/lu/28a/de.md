@@ -3,550 +3,314 @@ jurisdiction: "LU"
 number: "28a"
 title: "Statistikgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/55195/de"
+version: "2009-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/28a/versions/2558/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10393"
-format: "pdf"
+format: "lexwork"
 ---
 
+28a
+
 Statistikgesetz
-vom 13. Februar 2006 *
+
+vom 13.02.2006 (Stand 01.08.2009)
 
 Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 19. April 2005 1 ,
+
+nach Einsicht in die Botschaft des Regierungsrates vom 19. April 2005[^1],
 
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§1
+# 1 Allgemeine Bestimmungen
 
-Zweck
+###### § 1 Zweck
 
-Dieses Gesetz bezweckt:
-a.
+<sup>1</sup> Dieses Gesetz bezweckt:
 
-die Aufgaben der kantonalen Statistik zu bestimmen,
+- a. die Aufgaben der kantonalen Statistik zu bestimmen,
+- b. die kantonale Statistik zu organisieren,
+- c. die Zusammenarbeit mit den Stellen innerhalb der Kantonsverwaltung, den Gemeinden, den Kantonen und dem Bund sowie anderen externen Stellen auf dem Gebiet der öffentlichen Statistik zu fördern,
+- d. den Zugang zu den verfügbaren statistischen Informationen zu gewährleisten,
+- e. die Einhaltung des Datenschutzes zu gewährleisten.
 
-b. die kantonale Statistik zu organisieren,
-c. die Zusammenarbeit mit den Stellen innerhalb der Kantonsverwaltung, den Gemeinden, den Kantonen
-und dem Bund sowie anderen externen Stellen auf dem Gebiet der öffentlichen Statistik zu fördern,
-d. den Zugang zu den verfügbaren statistischen Informationen zu gewährleisten,
-e.
-§2
+###### § 2 Geltungsbereich
 
-die Einhaltung des Datenschutzes zu gewährleisten.
-Geltungsbereich
+<sup>1</sup> Dieses Gesetz gilt für
 
-1 Dieses Gesetz gilt für
+- a. alle statistischen Tätigkeiten, einschliesslich Datenlieferung, welche der Regierungsrat oder eine von ihm ermächtigte oder beauftragte kantonale Behörde anordnet oder in Auftrag gibt,
+- b. alle statistischen Tätigkeiten, welche die kantonalen Verwaltungsorgane ausführen,
+- c. alle statistischen Tätigkeiten, welche Personen und Organisationen im Auftrag des Kantons ausführen.
 
-a. alle statistischen Tätigkeiten, einschliesslich Datenlieferung, welche der Regierungsrat oder eine von
-ihm ermächtigte oder beauftragte kantonale Behörde anordnet oder in Auftrag gibt,
-b. alle statistischen Tätigkeiten, welche die kantonalen Verwaltungsorgane ausführen,
-c.
+<sup>2</sup> Der Regierungsrat kann dieses Gesetz vollständig oder teilweise für eigene statistische Tätigkeiten anderer öffentlich-rechtlicher Körperschaften oder Anstalten sowie anderer juristischer oder natürlicher Personen für anwendbar erklären, wenn diese
 
-alle statistischen Tätigkeiten, welche Personen und Organisationen im Auftrag des Kantons ausführen.
+- a. der Aufsicht des Kantons unterstehen,
+- b. Staatsbeiträge des Kantons erhalten,
+- c. eine auf eine Konzession oder Bewilligung des Kantons gestützte Tätigkeit ausüben.
 
-2 Der Regierungsrat kann dieses Gesetz vollständig oder teilweise für eigene statistische Tätigkeiten anderer
+<sup>3</sup> Die §§ 5, 6, 18 Absatz 4, 20 und 22–26 dieses Gesetzes gelten sinngemäss auch für die eigenen statistischen Tätigkeiten der Gemeinden.
 
-öffentlich-rechtlicher Körperschaften oder Anstalten sowie anderer juristischer oder natürlicher Personen für
-anwendbar erklären, wenn diese
-a.
+<sup>4</sup> Soweit die Gerichte in ihrem Zuständigkeitsbereich eigene statistische Tätigkeiten anordnen, hören sie die zentrale Statistikstelle vorgängig an.
 
-der Aufsicht des Kantons unterstehen,
+<sup>5</sup> Für raumbezogene Daten gilt das Gesetz über die Geoinformation und die amtliche Vermessung (Geoinformationsgesetz) vom 8. September 2003[^2].
 
-b. Staatsbeiträge des Kantons erhalten,
-c.
+###### § 3 Begriffe
 
-eine auf eine Konzession oder Bewilligung des Kantons gestützte Tätigkeit ausüben.
+<sup>1</sup> Statistik ist die Verdichtung von Einzelinformationen einer definierten Grundgesamtheit zur quantitativen Abbildung realer Massenerscheinungen unter Verwendung wissenschaftlicher Methoden.
 
-3 Die §§ 5, 6, 18 Absatz 4, 20 und 22–26 dieses Gesetzes gelten sinngemäss auch für die eigenen
+<sup>2</sup> Statistische Tätigkeiten im Sinn dieses Gesetzes sind die Konzeption einer Statistik, die Datenerhebung, die Datenvalidierung sowie die Auswertung, Analyse, Verbreitung, Speicherung und Dokumentation der Daten.
 
-statistischen Tätigkeiten der Gemeinden.
+<sup>3</sup> Statistische Daten sind Daten, die zu statistischen Zwecken erhoben, bearbeitet, gespeichert, analysiert und verbreitet werden. Sie können aus Direkt- oder Indirekterhebungen sowie aus Registern stammen. Sie umfassen Individualdaten und verdichtete Daten.
 
-4 Soweit die Gerichte in ihrem Zuständigkeitsbereich eigene statistische Tätigkeiten anordnen, hören sie die
+<sup>4</sup> Direkterhebungen im Sinn dieses Gesetzes sind Vollerhebungen oder Stichprobenerhebungen von Individualdaten bei den betroffenen Personen oder Organisationen.
 
-zentrale Statistikstelle vorgängig an.
+<sup>5</sup> Register sind Sammlungen gleichförmiger, durch einen Schlüsselbegriff identifizierbarer Datensätze, die laufend nachgeführt werden.
 
-5 Für raumbezogene Daten gilt das Gesetz über die Geoinformation und die amtliche Vermessung
+<sup>6</sup> Als kantonale Verwaltungsorgane gelten der Regierungsrat, die kantonalen Departemente, die Staatskanzlei und die Dienststellen gemäss § 22 Absatz 1 des Gesetzes über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995[^3].
 
-(Geoinformationsgesetz) vom 8. September 2003 2 .
-§3
+<sup>7</sup> Erhebungsstellen im Sinn dieses Gesetzes sind die in der Anordnung für die Datenbeschaffung als verantwortlich bezeichneten Organisationen.
 
-Begriffe
+<sup>8</sup> Die Definitionen von Personendaten und besonders schützenswerten Personendaten gemäss dem Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^4] gelten auch für dieses Gesetz.
 
-1 Statistik ist die Verdichtung von Einzelinformationen einer definierten Grundgesamtheit zur quantitativen
+<sup>9</sup> Personenbezogene Daten sind anonymisierte Individualdaten, bei welchen Rückschlüsse auf die natürliche oder juristische Person ohne grossen Aufwand möglich sind.
 
-Abbildung realer Massenerscheinungen unter Verwendung wissenschaftlicher Methoden.
+###### § 4 Aufgaben der kantonalen Statistik
 
-2 Statistische Tätigkeiten im Sinn dieses Gesetzes sind die Konzeption einer Statistik, die Datenerhebung, die
+<sup>1</sup> Die kantonale Statistik liefert den kantonalen und kommunalen Behörden und der Öffentlichkeit wichtige, repräsentative und kohärente statistische Informationen über Bevölkerung, Wirtschaft, Gesellschaft, Raum und Umwelt.
 
-Datenvalidierung sowie die Auswertung, Analyse, Verbreitung, Speicherung und Dokumentation der Daten.
+<sup>2</sup> Sie erhebt, bearbeitet, speichert, analysiert und verbreitet statistische Daten unter Beachtung der in den §§ 5 und 6 genannten Grundsätze.
 
-3 Statistische Daten sind Daten, die zu statistischen Zwecken erhoben, bearbeitet, gespeichert, analysiert und
+<sup>3</sup> Im Rahmen seiner statistischen Tätigkeit trägt der Kanton zur Entwicklung des schweizerischen statistischen Informationssystems bei, indem er mit dem Bund, mit anderen Kantonen, mit den Gemeinden, mit regionalen Stellen, mit der Wissenschaft, der Privatwirtschaft, den Sozialpartnern und internationalen Organisationen zusammenarbeitet.
 
-verbreitet werden. Sie können aus Direkt- oder Indirekterhebungen sowie aus Registern stammen. Sie
-umfassen Individualdaten und verdichtete Daten.
+<sup>4</sup> Die kantonalen statistischen Informationen dienen dazu:
 
-4 Direkterhebungen im Sinn dieses Gesetzes sind Vollerhebungen oder Stichprobenerhebungen von
+- a. kantonale Aufgaben vorzubereiten, zu realisieren und zu überprüfen,
+- b. die Informationsbedürfnisse der Gemeinwesen, der Wissenschaft, der Privatwirtschaft, der Sozialpartner, anderer Interessengruppen, der Medien und der Öffentlichkeit angemessen abzudecken,
+- c. die Realisierung von Forschungsprojekten von allgemeinem Interesse zu unterstützen.
 
-Individualdaten bei den betroffenen Personen oder Organisationen.
+###### § 5 Allgemeine Grundsätze
 
-5 Register sind Sammlungen gleichförmiger, durch einen Schlüsselbegriff identifizierbarer Datensätze, die
+<sup>1</sup> Die statistischen Tätigkeiten werden nach wissenschaftlichen Grundsätzen und Methoden durchgeführt. Dadurch werden die Qualität und die Sachlichkeit der statistischen Informationen sichergestellt.
 
-laufend nachgeführt werden.
+<sup>2</sup> Statistische Informationen sind unter Wahrung des Statistikgeheimnisses gemäss § 22 sowie des Datenschutzes öffentlich.
 
-6 Als kantonale Verwaltungsorgane gelten der Regierungsrat, die kantonalen Departemente, die Staatskanzlei
+<sup>3</sup> Die veröffentlichten statistischen Informationen werden mit Angaben über den Geltungsbereich, die Quellen, die Erhebungs- und die Auswertungsmethoden dokumentiert.
 
-und die Dienststellen gemäss § 22 Absatz 1 des Gesetzes über die Organisation von Regierung und
-Verwaltung (Organisationsgesetz) vom 13. März 1995 3 .
+###### § 6 Subsidiarität der Direkterhebung
 
-7 Erhebungsstellen im Sinn dieses Gesetzes sind die in der Anordnung für die Datenbeschaffung als
+<sup>1</sup> Soweit der Kanton über die notwendigen Daten verfügt oder diese bei einer anderen diesem Gesetz unterstellten Organisation gemäss § 2 anfallen, verzichtet er auf Erhebungen für die kantonale Statistik.
 
-verantwortlich bezeichneten Organisationen.
+<sup>2</sup> Erweisen sich die verfügbaren Daten gemäss Absatz 1 als ungenügend, wird versucht, durch Regionalisierung der Bundesstatistik zu repräsentativen Ergebnissen für den Kanton zu gelangen.
 
-8 Die Definitionen von Personendaten und besonders schützenswerten Personendaten gemäss dem Gesetz
+<sup>3</sup> Direkterhebungen dürfen nur angeordnet werden, wenn sich der Informationsbedarf aus den vorhandenen Daten nicht genügend oder nur mit unverhältnismässigem Aufwand abdecken lässt.
 
-über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990 4 gelten auch für dieses Gesetz.
+# 2 Organisation der kantonalen Statistik
 
-9 Personenbezogene Daten sind anonymisierte Individualdaten, bei welchen Rückschlüsse auf die natürliche
+###### § 7 Zentrale Statistikstelle
 
-oder juristische Person ohne grossen Aufwand möglich sind.
-§4
+<sup>1</sup> Der Kanton Luzern führt eine zentrale Statistikstelle oder beteiligt sich an einer regionalen Statistikstelle.
 
-Aufgaben der kantonalen Statistik
+<sup>2</sup> Der Regierungsrat kann einem Konkordat über die Führung einer regionalen Statistikstelle beitreten oder eine öffentlich-rechtliche Trägerschaft errichten, welche die Aufgaben der zentralen Statistikstelle übernimmt.
 
-1 Die kantonale Statistik liefert den kantonalen und kommunalen Behörden und der Öffentlichkeit wichtige,
+<sup>3</sup> Die zentrale Statistikstelle erfüllt und koordiniert in fachlich unabhängiger Weise die Aufgaben der kantonalen Statistik gemäss § 4.
 
-repräsentative und kohärente statistische Informationen über Bevölkerung, Wirtschaft, Gesellschaft, Raum
-und Umwelt.
+<sup>4</sup> Die zentrale Statistikstelle führt in der Regel die Erhebungen durch und erarbeitet Gesamtdarstellungen.
 
-2 Sie erhebt, bearbeitet, speichert, analysiert und verbreitet statistische Daten unter Beachtung der in den §§ 5
+###### § 8 Koordination
 
-und 6 genannten Grundsätze.
+<sup>1</sup> Die zentrale Statistikstelle koordiniert die kantonale Statistik und erstellt im Interesse der kantonalen, regionalen, nationalen und internationalen Vergleichbarkeit einheitliche Grundlagen.
 
-3 Im Rahmen seiner statistischen Tätigkeit trägt der Kanton zur Entwicklung des schweizerischen
+<sup>2</sup> Die zentrale Statistikstelle ist bei statistischen Projekten, Studien und Publikationen zu konsultieren. Sie kann Weisungen erteilen.
 
-statistischen Informationssystems bei, indem er mit dem Bund, mit anderen Kantonen, mit den Gemeinden,
-mit regionalen Stellen, mit der Wissenschaft, der Privatwirtschaft, den Sozialpartnern und internationalen
-Organisationen zusammenarbeitet.
+<sup>3</sup> Die zentrale Statistikstelle koordiniert ihr Vorgehen mit anderen kantonalen Fachstellen. Kann keine Einigung erzielt werden, entscheidet der Regierungsrat endgültig.
 
-4 Die kantonalen statistischen Informationen dienen dazu:
+<sup>4</sup> Beim Auf- und Ausbau von Informationssystemen sowie bei Revisionen von Nomenklaturen, Merkmalen, Merkmalsausprägungen und Identifikatoren ist im Interesse der Vereinfachung zukünftiger statistischer Erhebungen und Auswertungen die zentrale Statistikstelle anzuhören. Zur Durchsetzung einheitlicher Nomenklaturen kann die zentrale Statistikstelle Richtlinien erlassen.
 
-a.
+###### § 9 Zusammenarbeit
 
-kantonale Aufgaben vorzubereiten, zu realisieren und zu überprüfen,
+<sup>1</sup> Die kantonalen Verwaltungsorgane, die Gemeinden sowie die übrigen nach § 2 diesem Gesetz unterstellten Organisationen liefern der zentralen Statistikstelle die Ergebnisse und Grundlagen ihrer allfälligen eigenen Statistiktätigkeit ab, welche diese zur Erfüllung ihrer Aufgaben benötigt. Sie geben an, nach welcher Methode die Erhebung durchgeführt wurde und wie die Daten behandelt wurden.
 
-b. die Informationsbedürfnisse der Gemeinwesen, der Wissenschaft, der Privatwirtschaft, der Sozialpartner,
-anderer Interessengruppen, der Medien und der Öffentlichkeit angemessen abzudecken,
-c.
-§5
+<sup>2</sup> Die zentrale Statistikstelle berät die kantonalen Verwaltungsorgane und die Gemeinden.
 
-die Realisierung von Forschungsprojekten von allgemeinem Interesse zu unterstützen.
-Allgemeine Grundsätze
+<sup>3</sup> Sie stellt den kantonalen Verwaltungsorganen und den Gemeinden die vorhandenen Auswertungen nach Bedarf im Rahmen von § 21 zur Verfügung.
 
-1 Die statistischen Tätigkeiten werden nach wissenschaftlichen Grundsätzen und Methoden durchgeführt.
+###### § 10 Register
 
-Dadurch werden die Qualität und die Sachlichkeit der statistischen Informationen sichergestellt.
+<sup>1</sup> Die zentrale Statistikstelle kann auf regierungsrätliche Anordnung hin zu statistischen Zwecken Register aufbauen oder sich an deren Aufbau beteiligen.
 
-2 Statistische Informationen sind unter Wahrung des Statistikgeheimnisses gemäss § 22 sowie des
+<sup>2</sup> Beruht das Register nicht auf einer anderen rechtlichen Grundlage, bestimmt der Regierungsrat in einer Verordnung den Zweck, den Inhalt, die Zugriffsrechte und die Verantwortlichkeit für die Registerführung.
 
-Datenschutzes öffentlich.
+<sup>3</sup> Informationen, die sich aus der Führung des Registers ergeben, dürfen nur dann für Verfügungen und Massnahmen zum Nachteil der betroffenen Personen verwendet werden, wenn ein formelles Gesetz dies zulässt.
 
-3 Die veröffentlichten statistischen Informationen werden mit Angaben über den Geltungsbereich, die
+###### § 11 Mehrjahresprogramm
 
-Quellen, die Erhebungs- und die Auswertungsmethoden dokumentiert.
-§6
+<sup>1</sup> Die zentrale Statistikstelle erarbeitet in Zusammenarbeit mit den anderen kantonalen Verwaltungsorganen und nach Anhören der interessierten Kreise sowie in Koordination mit der Bundesstatistik für jede Legislaturperiode ein Mehrjahresprogramm. Dieses ist durch den Regierungsrat zu beschliessen.
 
-Subsidiarität der Direkterhebung
+<sup>2</sup> Das Mehrjahresprogramm gibt Auskunft über
 
-1 Soweit der Kanton über die notwendigen Daten verfügt oder diese bei einer anderen diesem Gesetz
+- a. die wichtigsten statistischen Tätigkeiten des Kantons, einschliesslich kantonaler Ergänzungen der Bundesstatistik,
+- b. den finanziellen Aufwand des Kantons,
+- c. die Auswirkungen für Mitwirkende und Befragte,
+- d. die Zusammenarbeit mit dem Bund und anderen Kantonen.
 
-unterstellten Organisation gemäss § 2 anfallen, verzichtet er auf Erhebungen für die kantonale Statistik.
+###### § 12 Qualitätssicherung
 
-2 Erweisen sich die verfügbaren Daten gemäss Absatz 1 als ungenügend, wird versucht, durch
+<sup>1</sup> Die statistischen Tätigkeiten der zentralen Statistikstelle werden periodisch, mindestens alle vier Jahre, durch eine Fachstelle überprüft.
 
-Regionalisierung der Bundesstatistik zu repräsentativen Ergebnissen für den Kanton zu gelangen.
+<sup>2</sup> Der Regierungsrat ordnet die periodische Überprüfung an.
 
-3 Direkterhebungen dürfen nur angeordnet werden, wenn sich der Informationsbedarf aus den vorhandenen
+<sup>3</sup> Die Fachstelle prüft die Einhaltung dieses Gesetzes und erstattet dem Regierungsrat schriftlich Bericht.
 
-Daten nicht genügend oder nur mit unverhältnismässigem Aufwand abdecken lässt.
+<sup>4</sup> Der Regierungsrat ordnet aufgrund des Berichts die erforderlichen Massnahmen an.
 
-II. Organisation der kantonalen Statistik
-§7
+# 3 Erhebungen und Mitwirkung
 
-Zentrale Statistikstelle
+###### § 13 Zuständigkeit zur Anordnung von Erhebungen
 
-1 Der Kanton Luzern führt eine zentrale Statistikstelle oder beteiligt sich an einer regionalen Statistikstelle.
+<sup>1</sup> Der Regierungsrat ordnet die erforderlichen Erhebungen an und regelt die Einzelheiten.
 
-2 Der Regierungsrat kann einem Konkordat über die Führung einer regionalen Statistikstelle beitreten oder
+<sup>2</sup> Er kann die Anordnungsbefugnis an ein anderes kantonales Verwaltungsorgan oder an öffentlich-rechtliche Körperschaften oder Anstalten delegieren
 
-eine öffentlich-rechtliche Trägerschaft errichten, welche die Aufgaben der zentralen Statistikstelle
-übernimmt.
+- a. für Erhebungen, bei denen weder Personendaten noch personenbezogene Daten erhoben werden,
+- b. für Erhebungen, bei denen keine besonders schützenswerten Personendaten erhoben werden, bei denen keine Auskunftspflicht besteht und die nur bei einem kleinen Kreis von Befragten durchgeführt werden.
 
-3 Die zentrale Statistikstelle erfüllt und koordiniert in fachlich unabhängiger Weise die Aufgaben der
+<sup>3</sup> Die dem Gesetz unterstellten Forschungsstätten und Institutionen der Forschungsförderung können einmalige oder zeitlich befristete Erhebungen ohne Auskunftspflicht anordnen.
 
-kantonalen Statistik gemäss § 4.
+###### § 14 Anordnung von Direkterhebungen
 
-4 Die zentrale Statistikstelle führt in der Regel die Erhebungen durch und erarbeitet Gesamtdarstellungen.
+<sup>1</sup> Bei Direkterhebungen sind den Befragten Gegenstand und Zweck der Befragung und die für die Erhebung verantwortlichen Erhebungsstellen mitzuteilen. Auf die Auskunftspflicht und die Folgen der Auskunftsverweigerung ist besonders hinzuweisen.
 
-§8
+<sup>2</sup> Der Beschluss des Regierungsrates über die Anordnung einer Direkterhebung enthält neben den Angaben gemäss Absatz 1 die betroffenen natürlichen und juristischen Personen. Er ist zu veröffentlichen.
 
-Koordination
+###### § 15 Pflichten der Befragten
 
-1 Die zentrale Statistikstelle koordiniert die kantonale Statistik und erstellt im Interesse der kantonalen,
+<sup>1</sup> Kantonale Verwaltungsorgane und andere kantonale Institutionen des öffentlichen Rechts sind im Rahmen einer angeordneten Erhebung zur Auskunft verpflichtet. Vorbehalten bleiben besondere spezialgesetzliche Geheimhaltungspflichten.
 
-regionalen, nationalen und internationalen Vergleichbarkeit einheitliche Grundlagen.
+<sup>2</sup> Wenn es die Vollständigkeit, die Repräsentativität, die Vergleichbarkeit oder die Aktualität einer Statistik erfordern, kann der Regierungsrat bei der Anordnung einer Erhebung natürliche und juristische Personen des privaten und des öffentlichen Rechts und deren Vertreterinnen und Vertreter zur Auskunft verpflichten.
 
-2 Die zentrale Statistikstelle ist bei statistischen Projekten, Studien und Publikationen zu konsultieren. Sie
+<sup>3</sup> Die zur Auskunft Verpflichteten müssen die Auskünfte vollständig, wahrheitsgetreu, fristgemäss, in der vorgeschriebenen Form und in der Regel unentgeltlich erteilen.
 
-kann Weisungen erteilen.
+<sup>4</sup> Wer für eine Erhebung freiwillig Auskunft gibt, muss diese wahrheitsgetreu und nach bestem Wissen geben. Für freiwillige Auskünfte, die für die Befragten mit aussergewöhnlichem Aufwand verbunden sind, kann der Regierungsrat eine Entschädigung vorsehen.
 
-3 Die zentrale Statistikstelle koordiniert ihr Vorgehen mit anderen kantonalen Fachstellen. Kann keine
+###### § 16 Mitwirkung der Gemeinden und weiterer Stellen
 
-Einigung erzielt werden, entscheidet der Regierungsrat endgültig.
+<sup>1</sup> Der Regierungsrat legt bei der Anordnung einer Erhebung fest, in welchem Ausmass die Gemeinden und andere dem Gesetz unterstellte Stellen bei der Durchführung mitwirken müssen.
 
-4 Beim Auf- und Ausbau von Informationssystemen sowie bei Revisionen von Nomenklaturen, Merkmalen,
+<sup>2</sup> Er kann dabei die Übernahme von Daten aus Datensammlungen anordnen, sofern die Rechtsgrundlage der Datensammlungen die Verwendung für statistische Zwecke nicht ausdrücklich ausschliesst. Unterliegen diese Daten einer gesetzlich verankerten Geheimhaltungspflicht, dürfen sie nicht weitergegeben werden.
 
-Merkmalsausprägungen und Identifikatoren ist im Interesse der Vereinfachung zukünftiger statistischer
-Erhebungen und Auswertungen die zentrale Statistikstelle anzuhören. Zur Durchsetzung einheitlicher
-Nomenklaturen kann die zentrale Statistikstelle Richtlinien erlassen.
-§9
+<sup>3</sup> Für besondere Aufwendungen oder freiwillig erbrachte zusätzliche Leistungen kann der Regierungsrat eine Entschädigung vorsehen.
 
-Zusammenarbeit
+###### § 17 Zusammenarbeit mit der Forschung
 
-1 Die kantonalen Verwaltungsorgane, die Gemeinden sowie die übrigen nach § 2 diesem Gesetz unterstellten
+<sup>1</sup> Forschungsstellen und andere geeignete Organisationen können mit ihrer Zustimmung zur Mitwirkung an Erhebungen oder anderen statistischen Arbeiten herangezogen werden, sofern der Datenschutz gewährleistet ist.
 
-Organisationen liefern der zentralen Statistikstelle die Ergebnisse und Grundlagen ihrer allfälligen eigenen
-Statistiktätigkeit ab, welche diese zur Erfüllung ihrer Aufgaben benötigt. Sie geben an, nach welcher
-Methode die Erhebung durchgeführt wurde und wie die Daten behandelt wurden.
+# 4 Veröffentlichungen, Dienstleistungen und Gebühren
 
-2 Die zentrale Statistikstelle berät die kantonalen Verwaltungsorgane und die Gemeinden.
+###### § 18 Veröffentlichungen
 
-3 Sie stellt den kantonalen Verwaltungsorganen und den Gemeinden die vorhandenen Auswertungen nach
+<sup>1</sup> Die zentrale Statistikstelle veröffentlicht die wichtigsten statistischen Ergebnisse, Grundlagen und Analysen in benutzergerechter Form.
 
-Bedarf im Rahmen von § 21 zur Verfügung.
-§ 10
+<sup>2</sup> Nicht veröffentlichte statistische Ergebnisse macht die zentrale Statistikstelle auf geeignete Weise zugänglich, soweit keine überwiegenden öffentlichen Interessen entgegenstehen.
 
-Register
+<sup>3</sup> Die zentrale Statistikstelle ist für die zur Veröffentlichung erforderliche Infrastruktur verantwortlich. Die kantonalen Verwaltungsorgane sind verpflichtet, diese zu nutzen. Die Infrastruktur steht den Gemeinden im Rahmen der Aufgaben der öffentlichen Statistik zur Verbreitung ihrer Ergebnisse zur Verfügung.
 
-1 Die zentrale Statistikstelle kann auf regierungsrätliche Anordnung hin zu statistischen Zwecken Register
+<sup>4</sup> Unter Vorbehalt einer gesetzlich vorgeschriebenen Veröffentlichung oder der schriftlichen Einwilligung der betroffenen Personen dürfen die Ergebnisse keine Rückschlüsse auf die Verhältnisse einzelner natürlicher oder juristischer Personen erlauben.
 
-aufbauen oder sich an deren Aufbau beteiligen.
+###### § 19 Dienstleistungen
 
-2 Beruht das Register nicht auf einer anderen rechtlichen Grundlage, bestimmt der Regierungsrat in einer
+<sup>1</sup> Die zentrale Statistikstelle kann Auswertungen und Analysen der kantonalen Statistik für kantonale Verwaltungsorgane und im Rahmen ihrer personellen und finanziellen Möglichkeiten für Dritte erstellen.
 
-Verordnung den Zweck, den Inhalt, die Zugriffsrechte und die Verantwortlichkeit für die Registerführung.
+<sup>2</sup> Sie kann befristete Forschungs-, Analyse- und Beratungsaufgaben ausführen, wenn der Auftraggeber die Kosten vollumfänglich übernimmt.
 
-3 Informationen, die sich aus der Führung des Registers ergeben, dürfen nur dann für Verfügungen und
+###### § 20 Datenverwendung durch Dritte
 
-Massnahmen zum Nachteil der betroffenen Personen verwendet werden, wenn ein formelles Gesetz dies
-zulässt.
-§ 11
+<sup>1</sup> Die veröffentlichten, zugänglich gemachten oder aus Daten der kantonalen Statistik erarbeiteten statistischen Ergebnisse können unter Angabe der Quelle ohne urheberrechtliche Bewilligung verwendet und wiedergegeben werden.
 
-Mehrjahresprogramm
+<sup>2</sup> Der Regierungsrat kann die Verwendung von Daten für kommerzielle Zwecke einschränken.
 
-1 Die zentrale Statistikstelle erarbeitet in Zusammenarbeit mit den anderen kantonalen Verwaltungsorganen
+###### § 21 Gebühren
 
-und nach Anhören der interessierten Kreise sowie in Koordination mit der Bundesstatistik für jede
-Legislaturperiode ein Mehrjahresprogramm. Dieses ist durch den Regierungsrat zu beschliessen.
+<sup>1</sup> Der Regierungsrat regelt die Gebühren für die Veröffentlichungen und Dienstleistungen.
 
-2 Das Mehrjahresprogramm gibt Auskunft über
+<sup>2</sup> Dienstleistungen sind zu Vollkosten abzurechnen. Der Regierungsrat kann in begründeten Fällen Ausnahmen vorsehen.
 
-a. die wichtigsten statistischen Tätigkeiten des Kantons, einschliesslich kantonaler Ergänzungen der
-Bundesstatistik,
-b. den finanziellen Aufwand des Kantons,
-c.
+<sup>3</sup> Die Gemeinden erhalten die statistischen Hauptergebnisse unentgeltlich. Für die übrigen Veröffentlichungen und Dienstleistungen werden ihnen vergünstigte Tarife gewährt. Besondere statistische Dienstleistungen sind zu Vollkosten zu vergüten. Der Regierungsrat regelt das Nähere.
 
-die Auswirkungen für Mitwirkende und Befragte,
+# 5 Datenschutz und Datensicherheit
 
-d. die Zusammenarbeit mit dem Bund und anderen Kantonen.
-§ 12
+###### § 22 Statistikgeheimnis
 
-Qualitätssicherung
+<sup>1</sup> Zu statistischen Zwecken erhobene oder weitergegebene Daten dürfen zu keinem anderen Zweck verwendet werden.
 
-1 Die statistischen Tätigkeiten der zentralen Statistikstelle werden periodisch, mindestens alle vier Jahre,
+<sup>2</sup> Eine Verwendung zu nicht statistischen Zwecken ist zulässig, wenn eine ausdrückliche gesetzliche Grundlage oder die schriftliche Einwilligung der betroffenen Personen vorliegt.
 
-durch eine Fachstelle überprüft.
+<sup>3</sup> Personendaten im Sinn des Datenschutzgesetzes dürfen unter Vorbehalt von § 10 Absatz 2 und § 23 Absatz 4 niemandem zugänglich gemacht werden.
 
-2 Der Regierungsrat ordnet die periodische Überprüfung an.
+###### § 23 Erhebung, Bearbeitung und Weitergabe von Daten
 
-3 Die Fachstelle prüft die Einhaltung dieses Gesetzes und erstattet dem Regierungsrat schriftlich Bericht.
+<sup>1</sup> Alle gemäss § 2 dieses Gesetzes mit statistischen Aufgaben betrauten Personen sind an das Datenschutzrecht gebunden.
 
-4 Der Regierungsrat ordnet aufgrund des Berichts die erforderlichen Massnahmen an.
+<sup>2</sup> Wer eine eidgenössische statistische Erhebung durchführt oder an deren Durchführung mitwirkt, ist an das Bundesrecht gebunden.
 
-III. Erhebungen und Mitwirkung
-§ 13
+<sup>3</sup> Erhebungsmaterial, das neben den erfragten Angaben Namen oder persönliche Identifikationsnummern der Betroffenen enthält, darf nur von den zuständigen Erhebungsstellen bearbeitet werden.
 
-Zuständigkeit zur Anordnung von Erhebungen
+<sup>4</sup> Zur Erfüllung ihrer statistischen Aufgaben kann die zentrale Statistikstelle Daten miteinander verknüpfen, sofern diese anonymisiert werden. Werden besonders schützenswerte Daten verknüpft oder ergeben sich aus der Verknüpfung Persönlichkeitsprofile, sind die verknüpften Daten nach Abschluss der statistischen Auswertungsarbeiten zu löschen. \*
 
-1 Der Regierungsrat ordnet die erforderlichen Erhebungen an und regelt die Einzelheiten.
+<sup>5</sup> Anonymisierte personenbezogene Daten dürfen öffentlichen Statistikstellen und Forschungsstellen zu ausschliesslich statistischen Zwecken weitergegeben werden. Diese Stellen haben schriftlich zu bestätigen, dass sie sich an die kantonalen Bestimmungen des Datenschutzes und an das Statistikgeheimnis halten.
 
-2 Er kann die Anordnungsbefugnis an ein anderes kantonales Verwaltungsorgan oder an öffentlich-rechtliche
+###### § 24 Datensicherheit und Datenaufbewahrung
 
-Körperschaften oder Anstalten delegieren
-a.
+<sup>1</sup> Zu statistischen Zwecken gesammelte Personendaten sind gegen jede missbräuchliche Bearbeitung durch geeignete technische und organisatorische Massnahmen zu schützen.
 
-für Erhebungen, bei denen weder Personendaten noch personenbezogene Daten erhoben werden,
+<sup>2</sup> Personendaten sind so aufzubewahren, dass sie durch nicht befugte Personen weder eingesehen noch verändert, noch vernichtet werden können.
 
-b. für Erhebungen, bei denen keine besonders schützenswerten Personendaten erhoben werden, bei denen
-keine Auskunftspflicht besteht und die nur bei einem kleinen Kreis von Befragten durchgeführt werden.
+<sup>3</sup> Zum Zweck der Datenerhebung oder der Koordination von Erhebungen angelegte Namens- und Adresslisten sowie Erhebungsmaterial mit persönlichen Identifikationsnummern dürfen nicht aufbewahrt werden. Sie sind zu vernichten, sobald sie für die statistischen Tätigkeiten oder für die Registerführung nicht mehr benötigt werden.
 
-3 Die dem Gesetz unterstellten Forschungsstätten und Institutionen der Forschungsförderung können
+<sup>4</sup> Die zentrale Statistikstelle stellt sicher, dass elektronisch archivierte statistische Daten auf Dauer verfügbar bleiben.
 
-einmalige oder zeitlich befristete Erhebungen ohne Auskunftspflicht anordnen.
-§ 14
+# 6 Strafbestimmungen
 
-Anordnung von Direkterhebungen
+###### § 25 Verletzung der Auskunftspflicht
 
-1 Bei Direkterhebungen sind den Befragten Gegenstand und Zweck der Befragung und die für die Erhebung
+<sup>1</sup> Wer bei einer aufgrund dieses Gesetzes angeordneten Erhebung vorsätzlich falsche Angaben macht oder trotz mündlicher und schriftlicher Mahnung unter Hinweis auf die Straffolgen der Auskunftspflicht vorsätzlich nicht oder nicht richtig nachkommt, wird mit Busse bis zu 5000 Franken bestraft.
 
-verantwortlichen Erhebungsstellen mitzuteilen. Auf die Auskunftspflicht und die Folgen der
-Auskunftsverweigerung ist besonders hinzuweisen.
+###### § 26 \* Verletzung des Statistikgeheimnisses
 
-2 Der Beschluss des Regierungsrates über die Anordnung einer Direkterhebung enthält neben den Angaben
+<sup>1</sup> Wer vorsätzlich oder fahrlässig die Bestimmungen von § 22 dieses Gesetzes verletzt, indem er geheim zu haltende Daten Dritten zugänglich macht, weitergibt oder zu andern als statistischen Zwecken verwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 
-gemäss Absatz 1 die betroffenen natürlichen und juristischen Personen. Er ist zu veröffentlichen.
-§ 15
+# 7 Schlussbestimmungen
 
-Pflichten der Befragten
+###### § 27 Aufhebung bisherigen Rechts
 
-1 Kantonale Verwaltungsorgane und andere kantonale Institutionen des öffentlichen Rechts sind im Rahmen
+<sup>1</sup> Das Gesetz über die Bevölkerungsstatistik vom 23. Juni 1986[^5] wird aufgehoben.
 
-einer angeordneten Erhebung zur Auskunft verpflichtet. Vorbehalten bleiben besondere spezialgesetzliche
-Geheimhaltungspflichten.
+<sup>2</sup> Die Bestimmungen des Gesetzes über die Bevölkerungsstatistik[^6] gelten als Verordnungsrecht weiter. Der Regierungsrat ist ermächtigt, sie zu ändern oder aufzuheben.
 
-2 Wenn es die Vollständigkeit, die Repräsentativität, die Vergleichbarkeit oder die Aktualität einer Statistik
+###### § 28 Inkrafttreten
 
-erfordern, kann der Regierungsrat bei der Anordnung einer Erhebung natürliche und juristische Personen des
-privaten und des öffentlichen Rechts und deren Vertreterinnen und Vertreter zur Auskunft verpflichten.
+<sup>1</sup> Das Gesetz tritt am 1. Juli 2006 in Kraft. Es unterliegt dem fakultativen Referendum[^7].
 
-3 Die zur Auskunft Verpflichteten müssen die Auskünfte vollständig, wahrheitsgetreu, fristgemäss, in der
+K 2006 343 | G 2006 66
 
-vorgeschriebenen Form und in der Regel unentgeltlich erteilen.
+# Änderungstabelle - nach Paragraf
 
-4 Wer für eine Erhebung freiwillig Auskunft gibt, muss diese wahrheitsgetreu und nach bestem Wissen
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 13.02.2006 | 01.07.2006 | Erstfassung | K 2006 343 \| G 2006 66 |
+| § 23 Abs. 4 | 25.05.2009 | 01.08.2009 | eingefügt | G 2009 253 |
+| § 26 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
 
-geben. Für freiwillige Auskünfte, die für die Befragten mit aussergewöhnlichem Aufwand verbunden sind,
-kann der Regierungsrat eine Entschädigung vorsehen.
-§ 16
+# Änderungstabelle - nach Beschlussdatum
 
-Mitwirkung der Gemeinden und weiterer Stellen
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 13.02.2006 | 01.07.2006 | Erlass | Erstfassung | K 2006 343 \| G 2006 66 |
+| 11.09.2006 | 01.01.2007 | § 26 | geändert | G 2006 277 |
+| 25.05.2009 | 01.08.2009 | § 23 Abs. 4 | eingefügt | G 2009 253 |
 
-1 Der Regierungsrat legt bei der Anordnung einer Erhebung fest, in welchem Ausmass die Gemeinden und
-
-andere dem Gesetz unterstellte Stellen bei der Durchführung mitwirken müssen.
-
-2 Er kann dabei die Übernahme von Daten aus Datensammlungen anordnen, sofern die Rechtsgrundlage der
-
-Datensammlungen die Verwendung für statistische Zwecke nicht ausdrücklich ausschliesst. Unterliegen
-diese Daten einer gesetzlich verankerten Geheimhaltungspflicht, dürfen sie nicht weitergegeben werden.
-
-3 Für besondere Aufwendungen oder freiwillig erbrachte zusätzliche Leistungen kann der Regierungsrat eine
-
-Entschädigung vorsehen.
-§ 17
-
-Zusammenarbeit mit der Forschung
-
-Forschungsstellen und andere geeignete Organisationen können mit ihrer Zustimmung zur Mitwirkung an
-Erhebungen oder anderen statistischen Arbeiten herangezogen werden, sofern der Datenschutz gewährleistet
-ist.
-
-IV. Veröffentlichungen, Dienstleistungen
-und Gebühren
-§ 18
-
-Veröffentlichungen
-
-1 Die zentrale Statistikstelle veröffentlicht die wichtigsten statistischen Ergebnisse, Grundlagen und
-
-Analysen in benutzergerechter Form.
-
-2 Nicht veröffentlichte statistische Ergebnisse macht die zentrale Statistikstelle auf geeignete Weise
-
-zugänglich, soweit keine überwiegenden öffentlichen Interessen entgegenstehen.
-
-3 Die zentrale Statistikstelle ist für die zur Veröffentlichung erforderliche Infrastruktur verantwortlich. Die
-
-kantonalen Verwaltungsorgane sind verpflichtet, diese zu nutzen. Die Infrastruktur steht den Gemeinden im
-Rahmen der Aufgaben der öffentlichen Statistik zur Verbreitung ihrer Ergebnisse zur Verfügung.
-
-4 Unter Vorbehalt einer gesetzlich vorgeschriebenen Veröffentlichung oder der schriftlichen Einwilligung
-
-der betroffenen Personen dürfen die Ergebnisse keine Rückschlüsse auf die Verhältnisse einzelner
-natürlicher oder juristischer Personen erlauben.
-§ 19
-
-Dienstleistungen
-
-1 Die zentrale Statistikstelle kann Auswertungen und Analysen der kantonalen Statistik für kantonale
-
-Verwaltungsorgane und im Rahmen ihrer personellen und finanziellen Möglichkeiten für Dritte erstellen.
-
-2 Sie kann befristete Forschungs-, Analyse- und Beratungsaufgaben ausführen, wenn der Auftraggeber die
-
-Kosten vollumfänglich übernimmt.
-§ 20
-
-Datenverwendung durch Dritte
-
-1 Die veröffentlichten, zugänglich gemachten oder aus Daten der kantonalen Statistik erarbeiteten
-
-statistischen Ergebnisse können unter Angabe der Quelle ohne urheberrechtliche Bewilligung verwendet und
-wiedergegeben werden.
-
-2 Der Regierungsrat kann die Verwendung von Daten für kommerzielle Zwecke einschränken.
-
-§ 21
-
-Gebühren
-
-1 Der Regierungsrat regelt die Gebühren für die Veröffentlichungen und Dienstleistungen.
-
-2 Dienstleistungen sind zu Vollkosten abzurechnen. Der Regierungsrat kann in begründeten Fällen
-
-Ausnahmen vorsehen.
-
-3 Die Gemeinden erhalten die statistischen Hauptergebnisse unentgeltlich. Für die übrigen
-
-Veröffentlichungen und Dienstleistungen werden ihnen vergünstigte Tarife gewährt. Besondere statistische
-Dienstleistungen sind zu Vollkosten zu vergüten. Der Regierungsrat regelt das Nähere.
-
-V. Datenschutz und Datensicherheit
-§ 22
-
-Statistikgeheimnis
-
-1 Zu statistischen Zwecken erhobene oder weitergegebene Daten dürfen zu keinem anderen Zweck
-
-verwendet werden.
-
-2 Eine Verwendung zu nicht statistischen Zwecken ist zulässig, wenn eine ausdrückliche gesetzliche
-
-Grundlage oder die schriftliche Einwilligung der betroffenen Personen vorliegt.
-
-3 Personendaten im Sinn des Datenschutzgesetzes dürfen unter Vorbehalt von § 10 Absatz 2 und § 23 Absatz
-
-4 niemandem zugänglich gemacht werden.
-§ 23
-
-Erhebung, Bearbeitung und Weitergabe von Daten
-
-1 Alle gemäss § 2 dieses Gesetzes mit statistischen Aufgaben betrauten Personen sind an das
-
-Datenschutzrecht gebunden.
-
-2 Wer eine eidgenössische statistische Erhebung durchführt oder an deren Durchführung mitwirkt, ist an das
-
-Bundesrecht gebunden.
-
-3 Erhebungsmaterial, das neben den erfragten Angaben Namen oder persönliche Identifikationsnummern der
-
-Betroffenen enthält, darf nur von den zuständigen Erhebungsstellen bearbeitet werden.
-
-4 Anonymisierte personenbezogene Daten dürfen öffentlichen Statistikstellen und Forschungsstellen zu
-
-ausschliesslich statistischen Zwecken weitergegeben werden. Diese Stellen haben schriftlich zu bestätigen,
-dass sie sich an die kantonalen Bestimmungen des Datenschutzes und an das Statistikgeheimnis halten.
-§ 24
-
-Datensicherheit und Datenaufbewahrung
-
-1 Zu statistischen Zwecken gesammelte Personendaten sind gegen jede missbräuchliche Bearbeitung durch
-
-geeignete technische und organisatorische Massnahmen zu schützen.
-
-2 Personendaten sind so aufzubewahren, dass sie durch nicht befugte Personen weder eingesehen noch
-
-verändert, noch vernichtet werden können.
-
-3 Zum Zweck der Datenerhebung oder der Koordination von Erhebungen angelegte Namens- und
-
-Adresslisten sowie Erhebungsmaterial mit persönlichen Identifikationsnummern dürfen nicht aufbewahrt
-werden. Sie sind zu vernichten, sobald sie für die statistischen Tätigkeiten oder für die Registerführung nicht
-mehr benötigt werden.
-
-4 Die zentrale Statistikstelle stellt sicher, dass elektronisch archivierte statistische Daten auf Dauer verfügbar
-
-bleiben.
-
-VI. Strafbestimmungen
-§ 25
-
-Verletzung der Auskunftspflicht
-
-Wer bei einer aufgrund dieses Gesetzes angeordneten Erhebung vorsätzlich falsche Angaben macht oder
-trotz mündlicher und schriftlicher Mahnung unter Hinweis auf die Straffolgen der Auskunftspflicht
-vorsätzlich nicht oder nicht richtig nachkommt, wird mit Busse bis zu 5000 Franken bestraft.
-§ 26 4a Verletzung des Statistikgeheimnisses
-Wer vorsätzlich oder fahrlässig die Bestimmungen von § 22 dieses Gesetzes verletzt, indem er geheim zu
-haltende Daten Dritten zugänglich macht, weitergibt oder zu andern als statistischen Zwecken verwendet,
-wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
-
-VII. Schlussbestimmungen
-§ 27
-
-Aufhebung bisherigen Rechts
-
-1 Das Gesetz über die Bevölkerungsstatistik vom 23. Juni 1986 5 wird aufgehoben.
-
-2 Die Bestimmungen des Gesetzes über die Bevölkerungsstatistik 5 gelten als Verordnungsrecht weiter. Der
-
-Regierungsrat ist ermächtigt, sie zu ändern oder aufzuheben.
-§ 28
-
-Inkrafttreten
-
-Das Gesetz tritt am 1. Juli 2006 in Kraft. Es unterliegt dem fakultativen Referendum 6 .
-
-Luzern, 13. Februar 2006
-
-Im Namen des Grossen Rates
-Der Präsident: Guido Müller
-Der Staatsschreiber: Viktor Baumeler
-
-* K 2006 343 und G 2006 66
-1 GR 2006 65
-2 SRL Nr. 29
-3 SRL Nr. 20
-4 SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-4a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G
-2006 277).
-5 SRL Nr. 7a
-6 Die Referendumsfrist lief am 19. April 2006 unbenützt ab (K 2006 915).
-
-Tabelle der Änderungen des Statistikgesetzes vom 13. Februar 2006 (G 2006 66)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-1.
-
-Strafprozess11. 9. 06
-ordnung, Änderung
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-K 2006 2147
-
-G 2006 277
-
-§ 26
-
-geändert
-
-1
+[^1]: GR 2006 65
+[^2]: SRL Nr. 29
+[^3]: SRL Nr. 20
+[^4]: SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^5]: SRL Nr. 7a
+[^6]: SRL Nr. 7a
+[^7]: Die Referendumsfrist lief am 19. April 2006 unbenützt ab (K 2006 915).
