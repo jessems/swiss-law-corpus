@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "414.110.18"
-title: "Règlement concernant la filière d'assistant-e en administration"
+title: "Règlement concernant la filière d'assistante et assistant en gestion"
 lang: "fr"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/63598/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/63600/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12136"
 format: "pdf"
 ---
@@ -15,14 +15,17 @@ novembre
 2007
 
 Règlement
-concernant la filière d'assistant-e en administration
+concernant la filière d'assistante et assistant en gestion1)
+
+Etat en
+août 2009
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
-vu la loi sur l'enseignement secondaire supérieur, du 19 décembre 19841);
-vu le règlement général des lycées cantonaux, du 13 mai 19972);
+vu la loi sur l'enseignement secondaire supérieur, du 19 décembre 19842);
+vu le règlement général des lycées cantonaux, du 13 mai 19973);
 vu le règlement interne du Lycée Jean-Piaget, à Neuchâtel, du 17 février
-19993);
+19994);
 vu le règlement général de l'Ecole du secteur tertiaire du Centre interrégional
 de formation des Montagnes neuchâteloises (CIFOM-ESTER), à La Chaux-deFonds, du 29 mars 2000;
 vu le préavis de la commission du Lycée Jean-Piaget, du 27 septembre 2007;
@@ -35,42 +38,48 @@ Objet
 
 Article premier Le présent règlement définit les conditions d'admission, le
 système de notation, les conditions de promotion et d'obtention du certificat
-cantonal d'assistant-e en administration de l'Ecole supérieure de commerce du
-Lycée Jean-Piaget et de l'Ecole du secteur tertiaire (CIFOM-ESTER).
+cantonal d'assistante et assistant en gestion de l'Ecole supérieure de
+commerce du Lycée Jean-Piaget et de l'Ecole du secteur tertiaire (CIFOMESTER).
 
 Définition
 
-Art. 2 Le cours d'assistant-e en administration est une formation qui doit
-permettre aux porteurs de maturité gymnasiale d'accéder au marché du travail
-en acquérant, par une formation intensive, des connaissances approfondies en
-matière de langues, de bureautique-informatique, de communication, de droit
-et de gestion.
+Art. 25) Le cours d'assistante et assistant en gestion est une formation qui
+doit permettre aux porteurs de maturité gymnasiale d'accéder au marché du
+travail ou à la Haute école de gestion ARC (HEG) en acquérant, par une
+formation intensive d'un semestre et d'un stage en entreprise de six mois, des
+connaissances approfondies en matière de langues, de bureautiqueinformatique, de communication, de droit et de gestion.
 
 CHAPITRE 2
 Admission
 Conditions
 d'admission
 
-Art. 3 1Pour être admis-e en qualité d'élève régulier-ère dans cette formation,
-le-la candidat-e doit avoir obtenu un titre de maturité gymnasiale.
-2
+Art. 36) 1Pour être admis-e en qualité d'élève régulier-ère dans cette
+formation, le-la candidat-e doit avoir obtenu un titre de maturité gymnasiale.
 
-La direction peut admettre, dans la mesure des places disponibles, des élèves
-porteurs du diplôme de commerce ou du certificat de culture générale aux
-conditions suivantes: au cours de la dernière année de scolarité, le-la
-candidat-e a une moyenne générale (examens compris) de 5.0 dans les
-branches français, allemand, anglais, mathématiques ou comptabilité.
-FO 2008 No 28
 1)
-RSN 410.131
+
+Teneur selon A du 10 août 2009 (FO 2009 N° 33)
+o
+FO 2008 N 28
 2)
-RSN 411.11
+RSN 410.131
 3)
+RSN 411.11
+4)
 RSN 411.122
+5)
+Teneur selon A du 10 août 2009 (FO 2009 N° 33)
+6)
+Teneur selon A du 10 août 2009 (FO 2009 N° 33)
 
 1
 
 414.110.18
+2
+
+Abrogé
+
 Auditeur-trice-s
 
 Art. 4 1La direction peut admettre, en qualité d'élèves auditeurs, les étudiants
@@ -84,21 +93,24 @@ CHAPITRE 3
 Organisation des études
 Durée
 
-Art. 5
-
-1
-
-La formation porte sur 9 mois à plein temps.
-
+Art. 57) 1La formation porte sur deux semestres à plein temps, le premier en
+école, le second en entreprise.
 2
 
 Les cours commencent au début de l'année scolaire et se terminent à la fin du
-mois de mai.
+mois de janvier.
+
+3
+
+Le semestre en entreprise ne peut débuter qu'après le semestre en école. Il
+appartient à l'élève de trouver un lieu de stage répondant aux exigences de la
+formation d'assistante et assistant en gestion. Elle-il soumettra son choix à la
+direction de l'école.
+
 Disciplines
 enseignées
 
-Art. 6
-–
+Art. 68)
 –
 –
 –
@@ -110,119 +122,157 @@ Art. 6
 
 Les disciplines enseignées sont les suivantes:
 
-le français;
-l'anglais;
-l'allemand;
-la communication;
-la bureautique-informatique;
-la gestion;
-le droit.
+anglais
+allemand
+communication
+bureautique-informatique
+gestion
+droit.
 
 2
 
 Cette liste de disciplines peut être appelée à évoluer afin de répondre à la
-définition du cours d'assistant-e en administration.
+définition du cours d'assistante et assistant en gestion.
 
 CHAPITRE 4
 Evaluation du travail scolaire
 Notes
 
-Art. 7 1Chaque discipline est appréciée sur la base d'une note annuelle qui
-représente la moyenne établie sur l'ensemble des résultats obtenus par l'élève
-au cours de l'année. Elle est exprimée en points ou demi-point et arrondie à la
-demie ou à l'entier supérieur à partir de 0.25 ou 0.75.
+Art. 79) 1Chaque discipline est appréciée sur la base d'une note semestrielle
+qui représente la moyenne établie sur l'ensemble des résultats obtenus par
+l'élève au cours du premier semestre. Elle est exprimée en points ou demipoint et arrondie à la demie ou à l'entier supérieur à partir de 0.25 ou 0.75.
 2
 
-Une note intermédiaire indicative est attribuée avant Noël.
+Une note intermédiaire indicative est attribuée à fin octobre.
 
 3
 
-Dans les disciplines qui font l'objet d'un examen, la note d'année et la note
-d'examen ont le même poids. La moyenne des deux notes est arrondie à la
-demie ou à l'entier à partir de 0.25 ou 0.75, de telle façon que, sur l'ensemble
-des disciplines d'examen, le total des gains n'excède pas un quart de point.
+Dans les disciplines qui font l'objet d'un examen écrit (bureautiqueinformatique et gestion), la note d'année et la note d'examen ont le même
+poids. La moyenne des deux notes est arrondie à la demie ou à l'entier à partir
+de 0.25 ou 0.75, de telle façon que, sur l'ensemble des disciplines d'examen,
+le total des gains n'excède pas un quart de point.
+
 4
 
-Lorsque, dans une discipline, l'examen comporte un écrit et un oral, la note
-d'examen correspond à la moyenne arithmétique arrondie à la demie ou à
-l'entier supérieur à partir de 0.25 ou 0.75.
+Dans les disciplines ne faisant pas l'objet d'un examen, la note semestrielle
+est définitivement acquise.
+
+7)
+8)
+9)
+
+2
+
+Teneur selon A du 10 août 2009 (FO 2009 N° 33)
+Teneur selon A du 10 août 2009 (FO 2009 N° 33)
+Teneur selon A du 10 août 2009 (FO 2009 N° 33)
+
+414.110.18
 Répétition de
 l'année
 
-Art. 8 Sauf circonstances spéciales, l'élève ne peut répéter le cours
-d'assistant-e en administration.
+Art. 810) Sauf circonstances spéciales, l'élève ne peut répéter le cours
+d'assistante et assistant en gestion.
 
 CHAPITRE 5
 Obligations des élèves
 Fréquentation des
 leçons
 
-2
-
-Art. 9 1La fréquentation des leçons est obligatoire conformément à l'horaire
+Art. 911) 1La fréquentation des leçons est obligatoire conformément à l'horaire
 établi. La ponctualité est une exigence.
-
-414.110.18
 2
 
 En cas d'absences non justifiées, l'étudiant-e encourt les sanctions prévues
 par le présent règlement. La qualité de la fréquentation fait l'objet d'une
 mention dans le certificat.
+
 3
 
-Une trop grande irrégularité sans motif valable peut entraîner des sanctions
-allant jusqu'à l'exclusion.
+La direction peut, en cas de présence trop irrégulière, exiger la production
+d'un certificat médical ou, à défaut, prononcer des sanctions allant jusqu'à
+l'exclusion.
+
 Discipline
 
-Art. 10 Les élèves suivant la filière de formation d'assistant-e en
-administration sont soumis aux dispositions disciplinaires du règlement interne
-et des directives de l'école fréquentée.
+Art. 1012) Les élèves suivant la filière de formation d'assistante et assistant en
+gestion sont soumis aux dispositions disciplinaires du règlement interne et des
+directives de l'école fréquentée.
 
 CHAPITRE 6
-Examens et certificat d'assistant-e en administration
+Examens et travail de stage13)
 Examens
 
-Art. 11 1A la fin du cours, les candidats doivent passer un examen dans les
-branches suivantes:
-Français écrit
-Allemand écrit
-Allemand oral
-Anglais écrit
-Anglais oral
-Gestion
-Communication
-Bureautique-Informatique
-
-2 heures
-2 heures
-15 minutes
-2 heures
-15 minutes
-4 heures
-2 heures
-4 heures
-
+Art. 1114) 1A la fin du premier semestre, les candidats doivent passer un
+examen écrit dans les branches suivantes:
+– Gestion.............................................................. 4 h 00
+– Bureautique-informatique .................................. 4 h 00
 2
 
-Les candidats sont examinés, pour l'examen oral, par un jury composé du
-maître-de la maîtresse enseignant-e et d'un-e expert-e choisi-e en-dehors de
-l'école. Les membres de la direction peuvent fonctionner comme suppléants.
+Une note semestrielle inférieure à 3.0 ne permet pas de se présenter aux
+examens écrits et entraîne l'échec de la formation.
+
+Stage et travail de
+stage
+
+Art. 11a15) 1Le stage en entreprise doit être effectué dans les deux ans qui
+suivent la fin du semestre en école à plein temps.
+2
+
+Lors du stage, l'élève rédige un travail écrit de stage, en lien avec un mandat
+confié par l'entreprise ou défini d'entente avec le mentor désigné. Ce travail est
+restitué en deux exemplaires imprimés originaux, au plus tard:
+a) le 15 juin pour les élèves débutant leur stage dès le 1er février (à la suite du
+premier semestre en école à plein temps);
+b) à la fin du stage en entreprise pour les élèves débutant leur stage à une
+autre date.
+
+3
+
+Le travail de stage est évalué par un jury composé du mentor et d'une experte
+ou d'un expert choisi en dehors de l'école. Les membres de la direction
+peuvent fonctionner comme suppléants.
+
+10)
+
+Teneur selon A du 10 août 2009 (FO 2009 N° 33)
+Teneur selon A du 10 août 2009 (FO 2009 N° 33)
+12)
+Teneur selon A du 10 août 2009 (FO 2009 N° 33)
+13)
+Teneur selon A du 10 août 2009 (FO 2009 N° 33)
+14)
+Teneur selon A du 10 août 2009 (FO 2009 N° 33)
+15)
+Introduit par A du 10 août 2009 (FO 2009 N° 33)
+11)
+
+3
+
+414.110.18
+4
+
+Sauf circonstances particulières, la note obtenue pour le travail de stage est
+communiquée dans les dix jours qui suivent sa remise.
 Exclusion
 
-Art. 12 Les élèves qui se servent de moyens illicites ou se rendent coupables
-d'autres tromperies seront exclus de la session d'examens. L'exclusion de la
-session entraîne l'échec.
+Art. 1216) Les élèves qui se servent de moyens illicites ou se rendent
+coupables d'autres tromperies seront exclus de la session d'examens. Toute
+tricherie sur le travail de stage aura les mêmes conséquences. L'exclusion de
+la session d'examen ou du stage entraîne l'échec.
 
 Obtention du titre
 
-Art. 13 Le certificat d'assistant-e en administration est obtenu si les
+Art. 1317) Le certificat d'assistante et d'assistant en gestion est obtenu si les
 conditions suivantes sont remplies:
-– la moyenne générale (note annuelle + examens) ne doit pas être inférieure
-à 4.0;
-– la moyenne générale combinée de bureautique-informatique (note annuelle
-+ examens) et de gestion ne doit pas être inférieure à 4.0;
-– aucune moyenne (note annuelle + examens) de discipline ne doit être
-inférieure à 3.0.
+– la moyenne générale de toutes les disciplines (note annuelle + examens) ne
+doit pas être inférieure à 4.0;
+– la moyenne générale combinée (note annuelle + examens) de chacune des
+disciplines bureautique-informatique et gestion ne doit pas être inférieure à
+4.0;
+– aucune moyenne générale (note annuelle + examens) ou annuelle de
+discipline ne doit être inférieure à 3.0;
+– La note attribuée au travail de stage ne doit pas être inférieure à 4.0.
 
 Mentions
 
@@ -235,49 +285,63 @@ examens) est égale ou supérieure à 5.0.
 Etudiants
 auditeurs
 
-Art. 15 1Les étudiants auditeurs ne reçoivent pas de certificat mais une
+Art. 1518) 1Les étudiants auditeurs ne reçoivent pas de certificat mais une
 attestation mentionnant qu'ils ont suivi, en qualité d'auditeurs, un cours
-d'assistant-e en administration.
-
-3
-
-414.110.18
+d'assistante et assistant en gestion.
 2
 
 Ils ne peuvent cependant obtenir cette attestation que s'ils se sont présentés
 aux examens finaux.
+
 Délivrance du titre
 
-Art. 16 1Le titre est délivré par le Département de l'éducation, de la culture et
-des sports.
+Art. 1619) 1Le titre est délivré par le Département de l'éducation, de la culture
+et des sports.
 2
 
-Il est signé par le-la chef-fe du département et le-la directeur-trice de l'école.
+Il est signé par le chef du Département et la direction de l'école.
 
 CHAPITRE 7
 Ecolages et autres frais
 Principe
 
-Art. 17 1Les élèves domiciliés, ou dont les représentants légaux sont
-domiciliés dans le canton, ne paient pas d'écolage, sous réserve de l'article 19
-ci-après.
+Art. 1720) 1Les élèves domiciliés dans le canton ne paient pas d'écolage, sous
+réserve de l'article 19 ci-dessous.
 2
 
-Cette gratuité est étendue aux élèves ou à ceux dont les représentants légaux
-ont été fiscalement imposés dans le canton durant les deux années précédant
-l'entrée en formation.
+La gratuité est étendue aux élèves qui ont été fiscalement imposés dans le
+canton durant les deux années précédant l'entrée en formation.
+
+16)
+
+Teneur selon A du 10 août 2009 (FO 2009 N° 33)
+Teneur selon A du 10 août 2009 (FO 2009 N° 33)
+18)
+Teneur selon A du 10 août 2009 (FO 2009 N° 33)
+19)
+Teneur selon A du 10 août 2009 (FO 2009 N° 33)
+20)
+Teneur selon A du 10 août 2009 (FO 2009 N° 33)
+17)
+
+4
+
+414.110.18
 Ecolage
 
-Art. 18 Les élèves domiciliés, ou dont les représentants légaux sont
-domiciliés dans un autre canton, voire à l'étranger, sont tenus d'acquitter un
-écolage fixé ci-après.
+Art. 1821) Les élèves domiciliés dans un autre canton, voire à l'étranger, sont
+tenus d'acquitter un écolage fixé à l'article 21.
 
 Taxe
 
-Art. 19 Les élèves qui, outre un titre de maturité gymnasiale, sont également
-titulaires d'un titre universitaire, et pour lesquels le titre d'assistant-e en
-administration constitue une seconde formation, sont tenus d'acquitter une
-taxe fixée à 1000 francs.
+Art. 1922) 1Les élèves qui, outre un titre de maturité gymnasiale, sont
+également titulaires d'un titre universitaire ou d'un titre HES et pour lesquels le
+titre d'assistante et assistant en gestion constitue une seconde formation, sont
+tenus d'acquitter une taxe fixée à CHF 500.-.
+2
+
+Pour les élèves domiciliés hors canton ou à l'étranger, cette taxe est due en
+plus de l'écolage mentionné à l'article 18.
 
 Auditeurs
 
@@ -286,35 +350,30 @@ Art. 20 Les auditeurs sont tenus d'acquitter un écolage.
 Montant des
 écolages
 
-Art. 21
+Art. 2123)
 
 1
 
 Le montant des écolages est arrêté comme suit:
+Elèves domiciliés
+Elèves domiciliés Auditeurs
+dans un autre canton à l'étranger
 
 Certificat
-d'assistant-e en
-administration
+d'assistante et
+assistant en
+gestion
 
-2
-
-Elèves domiciliés
-ou dont les
-représentants
-légaux sont
-domiciliés dans
-un autre canton
-
-Elèves domiciliés Auditeurs
-ou dont les
-représentants
-légaux sont
-domiciliés à
-l'étranger
-
-6900 francs
-
-9700 francs
+Base pour le tarif: 1
+Base pour le
+semestre AEPr
+tarif: 1 semestre
+(accord intercantonal AEPr
+sur les contributions
+dans le domaine de
+la formation
+professionnelle
+initiale)
 
 Par heure
 annuelle, la
@@ -325,22 +384,22 @@ montant des
 écolages des
 élèves réguliers
 
+2
+
 Les montants arrêtés ci-devant seront modifiés lorsque l'indice suisse des prix
 à la consommation établi par le Département fédéral de l'économie aura varié
 de 10 points par rapport à l'indice de fin août 2007.
 
-4
-
-414.110.18
 Taxe forfaitaire
 
-Art. 22 1Une taxe forfaitaire annuelle de 200 francs est facturée à tous les
-élèves en guise de participation financière à des manifestations culturelles, à
-des frais de photocopies ou de matériel scolaire.
+Art. 2224) 1Une taxe forfaitaire annuelle (fixée selon arrêté concernant les
+lycées) est facturée à tous les élèves en guise de participation financière à des
+manifestations culturelles, à des frais de photocopies ou de matériel scolaire.
 2
 
-Cette taxe est facturée lors de l'inscription au cours d'assistant-e en
-administration.
+Cette taxe est facturée lors de l'inscription au cours d'assistante et assistant
+en gestion.
+
 3
 
 En cas de retrait avant le début du cours, elle n'est pas remboursée.
@@ -352,8 +411,23 @@ Recours
 Art. 23 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du Département de l'éducation, de la culture et
 des sports, Château, 2001 Neuchâtel, selon la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 19794).
+juridiction administratives (LPJA), du 27 juin 197925).
 
+21)
+
+Teneur selon A du 10 août 2009 (FO 2009 N° 33)
+Teneur selon A du 10 août 2009 (FO 2009 N° 33)
+23)
+Teneur selon A du 10 août 2009 (FO 2009 N° 33)
+24)
+Teneur selon A du 10 août 2009 (FO 2009 N° 33)
+25)
+RSN 152.130
+22)
+
+5
+
+414.110.18
 Entrée en vigueur
 
 Art. 24 Le présent règlement entre en vigueur au début de l'année scolaire
@@ -363,8 +437,4 @@ Art. 24 Le présent règlement entre en vigueur au début de l'année scolaire
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
-4)
-
-RSN 152.130
-
-5
+6
