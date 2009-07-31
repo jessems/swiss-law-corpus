@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.2"
 title: "Tagesschulverordnung"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/131418/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/131421/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23377"
 format: "pdf"
 ---
@@ -119,12 +119,13 @@ Coûts de traitements normatifs
 
 a
 
-9,20 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
+9,50 francs [Teneur du 22. 4. 2009] pour les modules d’école à journée continue au sens de
+l’article 4, alinéa 1,
 
 b
 
-4,60 francs pour les modules d’école à journée continue dont le niveau d’exigences
-pédagogiques est peu élevé.
+4,75 francs [Teneur du 22. 4. 2009] pour les modules d’école à journée continue dont le niveau
+d’exigences pédagogiques est peu élevé.
 
 2 Les coûts de traitements normatifs par heure de prise en charge d’enfants nécessitant des mesures
 
@@ -240,12 +241,13 @@ Tarif
 
 a
 
-10,85 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
+11,20 francs [Teneur du 22. 4. 2009] pour les modules d’école à journée continue au sens de
+l’article 4, alinéa 1,
 
 b
 
-5,45 francs pour les modules d’école à journée continue dont le niveau d’exigences
-pédagogiques est peu élevé.
+5,60 francs [Teneur du 22. 4. 2009] pour les modules d’école à journée continue dont le niveau
+d’exigences pédagogiques est peu élevé.
 
 3 Le tarif minimal est facturé jusqu’à un revenu mensuel de 3500 francs; le tarif maximal est facturé à
 
@@ -296,7 +298,7 @@ Berne, le 28 mai 2008
 Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
-Annexe [Teneur du 3. 9. 2008]
+Annexe [Teneur du 22. 4. 2009]
 à l’article 16
 Le tarif horaire de prise en charge d’un enfant est calculé selon la formule suivante:
 (tarif maximal – tarif minimal) divisé par (revenu mensuel déterminant maximal – revenu mensuel
@@ -313,6 +315,8 @@ ménages à partir de sept personnes sont calculés conformément à la formule 
 Appendice
 28.5.2008 O
 ROB 08–64; en vigueur dès le 1. 8. 2008
-Modification
+Modifications
 3.9.2008 O
 ROB 08–98; en vigueur dès le 1. 8. 2008
+22.4.2009 O
+ROB 09–48; en vigueur dès le 1. 8. 2009

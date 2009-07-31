@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.2"
 title: "Tagesschulverordnung"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/131418/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/131421/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23377"
 format: "pdf"
 ---
@@ -119,11 +119,12 @@ Normlohnkosten
 
 a
 
-9.20 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
+9.50 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1, [Fassung vom 22. 4. 2009]
 
 b
 
-4.60 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
+4.75 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen. [Fassung vom 22. 4.
+2009]
 
 2 Die Normlohnkosten für eine Betreuungsstunde von Kindern mit besonderen Massnahmen oder
 
@@ -148,7 +149,6 @@ Absatz 1 bis spätestens zwei Monate nach Abschluss des Schuljahrs.
 3 Die zuständige Stelle der Erziehungsdirektion zahlt den Gemeinden den lastenausgleichsberechtigten
 
 Betrag in zwei Raten pro Schuljahr aus, wobei die Auszahlung der ersten Rate höchstens 80% des
-
 eingereichten Budgets beträgt.
 8. Gebühren
 Art. 10
@@ -237,11 +237,12 @@ Gebührenansatz
 
 a
 
-10.85 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
+11.20 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1, [Fassung vom 22. 4. 2009]
 
 b
 
-5.45 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
+5.60 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen. [Fassung vom 22. 4.
+2009]
 
 3 Bis zu einem Monatseinkommen von 3500 Franken wird der Minimalansatz erhoben, ab einem
 
@@ -283,24 +284,24 @@ Art. 20
 Die ASIV, mit der Änderung vom 23. April 2008, wird wie folgt geändert [BSG 860.113]:
 Art. 21
 Inkrafttreten
-Diese Verordnung tritt am 1. August 2008 in Kraft.
 
+Diese Verordnung tritt am 1. August 2008 in Kraft.
 Bern, 28. Mai 2008
 Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
-Anhang 1 [Fassung vom 3. 9. 2008]
+Anhang 1 [Fassung vom 22. 4. 2009]
 zu Artikel 16
 Die Formel zur Berechnung der für ein Kind je Betreuungsstunde zu erhebenden Gebühr lautet:
 (Maximaltarif – Minimaltarif) dividiert durch (maximales massgebendes Monatseinkommen – minimales
 massgebendes Monatseinkommen) x (massgebendes Monatseinkommen – minimales massgebendes
 Monatseinkommen) + Minimaltarif – (Familienrabatt x [Familiengrösse – 2])
 Basisdaten zur Berechnung des Gebührenansatzes nach Artikel 15 Absatz 2 Buchstabe a.
-Die Gebühren für Zwischengrössen, z.B. für Bruttoeinkommen von 3'700 Franken oder für Haushalte ab
+Die Gebühren für Zwischengrössen, z.B. für Bruttoeinkommen von 3700 Franken oder für Haushalte ab
 sieben Personen, werden entsprechend mit der oben stehenden Formel berechnet.
 
 Basisdaten zur Berechnung des Gebührenansatzes nach Artikel 15 Absatz 2 Buchstabe b.
-Die Gebühren für Zwischengrössen, z.B. für Bruttoeinkommen von 3'700 Franken oder für Haushalte ab
+Die Gebühren für Zwischengrössen, z.B. für Bruttoeinkommen von 3700 Franken oder für Haushalte ab
 sieben Personen, werden entsprechend mit der oben stehenden Formel berechnet.
 
 Anhang 2
@@ -309,3 +310,5 @@ BAG 08–64, in Kraft am 1. 8. 2008
 Änderungen
 3.9.2008 V
 BAG 08–98, in Kraft am 1. 8. 2008
+22.4.2009 V
+BAG 09–48, in Kraft am 1. 8. 2009
