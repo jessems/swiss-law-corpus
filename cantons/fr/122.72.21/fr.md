@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/20965/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/20966/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -951,7 +951,7 @@ mécanique EM
 
 m
 
-14
+18
 16
 18
 22
