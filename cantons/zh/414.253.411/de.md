@@ -1,0 +1,171 @@
+---
+jurisdiction: "ZH"
+number: "414.253.411"
+title: "Studienordnung für die Bachelorstudiengänge Übersetzen und Kommunikation an der Zürcher Hochschule für Angewandte Wissenschaften"
+lang: "de"
+version: "2009-08-01"
+source: "https://zh.odat.ch/cc/414.253.411-066.html"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23660"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
+---
+
+Studienordnung für die Bachelorstudiengänge Übersetzen und Kommunikation an der Zürcher Hochschule für Angewandte Wissenschaften
+
+(vom 4. Juni 2009)[^1]
+
+Die Hochschulleitung,
+
+gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008[^2],
+
+beschliesst:
+
+# A. Allgemeine Bestimmungen
+
+###### § 1 Gegenstand
+
+Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^2] die Bachelorstudiengänge des Departements Angewandte Linguistik.
+
+###### § 2 Anhang
+
+Einzelheiten zu den Studiengängen, insbesondere zu den angebotenen Studienrichtungen, zu den zu absolvierenden Modulen und zur Gewichtung der Modulnoten, werden in einem Anhang geregelt.
+
+###### § 3 Studiengänge
+
+Die ZHAW bietet am Departement Angewandte Linguistik die Bachelorstudiengänge Übersetzen und Kommunikation an.
+
+###### § 4 Studiengang Übersetzen
+
+Der Studiengang Übersetzen kann in den folgenden Vertiefungen durchgeführt werden:
+
+- a. Mehrsprachige Kommunikation,
+- b. Technikkommunikation,
+- c. Multimodale Kommunikation.
+
+###### § 5 Studiengang Kommunikation
+
+Der Studiengang Kommunikation wird mit der Vertiefung Journalismus/Organisationskommunikation geführt.
+
+###### § 6 Studienform
+
+<sup>1</sup> Die Bachelorstudiengänge des Departements Angewandte Linguistik werden als Vollzeitstudium geführt. Sie können auch im Teilzeitstudium besucht werden.
+
+<sup>2</sup> Ein Wechsel vom Vollzeitstudium ins Teilzeitstudium und umgekehrt ist jeweils auf Studienjahresbeginn möglich. Über Ausnahmen entscheidet die Studiengangleitung.
+
+###### § 7 Anrechnung von Credits
+
+<sup>1</sup> An der ZHAW oder andernorts erworbene Credits werden während zehn Jahren ab dem Semester ihres Erwerbs angerechnet.
+
+<sup>2</sup> Die Studiengangleitung entscheidet über Ausnahmen.
+
+# B. Zulassung zum Studium
+
+###### § 8 Eignungsprüfung
+
+<sup>1</sup> Für die Zulassung zum Bachelorstudium ist eine Eignungsprüfung zu bestehen.
+
+<sup>2</sup> Es werden studiengangspezifisch folgende Kompetenzen geprüft:
+
+- a. Kommunikative Fähigkeiten,
+- b. Potenzial für Studium und Beruf.
+
+<sup>3</sup> Die Einzelheiten werden im Anhang geregelt.
+
+###### § 9 Aufnahmeprüfung
+
+<sup>1</sup> Nicht prüfungsfrei zum Bachelorstudium zugelassene Studienanwärterinnen und Studienanwärter müssen eine studiengangspezifische Aufnahmeprüfung in Deutsch und in zwei Fremdsprachen ablegen.
+
+<sup>2</sup> Die Einzelheiten werden im Anhang geregelt.
+
+# C. Assessmentstufe
+
+###### § 10 Umfang
+
+Die Assessmentstufe umfasst 60 Credits. Die Leistungen in der Assessmentstufe werden in einem Zeugnis ausgewiesen.
+
+###### § 11 Abschluss
+
+Die Assessmentstufe ist bestanden, wenn
+
+- a. die im Anhang vorgeschriebenen Module beziehungsweise Modulgruppen der Assessmentstufe bestanden sind,
+- b. 60 Credits erreicht sind.
+
+# D. Hauptstudium
+
+###### § 12 Abschluss
+
+Das Hauptstudium ist bestanden, wenn
+
+- a. die im Anhang vorgeschriebenen Module beziehungsweise Modulgruppen des Hauptstudiums bestanden sind,
+- b. 120 Credits erreicht sind.
+
+# E. Prüfungen und andere Leistungsnachweise
+
+###### § 13 Bachelorarbeit – a. Beginn
+
+<sup>1</sup> Die Bachelorarbeit wird im dritten Studienjahr verfasst. Mit der Bachelorarbeit kann begonnen werden, wenn die Voraussetzungen gemäss Anhang erfüllt sind.
+
+<sup>2</sup> Die Studiengangleitung kann Ausnahmen bewilligen.
+
+###### § 14 b. Expertinnen und Experten
+
+<sup>1</sup> Bachelorarbeiten werden von einem oder einer Dozierenden abgenommen. Es können Expertinnen oder Experten beigezogen werden. Über den Beizug entscheidet die Studiengangleitung.
+
+<sup>2</sup> Als Expertinnen und Experten werden studiengangunabhängige Fachleute eingesetzt. Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden. Kommt keine Einigung zustande, steht der Stichentscheid der oder dem prüfenden Dozierenden zu.
+
+###### § 15 Wiederholung
+
+Wer ein Modul nicht besteht, muss alle nicht bestandenen Leistungsnachweise des Moduls wiederholen.
+
+# F. Studienabschluss und Bachelordiplom
+
+###### § 16 Bestehensvoraussetzungen
+
+Das Bachelordiplom wird erteilt, wenn
+
+- a. die Assessmentstufe und das Hauptstudium bestanden sind und
+- b. mindestens 60 Credits im Hauptstudium im gewählten Studiengang des Departements Angewandte Linguistik der ZHAW erreicht wurden.
+
+###### § 17 Abschlussnote
+
+<sup>1</sup> Die Abschlussnote setzt sich aus den Modulnoten im Assessment und im Hauptstudium zusammen.
+
+<sup>2</sup> Die Modulnoten werden nach Credits gewichtet.
+
+###### § 18 Titel
+
+Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
+
+- a. Bachelor of Arts ZFH in Übersetzen mit Vertiefung in [gewählte Vertiefungsrichtung],
+- b. Bachelor of Arts ZFH in Kommunikation mit Vertiefung in Journalismus/Organisationskommunikation.
+
+# G. Schlussbestimmung
+
+###### § 19 Genehmigung und Inkrafttreten
+
+<sup>1</sup> Diese Studienordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1. August 2009 in Kraft.
+
+<sup>2</sup> Sie ersetzt für die Bachelorstudiengänge Übersetzen und Kommunikation die Studien- und Prüfungsordnung der Zürcher Hochschule Winterthur vom 8. Juni 2006.
+
+# H. Übergangsbestimmungen
+
+###### § 20 Allgemein
+
+Studierende, die ihr Bachelorstudium vor dem Herbstsemester 2009/2010 aufgenommen haben, unterstehen den nachfolgenden Übergangsbestimmungen.
+
+###### § 21 Studierende in der Assessmentstufe
+
+<sup>1</sup> Studierende, die im Studienjahr 2008/2009 die Assessmentstufe einmal nicht bestanden haben, wiederholen die Assessmentstufe nach dieser Studienordnung.
+
+<sup>2</sup> Die Studiengangleitung legt fest, welche bereits erbrachten Leistungen angerechnet werden und welche neu zu erbringen sind.
+
+###### § 22 Studierende im Hauptstudium
+
+<sup>1</sup> Studierende, die im Herbstsemester 2009/2010 das Hauptstudium beginnen oder bereits einen Teil des Hauptstudiums abgelegt haben, setzen das Studium nach der Studien- und Prüfungsordnung der Zürcher Hochschule Winterthur vom 8. Juni 2006 fort.
+
+<sup>2</sup> Studierende, die bis Ende Frühlingssemester 2012 das Studium nicht abgeschlossen haben, werden für das weitere Studium dieser Studienordnung unterstellt.
+
+<sup>3</sup> Die Studiengangleitung regelt die Anrechnung bereits erbrachter Leistungen.
+
+[^1]: OS 64, 413. Vom Fachhochschulrat genehmigt am 30. Juni 2009.
+[^2]: LS 414.252.3.
