@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.151"
 title: "Reglement über die Abschlussprüfungen an der Wirtschaftsmittelschule Zug"
 lang: "de"
-version: "2008-10-04"
-source: "https://www.lexfind.ch/tolv/102999/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/103001/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19901"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ BGS 414.11
 2)
 
 1
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 414.151
 §2
@@ -131,7 +131,7 @@ angemessener Schwierigkeit sachgemäss zu bearbeiten.
 Fassung gemäss Änderung vom 25. Sept. 2008 (GS 29, 913); in Kraft am 4. Okt. 2008.
 
 3
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 414.151
 §8
@@ -215,7 +215,7 @@ Noten
 Prüfungsfreie Fächer: Die Fachnote dieser Fächer wird berechnet, indem
 der Durchschnitt der Semesternoten aus den letzten beiden Zeugnisnoten, in
 5
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 414.151
 denen das Fach unterrichtet wurde, gerundet wird. Liegt der Durchschnitt
@@ -230,7 +230,8 @@ arithmetische Mittel der Noten der schriftlichen und mündlichen Prüfung;
 sie wird auf halbe Noten gerundet.1)
 c) Die Prüfungsnote in den nur schriftlich oder mündlich geprüften Fächern
 entspricht der in der Prüfung erteilten Note (auf halbe Noten gerundet).
-d) Die Fachnote entspricht dem arithmetischen Mittel aus der Erfahrungsund der Prüfungsnote und wird auf eine Dezimale gerundet.
+d) Die Fachnote entspricht dem arithmetischen Mittel aus der Erfahrungsund der Prüfungsnote. Sie wird in der Abteilung Handel auf halbe Noten
+und in der Abteilung Berufsmaturität auf eine Dezimale gerundet.2)
 3
 Das arithmetische Mittel aller Fachnoten ist die Gesamtnote. Die Gesamtnote wird auf eine Dezimalstelle gerundet.
 4
@@ -240,6 +241,7 @@ Schulleitung in Rücksprache mit der Leiterin bzw. dem Leiter des Amtes für
 Mittelschulen geregelt.
 § 14
 Bestehensnorm
+1
 Das Handelsdiplom wird erteilt, wenn
 a) der Durchschnitt aus allen Noten (= Gesamtnote) mindestens den Wert
 von 4,0 erreicht;
@@ -247,6 +249,18 @@ b) nicht mehr drei Fachnoten ungenügend sind;
 c) die Summe aller Notenabweichungen von 4,0 nach unten nicht mehr als 3
 Punkte beträgt. Falls die Notenabweichung bereits bei den früher angesetzten Prüfungen mehr als 3 Punkte beträgt, muss das entsprechende
 Schuljahr wiederholt werden.
+2
+Bei Kandidatinnen und Kandidaten der Abteilung Berufsmaturität, welche die Bedingungen gemäss Abs. 1 nicht erfüllen, können die Fachnoten für
+das Diplom auf halbe Noten gerundet werden. Wenn sie damit die Bedingungen gemäss Abs. 1 erfüllen, wird ihnen das Handelsdiplom erteilt. Sie erwerben in diesem Fall nicht das Handelsdiplom der Abteilung Berufsmaturität.2)
+1)
+2)
+
+6
+
+Fassung gemäss Änderung vom 25. Sept. 2008 (GS 29, 913); in Kraft am 4. Okt. 2008.
+Fassung gemäss Änderung vom 21. Aug. 2009 (GS 30, 253); in Kraft am 1. Aug. 2009.
+
+414.151
 § 15
 Wiederholen der Prüfung
 1
@@ -256,18 +270,10 @@ Unterricht des letzten Jahres wiederholt haben.
 2
 Bei der zweiten Prüfung sind sie von jenen Fächern befreit, in denen sie
 bei der ersten Prüfung mindestens die Fachnote 5,0 erreicht haben.
-1)
-
-6
-
-Fassung gemäss Änderung vom 25. Sept. 2008 (GS 29, 913); in Kraft am 4. Okt. 2008.
-
-414.151
 3
 Kandidatinnen und Kandidaten, die an der Wirtschaftsmittelschule Zug
 oder an einer gleichwertigen Schule zweimal die Prüfung nicht bestanden
 haben, werden nicht mehr zugelassen.
-
 § 16
 Handelsdiplom
 1
@@ -286,6 +292,14 @@ Das Handelsdiplom für Absolventinnen und Absolventen der Abteilung
 Berufsmaturität enthält zusätzlich Titel und Bezeichnung der beurteilenden
 Fächer sowie die Bewertung der Interdisziplinären Projektarbeit (IDPA).1)
 
+1)
+
+Fassung gemäss Änderung vom 25. Sept. 2008 (GS 29, 913); in Kraft am 4. Okt. 2008.
+
+7
+2. A. – 1. 1. 2010 – 9
+
+414.151
 4. Abschnitt
 Kaufmännische Berufsmaturitätsprüfung
 § 17
@@ -296,16 +310,8 @@ notwendig sind, müssen innert zwei Jahren seit dem Erlangen des Handelsdiploms 
 2
 Zu den Prüfungen für die Berufsmaturität werden Kandidatinnen und
 Kandidaten zugelassen, die
-a) das Handelsdiplom der Wirtschaftsmittelschule Zug erworben haben.
-b) den Nachweis einer den zeitlich und qualitativen Anforderungen genügenden Praxisdauer erbringen.
-1)
-
-Fassung gemäss Änderung vom 25. Sept. 2008 (GS 29, 913); in Kraft am 4. Okt. 2008.
-
-7
-2. A. – 1. 1. 2009 – 6
-
-414.151
+a) das Handelsdiplom der Abteilung Berufsmaturität der Wirtschaftsmittelschule Zug erworben haben;1)
+b den Nachweis einer den zeitlich und qualitativen Anforderungen genügenden Praxisdauer erbringen.
 3
 Die schriftliche Facharbeit haben die Kandidatinnen und Kandidaten bis
 spätestens Ende März der Schule einzureichen. Gleichzeitig hat die Anmeldung zur Prüfung zu erfolgen und ist die Prüfungsgebühr zu entrichten.
@@ -314,7 +320,6 @@ Für die mündliche Prüfung legt das Rektorat der Wirtschaftsmittelschule
 pro Schuljahr einen Prüfungstermin im Monat Juni fest.
 5
 Über Ausnahmen entscheidet das Rektorat der Wirtschaftsmittelschule.
-
 § 18
 Berufspraktische Prüfungen
 1
@@ -327,6 +332,14 @@ und rechtliche Fachfragen im Zusammenhang mit der geleisteten praktischen Arbeit
 aktuellen Problemen.
 2
 Die Einzelheiten werden in schulinternen Richtlinien geregelt.
+
+1)
+
+8
+
+Fassung gemäss Änderung vom 21. Aug. 2009 (GS 30, 253); in Kraft am 1. Aug. 2009.
+
+414.151
 § 19
 Noten
 1
@@ -346,9 +359,6 @@ Bestehensnorm
 Die Berufsmaturitätsprüfung ist bestanden, wenn die Noten im Fach
 «Praktische Arbeiten/Kenntnis aus Praxisbetrieb und Branche» im einzelnen
 nicht unter 3,5 liegen und im Durchschnitt mindestens 4,0 betragen.
-8
-
-414.151
 § 21
 Wiederholung der Prüfung
 1
@@ -366,11 +376,16 @@ b) Name, Vorname, Heimatort (für Ausländerinnen und Ausländer: Staatsangehör
 c) Fächernoten gemäss § 9 und § 19;
 d) die Punktzahl;
 e) die Unterschriften der Vorsteherin oder des Vorstehers der Direktion für
-Bildung und Kultur und der Rektorin oder des Rektors der Wirtschaftsmittelschule sowie den Amtsstempel der kantonalen Direktion für Bildung und Kultur;
+Bildung und Kultur und der Rektorin oder des Rektors der Wirtschafts9
+2. A. – 1. 1. 2010 – 9
+
+414.151
+mittelschule sowie den Amtsstempel der kantonalen Direktion für Bildung und Kultur;
 f) Titel und Bezeichnung der beurteilenden Fächer sowie die Bewertung der
 Interdisziplinären Projektarbeit (IDPA);1)
 g) Praktikumsfirma, Dauer des Praktikums, Bezeichnung und Beurteilung
 der Facharbeit.1)
+
 5. Abschnitt
 Schlussbestimmungen
 § 23
@@ -379,11 +394,11 @@ Inkrafttreten
 Dieses Reglement gilt erstmals für die Prüfungen, die Ende des Schuljahres 2007/08 für die 5. Klassen stattfinden.
 2
 Das Reglement über die Abschlussprüfungen an der Handelsmittelschule der Kantonsschule Zug vom 15. März 19962) ist aufgehoben.
+
 1)
 2)
 
 Fassung gemäss Änderung vom 25. Sept. 2008 (GS 29, 913); in Kraft am 4. Okt. 2008.
 GS 25, 653
 
-9
-2. A. – 1. 1. 2009 – 6
+10
