@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.165"
 title: "LOI sur les préfets et les préfectures"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/123979/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/123992/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22286"
 format: "pdf"
 ---
@@ -288,6 +288,15 @@ Il exerce notamment les compétences suivantes :
 Art. 18
 1
 
+
+Art. 19
+
+1
+
+à la répression des contraventions ;
+à la répression de certains délits, fixés dans un règlement du Tribunal cantonal ; il prononce des amendes, des
+peines pécuniaires jusqu'à 90 jours-amende ou des travaux d'intérêt général jusqu'à 360 heures ;
+à l'encaissement des amendes qu'il prononce.
 Compétences en matière de baux
 
 Bons offices
@@ -319,13 +328,9 @@ intéressés, et chaque fois qu'il en est requis par l'autorité compétente ;
 la conciliation en matière d'apprentissage.
 
 Le préfet statue sur toute cause que la législation pénale place dans sa compétence. Il pourvoit notamment :
- à la répression des contraventions;
-A
- à la répression de certains délits, fixés dans un règlement du Tribunal cantonal ; il prononce des amendes, des
-peines pécuniaires jusqu'à 90 jours-amende ou des travaux d'intérêt général jusqu'à 360 heures;
- à l'encaissement des amendes qu'il prononce.
+
+
 
-Art. 19
 1
 
 2
@@ -539,12 +544,20 @@ en vigueur
 Etat au 01.01.2008
 
 Loi sur les préfets et les préfectures (Lpréf)
-
-172.165-01
-
 du 27.03.2007
 
 (RA/FAO 24.04.2007)
+
+EMPL :
+13.03.2007 am 3467
+
+1er débat :
+13.03.2007 am 3467
+
+2ème débat :
+27.03.2007 pm 10571
+
+172.165-01
 
 modif. en
 
@@ -554,11 +567,17 @@ ev le 01.01.2008
 
 (RA/FAO 26.06.2007)
 
+ev le 01.01.2011
+
+(RA/FAO 27.04.2010)
+
 bloc le 19.05.2009
 Actes liés
 Art.
+18
 
 Alinéa(s)
+1
 
 172.165-02
 
@@ -566,9 +585,12 @@ En vigueur le
 
 modif. en
 
+Etat
+Modification
+
 (RA/FAO 30.06.2009)
 
-Etat
+historique
 
 ev le 01.08.2009
 
@@ -600,8 +622,8 @@ lien vers acte en vigueur
 Loi sur les préfets et les préfectures (Lpréf)
 du 27.03.2007
 Art. 3 lien vers article
-Comm. A : Règlement du 07.11.2007 d'application de la loi du 27.03.2007 sur les préfets et les préfectures
-(RSV 172.165.1)
+Comm. A : Règlement du 07.11.2007 d'application de la loi du 27.03.2007 sur les préfets et les préfectures (
+RSV 172.165.1)
 
 Art. 5 lien vers article
 Comm. A : Actuellement Département de l'intérieur
@@ -610,8 +632,8 @@ Art. 6 lien vers article
 Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
 
 Art. 7 lien vers article
-Comm. A : Règlement du 07.11.2007 d'application de la loi du 27.03.2007 sur les préfets et les préfectures
-(RSV 172.165.1)
+Comm. A : Règlement du 07.11.2007 d'application de la loi du 27.03.2007 sur les préfets et les préfectures (
+RSV 172.165.1)
 
 Art. 8 lien vers article
 Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
@@ -627,15 +649,10 @@ Comm. A : Mise à jour par l'art.2 de la loi du 10.11.1998 modiﬁant la loi du 
 Comm. B : Loi du 18.06.1984 sur la Caisse de pensions de l'Etat de Vaud ( RSV 172.43)
 
 Art. 12 lien vers article
-Comm. A : Règlement du 07.11.2007 d'application de la loi du 27.03.2007 sur les préfets et les préfectures
-(RSV 172.165.1)
-
-Art. 18 lien vers article
-Comm. A : Règlement du 18.12.2006 ﬁxant la compétence des préfets en matière de répression des délits (
-RSV 172.165.7)
+Comm. A : Règlement du 07.11.2007 d'application de la loi du 27.03.2007 sur les préfets et les préfectures (
+RSV 172.165.1)
 
 Art. 19 lien vers article
-
 Comm. A : Loi du 12.05.1982 ﬁxant la procédure dans les contestations relatives aux baux à loyer immobiliers
 et aux baux à ferme non agricoles ( RSV 221.311)
 Comm. B : Loi du 10.09.1986 d'application de la loi fédérale du 04.10.1985 sur le bail à ferme agricole ( RSV
