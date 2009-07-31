@@ -3,134 +3,113 @@ jurisdiction: "OW"
 number: "419.21"
 title: "Verordnung über Schulgeldbeiträge an Schüler von Bildungsinstitutionen der Sekundarstufe II"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/66181/de"
+version: "2009-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/419.21/versions/709/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12840"
-format: "pdf"
+format: "lexwork"
 ---
 
 419.21
-Verordnung
-über Schulgeldbeiträge an Schüler von
-Bildungsinstitutionen der Sekundarstufe II
-vom 15. September 19881
 
-Der Kantonsrat des Kantons Obwalden
-erlässt,
-gestützt auf Artikel 26 und 72 Ziffer 2 der Kantonsverfassung vom 19. Mai
-19682 sowie Artikel 5, 49 und 50 des Schulgesetzes vom 28. Mai 19783,
+Verordnung<br>über Schulgeldbeiträge an Schüler von Bildungsinstitutionen der Sekundarstufe II
+
+vom 15.09.1988 (Stand 01.08.2009)
+
+Der Kantonsrat des Kantons Obwalden erlässt,
+
+gestützt auf Artikel 26 und 72 Ziffer 2 der Kantonsverfassung vom 19. Mai 1968[^1] sowie Artikel 5, 49 und 50 des Schulgesetzes vom 28. Mai 1978[^2],
+
 als Verordnung:
-Art. 1
 
-Grundsatz
+###### Art. 1 Grundsatz
 
-1
+<sup>1</sup> Der Kanton leistet im Rahmen dieser Verordnung Schülern mit Wohnsitz im Kanton Obwalden, welche eine anerkannte Bildungsinstitution der Sekundarstufe II besuchen, Schulgeldbeiträge.
 
-Der Kanton leistet im Rahmen dieser Verordnung Schülern mit Wohnsitz im
-Kanton Obwalden, welche eine anerkannte Bildungsinstitution der
-Sekundarstufe II besuchen, Schulgeldbeiträge.
-2
+<sup>2</sup> Der Kantonsbeitrag beträgt die Hälfte des Schulgeldes der anerkannten Bildungsinstitution.
 
-Der Kantonsbeitrag beträgt die Hälfte des Schulgeldes der anerkannten
-Bildungsinstitution.
-Art. 2
+###### Art. 2 Anerkannte Bildungsinstitutionen
 
-Anerkannte Bildungsinstitutionen
+<sup>1</sup> Als Bildungsinstitutionen der Sekundarstufe II, deren Schüler schulgeldbeitragsberechtigt sind, können anerkannt werden:
 
-1
-Als Bildungsinstitutionen der Sekundarstufe II, deren Schüler schulgeldbeitragsberechtigt sind, können anerkannt werden:
-a. auswärtige Maturitätsschulen,
-b. Lehrerseminarien,
-c. Handelsmittelschulen,
-d. andere allgemeinbildende Schulen, insbesondere Diplommittelschulen.
-2
+- a. auswärtige Maturitätsschulen;
+- b. Lehrerseminarien;
+- c. Handelsmittelschulen;
+- d. andere allgemeinbildende Schulen, insbesondere Diplommittelschulen.
 
-Vorbehalten bleiben:
-a. das Regionale Schulabkommen Innerschweiz;
-b. besondere Konkordate und Vereinbarungen mit Bildungsinstitutionen
-gemäss Absatz 1 über Betriebs-, Kostgeld- und Schulgeldbeiträge;
-c. die gesetzlichen Regelungen und Vereinbarungen bezüglich der
-gewerblich-kaufmännischen, landwirtschaftlichen und hauswirtschaftlichen Berufsschulen sowie Krankenpflegeberufe, welche nicht als
-Bildungsinstitutionen nach dieser Verordnung anerkannt werden
-können.4
-Art. 35
+<sup>2</sup> Vorbehalten bleiben: \*
 
-Zuständigkeit
+- a. das Regionale Schulabkommen Innerschweiz;
+- b. besondere Konkordate und Vereinbarungen mit Bildungsinstitutionen gemäss Absatz 1 über Betriebs-, Kostgeld- und Schulgeldbeiträge;
+- c. die gesetzlichen Regelungen und Vereinbarungen bezüglich der gewerblich-kaufmännischen, landwirtschaftlichen und hauswirtschaftlichen Berufsschulen sowie Krankenpflegeberufe, welche nicht als Bildungsinstitutionen nach dieser Verordnung anerkannt werden können.
 
-1
+###### Art. 3 \* Zuständigkeit
 
-Über die Anerkennung der Bildungsinstitutionen entscheidet das Bildungsund Kulturdepartement6.
-2
+<sup>1</sup> Über die Anerkennung der Bildungsinstitutionen entscheidet das Bildungs- und Kulturdepartement. \*
 
-Es prüft die Voraussetzungen der Anerkennung und führt eine Liste der
-anerkannten Bildungsinstitutionen.
-Art. 4
+<sup>2</sup> Es prüft die Voraussetzungen der Anerkennung und führt eine Liste der anerkannten Bildungsinstitutionen.
 
-Beitragszahlung
+###### Art. 4 Beitragszahlung
 
-1
+<sup>1</sup> Schüler einer anerkannten Bildungsinstitution haben das Schulgeld direkt zu bezahlen und innert Jahresfrist die Schulgeldrechnung mit Zahlungsausweis dem Bildungs- und Kulturdepartement vorzulegen. \*
 
-Schüler einer anerkannten Bildungsinstitution haben das Schulgeld direkt
-zu bezahlen und innert Jahresfrist die Schulgeldrechnung mit
-Zahlungsausweis dem Bildungs- und Kulturdepartement vorzulegen.
-2
-Der hälftige Kantonsbeitrag an das Schulgeld wird auf Anweisung durch
-das Bildungs- und Kulturdepartement von der Finanzverwaltung7 vergütet.
+<sup>2</sup> Der hälftige Kantonsbeitrag an das Schulgeld wird auf Anweisung durch das Bildungs- und Kulturdepartement von der Finanzverwaltung vergütet. \*
 
-Verordnung über Schulgeldbeiträge an Schüler von
-Bildungsinstitutionen der Sekundarstufe II
+###### Art. 4a \* Rückerstattung
 
-Art. 4a8
+<sup>1</sup> Schüler, die eine Schule gemäss Art. 2 Abs. 1 dieser Verordnung besuchen, für die der Kanton im Rahmen des Regionalen Schulabkommens Innerschweiz Beiträge leistet, haben dem Kanton an dessen Leistungen einen Beitrag zu entrichten, der dem jeweiligen Schulgeld an der Kantonsschule in Sarnen entspricht (Rückerstattungsbetrag).
 
-419.21
+<sup>2</sup> Haben Schüler an ausserkantonalen Mittelschulen bzw. deren Erziehungsberechtigte ein Schulgeld zu leisten (persönliches Schulgeld), so wird auf die Erhebung des Rückerstattungsbetrags verzichtet, sofern das persönliche Schulgeld mindestens dem Betrag des Schulgeldes an der Kantonsschule Obwalden entspricht. Liegt das persönliche Schulgeld an ausserkantonalen Mittelschulen tiefer als das Schulgeld für Schüler an der Kantonsschule Obwalden, so wird der Differenzbetrag in Rechnung gestellt.
 
-Rückerstattung
+###### Art. 5 Aufhebung bisherigen Rechts
 
-Schüler, die eine Schule gemäss Art. 2 Abs. 1 dieser Verordnung besuchen,
-für die der Kanton im Rahmen des Regionalen Schulabkommens
-Innerschweiz Beiträge leistet, haben dem Kanton an dessen Leistungen
-einen Beitrag zu entrichten, der dem jeweiligen Schulgeld an der
-Kantonsschule in Sarnen entspricht.
-Art. 5
+<sup>1</sup> Der Kantonsratsbeschluss betreffend Ausrichtung von Schulgeldbeiträgen für Studierende an auswärtigen Bildungsinstitutionen der Mittelschulstufe vom 14. September 1972[^3] wird aufgehoben.
 
-Aufhebung bisherigen Rechts
+###### Art. 6 Inkraftsetzung
 
-Der Kantonsratsbeschluss betreffend Ausrichtung von Schulgeldbeiträgen
-für Studierende an auswärtigen Bildungsinstitutionen der Mittelschulstufe
-vom 14. September 19729 wird aufgehoben.
-Art. 6
+<sup>1</sup> Diese Verordnung tritt mit Beginn des Schuljahres 1988/89 in Kraft.
 
-Inkraftsetzung
+###### Art. 7 Vollzug
 
-Diese Verordnung tritt mit Beginn des Schuljahres 1988/89 in Kraft.
-Art. 7
+<sup>1</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-Vollzug
+**Informationen zum Erlass**
 
-Der Regierungsrat wird mit dem Vollzug beauftragt.
+Ursprüngliche Fundstelle: OGS 1989, 82
 
-1
+geändert durch
 
-2
-3
-4
-5
-6
-7
-8
-9
+- Nachtrag vom 15. Oktober 1993, in Kraft seit 1. August 1993 (OGS 1993, 129),
+- das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13),
+- Nachtrag vom 28. Januar 2010, in Kraft rückwirkend seit 1. August 2009 (OGS 2010, 4)
 
-LB XX, 224; geändert durch Nachtrag vom 15. Oktober 1993, in Kraft seit 1. August
-1993 (LB XXII, 340), und das Gesetz über die Bereinigung der amtlichen
-Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
-2007 (ABl 2007, 420)
-GDB 101
-LB XVI, 121 (heute Bildungsgesetz, GDB 410.1)
-Abs. 2 geändert durch Nachtrag vom 15. Oktober 1993
-Fassung gemäss Nachtrag vom 15. Oktober 1993
-Neuer Ausdruck gemäss Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 21.,
-Abs. 1); diese Änderung ist im ganzen Erlass berücksichtigt
-Neuer Ausdruck gemäss Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 21.,
-Abs. 2)
-Eingefügt durch Nachtrag vom 15. Oktober 1993
-LB XIV, 124
+OGS 1989, 82
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 15.09.1988 | 01.08.1988 | Erlass | Erstfassung | OGS 1989, 82 |
+| 15.10.1993 | 01.08.1993 | Art. 2 Abs. 2 | geändert | OGS 1993, 129 |
+| 15.10.1993 | 01.08.1993 | Art. 3 | totalrevidiert | OGS 1993, 129 |
+| 15.10.1993 | 01.08.1993 | Art. 4a | eingefügt | OGS 1993, 129 |
+| 15.03.2007 | 01.08.2007 | Art. 3 Abs. 1 | geändert | OGS 2007, 13 |
+| 15.03.2007 | 01.08.2007 | Art. 4 Abs. 1 | geändert | OGS 2007, 13 |
+| 15.03.2007 | 01.08.2007 | Art. 4 Abs. 2 | geändert | OGS 2007, 13 |
+| 28.01.2010 | 01.08.2009 | Art. 4a | totalrevidiert | OGS 2010, 4 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.09.1988 | 01.08.1988 | Erstfassung | OGS 1989, 82 |
+| Art. 2 Abs. 2 | 15.10.1993 | 01.08.1993 | geändert | OGS 1993, 129 |
+| Art. 3 | 15.10.1993 | 01.08.1993 | totalrevidiert | OGS 1993, 129 |
+| Art. 3 Abs. 1 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 4 Abs. 1 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 4 Abs. 2 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 4a | 15.10.1993 | 01.08.1993 | eingefügt | OGS 1993, 129 |
+| Art. 4a | 28.01.2010 | 01.08.2009 | totalrevidiert | OGS 2010, 4 |
+
+[^1]: GDB 101.0
+[^2]: OGS 1978, 37, OGS 1989, 39, OGS 1993, 55, OGS 1997, 30, OGS 1997, 83, OGS 1999, 126, OGS 2001, 48, OGS 2001, 83 (heute Bildungsgesetz, GDB 410.1)
+[^3]: OGS 1974, 38
