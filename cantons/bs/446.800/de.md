@@ -1,340 +1,252 @@
 ---
 jurisdiction: "BS"
 number: "446.800"
-title: "Studien- und Prüfungsordnung der Fakultät für Psychologie der Universität Basel für das Bachelor- und Masterstudium Psychologie"
+title: "Ordnung für die Bachelor- und Masterstudiengänge an der Fakultät für Psychologie der Universität Basel"
 lang: "de"
-version: "2003-12-21"
-source: "https://www.lexfind.ch/tolv/14490/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/14492/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3466"
 format: "pdf"
 ---
 
-Fakultät für Psychologie: Studien- und PrüfungsO
+Fakultät für Psychologie: Bachelor- und MasterO
 
 446.800
 
-Studien- und Prüfungsordnung
-der Fakultät für Psychologie der Universität Basel
-für das Bachelor- und Masterstudium Psychologie1)
-Vom 14. Juni 2001
-Vom Universitätsrat genehmigt am 5. Juli 2001
-Die Philosophisch-Historische Fakultät2) der Universität Basel erlässt, gestützt auf § 15 lit. d des Universitätsstatuts3), die folgende Studien- und Prüfungsordnung:
+Ordnung
+CS 2009-056
+für die Bachelor- und Masterstudiengänge an der
+Fakultät für Psychologie der Universität Basel
+Vom 17. Dezember 2008
+Vom Universitätsrat genehmigt am 19. Februar 2009.
+Die Fakultät für Psychologie der Universität Basel erlässt unter Vorbehalt der Genehmigung durch den Universitätsrat, gestützt auf § 16
+lit. d des Statuts der Universität Basel vom 12. Dezember 20071), die folgende Ordnung.
 
-i. allgemeine bestimmungen
+I. Allgemeines
 Zweck und Geltungsbereich
-§ 1. Diese Ordnung regelt das Bachelor- und Masterstudium im Fach
-Psychologie an der Philosophisch-Historischen Fakultät (im folgenden:
-Fakultät) der Universität Basel.
+§ 1. Diese Ordnung regelt die in § 5 genannten Bachelor- und Masterstudiengänge an der Fakultät für Psychologie (im Folgenden: Fakultät)
+der Universität Basel.
 2
-Sie gilt für alle Studierenden, die an der Universität Basel Psychologie im Bachelor- und Masterstudium studieren.
+Die Fakultät erlässt in Ergänzung zu dieser Ordnung für jeden Studiengang bzw. jede Vertiefungsrichtung einen Studienplan. Diese sind
+integrierter Bestandteil dieser Ordnung und werden in den Anhängen
+aufgeführt.2)
 3
-Einzelheiten des Studiums sind in der Wegleitung Psychologie (im
-folgenden: Wegleitung) ausgeführt.
-4
-Die Wegleitung wird von der Institutsversammlung des Instituts für
-Psychologie erlassen und von der Fakultät genehmigt.
+Die Ordnung und Studienpläne gelten für alle Studierenden, die an
+der Universität Basel Psychologie im Bachelor- oder Masterstudium
+studieren.
 Verliehene Grade
-§ 2. Die Fakultät verleiht für ein erfolgreiches Bachelorstudium (Basis- und Aufbaustudium) den Grad eines «Bachelor of Science in Psychologie».
+§ 2. Die Fakultät verleiht für ein bestandenes Bachelorstudium den
+Grad «Bachelor of Science in Psychology».
 2
-Die Fakultät verleiht für ein erfolgreiches Masterstudium den Grad
-eines «Master of Science in Psychologie» bzw. ein «Lizentiat in Psychologie». Die Gleichwertigkeit von Master und Lizentiat wird im Abschlusszeugnis ausgewiesen.
+Die Fakultät verleiht für ein bestandenes Masterstudium den Grad
+«Master of Science in Psychology». Dem verliehenen Grad folgt die
+Nennung der gewählten Vertiefungsrichtung.
+Zulassung zum Studium
+§ 3. Die Voraussetzungen und das Verfahren für die Zulassung zum
+Studium sind in der Studierenden-Ordnung der Universität Basel vom
+18. Mai 2005 sowie in den vom Rektorat erlassenen Zulassungsrichtlinien geregelt. Sowohl für das Bachelor- als auch für das Masterstudium
+in Psychologie ist der Nachweis ausreichender Deutschkenntnisse gemäss § 14 Abs. 2 der Studierenden-Ordnung zu erbringen.
 
 1)
-
-Titel in der Fassung des Fakultätsbeschlusses vom 24. 10. 2003 (wirksam seit
-21. 12. 2003).
 2)
-Ingress: Jetzt Fakultät für Psychologie (Fakultätsgründung am 1. 4. 2003).
-3)
+
 SG 440.110.
+§ 1 Abs. 2: Die Anhänge werden hier nicht abgedruckt. Sie können auf der
+Homepage der Universität Basel http://www.unibas.ch unter «Dokumente»
+und «Rechtserlasse» eingesehen werden.
 
 1
-1. 1. 2004 66
+1. 1. 2010 83
 
 446.800
+2
 
 Fakultäten
 
-Zulassung zum Studium
-§ 3. Die Voraussetzungen für die Zulassung zum Studium sind in der
-Studierenden-Ordnung der Universität Basel geregelt.
-2
-Zum Masterstudium wird zugelassen, wer über den an der Universität Basel erworbenen Grad eines «Bachelor of Science in Psychologie»
-verfügt.
+Die Zulassung zum Masterstudium Psychologie setzt grundsätzlich
+einen dem Bachelor of Science in Psychology der Universität Basel
+äquivalenten Abschluss im Umfang von 180 Kreditpunkten voraus,
+welcher an einer von der Universität Basel anerkannten Hochschule
+erworben wurde. Allfällige nähere Zulassungskriterien sind in den jeweiligen Studienplänen geregelt.
 3
-Über die Zulassung von Studierenden zum Masterstudium mit an anderen Universitäten des In- und Auslandes erworbenen Abschlüssen
-oder Kreditpunkten entscheidet der Prüfungsausschuss für den Studiengang Psychologie (im folgenden: Prüfungsausschuss) unter Berücksichtigung übergeordneter Bestimmungen.
+Die Zulassung zum Masterstudium Psychologie erfolgt auf Antrag
+der Prüfungskommission der Psychologischen Fakultät durch das Rektorat.
 4
-Der Prüfungsausschuss kann auf Antrag Studierende zum Masterstudium unter der Voraussetzung zulassen, dass sie während ihres Masterstudiums Lehrveranstaltungen nachholen und Kreditpunkte erwerben
-müssen, welche ihnen zum Bachelor in Psychologie der Universität
-Basel fehlen.
+Inhaberinnen und Inhaber eines Bachelorabschlusses in der Studienrichtung Psychologie einer schweizerischen universitären Hochschule
+werden zum Masterstudium Psychologie ohne zusätzliche Anforderungen zugelassen. Die Prüfungskommission der Fakultät kann jedoch den
+Abschluss des Masterstudiums vom Nachweis zusätzlicher Kenntnisse
+und Fähigkeiten abhängig machen, die im absolvierten Bachelorstudium nicht erworben worden sind. Der Umfang der fehlenden Studienleistungen wird in Kreditpunkten festgelegt und als Auflage verfügt.
 5
+Bei allen übrigen Bachelorabschlüssen einer anerkannten Hochschule wird die Äquivalenz zum Bachelor of Science in Psychology der
+Universität Basel von der Prüfungskommission der Fakultät inhaltlich
+überprüft. Ein Bachelorabschluss berechtigt nur dann zum Masterstudium Psychologie, wenn er im Hochschulsystem seines Erwerbs die Zulassung zu diesem Masterstudium erlaubt. Der Nachweis eines Studienplatzes im entsprechenden Hochschulsystem muss erbracht werden.
+Wird das Masterstudium Psychologie dort nicht angeboten, setzt die
+Prüfungskommission der Fakultät spezielle Auswahlkriterien fest.
+6
+Wird ein Bachelorabschluss von der Prüfungskommission der Fakultät nur teilweise als äquivalent anerkannt, kann der Abschluss des Masterstudiums vom Nachweis zusätzlicher Kenntnisse und Fähigkeiten
+abhängig gemacht werden, die im absolvierten Bachelorstudium nicht
+erworben worden sind. Der Umfang der fehlenden Studienleistungen
+wird in Kreditpunkten festgelegt und als Auflage verfügt. Eine Zulassung zum Masterstudium mit Auflagen gemäss § 16 Abs. 4 der Studierenden-Ordnung ist nur möglich, wenn die Auflagen insgesamt nicht
+mehr als 30 Kreditpunkte betragen.
+7
+Wird ein Bachelorabschluss für die Zulassung zum Masterstudium
+nicht als äquivalent beurteilt, kann die Prüfungskommission der Fakultät eine Zulassung zur Vorbereitung auf das Masterstudium beantragen, um die fehlenden Kenntnisse und Fähigkeiten zu erwerben. Das
+Rektorat kann eine bedingte Zulassung beschliessen. Dabei gelten
+sinngemäss die Bestimmungen für Gaststudierende gemäss § 15 Abs. 2
+der Studierenden-Ordnung.
+8
 Studierende, die an einer anderen Universität oder Hochschule vom
-Studium der Psychologie ausgeschlossen worden sind, sind nicht zum
-Studium der Psychologie an der Universität Basel zugelassen.
-6
-Der Beginn des Bachelorstudiums ist nur im Wintersemester möglich.
+Weiterstudium in Psychologie oder in einem vergleichbaren Studium
+ausgeschlossen worden sind, werden weder zum Bachelor- noch zum
+Masterstudium Psychologie an der Universität Basel zugelassen.
+9
+Den Betroffenen wird der Zulassungsentscheid mittels Verfügung
+mitgeteilt. Die Zulassungsverfügung wird vom Rektorat erlassen.
+10
+Das Bachelorstudium kann nur im Herbstsemester begonnen werden.
 
-ii. studium
+2
+
+Fakultät für Psychologie: Bachelor- und MasterO
+
+446.800
+
+II. Studium
+Umfang der Studiengänge
+§ 4. Für das Bestehen des Bachelorstudiums sind insgesamt 180 Kreditpunkte (KP) zu erwerben. Dies entspricht einer Regelstudienzeit
+von drei Jahren. Bei einem Teilzeitstudium verlängert sich die Studiendauer entsprechend.
+2
+Für das Bestehen des Masterstudiums sind zusätzlich zu den im Bachelorstudium erbrachten Studienleistungen 120 Kreditpunkte zu erwerben. Dies entspricht einer Regelstudienzeit von zwei Jahren. Bei
+einem Teilzeitstudium verlängert sich die Studiendauer entsprechend.
+3
+Die Berechnung der Kreditpunkte richtet sich nach dem European
+Credit Transfer and Accumulation System ECTS. Die Anzahl Kreditpunkte pro Lehrveranstaltung entspricht dem realen Lernaufwand für
+die Studierenden. Als Richtwert wird ein Kreditpunkt für 30 Stunden
+studentischer Arbeitszeit einer bzw. eines durchschnittlichen Studierenden vergeben.
+4
+Der Erwerb der anrechenbaren Kreditpunkte ist im jeweiligen Studienplan geregelt.
+5
+Die Prüfungskommission genehmigt jedes Semester die Anzahl der
+in den Lehrveranstaltungen erwerbbaren Kreditpunkte für alle Bachelor- und Masterstudiengänge an der Fakultät für Psychologie der Universität Basel.
 Studiengänge
-§ 4. Im Fach Psychologie werden zwei aufeinanderfolgende Studiengänge angeboten:
-a) das Bachelorstudium mit einer Regelstudienzeit von drei Jahren
-und
-b) das Masterstudium mit einer Regelstudienzeit von zwei Jahren.
-II.I Bachelorstudium
-§ 5. Das Bachelorstudium gliedert sich in zwei Teile:
-a) das Basisstudium mit einer Regelstudienzeit von einem Jahr und
-b) das Aufbaustudium mit einer Regelstudienzeit von zwei Jahren.
-Aufbau des Basisstudiums
-§ 6. Das Basisstudium beinhaltet Pflichtlehrveranstaltungen in folgenden Modulen:
-a) Allgemeine Psychologie
-b) Entwicklung und Lernen
-c) Klinische Psychologie und Psychotherapie
-d) Statistik und Methodenlehre
-e) Sozialpsychologie
-f) Übungen und Proseminare.
+§ 5. Die Fakultät bietet den folgenden Bachelorstudiengang an
+(BSc):
+– Bachelor of Science in Psychology
 2
-Die Lehrveranstaltungen inkl. Kreditpunkte sind im Kommentierten
-Vorlesungsverzeichnis ausgeführt.
-
+Die Fakultät bietet den folgenden Masterstudiengang an (MSc):
+– Master of Science in Psychology
+Studienpläne und Wegleitungen
+§ 6. Die Fakultät erlässt für jeden Studiengang bzw. für jede Vertiefungsrichtung einen Studienplan. Diese werden vom Universitätsrat
+genehmigt.
 2
-
-Fakultät für Psychologie: Studien- und PrüfungsO
+Die Studienpläne regeln:
+a) nähere Zulassungsregeln,
+b) den Aufbau des Studiengangs in Modulen. Ein Modul versteht sich
+als Zusammenfassung einer oder mehrerer Lehrveranstaltungen,
+deren innere Kohärenz sich aus den Studienzielen ergibt,
+c) die Zuweisung der Leistungsüberprüfungsformen in den Modulen
+gemäss dieser Ordnung,
+d) Anforderungen zum Bestehen des Studiums,
+e) Angaben zur Ermittlung der Abschlussnote.
+3
+In Ergänzung zu den Studienplänen werden in der Wegleitung die
+Pflichtlehrveranstaltungen innerhalb der Module bekannt gegeben.
+Die Wegleitungen werden von der Fakultät genehmigt.
+4
+Weitere Einzelheiten werden im elektronischen Vorlesungsverzeichnis bekannt gegeben.
+3
+1. 1. 2010 83
 
 446.800
 
-Bestehen des Basisstudiums
-§ 7. Das Basisstudium ist bestanden, wenn folgende Kreditpunkte erworben sind:
-a) 10 Kreditpunkte aus der Allgemeinen Psychologie
-b) 10 Kreditpunkte aus Entwicklung und Lernen
-c) 10 Kreditpunkte aus der Klinischen Psychologie und Psychotherapie
-d) 10 Kreditpunkte aus der Statistik und Methodenlehre
-e) 5 Kreditpunkte aus der Sozialpsychologie
-f) 6 Kreditpunkte aus den Übungen und Proseminaren
-2
-Einzelheiten hierzu, insbesondere zu den Pflichtlehrveranstaltungen, sind in der Wegleitung ausgeführt.
-3
-Für das Bestehen des Basisstudiums muss in den Modulen a) bis e) je
-eine benotete und als genügend bewertete Studienleistung erworben
-werden (propädeutische Klausuren).
-4
-Das Bestehen des Basisstudiums ist Voraussetzung zum Eintritt in
-das Aufbaustudium.
+Fakultäten
+
 5
-Das Basisstudium soll innerhalb eines Jahres absolviert werden.
-Über Ausnahmen entscheidet der Prüfungsausschuss auf Antrag.
+
+Die Wegleitungen der Studiengänge dürfen keine Auswahlkriterien
+oder -verfahren einführen, die über die dieser Ordnung oder des jeweiligen Studienplans hinausgehen. Im Streitfall gehen die Bestimmungen
+in der Ordnung und den Studienplänen denjenigen der Wegleitungen
+vor.
+Gliederung
+§ 7. Das Bachelorstudium gliedert sich in:
+a) Modul Propädeutikum im Umfang von 48 KP
+b) weitere Module des Studiengangs im Umfang von 77–98 KP
+c) ein Berufs- oder Forschungspraktikum im Umfang von 10 KP
+d) Teilnahme an psychologischen Untersuchungen im Umfang von
+1 KP
+e) die Bachelorarbeit im Umfang von 8 KP und
+f) einen ausserfakultären Wahlbereich im Umfang von 15–36 KP.
+2
+Das Masterstudium gliedert sich in:
+a) Module des Studiengangs im Umfang der Vorgaben des jeweiligen
+Studienplans
+b) ein Berufs- oder Foschungspraktikum im Umfang von 10 KP
+c) einen ausserfakultären Wahlbereich im Umfang mind. 6 KP
+d) die Masterarbeit im Umfang von 30 KP und
+e) mündliche Masterprüfung im Umfang von 15 KP.
+3
+Die Zuordnung von Kreditpunkten erfolgt nach folgenden Richtwerten:
+a) Propädeutische Vorlesung: 4 KP
+b) Propädeutische Vorlesung mit Übung: 6 KP
+c) Vorlesung: 3 KP
+d) Vorlesung mit Übung: 4 KP
+e) Seminar: 2 KP
+f) Seminar mit Übung: 3 KP
+g) Theorieseminar: 2 KP
+h) Seminarleistung zu Theorieseminar: 2 KP
+i) Teilnahme an psychologischen Untersuchungen: 1 KP
+j) Berufs- oder Forschungspraktikum: 10 KP
+k) Projektseminar: 8 KP
+l) Bachelorarbeit: 8 KP
+m) Masterprojekt: 10 KP
+n) Masterarbeit: 30 KP
+o) Mündliche Masterprüfung: 15 KP.
+4
+Die Zuordnung von Kreditpunkten beim begleiteten Selbststudium
+erfolgt auf der Grundlage des von der Prüfungskommission genehmigten Studienvertrags zwischen Studierenden und Dozierenden.
+
+4
+
+Fakultät für Psychologie: Bachelor- und MasterO
+
+446.800
+
+5
+
+Für tutorielle Tätigkeit sowie Tätigkeit in der studentischen Selbstverwaltung kann die Prüfungskommission auf Basis eines Studienvertrags bis zu 6 KP anrechnen.3)
 6
-Studierenden, welche das Basisstudium nicht bestanden haben, wird
-dies vom Prüfungsausschuss mittels Verfügung mitgeteilt.
-Aufbau des Aufbaustudiums
-§ 8. Das Aufbaustudium umfasst:
-Pflicht- und Wahllehrveranstaltungen in folgenden Modulen bzw.
-psychologischen Teildisziplinen:
-a) Allgemeine Psychologie
-b) Entwicklung und Lernen
-c) Klinische Psychologie und Psychotherapie
-d) Sozial- und Wirtschaftspsychologie
-e) Biologische Psychologie und Neuropsychologie
-f) Statistik und Methodenlehre
-g) Diagnostik und Evaluation
-h) Persönlichkeitspsychologie.
-3
-Studentische Leistungen bzw. schriftliche Arbeiten in folgenden
-Modulen:
-i) Empirisch-Experimentelles Projektseminar (inkl. schriftlichem
-Projektbericht)
-j) Kommunikationstraining und Gesprächsführung
-k) Teilnahme an psychologischen Experimenten
-l) Absolvierung einer zweimonatigen berufspraktischen Tätigkeit
-m) Schriftliche Bachelorarbeit
-n) Wahllehrveranstaltungen aus Fächern ausserhalb der Psychologie.
-4
-Die Lehrveranstaltungen des Aufbaustudiums inkl. Kreditpunkte
-sind im Kommentierten Vorlesungsverzeichnis ausgeführt.
+Eine Übersicht über die Zuordnung der Leistungsüberprüfungsformen zu den Lehr- und Lernformen sowie dem damit verbundenen Erwerb von Kreditpunkten ist im Anhang 14) aufgeführt.
+Bestehen des Bachelor- bzw. des Masterstudiums
+§ 8. Das Bachelorstudium ist bestanden, wenn insgesamt 180 KP gemäss den Vorgaben des Studienplans erworben sind.
 2
+Das Masterstudium ist bestanden, wenn zusätzlich zum Bachelorstudium insgesamt 120 KP gemäss den Vorgaben des jeweiligen Studienplans erworben sind und eine Vertiefungsrichtung gewählt und erfolgreich abgeschlossen wurde.
 
-3
-1. 1. 2004 66
-
-446.800
-
-Fakultäten
-
-Bestehen des Aufbaustudiums
-§ 9. Das Aufbaustudium ist bestanden, wenn folgende Kreditpunkte
-erworben sind:
-a) 8 Kreditpunkte aus der Allgemeinen Psychologie
-b) 8 Kreditpunkte aus Entwicklung und Lernen
-c) 8 Kreditpunkte aus der Klinischen Psychologie und Psychotherapie
-d) 12 Kreditpunkte aus der Sozial- und Wirtschaftspsychologie
-e) 12 Kreditpunkte aus der Biologischen Psychologie und Neuropsychologie
-f) 8 Kreditpunkte aus der Statistik und Methodenlehre
-g) 8 Kreditpunkte aus der Diagnostik und Evaluation
-h) 4 Kreditpunkte aus der Persönlichkeitspsychologie
-i) 10 Kreditpunkte aus dem Empirisch-Experimentellen Projektseminar
-j) 2 Kreditpunkte aus Kommunikationstraining/Gesprächsführung
-k) 1 Kreditpunkt aus der Teilnahme an psychologischen Experimenten
-l) 10 Kreditpunkte aus der Absolvierung inkl. schriftlicher Bestätigung einer zweimonatigen berufspraktischen Tätigkeit
-m) 8 Kreditpunkte aus der angenommenen schriftlichen Bachelorarbeit
-n) 30 Kreditpunkte von Wahllehrveranstaltungen und davon mindestens 15 Kreditpunkte aus Fächern ausserhalb der Psychologie.
-2
-Für das Bestehen des Aufbaustudiums muss in den Modulen a) bis h)
-je eine benotete und als genügend bewertete Studienleistung erworben
-werden.
-3
-Einzelheiten hierzu, insbesondere zu den Pflichtlehrveranstaltungen
-und den zu erwerbenden benoteten Studienleistungen, sind in der Wegleitung ausgeführt. Die Art der Leistungsüberprüfung wird im Kommentierten Vorlesungsverzeichnis bekanntgegeben
-4
-Studierenden, welche das Aufbaustudium bestanden haben, wird der
-Grad eines «Bachelor of Science in Psychologie» verliehen und ein entsprechendes Zeugnis ausgestellt. Es enthält Angaben über erworbene
-Kreditpunkte, Noten, Thema sowie Note der Bachelorarbeit, Namen
-der verantwortlichen Dozentin bzw. des verantwortlichen Dozenten
-der Bachelorarbeit, Wahllehrveranstaltungen und Gesamtnote.
-5
-Studierenden, welche das Aufbaustudium nicht bestanden haben,
-wird dies vom Prüfungsausschuss mittels Verfügung mitgeteilt.
-
-4
-
-Fakultät für Psychologie: Studien- und PrüfungsO
-
-446.800
-
-II.II Masterstudium
-Aufbau des Masterstudiums
-§ 10. Das Masterstudium umfasst folgende Module:
-a) ein Masterprogramm nach Wahl der bzw. des Studierenden
-b) Absolvierung einer zweimonatigen berufspraktischen Tätigkeit
-c) eine schriftliche Masterarbeit
-d) die mündliche Masterprüfung.
-2
-Die Masterprogramme sind in der Wegleitung aufgeführt.
-3
-Die Lehrveranstaltungen der Masterprogramme inkl. Kreditpunkte
-sind im Kommentierten Vorlesungsverzeichnis ausgeführt.
-Bestehen des Masterstudiums
-§ 11. Das Masterstudium ist bestanden, wenn folgende Kreditpunkte
-erworben sind:
-a) 65 Kreditpunkte aus dem gewählten Masterprogramm, wovon
-maximal 30 Kreditpunkte in Lehrveranstaltungen ausserhalb
-der Psychologie oder in psychologischen Lehrveranstaltungen
-ausserhalb des gewählten Masterprogramms erworben werden
-können. Im Masterprogramm müssen zwei mit mindestens
-«genügend» benotete Studienleistungen erworben werden.
-b) 10 Kreditpunkte aus der Absolvierung einer zweimonatigen berufspraktischen Tätigkeit
-c) 30 Kreditpunkte von der angenommenen schriftlichen Masterarbeit im gewählten Masterprogramm
-d) 15 Kreditpunkte von der bestandenen mündlichen Masterprüfung im gewählten Masterprogramm
-2
-Einzelheiten hierzu, insbesondere zu den Pflichtlehrveranstaltungen
-sowie zu den zu erwerbenden benoteten Studienleistungen der Masterprogramme, sind in der Wegleitung ausgeführt. Die Art der Leistungsüberprüfung wird im Kommentierten Vorlesungsverzeichnis bekanntgegeben.
-3
-Studierenden, welche das Masterstudium bestanden haben, wird der
-Grad eines «Master of Science in Psychologie» verliehen und ein entsprechendes Zeugnis ausgestellt. Es enthält Angaben über das gewählte Masterprogramm, erworbene Kreditpunkte, Noten, Thema
-sowie Note der Masterarbeit, Namen der Gutachterinnen bzw. Gutachter der Masterarbeit, Note der mündlichen Masterprüfungen sowie Gesamtnote.
-
-5
-1. 1. 2004 66
-
-446.800
-
-Fakultäten
-
-iii. leistungsüberprüfungen
+III. Leistungsüberprüfungen
 Erwerb von Kreditpunkten
-§ 12. Kreditpunkte werden durch genügende studentische Leistungen bzw. angenommene Arbeiten erworben. Dies sind:
-a) propädeutische Klausuren
-b) Leistungsüberprüfungen in Lehrveranstaltungen und schriftliche
-Arbeiten
-c) tutorielle Tätigkeiten und studentische Selbstverwaltung
-d) Praktika
-e) Bachelorarbeit
-f) Masterarbeit
-g) Masterprüfung.
+§ 9. Kreditpunkte werden durch studentische Leistungen mit genügender Bewertung erworben, wobei für gleiche und ähnliche Studienleistungen nur einmal Kreditpunkte vergeben werden.
 2
-Die Anzahl von Kreditpunkten, die in einer Lehrveranstaltung erworben werden können, werden im Vorlesungsverzeichnis der Universität und im Kommentierten Vorlesungsverzeichnis bekanntgegeben.
-Propädeutische Klausuren
-§ 13. Die Leistungsüberprüfungen der Module a) bis e) im Basisstudium finden durch propädeutische Klausuren statt.
-2
-Die propädeutischen Klausuren im Basisstudium finden am Ende
-der Vorlesungszeit des Sommersemesters statt.
+Die Überprüfung studentischer Leistungen in einer Lerneinheit erfolgt unabhängig von deren Zuordnung zu einem Studiengang für alle
+Studierenden nach den gleichen Prüfungsmodalitäten. Die Überprüfung studentischer Leistungen erfolgt somit durch anbieterbezogene
+Leistungsüberprüfungen oder durch studiengangseigene Leistungsüberprüfungen.5)
 3
-Ihre Dauer kann 60 bis 120 Minuten betragen. Näheres regelt die
-Wegleitung.
-4
-Sie werden benotet.
-5
-Nicht genügende propädeutische Klausuren im Basisstudium können einmal wiederholt werden. Ein zweites Nichtbestehen führt zum
-Ausschluss vom Studium im Fach Psychologie.
-6
-Die Wiederholungsklausuren finden in der Regel in der Woche vor
-Beginn der Vorlesungszeit im Wintersemester statt.
-Leistungsüberprüfungen in Lehrveranstaltungen und schriftliche
-Arbeiten
-§ 14. Die Überprüfung der studentischen Leistungen im Modul f) des
-Basisstudiums, in den Modulen a) bis k) des Aufbaustudiums sowie im
-Modul a) des Masterstudiums findet durch mündliche oder schriftliche
-Leistungsüberprüfungen in Lehrveranstaltungen oder durch schriftliche Arbeiten (z.B. Referate, Fallberichte, Projektarbeit) statt.
-2
-Die Leistungsüberprüfungen liegen in der Verantwortung der jeweiligen Dozentin bzw. des jeweiligen Dozenten.
-3
-Form und Zeitpunkt der Leistungsüberprüfungen werden im Kommentierten Vorlesungsverzeichnis sowie zu Beginn von Lehrveranstaltungen bekanntgegeben.
-4
-Ausser den benoteten Leistungsüberprüfungen in den Modulen a)
-bis h) des Aufbaustudiums sowie in Modul a) des Masterstudiums, werden Leistungsüberprüfungen in Lehrveranstaltungen und schriftliche
-Arbeiten mit bestanden/nicht bestanden bewertet. Näheres regelt die
-Wegleitung.
+Es müssen alle Propädeutischen Klausuren abgelegt worden sein,
+bevor Kreditpunkte ausserhalb des Propädeutischen Moduls erworben
+werden können. Ausgenommen von dieser Regelung sind Kreditpunkte im Einführungsmodul und Kreditpunkte im ausserfakultären
+Wahlbereich.
 
-6
+3)
 
-Fakultät für Psychologie: Studien- und PrüfungsO
-
-446.800
+§ 7 Abs. 5: Für Tätigkeiten in der studentischen Selbstverwaltung gilt, dass max.
+6 KP für das Bachelor- und Masterstudium zusammen angerechnet werden
+können.
+4)
+§ 7 Abs. 6: Siehe Fussnote 2.
+5)
+§ 9 Abs. 2: Eine studiengangseigene Leistungsüberprüfung kommt bei derjenigen Lehrveranstaltung zum Zuge, die aus dem eigenen Angebot des betreffenden Studiengangs stammt und deren Modalitäten die eigene Studienordnung
+bestimmt. Die anbieterbezogene Leistungsüberprüfung kommt bei Lehrveranstaltungen anderer Anbieter zum Zuge. Ihre Modalitäten bestimmt der jeweilige Anbieter.
 
 5
-
-Nicht genügende Leistungsüberprüfungen in Lehrveranstaltungen
-oder nicht angenommene schriftliche Arbeiten können wiederholt
-werden.
-6
-Eine Wiederholung nicht genügender Leistungsüberprüfungen in
-Lehrveranstaltungen ist erst bei der nächsten Durchführung der Lehrveranstaltung möglich.
-Tutorielle Tätigkeiten und studentische Selbstverwaltung
-§ 15. Kreditpunkte der Module a) bis h) des Aufbaustudiums sowie
-des Moduls a) des Masterstudiums können im Umfang von maximal
-6 Kreditpunkten durch studentische Leistungen für tutorielle Tätigkeit
-oder studentische Selbstverwaltung ersetzt werden. Näheres regelt die
-Wegleitung.
-Praktika
-§ 16. Der Erwerb der Kreditpunkte für Praktika des Moduls l) des
-Aufbaustudiums sowie des Moduls b) des Masterstudiums setzt eine
-schriftliche Bestätigung voraus. Näheres regelt die Wegleitung.
-Bachelorarbeit
-§ 17. Das Thema der Bachelorarbeit wird zwischen einem habilitierten Mitglied des Instituts für Psychologie und der Studentin bzw. dem
-Studenten vereinbart. Ausnahmen sind vom Prüfungsausschuss zu genehmigen.
-2
-Spätester Abgabetermin für die Bachelorarbeit ist der 15. Mai jeden
-Jahres.
-3
-Die Dozentin bzw. der Dozent, die bzw. der das Thema der Arbeit gestellt hat, entscheidet bis spätestens 10 Wochen nach Abgabe der Bachelorarbeit über die grundsätzliche Annahme der Arbeit, und macht
-eventuelle Auflagen für eine Überarbeitung.
-4
-Eine angenommene Bachelorarbeit wird von der Dozentin bzw. dem
-Dozenten, die bzw. der das Thema der Arbeit gestellt hat, benotet.
-5
-Eine nicht angenommene Bachelorarbeit kann einmal mit einem
-neuen Thema wiederholt werden. Ein zweites Nichtbestehen führt zum
-Ausschluss vom Studium im Fach Psychologie.
-Masterarbeit
-§ 18. Das Thema der Masterarbeit wird zwischen einem habilitierten
-Mitglied des Instituts für Psychologie und der Studentin bzw. dem Studenten vereinbart. Ausnahmen sind vom Prüfungsausschuss zu genehmigen.
-2
-Späteste Abgabetermine für die Masterarbeit sind der 1. Juni und der
-1. Dezember jeden Jahres.
-3
-Die Masterarbeit wird zweifach schriftlich begutachtet und benotet.
-
-7
-1. 1. 2004 66
+1. 1. 2010 83
 
 446.800
 
@@ -342,190 +254,419 @@ Fakultäten
 
 4
 
-Das Erstgutachten übernimmt die Dozentin bzw. der Dozent, die
-bzw. der das Thema der Arbeit gestellt hat. Über Ausnahmen entscheidet der Prüfungsausschuss.
-5
-Der Prüfungsausschuss benennt die Zweitgutachterin bzw. den
-Zweitgutachter.
-6
-Die schriftlichen Gutachten sind spätestens 3 Monate nach Abgabe
-der Arbeit vorzulegen.
-7
-Der Notendurchschnitt der beiden Gutachten bildet die Note der
-Masterarbeit.
-8
-Ergeben sich in der Beurteilung Differenzen zwischen den beiden
-Gutachten, die grösser sind als eine Note, beschliesst der Prüfungsausschuss über die definitive Festsetzung der Note.
-9
-Eine nicht angenommene Masterarbeit kann einmal mit einem
-neuen Thema wiederholt werden. Ein zweites Nichtbestehen führt zum
-Ausschluss vom Studium im Fach Psychologie.
-Masterprüfung
-§ 19. Die Masterprüfung besteht aus einer 30-minütigen mündlichen
-Prüfung im gewählten Masterprogramm.
-2
-Voraussetzung für die Zulassung zur Masterprüfung ist die angenommene Masterarbeit.
-3
-Die Masterprüfung wird von einer Prüferin bzw. einem Prüfer in Gegenwart einer Beisitzerin bzw. eines Beisitzers abgenommen und benotet.
-4
-Prüfende sind habilitierte Mitglieder des Instituts für Psychologie.
-Ausnahmen sind von der Institutsversammlung zu genehmigen. Zum
-Beisitz darf nur bestellt werden, wer ein Universitätsstudium im Fach
-Psychologie vergleichbar einem Master-/Lizentiats-/Diplomstudium
-abgeschlossen hat.
-5
-Die Masterprüfung findet jeweils spätestens bis zum Ende des Sommersemesters bzw. des Wintersemesters statt, das heisst bis zum
-31. März bzw. bis zum 30. September.
-6
-Eine nicht bestandene Masterprüfung kann einmal wiederholt werden. Die Wiederholung findet in der Regel zum nächstmöglichen Prüfungstermin statt. Ein zweites Nichtbestehen führt zum Ausschluss
-vom Studium im Fach Psychologie.
-
-8
-
-Fakultät für Psychologie: Studien- und PrüfungsO
-
-446.800
-
+Die Überprüfung studentischer Leistungen erfolgt durch folgende
+Arten der Leistungsüberprüfung:
+a) Propädeutische Klausur
+b) Mündliche oder schriftliche Leistungsnachweise in einzelnen
+Lehrveranstaltungen
+c) Lehrveranstaltungsbegleitende Leistungsüberprüfungen
+d) Leistungsnachweis für die Teilnahme an psychologischen Untersuchungen
+e) Leistungsnachweis von Berufs- und Forschungspraktika
+f) Leistungsüberprüfungen gemäss Studienvertrag
+g) Bachelorarbeit
+h) Masterarbeit
+i) Mündliche Masterprüfung
 Leistungsbewertung
-§ 20. Studentische Leistungen werden mit bestanden/nicht bestanden oder mit einer Note bewertet.
+§ 10. Studentische Leistungen werden durch die Dozierenden nach
+dem Prinzip «bestanden» / «nicht bestanden» (pass / fail) oder mit einer
+Note bewertet.
 2
-Die Noten für die studentischen Leistungen werden von den jeweiligen Prüfenden festgesetzt.
+Die Notenskala reicht von 6 bis 1, wobei für das Bestehen mindestens
+die Note 4 erreicht werden muss.
 3
-Zur Festlegung der Noten ist der folgende Notenschlüssel zu verwenden:
-6,0 «hervorragend»
+Die Benotung einer Leistungsüberprüfung erfolgt in ganzen oder
+halben Noten. Dabei wird folgender Notenschlüssel verwendet:
+6 «hervorragend»
 5,5 «sehr gut»
-5,0 «gut»
+5 «gut»
 4,5 «befriedigend»
-4,0 «ausreichend»
-3,5 bis 1,0 «nicht ausreichend» bis in jeder Hinsicht «ungenügend».
+4 «genügend»
+3,5 «knapp ungenügend»
+3 «ungenügend»
+2,5 «schlecht»
+2 «sehr schlecht»
+1,5 «keine erkennbare Leistung»
+1 «keine Leistung»
 4
-Bei einer Note von 4,0 und höher gilt die Leistung als genügend,
-Noten unter 4,0 gelten als nicht genügend.
+Notendurchschnitte werden auf zwei Kommastellen gerundet. Halbe
+Hundertstel werden aufgerundet. Ein Durchschnitt kleiner als 4 ist ungenügend.
 5
-Innerhalb von Modulen erbrachte genügende bzw. angenommene
-Leistungsüberprüfungen, und gegebenenfalls deren Noten, können
-nicht wiederholt oder durch andere Leistungsüberprüfungen bzw.
-Noten ersetzt werden.
-Festlegung der Gesamtnote für das Bachelorstudium
-§ 21. Die Festlegung der Gesamtnote für das Bachelorstudium ergibt
-sich aus dem arithmetischen Mittel folgender vierzehn Noten:
-a) den fünf Noten der propädeutischen Klausuren der Module a)
-bis e) des Basisstudiums
-b) den acht Noten der benoteten Leistungsüberprüfungen der Module a) bis k) des Aufbaustudiums und
-c) der Note der Bachelorarbeit.
-2
-Bei der Berechnung der Mittelwerte werden Dezimalstellen von 01
-bis 24 oder von 75 bis 99 zu «0» und Dezimalstellen von 25 bis 74 zu «5»
-gerundet.
-Festlegung der Gesamtnote für das Masterstudium
-§ 22. Die Festlegung der Gesamtnote für das Masterstudium ergibt
-sich aus dem arithmetischen Mittel folgender vier Noten:
-a) den beiden Noten der benoteten Leistungsüberprüfungen des
-Moduls a) des Masterstudiums
-b) der zweifach gewichteten Note der Masterarbeit und
-c) der Note der Masterprüfung.
-2
-Bei der Berechnung der Mittelwerte werden Dezimalstellen von 01
-bis 24 oder von 75 bis 99 zu «0» und Dezimalstellen von 25 bis 74 zu «5»
-gerundet.
+Die Errechnung der Abschlussnote des Studiums ist im jeweiligen
+Studienplan geregelt. Die Abschlussnote wird auf Zehntel-Note gerundet.
+6
+Bei Wiederholung der Propädeutischen Klausur gemäss § 11 Abs. 9,
+der Masterarbeit gemäss § 18 Abs. 8 sowie der Masterprüfung § 19
+Abs. 7 zählt die bessere Note.
 
+6
+
+Fakultät für Psychologie: Bachelor- und MasterO
+
+446.800
+
+Propädeutische Klausur
+§ 11. Die Leistungsüberprüfungen zu den Propädeutischen Vorlesungen finden durch Propädeutische Klausuren statt.
+2
+Studierende müssen sich für die Propädeutischen Klausuren anmelden. Die Anmeldung erfolgt direkt durch das Belegen der Propädeutischen Vorlesungen. Eine An- oder Abmeldung ist nach Ablauf der Belegfrist nicht mehr möglich. Ausnahmen werden im Rahmen der Härtefallregelung in § 28 behandelt.
+3
+Propädeutische Klausuren werden benotet.
+4
+Propädeutische Klausuren finden schriftlich statt.
+5
+Die Dauer der Propädeutischen Klausur beträgt zwischen 60 und 120
+Minuten.
+6
+Propädeutische Klausuren finden jährlich, jeweils am Ende der Vorlesungszeit des zweiten Semesters statt.
+7
+Propädeutische Klausuren werden von den für die entsprechenden
+Vorlesungen zuständigen Dozierenden gestellt und benotet.
+8
+Bleibt eine Studentin oder ein Student entgegen den Voraussetzungen von § 11 Abs. 2 einer Propädeutischen Klausur fern, so gilt diese als
+nicht bestanden und wird mit «nicht erschienen» bewertet. Der bzw. die
+Studierende ist automatisch zur Wiederholungsprüfung angemeldet.
 9
-1. 1. 2004 66
+Nicht bestandene Propädeutische Klausuren können einmal wiederholt werden. Studierende, die im ersten Versuch nicht bestanden
+haben, sind automatisch zur Wiederholungsprüfung angemeldet. Der
+Wiederholungstermin erfolgt spätestens am Ende der Semesterferien
+des Frühjahrsemesters. Bleibt eine Studentin oder ein Student entgegen den Voraussetzungen von § 11 Abs. 2 einer Wiederholungsprüfung
+fern, so gilt diese als nicht bestanden und wird mit «nicht erschienen»
+bewertet.
+10
+Ein zweites Nichtbestehen einer Propädeutischen Klausur führt zum
+Ausschluss vom Studium der Psychologie in der Schweiz. Das zweite
+Nichtbestehen wird von der Fakultät verfügt und ergeht getrennt von
+einer allfälligen Ausschlussverfügung.
+11
+Einzelheiten zu Form, Dauer und Zeitpunkt der Propädeutischen
+Klausur sowie zum Zeitpunkt der Wiederholung werden den Studierenden im Vorlesungsverzeichnis frühzeitig bekannt gegeben.
+Mündliche oder schriftliche Leistungsnachweise in einzelnen Lehrveranstaltungen
+§ 12. Leistungsüberprüfungen in Lehrveranstaltungen wie Vorlesungen und Vorlesungen mit Übungen erfolgen durch mündliche und/oder
+schriftliche Leistungsnachweise.
+2
+Die lehrveranstaltungsbegleitenden Leistungsüberprüfungen liegen
+in der Verantwortung der bzw. des für die Lehrveranstaltung zuständigen Dozierenden.
+
+7
+1. 1. 2010 83
 
 446.800
 
 Fakultäten
 
-Verschiebung, Verhinderung und Fernbleiben
-§ 23. Ein Antrag auf Verschiebung von Prüfungen oder Abgabeterminen ist unter Geltendmachung des Vorliegens triftiger Gründe
-schriftlich spätestens drei Tage vor dem jeweiligen Prüfungs- bzw. Abgabetermin beim Prüfungsausschuss einzureichen.
-2
-Bei Verhinderung aus gesundheitlichen Gründen ist dem Prüfungsausschuss spätestens drei Tage nach dem jeweiligen Prüfungs- bzw. Abgabetermin ein ärztliches Zeugnis vorzulegen.
 3
-Bleibt eine Studentin oder ein Student entgegen den in Abs. 1 oder
-Abs. 2 genannten Voraussetzungen einer Prüfung fern, so gilt die Prüfung als nicht bestanden und wird mit der Note 1.0 bewertet.
-Unlauteres Prüfungsverhalten
-§ 24. Falls eine Studentin bzw. ein Student eine Prüfung mit unlauteren Mitteln beeinflusst oder zu beeinflussen versucht, gilt die betreffende Prüfung als nicht bestanden und wird mit der Note 1.0 bewertet.
+
+Mündliche bzw. schriftliche Leistungsnachweise finden semesterweise statt; die Anmeldung erfolgt mit dem Belegen der Lehrveranstaltung. Sollten die Studierenden diese nicht absolvieren wollen, ist bis
+Ende der Belegfrist eine Abmeldung der bzw. dem zuständigen Dozierenden mitzuteilen. Nach Ablauf der Belegfrist ist eine Abmeldung
+nicht mehr möglich. Das Nicht-Erscheinen ohne Abmeldung wird in
+der Datenabschrift mit dem Eintrag «Nicht Angetreten» vermerkt.
+4
+Mündliche Leistungsnachweise werden von den für die Lehrveranstaltung zuständigen Dozierenden in Gegenwart einer fachlich qualifizierten Beisitzerin bzw. eines fachlich qualifizierten Beisitzers abgenommen. Sie dauern zwischen 15 und 30 Minuten.
+5
+Schriftliche Leistungsnachweise werden von den für die Lehrveranstaltung zuständigen Dozierenden durchgeführt. Sie dauern zwischen
+45 und 120 Minuten.
+6
+Die Bewertung erfolgt durch die für die Lehrveranstaltung zuständigen Dozierenden nach dem Prinzip «bestanden» / «nicht bestanden»
+(pass / fail) oder mit Note.
+Lehrveranstaltungsbegleitende Leistungsüberprüfungen
+§ 13. Lehrveranstaltungsbegleitende Leistungsüberprüfungen finden für folgende Lehrveranstaltungsformen statt:
+a) Seminar
+b) Seminar mit Übung
+c) Theorieseminar
+d) Seminarleistung zu Theorieseminar
+e) Projektseminar
+f) Masterprojekt
+Die lehrveranstaltungsbegleitende Leistungsüberprüfung erfolgt bei
+Seminaren, Seminaren mit Übung, Theorieseminaren, Projektseminaren und Masterprojekten durch aktive Beteiligung insbesondere in
+Form von Referaten, Essays, Übungsaufgaben oder Durchführung von
+psychologischen Untersuchungen.
 2
-Die Einreichung eines Plagiats, insbesondere die unbefugte Verwertung unter Anmassung der Autorenschaft, führt zur Nichtannahme der
-Bachelorarbeit bzw. der Masterarbeit. In diesem Fall entscheidet der
-Prüfungsausschuss, ob eine neue Arbeit eingereicht werden kann.
-Anrechnung von Studien- und Prüfungsleistungen
-§ 25. Studien- und Prüfungsleistungen sowie Kreditpunkte, welche
-im Fach Psychologie oder in einem anderen Fach an einer anderen Universität oder Fakultät erworben wurden, werden angerechnet, soweit
-sie gleichwertig sind. Dabei ist kein schematischer Vergleich, sondern
-eine Gesamtbetrachtung und Gesamtbewertung vorzunehmen. Die
-Studierenden haben die für die Anrechnung erforderlichen Unterlagen
-vorzulegen. Über die Anrechnung entscheidet der Prüfungsausschuss
-auf Antrag.
+Lehrveranstaltungsbegleitende Leistungsüberprüfungen bei Seminaren, Seminaren mit Übung, Theorieseminaren, Projektseminaren
+und Masterprojekten werden mit «bestanden»/«nicht bestanden»
+(pass/fail) bewertet.
+3
+Lehrveranstaltungsbegleitende Leistungsüberprüfungen bei Seminarleistungen zu Theorieseminaren werden benotet.
+4
+Lehrveranstaltungsbegleitende Leistungsüberprüfungen finden
+während der Lehrveranstaltung oder im Anschluss daran statt.
+5
+Die lehrveranstaltungsbegleitenden Leistungsüberprüfungen liegen
+in der Verantwortung der für die Lehrveranstaltung zuständigen Dozierenden.
+6
+Studierende sind mit dem Belegen der Lehrveranstaltung automatisch zur lehrveranstaltungsbegleitenden Leistungsüberprüfung angemeldet. Sollten die Studierenden diese nicht absolvieren wollen, ist bis
+Ende der Belegfrist eine Abmeldung der bzw. dem zuständigen Dozierenden mitzuteilen. Nach Ablauf der Belegfrist ist eine Abmeldung
+nicht mehr möglich. Das Nicht-Erscheinen ohne Abmeldung wird in
+der Datenabschrift mit dem Eintrag «Nicht Angetreten» vermerkt.
+8
+
+Fakultät für Psychologie: Bachelor- und MasterO
+
+446.800
+
+7
+
+Form, Umfang, Bewertungsform und Zeitpunkt der lehrveranstaltungsbegleitenden Leistungsüberprüfungen werden frühzeitig im Vorlesungsverzeichnis bekannt gegeben.
+Leistungsüberprüfungen bei Teilnahme an psychologischen
+Untersuchungen
+§ 14. Der Nachweis der erbrachten Teilnahme an psychologischen
+Untersuchungen im Umfang von 20 Stunden wird mittels eines von den
+Untersuchungsbetreuern unterschriebenen Formulars bestätigt.
+Leistungsüberprüfungen bei Berufs- und Forschungspraktika
+§ 15. Im Bachelorstudium und im Masterstudium müssen je ein
+2-monatiges Praktikum absolviert werden, wofür je 10 Kreditpunkte
+gutgeschrieben werden.
 2
-Im Rahmen der Entscheidungskompetenz des Prüfungsausschusses
-über die Anrechnung von Studien- und Prüfungsleistungen sind die zuständigen Fachvertreterinnen bzw. Fachvertreter zu hören.
-Härtefälle
-§ 26. In Härtefällen kann der Prüfungsausschuss Ausnahmen von
-den in dieser Ordnung genannten Regelungen gewähren.
+Auf jeder Stufe beträgt der zeitliche Aufwand für das Praktikum 300
+Stunden. Dabei ist es grundsätzlich möglich, diesen Umfang auch in
+Form eines Teilzeitpraktikums zu erbringen. Der Beschäftigungsgrad
+muss jedoch mindestens 50% betragen.
+3
+Auf jeder Stufe muss das Praktikum von einem Psychologen mit Universitätsabschluss betreut werden. Kann diese Betreuung nicht gewährleistet werden, muss ein schriftlicher Antrag an die Prüfungskommission für eine Ausnahmebewilligung gestellt werden.
+4
+Anstelle eines Berufspraktikums besteht auf jeder Stufe die Möglichkeit eines Forschungspraktikums. Ein Forschungspraktikum sollte
+nach Möglichkeit ausserhalb der Psychologischen Fakultät absolviert
+werden. Fakultätssinterne Forschungspraktika sind schriftlich als Ausnahme durch die Prüfungskommission zu bewilligen.
+5
+Auf jeder Stufe gilt das Berufs- bzw. Forschungspraktikum als bestanden wenn:
+a) im Zeitraum von mindestens 2 Monaten 300 Stunden absolviert
+wurden,
+b) ein Praktikumsbericht im Umfang von 2–3 Seiten verfasst wird,
+der durch Angaben zu Art der Tätigkeit und neu erworbenen bzw.
+vertieften psychologischen Kenntnissen und Fertigkeiten die erlebte Praxis theoretisch reflektiert, und
+c) der Bericht zusammen mit der Praktikumsbestätigung beim Sekretariat des Studiendekanats eingereicht wird.
+Leistungsüberprüfungen gemäss Studienvertrag
+§ 16. Studentische Leistungen können ausserhalb von Lehrveranstaltungen erbracht werden, insbesondere durch Projekte ausserhalb von
+Lehrveranstaltungen, tutorielle Tätigkeit oder Tätigkeit in der studentischen Selbstverwaltung.
+2
+Die Anmeldung zu einer studentischen Leistung ausserhalb von
+Lehrveranstaltungen erfolgt durch einen Studienvertrag.
+
+9
+1. 1. 2010 83
+
+446.800
+
+Fakultäten
+
+3
+
+Der Studienvertrag legt den verantwortlichen Dozenten bzw. die verantwortliche Dozentin, das Thema, den Inhalt und Umfang, den Beginn sowie die Dauer, allfällige Überarbeitungs- und Wiederholungsmöglichkeiten, die Anzahl erwerbbarer Kreditpunkte sowie die Anrechnung in einem bestimmten Modul fest. Er wird vom Studierenden,
+dem verantwortlichen Dozenten bzw. der verantwortlichen Dozentin
+sowie vom bzw. von der Vorsitzenden der Prüfungskommission vor Beginn unterschrieben.
+4
+Studentische Leistungen ausserhalb von Lehrveranstaltungen werden mit «bestanden»/«nicht bestanden» (pass/fail) bewertet.
+Bachelorarbeit
+§ 17. Vor Beginn der Erarbeitung einer Bachelorarbeit wird zwischen einem habilitierten Mitglied der Psychologischen Fakultät, der
+bzw. dem betreuenden Assistierenden und der Studentin bzw. dem Studenten ein Studienvertrag für die Bachelorarbeit abgeschlossen und
+gemeinsam unterschrieben. Der Studienvertrag regelt das Thema, die
+formalen Bestimmungen und den Abgabetermin der Bachelorarbeit.
+2
+Voraussetzung für den Beginn der Bachelorarbeit ist ein erfolgreich
+absolviertes empirisches Projektseminar.
+3
+Die Bachelorarbeit muss im Frühjahrsemester am 15. April und im
+Herbstsemester am 15. Oktober eines Jahres abgegeben werden. Der
+Abgabetermin kann per schriftlichen Antrag bis zwei Wochen vor Abgabetermin an die Prüfungskommission ein Mal um einen Monat verlängert werden.
+4
+Bei einer Nicht-Abgabe der Bachelorarbeit gilt diese als nicht bestanden.
+5
+Vor der Abgabe muss die Bachelorarbeit in zweifacher Ausführung
+sowie der Studienvertrag zuerst im Sekretariat des Studiendekanats abgestempelt und registriert werden. Danach ist sie der Betreuerin bzw.
+dem Betreuer und dem habilitierten Mitglied der Psychologischen Fakultät direkt einzureichen.
+6
+Spätestens 10 Wochen nach dem Abgabetermin der Bachelorarbeit
+gemäss Studienvertrag erfolgt die Benotung in Absprache zwischen
+der bzw. dem Assistierenden und der bzw. dem verantwortlichen habilitierten Mitglied der Psychologische Fakultät. Das Gutachten wird der
+Studentin resp. dem Studenten vom Studiendekanat zugestellt.
+7
+Bei einer ungenügend benoteten Bachelorarbeit kann eine zweite
+Bachelorarbeit zu einem neuen Thema erstellt werden.
+8
+Ein zweites Nichtbestehen einer Bachelorarbeit führt zum Ausschluss vom Studium der Psychologie. Der Ausschluss wird von der Fakultät mittels Verfügung mitgeteilt.
 
 10
 
-Fakultät für Psychologie: Studien- und PrüfungsO
+Fakultät für Psychologie: Bachelor- und MasterO
 
 446.800
 
-iv. zuständigkeiten
-Prüfungsausschuss
-§ 27. Der Prüfungsausschuss besteht aus vier Mitgliedern des Instituts für Psychologie. Die bzw. der Vorsitzende des Prüfungsausschusses
-muss eine hauptamtliche Professorin bzw. ein hauptamtlicher Professor sein, die Stellvertreterin bzw. der Stellvertreter muss der Gruppierung der Professorinnen und Professoren angehören. Hinzu kommt ein
-Mitglied aus der Gruppierung der Assistierenden oder der Lehrbeauftragten sowie eine Studierende bzw. ein Studierender.
+Masterarbeit
+§ 18. In der gewählten Vertiefungsrichtung wird eine schriftliche
+Masterarbeit verfasst.
 2
-Die Mitglieder werden von der Institutsversammlung des Instituts
-für Psychologie für eine Dauer von zwei Jahren gewählt. Wiederwahl
-ist möglich.
+Vor Beginn der Erarbeitung einer Masterarbeit wird zwischen einem
+habilitierten Mitglied der Psychologischen Fakultät, einer weiteren
+Gutachterin bzw. einem weiteren Gutachter und der Studentin bzw.
+dem Studenten ein Studienvertrag für die Masterarbeit abgeschlossen
+und gemeinsam unterschrieben. Der Studienvertrag regelt das Thema
+und die formalen Bestimmungen der Masterarbeit.
 3
-Die Fakultät kann ein weiteres Mitglied mit beratender Stimme delegieren.
+Die Masterarbeit muss im Frühjahrsemester am 1. April und im
+Herbstsemester am 15. Oktober abgegeben werden. Der Abgabetermin kann per schriftlichen Antrag bis zwei Wochen vor Abgabetermin
+an die Prüfungskommission ein Mal um einen Monat verlängert werden.
 4
-Der bzw. dem Vorsitzenden des Prüfungsausschusses können einzelne Aufgaben durch den Prüfungsausschuss übertragen werden.
+Bei einer Nicht-Abgabe der Masterarbeit gilt diese als nicht bestanden.
 5
-Der Prüfungsausschuss achtet darauf, dass die Bestimmungen der
-Studien- und Prüfungsordnung eingehalten werden.
+Vor der Abgabe muss die Masterarbeit, in zweifacher Ausführung,
+sowie der Studienvertrag zuerst im Sekretariat des Studiendekanats abgestempelt und registriert werden. Danach ist sie den beiden Gutachtenden direkt einzureichen.
 6
-Die Mitglieder des Prüfungsausschusses haben das Recht der Einsicht in die Prüfungsunterlagen und bei Zustimmung der zu prüfenden
-Kandidatin bzw. des zu prüfenden Kandidaten das Recht, der Abnahme von Prüfungen beizuwohnen.
+Die beiden Gutachtenden verfassen ein schriftliches Gutachten und
+benoten die Arbeit bis spätestens 6 Wochen nach Abgabefrist gemäss
+Abs. 3. Beide Gutachten werden der Studentin resp. dem Studenten
+vom Studiendekanat zugestellt.
 7
-Der Prüfungsausschuss trägt Verantwortung dafür, dass die Termine
-für die Prüfungen und sonstige die Organisation der Prüfungen betreffende Information rechtzeitig bekanntgegeben werden.
-
-v. rechtsmittel
-Verfügungen
-§ 28. Verfügungen sind den Betroffenen begründet, schriftlich und
-mit einer Rechtsmittelbelehrung versehen, mitzuteilen.
-Rekurs
-§ 29. Verfügungen nach Massgabe dieser Ordnung können gemäss
-§ 27 des Universitätsgesetzes bei der vom Universitätsrat eingesetzten
-Rekurskommission angefochten werden. Die Entscheide der Rekurskommission in Examenssachen sind endgültig.
+Der auf halbe Noten gerundete Notendurchschnitt der beiden Gutachten bildet die Note der Masterarbeit. Bei Gutachten, die um eine
+halbe Note voneinander abweichen, legen die beiden Gutachter die
+Note gemeinsam fest. Ergeben sich in der Beurteilung Differenzen zwischen den beiden Gutachten, die grösser sind als eine halbe Note, oder
+kann keine Einigung erreicht werden, beschliesst die Prüfungskommission über die definitive Festsetzung der Note.
+8
+Das Nichtbestehen einer Masterarbeit wird der bzw. dem Studierenden von der Fakultät mit einer Begründung und gestützt auf die beiden
+Gutachten mit Kopie an die Prüfungskommission schriftlich mitgeteilt.
+9
+Ist die Note der Masterarbeit ungenügend, so kann sie im kommenden Semester noch einmal zu einem neuen Thema geschrieben werden.
+Ein zweites Nichtbestehen führt zum Ausschluss vom Studium der Psychologie. Der Ausschluss wird von der Fakultät verfügt.
+Masterprüfung
+§ 19. Die Masterprüfung besteht aus einer 30-minütigen mündlichen
+Prüfung in der gewählten Vertiefungsrichtung. Prüfungsinhalte werden
+durch die verantwortlichen Professorinnen bzw. Professoren der jeweiligen Vertiefungsrichtung festgelegt und frühzeitig kommuniziert.
+2
+Die Masterprüfung findet zwei Mal jährlich statt und setzt eine fristgerechte Anmeldung voraus.
+3
+Voraussetzung für die Zulassung zur Masterprüfung ist die bestandene Masterarbeit.
 
 11
-1. 1. 2004 66
+1. 1. 2010 83
 
 446.800
 
 Fakultäten
 
-vi. übergangsbestimmungen
-Gültigkeit
-§ 30. Diese Studien- und Prüfungsordnung gilt für alle Studierenden,
-die ihr Bachelor- und Masterstudium im Fach Psychologie an der Universität Basel im Wintersemester 2001/2002 oder später beginnen.
-2
-Studierende, die vor dem 1. Oktober 2001 ein Hauptfachstudium im
-Fach Allgemeine Psychologie oder im Fach Klinische Psychologie begonnen haben, können ihr Studium gemäss der «Studienordnung Psychologie» der Philosophisch-Historischen Fakultät vom 24. Juli 1996
-absolvieren.
-3
-Studierende, die ein Hauptfachstudium gemäss der «Studienordnung
-Psychologie» vom 24. Juli 1996 studieren, können beim Prüfungsausschuss bis zum 1. November 2001 beantragen, nach dieser neuen Studien- und Prüfungsordnung mit ihrem Studium fortzufahren.
+4
 
-vii. schlussbestimmungen
-Inkrafttreten
-§ 31. Diese Studien- und Prüfungsordnung ist zu publizieren; sie wird
-am 1. Oktober 2001 wirksam. Auf den gleichen Zeitpunkt wird die
-«Studienordnung Psychologie» der Philosophisch-Historischen Fakultät vom 24. Juli 1996 aufgehoben.
+Die Masterprüfung wird von einer Prüferin bzw. einem Prüfer in Gegenwart einer Beisitzerin bzw. eines Beisitzers abgenommen und benotet.
+5
+Prüfende sind habilitierte Mitglieder der Psychologischen Fakultät.
+Ausnahmen sind von der Fakultätsversammlung zu genehmigen. Beisitzende müssen ein Universitätsstudium im Fach Psychologie auf der
+Stufe eines Masterstudiums abgeschlossen haben.
+6
+Eine nicht bestandene Masterprüfung kann einmal wiederholt werden. Die Wiederholung findet zum nächstmöglichen Prüfungstermin
+statt. Ein zweites Nichtbestehen führt zum Ausschluss vom Studium im
+Fach Psychologie. Der Ausschluss wird von der Fakultät mittels Verfügung mitgeteilt.
+7
+Bleibt eine Studentin oder ein Student einer Masterprüfung fern, so
+gilt diese als nicht bestanden und wird mit «nicht erschienen» bewertet.
+Ausnahmen werden im Rahmen der Härtefallregelung in § 28 behandelt.
+Bachelor- und Masterurkunde
+§ 20. Wer das Bachelor- bzw. Masterstudium gemäss § 8 bestanden
+hat, erhält eine von der Dekanin bzw. dem Dekan unterzeichnete Urkunde, aus welcher der studierte Studiengang sowie die Abschlussnote
+hervorgehen. Die Urkunde wird mit dem Siegel der Fakultät versehen.
+Damit wird der Grad eines Bachelor of Science in Psychology bzw.
+Master of Science in Psychology verliehen.
+Zeugnis und Diploma Supplement
+§ 21. Die erbrachten Studienleistungen werden in einem Zeugnis
+aufgeführt, in welchem die besuchten Lehrveranstaltungen, die dafür
+erworbenen Kreditpunkte und Noten, der Titel der Bachelor- bzw. der
+Masterarbeit sowie die Bachelor- bzw. Masternote detailliert ausgewiesen sind.
+2
+Den Studierenden wird zusätzlich ein Diploma Supplement ausgehändigt.
+Hilfsmittel für Leistungsüberprüfungen
+§ 22. Wenn für Leistungsüberprüfungen Hilfsmittel vorgesehen sind,
+müssen diese von den jeweiligen Prüfenden frühzeitig vor Beginn der
+Leistungsüberprüfung angegeben werden.
+2
+Sind aus medizinischen Gründen besondere Hilfsmittel oder Massnahmen erforderlich, müssen diese bei der Anmeldung zur Leistungsüberprüfung der Dozentin bzw. dem Dozenten angegeben werden.
 
 12
+
+Fakultät für Psychologie: Bachelor- und MasterO
+
+446.800
+
+Unlauteres Prüfungsverhalten
+§ 23. Falls eine Kandidatin bzw. ein Kandidat eine Leistungsüberprüfung mit unlauteren Mitteln beeinflusst oder zu beeinflussen versucht,
+bei schriftlichen Arbeiten insbesondere durch die unbefugte Verwertung von Inhalten unter Anmassung der Autorenschaft, gilt die betreffende Prüfung als nicht bestanden (fail) bzw. wird mit der Note 1,0 bewertet. Die Prüfungskommission kann einen Ausschluss vom Studium
+im jeweiligen Studiengang beschliessen. Der Ausschluss wird von der
+Fakultät verfügt.
+Einsichtsrecht
+§ 24. Nach Abschluss schriftlicher Leistungsüberprüfungen wird der
+Kandidatin bzw. dem Kandidaten auf Verlangen Einblick in die schriftlichen Prüfungsunterlagen gewährt.
+Anrechnung von Studien- und Prüfungsleistungen
+§ 25. Über die Anrechnung von vergleichbaren Studien- und Prüfungsleistungen, welche in einem anderen Studiengang der Universität
+Basel bzw. einer anderen Hochschule erbracht wurden bzw. werden,
+sowie über die Anrechnung von Kreditpunkten, welche in einem anderen Studiengang der Universität Basel bzw. einer anderen Hochschule
+erworben wurden bzw. werden, entscheidet die Prüfungskommission
+auf Antrag des für den jeweiligen Studiengang zuständigen Gremiums
+unter Berücksichtigung übergeordneter Bestimmungen.
+2
+Den Betroffenen wird die Anrechnung von Studien- und Prüfungsleistungen sowie von Kreditpunkten mittels Verfügung mitgeteilt. Die
+Anrechnungsverfügung ergeht von der Fakultät.
+3
+Eine allfällige Anrechnung von Kreditpunkten erfolgt erst nach bestandenen Propädeutischen Klausuren. Ausnahme von dieser Regelung bilden Anträge auf Anrechnung von Propädeutischen Veranstaltungen.
+
+IV. Zuständigkeiten
+Prüfungskommission
+§ 26. Die Prüfungskommission besteht aus sechs Mitgliedern der Fakultät (der Studiendekanin bzw. dem Studiendekan, je ein Mitglied der
+Gruppierungen I und III, ein Mitglied der Studierendenvertretung)
+und der Leiterin bzw. dem Leiter des Studiendekanats. Den Vorsitz
+führt der Studiendekan bzw. die Studiendekanin.
+2
+Die Ausschussmitglieder werden von der Fakultätsversammlung für
+eine Dauer von 2 Jahren gewählt.
+
+13
+1. 1. 2010 83
+
+446.800
+
+Fakultäten
+
+3
+
+Die Prüfungskommission ist insbesondere zuständig für die Anerkennung von auswärtigen Studienabschlüssen und die Anrechnung
+einzelner Studienleistungen. Sie nimmt zudem die ihr in dieser Ordnung zugewiesenen Aufgaben wahr, beaufsichtigt alle weiteren in dieser Ordnung genannten Aufgaben und entscheidet in Rücksprache in
+allen Fragen der Leistungsüberprüfung, für welche diese Ordnung oder
+der jeweilige Studienplan keine Bestimmungen enthalten. Darüber
+hinaus trägt er die Verantwortung für die Organisation und den korrekten Ablauf der Leistungsüberprüfungen.
+4
+Die Fakultät kann auf Antrag der Prüfungskommission bestimmte
+Entscheide an die Studiendekanin bzw. den Studiendekan der Prüfungskommission delegieren.
+5
+Zur Erfüllung ihrer Aufgaben haben die Mitglieder der Prüfungskommission das Recht auf Einsicht in die Prüfungsunterlagen sowie
+auf Einsitz bei der Abnahme von Leistungsüberprüfungen.
+Härtefälle
+§ 27. In Härtefällen kann die Studiendekanin bzw. der Studiendekan
+begründete Ausnahmen von den in dieser Ordnung genannten Regelungen gewähren, soweit diese grundsätzlich in die Kompetenz der Fakultät fallen.
+
+V. Rechtsmittel
+Verfügungen und Rekurse
+§ 28. Verfügungen gemäss dieser Ordnung sind den Betroffenen von
+der zuständigen Stelle schriftlich und mit einer Rechtsmittelbelehrung
+versehen, mitzuteilen. Sie können gemäss dem Vertrag zwischen den
+Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität Basel bei der vom Universitätsrat eingesetzten Rekurskommission angefochten werden.
+
+VI. Übergangs- und Schlussbestimmungen
+Übergangsbestimmungen
+§ 29. Diese Ordnung ersetzt die Studien- und Prüfungsordnung der
+Fakultät für Psychologie der Universität Basel für das Bachelor- und
+Masterstudium Psychologie vom 14. Juni 2001. Sie gilt für alle Studierenden, die ihr Studium gemäss § 5 dieser Ordnung am 1. August 2009
+oder später beginnen.
+
+14
+
+Fakultät für Psychologie: Bachelor- und MasterO
+
+446.800
+
+2
+
+Die in dieser Ordnung geregelten Leistungsüberprüfungsmodalitäten gemäss dem Abschnitt «III. Leistungsüberprüfungen» gelten in
+gleicher Weise für Studierende, die vor dem 1. August 2009 ihr Studium
+begonnen haben und nach einer alten Studienordnung beenden.
+3
+Studierende, die ihr Studium vor dem 1. Oktober 2001 begonnen
+haben, können dieses gemäss der Studienordnung Psychologie der Philosophisch-Historischen Fakultät vom 24. Juli 1996 beenden.
+Wirksamkeit
+§ 30. Diese Ordnung ist zu publizieren. Sie wird am 1. August 2009
+wirksam. Zum gleichen Zeitpunkt wird die Studien- und Prüfungsordnung der Fakultät für Psychologie der Universität Basel für das Bachelor- und Masterstudium Psychologie vom 14. Juni 2001 aufgehoben.
+
+15
+1. 1. 2010 83
