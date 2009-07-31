@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.17"
 title: "Grossratsbeschluss über den Beitritt des Kantons Bern zur Interkantonalen Fachschulvereinbarung (FSV) vom 27. August 1998"
 lang: "de"
-version: "2000-09-01"
-source: "https://www.lexfind.ch/tolv/112857/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/112864/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20896"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Grossratsbeschluss über den Beitritt des Kantons Bern zur
 Interkantonalen Fachschulvereinbarung (FSV) vom 27. August 1998
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 62 Absatz 1 Buchstabe b sowie Artikel 74 Absatz 2 Buchstabe b der Verfassung des
-Kantons Bern vom 6. Juni 1993 [BSG 101.1] ,
+Kantons Bern vom 6. Juni 1993 [BSG 101.1],
 auf Antrag des Regierungsrates,
 beschliesst:
 1. Der Kanton Bern tritt der im Anhang wiedergegebenen Interkantonalen Fachschulvereinbarung
@@ -44,11 +44,15 @@ Zweck, Geltungsbereich
 
 Fachhochschulen):
 –
-–
-–
 
 den interkantonalen Zugang,
+
+–
+
 die Stellung der Studierenden,
+
+–
+
 die Abgeltung, welche die Wohnsitzkantone der Studierenden den Trägern der Fachschulen
 leisten.
 
@@ -61,13 +65,17 @@ Liste der Schulen und der zahlenden Kantone
 1 Die Vereinbarungskantone halten in einer Liste fest,
 
 a
-b
-c
 
 welche Schulen und Studiengänge sie als Standortkanton für den interkantonalen Zugang
 anbieten,
+
+b
+
 welche Beiträge für den Studienbesuch vom Wohnsitzkanton der ausserkantonalen Studierenden
 zu entrichten sind,
+
+c
+
 von welchen Angeboten sie als Wohnsitzkanton von Studierenden Gebrauch machen.
 
 2 Die Liste wird als Anhang zu dieser Vereinbarung geführt.
@@ -77,23 +85,29 @@ Wohnsitzkanton
 Als Wohnsitzkanton von Studierenden gilt:
 a
 
-b
-c
-d
-
-e
-
 der Heimatkanton für Schweizerinnen und Schweizer, deren Eltern im Ausland wohnen oder die
 elternlos im Ausland wohnen; bei mehreren Heimatkantonen gilt das zuletzt erworbene
 Bürgerrecht,
+
+b
+
 der zugewiesene Kanton für mündige Flüchtlinge und Staatenlose, die elternlos sind oder deren
 Eltern im Ausland wohnen; vorbehalten bleibt Buchstabe d,
+
+c
+
 der Kanton des zivilrechtlichen Wohnsitzes für mündige Ausländerinnen und Ausländer, die
 elternlos sind oder deren Eltern im Ausland wohnen; vorbehalten bleibt Buchstabe d,
+
+d
+
 der Kanton, in dem mündige Studierende mindestens zwei Jahre ununterbrochen gewohnt haben
 und, ohne gleichzeitig in Ausbildung zu sein, finanziell unabhängig gewesen sind; als
 Erwerbstätigkeit gelten auch die Führung eines Familienhaushaltes und das Leisten von
 Militärdienst,
+
+e
+
 in allen übrigen Fällen der Kanton, in dem sich bei Studienbeginn der zivilrechtliche Wohnsitz der
 Eltern befindet bzw. der Sitz der zuletzt zuständigen Vormundschaftsbehörde.
 
@@ -108,13 +122,16 @@ auf Vollzeitausbildungen (mindestens 18 Lektionen pro Woche) oder auf Teilzeitau
 
 a
 
-b
-c
-
 Für die Ermittlung der Beitragshöhe ist von den durchschnittlichen Ausbildungskosten
 auszugehen. Massgeblich sind dabei die Betriebskosten, abzüglich der individuellen
 Studiengebühren, der Infrastrukturkosten und allfälliger Bundesbeiträge.
+
+b
+
 Die Beitragshöhe soll höchstens drei Viertel der durchschnittlichen Ausbildungskosten abdecken.
+
+c
+
 Die Beitragshöhe für ausserkantonale Studierende darf nicht höher sein als für Studierende mit
 Wohnsitz im Kanton.
 
@@ -134,12 +151,12 @@ Art. 6
 Behandlung von Studierenden aus Vereinbarungskantonen
 Die Standortkantone bzw. die von ihnen angebotenen Schulen gewähren den Studierenden, deren
 Schulbesuch dieser Vereinbarung untersteht, die gleiche Rechtsstellung wie den eigenen Studierenden.
+
 Art. 7
 Behandlung von Studierenden aus Nichtvereinbarungskantonen
-1 Studierende sowie Studienanwärterinnen und -anwärter aus Kantonen, welche dieser Vereinbarung nicht
+1 Studierende sowie Studienanwärterinnen und -anwärter aus Kantonen, welche dieser Vereinbarung
 
-beigetreten sind, haben keinen Anspruch auf Gleichbehandlung. Sie können zu einem Studiengang
-
+nicht beigetreten sind, haben keinen Anspruch auf Gleichbehandlung. Sie können zu einem Studiengang
 zugelassen werden, wenn die Studierenden aus den Vereinbarungskantonen Aufnahme gefunden haben.
 2 Studierenden aus Kantonen, welche dieser Vereinbarung nicht beigetreten sind, wird nebst den
 
@@ -160,11 +177,15 @@ Geschäftsstelle und Arbeitsgruppe
 
 Geschäftsstelle dieser Vereinbarung. Ihr obliegen insbesondere folgende Aufgaben:
 –
-–
-–
 
 Information der Vereinbarungskantone,
+
+–
+
 Koordination,
+
+–
+
 Regelung von Verfahrensfragen.
 
 2 Für die Beratung der Geschäftsstelle sowie für die Erarbeitung von Empfehlungen gemäss Artikel 4
@@ -199,7 +220,6 @@ finden Anwendung.
 
 VI. Übergangs- und Schlussbestimmungen
 Art. 14
-
 Beitritt
 Der Beitritt zu dieser Vereinbarung ist dem Generalsekreta- riat der EDK mitzuteilen. Mit dem Beitritt
 verpflichten sich die Kantone, die für den Vollzug dieser Vereinbarung notwendigen Daten in
@@ -246,4 +266,16 @@ Beschluss der Plenarversammlung EDK vom 27. August
 Das Beitrittsverfahren ist im Gange (Stand: September
 1998)
 Anhang II
-20. 1. 1999 GRB BAG 99–66, in Kraft am 1. 9. 2000
+20.1.1999 GRB
+
+BAG 99–66, in Kraft am 1. 9. 2000
+Änderungen
+28.10.2009 RRB
+BAG 09–135, in Kraft am 1. 8. 2009
+Die Änderung vom 30. April 2009 des Anhangs der FSV wird nur in der Form eines Verweises publiziert.
+Sie kann bei folgender Stelle bezogen werden:
+Erziehungsdirektion des Kantons Bern
+Sulgeneckstrasse 70
+3005 Bern
+Sie ist auch auf Internet verfügbar unter:
+www.edk.ch
