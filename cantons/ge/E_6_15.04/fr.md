@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 15.04"
 title: "Règlement sur l’exercice de la profession d’huissier judiciaire"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/175377/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/175378/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31416"
 format: "pdf"
 ---
@@ -20,18 +20,20 @@ du 3 juillet 1964
 (Entrée en vigueur : 3 juillet 1964)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
-vu l’article 150, lettres a, c et d, de la loi sur l’organisation judiciaire, du 22 novembre 1941 (ci-après : loi),
+vu l’article 150, lettres a, c et d, de la loi sur l’organisation judiciaire, du 22 novembre 1941 (ci-après : la loi),
 arrête :
 
 Chapitre I Nomination
 Art. 1 (1) Nombre
 Les huissiers judiciaires sont au nombre de 9.
-Art. 1A (8) Délégation de compétences
-Conformément à l’article 2 de la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du 16 septembre 1993, et sur délégation du Conseil d’Etat, le
+Art. 1A (9) Délégation de compétences
+Conformément à l'article 2 de la loi sur l'exercice des compétences du Conseil d'Etat et l'organisation de l'administration, du 16 septembre 1993, et sur délégation du Conseil d'Etat, le
 département des institutions (ci-après : département) est compétent pour :
-a) nommer, parmi les candidats qui ont réussi l’examen, celui ou ceux qui lui paraissent les plus aptes à assumer les fonctions d’huissier. Lorsque le département entend refuser
-la nomination, il en avise le Conseil d’Etat qui statue;
-b) agréer le dépôt d’une garantie de 10 000 F, selon l’article 147, alinéa 2, de la loi.
+a) nommer, parmi les candidats qui ont réussi l'examen, celui ou ceux qui lui paraissent les plus aptes à assumer la fonction d'huissier (art. 144 de la loi);
+b) refuser des nominations (art. 144 de la loi);
+c) prononcer la suspension pour un an au plus ou la destitution d'un huissier judiciaire, sur préavis de la commission de surveillance (art. 149D, al. 2, de la loi);
+d) prononcer une amende (art. 149D, al. 3, de la loi);
+e) agréer le dépôt d'une garantie de 10 000 F (art. 147, al. 2, de la loi).
 Art. 2 (8) Vacance
 En cas de vacance, une inscription est ouverte pendant 15 jours au moins, au département; elle est annoncée par la voie de la Feuille d’avis officielle.
 Art. 3 Inscription
@@ -88,8 +90,8 @@ acception de personne, sous réserve des prohibitions pour cause de parenté pr�
 Art. 13 Secret de fonction
 1 Les huissiers sont tenus d’observer le secret dans tous les actes de leur ministère, notamment lorsqu’il s’agit de mesures provisionnelles.
 2 Il leur est interdit de donner connaissance, directement ou indirectement, à la partie contre laquelle ils sont chargés d’instrumenter, des mesures requises contre elle avant leur
-exécution.
 
+exécution.
 Art. 14 Légitimation
 Toutes les fois qu’ils exécutent les actes de leur ministère, les huissiers doivent, sur demande, exhiber leur carte de légitimation avant de commencer leur mission.
 Art. 15(3) Ventes aux enchères
@@ -156,6 +158,10 @@ Entrée en vigueur
 28.02.2006
 01.01.2009
 
+18.08.2009
+
+01.08.2009
+
 Modifications :
 1. n.t. : 1
 2. n.t. : 11
@@ -167,3 +173,4 @@ Modifications :
 8. n. : 1A, 11A;
 n.t. : 2, 3/1, 3/3, 11, 16/1, 19/2 phr. 1;
 a. : 4
+9. n.t. : 1A
