@@ -3,194 +3,163 @@ jurisdiction: "OW"
 number: "975.2"
 title: "Gesetz über die öffentlichen Ruhetage"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/65948/de"
+version: "2009-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/975.2/versions/103/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12780"
-format: "pdf"
+format: "lexwork"
 ---
 
 975.2
-Gesetz
-über die öffentlichen Ruhetage (Ruhetagsgesetz)
-vom 27. April 20071
+
+Gesetz<br>über die öffentlichen Ruhetage
+
+(Ruhetagsgesetz)
+
+vom 27.04.2007 (Stand 01.08.2009)
 
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 9, 24 und 60 der Kantonsverfassung vom 19. Mai 19682,
+
+gestützt auf Artikel 9, 24 und 60 der Kantonsverfassung vom 19. Mai 1968[^1],
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
+# 1. Allgemeine Bestimmungen
 
-Zweck
+###### Art. 1 Zweck
 
-Das Gesetz soll an öffentlichen Ruhetagen Besinnung, Ruhe und Erholung
-sowie gemeinsame soziale, kulturelle, religiöse und sportliche Betätigung
-ermöglichen.
-Art. 2
+<sup>1</sup> Das Gesetz soll an öffentlichen Ruhetagen Besinnung, Ruhe und Erholung sowie gemeinsame soziale, kulturelle, religiöse und sportliche Betätigung ermöglichen.
 
-Öffentliche Ruhetage
+###### Art. 2 Öffentliche Ruhetage
 
-1
+<sup>1</sup> Öffentliche Ruhetage sind:
 
-Öffentliche Ruhetage sind:
-a. die Sonntage;
-b. die Feiertage:
-Neujahr, Auffahrt (Christi Himmelfahrt), Fronleichnam, Bundesfeiertag
-(1. August)3, Mariä Himmelfahrt (15. August), Bruderklausenfest
-(25. September), Allerheiligen (1. November), Mariä Empfängnis
-(8. Dezember);
-c. die hohen Feiertage:
-Karfreitag, Ostersonntag, Pfingstsonntag, Eidgenössischer Bettag,
-Weihnachten (25. Dezember).
-2
+- a. die Sonntage;
+- b. die Feiertage: Neujahr, Auffahrt (Christi Himmelfahrt), Fronleichnam, Bundesfeiertag (1. August)[^2], Mariä Himmelfahrt (15. August), Bruderklausenfest (25. September), Allerheiligen (1. November), Mariä Empfängnis (8. Dezember);
+- c. die hohen Feiertage: Karfreitag, Ostersonntag, Pfingstsonntag, Eidgenössischer Bettag, Weihnachten (25. Dezember).
 
-Die Einwohnergemeinden können durch Verordnung einen den Sonntagen
-gleichgestellten Lokalfeiertag festlegen.
-3
-Neujahr, Karfreitag, Auffahrt, Fronleichnam, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis und Weihnachten sind auch im Sinne des
-Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel
-(Arbeitsgesetz)4 den Sonntagen gleichgestellt.
+<sup>2</sup> Die Einwohnergemeinden können durch Verordnung einen den Sonntagen gleichgestellten Lokalfeiertag festlegen.
 
-II. Sicherung der öffentlichen Ruhe
-Art. 3
+<sup>3</sup> Neujahr, Karfreitag, Auffahrt, Fronleichnam, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis und Weihnachten sind auch im Sinne des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz)[^3] den Sonntagen gleichgestellt.
 
-An öffentlichen Ruhetagen
+# 2. Sicherung der öffentlichen Ruhe
 
-An öffentlichen Ruhetagen sind untersagt:
-a. Arbeiten, Betätigungen oder Veranstaltungen, welche die dem Tag
-angemessene Ruhe und Würde stören;
-b. jede Störung des Gottesdienstes, namentlich durch geräuschvolle
-Veranstaltungen in der Nähe von Kirchen;
-c. die Arbeit in industriellen, gewerblichen sowie land- und forstwirtschaftlichen Betrieben.
-Art. 4
+###### Art. 3 An öffentlichen Ruhetagen
 
-An hohen Feiertagen
+<sup>1</sup> An öffentlichen Ruhetagen sind grundsätzlich untersagt: \*
 
-An hohen Feiertagen sind überdies öffentliche Veranstaltungen nicht
-religiöser Art sowie organisierte sportliche Übungen und Wettkämpfe in der
-Öffentlichkeit verboten.
+- a. Arbeiten, Betätigungen oder Veranstaltungen, welche die dem Tag angemessene Ruhe und Würde stören;
+- b. jede Störung des Gottesdienstes, namentlich durch geräuschvolle Veranstaltungen in der Nähe von Kirchen;
+- c. die Arbeit in industriellen, gewerblichen sowie land- und forstwirtschaftlichen Betrieben.
 
-Ruhetagsgesetz
+###### Art. 4 An hohen Feiertagen
 
-975.2
+<sup>1</sup> An hohen Feiertagen sind überdies öffentliche Veranstaltungen nicht religiöser Art sowie organisierte sportliche Übungen und Wettkämpfe in der Öffentlichkeit grundsätzlich verboten. \*
 
-III. Ausnahmen und Ladenöffnung
-Art. 5
+# 3. Ausnahmen und Ladenöffnung
 
-Ausnahmen
+###### Art. 5 \* Ausnahmen a. an Sonn- und Feiertagen
 
-1
+<sup>1</sup> An Sonn- und Feiertagen sind erlaubt:
 
-An öffentlichen Ruhetagen sind erlaubt:
-a. Tätigkeiten in Betrieben, die gemäss Verordnung 2 zum Arbeitsgesetz5
-vom Verbot der Sonntagsarbeit ausgenommen sind oder für die eine
-Bewilligung von Sonntagsarbeit nach dem Arbeitsgesetz vorliegt;
-b. die durch die täglichen Bedürfnisse bedingten Arbeiten und Verrichtungen, deren Unterlassung nicht möglich oder nicht zumutbar ist;
-c. Hilfeleistungen und Arbeiten bei Schadenereignissen, Katastrophen und
-in Notlagen;
-d. unaufschiebbare Arbeiten in Gärtnereien und Landwirtschaftsbetrieben
-sowie in der Tierhaltung;
-e. unaufschiebbare Wartungs- und Reparaturarbeiten;
-f. der Betrieb der öffentlichen Dienste;
-g. sportliche Anlässe und andere Veranstaltungen sowie der direkt damit
-verbundene Verkauf von Verpflegung und Getränken;
-h. das Schiessen in unterirdischen Anlagen.
-2
-Der Einwohnergemeinderat kann für besondere Verhältnisse weitergehende Ausnahmen gestatten. Er legt bei Schiessübungen und
-Schiessanlässen im Freien, die an öffentlichen Ruhetagen abgehalten
-werden, die Durchführungszeiten fest.
-3
+- a. Tätigkeiten in Betrieben, die gemäss Verordnung 2 zum Arbeitsgesetz[^4] vom Verbot der Sonntagsarbeit ausgenommen sind oder für die eine Bewilligung von Sonntagsarbeit nach dem Arbeitsgesetz vorliegt;
+- b. die durch die täglichen Bedürfnisse bedingten Arbeiten und Verrichtungen, deren Unterlassung nicht möglich oder nicht zumutbar ist;
+- c. Hilfeleistungen und Arbeiten bei Schadenereignissen, Katastrophen und in Notlagen;
+- d. unaufschiebbare Arbeiten in Gärtnereien und Landwirtschaftsbetrieben sowie in der Tierhaltung;
+- e. unaufschiebbare Wartungs- und Reparaturarbeiten;
+- f. der Betrieb der öffentlichen Dienste;
+- g. sportliche Anlässe und andere Veranstaltungen sowie der direkt damit verbundene Verkauf von Verpflegung und Getränken;
+- h. das Schiessen in unterirdischen Anlagen.
 
-Bei erlaubten Tätigkeiten und Veranstaltungen ist die Störung der
-öffentlichen Ruhe auf das unumgängliche Mindestmass zu beschränken.
-Art. 6
-1
+<sup>2</sup> Der Einwohnergemeinderat kann für besondere Verhältnisse weiter gehende Ausnahmen gestatten. Er legt bei Schiessübungen und Schiessanlässen im Freien, die an Sonn- und Feiertagen abgehalten werden, die Durchführungszeiten fest.
 
-Ladenöffnung
+<sup>3</sup> Bei erlaubten Tätigkeiten und Veranstaltungen ist die Störung der öffentlichen Ruhe auf das unumgängliche Mindestmass zu beschränken.
 
-Verkaufsgeschäfte sind an öffentlichen Ruhetagen geschlossen zu halten.
+###### Art. 5a \* b. an hohen Feiertagen
 
-2
+<sup>1</sup> An hohen Feiertagen kann der Einwohnergemeinderat ausnahmsweise zusätzlich zu den Ausnahmen nach Art. 5 Abs. 1 Bst. a bis f dieses Gesetzes Veranstaltungen bewilligen, die der gebotenen Rücksichtnahme auf die im Kanton öffentlich-rechtlich anerkannten Kirchen und der gesellschaftlichen Toleranz sowie dem Bedürfnis nach Ruhe und Erholung nicht entgegenstehen.
 
-Ausgenommen sind:
-a. Geschäfte, die gemäss Verordnung 2 zum Arbeitsgesetz6 vom Verbot der
-Sonntagsarbeit ausgenommen sind;
-b. der Verkauf eigener Frischprodukte auf dem Landwirtschaftsbetrieb.
-3
+<sup>2</sup> Die Entscheide sind dem Kanton zuzustellen.
 
-Die Einwohnergemeinden können im Einzelfall auf Gesuch hin Verkaufsgeschäften an zwei öffentlichen Ruhetagen in der Adventszeit den Betrieb
-erlauben. Die Vorschriften von Art. 19 Abs. 3 und 5 des Arbeitsgesetzes7
-bilden einen integrierenden Bestandteil der Bewilligung.
+###### Art. 6 Ladenöffnung
 
-IV. Aufsicht, Gebühren und Strafbestimmungen
-Art. 7
+<sup>1</sup> Verkaufsgeschäfte sind an öffentlichen Ruhetagen geschlossen zu halten.
 
-Aufsicht und Gebühren
+<sup>2</sup> Ausgenommen sind:
 
-1
+- a. Geschäfte, die gemäss Verordnung 2 zum Arbeitsgesetz[^5] vom Verbot der Sonntagsarbeit ausgenommen sind;
+- b. der Verkauf eigener Frischprodukte auf dem Landwirtschaftsbetrieb.
 
-Die Einwohnergemeinde beaufsichtigt die Einhaltung der Bestimmungen
-dieses Gesetzes. Die Polizeiorgane vollziehen die Aufsicht.
-2
+<sup>3</sup> Die Einwohnergemeinden können vier öffentliche Ruhetage, davon höchstens zwei in der Adventszeit, festlegen und dann im Einzelfall auf Gesuch hin Verkaufsgeschäften den Betrieb erlauben. Die Vorschriften von Art. 19 Abs. 3 und 5 des Arbeitsgesetzes[^6] bilden einen integrierenden Bestandteil der Bewilligung. \*
 
-Die Einwohnergemeinde regelt die Gebühren für Ausnahmebewilligungen
-gemäss Art. 5 Abs. 2 sowie Art. 6 Abs. 3 dieses Gesetzes.
-Art. 8
-1
+# 4. Aufsicht, Gebühren und Strafbestimmungen
 
-Strafbestimmungen
+###### Art. 7 Aufsicht und Gebühren
 
-Wer vorsätzlich oder fahrlässig gegen dieses Gesetz oder gegen die
-gestützt darauf erlassenen Vorschriften oder Verfügungen verstösst, wird mit
-Busse bestraft.
+<sup>1</sup> Die Einwohnergemeinde beaufsichtigt die Einhaltung der Bestimmungen dieses Gesetzes. Die Polizeiorgane vollziehen die Aufsicht.
 
-Ruhetagsgesetz
+<sup>2</sup> Die Einwohnergemeinde regelt die Gebühren für Ausnahmebewilligungen gemäss Art. 5 Abs. 2 sowie Art. 6 Abs. 3 dieses Gesetzes.
 
-975.2
+###### Art. 8 Strafbestimmungen
 
-2
+<sup>1</sup> Wer vorsätzlich oder fahrlässig gegen dieses Gesetz oder gegen die gestützt darauf erlassenen Vorschriften oder Verfügungen verstösst, wird mit Busse bestraft.
 
-Insbesondere wird bestraft, wer:
-a. durch unzulässige Arbeiten, Betätigungen oder Veranstaltungen die
-Ruhe und Würde der öffentlichen Ruhetage stört;
-b. an hohen Feiertagen unzulässige Veranstaltungen oder sportliche
-Übungen und Wettkämpfe in der Öffentlichkeit durchführt;
-c. Verkaufsgeschäfte an öffentlichen Ruhetagen ohne Ermächtigung offen
-hält.
+<sup>2</sup> Insbesondere wird bestraft, wer:
 
-V. Schlussbestimmungen
-Art. 9
+- a. durch unzulässige Arbeiten, Betätigungen oder Veranstaltungen die Ruhe und Würde der öffentlichen Ruhetage stört;
+- b. an hohen Feiertagen unzulässige Veranstaltungen oder sportliche Übungen und Wettkämpfe in der Öffentlichkeit durchführt;
+- c. Verkaufsgeschäfte an öffentlichen Ruhetagen ohne Ermächtigung offen hält.
 
-Aufhebung bisherigen Rechts
+# 5. Schlussbestimmungen
 
-Es werden aufgehoben:
-a. das Gesetz über die öffentlichen Ruhetage vom 2. März 19758,
-b. die Kantonale Feiertagsverordnung vom 6. Februar 19699.
-Art. 10
+###### Art. 9 Aufhebung bisherigen Rechts
 
-Inkrafttreten
+<sup>1</sup> Es werden aufgehoben:
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt10. Es unterliegt
-dem fakultativen Referendum.
+- a. das Gesetz über die öffentlichen Ruhetage vom 2. März 1975[^7];
+- b. die Kantonale Feiertagsverordnung vom 6. Februar 1969[^8].
 
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
+###### Art. 10 Inkrafttreten
 
-ABl 2007, 732
-GDB 101
-SR 116
-SR 822.11 (Art. 20a)
-SR 822.112
-SR 822.112
-SR 822.11
-LB XV, 160
-LB Xll, 201
-Vom Regierungsrat auf 1. Juli 2007 in Kraft gesetzt
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^9] Es unterliegt dem fakultativen Referendum.
+
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2007, 21
+
+geändert durch
+
+- Nachtrag vom 28. Mai 2009, in Kraft seit 1. August 2009 (OGS 2009, 28)
+
+OGS 2007, 21
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 27.04.2007 | 01.07.2007 | Erlass | Erstfassung | OGS 2007, 21 |
+| 28.05.2009 | 01.08.2009 | Art. 3 Abs. 1 | geändert | OGS 2009, 28 |
+| 28.05.2009 | 01.08.2009 | Art. 4 Abs. 1 | geändert | OGS 2009, 28 |
+| 28.05.2009 | 01.08.2009 | Art. 5 | totalrevidiert | OGS 2009, 28 |
+| 28.05.2009 | 01.08.2009 | Art. 5a | eingefügt | OGS 2009, 28 |
+| 28.05.2009 | 01.08.2009 | Art. 6 Abs. 3 | geändert | OGS 2009, 28 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.04.2007 | 01.07.2007 | Erstfassung | OGS 2007, 21 |
+| Art. 3 Abs. 1 | 28.05.2009 | 01.08.2009 | geändert | OGS 2009, 28 |
+| Art. 4 Abs. 1 | 28.05.2009 | 01.08.2009 | geändert | OGS 2009, 28 |
+| Art. 5 | 28.05.2009 | 01.08.2009 | totalrevidiert | OGS 2009, 28 |
+| Art. 5a | 28.05.2009 | 01.08.2009 | eingefügt | OGS 2009, 28 |
+| Art. 6 Abs. 3 | 28.05.2009 | 01.08.2009 | geändert | OGS 2009, 28 |
+
+[^1]: GDB 101.0
+[^2]: SR 116
+[^3]: SR 822.11 (Art. 20a)
+[^4]: SR 822.112
+[^5]: SR 822.112
+[^6]: SR 822.11
+[^7]: OGS 1976, 38
+[^8]: OGS 1971, 77
+[^9]: Vom Regierungsrat auf 1. Juli 2007 in Kraft gesetzt
