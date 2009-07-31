@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.12"
 title: "Reglement über die Organisation und den Betrieb der Bildungszentren"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/107824/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/107832/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20380"
 format: "pdf"
 ---
@@ -29,19 +29,21 @@ Bei der Volkswirtschaftsdirektion bestehen folgende Ämter als Bildungseinrichtu
 a) die Berufsfachschule für Gesundheits- und Krankenpflege (GKP);
 b) das Gewerblich-industrielle Bildungszentrum Zug (GIBZ);
 c) das Kaufmännische Bildungszentrum Zug (KBZ);
-d) das Landwirtschaftliche Bildungs- und Beratungszentrum (LBBZ).
-
+d) das Landwirtschaftliche Bildungs- und Beratungszentrum (LBBZ);
+e) Amt für Brückenangebote (ABA).5)
 GS 29, 615
 BGS 413.11
 3)
 BGS 153.3
 4)
 SR 412.10
+5)
+Fassung gemäss Änderung vom 6. Juli 2009 (GS 30, 209); in Kraft am 1. Aug. 2009.
 1)
 2)
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 413.12
 §2
@@ -57,41 +59,87 @@ eine Höhere Fachschule sowie einen Weiterbildungsbereich.
 4
 Das LBBZ umfasst eine Berufsfachschule, einen Weiterbildungs- und
 einen Beratungsbereich.
+5
+Das Amt für Brückenangebote umfasst das Schulische Brücken-Angebot,
+das Kombinierte Brücken-Angebot und das Integrations-Brücken-Angebot.1)
 
 2. Abschnitt
 Organisation
-§3
-Kommissionen
+§ 31)
+Schulkommission Berufsbildung
 a) Wahl und Zusammensetzung
-1
-Die GKP-Kommission, die GIBZ-Kommission, die KBZ-Kommission
-und die LBBZ-Kommission werden von der Volkswirtschaftsdirektion auf
-Amtsdauer gewählt.
+Die Schulkommission Berufsbildung setzt sich in der Regel aus je einer
+Vertretung aus folgenden Bereichen bzw. Branchen zusammen:
+a) Dienstleistung;
+b) Industrie;
+c) Handel;
+d) Gewerbe;
+e) Landwirtschaft;
+f) Gesundheit;
+g) Arbeitnehmerverbände;
+h) Lehrstellenverbünde;
+i) Direktion für Bildung und Kultur;
+k) Amt für Berufsbildung.
 2
-Die Kommissionen zählen je sieben Mitglieder. Eine Vertreterin oder ein
-Vertreter des Amts für Berufsbildung gehört allen Kommissionen und eine
-Vertreterin oder ein Vertreter des Landwirtschaftsamts der LBBZ-Kommission von Amtes wegen an.
-3
-Die Rektorin oder der Rektor der jeweiligen Berufsfachschule bzw. des
-jeweiligen Zentrums und im Fall der GKP, des GIBZ und des KBZ eine Vertreterin oder ein Vertreter der Lehrerschaft gehören der jeweiligen Kommission mit beratender Stimme an.
-4
-Zu Kommissionssitzungen können Fachpersonen eingeladen werden.
-§4
-b) Aufgaben
-Die Kommissionen:
-a) beantragen der Volkswirtschaftsdirektion zuhanden des Regierungsrats
-die Wahl der Rektorin oder des Rektors;
-b) beantragen der Volkswirtschaftsdirektion die Bezeichnung der Prorektorinnen oder Prorektoren;
+Die Mitglieder der Schulkommission Berufsbildung werden von der
+Volkswirtschaftsdirektion auf Amtsdauer gewählt.
+1
+
+1)
+
 2
 
+Fassung gemäss Änderung vom 6. Juli 2009 (GS 30, 209); in Kraft am 1. Aug. 2009.
+
 413.12
-c) sind eingebunden in das Verfahren betreffend den Erlass der für den
-Betrieb des jeweiligen Zentrums notwendigen Weisungen (Schulordnung
-usw.);
-d) orientieren sich über den Stand und die Entwicklung des jeweiligen Zentrums. Sie können Schulbesuche machen;
-e) beraten die Volkswirtschaftsdirektion in wichtigen Bildungsfragen;
-f) erfüllen weitere, von der Volkswirtschaftsdirektion ihnen übertragene
-Aufgaben.
+3
+Das Präsidium übernimmt die Vorsteherin oder der Vorsteher der Volkswirtschaftsdirektion.
+4
+Die Rektorinnen oder die Rektoren der Berufsfachschulen bzw. der
+Berufsbildungszentren, die Leiterin oder der Leiter des Amts für Brückenangebote sowie zwei Vertreterinnen bzw. Vertreter der Lehrerschaft gehören
+der Kommission mit beratender Stimme an.
+
+§ 3a1)
+b) Aufgaben
+Die Schulkommission Berufsbildung:
+a) behandelt strategische Fragen im Bereich der beruflichen Schulbildung;
+b) berät die Direktionen des Kantons in allgemeinen Fragen der Berufsbildung, insbesondere aus der Sicht der Berufsfachschulen, in Fragen der
+Entwicklung und Koordination und deren Abstimmung mit der allgemeinen Bildungspolitik des Kantons und im Speziellen der Berufsbildungspolitik der Volkswirtschaftsdirektion;
+c) beurteilt Grundsatzfragen und Entwicklungsprojekte der Berufsfachschulen, kann von sich aus Anträge stellen und gibt zuhanden der Volkswirtschaftsdirektion Empfehlungen ab;
+d) kann die Bearbeitung von Schwerpunktthemen beschliessen und dazu
+bzw. für spezielle Projekte befristete Subkommissionen bilden oder die
+Volkswirtschaftsdirektion mit entsprechenden Abklärungen beauftragen.
+§ 3b1)
+GKP-Kommission
+1
+Die GKP-Kommission wird von der Volkswirtschaftsdirektion auf
+Amtsdauer gewählt.
+2
+Sie zählt sieben Mitglieder. Eine Vertreterin oder ein Vertreter des Amts
+für Berufsbildung gehört ihr von Amtes wegen an.
+3
+Die Rektorin oder der Rektor der GKP und eine Vertreterin oder ein Vertreter der Lehrerschaft gehören der GKP-Kommission mit beratender Stimme
+an.
+4
+Zu Kommissionssitzungen können Fachpersonen eingeladen werden.
+§ 41)
+Rektorenkonferenz
+1
+Die Rektorinnen bzw. Rektoren der Berufsfachschulen sowie die Leiterin bzw. der Leiter des Amts für Berufsbildung und des Amts für Brückenangebote bilden die Rektorenkonferenz.
+1)
+
+Fassung gemäss Änderung vom 6. Juli 2009 (GS 30, 209); in Kraft am 1. Aug. 2009.
+
+3
+2. A. – 1. 1. 2010 – 9
+
+413.12
+2
+Die Rektorenkonferenz behandelt operative Fragen der Schulen der
+Volkswirtschaftsdirektion und dient der Koordination im Bereich der Schulführung.
+3
+Das Präsidium übernimmt die Leiterin oder der Leiter des Amts für Berufsbildung.
+
 §5
 Schulleitungen
 1
@@ -116,22 +164,19 @@ Die Konferenz tagt mindestens einmal pro Semester auf Einladung der
 Rektorin oder des Rektors oder auf Antrag ihrer Mitglieder. Sie ist für ihre
 Mitglieder obligatorisch und wird in der Regel ausserhalb der Schulzeit
 durchgeführt.
-
 3. Abschnitt
 Lehrpersonen
 §7
 Anstellung
 Zur Erteilung des Unterrichts werden Lehrkräfte wie folgt angestellt:
 a) Lehrpersonen mit einer unbefristeten Anstellung von der Volkswirtschaftsdirektion;
-3
-2. A. – 1. 1. 2008 – 3
-
-413.12
 b) Lehrpersonen mit einer befristeten Anstellung von der Rektorin oder vom
 Rektor.
+4
+
+413.12
 §8
 Auftrag
-1
 Die Lehrpersonen:
 a) unterrichten die Lernenden lernzielorientiert. Dazu gehört auch, dass sie
 den Unterricht bzw. die Bildungsmassnahmen planen, vorbereiten, organisieren, auswerten und dokumentieren;
@@ -148,6 +193,7 @@ Lehrpersonen können von der Schulleitung zu Besprechungen, zur Mitarbeit in Pro
 Entwicklung des Zentrums mit sich bringen, auch ausserhalb der Unterrichtszeit beigezogen werden.
 3
 Lehrpersonen in Teilzeitanstellung nehmen ihren Auftrag zeitlich entsprechend wahr.
+1
 
 4. Abschnitt
 Kundinnen und Kunden
@@ -158,7 +204,8 @@ Den Pflichtunterricht besuchen:
 a) Lernende der den Bildungszentren zugeordneten Berufe oder Ausbildungen auf Grund eines vom Amt für Berufsbildung genehmigten Lehrvertrages oder einer entsprechenden Bewilligung;
 b) Hospitierende, insbesondere Repetentinnen und Repetenten;
 c) Lernende, die gemäss Berufsbildungsgesetz ohne Lehrvertrag die Lehrabschlussprüfung absolvieren wollen.
-4
+5
+2. A. – 1. 1. 2010 – 9
 
 413.12
 2
@@ -199,14 +246,14 @@ Berufliche Weiterbildung
 Der Zeitpunkt und die Häufigkeit der Abgabe von Zeugnissen und ähnlichen Dokumenten richtet sich nach den Ausbildungskonzepten der betreffenden Angebote.
 1
 
-5
-2. A. – 1. 1. 2008 – 3
+6
 
 413.12
 § 12
 Kantonsärztlicher und schulpsychologischer Dienst
 Der kantonsärztliche und der schulpsychologische Dienst des Kantons
 stehen den Berufsfachschulen bzw. den Zentren in Einzelfällen zur Verfügung.
+
 5. Abschnitt
 Weiterbildungsangebote
 § 13
@@ -228,6 +275,7 @@ Das Reglement über die Organisation und den Betrieb der Bildungszentren (Reglem
 
 1)
 
-6
-
 GS 28, 843
+
+7
+2. A. – 1. 1. 2010 – 9
