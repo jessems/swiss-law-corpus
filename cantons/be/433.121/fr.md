@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121"
 title: "Mittelschulverordnung"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/131589/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/131613/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23415"
 format: "pdf"
 ---
@@ -1349,7 +1349,14 @@ a
 b
 
 1375 francs par semestre pour les cours préparatoires de musique; les élèves âgés de 27 ans
-révolus paient la totalité des frais.
+révolus paient la totalité des frais;
+
+c
+
+1600 francs le premier semestre pour les cours préparatoires donnant accès aux filières de
+hautes écoles spécialisées dans les domaines de la technique et des technologies de
+l’information, de l’architecture ainsi que de la construction et de la planification. [Introduite le 17. 6.
+2009]
 
 4 Les taxes de scolarité et de cours sont exigibles au début du semestre. Dans des cas motivés, les taxes
 
@@ -1407,17 +1414,20 @@ Conférence des directions d’école de culture générale.
 ou une remplaçante, le canton assume les frais de remplacement.
 10. Collaboration intercantonale
 Art. 82
+
 Elèves dont le domicile légal en matière de subsides de formation est situé hors du canton
 1 La direction d’école autorise les élèves dont le domicile légal en matière de subsides de formation est
 
 situé hors du canton à suivre une formation dans une école moyenne cantonale dans la mesure des
-
 places disponibles, si l’autorité compétente de leur canton de domicile donne une garantie de participation
 aux frais. Cette garantie de participation peut également être donnée par les élèves qui fréquentent une
 classe ne faisant pas partie de la scolarité obligatoire, par leurs représentants légaux ou par des tiers.
 2 L’écolage est conforme aux tarifs fixés dans la Convention scolaire régionale (CSR 2000) de la
 
-Conférence des Directeurs de l’instruction publique du Nord-Ouest de la Suisse [RSB 439.14] si
+Conférence des Directeurs de l’instruction publique du Nord-Ouest de la Suisse [Abrogée par AGC du 27. 1.
+2009 relatif à l'adhésion à la Convention scolaire régionale concernant l'accueil réciproque d'élèves et le versement
+de contributions (CSR 2009); RSB 439.14] si
+
 a
 
 aucune convention sur des contributions réciproques en matière d’écolage n’existe avec le
@@ -1478,10 +1488,10 @@ et l’étendue des données personnelles saisies dans les écoles moyennes.
 Art. 86
 Traitement des données personnelles
 La direction d’école est responsable de l’observation des dispositions de la loi du 19 février 1986 sur la
+
 protection des données (LCPD) [RSB 152.04] lors du traitement des données personnelles à l’école.
 Art. 87
 Communication de données personnelles
-
 1 Les écoles peuvent imprimer un annuaire pour faciliter la communication interne.
 2 Cet annuaire contient les données personnelles de la commission scolaire, de la direction d’école, du
 
@@ -1577,10 +1587,10 @@ Les règlements d’école adoptés en vertu de l’ancien droit doivent être a
 31 juillet 2010 au plus tard.
 Art. 90
 Subvention, conventions et contrats de prestations
+
 Les décisions de subvention ainsi que les conventions et contrats de prestations régis par les anciennes
 dispositions seront adaptés à la nouvelle législation à leur expiration.
 Art. 91
-
 Enseignement gymnasial de 9e année, contrats avec les communes
 Les contrats conclus entre les communes et les gymnases sur la fréquentation de l’enseignement
 gymnasial de 9e année restent applicables.
@@ -1628,9 +1638,9 @@ Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
 Annexe
+
 1. Ecoles moyennes cantonales, formations délivrées, communes-sièges (art. 32, al. 3)
 Les écoles moyennes cantonales et les formations proposées se répartissent comme suit dans le canton:
-
 Région
 
 Ecoles
@@ -1703,10 +1713,8 @@ générale
 
 Bienne
 
-Gymnasium de la
-rue des Alpes
-
-Formation
+Gymnase de la rue Formation
+des Alpes
 gymnasiale
 Formation en
 école de
@@ -1715,6 +1723,16 @@ sens de l’article
 63 OFOP
 
 Bienne
+
+Emmental-Haute- Gymnasium
+Argovie
+Burgdorf
+Gymnasium
+Oberaargau
+
+Oberland
+
+Formations
 
 Formation
 gymnasiale
@@ -1729,16 +1747,6 @@ générale
 
 Langenthal
 
-Emmental-Haute- Gymnasium
-Argovie
-Burgdorf
-Gymnasium
-Oberaargau
-
-Oberland
-
-Formations
-
 Gymnasium Thun- Formation
 Schadau
 gymnasiale
@@ -1750,10 +1758,13 @@ sens de l’article
 
 Thoune
 
+Classes
+décentralisées
+
+Moutier
+
 Gymnasium
 Seefeld
-
-Thoune
 
 Formation
 gymnasiale
@@ -1761,10 +1772,7 @@ Formation en
 école de culture
 générale
 
-Classes
-décentralisées
-
-Moutier
+Thoune
 
 Gymnasium
 Interlaken
@@ -1828,6 +1836,8 @@ m une commission scolaire de sept membres pour le Gymnasium Interlaken.
 Appendice
 7.11.2007 O
 ROB 08–9; en vigueur dès le 1. 8. 2008
-Modification
+Modifications
 7.5.2008 O
 ROB 08–57; en vigueur dès le 1. 8. 2008
+17.6.2009 O
+ROB 09–69; en vigueur dès le 1. 8. 2009
