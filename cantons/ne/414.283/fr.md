@@ -1,531 +1,557 @@
 ---
 jurisdiction: "NE"
 number: "414.283"
-title: "Règlement général de l'Ecole cantonale de laborantines et laborantins médicaux"
+title: "Règlement de la filière ES de technicien et de technicienne en analyses biomédicales"
 lang: "fr"
-version: "2001-08-01"
-source: "https://www.lexfind.ch/tolv/55941/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/55943/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10534"
 format: "pdf"
 ---
 
 414.283
-28
-mai
-2001
+18
+mars
+2009
 
 Règlement
-général de l'Ecole cantonale de laborantines
-et laborantins médicaux
+de la filière ES de technicien et de technicienne en
+analyses biomédicales
 
-Le Département de l'instruction publique et des affaires culturelles de la
-République et Canton de Neuchâtel,
-vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
-vu la loi cantonale sur la formation professionnelle, du 23 juin 19812);
-vu la convention intercantonale concernant la formation aux professions de la
-santé et son financement, du 4 mars 1996;
-vu l'arrêté approuvant la convention intercantonale concernant la formation aux
-professions de la santé et son financement, du 24 juin 19963);
-vu les prescriptions de la Croix-Rouge suisse pour la formation professionnelle
-des laborantines et laborantins médicaux, du 1er janvier 1998;
-vu le règlement organique de l'Ecole cantonale de laborantines et laborantins
-médicaux, du 5 octobre 2000;
+Le Département de l'éducation, de la culture et des sports de la République et
+Canton de Neuchâtel,
+vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
+vu la loi cantonale sur la formation professionnelle, du 22 février 20052);
+vu l'ordonnance du DFE concernant les conditions minimales de
+reconnaissance des filières de formation et des études postdiplômes des
+écoles supérieures, du 11 mars 20053);
+vu le règlement de l'Ecole supérieure du canton de Neuchâtel (ESNE), du 2
+juillet 20084);
+vu l'approbation par l'OFFT du plan d'études cadre pour la filière de formation
+technique de laboratoire médical, du 30 avril 2008;
+sur la proposition du service de la formation professionnelle et des lycées,
 arrête:
 
-I. Dispositions générales
-Objectif de
-formation
+TITRE PREMIER
+Dispositions générales
+Champ
+d'application
 
-Article premier 1L'Ecole cantonale de laborantines et laborantins médicaux
-(ci-après ECLM) assure une formation polyvalente de laborantines et
-laborantins médicaux (ci-après LABM).
-2
+Article premier Le présent règlement définit les principes et modalités
+régissant l'admission, les examens, la promotion et l'obtention du diplôme ES
+de technicien et de technicienne en analyses biomédicales.
 
-La formation dispensée doit permettre au candidat d'acquérir les
-connaissances dans les disciplines scientifiques de base et biomédicales. Elle
-est adaptée aux exigences de la technologie du laboratoire médical.
-Contexte
-professionnel
-
-Art. 2 La profession de LABM est définie de manière détaillée dans les
-prescriptions de la Croix-Rouge suisse du 1er janvier 1998. Les LABM font
-partie intégrante des équipes de santé et sont appelés à fournir des données
-servant à la prévention, au pronostic et au diagnostic de la maladie, à la
-surveillance de thérapies ou à la recherche médicale.
-
-Cycle d'étude
-
-Art. 3
-
-1
-
-L'ECLM organise une formation de trois ans à plein temps.
-
-2
-
-La formation est dispensée sous la forme de cours théoriques, de travaux
-pratiques, de travaux personnels et de stages.
-3
-
-Une période d'enseignement correspond à 45 minutes.
-
-FO 2001 No 39
-1)
-RS 412.10
-2)
-RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
-3)
-RSN 414.295.4
-
-1
-
-414.283
-lI. Structure de la formation
-Organisation
-générale
-
-Art. 4
-
-1
-
-La formation se déroule en deux étapes:
-
-— une première année à plein temps à l'ECLM;
-— une alternance de stages en entreprise et de cours à l'ECLM en 2e et 3e
-année.
-2
-
-La formation comprend également un travail de diplôme.
-
-Plan de formation
-
-Art. 5 1Un plan de formation approuvé par le Département de l'instruction
-publique et des affaires culturelles fixe les branches d'enseignement et précise
-pour chacune d'elles la dotation horaire.
-2
-
-Le plan de formation fixe la durée totale des stages.
-
-3
-
-Le plan de formation répond aux prescriptions de la Croix-Rouge suisse pour
-la formation professionnelle des laborantines et laborantins médicaux, du 1er
-janvier 1998, et prend en considération les prescriptions fédérales en matière
-d'écoles supérieures.
-4
-
-Un programme d'enseignement spécifique définit les objectifs généraux pour
-les branches qui figurent au plan de formation.
-Branches d'études Art. 6 1Les branches théoriques correspondent aux disciplines scientifiques
-
-et/ou professionnelles dont les bases sont indispensables à la formation de
-LABM. Elles font l'objet d'un examen de diplôme.
-2
-
-Les branches pratiques désignent des matières (ou des parties de matières)
-enseignées qui exigent une maîtrise pratique du candidat. Cette maîtrise doit
-être impérativement acquise avant l'entrée en stage. L'enseignement des
-branches pratiques est sanctionné par un examen de diplôme.
-3
-
-Les branches dites complémentaires sont des matières indirectement liées
-aux exigences professionnelles mais nécessaires à l'élargissement des
-connaissances d'un candidat au degré tertiaire. Ces branches font l'objet d'un
-test de validation des acquis.
-Stages
-
-Art. 7 1 Les stages permettent au candidat d'acquérir l'autonomie pratique et
-théorique dans au moins trois secteurs professionnels au sens des
-prescriptions de la Croix-Rouge suisse du 1er janvier 1998.
-2
-
-Les stages sont effectués dans les laboratoires ayant passé une convention
-avec l'ECLM.
-3
-
-La direction décide, pour chaque candidat, du lieu et de la durée des stages.
-
-4
-
-Seuls les stages prescrits par la direction relèvent du cycle d'études.
-
-lII. Conditions d'admission
-Inscriptions
-
-Art. 8 Les demandes d'inscription sur formule ad hoc, accompagnées de
-pièces justificatives, doivent être adressées à la direction de l'ECLM dans un
-délai fixé chaque année.
-
+TITRE II
+Admission
 Conditions
 d'admissibilité
 
-Art. 9 Pour être admissibles, les candidats doivent remplir les conditions
+Art. 2 Pour être admis, les candidats doivent remplir les conditions
 cumulatives suivantes:
+a) avoir obtenu un certificat fédéral de capacité, un diplôme de culture
+générale, une maturité fédérale ou un titre jugé équivalent au niveau
+secondaire II;
+b) réussir le test d'aptitude;
+c) justifier d'un état de santé compatible avec les exigences de la profession
+(contrôles médicaux organisés par la filière).
 
-2
+o
+
+FO 2009 N 13
+1)
+RS 412.10
+2)
+RSN 414.10
+3)
+RS 412.101.61
+4)
+RSN 414.211.5
+
+1
 
 414.283
-a) avoir accompli 12 degrés de scolarité ayant abouti à l'obtention d'un titre;
-b) réussir les examens d'admission;
-c) justifier d'une bonne santé (contrôles médicaux organisés par l'école).
-Examens
-d'admission
+Inscription
 
-Art. 10 Les examens d'admission portent sur les disciplines suivantes:
-français, mathématiques, chimie, physique et biologie. Ils comprennent
-également un test d'habileté et un entretien personnel avec la direction.
+Art. 3 Le test d'aptitude a lieu une fois par année dans le courant du
+printemps. Pour y participer, les étudiants doivent s'y inscrire dans le délai fixé
+par la direction de la filière, selon un formulaire ad hoc et s'acquitter de
+l'émolument dû.
+
+Test d'aptitude
+
+Art. 4 1Le test d'aptitude comprend une série d'épreuves, définies par la
+direction, qui ont pour but de vérifier que les candidats disposent des
+compétences scientifiques et linguistiques suffisantes pour leur permettre de
+suivre une formation de niveau tertiaire dans le domaine du laboratoire
+médical.
+2
+
+Il est complété par un entretien personnel avec la direction de la filière.
 
 Capacité d'accueil
 
-Art. 11 Si le nombre de candidats remplissant les conditions d'admission ne
-correspond pas à la capacité d'accueil, l'examen d'admission devient un
-concours d'entrée.
+Art. 5 Si le nombre de candidats remplissant les conditions d'admission
+excède la capacité d'accueil, le test d'aptitude tient lieu de concours d'entrée.
 
 Décision
 d'admission
 
-Art. 12 1La direction de l'ECLM décide de l'admission ou du refus des
-candidats.
-2
+Art. 6 La direction de la filière décide de l'admission ou du refus des
+candidats. Elle les informe par écrit mais n'est pas tenue d'indiquer les motifs
+d'un refus. Toutefois, sur demande écrite, les candidats sont reçus pour un
+entretien par la direction. La décision est alors motivée et communiquée par
+écrit. Elle mentionne les voies de recours.
 
-Dans des cas particuliers, elle peut admettre un candidat qui ne satisfait pas à
-la condition de l'article 9, lettre a, du présent règlement.
 Engagement des
-candidats
+étudiants
 
-Art. 13 1Les candidats admis confirment par écrit leur engagement à
+Art. 7 Les étudiants admis confirment par écrit leur engagement à
 commencer l'école et à suivre la totalité de la formation.
-2
 
-Durant le cycle de formation, les candidats sont mis au bénéfice du statut
-d'étudiant au sens de la convention intercantonale concernant la formation aux
-professions de la santé et son financement, du 4 mars 1996.
+TITRE III
+Organisation scolaire
+Fréquentation des
+cours et de la
+pratique
+professionnelle
 
-lV. Organisation des études
-Assiduité
-
-Art. 14 1Les candidats ont l'obligation de suivre tous les cours prévus au plan
-de formation et de se soumettre aux épreuves d'évaluation.
+Art. 8 1La fréquentation des cours et de la pratique professionnelle est
+obligatoire. Toute absence doit être dûment justifiée. Une absence de plus de
+trois jours consécutifs doit être attestée par un certificat médical.
 2
 
 En cas d'absence prolongée dont la durée a une incidence sur les études
-et/ou sur les stages, la direction décide s'il y a lieu de compenser totalement
-ou partiellement. L'avis du médecin de l'école peut en outre être requis.
-Horaire
+et/ou les stages, la direction de la filière décide s'il y a lieu de compenser
+totalement ou partiellement. L'avis du médecin de l'école peut en outre être
+requis.
 
-Art. 15 L'horaire à l'école et/ou au lieu de stage ne dépasse pas 35 heures en
-moyenne par semaine.
+Stages et
+vacances
 
-Vacances et
-congés
-
-Art. 16
-
-1
-
-Les candidats ont droit à 45 jours ouvrables de vacances par année.
-
+Art. 9 1En début d'année scolaire, les étudiants reçoivent un document qui
+précise l'organisation de l'année (vacances scolaires et congés).
 2
 
-En plus des congés hebdomadaires, les candidats ont droit aux congés fériés
-officiels.
-Vaccinations
+En fonction des contraintes liées aux exigences légales, des périodes de
+cours ou de stages peuvent être fixées durant les vacances scolaires.
 
-Art. 17 1Les candidats doivent se soumettre aux vaccinations et mesures
-prophylactiques ordonnées par l'école.
-2
-
-En cas de contre-indication ou de litige, l'opinion du médecin de l'école est
-requise.
 Arrêt des études
 
-Art. 18 Le candidat qui renonce à poursuivre ses études doit en aviser la
-direction au préalable et par écrit.
+Art. 10 1Un étudiant ou une étudiante qui renonce à poursuivre ses études
+doit en aviser la direction au préalable et par écrit.
+2
 
-Exclusion
+Une absence de plus de quinze jours sans explication est assimilée à une
+décision d'arrêt.
 
-Art. 19 1La direction de l'ECLM peut prononcer le renvoi d'un candidat qui,
-pour des raisons de discipline, de santé, d'insuffisances notoires ou
-3
+Instructions
+complémentaires
+
+2
+
+Art. 11 La direction peut édicter des instructions complémentaires par le biais
+de directives adressées au corps enseignant et aux étudiants.
 
 414.283
-d'incapacité avérée, ne présente pas les garanties nécessaires à l'exercice de
-la profession.
+Mesure
+disciplinaire
+
+Art. 12 1Durant toute la formation, la direction peut exclure un étudiant ou une
+étudiante qui, pour des raisons de discipline, de santé, d'insuffisances notoires
+ou d'incapacité avérée, ne présente pas les garanties nécessaires à l'exercice
+de la profession.
 2
 
 Demeurent réservés les cas de maladie ou d'accident grave attestés par un
 certificat médical.
-Instructions
-complémentaires
 
-Art. 20 La direction peut édicter des instructions complémentaires par le biais
-de directives adressées au corps enseignant et aux candidats.
-
-Règlement général Art. 21
+Règlement général Art. 13
 du CPLN
+Littoral
 
-Les candidats sont soumis au règlement général du Centre de
-formation professionnelle du Littoral neuchâtelois (CPLN) pour toutes les
-questions non expressément fixées par le présent règlement.
+Le règlement général du Centre de formation professionnelle du
+neuchâtelois (CPLN) s'applique pour toutes les questions non
+expressément traitées par le présent règlement.
 
-V. Evaluation de la formation
-Instruments de
-contrôle
+TITRE IV
+Organisation de la formation
+Durée de la
+formation
 
-Art. 22 La formation est évaluée par le biais d'épreuves de contrôle des
-connaissances en cours d'année scolaire, de rapports de stage, de tests,
-d'examens et de travaux personnels.
+Art. 14
 
-Note d'école
+1
 
-Art. 23 Les branches théoriques et pratiques font l'objet de contrôles en cours
-d'année. La note d'école correspond à la moyenne arithmétique d'au moins
-trois épreuves.
+Le cursus de formation comprend 5400 heures.
 
-Note de stage
-
-Art. 24 1Chaque stage fait l'objet d'un rapport, signé par deux personnes
-responsables des laboratoires concernés, et d'une note de stage.
 2
 
-Si plusieurs stages sont effectués dans le même secteur de formation, la note
-de stage correspond à la moyenne arithmétique des notes individuelles.
-Note de secteur
-
-Art. 25 Les secteurs de stages font l'objet d'un examen pratique final,
-sanctionné par une note de secteur.
-
-Tests
-
-Art. 26 L'enseignement des branches complémentaires est sanctionné par un
-test de validation des acquis.
-
-Note d'examen
-
-Art. 27 Une série d'examens prévue au plan de formation est imposée
-chaque année. Les examens sont sanctionnés par une note d'examen.
-
-Note finale
-
-Art. 28 1Pour les branches théoriques et les branches pratiques ne faisant pas
-l'objet d'un stage, la note finale est obtenue en calculant la moyenne
-arithmétique de la note d'école et de la note d'examen.
-2
-
-Pour les branches pratiques faisant l'objet d'un stage, la note finale est
-obtenue en calculant la moyenne arithmétique de la note d'école, de la note
-d'examen pratique de 1re année, de la note de stage et de la note de secteur.
-Echelle de
-notation
-
-Art. 29 1Les résultats obtenus aux épreuves écrites ou orales, aux examens
-et aux stages sont exprimés selon l'échelle fédérale de notes:
-6 très bien, qualitativement et quantitativement;
-5 bien, correspondant au but fixé;
-4 travail satisfaisant aux exigences
-
-4
-
-414.283
-3 faible, incomplet;
-2 très faible;
-1 inutilisable ou non exécuté.
-2
-
-Les notes sont attribuées à la demie ou à l'entier. La première note suffisante
-est 4.0.
-Communication
-des résultats
-
-Art. 30 Tous les résultats sont communiqués par écrit aux candidats.
-
-VI. Promotion et examens de diplôme
-Conditions de
-promotion
-
-Art. 31 1La promotion en 2e année est liée aux conditions cumulatives
-suivantes:
-a) la moyenne générale des notes finales de chaque branche théorique doit
-être supérieure ou égale à 4.0;
-b) la moyenne de la note d'école et de la note d'examen de 1re année de
-chaque branche pratique doit être supérieure ou égale à 4.0.
-2
-
-La promotion au terme de la 2e année est automatique.
-
-Echec
-
-Art. 32 1En cas d'échec aux examens de 1re année, le candidat peut se
-représenter à une session complémentaire organisée au début de la nouvelle
-année scolaire, sur préavis de la direction. En cas de nouvel échec, l'année
-doit être répétée.
-2
-
-L'année ne peut être répétée une deuxième fois.
-
-Examens de
-diplôme
-
-Art. 33 1Une série d'examens entrant dans la délivrance du diplôme est
-organisée pour chaque branche théorique et/ou pratique figurant au plan
-d'études, conformément aux prescriptions de la Croix-Rouge suisse.
-2
-
-Les examens consistent en épreuves écrites, orales et/ou pratiques.
+Conformément à la législation, les titulaires d'un CFC de laborantin ou de
+laborantine (orientation biologie) peuvent prétendre à une formation réduite
+d'une durée totale de 3600 heures.
 
 3
 
-Pour chaque branche concernée, l'examen de diplôme est en principe
-organisé à la fin du cycle de formation spécifique de cette branche.
-4
+La durée totale de la formation ne peut excéder cinq ans.
 
-L'absence à une session d'examen équivaut à un échec. Demeurent réservés
-les cas de maladie ou d'accident grave attestés par un certificat médical.
-Organisation des
-examens
+Structure générale
 
-Art. 34 1Les examens théoriques ont lieu à l'ECLM. Les examens pratiques
-peuvent se dérouler à l'ECLM ou dans les lieux de stage.
+Art. 15
+
+1
+
+La formation se déroule en deux temps:
+
+– une première phase de formation à plein temps en école;
+– une seconde phase comprenant une alternance de stages de pratique
+professionnelle en entreprise et d'enseignement à l'école.
 2
 
-Une session d'examens est organisée à la fin de chaque année scolaire.
+Le passage d'une phase à l'autre est conditionné par un examen
+promotionnel.
+
+Mode de formation Art. 16
+
+1
+
+L'enseignement est organisé en modules. Chaque module est décrit
+par un référentiel précisant ses objectifs, son contenu et son mode
+d'évaluation.
+
+2
+
+La proportion des composantes scolaires, de pratique professionnelle et de
+"Training et Transfert" est fixée par le plan d'études cadre (PEC).
+
+Plan de formation
+
+Art. 17 1La dotation horaire des différents modules ainsi que leur articulation
+durant la formation sont décrites dans le plan de formation de la filière.
+2
+
+Le plan de formation précise également le rôle de chaque module dans la
+procédure de qualification (promotionnel, pré-requis ou final).
+
+Stages
+
+Art. 18 1Les stages de pratique professionnelle font partie intégrante du
+cursus. Les domaines et les orientations possibles sont conformes aux
+exigences du PEC.
+2
+
+Chaque stage est considéré comme un module indépendant.
 
 3
 
-La direction peut, selon les besoins, organiser une session complémentaire
-au début de l'année scolaire suivante.
-Durée des
-épreuves
+Les rapports entre l'école et les établissements d'accueil des stagiaires sont
+fixés par une convention qui précise les responsabilités des partenaires.
 
-Art. 35 La durée minimale d'examen est de 2 heures pour les épreuves
-théoriques écrites, 15 minutes pour les épreuves théoriques orales et 2 heures
-pour les épreuves pratiques.
+4
 
-Jury
+Le lieu et l'ordre des stages pour chaque étudiant ou chaque étudiante sont
+fixés par la direction.
 
-Art. 36 Le jury des examens est composé de:
-a) deux membres au moins (dont la direction) pour les examens d'admission;
-
-5
+3
 
 414.283
-b) deux membres au moins (dont un enseignant de l'ECLM) pour les autres
-examens.
 Travail de diplôme
 
-Art. 37 1Au cours des six derniers mois d'école, le candidat rédige un travail
-de diplôme dont la réussite conditionne l'obtention du diplôme de LABM.
+Art. 19 1Au cours de sa dernière année, l'étudiant ou l'étudiante effectue un
+travail de diplôme orienté vers la pratique.
 2
 
 Le travail de diplôme se déroule en principe dans un lieu de stage.
 
 3
 
-Un plan de travail est communiqué au candidat au début de la période de
-travail de diplôme. Il précise la durée, le sujet, le contenu (structure et forme)
-et le délai de rédaction.
+L'école édicte des directives concernant la durée, le sujet, le contenu
+(structure et forme), le délai de rédaction ainsi que le mode d'évaluation du
+travail de diplôme.
 4
 
-Le travail de diplôme est jugé selon deux critères cumulatifs:
-
-a) une note de mémoire portant sur le fond et la forme du manuscrit;
-b) une note de présentation orale.
-5
-
-Le travail de diplôme est réussi si la moyenne des deux notes est supérieure
-ou égale à 4.0.
-6
-
-Le travail de diplôme reste propriété de l'ECLM qui en respecte si besoin la
+Le travail de diplôme reste propriété de l'école qui en respecte, si besoin, la
 confidentialité.
-Conditions de
-réussite du
-diplôme
 
-Art. 38 Le diplôme de LABM est délivré lorsque les conditions cumulatives
-suivantes ont été remplies:
-a) note finale supérieure ou égale à 4.0 pour toutes les branches théoriques et
-pratiques;
-b) test réussi pour toutes les branches complémentaires;
-c) travail de diplôme réussi.
+TITRE V
+Procédures de qualification
+Généralités
 
-Echec
+Art. 20 Un contrôle régulier de l'atteinte des objectifs de formation est prévu
+sous forme d'épreuves, de contrôles des connaissances, de tests pratiques
+d'aptitude, de rapports de stage, d'examens ou de travaux personnels.
 
-Art. 39 1En cas d'échec dans une branche théorique ou dans une branche
-pratique faisant l'objet d'un stage, le candidat doit se représenter à la
-prochaine session d'examen organisée par l'ECLM.
+Echelle des notes
+
+Art. 21 1Les résultats obtenus aux cours des procédures de qualification sont
+exprimés selon l'échelle fédérale de notes (1 à 6).
 2
 
-En cas d'échec dans une branche complémentaire, le candidat doit répéter le
-test de validation des acquis.
+En principe, les notes sont attribuées à la demie ou à l'entier et les moyennes
+sont calculées au dixième.
 3
 
-Si la note de stage est insuffisante, la direction peut autoriser le candidat à
-refaire un stage dans le même secteur professionnel. La note de secteur ne
-prendra alors en compte que la nouvelle note de stage.
+Dans certains cas, il est possible de remplacer l'échelle numérique par une
+évaluation globale dichotomique du type "validé" ou "non validé".
+Evaluation des
+modules
+
+Art. 22 Chaque module fait l'objet d'une procédure d'évaluation selon les
+modalités fixées dans le référentiel du module.
+
+Conditions de
+réussite d'un
+module
+
+Art. 23 1Un module est réussi si la procédure de qualification répond à l'une
+des conditions suivantes:
+– une note finale, arrondie au dixième et égale ou supérieure à 4.0;
+– la mention "validé".
+2
+
+En cas d'échec, le module doit être répété en tout ou partie durant l'année
+suivant celle de son échec.
+3
+
+Un deuxième échec entraîne l'échec définitif et l'exclusion de l'étudiant ou de
+l'étudiante de la formation.
+Conditions de
+promotion à la
+deuxième partie
+de la formation
+
+Art. 24 1Les étudiants sont admis à poursuivre la deuxième partie de la
+formation si les modules prévus pour la première partie par le plan de
+formation sont validés.
+2
+
+En cas de non promotion, l'étudiant ou l'étudiante doit répéter l'ensemble des
+modules de la première partie de la formation.
+3
+
+Un deuxième échec entraîne l'exclusion de la filière.
+
+Admission à la
+procédure de
+qualification finale
+
 4
 
-Les candidats n'ayant pas obtenu une note suffisante à leur travail de diplôme
-peuvent soumettre une nouvelle version dans un délai fixé par la direction. Ce
-travail sera rejugé selon l'article 37, alinéas 4 et 5, du présent règlement. Un
-nouvel échec n'est pas autorisé.
-Condition
-d'exclusion
+Art. 25 Les étudiants sont admis à la procédure de qualification finale si les
+modules prévus à cet effet par le plan de formation sont validés.
 
-Art. 40 Au-delà de deux échecs dans la même branche, le candidat n'est plus
-autorisé à poursuivre sa formation.
+414.283
+Procédure de
+qualification finale
 
-Moyenne de
+Art. 26
+
+1
+
+La procédure de qualification finale comprend les éléments suivants:
+
+a) les qualifications de stages;
+b) un examen final dans chacun des cinq domaines professionnels;
+c) un travail de diplôme;
+d) un entretien d'examen.
+2
+
+Chacun des quatre éléments (a, b, c et d) décrits à l'alinéa 1 doit être réussi.
+
+3
+
+Les éléments b, c et d, décrits à l'alinéa 1, doivent être évalués par au moins
+deux examinateurs.
+4
+
+Les qualifications peuvent être vérifiées au moyen d'épreuves théoriques
+et/ou pratiques, sous forme écrite et/ou orale. Dans certaines conditions, elles
+peuvent également être validées par un rapport.
+
+5
+
+L'absence à une session d'examen équivaut à un échec. Demeurent réservés
+les cas de maladie ou d'accident grave attestés par un certificat médical.
+Qualification de
+stage
+
+Art. 27 1Les compétences techniques, éthiques et sociales acquises en stage
+sont évaluées à l'aide d'instruments fournis par la direction de l'école.
+2
+
+Un examen pratique peut faire partie de cette évaluation.
+
+3
+
+La qualification de stage (art. 26, al. 1, let. a) est considérée comme acquise
+si chaque stage est réussi.
+Travail de diplôme
+
+Art. 28 1Le travail de diplôme est jugé sur le fond et la forme, conformément
+aux directives établies par la direction de la filière.
+2
+
+Le travail de diplôme est réussi si la note obtenue est supérieure ou égale à
+4.0.
+
+3
+
+Un travail insuffisant doit être complété ou refait dans un délai d'une année.
+
+4
+
+Un deuxième échec entraîne l'exclusion.
+
+Entretien
+d'examen
+
+Art. 29 1En fin de formation, les étudiants sont soumis à un entretien
+professionnel de 30 minutes traitant d'une situation professionnelle ou d'une
+étude de cas.
+2
+
+L'entretien est réussi si la note obtenue est supérieure ou égale à 4.0.
+
+3
+
+En cas d'échec, les étudiants sont convoqués pour un nouvel entretien dans
+un délai d'une année.
+
+4
+
+Un deuxième échec entraîne l'exclusion de la formation.
+
+Communication
+des résultats
+
+Art. 30 Tous les résultats des
+communiqués par écrit aux étudiants.
+
+procédures
+
+de
+
+qualifications
+
+sont
+
+TITRE VI
+Titre obtenu
+Conditions
+d'obtention du
 diplôme
 
-Art. 41 La moyenne de toutes les notes finales constitue la moyenne de
-diplôme.
+Art. 31 Le titre de technicien en analyses biomédicales diplômé ES ou de
+technicienne en analyses biomédicales diplômée ES est délivré lorsque les
+quatre éléments de la procédure de qualification finale décrits à l'article 26 sont
+réussis.
 
-Mentions
+5
 
-Art. 42 La mention "bien" peut être décernée aux candidats obtenant une
-moyenne de diplôme de 5.0 au moins et la mention "très bien" à ceux dont la
-moyenne générale est de 5.5 au moins.
+414.283
+Validité
+
+Art. 32 Le titre délivré par le canton de Neuchâtel est reconnu selon
+l'ordonnance fédérale concernant les conditions minimales de reconnaissance
+des filières de formation et des études postdiplômes des écoles supérieures.
+
+TITRE VII
+Dispositions financières
+Conditions
+financières
+
+Art. 33 Les frais suivants sont à la charge des étudiants durant toute la durée
+des études:
+a) écolage;
+b) matériel d'enseignement et polycopiés;
+c) logement et nourriture;
+d) frais de déplacement et autres frais inhérents à la formation;
+e) frais occasionnés par l'éventuelle répétition de cours ou d'examens.
+
+Arrêt définitif de la
+formation
+
+Art. 34 En cas d'arrêt définitif de la formation, soit par décision de l'étudiant
+ou de l'étudiante ou par celle de l'école, le remboursement des frais
+mentionnés à l'article 33 ne peut pas être demandé.
+
+TITRE VIII
+Dispositions particulières
+Assurance
+accident
+
+Art. 35 Conformément à la LAA, les étudiants sont assurés conjointement par
+l'entreprise et par l'école en fonction de leur lieu de travail contre les accidents
+professionnels et non professionnels.
+
+Responsabilité
+civile
+
+Art. 36 L'école couvre ses étudiants en responsabilité civile en cas d'accident
+se déroulant dans le cadre de leur formation.
+
+Contrôles
+médicaux
+
+Art. 37 Tous les étudiants sont astreints aux contrôles médicaux organisés
+par la filière qui les prend en charge.
+
+Vaccinations
+
+Art. 38 1Les étudiants doivent se soumettre aux vaccinations et mesures
+prophylactiques ordonnées par la filière.
+2
+
+En cas de contre-indication ou de litige, l'opinion du médecin-conseil de
+l'école est requise.
+
+TITRE IX
+Dispositions finales
+Voies de recours
+
+Art. 39 1Les décisions prises en application du présent règlement peuvent
+faire l'objet d'un recours auprès du Département de l'éducation, de la culture et
+des sports, puis auprès du Tribunal administratif.
+2
+
+Le recours doit être signé, indiquer la décision attaquée, les motifs, les
+conclusions et les moyens de preuve éventuels.
 
 6
 
 414.283
-Diplôme
-
-Art. 43 Au terme des études achevées avec succès, l'école délivre un
-diplôme de laborantin/laborantine médical/e. Ce diplôme est contresigné par la
-Croix-Rouge suisse.
-
-VII. Dispositions finales
-Voies de recours
-
-Art. 44 1Les décisions prises en application du présent règlement peuvent
-faire l'objet d'un recours, dans les 20 jours, en 2 exemplaires, auprès du
-Département de l'instruction publique et des affaires culturelles.
-2
-
-Le recours doit être signé et indiquer la décision attaquée, les motifs, les
-conclusions et les moyens de preuve éventuels.
 3
 
-La direction de l'ECLM communique au requérant le nom et l'adresse de
-l'instance de recours.
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
+19795), s'applique pour le surplus.
+
 Abrogation
 
-Art. 45 1Le présent règlement abroge le règlement d'examens de l'ECLM, du
-28 août 1995.
-2
+Art. 40 Le présent règlement abroge et remplace le règlement général de
+l'Ecole cantonale de laborantines et laborantins médicaux, du 28 mai 20016) et
+l'arrêté portant modification du règlement général de l'Ecole cantonale de
+laborantines et laborantins médicaux, du 11 mai 2005.
 
-Les candidats déjà engagés dans les cycles d'études à l'ECLM avant l'entrée
-en vigueur du présent règlement terminent leur formation selon les anciennes
-dispositions.
 Entrée en vigueur
 
-Art. 46 1Le présent règlement entre en vigueur au début de l'année scolaire
-2001/2002.
+Art. 41 1Le présent règlement entre en vigueur au début de l'année scolaire
+2009-2010 et s'applique:
+– à la volée qui débute sa formation à ce moment-là;
+– aux étudiants qui la rejoignent en cours de formation, en cas de
+redoublement ou d'arrivées de l'extérieur.
 2
 
-Le chapitre 3 concernant les conditions d'admission entre en vigueur
-immédiatement.
+Les étudiants qui n'entrent pas dans ces catégories restent soumis aux
+anciens règlements.
+
+3
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+5)
+6)
+
+RSN 152.130
+FO 2001 N° 39
 
 7
