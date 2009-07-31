@@ -1,274 +1,327 @@
 ---
 jurisdiction: "JU"
 number: "412.96"
-title: "Convention BEJUNE relative à la mobilité des élèves des écoles de formation générale du niveau secondaire 2 dans l'espace défini par les trois cantons de Berne, du Jura et de Neuchâtel"
+title: "Arrêté portant adhésion de la République et Canton du Jura à la convention entre Berne, Jura et Neuchâtel sur les contributions aux frais d'enseignement (Convention BEJUNE)"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/50534/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/50537/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9554"
 format: "pdf"
 ---
 
 412.96
 
-Convention BEJUNE
-relative à la mobilité des élèves des écoles de formation
-générale du niveau secondaire 2 dans l'espace défini par les
-trois cantons de Berne, du Jura et de Neuchâtel
-des 26 et 27 mars et 8 août 2001
+Arrêté
+portant adhésion de la République et Canton du Jura à la
+convention entre Berne, Jura et Neuchâtel sur les
+contributions aux frais d'enseignement (Convention BEJUNE)
+du 5 mai 2009
 
-Le Conseil-exécutif du Canton de Berne,
 Le Gouvernement de la République et Canton du Jura,
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la déclaration du 19 mars 1998 relative à la répartition des diverses
-formations faisant suite à la scolarité obligatoire dans les cantons de Berne,
-du Jura et de Neuchâtel (BEJUNE),
-vu le règlement du 16 janvier 1995 du Conseil fédéral et de la Conférence
-suisse des directeurs cantonaux de l'instruction publique sur la
-reconnaissance des certificats de maturité gymnasiale (RRM),
-vu les recommandations du 25 février 1999 de la Conférence suisse des
-directeurs cantonaux de l'instruction publique relatives au développement des
-écoles de degré diplôme,
-conviennent de ce qui suit :
-Principe
+vu l'article 92, alinéa 2, lettre a, de la Constitution cantonale1),
+vu l'article premier, alinéa 3, de la loi du 20 décembre 1979 sur l'approbation
+des traités, concordats et autres conventions2),
+vu l'article 115, alinéa 3, de la loi du 1er octobre 2008 sur l'enseignement et la
+formation des niveaux secondaire II et tertiaire et sur la formation continue3),
+arrête :
 
-Article premier Les trois cantons de Berne, en ce qui concerne ses élèves
-de langue française, du Jura et de Neuchâtel acceptent d'admettre dans leurs
-écoles de formation générale de niveau secondaire 2 (lycées ou gymnases,
-écoles de culture générale ou de degré diplôme) (ci-après : "écoles") des
-élèves ressortissant des cantons partenaires aux conditions et selon les
-modalités fixées par la présente convention. De même, ils s'engagent à payer
-un écolage pour leurs ressortissants qui, conformément à la présente
-convention, sont admis à fréquenter une école d'un des cantons partenaires.
+Article premier La République et Canton du Jura adhère à la convention
+entre Berne, Jura et Neuchâtel sur les contributions aux frais d'enseignement
+(Convention BEJUNE).
+Art. 2 Le Service de la formation des niveaux secondaire II et tertiaire est
+chargé de l'application de la convention.
+Art. 3 1 Le présent arrêté entre en vigueur le 1er août 2009.
+2
 
-Conditions
-d'admission
+Sont abrogés :
 
-Art. 2 1 Pour pouvoir être admis dans une école d'un canton partenaire, les
-élèves doivent remplir les conditions d'admission édictées par leur canton de
-domicile pour l'admission dans une école identique. De plus, ils doivent
-satisfaire aux éventuelles conditions particulières que le canton d'accueil
-applique à ses propres ressortissants.
+1. la Déclaration du 19 mars 1998 relative à la répartition des diverses
+formations faisant suite à la scolarité obligatoire dans les cantons de
+Berne, du Jura et de Neuchâtel;
+2. la Convention BEJUNE du 13 mars et des 2 et 13 mai 2001 sur les
+contributions équitables dans le domaine de la formation professionnelle;
+3. la Convention BEJUNE des 26 et 27 mars et du 8 août 2001 relative à la
+mobilité des élèves des écoles de formation générale du niveau
+secondaire II dans l'espace défini par les trois cantons de Berne, du Jura
+et de Neuchâtel;
 
 1
 
 412.96
 
-2
+4. l'Accord transitoire BEJUNE du 24 septembre 2001 réglant l'organisation
+et le financement des formations complémentaires requises pour
+l'admissibilité dans la Haute Ecole Spécialisée Santé Social.
+Delémont, le 5 mai 2009
 
-L'admission de ressortissants des cantons partenaires peut être limitée par
-la capacité d'accueil des écoles concernées.
-Critères de
-fréquentation
-
-Art. 3 1 La fréquentation d'une école d'un canton partenaire est reconnue
-pour les motifs suivants :
-1. du fait de la distance et du régime des transports publics, la fréquentation
-d'une école située dans un canton partenaire raccourcit notablement le
-temps de déplacement des élèves concernés;
-2. la fréquentation d'une école située dans un canton partenaire permet à
-des élèves de bénéficier d'une discipline fondamentale ou d'une option
-spécifique qui ne sont pas organisées par leur canton de domicile;
-3. la fréquentation d'une école située dans un canton partenaire permet à
-des élèves de bénéficier d'une formule d'enseignement qui n'a pas
-d'équivalent dans leur canton de domicile;
-4. la fréquentation d'une école située dans un canton partenaire permet à
-des élèves de concilier de manière manifestement plus aisée leur
-formation scolaire avec les exigences d'une pratique artistique ou sportive
-de haut niveau;
-5. la fréquentation d'une école située dans un canton partenaire est rendue
-nécessaire pour des motifs personnels impérieux dûment avérés.
-2
-
-Le droit de fréquenter une école située dans un canton partenaire s'éteint au
-plus tard à la fin du semestre au cours duquel le motif ayant justifié cette
-fréquentation a disparu. Les autorités compétentes du canton de domicile de
-l'élève concerné peuvent accorder des dérogations.
-Avenant
-
-Art. 4 1 Un avenant à la présente convention fixe le montant de l'écolage dû
-par le canton de domicile aux cantons d'accueil pour la fréquentation d'une
-école par ses ressortissants. Il établit également de manière détaillée et
-exhaustive les divers cas qui répondent aux motifs énumérés à l'article 3,
-alinéa 1, ci-dessus.
-2
-
-L'avenant peut être modifié par décision commune des chefs de
-département des cantons partenaires.
-Informations
-
-Art. 5 Les mesures d'orientation des cantons partenaires sur l'organisation
-de leurs études intègrent également les possibilités offertes dans les deux
-autres cantons conformément à la présente convention et à son avenant.
-
-Mesures en
-faveur des
-élèves
-
-Art. 6 En matière de bourses ou de mesures d'encouragement aux études,
-les élèves qui sont admis à fréquenter une école située dans un canton
-partenaire sont soumis aux dispositions légales de leur canton de domicile.
+AU NOM DU GOUVERNEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Michel Probst
+Le chancelier : Sigismond Jacquod
 
 2
 
 412.96
 
-Statut des élèves
+Annexe
+Convention
+entre Berne, Jura et Neuchâtel sur les contributions aux frais
+d'enseignement (Convention BEJUNE)
+Le Conseil exécutif du Canton de Berne,
+Le Gouvernement de la République et Canton du Jura,
+Le Conseil d'Etat de la République et Canton de Neuchâtel,
+conviennent de ce qui suit :
 
-Art. 7 Les élèves admis dans une école d'un canton partenaire sont soumis à
-la législation scolaire de ce canton.
+Champ
+d'application et
+objectifs
 
-Procédure
-
-Art. 8 Chaque canton partenaire fixe pour ses ressortissants et pour ses
-écoles la procédure d'application des principes énoncés par la présente
-convention.
-
-Commission
-
-Art. 9 Une commission consultative de trois membres, à raison d'un membre
-par canton partenaire, est instituée pour veiller à l'application de la présente
-convention. Elle préavise les cas particuliers. Elle propose notamment les
-modifications susceptibles d'être apportées à l'avenant prévu à l'article 4 de la
-présente convention.
-
-Dispositions
-finales
-
-Art. 10 1 La présente convention entre en vigueur le 1er août 2001. Elle peut
-être dénoncée une année à l'avance pour le 31 juillet.
+Article premier La Convention règle la contribution des cantons signataires
+aux frais d'enseignement dans le domaine de la formation post-obligatoire, à
+l'exclusion des universités, des hautes écoles spécialisées et des hautes
+écoles pédagogiques.
 2
 
-Les élèves touchés par une éventuelle dénonciation de la présente
-convention peuvent achever leur formation dans l'école où ils l'ont
-commencée.
+La Convention contribue ainsi :
+
+a) à offrir aux jeunes des cantons signataires un grand choix de formation en
+considérant les établissements des cantons signataires comme des
+établissements offrant des formations accessibles à tous les jeunes des
+cantons signataires;
+b) à permettre aux personnes en formation de fréquenter les établissements
+des cantons signataires sans en subir de désavantages;
+c) à permettre aux cantons signataires d'utiliser de manière optimale leurs
+établissements;
+d) à équilibrer la répartition des personnes en formation;
+e) à se concerter sur des formations nouvelles et à renforcer la collaboration
+intercantonale;
+f) à uniformiser les contributions aux frais d'enseignement ainsi que le mode
+de calcul et de prélèvement desdites contributions.
 3
 
-La présente convention se substitue, à l'intérieur de l'espace BEJUNE, à
-d'autres accords intercantonaux de même nature.
-Neuchâtel, le 26 mars 2001
-Delémont, le 27 mars 2001
-Berne, le 8 août 2001
+Deux cantons signataires peuvent adopter des dispositions qui divergent de
+celles de la présente convention.
+4
 
-(suivent les signatures)
+L'annexe I4 dresse une liste exhaustive des établissements auxquels
+s'applique la convention.
+5
+
+L'annexe I est révisée et adaptée par les cheffes ou chefs des départements
+concernés.
 
 3
 
 412.96
 
-Avenant
-à la Convention BEJUNE relative à la mobilité des élèves des
-écoles de formation générale du niveau secondaire 2 dans
-l'espace défini par les trois cantons de Berne, du Jura et de
-Neuchâtel
-du 24 septembre 2002
+Principes
 
-La Direction de l'instruction publique du Canton de Berne,
-Le Département de l'Education de la République et Canton du Jura,
-Le Département de l'instruction publique et des affaires culturelles de la
-République et Canton de Neuchâtel,
-considérant l'article 4 de la Convention BEJUNE relative à la mobilité des
-élèves des écoles de formation générale du niveau secondaire 2 dans
-l'espace défini par les trois cantons de Berne, du Jura et de Neuchâtel (ciaprès : "convention"),
-décident :
-Article premier 1 Les différents cas justifiant la fréquentation par des élèves
-domiciliés dans l'un des cantons partenaires d'établissements de formation
-générale du niveau secondaire 2 situés dans l'un ou l'autre des autres
-cantons sont arrêtés comme il suit :
-1. Du fait de la distance et du régime des transports publics, la fréquentation
-d'une école située dans un canton partenaire raccourcit notablement le
-temps de déplacement des élèves concernés (art. 3, al. 1, chiffre 1, de la
-convention) :
-
+Art. 2 1 Pour pouvoir être admis dans un établissement d'un canton
+signataire, la personne en formation doit remplir :
+a) les conditions d'admission du canton de formation précédente; et
+b) les conditions d'admission du canton de formation pour la formation visée.
+2
 
-Pour les élèves jurassiens du district des Franches-Montagnes :
-− Lycée Blaise-Cendrars, La Chaux-de-Fonds;
-− CIFOM, La Chaux-de-Fonds.
+Les cantons signataires accordent aux personnes en formation des autres
+cantons signataires les mêmes droits qu'à leurs propres personnes en
+formation. Ils peuvent limiter l'admission des personnes en formation des
+autres cantons signataires.
 
-
+3
 
-Pour les élèves bernois domiciliés dans les communes de La Ferrière,
-Renan, Saint-Imier, Sonvilier :
-− Lycée Blaise-Cendrars, La Chaux-de-Fonds;
-− CIFOM, La Chaux-de-Fonds (classes du type Ecole de degré
-diplôme à l'exclusion des classes de préformation).
+Les personnes en formation sont soumises à la législation scolaire du
+canton de formation, notamment en ce qui concerne la promotion, l'exclusion
+et les émoluments de formation.
+
+4
+
+En matière de bourse ou de mesures d'encouragement aux études, les
+personnes en formation sont soumises à la législation de leur canton de
+domicile.
+
+Motifs
+
+Art. 3 1 Les cantons signataires peuvent verser des contributions aux frais
+d'enseignement si :
+a) la personne en formation bénéficie dans un canton signataire d'une offre
+de formation qui n'a pas d'équivalent dans son canton de domicile;
+b) le temps de déplacement de la personne en formation est notablement
+raccourci, en tenant notamment compte de la distance et du régime des
+transports publics, lorsqu'elle fréquente un établissement situé dans un
+canton signataire;
+c) la fréquentation d'un établissement situé dans un canton signataire est
+rendue nécessaire pour des motifs personnels impérieux dûment avérés.
+2
+
+Ils peuvent en outre verser des contributions aux frais d'enseignement si la
+fréquentation d'un établissement situé dans un canton signataire permet à la
+personne en formation de concilier de manière manifestement plus aisée sa
+formation scolaire avec les exigences d'une pratique artistique, musicale ou
+sportive de haut niveau. Ces contributions sont versées au plus tard jusqu'à la
+fin du semestre au cours duquel le motif a disparu.
+3
+
+Ils peuvent également verser des contributions aux frais d'enseignement si
+la fréquentation d'un établissement situé dans un canton signataire permet à
+la personne en formation d'achever tout ou partie de sa formation dans le
+même établissement au plus tard deux années après avoir transféré son
+domicile ou changé d'entreprise formatrice dans un autre canton signataire.
 
 4
 
 412.96
-
 
-Pour les élèves bernois domiciliés dans les communes de Villeret,
-Cormoret et Courtelary :
-− CIFOM, La Chaux-de-Fonds (classes du type Ecole de degré
-diplôme à l'exclusion des classes de préformation).
+Canton débiteur
 
-
+Art. 4 1 Pour les personnes formées en entreprise, la contribution est due par
+le canton ayant approuvé le contrat de formation.
+2
 
-Pour les élèves bernois domiciliés dans le district de La Neuveville :
-− Lycée Jean Piaget, Neuchâtel (classes du type Ecole de degré
-diplôme à l'exclusion des classes de raccordement).
+Pour les autres personnes en formation, la contribution est due par le canton
+de domicile tel que défini dans l'accord intercantonal du 22 juin 2006 sur les
+contributions dans le domaine de la formation professionnelle initiale (AEPr)5).
+Contributions
+aux frais
+d'enseignement
 
-2. La fréquentation d'une école située dans un canton partenaire permet à
-des élèves de bénéficier d'une discipline fondamentale ou d'une option
-spécifique qui ne sont pas organisées dans leur canton de domicile. Dans
-la mesure où aucun établissement de leur canton ne leur offre la discipline
-fondamentale ou l'option spécifique de leur choix, les élèves des trois
-cantons ont la possibilité d'accomplir leur formation dans les écoles
-suivantes :
- pour l'option spécifique Russe : Ecoles de maturité à Bienne1);
- pour l'option spécifique Philisophie/Pédagogie/Psychologie : Ecoles de
-maturité à Bienne; Lycées Jean-Piaget et Denis-de-Rougemont à
-Neuchâtel; Lycée Blaise-Cendrars à La Chaux-de-Fonds;
- pour l'option spécifique Théâtre : Lycée cantonal de Porrentruy.
-3. La fréquentation d'une école située dans un canton partenaire permet à
-des élèves de bénéficier d'une formule d'enseignement qui n'a pas
-d'équivalent dans leur canton de domicile (art. 3, al. 1, chiffre 3, de la
-convention). Les cas suivants sont reconnus comme une formule
-d'enseignement particulière légitimant une fréquentation scolaire
-transfrontalière :
- Enseignement bilingue intensif (classes bilingues) dans les écoles de
-maturité de Bienne.
-4. La fréquentation d'une école située dans un canton partenaire permet à
-des élèves de concilier de manière manifestement plus aisée leur
-formation scolaire avec les exigences d'une pratique artistique ou sportive
-de haut niveau (art. 3, al. 1, chiffre 4, de la convention). Peuvent
-fréquenter l'école de niveau secondaire 2 de formation générale la plus
-proche de leur lieu d'entraînement sportif ou de pratique artistique :
- élèves engagés dans une équipe sportive de niveau national;
- élèves engagés dans une formation sportive intensive :
-− à l'Office fédéral de sport de Macolin;
-− dans le cadre de Swiss Tennis à Bienne;
- élèves musiciens inscrits dans un conservatoire (conservatoires de
-Bienne, Neuchâtel, La Chaux-de-Fonds, Ecole jurassienne et
-Conservatoire de musique de Delémont) où ils suivent plus de dix heures
-hebdomadaires de formation professionnelle ou préprofessionnelle.
+Art. 5 1 L'annexe II4) fixe les contributions aux frais d'enseignement.
+2
 
+Les contributions aux frais d'enseignement sont fixées :
+
+a) par type d'établissement; et
+b) par semestre, par module ou par leçon.
+3
+
+Les contributions fixées dans l'annexe II sont révisées et adaptées par les
+cheffes ou chefs des départements concernés, pour la première fois pour le
+1er août 2012.
+Traitement des
+personnes en
+formation n'ayant
+pas reçu
+l'autorisation de
+fréquenter un
+établissement
+
+Art. 6 1 Les cantons signataires demandent aux personnes en formation qui
+n'ont pas reçu l'autorisation de fréquenter un établissement hors de leur
+canton de domicile, en plus des émoluments de formation, un montant au
+moins équivalent aux contributions aux frais d'enseignement conformément
+aux conventions nationales ou de la Suisse romande.
+2
+
+Commission
+d'application
+
+La législation des cantons signataires est réservée.
+
+Art. 7 1 Une commission de trois à six membres est instituée pour veiller à
+l'application de la convention.
+2
+
+Les membres de la commission sont désignés par les services ou offices
+compétents des cantons signataires, à raison d'une représentation
+équivalente par canton signataire.
+3
+
+Entre autres activités, la commission :
+
+a) examine chaque année les modifications éventuelles des annexes I et II;
+b) propose les modifications susceptibles d'être apportées à la présente
+convention et à ses annexes;
+c) édicte des recommandations pour l'application de la convention.
+Dates
+déterminantes
+
+Art. 8 Les dates déterminantes pour le calcul du nombre des personnes en
+formation sont le 15 novembre et le 15 mai.
 5
 
 412.96
+
+Contributions
+dues
+
+Art. 9 Les contributions sont dues pour un semestre ou un module entier.
+
+Demande et
+inscription
+
+Art. 10 1 Les personnes en formation adressent leurs demandes de prise en
+charge des contributions aux frais d'enseignement :
+a) pour les gymnases et les écoles de culture générale au service compétent
+du canton de domicile avant l'inscription à l'établissement;
+b) pour les autres formations à l'établissement d'accueil, qui la transmet pour
+décision avant le début de la formation, au service compétent du canton
+de domicile.
 2
 
-La fréquentation d'une école située dans un canton partenaire est rendue
-nécessaire pour des motifs personnels impérieux dûment avérés (art. 3, al. 1,
-chiffre 5 de la convention). Peuvent entrer en ligne de compte des cas
-particuliers liés à l'état de santé, à la situation de famille. Ces cas sont traités
-par le commission consultative instituée à l'article 9 de la convention.
-Art. 2 L'écolage dû par les cantons au titre de leurs ressortissants bénéficiant
-de l'application de la convention conformément au présent avenant est fixé à
-5 500 francs par élève et par année scolaire. En cas de départ ou d'abandon
-jusqu'au 31 janvier de l'année scolaire de référence, seule la moitié de
-l'écolage est perçue.
-Art. 3 1 Le présent avenant déploie ses effets dès le 1er août 2001.
-2
+Chaque canton signataire fixe la procédure d'application en tenant compte
+des recommandations de la commission d'application.
+Facture
 
-Il a été arrêté à l'occasion de la séance du 24 septembre 2001 du Comité
-stratégique de la HEP-BEJUNE.
-(suivent les signatures)
+Art. 11 Les factures sont établies deux fois par année, au plus tard le
+30 novembre et le 31 mai, par les établissements ou les services compétents
+des cantons signataires. Cette facture est payable dans les 30 jours.
 
-1)
+Dénonciation
 
-Sous l'appellation "Ecoles de maturité à Bienne", on entend, selon les cas, le Gymnase
-français et/ou le Gymnase de la rue des Alpes.
+Art. 12 La convention peut être dénoncée une année à l'avance pour le
+31 juillet.
+
+Maintien des
+obligations
+
+Art. 13 Lorsqu'un canton signataire dénonce la convention, les obligations
+qu'il avait contractées demeurent inchangées concernant des personnes se
+trouvant en formation au moment de la dénonciation de la convention.
+
+Abrogation
+d'actes
+
+Art. 14 Les actes suivants sont abrogés :
+1. Déclaration du 19 mars 1998 relative à la répartition des diverses
+formations faisant suite à la scolarité obligatoire dans les cantons de
+Berne, du Jura et de Neuchâtel.
+2. Convention BEJUNE du 13 mars et des 2 et 13 mai 2001 sur les
+contributions équitables dans le domaine de la formation professionnelle.
+3. Convention BEJUNE des 26 et 27 mars et du 8 août 2001 relative à la
+mobilité des élèves des écoles de formation générale du niveau
+secondaire II dans l'espace défini par les trois cantons de Berne, du Jura
+et de Neuchâtel (incl. Modification du 15 mars 2007).
+4. Accord transitoire BEJUNE du 24 septembre 2001 réglant l'organisation et
+le financement des formations complémentaires requises pour
+l'admissibilité dans la Haute Ecole Spécialisée Santé Social.
 
 6
+
+412.96
+
+Entrée en
+vigueur
+
+Art. 15 La présente convention entre en vigueur après décision des trois
+cantons au début de l'année scolaire suivante, mais au plus tôt le 1er août
+2009.
+Suivent les signatures
+
+1)
+2)
+3)
+4)
+
+5)
+
+RSJU 101
+RSJU 111.1
+RSJU 412.11
+Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais elle
+peut être obtenue auprès de la Chancellerie d'Etat
+RSJU 413.19
+
+7
+
+412.96
+
+8
