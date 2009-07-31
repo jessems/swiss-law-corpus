@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.16"
 title: "Règlement des études, admission, promotion, examens, option santé, option socio-pédagogique de l'Ecole du secteur tertiaire du Centre interrégional de formation des Montagnes neuchâteloises"
 lang: "fr"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/53968/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/53970/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10149"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ de l'Ecole du secteur tertiaire du Centre interrégional
 de formation des Montagnes neuchâteloises
 
 Etat en
-août 2007
+août 2009
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -68,7 +68,9 @@ lesquel-le-s une équivalence de niveau scolaire peut être reconnue. Les élèv
 peuvent être astreint-e-s à un examen d'admission qui porte sur le français,
 l'allemand et les mathématiques.
 
-FO 2006 No 6
+o
+
+FO 2006 N 6
 
 1
 
@@ -77,6 +79,7 @@ FO 2006 No 6
 
 Un examen peut également être exigé des candidat-e-s qui demandent à
 entrer en deuxième ou troisième année.
+
 3
 
 L'admission est conditionnelle et ne devient définitive qu'après un semestre
@@ -99,6 +102,7 @@ exemple), admettre des élèves en qualité d'auditeur-trice-s.
 Les auditeur-trice-s sont astreint-e-s aux mêmes obligations que les élèves
 régulier-ère-s. La direction peut, en tout temps, exclure l'auditeur-trice dont le
 comportement ou le travail ne donnerait pas satisfaction.
+
 Clause d'âge
 
 Art. 7 En règle générale, les élèves dont l'âge dépasse de plus de deux ans
@@ -129,6 +133,7 @@ ponctualité est une exigence.
 
 Les absences et les retards sont enregistrés et signalés à la direction qui
 prend toute mesure utile pour combattre les excès.
+
 3
 
 Dans le cas d'une fréquentation irrégulière ou insuffisante, d'absences
@@ -140,6 +145,7 @@ applicables.
 Toute absence due à la maladie doit être justifiée par une déclaration écrite
 des parents ou du-de la représentant-e légal-e, remise au-à la maître-sse de
 classe au plus tard dans les trois jours qui suivent le retour à l'école.
+
 5
 
 En cas d'absences répétées ou de longue durée, un certificat médical est
@@ -165,6 +171,7 @@ justification est exigée.
 Aucun congé n'est accordé en prolongation des vacances. La direction peut
 déroger à cette règle lors de séjours linguistiques, de regroupement familial à
 l'étranger ou à titre exceptionnel, une fois durant la scolarité de l'élève.
+
 3
 
 En cas d'absence injustifiée consécutive à une demande de congé refusée,
@@ -179,6 +186,7 @@ majeur-e est habilité-e à signer lui-elle-même ses excuses et requêtes.
 
 En cas d'abus avéré, l'élève encourt les sanctions prévues par le présent
 règlement.
+
 Dispenses
 
 Art. 12 La direction peut dispenser de certains cours les candidat-e-s pouvant
@@ -214,11 +222,13 @@ et/ou des interrogations orales.
 Les résultats figurant dans le bulletin scolaire sont appréciés en points entiers
 et en demi-points. L'échelle s'étend de 1 (travail non effectué) à 6 (résultat
 excellent). La note 4 indique un résultat satisfaisant aux exigences minimales.
+
 3
 
 Toutes les matières font l'objet de notes sauf l'éducation physique et
 l'expression corporelle qui sont appréciées par une mention (insuffisant,
 suffisant, bien, très bien).
+
 4
 
 Les branches facultatives ne font l'objet de l'attribution d'une note que dans
@@ -247,11 +257,13 @@ exprimée en entiers et en demis.
 Quand la note annuelle ou du certificat est la combinaison des moyennes
 annuelles de plusieurs disciplines, la pondération de la moyenne des
 disciplines se fait au prorata du nombre d'heures enseignées.
+
 3
 
 En règle générale, en calculant les moyennes, l'enseignant-e tient compte de
 l'évolution des résultats de l'élève, de son aptitude à suivre l'enseignement de
 la classe supérieure, du travail accompli en classe au cours de l'année.
+
 Moyenne générale Art. 17
 
 1
@@ -259,7 +271,6 @@ Moyenne générale Art. 17
 La moyenne générale est la moyenne des notes annuelles de
 chaque discipline, à l'exception de l'éducation physique et sportive, de
 l'expression corporelle et des cours à options obligatoires.
-
 2
 
 La moyenne générale de toutes les moyennes annuelles se calcule au
@@ -281,6 +292,7 @@ inférieure à 2 points.
 
 L'appréciation "insuffisant" des disciplines non notées est comptée comme
 une insuffisance intervenant dans les conditions de promotion.
+
 3
 
 Les branches facultatives sont prises en compte uniquement dans la
@@ -324,6 +336,7 @@ La répétition d'une classe peut être refusée lorsque l'échec est dû à des
 absences fréquentes et injustifiées ou à des résultats très nettement
 insuffisants. La direction, sur préavis du Conseil de classe, se prononce sur
 chaque cas.
+
 3
 
 L'année scolaire interrompue avant le 31 décembre n'est pas considérée
@@ -331,10 +344,12 @@ comme un échec. Dans la mesure où cette interruption intervient après cette
 date, qu'elle est due à des circonstances indépendantes de la volonté de
 l'élève (maladie, accident, etc.) et qu'elle est attestée médicalement, la
 direction peut déroger à la règle ci-dessus.
+
 4
 
 Au cours du cursus, une seule interruption des études avant le 31 décembre
 est possible.
+
 Promotion en cas
 de répétition
 
@@ -363,8 +378,7 @@ Art. 24 Durant sa formation, chaque élève doit faire l'équivalent d'au moins
 deux semaines de stage extrascolaire en lien avec son projet professionnel.
 
 Disciplines figurant Art. 25 Pour le certificat de culture générale option santé sont pris en compte
-sur le certificat de
-les résultats suivants:
+sur le certificat de les résultats suivants:
 culture générale
 option santé
 – français;
@@ -451,8 +465,7 @@ L'examen peut être écrit et/ou oral, voire pratique, selon le plan d'études.
 
 Branches
 Art. 284) 1Les matières suivantes font l'objet d'un examen de certificat de
-d'examens option
-culture générale option socio-pédagogique:
+d'examens option culture générale option socio-pédagogique:
 socio-pédagogique
 
 – français;
@@ -484,12 +497,14 @@ admises aux examens de diplôme.
 
 Tout retrait avant ou pendant la session d'examens est considéré comme un
 échec.
+
 3
 
 Si un-e candidat-e est empêché-e par la maladie de se présenter aux
 examens de la session ordinaire, la direction peut l'autoriser à les passer lors
 d'une session spéciale. Un certificat médical est exigé. D'autres cas de force
 majeure peuvent être pris en considération.
+
 Jury
 
 Art. 30 1Tous les examens sont appréciés et notés par un jury qui comprend
@@ -533,9 +548,10 @@ enseignée.
 Pour les disciplines qui font l'objet d'un examen, la note finale de certificat est
 calculée sur la base des résultats de la dernière année enseignée et des
 résultats obtenus à l'examen. Ces deux éléments ont le même poids.
+
 Calcul des notes
 
-Art. 35 1Quand l'examen est composé d'un écrit et d'un oral, la note
+Art. 355) 1Quand l'examen est composé d'un écrit et d'un oral, la note
 d'examen est la moyenne arithmétique des deux examens arrondie au demi ou
 à l'entier supérieur.
 2
@@ -548,14 +564,25 @@ La note de certificat est la moyenne arithmétique de la note de la dernière
 année enseignée et de celle de l'examen, arrondie de telle façon que, sur
 l'ensemble des sept disciplines d'examen concernées, le total des gains
 n'excède pas un quart de point.
-4
 
-S'il y a le choix, les arrondis sont déterminés de manière à s'approcher au
-mieux des critères de réussite définis à l'article 37.
+5)
+
+Teneur selon A du 14 juillet 2009 (FO 2009 N° 33)
 
 7
 
 414.110.16
+4
+
+L'ordre de traitement des notes pour l'application de l'alinéa 2 est défini
+comme suit:
+a) les notes inférieures à 4 sont arrondies à la demie ou à l'entier de manière à
+minimiser le nombre d'insuffisances, avec un gain total nul ou d'un quart de
+point;
+b) les notes supérieures ou égales à 4 sont ensuite arrondies à la demie ou à
+l'entier, avec un gain total, cumulé à celui de la lettre a, nul ou d'un quart de
+point.
+
 Moyenne générale Art. 36
 
 1
@@ -569,6 +596,7 @@ la note sanctionnant le résultat du travail personnel.
 L'éducation physique et sportive et l'expression corporelle, qui font l'objet
 d'une appréciation, ne sont pas prises en compte dans le calcul de la moyenne
 générale.
+
 3
 
 La moyenne est arrondie au dixième supérieur à partir de cinq centièmes.
@@ -586,6 +614,7 @@ inférieure à 2 points.
 
 L'appréciation "insuffisant" des disciplines non notées est comptée comme
 une insuffisance intervenant dans les conditions de réussite.
+
 Répétition de
 l'examen
 
@@ -598,6 +627,7 @@ réserve de l'aval du Conseil de classe, à être dispensé-e des disciplines da
 lesquelles il-elle a acquis une moyenne de 5 au moins, pour autant que ces
 dernières ne fassent pas l'objet d'un examen. L'éducation physique et sportive
 ne peut faire l'objet d'une telle dispense.
+
 Mention
 
 Art. 39 La mention "très bien" est décernée aux candidat-e-s obtenant le
@@ -607,6 +637,8 @@ ceux-celles dont la moyenne générale est de 5 au moins mais inférieure à 5.5
 VIII. Passerelles et passages
 Première année
 
+8
+
 Art. 40 Des passerelles entre les filières de diplôme de commerce et de
 certificat de culture générale sont prévues en première année. Tout passage
 doit recevoir l'aval du Conseil de classe. La mise à niveau que ce transfert
@@ -614,6 +646,7 @@ implique est placée sous la responsabilité de l'élève. En outre, un examen d
 gestion et de communication sera exigé pour tout-e élève issu-e de l'option
 culture générale et s'orientant en diplôme de commerce.
 
+414.110.16
 Deuxième et
 troisième années
 
@@ -632,16 +665,13 @@ Cas particulier
 
 Art. 43 La direction examine chaque cas pour lui-même.
 
-8
-
-414.110.16
 IX. Dispositions finales
 Recours
 
 Art. 44 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du Département de l'éducation, de la culture et
 des sports (DECS) selon la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 19795).
+(LPJA), du 27 juin 19796).
 
 Entrée en vigueur
 
@@ -655,7 +685,7 @@ Recueil de la législation neuchâteloise.
 Les élèves de deuxième et de troisième années restent soumis-e-s à l'ancien
 règlement.
 
-5)
+6)
 
 RSN 152.130
 
