@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/873"
 title: "Ordinanza del DDPS del 6 dicembre 2007 sul materiale dell'esercito (Ordinanza sul materiale dell'esercito, OMATEs)"
 short: "OMATEs"
 lang: "it"
-version: "2007-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/873/20071215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-873-20071215-it-pdf-a.pdf"
+version: "2009-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/873/20090801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-873-20090801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul materiale dell’esercito
 514.20
 
 (Ordinanza sul materiale dell’esercito, OMATEs)
-del 6 dicembre 2007 (Stato 15 dicembre 2007)
+del 6 dicembre 2007 (Stato 1° agosto 2009)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e dello
 sport (DDPS),
@@ -102,9 +102,7 @@ servizio.
 e di comunicazione mobili e fissi, comprende le categorie seguenti:
 a.
 
-materiale d’impiego e d’istruzione: la totalità del materiale di una formazione o di una formazione d’addestramento destinato all’impiego o
-all’istruzione; si suddivide in equipaggiamento di base ed equipaggiamento
-specifico al compito;
+materiale d’impiego e d’istruzione: la totalità del materiale di una formazione o di una formazione d’addestramento destinato all’impiego o all’istruzione; si suddivide in equipaggiamento di base ed equipaggiamento specifico al compito;
 
 b.
 
@@ -221,7 +219,8 @@ di linea;
 
 b.
 
-progetti di media a elevata complessità; sono realizzati nel quadro di un’organizzazione di progetto;
+progetti di media a elevata complessità; sono realizzati nel quadro di
+un’organizzazione di progetto;
 
 c.
 
@@ -285,16 +284,25 @@ alla futura versione di serie. I collaudi tecnici sono eseguiti, per quanto poss
 opportuno, unitamente alle prove presso la truppa.
 5 Il capo dell’armamento, d’intesa con il capo dell’esercito (CEs), procede alla scelta
 
-del tipo. In caso di acquisti di grande importanza, la scelta del tipo avviene con
-l’accordo del capo del DDPS.
+del tipo.5
+
+5
 
 4
 
+Nuovo testo giusta il n. I dell'O del DDPS del 6 lug. 2009, in vigore dal 1° ago. 2009
+(RU 2009 3547).
+
 Ordinanza sul materiale dell’esercito
 
-Art. 9
-
 514.20
+
+6 In caso di acquisti di materiale nel quadro di un programma d’armamento, il capo
+
+dell’armamento, d’intesa con il CEs, presenta al capo del DDPS la proposta di scelta
+del tipo. Il capo dell’armamento esegue l’acquisto conformemente alla decisione
+adottata in merito al tipo.6
+Art. 9
 
 Maturità per l’acquisto
 
@@ -358,6 +366,18 @@ Introduzione
 
 piego e nell’istruzione.
 2 Armasuisse dirige l’introduzione del materiale dell’esercito nel quadro del GPI.
+
+6
+
+Introdotto dal n. I dell'O del DDPS del 6 lug. 2009, in vigore dal 1° ago. 2009
+(RU 2009 3547).
+
+5
+
+514.20
+
+Equipaggiamento
+
 3 Nel caso di progetti di scarsa complessità, dopo l’accettazione da parte di arma-
 
 suisse la responsabilità del sistema è trasferita dal SMPEs alla BLEs.
@@ -366,12 +386,6 @@ suisse la responsabilità del sistema è trasferita dal SMPEs alla BLEs.
 realizzati secondo criteri prestabiliti, dopo l’esecuzione del test d’impiego il SMPEs
 dichiara se i requisiti operativi sono soddisfatti. Se sono soddisfatti, la responsabilità
 del sistema è trasferita dal SMPEs alla BLEs.
-
-5
-
-514.20
-
-Equipaggiamento
 
 Sezione 4: Utilizzazione
 Art. 12
@@ -406,15 +420,22 @@ prestabiliti nonché le modifiche di importanza secondaria sono eseguiti dalla B
 
 Sezione 5: Messa fuori servizio
 Art. 15
+1 La
 
 Procedura
 
-1 La messa fuori servizio è il processo che consiste nel ritirare il materiale dell’eser-
-
-cito dall’utilizzazione in funzione delle necessità militari, delle basi legali, delle
-direttive politiche e delle condizioni quadro finanziarie. In caso di utilizzazione
+messa fuori servizio è il processo che consiste nel ritirare il materiale
+dell’esercito dall’utilizzazione in funzione delle necessità militari, delle basi legali,
+delle direttive politiche e delle condizioni quadro finanziarie. In caso di utilizzazione
 ulteriore da parte di terzi di materiale dell’esercito messo fuori servizio devono
 essere rispettati gli eventuali oneri del fabbricante.
+
+6
+
+Ordinanza sul materiale dell’esercito
+
+514.20
+
 2 Nel quadro della messa fuori servizio sono disciplinate:
 
 a.
@@ -429,20 +450,15 @@ c.
 
 l’eliminazione.
 
-3 In caso di messe fuori servizio di ampia portata con ripercussioni sull’organizza-
+3 In
 
-zione dell’esercito che non devono essere approvate dal Parlamento, decide di volta
-in volta il capo del DDPS.
+caso di messe fuori servizio di ampia portata con ripercussioni
+sull’organizzazione dell’esercito che non devono essere approvate dal Parlamento,
+decide di volta in volta il capo del DDPS.
+
 4 Il CEs decide negli altri casi. I subordinati diretti del CEs decidono in merito alla
 
 messa fuori servizio del materiale che hanno acquistato con i loro crediti d’esercizio.
-
-6
-
-Ordinanza sul materiale dell’esercito
-
-514.20
-
 5 Il capo dell’armamento, dopo aver consultato il SMPEs, decide in merito alla
 
 messa fuori servizio del materiale di collaudo.
@@ -479,10 +495,12 @@ Art. 17
 
 Collezione di materiale storico dell’esercito
 
-1 La collezione di materiale storico dell’esercito svizzero comprende oggetti e do-
+1 La
 
-cumenti che illustrano in maniera comprensibile l’evoluzione tecnica e storica
+collezione di materiale storico dell’esercito svizzero comprende oggetti e
+documenti che illustrano in maniera comprensibile l’evoluzione tecnica e storica
 dell’esercito e del suo materiale. Essa è accessibile alle persone interessate.
+
 2 Il CEs disciplina in istruzioni la scelta e la conservazione appropriate degli oggetti
 
 e dei documenti nonché la manutenzione appropriata e la gestione scientifica della
@@ -494,6 +512,13 @@ Vendita
 
 Il materiale dell’esercito scartato destinato alla vendita è venduto da armasuisse
 conformemente agli oneri legali e alle direttive politiche.
+
+7
+
+514.20
+
+Equipaggiamento
+
 Art. 19
 
 Eliminazione
@@ -520,12 +545,7 @@ d.
 
 uniformi attuali e parti d’uniforme prestabilite;
 
-7
-
-514.20
 e.
-
-Equipaggiamento
 
 altri mezzi impiegati soltanto per compiti sovrani dell’esercito o per i quali
 sussistono oneri in materia di sicurezza o di protezione delle informazioni.
@@ -549,7 +569,8 @@ avvia le misure necessarie;
 
 c.
 
-è l’organo collettore degli annunci di incidenti in materia di sicurezza in relazione con il materiale dell’esercito e appoggia gli organi interessati nella
+è l’organo collettore degli annunci di incidenti in materia di sicurezza in
+relazione con il materiale dell’esercito e appoggia gli organi interessati nella
 gestione della situazione;
 
 d.
@@ -565,12 +586,18 @@ Gradi di protezione
 zione seguenti:
 a.
 
+8
+
 materiale dell’esercito classificato: materiale dell’esercito classificato
 SEGRETO o CONFIDENZIALE qualora il fabbricante lo richieda oppure
 qualora lo smarrimento o l’accesso a tale materiale da parte di persone non
 autorizzate siano suscettibili di compromettere l’adempimento della missione di parti essenziali dell’esercito;
 
+Ordinanza sul materiale dell’esercito
+
 b.
+
+514.20
 
 materiale dell’esercito degno di protezione: materiale dell’esercito che non
 deve essere classificato SEGRETO oppure CONFIDENZIALE, ma che deve
@@ -581,20 +608,15 @@ funzionale o finanziaria.
 
 sariamente coincidere con la classificazione delle informazioni che lo riguardano.
 Art. 22
-1 Possono
 
 Principi per il trattamento
+
+1 Possono
 
 avere accesso al materiale dell’esercito classificato e al materiale
 dell’esercito degno di protezione soltanto le persone che necessitano assolutamente
 di detto materiale per l’adempimento della missione. Se il materiale dell’esercito è
 numerato, esso può essere consegnato, trasmesso o restituito soltanto dopo il controllo del numero e contro firma.
-
-8
-
-Ordinanza sul materiale dell’esercito
-
-514.20
 
 2 Il materiale dell’esercito classificato SEGRETO può inoltre essere reso accessibile
 
@@ -637,8 +659,8 @@ Art. 23
 
 Prescrizioni di trattamento
 
-Il SMPEs, in collaborazione con la PIO, le unità amministrative interessate dell’Aggruppamento D e armasuisse, emana prescrizioni di trattamento per il materiale
-dell’esercito classificato e il materiale dell’esercito degno di protezione tenendo
+Il SMPEs, in collaborazione con la PIO, le unità amministrative interessate
+dell’Aggruppamento D e armasuisse, emana prescrizioni di trattamento per il materiale dell’esercito classificato e il materiale dell’esercito degno di protezione tenendo
 conto degli oneri stabiliti dai fabbricanti, dal Paese d’origine e dal DDPS. Tali
 prescrizioni disciplinano:
 a.
@@ -649,6 +671,11 @@ b.
 
 il genere e la posizione del contrassegno di classificazione sul materiale
 classificato, nella misura in cui ciò è necessario;
+9
+
+514.20
+
+Equipaggiamento
 
 c.
 
@@ -681,12 +708,6 @@ l’autorizzazione di accesso;
 j.
 
 la messa fuori servizio;
-
-9
-
-514.20
-
-Equipaggiamento
 
 k.
 
@@ -747,6 +768,11 @@ Annuncio della perdita, di abuso o di rischio
 
 Chi constata o presume che materiale dell’esercito classificato o degno di protezione
 è in pericolo o è stato perduto, è impiegato abusivamente oppure è stato reso accessibile a persone non autorizzate, ne informa senza indugio il superiore.
+10
+
+Ordinanza sul materiale dell’esercito
+
+514.20
 
 Sezione 7: Preventivazione
 Art. 27
@@ -762,12 +788,6 @@ Progettazione, collaudo e preparazione dell’acquisto
 
 Il budget per la progettazione, il collaudo e la preparazione dell’acquisto (BPCPA)
 comprende:
-10
-
-Ordinanza sul materiale dell’esercito
-
-514.20
-
 a.
 
 il materiale dell’esercito che ha raggiunto la maturità per l’acquisto e che
@@ -775,8 +795,8 @@ sarà acquistato mediante i budget descritti negli articoli che seguono;
 
 b.
 
-le necessità di materiale fondate su una specifica concezione, per le quali sono definiti i requisiti militari e che sono iscritte nella pianificazione direttrice
-e nella pianificazione dell’armamento.
+le necessità di materiale fondate su una specifica concezione, per le quali
+sono definiti i requisiti militari e che sono iscritte nella pianificazione direttrice e nella pianificazione dell’armamento.
 
 Art. 29
 
@@ -790,8 +810,9 @@ del tipo ha conseguenze rilevanti per l’esercito o la Confederazione;
 
 b.
 
-i progetti che superano i limiti finanziari del budget annuale per l’equipaggiamento personale e il fabbisogno di rinnovamento nonché del budget per
-le munizioni d’istruzione e la gestione delle munizioni.
+i progetti che superano i limiti finanziari del budget annuale per
+l’equipaggiamento personale e il fabbisogno di rinnovamento nonché del
+budget per le munizioni d’istruzione e la gestione delle munizioni.
 
 Art. 30
 
@@ -808,7 +829,8 @@ gli acquisti sostitutivi e successivi di materiale dell’esercito nonché le re
 
 c.
 
-il materiale dell’esercito acquistato per la prima volta, ma di importanza finanziaria secondaria.
+il materiale dell’esercito acquistato per la prima volta, ma di importanza
+finanziaria secondaria.
 
 Art. 31
 
@@ -819,9 +841,15 @@ Munizioni d’istruzione e gestione delle munizioni
 comprende:
 a.
 
-le munizioni che devono essere acquistate o riacquistate per l’impiego e l’istruzione;
+le munizioni che devono essere acquistate o riacquistate per l’impiego e
+l’istruzione;
 
+11
+
+514.20
 b.
+
+Equipaggiamento
 
 le munizioni sorvegliate, revisionate o immagazzinate nel quadro dei concetti specifici alle armi;
 
@@ -832,22 +860,12 @@ il materiale dell’esercito messo fuori servizio;
 d.
 
 le munizioni per il tiro fuori del servizio che, quale eccezione al principio
-dell’espressione al lordo di cui all’articolo 31 della legge federale del 7 ottobre 20055 sulle finanze della Confederazione, sono messe a disposizione
+dell’espressione al lordo di cui all’articolo 31 della legge federale del 7 ottobre 20057 sulle finanze della Confederazione, sono messe a disposizione
 contro fattura e il cui ricavo è conteggiato nel BMIGM con effetto attenuativo delle spese.
 
 2 Le spese per l’eliminazione comprese nel BMIGM possono essere contabilizzate,
 
 quale eccezione al principio dell’espressione al lordo di cui all’articolo 31 della
-5
-
-RS 611.0
-
-11
-
-514.20
-
-Equipaggiamento
-
 legge federale del 7 ottobre 2005 sulle finanze delle Confederazione, con le entrate
 risultanti dalla vendita di materiale dell’esercito.
 Art. 32
@@ -894,6 +912,16 @@ sono connessi con costi supplementari considerevoli.
 adeguamenti. Se gli adeguamenti sono di importanza secondaria, il SMPEs decide in
 merito previa consultazione di armasuisse.
 
+7
+
+12
+
+RS 611.0
+
+Ordinanza sul materiale dell’esercito
+
+514.20
+
 Sezione 8: Disposizioni finali
 Art. 34
 
@@ -902,52 +930,44 @@ Esecuzione
 L’Aggruppamento D e armasuisse sono incaricati dell’esecuzione della presente
 ordinanza. Disciplinano la collaborazione e se necessario emanano disposizioni
 esecutive sotto forma di istruzioni.
-Art. 35
+Art. 358
 
 Diritto previgente: abrogazione
 
 Sono abrogate:
-
-6
-7
-
-12
-
 a.
 
-l’ordinanza del 1° maggio 19906 concernente la protezione di materiale
-dell’esercito;
+l’ordinanza del 25 aprile 19869 concernente l’acquisto di materiale dell’esercito;
 
 b.
 
-le prescrizioni del Comitato dell’armamento del 30 agosto 19887 sulla liquidazione del materiale dell’esercito;
-
-[RU 1990 893, 1996 395]
-Non pubblicate nella RU.
-
-Ordinanza sul materiale dell’esercito
-
-514.20
-
-l’ordinanza del Dipartimento militare federale del 30 settembre 19828 sulla
-pianificazione.
+l’ordinanza del 1° maggio 199010 concernente la protezione di materiale
+dell’esercito;
 
 c.
+
+le prescrizioni del Comitato dell’armamento del 30 agosto 198811 sulla liquidazione del materiale dell’esercito;
+
+d.
+
+l’ordinanza del Dipartimento militare federale del 30 settembre 198212 sulla
+pianificazione.
 
 Art. 36
 
 Modifica del diritto vigente
 
-L’ordinanza del DDPS del 9 dicembre 20039 sull’equipaggiamento personale dei
+L’ordinanza del DDPS del 9 dicembre 200313 sull’equipaggiamento personale dei
 militari è modificata come segue:
 Art. 1 cpv. 1 lett. c
-...
+…
 Art. 37
 
 Disposizione transitoria
 
 Il materiale dell’esercito la cui classificazione è anteriore all’entrata in vigore della
-presente ordinanza dev’essere attribuito a uno dei gradi di protezione giusta l’articolo 21 entro il 31 dicembre 2010.
+presente ordinanza dev’essere attribuito a uno dei gradi di protezione giusta
+l’articolo 21 entro il 31 dicembre 2010.
 Art. 38
 
 Entrata in vigore
@@ -956,7 +976,15 @@ La presente ordinanza entra in vigore il 15 dicembre 2007.
 
 8
 9
+10
+11
+12
+13
 
+RU 2008 547
+[RU 1986 910]
+[RU 1990 893, 1996 395]
+Non pubblicate nella RU.
 Non pubblicata nella RU.
 RS 514.101. La modifica qui appresso é inserita nell’O menzionata.
 
@@ -985,8 +1013,10 @@ correnti d’esercizio o di manutenzione,
 b.
 
 materiale dell’esercito per i posteri:
-di regola, materiale dell’esercito messo fuori servizio e qualificato come bene culturale degno di conservazione. La collezione di materiale storico
-dell’esercito comprende oggetti e documenti che illustrano in maniera comprensibile l’evoluzione tecnica e storica dell’esercito e del suo materiale. Essa è accessibile alle persone interessate, è oggetto di manutenzione professionale ed è curata scientificamente;
+di regola, materiale dell’esercito messo fuori servizio e qualificato come
+bene culturale degno di conservazione. La collezione di materiale storico
+dell’esercito comprende oggetti e documenti che illustrano in maniera comprensibile l’evoluzione tecnica e storica dell’esercito e del suo materiale.
+Essa è accessibile alle persone interessate, è oggetto di manutenzione professionale ed è curata scientificamente;
 
 c.
 
@@ -1004,14 +1034,13 @@ autorizzazioni speciali, quali ad esempio le materie prime e i prodotti farmaceu
 e.
 
 sistemi TIC:
-applicazioni, piattaforme o reti delle tecnologie dell’informazione e della
-comunicazione;
+applicazioni, piattaforme o reti delle TIC;
 
 f.
 
 HERMES:
 metodo generale applicato come standard vincolante in tutta l’Amministrazione federale per la direzione e la realizzazione di progetti in materia di
-tecnologie dell’informazione e della comunicazione;
+TIC;
 
 g.
 
@@ -1021,7 +1050,9 @@ installazioni fisse, connesse in permanenza a edifici e utilizzate per le necess
 h.
 
 manutenzione:
-totalità delle misure destinate al mantenimento o al ripristino dello stato regolamentare nonché a determinare e valutare lo stato reale del materiale dell’esercito. Si tratta segnatamente di: mantenimento dell’efficienza, ispezione, rimessa in efficienza e revisione, disattivazione e riattivazione;
+totalità delle misure destinate al mantenimento o al ripristino dello stato
+regolamentare nonché a determinare e valutare lo stato reale del materiale
+dell’esercito. Si tratta segnatamente di: mantenimento dell’efficienza, ispezione, rimessa in efficienza e revisione, disattivazione e riattivazione;
 
 Ordinanza sul materiale dell’esercito
 
@@ -1035,7 +1066,7 @@ dell’esercito;
 
 j.
 
-gruppo di progetto integrato (GPI):
+GPI:
 consta di rappresentanti del committente, del mandatario, degli utenti e dei
 fornitori di prestazioni, incaricati, durante le differenti fasi del progetto, di
 gestire un sistema per l’intero ciclo di vita;
@@ -1084,19 +1115,18 @@ utilizzazione:
 utilizzazione, esercizio, immagazzinamento e manutenzione di materiale
 dell’esercito;
 
-s.
-
-sistemi:
-elementi o componenti di differenti categorie di materiale dell’esercito, suddivisi secondo principi funzionali e in relazione tra loro. Un sistema si sud-
-
 15
 
 514.20
 
 Equipaggiamento
 
-divide in sistemi parziali, gruppi complessivi principali, gruppi complessivi,
+s.
+
+sistemi:
+elementi o componenti di differenti categorie di materiale dell’esercito, suddivisi secondo principi funzionali e in relazione tra loro. Un sistema si suddivide in sistemi parziali, gruppi complessivi principali, gruppi complessivi,
 sottogruppi complessivi e pezzi singoli;
+
 t.
 
 riserva di circolazione:
@@ -1128,8 +1158,11 @@ la documentazione priva di lacune di tutte le operazioni di consegna, trasmissio
 d.
 
 contenitore di sicurezza:
-contenitore con chiusura di sicurezza individuale la cui apertura illecita richiede molto tempo e lascia tracce. Nel caso di contenitori di sicurezza installati in maniera fissa (per es. in edifici, veicoli, container ecc.), per la protezione dal furto del contenitore dev’essere previsto un ancoraggio mediante
-viti interne;
+contenitore con chiusura di sicurezza individuale la cui apertura illecita
+richiede molto tempo e lascia tracce. Nel caso di contenitori di sicurezza
+installati in maniera fissa (per es. in edifici, veicoli, container ecc.), per la
+protezione dal furto del contenitore dev’essere previsto un ancoraggio
+mediante viti interne;
 
 e.
 
@@ -1179,23 +1212,25 @@ d.
 consta almeno di rappresentanti del committente, del mandatario, degli utenti e dei fornitori di prestazioni. Il CEs designa i rappresentanti e il presidente
 dopo aver consultato il capo dell’armamento.
 
-2. Lo Stato maggiore di pianificazione dell’esercito (SMPEs), in qualità
-di committente:
+2. Lo SMPEs, in qualità di committente:
 a.
 
-allestisce, nel quadro della pianificazione militare globale e in collaborazione con le unità amministrative dell’Aggruppamento D nonché d’intesa con
-armasuisse, procedure di pianificazione standardizzate per il processo di copertura del fabbisogno di materiale dell’esercito. Stabilisce segnatamente
+allestisce, nel quadro della pianificazione militare globale e in collaborazione con le unità amministrative dell’Aggruppamento D nonché d’intesa
+con armasuisse, procedure di pianificazione standardizzate per il processo di
+copertura del fabbisogno di materiale dell’esercito. Stabilisce segnatamente
 l’acquisto, l’utilizzazione e la messa fuori servizio definendoli in una forma
 appropriata. Al riguardo, si fonda su metodi e concetti da applicare in maniera uniforme;
 
 b.
 
-gestisce e guida, in qualità di autorità tecnica con facoltà di emanare direttive, l’insieme delle TIC dell’Aggruppamento D sulla base delle direttive della Confederazione e del DDPS in materia di TIC. Emana la strategia della
+gestisce e guida, in qualità di autorità tecnica con facoltà di emanare direttive, l’insieme delle TIC dell’Aggruppamento D sulla base delle direttive
+della Confederazione e del DDPS in materia di TIC. Emana la strategia della
 Difesa in materia di TIC nonché standard e dirige gli organi specialistici;
 
 c.
 
-determina, in collaborazione con le unità amministrative dell’Aggruppamento D e con armasuisse, il fabbisogno di materiale dell’esercito. Al riguardo, si fonda sulla pianificazione a lungo termine dello sviluppo delle
+determina, in collaborazione con le unità amministrative dell’Aggruppamento D e con armasuisse, il fabbisogno di materiale dell’esercito. Al
+riguardo, si fonda sulla pianificazione a lungo termine dello sviluppo delle
 forze armate e dello sviluppo aziendale nonché sulla concezione d’impiego e
 d’istruzione dell’esercito;
 
@@ -1216,7 +1251,9 @@ dell’esercito necessario, compresi i mezzi informatici, e dirige l’assegnazi
 
 f.
 
-dichiara l’idoneità per la truppa del materiale dell’esercito e approva l’accordo di base e l’accordo sui livelli di servizio agli utenti in materia di TIC convenuti tra la BLEs e la BAC;
+dichiara l’idoneità per la truppa del materiale dell’esercito e approva
+l’accordo di base e l’accordo sui livelli di servizio agli utenti in materia di
+TIC convenuti tra la BLEs e la BAC;
 
 g.
 
@@ -1231,16 +1268,17 @@ materiale dell’esercito nonché per la sua messa fuori servizio;
 
 i.
 
-propone al CEs, in collaborazione con le unità amministrative dell’Aggruppamento D, con armasuisse e con la PIO, l’attribuzione della designazione
-SEGRETO o CONFIDENZIALE al materiale dell’esercito classificato;
+propone al CEs, in collaborazione con le unità amministrative
+dell’Aggruppamento D, con armasuisse e con la PIO, l’attribuzione della
+designazione SEGRETO o CONFIDENZIALE al materiale dell’esercito
+classificato;
 
 j.
 
 stabilisce, in collaborazione con le unità amministrative dell’Aggruppamento D, con armasuisse e con la PIO, il materiale dell’esercito da designare
 come degno di protezione.
 
-3. La Base logistica dell’esercito (BLEs), in qualità di committente e
-fornitore di prestazioni:
+3. La BLEs, in qualità di committente e fornitore di prestazioni:
 
 18
 
@@ -1261,7 +1299,8 @@ GPI, i concetti di gestione dei sistemi;
 d.
 
 incarica di regola armasuisse dell’esecuzione del servizio delle modifiche
-oppure, per sistemi e piattaforme TIC prestabiliti e per le modifiche di importanza secondaria, attribuisce detto incarico alla BAC;
+oppure, per sistemi e piattaforme TIC prestabiliti e per le modifiche di
+importanza secondaria, attribuisce detto incarico alla BAC;
 
 e.
 
@@ -1291,8 +1330,8 @@ Ordinanza sul materiale dell’esercito
 
 514.20
 
-4. La Base d’aiuto alla condotta (BAC), in quanto fornitore centrale di
-prestazioni informatiche del DDPS:
+4. La BAC, in quanto fornitore centrale di prestazioni informatiche
+del DDPS:
 a.
 
 assicura l’esercizio dei sistemi TIC prestabiliti, l’assistenza tecnica ai sistemi
@@ -1318,11 +1357,13 @@ necessario;
 b.
 
 analizza il mercato, valuta, collauda e acquista materiale dell’esercito e ne
-dirige l’introduzione nel quadro dei GPI. Assicura le competenze commerciali e tecniche necessarie per il processo di copertura del fabbisogno di materiale dell’esercito;
+dirige l’introduzione nel quadro dei GPI. Assicura le competenze commerciali e tecniche necessarie per il processo di copertura del fabbisogno di
+materiale dell’esercito;
 
 c.
 
-cura, in rappresentanza della Confederazione Svizzera, i contatti con l’industria e con terzi e si presenta nei loro confronti in veste di committente;
+cura, in rappresentanza della Confederazione Svizzera, i contatti con
+l’industria e con terzi e si presenta nei loro confronti in veste di committente;
 
 d.
 
@@ -1332,7 +1373,8 @@ alla BLEs, incaricata della gestione;
 
 e.
 
-assicura, di regola per incarico della BLEs, il servizio delle modifiche e garantisce le conoscenze tecniche necessarie durante l’intero ciclo di vita del
+assicura, di regola per incarico della BLEs, il servizio delle modifiche e
+garantisce le conoscenze tecniche necessarie durante l’intero ciclo di vita del
 materiale dell’esercito;
 
 f.
