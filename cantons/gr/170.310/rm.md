@@ -3,251 +3,230 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "rm"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/50826/rm"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/50831/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
 
-170.310 Ordinaziun davart l'organisaziun da la regenza e da l'administraziun (OORA)
-sa basond sin l'art. 49 da la constituziun chantunala 1 e sin l'art. 24 da la lescha davart l'organisaziun da la regenza e da
-l'administraziun 2
+170.310
+
+Ordinaziun davart l'organisaziun da la regenza e da
+l'administraziun (OORA)
+sa basond sin l'art. 49 da la constituziun chantunala 1) e sin l'art. 24 da la
+lescha davart l'organisaziun da la regenza e da l'administraziun 2)
 relaschada da la regenza ils 24 d'october 2006
+
 I.
 
 Regenza
 
-Art.
+Art. 1
+Las sesidas han lieu per regla il mardi en la chasa grischa a Cuira.
+
+Lieu e di
+da las sesidas
+
+Art. 2
+La regenza fixescha l'entrada en uffizi per ina commembra u per in com- Entrada durant la
+member ch'è vegnida elegida u ch'è vegnì elegì da nov tras in'elecziun perioda d'uffizi
+cumplementara.
+Art. 3
+1
+Las propostas da prender in conclus ston vegnir inoltradas en scrit dals Consegna dals
+departaments a la chanzlia chantunala fin il pli tard dus lavurdis avant la documents
+sesida. Ellas ston vegnir redigidas en quella furma, en la quala ellas vegnan emessas da la regenza suenter avair prendì il conclus.
+2
+Propostas e rapports d'ina dimensiun u d'ina impurtanza pli gronda, en
+spezial sbozs da missivas al cussegl grond e sbozs d'ordinaziuns da la regenza, ston vegnir tramess il pli tard in'emna avant il di da la sesida en
+mintgamai in exemplar a las commembras ed als commembers da la regenza sco er a la chanceliera u al chancelier.
+Art. 4
+Sin basa da las annunzias dals departaments fa la chanzlia chantunala la Glista da
+glista da tractandas per la sesida da la regenza. Ella metta immediatamain tractandas
+a disposiziun la glista a las commembras ed als commembers da la regenza sco er a la chanceliera u al chancelier.
+
+1) DG 110.100
+2) DG 170.300
+
+1-1-2010
 
 1
 
-Lieu e di da las sesidas
+170.310
 
-Las sesidas han lieu per regla il mardi en la chasa grischa a Cuira.
-Art.
+Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
 
-2
+Exposiziun
+da las actas
 
-Entrada durant la perioda d'uffizi
-
-La regenza fixescha l'entrada en uffizi per ina commembra u per in commember ch'è vegnida elegida u ch'è vegnì elegì
-da nov tras in'elecziun cumplementara.
-Art.
-
-3
-
-Consegna dals documents
-
-1 Las propostas da prender in conclus ston vegnir inoltradas en scrit dals departaments a la chanzlia chantunala fin il pli
-
-tard dus lavurdis avant la sesida. Ellas ston vegnir redigidas en quella furma, en la quala ellas vegnan emessas da la
-regenza suenter avair prendì il conclus.
-2 Propostas e rapports d'ina dimensiun u d'ina impurtanza pli gronda, en spezial sbozs da missivas al cussegl grond e
-
-sbozs d'ordinaziuns da la regenza, ston vegnir tramess il pli tard in'emna avant il di da la sesida en mintgamai in
-exemplar a las commembras ed als commembers da la regenza sco er a la chanceliera u al chancelier.
-Art.
-
-4
-
-Glista da tractandas
-
-Sin basa da las annunzias dals departaments fa la chanzlia chantunala la glista da tractandas per la sesida da la
-regenza. Ella metta immediatamain a disposiziun la glista a las commembras ed als commembers da la regenza sco er
-a la chanceliera u al chancelier.
-Art.
-
-5
-
-Exposiziun da las actas
-
-Las actas da sesida vegnan exponidas en la chasa grischa per prender invista. Propostas e documents centrals ston
-ultra da quai star a disposiziun en furma electronica.
-Art.
-
-6
+Art. 5
+Las actas da sesida vegnan exponidas en la chasa grischa per prender invista. Propostas e documents centrals ston ultra da quai star a disposiziun en
+furma electronica.
 
 Suspender ina fatschenta, revegnir
 
-1 La tractativa d'ina fatschenta vegn suspendida, sche:
-
-a)
-
-la commembra u il commember da la regenza ch'è cumpetenta respectivamain cumpetent per la fatschenta
-pretenda quai;
-
-b)
-
-la maioritad da las commembras u dals commembers da la regenza concluda quai en cas d'in ulteriur basegn da
-scleriment u per auters motivs impurtants.
-
-2 La regenza po revegnir ad in conclus, sche quel n'è anc betg vegnì consegnà e sche la maioritad da las commembras
-
-e dals commembers da la regenza approvescha la proposta da revegnir.
-Art.
-
-7
-
 Protocol
 
-1 Il protocol cuntegna la reproducziun dals conclus da la regenza.
-2 En il protocol na dastgan vegnir fatgs nagins renviaments a la relaziun da las vuschs.
-3 Mintga commembra u commember da la regenza ha il dretg da laschar protocollar ses puntg da vista che divergescha
+Emissiun e
+suttascripziun
 
-da la maioritad.
-Art.
+Art. 6
+1
+La tractativa d'ina fatschenta vegn suspendida, sche:
+a) la commembra u il commember da la regenza ch'è cumpetenta respectivamain cumpetent per la fatschenta pretenda quai;
+b) la maioritad da las commembras u dals commembers da la regenza
+concluda quai en cas d'in ulteriur basegn da scleriment u per auters
+motivs impurtants.
+2
+La regenza po revegnir ad in conclus, sche quel n'è anc betg vegnì
+consegnà e sche la maioritad da las commembras e dals commembers da
+la regenza approvescha la proposta da revegnir.
+Art. 7
+Il protocol cuntegna la reproducziun dals conclus da la regenza.
+2
+En il protocol na dastgan vegnir fatgs nagins renviaments a la relaziun da
+las vuschs.
+3
+Mintga commembra u commember da la regenza ha il dretg da laschar
+protocollar ses puntg da vista che divergescha da la maioritad.
+1
 
-8
-
-Emissiun e suttascripziun
-
-1 Ils conclus vegnan redigids da la chanzlia chantunala.
-2 L'exemplar dal conclus ch'è destinà per il protocol vegn bullà e suttascrit a maun da la presidenta u dal president da la
-
-regenza e da la chanceliera u dal chancelier.
-3 Per la reproducziun electronica u mecanica dal conclus po la suttascripziun succeder cun in model electronic u cun in
-
-bul da facsimile, sche la suttascripziun a maun n'è betg prescritta stringentamain.
+Art. 8
+1
+Ils conclus vegnan redigids da la chanzlia chantunala.
+2
+L'exemplar dal conclus ch'è destinà per il protocol vegn bullà e suttascrit
+a maun da la presidenta u dal president da la regenza e da la chanceliera u
+dal chancelier.
+3
+Per la reproducziun electronica u mecanica dal conclus po la suttascripziun succeder cun in model electronic u cun in bul da facsimile, sche la
+suttascripziun a maun n'è betg prescritta stringentamain.
 
 II.
-Art.
+Structuraziun e
+denominaziun
+
+2
 
 Administraziun chantunala
-9
 
-Structuraziun e denominaziun
-
+Art. 9
 L'administraziun chantunala è structurada sco suonda:
-a)
+a) departament d'economia publica e fatgs socials;
+b) departament da giustia, segirezza e sanadad;
+c) departament d'educaziun, cultura e protecziun da l'ambient;
+d) departament da finanzas e vischnancas;
+e) departament da construcziun, traffic e selvicultura;
+f) chanzlia chantunala sco post da stab.
 
-departament d'economia publica e fatgs socials;
+1-1-2010
 
-b)
+Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
 
-departament da giustia, segirezza e sanadad;
+170.310
 
-c)
+Art. 10
+Ils champs d'incumbensa dals singuls departaments e da la chanzlia chan- Champs d'incumbensa dals departunala vegnan fixads da la regenza en l'agiunta 1 tar questa ordinaziun.
+taments e da la
+chanzlia chantu-
 
-departament d'educaziun, cultura e protecziun da l'ambient;
+nala
+Art. 11
+La structuraziun organisatorica dals departaments en uffizis ed en unitads Structuraziun
+d'organisaziun equivalentas sco er da la chanzlia chantunala vegn fixada organisatorica
+dals departaments
+da la regenza en l'agiunta 1 tar questa ordinaziun. L'ulteriura organisaziun e da la chanzlia
+vegn fixada da la scheffa u dal schef dal departament respectivamain da la chantunala
+chanceliera u dal chancelier.
 
-d)
+Art. 12
+1
+Las scheffas ed ils schefs dals departaments èn autorisadas ed autorisads Autorisaziun da
+suttascriver
+da suttascriver per il champ d'incumbensa d'in departament.
+1. en ils departa2
+Per tscherts secturs specifics pon ellas ed els fixar ulteriuras autorisa- ments
+ziuns da suttascriver.
+3
+Disposiziuns e decisiuns da recurs dal departament suttascriva – en cas
+d'impediment da la scheffa u dal schef – la commembra da la regenza substituta u il commember da la regenza substitut ubain, sche quella u quel è
+medemamain impedida u impedì, in'autra commembra u in auter commember da la regenza.
+Art. 13
+1
+Las manadras ed ils manaders èn autorisadas ed autorisads da suttascri- 2. en ils uffizis
+ver per il champ d'incumbensa d'in uffizi u d'ina unitad d'organisaziun
+equivalenta.
+2
+Per tscherts secturs specifics pon ellas ed els fixar ulteriuras autorisaziuns da suttascriver.
+Art. 14
+1
+La delegaziun da l'autorisaziun da suttascriver sto succeder en furma 3. furma da la
+delegaziun da la
+d'ina circumscripziun generala.
+suttascripziun,
+2
+Sin dumonda sto vegnir dà invista a persunas externas dals princips da la publicitad
+delegaziun da la suttascripziun.
+Art. 15
+Disposiziuns singulas e decisiuns da recurs ston per regla vegnir sutta- Furmas da suttascripziun
+scrittas a maun.
+1. disposiziuns
+2
+En cas spezials, cunzunt sch'igl è urgent areguard il temp u sch'i vegnan singulas e decisiuns da recurs
+relaschadas disposiziuns singulas en in dumber pli grond, po la suttascripziun succeder cun in bul da facsimile u cun in model electronic.
+1
 
-departament da finanzas e vischnancas;
+1-1-2010
 
-e)
+3
 
-departament da construcziun, traffic e selvicultura;
+170.310
 
-f)
+Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
 
-chanzlia chantunala sco post da stab.
+2. disposiziuns
+en massa
 
-Art.
+Art. 16
+Disposiziuns che vegnan relaschadas en in grond dumber sin via
+electronica u mecanica pon vegnir suttascrittas cun in bul da facsimile u
+cun in model electronic ubain na ston avair nagina suttascripziun.
 
-10
-
-Champs d'incumbensa dals departaments e da la chanzlia chantunala
-
-Ils champs d'incumbensa dals singuls departaments e da la chanzlia chantunala vegnan fixads da la regenza en
-l'agiunta 1 tar questa ordinaziun.
-Art.
-
-11
-
-Structuraziun organisatorica dals departaments e da la chanzlia chantunala
-
-La structuraziun organisatorica dals departaments en uffizis ed en unitads d'organisaziun equivalentas sco er da la
-chanzlia chantunala vegn fixada da la regenza en l'agiunta 1 tar questa ordinaziun. L'ulteriura organisaziun vegn fixada
-da la scheffa u dal schef dal departament respectivamain da la chanceliera u dal chancelier.
-Art.
-
-12
-
-Autorisaziun da suttascriver
-1. en ils departaments
-
-1 Las scheffas ed ils schefs dals departaments èn autorisadas ed autorisads da suttascriver per il champ d'incumbensa
-
-d'in departament.
-2 Per tscherts secturs specifics pon ellas ed els fixar ulteriuras autorisaziuns da suttascriver.
-3 Disposiziuns e decisiuns da recurs dal departament suttascriva – en cas d'impediment da la scheffa u dal schef – la
-
-commembra da la regenza substituta u il commember da la regenza substitut ubain, sche quella u quel è medemamain
-impedida u impedì, in'autra commembra u in auter commember da la regenza.
-Art.
-
-13
-
-2. en ils uffizis
-
-1 Las manadras ed ils manaders èn autorisadas ed autorisads da suttascriver per il champ d'incumbensa d'in uffizi u
-
-d'ina unitad d'organisaziun equivalenta.
-2 Per tscherts secturs specifics pon ellas ed els fixar ulteriuras autorisaziuns da suttascriver.
-
-Art.
-
-14
-
-3. furma da la delegaziun da la suttascripziun, publicitad
-
-1 La delegaziun da l'autorisaziun da suttascriver sto succeder en furma d'ina circumscripziun generala.
-2 Sin dumonda sto vegnir dà invista a persunas externas dals princips da la delegaziun da la suttascripziun.
-
-Art.
-
-15
-
-Furmas da suttascripziun
-1. disposiziuns singulas e decisiuns da recurs
-
-1 Disposiziuns singulas e decisiuns da recurs ston per regla vegnir suttascrittas a maun.
-2 En cas spezials, cunzunt sch'igl è urgent areguard il temp u sch'i vegnan relaschadas disposiziuns singulas en in
-
-dumber pli grond, po la suttascripziun succeder cun in bul da facsimile u cun in model electronic.
-Art.
-
-16
-
-2. disposiziuns en massa
-
-Disposiziuns che vegnan relaschadas en in grond dumber sin via electronica u mecanica pon vegnir suttascrittas cun in
-bul da facsimile u cun in model electronic ubain na ston avair nagina suttascripziun.
 III.
-Art.
+Aboliziun dal
+dretg vertent
 
-Disposiziuns finalas
-17
-
-Aboliziun dal dretg vertent
-
-Ils suandants relaschs vegnan abolids:
-
-a)
-
-conclus davart l'assegnaziun da secturs specifics als departaments dals 15 da december 1986 3 ;
-
-b)
-
-ordinaziun davart l'autorisaziun da suttascriver disposiziuns e decisiuns da recurs en ils departaments ed uffizis
-dals 31 da schaner 1995 4 .
-
-Art.
-
-18
-
-Midada dal dretg vertent
-
-Las midadas d'ordinaziuns vegnan regladas en l'agiunta 2 5 .
-Art.
-
-19
-
+Midada dal dretg
+vertent
 Entrada en vigur
 
-Questa ordinaziun entra en vigur 6 ensemen cun lescha davart l'organisaziun da la regenza e da l'administraziun 7 .
+Disposiziuns finalas
+
+Art. 17
+Ils suandants relaschs vegnan abolids:
+a) conclus davart l'assegnaziun da secturs specifics als departaments
+dals 15 da december 1986 1);
+b) ordinaziun davart l'autorisaziun da suttascriver disposiziuns e decisiuns da recurs en ils departaments ed uffizis dals 31 da schaner
+1995 2).
+Art. 18
+Las midadas d'ordinaziuns vegnan regladas en l'agiunta 2 3).
+Art. 19
+Questa ordinaziun entra en vigur 4) ensemen cun lescha davart l'organisaziun da la regenza e da l'administraziun 5).
+
+1) CUL 1986, 1740 e midadas tenor il register da la CUL; DG 170.325
+2) CUL 1995, 3274; DG 170.600
+3) betg publitgada en il DG; CUL 2006, FUC 4280
+4) 1. da schaner 2007
+5) DG 170.300
+
+4
+
+1-1-2010
+
+170.310
 Agiunta 1
 (art.10 ed 11)
+
 Champs d'incumbensa e structuraziun dals departaments
 I.
 
@@ -255,795 +234,370 @@ Champs d'incumbensa dals departaments e da la chanzlia chantunala
 
 1.
 
-DEPARTAMENT D'ECONOMIA PUBLICA E FATGS SOCIALS
+DEPARTAMENT D'ECONOMIA PUBLICA E FATGS
+SOCIALS
 
 A.
 
 Economia publica
-a)
+a) register da commerzi e register funsil
+b) agricultura
+– cussegliaziun da manaschis
+– meglieraziuns da structura e mesiraziuns
+– segirezza da victualias e sanadad d'animals
+– Plantahof (center da furmaziun e cussegliaziun agricula)
+c) industria, mastergn e lavur
+– surveglianza da l'industria, dal mastergn e da la lavur
+– provediment economic dal pajais
+– procuraziun da lavur
+– assicuranza cunter la dischoccupaziun
+– controlla dals pretschs e protecziun da las consumentas e
+dals consuments
+d) turissem
+– mesiras da promoziun
+– hotellaria e restauraziun
+– fatgs da sport da naiv sco er da guidas e da guids da muntogna
+– pendicularas e runals
+e) promoziun da l'economia
+– mesiras da promoziun
+– concepts da svilup
+– marketing dal lieu
+f) politica regiunala
+– mesiras da promoziun
+– statistica
+g) svilup dal territori
+– politica chantunala da la planificaziun dal territori
+– planisaziuns directivas e planisaziuns d'utilisaziun
 
-register da commerzi e register funsil
+1-1-2010
 
-b)
+5
 
-agricultura
+170.310
 
-c)
-
-d)
-
-e)
-
-f)
-
+Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
 –
 
-cussegliaziun da manaschis
-
-–
-
-meglieraziuns da structura e mesiraziuns
-
-–
-
-segirezza da victualias e sanadad d'animals
-
-–
-
-Plantahof (center da furmaziun e cussegliaziun agricula)
-
-industria, mastergn e lavur
-–
-
-surveglianza da l'industria, dal mastergn e da la lavur
-
-–
-
-provediment economic dal pajais
-
-–
-
-procuraziun da lavur
-
-–
-
-assicuranza cunter la dischoccupaziun
-
-–
-
-controlla dals pretschs e protecziun da las consumentas e dals consuments
-
-turissem
-–
-
-mesiras da promoziun
-
-–
-
-hotellaria e restauraziun
-
-–
-
-fatgs da sport da naiv sco er da guidas e da guids da muntogna
-
-–
-
-pendicularas e runals
-
-promoziun da l'economia
-–
-
-mesiras da promoziun
-
-–
-
-concepts da svilup
-
-–
-
-marketing dal lieu
-
-politica regiunala
-
-g)
+surveglianza dals fatgs communals da construcziun e da
+planisaziun
+– construir ordaifer las zonas da construcziun
+h) construcziun d'abitaziuns e fatgs da locaziun
+i) dumondas da l'Europa
+j) commerzi mundial
 
 B.
 
-–
-
-mesiras da promoziun
-
-–
-
-statistica
-
-svilup dal territori
-–
-
-politica chantunala da la planificaziun dal territori
-
-–
-
-planisaziuns directivas e planisaziuns d'utilisaziun
-
-–
-
-surveglianza dals fatgs communals da construcziun e da planisaziun
-
-–
-
-construir ordaifer las zonas da construcziun
-
-h)
-
-construcziun d'abitaziuns e fatgs da locaziun
-
-i)
-
-dumondas da l'Europa
-
-j)
-
-commerzi mundial
-
 Fatgs socials
-a)
-
-b)
-
-agid social
-–
-
-agid persunal
-
-–
-
-agid material
-
-–
-
-uffants da tgira
-
-–
-
-surveglianza da las chasas d'uffants
-
-–
-
-integraziun da persunas creschidas cun impediments
-
-–
-
-dumondas da famiglia
-
-–
-
-agid a victimas e protecziun da l'uffant
-
-assicuranzas socialas
-–
-
-cassa da cumpensaziun da la AVS
-
-–
-
-uffizi da la AI
-
-–
-
-cassa da cumpensaziun per famiglias
+a) agid social
+– agid persunal
+– agid material
+– uffants da tgira
+– surveglianza da las chasas d'uffants
+– integraziun da persunas creschidas cun impediments
+– dumondas da famiglia
+– agid a victimas e protecziun da l'uffant
+b) assicuranzas socialas
+– cassa da cumpensaziun da la AVS
+– uffizi da la AI
+– cassa da cumpensaziun per famiglias
 
 2.
 
-DEPARTAMENT DA GIUSTIA, SEGIREZZA E SANADAD
-
 A.
 
+DEPARTAMENT DA GIUSTIA, SEGIREZZA E SANADAD
 Giustia
-a)
+a) giustia
+– fatgs giudizials
+– inquisiziun e persecuziun penala
+– dumondas generalas da la constituziun
+b) dretg penal ed execuziun da chastis
+– dretg penal general
+– execuziun da chastis e da mesiras
+c) dretg da burgais e dretg civil
+– natiralisaziuns
+– stadi civil
+– 1)giurisdicziun gratuita (posiziun en proceduras da dretg
+civil)
+d) fatgs d'advocatas e d'advocats e fatgs da notariat
 
-b)
+1) integraziun tenor l'art. 8 cifra 1 da l'ordinaziun d'onurari, DG 310.250; entrà en
 
-c)
+vigur il 1. d'avrigl 2009
 
-giustia
-–
+6
 
-fatgs giudizials
+1-1-2010
 
-–
+Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
 
-inquisiziun e persecuziun penala
-
-–
-
-dumondas generalas da la constituziun
-
-dretg penal ed execuziun da chastis
-–
-
-dretg penal general
-
-–
-
-execuziun da chastis e da mesiras
-
-dretg da burgais e dretg civil
-–
-
-natiralisaziuns
-
-–
-
-stadi civil
-
-–
-d)
 B.
 
-fatgs d'advocatas e d'advocats e fatgs da notariat
+170.310
 
 Segirezza
-a)
-
-b)
-
-polizia chantunala
-–
-
-incumbensas generalas da la polizia
-
-–
-
-polizia da traffic
-
-–
-
-polizia criminala
-
-–
-
-polizia da segirezza
-
-dretg da persunas estras
-–
-
-polizia da persunas estras
-
-–
-
-fatgs d'asil
-
-c)
-
-passaports e patentas
-
-d)
-
-polizia da gieus e lottarias
-
-e)
-
-bullaziun e metrologia
-
-f)
-
-traffic sin via
-–
-
-taglias per vehichels
-
-–
-
-examinaziuns da manischunzas e da manischunzs ed acceptaziun da vehichels
-
-–
-
-permissiuns spezialas
-
-–
-
-chastis e mesiras
-
-g)
-
-navigaziun
-
-h)
-
-assicuranza d'edifizis
-
-i)
-
-j)
-
-–
-
-assicuranza d'edifizis
-
-–
-
-donns elementars
-
-polizia da fieu
-–
-
-prevenziun d'incendis
-
-–
-
-cumbat cunter il fieu
-
-militar
-–
-
-k)
-
-l)
+a) polizia chantunala
+– incumbensas generalas da la polizia
+– polizia da traffic
+– polizia criminala
+– polizia da segirezza
+b) 1)dretg da persunas estras
+– polizia da persunas estras
+– integraziun
+– fatgs d'asil
+c) passaports e patentas
+d) polizia da gieus e lottarias
+e) bullaziun e metrologia
+f) traffic sin via
+– taglias per vehichels
+– examinaziuns da manischunzas e da manischunzs ed acceptaziun da vehichels
+– permissiuns spezialas
+– chastis e mesiras
+g) navigaziun
+h) assicuranza d'edifizis
+– assicuranza d'edifizis
+– donns elementars
+i) polizia da fieu
+– prevenziun d'incendis
+– cumbat cunter il fieu
+j) militar
+– commando cirquital
+k) protecziun civila
+– edifizis
+– scolaziun
+l) cooperaziun chantunala da segirezza
+– organisaziun directiva chantunala per cas da catastrofa
+– stab directiv chantunal
+– stabs directivs communals
 
 C.
 
-8 giurisdicziun gratuita (posiziun en proceduras da dretg civil)
-
-commando cirquital
-
-protecziun civila
-–
-
-edifizis
-
-–
-
-scolaziun
-
-cooperaziun chantunala da segirezza
-–
-
-organisaziun directiva chantunala per cas da catastrofa
-
-–
-
-stab directiv chantunal
-
-–
-
-stabs directivs communals
-
 Sanadad
+a) chasas da persunas attempadas e da tgira
+– contribuziuns
+– planisaziun
+b) fatgs da sepultura
 
-a)
+1) versiun tenor l'art. 49 cifra 1 da l'ordinaziun tar la lescha introductiva tar la
 
-chasas da persunas attempadas e da tgira
-–
+legislaziun davart las persunas estras e davart ils fatgs d'asil, DG 618.110; entrà
+en vigur il 1. d'avust 2009
+1-1-2010
 
-contribuziuns
+7
 
-–
+170.310
 
-planisaziun
-
-b)
-
-fatgs da sepultura
-
-c)
-
-narcotics
-
-d)
-
-promoziun da la sanadad e prevenziun
-
-e)
-
-polizia da sanadad
-–
-
-surveglianza
-
-–
-
-permissiuns
-
-f)
-
-protecziun da la sanadad
-
-g)
-
-medicaments
-
-h)
-
-assicuranza da persunas malsaunas
-
-i)
-
-j)
-
-–
-
-reducziun da las premias
-
-–
-
-obligatori d'assicuranza
-
-–
-
-tariffas
-
-clinicas psichiatricas
-–
-
-contribuziuns
-
-–
-
-planisaziun
-
-clinicas da reabilitaziun
-–
-
-contribuziuns
-
-–
-
-planisaziun
-
-k)
-
-servetsch da salvament
-
-l)
-
-servetsch medicinal da scola
-
-m)
-
-tgira da dents per scolaras e per scolars
-
-n)
-
-ospitals
-
-o)
-
-–
-
-contribuziuns
-
-–
-
-planisaziun
-
-spitex
+Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
+c) narcotics
+d) promoziun da la sanadad e prevenziun
+e) polizia da sanadad
+– surveglianza
+– permissiuns
+f) protecziun da la sanadad
+g) medicaments
+h) assicuranza da persunas malsaunas
+– reducziun da las premias
+– obligatori d'assicuranza
+– tariffas
+i) clinicas psichiatricas
+– contribuziuns
+– planisaziun
+j) clinicas da reabilitaziun
+– contribuziuns
+– planisaziun
+k) servetsch da salvament
+l) servetsch medicinal da scola
+m) tgira da dents per scolaras e per scolars
+n) ospitals
+– contribuziuns
+– planisaziun
+o) spitex
 
 3.
 
-DEPARTAMENT D'EDUCAZIUN, CULTURA E PROTECZIUN DA L'AMBIENT
-
 A.
 
+DEPARTAMENT D'EDUCAZIUN, CULTURA E PROTECZIUN DA L'AMBIENT
 Educaziun
+a)
+b)
+c)
+d)
 
 B.
 
-a)
-
-scola populara, scolina e scolaziun speziala
-
-b)
-
-scolas medias e furmaziun terziara
-
-c)
-
-furmaziun professiunala e cussegliaziun professiunala
-
-d)
-
-sport e promoziun dal sport
-
 Cultura
+a)
+b)
+c)
+d)
 
 C.
 
-a)
+scola populara, scolina e scolaziun speziala
+scolas medias e furmaziun terziara
+furmaziun professiunala e cussegliaziun professiunala
+sport e promoziun dal sport
 
 cultura e promoziun da la lingua
-
-b)
-
 archeologia e tgira da monuments
-
-c)
-
 archiv dal stadi e biblioteca chantunala
-
-d)
-
 museums chantunals
 
 Protecziun da l'ambient
-a)
+a) natira e cuntrada
+b) ecologia
 
-natira e cuntrada
+8
 
-b)
+1-1-2010
 
-ecologia
+Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
 
-c)
+170.310
 
-aua ed aua persa
-
-d)
-
-rument e gera
-
-e)
-
-aria, canera e radiaziun
+c) aua ed aua persa
+d) rument e gera
+e) aria, canera e radiaziun
 
 4.
-
-DEPARTAMENT DA FINANZAS E VISCHNANCAS
-
 A.
 
+DEPARTAMENT DA FINANZAS E VISCHNANCAS
 Finanzas
-a)
-
-politica da finanzas
-
-b)
-
-controlla da finanzas
-
-c)
-
-administraziun da finanzas
-
-d)
+a) politica da finanzas
+b) controlla da finanzas
+c) administraziun da finanzas
+– finanzas e contabilitad
+– tresoraria
+– surveglianza da fundaziuns
+d) persunal ed organisaziun
+– manaschament dal persunal
+– dumondas d'organisaziun
+e) cassa da pensiun
+f) taglias
+– execuziun da la lescha chantunala da taglia
+– execuziun da la taglia federala directa
+– legislaziun (taglias generalas)
+– taglias communalas
+– 1)giurisdicziun gratuita (obligaziun da restituziun en proceduras da dretg administrativ, civil e penal)
+g) informatica
+h) stimaziuns
 
 B.
+
+Vischnancas
+a) surveglianza da las vischnancas
+b) gulivaziun da finanzas intercommunala
 
 5.
 
-–
-
-finanzas e contabilitad
-
-–
-
-tresoraria
-
-–
-
-surveglianza da fundaziuns
-
-persunal ed organisaziun
-–
-
-manaschament dal persunal
-
-–
-
-dumondas d'organisaziun
-
-e)
-
-cassa da pensiun
-
-f)
-
-taglias
-–
-
-execuziun da la lescha chantunala da taglia
-
-–
-
-execuziun da la taglia federala directa
-
-–
-
-legislaziun (taglias generalas)
-
-–
-
-taglias communalas
-
-–
-
-9 giurisdicziun gratuita (obligaziun da restituziun en proceduras da dretg administrativ, civil e penal)
-
-g)
-
-informatica
-
-h)
-
-stimaziuns
-
-Vischnancas
-a)
-
-surveglianza da las vischnancas
-
-b)
-
-gulivaziun da finanzas intercommunala
-
-DEPARTAMENT DA CONSTRUCZIUN, TRAFFIC E SELVICULTURA
-
 A.
 
+DEPARTAMENT DA CONSTRUCZIUN, TRAFFIC
+E SELVICULTURA
 Construcziun
-a)
+a) construcziun e mantegniment da las vias
+– projectaziun
+– mantegniment da las vias
+– direcziun superiura da construcziun
+
+1) integraziun tenor l'art. 8 cifra 1 da l'ordinaziun d'onurari, DG 310.250; entrà en
+
+vigur il 1. d'avrigl 2009
+1-1-2010
+
+9
+
+170.310
+
+Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
+– acquist da terren ed administraziun
+b) dustanzas da flums e d'auals
+c) construcziun auta
+– projects da construcziun
+– administraziun d'immobiglias
 
 B.
 
+Aua ed energia
+a) utilisaziun da la forza idraulica
+b) utilisaziun d'energia e cussegliaziun davart l'energia 1)
+c) provediment d'energia
+
 C.
+
+Traffic
+a) politica da traffic coordinada
+b) traffic public
+– viafiers
+– manaschis d'auto da posta e da bus
+c) traffic betg motorisà
+d) aviatica
 
 D.
 
-E.
-
-6.
-
-construcziun e mantegniment da las vias
-–
-
-projectaziun
-
-–
-
-mantegniment da las vias
-
-–
-
-direcziun superiura da construcziun
-
-–
-
-acquist da terren ed administraziun
-
-b)
-
-dustanzas da flums e d'auals
-
-c)
-
-construcziun auta
-–
-
-projects da construcziun
-
-–
-
-administraziun d'immobiglias
-
-Aua ed energia
-a)
-
-utilisaziun da la forza idraulica
-
-b)
-
-utilisaziun d'energia e cussegliaziun davart l'energia 10
-
-c)
-
-provediment d'energia
-
-Traffic
-a)
-
-politica da traffic coordinada
-
-b)
-
-traffic public
-–
-
-viafiers
-
-–
-
-manaschis d'auto da posta e da bus
-
-c)
-
-traffic betg motorisà
-
-d)
-
-aviatica
-
 Guaud
 a)
-
-cultivaziun dal guaud
-
 b)
-
-chadaina da laina
-
 c)
-
-mantegniment dal guaud
-
 d)
 
-protecziun cunter privels da la natira
+E.
 
 Chatscha e pestga
 a)
-
-surveglianza da la chatscha
-
 b)
-
-planisaziun da la chatscha
-
 c)
-
-tgira da la selvaschina
-
 d)
-
-surveglianza da la pestga
-
 e)
 
+6.
+
+cultivaziun dal guaud
+chadaina da laina
+mantegniment dal guaud
+protecziun cunter privels da la natira
+
+surveglianza da la chatscha
+planisaziun da la chatscha
+tgira da la selvaschina
+surveglianza da la pestga
 regulaziun da la pestga
 
 CHANZLIA CHANTUNALA
 a)
-
-servetschs generals da stab per la regenza
-
 b)
-
-sustegn da la direcziun per la regenza
-
 c)
-
-servetsch d'infurmaziun per la regenza
-
 d)
-
-coordinaziun da las relaziuns externas
-
 e)
-
-coordinaziun dal "electronic government"
-
 f)
 
+servetschs generals da stab per la regenza
+sustegn da la direcziun per la regenza
+servetsch d'infurmaziun per la regenza
+coordinaziun da las relaziuns externas
+coordinaziun dal "electronic government"
 dretgs politics
 
-g)
+1) nova designaziun "effizienza da l'energia", cf. CR nr. 630 dals 22 da matg 2007
 
-servetsch da translaziuns per la regenza e per l'administraziun chantunala
+10
 
-h)
+1-1-2010
 
-legislaziun formala
+Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
 
-i)
+170.310
 
-protecziun da datas
-
-j)
-
-servetschs centrals (servetsch da posta, servetsch per stampats e per material, legalisaziuns)
-
-k)
-
-servetsch da protocol per occurrenzas da la regenza
+g) servetsch da translaziuns per la regenza e per l'administraziun
+chantunala
+h) legislaziun formala
+i) protecziun da datas
+j) servetschs centrals (servetsch da posta, servetsch per stampats
+e per material, legalisaziuns)
+k) servetsch da protocol per occurrenzas da la regenza
 
 II.
 
@@ -1051,306 +605,134 @@ Structuraziun dals departaments e da la chanzlia chantunala
 
 1.
 
-DEPARTAMENT D'ECONOMIA PUBLICA E FATGS SOCIALS
+DEPARTAMENT D'ECONOMIA PUBLICA E FATGS
+SOCIALS
 
-Il departament d'economia publica e fatgs socials è structurà sco suonda 11 :
-a)
-
-secretariat dal departament
-
-b)
-
-inspecturat dal register funsil e register da commerzi
-
-c)
-
-center da furmaziun e cussegliaziun agricula Plantahof
-
-d)
-
-uffizi d'agricultura e da geoinfurmaziun
-
-e)
-
-uffizi per la segirezza da victualias e per la sanadad d'animals
-
-f)
-
-uffizi per industria, mastergn e lavur
-
-g)
-
-uffizi per economia e turissem
-
-h)
-
-uffizi per il svilup dal territori
-
-i)
-
-uffizi dal servetsch social
-
+Il departament d'economia publica e fatgs socials è structurà sco
+suonda 1):
+a) secretariat dal departament
+b) inspecturat dal register funsil e register da commerzi
+c) center da furmaziun e cussegliaziun agricula Plantahof
+d) uffizi d'agricultura e da geoinfurmaziun
+e) uffizi per la segirezza da victualias e per la sanadad d'animals
+f) uffizi per industria, mastergn e lavur
+g) uffizi per economia e turissem
+h) uffizi per il svilup dal territori
+i) uffizi dal servetsch social
 Al departament d'economia publica e fatgs socials è attribuì:
-–
-
-l'institut d'assicuranza sociala
+– l'institut d'assicuranza sociala
 
 2.
 
 DEPARTAMENT DA GIUSTIA, SEGIREZZA E SANADAD
 
-Il departament da giustia, segirezza e sanadad è structurà sco suonda 12 :
-a)
+Il departament da giustia, segirezza e sanadad è structurà sco suonda 2):
+a) secretariat dal departament
+b) uffizi per l'execuziun giudiziala
+c) polizia chantunala
+d) uffizi da fatgs da polizia e da dretg civil
+e) uffizi per il traffic sin via
+f) uffizi da militar e da protecziun civila
+1) successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur
 
-secretariat dal departament
+2008
+2) successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur
 
-b)
+2008
+1-1-2010
 
-uffizi per l'execuziun giudiziala
+11
 
-c)
+170.310
 
-polizia chantunala
-
-d)
-
-uffizi da fatgs da polizia e da dretg civil
-
-e)
-
-uffizi per il traffic sin via
-
-f)
-
-uffizi da militar e da protecziun civila
-
-g)
-
-uffizi da sanadad
-
-h)
-
-procura publica
-
+Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
+g) uffizi da sanadad
+h) procura publica
 Al departament da giustia, segirezza e sanadad èn attribuids:
-
-a)
-
-ils servetschs psichiatrics dal Grischun
-
-b)
-
-l'institut d'assicuranza d'edifizis
+a) ils servetschs psichiatrics dal Grischun
+b) l'institut d'assicuranza d'edifizis
 
 3.
 
 DEPARTAMENT D'EDUCAZIUN, CULTURA E PROTECZIUN DA L'AMBIENT
 
-Il departament d'educaziun, cultura e protecziun da l'ambient è structurà sco suonda 13 :
-a)
-
-servetschs dal departament (incl. post da stab per l'egualitad da las schanzas)
-
-b)
-
-uffizi per la scola populara ed il sport
-
-c)
-
-uffizi per la furmaziun media-superiura
-
-d)
-
-uffizi per la furmaziun professiunala
-
-e)
-
-uffizi da cultura
-
-f)
-
-uffizi per la natira e l'ambient
-
+Il departament d'educaziun, cultura e protecziun da l'ambient è structurà
+sco suonda 1):
+a) servetschs dal departament (incl. post da stab per l'egualitad da las
+schanzas)
+b) uffizi per la scola populara ed il sport
+c) uffizi per la furmaziun media-superiura
+d) uffizi per la furmaziun professiunala
+e) uffizi da cultura
+f) uffizi per la natira e l'ambient
 Al departament d'educaziun, cultura e protecziun da l'ambient èn attribuids:
-a)
-
-il center da furmaziun per la sanadad ed ils fatgs socials
-
-b)
-
-la scola auta da pedagogia
-
-c)
-
-14 la scola auta da tecnica ed economia
+a) il center da furmaziun per la sanadad ed ils fatgs socials
+b) la scola auta da pedagogia
+c) 2)la scola auta da tecnica ed economia
 
 4.
 
 DEPARTAMENT DA FINANZAS E VISCHNANCAS
 
-Il departament da finanzas e vischnancas è structurà sco suonda 15 :
-a)
-
-secretariat dal departament
-
-b)
-
-uffizi da stimaziun
-
-c)
-
-administraziun da finanzas
-
-d)
-
-uffizi da persunal e d'organisaziun
-
-e)
-
-administraziun da taglia
-
-f)
-
-uffizi d'informatica
-
-g)
-
-uffizi da vischnancas
-
-h)
-
-controlla da finanzas
-
+Il departament da finanzas e vischnancas è structurà sco suonda 3):
+a) secretariat dal departament
+b) uffizi da stimaziun
+c) administraziun da finanzas
+d) uffizi da persunal e d'organisaziun
+e) administraziun da taglia
+f) uffizi d'informatica
+g) uffizi da vischnancas
+h) controlla da finanzas
 Al departament da finanzas e vischnancas è attribuida:
-–
+– la cassa da pensiun chantunala
+1) successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur
 
-la cassa da pensiun chantunala
+2008
+2) versiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
+3) successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur
+
+2008
+
+12
+
+1-1-2010
+
+Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
 
 5.
 
-DEPARTAMENT DA CONSTRUCZIUN, TRAFFIC E SELVICULTURA
+170.310
 
-Il departament da construcziun, traffic e selvicultura è structurà sco suonda 16 :
-a)
+DEPARTAMENT DA CONSTRUCZIUN, TRAFFIC
+E SELVICULTURA
 
-secretariat dal departament
-
-b)
-
-uffizi da construcziun auta
-
-c)
-
-uffizi d'energia e da traffic
-
-d)
-
-uffizi da construcziun bassa
-
-e)
-
-uffizi forestal
-
-f)
-
-uffizi da chatscha e pestga
-
+Il departament da construcziun, traffic e selvicultura è structurà sco suonda 1):
+a) secretariat dal departament
+b) uffizi da construcziun auta
+c) uffizi d'energia e da traffic
+d) uffizi da construcziun bassa
+e) uffizi forestal
+f) uffizi da chatscha e pestga
 Al departament da construcziun, traffic e selvicultura è attribuì:
-–
-
-il center da furmaziun per il guaud a Maiavilla
+– il center da furmaziun per il guaud a Maiavilla
 
 6.
 
 CHANZLIA CHANTUNALA
 
 La chanzlia chantunala è structurada sco suonda:
-a)
-
-sustegn da la direcziun
-
-b)
-
-servetschs generals
-
-c)
-
-17 secretariat da la direcziun da la chanzlia
-
-d)
-
-secretariat dal cussegl grond
-
+a) sustegn da la direcziun
+b) servetschs generals
+c) 2)secretariat da la direcziun da la chanzlia
+d) secretariat dal cussegl grond
 A la chanzlia chantunala è attribuì:
-–
+– il post da surveglianza da la protecziun da datas
 
-il post da surveglianza da la protecziun da datas
+1) successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur
 
-annotaziun finala
-1
+2008
+2) versiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
 
-DG 110.100
-
-2
-
-DG 170.300
-
-3
-
-CUL 1986, 1740 e midadas tenor il register da la CUL; DG 170.325
-
-4
-
-CUL 1995, 3274; DG 170.600
-
-5
-
-betg publitgada en il DG; CUL 2006, FUC 4280
-
-6
-
-1. da schaner 2007
-
-7
-
-DG 170.300
-
-8
-
-integraziun tenor l'art. 8 cifra 1 da l'ordinaziun d'onurari, DG 310.250; entrà en vigur il 1. d'avrigl 2009
-
-9
-
-integraziun tenor l'art. 8 cifra 1 da l'ordinaziun d'onurari, DG 310.250; entrà en vigur il 1. d'avrigl 2009
-
-10
-
-nova designaziun "effizienza da l'energia", cf. CR nr. 630 dals 22 da matg 2007
-
-11
-
-successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
-
-12
-
-successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
+1-1-2010
 
 13
-
-successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
-
-14
-
-versiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
-
-15
-
-successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
-
-16
-
-successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
-
-17
-
-versiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008

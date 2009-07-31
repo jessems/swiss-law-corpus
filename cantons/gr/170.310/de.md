@@ -3,1040 +3,611 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/50826/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/50831/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
 
-170.310 Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
-Gestützt auf Art. 49 der Kantonsverfassung 1 und Art. 24 des Regierungs- und Verwaltungsorganisationsgesetzes 2
+170.310
+
+Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
+Gestützt auf Art. 49 der Kantonsverfassung 1) und Art. 24 des Regierungsund Verwaltungsorganisationsgesetzes 2)
 von der Regierung erlassen am 24. Oktober 2006
+
 I.
-Art.
 
 Regierung
+
+Art. 1
+Die Sitzungen finden in der Regel am Dienstag im Regierungsgebäude in Sitzungsort und
+Sitzungstag
+Chur statt.
+Art. 2
+Die Regierung setzt den Amtsantritt für ein in einer Ersatzwahl neu ge- Eintritt während
+der Amtsdauer
+wähltes Mitglied fest.
+Art. 3
+1
+Beschlussanträge sind von den Departementen bis spätestens zwei Ar- Zustellung der
+beitstage vor der Sitzung schriftlich bei der Standeskanzlei einzureichen. Anträge
+Sie sind in jener Form abzufassen, in welcher sie nach der Beschlussfassung durch die Regierung ausgefertigt werden.
+2
+Anträge und Berichte grösseren Umfanges oder grösserer Tragweite, insbesondere Entwürfe von Botschaften an den Grossen Rat und von Regierungsverordnungen, sind spätestens eine Woche vor der Sitzung je in einer
+Ausfertigung den Regierungsmitgliedern und der Kanzleidirektorin oder
+dem Kanzleidirektor zuzustellen.
+Art. 4
+Aufgrund der Meldungen der Departemente erstellt die Standeskanzlei die Traktandenliste
+Traktandenliste für die Regierungssitzung. Sie stellt die Liste umgehend
+den Regierungsmitgliedern sowie der Kanzleidirektorin oder dem Kanzleidirektor zur Verfügung.
+
+1) BR 110.100
+2) BR 170.300
+
+1.01.2010
+
 1
 
-Sitzungsort und Sitzungstag
+170.310
 
-Die Sitzungen finden in der Regel am Dienstag im Regierungsgebäude in Chur statt.
-Art.
-
-2
-
-Eintritt während der Amtsdauer
-
-Die Regierung setzt den Amtsantritt für ein in einer Ersatzwahl neu gewähltes Mitglied fest.
-Art.
-
-3
-
-Zustellung der Anträge
-
-1 Beschlussanträge sind von den Departementen bis spätestens zwei Arbeitstage vor der Sitzung schriftlich bei der
-
-Standeskanzlei einzureichen. Sie sind in jener Form abzufassen, in welcher sie nach der Beschlussfassung durch die
-Regierung ausgefertigt werden.
-2 Anträge und Berichte grösseren Umfanges oder grösserer Tragweite, insbesondere Entwürfe von Botschaften an den
-
-Grossen Rat und von Regierungsverordnungen, sind spätestens eine Woche vor der Sitzung je in einer Ausfertigung den
-Regierungsmitgliedern und der Kanzleidirektorin oder dem Kanzleidirektor zuzustellen.
-Art.
-
-4
-
-Traktandenliste
-
-Aufgrund der Meldungen der Departemente erstellt die Standeskanzlei die Traktandenliste für die Regierungssitzung.
-Sie stellt die Liste umgehend den Regierungsmitgliedern sowie der Kanzleidirektorin oder dem Kanzleidirektor zur
-Verfügung.
-Art.
-
-5
+Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 
 Aktenauflage
 
-Die Sitzungsakten werden im Regierungsgebäude zur Einsichtnahme aufgelegt. Anträge und Schlüsseldokumente sind
-zusätzlich elektronisch zur Verfügung zu stellen.
-Art.
+Art. 5
+Die Sitzungsakten werden im Regierungsgebäude zur Einsichtnahme aufgelegt. Anträge und Schlüsseldokumente sind zusätzlich elektronisch zur
+Verfügung zu stellen.
 
-6
+Verschiebung
+eines Geschäftes,
+Rückkommen
 
-Verschiebung eines Geschäftes, Rückkommen
+Art. 6
+Die Beratung eines Geschäftes wird verschoben, wenn:
+a) das Regierungsmitglied, welches für das Geschäft zuständig ist, dies
+verlangt;
+b) bei weiterem Klärungsbedarf oder aus anderen wichtigen Gründen,
+falls die Mehrheit der Regierungsmitglieder dies beschliesst.
+2
+Die Regierung kann auf einen Beschluss zurückkommen, wenn dieser
+noch nicht zugestellt ist und die Mehrheit der Regierungsmitglieder dem
+Rückkommensantrag zustimmt.
+1
 
-1 Die Beratung eines Geschäftes wird verschoben, wenn:
-
-a)
-
-das Regierungsmitglied, welches für das Geschäft zuständig ist, dies verlangt;
-
-b)
-
-bei weiterem Klärungsbedarf oder aus anderen wichtigen Gründen, falls die Mehrheit der Regierungsmitglieder dies
-beschliesst.
-
-2 Die Regierung kann auf einen Beschluss zurückkommen, wenn dieser noch nicht zugestellt ist und die Mehrheit der
-
-Regierungsmitglieder dem Rückkommensantrag zustimmt.
-Art.
-
-7
+Art. 7
+Das Protokoll enthält die Wiedergabe der Regierungsbeschlüsse.
+2
+Im Protokoll dürfen keine Hinweise auf das Stimmverhältnis festgehalten werden.
+3
+Jedes Regierungsmitglied hat das Recht, seine von der Mehrheit abweichende Meinung zu Protokoll zu geben.
 
 Protokoll
 
-1 Das Protokoll enthält die Wiedergabe der Regierungsbeschlüsse.
-2 Im Protokoll dürfen keine Hinweise auf das Stimmverhältnis festgehalten werden.
-3 Jedes Regierungsmitglied hat das Recht, seine von der Mehrheit abweichende Meinung zu Protokoll zu geben.
+1
 
-Art.
+Ausfertigung und
+Unterzeichnung
 
-8
+1
 
-Ausfertigung und Unterzeichnung
+Art. 8
+Die Beschlüsse werden von der Standeskanzlei ausgefertigt.
+2
+Die für das Protokoll bestimmte Beschlussausfertigung wird gestempelt
+und von der Regierungspräsidentin oder vom Regierungspräsidenten und
+von der Kanzleidirektorin oder dem Kanzleidirektor handschriftlich unterzeichnet.
+3
+Für die elektronische oder mechanische Wiedergabe der Beschlussausfertigung kann die Unterzeichnung mit elektronischer Vorlage oder mittels
+Faksimile-Stempel erfolgen, sofern die handschriftliche Unterzeichnung
+nicht zwingend vorgeschrieben ist.
 
-1 Die Beschlüsse werden von der Standeskanzlei ausgefertigt.
-2 Die für das Protokoll bestimmte Beschlussausfertigung wird gestempelt und von der Regierungspräsidentin oder vom
-
-Regierungspräsidenten und von der Kanzleidirektorin oder dem Kanzleidirektor handschriftlich unterzeichnet.
-3 Für die elektronische oder mechanische Wiedergabe der Beschlussausfertigung kann die Unterzeichnung mit
-
-elektronischer Vorlage oder mittels Faksimile-Stempel erfolgen, sofern die handschriftliche Unterzeichnung nicht
-zwingend vorgeschrieben ist.
 II.
-Art.
+Gliederung und
+Benennung
+
+2
 
 Kantonale Verwaltung
-9
 
-Gliederung und Benennung
-
+Art. 9
 Die Kantonale Verwaltung gliedert sich wie folgt:
-a)
+a) Departement für Volkswirtschaft und Soziales
+b) Departement für Justiz, Sicherheit und Gesundheit
+c) Erziehungs-, Kultur- und Umweltschutzdepartement
+d) Departement für Finanzen und Gemeinden
+e) Bau-, Verkehrs- und Forstdepartement
+1.01.2010
 
-Departement für Volkswirtschaft und Soziales
-
-b)
-
-Departement für Justiz, Sicherheit und Gesundheit
-
-c)
-
-Erziehungs-, Kultur- und Umweltschutzdepartement
-
-d)
-
-Departement für Finanzen und Gemeinden
-
-e)
-
-Bau-, Verkehrs- und Forstdepartement
-
+Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 f)
+
+170.310
 
 Standeskanzlei als Stabsstelle
 
-Art.
+Art. 10
+Die Aufgabenbereiche der einzelnen Departemente und der Standeskanz- AufgabenDepartlei werden von der Regierung in Anhang 1 zu dieser Verordnung festge- bereiche
+emente und
+legt.
+Standeskanzlei
+Art. 11
+Die organisatorische Gliederung der Departemente in Ämter und gleichge- Organisatorische
+Destellte Organisationseinheiten sowie der Standeskanzlei wird von der Re- Gliederung
+partemente und
+gierung in Anhang 1 zu dieser Verordnung festgelegt. Die weitere Orga- Standeskanzlei
+nisation bestimmt die Departementsvorsteherin oder der Departementsvorsteher beziehungsweise die Kanzleidirektorin oder der Kanzleidirektor.
+Art. 12
+Die Departementsvorsteherinnen oder Departementsvorsteher sind für Unterschriftsberechtigung
+den Aufgabenbereich eines Departementes zeichnungsberechtigt.
+1. In den Departe2
+Sie können für bestimmte Sachbereiche weitere Unterschriftsberechti- menten
+gungen festlegen.
+3
+Verfügungen und Beschwerdeentscheide des Departementes unterzeichnet im Verhinderungsfalle der Vorsteherin oder des Vorstehers das stellvertretende Regierungsmitglied oder, wenn dieses ebenfalls verhindert ist, ein
+anderes Mitglied der Regierung.
+1
 
-10
+Art. 13
+1
+Die Leiterinnen und Leiter sind für den Aufgabenbereich eines Amtes 2. In den Ämtern
+oder einer gleichgestellten Organisationseinheit zeichnungsberechtigt.
+2
+Sie können für bestimmte Sachbereiche weitere Unterschriftsberechtigungen festlegen.
+Art. 14
+1
+Die Delegation der Unterschriftsberechtigung hat in Form einer generel- 3. Form der
+Unterschriftslen Umschreibung zu erfolgen.
+delegation,
+2
+Auf Verlangen ist Aussenstehenden Einsicht in die Grundlagen der Un- Öffentlichkeit
+terschriftsdelegation zu geben.
+Art. 15
+1
+Einzelverfügungen und Beschwerdeentscheide sind in der Regel eigen- Unterzeichnungsformen
+händig zu unterzeichnen.
+1. Einzelver2
+In besonderen Fällen, namentlich bei zeitlicher Dringlichkeit oder wenn fügungen und
+Einzelverfügungen in grösserer Zahl erlassen werden, kann die Unter- Beschwerdeentscheide
+zeichnung mit Faksimile-Stempel oder elektronischer Vorlage erfolgen.
 
-Aufgabenbereiche Departemente und Standeskanzlei
+1.01.2010
 
-Die Aufgabenbereiche der einzelnen Departemente und der Standeskanzlei werden von der Regierung in Anhang 1 zu
-dieser Verordnung festgelegt.
-Art.
+3
 
-11
+170.310
 
-Organisatorische Gliederung Departemente und Standeskanzlei
-
-Die organisatorische Gliederung der Departemente in Ämter und gleichgestellte Organisationseinheiten sowie der
-Standeskanzlei wird von der Regierung in Anhang 1 zu dieser Verordnung festgelegt. Die weitere Organisation bestimmt
-die Departementsvorsteherin oder der Departementsvorsteher beziehungsweise die Kanzleidirektorin oder der
-Kanzleidirektor.
-Art.
-
-12
-
-Unterschriftsberechtigung
-1. In den Departementen
-
-1 Die Departementsvorsteherinnen oder Departementsvorsteher sind für den Aufgabenbereich eines Departementes
-
-zeichnungsberechtigt.
-2 Sie können für bestimmte Sachbereiche weitere Unterschriftsberechtigungen festlegen.
-3 Verfügungen und Beschwerdeentscheide des Departementes unterzeichnet im Verhinderungsfalle der Vorsteherin
-
-oder des Vorstehers das stellvertretende Regierungsmitglied oder, wenn dieses ebenfalls verhindert ist, ein anderes
-Mitglied der Regierung.
-Art.
-
-13
-
-2. In den Ämtern
-
-1 Die Leiterinnen und Leiter sind für den Aufgabenbereich eines Amtes oder einer gleichgestellten Organisationseinheit
-
-zeichnungsberechtigt.
-2 Sie können für bestimmte Sachbereiche weitere Unterschriftsberechtigungen festlegen.
-
-Art.
-
-14
-
-3. Form der Unterschriftsdelegation, Öffentlichkeit
-
-1 Die Delegation der Unterschriftsberechtigung hat in Form einer generellen Umschreibung zu erfolgen.
-2 Auf Verlangen ist Aussenstehenden Einsicht in die Grundlagen der Unterschriftsdelegation zu geben.
-
-Art.
-
-15
-
-Unterzeichnungsformen
-1. Einzelverfügungen und Beschwerdeentscheide
-
-1 Einzelverfügungen und Beschwerdeentscheide sind in der Regel eigenhändig zu unterzeichnen.
-2 In besonderen Fällen, namentlich bei zeitlicher Dringlichkeit oder wenn Einzelverfügungen in grösserer Zahl erlassen
-
-werden, kann die Unterzeichnung mit Faksimile-Stempel oder elektronischer Vorlage erfolgen.
-Art.
-
-16
+Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 
 2. Massenverfügungen
 
-Verfügungen, die in grosser Zahl auf elektronischem oder mechanischem Weg erlassen werden, können mit FaksimileStempel oder mit elektronischer Vorlage unterzeichnet werden oder keine Unterschrift tragen.
+Art. 16
+Verfügungen, die in grosser Zahl auf elektronischem oder mechanischem
+Weg erlassen werden, können mit Faksimile-Stempel oder mit elektronischer Vorlage unterzeichnet werden oder keine Unterschrift tragen.
+
 III.
-Art.
+Aufhebung
+bisherigen Rechts
 
-Schlussbestimmungen
-17
-
-Aufhebung bisherigen Rechts
-
-Die nachfolgenden Erlasse werden aufgehoben:
-a)
-
-Beschluss betreffend Zuweisung von Sachgebieten an die Departemente vom 15. Dezember 1986 3 ;
-
-b)
-
-Art.
-
-Verordnung über die Unterschriftsberechtigung für Verfügungen und Beschwerdeentscheide in den Departementen
-und Ämtern vom 31. Januar 1995 4 .
-18
-
-Änderung bisherigen Rechts
-
-Die Änderung von Verordnungen wird in Anhang 2 5 geregelt.
-Art.
-
-19
+Änderung
+bisherigen Rechts
 
 Inkrafttreten
 
-Diese Verordnung tritt zusammen mit dem Regierungs- und Verwaltungsorganisationsgesetz 6 in Kraft 7 .
+Schlussbestimmungen
+
+Art. 17
+Die nachfolgenden Erlasse werden aufgehoben:
+a) Beschluss betreffend Zuweisung von Sachgebieten an die Departemente vom 15. Dezember 1986 1);
+b) Verordnung über die Unterschriftsberechtigung für Verfügungen und
+Beschwerdeentscheide in den Departementen und Ämtern vom 31.
+Januar 1995 2).
+Art. 18
+Die Änderung von Verordnungen wird in Anhang 2 3) geregelt.
+Art. 19
+Diese Verordnung tritt zusammen mit dem Regierungs- und Verwaltungsorganisationsgesetz 4) in Kraft 5).
+
+1) AGS 1986, 1740 und Änderungen gemäss Register AGS; BR 170.325
+2) AGS 1995, 3274; BR 170.600
+3) Im BR nicht publiziert; AGS 2006, KA 4280
+4) BR 170.300
+5) 1. Januar 2007
+
+4
+
+1.01.2010
+
+170.310
 Anhang 1
 (Art.10 und 11)
+
 Aufgabenbereiche und Gliederung der Departemente
 I.
 
-Aufgabenbereiche der Departemente und der Standeskanzlei
+Aufgabenbereiche der Departemente und der
+Standeskanzlei
 
 1.
 
-DEPARTEMENT FÜR VOLKSWIRTSCHAFT UND SOZIALES
+DEPARTEMENT FÜR VOLKSWIRTSCHAFT UND
+SOZIALES
 
 A.
 
 Volkswirtschaft
-a)
+a) Handelsregister und Grundbuch
+b) Landwirtschaft
+– Betriebsberatung
+– Strukturverbesserungen und Vermessungen
+– Lebensmittelsicherheit und Tiergesundheit
+– Plantahof (Landw. Bildungs- und Beratungszentrum)
+c) Industrie, Gewerbe und Arbeit
+– Aufsicht über die Industrie, Gewerbe und Arbeit
+– Wirtschaftliche Landesversorgung
+– Arbeitsbeschaffung
+– Arbeitslosenversicherung
+– Preiskontrolle und Konsumentenschutz
+d) Tourismus
+– Fördermassnahmen
+– Gastwirtschaftsgewerbe
+– Schneesport- und Bergführerwesen
+– Luftseilbahnen und Skilifte
+e) Wirtschaftsförderung
+– Fördermassnahmen
+– Entwicklungskonzepte
+– Standortmarketing
+f) Regionalpolitik
+– Fördermassnahmen
+– Statistik
+g) Raumentwicklung
+– Kantonale Raumordnungspolitik
+– Richt- und Nutzungsplanungen
+– Aufsicht kommunales Bau- und Planungswesen
+– Bauen ausserhalb der Bauzonen
+h) Wohnungsbau und Mietwesen
 
-Handelsregister und Grundbuch
+1.01.2010
 
-b)
+5
 
-Landwirtschaft
+170.310
 
-c)
-
-d)
-
-e)
-
-f)
-
-–
-
-Betriebsberatung
-
-–
-
-Strukturverbesserungen und Vermessungen
-
-–
-
-Lebensmittelsicherheit und Tiergesundheit
-
-–
-
-Plantahof (Landw. Bildungs- und Beratungszentrum)
-
-Industrie, Gewerbe und Arbeit
-–
-
-Aufsicht über die Industrie, Gewerbe und Arbeit
-
-–
-
-Wirtschaftliche Landesversorgung
-
-–
-
-Arbeitsbeschaffung
-
-–
-
-Arbeitslosenversicherung
-
-–
-
-Preiskontrolle und Konsumentenschutz
-
-Tourismus
-–
-
-Fördermassnahmen
-
-–
-
-Gastwirtschaftsgewerbe
-
-–
-
-Schneesport- und Bergführerwesen
-
-–
-
-Luftseilbahnen und Skilifte
-
-Wirtschaftsförderung
-–
-
-Fördermassnahmen
-
-–
-
-Entwicklungskonzepte
-
-–
-
-Standortmarketing
-
-Regionalpolitik
-–
-
-Fördermassnahmen
-
-–
-g)
+Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
+i) Europafragen
+j) Welthandel
 
 B.
 
-Statistik
-
-Raumentwicklung
-–
-
-Kantonale Raumordnungspolitik
-
-–
-
-Richt- und Nutzungsplanungen
-
-–
-
-Aufsicht kommunales Bau- und Planungswesen
-
-–
-
-Bauen ausserhalb der Bauzonen
-
-h)
-
-Wohnungsbau und Mietwesen
-
-i)
-
-Europafragen
-
-j)
-
-Welthandel
-
 Soziales
-a)
-
-b)
-
-Sozialhilfe
-–
-
-Persönliche Hilfe
-
-–
-
-Materielle Hilfe
-
-–
-
-Pflegekinderwesen
-
-–
-
-Aufsicht über die Kinderheime
-
-–
-
-Integration behinderter Erwachsener
-
-–
-
-Familienfragen
-
-–
-
-Opferhilfe/Kindesschutz
-
-Sozialversicherungen
-–
-
-AHV-Ausgleichskasse
-
-–
-
-IV-Stelle
-
-–
-
-Familienausgleichskasse
+a) Sozialhilfe
+– Persönliche Hilfe
+– Materielle Hilfe
+– Pflegekinderwesen
+– Aufsicht über die Kinderheime
+– Integration behinderter Erwachsener
+– Familienfragen
+– Opferhilfe/Kindesschutz
+b) Sozialversicherungen
+– AHV-Ausgleichskasse
+– IV-Stelle
+– Familienausgleichskasse
 
 2.
 
-DEPARTEMENT FÜR JUSTIZ, SICHERHEIT UND GESUNDHEIT
-
 A.
 
+DEPARTEMENT FÜR JUSTIZ, SICHERHEIT UND
+GESUNDHEIT
 Justiz
-a)
+a) Justiz
+– Gerichtswesen
+– Strafuntersuchung und -verfolgung
+– Allgemeine Verfassungsfragen
+b) Strafrecht und Strafvollzug
+– Allgemeines Strafrecht
+– Straf- und Massnahmenvollzug
+c) Bürger- und Zivilrecht
+– Einbürgerungen
+– Zivilstandswesen
+– 1)Unentgeltliche Rechtspflege (Stellungnahme in zivilrechtlichen Verfahren)
+d) Anwalts- und Notariatswesen
 
+B.
+
+Sicherheit
+a) Kantonspolizei
+– Allgemeine Polizeiaufgaben
+– Verkehrspolizei
+– Kriminalpolizei
+
+1) Einfügung gemäss Art. 8 Ziff. 1 Honorarverordnung; BR 310.250; am 1. April
+
+2009 in Kraft getreten.
+
+6
+
+1.01.2010
+
+Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
+–
 b)
 
 c)
-
-Justiz
-–
-
-Gerichtswesen
-
-–
-
-Strafuntersuchung und -verfolgung
-
-–
-
-Allgemeine Verfassungsfragen
-
-Strafrecht und Strafvollzug
-–
-
-Allgemeines Strafrecht
-
-–
-
-Straf- und Massnahmenvollzug
-
-Bürger- und Zivilrecht
-–
-
-Einbürgerungen
-
-–
-
-Zivilstandswesen
-
-–
-
-8 Unentgeltliche Rechtspflege (Stellungnahme in zivilrechtlichen Verfahren)
-
 d)
-B.
+e)
+f)
 
-Anwalts- und Notariatswesen
+g)
+h)
+i)
+j)
+k)
+l)
 
-Sicherheit
-a)
+C.
 
-b)
-
-Kantonspolizei
-–
-
-Allgemeine Polizeiaufgaben
-
-–
-
-Verkehrspolizei
-
-–
-
-Kriminalpolizei
-
-–
+170.310
 
 Sicherheitspolizei
 
-Ausländerrecht
-–
+1)Ausländerrecht
 
-Fremdenpolizei
-
-–
-
-Asylwesen
-
-c)
-
+– Fremdenpolizei
+– Integration
+– Asylwesen
 Pass- und Patentwesen
-
-d)
-
 Spielpolizei und Lotteriewesen
-
-e)
-
 Eich- und Messwesen
-
-f)
-
 Strassenverkehr
-–
-
-Fahrzeugsteuern
-
-–
-
-Führerprüfungen und Fahrzeugabnahmen
-
-–
-
-Sonderbewilligungen
-
-–
-
-Strafen und Massnahmen
-
-g)
-
+– Fahrzeugsteuern
+– Führerprüfungen und Fahrzeugabnahmen
+– Sonderbewilligungen
+– Strafen und Massnahmen
 Schifffahrt
-
-h)
-
 Gebäudeversicherung
-
-i)
-
-j)
-
-–
-
-Gebäudeversicherung
-
-–
-
-Elementarschäden
-
+– Gebäudeversicherung
+– Elementarschäden
 Feuerpolizei
-–
-
-Feuerverhütung
-
-–
-
-Feuerbekämpfung
-
+– Feuerverhütung
+– Feuerbekämpfung
 Militär
-–
-
-k)
-
-l)
-
-C.
-
-Kreiskommando
-
+– Kreiskommando
 Zivilschutz
-–
-
-Bauten
-
-–
-
-Ausbildung
-
+– Bauten
+– Ausbildung
 Kantonale Sicherheitskooperation
-–
-
-Kantonale Leitungsorganisation für den Katastrophenfall
-
-–
-
-Kantonaler Führungsstab
-
-–
-
-Gemeindeführungsstäbe
+– Kantonale Leitungsorganisation für den Katastrophenfall
+– Kantonaler Führungsstab
+– Gemeindeführungsstäbe
 
 Gesundheit
-a)
+a) Alters- und Pflegeheime
+– Beiträge
+– Planung
+b) Bestattungswesen
+c) Betäubungsmittel
+d) Gesundheitsförderung und Prävention
+e) Gesundheitspolizei
+– Aufsicht
+– Bewilligungen
+f) Gesundheitsschutz
+g) Heilmittel
 
-Alters- und Pflegeheime
+1) Fassung gemäss Art. 49 Ziff. 1 VO zum Einführungsgesetz zur Ausländer- und
 
-–
+Asylgesetzgebung; BR 618.110; am 1. August 2009 in Kraft getreten.
+1.01.2010
 
-Beiträge
+7
 
-–
+170.310
 
-Planung
-
-b)
-
-Bestattungswesen
-
-c)
-
-Betäubungsmittel
-
-d)
-
-Gesundheitsförderung und Prävention
-
-e)
-
-Gesundheitspolizei
-–
-
-Aufsicht
-
-–
-
-Bewilligungen
-
-f)
-
-Gesundheitsschutz
-
-g)
-
-Heilmittel
-
-h)
-
-Krankenversicherung
-
-i)
-
-j)
-
-–
-
-Prämienverbilligung
-
-–
-
-Versicherungsobligatorium
-
-–
-
-Tarife
-
-Psychiatrische Kliniken
-–
-
-Beiträge
-
-–
-
-Planung
-
-Rehabilitationskliniken
-–
-
-Beiträge
-
-–
-
-Planung
-
-k)
-
-Rettungswesen
-
-l)
-
-Schularztdienst
-
-m)
-
-Schulzahnpflege
-
-n)
-
-Spitäler
-
-o)
-
-–
-
-Beiträge
-
-–
-
-Planung
-
-Spitex
+Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
+h) Krankenversicherung
+– Prämienverbilligung
+– Versicherungsobligatorium
+– Tarife
+i) Psychiatrische Kliniken
+– Beiträge
+– Planung
+j) Rehabilitationskliniken
+– Beiträge
+– Planung
+k) Rettungswesen
+l) Schularztdienst
+m) Schulzahnpflege
+n) Spitäler
+– Beiträge
+– Planung
+o) Spitex
 
 3.
 
-ERZIEHUNGS-, KULTUR- UND UMWELTSCHUTZDEPARTEMENT
-
 A.
 
+ERZIEHUNGS-, KULTUR- UND UMWELTSCHUTZDEPARTEMENT
 Erziehung
+a)
+b)
+c)
+d)
 
 B.
 
-a)
-
-Volksschule, Kindergarten und Sonderschulung
-
-b)
-
-Mittelschulen und Tertiärbildung
-
-c)
-
-Berufsbildung und Berufsberatung
-
-d)
-
-Sport und Sportförderung
-
 Kultur
 a)
-
-Kultur und Sprachförderung
+b)
+c)
+d)
 
 C.
 
-b)
-
+Kultur und Sprachförderung
 Archäologie und Denkmalpflege
-
-c)
-
 Staatsarchiv und Kantonsbibliothek
-
-d)
-
 Kantonale Museen
 
 Umweltschutz
 a)
+b)
+c)
+d)
+e)
+
+8
+
+Volksschule, Kindergarten und Sonderschulung
+Mittelschulen und Tertiärbildung
+Berufsbildung und Berufsberatung
+Sport und Sportförderung
 
 Natur und Landschaft
-
-b)
-
 Ökologie
-
-c)
-
 Wasser und Abwasser
-
-d)
-
 Abfall und Kies
-
-e)
-
 Luft, Lärm, Strahlen
 
+1.01.2010
+
+Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
+
 4.
+A.
+
+170.310
 
 DEPARTEMENT FÜR FINANZEN UND GEMEINDEN
-
-A.
-
 Finanzen
-a)
-
-Finanzpolitik
-
-b)
-
-Finanzkontrolle
-
-c)
-
-Finanzverwaltung
-
-d)
-
-–
-
-Finanz- und Rechnungswesen
-
-–
-
-Tresorerie
-
-–
-
-Stiftungsaufsicht
-
-Personal und Organisation
-–
-
-Personalmanagement
-
-–
-
-Organisationsfragen
-
-e)
-
-Pensionskasse
-
-f)
-
-Steuern
-–
-
-Vollzug des kantonalen Steuergesetzes
-
-–
-
-Vollzug der direkten Bundessteuer
-
-–
-
-Gesetzgebung (allgemeine Steuern)
-
-–
-
-Gemeindesteuern
-
-–
-
-9 Unentgeltliche Rechtspflege (Verpflichtung zur Rückforderung in verwaltungs-, zivil- und
-
-strafrechtlichen Verfahren)
+a) Finanzpolitik
+b) Finanzkontrolle
+c) Finanzverwaltung
+– Finanz- und Rechnungswesen
+– Tresorerie
+– Stiftungsaufsicht
+d) Personal und Organisation
+– Personalmanagement
+– Organisationsfragen
+e) Pensionskasse
+f) Steuern
+– Vollzug des kantonalen Steuergesetzes
+– Vollzug der direkten Bundessteuer
+– Gesetzgebung (allgemeine Steuern)
+– Gemeindesteuern
+– 1)Unentgeltliche Rechtspflege (Verpflichtung zur Rückforderung in verwaltungs-, zivil- und strafrechtlichen
+Verfahren)
+g) Informatik
+h) Schätzungen
 
 B.
-
-g)
-
-Informatik
-
-h)
-
-Schätzungen
 
 Gemeinden
-a)
-
-Gemeindeaufsicht
-
-b)
-
-Interkommunaler Finanzausgleich
+a) Gemeindeaufsicht
+b) Interkommunaler Finanzausgleich
 
 5.
-
-BAU-, VERKEHRS- UND FORSTDEPARTEMENT
-
 A.
 
+BAU-, VERKEHRS- UND FORSTDEPARTEMENT
 Bau
+a) Strassenbau und -unterhalt
+– Projektierung
+– Strassenerhaltung
+– Oberbauleitung
+– Landerwerb und Administration
+b) Fluss- und Wildbachverbauung
+c) Hochbau
+– Bauvorhaben
+– Bewirtschaftung für Immobilien
 
-a)
+1) Einfügung gemäss Art. 8 Ziff. 1 Honorarverordnung; BR 310.250; am 1. April
+
+2009 in Kraft getreten.
+1.01.2010
+
+9
+
+170.310
+
+Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 
 B.
+
+Wasser und Energie
+a) Wasserkraftnutzung
+b) Energienutzung und -beratung 1)
+c) Energieversorgung
 
 C.
 
-D.
-
-E.
-
-6.
-
-Strassenbau und -unterhalt
-–
-
-Projektierung
-
-–
-
-Strassenerhaltung
-
-–
-
-Oberbauleitung
-
-–
-
-Landerwerb und Administration
-
-b)
-
-Fluss- und Wildbachverbauung
-
-c)
-
-Hochbau
-–
-
-Bauvorhaben
-
-–
-
-Bewirtschaftung für Immobilien
-
-Wasser und Energie
-a)
-
-Wasserkraftnutzung
-
-b)
-
-Energienutzung und -beratung 10
-
-c)
-
-Energieversorgung
-
 Verkehr
-a)
+a) Koordinierte Verkehrspolitik
+b) Öffentlicher Verkehr
+– Eisenbahnen
+– Busbetriebe
+c) Langsamverkehr
+d) Luftverkehr
 
-Koordinierte Verkehrspolitik
-
-b)
-
-Öffentlicher Verkehr
-–
-
-Eisenbahnen
-
-–
-
-Busbetriebe
-
-c)
-
-Langsamverkehr
-
-d)
-
-Luftverkehr
+D.
 
 Wald
 a)
-
-Waldbewirtschaftung
-
 b)
-
-Holzkette
-
 c)
-
-Walderhaltung
-
 d)
 
-Schutz vor Naturgefahren
+E.
 
 Jagd und Fischerei
 a)
-
-Jagdaufsicht
-
 b)
-
-Jagdplanung
-
 c)
-
-Wildhege
-
 d)
-
-Fischereiaufsicht
-
 e)
 
+6.
+
+Waldbewirtschaftung
+Holzkette
+Walderhaltung
+Schutz vor Naturgefahren
+
+Jagdaufsicht
+Jagdplanung
+Wildhege
+Fischereiaufsicht
 Fischereibewirtschaftung
 
 STANDESKANZLEI
 a)
-
-Allgemeine Stabsdienste für die Regierung
-
 b)
-
-Führungsunterstützung für die Regierung
-
 c)
-
-Informationsdienst für die Regierung
-
 d)
-
-Koordination Aussenbeziehungen
-
 e)
-
-Koordination Electronic Government
-
 f)
-
-Politische Rechte
-
 g)
-
-Übersetzungsdienst für Regierung und Kantonale Verwaltung
-
 h)
-
-Formelle Gesetzgebung
-
 i)
-
-Datenschutz
-
 j)
 
-Zentrale Dienste (Postdienst, Drucksachen und Materialdienst, Legalisationen)
+Allgemeine Stabsdienste für die Regierung
+Führungsunterstützung für die Regierung
+Informationsdienst für die Regierung
+Koordination Aussenbeziehungen
+Koordination Electronic Government
+Politische Rechte
+Übersetzungsdienst für Regierung und Kantonale Verwaltung
+Formelle Gesetzgebung
+Datenschutz
+Zentrale Dienste (Postdienst, Drucksachen und Materialdienst,
+Legalisationen)
+k) Protokolldienst für Anlässe der Regierung
 
-k)
+1) Neue Bezeichnung „Energieeffizienz“, vgl. RB-Nr. 630 vom 22. Mai 2007
 
-Protokolldienst für Anlässe der Regierung
+10
+
+1.01.2010
+
+Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 
 II.
 
@@ -1044,305 +615,130 @@ Gliederung der Departemente und der Standeskanzlei
 
 1.
 
-DEPARTEMENT FÜR VOLKSWIRTSCHAFT UND SOZIALES
+DEPARTEMENT FÜR VOLKSWIRTSCHAFT UND
+SOZIALES
 
-Das Departement für Volkswirtschaft und Soziales gliedert 11 sich wie folgt:
-a)
+170.310
 
-Departementssekretariat
-
-b)
-
-Grundbuchinspektorat und Handelsregister
-
-c)
-
-Landwirtschaftliches Bildungs- und Beratungszentrum Plantahof
-
-d)
-
-Amt für Landwirtschaft und Geoinformation
-
-e)
-
-Amt für Lebensmittelsicherheit und Tiergesundheit
-
-f)
-
-Amt für Industrie, Gewerbe und Arbeit
-
-g)
-
-Amt für Wirtschaft und Tourismus
-
-h)
-
-Amt für Raumentwicklung
-
-i)
-
-Sozialamt
-
+Das Departement für Volkswirtschaft und Soziales gliedert 1) sich wie
+folgt:
+a) Departementssekretariat
+b) Grundbuchinspektorat und Handelsregister
+c) Landwirtschaftliches Bildungs- und Beratungszentrum Plantahof
+d) Amt für Landwirtschaft und Geoinformation
+e) Amt für Lebensmittelsicherheit und Tiergesundheit
+f) Amt für Industrie, Gewerbe und Arbeit
+g) Amt für Wirtschaft und Tourismus
+h) Amt für Raumentwicklung
+i) Sozialamt
 Dem Departement für Volkswirtschaft und Soziales ist zugewiesen:
-–
-
-Sozialversicherungsanstalt
+– Sozialversicherungsanstalt
 
 2.
 
-DEPARTEMENT FÜR JUSTIZ, SICHERHEIT UND GESUNDHEIT
+DEPARTEMENT FÜR JUSTIZ, SICHERHEIT UND
+GESUNDHEIT
 
-Das Departement für Justiz, Sicherheit und Gesundheit gliedert 12 sich wie folgt:
-a)
-
-Departementssekretariat
-
-b)
-
-Amt für Justizvollzug
-
-c)
-
-Kantonspolizei
-
-d)
-
-Amt für Polizeiwesen und Zivilrecht
-
-e)
-
-Strassenverkehrsamt
-
-f)
-
-Amt für Militär und Zivilschutz
-
-g)
-
-Gesundheitsamt
-
-h)
-
-Staatsanwaltschaft
-
+Das Departement für Justiz, Sicherheit und Gesundheit gliedert 2) sich wie
+folgt:
+a) Departementssekretariat
+b) Amt für Justizvollzug
+c) Kantonspolizei
+d) Amt für Polizeiwesen und Zivilrecht
+e) Strassenverkehrsamt
+f) Amt für Militär und Zivilschutz
+g) Gesundheitsamt
+h) Staatsanwaltschaft
 Dem Departement für Justiz, Sicherheit und Gesundheit sind zugewiesen:
-a)
+a) Psychiatrische Dienste Graubünden
+b) Gebäudeversicherungsanstalt
 
-Psychiatrische Dienste Graubünden
+1) Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
+2) Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
 
-b)
+1.01.2010
 
-Gebäudeversicherungsanstalt
+11
+
+170.310
+
+Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 
 3.
 
 ERZIEHUNGS-, KULTUR- UND UMWELTSCHUTZDEPARTEMENT
 
-Das Erziehungs-, Kultur- und Umweltschutzdepartement gliedert 13 sich wie folgt:
-a)
-
-Departementsdienste (inkl. Stabsstelle für Chancengleichheit von Frau und Mann)
-
-b)
-
-Amt für Volksschule und Sport
-
-c)
-
-Amt für Höhere Bildung
-
-d)
-
-Amt für Berufsbildung
-
-e)
-
-Amt für Kultur
-
-f)
-
-Amt für Natur und Umwelt
-
+Das Erziehungs-, Kultur- und Umweltschutzdepartement gliedert 1) sich
+wie folgt:
+a) Departementsdienste (inkl. Stabsstelle für Chancengleichheit von
+Frau und Mann)
+b) Amt für Volksschule und Sport
+c) Amt für Höhere Bildung
+d) Amt für Berufsbildung
+e) Amt für Kultur
+f) Amt für Natur und Umwelt
 Dem Erziehungs-, Kultur- und Umweltschutzdepartement sind zugewiesen:
-a)
-
-Bildungszentrum Gesundheit und Soziales
-
-b)
-
-Pädagogische Hochschule
-
-c)
-
-14 Hochschule für Technik und Wirtschaft
+a) Bildungszentrum Gesundheit und Soziales
+b) Pädagogische Hochschule
+c) 2)Hochschule für Technik und Wirtschaft
 
 4.
 
 DEPARTEMENT FÜR FINANZEN UND GEMEINDEN
 
-Das Departement für Finanzen und Gemeinden gliedert 15 sich wie folgt:
-a)
-
-Departementssekretariat
-
-b)
-
-Amt für Schätzungswesen
-
-c)
-
-Finanzverwaltung
-
-d)
-
-Personal- und Organisationsamt
-
-e)
-
-Steuerverwaltung
-
-f)
-
-Amt für Informatik
-
-g)
-
-Amt für Gemeinden
-
-h)
-
-Finanzkontrolle
-
+Das Departement für Finanzen und Gemeinden gliedert 3) sich wie folgt:
+a) Departementssekretariat
+b) Amt für Schätzungswesen
+c) Finanzverwaltung
+d) Personal- und Organisationsamt
+e) Steuerverwaltung
+f) Amt für Informatik
+g) Amt für Gemeinden
+h) Finanzkontrolle
 Dem Departement für Finanzen und Gemeinden ist zugewiesen:
-–
-
-Kantonale Pensionskasse
+– Kantonale Pensionskasse
 
 5.
 
 BAU-, VERKEHRS- UND FORSTDEPARTEMENT
 
-Das Bau-, Verkehrs- und Forstdepartement gliedert 16 sich wie folgt:
-a)
+Das Bau-, Verkehrs- und Forstdepartement gliedert 4) sich wie folgt:
+a) Departementssekretariat
+b) Hochbauamt
+c) Amt für Energie und Verkehr
+1) Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
+2) Fassung gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
+3) Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
+4) Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
 
-Departementssekretariat
+12
 
-b)
+1.01.2010
 
-Hochbauamt
+Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 
-c)
+170.310
 
-Amt für Energie und Verkehr
-
-d)
-
-Tiefbauamt
-
-e)
-
-Amt für Wald
-
-f)
-
-Amt für Jagd und Fischerei
-
+d) Tiefbauamt
+e) Amt für Wald
+f) Amt für Jagd und Fischerei
 Dem Bau-, Verkehrs- und Forstdepartement ist zugewiesen:
-–
-
-Bildungszentrum für Wald Maienfeld
+– Bildungszentrum für Wald Maienfeld
 
 6.
 
 STANDESKANZLEI
 
 Die Standeskanzlei gliedert sich wie folgt:
-a)
-
-Führungsunterstützung
-
-b)
-
-Allgemeine Dienste
-
-c)
-
-17 Sekretariat Kanzleidirektion
-
-d)
-
-Ratssekretariat
-
+a) Führungsunterstützung
+b) Allgemeine Dienste
+c) 1)Sekretariat Kanzleidirektion
+d) Ratssekretariat
 Der Standeskanzlei ist zugewiesen:
-–
+– Datenschutzaufsichtsstelle
 
-Datenschutzaufsichtsstelle
+1) Fassung gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
 
-Endnoten
-1
-
-BR 110.100
-
-2
-
-BR 170.300
-
-3
-
-AGS 1986, 1740 und Änderungen gemäss Register AGS; BR 170.325
-
-4
-
-AGS 1995, 3274; BR 170.600
-
-5
-
-Im BR nicht publiziert; AGS 2006, KA 4280
-
-6
-
-BR 170.300
-
-7
-
-1. Januar 2007
-
-8
-
-Einfügung gemäss Art. 8 Ziff. 1 Honorarverordnung; BR 310.250; am 1. April 2009 in Kraft getreten.
-
-9
-
-Einfügung gemäss Art. 8 Ziff. 1 Honorarverordnung; BR 310.250; am 1. April 2009 in Kraft getreten.
-
-10
-
-Neue Bezeichnung "Energieeffizienz", vgl. RB-Nr. 630 vom 22. Mai 2007
-
-11
-
-Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
-
-12
-
-Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
+1.01.2010
 
 13
-
-Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
-
-14
-
-Fassung gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
-
-15
-
-Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
-
-16
-
-Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
-
-17
-
-Fassung gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
