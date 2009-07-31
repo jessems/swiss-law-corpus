@@ -1,434 +1,590 @@
 ---
 jurisdiction: "BS"
 number: "446.110"
-title: "Ordnung für das Bachelorstudium Theologie an der Theologischen Fakultät der Universität Basel"
+title: "Ordnung für die Bachelor- und Masterstudiengänge an der Theologischen Fakultät der Universität Basel"
 lang: "de"
-version: "2004-05-27"
-source: "https://www.lexfind.ch/tolv/15783/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/15784/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3692"
 format: "pdf"
 ---
 
-Theol. Fakultät: BachelorstudienO
+Theol. Fak.: Bachelor- und MasterstudienO
 
 446.110
 
-Ordnung für das Bachelorstudium Theologie
+Ordnung
+CS 2009-039
+für die Bachelor- und Masterstudiengänge
 an der Theologischen Fakultät der Universität Basel
-Vom 9. Februar 2004
-Vom Universitätsrat genehmigt am 25. März 2004
-Die Theologische Fakultät der Universität Basel erlässt gestützt auf
-§ 15 lit. d des Universitätsstatuts vom 6. März 19961) die folgende Studienordnung2).
+Vom 15. Dezember 2008
+Vom Universitätsrat genehmigt am 22. Dezember 2008.
+Die Theologische Fakultät der Universität Basel erlässt unter Vorbehalt der Genehmigung durch den Universitätsrat, gestützt auf § 16 lit. d
+des Statuts der Universität Basel vom 12. Dezember 20071), die folgende Ordnung.
 
-i. allgemeine bestimmungen
+I. Allgemeines
 Zweck und Geltungsbereich
-§ 1. Diese Ordnung regelt den Bachelorstudiengang Theologie an
-der Theologischen Fakultät (im Folgenden: Fakultät) der Universität
-Basel.
+§ 1. Diese Ordnung regelt die in § 5 genannten Bachelor- und Masterstudiengänge an der Theologischen Fakultät (im Folgenden: Fakultät)
+der Universität Basel.
 2
-Sie gilt für alle Studierenden, die an der Universität Basel Theologie
-im Bachelorstudiengang studieren.
-3
-Einzelheiten des Studiums sind in der Wegleitung für das Bachelorund Masterstudium Theologie (im Folgenden: Wegleitung) geregelt.
-Die Wegleitung wird von der Fakultät erlassen.
+Die Fakultät erlässt in Ergänzung zu dieser Ordnung für jeden Studiengang einen Studienplan. Diese sind integrierter Bestandteil dieser
+Ordnung und werden in den Anhängen aufgeführt.2)
 Verliehene Grade
-§ 2. Die Fakultät verleiht für ein bestandenes Bachelorstudium Theologie den Grad eines «Bachelor of Theology».
+§ 2. Die Fakultät verleiht für ein bestandenes Bachelorstudium den
+Grad «Bachelor of Theology».
+2
+Die Fakultät verleiht für ein bestandenes Masterstudium den Grad
+«Master of Theology». Wird eine Vertiefungsrichtung gemäss Studienplan studiert, so folgt dem verliehenen Grad die Nennung der Vertiefungsrichtung.
 Zulassung zum Studium
 § 3. Die Voraussetzungen und das Verfahren für die Zulassung zum
 Studium sind in der Studierenden-Ordnung der Universität Basel vom
-27. Oktober 1999 geregelt.
+18. Mai 2005 sowie in den vom Rektorat erlassenen Zulassungsrichtlinien geregelt. Sowohl für das Bachelor- als auch für das Masterstudium
+in Theologie ist der Nachweis ausreichender Deutschkenntnisse gemäss § 14 Abs. 2 der Studierenden-Ordnung zu erbringen.
 2
-Studierende, die an einer anderen Universität oder Hochschule vom
-Studium der Theologie ausgeschlossen worden sind, sind in der Regel
-auch vom Bachelorstudium Theologie an der Universität Basel ausgeschlossen.
-3
-Das Rektorat eröffnet den Studienanwärterinnen und Studienanwärtern den Entscheid über die Zulassung oder Nichtzulassung mittels
-Verfügung.
-Studienbeginn
-§ 4. Das Bachelorstudium beginnt in der Regel im Wintersemester.
-
+Die Zulassung zum Masterstudium Theologie setzt grundsätzlich
+einen dem Bachelor of Theology der Universität Basel äquivalenten
+Abschluss im Umfang von 180 Kreditpunkten voraus, welcher an einer
+von der Universität Basel anerkannten Hochschule erworben wurde.
+Allfällige nähere Zulassungskriterien sind in den jeweiligen Studienplänen geregelt.
 1)
 2)
 
 SG 440.110.
-Diese O wird nach Erlass der Richtlinien der SUK zur Umsetzung der Bologna-Deklaration an den Schweizer Universitäten entsprechend angepasst.
+§ 1 Abs. 2: Die Anhänge werden hier nicht abgedruckt. Sie können auf der
+Homepage der Universität Basel http://www.unibas.ch unter «Dokumente»
+und «Rechtserlasse» eingesehen werden.
 
 1
-1. 10. 2004 68
+1. 1. 2010 83
 
 446.110
 
 Fakultäten
 
-ii. studium
-Studienaufbau und Kreditpunkte
-§ 5. Das Bachelorstudium umfasst 180 Kreditpunkte (im Folgenden:
-KP), was einer Regelstudienzeit von drei Jahren im Vollzeitstudium
-entspricht. Bei einem Teilzeitstudium verlängert sich die Studiendauer
+3
+
+Die Zulassung zum Masterstudium Theologie erfolgt auf Antrag der
+Prüfungskommission der Theologischen Fakultät durch das Rektorat.
+4
+Inhaberinnen und Inhaber eines Bachelorabschlusses in der Studienrichtung Theologie einer schweizerischen universitären Hochschule
+werden zum Masterstudium in Theologie ohne zusätzliche Anforderungen zugelassen. Die Prüfungskommission der Fakultät kann jedoch
+den Abschluss des Masterstudiums vom Nachweis zusätzlicher Kenntnisse und Fähigkeiten abhängig machen, die im absolvierten Bachelorstudium nicht erworben worden sind. Der Umfang der fehlenden Studienleistungen wird in Kreditpunkten festgelegt und als Auflage verfügt.
+5
+Bei allen übrigen Bachelorabschlüssen einer anerkannten Hochschule wird die Äquivalenz zum Bachelor of Theology der Universität
+Basel von der Prüfungskommission der Fakultät inhaltlich überprüft.
+6
+Wird ein Bachelorabschluss von der Prüfungskommission der Fakultät nur teilweise als äquivalent anerkannt, kann der Abschluss des Masterstudiums vom Nachweis zusätzlicher Kenntnisse und Fähigkeiten
+abhängig gemacht werden, die im absolvierten Bachelorstudium nicht
+erworben worden sind. Der Umfang der fehlenden Studienleistungen
+wird in Kreditpunkten festgelegt und als Auflage verfügt. Eine Zulassung zum Masterstudium mit Auflagen gemäss § 16 Abs. 4 der Studierenden-Ordnung ist nur möglich, wenn die Auflagen insgesamt nicht
+mehr als 30 Kreditpunkte betragen.
+7
+Wird ein Bachelorabschluss für die Zulassung zum Masterstudium
+nicht als äquivalent beurteilt, kann die Prüfungskommission der Fakultät eine Zulassung zur Vorbereitung auf das Masterstudium beantragen, damit die fehlenden Kenntnisse und Fähigkeiten erworben werden können. Das Rektorat kann eine bedingte Zulassung beschliessen.
+Dabei gelten sinngemäss die Bestimmungen für Gaststudierende gemäss § 15 Abs. 2 der Studierenden-Ordnung.
+8
+Studierende, die an einer anderen Universität oder Hochschule vom
+Weiterstudium in Theologie oder in einem vergleichbaren Studiengang
+ausgeschlossen worden sind, werden weder zum Bachelor- noch zum
+Masterstudium in Theologie an der Universität Basel zugelassen.
+9
+Den Betroffenen wird der Zulassungsentscheid mittels Verfügung
+mitgeteilt. Die Zulassungsverfügung wird vom Rektorat erlassen.
+10
+Das Bachelor- bzw. das Masterstudium kann im Herbst- oder im
+Frühjahrsemester begonnen werden.
+
+II. Studium
+Umfang der Studiengänge
+§ 4. Für das Bestehen des Bachelorstudiums sind insgesamt 180 Kreditpunkte zu erwerben. Dies entspricht einer Regelstudienzeit von drei
+Jahren. Bei einem Teilzeitstudium verlängert sich die Studiendauer
 entsprechend.
-2
-Die Berechnung der Kreditpunkte richtet sich nach dem «European
-Credit Transfer System» (ECTS). Die Anzahl KP pro Lehrveranstaltung entspricht dem realen Lernaufwand für die Studierenden. Als
-Richtwert wird ein KP für 30 Stunden studentischer Arbeitszeit einer
-bzw. eines durchschnittlichen Studierenden vergeben.
-3
-Die Fakultätsversammlung genehmigt jedes Semester die Anzahl der
-in den Lehrveranstaltungen erwerbbaren KP für das Bachelorstudium
-Theologie.
-Module
-§ 6. Das Studium ist in Module gegliedert. Dabei versteht sich ein
-Modul als Zusammenfassung einer oder mehrerer Lehrveranstaltungen, deren innere Kohärenz sich aus den Studienzielen ergibt.
 
 2
 
-Theol. Fakultät: BachelorstudienO
+Theol. Fak.: Bachelor- und MasterstudienO
 
 446.110
 
-Aufbau des Bachelorstudiums
-§ 7. Das Bachelorstudium Theologie besteht aus folgenden Modulen:
-a) Modul Einführung Theologie (ETh)
-b) Module Altes Testament 1 und 2 (AT 1 und AT 2)
-c) Module Neues Testament 1 und 2 (NT 1 und NT 2)
-d) Modul Methoden Bibelwissenschaften (MBW)
-e) ein Modul nach Wahl aus Modul Altes Testament 3 (AT 3) oder
-Modul Neues Testament 3 (NT 3)
-f) Modul Kirchen- und Theologiegeschichte 1 (KG 1) sowie zwei
-Module nach Wahl aus den Modulen Kirchen- und Theologiegeschichte 2, 3 und 4 (KG 2, KG 3 und KG 4)
-g) Module Systematische Theologie 1, 2 und 3 (ST 1, ST 2 und ST 3)
-sowie ein Modul nach Wahl der Module Systematische Theologie/
-Dogmatik 1 und 2 (ST/D 1 und ST/D 2) oder der Module Systematische Theologie/Ethik 1 und 2 (ST/E 1 und ST/E 2).
-h) Module Praktische Theologie 1, 2 und 3 (PT 1, PT 2 und PT 3)
-i) Modul Religionswissenschaft für Theologinnen und Theologen 1
-(RWTh 1)
-j) Modul Ökumene- und Missionswissenschaft 1 (ÖM 1)
-k) Modul Jüdische Studien für Theologinnen und Theologen 1
-(JSTh 1)
-l) Modul Gender Studies für Theologinnen und Theologen (GSTh)
-sowie aus der Bachelorarbeit mit Kolloquium (BA) und dem Wahlbereich.
 2
-Die Pflicht- und Wahllehrveranstaltungen der Module mit Angabe
-der damit erwerbbaren KP werden im Vorlesungsverzeichnis publiziert.
+
+Für das Bestehen des Masterstudiums sind zusätzlich zum Bachelor
+je nach Studiengang zwischen 90 und 120 Kreditpunkte zu erwerben.
+Dies entspricht einer Regelstudienzeit von eineinhalb bis zwei Jahren.
+Bei einem Teilzeitstudium verlängert sich die Studiendauer entsprechend.
 3
-Studierende haben die Möglichkeit, in Rücksprache mit den modulverantwortlichen Dozierenden bei der Prüfungskommission zu beantragen, dass einzelne Studienleistungen oder ganze Module durch
-andere, gleichwertige Studienleistungen ersetzt werden («learning
-contract»).
+Die Berechnung der Kreditpunkte richtet sich nach dem European
+Credit Transfer and Accumulation System ECTS. Die Anzahl Kreditpunkte (KP) pro Lehrveranstaltung entspricht dem realen Lernaufwand für die Studierenden. Als Richtwert wird ein KP für 30 Stunden
+studentischer Arbeitszeit einer bzw. eines durchschnittlichen Studierenden vergeben.
+4
+Die Leistungsüberprüfungen mit Angabe der erwerbbaren Kreditpunkte werden im Vorlesungsverzeichnis bekannt gegeben.
+5
+Die Prüfungskommission genehmigt jedes Semester die Anzahl der
+in den Lehrveranstaltungen erwerbbaren Kreditpunkte für alle Bachelor- und Masterstudiengänge an der Theologischen Fakultät der Universität Basel.
+Studiengänge
+§ 5. Die Fakultät bietet folgenden Bachelorstudiengang an (B Th):
+a) Bachelor of Theology
+2
+Die Fakultät bietet folgenden Masterstudiengang an (M Th):
+a) Master of Theology
+Studienpläne
+§ 6. Die Fakultät erlässt für jeden Studiengang einen Studienplan.
+Diese werden vom Universitätsrat genehmigt.
+2
+Die Studienpläne regeln:
+a) nähere Zulassungsregeln,
+b) die Vertiefungsrichtungen,
+c) den Aufbau des Studiengangs in Modulen. Ein Modul versteht sich
+als Zusammenfassung einer oder mehrerer Lehrveranstaltungen,
+deren innere Kohärenz sich aus den Studienzielen ergibt,
+d) den Umfang des jeweiligen Wahlbereichs,
+e) die Zuweisung der Leistungsüberprüfungsformen in den Modulen
+gemäss dieser Ordnung,
+f) Anforderungen zum Bestehen des Studiums,
+g) Berechnung der Abschlussnote
+3
+In Ergänzung zu den Studienplänen werden in der Wegleitung die
+Pflichtlehrveranstaltungen innerhalb der Module bekannt gegeben.
+Die Wegleitungen werden von der Fakultät genehmigt.
+4
+Weitere Einzelheiten werden im elektronischen Vorlesungsverzeichnis bekannt gegeben.
+5
+Die Wegleitungen der Studiengänge dürfen keine Auswahlkriterien
+oder -verfahren einführen, die über die dieser Ordnung oder des jeweiligen Studienplans hinausgehen. Im Streitfall gehen die Bestimmungen
+in der Ordnung und den Studienplänen denjenigen der Reglemente
+vor.
 
 3
-1. 10. 2004 68
+1. 1. 2010 83
 
 446.110
 
 Fakultäten
 
-Bestehen des Bachelorstudiums
-§ 8. Das Bachelorstudium ist bestanden, wenn folgende KP erworben sind:
-a) 3 KP aus dem Modul ETh
-b) 8 KP aus dem Modul AT 1
-c) 6 KP aus dem Modul AT 2
-d) 8 KP aus dem Modul NT 1
-e) 8 KP aus dem Modul NT 2
-f) 8 KP aus dem Modul MBW
-g) 10 KP wahlweise aus dem Modul AT 3 oder dem Modul NT 3
-h) 12 KP aus dem Modul KG 1
-i) je 6 KP aus zwei der Module KG 2, KG 3 und KG 4
-j) 6 KP aus dem Modul ST 1
-k) 9 KP aus dem Modul ST 2
-l) 9 KP aus dem Modul ST 3
-m) 10 KP wahlweise aus einem der Module ST/D 1, ST/D 2, ST/E 1
-oder ST/E 2
-n) 6 KP aus dem Modul PT 1
-o) 6 KP aus dem Modul PT 2
-p) 6 KP aus dem Modul PT 3
-q) 7 KP aus dem Modul RWTh 1
-r) 7 KP aus dem Modul ÖM 1
-s) 5 KP aus dem Modul JSTh 1
-t) 3 KP aus dem Modul GSTh
-u) 10 KP aus der Bachelorarbeit mit Kolloquium (BA)
-v) 21 KP aus dem Wahlbereich, bestehend aus Modulen und/oder
-Lehrveranstaltungen in- oder ausserhalb der Theologie, wobei
-mindestens 6 KP ausserhalb der Theologie erworben werden müssen
+Gliederung
+§ 7. Das Bachelorstudium gliedert sich in:
+a) Module des Studiengangs im Umfang von mind. 154 KP,
+b) die Bachelorarbeit im Umfang von 10 KP und
+c) einen Wahlbereich im Umfang von 16 KP, davon mind. 6 KP ausserfakultär.
 2
-Einzelheiten hierzu sind in der Wegleitung ausgeführt.
+Das Masterstudium gliedert sich in:
+a) Module des Studiengangs im Umfang der Vorgaben des jeweiligen
+Studienplans,
+b) die Masterarbeit im Umfang von 20 KP und
+c) einen Wahlbereich im Umfang der Vorgaben des jeweiligen Studienplans, davon mind. 6 KP ausserfakultär.
 3
-Die Leistungsüberprüfungen der Lehrveranstaltungen in Disziplinen ausserhalb der Theologie erfolgen nach Massgabe der entsprechenden Studienordnung. Die Leistungsüberprüfungen der Lehrveranstaltungen an anderen Theologischen Fakultäten erfolgen entweder
-als Mobilitätsprüfungen an der entsprechenden Fakultät oder im Rahmen einer regulären Modulprüfung an der Theologischen Fakultät der
-Universität Basel entsprechend einer im Voraus zwischen Studierenden und verantwortlichen Dozierenden getroffenen Vereinbarung.
+Die Zuordnung von Kreditpunkten richtet sich nach folgenden
+Richtwerten:
+a) Grundkurs: 3 KP
+b) Vorlesung: 3 KP
+c) Proseminar und Seminar: 3 KP
+d) Proseminararbeit: 3 KP
+e) Seminararbeit: 5 KP
+f) Übung: 3 KP
+g) Kolloquium: 3 KP
+h) Sprachkurs: 4–6 KP
+i) Sprachlektüre: 3 KP
+j) Exkursionen: 2–4 KP
+k) Modulprüfung: 2 KP
+l) Bachelorarbeit und Kolloquium: 10 KP
+m) Masterarbeit und Kolloquium: 20 KP
 4
-Falls ausreichende Kenntnisse der Sprachen Latein, Griechisch und/
-oder Hebräisch nachgewiesen werden können, entfällt das Obligatorium der entsprechenden Sprachkurse (Module AT 2, NT 2 und KG 1)
-und die dafür vorgesehenen KP werden der bzw. dem Studierenden
-gutgeschrieben.
-
-4
-
-Theol. Fakultät: BachelorstudienO
-
-446.110
-
+Die Zuordnung von Kreditpunkten bei studentischen Leistungen
+wie insbesondere
+a) begleitetes Selbststudium,
+b) Mitarbeit an einem Forschungsprojekt,
+c) Praktika
+erfolgt auf der Grundlage eines von der jeweiligen Prüfungskommission genehmigten Studienvertrags gemäss § 14 dieser Ordnung zwischen Studierenden und Dozierenden.
 5
-
-Die Gesamtnote des Bachelorstudiums wird aus den während des
-Bachelorstudiums erbrachten, benoteten Studienleistungen aus den
-Modulen gemäss Abs. 1 lit. b bis t sowie der Bachelorarbeit mit Kolloquium errechnet, gewichtet entsprechend den durch die jeweilige Studienleistung erworbenen KP, wobei die Note der Bachelorarbeit mit
-Kolloquium doppelt gewichtet wird.
-6
-Ist die Note höchstens zweier Module gemäss Abs. 5 lit. a ungenügend, die Gesamtnote des Bachelorstudiums jedoch genügend, so werden die Kreditpunkte der Module mit ungenügender Note dennoch erworben. Ausgenommen von der Kompensationsmöglichkeit sind die
-Module AT 2 (Hebräisch), NT 2 (Griechisch) und KG 1 (Einführung
-KG inkl. Latein).
-7
-Studierenden, welche das Bachelorstudium bestanden haben, wird
-der Grad eines «Bachelor of Theology» verliehen und ein entsprechendes Zeugnis ausgestellt. Es enthält Angaben über erworbene KP und
-alle Studienleistungen sowie die Gesamtnote. Das Zeugnis wird von
-der Dekanin bzw. dem Dekan unterschrieben und mit dem Stempel der
-Fakultät versehen.
-
-iii. leistungsüberprüfungen
-Erwerb von Kreditpunkten
-§ 9. KP werden durch genügende studentische Leistungen erworben.
-Sie werden vergeben für:
-a) benotete Modulprüfungen
-b) nicht benotete Leistungsüberprüfungen von Studienleistungen
-c) Bachelorarbeit mit Kolloquium
-Benotete Modulprüfungen
-§ 10. Die Module gemäss § 8 Abs. 1 lit. b bis t sowie im Wahlbereich
-als Ganze besuchte Module innerhalb der Theologie werden mit einer
-benoteten, mündlichen und/oder schriftlichen Modulprüfung überprüft. Einzelheiten sind in der Wegleitung geregelt.
-2
-Ausgenommen sind Leistungsüberprüfungen für auswärtige Mobilitätsstudierende, bei welchen Noten für einzelne Studienleistungen in
-allen Lehrveranstaltungen vergeben werden können.
-3
-Die Modulprüfungen finden in der Regel jährlich statt.
-4
-Die Durchführung und Bewertung der Modulprüfungen obliegt in
-der Regel der bzw. dem fachverantwortlichen Dozierenden.
-5
-Die mündliche Modulprüfung dauert 20 bis 40 Minuten und findet in
-der Gegenwart einer fachlich qualifizierten Beisitzerin bzw. eines Beisitzers statt. Sie erfolgt durch:
-a) mündliche Überblicksprüfung mit oder ohne Spezialgebiet
-b) Präsentation einer von der Kandidatin bzw. dem Kandidaten verfassten schriftlichen Arbeit (Seminararbeit, freie schriftliche Arbeit, Thesenpapier, Essay o.ä.) mit anschliessender Disputation
-c) Präsentation eines Portfolios mit Kolloquium
-
-5
-1. 10. 2004 68
-
-446.110
-
-Fakultäten
-
-6
-
-Die schriftliche Modulprüfung erfolgt durch eine zwei- bis dreistündige Klausur oder eine schriftliche Arbeit (Seminararbeit, freie schriftliche Arbeit, Essay).
-7
-Inhalt, Umfang und Durchführung der Modulprüfungen sind in der
-Wegleitung festgelegt. Bestehen alternative Überprüfungsformen,
-wird die Wahl bei der Anmeldung zur Leistungsüberprüfung schriftlich
-festgehalten.
-8
-Eine nicht bestandene benotete Modulprüfung kann einmal wiederholt werden. Das wiederholte Nichtbestehen einer benoteten Modulprüfung führt unter Vorbehalt von § 8 Abs. 6 zum Ausschluss vom Bachelorstudium in Theologie. In den nicht kompensierbaren Modulen
-kann die Prüfungskommission auf Antrag eine zweite Wiederholungsmöglichkeit gewähren.
-Nicht benotete Leistungsüberprüfungen von Studienleistungen
-§ 11. Die Leistungsüberprüfung der Lehrveranstaltung des Moduls
-Einführung Theologie (ETh) sowie von einzelnen Studienleistungen,
-welche im Wahlbereich angerechnet werden können, findet durch nicht
-benotete Leistungsüberprüfungen statt.
-2
-Ausgenommen sind Leistungsüberprüfungen für auswärtige Mobilitätsstudierende. Für diese können Noten vergeben werden.
-3
-Die nicht benoteten Leistungsüberprüfungen erfolgen:
-a) in Vorlesungen durch mündliche Prüfungen,
-b) in interaktiven Veranstaltungen wie Grundkursen, Seminaren
-oder Übungen insbesondere durch Referate, Protokolle, Essays
-oder Arbeitsblätter,
-c) bei individueller Lektüre sowie freien schriftlichen Arbeiten.
-4
-Form, Umfang und Zeitpunkt der Leistungsüberprüfungen in Lehrveranstaltungen werden zu Beginn der Lehrveranstaltungen von den
-betreffenden Dozierenden bekannt gegeben.
-5
-Individuelle Lektüre sowie freie schriftliche Arbeiten werden entsprechend einer im Voraus zwischen Studierenden und verantwortlichen Dozierenden getroffenen Vereinbarung überprüft.
-6
-Die Leistungsüberprüfungen liegen in der Verantwortung der für die
-Lehrveranstaltung zuständigen Dozierenden.
-7
-Nicht benotete Leistungsüberprüfungen in Lehrveranstaltungen
-werden mit bestanden/nicht bestanden (pass/fail) bewertet.
-8
-Allfällige Wiederholungsmöglichkeiten nicht bestandener Leistungsüberprüfungen werden den betroffenen Studierenden mit dem
-Entscheid über das Nichtbestehen mitgeteilt.
-
-6
-
-Theol. Fakultät: BachelorstudienO
-
-446.110
-
-Bachelorarbeit mit Kolloquium
-§ 12. Vor Abschluss des Bachelorstudiums ist zu einem frei gewählten Thema eine Bachelorarbeit zu schreiben. Die Bachelorarbeit dokumentiert eine eigenständige, wissenschaftliche Auseinandersetzung
-mit einer selbst gewählten Fragestellung der Theologie.
-2
-Die Studentin bzw. der Student wählt sich für die Betreuung der Bachelorarbeit eine habilitierte oder gleichwertig qualifizierte Dozentin
-bzw. einen Dozenten der Fakultät und vereinbart mit dieser bzw. diesem das Thema der Bachelorarbeit.
-3
-Die Bachelorarbeit umfasst höchstens 40 Seiten und ist innert sechs
-Wochen zu verfassen. In begründeten Ausnahmefällen kann die zuständige Dozentin bzw. der zuständige Dozent die Frist auf höchstens
-zehn Wochen verlängern. Bei Überschreiten der Frist gilt die Arbeit als
-nicht bestanden.
-4
-Die Bachelorarbeit ist in deutscher Sprache abzufassen. Mit Zustimmung der Prüfungskommission ist auch eine andere Sprache zulässig.
-5
-Die Bachelorarbeit wird zweifach schriftlich begutachtet und benotet. Das Erstgutachten übernimmt die zuständige Dozentin bzw. der zuständige Dozent. Die Prüfungskommission ernennt die Zweitgutachterin bzw. den Zweitgutachter.
-6
-Über die angenommene Bachelorarbeit führen die zuständige Dozentin bzw. der zuständige Dozent und eine Dozentin bzw. ein Dozent
-aus einem anderen theologischen Fachbereich mit der Kandidatin bzw.
-dem Kandidaten ein interdisziplinäres Kolloquium durch. Mit Zustimmung der Kandidatin bzw. des Kandidaten kann das Kolloquium öffentlich stattfinden.
-7
-Das Kolloquium besteht aus einem Kurzreferat der Kandidatin bzw.
-des Kandidaten über die Bachelorarbeit sowie einer Disputation mit
-den Dozierenden und dauert 45 Minuten. Das Kolloquium wird benotet.
-8
-Die Note der Bachelorarbeit errechnet sich zu je einem Drittel aus
-den Noten der beiden Gutachten zur Bachelorarbeit und der Note des
-Kolloquiums.
-9
-Eine nicht bestandene Bachelorarbeit kann einmal mit einem neuen
-Thema wiederholt werden. Das wiederholte Nichtbestehen führt zum
-Ausschluss vom Studium der Theologie an der Universität Basel.
-
-7
-1. 10. 2004 68
-
-446.110
-
-Fakultäten
-
-Leistungsbewertung
-§ 13. Leistungsüberprüfungen im Bachelorstudium werden durch bestanden/nicht bestanden («pass/fail») oder mit den folgenden Noten
-beurteilt:
-a) 6 (ausgezeichnet)
-b) 5,5 (sehr gut)
-c) 5 (gut)
-d) 4,5 (befriedigend)
-e) 4 (genügend)
-f) 3,5 (nicht mehr genügend)
-g) 3 (ungenügend)
-h) 2 (schwach)
-i) 1 (sehr schwach)
-2
-Noten unter 4 gelten als nicht bestanden.
-3
-Ergibt die Mittelung von Noten eine Viertel- oder Dreiviertelnote,
-wird die Durchschnittsnote auf die nächstbessere Halbnote aufgerundet.
-Einsichtsrecht
-§ 14. Nach Abschluss schriftlicher Leistungsüberprüfungen wird der
-Kandidatin bzw. dem Kandidaten auf Verlangen Einsicht gewährt.
-Verschiebung, Verhinderung und Fernbleiben
-§ 15. Studierende müssen sich für die Leistungsüberprüfungen anmelden. Ein Antrag auf Verschiebung von Leistungsüberprüfungen
-oder Abgabeterminen ist unter Angabe triftiger Gründe schriftlich
-spätestens drei Wochen vor dem jeweiligen Prüfungs- bzw. Abgabetermin bei der Prüfungskommission der Fakultät einzureichen.
-2
-Bei Verhinderung aus gesundheitlichen Gründen ist der Prüfungskommission ein ärztliches Zeugnis vorzulegen. Diese legt möglichst
-bald einen Termin für die Nachprüfung fest.
-3
-Bleibt eine Studentin oder ein Student entgegen den Voraussetzungen von Abs. 1 oder Abs. 2 einer Prüfung fern, so gilt die Prüfung als
-nicht bestanden (fail) bzw. wird mit der Note 1,0 bewertet.
-Unlauteres Prüfungsverhalten
-§ 16. Falls eine Studentin oder ein Student eine Leistungsüberprüfung mit unlauteren Mitteln beeinflusst oder zu beeinflussen versucht,
-gilt die betreffende Leistungsüberprüfung als nicht bestanden («fail»)
-bzw. wird mit der Note 1,0 bewertet.
-2
-Das Einreichen eines Plagiats, auch eines teilweisen, insbesondere
-die Verwertung von Arbeiten Dritter unter Anmassung der Autorenschaft, führt zum Nichtbestehen der betreffenden Arbeit.
-
-8
-
-Theol. Fakultät: BachelorstudienO
-
-446.110
-
-Anrechnung von externen Studien- und Prüfungsleistungen
-§ 17. Über die Anrechnung von Studien- und Prüfungsleistungen,
-welche in einem anderen Studiengang oder an einer anderen Hochschule erbracht wurden bzw. werden, sowie über die Anrechnung von
-Kreditpunkten, welche in einem anderen Studiengang oder an einer
-anderen Hochschule erworben wurden bzw. werden, entscheidet die
-Prüfungskommission.
-2
-Für die Anrechnung von Studien- und Prüfungsleistungen auf der
-Ebene ganzer Module oder von Einzelveranstaltungen in Studiengängen mit Koordinationsvereinbarungen (insbesondere Zürich und
-Bern) ist kein Gesuch erforderlich.
-3
-Den Betroffenen wird die Anrechnung von externen Studien- und
-Prüfungsleistungen sowie von Kreditpunkten mittels Verfügung mitgeteilt. Die Anrechnungsverfügung ergeht vom Dekanat.
-
-iv. zuständigkeiten
-Prüfungskommission
-§ 18. Der Prüfungskommission gehören an:
-a) alle Inhaberinnen und Inhaber hauptamtlicher Professuren sowie
-alle an der jeweiligen Prüfung beteiligten Dozierenden
-b) eine Vertreterin bzw. ein Vertreter der Lehrbeauftragten und wissenschaftlichen Mitarbeiterinnen und Mitarbeiter und zwei
-Assistierende
-c) eine Vertreterin bzw. ein Vertreter der Studierenden (ohne Antrags- und Stimmrecht in Promotions- und Habilitationsverfahren)
-2
-Die Prüfungskommission nimmt die ihr in dieser Ordnung zugewiesenen Aufgaben wahr. Darüber hinaus entscheidet sie in allen Fragen
-der Leistungsüberprüfung, für welche diese Ordnung keine Bestimmungen enthält.
-Härtefälle
-§ 19. In Härtefällen kann die Dekanin bzw. der Dekan begründete
-Ausnahmen von den in dieser Ordnung genannten Regelungen gewähren, so weit diese grundsätzlich in die Kompetenz der Fakultät fallen.
-
-v. rechtsmittel
-Verfügungen und Rekurse
-§ 20. Verfügungen gemäss dieser Ordnung sind den Betroffenen von
-der zuständigen Stelle schriftlich und mit einer Rechtsmittelbelehrung
-versehen, mitzuteilen. Sie können gemäss § 27 des Universitätsgesetzes
-bei der vom Universitätsrat eingesetzten Rekurskommission angefochten werden.
-
-9
-1. 10. 2004 68
-
-446.110
-
-Fakultäten
-
-vi. übergangsbestimmungen
-§ 21. Diese Studienordnung gilt für alle Studierenden der Theologie,
-die ihr Studium an der Universität Basel im Wintersemester 2004/2005
-und später beginnen, wiederaufnehmen oder an die Universität Basel
-wechseln.
-2
-Studierende, welche nach der Studien- und Prüfungsordnung für den
-Lizentiatsstudiengang Theologie vom 11. Juni 2001 oder nach der
-Übergangsordnung für die propädeutische und die theologische Prüfung zur Erlangung der Wahlfähigkeit als Pfarrerin bzw. Pfarrer an der
-Theologischen Fakultät der Universität Basel vom 18. November 2002
-(im Folgenden: Übergangsordnung) studieren, können bis zum 1. März
-2005 bei der Dekanin bzw. dem Dekan beantragen, ihr Studium nach
-dieser neuen Ordnung fortzusetzen. Die Dekanin bzw. der Dekan entscheidet nach Rücksprache mit der Prüfungskommission. Die Studierenden geniessen dabei jedoch keine Vorrechte.
-3
-Bei Wiederaufnahme des Studiums oder Studienortwechsel an die
-Universität Basel können Studierende, welche ihr Studium gemäss der
-Prüfungsordnung der Theologischen Konkordatsprüfungsbehörde
-vom 23. September 1998 vor dem Wintersemester 2001/2002 begonnen
-haben, ihr Studium auf Antrag an die Prüfungskommission gemäss der
-Übergangsordnung fortsetzen.
-4
-Ein Übertritt aus dem Lizentiatsstudiengang oder dem Studiengang
-gemäss der Übergangsordnung ist nur in das Bachelorstudium möglich.
-Darüber hinausgehende Studienleistungen können jedoch für den Masterstudiengang angerechnet werden.
-5
-Die Prüfungskommission entscheidet über die Anrechnung der nach
-der bisherigen Studien- und Prüfungsordnung für den Lizentiatsstudiengang erbrachten Leistungen.
-
-vii. schlussbestimmungen
-Inkrafttreten
-§ 22. Diese Studien- und Prüfungsordnung ist zu publizieren; sie wird
-sofort wirksam.3)
-2
-Sie ersetzt die Studien- und Prüfungsordnung der Theologischen Fakultät der Universität Basel für den Lizentiatsstudiengang Theologie
-vom 11. Juni 2001.
-3
-Auf den gleichen Zeitpunkt wird die Ordnung der Theologischen Fakultät der Universität Basel für die Zwischenprüfung (propädeutische
-Prüfung) vom 16. Januar 1995 aufgehoben.
+Für tutorielle Tätigkeit, Tätigkeit in der studentischen Selbstverwaltung sowie andere organisatorische Gremienarbeit kann die Prüfungskommission auf Basis eines Studienvertrags gemäss § 14 dieser Ordnung bis zu 6 KP anrechnen.3)
 
 3)
 
-Wirksam seit 27. 5. 2004.
+4
+
+§ 7 Abs. 5: Für Tätigkeiten in der studentischen Selbstverwaltung gilt, dass max.
+6 KP für das Bachelor- und Masterstudium zusammen angerechnet werden
+können.
+
+Theol. Fak.: Bachelor- und MasterstudienO
+
+446.110
+
+Bestehen des Bachelor- bzw. des Masterstudiums
+§ 8. Das Bachelorstudium ist bestanden, wenn:
+a) In Modulen des Studiengang 154 KP gemäss den Vorgaben des
+Studienplans und 16 KP im Wahlbereich, davon mind. 6 KP ausserfakultär, erworben sind, sowie
+b) im Studiengang 10 KP aus einer Bachelorarbeit mit Kolloquium
+gemäss den Vorgaben des Studienplans erworben sind.
+2
+Das Masterstudium ist bestanden, wenn:
+a) in Modulen des Studiengangs die erforderlichen Kreditpunkte gemäss den Vorgaben des Studienplans,
+b) im Wahlbereich die zusätzlichen erforderlichen Kreditpunkte gemäss den Vorgaben des Studienplans, davon mind. 6 KP ausserfakultär,
+c) aus einer Masterarbeit mit Kolloquium 20 KP gemäss den Vorgaben des Studienplans erworben sind, sowie
+d) bei der Wahl einer Vertiefungsrichtung 12 KP aus den entsprechenden Modulen gewählt werden, und die Masterarbeit in der
+entsprechenden Vertiefungsrichtung geschrieben wird.
+
+III. Leistungsüberprüfungen
+Erwerb von Kreditpunkten
+§ 9. Kreditpunkte werden durch studentische Leistungen mit genügender Bewertung erworben, wobei für gleiche und ähnliche Studienleistungen nur einmal Kreditpunkte vergeben werden.
+2
+Die Überprüfung studentischer Leistungen in einer Lerneinheit erfolgt unabhängig von deren Zuordnung zu einem Studiengang für alle
+Studierenden nach den gleichen Prüfungsmodalitäten. Die Überprüfung studentischer Leistungen erfolgt somit durch anbieterbezogene
+Leistungsüberprüfungen oder durch studiengangseigene Leistungsüberprüfungen.4)
+3
+Die Überprüfung studentischer Leistungen erfolgt durch folgende
+Arten der Leistungsüberprüfung:
+a) Modulprüfungen
+b) mündliche und schriftliche Leistungsnachweise in oder nach einzelnen Lehrveranstaltungen
+c) Proseminararbeiten
+d) Seminararbeiten
+f) Leistungsüberprüfung gemäss Studienvertrag
+g) Bachelorarbeit mit Kolloquium
+h) Masterarbeit mit Kolloquium
+4)
+
+§ 9 Abs. 2: Eine studiengangseigene Leistungsüberprüfung kommt bei derjenigen Lehrveranstaltung zum Zuge, die aus dem eigenen Angebot des betreffenden Studiengangs stammt und deren Modalitäten die eigene Studienordnung
+bestimmt. Die anbieterbezogene Leistungsüberprüfung kommt bei Lehrveranstaltungen anderer Anbieter zum Zuge. Ihre Modalitäten bestimmt der jeweilige Anbieter.
+
+5
+1. 1. 2010 83
+
+446.110
+
+Fakultäten
+
+4
+
+Eine Übersicht über die Zuordnung der Leistungsüberprüfungsformen zu den Lehr- und Lernformen sowie dem damit verbundenen Erwerb von Kreditpunkten ist im Anh. 15) aufgeführt.
+Leistungsbewertung
+§ 10. Studentische Leistungen werden durch die Dozierenden entweder mit «bestanden» / «nicht bestanden» (pass / fail) oder mit einer
+Note bewertet.
+2
+Die Notenskala reicht von 6 bis 1, wobei 4 genügend ist.
+3
+Die Benotung erfolgt in ganzen oder halben Noten. Durchschnittsnoten werden mathematisch gerundet.
+4
+Zur Festlegung der Noten ist folgender Notenschlüssel zu verwenden:
+6 hervorragend
+5,5 sehr gut
+5 gut
+4,5 befriedigend
+4 genügend
+3,5–1 ungenügend
+5
+Notendurchschnitte werden auf zwei Kommastellen gerundet. Halbe
+Hundertstel werden aufgerundet. Ein Durchschnitt kleiner als 4 ist ungenügend.
+6
+Die Errechnung der Abschlussnote des Studiums ist im jeweiligen
+Studienplan geregelt. Die Abschlussnote wird auf eine Kommastelle
+gerundet. Halbe Zehntel werden aufgerundet.
+7
+Bei Wiederholung der Leistungsüberprüfungen gemäss § 11 Abs. 10,
+§ 12 Abs. 3, § 13 Abs. 3 und § 15 Abs. 8 zählt die bessere Note.
+Modulprüfungen
+§ 11. Modulprüfungen überprüfen die Inhalte eines Moduls.
+Modulprüfungen finden halbjährlich statt.
+3
+Die Anmeldung zu einer Modulprüfung erfolgt durch das Belegen.
+Eine Abmeldung hat bis eine Woche vor dem Prüfungstermin bei der
+zuständigen Dozentin bzw. dem zuständigen Dozenten zu erfolgen.
+4
+Die Durchführung obliegt dem bzw. der zuständigen Dozierenden.
+5
+Die Aufsicht über die Modulprüfungen obliegt dem Studiendekanat.
+6
+Die Dauer einer mündlichen Modulprüfung beträgt maximal 40 Minuten. Sie findet in Gegenwart einer fachlich qualifizierten Beisitzerin
+bzw. eines fachlich qualifizierten Beisitzers statt.
+7
+Eine schriftliche Modulprüfung erfolgt durch eine zwei- bis dreistündige Prüfung.
+8
+Die Modulprüfungen werden von den zuständigen Dozierenden benotet.
+2
+
+5)
+
+6
+
+§ 9 Abs. 4: Anh. 1: Siehe Fussnote 2.
+
+Theol. Fak.: Bachelor- und MasterstudienO
+
+446.110
+
+9
+
+Eine nicht bestandene Modulprüfung kann zweimal wiederholt werden. Die Anmeldung zur Wiederholungsprüfung erfolgt automatisch.
+Die Wiederholungsprüfung findet innerhalb von 3 Monaten nach dem
+letzten Versuch statt.
+10
+Das dreimalige Nichtbestehen einer Modulprüfung führt zum Ausschluss vom jeweiligen Studiengang. Das dritte Nichtbestehen und der
+Ausschluss werden getrennt voneinander durch die Fakultät verfügt.
+11
+Das Nichterscheinen zu einer Wiederholung gilt als Verzicht auf
+diese und wird bei der Bewertung mit «nicht erschienen» vermerkt.
+12
+Einzelheiten zu Inhalt, Form, Dauer, Zeitpunkt und Durchführung
+der Modulprüfungen werden den Studierenden im Vorlesungsverzeichnis bekannt gegeben.
+Mündliche und schriftliche Leistungsnachweise in oder nach einzelnen
+Lehrveranstaltungen
+§ 12. Leistungsüberprüfungen in Lehrveranstaltungen wie Grundkursen, Vorlesungen, Proseminaren Seminaren, Übungen, Kolloquien,
+Exkursionen, Sprachkursen und Sprachlektüren werden von den für
+die Lehrveranstaltung zuständigen Dozierenden wie folgt durchgeführt:
+– mündliche Prüfungen von 15 bis 30 Minuten
+– schriftliche Tests von 45 bis 90 Minuten,
+– Übungsblätter,
+– Berichte,
+– Essays,
+– Referate oder
+– Portfolio
+2
+Mündliche bzw. schriftliche Leistungsnachweise finden in oder nach
+einzelnen Lehrveranstaltungen statt; die Anmeldung erfolgt mit dem
+Belegen der Lehrveranstaltung. Sollten die Studierenden diese nicht
+absolvieren wollen, ist eine Abmeldung rechtzeitig der bzw. dem zuständigen Dozierenden mitzuteilen. Die Abmeldung wird bei der Bewertung mit dem Eintrag «nicht erschienen» vermerkt.
+3
+Nicht bestandene Leistungsüberprüfungen können einmal innerhalb
+eines halben Jahres wiederholt werden. Mit dem Nichtbestehen einer
+Leistungsüberprüfung erfolgt eine automatische Anmeldung zur Wiederholungsprüfung. Sollten die Studierenden diese nicht absolvieren
+wollen, ist eine Abmeldung der bzw. dem zuständigen Dozierenden
+mitzuteilen. Die Abmeldung wird bei der Bewertung mit dem Eintrag
+«nicht erschienen» vermerkt.
+4
+Die Bewertung erfolgt durch die für die Lehrveranstaltung zuständigen Dozierenden nach dem Prinzip «bestanden» / «nicht bestanden»
+(pass / fail) oder mit Note.
+
+7
+1. 1. 2010 83
+
+446.110
+
+Fakultäten
+
+Proseminararbeiten und Seminararbeiten
+§ 13. Proseminare und Seminare können mit einer Proseminar- oder
+Seminararbeit ergänzt werden. Die Anmeldung erfolgt mit der Abgabe
+der schriftlichen Arbeit.
+2
+Die schriftliche Arbeit wird von der Dozentin bzw. dem Dozenten
+beurteilt, die bzw. der das Thema der Arbeit gestellt hat. Die Arbeiten
+müssen benotet werden. Die verantwortliche Dozentin bzw. der verantwortliche Dozent entscheidet innert acht Wochen nach Abgabe der
+schriftlichen Arbeit über die Annahme oder macht Auflagen für eine
+Überarbeitung.
+3
+Eine nicht angenommene schriftliche Arbeit kann einmal wiederholt
+werden. Sie muss mit einem neuen Thema verfasst werden.
+Leistungsüberprüfungen gemäss Studienvertrag
+§ 14. Studentische Leistungen können ausserhalb von Lehrveranstaltungen erbracht werden, insbesondere durch Projekte, ausseruniversitäre Praktika, tutorielle Tätigkeit oder Tätigkeit in der studentischen
+Selbstverwaltung.
+2
+Die Anmeldung zu einer studentischen Leistung ausserhalb von
+Lehrveranstaltungen erfolgt durch einen Studienvertrag.
+3
+Der Studienvertrag legt den verantwortlichen Dozenten bzw. die verantwortliche Dozentin, das Thema, den Inhalt und Umfang, den Beginn sowie die Dauer, allfällige Überarbeitungs- und Wiederholungsmöglichkeiten, die Anzahl erwerbbarer Kreditpunkte sowie die Anrechnung in einem bestimmten Modul fest. Er wird vom Studierenden,
+dem verantwortlichen Dozenten bzw. der verantwortlichen Dozentin
+sowie vom bzw. von der Vorsitzenden der Unterrichtskommission vor
+Beginn unterschrieben.
+4
+Studentische Leistungen ausserhalb von Lehrveranstaltungen werden mit bestanden / nicht bestanden (pass/fail) bewertet oder benotet.
+Bachelor- und Masterarbeiten
+§ 15. Vor Abschluss des Bachelor- bzw. Masterstudiums ist zu einem
+frei gewählten Thema eine Bachelor- bzw. Masterarbeit zu schreiben.
+Die Bachelorarbeit dokumentiert eine eigenständige, die Masterarbeit
+eine vertiefte, wissenschaftliche Auseinandersetzung mit einer selbst
+gewählten Fragestellung der Theologie.
+2
+Die Studentin bzw. der Student wählt sich für die Betreuung der Bachelor- bzw. Masterarbeit einen habilitierten oder gleichwertig qualifizierten Dozenten bzw. eine Dozentin der Fakultät und vereinbart mit
+dieser bzw. diesem das Thema der Masterarbeit.
+3
+Die Bachelorarbeit umfasst höchstens 40 Seiten (96'000 Zeichen
+inkl. Leerzeichen und Fussnoten) und ist innert sechs Wochen zu verfassen. In begründeten Ausnahmefällen kann die zuständige Dozentin
+bzw. der zuständige Dozent die Frist auf höchstens zehn Wochen verlängern. Bei Überschreiten der Frist gilt die Arbeit als nicht bestanden.
+
+8
+
+Theol. Fak.: Bachelor- und MasterstudienO
+
+446.110
+
+4
+
+Die Masterarbeit umfasst höchstens 80 Seiten (192'000 Zeichen inkl.
+Leerzeichen und Fussnoten) und ist innert fünf Monaten zu verfassen.
+In begründeten Ausnahmefällen kann die zuständige Dozentin bzw.
+der zuständige Dozent die Frist auf höchstens acht Monate verlängern.
+Bei Überschreiten der Frist gilt die Arbeit als nicht bestanden.
+5
+Die Bachelor- bzw. Masterarbeit ist in deutscher Sprache abzufassen.
+Mit Zustimmung der Prüfungskommission ist auch eine andere Sprache zulässig. Vor Beginn der Erarbeitung einer Bachelor- bzw. Masterarbeit wird ein Studienvertrag für die Bachelor- bzw. Masterarbeit abgeschlossen.
+6
+Die verantwortlichen Dozierenden vereinbaren mit den Studierenden vor Beginn der Bachelor- bzw. Masterarbeit das Thema, den Beginn und das Ende der Bachelor- bzw. Masterarbeit schriftlich und unterzeichnen die Vereinbarung.
+7
+Die Bachelor- und Masterarbeiten werden von den verantwortlichen
+Dozierenden begutachtet und benotet. Die Masterarbeiten werden zusätzlich von einer zweiten Gutachterin bzw. einem zweiten Gutachter
+schriftlich begutachtet und benotet.
+8
+Eine nicht bestandene Bachelor- bzw. Masterarbeit kann einmal mit
+einem neuen Thema wiederholt werden. Das wiederholte Nichtbestehen führt zum Ausschluss vom Studium der Theologie an der Universität Basel. Der Ausschluss wird von der Fakultät mittels Verfügung mitgeteilt.
+9
+Die Note der Bachelorarbeit errechnet sich zu zwei Drittel aus der
+Note des Gutachtens und zu einem Drittel aus der Note des Kolloquiums. Die Note der Masterarbeit errechnet sich zu je einem Drittel
+aus den beiden Benotungen der Arbeit und zu einem Drittel aus der
+Note des Kolloquiums.
+Kolloquium nach Bachelor- bzw. Masterarbeit
+§ 16. Über die bestandene Bachelorarbeit bzw.Masterarbeit führen
+die zuständige Dozentin bzw. der zuständige Dozent und eine Dozentin
+bzw. ein Dozent aus einem anderen theologischen Fachbereich mit der
+Kandidatin bzw. dem Kandidaten ein interdisziplinäres Kolloquium
+durch.
+2
+Das Kolloquium findet spätestens in dem der Einreichung folgenden
+Semester statt. Der Termin wird zwischen der Kandidatin bzw. dem
+Kandidaten und den Dozierenden vereinbart.
+3
+Das Kolloquium besteht aus einem Kurzreferat der Kandidatin bzw.
+des Kandidaten über die bestandene Bachelor- bzw. Masterarbeit
+sowie einer Disputation mit den Dozierenden und dauert 45 Minuten.
+Mit Zustimmung der Kandidatin bzw. des Kandidaten kann das Kolloquium öffentlich stattfinden.
+4
+Das erfolgreich absolvierte Kolloquium gilt als Voraussetzung für
+den Erwerb der Kreditpunkte der Bachelor- und Masterarbeit.
+
+9
+1. 1. 2010 83
+
+446.110
+
+Fakultäten
+
+Bachelor- bzw. Masterurkunde
+§ 17. Wer das Bachelor- oder Masterstudium gemäss § 8 bestanden
+hat, erhält eine von der Dekanin bzw. dem Dekan unterzeichnete Urkunde, aus welcher der studierte Studiengang, eine allfällige Vertiefungsrichtung sowie das Gesamtprädikat hervorgehen. Die Urkunde
+wird mit dem Siegel der Fakultät versehen.
+Zeugnis und Diploma Supplement
+§ 18. Die erbrachten Studienleistungen werden in einem Zeugnis
+aufgeführt, in welchem die besuchten Lehrveranstaltungen, die dafür
+erworbenen Kreditpunkte und Noten, der Titel der Bachelor- bzw. der
+Masterarbeit sowie die Bachelor- bzw. Masternote detailliert ausgewiesen sind.
+2
+Den Studierenden wird zusätzlich ein Diploma Supplement ausgehändigt.
+Hilfsmittel für Leistungsüberprüfungen
+§ 19. Wenn für Leistungsüberprüfungen Hilfsmittel vorgesehen sind,
+müssen diese von den jeweiligen Prüfenden vor Beginn der Leistungsüberprüfung angegeben werden.
+2
+Sind aus medizinischen Gründen besondere Hilfsmittel erforderlich,
+müssen diese bei der Anmeldung zur Leistungsüberprüfung angegeben
+werden.
+Verschiebung, Krankheitsfall, Unfall und Fernbleiben
+§ 20. Ein Antrag auf Verschiebung der Bachelor- bzw. Masterarbeit
+ist unter Geltendmachung des Vorliegens triftiger Gründe schriftlich
+und spätestens zwei Wochen vor dem jeweiligen Prüfungs- bzw. Abgabetermin beim Prüfungssekretariat einzureichen.
+2
+Bei Verhinderung aus gesundheitlichen Gründen ist dem Prüfungssekretariat ein ärztliches Zeugnis vorzulegen. Das Prüfungssekretariat
+legt möglichst bald einen Termin für die Nachprüfung fest.
+3
+Bleibt eine Studentin bzw. ein Student entgegen den Voraussetzungen von Abs. 1 einem Bachelor- oder Masterkolloquium fern, so wird
+dieses mit der Note 1.0 bewertet.
+4
+Wenn eine Bachelor- oder Masterarbeit nicht fristgerecht abgegeben
+wird, wird diese mit der Note 1.0 bewertet und kann nach Abschluss
+eines Studienvertrags gemäss § 15 mit einem neuen Thema einmal wiederholt werden.
 
 10
+
+Theol. Fak.: Bachelor- und MasterstudienO
+
+446.110
+
+Unlauteres Prüfungsverhalten
+§ 21. Falls eine Kandidatin bzw. ein Kandidat eine Leistungsüberprüfung, die Bachelor- oder Masterarbeit, bzw. eine Bachelor- oder Masterprüfung mit unlauteren Mitteln beeinflusst oder zu beeinflussen versucht, bei schriftlichen Arbeiten und der Masterarbeit insbesondere
+durch die unbefugte Verwertung von Texten unter Anmassung der Autorschaft, gilt die betreffende Prüfung, die Masterarbeit, bzw. die Masterprüfung als nicht bestanden (fail) bzw. wird mit der Note 1 bewertet. Die Prüfungskommission kann einen Ausschluss vom Studium im
+jeweiligen Studienfach bzw. Studiengang beschliessen. Der Ausschluss
+wird von der Fakultät verfügt.
+Einsichtsrecht
+§ 22. Nach Abschluss schriftlicher Leistungsüberprüfungen wird der
+Kandidatin bzw. dem Kandidaten auf Verlangen Einblick in die schriftlichen Prüfungsunterlagen gewährt.
+Anrechnung von Studien- und Prüfungsleistungen
+§ 23. Über die Anrechnung von vergleichbaren Studien- und Prüfungsleistungen sowie von Kreditpunkten, welche in einem anderen
+Studiengang bzw. an einer anderen Hochschule erworben wurden, entscheidet die Prüfungskommission unter Berücksichtigung übergeordneter Bestimmungen; bei der Anrechnung eines Studiengangs gemäss
+dieser Ordnung entscheidet sie auf Antrag der Unterrichtskommission.
+2
+Den Betroffenen wird die Anrechnung von Studien- und Prüfungsleistungen sowie von Kreditpunkten mittels Verfügung mitgeteilt.
+
+IV. Zuständigkeit
+Prüfungskommission
+§ 24. Der Prüfungskommission gehören an:
+– alle Inhaberinnen und Inhaber hauptamtlicher Professuren und
+Assistenzprofessuren,
+– eine Vertreterin bzw. ein Vertreter der Lehrbeauftragten und wissenschaftlichen Mitarbeiterinnen und Mitarbeiter, ein bzw. eine
+Assistierende und eine Vertreterin bzw. ein Vertreter der Studierenden.
+2
+Zu einzelnen Traktanden werden Dozierende, die an den verhandelten Prüfungen (etwa als Gutachter) beteiligt sind, eingeladen. Sie
+haben Stimmrecht.
+3
+Den Vorsitz führt der Dekan oder der Studiendekan.
+4
+Stimmberechtigt sind alle Mitglieder der Kommission, insofern sie
+selbst über die zur Abstimmung stehende Qualifikation verfügen.
+
+11
+1. 1. 2010 83
+
+446.110
+
+Fakultäten
+
+5
+
+Die Prüfungskommission nimmt die ihr in dieser Ordnung zugewiesenen Aufgaben wahr. Darüber hinaus entscheidet sie in allen Fragen
+der Leistungsüberprüfung, für welche diese Ordnung keine Bestimmungen enthält. Dazu gehört insbesondere
+– die Beratung und Beaufsichtigung der Unterrichtskommissionen,
+– die Durchführung von Promotions- und Habilitationsverfahren.
+6
+Die Prüfungskommission kann für diese Verfahren Ausschüsse bilden.
+7
+Die Fakultät kann auf Antrag der Prüfungskommission bestimmte
+Entscheide an die Vorsitzende bzw. den Vorsitzenden der Prüfungskommission delegieren.
+8
+Zur Erfüllung ihrer Aufgaben haben die Mitglieder der Prüfungskommission das Recht auf Einsicht in die Prüfungsunterlagen.
+Härtefälle
+§ 25. In Härtefällen kann die Studiendekanin bzw. der Studiendekan
+begründete Ausnahmen von den in dieser Ordnung genannten Regelungen gewähren.
+
+V. Rechtsmittel
+Verfügungen und Rekurse
+§ 26. Verfügungen gemäss dieser Ordnung bzw. den jeweiligen Studienplänen sind den Betroffenen von der zuständigen Stelle schriftlich
+und mit einer Rechtsmittelbelehrung versehen mitzuteilen. Sie können
+gemäss dem Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität Basel bei
+der vom Universitätsrat eingesetzten Rekurskommission angefochten
+werden.
+
+VI. Schlussbestimmungen
+Übergangsbestimmungen
+§ 27. Diese Ordnung gilt für alle Studierenden im Bachelorstudium,
+die ihr Studium am 1. August 2009 oder später beginnen oder seit dem
+1. August 2007 begonnen haben. Sie gilt für alle Studierende im Masterstudium, die ihr Masterstudium am 1. August 2009 beginnen oder vor
+dem 1. August 2009 begonnen haben.
+2
+Studierende, die ihr Bachelorstudium vor dem 1. August 2007 aufgenommen haben, können auf der Basis der Ordnung für das Bachelorstudium in Theologie an der Theologischen Fakultät der Universität
+Basel vom 9. Februar 2004 ihr Studium bis spätestens Ende Frühjahrssemester 2012 abschliessen. Für einen späteren Studienabschluss erfolgt ein Wechsel ins neue Bachelorstudium gemäss Abs. 1.
+
+12
+
+Theol. Fak.: Bachelor- und MasterstudienO
+
+446.110
+
+3
+
+Die unter Abs. 2 erwähnten Studierenden können in das neue Bachelorstudium wechseln. Ihnen werden die besuchten Veranstaltungen in
+den entsprechenden Modulen angerechnet, sofern die Module diese
+Veranstaltungen beinhalten. Anträge sind an das Studiendekanat zu
+richten.
+Wirksamkeit
+§ 28. Diese Ordnung ist zu publizieren. Sie wird am 1. August 2009
+wirksam. Auf den gleichen Zeitpunkt werden die Ordnung für das Bachelorstudium Theologie an der Universität Basel vom 9. Februar 2004
+und die Ordnung für das Masterstudium Theologie an der Universität
+Basel vom 9. Februar 2004 aufgehoben.
+
+13
+1. 1. 2010 83
