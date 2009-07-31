@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "622.111"
 title: "Vollzugsverordnung zur Verordnung über die Berufsbildung, Berufsberatung und Weiterbildung"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/85223/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/85226/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17285"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ Laufbahnberatung im Kanton zuständig.
 2
 Es führt regionale Beratungs- und Informationszentren (BIZ).
 
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 1
 
@@ -168,7 +168,7 @@ Sind bei einem Bewilligungsentzug laufende Lehrverhältnisse betroffen, ist das
 Amt für Berufsbildung bei der Suche nach einem neuen Lehrbetrieb behilflich.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 3
 
@@ -278,7 +278,7 @@ sowie des Handels- und Industrievereins;
 f) einer Vertreterin oder einem Vertreter der Lehrerschaft der kantonalen Berufsfachschulen.
 Nach Bedarf können weitere Personen beratend beigezogen werden.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 5
 
@@ -404,7 +404,7 @@ auch ausserkantonales Angebot abgedeckt ist;
 d) das Angebot einen längerfristigen Nutzen sowohl für Lernende als auch für
 den Arbeitsmarkt aufweist.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 7
 
@@ -509,7 +509,7 @@ die Kursunterlagen verlangen.
 Weiterbildungskurse
 
 Freiwillige Weiterbildungskurse für Berufsbildnerinnen und Berufsbildner können vom Amt für Berufsbildung oder von Dritten durchgeführt werden.
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 9
 
@@ -622,7 +622,7 @@ jeweiligen Berufsausbildung.
 Investitions- und Infrastrukturkosten sind in den Pauschalen eingeschlossen.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 11
 
@@ -642,6 +642,7 @@ a) die Ziele des Projekts der Berufsbildung dienen;
 b) das Projekt inhaltlich und formal den Anforderungen zur Erreichung der
 Projektziele genügt;
 c) im Projekt eine wirkungsorientierte Erfolgskontrolle sichergestellt ist.
+
 2. Gebühren, Schulgelder
 § 45
 
@@ -653,21 +654,18 @@ direkten Kosten.
 2
 Im Übrigen gilt der kantonale Gebührentarif.
 
-§ 46
+§ 46 6
 
 Berufsfachschulen
 
+1
 Für den Besuch der Angebote zur Vorbereitung auf die berufliche Grundbildung
 sowie der Schulen für Lernende ausserhalb der betrieblich organisierten Grundbildung werden Schulgelder erhoben. Diese werden bei Schuljahresbeginn oder
 bei Semesterbeginn fällig. In begründeten Fällen, insbesondere wenn eine Lehrstelle angetreten wird, können diese ganz oder teilweise zurückerstattet werden.
 2
-Für Repetentinnen und Repetenten sowie für Lernende ohne Lehrvertrag ist der
-Unterricht an den kantonalen Berufsfachschulen kostenpflichtig.
-3
 Der Regierungsrat legt die Höhe der Schulgelder nach Anhörung der Kommission für Berufsfachschulen fest.
-4
+3
 Die Berufsfachschulen stellen Dritten für die Benützung der Infrastruktur verursachergerechte Kosten in Rechnung.
-1
 
 3. Kosten
 § 47
@@ -725,11 +723,11 @@ Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Beschlusses werden die folgenden Erlasse aufgehoben:
 a) Regierungsratsbeschluss über den Vollzug der Verordnung über die Berufsbildung und Berufsberatung (Berufsbildungs-Statut) vom 3. Januar
-1984;6
-b) Regierungsratsbeschluss über die Schulgelder für den Besuch ausserkantonaler Berufsschulen vom 10. August 1970;7
+1984;7
+b) Regierungsratsbeschluss über die Schulgelder für den Besuch ausserkantonaler Berufsschulen vom 10. August 1970;8
 c) Verordnung über die Förderung der allgemeinen Erwachsenenbildung vom
-29. Oktober 2002.8
-SRSZ 1.2.2009
+29. Oktober 2002.9
+SRSZ 1.2.2010
 
 13
 
@@ -738,13 +736,14 @@ SRSZ 1.2.2009
 
 Veröffentlichung, Inkrafttreten
 
-Dieser Beschluss tritt am 1. Januar 2007 in Kraft.9
+Dieser Beschluss tritt am 1. Januar 2007 in Kraft.10
 Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 1
 2
 
 1
-GS 21-93 mit Änderungen vom 27. Mai 2008 (GS 22-9a) und vom 17. Juni 2008 (GS 2222y).
+GS 21-93 mit Änderungen vom 27. Mai 2008 (GS 22-9a), vom 17. Juni 2008 (GS 22-22y)
+und vom 23. Juni 2009 (GS 22-69).
 2
 GS 21-66.
 3
@@ -754,13 +753,16 @@ Abs. 2 und 3 (neu) in der Fassung vom 27. Mai 2008; bisheriger Abs. 3 wurde zu A
 5
 Abs. 1 Bst. a in der Fassung vom 17. Juni 2008.
 6
-GS 17-471.
+Abs. 2 aufgehoben am 23. Juni 2009; bisherige Abs. 3 und 4 werden zu Abs. 2 und 3.
 7
-GS 15-793.
+GS 17-471.
 8
-GS 20-332.
+GS 15-793.
 9
-Abl 2006 1942; Änderungen vom 17. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1339) und
-vom 27. Mai 2008 am 1. August 2008 (Abl 2008 1160) in Kraft getreten.
+GS 20-332.
+10
+Abl 2006 1942; Änderungen vom 17. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1339), vom
+27. Mai 2008 am 1. August 2008 (Abl 2008 1160) und vom 23. Juni 2009 (§ 46 Abs. 2, 3 und
+4) am 1. August 2009 (Abl 2009 1464) in Kraft getreten.
 
 14
