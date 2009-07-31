@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "874.41"
 title: "Verordnung über Beiträge an Kinder- und Jugendheime sowie an Behinderteneinrichtungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/66526/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/66528/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12925"
 format: "pdf"
 ---
@@ -83,8 +83,8 @@ Schulgeldbeitrag
 Vorausgesetzt, dass die Einwohnergemeinde, in der das betreffende Kind
 seinen gesetzlichen Wohnsitz hat, einen gleichhohen Schulgeldbeitrag
 
-Verordnung über Beiträge an Kinder- und Jugendheime sowie
-an Behinderteneinrichtungen
+Verordnung über Beiträge an Kinder- und Jugendheime
+sowie an Behinderteneinrichtungen
 
 874.41
 
@@ -162,8 +162,8 @@ Vereinbarung für soziale Einrichtungen (IVSE)15. 16
 Vorbehalten bleibt die Regelung der Zuständigkeiten und der Kostentragung im Straf- und Massnahmenvollzug nach dem kantonalen
 Gerichtsorganisationsgesetz und der kantonalen Strafprozessordnung17.
 
-Verordnung über Beiträge an Kinder- und Jugendheime sowie
-an Behinderteneinrichtungen
+Verordnung über Beiträge an Kinder- und Jugendheime
+sowie an Behinderteneinrichtungen
 Art. 9
 
 874.41
@@ -181,9 +181,25 @@ Art. 9a19
 
 1
 
-Der Kanton übernimmt die bisherigen Leistungen der Invalidenversicherung bis ein genehmigtes Behinderten- und Sonderschulkonzept
+Der
+Kanton
+übernimmt
+die
+bisherigen
+Leistungen
+der
+Invalidenversicherung sowie die schulischen Integrationsmassnahmen für
+Kinder
+und
+Jugendliche
+mit
+einer
+schweren
+Sprachoder
+Verhaltensbehinderung (Kosten für behinderungsspezifisch ausgebildete
+Fachpersonen) bis ein genehmigtes Behinderten- und Sonderschulkonzept
 (einschliesslich der heilpädagogischen Früherziehung) im Sinne von Art. 197
-Ziff. 2 und 4 BV vorliegt.
+Ziff. 2 und 4 BV vorliegt.20
 2
 
 Diese Übergangsbestimmung gilt mindestens während drei Jahren.
@@ -215,12 +231,14 @@ Die Verordnung tritt auf den 1. Januar 1989 in Kraft.
 17
 18
 19
+20
 
 LB XX, 251; geändert durch das Gesetz über die Bereinigung der amtlichen
 Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
-2007 (ABl 2007, 420), und das Gesetz über die Umsetzung der Neuverteilung des
+2007 (ABl 2007, 420), das Gesetz über die Umsetzung der Neuverteilung des
 Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom
-29. Juni 2007, in Kraft seit 1. Januar 2008 (ABl 2007, 1114)
+29. Juni 2007, in Kraft seit 1. Januar 2008 (ABl 2007, 1114), und Nachtrag vom
+10. September 2009, in Kraft rückwirkend seit 1. August 2009 (ABl 2009, 1549)
 GDB 874.1
 GDB 870.1
 LB XVI, 121
@@ -241,3 +259,4 @@ Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 42.)
 Art. 54 bis 60 GOG (GDB 134.1) sowie Art. 219, 240 bis 243 StPO (GDB 320.11)
 LB XIV, 121
 Eingefügt durch das Gesetz über die Umsetzung der NFA (Ziff. IV. 6.)
+Geändert durch Nachtrag vom 10. September 2009
