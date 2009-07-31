@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "446.370"
 title: "Ordnung für das Bachelorstudium «Sports Sciences» (Sportwissenschaften) an der Medizinischen Fakultät der Universität Basel"
 lang: "de"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/14366/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/14367/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3442"
 format: "pdf"
 ---
@@ -18,8 +18,9 @@ Ordnung für das Bachelorstudium «Sports Sciences»
 Universität Basel
 Vom 30. Januar 2006
 Vom Universitätsrat genehmigt am 30. März 2006
-Die Medizinische Fakultät der Universität Basel erlässt unter Vorbehalt der Genehmigung durch den Universitätsrat, gestützt auf § 15 lit. d
-des Universitätsstatuts vom 6. März 19961), folgende Studienordnung.
+Die Medizinische Fakultät der Universität Basel erlässt unter Vorbehalt der Genehmigung durch den Universitätsrat, gestützt auf § 16 lit. d
+des Statuts der Universität Basel vom 12. Dezember 20071), folgende
+Studienordnung2).
 
 I. Allgemeine Bestimmungen
 Zweck und Geltungsbereich
@@ -43,25 +44,28 @@ Zulassung zum Studium
 § 3. Die Voraussetzungen und das Verfahren für die Zulassung zum
 Studium sind grundsätzlich in der Studierenden-Ordnung der Universität Basel vom 18. Mai 2005 und in der Verordnung über die Zulassungsbeschränkung zum Bachelorstudium in Sport und Sportwissenschaften an der Medizinischen Fakultät der Universität Basel vom
 18. Mai 2004 geregelt.
-2
-Studierende, die an einer anderen Universität oder Hochschule vom
-Studium «Sportwissenschaften» oder einem vergleichbaren Studiengang ausgeschlossen wurden, sind vom Bachelorstudium «Sportwissenschaften» an der Universität Basel ausgeschlossen.
+
 1)
+2)
 
 SG 440.110.
+Ingress in der Fassung des Fakultätsbeschlusses vom 30. 3. 2009 (wirksam seit
+1. 8. 2009).
 
 1
-1. 10. 2006 74
+1. 1. 2010 83
 
 446.370
 
 Fakultäten
 
-3
+2
 
+Studierende, die an einer anderen Universität oder Hochschule vom
+Studium «Sportwissenschaften» oder einem vergleichbaren Studiengang ausgeschlossen wurden, sind vom Bachelorstudium «Sportwissenschaften» an der Universität Basel ausgeschlossen.
+3
 Das Rektorat eröffnet den Studienanwärterinnen und Studienanwärtern den Entscheid über die Zulassung oder Nichtzulassung mittels
 Verfügung.
-
 Studienbeginn
 § 4. Der Beginn des Bachelorstudiums «Sportwissenschaften» ist nur
 im Herbstsemester möglich.
@@ -70,12 +74,12 @@ Unterrichtssprache
 
 II. Studium
 Studienmodell
-§ 6. Das Bachelorstudium «Sportwissenschaften» besteht aus dem
+§ 6.3) Das Bachelorstudium «Sportwissenschaften» besteht aus dem
 Studiengang «Sport in Prävention und Rehabilitation» und einem komplementären Bereich oder gliedert sich in das Studienfach «Sportwissenschaft», ein ausserfakultäres Studienfach und einen komplementären Bereich.
 2
 Im Bachelorstudium mit zwei Studienfächern ist das ausserfakultäre
 Studienfach aus den an der Universität Basel angebotenen Studienfächern im Umfang von jeweils 75 Kreditpunkten (im Folgenden: KP)
-frei wählbar2).
+frei wählbar4).
 3
 Im Bachelorstudium mit zwei Studienfächern kann auf Gesuch an
 die Unterrichtskommission des ISSW auch ein Studienfach studiert
@@ -86,17 +90,17 @@ KP, die damit verbundenen Leistungsüberprüfungen und -bewertungen sowie die Be
 4
 Der komplementäre Bereich besteht aus Lehrveranstaltungen und
 Modulen, welche aus dem Lehrangebot aller Fakultäten der Universität Basel frei wählbar sind und den Studierenden die Möglichkeit bieten, sich fachübergreifendes Wissen anzueignen, spezifische Kompetenzen zu erwerben und das eigene fachliche Studium zu vertiefen.
-5
-Wird im Bachelorstudium mit zwei Studienfächern als Studienziel
-das Höhere Lehramt (HLA) angestrebt, muss an Stelle des komplementären Bereichs das Modul Berufswissenschaft und Fachdidaktik
-absolviert werden. Näheres zu den Voraussetzungen und zum Aufbau
-dieses Moduls regelt die Wegleitung.
 
-2)
+3)
+
+4)
 
 2
 
-Eine Liste der angebotenen Studienfächer findet sich in den §§ 6 und 7 der Ordnung der Philosophisch-Historischen Fakultät der Universität Basel für das Bachelorstudium vom 2. Dezember 2004 (SG 446.520).
+§ 6 Abs. 5 aufgehoben durch Fakultätsbeschluss vom 30. 3. 2009 (wirksam seit
+1. 8. 2009).
+Eine Liste der angebotenen Studienfächer findet sich in den §§ 6 und 7 der Ordnung der Philosophisch-Historischen Fakultät der Universität Basel für das
+Bachelorstudium vom 2. Dezember 2004 (SG 446.520).
 
 Medizinische Fakultät: Bachelor «Sports Sciences»
 
@@ -133,7 +137,7 @@ Die Unterrichtskommission des ISSW (im Folgenden Unterrichtskommission) genehmig
 7
 Die Lehrveranstaltungen mit Angabe der damit erwerbbaren Kreditpunkte werden im Vorlesungsverzeichnis bekannt gegeben.
 Bestehen des Bachelorstudiums «Sportwissenschaften»
-§ 8. Das Bachelorstudium «Sportwissenschaften» ist bestanden,
+§ 8.5) Das Bachelorstudium «Sportwissenschaften» ist bestanden,
 wenn:
 a) im Studiengang «Sport in Prävention und Rehabilitation» 150 KP
 gemäss § 11 erworben sind,
@@ -142,19 +146,23 @@ b) im Studienfach «Sportwissenschaft» 75 KP gemäss § 13 und im
 ausserfakultären Studienfach 75 KP gemäss den Vorgaben der jeweiligen Studienordnung bzw. des Learning Agreements erworben
 sind,
 sowie
-c) 30 KP im komplementären Bereich bzw. aus dem Modul Berufswissenschaft und Fachdidaktik gemäss § 6 Abs. 5 erworben sind.
-2
-Studierenden, welche den Studiengang «Sport in Prävention und Rehabilitation» bzw. das Studienfach «Sportwissenschaft» nicht bestanden haben, wird der Ausschluss vom Bachelorstudium «Sportwissenschaften» von der Dekanin bzw. dem Dekan mittels Verfügung mitgeteilt.
+c) 30 KP im komplementären Bereich erworben sind.
+
+5)
+
+§ 8 Abs. 1 lit. c in der Fassung des Fakultätsbeschlusses vom 30. 3. 2009 (wirksam seit 1. 8. 2009).
 
 3
-1. 10. 2006 74
+1. 1. 2010 83
 
 446.370
 
 Fakultäten
 
-3
+2
 
+Studierenden, welche den Studiengang «Sport in Prävention und Rehabilitation» bzw. das Studienfach «Sportwissenschaft» nicht bestanden haben, wird der Ausschluss vom Bachelorstudium «Sportwissenschaften» von der Dekanin bzw. dem Dekan mittels Verfügung mitgeteilt.
+3
 Studierende, welche das ausserfakultäre Studienfach gemäss der jeweiligen Studienordnung nicht bestanden haben, werden auf Antrag
 der anbietenden Fakultät von der entsprechenden Studienrichtung ausgeschlossen. Der Ausschluss wird ihnen von der Dekanin bzw. dem
 Dekan der Medizinischen Fakultät mittels Verfügung mitgeteilt.
@@ -234,7 +242,7 @@ i) Modul Sportpraxis – Eissport: 2 KP
 j) Modul Sportpraxis – Angewandte Bewegungslehre: 2 KP
 
 5
-1. 10. 2006 74
+1. 1. 2010 83
 
 446.370
 
@@ -336,7 +344,7 @@ findet in Gegenwart einer Fachexpertin bzw. eines Fachexperten statt,
 sofern die Leistungsüberprüfung nicht durch mindestens zwei Dozierende abgenommen wird.
 
 7
-1. 10. 2006 74
+1. 1. 2010 83
 
 446.370
 
@@ -419,7 +427,7 @@ und Inhalt der Schulpraktika fest.
 3
 Die Anmeldung erfolgt mit dem Belegen der Lehrveranstaltung.
 4
-Eine nicht bestandene Lehrprüfung kann innerhalb eines Jahres einmal wiederholt werden. Das wiederholte Nichtbestehen einer Lehrprüfung führt zum Ausschluss vom Modul Berufswissenschaft und Fachdidaktik.
+Eine nicht bestandene Lehrprüfung kann innerhalb eines Jahres einmal wiederholt werden.6)
 Tutorielle Tätigkeit
 § 24. Für eine Tätigkeit im tutoriellen Bereich können auf Basis eines
 zwischen Dozierendem und Studierendem und von der Unterrichtskommission vorgängig genehmigten Learning Contracts maximal 6 KP
@@ -428,8 +436,13 @@ angerechnet werden.
 Der Entscheid über die Anrechnung erfolgt durch die Unterrichtskommission. Sofern die Wegleitung nichts anderes vorsieht, erfolgt die
 Anrechnung an den komplementären Bereich.
 
+6)
+
+§ 23 Abs. 4 in der Fassung des Fakultätsbeschlusses vom 30. 3. 2009 (wirksam
+seit 1. 8. 2009).
+
 9
-1. 10. 2006 74
+1. 1. 2010 83
 
 446.370
 
@@ -497,7 +510,7 @@ Härtefälle
 § 31. In Härtefällen kann die Dekanin bzw. der Dekan der Medizinischen Fakultät begründete Ausnahmen von den in dieser Ordnung genannten Regelungen gewähren, soweit diese grundsätzlich in die Kompetenz der Fakultät fallen.
 
 11
-1. 10. 2006 74
+1. 1. 2010 83
 
 446.370
 
@@ -517,10 +530,10 @@ sind in der Tabelle im Anhang 2 aufgeführt.
 
 V. Rechtsmittel
 Verfügungen und Rekurse
-§ 33. Verfügungen gemäss dieser Ordnung sind den Betroffenen von
-der zuständigen Stelle schriftlich und mit einer Rechtsmittelbelehrung
-versehen mitzuteilen. Sie können gemäss § 27 des Universitätsgesetzes
-bei der vom Universitätsrat eingesetzten Rekurskommission angefochten werden.
+§ 33.7) Verfügungen gemäss dieser Ordnung sind den Betroffenen
+von der zuständigen Stelle schriftlich und mit einer Rechtsmittelbelehrung versehen mitzuteilen. Sie können gemäss dem Vertrag zwischen
+den Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame
+Trägerschaft der Universität Basel bei der vom Universitätsrat eingesetzten Rekurskommission angefochten werden.
 
 VI. Übergangs- und Schlussbestimmungen
 Übergangsbestimmungen
@@ -537,9 +550,40 @@ Sie ersetzt die Ordnung für das Bachelorstudium in Exercise and
 Sports Sciences (Sport und Sportwissenschaften) an der Medizinischen
 Fakultät der Universität Basel vom 21. Februar 2002.
 
+7)
+
+§ 33 in der Fassung des Fakultätsbeschlusses vom 30. 3. 2009 (wirksam seit 1. 8.
+2009).
+
 12
 
-KP (Richtwerte)
+×
+×
+×
+×
+×
+×
+
+×
+×
+×
+×
+×
+×
+
+§ 23 Lehrprüfung
+
+§ 22 Schriftlicher Bericht
+
+§ 21 Seminar- und Projektarbeit
+
+§ 20 Sportpraktischer
+Leistungsnachweis
+
+§ 18 Sportpraktische Prüfung
+
+§ 19 Schriftlicher und mündlicher
+Leistungsnachweis
 
 2–8
 2–9
@@ -553,7 +597,8 @@ KP (Richtwerte)
 1–4
 1–6
 
-Lehr- und Lernformen
+§ 17 Schriftliche und mündliche
+Prüfung
 
 Vorlesung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Seminar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -568,222 +613,187 @@ Didaktische Tage . . . . . . . . . . . . . . . . . . . . . . . . . .
 Tutorielle Tätigkeit . . . . . . . . . . . . . . . . . . . . . . . . .
 
 Learning Contract (LC)
-LC
 
-§ 17 Schriftliche und mündliche
-Prüfung
-×
-×
-×
+Lehr- und Lernformen
 
-×
-
-×
-×
-×
-×
-×
-×
-×
-
-§ 19 Schriftlicher und mündlicher
-Leistungsnachweis
-
-1. 10. 2006 74
-×
-×
-×
-
-§ 18 Sportpraktische Prüfung
+KP (Richtwerte)
 
 Form der Leistungsüberprüfung
 
-§ 20 Sportpraktischer
-Leistungsnachweis
-×
-
-§ 21 Seminar- und Projektarbeit
-×
-
-§ 22 Schriftlicher Bericht
-×
-
 ×
 ×
 
-×
+Medizinische Fakultät: Bachelor «Sports Sciences»
 
-§ 23 Lehrprüfung
+1. 1. 2010 83
 
 Anhang 1: Übersicht über die Zuordnung der Leistungsüberprüfungsformen zu den Lehr- und Lernformen sowie damit verbundener
 Erwerb von Kreditpunkten
 
-Medizinische Fakultät: Bachelor «Sports Sciences»
+×
+×
+×
+×
+×
+×
+
+LC
 
 446.370
 
 13
 
+446.370
+
 14
-
-8.
-
-,66:
-
--
-
--
-
-hEHUSUIXQJGHV6WXGLHQIRUWVFKULWWVIUDXVVHUIDNXOWlUH6WXGLHQIlFKHU
-%HDQWUDJXQJGHV$XVVFKOXVVHVYRQGHUHQWVSUHFKHQGHQ6WXGLHQULFKWXQJIU
-DXVVHUIDNXOWlUH6WXGLHQIlFKHUEHLGHU0HGL]LQLVFKHQ)DNXOWlW
-(QWVFKHLGEHU$XVVFKOXVVYRQGHUHQWVSUHFKHQGHQ6WXGLHQULFKWXQJIU,66:
-6WXGLHQIlFKHUXQG6WXGLHQJlQJH
-
-8.
-
-,66:
-
-0HGL]LQLVFKH
-)DNXOWlW
-
-3.
-
-$QELHWHU)DNXOWlW
-
-hEHUSUIXQJXQG(QWVFKHLGEHU$QUHFKQXQJVP|JOLFKNHLWHQIUDXVVHUIDNXOWlUH
-6WXGLHQIlFKHU
-%HDQWUDJXQJGHU$QUHFKQXQJEHLGHU0HGL]LQLVFKHQ)DNXOWlW
-
--
-
-(UVWHOOXQJGHU$QUHFKQXQJVYHUIJXQJHQXQG,QIRUPDWLRQGHU6WXGLHUHQGHQ
-
-hEHUSUIXQJXQG(QWVFKHLGEHU$QUHFKQXQJVP|JOLFKNHLWHQIU,66:6WXGLHQIlFKHUE]Z
-6WXGLHQJlQJHVRZLHIUNRPSOHPHQWlUHQ%HUHLFK
-- %HDQWUDJXQJGHU$QUHFKQXQJEHLGHU0HGL]LQLVFKHQ)DNXOWlW
-
--
-
--
-
--
-
-0HGL]LQLVFKH
-- $XVVFKOXVVYHUIJXQJHQ ,66:DXVVHUIDNXOWlU XQG,QIRUPDWLRQGHU6WXGLHUHQGHQ
-)DNXOWlW
-- ,QIRUPDWLRQGHV5HNWRUDWHV
-$QUHFKQXQJYRQ6WXGLHQXQG3UIXQJVOHLVWXQJHQ
-
-3.
-
-$QELHWHU)DNXOWlW
-
-$XVVFKOXVVYRP6WXGLXP:HLWHUVWXGLXP
 
 Anhang 2: Übersicht über die Gremien und Zuständigkeiten für die fakultären Studienfächer und Studiengänge sowie für die ausserfakultären Studienfächer
 
-446.370
+Ausschluss vom Studium / Weiterstudium
+Anbieter-Fakultät
+
+PK
+
+-
+
+ISSW
+
+UK
+
+-
+
+Überprüfung des Studienfortschritts für ausserfakultäre Studienfächer
+Beantragung des Ausschlusses von der entsprechenden Studienrichtung für
+ausserfakultäre Studienfächer bei der Medizinischen Fakultät
+Entscheid über Ausschluss von der entsprechenden Studienrichtung für ISSWStudienfächer und -Studiengänge
+
+Medizinische
+- Ausschlussverfügungen (ISSW /ausserfakultär) und Information der Studierenden
+Fakultät
+- Information des Rektorates
+Anrechnung von Studien- und Prüfungsleistungen
+Anbieter-Fakultät
+
+PK
+
+-
+
+ISSW
+
+Überprüfung und Entscheid über Anrechnungsmöglichkeiten für ISSW-Studienfächer bzw.
+-Studiengänge sowie für komplementären Bereich
+- Beantragung der Anrechnung bei der Medizinischen Fakultät
+
+-
+
+-
+
+Erstellung der Anrechnungsverfügungen und Information der Studierenden
+
 Fakultäten
 
-1. 10. 2006 74
+Medizinische
+Fakultät
 
-3.
+UK
 
-8.
+Überprüfung und Entscheid über Anrechnungsmöglichkeiten für ausserfakultäre
+Studienfächer
+Beantragung der Anrechnung bei der Medizinischen Fakultät
 
-,66:
+Anbieter-Fakultät
 
-.RQ]HSWLRQXQG'XUFKIKUXQJGHU,66:6WXGLHQIlFKHUXQG6WXGLHQJlQJH
-9HUDQWZRUWXQJIUDOOH)UDJHQGHU/HLVWXQJVEHUSUIXQJVRZLHIUGLH2UJDQLVDWLRQXQGGHQ
-NRUUHNWHQ$EODXIGHU/HLVWXQJVEHUSUIXQJHQEHL,66:6WXGLHQIlFKHUQXQG
-6WXGLHQJlQJHQ
-VHPHVWHUZHLVH*HQHKPLJXQJGHV/HKUDQJHERWHVLQNO.3GHU,66:6WXGLHQIlFKHUXQG
-6WXGLHQJlQJH
+ISSW
 
--
-
-hEHUSUIXQJGHV6WXGLHQIRUWVFKULWWVEHL,66:6WXGLHQIlFKHUQXQG6WXGLHQJlQJHQ
-(UPLWWOXQJGHU$EVFKOXVVQRWHIU,66:6WXGLHQIlFKHUXQG6WXGLHQJlQJH
-(UVWHOOXQJXQG9HUOHLKXQJGHV=HXJQLVVHV
-
-- hEHUSUIXQJGHV6WXGLHQIRUWVFKULWWVEHLDXVVHUIDNXOWlUHQ6WXGLHQIlFKHUQ
-- (UPLWWOXQJGHU$EVFKOXVVQRWHEHLDXVVHUIDNXOWlUHQ6WXGLHQIlFKHUQ
+UK
 
 -
 
--
+Konzeption und Durchführung der ausserfakultäre Studienfächer
+Verantwortung für alle Fragen der Leistungsüberprüfung sowie für die Organisation und den
+korrekten Ablauf der Leistungsüberprüfungen bei ausserfakultären Studienfächern
 
-VHPHVWHUZHLVH*HQHKPLJXQJGHV/HKUDQJHERWHVLQNO.3EHLDXVVHUIDNXOWlUHQ
-6WXGLHQIlFKHUQ
-
--
-
-3.
-
-8.
-
-.RQ]HSWLRQXQG'XUFKIKUXQJGHUDXVVHUIDNXOWlUH6WXGLHQIlFKHU
-9HUDQWZRUWXQJIUDOOH)UDJHQGHU/HLVWXQJVEHUSUIXQJVRZLHIUGLH2UJDQLVDWLRQXQGGHQ
-NRUUHNWHQ$EODXIGHU/HLVWXQJVEHUSUIXQJHQEHLDXVVHUIDNXOWlUHQ6WXGLHQIlFKHUQ
+PK
 
 -
 
-8.
+semesterweise Genehmigung des Lehrangebotes, inkl. KP bei ausserfakultären
+Studienfächern
 
-$QELHWHU)DNXOWlW
+UK
 
-=HXJQLV
+-
 
-,66:
+Konzeption und Durchführung der ISSW-Studienfächer und -Studiengänge
+Verantwortung für alle Fragen der Leistungsüberprüfung sowie für die Organisation und den
+korrekten Ablauf der Leistungsüberprüfungen bei ISSW-Studienfächern und
+-Studiengängen
+semesterweise Genehmigung des Lehrangebotes, inkl. KP der ISSW-Studienfächer und
+-Studiengänge
 
-$QELHWHU)DNXOWlW
+Zeugnis
+Anbieter-Fakultät
 
-/HKUDQJHERWXQG/HLVWXQJVEHUSUIXQJHQ
+PK
+
+- Überprüfung des Studienfortschritts bei ausserfakultären Studienfächern
+- Ermittlung der Abschlussnote bei ausserfakultären Studienfächern
+
+ISSW
+
+UK
+
+-
 
 Medizinische Fakultät: Bachelor «Sports Sciences»
+
+1. 1. 2010 83
+
+Lehrangebot und Leistungsüberprüfungen
+
+Überprüfung des Studienfortschritts bei ISSW-Studienfächern und -Studiengängen
+Ermittlung der Abschlussnote für ISSW-Studienfächer und -Studiengänge
+Erstellung und Verleihung des Zeugnisses
 
 446.370
 
 15
 
+446.370
+
 16
 
-0HGL]LQLVFKH
-)DNXOWlW
+Urkunde
+ISSW
+
+UK
 
 -
 
--
+Erstellung der Urkunde
+
+Medizinische
+Fakultät
+Härtefälle
 
 -
 
-$QELHWHU)DNXOWlW
+Verleihung der Urkunde durch Dekan/-in der Medizinischen Fakultät
+
+Anbieter-Fakultät
 
 -
 
+Prüfung von Ausnahmeregelungen in begründeten Fällen für ausserfakultäre Studienfächer
+durch Dekan/-in bzw. Studiendekan/in
+Antragstellung an Studiendekan/-in der Medizinischen Fakultät
+
+Medizinische
+Fakultät
+
 -
 
-8.
+Gewährung von Ausnahmeregelungen in begründeten Fällen durch Dekan/-in der
+Medizinischen Fakultät (ISSW / ausserfakultär)
 
-0HGL]LQLVFKH
-)DNXOWlW
-+lUWHIlOOH
-
-,66:
-
-8UNXQGH
-
-*HZlKUXQJYRQ$XVQDKPHUHJHOXQJHQLQEHJUQGHWHQ)lOOHQGXUFK'HNDQLQGHU
-0HGL]LQLVFKHQ)DNXOWlW ,66:DXVVHUIDNXOWlU 
-
-3UIXQJYRQ$XVQDKPHUHJHOXQJHQLQEHJUQGHWHQ)lOOHQIUDXVVHUIDNXOWlUH6WXGLHQIlFKHU
-GXUFK'HNDQLQE]Z6WXGLHQGHNDQLQ
-$QWUDJVWHOOXQJDQ6WXGLHQGHNDQLQGHU0HGL]LQLVFKHQ)DNXOWlW
-
-9HUOHLKXQJGHU8UNXQGHGXUFK'HNDQLQGHU0HGL]LQLVFKHQ)DNXOWlW
-
-(UVWHOOXQJGHU8UNXQGH
-
-446.370
 Fakultäten
