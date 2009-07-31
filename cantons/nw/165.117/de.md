@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.117"
 title: "Vollzugsverordnung betreffend die Lehrpersonen"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/67608/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/67610/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13179"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 vom 24. Juni 2008 1
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 11, 76 und 84 des Gesetzes vom 3. Juni
-1998 über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz) 2 sowie von Art. 19-27 des Gesetzes vom 17. April
-2002 über das Bildungswesen (Bildungsgesetz) 3 ,
+1998 über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz) 2 sowie von Art. 19–27 des Gesetzes vom 17.
+April 2002 über das Bildungswesen (Bildungsgesetz) 3 ,
 beschliesst:
 I.
 
@@ -24,8 +24,10 @@ ALLGEMEINE BESTIMMUNGEN
 
 Geltungsbereich
 
-Diese Verordnung gilt für alle im öffentlichrechtlichen Arbeitsverhältnis beschäftigten Lehrpersonen mit Ausnahme jener
-Bestimmungen, welche ausdrücklich auf Lehrpersonen an bestimmten Schulen eingeschränkt werden.
+1 Diese Verordnung gilt für alle im öffentlichrechtlichen Arbeitsverhältnis beschäftigten Lehrpersonen mit Ausnahme
+jener Bestimmungen, welche ausdrücklich auf Lehrpersonen an bestimmten Schulen eingeschränkt werden.
+2 Für die Schulleitungen gilt die Verordnung hinsichtlich des Teils ihres Pensums, in dem sie Unterricht erteilen. 11
+
 § 2
 
 Ergänzendes Recht
@@ -36,7 +38,7 @@ Bestimmungen enthält.
 
 1.
 
-§ 6-11 der Personalverordnung 4 ;
+§ 6–11 der Personalverordnung 4 ;
 
 2.
 
@@ -44,11 +46,11 @@ die Arbeitszeitverordnung 5 ;
 
 3.
 
-§ 8, 9, 21-23 und 25 der Entlöhnungsverordnung 6 ;
+§ 8, 9, 21–23 und 25 der Entlöhnungsverordnung 6 ;
 
 4.
 
-§ 3-5 der Weiterbildungsverordnung 7 .
+§ 3–5 der Weiterbildungsverordnung 7 .
 3 Für Lehrpersonen der Schulgemeinden gelten die abweichenden kommunalen Bestimmungen insbesondere die
 
 Entlöhnungsvereinbarung 8 .
@@ -119,9 +121,8 @@ organisatorische, administrative und planerische Tätigkeiten.
 
 Arbeitsfeld Lernende und Umfeld
 
-1 Das Arbeitsfeld Lernende und Umfeld beinhaltet Lehr- und Beratungstätigkeiten ausserhalb des Unterrichts und
-umfasst insbesondere:
-
+Das Arbeitsfeld Lernende und Umfeld beinhaltet Lehr- und Beratungstätigkeiten ausserhalb des Unterrichts und umfasst
+insbesondere:
 1.
 
 die Beurteilung und die Beratung;
@@ -192,7 +193,7 @@ die Weiterentwicklung der eigenen beruflichen Tätigkeit;
 
 3.
 
-die institutionalisierte, die nicht institutionalisierte und die schulinterne Weiterbildung gemäss § 33-40.
+die institutionalisierte, die nicht institutionalisierte und die schulinterne Weiterbildung gemäss § 33–40.
 
 III.
 
@@ -212,8 +213,8 @@ Unterrichtsverpflichtung
 1 Die Zahl der wöchentlichen Unterrichtslektionen wird für jede Kategorie von Lehrpersonen in Anhang 1 festgelegt.
 2 Die Anstellungsinstanz setzt das Pensum der Lehrperson vertraglich fest. Dieses kann nicht über der
 Unterrichtsverpflichtung gemäss Anhang 1 liegen.
-3 Die vertraglich festgelegte Lektionenzahl kann ohne Lohnanpassung jährlich um maximal zwei Lektionen überbeziehungsweise unterschritten werden; die Abweichung darf in der Summe aber nie mehr als drei Lektionen betragen.
 
+3 Die vertraglich festgelegte Lektionenzahl kann ohne Lohnanpassung jährlich um maximal zwei Lektionen überbeziehungsweise unterschritten werden; die Abweichung darf in der Summe aber nie mehr als drei Lektionen betragen.
 4 Beträgt die Abweichung von der vertraglich festgelegten Lektionenzahl in einem Jahr mehr als zwei Lektionen, ist
 eine entsprechende Vertragsanpassung vorzunehmen.
 5 Bei einem Austritt aus der Schule werden allfällige Differenzen mit dem Lohn verrechnet.
@@ -224,12 +225,16 @@ Herabsetzung der Unterrichtsverpflichtung
 
 1 Für Lehrpersonen, die im laufenden Kalenderjahr das 55. Altersjahr vollenden, vermindert sich die wöchentliche
 Unterrichtsverpflichtung gemäss Anhang 1 ab 1. August um eine Lektion.
-2 Für Lehrpersonen, die im laufenden Kalenderjahr das 60. Altersjahr vollenden, vermindert sich die wöchentliche
-Unterrichtsverpflichtung gemäss Anhang 1 ab 1. August um insgesamt drei Lektionen.
-3 Bei Teilpensen wird die Reduktion proportional angerechnet.
-4 Sind Lehrpersonen aufgrund ihres Gesundheitszustandes beschränkt arbeitsfähig, kann die Anstellungsinstanz die
+2 Für Lehrpersonen, die im laufenden Kalenderjahr das 58. Altersjahr vollenden, vermindert sich die wöchentliche
+
+Unterrichtsverpflichtung gemäss Anhang 1 ab 1. August um insgesamt zwei Lektionen. 11
+3 Für Lehrpersonen, die im laufenden Kalenderjahr das 60. Altersjahr vollenden, vermindert sich die wöchentliche
+
+Unterrichtsverpflichtung gemäss Anhang 1 ab 1. August um insgesamt drei Lektionen. 11
+4 Bei Teilpensen wird die Reduktion proportional angerechnet. 11
+5 Sind Lehrpersonen aufgrund ihres Gesundheitszustandes beschränkt arbeitsfähig, kann die Anstellungsinstanz die
 wöchentliche Unterrichtsverpflichtung ohne Lohnreduktion befristet angemessen herabsetzen. In diesem Fall sind § 10
-Abs. 3-4 nicht anwendbar.
+Abs. 3–4 nicht anwendbar. 11
 
 § 12
 
@@ -297,7 +302,6 @@ Erteilung von Unterricht an einer anderen Schule
 Die Anstellungsinstanz kann eine Lehrperson verpflichten, im Rahmen des vertraglich vereinbarten Pensums
 vorübergehend an einer anderen öffentlichen Schule zu unterrichten, wenn an der eigenen Schule nicht das volle
 Pensum abgedeckt werden kann.
-
 § 16
 
 Ausfall des Unterrichts
@@ -362,6 +366,7 @@ gemäss Anhang 1 einem Lohnband zugeordnet.
 
 1 Lehrpersonen mit nicht stufengerechter fachlicher Ausbildung für die zu unterrichtenden Fächer werden mindestens
 ein Lohnband tiefer eingestuft.
+
 2 Lehrpersonen mit nicht stufengerechter pädagogischer Ausbildung werden mindestens ein Lohnband tiefer
 eingestuft.
 3 Personen ohne pädagogische Ausbildung werden unter Berücksichtigung von Vorbildung und beruflicher Erfahrung
@@ -557,7 +562,6 @@ Allgemeine Bestimmungen
 Zweck
 
 1 Die Weiterbildung ist sowohl Recht als auch Pflicht der Lehrpersonen und bewahrt deren Fähigkeit, den beruflichen
-
 Auftrag gemäss Art. 22 des Bildungsgesetzes 3 wahrzunehmen.
 2 Ferner dient die Weiterbildung der Lehrpersonen der Entwicklung der Schule im Allgemeinen.
 
@@ -634,6 +638,7 @@ Vollzeitweiterbildung
 1 Die Schulleitung kann eine länger dauernde Vollzeitweiterbildung bewilligen.
 2 Eine solche kann in der Regel frühestens nach zehn Jahren Unterrichtstätigkeit und spätestens fünf Jahre vor
 Erreichen des ordentlichen Pensionierungsalters absolviert werden.
+
 3 Es besteht kein Anspruch auf eine Vollzeitweiterbildung.
 
 B.
@@ -790,7 +795,7 @@ erhoben.
 Rückerstattung
 
 Bei einer Weiterbildung zum Erwerb einer Zusatzqualifikation haben die Lehrpersonen die Kostenbeteiligung der
-Arbeitgeberin oder des Arbeitgebers nach den Bestimmungen von § 9-13 der Weiterbildungsverordnung 7 zurück zu
+Arbeitgeberin oder des Arbeitgebers nach den Bestimmungen von § 9–13 der Weiterbildungsverordnung 7 zurück zu
 erstatten.
 2.
 
@@ -800,12 +805,13 @@ Mittelschule und Berufsfachschule
 
 Kostenübernahme
 
-Die Kostenübernahme richtet sich für die Lehrpersonen der kantonalen Mittelschule und der Berufsfachschule nach § 68 der Weiterbildungsverordnung 7 .
+Die Kostenübernahme richtet sich für die Lehrpersonen der kantonalen Mittelschule und der Berufsfachschule nach § 6–
+8 der Weiterbildungsverordnung 7 .
 § 49
 
 Rückerstattung
 
-Die Rückerstattung der Kostenbeteiligung der Arbeitgeberin oder des Arbeitgebers richtet sich nach § 9-13 der
+Die Rückerstattung der Kostenbeteiligung der Arbeitgeberin oder des Arbeitgebers richtet sich nach § 9–13 der
 Weiterbildungsverordnung 7 .
 VII.
 
@@ -830,11 +836,11 @@ Aufhebung bisherigen Rechts
 Folgende Bestimmungen werden aufgehoben:
 1.
 
-§ 93-113 der Vollzugsverordnung vom 1. Juli 2003 zum Gesetz über die Volksschule (Volksschulverordnung) 9 ;
+§ 93–113 der Vollzugsverordnung vom 1. Juli 2003 zum Gesetz über die Volksschule (Volksschulverordnung) 9 ;
 
 2.
 
-§ 63 sowie § 66-73 der Vollzugsverordnung vom 12. Juni 2007 zum Gesetz über die kantonale Mittelschule
+§ 63 sowie § 66–73 der Vollzugsverordnung vom 12. Juni 2007 zum Gesetz über die kantonale Mittelschule
 (Mittelschulverordnung) 10 .
 
 § 53
@@ -882,3 +888,7 @@ NG 312.11
 10
 
 NG 314.11
+
+11
+
+Fassung gemäss Regierungsratsbeschluss vom 3. März 2009, A 2009, 359; in Kraft seit 1. August 2009
