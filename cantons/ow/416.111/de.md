@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "416.111"
 title: "Ausführungsbestimmungen über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/66287/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/66289/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12871"
 format: "pdf"
 ---
@@ -182,10 +182,10 @@ im Ausbildungsbetrieb tätig ist und
 b. mindestens eine fünfjährige einschlägige Berufserfahrung hat oder
 mindestens eine dreijährige einschlägige Berufserfahrung mit Führungsfunktion in einem entsprechenden Betrieb nachweist.
 4
+
 Das Amt für Berufsbildung kann zur Abklärung der gesetzlichen
 Anforderungen für die Bildungsbewilligung Fachberater beiziehen. Diese
 werden analog der Prüfungsexperten entschädigt.
-
 Art. 11
 
 Überschreitung der bewilligten Höchstzahl
@@ -329,6 +329,7 @@ Berufsfachschule für den notwendigen Kontakt zum Lehrbetrieb sowie zur
 gesetzlichen Vertretung unmündiger Lernender und zieht das Amt für
 Berufsbildung bei.
 2
+
 In schwerwiegenden Fällen kann das Rektorat den Widerruf der
 Genehmigung des Lehrvertrags beim Amt für Berufsbildung beantragen.
 
@@ -425,6 +426,7 @@ nicht antreten oder zu Ende führen kann, hat die Prüfungsleitung umgehend
 zu informieren und gegebenenfalls ein Arztzeugnis beizubringen. Das Amt
 für Berufsbildung kann bei begründeter Absenz besondere Nachprüfungen
 anordnen.
+
 2
 
 Bei unbegründeter Absenz hat die angemeldete Person die verursachten
@@ -448,6 +450,7 @@ zusammengestellt und dokumentiert sind (Selbstevaluation);
 b. diese Kompetenzen durch die zuständige Stelle (Betrieb, Schule,
 Organisation der Arbeitswelt) institutionell überprüft und anerkannt
 worden sind (Fremdevaluation).
+
 a. die
 
 Art. 30
@@ -462,13 +465,9 @@ für ein genügendes Angebot in der Nachholbildung.
 
 Es prüft die Voraussetzungen, welche die Lernenden mitbringen müssen
 und legt die noch zu erbringenden Lernleistungen fest.
-
 3
-Für Lernende ohne Abschluss auf der Sekundarstufe II ist die
-Nachholbildung kostenlos. Alle übrigen haben sich an den Kosten zu
-beteiligen. Die Kostenbeteiligung ist so zu bemessen, dass sie den Zugang
-zu den Angeboten und deren interkantonale Konkurrenzfähigkeit nicht
-beeinträchtigt.
+
+Die Nachholbildung ist kostenlos.8
 
 III. Höhere Berufsbildung
 Art. 31
@@ -515,9 +514,9 @@ Die Fachstelle für Weiterbildung fördert die Zusammenarbeit unter den
 Institutionen der Weiterbildung durch Information und Beiträge im Rahmen
 der verfügbaren Mittel.
 3
+
 Die Fachstelle für Weiterbildung vertritt den Kanton in regionalen und
 eidgenössischen Gremien zu Themen der Weiterbildung.
-
 Art. 34
 
 Anbieter
@@ -563,6 +562,7 @@ Das Berufs- und Weiterbildungszentrum führt Weiterbildungsangebote in
 den Bereichen Sprache, Informatik und betriebswirtschaftliche Grundlagen.
 Diese Angebote ergänzen jene der Berufsverbände und der privaten
 Anbieter.
+
 2
 Der Kanton kann gegen Entschädigung Räume und Einrichtungen für
 Weiterbildungsangebote zur Verfügung stellen.
@@ -596,6 +596,7 @@ d. Förderung des Berufswahlprozesses innerhalb der Sekundarstufe I.
 Die Berufs- und Weiterbildungsberatung erhebt Daten über die
 Anschlusslösungen der Schülerinnen und Schüler am Ende der
 obligatorischen Schulzeit.
+
 Art. 39
 
 Zusammenarbeit
@@ -607,10 +608,10 @@ Sekundarstufe I, den Lehrbetrieben, weiteren Bildungsinstitutionen, den
 Arbeitsmarktbehörden sowie den Berufs- und Laufbahnberatungen anderer
 Kantone zusammen.
 2
+
 Information und Beratung zu Berufen, die ein Studium an einer
 universitären Hochschule erfordern, werden nach Möglichkeit in
 Zusammenarbeit mit dem Kanton Nidwalden sichergestellt.
-
 Art. 40
 
 Kosten
@@ -670,10 +671,10 @@ Antrag stellen, die Bewilligung bzw. die Anerkennung zu entziehen, wenn
 die gesetzlichen Anforderungen nicht erfüllt sind.
 
 3
+
 Private Bildungsanbieter, bei welchen Mängel festgestellt wurden, haben
 die Kosten des Aufsichtsverfahrens und notwendiger Massnahmen zu
 tragen.
-
 Art. 45
 
 Beiträge an private Bildungsanbieter
@@ -704,7 +705,6 @@ oder kantonalen Lehrwerkstätten;
 e. die höhere Berufsbildung an kantonalen Berufsfachschulen sowie an
 kantonalen höheren Fachschulen;
 f. die Bildung von Berufsbildungsverantwortlichen, namentlich Prüfungsexpertinnen und Prüfungsexperten (Art. 47 BBG).
-
 2
 
 Die Finanzierung kann in Form von Pauschalen erfolgen.
@@ -754,9 +754,9 @@ des Kantons Leistungen in der beruflichen Grundbildung und der höheren
 Berufsbildung erbringen, leistet der Kanton Investitionsbeiträge. Diese
 decken höchstens 50 Prozent der Kosten.
 2
+
 Gesuche um Investitionsbeiträge sind beim Amt für Berufsbildung nach
 dessen Richtlinien einzureichen.
-
 Art. 49
 
 Kostentragung im Qualifikationsverfahren
@@ -766,7 +766,7 @@ Kostentragung im Qualifikationsverfahren
 In der Regel verzichtet der Kanton auf die Weiterverrechnung der Kosten
 für Prüfungsmaterial und für Prüfungsräume an die Lehrbetriebe. In
 begründeten Fällen, insbesondere bei hohen Beträgen, kann das Amt für
-Berufsbildung von diesem Grundsatz abweichen.8
+Berufsbildung von diesem Grundsatz abweichen.9
 2
 
 Die Entschädigung der Kommission für Qualifikationsverfahren und der
@@ -809,22 +809,22 @@ Durch diese Ausführungsbestimmungen werden im Sinne von Art. 132
 Abs. 3 Bst. b BiG und Art. 25 Abs. 2 BiV folgende Erlasse abgelöst und
 ausser Kraft gesetzt:
 a. die Vollziehungsverordnung zur Bundesgesetzgebung über die
-Berufsbildung (Berufsbildungsverordnung) vom 8. September 19959,
+Berufsbildung (Berufsbildungsverordnung) vom 8. September 199510,
 b. die Verordnung über die Berufsbildung des Landwirts und der Bäuerin
-vom 30. Juni 197810,
+vom 30. Juni 197811,
 c. die Verordnung über die hauswirtschaftliche Weiterbildung vom
-13. November 198711.
+13. November 198712.
 2
 
 Es werden aufgehoben:
 a. die Ausführungsbestimmungen über die Berufsbildung (übergangsrechtliche Bestimmungen über die Organe der Berufsbildung und die
-Zuständigkeiten) vom 4. Juli 200612,
+Zuständigkeiten) vom 4. Juli 200613,
 b. die Ausführungsbestimmungen über Gebühren und Entschädigungen im
-Berufsbildungsbereich vom 14. Oktober 199713,
+Berufsbildungsbereich vom 14. Oktober 199714,
 c. die Ausführungsbestimmungen über die Kostgelder an der
-landwirtschaftlichen Schule in Giswil vom 15. September 199214,
+landwirtschaftlichen Schule in Giswil vom 15. September 199215,
 d. die Ausführungsbestimmungen über Kurs- und Schulgelder an der
-hauswirtschaftlichen Fachschule vom 28. Juni 199415.
+hauswirtschaftlichen Fachschule vom 28. Juni 199416.
 Art. 53
 
 Inkrafttreten
@@ -847,16 +847,19 @@ Diese Ausführungsbestimmungen treten am 1. April 2007 in Kraft.
 13
 14
 15
+16
 
 ABl 2007, 492; geändert durch Nachtrag vom 19. August 2008, in Kraft rückwirkend
-seit 1. August 2008 (ABl 2008, 1360), und die Ausführungsbestimmungen über die
-Kantonsschule vom 25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1998)
+seit 1. August 2008 (ABl 2008, 1360), die Ausführungsbestimmungen über die
+Kantonsschule vom 25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1998),
+und Nachtrag vom 12. Mai 2009, in Kraft seit 1. August 2009 (ABl 2009, 815)
 SR 412.10
 GDB 410.1
 GDB 410.11
 GDB 416.211
 GDB 416.212
 Eingefügt durch die AB über die Kantonsschule vom 25. November 2008 (Art. 16)
+Geändert durch Nachtrag vom 12. Mai 2009
 Geändert durch Nachtrag vom 19. August 2008
 LB XXIII 427, XXV, 309, XXV, 381, ABl 2001, Anhang S. 48, ABl 2006, 1014
 LB XVI, 180, XXII, 235, XXV, 309, ABl 2001, 109
