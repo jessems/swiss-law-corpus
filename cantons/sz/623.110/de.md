@@ -3,300 +3,375 @@ jurisdiction: "SZ"
 number: "623.110"
 title: "Verordnung über die Mittelschulen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/84912/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/84913/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17209"
 format: "pdf-layout"
 ---
 
 # Verordnung über die Mittelschulen[^1]
 
-(Vom 9. Mai 1973)
+(Vom 20. Mai 2009)
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf § 2 des Gesetzes vom 23. März 1972 über die Mittelschulen im Kanton Schwyz[^2] und § 40 Buchstabe e der Kantonsverfassung,[^3]
+gestützt auf § 2 des Gesetzes über die Mittelschulen im Kanton Schwyz vom 23. März 1972[^2] und § 40 Buchstabe e der Kantonsverfassung vom 23. Oktober 1898,[^3] nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
-# I. Kantonale Mittelschulen
+# I. Allgemeine Bestimmungen
 
-###### § 1[^4] 1. Schultypen – a) Aufzählung
+###### § 1 Geltungsbereich
 
-An den kantonalen Mittelschulen können folgende Schultypen geführt werden:
+<sup>1</sup> Diese Verordnung regelt das Mittelschulwesen. Als Mittelschulen gelten allgemeinbildende Vollzeitschulen der Sekundarstufe II.
 
-- a) Maturitätsschule (Gymnasium)
-- b) Handelsmittelschule
-- c) Diplommittelschule
+<sup>2</sup> Diese Verordnung gilt für die kantonalen Mittelschulen vollumfänglich.
 
-###### § 2[^5] b) Bestimmung der Typen, des Fächerangebots, der Klassen und der Lektionen
+<sup>3</sup> Für die privaten Mittelschulen gelten die Bestimmungen der Abschnitte I., III. und IX. sowie die weiteren Bestimmungen, in denen sie ausdrücklich erwähnt sind.
 
-<sup>1</sup> Der Regierungsrat legt die Schultypen in den einzelnen kantonalen Mittelschulen und das Fächerangebot (Grundlagen-, Schwerpunkt- und Ergänzungs-fächer) an den Maturitätsschulen gemäss Maturitätsanerkennungsreglement (MAR) fest. Er bestimmt auf Antrag der Schulleitung die Zahl der Klassen und legt bei den Maturitätsschulen, den Handels- und Diplommittelschulen die zur Verfügung stehenden Lektionen pro Klasse fest.
+###### § 2 Grundsatz
 
-<sup>2</sup> Er verteilt die einzelnen Schultypen sowie das Fächerangebot gemäss MAR unter Berücksichtigung einer rationellen Schulführung so, dass den einzelnen Regionen möglichst alle Typen sowie ein angemessenes Fächerangebot zugänglich sind.
+<sup>1</sup> Die Mittelschulen vermitteln den Schülerinnen und Schülern eine umfassende Allgemein- und Persönlichkeitsbildung als Vorbereitung auf das Studium an einer Hochschule oder einer anderen Bildungsinstitution auf der Tertiärstufe sowie auf anspruchsvolle Aufgaben in der Gesellschaft.
 
-###### § 3[^6] c) Maturitätsschulen
+<sup>2</sup> Sie fördern die Fähigkeit des vernetzten Denkens, die Willenskraft zur Leistungserbringung, die Sensibilität in ethischen, sozialen und musischen Belangen sowie die physischen Fähigkeiten ihrer Schülerinnen und Schüler.
 
-<sup>1</sup> Die Maturitätsschulen haben die Anforderungen des Maturitätsanerkennungsreglements (MAR) zu erfüllen.
+<sup>3</sup> Sie orientieren sich an christlichen, humanistischen und demokratischen Wertvorstellungen.
 
-<sup>2</sup> Der Eintritt in die Maturitätsschule erfolgt aus der Sekundarstufe I.
+###### § 3 Zielsetzung
 
-<sup>3</sup> Der Regierungsrat legt die Dauer der Maturitätsschule fest. Vorbehalten bleiben die Minimalanforderungen des MAR.
+<sup>1</sup> Der Kanton ist für ein leistungsfähiges, qualitativ hoch stehendes und bedarfsgerechtes Mittelschulangebot besorgt.
 
-###### § 4[^7] d) Handelsmittelschule
+<sup>2</sup> Die Mittelschulangebote erfüllen die Voraussetzungen für die gesamtschweizerische Anerkennung.
 
-<sup>1</sup> Die Handelsmittelschule vermittelt berufliches Wissen und Können, verbunden mit einer guten Allgemeinbildung. Sie hat den Anforderungen der Berufsbildungsgesetzgebung zu entsprechen, sofern eine berufliche Grundbildung oder eine Berufsmaturität angeboten werden. In diesen Fällen beaufsichtigt das für die Berufsbildung zuständige Amt die Ausbildung.
+###### § 4 Qualitätssicherung und -entwicklung
 
-<sup>2</sup> Der Eintritt in die Handelsmittelschule erfolgt aus der Sekundarstufe I.
+Die Qualität der Mittelschulen ist zu sichern, zu entwickeln und regelmässig zu überprüfen. Der Regierungsrat legt die Rahmenbedingungen fest.
 
-###### § 5[^8]
+###### § 5 Schultypen
 
-###### § 5a[^9] f) Diplommittelschule
+An den Mittelschulen können folgende Schultypen geführt werden:
 
-<sup>1</sup> Die Diplommittelschule vermittelt eine erweiterte Allgemeinbildung mit berufsspezifischen Kompetenzen in den Bereichen Gesundheit, Soziales und Erziehung, Musik und Gestaltung. Sie ist in Übereinstimmung mit interkantonalen Anforderungen und Empfehlungen auszugestalten.
+- a) Gymnasiale Maturitätsschule;
+- b) Fachmittelschule.
 
-<sup>2</sup> Der Eintritt in die Diplommittelschule erfolgt aus der Sekundarstufe I.
+###### § 6 Gymnasiale Maturitätsschule (Gymnasium)
 
-<sup>3</sup> Der Regierungsrat legt die Dauer der Diplommittelschule in Übereinstimmung mit interkantonalen Vereinbarungen fest.
+<sup>1</sup> Die Maturitätsschule hat die Anforderungen der Verordnung des Bundesrats und des Reglements der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von gymnasialen Maturitätsausweisen (MAR)[^4] zu erfüllen. Sie strebt somit eine breit gefächerte, ausgewogene und kohärente Bildung an, nicht aber eine fachspezifische oder berufliche Ausbildung (Art. 5 MAR). Der erfolgreiche Besuch der gymnasialen Maturitätsschule führt zur eidgenössisch anerkannten gymnasialen Maturität.
 
-###### § 6 2. Internate
+<sup>2</sup> Der Regierungsrat legt die Dauer der Maturitätsschule in Übereinstimmung mit dem MAR fest.
 
-<sup>1</sup> An den kantonalen Mittelschulen können Internate oder Tagesinternate geführt werden, wenn ein Bedürfnis dafür besteht; Konkordatsverpflichtungen bleiben vorbehalten.
+###### § 7 Fachmittelschule
 
-<sup>2</sup> Die Internate sind grundsätzlich finanziell selbsttragend zu führen.
+<sup>1</sup> Die Fachmittelschule hat den Anforderungen des Reglements über die Anerkennung der Abschlüsse von Fachmittelschulen der EDK (EDK-Anerkennungsreglement FMS)[^5] zu entsprechen. Sie vermittelt eine erweiterte Allgemeinbildung mit berufsspezifischen Kompetenzen in definierten Berufsfeldern. Der erfolgreiche Besuch der Fachmittelschule führt zu einem Fachmittelschulabschluss und in ausgewählten Berufsfeldern zur Fachmaturität.
 
-###### § 7[^10] 3. Leitung – a) Rektorat
+<sup>2</sup> Der Regierungsrat legt die Dauer der Fachmittelschule unter Berücksichtigung der Minimalanforderungen des EDK-Anerkennungsreglements fest.
 
-Die unmittelbare Leitung jeder kantonalen Mittelschule besorgt ein Rektor.
+# II. Kantonale Mittelschulen
 
-###### § 8[^11]
+###### § 8 Trägerschaft
 
-###### § 9[^12] c) Kompetenzen
+<sup>1</sup> Der Kanton führt folgende kantonale Mittelschulen als unselbstständige öffentlich-rechtliche Anstalten mit Leistungsaufträgen:
 
-Soweit sich die Obliegenheiten des Rektors und weiterer Angestellter nicht aus dieser Verordnung und den Vollziehungsvorschriften des Regierungsrates ergeben, müssen sie vom Schulrat in einem Reglement umschrieben werden.
+- a) Kantonsschule Kollegium Schwyz;
+- b) Kantonsschule Ausserschwyz.
 
-###### § 10[^13] 4. Lehrpersonen und übrige Angestellte
+<sup>2</sup> Die kantonalen Mittelschulen führen die vom Regierungsrat zugeteilten Schultypen. Bei Bedarf können sie mit Genehmigung des Regierungsrates weitere Schulangebote führen.
 
-In Bezug auf das Arbeitsverhältnis der Lehrpersonen und der übrigen Angestellten sind die Personal- und Besoldungsverordnung[^14] bzw. die entsprechenden Ausführungsbestimmungen massgebend.
+<sup>3</sup> Der Kanton erstellt, betreibt und unterhält die Bauten der kantonalen Mittelschulen mit den notwendigen Räumlichkeiten und Einrichtungen für einen zeitgemässen, stufengerechten Unterricht. Er sorgt für angemessene Aufenthalts- und Verpflegungsmöglichkeiten.
 
-###### § 11[^15]
+###### § 9 Leistungsauftrag
 
-###### § 12[^16]
+<sup>1</sup> Der Leistungsauftrag umschreibt namentlich für alle Angebote der Mittelschulbildung die zu erbringenden Leistungen, die damit verbundenen Qualitätsstandards, die finanziellen Mittel, die Verantwortlichkeiten und das Controlling.
 
-###### § 13[^17]
+<sup>2</sup> Der Regierungsrat erteilt nach Anhören des Erziehungsrates den Leistungsauftrag. Er berücksichtigt dabei die regionalen Gegebenheiten des Kantons, die Bedürfnisse der Schülerinnen und Schüler und die Wirtschaftlichkeit.
 
-###### § 14[^18]
+###### § 10 Organisationseinheit
 
-###### § 15 6. Schüler – a) Aufnahme
+Eine kantonale Mittelschule ist eine geleitete, pädagogische und betriebliche Organisationseinheit. Sie umfasst die Schulleitung, die Lehrpersonen, die Schülerinnen und Schüler sowie das Betriebspersonal.
 
-<sup>1</sup> Jeder im Kanton wohnhafte Schüler ist zum Eintritt in eine kantonale Mittelschule berechtigt, wenn er die vom Erziehungsrat erlassenen Aufnahmebedingungen erfüllt. Das Erziehungsdepartement kann ihn unter Vorbehalt von § 21 Abs. 3 Buchstabe b nach Anhören der Eltern einer privaten Mittelschule zuweisen, wenn eine rationelle Schulführung das erfordert; das Nähere regelt der Regierungsrat.
+# III. Schulbetrieb
 
-<sup>2</sup> Schüler mit ausserkantonalem Wohnsitz können in eine kantonale Mittelschule aufgenommen werden, wenn sie die Aufnahmebedingungen erfüllen und die Zahl der verfügbaren Plätze die Aufnahme rechtfertigt.
+###### § 11 Schuljahr und Unterrichtszeit
 
-<sup>3</sup> Für die Aufnahme in das Lehrerseminar bleiben die staatsvertraglichen Verpflichtungen des Kantons vorbehalten.
+<sup>1</sup> Das Schuljahr beginnt am 1. August und endet am 31. Juli des folgenden Jahres.
 
-###### § 16[^19] b) Schulgeld, Internatskosten
+<sup>2</sup> Die jährliche und wöchentliche Unterrichtszeit wird durch den Erziehungsrat festgelegt.
 
-Für die Schüler ist ein vom Regierungsrat festzusetzendes Schulgeld zu entrichten.
+###### § 12 Schulkonzept
 
-###### § 17 c) Rechte und Pflichten
+<sup>1</sup> Jede Schule erlässt ein Schulkonzept. Dieses umfasst die pädagogische Organisation der Ausbildungsgänge.
 
-<sup>1</sup> Der Erziehungsrat regelt in Zusammenarbeit mit den Rektoren die Rechte und die Pflichten der Schüler an den kantonalen Mittelschulen.
+<sup>2</sup> Der Erziehungsrat definiert die Inhalte und genehmigt die Schulkonzepte für die einzelnen Schultypen unter Berücksichtigung der gesamtschweizerischen Anerkennung.
 
-<sup>2</sup> Der Schulrat erlässt in Zusammenarbeit mit den Rektoren für das Internat oder das Tagesinternat eine Hausordnung.
+###### § 13 Aufnahme, Promotion und Prüfungen
 
-###### § 18 7. Rechnungswesen
+<sup>1</sup> Der Erziehungsrat regelt die Aufnahme- und Promotionsbedingungen sowie die Beurteilung des Arbeits- und Sozialverhaltens der Schülerinnen und Schüler.
 
-<sup>1</sup> Jede kantonale Mittelschule führt im Rahmen der Vorschriften über den Finanzhaushalt des Kantons eine eigene Rechnung.
+<sup>2</sup> Er erlässt die Prüfungsreglemente für die einzelnen Schultypen im Rahmen des Bundesrechts und der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen.[^6]
 
-<sup>2</sup> Voranschlag und Rechnung sind mit dem Staatsvoranschlag bzw. der Staatsrechnung dem Kantonsrat zu unterbreiten.
+###### § 14 Schulversuche
 
-# II. Private Mittelschulen
+<sup>1</sup> Die Mittelschulen können Schulversuche durchführen. Diese bedürfen der Bewilligung des Erziehungsrates.
 
-###### § 19[^20] 1. Anerkennung der Abschlusszeugnisse
+<sup>2</sup> Schulversuche an kantonalen Mittelschulen, die Strukturänderungen beinhalten oder Mehrkosten verursachen, bedürfen der Bewilligung des Regierungsrates; der Erziehungsrat stellt ihm hiezu Antrag.
 
-<sup>1</sup> Zur Anerkennung der Abschlusszeugnisse, die an privaten Mittelschulen ausgestellt werden, ist der Regierungsrat befugt.
+<sup>3</sup> Die Bewilligungsbehörde kann für die Durchführung von Schulversuchen von dieser Verordnung und von ihren Ausführungsvorschriften abweichende Sonderbestimmungen erlassen.
 
-<sup>2</sup> Er erteilt die Anerkennung, wenn die Schule den vom Erziehungsrat zu genehmigenden Schulkonzepten und zu erlassenden Prüfungsreglementen entspricht.
+<sup>4</sup> Schulversuche werden befristet, fachlich begleitet und ausgewertet.
 
-###### § 20[^21] 2. Schultypen
+# IV. Schülerinnen und Schüler
 
-Die privaten Mittelschulen können ein Untergymnasium führen.
+###### § 15 Grundsatz
 
-###### § 21[^22] 3. Kantonsbeiträge – a) Voraussetzungen
+<sup>1</sup> Schülerinnen und Schüler erfüllen das Anforderungsprofil für eine Mittelschulausbildung und verfügen über eine überdurchschnittliche und auf Selbstständigkeit beruhende Lernbereitschaft, die es ihnen erlaubt, die Bildungsziele der Mittelschultypen zu erreichen.
 
-<sup>1</sup> Der Kanton richtet privaten Mittelschulen für Schüler ab dem 9. Schuljahr Beiträge aus.
+<sup>2</sup> Sie tragen Verantwortung für den eigenen Lernprozess und Mitverantwortung für die Lerngemeinschaft.
 
-<sup>2</sup> Der Regierungsrat bezeichnet die subventionierbaren Schultypen und Schulklassen in den einzelnen privaten Mittelschulen.
+###### § 16 Aufnahme
 
-<sup>3</sup> Beiträge werden nur ausgerichtet, wenn
+<sup>1</sup> Alle im Kanton wohnhaften Schülerinnen und Schülern sind zum Eintritt in eine kantonale Mittelschule berechtigt, wenn sie die Aufnahmebedingungen erfüllen.
 
-- a) die Abschlussprüfungen der Schultypen gemäss § 19 anerkannt werden;
-- b) die Schule sich verpflichtet, die im Kanton wohnhaften Schüler aufzunehmen, sofern diese sich um die Aufnahme bewerben, den Anforderungen des von ihnen gewählten Schultyps gewachsen und die Schul- und Hausordnung anzuerkennen bereit sind und nicht anderslautende Sonderabmachungen mit einzelnen Schulen getroffen werden;
-- c) die Schule ihre Lehrkräfte zur Fortbildung nach den Richtlinien, die für die Kantonsschullehrer gelten, verpflichtet.
+<sup>2</sup> Das zuständige Amt kann im Ausnahmefall Schülerinnen und Schüler nach Anhören der Erziehungsberechtigten und der Schulleitungen einer kantonalen oder privaten Mittelschule zuweisen.
 
-###### § 22[^23] b) Beitragshöhe
+<sup>3</sup> Schülerinnen und Schüler mit ausserkantonalem Wohnsitz können in eine kantonale Mittelschule aufgenommen werden, wenn sie die Aufnahmebedingungen erfüllen und die Zahl der im Leistungsauftrag der einzelnen Schule definierten verfügbaren Plätze die Aufnahme zulässt.
 
-<sup>1</sup> Der Beitrag für jeden im Kanton wohnhaften Schüler beträgt Fr. 15 600.-- pro Schuljahr.
+###### § 17 Rechte
 
-<sup>2</sup> Dieser Beitrag entspricht dem Landesindex der Konsumentenpreise von 104.1 Punkten im August 1998 und wird jährlich der Teuerung angepasst.
+<sup>1</sup> Die Schülerinnen und Schüler sind über schulische Fragen und ihren Leistungsstand angemessen zu informieren.
 
-###### § 23[^24] c) Schulgeld
+<sup>2</sup> Sie haben das Recht bei der Schulleitung schriftlich oder mündlich Vorschläge und Beschwerden vorzubringen.
 
-<sup>1</sup> Die privaten Mittelschulen, die Beiträge nach § 22 beziehen, können für die Schüler ein Schulgeld erheben und für den Besuch des Internates oder Tagesinternates Rechnung stellen.
+<sup>3</sup> Sie können sich in einer Schülerorganisation zusammenschliessen.
 
-<sup>2</sup> Im Kanton Schwyz wohnhafte Schüler dürfen nicht höher belastet werden als ausserkantonale Schüler.
+###### § 18 Pflichten
 
-###### § 24[^25]
+<sup>1</sup> Die Schülerinnen und Schüler sind verpflichtet, am Unterricht in den obligatorischen und den von ihnen gewählten Fächern sowie an den übrigen obligatorischen Schulveranstaltungen teilzunehmen.
 
-###### § 24a[^26] 4. Untergymnasien
+<sup>2</sup> Sie haben die Anordnung von Lehrpersonen und Schulbehörden zu befolgen und die Schul- und Hausordnung einzuhalten.
 
-Die Bezirke können die Untergymnasien mit Beiträgen unterstützen.
+###### § 19 Disziplinarmassnahmen
 
-###### § 25[^27] 5. Schuldauer
+<sup>1</sup> Gegen Schülerinnen und Schüler, deren Verhalten zu Beanstandungen Anlass gibt, können sowohl die Lehrpersonen als auch die Schulleitung pädagogisch sinnvolle Massnahmen ergreifen.
 
-<sup>1</sup> An den privaten Mittelschulen ist die Schuldauer für die anerkannten Schultypen gleich wie jene der von den kantonalen Mittelschulen geführten Typen.
+<sup>2</sup> Können disziplinarische Schwierigkeiten damit nicht gelöst werden, stehen folgende Massnahmen zur Verfügung:
 
-<sup>2</sup> Die Schuldauer der übrigen anerkannten Schultypen regelt der Erziehungsrat im Einvernehmen mit den Trägern der privaten Mittelschulen.
+- a) mündlicher Verweis mit Meldung an die Schulleitung;
+- b) Wegweisung aus dem Unterricht mit Meldung an die Schulleitung;
+- c) schriftliche Verwarnung;
+- d) Androhung der Wegweisung aus der Schule;
+- e) Wegweisung aus der Schule.
 
-###### § 26[^28] 6. Schuleintritt
+<sup>3</sup> Lehrpersonen können Disziplinarmassnahmen gemäss Abs. 2 Bst. a-b, die Schulleitung kann Disziplinarmassnahmen gemäss Abs. 2 Bst. a-e verfügen. Sie informiert die Eltern über Disziplinarmassnahmen gemäss Abs. 2 Bst. c-e.
 
-Die privaten Mittelschulen haben für den Eintritt in die anerkannten Schultypen den Schülern aus dem Kanton Schwyz die gleichen Eintrittsmöglichkeiten zu gewähren, wie sie für die kantonalen Mittelschulen vorgesehen sind (§ 3 Abs. 2; § 4 Abs. 2; § 5 Abs. 4 und § 5a Abs. 2).
+# V. Erziehungsberechtigte
 
-# III. Gemeinsame Bestimmungen
+###### § 20 Begriff
 
-###### § 27[^29] 1. Beginn des Schuljahres
+Erziehungsberechtigte sind Eltern und andere Personen, die nach Massgabe des Schweizerischen Zivilgesetzbuches[^7] berechtigt sind, die Schülerinnen und Schüler bei Entscheiden in schulischen Belangen zu vertreten.
 
-Das Schuljahr beginnt an den kantonalen Mittelschulen und an den anerkannten privaten Mittelschulen nach den Sommerferien.
+###### § 21 Information und Zusammenarbeit
 
-###### § 28[^30] 2. Lehrpläne, Schulkonzepte
+<sup>1</sup> Die Schulen informieren die Erziehungsberechtigten über wichtige Schulangelegenheiten sowie insbesondere über Leistung und Verhalten der Jugendlichen.
 
-Der Erziehungsrat erlässt in Zusammenarbeit mit den Schulen für die einzelnen Schultypen Lehrpläne oder genehmigt deren Schulkonzepte.
+<sup>2</sup> Die Erziehungsberechtigten sind für den regelmässigen Besuch des Unterrichts und der Schulveranstaltungen der ihnen anvertrauten minderjährigen Jugendlichen verantwortlich.
 
-###### § 29[^31] 3. Prüfungsreglemente
+<sup>3</sup> Sie arbeiten bei der Ausbildung und Erziehung der Jugendlichen ihrer Verantwortlichkeit gemäss mit den Lehrpersonen und der Schulleitung zusammen. Nach Absprache mit der Schulleitung haben sie das Recht, den Unterricht und die Schulveranstaltungen ihrer Kinder zu besuchen. Die Leitbilder oder Schulordnungen der einzelnen Schulen können weitere Mitwirkungsrechte vorsehen.
 
-Der Erziehungsrat erlässt im Rahmen des Bundesrechts oder gestützt auf die Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Diplomvereinbarung) für die einzelnen Mittelschultypen die Prüfungsreglemente.
+# VI. Lehrpersonen
 
-###### § 30 4. Aufnahme und Promotionsordnung
+###### § 22 Auftrag
 
-Über die Aufnahmebedingungen und die Promotion erlässt der Erziehungsrat in Zusammenarbeit mit den Mittelschulen die erforderlichen Vorschriften.
+Lehrpersonen erfüllen ihren beruflichen Auftrag, indem sie Aufgaben in den Bereichen Unterricht und Erziehung, Gestaltung und qualitative Weiterentwicklung der Schule sowie regelmässige Weiterbildung wahrnehmen.
 
-# IV. Behörden
+###### § 23 Ausbildung
 
-###### § 31[^32] 1. Regierungsrat
+Lehrpersonen verfügen über die für die Ausübung ihres Berufes notwendigen fachlichen und sozialen Kompetenzen sowie über eine im MAR oder im entsprechenden EDK-Anerkennungsreglement vorgesehene, abgeschlossene berufliche Ausbildung.
 
-<sup>1</sup> Der Regierungsrat führt die Oberaufsicht über die Mittelschulen.
+###### § 24 Anstellung
 
-<sup>2</sup> Er erlässt die erforderlichen Vollzugsvorschriften, soweit dazu nicht der Erziehungsrat oder eine andere Instanz zuständig ist.
+Das Anstellungsverhältnis der Lehrpersonen an den kantonalen Mittelschulen wird in der Personal- und Besoldungsverordnung und den entsprechenden Ausführungserlassen geregelt.
 
-<sup>3</sup> Der Regierungsrat ist Beschwerdeinstanz gegen Verfügungen und Entscheide des Erziehungsrates, des Erziehungsdepartements und aller diesem unterstellten Instanzen.
+# VII. Organe
 
-<sup>4</sup> Der Regierungsrat kann mit Dritten Vereinbarungen, welche Kantonseinwohnern den Besuch von Mittelschulen ermöglichen oder erleichtern, abschliessen und finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
+###### § 25 Regierungsrat
 
-###### § 32 2. Erziehungsrat
+<sup>1</sup> Der Regierungsrat führt die Oberaufsicht über das Mittelschulwesen.
 
-<sup>1</sup> Der Erziehungsrat führt durch das Mittel von Inspektoratskommissionen die Aufsicht über die Mittelschulen.
+<sup>2</sup> Er erlässt die erforderlichen Vollzugsvorschriften, soweit dafür nicht ausdrücklich der Erziehungsrat zuständig ist.
+
+<sup>3</sup> Er kann mit Dritten Vereinbarungen über den Besuch von ausserkantonalen Mittelschulen oder die Aufnahme ausserkantonaler Schülerinnen und Schüler abschliessen und finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
+
+###### § 26 Erziehungsrat
+
+<sup>1</sup> Der Erziehungsrat führt die pädagogische Aufsicht über das Mittelschulwesen.
 
 <sup>2</sup> Er erlässt die ihm in dieser Verordnung und in den Vollzugsvorschriften des Regierungsrates übertragenen Weisungen und Verfügungen.
 
 <sup>3</sup> Er wählt die Prüfungskommissionen.
 
-<sup>4</sup> Er begutachtet die Entwürfe der vom Regierungsrat zu erlassenden Vorschriften und stellt dazu Anträge. Der Regierungsrat kann ihn auch zu Einzelverfügungen anhören.
+<sup>4</sup> Er nimmt Stellung zu Entwürfen der vom Regierungsrat zu erlassenden Vorschriften, sofern sie pädagogische Fragen betreffen.
 
-<sup>5</sup> Beschlüsse des Erziehungsrates, die für den Kanton neue Ausgaben zur Folge haben, sind dem Regierungsrat zur Genehmigung vorzulegen.
+<sup>5</sup> Er hat Beschlüsse, die für den Kanton neue Ausgaben zur Folge haben, dem Regierungsrat zur Genehmigung vorzulegen.
 
-###### § 33[^33] 3. Erziehungsdepartement
+###### § 27 Departement
 
-<sup>1</sup> Das Erziehungsdepartement bereitet die Beschlüsse des Regierungrates und des Erziehungsrates vor und vollzieht sie.
+Das vom Regierungsrat bezeichnete Departement leitet das Mittelschulwesen. Es nimmt für den Regierungsrat und den Erziehungsrat die Aufsicht über das Mittelschulwesen wahr.
 
-<sup>2</sup> Es entscheidet in den in dieser Verordnung oder in den Vollzugsvorschriften genannten Fällen selbständig.
+###### § 28 Amt
 
-###### § 34 4. Schulrat
+<sup>1</sup> Das zuständige Amt vollzieht die Mittelschulgesetzgebung und überwacht die Einhaltung der gesetzlichen Bestimmungen.
 
-<sup>1</sup> Für die kantonalen Mittelschulen wählt der Erziehungsrat die erforderlichen Schulräte, deren Zusammensetzung und Obliegenheiten der Regierungsrat durch Vollzugsvorschriften regelt.
+<sup>2</sup> Es trifft alle notwendigen Massnahmen und Verfügungen, die nicht ausdrücklich einem anderen Organ zugewiesen sind.
 
-<sup>2</sup> Vereinbarungen über die Vertretung anderer Gemeinwesen oder Institutionen bleiben vorbehalten.
+<sup>3</sup> Zu seinen Aufgaben gehören insbesondere:
 
-<sup>3</sup> Für die Koordination unter den einzelnen Schulräten sorgt das Erziehungsdepartement.
+- a) Führung der Rektorinnen und Rektoren der kantonalen Mittelschulen durch den Amtsvorsteher oder die Amtsvorsteherin;
+- b) Aufsicht über die Aufnahme- und Abschlussprüfungen;
+- c) Leitung des Prüfungsverfahrens;
+- d) Schulzuweisungen (§ 16);
+- e) Vertretung des Kantons in Fachgremien.
 
-# V. Übergangsbestimmungen[^34]
+###### § 29 Schulleitung
 
-###### § 34a[^35] 1. Übergang zur Tertiarisierung der Ausbildung für Lehrkräfte der Primar- und der Vorschulstufe
+<sup>1</sup> Jede kantonale Mittelschule hat eine Schulleitung, bestehend aus einer Rektorin oder einem Rektor und weiteren Schulleitungsmitgliedern.
 
-<sup>1</sup> Aufnahmen in die kantonalen Unterseminare erfolgen letztmals im Schuljahr 2000/01. Dies gilt sowohl für kantonale als auch für ausserkantonale Schüler.
+<sup>2</sup> Zu deren Aufgaben gehören insbesondere:
 
-<sup>2</sup> Ab dem Schuljahr 2001/02 findet die Ausbildung für Lehrkräfte der Primarstufe, ab dem Schuljahr 2003/04 auch für die Lehrkräfte der Vorschulstufe gemäss dem Anerkennungsreglement der EDK an einer Pädagogischen Hochschule statt.
+- a) Pädagogische, personelle und betriebliche Führung;
+- b) Umsetzung des Bildungs- sowie des Leistungsauftrags;
+- c) Umsetzung qualitätssichernder Massnahmen gemäss den Rahmenbedingungen (§ 4);
+- d) Zusammenarbeit mit den übrigen Bildungspartnern;
+- e) Vertretung der Schule nach aussen.
 
-<sup>3</sup> Die ersten Ausbildungsgänge am Standort Kanton Schwyz der Pädagogischen Hochschule Zentralschweiz beginnen im Schuljahr 2004/05.
+<sup>3</sup> Der Regierungsrat stellt die Rektorin oder den Rektor an. Die übrigen Mitglieder der Schulleitung bestimmt der Regierungsrat auf Vorschlag der Rektorin oder des Rektors.
 
-###### § 34b[^36] 2. Beiträge an private Seminarien
+<sup>4</sup> Die Rektorin oder der Rektor stellt die Lehrpersonen und die übrigen Mitarbeitenden im Rahmen der kantonalen Vorschriften an.
 
-Beiträge an die Primarlehrerinnenbildung an den privaten Lehrerinnenseminaren werden letztmals für den Ausbildungsgang 2000/01 bis 2005/06 ausgerichtet.
+###### § 30 Konferenz der Rektorinnen und Rektoren
 
-###### § 34c[^37] 3. Interkantonaler Vertrag betreffend das kantonale Lehrerinnen- und Lehrerseminar Rickenbach
+<sup>1</sup> Die Schulleitungsmitglieder der kantonalen und vom Kanton anerkannten privaten Mittelschulen und die Vorsteherin oder der Vorsteher des Amtes bilden die Konferenz der Rektorinnen und Rektoren.
 
-<sup>1</sup> Der Regierungsrat wird ermächtigt, mit den Vertragspartnern Übergangsregelungen im Hinblick auf die Tertiarisierung der Lehrerinnen- und Lehrerbildung zu vereinbaren.
+<sup>2</sup> Die Konferenz der Rektorinnen und Rektoren fördert die Zusammenarbeit zwischen den Mittelschulen und übernimmt Koordinationsaufgaben.
 
-<sup>2</sup> Er wird zudem ermächtigt, den Vertrag betreffend das Lehrerseminar Rickenbach vom 26. August 1967[^38] spätestens auf Ende des Schuljahres 2005/06 zu kündigen.
+<sup>3</sup> Sie konstituiert sich selbst.
 
-# VI. Schlussbestimmungen[^39]
+# VIII. Finanzen
 
-###### § 35 1. Aufhebung bisherigen Rechts
+###### § 31 Kostentragung
 
-Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden früheren Erlasse aufgehoben, insbesondere:
+Die Betriebskosten der kantonalen Mittelschulen trägt der Kanton gemäss § 3 des Mittelschulgesetzes, soweit nicht andere Kostenträger Beiträge entrichten.
 
-- a) die Verordnung vom 17. September 1964 über Beiträge an die privaten Mittelschulen;[^40]
-- b) die Verordnung vom 23. April 1971 betreffend die Abschlussprüfungen an Mittel- und Fachschulen;[^41]
-- c) die Verordnung vom 24. Januar 1934 über die Abschlussprüfungen an Handelsschulen (Handelsdiplom und Handelsmatura).[^42]
+###### § 32 Schulgelder
 
-###### § 36 2. Inkrafttreten
+<sup>1</sup> Die Schülerinnen und Schüler an den kantonalen Mittelschulen entrichten Schulgelder für den Regelunterricht. Für fakultative Unterrichtsangebote können zusätzliche Schulgelder erhoben werden.
+
+<sup>2</sup> Der Regierungsrat legt die Schulgelder in der Vollzugsverordnung fest.
+
+###### § 33 Prüfungsgebühren
+
+<sup>1</sup> Die Schülerinnen und Schüler entrichten Gebühren für Abschlussprüfungen und in Ausnahmefällen auch für Aufnahmeprüfungen.
+
+<sup>2</sup> Der Regierungsrat legt die Höhe der Gebühren in der Vollzugsverordnung fest.
+
+###### § 34 Kantonsbeiträge
+
+Der Kanton leistet Beiträge an Trägerschaften, die im Auftrag des Kantons ein Angebot der Mittelschulbildung erbringen.
+
+# IX. Private Mittelschulen
+
+###### § 35 Anerkennung
+
+<sup>1</sup> Der Regierungsrat entscheidet über die kantonale Anerkennung der angebotenen Schultypen sowie der Abschlusszeugnisse, die an privaten Mittelschulen erworben werden.
+
+<sup>2</sup> Er erteilt die Anerkennung auf Antrag des Erziehungsrats, wenn die Ausbildung an der Schule den Voraussetzungen für die gesamtschweizerische Anerkennung und den kantonalen Aufnahme-, Prüfungs- und Promotionsbestimmungen entspricht sowie ein Schulkonzept im Sinne von § 12 vorliegt.
+
+<sup>3</sup> Die Anerkennung kann mit Bedingungen und Auflagen verbunden werden. Sie kann befristet und geänderten Gegebenheiten angepasst oder entzogen werden, sofern die Voraussetzungen nicht mehr erfüllt sind.
+
+<sup>4</sup> Anerkannte private Mittelschulen unterstehen der Aufsicht des Kantons.
+
+###### § 36 Leistungsauftrag
+
+<sup>1</sup> Der Regierungsrat kann private Anbieter mit der Führung von Mittelschulen beauftragen. Er schliesst dazu nach Anhören des Erziehungsrates einen Leistungsauftrag ab.
+
+<sup>2</sup> Der Leistungsauftrag orientiert sich am Leistungsauftrag der kantonalen Mittelschulen. Zusätzlich sind darin die Bedingungen für die Ausrichtung von Kantonsbeiträgen zu regeln.
+
+###### § 37 Bestehende private Mittelschulen
+
+<sup>1</sup> Die folgenden privaten Mittelschulen gelten als bestehend und anerkannt:
+
+- a) Stiftsschule Einsiedeln;
+- b) Gymnasium Immensee;
+- c) Theresianum Ingenbohl.
+
+<sup>2</sup> Mit diesen Schulen werden Leistungsaufträge abgeschlossen, die die bisherigen Angebote der einzelnen Schulen berücksichtigen. Sie erhalten kantonale Beiträge im Rahmen der Verordnung.
+
+<sup>3</sup> Die Schulleitungen der bestehenden privaten Mittelschulen nehmen Einsitz in die Konferenz der Rektorinnen und Rektoren.
+
+###### § 38 Beiträge
+
+<sup>1</sup> Der Kanton richtet den anerkannten privaten Mittelschulen für Schwyzer Schülerinnen und Schüler, die ein Mittelschulangebot auf der Sekundarstufe II besuchen, Beiträge aus, sofern sie im Auftrag des Kantons ein Angebot der Mittelschulbildung erbringen und die Vorgaben im Leistungsauftrag erfüllen.
+
+<sup>2</sup> Die Kantonsbeiträge bestehen aus einem Sockelbetrag sowie einem Investitionszuschlag.
+
+<sup>3</sup> Der Sockelbetrag umfasst einen Anteil von 80% der durchschnittlichen Nettobetriebskosten pro Schülerin oder Schüler an den kantonalen Mittelschulen. Massgebend sind die Nettokosten gemäss Staatsrechnung des Vorjahres, abzüglich der Abschreibungen und der Kapitalzinsen.
+
+<sup>4</sup> Der Investitionszuschlag beträgt 20% des Sockelbetrags gemäss Abs. 3.
+
+<sup>5</sup> Der Regierungsrat legt, gestützt auf die entsprechenden Zahlen der Staatsrechnung des Vorjahres, den Beitrag für das folgende Schuljahr bis spätestens Ende Juni fest.
+
+# X. Verfahrens-, Übergangs- und Schlussbestimmungen
+
+###### § 39 Verfahren und Rechtsschutz
+
+<sup>1</sup> Der Regierungsrat ist Beschwerdeinstanz gegen Verfügungen und Entscheide des Erziehungsrates sowie der in § 45 Abs. 1 Bst. b und c der Verordnung über die Verwaltungsrechtspflege[^8] bezeichneten Instanzen.
+
+<sup>2</sup> Entscheide der anerkannten privaten Mittelschulen unterliegen der Beschwerde an den Regierungsrat, soweit öffentliches Recht angewendet wird.
+
+<sup>3</sup> Verfahren und Rechtsmittel richten sich im Weiteren nach der Verordnung über die Verwaltungsrechtspflege.
+
+###### § 40 Übergangsbestimmungen – a) Amtsdauer
+
+Die Amtsdauer der nach bisherigem Recht bestellten kantonalen Mittelschulräte endet mit Inkrafttreten der Verordnung.
+
+###### § 41 b) Handelsmittelschule
+
+<sup>1</sup> Gestützt auf das Berufsbildungsgesetz[^9] und die Verordnung über die Berufsbildung[^10] gilt die Handelsmittelschule ab dem Schuljahr 2010/11 nicht mehr als Mittelschul-, sondern als Berufsbildungsangebot.
+
+<sup>2</sup> Schülerinnen und Schüler, welche die Handelsmittelschule nach der bisherigen Regelung als Mittelschulangebot besuchen und bis zum Schuljahr 2012/13 noch nicht abgeschlossen haben, können das Schulangebot an der bisherigen Mittelschule beenden. Es gelten die bisherigen Bestimmungen.
+
+###### § 42 Aufhebung und Änderung des bisherigen Rechts
+
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden folgende Erlasse aufgehoben:
+
+- a) Verordnung über die Mittelschulen vom 9. Mai 1973;[^11]
+- b) Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum Abschluss von Verträgen betreffend das kantonale Lehrerseminar in Rickenbach-Schwyz vom 30. November 1967;[^12]
+- c) Vertrag betreffend das Lehrerseminar Rickenbach vom 26. August 1976;[^13]
+- d) Verordnung über die Ausbildung von Lehrkräften für die Primarschule auf dem zweiten Bildungsweg.[^14]
+
+<sup>2</sup> Die Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung[^15] wird wie folgt geändert:
+
+§ 24 Abs. 2 Durch die Gesetzgebung können Verwaltungsaufgaben an kantonale Anstalten oder an private Organisationen übertragen werden. Unselbständige Anstalten werden einem Departement oder einem Amt unterstellt, selbständige Anstalten zugeordnet.
+
+###### § 43 Referendum, Vollzug, Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.[^43]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.
 
-[^1]: GS 16-275 mit Änderungen vom 30. November 1983 (GS 17-462), vom 25. April 1985 (GS 17-542), vom 27. Januar 1993 (GS 18-327), vom 17. März 1999 (GS 19-389), vom 9. Februar 2000 (GS 19-491), vom 12. September 2001 (PHZ-Verordnung, GS 20-169), vom 6. Februar 2002 (GS 209), vom 16. Oktober 2002 (GesV, GS 20-378) und vom 17. Mai 2006 (Berufsbildungsverordnung, GS 21-66c).
+[^1]: GS 22-66.
 [^2]: SRSZ 623.100.
 [^3]: SRSZ 100.000.
-[^4]: Bst. a in der Fassung vom 17. März 1999, Bst. b in der Fassung vom 12. September 2001, Bst. c aufgehoben am 12. September 2001, Bst. d (recte c) neu eingefügt am 6. Februar 2002.
-[^5]: Abs. 1 Fassung vom 6. Februar 2002 und Abs. 2 Fassung vom 17. März 1999.
-[^6]: Abs. 1 und 3 Fassung vom 17. März 1999; Abs. 2 Fassung vom 6. Februar 2002.
-[^7]: Abs. 1 Fassung vom 17. Mai 2006 und Abs. 2 Fassung vom 6. Februar 2002.
-[^8]: Aufgehoben am 12. September 2001.
-[^9]: Neu eingefügt am 6. Februar 2002.
-[^10]: Fassung vom 6. Februar 2002, bisheriger Abs. 2 wird aufgehoben.
-[^11]: Aufgehoben am 6. Februar 2002.
-[^12]: Fassung vom 6. Februar 2002.
-[^13]: Fassung vom 6. Februar 2002.
-[^14]: SRSZ 145.110.
-[^15]: Aufgehoben am 6. Februar 2002.
-[^16]: Aufgehoben am 6. Februar 2002.
-[^17]: Aufgehoben am 6. Februar 2002.
-[^18]: Aufgehoben am 6. Februar 2002.
-[^19]: Abs. 2 aufgehoben am 17. März 1999.
-[^20]: Abs. 2 in der Fassung vom 17. März 1999.
-[^21]: Bisheriger Abs. 1 aufgehoben am 12. September 2001.
-[^22]: Abs. 1 in der Fassung vom 27. Januar 1993.
-[^23]: Fassung vom 17. März 1999, Abs. 3 aufgehoben.
-[^24]: Fassung vom 17. März 1999, Abs. 3 und 4 aufgehoben.
-[^25]: Aufgehoben am 12. September 2001.
-[^26]: Neu eingefügt am 27. Januar 1993.
-[^27]: Randtitel und Abs. 1 in der Fassung vom 27. Januar 1993.
-[^28]: Fassung vom 6. Februar 2002.
-[^29]: Bisheriger Abs. 2 in der Fassung vom 6. Februar 2002 aufgehoben.
-[^30]: Fassung vom 17. März 1999.
-[^31]: Fassung vom 17. März 1999.
-[^32]: Abs. 3 in der Fassung vom 30. November 1983 und Abs. 4 in der Fassung vom 16. Oktober 2002.
-[^33]: Fassung vom 30. November 1983.
-[^34]: Neu eingefügt am 9. Februar 2000.
-[^35]: Neu eingefügt am 9. Februar 2000.
-[^36]: Neu eingefügt am 9. Februar 2000.
-[^37]: Neu eingefügt am 9. Februar 2000.
-[^38]: SRSZ 625.111.
-[^39]: Neu nummeriert am 9. Februar 2000.
-[^40]: GS 15-23, GS 15-786.
-[^41]: GS 16-51.
-[^42]: GS 11-213, 13-505, 14-65 und 150.
-[^43]: 13. Juli 1973 (GS 16-281); Änderungen vom 25. April 1985 am 1. April 1986 (Abl 1985 538), vom 27. Januar 1993 am 1. April 1993 (Abl 1993 369), § 22 gemäss Änderung vom 17. März 1999 am 1. Januar 1999 und übrige Änderungen vom 17. März 1999 am 1. August 1999 (Abl 1999 746), vom 9. Februar 2000 am 1. April 2000 (Abl 2000 469), vom 12. September 2001 am 1. August 2006 (Abl 2001 1908), vom 6. Februar 2002 am 1. August 2002 (Abl 2002 594), vom 16. Oktober 2002 am 1. Januar 2004 (Abl 2003 1514) und vom 17. Mai 2006 am 1. Januar 2007 (Abl 2006 1942).
+[^4]: Rechtssammlung der EDK 4.3.1.1.
+[^5]: Rechtssammlung der EDK 4.3.1.2.
+[^6]: SRSZ 620.110.1.
+[^7]: SR 210.
+[^8]: SRSZ 234.110.
+[^9]: SR 412.10.
+[^10]: SR 412.101.
+[^11]: GS 16-275.
+[^12]: SRSZ 625.110; GS 15-467.
+[^13]: SRSZ 625.111; GS 15-469.
+[^14]: SRSZ 625.210; GS 18-233.
+[^15]: SRSZ 143.110; GS 17-620.
