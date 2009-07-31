@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.311"
 title: "Ausführungsbestimmungen über die gemäss Regionalem Schulabkommen Innerschweiz anerkannten Vertragsschulen"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/65898/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/65899/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12773"
 format: "pdf"
 ---
@@ -33,9 +33,9 @@ Fussballverband,
 Emmen:
 Sekundarstufe I, 8. und 9. Schuljahr (nur wenn Kostengutsprache der
 betroffenen Einwohnergemeinde vorliegt),
-– Brückenangebote: Schulische Brückenangebote, Integrations-Brückenangebote, Kombinierte Brückenangebote,
+– Brückenangebote: Schulische Brückenangebote,3
 – Fachkundige individuelle Begleitung an Berufsfachschulen bei
-Attestausbildungen,3
+Attestausbildungen,4
 – Langzeitgymnasien: Kantonsschule Beromünster, Kantonale Mittelschule
 Seetal, Baldegg, Kantonsschule Luzern, Kantonsschule Reussbühl,
 Kantonsschule Sursee, Kantonsschule Willisau (nur für Schüler und
@@ -52,10 +52,11 @@ Kantonsschule Schüpfheim Gymnasium plus, Kantonsschule Willisau,
 Gymnasium Ebikon (St. Klemens) (alle Kurzzeitgymnasien nur für
 Schülerinnen und Schüler, welche die Aufnahmebedingungen für die
 Kantonsschule Obwalden sowie die Promotionsbestimmungen der
-Kantonsschule Obwalden erfüllen),4
+Kantonsschule Obwalden erfüllen),5
 – Fachmittelschulen: Luzern: Profil (Berufsfeld) Gesundheit, Soziales,
-Pädagogik; Sursee: Profil (Berufsfeld) Pädagogik; Kantonale Mittelschule
-Seetal: Profil (Berufsfeld) Pädagogik, Musik,5
+Pädagogik inkl. Fachmaturitätskurs; Sursee: Profil (Berufsfeld)
+Pädagogik inkl. Fachmaturitätskurs; Kantonale Mittelschule Seetal: Profil
+(Berufsfeld) Pädagogik inkl. Fachmaturitätskurs, Musik,6
 – Maturitätsschule für Erwachsene, Reussbühl: Maturitätslehrgang,
 Vorbereitungslehrgang
 Passerelle
@@ -63,58 +64,64 @@ Berufsmatura
 –
 universitäre
 Hochschule,
-– Handelsmittelschulen: Wirtschaftsmittelschule Luzern, Wirtschaftsmittelschule Willisau,
-– Berufsmaturitätsschulen nach der Lehre: berufsbegleitend, 4 Semester
-und Vollzeit, 2 Semester: Gewerbliche Berufsschulen technische
-Richtung, gestalterische Richtung, Kaufmännische Richtung,
 – KV Bildungszentrum Luzern IWB (integriert Höhere Fachschule für Wirtschaft HFW Luzern): Betriebswirtschafter/in HF, Betriebswirtschafter/in
-HF (Banking und Finance),6
+HF (Banking und Finance),7
+– aeB Schweiz, Akademie für Erwachsenenbildung Luzern, dipl.
+Erwachsenenbildner/in HF,8
+– MAZ – Die Journalistenschule Luzern: Diplomlehrgang Journalismus,
+Diplomlehrgang Master of Arts in Journalism, Lehrgang Pressefotografie,
+Lehrgang Bildredaktion,9
 
-AB über die gemäss Regionalem Schulabkommen Innerschweiz
-anerkannten Vertragsschulen
+Ausführungsbestimmungen über die gemäss Regionalem
+Schulabkommen Innerschweiz anerkannten Vertragsschulen
 
 410.311
 
-– Akademie für Erwachsenenbildung Luzern, dipl. Erwachsenenbildner/in
-HF,7
-– MAZ – Die Journalistenschule Luzern: Diplomlehrgang Journalismus,
-Diplomlehrgang Master of Arts in Journalism, Lehrgang Pressefotografie,
-Lehrgang Bildredaktion,8
-– Curaviva sbt, Schule für Betagtenbetreuung Luzern: Fachfrau/Fachmann
+– Berufsbildungszentrum Gesundheit und Soziales: Fachfrau/Fachmann
 Betreuung (Fachrichtung Behindertenbetreuung, Betagtenbetreuung
-oder Kinderbetreuung), Nachholbildung,9
-– Höhere Fachschule für Sozialpädagogik hsl, Luzern: Sozialpädagogik HF
-Vollzeit und Teilzeit, Jugendarbeit HF,10
+oder Kinderbetreuung), Nachholbildung,10
+– Curaviva hsl, Höhere Fachschule für Sozialpädagogik, Luzern:
+Sozialpädagogik HF Vollzeit und Teilzeit, Jugendarbeit HF,11
 – Hochschule Luzern:
 Design & Kunst: Vorkurs; Musik: Grundausbildung VZ und TZ,
-Blasmusikdirektion B, Kirchenmusik C,11
+Blasmusikdirektion B, Kirchenmusik C,12
 – Pädagogische Hochschule Zentralschweiz PHZ: Vorbereitungskurs zur
-Aufnahme in die PHZ I, Vorbereitungskurs zur Aufnahme in die PHZ II,
-Zusatzausbildung in schulischer Heilpädagogik (nur noch gültig bis
-Sommer 2009), Zusatzausbildung in schulischer Heilpädagogik für die
-Sekundarstufe I (nur noch gültig bis Sommer 2009).12
+Aufnahme in die PHZ I, Vorbereitungskurs zur Aufnahme in die PHZ II,13
+– Berufsbildungszentrum Bau und Gewerbe, Iletterismus: Lesen und
+Schreiben für Erwachsene,14
+– Berufsbildungszentrum ENIP – Centro Italiano Formazione Lavoratori
+CIFL, Gipser Nachholbildung, Maurer Nachholbildung,15
+– Berufsbildungszentrum Natur + Ernährung (Standort Sursee),
+Nachholbildung Hauswirtschafter/in mit FZ.16
 Kanton Uri:
-– Fachkundige individuelle Begleitung an Berufsfachschulen bei
-Attestausbildungen,13
-– Kantonale Mittelschule Uri: Fachmittelschule,
-– Kantonale Berufsschule Uri: Technische Berufsmaturität (vorbehältlich
-der Genehmigung durch das kantonale Amt für Berufsbildung).
+– Fachkundige individuelle Begleitung an
+Attestausbildungen,17
+– Kantonale Mittelschule Uri: Fachmittelschule.
+
+Berufsfachschulen
+
+bei
+
 Kanton Schwyz:
 – Fachkundige individuelle Begleitung an Berufsfachschulen bei
-Attestausbildungen,14
-– Theresianum Ingenbohl: Fachmittelschule Kt. Schwyz Berufsfeld Pädagogik, Gesundheit, Soziales, Kunst und Gestaltung, Maturitätsschule
-bilingual (nur für Schülerinnen und Schüler, welche die Aufnahmebedingungen der Kantonsschule Obwalden sowie die Promotionsbestimmungen der Kantonsschule Obwalden erfüllen),15
-– Technikerschule Hochbau Pfäffikon,
+Attestausbildungen,18
+– Theresianum Ingenbohl: Fachmittelschule Kt. Schwyz, Berufsfeld Pädagogik inkl. Fachmaturitätskurs; Gesundheit, Soziales, Kunst und
+Gestaltung, Maturitätsschule bilingual (nur für Schülerinnen und Schüler,
+welche die Aufnahmebedingungen der Kantonsschule Obwalden sowie
+die Promotionsbestimmungen der Kantonsschule Obwalden erfüllen),19
 – Pädagogische Hochschule Zentralschweiz PHZ: Vorbereitungskurs zur
 Aufnahme in die PHZ.
 Kanton Nidwalden:
 – Orientierungsschule Hergiswil: Begabtenförderung Ski Alpin (Volksschule
 7. bis 9. Klasse) (nur wenn Kostengutsprache der betroffenen
-Einwohnergemeinde vorliegt),16
-– Berufs- und Weiterbildungszentrum Stans: Schulisches Brückenangebot,
-Kombiniertes Brückenangebot,
+Einwohnergemeinde vorliegt),20
+– Berufsund
+Weiterbildungszentrum
+Stans:
+Schulisches
+Brückenangebot,21
 – Fachkundige individuelle Begleitung an Berufsfachschulen bei
-Attestausbildungen,17
+Attestausbildungen,22
 – Mittelschule Kollegium St. Fidelis, Stans, Maturitätsschule (nur für
 Schülerinnen und Schüler mit Schwerpunktfächern, die an der
 Kantonsschule Obwalden nicht angeboten werden und nur für
@@ -123,31 +130,28 @@ Kantonsschule Obwalden sowie die Promotionsbestimmungen der
 Kantonsschule Obwalden erfüllen).
 Kanton Zug:
 – Fachkundige individuelle Begleitung an Berufsfachschulen bei
-Attestausbildungen,18
-– Berufsmaturitätsschulen nach der Lehre: Berufsbegleitend: Gewerbliche
-Berufsschule Zug und Kaufmännische Berufsschule Zug, Vollzeit:
-Kaufmännische Berufsschule Zug,
+Attestausbildungen,23
 – Fachmittelschule Zug, Profil Gesundheit und Soziales,
-
-AB über die gemäss Regionalem Schulabkommen Innerschweiz
-anerkannten Vertragsschulen
-
-410.311
-
-– Höhere Fachschule für Technik und Gestaltung,19
+– Höhere Fachschule für Technik und Gestaltung,24
 – Zuger Techniker- und Informatikerschule: Elektronik und technische
 Informatik TS, dipl. Techniker HF Haustechnik, Informatik- und
 Netzwerktechnik TS, dipl. Techniker HF Elektrotechnik, dipl. Techniker
 HF Informatik, dipl. Techniker HF Maschinenbau und dipl. Techniker HF
-Betriebstechnik,20
+Betriebstechnik,25
 – Höhere Fachschule für Wirtschaft HFW,
+
+Ausführungsbestimmungen über die gemäss Regionalem
+Schulabkommen Innerschweiz anerkannten Vertragsschulen
+
+410.311
+
 – Pädagogische Hochschule Zentralschweiz PHZ: Vorbereitungskurs zur
 Aufnahme in die PHZ.
 Art. 2
 
 Aufhebung bisherigen Rechts
 
-Die Ausführungsbestimmungen über die gemäss Regionalem Schulabkommen Innerschweiz anerkannten Vertragsschulen vom 13. Mai 200221
+Die Ausführungsbestimmungen über die gemäss Regionalem Schulabkommen Innerschweiz anerkannten Vertragsschulen vom 13. Mai 200226
 werden aufgehoben.
 Art. 3
 
@@ -177,25 +181,35 @@ Diese Ausführungsbestimmungen treten am 1. August 2006 in Kraft.
 19
 20
 21
+22
+23
+24
+25
+26
 
 ABl 2006, 807; geändert durch Nachtrag vom 4. Juni 2007, in Kraft seit 1. August 2007
-(ABl 2007, 1001), und Nachtrag vom 13. Mai 2008, in Kraft seit 1. August 2008
-(ABl 2008, 848)
+(ABl 2007, 1001), Nachtrag vom 13. Mai 2008, in Kraft seit 1. August 2008 (ABl 2008,
+848), und Nachtrag vom 12. Mai 2009, in Kraft seit 1. August 2009 (ABl 2009, 812)
 GDB 410.31
+Geändert durch Nachtrag vom 12. Mai 2009
 Eingefügt durch Nachtrag vom 4. Juni 2007
 Geändert durch Nachtrag vom 13. Mai 2008
+Geändert durch Nachtrag vom 12. Mai 2009
 Geändert durch Nachtrag vom 13. Mai 2008
-Geändert durch Nachtrag vom 13. Mai 2008
+Geändert durch Nachtrag vom 12. Mai 2009
 Geändert durch Nachtrag vom 4. Juni 2007
-Geändert durch Nachtrag vom 4. Juni 2007
+Geändert durch Nachtrag vom 12. Mai 2009
+Geändert durch Nachtrag vom 12. Mai 2009
 Geändert durch Nachtrag vom 13. Mai 2008
-Eingefügt durch Nachtrag vom 13. Mai 2008
-Geändert durch Nachtrag vom 13. Mai 2008
-Geändert durch Nachtrag vom 13. Mai 2008
+Geändert durch Nachtrag vom 12. Mai 2009
+Eingefügt durch Nachtrag vom 12. Mai 2009
+Eingefügt durch Nachtrag vom 12. Mai 2009
+Eingefügt durch Nachtrag vom 12. Mai 2009
 Eingefügt durch Nachtrag vom 4. Juni 2007
 Eingefügt durch Nachtrag vom 4. Juni 2007
-Geändert durch Nachtrag vom 13. Mai 2008
+Geändert durch Nachtrag vom 12. Mai 2009
 Eingefügt durch Nachtrag vom 13. Mai 2008
+Geändert durch Nachtrag vom 12. Mai 2009
 Eingefügt durch Nachtrag vom 4. Juni 2007
 Eingefügt durch Nachtrag vom 4. Juni 2007
 Geändert durch Nachtrag vom 13. Mai 2008
