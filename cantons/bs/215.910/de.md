@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "215.910"
 title: "Regierungsratsbeschluss betreffend Allgemeinverbindlicherklärung von Bestimmungen des Gesamtarbeitsvertrages (GAV) für das Basler Ausbaugewerbe"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/18511/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/18513/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4330"
 format: "pdf"
 ---
@@ -34,9 +34,7 @@ Vom Eidgenössischen Volkswirtschaftsdepartement genehmigt am 15. 8. 2005.
 SR 221.225.311.
 
 1
-1. 10. 2005
-
-71
+1. 1. 2010 83
 
 215.910
 
@@ -103,22 +101,59 @@ Geltungszeit der AVE fallen. Das AWA Basel-Stadt kann weitere Auskünfte und Unt
 der Vertragsparteien Überprüfungen vornehmen lassen.
 Geltungsdauer
 § 4. Dieser Beschluss ist zu publizieren; er wird nach der Genehmigung durch den Bund und der anschliessenden Veröffentlichung im
-Kantonsblatt des Kantons Basel-Stadt am 1. Tag des auf diese Veröffentlichung folgenden Monats wirksam5) und gilt bis zum 31. März 2009.
+Kantonsblatt des Kantons Basel-Stadt am 1. Tag des auf diese Veröffentlichung folgenden Monats wirksam5) und gilt bis zum 31. März
+2009.6)
 
 5)
+6)
 
 Wirksam seit 1. 9. 2005.
+Allgemeinverbindlichkeit verlängert durch nachstehenden RRB vom 26. 5.
+2009 (wirksam seit 1. 8. 2009).
 
 3
-1. 10. 2005
-
-71
+1. 1. 2010 83
 
 215.910
 
 Obligationenrecht: Spezielle Erlasse
 
-Anhang6)
+Beschluss des Regierungsrates betreffend erneute
+Allgemeinverbindlicherklärung des Gesamtarbeitsvertrages
+für das Basler Ausbaugewerbe
+Vom 26. Mai 20097)
+Der Regierungsrat des Kantons Basel-Stadt beschliesst:
+Die mit Regierungsratsbeschluss vom 12. Juli 2005 erlassene, im
+Kantonsblatt vom 20. August 2005 publizierte und bis 31. März 2009
+gültig gewesene Allgemeinverbindlicherklärung von Bestimmungen
+des Gesamtarbeitsvertrages (GAV) für das Basler Ausbaugewerbe, abgeschlossen am 1. April 2004, wird mit denselben Auflagen erneuert.
+Die erneute Allgemeinverbindlicherklärung erfolgt unter der weiteren Auflage, dass das Amt für Wirtschaft und Arbeit Basel-Stadt im
+Falle der Kündigung des GAV vor dem 30. September 2011 durch die
+kündigende Vertragspartei des Gesamtarbeitsvertrages (GAV) für das
+Basler Ausbaugewerbe unverzüglich und schriftlich zu informieren ist.
+Dieser Beschluss ist zu publizieren. Er wird nach der Genehmigung
+durch den Bund8) am 1. August 2009 wirksam und gilt bis zum 30. September 2011.
+
+7)
+
+8)
+
+4
+
+Vom Eidgenössischen Volkswirtschaftsdepartement genehmigt am 29. Juni
+2009.
+Bei einer Genehmigung des Bundes bis zum 15. des Monats wird er am ersten
+Tag des auf die anschliessende Veröffentlichung im Kantonsblatt des Kantons
+Basel-Stadt folgenden Monats wirksam. Erfolgt die Genehmigung des Bundes
+nach dem 15. des Monats, wird er nach der anschliessenden Veröffentlichung
+im Kantonsblatt des Kantons Basel-Stadt am ersten Tag des übernächsten, auf
+die Genehmigung folgenden Monats wirksam.
+
+Gesamtarbeitsvertrag: Ausbaugewerbe
+
+215.910
+
+Anhang9)
 Gesamtarbeitsvertrag (GAV) für das Basler Ausbaugewerbe zwischen
 dem Malermeisterverband Basel-Stadt,
 dem Glasermeisterverband Basel,
@@ -152,16 +187,17 @@ Art. 20 Pflichten des Arbeitnehmers
 Art. 21 Arbeitszeit
 21.1; 21.2; 21.3; 21.4
 
-6)
-
-4
+9)
 
 Der Gesamtarbeitsvertrag, der hier nicht abgedruckt wird, kann beim Wirtschafts- und Sozialdepartement, Amt für Wirtschaft und Arbeit, Abteilung
 Einigungsamt, eingesehen werden.
 
-Gesamtarbeitsvertrag: Ausbaugewerbe
+5
+1. 1. 2010 83
 
 215.910
+
+Obligationenrecht: Spezielle Erlasse
 
 Art. 22 Verspätung, Unterbruch, Arbeitsweg, Znüni- und Mittagspause
 22.1; 22.2; 22.3; 22.4 a)–c); 22.5; 22.6
@@ -198,14 +234,11 @@ Art. 41 Zulagen für die Benützung eines privaten Fahrzeuges
 Art. 43 Ausrichtung des Lohnes
 43.1; 43.2
 
-5
-1. 10. 2005
+6
 
-71
+Gesamtarbeitsvertrag: Ausbaugewerbe
 
 215.910
-
-Obligationenrecht: Spezielle Erlasse
 
 Art. 46 Verhinderung durch Krankheit – Versicherungspflicht
 46.1; 46.2; 46.4; 46.5
@@ -220,4 +253,5 @@ Art. 59 Kündigung nach der Probezeit
 Art. 61 Kündigungsverbot für den Arbeitgeber
 61.1 b); 61.3
 
-6
+7
+1. 1. 2010 83
