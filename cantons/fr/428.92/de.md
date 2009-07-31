@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "428.92"
 title: "Verordnung über die Einschreibe- und Studiengebühren für die Grundausbildung an der Fachhochschule Freiburg für Soziale Arbeit"
 lang: "de"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/29788/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/29789/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6233"
 format: "pdf"
 ---
@@ -58,14 +58,18 @@ nicht rückzahlbare Einschreibegebühr erhoben.
 2 Die Einschreibegebühr beträgt 150 Franken.
 Art. 2
 Die Studiengebühr in der Grundausbildung beträgt pro Semester 500
-Franken.
+Franken. Diese Gebühr wird zu Beginn des Semesters eingezogen.
+Studierende, die im Laufe des Semesters aus der Schule austreten, haben
+keinen Anspruch auf eine teilweise Rückerstattung der Studiengebühren.
 Art. 3
 Die Direktion für Erziehung, Kultur und Sport kann ausnahmsweise die
 Studiengebühr in Einzelfällen und auf begründetes Gesuch hin ganz oder
 teilweise erlassen.
 Art. 4
-Als Beitrag an die Ausbildungskosten kann die Fachhochschule Freiburg
-für Soziale Arbeit eine Gebühr von 200 Franken pro Jahr erheben.
+Die Fachhochschule Freiburg für Soziale Arbeit erhebt eine Gebühr von
+100 Franken pro Semester als Beitrag an die Ausbildungskosten. Diese
+Gebühr wird bei allen Studierenden, die an der Fachhochschule Freiburg für
+Soziale Arbeit immatrikuliert bleiben, zu Semesterbeginn eingezogen.
 Art. 5
 Die Einschreibegebühr, die Studiengebühren und der Beitrag an die
 Ausbildungskosten werden von der Verwaltung der Fachhochschule
