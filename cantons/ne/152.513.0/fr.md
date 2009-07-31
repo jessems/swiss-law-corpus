@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513.0"
 title: "Règlement d'application, pour le personnel des établissements d'enseignement public, de la loi concernant le statut général du personnel relevant du budget de l'Etat"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/56860/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/56863/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10764"
 format: "pdf"
 ---
@@ -19,12 +19,13 @@ pour le personnel des établissements d'enseignement
 public, de la loi concernant le statut général du
 personnel relevant du budget de l'Etat
 
-Etat au
-24 mai 2006
+Etat en
+août 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant le statut général du personnel relevant du budget de l'Etat,
-du 4 février 19811) (ci-après: "loi");
+1)
+du 4 février 1981 (ci-après: "loi");
 vu le préavis de la commission consultative mixte de travail instituée à l'article
 35 de la loi concernant les traitements des titulaires de fonctions publiques
 grevant le budget de l'Etat, du 19 octobre 19712);
@@ -52,14 +53,14 @@ directeur général du Centre de formation professionnelle du Jura neuchâtelois
 La Chaux-de-Fonds
 Classes D3 - D2
 directeur de la formation pédagogique de l'enseignement secondaire
-
 RLN VIII 373
 1)
 RSN 152.510
 2)
 RLN IV 692
 3)
-Abrogés par A du 18 décembre 1996 (FO 1996 No 97)
+o
+Abrogés par A du 18 décembre 1996 (FO 1996 N 97)
 4)
 Teneur selon A du 20 février 1985 (RLN X 528) et A du 19 janvier 1998 (FO 1998 N° 6)
 
@@ -113,299 +114,320 @@ Art. 205)
 Collocation et
 indice
 
-Art. 216) 1Le personnel enseignant est colloqué, selon ses fonctions, en
+6)
+
+1
+
+Art. 21
+Le personnel enseignant est colloqué, selon ses fonctions, en
 différentes classes de traitement.
 2
 
 A chaque fonction correspond un indice général, soit le nombre de leçons
 hebdomadaires, qui varie selon le degré ou la nature de l'enseignement:
+
 Classes 2a - 1a - hc a
 
 Indice général
 
 maîtres de l'Ecole normale, titulaires d'une licence ou d'un titre
-équivalent .............................................................................................
+équivalent ......................................................................................
 
 23
 
-maîtres de méthodologie du Séminaire pédagogique de l'enseignement
-secondaire ............................................................................................
+maîtres de méthodologie du Séminaire pédagogique de
+l'enseignement secondaire ............................................................
 
 23
 
 maîtres de l'enseignement secondaire du degré supérieur et de
 l'enseignement commercial, titulaires d'une licence ou d'un titre
-équivalent .............................................................................................
+équivalent .....................................................................................
 
 23
 
-maîtres de l'Ecole d'ingénieurs ETS, de l'Ecole suisse de droguerie et
-des écoles professionnelles commerciales et des filières conduisant
-aux maturités professionnelles, titulaires d'une licence ou d'un titre
-équivalent .............................................................................................
+maîtres de l'Ecole d'ingénieurs ETS, de l'Ecole suisse de
+droguerie et des écoles professionnelles commerciales et des
+filières conduisant aux maturités professionnelles, titulaires d'une
+licence ou d'un titre équivalent ......................................................
 
 23
 
-maîtres de théorie des écoles de métiers, des écoles professionnelles
-et des classes de langues modernes des écoles supérieures de
-commerce, titulaires d'une licence ou d'un titre équivalent ..................
+maîtres de théorie des écoles de métiers, des écoles
+professionnelles et des classes de langues modernes des écoles
+supérieures de commerce, titulaires d'une licence ou d'un titre
+équivalent .....................................................................................
+
 27
-maîtres de branches générales des écoles de métiers et des écoles
-professionnelles, titulaires d'une licence ou d'un titre équivalent .........
+
+maîtres de branches générales des écoles de métiers et des
+écoles professionnelles, titulaires d'une licence ou d'un titre
+équivalent .....................................................................................
 
 28
 
-Classes 4a - 3a – 2a
+Classes 4a – 3a – 2a
 maîtres de l'enseignement secondaire du degré inférieur, titulaires
-d'une licence ou d'un titre équivalent ....................................................
+d'une licence ou d'un titre équivalent ............................................
 
 28
 
-Classes 5a - 4a - 3a
-maîtres de l'Ecole normale, titulaires du brevet pour l'enseignement
-littéraire ou scientifique (BESI), titulaires du brevet spécial pour
-l'enseignement des langues modernes ou d'un titre équivalent ...........
+Classes 5a – 4a – 3a
+maîtres de l'Ecole normale, titulaires du brevet pour
+l'enseignement littéraire ou scientifique (BESI), titulaires du brevet
+spécial pour l'enseignement des langues modernes ou d'un titre
+équivalent .....................................................................................
+
+23
+
 maîtres de l'enseignement secondaire du degré supérieur et de
 l'enseignement commercial, titulaires du brevet spécial pour
-l'enseignement des langues modernes ................................................
-
-23
-23
-
-maître de l'Ecole d'ingénieur ETS, de l'Ecole suisse de droguerie et des
-filières conduisant aux maturités professionnelles, titulaire du brevet
-spécial pour l'enseignement des langues modernes ............................
+l'enseignement des langues modernes .........................................
 
 23
 
-maîtres des écoles de métiers, des écoles professionnelles et des
-classes de langues modernes des écoles supérieures de commerce,
-titulaires du brevet spécial pour l'enseignement des langues modernes
-..............................................................................................................
+maîtres de l'Ecole d'ingénieurs ETS, de l'Ecole suisse de
+droguerie et des filières conduisant aux maturités professionnelles,
+titulaires du brevet spécial pour l'enseignement des langues
+modernes .....................................................................................
 
-27
-
-maîtres de théorie, titulaires d'un diplôme fédéral de droguerie ...........
-
-28
+23
 
 5)
 6)
 
-Abrogé par A du 18 décembre 1996 (FO 1996 No 97)
-Teneur selon A du 13 février 2002 (FO 2002 N° 17), A du 9 juin 2004 (FO 2004 N° 56) et A
-du 24 mai 2006 (FO 2006 N° 39)
+o
+
+Abrogé par A du 18 décembre 1996 (FO 1996 N 97)
+Teneur selon A du 9 juin 2004 (FO 2004 N° 56), A du 24 mai 2006 (FO 2006 N° 39) et A du
+6 mai 2009 (FO 2009 N° 18)
 
 3
 
 152.513.0
+maîtres des écoles de métiers, des écoles professionnelles et des
+classes de langues modernes des écoles supérieures de
+commerce, titulaires du brevet spécial pour l'enseignement des
+langues modernes ........................................................................
+
+27
+
+maîtres de théorie, titulaires d'un diplôme fédéral de droguerie ....
+
+28
+
 maîtres de théorie chargés d'un laboratoire ou d'un bureau de
-construction de l'Ecole d'ingénieur ETS et des écoles de métiers,
-titulaires d'un diplôme d'ingénieur ETS ou d'un titre équivalent ...........
+construction de l'Ecole d'ingénieurs ETS et des écoles de métiers,
+titulaires d'un diplôme d'ingénieur ETS ou d'un titre équivalent ....
 
-40
+35
 
-chefs des ateliers des écoles de métiers et des écoles professionnelles,
-titulaires d'un diplôme d'ingénieur ETS, de technicien ET, de la maîtrise
-fédérale ou d'un titre équivalent et du brevet cantonal de maître de
-pratique ................................................................................................
+chefs des ateliers des écoles de métiers et des écoles
+professionnelles, titulaires d'un diplôme d'ingénieur ETS, de
+technicien ET, de la maîtrise fédérale ou d'un titre équivalent et du
+brevet cantonal de maître de pratique ..........................................
 
 50
 
-Classes 7a - 6a - 5a
-maîtres de l'Ecole normale, titulaires du certificat pédagogique, d'un
-brevet spécial pour un autre enseignement que celui des langues
-modernes ou d'un titre équivalent ........................................................
+Classes 7a – 6a – 5a
+maîtres de l'Ecole normale, titulaires du certificat pédagogique,
+d'un brevet spécial pour un autre enseignement que celui des
+langues modernes ou d'un titre équivalent ....................................
 
 28
 
-maîtres de l'enseignement secondaire du degré inférieur, titulaires du
-brevet pour l'enseignement littéraire ou scientifique (BESI) ou d'un titre
-équivalent .............................................................................................
+maîtres de l'enseignement secondaire du degré inférieur, titulaires
+du brevet pour l'enseignement littéraire ou scientifique (BESI) ou
+d'un titre équivalent .......................................................................
 
 28
 
-maîtres de théorie de l'Ecole d'ingénieurs ETS (division d'apport), des
-écoles de métiers et des écoles professionnelles, titulaires d'un diplôme
-d'ingénieur ETS, d'un diplôme de technicien ET, d'une maîtrise fédérale
-ou d'un titre équivalent .........................................................................
+maîtres de théorie de l'Ecole d'ingénieurs ETS (division d'apport),
+des écoles de métiers et des écoles professionnelles, titulaires
+d'un diplôme d'ingénieur ETS, d'un diplôme de technicien ET,
+d'une maîtrise fédérale ou d'un titre équivalent .............................
 
 28
 
-maîtres de branches générales des écoles de métiers et des écoles
-professionnelles, titulaires du brevet fédéral de l'Institut suisse de
-pédagogie .............................................................................................
-maîtres de pratique de l'Ecole d'ingénieur ETS, des écoles de métiers
-et des écoles professionnelles, titulaires d'un diplôme d'ingénieur ETS,
-de technicien ET, de la maîtrise fédérale ou d'un titre équivalent et du
-brevet cantonal de maître de pratique ..................................................
+maîtres de branches générales des écoles de métiers et des
+écoles professionnelles, titulaires du brevet fédéral de l'Institut
+suisse de pédagogie .....................................................................
 
 28
 
-40
+maîtres de pratique de l'Ecole d'ingénieurs ETS, des écoles de
+métiers et des écoles professionnelles, titulaires d'un diplôme
+d'ingénieur ETS, de technicien ET, de la maîtrise fédérale ou d'un
+titre équivalent et du brevet cantonal de maître de pratique ..........
 
-Classes 8a -7a – 6a
-maîtres de l'enseignement secondaire du degré inférieur, titulaires du
-brevet spécial pour l'enseignement des langues modernes .................
+35
+
+Classes 8a – 7a – 6a
+maîtres de l'enseignement secondaire du degré inférieur, titulaires
+du brevet spécial pour l'enseignement des langues modernes .....
 
 28
 
 maîtres de sténodactylographie, titulaires d'un brevet spécial A de
-l'enseignement secondaire ......................................................... .........
+l'enseignement secondaire ...........................................................
 
 28
 
 maîtres de l'enseignement secondaire du degré supérieur, de
 l'enseignement commercial, des écoles de métiers et des écoles
 professionnelles, titulaires d'un brevet spécial A de l'enseignement
-secondaire ou d'un titre équivalent .................................... ..................
+secondaire ou d'un titre équivalent ...............................................
 
 30
 
-Classes 9a - 8a – 7a
+Classes 9a – 8a – 7a
 maîtres de théorie des écoles de métiers et des écoles
-professionnelles, non titulaires d'un diplôme de technicien ET, de la
-maîtrise fédérale ou d'un titre équivalent ..............................................
+professionnelles, non titulaires d'un diplôme de technicien ET, de
+la maîtrise fédérale ou d'un titre équivalent ...................................
 
-28
-
-maîtres de pratique des écoles de métiers et des écoles
-professionnelles, titulaires d'un certificat fédéral de capacité ou d'un
-titre équivalent et du brevet cantonal de maître de pratique ................
-
-40
-
-Classes 10a - 9a - 8a
-maîtres de branches générales des écoles de métiers et des écoles
-professionnelles, non titulaires du brevet fédéral de l'Institut suisse de
-pédagogie .............................................................................................
-maîtres de l'enseignement secondaire du degré inférieur et de
-l'enseignement primaire, titulaires d'un brevet spécial A de
 4
 
 28
 
 152.513.0
-l'enseignement secondaire ................................................ ..................
+maîtres de pratique des écoles de métiers et des écoles
+professionnelles, titulaires d'un certificat fédéral de capacité ou
+d'un titre équivalent et du brevet cantonal de maître de pratique ..
+
+35
+
+Classes 10a – 9a – 8a
+maîtres de branches générales des écoles de métiers et des
+écoles professionnelles, non titulaires du brevet fédéral de l'Institut
+suisse de pédagogie .....................................................................
+
+28
+
+maîtres de l'enseignement secondaire du degré inférieur et de
+l'enseignement primaire, titulaires d'un brevet spécial A de
+l'enseignement secondaire ...........................................................
 
 30
 
-maître de soutien pédagogique aux malentendants, titulaire de la
-formation particulière exigée par le Département de l'éducation, de la
-cultures et des sports ........................................................ ..................
+maîtres de soutien pédagogique aux malentendants, titulaires de
+la formation particulière exigée par le Département de l'éducation,
+de la culture et des sports .............................................................
 
 30
 
-Instituteurs de l'enseignement spécialisé, titulaires d'un brevet pour
-l'enseignement dans les classes spéciales ....................... ..................
+instituteurs de l'enseignement spécialisé, titulaires d'un brevet
+pour l'enseignement dans les classes spéciales ...........................
 
 30
 
 maîtres de l'enseignement ménager, des écoles de métiers et des
 écoles professionnelles, titulaires du brevet spécial A de
-l'enseignement secondaire ou d'un titre équivalent ........... ..................
+l'enseignement secondaire ou d'un titre équivalent .......................
 
 30
 
 maîtres d'éducation physique des écoles de métiers et des écoles
-professionnelles, titulaires du diplôme de maître de sport EFSM ........
+professionnelles, titulaires du diplôme de maître de sport EFSM ..
 
 30
 
-Instituteurs, institutrices des institutions spécialisées titulaires d'un
+instituteurs, institutrices des institutions spécialisées titulaires d'un
 brevet pour l'enseignement dans les classes spéciales
-L'indice passe de 30 à 28 au début de l'année scolaire 2004-2005.
-Classes 11a - 10a – 9a
+l'indice passe de 30 à 28 au début de l'année scolaire 2004-2005
+Classes 11a – 10a – 9a
 maîtres de l'Ecole normale, titulaires du brevet pédagogique pour
-l'école enfantine ou d'un titre équivalent ...............................................
+l'école enfantine ou d'un titre équivalent .......................................
 
 28
 
-Instituteurs et institutrices de l'enseignement secondaire
-L'indice passe de 30 à 29 au début de l'année scolaire 2002-2003 et de
-29 à 28 au début de l'année scolaire 2003-2004.
-Instituteurs, institutrices de l'enseignement secondaire engagés en 6e
-année, classes d'orientation et de transition ........................................
+instituteurs et institutrices de l'enseignement secondaire
+l'indice passe de 30 à 29 au début de l'année scolaire 2002-2003
+et de 29 à 28 au début de l'année scolaire 2003-2004
+instituteurs et institutrices de l'enseignement secondaire engagés
+en 6e année, classes d'orientation et de transition .......................
 
 28
 
 maîtres d'éducation physique, d'économie familiale, d'activités
-manuelles sur bois, cartonnage, vannerie, métal, etc. (AMB), d'activités
-manuelles sur textiles (AMT), d'activités créatrices, des écoles de
-métiers et des écoles professionnelles, titulaires d'un brevet spécial B
-de l'enseignement secondaire ........................................... ..................
+manuelles sur bois, cartonnage, vannerie, métal, etc. (AMB),
+d'activités manuelles sur textiles (AMT), d'activités créatrices, des
+écoles de métiers et des écoles professionnelles, titulaires d'un
+brevet spécial B de l'enseignement secondaire ............................
 
 30
 
-Maîtres de sténographie de l'enseignement commercial des écoles de
-métiers et des écoles professionnelles, titulaires d'un brevet spécial B
-de l'enseignement secondaire ........................................... ..................
+maîtres de sténographie de l'enseignement commercial des écoles
+de métiers et des écoles professionnelles, titulaires d'un brevet
+spécial B de l'enseignement secondaire .......................................
 
 28
 
-Instituteurs, institutrices des institutions spécialisées non titulaires d'un
-brevet pour l'enseignement spécialisé
-Les classes passent de 12a-11a-10a aux classes 11a-10a-9a et l'indice
-de 29 à 28 dès le début de l'année scolaire 2004-2005.
-Classes 12a - 11a – 10a
-Instituteurs de l'enseignement spécialisé des écoles primaires, non
-titulaires d'un brevet pour l'enseignement dans les classes spéciales
-
-29
-
-Maîtres de l'enseignement ménager du degré secondaire inférieur ....
-
-30
-
-maître de soutien pédagogique à l'école primaire d'éducation par le
-mouvement et d'appui langagier à l'école enfantine et à l'école primaire
-au bénéfice d'une formation complémentaire reconnue ou porteur d'un
-diplôme pour l'enseignement dans les classes spéciales ....................
-29
-Classes 13a - 12a - 11a
-
-Indice général
-
-Instituteurs de l'enseignement primaire ............................. ..................
-
-29
+instituteurs et institutrices des institutions spécialisées non
+titulaires d'un brevet pour l'enseignement spécialisé
+les classes passent de 12a – 11a – 10a aux classes 11a – 10a –
+9a et l'indice de 29 à 28 dès le début de l'année scolaire 20042005.
 
 5
 
 152.513.0
-Maîtres de l'enseignement secondaire du degré inférieur et de
-l'enseignement primaire, titulaires d'un brevet spécial B de
-l'enseignement secondaire ................................................ ..................
-
-30
-
-maître de soutien pédagogique et d'appui langagier à l'école primaire
-porteurs d'un diplôme d'instituteur/trice ............................. ..................
+Classes 12a – 11a – 10a
+instituteurs de l'enseignement spécialisé des écoles primaires, non
+titulaires d'un brevet pour l'enseignement dans les classes
+spéciales ......................................................................................
 
 29
 
-Classes 17a - 16a - 15a7)
+maîtres de l'enseignement ménager du degré secondaire inférieur
+......................................................................................................
+
+30
+
+maître de soutien pédagogique à l'école primaire d'éducation par
+le mouvement et d'appui langagier à l'école enfantine et à l'école
+primaire au bénéfice d'une formation complémentaire reconnue ou
+porteur d'un diplôme pour l'enseignement dans les classes
+spéciales ......................................................................................
+
+29
+
+Classes 13a – 12a –11 a
+instituteurs de l'enseignement primaire .........................................
+
+29
+
+maîtres de l'enseignement secondaire du degré inférieur et de
+l'enseignement primaire, titulaires d'un brevet spécial B de
+l'enseignement secondaire ...........................................................
+
+30
+
+maîtres de soutien pédagogique et d'appui langagier à l'école
+primaire porteurs d'un diplôme d'instituteur/trice ...........................
+
+29
+
+Classes 17a – 16a – 15a
 
 Ensemble des
 obligations
 
-Maîtres de l'école enfantine ............................................... ..................
+maîtres de l'école enfantine ..........................................................
 
 30
 
-maître d'appui langagier à l'école enfantine porteurs d'un diplôme de
-maître/sse d'école enfantine ....................................................... .........
+maître d'appui langagier à l'école enfantine porteurs d'un diplôme
+de maître/sse d'école enfantine ....................................................
 
 25
 
 Art. 22 Pour apprécier l'ensemble des obligations des maîtres chargés
 d'enseignement dont l'indice horaire est différent, on tient compte du rapport
 de ces indices.
-Art. 238)
+Art. 237)
 
 Cas spéciaux
 
-Art. 249) 1Le Conseil d'Etat détermine le traitement et les obligations horaires
+Art. 248) 1Le Conseil d'Etat détermine le traitement et les obligations horaires
 des membres du personnel enseignant qui, en raison de la nature spéciale de
 leur fonction, ne figurent pas dans le présent règlement.
 2
@@ -414,6 +436,7 @@ En outre, il règle distinctement les obligations horaires liées à la fonction
 chef de laboratoire, de chef de bureau de construction et de chef d'atelier, des
 maîtres de théorie, titulaires d'un laboratoire d'informatique, ainsi que celles
 des maîtres de pratique.
+
 Chefs de
 laboratoires ou de
 bureau de
@@ -423,54 +446,56 @@ ETS
 
 Art. 25 Les maîtres de l'Ecole d'ingénieurs ETS (division supérieure),
 titulaires d'une licence, d'un diplôme d'ingénieur EPF ou ETS, ou d'un titre
-équivalent qui, en plus de leur enseignement, ont qualité de chef de laboratoire
-ou de bureau de construction, reçoivent, pour cette fonction, un supplément de
-traitement fixé par le Conseil d'Etat.
+équivalent qui, en plus de leur enseignement, ont qualité de chef de
+laboratoire ou de bureau de construction, reçoivent, pour cette fonction, un
+supplément de traitement fixé par le Conseil d'Etat.
 
+7)
+8)
+
+6
+
+o
+
+Abrogé par A du 18 décembre 1996 (FO 1996 N 97)
+Teneur selon A du 4 juillet 1990 (RLN XV 124)
+
+152.513.0
 Indice général
 
 Art. 26 L'indice général appliqué à chaque catégorie de membres du
 personnel enseignant est déterminant pour la fixation du traitement assuré,
 des allégements d'horaire à consentir ou des leçons supplémentaires à payer.
-Art. 27 à 2910)
+Art. 27 à 299)
 
 Cas particulier de
 collocation
 
 Art. 30 1Lorsqu'un maître enseignant des branches principales est chargé
-jusqu'à concurrence d'un cinquième de poste, de quelques leçons de branches
-spéciales, il est rétribué, pour la totalité de son enseignement, selon le barème
-de la classe supérieure de traitement, à l'indice correspondant à chaque
-discipline.
+jusqu'à concurrence d'un cinquième de poste, de quelques leçons de
+branches spéciales, il est rétribué, pour la totalité de son enseignement, selon
+le barème de la classe supérieure de traitement, à l'indice correspondant à
+chaque discipline.
 2
 
 Le département dresse la liste des branches principales et des branches
 spéciales.
+Art. 31 à 9810)
 
-7)
-
-Introduit par A du 20 février 1985 (RLN X 528)
-Abrogé par A du 18 décembre 1996 (FO 1996 No 97)
-9)
-Teneur selon A du 4 juillet 1990 (RLN XV 124)
-10)
-Abrogés par A du 18 décembre 1996 (FO 1996 No 97)
-8)
-
-6
-
-152.513.0
-Art. 31 à 9811)
-
-Disposition transitoire à la modification du 11 décembre 198912)
+Disposition transitoire à la modification du 11 décembre 198911)
 En 1990, le traitement sera divisé en vingt-six parts égales, et versé à raison
 de deux vingt-sixièmes par mois, du mois de janvier au mois de novembre, et
 de trois vingt-sixièmes au mois de décembre.
 
-11)
-12)
+9)
 
-Abrogés par A du 18 décembre 1996 (FO 1996 No 97)
+o
+
+Abrogés par A du 18 décembre 1996 (FO 1996 N 97)
+o
+Abrogés par A du 18 décembre 1996 (FO 1996 N 97)
+11)
 RLN XIV 384
+10)
 
 7
