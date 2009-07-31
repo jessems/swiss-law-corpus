@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.1"
 title: "Verordnung über die Steuerung von Finanzen und Leistungen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/111065/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/111071/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20693"
 format: "pdf"
 ---
@@ -256,15 +256,17 @@ Interne Zinsen
 
 2 Der Satz für interne Zinsen richtet sich nach dem jeweiligen, um ¼ Prozent erhöhten Kontokorrentzinssatz der Berner Kantonal
 
-vom 1. Januar bzw. 1. Juli des laufenden Jahres.
+vom 1. Januar bzw. 1. Juli des laufenden Jahres. Vorbehalten bleibt Absatz 3. [Fassung vom 20. 5. 2009]
+3 Für Drittmittel kann die zuständige Stelle der Finanzdirektion marktkonforme Zinssätze vereinbaren. [Eingefügt am 20. 5. 2009]
+
 2.2.2 Investitionsrechnung
 Art. 28
 Begriff
 Die Investitionsrechnung enthält die Ausgaben und Einnahmen zur Schaffung oder Auflösung von Verwaltungsvermögen.
 Art. 29
 Investitionsausgaben
-Als Investitionsausgaben gelten insbesondere:
 
+Als Investitionsausgaben gelten insbesondere:
 a
 
 der Erwerb, die Erstellung sowie die Verbesserung von Vermögenswerten im Verwaltungsvermögen, die eine mehrjährige
@@ -2200,3 +2202,5 @@ Personalverordnung, BAG 08–114 (II.), in Kraft am 1. 1. 2009
 
 29.10.2008 V
 über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 08–125 (II.), im Kraft am 1. 1. 2009
+20.5.2009 V
+BAG 09–53, in Kraft am 1. 8. 2009
