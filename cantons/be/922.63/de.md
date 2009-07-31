@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.63"
 title: "Verordnung über den Wildtierschutz"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/100271/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/100274/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19570"
 format: "pdf"
 ---
@@ -1291,7 +1291,7 @@ Schutzmassnahmen Kat. A:
 
 Die Jagd ist verboten.
 
-21.Junzlen
+21. Junzelen
 LK 1:25 000, Blatt:
 
 1209 Brienz
@@ -1324,8 +1324,10 @@ westwärts folgend zur Station Beatenbucht und dann dem Seeufer entlang bis Merl
 Schutzmassnahmen Kat. C:
 –
 
-Die Jagd ist vom 1. Oktober bis zum 30.
-November nur südlich der Grönstrasse gestattet.
+Die Jagd mit Patent A und C ist vom 1.
+September bis zum 30. November unterhalb der
+Verbindungsstrasse Beatenberg–Sigriswil
+gestattet. [Fassung vom 8. 4. 2009]
 
 –
 
@@ -1372,10 +1374,10 @@ Einmündung in die Arisstrasse. Der Strasse folgend zur Kienebrücke bei der Sä
 südostwärts entlang zur Einmündung Erlibach, diesem folgend bis Kiental Pt. 948.
 Schutzmassnahmen Kat. A:
 –
-25. Kleiner Rugen
 
 Gemäss VEJ.
 
+25. Kleiner Rugen
 LK 1:25 000, Blätter:
 
 1208 Beatenberg
@@ -1452,11 +1454,11 @@ Schatthütte am Renggpass. Von hier dem markierten Weg nordostwärts folgend üb
 Undere Obersuld Pt. 1264 und der Latrejestrasse entlang über Pt. 1220 zur Suldbrücke Pt. 1080.
 Schutzmassnahmen Kat. C:
 –
-29. Lauenen
 
 Die Jagd ist nur vom 10. September bis zum 28.
 Februar gestattet.
 
+29. Lauenen
 LK 1:25 000, Blatt:
 
 1226 Lenk
@@ -1540,18 +1542,18 @@ Felsbandes nordwärts folgend zur Tafel am Wanderweg. Dem Wanderweg nordwärts f
 Parkplatz Lütschentälti, weiter über Schrännen und Uf Egg zu Pt. 2106. Von da dem Fuss der Felswand
 folgend bis Schlafbielen Pt. 2088. Nordwärts bis unter das Fluhband Zwärgliloch, unter der Fluh ostwärts
 bis Hinterburg Pt. 1641. Von dort dem obern Fluhband entlang zu Pt. 1238, Tafel. Südostwärts über
-Wirzen zur Tafel, dem Oltschibach entlang aufwärts zu den Bielenhütten Pt. 1623. Ostwärts über Bäregg
-Pt. 1654, südwärts über Stock Pt. 2031 zum Wandelhorn Pt. 2303.6, dann südostwärts zu Pt. 1831 Im
 
-obersten Wandel. Dem Wanderweg folgend in Richtung Hochmoor bis zur Mauer. Der Gemeindegrenze
-entlang in nordöstlicher Richtung über Pt. 1828 bis an den Fuss der Vorsessflüe, dem Wandfuss entlang
-durch den Farnige Wald bis unter Pt. 1371.4, wo der Weg von unten die Felsen erreicht. Weiter dem
-unteren Felsrand folgend zum Seilibach und abwärts zum Rychenbach. Dem Rychenbach entlang
-südwärts bis zum Schwandgraben, dann dem Graben aufwärts folgend aufs Tennhorn Pt. 2519. Weiter
-über den Grat zum Grossen Engelhorn Pt. 2782, über den Aebnisgrat Pt. 2736, dann südwestwärts zu Pt.
-2068. Nun geradlinig über den Gletscher zum Kleinen Wellhorn Pt. 2701, weiter südwestwärts über Pt.
-2300, Pt. 2124 zu Pt. 2163 am Fuss des Scheideggwetterhorns. Dem Grat entlang abwärts über Pt.
-2035.4 zur Grossen Scheidegg Pt. 1962.
+Wirzen zur Tafel, dem Oltschibach entlang aufwärts zu den Bielenhütten Pt. 1623. Ostwärts über Bäregg
+Pt. 1654, südwärts über Stock Pt. 2031 zum Wandelhorn Pt. 2303.6, dann ost-südostwärts zu Pt. 1831 Im
+obersten Wandel. Nordostwärts über Gyresprung Pt. 1889 zum Falybach. Diesem nordwärts folgend an
+den Fuss der Vorsessflüe [Fassung vom 8. 4. 2009] , dem Wandfuss entlang durch den Farnige Wald bis
+unter Pt. 1371.4, wo der Weg von unten die Felsen erreicht. Weiter dem unteren Felsrand folgend zum
+Seilibach und abwärts zum Rychenbach. Dem Rychenbach entlang südwärts bis zum Schwandgraben,
+dann dem Graben aufwärts folgend aufs Tennhorn Pt. 2519. Weiter über den Grat zum Grossen
+Engelhorn Pt. 2782, über den Aebnisgrat Pt. 2736, dann südwestwärts zu Pt. 2068. Nun geradlinig über
+den Gletscher zum Kleinen Wellhorn Pt. 2701, weiter südwestwärts über Pt. 2300, Pt. 2124 zu Pt. 2163
+am Fuss des Scheideggwetterhorns. Dem Grat entlang abwärts über Pt. 2035.4 zur Grossen Scheidegg
+Pt. 1962.
 Schutzmassnahmen Kat. A:
 –
 
@@ -1620,8 +1622,8 @@ nordostwärts bis Furggenspitz Pt. 2296.6, weiter nordwärts über den Grat am S
 Fussweg, diesem entlang zur Talstation der Meiel-Seilbahn. Von der Brücke (südlich Pt. 1379)
 nordostwärts dem Meielsgrundbach entlang zur Einmündung in die Saane, dieser abwärts folgend bis
 Gstaad zur Einmündung des Lauibachs.
-Schutzmassnahmen Kat. C:
 
+Schutzmassnahmen Kat. C:
 –
 
 Die Jagd ist nur vom 10. September bis zum 28.
@@ -1650,7 +1652,12 @@ Grenzen: Das Naturschutzgebiet Bleienbacher Torfsee und Sängeli-Weiher, im West
 folgender Linie: von der Jagdbanntafel an der Strasse Bleienbach-Langenthal nordwestwärts geradlinig
 zur Jagdbanntafel am Waldrand (Sängeliwald) und dem Waldrand entlang zurück zur Grenze des
 Naturschutzgebietes.
-Schutzmassnahmen Kat. C:
+Schutzmassnahmen Kat. B/C: [Fassung vom 8. 4. 2009]
+–
+
+Die Jagd auf Wasservögel ist verboten. [Eingefügt
+am 8. 4. 2009]
+
 –
 
 Die Jagd ist nur vom 1. Dezember bis zum 28.
@@ -1691,7 +1698,12 @@ Diesem westwärts entlang zur Kanalbrücke. Dem südlichen Kanalufer folgend zur
 470. Nordwärts zur Kantonsgrenze. Dieser ostwärts folgend zur Weggabelung. Grenzen b): Burgmoos
 (Chlepfibeerimoos); soweit die Grenze dieses Teils nicht mit der Kantonsgrenze zusammenfällt, ist sie mit
 roten Eisenpfählen markiert.
-Schutzmassnahmen Kat. C:
+Schutzmassnahmen Kat. B/C: [Fassung vom 8. 4. 2009]
+–
+
+Die Jagd auf Wasservögel ist verboten. [Eingefügt
+am 8. 4. 2009]
+
 –
 
 Die Jagd ist nur vom 1. Dezember bis zum 28.
@@ -1706,7 +1718,6 @@ LK 1:25 000, Blätter:
 
 Grenzen: Kehrsatz Pt. 570; nordwestwärts via Seftigenstrasse-Sandrainstrasse zur Schönaubrücke (b.
 Tierpark Dählhölzli). Ostwärts dem linken Aareufer entlang (Wasserlinie) zum Steg über die Aaregiesse.
-
 Südwärts dem Weg folgend zur Gürbebrücke Pt. 510. Entlang der Flugplatzstrasse über Pt. 520 nach
 Kehrsatz Pt. 570.
 Schutzmassnahmen Kat. A:
@@ -1778,6 +1789,7 @@ LK 1:25 000, Blatt:
 
 Grenzen: Fencherengiessen; Wasserfläche sowie eine 100 m breite Uferzone.
 Schutzmassnahmen Kat. C:
+
 –
 
 Die Jagd ist nur vom 1. Oktober bis zum 28.
@@ -1836,8 +1848,8 @@ zur Kirche Köniz.
 Schutzmassnahmen Kat. C:
 –
 
-Die Jagd ist nur vom 1. Oktober bis zum 28.
-Februar gestattet.
+Die Jagd ist nur vom 1. Dezember bis zum 28.
+Februar gestattet. [Fassung vom 8. 4. 2009]
 
 54. Hagneckdelta
 LK 1:25 000, Blatt:
@@ -1864,6 +1876,7 @@ Februar gestattet.
 Die Jagd auf Vögel ist verboten.
 
 55. Häftli
+
 LK 1:25 000, Blatt:
 
 1126 Büren a. A.
@@ -1872,7 +1885,6 @@ Grenzen: Dem linken Kanalufer des Nidau-Büren-Kanals aufwärts folgend von Pt. 
 Naturschutzgebietes gegenüber dem Restaurant Meienried. Dieser Grenze folgend auf der Aussenseite
 des Häftlis bis Pt. 430 (Tafel) östlich von Meinisberg. Von da rechtwinklig über die Alte Aare und dem
 Uferweg auf der Innenseite des Häftlis zum Hof Farmatt und zu Pt. 431 am Nidau-Büren-Kanal.
-
 Schutzmassnahmen Kat. A:
 –
 
@@ -1931,8 +1943,8 @@ Weissensteinstrasse folgend zur Tramendstation Fischermätteli. Der Könizstrass
 Schutzmassnahmen Kat. C:
 –
 
-Die Jagd ist nur vom 1. Oktober bis zum 28.
-Februar gestattet.
+Die Jagd ist nur vom 1. Dezember bis zum 28.
+Februar gestattet. [Fassung vom 8. 4. 2009]
 
 61. Langete bei Wystägen
 LK 1:25 000, Blatt:
@@ -1943,10 +1955,10 @@ Grenzen: Die Langete samt Uferzonen von der Brücke bei Wystägen (Pt. 553) an a
 bei der Mühle Lindenholz.
 Schutzmassnahmen Kat. A:
 –
+62. Lindental
 
 Die Jagd ist verboten.
 
-62. Lindental
 LK 1:25 000, Blatt:
 
 1167 Worb
@@ -1957,13 +1969,12 @@ folgend nach Chlosteralp. In gleicher Richtung zu Pt. 715. Über das Fluhband hi
 folgend über die Höhe nach Lindenfeld (Pt. 599). Südostwärts der Strasse, dann dem Graben entlang zu
 Pt. 744, Muelerenwald, zum Weg Schwändi-Geisme, diesem folgend zum Waldrand beim Obern Geisme.
 Dem ansteigenden Waldrand entlang zum Fussweg nach Lindental. Diesem folgend zum Waldrand. In
-
 direkter Linie zu Pt. 627.
 Schutzmassnahmen Kat. C:
 –
 
-Die Jagd ist nur vom 1. Oktober bis zum 28.
-Februar gestattet.
+Die Jagd ist nur vom 1. Dezember bis zum 28.
+Februar gestattet. [Fassung vom 8. 4. 2009]
 
 63. Lyssbach
 LK 1:25 000, Blatt
@@ -2030,6 +2041,7 @@ LK 1:25 000, Blatt:
 Grenzen: Der Teich an der Autobahn südwestlich von Niederwangen sowie innerhalb eines 100 m breiten
 Streifens von dessen Ufer weg.
 Schutzmassnahmen Kat. C:
+
 –
 
 Die Jagd ist nur vom 1. Oktober bis zum 28.
@@ -2047,7 +2059,6 @@ LK 1:25 000, Blätter:
 1166 Bern
 
 Grenzen: Die Wasserfläche mit den Uferzonen von Pt. 462 (alte Fähre) oberhalb Oltigen bis zum
-
 Niederied-Stauwehr.
 Schutzmassnahmen Kat. A:
 –
@@ -2117,6 +2128,7 @@ Februar gestattet.
 Die Jagd auf Wasservögel ist verboten.
 
 73. Vogelraupfi
+
 LK 1:25 000, Blatt:
 
 1108 Murgenthal
@@ -2203,16 +2215,17 @@ LK 1:25 000, Blätter:
 LK 1:25 000, Blätter: Grenzen: Chasseral Pt. 1607.4; nordostwärts dem Grat entlang über Pte. 1570,
 1528.6, 1433.9, 1371 und 1338.1 zur Ferme Colisses du Haut. Dem Weg südwestwärts folgend über Pt.
 1250 und 1178 zu Pt. 1120. Dem Weg "des Cordonniers" entlang über Pte. 1224, 1274 und 1303 zur
+
 Chasseralstrasse. Dieser folgend zu Pt. 1255.8. Südwestwärts dem Weg folgend bis zur Kantonsgrenze
 BE-NE, Pt. 1275. Dieser entlang zu Pt. 1478. Dem Grat nordostwärts folgend über die Pte. 1528, 1552.1,
 1556.1 und 1583 zu Pt. 1607.4.
 Schutzmassnahmen Kat. C:
 –
-80. Chaufours
 
 Die Jagd ist nur vom 10. September bis zum 28.
 Februar gestattet.
 
+80. Chaufours
 LK 1:25 000, Blatt:
 
 1106 Moutier
@@ -2281,6 +2294,7 @@ LK 1:25 000, Blätter:
 Grenzen: Der ganze Talabschnitt vom Steg bei Tourne Dos unterhalb von Sonceboz bis zur Metallbrücke
 beim letzten Gebäude der Zementwerke Reuchenette.
 Schutzmassnahmen Kat. C:
+
 –
 
 Die Jagd ist nur vom 1. Oktober bis zum 28.
@@ -2297,7 +2311,6 @@ LK 1:25 000, Blatt:
 
 Grenzen: Das mit Tafeln markierte, gleichnamige Naturschutzgebiet in der Gemeinde Ringgenberg.
 Schutzmassnahmen Kat. A:
-
 –
 
 Die Jagd ist verboten.
@@ -2345,8 +2358,10 @@ Schutzmassnahmen Kat. C:
 Anhang 3
 26.2.2003 V
 BAG 03–30, in Kraft am 1. 5. 2003
-Änderung
+Änderungen
 22.10.2003 V
 BAG 03–97, in Kraft am 1. 1. 2004
+8.4.2009 V
+BAG 09–51, in Kraft am 1. 8. 2009
 
 Gemäss WZVV.

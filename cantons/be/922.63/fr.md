@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.63"
 title: "Verordnung über den Wildtierschutz"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/100271/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/100274/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19570"
 format: "pdf"
 ---
@@ -1359,10 +1359,13 @@ jusqu'à Haberelegi pt. 1303. De là le long de la limite de district par la Sch
 funiculaire de Beatenberg. En suivant en aval les voies vers l'ouest jusqu'à la station Beatenbucht, et puis
 le long de la rive du lac jusqu'à Merligen-Usserdorf pt. 564.
 Mesures de protection cat. C:
+
 –
 
-La chasse est autorisée du 1er octobre au 30
-novembre uniquement au sud de la Grönstrasse.
+La chasse avec les patentes A et C est autorisée
+du 1er septembre au 30 novembre en aval de la
+route de liaison Beatenberg–Sigriswil. [Teneur du
+8. 4. 2009]
 
 –
 
@@ -1440,12 +1443,12 @@ CN 1:25 000, feuillet:
 
 Limites: Handegg, à l'est du pt. 1378; suivant la voie du funiculaire KWO (Gelmerbahn) jusqu'à la station
 supérieure Gelmer, puis vers l'est jusqu'au lac de Gelmer, et longeant sa rive vers le sud-ouest à travers le
+
 barrage jusqu'au pt. 1859.9. Le long du pied de la paroi vers le sud-est par le pt. 1796 jusqu'à la route du
 Grimsel près de Untere Gärstenegg (panneau). Suivant la route, en descendant jusqu'au Gemsi (un
 chamois taillé en pierre). D'ici vers l'ouest jusqu'au pont sur l'Aar (grande arche). De ce pont, en même
 direction jusqu'à la bande de rochers. Remontant le long de cette dernière jusqu'à l'arête (à l'est du pt.
 1947.7); de là vers le nord-est par le pt. 1761 jusqu'au pilier du funiculaire KWO, puis, en aval par Rippe et
-
 en traversant l'Aar jusqu'à la route du Grimsel. En suivant celle-ci vers le nord-ouest jusqu'au pont sur l'Aar
 pt. 1421, puis longeant le cours de l'Aar jusqu'à la station inférieure du funiculaire Gelmer (à l'est du pt.
 1378, Handegg).
@@ -1524,7 +1527,6 @@ du Rotebach, suivant ce dernier jusqu'au collecteur de boue, d'ici vers le sud-e
 route d'Oberried, le long de cette route jusqu'à Zälgli pt. 1082.1, puis vers le sud-ouest longeant le chemin
 au travers de la Simme jusqu'au domaine Hubel (Hubelheimwesen). De là, suivant la courbe d'altitude
 1080 vers le nord-ouest jusqu'à la ciblerie, puis le long de la petite route par Inderi Ey-Ey pt. 1078-à l'ouest
-
 du Lenkerseeli jusqu'au petit pont sur le Krummenbach, longeant ce dernier jusqu'à la Spitzbrücke (pont).
 Mesures de protection cat. B:
 –
@@ -1587,17 +1589,17 @@ pied de la paroi rocheuse jusqu'à Schlafbielen pt. 2088. Vers le nord jusqu'au-
 l'alpage Zwärgliloch, par en dessous de l'alpage vers l'ouest jusqu'à Hinterburg pt. 1641. De là le long de
 la bande supérieure de l'alpage jusqu'au pt. 1238, panneau. Vers le sud-est par Wirzen jusqu'au panneau,
 suivant le cours de l'Oltschibach remontant jusqu'aux cabanes de Bielen pt. 1623. Vers l'ouest par Bäregg
-pt. 1654, vers le sud par Stock pt. 2031 jusqu'au Wandelhorn pt. 2303.6, puis vers le sud-est jusqu'au pt.
-1831, Im obersten Wandel. Suivant le chemin de randonnée en direction du haut-marais jusqu'au mur.
-Longeant la limite communale en direction du nord-est en passant par le pt. 1828 jusqu'au pied de l'alpage
-Vorsessflüe, longeant le pied de la paroi par le Farnige Wald (forêt) jusqu'en dessous du pt. 1371.4, où le
-chemin d'en bas atteint les rochers. Le long du bord rocheux inférieur jusqu'au Seilibach et en descendant
-jusqu'au Rychenbach. Suivant ce dernier jusqu'au Schwandgraben, puis remontant ce creux jusqu'au
-Tennhorn pt. 2519. De là par l'arête jusqu'au Grand Engelhorn pt. 2782, par l'Aebnisgrat pt. 2736, puis au
-sud-ouest jusqu'au pt. 2068. De là, en ligne droite à travers le glacier jusqu'au Petit Wellhorn p t. 2701,
-puis vers le sud-ouest par le pt. 2300 et pt. 2124 jusqu'au pt. 2163 au pied du Scheideggwetterhorn.
-Suivant l'arête en aval par le pt. 2035.4 jusqu'à la Grande Scheidegg pt. 1962.
+pt. 1654, vers le sud par Stock pt. 2031 jusqu'au Wandelhorn pt. 2303.6, puis vers l’est-sud-est jusqu’au
+pt. 1831, Im obersten Wandel. Vers le nord-est par Gyresprung pt. 1889 jusqu’au Falybach. Suivant celuici vers le nord jusqu’au pied de l’alpage Vorsessflüe [Teneur du 8. 4. 2009] , longeant le pied de la paroi par
+le Farnige Wald (forêt) jusqu'en dessous du pt. 1371.4, où le chemin d'en bas atteint les rochers. Le long
+du bord rocheux inférieur jusqu'au Seilibach et en descendant jusqu'au Rychenbach. Suivant ce dernier
+jusqu'au Schwandgraben, puis remontant ce creux jusqu'au Tennhorn pt. 2519. De là par l'arête jusqu'au
+Grand Engelhorn pt. 2782, par l'Aebnisgrat pt. 2736, puis au sud-ouest jusqu'au pt. 2068. De là, en ligne
+droite à travers le glacier jusqu'au Petit Wellhorn p t. 2701, puis vers le sud-ouest par le pt. 2300 et pt.
+2124 jusqu'au pt. 2163 au pied du Scheideggwetterhorn. Suivant l'arête en aval par le pt. 2035.4 jusqu'à la
+Grande Scheidegg pt. 1962.
 Mesures de protection cat. A:
+
 –
 
 Conformément à l'ODF.
@@ -1608,7 +1610,6 @@ CN 1:25 000, feuillet:
 1207 Thun
 
 Limites: Spiez, la baie; remise de bateaux du Dr. Salathé, suivant le chemin riverain jusqu'au chantier de
-
 bateaux Müller, puis près de la Cave Regez et la ruelle (Gässli) jusqu'à la grange du Château, le long de
 la route de Spiezberg jusqu'à l'école secondaire de Spiez-Asylstrasse jusqu'à Spiezmoos. Puis longeant la
 route cantonale jusqu'au débouché du Gehiweg, suivant ce chemin jusqu'à la ferme Neuhaus, au sudouest près des chaînes en ligne droite jusqu'à la remise de bateaux Barken. Puis, le long de la rive jusqu'à
@@ -1682,6 +1683,7 @@ Limites: La rive droite de l'Aar entre la route Kiesen-Jaberg et la ligne à hau
 Giessen-lisière sud-est de la forêt du Raintal, à l'extrémité inférieure de la Kleinhöchstettenau. Limite
 latérale marquée par l'autoroute et le chemin riverain de l'Aar.
 Mesures de protection cat. A:
+
 –
 
 La chasse est interdite.
@@ -1695,10 +1697,15 @@ Limites: La réserve naturelle Bleienbacher Torfsee et Sängeli-Weiher et la zon
 panneau Jagdbann (refuge) à la route Bleienbach-Langenthal en direction nord-ouest, en ligne droite, au
 panneau Jagdbann (refuge) en lisière de la forêt du Sängeli; en suivant cette lisière jusqu'à la limite de la
 réserve naturelle.
-Mesures de protection cat. C:
+Mesures de protection cat. B/C: [Teneur du 8. 4. 2009]
 –
 
-La chasse n'est autorisée que du 1er décembre
+La chasse à la sauvagine est interdite. [Introduit le
+8. 4. 2009]
+
+–
+
+La chasse n’est autorisée que du 1er décembre
 au 28 février.
 
 40. Forêt de Bremgarten (étang)
@@ -1737,7 +1744,12 @@ sud du canal jusqu'à l'angle de la forêt au nord, pt. 470, puis vers le nord j
 long de celle-ci vers l'est jusqu'à la bifurcation. Limites: b) Le Burgmoos (Chlepfibeerimoos); dans la
 mesure où la limite de cette partie n'est pas constituée par la limite cantonale, elle est marquée par des
 pieux en fer de couleur rouge.
-Mesures de protection cat. C:
+Mesures de protection cat. B/C: [Teneur du 8. 4. 2009]
+–
+
+La chasse à la sauvagine est interdite. [Introduit le
+8. 4. 2009]
+
 –
 
 La chasse n'est autorisée que du 1er décembre
@@ -1755,6 +1767,7 @@ de la Schönau à proximité du parc zoologique du Dählhölzi. A l'est le long 
 jusqu'à la passerelle traversant l'Aaregiesse. Suivant le chemin vers le sud jusqu'au pont de la Gürbe, pt.
 510. Le long de la route menant à l'aéroport par le pt. 520 en direction de Kehrsatz, pt. 570.
 Mesures de protection cat. A:
+
 –
 
 La chasse est interdite.
@@ -1770,7 +1783,6 @@ Limites: De la passerelle de Schönau près du parc zoologique du Dählhölzi le
 l'Aar en montant vers le pont de l'Auguet. D'ici le long du chemin en direction du nord-ouest, et par la ligne
 Haldenweg - Höheweg - Thunstrasse - Muristrasse - Burgernziel - Thunplatz - Kirchenfeldstrasse Jubiläumsstrasse - passerelle de Schönau.
 Mesures de protection cat. A:
-
 –
 
 La chasse est interdite.
@@ -1841,6 +1853,7 @@ CN 1:25 000, feuillet:
 Limites: du point de croisement de la limite cantonale et de la rive gauche du canal, au sud des forges de
 Gerlafingen d'abord vers l'est, puis vers le sud-est longeant la limite cantonale jusqu'au point de
 croisement avec les voies de chemin de fer EBT de la ligne Berthoud-Soleure, puis le long des voies
+
 jusqu'à l'ancien passage à niveau au nord-ouest du point 459. De là suivant le chemin carrossable vers le
 nord-ouest jusqu'au petit pont sur le canal, d'ici en ligne droite jusqu'à la rive gauche de l'Emme, suivant
 cette dernière vers le nord-est jusqu'au point de croisement avec la limite cantonale, retournant le long de
@@ -1884,8 +1897,8 @@ l'église de Köniz.
 Mesures de protection cat. C:
 –
 
-La chasse n'est autorisée que du 1er octobre au
-28 février.
+La chasse n'est autorisée que du 1er décembre
+[Teneur du 8. 4. 2009] au 28 février.
 
 54. Delta de Hagneck
 CN 1:25 000, feuillet:
@@ -1922,6 +1935,7 @@ vis-à-vis du restaurant Meienried. Longeant cette limite du côté extérieur d
 (panneau), à l'est de Meinisberg. D'ici, à angle droit à travers l'ancienne Aar, et suivant le chemin riverain
 du côté intérieur du Häftli jusqu'à la ferme Farmatt et jusqu'au pt. 431 près du canal Nidau-Büren.
 Mesures de protection cat. A:
+
 –
 
 Conformément à l'OROEM.
@@ -1934,7 +1948,6 @@ CN 1:25 000, feuillet:
 Limites: Hindelbank pt. 514; vers le nord-ouest suivant la lisière de la forêt, par le pt. 510 jusqu'à
 l'autoroute. Longeant cette dernière, vers le nord-est jusqu'au passage inférieur de la route HindelbankKernenried, près d'Ischlag. Le long de la route vers le sud-est jusqu'au pt. 517. Suivant la route BerneZurich jusqu'à Hindelbank pt. 514.
 Mesures de protection cat. A:
-
 –
 
 La chasse est interdite.
@@ -1982,8 +1995,8 @@ rue jusqu'à Wangenbrüggli.
 Mesures de protection cat. C:
 –
 
-La chasse n'est autorisée que du 1er octobre au
-28 février.
+La chasse n'est autorisée que du 1er décembre
+[Teneur du 8. 4. 2009] au 28 février.
 
 61. Langete près de Wystägen
 CN 1:25 000, feuillet:
@@ -2006,14 +2019,15 @@ forêt, puis suivant la limite communale et la limite du district jusqu'au pt. 8
 le pt. 868 jusqu'à la Chlosteralp, puis dans la même direction jusqu'au pt. 715. De là, montant par le
 Fluhband et suivant le sentier qui suit la crête jusqu'au Lindenfeld (pt. 599). De là en direction sud-est
 montant la route et le Graben jusqu'au pt. 744, Muelerenwald, et le chemin Schwändi-Geisme. Suivant ce
+
 chemin jusqu'à la sortie de la forêt près du Obern Geisme. De là en remontant le long de la forêt jusqu'au
 sentier qui va à Lindental et suivant le sentier jusqu'à la lisière de la forêt. De là en ligne droite jusqu'au pt.
 627.
 Mesures de protection cat. C:
 –
 
-La chasse n'est autorisée que du 1er octobre au
-28 février.
+La chasse n'est autorisée que du 1er décembre
+[Teneur du 8. 4. 2009] au 28 février.
 
 63. Lyssbach
 CN 1:25 000, feuillet:
@@ -2090,6 +2104,7 @@ La chasse n'est autorisée que du 1er octobre au
 La chasse aux oiseaux est interdite.
 
 68. Niederried (bassin de retenue)
+
 CN 1:25 000, feuillets:
 
 1165 Murten
@@ -2171,6 +2186,7 @@ CN 1:25 000, feuillet:
 Limites: Le cours entier de l'Aar entre le pont de Berken et le barrage de Bannwil, y compris la réserve
 naturelle avec son île et les rives jouxtant au nord.
 Mesures de protection cat. A/C:
+
 –
 
 La chasse n'est autorisée que du 1er septembre
@@ -2184,7 +2200,6 @@ CN 1:25 000, feuillet:
 
 Limites: Meikirch; la réserve naturelle indiquée par des écriteaux.
 Mesures de protection cat. A:
-
 –
 
 La chasse est interdite.
@@ -2255,6 +2270,7 @@ pt. 1303 jusqu'à la route du Chasseral. En suivant cette route jusqu'au pt. 125
 limite cantonale BE-NE, pt. 1275. En longeant celle-ci jusqu'au pt. 1478. De là, suivant la crête du
 Chasseral par le pt. 1528, pt. 1552.1, pt. 1556.1 et pt. 1583 jusqu'au pt. 1607.4.
 Mesures de protection cat. C:
+
 –
 
 La chasse n'est autorisée que du 10 septembre
@@ -2269,7 +2285,6 @@ Limites: Bévilard, pt. 690; en suivant la route vers le nord-ouest par le pt. 7
 De là, suivant le chemin pédestre en direction sud par Moulin des Pécâs, vers l'est jusqu'à la ferme du
 Charme. Par le pt. 821 en suivant le chemin jusqu'à Mévilier, pt. 699 et suivant la route jusqu'à Court pt.
 670. De là, le long de la route cantonale par le pt. 679, pt. 681 et pt. 886 jusqu'à Bévilard (pt. 690).
-
 Mesures de protection cat. A/C:
 –
 
@@ -2398,8 +2413,10 @@ Conformément à l'OROEM.
 Appendice
 26.2.2003 O
 ROB 03–30; en vigueur dès le 1. 5. 2003
-Modification
+Modifications
 22.10.2003 O
-ROB 03–97; O sur la mise en uvre des mesures découlant de l'Examen stratégique des prestations
+ROB 03–97; O sur la mise en œuvre des mesures découlant de l'Examen stratégique des prestations
 publiques dans les domaines de compétence de la Direction de l'économie publique; en vigueur dès le 1.
 1. 2004
+8.4.2009 O
+ROB 09–51; en vigueur dès le 1. 8. 2009
