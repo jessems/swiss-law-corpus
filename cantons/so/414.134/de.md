@@ -3,286 +3,238 @@ jurisdiction: "SO"
 number: "414.134"
 title: "Verordnung über die Erteilung des Fachmittelschulausweises an kantonalen Fachmittelschulen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/80696/de"
+version: "2009-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.134/versions/3536/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16336"
-format: "pdf"
+format: "lexwork"
 ---
 
 414.134
-Verordnung über die Erteilung des
-Fachmittelschulausweises an
-kantonalen Fachmittelschulen
-(Prüfungsverordnung für die Abschlussprüfungen der
-Fachmittelschule FMS)
-RRB Nr. 2004/1013 vom 10. Mai 2004 (Stand 1. Januar 2009)
+
+Verordnung über die Erteilung des Fachmittelschulausweises an kantonalen Fachmittelschulen
+
+(Prüfungsverordnung für die Abschlussprüfungen der Fachmittelschule FMS)
+
+Vom 10.05.2004 (Stand 01.08.2009)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf § 9 des Gesetzes über die Fachmittelschule vom 26. November
-1
-1989 )
+
+gestützt auf § 9 des Gesetzes über die Fachmittelschule vom 26. November 1989[^1]
+
 beschliesst
 
-I. Durchführung der Abschlussprüfungen
-§ 1.
-Organisation
-1
-Die Abschlussprüfungen der Fachmittelschule stehen unter der Verantwortung der Leitung der Fachmittelschule und werden in der Regel von
-den Lehrpersonen abgenommen, welche die Schüler und Schülerinnen in
-den Prüfungsfächern unterrichtet haben.
-2
-Die Fachmittelschulkommission stellt sicher, dass die Aufgabenstellungen
-und Bewertungen der Abschlussprüfungen der Fachmittelschulen aufeinander abgestimmt sind.
-§ 2.
-Zeitpunkt
-Die Abschlussprüfungen der Fachmittelschule finden am Ende des dritten
-Ausbildungsjahres vor den Sommerferien statt.
-§ 3.
-Zulassung
-1
-Zu den Prüfungen werden Schüler und Schülerinnen zugelassen, welche
-die Schule mindestens während des letzten Jahres besucht haben.
-2
-Schüler und Schülerinnen, welche die Prüfung nicht bestanden haben,
-können diese ungeachtet früherer Repetitionen in jedem Fall innerhalb
-zweier Jahre einmal wiederholen, wenn sie den Unterricht des letzten
-Schuljahres noch einmal besucht haben. Dispensationen sind möglich, die
-Leitung der Fachmittelschule regelt die Einzelheiten.
-3
-Im Falle einer Wiederholung der Prüfung kann eine weitere selbstständige Abschlussarbeit auf Wunsch des Kandidaten oder der Kandidatin eingereicht werden. Wird dies nicht gewünscht, so zählt die Note der bereits
-eingereichten Abschlussarbeit.
-________________
-1
+# 1. Durchführung der Abschlussprüfungen
 
-)
+###### § 1 Organisation
 
-BGS 414.131.
+<sup>1</sup> Die Abschlussprüfungen der Fachmittelschule stehen unter der Verantwortung der Leitung der Fachmittelschule und werden in der Regel von den Lehrpersonen abgenommen, welche die Schüler und Schülerinnen in den Prüfungsfächern unterrichtet haben.
 
-1
+<sup>2</sup> Die Fachmittelschulkommission stellt sicher, dass die Aufgabenstellungen und Bewertungen der Abschlussprüfungen der Fachmittelschulen aufeinander abgestimmt sind.
 
-414.134
-4
+###### § 2 Zeitpunkt
 
-Wer zweimal eine Abschlussprüfung der Fachmittelschule nicht bestanden hat, wird zu keiner weiteren Abschlussprüfung der Fachmittelschule
-zugelassen.
-§ 4.
-Verhinderung
-Kandidaten und Kandidatinnen, die wegen Krankheit oder Unfall eine
-Prüfung nicht ablegen können, haben dies vor oder spätestens während
-der Prüfung zu melden und ein Arztzeugnis vorzulegen. Sie werden zu
-einer Nachprüfung aufgeboten. Nachträgliche Meldungen werden nicht
-berücksichtigt. Die Kandidaten und Kandidatinnen sind vor Beginn der
-Prüfung über diese Bestimmung in Kenntnis zu setzen.
-§ 5.
-Für den Abschluss der Fachmittelschule zählende Fächer
-Für das Bestehen der Abschlussprüfung der Fachmittelschule entscheiden
-die Leistungen in neun Fächern und der selbstständigen Abschlussarbeit:
-- Deutsch
-- Französisch
-- Englisch
-- Mathematik
-- Biologie/Gesundheitserziehung
-- Geschichte
-- Staats-, Rechts- und Wirtschaftskunde
-- Musik oder Bildnerisches Gestalten oder Sport
-- Für das Berufsfeld Gesundheit: Vertiefte Naturwissenschaften (Biologie,
-Chemie und Physik)
-- Für das Berufsfeld Erziehung: Farbe und Form sowie Musik berufsfeldbezogen inklusive Instrument
-- Für das Berufsfeld Soziales: Wirtschaft und Recht berufsfeldbezogen
-inklusive Buchhaltung
-- Selbstständige Abschlussarbeit
-§ 6.
-Prüfungsfächer
-Prüfungen werden abgelegt in folgenden sechs Fächern:
-a) Deutsch
-b) Französisch
-c) Mathematik
-d) Berufsfeld
-Für das Berufsfeld Gesundheit: Vertiefte Naturwissenschaften, Englisch
-Für das Berufsfeld Erziehung: Farbe und Form sowie Musik berufsfeldbezogen inklusive Instrument, Biologie/Gesundheitserziehung
-Für das Berufsfeld Soziales: Wirtschaft und Recht berufsfeldbezogen
-inklusive Buchhaltung, Englisch
+<sup>1</sup> Die Abschlussprüfungen der Fachmittelschule finden am Ende des dritten Ausbildungsjahres vor den Sommerferien statt.
 
-2
+###### § 3 Zulassung
 
-414.134
-e) Ein Fach aus folgenden Lernbereichen, sofern der betreffende Lernbereich nicht schon in den Prüfungen unter Buchstabe d vorkommt:
-Lernbereich Sprachen: Englisch
-Lernbereich Naturwissenschaften: Biologie/Gesundheitserziehung
-Lernbereich Sozialwissenschaften: Geschichte, Staats-, Rechts- und
-Wirtschaftskunde
-Lernbereich musische Fächer und Sport: Bildnerisches Gestalten (das
-Fach Farbe und Form wird zu diesem Lernbereich gerechnet), Sport.
-§ 7.
-Prüfungsart
-Geprüft wird
-a) im Fach Deutsch schriftlich und mündlich
-b) im Fach Französisch schriftlich und mündlich
-c) im Fach Mathematik schriftlich
-2
-In den übrigen Fächern wird mündlich oder schriftlich oder mündlichpraktisch geprüft. Die Leitungen der Fachmittelschulen bestimmen in
-gegenseitiger Absprache zwischen den Schulstandorten die Prüfungsart
-für die einzelnen Fächer.
-3
-Während der Ausbildung in der Fachmittelschule erworbene Sprachdiplome können die Prüfung in der entsprechenden Sprache ganz oder teilweise ersetzen. Das Departement für Bildung und Kultur regelt die Einzelheiten.
-1
+<sup>1</sup> Zu den Prüfungen werden Schüler und Schülerinnen zugelassen, welche die Schule mindestens während des letzten Jahres besucht haben.
 
-§ 8.
-Information über das Prüfungsverfahren
-1
-Zu Beginn der Ausbildung und spätestens ein Jahr vor den Abschlussprüfungen orientiert die Leitung der Fachmittelschulen die Schüler und Schülerinnen über das Prüfungsverfahren.
-2
-Drei Monate vor den Abschlussprüfungen werden die Schüler und Schülerinnen über die von den Leitungen der Fachmittelschulen gewählten Prüfungsart für die Fächer unter § 6, Buchstabe d und e informiert.
-§ 9.
-Schriftliche Prüfungen
-1
-Die schriftlichen Prüfungen dauern im Fach Deutsch 4 Stunden, in allen
-übrigen Fächern 3 Stunden.
-2
-Die Prüfungsaufgaben werden von den Fachlehrpersonen ausgearbeitet
-und den Experten und Expertinnen rechtzeitig zur Genehmigung vorgelegt.
-3
-Im Einverständnis mit den Leitungen der Fachmittelschulen legen die
-Fachschaftskonferenzen zusammen mit den Experten oder Expertinnen die
-erlaubten Hilfsmittel fest.
-4
-Die Fachlehrperson korrigiert und bewertet die Prüfungsarbeiten. Diese
-sind den Experten und Expertinnen rechtzeitig zuzustellen, so dass sich
-diese ebenfalls ein Bild über die Arbeiten machen können. Die Noten
-werden von der Fachlehrperson gemeinsam mit dem Experten oder der
-Expertin festgelegt.
+<sup>2</sup> Schüler und Schülerinnen, welche die Prüfung nicht bestanden haben, können diese einmal wiederholen, nachdem sie grundsätzlich den Unterricht des letzten Schuljahres noch einmal besucht haben. Über Dispensationen entscheidet die Schulleitung der Fachmittelschule.\*
 
-3
+<sup>3</sup> Im Falle einer Wiederholung der Prüfung kann eine weitere selbstständige Abschlussarbeit auf Wunsch des Kandidaten oder der Kandidatin eingereicht werden. Wird dies nicht gewünscht, so zählt die Note der bereits eingereichten Abschlussarbeit.
 
-414.134
-§ 10. Mündliche Prüfungen
-1
-Die mündliche Prüfung dauert pro Kandidat oder Kandidatin 20 Minuten.
-2
-Der Experte beziehungsweise die Expertin hält den Verlauf der mündlichen Prüfung schriftlich fest. Die Noten werden im Anschluss an die Prüfung von der Fachlehrperson und dem Experten oder der Expertin gemeinsam festgelegt.
-§ 11. Mündlich-praktische Prüfungen
-1
-In den Fächern Musik und Sport dauert die mündlich-praktische Prüfung
-30 Minuten. In der Prüfung Musik ist das erlernte Instrument in die Prüfung angemessen mit einzubeziehen.
-2
-Im Fach Bildnerisches Gestalten sowie Farbe und Form umfasst die mündlich-praktische Prüfung einen praktischen Teil von 4 Stunden, eine mündliche Präsentation der Arbeit von 15 Minuten und eine mündliche Prüfung
-von 15 Minuten.
-3
-Der Experte oder die Expertin hält den Verlauf der mündlichen Prüfung
-beziehungsweise die Präsentation und den Einsatz des Instruments schriftlich fest. Die Noten werden im Anschluss an die Prüfung von den Fachlehrpersonen und dem Experten oder der Expertin gemeinsam festgelegt.
-§ 12. Strittige Fälle
-In allen Fällen, in denen sich Fachlehrperson und Experte oder Expertin
-über die Notengebung nicht einigen können, entscheidet die Fachmittelschulkommission.
-§ 13. Prüfungsnoten
-1
-Die Noten der schriftlichen und der mündlichen beziehungsweise der
-mündlich-praktischen Prüfungen werden in ganzen und halben Noten
-ausgedrückt. 6 ist die beste Note, 1 die schlechteste.
-2
-Die Prüfungsnote entspricht dem arithmetischen Mittel der Noten des
-schriftlichen und des mündlichen oder des mündlich-praktischen Examens.
-Die Noten werden nicht gerundet, sofern sie mit einer Erfahrungsnote
-verrechnet werden.
-3
-Wird nur schriftlich oder mündlich geprüft, zählt die entsprechende Note
-als Prüfungsnote.
-§ 14. Abschlussnoten
-1
-Für den Abschluss der Fachmittelschule zählen Erfahrungsnoten und
-Prüfungsnoten.
-2
-In den Abschlussfächern mit Prüfung entsprechen die Abschlussnoten
-dem auf halbe und ganze Noten gerundeten arithmetischen Mittel aus
-Prüfungsnote und Erfahrungsnote. Liegt es genau zwischen einer ganzen
-und einer halben Note, so wird aufgerundet.
-§ 15. Erfahrungsnoten
-Die Erfahrungsnoten werden wie folgt berechnet:
-a) Sie ergeben sich aus dem arithmetischen Mittel der Zeugnisnoten des
-letzten Jahres, in welchem das jeweilige Fach unterrichtet worden ist.
+<sup>4</sup> Wer zweimal eine Abschlussprüfung der Fachmittelschule nicht bestanden hat, wird zu keiner weiteren Abschlussprüfung der Fachmittelschule zugelassen.
 
-4
+###### § 4 Verhinderung
 
-414.134
-b) Für das Berufsfeld Erziehung entspricht die Erfahrungsnote Musik dem
-auf ganze und halbe Noten gerundeten arithmetischen Mittel aus der
-letzten Zeugnisnote im Fach Musik und der Note im Instrumentalunterricht.
-c) Die Erfahrungsnote Vertiefte Naturwissenschaften entspricht dem auf
-ganze und halbe Noten gerundeten arithmetischen Mittel der letzten
-Zeugnisnoten in den Fächern Biologie, Chemie und Physik entsprechend ihrem Anteil am Unterricht.
-§ 16. Bestehen der Prüfung
-Die Abschlussprüfung der Fachmittelschule ist bestanden, wenn
-1. Der Durchschnitt aus allen Abschlussnoten unter § 5 mindestens 4,0
-beträgt und
-2. in den neun Abschlussfächern und in der Abschlussarbeit unter § 5
-nicht mehr als drei Noten unter 4 erteilt wurden und
-3. die Summe aller Notenabweichungen von 4 nach unten nicht mehr als
-2,0 Punkte beträgt.
-§ 17. Nicht oder unlauter erbrachte Prüfungsleistung
-Wer unerlaubte Hilfsmittel verwendet oder sich anderweitig unerlaubte
-Vorteile verschafft, hat die Abschlussprüfung der Fachmittelschule nicht
-bestanden.
-2
-Kandidaten und Kandidatinnen, die unbegründet einer Prüfung fernbleiben, haben die Abschlussprüfung der Fachmittelschule nicht bestanden.
-1
+<sup>1</sup> Kandidaten und Kandidatinnen, die wegen Krankheit oder Unfall eine Prüfung nicht ablegen können, haben dies vor oder spätestens während der Prüfung zu melden und ein Arztzeugnis vorzulegen. Sie werden zu einer Nachprüfung aufgeboten. Nachträgliche Meldungen werden nicht berücksichtigt. Die Kandidaten und Kandidatinnen sind vor Beginn der Prüfung über diese Bestimmung in Kenntnis zu setzen.
 
-§ 18. Entscheid
-1
-Der Entscheid über die Erteilung des Fachmittelschulausweises wird von
-der Fachmittelschulkommission gefällt.
-2
-Nach der Sitzung eröffnet die Leitung der Fachmittelschule die Ergebnisse im Namen der Fachmittelschulkommission mit schriftlicher Rechtsmittelbelehrung.
-3
-Jeder Kandidat und jede Kandidatin hat das Recht, nach Abschluss der
-Prüfung die eigenen korrigierten Prüfungsarbeiten und die entsprechenden Noten einzusehen.
-§ 19. Fachmittelschulausweis
-Form und Inhalt des Fachmittelschulausweises richten sich nach dem Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen
-vom 12. Juni 2003 der Konferenz der kantonalen Erziehungsdirektoren.
-§ 20. Schulversuche
-Im Rahmen von Schulversuchen kann in Absprache mit dem Departement
-für Bildung und Kultur von dieser Verordnung abgewichen werden.
+###### § 5\* Für den Abschluss zählende Fächer
 
-5
+<sup>1</sup> Für das Bestehen der Abschlussprüfung entscheiden die Leistungen in neun Fächern und der Abschlussarbeit:
 
-414.134
-§ 21. Rechtsmittel
-Gegen Entscheide aufgrund dieser Verordnung kann innerhalb von zehn
-Tagen beim Departement für Bildung und Kultur Beschwerde eingereicht
-1
-werden. ... )
+- a) Deutsch;
+- b) Französisch;
+- c) Englisch;
+- d) Mathematik;
+- e) Biologie;
+- f) Geschichte;
+- g) Staats-, Rechts- und Wirtschaftskunde;
+- h) Musik oder Bildnerisches Gestalten oder Sport;
+- i) Für das Berufsfeld Gesundheit: Naturwissenschaften (Biologie, Chemie und Physik);
+- j) Für das Berufsfeld Pädagogik: Gestalten sowie Musik inklusive Instrument;
+- k) Für das Berufsfeld Soziale Arbeit: Wirtschaft und Recht sowie Rechnungswesen;
+- l) Abschlussarbeit.
 
-II. Übergangs- und Schlussbestimmungen
-§ 22. Aufhebung geltenden Rechts
-1
-Die Vollzugsverordnung zum Gesetz über die Diplommittelschule vom 13.
-2
-Mai 1991 ) ist aufgehoben. Vorbehalten bleibt Absatz 2.
-2
-Für die zweijährigen Diplommittelschulen gelten bis Ende des Schuljahrs
-2004/2005 die bisherigen Rechtsgrundlagen.
-§ 23. Repetierende der Diplommittelschulen
-Repetierende der Diplommittelschulen treten in die Fachmittelschule über,
-wobei für sie die Rechtsgrundlagen der Fachmittelschule gelten. Die Leitung der Fachmittelschule regelt die Einzelheiten.
-3
+###### § 6\* Prüfungsfächer
 
-§ 24. Inkrafttreten )
-Diese Verordnung tritt am 1. August 2004 in Kraft. Vorbehalten bleibt das
-Einspruchsrecht des Kantonsrates.
+<sup>1</sup> Prüfungen werden abgelegt in folgenden Fächern:
+
+- a) Deutsch;
+- b) Französisch;
+- c) Mathematik;
+- d) Berufsfeld:
+  -  für das Berufsfeld Gesundheit: Naturwissenschaften (Biologie, Chemie und Physik) und Englisch;
+  -  für das Berufsfeld Pädagogik: Gestalten, Musik (inklusive Instrument) und Biologie;
+  -  für das Berufsfeld Soziale Arbeit: Wirtschaft und Recht (inklusive Rechnungswesen) sowie Englisch.
+- e) Ein Fach aus folgenden Lernbereichen, sofern der betreffende Lernbereich nicht schon in den Prüfungen unter Buchstabe d vorkommt:
+  -  Lernbereich Sprachen/Kommunikation: Englisch;
+  -  Lernbereich Mathematik/Naturwissenschaften: Biologie;
+  -  Lernbereich Sozialwissenschaften: Geschichte, Staats-, Rechts- und Wirtschaftskunde;
+  -  Lernbereiche Musische Fächer und Sport: Bildnerisches Gestalten (das Fach Gestalten wird diesem Lernbereich zugeordnet), Sport.
+
+###### § 7 Prüfungsart
+
+<sup>1</sup> Geprüft wird
+
+- a) im Fach Deutsch schriftlich und mündlich;
+- b) im Fach Französisch schriftlich und mündlich;
+- c) im Fach Mathematik schriftlich.
+
+<sup>2</sup> In den übrigen Fächern wird mündlich oder schriftlich oder mündlich-praktisch geprüft. Die Leitungen der Fachmittelschulen bestimmen in gegenseitiger Absprache zwischen den Schulstandorten die Prüfungsart für die einzelnen Fächer.
+
+<sup>3</sup> Während der Ausbildung in der Fachmittelschule erworbene Sprachdiplome können die Prüfung in der entsprechenden Sprache ganz oder teilweise ersetzen. Das Departement für Bildung und Kultur regelt die Einzelheiten.
+
+###### § 8 Information über das Prüfungsverfahren
+
+<sup>1</sup> Zu Beginn der Ausbildung und spätestens ein Jahr vor den Abschlussprüfungen orientiert die Leitung der Fachmittelschulen die Schüler und Schülerinnen über das Prüfungsverfahren.
+
+<sup>2</sup> Drei Monate vor den Abschlussprüfungen werden die Schüler und Schülerinnen über die von den Leitungen der Fachmittelschulen gewählten Prüfungsart für die Fächer unter § 6, Buchstabe d und e informiert.
+
+###### § 9 Schriftliche Prüfungen
+
+<sup>1</sup> Die schriftlichen Prüfungen dauern im Fach Deutsch 4 Stunden, in allen übrigen Fächern 3 Stunden.
+
+<sup>2</sup> Die Prüfungsaufgaben werden von den Fachlehrpersonen ausgearbeitet und den Experten und Expertinnen rechtzeitig zur Genehmigung vorgelegt.
+
+<sup>3</sup> Im Einverständnis mit den Leitungen der Fachmittelschulen legen die Fachschaftskonferenzen zusammen mit den Experten oder Expertinnen die erlaubten Hilfsmittel fest.
+
+<sup>4</sup> Die Fachlehrperson korrigiert und bewertet die Prüfungsarbeiten. Diese sind den Experten und Expertinnen rechtzeitig zuzustellen, so dass sich diese ebenfalls ein Bild über die Arbeiten machen können. Die Noten werden von der Fachlehrperson gemeinsam mit dem Experten oder der Expertin festgelegt.
+
+###### § 10 Mündliche Prüfungen
+
+<sup>1</sup> Die mündliche Prüfung dauert 15 Minuten.\*
+
+<sup>2</sup> Der Experte beziehungsweise die Expertin hält den Verlauf der mündlichen Prüfung schriftlich fest. Die Noten werden im Anschluss an die Prüfung von der Fachlehrperson und dem Experten oder der Expertin gemeinsam festgelegt.
+
+###### § 11 Mündlich-praktische Prüfungen
+
+<sup>1</sup> In den Fächern Musik und Sport dauert die mündlich-praktische Prüfung je 30 Minuten. Diese Prüfung besteht im Fach Musik aus einem mündlich-praktischen Teil und aus einem Vorspiel.\*
+
+<sup>2</sup> In den Fächern Bildnerisches Gestalten und Gestalten umfasst die mündlich-praktische Prüfung einen praktischen Teil von vier Stunden und eine mündliche Präsentation der Arbeit von 15 Minuten.\*
+
+<sup>3</sup> Der Experte oder die Expertin hält den Verlauf der mündlichen Prüfung beziehungsweise die Präsentation und den Einsatz des Instruments schriftlich fest. Die Noten werden im Anschluss an die Prüfung von den Fachlehrpersonen und dem Experten oder der Expertin gemeinsam festgelegt.
+
+###### § 12 Strittige Fälle
+
+<sup>1</sup> In allen Fällen, in denen sich Fachlehrperson und Experte oder Expertin über die Notengebung nicht einigen können, entscheidet die Fachmittelschulkommission.
+
+###### § 13 Prüfungsnoten
+
+<sup>1</sup> Die Noten der schriftlichen und der mündlichen beziehungsweise der mündlich-praktischen Prüfungen werden in ganzen und halben Noten ausgedrückt. 6 ist die beste Note, 1 die schlechteste.
+
+<sup>2</sup> Die Prüfungsnote entspricht dem arithmetischen Mittel der Noten des schriftlichen und des mündlichen oder des mündlich-praktischen Examens. Die Noten werden nicht gerundet, sofern sie mit einer Erfahrungsnote verrechnet werden.
+
+<sup>3</sup> Wird nur schriftlich oder mündlich geprüft, zählt die entsprechende Note als Prüfungsnote.
+
+###### § 14 Abschlussnoten
+
+<sup>1</sup> Für den Abschluss der Fachmittelschule zählen Erfahrungsnoten und Prüfungsnoten.
+
+<sup>2</sup> In den Abschlussfächern mit Prüfung entsprechen die Abschlussnoten dem auf halbe und ganze Noten gerundeten arithmetischen Mittel aus Prüfungsnote und Erfahrungsnote. Liegt es genau zwischen einer ganzen und einer halben Note, so wird aufgerundet.
+
+###### § 15\* Erfahrungsnoten
+
+<sup>1</sup> Die Erfahrungsnoten ergeben sich aus den Zeugnisnoten des letzten Jahres, in welchem das jeweilige Fach unterrichtet worden ist.
+
+<sup>2</sup> Für das Berufsfeld Pädagogik entspricht die Erfahrungsnote Musik dem auf ganze und halbe Noten gerundeten arithmetischen Mittel aus der letzten Zeugnisnote im Fach Musik und der Note im Instrumentalunterricht.
+
+<sup>3</sup> Die Erfahrungsnote Naturwissenschaften entspricht dem auf ganze und halbe Noten gerundeten arithmetischen Mittel der letzten Zeugnisnoten in den Fächern Biologie, Chemie und Physik.
+
+###### § 16 Bestehen der Prüfung
+
+<sup>1</sup> Die Abschlussprüfung der Fachmittelschule ist bestanden, wenn[^2]
+
+- a) Der Durchschnitt aus allen Abschlussnoten unter § 5 mindestens 4,0 beträgt und
+- b) in den neun Abschlussfächern und in der Abschlussarbeit unter § 5 nicht mehr als drei Noten unter 4 erteilt wurden und
+- c) die Summe aller Notenabweichungen von 4 nach unten nicht mehr als 2,0 Punkte beträgt.
+
+###### § 17 Nicht oder unlauter erbrachte Prüfungsleistung
+
+<sup>1</sup> Wer unerlaubte Hilfsmittel verwendet oder sich anderweitig unerlaubte Vorteile verschafft, hat die Abschlussprüfung der Fachmittelschule nicht bestanden.
+
+<sup>2</sup> Kandidaten und Kandidatinnen, die unbegründet einer Prüfung fernbleiben, haben die Abschlussprüfung der Fachmittelschule nicht bestanden.
+
+###### § 18 Entscheid
+
+<sup>1</sup> Der Entscheid über die Erteilung des Fachmittelschulausweises wird von der Fachmittelschulkommission gefällt.
+
+<sup>2</sup> Nach der Sitzung eröffnet die Leitung der Fachmittelschule die Ergebnisse im Namen der Fachmittelschulkommission mit schriftlicher Rechtsmittelbelehrung.
+
+<sup>3</sup> Jeder Kandidat und jede Kandidatin hat das Recht, nach Abschluss der Prüfung die eigenen korrigierten Prüfungsarbeiten und die entsprechenden Noten einzusehen.
+
+###### § 19 Fachmittelschulausweis
+
+<sup>1</sup> Form und Inhalt des Fachmittelschulausweises richten sich nach dem Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 der Konferenz der kantonalen Erziehungsdirektoren.
+
+###### § 20 Schulversuche
+
+<sup>1</sup> Im Rahmen von Schulversuchen kann in Absprache mit dem Departement für Bildung und Kultur von dieser Verordnung abgewichen werden.
+
+###### § 21 Rechtsmittel
+
+<sup>1</sup> Gegen Entscheide aufgrund dieser Verordnung kann innerhalb von zehn Tagen beim Departement für Bildung und Kultur Beschwerde eingereicht werden.\*
+
+# 2. Übergangs- und Schlussbestimmungen
+
+###### § 22 Aufhebung geltenden Rechts
+
+<sup>1</sup> Die Vollzugsverordnung zum Gesetz über die Diplommittelschule vom 13. Mai 1991[^3] ist aufgehoben. Vorbehalten bleibt Absatz 2.
+
+<sup>2</sup> Für die zweijährigen Diplommittelschulen gelten bis Ende des Schuljahrs 2004/2005 die bisherigen Rechtsgrundlagen.
+
+###### § 23\* …
+
+###### § 24 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+
 Die Einspruchsfrist ist am 15. Juli 2004 unbenutzt abgelaufen.
+
 Publiziert im Amtsblatt vom 30. Juli 2004.
 
-________________
-1
+GS 99, 116
 
-)
-)
-)
+# \* Änderungstabelle - Nach Beschluss
 
-2
-3
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 10.05.2004 | 01.08.2004 | Erlass | Erstfassung | GS 99, 116 |
+| 13.01.2009 | 01.01.2009 | § 21 Abs. 1 | geändert | - |
+| 12.05.2009 | 01.08.2009 | § 3 Abs. 2 | geändert | - |
+| 12.05.2009 | 01.08.2009 | § 5 | totalrevidiert | - |
+| 12.05.2009 | 01.08.2009 | § 6 | totalrevidiert | - |
+| 12.05.2009 | 01.08.2009 | § 10 Abs. 1 | geändert | - |
+| 12.05.2009 | 01.08.2009 | § 11 Abs. 1 | geändert | - |
+| 12.05.2009 | 01.08.2009 | § 11 Abs. 2 | geändert | - |
+| 12.05.2009 | 01.08.2009 | § 15 | totalrevidiert | - |
+| 12.05.2009 | 01.08.2009 | § 23 | aufgehoben | - |
 
-6
+# \* Änderungstabelle - Nach Artikel
 
-§ 21 zweiter Satz aufgehoben am 13. Januar 2009.
-GS 92, 107 (BGS 414.132).
-Inkrafttreten der Änderungen vom:
-- 13. Januar 2009 am 1. Januar 2009.
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.05.2004 | 01.08.2004 | Erstfassung | GS 99, 116 |
+| § 3 Abs. 2 | 12.05.2009 | 01.08.2009 | geändert | - |
+| § 5 | 12.05.2009 | 01.08.2009 | totalrevidiert | - |
+| § 6 | 12.05.2009 | 01.08.2009 | totalrevidiert | - |
+| § 10 Abs. 1 | 12.05.2009 | 01.08.2009 | geändert | - |
+| § 11 Abs. 1 | 12.05.2009 | 01.08.2009 | geändert | - |
+| § 11 Abs. 2 | 12.05.2009 | 01.08.2009 | geändert | - |
+| § 15 | 12.05.2009 | 01.08.2009 | totalrevidiert | - |
+| § 21 Abs. 1 | 13.01.2009 | 01.01.2009 | geändert | - |
+| § 23 | 12.05.2009 | 01.08.2009 | aufgehoben | - |
+
+[^1]: BGS 414.131.
+[^2]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
+[^3]: GS 92, 107 (BGS 414.132).
