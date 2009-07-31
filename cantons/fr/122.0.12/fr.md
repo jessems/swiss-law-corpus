@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/18742/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/18743/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ Art. 2
 Direction de l’instruction publique, de la culture et du sport
 La Direction de l’instruction publique, de la culture et du sport a dans ses
 attributions :
-a) l’enseignement préscolaire et l’enseignement obligatoire ;
+a) l’enseignement obligatoire ;
 
 1
 
