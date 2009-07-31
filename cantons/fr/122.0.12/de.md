@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/18742/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/18743/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ Art. 2
 Direktion für Erziehung, Kultur und Sport
 Der Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport
 umfasst:
-a) die Vorschule und die obligatorische Schule;
+a) die obligatorische Schule;
 
 1
 
@@ -163,6 +163,7 @@ h) die nicht veterinärmedizinische Heilmittelkontrolle;
 i) die Sozialhilfe;
 j) die Sozialversicherungen;
 k) das Wohl betagter Personen;
+
 4
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
