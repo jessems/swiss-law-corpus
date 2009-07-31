@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.122.10"
 title: "Règlement de la filière du certificat de culture générale de l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget"
 lang: "fr"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/58128/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/58129/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10998"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la filière du certificat de culture générale de
 l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget
 
 Etat en
-août 2007
+août 2009
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -62,16 +62,20 @@ qui porte sur le français, l'allemand et les mathématiques.
 
 Un examen peut également être exigé des candidat-e-s qui désirent entrer
 dans une classe autre que la première année.
+
 3
 
 Les élèves qui justifient d'une préparation antérieure suffisante peuvent être
 dispensé-e-s de cet examen.
+
 4
 
 Les élèves venant de la section de préapprentissage du Centre professionnel
 du Littoral neuchâtelois (CPLN) ou du Centre interrégional de formation des
 Montagnes neuchâteloises (CIFOM) peuvent être admis-e-s sur dossier.
-FO 2006 No 6
+o
+
+FO 2006 N 6
 
 1
 
@@ -82,6 +86,7 @@ Les admissions régies par les alinéas 1 et 4 de l'article 3 sont provisoires p
 un semestre. Si les résultats des candidat-e-s sont insuffisants ou si leur
 comportement ne donne pas satisfaction, leur admission peut être refusée à la
 fin de la période probatoire et les élèves doivent quitter le lycée.
+
 En particulier
 
 Art. 4 L'admission peut être subordonnée aux possibilités d'accueil. Sauf
@@ -96,6 +101,7 @@ d'auditeur-trice-s (échanges scolaires, admissions futures).
 Les auditeur-trice-s sont astreint-e-s aux mêmes obligations que les élèves
 régulier-ère-s. La direction peut les exclure du lycée si leur comportement ne
 donne pas satisfaction.
+
 Clause d'âge
 
 Art. 6 En règle générale, les élèves et auditeur-trice-s dont l'âge dépasse de
@@ -127,15 +133,18 @@ Des manifestations scolaires telles que journées hors-cadre, conférences,
 récitals, spectacles, concerts, visites, séminaires, cérémonies, peuvent être
 déclarées obligatoires par la direction, même si elles sortent de l'horaire de la
 classe.
+
 3
 
 En cas d'absences non justifiées, l'élève encourt les sanctions prévues par le
 présent règlement.
+
 4
 
 Une trop grande irrégularité sans motif valable peut entraîner des sanctions
 allant jusqu'à l'interdiction de se présenter aux examens, voire à l'exclusion du
 lycée.
+
 Elèves mineur-e-s
 
 Art. 9 1Pour les élèves mineur-e-s, toute absence due à la maladie doit être
@@ -161,6 +170,7 @@ Teneur selon A du 20 août 2007 (FO 2008 N° 28)
 
 En cas d'absences répétées ou de longue durée, un certificat médical peut
 être exigé.
+
 Demandes de
 congé
 
@@ -189,6 +199,7 @@ majeur-e est habilité-e à signer lui-elle-même ses excuses et requêtes.
 
 En cas d'abus avéré, l'élève encourt les sanctions prévues par le présent
 règlement.
+
 Comportement
 des élèves
 
@@ -250,6 +261,7 @@ et/ou des interrogations orales.
 Chaque discipline d'enseignement du cursus obligatoire fait l'objet d'une note
 annuelle, à l'exception de l'éducation physique et de l'expression qui font l'objet
 d'une appréciation.
+
 3
 
 Pour les disciplines faisant l'objet d'une note, les résultats figurant dans le
@@ -260,6 +272,7 @@ satisfaisant aux exigences minimales.
 
 Pour les disciplines faisant l'objet d'une mention, les résultats sont appréciés
 avec les mentions suivantes: "très bien", "bien", "suffisant", "insuffisant".
+
 Moyenne
 semestrielle
 
@@ -279,6 +292,7 @@ exprimée en points et demi-points.
 Quand la note annuelle ou de certificat est la combinaison des moyennes
 annuelles de plusieurs disciplines, la pondération de la moyenne des
 disciplines se fait au prorata du nombre d'heures enseignées.
+
 3
 
 Toutefois, en établissant cette note, le-la maître-sse tient compte de
@@ -290,7 +304,6 @@ Moyenne générale Art. 19
 
 La moyenne générale est la moyenne des notes annuelles de
 chaque discipline, à l'exception de l'éducation physique et de l'expression.
-
 2
 
 Les notes des disciplines facultatives n'entrent pas dans la moyenne générale
@@ -319,6 +332,7 @@ inférieure à 2 points.
 
 L'appréciation "insuffisant" des disciplines non notées est comptée comme
 une insuffisance intervenant dans les conditions de promotion.
+
 Promotion
 conditionnelle
 
@@ -331,6 +345,7 @@ ou l'autre des conditions de promotion.
 L'élève au bénéfice d'une promotion conditionnelle doit, au terme du premier
 semestre de l'année scolaire suivante, remplir les conditions de promotion.
 Dans le cas contraire, il-elle reprend sa formation dans le degré inférieur.
+
 Pouvoir de
 décision
 
@@ -350,6 +365,7 @@ La répétition d'une classe peut être refusée lorsque l'échec est dû à des
 absences fréquentes et injustifiées ou à des résultats très nettement
 insuffisants. Le Conseil de direction, sur préavis de la conférence de classe, se
 prononce sur chaque cas.
+
 3
 
 L'année scolaire interrompue avant le 31 décembre n'est pas considérée
@@ -357,12 +373,14 @@ comme un échec. Dans la mesure où cette interruption intervient après cette
 date, qu'elle est due à des circonstances indépendantes de la volonté de
 l'élève (maladie, accident, etc.) et qu'elle est attestée médicalement, la
 direction peut déroger à la règle ci-devant.
+
 4
 
 Au cours du cursus, une seule interruption des études avant le 31 décembre
 est possible. Dans la mesure où cette interruption est due à des circonstances
 indépendantes de la volonté de l'élève (maladie, accident, etc.) et qu'elle est
 attestée médicalement, la direction peut déroger à la règle ci-devant.
+
 Promotion en cas
 de répétition
 
@@ -394,8 +412,7 @@ Art. 26 Durant sa formation, chaque élève doit faire l'équivalent d'au moins
 deux semaines de stage extrascolaire en lien avec son projet professionnel.
 
 Disciplines figurant Art. 27 1Pour le certificat de culture générale option santé sont pris en compte
-sur le certificat de
-les résultats suivants:
+sur le certificat de les résultats suivants:
 culture générale
 
 –
@@ -512,12 +529,14 @@ Art. 30 1Seul-e-s les élèves régulier-ère-s de la troisième année sont adm
 
 Tout retrait avant ou pendant la session d'examen est considéré comme un
 échec.
+
 3
 
 Si un-e candidat-e est empêché-e par la maladie de se présenter aux
 examens de la session ordinaire, la direction peut l'autoriser à les passer lors
 d'une session spéciale. Un certificat médical est exigé. D'autres cas de force
 majeure peuvent être pris en considération.
+
 Jury
 
 Art. 31 1Tous les examens sont appréciés et notés par un jury qui comprend
@@ -569,9 +588,10 @@ enseignée.
 Pour les disciplines qui font l'objet d'un examen, la note finale de certificat est
 calculée sur la base des résultats de la dernière année enseignée et des
 résultats obtenus à l'examen. Ces deux éléments ont le même poids.
+
 Calcul des notes
 
-Art. 36 1Quand l'examen est composé d'un écrit et d'un oral, la note
+Art. 365) 1Quand l'examen est composé d'un écrit et d'un oral, la note
 d'examen est la moyenne arithmétique des deux examens arrondie à la demie
 ou à l'entier supérieur. Quand l'examen est composé d'un écrit ou d'un oral, le
 résultat de cette unique épreuve constitue la note d'examen.
@@ -583,8 +603,14 @@ telle façon que, sur l'ensemble des sept disciplines d'examen concernées, le
 total des gains n'excède pas un quart de point.
 3
 
-S'il y a le choix, les arrondis sont déterminés de manière à s'approcher au
-mieux des critères de réussite définis à l'article 38.
+L'ordre de traitement des notes pour l'application de l'alinéa 2 est défini
+comme suit:
+a) les notes inférieures à 4 sont arrondies à la demie ou à l'entier de manière à
+minimiser le nombre d'insuffisances, avec un gain total nul ou d'un quart de
+point;
+b) les notes supérieures ou égales à 4 sont ensuite arrondies à la demie ou à
+l'entier, avec un gain total, cumulé à celui de la lettre a, nul ou d'un quart de
+point.
 Moyenne générale Art. 37
 
 1
@@ -597,6 +623,7 @@ la note sanctionnant le résultat du travail personnel.
 
 L'éducation physique et l'expression, qui font l'objet d'une appréciation, ne
 sont pas prises en compte dans la moyenne générale.
+
 3
 
 La moyenne est arrondie au dixième supérieur à partir de cinq centièmes.
@@ -614,10 +641,18 @@ inférieure à 2 points.
 
 L'appréciation "insuffisant" des disciplines non notées est comptée comme
 une insuffisance intervenant dans les conditions de réussite.
+
+5)
+
+8
+
+Teneur selon A du 14 juillet 2009 (FO 2009 N° 33)
+
+411.122.10
 Répétition de
 l'examen
 
-Art. 395) 1L'examen final ne peut être répété qu'une seule fois et pour autant
+Art. 396) 1L'examen final ne peut être répété qu'une seule fois et pour autant
 que l'année terminale soit elle aussi répétée.
 2
 
@@ -626,13 +661,7 @@ réserve de l'aval du Conseil de classe, à être dispensé-e des disciplines da
 lesquelles il-elle a acquis une moyenne de 5 au moins, pour autant que ces
 dernières ne fassent pas l'objet d'un examen. L'éducation physique et sportive
 ne peut faire l'objet d'une telle dispense.
-5)
 
-8
-
-Teneur selon A du 20 août 2007 (FO 2008 N° 28)
-
-411.122.10
 Mention
 
 Art. 40 La mention "très bien" est décernée aux candidat-e-s obtenant le
@@ -659,6 +688,7 @@ qui obtiennent des résultats très insuffisants peuvent être transféré-e-s e
 classe de raccordement du lycée à la fin du premier semestre (pour autant que
 des places soient disponibles dans cette classe). Ce transfert est considéré
 comme un échec de la première année.
+
 Passage entre les
 filières du diplôme
 de commerce et
@@ -668,6 +698,9 @@ culture générale
 Art. 43 1Le passage entre les classes de filières du diplôme de commerce et
 du certificat de culture générale est possible jusqu'à la fin du premier semestre
 de la première année.
+2
+
+Le Conseil de direction du lycée statue sur les demandes de passage.
 
 Autres passerelles
 
@@ -680,18 +713,23 @@ Cas particuliers
 
 Art. 45 Le Conseil de direction du lycée examine chaque cas pour lui-même.
 
-2
-
-Le Conseil de direction du lycée statue sur les demandes de passage.
-
 VIII. Dispositions finales
 Recours
 
 Art. 46 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du Département de l'éducation, de la culture et
 des sports (DECS) selon la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 19796).
+(LPJA), du 27 juin 19797).
 
+6)
+7)
+
+Teneur selon A du 20 août 2007 (FO 2008 N° 28)
+RSN 152.130
+
+9
+
+411.122.10
 Entrée en vigueur
 
 Art. 47 1Le présent règlement entre en vigueur au début de l'année scolaire
@@ -701,8 +739,4 @@ Art. 47 1Le présent règlement entre en vigueur au début de l'année scolaire
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
-6)
-
-RSN 152.130
-
-9
+10
