@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "631.11"
 title: "Vollziehungsverordnung zum Gesetz über die Rechte am Wasser"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/65066/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/65068/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12584"
 format: "pdf"
 ---
@@ -36,7 +36,7 @@ Strandboden (Art. 3 Abs. 1)
 
 § 3
 
-Gemeingebrauch (Art. 22-24)
+Gemeingebrauch (Art. 22–24)
 1. Beschränkung
 
 1 Das Recht auf den freien Bezug von höchstens 50 Minutenlitern Wasser kraft Gemeingebrauchs kann, ohne
@@ -71,32 +71,36 @@ Allgemein
 
 § 6
 
-Wasserbau an öffentlichen Gewässern
+Wasserbau an öffentlichen und privaten Gewässern 18
 1. Projektierung
 
-1 Die Projektierung von Wasserbauarbeiten an öffentlichen Gewässern gemäss Art. 13 Abs. 3 und an privaten
-Gewässern gemäss Art. 18 des Wasserrechtsgesetzes 2 haben im Einvernehmen mit der zuständigen Direktion zu
-erfolgen.
-2 Die Ausführungsprojekte sind vor dem Beginn der Arbeiten der zuständigen Direktion zur Genehmigung vorzulegen;
-sie haben in der Regel zu umfassen:
+1 Bei der Projektierung von Wasserbauarbeiten an öffentlichen und privaten Gewässern haben die zuständigen Ämter
+die hochwasserschutztechnischen und ökologischen Anforderungen festzulegen, die das Projekt mindestens zu erfüllen
+hat.
+1 Das Bauprojekt ist vor dem Beginn der Arbeiten dem Regierungsrat zur Genehmigung vorzulegen; es hat in der
+Regel zu umfassen:
 
 1.
 
-Situationsplan;
+den Situationsplan;
 
 2.
 
-Längenprofil;
+das Längenprofil;
 
 3.
 
-Regelquerschnitte;
+die Regelquerschnitte;
 
 4.
 
-technischen Bericht.
+den technischen Bericht;
 
-3 Die zuständige Direktion kann über die Gestaltung der Pläne und die ihr zur Genehmigung einzureichenden
+5.
+
+die Festlegungen der hochwassertechnischen und ökologischen Anforderungen.
+
+2 Die Direktion kann über die Gestaltung der Pläne und die dem Regierungsrat zur Genehmigung einzureichenden
 Projektunterlagen verbindliche Weisungen erteilen.
 
 § 7
@@ -126,10 +130,7 @@ Bereich 9
 
 Die Einmündungen des Steinibaches und des Buoholzbaches gehören auf eine Distanz von 50 m ab dem Uferrand des
 Aabettes gemessen zur Engelbergeraa.
-§ 10 –14
-
-... 9
-
+§ 10 –14 ... 9
 III.
 
 NUTZUNG DER GEWÄSSER
@@ -173,7 +174,7 @@ Für die verleihungsweise Benützung von Seegebiet gelten die Bestimmungen diese
 Paragraphen 23 bis 29 nichts anderes vorgeschrieben wird.
 § 17
 
-Bewilligung (Art. 44-46)
+Bewilligung (Art. 44–46)
 1. Gesuch
 
 1 Im Bewilligungsgesuch sind Art und Umfang der geplanten Vorkehren oder der beabsichtigten Nutzung genau zu
@@ -191,6 +192,7 @@ Detailpläne über die projektierte Anlage;
 3.
 
 ein kurzer Baubeschrieb.
+
 3 Der Regierungsrat kann weitere Unterlagen verlangen.
 
 § 18
@@ -199,8 +201,8 @@ ein kurzer Baubeschrieb.
 
 1 Die Bewilligung ist in der Regel zu befristen.
 2 Bei Ablauf der Frist ist für eine Erneuerung der Bewilligung ein neues Gesuch einzureichen; der Bewilligungsinhaber
-
 ist durch die zuständige Direktion auf den Ablauf der Frist aufmerksam zu machen. 12
+
 § 19
 
 3. Übertragung
@@ -285,7 +287,6 @@ Tagen im Amtsblatt zu veröffentlichen.
 2. für verleihungsweise Benützung von Seegebiet 12
 
 1 Gesuche für die Zulassung einer verleihungsweisen Benützung von Seegebiet sind nach erfolgter Markierung unter
-
 Beilage des Situationsplanes (Grundbuchplan) und der Baupläne in dreifacher Ausfertigung bei der zuständigen
 Direktion einzureichen.
 2 Die zuständige Direktion hat die Gesuche, sofern der Regierungsrat nicht schon vorher die Ablehnung beschliesst,
@@ -358,8 +359,8 @@ erstellt; die Tatsache, dass ein Grundwasservorkommen nicht in dieser Karte verz
 Inhalt
 
 1 Das Wasserrechts- oder Grundwasserverzeichnis gibt in summarischer Umschreibung eine übersichtliche
-Zusammenstellung der Rechte und Pflichten.
 
+Zusammenstellung der Rechte und Pflichten.
 2 Es ist für jedes Wasserrecht der hauptsächliche Inhalt der Beschlüsse und Verfügungen der Verleihungs- oder
 Bewilligungsbehörde festzuhalten; das Verzeichnis hat insbesondere Aufschluss zu geben über:
 
@@ -455,17 +456,16 @@ Unterhalt (Art. 68)
 
 1 Der Inhaber der Wasserversorgung hat für den einwandfreien Unterhalt der Anlagen zu sorgen.
 2 Die erforderlichen Kontrollen sind nach den Bestimmungen der Bundesgesetzgebung betreffend den Verkehr mit
-
 Lebensmitteln und Gebrauchsgegenständen 4 vorzunehmen. 12
+
 E.
 
 Schiffahrt
 
 § 37 –46
+IV.
 
 ... 8
-
-IV.
 
 FINANZIELLE BESTIMMUNGEN
 
@@ -477,18 +477,15 @@ FINANZIELLE BESTIMMUNGEN
 Kaufpreis bei Abtretung von Seegrund oder Strandboden zu Eigentum (Art. 3 Abs. 2)
 
 1 Der Kaufpreis bei Abtretung von Seegrund oder Strandboden zu Eigentum beträgt je Quadratmeter für:
-
 Grundpreis
 
 Zuschlag gemäss
-Gewässerschutzgesetzgebung
-
 Total
+Gewässerschutzgesetzgebung
 
 1.
 
-im Kanton wohnende
-Schweizerbürger
+im Kanton wohnende Schweizerbürger
 
 Fr. 20.–
 
@@ -498,9 +495,11 @@ Fr. 25.–
 
 2.
 
-ausserhalb des Kantons wohnende Fr. 30.–
-Schweizerbürger und in der
-Schweiz ansässige Ausländer
+ausserhalb des Kantons wohnende
+Schweizerbürger und in der Schweiz
+ansässige Ausländer
+
+Fr. 30.–
 
 Fr. 10.–
 
@@ -578,9 +577,8 @@ Fr.
 
 1.
 
-für die Fortleitung von Wasser aus
-öffentlichen Gewässern über die
-Kantonsgrenze,
+für die Fortleitung von Wasser aus öffentlichen
+Gewässern über die Kantonsgrenze,
 je Kubikmeter
 
 –.05
@@ -591,9 +589,8 @@ bis
 
 2.
 
-für den Bezug von Steinen, Kies, Sand
-und dergleichen aus öffentlichen
-Gewässern,
+für den Bezug von Steinen, Kies, Sand und
+dergleichen aus öffentlichen Gewässern,
 je Kubikmeter
 
 4.–
@@ -606,18 +603,19 @@ bis
 
 für die verleihungsweise Benützung von
 Seegebiet über öffentlichem Grund:
-a) Seegebiet allgemein
+Seegebiet allgemein (Hafenanlagen,
+Bootshäuser, private Standplätze, Stege,
+Treppen usw.), je m2
+
 6.50
-(Hafenanlagen, Bootshäuser, private
-Standplätze, Stege, Treppen usw.), je m2
 
 bis
 
 9.–
 
 Zuschlag für kurzfristige
-Bootsanlegemöglichkeit, sofern nicht
-über Fläche verrechnet
+Bootsanlegemöglichkeit, sofern nicht über
+Fläche verrechnet
 
 40.–
 
@@ -625,8 +623,8 @@ bis
 
 60.–
 
-Zuschlag für Standplatz, sofern nicht
-über Fläche verrechnet
+Zuschlag für Standplatz, sofern nicht über
+Fläche verrechnet
 
 120.–
 
@@ -634,18 +632,23 @@ bis
 
 170.–
 
-b) Nauen- und Bootsstandplätze für
-industrielle und gewerbliche Nutzungen,
-Anlegeplätze für Gastbetriebe, je m2
+a)
 
-4.–
+b)
+
+Nauen- und Bootsstandplätze für industrielle 4.–
+und gewerbliche Nutzungen, Anlegeplätze
+für Gastbetriebe, je m2
 
 bis
 
 6.–
 
-c) Temporäre Anlegeplätze für Nauen, 2.–
-je m2
+c)
+
+Temporäre Anlegeplätze für Nauen, je m2
+
+2.–
 
 bis
 
@@ -653,8 +656,6 @@ bis
 
 d)
 
-4.
-
 Boje mit Bootsstandplatz
 
 230.–
@@ -663,8 +664,9 @@ bis
 
 320.–
 
-e) Boje oder Einzelpfahl ohne
-Bootsstandplatz
+e)
+
+Boje oder Einzelpfahl ohne Bootsstandplatz
 
 50.–
 
@@ -672,36 +674,23 @@ bis
 
 70.–
 
-Mindestansatz für verleihungsweise
-Benützung von Seegebiet
-
 40.–
 
 bis
 
 60.–
 
-a) Seegebiet allgemein
 5.50
-(Hafenanlagen, Bootshäuser, private
-Standplätze, Stege, Treppen usw.), je m2
 
 bis
 
 7.50
 
-Zuschlag für kurzfristige
-Bootsanlegemöglichkeit, sofern nicht
-über Fläche verrechnet
-
 40.–
 
 bis
 
 60.–
-
-Zuschlag für Standplatz, sofern nicht
-über Fläche verrechnet
 
 120.–
 
@@ -709,25 +698,25 @@ bis
 
 170.–
 
-b) Nauen- und Bootsstandplätze für
-industrielle und gewerbliche Nutzungen,
-Anlegeplätze für Gastbetriebe, je m2
+b)
 
-2.50
+Nauen- und Bootsstandplätze für industrielle 2.50
+und gewerbliche Nutzungen, Anlegeplätze
+für Gastbetriebe, je m2
 
 bis
 
 3.50
 
-c) Temporäre Anlegeplätze für Nauen, 1.50
-je m2
+c)
+
+Temporäre Anlegeplätze für Nauen, je m2
+
+1.50
 
 bis
 
 2.10
-
-für die verleihungsweise Benützung von
-Seegebiet über privatem Grund:
 
 d)
 
@@ -739,8 +728,9 @@ bis
 
 320.–
 
-e) Boje oder Einzelpfahl ohne
-Bootsstandplatz
+e)
+
+Boje oder Einzelpfahl ohne Bootsstandplatz
 
 50.–
 
@@ -748,18 +738,34 @@ bis
 
 70.–
 
-Mindestansatz für verleihungsweise
-Benützung von Seegebiet
-
 40.–
 
 bis
 
 60.–
 
-2 Für die übrigen verleihungsbedürftigen Wassernutzungen sowie in Sonderfällen setzt der Regierungsrat die jährlich
-zu entrichtenden Nutzungsentschädigungen von Fall zu Fall fest.
+Mindestansatz für verleihungsweise Benützung
+von Seegebiet
+4.
 
+für die verleihungsweise Benützung von
+Seegebiet über privatem Grund:
+a)
+
+Seegebiet allgemein (Hafenanlagen,
+Bootshäuser, private Standplätze, Stege,
+Treppen usw.), je m2 Zuschlag für
+kurzfristige Bootsanlegemöglichkeit, sofern
+nicht über Fläche verrechnet
+Zuschlag für Standplatz, sofern nicht über
+Fläche verrechnet
+
+Mindestansatz für verleihungsweise Benützung
+von Seegebiet
+
+2 Für die übrigen verleihungsbedürftigen Wassernutzungen sowie in Sonderfällen setzt der Regierungsrat die jährlich
+
+zu entrichtenden Nutzungsentschädigungen von Fall zu Fall fest.
 § 54
 
 4. Verleihungsgebühren
@@ -767,14 +773,12 @@ zu entrichtenden Nutzungsentschädigungen von Fall zu Fall fest.
 1 Es werden folgende einmalige Verleihungsgebühren festgesetzt:
 
 Fr.
-
-Fr.
-
 1.
 
 Fortleitung von Wasser aus öffentlichen
 Gewässern über die Kantonsgrenze,
-je Minutenliter
+
+Fr.
 
 5.–
 
@@ -782,10 +786,11 @@ bis
 
 10.–
 
+je Minutenliter
 2.
 
-Bezug von Steinen, Kies, Sand und
-dergleichen aus öffentlichen Gewässern
+Bezug von Steinen, Kies, Sand und dergleichen
+aus öffentlichen Gewässern
 
 150.–
 
@@ -795,11 +800,9 @@ bis
 
 3.
 
-Benützung von Seegebiet für
+Benützung von Seegebiet für Hafenanlagen,
 150.–
-Hafenanlagen, Bootshütten, Bootsstege,
-Bojen
-und dergleichen
+Bootshütten, Bootsstege, Bojen und dergleichen
 
 bis
 
@@ -807,9 +810,8 @@ bis
 
 4.
 
-Nutzung der Wasserkraft eines
-öffentlichen Gewässers, je
-Bruttopferdekraft
+Nutzung der Wasserkraft eines öffentlichen
+Gewässers, je Bruttopferdekraft
 
 bis
 
@@ -817,26 +819,25 @@ bis
 
 5.
 
-Wasserbezug aus öffentlichen
-Gewässern zur Wärmenutzung
+Wasserbezug aus öffentlichen Gewässern zur
+Wärmenutzung
 –
 
 10.–
 
-Grundgebühr
-
 200.–
+2.–
+
+Grundgebühr
 
 – zuzüglich je kW installierte
 Verdampferleistung
 6.
 
-Verleihung zum Wasserbezug aus
-öffentlichen Gewässern zu anderen
-Zwecken,
+Verleihung zum Wasserbezug aus öffentlichen
+Gewässern zu anderen Zwecken,
 je Minutenliter
 
-2.–
 4.–
 
 bis
@@ -867,8 +868,8 @@ Fr. 150.– bis Fr. 20’000.– erhoben. 17
 § 57
 
 Bewilligungsgebühren und Nutzungsentschädigungen für geringfügige oder vorübergehende
-
 verleihungsbedürftige Nutzungen
+
 Bei verleihungsbedürftigen Nutzungen, für die in Anwendung von Art. 26 Abs. 2 des Wasserrechtsgesetzes 2 auf
 Zusehen hin eine Bewilligung erteilt wird, können die Bewilligungsgebühr und die Nutzungsentschädigung bis zur Höhe
 der für Verleihungen vorgesehenen Abgaben gemäss § 49 bis 54 angesetzt werden.
@@ -880,6 +881,7 @@ Für Entscheide über die Beseitigung widerrechtlicher Nutzungsanlagen, die Hers
 vorgeschriebenen Zustandes, den Widerruf von Verleihungen oder Bewilligungen sowie die Nachzahlung hinterzogener
 Wasserzinse, Wasserwerksteuern, Nutzungsentschädigungen oder Gebühren hat der Regierungsrat eine Gebühr von
 Fr. 30.– bis Fr. 500.– festzusetzen.
+
 § 59
 
 Ausnahmen
@@ -890,8 +892,8 @@ Bezug 13
 
 § 60
 
-Der Bezug der Abgaben gemäss den Paragraphen 48-59 obliegt der Finanzverwaltung.
-§ 61 - 63
+Der Bezug der Abgaben gemäss den Paragraphen 48–59 obliegt der Finanzverwaltung.
+§ 61 –63
 V.
 
 ... 8
@@ -926,12 +928,11 @@ Stichtag für Kantonsbeiträge im Jahre 1987 9
 
 Für die Beitragsfestsetzung im Jahre 1987, die auf vom Landrat bereits gutgeheissene Verbauungsetappen Bezug
 nehmen, gilt für die Berechnung der Pro-Kopf-Ausgaben der Stichtag 30. Juni 1987.
-§ 67
-
 Strafbestimmungen 7
 
-1 Unter Vorbehalt der Strafbestimmungen der Interkantonalen Verordnung betreffend die Schiffahrt auf dem
+§ 67
 
+1 Unter Vorbehalt der Strafbestimmungen der Interkantonalen Verordnung betreffend die Schiffahrt auf dem
 Vierwaldstättersee 5 sowie des Bundesrechts werden Widerhandlungen gegen Bestimmungen dieser Verordnung und
 der sich darauf stützenden Verfügungen und Entscheide mit Busse 16 bestraft.
 2 ... 8
@@ -1061,3 +1062,7 @@ Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5;
 17
 
 Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541, 1971; in Kraft seit 1. Januar 2008
+
+18
+
+Fassung gemäss Landratsbeschluss vom 1. April 2009, A 2009, 517, 1288; in Kraft seit 1. August 2009
