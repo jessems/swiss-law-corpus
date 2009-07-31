@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05.01"
 title: "Règlement d’exécution de la loi sur le notariat"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/170302/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/170303/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30929"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ Chapitre I(9) Dispositions générales
 Art. 1 (9) Délégation de compétences
 Conformément à l’article 2 de la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du 16 septembre 1993, et sur délégation du Conseil d’Etat, le
 département des institutions (ci-après : département) est compétent pour :
-a) nommer les notaires (art. 38, 39, 42 et 44 de la loi); toutefois, si le département entend refuser la nomination, il en avise le Conseil d'Etat qui statue;
+a) nommer les notaires ou refuser leur nomination (art. 38, 39, 42 et 44 de la loi); (10)
 b) désigner un notaire en tant que gardien des minutes (art. 4 et 29 de la loi).
 
 Chapitre IA(9) Actes notariés, minutes et répertoires
@@ -204,6 +204,10 @@ Entrée en vigueur
 
 01.01.2009
 
+18.08.2009
+
+01.08.2009
+
 Modifications :
 1. n.t. : dénomination du département (5)
 2. n. : 7/3, ( d. : 15/6 >> 15/7) 15/6,
@@ -221,3 +225,4 @@ a. :12/3, 13/4 (d. : 13/5-8 >> 13/4-7)
 9. n. : (d. : chap. I >> chap. IA) chap. I,
 (d. : 1 >> 1A) 1;
 n.t. : 14
+10. n.t. : 1/a
