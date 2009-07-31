@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/124607/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/124621/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -241,27 +241,32 @@ wenn das Fehlen von Revisionsgründen festgestellt wird.
 2 Das Verfahren auf Erläuterung oder Berichtigung ist gebührenfrei.
 
 4. Sonstige Gebühren
-Art. 23
+Art. 23 [Fassung vom 27. 5. 2009]
 Kanzleigebühren
 Für die Kanzleigebühren gelten folgende Ansätze:
 a
 b
 c
+d
 
-für Fotokopien pro Seite
+für Schwarz-Weiss-Fotokopien pro Seite
+für Farbfotokopien pro Seite
 für Beglaubigungen von Unterschriften
 für Bestätigungen von Sachverhalten und
 Rechtskraftbescheinigungen
 
 Art. 24
-Allgemeine Drucksachen
 
-0,2 bis 2 Taxpunkte;
-15 Taxpunkte;
+0.4 bis 2 Taxpunkte;
+0.8 bis 3 Taxpunkte;
+20 Taxpunkte;
 30 Taxpunkte.
 
+Allgemeine Drucksachen
 1. Erlasse
-1 Sonderdrucke von Erlassen werden zu folgenden Ansätzen abgegeben:
+1 Sonderdrucke von Erlassen werden zu folgenden Ansätzen abgegeben: [Absatz 1 Fassung vom 27. 5.
+
+2009]
 
 Seitenzahl
 1 bis 4
@@ -280,20 +285,20 @@ Seitenzahl
 über 308
 
 Taxpunkte
-0.50
-1
-2
+0.75
+1.5
 3
-4
-5
-7
-9
-11
-13
-15
-17
-19
-20
+4.5
+6
+7.5
+10.5
+13.5
+16.5
+19.5
+22.5
+25.5
+28.5
+30
 
 2 Für Porto und Versand werden die effektiven Kosten zusätzlich in Rechnung gestellt.
 3 Für Sonderdrucke von Erlassen mit einem festen Umschlag wird ein Zuschlag von zwei Taxpunkten
@@ -309,9 +314,9 @@ erhoben.
 wenn dies im Interesse der wahrzunehmenden öffentlichen Aufgaben liegt.
 Art. 25
 2. Berichte, Informationsschriften, Verzeichnisse
-1 Berichte, Informationsschriften, Verzeichnisse, Vernehmlassungsunterlagen [Fassung vom 17. 5. 2006] ,
+1 Berichte, Informationsschriften, Verzeichnisse, Vernehmlassungsunterlagen, Grossratsunterlagen und
 
-Grossratsunterlagen und dergleichen (Ausgaben) werden zu folgenden Ansätzen abgegeben:
+dergleichen werden zu folgenden Ansätzen abgegeben: [Absatz 1 Fassung vom 27. 5. 2009]
 Seitenzahl
 1 bis 4
 5 bis 8
@@ -329,27 +334,26 @@ Seitenzahl
 über 308
 
 Taxpunkte
-1
-2
+1.5
 3
-5
-6
-8
-11
-14
-17
-20
-23
-26
-28
+4.5
+7.5
+9
+12
+16.5
+21
+25.5
 30
+34.5
+39
+42
+45
 
 2 Für Porto und Versand werden die effektiven Kosten zusätzlich in Rechnung gestellt.
 3 Für Ausgaben mit einem festen Umschlag wird ein Zuschlag von drei Taxpunkten erhoben.
 4 Für besondere Ausrüstung (Griffregister oder ähnliches) wird ein Zuschlag von zwei bis fünf Taxpunkten
 
 erhoben.
-
 5 Für Ausgaben mit farbigen Illustrationen im Text wird ein Zuschlag von zwei bis fünf Taxpunkten
 
 erhoben.
@@ -413,8 +417,8 @@ Datenschutz
 Die Einsichtnahme in das Register der Datensammlungen ist gebührenfrei.
 Art. 32
 2. gemäss Art. 21 Datenschutzgesetz
-Auskünfte und Dateneinsicht gemäss Artikel 21 des Datenschutzgesetzes vom 19. Februar 1986 (KDSG)
 
+Auskünfte und Dateneinsicht gemäss Artikel 21 des Datenschutzgesetzes vom 19. Februar 1986 (KDSG)
 [BSG 152.04] sind gebührenfrei. [Fassung vom 22. 10 .2008]
 
 Art. 33
@@ -520,7 +524,6 @@ LMG) (BSG 817.0):
 30. Verordnung vom 19. Mai 1993 über den Betrieb von Waren- und Dienstleistungsautomaten
 (Automatenverordnung) [Aufgehoben durch V vom 24. 1. 2007 über Handel und Gewerbe, BSG
 930.11]:
-
 31. Verordnung vom 10. März 1993 über Getränkeverpackungen (KVGV) [Aufgehoben durch
 Änderung vom 23. 10. 2002 der Organisationsverordnung GEF, BSG 152.221.121, BAG 02–75]:
 
@@ -571,10 +574,9 @@ Ausstellungen (BSG 935.993.5):
 57. Vollziehungsverordnung vom 28. Februar 1961 zum Konkordat über den Handel mit Waffen und
 Munition vom 20. Juli 1944 [Aufgehoben, jetzt V vom 15. 12. 2004 über den Vollzug des eidg.
 Waffenrechts; BSG 943.511.1]:
-
 Art. 38
-
 Aufhebung von Erlassen
+
 Folgende Erlasse werden aufgehoben:
 1. Verordnung vom 9. September 1992 über die Gebühren der Staatskanzlei (BSG 154.210)
 2. Verordnung vom 17. 6. 92 über die Gebühren der Volkswirtschaftsdirektion (BSG 154.211)
@@ -618,219 +620,229 @@ Taxpunkte
 1.
 
 Politische Rechte und Grosser
-Rat
+Rat ... [Aufgehoben am 27. 5.
+2009]
 
 1.1
 
-Verrichtungen im Zusammenhang gebührenfrei
-mit Wahlen und Abstimmungen,
-sofern die Gesetzgebung über die
-politischen Rechte nicht
-ausdrücklich eine Kostenpflicht
-vorsieht
+... [Aufgehoben am 27. 5. 2009]
 
 1.2
 
-Verrichtungen zugunsten von
-gebührenfrei
-Mitgliedern des Grossen Rates im
-Rahmen ihrer parlamentarischen
-Tätigkeit und soweit dieser
-Anhang nichts Abweichendes
-bestimmt
+... [Aufgehoben am 27. 5. 2009]
 
 2.
 
-Drucksachen
+Drucksachen [Fassung vom 27.
+5. 2009]
 
 2.1
 
-Register und Formulare
+Bernische Amtliche
+Gesetzessammlung (BAG)
 
 2.1.1
 
-Register pro Stück
+Jährliche Abonnementsgebühren:
+a für die Gemeinden
 
-5 bis 800
+80
 
-2.1.2
+b für die übrigen Abonnentinnen
+und Abonnenten
 
-Einzelformulare und Bogen pro
-100 Stück
-
-5 bis 200
-
-2.1.3
-
-Die Staatskanzlei führt ein
-Verzeichnis der Register und
-Formulare mit detaillierten
-Preisangaben.
+120
 
 2.2
-
-Abonnemente
-
-2.2.1
-
-Es gelten folgende jährliche
-Abonnementsgebühren:
-
-2.2.2
-
-a Grossratsunterlagen
-
-250
-
-b Tagblatt des Grossen Rates
-(inkl. Budget, Finanzplan und
-Staatsrechnung)
-
-150
-
-Folgende Personen und
-Organisationen erhalten auf
-Anfrage je ein oder mehrere
-Gratisabonnemente:
-a Schweizerische
-Eidgenossenschaft,
-b bernische Mitglieder der
-eidgenössischen Räte,
-c die im Grossen Rat vertretenen
-politischen Parteien,
-d Universitäten, sofern die
-Kantone Gegenrecht halten,
-e die akkreditierten
-Medienschaffenden.
-
-2.3
 
 Bernische Systematische
 Gesetzessammlung (BSG)
 
-2.3.1
+2.2.1
 
-Für den Bezug der Bernischen
-Systematischen
-Gesetzessammlung gelten
+Für den Bezug der BSG gelten
 folgende Ansätze:
-a Gesamtausgabe
+aGesamtausgabe
 
-1000
+1200
 
 b jährlicher Nachtrag pro Blatt
 
-0.20
+0.25
 
-höchstens aber
-
-250
-
-2.3.2
+2.2.2
 
 Für den Bezug einzelner Teile
 werden die Gebühren
 anteilmässig nach Seiten
 erhoben.
 
-2.3.3
+2.2.3
 
-Mitglieder des Grossen Rates
+Die Mitglieder des Grossen Rates
+sowie die bernischen Mitglieder
+der eidgenössischen Räte
 bezahlen 20 Prozent der Ansätze.
 
+2.3
+
+Grossratsunterlagen
+
+2.3.1
+
+Die Grossratsunterlagen (Erlasse, 300 pro Jahr
+Berichte, Antworten auf
+parlamentarische Vorstösse;
+ohne Tagblatt, Voranschlag,
+Aufgaben- und Finanzplan,
+Geschäftsbericht) können
+abonniert werden
+
+2.3.2
+
+Die folgenden
+Grossratsunterlagen können
+separat bezogen werden:
+
+2.3.3
+
+a Voranschlag/Aufgaben- und
+Finanzplan
+
+50
+
+b Geschäftsbericht (alle Bände
+und CD)
+
+50
+
+c Geschäftsbericht (Band 1 und
+CD)
+
+30
+
+d Geschäftsbericht (Einzelband)
+
+20
+
+Folgende Personen,
+Organisationen und Behörden
+erhalten auf Anfrage ein oder bei
+nachgewiesenem Bedarf mehrere
+Gratisabonnemente:
+a Schweizerische
+Eidgenossenschaft,
+b die bernischen Mitglieder der
+eidgenössischen Räte,
+c die im Grossen Rat vertretenen
+politischen Parteien,
+d Universitäten, sofern die
+Kantone Gegenrecht gewähren,
+
+e die akkreditierten
+Medienschaffenden.
 2.4
 
-Bernische Amtliche
-Gesetzessammlung (BAG)
-jährliche Abonnementsgebühren:
-a für die Gemeinden
+Staatskalender
 
-65
+2.4.1
 
-b für die Mitglieder des Grossen
-Rates
+Der Staatskalender kann bei der
+Staatskanzlei abonniert oder
+einzeln bezogen werden
 
-80
+2.5
 
-c für die übrigen Abonnentinnen
-und Abonnenten
+Register und Formulare
 
-100
+2.5.1
+
+Register pro Stück
+
+5 bis 800
+
+2.5.2
+
+Einzelformulare und Bogen pro
+100 Stück
+
+5 bis 200
+
+2.5.3
+
+Die Staatskanzlei führt ein
+Verzeichnis der Register und
+Formulare mit detaillierten
+Preisangaben.
 
 3.
 
-Rathaus
+Rathaus [Fassung vom 27. 5.
+
+40
+
+2009]
 
 3.1
 
-Grossratssaal
+Grossratssaal (inkl. technische
+Geräte)
 
 3.1.1
 
-Grundgebühr (Raumbenützung,
-Verstärkeranlage, Licht und
-Reinigung) pro Anlass und Tag
+Grundgebühr ganzer Tag (bis 8
+Std.)
 
-1000
+1700
 
 3.1.2
 
-Winterzuschlag (vom 1. Oktober
-bis 31. Mai)
+Grundgebühr halber Tag (bis 4
+Std.)
 
-200
-
-3.1.3
-
-Simultanübersetzungsanlage pro 300
-Kanal
-
-3.1.4
-
-Mikroportanlage
+1200
 
 3.2
 
-Schreibzimmer
+Arbeitszimmer
 
 3.2.1
 
-Grundgebühr pro Anlass und Tag 80
-
-3.2.2
-
-Schreibmaschine
+Grundgebühr inkl. PC mit
+Internetanschluss und Drucker
 
 3.3
 
-Rathaushalle
+Rathaushalle (inkl. technische
+Geräte)
 
 3.3.1
 
-Grundgebühr (Raumbenützung,
-Licht und Reinigung) pro Anlass
-und Tag
+Grundgebühr ganzer Tag (bis 8
+Std.)
 
-500
+800
 
 3.3.2
 
-Winterzuschlag (1. Oktober bis
-31. Mai)
+Grundgebühr halber Tag (bis 4
+Std.)
 
-120
+600
 
 3.3.3
 
-Bestuhlung
+Kombination Grossratssaal und
+Rathaushalle ganzer Tag
 
-100 bis 500
+2300
 
 3.3.4
 
-Konzertpodium
+Kombination Grossratssaal und
+Rathaushalle halber Tag
 
-100
+1600
 
 3.4
 
@@ -838,45 +850,133 @@ Sitzungszimmer
 
 3.4.1
 
-Grundgebühr (Raumbenützung,
-Licht und Reinigung) pro Anlass
-und Tag
+Sitzungszimmer 1 halber/ganzer
+Tag
 
-40 bis 100
+80/120
 
 3.4.2
 
-Winterzuschlag (1. Oktober bis
-31. Mai)
+Sitzungszimmer 2 halber/ganzer
+Tag
 
-10
+80/120
+
+3.4.3
+
+Sitzungszimmer 3 halber/ganzer
+Tag
+
+80/120
+
+3.4.4
+
+Sitzungszimmer 4 halber/ganzer
+Tag
+
+80/120
+
+3.4.5
+
+Sitzungszimmer 5 halber/ganzer
+Tag
+
+120/180
+
+3.4.6
+
+Sitzungszimmer 7 halber/ganzer
+Tag
+
+200/290
+
+250
+
+3.4.7
+
+Sitzungszimmer C301
+halber/ganzer Tag
+
+120/180
+
+3.4.8
+
+Sitzungszimmer C302
+halber/ganzer Tag
+
+120/180
+
+3.4.9
+
+Sitzungszimmer C401
+halber/ganzer Tag
+
+200/290
 
 3.5
 
-Technische Geräte
-Für die Benützung von
-technischen Geräten
-(Hellraumprojektor, transportable
-Simultanübersetzungsanlage
-usw.) beträgt die Gebühr 50 bis
-300 Taxpunkte.
+Technische Geräte (nur für
+Sitzungszimmer)
+
+3.5.1
+
+Konferenzsystem (inkl.
+Dolmetscherkabine)
+
+300
+
+3.5.2
+
+Beamer halber Tag
+
+50
+
+3.5.3
+
+Beamer ganzer Tag
+
+100
 
 3.6
 
 Hauspersonal
+Die Arbeit des Hauspersonals
+wird nach Zeitaufwand in
+Rechnung gestellt.
 
-200
-
-15
-
-Das Zurverfügungstellen von
-Hauspersonal wird nach
-Zeitaufwand in Rechnung gestellt.
 3.7
+
+Führung mit anschliessendem
+Aperitif
+
+3.7.1
+
+Rathausführung pro Gruppe
+(max. 30 Personen)
+
+3.7.2
+
+Miete Rathauskeller für Aperitif
+100
+(bis max. 50 Personen und nur in
+Verbindung mit Rathausführung
+oder Miete Sitzungszimmer im
+Rathaus/STA)
+
+3.7.3
+
+Miete Rathaushalle für Aperitif
+250
+(bis max. 100 Personen und nur
+in Verbindung mit
+Rathausführung oder Miete
+Sitzungszimmer im Rathaus/STA)
+
+3.8
 
 Besondere Tarife
 
-3.7.1
+3.8.1
 
 Die Benützung des Rathauses ist
 für folgende Organisationen
@@ -884,27 +984,31 @@ gebührenfrei:
 a Kirchensynode,
 b Staatspersonalverband,
 c militärische Schulen im Kanton
-Bern.
+Bern,
+d eidgenössische
+Parlamentariervereinigungen,
+Parlamente und
+Parlamentsgruppierungen.
 
-3.7.2
+3.8.2
 
 Auf Gesuch hin kann von der
 Gebührenerhebung ganz oder
-teilweise abgesehen werden für
+teilweise abgesehen werden für:
 a Anlässe mit gemeinnützigem
 Charakter,
 b Veranstaltungen von
 Organisationen, die vom Kanton
 erheblich subventioniert werden.
 
-3.7.3
+100
+
+3.8.3
 
 Die Gebühren für die Benützung
 des Rathauses durch die Stadt
-Bern werden in einem
-öffentlichrechtlichen Vertrag
-zwischen der Staatskanzlei und
-der Einwohnergemeinde Bern
+Bern werden in einem öffentlichrechtlichen Vertrag zwischen der
+Staatskanzlei und der Stadt Bern
 geregelt.
 
 4.
@@ -945,35 +1049,7 @@ In- und Ausland
 
 4.3
 
-Fahnen (Ausleihe)
-Anzahl Fahnen
-1 bis 5
-
-50
-
-6 bis 10
-
-100
-
-11 bis 20
-
-150
-
-21 bis 40
-
-200
-
-41 bis 80
-
-300
-
-81 bis 200
-
-500
-
-über 200
-
-1000
+... [Aufgehoben am 27. 5. 2009]
 
 4.4 [Eingefügt am 7. 5. 2003]
 
@@ -1009,17 +1085,8 @@ Daten bei externen Unternehmen
 
 5.
 
-Kommunikation [Fassung vom 2.
-7. 2008]
-
-Verrichtungen des Amts für
-Kommunikation [Fassung vom 2.
-7. 2008] im Rahmen des
-Informationsauftrages und des
-Dienstleistungsauftrages im
-Bereich Öffentlichkeitsarbeit
-
-gebührenfrei
+Kommunikation... [Aufgehoben
+am 27. 5. 2009]
 
 Anhang II A
 Gebührentarif des Direktionssekretariates der Volkswirtschaftsdirektion und ihrer angegliederten
@@ -1045,6 +1112,7 @@ Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag bere
 Multiplikation des in Artikel 4 vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach Zeitaufwand
 ist Artikel 8 des allgemeinen Teils anzuwenden
 Taxpunkte
+
 1.
 
 Bildungswesen
@@ -1080,8 +1148,6 @@ Prüfungsmaterial
 
 effektive Kosten
 
-50
-
 1.1.5
 
 Naturwissenschaftliche
@@ -1109,6 +1175,8 @@ Grundausbildung,
 pro Lektion/Stunde
 
 4,5
+
+50
 
 Unter den Voraussetzungen von 10
 Ziff. 1.2.1 Bst. b und c kann der
@@ -1155,11 +1223,12 @@ anfallen.
 1.2.2 [Eingefügt am 20. 10. 2004] Modulare Weiterbildung im
 Gemüsebau: Studiengebühr pro
 Modultag
+
+100
+
 1.3
 
 ... [Aufgehoben am 9. 11. 2005]
-
-100
 
 1.4
 
@@ -2113,6 +2182,7 @@ Flachmooren usw.)
 
 Artenschutz (Bewilligungen für
 Erwerbszwecke)
+
 a Pilze
 
 100
@@ -2257,11 +2327,11 @@ Bewilligung von Niederhaltezonen
 
 ... [Aufgehoben am 20. 10. 2000]
 
-20 bis 1000
-
 1.10
 
 Bewilligung von nachteiligen Nutzungen
+
+20 bis 1000
 
 20 bis 1000
 
@@ -10140,8 +10210,10 @@ Strassenverordnung, BAG 08–124 (Art. 62), in Kraft am 1. 1. 2009
 Kraft am 1. 1. 2009
 26.11.2008 V
 BAG 09–2, in Kraft am 1. 2. 2009
-29.1.2009 V
+21.1.2009 V
 Kantonale Tierschutzverordnung, BAG 09–19 (Art. 41), in Kraft am 1. 4. 2009
 29.4.2009 V
 über den Einsatz von Videoüberwachungsgeräten bei Massenveranstaltungen und an öffentlichen Orten,
 BAG 09–49 (Art. 16), in Kraft am 1. 7. 2009
+27.5.2009 V
+BAG 09–57, in Kraft am 1. 8. 2009
