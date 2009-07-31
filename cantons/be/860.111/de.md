@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/102020/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/102034/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -121,13 +121,12 @@ Art. 7
 Organisations- und Geschäftsreglement geregelt.
 2. Leistungsangebote der individuellen Sozialhilfe (Art. 22 bis 57 SHG)
 2.1 Wirtschaftliche Hilfe
-Art. 8 [Fassung vom 21. 9. 2005]
+Art. 8 [Fassung vom 1. 7. 2009]
 Ausrichtung und Bemessung der wirtschaftlichen Hilfe
-Die von der Schweizerischen Konferenz für Sozialhilfe erlassenen Richtlinien für die Ausgestaltung und
-Bemessung der Sozialhilfe (SKOS-Richtlinien [Die SKOS-Richtlinien können bei der Schweizerischen
-Konferenz für Sozialhilfe, Mühleplatz 3, Postfach, 3000 Bern 13, bezogen werden.]) in der Fassung der vierten
-überarbeiteten Ausgabe vom April 2005 sind verbindlich, soweit das Sozialhilfegesetz und diese
-Verordnung keine andere Regelung vorsehen.
+Die Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe (SKOS-Richtlinien [Die SKOSRichtlinien können bei der Schweizerischen Konferenz für Sozialhilfe, Mühleplatz 3, Postfach, 3000 Bern 13,
+bezogen werden.]) der Schweizerischen Konferenz für Sozialhilfe in der Fassung der vierten überarbeiteten
+Ausgabe vom April 2005 mit den Ergänzungen 12/05, 12/07 und 12/08 sind verbindlich, soweit das
+Sozialhilfegesetz und diese Verordnung keine andere Regelung vorsehen.
 Art. 8a [Fassung vom 17. 1. 2007]
 Integrationszulagen
 1 Jede bedürftige Person, welche die obligatorische Schulzeit oder das 16. Lebensjahr vollendet hat und
@@ -837,3 +836,5 @@ eingereist sind.
 
 4.3.2009 V
 BAG 09–31, in Kraft am 1. 1. 2009
+1.7.2009 V
+BAG 09–73, in Kraft am 1. 8. 2009
