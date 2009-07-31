@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20090701-fr-pdf-a.pdf"
+version: "2009-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20090801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20090801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er juillet 2009)
+du 4 avril 2007 (Etat le 1er août 2009)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -791,8 +791,9 @@ du 30 sept. 2008 (RO 2008 4693), du 29 oct. 2008 (RO 2008 5161), du 26 nov. 2008
 (RO 2008 5991), du DFF du 19 déc. 2008 (RO 2009 87), de la DGD du 23 déc. 2008
 (RO 2009 89), du 30 janv. 2009 (RO 2009 579), du 27 fév. 2009 (RO 2009 1021),
 du 25 mars 2009 (RO 2009 1507), du 29 avril 2009 (RO 2009 1837), du 27 mai 2009
-(RO 2009 2619), du 28 juin 2009 (RO 2009 3549) et le ch. II de l'O du DFF du 17 juillet
-2009, en vigueur depuis le 1er juillet 2009 (RO 2009 3731).
+(RO 2009 2619), du 28 juin 2009 (RO 2009 3549), le ch. II de l'O du DFF du 17 juillet
+2009 (RO 2009 3731) et le ch. I de l'O de la DGD du 29 juillet 2009, en vigueur depuis le
+1er août 2009 (RO 2009 3945).
 RS 632.10 annexe
 
 11
@@ -1289,7 +1290,7 @@ exempt
 
 8.50
 
-5.50
+7.—
 
 20.—
 20.—
@@ -1430,7 +1431,7 @@ humaine
 10.—
 
 10.—
-13.20
+12.—
 
 —.60
 
@@ -1533,7 +1534,7 @@ pour l’affouragement
 4.50
 
 10.—
-13.20
+14.40
 
 10.—
 10.—

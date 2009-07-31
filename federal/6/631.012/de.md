@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20090701-de-pdf-a.pdf"
+version: "2009-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20090801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20090801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Juli 2009)
+vom 4. April 2007 (Stand am 1. August 2009)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -731,7 +731,8 @@ EFD vom 30. Juni 2008 (AS 2008 3157), der V der OZD vom 30. Juni 2008
 der OZD vom 23. Dez. 2008 (AS 2009 89), vom 30. Jan. 2009 (AS 2009 579), vom
 27. Febr. 2009 (AS 2009 1021), vom 25. März 2009 (AS 2009 1507), vom 29. April 2009
 (AS 2009 1837), vom 27. Mai 2009 (AS 2009 2619), vom 28. Juni 2009 (AS 2009 3549)
-und Ziff. II der V des EFD vom 17. Juli 2009, in Kraft seit 1. Juli 2009 (AS 2009 3731).
+und Ziff. II der V des EFD vom 17. Juli 2009 (AS 2009 3731) und Ziff. I der V der OZD
+vom 29. Juli, in Kraft seit 1. Aug. 2009 (AS 2009 3945).
 SR 632.10 Anhang
 
 631.012
@@ -1263,7 +1264,7 @@ brutto
 frei
 4.––
 8.50
-5.50
+7.––
 20.—
 20.—
 20.—
@@ -1518,7 +1519,7 @@ Fr. je 100 kg
 brutto
 
 10.—
-13.20
+12.––
 —.60
 
 10.—
@@ -1560,7 +1561,7 @@ zur Teilentfettung
 40.—
 1.—
 10.—
-13.20
+14.40
 10.—
 10.—
 10.—
