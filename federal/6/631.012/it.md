@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20090701-it-pdf-a.pdf"
+version: "2009-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20090801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20090801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° luglio 2009)
+del 4 aprile 2007 (Stato 1° agosto 2009)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -764,9 +764,10 @@ dei 27 feb. 2008 (RU 2008 687), 29 mag. 2008 (RU 2008 2625), del DFF dei 30 giu.
 3677), 29 ago. 2008 (RU 2008 4147), 30 set. 2008 (RU 2008 4693), 29 ott. 2008 (RU
 2008 5161), 26 nov. 2008 (RU 2008 5991), del DFF del 19 dic. 2008 (RU 2009 87),
 della DGD dei 23 dic. 2008 (RU 2009 89), 30 gen. 2009 (RU 2009 579), 27 feb. 2009
-(RU 2009 1021), 25 mar. 2009 (RU 2009 1507), 29 apr. 2009 (RU 2009 1837), 27 mag.
-2009 (RU 2009 2619), 28 giu. 2009 (RU 2009 3549) e dal n. II dell'O del DFF del 17
-lug. 2009, in vigore dal 1° lug. 2009 (RU 2009 3731).
+(RU 2009 1021), 25 mar. 2009 (RU 2009 1507), 29 apr. 2009 (RU 2009 1837),
+27 mag. 2009 (RU 2009 2619), 28 giu. 2009 (RU 2009 3549), dal n. II dell'O del DFF del
+17 lug. 2009 (RU 2009 3731) e dal n. I dell'O della DGD del 29 lug. 2009, in vigore dal
+1° ago. 2009 (RU 2009 3945).
 RS 632.10 all.
 
 631.012
@@ -1266,7 +1267,7 @@ peso lordo
 
 8.50
 
-5.50
+7.––
 
 20.—
 20.—
@@ -1393,7 +1394,7 @@ umana
 10.—
 
 10.—
-13.20
+12.––
 
 —.60
 
@@ -1501,7 +1502,7 @@ per il foraggiamento
 4.50
 
 10.—
-13.20
+14.40
 
 10.—
 10.—
