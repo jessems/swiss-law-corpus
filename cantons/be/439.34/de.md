@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.34"
 title: "Grossratsbeschluss betreffend den Abschluss der Vereinbarung zwischen dem Kanton Bern und der Interkantonalen Hochschule für Heilpädagogik Zürich (HfH)"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/112202/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/112210/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20814"
 format: "pdf"
 ---
@@ -39,10 +39,11 @@ Der Vizestaatsschreiber:Krähenbühl
 Vereinbarung
 zwischen dem Kanton Bern und der Interkantonalen Hochschule für Heilpädagogik Zürich (HfH)
 1. Gegenstand
-Die Hochschule für Heilpädagogik Zürich stellt dem Kanton Bern ab Studienjahr 2004/05 jährlich maximal
-20 Studienplätze und ab Studienjahr 2007/08 jährlich maximal 18 Studienplätze für Studierende mit
-stipendienrechtlichem Wohnsitz im Kanton Bern in den folgenden Studiengängen zur Verfügung:
-[Einleitungssatz Fassung vom 12. 6. 2007]
+Die Hochschule für Heilpädagogik Zürich stellt dem Kanton Bern ab Studienjahr 2004/2005 jährlich
+maximal 20 Studienplätze, ab Studienjahr 2007/2008 jährlich maximal 18 Studienplätze und ab
+Studienjahr 2009/2010 jährlich maximal 22 Studienplätze für Studierende mit stipendienrechtlichem
+Wohnsitz im Kanton Bern in den folgenden Studiengängen zur Verfügung: [Einleitungssatz Fassung vom 2.
+9.2009]
 
 –
 •
@@ -74,8 +75,6 @@ Logopädie
 
 Psychomotorik-Therapie
 
-2. Aufnahme der Studierenden
-
 (Dauer drei Jahre, berufsbegleitend,
 Beginn jährlich mit Unterbruch alle zwei
 Jahre)
@@ -92,6 +91,7 @@ jährlich)
 (Dauer drei Jahre, Vollzeit, Beginn
 jährlich)
 
+2. Aufnahme der Studierenden
 Die Aufnahme der Studierenden erfolgt durch die Hochschule für Heilpädagogik nach den für den
 jeweiligen Studiengang zu bestehenden Aufnahmeverfahren oder den geltenden Aufnahmekriterien. Die
 Interessentinnen mit stipendienrechtlichem Wohnsitz (Vollzeitausbildung) oder Arbeitsort
@@ -101,7 +101,7 @@ definieren.
 3. Zuteilung zu den einzelnen Studiengängen
 Im Regelfall gilt die folgende jährliche Verteilung: [Abschnitt 1 Fassung vom 12. 6. 2007]
 –
-Schulische Heilpädagogik
+Schulische Heilpädagogik:
 •
 Schwerpunkt Pädagogik für Schwerhörige und
 2 Plätze
@@ -124,7 +124,7 @@ Logopädie (nur für Kindergärtnerinnen):
 3 Plätze
 –
 Psychomotorische Therapie:
-3 Plätze
+7 PlätzeFassung vom 2. 9. 2009
 Die HfH kann die im einen Studiengang infolge von fehlenden Anmeldungen nicht benötigten
 Studienplätze einem anderen Studiengang zuordnen, falls es die Anmeldungen aus den Trägerkantonen
 der HfH zulassen.
@@ -169,8 +169,8 @@ der HfH jährlich der Teuerung angepasst und alle drei Jahre neu verhandelt.
 Die Kosten werden dem Kanton Bern jeweils in zwei Raten am 15. Oktober und am 15. April gemäss den
 FHV-Stichdaten in Rechnung gestellt. [Fassung vom 12. 6. 2007]
 Die Abrechnung mit der IV ist Sache der Hochschule für Heilpädagogik.
-8. Zeitliche Geltung [Fassung vom 12. 6. 2007]
 
+8. Zeitliche Geltung [Fassung vom 12. 6. 2007]
 Diese Vereinbarung wird für eine unbefristete Dauer abgeschlossen. Sie kann von jeder Partei jederzeit
 unter Einhaltung einer Kündigungsfrist von zwölf Monaten auf das Ende eines Studienjahres (31. Juli)
 gekündigt werden.
@@ -197,12 +197,5 @@ BAG 04–47, in Kraft am 1. 9. 2004
 Änderungen
 12.6.2007 GRB
 BAG 07–72, in Kraft am 1. 8. 2007
-III.
-Diese Änderung unterliegt der Genehmigung des Grossen Rates des Kantons Bern.
-Zürich,24.Januar2007
-Im Namen des Hochschulrates
-Der Präsident:Dr. S. Brändli
-Der Rektor der HfH: Dr. phil. U. Strasser
-Bern,15.Februar2007
-Der Erziehungsdirektor des Kantons Bern:
-Dr. Bernhard Pulver,Regierungsrat
+2.9.2009 GRB
+BAG 09–97, in Kraft am 1. 8. 2009
