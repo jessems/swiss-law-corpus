@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "414.62"
 title: "Vereinbarung über die Aufnahme von Schülern aus dem Kanton Obwalden in die Stiftsschule Engelberg"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/65547/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/65549/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12695"
 format: "pdf"
 ---
@@ -31,11 +31,13 @@ Verpflichtungen gegenüber der Gemeinschaft bieten.
 2
 
 Die Stiftsschule Engelberg nimmt im Rahmen dieser Zielsetzung
-Schülerinnen und Schüler, deren Eltern im Kanton Obwalden steuerrechtlichen Wohnsitz haben, in das Gymnasium auf, sofern sie die
+Schülerinnen und Schüler, deren Eltern im Kanton Obwalden
+steuerrechtlichen Wohnsitz haben, in das Gymnasium auf, sofern sie die
 kantonalen Aufnahmebedingungen erfüllen. Sie nimmt zudem Schülerinnen
 und Schüler, deren Eltern im Kanton Obwalden steuerrechtlichen Wohnsitz
 haben, in die Handelsmittelschule (mit Berufsmaturität) auf, sofern sie die
 Aufnahmebedingungen der Schule erfüllen.3
+
 3
 
 Die Anmeldung hat über das Rektorat der Stiftsschule zu erfolgen, das
@@ -71,14 +73,14 @@ Kanton Obwalden in die Stiftsschule Engelberg
 a. für die Abteilung Gymnasium:
 pro Schüler/Schülerin
 im Untergymnasium
-ab Schuljahr 2003/04
-Fr. 1 200.–
+ab Schuljahr 2009/10
+Fr. 4 500.–
 
 414.62
 
 pro Schüler/Schülerin
 im Obergymnasium
-Fr. 2 800.– 8
+Fr. 4 500.– 8
 
 b. für die Handelsmittelschule gilt für die Schuljahre 2004/05, 2005/06 und
 2006/07 vorübergehend der entsprechende Ansatz für Fachmittelschulen/Diplommittelschulen des Regionalen Schulabkommens.9
@@ -118,15 +120,16 @@ Die Vereinbarung kann unter Beachtung einer sechsmonatigen Kündigungsfrist je a
 9
 
 LB XVII, 59; geändert durch Nachtrag vom 9. August 1993, in Kraft ab Schuljahr
-1993/94 (LB XXII, 293), Nachtrag vom 8. Januar 2001, in Kraft ab Schuljahr 2000/2001
-(ABl 2001, 51), Nachtrag vom 12. August 2003, in Kraft ab Schuljahr 2003/2004
-(ABl 2003, 1134), und Nachtrag vom 19. Juni 2007, in Kraft rückwirkend ab Schuljahr
-2004/2005 (ABl 2007, 1333)
+1993/94 (LB XXII, 293), Nachtrag vom 8. Januar 2001, in Kraft ab Schuljahr 2000/01
+(ABl 2001, 51), Nachtrag vom 12. August 2003, in Kraft ab Schuljahr 2003/04
+(ABl 2003, 1134), Nachtrag vom 19. Juni 2007, in Kraft rückwirkend ab Schuljahr
+2004/05 (ABl 2007, 1333), und Nachtrag vom 2. Februar 2010, in Kraft rückwirkend ab
+Schuljahr 2009/10 (ABl 2010, 351)
 LB XVI, 121
 Geändert durch Nachtrag vom 8. Januar 2001
 Ausführungsbestimmungen des Regierungsrates über die Aufnahme in die Kantonsschule vom 20. Mai 1997 (LB XXIV, 309)
 Geändert durch Nachtrag vom 8. Januar 2001
 Geändert durch Nachtrag vom 9. August 1993
 GDB 410.3
-Fassung von Abs. 1 und Bst. a gemäss Nachtrag vom 12. August 2003
+Fassung von Abs. 1 und Bst. a gemäss Nachtrag vom 2. Februar 2010
 Fassung von Bst. b gemäss Nachtrag vom 19. Juni 2007
