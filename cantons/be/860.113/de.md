@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/102524/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/102530/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -499,10 +499,10 @@ Tagespflege der Anzahl effektiv erbrachter Betreuungsstunden.
 
 Art. 40
 4. Familienrabatt
-1 Übersteigt die Anzahl der Familienmitglieder zwei Personen, reduziert sich der Stundentarif um 1.04
+1 Übersteigt die Anzahl der Familienmitglieder zwei Personen, reduziert sich der Stundentarif um 1.07
 
-Franken für jedes weitere Familienmitglied, wobei der Minimaltarif von 0.65 Franken pro Betreuungsstunde
-nicht unterschritten werden darf. [Fassung vom 19. 6. 2008]
+Franken [Fassung vom 6. 4. 2009] für jedes weitere Familienmitglied, wobei der Minimaltarif von 0.65
+Franken pro Betreuungsstunde nicht unterschritten werden darf. [Fassung vom 19. 6. 2008]
 2 Massgebend ist die Anzahl der im gleichen Haushalt lebenden Familienmitglieder (Eltern oder
 
 Erziehungsberechtigte und Kinder, denen gegenüber sie unterstützungspflichtig sind).
@@ -516,7 +516,7 @@ Art. 41
 1 Der Minimaltarif beträgt bis zu einem massgebenden Monatseinkommen von 3500 Franken 0.65
 
 Franken je Betreuungsstunde.
-2 Der Maximaltarif beträgt je verrechenbare Betreuungsstunde für [Absatz 2 Fassung vom 23. 4. 2008]
+2 Der Maximaltarif beträgt je verrechenbare Betreuungsstunde für [Absatz 2 Fassung vom 6. 4. 2009]
 
 CHF
 a
@@ -529,11 +529,11 @@ b-d
 
 e
 
-Betreuung bei Tageseltern
+die Betreuung bei Tageseltern
 
-10.75
+11.10
 
-8.30
+8.55
 
 3 Der Maximaltarif wird ab einem massgebenden Monatseinkommen von 13 000 Franken erhoben.
 
@@ -846,8 +846,25 @@ BAG 08–70, in Kraft am 1. 8. 2008
 17.9.2008 V
 über die Familienzulagen, BAG 08–107 (Art. 20), in Kraft am 1. 1. 2009
 6.4.2009 V
-BAG 09–45, in Kraft am 1. 1. 2009
+BAG 09–45, in Kraft am 1. 1. 2009, bzw. 1. 8. 2009
 Übergangsbestimmungen
+
+1. Der Maximaltarif beträgt je verrechenbare Betreuungsstunde für folgende Betreuungsangebote,
+die während der Übergangszeit bis spätestens 31. Juli 2010 gemäss Artikel 19 der
+Tagesschulverordnung vom 28. Mai 2008 (TSV [BSG 432.211.2]) noch nach den Bestimmungen
+der Sozialhilfegesetzgebung geführt werden:
+CHF
+Tagesschulen und Tageshorte
+
+11.20
+
+Nachmittagshorte
+
+5.35
+
+Mittagstische
+
+4.35
 
 2. Die Normkosten für die Betreuung je Kind und Stunde betragen für folgende
 Betreuungsangebote, die während der Übergangszeit bis spätestens 31. Juli 2010 gemäss
