@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/102020/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/102034/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -122,12 +122,14 @@ Art. 7
 
 2. Aide sociale individuelle (art. 22 à 57 LASoc)
 2.1 Aide matérielle
-Art. 8 [Teneur du 21. 9. 2005]
+Art. 8 [Teneur du 1. 7. 2009]
 Concepts et normes de calcul [Teneur du 21. 9. 2005]
-Les concepts et normes de calcul de l’aide sociale édictées par la Conférence suisse des institutions
-d’action sociale (normes CSIAS, 4e édition d’avril 2005) [Les normes CSIAS peuvent être obtenues auprès de
-la Conférence suisse des institutions d’action sociale, Mühleplatz 3, case postale, 3000 Berne 13.] ont force
-obligatoire, pour autant que la LASoc et la présente ordonnance n’en disposent pas autrement.
+Les concepts et normes de calcul de l’aide sociale édictés par la Conférence suisse des institutions
+d’action sociale (normes CSIAS, 4e édition d’avril 2005 avec les compléments 12/05, 12/07 et 12/08) [Les
+normes CSIAS peuvent être obtenues auprès de la Conférence suisse des institutions d’action sociale, Mühleplatz
+3, case postale, 3000 Berne 13.] ont force obligatoire, pour autant que la LASoc et la présente ordonnance
+
+n’en disposent pas autrement.
 Art. 8a [Teneur du 17. 1. 2007]
 Suppléments d’intégration
 1 Un supplément d’intégration est accordé aux personnes dans le besoin sans activité lucrative ayant
@@ -844,3 +846,5 @@ au 31 décembre 2010 au plus tard pour les personnes entrées en Suisse jusqu’
 
 4.3.2009 O
 ROB 09–31; en vigueur dès le 1. 1. 2009
+1.7.2009 O
+ROB 09–73; en vigueur dès le 1. 8. 2009
