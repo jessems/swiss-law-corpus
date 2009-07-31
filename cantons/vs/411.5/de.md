@@ -1,421 +1,273 @@
 ---
 jurisdiction: "VS"
 number: "411.5"
-title: "Gesetz betreffend den Beitritt zur Westschweizer Schulvereinbarung"
+title: "Westschweizer Schulvereinbarung"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/99116/de"
+version: "2009-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/411.5/versions/1532/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19395"
-format: "pdf"
+format: "lexwork"
 ---
 
 411.5
--1-
 
-Gesetz
-betreffend den Beitritt zur Westschweizer
-Schulvereinbarung
-vom 7. Mai 2008
-Der Grosse Rat des Kantons Wallis
-eingesehen die Artikel 48 und 186 der Bundesverfassung;
-eingesehen die Artikel 31 Absatz 1 Ziffer 2 und 38 Absatz 2 der
-Kantonsverfassung;
-eingesehen Artikel 41 des Gesetzes über die Organisation der Räte und die
-Beziehungen zwischen den Gewalten vom 28. März 1996;
-eingesehen die interkantonale Vereinbarung über die Harmonisierung der
-obligatorischen Schule, angenommen von der Schweizerischen Konferenz der
-kantonalen Erziehungsdirektoren (EDK) am 14. Juni 2007;
-auf Antrag des Staatsrates,
-beschliesst:
-Art. 1
-Der Kanton Wallis tritt der Westschweizer Schulvereinbarung vom 21. Juni
-2007 bei.
-Art. 2
-Der entsprechende Kredit für die Beteiligung des Kantons Wallis an den
-Kosten der Interkantonalen Konferenz der Erziehungsdirektoren der
-Westschweiz und des Tessins (CIIP) wird ab 2009 jährlich ins Budget und in
-die integrierte Mehrjahresplanung des Staates Wallis aufgenommen.
-Art. 3
-1
-Dieses Gesetz untersteht dem fakultativen Referendum.
-2
-Der Staatsrat veröffentlicht dieses Gesetz sowie die Vereinbarung im
-Amtsblatt und legt das Inkrafttreten des Gesetzes fest.1
-So angenommen in einziger Lesung (Art. 101 RGR) im Grossen Rat in Sitten,
-den 7. Mai 2008.
-Der Präsident des Grossen Rates: Georges Mariétan
-Der Chef des Parlamentsdienstes: Claude Bumann
-1
-Inkrafttreten am 1. Oktober 2008
+Westschweizer Schulvereinbarung[^1]
 
-411.5
--2-
+vom 21.06.2007 (Stand 01.08.2009)
 
-Westschweizer Schulvereinbarung
-vom 21. Juni 2007
+# 1 Allgemeine Bestimmungen
 
-1. Kapitel:
+###### Art. 1 Zweck
 
-Allgemeine Bestimmungen
+<sup>1</sup> Diese Vereinbarung hat zum Zweck, in Anwendung der Interkantonalen Vereinbarung vom 14. Juni 2007 über die Harmonisierung der obligatorischen Schule (Schweizer Vereinbarung) den Westschweizer Bildungsraum zu errichten und zu stärken. Sie regelt zudem die spezifischen Koordinationsbereiche der Interkantonalen Erziehungsdirektorenkonferenz der Westschweiz und des Tessins (CIIP).
 
-Art. 1
-Zweck
-1
-Diese Vereinbarung hat zum Zweck, in Anwendung der Interkantonalen
-Vereinbarung vom 14. Juni 2007 über die Harmonisierung der obligatorischen
-Schule (Schweizer Vereinbarung) den Westschweizer Bildungsraum zu
-errichten und zu stärken. Sie regelt zudem die spezifischen
-Koordinationsbereiche der Interkantonalen Erziehungsdirektorenkonferenz
-der Westschweiz und des Tessins (CIIP).
-2
-Die Mitgliedskantone der CIIP achten darauf, ihr Handeln mit den
-Tätigkeiten des Bundes und der übrigen Kantone zu koordinieren.
-Art. 2
-Anwendungsbereich
-Diese Vereinbarung umfasst Bereiche, in denen
-a) die Zusammenarbeit zwischen den Kantonen obligatorisch ist (Art. 3 und
-11); sie ist dann Gegenstand verbindlicher Regelungen,
-b) die Zusammenarbeit zwischen den Kantonen nicht obligatorisch ist (Art.
-17); sie ist dann Gegenstand von Empfehlungen.
+<sup>2</sup> Die Mitgliedskantone der CIIP achten darauf, ihr Handeln mit den Tätigkeiten des Bundes und der übrigen Kantone zu koordinieren.
 
-2. Kapitel:
-1. Abschnitt:
+###### Art. 2 Anwendungsbereich
 
-Obligatorische interkantonale Zusammenarbeit
-Bereiche der Zusammenarbeit
+<sup>1</sup> Diese Vereinbarung umfasst Bereiche, in denen
 
-Art. 3
-Allgemeines
-1
-Die Unterzeichnerkantone sind gehalten, in folgenden Bereichen der
-obligatorischen Schule zusammenzuarbeiten:
-a) Zeitpunkt der Einschulung (Art. 4)
-b) Dauer der Schulstufen (Art. 5)
-c) Referenztests auf der Grundlage von nationalen Standards (Art. 6)
-d) Harmonisierung der Lehrpläne (Art. 7 und 8)
-e) Lehrmittel und didaktische Materialien (Art. 9)
-f) Dokumentierung von Wissen und Kompetenzen der Schülerinnen und
-Schüler mittels nationaler oder internationaler, von der EDK empfohlener
-Portfolios (Art. 10).
-2
-Die CIIP erlässt die Vollzugsbestimmungen.
-Art. 4
-Zeitpunkt der Einschulung
-1
-Kinder werden mit dem vollendeten 4. Altersjahr eingeschult. Stichtag ist der
-31. Juli.
-2
-Die Festlegung eines Stichtags schliesst individuelle Ausnahmen, für die die
-Kantone zuständig sind, nicht aus.
+- a) die Zusammenarbeit zwischen den Kantonen obligatorisch ist (Art. 3 und 11); sie ist dann Gegenstand verbindlicher Regelungen,
+- b) die Zusammenarbeit zwischen den Kantonen nicht obligatorisch ist (Art. 17); sie ist dann Gegenstand von Empfehlungen.
 
-411.5
--3Art. 5
-Dauer der Schulstufen
-1
-Die obligatorische Schule besteht aus zwei Schulstufen: der Primarstufe und
-der Sekundarstufe I.
-2
-Die Primarstufe dauert acht Jahre und setzt sich aus zwei Zyklen zusammen:
-a) Primarschulzyklus 1 (1-4)
-b) Primarschulzyklus 2 (5-8)
-3
-Die Sekundarstufe I schliesst an die Primarstufe an und dauert in der Regel
-drei Jahre (9-11).
-4
-Die Kantone können diese Zyklen und Stufen weiter unterteilen.
-5
-Die Zeit für das Durchlaufen der Schulstufen ist im Einzelfall von der
-individuellen Entwicklung der Schülerin oder des Schülers abhängig.
-Art. 6
-Referenztests auf der Grundlage von nationalen Standards
-Die CIIP arbeitet unter der Federführung der EDK an der Erarbeitung von
-Referenztests mit, mit denen überprüft wird, ob die nationalen
-Bildungsstandards erreicht werden.
-Art. 7
-Westschweizer Lehrplan
-Die CIIP erlässt einen Lehrplan für die französischsprachige Schweiz.
-Art. 8
-Inhalt des Westschweizer Lehrplans
-1
-Der Lehrplan für die französischsprachige Schweiz definiert:
-a) die Lernziele für jede Stufe und jeden Zyklus
-b) die entsprechenden Fachbereichsanteile der jeweiligen Zyklen und der
-Sekundarstufe I, wobei jedem Kanton ein Spielraum von höchstens 15
-Prozent der gesamten Unterrichtsdauer überlassen wird
-2
-Der Westschweizer Lehrplan ist entwickelbar. Er gründet auf den in Artikel
-7 der Schweizer Vereinbarung festgelegten Bildungsstandards.
-Art. 9
-Lehrmittel und didaktische Materialien
-1
-Die CIIP gewährleistet die Koordination der Lehrmittel und der didaktischen
-Materialien auf dem Gebiet der Vereinbarungskantone.
-2
-Sie setzt der Reihe nach folgende Massnahmen um:
-a) Genehmigung und Erwerb einer gemeinsamen Lehrmittelreihe für den
-Unterricht eines Fachs in einer Stufe oder in einem Zyklus
-b) Genehmigung und Erwerb von zwei bis drei Lehrmittelreihen für den
-Unterricht eines Fachs in einer Stufe oder in einem Zyklus
-c) Definition eines offenen Angebots an sorgfältig ausgewählten und für gut
-befundenen Lehrmitteln; ein für gut befundenes Lehrmittel kann in den
-Klassen der Vereinbarungskantone verwendet werden
-d) Herstellung (durch die CIIP oder durch Dritte) eines Originallehrmittels
-Art. 10
-Portfolios
-Die Vereinbarungskantone sorgen dafür, dass die Schülerinnen und Schüler
-ihr Wissen und ihre Kompetenzen mit den von der EDK empfohlenen
-nationalen oder internationalen Portfolios dokumentieren können.
+# 2 Obligatorische interkantonale Zusammenarbeit
 
-411.5
--4-
+## 2.1 Bereiche der Zusammenarbeit
 
-2. Abschnitt:
+###### Art. 3 Allgemeines
 
-Bereiche der regionalen Zusammenarbeit
+<sup>1</sup> Die Unterzeichnerkantone sind gehalten, in folgenden Bereichen der obligatorischen Schule zusammenzuarbeiten:
 
-Art. 11
-Allgemeines
-1
-Die Vereinbarungskantone sind gehalten, in folgenden Bereichen
-zusammenzuarbeiten:
-a) Ausbildung der Lehrerinnen und Lehrer (Art. 12)
-b) Weiterbildung der Lehrerinnen und Lehrer (Art. 13)
-c) Ausbildung der Schulkader (Art. 14)
-d) Vergleichsprüfungen für die französischsprachige Schweiz (Art. 15)
-e) Wissens- und Kompetenzprofile (Art. 16)
-2
-Die CIIP erlässt die Vollzugsbestimmungen.
-Art. 12
-Ausbildung von Lehrerinnen und Lehrern
-1
-Die CIIP koordiniert die Inhalte der Grundausbildung der Lehrerinnen und
-Lehrer im gesamten Westschweizer Bildungsraum.
-2
-Sie sorgt für eine Vielfalt der pädagogischen Methoden.
-3
-Sie trägt den diesbezüglichen, von der EDK formulierten Anforderungen
-Rechnung, insbesondere den Mindestanforderungen zur Anerkennung der
-Lehrerdiplome.
-Art. 13
-Weiterbildung von Lehrerinnen und Lehrern
-1
-Die CIIP koordiniert die Weiterbildung der Lehrerinnen und Lehrer.
-2
-Sie stellt zu diesem Zweck die Zusammenarbeit mit den zuständigen
-Organen der EDK sicher.
-Art. 14
-Ausbildung der Schulkader
-Die CIIP organisiert ein gemeinsames Ausbildungsangebot für
-Schulleiterinnen und Schulleiter sowie für die im Unterricht tätigen Kader.
-Art. 15
-Westschweizerische Vergleichsprüfungen
-1
-Die CIIP organisiert Vergleichsprüfungen für den Westschweizer
-Bildungsraum, um das Erreichen der Lehrplanziele zu überprüfen.
-2
-Am Ende eines Zyklus oder am Ende der Sekundarstufe I kann der
-Referenztest als gemeinsame Vergleichsprüfung dienen, sofern das für die
-gemeinsame Vergleichsprüfung auf Westschweizer Ebene gewählte Fach dem
-Fach eines Referenztests entspricht, mit dem ein nationaler Standard geprüft
-wird.
-Art. 16
-Wissens- und Kompetenzprofile
-Die Vereinbarungskantone erarbeiten für das Ende der obligatorischen Schule
-individuelle Wissens- und Kompetenzprofile, die den Schulen der
-Sekundarstufe II sowie den Lehrmeisterinnen und Lehrmeistern als
-Dokumentation dienen.
+- a) Zeitpunkt der Einschulung (Art. 4)
+- b) Dauer der Schulstufen (Art. 5)
+- c) Referenztests auf der Grundlage von nationalen Standards (Art. 6)
+- d) Harmonisierung der Lehrpläne (Art. 7 und 8)
+- e) Lehrmittel und didaktische Materialien (Art. 9)
+- f) Dokumentierung von Wissen und Kompetenzen der Schülerinnen und Schüler mittels nationaler oder internationaler, von der EDK empfohlener Portfolios (Art. 10).
 
-411.5
--5-
+<sup>2</sup> Die CIIP erlässt die Vollzugsbestimmungen.
 
-3. Kapitel:
+###### Art. 4 Zeitpunkt der Einschulung
 
-Nicht obligatorische interkantonale Zusammenarbeit
+<sup>1</sup> Kinder werden mit dem vollendeten 4. Altersjahr eingeschult. Stichtag ist der 31. Juli.
 
-Art. 17
-Empfehlungen
-Für alle Bereiche des öffentlichen Schulwesens, der Erziehung und der
-Bildung, die nicht ausdrücklich in der vorliegenden Vereinbarung erwähnt
-sind, kann die CIIP Empfehlungen zuhanden der Vereinbarungskantone
-erarbeiten.
+<sup>2</sup> Die Festlegung eines Stichtags schliesst individuelle Ausnahmen, für die die Kantone zuständig sind, nicht aus.
 
-4. Kapitel:
+###### Art. 5 Dauer der Schulstufen
 
-Organisatorische Bestimmungen
+<sup>1</sup> Die obligatorische Schule besteht aus zwei Schulstufen: der Primarstufe und der Sekundarstufe I.
 
-Art. 18
-Ausführungsbestimmungen
-1
-Die CIIP erlässt die Bestimmungen zur Umsetzung dieser Vereinbarung.
-2
-Die Finanzbefugnisse der Kantonsparlamente bleiben vorbehalten.
-Art. 19
-Finanzierung
-1
-Die CIIP finanziert ihre Tätigkeiten aus den Beiträgen der
-Vereinbarungskantone, aus Beiträgen und Subventionen des Bundes sowie
-aus leistungsbezogenen Erträgen.
-2
-Der Beitrag der Kantone wird alle fünf Jahre aufgrund der Bundesstatistik im
-Verhältnis zur jeweiligen Wohnbevölkerung ermittelt. Für die zweisprachigen
-Kantone Bern, Freiburg und Wallis gilt der Verteilschlüssel der EDK.
-3
-Die Beiträge der Vereinbarungskantone werden den zuständigen Behörden
-gemäss dem für sie geltenden Verfahren zur Genehmigung vorgelegt.
+<sup>2</sup> Die Primarstufe dauert acht Jahre und setzt sich aus zwei Zyklen zusammen:
 
-5. Kapitel:
+- a) Primarschulzyklus 1 (1-4)
+- b) Primarschulzyklus 2 (5-8)
 
-Parlamentarische Kontrolle
+<sup>3</sup> Die Sekundarstufe I schliesst an die Primarstufe an und dauert in der Regel drei Jahre (9-11).
 
-Art. 20
-Tätigkeitsbericht der CIIP
-Die Kantonsregierungen unterbreiten ihrem Kantonsparlament jährlich einen
-vom Generalsekretariat der CIIP erarbeiteten Rechenschaftsbericht. Dieser
-beinhaltet Informationen in Bezug auf
-a) die Umsetzung der Vereinbarung
-b) das Jahresbudget und die mehrjährige Finanzplanung
-c) die Jahresrechnung der CIIP
-Art. 21
-Interparlamentarische Kommission
-1
-Die Vereinbarungskantone setzen eine interparlamentarische Kommission
-ein, die sich aus je sieben Vertreterinnen und Vertretern pro Kanton
-zusammensetzt, die vom jeweiligen Kantonsparlament gemäss dem ihm
-eigenen Verfahren bezeichnet werden.
-2
-Die interparlamentarische Kommission prüft den Jahresbericht, das Budget
-sowie die entsprechenden Jahresrechnungen, bevor diese gegebenenfalls den
-Kantonsparlamenten unterbreitet werden.
-3
-Die interparlamentarische Kommission tagt mindestens zweimal jährlich. Sie
-kann zudem auf Antrag eines Drittels ihrer Mitglieder oder auf Vorschlag
-ihres Büros aufgrund einer im Voraus festgelegten Traktandenliste einberufen
-werden.
+<sup>4</sup> Die Kantone können diese Zyklen und Stufen weiter unterteilen.
 
-411.5
--6Die interparlamentarische Kommission kann Anmerkungen oder Vorschläge
-zur Umsetzung der Vereinbarung machen.
-4
+<sup>5</sup> Die Zeit für das Durchlaufen der Schulstufen ist im Einzelfall von der individuellen Entwicklung der Schülerin oder des Schülers abhängig.
 
-Art. 22
-Präsidium
-1
-Die interparlamentarische Kommission wählt an der ersten Sitzung des
-Jahres aus dem Kreis ihrer Mitglieder und für die Dauer eines Jahres eine
-Präsidentin oder einen Präsidenten sowie eine Vizepräsidentin oder einen
-Vizepräsidenten, wobei jede kantonale Delegation der Reihe nach
-berücksichtigt wird; bei Abwesenheit des Präsidiums bezeichnet die
-Kommission eine Tagespräsidentin oder einen Tagespräsidenten.
-2
-Das Parlamentsbüro desjenigen Kantons, der das Präsidium der CIIP innehat,
-beruft die konstituierende Sitzung der interparlamentarischen Kommission ein
-und legt nach Absprache mit den anderen Parlamentsbüros den Ort und das
-Datum der Sitzung fest.
-3
-Jede kantonale Delegation in der interparlamentarischen Kommission
-ernennt eine Berichterstatterin oder einen Berichterstatter.
-Art. 23
-Abstimmungen
-1
-Die interparlamentarische Kommission fasst ihre Beschlüsse mit dem Mehr
-der anwesenden Mitglieder.
-2
-Gibt sie eine Stellungnahme zuhanden der Kantonsparlamente ab, so werden
-die Ergebnisse der Abstimmung in den einzelnen kantonalen Delegationen im
-Protokoll erwähnt.
-3
-Das Ergebnis ihrer Arbeiten wird in einem Bericht zuhanden der
-Kantonsparlamente vermerkt.
-Art. 24
-Vertretung der CIIP
-1
-Die CIIP ist an den Sitzungen der interparlamentarischen Kommission
-vertreten, nimmt jedoch nicht an den Abstimmungen teil.
-2
-Die interparlamentarische Kommission kann bei der CIIP Informationen
-jeglicher Art anfordern und mit ihrer Zustimmung Anhörungen durchführen.
-Art. 25
-Prüfung des CIIP-Berichts durch die Kantonsparlamente
-1
-Die Büros der jeweiligen Kantonsparlamente setzen den Bericht der CIIP
-zusammen mit dem Bericht der Interparlamentarischen Kommission auf die
-Traktandenliste der nächstmöglichen Session.
-2
-Diese Berichte werden den Parlamentsmitgliedern vor der Session gemäss
-dem jedem Kantonsparlament eigenen Verfahren übergeben.
-3
-Jedes Kantonsparlament ist aufgefordert, den Bericht der CIIP gemäss dem
-ihm eigenen Verfahren zur Kenntnis zu nehmen
+###### Art. 6 Referenztests auf der Grundlage von nationalen Standards
 
-6. Kapitel:
+<sup>1</sup> Die CIIP arbeitet unter der Federführung der EDK an der Erarbeitung von Referenztests mit, mit denen überprüft wird, ob die nationalen Bildungsstandards erreicht werden.
 
-Rechtsmittel
+###### Art. 7 Westschweizer Lehrplan
 
-Art. 26
-Rechtsmittel
-Streitigkeiten zwischen den Vereinbarungskantonen bezüglich der Umsetzung
-der Westschweizer Schulvereinbarung können vor das Bundesgericht getragen
-werden (Art. 120 Abs. 1 Bst. b des Bundesgerichtsgesetzes vom 17. Juni 2005
+<sup>1</sup> Die CIIP erlässt einen Lehrplan für die französischsprachige Schweiz.
 
-411.5
--7[BGG]).
+###### Art. 8 Inhalt des Westschweizer Lehrplans
 
-7. Kapitel:
+<sup>1</sup> Der Lehrplan für die französischsprachige Schweiz definiert:
 
-Übergangsbestimmungen
+- a) die Lernziele für jede Stufe und jeden Zyklus
+- b) die entsprechenden Fachbereichsanteile der jeweiligen Zyklen und der Sekundarstufe I, wobei jedem Kanton ein Spielraum von höchstens 15 Prozent der gesamten Unterrichtsdauer überlassen wird
 
-Art. 27
+<sup>2</sup> Der Westschweizer Lehrplan ist entwickelbar. Er gründet auf den in Artikel 7 der Schweizer Vereinbarung festgelegten Bildungsstandards.
 
-Entscheidungsverfahren vor der Ratifizierung der Westschweizer
-Schulvereinbarung
-Diejenigen Kantone, die die Westschweizer Schulvereinbarung noch nicht
-ratifiziert haben, können als Beobachter an den Beratungen über die
-Umsetzung teilnehmen und sich an der Finanzierung der damit verbundenen
-Aktivitäten der CIIP beteiligen. Ihre Vertreterinnen und Vertreter verfügen
-über kein Stimmrecht.
-Art. 28
-Umsetzung der Ziele der obligatorischen Zusammenarbeit
-Die Vereinbarungskantone verpflichten sich, innert einer Frist von höchstens
-sechs Jahren ab Inkrafttreten der vorliegenden Vereinbarung die in Artikel 3
-und 11 festgelegten Ziele umzusetzen.
-Art. 29
-Schulstufen und Schulzyklen
-1
-Der Primarzyklus 1 (1-4) entspricht den heutigen Schuljahren –2 bis +2.
-2
-Der Primarzyklus 2 (5-8) entspricht den heutigen Schuljahren +3 bis +6.
-3
-Die Sekundarstufe I (9-11) entspricht den heutigen Schuljahren +7 bis +9.
+###### Art. 9 Lehrmittel und didaktische Materialien
 
-8. Kapitel:
+<sup>1</sup> Die CIIP gewährleistet die Koordination der Lehrmittel und der didaktischen Materialien auf dem Gebiet der Vereinbarungskantone.
 
-Schlussbestimmungen
+<sup>2</sup> Sie setzt der Reihe nach folgende Massnahmen um:
 
-Art. 30
-Inkrafttreten
-1
-Diese Vereinbarung tritt sechs Monate nach Ratifizierung durch drei
-Kantone, wovon mindestens ein zweisprachiger Kanton, in Kraft.
-2
-Weichen die Zeitpunkte des Inkrafttretens der Schweizer Vereinbarung und
-der Westschweizer Vereinbarung voneinander ab, hat der Zeitpunkt des
-In-krafttretens der Schweizer Vereinbarung für die sich daraus ergebenden
-Bestimmungen Vorrang.
-Art. 31
-Dauer, Kündigung
-1
-Diese Vereinbarung wird auf unbestimmte Zeit abgeschlossen.
-2
-Sie kann unter Einhaltung einer Kündigungsfrist von drei Jahren auf Ende
-eines Kalenderjahres mit Mitteilung an die CIIP gekündigt werden.
-Art. 32
-Hinfälligkeit
-Diese Vereinbarung wird hinfällig, sobald die Mindestanzahl von drei
-Vereinbarungskantonen nicht mehr erreicht wird.
-Saignelégier, 21. Juni 2007
-Im Namen der Interkantonalen Erziehungsdirektorenkonferenz der
-Westschweiz und des Tessins
-Die Präsidentin: Anne-Catherine Lyon
-Der Generalsekretär: Christian Berger
+- a) Genehmigung und Erwerb einer gemeinsamen Lehrmittelreihe für den Unterricht eines Fachs in einer Stufe oder in einem Zyklus
+- b) Genehmigung und Erwerb von zwei bis drei Lehrmittelreihen für den Unterricht eines Fachs in einer Stufe oder in einem Zyklus
+- c) Definition eines offenen Angebots an sorgfältig ausgewählten und für gut befundenen Lehrmitteln; ein für gut befundenes Lehrmittel kann in den Klassen der Vereinbarungskantone verwendet werden
+- d) Herstellung (durch die CIIP oder durch Dritte) eines Originallehrmittels
 
-Powered by TCPDF (www.tcpdf.org)
+###### Art. 10 Portfolios
+
+<sup>1</sup> Die Vereinbarungskantone sorgen dafür, dass die Schülerinnen und Schüler ihr Wissen und ihre Kompetenzen mit den von der EDK empfohlenen nationalen oder internationalen Portfolios dokumentieren können.
+
+## 2.2 Bereiche der regionalen Zusammenarbeit
+
+###### Art. 11 Allgemeines
+
+<sup>1</sup> Die Vereinbarungskantone sind gehalten, in folgenden Bereichen zusammenzuarbeiten:
+
+- a) Ausbildung der Lehrerinnen und Lehrer (Art. 12)
+- b) Weiterbildung der Lehrerinnen und Lehrer (Art. 13)
+- c) Ausbildung der Schulkader (Art. 14)
+- d) Vergleichsprüfungen für die französischsprachige Schweiz (Art. 15)
+- e) Wissens- und Kompetenzprofile (Art. 16)
+
+<sup>2</sup> Die CIIP erlässt die Vollzugsbestimmungen.
+
+###### Art. 12 Ausbildung von Lehrerinnen und Lehrern
+
+<sup>1</sup> Die CIIP koordiniert die Inhalte der Grundausbildung der Lehrerinnen und Lehrer im gesamten Westschweizer Bildungsraum.
+
+<sup>2</sup> Sie sorgt für eine Vielfalt der pädagogischen Methoden.
+
+<sup>3</sup> Sie trägt den diesbezüglichen, von der EDK formulierten Anforderungen Rechnung, insbesondere den Mindestanforderungen zur Anerkennung der Lehrerdiplome.
+
+###### Art. 13 Weiterbildung von Lehrerinnen und Lehrern
+
+<sup>1</sup> Die CIIP koordiniert die Weiterbildung der Lehrerinnen und Lehrer.
+
+<sup>2</sup> Sie stellt zu diesem Zweck die Zusammenarbeit mit den zuständigen Organen der EDK sicher.
+
+###### Art. 14 Ausbildung der Schulkader
+
+<sup>1</sup> Die CIIP organisiert ein gemeinsames Ausbildungsangebot für Schulleiterinnen und Schulleiter sowie für die im Unterricht tätigen Kader.
+
+###### Art. 15 Westschweizerische Vergleichsprüfungen
+
+<sup>1</sup> Die CIIP organisiert Vergleichsprüfungen für den Westschweizer Bildungsraum, um das Erreichen der Lehrplanziele zu überprüfen.
+
+<sup>2</sup> Am Ende eines Zyklus oder am Ende der Sekundarstufe I kann der Referenztest als gemeinsame Vergleichsprüfung dienen, sofern das für die gemeinsame Vergleichsprüfung auf Westschweizer Ebene gewählte Fach dem Fach eines Referenztests entspricht, mit dem ein nationaler Standard geprüft wird.
+
+###### Art. 16 Wissens- und Kompetenzprofile
+
+<sup>1</sup> Die Vereinbarungskantone erarbeiten für das Ende der obligatorischen Schule individuelle Wissens- und Kompetenzprofile, die den Schulen der Sekundarstufe II sowie den Lehrmeisterinnen und Lehrmeistern als Dokumentation dienen.
+
+# 3 Nicht obligatorische interkantonale Zusammenarbeit
+
+###### Art. 17 Empfehlungen
+
+<sup>1</sup> Für alle Bereiche des öffentlichen Schulwesens, der Erziehung und der Bildung, die nicht ausdrücklich in der vorliegenden Vereinbarung erwähnt sind, kann die CIIP Empfehlungen zuhanden der Vereinbarungskantone erarbeiten.
+
+# 4 Organisatorische Bestimmungen
+
+###### Art. 18 Ausführungsbestimmungen
+
+<sup>1</sup> Die CIIP erlässt die Bestimmungen zur Umsetzung dieser Vereinbarung.
+
+<sup>2</sup> Die Finanzbefugnisse der Kantonsparlamente bleiben vorbehalten.
+
+###### Art. 19 Finanzierung
+
+<sup>1</sup> Die CIIP finanziert ihre Tätigkeiten aus den Beiträgen der Vereinbarungskantone, aus Beiträgen und Subventionen des Bundes sowie aus leistungsbezogenen Erträgen.
+
+<sup>2</sup> Der Beitrag der Kantone wird alle fünf Jahre aufgrund der Bundesstatistik im Verhältnis zur jeweiligen Wohnbevölkerung ermittelt. Für die zweisprachigen Kantone Bern, Freiburg und Wallis gilt der Verteilschlüssel der EDK.
+
+<sup>3</sup> Die Beiträge der Vereinbarungskantone werden den zuständigen Behörden gemäss dem für sie geltenden Verfahren zur Genehmigung vorgelegt.
+
+# 5 Parlamentarische Kontrolle
+
+###### Art. 20 Tätigkeitsbericht der CIIP
+
+<sup>1</sup> Die Kantonsregierungen unterbreiten ihrem Kantonsparlament jährlich einen vom Generalsekretariat der CIIP erarbeiteten Rechenschaftsbericht. Dieser beinhaltet Informationen in Bezug auf
+
+- a) die Umsetzung der Vereinbarung
+- b) das Jahresbudget und die mehrjährige Finanzplanung
+- c) die Jahresrechnung der CIIP
+
+###### Art. 21 Interparlamentarische Kommission
+
+<sup>1</sup> Die Vereinbarungskantone setzen eine interparlamentarische Kommission ein, die sich aus je sieben Vertreterinnen und Vertretern pro Kanton zusammensetzt, die vom jeweiligen Kantonsparlament gemäss dem ihm eigenen Verfahren bezeichnet werden.
+
+<sup>2</sup> Die interparlamentarische Kommission prüft den Jahresbericht, das Budget sowie die entsprechenden Jahresrechnungen, bevor diese gegebenenfalls den Kantonsparlamenten unterbreitet werden.
+
+<sup>3</sup> Die interparlamentarische Kommission tagt mindestens zweimal jährlich. Sie kann zudem auf Antrag eines Drittels ihrer Mitglieder oder auf Vorschlag ihres Büros aufgrund einer im Voraus festgelegten Traktandenliste einberufen werden.
+
+<sup>4</sup> Die interparlamentarische Kommission kann Anmerkungen oder Vorschläge zur Umsetzung der Vereinbarung machen.
+
+###### Art. 22 Präsidium
+
+<sup>1</sup> Die interparlamentarische Kommission wählt an der ersten Sitzung des Jahres aus dem Kreis ihrer Mitglieder und für die Dauer eines Jahres eine Präsidentin oder einen Präsidenten sowie eine Vizepräsidentin oder einen Vizepräsidenten, wobei jede kantonale Delegation der Reihe nach berücksichtigt wird; bei Abwesenheit des Präsidiums bezeichnet die Kommission eine Tagespräsidentin oder einen Tagespräsidenten.
+
+<sup>2</sup> Das Parlamentsbüro desjenigen Kantons, der das Präsidium der CIIP innehat, beruft die konstituierende Sitzung der interparlamentarischen Kommission ein und legt nach Absprache mit den anderen Parlamentsbüros den Ort und das Datum der Sitzung fest.
+
+<sup>3</sup> Jede kantonale Delegation in der interparlamentarischen Kommission ernennt eine Berichterstatterin oder einen Berichterstatter.
+
+###### Art. 23 Abstimmungen
+
+<sup>1</sup> Die interparlamentarische Kommission fasst ihre Beschlüsse mit dem Mehr der anwesenden Mitglieder.
+
+<sup>2</sup> Gibt sie eine Stellungnahme zuhanden der Kantonsparlamente ab, so werden die Ergebnisse der Abstimmung in den einzelnen kantonalen Delegationen im Protokoll erwähnt.
+
+<sup>3</sup> Das Ergebnis ihrer Arbeiten wird in einem Bericht zuhanden der Kantonsparlamente vermerkt.
+
+###### Art. 24 Vertretung der CIIP
+
+<sup>1</sup> Die CIIP ist an den Sitzungen der interparlamentarischen Kommission vertreten, nimmt jedoch nicht an den Abstimmungen teil.
+
+<sup>2</sup> Die interparlamentarische Kommission kann bei der CIIP Informationen jeglicher Art anfordern und mit ihrer Zustimmung Anhörungen durchführen.
+
+###### Art. 25 Prüfung des CIIP-Berichts durch die Kantonsparlamente
+
+<sup>1</sup> Die Büros der jeweiligen Kantonsparlamente setzen den Bericht der CIIP zusammen mit dem Bericht der Interparlamentarischen Kommission auf die Traktandenliste der nächstmöglichen Session.
+
+<sup>2</sup> Diese Berichte werden den Parlamentsmitgliedern vor der Session gemäss dem jedem Kantonsparlament eigenen Verfahren übergeben.
+
+<sup>3</sup> Jedes Kantonsparlament ist aufgefordert, den Bericht der CIIP gemäss dem ihm eigenen Verfahren zur Kenntnis zu nehmen
+
+# 6 Rechtsmittel
+
+###### Art. 26 Rechtsmittel
+
+<sup>1</sup> Streitigkeiten zwischen den Vereinbarungskantonen bezüglich der Umsetzung der Westschweizer Schulvereinbarung können vor das Bundesgericht getragen werden (Art. 120 Abs. 1 Bst. b des Bundesgerichtsgesetzes vom 17. Juni 2005 [BGG]).
+
+# 7 Übergangsbestimmungen
+
+###### Art. 27 Entscheidungsverfahren vor der Ratifizierung der Westschweizer Schulvereinbarung
+
+<sup>1</sup> Diejenigen Kantone, die die Westschweizer Schulvereinbarung noch nicht ratifiziert haben, können als Beobachter an den Beratungen über die Umsetzung teilnehmen und sich an der Finanzierung der damit verbundenen Aktivitäten der CIIP beteiligen. Ihre Vertreterinnen und Vertreter verfügen über kein Stimmrecht.
+
+###### Art. 28 Umsetzung der Ziele der obligatorischen Zusammenarbeit
+
+<sup>1</sup> Die Vereinbarungskantone verpflichten sich, innert einer Frist von höchstens sechs Jahren ab Inkrafttreten der vorliegenden Vereinbarung die in Artikel 3 und 11 festgelegten Ziele umzusetzen.
+
+###### Art. 29 Schulstufen und Schulzyklen
+
+<sup>1</sup> Der Primarzyklus 1 (1-4) entspricht den heutigen Schuljahren -2 bis +2.
+
+<sup>2</sup> Der Primarzyklus 2 (5-8) entspricht den heutigen Schuljahren +3 bis +6.
+
+<sup>3</sup> Die Sekundarstufe I (9-11) entspricht den heutigen Schuljahren +7 bis +9.
+
+# 8 Schlussbestimmungen
+
+###### Art. 30 Inkrafttreten
+
+<sup>1</sup> Diese Vereinbarung tritt sechs Monate nach Ratifizierung durch drei Kantone, wovon mindestens ein zweisprachiger Kanton, in Kraft.
+
+<sup>2</sup> Weichen die Zeitpunkte des Inkrafttretens der Schweizer Vereinbarung und der Westschweizer Vereinbarung voneinander ab, hat der Zeitpunkt des In-krafttretens der Schweizer Vereinbarung für die sich daraus ergebenden Bestimmungen Vorrang.
+
+###### Art. 31 Dauer, Kündigung
+
+<sup>1</sup> Diese Vereinbarung wird auf unbestimmte Zeit abgeschlossen.
+
+<sup>2</sup> Sie kann unter Einhaltung einer Kündigungsfrist von drei Jahren auf Ende eines Kalenderjahres mit Mitteilung an die CIIP gekündigt werden.
+
+###### Art. 32 Hinfälligkeit
+
+<sup>1</sup> Diese Vereinbarung wird hinfällig, sobald die Mindestanzahl von drei Vereinbarungskantonen nicht mehr erreicht wird.
+
+CSW BO/Abl. 23/2008, 41/2008
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 21.06.2007 | 01.08.2009 | Erlass | Erstfassung | BO/Abl. 23/2008, 41/2008 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 21.06.2007 | 01.08.2009 | Erstfassung | BO/Abl. 23/2008, 41/2008 |
+
+[^1]: Beitritt des Kantons Wallis am 07.05.2008. Inkrafttreten am 01.10.2008.
