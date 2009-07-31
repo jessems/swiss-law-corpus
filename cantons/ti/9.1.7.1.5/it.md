@@ -1,166 +1,106 @@
 ---
 jurisdiction: "TI"
 number: "9.1.7.1.5"
-title: "Decreto esecutivo concernente le condizioni per l’ottenimento degli incentivi stanziati nel quadro del credito per il rilancio economico 2007-2010 e destinati al risanamento del parco immobiliare secondo gli standard Minergie ®, all’energia solare fotovoltaica, al recupero di calore residuo tramite teleriscaldamento e alla produzione di biogas"
+title: "Decreto esecutivo concernente le condizioni per l’ottenimento dei sussidi per la promozione del risanamento e della costruzione di edifici secondo gli standard MINERGIE per il periodo 2009-2011"
 lang: "it"
-version: "2008-03-21"
-source: "https://www.lexfind.ch/tolv/189902/it"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/189905/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32803"
 format: "pdf"
 ---
 
+9.1.7.1.5: DE concernente le condizioni per l’ottenimento dei sussidi per la promozione del risanamento e
+della costruzione di edifici secondo gli standard MINERGIE per il periodo 2009-2011 - 7 luglio 2009
+
 9.1.7.1.5
 Decreto esecutivo
-concernente le condizioni per l’ottenimento
-degli incentivi stanziati nel quadro del credito per il rilancio
-economico 2007-2010 e destinati al risanamento
-del parco immobiliare secondo gli standard Minergie®,
-all’energia solare fotovoltaica, al recupero di calore residuo
-tramite teleriscaldamento e alla produzione di biogas
-(del 25 settembre 2007)
+concernente le condizioni per l’ottenimento dei sussidi
+per la promozione del risanamento e della costruzione di edifici
+secondo gli standard MINERGIE per il periodo 2009-2011
+(del 7 luglio 2009)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamati:
-il Decreto legislativo concernente lo stanziamento di un credito complessivo di fr.
-78’000’000.– da destinare a progetti di rilancio economico e di sostegno dell’occupazione,
-nonché allo sviluppo della ricerca scientiﬁca e delle energie rinnovabili nel periodo 2007–
-2010 del 21 marzo 2007;
-la Legge cantonale sull’energia dell’8 febbraio 1994;
+il Decreto legislativo concernente lo stanziamento di un credito quadro di franchi 3'000’000.-- allo scopo
+di promuovere la realizzazione di ediﬁci secondo lo standard Minergie P e Minergie ECO e il
+risanamento di edifici secondo lo standard Minergie del 3 giugno 2009;
+la Legge cantonale dell’energia dell’8 febbraio 1994;
 la Legge sui sussidi cantonali del 22 giugno 1994;
 d e c r e t a :
-Capitolo primo
-Generalità
 Scopo
 Art. 1
-Il presente decreto esecutivo regola le condizioni e le modalità per la concessione
-degli incentivi stabiliti nel Decreto legislativo concernente lo stanziamento di un credito
-complessivo di fr. 78’000’000.- da destinare a progetti di rilancio economico e di sostegno
-dell’occupazione, nonché allo sviluppo della ricerca scientiﬁca e delle energie rinnovabili nel
-periodo 2007–2010 del 21 marzo 2007 (in seguito DL), per quanto riguarda il risanamento del
-parco immobiliare secondo gli standard Minergie ®, la promozione dell’energia solare
-fotovoltaica, il recupero di calore residuo tramite teleriscaldamento e la produzione di biogas.
-Ripartizione del credito quadro
+Il presente decreto regola le condizioni e le modalità per la concessione dei sussidi per la
+promozione del risanamento e della costruzione di edifici secondo gli standard edilizi MINERGIE.
+Autorità competente
+1
 Art. 2
-Il credito di 5 milioni, di cui agli art. 12 e 14 del DL e destinato agli incentivi
-oggetto del presente decreto esecutivo, è ripartito indicativamente come segue:
-risanamento di edifici secondo lo standard Minergie®
-fr.
-3’300’000.–
-promozione dell’energia solare fotovoltaica
-fr.
-500’000.–
-recupero di calore residuo tramite teleriscaldamento
-fr.
-500’000.–
-produzione di biogas
-fr.
-500’000.–
-mandati di consulenza tecnica alla SUPSI
-fr.
-150’000.–
-costi per la gestione e il monitoraggio del programma
-fr.
-50’000.–
-Capitolo secondo
-Autorità competenti e procedura
-Autorità competenti
-1L’Uﬃcio del risparmio energetico (URE) cura la corretta applicazione del presente
-Art. 3
-decreto esecutivo. In particolare esso esamina le domande di ottenimento degli incentivi,
-istruisce le relative pratiche, allestisce le proposte di decisione e provvede all’informazione
-verso l’esterno.
-2Le decisioni di concessione degli incentivi competono alla Sezione della protezione dell’aria,
-dell’acqua e del suolo (SPAAS) sino ad un importo di fr. 50’000.– e alla Divisione dell’ambiente
-(DA) sino a fr. 100’000.–. Per importi superiori, la competenza è del Consiglio di Stato.
-3Nell’applicazione del presente decreto, i servizi cantonali possono avvalersi di enti e
-specialisti esterni e in particolare dell’Istituto di sostenibilità applicata all’ambiente costruito
-(ISAAC) della Scuola universitaria professionale della svizzera italiana.
+La Sezione della protezione dell’aria, dell’acqua e del suolo (SPAAS) cura la corretta
+applicazione del presente decreto.
+2
+Le decisioni di concessione dei sussidi competono alla SPAAS sino ad un importo di fr. 50’000.-- e alla
+Divisione dell’ambiente sino a fr. 100’000.--. Per importi superiori la competenza è del Consiglio di Stato.
+3
+Nell’ambito dell’applicazione del presente decreto la SPAAS può avvalersi di enti e specialisti esterni.
+4
+La SPAAS è autorizzata a pubblicare, a scopo divulgativo, i dati tecnici degli oggetti sussidiati e la loro
+ubicazione.
 Procedura
+1
+Art. 3
+Le domande di sussidio devono essere presentate al più tardi entro sei mesi dall’ottenimento
+della certiﬁcazione deﬁnitiva MINERGIE mediante l’apposito modulo da richiedere alla SPAAS o scaricabile
+dal sito internet www.ti.ch/incentivi.
+2
+La SPAAS può in ogni tempo chiedere, direttamente all’istante oppure a terzi, delle informazioni
+supplementari su un determinato edificio.
+3
+Una volta ricevuto il certiﬁcato provvisorio MINERGIE nonché il giustiﬁcativo di pagamento della tassa
+relativa a tale certiﬁcazione provvisoria e qualora dall’incarto risulti che le condizioni per l’ottenimento dei
+sussidi siano adempiute, l’autorità competente ai sensi dell’art. 2 emana una decisione di concessione del
+sussidio che decade automaticamente se i lavori di ediﬁcazione o di ristrutturazione dell’ediﬁcio sussidiato
+non iniziano entro i successivi diciotto mesi.
+Condizioni per l’ottenimento dei sussidi
+1
 Art. 4
-
-1Le domande di ottenimento degli incentivi devono essere presentate all’URE
-
-mediante il modulo uﬃciale. Per gli incentivi riguardanti il risanamento di ediﬁci secondo lo
-standard Minergie ®, esse devono inoltre rispettare i termini e le modalità stabilite dall’URE in
-un apposito avviso pubblico.
-2L’URE può in ogni tempo chiedere, direttamente all’istante oppure a terzi, delle informazioni
-supplementari su un determinato impianto o edificio.
-3Esso è autorizzato a pubblicare, a scopo divulgativo, i dati tecnici ed economici degli oggetti
-e la loro ubicazione. I beneﬁciari degli incentivi devono mettere a disposizione del pubblico le
-informazioni relative agli ediﬁci e agli impianti che hanno beneﬁciato degli incentivi, nonché
-consentire il monitoraggio degli stessi. In linea di principio e compatibilmente con le loro
-disponibilità, essi devono inoltre rendere possibile l’accesso agli ediﬁci ed agli impianti per
-visite guidate.
-Capitolo terzo
-Condizioni, ordine di priorità e ammontare degli incentivi
-Condizioni
-1Per l’ottenimento degli incentivi devono essere adempiute le seguenti condizioni:
+I sussidi sono versati sulla base di un’apposita decisione soltanto se sono adempiute le
+seguenti condizioni:
+superficie (SRE) minima 50 mq;
+l’ediﬁcio ha ottenuto una certiﬁcazione deﬁnitiva MINERGIE-P o MINERGIE-ECO oppure, in caso di
+risanamento, una certificazione definitiva MINERGIE.
+2
+Ediﬁci nuovi o risanati provvisti di un certiﬁcato MINERGIE per i quali è già stato versato un incentivo
+cantonale tramite i precedenti crediti quadro non sono sussidiabili ai sensi del presente decreto.
+Ammontare dei sussidi
+1
 Art. 5
-a) Risanamento di edifici secondo lo standard Minergie®
-- edifici di proprietà di enti pubblici;
-- superficie di riferimento energetica (SRE) di almeno 500 mq.[1]
-b) Impianti solari fotovoltaici
-- impianto di proprietà di enti pubblici;
-- impianto allacciato alla rete di distribuzione dell’energia elettrica;
-- qualità dei moduli riconosciuta dall’ISAAC della SUPSI;
-- potenza minima dell’impianto di 20 kWp;
-- impianto oggetto di una licenza edilizia cresciuta in giudicato.
-c) Recupero di calore residuo
-calore residuo proveniente da impianti di termovalorizzazione o dall’acqua di
-drenaggio dei tunnel ferroviari di base;
-- recupero di calore per il tramite di una rete di teleriscaldamento.
-d) Produzione di biogas
-- impianto di proprietà di enti pubblici o di società a partecipazione pubblica;
-- trattamento di almeno 1000 tonnellate di biomassa all’anno;
-- impianto oggetto di una licenza edilizia cresciuta in giudicato.[2]
-2In assenza di una preventiva autorizzazione scritta dell’URE, non possono essere attribuiti
-incentivi per degli impianti i cui lavori di costruzione, ristrutturazione o installazione sono
-iniziati prima della decisione dell’autorità competente ai sensi dell’art. 3 cpv. 2.
-3L’autorizzazione preventiva dell’URE non conferisce alcun diritto alla concessione del
-sussidio.
-Ordine di priorità
-1Per gli incentivi riguardanti il risanamento di ediﬁci secondo lo standard
-Art. 6
-Minergie®, l’URE ﬁssa, al più tardi nell’avviso pubblico di cui all’art. 4 cpv. 1, un ordine di
-priorità che tenga segnatamente conto della tipologia dell’ediﬁcio (rappresentatività e
-visibilità sul mercato immobiliare), dell’entità e qualità del risanamento, della realizzabilità del
-progetto (tempi e termini) e della data di inoltro della domanda.
-2Negli altri casi, a parità di condizioni, la priorità è stabilita in base alla data di inoltro della
-domanda.
-Ammontare
-1Gli importi degli incentivi per ogni singolo oggetto sono fissati come segue:
-Art. 7
-a) Risanamento di edifici secondo lo standard Minergie®
-- fr. 500.– per mq SRE;
-- al massimo il 50% dei costi riconosciuti per il risanamento energetico;
-- fino a un importo massimo di fr. 500’000.–.
-b) Impianti solari fotovoltaici
-- fr. 2’500.–/kWp ossia per potenza elettrica di picco;
-- sino a un importo massimo di fr. 125’000.–.
-c) Recupero di calore residuo
-- in funzione dell’efficienza energetica e ambientale della soluzione proposta.
-d) Produzione di biogas
-- in funzione dell’efficienza energetica e ambientale della soluzione proposta;
-- sino ad un massimo di fr. 250’000.–.
-2Gli incentivi possono essere cumulati sino ad un massimo di fr. 1’000’000.– per richiedente.
-3L’importo degli incentivi può essere ridotto qualora il progetto beneﬁcia di sussidi provenienti
+Gli importi dei sussidi sono così stabiliti:
+Edifici nuovi MINERGIE-P o MINERGIE-ECO
+SRE da 50 a 250 mq
+fr.
+20’000.-- importo forfetario
+SRE > 250 mq
+fr./mq
+80.-- ritenuto un massimo di fr. 150’000.-Bonus per cumulo della certificazione MINERGIE-P e ECO
 
-da altri enti pubblici o privati.
-Altre condizioni
-1Nella decisione sull’incentivo possono essere stabilite delle condizioni particolari e
-Art. 8
-dei termini.
-2Il diritto all’incentivo decade se, entro 12 mesi dalla crescita in giudicato della decisione, i
-lavori di costruzione, ristrutturazione o installazione degli impianti non sono iniziati.
-Capitolo quarto
-Norme finali
+Importo forfetario
+fr.
+5’000.-Edifici risanati con lo standard MINERGIE
+SRE da 50 a 250 mq
+fr.
+10’000.-- importo forfetario
+SRE > 250 mq
+fr./mq
+40.-- ritenuto un massimo di fr. 150’000.-Bonus in caso di risanamento con certificazione MINERGIE-P e/o MINERGIE-ECO
+Importo forfetario
+fr.
+10’000.-2I sussidi previsti dal presente decreto possono essere cumulati sino ad un massimo di fr. 250’000.-- per
+richiedente.
 Entrata in vigore
-1Il presente decreto esecutivo è pubblicato nel Bollettino uﬃciale delle leggi e degli
-Art. 9
-atti esecutivi ed entra immediatamente in vigore.[3]
-2Esso decade con l’esaurimento del credito o al più tardi il 31 dicembre 2010.
-Pubblicato nel BU 2007, 623.
+1
+Art. 6
+Il presente decreto esecutivo è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi
+ed entra in vigore il 1° agosto 2009.
+2
+Esso decade con l’esaurimento del credito quadro o al più tardi il 31 dicembre 2011.
 
-[1] Lett. modificata dal DE 18.3.2008; in vigore dal 21.3.2008 - BU 2008, 143.
-[2] Lett. modificata dal DE 18.3.2008; in vigore dal 21.3.2008 - BU 2008, 143.
-[3] Entrata in vigore: 28 settembre 2007 - BU 2007, 623.
+Pubblicato nel BU 2009, 315.
