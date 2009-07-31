@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "721.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/64463/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/64464/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12355"
 format: "pdf"
 ---
@@ -114,8 +114,8 @@ Art. 11
 1 Die Einsatzkosten der Öl- und Chemiewehr sowie die übrigen Kosten für die Beseitigung der Schädigung gehen zu
 Lasten der Verursacherin oder des Verursachers.
 2 Können diese nicht ermittelt werden oder sind sie zahlungsunfähig, gehen die ungedeckten Kosten zu Lasten der
-Gemeinde; die ungedeckten Kosten bei Ereignissen auf National- und Kantonsstrassen werden der betreffenden
-Betriebsrechnung belastet.
+Gemeinde; die ungedeckten Kosten bei Ereignissen auf National- und Kantonsstrassen gehen zu Lasten des
+Strasseneigentümers. 18
 
 IV.
 
@@ -158,6 +158,7 @@ Einzugsgebiete, Zuweisung
 1 Der Kanton bildet hinsichtlich der Siedlungsabfälle ein Einzugsgebiet.
 2 Der Regierungsrat kann auch für andere Abfälle das Einzugsgebiet von Abfallanlagen festlegen.
 3 Die zuständige Instanz bestimmt die Art der zu benützenden Transportmittel im Sinne von Art. 16 Abs. 3 Buchstabe e
+
 der Technischen Verordnung über Abfälle (TVA) 5 .
 4 Sofern es die Verwertung oder die umweltgerechte Behandlung von Abfällen erfordert, ordnet die zuständige Instanz
 im Einzelfall an, welche Abfälle einer bestimmten Anlage zuzuführen sind. Einer Abfallanlage können auch Abfälle aus
@@ -169,6 +170,7 @@ Aufgaben der Gemeinden
 
 1 Die Gemeinden informieren regelmässig und beraten unentgeltlich die Bevölkerung, das Gewerbe und die Industrie
 über die Vermeidung, Verminderung, Verwertung und Entsorgung von Siedlungsabfällen.
+
 2 Sie sorgen im Rahmen kantonaler Vorgaben für:
 
 1.
@@ -231,6 +233,7 @@ Bauabfälle
 1. Allgemeines
 
 1 Der Regierungsrat legt unter Vorbehalt der TVA 5 die Anforderungen für die Entsorgung von Bauabfällen bei
+
 Neubau-, Umbau- und Abbrucharbeiten fest.
 2 Er kann die Empfehlungen, Normen und Richtlinien von Fachverbänden als verbindlich erklären.
 
@@ -260,8 +263,8 @@ Deponienachsorge
 Art. 24
 
 Belastete Standorte
-
 1. Massnahmen
+
 1 Die zuständige Instanz entscheidet nach Anhören der betroffenen Gemeinde über Untersuchung, Sanierungsbedarf,
 Sanierungsprojekt, Sanierung und Überwachung von Deponien und anderen durch Abfälle belastete Standorte sowie
 über weitere geeignete Massnahmen.
@@ -318,15 +321,15 @@ und 15 der Lärmschutz-Verordnung; LSV 6 ).
 
 1.
 
-das Erstellen, Überprüfen und Berichtigen der Strassenlärmbelastungskataster (Art. 37 LSV);
+... 18
 
 2.
 
-das Anmelden von Sanierungsprojekten für die Mehrjahrespläne bei der zuständigen Instanz (Art. 24 LSV);
+... 18
 
-3.
+3. 18
 
-die Ausarbeitung der Sanierungsprojekte (Art. 24a LSV);
+die Ausarbeitung der Lärmsanierungsprojekte;
 
 4.
 
@@ -346,6 +349,7 @@ Art. 28
 Kostentragung
 
 1 Die Kosten für Lärmermittlungen, für Emissionsbegrenzungen bei neuen oder geänderten Strassen, für Sanierungen
+
 bei bestehenden Strassen sowie im Rahmen von Art. 20 Abs. 2 USG 2 für Schallschutzmassnahmen bei bestehenden
 Gebäuden trägt unter Vorbehalt von Abs. 2 die Strasseneigentümerin beziehungsweise der Strasseneigentümer.
 2 Bei öffentlichen Strassen privater Eigentümerinnen oder Eigentümer tragen die Gemeinden die Kosten.
@@ -373,7 +377,7 @@ Mehrbeanspruchung von Verkehrsanlagen (Art. 9 LSV);
 3.
 
 ordnen, gestützt auf die generelle Verpflichtung durch die zuständige Instanz, gegenüber Gebäudeeigentümerinnen
-und –eigentümern konkrete Schallschutzmassnahmen an bestehenden Gebäuden an (Art. 10 und 15 LSV);
+und -eigentümern konkrete Schallschutzmassnahmen an bestehenden Gebäuden an (Art. 10 und 15 LSV);
 
 4.
 
@@ -452,6 +456,7 @@ Art. 33
 Massnahmenplan
 
 1 Der Regierungsrat erlässt nach Anhörung der Gemeinden den Massnahmenplan bei Luftverunreinigungen gemäss
+
 Art. 44a USG 2 und sorgt für dessen Umsetzung.
 2 Er stellt Antrag, wenn Massnahmen in die Zuständigkeit des Bundes fallen beziehungsweise die Mitwirkung anderer
 Kantone vorausgesetzt ist (Art. 34 Luftreinhalte-Verordnung; LRV 7 ).
@@ -462,7 +467,6 @@ Sofortmassnahmen 16
 
 1 Der Regierungsrat kann in Abweichung der ordentlichen Zuständigkeitsvorschriften zur Bekämpfung übermässiger
 Luftschadstoffimmissionen zufolge spezieller Wetterlagen zeitlich befristete, allgemeinverbindliche Sofortmassnahmen
-
 zur Luftreinhaltung erlassen.
 2 Die Sofortmassnahmen sind mit den umliegenden Kantonen zu koordinieren.
 3 Der Regierungsrat regelt die Massnahmen und das Verfahren in einer Vollzugsverordnung.
@@ -487,21 +491,22 @@ LRV);
 
 die vorschriftsgemässe Erfassung und Ableitung der Emissionen kontrollieren (Art. 6 LRV);
 
-4.
+4. 18
 
-im Rahmen des Baubewilligungsverfahrens sicherstellen, dass nur typengeprüfte Feuerungsanlagen in Betrieb
-genommen werden (Art. 20 LRV);
+im Rahmen des Baubewilligungsverfahrens sicherstellen, dass nur Feuerungsanlagen in Betrieb genommen
+werden, deren Konformität nachgewiesen ist (Art. 20 LRV);
 
 5. 16
 
 die Einhaltung der Emissionsbegrenzungen mittels Emissionsmessungen und -kontrollen überwachen (Art. 13
 LRV);
 
-6.
+6. 18
 
-das Verbot der Abfallverbrennung im Freien sowie in nicht dafür bestimmten Anlagen überwachen (Art. 26a LRV),
-bei Beanstandungen oder begründetem Verdacht auf Kosten der Betreiberin oder des Betreibers die Anlagen
-kontrollieren, nötigenfalls weitere Untersuchungen durchführen und Massnahmen verfügen;
+das Verbot der Abfallverbrennung in nicht dafür bestimmten Anlagen (Art. 26a LRV) sowie ausserhalb von
+Anlagen (Art. 26b LRV) überwachen, bei Beanstandungen oder begründetem Verdacht auf Kosten der Betreiberin
+oder des Betreibers die Anlagen kontrollieren, nötigenfalls weitere Untersuchungen durchführen und Massnahmen
+verfügen;
 
 7.
 
@@ -529,9 +534,7 @@ Art. 37
 3. Kontrollergebnis, Einregulierung
 
 1 Das Kontrollergebnis ist der Inhaberin oder dem Inhaber der Feuerungsanlage schriftlich mitzuteilen.
-2 Entsprechen die Emissionswerte und Abgasverluste der Feuerungsanlage nicht den Vorschriften der Luftreinhalte-
-
-Verordnung 7 , verfügt die Feuerungskontrolleurin oder der Feuerungskontrolleur die Einregulierung der Anlage, wobei in
+2 Entsprechen die Emissionswerte und Abgasverluste der Feuerungsanlage nicht den Vorschriften der LuftreinhalteVerordnung 7 , verfügt die Feuerungskontrolleurin oder der Feuerungskontrolleur die Einregulierung der Anlage, wobei in
 der Regel eine Frist von zwei Monaten anzusetzen ist. 16
 3 Die Feuerungskontrolleurin oder der Feuerungskontrolleur ist berechtigt, im Einvernehmen mit der Eigentümerin oder
 dem Eigentümer der Feuerungsanlage die Einregulierung auf deren beziehungsweise dessen Kosten vorzunehmen
@@ -547,7 +550,6 @@ Art. 38
 
 Feuerungskontrolleurin oder der Feuerungskontrolleur binnen angemessener Frist gemäss Art. 10 LRV 7 die Reparatur
 oder Sanierung der Anlage.
-
 2 Die Eigentümerin oder der Eigentümer der Feuerungsanlage hat der Feuerungskontrolleurin oder dem
 Feuerungskontrolleur die durch eine Fachperson vorgenommene Einregulierung, Reparatur oder Sanierung mitzuteilen.
 Wird die Mitteilung von der Fachperson unterschriftlich bestätigt, kann auf die Anordnung einer Nachkontrolle verzichtet
@@ -636,6 +638,7 @@ Zuständigkeit, Verfahren
 
 1 Die Prüfung der Umweltverträglichkeit wird von derjenigen Instanz durchgeführt, die im Rahmen des massgeblichen
 Verfahrens über das Projekt entscheidet.
+
 2 Der Regierungsrat legt das Verfahren in der Vollzugsverordnung fest.
 
 Art. 47
@@ -727,13 +730,14 @@ Art. 56
 1 Polizeirapporte sowie rechtskräftige Erledigungsverfügungen, Strafbefehle und Urteile der Strafinstanzen, die sich auf
 Umweltschutzrecht stützen, sind der kantonalen Umweltschutzfachstelle und dem betreffenden Gemeinwesen
 mitzuteilen.
+
 2 Die kantonale Umweltschutzfachstelle kann im Strafverfahren Parteirechte ausüben.
 
 Art. 57
 
 Rechtsmittel
-
 1. Beschwerde
+
 1 Die Verfügungen von öffentlich-rechtlichen Anstalten, Ämtern, beauftragten Privaten, Strassenbauorganen,
 Gemeinden und der zuständigen Direktion können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim
 Regierungsrat angefochten werden.
@@ -818,7 +822,6 @@ Art. 65
 Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-
 2 Es bedarf nach Art. 37 USG 2 und Art. 962 Abs. 2 ZGB 15 der Genehmigung des Bundes.
 3 Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest.
 
@@ -885,8 +888,14 @@ SR 220
 
 16
 
-Fassung gemäss Landratsbeschluss vom 22. Oktober 2008, A 2008, 2087, A 2009, 2; in Kraft seit 1. Januar 2009
+Fassung gemäss Landratsbeschluss vom 22. Oktober 2008, A 2008, 2087, A 2009, 2; in Kraft seit 1. Januar 2009;
+vom Bund genehmigt am 10. Juli 2009
 
 17
 
 SR 814.49
+
+18
+
+Fassung gemäss Landratsbeschluss vom 1. April 2009, A 2009, 517, 1288; in Kraft seit 1. August 2009; vom Bund
+genehmigt am 10. Juli 2009
