@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.2414"
 title: "REGLEMENT über die Maturitätsprüfungen an der Kantonalen Mittelschule Uri"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/89938/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/89940/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18132"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 10.2414
 REGLEMENT
 über die Maturitätsprüfungen an der Kantonalen Mittelschule Uri (MPR)
-(vom 5. September 2002 1 ; Stand am 1. August 2008)
+(vom 5. September 2002 1 ; Stand am 1. August 2009)
 
 Der Mittelschulrat des Kantons Uri,
 gestützt auf Artikel 27 Buchstabe b der Mittelschulverordnung vom 5. April
@@ -67,25 +67,25 @@ Fassung gemäss MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 200
 1
 
 10.2414
-2 Die Maturitätskommission beaufsichtigt die Durchführung der Maturitäts-
+2 Die
 
-prüfungen. Sie erfüllt die Aufgaben und trifft die Entscheidungen, die nicht
-andern Organen übertragen sind. Sie erlässt die erforderlichen Ausführungsbestimmungen.
+Maturitätskommission beaufsichtigt die Durchführung der Maturitätsprüfungen. Sie erfüllt die Aufgaben und trifft die Entscheidungen, die
+nicht andern Organen übertragen sind. Sie erlässt die erforderlichen Ausführungsbestimmungen.
 3 Sie hat insbesondere folgende Aufgaben:
 a) Expertentätigkeit bei den Prüfungen;
-b) endgültiger Entscheid über den Ausstand von Prüfungsexpertinnen und experten;
+b) endgültiger Entscheid über den Ausstand von Prüfungsexpertinnen und
+-experten;
 c) Entscheid über das Bestehen der Prüfung;
 d) Entscheid über Sanktionen bei Unregelmässigkeiten.
 Artikel 4
 
 Prüfungsleitung
 
-1 Die Prüfungsleitung obliegt dem Rektorat. Es kann seine Aufgaben an sei-
+1 Die
 
-ne Stellvertretung delegieren.
-2 Das Rektorat orientiert die Kandidatinnen und Kandidaten über das ge-
-
-samte Verfahren der Maturitätsprüfung.
+Prüfungsleitung obliegt dem Rektorat. Es kann seine Aufgaben an
+seine Stellvertretung delegieren.
+2 Das Rektorat orientiert die Kandidatinnen und Kandidaten über das gesamte Verfahren der Maturitätsprüfung.
 Artikel 5
 
 Examinierende
@@ -93,9 +93,9 @@ Examinierende
 1 Examinierende sind in der Regel die Lehrpersonen, die im Abschlussjahr
 
 das Prüfungsfach unterrichtet haben.
-2 Ist die Examinatorin oder der Examinator verhindert, bestimmt die Matu-
+2 Ist die Examinatorin oder der Examinator verhindert, bestimmt die Maturi-
 
-ritätskommission auf Antrag des Rektorats einen Ersatz.
+tätskommission auf Antrag des Rektorats einen Ersatz.
 3 Die Examinierenden reichen die schriftlichen Aufgaben gemäss Termin-
 
 vorgabe beim Rektorat zuhanden der Maturitätskommission ein.
@@ -130,9 +130,9 @@ Artikel 9
 
 Anmeldung
 
-1 Die Anmeldung zu den Prüfungen ist innerhalb der von der Maturitätskom-
+1 Die
 
-mission festgesetzten Frist beim Rektoratssekretariat der Kantonalen Mittelschule Uri einzureichen.
+Anmeldung zu den Prüfungen ist innerhalb der von der Maturitätskommission festgesetzten Frist beim Rektoratssekretariat der Kantonalen Mittelschule Uri einzureichen.
 2 Der Anmeldung sind beizufügen:
 a) das ausgefüllte Anmeldeformular;
 b) die Zeugnisse der 4. und 5. Gymnasialklasse;
@@ -151,7 +151,8 @@ Artikel 11
 
 Entscheid
 
-Die Maturitätskommission entscheidet aufgrund der Anmeldung über die Zulassung zu den Prüfungen. Das Rektorat stellt zu den Anmeldungen Antrag.
+Die Maturitätskommission entscheidet aufgrund der Anmeldung über die
+Zulassung zu den Prüfungen. Das Rektorat stellt zu den Anmeldungen Antrag.
 4. Abschnitt:
 
 Durchführung der Prüfungen
@@ -187,7 +188,8 @@ Ausschluss
 
 keit hat den Ausschluss von den Prüfungen zur Folge. Die Maturitätsprüfung
 gilt als nicht bestanden.
-2 Liegt der begründete Verdacht einer Unregelmässigkeit vor, kann die betreffende Prüfung für ungültig erklärt und wiederholt werden.
+2 Liegt der begründete Verdacht einer Unregelmässigkeit vor, kann die
+betreffende Prüfung für ungültig erklärt und wiederholt werden.
 3 Die Prüfungsleitung macht die Kandidatinnen und Kandidaten vor Beginn
 der Prüfungen auf diese Bestimmung aufmerksam.
 5. Abschnitt:
@@ -303,10 +305,11 @@ Artikel 22
 Mündliche Prüfung in den Fächern
 «Bildnerisches Gestalten» und «Musik»
 
-1 Die mündliche Prüfung im Schwerpunktfach «Bildnerisches Gestalten» be-
+1 Die
 
-steht aus der Präsentation der persönlichen gestalterischen Arbeit in Form
-einer Ausstellung und aus einem Prüfungsgespräch.
+mündliche Prüfung im Schwerpunktfach «Bildnerisches Gestalten»
+besteht aus der Präsentation der persönlichen gestalterischen Arbeit in
+Form einer Ausstellung und aus einem Prüfungsgespräch.
 2 Im Schwerpunktfach «Musik» gilt das Instrumentalvorspiel als mündliche
 Prüfung.
 8. Abschnitt:
@@ -385,8 +388,12 @@ Bewertung der übrigen Fächer
 
 Die übrigen Fächer werden aufgrund der Leistungen im letzten Ausbildungsjahr bewertet, in dem das Fach unterrichtet worden ist.
 Artikel 28a 16 Bewertung der Maturaarbeit
-Der Mittelschulrat erlässt ein besonderes Reglement über die Bewertung
-der Maturaarbeit.
+1 Die Note der Maturaarbeit wird gleich behandelt wie die Note eines Matu-
+
+rafachs.
+2 Der Mittelschulrat erlässt ein besonderes Reglement über die Maturaar-
+
+beit.
 Artikel 29
 
 Grenzfälle
@@ -401,8 +408,8 @@ ___________
 Fassung gemäss MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
 (AB vom 29. Februar 2008).
 16
-Eingefügt durch MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
-(AB vom 29. Februar 2008).
+Fassung gemäss MSRB vom 22. Juni 2009, in Kraft gesetzt auf den 1. August 2009
+(AB vom 17. Juli 2009).
 
 7
 
@@ -480,14 +487,13 @@ Der Maturitätsausweis enthält:
 a) die Aufschriften «Schweizerische Eidgenossenschaft» sowie «Kanton
 Uri»;
 b) den Vermerk «Maturitätsausweis, ausgestellt nach den Erlassen des
-Bundesrates und der EDK über die Anerkennung von gymnasialen
-Maturitätsausweisen vom 16. Januar/15. Februar 1995»;
+Bundesrates und der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar/15. Februar 1995»;
 c) den Namen «Kantonale Mittelschule Uri»;
 d) den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer:
 Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers;
 e) die Angabe der Zeit, während der die Inhaberin oder der Inhaber die Mittelschule besucht hat;
 f) die Noten der Maturitätsfächer gemäss Artikel 30; 19
-g) das Thema der Maturaarbeit; 20
+g) das Thema und die Gesamtnote der Maturaarbeit; 20
 h) die Note für das eidgenössisch vorgeschriebene Fach Sport;
 i) die Unterschrift der Bildungsdirektorin oder des Bildungsdirektors und
 der Rektorin oder des Rektors der Kantonalen Mittelschule Uri.
@@ -506,18 +512,18 @@ Fassung gemäss MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 200
 Fassung gemäss MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
 (AB vom 29. Februar 2008).
 20
-Fassung gemäss MSRB vom 24. Januar 2008, in Kraft gesetzt auf den 1. August 2008
-(AB vom 29. Februar 2008).
+Fassung gemäss MSRB vom 22. Juni 2009, in Kraft gesetzt auf den 1. August 2009
+(AB vom 17. Juli 2009).
 
 9
 
 10.2414
 11. Abschnitt: Rechtsmittel
 Artikel 35
-1 Gegen Verfügungen und Entscheide aufgrund dieses Reglements kann in-
+1 Gegen
 
-nert zehn Tagen seit der Zustellung schriftlich bei der Maturitätskommission
-Einsprache erhoben werden.
+Verfügungen und Entscheide aufgrund dieses Reglements kann
+innert zehn Tagen seit der Zustellung schriftlich bei der Maturitätskommission Einsprache erhoben werden.
 2 Gegen Verfügungen und Entscheide der Maturitätskommission kann innert
 zwanzig Tagen seit der Eröffnung Verwaltungsbeschwerde beim Erziehungsrat erhoben werden.
 3 Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 21 .
@@ -528,7 +534,7 @@ Aufhebung bisherigen Rechts
 
 Das Reglement vom 18. August 1999 über die Maturitätsprüfungen an der
 Mittelschule des Kantons Uri 22 wird aufgehoben.
-Artikel 36a 23 Übergnagsbestimmung zur Änderung
+Artikel 36a 23 Übergangsbestimmung zur Änderung
 vom 24. Januar 2008
 1 Die Änderung vom 24. Januar 2008 gilt für Schülerinnen und Schüler, die
 
