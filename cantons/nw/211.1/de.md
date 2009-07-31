@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/67322/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/67323/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13123"
 format: "pdf"
 ---
@@ -55,6 +55,9 @@ Das Kantonsgerichtspräsidium ist zuständig zum Erlass von Verfügungen und Urt
 
 Bereinigung von Eintragungen im Zivilstandsregister (Art. 42 Abs. 1 ZGB);
 
+2a. 39
+Anordnung der erforderlichen Massnahmen zur Behebung von Mängeln in der Organisation des Vereins (Art.
+69c ZGB);
 3. 36
 
 Verweigerung der Zustimmung der gesetzlichen Vertretung zur Eheschliessung oder Eintragung einer
@@ -89,13 +92,12 @@ Verpflichtung von Partnerinnen und Partnern sowie Drittpersonen, Auskunft zu ert
 vorzulegen (Art. 16 Abs. 2 PartG 37 );
 8.
 
-Schutz der ehelichen Gemeinschaft (Art. 172-174 und Art. 176-179 ZGB);
+Schutz der ehelichen Gemeinschaft (Art. 172–174 und Art. 176–179 ZGB);
 
 8a. 36
+9.
 
 Massnahmen bei Aufhebung des Zusammenlebens (Art. 17 PartG 37 );
-
-9.
 
 Anordnung der Gütertrennung (Art. 185 und 189 ZGB);
 
@@ -316,14 +318,14 @@ Löschung der Änderung eines Eintrages im Grundbuch sowie Anfechtung einer Lös
 sowie in den weiteren ihm durch die Gesetzgebung zugewiesenen Aufgaben.
 
 2 Für die Beurteilung der Fälle gemäss Abs. 1 Ziff. 1 und 2 sowie Ziff. 8 und 9 ist unabhängig vom Streitwert die Kleine
-
 Kammer des Kantonsgerichts zuständig 28 .
+
 Art. 5
 
 Weitere Gerichtsbehörden
 
 Für die weitern im Schweizerischen Zivilgesetzbuch dem Richter zugewiesenen Angelegenheiten richtet sich die
-Zuständigkeit der mit dem Vollzug der Zivilgerichtsbarkeit beauftragten Behörden nach den Art. 12-16 des
+Zuständigkeit der mit dem Vollzug der Zivilgerichtsbarkeit beauftragten Behörden nach den Art. 12–16 des
 Gerichtsgesetzes 4 .
 Verwaltungsbehörden und Amtsstellen 28
 
@@ -373,7 +375,7 @@ Kommunale Teilungsbehörde
 Die kommunale Teilungsbehörde ist zuständig in folgenden Fällen:
 1.
 
-Eröffnung letztwilliger Verfügungen (Art. 517, 557-559 ZGB);
+Eröffnung letztwilliger Verfügungen (Art. 517, 557–559 ZGB);
 
 2.
 
@@ -436,7 +438,7 @@ Beantragung der Liquidation einer Erbschaft (Art. 573 und 597 ZGB);
 4.
 
 Entgegennahme der Erklärung betreffend Ausschlagung einer Erbschaft und Anordnung weiterer Massnahmen
-(Art. 570, 574-576 ZGB);
+(Art. 570, 574–576 ZGB);
 
 5.
 
@@ -594,10 +596,9 @@ C.
 ... 28
 
 Art. 15a
+III.
 
 ... 28
-
-III.
 
 ORGANISATORISCHE VORSCHRIFTEN UND KANTONALES RECHT
 
@@ -694,11 +695,12 @@ Recht der Persönlichkeit
 Korporationen und Alpgenossenschaften sowie Wald-, Brunnen-, Flurgenossenschaften und dergleichen erlangen das
 Recht der Persönlichkeit ohne Eintragung im Handelsregister mit der Genehmigung ihrer Satzungen oder Statuten durch
 den Regierungsrat.
+
 Art. 20
 
 Anwendbares Recht
-
 1. Korporationen
+
 Korporationsbürgerrecht, Stimm- und Wahlrecht, Mitanteil und Nutzung von Korporationsgütern sowie Organisation und
 Verwaltung der Korporationen richten sich nach der Korporationsgesetzgebung 6 .
 Art. 21
@@ -708,7 +710,7 @@ Art. 21
 1 Alle Rechtsverhältnisse der Alpgenossenschaften sowie Wald-, Brunnen-, Flurgenossenschaften und dergleichen
 (nachfolgend Genossenschaft genannt) werden unter Vorbehalt der Bestimmungen, deren Anwendung von Gesetzes
 wegen vorgeschrieben ist, durch die Satzungen und Statuten geregelt.
-2 Soweit die Satzungen und Statuten keine Vorschriften enthalten, gelten die Bestimmungen gemäss Art. 23-28.
+2 Soweit die Satzungen und Statuten keine Vorschriften enthalten, gelten die Bestimmungen gemäss Art. 23–28.
 
 2.
 
@@ -785,8 +787,8 @@ Verfügung über das Grundeigentum der Alpgenossenschaften
 
 1 Das Grundeigentum der Alpgenossenschaften, das der Alpwirtschaft dient, darf nicht veräussert werden.
 2 Die Veräusserung eines kleinen Teils eines Grundstückes ist ausnahmsweise zulässig für öffentliche oder
-gesamtwirtschaftliche Zwecke, wenn dadurch für die Alpwirtschaft kein erheblicher Nachteil entsteht.
 
+gesamtwirtschaftliche Zwecke, wenn dadurch für die Alpwirtschaft kein erheblicher Nachteil entsteht.
 3 Die Veräusserung darf erst nach Zustimmung von zwei Dritteln der anwesenden Stimmberechtigten erfolgen.
 
 Art. 28
@@ -823,11 +825,11 @@ Bevormundung unmündiger Personen (Art. 368 ZGB);
 
 3.
 
-Entmündigung (Art. 369-372 ZGB);
+Entmündigung (Art. 369–372 ZGB);
 
 4.
 
-Anordnung der Beistandschaft (Art. 392-394 ZGB);
+Anordnung der Beistandschaft (Art. 392–394 ZGB);
 
 5.
 
@@ -835,7 +837,7 @@ Anordnung der Beiratschaft (Art. 395 ZGB);
 
 6. 28
 
-Bestellung der Vormundin oder des Vormundes (Art. 379-386 ZGB);
+Bestellung der Vormundin oder des Vormundes (Art. 379–386 ZGB);
 
 7. 28
 
@@ -899,8 +901,8 @@ Allgemein 35
 Fachstellen, die über die Verhältnisse Auskunft geben können.
 2 Die betroffene Person ist vor der Anordnung einer vormundschaftlichen Massnahme über deren Gründe in einem
 persönlichen Gespräch zu unterrichten. Es ist ihr Gelegenheit zu geben, sich mündlich zu Protokoll zu äussern.
-Vorbehalten bleibt Art. 374 Abs. 2 ZGB.
 
+Vorbehalten bleibt Art. 374 Abs. 2 ZGB.
 Art. 34
 
 Vorsorgliche Massnahmen
@@ -918,8 +920,8 @@ Art. 36
 
 Pflicht zum persönlichen Erscheinen
 
-Erscheint eine vormundschaftliche Massnahme gemäss Art. 368-370, 372, 392 oder 395 ZGB als nötig, ist die betroffene
-Person verpflichtet, einer Vorladung Folge zu leisten.
+Erscheint eine vormundschaftliche Massnahme gemäss Art. 368–370, 372, 392 oder 395 ZGB als nötig, ist die
+betroffene Person verpflichtet, einer Vorladung Folge zu leisten.
 Art. 37
 
 Polizeiliche Vorführung
@@ -984,8 +986,8 @@ Entschädigung
 
 1 Die Inhaber eines vormundschaftlichen Amtes haben Anspruch auf eine Entschädigung, die aus dem Vermögen des
 Bevormundeten entrichtet und vom Gemeinderat für jede Rechnungsperiode festgesetzt wird.
-2 Ist kein Vermögen vorhanden, ist die Entschädigung durch die politische Gemeinde zu entrichten; die politische
 
+2 Ist kein Vermögen vorhanden, ist die Entschädigung durch die politische Gemeinde zu entrichten; die politische
 Gemeinde kann diese Kosten bei den gemäss Art. 328 ZGB unterstützungspflichtigen Verwandten geltend machen.
 3 Ist die Führung eines vormundschaftlichen Amtes einem Amtsvormund übertragen worden, fällt die Entschädigung
 
@@ -1059,8 +1061,8 @@ Entlassung 35
 
 1 Personen sind aus der Anstalt zu entlassen, sobald ihr Zustand es erlaubt.
 2 Die Vormundschaftsbehörde ordnet im Rahmen von Art. 397b Abs. 3 ZGB auf Antrag der Anstaltsleitung die
-Entlassung an.
 
+Entlassung an.
 3 Sie kann diese Befugnis der Anstaltsleitung übertragen, wenn die Anstalt unter ärztlicher Leitung steht. Diese
 Befugnis kann jederzeit widerrufen werden. Die Vormundschaftsbehörde ist unverzüglich über die Entlassung zu
 benachrichtigen.
@@ -1137,8 +1139,8 @@ Art. 55
 2. Verfahren
 
 Das Verfahren richtet sich unter Vorbehalt der bundesrechtlichen Vorschriften nach den Bestimmungen dieses
-Gesetzes, des Gerichtsgesetzes und der Zivilprozessordnung.
 
+Gesetzes, des Gerichtsgesetzes und der Zivilprozessordnung.
 Art. 56
 
 3. Rechtsbeistand
@@ -1218,8 +1220,8 @@ Art. 64
 Rechtsmittel 25
 
 1 Gegen Anordnungen und Entscheide des Gemeinderates kann gemäss Art. 314 ZGB in Verbindung mit Art. 420 Abs.
-2 ZGB binnen zehn Tagen nach erfolgter Zustellung bei der zuständigen Direktion Beschwerde erhoben werden.
 
+2 ZGB binnen zehn Tagen nach erfolgter Zustellung bei der zuständigen Direktion Beschwerde erhoben werden.
 2 Gegen Anordnungen und Entscheide der zuständigen Direktion kann binnen 20 Tagen nach erfolgter Zustellung
 beim Regierungsrat Beschwerde erhoben werden; die bundesrechtlichen Rechtsmittel gemäss dem Bundesgesetz über
 die Organisation der Bundesrechtspflege bleiben vorbehalten.
@@ -1320,7 +1322,6 @@ Art. 74
 Rechnungsruf
 
 1 Bewilligt die Justiz- und Sicherheitsdirektion gestützt auf Art. 580 ZGB die Errichtung eines öffentlichen Inventars,
-
 ordnet die Abteilung für öffentliche Inventarisationen einen Rechnungsruf durch öffentliche Auskündung an. 28
 2 Der Rechnungsruf ist im Amtsblatt und nötigenfalls in weiteren Publikationsorganen zu veröffentlichen.
 
@@ -1409,8 +1410,11 @@ Art. 83
 
 Ortsgebrauch
 
-Nach dem Ortsgebrauch ist insbesondere Bestandteil eines Gebäudes:
+Art. 83
 
+Ortsgebrauch
+
+Nach dem Ortsgebrauch ist insbesondere Bestandteil eines Gebäudes:
 1.
 
 alles, was in oder an einem Gebäude niet- oder nagelfest ist, was in die Wand eingelassen ist oder einen Teil der
@@ -1501,6 +1505,7 @@ Geländeveränderungen
 
 1 Wer im Bereich der Grenze Geländeveränderungen ausführt, hat das Nachbargrundstück durch geeignete
 Massnahmen zu schützen.
+
 2 Das Baubewilligungsverfahren bleibt vorbehalten.
 
 Art. 85
@@ -1595,6 +1600,7 @@ Pflicht
 und unterhalten werden.
 2 Bei der Zuteilung der Einfriedungsstrecke ist nicht nur die Länge der Strecke, sondern auch der mit dem einen oder
 andern Streckenteil verbundene Aufwand zu berücksichtigen.
+
 3 Ist die Einfriedung nur für einen Anstösser nötig, hat dieser sie allein zu erstellen und zu unterhalten.
 
 Art. 93
@@ -1619,8 +1625,8 @@ werden.
 2 Einfriedungen, die von beiden Anstössern zu errichten und zu unterhalten sind, können auf der Grenze angebracht
 werden, wenn sie nicht mehr als 1,50 m über das gewachsene Terrain hinausragen.
 3 Der Grenzabstand von freistehenden Mauern, Stützmauern und Einfriedungen, die mehr als 1,50 m über das
-gewachsene Terrain hinausragen, richtet sich nach den Bestimmungen des Baugesetzes 14 .
 
+gewachsene Terrain hinausragen, richtet sich nach den Bestimmungen des Baugesetzes 14 .
 Art. 95
 
 2. Grünhäge
@@ -1681,7 +1687,6 @@ Art. 100
 Belasteter Grundeigentümer
 
 Der Anspruch richtet sich gemäss Art. 694 Abs. 2 ZGB in erster Linie gegen den Nachbarn, dem die Gewährung des
-
 Wegrechtes der früheren Eigentums- und Wegverhältnisse wegen am ehesten zugemutet werden darf, und im weitern
 gegen jenen, für den der Weg am wenigsten schädlich ist.
 Art. 101
@@ -1760,6 +1765,7 @@ Art. 108
 Viehfahrweg
 
 Das Recht des Viehfahrweges berechtigt, Vieh über den Weg zu treiben.
+
 Art. 109
 
 Fussweg
@@ -1829,7 +1835,7 @@ Fälligkeit;
 
 2a. 29
 
-für geschuldete Grundbuchgebühren und –auslagen für eine Dauer von zwei Jahren seit ihrer Fälligkeit;
+für geschuldete Grundbuchgebühren und -auslagen für eine Dauer von zwei Jahren seit ihrer Fälligkeit;
 
 3.
 
@@ -1959,7 +1965,6 @@ Bestehende Pflanzungen
 
 Bäume, Sträucher und Grünhäge, die den Grenzabstandsvorschriften dieses Gesetzes nicht entsprechen und vor dem
 1. Januar 1912 bestanden, oder die bei Inkrafttreten dieses Gesetzes gestützt auf die Bestimmungen des Gesetzes vom
-
 30. April 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches zurecht bestanden, müssen nicht
 entfernt werden; die Bestimmungen über das Kapprecht und den Anries gemäss Art. 90 sind anwendbar.
 Art. 128a
@@ -1975,8 +1980,7 @@ erfasst.
 im Zusammenhang mit der Überführung der Zivilstandsämter der Gemeinden in das kantonale Zivilstandsamt,
 insbesondere den zeitlichen Ablaufplan.
 5 Die Aufsichtsbehörde kann den bisherigen Zivilstandsbeamtinnen und Zivilstandsbeamten bewilligen, bis zum 31.
-Dezember 2005 Trauungen als ausserordentliche Zivilstandsbeamten-Stellvertreterinnen beziehungsweise –
-Stellvertreter vorzunehmen. Das Vorbereitungsverfahren erfolgt in jedem Fall durch ein Zivilstandsamt.
+Dezember 2005 Trauungen als ausserordentliche Zivilstandsbeamten-Stellvertreterinnen beziehungsweise Stellvertreter vorzunehmen. Das Vorbereitungsverfahren erfolgt in jedem Fall durch ein Zivilstandsamt.
 6 Bis zur Neuregelung der bundesrechtlichen Meldevorschriften meldet das Zivilstandsamt die Eintragung, Änderung
 und Löschung von Personenstandsdaten der Einwohnerkontrolle des Wohnsitzes oder Aufenthaltes der betroffenen
 Person und bei ausländischen Personen zusätzlich der kantonalen Fremdenpolizei.
@@ -1995,7 +1999,7 @@ Art. 130
 
 Flurgenossenschaften
 
-Die Bestimmungen über Flurgenossenschaften gemäss Art. 99-112 des Gesetzes vom 30. April 1911 betreffend die
+Die Bestimmungen über Flurgenossenschaften gemäss Art. 99–112 des Gesetzes vom 30. April 1911 betreffend die
 Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch) 18 bleiben in Kraft.
 Art. 131
 
@@ -2182,3 +2186,8 @@ SR 211.231
 38
 
 Fassung gemäss Landratsbeschluss vom 25. Juni 2008, A 2008, 1403, 1845; in Kraft seit 1. Oktober 2008
+
+39
+
+Fassung gemäss Landratsbeschluss vom 11. März 2009, A 2009, 391, 948; in Kraft seit 1. August 2009; vom Bund
+genehmigt am 2. Juli 2009
