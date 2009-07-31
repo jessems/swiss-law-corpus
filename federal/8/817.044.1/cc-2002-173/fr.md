@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/173"
 title: "Ordonnance du DFI du 27 mars 2002 sur la sécurité des jouets (Ordonnance sur les jouets, OSJo)"
 short: "OSJo"
 lang: "fr"
-version: "2008-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20081101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20081101-fr-pdf-a.pdf"
+version: "2009-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20090801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20090801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la sécurité des jouets
 817.044.1
 
 (Ordonnance sur les jouets, OSJo)
-du 27 mars 2002 (Etat le 1er novembre 2008)
+du 27 mars 2002 (Etat le 1er août 2009)
 
 Le Département fédéral de l’intérieur,
 vu les art. 31, al. 5, et 43, al. 3, de l’ordonnance du 23 novembre 2005 sur les
@@ -75,7 +75,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 23 nov. 2005, en vigueur depui
 817.044.1
 Art. 5
 
-Denrées alimentaires et de divers objets usuels
+Denrées alimentaires et objets usuels
 
 Déclaration de conformité
 
@@ -229,7 +229,7 @@ RS 946.51
 
 Chapitre 2a9
 
-Denrées alimentaires et de divers objets usuels
+Denrées alimentaires et objets usuels
 
 Modification des annexes
 
@@ -286,11 +286,25 @@ Introduit par le ch. I de l’O du DFI du 23 nov. 2005, en vigueur depuis le 1er
 RO 2006 5157
 RO 2008 4647
 
-817.044.1
-
 Jouets
 
-Annexe 113
+817.044.1
+
+Disposition transitoire de la modification du 13 juillet 200913
+Les jouets contenant un ou plusieurs aimants ou composants magnétiques ou consistant en un ou en plusieurs aimants ou composants magnétiques (jouets magnétiques)
+peuvent être remis au consommateur selon l’ancien droit jusqu’au 31 juillet 2010.
+
+13
+
+RO 2009 3575
+
+5
+
+817.044.1
+
+Denrées alimentaires et objets usuels
+
+Annexe 114
 (art. 1)
 
 Produits qui ne sont pas considérés comme jouets au sens
@@ -332,7 +346,7 @@ puzzles de plus de 500 pièces, sans modèle, destinés aux spécialistes;
 
 armes à air comprimé;
 
-10. feux d’artifice, y compris les amorces à percussion14;
+10. feux d’artifice, y compris les amorces à percussion15;
 11. frondes et lance-pierres;
 12. jeux de fléchettes à pointe métallique;
 13. fours électriques, fers à repasser ou autres produits fonctionnels alimentés
@@ -348,20 +362,20 @@ par une tension nominale supérieure à 24 volts;
 20. répliques factices d’armes à feu;
 21. bijoux de fantaisie pour enfants.
 
-13
 14
+15
+
+6
 
 Mise à jour selon le ch. II al. 1 de l’O du DFI du 23 nov. 2005, en vigueur depuis le
 1er janv. 2006 (RO 2005 6585).
 A l’exception des amorces à percussion conçues spécialement pour des jouets.
 
-5
-
 817.044.1
 
-Denrées alimentaires et de divers objets usuels
+Jouets
 
-Annexe 215
+Annexe 216
 (art. 3 et 7, al. 1, 4 et 6)
 
 Exigences essentielles de sécurité auxquelles doivent satisfaire
@@ -394,9 +408,7 @@ Exigences particulières
 
 1. Propriétés physiques
 
-15
-
-6
+16
 
 a.
 
@@ -415,9 +427,11 @@ d’ordonnances en lien avec l’entrée en vigueur de la loi sur les produits c
 (RO 2005 3389), le ch. II al. 2 de l’O du DFI du 23 nov. 2005 (RO 2005 6585) et le ch. I
 de l’O de l’OFSP du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5157).
 
-Jouets
+7
 
 817.044.1
+
+Denrées alimentaires et objets usuels
 
 c.
 
@@ -443,7 +457,8 @@ Les jouets qui constituent un espace clos doivent posséder une sortie pouvant �
 
 g.
 
-Les jouets conférant la mobilité doivent, dans la mesure du possible, comporter un système de freinage sûr et facile à actionner, adapté à l’énergie cinétique du jouet. Ce système doit être conçu de façon à pouvoir être facilement utilisé et ne pas présenter de risque d’éjection.
+Les jouets conférant la mobilité doivent, dans la mesure du possible, comporter un système de freinage sûr et facile à actionner, adapté à l’énergie
+cinétique du jouet. Ce système doit être conçu de façon à pouvoir être facilement utilisé et ne pas présenter de risque d’éjection.
 
 h.
 
@@ -474,15 +489,16 @@ risque de propagation du feu aux autres matériaux utilisés dans le jouet.
 
 b.
 
+8
+
 Les jouets qui contiennent des substances ou des préparations dangereuses,
 par exemple pour les expériences chimiques, l’assemblage de maquettes, les
 moulages plastiques ou céramiques, l’émaillage, la photographie ou toute
 autre activité similaire, ne doivent pas contenir de substances ou de préparations qui puissent devenir inflammables suite à la perte de composants volatils non inflammables.
-7
+
+Jouets
 
 817.044.1
-
-Denrées alimentaires et de divers objets usuels
 
 c.
 
@@ -499,9 +515,6 @@ ou
 former des mélanges gaz/air inflammables ou explosifs.
 
 3. Exigences d’ordre chimique
-
-8
-
 a.
 
 Les jouets doivent être conçus et fabriqués de manière à ne pas présenter de
@@ -546,35 +559,36 @@ e.
 
 …
 
-Jouets
+9
 
 817.044.1
 
+Denrées alimentaires et objets usuels
+
 f.
 
-Les jouets ne doivent pas contenir de substances ou de préparations dangereuses au sens de l’art. 2, al. 2, de la directive 67/548/CEE du 27 juin 196716
-et de l’art. 3 de la directive 1999/45/CE du 31 mai 199917 en quantités risquant de nuire à la santé des enfants. L’OFSP peut autoriser l’emploi de plus
+Les jouets ne doivent pas contenir de substances ou de préparations dangereuses au sens de l’art. 2, al. 2, de la directive 67/548/CEE du 27 juin 196717
+et de l’art. 3 de la directive 1999/45/CE du 31 mai 199918 en quantités risquant de nuire à la santé des enfants. L’OFSP peut autoriser l’emploi de plus
 grandes quantités de ces substances ou de ces préparations lorsqu’elles sont
 indispensables au fonctionnement du jouet. Il limite les autorisations dans le
 temps et les publie dans la Feuille officielle suisse du commerce.
 
 g.
 
-Les prescriptions de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques18 sont réservées.
+Les prescriptions de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques19 sont réservées.
 
-h.19 les jouets ne peuvent contenir plus de 0,1 % masse (valeur limite totale) des
-esters phtaliques (plastifiants) suivants: di-(2-éthylhexyl)phtalate (DEHP20),
-dibutylphtalate (DBP21) et butylbenzylphtalate (BBP22).
-i.23 les jouets qui peuvent être mis en bouche par les enfants ne peuvent contenir
+h.20 les jouets ne peuvent contenir plus de 0,1 % masse (valeur limite totale) des
+esters phtaliques (plastifiants) suivants: di-(2-éthylhexyl)phtalate (DEHP21),
+dibutylphtalate (DBP22) et butylbenzylphtalate (BBP23).
+i.24 les jouets qui peuvent être mis en bouche par les enfants ne peuvent contenir
 plus de 0,1 % masse (valeur limite totale) des esters phtaliques (plastifiants)
-suivants: di-isononylphtalate (DINP24), di-isodecylphtalate (DIDP25) et di-noctylphtalate (DNOP26).
+suivants: di-isononylphtalate (DINP25), di-isodecylphtalate (DIDP26) et di-noctylphtalate (DNOP27).
 4. Propriétés électriques et thermiques
-
-16
 
 17
 
 18
+
 19
 20
 21
@@ -583,6 +597,9 @@ suivants: di-isononylphtalate (DINP24), di-isodecylphtalate (DIDP25) et di-nocty
 24
 25
 26
+27
+
+10
 
 a.
 
@@ -622,11 +639,9 @@ No CAS 28553-12-0 et 68515-48-0; no Einecs 249-079-5 et 271-090-9
 No CAS 26761-40-0 et 68515-49-1; no Einecs 247-977-1 et 271-091-4
 No CAS 117-84-0; no Einecs 204.214-7
 
-9
+Jouets
 
 817.044.1
-
-Denrées alimentaires et de divers objets usuels
 
 c.
 
@@ -635,29 +650,29 @@ directement accessibles ne causent pas de brûlures lors d’un contact.
 
 d.
 
-Pour le reste, les dispositions de l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension27 sont applicables.
+Pour le reste, les dispositions de l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension28 sont applicables.
 
 5. Hygiène
 Les jouets doivent être conçus et fabriqués de façon à ce que les risques d’infection,
 de maladie et de contamination puissent être évités.
 6. Radioactivité
 Les jouets ne doivent contenir ni éléments ni substances radioactives sous des formes ou dans des proportions susceptibles de nuire à la santé des enfants. Pour le
-reste, les dispositions de l’ordonnance du 22 juin 1994 sur la radioprotection28 sont
+reste, les dispositions de l’ordonnance du 22 juin 1994 sur la radioprotection29 sont
 applicables.
 
-27
 28
-
-10
+29
 
 RS 734.26
 RS 814.501
 
+11
+
 817.044.1
 
-Jouets
+Denrées alimentaires et objets usuels
 
-Annexe 329
+Annexe 330
 (art. 3)
 
 Etiquetage
@@ -700,7 +715,9 @@ langues officielles. Ils peuvent être remplacés par des pictogrammes internati
 
 2. Jouets non destinés aux enfants de moins de 36 mois
 
-29
+30
+
+12
 
 a.
 
@@ -718,15 +735,14 @@ dans le mode d’emploi.
 Mise à jour selon le ch. II 4 de l’O du DFI du 28 juin 2005 sur l’abrogation et la
 modification d’ordonnances en lien avec l’entrée en vigueur de la loi sur les produits
 chimiques (RO 2005 3389), le ch. II al. 2 de l’O du DFI du 23 nov. 2005
-(RO 2005 6585) et le ch. I de l’O de l’OFSP du 7 oct. 2008, en vigueur depuis le
-1er nov. 2008 (RO 2008 4647).
+(RO 2005 6585), le ch. I de l'O de l’OFSP du 7 oct. 2008 (RO 2008 4647) et le ch. I al. 1
+de l'O de l'OFSP du 13 juillet 2009, en vigueur depuis le 1er août 2009 (RO 2009 3575).
 
-11
+Jouets
 
 817.044.1
-c.
 
-Denrées alimentaires et de divers objets usuels
+c.
 
 La let. a ne s’applique pas aux jouets qui, en raison de leurs fonctions,
 dimensions, caractéristiques, propriétés ou autres éléments, ne sont manifestement pas destinés aux enfants de moins de 36 mois.
@@ -775,8 +791,6 @@ des très jeunes enfants.
 5. Jouets contenant des substances ou des préparations dangereuses
 a.
 
-12
-
 Sur le mode d’emploi des jouets contenant des substances ou des préparations dangereuses et celui des jouets chimiques (boîtes d’expériences chimiques, boîtes d’inclusion plastique, ateliers miniatures de céramiste, d’émailleur, de photographe et jouets analogues) doivent figurer:
 – une mention signalant le caractère dangereux de ces substances;
 – les précautions à prendre;
@@ -785,14 +799,15 @@ Sur le mode d’emploi des jouets contenant des substances ou des préparations 
 – une mention indiquant que le jouet doit être maintenu hors de la portée
 des très jeunes enfants.
 
-Jouets
+13
 
 817.044.1
 
+Denrées alimentaires et objets usuels
+
 b.
 
-Les jouets chimiques doivent être munis sur l’emballage, en sus des indications visées à la let. a, de la mention suivante: «Attention! Convient uniquement aux enfants de plus de … ans. A utiliser sous la surveillance d’un
-adulte». L’âge est fixé par le fabricant.
+Les jouets chimiques doivent être munis sur l’emballage, en sus des indications visées à la let. a, de la mention suivante: «Attention! Convient uniquement aux enfants de plus de … ans. A utiliser sous la surveillance d’un adulte». L’âge est fixé par le fabricant.
 
 c.
 
@@ -813,44 +828,6 @@ coudières, etc.).
 
 7. Jouets nautiques
 Les jouets nautiques visés à l’annexe 2, ch. II 1, let. e, doivent porter la mention suivante: «Attention! A n’utiliser qu’en eau peu profonde et sous surveillance».
-8.30 Jouets magnétiques
-1 Un jouet magnétique est un jouet contenant un ou plusieurs aimants ou composants
-
-magnétiques ou consistant en un ou en plusieurs aimants ou composants magnétiques.
-2 Lors de la remise au consommateur, les jouets magnétiques ou les emballages de
-jouets magnétiques contenant des aimants ou des composants magnétiques accessibles aux enfants (al. 5) et susceptibles d’être ingérés en raison de leur forme et de
-leur taille (al. 6) doivent porter un avertissement libellé comme suit:
-
-«Attention! Ce jouet contient des aimants ou des composants magnétiques. Des
-aimants collés les uns aux autres ou à un objet métallique à l’intérieur du corps
-humain peuvent entraîner des lésions graves ou mortelles. En cas d’ingestion ou
-d’inhalation d’aimants, demandez immédiatement une assistance médicale.»
-3 Les avertissements dont le libellé diffère de l’al. 2 sont admis, pour autant que le
-libellé soit équivalent, aisément compréhensible et fasse passer le même message.
-4 L’avertissement doit être clairement visible et lisible. Il doit être placé en évidence
-
-sur l’emballage ou fixé au jouet magnétique, de manière à ce qu’il soit visible pour
-le consommateur lors de l’achat.
-5 Sont réputés accessibles aux enfants les aimants et les composants magnétiques qui
-
-se détachent ou qui sont susceptibles de se détacher du jouet dans des conditions
-d’utilisation par les enfants normales ou raisonnablement prévisibles, même s’ils
-sont initialement contenus, encapsulés, encastrés ou bagués dans le jouet.
-
-30
-
-Voir aussi les disp. trans. mod. 7.10.2008, ci-devant.
-
-13
-
-817.044.1
-
-Denrées alimentaires et de divers objets usuels
-
-6 Sont réputés susceptibles d’être ingérés en raison de leur forme et de leur taille les
-
-aimants et les composants magnétiques qui pénètrent entièrement dans le cylindre
-des petites pièces défini dans la norme européenne EN 71, Partie 1 (cf. annexe 4).
 
 14
 
@@ -869,22 +846,49 @@ Titre
 Réf. JOCE
 S
 
-EN 71-1:2005+A6:
+EN 71-1:2005+A8:2009
 
 Sécurité des jouets – Partie 1: Propriétés
-mécaniques et physiques
-a)
+mécaniques et physiquesa)
 a) Dans le cas des jouets projectiles dont le bout
 est muni d’une ventouse, l’exigence énoncée
-au point 7.17.1 (b), selon laquelle le test
-de tension est effectué conformément
-au point 8.4.2.3., ne couvre pas le risque
-d’asphyxie présenté par ces jouets.
+au point 7.17.1 (b), selon laquelle le test de
+tension est effectué conformément au point
+8.4.2.3., ne couvre pas le risque d’asphyxie
+présenté par ces jouets.
 Sécurité des jouets – Partie 2: Inflammabilité
 Sécurité des jouets – Partie 3: Migration
 de certains éléments
 
+2009/C 99/04
+
+EN 71-2:2006+A1:2007
+EN 71-3:1994
+avec rectificatif AC:2002,
+amendement A1:2000
+et rectificatif AC:2000
+EN 71-4:1990
+avec amendements
+A1:1998, A2:2003 et
+A3:2007
+EN 71-5:1993
+avec amendement
+A1:2006
+EN 71-6:1994
+EN 71-7:2002
+EN 71-8:2003
+avec amendement
+A1:2006 et A2:2005
+EN 62115:2005
+
+31
+
+32
+
 2008/C 237/13
+
+2008/C 237/13
+2006/C 258/07
 
 Sécurité des jouets – Partie 4: Coffrets
 d’expériences chimiques et d’activités connexes
@@ -901,56 +905,26 @@ au doigt – Exigences et méthodes d’essai
 Sécurité des jouets – Partie 8: Balançoires,
 toboggans et jouets d’activité similaires à usage
 familial en extérieur et en intérieur
-
-2005/C 188/02
-
-EN 71-2:2006+A1:2007
-EN 71-3:1994
-avec rectificatif AC:2002,
-amendement A1:2000
-et rectificatif AC:2000
-EN 71-4:1990
-avec amendements
-A1:1998, A2:2003 et
-A3:2007
-EN 71-5:1993
-avec
-amendement A1:2006
-EN 71-6:1994
-EN 71-7:2002
-EN 71-8:2003
-avec
-amendements A1:2006,et
-A2:2005
-EN 62115:2005
-
-31
-
-32
-
-2008/C 237/13
-
-2008/C 237/13
-2006/C 258/07
-
-2006/C 258/07
-2005/C 188/02
-2005/C 188/02
-2006/C 258/07
-
-(en suspens)
 Jouets électriques – Sécurité
+(IEC 62115 + A1:2004 [modifié])
+
+2005/C 188/02
+2006/C 258/07
+2005/C 188/02
+2005/C 188/02
+2006/C 258/07
+(en suspens)
 2006/C 56/03
-(IEC 62115 avec amendement A1:2004 [modifié])
 
 Introduite par le ch. II al. 3 de l’O du DFI du 23 nov. 2005 (RO 2005 6585). Nouvelle
-teneur selon le ch. II de l’O de l’OFSP du 7 oct. 2008, en vigueur depuis le 1er nov. 2008
-(RO 2008 4647 4941).
+teneur selon le ch. I al. 2 de l’O de l’OFSP du 13 juillet 2009, en vigueur depuis le
+1er août 2009 (RO 2009 3575).
 Les normes référencées dans ce tableau sont disponibles auprès du Centre suisse
 d’information pour les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour
-(tél.: 052 224 54 54, fax: 052 224 54 74, Internet: www.snv.ch), sauf les normes électrotechniques, qui sont disponibles auprès de l’Association suisse des électriciens
-(ASE), Diffusion des normes et imprimés, Luppmenstrasse 1, 8320 Fehraltorf
-(tél.: 01 956 11 65/66, fax: 01 956 11 68, Internet: www.electrosuisse.ch).
+(tél.: 052 224 54 54, Internet: www.snv.ch), sauf les normes électrotechniques,
+qui sont disponibles auprès de l’Association suisse des électriciens (ASE),
+Diffusion des normes et imprimés, Luppmenstrasse 1, 8320 Fehraltorf
+(tél.: 01 956 11 65/66, Internet: www.electrosuisse.ch).
 
 15
 
@@ -958,4 +932,4 @@ d’information pour les règles techniques (switec), Bürglistrasse 29, 8400 Wi
 
 16
 
-Denrées alimentaires et de divers objets usuels
+Denrées alimentaires et objets usuels
