@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "755"
 title: "Strassengesetz"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/59729/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/59733/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11304"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ HTML
 
 PDF (302KB)
 
-Skizzen (508KB)
+Anhang (508KB)
 
 Tabelle der Änderungen des Strassengesetzes vom 21. März 1995 (G 1995 207)
 Nr. der
