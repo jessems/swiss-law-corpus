@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.252.1"
 title: "Ordonnance concernant le programme horaire du corps enseignant"
 lang: "fr"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/49440/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/49441/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9331"
 format: "pdf"
 ---
@@ -152,9 +152,10 @@ hebdomadaires.
 2
 
 Dans les mêmes circonstances, les enseignants au bénéfice d'un
-programme réduit touchent un traitement proportionnel, calculé sur la base
-du nombre de leçons obligatoires moins deux des enseignants à programme
-complet.
+programme à temps partiel correspondant au moins au 25 pour cent d'un
+temps plein ont droit à un allégement proportionnel équivalent. Ils bénéficient
+à cet effet d'un crédit annuel exprimé en leçons, les fractions de leçons étant
+arrondies vers le bas.3)
 Clause
 abrogatoire
 
@@ -172,10 +173,17 @@ REPUBLIQUE ET CANTON DU JURA
 La présidente : Elisabeth Baume-Schneider
 Le chancelier : Sigismond Jacquod
 
+3
+
+410.252.1
+
 1)
 2)
+3)
 
 RSJU 410.251
 RSJU 410.252.24
+Nouvelle teneur selon le ch. I de l'ordonnance du 31 mars 2009, en vigueur depuis le
+1er août 2009
 
-3
+4
