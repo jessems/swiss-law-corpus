@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/873"
 title: "Verordnung des VBS vom 6. Dezember 2007 über das Armeematerial (Armeematerialverordnung, VAMAT)"
 short: "VAMAT"
 lang: "de"
-version: "2007-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/873/20071215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-873-20071215-de-pdf-a.pdf"
+version: "2009-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/873/20090801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-873-20090801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS
 514.20
 
 (Armeematerialverordnung, VAMAT)
-vom 6. Dezember 2007 (Stand am 15. Dezember 2007)
+vom 6. Dezember 2007 (Stand am 1. August 2009)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 (VBS),
@@ -156,9 +156,7 @@ Verordnung vom 22. November 20064 über die Organisation des öffentlichen Besch
 
 c.
 
-Bedarfsträgerin: die Teilstreitkräfte und die Verwaltungseinheiten der
-Gruppe V sowie legitimierte Dritte, die Armeematerial zur Erfüllung ihrer
-Aufgaben benötigen;
+Bedarfsträgerin: die Teilstreitkräfte und die Verwaltungseinheiten der Gruppe V sowie legitimierte Dritte, die Armeematerial zur Erfüllung ihrer Aufgaben benötigen;
 
 d.
 
@@ -273,18 +271,28 @@ Koordination mit den Bedarfsträgern und der armasuisse für die Truppenversuche
 mit Armeematerial zuständig. Er erklärt das erprobte Armeematerial als truppentauglich.
 4 Das zu erprobende Armeematerial soll nach Möglichkeit der späteren Serienaus-
 
-führung entsprechen. Die technischen Erprobungen sind, soweit möglich und zweckmässig, zusammen mit den Truppenversuchen durchzuführen.
+führung entsprechen. Die technischen Erprobungen sind, soweit möglich und
+zweckmässig, zusammen mit den Truppenversuchen durchzuführen.
 5 Der Rüstungschef (RC) trifft in Absprache mit dem Chef der Armee (CdA) die
 
-Typenwahl. Bei bedeutsamen Beschaffungen erfolgt die Typenwahl im Einverständnis mit dem Chef VBS.
+Typenwahl.5
+
+5
 
 4
 
+Fassung gemäss Ziff. I der V des VBS vom 6. Juli 2009, in Kraft seit 1. Aug. 2009
+(AS 2009 3547).
+
 Armeematerialverordnung
 
-Art. 9
-
 514.20
+
+6 Bei Materialbeschaffungen im Rahmen des Rüstungsprogramms beantragt der RC
+
+in Absprache mit dem CdA dem Chef VBS die Typenwahl. Der RC vollzieht die
+Beschaffung aufgrund des getroffenen Typenentscheides.6
+Art. 9
 
 Beschaffungsreife
 
@@ -351,17 +359,23 @@ Ausbildung.
 3 Bei Vorhaben mit geringer Komplexität geht die Systemverantwortung nach der
 
 Abnahme durch die armasuisse vom PST A an die LBA über.
-4 Für komplexe, vernetzte Vorhaben im Gesamtverband oder nach vorbestimmten
 
-Kriterien, erklärt der PST A nach dem Einsatztest, ob die Operationsanforderungen
-erfüllt sind. Sind diese erfüllt, geht die Systemverantwortung vom PST A an die
-LBA über.
+6
+
+Eingefügt durch Ziff. I der V des VBS vom 6. Juli 2009, in Kraft seit 1. Aug. 2009
+(AS 2009 3547).
 
 5
 
 514.20
 
 Ausrüstung
+
+4 Für komplexe, vernetzte Vorhaben im Gesamtverband oder nach vorbestimmten
+
+Kriterien, erklärt der PST A nach dem Einsatztest, ob die Operationsanforderungen
+erfüllt sind. Sind diese erfüllt, geht die Systemverantwortung vom PST A an die
+LBA über.
 
 4. Abschnitt: Nutzung
 Art. 12
@@ -370,11 +384,12 @@ Bewirtschaftung
 
 1 Die LBA stellt im Rahmen des IPT die Bewirtschaftung des Armeematerials nach
 
-den Vorgaben für die Grundbereitschaft sowie nach betriebswirtschaftlichen
-Grundsätzen sicher, welche insbesondere die Inventarisierung, Zuteilung, Disposition, Lagerung und Instandhaltung zum Gegenstand haben.
-2 Die LBA erfasst das klassifizierte und das schutzwürdige Armeematerial in Inven-
+den Vorgaben für die Grundbereitschaft sowie nach betriebswirtschaftlichen Grundsätzen sicher, welche insbesondere die Inventarisierung, Zuteilung, Disposition,
+Lagerung und Instandhaltung zum Gegenstand haben.
+2 Die
 
-tarlisten und sorgt, soweit erforderlich, für dessen einheitliche Nummerierung.
+LBA erfasst das klassifizierte und das schutzwürdige Armeematerial in
+Inventarlisten und sorgt, soweit erforderlich, für dessen einheitliche Nummerierung.
 Art. 13
 
 Systemkonferenz
@@ -404,6 +419,8 @@ finanziellen Rahmenbedingungen aus der Nutzung genommen. Bei der Weiterverwendun
 Herstellerauflagen zu berücksichtigen.
 2 Im Rahmen der Ausserdienststellung geregelt werden:
 
+6
+
 a.
 
 die Weiterverwendung;
@@ -416,18 +433,16 @@ c.
 
 die Entsorgung.
 
+Armeematerialverordnung
+
+514.20
+
 3 Über Ausserdienststellungen von grosser Tragweite mit Auswirkungen auf die
 
 Armeeorganisation, die nicht vom Parlament verabschiedet werden müssen, entscheidet im Einzelfall der Chef VBS.
 4 In den übrigen Fällen entscheidet der CdA. Die Direktunterstellten des CdA ent-
 
 scheiden über Ausserdienststellungen von Material, das sie mit eigenen Betriebskrediten beschafft haben.
-6
-
-Armeematerialverordnung
-
-514.20
-
 5 Über die Ausserdienststellung von Erprobungsmaterial entscheidet der RC nach
 
 Rücksprache mit dem PST A.
@@ -485,6 +500,13 @@ Entsorgung
 1 Ausgeschiedenes Armeematerial, das nicht weiterverwendet oder verkauft werden
 
 kann, ist durch die armasuisse gemäss den gesetzlichen Grundlagen und unter Einhaltung der Sicherheits- und Umweltauflagen zu entsorgen.
+
+7
+
+514.20
+
+Ausrüstung
+
 2 Zwingend entsorgt werden müssen insbesondere:
 
 a.
@@ -503,12 +525,7 @@ d.
 
 aktuelle Uniformen und bezeichnete Uniformteile;
 
-7
-
-514.20
 e.
-
-Ausrüstung
 
 andere Mittel, die nur für hoheitliche Aufgaben der Armee zum Einsatz
 kommen oder für die Sicherheits- oder Informationsschutzauflagen bestehen.
@@ -558,25 +575,28 @@ VERTRAULICH klassifiziert werden muss, jedoch aufgrund von Herstellervorgaben od
 2 Die Zuweisung des Armeematerials zu einer Schutzstufe muss nicht mit der Klas-
 
 sifizierung der dazugehörigen Informationen übereinstimmen.
-Art. 22
-
-Behandlungsgrundsätze
-
-1 Klassifiziertes und schutzwürdiges Armeematerial darf nur jenen Personen zu-
-
-gänglich gemacht werden, die dieses Material für die Auftragserfüllung unbedingt
-benötigen. Sofern Armeematerial nummeriert ist, darf dieses nur mit Nummernkontrolle gegen Unterschrift ab-, weiter- oder zurückgegeben werden.
-2 GEHEIM
-
-klassifiziertes Armeematerial darf überdies nur Personen zugänglich
-gemacht werden, denen nach absolvierter Personensicherheitsprüfung eine positive
-Risikoverfügung ausgestellt wurde.
 
 8
 
 Armeematerialverordnung
 
+Art. 22
+
 514.20
+
+Behandlungsgrundsätze
+
+1 Klassifiziertes
+
+und schutzwürdiges Armeematerial darf nur jenen Personen
+zugänglich gemacht werden, die dieses Material für die Auftragserfüllung unbedingt
+benötigen. Sofern Armeematerial nummeriert ist, darf dieses nur mit Nummernkontrolle gegen Unterschrift ab-, weiter- oder zurückgegeben werden.
+
+2 GEHEIM
+
+klassifiziertes Armeematerial darf überdies nur Personen zugänglich
+gemacht werden, denen nach absolvierter Personensicherheitsprüfung eine positive
+Risikoverfügung ausgestellt wurde.
 
 3 Der Zugang ist wenn möglich auf Teile des Materials zu beschränken. Er ist so
 
@@ -613,8 +633,7 @@ zu bewachen.
 6 Die
 
 Zuweisung der diebstahlsicheren Räume und der Sicherheitsräume erfolgt
-durch den jeweiligen Koordinationsabschnitt. Diebstahlsichere Räume müssen
-täglich durch mehrere Ronden oder durch technische Mittel überwacht werden.
+durch den jeweiligen Koordinationsabschnitt. Diebstahlsichere Räume müssen täglich durch mehrere Ronden oder durch technische Mittel überwacht werden.
 Art. 23
 
 Behandlungsvorschriften
@@ -659,6 +678,11 @@ die Instandhaltung;
 i.
 
 die Zugangsberechtigung;
+9
+
+514.20
+
+Ausrüstung
 
 j.
 
@@ -672,12 +696,7 @@ l.
 
 die Kontrolle der Einhaltung der Vorschriften.
 
-9
-
-514.20
 Art. 24
-
-Ausrüstung
 
 Mitnahme von klassifiziertem Armeematerial ins Ausland
 
@@ -719,8 +738,8 @@ Art. 25
 
 Verantwortung für die Einhaltung der Vorschriften
 
-Wer zu klassifiziertem Armeematerial Zugang hat, ist verantwortlich für die Einhaltung der Zugangs- und Behandlungsvorschriften. Dies gilt insbesondere auch für den
-Beizug von Hilfspersonen.
+Wer zu klassifiziertem Armeematerial Zugang hat, ist verantwortlich für die Einhaltung der Zugangs- und Behandlungsvorschriften. Dies gilt insbesondere auch für
+den Beizug von Hilfspersonen.
 Art. 26
 
 Melden von Verlust, Missbrauch oder Gefährdung
@@ -736,7 +755,14 @@ Grundsatz
 Armeematerial wird über verpflichtungskreditgesteuerte und finanzierungswirksame
 Beschaffungskredite Verteidigung sowie die jeweiligen Sachkredite, namentlich den
 Sachkredit IKT, budgetiert.
+
+10
+
+Armeematerialverordnung
+
 Art. 28
+
+514.20
 
 Projektierung, Erprobung und Beschaffungsvorbereitung
 
@@ -744,16 +770,10 @@ In das Budget für die Projektierung, Erprobung und Beschaffungsvorbereitung
 (PEB) sind aufzunehmen:
 a.
 
-10
-
 Armeematerial, für das die Beschaffungsreife erreicht und das über die in
 den nachfolgenden Artikeln beschriebenen Budgets beschafft werden soll;
 
-Armeematerialverordnung
-
 b.
-
-514.20
 
 materielle Bedürfnisse, die konzeptionell abgestützt, in militärischen Anforderungen definiert und in der Master- und Rüstungsplanung ausgewiesen
 sind.
@@ -796,6 +816,9 @@ Ausbildungsmunition und Munitionsbewirtschaftung
 1 In das Budget Ausbildungsmunition und Munitionsbewirtschaftung (AMB) sind
 
 aufzunehmen:
+
+7
+
 a.
 
 Munition, die für den Einsatz oder die Ausbildung neu oder wieder beschafft
@@ -803,8 +826,7 @@ werden muss;
 
 b.
 
-Munition, die im Rahmen der waffenspezifischen Konzepte überwacht,
-revidiert und bevorratet wird;
+Munition, die im Rahmen der waffenspezifischen Konzepte überwacht, revidiert und bevorratet wird;
 
 c.
 
@@ -813,16 +835,9 @@ Armeematerial, das ausser Dienst gestellt wird;
 d.
 
 Munition für das Schiesswesen ausser Dienst, die als Ausnahme von der in
-Artikel 31 des Finanzhaushaltgesetzes vom 7. Oktober 20055 verlangten
+Artikel 31 des Finanzhaushaltgesetzes vom 7. Oktober 20057 verlangten
 Bruttodarstellung gegen Verrechung zur Verfügung gestellt wird und deren
 Erlös im AMB aufwandvermindernd vereinnahmt wird.
-
-2 Die im AMB enthaltenen Ausgaben für die Entsorgung dürfen als Ausnahme von
-
-der in Artikel 31 des Finanzhaushaltgesetzes vom 7. Oktober 2005 verlangten Bruttodarstellung mit den Einnahmen aus dem Verkauf von Armeematerial verrechnet
-werden.
-
-5
 
 SR 611.0
 
@@ -832,6 +847,10 @@ SR 611.0
 
 Ausrüstung
 
+2 Die im AMB enthaltenen Ausgaben für die Entsorgung dürfen als Ausnahme von
+
+der in Artikel 31 des Finanzhaushaltgesetzes verlangten Bruttodarstellung mit den
+Einnahmen aus dem Verkauf von Armeematerial verrechnet werden.
 Art. 32
 
 Ersatzmaterial und Instandhaltung
@@ -883,44 +902,48 @@ Vollzug
 Die Gruppe V und die armasuisse vollziehen diese Verordnung. Sie regeln die
 Zusammenarbeit und erlassen bei Bedarf Ausführungsbestimmungen in Form von
 Weisungen.
-Art. 35
+Art. 358
 
 Aufhebung bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
 
-6
-7
 8
+9
+10
 
 12
 
 a.
 
-Verordnung vom 1. Mai 19906 über den Schutz von Armeematerial;
+Verordnung vom 25. April 19869 über die Beschaffung von Armeematerial;
 
 b.
 
-Vorschriften des Rüstungsausschusses vom 30. August 19887 über die
-Liquidation von Armeematerial;
+Verordnung vom 1. Mai 199010 über den Schutz von Armeematerial;
 
-c.
-
-Planungsverordnung des Eidgenössischen Militärdepartements vom 30. September 19828.
-
+AS 2008 547
+[AS 1986 910]
 [AS 1990 893, 1996 395]
-In der AS nicht publiziert.
-In der AS nicht publiziert.
 
 Armeematerialverordnung
 
-Art. 36
-
 514.20
+
+c.
+
+Vorschriften des Rüstungsausschusses vom 30. August 198811 über die
+Liquidation von Armeematerial;
+
+d.
+
+Planungsverordnung des Eidgenössischen Militärdepartements vom 30. September 198212.
+
+Art. 36
 
 Änderung bisherigen Rechts
 
-Die Verordnung des VBS vom 9. Dezember 20039 über die persönliche Ausrüstung
+Die Verordnung des VBS vom 9. Dezember 200313 über die persönliche Ausrüstung
 der Armeeangehörigen wird wie folgt geändert:
 Art. 1 Abs. 1 Bst. c
 ...
@@ -936,8 +959,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 15. Dezember 2007 in Kraft.
 
-9
+11
+12
+13
 
+In der AS nicht publiziert.
+In der AS nicht publiziert.
 SR 514.101. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 13
@@ -956,8 +983,8 @@ Anhang 1
 a.
 
 Änderung von Armeematerial:
-1. technische Änderungen mit dem Zweck, die Einsatz- oder Ausbildungswirksamkeit zu erhalten oder zu verbessern, die Sicherheit zu
-gewährleisten oder den laufenden Betriebs- oder Instandhaltungsaufwand zu vermindern,
+1. technische Änderungen mit dem Zweck, die Einsatz- oder Ausbildungswirksamkeit zu erhalten oder zu verbessern, die Sicherheit zu gewährleisten oder den laufenden Betriebs- oder Instandhaltungsaufwand zu
+vermindern,
 2. technische Vereinheitlichungen;
 
 b.
@@ -965,15 +992,14 @@ b.
 Armeematerial für die Nachwelt:
 In der Regel ausser Dienst gestelltes und als erhaltenswertes Kulturgut qualifiziertes Armeematerial. Die Sammlung historisches Armeematerial umfasst
 Gegenstände und Dokumente, welche die technische und historische Entwicklung der Armee und ihres Materials nachvollziehbar darstellen. Sie ist
-interessierten Personen zugänglich, wird professionell instandgehalten und
+interessierten Personen zugänglich, wird professionell instand gehalten und
 wissenschaftlich betreut;
 
 c.
 
 Ausserdienststellung:
 Ausscheidung von Armeematerial aus dem militärischen Inventar unter Festlegung der Weiterverwendung, der Zuführung zur Sammlung historisches
-Armeematerial, des Verkaufs oder der Entsorgung von nicht mehr
-benötigtem Armeematerial;
+Armeematerial, des Verkaufs oder der Entsorgung von nicht mehr benötigtem Armeematerial;
 
 d.
 
@@ -1018,7 +1044,7 @@ Armeematerial;
 
 j.
 
-Integriertes Projektteam (IPT):
+IPT:
 Das integrierte Projektteam besteht aus den Vertretern von Auftraggeberin,
 Auftragnehmerin, Bedarfsträgerinnen und Leistungserbringerinnen, die über
 die Projektphasen hinweg ein System über den Lebensweg steuern;
@@ -1132,10 +1158,9 @@ g.
 Unter Verschluss:
 Nicht frei zugänglich und abgeschlossen.
 
-514.20
-
 Armeematerialverordnung
 
+514.20
 Anhang 2
 (Art. 5 Abs. 2)
 
@@ -1163,7 +1188,7 @@ setzt sich minimal aus Vertretern der Auftraggeberin, der Auftragnehmerin,
 der Bedarfsträgerinnen und Leistungserbringerinnen zusammen. Der CdA
 bestimmt die Vertreter sowie den Vorsitz nach Rücksprache mit dem RC.
 
-2. Der Planungsstab der Armee (PST A) als Auftraggeberin:
+2. Der PST A als Auftraggeberin:
 a.
 
 erstellt im Rahmen der Militärischen Gesamtplanung und in Zusammenarbeit mit den Verwaltungseinheiten der Gruppe V sowie im Einvernehmen
@@ -1204,7 +1229,7 @@ Ausrüstung
 
 f.
 
-erklärt die Truppentauglichkeit für Armeematerial und genehmigt das zwischen der FUB und der LBA vereinbarte IKT-Basis- und AnwendungsService-Level-Agreement;
+erklärt die Truppentauglichkeit für Armeematerial und genehmigt das zwischen der FUB und der LBA vereinbarte IKT-Basis- und Anwendungs-Service-Level-Agreement;
 
 g.
 
@@ -1228,8 +1253,7 @@ legt in Zusammenarbeit mit den Verwaltungseinheiten der Gruppe V, der
 armasuisse sowie der IOS fest, welches Armeematerial als schutzwürdig zu
 bezeichnen ist.
 
-3. Die Logistikbasis der Armee (LBA) als Auftraggeberin
-und Leistungserbringerin:
+3. Die LBA als Auftraggeberin und Leistungserbringerin:
 
 18
 
@@ -1281,8 +1305,7 @@ Armeematerialverordnung
 
 514.20
 
-4. Die Führungsunterstützungsbasis (FUB) als zentrale
-Leistungserbringerin Informatik VBS:
+4. Die FUB als zentrale Leistungserbringerin Informatik VBS:
 a.
 
 stellt den Betrieb der bezeichneten IKT-Systeme, die technische Systembetreuung (IKT-Plattform) und die einsatzrelevante Instandhaltung der truppenfernen Systeme sicher;
@@ -1342,21 +1365,20 @@ Beschaffung und Entsorgung für die Gruppe V und Dritte sicher und orientiert di
 Der RC kann im Rahmen des Beschaffungsprozesses die Rüstungskommission als
 Konsultativorgan beiziehen.
 
-19
-
-514.20
-
-Ausrüstung
-
 6. Die Teilstreitkräfte (TSK), die Verwaltungseinheiten der Gruppe V
 sowie legitimierte Dritte als Bedarfsträgerinnen:
-
-20
-
 a.
 
 bringen in Abstimmung mit den Bedürfnissen der Truppe ihre mittelfristigen
 Bedürfnisse in die Master- und Vorhabenplanung ein;
+
+19
+
+514.20
+
+20
+
+Ausrüstung
 
 b.
 
