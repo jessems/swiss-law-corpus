@@ -3,446 +3,300 @@ jurisdiction: "ZG"
 number: "416.211"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/102052/de"
+version: "2009-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/416.211/versions/393/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19824"
-format: "pdf"
+format: "lexwork"
 ---
 
 416.211
 
-Verordnung zum Gesetz über Ausbildungsbeiträge
-vom 7. August 19841)
+Verordnung<br>zum Gesetz über Ausbildungsbeiträge
+
+Vom 7. August 1984 (Stand 1. August 2009)
+
 Der Regierungsrat des Kantons Zug,
-gestützt auf § 18 des Gesetzes über Ausbildungsbeiträge vom 3. Mai 19842),
+
+gestützt auf § 18 des Gesetzes über Ausbildungsbeiträge vom 3. Mai 1984[^1],
+
 beschliesst:
-1. Abschnitt
-Die Organe und ihre Aufgaben
-§ 13)
-Direktion für Bildung und Kultur
-Die Direktion für Bildung und Kultur entscheidet nach den Bestimmungen des Gesetzes über Ausbildungsbeiträge (AusbG) sowie dieser Verordnung (AusbV) über die Gewährung von Stipendien und Darlehen.
-§ 23)
-Stipendienstelle
-Die Stipendienstelle hat folgende Aufgaben:
-a) Beratung von Bewerbern oder ihrer gesetzlichen Vertreter;
-b) Bearbeitung der eingereichten Gesuche;
-c) …
-d) Rechnungsführung;
-e) …
-f) regelmässige Information der Öffentlichkeit über die Möglichkeiten der
-Gewährung von Beiträgen sowie die Termine für die Einreichung der Gesuche.
-§ 34)
-GS 22, 501
-BGS 416.21
-Fassung gemäss Änderung vom 12. Dez. 2006 (GS 28, 937); in Kraft am 1. Jan. 2007.
-4)
-Aufgehoben durch Änderung vom 12. Dez. 2006.
-1)
-2)
-3)
 
-1
-2. A. – 1. 1. 2008 – 3
+# 1. Die Organe und ihre Aufgaben
 
-416.211
-2. Abschnitt
-Verfahren
-§4
-Bewerbung
-1
-Beiträge werden nur auf Gesuch hin gewährt.
-2
-Der Bewerber hat jährlich sowie bei Beginn einer neuen Ausbildungsstufe auf dem amtlichen Formular zusammen mit den erforderlichen Unterlagen ein Gesuch an die Stipendienstelle einzureichen. Die Beschaffung der
-verlangten Unterlagen ist Sache des Bewerbers.1)
-3
-Die Anmeldungen sind bis spätestens vier Wochen nach Ausbildungsbeginn einzureichen. Andernfalls erfolgt die Auszahlung nur noch für den Rest
-des laufenden Ausbildungsjahres.2)
-§5
-Entscheid
-1
-Der Entscheid über das eingereichte Gesuch wird dem Bewerber bzw.
-seinem gesetzlichen Vertreter schriftlich mitgeteilt.
-2
-Die Beiträge werden jeweils für ein ganzes Ausbildungsjahr oder Teile
-davon zugesichert.
-§6
-Auszahlung
-1
-Die Auszahlung der Stipendien erfolgt in der Regel nach Vorlage aller
-zur Auszahlung notwendigen Unterlagen am Ende eines Semesters.
-2
-Die Darlehen werden aufgrund eines Darlehensvertrages ausbezahlt.
-3
-Bewilligte Beiträge, die nicht spätestens 2 Monate nach Beendigung des
-Ausbildungsjahres, für das sie bestimmt sind, abgerufen werden, verfallen.
+###### § 1 \* Direktion für Bildung und Kultur
 
-3. Abschnitt
-Beitragsgewährung
-§7
-Beitragsbegrenzung
-1
-Ein Stipendium beträgt pro Jahr minimal Fr. 300.– und maximal
-Fr. 14 000.– für Ledige bzw. Fr. 20 000.– für Verheiratete, Personen in eingetragener Partnerschaft sowie Alleinstehende mit Kindern.3)
-Fassung gemäss Änderung vom 12. Dez. 2006 (GS 28, 937); in Kraft am 1. Jan. 2007.
-Fassung gemäss Änderung vom 24. Sept. 2002 (GS 27, 511); in Kraft am 1. Aug. 2002.
-3)
-Fassung gemäss Änderung vom 2. Okt. 2007 (GS 29, 349); in Kraft am 1. Jan. 2008.
-1)
-2)
+<sup>1</sup> Die Direktion für Bildung und Kultur entscheidet nach den Bestimmungen des Gesetzes über Ausbildungsbeiträge (AusbG) sowie dieser Verordnung (AusbV) über die Gewährung von Stipendien und Darlehen.
 
-2
+###### § 2 \* Stipendienstelle
 
-416.211
-2
-Ein Darlehen beträgt maximal Fr. 8 000.– pro Jahr bzw. Fr. 40 000.– für
-die gesamte Ausbildung.
-3
-Ein Darlehen beträgt maximal Fr. 22 000.– pro Jahr bzw. Fr. 60 000.– für
-die gesamte Ausbildung, sofern der Bewerber1)
-a) sich in Weiterbildung oder Zweitausbildung befindet und
-b) durch regelmässige Erwerbstätigkeit während mindestens zwei Jahren
-eine finanzielle Unabhängigkeit erlangt hat und
-c) nur ein Darlehen beantragt oder wenn aufgrund der Berechnung kein
-Stipendium möglich ist.
-4
-Darlehen können bis zu einer Zahl von 50 Minuspunkten gewährt werden.
-5
-In Härtefällen kann die Direktion für Bildung und Kultur dem Regierungsrat höhere Beiträge beantragen.2)
+<sup>1</sup> Die Stipendienstelle hat folgende Aufgaben:
 
-§8
-Aufteilung der Beiträge in Darlehen und Stipendien
-1
-Für die Erstausbildung, Weiterbildung und Zweitausbildung wird vorbehältlich von Abs. 2 und 3 der berechnete Beitrag vollumfänglich als Stipendium bewilligt. Sofern der Bedarf nachgewiesen ist, kann die Direktion für
-Bildung und Kultur zusätzlich ein Darlehen gewähren.
-2
-Für die Zweitausbildung (inkl. Ausbildung auf dem zweiten Bildungsweg) werden Darlehen und Stipendien erst ab dem dritten Semester gewährt.
-Eine Zweitausbildung liegt vor, wenn jemand bereits über eine abgeschlossene Ausbildung auf derselben Bildungsstufe verfügt, diese jedoch für die neue
-Ausbildung nicht zwingend vorausgesetzt ist.
+- a) Beratung von Bewerbern oder ihrer gesetzlichen Vertreter;
+- b) Bearbeitung der eingereichten Gesuche;
+- c) Rechnungsführung;
+- d) regelmässige Information der Öffentlichkeit über die Möglichkeiten der Gewährung von Beiträgen sowie die Termine für die Einreichung der Gesuche.
+
+###### § 3 \* …
+
+# 2. Verfahren
+
+###### § 4 Bewerbung
+
+<sup>1</sup> Beiträge werden nur auf Gesuch hin gewährt.
+
+<sup>2</sup> Der Bewerber hat jährlich sowie bei Beginn einer neuen Ausbildungsstufe auf dem amtlichen Formular zusammen mit den erforderlichen Unterlagen ein Gesuch an die Stipendienstelle einzureichen. Die Beschaffung der verlangten Unterlagen ist Sache des Bewerbers. \*
+
+<sup>3</sup> Die Anmeldungen sind bis spätestens vier Wochen nach Ausbildungsbeginn einzureichen. Andernfalls erfolgt die Auszahlung nur noch für den Rest des laufenden Ausbildungsjahres. \*
+
+<sup>4</sup> … \*
+
+###### § 5 Entscheid
+
+<sup>1</sup> Der Entscheid über das eingereichte Gesuch wird dem Bewerber bzw. seinem gesetzlichen Vertreter schriftlich mitgeteilt.
+
+<sup>2</sup> Die Beiträge werden jeweils für ein ganzes Ausbildungsjahr oder Teile davon zugesichert.
+
+###### § 6 Auszahlung
+
+<sup>1</sup> Die Auszahlung der Stipendien erfolgt in der Regel nach Vorlage aller zur Auszahlung notwendigen Unterlagen am Ende eines Semesters.
+
+<sup>2</sup> Die Darlehen werden aufgrund eines Darlehensvertrages ausbezahlt.
+
+<sup>3</sup> Bewilligte Beiträge, die nicht spätestens 2 Monate nach Beendigung des Ausbildungsjahres, für das sie bestimmt sind, abgerufen werden, verfallen.
+
+# 3. Beitragsgewährung
+
+###### § 7 \* Beitragsbegrenzung
+
+<sup>1</sup> Ein Stipendium beträgt pro Jahr minimal Fr. 300.– und maximal Fr. 15 000.– für Ledige bzw. Fr. 21 000.– für Verheiratete, Personen in eingetragener Partnerschaft sowie Alleinstehende mit Kindern. \*
+
+<sup>2</sup> Ein Darlehen beträgt maximal Fr. 8 000.– pro Jahr bzw. Fr. 40 000.– für die gesamte Ausbildung.
+
+<sup>3</sup> Ein Darlehen beträgt maximal Fr. 22 000.– pro Jahr bzw. Fr. 60 000.– für die gesamte Ausbildung, sofern der Bewerber \*
+
+- a) sich in Weiterbildung oder Zweitausbildung befindet und
+- b) durch regelmässige Erwerbstätigkeit während mindestens zwei Jahren eine finanzielle Unabhängigkeit erlangt hat und
+- c) nur ein Darlehen beantragt oder wenn aufgrund der Berechnung kein Stipendium möglich ist.
+
+<sup>4</sup> Darlehen können bis zu einer Zahl von 50 Minuspunkten gewährt werden.
+
+<sup>5</sup> In Härtefällen kann die Direktion für Bildung und Kultur dem Regierungsrat höhere Beiträge beantragen. \*
+
+###### § 8 Aufteilung der Beiträge in Darlehen und Stipendien
+
+<sup>1</sup> Für die Erstausbildung, Weiterbildung und Zweitausbildung wird vorbehältlich von Abs. 2 und 3 der berechnete Beitrag vollumfänglich als Stipendium bewilligt. Sofern der Bedarf nachgewiesen ist, kann die Direktion für Bildung und Kultur zusätzlich ein Darlehen gewähren.
+
+<sup>2</sup> Für die Zweitausbildung (inkl. Ausbildung auf dem zweiten Bildungsweg) werden Darlehen und Stipendien erst ab dem dritten Semester gewährt. Eine Zweitausbildung liegt vor, wenn jemand bereits über eine abgeschlossene Ausbildung auf derselben Bildungsstufe verfügt, diese jedoch für die neue Ausbildung nicht zwingend vorausgesetzt ist.
+
 Von dieser Regelung ausgenommen sind:
-a) die Berufsmatura;
-b) das Masterstudium an Hochschulen als Fortsetzung eines Bachelorstudiums;
-c) eine Ausbildung, die weniger als drei Semester dauert;
-d) eine Ausbildung, die nach einem längeren Unterbruch zur Erfüllung von
-Familienpflichten dem Wiedereinstieg dient, oder die auf äusseren Umständen wie Krankheit, Invalidität oder Arbeitslosigkeit beruht, soweit
-nicht Leistungen der Sozial-, Kranken- und Unfallversicherung oder anderer Dritter erbracht werden.
-3
-Für eine zweite Hochschul- oder Fachhochschulausbildung sind nur
-Darlehen, in den Fällen von Abs. 2 Bst. d auch Stipendien möglich.
-4
-Die Finanzierung einer Drittausbildung oder eines Studienganges nach
-einem Fachhochschul- oder Universitätsabschluss (z. B. Nachdiplomstudium,
-Executive Masterprogramm) ist Sache des Studierenden.
-1)
-2)
 
-Fassung gemäss Änderung vom 24. Sept. 2002 (GS 27, 511); in Kraft am 1. Aug. 2002.
-Fassung gemäss Änderung vom 12. Dez. 2006 (GS 28, 937); in Kraft am 1. Jan. 2007.
+- a) die Berufsmatura;
+- b) das Masterstudium an Hochschulen als Fortsetzung eines Bachelorstudiums;
+- c) eine Ausbildung, die weniger als drei Semester dauert;
+- d) eine Ausbildung, die nach einem längeren Unterbruch zur Erfüllung von Familienpflichten dem Wiedereinstieg dient, oder die auf äusseren Umständen wie Krankheit, Invalidität oder Arbeitslosigkeit beruht, soweit nicht Leistungen der Sozial-, Kranken- und Unfallversicherung oder anderer Dritter erbracht werden.
 
-3
-2. A. – 1. 1. 2008 – 3
+<sup>3</sup> Für eine zweite Hochschul- oder Fachhochschulausbildung sind nur Darlehen, in den Fällen von Abs. 2 Bst. d auch Stipendien möglich.
 
-416.211
-5
-Wenn die ordentliche Ausbildungsdauer überschritten ist, die Direktion
-für Bildung und Kultur aber ausnahmsweise einen Beitrag bewilligt, so wird
-der berechnete Betrag nur zur Hälfte als Stipendium gewährt.1)
-6
-Sofern die notwendigen Unterlagen noch nicht beigebracht sind, kann
-bis zu deren Vorliegen höchstens ein Darlehen gewährt werden.
+<sup>4</sup> Die Finanzierung einer Drittausbildung oder eines Studienganges nach einem Fachhochschul- oder Universitätsabschluss (z.B. Nachdiplomstudium, Executive Masterprogramm) ist Sache des Studierenden.
 
-§9
-Verzinsung und Rückzahlung von Darlehen
-1
-Darlehen sind mit Wirkung ab 1. Januar des auf den Abschluss der Ausbildung folgenden Jahres zu verzinsen. Der Zinsfuss ist gleich dem jeweiligen Zinssatz für Sparkonten der Zuger Kantonalbank (Stichtag: 31. Dezember). In Härtefällen kann die Direktion für Bildung und Kultur diese Bedingungen ändern.1)
-2
-Spätestens fünf Jahre nach abgeschlossener Ausbildung beginnt die
-Rückzahlungspflicht des Schuldners, wobei das Darlehen in der Regel innert
-weiterer fünf Jahre zurückbezahlt sein muss. In Härtefällen kann die Direktion für Bildung und Kultur die Rückzahlungsfrist erstrecken oder dem Regierungsrat beantragen, auf die Rückzahlung zu verzichten.
-§ 102)
-Anerkannte Ausbildungen
-1
-Beitragsberechtigt sind die nachstehend aufgeführten Ausbildungen der
-Kategorien A – D, sofern deren Abschlüsse im Rahmen der Bundesgesetzgebung oder der Interkantonalen Vereinbarung über die Anerkennung von
-Ausbildungsabschlüssen anerkannt sind.
-Kategorie A
-Oberstufe in Sonderfällen, Schulen und Lehrgänge nach der obligatorischen
-Schulzeit, die auf eine nachfolgende Berufsausbildung vorbereiten (10.
-Schuljahr, Berufsvorbereitungsschulen, etc.), Berufspraktika, Berufslehren,
-lehrbegleitende Berufsmatura, Gesundheits- und Krankenpflegeberufe mit
-Ausbildungsvertrag
-Kategorie B
-Berufslehren in Lehrwerkstätten, Vollzeitberufsschulen (medizinische Praxisassistentin, Informatiker, etc.), Mittelschulen (Fachmittelschulen, Wirtschaftsmittelschulen, Gymnasien), Lehrerbildung an Lehrerseminaren, Landwirtschaftliche Fachschulen1)
+<sup>5</sup> Wenn die ordentliche Ausbildungsdauer überschritten ist, die Direktion für Bildung und Kultur aber ausnahmsweise einen Beitrag bewilligt, so wird der berechnete Betrag nur zur Hälfte als Stipendium gewährt. \*
 
-1)
-2)
+<sup>6</sup> Sofern die notwendigen Unterlagen noch nicht beigebracht sind, kann bis zu deren Vorliegen höchstens ein Darlehen gewährt werden.
 
-4
+###### § 9 Verzinsung und Rückzahlung von Darlehen
 
-Fassung gemäss Änderung vom 12. Dez. 2006 (GS 28, 937); in Kraft am 1. Jan. 2007.
-Fassung gemäss Änderung vom 24. Sept. 2002 (GS 27, 511); in Kraft am 1. Aug. 2002.
+<sup>1</sup> Darlehen sind mit Wirkung ab 1. Januar des auf den Abschluss der Ausbildung folgenden Jahres zu verzinsen. Der Zinsfuss ist gleich dem jeweiligen Zinssatz für Sparkonten der Zuger Kantonalbank (Stichtag: 31. Dezember). In Härtefällen kann die Direktion für Bildung und Kultur diese Bedingungen ändern. \*
 
-416.211
-Kategorie C
-Berufsmatura nach Berufsausbildung und Maturitätsschulen für Erwachsene,
-medizinische und therapeutische Ausbildungen (Physiotherapie, Aktivierungstherapie, Ergotherapie, Ernährungsberatung, Naturheilkunde, Homöopathie, etc.), berufliche Weiterbildung (Zusatzqualifikationen, Vorbereitungslehrgänge auf eidgenössische Berufsprüfungen oder höhere Fachprüfungen,
-Lehrgänge an anerkannten höheren Fachschulen, etc.)
-Kategorie D
-Diplomstudiengänge an Pädagogischen Hochschulen, Fachhochschulen und
-Universitäten
-2
-Ausbildungen, die weniger als ein Jahr dauern, sind mit Ausnahme der
-Vorbereitungslehrgänge auf eidgenössische Berufsprüfungen oder höhere
-Fachprüfungen nicht beitragsberechtigt.
-3
-Die Direktion für Bildung und Kultur kann weitere Ausbildungen anerkennen, wenn das Ausbildungsziel und die -inhalte sowie die Anforderungen
-und das Aufnahmeverfahren klar strukturiert und umschrieben sind. Die Ausbildung muss mindestens 200 Lektionen umfassen und von einem Berufsverband anerkannt sein. Die Zuteilung in die entsprechende Ausbildungskategorie ist Sache der Direktion für Bildung und Kultur.1)
-§ 11
-Ordentliche Ausbildungsdauer
-Als ordentliche Ausbildungsdauer gilt die normalerweise für die gewählte Ausbildung benötigte Ausbildungsdauer zuzüglich zwei Semester.
+<sup>2</sup> Spätestens fünf Jahre nach abgeschlossener Ausbildung beginnt die Rückzahlungspflicht des Schuldners, wobei das Darlehen in der Regel innert weiterer fünf Jahre zurückbezahlt sein muss. In Härtefällen kann die Direktion für Bildung und Kultur die Rückzahlungsfrist erstrecken oder dem Regierungsrat beantragen, auf die Rückzahlung zu verzichten.
 
-4. Abschnitt
-Berechnungsgrundsätze
-§ 12
-Grundlagen
-Für die Berechnung des Ausbildungsbeitrages wird von folgenden Grundlagen ausgegangen:
-1. Bei ledigen Bewerbern in Erstausbildung oder Weiterbildung bis zum erfüllten 25. Altersjahr und bei Verheirateten bis zum erfüllten 25. Altersjahr
-100 %
-– Elterneinkommen
-– Bewerbereinkommen
-während der Ausbildungszeit
-100 %
-1)
+###### § 10 \* Anerkannte Ausbildungen
 
-Fassung gemäss Änderung vom 12. Dez. 2006 (GS 28, 937); in Kraft am 1. Jan. 2007.
+<sup>1</sup> Beitragsberechtigt sind die nachstehend aufgeführten Ausbildungen der Kategorien A – D, sofern deren Abschlüsse im Rahmen der Bundesgesetzgebung oder der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen anerkannt sind.
 
-5
-2. A. – 1. 1. 2008 – 3
+- a) Kategorie A: Oberstufe in Sonderfällen, Schulen und Lehrgänge nach der obligatorischen Schulzeit, die auf eine nachfolgende Berufsausbildung vorbereiten (10. Schuljahr, Berufsvorbereitungsschulen, etc.), Berufspraktika, Berufslehren, lehrbegleitende Berufsmatura, Gesundheits- und Krankenpflegeberufe mit Ausbildungsvertrag
+- b) \* Kategorie B: Berufslehren in Lehrwerkstätten, Vollzeitberufsschulen (medizinische Praxisassistentin, Informatiker, etc.), Mittelschulen (Fachmittelschulen, Wirtschaftsmittelschulen, Gymnasien), Lehrerbildung an Lehrerseminaren, Landwirtschaftliche Fachschulen
+- c) Kategorie C: Berufsmatura nach Berufsausbildung und Maturitätsschulen für Erwachsene, medizinische und therapeutische Ausbildungen (Physiotherapie, Aktivierungstherapie, Ergotherapie, Ernährungsberatung, Naturheilkunde, Homöopathie, etc.), berufliche Weiterbildung (Zusatzqualifikationen, Vorbereitungslehrgänge auf eidgenössische Berufsprüfungen oder höhere Fachprüfungen, Lehrgänge an anerkannten höheren Fachschulen, etc.)
+- d) Kategorie D: Diplomstudiengänge an Pädagogischen Hochschulen, Fachhochschulen und Universitäten
 
-416.211
-– Einkommen des
-Ehegatten
-– Elternvermögen
-– Bewerbervermögen
-– Vermögen des
-Ehegatten
+<sup>2</sup> Ausbildungen, die weniger als ein Jahr dauern, sind mit Ausnahme der Vorbereitungslehrgänge auf eidgenössische Berufsprüfungen oder höhere Fachprüfungen nicht beitragsberechtigt.
 
-80 %
-100 %
+<sup>3</sup> Die Direktion für Bildung und Kultur kann weitere Ausbildungen anerkennen, wenn das Ausbildungsziel und die -inhalte sowie die Anforderungen und das Aufnahmeverfahren klar strukturiert und umschrieben sind. Die Ausbildung muss mindestens 200 Lektionen umfassen und von einem Berufsverband anerkannt sein. Die Zuteilung in die entsprechende Ausbildungskategorie ist Sache der Direktion für Bildung und Kultur. \*
 
-nach Abzug des Freibetrages
-gemäss § 13 Ziff. 2
+###### § 11 Ordentliche Ausbildungsdauer
 
-100 %
-80 %
+<sup>1</sup> Als ordentliche Ausbildungsdauer gilt die normalerweise für die gewählte Ausbildung benötigte Ausbildungsdauer zuzüglich zwei Semester.
 
-2. Bei ledigen Bewerbern in Zweitausbildung oder Weiterbildung nach
-erfülltem 25. Altersjahr sowie bei verheirateten Bewerbern nach dem
-25. Altersjahr
-– Elterneinkommen
-– Bewerbereinkommen
-während der Ausbildungszeit
-– Einkommen des
-Ehegatten
-– Elternvermögen
-– Bewerbervermögen
-– Vermögen des
-Ehegatten
+# 4. Berechnungsgrundsätze
 
-100 %
+###### § 12 \* Grundlagen
 
-mit dem Betrag, der Fr. 25 000.–
-übersteigt
+<sup>1</sup> Für die Berechnung des Ausbildungsbeitrages wird von folgenden Grundlagen ausgegangen:
 
-100 %
-80 %
-50 %
+- 1. Bei ledigen Bewerbern in Erstausbildung oder Weiterbildung bis zum erfüllten 25. Altersjahr und bei Verheirateten bis zum erfüllten 25. Altersjahr
+  -  Elterneinkommen: 100 %
+  -  Bewerbereinkommen während der Ausbildungszeit: 100 %
+  -  Einkommen des Ehegatten: 80 %
+  -  Elternvermögen: 100 % nach Abzug des Freibetrages gemäss § 13 Ziff. 2
+  -  Bewerbervermögen: 100 %
+  -  Vermögen des Ehegatten: 80 %
+- 2. Bei ledigen Bewerbern in Zweitausbildung oder Weiterbildung nach erfülltem 25. Altersjahr sowie bei verheirateten Bewerbern nach dem 25. Altersjahr
+  -  Elterneinkommen: 100 % mit dem Betrag, der Fr. 25 000.– übersteigt
+  -  Bewerbereinkommen während der Ausbildungszeit: 100 %
+  -  Einkommen des Ehegatten: 80 %
+  -  Elternvermögen: 50 % nach Abzug des Freibetrages gemäss § 13 Ziff. 2
+  -  Bewerbervermögen: 100 %
+  -  Vermögen des Ehegatten: 80 %
+- 3. Bei ledigen Bewerbern in Zweitausbildung oder Weiterbildung nach erfülltem 35. Altersjahr sowie bei verheirateten Bewerbern nach dem 35. Altersjahr
+  -  Elterneinkommen: 50% mit dem Betrag, der Fr. 25 000.– übersteigt
+  -  Bewerbereinkommen während der Ausbildungszeit: 100 %
+  -  Einkommen des Ehegatten: 100 %
+  -  Elternvermögen: 15 % nach Abzug des Freibetrages gemäss § 13 Ziff. 2
+  -  Bewerbervermögen: 100 %. War der Bewerber bis zu Beginn der Ausbildung, für die er ein Stipendium beantragt, während mindestens 4 Jahren erwerbstätig, so kann die Direktion für Bildung und Kultur unter Berücksichtigung des erzielten Erwerbseinkommens sowie der persönlichen und familiären Verhältnisse von einem fiktiven höheren Vermögen ausgehen.
+  -  Vermögen des Ehegatten: 80 %
+- 4. Sofern die Eltern geschieden sind oder getrennt leben, sind in der Regel die finanziellen Verhältnisse des Inhabers der elterlichen Sorge bzw. des Elternteils, in dessen Obhut sich das Kind befindet, zuzüglich des Unterhaltsbeitrages des anderen Elternteils massgebend. Bei Mündigkeit des Bewerbers sind die finanziellen Verhältnisse beider Elternteile massgebend und zwar zu 100 % nach Abzug des Freibetrages von Fr. 20 000.–.
+- 5. Verzichtet ein Bewerber auf ein Stipendium und beantragt nur ein Darlehen, so werden die finanziellen Verhältnisse der Eltern nicht berücksichtigt, sofern er eine Erstausbildung abgeschlossen und danach durch eine regelmässige Erwerbstätigkeit während mindestens zwei Jahren finanziell elternunabhängig war.
+- 6. \* Die Zahl der Geschwister und Kinder des Bewerbers.
+- 7. \* Die Ausbildungskosten:
+  -  Schulungskosten (Schul- und Studiengeld, Schulmaterial und Bücher, Exkursionen)
+  -  Lebenshaltungskosten (Verpflegung und Wohnen ausserhalb des Elternhauses, Reisekosten)
+- 8. \* Besondere persönliche Verhältnisse des Bewerbers können ausnahmsweise berücksichtigt werden, sofern sie wesentliche, unabwendbare finanzielle Belastungen darstellen.
+- 9. \* Die Bestimmungen betreffend Einkommen und Vermögen der Ehegatten finden sinngemäss Anwendung auf eingetragene Partnerinnen und Partner.
 
-nach Abzug des Freibetrages
-gemäss § 13 Ziff. 2
+###### § 13 Punktesystem
 
-100 %
-80 %
+<sup>1</sup> Die erwähnten Grundlagen werden nach dem folgenden Punktesystem bewertet: \*
 
-3. Bei ledigen Bewerbern in Zweitausbildung oder Weiterbildung nach
-erfülltem 35. Altersjahr sowie bei verheirateten Bewerbern nach dem
-35. Altersjahr
-– Elterneinkommen
-– Bewerbereinkommen
-während der Ausbildungszeit
-– Einkommen des
-Ehegatten
-– Elternvermögen
-6
+- 1. Einkommen:
+  -  Ausgangsbasis beim Elterneinkommen ist das Total der Einkünfte, abzüglich Berufsauslagen bei unselbstständiger Erwerbstätigkeit, Schuldzinsen, Unterhaltsbeiträge und Rentenleistungen sowie Krankheits-, Unfall- oder Invaliditätskosten. Massgebend sind die Steuerfaktoren der letzten definitiv veranlagten Steuerperiode, die bei Beginn des jeweiligen Ausbildungsjahres höchstens zwei Jahre zurückliegt.
+  -  Fr. 67 000.– werden mit 0 Punkten bewertet.
+  -  Je Fr. 1000.– weniger ergeben 3 Pluspunkte (maximal 60 Punkte);
+  -  je Fr. 1000.– mehr ergeben 2 Minuspunkte. Das Bewerbereinkommen sowie das Einkommen des Ehegatten eines Bewerbers wird nach den gegenwärtigen Verhältnissen in die Berechnung einbezogen. Je Fr. 1000.– ergeben 2 Minuspunkte. Bei Bewerbern nach § 12 Ziff. 2 und 3 werden beim Elterneinkommen Pluspunkte nur dann berücksichtigt, wenn dieses ohne Freibetrag gemäss § 12 unter Fr. 67 000.– liegt.
+- 2. Vermögen:
+  -  Ausgangsbasis beim Elternvermögen ist das Reinvermögen der letzten definitiv veranlagten Steuerperiode, die bei Beginn des jeweiligen Ausbildungsjahres höchstens zwei Jahre zurückliegt. Vom Elternvermögen können Fr. 100 000.– und für jedes nicht erwerbstätige Geschwister des Bewerbers zusätzlich Fr. 20 000.– abgezogen werden.
+  -  Jeder volle Teil von Fr. 5000.– des Restbetrages bis Fr. 300 000.– ergibt einen Minuspunkt; über Fr. 300 000.– ergibt jeder volle Teil von Fr. 5000.– zwei Minuspunkte.
+  -  Das Bewerbervermögen sowie das Vermögen des Ehegatten eines Bewerbers wird nach den gegenwärtigen Verhältnissen in die Berechnung einbezogen. Jeder volle Teil von Fr. 5000.– ergibt einen Minuspunkt.
+- 3. \* Zahl der nicht erwerbstätigen Geschwister und Kinder des Bewerbers: Für das erste nicht erwerbstätige Geschwister werden 6 Pluspunkte angerechnet. Für jedes weitere wird progressiv je 1 Punkt dazugezählt, bis zum Maximum von 11 Punkten für das 6. Geschwister und für weitere Geschwister.
+  -  Für das 1. Geschwister 6 Punkte
+  -  Für das 2. Geschwister 7 Punkte
+  -  Für das 3. Geschwister 8 Punkte
+  -  Für das 4. Geschwister 9 Punkte
+  -  Für das 5. Geschwister 10 Punkte
+  -  Für das 6. Geschwister 11 Punkte
+  -  Für das 7. Geschwister 11 Punkte
+  -  Für das 8. Geschwister 11 Punkte
+  -  Für jedes Geschwister, das sich in Ausbildung befindet, werden zusätzlich 5 Punkte gerechnet. Für jedes Kind des Bewerbers werden 15 Punkte gerechnet.
+- 4a. \* Ausbildungskosten – Schulungskosten:
+  -  Für die ausgewiesenen Schulgeldkosten wird pro Fr. 300.– 1 Pluspunkt gerechnet (maximal 45 Punkte). Für die übrigen Schulungskosten (Schul- und Lernmaterial, Besichtigungen und Exkursionen) wird für die Kategorie B, C und D ein Pauschalbetrag von 5 Punkten gerechnet.
+- 4b. \* Ausbildungskosten – Lebenshaltungskosten:
+  -  Für die ausgewiesenen Reisekosten wird pro Fr. 300.– 1 Pluspunkt gerechnet (maximal 6 Punkte). Für eine auswärtige Mittagsverpflegung in der Woche werden pro Ausbildungsjahr 2 Pluspunkte gewährt. Für jede weitere Mittagsverpflegung wird zusätzlich 1 Pluspunkt angerechnet (maximal 6 Punkte). Für Internatsaufenthalt wird pro Fr. 300.– 1 Pluspunkt gerechnet (maximal 30 Punkte). Auswärtiges Wohnen inkl. Verpflegung wird pauschal mit folgenden Punktebeträgen berücksichtigt: Kategorie A 150 Punkte; Kategorie B 87 Punkte; Kategorie C 55 Punkte; Kategorie D 49 Punkte.
+  -  Verheiratete Bewerber oder in eingetragener Partnerschaft lebende Bewerber mit Kindern oder alleinstehende Bewerber mit Kindern erhalten einen Zuschlag von 10 Punkten.
+  -  Die Punkte für auswärtiges Wohnen werden nur gewährt, wenn sie nachgewiesen sind. Bei verheirateten oder in eingetragener Partnerschaft lebenden Bewerbern werden sie nur einmal berücksichtigt.
 
-50 %
+###### § 14 Punktebewertung \*
 
-mit dem Betrag, der Fr. 25 000.–
-übersteigt
+<sup>1</sup> Der Beitrag wird aufgrund der Punkte ermittelt, wobei je Punkt für die verschiedenen Kategorien folgende Beträge festgelegt werden:
 
-100 %
-100 %
-15 %
+- a) Kategorie A: Fr. 55.–
+- b) Kategorie B: Fr. 95.–
+- c) Kategorie C: Fr. 150.–
+- d) Kategorie D: Fr. 170.–
 
-nach Abzug des Freibetrages
-gemäss § 13 Ziff. 2
+###### § 15 Härtefälle
 
-416.211
-– Bewerbervermögen
+<sup>1</sup> Die Direktion für Bildung und Kultur ist befugt, in Härtefällen dem Gesuchsteller eine höhere Punktzahl anzurechnen. \*
 
-100 %
+# 5. Schlussbestimmungen
 
-– Vermögen des
-Ehegatten
+###### § 16 Inkrafttreten
 
-80 %
+<sup>1</sup> Diese Verordnung tritt auf den 1. Juli 1984 in Kraft.
 
-War der Bewerber bis zu Beginn
-der Ausbildung, für die er ein Stipendium beantragt, während mindestens 4 Jahren erwerbstätig, so
-kann die Direktion für Bildung
-und Kultur unter Berücksichtigung des erzielten Erwerbseinkommens sowie der persönlichen
-und familiären Verhältnisse von
-einem fiktiven höheren Vermögen
-ausgehen.
+<sup>2</sup> Die neuen Bestimmungen gelten jeweils ab Beginn des der Inkraftsetzung folgenden Ausbildungsjahres bzw. Kurses.
 
-4. Sofern die Eltern geschieden sind oder getrennt leben, sind in der Regel
-die finanziellen Verhältnisse des Inhabers der elterlichen Sorge bzw. des
-Elternteils, in dessen Obhut sich das Kind befindet, zuzüglich des Unterhaltsbeitrages des anderen Elternteils massgebend. Bei Mündigkeit des
-Bewerbers sind die finanziellen Verhältnisse beider Elternteile massgebend und zwar zu 100 % nach Abzug des Freibetrages von Fr. 20 000.–.1)
-5. Verzichtet ein Bewerber auf ein Stipendium und beantragt nur ein Darlehen, so werden die finanziellen Verhältnisse der Eltern nicht berücksichtigt, sofern er eine Erstausbildung abgeschlossen und danach durch
-eine regelmässige Erwerbstätigkeit während mindestens zwei Jahren
-finanziell elternunabhängig war.1)
-6. Die Zahl der Geschwister und Kinder des Bewerbers.2)
-7. Die Ausbildungskosten:2)
-7.1 Schulungskosten (Schul- und Studiengeld, Schulmaterial und Bücher, Exkursionen)
-7.2 Lebenshaltungskosten (Verpflegung und Wohnen ausserhalb des
-Elternhauses, Reisekosten)
-8. Besondere persönliche Verhältnisse des Bewerbers können ausnahmsweise berücksichtigt werden, sofern sie wesentliche, unabwendbare finanzielle Belastungen darstellen.2)
-9. Die Bestimmungen betreffend Einkommen und Vermögen der Ehegatten
-finden sinngemäss Anwendung auf eingetragene Partnerinnen und Partner.3)
-Fassung gemäss Änderung vom 24. Sept. 2002 (GS 27, 511); in Kraft am 1. Aug. 2002.
-Fassung der Ziffernummer gemäss Änderung vom 27. Aug. 1991 (GS 23, 777).
-3)
-Fassung gemäss Änderung vom 2. Okt. 2007 (GS 29, 349); in Kraft am 1. Jan. 2008.
-1)
-2)
+<sup>3</sup> Mit dem Inkrafttreten dieser Verordnung werden das Geschäftsreglement für die Stipendienkommission des Kantons Zug vom 3. September 1963[^2] sowie die Richtlinien über die Ausrichtung von Stipendien und Studiendarlehen vom 30. Juni 1981[^3] aufgehoben.
 
-7
-2. A. – 1. 1. 2008 – 3
+GS 22, 501
 
-416.211
-§ 13
-Punktesystem
-Die erwähnten Grundlagen werden nach dem folgenden Punktesystem
-bewertet:
-1. Einkommen
-Ausgangsbasis beim Elterneinkommen ist das Total der Einkünfte, abzüglich Berufsauslagen bei unselbstständiger Erwerbstätigkeit, Schuldzinsen, Unterhaltsbeiträge und Rentenleistungen sowie Krankheits-, Unfall- oder Invaliditätskosten. Massgebend sind die Steuerfaktoren der
-letzten definitiv veranlagten Steuerperiode, die bei Beginn des jeweiligen
-Ausbildungsjahres höchstens zwei Jahre zurückliegt.1)
-Fr. 64 000.– werden mit 0 Punkten bewertet.
-Je Fr. 1000.– weniger ergeben 3 Pluspunkte (maximal 60 Punkte);
-je Fr. 1000.– mehr ergeben 2 Minuspunkte. Das Bewerbereinkommen sowie das Einkommen des Ehegatten eines Bewerbers wird nach den
-gegenwärtigen Verhältnissen in die Berechnung einbezogen. Je
-Fr. 1000.– ergeben 2 Minuspunkte. Bei Bewerbern nach § 12 Ziff. 2 und
-3 werden beim Elterneinkommen Pluspunkte nur dann berücksichtigt,
-wenn dieses ohne Freibetrag gemäss § 12 unter Fr. 64 000.– liegt.1)
-2. Vermögen
-Ausgangsbasis beim Elternvermögen ist das Reinvermögen der letzten
-definitiv veranlagten Steuerperiode, die bei Beginn des jeweiligen Ausbildungsjahres höchstens zwei Jahre zurückliegt. Vom Elternvermögen
-können Fr. 100 000.– und für jedes nicht erwerbstätige Geschwister des
-Bewerbers zusätzlich Fr. 20 000.– abgezogen werden.1)
-Jeder volle Teil von Fr. 5000.– des Restbetrages bis Fr. 300 000.– ergibt
-einen Minuspunkt; über Fr. 300 000.– ergibt jeder volle Teil von
-Fr. 5000.– zwei Minuspunkte.
-Das Bewerbervermögen sowie das Vermögen des Ehegatten eines Bewerbers wird nach den gegenwärtigen Verhältnissen in die Berechnung einbezogen. Jeder volle Teil von Fr. 5000.– ergibt einen Minuspunkt.
-3. Zahl der nicht erwerbstätigen Geschwister und Kinder des Bewerbers 2)
-Für das erste nicht erwerbstätige Geschwister werden 6 Pluspunkte angerechnet. Für jedes weitere wird progressiv je 1 Punkt dazugezählt, bis zum
-Maximum von 11 Punkten für das 6. Geschwister und für weitere Geschwister.
+# Änderungstabelle - Nach Beschluss
 
-1)
-2)
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 07.08.1984 | 01.07.1984 | Erlass | Erstfassung | GS 22, 501 |
+| 24.06.1986 | 24.06.1986 | § 13 Abs. 1 | geändert | GS 22, 765 |
+| 24.06.1986 | 24.06.1986 | § 14 | Titel geändert | GS 22, 765 |
+| 27.08.1991 | 27.08.1991 | § 7 | totalrevidiert | GS 23, 777 |
+| 27.08.1991 | 27.08.1991 | § 12 Abs. 1, 6. | geändert | GS 23, 777 |
+| 27.08.1991 | 27.08.1991 | § 12 Abs. 1, 7. | geändert | GS 23, 777 |
+| 27.08.1991 | 27.08.1991 | § 12 Abs. 1, 8. | geändert | GS 23, 777 |
+| 27.08.1991 | 27.08.1991 | § 13 Abs. 1, 4a. | geändert | GS 23, 777 |
+| 27.08.1991 | 27.08.1991 | § 13 Abs. 1, 4b. | geändert | GS 23, 777 |
+| 23.06.1993 | 01.08.1993 | § 13 Abs. 1, 3. | geändert | GS 24, 247 |
+| 23.04.2002 | 01.08.2002 | § 13 Abs. 1, 4b. | geändert | GS 27, 369 |
+| 24.09.2002 | 01.08.2002 | § 4 Abs. 3 | geändert | GS 27, 511 |
+| 24.09.2002 | 01.08.2002 | § 4 Abs. 4 | aufgehoben | GS 27, 511 |
+| 24.09.2002 | 01.08.2002 | § 7 Abs. 3 | geändert | GS 27, 511 |
+| 24.09.2002 | 01.08.2002 | § 10 | totalrevidiert | GS 27, 511 |
+| 24.09.2002 | 01.08.2002 | § 12 | totalrevidiert | GS 27, 511 |
+| 12.12.2006 | 01.01.2007 | § 1 | totalrevidiert | GS 28, 937 |
+| 12.12.2006 | 01.01.2007 | § 2 | totalrevidiert | GS 28, 937 |
+| 12.12.2006 | 01.01.2007 | § 3 | aufgehoben | GS 28, 937 |
+| 12.12.2006 | 01.01.2007 | § 4 Abs. 2 | geändert | GS 28, 937 |
+| 12.12.2006 | 01.01.2007 | § 7 Abs. 5 | geändert | GS 28, 937 |
+| 12.12.2006 | 01.01.2007 | § 8 Abs. 5 | geändert | GS 28, 937 |
+| 12.12.2006 | 01.01.2007 | § 9 Abs. 1 | geändert | GS 28, 937 |
+| 12.12.2006 | 01.01.2007 | § 10 Abs. 1, b) | geändert | GS 28, 937 |
+| 12.12.2006 | 01.01.2007 | § 10 Abs. 3 | geändert | GS 28, 937 |
+| 12.12.2006 | 01.01.2007 | § 13 Abs. 1, 1., a) | geändert | GS 28, 937 |
+| 12.12.2006 | 01.01.2007 | § 13 Abs. 1, 2., a) | geändert | GS 28, 937 |
+| 12.12.2006 | 01.01.2007 | § 15 Abs. 1 | geändert | GS 28, 937 |
+| 02.10.2007 | 01.01.2008 | § 12 Abs. 1, 9. | eingefügt | GS 29, 349 |
+| 02.10.2007 | 01.01.2008 | § 13 Abs. 1, 4b., b) | geändert | GS 29, 349 |
+| 02.10.2007 | 01.01.2008 | § 13 Abs. 1, 4b., c) | geändert | GS 29, 349 |
+| 07.07.2009 | 01.08.2009 | § 7 Abs. 1 | geändert | GS 30, 223 |
+| 07.07.2009 | 01.08.2009 | § 13 Abs. 1, 1., b) | geändert | GS 30, 223 |
+| 07.07.2009 | 01.08.2009 | § 13 Abs. 1, 1., d) | geändert | GS 30, 223 |
+| 07.07.2009 | 01.08.2009 | § 13 Abs. 1, 4b., a) | geändert | GS 30, 223 |
 
-8
+# Änderungstabelle - Nach Artikel
 
-Fassung gemäss Änderung vom 12. Dez. 2006 (GS 28, 937); in Kraft am 1. Jan. 2007.
-Fassung gemäss Änderung vom 23. Juni 1993 (GS 24, 247).
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 07.08.1984 | 01.07.1984 | Erstfassung | GS 22, 501 |
+| § 1 | 12.12.2006 | 01.01.2007 | totalrevidiert | GS 28, 937 |
+| § 2 | 12.12.2006 | 01.01.2007 | totalrevidiert | GS 28, 937 |
+| § 3 | 12.12.2006 | 01.01.2007 | aufgehoben | GS 28, 937 |
+| § 4 Abs. 2 | 12.12.2006 | 01.01.2007 | geändert | GS 28, 937 |
+| § 4 Abs. 3 | 24.09.2002 | 01.08.2002 | geändert | GS 27, 511 |
+| § 4 Abs. 4 | 24.09.2002 | 01.08.2002 | aufgehoben | GS 27, 511 |
+| § 7 | 27.08.1991 | 27.08.1991 | totalrevidiert | GS 23, 777 |
+| § 7 Abs. 1 | 07.07.2009 | 01.08.2009 | geändert | GS 30, 223 |
+| § 7 Abs. 3 | 24.09.2002 | 01.08.2002 | geändert | GS 27, 511 |
+| § 7 Abs. 5 | 12.12.2006 | 01.01.2007 | geändert | GS 28, 937 |
+| § 8 Abs. 5 | 12.12.2006 | 01.01.2007 | geändert | GS 28, 937 |
+| § 9 Abs. 1 | 12.12.2006 | 01.01.2007 | geändert | GS 28, 937 |
+| § 10 | 24.09.2002 | 01.08.2002 | totalrevidiert | GS 27, 511 |
+| § 10 Abs. 1, b) | 12.12.2006 | 01.01.2007 | geändert | GS 28, 937 |
+| § 10 Abs. 3 | 12.12.2006 | 01.01.2007 | geändert | GS 28, 937 |
+| § 12 | 24.09.2002 | 01.08.2002 | totalrevidiert | GS 27, 511 |
+| § 12 Abs. 1, 6. | 27.08.1991 | 27.08.1991 | geändert | GS 23, 777 |
+| § 12 Abs. 1, 7. | 27.08.1991 | 27.08.1991 | geändert | GS 23, 777 |
+| § 12 Abs. 1, 8. | 27.08.1991 | 27.08.1991 | geändert | GS 23, 777 |
+| § 12 Abs. 1, 9. | 02.10.2007 | 01.01.2008 | eingefügt | GS 29, 349 |
+| § 13 Abs. 1 | 24.06.1986 | 24.06.1986 | geändert | GS 22, 765 |
+| § 13 Abs. 1, 1., a) | 12.12.2006 | 01.01.2007 | geändert | GS 28, 937 |
+| § 13 Abs. 1, 1., b) | 07.07.2009 | 01.08.2009 | geändert | GS 30, 223 |
+| § 13 Abs. 1, 1., d) | 07.07.2009 | 01.08.2009 | geändert | GS 30, 223 |
+| § 13 Abs. 1, 2., a) | 12.12.2006 | 01.01.2007 | geändert | GS 28, 937 |
+| § 13 Abs. 1, 3. | 23.06.1993 | 01.08.1993 | geändert | GS 24, 247 |
+| § 13 Abs. 1, 4a. | 27.08.1991 | 27.08.1991 | geändert | GS 23, 777 |
+| § 13 Abs. 1, 4b. | 27.08.1991 | 27.08.1991 | geändert | GS 23, 777 |
+| § 13 Abs. 1, 4b. | 23.04.2002 | 01.08.2002 | geändert | GS 27, 369 |
+| § 13 Abs. 1, 4b., a) | 07.07.2009 | 01.08.2009 | geändert | GS 30, 223 |
+| § 13 Abs. 1, 4b., b) | 02.10.2007 | 01.01.2008 | geändert | GS 29, 349 |
+| § 13 Abs. 1, 4b., c) | 02.10.2007 | 01.01.2008 | geändert | GS 29, 349 |
+| § 14 | 24.06.1986 | 24.06.1986 | Titel geändert | GS 22, 765 |
+| § 15 Abs. 1 | 12.12.2006 | 01.01.2007 | geändert | GS 28, 937 |
 
-416.211
-Für das 1. Geschwister 6 Punkte
-Für das 2. Geschwister 7 Punkte
-Für das 3. Geschwister 8 Punkte
-Für das 4. Geschwister 9 Punkte
-Für das 5. Geschwister 10 Punkte
-Für das 6. Geschwister 11 Punkte
-Für das 7. Geschwister 11 Punkte
-Für das 8. Geschwister 11 Punkte
-Für jedes Geschwister, das sich in Ausbildung befindet, werden zusätzlich
-5 Punkte gerechnet. Für jedes Kind des Bewerbers werden 15 Punkte gerechnet.
-4. Ausbildungskosten1)
-4.1 Schulungskosten
-Für die ausgewiesenen Schulgeldkosten wird pro Fr. 300.– 1 Pluspunkt gerechnet (maximal 45 Punkte). Für die übrigen Schulungskosten (Schul- und Lernmaterial, Besichtigungen und Exkursionen)
-wird für die Kategorie B, C und D ein Pauschalbetrag von 5 Punkten
-gerechnet.
-4.2 Lebenshaltungskosten 2)
-Für die ausgewiesenen Reisekosten wird pro Fr. 300.– 1 Pluspunkt
-gerechnet (maximal 6 Punkte). Für eine auswärtige Mittagsverpflegung in der Woche werden pro Ausbildungsjahr 2 Pluspunkte gewährt. Für jede weitere Mittagsverpflegung wird zusätzlich 1 Pluspunkt angerechnet (maximal 6 Punkte). Für Internatsaufenthalt wird
-pro Fr. 300.– 1 Pluspunkt gerechnet (maximal 30 Punkte). Auswärtiges Wohnen inkl. Verpflegung wird pauschal mit folgenden Punktebeträgen berücksichtigt:
-Kategorie A 138 Punkte
-Kategorie B 80 Punkte
-Kategorie C 51 Punkte
-Kategorie D 45 Punkte
-Verheiratete Bewerber oder in eingetragener Partnerschaft lebende
-Bewerber mit Kindern oder alleinstehende Bewerber mit Kindern erhalten einen Zuschlag von 10 Punkten.3)
-Die Punkte für auswärtiges Wohnen werden nur gewährt, wenn sie
-nachgewiesen sind. Bei verheirateten oder in eingetragener Partnerschaft lebenden Bewerbern werden sie nur einmal berücksichtigt.3)
-
-1)
-2)
-3)
-
-Fassung gemäss Änderung vom 27. Aug. 1991 (GS 23, 777)
-Fassung gemäss Änderung vom 23. April 2002 (GS 27, 369); in Kraft am 1. Aug. 2002.
-Fassung gemäss Änderung vom 2. Okt. 2007 (GS 29, 349); in Kraft am 1. Jan. 2008.
-
-9
-2. A. – 1. 1. 2008 – 3
-
-416.211
-§ 141)
-Punktebewertung
-Der Beitrag wird aufgrund der Punkte ermittelt, wobei je Punkt für die
-verschiedenen Kategorien folgende Beträge festgelegt werden:
-Kategorie A
-Fr. 55.–
-Kategorie B
-Fr. 95.–
-Kategorie C
-Fr. 150.–
-Kategorie D
-Fr. 170.–
-§ 15
-Härtefälle
-Die Direktion für Bildung und Kultur ist befugt, in Härtefällen dem
-Gesuchsteller eine höhere Punktzahl anzurechnen.2)
-
-5. Abschnitt
-Schlussbestimmungen
-§ 16
-Inkrafttreten
-1
-Diese Verordnung tritt auf den 1. Juli 1984 in Kraft.
-2
-Die neuen Bestimmungen gelten jeweils ab Beginn des der Inkraftsetzung folgenden Ausbildungsjahres bzw. Kurses.
-3
-Mit dem Inkrafttreten dieser Verordnung werden das Geschäftsreglement für die Stipendienkommission des Kantons Zug vom 3. September
-19633) sowie die Richtlinien über die Ausrichtung von Stipendien und Studiendarlehen vom 30. Juni 19814) aufgehoben.
-
-Fassung gemäss Änderung vom 24. Juni 1986 (GS 22, 765).
-Fassung gemäss Änderung vom 12. Dez. 2006 (GS 28, 937); in Kraft am 1. Jan. 2007.
-3)
-GS 18, 479
-4)
-GS 22, 245 und 427
-1)
-2)
-
-10
+[^1]: BGS 416.21
+[^2]: GS 18, 479
+[^3]: GS 22, 245 und 427
