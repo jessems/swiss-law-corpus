@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 06"
 title: "Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale (accord sur les écoles professionnelles)"
 lang: "fr"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/179264/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/179266/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31791"
 format: "pdf"
 ---
@@ -127,16 +127,9 @@ dénonciation de l'accord.
 Art. 14 Principauté du Liechtenstein
 La principauté du Liechtenstein peut adhérer au présent accord sur la base de sa propre législation. Elle a alors les mêmes droits et les mêmes obligations que les cantons signataires.
 
-Annexe
+Annexe pour les années scolaires 2009/2010 et 2010/2011(1)
 1. Offres et tarifs
 Offres
-
-Volume
-
-Remarques
-
-Tarif annuel
-(proposition)
 
 Passerelles
 
@@ -146,20 +139,26 @@ Maturité professionnelle post CFC
 
 Cours interentreprises
 
+Volume
+
+Remarques
+
+Tarif annuel
+
 1 à 2,5 jours d'école par semaine
 
-6 000 F
+7 100 F
 
 3 à 5 jours d'école par semaine
 
-12 000 F
+13 500 F
 
 Leçons hebdomadaires par an, à
 l'unité
 
 1 à 7 leçon(s)
 
-400 F la
+900 F la
 leçon
 
 Temps partiel
@@ -167,22 +166,22 @@ Temps partiel
 Apprentissage dual (1 à 2 jours) avec ou sans maturité professionnelle
 intégrée
 
-6 000 F
+7 100 F
 
 Plein temps
 
 Ecoles de métiers, ESC, année d'apprentissage de base (cours
 interentreprises inclus)
 
-12 000 F
+13 500 F
 
 Plein temps sur 1 an
 
-12 000 F
+13 500 F
 
 En emploi, sur 2 ans
 
-6 000 F
+7 100 F
 
 Forfait par leçon
 
@@ -190,6 +189,86 @@ Clarification par la CSFP (art. 6)
 
 Cours professionnels intercantonaux
 
+Clarification par la CSFP (art. 6)
+
+Procédures de qualification
+
+Clarification par la CSFP (art. 6)
+
+Formations de rattrapage
+
+Clarification par la CSFP (art. 6)
+
+Encadrement individuel pour les formations initiales
+de 2 ans
+
+Clarification par la CSFP (art. 6)
+
+Ces contributions incluent pour les frais d'infrastructure un forfait correspondant à 10% du montant net des frais d'exploitation (conformément à l'art. 5, al. 2, lettre b).
+
+2. Date de référence
+La date de référence pour l'établissement du nombre d'élèves est fixée au 15 novembre.
+
+Annexe pour l’année scolaire 2011/2012(1)
+1. Offres et tarifs
+Offres
+
+Passerelles
+
+Ecole professionnelle
+
+Maturité professionnelle post CFC
+
+Cours interentreprises
+Cours professionnels intercantonaux
+
+Volume
+
+Remarques
+
+Tarif annuel
+
+1 à 2,5 jours d'école par semaine
+
+7 300 F
+
+3 à 5 jours d'école par semaine
+
+14 400 F
+
+Leçons hebdomadaires par an, à
+l'unité
+
+1 à 7 leçon(s)
+
+920 F la
+leçon
+
+Temps partiel
+
+Apprentissage dual (1 à 2 jours) avec ou sans maturité professionnelle
+intégrée
+
+7 300 F
+
+Plein temps
+
+Ecoles de métiers, ESC, année d'apprentissage de base (cours
+interentreprises inclus)
+
+14 400 F
+
+Plein temps sur 1 an
+
+14 400 F
+
+En emploi, sur 2 ans
+
+7 300 F
+
+Forfait par leçon
+
+Clarification par la CSFP (art. 6)
 Clarification par la CSFP (art. 6)
 
 Procédures de qualification
@@ -225,15 +304,18 @@ Accord intercantonal sur les contributions dans le domaine de la formation profe
 
 voir art. 10
 
-Modification : néant
+1. n.t. : annexes
 
-Cantons parties à l’accord intercantonal
+13.03.2008
+
+01.08.2009
+
 1. Zoug
 2. Neuchâtel
 3. Appenzell Rhodes-Intérieures
 4. Bâle-Campagne
 5. Tessin
-9. Schwyz
+6. Schwyz
 7. Lucerne
 8. Bâle-Ville
 9. Obwald
@@ -253,52 +335,54 @@ Cantons parties à l’accord intercantonal
 23. Vaud
 24. Argovie
 
-Date d'adhésion Entrée en vigueur
 26.09.2006
-voir art. 10
 08.11.2006
-voir art. 10
 20.11.2006
-voir art. 10
 23.01.2007
-voir art. 10
 30.01.2007
-voir art. 10
 13.03.2007
-voir art. 10
 20.03.2007
-voir art. 10
 21.03.2007
-voir art. 10
 27.04.2007
-voir art. 10
 09.05.2007
-voir art. 10
 10.05.2007
-voir art. 10
 29.05.2007
-voir art. 10
 30.05.2007
-voir art. 10
 14.06.2007
-voir art. 10
 26.06.2007
-voir art. 10
 04.07.2007
-voir art. 10
 06.08.2007
-voir art. 10
 28.08.2007
-voir art. 10
 28.08.2007
-voir art. 10
 04.09.2007
-voir art. 10
 18.09.2007
-voir art. 10
 23.10.2007
-voir art. 10
 23.01.2008
-voir art. 10
 27.02.2008
+
 voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+
+Modifications :
