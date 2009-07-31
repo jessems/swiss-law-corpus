@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "428.92"
 title: "Verordnung über die Einschreibe- und Studiengebühren für die Grundausbildung an der Fachhochschule Freiburg für Soziale Arbeit"
 lang: "fr"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/29788/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/29789/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6233"
 format: "pdf"
 ---
@@ -55,15 +55,19 @@ fribourgeoise de travail social (HEF-TS).
 2 La finance d’inscription s’élève à 150 francs.
 Art. 2
 Les étudiants et étudiantes en formation initiale s’acquittent d’une taxe
-semestrielle de cours qui est de 500 francs.
+semestrielle de cours de 500 francs. Cette taxe est perçue en début de
+semestre. Les étudiants et étudiantes qui quittent l’école en cours de
+semestre ne peuvent prétendre au remboursement partiel de l’écolage.
 Art. 3
 La Direction de l’instruction publique, de la culture et du sport peut
 exceptionnellement accorder, dans des cas particuliers et sur requête
 motivée, une dispense totale ou partielle du paiement de la taxe de cours.
 Art. 4
-La Haute Ecole fribourgeoise de travail social peut percevoir un
-émolument de 200 francs par an comme contribution aux frais de
-formation.
+La Haute Ecole fribourgeoise de travail social perçoit un émolument
+semestriel de 100 francs comme contribution aux frais de formation. Cet
+émolument est perçu en début de semestre auprès de tous les étudiants et
+toutes les étudiantes demeurant immatriculés à la Haute Ecole fribourgeoise
+de travail social.
 Art. 5
 La perception de la finance d’inscription, des taxes de cours et de
 l’émolument dû pour la contribution aux frais de formation relève de
