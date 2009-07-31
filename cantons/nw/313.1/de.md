@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "313.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/66353/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/66354/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12883"
 format: "pdf"
 ---
@@ -178,7 +178,8 @@ Finanzierung einzelner Leistungen
 1 Der berufliche Unterricht einschliesslich Berufsmaturitätsunterricht ist für Lernende und Lehrbetriebe in der
 beruflichen Grundbildung unentgeltlich.
 2 Für persönliche Lehrmittel und Materialien sowie für Schulveranstaltungen werden Beiträge erhoben.
-3 Für Lernende ohne Abschluss auf der Sekundarstufe II ist die Nachholbildung unentgeltlich.
+3 In der Nachholbildung haben sich die Lernenden an den Kosten des Unterrichts zu beteiligen, soweit diese die
+Ansätze der interkantonalen Vereinbarungen 9 übersteigen. 10
 
 Art. 17
 
@@ -513,7 +514,7 @@ Art. 30
 Schulbesuch
 
 1 Die Lernenden sind verpflichtet, die Berufsfachschule zu besuchen und die Schulordnung einzuhalten.
-2 Der Regierungsrat regelt das Absenzenwesen in der Vollzugsverordnung.
+2 Der Regierungsrat regelt das Dispensations- und Absenzenwesen in der Vollzugsverordnung. 10
 
 Art. 31
 
@@ -627,29 +628,40 @@ Jugendliche und Erwachsene bereitgestellt.
 VII.
 
 RECHTSSCHUTZ UND STRAFBESTIMMUNG
+Rechtsmittel 10
+1. Verwaltungsbeschwerde
 
 Art. 36
 
-Rechtsmittel
-1. Verwaltungsbeschwerde
-
-1 Entscheide über Zeugnisse, die Aufnahme in die Berufsmittelschule, und die Beförderung in der Berufsmittelschule
-können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde bei der Direktion angefochten werden. Entscheide
-der Direktion über Zeugnisse sind endgültig.
-2 Disziplinarmassnahmen gemäss Art. 32 Abs. 2 können beim Amt angefochten werden. Dieses entscheidet endgültig.
-3 Entscheide im Zusammenhang mit Qualifikationsverfahren in der beruflichen Grundbildung einschliesslich
-Berufsmaturität können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde bei der Berufsbildungskommission
+1 Verfügungen über Disziplinarmassnahmen gemäss Art. 32 Abs. 2, Zeugnisse, Absenzen und Dispensationen, die
+Aufnahme in Bildungsangebote und die Beförderung in Bildungsangeboten sowie Entscheide im Zusammenhang mit
+Qualifikationsverfahren können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde bei der Direktion
 angefochten werden.
-4 Verfügungen und Entscheide des Amtes, der Schulleitung sowie der Berufs- und Studienberatung können binnen 20
-Tagen nach erfolgter Zustellung mit Beschwerde beim Regierungsrat angefochten werden. Entscheide des
-Regierungsrates über Disziplinarmassnahmen gemäss Art 32 Abs. 3 Ziff. 1 und 2 sind endgültig.
+2 Die Entscheide der Direktion betreffend folgende Verfügungen sind endgültig:
+
+1.
+
+Disziplinarmassnahmen gemäss Art. 32 Abs. 2;
+
+2.
+
+Zeugnisse;
+
+3.
+
+Absenzen, soweit keine Grundrechte betroffen sind.
+
+3 Alle übrigen Verfügungen und Entscheide der Berufsbildungskommission, des Amtes, der Schulleitung sowie der
+Berufs- und Studienberatung können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim Regierungsrat
+angefochten werden.
+4 Entscheide des Regierungsrates über Disziplinarmassnahmen gemäss Art. 32 Abs. 3 Ziff. 1 sind endgültig.
+
+2. Verwaltungsgerichtsbeschwerde 10
 
 Art. 37
 
-2. Verwaltungsgerichtsbeschwerde
-
-Verfügungen und Entscheide der Direktion, der Berufsbildungskommission und des Regierungsrates können binnen 20
-Tagen nach erfolgter Zustellung mit Beschwerde beim Verwaltungsgericht angefochten werden.
+Verfügungen und Entscheide der Direktion und des Regierungsrates können binnen 20 Tagen nach erfolgter Zustellung
+mit Beschwerde beim Verwaltungsgericht angefochten werden.
 Art. 38
 
 Strafbestimmung
@@ -719,3 +731,11 @@ NG 313.1; A 1981,509
 8
 
 NG 313.11; A 1989, 861, 1203
+
+9
+
+Zur Zeit: NG 313.24; NG 313.71; NG 311.311
+
+10
+
+Fassung gemäss Landratsbeschluss vom 27. Mai 2009, A 2009, 939, 1524, in Kraft seit 1. August 2009
