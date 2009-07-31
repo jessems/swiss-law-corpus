@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.34"
 title: "Grossratsbeschluss betreffend den Abschluss der Vereinbarung zwischen dem Kanton Bern und der Interkantonalen Hochschule für Heilpädagogik Zürich (HfH)"
 lang: "fr"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/112202/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/112210/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20814"
 format: "pdf"
 ---
@@ -39,12 +39,11 @@ Accord
 conclu entre le canton de Berne et l’«Interkantonale Hochschule für Heilpädagogik» de Zurich
 (HfH)
 1. Objet
-A partir de l’année de formation 2004/2005, la «Hochschule für Heil-pädagogik» de Zurich met un nombre
-annuel maximum de 20 places, et à partir de l’année de formation 2007/2008 de 18 places, à la disposition
-du canton de Berne pour des étudiants et des étudiantes ayant leur domicile légal en matière de subsides
-de formation dans le canton de Berne. Sont concernées les filières de formation suivantes: [Teneur du 12.
-6. 2007]
-
+A partir de l’année de formation 2004/2005, la «Hochschule für Heilpädagogik» de Zurich met à la
+disposition du canton de Berne un nombre annuel maximum de 20 places pour des étudiants et des
+étudiantes ayant leur domicile légal en matière de subsides de formation dans le canton de Berne. A partir
+de l’année de formation 2007/2008, ce nombre est porté à 18 places et à partir de l’année de formation
+2009/2010, à 22 places. Sont concernées les filières de formation suivantes: [Teneur du 2. 9. 2009]
 – Pédagogie curative scolaire
 • orientation Pédagogie pour les sourds et les malentendants (formation en cours
 d’emploi d’une durée de trois ans; début chaque année, deux années sur trois)
@@ -97,27 +96,31 @@ Dominante Education précoce:
 
 –
 
-Formation d’interprète en langue
+Formation d’interprète en langue 3 places
 des signes:
 
-3 places
+–
+
+Enseignant-e de langue des
+signes:
+
+2 places
 
 –
 
-Enseignant-e de langue des signes: 2 places
-
-–
-
-Logopédie (pour maîtresses de
-jardin d’enfants uniquement):
+Logopédie (pour enseignants et
+enseignantes d’école enfantine
+uniquement) [Teneur du 2. 9.
 
 3 places
+
+2009]
 
 –
 
 Thérapie de psychomotricité:
 
-3 places
+7 places [Teneur du 2. 9. 2009]
 
 En cas de nombre insuffisant d’inscriptions dans une filière de formation, la HfH peut attribuer les places
 non utilisées à une autre filière, dans la mesure où le nombre d’inscriptions provenant des cantons
@@ -145,6 +148,7 @@ formation, la HfH touche des subventions de l’assurance-invalidité (AI).
 6. Coûts de formation
 Conformément au paragraphe 33 de l’accord intercantonal, les prestations facturées par la HfH au canton
 de Berne couvrent les dépenses consenties pour les étudiants et étudiantes du canton de Berne, y
+
 compris les coûts d’infrastructure et les frais d’exploitation.
 Le canton de Berne s’acquitte envers la HfH des montants suivants par place d’études: [Teneur du 12. 6.
 2007]
@@ -208,6 +212,9 @@ le recteur de la HfH: Strasser
 Appendice
 21.4.2004 AGC
 ROB 04–47; en vigueur dès le 1. 9. 2004
-Modification
+Modifications
 12.6.2007 AGC
 ROB 07–72; en vigueur dès le 1. 8. 2007
+2.9.2009 AGC
+
+ROB 09–97; en vigueur dès le 1. 8. 2009
