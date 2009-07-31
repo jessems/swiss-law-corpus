@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "5.1.7.3"
 title: "Regolamento concernente i comprensori di frequenza dei licei cantonali"
 lang: "it"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/105388/it"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/105390/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20140"
 format: "pdf"
 ---
@@ -12,44 +12,39 @@ format: "pdf"
 5.1.7.3
 Regolamento
 concernente i comprensori di frequenza dei licei cantonali
-(del 5 marzo 1999)
-IL DIPARTIMENTO DELL’ EDUCAZIONE,
+(del 5 maggio 2009)
+IL DIPARTIMENTO DELL’EDUCAZIONE,
 DELLA CULTURA E DELLO SPORT
 richiamati:
-l’ art. 16 della Legge della scuola del 1° febbraio 1990 e gli artt. 11, 15, 27 della Legge
+l’art. 16 della Legge della scuola del 1° febbraio 1990 e gli art. 11, 15, 27 della Legge
 delle scuole medie superiori del 26 maggio 1982;
 il Regolamento degli studi liceali del 24 giugno 1997;
+il Regolamento degli studi liceali del 25 giugno 2008;
 il Regolamento sulle deleghe di competenza decisionali, del 24 agosto 1994;
-r i s o l v e :
+risolve:
 Comprensori
 1I comprensori dei licei cantonali sono così composti:
 Art. 1
 a) Liceo di Bellinzona
 - Comuni dei distretti di Bellinzona, Riviera, Blenio e Leventina.
 b) Liceo di Locarno
-- Comuni dei distretti di Locarno e Vallemaggia (con la riserva di cui all’ art. 2).
+- Comuni dei distretti di Locarno e Vallemaggia (con la riserva di cui all’art. 2).
 c) Liceo di Mendrisio
 - Comuni del distretto di Mendrisio.
 d) Liceo di Lugano 1
-Comune di Lugano esclusi i quartieri di Besso (Besso, Montarina, Moncucco, Soldino,
-Coremmo) e di Breganzona;
-Comuni di Sorengo, Canobbio, Cimadera, Sonvico, Villa Luganese, Cadro, Lugaggia,
-Aranno, Novaggio, Miglieglia;
-- Comuni del Circolo del Ceresio (con la riserva di cui all’ art. 2);
-- Comuni del Circolo di Agno esclusi Bioggio, Cademario, Muzzano;
-- Comuni dei Circoli di Carona, Magliasina, Sessa.[1]
+- Comune di Lugano, esclusi i quartieri di Besso e Breganzona;
+Comuni di Canobbio, Cimadera, Sonvico, Cadro, Agno, Vernate, Aranno, Novaggio,
+Miglieglia;
+- Comuni del Circolo del Ceresio (con la riserva di cui all’art. 2);
+- Comuni dei Circoli di Carona, Magliasina, Sessa.
 e) Liceo di Lugano 2
-- Comune di Lugano, quartieri di Besso (Besso, Montarina, Moncucco, Soldino, Coremmo)
-e di Breganzona;
-- Comuni di Bioggio, Cademario, Muzzano;
-- Comuni del Circolo di Vezia esclusi Canobbio e Sorengo;
-- Comuni del Circolo di Sonvico esclusi Cadro, Cimadera, Sonvico, Villa Luganese;
-- Comuni del Circolo di Breno esclusi Aranno, Novaggio, Miglieglia;
-- Comuni del Circolo di Capriasca escluso Lugaggia;
-- Comuni del Circolo di Taverne.[2]
-2Qualora l’ esigenza di formazione di classi lo richiedesse, il Dipartimento dell’ istruzione e
-della cultura[3] può obbligare gli allievi di un comune a frequentare un liceo di un altro
-comprensorio.
+- Comune di Lugano, quartieri di Besso e di Breganzona;
+- Comuni di Bioggio, Cademario, Muzzano, Certara, Bogno, Valcolla, Alto Malcantone;
+- Comuni del Circolo di Vezia escluso Canobbio;
+- Comuni del Circolo di Capriasca;
+- Comuni del Circolo di Taverne.
+2Qualora l’esigenza di formazione di classi lo richiedesse, il Dipartimento competente può
+obbligare gli allievi di un comune a frequentare un liceo di un altro comprensorio.
 Libera scelta
 1Gli allievi del Circolo del Ceresio possono scegliere liberamente, il primo anno, fra
 Art. 2
@@ -58,36 +53,35 @@ Lugano 1 e Mendrisio.
 Locarno e Bellinzona.
 3La scelta operata il primo anno è vincolante per gli anni successivi.
 Opzioni specifiche
-1Per il Sottoceneri, gli allievi che intendono seguire la disciplina Greco si iscrivono
 Art. 3
-nel liceo di Lugano 1 quando l’ insegnamento di questa disciplina non è organizzato nei licei di
-Mendrisio e/o di Lugano 2.
-2Per il Distretto di Lugano, gli allievi che intendono seguire la disciplina Spagnolo si iscrivono
-nel liceo di Lugano 1 quando l’ insegnamento di questa disciplina non è organizzato nel liceo
-di Lugano 2.
-3Per il Sopraceneri, gli allievi che intendono seguire la disciplina Spagnolo si iscrivono nel liceo
-di Locarno 1 quando l’ insegnamento di questa disciplina non è organizzato nel liceo di
-Bellinzona.
-
+Quando l’insegnamento delle discipline greco e/o spagnolo in prima non è
+organizzato in un liceo, gli allievi che intendono seguire una delle due discipline possono
+chiedere di iscriversi in un liceo di un altro comprensorio all’Uﬃcio dell’insegnamento medio
+superiore che decide sentito il parere delle direzioni interessate; è data facoltà di reclamo allo
+stesso ufficio.
 Criteri di appartenenza
-Art. 4[4]
-L’ appartenenza a un dato comprensorio è determinata dal domicilio o dalla
-residenza delle famiglie dell’ allievo. in casi speciali è possibile l’ ammissione alla sede di un
-altro comprensorio. La richiesta deve essere presentata all’ Uﬃcio dell’ insegnamento
-superiore che decide, per delega del Dipartimento, sentito il parere delle direzioni interessate.
-È data facoltà di reclamo allo stesso ufficio.
+1L’appartenenza a un dato comprensorio è determinata dal domicilio o dalla
+Art. 4
+residenza delle famiglie dell’allievo; in casi speciali è possibile l’ammissione alla sede di un
+altro comprensorio.
+2La richiesta deve essere presentata all’Uﬃcio dell’insegnamento superiore che decide, per
+delega del Dipartimento, sentito il parere delle direzioni interessate; è data facoltà di reclamo
+allo stesso ufficio.
 Norma transitoria
 Art. 5
-Gli allievi che hanno frequentato uno dei cinque licei nell’ anno scolastico 1998/99
-completano il loro ciclo di studi nella stessa sede in cui erano iscritti.
+Gli allievi che hanno frequentato uno dei cinque licei nell’anno scolastico
+
+2008/2009 completano il loro ciclo di studi nella stessa sede in cui erano iscritti.
 Disposizioni finali e entrata in vigore
 Art. 6
 La presente risoluzione è pubblicata nel Bollettino uﬃciale delle leggi e degli atti
-esecutivi del Cantone Ticino ed entra in vigore con l’ anno scolastico 1999/2000.
-Pubblicato nel BU 1999, 89.
+esecutivi del Cantone Ticino ed entra in vigore con l’anno scolastico 2009/2010, per le prime
+classi, in seguito per le seconde nell’anno 2010/2011, per le terze nel 2011/2012 e per le
+quarte nel 2012/2013.
+1Il Regolamento concernente i comprensori di frequenza dei licei cantonali, del 5
+Art. 7
+marzo 1999 resta in vigore per le seconde, terze e quarte nell’anno scolastico 2009/2010, per
+le terze e quarte nell’anno 2010/2011, per le quarte nel 2011/2012.
+2A partire dall’anno scolastico 2012/2013 è abrogato.
 
-[1] Lett. modificata dal R 25.6.2004; in vigore dal 1.9.2004 - BU 2004, 281.
-[2] Lett. modificata dal R 25.6.2004; in vigore dal 1.9.2004 - BU 2004, 281.
-[3] Denominazione modiﬁcata in “Dipartimento dell’ educazione, della cultura e dello sport” DE del
-9.7.2002 in vigore dal 12.7.2002 - BU 2002, 195.
-[4] Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 373.
+Pubblicato nel BU 2009, 206.
