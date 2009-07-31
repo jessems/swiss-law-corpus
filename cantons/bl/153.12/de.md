@@ -3,19 +3,48 @@ jurisdiction: "BL"
 number: "153.12"
 title: "Verordnung über die Lohnansprüche der Mitarbeiterinnen und Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls"
 lang: "de"
-version: "2002-12-01"
-source: "https://www.lexfind.ch/tolv/11910/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/11911/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3041"
 format: "pdf"
 ---
 
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
+
 1
 
-153.12
+Erlasstitel
+
+Verordnung
+über die Lohnansprüche der Mitarbeiterinnen und Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls
 
 Verordnung
 über die Lohnansprüche der Mitarbeiterinnen und Mitarbeiter
 bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls
+
+SGS-Nr.
+
+153.12
+
+GS-Nr.
+
+33.1289
+
+Erlass-Datum
+
+27. Juni 2000
+
+In Kraft seit
+
+1. August 2000
+
+Inkrafttreten der
+letzten Änderung
+
+1. August 2009
+
+153.12
+
 Vom 27. Juni 2000
 
 GS 33.1289
@@ -50,20 +79,75 @@ B.
 
 Lohnzahlung bei Arbeitsunfähigkeit
 
+§3
+Unbefristetes Arbeitsverhältnis
+1
+Beim unbefristeten Arbeitsverhältnis wird im Falle von Arbeitsunfähigkeit nach
+Ablauf der Probezeit der vertraglich vereinbarte Lohn zuzüglich allfälliger Sozialzulagen ab dem ersten Tag der Arbeitsunfähigkeit und während maximal 730
+Tagen pro Fall ausbezahlt. Vorbehalten bleibt § 4 Absatz 2.4
+1
+2
+3
+4
+
+GS 32.1008, SGS 150
+Fassung vom 29. Oktober 2002 (GS 34.679), in Kraft seit 1. Dezember 2002.
+Ergänzung vom 29. Oktober 2002 (GS 34.679), in Kraft seit 1. Dezember 2002.
+Fassung vom 29. Oktober 2002 (GS 34.679), in Kraft seit 1. Dezember 2002.
+
+83 - 1.9.2009
+
 2
 
 153.12
 
-zulagen ab dem ersten Tag der Arbeitsunfähigkeit und während maximal 730
-Tagen pro Fall ausbezahlt. Vorbehalten bleibt § 4 Absatz 2.1
 2
+
 Arbeitsunfähigkeit, die durch Wiederaufnahme der Arbeit während weniger als
 90 Kalendertagen unterbrochen wird, gilt als zusammenhängend, sofern sie nicht
 nach vertrauensärztlichem Zeugnis auf verschiedene Krankheiten oder Unfälle
 zurückzuführen ist.
 3
 Bei wechselndem Beschäftigungsgrad ist für die Berechnung des Lohnes der
-Durchschnitt der Stunden massgebend, die während der sechs Monate unmittelbar vor Eintreten der Krankheit oder des Unfalls geleistet worden sind.2
+Durchschnitt der Stunden massgebend, die während der sechs Monate unmittelbar vor Eintreten der Krankheit oder des Unfalls geleistet worden sind.1
+§ 3a2
+Auf Amtsperiode gewählte Mitarbeiterinnen und Mitarbeiter
+1
+Den vom Volk, vom Landrat, vom Regierungsrat oder vom Kantonsgericht
+gewählten Mitarbeiterinnen und Mitarbeitern wird im Falle von Arbeitsunfähigkeit
+der vertraglich vereinbarte Lohn zuzüglich allfälliger Sozialzulagen ab dem ersten
+Tag der Arbeitsunfähigkeit und während maximal 730 Tagen pro Fall ausbezahlt.
+2
+Die Bestimmungen von § 3 Absatz 2 und Absatz 3 gelten sinngemäss.
+3
+Endet das Arbeitsverhältnis infolge Nichtwiederwahl oder weil sich die Mitarbeiterin bzw. der Mitarbeiter infolge Arbeitsunfähigkeit der Wiederwahl nicht
+mehr stellt und dauert die Arbeitsunfähigkeit über den Ablauf der Amtsperiode
+hinaus fort, so erlischt der Lohnanspruch erst bei Wiedereintritt der Arbeitsfähigkeit, spätestens jedoch nach Ablauf der Lohnzahlungspflicht gemäss Absatz 1.
+
+3
+
+153.12
+
+e. Nichtbefolgen der Melde- und Auskunftsplicht,
+f. Verweigerung der Abtretung von Ansprüchen gegen Dritte.
+2
+Werden bei unfallbedingter Arbeitsunfähigkeit Versicherungsleistungen gemäss
+Bundesgesetz vom 20. März 19811 über die Unfallversicherung (UVG) gekürzt
+oder nicht erbracht, so gilt dies auch für die Lohnzahlung gemäss § 3 und § 4.
+§6
+
+Anspruch bei Beendigung des unbefristeten
+Arbeitsverhältnisses
+Endet ein Arbeitsverhältnis durch Kündigung seitens der Anstellungsbehörde und
+dauert die Arbeitsunfähigkeit fort, erlischt der Lohnanspruch erst bei Wiedereintritt
+der Arbeitsfähigkeit, spätestens jedoch nach Ablauf der Lohnzahlungspflicht
+gemäss § 3 und § 4.
+§7
+Härtefälle
+Der Regierungsrat kann auf Antrag des Personalamtes in Härtefällen über die in
+§ 3 und § 4 genannte Dauer hinaus volle oder reduzierte Lohnzahlung gewähren.
+
+C.
 §4
 Probezeit und befristetes Arbeitsverhältnis
 1
@@ -80,74 +164,19 @@ Die Dauer der Lohnzahlung bei Arbeitsunfähigkeit während der Probezeit folgt
 den Grundsätzen von Absatz 1.
 §5
 Kürzung, Verweigerung oder Rückforderung der Lohnzahlung
-1
 Die Anstellungsbehörden können Lohnzahlungen kürzen, verweigern oder bei
 bereits erfolgter Zahlung zurückfordern bei
 a. absichtlichem Herbeiführen einer Arbeitsunfähigkeit,
 b. pflichtwidrigem Verhalten während der gemeldeten Arbeitsunfähigkeit,
 c. absichtlich verspätetem Arztbesuch,
 d. selbst zu verantwortender ungünstiger Beeinflussung des Heilungsverlaufes,
-e. Nichtbefolgen der Melde- und Auskunftsplicht,
-f. Verweigerung der Abtretung von Ansprüchen gegen Dritte.
-2
-Werden bei unfallbedingter Arbeitsunfähigkeit Versicherungsleistungen gemäss
-Bundesgesetz vom 20. März 19813 über die Unfallversicherung (UVG) gekürzt
-oder nicht erbracht, so gilt dies auch für die Lohnzahlung gemäss § 3 und § 4.
-
-§3
-Unbefristetes Arbeitsverhältnis
 1
-Beim unbefristeten Arbeitsverhältnis wird im Falle von Arbeitsunfähigkeit nach
-Ablauf der Probezeit der vertraglich vereinbarte Lohn zuzüglich allfälliger Sozial1
-2
-3
-
-GS 32.1008, SGS 150
-Fassung vom 29. Oktober 2002 (GS 34.679), in Kraft seit 1. Dezember 2002.
-Ergänzung vom 29. Oktober 2002 (GS 34.679), in Kraft seit 1. Dezember 2002.
-
-70 - 1.1.2003
 
 1
 2
-3
 
 Fassung vom 29. Oktober 2002 (GS 34.679), in Kraft seit 1. Dezember 2002.
-Fassung vom 29. Oktober 2002 (GS 34.679), in Kraft seit 1. Dezember 2002.
-SR 832.20
-
-3
-
-153.12
-
-4
-
-153.12
-
-Anspruch bei Beendigung des unbefristeten
-Arbeitsverhältnisses
-Endet ein Arbeitsverhältnis durch Kündigung seitens der Anstellungsbehörde und
-dauert die Arbeitsunfähigkeit fort, erlischt der Lohnanspruch erst bei Wiedereintritt
-der Arbeitsfähigkeit, spätestens jedoch nach Ablauf der Lohnzahlungspflicht
-gemäss § 3 und § 4.
-
-Leistungen der Militärversicherung oder einer dieser
-gleichgestellten Einrichtung
-Der Mitarbeiterin oder dem Mitarbeiter mit einem durch die Militärversicherung
-oder durch eine dieser gleichgestellten Einrichtung ganz oder teilweise gedeckten
-Gesundheitsschaden richtet die Anstellungsbehörde ab Ende des Dienstes den
-Lohn gemäss § 3 und § 4 aus.
-
-§7
-Härtefälle
-Der Regierungsrat kann auf Antrag des Personalamtes in Härtefällen über die in
-§ 3 und § 4 genannte Dauer hinaus volle oder reduzierte Lohnzahlung gewähren.
-
-E.
-
-§6
-
-C.
+Ergänzung vom 7. Juli 2009 (GS 36.1164), in Kraft seit 1. August 2009.
 
 Unfallversicherung
 
@@ -177,16 +206,60 @@ Leistungen Dritter
 § 10
 Abtretung der Leistungen Dritter
 1
-Während der Dauer der Lohnzahlung fallen Taggelder und Renten aus Kranken-, Unfall-, Invaliden- und Haftpflichtversicherungen an den Arbeitgeber.
+Während der Dauer der Lohnzahlung fallen Taggelder und Renten aus Kran1
+
+SR 832.20
+
+83 - 1.9.2009
+
+4
+
+153.12
+
+5
+
+ken-, Unfall-, Invaliden- und Haftpflichtversicherungen an den Arbeitgeber.
 Während der Zeit, in welcher der halbe Lohn ausgerichtet wird, fällt nur der den
 vollen Lohn übersteigende Teil an den Arbeitgeber.
 2
 Genugtuungsansprüche und Entschädigungen für Integritätsschäden stehen in
 jedem Fall der Mitarbeiterin oder dem Mitarbeiter zu.
 
-70 - 1.1.2003
+F.
 
 § 11
+
+Leistungen der Militärversicherung oder einer dieser
+gleichgestellten Einrichtung
+Der Mitarbeiterin oder dem Mitarbeiter mit einem durch die Militärversicherung
+oder durch eine dieser gleichgestellten Einrichtung ganz oder teilweise gedeckten
+Gesundheitsschaden richtet die Anstellungsbehörde ab Ende des Dienstes den
+Lohn gemäss § 3 und § 4 aus.
+
+153.12
+Verschiedenes
+
+§ 16
+Beizug einer Vertrauensärztin oder eines Vertrauensarztes
+1
+Die Anstellungsbehörde kann die Untersuchung der Mitarbeiterin oder des
+Mitarbeiters durch eine Vertrauensärztin oder einen Vertrauensarzt veranlassen.
+2
+Die Kosten dieser Untersuchung trägt die Anstellungsbehörde.
+3
+Gelangt die Vertrauensärztin oder der Vertrauensarzt zu einer anderen medizinischen Beurteilung der Arbeitsunfähigkeit als die von der Mitarbeiterin oder dem
+Mitarbeiter beigezogene Ärztin oder der beigezogene Arzt, so ist der Befund der
+Vertrauensärztin bzw. des Vertrauensarztes massgebend.
+§ 17
+Ärztliche Geheimhaltungspflicht
+Die Mitarbeiterinnen und Mitarbeiter haben auf Verlangen die behandelnden
+Ärzte und Ärztinnen von der Geheimhaltungspflicht gegenüber den Vertrauensärztinnen und -ärzten zu entbinden.
+2
+Der Vertrauensarzt ist zur Verschwiegenheit verpflichtet und hat das Berufsgeheimnis im Sinne von Artikel 321 des schweizerischen Strafgesetzbuches
+gegenüber den Mitarbeitenden der Anstellungsbehörde zu wahren.
+1
+
+E.
 
 Pflichten der Mitarbeiterinnen und Mitarbeiter
 
@@ -198,7 +271,6 @@ Jede Arbeitsunfähigkeit ist unverzüglich der vorgesetzten Stelle zu melden.
 Die Anstellungsbehörde führt über die Absenzen eine schriftliche Kontrolle.
 § 13
 Bescheinigung der Arbeitsunfähigkeit
-1
 Dauert die Arbeitsunfähigkeit länger als 5 Kalendertage, ist ein Arztzeugnis
 beizubringen, woraus die mutmassliche Dauer der Absenz und der Grad der
 Arbeitsunfähigkeit hervorgeht.
@@ -206,6 +278,8 @@ Arbeitsunfähigkeit hervorgeht.
 Die Kosten des Arztzeugnisses trägt die Mitarbeiterin oder der Mitarbeiter.
 3
 Das Arztzeugnis ist der Anstellungsbehörde einzureichen. Es wird im Personaldossier abgelegt.
+1
+
 § 14
 Andauern der Arbeitsunfähigkeit
 Kann die Arbeit nach Ablauf der von der Ärztin oder dem Arzt bescheinigten
@@ -215,37 +289,9 @@ Information über die Leistungen Dritter
 Leistungen gemäss dem UVG, der Eidg. Militärversicherung, der Eidg. Invalidenversicherung und ähnlicher Institutionen im In- und Ausland sowie jede Leistungsänderung sind der Anstellungsbehörde unverzüglich bei deren Ankündigung oder
 Vollzug zu melden.
 
-F.
-
-Verschiedenes
-
-§ 16
-Beizug einer Vertrauensärztin oder eines Vertrauensarztes
-1
-Die Anstellungsbehörde kann die Untersuchung der Mitarbeiterin oder des
-Mitarbeiters durch eine Vertrauensärztin oder einen Vertrauensarzt veranlassen.
-2
-Die Kosten dieser Untersuchung trägt die Anstellungsbehörde.
-
-5
-
-153.12
-
-3
-
-Gelangt die Vertrauensärztin oder der Vertrauensarzt zu einer anderen medizinischen Beurteilung der Arbeitsunfähigkeit als die von der Mitarbeiterin oder dem
-Mitarbeiter beigezogene Ärztin oder der beigezogene Arzt, so ist der Befund der
-Vertrauensärztin bzw. des Vertrauensarztes massgebend.
-§ 17
-Ärztliche Geheimhaltungspflicht
-1
-Die Mitarbeiterinnen und Mitarbeiter haben auf Verlangen die behandelnden
-Ärzte und Ärztinnen von der Geheimhaltungspflicht gegenüber den Vertrauensärztinnen und -ärzten zu entbinden.
-2
-Der Vertrauensarzt ist zur Verschwiegenheit verpflichtet und hat das Berufsgeheimnis im Sinne von Artikel 321 des schweizerischen Strafgesetzbuches
-gegenüber den Mitarbeitenden der Anstellungsbehörde zu wahren.
 § 18
 Unterbruch der Ferien
+1
 Erkrankt oder verunfallt eine Mitarbeiterin oder ein Mitarbeiter während der
 Ferien dermassen, dass eine Arbeitsunfähigkeit bestehen würde, können die
 durch die Gesundheitsstörung verlorenen Ferientage nachbezogen werden, wenn
@@ -254,7 +300,6 @@ b. die Krankheits- oder Unfalltage durch ein am Ferienort ausgestelltes Arztzeug
 c. kein grobes Selbstverschulden vorliegt.
 2
 Der Anstellungsbehörde ist die Gesundheitsstörung unverzüglich zu melden.
-1
 
 G.
 
@@ -267,21 +312,27 @@ und § 4 ab Beginn der Arbeitsunfähigkeit berechnet.
 § 20
 Aufhebung bisherigen Rechts
 Durch diese Verordnung werden aufgehoben:
-a. Die Regierungsratsverordnung vom 24. Mai 19771 über die Lohnansprüche
+
+83 - 1.9.2009
+
+6
+
+153.12
+
+a.
+
+Die Regierungsratsverordnung vom 24. Mai 19771 über die Lohnansprüche
 der Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls;
-b. Die Verordnung vom 1. März 19882 über die Aushilfsangestellten.
+Die Verordnung vom 1. März 19882 über die Aushilfsangestellten.
+
+b.
+
+§ 21
+Inkrafttreten
+Diese Verordnung tritt am 1. August 2000 in Kraft.
 
 1
 2
 
 GS 26.404, SGS 157.71
 GS 29.587, SGS 152.21
-
-70 - 1.1.2003
-
-6
-§ 21
-Inkrafttreten
-Diese Verordnung tritt am 1. August 2000 in Kraft.
-
-153.12
