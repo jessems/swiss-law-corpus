@@ -1,0 +1,58 @@
+---
+jurisdiction: "BE"
+number: "439.61"
+title: "Grossratsbeschluss betreffend den Beitritt zur Westschweizer Schulvereinbarung"
+lang: "fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/242520/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23559"
+format: "pdf-tagged"
+---
+
+Arrêté du Grand Conseil concernant l'adhésion à la Convention scolaire romande
+
+du 08.09.2008 (état au 01.08.2009)
+
+Le Grand Conseil du canton de Berne,
+
+vu l'article 74, alinéa 2 de la Constitution cantonale[^1],
+
+sur proposition du Conseil-exécutif,
+
+arrête:
+
+###### Art. 1
+
+<sup>1</sup> Le canton de Berne adhère à la Convention scolaire romande du 21 juin 2007, qui est publiée sous le numéro RSB 439.61-1.
+
+###### Art. 2
+
+<sup>1</sup> Le Conseil-exécutif est habilité à approuver les modifications de la convention pour autant qu’elles portent sur des changements mineurs de la procédure ou de l’organisation.
+
+###### Art. 3
+
+<sup>1</sup> Le Conseil-exécutif est habilité à résilier la convention conformément à l’article 31.
+
+###### Art. 4
+
+<sup>1</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup> août 2009.
+
+###### Art. 5
+
+<sup>1</sup> Le présent arrêté est soumis à la votation facultative.
+
+Berne, le 8 septembre 2008 Au nom du Grand Conseil, la présidente: Loosli-Amstutz le chancelier: Nuspliger
+
+Tableau des modifications par date de décision
+
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 08.09.2008 | 01.08.2009 | Texte législatif | première version | 09-23 |
+
+Tableau des modifications par disposition
+
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 08.09.2008 | 01.08.2009 | première version | 09-23 |
+
+[^1]: RSB 101.1
