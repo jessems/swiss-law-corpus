@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "419.750"
 title: "Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV)"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/20103/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/20104/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4625"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Sie trägt damit zu einer koordinierten Berufsbildungspolitik bei.
 Wirksam seit 6. 5. 2007-
 
 1
-1. 10. 2007 77
+1. 10. 2010 85
 
 419.750
 
@@ -129,7 +129,7 @@ Die Anpassung der Beiträge erfolgt jährlich, mit Wirkung auf das
 Der Beitrag ist jeweils für ein volles Schuljahr geschuldet. Das Stichdatum für die Ermittlung der Schülerzahl wird im Anhang festgelegt.
 
 3
-1. 10. 2007 77
+1. 10. 2010 85
 
 419.750
 
@@ -222,7 +222,7 @@ Der Vereinbarung sind 21 Kantone beigetreten (Stand 18. 9. 2007). Somit ist
 die Vereinbarung seit 1. 8. 2007 wirksam.
 
 5
-1. 10. 2007 77
+1. 10. 2010 85
 
 419.750
 
@@ -246,7 +246,10 @@ Rechte und Pflichten eines Vereinbarungskantons zu.
 
 Berufsfachschulvereinbarung
 
-Anhang
+Anhang zur Interkantonalen Vereinbarung über die Beiträge
+an die Ausbildungskosten in der beruflichen Grundbildung
+(Berufsfachschulvereinbarung, BFSV)*
+Schuljahre 2009/2010 und 2010/2011
 1. Angebote und Tarife
 Umfang
 
@@ -255,19 +258,19 @@ Brückenangebote
 Schulischer Anteil
 1–2,5 Tage pro Woche
 
-6'000
+7'100
 
 Schulischer Anteil
 3–5 Tage pro Woche
 
-12'000
+13'500
 
 Berufsfachschule
 
 Berufsmaturität
 nach der Lehre
 
-Überbetriebliche
+überbetriebliche
 Kurse (üK)
 
 Hinweise
@@ -280,30 +283,30 @@ Angebotsbereich
 
 Einzeljahreslektion2)
 
-1–7 Jahreslektionen 400 pro Jahreslektion
+1–7 Jahreslektionen 900 pro Jahreslektion
 
 Teilzeit3)
 
 Duale Lehre
-6'000
+7'100
 (1–2 Tage), mit
 oder ohne lehrbegleitende Berufsmaturität3)
 
 Vollzeit
 
-12'000
+13'500
 Lehrwerkstätten,
 HMS, Basislehrjahr
 (inkl. üK)
 
 Vollzeit 1 Jahr4)
 
-12'000
+13'500
 
 berufsbegleitend,
 2 Jahre4)
 
-6'000
+7'100
 
 Lektionenpauschale
 
@@ -321,23 +324,23 @@ Qualifikationsverfahren
 Klärung durch
 SBBK (Art. 6)
 
+* Entscheid der Vereinbarungskantone BPSV vom 13. März 2008, Inkrafttreten
+per 1. August 2009.
 1)
-
 Die Basis für die Beiträge bilden die Ergebnisse der Erhebung des BBT für das
-Jahr 2004. Allerdings sind die vorliegenden Daten noch ungenügend differenziert und auf der Seite des Bundesamts für Statistik fehlen ebenfalls verlässliche
-Angaben betreffend Vollzeit- und Teilzeit-Absolventen.
+Jahr 2006.
 2)
-Beim Besuch von weniger als 8 Lektionen pro Woche kommt der Einzellektionentarif zur Anwendung
+Beim Besuch von weniger als 8 Lektionen pro Woche kommt der Einzellektionentarif zur Anwendung.
 3)
 In Fällen, in denen der berufliche und der allgemeinbildende Unterricht an zwei
 verschiedenen ausserkantonalen Orten stattfindet, ist maximal der ordentliche
 Tarif fällig. Die Aufteilung wird zwischen den beteiligten Kantonen geregelt.
 4)
 Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer
-12'000.–).
+13'500.–).
 
 7
-1. 10. 2007 77
+1. 10. 2010 85
 
 419.750
 Angebotsbereich
