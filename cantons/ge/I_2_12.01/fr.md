@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 12.01"
 title: "Règlement d’exécution de la loi sur les agents intermédiaires"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/175272/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/175273/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31406"
 format: "pdf"
 ---
@@ -20,13 +20,14 @@ du 31 octobre 1950
 (Entrée en vigueur : 5 novembre 1950)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
-vu l’article 18 de la loi sur les agents intermédiaires, du 20 mai 1950 (ci‑après : loi), (7)
+vu l’article 18 de la loi sur les agents intermédiaires, du 20 mai 1950 (ci‑après : la loi), (7)
 arrête :
-Art. 1 (12) Délégation de compétences
+Art. 1 (13) Délégation de compétences
 Conformément à l'article 17, alinéa 1, de la loi, et sur délégation du Conseil d'Etat, le département des institutions (ci-après : département) est compétent pour :
-a) dresser le tableau officiel de chacune des professions visées à l'article 1 de la loi;
-b) recevoir et instruire les requêtes et délivrer les autorisations prévues à l'article 2 de la loi;
-c) exercer les attributions prévues à l'article 8 de la loi.
+a) dresser le tableau officiel de chacune des professions (art. 1 de la loi);
+b) recevoir et instruire les requêtes et délivrer les autorisations (art. 2 de la loi);
+c) refuser les autorisations (art. 3 de la loi);
+d) exercer les attributions concernant les garanties (art. 8 de la loi).
 Art. 2 (12) Demande d'autorisation
 1 Celui qui désire exercer l'une des professions définies par la loi doit adresser sa requête au département, en y joignant :
 a) un bref curriculum vitae, dans lequel il indique notamment, par ordre chronologique, ses diverses activités professionnelles antérieures;
@@ -160,6 +161,10 @@ Entrée en vigueur
 30.05.2006
 01.01.2009
 
+18.08.2009
+
+01.08.2009
+
 Modifications :
 1. d.t. : 26 devenu sans objet
 2. n.t. : 15/3 phr. 1, 19
@@ -175,3 +180,4 @@ Modifications :
 12. n. : 2, 5 (note), 20 (note);
 n.t. : 1, 4, 5/1, 6, 7/1, 7/2, 16/3, 16/4, 20/1;
 a. : 8
+13. n.t. : 1
