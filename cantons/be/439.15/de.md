@@ -1,298 +1,272 @@
 ---
 jurisdiction: "BE"
 number: "439.15"
-title: "Regierungsratsbeschluss betreffend das BEJUNE-Abkommen über die Beiträge im Bereich der Berufsbildung"
+title: "Regierungsratsbeschluss über die Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die Beiträge an die Unterrichtskosten"
 lang: "de"
-version: "2001-08-01"
-source: "https://www.lexfind.ch/tolv/113031/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/113036/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20914"
 format: "pdf"
 ---
 
 439.15
-16. Mai 2001
+6. Mai 2009
 
 Regierungsratsbeschluss
-betreffend das BEJUNE-Abkommen über die Beiträge im Bereich der
-Berufsbildung
+über die Vereinbarung zwischen den Kantonen Bern, Jura und
+Neuenburg über die Beiträge an die Unterrichtskosten (BEJUNEVereinbarung)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 88 Absatz 4 der Kantonsverfassung vom 6. Juni 1993 [BSG 101.1] ,
-gestützt auf Artikel 24 des Gesetzes vom 21. Januar 1998 über die Berufsbildung und die Berufsberatung
-(BerG [BSG 435.11] ),
+gestützt auf Artikel 54 des Gesetzes vom 14. Juni 2005 über die Berufsbildung, die Weiterbildung und die
+Berufsberatung (BerG) [BSG 435.11] und Artikel 66 des Mittelschulgesetzes (MiSG) [BSG 433.12] vom 27.
+März 2007,
 auf Antrag der Erziehungsdirektion,
 beschliesst:
-1. Der Regierungsrat genehmigt die von den Erziehungsdirektoren der Kantone Bern, Jura und
-Neuenburg beantragte Totalrevision des BEJUNE-Abkommens über die Beiträge im Bereich der
-Berufsbildung.
-2. Dieser Beschluss tritt nach Genehmigung der genannten Abkommensrevision durch die
-Regierungen der Kantone Jura und Neuenburg am 1. August 2001 in Kraft.
-Bern, 16. Mai 2001
+1. Der Regierungsrat genehmigt die im Anhang wiedergegebene Vereinbarung zwischen den
+Kantonen Bern, Jura und Neuenburg über die Beiträge an die Unterrichtskosten (BEJUNEVereinbarung).
+2. Dieser Beschluss tritt am 1. August 2009 in Kraft.
+Bern, 6. Mai 2009
 Im Namen des Regierungsrates
-Die Präsidentin: Andres
+Die Präsidentin: Egger-Jenzer
 Der Staatsschreiber: Nuspliger
-BEJUNE-Abkommen über die Beiträge im Bereich der Berufsbildung
-Gestützt auf das Bundesgesetz vom 19. April 1978 über die Berufsbildung vereinbaren die
-Vertragskantone Bern, Jura und Neuenburg
-Folgendes:
-1. Ziele
+Anhang
+Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die Beiträge an die
+Unterrichtskosten (BEJUNE-Vereinbarung)
+Der Regierungsrat des Kantons Bern,
+die Regierung des Kantons Jura,
+der Staatsrat des Kantons Neuenburg,
+vereinbaren Folgendes:
+
 Art. 1
-Mit diesem Abkommen erklären die Vertragskantone ihre Bereitschaft,
+Geltungsbereich und Zweck
+1 Diese Vereinbarung regelt den Beitrag der Vereinbarungskantone an die Unterrichtskosten im Bereich
+
+der nachobligatorischen Ausbildung, mit Ausnahme der Universitäten, der Fachhochschulen und der
+Pädagogischen Hochschulen.
+2 Die Vereinbarung trägt somit dazu bei,
+
 a
 
+den Jungen eine grosse Auswahl an Ausbildungen anzubieten, indem sie die Einrichtungen der
+Vereinbarungskantone als Einrichtungen erachtet, die Ausbildungen anbieten, die allen Jungen
+aus den Vereinbarungskantonen zugänglich sind,
+
 b
+
+den Personen in Ausbildung zu erlauben, die Einrichtungen der Vereinbarungskantone zu
+besuchen, ohne dadurch benachteiligt zu werden,
+
 c
+
+den Vereinbarungskantonen zu ermöglichen, ihre Einrichtungen auf optimale Weise zu nutzen,
+
 d
 
-die Schulen innerhalb des Abkommens als Bildungsangebote für die Auszubildenden der
-gesamten Region zu betrachten, deren optimale Ausnützung anzustreben sowie bei der
-Schaffung neuer Bildungsangebote interkantonal zusammenzuarbeiten;
-den Auszubildenden den Besuch der Schulen innerhalb der Region ohne Nachteile zu
-ermöglichen;
-für den Besuch dieser Schulen einheitliche Schulbeiträge sowie für diese ein einheitliches
-Berechnungs- und Erhebungsverfahren festzulegen;
-eine ausgeglichene Schulzuteilung der Auszubildenden sowie der Schülerinnen und Schüler
-anzustreben.
+die Personen in Ausbildung gleichmässig zu verteilen,
 
-2. Grundsätze
+e
+
+sich auf neue Ausbildungen zu einigen und die interkantonale Zusammenarbeit zu stärken,
+
+f
+
+die Beiträge an Unterrichtskosten sowie deren Berechnung und Erhebung zu vereinheitlichen.
+
+3 Zwei Vereinbarungskantone können Bestimmungen erlassen, die von denen dieser Vereinbarung
+
+abweichen.
+4 Anhang I enthält eine vollständige Liste der Einrichtungen, bei denen diese Vereinbarung zur
+
+Anwendung kommt.
+5 Anhang I wird von den zuständigen Departementsvorsteherinnen und Departementsvorstehern geändert
+
+und angepasst.
 Art. 2
-Auszubildende aus den Vertragskantonen, die eine Schule ausserhalb ihres Wohnsitzkantons besuchen,
-sind denjenigen aus dem Schulortskanton rechtlich gleichgestellt, insbesondere hinsichtlich Aufnahme,
-Promotion, Ausschluss und Schulgebühren.
+Grundsätze
+1 Um an einer Einrichtung eines Vereinbarungskantons zugelassen zu werden, muss die Person in
+
+Ausbildung
+a
+
+die im Kanton der vorherigen Ausbildung geltenden Zulassungsbedingungen und
+
+b
+
+die im Kanton der angestrebten Ausbildung geltenden Zulassungsbedingungen erfüllen.
+
+2 Die Vereinbarungskantone gewähren Personen in Ausbildung aus den anderen Vereinbarungskantonen
+
+dieselben Rechte wie ihren eigenen Personen in Ausbildung. Sie können den Zugang von Personen in
+Ausbildung aus anderen Vereinbarungskantonen begrenzen.
+3 Die Personen in Ausbildung unterstehen der Schulgesetzgebung des Ausbildungskantons, namentlich
+
+was die Versetzung, den Ausschluss und die Ausbildungsgebühren betrifft.
+4 Bezüglich der Stipendien und anderer Studienförderungsmassnahmen unterstehen die Personen in
+
+Ausbildung der Gesetzgebung ihres Wohnsitzkantons.
 Art. 3
-1 Die Kantone entrichten für ihre Auszubildenden, die ausserkantonale Schulen der Region besuchen, pro
-
-Schuljahr und pro Schultyp einheitliche Schulbeiträge.
-2 Massgebend ist der stipendienrechtliche Wohnsitz. [
+Gründe
+1 Die Vereinbarungskantone können Beiträge an die Unterrichtskosten leisten, wenn
 
 a
 
-Der stipendienrechtliche Wohnsitz ist der zivilrechtliche Wohnsitz der Eltern der Antragstellerin
-oder des Antragstellers bei Beginn der Ausbildung oder der Sitz der letztinstanzlich zuständigen
-Vormundschaftsbehörde.
+die Person in Ausbildung in einem Vereinbarungskanton ein Ausbildungsangebot nutzen kann,
+für das es in ihrem Wohnsitzkanton keine Entsprechung gibt,
 
 b
 
-Schweizerbürgerinnen und Schweizerbürger, deren Eltern nicht in der Schweiz Wohnsitz haben
-oder die ohne ihre Eltern im Ausland wohnen, haben ihren stipendienrechtlichen Wohnsitz im
-Heimatkanton. Bei mehreren Heimatorten gilt der zuletzt erworbene Heimatort.
-Für mündige, von der Schweiz anerkannte Flüchtlinge und Staatenlose, deren Eltern im Ausland
-Wohnsitz haben, ist der stipendienrechtliche Wohnsitz im Zuweisungskanton begründet.
-Buchstabe e bleibt vorbehalten.
-Für mündige Ausländerinnen und Ausländer, deren Eltern verstorben sind oder im Ausland
-Wohnsitz haben, ist der stipendienrechtliche Wohnsitz im Kanton des zivilrechtlichen Wohnsitzes
-begründet. Buchstabe e bleibt vorbehalten.
-Mündige Personen, die nach Abschluss einer ersten Ausbildung ununterbrochen während
-mindestens zwei Jahren in einem Kanton wohnhaft und aufgrund einer Erwerbstätigkeit finanziell
-unabhängig waren, haben ihren stipendienrechtlichen Wohnsitz in diesem Kanton. Familienarbeit
-und Militärdienst gelten ebenfalls als Erwerbstätigkeit.
-Ein einmal erworbener stipendienrechtlicher Wohnsitz bleibt bis zur Begründung eines neuen
-bestehen.
+der Schulweg der Person in Ausbildung wesentlich verkürzt wird, wenn sie eine Einrichtung in
+einem anderen Vereinbarungskanton besucht, wobei namentlich der Entfernung und dem
+Fahrplan des öffentlichen Verkehrs Rechnung zu tragen ist,
 
 c
 
-d
+der Besuch einer Einrichtung in einem anderen Vereinbarungskanton aus zwingenden
+persönlichen und erhärteten Gründen nötig wird.
 
-e
+2 Sie können ausserdem Beiträge an die Unterrichtskosten entrichten, wenn der Besuch einer Einrichtung
 
-f
-]
+in einem der Vereinbarungskantone es der Person in Ausbildung erlaubt, ihre Schulausbildung wesentlich
+besser mit den Anforderungen einer künstlerischen, musikalischen oder sportlichen Tätigkeit auf hohem
+Niveau zu vereinbaren. Diese Beiträge sind bis spätestens am Ende des Semesters, in dessen Verlauf der
+Grund weggefallen ist, zu entrichten.
+3 Sie können zudem Beiträge an die Unterrichtskosten entrichten, wenn der Besuch einer Einrichtung in
 
+einem der Vereinbarungskantone es der Person in Ausbildung erlaubt, die gesamte oder einen Teil der
+Ausbildung in derselben Einrichtung abzuschliessen, und dies bis spätestens zwei Jahre nachdem sie
+ihren Wohnsitz oder ihren Ausbildungsplatz in einem Lehrbetrieb in einen anderen Vereinbarungskanton
+verlegt hat.
 Art. 4
-Die Vertragskantone sorgen durch institutionalisierte regelmässige Kontakte für eine koordinierte
-Anwendung und Weiterentwicklung dieses Abkommens.
-3. Geltungsbereich
+Zahlungspflichtiger Kanton
+1 Bei Personen, die in einem Unternehmen ausgebildet werden, wird der Beitrag von demjenigen Kanton
+
+geschuldet, der den Lehrvertrag genehmigt hat.
+2 Bei den anderen Personen in Ausbildung wird der Beitrag von demjenigen Wohnsitzkanton geschuldet,
+
+der in der Interkantonalen Vereinbarung vom 22. Juni 2006 über die Beiträge an Ausbildungskosten in der
+beruflichen Grundbildung (BFSV) als Wohnsitzkanton definiert ist.
 Art. 5
-1 Im Anhang wird abschliessend festgelegt, für welche Schulen das Abkommen im Einzelnen gilt.
-2 Die Vertragskantone können auf Antrag des Schulortskantons über die Aufnahme weiterer öffentlicher
+Beiträge an die Unterrichtskosten
+1 Anhang II legt die Beiträge an die Unterrichtskosten fest.
+2 Die Beiträge an die Unterrichtskosten werden festgelegt
 
-und privater Schulen in den Anhang entscheiden.
-4. Kosten
-Art. 6
-1 Die Schulbeiträge werden dem Landesindex der Konsumentenpreise angepasst, sofern dieser um 5
-
-Punkte steigt. Massgebend ist der Landesindex der Konsumentenpreise vom Mai 2000: 147,0 Punkte
-(Dezember 1982: 100 Punkte).
-2 Die jährlichen Schulbeiträge werden wie folgt festgelegt:
-
-CHF
 a
 
-Gewerbliche und kaufmännische Berufsschulen sowie
-hauswirtschaftliche Berufsschulen
-
-3 100.–
+nach der Art der Einrichtung und
 
 b
 
-Berufsmaturitätsschulen, einschliesslich obligatorischer Unterricht (im
-Dualsystem)
+pro Semester, Modul oder Lektion.
 
-3 850.–
+3 Die in Anhang II festgelegten Beiträge werden von den betreffenden Departementsvorsteherinnen und
 
-c
+Departementsvorstehern überarbeitet und angepasst, dies erstmals per 1. August 2012.
+Art. 6
+Behandlung von Personen in Ausbildung ohne Bewilligung zum Besuch einer Einrichtung
+1 Die Vereinbarungskantone verlangen von den Personen in Ausbildung, die keine Bewilligung zum
 
-Vom BBT subventionierte Handelsschulen
-
-8 060.–
-
-d
-
-Lehrwerkstätten, kunstgewerbliche Schulen, Werkschulen, Vorkurse
-für kunstgewerbliche Vollzeitschulen, Anschlussjahr für
-Gymnasiastinnen und Gymnasiasten, die in eine (Vollzeit)Fachhochschule übertreten
-
-8 800.–
-
-e
-
-Berufsmaturitätsklassen nach Erwerb des eidg. Fähigkeitsausweises
-(zur vollständigen Ausbildung)
-
-8 800.–
-
-f
-
-zweijährige Berufsmaturitätsklassen nach Erwerb des eidg.
-Fähigkeitsausweises (zur vollständigen Ausbildung), pro Schuljahr
-
-4 400.–
-
-g
-
-Höhere Fachschulen, Vollzeit
-
-7 500.–
-
-Höhere Fachschulen, berufsbegleitend, pro Wochenlektion auf
-Jahresbasis
-
-250.–
-
-Höhere Fachschulen, Baukastensystem, pro Lektion
-
-6.–
-
-3 Die Schulbeiträge sind für ein volles Semester oder Modul geschuldet.
-4 Der zu Beginn eines Schuljahres geltende Tarif gilt für das ganze Schuljahr.
+Besuch einer Einrichtung in ihrem Wohnsitzkanton erhalten haben, zusätzlich zu den
+Ausbildungsgebühren einen Betrag, der mindestens den Beiträgen an die Unterrichtskosten gemäss den
+nationalen oder westschweizerischen Vereinbarungen entspricht.
+2 Die Gesetzgebung der Vereinbarungskantone bleibt vorbehalten.
 
 Art. 7
-1 Für die Auszubildenden, die in einem Lehrbetrieb ausgebildet werden, wird der Schulbeitrag vom Kanton
+Vollzugskommission
+1 Eine aus drei bis sechs Mitgliedern bestehende Kommission überwacht den Vollzug dieser
 
-geschuldet, der dem Vertrag zugestimmt hat.
-2 Für die Auszubildenden, Schülerinnen, Schüler und Studierenden, die in einer unter Artikel 6 Absatz 2
+Vereinbarung.
+2 Die Kommissionsmitglieder werden zu gleichen Teilen von den zuständigen Ämtern und Stellen der
 
-Buchstaben c bis g genannten Schule ausgebildet werden, wird der Schulbeitrag vom
-stipendienrechtlichen Wohnsitzkanton geschuldet.
-5. Verfahren
+Vereinbarungskantone bezeichnet.
+3 Die Kommission hat namentlich folgende Aufgaben:
+
+a
+
+Sie überprüft jährlich die allfälligen Änderungen der Anhänge I und II,
+
+b
+
+schlägt mögliche Änderungen dieser Vereinbarung und ihrer Anhänge vor,
+
+c
+
+erlässt Empfehlungen für den Vollzug dieser Vereinbarung.
+
 Art. 8
-Die Anmeldung erfolgt an die aufnehmende Schule, die sie vor Ausbildungsbeginn der zuständigen
-Dienststelle des zahlungspflichtigen Kantons zum Entscheid vorlegt.
+Stichdaten
+Die Stichdaten für die Berechnung der Anzahl Personen in Ausbildung sind der 15. November und der 15.
+Mai.
 Art. 9
-Stichdaten für die Ermittlung der Schülerzahlen sind der 15. November und der 15. Mai.
+Geschuldete Beiträge
+Die Beiträge werden für ein ganzes Semester oder ein vollständiges Modul geschuldet.
 Art. 10
-Die Schulen oder die Dienststellen stellen sich einmal pro Jahr, frühestens am 31. Mai, Rechnung für die
-gemäss Abkommen aufgenommenen Auszubildenden des laufenden Ausbildungsjahres. Die Rechnung ist
-innert 30 Tagen zu begleichen.
+Gesuch und Anmeldung
+1 Personen in Ausbildung richten ihre Gesuche um Übernahme der Beiträge an die Unterrichtskosten
+
+a
+
+vor der Anmeldung an einem Gymnasium oder an einer Fachmittelschule an die zuständige
+Stelle ihres Wohnsitzkantons,
+
+b
+
+bei anderen Ausbildungen an die aufnehmende Einrichtung, die sie vor Beginn der Ausbildung
+zur Entscheidung an die zuständige Stelle des Wohnsitzkantons weiterleitet.
+
+2 Jeder Vereinbarungskanton legt das Vollzugsverfahren unter Berücksichtigung der Empfehlungen der
+
+Vollzugskommission fest.
 Art. 11
-1 Verlegen die Eltern ihren Wohnsitz in einen anderen Vertragskanton, können die Schülerinnen und
-
-Schüler die bisherige Schule weiter besuchen.
-2 Der neue Wohnsitzkanton hat die Beiträge ab Semesterbeginn nach dem Wohnsitzwechsel zu
-
-übernehmen.
+Rechnung
+Die Rechnungen werden zwei Mal pro Jahr, spätestens am 30. November und am 31. Mai, von den
+Bildungseinrichtungen oder von den zuständigen Stellen der Vereinbarungskantone ausgestellt. Die
+Rechnungen sind innerhalb von 30 Tagen zu begleichen.
 Art. 12
-Auszubildende, die in eine ausserkantonale Schule aufgenommen wurden, dürfen wegen Kündigung
-dieses Abkommens nicht von der Schule gewiesen werden. Der zahlungspflichtige Kanton hat die
-Schulbeiträge bis zum Abschluss der Ausbildung weiter zu leisten.
-6. Schlussbestimmungen
+Kündigung
+Diese Vereinbarung kann mit einer Kündigungsfrist von einem Jahr jeweils auf den 31. Juli gekündigt
+
+werden.
 Art. 13
-1 Dieses Abkommen kann mit Zustimmung aller Vertragskantone geändert werden.
-2 Der Anhang kann durch Beschluss der Vertragskantone jeweils vor Beginn eines nächsten Schuljahres
-
-revidiert werden.
-Dieses Abkommen tritt am 1. August 2001 in Kraft. Es kann mit einer Kündigungsfrist von einem Jahr
-jeweils auf den 31. Juli gekündigt werden.
-Bern, 16. Mai 2001
-Im Namen des Regierungsrates
-des Kantons Bern
-Die Präsidentin: Andres
-Der Staatsschreiber: Nuspliger
-Delsberg, 13. März 2001
-
-Im Namen der Regierung
-des Kantons Jura
-Der Präsident: Hêche
-Der Staatsschreiber: Jacquod
-Neuenburg, 2. Mai 2001
+Eingegangene Verpflichtungen
+Kündigt ein Vereinbarungskanton die Vereinbarung, bleiben die mit der Vereinbarung eingegangenen
+Verpflichtungen in Bezug auf Personen, die sich zum Zeitpunkt der Vereinbarungskündigung noch in
+Ausbildung befinden, unverändert bestehen.
+Art. 14
+Aufhebung von Erlassen
+Folgende Erlasse werden aufgehoben:
+1. Déclaration du 19 mars 1998 relative à la répartition des diverses formations faisant suite à la
+scolarité obligatoire dans les cantons de Berne, du Jura et de Neuchâtel (BEJUNE) [Erklärung
+vom 19. März 1998 in Bezug auf die Verteilung der verschiedenen postobligatorischen
+Ausbildungen in den Kantonen Bern, Jura und Neuenburg].
+2. BEJUNE-Abkommen vom 13. März sowie vom 2. und 13. Mai 2001 über die Beiträge im Bereich
+der Berufsbildung.
+3. BEJUNE-Vereinbarung vom 26. und 27. März sowie vom 8. August 2001 über die Mobilität der
+Schülerinnen und Schüler von allgemein bildenden Schulen der Sekundarstufe II in den
+Kantonen Bern, Jura und Neuenburg (einschl. Änderung vom 15. März 2007).
+4. Accord transitoire BEJUNE du 24 septembre 2001 réglant l’organisation et le financement des
+formations complémentaires requises pour l’admissibilité dans la Haute Ecole Spécialisée Santé
+Social [Übergangsvereinbarung BEJUNE vom 24. September 2001 über die Organisation und
+Finanzierung der für die Zulassung zur Fachhochschule Gesundheit/Soziale Arbeit erforderlichen
+Zusatzausbildungen].
+Art. 15
+Inkrafttreten
+Diese Vereinbarung tritt nach dem entsprechenden Entscheid der drei Kantone auf das folgende
+Schuljahr hin, aber frühestens am 1. August 2009, in Kraft.
+Neuenburg, 13. Mai 2009
 Im Namen des Staatsrates
-des Kantons Neuenburg
-Der Präsident: Béguin
-Der Staatsschreiber: Reber
-Anhang 1
-Herkunft der Auszubildenden:
-Kanton Jura
-Kanton Neuenburg
-Aufnahmekanton:
-Kanton Bern
-Bezeichnung der Schulen:
--
+Der Präsident: Roland Debély
+Der Staatsschreiber: Jean-Marie Reber
+Delsberg, 5. Mai 2009
+Im Namen der Regierung
+Der Präsident: Michel Probst
+Der Staatsschreiber: Sigismond Jacquod
+Bern, 6. Mai 2009
+Im Namen des Regierungsrates
+Die Präsidentin: Barbara Egger-Jenzer
+Der Staatsschreiber: Kurt Nuspliger
+Anhang I
 
-Berufsbildungszentrum Biel - Bienne (BBZ Biel)
-Kantonale Schule für Gestaltung, Biel
-Vollzeit-Berufsmittelschule (BMS 2)
-Berufsmaturitätsschule (BMS)
-Handelsschulen Biel, Neuenstadt, St. Immer (Abteilung Diplom + kaufm. BM)
-Berufsvorbereitungsjahr (10. Schuljahr) in Biel, Moutier und St. Immer
-Kaufmännisches Berufsbildungszentrum Berner Jura (CPC-JB) in Tramelan mit Unterrichtseinheit
-in Moutier
-Centre professionnel artisanal et industriel du Jura bernois (CPAI - JB) in St. Immer mit
-Unterrichtseinheit in Moutier
-Bildungszentrum Feusi, Biel (Arzthelferinnen)
-Schweizerische Hochschule für die Holzwirtschaft (SH-Holz), Biel
-Centre de formation des professions de la santé (CEFOPS), St. Immer
-Hochschule für Technik und Architektur (HTA-BI), Biel
+Anhang II
 
-Anhang 2
-Herkunft der Auszubildenden:
-Kanton Bern
-Kanton Neuenburg
-Aufnahmekanton:
-Kanton Jura
-Bezeichnung der Schulen:
--
-
-Centre professionnel, Delsberg
-Ecole professionnelle supérieure, integrierte BM (EPS1), Delsberg
-Ecole professionnelle commerciale, Delsberg
-Centre professionnel, Pruntrut
-Ecole professionnelle commerciale, Pruntrut
-Ecole d'Horlogerie et de microtechnique (école de métiers), Pruntrut
-Ecole professionnelle commerciale supérieure, integrierte BM (EPS1), Delsberg
-Ecole professionnelle supérieure, integrierte BM (EPS1), Pruntrut
-Ecole professionnelle commerciale supérieure, Vollzeit-BM (EPS2), Pruntrut
-Ecole technique, Pruntrut
-
--
-
-Ecole de commerce, Delsberg
-Ecole de commerce, Pruntrut
-Institut agricole du Jura, 2852 Courtemelon (Hauswirtschaft)
-
-Anhang 3
-Herkunft der Auszubildenden:
-Kanton Jura
-Kanton Bern
-Aufnahmekanton:
-Kanton Neuenburg
-Bezeichnung der Schulen:
--
-
-Centre professionnel du Littoral neuchâtelois (CPLN), Neuenburg
-Lycée Jean-Piaget, Neuenburg
-Centre cantonal de formation professionnelle des métiers du bâtiment, Colombier
-Centre intercommunal de formation des Montagnes neuchâteloises (CIFOM), Le Locle / La
-Chaux-de-Fonds
-Ecole romande d'aide familiale (ERAF), Neuenburg - ab Ende des ad-hoc-Abkommens
-
-Anhang 4
-16. 5. 2001 RRB BAG 03–39, in Kraft am 1. 8.2001
+Anhang III
+6.5.2009 RRB
+BAG 09–52, in Kraft am 1. 8. 2009
