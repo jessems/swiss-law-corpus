@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "622.111"
 title: "Vollzugsverordnung zur Verordnung über die Berufsbildung, Berufsberatung und Weiterbildung"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/85223/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/85226/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17285"
 format: "pdf-layout"
 ---
@@ -426,15 +426,13 @@ Das Amt für Berufsbildung kann im Rahmen der bewilligten Mittel Pilot- oder Leh
 
 <sup>2</sup> Im Übrigen gilt der kantonale Gebührentarif.
 
-###### § 46 Berufsfachschulen
+###### § 46[^6] Berufsfachschulen
 
 <sup>1</sup> Für den Besuch der Angebote zur Vorbereitung auf die berufliche Grundbildung sowie der Schulen für Lernende ausserhalb der betrieblich organisierten Grundbildung werden Schulgelder erhoben. Diese werden bei Schuljahresbeginn oder bei Semesterbeginn fällig. In begründeten Fällen, insbesondere wenn eine Lehrstelle angetreten wird, können diese ganz oder teilweise zurückerstattet werden.
 
-<sup>2</sup> Für Repetentinnen und Repetenten sowie für Lernende ohne Lehrvertrag ist der Unterricht an den kantonalen Berufsfachschulen kostenpflichtig.
+<sup>2</sup> Der Regierungsrat legt die Höhe der Schulgelder nach Anhörung der Kommission für Berufsfachschulen fest.
 
-<sup>3</sup> Der Regierungsrat legt die Höhe der Schulgelder nach Anhörung der Kommission für Berufsfachschulen fest.
-
-<sup>4</sup> Die Berufsfachschulen stellen Dritten für die Benützung der Infrastruktur verursachergerechte Kosten in Rechnung.
+<sup>3</sup> Die Berufsfachschulen stellen Dritten für die Benützung der Infrastruktur verursachergerechte Kosten in Rechnung.
 
 # 3. Kosten
 
@@ -470,22 +468,23 @@ Die Rektorinnen oder Rektoren sowie die Lehrbetriebsvertretungen der kaufmännis
 
 Mit dem Inkrafttreten dieses Beschlusses werden die folgenden Erlasse aufgehoben:
 
-- a) Regierungsratsbeschluss über den Vollzug der Verordnung über die Berufsbildung und Berufsberatung (Berufsbildungs-Statut) vom 3. Januar 1984;[^6]
-- b) Regierungsratsbeschluss über die Schulgelder für den Besuch ausserkantonaler Berufsschulen vom 10. August 1970;[^7]
-- c) Verordnung über die Förderung der allgemeinen Erwachsenenbildung vom 29. Oktober 2002.[^8]
+- a) Regierungsratsbeschluss über den Vollzug der Verordnung über die Berufsbildung und Berufsberatung (Berufsbildungs-Statut) vom 3. Januar 1984;[^7]
+- b) Regierungsratsbeschluss über die Schulgelder für den Besuch ausserkantonaler Berufsschulen vom 10. August 1970;[^8]
+- c) Verordnung über die Förderung der allgemeinen Erwachsenenbildung vom 29. Oktober 2002.[^9]
 
 ###### § 52 Veröffentlichung, Inkrafttreten
 
-<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2007 in Kraft.[^9]
+<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2007 in Kraft.[^10]
 
 <sup>2</sup> Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-93 mit Änderungen vom 27. Mai 2008 (GS 22-9a) und vom 17. Juni 2008 (GS 22-22y).
+[^1]: GS 21-93 mit Änderungen vom 27. Mai 2008 (GS 22-9a), vom 17. Juni 2008 (GS 22-22y) und vom 23. Juni 2009 (GS 22-69).
 [^2]: GS 21-66.
 [^3]: Fassung vom 17. Juni 2008.
 [^4]: Abs. 2 und 3 (neu) in der Fassung vom 27. Mai 2008; bisheriger Abs. 3 wurde zu Abs. 4.
 [^5]: Abs. 1 Bst. a in der Fassung vom 17. Juni 2008.
-[^6]: GS 17-471.
-[^7]: GS 15-793.
-[^8]: GS 20-332.
-[^9]: Abl 2006 1942; Änderungen vom 17. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1339) und vom 27. Mai 2008 am 1. August 2008 (Abl 2008 1160) in Kraft getreten.
+[^6]: Abs. 2 aufgehoben am 23. Juni 2009; bisherige Abs. 3 und 4 werden zu Abs. 2 und 3.
+[^7]: GS 17-471.
+[^8]: GS 15-793.
+[^9]: GS 20-332.
+[^10]: Abl 2006 1942; Änderungen vom 17. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1339), vom 27. Mai 2008 am 1. August 2008 (Abl 2008 1160) und vom 23. Juni 2009 (§ 46 Abs. 2, 3 und 4) am 1. August 2009 (Abl 2009 1464) in Kraft getreten.
