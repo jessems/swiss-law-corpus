@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.04"
 title: "Datenschutzgesetz"
 lang: "fr"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/128170/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/128173/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22859"
 format: "pdf"
 ---
@@ -50,10 +50,10 @@ b
 les organes des collectivités et établissements ainsi que les personnes de droit privé dans la
 mesure où ils sont chargés d'une tâche publique.
 
-7 Les autorités de surveillance sont le délégué à la protection des données désigné par le Conseil-exécutif
+7 Les autorités de surveillance sont l’autorité cantonale de surveillance en vertu de l’article 32, ainsi que
 
-en vertu de l'article 32, ainsi que les autorités désignées par les communes et les autres corporations de
-droit communal en vertu de l'article 33, 1er alinéa. [Anciens alinéas 3 à 6]
+les autorités désignées par les communes et les autres corporations de droit communal en vertu de
+l’article 33, 1er alinéa. [Teneur du 12. 6. 2009]
 Art. 3
 Données particulièrement dignes de protection
 Est considérée comme donnée particulièrement digne de protection toute information relative
@@ -731,3 +731,5 @@ le 1. 1. 2003
 ROB 07–50 (art. 16); L sur l'harmonisation des registres officiels (LReg); en vigueur dès le 1. 7. 2007
 31.3.2008 L
 ROB 08–102; en vigueur dès le 1. 12. 2008
+12.6.2009 L
+ROB 09–61; en vigueur dès le 1. 8. 2009
