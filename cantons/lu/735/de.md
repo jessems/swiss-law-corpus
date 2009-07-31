@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "735"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/60158/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/60161/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11384"
 format: "pdf"
 ---
@@ -732,7 +732,8 @@ b. eine hohe Wohn- und Siedlungsqualität entsteht.
 4 Die Einhaltung dieser Anforderungen ist durch Bebauungs- oder Gestaltungspläne sicherzustellen. Die
 
 Minimalfläche für einen Gestaltungsplan mit verdichteter Bauweise beträgt 2000 m2.
-Zwischentitel 33
+
+… 33
 § 39 34
 § 40 35
 
@@ -2344,7 +2345,7 @@ Gebäudeteile separat berechnet.
 
 andere Regelung ersetzt werden.
 
-V. Schutz des Orts- und Landschaftsbildes
+V. Schutz des Orts- und Landschaftsbildes sowie der Kulturdenkmäler 86a
 § 140
 
 Eingliederung, Begrünung
@@ -2363,21 +2364,32 @@ Gebäude- und Grundstückunterhalt
 
 Bauten und Anlagen und ihre Umgebung sind zur Wahrung eines schutzwürdigen Orts- und
 Landschaftsbildes in gutem Zustand zu erhalten.
-§ 142
+§ 142 87a
 
-Schutz bedeutender Gebäude und historischer Ortskerne
+Schutz bedeutender Gebäude, Anlagen, historischer Ortskerne sowie archäologischer Fundstellen
 
 1 Bei Veränderungen an Gebäuden oder Gebäudeteilen von geschichtlicher, kunstgeschichtlicher oder
 
-besonderer architektonischer Bedeutung ist der Bausubstanz, dem Charakter, der Gestalt und der optischen
-Wirkung dieser Bauten Rechnung zu tragen. Das gilt auch für Neubauten und Änderungen an bestehenden
-Bauten in der Umgebung solcher Bauwerke.
+besonderer architektonischer Bedeutung, insbesondere an solchen, die im Bauinventar gemäss dem Gesetz
+über den Schutz der Kulturdenkmäler vom 8. März 1960 87b eingetragen sind, ist der Bausubstanz, dem
+Charakter, der Gestalt und der optischen Wirkung dieser Bauten Rechnung zu tragen. Das gilt auch für
+Neubauten und Änderungen an bestehenden Bauten in der Umgebung solcher Bauwerke.
 
 2 In historischen Ortskernen sind Neubauten und bauliche Veränderungen im Massstab, im Material und in
 
 der Farbgebung der bestehenden Bebauung anzupassen. Gebäude dürfen erst abgebrochen werden, wenn die
-Baubewilligung für den Neubau erteilt ist. Das gleiche gilt für Gebäude, die sich in einer Zone zum Schutz
-des Ortsbildes befinden.
+Baubewilligung für den Neubau erteilt ist. Das Gleiche gilt für Gebäude, die sich in einer Zone zum Schutz
+des Ortsbildes befinden oder im Bauinventar eingetragen sind.
+
+3 Sind im Bauinventar als schützenswert eingetragene Objekte oder im archäologischen Fundstelleninventar
+
+eingetragene Fundstellen von Planungen oder Bewilligungen betroffen, ist die für Denkmalpflege und
+Archäologie zuständige kantonale Dienststelle in das Verfahren einzubeziehen. Eingriffe in eingetragene
+Fundstellen sind von der zuständigen Dienststelle zu bewilligen. Die Bewilligung ist gebührenfrei.
+
+4 Im Übrigen richtet sich der Schutz bedeutender Gebäude und Anlagen sowie historischer Ortskerne nach
+
+dem Gesetz über den Schutz der Kulturdenkmäler vom 8. März 1960.
 § 143 88
 
 Antennen und vergleichbare Anlagen
@@ -2445,6 +2457,7 @@ Vollzugsverordnung 95 geregelt.
 2 Ist die geschlossene Bauweise zwingend vorgeschrieben und können sich zwei Nachbarn über die
 
 Ausführung einer gemeinsamen Brandmauer nicht verständigen, gilt folgende Regelung:
+
 a. Der zuerst Bauende ist berechtigt, eine Brandmauer mit ihrer Mitte auf die Grenze zu stellen, und zwar
 ohne Entschädigung für die Inanspruchnahme des fremden Bodens.
 b. Baut später der Nachbar an, hat er dem zuerst Bauenden den halben Wert der Mauer zu ersetzen, soweit
@@ -2493,6 +2506,7 @@ Benützung der Bauten und Anlagen
 
 Die Gemeinde hat jederzeit die Benützung von Räumen zu verbieten, wenn sie gesundheitsschädlich oder
 mit Gefahr verbunden ist.
+
 § 152
 
 Besonnung
@@ -2549,6 +2563,7 @@ Ausnahmen
 
 Aus wichtigen Gründen, insbesondere bei Umbauten und zum Schutz des Orts- und Landschaftsbildes,
 können in der Baubewilligung Ausnahmen von den Bestimmungen der §§ 152–155 gestattet werden.
+
 § 157
 
 Behindertengerechtes Bauen
@@ -2647,6 +2662,7 @@ bereits zwingende Vorschriften bestehen, und die Transportrouten und Anlieferung
 5 Sie hat die Einhaltung dieser Vorschriften und der gestützt darauf erlassenen Verfügungen periodisch zu
 
 kontrollieren. 105
+
 6 Die Absätze 1–5 gelten auch für Abbrucharbeiten.
 
 d. Bezug von Neubauten
@@ -2657,7 +2673,6 @@ Voraussetzungen
 Räume, die zum Aufenthalt von Menschen bestimmt sind, dürfen erst bezogen werden, wenn sie
 fertiggestellt und genügend ausgetrocknet sind, der Anschluss an die Trinkwasserversorgung und die
 Kanalisation vollzogen ist, keine Gefahr für Gesundheit und Sicherheit der Bewohner besteht und die
-
 Bedingungen und Auflagen der Baubewilligung, soweit möglich, erfüllt sind.
 
 VIII. Energie
@@ -2702,6 +2717,7 @@ ungünstigen lufthygienischen oder energietechnischen Voraussetzungen kann sie d
 2 Im Einzugsgebiet von Fernheizwerken kann die Gemeinde in der Baubewilligung verlangen, dass
 
 Neubauten an diese anzuschliessen sind. Der Anschluss kann nur verfügt werden, wenn die Anschluss- und
+
 Betriebsgebühren öffentlicher Fernheizwerke oder die Wärmebezugspreise privater Fernheizwerke
 angemessen sind.
 
@@ -2762,7 +2778,6 @@ Begriffe
 
 mit einem Warenangebot für Selbstverbraucher und gegebenenfalls von Dienstleistungsunternehmen, deren
 Nettoflächen in enger räumlicher Beziehung zueinander stehen und die planerisch oder baulich eine Einheit
-
 bilden.
 
 2 Einkaufszentren bieten ohne Einschränkung auf einzelne Branchen insbesondere Waren für den täglichen
@@ -2924,7 +2939,6 @@ Bundesrechtliche Ausnahmen für Bauvorhaben ausserhalb der Bauzonen
 
 Für Bauvorhaben ausserhalb der Bauzonen richten sich die Ausnahmen von der Zonenkonformität nach den
 bundesrechtlichen Vorschriften bei
-
 a.
 
 standortgebundenen Bauten und Anlagen (Art. 24 Bundesgesetz über die Raumplanung),
@@ -3040,7 +3054,6 @@ Verordnung, in der auch die Ausnahmen und eine Übergangsbestimmung vorzusehen s
 4 Mit der Einreichung des Baugesuchs nehmen die Grundeigentümer am Baubewilligungsverfahren teil und
 
 geben ihr Einverständnis zu Eigentumsbeschränkungen, die zur Sicherung von Auflagen verfügt werden.
-
 §§ 189 und 190 129
 § 191 130
 
@@ -3151,7 +3164,6 @@ Prüfung des Baugesuchs
 
 und Nutzungsvorschriften entspricht und ob das Baugrundstück erschlossen ist. Ist dies der Fall, ist die
 Baubewilligung zu erteilen. Andernfalls ist sie zu verweigern, sofern die Mängel nicht durch Auflagen und
-
 Bedingungen in der Baubewilligung behoben werden können. Vorbehalten bleibt § 182 bei Bauvorhaben
 ausserhalb der Bauzonen.
 
@@ -3194,7 +3206,10 @@ Vereinfachtes Baubewilligungsverfahren
 Für die vom Regierungsrat in der Verordnung bezeichneten Bauten, Anlagen und Änderungen derselben,
 über die in einem vereinfachten Baubewilligungsverfahren entschieden werden kann, gilt abweichend von
 den Bestimmungen in den §§ 188 ff., dass
-a. dem Baugesuch nur ein Situationsplan und die weiteren jeweils noch erforderlichen Unterlagen
+a.
+
+dem Baugesuch nur ein Situationsplan und die weiteren jeweils noch erforderlichen Unterlagen
+
 beizulegen sind,
 b. das Bauprojekt nicht auszustecken ist,
 c.
@@ -3205,7 +3220,6 @@ d. das Baugesuch den Anstössern gemäss § 193 Absatz 3 und weiteren betroffene
 dem Bauvorhaben nicht durch Unterschrift zugestimmt haben, mit dem Hinweis bekannt zu geben ist, dass
 sie innert zehn Tagen Einsprache erheben können,
 Unterabsatz e 138a
-
 § 198a 139 Behandlungsfristen
 Der Regierungsrat legt in der Verordnung für alle Verfahren zur Errichtung, Änderung oder Zweckänderung
 von Bauten und Anlagen Fristen und deren Wirkungen fest.
@@ -3317,7 +3331,6 @@ G. Rechtsschutz
 Rechtsmittel
 
 Alle in Anwendung des Bundesgesetzes über die Raumplanung und dieses Gesetzes erlassenen Entscheide
-
 und Beschlüsse können innert 20 Tagen mit Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht
 angefochten werden, soweit dieses Gesetz nichts anderes bestimmt.
 § 207 144
@@ -3376,7 +3389,6 @@ Wiederherstellung des gesetzmässigen Zustandes
 1 Wer einer gestützt auf das Bundesgesetz über die Raumplanung und dieses Gesetz erlassenen Verfügung
 
 zuwiderhandelt oder eine Bedingung oder Auflage nicht erfüllt, hat auf seine Kosten den rechtswidrigen
-
 Zustand zu beseitigen.
 
 2 Die Gemeinde hat nach den Vorschriften des Verwaltungsrechtspflegegesetzes 145 für die
@@ -3458,10 +3470,10 @@ Strafbestimmung
 
 1 Vorsätzliche oder fahrlässige Widerhandlungen gegen die §§ 113, 122 Absätze 1–3, 124, 125 Absatz 1,
 
-126 Absätze 1–3, 127, 129 Absätze 1 und 3, 136 Absatz 2, 142 Absatz 2 Sätze 2 und 3, 149, 152 Absatz 1,
-153 Absatz 2, 154 Absätze 2 und 3, 158 Absätze 1 und 2, 174 Absätze 1 und 2, 184 Absatz 1, 187 Absatz 1,
-200 Absatz 1 Satz 1, 202 Absatz 1 und 203 Absätze 1, 2 und 4 dieses Gesetzes werden mit Busse bis 20000
-Franken bestraft. 152
+126 Absätze 1–3, 127, 129 Absätze 1 und 3, 136 Absatz 2, 142 Absatz 2 Sätze 2 und 3 und Absatz 3 Satz 2,
+149, 152 Absatz 1, 153 Absatz 2, 154 Absätze 2 und 3, 158 Absätze 1 und 2, 174 Absätze 1 und 2, 184
+Absatz 1, 187 Absatz 1, 200 Absatz 1 Satz 1, 202 Absatz 1 und 203 Absätze 1, 2 und 4 dieses Gesetzes
+werden mit Busse bis 20000 Franken bestraft. 152
 
 2 In besonders schweren Fällen und bei Rückfall kann auf Busse bis 4 0000 Franken erkannt werden. 152a
 
@@ -3490,11 +3502,9 @@ Das Strassengesetz vom 15. September 1964 153 wird wie folgt geändert:
 
 § 20a
 3. Zeitlich beschränktes Parkieren
+1 Wer ein Fahrzeug, mit Ausnahme der Fahrräder und Motorfahrräder, zeitlich beschränkt auf
 
-1 Wer ein Fahrzeug, mit Ausnahme der Fahrräder und Motorfahrräder, zeitlich beschränkt auf öffentlichem
-
-Grund parkiert, kann von der Gemeinde zu einer angemessenen Abgabe verpflichtet werden.
-
+öffentlichem Grund parkiert, kann von der Gemeinde zu einer angemessenen Abgabe verpflichtet werden.
 2 Bei der Bemessung der Abgabe sind insbesondere zu berücksichtigen:
 
 a.
@@ -3509,71 +3519,59 @@ das Ausmass und die Dauer der Beanspruchung,
 
 d. der wirtschaftliche Sondervorteil für die Parkierenden und die allfälligen Nachteile für das
 Gemeinwesen.
-
 3 Die Höhe der Abgaben ist vom Gemeinderat in einem Reglement festzulegen.
-
 4 Die Abgaben sind im Sinne von § 20 Absatz 2 zu verwenden.
 
 Die Ziffern 3–5 zu den Überschriften werden zu den Ziffern 4–6 der Überschriften.
 
 § 47
 4. Anstösser- und Interessentenbeiträge
-
 1 Die Gemeinde überbindet die Kosten für Erstellung, Korrektion, Belagseinbau, Belagsänderung und
 
 Unterhalt ganz oder teilweise den Interessierten nach dem Perimeterverfahren.
-
 2 Der Gemeinderat setzt den Perimeter fest.
 
 § 48
-
 II. Private Quartierstrassen
-
 1. Neubau und Korrektion
 
 1 Private Quartierstrassen sind von den interessierten Grundeigentümern nach den vom Gemeinderat
 
 genehmigten Projekten zu bauen und zu korrektionieren.
+2 Die Gemeinde kann, wenn das öffentliche Interesse es erfordert, private Quartierstrassen erstellen
 
-2 Die Gemeinde kann, wenn das öffentliche Interesse es erfordert, private Quartierstrassen erstellen oder
-
-daran Korrektionen vornehmen, falls die interessierten Grundeigentümer es nicht tun und ein Begehren
+oder daran Korrektionen vornehmen, falls die interessierten Grundeigentümer es nicht tun und ein Begehren
 interessierter Grundeigentümer vorliegt. Der Gemeinderat entscheidet über das Gesuch. Das Strassenprojekt
 bedarf der Genehmigung des Regierungsrates nach § 76. Die Kosten sind vom Gemeinderat nach dem
 Perimeterverfahren zu verteilen.
+3 Die Gemeinde kann eine private Quartierstrasse gegen den Willen privater Grundeigentümer selber
 
-3 Die Gemeinde kann eine private Quartierstrasse gegen den Willen privater Grundeigentümer selber bauen
-
-oder korrektionieren. Der Gemeinderat verteilt die Kosten nach dem Perimeterverfahren.
+bauen oder korrektionieren. Der Gemeinderat verteilt die Kosten nach dem Perimeterverfahren.
 
 § 67a
 II. Festlegung von Baulinien
-
 1 Der Gemeinderat hat dafür zu sorgen, dass bei der Planung und Projektierung neuer öffentlicher und
 
 privater Strassen Baulinien festgelegt werden.
-
 2 Der Raum zwischen der Strasse und der Baulinie ist nach Möglichkeit umgebungsgerecht zu gestalten
 
 (Begrünung, Pflästerung usw.).
-
 Die Ziffern II–IX zu den Überschriften werden zu den Ziffern III–X der Überschriften.
 
 § 80 Absatz 7 (neu)
+7 Im Bau- und Zonenreglement können die Absätze 2, 5 und 6 durch eine andere Regelung ersetzt
 
-7 Im Bau- und Zonenreglement können die Absätze 2, 5 und 6 durch eine andere Regelung ersetzt werden.
+werden.
 
 § 103 Absätze 1 und 3a
+1 Gegen Entscheide des Gemeinderates über Grundeigentümerbeiträge (§§ 35, 35a, 43, 43a, 47, 47a, 53,
 
-1 Gegen Entscheide des Gemeinderates über Grundeigentümerbeiträge (§§ 35, 35a, 43, 43a, 47, 47a, 53, 60,
-
-63 und 90) und über die Kostentragung bei privaten Strassen (§§ 48 Abs. 2 und 3, 49, 61 und 62) ist die
+60, 63 und 90) und über die Kostentragung bei privaten Strassen (§§ 48 Abs. 2 und 3, 49, 61 und 62) ist die
 Einsprache im Sinne des Verwaltungsrechtspflegegesetzes und gegen die Einspracheentscheide die
 Verwaltungsgerichtsbeschwerde zulässig. Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu.
+3 Gegen Entscheide des Regierungsrates aufgrund dieses Gesetzes ist die
 
-3 Gegen Entscheide des Regierungsrates aufgrund dieses Gesetzes ist die Verwaltungsgerichtsbeschwerde
-
-nur in folgenden Fällen zulässig:
+Verwaltungsgerichtsbeschwerde nur in folgenden Fällen zulässig:
 a.
 
 Sondergebrauch und gesteigerter Gemeingebrauch von Strassen (§§ 19 Abs. 3, 20 und 20a).
@@ -3590,20 +3588,18 @@ Abstand der Bauten und Anlagen
 1 Sofern keine Baulinie im Sinne von § 136 des Planungs- und Baugesetzes in einem Zonen- oder
 
 Bebauungsplan besteht, beträgt der Abstand neuer Bauten und Anlagen von Wäldern mindestens 20 m.
+2 Das Volkswirtschaftsdepartement kann nach Anhören der Eigentümer des angrenzenden Waldes
 
-2 Das Volkswirtschaftsdepartement kann nach Anhören der Eigentümer des angrenzenden Waldes kleinere
-
-Abstände im Rahmen eines Gestaltungsplan- oder Baubewilligungsverfahrens bewilligen, wenn die
+kleinere Abstände im Rahmen eines Gestaltungsplan- oder Baubewilligungsverfahrens bewilligen, wenn die
 Sicherheit der Bewohner und eine genügende Besonnung der Wohn- und Arbeitsräume gewährleistet sind
 und die forstwirtschaftlichen Interessen es gestatten.
-
 3 Der Abstand wird ab einer Entfernung von 2 m von der Stockmittenverbindungslinie der Randbäume
 
 gemessen.
+4 Entlang Waldrändern dürfen in Bauzonen keine Einfriedungen erstellt und keine
 
-4 Entlang Waldrändern dürfen in Bauzonen keine Einfriedungen erstellt und keine Terrainveränderungen
-
-vorgenommen werden, welche eine zweckmässige Waldbewirtschaftung übermässig erschweren.
+Terrainveränderungen vorgenommen werden, welche eine zweckmässige Waldbewirtschaftung übermässig
+erschweren.
 § 217
 
 Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches im Kanton Luzern
@@ -3613,19 +3609,16 @@ Kanton Luzern vom 21. März 1911 155 wird wie folgt geändert:
 
 § 93a (neu)
 7. Nachbarliches Zutrittsrecht
+1 Der Grundeigentümer ist berechtigt, Nachbargrundstücke zu betreten oder vorübergehend zu
 
-1 Der Grundeigentümer ist berechtigt, Nachbargrundstücke zu betreten oder vorübergehend zu benützen,
+benützen, soweit es für die Errichtung, die Veränderung oder den Unterhalt von Bauten, Einfriedungen und
+andern Anlagen längs der Grenze unumgänglich ist (Art. 695 ZGB).
+2 Ebenso dürfen für die Wiederherstellung, den Unterhalt oder die Reinigung von Brunnen, Leitungen
 
-soweit es für die Errichtung, die Veränderung oder den Unterhalt von Bauten, Einfriedungen und andern
-Anlagen längs der Grenze unumgänglich ist (Art. 695 ZGB).
+und dergleichen Nachbargrundstücke betreten oder vorübergehend benützt werden.
+3 Wer ein solches Recht ausüben will, muss dem Nachbarn sein Vorhaben rechtzeitig anzeigen. Er hat
 
-2 Ebenso dürfen für die Wiederherstellung, den Unterhalt oder die Reinigung von Brunnen, Leitungen und
-
-dergleichen Nachbargrundstücke betreten oder vorübergehend benützt werden.
-
-3 Wer ein solches Recht ausüben will, muss dem Nachbarn sein Vorhaben rechtzeitig anzeigen. Er hat die
-
-Arbeiten mit grösstmöglicher Sorgfalt auszuführen und einen allfälligen Schaden zu ersetzen. Bei
+die Arbeiten mit grösstmöglicher Sorgfalt auszuführen und einen allfälligen Schaden zu ersetzen. Bei
 Streitigkeiten über Bestand oder Umfang des nachbarlichen Zutrittsrechts entscheidet der Zivilrichter am Ort
 der gelegenen Sache im Verfahren nach § 349 der Zivilprozessordnung. Der Zutrittsberechtigte kann vom
 Richter auch dann zu einer angemessenen Sicherheitsleistung verpflichtet werden, wenn das Zutrittsrecht als
@@ -3637,12 +3630,11 @@ Steuergesetz
 Das Steuergesetz vom 27. Mai 1946 156 wird wie folgt geändert:
 
 § 36 Absatz 3 Ziffer 2
-
 3 Die Besteuerung wird aufgeschoben:
 
-2. bei Landumlegungen und Grenzregulierungen nach den Bestimmungen des Planungs- und Baugesetzes
-und bei Güterzusammenlegungen nach den Bestimmungen des Gesetzes über die Unterstützung der
-Bodenverbesserungen, des Gesetzes betreffend Güterzusammenlegungen und Siedelungen sowie des
+2. bei Landumlegungen und Grenzregulierungen nach den Bestimmungen des Planungs- und
+Baugesetzes und bei Güterzusammenlegungen nach den Bestimmungen des Gesetzes über die Unterstützung
+der Bodenverbesserungen, des Gesetzes betreffend Güterzusammenlegungen und Siedelungen sowie des
 Forstgesetzes.
 § 219
 
@@ -3651,7 +3643,6 @@ Gesetz über die Handänderungssteuer
 Das Gesetz über die Handänderungssteuer vom 28. Juni 1983 157 wird wie folgt geändert:
 
 § 3 Ziffer 1
-
 Steuerfreie Handänderungen sind:
 1. der Übergang eines Grundstücks im Zusammenhang mit Landumlegungen und Grenzregulierungen nach
 den Bestimmungen des Planungs- und Baugesetzes und im Zusammenhang mit Güterzusammenlegungen
@@ -3664,7 +3655,6 @@ Gesetz über die Grundstückgewinnsteuer
 Das Gesetz über die Grundstückgewinnsteuer vom 31. Oktober 1961 158 wird wie folgt geändert:
 
 § 4 Absatz 1 Ziffer 3
-
 1 Die Besteuerung wird aufgeschoben:
 
 3. bei Landumlegungen und Grenzregulierungen nach den Bestimmungen des Planungs- und Baugesetzes,
@@ -3680,10 +3670,9 @@ Das Gesetz über den Wasserbau und die Wasserkraft vom 30. Januar 1979 159 wird 
 
 § 28
 Interessentenbeiträge
-
-Besorgt die Gemeinde den Unterhalt, kann der Gemeinderat die Unterhaltspflicht nach den §§ 109–112 des
-Planungs- und Baugesetzes ganz oder teilweise den Interessierten überbinden. In die Beitragspflicht können
-auch die Eigentümer künstlicher Wassereinleitungen einbezogen werden.
+Besorgt die Gemeinde den Unterhalt, kann der Gemeinderat die Unterhaltspflicht nach den §§ 109–112
+des Planungs- und Baugesetzes ganz oder teilweise den Interessierten überbinden. In die Beitragspflicht
+können auch die Eigentümer künstlicher Wassereinleitungen einbezogen werden.
 
 II. Aufhebung bisherigen Rechts
 § 222
@@ -3906,9 +3895,14 @@ Absatz 5 aufgehoben.
 85a Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 103).
 85b Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 103).
 86 SRL Nr. 760
+86a Fassung gemäss Änderung des Gesetzes über den Schutz der Kulturdenkmäler vom 6. April 2009, in Kraft seit dem 1. August 2009 (G
+2009 209).
 87 Aufgehoben durch Änderung vom 22. Juni 1998, in Kraft seit dem 1. Januar 1999 (G 1998 278).
-88 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 
+87a Fassung gemäss Änderung des Gesetzes über den Schutz der Kulturdenkmäler vom 6. April 2009, in Kraft seit dem 1. August 2009 (G
+2009 209).
+87b SRL Nr. 595. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+88 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 89 SR 784.40
 90 SR 814.710
 91 Aufgehoben durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
@@ -3934,11 +3928,11 @@ festgelegt.
 103b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 104 Aufgehoben durch Änderung vom 20. März 1995, in Kraft seit dem 26. November 1995 (G 1995 449).
 105 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+
 106 Fassung gemäss Änderung vom 11. Mai 1993, in Kraft seit dem 28. November 1993 (G 1993 427).
 107 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 108 Fassung gemäss Änderung vom 20. März 1995, in Kraft seit dem 26. November 1995 (G 1995 449).
 108a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
 109 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 110 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 111 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
@@ -3964,11 +3958,11 @@ festgelegt.
 128a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 129 Aufgehoben durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 130 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+
 130a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 131 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 132 Eingefügt durch Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 133 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
-
 133a Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 103).
 134 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 134a Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
@@ -3994,14 +3988,15 @@ festgelegt.
 (G 2001 1).
 147 SR 311.0
 147a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G
+
 2006 277).
 148 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 148a Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 149 § 211 Absatz 1 vom Bundesrat, gestützt auf Artikel 962 Absatz 2 ZGB, am 10. Mai 1990 genehmigt.
-
 150 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
 151 SRL Nr. 680
-152 Fassung gemäss Änderung vom 8. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 201).
+152 Fassung gemäss Änderung des Gesetzes über den Schutz der Kulturdenkmäler vom 6. April 2009, in Kraft seit dem 1. August 2009 (G
+2009 209).
 152a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G
 2006 277).
 152b Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
@@ -4531,12 +4526,22 @@ K 2007 740
 
 G 2007 108
 
+K 2009 977
+
+G 2009 209
+
 6.
 7.
 8.
 9.
 
 13.
+
+14.
+
+G über den Schutz 6. 4. 09
+der Kulturdenkmäler,
+Änderung
 
 1
 
@@ -4557,3 +4562,6 @@ eingefügt
 177, 187, 188, 191, 192,
 194, 196, 198, 201–203,
 208–210, 214
+Titel vor § 140, §§ 142,
+geändert
+213
