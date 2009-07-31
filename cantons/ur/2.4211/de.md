@@ -3,15 +3,15 @@ jurisdiction: "UR"
 number: "2.4211"
 title: "PERSONALVERORDNUNG"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/89847/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/89849/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18118"
 format: "pdf"
 ---
 
 2.4211
 PERSONALVERORDNUNG (PV)
-(vom 15. Dezember 1999 1 ; Stand am 1. August 2008)
+(vom 15. Dezember 1999 1 ; Stand am 1. August 2009)
 
 Der Landrat des Kantons Uri,
 gestützt auf Artikel 90 Absatz 2 der Kantonsverfassung 2 ,
@@ -132,9 +132,9 @@ Artikel 9
 
 c) Landrat
 
-1 Der Landrat wählt jene Angestellten, die die Verfassung oder die beson-
+1 Der Landrat wählt jene Angestellten, die die Verfassung oder die besonde-
 
-dere Gesetzgebung seiner Wahl unterstellt. Er wählt zudem die Kanzleidirektorin oder den Kanzleidirektor.
+re Gesetzgebung seiner Wahl unterstellt. Er wählt zudem die Kanzleidirektorin oder den Kanzleidirektor.
 2 Das Antragsrecht liegt ausschliesslich beim Regierungsrat.
 3 Dem Landrat sind alle Bewerbungen mitzuteilen, die bis zur Antragstellung
 nicht zurückgezogen worden sind.
@@ -142,12 +142,11 @@ Artikel 10
 
 Entstehung des Arbeitsverhältnisses
 
-1 Das Arbeitsverhältnis entsteht durch den Abschluss eines schriftlichen Ar-
+1 Das
 
-beitsvertrages, der sich im Rahmen dieser Verordnung bewegt.
-2 Bei Volkswahlen und bei Wahlen durch den Landrat entsteht das Arbeits-
-
-verhältnis mit der Wahl.
+Arbeitsverhältnis entsteht durch den Abschluss eines schriftlichen
+Arbeitsvertrages, der sich im Rahmen dieser Verordnung bewegt.
+2 Bei Volkswahlen und bei Wahlen durch den Landrat entsteht das Arbeitsverhältnis mit der Wahl.
 3. Abschnitt:
 
 Gestaltung und Handhabung
@@ -176,7 +175,8 @@ der Kündigung begründet.
 2 Befristete Arbeitsverhältnisse dürfen längstens für ein Jahr begründet und
 
 höchstens um ein weiteres Jahr verlängert werden. Für Lehrkräfte kann das
-befristete Arbeitsverhältnis darüber hinaus verlängert werden, wenn das variable Pensenangebot es erfordert.
+befristete Arbeitsverhältnis darüber hinaus verlängert werden, wenn das
+variable Pensenangebot es erfordert.
 3 Bei Lehrverträgen gilt die Dauer des Lehrverhältnisses als Dauer des Arbeitsverhältnisses.
 3
 
@@ -209,18 +209,15 @@ g) dauernde volle Arbeitsunfähigkeit;
 h) Tod;
 i) Ablauf der Amtsdauer.
 Artikel 15
+1 Ein
 
 Kündigung beim unbefristeten Arbeitsverhältnis
 a) Fristen
 
-1 Ein unbefristetes Arbeitsverhältnis endigt durch schriftliche Kündigung sei-
-
-tens der angestellten Person oder seitens des Kantons.
-2 Während der Probezeit kann das Arbeitsverhältnis jederzeit mit einer Kün-
-
-digungsfrist von zwei Monaten gekündigt werden.
+unbefristetes Arbeitsverhältnis endigt durch schriftliche Kündigung
+seitens der angestellten Person oder seitens des Kantons.
+2 Während der Probezeit kann das Arbeitsverhältnis jederzeit mit einer Kündigungsfrist von zwei Monaten gekündigt werden.
 3 Nach Ablauf der Probezeit gelten folgende Kündigungsfristen:
-
 a) ab dem 1. bis und mit dem 9. Anstellungsjahr drei Monate;
 b) ab dem 10. Anstellungsjahr vier Monate;
 c) für Lehrpersonen generell vier Monate.
@@ -249,7 +246,8 @@ oder wirtschaftlichen Gegebenheiten angepasst wird und die angestellte
 Person die Annahme des neuen oder eines anderen zumutbaren Aufgabenbereiches ablehnt oder die Zuweisung eines anderen Arbeitsbereiches nicht möglich ist;
 c) wenn die angestellte Person dauerhaft ungenügende Leistungen erbringt;
 d) wenn durch das Verhalten der angestellten Person die Aufgabenerfüllung der vorgesetzten Person oder anderer Angestellten erheblich erschwert wird;
-e) wenn die angestellte Person ihre wesentlichen Verpflichtungen nach dieser Verordnung verletzt hat;
+e) wenn die angestellte Person ihre wesentlichen Verpflichtungen nach
+dieser Verordnung verletzt hat;
 f) wenn die angestellte Person eine strafbare Handlung begangen hat, die
 nach Treu und Glauben mit der konkreten Aufgabenerfüllung nicht vereinbar ist.
 3 Bevor der Kanton eine Kündigung ausspricht, hat er der angestellten Person das rechtliche Gehör zu gewähren. Er hat die Kündigung schriftlich zu
@@ -361,10 +359,10 @@ Artikel 23
 
 Zuständigkeit
 
-1 Für den Kanton ist die Anstellungsbehörde zuständig, ein unbefristetes Ar-
+1 Für
 
-beitsverhältnis zu kündigen, die fristlose Auflösung aus wichtigen Gründen
-zu verfügen oder die einvernehmliche Auflösung zu vereinbaren.
+den Kanton ist die Anstellungsbehörde zuständig, ein unbefristetes
+Arbeitsverhältnis zu kündigen, die fristlose Auflösung aus wichtigen Gründen zu verfügen oder die einvernehmliche Auflösung zu vereinbaren.
 2 Ist der Landrat Wahlbehörde, handelt der Regierungsrat an seiner Stelle.
 Seine Verfügungen über die Beendigung des Arbeitsverhältnisses bedürfen,
 um gültig zu sein, der Genehmigung durch den Landrat.
@@ -414,8 +412,9 @@ Lohnfortzahlung im Todesfall
 1 Den nächsten Angehörigen, an deren Lebensunterhalt der oder die ver-
 
 storbene Angestellte wesentlich beigetragen hat, wird bis Ende des zweiten,
-dem Todestag folgenden Monats der Lohn weiter ausbezahlt. Wenn die verstorbene Person 15 Jahre und mehr im Dienste des Staates gestanden hat,
-wird der Lohn während drei Monaten ausbezahlt.
+dem Todestag folgenden Monats der Lohn weiter ausbezahlt. Wenn die
+verstorbene Person 15 Jahre und mehr im Dienste des Staates gestanden
+hat, wird der Lohn während drei Monaten ausbezahlt.
 2 In besonderen Fällen kann der Regierungsrat diese Frist um höchstens
 zwei Monate verlängern.
 3 Sind keine bezugsberechtigten Hinterlassenen da, so wird der Lohn bis
@@ -433,7 +432,8 @@ Arbeitsleistung
 1 Die Angestellten sind zur persönlichen Arbeitsleistung verpflichtet.
 2 Sie haben sich rechtmässig, korrekt und freundlich zu verhalten und ihre
 
-Aufgaben sorgfältig, gewissenhaft und wirtschaftlich auszuführen. Dabei haben sie die Gesamtinteressen des Kantons zu wahren.
+Aufgaben sorgfältig, gewissenhaft und wirtschaftlich auszuführen. Dabei
+haben sie die Gesamtinteressen des Kantons zu wahren.
 ___________
 18
 
@@ -527,7 +527,8 @@ Artikel 31
 
 Stellvertretung, vorübergehende Zuweisung anderer Arbeit
 
-Angestellte sind, soweit zumutbar, verpflichtet, Stellvertretungen und vorübergehend andere Arbeiten zu übernehmen, auch wenn diese nicht in ihren besonderen Tätigkeitsbereich fallen.
+Angestellte sind, soweit zumutbar, verpflichtet, Stellvertretungen und vorübergehend andere Arbeiten zu übernehmen, auch wenn diese nicht in ihren
+besonderen Tätigkeitsbereich fallen.
 Artikel 32
 
 Versetzung
@@ -657,9 +658,9 @@ Artikel 41
 Stufenbeschleunigung und Beförderung
 bei andauernder ausgezeichneter Leistung
 
-1 In Ausnahmefällen kann der Regierungsrat den Stufenanstieg beschleu-
+1 In Ausnahmefällen kann der Regierungsrat den Stufenanstieg beschleuni-
 
-nigen.
+gen.
 2 Für mehrjährige, ausgezeichnete Leistungen bleibt Artikel 47 vorbehalten.
 
 Artikel 42
@@ -756,7 +757,8 @@ Dienstaltersgeschenk
 1 Jeder und jedem Angestellten wird nach zwanzig und je weiteren fünf ef-
 
 fektiv geleisteten Dienstjahren ein Dienstaltersgeschenk im Betrag einer
-Monatsbesoldung ausgerichtet. Nach 25 Jahren beträgt die Gratifikation einmalig anderthalb und nach 40 Jahren einmalig zwei Monatslöhne.
+Monatsbesoldung ausgerichtet. Nach 25 Jahren beträgt die Gratifikation
+einmalig anderthalb und nach 40 Jahren einmalig zwei Monatslöhne.
 ___________
 23
 24
@@ -811,11 +813,14 @@ Artikel 53
 
 Militär-, Zivilschutz- und Zivildienst
 
-1 Während des obligatorischen oder freiwilligen Militär-, Zivilschutz- und Zi-
+1 Während
 
-vildienstes wird die volle Besoldung ausgerichtet, sofern die Dienstleistung
+des obligatorischen oder freiwilligen Militär-, Zivilschutz- und
+Zivildienstes wird die volle Besoldung ausgerichtet, sofern die Dienstleistung
 30 Arbeitstage je Kalenderjahr nicht übersteigt.
-2 Übersteigt die Dienstleistung je Kalenderjahr die Dauer von 30 Arbeitstagen, gilt folgender reduzierter Lohnanspruch:
+2 Übersteigt
+die Dienstleistung je Kalenderjahr die Dauer von
+30 Arbeitstagen, gilt folgender reduzierter Lohnanspruch:
 ___________
 25
 
@@ -1060,10 +1065,10 @@ Die Bestimmungen des Arbeitsgesetzes 35 zum Gesundheitsschutz im Allgemeinen und
 Ausnahmen
 
 Artikel 68
-1 In besonderen Fällen kann die Anstellungs- und Wahlbehörde von den Be-
+1 In
 
-stimmungen dieses Kapitels abweichen. Insbesondere kann sie statt einer
-Lohnklasse Stundenlöhne oder Fixa festlegen.
+besonderen Fällen kann die Anstellungs- und Wahlbehörde von den
+Bestimmungen dieses Kapitels abweichen. Insbesondere kann sie statt einer Lohnklasse Stundenlöhne oder Fixa festlegen.
 2 Abweichungen sind unzulässig, soweit sie die Rechte der Angestellten
 ausweiten.
 5. Kapitel:
@@ -1235,8 +1240,8 @@ Anhang 2 45
 ___________
 45
 
-Fassung gemäss RRB vom 28. Mai 2008, in Kraft gesetzt auf den 1. August 2008
-(AB vom 6. Juni 2008).
+Fassung gemäss LRB vom 3. September 2008, in Kraft gesetzt auf den 1. August 2009
+(AB vom 19. September 2008).
 
 24
 
