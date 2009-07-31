@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/102524/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/102530/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -490,10 +490,10 @@ au nombre d’heures effectivement fournies pour les parents de jour.
 
 Art. 40
 4. Rabais de famille
-1 Si une famille compte plus de deux personnes, le tarif horaire est réduit de 1,04 franc par membre
+1 Si une famille compte plus de deux personnes, le tarif horaire est réduit de 1,07 franc [Teneur du 6. 4.
 
-supplémentaire, mais ne doit pas être inférieur au tarif minimal de 0,65 franc par heure de prise en charge.
-[Teneur du 19. 6. 2008]
+2009] par membre supplémentaire, mais ne doit pas être inférieur au tarif minimal de 0,65 franc par heure
+de prise en charge. [Teneur du 19. 6. 2008]
 2 Est déterminant le nombre de personnes vivant sous le même toit (parents ou répondants et enfants
 
 envers lesquels ils ont une obligation d’entretien).
@@ -509,15 +509,15 @@ Art. 41
 déterminant de 3500 francs.
 2 Le tarif maximal par heure de prise en charge pouvant être facturé se monte à [Alinéa 2 selon teneur du
 
-23. 4. 2008]
+6. 4. 2009]
 
 a
 
-10,75 francs dans les garderies,
+11,10 francs dans les garderies,
 
 b à ... [Abrogées le 28. 5. 2008]
 d
-e 8,30 francs chez les parents de jour.
+e 8,55 francs chez les parents de jour.
 3 Le tarif maximal est facturé à partir d’un revenu mensuel déterminant de 13 000 francs.
 
 Art. 42
@@ -817,8 +817,15 @@ ROB 08–70; en vigueur dès le 1. 8. 2008
 17.9.2008 O
 ROB 08–107 (art. 20); O cantonale sur les allocations familiales (OCAFam); en vigueur dès le 1. 1. 2009
 6.4.2009 O
-ROB 09–45; en vigueur dès le 1. 1. 2009
+ROB 09–45; en vigueur dès le 1. 1. 2009 et le 1. 8. 2009
 Dispositions transitoires
+1. Le tarif maximal par heure de prise en charge pouvant être facturée dans les structures d’accueil
+exploitées durant la période transitoire mais jusqu’au 31 juillet 2010 au plus tard conformément
+aux dispositions de la législation sur l’aide sociale selon l’article 19 de l’ordonnance du 28 mai
+2008 sur les écoles à journée continue (OEC) [RSB 432.211.2] se monte à:
+11,20 francs dans les écoles à journée continue et les écoles gardiennes,
+5,35 francs dans les unités d’accueil de l’après-midi,
+4,35 francs dans les cantines.
 2. Les coûts normatifs par heure et par enfant dans les structures d’accueil exploitées durant la
 période transitoire mais jusqu’au 31 juillet 2010 au plus tard conformément aux dispositions de la
 législation sur l’aide sociale selon l’article 19 OEC se monte à:
