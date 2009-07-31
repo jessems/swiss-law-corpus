@@ -3,42 +3,43 @@ jurisdiction: "NW"
 number: "165.117_Anhang_1"
 title: "Vollzugsverordnung betreffend die Lehrpersonen (Anhang 1: Berufliche Tätigkeiten)"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/67587/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/67590/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13175"
 format: "pdf"
 ---
 
-165.117_Anhang_1
+165.117_Anhang_1 1
 Berufliche Tätigkeiten
-Lektionen entsprechen 45 Minuten.
+Die Dauer einer Lektionen beträgt 45 Minuten.
 Lehrperson für den Kindergarten
+Unterricht und Betreuung einer Klasse
 Unterrichtsverpflichtung:
 
-27 Lektionen
+29 Lektionen
 
 Lohnband:
 
-L6
+L9
 
 Lehrperson für den Heilpädagogischen Kindergarten
 Unterrichtsverpflichtung:
 
-27 Lektionen
+29 Lektionen
 
 Lohnband:
 
-L8
+L11
 
 Lehrperson Deutsch für fremdsprachige Kinder
 Unterrichtsverpflichtung
--
+–
 
 im Einzelunterricht
 
 34 Lektionen
 
--
+–
 
 im Gruppenunterricht
 
@@ -48,7 +49,7 @@ Lohnband:
 
 L9
 
-Legasthenie- oder Dyskalkulietherapeutin und –therapeut
+Legasthenie- oder Dyskalkulietherapeutin und -therapeut
 Einzel- oder Gruppenunterricht
 Unterrichtsverpflichtung:
 
@@ -79,7 +80,19 @@ Lohnband:
 
 L10
 
+Klassenlehrperson für die Grund-/Basisstufe
+Unterricht und Betreuung einer Klasse; Lehrdiplom für die Primarstufe, für die Kindergarten- und Unterstufe oder für den
+Kindergarten mit Zusatzqualifikation für die Grund-/Basisstufe
+Unterrichtsverpflichtung:
+
+29 Lektionen
+
+Lohnband:
+
+L10
+
 Klassenlehrperson an der 1. bis 4. Klasse der Primarschule
+
 Unterricht und Betreuung einer Klasse
 Unterrichtsverpflichtung:
 
@@ -165,20 +178,20 @@ zu 45 Minuten
 
 Fachlehrperson II für die Sekundarstufe I
 Unterrichten in einem oder zwei Fächern (z.B. Textiles Werken, Hauswirtschaft, Sport, Bildnerisches Gestalten) in der
-Regel in Halbklassen- oder Gruppenunterricht auf der Orientierungsstufe oder der Unterstufe der Mittelschule
-Lehrdiplom mit seminaristischer Ausbildung
+
+Regel in Halbklassen- oder Gruppenunterricht an der Orientierungsschule oder dem Untergymnasium; Lehrdiplom mit
+seminaristischer Ausbildung
 Unterrichtsverpflichtung:
 
 28 Lektionen
 
 Lohnband:
 
-L10
+L11
 
 Fachlehrperson I für die Sekundarstufe I
-Unterrichten in einem oder zwei Fächern auf der Orientierungsstufe oder der Unterstufe der Mittelschule
-Lehrdiplom mit universitärer Ausbildung oder Ausbildung an höherer Fachschule
-
+Unterrichten in einem oder zwei Fächern an der Orientierungsschule oder dem Untergymnasium; Lehrdiplom mit
+universitärer Ausbildung oder Ausbildung an höherer Fachschule
 Unterrichtsverpflichtung:
 
 28 Lektionen
@@ -212,118 +225,200 @@ Lohnband:
 L13
 
 Lehrperson für die Mittelschule
-Unterrichten von Jugendlichen in bestimmten Fächern in der Regel im Klassenunterricht; Hochschulabschluss und
-Höheres Lehramt
+Unterrichten in bestimmten Fächern in der Regel im Klassenunterricht.
+Eine stufengerechte pädagogische Ausbildung setzt das Lehrdiplom für Maturitätsschulen voraus oder eine andere
+pädagogische Ausbildung mit gleichem Niveau.
+Fachausbildung auf Tertiärstufe A (Universität oder ETH mit Master, Lizentiat, Diplom als Turn- und Sportlehrperson II
+oder Diplom als Musiklehrperson II) im zu unterrichtenden Fachbereich.
 Unterrichtsverpflichtung:
 
-23-25 Lektionen je Woche gemäss den
-Regelungen der Mittelschulkommission
+Untergymnasium
+
+Gymnasium
+
+Chemie inkl.
+Wahlpflichtbereich
+(ohne Laborassistenz)
+
+¾
+
+20 Lektionen
+
+Biologie / Physik inkl.
+Wahlpflichtbereich
+(ohne Laborassistenz)
+
+23 Lektionen
+
+21 Lektionen
+
+Sport
+
+25 Lektionen
+
+25 Lektionen
+
+alle übrigen Fächer
+gemäss Stundentafel
+
+25 Lektionen
+
+23 Lektionen
+
+alle übrigen
+Wahlpflichtfächer
+
+¾
+
+23 Lektionen
+
+Weiterbildungskurse
+
+26 Lektionen
+
+Weiterbildungskurse mit 25 Lektionen
+Zertifikatsabschluss
+Lohnband:
+
+L16
+
+Für Lehrpersonen, die Hauswirtschaft, Technisches Gestalten und Tastaturschreiben/Informatik ausschliesslich im
+Untergymnasium unterrichten, gelten die entsprechenden Bestimmungen für Fachlehrpersonen II für die Sekundarstufe I
+bzw. für Fachlehrpersonen I für die Sekundarstufe I in diesem Anhang.
+Für Instrumentalunterricht und Sologesangslektionen gelten die entsprechenden Bestimmungen in diesem Anhang.
+Lehrperson für die Berufsfachschule
+Eine stufengerechte pädagogische Ausbildung setzt die Lehrbefähigung für die Sekundarstufe II (Höheres Lehramt,
+berufspädagogische Bildung von 1800 Lernstunden, Diplom als Turn- und Sportlehrperson II) voraus oder eine andere
+pädagogische Ausbildung mit gleichem Niveau.
+Folgende Ausbildungen werden als gleichwertig beurteilt:
+–
+
+eidg. Fachausweis Ausbilder/-in entspricht einer Lehrbefähigung für die Sekundarstufe I;
+
+–
+
+berufspädagogische Bildung von 300 Lernstunden entspricht einer Lehrbefähigung für die Primarstufe.
+
+Unterrichtsverpflichtung:
+
+Lehrperson I:
+
+Unterricht an Berufsmaturitätsklassen
+
+23 Lektionen
+
+Weiterbildungskurse
+
+26 Lektionen
+
+Weiterbildungskurse mit Zertifikatsabschluss
+
+25 Lektionen
+
+alle übrigen Fächer
+
+26 Lektionen
 
 Lohnband:
 
 L16
 
-Lehrperson für die Berufsschule
-Unterrichtsverpflichtung:
-
-für Turnen 27 Lektionen
-für alle übrigen Fächer 26 Lektionen
-
-Lehrperson III:
-
--
-
-Lohnband:
-
-L13
-
-- Abschluss einer Höheren Fachschule oder
-Diplom einer höheren Fachprüfung mit
-pädagogischer Zusatzausbildung oder
-- abgeschlossene Berufsausbildung mit
-Berufspraxis oder
-
+Fachausbildung auf Tertiärstufe A
+(Fachhochschule, Universität oder ETH mit
+Master, Lizentiat oder Diplom als Turn- und
+Sportlehrperson II) im zu unterrichtenden
+Fachbereich
 Lehrperson II:
 
--
-
-Diplom als Turn- und Sportlehrer I
-
--
+Lehrperson III:
 
 Lohnband:
 
 L15
 
-- eidg. Diplom als Berufsschullehrperson bzw.
-Wirtschaftsfachlehrperson oder
-- Lehrdiplom für die Sekundarstufe I sowie
-fachliche und berufspädagogische Zusatzausbildung
-oder
+–
 
-Lehrperson I:
+Fachausbildung auf Tertiärstufe A
+(Fachhochschule, Universität oder ETH mit
+Bachelor, Sekundarlehrdiplom oder
 
--
+–
 
-Diplom als Turn- und Sportlehrer II
+Diplom als Turn- und Sportlehrperson I) im zu
+unterrichtenden Fachbereich oder
 
--
+–
+
+Fachausbildung auf Tertiärstufe B (Höhere
+Fachschule oder eidg. höhere Fachprüfung)
+im zu unterrichtenden Fachbereich
 
 Lohnband:
 
-L16
+L14
 
-- Universitäts- oder Fachhochschulabschluss in
-den zu unterrichtenden Fächern und Lehrbefähigung
-für die Sekundarstufe II sowie berufspädagogische
-Zusatzausbildung
+Fachausbildung auf Tertiärstufe B (Eidg.
+Berufsprüfung) im zu unterrichtenden Fachbereich
+Lehrperson IV:
+
+Lohnband:
+
+L13
+
+Fachausbildung auf Sekundarstufe II (Eidg.
+Fähigkeitszeugnis) mit Berufspraxis
 Lehrpersonen für Instrumentalunterricht und Sologesang
-Unterrichtsverpflichtung:
-Einzel- und Kleingruppenunterricht:
 
-28 Stunden
+Unterrichtsverpflichtung
+Einzel- und Kleingruppenunterricht
 
-Grossgruppenunterricht/Ensemble:
+28 Stunden 2
+
+– Grossgruppenunterricht/Ensemble
+Lehrperson I:
+Lohnband:
 
 28 Lektionen
-
-Lehrperson I:
-
 L12
 
--
+–
 
-Lohnband:
-
-- Lehrdiplom staatlich anerkannter
-Musikberufsschulen oder vergleichbare Ausbildung
-
+Lehrdiplom staatlich anerkannter
+Musikberufsschulen oder vergleichbare
+Ausbildung
 Lehrperson II:
 
--
+Lehrperson III:
 
 Lohnband:
 
 L9
 
-- Musikpädagogische Spezialausbildung im
+–
+
+Musikpädagogische Spezialausbildung im
 Unterrichtsfach oder
-- Primarschul- oder Kindergartenpatent mit
-anerkannter Zusatzausbildung im Grundschulbereich
-oder
 
-Lehrperson III:
+–
 
--
+Primarschul- oder Kindergartenpatent mit
+anerkannter Zusatzausbildung im
+Grundschulbereich oder
+
+–
 
 vergleichbare Ausbildung
 
--
-
 Lohnbänder:
 
--
+L6, L3, L1
 
 Weitere Musiklehrkräfte
+Endnoten
+1
 
-L6, L3, L1
+Fassung gemäss Regierungsratsbeschluss vom 3. März 2009, A 2009, 359; in Kraft seit 1. August 2009
+
+2
+
+Fassung gemäss Regierungsratsbeschluss vom 9. Juni 2009, A 2009, 1060; in Kraft seit 1. August 2009
