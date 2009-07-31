@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "143.110"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/82914/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/82916/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16795"
 format: "pdf-layout"
 ---
@@ -203,11 +203,11 @@ Es bestehen folgende Departemente:
 
 <sup>2</sup> Es besorgt die allgemeinen Geschäfte des Departementes und weitere, ihm übertragene Sachaufgaben.
 
-###### § 24 Gliederung
+###### § 24[^7] Gliederung
 
 <sup>1</sup> Der Regierungsrat gliedert die Departemente in Ämter, die dem Departementsvorsteher unmittelbar unterstellt sind. Er kann Dienststellen bilden, die einem Amt, dem Departementssekretariat oder dem Departementsvorsteher direkt unterstellt werden.
 
-<sup>2</sup> Durch die Gesetzgebung können Verwaltungsaufgaben an kantonale Anstalten oder an private Organisationen übertragen werden. Unselbständige Anstalten werden einem Departementsvorsteher unterstellt, selbständige Anstalten zugeordnet.
+<sup>2</sup> Durch die Gesetzgebung können Verwaltungsaufgaben an kantonale Anstalten oder an private Organisationen übertragen werden. Unselbständige Anstalten werden einem Departement oder einem Amt unterstellt, selbständige Anstalten zugeordnet.
 
 ###### § 25 Verwaltungsleitung
 
@@ -231,7 +231,7 @@ Es bestehen folgende Departemente:
 
 <sup>3</sup> Sind mehrere Departemente an einem Geschäft interessiert, das vom Regierungsrat zu behandeln ist, wird ein Mitberichtsverfahren durchgeführt. Die leitende Stelle sorgt für die zeitgerechte Durchführung des Mitberichtsverfahrens und die Vollständigkeit der Akten.
 
-###### § 28[^7] Interdepartementale Ausschüsse
+###### § 28[^8] Interdepartementale Ausschüsse
 
 <sup>1</sup> Der Regierungsrat kann für die Abstimmung sachlich abgegrenzter Tätigkeiten interdepartementale Konferenzen oder Ausschüsse einsetzen.
 
@@ -247,7 +247,7 @@ Es bestehen folgende Departemente:
 
 ###### § 30 Aufhebung bisherigen Rechts
 
-Die Geschäftsordnung für den Regierungsrat des Kantons Schwyz vom 22. März 1968[^8] wird mit Inkrafttreten dieser Verordnung aufgehoben.
+Die Geschäftsordnung für den Regierungsrat des Kantons Schwyz vom 22. März 1968[^9] wird mit Inkrafttreten dieser Verordnung aufgehoben.
 
 ###### § 31 Inkrafttreten
 
@@ -255,14 +255,15 @@ Die Geschäftsordnung für den Regierungsrat des Kantons Schwyz vom 22. März 19
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach ihrem Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des lnkrafttretens.[^9]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des lnkrafttretens.[^10]
 
-[^1]: GS 17-620 mit Änderungen vom 29. Januar 1992 (GS 18-210), vom 16. September 1998 (Geschäftsordnung KR, GS 19-323), vom 28. März 2007 (Umsetzung NFA, GS 21-115a) und vom 28. März 2007 (Departementsreform, GS 21-116).
+[^1]: GS 17-620 mit Änderungen vom 29. Januar 1992 (GS 18-210), vom 16. September 1998 (Geschäftsordnung KR, GS 19-323), vom 28. März 2007 (Umsetzung NFA, GS 21-115a), vom 28. März 2007 (Departementsreform, GS 21-116) und vom 20. Mai 2009 (MSV, GS 22-66e).
 [^2]: Abs. 1 Bst. d neu eingefügt am 28. März 2007; bisherige Bst. d-f werden zu Bst. e-g.
 [^3]: Abs. 3 neu eingefügt am 16. September 1998.
 [^4]: Neu eingefügt am 28. März 2007.
 [^5]: Abs. 1 in der Fassung vom 29. Januar 1992.
 [^6]: Fassung vom 28. März 2007.
-[^7]: Abs. 2 in der Fassung vom 29. Januar 1992.
-[^8]: GS 15-477, 16-242.
-[^9]: 1. Januar 1987 (GS 17-625). Änderungen vom 29. Januar 1992 sind am 1. Juli 1992, vom 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332), vom 28. März 2007 (Umsetzung NFA) am 1. Januar 2008 (Abl 2007 2398) und vom 28. März 2007 (Departementsreform) am 1. Juli 2008 (Abl. 2007 614) in Kraft getreten.
+[^7]: Abs. 2 in der Fassung vom 20. Mai 2009.
+[^8]: Abs. 2 in der Fassung vom 29. Januar 1992.
+[^9]: GS 15-477, 16-242.
+[^10]: 1. Januar 1987 (GS 17-625). Änderungen vom 29. Januar 1992 sind am 1. Juli 1992, vom 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332), vom 28. März 2007 (Umsetzung NFA) am 1. Januar 2008 (Abl 2007 2398), vom 28. März 2007 (Departementsreform) am 1. Juli 2008 (Abl. 2007 614) und vom 20. Mai 2009 am 1. August 2009 (Abl 2009 1842) in Kraft getreten.
