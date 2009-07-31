@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "171.1"
 title: "Gesetz über Organisation und Verwaltung der Gemeinden"
 lang: "de"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/67420/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/67421/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13143"
 format: "pdf"
 ---
@@ -188,22 +188,21 @@ Die Gemeinden können in ihren Verordnungen und Reglementen sowie in den sich da
 Vorschriften Busse 28 androhen, soweit nicht eidgenössische oder kantonale Strafvorschriften anzuwenden sind.
 Art. 16
 
-Gemeindeaufgaben
-1. eigene
+Gemeindeaufgaben 32
+1. Allgemeines
 
-1 Zu den eigenen Obliegenheiten der Gemeinden gehören alle der entsprechenden Gemeindeart zustehenden, dem
-Gemeindewohl dienenden örtlichen Angelegenheiten, die nicht in den Aufgabenbereich des Bundes oder des Kantons
-fallen.
-2 Die Gemeinden können zur Erfüllung bestimmter eigener Aufgaben öffentliche Anstalten errichten oder die Erfüllung
-einzelner Aufgaben einer Anstalt des Kantons, einer andern Gemeinde oder einer andern öffentlichen oder privaten
-Unternehmung übertragen.
+1 Die Gemeinden vollziehen eigene und übertragene Aufgaben.
+2 Eigene Aufgaben sind der entsprechenden Gemeindeart zustehende, dem Gemeindewohl dienende örtliche
+Angelegenheiten, die nicht in den Aufgabenbereich des Bundes oder des Kantons fallen.
+3 Die übertragenen Aufgaben der Gemeinden bestimmen sich nach dem Bundesrecht und dem kantonalen Recht.
 
 Art. 17
 
-2. übertragene
+2. Übertragung an Dritte 32
 
-1 Die übertragenen Aufgaben der Gemeinden bestimmen sich nach dem Bundesrecht und dem kantonalen Recht.
-2 Die Gemeinden und ihre Organe sind zur Erfüllung der übertragenen Aufgaben verpflichtet.
+1 Die Gemeinden können zur Erfüllung ihrer Aufgaben öffentliche Anstalten errichten oder die Aufgaben einer Anstalt
+des Kantons, einer andern Gemeinde oder einer andern öffentlichen oder privaten Unternehmung übertragen.
+2 Die Übertragung bedarf der Genehmigung durch den Regierungsrat.
 
 II.
 
@@ -1161,7 +1160,7 @@ Art. 97
 
 4. Rechtsgültigkeit
 
-1 Referendumserlasse oder –beschlüsse werden am Tage der Annahme durch die Stimmberechtigten oder am Tage
+1 Referendumserlasse oder -beschlüsse werden am Tage der Annahme durch die Stimmberechtigten oder am Tage
 nach dem unbenützten Ablauf der Referendumsfrist rechtsgültig.
 2 Der administrative Rat stellt fest, ob ein Referendumserlass oder -beschluss rechtsgültig geworden ist; er
 veröffentlicht seine Feststellung.
@@ -3548,3 +3547,7 @@ Fassung gemäss Landratsbeschluss vom 17. Dezember 2008, A 2008, 2545, A 2009, 3
 31
 
 NG 323.1
+
+32
+
+Fassung gemäss Landratsbeschluss vom 1. April 2009, A 2009, 517, 1288; in Kraft seit 1. August 2009
