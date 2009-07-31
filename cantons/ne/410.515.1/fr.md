@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.515.1"
 title: "Règlement concernant les conditions d'admission, d'orientation, de promotion et de passage dans l'enseignement secondaire (année d'orientation, sections de maturités, moderne et préprofessionnelle)"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57481/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/57483/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10882"
 format: "pdf"
 ---
@@ -20,12 +20,15 @@ promotion et de passage dans l'enseignement secondaire
 (année d'orientation, sections de maturités, moderne
 et préprofessionnelle)
 
-Etat au
-24 mai 2006
+Etat en
+août 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi concernant les autorités scolaires, du 18 octobre 19831);
-vu la loi sur l'organisation scolaire, du 28 mars 19842);
+1)
+
+vu la loi concernant les autorités scolaires, du 18 octobre 1983 ;
+2)
+vu la loi sur l'organisation scolaire, du 28 mars 1984 ;
 vu l'instauration d'un tronc commun en 7e et 8e années de la section de
 maturités;
 sur la proposition du conseiller d'Etat, chef du Département de l'instruction
@@ -59,9 +62,6 @@ terminales
 6
 
 5
-Scolarité primaire
-
-Structure
 
 Classes
 d'orientation
@@ -72,6 +72,11 @@ Développement
 moyen
 
 4
+
+Scolarité primaire
+
+Structure
+
 3
 2
 
@@ -79,7 +84,9 @@ Développement
 inférieur
 
 1
-FO 2001 No 12
+o
+
+FO 2001 N 12
 1)
 RSN 410.23
 2)
@@ -105,15 +112,14 @@ ans.
 La réorientation de cet élève est de la compétence de la direction d'école qui
 prend l'avis des parents, du conseil de classe et, cas échéant, d'un
 psychologue du service de l’enseignement obligatoire (ci-après: le service).
+
 Disciplines
 
-Art. 4 Liste alphabétique des disciplines et des abréviations:
-ACO:
+Art. 44) Liste alphabétique des disciplines et des abréviations:
+ACF:
+ACM:
 ALL:
-AMB:
-AMT:
 ANG:
-BIO:
 EVA:
 EFA:
 EMU:
@@ -121,27 +127,24 @@ EPS:
 ESP:
 FRA:
 GEO:
-GRE:
 HIS:
 INF:
 ITA:
-LAT:
 LCA:
 MAT:
+MCC:
+OLA:
+OLM:
 OSE:
 OSH:
-OLM:
 OTC:
 REP:
-SEC:
-SCE:
+SCN:
 
-Activités complémentaires à option
+Activités complémentaires facultatives
+Activités créatrices manuelles
 Allemand
-Activités manuelles sur bois, cartonnage, vannerie, métal, etc.
-Activités manuelles sur textiles
 Anglais
-Biologie
 Education visuelle et artistique
 Economie familiale
 Education musicale
@@ -149,38 +152,40 @@ Education physique et sportive
 Espagnol
 Français
 Géographie
-Grec
 Histoire
 Informatique
 Italien
-Latin
 Langues et cultures de l'Antiquité
-Mathématique
+Mathématiques
+Monde contemporain et citoyenneté
+Option langues anciennes
+Option langues modernes (italien ou espagnol)
 Option sciences expérimentales et mathématiques
 Option sciences humaines
-Option langue moderne (anglais ou italien ou espagnol)
 Option tronc commun
 Répétitoire
-Séminaire d'éducation civique
-Sciences expérimentales
+Sciences de la nature
 
 CHAPITRE 2
 Admission à l'école secondaire
 Principe
 
-Art. 54) 1Sans retard scolaire ou avec un retard d'un an, un élève promu de 5e
+Art. 55) 1Sans retard scolaire ou avec un retard d'un an, un élève promu de 5e
 année primaire est admis au degré 6 en classe d'orientation ou, avec l'accord
 des parents, en classe de transition.
 2
 
 L'orientation d'un élève promu ayant deux ans de retard scolaire, pour lequel
 la classe terminale est envisagée, est de la compétence de la direction de
+
 3)
 4)
+5)
 
 2
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 20 mai 2009 (FO 2009 N° 21)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 410.515.1
@@ -189,28 +194,38 @@ l'école secondaire qui prend l'avis des parents, de l'école primaire et, cas
 Elève externe au
 canton
 
-Art. 65) 1L'intégration d'un élève en provenance d'un autre canton ou de
+Art. 66) 1L'intégration d'un élève en provenance d'un autre canton ou de
 l'étranger dans les écoles publiques est réglée par l'arrêté du Conseil d'Etat du
-5 juin 19976). Au besoin, cet élève bénéficie de mesures d'accueil à son arrivée
-dans le canton.
+5 juin 19977). Au besoin, cet élève bénéficie de mesures d'accueil à son
+arrivée dans le canton.
 2
 
 L'élève intégré en cours d'année en classe d'orientation peut bénéficier d'une
 mesure d'assouplissement dans le cadre des conditions de promotion au
 terme de l'année d'orientation. Son orientation au terme de l'année est de la
 compétence du service qui prend l'avis de l'école secondaire.
+
 Elève non
 francophone
 
-Art. 77) 1L'élève non francophone intégré lors de son arrivée dans le canton
-en 4e et 5e années primaires peut bénéficier d'une mesure d'assouplissement
+8)
+
+1
+
+Art. 7
+L'élève non francophone intégré lors de son arrivée dans le canton
+e
+e
+en 4 et 5 années primaires peut bénéficier d'une mesure d'assouplissement
 dans le cadre des conditions de promotion au terme de l'année d'orientation.
 2
 
 Son orientation au terme de l'année est de la compétence du service qui
 prend l'avis de l'école secondaire.
-Elève non promu à Art. 88) 1Un élève non promu à la fin de la 5e année primaire, ayant un retard
-la fin de la 5e
+
+Elève non promu à Art. 89) 1Un élève non promu à la fin de la 5e année primaire, ayant un retard
+e
+la fin de la 5
 d'un an, peut:
 année
 
@@ -235,47 +250,38 @@ demi-points. La note 4 constitue le seuil de suffisance.
 
 Moyenne annuelle
 
-Art. 10 1Est réputée moyenne annuelle d'une discipline d'enseignement la
+Art. 1010) 1Est réputée moyenne annuelle d'une discipline d'enseignement la
 moyenne arithmétique (arrondie au demi-point) des notes attribuées dès le
 début de l'année scolaire.
-2
+2L'article 15 est réservé.
+3A partir du 1/4 de point, la moyenne est arrondie au 1/2 point supérieur.
+4A partir de 3/4 de point, elle est arrondie à la note entière supérieure.
+5Pour
 
-L'article 15 est réservé.
-
-3
-
-A partir du 1/4 de point, la moyenne est arrondie au 1/2 point supérieur.
-
-4
-
-A partir de 3/4 de point, elle est arrondie à la note entière supérieure.
-
-5
-
-Pour le calcul de la moyenne annuelle, les AMB/AMT constituent une seule
+le calcul de la moyenne annuelle, les ACM constituent une seule
 discipline.
 
-5)
 6)
-7)
-8)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-FO 1997 N° 44; actuellement A du 27 août 2003 (RSN 410.510.2)
+FO 1997 N° 44; actuellement A du 27 août 2003 (RSN 4 10.510.2)
+8)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+9)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+10)
+Teneur selon A du 20 mai 2009 (FO 2009 N° 21)
+7)
 
 3
 
 410.515.1
-6
+6En 9e année de la section de maturités, l’option spécifique ne donne lieu qu’à
 
-En 9e année de la section de maturités, l’option spécifique ne donne lieu qu’à
 une seule moyenne annuelle.
+Moyenne générale Art. 11
 
-Moyenne générale
-
-Art. 11 Est réputée moyenne générale la moyenne arithmétique (arrondie au
+Est réputée moyenne générale la moyenne arithmétique (arrondie au
 dixième de point) des moyennes annuelles obtenues dans chacune des
 disciplines.
 
@@ -292,7 +298,6 @@ d'orientation
 – résultats aux épreuves cantonales;
 – résultats scolaires de fin d'année;
 – préavis des maîtres.
-
 2
 
 Ces trois critères d'orientation sont exprimés en fin d'année sous la forme
@@ -303,6 +308,7 @@ Code B:
 orientation possible en section moderne ou préprofessionnelle.
 Code C:
 orientation en section préprofessionnelle.
+
 Résultats des
 épreuves
 cantonales
@@ -321,20 +327,30 @@ d'année pour donner un résultat global se situant dans une échelle de 1 à 9;
 a) les classes 7, 8 et 9 correspondent au code A;
 b) les classes 4, 5 et 6 correspondent au code B;
 c) les classes 1, 2 et 3 correspondent au code C.
+
 3
 
 En cas d'absence, même partielle, à l'une ou l'autre des sessions d'épreuves,
 l'élève a l'obligation de passer des épreuves de remplacement.
+
 Disciplines
-Art. 14
+Art. 1411)
 évaluées et notées
 
 Les disciplines évaluées et notées en année d'orientation sont les
-suivantes:
-français, allemand, mathématiques, biologie, histoire, géographie, éducation
-visuelle et artistique, activités manuelles, éducation musicale, éducation
-physique et sportive.
 
+suivantes:
+français, allemand, mathématiques, sciences de la nature, histoire,
+géographie, éducation visuelle et artistique, activités créatrices manuelles,
+éducation musicale, éducation physique et sportive.
+
+11)
+
+4
+
+Teneur selon A du 20 mai 2009 (FO 2009 N° 21)
+
+410.515.1
 Résultats scolaires Art. 15
 
 1
@@ -343,9 +359,6 @@ Les cinq premières semaines d'école sont considérées comme
 période d'adaptation. Les résultats obtenus par l'élève durant cette période ne
 sont pas pris en compte dans la moyenne annuelle.
 
-4
-
-410.515.1
 2
 
 En fin d'année, les résultats sont codés selon les critères suivants:
@@ -367,6 +380,7 @@ L'élève qui n'obtient pas au moins les résultats définis au code C est décl
 non promu. Cependant, s'il obtient la somme de 7,5 points au moins aux
 disciplines français et mathématiques et une moyenne générale de 3,9 au
 moins, il peut être déclaré promu sur décision du conseil de classe.
+
 4
 
 Toute moyenne annuelle inférieure à 3 entraîne la non-promotion.
@@ -383,6 +397,7 @@ de l'élève, y compris dans les options.
 
 A chaque mi-semestre, un constat sous forme d'appréciations est inscrit dans
 le carnet hebdomadaire de l'élève.
+
 3
 
 Au terme du 1er semestre, un bilan provisoire est établi dans le bulletin
@@ -402,8 +417,8 @@ Les trois critères ont la même pondération et sont permutables.
 
 2
 
-L'élève est admis dans les différentes sections s'il obtient les combinaisons de
-codes suivantes:
+L'élève est admis dans les différentes sections s'il obtient les combinaisons
+de codes suivantes:
 Section de maturité, moderne ou préprofessionnelle:
 –
 –
@@ -418,6 +433,10 @@ AAC
 Section moderne ou préprofessionnelle
 – ABC
 – BBB
+
+5
+
+410.515.1
 Section préprofessionnelle
 –
 –
@@ -428,17 +447,13 @@ ACC
 BBC
 BCC
 CCC
-
-5
-
-410.515.1
 1
 
 Non-promotion à
 l'issue de la classe
 d'orientation
 
-Art. 189) Sans retard scolaire antérieur, les élèves non promus peuvent
+Art. 1812) Sans retard scolaire antérieur, les élèves non promus peuvent
 recommencer l'année:
 a) en classe d'orientation;
 b) en classe de transition, avec l'accord des parents.
@@ -447,101 +462,102 @@ b) en classe de transition, avec l'accord des parents.
 S'ils ont déjà un retard scolaire, leur orientation est décidée par la direction
 d'école, qui prend l'avis des parents, du conseil de classe et, cas échéant, d’un
 psychologue du service.
+
 Conditions de
 promotion au
 terme de la classe
 de transition
 
-1
-
-Art. 19 A l'issue de la classe de transition, seuls les résultats scolaires de
-l'élève sont pris en compte pour l'admission en 2e préprofessionnelle, soit une
+Art. 1913) 1A l'issue de la classe de transition, seuls les résultats scolaires de
+l'élève sont pris en compte pour l'admission en 7e préprofessionnelle, soit une
 moyenne générale de 4 au moins aux dix disciplines et la somme de 8 points
 au moins en français et mathématiques.
-2
+2Si l'élève obtient la somme de 7,5 points au moins aux disciplines français et
 
-Si l'élève obtient la somme de 7,5 points au moins aux disciplines français et
 mathématiques et une moyenne générale de 3,9 au moins, il peut être déclaré
 promu sur décision du conseil de classe.
-3
+3Toute moyenne annuelle inférieure à 3 entraîne la non-promotion.
 
-Toute moyenne annuelle inférieure à 3 entraîne la non-promotion
-
-Non-promotion à
-Art. 20 La non-promotion d'un élève à l'issue de la classe de transition peut
+Non-promotion à Art. 20 La non-promotion d'un élève à l'issue de la classe de transition peut
 l'issue de la classe
 entraîner l'intégration en classe terminale.
 de transition
 
 CHAPITRE 5
-7e, 8e, et 9e années
+e
+e
+e
+7 , 8 , et 9 années
 Répartition des
 disciplines
 
-Art. 2110) Les disciplines sont réparties en deux groupes selon les sections et
+Art. 2114) Les disciplines sont réparties en deux groupes selon les sections et
 les degrés.
 7e année
 Section de maturités
 Groupe I
 FRA, ALL, MAT
 Groupe II
-ANG, BIO, HIS, GEO, LCA, EVA, AMB/AMT, EMU, EPS
+ANG, SCN, HIS, GEO, LCA, EVA, ACM, EMU, EPS
 Section moderne
 Groupe I
 FRA, ALL, MAT
+12)
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 20 mai 2009 (FO 2009 N° 21)
+14)
+Teneur selon A du 9 mars 2005 (FO 2005 N° 20) avec effet au 15 août 2005 et A du 20 mai
+2009 (FO 2009 N° 21)
+13)
+
+6
+
+410.515.1
 Groupe II
-BIO, HIS, GEO, EVA, AMB/AMT, EMU, EPS
+ANG, SCN, HIS, GEO, EVA, ACM, EMU, EPS
 Section préprofessionnelle
 Groupe I
 FRA, MAT
 Groupe II
-ALL, BIO, HIS, GEO, EVA, AMB/AMT, EMU, EPS
-
-9)
-10)
-
-6
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 9 mars 2005 (FO 2005 N° 20) avec effet au 15 août 2005
-
-410.515.1
+ANG, ALL, SCN, HIS, GEO, EVA, ACM, EMU, EPS
 8e année
 Section de maturités
 Groupe I
 FRA, ALL, ANG, MAT
 Groupe II
-HIS, GEO, INF, LCA, SCE, EPS, EVA
+HIS, GEO, INF, LCA, SCN, EPS, EVA
 Section moderne
 Groupe I
 FRA, ALL, ANG, MAT
 Groupe II
-SCE, HIS, GEO, INF, EVA, AMB/AMT, EPS
+SCN, HIS, GEO, INF, EVA, ACM, EPS
 Section préprofessionnelle
 Groupe I
 FRA, MAT
 Groupe II
-ALL, SCE, HIS, GEO, INF, EVA, AMB/AMT, EPS
+ALL, SCN, HIS, GEO, INF, EVA, ACM, EPS
 9e année
 Section de maturités
 Groupe I
 FRA, ALL, MAT, 3e langue1),Option spécifique2)
-1)
-ANG ou ITA ou GRE
-2)
-LAT ou OLM (anglais ou italien ou espagnol) ou OSE ou OSH
+1) ANG
+2) OLA ou OLM (italien ou espagnol) ou OSE ou OSH
 Groupe II
-BIO, SCE, SEC, EVA, EMU, EFA, EPS
+SCN, MCC, EVA, EMU, EFA, EPS
 Section moderne
 Groupe I
 FRA, ALL, ANG ou ITA, MAT
+7
+
+410.515.1
 Groupe II
-BIO, SCE, SEC, EVA, EFA, EPS
+SCN, MCC, EVA, EFA, EPS
 Section préprofessionnelle
 Groupe I
 FRA, MAT
 Groupe II
-ALL, BIO, SCE, SEC, EVA, AMB/AMT, EFA, EPS
+ALL, SCN, MCC, EVA, ACM, EFA, EPS
 Conditions
 
 Art. 22 Pour les trois sections, la promotion est basée sur les résultats de fin
@@ -551,10 +567,6 @@ préprofessionnelle
 Pour être promu, l'élève:
 – doit obtenir une moyenne générale de 4 au moins;
 – ne doit pas avoir plus d'une insuffisance dans le groupe I;
-
-7
-
-410.515.1
 – ne doit pas avoir plus de trois insuffisances à l'ensemble des disciplines des
 deux groupes;
 – dans l'ensemble des disciplines, un seul 3 est admis.
@@ -578,6 +590,10 @@ Pour être promu, l'élève:
 – ne doit pas avoir plus de trois insuffisances à l'ensemble des disciplines des
 deux groupes;
 – dans l'ensemble des disciplines, un seul 3 est admis.
+
+8
+
+410.515.1
 De plus, toute moyenne annuelle inférieure à 3 entraîne la non-promotion.
 Conditions de promotion en fin de 9e année de la section de maturités:
 Pour être promu, l'élève:
@@ -589,17 +605,14 @@ groupe I;
 deux groupes;
 – dans l'ensemble des disciplines, un seul 3 est admis.
 De plus, toute moyenne annuelle inférieure à 3 entraîne la non-promotion.
-Classes terminales Art. 23
+Classes
+terminales
 
 1
 
-Dans les classes terminales, le maître établit un dossier permettant
+Art. 23 Dans les classes terminales, le maître établit un dossier permettant
 de situer les connaissances, les aptitudes, les comportements et les
 problèmes spécifiques de chaque élève.
-
-8
-
-410.515.1
 2
 
 Sur la base de ce document, le conseil de classe fournit un préavis. La
@@ -612,9 +625,10 @@ préprofessionnelles;
 
 CHAPITRE 6
 Dispositions particulières
-Passage: définition
+Passage:
+définition
 
-Art. 2411)
+Art. 2415)
 
 1
 
@@ -624,13 +638,10 @@ Le terme passage désigne un changement de section.
 
 La demande de passage peut être faite par les parents ou par le conseil de
 classe. Dans ce dernier cas, l'accord des parents est requis.
-3
-
 Passage:
 compétence
 
-La décision de passage est de la compétence de la direction d'école qui prend
-l'avis du conseil de classe et, cas échéant, d’un psychologue du service.
+3
 
 Conditions
 
@@ -644,12 +655,23 @@ d'exigences plus
 Art. 25 Le passage vers une section à niveau d'exigences plus élevé est
 possible si les conditions suivantes sont remplies:
 
+La décision de passage est de la compétence de la direction d'école qui
+prend l'avis du conseil de classe et, cas échéant, d’un psychologue du service.
+
 1
 
 – la demande est recevable si, au terme du premier semestre, l'élève obtient
 une moyenne supérieure à 5 dans l'ensemble des branches du groupe I de
 la nouvelle section envisagée (sous réserve des disciplines non
 enseignées) et une moyenne générale de 5 au moins;
+
+15)
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+9
+
+410.515.1
 – le passage sans redoubler le degré est lié à un cours de rattrapage qui a
 lieu pendant le second semestre. Au terme de l'année scolaire, le
 rattrapage fait l'objet d'une évaluation déterminante dans la décision de
@@ -677,50 +699,36 @@ s'opère, en principe, dans le courant du premier semestre.
 En fin d'année, un élève non promu peut être autorisé à effectuer un passage
 dans le degré suivant d'une section à niveau d'exigences moins élevé.
 
-11)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-9
-
-410.515.1
 CHAPITRE 7
 Dispositions transitoires et finales
 Dispositions
 abrogées
 
-Art. 27 1Le règlement concernant les conditions d'admission, d'orientation, de
-promotion et de passage dans l'enseignement secondaire, du 2 juillet 199712),
-est abrogé, sous réserve des dispositions relatives aux élèves de 8e année de
-la section de maturités pendant l'année scolaire 2001 - 2002.
-
-Dispositions
-transitoires
-
+Art. 2716) 1Le règlement concernant les conditions d'admission, d'orientation,
+de promotion et de passage dans l'enseignement secondaire, du 2 juillet
+17)
+1997 , est abrogé.
 2
+
+Abrogé
 
 Entrée en vigueur
 
-Art. 28 1Le présent règlement entre en vigueur au début de l'année scolaire
-2001 - 2002.
+Art. 28 Le présent règlement entre en vigueur au début de l'année scolaire
+2009-2010.
 
 Exécution
 
-Art. 2914) Le Département de l'éducation, de la culture et des sports est
+Art. 2918) Le Département de l'éducation, de la culture et des sports est
 chargé de l'application du présent règlement qui sera publié dans la Feuille
 officielle et inséré au Recueil de la législation neuchâteloise.
 
-Pour l'année 2001 - 2002, les élèves de 8e année de la section de maturités
-restent soumis à l'article 21 du règlement concernant les conditions
-d'admission, d'orientation, de promotion et de passage de l'enseignement
-secondaire, du 2 juillet 199713).
+16)
 
-12)
-
+Teneur selon A du 20 mai 2009 (FO 2009 N° 21)
 FO 1997 N° 51
-FO 1997 N° 51
-14)
+18)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-13)
+17)
 
 10
