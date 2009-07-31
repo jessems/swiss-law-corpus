@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "70.1103"
 title: "VERORDNUNG über die Berufs- und Weiterbildung"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/90357/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/90363/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18198"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 70.1103
 VERORDNUNG
 über die Berufs- und Weiterbildung (BWV)
-(vom 20. Dezember 2006 1 ; Stand am 1. August 2008)
+(vom 20. Dezember 2006 1 ; Stand am 1. August 2009)
 
 Der Landrat des Kantons Uri,
 gestützt auf Artikel 16 des Gesetzes vom 26. November 2006 über die Berufs- und Weiterbildung (BWG) 2 und Artikel 90 Absatz 2 der Kantonsverfassung 3 ,
@@ -248,6 +248,10 @@ Mitgliedern.
 2 Die Rektorin oder der Rektor steht der Schulleitung vor und nimmt mit be-
 
 ratender Stimme an den Sitzungen der Schulkommission teil.
+3 Das Arbeitsverhältnis der Rektorin oder des Rektors richtet sich nach je-
+
+nem der kantonalen Angestellten. 12
+
 Artikel 16
 
 b) Aufgaben und Umfang
@@ -271,22 +275,25 @@ Konferenz der Lehrpersonen
 Konferenz der Lehrpersonen gehören alle an der Berufsfachschule
 unterrichtenden Lehrpersonen an. Sie wird durch die Schulleitung organisiert und geleitet.
 1 Die Konferenz ist bei Fragen des Schulbetriebes und der Weiterentwicklung der Schule anzuhören.
-2 Die Konferenz wählt eine Lehrperson, die mit beratender Stimme an den
-Sitzungen der Schulkommission teilnimmt.
-
 ___________
 11
 
 Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+Eingefügt durch LRB vom 5. November 2007, in Kraft gesetzt auf den 1. Januar 2009
+(AB vom 16. November 2007).
+12
 
 5
 
 70.1103
-Artikel 18 12
+2 Die Konferenz wählt eine Lehrperson, die mit beratender Stimme an den
+
+Sitzungen der Schulkommission teilnimmt.
+Artikel 18 13
 
 Lehrpersonen
 
-Das Anstellungsverhältnis der Lehrpersonen richtet sich nach der Personalverordnung 13 .
+Das Anstellungsverhältnis der Lehrpersonen richtet sich nach der Personalverordnung 14 .
 Artikel 19
 
 Lernende
@@ -326,6 +333,18 @@ Durchführung von überbetrieblichen Kursen innerhalb des Kantons Leistungsverei
 2 Der Kanton gewährt Beiträge von maximal 50 Prozent an die Vollkosten
 der überbetrieblichen Kurse.
 3 Der Regierungsrat regelt die Voraussetzungen und die Höhe der Leistungen. Er kann Pauschalen einführen.
+
+___________
+13
+
+Fassung gemäss LRB vom 5. November 2007, in Kraft gesetzt auf den 1. August 2008
+(AB vom 16. November 2007).
+14
+RB 2.4211
+
+6
+
+70.1103
 8. Abschnitt:
 
 Eidgenössische Berufsmaturität
@@ -335,18 +354,6 @@ Artikel 23
 Berufsmaturitätsschule
 
 1 Der Kanton führt bei entsprechendem Bedarf eine Berufsmaturitätsschule.
-
-___________
-12
-
-Fassung gemäss LRB vom 5. November 2007, in Kraft gesetzt auf den 1. August 2008
-(AB vom 16. November 2007).
-13
-RB 2.4211
-
-6
-
-70.1103
 2 Der Regierungsrat regelt das Angebot, die Organisation und das Aufnah-
 
 meverfahren der Berufsmaturitätsschule in einem Reglement.
@@ -380,7 +387,8 @@ zustande, kann der Regierungsrat Beiträge an die Kursbesuche beschliessen. Er i
 beschliessen.
 3. Kapitel:
 
-ALLGEMEINE UND BERUFSORIENTIERTE WEITERBILDUNG
+ALLGEMEINE UND BERUFSORIENTIERTE
+WEITERBILDUNG
 
 Artikel 26
 
@@ -392,16 +400,17 @@ a) Förderung durch den Kanton
 liches Interesse besteht und welche ohne seine Unterstützung nicht oder
 nicht ausreichend bereitgestellt werden können.
 2 Er kann insbesondere Beiträge ausrichten und stellt Räume sowie Infrastrukturen zu günstigen Bedingungen zur Verfügung.
+
+7
+
+70.1103
 3 Von besonderem öffentlichem Interesse sind Angebote:
+
 a) für situationsbedingt benachteiligte Bevölkerungsgruppen;
 b) zu spezifischen Sachgebieten und Themen, welche den gesellschaftlichen Zusammenhalt und Wandel betreffen;
 c) zur Qualitätsentwicklung und zur Förderung von Innovationen, und
 d) zum Ausgleich regionaler Unterschiede im Weiterbildungsbereich.
-7
-
-70.1103
 4 Der Kanton fördert die Information und Koordination in der Weiterbildung.
-
 Artikel 27
 
 b) Förderung durch die Gemeinden
@@ -441,7 +450,6 @@ die Berufs- und Studienwahl. Er unterhält ein Informationszentrum.
 keine Beratungs- und Abklärungsergebnisse an Dritte weitergeben werden.
 4 Der Kanton trägt die Kosten des Grundangebotes an Beratungs- und Informationsleistungen. Der Regierungsrat kann Dienstleistungen aus dem
 Bereich des erweiterten Angebots kostenpflichtig erklären.
-
 8
 
 70.1103
@@ -469,30 +477,11 @@ Schul- und Kursgelder
 1 Soweit das Bundesrecht und interkantonale Vereinbarungen nicht unent-
 
 geltlichen Unterricht vorsehen, erhebt der Kanton für berufsorientierte Weiterbildung an der Kantonalen Berufsfachschule und Vorbereitungskursen für
-eidgenössische Berufsprüfungen und eidgenössische höhere Fachprüfungen sowie für Bildungsangebote für Berufsbildnerinnen und Berufsbildner Schul- und Kursgelder.
+eidgenössische Berufsprüfungen und eidgenössische höhere Fachprüfungen sowie für Bildungsangebote für Berufsbildnerinnen und Berufsbildner
+Schul- und Kursgelder.
 2 Der Regierungsrat regelt die Höhe der Schul- und Kursgelder in einem
 Reglement.
-Artikel 32
-
-Reisekosten
-
-1 Der Kanton entrichtet für Reisekosten zum Besuch ausserkantonaler Be-
-
-rufsschulen, Berufsmittelschulen und interkantonaler Fachkurse einen jährlichen Pauschalbeitrag, den das zuständige Amt 14 festlegt.
-2 Der Pauschalbeitrag berücksichtigt 100 Prozent der Halbtax-Fahrtkosten
-zweiter Klasse für die Fahrtstrecke von Altdorf bis zum Schulort, abzüglich
-eines Selbstbehaltes von Fr. 750.–. Der Regierungsrat kann den Selbstbehalt den veränderten Tarifen der öffentlichen Verkehrsmittel anpassen.
-3 Werden die Reisekosten vom Lehrbetrieb vergütet, hat der Empfänger
-oder die Empfängerin den Kantonsbeitrag dem Lehrbetrieb weiterzuleiten.
-
-___________
-14
-
-Amt für Berufsbildung und Mittelschulen; siehe Organisationsreglement (RB 2.3322).
-
-9
-
-70.1103
+Artikel 32 15
 6. Kapitel:
 
 AUFSICHT, ORGANISATION UND ZUSTÄNDIGKEITEN
@@ -502,20 +491,31 @@ Artikel 33
 Aufsicht
 
 Der Regierungsrat übt die Oberaufsicht über die Berufs- und Weiterbildung
-aus. Die direkte Aufsicht ist Sache des zuständigen Amts 15 .
+aus. Die direkte Aufsicht ist Sache des zuständigen Amts 16 .
 Artikel 34
 
 Organisation
 
 Die Organisation der Berufs- und Weiterbildung richtet sich nach dem Gesetz über die Berufs- und Weiterbildung, nach dieser Verordnung und nach
 den Organisationsvorschriften, die der Regierungsrat erlässt.
+___________
+15
+
+Aufgehoben durch VA vom 17. Mai 2009, in Kraft gesetzt auf den 1. August 2008
+(AB vom 19. September 2008).
+16
+Amt für Berufsbildung und Mittelschulen; siehe Organisationsreglement (RB 2.3322).
+
+9
+
+70.1103
 Artikel 35
 
 Zuständigkeit
 
 Soweit weder das Gesetz über die Berufs- und Weiterbildung noch diese
 Verordnung oder darauf gestützte Reglemente des Regierungsrats etwas
-anderes bestimmen, ist es Sache des zuständigen Amts 16 , Verfügungen
+anderes bestimmen, ist es Sache des zuständigen Amts 17 , Verfügungen
 nach dem Gesetz über die Berufs- und Weiterbildung sowie nach dieser
 Verordnung und der darauf gestützten Reglemente zu treffen.
 Artikel 36
@@ -525,28 +525,13 @@ Berufsbildungskommission
 1 Der Regierungsrat wählt eine Berufsbildungskommission.
 2 Die Berufsbildungskommission nimmt folgende Aufgaben wahr:
 
-a) Sie berät den Regierungsrat und die zuständige Direktion 17 in wichtigen
+a) Sie berät den Regierungsrat und die zuständige Direktion 18 in wichtigen
 Fragen der Berufs- und Weiterbildung;
 b) sie schlägt dem Regierungsrat Massnahmen zur Verbesserung oder
 zum Erhalt der Qualität und des Angebotes in der Berufs- und Weiterbildung vor.
 3 Die Berufsbildungskommission ist vom Regierungsrat und der zuständigen
-Direktion 18 vor wichtigen Entscheiden, welche die Berufs- und Weiterbildung
+Direktion 19 vor wichtigen Entscheiden, welche die Berufs- und Weiterbildung
 betreffen, anzuhören. Der Regierungsrat kann ihr weitere Aufgaben zuweisen.
-
-___________
-15
-
-Amt für Berufsbildung und Mittelschulen; siehe Organisationsreglement (RB 2.3322).
-Amt für Berufsbildung und Mittelschulen; siehe Organisationsreglement (RB 2.3322).
-17
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-18
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-16
-
-10
-
-70.1103
 7. Kapitel:
 
 RECHTSSCHUTZ
@@ -554,8 +539,25 @@ RECHTSSCHUTZ
 Artikel 37
 1 Gegen Verfügungen der Schulleitung, der Schulkommission und des zu-
 
-ständigen Amts 19 kann innert 20 Tagen bei der verfügenden Behörde Einsprache erhoben werden.
-2 Einspracheentscheide können mit Verwaltungsbeschwerde nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege 20 angefochten werden.
+ständigen Amts 20 kann innert 20 Tagen bei der verfügenden Behörde Einsprache erhoben werden.
+2 Einspracheentscheide können mit Verwaltungsbeschwerde nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege 21 angefochten werden.
+
+___________
+17
+
+Amt für Berufsbildung und Mittelschulen; siehe Organisationsreglement (RB 2.3322).
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+19
+Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+20
+Amt für Berufsbildung und Mittelschulen; siehe Organisationsreglement (RB 2.3322).
+21
+RB 2.2345
+18
+
+10
+
+70.1103
 8. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
@@ -569,7 +571,7 @@ Vollzug
 
 Genehmigung des Lehrvertrages, die Erteilung und den Entzug der Bildungsbewilligung, das Verfahren bei der fachkundigen individuellen Begleitung, die Qualifikationsverfahren und das Ausstellen von Ausweisen und
 Titeln, die Beitragsvoraussetzungen, die Bemessung der Beiträge, das Beitragsverfahren sowie weitere Bereiche, für die diese Verordnung ein Reglement vorsieht.
-Artikel 38a 21 Übergangsbestimmung
+Artikel 38a 22 Übergangsbestimmung
 1 Bei
 
 entsprechendem Bedarf führt der Kanton bis zum Inkrafttreten von
@@ -581,43 +583,38 @@ Artikel 39
 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
-a) Verordnung vom 30. Juni 1971 über die landwirtschaftliche Ausbildung 22 ;
-
-___________
-19
-
-Amt für Berufsbildung und Mittelschulen; siehe Organisationsreglement (RB 2.3322).
-RB 2.2345
-21
-Eingefügt durch LRB vom 26. September 2007, in Kraft gesetzt auf den 1. August 2008
-(AB vom 5. Oktober 2007).
-22
-RB 60.1121
-20
-
-11
-
-70.1103
+a) Verordnung vom 30. Juni 1971 über die landwirtschaftliche Ausbildung 23 ;
 b) Verordnung vom 14. November 1990 über das berufliche Bildungswesen
-(VBB) 23 ;
-c) Kreditbeschluss zur Übernahme des Betriebsdefizits des Vereins «Damenschneiderinnen-Atelier Uri» 24 .
+(VBB) 24 ;
+c) Kreditbeschluss zur Übernahme des Betriebsdefizits des Vereins
+«Damenschneiderinnen-Atelier Uri».
 Artikel 40
 
 Inkrafttreten
 
 1 Diese Verordnung untersteht dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt, wann sie
 
-weise in Kraft setzen 25 .
+___________
+22
+
+Eingefügt durch LRB vom 26. September 2007, in Kraft gesetzt auf den 1. August 2008
+(AB vom 5. Oktober 2007).
+23
+RB 60.1121
+24
+RB 70.1112
+
+11
+
+70.1103
+2 Der Regierungsrat bestimmt, wann sie in Kraft tritt. Er kann sie schrittwei-
+
+se in Kraft setzen 25 .
 3 Die
 Bestimmungen des
 1. August 2009 in Kraft.
 
-Artikels
-
-in Kraft tritt. Er kann sie schritt-
-
-11
+Artikels 11
 
 treten
 
@@ -632,10 +629,8 @@ Der Präsident: Arthur Zwyssig
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-23
+25
 
-RB 70.1112
-RB 70.1117
 Die Verordnung über die Berufs- und Weiterbildung wird vom Regierungsrat wie folgt in
 Kraft gesetzt (AB vom 1. Juni 2007 und 11. April 2008):
 a) Art. 7-9, Art. 21, Art. 22, Art. 24, Art. 32 und Art. 39 Bst. c auf den 1. August 2007;
@@ -644,7 +639,5 @@ b) Art. 1-6, Art. 10, Art. 12, Art. 23, Art. 25-31, Art. 33-35, Art. 37 und Art.
 c) Art. 13-20 auf den 1. April 2008;
 d) Art. 36 auf den 1. Juni 2008;
 e) Art. 11 und Art. 39 Bst. a und b auf den 1. August 2009.
-24
-25
 
 12
