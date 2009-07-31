@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.04"
 title: "Datenschutzgesetz"
 lang: "de"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/128170/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/128173/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22859"
 format: "pdf"
 ---
@@ -31,12 +31,12 @@ den betroffenen Personen erschliessbar sind.
 2008]
 4 Das Bearbeiten von Personendaten umfasst jeden Umgang mit Personendaten, wie das Beschaffen,
 
-Aufbewahren, Verändern, Verknüpfen, Bekanntgeben oder Vernichten. [Die Absätze 4 bis 7 entsprechen
-den bisherigen Absätzen 3 bis 6]
+Aufbewahren, Verändern, Verknüpfen, Bekanntgeben oder Vernichten. [Die Absätze 4 bis 6 entsprechen
+den bisherigen Absätzen 3 bis 5]
 5 Bekanntgeben ist jedes Zugänglichmachen von Personendaten, wie das Einsichtgewähren,
 
-Auskunftgeben, Weitergeben oder Veröffentlichen. [Die Absätze 4 bis 7 entsprechen den bisherigen Absätzen
-3 bis 6]
+Auskunftgeben, Weitergeben oder Veröffentlichen. [Die Absätze 4 bis 6 entsprechen den bisherigen Absätzen
+3 bis 5]
 6 Behörden im Sinne dieses Gesetzes sind
 
 a
@@ -46,12 +46,13 @@ Amtsstellen des Staates und der Gemeinden mit ihren Mitarbeitern;
 b
 
 Organe von Körperschaften und Anstalten sowie Private, soweit ihnen öffentliche Aufgaben
-übertragen sind. [Die Absätze 4 bis 7 entsprechen den bisherigen Absätzen 3 bis 6]
+übertragen sind. [Die Absätze 4 bis 6 entsprechen den bisherigen Absätzen 3 bis 5]
 
-7 Aufsichtsstellen sind der vom Regierungsrat gewählte Beauftragte für Datenschutz gemäss Artikel 32
+7 Aufsichtsstellen sind die kantonale Aufsichtsstelle gemäss Artikel 32 sowie die von Gemeinden und
 
-sowie die von Gemeinden und gemeinderechtlichen Körperschaften bezeichneten Stellen gemäss Artikel
-33 Absatz 1. [Die Absätze 4 bis 7 entsprechen den bisherigen Absätzen 3 bis 6]
+gemeinderechtlichen Körperschaften bezeichneten Stellen gemäss Artikel 33 Absatz 1. [Fassung vom 12.
+6. 2009]
+
 Art. 3
 Besonders schützenswerte Personendaten
 Besonders schützenswerte Personendaten sind Angaben über
@@ -713,3 +714,5 @@ GS 1992/332, in Kraft am 15. 12. 1992
 über die Harmonisierung amtlicher Register, BAG 07–50 (Art. 16), in Kraft am 1. 7. 2007
 31.3.2008 G
 BAG 08–102, in Kraft am 1. 12. 2008
+12.6.2009 G
+BAG 09–61, in Kraft am 1. 8. 2009
