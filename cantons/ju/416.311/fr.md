@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "416.311"
 title: "Ordonnance sur les bourses et prêts d'études"
 lang: "fr"
-version: "2007-11-01"
-source: "https://www.lexfind.ch/tolv/50559/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/50563/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9557"
 format: "pdf"
 ---
@@ -48,9 +48,15 @@ Le tableau annexé à la présente ordonnance indique les voies de
 formation reconnues par le Gouvernement.
 5
 
-Le Département de l'Education (dénommé ci-après : "Département")
-peut, si la nécessité s'en fait sentir, restreindre la reconnaissance des lieux
-de formation, pour une formation déterminée.
+Le Département de la Formation, de la Culture et des Sports20)
+(dénommé ci-après : "Département") peut, si la nécessité s'en fait sentir,
+restreindre la reconnaissance des lieux de formation, pour une formation
+déterminée.
+
+1
+
+416.311
+
 b) Reconversion
 professionnelle
 et deuxième
@@ -62,9 +68,6 @@ Afin d'être reconnue comme formation, la reconversion
 professionnelle doit répondre aux conditions suivantes :
 
 a) le requérant doit être au chômage ou menacé de l'être;
-1
-
-416.311
 b) le marché du travail régional doit connaître des difficultés telles qu'un
 réengagement du requérant dans sa profession initiale soit
 problématique;
@@ -103,29 +106,20 @@ maximale de douze mois.
 e) Préformation
 
 Art. 5 1 Les cycles préparatoires doivent durer trois mois au minimum.
-2
-
-Les subsides sont alloués en principe sous forme de bourses.
-
-3
-
-Ces bourses restent acquises au bénéficiaire dès qu'il est admis dans
-l'établissement de formation supérieur.
-4
-
-Si la formation principale ne s'effectue pas dans les deux ans qui suivent
-la préformation, les subsides doivent être remboursés.
-
-2
-
-416.311
+2à4
 
 f) Scolarité
 obligatoire
 
+…21)
+
 Art. 6 1 Les subsides alloués aux élèves de la scolarité obligatoire
 fréquentant une école privée couvrent exclusivement les frais de transport,
 éventuellement de repas, occasionnés par l'éloignement.
+
+2
+
+416.311
 2
 
 Les frais pris en compte correspondent au coût du déplacement d'un
@@ -168,29 +162,35 @@ Durée des
 Art. 8 1 Les subsides sont alloués pour la durée réglementaire des études.
 Sont considérés comme durées réglementaires, au sens de la législation
 cantonale sur les bourses et prêts d'études :
-a) pour le niveau du secondaire ll, la durée définie par l'établissement de
-formation;
-b) pour le niveau tertiaire, six semestres pour l'obtention du baccalauréat
-("bachelor");
-c) jusqu'à quatre semestres pour l'obtention de la maîtrise ("master");
-d) pour les formations de niveau tertiaire qui ne débouchent pas sur le
-baccalauréat ou sur la maîtrise, la durée minimale des études qui peut
-être prolongée de deux semestres au maximum.2)16)
+a)
+b)
+c)
+d)22)
+
+pour le niveau du secondaire ll, la durée définie par l'établissement
+de formation;
+pour le niveau tertiaire, six semestres pour l'obtention du
+baccalauréat ("bachelor");
+jusqu'à quatre semestres pour l'obtention de la maîtrise ("master");
+pour les formations de niveau tertiaire qui ne débouchent pas sur le
+baccalauréat ou sur la maîtrise, la durée définie par l'établissement
+de formation.2)16)
+
 2
 
 Si des stades de formation doivent être répétés ou si les examens ne
 sont pas réussis dans le temps défini à l'alinéa premier, le droit aux
 subsides demeure, selon l'article 9 de la loi, ceux-ci étant alors alloués
 sous forme de prêts pour la durée d'un an au maximum.
+3
+
+Ces prêts sont transformés en bourses lorsque la période de formation
+est terminée ou les examens passés avec succès.
 
 3
 
 416.311
 
-3
-
-Ces prêts sont transformés en bourses lorsque la période de formation
-est terminée ou les examens passés avec succès.
 4
 
 Si le bénéficiaire n'a pas terminé sa formation dans les deux années qui
@@ -198,24 +198,23 @@ suivent la durée réglementaire des études, le prêt doit être remboursé.
 SECTION 2 : Montants limites
 Principe
 
-Art. 93) Les limites des montants annuels des bourses d'études sont fixés
-comme suit :
+Art. 93)22) Les limites des montants annuels des bourses d'études sont
+fixés comme suit :
 minimum
 maximum
 (en francs)
 a) pour la scolarité obligatoire
-b) pour les cycles de promotion et les
-classes de préapprentissage
-c) pour toutes les formations de base :
+b) pour les préformations et formations de
+base :
 si le requérant a moins de 25 ans
 si le requérant a plus de 25 ans
-d) pour les formations du second degré
-e) pour les requérants mariés
-f) pour les requérants célibataires,
-divorcés, séparés ou veufs avec
-enfant(s) à charge
-g) supplément par enfant à charge
-(montant uniforme)
+c) pour les préformations et formations du
+second degré
+d) pour les requérants mariés
+e) pour les requérants célibataires, divorcés,
+séparés ou veufs avec enfant(s) à charge
+f) supplément par enfant à charge (montant
+uniforme)
 
 Montant
 maximum
@@ -224,13 +223,13 @@ maximum
 
 2 000.--
 
-400.--
+500.-500.--
 
-4 000.--
+10 000.-13 000.--
 
-500.-500.-500.-500.--
+500.-500.--
 
-10 000.-13 000.-13 000.-22 000.--
+13 000.-22 000.--
 
 500.--
 
@@ -254,61 +253,70 @@ durant le premier semestre de l'année de formation.16)
 
 4
 
-416.311
-
-4
-
 Si une demande est présentée au cours du second semestre, le subside
 n'est en principe dû que pour cette période de formation.16)
+5
+
+Au surplus, les modalités de la demande sont réglées par des directives
+du Département. Celles-ci peuvent prévoir des exceptions au présent
+article en cas de justes motifs.23)
+4
+
+416.311
+
 Décision
 
-Art. 12 Le Service financier de l'enseignement communique sa décision
-par écrit au requérant ou à son représentant légal.
+Art. 12 La Section des bourses24 communique sa décision par écrit au
+requérant ou à son représentant légal.
 
 Paiement,
 prescription
 
 Art. 13 1 En règle générale, les montants accordés sont versés
-semestriellement par le Service financier de l'enseignement.
+semestriellement par la Section des bourses.
 2
 
-Le Service financier de l'enseignement peut faire dépendre ses
-versements de la présentation préalable de pièces justificatives; cette
-exigence doit figurer dans la décision statuant sur la demande de
-subsides.
+La Section des bourses peut faire dépendre ses versements de la
+présentation préalable de pièces justificatives; cette exigence doit figurer
+dans la décision statuant sur la demande de subsides.
 3
 
 Le droit aux prestations se prescrit dans les cinq ans qui suivent l'entrée
 en force de la décision accordant les subsides.
 Information
 
-Art. 14 1 Le Service financier de l'enseignement procède chaque année,
-par le biais du Journal officiel, à une information de la population sur les
-possibilités d'obtention de subsides de formation.
+Art. 14 1 La Section des bourses procède chaque année, par le biais du
+Journal officiel, à une information de la population sur les possibilités
+d'obtention de subsides de formation.
 2
 
 Les informations et instructions nécessaires sont en outre transmises aux
 autorités, écoles et services administratifs suivants, avec obligation pour
 eux de les transmettre à tous les parents et candidats à la formation :
-a) les communes de la République et Canton du Jura;
-b) les écoles publiques et les écoles privées sises sur le territoire de la
+a)
+b)
+c)22)
+d)
+
+les communes de la République et Canton du Jura;
+les écoles publiques et les écoles privées sises sur le territoire de la
 République et Canton du Jura;
-c) le service de l'enseignement et le Service de la formation
-professionnelle;
-d) le Centre d'orientation scolaire et professionnelle et de psychologie
+le Centre jurassien d'enseignement et de formation;
+le Centre d'orientation scolaire et professionnelle et de psychologie
 scolaire.
+
 Collaborations
 
 Art. 15 Les directeurs d'écoles, les employeurs, les autorités et les
 services administratifs cantonaux ont l'obligation de communiquer, sur
-demande du Service financier de l'enseignement, tous les renseignements
-nécessaires à l'examen d'une demande de subsides et de lui transmettre
-les actes ou documents requis.
+demande de la Section des bourses, tous les renseignements nécessaires
+à l'examen d'une demande de subsides et de lui transmettre les actes ou
+documents requis.
 
 Conseils
 
-Art. 16 Le Service financier de l'enseignement se tient à disposition des
-requérants ou de leurs représentants légaux.
+Art. 16 La Section des bourses se tient à disposition des requérants ou de
+leurs représentants légaux.
 
 5
 
@@ -337,13 +345,14 @@ calcul du revenu et de la fortune à prendre en compte.
 
 Le total des revenus ainsi obtenu est complété par les éléments
 suivants :
-a) ajout des rentes militaires encore défiscalisées;
-b) ajout des prestations complémentaires liées à la taxation prise en
-compte;
-c) ajout ou retrait de pensions alimentaires, de rentes d'orphelins ou de
-rentes complémentaires d'invalidité (tous piliers) pour ne tenir compte
-que de celles qui concernent les enfants en formation durant la
-période concernée.
+a) ajout des revenus réalisés à l'étranger;
+b) ajout des prestations complémentaires;
+c) ajout ou retrait des pensions alimentaires fixées dans une décision,
+sauf celles d'aide au recouvrement des pensions alimentaires, des
+rentes d'orphelins ou des rentes complémentaires d'invalidité (tous
+piliers) pour ne tenir compte que de celles qui concernent les enfants
+en formation durant la période concernée. La règle s'applique
+également aux pensions alimentaires dues à l'ex-conjoint.22)
 5
 
 Si cette taxation n'est pas connue lorsque le subside doit être accordé, il
@@ -353,20 +362,22 @@ transformé en bourse après taxation, pour autant que les conditions
 d'octroi le permettent.
 6
 
-Lorsque la participation des parents est manifestement égale à zéro, il
-est possible d'accorder l'aide sous forme de bourse, même si la dernière
-taxation n'est pas disponible.
-7
-
-Si un fait nouveau important survient durant l'année de formation, un
-nouveau calcul est établi pour le solde de la période concernée. L'aide est
-accordée sous la forme d’un prêt transformable en bourse sur la base de
-la taxation fiscale de l'année qui suit l'événement.
+Lorsque la participation des parents n'a pas d'influence sur le calcul du
+subside, il est possible d'accorder l'aide sous forme de bourse, même si
+la dernière taxation n'est pas disponible.22)
 
 6
 
 416.311
 
+7
+
+Il est tenu compte d'un fait nouveau important qui survient durant
+l'année de formation ou durant l'année civile au cours de laquelle la
+période de formation concernée débute. Dans ce cas, l'aide est accordée
+sous la forme d’un prêt transformable en bourse. Le prêt est transformé
+sur la base de la première taxation fiscale qui tient compte du fait
+nouveau.22)
 8
 
 Un fait nouveau important, au sens de l’alinéa 7, est un événement
@@ -395,18 +406,19 @@ sans charge
 d'enfant
 
 Art. 19 1 Les dépenses du requérant sont estimées d'après les frais
-d'écolage, les frais des moyens d'enseignement, les frais découlant de la
-participation aux manifestations organisées par l'école, les frais de
-transport, les frais de repas et de logement à l'extérieur causés par
-l'éloignement du lieu de formation ainsi que les frais généraux.18)
+d'écolage, les taxes d'examen, les frais des moyens d'enseignement, les
+frais découlant de la participation aux manifestations organisées par
+l'école, les frais de transport, les frais de repas et de logement à
+l'extérieur causés par l'éloignement du lieu de formation ainsi que les frais
+généraux.18)22)
 1bis
 
 Une révision des dépenses du requérant peut être effectuée en cas de
 modification des frais de logement.19)
 2
 
-Les recettes du requérant sans charge d'enfant sont déterminées
-comme suit :
+Les recettes du requérant sans charge d'enfant réalisées pendant
+l'année de formation sont prises en compte de la manière suivante :
 a) tous les revenus que constituent les prestations de l’assurancechômage et de l’assurance invalidité sont pris en compte en plein;
 b) les revenus qui ne sont pas obtenus sur la base d’un contrat
 d’apprentissage ou d’un contrat de travail de stagiaire sont pris en
@@ -414,16 +426,14 @@ compte selon les lettres c, d et e ci-dessous dans la mesure où ils
 dépassent la différence entre les frais reconnus et le subside;
 c) les autres revenus bruts du requérant célibataire âgé de moins de 25
 ans sont pris en compte à 80 %;
-d) les autres revenus nets du requérant célibataire âgé de plus de 25 ans
-sont pris en compte à 50 %;
-e) les autres revenus nets du requérant marié sont pris en compte à
-80 % et sont additionnés aux 80 % des revenus nets de son
-conjoint.11)16)
-
 7
 
 416.311
-
+d) les autres revenus nets du requérant célibataire âgé de plus de 25 ans
+sont pris en compte à 50 %;
+e) les autres revenus nets du requérant marié sont pris en compte à
+80 % et sont additionnés aux 80 % des revenus nets de son conjoint
+ou sur la base d'un forfait.11)16)22)
 3
 
 Lorsque le requérant n'a aucun revenu, il est tenu compte d'un revenu
@@ -442,6 +452,13 @@ en considération selon un barème particulier.
 Le Département détermine par voie de directives les limites des frais
 admis (al. 1), le revenu forfaitaire (al. 3) et le barème particulier (al. 5).
 b) Requérant
+marié sans
+charge d'enfant
+
+Art. 19a23) Les dépenses se calculent par analogie selon les articles 19,
+alinéa 1, et 22 à 25.
+
+c) Requérant
 ayant charge
 d'enfant
 
@@ -453,39 +470,37 @@ La franchise de 25 000 francs sur la fortune est déduite pour chaque
 membre de la famille.16)
 3
 
+Les dépenses se calculent par analogie selon les articles 19, alinéa 1, et
+22 à 25.4)22)
 Budget familial
-
-Les dépenses se calculent selon les articles 23 à 25.4)
 
 Art. 21 1 En principe, les recettes portées au budget familial sont
 déterminées sur la base de la taxation fiscale au sens de l’article 17,
 alinéas 3 et suivants.16)
 2
 
-Le revenu fiscal brut ou le résultat d'un calcul correspondant sert de
-référence.
+Le revenu fiscal ou le résultat d'un calcul correspondant sert de
+référence.22)
 3
 
 La fortune nette des membres de la famille est prise en compte comme
 recette de la façon suivante :
 a) une franchise de 130 000 francs, plus 25 000 francs par enfant, est
 déduite de la fortune nette des parents;
+8
+
+416.311
 b) après déduction, le solde de la fortune nette est pris en compte à
 raison de 10 % jusqu'au montant équivalent au total de la franchise
 (lettre a);
 c) au-delà de ce montant, ce solde est pris en compte à raison de 25
 %.11)
-
-8
-
-416.311
-
 4
 
-En cas de remariage du détenteur de l'autorité parentale, les revenus
-bruts et le 10 % de la fortune nette de l'époux ou de l'épouse qui n'a pas
-de lien de filiation avec le requérant sont englobés dans le budget familial
-à raison de 85 %.5)
+En cas de remariage du détenteur de l'autorité parentale, les revenus de
+l'époux ou de l'épouse qui n'a pas de lien de filiation avec le requérant
+sont pris en compte à 85 %. Le montant de la fortune nette est pris en
+compte à 85 % avant application de l'alinéa 3.5)25)
 5
 
 Déduction du
@@ -494,19 +509,27 @@ a) En général
 
 …7)
 
-Art. 22 1 Le revenu brut des parents est diminué :
+Art. 2222) 1 Le revenu brut des parents est diminué :
 a) des cotisations sociales légales;
-b) des cotisations de la prévoyance professionnelle (2ème pilier);
-c)2) des impôts cantonaux, communaux et ecclésiastiques;
+b) des cotisations de la prévoyance professionnelle et des rachats
+déductibles fiscalement (2ème pilier);
+c) des impôts cantonaux, communaux et ecclésiastiques;
 d) du montant de base des frais d'entretien;
 e) des frais d'habitation;
 f) du forfait d'assurance.
 2
 
-Dans des cas de rigueur, le Service financier de l'enseignement peut
-prendre en compte des dépenses supplémentaires pour autant qu'elles
-soient indispensables, tels que frais médicaux extraordinairement
-élevés.2)
+Des frais particuliers admis dans la taxation au sens de l'article 17,
+alinéas 3 et suivants, sont également déduits du revenu, à savoir :
+a) les frais d'obtention du revenu pour le montant dépassant le forfait
+fiscal autorisé;
+b) les frais de garde jusqu'à concurrence du forfait fiscal autorisé;
+c) les frais de maladie pour le montant dépassant la franchise fiscale
+admise.
+3
+
+Exceptionnellement, la Section des bourses peut déduire d'autres frais
+particuliers lorsque la situation le justifie.
 b) Frais
 d'entretien
 
@@ -517,12 +540,17 @@ pour dettes et la faillite8), augmenté de 10 %.
 
 Ne seront pris en compte que les frais concernant les enfants
 dépendant financièrement de la famille.
+
+9
+
+416.311
+
 c) Frais
 d'habitation
 
 Art. 24 1 Les frais d'habitation correspondent aux frais effectifs, mais au
-maximum aux loyers moyens du Jura publiés par l'Office fédéral de la
-statistique.
+maximum aux loyers moyens du canton du Jura publiés par l'Office
+fédéral de la statistique.22)
 2
 
 Seront pris en compte, pour un ménage de deux personnes (requérant
@@ -538,9 +566,6 @@ d'assurance
 
 Art. 25 Le forfait d'assurance représente les 15 % du total constitué des
 frais d'habitation, des impôts et des frais d'entretien.
-9
-
-416.311
 
 Montants retenus
 
@@ -572,13 +597,18 @@ impossibilité prouvée de suivre la formation envisagée dans le Canton.
 
 Le Service financier de l'enseignement examine de cas en cas les
 situations.
+
+10
+
+416.311
+
 Procédure
 
 Art. 28 1 Celui qui désire obtenir le remboursement d'un écolage payé à
 un établissement de formation situé hors du Canton doit déposer une
-demande sur formule officielle accompagnée de la facture au Service
-financier de l'enseignement dans le courant de l'année scolaire pour
-laquelle l'écolage a été facturé.2)
+demande sur formule officielle, accompagnée de la facture, à la Section
+des bourses dans le courant de l'année scolaire pour laquelle l'écolage a
+été facturé.2)
 2
 
 Bases de calcul
@@ -587,11 +617,6 @@ Pour le solde, les articles 12 et 13 s'appliquent par analogie.
 
 Art. 29 1 Les écolages sont remboursés sans tenir compte de la situation
 matérielle du requérant ou de ses parents.
-
-10
-
-416.311
-
 2
 
 Tout étudiant ou apprenti qui fréquente un établissement de formation
@@ -626,6 +651,11 @@ lorsque le montant de la bourse est calculé provisoirement.
 
 Si le prêt ne peut pas être transformé en bourse, en tout ou en partie, il
 devient remboursable aux mêmes conditions que les autres prêts.
+
+11
+
+416.311
+
 Supplément aux
 bourses
 
@@ -645,21 +675,15 @@ des prestations selon l'article 10 ou 11 de la loi.
 
 Il appartient au requérant d'en faire la demande et de présenter les
 justificatifs exigés.
-
-11
-
-416.311
-
 3
 
 Ces prêts atteignent au maximum 15 000 francs pour la durée de la
 formation.
 Cas limites
 
-Art. 33 1 Si les charges des parents sont exceptionnellement élevées et
-que les bases de calcul aboutissent toutefois à un décompte qui ne
-permette pas l'octroi d'une bourse, il peut être octroyé sur demande un
-prêt remboursable.
+Art. 33 1 Dans les cas limites qui ne permettent pas l'octroi d'une bourse
+et aux conditions déterminées par les directives du Département, il peut
+être octroyé sur demande un prêt remboursable.22)
 2
 
 Le montant du prêt n'excède pas les 50 % du montant maximal
@@ -676,21 +700,25 @@ Doctorats,
 formation
 postgrade
 
+Ces prêts sont calculés selon le même principe que les bourses.
+
 Art. 35 1 Des prêts peuvent être alloués, pour une période limitée par les
 directives du Département, aux requérants qui, après avoir terminé leurs
 études universitaires du deuxième cycle, effectuent un doctorat ou une
 formation postgrade.
 2
 
+Ces prêts sont calculés selon le même principe que les bourses.
+
+12
+
+416.311
+
 Contrat
 
-Ces prêts sont calculés selon le même principe que les bourses.
-
-Ces prêts sont calculés selon le même principe que les bourses.
-
 Art. 36 1 Chaque prêt fait l'objet d'un contrat conclu entre le bénéficiaire,
-ses parents ou son représentant légal s'il est mineur, et le Service
-financier de l'enseignement.
+ses parents ou son représentant légal s'il est mineur, et la Section des
+bourses.
 2
 
 Le contrat précise les conditions d'intérêt et de remboursement.
@@ -706,10 +734,6 @@ Art. 37 1 Les prêts octroyés conformément aux articles 30 à 35 de la
 présente ordonnance sont remboursables dans les cinq ans qui suivent la
 fin des études. Même si celles-ci n'ont pas pris fin, ils sont remboursables
 au plus tard quinze ans après leur octroi.12)
-
-12
-
-416.311
 2
 
 En principe, la date du diplôme final fait foi.
@@ -717,9 +741,8 @@ En principe, la date du diplôme final fait foi.
 3
 
 En cas d'abandon des études sans raison de force majeure au sens de
-l'article 7, alinéa 3, le délai de remboursement est fixé par le Service
-financier de l'enseignement, pour autant qu'il ne soit pas convenu par
-contrat.
+l'article 7, alinéa 3, le délai de remboursement est fixé par la Section des
+bourses, pour autant qu'il ne soit pas convenu par contrat.
 Intérêts
 
 Art. 38 1 Les prêts portent intérêt dès le treizième mois qui suit la fin des
@@ -741,18 +764,21 @@ Le délai de paiement des tranches à rembourser et d'éventuels intérêts
 est de trente jours.
 5
 
-Il n'est pas perçu d'intérêt sur les intérêts échus.
-
 Recouvrement
 
-Art. 39 Le Service financier de l'enseignement prend toutes les mesures
-légales utiles pour obtenir le remboursement des prêts en cas de défaut
-du débiteur.
+Il n'est pas perçu d'intérêt sur les intérêts échus.
+
+Art. 39 La Section des bourses prend toutes les mesures légales utiles
+pour obtenir le remboursement des prêts en cas de défaut du débiteur.
+
+13
+
+416.311
 
 Cas de rigueur
 
-Art. 40 1 Dans les cas de rigueur, le Service financier de l'enseignement
-peut renoncer, partiellement ou totalement, au remboursement du prêt.
+Art. 40 1 Dans les cas de rigueur, la Section des bourses peut renoncer,
+partiellement ou totalement, au remboursement du prêt.
 2
 
 Il peut également accorder une prolongation
@@ -768,14 +794,9 @@ SECTION 7 : Restitution des subsides
 Fausses
 indications
 
-Art. 41 Le Service financier de l'enseignement décide la restitution, avec
-intérêts depuis le moment où ils ont été versés, de tous les montants qui
-ont été obtenus au moyen de fausses indications ou dissimulation de
-faits.
-
-13
-
-416.311
+Art. 41 La Section des bourses décide la restitution, avec intérêts depuis
+le moment où ils ont été versés, de tous les montants qui ont été obtenus
+au moyen de fausses indications ou dissimulation de faits.
 
 Abandon de la
 formation
@@ -807,7 +828,7 @@ Il appartient au bénéficiaire de justifier ses motifs.
 
 …17)
 
-Art. 44 1 Le Service de l'enseignement fixe le délai de restitution.
+Art. 44 1 La Section des bourses fixe le délai de restitution.
 2
 
 Celui-ci ne dépasse pas, en règle générale, les six mois.
@@ -818,9 +839,12 @@ En cas de restitution tardive, un intérêt égal à celui de l'intérêt
 hypothécaire en premier rang est facturé.
 Cas de rigueur
 
-Art. 45 1 Dans des cas de rigueur, le Service financier de l'enseignement
-peut dispenser le bénéficiaire, partiellement ou totalement, de la
-restitution des subsides touchés et des intérêts dus.
+Art. 45 1 Dans des cas de rigueur, la Section des bourses peut dispenser
+le bénéficiaire, partiellement ou totalement, de la restitution des subsides
+touchés et des intérêts dus.
+14
+
+416.311
 2
 
 Il peut également accorder une prolongation
@@ -838,48 +862,49 @@ Bourses
 spéciales15)
 
 Art. 47 1 La rubrique budgétaire à disposition pour atténuer les cas de
-rigueur (art. 20, al. 2, de la loi1)) est destinée à octroyer des bourses
-spéciales à des requérants dont la situation sociale et celle de leurs
-parents est particulièrement difficile.15)
-14
-
-416.311
+rigueur (art. 20 de la loi1)) est destinée à octroyer, dans de tels cas, des
+bourses spéciales à des requérants dont la situation et celle de leurs
+parents est difficile.15)22)
 2
 
 Aucun droit légal n'existe quant à l'obtention ou au renouvellement de
 telles bourses spéciales.15)
 3
 
-Le Service financier de l'enseignement est compétent pour octroyer ces
-bourses spéciales lorsque les dispositions légales ordinaires ne suffisent
-pas à assurer la formation du requérant.
+La Section des bourses est compétente pour octroyer ces bourses
+spéciales lorsque les dispositions légales ordinaires ne suffisent pas à
+assurer la formation du requérant.
 SECTION 9 : Voies de droit
 Opposition,
 recours
 
 Art. 48 1 Le requérant ou son représentant légal peut former opposition
-auprès du Service financier de l'enseignement contre toute décision de
-refus, d'octroi ou de restitution de subsides.
+auprès de la Section des bourses contre toute décision de refus, d'octroi
+ou de restitution de subsides.
 2
 
 Le délai d'opposition est de 30 jours. L'opposition doit indiquer les
 motifs.
 3
 
-Les décisions sur opposition rendues par le Service financier de
-l'enseignement sont sujettes à recours à la Cour administrative. Le délai
-de recours est de 30 jours.
+Les décisions sur opposition rendues par la Section des bourses sont
+sujettes à recours devant la Cour administrative. Le délai de recours est
+de 30 jours.22)
 4
 
 En outre, sont applicables les dispositions du Code de procédure
 administrative10).
 Plainte pénale
 
-Art. 49 Le Service financier de l'enseignement est compétent pour
-déposer plainte pénale et constituer l'Etat partie civile lorsque des
-subsides ont été obtenus par voie délictuelle.
-SECTION 10 : Dispositions transitoire et finales
+Art. 49 La Section des bourses est compétente pour déposer plainte
+pénale et constituer l'Etat partie civile lorsque des subsides ont été
+obtenus par voie délictuelle.
 
+15
+
+416.311
+
+SECTION 10 : Dispositions transitoire et finales
 Directives du
 Département
 
@@ -897,10 +922,6 @@ Abrogation
 Art. 52 L'ordonnance du 3 juillet 1990 sur les bourses et prêts d'études
 est abrogée.
 
-15
-
-416.311
-
 Entrée en
 vigueur
 
@@ -913,28 +934,40 @@ Le président : Jean-Pierre Beuret
 Le chancelier : Sigismond Jacquod
 
 1)
+2)
+
+3)
+
+4)
+
+5)
+
+6)
+
+7)
+
+8)
 
 RSJU 416.31
 Nouvelle teneur selon le ch. I de l'ordonnance du 5 juillet 1995, en vigueur depuis le
 1er août 1995
-3)
 Nouvelle teneur selon le ch. I de l'ordonnance du 9 mai 2000, en vigueur depuis le 1er
 août 2000
-4)
 Nouvelle teneur selon le ch. I de l'ordonnance du 6 juillet 1999, en vigueur depuis le
 1er août 1999
-5)
 Nouvelle teneur selon le ch. I de l'ordonnance du 2 juillet 1997, en vigueur depuis le
 1er août 1997
-6)
 Nouvelle teneur selon le ch. I de l'ordonnance du 2 juillet 1997, en vigueur depuis le
 1er août 1997. Nouvelle teneur selon le ch. I de l'ordonnance du 17 août 2004
-7)
 Abrogé par le ch. I de l'ordonnance du 6 juillet 1999, en vigueur depuis le 1er août
 1999
-8)
 RS 281.1
+
+16
+
+416.311
 9)
+
 Deuxième phrase introduite par le ch. I de l'ordonnance du 5 juillet 1995, en vigueur
 depuis le 1er août 1995. Nouvelle teneur selon le ch. I de l'ordonnance du 17 août
 2004
@@ -966,9 +999,28 @@ le 1er novembre 2007
 19)
 Introduit par le ch. l de l'ordonnance du 2 octobre 2007, en vigueur depuis le
 1er novembre 2007
-2)
+20)
+Nouvelle dénomination selon l'article 16, alinéa 1, chiffre 4, du décret d'organisation
+du Gouvernement et de l'administration cantonale (RSJU 172.111), en vigueur depuis
+le 1er septembre 2006
+21)
+Abrogés par le ch. l de l'ordonnance du 16 juin 2009, en vigueur depuis le 1er août
+2009
+22)
+Nouvelle teneur selon le ch. l de l'ordonnance du 16 juin 2009, en vigueur depuis le
+1er août 2009
+23)
+Introduit par le ch. l de l'ordonnance du 16 juin 2009, en vigueur depuis le 1er août
+2009
+24)
+Nouvelle dénomination selon l'article 72 du décret d'organisation du Gouvernement et
+de l'administration cantonale (RSJU 172.111), en vigueur depuis le 1er septembre
+2006. Il a été tenu compte de cette modification dans toute la présente ordonnance
+25)
+Nouvelle teneur selon le ch. l de l'ordonnance du 11 août 2009, en vigueur depuis le
+1er août 2009
 
-16
+17
 
 416.311
 
@@ -1015,7 +1067,7 @@ canton concerné;
 13. les écoles d'arts et d'arts appliqués reconnues par le canton
 concerné;
 
-17
+18
 
 416.311
 14. les écoles d'études sociales reconnues par la Confédération;
@@ -1033,4 +1085,8 @@ doctorat;
 21. les cours publics ou privés de perfectionnement professionnel
 reconnus par la Confédération.
 
-18
+19
+
+416.311
+
+20
