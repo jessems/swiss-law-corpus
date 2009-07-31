@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.111"
 title: "Ordonnance portant exécution de la loi scolaire"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/47129/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/47132/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8860"
 format: "pdf"
 ---
@@ -1889,23 +1889,7 @@ contenus de chaque discipline par année scolaire ou par cycle. Le
 Département veille particulièrement à la conformité de ces documents avec
 les directives méthodologiques plus élaborées qu'il peut proposer aux
 enseignants.
-Renonciation au
-cours d'histoire
-biblique
-(art. 53, al. 2, LS)
-
-Art. 112 1 Les parents remettent au directeur de l'école, en principe au début
-de l'année scolaire, la déclaration selon laquelle leur enfant renonce à suivre
-le cours d'histoire biblique. Le maître concerné en est immédiatement informé.
-2
-
-Sauf mention contraire des parents, la déclaration est reconduite tacitement
-d'année en année.
-3
-
-Le directeur de l'école prend toute disposition utile afin que l'élève concerné
-reste sous la surveillance de l'école durant cet enseignement (salle d'étude,
-placement dans une autre classe, etc.).
+Art. 11239)
 Athlète ou artiste
 de haut niveau
 (art. 56, al.3, LS)
@@ -1922,15 +1906,12 @@ Art. 114 1 Les parents de l'élève concerné présentent une requête au
 directeur qui les rend attentifs aux conséquences possibles que peut entraîner
 le congé. Le directeur transmet sa proposition d'aménagement d'horaire au
 Service de l'enseignement.
-
-30
-
-410.111
 2
 
 Le Service de l'enseignement décide, après avoir sollicité le préavis de
 l'Office cantonal des sports ou d'une institution sportive ou artistique
 compétente.
+
 c) Aménagement
 d'horaire et
 congé
@@ -1938,6 +1919,10 @@ congé
 Art. 115 1 L'aménagement peut notamment consister en une dispense de
 l'enseignement dans les disciplines scolaires correspondant à l'activité en
 raison de laquelle l'allégement est sollicité.
+
+30
+
+410.111
 2
 
 Il peut également comporter des congés qui, sauf circonstance
@@ -1987,11 +1972,6 @@ Art. 121 1 L'Office des sports assume les frais d'organisation des journées
 cantonales de sport scolaire et la participation jurassienne aux journées
 intercantonales et suisses. D'entente avec le Département des Finances, le
 Département de l'Education précise les frais pris en charge.
-
-31
-
-410.111
-
 2
 
 Pour le surplus, les activités du sport scolaire facultatif sont traitées de la
@@ -2008,6 +1988,9 @@ b) une intervention auprès des élèves de quatrième année scolaire, précéd
 d'une information complète aux parents;
 c) une intervention auprès des élèves de sixième et huitième années
 scolaires.
+31
+
+410.111
 2
 
 Le directeur de l'école prend, en collaboration avec les enseignants
@@ -2050,9 +2033,6 @@ Art. 125 1 Les enseignants initient leurs élèves à la lecture critique des
 médias dans l'ensemble des disciplines du plan d'études qui s'y prêtent,
 notamment celles impliquant l'usage de moyens audiovisuels et
 informatiques.
-32
-
-410.111
 2
 
 Les enseignants et les écoles organisent au moins une fois dans le cours de
@@ -2062,6 +2042,11 @@ chaque cycle primaire et secondaire une activité intensive au sens de l'article
 
 A cet effet, la section de la documentation et des moyens audiovisuels de
 l'Institut pédagogique apporte son appui et met ses moyens à disposition.
+
+32
+
+410.111
+
 Préparation au
 choix d'une
 profession
@@ -2106,11 +2091,6 @@ Les interventions d'artistes dans le cadre des classes et l'encadrement
 extérieur d'activités parascolaires reconnues par le Service de l'enseignement
 sont rétribués conformément aux normes définies par le Département et
 financés comme une rétribution d'enseignant.
-
-33
-
-410.111
-
 4
 
 Le Service de l'enseignement peut accorder une aide financière aux écoles
@@ -2125,6 +2105,9 @@ jeunesse
 Art. 128 Les dispositions de l'ordonnance concernant les bibliothèques et la
 promotion de la lecture publique11) s'appliquent aux bibliothèques scolaires et
 de la jeunesse.
+33
+
+410.111
 
 Activités sociales
 (art. 65 LS)
@@ -2167,11 +2150,6 @@ de les signer.
 Les parents peuvent en tout temps demander à être entendus ou reçus par
 le directeur de l'école ou l'enseignant. Le cas échéant, ils se conforment aux
 heures de visite ou de contact prévues par l'école.
-
-34
-
-410.111
-
 Devoirs en cas
 d'absence (art.
 72 LS)
@@ -2185,6 +2163,11 @@ demander une justification écrite au retour de l'élève.
 L'absence pour maladie ou accident doit être justifiée par les parents au
 moyen d'une déclaration médicale dès qu'elle dépasse dix jours consécutifs
 de classe.
+
+34
+
+410.111
+
 Absences
 justifiées
 
@@ -2230,15 +2213,10 @@ informations et des idées sous une forme orale, écrite, imprimée ou artistiqu
 Il exerce ces droits dans la considération due aux autres élèves et aux
 enseignants, dans le respect de leurs propres droits et sans mésuser du
 matériel et des équipements scolaires.
-
-35
-
-410.111
 2
 
 L'élève a le droit de participer aux activités d'associations d'élèves en dehors
 des heures d'enseignement.
-
 Droit d'être
 entendu
 (art. 74, al. 4, LS)
@@ -2248,6 +2226,9 @@ autorité ou instance appelée à statuer lors de toutes décisions le concernan
 notamment en matière de carrière scolaire (orientation, promotion,
 redoublement) et de sanctions. Demeure cependant réservée la notation des
 travaux.
+35
+
+410.111
 
 Participation des
 élèves
@@ -2300,14 +2281,11 @@ scolaires
 Art. 140 1 Les directeurs d'école et les conseillers pédagogiques contrôlent
 régulièrement si les locaux scolaires sont salubres, adaptés aux élèves et
 répondent aux normes usuelles de sécurité.
-
-36
-
-410.111
 2
 
 Ils signalent toute insuffisance aux autorités scolaires locales et requièrent
 au besoin l'intervention du Département.
+
 Occupations
 extrascolaires
 excessives
@@ -2315,6 +2293,10 @@ excessives
 Art. 141 Lorsque le comportement ou les activités d'un élève en dehors de
 l'école nuisent à son travail scolaire, l'enseignant, le directeur ou la
 commission d'école interviennent auprès des parents.
+
+36
+
+410.111
 
 Assurance des
 élèves
@@ -2362,17 +2344,17 @@ prescrits par la loi fédérale sur l'assurance-accidents12).
 
 L'indemnité en cas de décès ou d'invalidité est versée nonobstant l'existence
 d'une assurance personnelle de l'élève.
-
-37
-
-410.111
-
 3
 
 Lorsque l'assurance personnelle de l'élève prend en charge les frais de
 traitement, l'assurance des élèves couvre, dans le cadre de sa garantie, la
 franchise et les participations éventuelles à charge des parents, ainsi que les
 autres frais non pris en charge.
+
+37
+
+410.111
+
 SECTION 2 : Admission et inscription des élèves
 Admission et
 inscription des
@@ -2423,10 +2405,6 @@ Art. 148 Lorsqu'un élève change de domicile ou de résidence habituelle
 durant sa scolarité obligatoire, ses parents sont tenus d'en aviser
 immédiatement la commission d'école du nouveau cercle scolaire.
 
-38
-
-410.111
-
 Arrivée en cours
 de scolarité
 d'enfants de
@@ -2437,9 +2415,13 @@ canton ou d'un pays étranger, le conseiller pédagogique décide, sur
 proposition de la commission d'école, de l'affectation de l'élève à l'école
 enfantine et primaire; l'affectation à l'école secondaire est décidée par le
 Service de l'enseignement, sur proposition du directeur.
+
+38
+
+410.111
+
 SECTION 3 : Carrière scolaire des élèves
 Sous-section 1 : Généralités
-
 Evaluation du
 travail scolaire
 (art. 80 LS)
@@ -2505,16 +2487,16 @@ une appréciation pour le français et la mathématique.
 
 Dans les deuxième et troisième cycles de l'enseignement primaire, les
 résultats scolaires sont appréciés de la manière suivante :
-a) au moyen de notes chiffrées dans les disciplines de français, de
+a)
+
+au moyen de notes chiffrées dans les disciplines de français, de
 mathématique, d'environnement et également d'allemand dès la
 cinquième année;
-b) au moyen d'appréciations dans toutes les autres disciplines du plan
-d'études, à l'exception de l'histoire biblique, de l'éducation générale et
-sociale et des cours facultatifs;
-c) au moyen de la mention "suivi" ou "non suivi" pour l'allemand au premier
-semestre de la troisième année, pour l'histoire biblique et les cours
-facultatifs.38)
-
+b)40) au moyen d'appréciations dans toutes les autres disciplines du plan
+d'études, à l'exception de l'éducation générale et sociale et des cours
+facultatifs;
+c)40) au moyen de la mention "suivi" ou "non suivi" pour l'allemand au premier
+semestre de la troisième année et pour les cours facultatifs.38)
 3
 
 A l'école secondaire, les disciplines qui déterminent l'orientation des élèves
@@ -4758,6 +4740,11 @@ cadres pour les transports scolaires (RSJU 410.113), en vigueur depuis le 1er ja
 38)
 Nouvelle teneur selon le ch. l de l'ordonnance du 17 juin 2008, en vigueur depuis le
 1er août 2008
+39)
+Abrogé par le ch. l de l'ordonnance du 17 mars 2009, en vigueur depuis le 1er août 2009
+40)
+Nouvelle teneur selon le ch. l de l'ordonnance du 17 mars 2009, en vigueur depuis le
+1er août 2009
 2)
 
 76
@@ -4946,7 +4933,7 @@ Cas particuliers ...............................................................
 
 CHAPITRE IV : Plan d'études
 Publication (art. 50 LS) ............................................................................................. 111
-Renonciation au cours d'histoire biblique (art. 53, al. 2, LS) ..................................... 112
+(article 112 abrogé)
 Athlète ou artiste de haut niveau (art. 56, al.3, LS)
 a) Principe ................................................................................................................. 113
 b) Requête ................................................................................................................. 114
@@ -5842,7 +5829,6 @@ Articles
 Enseignement biblique et religieux
 - Dans le cadre scolaire
 - Hors du temps scolaire
-- Renonciation au cours d'histoire biblique
 Enseignement partagé
 Enseignement privé
 Epreuves communes
@@ -5858,12 +5844,10 @@ Ordonnance
 
 53
 54
-53
 15
 6
 16
 
-112
 31-35
 8
 36
@@ -5940,6 +5924,7 @@ Institutions spécialisées
 37
 
 39
+
 95
 
 410.111
