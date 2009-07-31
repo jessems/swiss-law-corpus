@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 20.01"
 title: "Règlement sur l’exercice de la profession d’agent d’affaires"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/176598/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/176599/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31526"
 format: "pdf"
 ---
@@ -45,7 +45,9 @@ Art. 4 (13) Délégation de compétences
 Conformément à l'article 8 de la loi, et sur délégation du Conseil d'Etat, le département des institutions (ci-après : département) est compétent pour :
 a) autoriser la représentation professionnelle en application de l'article 27, alinéa 2, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889 (art. 1, lettre d, de la
 loi);
-b) recevoir et instruire les requêtes et délivrer les autorisations (art. 4 de la loi).
+b) recevoir et instruire les requêtes et délivrer les autorisations (art. 4 de la loi);
+c) refuser les autorisations (art. 4 de la loi); (15)
+d) retirer les autorisations (art. 7 de la loi). (15)
 Art. 5 (13) Requête
 1 Celui qui désire exercer la profession d'agent d'affaires doit adresser sa requête au département, en y joignant :
 a) un bref curriculum vitae, dans lequel il indique notamment, par ordre chronologique, ses diverses activités professionnelles antérieures;
@@ -63,7 +65,8 @@ Art. 7 (13) Cautionnement
 1 Le cautionnement des agents d'affaires est fixé à 10 000 F. Il doit être fourni dès que l'examen prévu à l'article 5, alinéa 2, a été subi avec succès, ainsi que dans le cas de dispense
 d'examen.
 2 Le cautionnement consiste soit en argent ou en valeurs acceptées par le département, soit en une hypothèque sur biens suffisants, soit en une assurance individuelle ou collective
-contractée auprès d'une compagnie reconnue en Suisse. S'il est constitué en espèces, il est productif d'un intérêt de 3%.
+contractée auprès d’une compagnie reconnue en Suisse. S'il est constitué en espèces, il est déposé à la caisse des consignations de l'Etat et productif du taux d'intérêt pratiqué par
+ladite caisse. (14)
 3 Sur le vu de l'acte de cautionnement, le département décide si la garantie fournie est admissible.
 Art. 8 (13) But du cautionnement
 Le cautionnement garantit la gestion de l'agent d'affaires. Si celui-ci cesse d'exercer sa profession ou en cas de décès, le cautionnement ne peut être restitué qu'après un an. Si le
@@ -76,12 +79,12 @@ Chapitre III Examen
 Art. 10
 L’examen prévu à l’article 6 est oral et écrit.
 a) Les épreuves orales portent sur :
-1° le droit civil et le droit des obligations;
-2° la procédure civile;
-3° la législation sur la poursuite pour dettes et la faillite;
-4° les éléments du droit public fédéral et cantonal.
+1° le droit civil et le droit des obligations,
+2° la procédure civile,
+3° la législation sur la poursuite pour dettes et la faillite,
+4° les éléments du droit public fédéral et cantonal;
 b) Les épreuves écrites comprennent :
-1° une composition sur un sujet en rapport avec les connaissances que doit posséder un agent d’affaires;
+1° une composition sur un sujet en rapport avec les connaissances que doit posséder un agent d’affaires,
 2° la rédaction d’actes de poursuites.
 Art. 10A(11)
 1 Le maximum sur chaque branche d’épreuve est 6. L’examen est admis sans autre indication si la moyenne des chiffres atteint 4 et si le chiffre zéro n’a été donné pour aucune
@@ -89,9 +92,9 @@ branche.
 2 N’est admis à subir les épreuves orales que le candidat dont les épreuves écrites ont été admises selon les règles posées à l’alinéa précédent.
 3 Après le troisième échec, le candidat est définitivement éliminé.
 Art. 10B(11)
+
 En cas d’échec, le candidat peut recourir contre le résultat de l’examen auprès du Tribunal administratif. Ce dernier ne peut contrôler que la légalité du résultat contesté, l’établissement
 arbitraire d’un fait étant assimilé à une violation du droit.
-
 Art. 11 Commission d’examen (13)
 1 Une commission d’examen est nommée tous les quatre (8) ans par le Conseil d’Etat. Elle se compose de sept à neuf membres et de deux suppléants, pris parmi les magistrats de
 l’ordre judiciaire, les professeurs ou chargés de cours à la faculté de droit, les avocats inscrits au tableau et de deux agents d’affaires au moins.(2) Les préposés aux offices des
@@ -138,7 +141,7 @@ par une autorité judiciaire. Ces demandes doivent être motivées.
 Art. 23
 1 La commission peut, suivant la gravité du cas, prononcer un avertissement, la censure, la suspension pour six mois au plus (retrait temporaire de l’autorisation) ou la destitution
 (retrait définitif de l’autorisation). Aucune de ces peines ne peut être prononcée contre l’agent d’affaires qu’après l’avoir entendu ou dûment appelé et par une décision motivée.
-2 Ces peines doivent être ratifiées par le Conseil d’Etat. Celui-ci n’est pas lié par le préavis de la commission de surveillance.
+2 Ces peines doivent être ratifiées par le département. Celui-ci n'est pas lié par le préavis de la commission de surveillance. (15)
 
 RSG
 
@@ -184,6 +187,12 @@ Entrée en vigueur
 28.02.2006
 01.01.2009
 
+03.06.2009
+18.08.2009
+
+01.07.2009
+01.08.2009
+
 Modifications :
 1. n.t. : 11/1 phr. 2
 2. n. : 3/3, 10bis; n.t. : 11/1 phr. 2, 11/3, 12/1
@@ -199,3 +208,5 @@ Modifications :
 12. n.t. : rectification selon 7C/1, B 2 05 (3, 11, 12, 22)
 13. n. : 11 (note);
 n.t. : 2°cons., 4, 5, 6, 7, 8, 9, 11/2, 12, 22
+14. n.t. : 7/2
+15. n. : 4/c, 4/d; n.t. : 23/2
