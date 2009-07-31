@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/131589/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/131613/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23415"
 format: "pdf"
 ---
@@ -1147,7 +1147,7 @@ l
 
 die Regelung der Verantwortlichkeiten.
 
-Art. 6
+Art. 68
 Auflösung des Leistungsvertrags
 1 Das Mittelschul- und Berufsbildungsamt kann den Leistungsvertrag auf Ende eines Schul- oder
 
@@ -1287,7 +1287,13 @@ für Vorbereitungskurse Gestalten 600 Franken pro Semester,
 b
 
 für Vorbereitungskurse Musik 1375 Franken pro Semester, wobei Schülerinnen und Schüler, die
-das 27. Altersjahr erreicht haben, die vollen Kosten tragen.
+das 27. Altersjahr erreicht haben, die vollen Kosten tragen,
+
+c
+
+für Vorbereitungskurse auf Fachhochschulstudiengänge in den Bereichen Technik und
+Informationstechnologie, Architektur, Bau- und Planungswesen 1600 Franken im ersten
+Semester. [Eingefügt am 17. 6. 2009]
 
 4 Die Schul- und Kursgebühren werden auf Semesterbeginn fällig. In begründeten Fällen können die
 
@@ -1355,7 +1361,10 @@ vorliegt. Für den Besuch von Klassen ausserhalb der Schulpflicht können auch d
 Schüler, die gesetzliche Vertretung oder Dritte Kostengutsprache leisten.
 2 Das Schulgeld richtet sich nach den Tarifen des Regionalen Schulabkommens (RSA 2000) der
 
-Nordwestschweizerischen Erziehungsdirektorenkonferenz [BSG 439.14], wenn
+Nordwestschweizerischen Erziehungsdirektorenkonferenz [Aufgehoben durch GRB vom 27. 1. 2009
+betreffend den Beitritt zum Regionalen Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und
+Ausrichtung von Beiträgen (RSA 2009); BSG 439.14], wenn
+
 a
 
 mit dem betreffenden Kanton keine Vereinbarung über gegenseitige Schulgeldbeiträge besteht
@@ -1408,13 +1417,13 @@ Ausbildung verbinden lässt oder wenn wichtige subjektive Gründe vorliegen.
 4 Für Schülerinnen und Schüler innerhalb der Schulpflicht gelten die Bestimmungen der
 
 Schulgeldverordnung.
+
 11. Datenschutz
 Art. 85
 Datensammlung
 Das Mittelschul- und Berufsbildungsamt bestimmt Art und Umfang der an den Mittelschulen erfassten
 Personendaten.
 Art. 86
-
 Bearbeiten von Personendaten
 Die Schulleitung ist für das Einhalten der Bestimmungen des Datenschutzgesetzes vom 19. Februar 1986
 (KDSG [BSG 152.04]) bei der Bearbeitung von Personendaten an der Schule verantwortlich.
@@ -1513,7 +1522,6 @@ Schulreglemente
 Die nach bisherigem Recht erlassenen Schulreglemente sind bis spätestens 31. Juli 2010 dem neuen
 Recht anzupassen.
 Art. 90
-
 Beiträge, Leistungsvereinbarungen und Leistungsverträge
 Die bisherigen Beitragsverfügungen, Leistungsvereinbarungen und Leistungsverträge werden nach ihrem
 Ablauf der neuen Gesetzgebung angepasst.
@@ -1558,6 +1566,7 @@ Folgende Erlasse werden aufgehoben:
 3. Verordnung vom 23. Juni 2004 über die Aufnahmen und Promotionen an den kantonalen
 Fachmittelschulen mit Fachmaturität (AFMSV) (BSG 433.521).
 Art. 95
+
 Inkrafttreten
 Diese Verordnung tritt am 1. August 2008 in Kraft.
 Bern, 7. November 2007
@@ -1565,7 +1574,6 @@ Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
 Anhang
-
 1. Kantonale Mittelschulen, geführte Bildungsgänge, Standortgemeinden (Art. 32 Abs. 3)
 Im Kanton besteht folgende regionale Aufteilung der kantonalen Mittelschulen und der angebotenen
 Bildungsgänge
@@ -1642,11 +1650,9 @@ Filialklassen
 
 Moutier
 
-Gymnasium de Gymnasialer Bildungsgang
+Gymnase de la Gymnasialer Bildungsgang
 Bienne
-la rue des
-Handelsmittelschulbildungsgang
-Alpes
+rue des Alpes Handelsmittelschulbildungsgang
 gemäss Artikel 63 BerV
 EmmentalOberaargau
 
@@ -1744,3 +1750,5 @@ BAG 08–9, in Kraft am 1. 8. 2008
 Änderungen
 7.5.2008 V
 BAG 08–57, in Kraft am 1. 8. 2008
+17.6.2009 V
+BAG 09–69, in Kraft am 1. 8. 2009
