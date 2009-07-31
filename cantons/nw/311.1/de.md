@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "311.1"
 title: "Gesetz über das Bildungswesen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/66697/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/66699/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12969"
 format: "pdf"
 ---
@@ -53,8 +53,8 @@ Schulgemeinde;
 
 Eltern:
 
-Personen, denen die elterliche Sorge beziehungsweise
-die Erziehungsberechtigung zusteht.
+Personen, denen die elterliche Sorge beziehungsweise die
+Erziehungsberechtigung zusteht.
 
 Art. 4
 
@@ -328,7 +328,7 @@ Gesamtarbeitsvertrag
 1 Der Kanton und die Schulgemeinden können mit den mitwirkungsberechtigten Lehrerinnen- und
 Lehrerorganisationen einen Gesamtarbeitsvertrag für alle kantonalen Schulen und alle Gemeindeschulen im Sinne von
 Art. 85 des Personalgesetzes 9 abschliessen.
-2 Dieser bedarf der Zustimmung des Regierungsrats und der Mehrheit der Schulgemeinden. Art. 23 Abs. 2-4 ist
+2 Dieser bedarf der Zustimmung des Regierungsrats und der Mehrheit der Schulgemeinden. Art. 23 Abs. 2–4 ist
 sinngemäss anwendbar.
 
 Art. 26
@@ -452,8 +452,7 @@ Art. 31
 
 Verwaltungsbeschwerde
 
-1 Aufnahmeentscheide und Zeugnisse der Weiterbildungsschule können binnen 20 Tagen nach erfolgter Zustellung mit
-Beschwerde bei der Direktion angefochten werden.
+1 ... 21
 2 Verfügungen und Entscheide von kantonalen Amtsstellen, der Direktion, des Schulrates sowie der Schulleitung
 können binnen 20 Tagen nach erfolgter Zustellung beim Regierungsrat angefochten werden.
 
@@ -463,8 +462,7 @@ Verwaltungsgerichtsbeschwerde
 
 1 Verfügungen und Entscheide des Regierungsrates können binnen 20 Tagen nach erfolgter Zustellung mit
 Beschwerde beim Verwaltungsgericht angefochten werden.
-2 Entscheide des Regierungsrats über Zulassungsentscheide, Dispensationen, Prüfungsergebnisse und Zeugnisse der
-Weiterbildungsschule sind endgültig.
+2 ... 21
 
 VII.
 
@@ -479,7 +477,7 @@ Vollzug
 
 1.
 
-den Betrieb der Weiterbildungsschule gemäss Art. 11;
+... 21
 
 2.
 
@@ -496,8 +494,8 @@ Art. 34
 
 1 Die Weiterbildungsschule wird auf den 1. August 2004 in die Zuständigkeit des Kantons überführt.
 2 Bis zu diesem Zeitpunkt wird die Weiterbildungsschule als regionale Gemeindeschule gemäss Art. 52a des Gesetzes
-vom 30. April 1972 über das Bildungswesen 10 geführt.
 
+vom 30. April 1972 über das Bildungswesen 10 geführt.
 Art. 35
 
 Änderung bisherigen Rechts
@@ -631,3 +629,7 @@ A 2002, 597, 1178
 20
 
 Fassung gemäss Landratsbeschluss vom 23. Januar 2008; A 2008, 165, 694; in Kraft seit 1. Januar 2008
+
+21
+
+Fassung gemäss Landratsbeschluss vom 27. Mai 2009, A 2009, 939, 1524; in Kraft seit 1. August 2009
