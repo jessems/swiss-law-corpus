@@ -1,906 +1,434 @@
 ---
 jurisdiction: "GR"
 number: "618.100"
-title: "Vollziehungsverordnung zur Ausländer- und Asylgesetzgebung des Bundes"
+title: "Einführungsgesetz zur Ausländer- und Asylgesetzgebung des Bundes"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/43906/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/43910/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8166"
 format: "pdf"
 ---
 
-618.100 Vollziehungsverordnung zur Ausländer- und Asylgesetzgebung des Bundes (GVVzAAG)
-Vom Grossen Rat erlassen am 9. Oktober 1996 1
-I.
-Art.
+618.100
 
-Organisation und Zuständigkeiten
+Einführungsgesetz zur Ausländer- und Asylgesetzgebung des Bundes (EGzAAG)
+vom 10. Dezember 2008 1)
+Der Grosse Rat des Kantons Graubünden,
+gestützt auf Artikel 31 der Kantonsverfassung 2)
+und Artikel 124 Abs. 2 des Bundesgesetzes über die Ausländerinnen und
+Ausländer 3),
+nach Einsicht in die Botschaft der Regierung vom 26. August 2008 4),
+beschliesst:
+
+I.
+
+Zuständigkeiten und Organisation
+
+Art. 1
+Die Regierung kann Aufgaben des Vollzuges der Ausländer- und Asylge- Aufgabensetzgebung kommunalen oder eidgenössischen Behörden sowie weiteren delegation
+Dritten übertragen, sofern die notwendigen Voraussetzungen erfüllt sind.
+Art. 2
+1
+Richterliche Behörde für die Zwangsmassnahmen der Ausländer- und Richterliche
+Asylgesetzgebung ist die Präsidentin, der Präsident oder ein Mitglied des Behörde
+Bezirksgerichtes Plessur.
+2
+Der Kanton trägt die Kosten für die richterliche Überprüfung der Entscheide und die unentgeltliche Rechtspflege.
+Art. 3
+1
+Die Kantonspolizei nimmt im Auftrag der zuständigen Dienststelle oder Kantonspolizei
+der richterlichen Behörde Abklärungen, Einvernahmen, Zuführungen sowie Festnahmen vor und führt Personen-, Sach- und Hausdurchsuchungen
+durch.
+
+1) GRP 2008/2009, 432
+2) BR 110.100
+3) SR 142.20
+4) Seite 593
+
+1.01.2010
+
 1
 
-Zweck
+618.100
 
-Diese Verordnung regelt den Vollzug der Ausländer- und Asylgesetzgebung des Bundes im Kanton Graubünden.
-Art.
+EG zur Ausländer- und Asylgesetzgebung des Bundes (EGzAAG)
+Sie vollzieht im Einvernehmen oder im Auftrag der zuständigen Dienststelle Entfernungs- und Fernhaltemassnahmen, Ausschaffungen sowie
+Zwangsmassnahmen.
 
 2
-
-Bezeichnungen
-
-Personen-, Funktions- und Berufsbezeichnungen in dieser Verordnung beziehen sich auf beide Geschlechter, soweit
-sich aus dem Sinn der Verordnung nicht etwas anderes ergibt.
-Art.
-
-3
-
-Fremdenpolizei
-
-1 Die Fremdenpolizei des Kantons Graubünden ist die kantonale Fremdenpolizeibehörde im Sinne des Bundesrechts
-
-(Art. 15 Abs. 1 ANAG) 2 .
-2 Die Fremdenpolizei ist zuständig für den Vollzug der Ausländer- und Asylgesetzgebung des Bundes, sofern dieser
-
-nicht durch die Gesetzgebung von Bund oder Kanton ausdrücklich einer anderen kantonalen oder eidgenössischen
-Behörde übertragen worden ist.
-3 Die Fremdenpolizei ist insbesondere für folgende Aufgaben zuständig:
-
-1.
-
-Erteilung der Aufenthalts- und Niederlassungsbewilligung (Art. 4 ANAG);
-
-2.
-
-Vollzug der Übereinkommen über den Grenzübertritt von Personen im kleinen Grenzverkehr;
-
-3.
-
-Widerruf der Aufenthalts- oder Niederlassungsbewilligung (Art. 9 ANAG);
-
-4.
-
-Wegweisung eines Ausländers (Art. 12 ANAG);
-
-5.
-
-Ausweisung oder Androhung der Ausweisung eines Ausländers (Art. 10 ANAG);
-
-6.
-
-Anordnung der Vorbereitungshaft (Art.13a ANAG);
-
-7.
-
-Anordnung der Ausschaffungshaft (Art. 13b Abs. 1 ANAG / Art. 47 Abs. 2bis AsylG 3 );
-
-8.
-
-Antrag auf Verlängerung der Ausschaffungshaft (Art. 13b Abs. 2 ANAG);
-
-9.
-
-Überprüfung der Haftvoraussetzungen (Art. 13c Abs. 5 lit. a ANAG);
-
-10.
-
-Anordnung der Ein- und Ausgrenzung (Art. 13e ANAG);
-
-11.
-
-Anordnung und Vorbereitung der Ausschaffung von Ausländern (Art. 14 Abs. 1 ANAG);
-
-12.
-
-Durchsuchung von Personen und Sachen (Art. 14 Abs. 3 ANAG);
-
-13.
-
-Beantragung der vorläufigen Aufnahme (Art. 14b Abs. 1 ANAG / Art. 18 Abs. 3 AsylG);
-
-14.
-
-Verlängerung der vorläufigen Aufnahme (Art. 14c Abs. 1 ANAG);
-
-15.
-
-Entgegennahme von Asylgesuchen im Kanton (Art. 13f AsylG);
-
-16.
-
-Vollzug von Wegweisungsverfügungen (Art. 18 AsylG).
-
-Art.
-
-4 4
-
-Kantonspolizei
-
-1 Die Kantonspolizei nimmt im Auftrag der Fremdenpolizei Abklärungen, Einvernahmen sowie Zuführungen und
-
-Festnahmen vor. Sie führt im Auftrag der Fremdenpolizei oder der richterlichen Behörde die Personen-, Sach- und
-Hausdurchsuchungen durch. Sie kann bei allen fremdenpolizeilichen Verfahren zu Sicherheitszwecken und zur
-Unterstützung beigezogen werden.
-2 Die Kantonspolizei vollzieht im Einvernehmen mit dem Amt für Polizeiwesen fremdenpolizeiliche Entfernungs- und
-
-Fernhaltemassnahmen.
-Art.
-
-5
-
-Kantonales Arbeitsamt
-
-Das Amt für Wirtschaft und Tourismus, Abteilung Industrie, Gewerbe und Arbeit, ist kantonale Arbeitsmarktbehörde im
-
-Sinne des Bundesrechts.
-Art.
-
-6 5
-
-Art.
-
-7 6
-
-Richterliche Behörde
-
-1 Richterliche Behörde im Sinne der Zwangsmassnahmen im Ausländerrecht ist der Präsident oder ein Mitglied des
-
-Bezirksgerichtes Plessur.
-2 7 Sie ist insbesondere für folgende Aufgaben zuständig:
-
-1.
-
-Überprüfung der Rechtmässigkeit und Angemessenheit der Vorbereitungs- und Ausschaffungshaft (Art. 13c
-ANAG) 8 ;
-
-2.
-
-Zustimmung zur Verlängerung der Ausschaffungshaft (Art. 13b Abs. 2 ANAG);
-
-3.
-
-Beurteilung von Haftentlassungsgesuchen (Art. 13c Abs. 4 ANAG);
-
-4.
-
-Entscheid über Beschwerden betreffend die Anordnung der Ein- und Ausgrenzung (Art. 13e Abs. 3 ANAG);
-
-5.
-
-Anordnung der Durchsuchung einer Wohnung oder anderer Räume (Art. 14 Abs. 4 ANAG);
-
-6.
-
-Einsetzung eines amtlichen Rechtsbeistandes.
-
-3
-
-9 Der Kanton trägt die Kosten der Zwangsmassnahmen im Ausländerrecht, insbesondere für die richterliche
-
-Überprüfung der Entscheide und die unentgeltliche Verbeiständung.
-Art.
-
-8
 
 Gemeinden
 1. Aufnahmepflicht
 
-1 Die Regierung kann die Gemeinden verpflichten, Asylsuchende, vorläufig Aufgenommene und Schutzbedürftige nach
+2. Fremdenkontrolle
 
-Massgabe ihrer Bevölkerungszahl aufzunehmen. Der Kanton kann eigene Aufnahmezentren führen.
-Art.
+Art. 4
+Die Regierung kann die Gemeinden verpflichten, Asylsuchende, vorläufig Aufgenommene und Schutzbedürftige nach Massgabe ihrer Bevölkerungszahl aufzunehmen.
+2
+Der Kanton kann eigene Unterbringungszentren sowie Strukturen zur
+Ausrichtung von Nothilfe führen.
+3
+Die Regierung gewährt bei übermässigen finanziellen Belastungen einzelner Gemeinden durch die Wahl der Unterbringung einen finanziellen
+Ausgleich.
+1
 
-9
-
-2. Ortspolizei, weitere Aufgaben
-
-1 Die Gemeinden führen eine Kontrolle über die Ausländer im Sinne von Artikel 2 Absatz 2 ANAG 10 und bezeichnen die
-
-dafür verantwortlichen Organe (Ortspolizei). Unterbleibt dies, ist der Gemeindevorstand Ortspolizei im Sinne dieses
-Gesetzes.
-2 Aus organisatorischen oder wirtschaftlichen Gründen können mehrere Gemeinden mit Zustimmung der Regierung eine
-
-gemeinschaftliche Kontrolle führen.
-3 Die Regierung kann einzelne Gemeinden mit zusätzlichen fremdenpolizeilichen Aufgaben betrauen.
+Art. 5
+Die Gemeinden führen eine Kontrolle über die Ausländerinnen und Ausländer. Sie bezeichnen die dafür zuständige Behörde. Unterbleibt dies, ist
+der Gemeindevorstand zuständig.
 
 II.
+Adresswechsel
+und Meldungen
 
-Meldepflicht und Bewilligungsverfahren
+Rückforderung
 
+Art. 6
+1
+Ausländerinnen und Ausländer haben die An- und Abmeldung bei der
+zuständigen Behörde ihres Wohnortes vorzunehmen.
+2
+Ein Adresswechsel innerhalb des Wohnortes ist der zuständigen Behörde
+innert acht Tagen zu melden.
+Art. 7
+Die zuständige Dienststelle verfügt die Rückforderung der entstandenen
+Kosten der öffentlichen Hand bei Personen, die eine Verpflichtungserklärung im Rahmen des Einreiseverfahrens einer Drittperson abgegeben haben.
 Art.
 
-10
+Vertrauensärztliche Untersuchung
 
-Anmeldepflichtige Ausländer
+2
 
-1 Ausländer haben sich gemäss Artikel 2 Absatz 1 ANAG 11 innert der vorgeschriebenen Frist bei der Ortspolizei des
+Pflichten und Verfahren
 
-Wohnortes anzumelden. Der Ortswechsel sowie der Wohnungswechsel innerhalb der Gemeinde ist unter Vorbehalt
-strengerer Gemeindevorschriften innert acht Tagen zu melden.
-2 Ausländer, die eine Grenzgängerbewilligung erhalten haben, sind vom Arbeitgeber am Sitz der Unternehmung innert
+8
 
-acht Tagen bei der Ortspolizei anzumelden.
-3 Strengere Anmeldevorschriften des Bundes bleiben vorbehalten.
-4 Bei der Anmeldung ist der Reisepass vorzulegen. Die Fremdenpolizei kann die Hinterlegung des Reisepasses oder
+Die zuständigen Behörden können ausländische Personen verpflichten,
+sich einer vertrauensärztlichen Untersuchung zu unterziehen, sofern der
+Gesundheitszustand bei der Anwendung der Ausländer- und Asylgesetzgebung von Bedeutung ist.
+2
+Bei Verweigerung der vertrauensärztlichen Untersuchung hat die Ausländerin oder der Ausländer die Folgen der Beweislosigkeit zu tragen.
+1
 
-eines gleichwertigen Dokumentes für die Dauer der Bewilligung und bis zur Abmeldung verlangen.
-5 … 12
+1.01.2010
 
-Art.
+EG zur Ausländer- und Asylgesetzgebung des Bundes (EGzAAG)
 
-11
+618.100
 
-Abmeldung
+Art. 9
+Sämtliche kantonalen und kommunalen Behörden sowie die Arbeitgeber Auskunftspflicht,
+sind im Zusammenhang mit ausländer- und asylrechtlichen Verfahren ver- Akteneinsichtsrecht
+pflichtet, den zuständigen Dienststellen auf Begehren hin Auskünfte zu
+erteilen und Akteneinsicht zu gewähren.
+2
+Die Regierung bestimmt, welche Informationen und Akten von kommunalen und kantonalen Behörden unaufgefordert den zuständigen Dienststellen mitgeteilt und zugestellt werden müssen.
+1
 
-1 Ausländer, die ihren Wohnsitz aufgeben, haben sich spätestens am Tage ihres Wegzugs bei der Ortspolizei ihres
+III.
 
-Wohnortes abzumelden.
-2 Arbeitgeber und Logisgeber sind verpflichtet, den Wegzug der Ausländer innert acht Tagen der Ortspolizei zu melden.
+Integration
 
-Art.
+Art. 10
+1
+Kanton und Gemeinden fördern die Integration der Ausländerinnen und Förderung
+Ausländer im Rahmen der Bestimmungen der Ausländer- und Asylgesetzgebung.
+2
+Die Arbeitgeberinnen und Arbeitgeber fördern die Integration ihrer ausländischen Arbeitnehmerinnen und Arbeitnehmer im Rahmen ihrer Möglichkeiten.
+3
+Den Anliegen der Integration von Frauen, Kindern und Jugendlichen
+wird besonders Rechnung getragen.
+Art. 11
+1
+Ausländerinnen und Ausländer sind verpflichtet, sich mit den hiesigen Pflichten
+Lebensbedingungen und gesellschaftlichen Verhältnissen vertraut zu machen, die rechtsstaatliche Ordnung und demokratischen Prinzipien zu respektieren, die schweizerische Rechtsordnung zu beachten, eine Kantonssprache zu erlernen sowie im Rahmen ihrer Fähigkeiten am Wirtschaftsleben teilzunehmen.
+2
+Sie haben dafür zu sorgen, dass ihre Ehepartnerinnen und -partner, ihre
+eingetragenen Partnerinnen und Partner sowie ihre Kinder die erforderliche Bildung für die Integration und Chancengleichheit erhalten. Zudem
+haben sie ihnen die Teilnahme am wirtschaftlichen, sozialen und kulturellen Leben zu ermöglichen.
+Art. 12
+1
+Die zuständige Dienststelle kann bei der Erteilung oder Verlängerung Integrationsvervon Aufenthalts- oder Kurzaufenthaltsbewilligungen Integrationsverein- einbarungen
+barungen gemäss dem Bundesgesetz über Ausländerinnen und Ausländer
+abschliessen.
+2
+Kantonale und kommunale Behörden können in ihrem Zuständigkeitsbereich über gesetzliche Verpflichtungen mit den Ausländerinnen und Ausländern weiterführende Vereinbarungen zur Integration abschliessen.
 
-12
+1.01.2010
 
-Bewilligungsverfahren
+3
+
+618.100
+
+EG zur Ausländer- und Asylgesetzgebung des Bundes (EGzAAG)
+Wird diesen Verpflichtungen ohne entschuldbaren Grund nicht nachgekommen, ergreifen die Behörden Massnahmen im Rahmen der gesetzlichen Grundlagen ihres Kompetenzbereichs.
+
+3
+
+Finanzielle
+Beiträge
+
+Integrationspauschale
+
+Steuerung und
+Koordination
+
+Information
+
+4
+
+Art. 13
+1
+Der Kanton und die Gemeinden richten bedarfsorientiert an Projekte und
+Massnahmen zur nachhaltigen Integration von längerfristig und rechtmässig anwesenden Ausländerinnen und Ausländern finanzielle Beiträge aus.
+2
+Die Kostenbeteiligung der Gemeinden beträgt 50 Prozent des Kantonsbeitrages und richtet sich nach der Einwohnerzahl der ständigen Wohnbevölkerung.
+3
+Finanzielle Beiträge an Integrationsprojekte und -massnahmen werden in
+der Regel nur gewährt, wenn eine angemessene finanzielle Drittbeteiligung vorliegt.
+4
+Teilnehmerinnen und Teilnehmer von staatlich geförderten Integrationsprojekten und -massnahmen haben in der Regel einen angemessenen Beitrag an die Kosten zu leisten.
+5
+Kanton und Gemeinden können miteinander oder mit Dritten Leistungsvereinbarungen zur Umsetzung von Integrationsprojekten und -massnahmen abschliessen.
+Art. 14
+Die kantonale Ansprechstelle für Integrationsfragen ist unter Einbezug der
+betroffenen kantonalen und kommunalen Behörden zuständig zur Verwendung der Integrationspauschale des Bundes für Erstmassnahmen, zur Förderung des Erwerbs einer Kantonssprache sowie der beruflichen Integration von anerkannten Flüchtlingen und vorläufig aufgenommenen Personen.
+Art. 15
+1
+Die Regierung bestimmt die Förderungsbereiche und die strategische
+Ausrichtung der kantonalen Integrationsförderung.
+2
+Die zuständige Dienststelle koordiniert die Integrationsprojekte und massnahmen. Sie ist von den kantonalen Behörden und Gemeinden bei
+der Planung von integrationsrelevanten Massnahmen beizuziehen.
+3
+Die Gemeinden bezeichnen für die zuständige kantonale Dienststelle
+eine Ansprechstelle für Integrationsfragen.
+Art. 16
+Die zuständige Dienststelle stellt die Umsetzung der bundesrechtlichen
+Informationspflicht des Kantons und der Gemeinden gegenüber Ausländerinnen und Ausländern sowie der Öffentlichkeit sicher.
 
 1
 
-13 Gesuche um Erteilung, Abänderung oder Verlängerung einer Anwesenheitsbewilligung sind bei der von der
+1.01.2010
 
-Fremdenpolizei bezeichneten Stelle einzureichen.
-2 Für einzelne Bewilligungsarten kann das Verfahren mittels Pauschalzustimmung der kantonalen Arbeitsmarktbehörde
+EG zur Ausländer- und Asylgesetzgebung des Bundes (EGzAAG)
 
-vereinfacht werden.
-3 Das Aufenthaltsgesuch eines nichterwerbstätigen Ausländers oder dessen Verlängerung sowie das Gesuch des
+618.100
 
-Niedergelassenen um Verlängerung der Kontrollfrist sind bei der Ortspolizei der Wohnsitzgemeinde einzureichen. Diese
-unterbreitet das Gesuch mit ihrem Antrag der kantonalen Fremdenpolizei.
-Art.
+Sie ist verantwortlich für den Informations- und Erfahrungsaustausch mit
+den von Migrationsfragen betroffenen kantonalen Behörden sowie mit
+den Gemeinden.
+2
 
-13
-
-Gebühren
-
-Die Regierung legt im Rahmen der bundesrechtlichen Vorschriften die Gebühren fest.
-Art.
-
-14
-
-Sicherheitsleistung
-
-1 Die Fremdenpolizei kann von Ausländern ohne anerkannte und gültige heimatliche Ausweispapiere für alle öffentlich-
-
-rechtlichen Ansprüche sowie zur Erfüllung von auferlegten Bedingungen Sicherheit verlangen.
-2 Diese beträgt:
-
-1.
-
-für Familien
-
-Fr. 20 000.– - Fr. 150 000.–;
-
-2.
-
-für Einzelpersonen
-
-Fr. 10 000.– - Fr. 100 000.–.
-
-3 Sie ist in bar oder durch Garantieerklärung eines solventen Dritten zu leisten.
-4 Die Regierung erlässt die erforderlichen Ausführungsbestimmungen 14 .
-
-Art.
-
-15
-
-Meldepflicht der Behörden und Gerichte
-
-1 Die Verwaltungs- und Gerichtsbehörden sind verpflichtet, Entscheide und Urteile in Strafsachen, die Ausländer
-
-betreffen, der kantonalen Fremdenpolizei zuzustellen. Entscheide in Zivilsachen sind auf begründetes Ersuchen der
-Fremdenpolizei herauszugeben, sofern sie für die Erteilung, Verlängerung oder den Entzug einer
-Anwesenheitsbewilligung massgeblich sind.
-2 Die Gemeinden melden der Fremdenpolizei sämtliche fremdenpolizeilich relevanten zivilstandsamtlichen Mutationen
-
-sowie dem Bundesamt für Ausländerfragen alle Informationen gemäss Verordnung über das Zentrale Ausländerregister.
-Art.
-
-16
-
-Meldepflicht der Logisgeber
-
-1 Wer einen Ausländer gegen Entgelt oder unentgeltlich beherbergt, hat diesen gemäss Artikel 2 Absatz 2 ANAG 15 bei
-
-der Ortspolizei zu melden.
-2 Vorbehalten bleibt die Meldepflicht gemäss Verordnung über die polizeiliche Meldung Beherbergter.
-
-III.
-Art.
-
-Integrationsförderung 16
-16a 17
-
-Integrationskosten
-
-1 Der Kanton kann Projekte zur sozialen Integration der im Kanton Graubünden lebenden Ausländerinnen und
-
-Ausländer, welche im Besitze einer Bewilligung zum dauernden Verbleib sind, finanziell unterstützen. Eine Unterstützung
-erfolgt in der Regel nur, wenn sich der Bund, die Gemeinden oder Dritte angemessen an den Integrationsprojekten
-beteiligen.
-2 Die Regierung wählt zur Prüfung der Gesuche um Unterstützung von Integrationsprojekten eine aus Vertreterinnen und
-
-Vertretern der betroffenen Dienststellen sowie Dritten zusammengesetzte Kommission. Diese stellt der Regierung
-insbesondere Antrag auf Unterstützung sowie Zuteilung der finanziellen Mittel für förderungswürdige Projekte.
 IV.
-Art.
 
-Zwangsmassnahmen im Ausländerrecht 18
-17
+Zwangsmassnahmen im Ausländerrecht
 
-Ein- und Ausgrenzung
+Art. 17
+Die zuständige Dienststelle hebt die Zwangsmassnahmen von Amtes we- Veränderte
+gen oder auf Antrag der Ausländerin oder des Ausländers auf oder passt Verhältnisse
+sie den veränderten Verhältnissen an, wenn die Voraussetzungen zur Anordnung einer freiheitsentziehenden oder freiheitsbeschränkenden Massnahme ändern oder entfallen.
+Art. 18
+Die richterliche Behörde bietet, soweit erforderlich, eine Dolmetscherin
+oder einen Dolmetscher auf, damit die Verhandlung in eine der inhaftierten Person verständliche Sprache übersetzt werden kann.
+Art. 19
+1
+Die inhaftierte Person hat das Recht zum Beizug eines privaten Rechts- 2. Rechtsbeistand
+beistandes.
+2
+Der inhaftierten Person wird von der richterlichen Behörde ein amtlicher
+Rechtsbeistand bestellt, wenn sie mittellos ist, rechtliche oder tatsächliche
+Schwierigkeiten bestehen, die tatsächliche oder beantragte Haftdauer drei
+Monate übersteigt und das Begehren nach einem Rechtsbeistand geäussert
+wird.
+3
+Die zuständige Dienststelle informiert die inhaftierte Person vor der Verhandlung über die Möglichkeiten zum Beizug eines Rechtsbeistandes.
+Art. 20
+Für die inhaftierte Person besteht die Pflicht zur Teilnahme an der Haft- 3. Teilnahmepflicht, Offizialüberprüfungsverhandlung.
+maxime
+2
+Im Haftüberprüfungsverfahren gilt die Offizialmaxime.
+1
 
-1 Die Fremdenpolizei erlässt die Verfügungen über Ein- und Ausgrenzungen.
-2 Sie ordnet diese Massnahmen an, wenn mildere Vorkehren nicht ausreichen. Ein- und Ausgrenzungen sind hinsichtlich
+Art. 21
+1
+Die richterliche Behörde entscheidet in der Regel unmittelbar nach der 4. Entscheid und
+Eröffnung
+mündlichen Verhandlung.
+2
+Der Entscheid wird nach Möglichkeit sofort mündlich eröffnet und nachträglich in einer Amtssprache schriftlich und begründet zugestellt.
+3
+Im Entscheid ist auf das Recht und die Voraussetzungen, ein Haftentlassungsgesuch zu stellen, aufmerksam zu machen.
 
-Dauer und Rayon auf das notwendige Mindestmass zu beschränken.
-3 Ändern oder entfallen die Voraussetzungen zur Anordnung der Ein- und Ausgrenzung, werden die Massnahmen von
+1.01.2010
 
-Amtes wegen oder auf Antrag des Ausländers den veränderten Verhältnissen angepasst oder aufgehoben.
+5
 
-Art.
+618.100
 
-18 19
+EG zur Ausländer- und Asylgesetzgebung des Bundes (EGzAAG)
 
-Vorbereitungs- und Ausschaffungshaft
+Verlängerung der
+Ausschaffungshaft
 
-Die Fremdenpolizei erlässt die Verfügungen über die Anordnung der Vorbereitungs- und Ausschaffungshaft. Ist eine
-Haftdauer von mehr als 96 Stunden wahrscheinlich, ist gleichzeitig die richterliche Behörde über die Verhaftung zu
-informieren und raschmöglichst mit den Haftakten zu bedienen.
-Art.
+Art. 22
+Kann die Ausschaffung nicht innerhalb der bewilligten Haftdauer vorgenommen werden, reicht die zuständige Dienststelle der richterlichen Behörde fünf Arbeitstage vor Ablauf der Haft ein Gesuch um Verlängerung
+der Haft ein.
 
-19
+Verlängerung der
+Durchsetzungshaft
 
-Benachrichtigung
-
-Die Fremdenpolizei benachrichtigt umgehend eine von der inhaftierten Person bezeichnete Person in der Schweiz über
-die Festnahme und den Aufenthaltsort.
-Art.
-
-20 20
-
-Vorbereitung der Haftüberprüfungsverhandlung
-
-1 Die richterliche Behörde ordnet den Termin für die mündliche Verhandlung an. Sie muss innert 96 Stunden seit der
-
-Festnahme des Ausländers erfolgen. Soweit erforderlich, bietet sie zudem eine Dolmetscherin oder einen Dolmetscher
-auf, damit die Verhandlung in eine der inhaftierten Person verständliche Sprache übersetzt werden kann. Der
-inhaftierten Person ist vor der Verhandlung Gelegenheit zur Bestellung eines Rechtsbeistandes einzuräumen.
-2 Die richterliche Behörde gewährt auf Verlangen Akteneinsicht, worauf in der Vorladung hinzuweisen ist.
-
-Art.
-
-21
-
-Rechtsbeistand
-
-1 21 Der mittellosen inhaftierten Person muss von der richterlichen Behörde bei der Haftüberprüfung ein amtlicher
-
-Rechtsbeistand beigeordnet werden, wenn:
-1.
-
-die inhaftierte Person voraussichtlich länger als 45 Tage in Vorbereitungs- oder Ausschaffungshaft gehalten wird;
-
-2.
-
-tatsächliche oder rechtliche Schwierigkeiten es erfordern.
-
-2 22
-3 Der freigewählte Rechtsbeistand muss handlungsfähig sein und einen guten Leumund geniessen.
-
-Art.
-
-22
-
-Haftüberprüfungverhandlung
-
-1 Die Fremdenpolizei und die inhaftierte Person müssen an der Haftüberprüfungsverhandlung teilnehmen.
-2 23 Die richterliche Behörde gibt der inhaftierten Person, deren Rechtsbeistand sowie der Fremdenpolizei Gelegenheit,
-
-sich in rechtlicher und tatsächlicher Hinsicht zu äussern.
-3 24 Die richterliche Behörde entscheidet aufgrund der Akten und Vorbringen der Parteien. Sie kann ergänzende
-
-Beweismassnahmen anordnen.
-Art.
-
-23
-
-Entscheid und Eröffnung
-
-1 25 Die richterliche Behörde entscheidet in der Regel unmittelbar nach der mündlichen Verhandlung.
-2 Der Entscheid wird nach Möglichkeit mündlich eröffnet und nachträglich in einer Amtssprache schriftlich und begründet
-
-zugestellt.
-3 Im Entscheid ist auf das Recht und die Voraussetzungen, ein Haftentlassungsgesuch zu stellen, aufmerksam zu
-
-machen.
-Art.
-
-24
-
-Verlängerung der Ausschaffungshaft
-
-1 26 Kann die Ausschaffung nicht innerhalb der bewilligten Haftdauer vorgenommen werden, hat die Fremdenpolizei der
-
-richterlichen Behörde rechtzeitig, mindestens aber fünf Arbeitstage vor Ablauf der Haft, ein Gesuch um Verlängerung der
-Haft einzureichen.
-2 Die Fremdenpolizei hört die inhaftierte Person vorgängig zum Haftverlängerungsbegehren an und erstellt darüber ein
-
-Protokoll, welches zusammen mit den Akten einzureichen ist.
-3 Über das Haftverlängerungsgesuch ist an einer mündlichen Verhandlung zu entscheiden. Die Vorschriften über die
-
-Haftüberprüfung gelten sinngemäss.
-Art.
-
-25 27
+Art. 23
+Ist die inhaftierte Person weiterhin nicht bereit, ihrer Mitwirkungspflicht
+nachzukommen und auszureisen, reicht die zuständige Dienststelle der
+richterlichen Behörde fünf Arbeitstage vor Ablauf der Haft ein Gesuch um
+Verlängerung der Haft ein.
 
 Haftentlassungsgesuch
 
-Haftentlassungsgesuche sind bei der Fremdenpolizei einzureichen. Diese überweist das Gesuch mit ihrer
-Stellungnahme unverzüglich der richterlichen Behörde zum Entscheid.
-
-Art.
-
-26
-
-Entscheid
-
-1 28 Die richterliche Behörde entscheidet innert acht Arbeitstagen nach Eingang des Gesuchs um Haftentlassung.
-2 Für das Verfahren finden die Artikel 18–23 dieser Verordnung sinngemäss Anwendung.
-3 Bei einem negativen Entscheid ist die inhaftierte Person auf das Recht und die Voraussetzungen, ein weiteres
-
-Haftentlassungsgesuch zu stellen, aufmerksam zu machen.
-Art.
-
-27
-
-Haftvollzug
-
-1 Der Vollzug der Vorbereitungs- und Ausschaffungshaft erfolgt in den dafür bezeichneten Anstalten.
-2 Die Regierung bestimmt das Nähere über den Vollzug und die Betreuung während der Vorbereitungs- und
-
-Ausschaffungshaft.
-Art.
-
-28
-
 Disziplinarwesen
 
-1 Verstösse der inhaftierten Person gegen die Anstaltsordnung und gegen Anordnungen der Anstaltsorgane im Einzelfall
+Ausreise- und
+Vollzugskosten,
+Rückkehrförderung
 
-werden disziplinarisch bestraft.
-2 Die Fremdenpolizei verfügt auf Antrag der Anstaltsleitung folgende Disziplinarmassnahmen:
+6
 
-1.
+Art. 24
+1
+Haftentlassungsgesuche sind bei der zuständigen Dienststelle einzureichen. Diese überweist das Gesuch mit ihrer Stellungnahme innert drei Arbeitstagen der richterlichen Behörde zum Entscheid.
+2
+Für das Verfahren finden die Artikel 18 bis 21 dieses Gesetzes sinngemäss Anwendung.
+Art. 25
+1
+Verstösse der inhaftierten Person gegen die Haftanstaltsordnung und gegen Anordnungen der Haftanstaltsorgane im Einzelfall werden disziplinarisch bestraft.
+2
+Die für den Haftvollzug zuständige Dienststelle kann folgende Disziplinarmassnahmen verfügen:
+1. Schriftlicher oder mündlicher Verweis;
+2. Einschränkung oder Entzug der Verfügung über Geldmittel;
+3. Versetzung in eine andere Zelle oder Abteilung;
+4. Beschränkung oder Entzug des Bücher- oder Zeitungsbezugs sowie
+des Radio- und TV-Konsums;
+5. Beschränkung oder Entzug des Besuchsrechts und des Telefonverkehrs;
+6. Zelleneinschluss bis zu maximal zehn Tagen;
+7. Arrest bis zu 20 Tagen.
+3
+Die gleichzeitige Anordnung mehrerer Disziplinarmassnahmen ist zulässig. Zelleneinschluss und Arrest dürfen nicht gleichzeitig angeordnet werden.
+Art. 26
+1
+Die Ausländerin oder der Ausländer hat in der Regel sämtliche Ausreiseund Vollzugskosten selbst zu tragen.
+2
+Die zuständige Dienststelle kann zur Förderung der Rückkehr einem
+ausreisepflichtigen Ausländer oder einer ausreisepflichtigen Ausländerin
+1.01.2010
 
-Schriftlicher oder mündlicher Verweis;
+EG zur Ausländer- und Asylgesetzgebung des Bundes (EGzAAG)
 
-2.
+618.100
 
-Versetzung in eine andere Abteilung der Anstalt;
+eine einmalige Rückkehrhilfe in der Höhe von höchstens 3 000 Franken
+ausrichten. Ausgeschlossen von der Gewährung dieser Rückkehrhilfe sind
+Personen, welche Rückkehrhilfeleistungen gemäss Asylgesetz 1) erhalten.
+3
+Ein Anspruch auf die Ausrichtung der kantonalen Rückkehrhilfe besteht
+nicht. Im Entscheidungsprozess kommt der Ausländerin oder dem Ausländer keine Parteistellung zu.
 
-3.
-
-Beschränkung oder Entzug des Bücher- oder Zeitungsbezugs sowie des Radio- und TV-Konsums;
-
-4.
-
-Beschränkung oder Entzug des Besuchsrechts und des Telefonverkehrs;
-
-5.
-
-Einschliessung von maximal zehn Tagen;
-
-3 Die gleichzeitige Anordnung mehrerer Disziplinarmassnahmen ist zulässig.
-
-Art.
-
-29
-
-Durchsuchung
-
-1 29 Beabsichtigt die Fremdenpolizei gestützt auf Artikel 14 Absatz 3 und 4 ANAG 30 die Durchsuchung einer Wohnung
-
-oder anderer Räume, hat sie der richterlichen Behörde ein begründetes Gesuch samt Akten einzureichen.
-2 31 Die richterliche Behörde entscheidet in der Regel aufgrund der Akten. Sie kann ergänzende Beweismassnahmen
-
-anordnen.
-Art.
-
-30 32
-
-Meldepflicht der richterlichen Behörde
-
-Die richterliche Behörde stellt den Entscheid über die Haftüberprüfung, -verlängerung oder -entlassung der für den Wegoder Ausweisungsentscheid zuständigen Behörde sowie der nach Artikel 103 litera b des Bundesgesetzes über die
-Organisation der Bundesrechtspflege vom 16. Dezember 1943 33 zuständigen Bundesbehörde zu.
-Art.
-
-31
-
-Vollzugskosten
-
-1 Die nach Abzug von Bundesbeiträgen verbleibenden Vollzugskosten der Vorbereitungs- und Ausschaffungshaft trägt
-
-der Kanton.
-2 Die Ausschaffungskosten sind vom Ausländer selbst zu tragen und werden diesem von der kantonalen Fremdenpolizei
-
-auferlegt. Vorbehalten bleibt der Bundesbeschluss vom 15. Juni 1909 betreffend die Übernahme der Kosten der
-Ausschaffung mittelloser Ausländer durch den Bund.
 V.
 
-Rechtspflege 34
+Rechtspflege
 
 1.
 
 VERWALTUNGSRECHTSPFLEGE
 
-Art.
-
-32 35
-
-Rechtsmittel
-1. Allgemein
-
-1 Gegen Entscheide der Fremdenpolizei des Kantons Graubünden kann die betroffene Person unter Vorbehalt von
-
-Artikel 3 Absatz 3 Ziffer 6–12 dieser Verordnung innert 30 Tagen beim Departement Beschwerde führen.
-
-2 Entscheide des Departementes können mit Beschwerde an das Verwaltungsgericht weitergezogen werden.
-3 Gegen die Anordnung der Meldepflicht sowie der Ein- oder Ausgrenzung kann der Betroffene innert zehn Tagen bei
-
-der richterlichen Behörde Beschwerde führen.
-Art.
+Art. 27
+Soweit das vorliegende Gesetz keine besonderen Vorschriften enthält, fin- Verfahrensden die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 2) vorschriften
+sinngemäss Anwendung.
+Art. 28
 1
-
-33
-
-2. Bei Haftfällen
-
-36 Gegen Verfügungen und Beschwerdeentscheide der Fremdenpolizei, die Disziplinarstrafen oder
-
-verfassungsmässige Rechte betreffen, kann die inhaftierte Person innert zehn Tagen bei der richterlichen Behörde
-Beschwerde führen.
+Gegen die Anordnung der Meldepflicht sowie von Ein- oder Ausgren- Rechtsmittel,
+zungen kann die Ausländerin oder der Ausländer innert zehn Tagen bei Meldepflicht,
+Ein- und
+der richterlichen Behörde Beschwerde führen.
+Ausgrenzung
 2
-
-37 Die richterliche Behörde ist nicht an die Beschwerdebegehren gebunden.
-
-3 Gegen Entscheide gestützt auf Artikel 47 Absatz 2bis AsylG 38 ist kein kantonales Rechtsmittel gegeben.
-
-Art.
-
-34
-
-Aufschiebende Wirkung
-
-Die Rechtsmittel haben keine aufschiebende Wirkung, sofern ihnen diese durch die jeweiligen Rechtsmittelinstanzen
-nicht ausdrücklich zuerkannt wird.
-35 39
-
-Art.
-
-Verfahrensvorschriften
-
-Soweit die vorliegende Verordnung keine besonderen Vorschriften enthält, finden vor allen Instanzen die Bestimmungen
-des Verwaltungsrechtspflegegesetzes sinngemäss Anwendung.
+Die richterliche Behörde ist nicht an die Beschwerdebegehren gebunden.
 
 2.
 
 STRAFRECHTSPFLEGE
 
-Art.
-1
+Art. 29
+Die Mitarbeiterinnen und Mitarbeiter der kommunalen und kantonalen VerzeigungsBehörden sind zur Strafanzeige verpflichtet, wenn sie beim Vollzug der pflicht
+Ausländer- und Asylgesetzgebung von Widerhandlungen gegen Vorschriften der Ausländer- und Asylgesetzgebung Kenntnis erhalten.
+Art. 30
+Widerhandlungen gegen dieses Gesetz und dessen Ausführungsbestim- Strafbestimmungen
+mungen 3) werden mit Busse bis zu 2 000 Franken bestraft.
 
-36
+1) SR 142.31
+2) BR 370.100
+3) BR 618.120
 
-Strafverfolgung, Verzeigung
-
-40 Zur Beurteilung der Widerhandlungen gemäss Art. 23 sowie 23a ANAG sind die ordentlichen Gerichte zuständig.
-
-Die örtliche und sachliche Zuständigkeit richtet sich nach den Bestimmungen der Strafprozessordnung.
-2 ... 41
-3 Die Mitarbeiterinnen und Mitarbeiter der Fremdenpolizei sind zur Strafanzeige verpflichtet, wenn sie bei ihrer Tätigkeit
-
-von Widerhandlungen gegen fremdenpolizeiliche Vorschriften Kenntnis erhalten.
-Art.
-
-37
-
-Strafbestimmungen
-
-1 Widerhandlungen gegen diese Verordnung werden vom Amt für Polizeiwesen gemäss Artikel 23 Absatz 6 ANAG 3)
-
-geahndet.
-2
-
-42 Unterlassungen oder Verfehlungen der fremdenpolizeilichen Organe werden vom Departement mit Busse bis 1000
-
-Franken bestraft. Die Bussverfügung kann mit Beschwerde an das Verwaltungsgericht weitergezogen werden.
-Übergangs- und Schlussbestimmungen 43
-
-VI.
-Art.
-
-38
-
-Ausführungsbestimmungen
-
-Die Regierung erlässt die erforderlichen Ausführungsbestimmungen 44 .
-Art.
-
-39
-
-Aufhebung von Erlassen
-
-Durch diese Verordnung werden alle mit ihr in Widerspruch stehenden Bestimmungen und Weisungen aufgehoben,
-insbesondere:
-1.
-
-die Ausführungsbestimmungen zum Bundesgesetz vom 26. März 1931 über Aufenthalt und Niederlassung der
-Ausländer (ANAG) sowie zum Asylgesetz vom 5. Oktober 1989 45 ;
-
-2.
-
-die Ausführungsbestimmungen zum Bundesgesetz über Zwangsmassnahmen im Ausländerrecht vom 18. März
-1994 46 .
-
-Art.
-
-40 47
-
-Änderung von Erlassen
-
-Die Verordnung über das Verwaltungsstrafverfahren (VStV) vom 28. Mai 1975 48 wird wie folgt geändert:
-Art. 3 Abs. 1 Lit. a Ziff. 1
-
-Aufgehoben
-Art.
-
-41 49
-
-Art.
-
-41a 50
-
-Hängige Verfahren
-
-1 Das Amt für Polizeiwesen Graubünden und das Justiz-, Polizei- und Sanitätsdepartement 51 überweisen auf den
-
-Zeitpunkt des In-Kraft-Tretens dieser Verordnung alle bei ihnen erstinstanzlich hängigen Fälle an das örtlich zuständige
-Gericht.
-2 Das Justiz-, Polizei- und Sanitätsdepartement 52 beurteilt die im Zeitpunkt des In-Kraft-Tretens hängigen
-
-Einsprachenverfahren gegen Strafmandate des Amtes für Polizeiwesen Graubünden nach dem bisherigen Recht.
-3 Die Zulässigkeit eines Rechtsmittels gegen Verfügungen, welche vor In-Kraft-Treten der Teilrevision angefochten
-
-werden, beurteilt sich nach bisherigem Recht.
-Art.
-
-42
-
-Inkrafttreten
-
-Diese Vollziehungsverordnung wird von der Regierung in Kraft 53 gesetzt.
-Endnoten
-1
-
-B vom 4. Juni 1996, 329; GRP 1996/97, 375
-
-2
-
-SR 142.20
-
-3
-
-SR 142.31
-
-4
-
-Fassung gemäss GRB vom 27. November 2002
-
-5
-
-Aufgehoben gemäss Verordnung über die Aufhebung und Anpassung grossrätlicher Erlasse im Zusammenhang mit
-der Reorganisation der kantonalen Verwaltung; AGS 2006, KA 4266; am 1. Januar 2007 in Kraft getreten
-
-6
-
-Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
+1.01.2010
 
 7
 
-Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
+618.100
+
+EG zur Ausländer- und Asylgesetzgebung des Bundes (EGzAAG)
+
+VI.
+Änderung von
+Erlassen
+
+Schlussbestimmungen
+
+Art. 31
+Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden die nachfolgenden Erlasse wie folgt geändert:
+
+1. Gesetz über die Unterstützung Bedürftiger
+(Kantonales Unterstützungsgesetz; BR 546.250)
+Art. 2 Abs. 5 bis 7
+5
+Bei vorläufig aufgenommenen Ausländerinnen und Ausländern, die nach
+diesem Gesetz finanziell unterstützt werden, gelangen für die Festlegung
+der Unterstützungsleistungen die gleichen Grundsätze zur Anwendung
+wie bei der Unterstützung von Asylsuchenden.
+6
+Bei Ausländerinnen und Ausländern, die ihren wirtschaftlichen, sozialen
+und kulturellen Integrationspflichten ohne entschuldbaren Grund nicht
+nachkommen, sind die Unterstützungsleistungen zu kürzen. In schweren
+Fällen können diese auf die Nothilfe reduziert werden.
+7
+Ausländerinnen und Ausländer, die über kein Aufenthaltsrecht verfügen
+oder sich aufgrund eines bewilligungsfreien Aufenthaltes in der Schweiz
+befinden, ist ausschliesslich Nothilfe zu gewähren.
+
+2. Gesetz über Mutterschaftsbeiträge (BR 548.200)
+Art. 1 Abs. 2
+2
+Anerkannte Flüchtlinge, die in die Unterstützungszuständigkeit des Bundes fallen, vorläufig aufgenommene Personen sowie Asylsuchende sind
+von diesem Gesetz ausgenommen.
+
+Übergangsrecht
+
+Referendum,
+Inkrafttreten
+
+Art. 32
+1
+Hängige Verfahren werden auch nach Inkrafttreten dieses Gesetzes nach
+bisherigem Recht weitergeführt.
+2
+Das Rechtsmittelverfahren richtet sich nach neuem Recht, wenn bei dessen Inkrafttreten die Rechtsmittelfrist noch nicht abgelaufen ist.
+Art. 33
+Dieses Gesetz untersteht dem fakultativen Referendum 1).
+2
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 2) dieses Gesetzes.
+1
+
+1) Die Referendumsfrist ist am 18. März 2009 unbenutzt abgelaufen.
+2) Mit RB vom 30. Juni 2009 auf den 1. August 2009 in Kraft gesetzt.
 
 8
 
-SR 142.20
-
-9
-
-Einfügung gemäss GRB vom 27. November 2002
-
-10
-
-SR 142.20
-
-11
-
-SR 142.20
-
-12
-
-Aufgehoben gemäss Verordnung über die Aufhebung und Anpassung grossrätlicher Erlasse im Zusammenhang mit
-der Reorganisation der kantonalen Verwaltung; AGS 2006, KA 4266; am 1. Januar 2007 in Kraft getreten
-
-13
-
-Fassung gemäss GRB vom 27. November 2002
-
-14
-
-Noch nicht erlassen
-
-15
-
-SR 142.20
-
-16
-
-Einfügung gemäss GRB vom 27. November 2002
-
-17
-
-Einfügung gemäss GRB vom 27. November 2002
-
-18
-
-Fassung gemäss GRB vom 27. November 2002
-
-19
-
-Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
-
-20
-
-Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
-
-21
-
-Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
-
-22
-
-Aufgehoben gemäss Art. 2 Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im
-Zusammenhang mit dem Erlass des Anwaltsgesetzes; am 1. Juli 2006 in Kraft getreten
-
-23
-
-Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
-
-24
-
-Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
-
-25
-
-Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
-
-26
-
-Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
-
-27
-
-Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
-
-28
-
-Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
-
-29
-
-Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
-
-30
-
-SR 142.20
-
-31
-
-Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
-
-32
-
-Fassung gemäss GRB vom 5. Oktober 1999; siehe FN zu Art. 4
-
-33
-
-SR 173.110
-
-34
-
-Fassung gemäss GRB vom 27. November 2002
-
-35
-
-Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit
-dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5019; am 1. Januar 2007 in Kraft getreten.
-
-36
-
-Fassung gemäss GRB vom 27. November 2002
-
-37
-
-Fassung gemäss GRB vom 27. November 2002
-
-38
-
-SR 142.31
-
-39
-
-Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit
-dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5019; am 1. Januar 2007 in Kraft getreten.
-
-40
-
-Fassung gemäss GRB vom 27. November 2002
-
-41
-
-Aufgehoben gemäss GRB vom 27. November 2002
-
-42
-
-Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit
-dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5020; am 1. Januar 2007 in Kraft getreten.
-
-43
-
-Fassung gemäss GRB vom 27. November 2002
-
-44
-
-Noch nicht erlassen
-
-45
-
-Richtig: .... sowie zum Asylgesetz vom 5. Oktober 1979; AGS 1987, 1926
-
-46
-
-AGS 1995, 3265
-
-47
-
-Fassung gemäss GRB vom 27. November 2002
-
-48
-
-BR 350.490
-
-49
-
-Aufgehoben gemäss GRB vom 27. November 2002
-
-50
-
-Einfügung gemäss GRB vom 27. November 2002
-
-51
-
-Nunmehr Departement für Justiz, Sicherheit und Gesundheit
-
-52
-
-Nunmehr Departement für Justiz, Sicherheit und Gesundheit
-
-53
-
-Mit RB vom 3. Dezember 1996 auf den 1. Januar 1997 in Kraft getreten; im KA vom 13. Dezember 1996 publiziert; die
-Änderungen gemäss GRB vom 27 November 2002 treten auf den 1. August 2003 in Kraft.
+1.01.2010

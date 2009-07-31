@@ -1,922 +1,484 @@
 ---
 jurisdiction: "GR"
 number: "618.100"
-title: "Vollziehungsverordnung zur Ausländer- und Asylgesetzgebung des Bundes"
+title: "Einführungsgesetz zur Ausländer- und Asylgesetzgebung des Bundes"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/43906/rm"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/43910/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8166"
 format: "pdf"
 ---
 
-618.100 Ordinaziun executiva tar la legislaziun federala davart ils esters ed ils fatgs d'asil (OECGtLEA)
-relaschada dal cussegl grond ils 9 d'october 1996 1
-I.
-Art.
+618.100
 
-Organisaziun e cumpetenzas
+Lescha introductiva tar la legislaziun federala
+davart las persunas estras e davart ils fatgs d'asil
+(LItLEA)
+dals 10 da december 2008 1)
+Il cussegl grond dal chantun Grischun,
+sa basond sin l'art. 31 da la constituziun chantunala 2) e sin l'art. 124 al. 2
+da la lescha federala davart las persunas estras 3),
+suenter avair gì invista da la missiva da la regenza dals 26 d'avust 2008 4),
+concluda:
+
+I.
+
+Cumpetenzas ed organisaziun
+
+Art. 1
+La regenza po delegar incumbensas executivas da la legislaziun davart las Delegaziun
+persunas estras e davart ils fatgs d'asil ad autoritads communalas u federa- d'incumbensas
+las sco er ad ulteriuras terzas persunas, sche las premissas necessarias èn
+ademplidas.
+Art. 2
+1
+L'autoritad giudiziala per las mesiras repressivas da la legislaziun davart Autoritad
+las persunas estras e davart ils fatgs d'asil è la presidenta u il president giudiziala
+ubain ina commembra u in commember da la dretgira districtuala da la
+Plessur.
+2
+Il chantun surpiglia ils custs per la controlla giudiziala da las decisiuns e
+per la giurisdicziun gratuita.
+Art. 3
+1
+Per incumbensa dal post da servetsch cumpetent u da l'autoritad Polizia
+chantunala
+giudiziala cumpetenta fa la polizia chantunala scleriments, interrogaziuns,
+escortas ed arrestaziuns sco er perquisiziuns da persunas, da chaussas e da
+chasas.
+1) PCG 2008/2009, 432
+2) DG 110.100
+3) CS 142.20
+4) pagina 593
+
+1-1-2010
+
 1
 
-Intent
+618.100
 
-Questa ordinaziun regla l'execuziun da la legislaziun federala davart ils esters ed ils fatgs d'asil en il chantun Grischun.
-Art.
+LI tar la legislaziun davart las persunas estras e davart ils fatgs d'asil
+En enclegientscha u per incumbensa dal post da servetsch cumpetent
+exequescha ella mesiras d'allontanament, expulsiuns e mesiras
+repressivas.
 
 2
-
-Designaziuns
-
-Las indicaziuns davart las persunas, davart las funcziuns e davart las professiuns en questa ordinaziun sa refereschan a
-domaduas schlattainas, uschenavant ch'i na resulta nagut auter or dal senn da questa ordinaziun.
-Art.
-
-3
-
-Polizia d'esters
-
-1 La polizia d'esters dal chantun Grischun è l'autoritad chantunala da polizia d'esters en il senn dal dretg federal (art. 15
-
-al. 1 LDDE 2 ).
-2 La polizia d'esters è cumpetenta per l'execuziun da la legislaziun federala davart ils esters ed ils fatgs d'asil, premess
-
-che l'execuziun n'è betg vegnida delegada expressivamain, tras la legislaziun federala u chantunala, ad in'autra autoritad
-chantunala u federala.
-3 La polizia d'esters è cumpetenta spezialmain per las suandantas incumbensas:
-
-1.
-
-conceder la permissiun da dimora e da domicil (art. 4 LDDE);
-
-2.
-
-exequir las cunvegnas davart il passagi da persunas en il pitschen traffic da cunfin;
-
-3.
-
-revocar la permissiun da dimora u da domicil (art. 9 LDDE);
-
-4.
-
-spedir in ester (art. 12 LDDE);
-
-5.
-
-expulsar in ester u smanatschar l'expulsiun d'in ester (art. 10 LDDE);
-
-6.
-
-ordinar l'arrest preparatoric (art. 13a LDDE);
-
-7.
-
-ordinar l'arrest d'expulsiun (art. 13b al. 1 LDDE / art. 47 al. 2bis LAsil 3 );
-
-8.
-
-proponer la prolungaziun da l'arrest d'expulsiun (art. 13b al. 2 LDDE);
-
-9.
-
-controllar las premissas d'arrest (art. 13c al. 5 lit. a LDDE);
-
-10.
-
-ordinar l'assegnaziun d'in lieu da dimora ed il scumond d'entrar en in tschert territori (art. 13e LDDE);
-
-11.
-
-ordinar e preparar l'expulsiun d'esters (art. 14 al. 1 LDDE);
-
-12.
-
-perquirir persunas e chaussas (art. 14 al. 3 LDDE);
-
-13.
-
-proponer l'admissiun provisorica (art. 14b al. 1 LDDE / art. 18 al. 3 LAsil);
-
-14.
-
-prolungar l'admissiun provisorica (art. 14c al. 1 LDDE);
-
-15.
-
-prender encunter dumondas d'asil en il chantun (art. 13f LAsil);
-
-16.
-
-exequir disposiziuns da spedida (art. 18 LAsil).
-
-Art.
-
-4 4
-
-Polizia chantunala
-
-1 Per incumbensa da la polizia d'esters fa la polizia chantunala scleriments, interrogaziuns sco er escortas ed
-
-arrestaziuns. Per incumbensa da la polizia d'esters u da l'autoritad giudiziala fa ella las perquisiziuns da persunas, da
-chaussas e da chasas. Ella po vegnir engaschada tar tut las proceduras da la polizia d'esters per intents da segirezza e
-da sustegn.
-2 En enclegientscha cun l'uffizi da polizia exequescha la polizia chantunala mesiras d'allontanament da la polizia
-
-d'esters.
-Art.
-
-5
-
-Uffizi chantunal da lavur
-
-L'uffizi per economia e turissem, partiziun industria, mastergn e lavur, è l'autoritad chantunala dal martgà da lavur en il
-
-senn dal dretg federal.
-Art.
-
-6 5
-
-Art.
-
-7 6
-
-Autoritad giudiziala
-
-1 L'autoritad giudiziala en il senn da las mesiras repressivas en il dretg d'esters è il president u in commember da la
-
-dretgira districtuala da la Plessur.
-2
-
-7 Ella è cumpetenta spezialmain per las suandantas incumbensas:
-
-1.
-
-controllar la legalitad e la commensurabladad da l'arrest preparatoric e da l'arrest d'expulsiun (art. 13c LDDE 8 );
-
-2.
-
-dar il consentiment a la prolungaziun da l'arrest d'expulsiun (art. 13b al. 2 LDDE);
-
-3.
-
-giuditgar dumondas concernent la relaschada da l'arrest (art. 13c al. 4 LDDE);
-
-4.
-
-decider davart recurs concernent l'assegnaziun d'in lieu da dimora ed il scumond d'entrar en in tschert territori (art.
-13e al. 3 LDDE);
-
-5.
-
-ordinar la perquisiziun d'ina abitaziun u d'auters locals (art. 14 al. 4 LDDE);
-
-6.
-
-nominar in'assistenza giuridica uffiziala.
-
-3
-
-9 Il chantun surpiglia ils custs da las mesiras repressivas en il dretg d'esters, spezialmain per la controlla giudiziala da
-
-las decisiuns e per l'assistenza giuridica gratuita.
-Art.
-
-8
 
 Vischnancas
-1. obligaziun d'admissiun
+1. obligaziun da
+recepziun
 
-La regenza po obligar las vischnancas d'admetter requirents d'asil, persunas ch'èn admessas provisoricamain sco er
-persunas cun in basegn da protecziun, e quai a norma da lur dumber da la populaziun. Il chantun po manar agens
-centers d'admissiun.
-Art.
+2. controlla
+davart las persunas estras
 
-9
+Art. 4
+La regenza po obligar las vischnancas da recepir – a norma dal dumber
+da lur populaziun – requirentas e requirents d'asil, persunas ch'èn admessas provisoricamain sco er persunas cun in basegn da protecziun.
+2
+Il chantun po manar agens centers da collocaziun sco er atgnas structuras
+per prestar l'agid d'urgenza.
+3
+Sche singulas vischnancas ston supportar grevezzas finanzialas smesiradas, perquai ch'ellas ston procurar per la collocaziun, las conceda la regenza ina gulivaziun finanziala.
+1
 
-2. polizia locala, ulteriuras incumbensas
-
-1 Las vischnancas mainan ina controlla davart ils esters en il senn da l'artitgel 2 alinea 2 LDDE 10 e designeschan ils
-
-organs ch'èn responsabels per la controlla (polizia locala). Sche quai vegn tralaschà, è la suprastanza communala la
-polizia locala en il senn da questa lescha.
-2 Per motivs organisatorics u economics pon – cun il consentiment da la regenza – pliras vischnancas manar ina
-
-controlla communabla.
-3 La regenza po dar ulteriuras incumbensas da la polizia d'esters a singulas vischnancas.
+Art. 5
+Las vischnancas mainan ina controlla davart las persunas estras. Ellas designeschan l'autoritad ch'è cumpetenta per questa incumbensa. Sch'ellas
+na fan betg quai, è cumpetenta la suprastanza communala.
 
 II.
 
-Obligaziun d'annunzia e procedura da permissiun
+Obligaziuns e proceduras
 
-Art.
+Midadas
+d'adressa ed
+annunzias
 
-10
-
-Esters cun obligaziun d'annunzia
-
-1 Esters ston s'annunziar tenor l'artitgel 2 alinea 1 LDDE 11 entaifer il termin prescrit tar la polizia locala dal lieu da
-
-domicil. La midada da domicil sco er la midada d'abitaziun entaifer la vischnanca sto vegnir annunziada – cun resalva da
-prescripziuns communalas pli rigurusas – entaifer 8 dis.
-2 Esters che han survegnì ina permissiun da cunfinari ston vegnir annunziads dal patrun a la sedia da l'interpresa
-
-entaifer 8 dis tar la polizia locala.
-3 Prescripziuns d'annunzia pli rigurusas da la confederaziun restan resalvadas.
-4 Tar l'annunzia sto vegnir preschentà in passaport. La polizia d'esters po pretender ch'i vegnia deponì il passaport u in
-
-document equivalent per la durada da la permissiun e fin a l'annunzia da la partenza.
-5 ... 12
-
-Art.
-
-11
-
-Annunzia da la partenza
-
-1 Esters che dattan si lur domicil ston annunziar lur partenza il pli tard il di da lur partenza tar la polizia locala da lur lieu
-
-da domicil.
-2 Patruns ed allogiants èn obligads d'annunziar la partenza dals esters entaifer 8 dis a la polizia locala.
-
-Art.
-
-12
-
-Procedura da permissiun
-
-13 Dumondas per conceder, per midar u per prolungar ina permissiun da dimora ston vegnir inoltradas al post che vegn
-designà da la polizia d'esters.
+Art. 6
 1
+Las persunas estras ston annunziar lur arriv e lur partenza a l'autoritad
+cumpetenta da lur lieu da domicil.
+2
+Ina midada d'adressa entaifer il lieu da domicil sto vegnir annunziada a
+l'autoritad cumpetenta entaifer 8 dis.
 
-2 Per singuls geners da permissiun po la procedura vegnir simplifitgada tras in consentiment pauschal da l'autoritad
+Restituziun
 
-chantunala dal martgà da lavur.
-3 La dumonda da dimora d'in ester senza activitad da gudogn u la prolungaziun da questa dumonda sco er la dumonda
+Art. 7
+Il post da servetsch cumpetent dispona che las persunas che han fatg ina
+decleraziun da garanzia en il rom da la procedura d'entrada d'ina terza persuna stoppian restituir ils custs ch'èn resultads per il maun public.
 
-dal domicilià per ina prolungaziun dal termin da controlla ston vegnir inoltradas a la polizia locala da la vischnanca da
-domicil. Cun sia proposta suttametta la vischnanca da domicil la dumonda a la polizia chantunala d'esters.
-Art.
+Controlla
+tras la media
+u tras il medi
+da confidenza
 
-13
+2
 
-Taxas
+Art. 8
+1
+Las autoritads cumpetentas pon obligar persunas estras da sa suttametter
+ad ina controlla tras la media u tras il medi da confidenza, sch'il stadi da
+sanadad ha ina impurtanza tar l'applicaziun da la legislaziun davart las
+persunas estras e davart ils fatgs d'asil.
+2
+Sche la controlla tras la media u tras il medi da confidenza vegn refusada, sto la persuna estra purtar las consequenzas da la mancanza da la cumprova.
 
-La regenza fixescha las taxas en il rom da las prescripziuns federalas.
-Art.
+1-1-2010
 
-14
+LI tar la legislaziun davart las persunas estras e davart ils fatgs d'asil
 
-Prestaziun d'ina garanzia
+618.100
 
-1 La polizia d'esters po pretender ina garanzia dad esters senza documents da legitimaziun renconuschids e valaivels
-
-per tut las pretensiuns da dretg public sco er per ademplir cundiziuns imponidas.
-2 Questa garanzia importa:
-
-1.
-
-per famiglias
-
-fr. 20 000.– fin fr. 150 000.–;
-
-2.
-
-per persunas singulas
-
-fr. 10 000.– fin fr. 100 000.–.
-
-3 La garanzia sto vegnir prestada en daner blut u tras ina decleraziun da garanzia d'ina terza persuna solventa.
-4 La regenza relascha las disposiziuns executivas necessarias 14 .
-
-Art.
-
-15
-
-Obligaziun d'annunzia da las autoritads e da las dretgiras
-
-1 Las autoritads administrativas e giudizialas èn obligadas da trametter decisiuns e sentenzias en chaussas penalas che
-
-pertutgan esters, a la polizia chantunala d'esters. Decisiuns en chaussas civilas ston vegnir edidas a la polizia d'esters
-sin ina dumonda motivada, sche las decisiuns èn decisivas per conceder, per prolungar u per retrair ina permissiun da
-dimora.
-2 Las vischnancas annunzian a la polizia d'esters tut las mutaziuns dal stadi civil ch'èn relevantas per la polizia d'esters,
-
-sco er a l'uffizi federal dals esters tut las infurmaziuns tenor l'ordinaziun davart il register central da las persunas estras.
-Art.
-
-16
-
-Obligaziun d'annunzia dals allogiants
-
-1 Tgi che dat alloschi ad in ester cunter pajament u gratuitamain, sto annunziar quest ester a la polizia locala tenor
-
-l'artitgel 2 alinea 2 LDDE 15 .
-2 Resalvada resta l'obligaziun d'annunzia tenor l'ordinaziun davart l'annunzia poliziala da persunas alloschadas.
+Art. 9
+1
+En connex cun proceduras dal dretg davart las persunas estras e davart Obligaziun da dar
+ils fatgs d'asil èn tut las autoritads chantunalas e communalas sco er las infurmaziuns,
+dretg da prender
+patrunas ed ils patruns obligads da dar infurmaziuns ed invista da las actas invista da las
+actas
+als posts da servetsch cumpetents, sche quels dumondan quai.
+2
+La regenza fixescha, tge infurmaziuns e tge actas che las autoritads communalas e chantunalas ston communitgar e trametter als posts da
+servetsch cumpetents senza vegnir intimadas.
 
 III.
-Art.
 
-Promoziun da l'integraziun 16
-16a 17
+Integraziun
 
-Custs d'integraziun
+Art. 10
+1
+En il rom da las disposiziuns da la legislaziun davart las persunas estras Promoziun
+e davart ils fatgs d'asil promovan il chantun e las vischnancas l'integraziun
+da las persunas estras.
+2
+En il rom da lur pussaivladads promovan las patrunas ed ils patruns l'integraziun da lur lavurantas estras e da lur lavurants esters.
+3
+Dals basegns da l'integraziun da dunnas, d'uffants e da giuvenils vegni
+tegnì quint spezialmain.
+Art. 11
+1
+Las persunas estras èn obligadas d'emprender ad enconuscher las cundi- Obligaziuns
+ziuns da viver e las relaziuns socialas indigenas, da respectar l'urden dal
+stadi da dretg ed ils princips democratics, d'observar l'urden giuridic svizzer, d'emprender ina lingua chantunala sco er da sa participar – en il rom
+da lur abilitads – a la vita economica.
+2
+Ellas ston procurar che lur conjugalas e che lur conjugals, che lur partenarias e che lur partenaris registrads sco er che lur uffants survegnian la
+furmaziun ch'è necessaria per l'integraziun e per l'egualitad da las schanzas. Plinavant ston las persunas estras dar la pussaivladad ad ellas ed ad
+els da sa participar a la vita economica, sociala e culturala.
+Art. 12
+Tar la concessiun u tar la prolungaziun da permissiuns da dimora u da Cunvegnas
+permissiuns da dimora curta po il post da servetsch cumpetent concluder d'integraziun
+cunvegnas d'integraziun cun las persunas estras tenor la lescha federala
+davart las persunas estras.
+2
+Entaifer lur champ da cumpetenza pon las autoritads chantunalas e communalas concluder – tras obligaziuns legalas – cunvegnas d'integraziun pli
+extendidas cun las persunas estras.
+3
+Sche questas obligaziuns na vegnan betg ademplidas senza motivs perstgisabels, prendan las autoritads mesiras en il rom da la basa legala da lur
+champ da cumpetenza.
+1
 
-1 Il chantun po sustegnair finanzialmain projects per l'integraziun sociala dals esters che vivan en il chantun Grischun e
+1-1-2010
 
-che possedan ina permissiun da dimora permanenta. In sustegn succeda per regla mo, sche la confederaziun, sche las
-vischnancas u sche terzas persunas sa participeschan adequatamain als projects d'integraziun.
-2 Per examinar las dumondas da sustegnair projects d'integraziun elegia la regenza ina cumissiun che sa cumpona da
+3
 
-represchentants dals posts da servetsch pertutgads sco er da terzas persunas. Questa cumissiun propona spezialmain
-a la regenza da sustegnair projects ch'èn degns da vegnir promovids sco er d'attribuir ils meds finanzials a quests
-projects.
-IV.
-Art.
+618.100
 
-Mesiras repressivas en il dretg d'esters 18
-17
+Contribuziuns
+finanzialas
 
-Assegnaziun d'in lieu da dimora e scumond d'entrar en in tschert territori
+Pauschala
+d'integraziun
 
-1 La polizia d'esters relascha las disposiziuns davart assegnaziuns d'in lieu da dimora e davart scumonds d'entrar en in
-
-tschert territori
-2 Ella ordinescha questas mesiras, sche mesiras pli levas na bastan betg. Assegnaziuns d'in lieu da dimora e scumonds
-
-d'entrar en in tschert territori ston vegnir limitadas areguard la durada ed areguard il raiun ad in minimum necessari.
-
-3 Sche las premissas per ordinar l'assegnaziun d'in lieu da dimora e sch'il scumond d'entrar en in tschert territori sa
-
-midan u crodan, vegnan las mesiras adattadas a las relaziuns midadas u abolidas d'uffizi u sin dumonda da l'ester.
-18 19
-
-Art.
-
-Arrest preparatoric ed arrest d'expulsiun
-
-La polizia d'esters relascha las disposiziuns davart l'ordinaziun da l'arrest preparatoric e da l'arrest d'expulsiun. Sch'ina
-durada d'arrest da passa 96 uras è probabla, sto l'autoritad giudiziala vegnir infurmada il medem mument davart
-l'arrestaziun e vegnir servida il pli spert pussaivel cun las actas d'arrest.
-Art.
-
-19
+Direcziun e
+coordinaziun
 
 Infurmaziun
 
-La polizia d'esters infurmescha immediatamain ina persuna che vegn designada da l'arrestà en Svizra, e quai davart
-l'arrestaziun e davart il lieu da dimora.
-20 20
+4
 
-Art.
+LI tar la legislaziun davart las persunas estras e davart ils fatgs d'asil
 
-Preparaziun da la tractativa per controllar l'arrest
-
-1 L'autoritad giudiziala ordinescha il termin per la tractativa a bucca. Quella sto avair lieu entaifer 96 uras suenter
-
-l'arrestaziun da l'ester. Sche quai è necessari, cloma l'autoritad plinavant in interpret, per che la tractativa possia vegnir
-translatada en ina lingua che l'arrestà chapescha. A l'arrestà sto vegnir concedì avant la tractativa la pussaivladad da
-nominar in'assistenza giuridica.
-2 Sin dumonda conceda l'autoritad giudiziala l'invista da las actas. A quai sto vegnir renvià en la citaziun.
-
-Art.
+Art. 13
 1
-
-21
-
-Assistenza giuridica
-
-21 Tar la controlla da l'arrest sto l'autoritad giudiziala dar a l'arrestà basegnus in'assistenza giuridica uffiziala, sche:
-
-1.
-
-l'arrestà vegn previsiblamain tegnì pli ditg che 45 dis en arrest preparatoric u en arrest d'expulsiun;
-
-2.
-
-difficultads effectivas u giuridicas pretendan quai.
-
-2 ... 22
-3 L'assistent giuridic che vegn elegì libramain sto esser abel d'agir ad avair ina buna reputaziun.
-
-Art.
-
-22
-
-Tractativa per controllar l'arrest
-
-1 La polizia d'esters e l'arrestà ston prender part da la tractativa per controllar l'arrest.
+Tut tenor il basegn pajan il chantun e las vischnancas contribuziuns finanzialas a projects ed a mesiras per l'integraziun persistenta da persunas
+estras che han ina dimora durabla e legala en Svizra.
 2
-
-23 L'autoritad giudiziala dat la pussaivladad a l'arrestà, a sia assistenza giuridica sco er a la polizia d'esters da
-
-s'exprimer en reguard giuridic ed effectiv.
-24 L'autoritad giudiziala decida sin basa da las actas e dals arguments da las partidas. Ella po ordinar mesiras da
-cumprova cumplementaras.
+La participaziun da las vischnancas als custs importa 50 pertschient da la
+contribuziun chantunala e sa drizza tenor il dumber d'abitantas e d'abitants
+da la populaziun residenta permanenta.
 3
-
-Art.
+Contribuziuns finanzialas a projects ed a mesiras d'integraziun vegnan
+per regla concedidas mo, sch'igl è avant maun ina participaziun finanziala
+adequata da terzas persunas.
+4
+Las participantas ed ils participants da projects e da mesiras
+d'integraziun che vegnan promovids dal stadi ston per regla pajar ina
+contribuziun adequata als custs.
+5
+Il chantun e las vischnancas pon concluder in cun l'auter u cun terzas
+persunas cunvegnas da prestaziun per realisar projects e mesiras d'integraziun.
+Art. 14
+Cumpigliond las autoritads chantunalas e communalas pertutgadas è il
+post chantunal da contact per dumondas d'integraziun cumpetent per utilisar la pauschala d'integraziun da la confederaziun per emprimas mesiras
+sco er per promover l'acquisiziun d'ina lingua chantunala e l'integraziun
+da fugitivas e da fugitivs renconuschids sco er da persunas ch'èn admessas
+provisoricamain.
+Art. 15
 1
+La regenza fixescha ils secturs da promoziun e la direcziun strategica da
+la promoziun chantunala da l'integraziun.
+2
+Il post da servetsch cumpetent coordinescha ils projects e las mesiras
+d'integraziun. Las autoritads chantunalas e las vischnancas al ston consultar, sch'ellas planiseschan mesiras ch'èn relevantas per l'integraziun.
+3
+Per il post da servetsch chantunal cumpetent designeschan las vischnancas in post da contact per dumondas d'integraziun.
+Art. 16
+1
+Il post da servetsch cumpetent garantescha che l'obligaziun d'infurmaziun dal chantun e da las vischnancas tenor il dretg federal vegnia ademplida envers las persunas estras sco er envers la publicitad.
+2
+El è responsabel per barattar infurmaziuns ed experientschas cun las autoritads chantunalas ch'èn pertutgadas da dumondas da migraziun sco er
+cun las vischnancas.
 
-23
+1-1-2010
 
-Decisiun e communicaziun da la sentenzia
+LI tar la legislaziun davart las persunas estras e davart ils fatgs d'asil
 
-25 L'autoritad giudiziala decida per regla immediatamain suenter la tractativa a bucca.
+IV.
 
-2 Sche pussaivel vegn la decisiun communitgada a bucca e tramessa posteriuramain en scrit e cun motivaziun en ina
+618.100
 
+Mesiras repressivas en il dretg da persunas estras
+
+Art. 17
+Il post da servetsch cumpetent abolescha las mesiras repressivas, e quai Relaziuns
+d'uffizi u sin dumonda da la persuna estra, u las adatta a las relaziuns mi- midadas
+dadas, sche las premissas per ordinar ina mesira che privescha da la libertad u che restrenscha la libertad sa midan u scrodan.
+Art. 18
+Sche quai è necessari, engascha l'autoritad giudiziala ina interpreta u in in- Tractativa per
+l'arrest
+terpret, per che la tractativa possia vegnir translatada en ina lingua che la controllar
+1. translaziun
+persuna arrestada chapescha.
+Art. 19
+1
+La persuna arrestada ha il dretg da consultar in'assistenza giuridica 2. assistenza
+giuridica
+privata.
+2
+L'autoritad giudiziala nominescha in'assistenza giuridica uffiziala per la
+persuna arrestada, sch'ella è basegnusa, sch'i dat difficultads giuridicas u
+effectivas, sche l'arrest effectiv u pronunzià dura passa 3 mais e sch'ella
+giavischa in'assistenza giuridica.
+3
+Avant la tractativa infurmescha il post da servetsch cumpetent la persuna
+arrestada davart las pussaivladads da consultar in'assistenza giuridica.
+Art. 20
+1
+La persuna arrestada è obligada da sa participar a la tractativa per con- 3. obligaziun da
+sa participar,
+trollar l'arrest.
+maxima uffiziala
+2
+En la procedura per controllar l'arrest vala la maxima uffiziala.
+Art. 21
+1
+L'autoritad giudiziala decida per regla immediatamain suenter la tractati- 4. decisiun e
+communicaziun
+va a bucca.
+da la sentenzia
+2
+Sche pussaivel vegn la decisiun communitgada immediatamain a bucca e
+consegnada posteriuramain en scrit, e quai cun ina motivaziun ed en ina
 lingua uffiziala.
-3 En la decisiun sto vegnir fatg attent al dretg ed a las premissas da far ina dumonda concernent la relaschada da
+3
+En la decisiun stoi vegnir fatg attent al dretg ed a las premissas per far
+ina dumonda da vegnir relaschà or da l'arrest.
+Art. 22
+Sche l'expulsiun na po betg vegnir fatga entaifer la durada d'arrest Prolungaziun da
+d'expulpermessa, inoltrescha il post da servetsch cumpetent ina dumonda a l'arrest
+siun
+l'autoritad giudiziala per prolungar l'arrest, e quai 5 dis da lavur avant la
+fin da l'arrest.
 
-l'arrest.
-Art.
-1
+1-1-2010
 
-24
+5
 
-Prolungaziun da l'arrest d'expulsiun
+618.100
 
-26 Sche l'expulsiun na po betg vegnir fatga entaifer la durada d'arrest permessa, sto la polizia d'esters inoltrar a
+LI tar la legislaziun davart las persunas estras e davart ils fatgs d'asil
 
-l'autoritad giudiziala a temp, dentant almain 5 dis da lavur avant che l'arrest scada, ina dumonda per prolungar l'arrest.
-2 La polizia d'esters taidla l'arrestà avant la dumonda per prolungar l'arrest e fa in protocol da quai. Quest protocol sto
+Prolungaziun da
+l'arrest pervia
+d'insubordinaziun
 
-vegnir inoltrà ensemen cun las actas.
-3 Davart ina dumonda per prolungar l'arrest sto vegnir decidì en ina tractativa a bucca. Las prescripziuns davart la
+Art. 23
+Sche la persuna arrestada n'è vinavant betg pronta d'ademplir sia obligaziun da cooperar sco er da partir da la Svizra, inoltrescha il post da servetsch cumpetent ina dumonda a l'autoritad giudiziala per prolungar l'arrest, e quai 5 dis da lavur avant la fin da l'arrest.
 
-controlla da l'arrest valan confurm al senn.
-Art.
-
-25 27
-
-Dumonda concernent la relaschada da l'arrest
-
-Dumondas concernent la relaschada da l'arrest ston vegnir inoltradas a la polizia d'esters. Cun sia posiziun assegna la
-polizia d'esters immediatamain la dumonda a l'autoritad giudiziala per laschar decider.
-
-Art.
-1
-
-26
-
-Decisiun
-
-28 Suenter che la dumonda concernent la relaschada da l'arrest è entrada, decida l'autoritad giudiziala entaifer 8 dis da
-
-lavur.
-2 Per la procedura vegnan applitgads ils artitgels 18 fin 23 da questa ordinaziun confurm al senn.
-3 En cas d'ina decisiun negativa sto l'arrestà vegnir fatg attent al dretg ed a las premissas da far in'ulteriura dumonda
-
-concernent la relaschada da l'arrest.
-Art.
-
-27
-
-Execuziun da l'arrest
-
-1 L'execuziun da l'arrest preparatoric e da l'arrest d'expulsiun succeda en las praschuns che vegnan designadas per
-
-quest intent.
-2 La regenza fixescha ils detagls davart l'execuziun e davart l'assistenza durant l'arrest preparatoric e durant l'arrest
-
-d'expulsiun.
-Art.
-
-28
+Dumonda da vegnir relaschà or
+da l'arrest
 
 Fatgs disciplinars
 
-1 Cuntravenziuns da l'arrestà cunter l'urden da la praschun e cunter ordinaziuns dals organs da las praschuns en il cas
+Custs per la partenza da la Svizra
+e custs d'execuziun, promoziun
+dal return
 
-singul vegnan chastiads cun mesiras disciplinaras.
-2 Sin dumonda da la direcziun da la praschun ordinescha la polizia d'esters las suandantas mesiras disciplinaras:
-
-1.
-
-reprimanda en scrit u a bucca;
-
-2.
-
-transferiment en in'autra partiziun da la praschun;
-
-3.
-
-restricziun u privaziun da la retratga da cudeschs u da gasettas sco er dal consum da radio e d atelevisiun;
-
-4.
-
-restricziun u privaziun dal dretg da visita e dal contact per telefon;
-
-5.
-
-fermanza da maximalmain 10 dis.
-
-3 Igl è admissibel d'ordinar pliras mesiras disciplinaras il medem mument.
-
-Art.
+Art. 24
+1
+Dumondas da vegnir relaschà or da l'arrest ston vegnir inoltradas al post
+da servetsch cumpetent. Quel trametta la dumonda sco er sia posiziun entaifer 3 dis da lavur a l'autoritad giudiziala per la laschar decider.
+2
+Per la procedura vegnan applitgads ils artitgels 18 fin 21 da questa lescha
+confurm al senn.
+Art. 25
+Cuntravenziuns da la persuna arrestada cunter l'urden da la praschun e
+cunter ordinaziuns dals organs da la praschun en il cas singul vegnan chastiadas cun mesiras disciplinaras.
+2
+Il post da servetsch ch'è cumpetent per l'execuziun da l'arrest po disponer
+las suandantas mesiras disciplinaras:
+1. reprimanda en scrit u a bucca;
+2. restricziun u privaziun dal dretg da disponer davart meds finanzials;
+3. transferiment en in'autra cella u en in'autra partiziun;
+4. restricziun u privaziun dal dretg da retrair cudeschs u gasettas sco er
+dal dretg da tadlar radio e da guardar televisiun;
+5. restricziun u privaziun dal dretg da survegnir visitas e dal contact per
+telefon;
+6. serrar en en la cella fin maximalmain 10 dis;
+7. arrest fin 20 dis.
+3
+Igl è admissibel d'ordinar pliras mesiras disciplinaras a medem temp. La
+mesira da serrar en en la cella e la mesira da l'arrest na dastgan betg vegnir
+ordinadas a medem temp.
 1
 
-29
-
-Perquisiziun
-
-29 Sche la polizia d'esters intenziunescha – sa basond sin l'artitgel 14 alinea 3 e 4 LDDE 30 – da perquirir in'abitaziun u
-
-auters locals, sto ella inoltrar ina dumonda motivada inclusiv las actas a l'autoritad giudiziala.
+Art. 26
+1
+La persuna estra sto per regla surpigliar sezza tut ils custs per la partenza
+da la Svizra sco er tut ils custs d'execuziun.
 2
+Per promover il return po il post da servetsch cumpetent pajar in agid
+unic per il return en l'autezza da maximalmain 3 000 francs ad ina persuna
+estra ch'è obligada da bandunar la Svizra. Exclusas da quest agid per il return èn persunas che survegnan prestaziuns d'agid per il return tenor la lescha d'asil 1).
 
-31 L'autoritad giudiziala decida per regla sin basa da las actas. Ella po ordinar mesiras da cumprova cumplementaras.
+1) CS 142.31
 
-Art.
+6
 
-30 32
+1-1-2010
 
-Obligaziun d'annunzia da l'autoritad giudiziala
+LI tar la legislaziun davart las persunas estras e davart ils fatgs d'asil
 
-L'autoritad giudiziala assegna la decisiun davart la controlla, davart la prolungaziun u davart la relaschada da l'arrest a
-l'autoritad ch'è cumpetenta per la decisiun da spedida u per l'expulsiun sco er a l'autoritad federala ch'è cumpetenta
-tenor l'artitgel 103 litera b da la lescha federala davart l'organisaziun giudiziala dals 16 da december 1943 33 .
-Art.
+618.100
 
-31
+In dretg da survegnir l'agid chantunal per il return n'exista betg. En la
+procedura da decisiun n'ha la persuna estra betg la posiziun d'ina partida.
+3
 
-Custs d'execuziun
-
-1 Ils custs d'execuziun da l'arrest preparatoric e da l'arrest d'expulsiun che restan suenter la deducziun da las
-
-contribuziuns federalas vegnan surpigliads dal chantun.
-2 Ils custs da l'arrest d'expulsiun ston vegnir surpigliads da l'ester sez e vegnan imponids a quel tras la polizia chantunala
-
-d'esters. Resalvà resta il conclus federal dals 15 da zercladur 1909 davart l'imposiziun dals custs da l'expulsiun d'esters
-basegnus a la confederaziun.
 V.
 
-Giurisdicziun 34
+Giurisdicziun
 
 1.
 
 GIURISDICZIUN ADMINISTRATIVA
 
-Art.
-
-32 35
-
-Meds legals
-1. en general
-
-1 Cunter decisiuns da la polizia d'esters dal chantun Grischun – cun resalva da l'artitgel 3 alinea 3 cifras 6 fin 12 da
-
-questa ordinaziun – po la persuna pertutgada far recurs entaifer 30 dis tar il departament.
-
-2 Cunter decisiuns dal departament po vegnir fatg recurs tar la dretgira administrativa.
-3 Cunter l'ordinaziun da l'obligaziun d'annunzia sco er da l'assegnaziun d'in territori u da l'exclusiun po la persuna
-
-pertutgada far recurs entaifer 10 dis tar l'autoritad giudiziala.
-Art.
+Art. 27
+Uschenavant che questa lescha na cuntegna naginas prescripziuns spezia- Prescripziuns da
+las, vegnan applitgadas las disposiziuns da la lescha davart la giurisdic- procedura
+ziun administrativa 1) confurm al senn.
+Art. 28
 1
-
-33
-
-2. en cas d'arrest
-
-36 Cunter disposiziuns e cunter decisiuns da recurs da la polizia d'esters, las qualas concernan chastis disciplinars u
-
-dretgs constituziunals, po l'arrestà far recurs entaifer 10 dis tar l'autoritad giudiziala.
+Cunter l'ordinaziun da l'obligaziun d'annunzia sco er cunter l'ordinaziun Meds legals
+da l'assegnaziun d'in lieu da dimora u d'in scumond d'entrar en in tschert
+territori po la persuna estra far recurs entaifer 10 dis tar l'autoritad giudiziala.
 2
-
-37 L'autoritad giudiziala n'è betg liada vi da las dumondas da recurs.
-
-3 Cunter decisiuns sin basa da l'artitgel 47 alinea 2bis LAsil 38 na datti nagins meds legals chantunals.
-
-Art.
-
-34
-
-Effect suspensiv
-
-Ils meds legals n'han nagin effect suspensiv, sche l'effect suspensiv na vegn betg attribuì expressivamain a quels tras
-las instanzas da meds legals respectivas.
-35 39
-
-Art.
-
-Prescripziuns da procedura
-
-Uschenavant che questa ordinaziun na cuntegna naginas prescripziuns spezialas, vegnan applitgadas davant tut las
-instanzas las disposiziuns da la lescha davart la giurisdicziun administrativa confurm al senn.
+L'autoritad giudiziala n'è betg liada vi da las pretensiuns che vegnan fatgas en il recurs.
 
 2.
 
-PROCEDURA PENALA
+GIURISDICZIUN PENALA
 
-Art.
-1
-
-36
-
-Persecuziun penala, denunzia
-
-40 Per giuditgar las cuntravenziuns tenor ils artitgels 23 e 23a LDDE 41 èn cumpetentas las dretgiras ordinarias. La
-
-cumpetenza locala e materiala sa drizza tenor las disposiziuns da la procedura penala.
-2 ... 42
-3 Ils collavuraturs da la polizia d'esters èn obligads da far ina denunzia penala, sch'els vegnan a savair da
-
-cuntravenziuns cunter prescripziuns da la polizia d'esters durant lur activitad.
-Art.
-
-37
-
-Disposiziuns penalas
-
-1 Cuntravenziuns cunter questa ordinaziun vegnan chastiadas da l'uffizi da polizia tenor l'artitgel 23 alinea 6 LDDE 3).
-
-43 Omissiuns u surpassaments dals organs da la polizia d'esters vegnan chastiads dal departament cun ina multa fin
-1 000 francs. Cunter la disposiziun da multa po vegnir fatg recurs tar la dretgira administrativa.
-2
-
-Disposiziuns transitoricas e finalas 44
+Art. 29
+Las collavuraturas ed ils collavuraturs da las autoritads communalas e Obligaziun
+chantunalas èn obligads da far ina denunzia penala, sch'ellas e sch'els ve- da denunzia
+gnan a savair da cuntravenziuns cunter prescripziuns da la legislaziun davart las persunas estras e davart ils fatgs d'asil, durant ch'ellas e ch'els exequeschan la legislaziun davart las persunas estras e davart ils fatgs d'asil.
+Art. 30
+Cuntravenziuns cunter questa lescha e cunter sias disposiziuns executi- Disposiziuns
+penalas
+vas 2) vegnan chastiadas cun ina multa fin 2 000 francs.
 
 VI.
-Art.
 
-38
+Disposiziuns finalas
 
-Disposiziuns executivas
+Art. 31
+Sin la data che questa lescha entra en vigur, vegnan ils relaschs qua Midada da
+relaschs
+sutvart midads sco suonda:
+1) DG 370.100
+2) DG 618.120
 
-La regenza relascha las disposiziuns executivas necessarias 45 .
-Art.
-
-39
-
-Aboliziun da relaschs
-
-Tras questa ordinaziun vegnan abolidas tut las disposiziuns e tut las directivas che stattan en cuntradicziun cun ella, en
-spezial:
-1.
-
-las disposiziuns executivas tar la lescha federala dals 26 da mars 1931 davart la dimora ed il domicil dals esters
-(LDDE) sco er tar la lescha d'asil dals 5 d'october 1989 46 ;
-
-2.
-
-las disposiziuns executivas tar la lescha federala dals 18 da mars 1994 davart mesiras repressivas en il dretg dals
-esters 47 .
-
-Art.
-
-40 48
-
-Midada da relaschs
-
-L'ordinaziun davart la procedura penala administrativa (PPA) dals 28 da matg 1975 49 vegn midada sco suonda:
-Art. 3 al. 1 lit. a cifra 1
-abolì
-
-Art.
-
-41 50
-
-Art.
-
-41a 51
-
-Proceduras pendentas
-
-1 Il mument che questa ordinaziun entra en vigur assegnan l'uffizi da polizia dal Grischun ed il departament da giustia,
-
-polizia e sanitad 52 tut ils cas d'emprima instanza ch'èn pendents tar els a la dretgira locala cumpetenta.
-2 Il departament da giustia, polizia e sanitad 53 giuditgescha las proceduras da protesta cunter mandats penals da l'uffizi
-
-da polizia dal Grischun – las qualas èn pendentas il mument che questa ordinaziun entra en vigur – tenor il dretg vertent.
-3 L'admissibladad d'in med legal cunter disposiziuns, cunter las qualas i vegn recurrì avant che la revisiun parziala entra
-
-en vigur, vegn giuditgada tenor il dretg vertent.
-Art.
-
-42
-
-Entrada en vigur
-
-La regenza metta en vigur questa ordinaziun executiva 54 .
-annotaziun finala
-1
-
-M dals 4 da zercladur 1996, 329; PCG 1996/97, 375
-
-2
-
-CS 142.20
-
-3
-
-CS 142.31
-
-4
-
-versiun tenor CCG dals 27 da november 2002
-
-5
-
-abolì tenor l'ordinaziun davart l'aboliziun e l'adattaziun da relaschs dal cussegl grond en connex cun la reorganisaziun
-da l'administraziun chantunala; CUL 2006, FUC 4266; entrà en vigur il 1. da schaner 2007
-
-6
-
-versiun tenor CCG dals 5 d'october 1999; vesair A tar l'art. 4
+1-1-2010
 
 7
 
-versiun tenor CCG dals 5 d'october 1999; vesair A tar l'art. 4
+618.100
+
+LI tar la legislaziun davart las persunas estras e davart ils fatgs d'asil
+
+1. Lescha davart il sustegn da persunas basegnusas
+(lescha chantunala da sustegn; DG 546.250)
+Art.
+2 al. 5 fin 7
+5
+Per fixar las prestaziuns da sustegn da persunas estras ch'èn
+admessas provisoricamain e che vegnan sustegnidas finanzialmain
+tenor questa lescha, vegnan applitgads ils medems princips sco tar
+il sustegn da requirentas e da requirents d'asil.
+6
+A persunas estras che n'adempleschan – senza motivs perstgisabels – betg lur obligaziuns economicas, socialas e culturalas
+d'integraziun, ston las prestaziuns da sustegn vegnir reducidas. En
+cas grevs pon quellas vegnir reducidas a l'agid d'urgenza.
+7
+A persunas estras che n'han betg il dretg da dimora u ch'èn en
+Svizra pervia d'ina dimora che na dovra betg ina permissiun,
+dastga vegnir concedì unicamain l'agid d'urgenza.
+
+2. Lescha davart contribuziuns da maternitad
+(DG 548.200)
+Art.
+1 al. 2
+2
+Fugitivas e fugitivs renconuschids ch'èn suttamess a la cumpetenza da sustegn da la confederaziun, persunas ch'èn admessas
+provisoricamain sco er requirentas e requirents d'asil èn exceptads
+da questa lescha.
+
+Dretg transitoric
+
+Referendum,
+entrada en vigur
+
+Art. 32
+Proceduras pendentas vegnan manadas vinavant tenor il dretg vertent, e
+quai er suenter che questa lescha è entrada en vigur.
+2
+La procedura da meds legals sa drizza tenor il nov dretg, sch'il termin
+per il med legal n'è betg anc scadì il mument ch'il nov dretg entra en vigur.
+1
+
+Art. 33
+1
+Questa lescha è suttamessa al referendum facultativ 1).
+2
+La regenza fixescha il termin da l'entrada en vigur 2) da questa lescha.
+
+1) il termin da referendum è scadì ils 18 da mars 2009, entaifer quest termin n'èn
+
+vegnids inoltrads nagins referendums
+2) mess en vigur cun CR dals 30 da zercladur 2009 per il 1. d'avust 2009
 
 8
 
-CS 142.20
-
-9
-
-integraziun tenor CCG dals 27 da november 2002
-
-10
-
-CS 142.20
-
-11
-
-CS 142.20
-
-12
-
-abolì tenor l'ordinaziun davart l'aboliziun e l'adattaziun da relaschs dal cussegl grond en connex cun la reorganisaziun
-da l'administraziun chantunala; CUL 2006, FUC 4266; entrà en vigur il 1. da schaner 2007
-
-13
-
-versiun tenor CCG dals 27 da november 2002
-
-14
-
-betg anc relaschadas
-
-15
-
-CS 142.20
-
-16
-
-integraziun tenor CCG dals 27 da november 2002
-
-17
-
-integraziun tenor CCG dals 27 da november 2002
-
-18
-
-versiun tenor CCG dals 27 da november 2002
-
-19
-
-versiun tenor CCG dals 5 d'october 1999; vesair A tar l'art. 4
-
-20
-
-versiun tenor CCG dals 5 d'october 1999; vesair A tar l'art. 4
-
-21
-
-versiun tenor CCG dals 5 d'october 1999; vesair A tar l'art. 4
-
-22
-
-abolì tenor l'art. 2 da l'ordinaziun davart l'aboliziun e la midada da relaschs dal cussegl grond en connex cun il relasch
-da la lescha davart las advocatas ed ils advocats; entrada en vigur il 1. da fanadur 2006
-
-23
-
-versiun tenor CCG dals 5 d'october 1999; vesair A tar l'art. 4
-
-24
-
-versiun tenor CCG dals 5 d'october 1999; vesair A tar l'art. 4
-
-25
-
-versiun tenor CCG dals 5 d'october 1999; vesair A tar l'art. 4
-
-26
-
-versiun tenor CCG dals 5 d'october 1999; vesair A tar l'art. 4
-
-27
-
-versiun tenor CCG dals 5 d'october 1999; vesair A tar l'art. 4
-
-28
-
-versiun tenor CCG dals 5 d'october 1999; vesair A tar l'art. 4
-
-29
-
-versiun tenor CCG dals 5 d'october 1999; vesair A tar l'art. 4
-
-30
-
-CS 142.20
-
-31
-
-versiun tenor CCG dals 5 d'october 1999; vesair A tar l'art. 4
-
-32
-
-versiun tenor CCG dals 5 d'october 1999; vesair A tar l'art. 4
-
-33
-
-CS 173.110
-
-34
-
-versiun tenor CCG dals 27 da november 2002
-
-35
-
-versiun tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch da la
-lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5019; entrà en vigur il 1. da schaner 2007
-
-36
-
-versiun tenor CCG dals 27 da november 2002
-
-37
-
-versiun tenor CCG dals 27 da november 2002
-
-38
-
-CS 142.31
-
-39
-
-versiun tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch da la
-lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5019; entrà en vigur il 1. da schaner 2007
-
-40
-
-versiun tenor CCG dals 27 da november 2002
-
-41
-
-CS 142.20
-
-42
-
-abolì tenor CCG dals 27 da november 2002
-
-43
-
-versiun tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch da la
-lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5020; entrà en vigur il 1. da schaner 2007
-
-44
-
-versiun tenor CCG dals 27 da november 2002
-
-45
-
-betg anc relaschadas
-
-46
-
-CUL 1987, 1926
-
-47
-
-CUL 1995, 3265
-
-48
-
-versiun tenor CCG dals 27 da november 2002
-
-49
-
-DG 350.490
-
-50
-
-abolì tenor CCG dals 27 da november 2002
-
-51
-
-integraziun tenor CCG dals 27 da november 2002
-
-52
-
-ussa departament da giustia, segirezza e sanadad
-
-53
-
-ussa departament da giustia, segirezza e sanadad
-
-54
-
-entrada en vigur il 1. da schaner 1997 cun CR dals 3 da december 1996; publitgada en il FUC dals 13 da december
-1996; las midadas tenor CCG dals 27 da november 2002 entran en vigur il 1. d'avust 2003
+1-1-2010
