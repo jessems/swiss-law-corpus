@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.1"
 title: "Verordnung über die Steuerung von Finanzen und Leistungen"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/111065/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/111071/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20693"
 format: "pdf"
 ---
@@ -235,17 +235,20 @@ Intérêts internes
 1 Les intérêts internes sont les intérêts servis dans les relations financières entre divisions administratives. Ils sont enregistrés
 
 dans la comptabilité financière.
-2 Le taux des intérêts internes correspond à celui qu'accorde la Banque Cantonale Bernoise sur les comptes courants au 1
+2 Sous réserve de l’alinéa 3, le taux des intérêts internes correspond à celui qu’accorde la Banque Cantonale Bernoise sur les
 
-janvier et au 1er juillet de l'année en cours, augmenté d'un quart de pour-cent.
+comptes courants au 1er janvier et au 1er juillet de l’année en cours, augmenté d’un quart de pour-cent. [Teneur du 20. 5. 2009]
+3 Le service compétent de la Direction des finances peut convenir de rémunérer des fonds de tiers à des taux d’intérêt
+
+conformes au marché. [Introduit le 20. 5. 2009]
 2.2.2 Compte des investissements
 Art. 28
 Définition
 Le compte des investissements comprend les dépenses et les recettes concernant la création ou la liquidation de biens du
 patrimoine administratif.
 Art. 29
-Sont en particulier considérés comme dépenses d’investissement:
 
+Sont en particulier considérés comme dépenses d’investissement:
 a
 
 l'achat, la construction et l'amélioration de biens du patrimoine administratif offrant une nouvelle utilisation de plusieurs
@@ -322,6 +325,7 @@ biens-fonds et le matériel que le canton a acquis pour faire fructifier ses cap
 être aliénés sans nuire à l'exécution des tâches publiques.
 Art. 35
 Différence d’incorporation liée à la période considérée
+
 1 Seules les livraisons et prestations réalisées au cours de l’exercice comptable peuvent être débitées ou créditées sur le crédit
 
 budgétaire.
@@ -384,8 +388,8 @@ cantonales.
 présenté au moyen d’un segment propre.
 Art. 42
 Versements et prélèvements
-Les versements et les prélèvements effectués sur les financements spéciaux sont inscrits au compte de fonctionnement des
 
+Les versements et les prélèvements effectués sur les financements spéciaux sont inscrits au compte de fonctionnement des
 financements spéciaux. Ils modifient le capital des financements spéciaux (engagement du canton envers les financements
 spéciaux) et réalisent l'équilibre nécessaire du compte de fonctionnement des financements spéciaux.
 Art. 43
@@ -430,8 +434,8 @@ Art. 52
 Expropriations matérielles
 Les expropriations sont évaluées au maximum au montant net du paiement.
 Art. 53
-Subventions d’investissement
 
+Subventions d’investissement
 Les subventions d’investissement sont évaluées au maximum au montant net du paiement.
 Art. 54
 Biens-fonds
@@ -2140,3 +2144,5 @@ ROB 08-114 (II.); O sur le personnel (OPers); en vigueur dès le 1. 1. 2009
 29.10.2008 O
 ROB 08-125 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et de l'énergie (O
 d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
+20.5.2009 O
+ROB 09–53, en vigueur dès le 1. 8. 2009
