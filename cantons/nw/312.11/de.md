@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "312.11"
 title: "Vollzugsverordnung zum Gesetz über die Volksschule"
 lang: "de"
-version: "2008-12-17"
-source: "https://www.lexfind.ch/tolv/181172/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/181175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32129"
 format: "pdf"
 ---
@@ -34,16 +34,16 @@ Elternbeiträge
 
 1.
 
-für die Verpflegung im Rahmen des Hauswirtschaftsunterrichts höchstens Fr. 160.— je Schuljahr;
+für die Verpflegung im Rahmen des Hauswirtschaftsunterrichts höchstens Fr. 160.– je Schuljahr;
 
 2.
 
-für die Verpflegung anlässlich von Exkursionen, Schulreisen und Schulverlegungen höchstens Fr. 10.— pro Tag;
+für die Verpflegung anlässlich von Exkursionen, Schulreisen und Schulverlegungen höchstens Fr. 10.– pro Tag;
 
 3.
 
-für übrige Kosten je Schuljahr insgesamt höchstens Fr. 100.— auf der Kindergarten- beziehungsweise
-Primarschulstufe und Fr. 200.— an der Orientierungsschule.
+für übrige Kosten je Schuljahr insgesamt höchstens Fr. 100.– auf der Kindergarten- beziehungsweise
+Primarschulstufe und Fr. 200.– an der Orientierungsschule.
 2 Höhere Beiträge können nur im Einvernehmen mit den Eltern erhoben werden.
 
 § 3
@@ -192,15 +192,11 @@ Wöchentliche Unterrichtszeit
 1.
 
 Kindergarten
-1.
-
-Jahr
+1. Jahr
 
 15–20 Lektionen
 
-2.
-
-Jahr
+2. Jahr
 
 19–24 Lektionen
 
@@ -251,8 +247,8 @@ Schulbehörde festgelegt.
 2 Am Vormittag sowie an Nachmittagen mit mehr als drei Lektionen Unterrichtszeit ist jeweils eine Pause von
 mindestens 15 Minuten vorzusehen.
 3 Die Unterrichtszeit pro Lektion beträgt 45 Minuten. Zwischen den Lektionen ist eine Pause von mindestens 5 Minuten
-einzusetzen. Die Pausen werden, mit Ausnahme des Kindergartens, nicht an die Unterrichtszeiten angerechnet.
 
+einzusetzen. Die Pausen werden nicht an die Unterrichtszeiten angerechnet. 23
 § 17
 
 2. Blockzeit
@@ -524,8 +520,8 @@ Lektionen je Woche
 
 28
 
-zusätzliche individuelle Förderung gemäss §
-28 maximal
+zusätzliche individuelle Förderung gemäss § 28 2
+maximal
 
 2
 
@@ -533,9 +529,7 @@ zusätzliche individuelle Förderung gemäss §
 
 2
 
-2
-
-zusätzliche konfessioneller Religionsunterricht 1
+zusätzliche konfessioneller Religionsunterricht
 gemäss § 10 maximal
 
 2
@@ -547,6 +541,8 @@ gemäss § 10 maximal
 2
 
 2
+
+1
 
 2 Die Grundausbildung des Schreibens geschieht in den ersten Schuljahren hauptsächlich im Rahmen des Faches
 Deutsch. Die Pflege der Handschrift findet im Rahmen aller Unterrichtsfächer statt, insbesondere in den Fächern
@@ -641,8 +637,8 @@ Wirtschaft, Klassenstunde
 
 –
 
-Geographie, Geschichte
-und Naturlehre
+Geographie, Geschichte und
+Naturlehre
 
 6
 
@@ -684,8 +680,6 @@ Deutsch
 
 4
 
-4
-
 –
 
 Französisch
@@ -717,6 +711,8 @@ B: 3*
 –
 
 Italienisch
+
+4
 
 3
 
@@ -779,8 +775,6 @@ Mathematik
 
 Technisches Zeichnen
 
-minimale Unterrichtszeit
-
 2
 A: 33
 
@@ -815,20 +809,24 @@ Wahlpflicht gemäss § 34 Abs. 1
 
 ***
 
+Anrechnung zusätzlicher Sportangebote gemäss § 36
+
 **
 
 Wahlpflicht gemäss § 34 Abs. 2
 
-A / B: Unterricht in Stammklasse oder Niveaugruppe A
+A/B:
+
+Unterricht in Stammklasse oder Niveaugruppe A
 beziehungsweise B
+
+minimale Unterrichtszeit
 
 § 33
 
 Förder- und Stützangebote
 
 2
-
-Anrechnung zusätzlicher Sportangebote gemäss § 36
 
 1 In den Fächern Deutsch, Französisch, Englisch und Mathematik werden bei Bedarf Förder- und Stützangebote
 geschaffen.
@@ -1486,7 +1484,7 @@ Grundsatz
 
 1 In der Kooperativen Orientierungsschule erfolgt der Wechsel der Stammklasse gemäss § 90.
 2 In der Kooperativen und in der Integrierten Orientierungsschule erfolgt in einzelnen Fächern der Wechsel des
-Niveaus gemäss § 86–89.
+Niveaus gemäss § 86–§ 89.
 
 § 86
 
@@ -1987,7 +1985,7 @@ VII.
 
 Einführung der Blockzeit
 
-Die Gemeinden führen die Blockzeit gemäss § 17 bis spätestens auf den Beginn des Schuljahres 2005 / 2006 ein.
+Die Gemeinden führen die Blockzeit gemäss § 163 bis spätestens auf den Beginn des Schuljahres 2005 / 2006 ein.
 § 142
 
 Promotion
@@ -2015,7 +2013,7 @@ Stundentafel 20
 
 Ärztliche Untersuchung im 1. Schuljahr 18
 
-Die ärztliche Untersuchung im 1. Schuljahr gemäss § 122–122c wird erst wirksam ab dem Schuljahr 2006/07.
+Die ärztliche Untersuchung im 1. Schuljahr gemäss § 122–§ 122c wird erst wirksam ab dem Schuljahr 2006/07.
 § 145
 
 Aufhebung bisherigen Rechts
@@ -2031,7 +2029,7 @@ das Reglement vom 13. Mai 1997 über die schulärztlichen und schulzahnärztlich
 
 3.
 
-das Reglement vom 12. März 1996 betreffend die Fort- und Weiterbildung der Volksschullehrerinnen und –lehrer
+das Reglement vom 12. März 1996 betreffend die Fort- und Weiterbildung der Volksschullehrerinnen und -lehrer
 11 ;
 
 4.
@@ -2144,3 +2142,7 @@ Fassung gemäss Regierungsratsbeschluss vom 24. Juni 2008, A 2008, 1527; in Kraf
 22
 
 Fassung gemäss Regierungsratsbeschluss vom 9. Dezember 2008, A 2008, 2484; in Kraft seit 17. Dezember 2008
+
+23
+
+Fassung gemäss Regierungsratsbeschluss vom 3. März 2009, A 2009, 359; in Kraft seit 1. August 2009
