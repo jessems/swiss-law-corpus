@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/116629/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/116642/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -1265,7 +1265,6 @@ für die Sekundarstufe II und die höheren Fachschulen in der besonderen Gesetzg
 
 3 Die zuständige Stelle der Erziehungsdirektion legt den Informatikpool fest.
 
-9.3 Gehalt
 Art. 94
 Sonderpool
 Für Aufgaben, die nicht dem Schulleitungspool, dem Schulpool oder dem Informatikpool zugeordnet
@@ -1279,7 +1278,7 @@ b
 für die Sekundarstufe II und die höheren Fachschulen durch das Mittelschul- und
 Berufsbildungsamt.
 
-9.4 Andere Schulen und Schultypen
+9.3 Gehalt
 Art. 95
 1 Die Zuordnung der Schulleitungsfunktionen zu Gehaltsklassen erfolgt gemäss Anhang 2. Das
 
@@ -1300,15 +1299,16 @@ zentrale Dienste der Erziehungsdirektion entscheidet über die Einstufung.
 5 Für vom Schulleitungspool in den Schulpool verschobene Beschäftigungsgradprozente gilt die
 
 Gehaltsklasse des Schulpools.
-10. Vollzug
+9.4 Andere Schulen und Schultypen
 Art. 96
 Für in den Anhängen sowie in der besonderen Gesetzgebung nicht erwähnte Schulen und Schultypen
 legt die zuständige Stelle der Erziehungsdirektion die Ressourcen im Rahmen der verfügbaren Mittel und
 die Gehaltsklasse in Anlehnung an die Bestimmungen dieser Verordnung oder der besonderen
 Gesetzgebung im Einzelfall fest.
-11. Übergangs- und Schlussbestimmungen
+10. Vollzug
 Art. 97
 Über vermögensrechtliche Ansprüche verfügt das Amt für zentrale Dienste der Erziehungsdirektion.
+11. Übergangs- und Schlussbestimmungen
 
 Art. 98
 Anstellungskompetenz in an Maturitätsschulen angeschlossenen Handelsmittelschulen
@@ -1386,10 +1386,8 @@ Bern, 28. März 2007
 Im Namen des Regierungsrates
 Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
-Anhang 1
+Anhang 1 [Fassung vom 8. 4. 2009]
 Zu Artikel 27
-Einstufung der Lehrkräftekategorien in Gehaltsklassen und Bestimmung des Vorstufenabzugs in
-Prozent
 
 Anhang 2
 Zu Artikel 95 Absatz 1
@@ -1403,12 +1401,12 @@ Unterrichtsdauer im Rahmen der Jahresarbeitszeit und einer Lektionendauer von 45
 Anhang 3B
 Zu Artikel 42 Absatz 2
 Unterrichtsdauer im Rahmen der Jahresarbeitszeit und einer Lektionendauer von 45 Minuten
-
 (Höhere Berufsbildung und Weiterbildung)
 
 Anhang 4
 Zu den Artikeln 90 bis 93
 1. Ressourcen für Schulleitungen
+
 1.1 Die Gemeinde definiert, welche Klassen und Unterrichtseinheiten mithilfe eines
 Schulleitungspools geleitet werden.
 1.2 Mithilfe der Ressourcen des Schulleitungspools sind die individuellen Aufgaben und
@@ -1459,13 +1457,13 @@ Pflichtenheft beschrieben.
 2.4 Dem Leitungspool Spezialunterricht werden 0,1 Beschäftigungsgradprozente pro Lektion
 Spezialunterricht zugewiesen. Anstellungen werden ab einem Beschäftigungsgrad von
 mindestens 0,5 Prozent vorgenommen.
-
 2.5 Den näheren Ablauf bezüglich Freigabe und Beanspruchung der Beschäftigungsgradprozente
 des Leitungspools Spezialunterricht legt das Amt für Kindergarten, Volksschule und Beratung
 fest.
 3. Ressourcen für Spezialaufgaben
 3.1 Die Gemeinde definiert, welche Klassen und Unterrichtseinheiten mithilfe eines Schulpools
 administriert werden.
+
 3.2 Mithilfe der Ressourcen des Schulpools kann die Schulleitung insbesondere in folgenden
 Bereichen unterstützt werden:
 –
@@ -1500,7 +1498,6 @@ bis neun beteiligte Klassen um 3,5 Prozent pro Schule,
 Beschäftigungsgradprozente des Schulleitungspools ist ausgeschlossen.
 3.6 Die Schulleitung entscheidet über die Aufteilung der Beschäftigungsgradprozente auf die
 einzelnen Lehrkräfte und legt die Aufgaben in Stellenbeschreibungen fest.
-
 4. Ressourcen für die Betreuung der Informatik
 Für die Betreuung der Informatik werden folgende Beschäftigungsgradprozente festgelegt: 0,33
 Beschäftigungsgradprozente pro Informatikgerät, das durch die Schülerinnen und Schüler der Klassen der
@@ -1523,7 +1520,7 @@ Volksschulverordnung, BAG 08–63 (Art. 29), in Kraft am 1. 8. 2008
 17.9.2008 V
 über die Familienzulagen, BAG 08–107 (Art. 20), in Kraft am 1. 1. 2009
 15.10.2008 V
-
 Personalverordnung, BAG 08–114 (II.), in Kraft am 1. 1. 2009
 8.4.2009 V
 über die Berufsbildung, die Weiterbildung und die Berufsberatung, BAG 09–46 (II.), in Kraft am 1. 7. 2009
+bzw. 1. 8. 2009 (Anhang 1)
