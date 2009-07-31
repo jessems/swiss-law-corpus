@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "419.107"
 title: "Verordnung über die Berufsbildung der Lehrpersonen an den Schulen der Sekundarstufe I und der allgemeinen Sekundarstufe II"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/99099/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/99103/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19392"
 format: "pdf"
 ---
@@ -14,11 +14,9 @@ format: "pdf"
 
 Verordnung
 über die Berufsbildung der Lehrpersonen an den
-Schulen der Sekundarstufe I und der al lgemeinen
+Schulen der Sekundarstufe I und der allgemeinen
 Sekundarstufe II (VBBLK)
 vom 25. Juni 2008
-______________________________________________________________
-
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 13 der Kantonsverfassung;
 eingesehen das Gesetz über das öffentliche Unterrichtswesen vom 4. Juli
@@ -28,7 +26,10 @@ eingesehen das Gesetz über die Pädagogische Hochschule vom 4. Oktober
 auf Antrag des Departements für Erziehung, Kultur und Sport,
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
+1. Abschnitt:
+
+Allgemeine Bestimmungen
+
 Art. 1
 Geltungsbereich
 Diese Verordnung regelt die Berufsbildung der Kandidaten für das Lehramt
@@ -54,15 +55,16 @@ Die Kandidaten für die Berufsbildung haben je nach ihren Titeln die Wahl
 zwischen folgenden Studiengängen:
 a) Ausbildung für den Unterricht der Sekundarstufe I für die Inhaber eines
 Bachelors;
-
-419.107
--2b) Ausbildung für den Unterricht der Sekundarstufe I und der allgemeinen
+b) Ausbildung für den Unterricht der Sekundarstufe I und der allgemeinen
 Sekundarstufe II für die Inhaber eines Masters/Lizenziats;
 c) Ausbildung für den Unterricht der allgemeinen Sekundarstufe II für die
 Inhaber eines Masters/Lizentiats.
-2
-Jeder Studiengang bietet eine Spezialisierung in einem oder zwei Fächern
+
+419.107
+-2Jeder Studiengang bietet eine Spezialisierung in einem oder zwei Fächern
 gemäss dem Studienreglement.
+2
+
 Art. 4
 Ausbildungsart
 Der Staatsrat beschliesst auf Antrag des DEKS, ob die Ausbildung als
@@ -109,22 +111,24 @@ Die PH kann mit anderen Institutionen, die dasselbe Ziel verfolgen (andere
 PH/Universitäten usw.) zusammenarbeiten; diese Zusammenarbeit kann
 namentlich die Form von Leistungsaufträgen für übertragene oder
 auszuführende Leistungen haben.
-
-419.107
--32
-
+2
 Im Einverständnis mit dem Departement arbeitet sie mit den Direktionen der
 Schulen/Institutionen, an denen die Studierenden in der Teilzeitausbildung
 unterrichten, und mit denjenigen, die Praktikanten aufnehmen, zusammen.
 3
 Der Staatsrat ernennt eine Koordinationskommission, die aus Vertretern des
 DEKS, der betreffenden Schulen und der Berufsverbände besteht.
-Art. 9
+
+419.107
+-3Art. 9
 Qualitätsmanagement
 Die PH-VS wendet ein internes System des Qualitätsmanagements an, bei
 dem die Entwicklung aller Partner der Ausbildung berücksichtigt wird.
 
-2. Abschnitt: Zulassung
+2. Abschnitt:
+
+Zulassung
+
 Art. 10
 Allgemeine Voraussetzungen
 1
@@ -142,9 +146,9 @@ d) die für die angebotene Ausbildungsart (Vollzeit oder Teilzeit)
 erforderlichen Voraussetzungen gemäss den Bestimmungen der Artikel 11
 und 12 erfüllen.
 2
-Die Zulassungskommission entscheidet über Gesuche um Anerkennung
-einer gleichwertigen Ausbildung, die den Anforderungen nach Buchstabe a, b
-und c von Absatz 1 entspricht.
+Die Zulassungskommission entscheidet über Gesuche um Anerkennung einer
+gleichwertigen Ausbildung, die den Anforderungen nach Buchstabe a, b und c
+von Absatz 1 entspricht.
 3
 Das Kandidaturdossier muss den Bedingungen entsprechen und innert der
 Fristen eingereicht werden, die von der PH-VS festgelegt werden.
@@ -163,10 +167,7 @@ demjenigen oder denjenigen entsprechen, das oder die er für seine
 Berufsbildung gewählt hat;
 b) zeitlich so verfügbar, dass es mit der entsprechenden Ausbildung vereinbar
 ist.
-
-419.107
--42
-
+2
 Wird das Arbeitsverhältnis beendetwird der Student grundsätzlich
 exmatrikuliert.
 3
@@ -177,10 +178,13 @@ Art. 13
 Zulassungskommission
 1
 Der Staatsrat ernennt die Zulassungskommission.
-2
-Die definitive Aufnahme wird den Kandidaten schriftlich mitgeteilt. Damit
+
+419.107
+-4Die definitive Aufnahme wird den Kandidaten schriftlich mitgeteilt. Damit
 ist der Kandidat automatisch eingeschrieben. Bei einem Aufschub des
 Ausbildungsbeginns wird der Kandidat nicht eingeschrieben.
+2
+
 Art. 14
 Aufschub des Ausbildungsbeginns
 1
@@ -193,7 +197,10 @@ und ob es in dem Fach genügend Lehrkräfte an der PH-VS und genügend
 Praktikumslehrer (Praktikumslehrpersonen) in den Schulen, die Praktikanten
 aufnehmen, gibt.
 
-3. Abschnitt: Organisation der Ausbildung
+3. Abschnitt:
+
+Organisation der Ausbildung
+
 Art. 15
 Studienjahr
 1
@@ -213,7 +220,7 @@ Jeder Studiengang verfügt über ein Studienreglement, in dem namentlich der
 Studienplan und die Anwendungsmodalitäten der entsprechenden
 Bestimmungen dieser Verordnung festgelegt werden.
 Art. 17
-Studienpläne – Ausbildungsbereiche
+Studienpläne - Ausbildungsbereiche
 1
 Den Mittelpunkt der Studienpläne der Studiengänge bilden folgende
 Ausbildungsbereiche:
@@ -222,9 +229,8 @@ b) die Ausbildung in Erziehungswissenschaften;
 c) die (allgemeine und fachbezogene) didaktische Ausbildung;
 d) die spezifische Ausbildung;
 e) die Praxisausbildung;
-
-419.107
--5f) die berufliche Diplomarbeit erscheint nur im Studienplan des MasterStudiengangs für den Unterricht an Schulen der Sekundarstufe I;
+f) die berufliche Diplomarbeit erscheint nur im Studienplan des
+Master-Studiengangs für den Unterricht an Schulen der Sekundarstufe I;
 g) die persönliche Ausbildung und die Wahlfächer.
 2
 Die Studienpläne sind semesterweise aufgebaut.
@@ -234,7 +240,9 @@ zugeteilt werden.
 4
 Die Studienpläne legen ebenfalls die Modalitäten und die Fristen für die
 wichtigsten Etappen der Entwicklung der beruflichen Diplomarbeit fest.
-Art. 18
+
+419.107
+-5Art. 18
 Zusammenfassung von Modulen
 Aus organisatorischen Gründen kann die Direktion der PH-VS Module aus
 verschiedenen Studiengängen und Studiensemestern zusammenfassen.
@@ -275,14 +283,12 @@ Während der ganzen Ausbildung werden die Kenntnisse und Kompetenzen
 der Studierenden evaluiert.
 2
 Um die Kreditpunkte eines Moduls zu erhalten, müssen die Studenten in der
-im Studienplan vorgesehenen Zeitspanne eine Mindestbewertung ,,E"
+im Studienplan vorgesehenen Zeitspanne eine Mindestbewertung ''E"
 erlangen.
 3
 Ein Modul darf nur ein einziges Mal nachgebessert werden; die
 Verbesserung muss in der Frist, die vom verantwortlichen Ausbildner
-
-419.107
--6festgelegt wird, grundsätzlich spätestens auf Ende des folgenden Semesters
+festgelegt wird, grundsätzlich spätestens auf Ende des folgenden Semesters
 gemacht werden.
 4
 Die Direktion der PH-VS ist verantwortlich für die Verwaltung der
@@ -290,15 +296,21 @@ Bewertungen. Sie erstellt am Ende jedes Semester und jedes Studienjahr eine
 individuelle Bilanz der erhaltenen Kreditpunkte und teilt sie den Studenten
 mit.
 
-4. Abschnitt: Schlussevaluation
+419.107
+-6-
+
+4. Abschnitt:
+
+Schlussevaluation
+
 Art. 23
 Zulassung zur Schlussevaluation
 Um sich zur Schlussevaluation zu stellen, muss die Studierenden:
 a) sich in den von der Direktion festgelegten Fristen angemeldet haben;
-b) am Datum, das von der Direktion festgelegt wird, alle Kreditpunkte, die im
-Studienplan vorgesehen sind, erreicht haben;
-c) in den vorgegebenen Fristen alle schriftlichen Unterlagen zu den Teilen der
-Abschlussprüfung eingereicht haben.
+b) am Datum, das von der Direktion festgelegt wird, alle Kreditpunkte, die
+im Studienplan vorgesehen sind, erreicht haben;
+c) in den vorgegebenen Fristen alle schriftlichen Unterlagen zu den Teilen
+der Abschlussprüfung eingereicht haben.
 Art. 24
 Bewertung
 1
@@ -335,9 +347,7 @@ zweiter Misserfolg bedingt den Ausschluss.
 Art. 25
 Experten
 Die DEKS bezeichnet die Expertenkommissionen für die Schlussevaluation.
-
-419.107
--7Art. 26
+Art. 26
 Anwesenheit von Drittpersonen
 Ausser den Mitgliedern der Expertenkommission können den verschiedenen
 Teilen der Schlussevaluation ein Mitglied der Direktion der PH-VS, ein
@@ -349,14 +359,19 @@ Der Staatsrat ernennt eine Schlussevaluationskommission.
 2
 Der Kommission obliegt namentlich die Behandlung aller Fragen im
 Zusammenhang mit der Schlussevaluation. Sie wacht vor allem über die
-Anwendung eines einheitlichen Evaluationsverfahrens bei der Bewertung der
+
+419.107
+-7Anwendung eines einheitlichen Evaluationsverfahrens bei der Bewertung der
 Leistungen und den regulären Ablauf der Prüfungen.
 3
 Sie allein ist befugt, nach Anhörung der betroffenen Expertenkommission
 allenfalls eine Bewertung abzuändern; die kann dies nur tun nach
 Abschprache mit dem betroffenen Experten.
 
-5. Abschnitt: Diplome
+5. Abschnitt:
+
+Diplome
+
 Art. 28
 Bezeichnung
 1
@@ -364,8 +379,8 @@ Vom Departement und der PH-VS werden am Ende der Ausbildung je nach
 Studiengang folgende Diplome verliehen:
 a) Master für den Unterricht an Schulen der Sekundarstufe I, Vermerk «in
 secundary education»;
-b) Master für den Unterricht an Schulen der Sekundarstufe I und allgemeinen
-Sekundarstufe II, «in secundary education»;
+b) Diplom für den Unterricht an Schulen der Sekundarstufe I und
+allgemeinen Sekundarstufe II;1
 c) Unterrichtsdiplom an Schulen der allgemeinen Sekundarstufe II.
 2
 Auf den oben genannten Diplomen werden das oder die Spezial-Fächer
@@ -375,7 +390,10 @@ Je nach der gewählten Ausbildung tragen die Diplome den Vermerk
 «zweisprachiges Diplom» oder «Diplom mit besonderem Gewicht auf den
 sprachlichen Kenntnissen».
 
-6. Abschnitt: Studierenden
+6. Abschnitt:
+
+Studierenden
+
 Art. 29
 Betreuung durch die Mentoren
 1
@@ -393,9 +411,7 @@ begleitet.
 2
 Das Portfolio gehört zum Verfahren bei der Verteidigung der Bilanz der
 Kompetenzen.
-
-419.107
--8Art. 31
+Art. 31
 Pflichten
 1
 Die Studenten, die an die PH-VS aufgenommen werden, verpflichten sich,
@@ -404,7 +420,13 @@ die Reglemente und Weisungen der Schule zu beachten.
 Die Strafen bei Widerhandlung gegen die Verhaltensregeln werden im
 Studienreglement festgelegt. Die Sanktionen können bis zum Wegweisen von
 der Schule gehen.
-Art. 32
+
+1
+
+Fassung gemäss Verordnung vom 24. Juni 2009, in Kraft seit 1. Aug. 2009 (Abl. Nr. 40/2009)
+
+419.107
+-8Art. 32
 Teilnahme und Mitwirkung an den verschiedenen Modulen
 1
 Die Teilnahme und die Mitwirkung an den Modulen, die im Studienplan
@@ -421,14 +443,17 @@ Schulgeld und Materialkosten
 Der Staatsrat legt den Betrag des Schulgelds pro Semester und der
 verschiedenen Kosten fest.
 
-7. Abschnitt: Praktikumslehrpersonen
+7. Abschnitt:
+
+Praktikumslehrpersonen
+
 Art. 34
 Ausbildung
 1
 Die
 PH-VS
 evaluiert
-rege lmässig
+regelmässig
 die
 Bedürfnisse
 an
@@ -457,9 +482,7 @@ b) grundsätzlich mindestens über eine 5-jährige Berufserfahrung verfügen.
 Das Aufnahmeverfahren für die Ausbildung erfordert die Einwilligung der
 Direktion der betreffenden Schule/Institution und die Stellungnahme des
 Inspektors.
-
-419.107
--9Art. 36
+Art. 36
 Auftrag
 1
 Für ihre Tätigkeit werden die Praktikumslehrpersonen von der PH-VS
@@ -471,7 +494,9 @@ werden im Studienreglement jedes Studiengangs beschrieben.
 3
 Über ihren Evaluations- und Bildungsauftrag in der Praxis hinaus können
 Praktikumslehrpersonen als Experten in den verschiedenen Teilen der
-Schlussevaluation beigezogen werden.
+
+419.107
+-9Schlussevaluation beigezogen werden.
 Art. 37
 Ausbildungskosten
 Die Kosten der Ausbildung der Praktikumslehrpersonen, die von der PH-VS
@@ -506,7 +531,10 @@ anstellenden Schulen und den Schulen, die Praktikanten aufnehmen, werden
 vom Departement entsprechend den Bestimmungen über die
 Reiseentschädigungen übernommen.
 
-8. Abschnitt: Schlussbestimmungen
+8. Abschnitt:
+
+Schlussbestimmungen
+
 Art. 41
 Streitigkeiten
 1
@@ -515,11 +543,11 @@ werden vom Staatsrat entschieden.
 2
 Das Beschwerdeverfahren richtet sich nach dem Gesetz über das
 Verwaltungsverfahren und die Verwaltungsrechtspflege.
-
-419.107
-- 10 Art. 42
+Art. 42
 Inkrafttreten
 Diese Verordnung wird im Amtsblatt veröffentlicht, und tritt rückwirkend auf
 den 1. März 2008 in Kraft.
 Der Präsident des Staatsrats: Jean-Michel Cina
 Der Staatskanzler: Henri v. Roten
+
+Powered by TCPDF (www.tcpdf.org)
