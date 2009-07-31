@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "631.1"
 title: "Gesetz über die Rechte am Wasser"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/65085/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/65087/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12588"
 format: "pdf"
 ---
@@ -203,18 +203,19 @@ Art. 13
 
 1 Für die Korrektion bestehender und die Erstellung neuer öffentlicher Gewässer sind zuständig:
 
-1.
-
-der Kanton für die Engelbergeraa und die Einmündung von Steinibach und Buoholzbach;
-
+1. 18
 2.
+
+der Kanton für die Engelbergeraa und die Einmündung von Steinibach (Dallenwil) und Buoholzbach;
 
 die Gemeinden für alle übrigen öffentlichen Gewässer.
 
 2 Mit Bewilligung des Regierungsrates können an Stelle der Gemeinden Bodenverbesserungsgenossenschaften oder
 Private öffentliche Gewässer korrektionieren oder neu anlegen.
 3 Projektierung und Durchführung von Wasserbauarbeiten durch Gemeinden, Bodenverbesserungsgenossenschaften
-oder Private haben im Einvernehmen mit der zuständigen Direktion zu erfolgen.
+oder Private haben im Einvernehmen mit den für Wasserbau und Gewässerschutz zuständigen Direktionen zu erfolgen.
+
+18
 
 Art. 14
 
@@ -265,6 +266,13 @@ Private Gewässer, Bewilligungspflicht
 Die Korrektion bestehender und die Erstellung neuer privater Gewässer, die Einfluss auf das Einzugsgebiet, die
 Wasserführung oder die Wasserstandsverhältnisse öffentlicher Gewässer ausüben, bedürfen der Bewilligung des
 Regierungsrates.
+Art. 18a
+
+Gewässerraum 18
+
+1 Bei der Verbauung oder der Korrektion eines Gewässers ist der Gewässerraum im Rahmen des Bauprojektes
+festzulegen.
+
 3.
 
 Gewässerunterhalt
@@ -279,6 +287,7 @@ Unterhaltspflicht 10
 ganz oder zum Teil korrektioniert worden sind.
 3 Die übrigen öffentlichen Gewässer sind durch die Eigentümer und Inhaber von Baurechten der anstossenden
 Grundstücke zu unterhalten.
+
 4 Geschiebeablagerungen von Bächen bei ihren Einmündungen in den Vierwaldstättersee sowie Verschlammungen
 und Verkrautungen im Bereich der Bacheinmündungen sind vom Kanton auf seine Kosten zu entfernen, soweit sie sich
 auf Seegebiet befinden und den ungehinderten Wasserablauf der Bäche beeinträchtigen.
@@ -380,9 +389,10 @@ Pumpspeicherzwecken, Kühlzwecken oder zur Gewinnung von Wärme (Wärmepumpen) v
 7.
 
 die Errichtung und der Betrieb von Anlagen für Nutzungsarten, die bei Erlass dieses Gesetzes nicht bekannt sind.
-2 Für geringfügige oder vorübergehende Nutzungen kann anstelle der Verleihung auf Zusehen hin eine Bewilligung
 
+2 Für geringfügige oder vorübergehende Nutzungen kann anstelle der Verleihung auf Zusehen hin eine Bewilligung
 erteilt werden.
+
 Art. 27
 
 b) Änderungen
@@ -397,9 +407,9 @@ Art. 28
 3. Bewilligungspflichtige Nutzungen
 
 Der Bewilligung des Regierungsrates bedürfen insbesondere:
-1. 11
+1.
 
-...
+... 11
 
 2.
 
@@ -424,15 +434,15 @@ wird;
 
 4.
 
-die Entnahme von Material aus dem Gebiet öffentlicher Grundwasservorkommen;
+... 18
 
 5.
 
-die Ablagerung von Material in öffentlichen Gewässern oder auf Gebiet mit öffentlichen Grundwasservorkommen;
+... 18
 
 6.
 
-das Eindecken öffentlicher Gewässer;
+... 18
 
 7.
 
@@ -472,6 +482,7 @@ Veröffentlichung des Verleihungsgesuches 11
 
 1 Das Verleihungsgesuch ist durch die zuständige Direktion zusammen mit den Beilagen in den betroffenen
 Gemeinden während 20 Tagen öffentlich aufzulegen.
+
 2 Die Auflage ist durch die zuständige Direktion im Amtsblatt zu veröffentlichen mit der Aufforderung, allfällige
 Einsprachen wegen Verletzung öffentlicher oder privater Interessen binnen der Auflagefrist bei der zuständigen Direktion
 einzureichen.
@@ -549,11 +560,11 @@ Art. 39
 
 1 Die Verleihungsdauer beträgt, von der Eröffnung des Betriebes an gerechnet, für Wasserkraftnutzungen und
 Pumpspeicherwerke höchstens 80 Jahre, für andere Nutzungsarten höchstens 20 Jahre.
+
 2 Der Regierungsrat kann eine Verleihung auf Gesuch hin erneuern, wenn vom Heimfall nicht Gebrauch gemacht wird
 und keine Gründe des öffentlichen Wohls entgegenstehen; das Gesuch für die Erneuerung ist für Wasserkraftanlagen
 mindestens drei Jahre, für die übrigen Nutzungsarten mindestens ein Jahr vor Ablauf der Verleihungsdauer
 einzureichen.
-
 3 Die Gemeinden besitzen nebst dem Anspruch gemäss Art. 58 Abs. 2 des Bundesgesetzes über die Nutzbarmachung
 der Wasserkräfte einen Rechtsanspruch auf die Erneuerung einer Verleihung für die öffentliche Wasserversorgung,
 sofern keine übergeordneten Gründe des öffentlichen Wohls entgegenstehen.
@@ -589,15 +600,16 @@ Art. 43
 Enteignungsrecht
 
 1 Die Erteilung des Enteignungsrechtes für die Wasserkraftnutzungen richtet sich nach Art. 46 und 47 des
+
 Bundesgesetzes über die Nutzbarmachung der Wasserkräfte 5 ; der Regierungsrat kann auch für andere
 Wassernutzungen dem Beliehenen das Enteignungsrecht gewähren, wenn dies im unbestreitbaren öffentlichen
 Interesse liegt.
 2 Das Enteignungsrecht umfasst den Erwerb der zum Bau, zur Änderung oder Erweiterung der Nutzungsanlage
 nötigen Grundstücke und dinglichen Rechte sowie der entgegenstehenden privaten und öffentlichen Nutzungsrechte.
 3 Soweit nicht eidgenössische Enteignungsvorschriften anzuwenden sind, richtet sich die Enteignung nach dem
+
 kantonalen Recht; Art. 10 und 18 des Bundesgesetzes vom 20. Juni 1930 über die Enteignung 6 finden als kantonales
 Recht Anwendung.
-
 3.
 
 Bewilligung von Wassernutzungsrechten
@@ -626,6 +638,7 @@ Art. 46
 Bewilligung
 
 Aus Gründen des öffentlichen Wohls kann die Bewilligung verweigert, befristet oder an sichernde Bedingungen und
+
 Auflagen geknüpft oder jederzeit entschädigungslos widerrufen werden.
 4.
 
@@ -636,7 +649,6 @@ Art. 47
 Auflage der Baupläne 11
 
 1 Nach erfolgter Erteilung der Verleihung sind der zuständigen Direktion die Baupläne für die Anlagen zur Nutzung der
-
 Wasserkraft einzureichen; das Baubewilligungsverfahren gemäss dem Baugesetz 7 bleibt vorbehalten.
 2 Die Baupläne sind durch die zuständige Direktion während 20 Tagen in den betroffenen Gemeinden öffentlich
 aufzulegen; die Auflage ist im Amtsblatt zu veröffentlichen mit dem Hinweis, dass während der Auflage bei der
@@ -790,6 +802,7 @@ Bereinigung der Wasserrechte
 
 1 Der Landrat erlässt die nähern Vorschriften über die Führung des Wasserrechts- und Grundwasserverzeichnisses
 sowie über die Bereinigung der Wasserrechte.
+
 2 Er hat für die Feststellung der bestehenden Rechte und Anlagen das Aufgebotsverfahren vorzusehen, mit der
 Wirkung, dass nicht angemeldete und nicht nachgewiesene Rechte untergehen; Wassernutzungsanlagen, für die schon
 bisher eine Wasserwerksteuer entrichtet wurde, gelten im Rahmen der besteuerten Leistung als angemeldet und
@@ -868,6 +881,7 @@ Art. 67
 1 Der Inhaber der Wasserversorgung kann einem Bauherrn, der ausserhalb des engern Baugebietes baut, die
 Anschlussstelle, die Leitungsführung sowie die Beschaffenheit und den Querschnitt der Wasserzuleitung vorschreiben
 und dabei die Möglichkeit weiterer Anschlüsse berücksichtigen.
+
 2 Er kann die Wasserzuleitung auch selber erstellen und vom Grundeigentümer oder Inhaber eines Baurechtes nach
 seinem Ermessen einen Beitrag bis zu den gesamten Kosten erheben; zwischen dem Inhaber der Wasserversorgung
 und dem Bauherrn ist die Vornahme weiterer Anschlüsse an solche Wasserzuleitungen vertraglich zu regeln.
@@ -894,8 +908,10 @@ Für die öffentlichen Wasserversorgungen haben die Gemeinden ein Reglement zu e
 
 Schiffahrt
 
-Art. 71 – 73 ... 14
+Art. 71 –73
 V.
+
+... 14
 
 FINANZIELLE BESTIMMUNGEN
 
@@ -956,6 +972,7 @@ b) übrige öffentliche Gewässer
 
 1 Die Kosten des gemäss Art. 19 Abs. 1 durch die Gemeinden zu besorgenden Unterhalts der öffentlichen Gewässer
 sind durch den Regierungsrat auf die Gemeinden zu verteilen, die daraus Nutzen ziehen.
+
 2 ... 10
 
 Art. 78
@@ -964,7 +981,6 @@ Beitragsberechtigte Wasserbaukosten 15
 
 Für die Korrektion bestehender und die Erstellung neuer öffentlicher Gewässer sind die Projektierung, der Landerwerb,
 die Bauleitung, die Bauausführung und die Anpassungsarbeiten beitragsberechtigt.
-
 Art. 79
 
 ... 15
@@ -1042,6 +1058,7 @@ Art. 88
 
 Widerhandlungen gegen Bestimmungen dieses Gesetzes und der sich darauf stützenden Erlasse und Verfügungen
 werden mit Busse 16 bestraft.
+
 Art. 89
 
 2. Verwaltungsmassnahmen
@@ -1049,7 +1066,6 @@ Art. 89
 Unabhängig von der Einleitung oder vom Ausgang eines Strafverfahrens kann der Regierungsrat den Fehlbaren zur
 Beseitigung der Anlage, zur Herstellung des früheren oder des vorgeschriebenen Zustandes und zur Nachzahlung der
 hinterzogenen Gebühren und Wasserzinse anhalten; nach erfolgter Mahnung und Fristansetzung kann der
-
 Regierungsrat auf Kosten des Widerhandelnden die nötigen Massnahmen zur Wiederherstellung des rechtsmässigen
 Zustandes treffen.
 Art. 90
@@ -1127,13 +1143,13 @@ Art. 97
 
 Bis zum Inkrafttreten der Gesetzgebung über das Verwaltungsgericht können Verfügungen und Entscheide des
 Regierungsrates beim Obergericht angefochten werden.
+
 Art. 97a
 
 7. Aufhebung der Spezialrechnung für die Korrektion der Engelbergeraa 10
 
 1 Die Spezialrechnung für die Engelbergeraa bezüglich der Wasserbau- und Gewässerunterhaltsarbeiten sowie die
 Perimeterbeiträge ist nicht mehr weiterzuführen; sie ist auf den 31. Dezember 1987 abzuschliessen.
-
 2 Das am 31. Dezember 1987 vorhandene Vermögen dieser Spezialrechnung ist für zusätzliche Abschreibungen auf
 den Investitionsbeiträgen für Wildbachverbauungen zu verwenden.
 
@@ -1279,3 +1295,7 @@ Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5;
 17
 
 Fassung gemäss Landratsbeschluss vom 24. Oktober 2007, A 2007, 1734, A 2008, 92; in Kraft seit 1. Januar 2008
+
+18
+
+Fassung gemäss Landratsbeschluss vom 1. April 2009, A 2009, 517, 1288; in Kraft seit 1. August 2009
