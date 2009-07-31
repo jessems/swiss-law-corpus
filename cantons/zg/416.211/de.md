@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "416.211"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/102052/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/102055/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19824"
 format: "pdf"
 ---
@@ -26,23 +26,22 @@ Stipendienstelle
 Die Stipendienstelle hat folgende Aufgaben:
 a) Beratung von Bewerbern oder ihrer gesetzlichen Vertreter;
 b) Bearbeitung der eingereichten Gesuche;
-c) …
-d) Rechnungsführung;
-e) …
-f) regelmässige Information der Öffentlichkeit über die Möglichkeiten der
-Gewährung von Beiträgen sowie die Termine für die Einreichung der Gesuche.
+c) Rechnungsführung;
+d) regelmässige Information der Öffentlichkeit über die Möglichkeiten der
+Gewährung von Beiträgen sowie die Termine für die Einreichung der
+Gesuche.
 § 34)
 GS 22, 501
 BGS 416.21
+3)
 Fassung gemäss Änderung vom 12. Dez. 2006 (GS 28, 937); in Kraft am 1. Jan. 2007.
 4)
 Aufgehoben durch Änderung vom 12. Dez. 2006.
 1)
 2)
-3)
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 416.211
 2. Abschnitt
@@ -82,11 +81,11 @@ Beitragsgewährung
 Beitragsbegrenzung
 1
 Ein Stipendium beträgt pro Jahr minimal Fr. 300.– und maximal
-Fr. 14 000.– für Ledige bzw. Fr. 20 000.– für Verheiratete, Personen in eingetragener Partnerschaft sowie Alleinstehende mit Kindern.3)
+Fr. 15 000.– für Ledige bzw. Fr. 21 000.– für Verheiratete, Personen in eingetragener Partnerschaft sowie Alleinstehende mit Kindern.3)
 Fassung gemäss Änderung vom 12. Dez. 2006 (GS 28, 937); in Kraft am 1. Jan. 2007.
 Fassung gemäss Änderung vom 24. Sept. 2002 (GS 27, 511); in Kraft am 1. Aug. 2002.
 3)
-Fassung gemäss Änderung vom 2. Okt. 2007 (GS 29, 349); in Kraft am 1. Jan. 2008.
+Fassung gemäss Änderung vom 7. Juli 2009 (GS 30, 223); in Kraft am 1. Aug. 2009.
 1)
 2)
 
@@ -139,7 +138,7 @@ Fassung gemäss Änderung vom 24. Sept. 2002 (GS 27, 511); in Kraft am 1. Aug. 2
 Fassung gemäss Änderung vom 12. Dez. 2006 (GS 28, 937); in Kraft am 1. Jan. 2007.
 
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 416.211
 5
@@ -206,8 +205,8 @@ Berechnungsgrundsätze
 Grundlagen
 Für die Berechnung des Ausbildungsbeitrages wird von folgenden Grundlagen ausgegangen:
 1. Bei ledigen Bewerbern in Erstausbildung oder Weiterbildung bis zum erfüllten 25. Altersjahr und bei Verheirateten bis zum erfüllten 25. Altersjahr
-100 %
 – Elterneinkommen
+100 %
 – Bewerbereinkommen
 während der Ausbildungszeit
 100 %
@@ -216,7 +215,7 @@ während der Ausbildungszeit
 Fassung gemäss Änderung vom 12. Dez. 2006 (GS 28, 937); in Kraft am 1. Jan. 2007.
 
 5
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 416.211
 – Einkommen des
@@ -327,7 +326,7 @@ Fassung gemäss Änderung vom 2. Okt. 2007 (GS 29, 349); in Kraft am 1. Jan. 200
 2)
 
 7
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 416.211
 § 13
@@ -338,13 +337,13 @@ bewertet:
 Ausgangsbasis beim Elterneinkommen ist das Total der Einkünfte, abzüglich Berufsauslagen bei unselbstständiger Erwerbstätigkeit, Schuldzinsen, Unterhaltsbeiträge und Rentenleistungen sowie Krankheits-, Unfall- oder Invaliditätskosten. Massgebend sind die Steuerfaktoren der
 letzten definitiv veranlagten Steuerperiode, die bei Beginn des jeweiligen
 Ausbildungsjahres höchstens zwei Jahre zurückliegt.1)
-Fr. 64 000.– werden mit 0 Punkten bewertet.
+Fr. 67 000.– werden mit 0 Punkten bewertet.2)
 Je Fr. 1000.– weniger ergeben 3 Pluspunkte (maximal 60 Punkte);
 je Fr. 1000.– mehr ergeben 2 Minuspunkte. Das Bewerbereinkommen sowie das Einkommen des Ehegatten eines Bewerbers wird nach den
 gegenwärtigen Verhältnissen in die Berechnung einbezogen. Je
 Fr. 1000.– ergeben 2 Minuspunkte. Bei Bewerbern nach § 12 Ziff. 2 und
 3 werden beim Elterneinkommen Pluspunkte nur dann berücksichtigt,
-wenn dieses ohne Freibetrag gemäss § 12 unter Fr. 64 000.– liegt.1)
+wenn dieses ohne Freibetrag gemäss § 12 unter Fr. 67 000.– liegt.2)
 2. Vermögen
 Ausgangsbasis beim Elternvermögen ist das Reinvermögen der letzten
 definitiv veranlagten Steuerperiode, die bei Beginn des jeweiligen Ausbildungsjahres höchstens zwei Jahre zurückliegt. Vom Elternvermögen
@@ -354,17 +353,18 @@ Jeder volle Teil von Fr. 5000.– des Restbetrages bis Fr. 300 000.– ergibt
 einen Minuspunkt; über Fr. 300 000.– ergibt jeder volle Teil von
 Fr. 5000.– zwei Minuspunkte.
 Das Bewerbervermögen sowie das Vermögen des Ehegatten eines Bewerbers wird nach den gegenwärtigen Verhältnissen in die Berechnung einbezogen. Jeder volle Teil von Fr. 5000.– ergibt einen Minuspunkt.
-3. Zahl der nicht erwerbstätigen Geschwister und Kinder des Bewerbers 2)
+3. Zahl der nicht erwerbstätigen Geschwister und Kinder des Bewerbers 3)
 Für das erste nicht erwerbstätige Geschwister werden 6 Pluspunkte angerechnet. Für jedes weitere wird progressiv je 1 Punkt dazugezählt, bis zum
 Maximum von 11 Punkten für das 6. Geschwister und für weitere Geschwister.
 
+Fassung gemäss Änderung vom 12. Dez. 2006 (GS 28, 937); in Kraft am 1. Jan. 2007.
+Fassung gemäss Änderung vom 7. Juli 2009 (GS 30, 223); in Kraft am 1. Aug. 2009.
+3)
+Fassung gemäss Änderung vom 23. Juni 1993 (GS 24, 247).
 1)
 2)
 
 8
-
-Fassung gemäss Änderung vom 12. Dez. 2006 (GS 28, 937); in Kraft am 1. Jan. 2007.
-Fassung gemäss Änderung vom 23. Juni 1993 (GS 24, 247).
 
 416.211
 Für das 1. Geschwister 6 Punkte
@@ -386,25 +386,25 @@ gerechnet.
 Für die ausgewiesenen Reisekosten wird pro Fr. 300.– 1 Pluspunkt
 gerechnet (maximal 6 Punkte). Für eine auswärtige Mittagsverpflegung in der Woche werden pro Ausbildungsjahr 2 Pluspunkte gewährt. Für jede weitere Mittagsverpflegung wird zusätzlich 1 Pluspunkt angerechnet (maximal 6 Punkte). Für Internatsaufenthalt wird
 pro Fr. 300.– 1 Pluspunkt gerechnet (maximal 30 Punkte). Auswärtiges Wohnen inkl. Verpflegung wird pauschal mit folgenden Punktebeträgen berücksichtigt:
-Kategorie A 138 Punkte
-Kategorie B 80 Punkte
-Kategorie C 51 Punkte
-Kategorie D 45 Punkte
+Kategorie A 150 Punkte
+Kategorie B 87 Punkte
+Kategorie C 55 Punkte
+Kategorie D 49 Punkte3)
 Verheiratete Bewerber oder in eingetragener Partnerschaft lebende
-Bewerber mit Kindern oder alleinstehende Bewerber mit Kindern erhalten einen Zuschlag von 10 Punkten.3)
+Bewerber mit Kindern oder alleinstehende Bewerber mit Kindern erhalten einen Zuschlag von 10 Punkten.4)
 Die Punkte für auswärtiges Wohnen werden nur gewährt, wenn sie
-nachgewiesen sind. Bei verheirateten oder in eingetragener Partnerschaft lebenden Bewerbern werden sie nur einmal berücksichtigt.3)
-
-1)
-2)
-3)
-
+nachgewiesen sind. Bei verheirateten oder in eingetragener Partnerschaft lebenden Bewerbern werden sie nur einmal berücksichtigt.4)
 Fassung gemäss Änderung vom 27. Aug. 1991 (GS 23, 777)
 Fassung gemäss Änderung vom 23. April 2002 (GS 27, 369); in Kraft am 1. Aug. 2002.
+3)
+Fassung gemäss Änderung vom 7. Juli 2009 (GS 30, 223); in Kraft am 1. Aug. 2009.
+4)
 Fassung gemäss Änderung vom 2. Okt. 2007 (GS 29, 349); in Kraft am 1. Jan. 2008.
+1)
+2)
 
 9
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 416.211
 § 141)
