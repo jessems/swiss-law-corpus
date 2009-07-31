@@ -1,474 +1,464 @@
 ---
 jurisdiction: "ZH"
 number: "415.413"
-title: "Promotionsordnung der Rechtswissenschaftlichen Fakultät der Universität Zürich"
+title: "Verordnung über die Promotion zur Doktorin / zum Doktor der Rechtswissenschaft (Dr. iur.) an der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/127860/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/127862/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22807"
 format: "pdf"
 ---
 
-Promotionsordnung der Rechtswissenschaftlichen Fakultät
+Doktorin/Doktor der Rechtswissenschaft (Dr. iur.)
 
 415.413
 
-Promotionsordnung
-der Rechtswissenschaftlichen Fakultät
-der Universität Zürich
-(vom 30. August 1994)1
-A. Allgemeine Bestimmungen
-§ 1. Die Rechtswissenschaftliche Fakultät verleiht den Grad
-einer Doktorin und eines Doktors der Rechtswissenschaft und den
-Grad einer Lizenziatin und eines Lizenziaten der Rechtswissenschaft
-nach den folgenden Vorschriften.
-§ 2. Die Zulassung zum Lizenziat und zum Doktorat setzt ein
-rechtswissenschaftliches Studium an einer Universität voraus, das den
-reglementarischen Anforderungen der jeweils besuchten Fakultät zu
-genügen hat.
-Wer an der Rechtswissenschaftlichen Fakultät der Universität
-Zürich oder an einer anderen Rechtsfakultät wegen Nichtbestehens
-von Prüfungen oder Nichteinhaltung von Prüfungsfristen endgültig
-abgewiesen worden ist, wird weder zum Lizenziat noch zum Doktorat
-zugelassen.
-§ 3. Anmeldungen zu den Lizenziatsprüfungen und zum Doktorat haben persönlich auf dem Dekanatssekretariat zu erfolgen. Sie
-setzen die Immatrikulation im Semester der Anmeldung voraus.
-Jede Anmeldung ist verbindlich. Die Verschiebung einer Prüfung
-wird nur beim Vorliegen zwingender, unvorhersehbarer und unabwendbarer Gründe, insbesondere bei Erkrankung, bewilligt.
-Wer eine Prüfung aus solchen Gründen nicht ablegen kann, hat
-dem Dekanatssekretariat unverzüglich ein begründetes Verschiebungsgesuch zusammen mit einer entsprechenden Bestätigung (insbesondere ärztliches Zeugnis) einzureichen.
-Eine Prüfung, zu der jemand nicht erscheint, ohne dass die Voraussetzungen von Abs. 2 und 3 erfüllt sind, gilt als nicht bestanden und
-bleibt ohne Notenpunkt.
-Die Geltendmachung von Verschiebungsgründen, die sich auf eine
-bereits abgelegte Prüfung beziehen, ist ausgeschlossen, sofern sie für
-die Kandidatin oder den Kandidaten vor bzw. während der Prüfung
-erkennbar waren.
+Verordnung
+über die Promotion zur Doktorin / zum Doktor
+der Rechtswissenschaft (Dr. iur.) an der Rechtswissenschaftlichen Fakultät der Universität Zürich
+(Promotionsverordnung)
+(vom 25. Mai 2009)1
+Der Universitätsrat beschliesst:
 
-1. 10. 05 - 50
+1. Teil: Allgemeine Bestimmungen
+1. Abschnitt: Grundlagen
+§ 1. 1 Die Promotionsverordnung regelt das Doktorat der Rechts- Anwendungsbereich
+wissenschaftlichen Fakultät der Universität Zürich.
+2 Besondere Regelungen aus Vereinbarungen mit anderen Fakultäten bleiben vorbehalten.
+§ 2. 1 Die nähere Ausgestaltung der Doktoratsprogramme gemäss Ergänzende
+Bestimmungen
+§ 4 Abs. 2 erfolgt in den hierzu erlassenen Doktoratsordnungen.
+2 Für Fragen, die in dieser Promotionsverordnung und in den Doktoratsordnungen nicht geregelt sind, gilt die Rahmenordnung für das
+Studium in den Bachelor- und Master-Studiengängen an der Rechtswissenschaftlichen Fakultät der Universität Zürich sowie die Studienordnung Master of Law sinngemäss.
+3 Über Fragen, die auch dort nicht geregelt sind, beschliesst die
+Fakultätsversammlung.
+4 Die Dekanin oder der Dekan entscheidet im Einzelfall.
+§ 3. 1 Auf der Website der Rechtswissenschaftlichen Fakultät Mitteilungen
+werden für jedes Semester das kommentierte Vorlesungsverzeichnis
+(Web VVZ) sowie für das Doktorat wesentliche Mitteilungen publiziert.
+2 Informationen, welche das Doktorat betreffen, werden den Doktorierenden zudem über ein persönliches UniAccess-Konto zugesandt,
+welches mit der Immatrikulation eröffnet wird. Die Informationen gelten als zugegangen, sobald sie von der UniAccess-Mailbox abrufbar
+sind.
+
+1. 7. 09 - 65
 
 1
 
 415.413
 
-Promotionsordnung der Rechtswissenschaftlichen Fakultät
+Doktorin/Doktor der Rechtswissenschaft (Dr. iur.)
 
-§ 4. Die vorgeschriebenen Anmeldefristen sind verbindlich.
-Fristen werden auf schriftliches Gesuch hin erstreckt, sofern zwingende, unvorhersehbare und unabwendbare Gründe nachgewiesen sind.
-§ 5. Die Fakultät entscheidet auf Antrag des zuständigen Fakultätsmitglieds über die Bewertung der Prüfungen und der Dissertation.
-Die Prüfungsleistungen werden mit den Noten 1–6 bewertet.
-Halbe Noten sind zulässig. Noten unter 4 sind ungenügend.
-§ 6. Bei Prüfungsbetrug, insbesondere wenn jemand unerlaubte
-Hilfsmittel verwendet, sich während einer Klausur unerlaubterweise
-unterhält, die Dissertation nicht selbstständig verfasst hat oder die
-Zulassung gestützt auf unrichtige oder unvollständige Angaben erschlichen hat, erklärt die Fakultät den entsprechenden Teil des Lizenziats oder das Doktorat für nicht bestanden und annulliert allenfalls
-bereits ausgestellte Prüfungsausweise.
-§ 7. Die Ernennung zur Doktorin, zum Doktor, zur Lizenziatin
-oder zum Lizenziaten wird durch ein Diplom verurkundet.
-Das Diplom wird in deutscher Sprache abgefasst und mit den
-Siegeln der Universität und der Fakultät sowie den Unterschriften des
-Rektors und des Dekans versehen.
-Die Führung des Doktortitels vor der Aushändigung des Diploms
-ist untersagt.
-§ 8. Die in der Promotionsordnung nicht geregelten Prüfungsund Zulassungsfragen, insbesondere über die genügenden Leistungen
-in den Lehrveranstaltungen und die Anrechnung von Studien und
-Prüfungen an anderen Fakultäten, werden durch Bestimmungen der
-Fakultätsversammlung geordnet.
-Die nach der Promotionsordnung und den Bestimmungen der
-Fakultätsversammlung zu treffenden Einzelfallentscheidungen werden
-vom Dekanat gefällt, soweit diese Kompetenz nicht einem anderen
-Organ übertragen ist.
-§ 9. Wichtige Mitteilungen der Rechtswissenschaftlichen Fakultät werden in Merkblättern oder in periodisch erscheinenden Publikationsorganen der Fakultät veröffentlicht.
-Die Einwendung, dass jemand den Inhalt des jeweils aktuellen
-Publikationsorgans oder der gültigen Merkblätter nicht gekannt habe,
-ist ausgeschlossen.
+3 Die Einwendung, dass jemand den Inhalt einer zugestellten
+E-Mail beziehungsweise des vom Dekanat bezeichneten Publikationsorgans oder der gültigen Merkblätter nicht gekannt habe, ist ausgeschlossen.
+
+2. Abschnitt: Arten, Aufbau und Ziele des Doktorats
+Arten des
+Doktorats
+
+§ 4. 1 Die Rechtswissenschaftliche Fakultät bietet das allgemeine
+Doktorat und Doktoratsprogramme an.
+2 Bei den Doktoratsprogrammen wird unterschieden zwischen
+a. dem Doktoratsprogramm der Rechtswissenschaftlichen Fakultät
+(RWF) und
+b. den fakultätsübergreifenden Doktoratsprogrammen.
+
+Aufbau des
+Doktorats
+
+§ 5. 1 Das allgemeine Doktorat umfasst:
+a. das Verfassen einer Dissertation gemäss § 18,
+b. den Besuch von mindestens zwei Kolloquien gemäss § 24 im Umfang von mindestens 12 Kreditpunkten.
+2 Die Doktoratsprogramme umfassen:
+a. das Verfassen einer Dissertation gemäss § 18,
+b. Module gemäss § 23 im Umfang von mindestens 30 Kreditpunkten.
+3 Für die fakultätsübergreifenden Doktoratsprogramme können
+die Doktoratsordnungen weitere Anforderungen vorsehen.
+
+Ziele des
+Doktorats
+
+§ 6. 1 Die Dissertation soll einen selbstständigen Beitrag zur Forschung leisten.
+2 Das Doktoratsprogramm RWF zielt darüber hinaus auf die Vermittlung der Kompetenzen für eine Tätigkeit in Forschung und Lehre.
+Dabei sollen im Hinblick auf eine allfällige akademische Karriere auch
+didaktische Kompetenzen vermittelt und gefördert werden.
+3 Die Ziele der fakultätsübergreifenden Doktoratsprogramme
+werden in den jeweiligen Doktoratsordnungen festgelegt.
+
+3. Abschnitt: Organisation und Durchführung
+Allgemeines
+Doktorat
+
+§ 7. Die Organisation und Durchführung des allgemeinen Doktorats erfolgt durch die Fakultätsorgane.
 
 2
 
-Promotionsordnung der Rechtswissenschaftlichen Fakultät
+Doktorin/Doktor der Rechtswissenschaft (Dr. iur.)
 
 415.413
 
-B. Lizenziat
-1. Erster Teil der Lizenziatsprüfungen
-§ 10. Die Zulassung zum ersten Teil der Lizenziatsprüfungen
-setzt ein Rechtsstudium gemäss § 2 von mindestens drei Semestern
-voraus, davon mindestens eines an der Rechtswissenschaftlichen Fakultät der Universität Zürich.
-§ 11. Bei der Anmeldung sind einzureichen:
-1. das Anmeldeformular;
-2. das Testatheft;
-3. die Ausweise über genügende Leistungen in den Lehrveranstaltungen;
-4. . . .2
-§ 12. Abzulegen sind fünf dreistündige Klausuren in folgenden
-Fächern:
-1. Römisches Recht (Schwerpunkt Sachen- und Obligationenrecht);
-2. Privatrecht I;
-3. Strafrecht I;
-4. Öffentliches Recht I;
-5. Wirtschaftswissenschaft.
-§ 13. Die Prüfungsleistung ist ungenügend, wenn in den fünf
-Klausuren zusammen eine Notensumme von weniger als 20 Punkten
-erreicht wird oder wenn in zwei Klausuren Noten unter 4 auftreten,
-deren Summe weniger als 7 Punkte beträgt, oder wenn in mehr als zwei
-Klausuren Noten unter 4 auftreten.
-Ist die Prüfungsleistung ungenügend, so können die Klausuren
-gesamthaft am nächsten Prüfungstermin einmal wiederholt werden.
-Ist die Prüfungsleistung auch nach der Wiederholung ungenügend
-oder wurde eine fristgemässe Anmeldung zur Wiederholungsprüfung
-unterlassen, so erfolgt eine endgültige Abweisung.
-Wird der erste Teil der Lizenziatsprüfungen nicht innert fünf
-Jahren seit Prüfungsbeginn abgeschlossen, so erfolgt eine endgültige
-Abweisung.
+§ 8. 1 Die Organisation und Durchführung des Doktoratspro- Doktoratsprogramm RWF
+gramms RWF erfolgt durch die Fakultätsorgane.
+2 Für das Aufnahmeverfahren setzt der Fakultätsvorstand eine
+Aufnahmekommission ein.
+3 Für jede Doktorierende und jeden Doktorierenden ist nach
+Massgabe der Doktoratsordnung eine Promotionskommission zu bestimmen, welche die angemessene Betreuung der oder des Doktorierenden sicherstellt.
+§ 9. 1 Die an einem fakultätsübergreifenden Doktoratsprogramm Fakultätsbeteiligten Fakultäten bestimmen ein gemeinsames Organ, welchem übergreifende
+mindestens je ein Mitglied der beteiligten Fakultäten angehört und das Doktoratsprogramme
+den interfakultären Kontakt sicherstellt.
+2 Es können weitere Organe, insbesondere eine fakultäre Doktoratskommission sowie eine Koordinationsstelle, geschaffen werden,
+welche für die Planung, Umsetzung und Koordination des Doktoratsprogramms sowie für die Betreuung der Doktorierenden der Rechtswissenschaftlichen Fakultät zuständig sind.
+3 Die nähere Ausgestaltung der Organisation, des Doktoratsprogramms sowie der zu erbringenden Leistungsnachweise regelt die
+jeweilige Doktoratsordnung.
 
-1. 10. 05 - 50
+2. Teil: Zulassung zum Doktorat
+1. Abschnitt: Zulassung zum allgemeinen Doktorat
+§ 10. 1 Einen Anspruch auf Zulassung hat, wer den akademischen Absolventinnen
+Grad eines Master of Law oder eines Lizenziats der Rechtswissen- und Absolvender Universchaft der Universität Zürich mit dem Prädikat summa cum laude oder ten
+sität Zürich
+magna cum laude erlangt hat.
+2 Wer das in Absatz 1 genannte Prädikat nicht erreicht, wird zum
+Doktorat zugelassen, wenn sich ein Fakultätsmitglied bereit erklärt,
+die Betreuung zu übernehmen.
+§ 11. Personen, die den akademischen Grad eines Master of Law Absolventinnen
+oder eines Lizenziats der Rechtswissenschaft einer anderen Schweizer und Absolvenanderer
+Universität erlangt haben, werden zugelassen, wenn sich ein Fakultäts- ten
+Schweizer
+mitglied bereit erklärt, die Betreuung zu übernehmen.
+Universitäten
+
+1. 7. 09 - 65
 
 3
 
 415.413
 
-Promotionsordnung der Rechtswissenschaftlichen Fakultät
+Doktorin/Doktor der Rechtswissenschaft (Dr. iur.)
 
-II. Zweiter Teil der Lizenziatsprüfungen
-1. Im Allgemeinen
-§ 14. Die Zulassung zum zweiten Teil der Lizenziatsprüfungen
-setzt ein Rechtsstudium von mindestens sieben Semestern voraus, das
-zugleich den Anforderungen von § 2 dieses Reglements genügt.
-Mindestens drei Semester sind an der Rechtswissenschaftlichen
-Fakultät der Universität Zürich zu absolvieren.
-Die Anmeldung kann frühestens zwei Semester nach dem
-Bestehen des ersten Teils der Lizenziatsprüfungen erfolgen.
-§ 15. Bei der Anmeldung sind einzureichen:
-1. das Anmeldeformular;
-2. das Testatheft;
-3. die Ausweise über genügende Leistungen in den Lehrveranstaltungen;
-4. der Ausweis über den bestandenen ersten Teil der Lizenziatsprüfungen;
-5. . . .2
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
+Absolventinnen
+und Absolventen ausländischer Rechtsfakultäten
 
-§ 16. Geprüft werden folgende Fächer:
-Rechtsgeschichte;
-Privatrecht II;
-Handels- und Wirtschaftsrecht;
-Zivilprozessrecht und Schuldbetreibungs- und Konkursrecht;
-Strafrecht II und Strafprozessrecht;
-öffentliches Recht II;
-Wahlfach I;
-Wahlfach II;
-Wahlfach III.
+§ 12. 1 Absolventinnen und Absolventen, die den akademischen
+Grad eines Master of Law oder einen als gleichwertig anerkannten
+Abschluss gemäss § 41 lit. b der Verordnung über die Zulassung zum
+Studium an der Universität Zürich einer ausländischen Rechtsfakultät
+erlangt haben, werden zugelassen, wenn sich ein Fakultätsmitglied
+bereit erklärt, die Betreuung zu übernehmen.
+2 Die Zulassung kann an Bedingungen oder Auflagen geknüpft
+werden.
+3 Über die Zulassung entscheidet die Dekanin oder der Dekan.
 
-–
-–
-–
-–
-–
-–
-–
+Zulassung bei
+fachfremden
+Abschlüssen
 
-§ 17.6 Das Wahlfach I ist aus folgenden Fächern zu wählen:
-Internationales Privatrecht;
-Europarecht/Institutionen;
-Europäisches Wirtschaftsrecht;
-Völkerrecht;
-Internationales Steuerrecht;
-Kapitalmarktrecht;
-Bankrecht;
+§ 13. 1 Die Zulassung mit einem fachfremden universitären Masterabschluss, welcher von der Universität Zürich anerkannt wird, oder
+einer als gleichwertig anerkannten universitären Vorbildung ist im
+Einzelfall möglich. §§ 10–12 gelten sinngemäss. Es besteht kein Rechtsanspruch auf Zulassung.
+2 Die Zulassung kann an Bedingungen oder Auflagen geknüpft
+werden.
+3 Über die Zulassung entscheidet die Dekanin oder der Dekan.
+4 Weiterbildungsabschlüsse der Stufe Master of Advanced Studies
+und gleichwertiger Lehrgänge berechtigen nicht zur Zulassung zum
+Doktorat. Sie können jedoch beim Zulassungsentscheid berücksichtigt
+werden, sofern die Weiterbildung im Bereich der Rechtswissenschaft
+erfolgreich absolviert wurde.
+
+Verweigerung
+der Zulassung
+
+§ 14. Wer an der Rechtswissenschaftlichen Fakultät der Universität Zürich oder an einer anderen Rechtsfakultät wegen Nichtbestehens von Prüfungen oder Nichteinhaltung von Prüfungsfristen endgültig abgewiesen worden ist, wird zum Doktorat nicht zugelassen.
+
+Anmeldung
+
+§ 15. Die Anmeldung richtet sich nach der Verordnung über die
+Zulassung zum Studium an der Universität Zürich2.
+
+2. Abschnitt: Zulassung zu den Doktoratsprogrammen
+Zulassung
+
+§ 16. 1 Die Bestimmungen über die Zulassung zum allgemeinen
+Doktorat gelten sinngemäss. Es besteht jedoch kein Anspruch auf
+Zulassung.
+2 Es können Zulassungsbeschränkungen sowie Bedingungen und
+Auflagen vorgesehen werden.
 
 4
 
-Promotionsordnung der Rechtswissenschaftlichen Fakultät
+Doktorin/Doktor der Rechtswissenschaft (Dr. iur.)
 
 415.413
 
-–
-–
-–
-–
+§ 17. 1 Die Anmeldung richtet sich nach der Verordnung über die Anmeldung
+Zulassung zum Studium an der Universität Zürich2 und erfordert den
+Nachweis über die Aufnahme in ein Doktoratsprogramm.
+2 Das Aufnahmeverfahren wird in der jeweiligen Doktoratsordnung geregelt.
 
-Immaterialgüterrecht;
-Schweizerisches Wettbewerbs- und Kartellrecht;
-Arbeitsrecht;
-Privatversicherungsrecht.
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-Das Wahlfach II ist aus folgenden Fächern zu wählen:
-Internationales Privatrecht;
-Europarecht/Institutionen;
-Europäisches Wirtschaftsrecht;
-Völkerrecht;
-Steuerrecht;
-Internationales Steuerrecht
-Planungs-, Umwelt- und Baurecht;
-Sozialversicherungsrecht;
-Kriminologie;
-Kirchenrecht;
-Kantonales Staats- und Verwaltungsrecht (einschliesslich Gemeinderecht).
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-Das Wahlfach III ist aus folgenden Fächern zu wählen:
-Römisches-Gemeines Recht;
-Privatrechtsgeschichte (Institutionen);
-Privatrechtsvergleichung;
-Neuere Verfassungsgeschichte;
-Verfassungsvergleichung;
-Rechtsphilosophie;
-Rechtstheorie und Methodenlehre;
-Rechtsetzungslehre;
-Rechtssoziologie.
-
-§ 18. Dasselbe Fach darf nicht mehrmals gewählt werden.
-Folgende Fächer schliessen sich gegenseitig aus: Europarecht/
-Institutionen und Europäisches Wirtschaftsrecht; Steuerrecht und
-internationales Steuerrecht; Privatversicherungsrecht und Sozialversicherungsrecht.
-Eines der folgenden Fächer muss gewählt werden: Internationales
-Privatrecht, Europarecht/Institutionen, Europäisches Wirtschaftsrecht,
-Völkerrecht oder Internationales Steuerrecht.
-Die Bezeichnung der Wahlfächer erfolgt endgültig mit der Prüfungsanmeldung und gilt auch für eine allfällige Wiederholungsprüfung.
-1. 10. 05 - 50
+3. Teil: Dissertation
+§ 18. 1 Die Dissertation ist in Form einer Monografie zu verfas- Inhalt der
+sen. Kommentare werden nicht als Dissertation anerkannt. Im Übri- Dissertation
+gen gilt § 6 Abs. 1
+2 In begründeten Fällen kann auch eine bereits veröffentlichte
+Arbeit als Dissertation abgenommen werden; das gilt nicht für eine
+Arbeit, die bereits an einer anderen schweizerischen oder ausländischen Universität zum Zweck der Erlangung eines akademischen
+Grades eingereicht worden ist.
+§ 19. Die Dissertation ist in deutscher Sprache zu verfassen. Die Sprache der
+hauptverantwortliche Betreuungsperson kann die Abfassung in fran- Dissertation
+zösischer, italienischer oder englischer Sprache bewilligen, die Fakultätsversammlung die Abfassung in einer anderen Sprache.
+§ 20. 1 Mit der Einreichung der Dissertation bestätigt die oder der Unlauteres
+Doktorierende, dass sie oder er die Arbeit selbstständig verfasst hat. Verhalten
+Die mehr oder weniger wörtliche Übernahme von Texten aus Schriften anderer Autorinnen oder Autoren ohne Quellenangabe (Plagiat)
+ist unzulässig. Solche Dissertationen werden als ungenügend abgewiesen.
+2 Disziplinarische Massnahmen wegen unlauterem Verhalten bleiben vorbehalten.
+§ 21. 1 Zur hauptverantwortlichen Betreuung von Doktorieren- Betreuung der
+den sind die Professorinnen und Professoren, die Emeritae und Eme- Doktorierenden
+riti sowie die Privatdozentinnen und -dozenten der Rechtswissenschaftlichen Fakultät berechtigt.
+2 Wird die Dissertation durch eine Privatdozentin oder einen Privatdozenten betreut, wirkt stets ein Fakultätsmitglied als weitere Betreuungsperson mit.
+3 Beim allgemeinen Doktorat gilt der Grundsatz der Einzelbetreuung. Auf Antrag des oder der Doktorierenden und mit Zustimmung der hauptverantwortlichen Betreuungsperson wird eine weitere
+Betreuungsperson beigezogen. Der Antrag muss beim Dekanat eingereicht werden.
+1. 7. 09 - 65
 
 5
 
 415.413
 
-Promotionsordnung der Rechtswissenschaftlichen Fakultät
+Doktorin/Doktor der Rechtswissenschaft (Dr. iur.)
 
-§ 19. Wird der zweite Teil der Lizenziatsprüfungen nicht innert
-fünf Jahren seit seinem Beginn abgeschlossen, so erfolgt eine endgültige Abweisung.
+4 Wird die Dissertation im Rahmen eines Doktoratsprogramms
+verfasst, ist sie in jedem Fall von mindestens einer weiteren Person
+mitzubetreuen. Die hauptverantwortliche Betreuungsperson muss ein
+Mitglied der Rechtswissenschaftlichen Fakultät sein.
 
-2. Klausuren
-§ 20. Drei Prüfungen finden in Form von fünfstündigen Klausuren statt. Die erste Klausur ist aus den Fächern von § 16 Ziffern 1–3,
-die zweite Klausur aus den Fächern von § 16 Ziffern 4–6 und die dritte
-Klausur aus den Fächern von § 16 Ziffern 1–6 zu wählen.
-Die Bezeichnung der Klausurfächer erfolgt endgültig mit der Prüfungsanmeldung und gilt auch für eine allfällige Wiederholungsprüfung.
-Dasselbe Fach kann nicht mehrmals gewählt werden.
-§ 21. Die Prüfungsleistung ist ungenügend, wenn in den drei
-Klausuren zusammen eine Notensumme von weniger als 12 Punkten
-erreicht wird oder wenn in zwei Klausuren Noten unter 4 auftreten.
-Ist die Prüfungsleistung ungenügend, so können die Klausuren
-gesamthaft am nächsten Prüfungstermin einmal wiederholt werden.
-Ist die Prüfungsleistung auch nach der Wiederholung ungenügend
-oder wurde eine fristgemässe Anmeldung zur Wiederholungsprüfung
-unterlassen, so erfolgt eine endgültige Abweisung.
+Doktoratsvereinbarung
 
-3. Mündliche Prüfungen
-§ 22. Nach dem Bestehen der Klausuren finden in den verbleibenden Fächern mündliche Prüfungen von mindestens 15 Minuten statt.
-Die mündlichen Prüfungen müssen an dem Termin abgelegt werden, der ein halbes Jahr nach den bestandenen Klausuren stattfindet.
-Alle mündlichen Prüfungen werden in Anwesenheit einer Person
-abgenommen, die mindestens die Lizenziatsprüfung bestanden hat.
-§ 23. Die Prüfungsleistung ist ungenügend, wenn in den sechs
-Fächern zusammen eine Notensumme von weniger als 24 Punkten
-erreicht wird oder wenn in zwei Fächern Noten unter 4 auftreten,
-deren Summe weniger als 7 Punkte beträgt oder wenn in mehr als zwei
-Fächern Noten unter 4 auftreten.
-Ist die Prüfungsleistung ungenügend, so können die mündlichen
-Prüfungen gesamthaft am nächsten Prüfungstermin einmal wiederholt
+§ 22. 1 Die Betreuungspersonen beziehungsweise die Promotionskommission und die oder der Doktorierende einigen sich in einer
+schriftlichen Vereinbarung im Sinne eines Hilfs- und Orientierungsinstruments über die Ziele, den Ablauf, die Zeitspanne, Art und Umfang der Betreuung sowie die weiteren Rahmenbedingungen des Doktorats.
+2 Die Doktoratsvereinbarung gibt zudem Auskunft über die Modulwahl, die Anforderungen an die zu erbringenden Leistungsnachweise sowie die Anzahl Kreditpunkte, welche dafür vergeben werden.
+3 Die Doktoratsvereinbarung kann an veränderte Umstände angepasst werden.
+
+4. Teil: Curriculum der Doktoratsprogramme
+1. Abschnitt: Module
+Gliederung
+
+§ 23. Die Doktoratsprogramme sind modular aufgebaut und umfassen:
+a. Module in Form von Kolloquien,
+b. weitere Module.
+
+Kolloquien
+
+§ 24. 1 Die Kolloquien dienen der wissenschaftlichen Auseinandersetzung mit der Dissertation.
+2 Jede Fachgruppe gewährleistet, dass die Doktorierenden, welche
+von einem ihrer Mitglieder oder einer ihrem Fachbereich zugewiesenen Person betreut werden, wenigstens einmal jährlich ein Kolloquium
+besuchen können. Kolloquien können von mehreren Mitgliedern der
+Fachgruppe gemeinsam oder von einem Mitglied allein durchgeführt
 werden.
+3 Die fakultätsübergreifenden Doktoratsprogramme können eigene
+Kolloquien vorsehen.
+
+Weitere Module
+
+§ 25. Die weiteren Module bestehen insbesondere aus Lehrveranstaltungen, Tagungen, Kollegs, Workshops, Summer Schools, Mentoringprogrammen, Lehrleistungen, Praktika sowie universitären Weiterbildungsangeboten.
 
 6
 
-Promotionsordnung der Rechtswissenschaftlichen Fakultät
+Doktorin/Doktor der Rechtswissenschaft (Dr. iur.)
 
 415.413
 
-Ist die Prüfungsleistung auch nach der Wiederholung ungenügend
-oder wurde eine fristgemässe Anmeldung zur Wiederholungsprüfung
-unterlassen, so erfolgt eine endgültige Abweisung.
+2. Abschnitt: Leistungsnachweise
+§ 26. 1 Für jedes Modul muss ein Leistungsnachweis erbracht Arten von
+Leistungswerden.
+nachweisen
+2 Ein Leistungsnachweis besteht insbesondere aus einer mündlichen
+oder schriftlichen Prüfung, schriftlichen Hausarbeit, wissenschaftlichen
+Publikation, einem Referat, Bericht oder Protokoll, sofern es sich
+dabei um einen aktiven und überprüfbaren Beitrag handelt.
+3 Ein Leistungsnachweis kann ausnahmsweise gemeinschaftlich
+erbracht werden, sofern es sachlich geboten und der Beitrag jedes einzelnen Doktorierenden klar erkennbar ist.
+§ 27. 1 Bestandene Leistungsnachweise werden mit «bestanden Bewertung
+der Leistungs(pass)», nicht bestandene mit «nicht bestanden (fail)» bewertet.
+nachweise
+2 Für bestandene Leistungsnachweise werden die in den Doktoratsordnungen vorgesehenen Kreditpunkte vergeben.
+3 Für die Bewertung der Leistungsnachweise ist, wenn nichts anderes vereinbart wird, die für das Modul verantwortliche Person zuständig, ausnahmsweise die hauptverantwortliche Betreuungsperson.
+§ 28. Etwaige Wiederholungsregeln werden in den Doktorats- Wiederholungsregeln
+ordnungen aufgenommen.
+§ 29. Die Anrechnung von Leistungen und Kreditpunkten regeln Anrechnung
+von Leistungen
+die Doktoratsordnungen.
+und Kreditpunkten
 
-III. Gesamtergebnis der Lizenziatsprüfungen
-§ 24. Zur Ermittlung des Gesamtergebnisses der Lizenziatsprüfungen wird der Durchschnitt aus allen Einzelnoten des ersten und
-des zweiten Teils gebildet. Die Klausuren des zweiten Teils zählen
-doppelt, alle anderen Prüfungen einfach.
-Der Notendurchschnitt bestimmt das Prädikat wie folgt:
-über 5,6
-summa cum laude (vorzüglich)
-über 5 bis 5,6
-magna cum laude (sehr gut)
-über 4,4 bis 5
-cum laude (gut)
-4 bis 4,4
-rite (genügend)
+§ 30. Werden anlässlich der Erbringung eines Leistungsnach- Unlauteres
+weises unerlaubte Hilfsmittel mitgenommen oder verwendet oder Verhalten
+werden sonstige Unredlichkeiten begangen, so wird der betroffene
+Leistungsnachweis als nicht bestanden erklärt. Im Übrigen gelten die
+Bestimmungen von § 20 sinngemäss.
 
-C. Doktorat
-I. Ordentliche Promotion
-§ 25. Einen Anspruch auf Zulassung zum Doktorat hat, wer beim
-Lizenziat das Prädikat summa cum laude oder magna cum laude
-erreicht hat.
-Wer das Lizenziat mit einem anderen Prädikat abgeschlossen hat,
-wird zugelassen, sofern sich ein Fakultätsmitglied bereit erklärt, seine
-Betreuung zu übernehmen.
-§ 26. Wer an der Rechtswissenschaftlichen Fakultät der Universität Zürich oder an einer anderen Rechtsfakultät einmal eine nicht
-selbstständig verfasste Dissertation eingereicht hat, wird nicht mehr
-zum Doktorat zugelassen.
-1.
-2.
-3.
-4.
-5.
-
-§ 27. Bei der Anmeldung zum Doktorat sind einzureichen:
-das Anmeldeformular;
-ein Immatrikulationsausweis;
-der Ausweis über das bestandene Lizenziat;
-eine druckfertige Dissertation;
-. . .2
-§ 28. Es ist eine Dissertation in deutscher Sprache zu verfassen.
-
-1. 10. 05 - 50
+5. Teil: Abschluss des Doktorats
+§ 31. 1 Die Einreichung des Promotionsantrages setzt die Immat- Promotionsantrag
+rikulation im betreffenden Semester voraus.
+2 Sind alle Bedingungen gemäss der Promotionsverordnung sowie
+der Doktoratsordnung erfüllt, kann der Promotionsantrag beim Dekanat mit folgenden Unterlagen eingereicht werden:
+a. Anmeldeformular,
+b. Lebenslauf,
+1. 7. 09 - 65
 
 7
 
 415.413
 
-Promotionsordnung der Rechtswissenschaftlichen Fakultät
+Doktorin/Doktor der Rechtswissenschaft (Dr. iur.)
 
-Das für die Betreuung zuständige Fakultätsmitglied kann die
-Abfassung in französischer, italienischer oder englischer Sprache, die
-Fakultät kann die Abfassung in einer anderen Sprache bewilligen.
-§ 29. Die Dissertation soll den Nachweis gründlicher Kenntnisse,
-der Beherrschung wissenschaftlicher Arbeitsweise und eines selbstständigen Urteils erbringen. Sie soll in der Regel unter Fühlungnahme
-mit einem Mitglied der Fakultät verfasst werden.
-Die Dissertation ist in Maschinenschrift vorzulegen. Ausnahmsweise kann auch eine bereits im Druck veröffentlichte Arbeit als Dissertation angenommen werden.
-Eine Arbeit, die bereits an anderen schweizerischen oder ausländischen Hochschulen für die Erlangung eines akademischen Grades
-verwendet worden ist, kann nicht als Dissertation eingereicht werden.
-§ 30. Die Abnahme einer Dissertation, die ganz oder zum grossen Teil auf einem aus sprachlichen oder anderen Gründen von der
-Fakultät schwer nachprüfbaren Material beruht, kann nur auf besonderen Beschluss der Fakultät erfolgen.
-§ 31. Das mit dem Referat beauftragte Fakultätsmitglied stellt
-der Fakultät Antrag über die Abnahme der Dissertation.
-Falls das in der Dissertation behandelte Thema es erfordert, kann
-die Fakultät eine nicht ihrem Lehrkörper angehörige sachkundige Person mit der Begutachtung betrauen.
-§ 32. Die Dissertation wird mit den Prädikaten summa cum
-laude, magna cum laude, cum laude oder rite bewertet.
-Das Ergebnis des Lizenziats wird nicht mit berücksichtigt.
-§ 33. Die Dissertation ist mit dem von der Fakultät genehmigten
-Inhalt zu publizieren. Erweisen sich nach der Abnahme der Dissertation durch die Fakultät Nachführungen oder Ergänzungen des
-Textes als notwendig, so sind sie dem für das Referat zuständigen
-Fakultätsmitglied zur Genehmigung vorzulegen.4
-. . .5
-Der Kandidat oder die Kandidatin muss von der Dissertation
-Pflichtexemplare abliefern, die mit einem vom Dekanat genehmigten
-Titelblatt zu versehen sind. Auf der letzten Seite muss ein kurz gefasster Lebenslauf beigefügt werden.4
+c. Nachweis der Immatrikulation als Doktorierende oder Doktorierender an der Universität Zürich gemäss der Verordnung über die
+Zulassung zum Studium an der Universität Zürich,
+d. Nachweis über die erfolgreich erworbenen Kreditpunkte gemäss
+Doktoratsprogramm,
+e. Nachweis, dass allfällige Auflagen erfüllt sind.
+3 Gleichzeitig ist die Dissertation an die hauptverantwortliche Betreuungsperson zu übergeben.
+Abnahme der
+Dissertation
+
+§ 32. 1 Die Abnahme der Dissertation erfolgt durch die Fakultätsversammlung gestützt auf das Gutachten der hauptverantwortlichen
+Betreuungsperson gemäss § 21 sowie ein Zweitgutachten.
+2 Der Fakultätsvorstand bestimmt auf Vorschlag der oder des Doktorierenden sowie der hauptverantwortlichen Betreuungsperson den
+Zweitgutachter oder die Zweitgutachterin in der Regel aus dem Kreis
+der Fakultät; in besonderen Fällen können auch fakultätsexterne Personen beigezogen werden.
+3 Besteht gestützt auf § 21 eine Mehrfachbetreuung, so sind grundsätzlich die weiteren Betreuungspersonen bei der Auswahl der Zweitgutachterin oder des Zweitgutachters zu berücksichtigen.
+4 Die Ablieferung der Gutachten zuhanden der Fakultätsversammlung erfolgt in der Regel innert sechs Monaten nach Einreichung des
+Promotionsantrages.
+5 Wird die Dissertation nicht abgenommen, kann sie nicht noch einmal eingereicht werden.
+
+Prädikate
+
+§ 33. Vorzügliche und sehr gute Dissertationen werden wie folgt
+mit einem Prädikat bewertet:
+a. summa cum laude (vorzüglich),
+b. magna cum laude (sehr gut).
+
+Pflichtexemplare
+
+§ 34. 1 Innerhalb von zwei Jahren nach Abnahme der Dissertation
+sind der Zentralbibliothek der Universität Zürich die Pflichtexemplare
+abzuliefern. Das Dekanat kann diese Frist auf begründetes Gesuch
+verlängern. Wird die Frist erneut nicht eingehalten, so ist beim Dekanat eine Genehmigung zur Ablieferung der Pflichtexemplare einzuholen, die von der Aktualisierung der Dissertation abhängig gemacht
+werden kann. In begründeten Fällen kann die Fakultätsversammlung
+die endgültige Abweisung verfügen.
+2 Die Fakultätsversammlung erlässt ein Reglement, das die Zahl
+der abzuliefernden Pflichtexemplare, eine allfällige Internetpublikation
+sowie die Modalitäten der Veröffentlichung und Ablieferung regelt.
 
 8
 
-Promotionsordnung der Rechtswissenschaftlichen Fakultät
+Doktorin/Doktor der Rechtswissenschaft (Dr. iur.)
 
 415.413
 
-Die Pflichtexemplare sind innerhalb von zwei Jahren seit der
-Promotion abzuliefern. Das Dekanat kann diese Frist auf begründetes
-Gesuch verlängern. Wird die Frist nicht eingehalten, so ist vom Dekanat eine Genehmigung zur Ablieferung der Pflichtexemplare einzuholen, die von einer Aktualisierung der Dissertation abhängig gemacht werden kann. In begründeten Fällen kann die Fakultät die
-endgültige Abweisung verfügen.4
-Die Aushändigung des Diploms erfolgt erst nach Ablieferung der
-vorgeschriebenen Anzahl Pflichtexemplare.
-Die Fakultät erlässt ein Reglement, das die Zahl der Pflichtexemplare, die Internetpublikation sowie die Modalitäten der Veröffentlichung und Ablieferung regelt.3
-§ 34. Wer seine Dissertation auch noch in anderer Form als in
-derjenigen der Pflichtexemplare erscheinen lässt, ist verpflichtet:4
-1. die Publikation durch besonderen Vermerk als Abdruck der von
-der Rechtswissenschaftlichen Fakultät genehmigten Dissertation
-zu bezeichnen;
-2. jede Änderung gegenüber den Pflichtexemplaren, beispielsweise
-durch Bereinigung, Erweiterung oder Kürzung des Textes, Aufnahme eines Vorwortes oder Nachwortes, Einfügung von Illustrationen oder Neufassung des Titels, der Fakultät vor der Publikation
-zur Genehmigung zu unterbreiten.
-Vor der Promotion ist eine entsprechende Erklärung zu unterzeichnen.
-§ 35.4 Falls die Pflichtexemplare nicht genehmigte Abweichungen
-von dem durch die Rechtswissenschaftlichen Fakultät abgenommenen
-Text oder die anderen Publikationen nicht genehmigte Abweichungen
-von den Pflichtexemplaren aufweisen, kann der Kandidat oder die
-Kandidatin verpflichtet werden, innert anzusetzender Frist den rechtmässigen Zustand auf eigene Kosten herzustellen.
-§ 36. Die Fakultät kann den Druck nur eines Teils der Dissertation oder eines Auszuges gestatten.
+3 Die Dissertation ist mit dem von der Fakultätsversammlung
+genehmigten Inhalt zu publizieren. Erweisen sich nach der Abnahme
+der Dissertation durch die Fakultätsversammlung Nachführungen
+oder Ergänzungen des Textes als notwendig, so sind sie der hauptverantwortlichen Betreuungsperson zur Genehmigung vorzulegen.
 
-II. Ehrenpromotion
-§ 37. Für hervorragende Verdienste um Recht oder Rechtswissenschaft kann die Fakultät die Doktorwürde ehrenhalber verleihen.
+§ 35. 1 Die Rechtswissenschaftliche Fakultät verleiht nach erfolg- Doktortitel
+ter Abnahme der Dissertation den akademischen Grad einer Doktorin
+oder eines Doktors der Rechtswissenschaft. Der Titel lautet in abgekürzter Form «Dr. iur.».
+2 Dem Titel «Dr. iur.» entspricht die englische Übersetzung «PhD».
+3 Vor Aushändigung der Promotionsurkunde ist die Führung des
+Doktortitels untersagt, es kann jedoch der Titel «Dr. iur. des.» verwendet werden.
+4 Die Aushändigung der Promotionsurkunde erfolgt erst nach Ablieferung der vorgeschriebenen Anzahl Pflichtexemplare.
+§ 36. 1 Die Promotionsurkunde enthält den Titel sowie ein all- Promotionsfälliges Prädikat der Dissertation. Sie trägt überdies die Unterschriften urkunde
+der Dekanin oder des Dekans und der Rektorin oder des Rektors
+sowie das Siegel der Universität.
+2 Die Promotionsurkunde wird in deutscher Sprache abgefasst, auf
+Verlangen auch in einer anderen Landessprache. Es wird eine englische Übersetzung ausgestellt.
+§ 37. 1 Zu jeder Promotionsurkunde werden ein Diploma Supple- Diploma
+ment in deutscher und englischer Sprache mit Angaben über den Stu- Supplement
+Academic
+diengang (Diplomzusatz) sowie ein Academic Record (Zeugnis) aus- und
+Record
+gestellt.
+2 Der Academic Record enthält die Liste sämtlicher im betreffenden Studiengang erfolgreich absolvierten Module und die Anzahl
+Kreditpunkte. Bei Leistungsnachweisen, die nicht an der Universität
+Zürich erbracht worden sind, wird zusätzlich angegeben, an welcher
+Universität die Leistungsüberprüfung stattgefunden hat.
+§ 38. Stellt sich nach Verleihung des akademischen Grades her- Entzug des
+Doktortitels
+aus, dass
+a. die Zulassung zum Doktorat erschlichen worden ist oder
+b. ein unlauteres Verhalten im Sinne von §§ 20 und 30 vorliegt,
+wird dieser durch die Fakultätsversammlung aberkannt; allfällige Urkunden werden eingezogen.
 
-1. 10. 05 - 50
+1. 7. 09 - 65
 
 9
 
 415.413
 
-Promotionsordnung der Rechtswissenschaftlichen Fakultät
+Doktorin/Doktor der Rechtswissenschaft (Dr. iur.)
 
-§ 38. Der Antrag auf Ehrenpromotion muss von einem Fakultätsmitglied schriftlich beim Dekanat gestellt und begründet werden.
-Das Dekanat setzt die Fakultätsmitglieder von dem Antrag in
-Kenntnis. Die Fakultät entscheidet über den Antrag durch geheime
-Abstimmung. Erklären sich mehr als ein Fünftel der anwesenden
-Fakultätsmitglieder gegen die Ehrenpromotion, so ist der Antrag
-abgelehnt.
+6. Teil: Rechtsschutz
+Akteneinsicht
 
-D. Übergangsbestimmungen
-§ 39. Die vorliegende Promotionsordnung tritt auf Beginn des
-Wintersemesters 1994/95 in Kraft. Auf den gleichen Zeitpunkt wird die
-Promotionsordnung vom 4. Mai 1976 aufgehoben.
-Soweit Prüfungen nach diesem Datum noch nach alter Ordnung
-stattfinden, sind alle Bestimmungen der Promotionsordnung vom
-4. Mai 1976 auf sie anwendbar.
-§ 40. Die Zwischenprüfung nach alter Ordnung findet letztmals
-im Herbst 1995 statt, die Klausuren des ersten Teils der Lizenziatsprüfungen nach neuer Ordnung erstmals im Frühling 1996.
-Die Lizenziatsklausuren nach alter Ordnung finden letztmals im
-Dezember 1997 statt, die Klausuren des zweiten Teils der Lizenziatsprüfungen nach neuer Ordnung erstmals im Frühling 1998.
-Mündliche Lizenziatsprüfungen nach alter Ordnung finden letztmals im Juni und Juli 1998 statt, die mündlichen Lizenziatsprüfungen
-nach neuer Ordnung erstmals im Herbst 1998.
-§ 41. Wer das Lizenziat nach neuer Ordnung ablegt, aber die
-Zwischenprüfung nach alter Ordnung bestanden hat, dem sind die
-Klausuren des ersten Teils der Lizenziatsprüfungen nach neuer Ordnung erlassen.
-Wer das Lizenziat nach neuer Ordnung abschliesst, aber Klausuren
-oder ganze mündliche Teilprüfungen nach alter Ordnung bestanden
-hat, dem sind die entsprechenden Prüfungen des zweiten Teils nach
-neuer Ordnung erlassen.
-§ 42. Wer die Zwischenprüfung nach alter Ordnung zum ersten
-Mal nicht bestanden hat und infolge des Systemwechsels keine
-Gelegenheit mehr zur Repetition hat, legt den ersten Teil des Lizenziats nach neuer Ordnung am nächsten Termin ab.
-Auf Antrag wird eine Fristerstreckung von einem Semester gewährt.
+§ 39. Nach Abnahme oder Abweisung der Dissertation besteht
+ein Akteneinsichtsrecht.
+
+Einsprache
+und Rekurs
+
+§ 40. 1 Der Beschluss der Fakultätsversammlung betreffend Abnahme oder Abweisung der Dissertation, betreffend die endgültige
+Abweisung von einem Doktoratsprogramm oder betreffend den Entzug des Doktortitels sowie der Entscheid der Aufnahmekommission
+gemäss § 8 Abs. 2 über die Zulassung zum Doktoratsprogramm RWF
+unterliegen dem Rekurs.
+2 Sämtliche übrigen Verfügungen, die gestützt auf diese Promotionsverordnung ergehen, insbesondere die Mitteilung der Studienresultate nach jedem Semester (Transcript of Records), unterliegen
+der Einsprache an den Fakultätsvorstand. Die Einsprache ist innert
+30 Tagen seit Empfang der Verfügung beim Dekanat einzureichen.
+3 Der Einspracheentscheid des Fakultätsvorstands unterliegt dem
+Rekurs.
+
+7. Teil: Ehrenpromotion
+Anlass
+
+§ 41. Für hervorragende Verdienste um Recht oder Rechtswissenschaft kann die Fakultätsversammlung die Doktorwürde ehrenhalber verleihen. Der Titel lautet in abgekürzter Form «Dr. h. c.».
+
+Verfahren
+
+§ 42. 1 Das Verfahren wird durch Einreichung eines Antrages auf
+Ehrenpromotion eingeleitet.
+2 Der Antrag muss von einem Fakultätsmitglied oder einer Fachgruppe schriftlich beim Dekanat gestellt und begründet werden.
+3 Die Fakultätsversammlung entscheidet über den Antrag durch
+geheime Abstimmung. Erklären sich mehr als ein Fünftel der anwesenden Fakultätsmitglieder gegen die Ehrenpromotion, so ist der
+Antrag abgelehnt.
+
+8. Teil: Übergangs- und Schlussbestimmungen
+Inkrafttreten
+
+§ 43. 1 Diese Promotionsverordnung tritt auf Beginn des Herbstsemesters 2009 (1. August 2009) in Kraft.
+2 Auf den gleichen Zeitpunkt wird die Promotionsordnung der
+Rechtswissenschaftlichen Fakultät vom 30. August 1994 aufgehoben.
 
 10
 
-Promotionsordnung der Rechtswissenschaftlichen Fakultät
+Doktorin/Doktor der Rechtswissenschaft (Dr. iur.)
 
 415.413
 
-Die ordentliche Repetitionsmöglichkeit betreffend den ersten Teil
-des Lizenziats bleibt gewahrt.
-§ 43. Die neue Ordnung des Doktorats ist mit dem Inkrafttreten
-der neuen Promotionsordnung anwendbar.
+§ 44. Doktorierende, welche mit dem Doktorat gemäss der Pro- Weiterstudium
+motionsordnung vom 30. August 1994 begonnen haben, können bis nach alter
+längstens Ende Frühjahrssemester 2015 nach der alten Ordnung pro- Ordnung
+movieren.
+§ 45. 1 Wer mit dem Doktorat gemäss der Promotionsordnung Wechsel zur
+vom 30. August 1994 begonnen hat, kann ab dem Herbstsemester 2009 neuen Ordnung
+in das Doktorat nach neuer Ordnung übertreten, sofern allfällige Auflagen und Bedingungen erfüllt werden.
+2 Ein erneuter Wechsel zur alten Ordnung ist ausgeschlossen.
+
+Im Namen des Universitätsrates
+Die Präsidentin: Der Aktuar:
+Aeppli
+Brändli
 
 1
-
-OS 56, 634. Vom Erziehungsrat erlassen.
-Aufgehoben durch URB vom 30. April 2001 (OS 56, 711). In Kraft seit
-Wintersemester 2001/2002.
-3 Eingefügt durch URB vom 3. Dezember 2001 (OS 57, 79). In Kraft seit 1. Januar 2002.
-4 Fassung gemäss URB vom 3. Dezember 2001 (OS 57, 79). In Kraft seit 1. Januar 2002.
-5 Aufgehoben durch URB vom 3. Dezember 2001 (OS 57, 79). In Kraft seit
-1. Januar 2002.
-6 Fassung gemäss URB vom 30. Mai 2005 (OS 60, 220). In Kraft seit 1. Juni 2005.
 2
 
-1. 10. 05 - 50
+OS 64, 313.
+LS 415.31.
+
+1. 7. 09 - 65
 
 11
