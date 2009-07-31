@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung über die Ämterzuteilung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/108331/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/108333/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Aufgehoben durch die Zusammenlegung von Grundbuch- und Vermessungsamt (GS 28, 77
 2)
 
 1
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 8. 2009 – 8
 
 153.2
 § 31)
@@ -73,6 +73,7 @@ Die Volkswirtschaftsdirektion gliedert sich in folgende Ämter:
 11. Handelsregisteramt
 12. Amt für wirtschaftliche Landesversorgung
 13. Berufsschule für Gesundheits- und Krankenpflege3)
+14. Amt für Brückenangebote4)
 2
 Administrativ zugeteilt sind der Volkswirtschaftsdirektion das Konkursamt, die Ausgleichskasse Zug und die IV-Stelle des Kantons Zug.
 §5
@@ -87,6 +88,8 @@ Fassung gemäss Änderung vom 10. Juli 2007 (GS 29, 279); in Kraft am 1. Aug. 20
 Fassung gemäss Änderung vom 17. Dez. 2002 (GS 27, 611); in Kraft am 1. Jan. 2003.
 3)
 Fassung gemäss Änderung vom 8. Juni 2004 (GS 28, 107); in Kraft rückwirkend am 1. Jan. 2004.
+4)
+Fassung gemäss Änderung vom 26. Aug. 2008 (GS 29, 899); in Kraft am 1. Aug. 2009.
 1)
 2)
 
@@ -148,7 +151,7 @@ Aufgehoben durch Änderung vom 11. Nov. 2008 (GS 29, 961); in Kraft am 1. Jan. 2
 3)
 
 3
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 8. 2009 – 8
 
 153.2
 4. Personalamt
