@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.0.11"
 title: "Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/22576/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/22577/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "pdf"
 ---
@@ -53,7 +53,6 @@ Personnel enseignant – R
 Les membres du corps enseignant de l’Université, de la Haute Ecole
 pédagogique, de l’Ecole du personnel soignant et de la Haute Ecole de
 travail social ne sont pas soumis à ce règlement.
-
 Art. 3
 Personnel enseignant
 Par personnel enseignant, on entend :
@@ -62,10 +61,14 @@ classes spéciales et du cycle d’orientation ;
 b) les professeur-e-s et les proviseur-e-s des écoles du secondaire du
 deuxième degré.
 Art. 4
+
 Service des ressources
+
 1 Le Service des ressources est l’entité chargée des tâches de gestion du
+
 personnel au sein de la Direction.
 2 La Direction en tant qu’autorité d’engagement du personnel enseignant
+
 peut lui déléguer une partie de ses attributions en matière de gestion du
 personnel.
 Art. 5
@@ -82,7 +85,6 @@ des autres degrés d’enseignement.
 2 Les autres attributions dévolues aux chef-fe-s de service par le règlement
 sur le personnel de l’Etat sont exercées par le ou la chef-fe de service
 concerné-e de la Direction, selon le degré d’enseignement.
-
 Art. 6
 Année administrative
 Pour le personnel enseignant, l’année administrative commence le 1er
@@ -110,13 +112,20 @@ au plus tôt six mois avant celle-ci.
 à pourvoir, les exigences du poste, le lieu et le taux d’activité ainsi que le
 délai d’inscription.
 Art. 8
+
 Publication
+
 1 La mise au concours est publiée sur Internet et par voie d’annonce dans
+
 la Feuille officielle.
 2 Elle peut être étendue à d’autres journaux ou à des revues spécialisées.
+
 Art. 9
+
 Destinataires des offres
+
 1 Les offres de service sont adressées aux commissions scolaires pour les
+
 écoles enfantines et primaires et aux directions des établissements scolaires
 pour les autres degrés d’enseignement.
 2 Les offres de service des maîtres et maîtresses itinérants au sens de
@@ -143,7 +152,6 @@ Personnel enseignant – R
 par un enseignant ou une enseignante remplaçant-e engagé-e pour une
 durée déterminée, mais au maximum jusqu’au dernier jour de classe ; le
 poste est mis au concours pour l’année scolaire suivante.
-
 Art. 11
 
 Examen des candidatures
@@ -165,14 +173,19 @@ d’engagement, les candidats et candidates non retenus et renvoient leur
 dossier de candidature.
 Art. 12
 Contrat d’engagement
-1 L’engagement est conclu sous la forme d’un contrat, pour une durée
+L’engagement est conclu sous la forme d’un contrat, pour une durée
 déterminée ou indéterminée.
 2 Le contrat revêt la forme écrite. Toutefois, lorsque le contrat est conclu
 pour une période inférieure à trois mois ou que les circonstances le
 justifient, un contrat oral suffit.
+1
+
 Art. 13
+
 Conclusion du contrat
+
 1 Le contrat écrit est établi, signé et envoyé par l’autorité d’engagement en
+
 deux exemplaires à la personne engagée. Celle-ci en renvoie un exemplaire
 dûment signé à l’autorité d’engagement.
 2 Le contrat est communiqué aux autorités scolaires désignées par les lois
@@ -192,7 +205,6 @@ Personnel enseignant – R
 écrit à l’autorité d’engagement, dans les cinq jours qui suivent la
 communication de l’engagement. Passé ce délai, elle est considérée comme
 ayant donné son accord à l’autorité d’engagement.
-
 Art. 14
 
 Période probatoire
@@ -222,10 +234,12 @@ l’enseignante a déjà exercé antérieurement la fonction concernée. De
 même, l’autorité d’engagement peut imposer une période probatoire à
 l’enseignant ou l’enseignante qui, en cours d’emploi, augmente son taux
 d’activité de manière significative.
-
 Art. 15
+
 Garantie de poste
+
 1 La garantie de poste est exprimée dans le contrat d’engagement en unités
+
 d’enseignement, en fonction de l’activité à temps complet des diverses
 catégories d’enseignants et enseignantes. Elle revêt cinq formes possibles :
 Catégories
@@ -303,9 +317,9 @@ Personnel enseignant – R
 En cas de diminution temporaire du taux d’activité demandée par
 l’enseignant ou l’enseignante pour une durée ne dépassant pas deux ans, un
 congé partiel non payé est octroyé, et la garantie du poste est conservée.
-
 CHAPITRE 3
 Mandat professionnel
+
 Art. 16
 Définition
 Le mandat professionnel est une approche qualitative et quantitative de
@@ -360,7 +374,7 @@ Art. 20
 Unités d’enseignement hebdomadaire du corps enseignant
 Le nombre d’unités d’enseignement hebdomadaire complet est le suivant :
 a) à l’école enfantine :
-– 20 à 22 unités ;
+– 28 unités ;
 b) à l’école primaire et dans les classes spéciales :
 – 28 unités ;
 c) au cycle d’orientation :
@@ -391,7 +405,6 @@ Personnel enseignant – R
 2 Les enseignants et enseignantes engagés à plein temps ont droit à une
 
 décharge de deux unités hebdomadaires.
-
 3 Les enseignants et enseignantes engagés à temps partiel ont droit à une
 
 décharge proportionnelle à leur taux d’activité, prise en compte dans le
@@ -423,8 +436,11 @@ remplaçants et remplaçantes participent à ces tâches au prorata de leur taux
 d’activité.
 4 Le reste du temps est librement géré par l’enseignant ou l’enseignante.
 Art. 24
+
 Formation continue
+
 1 La formation continue prend les formes suivantes :
+
 a) une partie obligatoire, en principe collective, organisée par l’autorité
 d’engagement ou une institution mandatée par elle ou par le ou la
 supérieur-e immédiat-e ; le corps enseignant y est astreint, quel que
@@ -454,14 +470,16 @@ CHAPITRE 4
 Heures supplémentaires et complémentaires
 Art. 25
 Définitions
-1 Sont des heures supplémentaires de travail les unités d’enseignement
+Sont des heures supplémentaires de travail les unités d’enseignement
 supplémentaires accomplies en sus d’un horaire d’enseignement complet.
 2 Sont des heures complémentaires de travail les unités d’enseignement
 complémentaires accomplies en sus d’un horaire d’enseignement inférieur
 à un plein-temps.
+1
+
 Art. 26
 Principes
-1 L’enseignant ou l’enseignante ne peut prétendre à des heures
+L’enseignant ou l’enseignante ne peut prétendre à des heures
 d’enseignement supplémentaires ou complémentaires.
 2 Les heures supplémentaires ou complémentaires sont des unités
 d’enseignement demandées par le ou la supérieur-e immédiat-e, en accord
@@ -471,6 +489,8 @@ d’enseignement hebdomadaires et durant une période qui ne peut excéder
 deux ans.
 4 Les heures supplémentaires ne peuvent être attribuées au détriment d’un
 poste fixe à temps partiel.
+1
+
 Art. 27
 Compensation et rémunération de l’heure supplémentaire
 1 L’heure supplémentaire annuelle est en principe compensée, par
@@ -499,10 +519,12 @@ Nombre d’unités d’enseignement hebdomadaire à plein temps × 52 semaines
 3 Les heures supplémentaires ne sont pas assurées auprès de la Caisse de
 
 prévoyance du personnel de l’Etat.
-
 Art. 28
+
 Rémunération de l’heure complémentaire
+
 1 L’heure complémentaire est rémunérée. Elle est égale à la rémunération
+
 de base, majorée d’un montant correspondant au treizième salaire, aux
 vacances et aux jours chômés, calculée comme il suit :
 Traitement de base annuel à plein temps de l’enseignant ou de l’enseignante
@@ -519,10 +541,14 @@ prévoyance du personnel de l’Etat.
 CHAPITRE 5
 Vacances et congés
 Art. 29
+
 Durée des vacances
+
 1 Le personnel enseignant a droit à sept semaines de vacances au moins,
+
 dont quatre consécutives en été.
 2 Durant la première et/ou la dernière semaine de non-classe de l’été, les
+
 enseignants et enseignantes peuvent être astreints à participer à des cours
 de formation continue ou à des réunions organisés par l’autorité
 d’engagement ainsi que par le ou la supérieur-e immédiat-e.
@@ -553,11 +579,16 @@ Les vacances de l’enseignant ou de l’enseignante ne sont pas suspendues
 lorsqu’elles coïncident avec le congé de maternité ou le service militaire, le
 service civil ou de protection civile.
 Art. 32
+
 Congé non payé total ou partiel
+
 1 Un congé non payé d’une durée maximale de deux ans peut être octroyé
+
 par l’autorité d’engagement à l’enseignant ou à l’enseignante.
-2 Un congé non payé ne constitue pas un droit et peut être refusé en
+Un congé non payé ne constitue pas un droit et peut être refusé en
 fonction des nécessités de l’enseignement.
+2
+
 Art. 33
 Réduction du traitement en cas de congé non payé
 Lorsqu’un enseignant ou une enseignante bénéficie d’un congé non payé,

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.0.11"
 title: "Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/22576/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/22577/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "pdf"
 ---
@@ -107,14 +107,21 @@ frühestens sechs Monate, bevor die Stelle frei ist.
 Anforderungen, der Arbeitsort, der Beschäftigungsgrad und die
 Bewerbungsfrist angegeben werden.
 Art. 8
+
 Ausschreibung
+
 1 Die Stellen werden im Internet und durch eine Anzeige im Amtsblatt
+
 ausgeschrieben.
 2 Sie können in weiteren Zeitungen und Fachzeitschriften ausgeschrieben
+
 werden.
 Art. 9
+
 Adressaten der Bewerbungen
+
 1 Die Bewerbungen für den Kindergarten und die Primarschule müssen bei
+
 den Schulkommissionen und diejenigen für alle anderen Unterrichtsstufen
 bei den Schuldirektionen eingereicht werden.
 2 Die Bewerbungen von Lehrpersonen für den Kindergarten und die
@@ -125,10 +132,12 @@ Die Adressaten der Bewerbungen erstellen zuhanden der
 Anstellungsbehörde eine Liste der Kandidatinnen und Kandidaten.
 Art. 10
 Sonderfälle
-1 Wird innerhalb von drei Monaten nach der Ausschreibung einer
+Wird innerhalb von drei Monaten nach der Ausschreibung einer
 bestimmten Stelle eine ähnliche Stelle frei, so kann die
 Anstellungsbehörde auf eine erneute Ausschreibung verzichten und aus
 den Bewerberinnen und Bewerbern der ersten Ausschreibung auswählen.
+
+1
 
 3
 
@@ -141,12 +150,14 @@ Lehrpersonal – R
 stellvertretende Lehrperson besetzt, die für eine bestimmte Dauer,
 höchstens jedoch bis zum letzten Unterrichtstag des Schuljahres, angestellt
 wird. Die Stelle wird für das folgende Schuljahr ausgeschrieben.
-
 Art. 11
+
 Prüfung der Bewerbungen
+
 1 Die Schulkommissionen und die Schuldirektionen prüfen unverzüglich
+
 die eingegangenen Bewerbungen.
-2 Die Auswahl unter den Bewerberinnen und Bewerbern erfolgt den
+Die Auswahl unter den Bewerberinnen und Bewerbern erfolgt den
 Anforderungen der Stelle entsprechend aufgrund ihrer wissenschaftlichen
 und pädagogischen Ausbildung, ihrer beruflichen Qualifikationen, ihrer
 Fähigkeiten, ihrer Erfahrung und ihrer menschlichen Qualitäten.
@@ -160,13 +171,17 @@ Anstellungsbehörde informiert.
 Namen der Anstellungsbehörde die nicht berücksichtigten Bewerberinnen
 und Bewerber unmittelbar nach Abschluss des Bewerbungsverfahrens und
 senden ihnen die Bewerbungsunterlagen zurück.
+2
+
 Art. 12
 Anstellungsvertrag
-1 Die Anstellung erfolgt mit einem Vertrag von bestimmter oder
+Die Anstellung erfolgt mit einem Vertrag von bestimmter oder
 unbestimmter Dauer.
 2 Der Vertrag wird schriftlich abgeschlossen. Ein mündlicher Vertrag ist
 ausreichend, sofern die Vertragsdauer weniger als drei Monate beträgt oder
 besondere Umstände es erfordern.
+1
+
 Art. 13
 Vertragsabschluss
 Die Anstellungsbehörde erstellt und unterzeichnet den schriftlichen
@@ -193,22 +208,13 @@ müssen dies der Anstellungsbehörde innerhalb von 5 Tagen nach der
 Anstellungsbestätigung mitteilen. Nach Ablauf dieser Frist wird
 angenommen, dass sie mit der Anstellung einverstanden sind.
 Art. 14
-
 Probezeit
-
 1 Die Dauer der Probezeit beträgt:
-
-–
-–
-–
-–
-–
-
-einen Monat bei einer Anstellung von weniger als vier Monaten;
-zwei Monate bei einer Anstellung von weniger als sechs Monaten;
-vier Monate bei einer Anstellung von weniger als zwölf Monaten;
-sechs Monate für eine Anstellung von einem Jahr;
-ein Jahr bei einer Anstellung von mehr als einem Jahr oder von
+– einen Monat bei einer Anstellung von weniger als vier Monaten;
+– zwei Monate bei einer Anstellung von weniger als sechs Monaten;
+– vier Monate bei einer Anstellung von weniger als zwölf Monaten;
+– sechs Monate für eine Anstellung von einem Jahr;
+– ein Jahr bei einer Anstellung von mehr als einem Jahr oder von
 unbestimmter Dauer.
 2 Während der Probezeit kann das Dienstverhältnis frei von beiden Seiten
 mit Lettre signature aufgelöst werden.
@@ -375,7 +381,7 @@ Wöchentliche Unterrichtseinheiten der Lehrpersonen
 Die Anzahl wöchentlicher Unterrichtseinheiten beträgt bei einem
 Vollpensum:
 a) im Kindergarten:
-– 20–22 Lektionen;
+– 28 Lektionen;
 b) in der Primarschule und in den Sonderklassen:
 – 28 Lektionen;
 c) für die Orientierungsschule:
@@ -436,8 +442,11 @@ Stellvertreter nehmen im Verhältnis zu ihrem Beschäftigungsgrad an der
 Präsenzzeit teil.
 4 Die restliche Arbeitszeit kann von der Lehrperson frei gestaltet werden.
 Art. 24
+
 Weiterbildung
+
 1 Weiterbildung umfasst die folgenden Formen:
+
 a) einen verbindlichen Teil, der in der Regel in Kursform von der
 Anstellungsbehörde, von einer von ihr beauftragte Institution oder von
 den direkten Vorgesetzten organisiert wird; er ist unabhängig vom
@@ -469,14 +478,19 @@ Lehrperson im Dienste der Freiburger Schule.
 Über- und Zusatzstunden
 Art. 25
 Definition
-1 Überstunden sind Unterrichtslektionen, die zusätzlich zu einem
+Überstunden sind Unterrichtslektionen, die zusätzlich zu einem
 Vollpensum geleistet werden.
 2 Zusatzstunden sind Unterrichtslektionen, die zusätzlich zu einem
 Teilpensum geleistet werden.
+1
+
 Art. 26
+
 Grundsätze
+
 1 Die Lehrperson hat keinen Anspruch auf Über- oder Zusatzstunden.
 2 Über- und Zusatzstunden sind Unterrichtslektionen, die von der oder dem
+
 direkten Vorgesetzten im Einverständnis mit der Anstellungsbehörde und
 der betroffenen Lehrperson verlangt werden.
 3
@@ -512,10 +526,12 @@ Anzahl wöchentlicher Unterrichtseinheiten des Vollzeitunterrichts × 52 Wochen
 3 Diese Überstunden sind bei der Pensionskasse des Staatspersonals nicht
 
 versichert.
-
 Art. 28
+
 Vergütung der Zusatzstunden
+
 1 Die Zusatzstunde wird vergütet. Sie entspricht dem Grundgehalt, das um
+
 den Anteil des 13. Monatsgehalts, den Ferienanteil und den Feiertageanteil
 erhöht wird. Die Vergütung wird wie folgt berechnet:
 Jährliche Grundbesoldung für ein Vollpensum der Lehrperson
@@ -531,12 +547,14 @@ versichert.
 Ferien und Urlaub
 Art. 29
 Dauer der Ferien
-1 Das Lehrpersonal hat Anrecht auf mindestens sieben Wochen Ferien,
+Das Lehrpersonal hat Anrecht auf mindestens sieben Wochen Ferien,
 wovon vier aufeinander folgende Wochen im Sommer.
 2 Während der ersten und/oder der letzten Woche der unterrichtsfreien Zeit
 im Sommer können Lehrpersonen zu Weiterbildungskursen und zu
 Veranstaltungen, die von der Anstellungsbehörde oder von den direkten
 Vorgesetzten organisiert werden, aufgeboten werden.
+1
+
 10
 
 Lehrpersonal – R
