@@ -1,475 +1,275 @@
 ---
 jurisdiction: "FR"
 number: "416.4"
-title: "Regionales Schulabkommen (RSA 2000) über die gegenseitige Aufnahme von Ausz ubildenden"
+title: "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen"
 lang: "fr"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/24070/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/24074/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5416"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-416.4
-Convention scolaire régionale (CSR 2000)
-du 8 juillet 1999
+Convention scolaire régionale concernant l’accueil réciproque d’élèves et le versement de contributions (CSR 2009)
 
-concernant l’accueil réciproque d’élèves
+du 23.11.2007 (version entrée en vigueur le 01.08.2009)
 
-Les cantons d’Argovie, de Bâle-Campagne, de Bâle-Ville, de
-Berne, de Fribourg, de Lucerne, de Soleure et de Zurich,
-appelés ci-après cantons signataires, ont conclu la convention
-suivante :
-I. Dispositions générales
-Art. 1
-Objectifs
-Par la présente Convention, les cantons signataires s’engagent :
-– à considérer les écoles auxquelles s’applique la Convention comme des
-établissements offrant des formations accessibles à tous les élèves de la
-région, à s’efforcer de les utiliser de manière optimale ainsi qu’à créer
-de nouvelles formations et à établir une collaboration intercantonale
-avant tout dans le domaine postobligatoire ;
-– à permettre aux élèves de fréquenter les écoles de la région sans en
-subir de désavantages ;
-– à uniformiser les contributions versées par les cantons signataires aux
-écoles de la région.
-Art. 2
-Principes
-1 Les élèves issus de cantons signataires bénéficient des mêmes droits que
-ceux du canton siège, notamment en ce qui concerne l’admission, la
-promotion, l’exclusion et les écolages. Si les capacités d’accueil d’une
-filière de formation ont été atteintes, les candidats et candidates à des
-études proposées dans le canton siège peuvent être orientés vers d’autres
-écoles, dans la mesure où ces dernières peuvent les accueillir.
-2 Les cantons signataires dont les élèves fréquentent des écoles
-extracantonales de la région versent, en tant que cantons de domicile, une
-contribution fixée de manière uniforme par année scolaire et type d’école
-et révisée tous les deux ans. Pour la fréquentation d’une école
-1
+Les cantons d’Argovie, de Bâle-Campagne, de Bâle-Ville, de Berne, de Fribourg, de Lucerne, de Soleure, du Valais et de Zurich, ci-après nommés cantons signataires, concluent la convention suivante :
 
-Accueil réciproque d'élèves – Convention scolaire régionale
+# I. Dispositions générales
 
-416.4
+###### Art. 1 But
 
-professionnelle située dans un canton signataire, à l’exception de la
-formation professionnelle suivie dans une école à plein temps, le canton
-débiteur est le canton du lieu d’apprentissage.
-3 Les contributions cantonales doivent être fixées par type d’école et par
-filière de formation compte tenu de l’avantage géographique et de manière
-qu’elles couvrent le plus possible les coûts.
-4 Les cantons signataires veillent, par des contacts institutionnalisés et
-réguliers, à l’application et au développement concertés de la CSR 2000.
-Art. 3
-Canton de domicile
-Est considéré comme canton de domicile des élèves :
-a) le canton d’origine pour les Suisses et les Suissesses dont les parents
-ne résident pas en Suisse ou qui, orphelins de père et mère, résident à
-l’étranger ; dans les cas où il y a plusieurs origines cantonales, la plus
-récente est prise en compte ;
-b) le canton d’assignation pour les réfugié-e-s et les apatrides majeurs qui
-sont orphelins de père et mère ou dont les parents résident à l’étranger ;
-la lettre d est réservée ;
-c) le canton du domicile civil pour les étrangers et les étrangères majeurs
-orphelins de père et mère ou dont les parents résident à l’étranger ; la
-lettre d est réservée ;
-d) le canton dans lequel les élèves majeurs ont résidé au moins deux ans
-d’affilée et où ils ont exercé – sans suivre simultanément une formation
-– une activité lucrative qui leur a permis d’être financièrement
-indépendants. La gestion d’un ménage familial et le service militaire
-sont également considérés comme des activités lucratives ;
-e) dans tous les autres cas, le canton dans lequel les parents de l’élève ont
-leur domicile civil au début de sa formation, ou le siège de l’autorité
-tutélaire compétente en dernier lieu.
-Art. 4
-Champ d’application
-1 La Convention s’applique aux écoles publiques et aux écoles privées
-subventionnées par le canton siège, à l’exception des universités. Elle ne
-concerne pas non plus les écoles des domaines agricole et médical.
-2 La CSR 2000 fixe le montant des contributions cantonales pour la
-fréquentation d’écoles professionnelles, d’écoles professionnelles supérieures
-et de hautes écoles spécialisées extracantonales. Ce domaine est également
-régi, par analogie, par les dispositions de l’Accord intercantonal du 12 juin
-2003 sur les hautes écoles spécialisées (AHES), de l’Accord intercantonal du
-2
+La présente convention règle pour les écoles enfantines, les établissements de la scolarité obligatoire, les écoles d’enseignement général du cycle secondaire II ainsi que les filières d’études du degré tertiaire non reconnues par la Confédération :
 
-Accueil réciproque d'élèves – Convention scolaire régionale
+– l’accès intercantonal,
 
-416.4
+– le statut des élèves,
 
-27 août 1998 sur les écoles professionnelles supérieures (AEPS) et de la
-Convention intercantonale du 21 février 1991 sur les contributions équitables
-des cantons aux écoles professionnelles (Convention sur les écolages).
-Art. 5
-Liste des écoles ayant droit à des contributions
-1 Dans la liste des écoles ayant droit à des contributions, chaque canton
-signataire recense de manière exhaustive les écoles et les filières de
-formation auxquelles s’applique la présente Convention. Les éventuelles
-restrictions font l’objet d’un code. Sont admises dans la liste les filières des
-hautes écoles spécialisées visées à l’annexe de l’AHES.
-2 La liste des écoles et des filières de formation ayant droit à des
-contributions est annexée à la présente Convention.
-3 Sur la proposition du canton siège, la conférence plénière de la
-Conférence des directeurs de l’instruction publique du nord-ouest de la
-Suisse (CDIP nord-ouest) peut décider d’ajouter des écoles publiques ou
-privées et subventionnées sur la liste des écoles ayant droit à des
-contributions ; le canton d’origine décide du versement de contributions
-cantonales. Pour la fréquentation de filières de formation visées à l’annexe
-de l’AHES, il y a lieu de verser les contributions cantonales prévues à
-l’article 7 de la présente Convention.
-4 Les élèves, à l’exception de ceux qui suivent des études conduisant au
-diplôme dans une haute école spécialisée, ne peuvent prétendre légalement
-à la prise en charge des contributions cantonales pour la fréquentation
-d’écoles et de filières de formation figurant sur la liste des écoles ayant
-droit à des contributions sans l’accord du canton débiteur.
-II. Contributions cantonales
-Art. 6
-Principes de calcul et catégories de contributions
-1 Pour les écoles et les filières de formation visées à l’article 7 ch. 7.1 à
-7.6, les frais de formation moyens et pondérés selon le nombre d’élèves
-sont calculés à l’année dans les cantons signataires. Le calcul repose
-principalement sur les frais bruts d’exploitation (y compris 20 % de frais
-d’infrastructure), déduction faite des écolages et taxes d’études
-individuels, d’éventuelles subventions fédérales et de l’avantage
-géographique (20 % des frais bruts d’exploitation).
-2 Le calcul des contributions cantonales dans le domaine des hautes écoles
-spécialisées est régi par les dispositions de l’Accord intercantonal sur les
-hautes écoles spécialisées (AHES). Pour l’indemnisation des frais
+– la contribution que le canton de domicile des élèves doit verser.
 
-3
+###### Art. 2 Champ d’application
 
-Accueil réciproque d'élèves – Convention scolaire régionale
+La présente convention s’applique aux jardins d’enfants, établissements de la scolarité obligatoire et écoles d’enseignement général du cycle secondaire II publics ou privés et subventionnés par le canton siège ainsi qu’aux filières d’études du degré tertiaire non reconnues par la Confédération.
 
-416.4
+###### Art. 3 Principes
 
-d’infrastructure, un supplément de 6 % est facturé en sus des contributions
-prévues par l’AHES.
-3 Les écoles et les filières de formation figurant sur la liste des écoles ayant
-droit à des contributions sont classées en différentes catégories en fonction
-du type de formation et de la structure des coûts. Une contribution
-forfaitisée est fixée pour chaque catégorie sur décision de la Conférence
-des cantons signataires.
-a) Pour les hautes écoles spécialisées visées dans la LHES, le classement
-s’effectue conformément à l’annexe de l’AHES et, pour les hautes
-écoles spécialisées cantonales, sur la proposition du canton siège de
-l’école d’accueil et par décision de la Conférence des cantons
-signataires, dans la mesure où l’accès intercantonal à ces écoles et la
-compensation financière ne sont pas réglementés dans l’AHES.
-b) Pour les écoles professionnelles supérieures, le classement s’effectue
-par décision de la Conférence des cantons signataires, sur la
-proposition du canton siège de l’école d’accueil. La contribution par
-leçon hebdomadaire sur une base annuelle se monte à 1/30e de la
-contribution due pour la formation à plein temps correspondante.
-Art. 7
-Contributions cantonales par année scolaire
-Les contributions cantonales sont fixées par élève et par année scolaire
-pour une période de deux années scolaires. Du 1er août 2000 au 31 juillet
-2002, les contributions cantonales seront les suivantes :
-Catégorie
-de contribution
+1 Les élèves issus des cantons signataires bénéficient des mêmes droits que ceux du canton siège, notamment en ce qui concerne la composition des classes, la promotion, l’exclusion ainsi que les taxes de scolarité, de cours et d’études. Si les capacités d’accueil d’une filière de formation ont été atteintes, le canton siège peut orienter les candidats et candidates aux études vers d’autres écoles offrant la même formation, dans la mesure où celles-ci peuvent les accueillir.
 
-7.1
-7.2
+2 Les cantons signataires dont les élèves fréquentent des écoles extracantonales versent une contribution cantonale fixée de manière uniforme par année scolaire et type d’école.
 
-7.3
+3 Les cantons signataires veillent, par des contacts institutionnalisés et réguliers, à l’application et au développement coordonnés de la CSR 2009.
 
-Degrés scolaires, types d’écoles et filières de
-formation
+###### Art. 4 Canton de domicile débiteur
 
-Jardins d’enfants
-Jardins d’enfants
-Ecole obligatoire
-Ecoles primaires jusqu’à la première
-sélection (supplément pour les écoles
-spéciales proposant en plus un enseignement
-spécialisé)
-Cycle secondaire I
-– écoles générales et secondaires
-– enseignement gymnasial à l’école
-obligatoire
+Est réputé canton de domicile débiteur :
 
-Contributions
-cantonales par
-année scolaire *
-Fr.
+a) le canton de domicile de la famille d’accueil des élèves mineurs ;
 
-5 500.–
-9 000.–
-(+ 4 500.–)
+b) le canton du domicile civil des parents d’élèves mineurs qui résident dans le canton où se situe l’école ou dans un autre canton ;
 
-12 000.–
-12 000.–
-4
+c) le canton d’origine pour les Suisses et les Suissesses majeurs dont les parents ne résident pas en Suisse ou qui, orphelins de père et de mère, vivent à l’étranger ; dans les cas où il y a plusieurs origines cantonales, la plus récente est prise en compte ;
 
-Accueil réciproque d'élèves – Convention scolaire régionale
+d) le canton d’assignation pour les réfugié-e-s et les apatrides majeurs qui sont orphelins de père et de mère ou dont les parents résident à l’étranger ; la lettre f est réservée ;
 
-Catégorie
-de contribution
+e) le canton du domicile civil pour les étrangers et les étrangères majeurs orphelins de père et de mère ou dont les parents résident à l’étranger ; la lettre f est réservée ;
 
-7.4
+f) le canton dans lequel les élèves majeurs ont résidé en permanence pendant au moins deux ans et où ils ont exercé – sans suivre simultanément une formation – une activité lucrative qui leur a permis d’être financièrement indépendants. La gestion d’un ménage familial et l’accomplissement du service militaire sont également considérés comme des activités lucratives ;
 
-7.5
+g) dans tous les autres cas, le canton dans lequel les parents de l’élève ont leur domicile civil à la date déterminante de facturation ou dans lequel l’autorité compétente en dernier lieu a son siège.
 
-7.6
+###### Art. 5 Conditions du versement des contributions
 
-7.7
+1 Le versement de contributions cantonales conformément à l’annexe I pour la fréquentation d’écoles extracantonales est subordonné à la délivrance d’une autorisation par le canton de domicile.
 
-Degrés scolaires, types d’écoles et filières de
-formation
+2 Le canton de domicile peut délivrer une autorisation pour des motifs géographiques ou d’autres justes motifs.
 
-(supplément pour les écoles spéciales
-proposant en plus un enseignement
-spécialisé)
-Cycle secondaire II
-Ecoles
-professionnelles/préapprentissages
-(système dualiste)
-– supplément pour l’enseignement d’EMP
-en cours d’apprentissage
-– par leçon hebdomadaire sur une base
-annuelle (leçons isolées)
-Ecoles professionnelles à plein temps
-– 10e année scolaire, cours préparatoires
-– écoles professionnelles à plein temps,
-écoles de métiers, classes spécialisées
-– écoles de transports
-– écoles supérieures de commerce
-– écoles de maturité professionnelle
-(EMP 2) après l’apprentissage
-– Gymnases
-– Ecoles du degré diplôme
-– Ecoles de maturité pour adultes (Tpl)
-– Ecoles de maturité pour adultes par leçon
-(Tpa)
-Degré tertiaire
-– Ecoles de perfectionnement professionnel
-– Ecoles professionnelles supérieures et
-écoles supérieures spécialisées
-1.
-2.
-3.
-4.
+3 Au cycle secondaire II et dans le degré tertiaire, les élèves issus d’autres cantons ne sont admis par le canton siège que s’ils remplissent les conditions d’admission du canton siège et du canton de domicile.
 
-416.4
-Contributions
-cantonales par
-année scolaire *
+###### Art. 6 Liste des écoles ayant droit à des contributions
 
-(+ 6 000.–)
+1 La liste des écoles et des filières de formation ayant droit à des contributions est annexée à la présente convention (annexe II).
 
-4 000.– *
-2 000.– *
-270.– *
-12 000.–
-12 000.– *
-12 000.–
-12 000.–
-12 000.– *
-17 000.–
-17 000.–
-17 000.–
-600.–
-Tarif échelonné
+2 Sur la proposition du canton siège, la Conférence des cantons signataires décide d’ajouter des écoles publiques ou privées et subventionnées sur la liste des écoles ayant droit à des contributions ; le canton d’origine décide du versement de contributions cantonales. Les éventuelles restrictions font l’objet d’un code.
 
-5 000.–
-9 000.–
-11 000.–
-14 000.–
+3 Les élèves ne peuvent prétendre légalement à la prise en charge des contributions cantonales pour la fréquentation d’écoles et de filières de formation figurant sur la liste des écoles ayant droit à des contributions sans l’accord du canton débiteur.
 
-5
+# II. Contributions cantonales
 
-Accueil réciproque d'élèves – Convention scolaire régionale
+###### Art. 7 Fixation des contributions cantonales
 
-Catégorie
-de contribution
+1 Les contributions cantonales sont fixées pour une durée de deux ans sous forme de contributions forfaitaires, échelonnées selon le degré scolaire et la filière de formation, par élève et par année (annexe I). Elles sont dues pour le semestre entier.
 
-Degrés scolaires, types d’écoles et filières de
-formation
+2 Les contributions cantonales sont fixées sur la base des frais de formation nets moyens et pondérés, c’est-à-dire les frais d’exploitation et d’infrastructure (charges d’intérêts et de capital incluses), déduction faite d’éventuelles taxes de scolarité, de cours ou d’études ou de contributions de tiers.
 
-–
+# III. Elèves
 
-5.
-Etudes postgrades (EPG) des écoles
-professionnelles supérieures et des
-écoles supérieures spécialisées, leçon
-hebdomadaire sur une base annuelle
+###### Art. 8 Elèves n’ayant pas droit à des contributions
 
-7.8
+1 Les élèves ainsi que les candidats et candidates issus d’un canton non signataire de la présente convention ou issus d’un canton signataire mais suivant une formation non admise par ce dernier sur la liste des écoles ayant droit à des contributions ne peuvent prétendre légalement à l’égalité de traitement. Ils peuvent être admis dans une filière de formation si les élèves issus d’un canton signataire ayant admis cette filière dans la liste des écoles ayant droit à des contributions y ont trouvé une place et si le financement est réglé.
 
-Hautes écoles spécialisées :
-filières d’études conduisant au diplôme
+2 Les élèves issus d’un canton non signataire de la présente convention ou issus d’un canton signataire mais suivant une formation non admise par ce dernier sur la liste des écoles ayant droit à des contributions se voient facturer en sus des taxes de scolarité, de cours ou d’études, un écolage au moins équivalent aux contributions prévues dans l’annexe I de la présente convention.
 
-7.9
+###### Art. 9 Changement de domicile des élèves
 
-Etablissements de formation du personnel
-enseignant
+1 Si les parents transfèrent leur domicile civil dans un autre canton signataire, les élèves peuvent, moyennant l’autorisation du canton de domicile, continuer de fréquenter leur établissement mais pour deux années au maximum.
 
-416.4
-Contributions
-cantonales par
-année scolaire *
+2 Pour les élèves fréquentant une filière d’études du degré tertiaire non reconnue par la Confédération, le domicile déterminant selon l’article 4 au début de la formation est valable pour toute la durée de la formation.
 
-18 000.–
+# IV. Application
 
-200.–
-Tarifs selon
-AHES, avec
-un
-supplément
-de 6 % pour
-la CSR
+###### Art. 10 Procédure d’inscription
 
-22 000.–
-* Les contributions cantonales comprennent les contributions aux frais de
-l’enseignement professionnel prévues par la Convention sur les écolages.
+1 La demande d’inscription des élèves s’effectue auprès de l’établissement d’accueil. Avant le début de l’année scolaire, ce dernier remet les demandes (liste des élèves) au département compétent du canton signataire débiteur ainsi qu’une confirmation du domicile des élèves concernés.
 
-III. Elèves
-Art. 8
-Traitement des élèves
-1 Les cantons sièges et les écoles qu’ils proposent accordent aux élèves
-concernés par la présente Convention le même statut juridique qu’à leurs
-propres élèves.
-2 Les élèves ainsi que les candidats et candidates issus d’un canton non
-signataire de la présente Convention ou issus d’un canton signataire mais
-suivant une formation non admise par ce dernier sur la liste des écoles
-ayant droit à des contributions ne peuvent prétendre légalement à l’égalité
-de traitement. Ils ne peuvent être admis dans une filière de formation que si
-les élèves visés à l’alinéa 1 y ont trouvé place.
-Art. 9
-Ecolages et taxes d’études
-1 Les écoles peuvent percevoir auprès des élèves des écolages ou des taxes
-d’études individuels appropriés en se conformant aux dispositions en
-vigueur dans le canton siège.
-2 Les élèves issus d’un canton non signataire de la présente Convention ou
-issus d’un canton signataire mais suivant une formation non admise par ce
-dernier sur la liste des écoles ayant droit à des contributions se voient
-6
+2 Les refus de prise en charge de la contribution cantonale sont notifiés à l’établissement d’accueil, à l’élève concerné ainsi qu’au département compétent du canton d’accueil dans un délai de quarante jours.
 
-Accueil réciproque d'élèves – Convention scolaire régionale
+###### Art. 11 Facturation des contributions cantonales
 
-416.4
+1 Les dates déterminantes pour le calcul du nombre d’élèves issus des cantons signataires et pour la facturation des contributions cantonales sont le 15 novembre et le 15 mai.
 
-facturer, en sus des écolages et taxes d’études, un montant au moins
-équivalent aux contributions prévues à l’article 6 al. 2.
-IV. Application
-Art. 10
-Procédure d’inscription
-1 La demande d’inscription des élèves s’effectue auprès de l’établissement
-d’accueil. Ce dernier remet les demandes (liste des élèves) au département
-compétent du canton signataire débiteur ainsi qu’une confirmation du
-domicile des élèves concernés au début de la formation.
-2 Les refus de prise en charge de la contribution cantonale sont notifiés à
-l’établissement d’accueil, à l’élève concerné ainsi qu’au département
-compétent du canton d’accueil dans un délai de quarante jours.
-Art. 11
-Calcul du nombre d’élèves
-Les dates déterminantes pour le calcul du nombre d’élèves issus des
-cantons signataires sont le 15 novembre et le 15 mai.
-Art. 12
-Facturation des contributions cantonales
-Le canton siège détermine à qui ressortit la compétence de facturer les
-contributions aux cantons signataires. Cette facturation intervient
-semestriellement ou annuellement, au plus tôt le 15 novembre (semestre
-d’automne) ou le 15 mai (semestre de printemps). La facture doit être
-payée dans un délai de trente jours.
-Art. 13
-Changement de domicile des élèves
-1 Si les parents transfèrent leur domicile civil dans un autre canton
-signataire, les élèves d’un jardin d’enfants, d’une école obligatoire, d’une
-école moyenne ou d’une école professionnelle à plein temps peuvent
-continuer de fréquenter leur établissement mais pour deux années au
-maximum. Le nouveau canton de domicile sera alors tenu de verser des
-contributions même pour la fréquentation de filières de formation qu’il n’a
-pas admises dans la liste des écoles ayant droit à des contributions.
-2 Pour les élèves suivant un enseignement en école professionnelle, le
-canton débiteur pendant toute la durée de la formation est celui du lieu de
-leur apprentissage au moment où la décision d’admission a été prise.
-3 Pour les élèves du degré tertiaire, le canton débiteur pendant toute la
-durée de la formation est celui de leur domicile au moment où la décision
-d’admission a été prise.
-7
+2 Le canton siège détermine à qui ressortit la facturation des contributions aux cantons signataires. Celle-ci intervient semestriellement le 15 novembre et le 15 mai. La facture est à payer dans les soixante jours.
 
-Accueil réciproque d'élèves – Convention scolaire régionale
+###### Art. 12 Conférence des cantons signataires
 
-416.4
+1 La Conférence des cantons signataires se compose d’une délégation de chacun des cantons ayant adhéré à la convention.
 
-V. Voies de droit
-Art. 14
-Instance d’arbitrage
-La Conférence des cantons signataires tranche définitivement les éventuels
-litiges découlant de l’application ou de l’interprétation de la présente
-Convention. Sont réservées les dispositions des conventions et accords
-intercantonaux (AHES, AEPS, Convention sur les écolages) en la matière.
-VI. Dispositions transitoires et finales
-Art. 15
+2 Elle assume les tâches suivantes :
 
-Application
+a) la révision (admission ou exclusion d’écoles ou de filières de formation) de la liste des écoles ayant droit à des contributions ;
 
-1 La Conférence des cantons signataires se compose d’une délégation de
+b) la fixation des contributions cantonales pour une durée de deux ans ;
 
-chacun des cantons ayant adhéré à la Convention. Elle assume les tâches
-décrites dans la Convention.
-2 Le secrétariat de la Conférence des directeurs de l’instruction publique du
-nord-ouest de la Suisse fait office de secrétariat de la Convention.
-Art. 16
-Adhésion
-1 Les déclarations d’adhésion à la présente Convention doivent être
-communiquées au secrétariat de la CDIP nord-ouest.
-2 Avec l’accord des cantons signataires, d’autres cantons peuvent adhérer à
-la présente Convention.
-Art. 17
-Entrée en vigueur
-1 La CSR 2000 entre en vigueur par décision de la Conférence des cantons
-signataires au début d’une année scolaire, au plus tôt le 1er août 2000, à
-condition que cinq cantons au moins aient fait acte d’adhésion.
-2 Pour les cantons ayant adhéré à la CSR 2000, la Convention scolaire
-régionale 1993 et son annexe du 1er août 1999 sont abrogées par décision
-de la Conférence des cantons signataires.
-Art. 18
-Révision
-La présente Convention peut être révisée avec l’accord des cantons
-signataires.
-2 La liste des écoles ayant droit à des contributions est en principe révisée
-tous les deux ans par décision de la Conférence des cantons signataires. La
-première révision interviendra au plus tôt le 1er août 2002. Si nécessaire, la
-liste peut être révisée au bout d’un an. S’il s’agit d’exclure l’une des écoles
-1
+c) le traitement des affaires en rapport avec la présente convention, préparées par la commission consultative (Commission des secrétaires) à l’attention de la Conférence des cantons signataires ;
 
-8
+d) la réception des rapports de la Commission d’exécution de la convention ;
 
-Accueil réciproque d'élèves – Convention scolaire régionale
+e) la désignation du président ou de la présidente de la Commission d’exécution de la convention ;
 
-416.4
+f) la délivrance de l’autorisation de révision de la convention.
 
-figurant sur la liste des écoles ayant droit à des contributions et qu’aucun
-compromis ne soit trouvé, la modification n’entre en vigueur que deux ans
-plus tard, au début d’une année scolaire.
-3 Les contributions cantonales semestrielles fixées à l’article 7 sont
-révisées tous les deux ans, pour la première fois le 1er août 2002, et
-éventuellement adaptées par décision de la Conférence des cantons
-signataires. Les critères déterminants sont les principes de calcul énoncés à
-l’article 6.
-4 Les propositions de modification sont examinées à condition d’avoir été
-déposées au secrétariat de la CDIP nord-ouest par les départements
-compétents au plus tard le 31 décembre de l’année précédente. Toutes les
-modifications entrent en vigueur le 1er août, c’est-à-dire au début d’une
-nouvelle année scolaire.
-Art. 19
-Dénonciation
-La présente Convention peut être dénoncée par déclaration écrite adressée
-à la Conférence des cantons signataires au 31 juillet de chaque année,
-moyennant un préavis de deux ans, mais au plus tôt le 31 juillet 2004.
-Art. 20
-Persistance des obligations
-Les élèves admis dans une école extracantonale ne peuvent en être exclus
-pour cause de dénonciation de la CRS 2000 ; le canton débiteur est tenu de
-continuer de verser sa contribution jusqu’à la fin de la formation
-entreprise.
+3 Les décisions visées à l’alinéa 2 requièrent l’approbation de la majorité des membres de la Conférence des cantons signataires.
 
-Version originelle
-Adhésion par décret du 9.6.2000
-Entrée en vigueur pour le canton de Fribourg : 1.8.2000
+4 Elle nomme le Secrétariat et désigne la Commission d’exécution de la convention.
 
-Version modifiée le 19.11.2004
-Adhésion par décret du 7.9.2005
-Entrée en vigueur pour le canton de Fribourg : 1.8.2005
+###### Art. 13 Secrétariat
 
-9
+Le Secrétariat assume les tâches suivantes :
+
+a) informer les cantons signataires de l’application de la convention ;
+
+b) préparer les affaires de la Commission d’exécution de la convention à l’attention de la Commission des secrétaires et de la Conférence des cantons signataires.
+
+###### Art. 14 Commission d’exécution de la convention
+
+La Commission d’exécution de la convention assume les tâches suivantes :
+
+a) élaboration de propositions pour l’adaptation et le développement de la convention (fonction initiatrice) ;
+
+b) échange réciproque d’expériences et coopération intercantonale pour l’accomplissement des tâches ressortissant aux cantons (fonction de coopération) ;
+
+c) rédaction de prises de position (fonction d’expertise) ;
+
+d) proposition de révision de la liste des écoles ayant droit à des contributions ;
+
+e) proposition de révision et éventuellement d’adaptation des contributions cantonales ;
+
+f) relevé régulier des frais ;
+
+g) planification périodique des tâches ;
+
+h) tâches de coordination ;
+
+i) règlement des questions de procédure ;
+
+j) préparation de directives sur la CSR 2009 ;
+
+k) autres tâches d’application.
+
+###### Art. 15 Instance d’arbitrage
+
+La Conférence des cantons signataires tranche définitivement les éventuels litiges découlant de l’application ou de l’interprétation de la présente convention.
+
+# V. Dispositions transitoires et dispositions finales
+
+###### Art. 16 Adhésion
+
+1 Les adhésions à la présente convention doivent être communiquées au secrétariat de la CDIP Nord-Ouest.
+
+2 Les cantons qui adhérent s’engagent à fournir dans les conditions prescrites les données nécessaires à l’application de la présente convention.
+
+3 Avec l’accord des cantons signataires, d’autres cantons peuvent adhérer à la présente convention.
+
+###### Art. 17 Entrée en vigueur
+
+1 La présente convention entre en vigueur par décision de la Conférence des cantons signataires au début d’une année scolaire, au plus tôt le 1er août 2009.
+
+2 L’entrée en vigueur suppose qu’au moins cinq cantons aient adhéré à la CSR 2009.
+
+3 La Convention scolaire régionale (CSR 2000) concernant l’accueil réciproque d’élèves, passée entre les cantons d’Argovie, de Bâle-Campagne, de Bâle-Ville, de Berne, de Fribourg, de Lucerne, de Soleure et de Zurich, ainsi que la liste des écoles ayant droit à des contributions du 1er août 2008 sont abrogées par décision de la Conférence des cantons signataires à la date d’entrée en vigueur de la nouvelle convention.
+
+###### Art. 18 Dénonciation
+
+La présente convention peut être dénoncée au 31 juillet de chaque année par déclaration écrite adressée à la Conférence des cantons signataires, moyennant un préavis de deux ans, mais au plus tôt après cinq années d’adhésion.
+
+###### Art. 19 Maintien des obligations
+
+Si un canton dénonce l’accord ou s’il n’est plus disposé à financer une filière de formation, les obligations qu’il avait contractées en adhérant au présent accord demeurent inchangées à l’égard des personnes se trouvant en formation au moment de la dénonciation de l’accord. De même, le droit à l’égalité de traitement est maintenu.
+
+###### Art. 20 Révision de la convention
+
+1 La convention peut être révisée par décision majoritaire de la Conférence des cantons signataires.
+
+2 La liste des écoles ayant droit à des contributions est révisée tous les deux ans par la Conférence des cantons signataires, au plus tôt le 1er août 2011. Si nécessaire, la liste peut être révisée au bout d’un an, au plus tôt le 1er août 2010.
+
+3 Les contributions cantonales fixées dans l’annexe I de la présente convention sont révisées tous les deux ans, pour la première fois le 1er août 2011, et adaptées par décision de la Conférence des cantons signataires. Les critères déterminants sont les principes de calcul énoncés à l’article 7.
+
+###### Art. 21 Dispositions transitoires
+
+Le canton de domicile débiteur verse les contributions cantonales pour ses élèves qui suivent une filière de formation au sens de la CSR 2000 dans un canton signataire jusqu’à la fin de la formation régulière. De même, le droit à l’égalité de traitement est maintenu.
+
+Adhésion par la loi du 12.2.2009
+
+Entrée en vigueur pour le canton de Fribourg : 1.8.2009
+
+ANNEXE I
+
+Contributions cantonales applicables du 1er août 2009 au 31 juillet 2011 (cf. art. 7 CSR 2009)
+
+| Catégorie de contribution | Degrés scolaires, types d’écoles et filières de formation | Contribution cantonale par année scolaire Fr.\* |
+|---|---|---|
+| 7.1 | Degré préscolaire |  |
+| Catégorie de contribution | Degrés scolaires, types d’écoles et filières de formation | Contribution cantonale par année scolaire Fr.\* |
+|  | Ecole enfantine | 7 200.– |
+| 7.2 | Ecole obligatoire |  |
+| 7.2.1 | Cycle primaire |  |
+|  | Classes régulières | 10 300.– |
+|  | Classes spéciales (+ supplément de 50 % par rapport au tarif de base) 1) | 15 400.– |
+|  | Formations pour les élèves particulièrement doués (+ supplément de 10 % par rapport au tarif de base) 2) | 11 300.– |
+| 7.2.2 | Cycle secondaire I |  |
+|  | Classes régulières (classes générales, secondaires et spécialisées) | 14 100.– |
+|  | Classes spéciales (+ supplément de 50 % par rapport au tarif de base) 1) | 21 100.– |
+|  | Année scolaire en langue étrangère (enseignement dispensé en 9e année scolaire) | 14 100.– |
+|  | Formation de rattrapage (lien avec la profession) | 14 100.– |
+|  | Formations pour les élèves particulièrement doués (+ supplément de 10 % par rapport au tarif de base) 2) | 15 500.– |
+|  | Enseignement gymnasial à l’école obligatoire | 14 100.– |
+| Catégorie de contribution | Degrés scolaires, types d’écoles et filières de formation | Contribution cantonale par année scolaire Fr.\* |
+| 7.3 | Cycle secondaire II (écoles d’enseignement général) |  |
+|  | Cours préparatoires généraux, année scolaire de préparation professionnelle, formations d’intégration (IBK et IIK) | 14 100.– |
+|  | Ecoles de maturité | 19 600.– |
+|  | Ecoles de maturité pour adultes, temps plein (Tpl) | 19 600.– |
+|  | Ecoles de maturité pour adultes, temps partiel (Tpa) par leçon hebdomadaire sur une base annuelle | 700.– |
+|  | Ecoles de culture générale et de maturité spécialisée (EMSp) ; formation jusqu’au certificat de culture générale | 19 600.– |
+|  | Ecoles de culture générale et de maturité spécialisée (EMSp) ; formation pour le certificat de maturité spécialisée, par leçon hebdomadaire sur une base annuelle | 700.– |
+|  | Cours préparatoires aux filières des hautes écoles, par leçon hebdomadaire sur une base annuelle | 700.– |
+|  | Formations pour les élèves particulièrement doués (+ supplément de 10 % par rapport au tarif de base) 2) | 21 500.– |
+| 7.4 | Filières d’études du degré tertiaire non reconnues par la Confédération |  |
+| Catégorie de contribution | Degrés scolaires, types d’écoles et filières de formation | Contribution cantonale par année scolaire Fr.\* |
+|  | Formation générale, temps plein (Tpl) 3) | 9 440.– |
+|  | Formation générale, en cours d’emploi 3) | 315.– |
+|  | Formation générale, modulaire (mod.) 3) | 9.– |
+
+\* Montants arrondis à 100 francs.
+
+1) Supplément de 50 % pour les écoles proposant en plus un enseignement spécialisé (p. ex. classes à effectif réduit).
+
+2) Le supplément de 10 % correspond à 20 % (= 1/5) du supplément prévu pour les classes spéciales.
+
+3) Selon le tarif (montants arrondis à 5 francs) de la Convention intercantonale sur les écoles supérieures spécialisées (AESS) de la CDIP (valable pour l’année scolaire 2007/08).
+
+ANNEXE II
+
+Liste des écoles ayant droit à des contributions (cf. art. 6 CSR 2009)
+
+La liste des écoles ayant droit à des contributions est publiée régulièrement sur Internet et peut être consultée sous :
+
+Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 23.11.2007 | Acte | acte de base | 01.08.2009 | 2009_014 |
+
+Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 23.11.2007 | 01.08.2009 | 2009_014 |
