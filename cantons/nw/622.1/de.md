@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "622.1"
 title: "Gesetz über den Bau und Unterhalt der Strassen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/65153/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/65154/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12603"
 format: "pdf"
 ---
@@ -835,10 +835,10 @@ der anstossenden Grundstücke aufgenommen werden.
 2 Verändert der Anstösser die Abflussverhältnisse auf seinem Grundstück, hat er für genügende Abflussmöglichkeiten
 zu sorgen.
 
-3 Die Durchleitung des aus Strassenentwässerungsanlagen abgeleiteten Wassers haben die Eigentümer der
-anstossenden Grundstücke gegen volle Entschädigung eines allfälligen Schadens zu dulden; Wasser von öffentlichen
-Strassen darf entschädigungslos in vorhandene Kanalisationssysteme eingeleitet werden, sofern eine Anlage hiezu
-geeignet ist.
+3 Die Durchleitung des aus Strassenentwässerungsanlagen abgeleiteten Wassers haben die Eigentümerinnen und
+Eigentümer der anstossenden Grundstücke gegen volle Entschädigung eines allfälligen Schadens zu dulden; Wasser
+von öffentlichen Strassen darf gegen Entschädigung in vorhandene Kanalisationssysteme eingeleitet werden, sofern
+eine Anlage hierzu geeignet ist. 28
 4 Vorbehalten bleiben bereits bestehende Vereinbarungen und Verpflichtungen.
 
 V.
@@ -1333,3 +1333,7 @@ Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5;
 27
 
 Fassung gemäss Landratsbeschluss vom 24. Oktober 2007, A 2007, 1734, A 2008, 92; in Kraft seit 1. Januar 2008
+
+28
+
+Fassung gemäss Landratsbeschluss vom 1. April 2009, A 2009, 517, 1288; in Kraft seit 1. August 2009
