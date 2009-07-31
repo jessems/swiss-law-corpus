@@ -1,136 +1,131 @@
 ---
 jurisdiction: "TG"
 number: "142.15"
-title: "Gesetz über Niederlassung und Aufenthalt der Schweizerbürger"
+title: "Gesetz über das Einwohnerregister"
 lang: "de"
-version: "1985-08-01"
-source: "https://www.lexfind.ch/tolv/90673/de"
+version: "2009-08-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/142.15/versions/373/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18258"
-format: "pdf"
+format: "lexwork"
 ---
 
 142.15
 
-Gesetz über Niederlassung und Aufenthalt der
-Schweizerbürger
-vom 7. Mai 1984 1)
+Gesetz über das Einwohnerregister
 
-§ 1
-Niedergelassene sind Schweizerbürger, die mit der Absicht dauernden
-Verbleibens in einer Gemeinde wohnen.
+vom 25.02.2009 (Stand 01.08.2009)
 
-Niederlassung
+###### § 1 Einwohneramt, Einwohnerregister
 
-§ 2
-Wer sich ausserhalb seiner Heimatgemeinde niederlässt, hat den Heimatschein bei der Einwohnerkontrolle zu hinterlegen. Diese bestätigt die
-Hinterlegung mit dem Schriftenempfangsschein.
+<sup>1</sup> Jede Politische Gemeinde führt ein Einwohneramt.
 
-Hinterlegung des
-Heimatscheines
+<sup>2</sup> Das Einwohneramt führt das Einwohnerregister gemäss Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz)[^1].
 
-§ 3
-1 Aufenthalter sind Schweizerbürger, die sich nur vorübergehend in einer
-Gemeinde aufhalten.
-2 Als Aufenthalter gelten insbesondere:
-1. Schüler, Studenten und Lehrlinge;
-2. Personen mit kurzfristigen Arbeitsverhältnissen;
-3. Personen, die ihre Freizeit vorwiegend bei ihren Angehörigen in
-einer anderen Gemeinde verbringen;
-4. Bevormundete am Wohnort;
-5. Pflegekinder.
-§ 4
-1 Wer sich vorübergehend ausserhalb der Gemeinde, in der er niedergelassen ist, aufhalten will, hat Anspruch auf einen Heimatausweis. Die
-Gültigkeit des Heimatausweises ist befristet.
-2 Im Heimatausweis wird bestätigt, dass der Heimatschein hinterlegt ist
-oder ausgestellt werden kann.
+<sup>3</sup> Das Einwohnerregister dient zugleich als Stimmregister.
 
-1)
+###### § 2 Kantonale Aufsicht
 
-Aufenthalt
+<sup>1</sup> Das jeweils zuständige Departement beaufsichtigt den Vollzug.
 
-Heimatausweis
+<sup>2</sup> Die zuständigen Stellen überwachen die Koordination, Durchführung und Qualitätskontrolle der Registerharmonisierung.
 
-In Kraft gesetzt auf den 1. August 1985.
+###### § 3 Datenschutz
 
-2/1998
+<sup>1</sup> Die Bearbeitung oder Weitergabe von Daten beim Vollzug dieses Gesetzes richtet sich nach dem Gesetz über den Datenschutz[^2].
 
-1
+<sup>2</sup> Auf Anfrage von im Gemeindegebiet tätigen Vereinen oder gemeinnützigen Organisationen kann das Einwohneramt Namen und Adressen bestimmter Personengruppen herausgeben, soweit sich aus dem Zweck der Institution ein berechtigtes Interesse ergibt.
 
-142.15
+<sup>3</sup> Im Einzelfall können Adressdaten an Private weitergegeben werden, wenn schriftlich ein berechtigtes Interesse glaubhaft gemacht wird.
 
-Hinterlegung des
-Heimatausweises
+<sup>4</sup> Die Weitergabe oder die kommerzielle Verwendung solcher Daten sind unzulässig.
 
-Meldepflicht
+###### § 4 Hauptwohnsitz
 
-Ausnahmen
+<sup>1</sup> Hauptwohnsitz im Sinne dieses Gesetzes hat eine Person in der Gemeinde, in der sie sich in der Absicht dauernden Verbleibens aufhält, um dort den Mittelpunkt ihres Lebens zu begründen, der für Dritte erkennbar sein muss.
 
-Meldepflicht
-für Betriebe
+<sup>2</sup> Eine Person kann nur einen Hauptwohnsitz haben.
 
-Einwohnerkontrolle
+###### § 5 Nebenwohnsitz
 
-Unentgeltlichkeit
+<sup>1</sup> Nebenwohnsitz im Sinne dieses Gesetzes hat eine Person in der Gemeinde, in der sie sich zu einem bestimmten Zweck ohne Absicht dauernden Verbleibens mindestens während dreier aufeinander folgender Monate oder dreier Monate innerhalb eines Jahres aufhält.
 
-2
+<sup>2</sup> Der Aufenthalt zum Zweck des Besuchs einer Lehranstalt oder Schule und die Unterbringung einer Person in einer Erziehungs-, Versorgungs-, Heil- oder Strafanstalt begründen einen Nebenwohnsitz.
 
-Niederlassung und Aufenthalt der Schweizerbürger – G
+<sup>3</sup> Einen Nebenwohnsitz kann nur begründen, wer einen schweizerischen Hauptwohnsitz hat.
 
-§ 5
-Aufenthalter haben den Heimatausweis zu hinterlegen. Die Einwohnerkontrolle bestätigt die Hinterlegung mit dem Schriftenempfangsschein.
-§ 6
-1 Wer in einer Gemeinde zugezogen ist, hat dies innert acht Tagen zu
-melden und gleichzeitig die notwendigen Ausweise vorzulegen.
-2 Wer innerhalb einer Gemeinde umzieht, hat dies innert acht Tagen zu
-melden.
-3 Wer aus einer Gemeinde wegzieht, hat sich spätestens innert acht
-Tagen abzumelden. Er hat Anspruch auf Rückgabe der hinterlegten
-Schriften. Die Schriftensperre im Strafverfahren bleibt vorbehalten.
-§ 7
-Von der Meldepflicht sind befreit:
-1. Personen, die sich für einen besonderen Zweck, zum Beispiel Ferien
-oder Besuch, weniger als drei Monate in einer Gemeinde aufhalten;
-2. Personen, die als Aufenthalter eine Schule besuchen;
-3. Insassen von Spitälern, Kliniken, Erholungs- oder Kinderheimen;
-4. Zwangsaufenthalter in Anstalten.
-§ 8
-Wer in einer Gemeinde einen Betrieb eröffnet oder aufgibt, hat dies
-innert 30 Tagen zu melden.
-§ 9
-1 Jede Munizipalgemeinde führt eine Einwohnerkontrolle.
-2 Die Einwohnerkontrolle nimmt die Meldungen entgegen, erhebt die
-gesetzlich vorgeschriebenen Angaben, bewahrt die Schriften auf und
-führt die Register.
-3 Jedermann kann bei der Einwohnerkontrolle in die ihn betreffenden
-Angaben Einsicht nehmen und deren Berichtigung fordern.
-4 Angaben dürfen nur weitergeleitet werden, soweit ein berechtigtes
-Interesse glaubhaft gemacht wird. Auskünfte zu geschäftlichen Zwecken
-sind unzulässig.
-§ 10
-Für den Heimatausweis und den Schriftenempfangsschein wird keine
-Gebühr erhoben.
+###### § 6 Vorbehalt des Ausländerrechtes
 
-2/1998
+<sup>1</sup> Die Voraussetzungen für die Niederlassung und den Aufenthalt ausländischer Staatsangehöriger richten sich nach den Bestimmungen des Ausländerrechtes.
 
-Niederlassung und Aufenthalt der Schweizerbürger – G
+###### § 7 Persönliche Meldepflicht
 
-§ 11
-Wer gegen Bestimmungen dieses Gesetzes oder von Vollziehungsvorschriften verstösst, wird mit Busse bestraft.
+<sup>1</sup> Wer in eine Gemeinde zuzieht, in ihr umzieht oder aus ihr wegzieht, hat dies innert 14 Tagen dem Einwohneramt zu melden.
 
-142.15
+<sup>2</sup> Die meldepflichtige Person hat dem Einwohneramt wahrheitsgetreu Auskunft zu geben und ihre Angaben wenn erforderlich zu dokumentieren.
 
-Strafbestimmung
+###### § 8 Melde- und Auskunftspflicht Dritter
 
-§ 12 1)
-§ 13
-Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
+<sup>1</sup> Vermieterinnen und Vermieter sowie Liegenschaftsverwaltungen sind gegenüber dem Einwohneramt verpflichtet:
 
-1)
+- 1. die ein- und ausziehenden Mieterinnen, Mieter, Untermieterinnen und Untermieter innert 14 Tagen unentgeltlich zu melden;
+- 2. auf Anfrage darüber Auskunft zu geben, wer ihre Mietobjekte bewohnt.
 
-Inkrafttreten
+<sup>2</sup> Wer in seinem Haushalt Logis gewährt, hat gegenüber dem Einwohneramt die gleichen Melde- und Auskunftspflichten wie Vermieterinnen und Vermieter.
 
-Aufhebung bisherigen Rechtes, ABl. 1984, Seite 973.
+<sup>3</sup> Die Meldungen und Auskünfte umfassen Name, Vorname, Adresse und das Ein- oder Auszugsdatum.
 
-2/1998
+<sup>4</sup> Arbeitgeberinnen und Arbeitgeber sind auf Anfrage des Einwohneramtes zu unentgeltlicher Auskunft über den Wohnsitz der bei ihnen beschäftigten Personen verpflichtet, sofern diese ihre persönliche Meldepflicht nicht erfüllt haben.
 
-3
+###### § 9 Kollektivhaushalte
+
+<sup>1</sup> Leiterinnen und Leiter von Kollektivhaushalten melden dem Einwohneramt per Ende Jahr alle Bewohnerinnen und Bewohner, die sich seit mindestens drei Monaten in ihrem Kollektivhaushalt aufhalten.
+
+<sup>2</sup> Für Personen mit Hauptwohnsitz am Ort des Kollektivhaushaltes gilt die persönliche Meldepflicht gemäss § 7.
+
+###### § 10 Datenlieferung an Kanton
+
+<sup>1</sup> Die Gemeinden stellen die Daten des Einwohnerregisters dem Kanton in elektronischer Form zur Verfügung.
+
+<sup>2</sup> Der Kanton kann die Daten für amtliche und statistische Zwecke nutzen und eine elektronische Plattform errichten.
+
+###### § 11 Datenaustausch
+
+<sup>1</sup> Die Gemeinden tauschen die Daten bei Weg- oder Zuzügen von Einwohnerinnen und Einwohnern gemäss den Vorgaben des Bundes aus.
+
+<sup>2</sup> Das Einwohneramt ist berechtigt, den Schulgemeinden und Stellen innerhalb der Gemeindeverwaltung sowie den Versorgungs- und Werkbetrieben die zur Erfüllung ihrer Aufgaben notwendigen Daten aus dem Einwohnerregister weiterzugeben.
+
+<sup>3</sup> Bei Zu-, Weg- oder Umzug von Personen, die einer anerkannten Landeskirche angehören, teilt das Einwohneramt der betreffenden Kirchgemeinde die notwendigen Daten mit.
+
+###### § 12 Daten für Wohnungsidentifikator
+
+<sup>1</sup> Versorgungs- und Werkbetriebe sowie andere registerführende Stellen des Kantons und der Gemeinden, die über Daten zur Bestimmung oder Nachführung des Wohnungsidentifikators einer Person verfügen, stellen diese dem Einwohneramt unentgeltlich zur Verfügung.
+
+###### § 13 Wohnungsnummerierung
+
+<sup>1</sup> Der Regierungsrat erlässt Bestimmungen zur Einführung der administrativen Wohnungsnummerierung.
+
+<sup>2</sup> Die Gemeinden können zusätzlich die physische Wohnungsnummerierung einführen.
+
+###### § 14 Strafbestimmung
+
+<sup>1</sup> Wer gegen Bestimmungen dieses Gesetzes verstösst, wird mit Busse bestraft.
+
+###### § 15 Aufhebung bisherigen Rechtes
+
+<sup>1</sup> Das Gesetz über Niederlassung und Aufenthalt der Schweizerbürger vom 7. Mai 1984 wird aufgehoben.
+
+###### § 16 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft.[^3]
+
+ABl. 10/2009
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 25.02.2009 | 01.08.2009 | Erstfassung | ABl. 10/2009 |
+
+[^1]: SR 431.02
+[^2]: 170.7
+[^3]: In Kraft getreten auf den 1. August 2009.
