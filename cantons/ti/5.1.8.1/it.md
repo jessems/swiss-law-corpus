@@ -3,11 +3,14 @@ jurisdiction: "TI"
 number: "5.1.8.1"
 title: "Accordo intercantonale sui contributi alle spese di formazione nelle scuole professionali di base"
 lang: "it"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/125597/it"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/125614/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22497"
 format: "pdf"
 ---
+
+5.1.8.1: Accordo intercantonale sui contributi alle spese di formazione nelle scuole professionali di base
+(Accordo sulle scuole professionali di base, ASPr) - 22 giugno 2006
 
 5.1.8.1
 Accordo intercantonale
@@ -78,11 +81,9 @@ e l’adempimento di servizio militare sono considerati come attività lucrative
 e. in tutti gli altri casi, il cantone di domicilio civile dei genitori o dove ha sede l’autorità tutoria con la più
 recente competenza.
 Il. Contributi
+
 Determinazione dell’importo dei contributi
 1
-
-1
-
 Art. 5
 Per l’indennizzo valgono contributi forfetari, graduati in funzione del tipo di formazione (tempo
 pieno / tempo parziale / singole lezioni).
@@ -158,9 +159,11 @@ l’elaborazione delle proposte da sottoporre alla Conferenza dei cantoni firmat
 e ripartite proporzionalmente al numero d’abitanti. La fatturazione avviene annualmente.
 Istanza d’arbitrato
 1
+
+1
+
 Art. 9
 Una commissione arbitrale è istituita per dirimere eventuali controversie che dovessero sorgere
-
 tra i cantoni firmatari circa l’interpretazione e l’applicazione del presente accordo.
 2La commissione è composta di tre membri designati dalle parti. In caso di disaccordo delle parti sulla
 scelta dei membri, la commissione arbitrale è nominata dal Comitato della CDPE.
@@ -206,3 +209,122 @@ educazione ha decretato l’entrata in vigore del presente Accordo con eﬀetto 
 2007/2008.
 
 Pubblicato nel BU 2007, 599.
+
+Allegato
+all’Accordo intercantonale sui contributi alle spese di formazione nelle scuole professionali di base
+[1]
+(Accordo sulle scuole professionalidibase,ASPr)
+-Annidiscuola2009/2010e2010/2011
+1. Offerte e tariffe
+Offerte
+
+Preparazione alla
+formazione
+professionale
+
+Ampiezza
+
+Parte scolastica, da 1 a
+2,5 giorni alla settimana
+Parte scolastica, da 3 a
+5 giorni alla settimana
+
+Osservazioni
+
+[2]
+
+Tariffa
+annuale fr
+7 100.--
+
+13 500.--
+
+Scuola professionale
+di base
+
+Lezione singola
+settimanale all’anno
+
+[4]
+
+Tempo parziale
+
+da 1 a 7 lezioni
+
+[3]
+
+900.-- per
+lezione
+
+Tirocinio duale (da 1 7 100.-a 2 giorni) con o
+senza maturità
+professionale
+
+[5]
+
+Tempo pieno
+
+Maturità professionale Tempo pieno per 1
+dopo il tirocinio
+[6]
+anno
+Parallela all’attività
+professionale, per 2
+
+integrata
+Scuole d’arti e
+13 500.-mestieri, SMC, anno
+di base del tirocinio
+(corsi interaziendali
+inclusi)
+13 500.--
+
+7 100.--
+
+[7]
+
+anni
+Corsi specializzati
+intercantonali
+Procedure di
+qualificazione
+Formazioni di ricupero
+Sostegno individuale
+specializzato nella
+formazione di base di
+due anni
+
+Chiarimento da parte
+della CSFP (art. 6)
+Chiarimento da parte
+della CSFP (art. 6)
+Chiarimento da parte
+della CSFP (art. 6)
+Chiarimento da parte
+della CSFP (art. 6)
+
+In questi contributi è compreso un importo forfetario per spese d’infrastruttura pari al 10% delle spese nette
+d’esercizio (in conformità all’art. 5 cpv. 2 lett. b).
+2. Data di riferimento
+La data di riferimento per stabilire il numero degli allievi è fissata al 15 novembre.
+
+[1]
+[2]
+[3]
+[4]
+
+Modifica del 13 marzo 2008; entrata in vigore il 1° agosto 2009.
+I contributi si basano sui risultati raccolti dall’UFFT per l’anno 2006.
+Con una frequenza inferiore a 8 lezioni settimanali si applica la tariffa per lezioni singole.
+
+Nei casi in cui l’insegnamento delle conoscenze professionali e quello della cultura generale hanno luogo in
+due distinte sedi fuori cantone, deve essere corrisposta al massimo la tariﬀa ordinaria. La ripartizione è regolata
+tra i cantoni coinvolti.
+[5]
+Nei casi in cui l’insegnamento delle conoscenze professionali e quello della cultura generale hanno luogo in
+due distinte sedi fuori cantone, deve essere corrisposta al massimo la tariﬀa ordinaria. La ripartizione è regolata
+tra i cantoni coinvolti.
+[6]
+Altri tipi di formazione: contributi pro rata temporis (contributo per tutta la durata, fr. 13 500.--).
+[7]
+Altri tipi di formazione: contributi pro rata temporis (contributo per tutta la durata, fr. 13 500.--).
