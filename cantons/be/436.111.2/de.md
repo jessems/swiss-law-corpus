@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.2"
 title: "Statut der Universität Bern"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/114093/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/114116/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21025"
 format: "pdf"
 ---
@@ -93,11 +93,13 @@ stehen.
 Art. 7
 Weiter- und Fortbildung
 1. Allgemeines
-1 Die Weiter- und die Fortbildung sind eine gesamtuniversitäre Aufgabe.
-2 Sie werden durch die Fakultäten, Institute und Kliniken sowie die weiteren Organisationseinheiten,
+1 Die Weiter- und die Fortbildung sind universitäre Aufgaben. Die Weiterbildung ist Teil der Strategie der
 
-gegebenenfalls in Zusammenarbeit mit der Weiterbildungskommission und der Koordinationsstelle für
-Weiterbildung, getragen.
+Universität. [Fassung vom 17. 6. 2009]
+2 Die Weiter- und die Fortbildung werden durch die Fakultäten, Institute und Kliniken sowie die weiteren
+
+Organisationseinheiten, gegebenenfalls in Zusammenarbeit mit der Weiterbildungskommission und dem
+Zentrum für universitäre Weiterbildung, getragen. [Fassung vom 17. 6. 2009]
 3 Die Angebote sind auf die Praxis auszurichten und wenn immer möglich in Zusammenarbeit mit Dritten
 
 durchzuführen.
@@ -105,15 +107,18 @@ durchzuführen.
 5 Besondere Bestimmungen über die Weiter- und Fortbildung, namentlich solche der Medizinischen
 
 Fakultäten, bleiben vorbehalten.
-Art. 8
+Art. 8 [Fassung vom 17. 6. 2009]
 2. Weiterbildungsangebote
-1 Die Weiterbildung wird in der Form von Nachdiplomstudien, Zertifikatskursen und Weiterbildungskursen
+1 Die Weiterbildung wird in der Form von Weiterbildungsstudiengängen (mit den Abschlüssen Master of
 
-angeboten.
-2 Die Nachdiplomstudien und die Zertifikatskurse werden durch besondere Reglemente geregelt. Diese
+Advanced Studies, Diploma of Advanced Studies, Certificate of Advanced Studies) und
+Weiterbildungskursen angeboten.
+2 Die Weiterbildungsstudiengänge werden durch besondere Reglemente geregelt. Diese werden durch
 
-werden durch die beteiligten Fakultäten und die anderen, diesen entsprechenden Organisationseinheiten
-nach Anhörung der Weiterbildungskommission erlassen und bedürfen der Genehmigung durch den Senat.
+die beteiligten Fakultäten und die anderen, diesen entsprechenden Organisationseinheiten nach Anhörung
+der Weiterbildungskommission erlassen und bedürfen der Genehmigung durch den Senat.
+3 Der Senat kann die Kompetenz gemäss Absatz 2 an die Universitätsleitung delegieren.
+
 Art. 9
 3. Zulassung zur Weiterbildung
 1 Die Weiterbildung richtet sich grundsätzlich an Personen mit Hochschulabschluss und Berufspraxis.
@@ -123,6 +128,7 @@ Art. 9
 
 Zulassungsbeschränkungen. Die Zulassungskriterien müssen vorgängig bekanntgegeben werden.
 Art. 10
+
 4. Finanzierung der Weiterbildung
 1 Die Finanzierung der Weiterbildung erfolgt durch
 
@@ -152,9 +158,11 @@ Art. 11
 4 Die Trägerschaft bestimmt die Höhe der Kursgelder. Diese sind kostendeckend und marktgerecht
 
 festzulegen.
-Art. 12
-Mitwirkung an der Lehrerinnen- und Lehrerbildung
-Die Universität wirkt an der Lehrerinnen- und Lehrerbildung sowie an weiteren Bildungsgängen mit.
+Art. 12 [Fassung vom 17. 6. 2009]
+Zusammenarbeit mit anderen Bildungseinrichtungen
+1 Die Universität arbeitet mit anderen Bildungseinrichtungen zusammen.
+2 Diese Zusammenarbeit wird in der Regel über Leistungsverträge geregelt.
+
 Art. 13
 Körperschaften und Stiftungen
 1 Die Universität kann im Rahmen ihrer Aufgaben Körperschaften und Stiftungen des privaten oder des
@@ -170,8 +178,8 @@ Art. 14
 Allgemeines
 1 Wer die entsprechenden gesetzlichen und reglementarischen Voraussetzungen erfüllt, hat Anspruch auf
 
-Verleihung des mit dem Lizentiat, dem Diplom, der Promotion oder einem anderen universitären Abschluss
-verbundenen Titels.
+Verleihung des mit dem Bachelor, dem Master, dem Lizentiat, dem Diplom, der Promotion oder einem
+anderen universitären Abschluss verbundenen Titels. [Fassung vom 17. 6. 2009]
 2 Mit der Verleihung eines Titels ist kein Anspruch auf Anstellung an der Universität verbunden.
 
 Art. 15
@@ -186,13 +194,13 @@ auf Antrag der zuständigen Fakultät aberkannt werden, wenn die Inhaberin oder 
 der Universität nicht mehr durch Forschung und Lehre verbunden ist.
 Art. 16
 Titularprofessur
-1 Die Universitätsleitung kann auf Antrag der Fakultäten und der Konferenz der gesamtuniversitären
 
-Einheiten die Titularprofessur an Privatdozentinnen und Privatdozenten oder Lehrbeauftragte, die an der
-Universität tätig sind, erteilen. Diese müssen sich durch eine mehrjährige erfolgreiche Lehr- oder
-Forschungstätigkeit und einen entsprechenden wissenschaftlichen oder beruflichen Leistungsausweis
-auszeichnen. Die Universitätsleitung legt die Anforderungen im Einzelnen fest. [Fassung vom 6. 2. 2008]
+1 Die Universitätsleitung kann auf Antrag der Fakultäten [Fassung vom 17. 6. 2009] die Titularprofessur an
 
+Privatdozentinnen und Privatdozenten oder Lehrbeauftragte, die an der Universität tätig sind, erteilen.
+Diese müssen sich durch eine mehrjährige erfolgreiche Lehr- oder Forschungstätigkeit und einen
+entsprechenden wissenschaftlichen oder beruflichen Leistungsausweis auszeichnen. Die
+Universitätsleitung legt die Anforderungen im Einzelnen fest. [Fassung vom 6. 2. 2008]
 2 Das Recht, den Titel zu führen, erlischt bei Aufgabe der Tätigkeit an der Universität. [Fassung vom 6. 2.
 
 2008]
@@ -200,11 +208,10 @@ auszeichnen. Die Universitätsleitung legt die Anforderungen im Einzelnen fest. 
 
 Art. 16a [Eingefügt am 6. 2. 2008]
 Assoziierte Professur
-1 Die Universitätsleitung kann auf Antrag der Fakultäten und der Konferenz der gesamtuniversitären
+1 Die Universitätsleitung kann auf Antrag der Fakultäten [Fassung vom 17. 6. 2009] die assoziierte
 
-Einheiten die assoziierte Professur den an der Universität hauptamtlich tätigen Privatdozentinnen und
-Privatdozenten erteilen. Voraussetzung ist eine Habilitation. Die Universitätsleitung legt die Anforderungen
-im Einzelnen fest.
+Professur den an der Universität hauptamtlich tätigen Privatdozentinnen und Privatdozenten erteilen.
+Voraussetzung ist eine Habilitation. Die Universitätsleitung legt die Anforderungen im Einzelnen fest.
 2 Das Recht, den Titel zu führen, erlischt bei Aufgabe der Tätigkeit an der Universität. Bei Aufgabe der
 
 Tätigkeit infolge Krankheit oder Invalidität und bei Rücktritt infolge Erreichens der gesetzlichen
@@ -218,9 +225,8 @@ Honorarprofessur
 die sich in einem wissenschaftlichen Beruf oder in ihrer öffentlichen Stellung um die Universität verdient
 gemacht haben und mit der Universität in besonderer Weise, namentlich durch Lehrtätigkeit, verbunden
 sind.
-2 Den Fakultäten, der Konferenz der gesamtuniversitären Einheiten und der Kantonalen Konferenz der
+2 Den Fakultäten steht das Vorschlagsrecht zu. [Fassung vom 17. 6. 2009]
 
-Lehrerinnen- und Lehrerbildung steht das Vorschlagsrecht zu.
 Art. 18
 Ehrendoktorat
 1 Die Fakultäten können im Namen der Universität das Ehrendoktorat für hervorragende Leistungen in
@@ -257,9 +263,9 @@ gefälscht hat (Wissenschaftsbetrug).
 3 Überdies entzieht er den Titel, wenn die Trägerin oder der Träger in Ausübung der wissenschaftlichen
 
 Tätigkeit eine schwere Straftat begangen hat.
+
 3. Evaluation
 Art. 21
-
 Grundsatz
 1 Die Universität überprüft regelmässig die Qualität von Lehre, Forschung und Dienstleistung.
 2 Zweck der Evaluation ist die Qualitätssicherung und die Qualitätsverbesserung der Aufgabenerfüllung.
@@ -319,9 +325,9 @@ Vertretung der Universität gegen aussen
 2 Sie oder er oder ein anderes, in der Geschäftsordnung über die Universitätsleitung ermächtigtes Mitglied
 
 der Universitätsleitung schliesst namens der Universität Verträge und andere Vereinbarungen, namentlich
+
 Leistungsvereinbarungen, mit Dritten ab.
 Art. 26
-
 Fachspezifische Zusammenarbeit mit Dritten
 1. Allgemeines
 1 Die fachspezifische Zusammenarbeit der Universität mit Dritten ist Sache der Fakultäten, der Institute
@@ -361,11 +367,9 @@ von Doppelspurigkeiten aufeinander abzustimmen.
 2 Die Koordination gesamtuniversitärer Projekte ist Aufgabe der Universitätsleitung. Über interfakultäre
 
 Projekte orientieren die Organisatorinnen und Organisatoren die Universitätsleitung.
-Art. 30
+Art. 30 [Fassung vom 17. 6. 2009]
 2. Bibliothekswesen
-1 Die Universität koordiniert das Bibliothekswesen.
-2 Sie schliesst mit der Stadt- und Universitätsbibliothek eine Leistungsvereinbarung ab.
-
+Die Universitätsbibliothek ist verantwortlich für das Bibliothekswesen.
 Art. 31 [Fassung vom 6. 2. 2008]
 Collegium generale und Forum für Universität und Gesellschaft [Fassung vom 24. 10. 2007]
 1 Zur Förderung des fächerübergreifenden Dialogs und der Zusammenarbeit zwischen Universität und
@@ -382,10 +386,10 @@ Universität und Gesellschaft. Es stellt sich wissenschaftlichen und gesellschaf
 eines wechselseitigen Austausches und der Verbesserung des gegenseitigen Verständnisses von
 Gesellschaft und Universität. Es führt zu diesem Zweck fächerübergreifende Projekte durch. Das Weitere
 regelt ein Reglement des Senats.
+
 4 Das Collegium generale und das Forum für Universität und Gesellschaft stimmen ihre Tätigkeiten
 
 aufeinander ab.
-
 5 Die Fakultäten und die weiteren Organisationseinheiten sind gehalten, bei der Planung und
 
 Durchführung von Veranstaltungen und Projekten des Collegium generale und des Forums für Universität
@@ -453,6 +457,7 @@ Kommission) zugeordnet.
 2 Die Abteilung für die Gleichstellung von Frauen und Männern unterstützt die universitären Organe bei
 
 deren Aufgabe, die tatsächliche Gleichstellung von Frauen und Männern im universitären Bereich zu
+
 verwirklichen.
 3 Die universitären Organe stellen der Abteilung für die Gleichstellung von Frauen und Männern die zur
 
@@ -594,7 +599,6 @@ Lehrveranstaltungen vollständig verhindert sind, können von der Universitätsl
 2 Die Beurlaubung gilt jeweils für ein Semester und kann höchstens zweimal hintereinander, jedoch
 
 insgesamt nicht mehr als viermal bewilligt werden.
-
 3 Beurlaubte Studierende dürfen keine Lehrveranstaltungen besuchen, sind jedoch bei Vorliegen aller
 
 weiteren Voraussetzungen zum Ablegen von Zwischenprüfungen und zur Einreichung von schriftlichen
@@ -674,17 +678,42 @@ Gestaltung von Formularen, Kontrollblatt, Immatrikulationsbelege, Testatheft und
 [Absätze 3–5 entsprechen den bisherigen Absätzen 1–3]
 
 2. Disziplin
+Art. 52 [Fassung vom 17. 6. 2009]
+1 Ein Verstoss gegen die Disziplinarordnung liegt vor, wenn Studierende gegen die Haus- oder
 
-Art. 52
-1 Studierende, die gegen die Hausordnung oder bei Gelegenheit ihres Studiums gegen Verbote oder
+Studienordnung oder bei Gelegenheit ihres Studiums gegen Verbote oder Gebote der Rechtsordnung
+verstossen.
+2 Bei einem leichten Verstoss gegen die Disziplinarordnung oder gegen den Grundsatz der Lauterkeit der
 
-Gebote der Rechtsordnung verstossen, erhalten von der Dekanin oder vom Dekan der zuständigen
-Fakultät, in gravierenden Fällen von der Rektorin oder vom Rektor, einen Verweis.
-2 In schweren Fällen kann die Rektorin oder der Rektor gegen die fehlbare Person ein Hausverbot
+Wissenschaft kann die Dekanin oder der Dekan der zuständigen Fakultät der fehlbaren Person einen
+Verweis erteilen.
+3 Bei einem schweren oder wiederholten Verstoss gegen die Disziplinarordnung oder gegen den
 
-verfügen und die weiteren, im Interesse der Aufrechterhaltung des regulären Universitätsbetriebes
-liegenden Massnahmen treffen. Die Strafverfolgung bleibt vorbehalten.
-3 Das Disziplinarrecht der Mitarbeiterinnen und Mitarbeiter richtet sich nach den Vorschriften der
+Grundsatz der Lauterkeit der Wissenschaft sind folgende Sanktionen möglich:
+a
+
+Die Rektorin oder der Rektor kann der fehlbaren Person einen Verweis erteilen.
+
+b
+
+Die Universitätsleitung kann einen Ausschluss von einzelnen Lehrveranstaltungen oder von der
+Benützung einzelner Universitätseinrichtungen für die Dauer von einem oder mehreren
+Semestern verfügen, wobei diese Massnahmen miteinander verbunden werden können.
+
+c
+
+Die Universitätsleitung kann einen vorübergehenden oder dauerhaften Ausschluss vom Studium
+an der Universität verfügen.
+
+4 Wenn die Umstände es erfordern, kann die Rektorin oder der Rektor zusätzlich oder anstelle der in
+
+Absatz 3 Buchstabe a vorgesehenen Sanktion ein befristetes oder unbefristetes Hausverbot verfügen und
+weitere, im Interesse der Aufrechterhaltung des regulären Universitätsbetriebes liegende Massnahmen
+treffen.
+5 Weitere rechtliche Massnahmen, namentlich die Einleitung einer Strafverfolgung oder der Entzug von
+
+Titeln, bleiben vorbehalten.
+6 Das Disziplinarrecht der Mitarbeiterinnen und Mitarbeiter richtet sich nach den Vorschriften der
 
 kantonalen Personalgesetzgebung.
 IV. Mitwirkung und Mitbestimmung
@@ -715,17 +744,13 @@ Einheit beraten wird, steht Vertreterinnen oder Vertretern dieser Einheit das An
 Art. 55
 Vertretung der Fakultäten
 1 Die Fakultäten sind in allen gesamtuniversitären Gremien angemessen vertreten.
+
 2 Das Verfahren der Entsendung von Vertreterinnen und Vertretern der Fakultäten richtet sich nach den
 
 Fakultätsreglementen. Das zuständige universitäre Wahlorgan weicht nur aus triftigen Gründen vom
 Wahlvorschlag der Fakultäten ab.
 Art. 56
-Vertretung der Konferenz der gesamtuniversitären Einheiten
-1 Die Konferenz der gesamtuniversitären Einheiten ist grundsätzlich in allen universitären Gremien
-
-angemessen vertreten.
-2 Über Ausnahmen von der Vertretung entscheidet das Wahlorgan des in Frage stehenden Gremiums.
-
+... [Aufgehoben am 17. 6. 2009]
 Art. 57
 Vertretung der Dozentinnen und Dozenten gemäss Artikel 21 Absatz 1 Buchstaben b bis e UniG, der
 Assistentinnen und Assistenten sowie der Studierenden
@@ -733,7 +758,6 @@ Assistentinnen und Assistenten sowie der Studierenden
 
 Assistentinnen und Assistenten sowie die Studierenden sind grundsätzlich in allen universitären Gremien
 angemessen vertreten.
-
 2 Dabei gehören grossen Gremien mindestens je zwei Vertreterinnen oder Vertreter, kleinen mindestens
 
 je eine Vertreterin oder ein Vertreter an.
@@ -783,6 +807,7 @@ an.
 3 Die Vertretung der Dozentinnen und Dozenten gemäss Artikel 21 Absatz 1 Buchstaben b bis eUniG
 
 richtet sich nach den Fakultätsreglementen.
+
 Art. 61
 Mitwirkung und Mitbestimmung in fakultären Kommissionen
 1 Die Fakultätsreglemente sehen die angemessene Vertretung der Dozentinnen und Dozenten gemäss
@@ -796,7 +821,6 @@ von diesem Grundsatz vorsehen.
 gesamtuniversitären Einheiten
 Art. 62
 Institute und Kliniken
-
 1 Die Fakultätsreglemente können die Mitwirkung und Mitbestimmung der Mitarbeiterinnen und Mitarbeiter
 
 und der Studierenden an den Instituten und Kliniken vorsehen (Institutskonferenz).
@@ -837,7 +861,7 @@ eine Delegierte oder ein Delegierter der gesamtuniversitären Einheiten,
 
 e
 
-zwei Delegierte der Lehrerinnen- und Lehrerbildung,
+... [Aufgehoben am 17. 6. 2009]
 
 f
 
@@ -849,17 +873,16 @@ e UniG [BSG 436.11], der Assistentinnen und Assistenten sowie der Studierenden.
 anderen Delegierten in den Senat entsenden.
 4 Das Verfahren der Senatswahlen richtet sich für die Fakultätsdelegierten nach den
 
-Fakultätsreglementen, für die Delegierten der Lehrerinnen- und Lehrerbildung nach deren Reglement, für
-die Dozentinnen und Dozenten gemäss Artikel 21 Absatz 1 Buchstaben b bis e UniG und die
-Assistentinnen und Assistenten nach den jeweiligen Statuten der vom Senat für massgeblich erklärten
-Vereinigungen und für die Studierenden nach den Statuten der Vereinigung der Studierenden.
-5 Die oder der Delegierte der gesamtuniversitären Einheiten wird von der Konferenz der
-
-gesamtuniversitären Einheiten gewählt.
+Fakultätsreglementen, für die Dozentinnen und Dozenten gemäss Artikel 21 Absatz 1 Buchstaben b bis e
+UniG und die Assistentinnen und Assistenten nach den jeweiligen Statuten der vom Senat für massgeblich
+erklärten Vereinigungen und für die Studierenden nach den Statuten der Vereinigung der Studierenden.
+[Fassung vom 17. 6. 2009]
+5 ... [Aufgehoben am 17. 6. 2009]
 6 Diejenigen Mitglieder des Senats, die diesem nicht von Amtes wegen angehören, werden auf zwei Jahre
 
 gewählt. Wiederwahl ist möglich.
 Art. 65
+
 Aufgaben
 1 Der Senat
 
@@ -909,10 +932,9 @@ Art. 66
 Arbeitsweise
 1 Der Senat tritt mindestens einmal im Semester zusammen. Die Rektorin oder der Rektor, jede Fakultät,
 
-die Konferenz der gesamtuniversitären Einheiten, die Kantonale Konferenz der Lehrerinnen- und
-Lehrerbildung, die Vereinigung der Dozentinnen und Dozenten gemäss Artikel 21 Absatz 1 Buchstaben b
-bis fUniG [BSG 436.11], die Vereinigung der Assistentinnen und Assistenten, die Vereinigung der
-Studierenden oder fünf Mitglieder des Senats können jederzeit eine Senatssitzung verlangen.
+die Vereinigung der Dozentinnen und Dozenten gemäss Artikel 21 Absatz 1 Buchstaben b bis f UniG
+[BSG 436.11], die Vereinigung der Assistentinnen und Assistenten, die Vereinigung der Studierenden oder
+fünf Mitglieder des Senats können jederzeit eine Senatssitzung verlangen. [Fassung vom 17. 6. 2009]
 2 Jedes Mitglied des Senats hat eine Stimme. Die Rektorin oder der Rektor hat den Stichentscheid.
 3 Der Senat kann die Teilnahme von Nichtmitgliedern an seinen Sitzungen beschliessen. Nichtmitgliedern
 
@@ -1083,7 +1105,6 @@ Geschäftsordnung übertragene Aufgaben.
 Art. 71
 4. Akademische Direktorin oder akademischer Direktor und Verwaltungsdirektorin oder
 Verwaltungsdirektor
-
 Die akademische Direktorin oder der akademische Direktor und die Verwaltungsdirektorin oder der
 Verwaltungsdirektor leiten die akademische Direktion bzw. die Verwaltungsdirektion und erfüllen die ihnen
 durch die Geschäftsordnung oder die Rektorin oder den Rektor zugewiesenen Aufgaben.
@@ -1096,7 +1117,7 @@ Arten
 a
 
 Kommissionen mit gesamtuniversitären Aufgaben:
-1. ... [Aufgehoben am 24. 10. 2007]
+1. Weiterbildungskommission, [Fassung vom 17. 6. 2009]
 2. Collegium generale.
 
 b
@@ -1182,11 +1203,50 @@ Konsultation der Finanz- und Planungskommission [Fassung vom 29. 6. 2005] .
 3 Der Finanz- und Planungskommission [Fassung vom 29. 6. 2005] wird jederzeit Einblick in alle für die
 
 Erfüllung ihrer Aufgaben erforderlichen Akten gewährt.
+Art. 75a [Eingefügt am 17. 6. 2009]
+3. Insbesondere der Weiterbildungskommission
+1 Die Weiterbildungskommission (WBK)
+
+a
+
+legt die Rahmenbedingungen fest und ist zuständig für die Koordination und die Sicherstellung
+der Qualität der Weiterbildung auf der Ebene der Gesamtuniversität,
+
+b
+
+übt die fachliche Aufsicht über das Zentrum für universitäre Weiterbildung (ZUW) aus,
+
+c
+
+erfüllt weitere, ihr von der Universitätsleitung übertragene Aufgaben.
+
+2 Der WBK fachlich zugeordnet ist das ZUW. Dieses
+
+a
+
+unterstützt und begleitet die Fakultäten, Institute und weiteren Organisationseinheiten bei der
+Vorbereitung, Durchführung und Auswertung der Weiterbildungsprogramme,
+
+b
+
+nimmt weiterbildungsrelevante Forschungs-, Lehr- und Beratungsaufgaben wahr und führt selbst
+Weiterbildungsveranstaltungen durch,
+
+c
+
+ist administrativ dem Rektorat angegliedert,
+
+d
+
+erfüllt den ihm von der Universitätsleitung mit den zugewiesenen Mitteln erteilten
+Leistungsauftrag.
+
 1.3.2 Spezialkommissionen
 Art. 76
 1 Die Universitätsleitung kann Spezialkommissionen zur Vorbereitung von Geschäften einsetzen, die
 
 keiner Ständigen Kommission übertragen sind.
+
 2 Die Spezialkommissionen bestehen aus der oder dem Vorsitzenden und mindestens fünf, in der Regel
 
 höchstens zwölf weiteren, auf höchstens vier Jahre gewählten Mitgliedern. Wiederwahl ist möglich.
@@ -1226,7 +1286,6 @@ Departementen zusammengefasst werden. Die Fakultätsreglemente regeln deren Stel
 436.11] an Ständige Ausschüsse delegiert werden. Ständige Ausschüsse, die abschliessend
 
 Fakultätsgeschäfte behandeln, sind Organe der Universität.
-
 Art. 79
 Aufgaben
 1 Die Fakultäten erfüllen die ihnen von der Universitätsgesetzgebung, vom Senat und von der
@@ -1275,10 +1334,11 @@ die Förderung ihres wissenschaftlichen Nachwuchses.
 
 Art. 80
 Zusammensetzung der Fakultätskollegien, der Ständigen Ausschüsse und der Departementskonferenzen
-1 Den Fakultätskollegien gehören alle ordentlichen Professorinnen und Professoren sowie die
+1 Den Fakultätskollegien gehören alle ordentlichen und ausserordentlichen Professorinnen und
 
-Vertreterinnen und Vertreter der Dozentinnen und Dozenten gemäss Artikel 21 Absatz 1 Buchstaben bbis
-eUniG [BSG 436.11], der Assistentinnen und Assistenten und der Studierenden an.
+Professoren [Fassung vom 17. 6. 2009] sowie die Vertreterinnen und Vertreter der Dozentinnen und
+Dozenten gemäss Artikel 21 Absatz 1 Buchstaben bbis eUniG [BSG 436.11], der Assistentinnen und
+Assistenten und der Studierenden an.
 2 Den Fakultätskollegien können überdies weitere Personen angehören. Die Zahl der weiteren Mitglieder
 
 darf einen Zehntel aller Mitglieder des Fakultätskollegiums nicht übersteigen.
@@ -1361,6 +1421,7 @@ und Erwerbstätigkeit.
 
 gleichwertige Ersatzveranstaltungen angeboten werden.
 Art. 85
+
 Habilitationsreglemente
 Die Fakultäten erlassen reglementarische Bestimmungen über die Voraussetzungen für die Habilitation
 (Habilitationsreglemente).
@@ -1392,7 +1453,6 @@ sinngemäss nach den Bestimmungen über die Mitwirkung und Mitbestimmung in den 
 Reglemente.
 3.2 Gesamtuniversitäre Einheiten
 Art. 88
-
 Allgemeines
 1 Der Senat kann zur Erfüllung wissenschaftlicher oder anderer Aufgaben der Universität
 
@@ -1408,25 +1468,7 @@ Diese Kommission und ihre Vorsitzende oder ihr Vorsitzender sind Organe der Univ
 einer Ständigen Kommission zugeordnet werden, welche die Einheit bei der Erfüllung ihrer Aufgaben
 unterstützt.
 Art. 89
-Konferenz der gesamtuniversitären Einheiten
-1 Der Konferenz der gesamtuniversitären Einheiten gehören die Direktorinnen und Direktoren der
-
-wissenschaftlich tätigen gesamtuniversitären Einheiten und die Vorsitzenden der Kommissionen, denen
-diese zugeordnet sind, an. [Fassung vom 12. 12. 2001]
-2 Die Konferenz soll zur Stärkung fakultätsübergreifender Forschung und Lehre beitragen.
-3 Sie ist für alle Angelegenheiten zuständig, welche die gesamtuniversitären Einheiten gesamthaft
-
-betreffen, insbesondere für
-a
-
-die Wahl der Delegierten in gesamtuniversitäre Gremien, insbesondere in den Senat;
-
-b
-
-die Ausübung der Vorschlagsrechte betreffend die Verleihung der Titular- und Honorarprofessur.
-
-4 Die Konferenz gibt sich eine Geschäftsordnung, die der Genehmigung durch den Senat unterliegt.
-
+... [Aufgehoben am 17. 6. 2009]
 Art. 90
 Interfakultäre Koordinationsstelle für Allgemeine Ökologie
 1 Die Interfakultäre Koordinationsstelle für Allgemeine Ökologie (IKAÖ) betreibt und koordiniert Lehre,
@@ -1461,37 +1503,12 @@ verleihen.
 4 Der Senat regelt das Weitere mit einem Reglement.
 
 Art. 91
-Koordinationsstelle für Weiterbildung
-1 Die Koordinationsstelle für Weiterbildung (KWB) unterstützt und begleitet die Fakultäten, Institute und
-
-weiteren Organisationseinheiten bei der Vorbereitung, Durchführung und Auswertung der
-Weiterbildungsprogramme. Sie nimmt weiter- und fortbildungsrelevante Forschungs-, Lehr- und
-Beratungsaufgaben wahr und führt selbst Weiter- und Fortbildungsveranstaltungen durch.
-2 Die KWB ist der Weiterbildungskommission (WBK) zugeordnet. Diese ist insbesondere zuständig für
-
-a
-
-die Koordination und Förderung der Weiterbildung auf der Ebene der Gesamtuniversität;
-
-b
-
-die Vorbereitung von die Koordinationsstelle betreffenden Strukturberichten zuhanden der
-Universitätsleitung;
-
-c
-
-die Vorbereitung des Ernennungsantrages zuhanden der Universitätsleitung für die Besetzung
-der Professur der Koordinationsstelle.
-
-3 Der Senat regelt das Weitere mit einem Reglement.
-
+... [Aufgehoben am 17. 6. 2009]
 Art. 92
 ... [Aufgehoben am 29. 6. 2005]
-4. Die Kantonale Konferenz der Lehrerinnen- und Lehrerbildung
+4. ... [Aufgehoben am 17. 6. 2009]
 Art. 93
-Die Beziehung zwischen der Universität und der Kantonalen Konferenz der Lehrerinnen- und
-Lehrerbildung richtet sich nach der Gesetzgebung über die Universität und die Lehrerinnen- und
-Lehrerbildung.
+... [Aufgehoben am 17. 6. 2009]
 VI. Gebühren
 Art. 94
 Abgaben und Gebühren für soziale und kulturelle Einrichtungen der Universität
@@ -1503,7 +1520,8 @@ Soziale Einrichtungen und Sport:
 1. Sozialkasse der Universität,
 2. Kinderkrippen,
 3. Mensen, [Fassung vom 20. 11. 2002]
-4. Universitätssport. [Entspricht der bisherigen Ziffer 3]
+4. Universitätssport, [Entspricht der bisherigen Ziffer 3]
+5. Logierhäuser. [Eingefügt am 17. 6. 2009]
 
 b
 
@@ -1528,18 +1546,18 @@ Verpflegungsautomaten wird eine kostendeckende Gebühr erhoben.
 
 Benützung von Bibliotheken ist nur zulässig, sofern der Universitätsbetrieb dadurch nicht beeinträchtigt
 wird. Die Gebühren sind kostendeckend auszugestalten und richten sich nach besonderem Reglement.
+
 3 Ausnahmsweise, namentlich bei Veranstaltungen von besonderem universitärem oder kulturellem
 
 Interesse, können die Gebühren für die Benützung der universitären Infrastruktur durch Dritte reduziert
 oder erlassen werden.
 Art. 96
 2. Insbesondere im Bibliothekswesen
-
 1 Die Benützung der universitären Bibliotheken ist für Universitätsangehörige grundsätzlich unentgeltlich.
 2 Die Erhebung von Gebühren für besondere bibliothekarische Dienstleistungen bleibt vorbehalten. Die
 
-zuständigen Organe erlassen Gebührentarife, die der Genehmigung durch die Zentrale
-Bibliothekskommission der Universität (ZEBU) unterliegen.
+zuständigen Organe erlassen Gebührentarife, die der Genehmigung durch die Verwaltungsdirektorin oder
+den Verwaltungsdirektor unterliegen. [Fassung vom 17. 6. 2009]
 VII. Rechtspflege
 Art. 97
 Regelung von Rechtsverhältnissen
@@ -1552,9 +1570,12 @@ Verfahren
 1 Gegen Verfügungen der Organe der Universität mit Ausnahme von Verfügungen des Senats und der
 
 Universitätsleitung kann Beschwerde bei der Rekurskommission erhoben werden.
-2 Gegen Verfügungen des Senats und der Universitätsleitung sowie gegen Beschwerdeentscheide der
+2 Gegen Verfügungen des Senats und der Universitätsleitung kann Beschwerde bei der
 
-Rekurskommission kann Beschwerde bei der Erziehungsdirektion erhoben werden.
+Erziehungsdirektion erhoben werden. [Fassung vom 17. 6. 2009]
+3 Gegen Beschwerdeentscheide der Rekurskommission kann Beschwerde beim Verwaltungsgericht
+
+geführt werden. [Eingefügt am 17. 6. 2009]
 VIII. Schluss- und Übergangsbestimmungen
 Art. 99
 Aufhebung widersprechender Bestimmungen; Erlass und Anpassung von Reglementen
@@ -1578,6 +1599,7 @@ Art. 102
 Die Studienreglemente sehen bei der Einführung von Studienzeitbeschränkungen für die bereits an der
 Universität immatrikulierten Studierenden Übergangsfristen vor.
 Art. 103
+
 4. Konferenz der Lehrerbildungsinstitutionen
 Bis zur Inkraftsetzung der gesetzlichen Bestimmungen über die Kantonale Konferenz der Lehrerinnenund Lehrerbildung gemäss Artikel 50 UniG [BSG 436.11 vom 5. 9. 1996] nimmt die Konferenz der
 Lehrerbildungsinstitutionen gemäss Artikel 4 Absatz 2 des Gesetzes vom 7. Februar 1954 über die
@@ -1585,7 +1607,6 @@ Universität [BSG 436.11 vom 7. 2. 1954] die Mitwirkungs- und Mitbestimmungsrech
 Konferenz der Lehrerinnen- und Lehrerbildung wahr.
 Art. 104
 Inkrafttreten
-
 1 Das Universitätsstatut tritt unter Vorbehalt von Absatz 2 am 1. März 1998 in Kraft.
 2 Die Bestimmungen über die Gewährung von Forschungs- und Bildungsurlauben, das
 
@@ -1628,3 +1649,24 @@ Ausnahmen aus wichtigen Gründen entscheidet die Universitätsleitung.
 Die übrigen bisherigen Titularprofessorinnen und Titularprofessoren behalten ihren bisherigen Titel.
 25.6.2008 St
 BAG 08–79, in Kraft am 1. 9. 2008
+17.6.2009 St
+
+BAG 09–70, in Kraft am 1. 8. 2009
+Übergangsbestimmungen
+1. Die bisher im Rahmen der Konferenz der gesamtuniversitären Einheiten (KGE) bestehenden
+Mitwirkungsrechte werden, soweit die Interfakultäre Koordinationsstelle für Allgemeine Ökologie
+(IKAÖ) betreffend, nach der Aufhebung der KGE bis zur definitiven Regelung der
+organisatorischen Zuordnung des Forums für Allgemeine Ökologie und der IKAÖ grundsätzlich
+durch das Forum für Allgemeine Ökologie wahrgenommen.
+2. Das Forum für Allgemeine Ökologie kann Einsitz nehmen in universitäre Gremien, die für die
+Arbeit der IKAÖ wichtig sind, namentlich in der Finanz- und Planungskommission und in der
+Kommission für Qualitätssicherung und Qualitätsentwicklung. Über die Vertretung in weiteren
+Gremien entscheidet jeweils das Wahlorgan des betreffenden Gremiums. Zum Zeitpunkt des
+Inkrafttretens dieser Übergangsbestimmung vorhandene Vertretungen der KGE in universitären
+Gremien werden als solche des Forums für Allgemeine Ökologie weitergeführt.
+3. Die Vertretung im Senat gemäss Artikel 64 Absatz 2 Buchstabe d UniSt erfolgt durch die
+Präsidentin oder den Präsidenten des Forums für Allgemeine Ökologie.
+4. Dem Forum für Allgemeine Ökologie steht für den Bereich der Allgemeinen Ökologie das
+Antrags- bzw. Vorschlagsrecht gemäss den Artikeln 16, 16a und 17 UniSt zu.
+5. Die Universitätsleitung schliesst mit dem Forum für Allgemeine Ökologie eine
+Leistungsvereinbarung ab.

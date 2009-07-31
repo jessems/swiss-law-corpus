@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.2"
 title: "Statut der Universität Bern"
 lang: "fr"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/114093/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/114116/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21025"
 format: "pdf"
 ---
@@ -94,11 +94,13 @@ public, dans les limites de ses ressources humaines et matérielles.
 Art. 7
 Formation continue et formation complémentaire
 1. Généralités
-1 La formation continue et la formation complémentaire constituent un mandat général de l'Université.
-2 Elle sont assumées par les facultés, les instituts et les cliniques ainsi que les autres unités
+1 La formation continue et la formation complémentaire constituent un mandat de l’Université. La
 
-administratives, éventuellement en collaboration avec la Commission de formation continue et le Centre
-de coordination de la formation continue.
+formation continue fait partie de la stratégie de l’Université. [Teneur du 17. 6. 2009]
+2 La formation continue et la formation complémentaire sont assumées par les facultés, les instituts et les
+
+cliniques ainsi que les autres unités administratives, éventuellement en collaboration avec la Commission
+de la formation continue et le Centre de formation continue universitaire. [Teneur du 17. 6. 2009]
 3 Les cours doivent être axés sur la pratique et, dans la mesure du possible, organisés en collaboration
 
 avec des tiers.
@@ -106,16 +108,18 @@ avec des tiers.
 5 Les dispositions particulières concernant la formation continue et la formation complémentaire, en
 
 particulier celles des facultés de médecine, sont réservées.
-Art. 8
+Art. 8 [Teneur du 17. 6. 2009]
 2. Programmes de formation continue
-1 La formation continue est proposée sous forme d'études postgrades, de cours sanctionnés par un
+1 La formation continue est proposée sous forme de filières de formation continue, sanctionnées par
 
-certificat et de simples cours.
-2 Les études postgrades et les cours sanctionnés par un certificat sont régis par des règlements
+l’obtention du Master of Advanced Studies, du Diploma of Advanced Studies et du Certificate of Advanced
+Studies, et de simples cours.
+2 Les filières de formation continue sont régies par des règlements spécifiques. Ces derniers sont édictés
 
-spécifiques. Ces derniers sont édictés par les facultés concernées et les autres unités administratives
-équivalentes, après consultation de la Commission de formation continue. Ils requièrent l'approbation du
-sénat.
+par les facultés concernées et les autres unités administratives équivalentes, après consultation de la
+Commission de formation continue. Ils requièrent l'approbation du sénat.
+3 Le sénat peut déléguer la compétence prévue à l’alinéa 2 à la direction de l’Université.
+
 Art. 9
 3. Accès à la formation continue
 1 La formation continue s'adresse en principe aux titulaires d'un diplôme de fin d'études universitaires
@@ -125,8 +129,8 @@ diplômes.
 2 L'organisme responsable d'un programme de formation continue décide de l'admission et de la limitation
 
 du nombre d'admissions, en fonction de critères qu'il doit faire connaître à l'avance.
-Art. 10
 
+Art. 10
 4. Financement de la formation continue
 1 Le financement de la formation continue est assuré par
 
@@ -158,9 +162,11 @@ des tiers.
 4 L'organisme responsable des activités fixe le montant de la participation. Cette participation doit s'aligner
 
 sur les tarifs du marché et couvrir la totalité des coûts.
-Art. 12
-Participation à la formation du personnel enseignant
-L'Université participe à la formation du personnel enseignant ainsi qu'à d'autres formations.
+Art. 12 [Teneur du 17. 6. 2009]
+Coopération avec d’autres institutions de formation [Teneur du 17. 6. 2009]
+1 L’Université coopère avec d’autres institutions de formation.
+2 Les modalités de coopération sont généralement réglées dans des contrats de prestations.
+
 Art. 13
 Collectivités et fondations
 1 Dans le cadre de son mandat, l'Université peut instituer des collectivités et des fondations de droit privé
@@ -174,9 +180,9 @@ organismes.
 2. Délivrance et retrait de grades et de titres académiques
 Art. 14
 Généralités
-1 Quiconque remplit les conditions légales et réglementaires prévues a droit au grade lié à la licence, au
+1 Quiconque remplit les conditions légales et réglementaires prévues a droit au grade lié au bachelor, au
 
-diplôme, au doctorat ou à un autre diplôme universitaire.
+master, à la licence [Teneur du 17. 6. 2009] , au diplôme, au doctorat ou à un autre diplôme universitaire.
 2 L'obtention d'un grade ou d'un titre ne donne pas droit à un engagement à l'Université.
 
 Art. 15
@@ -190,24 +196,24 @@ porter le titre de «privat-docent» (PD).
 proposition de la faculté concernée, si le détenteur ou la détentrice du titre ne collabore plus avec
 l'Université en matière de recherche et d'enseignement.
 Art. 16
+
 Titre de professeur(e) titulaire
-1 La direction de l’Université peut, sur proposition des facultés et de la Conférence des unités
+1 La direction de l’Université peut, sur proposition des facultés [Teneur du 17. 6. 2009] , délivrer le titre de
 
-universitaires centrales, délivrer le titre de professeur ou de professeure titulaire aux privat-docents ou aux
-
-chargés de cours travaillant à l’Université. Ces derniers doivent justifier d’une activité de recherche ou
-d’enseignement fructueuse de longue date et posséder des compétences scientifiques ou professionnelles
-reconnues. La direction de l’Université fixe les exigences en détail. [Teneur du 6. 2. 2008]
+professeur ou de professeure titulaire aux privat-docents ou aux chargés de cours travaillant à l’Université.
+Ces derniers doivent justifier d’une activité de recherche ou d’enseignement fructueuse de longue date et
+posséder des compétences scientifiques ou professionnelles reconnues. La direction de l’Université fixe
+les exigences en détail. [Teneur du 6. 2. 2008]
 2 Le droit de porter le titre s’éteint en cas de cessation de l’activité universitaire. [Teneur du 6. 2. 2008]
 3 ... [Abrogé le 6. 2. 2008]
 
 Art. 16a [Introduit le 6. 2. 2008]
 Titre de professeur(e) associé(e)
-1 La direction de l’Université peut, sur proposition des facultés et de la Conférence des unités
+1 La direction de l’Université peut, sur proposition des facultés [Teneur du 17. 6. 2009] , délivrer le titre de
 
-universitaires centrales, délivrer le titre de professeur associé ou de professeure associée aux personnes
-exerçant à titre principal la fonction de privat-docent à l’Université, à condition que ces dernières soient au
-bénéfice d’une habilitation. La direction de l’Université fixe les exigences en détail.
+professeur associé ou de professeure associée aux personnes exerçant à titre principal la fonction de
+privat-docent à l’Université, à condition que ces dernières soient au bénéfice d’une habilitation. La
+direction de l’Université fixe les exigences en détail.
 2 Le droit de porter le titre s’éteint en cas de cessation de l’activité universitaire. En cas d’abandon de
 
 l’activité à la suite d’une maladie ou d’une invalidité et en cas de départ à l’âge légal de la retraite, le titre
@@ -222,9 +228,8 @@ Titre de professeur(e) honoraire
 professeure honoraire à des personnalités qui ont rendu de grands services à l'Université dans l'exercice
 d'une profession scientifique ou d'une fonction publique et qui ont un lien particulier, notamment par leur
 activité d'enseignement, avec l'Université.
-2 Les facultés, la Conférence des unités universitaires centrales et la Conférence cantonale des
+2 Les facultés jouissent du droit de proposition. [Teneur du 17. 6. 2009]
 
-institutions de formation du personnel enseignant jouissent du droit de proposition.
 Art. 18
 Titre de docteur(e) honoris causa
 1 Les facultés peuvent, au nom de l’Université, délivrer le titre de docteur ou docteure honoris causa à des
@@ -316,12 +321,12 @@ plus fréquentes pour l'enseignement que pour la recherche.
 mesure de leurs moyens.
 4. Collaboration, coordination, relations publiques et information
 Art. 25
+
 Représentation de l'Université à l'extérieur
 1 Le recteur ou la rectrice représente l'Université à l'extérieur.
 2 Il, elle ou un autre membre habilité par le règlement interne de la direction de l'Université conclut des
 
 contrats et d'autres conventions, notamment des conventions de prestations, avec des tiers au nom de
-
 l'Université.
 Art. 26
 Collaboration spécifique avec des tiers
@@ -365,11 +370,9 @@ d'éviter le cloisonnement des domaines d'activité.
 
 l'Université dans son ensemble. Les organisateurs et les organisatrices de projets interfacultaires
 informent la direction de l'Université.
-Art. 30
+Art. 30 [Teneur du 17. 6. 2009]
 2. Activités bibliothécaires
-1 L'Université coordonne les activités bibliothécaires.
-2 Elle conclut une convention de prestations avec la bibliothèque municipale et universitaire.
-
+La bibliothèque universitaire est responsable des activités bibliothécaires.
 Art. 31 [Teneur du 6. 2. 2008]
 Collegium generale et Forum für Universität und Gesellschaft [Teneur du 24. 10. 2007]
 1 Afin de promouvoir le dialogue interdisciplinaire et la collaboration de l’Université avec le public,
@@ -383,7 +386,6 @@ générale à l’intention de la communauté universitaire et du grand public.
 3 Le Forum für Universität und Gesellschaft entretient, sur mandat de l’Université, le dialogue entre celle-
 
 ci-ci et la société. Il s’interroge sur des problématiques scientifiques et sociétales en vue de faciliter
-
 l’échange réciproque entre la société et l’Université et d’améliorer leur compréhension mutuelle. Il mène à
 cette fin des projets interdisciplinaires. Le sénat fixe les modalités de détail dans un règlement.
 4 Le Collegium generale et le Forum für Universität und Gesellschaft coordonnent leurs activités.
@@ -589,9 +591,9 @@ Octroi d'un congé
 1 Les étudiants et étudiantes qui, pour de justes motifs, en particulier pour cause de maladie, de
 
 grossesse, de stage lié à la formation et ne s'inscrivant pas dans le programme d'études, de service
+
 militaire ou de service civil sont dans l'incapacité totale de suivre les cours pendant une longue période
 peuvent se voir octroyer un congé par la direction de l'Université.
-
 2 Un congé est octroyé pour un semestre, au maximum deux fois d'affilée et au plus quatre fois.
 3 Les étudiants et étudiantes bénéficiant d'un congé ne peuvent suivre aucun cours mais sont autorisés à
 
@@ -670,20 +672,43 @@ soit perdu ou ne lui soit pas acheminé. [Anciens alinéas 1 à 3]
 
 concernant la présentation des formulaires, les pièces à produire pour l'immatriculation, le formulaire de
 contrôle, le livret d'étudiant et la carte de légitimation. [Anciens alinéas 1 à 3]
-
 2. Discipline
-Art. 52
-1 Les étudiants et les étudiantes qui contreviennent au règlement interne ou qui, dans le cadre de leurs
+Art. 52 [Teneur du 17. 6. 2009]
+1 Il y a infraction au règlement disciplinaire lorsque les étudiants ou les étudiantes contreviennent au
 
-études, enfreignent les interdictions ou les prescriptions légales reçoivent un avertissement du doyen ou
-de la doyenne de la faculté concernée et dans les cas graves, du recteur ou de la rectrice.
-2 Dans les cas graves, le recteur ou la rectrice peut décider d'interdire la personne fautive d'accès à
+règlement interne ou au règlement des études ou enfreignent, dans le cadre de leurs études, les
+interdictions ou les prescriptions légales.
+2 En cas d’infraction mineure au règlement disciplinaire ou contre le principe de déontologie scientifique,
 
-l'Université et prendre les autres mesures propres à maintenir la bonne marche de l'Université. La
-poursuite judiciaire est réservée.
-3 Les règles disciplinaires s'appliquant au personnel universitaire sont régies par les prescriptions de la
+le doyen ou la doyenne de la faculté concernée peut donner un avertissement à la personne fautive.
+3 En cas d’infraction grave ou répétée au règlement disciplinaire ou contre le principe de déontologie
 
-législation cantonale sur le personnel.
+scientifique, la personne fautive peut subir les sanctions suivantes:
+a
+
+avertissement par le recteur ou la rectrice,
+
+b
+
+exclusion par la direction de l’Université de certains cours ou des prestations de certaines
+institutions universitaires pour la durée d’un ou de plusieurs semestres, ces deux mesures
+pouvant être cumulées,
+
+c
+
+exclusion provisoire ou définitive de l’Université par la direction de l’Université.
+
+4 Si les circonstances l’exigent, le recteur ou la rectrice peut décider, à titre de mesure supplémentaire ou
+
+substitutive à la sanction prévue à l’alinéa 3, lettre a, d’interdire à la personne fautive l’accès à l’Université
+pour une durée déterminée ou indéterminée et de prendre d’autres mesures propres à maintenir la bonne
+marche de l’Université.
+5 D’autres mesures juridiques comme l’engagement d’une poursuite pénale ou le retrait de titres sont
+
+réservées.
+6 Les règles disciplinaires s'appliquant au personnel universitaire sont régies par les prescriptions de la
+
+législation cantonale sur le personnel. [Ancien alinéa 3]
 IV. Participation et codécision
 1. Généralités
 Art. 53
@@ -712,23 +737,17 @@ universitaire, les représentants et les représentantes de cette unité ont le 
 2. Participation et codécision au niveau de l'Université dans son ensemble
 Art. 55
 Représentation des facultés
+
 1 Les facultés sont représentées de manière adéquate dans tous les assemblées universitaires centrales.
 2 La procédure de délégation de représentants et de représentantes des facultés est régie par le
 
 règlement d'organisation de chaque faculté. L'organe universitaire chargé de la désignation ne s'écarte de
 la proposition qui lui a été soumise que pour des motifs pertinents.
 Art. 56
-Représentation de la Conférence des unités universitaires centrales
-1 La Conférence des unités universitaires centrales est en principe représentée dans une juste proportion
-
-dans toutes les assemblées universitaires.
-2 Pour chaque assemblée, il appartient à l'organe chargé d'en désigner les membres de décider de toute
-
-dérogation à cette représentation.
+... [Abrogé le 17. 6. 2009]
 Art. 57
 Représentation du corps enseignant visé à l'article 21, 1er alinéa, lettres b à e LUni, des assistants et
 assistantes et des étudiants et étudiantes
-
 1 Le corps enseignant visé à l'article 21, 1er alinéa, lettres bà eLUni [RSB 436.11] , les assistants et les
 
 assistantes ainsi que les étudiants et les étudiantes sont en principe représentés dans une juste proportion
@@ -780,6 +799,7 @@ moins deux. Celui de la Faculté de théologie catholique chrétienne en compren
 3 La représentation du corps enseignant visé à l'article 21, 1er alinéa, lettres bà eLUni [RSB 436.11] est
 
 régie par les règlements d'organisation des facultés.
+
 Art. 61
 Participation et codécision dans les commissions facultaires
 1 Les règlements d'organisation des facultés prévoient la représentation équitable du corps enseignant
@@ -792,7 +812,6 @@ visé à l'article 21, 1er alinéa, lettres bà eLUni [RSB 436.11], des assistan
 
 4. Participation et codécision dans les instituts et cliniques ainsi que dans les unités
 interfacultaires et les unités universitaires centrales
-
 Art. 62
 Instituts et cliniques
 1 Les règlements d'organisation des facultés peuvent prévoir la participation et la codécision du personnel
@@ -835,7 +854,7 @@ un représentant ou une représentante des unités universitaires centrales,
 
 e
 
-deux représentants ou représentantes des institutions de formation du personnel enseignant,
+... [Abrogée le 17. 6. 2009]
 
 f
 
@@ -848,17 +867,15 @@ des assistantes et deux représentants ou représentantes des étudiants et des 
 représenter au sénat.
 4 La procédure de désignation des membres du sénat est régie par les règlements d'organisation des
 
-facultés pour les représentants et représentantes des facultés, par les règlements des institutions de
-formation du personnel enseignant pour celles-ci, par les statuts des associations reconnues par le sénat
-pour le corps enseignant visé à l'article 21, 1er alinéa, lettres bà eLUni [RSB 436.11] ainsi que pour les
-assistants et les assistantes et par les statuts de l'Association des étudiants et des étudiantes pour la
-communauté estudiantine.
-5 Le représentant ou la représentante des unités universitaires centrales est désignée par la Conférence
-
-des unités universitaires centrales.
+facultés pour les représentants et représentantes des facultés, [Teneur du 17. 6. 2009] par les statuts des
+associations reconnues par le sénat pour le corps enseignant visé à l'article 21, 1er alinéa, lettres bà eLUni
+[RSB 436.11] ainsi que pour les assistants et les assistantes et par les statuts de l'Association des
+étudiants et des étudiantes pour la communauté estudiantine.
+5 ... [Abrogé le 17. 6. 2009]
 6 Les membres du sénat qui n'en font pas partie d'office sont désignés pour deux ans. Leur mandat est
 
 renouvelable.
+
 Art. 65
 Tâches
 1 Le sénat
@@ -910,12 +927,12 @@ politique scientifique et de la politique universitaire.
 
 Art. 66
 Mode de fonctionnement
-1 Le sénat se réunit au moins une fois par semestre. Le recteur ou la rectrice, chaque faculté, la
+1 Le sénat se réunit au moins une fois par semestre. Le recteur ou la rectrice, chaque faculté, [Teneur du
 
-Conférence des unités universitaires centrales, la Conférence cantonale des institutions de formation du
-personnel enseignant, l'Association du corps enseignant visé à l'article 21, 1er alinéa, lettres bà fLUni
-[RSB 436.11], l'Association des assistants et des assistantes, l'Association des étudiants et des étudiantes
-ou cinq membres du sénat peuvent en tout temps exiger la convocation du sénat.
+17. 6. 2009] l'Association du corps enseignant visé à l'article 21, 1er alinéa, lettres bà fLUni [RSB 436.11] ,
+
+l'Association des assistants et des assistantes, l'Association des étudiants et des étudiantes ou cinq
+membres du sénat peuvent en tout temps exiger la convocation du sénat.
 2 Chaque membre du sénat dispose d'une voix. En cas d'égalité des voix, le recteur ou la rectrice a voix
 
 prépondérante.
@@ -1070,6 +1087,7 @@ interne.
 
 d'aucun autre organe.
 Art. 70
+
 3. Vice-recteurs ou vice-rectrices
 1 Les vice-recteurs ou vice-rectrices conseillent, soutiennent et déchargent le recteur ou la rectrice dans
 
@@ -1080,7 +1098,6 @@ l'extérieur.
 3 Ils se chargent de certains domaines d'activité, président les commissions spécialisées de la direction
 
 de l'Université et remplissent d'autres tâches qui leur sont assignées par la législation sur l'Université ou le
-
 règlement interne.
 Art. 71
 4. Directeur ou directrice académique et directeur administratif ou directrice administrative
@@ -1096,7 +1113,7 @@ Types de commission
 a
 
 Commissions investies de tâches concernant l'Université dans son ensemble:
-1. ... [Abrogé le 24. 10. 2007]
+1. Commission de la formation continue, [Teneur du 17. 6. 2009]
 2. Collegium generale.
 
 b
@@ -1113,7 +1130,7 @@ Commissions des unités universitaires centrales pratiquant une activité scient
 
 d
 
-Commission des services centraux:
+Commissions des services centraux:
 1. Commission des archives,
 2. ... [Abrogé le 22. 11. 2006]
 3. Commission des relations internationales,
@@ -1140,7 +1157,6 @@ communauté universitaire.
 représentante avec voix consultative dans chacune des commissions désignées par le sénat.
 Art. 74
 Tâches
-
 1. En général
 1 Les commissions permanentes
 
@@ -1182,6 +1198,44 @@ sont prises après consultation de la Commission des finances et de la planifica
 3 La Commission des finances et de la planification [Teneur du 29. 6. 2005] peut en tout temps consulter
 
 les dossiers nécessaires à l'accomplissement de ses tâches.
+Art. 75a [Introduit le 17. 6. 2009]
+3. De la Commission de la formation continue en particulier
+1 La Commission de la formation continue (CFC)
+
+a
+
+fixe les conditions générales et est chargée de coordonner et d’assurer la qualité de la formation
+continue à l’échelle universitaire;
+
+b
+
+exerce, dans son domaine, la surveillance du Centre de formation continue universitaire (CFCU);
+
+c
+
+remplit d’autres tâches qui lui sont assignées par la direction de l’Université.
+
+2 Le CFCU dépend, dans son domaine, de la CFC. Celui-ci
+
+a
+
+aide et encadre les facultés, les instituts et d’autres unités administratives dans la préparation, la
+mise en oeuvre et l’évaluation des programmes de formation continue;
+
+b
+
+assume des activités de recherche, d’enseignement et de conseil relevant de la formation
+continue et organise lui-même des cours de formation continue;
+
+c
+
+est rattaché au rectorat sur le plan administratif;
+
+d
+
+accomplit le mandat de prestations qui lui a été confié par la direction de l’Université avec les
+moyens attribués.
+
 1.3.2 Commissions spéciales
 Art. 76
 1 La direction de l'Université peut instituer des commissions spéciales chargées de préparer des affaires
@@ -1221,7 +1275,6 @@ l'autoadministration dans les limites de la législation sur l'Université.
 2 Les facultés sont organisées en instituts et cliniques. Certains instituts et cliniques peuvent être
 
 regroupés en départements. Les règlements d'organisation des facultés règlent leur statut et leurs tâches.
-
 3 Les règlements d'organisation des facultés peuvent prévoir la formation de commissions et de comités
 
 permanents.
@@ -1278,10 +1331,12 @@ de promouvoir leur propre relève universitaire.
 
 Art. 80
 Composition des conseils de faculté, des comités permanents et des conférences de département
-1 Les conseils de faculté se composent de tous les professeurs et professeures ordinaires ainsi que des
 
-représentants et représentantes du corps enseignant visé à l'article 21, 1er alinéa, lettres b à e LUni [RSB
-436.11], des assistants et assistantes ainsi que des étudiants et étudiantes.
+1 Les conseils de faculté se composent de tous les professeurs et professeures ordinaires et
+
+extraordinaires [Teneur du 17. 6. 2009] ainsi que des représentants et représentantes du corps enseignant
+visé à l'article 21, 1er alinéa, lettres b à e LUni [RSB 436.11], des assistants et assistantes ainsi que des
+étudiants et étudiantes.
 2 Les conseils de faculté peuvent également comprendre d'autres personnes dont le nombre ne doit pas
 
 dépasser un dixième de tous les membres du conseil de faculté.
@@ -1325,7 +1380,6 @@ h
 les grades, titres et diplômes délivrés par la faculté.
 
 Art. 82
-
 Règlements d'études
 1 Les facultés édictent des règlements d'études.
 2 Ces règlements comprennent au minimum, sous réserve de réglementations cantonales et fédérales,
@@ -1411,27 +1465,7 @@ l'Université.
 direction de l'Université. Elles peuvent dépendre d'une commission permanente qui les soutient dans
 l'accomplissement de leurs tâches.
 Art. 89
-Conférence des unités universitaires centrales
-1 La Conférence des unités universitaires centrales comprend les directeurs et les directrices des unités
-
-universitaires centrales qui pratiquent une activité scientifique ainsi que les présidents et les présidentes
-des commissions dont ces unités dépendent. [Teneur du 12. 12. 2001]
-2 La conférence doit contribuer à développer la recherche et l'enseignement interfacultaires.
-3 Elle est compétente pour toutes les questions concernant les unités universitaires centrales dans leur
-
-ensemble, notamment pour
-a
-
-la désignation des représentants et représentantes dans les organes centraux, en particulier au
-sénat,
-
-b
-
-l'exercice du droit de proposition pour l'attribution de la charge de professorat titulaire et de
-professorat honoraire.
-
-4 La conférence se dote d'un règlement interne qui requiert l'approbation du sénat.
-
+... [Abrogé le 17. 6. 2009]
 Art. 90
 Centre de coordination interfacultaire pour l'écologie générale
 1 Le Centre de coordination interfacultaire pour l'écologie générale (CCIEG) gère et coordonne
@@ -1466,39 +1500,12 @@ décerner.
 4 Le sénat fixe les modalités de détail dans un règlement.
 
 Art. 91
-
-Centre de coordination de la formation continue
-1 Le Centre de coordination de la formation continue (CCFC) aide et encadre les facultés, les instituts et
-
-d'autres unités administratives dans la préparation, la mise en œuvre et l'évaluation des programmes de
-formation continue. Il assume des activités de recherche, d'enseignement et de conseil relevant de la
-formation continue et complémentaire et organise lui-même des cours de formation continue et de
-formation complémentaire.
-2 Le CCFC dépend de la Commission de formation continue (CFC), laquelle est notamment compétente
-
-pour
-a
-
-la coordination et la promotion de la formation continue à l'échelle universitaire,
-
-b
-
-la préparation des rapports concernant les structures du centre de coordination, à l'intention de la
-direction de l'Université,
-
-c
-
-la préparation de la proposition de nomination à la charge de professorat au centre de
-coordination, à l'intention de la direction de l'Université.
-
-3 Le sénat règle les modalités de détail dans un règlement.
-
+... [Abrogé le 17. 6. 2009]
 Art. 92
 ... [Abrogé le 29. 6. 2005]
-4. Conférence cantonale des institutions de formation du personnel enseignant
+4. ... [Abrogé le 17. 6. 2009]
 Art. 93
-Les rapports entre l'Université et la Conférence cantonale des institutions de formation du personnel
-enseignant sont régis par la législation sur l'Université et sur la formation du personnel enseignant.
+... [Abrogé le 17. 6. 2009]
 VI. Taxes
 Art. 94
 Taxes de financement des institutions sociales et culturelles de l'Université
@@ -1511,7 +1518,8 @@ Institutions sociales et activités sportives:
 1. caisse sociale de l'Université,
 2. crèches,
 3. restaurants universitaires, [Teneur du 20. 11. 2002]
-4. sport universitaire. [Ancien chiffre 3]
+4. sport universitaire, [Ancien chiffre 3]
+5. résidences universitaires. [Introduit le 17. 6. 2009]
 
 b
 
@@ -1529,10 +1537,10 @@ des utilisatrices. Le montant de ces taxes requiert l'approbation de la directio
 Art. 95
 Taxes d'utilisation
 1. Généralités
+
 1 Une taxe couvrant la totalité des coûts est prélevée pour l'utilisation de services tels que les services
 
 informatiques, les photocopieuses et les divers distributeurs automatiques.
-
 2 L'utilisation de l'infrastructure universitaire par des tiers, telle que la location de salles ou la fréquentation
 
 des bibliothèques n'est admise que dans la mesure où elle n'entrave pas le fonctionnement de l'Université.
@@ -1548,8 +1556,8 @@ Art. 96
 communauté universitaire.
 2 Le prélèvement de taxes pour le financement de services bibliothécaires particuliers est réservé. Les
 
-organes compétents en fixent le montant, qui requiert l'approbation de la Commission bibliothécaire
-centrale de l'Université (CBCU).
+organes compétents en fixent le montant, qui requiert l'approbation du directeur administratif ou de la
+directrice administrative [Teneur du 17. 6. 2009] .
 VII. Voies de droit
 Art. 97
 Réglementation des rapports juridiques
@@ -1562,10 +1570,12 @@ Procédure
 1 Recours peut être formé auprès de la Commission de recours contre les décisions émanant des
 
 organes de l'Université, à l'exception des décisions du sénat et de la direction de l'Université.
-2 Recours peut être formé auprès de la Direction de l'instruction publique contre les décisions émanant du
+2 Les décisions émanant du sénat et de la direction de l’Université sont susceptibles de recours auprès de
 
-sénat et de la direction de l'Université ainsi que contre les décisions sur recours de la Commission de
-recours.
+la Direction de l’instruction publique. [Teneur du 17. 6. 2009]
+3 Les décisions sur recours de la Commission de recours sont susceptibles de recours auprès du Tribunal
+
+administratif. [Introduit le 17. 6. 2009]
 VIII. Dispositions transitoires et finales
 Art. 99
 Abrogation de dispositions contradictoires; adoption et adaptation de règlements
@@ -1587,9 +1597,9 @@ Si les règlements d'organisation des facultés prévoient dans leur ancienne ve
 faculté puisse comprendre d'autres personnes que celles mentionnées dans les présents statuts, les
 facultés peuvent continuer d'appliquer cette réglementation jusqu'à la fin de l'année universitaire
 2000/2001.
+
 Art. 102
 3. Limitations de la durée des études
-
 Les règlements d'études prévoient des délais transitoires pour l'introduction de limitations de la durée des
 études pour les étudiants et étudiantes déjà immatriculés.
 Art. 103
@@ -1636,11 +1646,32 @@ ROB 07–125; en vigueur dès le 1. 1. 2008
 6.2.2008 St
 ROB 08–20; en vigueur dès le 1. 3. 2008
 Disposition transitoire
+
 Les personnes qui détiennent actuellement le titre de professeur ou de professeure titulaire, exercent leur
 fonction à titre principal et sont au bénéfice d’une habilitation, obtiennent en remplacement de ce titre celui
 de professeur associé ou professeure associée au 1er mars 2008. La direction de l’Université statue sur
 les exceptions pour des motifs importants.
-
 Les autres professeurs et professeures titulaires actuellement en exercice continuent de porter leur titre.
 25.6.2008 St
 ROB 08–79; en vigueur dès le 1. 9. 2008
+17.6.2009 St
+ROB 09–70; en vigueur dès le 1. 8. 2009
+Dispositions transitoires
+1. Les droits de participation exercés jusqu’ici dans le cadre de la Conférence des unités
+universitaires centrales (CUC), dans la mesure où ils concernent le Centre de coordination
+interfacultaire pour l’écologie générale (CCIEG), sont en principe exercés par le Forum
+d’écologie générale à compter de l’annulation de la CUC et jusqu’au règlement définitif de la
+subordination organisationnelle du Forum d’écologie générale et de la CCIEG.
+2. Le Forum d’écologie générale peut siéger dans des assemblées universitaires importantes pour
+le travail de la CCIEG, notamment dans la Commission des finances et de planification et la
+Commission d’assurance et de développement de la qualité. Quant à sa représentation dans
+d’autres assemblées, la décision appartient à l’organe de désignation des membres de
+l’assemblée concernée. Les personnes représentant la CUC au sein des assemblées
+universitaires à l’entrée en vigueur des présentes dispositions transitoires continuent d’assumer
+cette fonction en tant que représentants et représentantes du Forum d’écologie générale.
+3. Le président ou la présidente du Forum d’écologie générale représente ce dernier au sénat
+conformément à l’article 64, alinéa 2, lettre d StUni.
+4. Le Forum d’écologie générale jouit du droit de proposition prévu aux articles 16, 16a et 17 StUni
+pour le domaine de l’écologie générale.
+5. La direction de l’Université conclut une convention de prestations avec le Forum d’écologie
+générale.
