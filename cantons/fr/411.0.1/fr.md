@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.1"
 title: "Gesetz über den Kindergarten, die Primarschule und die Orientierungsschule"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/25461/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/25463/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5635"
 format: "pdf"
 ---
@@ -42,9 +42,9 @@ i) les services auxiliaires ;
 j) les voies de droit.
 1
 
-Loi scolaire
-
 411.0.1
+
+Loi scolaire
 
 Art. 2
 Rôle et orientation de l’école
@@ -72,21 +72,25 @@ a) Principe
 1 Les parents ont le droit et l’obligation d’envoyer leurs enfants en âge de
 scolarité obligatoire dans une école publique ou privée, ou de leur
 dispenser un enseignement à domicile.
-2 La scolarité obligatoire dure neuf ans et comprend l’école primaire et
-l’école du cycle d’orientation.
+2 La scolarité obligatoire dure onze ans et comprend l’école enfantine,
+l’école primaire et l’école du cycle d’orientation.
 Art. 5
+
 b) Début
-1 La scolarité obligatoire commence à l’âge de six ans révolus à une date
-fixée par le Conseil d’Etat.
-2 Des dérogations peuvent être octroyées lorsque des circonstances
+
+1 La scolarité obligatoire commence à l’âge de 4 ans révolus au 31 juillet.
+2
+
+Des dérogations peuvent être octroyées lorsque des circonstances
 spéciales le justifient.
 3 Le Conseil d’Etat édicte les dispositions d’exécution nécessaires.
 Art. 6
-Gratuité
-Durant l’année préscolaire et durant la scolarité obligatoire, la
-fréquentation de l’école publique est gratuite.
 
-1
+Gratuité
+
+1 Durant la scolarité obligatoire, la fréquentation de l’école publique est
+
+gratuite.
 
 2
 
@@ -120,8 +124,7 @@ Lieu de fréquentation de l’école
 a) En général
 Les élèves fréquentent l’école du cercle scolaire de leur domicile ou de
 leur résidence habituelle reconnue par la Direction compétente en matière
-d’enseignement préscolaire et d’enseignement obligatoire 1) (ci-après : la
-Direction).
+d’enseignement obligatoire 1) (ci-après : la Direction).
 1) Actuellement : Direction de l’instruction publique, de la culture et du sport.
 
 Art. 9
@@ -139,15 +142,15 @@ bb) Frais des communes
 En cas de changement de cercle scolaire, les communes du cercle scolaire
 d’accueil peuvent demander aux communes du cercle scolaire du domicile
 ou de la résidence habituelle de l’élève une participation équitable aux
+frais afférents à la création et au fonctionnement de leur école, sauf à leur
+part aux frais scolaires communs.
 
 3
 
-411.0.1
-
 Loi scolaire
 
-frais afférents à la création et au fonctionnement de leur école, sauf à leur
-part aux frais scolaires communs.
+411.0.1
+
 Art. 11
 cc) Gratuité
 Lorsque la fréquentation de l’école d’un autre cercle scolaire est autorisée
@@ -165,9 +168,9 @@ L’école enfantine a pour but spécifique de compléter l’éducation reçue
 dans la famille, de favoriser l’insertion sociale de l’enfant et de développer
 ses facultés d’expression et de compréhension.
 Art. 13
-Fréquentation
-1 La fréquentation de l’école enfantine est facultative.
-2 Les enfants inscrits à l’école enfantine sont tenus d’y aller régulièrement.
+Durée
+L’école enfantine comprend deux degrés et a une durée normale de deux
+ans.
 CHAPITRE DEUXIÈME
 Ecole primaire
 Art. 14
@@ -175,9 +178,7 @@ But
 L’école primaire a pour but spécifique de donner une formation de base à
 l’enfant et de le préparer à l’école du cycle d’orientation.
 Art. 15
-
 Durée
-
 1 L’école primaire comporte six degrés et a une durée normale de six ans.
 2 ...
 
@@ -247,10 +248,10 @@ CHAPITRE CINQUIÈME
 Intégration en classe ordinaire et scolarisation en classe spéciale
 Art. 20
 Dépistage
-Durant l’année préscolaire, à l’école primaire et à l’école du cycle
-d’orientation, les maîtres, le personnel des services auxiliaires et le
-médecin scolaire ont l’obligation de signaler aux parents et à l’inspecteur
-scolaire les élèves susceptibles de recevoir un enseignement spécialisé.
+Durant la scolarité obligatoire, les maîtres, le personnel des services
+auxiliaires et le médecin scolaire ont l’obligation de signaler aux parents et
+à l’inspecteur scolaire les élèves susceptibles de recevoir un enseignement
+spécialisé.
 Art. 20a
 
 Intégration en classe ordinaire
@@ -310,24 +311,30 @@ Art. 22
 
 Calendrier scolaire et jours de congé
 a) Principes
-1 Le calendrier scolaire et les jours de congé hebdomadaire doivent être les
-mêmes pour une école du cycle d’orientation et les écoles des cercles
-primaires qu’elle recouvre géographiquement.
-2 A l’école primaire, les élèves ont congé un jour entier et un demi-jour par
-semaine, outre le dimanche et les jours légalement fériés.
-3 Les élèves des deux premières années de l’école primaire et les élèves des
-niveaux correspondants en classe de développement ont congé un jour
-entier et deux demi-jours par semaine. Un des demi-jours de congé est pris
-chaque semaine séparément par une partie de la classe, puis par l’autre.
+1 Le calendrier scolaire doit être le même pour une école du cycle
+d’orientation et les écoles des cercles enfantines et primaires qu’elle
+recouvre géographiquement.
+2 A l’école enfantine et à l’école primaire, les élèves ont congé le mercredi
+après midi, outre le samedi, le dimanche et les jours légalement fériés.
+3 En plus des jours fixés à l’alinéa 2, les élèves de l’école enfantine et des
+deux premières années de l’école primaire bénéficient des congés
+suivants :
+
 7
 
 411.0.1
 
 Loi scolaire
 
-4 A l’école du cycle d’orientation, les élèves ont congé deux demi-jours par
-
-semaine, outre le dimanche et les jours légalement fériés.
+a) quatre ou cinq demi-jours de congé par semaine pour les élèves de la
+première année d’école enfantine ;
+b) deux ou trois demi-jours de congé par semaine pour les élèves de la
+deuxième année d’école enfantine ;
+c) un demi-jour de congé par semaine, pris chaque semaine séparément
+par une partie de la classe, puis par l’autre, pour les élèves des deux
+premières années de l’école primaire.
+4 Les élèves de l’école du cycle d’orientation ont congé le samedi, le
+dimanche et les jours légalement fériés.
 Art. 23
 b) Compétence
 1 La Direction établit le calendrier scolaire, après consultation des autorités
@@ -357,26 +364,29 @@ scolaires. L’Etat peut participer à la rémunération de l’enseignement
 religieux selon des modalités fixées par convention.
 2 Durant la scolarité primaire, les élèves reçoivent un enseignement
 biblique dont le contenu est fixé par les Eglises reconnues.
+1
+
+8
+
+411.0.1
+
+Loi scolaire
+
 3 Les parents peuvent, sans indication de motifs, déclarer par écrit que
+
 leurs enfants ne suivent pas les cours d’enseignement religieux et les cours
 d’enseignement biblique.
 4 Les prérogatives accordées par la législation spéciale à d’autres
 communautés religieuses sont réservées.
-1
-
 Art. 28
 Effectif des classes
 Le Conseil d’Etat édicte des dispositions sur l’effectif des classes.
-
-8
-
-Loi scolaire
-
-411.0.1
-
 Art. 29
+
 Création, réunion, division et suppression de classes
+
 1 La Direction décide de la création, de la réunion, de la division ou de la
+
 suppression de classes sur préavis des autorités du cercle scolaire.
 2 La décision relève du Conseil d’Etat lorsqu’elle implique une
 modification des limites du cercle scolaire ou la suppression de tout
@@ -401,38 +411,40 @@ l’instruction de leurs enfants.
 élèves.
 3 Les parents sont représentés dans les commissions scolaires, dans les
 comités d’école et dans le Conseil de l’éducation.
-4 Les parents sont consultés, directement ou par l’intermédiaire de leurs
-associations, sur les projets de loi ou de règlement qui présentent pour eux
-un intérêt particulier.
-5 La Direction favorise la collaboration entre les parents et l’école et donne
-des directives à ce sujet.
 1
 
-Art. 32
-Violation des obligations scolaires
-Celui qui, intentionnellement ou par négligence, n’aura pas satisfait à son
-obligation d’envoyer un enfant en âge de scolarité obligatoire dans une
 9
 
 411.0.1
 
 Loi scolaire
 
+4 Les parents sont consultés, directement ou par l’intermédiaire de leurs
+
+associations, sur les projets de loi ou de règlement qui présentent pour eux
+un intérêt particulier.
+5 La Direction favorise la collaboration entre les parents et l’école et donne
+des directives à ce sujet.
+Art. 32
+Violation des obligations scolaires
+Celui qui, intentionnellement ou par négligence, n’aura pas satisfait à son
+obligation d’envoyer un enfant en âge de scolarité obligatoire dans une
 école publique ou privée ou de lui dispenser un enseignement à domicile
 sera puni d’une amende de 50 à 5000 francs, prononcée par le préfet.
 CHAPITRE DEUXIÈME
 Elèves
 Art. 33
 Droit de recevoir un enseignement
-1 Tout enfant en âge de scolarité obligatoire a le droit de recevoir un
+Tout enfant en âge de scolarité obligatoire a le droit de recevoir un
 enseignement qui correspond à son âge et à ses aptitudes.
-2 Durant l’année préscolaire, tout enfant a le droit de fréquenter l’école
-enfantine.
+2…
 3 Les mêmes possibilités de formation sont offertes aux filles et aux
 garçons.
 4 L’école aide les élèves en difficulté par des mesures appropriées.
 5 Le Conseil d’Etat édicte des dispositions sur l’admission et l’inscription
 des élèves.
+1
+
 Art. 34
 
 Prolongation de la scolarité
@@ -446,6 +458,13 @@ l’école durant la scolarité obligatoire sont applicables. La gratuité est a
 assurée, sauf pour les frais de transport d’un cercle scolaire à l’autre,
 lorsque la fréquentation d’une école de l’autre langue du canton est
 autorisée pour favoriser l’apprentissage de cette langue.
+
+10
+
+411.0.1
+
+Loi scolaire
+
 Art. 35
 Obligations des élèves
 Les élèves sont tenus de se rendre en classe régulièrement et de suivre les
@@ -455,13 +474,6 @@ Art. 36
 Forme des décisions
 Toute décision qui affecte ou peut affecter le statut d’un élève est soumise
 à la forme écrite.
-
-10
-
-411.0.1
-
-Loi scolaire
-
 Art. 37
 Stage de formation
 Lorsque des circonstances particulières l’exigent, l’inspecteur scolaire peut
@@ -479,7 +491,7 @@ Le travail scolaire, les aptitudes et l’âge de l’élève déterminent son
 passage d’une classe à une autre, y compris de l’école primaire à l’école du
 cycle d’orientation.
 2 Sont compétents :
-a) en matière de promotion à l’école primaire, le maître ;
+a) en matière de promotion à l’école enfantine et primaire, le maître ;
 b) en matière de promotion de l’école primaire à l’école du cycle
 d’orientation, l’inspecteur des écoles primaires ;
 c) en matière de promotion et de changement de section à l’école du cycle
@@ -497,6 +509,12 @@ Santé des élèves
 
 en collaboration avec les parents. Les thèmes et les problèmes relatifs à la
 santé et à la prévention des comportements nocifs, notamment des
+11
+
+Loi scolaire
+
+411.0.1
+
 toxicomanies et de la violence, sont traités selon des programmes établis et
 mis à jour par la Direction, en collaboration avec la Direction chargée de la
 promotion de la santé et de la prévention 1).
@@ -505,17 +523,9 @@ dentaires. Les autorités des cercles scolaires organisent le service médicosco
 santé et de la prévention.
 3 La surveillance relève de la Direction chargée de la promotion de la santé
 et de la prévention.
-11
-
-411.0.1
-
-Loi scolaire
-4
-
-La Direction compétente en matière d’enseignement préscolaire et
-d’enseignement obligatoire 2) veille à ce que les locaux scolaires soient
-salubres et adaptés aux enfants, et qu’ils répondent aux normes usuelles de
-sécurité.
+4 La Direction compétente en matière d’enseignement obligatoire 2) veille à
+ce que les locaux scolaires soient salubres et adaptés aux enfants, et qu’ils
+répondent aux normes usuelles de sécurité.
 1) Actuellement : Direction de la santé et des affaires sociales.
 2) Actuellement : Direction de l’instruction publique, de la culture et du sport.
 
@@ -538,14 +548,18 @@ la suspension temporaire des cours, et durant la prolongation de la
 scolarité, l’exclusion. Elle est prononcée par l’inspecteur scolaire.
 4 Le Conseil d’Etat édicte des dispositions sur les sanctions, la compétence
 et la procédure disciplinaires.
+
+12
+
+411.0.1
+
+Loi scolaire
+
 TITRE CINQUIÈME
 Maîtres
 Art. 43
-
 Fonction
-
 1 Le maître est chargé de l’instruction et de l’éducation des élèves qui lui
-
 sont confiés. Il accomplit cette tâche en collaboration avec les parents et
 sous la direction des autorités scolaires.
 2 Il dirige la classe et assume ses responsabilités d’enseignant et
@@ -553,21 +567,18 @@ d’éducateur conformément aux principes énoncés dans la présente loi.
 3 Il s’abstient, à l’égard de ses élèves, de toute propagande idéologique et
 de tout acte discriminatoire.
 4 Il veille à sa formation permanente.
-12
-
-411.0.1
-
-Loi scolaire
-
 Art. 44
 Statut
 Les maîtres de l’école enfantine, de l’école primaire et de l’école du cycle
 d’orientation sont soumis à la législation sur le statut du personnel de
 l’Etat.
 Art. 45
+
 Engagement et nomination
+
 1 Les maîtres sont engagés par la Direction, sur le préavis des autorités
-scolaires et de l’inspecteur scolaire pour les degrés préscolaire et primaire,
+
+scolaires et de l’inspecteur scolaire pour les degrés enfantine et primaire,
 du comité d’école et du directeur pour le cycle d’orientation.
 2 L’engagement des maîtres pour une durée limitée ou pour un
 remplacement relève de l’inspecteur scolaire à l’école enfantine et à l’école
@@ -589,6 +600,12 @@ moyennant le respect d’un délai de résiliation de six mois.
 
 présentée pour un autre terme en cas de justes motifs ou si les parties en
 conviennent.
+13
+
+411.0.1
+
+Loi scolaire
+
 Art. 48
 Préavis en cas de licenciement
 Avant de mettre fin aux rapports de service d’un maître, l’autorité prend
@@ -599,19 +616,9 @@ Les maîtres ont droit à sept semaines de vacances au moins, dont quatre
 semaines consécutives en été.
 Art. 50
 Cours de perfectionnement
-La Direction peut astreindre les maîtres à suivre des cours de
+1 La Direction peut astreindre les maîtres à suivre des cours de
 perfectionnement, sous réserve de l’article 49.
-
-1
-
-13
-
-411.0.1
-
-Loi scolaire
-2
-
-L’Etat prend en charge les frais des cours de perfectionnement
+2 L’Etat prend en charge les frais des cours de perfectionnement
 obligatoires et de leur fréquentation. Il peut prendre en charge tout ou
 partie des frais des cours de perfectionnement facultatifs et de leur
 fréquentation ou subventionner de tels cours.
@@ -638,6 +645,13 @@ consultées par la Direction dans les affaires importantes et de portée
 générale, et dans les affaires concernant le statut des maîtres.
 2 La Direction peut leur confier des tâches spéciales, notamment
 l’organisation de cours de perfectionnement.
+
+14
+
+411.0.1
+
+Loi scolaire
+
 TITRE SIXIÈME
 Organisation locale de l’école
 CHAPITRE PREMIER
@@ -647,36 +661,18 @@ Art. 53
 Tâches des communes
 a) En général
 Les communes pourvoient à ce que tout enfant reçoive l’instruction
-obligatoire et puisse recevoir l’enseignement préscolaire.
+obligatoire.
 Art. 54
-
 b) En particulier
-
 1 Les communes sont tenues d’avoir une école et de veiller à son bon
-
 fonctionnement.
 2 Dans leur activité de gestion, elles doivent notamment :
-
 a) édicter un règlement scolaire local ;
-
-14
-
-Loi scolaire
-
-b)
-c)
-d)
-e)
-f)
-
-411.0.1
-
-acquérir, construire ou louer les locaux scolaires et les entretenir ;
-fournir aux maîtres et aux élèves le matériel scolaire nécessaire ;
-pourvoir au transport des élèves ;
-créer et entretenir une bibliothèque scolaire ;
-organiser l’année scolaire.
-
+b) acquérir, construire ou louer les locaux scolaires et les entretenir ;
+c) fournir aux maîtres et aux élèves le matériel scolaire nécessaire ;
+d) pourvoir au transport des élèves ;
+e) créer et entretenir une bibliothèque scolaire ;
+f) organiser l’année scolaire.
 Art. 55
 
 Cercles scolaires
@@ -685,15 +681,26 @@ Le cercle scolaire est l’arrondissement établi pour la création et la gestio
 d’une école enfantine, d’une école primaire ou d’une école du cycle
 d’orientation.
 Art. 56
+
 b) Ecole enfantine et école primaire
+
 1 Chaque commune forme un cercle d’école enfantine et un cercle scolaire
+
 primaire. Toutefois, si les effectifs ne sont pas suffisants pour former une
 école complète ou si les conditions locales le commandent, le cercle
 d’école enfantine ou le cercle scolaire primaire comprend tout ou partie du
 territoire d’une ou de plusieurs communes.
 2 Les communes délimitent les cercles d’école enfantine et les cercles
 scolaires primaires, sous réserve de ratification par le Conseil d’Etat.
+
+15
+
+411.0.1
+
+Loi scolaire
+
 3 Toutefois, si l’intérêt de l’école l’exige, le Conseil d’Etat peut délimiter
+
 lui-même les cercles scolaires ; il entend les communes intéressées et le
 préfet.
 Art. 57
@@ -708,19 +715,15 @@ Art. 58
 d) Consultation
 Les autorités du cercle scolaire sont consultées dans les affaires touchant
 leur école.
-
-15
-
-Loi scolaire
-
-411.0.1
-
 CHAPITRE DEUXIÈME
 Ecole primaire
 A) Ecole communale
 Art. 59
+
 Organisation générale
+
 1 Lorsque le cercle scolaire est constitué d’une seule commune, la gestion
+
 de l’école relève :
 a) de l’assemblée communale ou du conseil général ;
 b) du conseil communal ;
@@ -738,6 +741,12 @@ le conseil communal pour la législature communale.
 doit être composée d’une majorité de parents.
 3 Le représentant des maîtres participe aux séances de la commission avec
 voix consultative. Il est désigné par le conseil communal sur préavis des
+16
+
+Loi scolaire
+
+411.0.1
+
 maîtres. Il ne participe pas aux délibérations concernant l’engagement, le
 statut ou l’activité de maîtres déterminés.
 4 L’inspecteur des écoles primaires peut participer aux séances de la
@@ -752,15 +761,7 @@ b) Attributions
 aa) Rôle consultatif
 1 La commission scolaire est l’organe consultatif du conseil communal.
 Celui-ci est tenu de la consulter dans les affaires scolaires.
-
-16
-
-411.0.1
-
-Loi scolaire
-2
-
-La commission scolaire peut soumettre des propositions au conseil
+2 La commission scolaire peut soumettre des propositions au conseil
 communal.
 3 Les préavis que le conseil communal adresse aux autorités scolaires
 cantonales mentionnent la position de la commission scolaire.
@@ -783,13 +784,16 @@ d) elle organise les transports scolaires.
 financières ou de gestion à la commission scolaire.
 1
 
+17
+
+411.0.1
+
+Loi scolaire
+
 B) Ecole intercommunale
 Art. 64
-
 Collaboration intercommunale
-
 1 Lorsqu’un cercle scolaire primaire comprend tout ou partie du territoire
-
 de plusieurs communes, celles-ci collaborent en concluant une entente
 intercommunale ou en constituant une association de communes.
 2 La collaboration intercommunale est régie par la législation sur les
@@ -803,15 +807,7 @@ entente intercommunale, la gestion de l’école relève :
 a) des assemblées communales ou des conseils généraux ;
 b) des conseils communaux ;
 c) d’une commission scolaire.
-
-17
-
-411.0.1
-
-Loi scolaire
-2
-
-Les assemblées communales, les conseils généraux et les conseils
+2 Les assemblées communales, les conseils généraux et les conseils
 communaux exercent, en matière scolaire, les attributions que leur confère
 la législation sur les communes.
 3 L’entente peut prévoir que les attributions des conseils communaux sont
@@ -836,18 +832,19 @@ organes suivants :
 a) l’assemblée des délégués ;
 b) le comité de direction ;
 c) la commission scolaire.
+
+18
+
+411.0.1
+
+Loi scolaire
+
 Art. 68
-
 b) Assemblée des délégués
-
 1 L’assemblée des délégués se compose de quinze à trente membres, mais
-
 d’au moins un représentant par commune.
-Elle exerce, en matière scolaire, les attributions que lui confère la
+2 Elle exerce, en matière scolaire, les attributions que lui confère la
 législation sur les communes.
-
-2
-
 Art. 69
 
 c) Comité de direction
@@ -861,13 +858,6 @@ peuvent prévoir que le comité de direction se compose de plus de sept
 membres.
 3 Le comité de direction exerce, en matière scolaire, les attributions que lui
 confère la législation sur les communes.
-
-18
-
-411.0.1
-
-Loi scolaire
-
 Art. 70
 
 d) Commission scolaire
@@ -889,21 +879,22 @@ bb) Attributions
 elle surveille le fonctionnement de l’école sous l’autorité de ce comité.
 2 Pour le reste, les articles 61 à 63 s’appliquent par analogie.
 
+19
+
+Loi scolaire
+
+411.0.1
+
 CHAPITRE TROISIÈME
 Ecole du cycle d’orientation
 A) Ecole régionale
 Art. 72
-
 Principe
-
 1 Les communes d’un cercle scolaire du cycle d’orientation collaborent en
-
 constituant une association de communes.
 2 L’association de communes est régie par la législation sur les communes
-
 et par la présente loi.
 3 Si des circonstances exceptionnelles le commandent, la Direction peut
-
 autoriser les communes d’un cercle scolaire du cycle d’orientation à
 collaborer en concluant une entente intercommunale. La convention est
 soumise à la Direction pour approbation.
@@ -915,12 +906,6 @@ L’association de communes constituée pour la création et la gestion d’une
 école du cycle d’orientation comprend les organes suivants :
 a) l’assemblée des délégués ;
 b) le comité d’école ;
-19
-
-Loi scolaire
-
-411.0.1
-
 c) le directeur d’école.
 Art. 74
 b) Assemblée des délégués
@@ -938,6 +923,12 @@ communale.
 3 Le directeur d’école et le représentant des maîtres participent aux séances
 du comité d’école avec voix consultative. Le représentant des maîtres est
 désigné par l’assemblée des délégués pour la législature communale sur
+20
+
+Loi scolaire
+
+411.0.1
+
 préavis des maîtres ; il ne participe pas aux délibérations concernant
 l’engagement, le statut ou l’activité de maîtres déterminés.
 4 L’inspecteur des écoles primaires et l’inspecteur des écoles du cycle
@@ -961,12 +952,6 @@ Il est engagé sur le préavis du comité d’école.
 2 Il est subordonné au service chargé de l’enseignement obligatoire 1). Dans
 la mesure des attributions du comité d’école, le directeur exécute les
 décisions de celui-ci.
-20
-
-411.0.1
-
-Loi scolaire
-
 1) Actuellement : Service de l’enseignement obligatoire de langue française ou
 
 Service de l’enseignement obligatoire de langue allemande.
@@ -981,6 +966,13 @@ b) il assure la collaboration entre l’école et les parents ;
 c) il administre l’école ;
 d) il prend les décisions que les règlements placent dans sa compétence.
 3 Le directeur d’école consacre une partie de son temps à l’enseignement.
+
+21
+
+411.0.1
+
+Loi scolaire
+
 Art. 79
 cc) Collaborateurs
 Dans l’accomplissement de ses tâches au sein de l’école, le directeur
@@ -988,11 +980,8 @@ d’école peut, avec l’accord du service chargé de l’enseignement
 obligatoire, bénéficier des services de collaborateurs qui lui sont
 directement subordonnés.
 Art. 80
-
 dd) Conférence des directeurs d’école
-
 1 Les directeurs d’école forment une conférence. Le chef du service chargé
-
 de l’enseignement obligatoire ainsi que l’inspecteur scolaire prennent part
 aux séances.
 2 La conférence sert à l’information réciproque des directeurs d’école et à
@@ -1013,12 +1002,6 @@ Les statuts déterminent en outre, sous réserve d’approbation par le
 Conseil d’Etat, s’il y a un ou plusieurs directeurs d’école.
 3
 
-21
-
-411.0.1
-
-Loi scolaire
-
 B) Ecole communale
 Art. 82
 Organisation générale
@@ -1031,13 +1014,17 @@ d) du directeur d’école.
 2 L’assemblée communale, le conseil général et le conseil communal
 exercent, en matière scolaire, les attributions que leur confère la législation
 sur les communes.
+
+22
+
+411.0.1
+
+Loi scolaire
+
 Art. 83
-
 Commission scolaire et directeur d’école
-
 1 La commission scolaire est régie par les articles 60 et 61.
 2 Elle a en outre les attributions suivantes, qu’elle exerce sous l’autorité du
-
 conseil communal :
 a) elle surveille le fonctionnement de l’école ;
 b) elle veille à la collaboration entre l’école et les parents ;
@@ -1060,26 +1047,28 @@ d’Etat, s’il y a un ou plusieurs directeurs d’école.
 
 2
 
-22
-
-411.0.1
-
-Loi scolaire
-
 CHAPITRE QUATRIÈME
 Ecole enfantine
 Art. 85
-1 Lorsque le cercle d’école enfantine coïncide avec un cercle scolaire
+Lorsque le cercle d’école enfantine coïncide avec un cercle scolaire
 primaire, les organes locaux de l’école primaire sont aussi organes locaux
 de l’école enfantine.
 2 Lorsque tel n’est pas le cas, les articles 59 à 71 s’appliquent par analogie
 à l’organisation locale de l’école enfantine.
+1
+
 CHAPITRE CINQUIÈME
 Classes de développement
 Art. 86
 1 Les classes de développement font partie intégrante de l’école primaire et
 
 de l’école du cycle d’orientation.
+23
+
+411.0.1
+
+Loi scolaire
+
 2 Elles sont rattachées, selon le degré de scolarité, à un cercle scolaire
 
 primaire ou à un cercle scolaire du cycle d’orientation.
@@ -1103,12 +1092,6 @@ a) Répartition entre les communes et l’Etat
 1 L’ensemble des communes supporte 65 % des frais scolaires communs,
 comprenant : 1)
 a) les frais de traitement des maîtres et les charges y relatives ;
-23
-
-411.0.1
-
-Loi scolaire
-
 b) les indemnités de déplacement des maîtres itinérants ;
 c) les frais de transports qui sont gratuits au sens de l’article 6, à
 l’exception toutefois des frais de transports organisés en raison du
@@ -1128,6 +1111,12 @@ b) Répartition intercommunale
 1 La part mise à la charge de l’ensemble des communes est répartie entre
 elles pour 30 % en proportion du chiffre de leur population légale et pour
 70 % en proportion de ce chiffre multiplié par
+24
+
+411.0.1
+
+Loi scolaire
+
 a) 6 pour les communes situées en classe 1,
 b) 5 pour les communes situées en classe 2,
 c) 4 pour les communes situées en classe 3,
@@ -1148,12 +1137,6 @@ c) Paiement
 1 L’Etat paie les frais scolaires communs.
 2 Il récupère mensuellement les montants dus par chaque commune.
 
-24
-
-411.0.1
-
-Loi scolaire
-
 Art. 91
 d) Procédure
 La Direction établit, par mois et par année civile, le décompte des frais
@@ -1170,6 +1153,13 @@ Principe
 l’Etat fixée aux articles 94, 97 al. 2 et 99, tous les frais afférents à la
 création et au fonctionnement de leur école du cycle d’orientation.
 2 L’article 29 al. 3 est réservé.
+
+25
+
+411.0.1
+
+Loi scolaire
+
 Art. 94
 
 Frais répartis entre l’Etat et les communes
@@ -1192,22 +1182,19 @@ b) Paiement
 collaborateurs et les charges y relatives.
 2 L’Etat récupère mensuellement les montants dus par l’ensemble des
 communes de chaque cercle scolaire.
-
-25
-
-Loi scolaire
-
-411.0.1
-
 Art. 96
 c) Procédure
 La Direction fixe, par année civile, les montants dus à l’ensemble des
 communes du cercle scolaire.
 Art. 97
+
 Transports
+
 1 Les communes du cercle scolaire supportent les frais de transports qui
+
 sont gratuits au sens de l’article 6.
 2 Lorsque le trajet n’est pas desservi par une entreprise au bénéfice d’une
+
 concession I et que le transport est effectué en vertu d’une concession II à
 un prix plus élevé que s’il était effectué en vertu d’une concession I, l’Etat
 prend en charge la différence entre le prix effectif du transport et le prix
@@ -1218,6 +1205,13 @@ Répartition entre les communes du cercle scolaire
 La répartition des frais entre les communes du cercle scolaire est fixée par
 les statuts de l’association de communes ou par la convention de l’entente
 intercommunale.
+
+26
+
+Loi scolaire
+
+411.0.1
+
 Art. 99
 Constructions
 L’octroi de subventions pour les constructions scolaires est régi par la
@@ -1225,28 +1219,20 @@ législation spéciale.
 CHAPITRE TROISIÈME
 Ecole enfantine
 Art. 100
-Le financement de l’année préscolaire se fait selon les articles 87 à 92.
+Le financement de l’école enfantine se fait selon les articles 87 à 92.
 CHAPITRE QUATRIÈME
 Classes de développement
 Art. 101
-Le financement des classes de développement se fait selon les
+1 Le financement des classes de développement se fait selon les
 dispositions applicables à l’école primaire ou à l’école du cycle
 d’orientation à laquelle elles sont rattachées.
 2 L’article 10 est réservé.
-1
-
-26
-
-411.0.1
-
-Loi scolaire
-
 TITRE HUITIÈME
 Enseignement privé
 CHAPITRE PREMIER
 Ecoles privées
 Art. 102 Autorisation
-1 L’ouverture d’une école privée est soumise à l’autorisation de la
+L’ouverture d’une école privée est soumise à l’autorisation de la
 Direction. La commune concernée donne son préavis.
 2 L’autorisation est accordée si le requérant établit :
 a) que les membres de la direction et du corps enseignant ont les
@@ -1254,6 +1240,14 @@ qualifications professionnelles nécessaires ;
 b) qu’il dispose de locaux adéquats ;
 c) que la formation dispensée est équivalente à celle des écoles
 publiques ;
+1
+
+27
+
+411.0.1
+
+Loi scolaire
+
 d) que l’instruction et l’éducation respectent les droits fondamentaux de la
 personne.
 3 L’autorisation est retirée si les conditions de l’octroi ne sont plus
@@ -1278,19 +1272,13 @@ un enseignement à domicile.
 2 L’enseignement à domicile est soumis à l’autorisation de la Direction et
 
 placé sous sa surveillance.
-
-27
-
-411.0.1
-
-Loi scolaire
-3
-
 L’autorisation est accordée si les parents ou les précepteurs sont en
 mesure de dispenser une formation équivalente à celle des écoles
 publiques.
 4 L’autorisation est retirée si les conditions de l’octroi ne sont plus
 remplies.
+3
+
 TITRE NEUVIÈME
 Services auxiliaires
 Art. 105 Orientation scolaire et professionnelle
@@ -1299,6 +1287,12 @@ Le service chargé de l’orientation scolaire et professionnelle 1) conseille l
 1) Actuellement : Service de l’orientation professionnelle et de la formation des
 
 adultes.
+
+28
+
+411.0.1
+
+Loi scolaire
 
 Art. 106
 
@@ -1328,14 +1322,7 @@ Art. 108 c) Financement
 1 Les communes supportent les frais de psychologie scolaire, de logopédie
 et de psychomotricité, sous réserve d’éventuelles prestations fournies par
 des tiers.
-28
-
-411.0.1
-
-Loi scolaire
-2
-
-L’Etat alloue aux communes une subvention de 45 % de leurs frais
+2 L’Etat alloue aux communes une subvention de 45 % de leurs frais
 afférents à l’accomplissement normal des tâches définies par la loi,
 déduction faite d’éventuelles prestations de tiers. La Direction fixe, par
 année civile, le montant des subventions aux communes.
@@ -1352,13 +1339,17 @@ diffuse la documentation pédagogique destinée aux maîtres.
 2 Il conseille les maîtres dans le choix de cette documentation.
 3 Il relève de la Haute Ecole pédagogique (HEP).
 
+29
+
+411.0.1
+
+Loi scolaire
+
 Art. 111 Office cantonal du matériel scolaire
-L’Office cantonal du matériel scolaire est un établissement de droit
+1 L’Office cantonal du matériel scolaire est un établissement de droit
 public, doté de la personnalité juridique, qui a pour but la fourniture du
 matériel d’enseignement aux écoles et l’édition de moyens d'enseignement.
 2 Son organisation fait l’objet d’une loi spéciale.
-1
-
 TITRE DIXIÈME
 Voies de droit
 Art. 112
@@ -1375,15 +1366,12 @@ la décision d’un maître d’école du cycle d’orientation.
 3 L’inspecteur scolaire ou le directeur d’école statue à bref délai sur la
 réclamation.
 4 Le Conseil d’Etat règle la procédure de réclamation.
+Art. 113
 
-29
+Décisions de l’inspecteur scolaire ou du directeur d’école
 
-411.0.1
-
-Loi scolaire
-
-Art. 113 Décisions de l’inspecteur scolaire ou du directeur d’école
 1 Toute décision d’un inspecteur scolaire ou d’un directeur d’école, qui
+
 affecte ou peut affecter le statut d’un élève, peut, dans les dix jours, faire
 l’objet d’un recours des parents à la Direction.
 2 ...
@@ -1397,7 +1385,13 @@ Art. 115 Décisions communales
 1 Les décisions rendues par les organes d’une commune ou d’une
 association de communes peuvent être attaquées conformément aux
 dispositions de la loi sur les communes.
+30
+
+411.0.1
+
+Loi scolaire
 2…
+
 Art. 116 Différends administratifs
 Les différends entre communes, entre associations de communes, ou
 entre communes et associations de communes sont tranchés conformément
@@ -1421,13 +1415,6 @@ b) la fixation annuelle des montants dus à l’ensemble des communes du
 cercle scolaire (art. 96) ;
 c) la décision sur le montant de la participation de l’Etat au financement
 des transports qui sont gratuits au sens de l’article 6 (art. 97) ;
-
-30
-
-Loi scolaire
-
-411.0.1
-
 d) la décision sur le subventionnement des frais afférents à la psychologie
 scolaire, à la logopédie et à la psychomotricité (art. 108).
 2 ...
@@ -1442,6 +1429,13 @@ contre les décisions concernant l’organisation et le fonctionnement des
 4 Les arrêts ou l’amende prononcés par le préfet pour violation des
 obligations scolaires (art. 32) sont attaquables conformément à la
 procédure pénale.
+
+31
+
+411.0.1
+
+Loi scolaire
+
 Art. 119 Plainte des parents
 1 Lorsque la voie de la réclamation ou du recours n’est pas ouverte, les
 parents peuvent porter plainte contre les actes ou les omissions d’un maître
@@ -1459,18 +1453,16 @@ procédure à sa charge.
 Art. 120 Requêtes, plaintes et recours des maîtres
 Les requêtes, les plaintes et les recours des maîtres sont réglés par la
 législation sur le statut du personnel de l’Etat.
-
-31
-
-411.0.1
-
-Loi scolaire
-
 TITRE ONZIÈME
 Autorités scolaires cantonales
-Art. 121 Conseil d’Etat
+Art. 121
+
+Conseil d’Etat
+
 1 Le Conseil d’Etat exerce la haute surveillance en matière scolaire.
-2 Il exerce les compétences que lui confèrent la présente loi et les
+2
+
+Il exerce les compétences que lui confèrent la présente loi et les
 règlements.
 3 Il édicte les dispositions d’exécution nécessaires et peut déléguer à la
 Direction la compétence d’édicter des dispositions d’exécution dans des
@@ -1488,6 +1480,12 @@ incombent en vertu de la présente loi et des règlements.
 3 Elle exerce en outre les compétences qui sont attribuées à l’Etat et que la
 
 loi ou le règlement ne réservent pas expressément à un autre organe.
+32
+
+Loi scolaire
+
+411.0.1
+
 1) Actuellement : Direction de l’instruction publique, de la culture et du sport.
 
 Art. 123
@@ -1500,68 +1498,54 @@ celle des écoles du cycle d’orientation.
 Art. 124 b) Statut
 1 L’inspecteur scolaire est soumis à la législation sur le statut du personnel
 de l’Etat.
-2 Il est subordonné au service chargé de l’enseignement préscolaire et
-obligatoire 1).
+2 Il est subordonné au service chargé de l’enseignement obligatoire 1).
 1) Actuellement : Service de l’enseignement obligatoire de langue française ou
 
 Service de l’enseignement obligatoire de langue allemande.
 
 Art. 125 c) Attributions
 1 L’inspecteur scolaire a les attributions suivantes, qu’il exerce sous
-l’autorité du service chargé de l’enseignement préscolaire et obligatoire :
-
-32
-
-411.0.1
-
-Loi scolaire
-
+l’autorité du service chargé de l’enseignement obligatoire :
 a) il conseille les maîtres, les directeurs d’école et les autorités locales
 dans l’accomplissement de leurs tâches ;
 b) il contrôle l’instruction, notamment l’application des plans d’études, et
 il veille à ce que l’éducation donnée soit conforme aux principes
 énoncés dans la présente loi ;
 c) il accomplit les tâches ou les mandats que peut lui attribuer la Direction
-ou le service chargé de l’enseignement préscolaire et obligatoire.
+ou le service chargé de l’enseignement obligatoire.
 2 En outre, l’inspecteur scolaire prend, sous réserve de recours à la
 Direction, les décisions que la présente loi ou les règlements placent dans
 sa compétence.
 Art. 126 d) Conférence des inspecteurs scolaires
-Les inspecteurs scolaires des degrés préscolaire, primaire, du cycle
+Les inspecteurs scolaires des degrés enfantine, primaire, du cycle
 d’orientation et de l’enseignement spécialisé forment une conférence. Le
-chef du service chargé de l’enseignement préscolaire et obligatoire prend
-part aux séances.
+chef du service chargé de l’enseignement obligatoire prend part aux
+séances.
 2 La conférence sert à l’information réciproque des inspecteurs scolaires et
 à la coordination de leurs activités.
 3 Elle est consultée dans les affaires importantes par la Direction, qui peut
 en outre la charger de travaux spéciaux.
 1
 
+33
+
+Loi scolaire
+
+411.0.1
+
 TITRE DOUZIÈME
 Conseil de l’éducation
-Art. 127
-
-Attributions
-
+Art. 127 Attributions
 1 Un Conseil de l’éducation est institué comme organe consultatif de la
-
 Direction.
 2 Le Conseil de l’éducation donne son avis :
-
 a) sur les projets de modification de la présente loi et sur les projets de
 règlements y relatifs ;
 b) sur toute autre question de portée générale dont la Direction le saisit.
 3 Le Conseil de l’éducation étudie, sur demande de la Direction, des
 problèmes généraux en matière d’instruction et d’éducation.
-
-33
-
-411.0.1
-
-Loi scolaire
-
 Art. 128 Composition et fonctionnement
-1 Le Conseil de l’éducation se compose d’un président, d’un viceprésident, de treize à dix-sept autres membres et d’un secrétaire nommés
+Le Conseil de l’éducation se compose d’un président, d’un viceprésident, de treize à dix-sept autres membres et d’un secrétaire nommés
 par le Conseil d’Etat.
 2 Des parents d’élèves et des maîtres font partie du Conseil de l’éducation ;
 les districts et les régions linguistiques y sont représentés.
@@ -1575,10 +1559,19 @@ et des sous-commissions.
 5 Les membres du Conseil de l’éducation sont tenus au secret de fonction.
 6 Le Conseil d’Etat édicte des dispositions sur le fonctionnement du
 Conseil de l’éducation.
+1
+
 TITRE TREIZIÈME
 Dispositions transitoires et finales
 Art. 129 à 131
 ...
+
+34
+
+411.0.1
+
+Loi scolaire
+
 Art. 132
 ...
 
@@ -1594,12 +1587,6 @@ c) les articles 2 let. b, 3, 5 dernier alinéa, 6 al. 2, 8, 15 à 17, 18, 22, 23
 à 29, 31 à 33, 38 al. 1 et 42 à 45 de la loi du 14 février 1951 sur
 l’enseignement secondaire ;
 d) l’article 13 de la loi du 17 mai 1951 sur la lutte contre la tuberculose ;
-34
-
-Loi scolaire
-
-411.0.1
-
 e) la loi du 2 juillet 1971 concernant l’application du concordat du 29
 octobre 1970 sur la coordination scolaire ;
 f) la loi du 24 septembre 1980 sur la participation de l’Etat au
@@ -1607,7 +1594,10 @@ financement de certains transports d’élèves des écoles du cycle
 d’orientation ;
 g) la loi du 25 septembre 1981 sur la charge et le paiement de frais
 afférents à la scolarité primaire et enfantine.
-Art. 134 Exécution et entrée en vigueur
+Art. 134
+
+Exécution et entrée en vigueur
+
 1 Le Conseil d’Etat est chargé de l’exécution de la présente loi.
 2 Il fixe la date de son entrée en vigueur. 1)
 1) Date d'entrée en vigueur : 1er août 1987, à l'exception des articles 21 al. 2, 22
@@ -1616,3 +1606,9 @@ al. 2 et 3 et 25 dont l'entrée en vigueur a été fixée au 1er août 1986 (ACE
 21.4.1986).
 
 35
+
+Loi scolaire
+
+411.0.1
+
+36

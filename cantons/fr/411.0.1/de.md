@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.1"
 title: "Gesetz über den Kindergarten, die Primarschule und die Orientierungsschule"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/25461/de"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/25463/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5635"
 format: "pdf"
 ---
@@ -42,9 +42,9 @@ i) die Schuldienste;
 j) die Rechtsmittel.
 1
 
-Schulgesetz
-
 411.0.1
+
+Schulgesetz
 
 Art. 2
 Aufgabe und Ausrichtung der Schule
@@ -75,16 +75,19 @@ a) Grundsatz
 1 Die Eltern haben das Recht und die Pflicht, ihre Kinder im
 schulpflichtigen Alter in eine öffentliche oder eine private Schule zu
 schicken oder ihnen zu Hause Unterricht zu erteilen.
-2 Die Schulpflicht dauert neun Jahre und umfasst die Primar- und die
-Orientierungsschule.
+2 Die Schulpflicht dauert elf Jahre und umfasst den Kindergarten, die
+Primarschule und die Orientierungsschule.
 Art. 5
+
 b) Beginn
-Die Schulpflicht beginnt, wenn das Kind an einem vom Staatsrat
-festgesetzten Stichtag das sechste Altersjahr vollendet hat.
+
+1 Die Schulpflicht beginnt, wenn das Kind am 31. Juli das vierte Altersjahr
+
+vollendet hat.
 2 Ausnahmen können bewilligt werden, wenn besondere Umstände dies
+
 rechtfertigen.
 3 Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen.
-1
 
 2
 
@@ -94,8 +97,8 @@ Schulgesetz
 
 Art. 6
 Unentgeltlichkeit
-1 Während des Vorschuljahres und während der obligatorischen Schulzeit
-ist der Besuch der öffentlichen Schule unentgeltlich.
+1 Während der obligatorischen Schulzeit ist der Besuch der öffentlichen
+Schule unentgeltlich.
 2 Wenn die Länge oder die besondere Gefährlichkeit des Schulweges es
 rechtfertigt, haben die Schüler Anrecht auf unentgeltlichen Transport. Der
 Staatsrat setzt die Bedingungen für die Anerkennung und die
@@ -121,9 +124,9 @@ Art. 8
 Ort des Schulbesuchs
 a) Allgemein
 Die Schüler besuchen die Schule des Schulkreises, dem ihr Wohnsitzort
-oder der Ort angehört, der von der Direktion, die für die Vorschule und die
-obligatorische Schule zuständig ist 1) (die Direktion), als ihr ständiger
-Aufenthaltsort anerkannt wird.
+oder der Ort angehört, der von der Direktion, die für die obligatorische
+Schule zuständig ist 1) (die Direktion), als ihr ständiger Aufenthaltsort
+anerkannt wird.
 1) Heute: Direktion für Erziehung, Kultur und Sport.
 
 Art. 9
@@ -140,9 +143,9 @@ aufzunehmen hat.
 
 3
 
-411.0.1
-
 Schulgesetz
+
+411.0.1
 
 Art. 10
 bb) Kosten der Gemeinden
@@ -170,26 +173,20 @@ Der Kindergarten soll die Erziehung in der Familie ergänzen, die soziale
 Eingliederung des Kindes fördern sowie dessen Ausdrucks- und
 Aufnahmefähigkeit entwickeln.
 Art. 13
-
-Besuch
-
-1 Der Besuch des Kindergartens ist freiwillig.
-2 Die Kinder, die für den Kindergarten eingeschrieben sind, haben diesen
-
-regelmässig zu besuchen.
-
-4
-
-411.0.1
-
-Schulgesetz
-
+Dauer
+Der Kindergarten umfasst zwei Stufen und dauert in der Regel zwei Jahre.
 ZWEITES KAPITEL
 Primarschule
 Art. 14
 Eigentliches Ziel
 Die Primarschule soll dem Kind eine Grundausbildung vermitteln und es
 auf die Orientierungsstufe vorbereiten.
+4
+
+411.0.1
+
+Schulgesetz
+
 Art. 15
 Dauer
 1 Die Primarschule umfasst
@@ -228,6 +225,10 @@ Fähigkeiten und Kenntnisse besitzt.
 Bildungsweges stets begünstigt wird und Abteilungswechsel möglich sind.
 4 Der Staatsrat erlässt Bestimmungen über:
 a) die Anzahl und die Arten der Abteilungen;
+b) die Zulassung zu den verschiedenen Abteilungen;
+c) die Abteilungswechsel;
+d) die Massnahmen, welche die stetige Wahl des weiteren Bildungsweges
+begünstigen und Abteilungswechsel ermöglichen sollen.
 
 5
 
@@ -235,10 +236,6 @@ Schulgesetz
 
 411.0.1
 
-b) die Zulassung zu den verschiedenen Abteilungen;
-c) die Abteilungswechsel;
-d) die Massnahmen, welche die stetige Wahl des weiteren Bildungsweges
-begünstigen und Abteilungswechsel ermöglichen sollen.
 VIERTES KAPITEL
 Klein- und Werkklassen
 Art. 19
@@ -262,17 +259,9 @@ FÜNFTES KAPITEL
 Schulung in der Regelklasse oder Sonderklasse
 Art. 20
 Abklärung
-Im Vorschuljahr, in der Primarschule und in der Orientierungsschule sind
-die Lehrer, das Personal der Schuldienste und der Schularzt dazu
-verpflichtet, den Eltern und dem Schulinspektor die Schüler zu melden, die
-eventuell Sonderschulunterricht benötigen.
-
-6
-
-411.0.1
-
-Schulgesetz
-
+Während der Schulpflicht sind die Lehrer, das Personal der Schuldienste
+und der Schularzt dazu verpflichtet, den Eltern und dem Schulinspektor die
+Schüler zu melden, die eventuell Sonderschulunterricht benötigen.
 Art. 20a
 
 Schulung in der Regelklasse
@@ -282,6 +271,13 @@ verhaltensgestörte Schüler, je nach Bedarf mit geeigneter Unterstützung, in
 einer Regelklasse geschult werden; somit ist er diesem Gesetz unterstellt.
 2 Der Staatsrat legt die Bedingungen, die für die Schulung in der
 Regelklasse erfüllt sein müssen, sowie die Art der Unterstützung fest.
+
+6
+
+411.0.1
+
+Schulgesetz
+
 Art. 20b b) Verfahren
 Der Schulinspektor entscheidet darüber, ob ein Schüler in der Regelklasse
 verbleibt oder in eine solche übertritt, sowie über die entsprechenden
@@ -290,12 +286,8 @@ dem Orientierungsschuldirektor, den betreffenden Schuldiensten und
 gegebenenfalls mit dem Sonderschulinspektor sowie dem betreffenden
 Arzt darüber ab. Er entscheidet auch darüber, welche Hilfsmittel dem
 Schüler sowie dem Klassenlehrer zur Verfügung gestellt werden.
-Art. 20c
-
-Schulung in der Sonderklasse
-
+Art. 20c Schulung in der Sonderklasse
 1 Ein Schüler, der aufgrund einer körperlichen, psychischen, oder geistigen
-
 Behinderung oder einem schwer wiegend gestörten Verhalten
 offensichtlich nicht die Regelschule besuchen kann, wird in einer
 Sonderklasse geschult.
@@ -313,6 +305,20 @@ Aufsicht über ihn sind im Gesetz vom 22. September 1994 über den
 Sonderschulunterricht geregelt.
 2 Die Finanzierung ist im Gesetz vom 20. Mai 1986 für Hilfe an
 Sonderheime für Behinderte oder Schwererziehbare geregelt.
+DRITTER TITEL
+Allgemeiner Schulbetrieb
+Art. 21
+
+Schuljahr
+
+1 Das administrative Schuljahr beginnt am 1. September und endet am 31.
+
+August.
+Das Schuljahr umfasst mindestens 38 Wochen, aber mindestens 185
+Schultage. Der Staatsrat erlässt Bestimmungen über die Anzahl und die
+Dauer der wöchentlichen Lektionen.
+3 Der Unterricht beginnt zwischen dem 15. August und dem 5. September.
+2
 
 7
 
@@ -320,32 +326,27 @@ Sonderheime für Behinderte oder Schwererziehbare geregelt.
 
 Schulgesetz
 
-DRITTER TITEL
-Allgemeiner Schulbetrieb
-Art. 21
-Schuljahr
-1 Das administrative Schuljahr beginnt am 1. September und endet am 31.
-August.
-2 Das Schuljahr umfasst mindestens 38 Wochen, aber mindestens 185
-Schultage. Der Staatsrat erlässt Bestimmungen über die Anzahl und die
-Dauer der wöchentlichen Lektionen.
-3 Der Unterricht beginnt zwischen dem 15. August und dem 5. September.
 Art. 22
 
 Schulkalender und schulfreie Tage
 a) Grundsätze
-1 Der Schulkalender und die schulfreien Wochentage müssen für eine
-Orientierungsschule und für die Schulen der Primarschulkreise, welche
-diese Orientierungsschule geographisch umfasst, gleich festgelegt sein.
-2 In der Primarschule haben die Schüler nebst dem Sonntag und den
-gesetzlichen Feiertagen einen ganzen und einen halben schulfreien Tag in
-der Woche.
-3 Die Schüler der ersten zwei Primarschuljahre und der entsprechenden
-Kleinklassen haben einen ganzen und zwei halbe Tage in der Woche
-schulfrei. Davon ist einer der beiden Halbtage jeweils getrennt für den
-einen und den andern Teil der Klasse schulfrei.
-4 In der Orientierungsschule haben die Schüler nebst dem Sonntag und den
-gesetzlichen Feiertagen zwei schulfreie Halbtage in der Woche.
+1 Der Schulkalender muss für eine Orientierungsschule und die Schulen
+der Kindergarten- und der Primarschulkreise, die sie geografisch umfasst,
+gleich festgelegt sein.
+2 Im Kindergarten und in der Primarschule haben die Schüler ausser an
+Samstagen, an Sonntagen und an den gesetzlichen Feiertagen auch am
+Mittwochnachmittag schulfrei.
+3 Zusätzlich zu den in Absatz 2 festgelegten Tagen haben die Schüler des
+Kindergartens und der Primarschule noch an folgenden Tagen schulfrei:
+a) Die Schüler des 1. Kindergartenjahres haben an vier bis fünf halben
+Tagen pro Woche schulfrei.
+b) Die Schüler des 2. Kindergartenjahres haben an zwei bis drei halben
+Tagen pro Woche schulfrei.
+c) Die Schüler der ersten zwei Primarschuljahre haben wie folgt einen
+halben Tag pro Woche schulfrei: Die Klasse wird in zwei Gruppen
+aufgeteilt, die an unterschiedlichen Halbtagen frei haben.
+4 Die Schüler der Orientierungsschule haben an Samstagen, an Sonntagen
+und an den gesetzlichen Feiertagen schulfrei.
 Art. 23
 b) Zuständigkeit
 1 Die Direktion erstellt den Schulkalender nach Anhören der Behörden der
@@ -357,6 +358,8 @@ Art. 24
 Sonderurlaube
 Der Staatsrat erlässt Bestimmungen
 Sonderurlauben für Klassen oder Schüler.
+Art. 25
+…
 
 über
 
@@ -366,15 +369,6 @@ Gewährung
 
 von
 
-8
-
-411.0.1
-
-Schulgesetz
-
-Art. 25
-…
-
 Alternierender Unterricht
 
 Art. 26
@@ -382,9 +376,15 @@ Lehrpläne
 1 Die Direktion bestimmt die Lehrpläne und setzt die Anzahl der
 wöchentlichen Lektionen für jedes Unterrichtsfach fest.
 2 Die Lehrpläne werden veröffentlicht.
+8
+
+Schulgesetz
+
+411.0.1
+
 Art. 27
 Religionsunterricht und Bibelunterricht
-Während der obligatorischen Schulzeit umfasst der wöchentliche
+1 Während der obligatorischen Schulzeit umfasst der wöchentliche
 Stundenplan eine bestimmte Zeit, die den anerkannten Kirchen für ihren
 Religionsunterricht zur Verfügung steht. Die anerkannten Kirchen haben
 das Recht, zu diesem Zweck die Schulräumlichkeiten zu benützen. Der
@@ -397,8 +397,6 @@ ihre Kinder den Religionsunterricht und den Bibelunterricht nicht
 besuchen.
 4 Die durch die Sondergesetzgebung anderen Religionsgemeinschaften
 gewährten Vorrechte bleiben vorbehalten.
-1
-
 Art. 28
 Klassenbestände
 Der Staatsrat erlässt Bestimmungen über die Klassenbestände.
@@ -457,9 +455,8 @@ Recht auf Unterricht
 1 Jedes schulpflichtige Kind hat das Recht auf einen Unterricht, der seinem
 
 Alter und seinen Fähigkeiten entspricht.
-2 Während des Vorschuljahres hat jedes Kind das Recht, den Kindergarten
+2…
 
-zu besuchen.
 10
 
 Schulgesetz
@@ -522,7 +519,8 @@ Art. 39
 seinen Übertritt von einer Klasse zu einer anderen und von der Primar- in
 die Orientierungsschule massgebend.
 2 Zuständig sind:
-a) der Primarlehrer für die Beförderung innerhalb der Primarschule;
+a) der Primarlehrer für die Beförderung innerhalb des Kindergartens und
+der Primarschule;
 b) der Primarschulinspektor für die Beförderung von der Primar- in die
 Orientierungsschule;
 c) der Schuldirektor für die Beförderung und den Abteilungswechsel in
@@ -548,23 +546,23 @@ schulmedizinischen Dienst gemäss den Weisungen der Direktion, die für
 Gesundheitsförderung und Prävention zuständig ist.
 3 Die Aufsicht ist Sache der Direktion, die für Gesundheitsförderung und
 Prävention zuständig ist.
-4 Die Direktion, die für die Vorschule und die obligatorische Schule
-zuständig ist 2), ist besorgt, dass die Schulräumlichkeiten hygienisch und
-den Bedürfnissen der Kinder angepasst sind und den üblichen
-Sicherheitsvorschriften entsprechen.
+4 Die Direktion, die für die obligatorische Schule zuständig ist 2), ist
+besorgt, dass die Schulräumlichkeiten hygienisch und den Bedürfnissen
+der Kinder angepasst sind und den üblichen Sicherheitsvorschriften
+entsprechen.
 1) Heute: Direktion für Gesundheit und Soziales.
 2) Heute: Direktion für Erziehung, Kultur und Sport.
 
-Art. 41
-Schutz der Privatsphäre
-Es ist den Lehrern, den Mitgliedern der Schulbehörden und den
-Mitarbeitern der Schuldienste untersagt, Informationen zu verbreiten, die
 12
 
 411.0.1
 
 Schulgesetz
 
+Art. 41
+Schutz der Privatsphäre
+Es ist den Lehrern, den Mitgliedern der Schulbehörden und den
+Mitarbeitern der Schuldienste untersagt, Informationen zu verbreiten, die
 sie in Ausübung ihrer Tätigkeit über Gegebenheiten aus dem Privatbereich
 der Schüler oder ihrer Angehörigen erfahren haben.
 Art. 42
@@ -599,6 +597,13 @@ umschrieben sind.
 3 Er enthält sich gegenüber seinen Schülern jeglicher ideologischen
 Propaganda und jeglicher diskriminierenden Handlung.
 4 Er ist um seine ständige Fortbildung besorgt.
+
+13
+
+Schulgesetz
+
+411.0.1
+
 Art. 44
 Dienstverhältnis
 Die Lehrer des Kindergartens, der Primarschule und
@@ -612,18 +617,12 @@ Dienstverhältnis des Staatspersonals.
 der
 das
 
-13
-
-Schulgesetz
-
-411.0.1
-
 Art. 45
 Anstellung und Ernennung
-1 Die Lehrer im Kindergarten und in der Primarschule werden auf Antrag
-der Schulbehörden und des Schulinspektors, in der Orientierungsschule auf
-Antrag des Schulvorstandes und des Schuldirektors von der Direktion
-angestellt.
+1 Die Lehrer in den Kindergarten- und Primarschulstufen werden auf
+Antrag der Schulbehörden und des Schulinspektors, in der
+Orientierungsschule auf Antrag des Schulvorstandes und des
+Schuldirektors von der Direktion angestellt.
 2 Für Anstellungen für eine bestimmte Dauer oder für eine Stellvertretung
 ist im Kindergarten und in der Primarschule der Schulinspektor und in der
 Orientierungsschule der Schuldirektor zuständig.
@@ -654,10 +653,7 @@ Art. 50
 Fortbildungskurse
 Die Direktion kann die Lehrer, unter Vorbehalt von Artikel 49, zum
 Besuch von Fortbildungskursen verpflichten.
-2 Der Staat übernimmt die Kosten der obligatorischen Fortbildungskurse
-und ihres Besuches. Er kann die Kosten freiwilliger Fortbildungskurse und
-ihres Besuches ganz oder teilweise übernehmen oder solche Kurse
-subventionieren.
+
 1
 
 14
@@ -666,14 +662,21 @@ subventionieren.
 
 Schulgesetz
 
+2 Der Staat übernimmt die Kosten der obligatorischen Fortbildungskurse
+
+und ihres Besuches. Er kann die Kosten freiwilliger Fortbildungskurse und
+ihres Besuches ganz oder teilweise übernehmen oder solche Kurse
+subventionieren.
 Art. 51
 Anhörung der Lehrer
-1 Die Lehrer müssen in wichtigen Angelegenheiten von den örtlichen
+Die Lehrer müssen in wichtigen Angelegenheiten von den örtlichen
 Schulbehörden befragt werden.
 2 Sie können den Schulbehörden Vorschläge unterbreiten.
 3 Mindestens ein Vertreter der Lehrer nimmt mit beratender Stimme an den
 Sitzungen der Schulkommission und des Schulvorstandes teil.
 4 Die Lehrer sind im Erziehungsrat vertreten.
+1
+
 Art. 52
 
 Berufsverbände
@@ -693,25 +696,32 @@ Art. 53
 Aufgaben der Gemeinden
 a) Allgemein
 Die Gemeinden sorgen dafür, dass jedes Kind die obligatorische
-Ausbildung erhält und den vorschulischen Unterricht besuchen kann.
+Ausbildung erhält.
 Art. 54
 b) Im Besonderen
 1 Die Gemeinden müssen über eine Schule verfügen und für deren guten
 Betrieb sorgen.
 2 Im Rahmen ihrer Verwaltungstätigkeit müssen sie insbesondere:
 a) ein örtliches Schulreglement erlassen;
-b) die Schulräume erwerben, bauen oder mieten und unterhalten;
-c) den Lehrern und den Schülern das nötige Schulmaterial abgeben;
-d) für den Schülertransport sorgen;
-e) eine Schulbibliothek errichten und unterhalten;
 
 15
 
-411.0.1
-
 Schulgesetz
 
-f) das Schuljahr organisieren.
+b)
+c)
+d)
+e)
+f)
+
+411.0.1
+
+die Schulräume erwerben, bauen oder mieten und unterhalten;
+den Lehrern und den Schülern das nötige Schulmaterial abgeben;
+für den Schülertransport sorgen;
+eine Schulbibliothek errichten und unterhalten;
+das Schuljahr organisieren.
+
 Art. 55
 
 Schulkreise
@@ -741,22 +751,20 @@ Art. 58
 d) Befragung
 Die Behörden des Schulkreises werden in den Angelegenheiten, die ihre
 Schule betreffen, befragt.
+
+16
+
+Schulgesetz
+
+411.0.1
+
 ZWEITES KAPITEL
 Primarschule
 A) Gemeindeschule
 Art. 59
-
 Allgemeine Organisation
-
 1 Umfasst der Schulkreis eine einzige Gemeinde, so ist die Verwaltung der
-
 Schule Sache
-16
-
-411.0.1
-
-Schulgesetz
-
 a) der Gemeindeversammlung oder des Generalrates;
 b) des Gemeinderates;
 c) einer Schulkommission.
@@ -789,8 +797,15 @@ b) Befugnisse
 aa) Beratung
 1 Die Schulkommission ist das beratende Organ des Gemeinderates. Dieser
 hat sie in den Schulangelegenheiten zu befragen.
+17
+
+411.0.1
+
+Schulgesetz
+
 2 Die Schulkommission kann dem Gemeinderat Vorschläge unterbreiten.
 3 In den Anträgen des Gemeinderates an die kantonalen Schulbehörden
+
 wird der Standpunkt der Schulkommission erwähnt.
 Art. 62
 
@@ -802,15 +817,9 @@ Eltern besorgt.
 2 Sie schlichtet Streitigkeiten, die zwischen Eltern, Lehrern und Schülern
 
 entstehen.
-17
-
-Schulgesetz
-
-411.0.1
-
 Art. 63
 cc) Vollziehende Tätigkeit
-1 Die Schulkommission hat ausserdem folgende Befugnisse, in deren
+Die Schulkommission hat ausserdem folgende Befugnisse, in deren
 Ausübung sie dem Gemeinderat untersteht:
 a) sie überwacht den Schulbetrieb;
 b) sie arbeitet das örtliche Schulreglement aus;
@@ -818,6 +827,8 @@ c) sie erledigt die laufenden Angelegenheiten;
 d) sie organisiert die Schülertransporte.
 2 Der Gemeinderat kann der Schulkommission gewisse seiner Finanz- oder
 Verwaltungsbefugnisse übertragen.
+1
+
 B) Interkommunale Schule
 Art. 64
 Zusammenarbeit von Gemeinden
@@ -831,21 +842,13 @@ Art. 65
 Gemeindeübereinkunft
 a) Allgemeine Organisation
 1
-Schliessen die Gemeinden eines Primarschulkreises eine
+Schliessen die Gemeinden eines Primarschulkreises
 Gemeindeübereinkunft ab, so ist die Verwaltung der Schule Sache
 a) der Gemeindeversammlungen oder der Generalräte;
 b) der Gemeinderäte;
 c) einer Schulkommission.
-2 Die Gemeindeversammlungen, die Generalräte und die Gemeinderäte
-üben in Schulangelegenheiten die Befugnisse aus, die ihnen gemäss der
-Gesetzgebung über die Gemeinden zustehen.
-3 Die Übereinkunft kann vorsehen, dass die Befugnisse der Gemeinderäte
-durch einen interkommunalen Vorstand ausgeübt werden, der aus
-Gemeinderäten jeder Gemeinde des Kreises zusammengesetzt ist.
-Art. 66
-b) Schulkommission
-1 Die Schulkommission setzt sich aus fünf bis fünfzehn Mitgliedern,
-jedoch mindestens aus einem Vertreter jeder Gemeinde, zusammen.
+
+eine
 
 18
 
@@ -855,7 +858,17 @@ Schulgesetz
 
 2
 
-Im Übrigen gelten für die Zusammensetzung, die Tätigkeit und die
+Die Gemeindeversammlungen, die Generalräte und die Gemeinderäte
+üben in Schulangelegenheiten die Befugnisse aus, die ihnen gemäss der
+Gesetzgebung über die Gemeinden zustehen.
+3 Die Übereinkunft kann vorsehen, dass die Befugnisse der Gemeinderäte
+durch einen interkommunalen Vorstand ausgeübt werden, der aus
+Gemeinderäten jeder Gemeinde des Kreises zusammengesetzt ist.
+Art. 66
+b) Schulkommission
+1 Die Schulkommission setzt sich aus fünf bis fünfzehn Mitgliedern,
+jedoch mindestens aus einem Vertreter jeder Gemeinde, zusammen.
+2 Im Übrigen gelten für die Zusammensetzung, die Tätigkeit und die
 Befugnisse der Schulkommission die Artikel 60 bis 63.
 Art. 67
 
@@ -885,6 +898,12 @@ vorsehen, dass der Vorstand mehr als sieben Mitglieder hat.
 gemäss der Gesetzgebung über die Gemeinden zustehen.
 1
 
+19
+
+411.0.1
+
+Schulgesetz
+
 Art. 70
 
 d) Schulkommission
@@ -898,18 +917,13 @@ Schulkommission für die Legislaturperiode der Gemeinde.
 3 Ausserdem sind die Absätze 2 bis 5 des Artikels 60 anwendbar; der
 Vertreter der Lehrer wird jedoch von der Delegiertenversammlung auf
 Antrag der Lehrer bezeichnet.
-
-19
-
-411.0.1
-
-Schulgesetz
-
 Art. 71
 bb) Befugnisse
-1 Die Schulkommission ist das beratende Organ des Vorstandes. Sie
+Die Schulkommission ist das beratende Organ des Vorstandes. Sie
 überwacht den Schulbetrieb; dabei untersteht sie diesem Vorstand.
 2 Im Übrigen sind die Artikel 61 bis 63 sinngemäss anwendbar.
+1
+
 DRITTES KAPITEL
 Orientierungsschule
 A) Regionalschule
@@ -937,8 +951,6 @@ a) Organe
 Der Gemeindeverband zur Errichtung
 Orientierungsschule hat folgende Organe:
 a) die Delegiertenversammlung;
-b) den Schulvorstand;
-c) den Schuldirektor.
 
 und
 
@@ -946,6 +958,14 @@ Verwaltung
 
 einer
 
+20
+
+Schulgesetz
+
+411.0.1
+
+b) den Schulvorstand;
+c) den Schuldirektor.
 Art. 74
 b) Delegiertenversammlung
 Die Zusammensetzung und die Befugnisse der Delegiertenversammlung
@@ -957,15 +977,7 @@ aa) Zusammensetzung
 1 Der Schulvorstand besteht aus neun bis fünfzehn Mitgliedern; ihm
 müssen auch Eltern und mindestens ein Vertreter der Gemeinde angehören,
 in der die Schule ihren Sitz hat.
-20
-
-Schulgesetz
-
-411.0.1
-
-2
-
-Die Mitglieder werden von der Delegiertenversammlung für die
+2 Die Mitglieder werden von der Delegiertenversammlung für die
 Legislaturperiode der Gemeinde gewählt.
 3 Der Schuldirektor und der Vertreter der Lehrer nehmen mit beratender
 Stimme an den Sitzungen des Schulvorstandes teil. Der Vertreter der
@@ -990,7 +1002,15 @@ d) Schuldirektor
 aa) Dienstverhältnis
 1 Der Schuldirektor untersteht der Gesetzgebung über das Staatspersonal.
 Er wird auf Antrag des Schulvorstandes angestellt.
+
+21
+
+411.0.1
+
+Schulgesetz
+
 2 Er ist dem Amt unterstellt, das für die obligatorische Schule zuständig
+
 ist 1). So weit die Befugnisse des Schulvorstands reichen, vollzieht der
 Direktor dessen Entscheide.
 1) Heute: Amt für deutschsprachigen obligatorischen Unterricht bzw. Amt für
@@ -1005,12 +1025,6 @@ a) er ist in seiner Schule für den Unterricht, insbesondere für die
 Einhaltung der Lehrpläne, und für die Erziehung verantwortlich;
 b) er sorgt für die Zusammenarbeit zwischen Schule und Eltern;
 c) er verwaltet die Schule;
-21
-
-411.0.1
-
-Schulgesetz
-
 d) er fällt die Entscheide, die gemäss den Reglementen in seine
 Zuständigkeit fallen.
 3 Der Schuldirektor wendet einen Teil seiner Arbeitszeit für die
@@ -1043,7 +1057,14 @@ vorsehen.
 
 vorsehen, die dem Schulvorstand unterstehen; sie bestimmen deren
 Befugnisse.
+22
+
+411.0.1
+
+Schulgesetz
+
 3 Die Statuten bestimmen, unter Vorbehalt der Genehmigung durch den
+
 Staatsrat, ausserdem, ob es einen oder mehrere Schuldirektoren gibt.
 B) Gemeindeschule
 Art. 82
@@ -1057,14 +1078,7 @@ a) der Gemeindeversammlung oder des Generalrates;
 b) des Gemeinderates;
 c) einer Schulkommission;
 d) des Schuldirektors.
-22
-
-411.0.1
-
-Schulgesetz
-
 2 Die Gemeindeversammlung, der Generalrat und der Gemeinderat üben in
-
 Schulangelegenheiten die Befugnisse aus, die ihnen gemäss der
 Gesetzgebung über die Gemeinden zustehen.
 Art. 83
@@ -1099,15 +1113,6 @@ Gemeinde vorsehen.
 2 In diesem Fall bestimmt es unter Vorbehalt der Genehmigung durch den
 
 Staatsrat, ob es einen oder mehrere Schuldirektoren gibt.
-VIERTES KAPITEL
-Kindergarten
-Art. 85
-1 Deckt sich der Kreis des Kindergartens mit einem Primarschulkreis, so
-
-sind die örtlichen Organe der Primarschule auch die örtlichen Organe des
-Kindergartens.
-2 Trifft dies nicht zu, so sind die Artikel 59 bis 71 auf die örtliche
-Organisation des Kindergartens sinngemäss anwendbar.
 
 23
 
@@ -1115,14 +1120,24 @@ Schulgesetz
 
 411.0.1
 
+VIERTES KAPITEL
+Kindergarten
+Art. 85
+1 Deckt sich der Kreis des Kindergartens mit einem Primarschulkreis, so
+sind die örtlichen Organe der Primarschule auch die örtlichen Organe des
+Kindergartens.
+2 Trifft dies nicht zu, so sind die Artikel 59 bis 71 auf die örtliche
+Organisation des Kindergartens sinngemäss anwendbar.
 FÜNFTES KAPITEL
 Klein- und Werkklassen
 Art. 86
-1 Die Kleinklassen gehören der Primarschule und die Werkklassen der
+Die Kleinklassen gehören der Primarschule und die Werkklassen der
 Orientierungsschule an.
 2
 Je nach Schulstufe sind sie einem Primarschul- oder
 Orientierungsschulkreis angeschlossen.
+1
+
 SIEBTER TITEL
 Finanzierung der Schule
 ERSTES KAPITEL
@@ -1142,6 +1157,12 @@ a) Aufteilung zwischen den Gemeinden und dem Staat
 1 Die Gesamtheit der Gemeinden trägt 65 % der gemeinsamen
 Schulkosten, bestehend aus: 1)
 a) den Kosten der Lehrerbesoldung und den diesbezüglichen Lasten;
+24
+
+411.0.1
+
+Schulgesetz
+
 b) den Fahrkostenentschädigungen der Wanderlehrer;
 c) den Kosten für Transporte, die im Sinne von Artikel 6 unentgeltlich
 sind, jedoch mit Ausnahme der Kosten für die Schülertransporte, die
@@ -1151,13 +1172,6 @@ d) der allfälligen Beteiligung an der Vergütung des Religionsunterrichts;
 e) den Kosten für die Massnahmen zur Förderung der freiwilligen
 Pensionierung vor Erreichen des Höchstalters.
 2 Der Staat trägt 35 % der gemeinsamen Schulkosten.
-
-24
-
-411.0.1
-
-Schulgesetz
-
 1) Siehe auch das Dekret vom 19.9.2000 betreffend die Übernahme bestimmter
 
 Kosten für die Schulung der Kinder von Asylbewerbern und Schutzbedürftigen
@@ -1191,6 +1205,13 @@ c) Zahlungen
 
 Er fordert monatlich die von jeder Gemeinde geschuldeten Beträge
 zurück.
+
+25
+
+411.0.1
+
+Schulgesetz
+
 Art. 91
 d) Verfahren
 Die Direktion erstellt pro Monat
@@ -1208,13 +1229,6 @@ Art. 92
 Bauten
 Die Subventionierung der Schulbauten wird durch die Sondergesetzgebung
 geregelt.
-
-25
-
-411.0.1
-
-Schulgesetz
-
 ZWEITES KAPITEL
 Orientierungsschule
 Art. 93
@@ -1251,25 +1265,21 @@ Art. 96
 c) Verfahren
 Die Direktion setzt pro Kalenderjahr die Beträge fest, die der Gesamtheit
 der Gemeinden des Schulkreises geschuldet sind.
+26
+
+Schulgesetz
+
+411.0.1
+
 Art. 97
-
 Transporte
-
 1 Die Gemeinden des Schulkreises tragen die Kosten der Transporte, die
-
 im Sinne von Artikel 6 unentgeltlich sind.
 2 Wird die Strecke nicht von einem Unternehmen mit Konzession I bedient
-
 und wird der Transport aufgrund einer Konzession II zu einem höheren
 Preis durchgeführt, als dies aufgrund einer Konzession I geschehen würde,
 so übernimmt der Staat die Differenz zwischen dem tatsächlichen
 Transportpreis und dem vermuteten Preis des gleichen Transportes
-26
-
-411.0.1
-
-Schulgesetz
-
 aufgrund einer Konzession I. Die Direktion entscheidet auf Gesuch hin
 über den Betrag, mit dem sich der Staat beteiligt.
 Art. 98
@@ -1284,32 +1294,30 @@ geregelt.
 DRITTES KAPITEL
 Kindergarten
 Art. 100
-Das Vorschuljahr wird gemäss den Artikeln 87 bis 92 finanziert.
+Der Kindergarten wird gemäss den Artikeln 87 bis 92 finanziert.
 VIERTES KAPITEL
 Klein- und Werkklassen
 Art. 101
-1 Die Klein- und Werkklassen werden gemäss den Bestimmungen
+Die Klein- und Werkklassen werden gemäss den Bestimmungen
 finanziert, die für die Primar- oder die Orientierungsschule, der sie
 angeschlossen sind, gelten.
 2 Artikel 10 bleibt vorbehalten.
-ACHTER TITEL
-Privater Unterricht
-ERSTES KAPITEL
-Privatschulen
-Art. 102
+1
 
-Bewilligung
-
-1 Die Eröffnung einer Privatschule bedarf der Bewilligung der Direktion.
-
-Die betroffene Gemeinde gibt vorher ihren Antrag ab.
 27
 
 411.0.1
 
 Schulgesetz
-2 Die Bewilligung wird erteilt, wenn der Gesuchsteller nachweist:
 
+ACHTER TITEL
+Privater Unterricht
+ERSTES KAPITEL
+Privatschulen
+Art. 102 Bewilligung
+1 Die Eröffnung einer Privatschule bedarf der Bewilligung der Direktion.
+Die betroffene Gemeinde gibt vorher ihren Antrag ab.
+2 Die Bewilligung wird erteilt, wenn der Gesuchsteller nachweist:
 a) dass die Mitglieder der Direktion und des Lehrkörpers die nötigen
 beruflichen Qualifikationen besitzen;
 b) dass er über geeignete Räumlichkeiten verfügt;
@@ -1337,11 +1345,6 @@ Die Eltern haben das Recht, ihren Kindern zu Hause Unterricht zu
 erteilen oder erteilen zu lassen.
 2 Der Unterricht zu Hause bedarf der Bewilligung der Direktion und steht
 unter deren Aufsicht.
-3 Die Bewilligung wird erteilt, wenn die Eltern oder der Hauslehrer in der
-Lage sind, eine Ausbildung zu vermitteln, die jener der öffentlichen
-Schulen gleichwertig ist.
-4 Die Bewilligung wird entzogen, wenn die Voraussetzungen für ihre
-Erteilung nicht mehr erfüllt sind.
 1
 
 28
@@ -1350,6 +1353,12 @@ Erteilung nicht mehr erfüllt sind.
 
 Schulgesetz
 
+3 Die Bewilligung wird erteilt, wenn die Eltern oder der Hauslehrer in der
+
+Lage sind, eine Ausbildung zu vermitteln, die jener der öffentlichen
+Schulen gleichwertig ist.
+4 Die Bewilligung wird entzogen, wenn die Voraussetzungen für ihre
+Erteilung nicht mehr erfüllt sind.
 NEUNTER TITEL
 Schuldienste
 Art. 105 Schul- und Berufsberatung
@@ -1394,10 +1403,6 @@ Art. 108 c) Finanzierung
 1 Die Gemeinden tragen die Kosten des schulpsychologischen, des
 logopädischen und psychomotorischen Dienstes, unter Vorbehalt allfälliger
 Leistungen von Dritten.
-2 Der Staat gewährt den Gemeinden Subventionen von 45 % ihrer Kosten
-für die ordentliche Erfüllung der im Gesetz umschriebenen Aufgaben, nach
-Abzug allfälliger Leistungen Dritter. Die Direktion setzt pro Kalenderjahr
-den Betrag der Subventionen an die Gemeinden fest.
 
 29
 
@@ -1405,14 +1410,21 @@ den Betrag der Subventionen an die Gemeinden fest.
 
 Schulgesetz
 
+2 Der Staat gewährt den Gemeinden Subventionen von 45 % ihrer Kosten
+
+für die ordentliche Erfüllung der im Gesetz umschriebenen Aufgaben, nach
+Abzug allfälliger Leistungen Dritter. Die Direktion setzt pro Kalenderjahr
+den Betrag der Subventionen an die Gemeinden fest.
 Art. 109 d) Aufsicht und Koordination
 Die Direktion beaufsichtigt und koordiniert die Tätigkeiten der Gemeinden
 im Bereiche der Schulpsychologie, der Logopädie und Psychomotorik.
 Art. 110 Das Didaktische Zentrum
-1 Das Didaktische Zentrum sammelt und verbreitet die didaktische
+Das Didaktische Zentrum sammelt und verbreitet die didaktische
 Dokumentation für Lehrpersonen.
 2 Es berät die Lehrer in der Wahl dieser Hilfen.
 3 Es ist Teil der Pädagogischen Hochschule (PH).
+1
+
 Art. 111
 
 Kantonale Lehrmittelverwaltung
@@ -1444,18 +1456,18 @@ Entscheide des Schulinspektors oder des Schuldirektors
 1 Gegen jeden Entscheid eines Schulinspektors oder eines Schuldirektors,
 
 der die Stellung eines Schülers beeinträchtigt oder zu beeinträchtigen
-vermag, kann von den Eltern innert zehn Tagen eine Beschwerde an die
-Direktion eingereicht werden.
-2 ...
-3 ...
 
 30
 
 411.0.1
 
 Schulgesetz
-4 ...
 
+vermag, kann von den Eltern innert zehn Tagen eine Beschwerde an die
+Direktion eingereicht werden.
+2 ...
+3 ...
+4 ...
 Art. 114 Rechtsmittelbelehrung
 Jeder schriftliche Entscheid eines Lehrers, eines Schulinspektors oder
 eines Schuldirektors, der die Stellung eines Schülers beeinträchtigt, muss
@@ -1492,17 +1504,17 @@ b) die jährliche Festsetzung der Beträge, welche der Gesamtheit der
 Gemeinden des Schulkreises geschuldet sind (Art. 96);
 c) der Entscheid über die Beteiligung des Staates an der Finanzierung der
 Transporte, die im Sinne von Artikel 6 unentgeltlich sind (Art. 97);
+
+31
+
+Schulgesetz
+
+411.0.1
+
 d) der Entscheid über die Subventionierung der Kosten des
 schulpsychologischen, des logopädischen und des psychomotorischen
 Dienstes (Art. 108).
 2…
-
-31
-
-411.0.1
-
-Schulgesetz
-
 Art. 118 Entscheide des Oberamtmannes oder der Direktion
 1 Die Entscheide des Oberamtmannes oder der Direktion können unter
 Vorbehalt der in Artikel 117 vorgesehenen vorgängigen Einsprache mit
@@ -1534,22 +1546,18 @@ Verfahren.
 Art. 120 Gesuche, Aufsichtsbeschwerden und Beschwerden der Lehrer
 Die Gesuche, Aufsichtsbeschwerden und Beschwerden der Lehrer sind in
 der Gesetzgebung über das Dienstverhältnis des Staatspersonals geregelt.
-ELFTER TITEL
-Kantonale Schulbehörden
-Art. 121
-
-Staatsrat
-
-1 Der Staatsrat übt in Schulangelegenheiten die Oberaufsicht aus.
 
 32
 
 411.0.1
 
 Schulgesetz
-2
 
-Er übt die Befugnisse aus, die ihm das vorliegende Gesetz und die
+ELFTER TITEL
+Kantonale Schulbehörden
+Art. 121 Staatsrat
+1 Der Staatsrat übt in Schulangelegenheiten die Oberaufsicht aus.
+2 Er übt die Befugnisse aus, die ihm das vorliegende Gesetz und die
 Reglemente verleihen.
 3 Er erlässt die notwendigen Ausführungsbestimmungen. Er kann der
 Direktion die Befugnis zum Erlass von Ausführungsbestimmungen in
@@ -1577,50 +1585,48 @@ der Orientierungsschulen in Kreise eingeteilt, die vom Staatsrat festgelegt
 werden.
 Art. 124 b) Dienstverhältnis
 1
-Der Schulinspektor untersteht der Gesetzgebung über das
+Der Schulinspektor untersteht der Gesetzgebung über
 Dienstverhältnis des Staatspersonals.
-2 Er untersteht dem Amt, das für die Vorschule und die obligatorische
-Schule zuständig ist 1).
+2 Er untersteht dem für die obligatorische Schule zuständigen Amt 1).
+
+das
+
 1) Heute: Amt für deutschsprachigen obligatorischen Unterricht bzw. Amt für
 
 französischsprachigen obligatorischen Unterricht.
 
 Art. 125 c) Befugnisse
-1 Der Schulinspektor hat folgende Befugnisse, in deren Ausübung er dem
-Amt untersteht, das für die Vorschule und die obligatorische Schule
-zuständig ist:
-a) er berät die Lehrer, die Schuldirektoren und die örtlichen
-Schulbehörden bei der Erfüllung ihrer Aufgaben;
-b) er beaufsichtigt den Unterricht, namentlich die Einhaltung der
-Lehrpläne, und er wacht darüber, dass die vermittelte Erziehung den im
-vorliegenden Gesetz umschriebenen Grundsätzen entspricht;
+1 Der Schulinspektor hat folgende Befugnisse, in deren Ausübung er
+untersteht, dem für die obligatorische Schule zuständigen Amt:
+
 33
 
 411.0.1
 
 Schulgesetz
 
+a) er berät die Lehrer, die Schuldirektoren und die örtlichen
+Schulbehörden bei der Erfüllung ihrer Aufgaben;
+b) er beaufsichtigt den Unterricht, namentlich die Einhaltung der
+Lehrpläne, und er wacht darüber, dass die vermittelte Erziehung den im
+vorliegenden Gesetz umschriebenen Grundsätzen entspricht;
 c) er erfüllt die Aufgaben oder Aufträge, die ihm die Direktion oder das
-Amt, das für die Vorschule und die obligatorische Schule zuständig ist,
-übertragen können.
+für die obligatorische Schule zuständige Amt, übertragen können.
 2 Ausserdem fällt der Schulinspektor, unter Vorbehalt der Beschwerde an
 die Direktion, die Entscheide, die gemäss dem vorliegenden Gesetz und
 den Reglementen in seiner Zuständigkeit liegen.
-Art. 126 d) Schulinspektorenkonferenz
-Die
-Inspektoren
-für
-Vorschulunterricht,
-Primarschule,
-Orientierungsschule und Sonderschulunterricht bilden eine Konferenz. Der
-Dienstchef des für die Vorschule und die obligatorische Schule
-zuständigen Amtes nimmt an den Sitzungen teil.
+Art. 126
+
+d) Schulinspektorenkonferenz
+
+1 Die Inspektoren für Kindergarten, Primarschule, Orientierungsschule und
+
+Sonderschulunterricht bilden eine Konferenz. Der Dienstchef des für die
+obligatorische Schule zuständigen Amtes nimmt an den Sitzungen teil.
 2 Die Konferenz dient der gegenseitigen Information der Schulinspektoren
 und der Koordination ihrer Tätigkeiten.
 3 In wichtigen Angelegenheiten wird sie von der Direktion befragt, die ihr
 ausserdem besondere Arbeiten übertragen kann.
-1
-
 ZWÖLFTER TITEL
 Erziehungsrat
 Art. 127
@@ -1640,8 +1646,7 @@ Art. 128 Zusammensetzung und Arbeitsweise
 Der Erziehungsrat setzt sich aus einem Präsidenten, einem
 Vizepräsidenten, dreizehn bis siebzehn andern Mitgliedern und einem
 Sekretär zusammen, die vom Staatsrat ernannt werden.
-2 Dem Erziehungsrat gehören Eltern und Lehrer an; die Bezirke und die
-Sprachregionen sind darin vertreten.
+
 1
 
 34
@@ -1649,8 +1654,10 @@ Sprachregionen sind darin vertreten.
 411.0.1
 
 Schulgesetz
-3
 
+2 Dem Erziehungsrat gehören Eltern und Lehrer an; die Bezirke und die
+
+Sprachregionen sind darin vertreten.
 Die Mitglieder des Erziehungsrates können sich nach sprachlichen
 Affinitäten zu Unterkommissionen zusammenschliessen, um Fragen
 vorzubesprechen, die für eine Sprachgemeinschaft des Kantons von
@@ -1663,6 +1670,8 @@ Subkommissionen teilnehmen.
 gebunden.
 6 Der Staatsrat erlässt Bestimmungen über die Arbeitsweise des
 Erziehungsrates.
+3
+
 DREIZEHNTER TITEL
 Übergangs- und Schlussbestimmungen
 Art. 129–131
@@ -1685,7 +1694,6 @@ d) der Artikel 13 des Gesetzes vom 17. Mai 1951 betreffend Massnahmen
 gegen die Tuberkulose;
 e) das Gesetz vom 2. Juli 1971 betreffend die Anwendung des
 Konkordates über die Schulkoordination vom 29. Oktober 1970;
-
 35
 
 411.0.1
