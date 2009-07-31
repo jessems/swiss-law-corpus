@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.17"
 title: "Grossratsbeschluss über den Beitritt des Kantons Bern zur Interkantonalen Fachschulvereinbarung (FSV) vom 27. August 1998"
 lang: "fr"
-version: "2000-09-01"
-source: "https://www.lexfind.ch/tolv/112857/fr"
+version: "2009-08-01"
+source: "https://www.lexfind.ch/tolv/112864/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20896"
 format: "pdf"
 ---
@@ -16,8 +16,8 @@ Arrêté du Grand Conseil
 concernant l'adhésion du canton de Berne à l'Accord intercantonal du
 27 août 1998 sur les écoles professionnelles supérieures (AEPS)
 Le Grand Conseil du canton de Berne,
-vu les articles 62, premier alinéa, lettre b et 74, 2 e alinéa, lettre b de la Constitution du canton de Berne du
-6 juin 1993 [RSB 101.1] ,
+vu les articles 62, premier alinéa, lettre b et 74, 2e alinéa, lettre b de la Constitution du canton de Berne du
+6 juin 1993 [RSB 101.1],
 sur proposition du Conseil-exécutif,
 arrête:
 1. Le canton de Berne adhère à l'Accord intercantonal du 27 août 1998 sur les écoles
@@ -39,7 +39,7 @@ la présidente: Haller
 le vice-chancelier: Krähenbühl
 Annexe
 Accord intercantonal
-sur les écoles professionnelles supérieures (AEPS)
+sur les écoles supérieures spécialisées (AESS) [Teneur du 28. 10. 2009]
 du 27 août 1998
 I. Dispositions générales
 Article premier
@@ -48,11 +48,15 @@ Objectifs, domaine d'application
 
 des universités et des hautes écoles spécialisées):
 –
-–
-–
 
 l'accès auxdites écoles sur le plan intercantonal,
+
+–
+
 le statut des étudiantes et étudiants,
+
+–
+
 les contributions que les cantons de domicile des étudiantes et étudiants ont à verser aux
 instances responsables desdites écoles.
 
@@ -62,6 +66,7 @@ instances responsables desdites écoles.
 dans le présent accord, priment ce dernier.
 Art. 2
 Liste des écoles et des cantons débiteurs
+
 1 Les cantons signataires établissent une liste dans laquelle ils indiquent
 
 a
@@ -70,10 +75,12 @@ les écoles ou filières dans lesquelles ils admettent, en leur qualité de cant
 leur siège, les étudiantes et étudiants d'autres cantons,
 
 b
-c
 
 les montants des contributions que devra leur verser le canton de domicile des étudiantes et
 étudiants issus d'autres cantons,
+
+c
+
 les offres qu'ils ont retenues pour leurs ressortissants en tant que cantons de domicile
 d'étudiantes et étudiants.
 
@@ -84,27 +91,31 @@ Canton de domicile
 Est réputé canton de domicile:
 a
 
-b
-
-c
-
-d
-
-e
-
 le canton d'origine pour les étudiantes et étudiants de nationalité suisse dont les parents résident
 à l'étranger ou qui, orphelins de père et de mère, vivent à l'étranger; dans les cas où il y a
 plusieurs origines cantonales, la plus récente est prise en compte,
+
+b
+
 le canton d'assignation pour les réfugiées ou réfugiés et les apatrides qui ont atteint l'âge de la
 majorité et qui sont orphelins de père et de mère ou dont les parents résident à l'étranger; est
 réservée la lettre d,
+
+c
+
 le canton dans lequel se trouve le domicile civil pour les étrangères et étrangers qui ont atteint
 l'âge de la majorité et qui sont orphelins de père et de mère ou dont les parents résident à
 l'étranger; est réservée la lettre d,
+
+d
+
 le canton dans lequel les étudiantes et étudiants majeurs ont résidé en permanence pendant
 deux ans au moins et où ils ont exercé – sans être simultanément en formation – une activité
 lucrative qui leur a permis d'être financièrement indépendants; la gestion d'un ménage familial et
 l'accomplissement du service militaire sont également considérés comme activités lucratives,
+
+e
+
 dans tous les autres cas, le canton dans lequel se trouve le domicile civil des parents ou le siège
 des autorités tutélaires compétentes en dernier lieu, lorsque l'étudiant ou l'étudiante commence
 ses études.
@@ -120,14 +131,17 @@ plein temps (au moins 18 heures hebdomadaires par année) ou les formations à t
 
 a
 
-b
-c
-
 les montants des contributions sont fixés en fonction des frais de formation moyens. Sont
 déterminants à cet effet les frais d'exploitation, après déduction des taxes d'études individuelles,
 des frais d'infrastructure et des subventions fédérales, si la filière y a droit;
+
+b
+
 les contributions sont fixées de sorte qu'elles couvrent trois quarts au maximum des frais de
 formation;
+
+c
+
 les montants perçus auprès des étudiants issus d'autres cantons ne doivent pas être plus élevés
 que ceux versés par les étudiants domiciliés dans le canton siège.
 
@@ -139,13 +153,13 @@ afférents sont répartis entre les différentes parties.
 Art. 5
 Modalités
 1 Les montants sont inscrits dans les listes conformément à l'article 2.
-2 Ils sont valables pour une période de deux ans ou jusqu'à la fin de la période pour laquelle le montant est
 
-fixé (art. 16, 2 e al.).
+2 Ils sont valables pour une période de deux ans ou jusqu'à la fin de la période pour laquelle le montant
+
+est fixé (art. 16, 2e al.).
 III. Etudiantes et étudiants
 Art. 6
 Traitement des étudiantes et étudiants issus de cantons signataires
-
 Les cantons où les écoles ont leur siège ou les écoles elles-mêmes accordent aux étudiantes et étudiants
 pour lesquels la fréquentation d'une école professionnelle supérieure est soumise au présent accord les
 mêmes droits qu'à leurs propres étudiantes et étudiants.
@@ -173,20 +187,24 @@ Procédure de paiement
 Le canton où l'établissement a son siège détermine pour chaque école le centre de paiement.
 Art. 10
 Secrétariat et groupe de travail
-1 Le Secrétariat général de la Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP)
+1 Le Secrétariat général de la Conférence suisse des directeurs cantonaux de l'instruction publique
 
-assume les fonctions de secrétariat de l'accord. Il doit s'acquitter notamment des tâches suivantes:
-–
-–
+(CDIP) assume les fonctions de secrétariat de l'accord. Il doit s'acquitter notamment des tâches suivantes:
 –
 
 information des cantons partenaires,
+
+–
+
 coordination,
+
+–
+
 réglementation des questions relatives aux procédures.
 
 2 La CDIP met en place un groupe de travail constitué de cinq membres qui fait office d'organe de
 
-consultation et qui est chargé de l'élaboration des recommandations conformément à l'article 4, 4 e alinéa.
+consultation et qui est chargé de l'élaboration des recommandations conformément à l'article 4, 4e alinéa.
 Ce groupe est composé de quatre représentants des régions de la CDIP, à raison d'un représentant par
 région, ainsi que d'un représentant de la Conférence des directeurs cantonaux des finances (CDF).
 Art. 11
@@ -198,13 +216,13 @@ distingue les étudiantes et étudiants qui font une formation à plein temps de
 études en cours d'emploi.
 Art. 12
 Frais afférents à l'exécution de l'accord
+
 Les frais occasionnés au secrétariat par l'exécution du présent accord sont à la charge des cantons
 signataires et déterminés en fonction du nombre d'habitants. Ils leur sont facturés annuellement. S'il est
 nécessaire de procéder à des analyses extraordinaires qui ne concernent que certains cantons ou
 certaines écoles, les frais y relatifs peuvent être imputés aux cantons concernés.
 V. Voies de droit
 Art. 13
-
 Instance d'arbitrage
 1 Une commission arbitrale est mise en place en vue de régler tous les problèmes litigieux qui pourraient
 
@@ -235,7 +253,7 @@ Révision
 1 L'accord peut être révisé moyennant l'approbation de la majorité des deux tiers des cantons signataires.
 2 Les annexes peuvent être modifiées tous les deux ans au début de l'année d'études, et ce, pour la
 
-première fois à partir du 1 er août 2001. Les modifications sont prises en compte dans la mesure où elles
+première fois à partir du 1er août 2001. Les modifications sont prises en compte dans la mesure où elles
 parviennent au secrétariat avant la fin de l'année civile précédant l'année scolaire pour laquelle les
 modifications sont prévues. Toutes les modifications entrent en vigueur en même temps.
 Art. 17
@@ -252,9 +270,9 @@ l'accord. De même, le droit à l'égalité de traitement (art. 6) continue d'ê
 Art. 19
 Principauté du Liechtenstein
 La principauté du Liechtenstein peut adhérer au présent accord sur la base de sa propre législation. Elle
+
 jouit alors des mêmes droits et doit s'acquitter des mêmes obligations que les cantons signataires.
 Berne, 27 août 1998
-
 Au nom de la CDIP,
 le président: H. U. Stöckling
 le secrétaire: M. Arnet
@@ -263,4 +281,8 @@ Décision de l'Assemblée plénière de la CDIP du 27 août
 La procédure d'adhésion est en cours (état: septembre
 1998).
 Appendice
-20. 1. 1999 AGC ROB 99–66; en vigueur dès le 1. 9. 2000
+20.1.1999 AGC
+ROB 99–66; en vigueur dès le 1. 9. 2000
+Modification
+28.10.2009 ACE
+ROB 09–135; en vigueur dès le 1. 8. 2009
