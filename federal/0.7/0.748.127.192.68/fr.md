@@ -4,8 +4,8 @@ sr: "0.748.127.192.68"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/258"
 title: "Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien (avec annexe et acte final)"
 lang: "fr"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258-20090201-fr-pdf-a.pdf"
+version: "2009-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258/20090801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258-20090801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 8 octobre 19991
 Instrument de ratification suisse déposé le 16 octobre 2000
 Entré en vigueur le 1er juin 2002
 
-(Etat le 1er février 2009)
+(Etat le 1er août 2009)
 
 La Confédération suisse, ci-après dénommée «la Suisse»,
 la Communauté européenne, ci-après dénommée «la Communauté»,
@@ -616,41 +616,37 @@ d’un lien identique de rattachement avec celle-ci;
 
 sans préjudice de l’art. 15 du présent Accord, le terme «transporteur aérien
 communautaire» visé dans les directives et règlements communautaires qui
-suivent s’applique également à un transporteur aérien détenteur d’une autorisation d’exploitation et ayant son principal lieu d’activité et, le cas échéant,
-son siège statutaire en Suisse, conformément au règlement (CEE) no 2407/92
+suivent, s’applique également à un transporteur aérien détenteur d’une autorisation d’exploitation et ayant son principal lieu d’activité et, le cas échéant,
+son siège statutaire en Suisse conformément au règlement (CEE) no 2407/92
 du Conseil.
 
-–
-
-l’accord conclu entre la Communauté européenne et la Confédération suisse
-sur le transport aérien est étendu au territoire de la Bulgarie et au territoire
-de la Roumanie.
-
-1. Troisième paquet de libéralisation dans le domaine de l’aviation
-et autres règles applicables à l’aviation civile
+1. Troisième paquet de libéralisation dans le domaine de l’aviation et
+autres règles applicables à l’aviation civile
 No 2407/92
 Règlement du Conseil du 23 juillet 1992 concernant les licences des transporteurs
 aériens.
 (Art. 1 à 18)
-En ce qui concerne l’application de l’art. 13, par. 3, la référence à l’art. 226 du traité
-CE sera interprétée comme une référence aux procédures applicables au présent
+En ce qui concerne l’application de l’art. 13, par. 3, la référence à l’art. 226 du
+traité CE est interprétée comme une référence aux procédures applicables au présent
 Accord.
 No 2408/92
 Règlement du Conseil du 23 juillet 1992 concernant l’accès des transporteurs aériens
 communautaires aux liaisons aériennes intracommunautaires.
 (Art. 1 à 10 et 12 à 15)
 (Les annexes seront modifiées afin d’y intégrer les aéroports suisses).
-(Les modifications de l’annexe I, issues de l’annexe II, chap. 8 (Politique des transports), section G (Transport aérien), numéro 1 de l’acte relatif aux conditions
-d’adhésion de la République tchèque, de la République d’Estonie, de la République
-de Chypre, de la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Malte, de la République de Pologne, de la
-République de Slovénie et de la République slovaque, et aux adaptations des traités
-sur lesquels est fondée l’Union européenne, sont applicables).
+(Les modifications de l’annexe I, issues de l’annexe II, chap. 8 (Politique des transports), section G (Transport aérien), numéro 1, de l’acte relatif aux conditions
+d’adhésion de la République tchèque, de la république d’Estonie, de la république de
+Chypre, de la république de Lettonie, de la république de Lituanie, de la république
+de Hongrie, de la république de Malte, de la république de Pologne, de la république
+de Slovénie et de la République slovaque, et aux adaptations des traités sur lesquels
+est fondée l’Union européenne, sont applicables.)
+
 9
 
 14
 
-Nouvelle teneur selon la D n° 1/2008 du 16 déc. 2008 du Comité des transports aériens
-Communauté/Suisse, en vigueur depuis le 1er fév. 2009 (RO 2009 1581).
+Nouvelle teneur selon la D n° 1/2009 du 7 juillet 2009 du Comité des transports aériens
+Communauté/Suisse, en vigueur depuis le 1er août 2009 (RO 2009 4591).
 
 Transport aérien - Ac. avec la CE
 
@@ -667,11 +663,10 @@ l’Association européenne des personnels navigants techniques (ECA), l’Assoc
 européenne des compagnies d’aviation des régions d’Europe (ERA) et l’Association
 internationale des charters aériens (IACA).
 No 93/104
-Directive du Conseil du 23 novembre 1993 concernant certains aspects de
-l’aménagement du temps de travail, modifiée par:
+Directive du Conseil du 23 novembre 1993 concernant certains aspects de l’aménagement du temps de travail, modifiée par:
 –
 
-la directive 2000/34/CE du 22 juin 2000.
+la directive no 2000/34/CE du 25 juin 2002.
 
 No 437/2003
 Règlement du Parlement européen et du Conseil du 27 février 2003 sur les données
@@ -680,7 +675,8 @@ aérienne.
 No 1358/2003
 Règlement de la Commission du 31 juillet 2003 concernant la mise en œuvre du
 règlement (CE) no 437/2003 du Parlement européen et du Conseil sur les données
-statistiques relatives au transport de passagers, de fret et de courrier par voie aérienne et modifiant les annexes I et II dudit règlement.
+statistiques relatives au transport de passagers, de fret et de courrier par voie
+aérienne et modifiant les annexes I et II dudit règlement.
 No 785/2004
 Règlement du Parlement européen et du Conseil du 21 avril 2004 relatif aux exigences en matière d’assurance applicables aux transporteurs aériens et aux exploitants
 d’aéronefs.
@@ -695,7 +691,7 @@ concerne l’attribution des créneaux horaires dans les aéroports de la Commun
 –
 
 le règlement (CE) no 793/2004 du Parlement européen et du Conseil du
-21 avril 2004 (art. 1 et 2).
+21 avril 2004.
 15
 
 0.748.127.192.68
@@ -711,22 +707,28 @@ Règlement du Conseil du 9 octobre 1997 relatif à la responsabilité des transp
 aériens en cas d’accident (art. 1 à 8), modifié par:
 –
 
-le règlement (CE) no 889/2002 du Parlement européen et du Conseil du
-13 mai 2002 (art. 1 et 2).
+le règlement no 889/2002 du Parlement européen et du Conseil, du 13 mai
+2002 (art. 1 et 2).
 
 2. Règles de concurrence
-Toute référence dans les textes suivants aux art. 81 et 82 du traité sera interprétée
+Toute référence dans les textes suivants aux art. 81 et 82 du traité est interprétée
 comme une référence aux art. 8 et 9 du présent Accord.
+No 1/2003
+Règlement (CE) du Conseil du 16 décembre 2002 relatif à la mise en œuvre des
+règles de concurrence prévues aux art. 81 et 82 du traité (art. 1 à 13 et 15 à 45)
+(Dans la mesure où ce règlement est pertinent pour l’application du présent Accord.
+L’insertion de ce règlement ne modifie pas la répartition des tâches prévue par le
+présent Accord).
 No 17/62
 Règlement du Conseil du 6 février 1962 relatif à l’application des art. 81 et 82 du
-traité, (art. 8, par. 3), modifié par:
+traité (art. 8, par. 3), modifié par:
 –
 
 le règlement no 59/62,
 
 –
 
-le règlement no 118/63/CEE,
+le règlement no 118/63,
 
 –
 
@@ -734,7 +736,7 @@ le règlement (CEE) no 2822/71,
 
 –
 
-le règlement (CE) no 1216/1999,
+le règlement (CE) no 1216/99,
 
 –
 
@@ -746,16 +748,18 @@ poursuites et d’exécution dans les domaines du droit des transports et de la 
 par:
 –
 
-le règlement (CE) no 1/2003 du Conseil du 16 décembre 2002 (art. 1 à 13
-et 15 à 45).
+16
+
+le règlement (CE) no 1/2003 du 16 décembre 2002 (art. 1 à 13 et 15 à 45).
+
+Transport aérien - Ac. avec la CE
+
+0.748.127.192.68
 
 No 3975/87
 Règlement du Conseil du 14 décembre 1987 déterminant les modalités d’application des règles de concurrence applicables aux entreprises de transports aériens
 (art. 1 à 7, art. 8, par. 1 et 2, art. 9 à 11, art. 12, par. 1, 2, 4 et 5, art. 13, par. 1 et 2,
 art. 14 à 19), modifié par:
-
-16
-
 –
 
 le règlement (CEE) no 1284/91 du Conseil du 14 mai 1991 (art. 1),
@@ -764,18 +768,15 @@ le règlement (CEE) no 1284/91 du Conseil du 14 mai 1991 (art. 1),
 
 le règlement (CEE) no 2410/92 du Conseil du 23 juillet 1992 (art. 1),
 
-Transport aérien - Ac. avec la CE
-
 –
 
-0.748.127.192.68
-
-le règlement (CE) no 1/2003 du Conseil du 16 décembre 2002 (art. 1 à 13
-et 15 à 45).
+le règlement (CE) no 1/2003 du Conseil du 16 décembre 2002 (art. 1 à 13 et
+15 à 45).
 
 No 3976/87
 Règlement du Conseil du 14 décembre 1987 concernant l’application de l’art. 81,
-par. 3, du traité à des catégories d’accords et de pratiques concertées dans le domaine des transports aériens (art. 1 à 5), modifié en dernier lieu par:
+par. 3, du traité à des catégories d’accords et de pratiques concertées dans le
+domaine des transports aériens (art. 1 à 5 et 7), modifié en dernier lieu par:
 –
 
 le règlement (CEE) no 2344/90 du Conseil du 24 juillet 1990 (art. 1),
@@ -815,18 +816,10 @@ Règlement de la Commission du 16 décembre 1988 relatif aux plaintes, aux deman
 No 80/723
 Directive de la Commission du 25 juin 1980 relative à la transparence des relations
 financières entre les Etats membres et les entreprises publiques (art. 1 à 9), modifiée
-par:
+en dernier lieu par:
 –
 
-la directive 85/413/CEE de la Commission du 24 juillet 1985 (art. 1 à 3).
-
-N° 1/2003
-Règlement du Conseil du 16 décembre 2002 relatif à la mise en œuvre des règles de
-concurrences prévues aux art. 81 et 82 du traité
-(Art. 1 à 13 et 15 à 45)
-(Dans la mesure où ce règlement est pertinent pour l’application du présent Accord.
-L’insertion de ce règlement ne modifie pas la répartition des tâches prévue par le
-présent Accord.)
+la directive 85/413/CEE de la Commission du 24 juillet 1985.
 
 17
 
@@ -836,22 +829,21 @@ Aviation
 
 No 773/2004
 Règlement de la Commission du 7 avril 2004 relatif aux procédures mises en œuvre
-par la Commission en application des art. 81 et 82 du traité CE
+par la Commission en application des art. 81 et 82 du traité CE.
 No 139/2004
 Règlement du Conseil du 20 janvier 2004 relatif au contrôle des concentrations entre
-entreprises («le règlement CE sur les concentrations»)
-(Art. 1 à 18, art. 19, par. 1 et 2, art. 20 à 23)
+entreprises («le règlement CE sur les concentrations»).
+(Art. 1 à 18, art. 19, par. 1 et 2, et art. 20 à 23)
 En ce qui concerne l’art. 4, par. 5, du règlement sur les concentrations, les dispositions suivantes s’appliquent entre la Communauté européenne et la Suisse:
-(1) dans le cas d’une concentration telle que définie à l’art. 3 du règlement (CE)
+(1) Dans le cas d’une concentration telle que définie à l’art. 3 du règlement (CE)
 no 139/2004, qui n’est pas de dimension communautaire au sens de l’art. 1 dudit
 règlement et qui est susceptible d’être examinée en vertu du droit national de la
 concurrence d’au moins trois Etats membres de la CE et de la Confédération suisse,
 les personnes ou entreprises visées à l’art. 4, par. 2, du même règlement peuvent,
 avant toute notification aux autorités compétentes, informer la Commission, au
-moyen d’un mémoire motivé, que la concentration doit être examinée par elle;
-(2) la Commission des Communautés européennes transmet sans délai à la Confédération suisse tous les mémoires reçus en application de l’art. 4, par. 5, du règlement (CE) no 139/2004 et du précédent paragraphe;
-(3) lorsque la Confédération suisse a exprimé son désaccord concernant la demande
-de renvoi de l’affaire, l’autorité suisse compétente en matière de concurrence
+moyen d’un mémoire motivé, que la concentration doit être examinée par elle.
+(2) La Commission des Communautés européennes transmet sans délai à la Confédération suisse tous les mémoires reçus en application de l’art. 4, par. 5, du règlement (CE) no 139/2004 et du précédent paragraphe.
+(3) Lorsque la Confédération suisse a exprimé son désaccord concernant la demande de renvoi de l’affaire, l’autorité suisse compétente en matière de concurrence
 conserve sa compétence et l’affaire n’est pas renvoyée en vertu du présent paragraphe.
 En ce qui concerne les délais visés à l’art. 4, par. 4 et 5, à l’art. 9, par. 2 et 6, et à
 l’art. 22, par. 2, du règlement sur les concentrations:
@@ -861,8 +853,7 @@ par. 2 et 6, et à l’art. 22, par. 2.
 (2) Pour la Confédération suisse, les délais visés à l’art. 4, par. 4 et 5, à l’art. 9,
 par. 2 et 6, et à l’art. 22, par. 2, du règlement (CE) no 139/2004 courent après réception des documents requis par l’autorité suisse compétente en matière de concurrence.
 No 802/2004
-Règlement de la Commission du 7 avril 2004 concernant la mise en œuvre du
-règlement (CE) no 139/2004 du Conseil relatif au contrôle des concentrations entre
+Règlement de la Commission du 7 avril 2004 concernant la mise en œuvre du règlement (CE) no 139/2004 du Conseil relatif au contrôle des concentrations entre
 entreprises.
 (Art. 1 à 24)
 
@@ -875,45 +866,70 @@ Transport aérien - Ac. avec la CE
 3. Sécurité aérienne
 No 3922/91
 Règlement du Conseil du 16 décembre 1991 relatif à l’harmonisation de règles
-techniques et de procédures administratives dans le domaine de l’aviation civile.
-(Art. 1 à 3, art. 4, par. 2, art. 5 à 11, art. 13), modifié en dernier lieu par:
+techniques et de procédures administratives dans le domaine de l’aviation civile
+(art. 1 à 3, art. 4, par. 2, art. 5 à 11 et art. 13), modifié en dernier lieu par:
 –
 
-le règlement (CE) no 1899/2006 du Parlement et du Conseil du 12 décembre
-2006,
-
-–
-
-le règlement (CE) no 1900/2006 du Parlement et du Conseil du 20 décembre
-2006,
+le règlement (CE) no 1899/2006 du Parlement européen et du Conseil du
+12 décembre 2006,
 
 –
 
-le règlement (CE) no 8/2008 de la Commission du 11 décembre 2007.
+le règlement (CE) no 1900/2006 du Parlement européen et du Conseil du
+20 décembre 2006,
+
+–
+
+le règlement (CE) no 8/2008 de la Commission du 11 décembre 2007,
+
+–
+
+le règlement (CE) no 859/2008 de la Commission du 20 août 2008.
 
 No 94/56/CE
 Directive du Conseil du 21 novembre 1994 établissant les principes fondamentaux
 régissant les enquêtes sur les accidents et les incidents dans l’aviation civile.
-(Art. 1 à 13)
+(Art. 1–13)
 No 2004/36
-Directive du Parlement européen et du Conseil du 21 avril 2004 concernant la sécurité des aéronefs des pays tiers empruntant les aéroports communautaires
-(Art. 1 à 9 et 11 à 14)
+Directive du Parlement européen et du Conseil du 21 avril 2004 concernant la sécurité des aéronefs des pays tiers empruntant les aéroports communautaires (art. 1 à 9
+et 11 à 14), modifiée en dernier lieu par:
+–
+
+la directive (CE) no 2008/49 de la Commission du 16 avril 2008.
+
+No 351/2008
+Règlement de la Commission du 16 avril 2008 portant application de la directive
+2004/36/CE du Parlement européen et du Conseil en ce qui concerne la hiérarchisation des inspections au sol des aéronefs empruntant les aéroports communautaires
 No 768/2006
-Règlement de la Commission du 19 mai 2006 mettant en œuvre la directive
+Règlement de la Commission du 19 mai 2006 mettant en oeuvre la directive
 2004/36/CE du Parlement européen et du Conseil en ce qui concerne la collecte et
 l’échange d’informations relatives à la sécurité des aéronefs empruntant les aéroports communautaires et à la gestion du système d’information.
 No 2003/42
 Directive du Parlement européen et du Conseil du 13 juin 2003 concernant les
-comptes rendus d’événements dans l’aviation civile
+comptes rendus d’événements dans l’aviation civile.
 (Art. 1 à 12)
+
+19
+
+0.748.127.192.68
+
+Aviation
+
+No 1321/2007
+Règlement de la Commission du 12 novembre 2007 fixant les modalités d’application pour l’enregistrement, dans un répertoire central, d’informations relatives aux
+événements de l’aviation civile échangées conformément à la directive 2003/42/CE
+du Parlement européen et du Conseil.
+No 1330/2007
+Règlement de la Commission du 24 septembre 2007 fixant les modalités d’application pour la diffusion, auprès des parties intéressées, des événements de l’aviation
+civile visés à l’art. 7, par. 2, de la directive 2003/42/CE du Parlement européen et du
+Conseil.
 No 1592/2002
 Règlement du Parlement européen et du Conseil du 15 juillet 2002 concernant des
 règles communes dans le domaine de l’aviation civile et instituant une Agence
-européenne de la sécurité aérienne (ci-après dénommé «règlement»), modifié par:
+européenne de la sécurité aérienne (ci-après dénommé «le règlement»), modifié par:
 –
 
-le règlement (CE) no 1643/2003 du Parlement et du Conseil du 22 juillet
-2003,
+le règlement (CE) no 1643/2003 de la Commission du 22 juillet 2003,
 
 –
 
@@ -925,12 +941,7 @@ le règlement (CE) no 334/2007 de la Commission du 28 mars 2007,
 
 –
 
-le règlement (CE) no 103/2007 de la Commission du 2 février 2007 concernant la prolongation de la période transitoire visée à l’art. 53, par. 4.
-19
-
-0.748.127.192.68
-
-Aviation
+le règlement (CE) no 103/2007 de la Commission du 2 février 2007.
 
 L’Agence jouit également en Suisse des pouvoirs que lui confèrent les dispositions
 du règlement.
@@ -940,8 +951,8 @@ par. 3, point i), de l’art. 31, par. 3, de l’art. 32, par. 5, et de l’art.
 Nonobstant l’adaptation horizontale prévue au premier alinéa de l’annexe de
 l’accord entre la Communauté européenne et la Confédération suisse sur le transport
 aérien, les références aux «Etats membres» figurant à l’art. 54 du règlement ou dans
-les dispositions de la décision 1999/468/CE citées dans ladite disposition ne sont pas
-réputées s’appliquer à la Suisse.
+les dispositions de la directive 1999/468/CE citées dans ladite disposition ne sont
+pas réputées s’appliquer à la Suisse.
 Aucune disposition du présent règlement ne doit être interprétée en ce sens qu’elle
 confère à l’AESA le pouvoir d’agir au nom de la Suisse dans le cadre d’accords
 internationaux à d’autres fins que celle de l’aider à accomplir les obligations qui lui
@@ -958,10 +969,16 @@ au par. 2, point a), l’expression «ou la Suisse» est insérée après les te
 «la Communauté»;
 
 iii) au par. 2, les points b) et c) sont supprimés;
+20
+
+Transport aérien - Ac. avec la CE
+
+0.748.127.192.68
+
 iv) le paragraphe suivant est ajouté:
 «3. Chaque fois que la Communauté négocie avec un pays tiers en vue de conclure
-un accord prévoyant qu’un Etat membre ou l’Agence peut délivrer des certificats sur
-la base de certificats délivrés par les autorités aéronautiques de ce pays tiers, elle
+un accord prévoyant qu’un Etat membre ou l’Agence peut délivrer des certificats
+sur la base de certificats délivrés par les autorités aéronautiques de ce pays tiers, elle
 s’efforce d’obtenir que soit proposée à la Suisse la conclusion d’un accord semblable avec le pays tiers considéré.
 La Suisse s’efforce, quant à elle, de conclure avec les pays tiers des accords correspondant à ceux de la Communauté.».
 b) A l’art. 20, le paragraphe suivant est ajouté:
@@ -969,15 +986,8 @@ b) A l’art. 20, le paragraphe suivant est ajouté:
 agents des Communautés européennes, les ressortissants de la Suisse jouissant de
 leurs droits civiques peuvent être engagés par contrat par le directeur exécutif de
 l’Agence.».
-
-20
-
-Transport aérien - Ac. avec la CE
-
-0.748.127.192.68
-
 c) A l’art. 21, l’alinéa suivant est ajouté:
-«La Suisse applique à l’agence le protocole sur les privilèges et immunités des
+«La Suisse applique à l’Agence le protocole sur les privilèges et immunités des
 Communautés européennes, qui figure à l’annexe A de la présente annexe, conformément à l’appendice de l’annexe A.».
 d) A l’art. 28, l’alinéa suivant est ajouté:
 «La Suisse participe pleinement au conseil d’administration et y a les mêmes droits
@@ -986,34 +996,19 @@ de vote.».
 e) A l’art. 48, le paragraphe suivant est ajouté:
 «8. La Suisse participe à la contribution financière de la Communauté visée au
 par. 1, point a), selon la formule suivante:
-S (0.2/100) + S [1 – (a+b) 0.2/100] c/C
+S (0,2/100) + S [1 – (a+b) 0,2/100] c/C
 où:
 S = la part du budget de l’Agence non couverte par les honoraires et redevances
-indiqués au par. 1, let. b) et c),
+indiqués au par. 1, points b) et c),
 a = le nombre d’Etats associés,
 b = le nombre d’Etats membres de l’UE,
 c = la contribution de la Suisse au budget de l’OACI,
 C = la contribution totale des Etats membres de l’UE et des Etats associés au
 budget de l’OACI.».
 f) A l’art. 50, l’alinéa suivant est ajouté:
-«Les dispositions relatives au contrôle financier exercé par la Communauté
-en Suisse à l’égard des participants aux activités de l’Agence sont énoncées à
+«Les dispositions relatives au contrôle financier exercé par la Communauté en
+Suisse à l’égard des participants aux activités de l’Agence sont énoncées à
 l’annexe B de la présente annexe.».
-g) L’annexe II du règlement est étendue aux aéronefs suivants en qualité de produits
-relevant de l’art. 2, par. 3, point a), sous ii), du règlement (CE) no 1702/2003 de la
-Commission du 24 septembre 2003 établissant des règles d’application pour la
-certification de navigabilité et environnementale des aéronefs et produits, pièces et
-équipements associés, ainsi que pour la certification des organismes de conception et
-de production10:
-A/c – [HB IDJ] – type CL600-2B19,
-A/c – [HB-IGM] – type Gulfstream G-V-SP,
-A/c – [HB-IIS, HB-IIY, HB-IMJ, HB-IVL, HB-IVZ, HB-JES] – type Gulfstream G-V,
-A/c – [HB-IBX, HB-IKR, HB-IMY, HB-ITF, HB-IWY] – type Gulfstream
-G-IV,
-A/c –[HB-XJF, HB-ZCW, HB-ZDF, HB-ZDO] – type MD 900.
-10
-
-JO L 243 du 27.9.2003, p. 6.
 
 21
 
@@ -1021,6 +1016,18 @@ JO L 243 du 27.9.2003, p. 6.
 
 Aviation
 
+g) L’annexe II du règlement est étendue aux aéronefs suivants en qualité de produits
+relevant de l’art. 2, par. 3, point a), point ii), du règlement (CE) no 1702/2003 de la
+Commission du 24 septembre 2003 établissant des règles d’application pour la
+certification de navigabilité et environnementale des aéronefs et produits, pièces et
+équipements associés, ainsi que pour la certification des organismes de conception et
+de production10:
+A/c – [HB-IDJ] – type CL600-2B19
+A/c – [HB-IGM] – type Gulfstream G-V-SP
+A/c – [HB-IIS, HB-IIY, HB-IMJ, HB-IVL, HB-IVZ, HB-JES] – type Gulfstream G-V
+A/c – [HB-IBX, HB-IKR, HB-IMY, HB-ITF, HB-IWY] – type Gulfstream
+G-IV
+A/c – [HB-XJF, HB-ZCW, HB-ZDF, HB-ZDO] – type MD 900.
 No 736/2006
 Règlement de la Commission du 16 mai 2006 relatif aux méthodes de travail de
 l’Agence européenne de la sécurité aérienne pour l’exécution d’inspections de
@@ -1042,13 +1049,32 @@ le règlement (CE) no 335/2007 de la Commission du 28 mars 2007,
 
 –
 
-le règlement (CE) no 375/2007 de la Commission du 30 mars 2007.
+le règlement (CE) no 375/2007 de la Commission du 30 mars 2007,
 
-Aux fins de l’accord, il convient d’entendre les dispositions de la directive
-n°1702/2003 avec l’adaptation suivante:
+–
+
+le règlement (CE) no 287/2008 de la Commission du 28 mars 2008,
+
+–
+
+le règlement (CE) no 1057/2008 de la Commission du 27 octobre 2008.
+
+Aux fins de l’accord, il convient d’entendre les dispositions du règlement
+no 1702/2003 avec l’adaptation suivante:
 L’art. 2 est modifié comme suit:
-Aux par. 3, 4, 6, 8, 10, 11, 13 et 14, la date «28 septembre 2003» est remplacée par
+aux par. 3, 4, 6, 8, 10, 11, 13 et 14, la date «28 septembre 2003» est remplacée par
 «la date d’entrée en vigueur de la décision du comité des transports aériens Communauté/Suisse qui intègre le règlement (CE) no 1592/2002 dans l’annexe du règlement».
+
+10
+
+22
+
+JO L 243 du 27.9.2003, p. 6.
+
+Transport aérien - Ac. avec la CE
+
+0.748.127.192.68
+
 No 2042/2003
 Règlement de la Commission du 20 novembre 2003 relatif au maintien de la navigabilité des aéronefs et des produits, pièces et équipements aéronautiques, et relatif à
 l’agrément des organismes et des personnels participant à ces tâches, modifié en
@@ -1059,22 +1085,16 @@ le règlement (CE) no 707/2006 de la Commission du 8 mai 2006,
 
 –
 
-le règlement (CE) no 376/2007 de la Commission du 30 mars 2007.
+le règlement (CE) no 376/2007 de la Commission du 30 mars 2007,
+
+–
+
+le règlement (CE) no 1056/2008 de la Commission du 27 octobre 2008.
 
 No 104/2004
 Règlement de la Commission du 22 janvier 2004 fixant les règles relatives à
 l’organisation et à la composition de la chambre de recours de l’Agence européenne
 de la sécurité aérienne.
-No 593/2007
-Règlement de la Commission du 31 mai 2007 relatif aux honoraires et redevances
-perçus par l’Agence européenne de la sécurité aérienne.
-
-22
-
-Transport aérien - Ac. avec la CE
-
-0.748.127.192.68
-
 No 2111/2005
 Règlement du Parlement européen et du Conseil du 14 décembre 2005 concernant
 l’établissement d’une liste communautaire des transporteurs aériens qui font l’objet
@@ -1083,86 +1103,52 @@ du transport aérien sur l’identité du transporteur aérien effectif, et abro
 de la directive 2004/36/CE.
 No 473/2006
 Règlement de la Commission du 22 mars 2006 portant sur les règles de mise en
-œuvre pour la liste communautaire des transporteurs aériens qui font l’objet d’une
-interdiction d’exploitation dans la Communauté visée au chapitre II du règlement
-(CE) no 2111/2005 du Parlement européen et du Conseil.
+oeuvre pour la liste communautaire des transporteurs aériens qui font l’objet d’une
+interdiction d’exploitation dans la Communauté visée au chap. II du règlement (CE)
+no 2111/2005 du Parlement européen et du Conseil.
 No 474/2006
 Règlement de la Commission du 22 mars 2006 établissant la liste communautaire
 des transporteurs aériens qui font l’objet d’une interdiction d’exploitation dans la
-Communauté, visée au chapitre II du règlement (CE) no 2111/2005 du Parlement
+Communauté, visée au chap. II du règlement (CE) no 2111/2005 du Parlement
 européen et du Conseil, modifié en dernier lieu par:
 –
 
-le règlement (CE) no 715/2008 de la Commission du 24 juillet 2008.
+le règlement (CE) no 715/2008 de la Commission, du 24 juillet 2008.
 
 Ce règlement s’applique en Suisse tant qu’il est en vigueur dans l’UE.
+No 593/2007
+Règlement de la Commission du 31 mai 2007 relatif aux honoraires et redevances
+perçus par l’Agence européenne de la sécurité aérienne.
 
-4. Sûreté aérienne
-No 2320/2002
-Règlement du Parlement européen et du Conseil du 16 décembre 2002 relatif à
-l’instauration de règles communes dans le domaine de la sûreté de l’aviation civile
-(art. 1 à 8, 10 à 13), modifié par:
-–
-
-le règlement (CE) no 849/2004 du Parlement européen et du Conseil du
-29 avril 2004.
-
-No 622/2003
-Règlement de la Commission du 4 avril 2003 fixant des mesures pour la mise en
-œuvre des règles communes dans le domaine de la sûreté aérienne, modifié par:
-–
-
-le règlement (CE) no 68/2004 de la Commission du 15 janvier 2004,
-
-–
-
-le règlement (CE) no 781/2005 de la Commission du 24 mai 2005,
-
-–
-
-le règlement (CE) no 857/2005 de la Commission du 6 juin 2005,
-
-–
-
-le règlement (CE) no 65/2006 de la Commission du 13 janvier 2006,
-
-–
-
-le règlement (CE) no 240/2006 de la Commission du 10 février 2006,
-
-–
-
-le règlement (CE) no 831/2006 de la Commission du 2 juin 2006,
-
-–
-
-le règlement (CE) no 1448/2006 de la Commission du 29 septembre 2006,
-
-–
-
-le règlement (CE) no 1546/2006 de la Commission du 4 octobre 2006,
 23
 
 0.748.127.192.68
 
 Aviation
 
+4. Sûreté aérienne
+No 300/2008
+Règlement du Parlement européen et du Conseil du 11 mars 2008 relatif à
+l’instauration de règles communes dans le domaine de la sûreté de l’aviation civile et
+abrogeant le règlement (CE) no 2320/2002.
+No 2320/200211
+Règlement du Parlement européen et du Conseil du 16 décembre 2002 relatif à
+l’instauration de règles communes dans le domaine de la sûreté de l’aviation civile
+(art. 1 à 8 et 10 à 13), modifié par:
 –
 
-le règlement (CE) no 1862/2006 de la Commission du 15 décembre 2006,
+le règlement (CE) no 849/2004 du Parlement européen et du Conseil du
+29 avril 2004.
 
-–
-
-le règlement (CE) no 437/2007 de la Commission du 20 avril 2007,
-
-–
-
-le règlement (CE) no 358/2008 de la Commission du 22 avril 2008.
-
+No 820/2008
+Règlement de la Commission du 8 août 2008 fixant des mesures pour la mise en
+œuvre des règles communes dans le domaine de la sûreté aérienne.
+No 4333/2008
+Décision de la Commission du 8 août 2008 fixant des mesures supplémentaires pour
+la mise en œuvre des règles communes dans le domaine de la sûreté aérienne, applicables à partir du 1er octobre 2008.
 No 1217/2003
 Règlement de la Commission du 4 juillet 2003 arrêtant les spécifications communes
-des programmes nationaux de contrôle de la qualité en matière de sûreté de
-l’aviation civile.
+des programmes nationaux de contrôle de la qualité en matière de sûreté de l’aviation civile.
 No 1486/2003
 Règlement de la Commission du 22 août 2003 définissant les modalités des inspections effectuées par la Commission dans le domaine de la sûreté de l’aviation civile.
 (Art. 1 à 13 et 15 à 18)
@@ -1170,153 +1156,136 @@ No 1138/2004
 Règlement de la Commission du 21 juin 2004 établissant une définition commune
 des parties critiques des zones de sûreté à accès réglementé dans les aéroports.
 
+11
+
+24
+
+Ce règlement sera abrogé lorsque le règlement (CE) no 300/2008 entrera en vigueur.
+
+Transport aérien - Ac. avec la CE
+
+0.748.127.192.68
+
 5. Gestion du trafic aérien
 No 549/2004
 Règlement du Parlement européen et du Conseil du 10 mars 2004 fixant le cadre
 pour la réalisation du ciel unique européen («règlement-cadre»).
 La Commission jouit en Suisse des pouvoirs qui lui sont conférés en vertu de
 l’art. 6, de l’art. 8, par. 1, et des art. 10, 11 et 12.
-Nonobstant l’adaptation horizontale visée au premier alinéa de l’annexe de l’accord
-entre la Communauté européenne et la Confédération suisse sur le transport aérien,
-les références aux «Etats membres» figurant à l’art. 5 du règlement (CE)
-no 549/2004, ou dans les dispositions de la décision 1999/468/CE citées dans ladite
+Nonobstant l’adaptation horizontale prévue au premier alinéa de l’annexe de
+l’accord entre la Communauté européenne et la Confédération suisse sur le transport
+aérien, les références aux «Etats membres» figurant à l’art. 5 du règlement (CE)
+no 549/2004 ou dans les dispositions de la décision 1999/468/CE citées dans ladite
 disposition ne sont pas réputées s’appliquer à la Suisse.
 No 550/2004
 Règlement du Parlement européen et du Conseil du 10 mars 2004 relatif à la fourniture de services de navigation aérienne dans le ciel unique européen («règlement sur
 la fourniture de services»).
 La Commission jouit envers la Suisse des pouvoirs qui lui sont conférés en vertu de
-l’art. 16, tel qu’il est modifié ci-après.
+l’art. 16, tel que modifié ci-après.
 Aux fins de l’accord, les dispositions du règlement sont modifiées comme suit:
 a) L’art. 3 est modifié comme suit:
-Au par. 2, les termes «et en Suisse» sont insérés après les termes «la Communauté».
-
-24
-
-Transport aérien - Ac. avec la CE
-
-0.748.127.192.68
-
+au par. 2, les termes «et en Suisse» sont insérés après les termes «la Communauté».
 b) L’art. 7 est modifié comme suit:
-Aux par. 1 et 6, les termes «et en Suisse» sont insérés après les termes «la Communauté».
+aux par. 1 et 6, les termes «et en Suisse» sont insérés après les termes «la Communauté».
 c) L’art. 8 est modifié comme suit:
-Au par. 1, les termes «et en Suisse» sont insérés après les termes «la Communauté».
+au par. 1, les termes «et en Suisse» sont insérés après les termes «la Communauté».
 d) L’art. 10 est modifié comme suit:
-Au par. 1, les termes «et en Suisse» sont insérés après les termes «la Communauté».
+au par. 1, les termes «et en Suisse» sont insérés après les termes «la Communauté».
 e) A l’art. 16, le par. 3 est remplacé par le texte suivant:
 «3. La Commission communique sa décision aux Etats membres et en informe le
-prestataire de services, dans la mesure où il est juridiquement concerné.»
+prestataire de services, dans la mesure où il est juridiquement concerné.».
 No 551/2004
-Règlement du Parlement européen et du Conseil du 10 mars 2004 relatif à l’organisation et à l’utilisation de l’espace aérien dans le ciel unique européen (règlement
-sur l’espace aérien)
+Règlement du Parlement européen et du Conseil, du 10 mars 2004, relatif à
+l’organisation et à l’utilisation de l’espace aérien dans le ciel unique européen
+(règlement sur l’espace aérien).
 La Commission jouit en Suisse des pouvoirs qui lui sont octroyés en vertu de
 l’art. 2, de l’art. 3, par. 5, et de l’art. 10.
-No 552/2004
-Règlement du Parlement européen et du Conseil du 10 mars 2004 concernant l’interopérabilité du réseau européen de gestion du trafic aérien (règlement sur l’interopérabilité).
-La Commission jouit en Suisse des pouvoirs qui lui sont conférés en vertu des art. 4
-et 7 et de l’art. 10, par. 3.
-Aux fins de l’accord, les dispositions du règlement sont modifiées comme suit:
-a) L’art. 5 est modifié comme suit:
-Au par. 2, les termes «ou en Suisse» sont insérés après les termes «la Communauté».
-b) L’art. 7 est modifié comme suit:
-Au par. 4, les termes «ou en Suisse» sont insérés après les termes «la Communauté».
-c) L’annexe III est modifiée comme suit:
-A la section 3, deuxième et dernier tirets, les termes «ou en Suisse» sont insérés
-après les termes «la Communauté».
-No 2096/2005
-Règlement de la Commission du 20 décembre 2005 établissant les exigences communes pour la fourniture de services de navigation aérienne.
-La Commission jouit en Suisse des pouvoirs qui lui sont conférés en vertu de
-l’art. 9.
 25
 
 0.748.127.192.68
 
 Aviation
 
+No 552/2004
+Règlement du Parlement européen et du Conseil du 10 mars 2004 concernant
+l’interopérabilité du réseau européen de gestion du trafic aérien (règlement sur
+l’interopérabilité).
+La Commission jouit en Suisse des pouvoirs qui lui sont conférés en vertu des art. 4
+et 7 et de l’art. 10, par. 3.
+Aux fins de l’accord, les dispositions du règlement sont modifiées comme suit:
+a) L’art. 5 est modifié comme suit:
+au par. 2, les termes «ou en Suisse» sont insérés après les termes «la Communauté».
+b) L’art. 7 est modifié comme suit:
+au par. 4, les termes «ou en Suisse» sont insérés après les termes «la Communauté».
+c) L’annexe III est modifiée comme suit:
+à la section 3, deuxième et dernier alinéas, les termes «ou en Suisse» sont insérés
+après les termes «la Communauté».
+No 2096/2005
+Règlement de la Commission du 20 décembre 2005 établissant les exigences communes pour la fourniture de services de navigation aérienne, modifié en dernier lieu
+par:
+–
+
+le règlement (CE) no 1315/2007 de la Commission du 8 novembre 2007,
+
+–
+
+le règlement (CE) no 482/2008 de la Commission du 30 mai 2008.
+
+La Commission jouit en Suisse des pouvoirs qui lui sont conférés en vertu de
+l’art. 9.
 No 2150/2005
 Règlement de la Commission du 23 décembre 2005 établissant des règles communes
-pour la gestion souple de l’espace aérien
+pour la gestion souple de l’espace aérien.
 No 1033/2006
 Règlement de la Commission du 4 juillet 2006 définissant les règles en matière de
 procédures applicables aux plans de vol durant la phase préalable au vol dans le ciel
-unique européen
+unique européen.
 No 1032/2006
-Règlement de la Commission du 6 juillet 2006 établissant les exigences applicables
-aux systèmes automatiques d’échange de données de vol aux fins de notification, de
-coordination et de transfert de vols entre unités de contrôle de la circulation aérienne
-No 2006/23
-Directive du Parlement européen et du Conseil du 5 avril 2006 concernant une
-licence communautaire de contrôleur de la circulation aérienne
-No 730/2006
-Règlement de la Commission du 11 mai 2006 sur la classification de l’espace aérien
-et l’accès aux vols effectués selon les règles de vol à vue au-dessus du niveau de
-vol 195
-No 219/2007
-Règlement du Conseil du 27 février 2007 relatif à la constitution d’une entreprise
-commune pour la réalisation du système européen de nouvelle génération pour la
-gestion du trafic (SESAR)
-No 633/2007
-Règlement de la Commission du 7 juin 2007 établissant les exigences relatives à
-l’application d’un protocole de transfert de messages de vol utilisé aux fins de la
-notification, de la coordination et du transfert des vols entre les unités de contrôle de
-la circulation aérienne
+Règlement de la Commission du 6 juillet 2006 établissant les exigences applicables aux systèmes automatiques d’échange de données de vol aux fins de notification, de coordination et de transfert de vols entre unités de contrôle de la circulation
+aérienne.
 
-6. Environnement et bruit
-No 2002/30
-Directive du Parlement européen et du Conseil du 26 mars 2002 relative à
-l’établissement de règles et procédures concernant l’introduction de restrictions
-d’exploitation liées au bruit dans les aéroports de la Communauté (art. 1 à 12, 14
-à 18)
-(Les modifications de l’annexe I, issues de l’annexe II, chap. 8 (Politique des transports), section G (Transport aérien), numéro 2 de l’acte relatif aux conditions
-d’adhésion de la République tchèque, de la République d’Estonie, de la République
 26
 
 Transport aérien - Ac. avec la CE
 
 0.748.127.192.68
 
-de Chypre, de la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Malte, de la République de Pologne, de la
-République de Slovénie et de la République slovaque, et aux adaptations des traités
-sur lesquels est fondée l’Union européenne, sont applicables.)
+No 2006/23
+Directive du Parlement européen et du Conseil du 5 avril 2006 concernant une
+licence communautaire de contrôleur de la circulation aérienne.
+No 730/2006
+Règlement de la Commission du 11 mai 2006 sur la classification de l’espace aérien
+et l’accès aux vols effectués selon les règles de vol à vue au-dessus du niveau de
+vol 195.
+No 219/2007
+Règlement du Conseil du 27 février 2007 relatif à la constitution d’une entreprise
+commune pour la réalisation du système européen de nouvelle génération pour la
+gestion du trafic aérien (SESAR).
+No 633/2007
+Règlement de la Commission du 7 juin 2007 établissant les exigences relatives à
+l’application d’un protocole de transfert de messages de vol utilisé aux fins de la
+notification, de la coordination et du transfert des vols entre les unités de contrôle de
+la circulation aérienne.
+No 1265/2007
+Règlement de la Commission du 26 octobre 2007 établissant des exigences relatives
+à l’espacement entre canaux de communication vocale air-sol pour le ciel unique
+européen.
+
+6. Environnement et bruit
+No 2002/30
+Directive du Parlement européen et du Conseil du 26 mars 2002 relative à l’établissement de règles et procédures concernant l’introduction de restrictions d’exploitation liées au bruit dans les aéroports de la Communauté (art. 1 à 12 et 14 à 18).
+(Les modifications de l’annexe I, issues de l’annexe II, chap. 8 (Politique des transports), section G (Transport aérien), numéro 2, de l’acte relatif aux conditions
+d’adhésion de la République tchèque, de la république d’Estonie, de la république de
+Chypre, de la république de Lettonie, de la république de Lituanie, de la république
+de Hongrie, de la république de Malte, de la république de Pologne, de la république
+de Slovénie et de la République slovaque, et aux adaptations des traités sur lesquels
+est fondée l’Union européenne, sont applicables.)
 No 80/51
 Directive du Conseil du 20 décembre 1979 relative à la limitation des émissions
 sonores des aéronefs subsoniques (art. 1 à 9), modifiée par:
 –
 
-la directive no 83/206/CEE.
-
-No 89/629
-Directive du Conseil du 4 décembre 1989 relative à la limitation des émissions
-sonores des avions à réaction subsoniques civils
-(Art. 1 à 8)
-No 92/14
-Directive du Conseil du 2 mars 1992 relative à la limitation de l’exploitation des
-avions relevant de l’annexe 16 de la convention relative à l’aviation civile internationale11, volume I, chap. 2, partie II, deuxième édition (1988)
-(Art. 1 à 11)
-
-7. Protection des consommateurs
-No 90/314
-Directive du Conseil du 13 juin 1990 concernant les voyages, vacances et circuits à
-forfait.
-(Art. 1 à 10)
-No 93/13
-Directive du Conseil du 5 avril 1993 concernant les clauses abusives dans les
-contrats conclus avec les consommateurs.
-(Art. 1 à 11)
-No 2299/89
-Règlement du Conseil du 24 juillet 1989 instaurant un code de conduite pour
-l’utilisation de systèmes informatisés de réservation (art. 1 à 22), modifié par:
-
-11
-
-–
-
-le règlement (CEE) no 3089/93, du Conseil du 29 octobre 1993,
-
-–
-
-le règlement (CE) no 323/1999 du Conseil du 8 février 1999.
-
-RS 0.748.0
+la directive 83/206/CEE.
 
 27
 
@@ -1324,45 +1293,89 @@ RS 0.748.0
 
 Aviation
 
+No 89/629
+Directive du Conseil du 4 décembre 1989 relative à la limitation des émissions
+sonores des avions à réaction subsoniques civils.
+(Art. 1 à 8)
+No 92/14
+Directive du Conseil du 2 mars 1992 relative à la limitation de l’exploitation des
+avions relevant de l’annexe 16 de la convention relative à l’aviation civile internationale12, volume I, chap. 2, partie II, deuxième édition (1988).
+(Art. 1 à 11).
+
+7. Protection des consommateurs
+No 90/314
+Directive du Conseil du 13 juin 1990 concernant les voyages, vacances et circuits à
+forfait.
+(Art. 1 à 10).
+No 93/13
+Directive du Conseil du 5 avril 1993 concernant les clauses abusives dans les
+contrats conclus avec les consommateurs.
+(Art. 1 à 11).
+No 2299/89
+Règlement du Conseil du 24 juillet 1989 instaurant un code de conduite pour
+l’utilisation de systèmes informatisés de réservation (art. 1 à 22), modifié par:
+–
+
+le règlement (CEE) no 3089/93 du Conseil du 29 octobre 1993,
+
+–
+
+le règlement (CE) no 323/1999 du Conseil du 8 février 1999.
+
 No 261/2004
 Règlement du Parlement européen et du Conseil du 11 février 2004 établissant des
 règles communes en matière d’indemnisation et d’assistance des passagers en cas de
 refus d’embarquement et d’annulation ou de retard important d’un vol, et abrogeant
-le règlement (CEE) no 295/91
-(Art. 1 à 18)
+le règlement (CEE) no 295/91.
+(Art. 1 à 18).
+No 1107/2006
+Règlement du Parlement européen et du Conseil du 5 juillet 2006 concernant les
+droits des personnes handicapées et des personnes à mobilité réduite lorsqu’elles
+font des voyages aériens (01/11/2009).
 
-8. Divers
-No 2003/96
-Directive du Conseil du 27 octobre 2003 restructurant le cadre communautaire de
-taxation des produits énergétiques et de l’électricité
-(Art. 14, par. 1, let. b), et par. 2)
-
-9. Annexes
-A: Protocole sur les privilèges et immunité des Communautés européennes
-B: Dispositions relatives au contrôle financier exercé par la Communauté à l’égard
-des participants suisses aux activités de l’AESA
+12
 
 28
+
+RS 0.748.0
 
 Transport aérien - Ac. avec la CE
 
 0.748.127.192.68
+
+8. Divers
+No 2003/96
+Directive du Conseil du 27 octobre 2003 restructurant le cadre communautaire de
+taxation des produits énergétiques et de l’électricité.
+(Art. 14, par. 1, point b), et par. 2)
+
+9. Annexes
+A: protocole sur les privilèges et immunités des Communautés européennes
+B: dispositions relatives au contrôle financier exercé par la Communauté à l’égard
+des participants suisses aux activités de l’AESA
+
+29
+
+0.748.127.192.68
+
+Aviation
+
 Annexe A
 
-Protocole sur les privilèges et immunités des
-Communautés européennes
-les Hautes Parties contractantes,
-considérant que, aux termes de l’art. 28 du traité instituant un Conseil unique et une
-Commission unique des Communautés européennes, ces Communautés et la Banque
-européenne d’investissement jouissent, sur le territoire des Etats membres, des
-privilèges et immunités qui sont nécessaires à l’accomplissement de leur mission,
-sont convenues des dispositions suivantes, qui sont annexées à ce traité.
+Protocole sur les privilèges et immunités des communautés
+européennes
+Les hautes parties contractantes,
+considérant que, conformément à l’art. 28 du traité instituant un Conseil unique et
+une Commission unique des Communautés européennes, ces Communautés et la
+Banque européenne d’investissement jouissent, sur le territoire des Etats membres,
+des privilèges et immunités qui sont nécessaires à l’accomplissement de leur mission,
+sont convenues des dispositions suivantes, qui sont annexées à ce traité:
 
 Chapitre I
-Biens, fonds, avoirs et opérations des Communautés européennes
+Biens, fonds, avoirs et opérations des communautés européennes
 Art. 1
 Les locaux et les bâtiments des Communautés sont inviolables. Ils ne peuvent pas
-faire l’objet de perquisitions, réquisitions, confiscations ou expropriations.
+faire l’objet de perquisition, réquisition, confiscation ou expropriation.
 Les biens et les avoirs des Communautés ne peuvent être l’objet d’aucune mesure de
 contrainte administrative ou judiciaire sans une autorisation de la Cour de justice.
 Art. 2
@@ -1379,17 +1392,18 @@ Communautés.
 Aucune exonération n’est accordée en ce qui concerne les impôts, les taxes et les
 droits qui ne constituent que la simple rémunération de services d’utilité générale.
 
-29
+30
+
+Transport aérien - Ac. avec la CE
 
 0.748.127.192.68
 
-Aviation
-
 Art. 4
-Les Communautés sont exonérées de tous droits de douane, prohibitions et restrictions d’importation et d’exportation à l’égard des articles destinés à leur usage
-officiel; les articles ainsi importés ne seront pas cédés à titre onéreux ou gratuit sur
-le territoire du pays dans lequel ils auront été introduits, sauf dans des conditions
-agréées par le gouvernement de ce pays.
+Les Communautés sont exonérées de tout droit de douane, prohibition et restriction
+d’importation et d’exportation à l’égard des articles destinés à leur usage officiel; les
+articles ainsi importés ne seront pas cédés à titre onéreux ou gratuit sur le territoire
+du pays dans lequel ils auront été introduits, sauf dans des conditions agréées par le
+gouvernement de ce pays.
 Elles sont également exonérées de tout droit de douane et de toute prohibition et
 restriction d’importation et d’exportation à l’égard de leurs publications.
 Art. 5
@@ -1412,16 +1426,17 @@ autres agents des Communautés.
 La Commission peut conclure des accords en vue de faire reconnaître ces laissezpasser comme titres valables de circulation sur le territoire des Etats tiers.
 2. Toutefois, les dispositions de l’art. 6 du protocole sur les privilèges et les immunités de la Communauté européenne du charbon et de l’acier demeurent applicables
 aux membres et aux agents des institutions qui, à l’entrée en vigueur du présent
-traité, sont en possession du laissez-passer prévu audit article, et ce jusqu’à l’application des dispositions du par. 1 du présent article.
+traité, sont en possession du laissez-passer prévu audit art. et ce jusqu’à l’application
+des dispositions du par. 1 du présent article.
 
-30
-
-Transport aérien - Ac. avec la CE
+31
 
 0.748.127.192.68
 
+Aviation
+
 Chapitre III
-Membres du Parlement européen
+Membres du parlement européen
 Art. 8
 Aucune restriction d’ordre administratif ou autre n’est apportée au libre déplacement
 des membres du Parlement européen se rendant au lieu de réunion du Parlement
@@ -1435,7 +1450,9 @@ hauts fonctionnaires se rendant à l’étranger en mission officielle temporair
 
 b)
 
-par les gouvernements d’autres Etats membres, les mêmes facilités que celles reconnues aux représentants de gouvernements étrangers en mission officielle temporaire.
+par les gouvernements des autres Etats membres, les mêmes facilités que
+celles reconnues aux représentants de gouvernements étrangers en mission
+officielle temporaire.
 
 Art. 9
 Les membres du Parlement européen ne peuvent être recherchés, détenus ou poursuivis en raison des opinions ou votes émis par eux dans l’exercice de leurs fonctions.
@@ -1454,18 +1471,18 @@ L’immunité les couvre également lorsqu’ils se rendent au lieu de réunion 
 L’immunité ne peut être invoquée dans le cas de flagrant délit et ne peut non plus
 faire obstacle au droit du Parlement européen de lever l’immunité d’un de ses membres.
 
-31
-
-0.748.127.192.68
-
-Aviation
-
 Chapitre IV
-Représentants des Etats membres participant aux travaux
-des institutions des Communautés européennes
+Représentants des Etat membres participant aux travaux des
+institutions des Communautés européennes
 Art. 11
 Les représentants des Etats membres participant aux travaux des institutions des
 Communautés ainsi que leurs conseillers et experts techniques jouissent, pendant
+32
+
+Transport aérien - Ac. avec la CE
+
+0.748.127.192.68
+
 l’exercice de leurs fonctions et au cours de leurs voyages à destination ou en provenance du lieu de la réunion, des privilèges, immunités ou facilités d’usage.
 Le présent article s’applique également aux membres des organes consultatifs des
 Communautés.
@@ -1475,9 +1492,6 @@ Fonctionnaires et agents des Communautés européennes
 Art. 12
 Sur le territoire de chacun des Etats membres, les fonctionnaires et autres agents des
 Communautés, quelle que soit leur nationalité:
-
-32
-
 a)
 
 jouissent de l’immunité de juridiction pour les actes accomplis par eux, y
@@ -1490,8 +1504,7 @@ immunité après la cessation de leurs fonctions;
 
 b)
 
-ne sont pas soumis, non plus que leurs conjoints et les membres de leur
-famille vivant à leur charge, aux dispositions limitant l’immigration et aux
+ne sont pas soumis, non plus que leurs conjoints et les membres de leur famille vivant à leur charge, aux dispositions limitant l’immigration ni aux
 formalités d’enregistrement des étrangers;
 
 c)
@@ -1514,14 +1527,17 @@ usage personnel acquise dans le pays de leur dernière résidence ou dans le
 pays dont ils sont ressortissants aux conditions du marché intérieur de celuici et de la réexporter en franchise, sous réserve, dans l’un et l’autre cas, des
 conditions jugées nécessaires par le gouvernement du pays intéressé.
 
-Transport aérien - Ac. avec la CE
-
-0.748.127.192.68
-
 Art. 13
 Dans les conditions et suivant la procédure fixée par le Conseil statuant sur proposition de la Commission, les fonctionnaires et autres agents des Communautés sont
 soumis au profit de celles-ci à un impôt sur les traitements, salaires et émoluments
 versés par elles.
+
+33
+
+0.748.127.192.68
+
+Aviation
+
 Ils sont exempts d’impôts nationaux sur les traitements, salaires et émoluments
 versés par les Communautés.
 Art. 14
@@ -1549,17 +1565,18 @@ Art. 16
 Le Conseil, statuant sur proposition de la Commission et après consultation des
 autres institutions intéressées, détermine les catégories de fonctionnaires et autres
 agents des Communautés auxquels s’appliquent, en tout ou partie, les dispositions
-de l’art. 12, de l’art. 13, deuxième alinéa, et de l’art. 14.
-Les noms, qualités et adresses des fonctionnaires et autres agents compris dans ces
+de l’art. 12, de l’art. 13, al. 2, et de l’art. 14.
+Les nom, qualité et adresse des fonctionnaires et autres agents compris dans ces
 catégories sont communiqués périodiquement aux gouvernements des Etats membres.
-33
+
+34
+
+Transport aérien - Ac. avec la CE
 
 0.748.127.192.68
 
-Aviation
-
 Chapitre VI
-Privilèges et immunités des missions de pays tiers accréditées auprès
+Privilèges et immunités des missions des pays tiers accréditées auprès
 des Communautés européennes
 Art. 17
 L’Etat membre sur le territoire duquel est situé le siège des Communautés accorde
@@ -1572,8 +1589,8 @@ Art. 18
 Les privilèges, immunités et facilités sont accordés aux fonctionnaires et autres
 agents des Communautés exclusivement dans l’intérêt de ces dernières.
 Chaque institution des Communautés est tenue de lever l’immunité accordée à un
-fonctionnaire ou autre agent dans tous les cas où elle estime que la levée de cette
-immunité n’est pas contraire aux intérêts des Communautés.
+fonctionnaire ou à un autre agent dans tous les cas où elle estime que la levée de
+cette immunité n’est pas contraire aux intérêts des Communautés.
 Art. 19
 Aux fins de l’application du présent protocole, les institutions des Communautés
 agissent de concert avec les autorités responsables des Etats membres intéressés.
@@ -1588,17 +1605,16 @@ Art. 22
 Le présent protocole s’applique également à la Banque européenne d’investissement, aux membres de ses organes, à son personnel et aux représentants des Etats
 membres qui participent à ses travaux, sans préjudice des dispositions du protocole
 sur les statuts de celle-ci.
-
-34
-
-Transport aérien - Ac. avec la CE
-
-0.748.127.192.68
-
 La Banque centrale européenne est, en outre, exonérée de toute imposition fiscale et
 parafiscale à l’occasion des augmentations de son capital ainsi que des formalités
 diverses que ces opérations pourront comporter dans l’Etat du siège. De même, sa
 dissolution et sa liquidation n’entraînent aucune perception. Enfin, l’activité de la
+35
+
+0.748.127.192.68
+
+Aviation
+
 Banque et de ses organes, s’exerçant dans les conditions statutaires, ne donne pas
 lieu à l’application des taxes sur le chiffre d’affaires.
 Art. 23
@@ -1616,12 +1632,11 @@ En foi de quoi, les plénipotentiaires soussignés ont apposé leurs signatures 
 présent protocole.
 Fait à Bruxelles, le huit avril mil neuf cent soixante-cinq.
 
-35
+36
+
+Transport aérien - Ac. avec la CE
 
 0.748.127.192.68
-
-Aviation
-
 Appendice de l’annexe A
 
 Modalités d’application en Suisse du protocole sur les privilèges et
@@ -1635,17 +1650,17 @@ suivent n’en conviennent autrement.
 Les biens et les services exportés hors de Suisse ne sont pas soumis à la taxe sur la
 valeur ajoutée suisse (TVA). S’agissant des biens et des services fournis à l’Agence
 en Suisse pour son usage officiel, l’exonération de la TVA s’effectue, conformément
-à l’art. 3, second alinéa, du protocole, par la voie du remboursement. L’exonération
-de la TVA est accordée si le prix d’achat effectif des biens et des prestations de
-services mentionné dans la facture ou le document équivalent s’élève au total à
-100 francs suisses au moins (taxe incluse).
-Le remboursement de la TVA est accordé sur présentation à l’Administration fédérale des contributions, Division principale de la TVA, des formulaires suisses prévus à
-cet effet. Les demandes sont traitées, en principe, dans un délai de trois mois à
+à l’art. 3, al. 2, du protocole, par la voie du remboursement. L’exonération de la
+TVA est accordée si le prix d’achat effectif des biens et des prestations de services
+mentionné dans la facture ou le document équivalent s’élève au total à 100 francs
+suisses au moins (taxe incluse).
+Le remboursement de la TVA est accordé sur présentation à l’Administration fédérale des contributions, Division principale de la TVA, des formulaires suisses prévus
+à cet effet. Les demandes sont traitées, en principe, dans un délai de trois mois à
 compter du dépôt de la demande de remboursement accompagnée des justificatifs
 nécessaires.
-3. Modalités d’application des règles relatives au personnel de l’agence
-En ce qui concerne l’art. 13, al. 2, du protocole, la Suisse exempte, selon les principes de son droit interne, les fonctionnaires et autres agents de l’Agence au sens de
-l’art. 2 du règlement (Euratom, CECA, CEE) no 549/6912 des impôts fédéraux,
+3. Modalités d’application des règles relatives au personnel de l’Agence
+En ce qui concerne l’art. 13, al. 2, du protocole, la Suisse exempte, selon les principes de son droit interne, les fonctionnaires et autres agents de l’Agence, au sens de
+l’art. 2 du règlement (Euratom, CECA, CEE) no 549/6913, des impôts fédéraux,
 cantonaux et communaux sur les traitements, salaires et émoluments versés par la
 Communauté et soumis au profit de celle-ci à un impôt interne.
 La Suisse n’est pas considérée comme un Etat membre au sens du point 1 du présent
@@ -1653,32 +1668,13 @@ appendice pour l’application de l’art. 14 du protocole.
 Les fonctionnaires et autres agents de l’Agence, ainsi que les membres de leur
 famille qui sont affiliés au système d’assurances sociales applicable aux fonctionnaires et autres agents de la Communauté ne sont pas obligatoirement soumis au système suisse d’assurances sociales.
 
-12
-
-36
-
-Règlement (Euratom, CECA, CEE) no 549/69 du Conseil du 25 mars 1969 déterminant
-les catégories des fonctionnaires et agents des Communautés européennes auxquelles
-s’appliquent les dispositions des art. 12, 13, al. 2, et 14 du prot. sur les privilèges et
-immunités des Communautés (JO L 74 du 27.3.1969, p. 1).
-
-Transport aérien - Ac. avec la CE
-
-0.748.127.192.68
-
-La Cour de justice des Communautés européennes aura une compétence exclusive
-pour toutes les questions concernant les relations entre l’Agence ou la Commission
-et son personnel en ce qui concerne l’application du règlement (CEE, Euratom,
-CECA) no 259/6813 du Conseil et les autres dispositions du droit communautaire
-fixant les conditions de travail.
-
 13
 
-Règlement (CEE, Euratom, CECA) no 259/68 du Conseil du 29 fév. 1968 fixant le statut
-des fonctionnaires des Communautés européennes ainsi que le régime applicable aux
-autres agents de ces Communautés, et instituant des mesures particulières temporairement
-applicables aux fonctionnaires de la Commission (régime applicable aux autres agents)
-(JO L 56 du 4.3.1968, p. 1).
+Règlement du Conseil du 25 mars 1969 déterminant les catégories des fonctionnaires et
+agents des Communautés européennes auxquelles s’appliquent les dispositions des art.
+12, 13, al. 2, et 14 du protocole sur les privilèges et immunités des Communautés
+(JO L 74 du 27.3.1969, p. 1). Règlement modifié en dernier lieu par le règlement
+(CE, Euratom) no 1749/2002 (JO L 264 du 2.10.2002, p. 13).
 
 37
 
@@ -1686,10 +1682,30 @@ applicables aux fonctionnaires de la Commission (régime applicable aux autres a
 
 Aviation
 
+La Cour de justice des Communautés européennes aura une compétence exclusive
+pour toutes les questions concernant les relations entre l’Agence ou la Commission
+et son personnel en ce qui concerne l’application du règlement (CEE, Euratom,
+CECA) no 259/6814 du Conseil et les autres dispositions du droit communautaire
+fixant les conditions de travail.
+
+14
+
+38
+
+Règlement du Conseil du 29 fév. 1968 fixant le statut des fonctionnaires des
+Communautés européennes ainsi que le régime applicable aux autres agents de ces
+Communautés, et instituant des mesures particulières temporairement applicables aux
+fonctionnaires de la Commission (régime applicable aux autres agents)
+(JO L 56 du 4.3.1968, p. 1). Règlement modifié en dernier lieu par le règlement
+(CE, Euratom) no 2104/2005 (JO L 337 du 22.12.2005, p. 7).
+
+Transport aérien - Ac. avec la CE
+
+0.748.127.192.68
 Annexe B
 
-Contrôle financier relatif aux participants suisses
-à des activités de l’Agence européenne de la sécurité aérienne
+Contrôle financier relatif aux participants Suisses à des activités
+de l’Agence européenne de la sécurité aérienne
 Art. 1
 
 Communication directe
@@ -1707,10 +1723,10 @@ Contrôles
 
 1. Conformément au règlement (CE, Euratom) no 1605/2002 du Conseil du 25 juin
 2002 portant règlement financier applicable au budget général des Communautés
-européennes14 et le règlement financier adopté par le Conseil d’administration de
+européennes15 et au règlement financier adopté par le Conseil d’administration de
 l’Agence le 26 mars 2003, au règlement (CE, Euratom) no 2343/2002 de la Commission du 23 décembre 2002 portant règlement financier-cadre des organismes visés à
 l’art. 185 du règlement (CE, Euratom) no 1605/2002 du Conseil portant règlement
-financier applicable au budget général des Communautés européennes15, ainsi
+financier applicable au budget général des Communautés européennes16, ainsi
 qu’aux autres réglementations auxquelles se réfère la présente décision, les contrats
 ou conventions conclus ainsi que les décisions prises avec des bénéficiaires établis
 en Suisse peuvent prévoir que des audits scientifiques, financiers, technologiques ou
@@ -1726,17 +1742,17 @@ que la Commission.
 décision ou selon les termes prévus dans les contrats ou conventions ainsi que des
 décisions prises.
 
-14
 15
-
-38
+16
 
 JO L 248 du 16.9.2002, p. 1.
 JO L 357 du 31.12.2002, p. 72.
 
-Transport aérien - Ac. avec la CE
+39
 
 0.748.127.192.68
+
+Aviation
 
 5. Le Contrôle fédéral des finances suisse est informé au préalable des audits effectués sur le territoire suisse. Cette information n’est pas une condition légale pour
 l’exécution de ces audits.
@@ -1747,14 +1763,13 @@ Contrôles sur place
 1. Dans le cadre de la présente décision, la Commission (OLAF) est autorisée à
 effectuer des contrôles et vérifications sur place sur le territoire suisse, conformément aux conditions et modalités du règlement (Euratom, CE) no 2185/96 du
 Conseil du 11 novembre 1996 relatif aux contrôles et vérifications sur place effectués par la Commission pour la protection des intérêts financiers des Communautés
-européennes contre les fraudes et autres irrégularités16.
+européennes contre les fraudes et autres irrégularités17.
 2. Les contrôles et vérifications sur place sont préparés et conduits par la Commission en collaboration étroite avec le Contrôle fédéral des finances suisse ou avec les
-autres autorités suisses compétentes désignées par le Contrôle fédéral des finances
-suisses, qui sont informées en temps utile de l’objet, du but et de la base juridique
-des contrôles et vérifications, de manière à pouvoir apporter toute l’aide nécessaire.
-A cet effet, les agents des autorités suisses compétentes peuvent participer aux
-contrôles et vérifications sur place.
-3 Si les autorités suisses concernées le souhaitent, les contrôles et vérifications sur
+autres autorités suisses compétentes désignées par le Contrôle fédéral des finances,
+qui sont informés en temps utile de l’objet, du but et de la base juridique des contrôles et vérifications, de manière à pouvoir apporter toute l’aide nécessaire. A cet effet,
+les agents des autorités suisses compétentes peuvent participer aux contrôles et
+vérifications sur place.
+3. Si les autorités suisses concernées le souhaitent, les contrôles et vérifications sur
 place sont effectués conjointement par la Commission et celles-ci.
 4. Lorsque les participants au programme s’opposent à un contrôle ou à une vérification sur place, les autorités suisses prêtent aux contrôleurs de la Commission,
 conformément aux dispositions nationales, l’assistance nécessaire pour permettre
@@ -1770,20 +1785,20 @@ Information et consultation
 
 1. Aux fins de la bonne exécution de la présente annexe, les autorités suisses compétentes et communautaires procèdent régulièrement à des échanges d’information
 et, à la demande de l’une d’elles, procèdent à des consultations.
-2. Les autorités suisses compétentes informent sans délai l’Agence et la Commission de tout élément porté à leur connaissance laissant supposer l’existence
-d’irrégularités relatives à la conclusion et à l’exécution des contrats ou conventions
+2. Les autorités suisses compétentes informent sans délai l’Agence et la Commission de tout élément porté à leur connaissance laissant supposer l’existence d’irrégularités relatives à la conclusion et à l’exécution des contrats ou conventions
 conclus en application des instruments auxquels se réfère la présente décision.
 
-16
+17
+
+40
 
 JO L 292 du 15.11.1996, p. 2.
 
-39
+Transport aérien - Ac. avec la CE
 
-0.748.127.192.68
 Art. 5
 
-Aviation
+0.748.127.192.68
 
 Confidentialité
 
@@ -1792,18 +1807,19 @@ quelque forme que ce soit, sont couvertes par le secret professionnel et bénéf
 de la protection accordée aux informations analogues par le droit suisse et par les
 dispositions correspondantes applicables aux institutions communautaires. Ces
 informations ne peuvent ni être communiquées à des personnes autres que celles qui,
-au sein des institutions communautaires, des états membres ou de la Suisse, sont, par
-leurs fonctions, appelées à en connaître, ni être utilisées à d’autres fins que celles
+au sein des institutions communautaires, des Etats membres ou de la Suisse, sont,
+par leurs fonctions, appelées à en connaître, ni être utilisées à d’autres fins que celles
 d’assurer une protection efficace des intérêts financiers des Parties contractantes.
 Art. 6
 
 Mesures et sanctions administratives
 
 Sans préjudice de l’application du droit pénal suisse, des mesures et des sanctions
-administratives pourront être imposées par l’Agence ou par la Commission conformément au règlement (CE, Euratom) no 1605/2002 du Conseil du 25 juin 2002 et au
-règlement (CE, Euratom) no 2342/2002 de la Commission du 23 décembre 2002
-ainsi qu’au règlement (CE, Euratom) no 2988/95 du Conseil du 18 décembre 1995
-relatif à la protection des intérêts financiers des Communautés européennes17.
+administratives pourront être imposées par l’agence ou par la Commission en
+conformité avec les règlements (CE, Euratom) no 1605/2002 du Conseil du 25 juin
+2002 et le règlement (CE, Euratom) no 2342/2002 de la Commission du 23 décembre 2002, ainsi qu’avec le règlement (CE, Euratom) no 2988/95 du Conseil du
+18 décembre 1995 relatif à la protection des intérêts financiers des Communautés
+européennes18.
 Art. 7
 
 Recouvrement et exécution
@@ -1819,15 +1835,15 @@ est soumise au contrôle de la Cour de justice des Communautés européennes.
 Les arrêts de la Cour de justice des Communautés européennes prononcés en vertu
 d’une clause compromissoire ont force exécutoire sous les mêmes conditions.
 
-17
-
-40
+18
 
 JO L 312 du 23.12.1995, p. 1.
 
+41
+
 0.748.127.192.68
 
-Transport aérien - Ac. avec la CE
+Aviation
 
 Acte final
 
@@ -1856,11 +1872,11 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-41
+42
+
+Transport aérien - Ac. avec la CE
 
 0.748.127.192.68
-
-Aviation
 
 Déclaration commune
 concernant les Accords avec les pays tiers
@@ -1873,7 +1889,7 @@ Déclaration commune
 relative à de futures négociations additionnelles
 La Confédération suisse et la Communauté européenne déclarent leur intention
 d’engager des négociations en vue de conclure des accords dans les domaines
-d’intérêt commun tels que la mise à jour du Protocole 218 de l’Accord de libreéchange de 1972, la participation suisse à certains programmes communautaires
+d’intérêt commun tels que la mise à jour du Protocole 219 de l’Accord de libreéchange de 1972, la participation suisse à certains programmes communautaires
 pour la formation, la jeunesse, les médias, les statistiques et l’environnement. Ces
 négociations devraient être préparées rapidement après la conclusion des négociations bilatérales actuelles.
 
@@ -1905,19 +1921,19 @@ votes.
 En ce qui concerne les autres comités traitant des domaines couverts par les présents
 Accords et pour lesquels la Suisse, soit a repris l’acquis communautaire, soit
 l’applique par équivalence, la Commission consultera les experts de la Suisse selon
-la formule de l’art. 100 de l’accord EEE19.
+la formule de l’art. 100 de l’accord EEE20.
 
-18
 19
-
-42
+20
 
 RS 0.632.401.2
 FF 1992 IV 655
 
-Transport aérien - Ac. avec la CE
+43
 
 0.748.127.192.68
+
+Aviation
 
 Déclaration de la Suisse
 relative à une éventuelle modification du statut de la CJCE
@@ -1928,10 +1944,4 @@ analogue au présent Accord, de plaider devant la Cour de justice des Communaut�
 européennes, une telle modification prévoie également la possibilité, pour les avocats suisses exerçant devant les tribunaux suisses, de plaider devant la Cour de justice des Communautés européennes pour des questions soumises à cette Cour en
 vertu du présent Accord.
 
-43
-
-0.748.127.192.68
-
 44
-
-Aviation
