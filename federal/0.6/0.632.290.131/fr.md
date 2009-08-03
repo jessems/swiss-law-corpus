@@ -4,14 +4,13 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Accord complémentaire du 20 juillet 1972 à l'«Accord concernant les produits horlogers entre la Confédération suisse et la CEE ainsi que les États membres»"
 lang: "fr"
-version: "2008-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20081125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20081125-fr-pdf-a.pdf"
+version: "2009-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20090804/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20090804-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte original
-
 0.632.290.131
+Texte original
 
 Accord complémentaire
 à l’«Accord concernant les produits horlogers
@@ -22,7 +21,9 @@ Approuvé par l’Assemblée fédérale le 27 septembre 19721
 Instrument de ratification déposé par la Suisse le 21 décembre 1972
 Entré en vigueur pour la Suisse le 1er janvier 1973
 
-(Etat le 25 novembre 2008)
+(Etat le 4
+
+août 2009)
 
 Le Conseil fédéral suisse,
 d’une part,
@@ -97,16 +98,14 @@ Chambre Suisse de l’Horlogerie par les organisations horlogères communautaire
 c)
 
 Dans le cas où les exigences du contrôle technique légal en Suisse ne seraient pas satisfaisantes, la Chambre Suisse de l’Horlogerie peut demander la
-radiation des calibres d’ébauches concernés figurant sur la liste et notifie
-cette demande à la partie intéressée. En cas de désaccord, la partie intéressée
+radiation des calibres d’ébauches concernés figurant sur la liste et notifie cette demande à la partie intéressée. En cas de désaccord, la partie intéressée
 peut recourir à la procédure prévue au par. 3 du présent article dans un délai
 de deux mois.
 
 d)
 
 Toute demande portant sur la modification de la liste selon les let. a, b et c
-ci-dessus est notifiée sans délai à la Commission Mixte par la Chambre
-Suisse de l’Horlogerie.
+ci-dessus est notifiée sans délai à la Commission Mixte par la Chambre Suisse de l’Horlogerie.
 
 RS 232.119
 
@@ -231,7 +230,7 @@ France ébauches
 51/2–63/4 FE 5130
 51/2–63/4 FE 5180
 51/2–63/4 FE 5184
-51/2–63/4 FE 6820
+
 7
 
 Ancre, sans seconde, 21 600 A/h
@@ -259,7 +258,6 @@ Quartz analogique, seconde au centre
 Quartz analogique, sans seconde, mise à l’heure électrique
 Quartz analogique, sans seconde, heure sur 24 h mise à l’heure
 électrique
-Quartz analogique, sans seconde
 
 Nouvelle teneur selon le ch. I 1 de la D de la Commission mixte horlogère du 4 mai 1994
 (RO 1994 3149). Mise à jour selon la modification de 1996 (RO 1996 2866),
@@ -268,11 +266,13 @@ la modification de 1999 (RO 1999 1405), la modification du 1er juillet 1999
 30 août 2005 (RO 2005 4391) du 4 oct. 2005 (RO 2005 4683), la modification entrée en
 vigueur le 11 oct. 2005 (RO 2005 4701), la modification entrée en vigueur le
 30 août 2007 (RO 2007 4123), la modification entrée en vigueur le 15 janvier 2008
-(RO 2008 93) et la modification entrée en vigueur le 25 nov. 2008 (RO 2008 5397 6259).
+(RO 2008 93), la modification entrée en vigueur le 25 nov. 2008 (RO 2008 5397 6259) et
+la modification entrée en vigueur le 4 août 2009 (RO 2009 3881).
 
 5
 
 0.632.290.131
+51/2–63/4 FE 6820
 63/4–8 FE 6120
 63/4–8 FE 6130
 63/4–8 FE 6220
@@ -329,12 +329,12 @@ vigueur le 11 oct. 2005 (RO 2005 4701), la modification entrée en vigueur le
 111/2 FE 11032
 111/2 FE 11522
 111/2 FE 11536
-111/2 FE 11539
 
 6
 
 Tarifs douaniers
 
+Quartz analogique, sans seconde
 Quartz analogique, sans seconde
 Quartz analogique, seconde au centre
 Quartz analogique, sans seconde
@@ -393,10 +393,10 @@ Quartz analogique, seconde au centre, date
 Quartz analogique, seconde au centre, jour et date
 Quartz analogique, seconde au centre, jour et date
 Quartz analogique, seconde au centre, jour, date et mois
-Quartz analogique, seconde au centre, jour, date et phases de lune
 
 Produits horlogers – Ac. complémentaire avec la CEE
 
+111/2 FE 11539
 111/2 FE 11549
 111/2 FE 11599
 13 FE 7321
@@ -409,6 +409,7 @@ FE 3 DA
 
 0.632.290.131
 
+Quartz analogique, seconde au centre, jour, date et phases de lune
 Quartz analogique, seconde au centre, jour, date, mois et phases de
 lune
 Quartz analogique, seconde au centre, phases de lune, heure marée
@@ -458,7 +459,6 @@ ISA 127–73/4
 J326/101–63/4 8
 J326/130–63/4 8
 J328/103–83/4
-J320/103–101/2
 
 Quartz analogique avec seconde au centre et date Hauteur 1,95 mm sur pont.
 Quartz analogique, 2 aiguilles, électroset par poussoir latéral
@@ -503,11 +503,11 @@ Quartz analogique, 2 aiguilles
 Quartz analogique, 3 aiguilles
 Quartz analogique, 2 aiguilles
 Quartz analogique, 3 aiguilles date
-Quartz analogique, 3 aiguilles date
 
 7
 
 0.632.290.131
+J320/103–101/2
 J321/103–111/2
 638–63/4 8
 2320/103–101/2
@@ -622,6 +622,7 @@ K83-104
 
 Tarifs douaniers
 
+Quartz analogique, 3 aiguilles date
 Quartz analogique, 3 aiguilles date
 Quartz analogique, 3 aiguilles
 Quartz analogique, 3 aiguilles date
@@ -955,6 +956,10 @@ Société FRALSEN
 M.918 EL
 M.919 EL
 M.301 EL
+M.322-52
+
+141/4
+
 M.360
 
 141/4
@@ -968,6 +973,11 @@ M.366
 Quartz 3 aiguilles, date, calendrier perpétuel
 Quartz 3 aiguilles, date et jour, calendrier
 Quartz 4 aiguilles, date et boussole
+Quartz 6 aiguilles, avec affichage des heures, minutes,
+secondes, date à guichet, chronographe avec «retour à
+la volée», boussole électronique avec compensation
+automatique de la déclinaison et
+2e fuseau horaire, cadran électroluminescent
 Quartz 6 aiguilles, calendrier perpétuel avec affichage
 des heures, minutes, secondes, date, mois et jours
 Quartz 6 aiguilles, avec affichage des heures, minutes,
@@ -998,14 +1008,11 @@ FW98WT
 
 16 1/2
 
-Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm,
-heure/minute centrale, petite seconde à 6 h, indicateur de réserve
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm, heure/minute centrale, petite seconde à 6 h, indicateur de réserve
 de marche à 11 h
-Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm,
-heure/minute centrale, petite seconde à 6h, indicateur de réserve
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm, heure/minute centrale, petite seconde à 6h, indicateur de réserve
 de marche à 11 h, phase de lune sous la seconde à 6 h
-Mouvement mécanique 17 rubis, 37.20 mm, H. 4.30 mm,
-heure/minute centrale, découpe squelette intégrale du mouvement
+Mouvement mécanique 17 rubis, 37.20 mm, H. 4.30 mm, heure/minute centrale, découpe squelette intégrale du mouvement
 Mouvement mécanique automatique à masse centrale 17 rubis,
 37.20 mm, H. 5.90 mm, heure/minute centrale, petite seconde
 à6h

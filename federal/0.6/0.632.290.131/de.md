@@ -4,8 +4,8 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Ergänzendes Abkommen vom 20. Juli 1972 zum «Abkommen betreffend die Erzeugnisse der Uhrenindustrie zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft und ihren Mitgliedstaaten» (mit Beilage)"
 lang: "de"
-version: "2008-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20081125/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20081125-de-pdf-a.pdf"
+version: "2009-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20090804/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20090804-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 21. Dezember 1972
 In Kraft getreten für die Schweiz am 1. Januar 1973
 Abgeschlossen am 20. Juli 1972
 
-(Stand am 25. November 2008)
+(Stand am 4. August 2009)
 
 Der Schweizerische Bundesrat
 einerseits,
@@ -85,8 +85,7 @@ Der Antrag auf Aufnahme neuer Rohwerkkaliber in die Liste wird von den
 Verbänden der Uhrenindustrie der Gemeinschaft oder von den in der Gemeinschaft ansässigen Herstellern von Rohwerken an die Schweizerische
 Uhrenkammer gerichtet. Dem Antrag ist eine technische Beschreibung des
 Rohwerkkalibers beizufügen. Die Schweizerische Uhrenkammer trägt das
-oder die neuen Kaliber unverzüglich in die genannte Liste ein. Falls die
-Aufnahme in die Liste für ein Rohwerkkaliber beantragt wird, das in der
+oder die neuen Kaliber unverzüglich in die genannte Liste ein. Falls die Aufnahme in die Liste für ein Rohwerkkaliber beantragt wird, das in der
 Schweiz bereits verwendet worden ist und die gesetzliche technische Kontrolle in der Schweiz nicht bestanden hat, kann die Schweizerische Uhrenkammer die Aufnahme ablehnen. In diesem Fall kann der Antragsteller das
 Verfahren nach Absatz 3 des vorliegenden Artikels in Anspruch nehmen.
 
@@ -268,8 +267,8 @@ Fassung gemäss Ziff. I 1 des Ergänzenden Abkommens vom 4. Mai 1994 (AS 1994
 30. Aug. 2005 in Kraft getretenen Änd. (AS 2005 4391), der am 4. Okt. 2005 in Kraft
 getretenen Änd. (AS 2005 4683), der am 11. Okt. 2005 in Kraft getretenen Änd.
 (AS 2005 4701), der am 30. Aug. 2007 in Kraft getretenen Änd. (AS 2007 4123), der am
-15. Jan. 2008 in Kraft getretenen Änd. (AS 2008 93) sowie der am 25. Nov. 2008 in Kraft
-getretenen Änd. (AS 2008 5397 6259).
+15. Jan. 2008 in Kraft getretenen Änd. (AS 2008 93), der am 25. Nov. 2008 in Kraft getretenen Änd. (AS 2008 5397 6259), sowie der am 4. Aug. 2009 in Kraft getretenen Änd.
+(AS 2009 3881).
 
 5
 
@@ -444,8 +443,8 @@ Quartz analogique, 2 aiguilles, électroset poussoir fond de boîtier
 ISA K63/302 13″
 Analog-Quartz für 3 Zeiger und digital (LCD) Multifunktion mit
 Wecker
-Quartz analogique, 3 aiguilles
 ISA 369/11 63/4×8
+Quartz analogique, 3 aiguilles
 ISA 389/11 83/4
 Quartz analogique, 3 aiguilles
 Quartz analogique, 3 aiguilles, date
@@ -905,6 +904,10 @@ Société FRALSEN
 M.918 EL
 M.919 EL
 M.301 EL
+M.322-52
+
+141/4
+
 M.360
 
 141/4
@@ -918,6 +921,11 @@ M.366
 Quartz 3 aiguilles, date, calendrier perpétuel
 Quartz 3 aiguilles, date et jour, calendrier
 Quartz 4 aiguilles, date et boussole
+Quartz 6 aiguilles, avec affichage des heures, minutes,
+secondes, date à guichet, chronographe avec «retour à
+la volée», boussole électronique avec compensation
+automatique de la déclinaison et 2e fuseau horaire,
+cadran électroluminescent
 Quartz 6 aiguilles, calendrier perpétuel avec affichage
 des heures, minutes, secondes, date, mois et jours
 Quartz 6 aiguilles, avec affichage des heures, minutes,
