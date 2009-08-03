@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "842.11"
 title: "Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung betreffend die Fischerei"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/63517/de"
+version: "2009-08-04"
+source: "https://www.lexfind.ch/tolv/63519/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12108"
 format: "pdf"
 ---
@@ -71,7 +71,7 @@ Fischereipacht bewerben (§ 24);
 
 5.
 
-sie begutachtet die Zulässigkeit von Fischereigerätschaften und Fangmethoden (§ 38);
+… 17
 
 6.
 
@@ -88,15 +88,15 @@ sie steht den Gerichten zur Begutachtung von Fragen der Fischerei zur Verfügung
 
 § 5
 
-Rechtsmittel
+Rechtsmittel 17
 
-1 Verfügungen und Entscheide der zuständigen Direktion können binnen 20 Tagen nach erfolgter Zustellung schriftlich
-und begründet beim Regierungsrat angefochten werden.
-2 Verfügungen und Entscheide des Regierungsrates können binnen 20 Tagen nach erfolgter Zustellung beim
-Verwaltungsgericht angefochten werden.
-3 Das Beschwerdeverfahren gemäss dem Bundesgesetz über die Organisation der Bundesrechtspflege 4 bleibt
+1 Verfügungen des Amts können binnen 20 Tagen nach erfolgter Zustellung schriftlich und begründet bei der Direktion
+angefochten werden.
+2 Verfügungen der Direktion können binnen 20 Tagen nach erfolgter Zustellung schriftlich und begründet beim
+Regierungsrat angefochten werden.
+3 Verfügungen und Entscheide des Regierungsrates sowie Entscheide der Direktion können binnen 20 Tagen nach
 
-vorbehalten. 14
+erfolgter Zustellung beim Verwaltungsgericht angefochten werden.
 II.
 
 FISCHEREIBERECHTIGUNG
@@ -104,17 +104,19 @@ FISCHEREIBERECHTIGUNG
 1.
 
 Allgemeines
+Voraussetzungen 17
 
 § 6
 
-Voraussetzungen
+1 Die Berechtigung zum Fang von Fischen und anderen nutzbaren Wassertieren wird durch Patent oder Pacht
+erworben.
+2 Wer ein Patent mit einer Gültigkeitsdauer von über einem Monat oder eine Pacht erwerben will, hat den Sachkunde-
 
-1 Die Berechtigung zum Fang von Fischen und andern nutzbaren Wassertieren wird durch Patent oder Pacht
-erworben; der Regierungsrat kann den Bezug eines Patentes und die Übernahme einer Pacht vom Bestehen einer
-Fischereiprüfung abhängig machen.
-2 Der Regierungsrat ist berechtigt, aus fischereiwirtschaftlichen oder andern Gründen des öffentlichen Interesses die
+Nachweis gemäss den Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee 6 zu
+erbringen.
+3 Der Regierungsrat ist berechtigt, aus fischereiwirtschaftlichen oder andern Gründen des öffentlichen Interesses die
 Zahl der Fischereipatente beziehungsweise der in einem Pachtkreis zugelassenen Fischer zu beschränken.
-3 Im Vierwaldstättersee ist unter Vorbehalt der besonderen Fischereirechte der Fischfang vom Ufer aus im Rahmen
+4 Im Vierwaldstättersee ist unter Vorbehalt der besonderen Fischereirechte der Fischfang vom Ufer aus im Rahmen
 von § 32 ohne Patent gestattet.
 
 § 7
@@ -172,7 +174,7 @@ ihre infolge Widerhandlungen gegen Fischereivorschriften auferlegten Bussen und 
 
 6. 11
 
-...
+…
 
 2 Für die Dauer von einem Jahr 11 sind Personen von der Ausübung der Fischerei auszuschliessen:
 
@@ -197,7 +199,7 @@ wegen Widerhandlungen gegen Fischereivorschriften mit einer Busse von mehr als F
 
 2.
 
-in den bürgerlichen Ehren und Rechten eingestellt wird;
+… 17
 
 3.
 
@@ -257,16 +259,13 @@ Für den Krebsfang kann die zuständige Direktion eine beschränkte Zahl von Jah
 Krebsfang durch den Regierungsrat nicht ganz oder teilweise verboten wird.
 § 14
 
-Ausstellung des Patentes 11
+Ausstellung des Patentes 17
 
-1 Die Fischereipatente werden unter Vorbehalt von Abs. 6 durch die zuständige Direktion erteilt; an Sportfischer darf
-für den gleichen Patentkreis nur ein Patent abgegeben werden.
-2 ... 11
-3 ... 11
-4 Der Gesuchsteller hat sich darüber auszuweisen, dass gegen ihn kein Ausschliessungsgrund (§ 8) besteht.
-5 Patente können jederzeit während den Bürostunden beim Amt für Fischerei gelöst werden; Tagespatente können
+1 Die Fischereipatente werden durch das Amt erteilt. Tagespatente können auf den Gemeindekanzleien gelöst werden.
+2 Die Gesuchstellerin oder der Gesuchsteller haben sich darüber auszuweisen, dass gegen sie kein
+Ausschliessungsgrund gemäss § 8 besteht.
+3 An Sportfischerinnen und Sportfischer darf für den gleichen Patentkreis nur ein Patent abgegeben werden.
 
-zudem jederzeit während den Bürostunden auf den Gemeindekanzleien gelöst werden. 14
 § 15
 
 Patenttaxen 16
@@ -309,6 +308,7 @@ Jahrespatent für Sportfischer
 3.
 
 Jahrespatent für Sportfischer
+
 (innerer und äusserer See):
 
 4.
@@ -446,7 +446,6 @@ gemäss Abs. 1 Ziff. 8 und 9.
 
 1 Die Patenttaxen fallen in die Staatskasse.
 2 Die Taxen der auf der Gemeindekanzlei gelösten Tageskarten fallen der Gemeinde zu.
-
 3 Eine Rückvergütung der Patenttaxen kann in begründeten Ausnahmefällen nur dann stattfinden, wenn vor Beginn
 der Patentdauer darum nachgesucht wird.
 
@@ -461,14 +460,14 @@ Anwendung.
 2 Für jeden Gehilfen ist jährlich bei der zuständigen Direktion gegen die Entrichtung einer Gebühr von Fr. 50.– eine
 
 Gehilfenkarte zu lösen. 12
-3 ... 14
+3 … 14
 
 § 18
 
-2. für Sportfischer
+2. für Sportfischer 17
 
-Der Inhaber eines Sportpatentes ist berechtigt, ein eigenes Kind, welches das 16. Altersjahr noch nicht erfüllt hat, zum
-Fischfang mit sich zu nehmen und unter Anleitung mit der Angel- oder Wurfrute gemäss § 34 fischen zu lassen.
+Die Inhaberin oder der Inhaber eines Sportpatents ist berechtigt, ein eigenes Kind, welches das 16. Altersjahr noch nicht
+erfüllt hat, zum Fischfang mit sich zu nehmen und unter Anleitung mit der Angel- oder Wurfrute fischen zu lassen.
 3.
 
 Pachtfischerei
@@ -533,7 +532,6 @@ mit einem Aufschlag von 100 Prozent an andere Nichtkantonseinwohner.
 
 Pachtkreisgemeinden sind Gemeinden, auf deren Gebiet sich mindestens 20 Prozent des Fischereigewässers befinden,
 das als Pachtkreis zur Versteigerung gelangt.
-
 § 24
 
 Pächter
@@ -566,8 +564,8 @@ Fischerkarten und Vereinsausweis
 1. allgemein
 
 1 Der Pächter kann unter seiner Verantwortung den Fischfang durch Angehörige oder Gäste ausüben lassen; für diese
-Personen sind beim Amt für Fischerei auf den Namen lautende Fischerkarten zu lösen, die für die Dauer eines
-Kalenderjahres gegen die Entrichtung einer Taxe von je Fr. 15.– ausgestellt werden. 14
+Personen sind beim Amt 17 auf den Namen lautende Fischerkarten zu lösen, die für die Dauer eines Kalenderjahres
+gegen die Entrichtung einer Taxe von je Fr. 15.– ausgestellt werden. 14
 2 Die für den Pachtkreis zulässige Höchstzahl von Fischerkarten wird im Pachtvertrag festgesetzt.
 3 Vereine, die im Besitze eines Pachtkreises sind, haben für ihre Mitglieder bei der zuständigen Direktion auf den
 Namen lautende Ausweise zu lösen, die für die Dauer eines Kalenderjahres gegen die Entrichtung einer Taxe von je Fr.
@@ -614,6 +612,7 @@ AUSÜBUNG DER FISCHEREI
 Uferbegehungsrecht
 
 1 Das Betreten von privaten Grundstücken zur Ausübung der Fischerei ist nur mit Erlaubnis des Grundeigentümers
+
 gestattet.
 2 Das Betreten von Korporationsgütern, Wäldern und Alpen zur Ausübung der Fischerei ist unter Vorbehalt von § 31
 gestattet.
@@ -627,74 +626,32 @@ Schadenhaftung
 Vereinsausweisen bei der Ausübung des Fischfangs verursachen, den Geschädigten haftbar; den Kanton trifft keine
 Haftbarkeit für den Fischereischaden.
 
-Zugelassene Geräte und Fangmethoden 11
-1. Freiangeln
-
 § 32
 
-Freiangeln ist nur mit einer von Hand geführten Angelrute mit oder ohne Schwimmer und einer einfachen Angel
-gestattet; die Verwendung von künstlichen Ködern sowie lebenden oder toten Köderfischen ist verboten.
-2. Gewerbepatent 14
+Fanggeräte und Fangmethoden 17
+
+1 Die Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee 6 regeln die
+
+zugelassenen Fanggeräte und Fangmethoden.
+2 Mit dem Jugend-Sportpatent ist die Schleppfischerei nur mit von Hand geführten Ködern und mit zwei Ruten erlaubt.
 
 § 33
 
-Das Gewerbepatent berechtigt zum Fischfang mit den gemäss den Ausführungsbestimmungen zur Vereinbarung über
-die Fischerei im Vierwaldstättersee erlaubten Gerätschaften.
-3. Sportpatent 14
-
-§ 34
-
-1 Das Sportpatent berechtigt zum Fischfang mit den gemäss den Ausführungsbestimmungen zur Vereinbarung über
-die Fischerei im Vierwaldstättersee erlaubten Gerätschaften.
-2 Vom Ufer sowie vom Boot aus darf je Patent nur mit höchstens zwei Ruten gefischt werden.
-
-§ 34a
-
-4. Uferpatent 14
-
-1 Das Uferpatent berechtigt zum Fischfang mit folgenden Gerätschaften:
-
-1.
-
-Angelrute mit Schwimmer unter Verwendung von künstlichen Ködern oder von Köderfischen;
-
-2.
-
-Wurfrute für Flug-, Spinner- und Grundfischerei mit Kunstfliege, Löffel, Spinner, Wobbler, Jucker, Leder oder
-dergleichen unter Verwendung von künstlichen Ködern oder von Köderfischen;
-
-3.
-
-Hegene mit höchstens sechs Seitenschnüren.
-2 Je Patent darf vom Ufer aus nur mit höchstens zwei Ruten gefischt werden; das Fischen vom Boot aus ist untersagt.
-
-§ 34b
-
-5. Jugend-Sportpatent 14
-
-1 Das Jugend-Sportpatent berechtigt zum Fischfang mit allen Gerätschaften gemäss § 34a Abs. 1.
-2 Vom Ufer sowie vom Boot aus darf je Patent nur mit höchstens zwei Ruten gefischt werden.
-
-§ 35
-
-6. Pachtfischerei
+Pachtfischerei 17
 
 1 Ausserhalb des Vierwaldstättersees darf der Fischfang nur mit der Rute betrieben werden.
 2 Der Fischereiberechtigte darf höchstens zwei Angelruten verwenden; gesetzte Angelruten sind zu überwachen.
 
-§ 36
+§ 34 –36
 
-Ergänzendes Recht 14
+… 17
 
-Im weiteren gelten für die Fangausübung die Ausführungsbestimmungen zur Vereinbarung über die Fischerei im
-Vierwaldstättersee.
-§ 37
+§ 37 –40
+
+… 14
+
 IV.
 § 41
-
-- 40
-
-... 14
 
 FISCHEREIWIRTSCHAFT
 Schonzeit
@@ -751,11 +708,11 @@ Seeforelle (Salvelinus namaycush)
 
 4.
 
-in Gewässern über 800 m Meereshöhe gefangene Kanadische
-Forelle (Salvelinus namaycush)
+in Gewässern über 800 m Meereshöhe gefangene
 
 30 cm
 
+Kanadische Forelle (Salvelinus namaycush)
 5.
 
 Bachsaibling
@@ -799,8 +756,8 @@ Seeforellen überlassen.
 § 44
 
 Fischzucht
-
 1. allgemein
+
 Anlagen, die der Erbrütung oder der Zucht von Fischen dienen, unterstehen der Aufsicht der zuständigen Direktion, sie
 kann verbindliche Weisungen erteilen.
 § 45
@@ -827,7 +784,7 @@ festgesetzt.
 
 § 47
 
-... 14
+… 14
 
 § 48
 
@@ -836,6 +793,7 @@ Fangstatistik
 1 Jeder Inhaber eines Fischereipatentes (ausgenommen Tagespatent) und jeder Inhaber einer Fischereipacht für sich
 und die gemäss § 27 zugelassenen Inhaber von Fischerkarten und Vereinsausweisen sind verpflichtet, eine Fangstatistik
 zu führen.
+
 2 Das amtliche Formular für die Fangstatistik wird beim Erwerb der Fischereiberechtigung abgegeben. 11
 3 Die Fangstatistik über das abgelaufene Jahr ist spätestens bis zum 10. Januar unaufgefordert bei der zuständigen
 Direktion 4 einzureichen.
@@ -863,8 +821,9 @@ V.
 SCHUTZ DER FISCHEREI
 Trockenlegung oder Absenkung von Fischgewässern
 
-1 Von der beabsichtigten Trockenlegung oder Absenkung eines Fischgewässers ist dem Amt für Fischerei sowie dem
-Pächter mindestens vier Wochen vorher Kenntnis zu geben. 14
+1 Von der beabsichtigten Trockenlegung oder Absenkung eines Fischgewässers ist dem Amt 17 sowie dem Pächter
+
+mindestens vier Wochen vorher Kenntnis zu geben. 14
 2 Sofern die fristgerechte Benachrichtigung nicht erfolgt, haftet der Verursacher dem Pächter für allen aus der
 Trockenlegung oder Absenkung erfolgenden Fischereischaden.
 
@@ -874,20 +833,21 @@ Wasserbau
 
 1 Bei Wasserbauten, Meliorationen, Verleihungen von Wasserrechten usw. müssen die fischereiwirtschaftlichen
 Interessen gewahrt werden; die Vorprojekte für solche Anlagen sind dem Regierungsrat vorzulegen, der nach Anhören
-
 der Fischereikommission verbindliche Weisungen erteilen kann.
 2 Die Besitzer von Wassernutzungsanlagen sind verpflichtet, die vom Regierungsrat zum Schutze der Fischerei
 verfügten Massnahmen zu treffen und für den Schaden, welcher der Fischerei aus dem Bau oder dem Betrieb ihrer
 Anlagen entsteht, Ersatz zu leisten.
 
-Unterhaltsarbeiten an Fischgewässern 14
-
 § 52
 
+Unterhaltsarbeiten an Fischgewässern 14
+
 1 In Forellenbächen und Gewässern, die mit solchen in Verbindung stehen, dürfen Reinigungsarbeiten, Ausmähen und
-dergleichen vom 1. Oktober bis 1. März nicht vorgenommen werden; Ausnahmen kann das Amt für Fischerei bewilligen.
+
+dergleichen vom 1. Oktober bis 1. März nicht vorgenommen werden; Ausnahmen kann das Amt 17 bewilligen.
 2 Das Reinigen von Teichen, die als Fischgewässer gelten, oder mit Fischgewässern in Verbindung stehen, darf nur
-mit Bewilligung des Amtes für Fischerei erfolgen, diese wird in der Regel während der Schonzeit nicht erteilt.
+
+mit Bewilligung des Amtes 17 erfolgen, diese wird in der Regel während der Schonzeit nicht erteilt.
 3 Die Bewilligung ist spätestens vier Wochen vor der geplanten Reinigung einzuholen.
 
 § 53
@@ -899,7 +859,6 @@ einzutreten drohen, unverzüglich der zuständigen Direktion zu melden.
 2 Die zuständige Direktion ordnet die zur Behebung oder Abwehr des Schadens erforderlichen Vorkehren an, im
 besondern die notwendigen Wiederbesetzungsmassnahmen auf Kosten des Pächters.
 3 Der Pächter kann für den Ertragsausfall, für die von der zuständigen Direktion angeordneten oder durchgeführten
-
 Instandstellungsmassnahmen und für seinen übrigen Schaden nach den Bestimmungen des Obligationenrechtes 7 vom
 verantwortlichen Dritten Ersatz verlangen.
 4 Soweit Schadenersatzansprüche nicht einem Pächter zustehen, werden sie von der zuständigen Direktion geltend
@@ -912,16 +871,15 @@ Halten von Wasservögeln
 Besitzer von Enten und andern Wasservögeln sind verpflichtet, diese während der Fischereischonzeiten durch
 Einzäunungen von den Laichplätzen fernzuhalten.
 VI.
-
-AUFSICHT ÜBER DIE FISCHEREI
-
 § 55
 
+AUFSICHT ÜBER DIE FISCHEREI
 Aufsichtsorgane
 
-1 Neben den von der zuständigen Direktion bezeichneten Fischereiaufsehern und dem Sachbearbeiter des Amtes für
-Fischerei sind die Wildhüter, Polizeiorgane sowie die kantonalen Förster verpflichtet, den Vollzug der Vorschriften über
-die Fischerei zu überwachen. 14
+1 Neben den von der zuständigen Direktion bezeichneten Fischereiaufsehern und dem Sachbearbeiter des Amtes 17
+
+sind die Wildhüter, Polizeiorgane sowie die kantonalen Förster verpflichtet, den Vollzug der Vorschriften über die
+Fischerei zu überwachen. 14
 2 Als private Fischereiaufseher gelten die von Fischereivereinen oder Pächtern mit Zustimmung der zuständigen
 Direktion bestimmten Personen; sie haben den Weisungen der zuständigen Direktion Folge zu leisten und müssen das
 Handgelübde ablegen.
@@ -932,7 +890,7 @@ Ausübung der Fischereiaufsicht.
 
 Kontrollrecht
 
-1 ... 11
+1 … 11
 2 Die Fischer sind verpflichtet, beim Fischfang den Ausweis über ihre Fischereiberechtigung (Patent, Pachtausweis,
 Fischerkarte, Vereinsausweis, Gehilfenkarte) auf sich zu tragen und ihn auf Verlangen den Aufsichtsorganen, den
 Grundbesitzern und andern Fischereiberechtigten vorzuweisen.
@@ -986,8 +944,8 @@ Strafverfahren
 1 Die zuständige Direktion kann vor Abschluss der Untersuchung Einsicht in die Akten verlangen und
 Ergänzungsanträge einreichen.
 2 Im übrigen richten sich die Untersuchung und Beurteilung von Übertretungen der eidgenössischen und kantonalen
-
 Vorschriften über die Fischerei nach der Strafprozessordnung 8 .
+
 VIII.
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
@@ -1029,12 +987,27 @@ Bestehende Pachtverträge
 
 Die beim Inkrafttreten dieser Verordnung bestehenden Pachtverträge bleiben bis zum nächstmöglichen Ablauf der
 vertragsmässigen Dauer in Kraft; eine stillschweigende Erneuerung ist nicht möglich.
+§ 65a
+
+Begriffsänderung 17
+
+1 Der Begriff "Amt für Fischerei" wird in dieser Verordnung durch "Amt" ersetzt.
+
+§ 65b
+
+Übergangsbestimmungen zu der Änderung vom 27. Mai 2009 17
+
+1 Bis höchstens ein Jahr nach Inkrafttreten der Änderung vom 27. Mai 2009 können sämtliche Patente auch ohne
+Sachkunde-Nachweis abgegeben werden.
+2 Die Gültigkeitsdauer der Patente, welche ohne Sachkunde-Nachweis abgegeben werden, ist bis zum Ablauf der
+Jahresfrist gemäss Abs. 1 beschränkt.
+3 Für die Pachtfischerei ist bis spätestens am 31. Dezember 2010 der Sachkunde-Nachweis zu erbringen.
+
 § 66
 
 Rechtskraft
 
 1 Diese Verordnung untersteht dem Referendum.
-
 2 Sie tritt unter Vorbehalt der Genehmigung durch den Bundesrat gemäss Art. 46 des Organisationsgesetzes 9 auf
 
 den 1. November 1969 in Kraft.
@@ -1123,3 +1096,8 @@ Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5;
 16
 
 Fassung gemäss Landratsbeschluss vom 19. September 2007, A 2007, 1541, 1971; in Kraft seit 1. Januar 2008
+
+17
+
+Fassung gemäss Landratsbeschluss vom 27. Mai 2009, A 2009, 943; in Kraft seit 4. August 2009; vom Bund
+genehmigt am 12. Mai 2010
