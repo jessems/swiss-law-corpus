@@ -4,8 +4,8 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Accordo complementare del 20 luglio 1972 all'Accordo concernente i prodotti orologieri fra la Confederazione Svizzera e la Comunità Economica Europea nonché i suoi Stati membri"
 lang: "it"
-version: "2008-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20081125/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20081125-it-pdf-a.pdf"
+version: "2009-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20090804/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20090804-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 27 settembre 19722
 Istrumento di ratificazione depositato dalla Svizzera il 21 dicembre 1972
 Entrato in vigore il 1° gennaio 1973
 
-(Stato 25 novembre 2008)
+(Stato 4 agosto 2009)
 
 Il Consiglio federale svizzero
 da una parte,
@@ -115,7 +115,7 @@ Ogni domanda di modifica dell’elenco, secondo le lettere a), b) e c) summenzio
 
 RS 232.119
 
-Prodotti orologieri – Acc. complementare con la CEE
+Prodotti orologieri. Acc. complementare con la CEE
 
 0.632.290.131
 
@@ -178,7 +178,7 @@ Th. C. Hijzen
 
 4
 
-Prodotti orologieri – Acc. complementare con la CEE
+Prodotti orologieri. Acc. complementare con la CEE
 
 0.632.290.131
 Allegato8
@@ -277,8 +277,8 @@ Nuovo testo giusta il n. I 1 della Dec. della Commissione mista orologiera del 4
 (RU 1994 3149). Aggiornato dalle modifiche del 1996 (RU 1996 2866), del 1999 (RU 1999
 1405), del 1° lug. 1999 (RU 2000 82), del 2002 (RU 2002 81 454), dalle modifiche entrate
 in vigore il 30 ago. 2005 (RU 2005 4391), il 4 ott. 2005 (RU 2005 4683), l’11 ott. 2005
-(RU 2005 4701), il 30 ago. 2007 (RU 2007 4123), il 15 gen. 2008 (RU 2008 93) ed il
-25 nov. 2008 (RU 2008 5397 6259).
+(RU 2005 4701), il 30 ago. 2007 (RU 2007 4123), il 15 gen. 2008 (RU 2008 93), il
+25 nov. 2008 (RU 2008 5397 6259) ed il 4 ago. 2009 (RU 2009 3881).
 
 5
 
@@ -404,7 +404,7 @@ Quartz analogique, seconde au centre, jour, date et mois
 Quartz analogique, seconde au centre, jour, date et
 phases de lune
 
-Prodotti orologieri – Acc. complementare con la CEE
+Prodotti orologieri. Acc. complementare con la CEE
 
 0.632.290.131
 
@@ -425,8 +425,8 @@ Quartz analogique, seconde au centre, jour et date
 DA
 Ancre, automatique, seconde au centre, date, 28 800 A/h
 111/2 FE 41131
-111/2 FE 42131
 Ancre, automatique, seconde au centre, date, 28 800 A/h
+111/2 FE 42131
 
 Société ISA SA
 ISA–138/103–83/4’’’
@@ -671,7 +671,7 @@ K83-104
 
 0.632.290.131
 
-Prodotti orologieri – Acc. complementare con la CEE
+Prodotti orologieri. Acc. complementare con la CEE
 
 9002-7300
 
@@ -940,7 +940,7 @@ Quartz analogique, seconde au centre, deuxième fuseau, phase de
 lune, date
 Quartz analogique, seconde au centre, jour, date, phase de lune
 
-Prodotti orologieri – Acc. complementare con la CEE
+Prodotti orologieri. Acc. complementare con la CEE
 
 TT 7549–111/2
 
@@ -982,6 +982,10 @@ Société FRALSEN
 M.918 EL
 M.919 EL
 M.301 EL
+M.322-52
+
+141/4
+
 M.360
 
 141/4
@@ -995,6 +999,12 @@ M.366
 Quartz 3 aiguilles, date, calendrier perpétuel
 Quartz 3 aiguilles, date et jour, calendrier
 Quartz 4 aiguilles, date et boussole
+Quartz 6 aiguilles, avec affichage des heures,
+minutes, secondes, date à guichet, chronographe
+avec «retour à la volée», boussole électronique
+avec compensation automatique de la
+déclinaison et 2e fuseau horaire, cadran
+électroluminescent
 Quartz 6 aiguilles, calendrier perpétuel avec
 affichage des heures, minutes, secondes, date,
 mois et jours
@@ -1022,10 +1032,6 @@ FW97SQ
 
 FW98AUTO 16 1/2
 FW98 RETRO 16 1/2
-FW98REGUL 16 1/2
-FW98WT
-
-16 1/2
 
 Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm,
 heure/minute centrale, petite seconde à 6 h, indicateur de réserve
@@ -1040,15 +1046,20 @@ Mouvement mécanique automatique à masse centrale 17 rubis,
 à6h
 Mouvement mécanique 17 rubis, 37.20 mm, H. 5.80 mm,
 heure centrale, minute rétrograde à 12 h, petite seconde à 6 h
-Mouvement mécanique 17 rubis, 37.20 mm, H. 5.50 mm,
-compteur d’heure à 12 h, minute centrale, petite seconde à 6 h
-Mouvement mécanique 17 rubis, 37.20 mm, H. 5.50, heure centrale,
-compteur de minute à 12 h, petite seconde à 6 h
 
 11
 
 0.632.290.131
+FW98REGUL 16 1/2
+FW98WT
 
 12
 
+16 1/2
+
 Tariffa doganale
+
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.50 mm,
+compteur d’heure à 12 h, minute centrale, petite seconde à 6 h
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.50, heure centrale,
+compteur de minute à 12 h, petite seconde à 6 h
