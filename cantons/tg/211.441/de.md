@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "211.441"
 title: "Verordnung des Regierungsrates über die amtliche Vermessung"
 lang: "de"
-version: "2009-08-07"
-source: "https://www.lexfind.ch/tolv/89653/de"
+version: "2009-08-08"
+source: "https://www.lexfind.ch/tolv/89654/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18092"
 format: "pdf"
 ---
@@ -47,7 +47,11 @@ Minimalanforderungen
 
 Mehranforderungen
 
-1) Fassung gemäss RRV vom 3. August 2009.
+1) Fassung gemäss RRV vom 3. August 2009, in Kraft gesetzt auf den 8. August
+
+2009.
+
+1/2010
 
 1
 
@@ -92,13 +96,17 @@ Grundeigentümer, die ihre Mitwirkung verweigern, haften für die entstehenden M
 1
 Nach dem Anbringen der Grenzzeichen ist den Grundeigentümern eine
 Einsprachefrist von 30 Tagen zu eröffnen, innert welcher sie die Grenzfestsetzung beim Gemeinderat anfechten können.
+1) Fassung gemäss RRV vom 3. August 2009, in Kraft gesetzt auf den 8. August
 
-1) Fassung gemäss RRV vom 3. August 2009.
+2009.
+
 2) Aufgehoben durch RRV zum G über das öffentliche Beschaffungswesen vom
 
 10. Juni 1997 (720.21), in Kraft gesetzt auf den 1. Juli 1997.
 
 2
+
+1/2010
 
 Amtliche Vermessung - RRV
 
@@ -149,6 +157,8 @@ von der jeweiligen Gemeinde bestimmt und entschädigt wird.
 2
 Entscheide der Nomenklaturkommission, die ausserhalb eines Auflageverfahrens ergehen, sind der Gemeinde sowie den Grundeigentümern der
 betroffenen Grundstücke mitzuteilen.
+
+1/2010
 
 Nomenklaturkommission
 
@@ -208,10 +218,13 @@ kann innerhalb der angesetzten Frist beim Gemeinderat Rekurs erhoben
 werden.
 2
 Über Rekurse der Gemeinde entscheidet das Departement.
+1) Fassung gemäss RRV vom 3. August 2009, in Kraft gesetzt auf den 8. August
 
-1) Fassung gemäss RRV vom 3. August 2009.
+2009.
 
 4
+
+1/2010
 
 Amtliche Vermessung - RRV
 
@@ -256,7 +269,11 @@ Nachführung
 von Bauten
 und Anlagen
 
-1) Fassung gemäss RRV vom 3. August 2009.
+1) Fassung gemäss RRV vom 3. August 2009, in Kraft gesetzt auf den 8. August
+
+2009.
+
+1/2010
 
 5
 
@@ -307,6 +324,8 @@ haben sie für daraus entstehende Wiederherstellungskosten aufzukommen.
 
 6
 
+1/2010
+
 Amtliche Vermessung - RRV
 
 211.441
@@ -353,7 +372,11 @@ Bedingungen
 
 nuar 2008.
 
-2) Fassung gemäss RRV vom 3. August 2009.
+2) Fassung gemäss RRV vom 3. August 2009, in Kraft gesetzt auf den 8. August
+
+2009.
+
+1/2010
 
 7
 
@@ -404,18 +427,26 @@ Als anrechenbare Gesamtkosten gelten die Kosten, die bei der vorschriftsgemässe
 § 35
 2)1 Der Kanton übernimmt:
 1. 10 % der Kosten der Vermarkung, sofern sie ausserhalb von Bodenverbesserungen erfolgt;
-2. 55 % der Kosten der Ersterhebung und 20 % der Kosten der Erneuerung im Rahmen der amtlichen Vermessung 93;
-1) Fassung gemäss RRV vom 3. August 2009.
+
+1) Fassung gemäss RRV vom 3. August 2009, in Kraft gesetzt auf den 8. August
+
+2009.
+
 2) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
 
 nuar 2008.
 
 8
 
+1/2010
+
 Amtliche Vermessung - RRV
 
 211.441
 
+2.
+
+55 % der Kosten der Ersterhebung und 20 % der Kosten der Erneuerung im Rahmen der amtlichen Vermessung 93;
 3. 1) je nach Interessenlage bis zu 100 % der Kosten der Ersterhebung und
 der Erneuerung ausserhalb der amtlichen Vermessung 93.
 2
@@ -453,10 +484,15 @@ Mehranforderungen
 Kosten der
 Nachführung
 
-1) Fassung gemäss RRV vom 3. August 2009.
+1) Fassung gemäss RRV vom 3. August 2009, in Kraft gesetzt auf den 8. August
+
+2009.
+
 2) Fassung gemäss RRV vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Ja-
 
 nuar 2008.
+
+1/2010
 
 9
 
@@ -509,9 +545,13 @@ Reproduktionen von Übersichtsplänen sind solange zu erstellen, bis die
 für deren Ablösung erforderlichen Daten aus dem Grunddatensatz zur
 Verfügung stehen.
 
-1) Fassung gemäss RRV vom 3. August 2009.
+1) Fassung gemäss RRV vom 3. August 2009, in Kraft gesetzt auf den 8. August
+
+2009.
 
 10
+
+1/2010
 
 Amtliche Vermessung - RRV
 
@@ -558,7 +598,12 @@ Diese Verordnung tritt auf den 1. Januar 1996 in Kraft.
 
 Inkrafttreten
 
-1) Fassung gemäss RRV vom 3. August 2009.
+1) Fassung gemäss RRV vom 3. August 2009, in Kraft gesetzt auf den 8. August
+
+2009.
+
 2) Aufhebung bisherigen Rechtes, ABl. 1995, Seite 2515.
+
+1/2010
 
 11
