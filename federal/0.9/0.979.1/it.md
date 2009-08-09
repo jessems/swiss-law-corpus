@@ -4,12 +4,13 @@ sr: "0.979.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571"
 title: "Statuto del Fondo monetario internazionale, del 22 luglio 1944 (con All.)"
 lang: "it"
-version: "2004-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571/20040914/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2571_2571_2571-20040914-it-pdf-a.pdf"
+version: "2009-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571/20090810/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2571_2571_2571-20090810-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.979.1
+
 Traduzione1
 
 Statuto
@@ -20,7 +21,7 @@ Approvato dall’Assemblea federale il 4 ottobre 19912
 Firmato e accettato dalla Svizzera il 29 maggio 1992
 Entrato in vigore per la Svizzera il 29 maggio 1992
 
-(Stato 10 maggio 2005)
+(Stato 10 agosto 2009)
 
 I governi in nome dei quali viene firmato il presente accordo convengono quanto
 segue:
@@ -33,13 +34,11 @@ norme del presente statuto, quali sono state adottate in origine e quali risulta
 ii)
 
 Per consentire al Fondo di effettuare le proprie operazioni e transazioni, esso
-tiene un Conto generale e un Conto speciale di prelievo. La qualità di membro del Fondo attribuisce il diritto di partecipazione al Conto speciale di
-prelievo.
+tiene un Conto generale e un Conto speciale di prelievo. La qualità di membro del Fondo attribuisce il diritto di partecipazione al Conto speciale di prelievo.
 
 iii) Le operazioni e le transazioni autorizzate dal presente statuto vengono effettuate attraverso il Conto generale che comprende, in conformità delle norme
 del presente statuto, il Conto delle risorse generali, il Conto speciale dei versamenti e il Conto degli investimenti; tuttavia le operazioni e le transazioni
-concernenti i diritti speciali di prelievo vengono effettuate attraverso il
-Conto speciale di prelievo.
+concernenti i diritti speciali di prelievo vengono effettuate attraverso il Conto speciale di prelievo.
 Art. I
 
 Scopi
@@ -49,27 +48,26 @@ i)
 
 promuovere la cooperazione monetaria internazionale attraverso un’istituzione permanente che mette a disposizione un meccanismo di consultazione e collaborazione per quel che riguarda i problemi monetari internazionali;
 
+ii)
+
+facilitare l’espansione e la crescita equilibrata del commercio internazionale
+e contribuire così ad istaurare e mantenere elevati livelli di occupazione e di
+reddito reale e a sviluppare le risorse produttive di tutti gli Stati membri, obiettivi principali della politica economica;
+
+iii) promuovere la stabilità dei cambi, mantenere tra gli Stati membri dei regimi
+di cambio ordinati ed evitare svalutazioni competitive dei tassi di cambio;
 RU 1992 2571; FF 1991 II 949
 1
-Il testo originale tedesco è pubblicato sotto lo stesso numero nell’ediz. ted. della presente
-Raccolta.
+Dal testo originale inglese.
 2
 RU 1992 2570
 
 1
 
 0.979.1
-ii)
 
 Cooperazione economica e tecnica
 
-facilitare l’espansione e la crescita equilibrata del commercio internazionale
-e contribuire così ad istaurare e mantenere elevati livelli di occupazione e di
-reddito reale e a sviluppare le risorse produttive di tutti gli Stati membri,
-obiettivi principali della politica economica;
-
-iii) promuovere la stabilità dei cambi, mantenere tra gli Stati membri dei regimi
-di cambio ordinati ed evitare svalutazioni competitive dei tassi di cambio;
 iv) aiutare a stabilire un sistema multilaterale di pagamenti relativi alle transazioni correnti tra gli Stati membri e ad eliminare le restrizioni valutarie che
 limitano la crescita del commercio internazionale;
 v)
@@ -104,28 +102,28 @@ delle Nazioni Uniti ed hanno aderito entro il 31 dicembre 1945 figurano nell’a
 A. Le quote degli altri Stati membri sono determinate dal Consiglio dei governatori.
 La sottoscrizione di ogni Stato membro è uguale alla sua quota e è versata integralmente al Fondo presso il depositario appropriato.
 Sezione 2: Revisione delle quote
-a)
 
 2
+
+a)
 
 Ad intervalli massimi di cinque anni, il Consiglio dei governatori effettua
 una revisione generale delle quote degli Stati membri e, qualora lo ritenga
 opportuno, ne propone la modifica. Esso può anche, sempre che lo ritenga
+opportuno, prendere in considerazione, in qualunque altro momento, su richiesta dello Stato interessato, la modifica della sua quota.
 
-Fondo monetario internazionale
-
-0.979.1
-
-opportuno, prendere in considerazione, in qualunque altro momento, su
-richiesta dello Stato interessato, la modifica della sua quota.
 b)
 
 Il Fondo può proporre in qualsiasi momento un aumento delle quote degli
 Stati che erano già membri il 31 agosto 1975, in proporzione alle loro quote
 a questa data, per un ammontare cumulato non superiore a quanto trasferito,
+
+Fondo monetario internazionale
+
+0.979.1
+
 secondo il disposto dell’articolo V, sezione 12, commi f) i) e j) dal Conto
 speciale dei versamenti al Conto delle risorse generali.
-
 c)
 
 Per qualsiasi modifica delle quota è necessaria la maggioranza dell’ottantacinque per cento dei voti complessivi.
@@ -141,18 +139,14 @@ a)
 
 Lo Stato membro, che abbia dato il suo assenso all’aumento della propria
 quota, secondo quanto disposto dalla sezione 2, comma a) del presente articolo, versa al Fondo, entro un lasso di tempo da questo determinato, il venticinque per cento in diritti speciali di prelievo; il Consiglio dei governatori,
-tuttavia, può prescrivere che il versamento venga effettuato, su una base
-identica per tutti gli Stati membri, per intero o parzialmente, in valute di altri
+tuttavia, può prescrivere che il versamento venga effettuato, su una base identica per tutti gli Stati membri, per intero o parzialmente, in valute di altri
 Stati membri specificati dal Fondo, previo il loro consenso, oppure nella
 moneta dello stesso Stato membro. Lo Stato non partecipante versa nelle
 monete di altri Stati membri, specificati dal Fondo, previo il loro consenso,
 la percentuale di aumento che i partecipanti devono versare in diritti speciali
-di prelievo. Lo Stato membro versa il resto dell’aumento della quota in
-moneta propria. Nessun pagamento effettuato da uno Stato membro,
-conformemente a quanto qui disposto, può avere come effetto di portare le
-disponibilità del Fondo nella moneta di uno Stato membro ad un livello
-superiore a quello a partire dal quale sarebbero soggette a provvigioni ai
-sensi dell’articolo V, sezione 8, comma b) numero ii).
+di prelievo. Lo Stato membro versa il resto dell’aumento della quota in moneta propria. Nessun pagamento effettuato da uno Stato membro, conformemente a quanto qui disposto, può avere come effetto di portare le disponibilità del Fondo nella moneta di uno Stato membro ad un livello superiore
+a quello a partire dal quale sarebbero soggette a provvigioni ai sensi
+dell’articolo V, sezione 8, comma b) numero ii).
 
 b)
 
@@ -172,17 +166,16 @@ nuova quota; resta inteso peraltro che, in circostanze eccezionali, il Fondo,
 nell’effettuare un versamento ad uno Stato membro, può ridurre le proprie
 disponibilità in questa valuta ad un livello inferiore alla nuova quota.
 
+d)
+
+È necessaria la maggioranza del settanta per cento dei voti complessivi per
+qualsiasi decisione presa in applicazione del comma a) di cui sopra, fatta eccezione per la determinazione della scadenza e la specificazione delle monete in virtù di questa disposizione.
+
 3
 
 0.979.1
-d)
 
 Cooperazione economica e tecnica
-
-È necessaria la maggioranza del settanta per cento dei voti complessivi per
-qualsiasi decisione presa in applicazione del comma a) di cui sopra, fatta
-eccezione per la determinazione della scadenza e la specificazione delle
-monete in virtù di questa disposizione.
 
 Sezione 4: Sostituzione della valuta con titoli
 Il Fondo accetta da ogni membro, in sostituzione di quell’importo della valuta dello
@@ -204,8 +197,7 @@ forgiare un contesto tale da facilitare lo scambio di beni, servizi e capitali t
 Stati, favorendo una crescita economica equilibrata, e che un obiettivo prioritario è
 quello di garantire il mantenimento delle condizioni di base ordinate, necessarie alla
 stabilità economica e finanziaria, ogni Stato membro si impegna a collaborare con il
-Fondo e con gli altri stati membri per garantire un regime di cambi ordinato e
-promuovere un sistema stabile di tasso di cambio. In particolare ogni Stato membro:
+Fondo e con gli altri stati membri per garantire un regime di cambi ordinato e promuovere un sistema stabile di tasso di cambio. In particolare ogni Stato membro:
 i)
 
 si impegna ad orientare la propria politica economica e finanziaria verso la
@@ -223,35 +215,35 @@ membri; e
 iv) adotta politiche di cambio compatibili con gli impegni previsti nella presente
 sezione.
 Sezione 2: Disposizioni generali sui cambi
-a)
 
 4
 
-Ogni Stato membro notifica al Fondo, entro trenta giorni dalla data del
-secondo emendamento del presente statuto, il regime di cambi che intende
-adottare in osservanza degli impegni di cui alla sezione 1 del presente articolo e notifica immediatamente al Fondo qualsiasi modifica del proprio regime
-di cambi.
+a)
 
-Fondo monetario internazionale
-
-0.979.1
+Ogni Stato membro notifica al Fondo, entro trenta giorni dalla data del secondo emendamento del presente statuto, il regime di cambi che intende adottare in osservanza degli impegni di cui alla sezione 1 del presente articolo
+e notifica immediatamente al Fondo qualsiasi modifica del proprio regime di
+cambi.
 
 b)
 
 Nell’ambito di un sistema monetario internazionale del tipo in vigore il
 primo gennaio 1976, le disposizioni in fatto di cambi possono essere le
 seguenti:
-i) mantenimento da parte di uno Stato membro del valore della sua moneta in termini di diritti speciali di prelievo o di un altro denominatore,
-diverso dall’oro;
+
+Fondo monetario internazionale
+
+0.979.1
+
+i)
+
+mantenimento da parte di uno Stato membro del valore della sua moneta in termini di diritti speciali di prelievo o di un altro denominatore, diverso dall’oro;
 ii) meccanismi di cooperazione, in virtù dei quali gli Stati membri mantengono il valore delle loro monete in riferimento al valore della valuta
 o delle valute degli altri Stati membri; oppure
 iii) altre disposizioni di cambio scelte dallo Stato membro.
-
 c)
 
 Allo scopo di tener conto dell’evoluzione del sistema monetario internazionale, il Fondo può, a maggioranza dell’ottantacinque per cento dei voti complessivi, adottare disposizioni generali di cambio, senza limitare la libertà
-degli Stati membri quanto alla scelta dei regimi di cambi conformi agli
-obiettivi e agli obblighi derivanti dalla sezione 1 del presente articolo.
+degli Stati membri quanto alla scelta dei regimi di cambi conformi agli obiettivi e agli obblighi derivanti dalla sezione 1 del presente articolo.
 
 Sezione 3: Sorveglianza delle politiche di cambio
 a)
@@ -277,20 +269,21 @@ situazione particolare di ogni Stato membro.
 Sezione 4: Parità
 Il Fondo può decidere, alla maggioranza dell’ottantacinque per cento dei voti complessivi, che le condizioni economiche internazionali permettono l’introduzione di
 un sistema generalizzato di cambi basato su parità stabili ma aggiustabili. Il Fondo
-adotta una simile decisione in considerazione della stabilità fondamentale
-dell’economia mondiale e, allo scopo, tiene conto dell’evoluzione dei prezzi e dei
-tassi di crescita economica degli Stati membri. La decisione è presa inoltre alla luce
+adotta una simile decisione in considerazione della stabilità fondamentale dell’economia mondiale e, allo scopo, tiene conto dell’evoluzione dei prezzi e dei tassi
+di crescita economica degli Stati membri. La decisione è presa inoltre alla luce
 dell’evoluzione del sistema monetario internazionale, riferendosi in particolare alle
 fonti di liquidità e, per assicurare l’operazionalità di un sistema di parità, alle disposizioni ai sensi delle quali tanto gli Stati membri con un surplus della bilancia dei
 pagamenti, quanto gli Stati con un deficit della bilancia dei pagamenti debbono
+adottare misure tempestive, efficaci e simmetriche per raggiungere il riequilibrio e,
+tenendo conto dei dispositivi di intervento e di trattamento degli squilibri. Nel pren-
+
 5
 
 0.979.1
 
 Cooperazione economica e tecnica
 
-adottare misure tempestive, efficaci e simmetriche per raggiungere il riequilibrio e,
-tenendo conto dei dispositivi di intervento e di trattamento degli squilibri. Nel prendere una simile decisione, il Fondo notifica agli Stati membri che diventano applicabili le disposizioni dell’allegato C.
+dere una simile decisione, il Fondo notifica agli Stati membri che diventano applicabili le disposizioni dell’allegato C.
 Sezione 5: Pluralità delle monete sul territorio di uno Stato membro
 a)
 
@@ -335,28 +328,24 @@ a)
 
 6
 
-Il Fondo adotta le politiche di impiego delle proprie risorse generali, in
-particolare in materia di accordi stand-by o di dispositivi analoghi e, per
-problemi specifici di bilancia dei pagamenti, può adottare politiche specifiche che aiutino gli Stati membri a superare le difficoltà di riequilibro della
-bilancia dei pagamenti, conformemente alle disposizioni del presente statuto
+Il Fondo adotta le politiche di impiego delle proprie risorse generali, in particolare in materia di accordi stand-by o di dispositivi analoghi e, per problemi specifici di bilancia dei pagamenti, può adottare politiche specifiche
+che aiutino gli Stati membri a superare le difficoltà di riequilibro della bilancia dei pagamenti, conformemente alle disposizioni del presente statuto e che
+consentano di salvaguardare in modo adeguato il carattere temporaneo
+dell’impiego delle risorse generali del Fondo.
 
 Fondo monetario internazionale
 
 0.979.1
 
-e che consentano di salvaguardare in modo adeguato il carattere temporaneo
-dell’impiego delle risorse generali del Fondo.
 b)
 
 Ogni Stato membro è autorizzato a comperare dal Fondo le valute di altri
-Stati membri contro un importo equivalente nella propria moneta alle
-seguenti condizioni:
+Stati membri contro un importo equivalente nella propria moneta alle seguenti condizioni:
 i) l’utilizzazione delle risorse del Fondo da parte dello Stato membro sia
 conforme alle disposizioni del presente statuto e alle politiche adottate
 ai sensi di questi disposizioni;
 ii) lo Stato membro dichiari necessario l’acquisto a causa della situazione
-della sua bilancia dei pagamenti, delle sue riserve o dell’andamento
-delle sue riserve;
+della sua bilancia dei pagamenti, delle sue riserve o dell’andamento delle sue riserve;
 iii) l’acquisto proposto venga effettuato entro la quota di riserva oppure
 non abbia l’effetto di accrescere le disponibilità del Fondo nella valuta
 dello Stato membro acquirente a più del duecento per cento della sua
@@ -379,33 +368,29 @@ Fondo tiene conto, in consultazione con gli Stati membri, della situazione
 della bilancia dei pagamenti e delle riserve degli Stati membri e degli sviluppi sul mercato dei cambi come pure dell’auspicabilità di giungere col
 tempo a posizioni equilibrate presso il Fondo; resta inteso che, se un membro dichiara che si propone di acquistare la valuta di un altro Stato membro
 perché desidera ottenere un importo equivalente della propria valuta offerto
-dall’altro Stato membro, è autorizzato ad acquistare la moneta dell’altro
-Stato membro a meno che il Fondo non abbia notificato, ai sensi della
-sezione 3 dell’articolo VII, che le sue disponibilità della valuta domanda
-sono divenute scarse.
+dall’altro Stato membro, è autorizzato ad acquistare la moneta dell’altro Stato membro a meno che il Fondo non abbia notificato, ai sensi della sezione 3
+dell’articolo VII, che le sue disponibilità della valuta domanda sono divenute
+scarse.
 
 e)
 
 i)
-
-ii)
 
 ogni Stato membro garantisce che le disponibilità nella propria moneta
 acquistate presso il Fondo sono averi in una valuta convertibile di fatto
 o che possono essere scambiati al momento dell’acquisto in una valuta
 convertibile di fatto di sua scelta, a un tasso di cambio tra le due valute
 equivalente al tasso di cambio applicabile tra di loro sulla base dell’articolo XIX, sezione 7, comma a);
-ogni Stato membro, la cui moneta è acquistata dal Fondo oppure è ricevuta in cambio di una valuta acquistata dal Fondo, collabora con il Fondo e con altri Stati membri per rendere possibile lo scambio delle suddette disponibilità nella propria moneta, al momento dell’acquisto,
+ii) ogni Stato membro, la cui moneta è acquistata dal Fondo oppure è ricevuta in cambio di una valuta acquistata dal Fondo, collabora con il Fondo e con altri Stati membri per rendere possibile lo scambio delle suddette disponibilità nella propria moneta, al momento dell’acquisto,
 contro le monete convertibili di fatto di altri Stati membri;
-7
+iii) lo scambio, di cui al comma i) precedente, di una valuta che non è convertibile di fatto è effettuato dallo Stato membro di cui si acquista la va7
 
 0.979.1
 
 Cooperazione economica e tecnica
 
-iii) lo scambio, di cui al comma i) precedente, di una valuta che non è convertibile di fatto è effettuato dallo Stato membro di cui si acquista la
-valuta, a meno che lo Stato membro e l’altro Stato membro acquirente
-non abbiano convenuto un’altra procedura;
+luta, a meno che lo Stato membro e l’altro Stato membro acquirente non
+abbiano convenuto un’altra procedura;
 iv) uno Stato membro che acquista al Fondo la valuta convertibile di fatto
 di un altro Stato membro e che desidera scambiarla al momento dell’acquisto contro un’altra valuta convertibile di fatto procede allo scambio
 con altro Stato membro, se questo gliene presenta richiesta. Lo scambio
@@ -454,15 +439,15 @@ numero ii).
 c)
 
 Le valute fornite o accettate dal Fondo ai sensi della presente sezione sono
-scelte in conformità delle politiche che accolgono i principi enunciati al
+scelte in conformità delle politiche che accolgono i principi enunciati al presente articolo, sezione 3, comma d) o alla sezione 7, comma i). Il Fondo può
+prender parte alle transazioni di cui alla presente sezione solo a condizione
 
 Fondo monetario internazionale
 
 0.979.1
 
-presente articolo, sezione 3, comma d) o alla sezione 7, comma i). Il Fondo
-può prender parte alle transazioni di cui alla presente sezione solo a condizione che lo Stato membro la cui valuta è fornita o accettata acconsenta a
-questo impegno della sua valuta.
+che lo Stato membro la cui valuta è fornita o accettata acconsenta a questo
+impegno della sua valuta.
 Sezione 7: Riacquisto da parte di uno Stato membro delle disponibilità
 nella propria moneta detenute dal Fondo
 a)
@@ -476,20 +461,17 @@ Lo Stato membro che ha effettuato un acquisto ai sensi del presente articolo,
 sezione 3, comma b), quando la sua bilancia dei pagamenti e la posizione di
 riserva migliorano, deve normalmente riacquistare le disponibilità del Fondo
 nella propria moneta derivanti dall’acquisto e soggette a provvigione ai sensi
-del presente articolo, sezione 8, comma b). Deve riacquistare queste disponibilità se il Fondo, in conformità della politica di riacquisto adottata e
-previa consultazione dello Stato membro, dichiara che esso deve riacquistare
+del presente articolo, sezione 8, comma b). Deve riacquistare queste disponibilità se il Fondo, in conformità della politica di riacquisto adottata e previa consultazione dello Stato membro, dichiara che esso deve riacquistare
 queste disponibilità per l’avvenuto miglioramento della bilancia dei pagamenti e delle sue riserve.
 
 c)
 
 Lo Stato membro che ha effettuato un acquisto ai sensi del presente articolo,
-sezione 3, deve riacquistare, entro cinque anni dalla data di acquisto, le
-disponibilità del Fondo nella propria moneta, soggette a provvigione ai sensi
+sezione 3, deve riacquistare, entro cinque anni dalla data di acquisto, le disponibilità del Fondo nella propria moneta, soggette a provvigione ai sensi
 del presente articolo, sezione 8, comma b). Il Fondo può prescrivere che lo
 Stato membro effettui il riacquisto frazionato nel periodo compreso fra tre e
-cinque anni dalla data di acquisto. Il Fondo può, a maggioranza dell’ottantacinque per cento dei voti complessivi, modificare la durata dei periodi di
-riacquisto prevista al presente comma c), ma il periodo fissato si applica a
-tutti gli Stati membri.
+cinque anni dalla data di acquisto. Il Fondo può, a maggioranza dell’ottantacinque per cento dei voti complessivi, modificare la durata dei periodi di riacquisto prevista al presente comma c), ma il periodo fissato si applica a tutti
+gli Stati membri.
 
 d)
 
@@ -505,23 +487,21 @@ provvigione ai sensi del presente articolo, sezione 8, comma b) numero ii).
 
 f)
 
-Una decisione che, nell’ambito di una politica relativa all’impiego delle
-risorse generali del Fondo, prescriva un periodo di riacquisto ai sensi del
-presente articolo, commi c) o d) inferiore a quello in vigore secondo questa
-politica, si applica solo alle disponibilità acquisite dal Fondo in data successiva all’entrata in vigore di tale decisione.
+Una decisione che, nell’ambito di una politica relativa all’impiego delle risorse generali del Fondo, prescriva un periodo di riacquisto ai sensi del presente articolo, commi c) o d) inferiore a quello in vigore secondo questa politica, si applica solo alle disponibilità acquisite dal Fondo in data successiva
+all’entrata in vigore di tale decisione.
 
 g)
 
 Il Fondo può, a richiesta di uno Stato membro, differire la data di esecuzione
 dell’obbligo di riacquisto ma non oltre il periodo massimo prescritto ai
-commi c) o d) del presente articolo, o in seguito a politiche adottate dal Fon9
+commi c) o d) del presente articolo, o in seguito a politiche adottate dal Fondo ai sensi del presente articolo, comma e), a meno che il Fondo non decida,
+a maggioranza del settanta per cento dei voti complessivi, che un periodo più
+9
 
 0.979.1
 
 Cooperazione economica e tecnica
 
-do ai sensi del presente articolo, comma e), a meno che il Fondo non decida,
-a maggioranza del settanta per cento dei voti complessivi, che un periodo più
 lungo, compatibile con l’impiego temporaneo delle risorse generali del Fondo, si giustifichi in ragione delle eccezionali difficoltà che causerebbe allo
 Stato membro l’esecuzione dell’obbligo di riacquisto entro i termini impartiti.
 
@@ -554,9 +534,7 @@ i)
 
 Se la valuta di uno Stato membro indicata dal Fondo in conformità del
 presente articolo, comma i) non è una moneta convertibile di fatto, questo Stato membro garantisce che lo Stato membro che procede al riacquisto può ottenerla, al momento del riacquisto, contro una moneta
-convertibile di fatto scelta dallo Stato membro la cui moneta è stata
-indicata. Lo scambio di monete ai sensi della presente disposizione si
-effettua ad un tasso di cambio tra le due monete che equivale al tasso di
+convertibile di fatto scelta dallo Stato membro la cui moneta è stata indicata. Lo scambio di monete ai sensi della presente disposizione si effettua ad un tasso di cambio tra le due monete che equivale al tasso di
 cambio applicabile tra di loro sulla base dell’articolo XIX, sezione 7,
 comma a).
 ii) Gli Stati membri, le cui monete sono indicate dal Fondo ai fini del riacquisto, collaborano con il Fondo e con altri Stati membri per permettere
@@ -566,19 +544,16 @@ fatto di altri Stati membri.
 iii) Lo scambio ai sensi del presente comma j), numero i) si effettua con lo
 Stato membro la cui moneta è indicata a meno che quest’ultimo e lo
 Stato membro che procede al riacquisto non concordino un’altra procedura.
+iv) Se uno Stato membro che procede al riacquisto desidera ottenere, al
+momento del riacquisto, la moneta convertibile di fatto di un altro Stato
+membro indicata dal Fondo ai sensi del precedente comma i), deve, se
+lo chiede un terzo Stato membro, ottenere dall’altro Stato membro questa valuta in cambio di una valuta convertibile di fatto, al tasso di cambio di cui al precedente comma j) numero i). Il Fondo può adottare disposizioni relative alla moneta convertibile di fatto da fornire in uno
+scambio.
 
 Fondo monetario internazionale
 
 0.979.1
 
-iv) Se uno Stato membro che procede al riacquisto desidera ottenere, al
-momento del riacquisto, la moneta convertibile di fatto di un altro Stato
-membro indicata dal Fondo ai sensi del precedente comma i), deve, se
-lo chiede un terzo Stato membro, ottenere dall’altro Stato membro
-questa valuta in cambio di una valuta convertibile di fatto, al tasso di
-cambio di cui al precedente comma j) numero i). Il Fondo può adottare
-disposizioni relative alla moneta convertibile di fatto da fornire in uno
-scambio.
 Sezione 8: Provvigioni
 a)
 
@@ -596,8 +571,7 @@ riserva una provvigione inferiore a quella sulle altre quote. La provvigione per
 0,5 per cento.
 Il Fondo può decidere di percepire una provvigione sugli accordi
 stand-by o altri accordi analoghi. Il Fondo può decidere che la provvigione dovuta su un accordo stand-by possa essere compensata dalla
-provvigione riscossa ai sensi del numero i) precedente sugli acquisti
-effettuati nell’ambito dell’accordo summenzionato.
+provvigione riscossa ai sensi del numero i) precedente sugli acquisti effettuati nell’ambito dell’accordo summenzionato.
 
 Il Fondo percepisce provvigioni sulla media dei saldi quotidiani nelle valute
 degli Stati membri depositati sul Conto delle riserve generali, nella misura in
@@ -626,43 +600,39 @@ cento dei voti complessivi.
 e)
 
 Uno Stato membro paga tutte le provvigioni in diritti speciali di prelievo;
-resta inteso che, in circostanze eccezionali, il Fondo può autorizzare uno
-Stato membro a pagare le provvigioni in valute di altri Stati membri indicate
-dal Fondo stesso, previa consultazione con gli Stati membri interessati, o
+resta inteso che, in circostanze eccezionali, il Fondo può autorizzare uno Stato membro a pagare le provvigioni in valute di altri Stati membri indicate dal
+Fondo stesso, previa consultazione con gli Stati membri interessati, o nella
+sua moneta. Le disponibilità del Fondo nella valuta dello Stato membro non
+devono superare, a seguito dei versamenti effettuati da altri Stati membri in
+virtù della presente disposizione, il livello a partire dal quale sono soggette a
+provvigione secondo il disposto del precedente comma b) numero ii).
+
+Sezione 9: Remunerazione
+a)
+
+Il Fondo corrisponde una remunerazione sull’ammontare costituito dall’eccedenza della percentuale della quota di uno Stato membro, determinato se-
+
 11
 
 0.979.1
 
 Cooperazione economica e tecnica
 
-nella sua moneta. Le disponibilità del Fondo nella valuta dello Stato membro
-non devono superare, a seguito dei versamenti effettuati da altri Stati membri
-in virtù della presente disposizione, il livello a partire dal quale sono soggette a provvigione secondo il disposto del precedente comma b) numero ii).
-Sezione 9: Remunerazione
-
-12
-
-a)
-
-Il Fondo corrisponde una remunerazione sull’ammontare costituito dall’eccedenza della percentuale della quota di uno Stato membro, determinato
-secondo il comma b) o il comma c) precedente, in rapporto alla media dei
-saldi quotidiani delle disponibilità del Fondo nella valuta dello Stato membro depositato sul Conto delle risorse generali, diversi dalle disponibilità
-derivanti da acquisti effettuati nell’ambito di una politica che è stata oggetto
-di esclusione ai sensi dell’articolo XXX, comma c). Il tasso di remunerazione, fissato dal Fondo a maggioranza del settanta per cento dei voti complessivi, è uniforme per tutti gli Stati membri e non deve essere superiore al tasso d’interesse di cui all’articolo XX, sezione 3 né inferiore ai quattro quinti
-di questo tasso. Nel fissare il tasso di remunerazione, il Fondo tiene conto
-dei tassi delle provvigioni riscosse ai sensi dell’articolo V, sezione 8, comma
-b).
-
+condo il comma b) o il comma c) precedente, in rapporto alla media dei saldi
+quotidiani delle disponibilità del Fondo nella valuta dello Stato membro depositato sul Conto delle risorse generali, diversi dalle disponibilità derivanti
+da acquisti effettuati nell’ambito di una politica che è stata oggetto di esclusione ai sensi dell’articolo XXX, comma c). Il tasso di remunerazione, fissato dal Fondo a maggioranza del settanta per cento dei voti complessivi, è uniforme per tutti gli Stati membri e non deve essere superiore al tasso
+d’interesse di cui all’articolo XX, sezione 3 né inferiore ai quattro quinti di
+questo tasso. Nel fissare il tasso di remunerazione, il Fondo tiene conto dei
+tassi delle provvigioni riscosse ai sensi dell’articolo V, sezione 8, comma b).
 b)
 
 La percentuale della quota applicabile ai fini del precedente comma a) è:
 i) per ogni Stato che aveva aderito al Fondo prima del secondo emendamento del presente statuto, una percentuale della quota corrispondente
 al settantacinque per cento della quota alla data del secondo emendamento del presente statuto; per ogni Stato che ha aderito al Fondo dopo
 il secondo emendamento del presente statuto, una percentuale della
-quota calcolata dividendo il totale degli importi corrispondenti alle
-percentuali delle quote che si applicano agli altri Stati membri alla data
-alla quale lo Stato ha aderito al Fondo, per il totale delle quote degli
-altri Stati membri alla stessa data; più
+quota calcolata dividendo il totale degli importi corrispondenti alle percentuali delle quote che si applicano agli altri Stati membri alla data alla
+quale lo Stato ha aderito al Fondo, per il totale delle quote degli altri
+Stati membri alla stessa data; più
 ii) gli importi versati al Fondo, dalla data applicabile ai sensi del precedente numero i), in moneta o in diritti speciali di prelievo, in conformità
 dell’articolo III, sezione 3, comma a); meno
 iii) gli importi ricevuti dal Fondo, dalla data applicabile ai sensi del precedente numero i), in moneta o in diritti speciali di prelievo, in conformità
@@ -670,8 +640,8 @@ dell’articolo III, sezione 3, comma a).
 
 c)
 
-A maggioranza del settanta per cento dei voti complessivi, il Fondo può
-aumentare l’ultima percentuale della quota applicabile ad ogni Stato membro, ai fini del precedente comma a), portandolo a:
+A maggioranza del settanta per cento dei voti complessivi, il Fondo può aumentare l’ultima percentuale della quota applicabile ad ogni Stato membro,
+ai fini del precedente comma a), portandolo a:
 i) una percentuale non superiore al cento per cento, che viene determinata
 per ogni Stato membro sulla base di criteri uguali per tutti gli Stati
 membri, oppure
@@ -683,11 +653,10 @@ La remunerazione è corrisposta in diritti speciali di prelievo, fatta salva la
 facoltà del Fondo o dello Stato membro di decidere che il pagamento
 avvenga nella valuta di questo.
 
-Fondo monetario internazionale
-
-0.979.1
-
 Sezione 10: Computo
+
+12
+
 a)
 
 Il valore degli attivi del Fondo depositati sul Conto generale è espresso in
@@ -696,10 +665,13 @@ diritti speciali di prelievo.
 b)
 
 Tutti i computi relativi alle valute degli Stati membri ai fini dell’applicazione delle disposizioni del presente statuto, diverse da quelle dell’articolo
-IV e dell’allegato C, si effettuano ai tassi ai quali il Fondo contabilizza
-queste valute ai sensi della sezione 11 del presente articolo.
+IV e dell’allegato C, si effettuano ai tassi ai quali il Fondo contabilizza queste valute ai sensi della sezione 11 del presente articolo.
+
+Fondo monetario internazionale
 
 c)
+
+0.979.1
 
 Nei calcoli destinati a determinare, ai fini dell’applicazione delle disposizioni del presente statuto, gli importi di valuta rispetto alla quota non viene
 computata la valuta depositata sul Conto speciale dei versamenti e sul Conto
@@ -709,9 +681,7 @@ Sezione 11: Mantenimento del valore
 a)
 
 Il valore delle valute degli Stati membri depositate sul Conto delle risorse
-generali è mantenuta costante in termini di diritti speciali di prelievo in
-conformità dei tassi di cambio ai sensi dell’articolo XIX, sezione 7, comma
-a).
+generali è mantenuta costante in termini di diritti speciali di prelievo in conformità dei tassi di cambio ai sensi dell’articolo XIX, sezione 7, comma a).
 
 b)
 
@@ -729,8 +699,7 @@ a)
 
 Nelle politiche e decisioni che adotta in applicazione delle disposizioni della
 presente sezione, il Fondo tiene debito conto degli obiettivi enunciati
-all’articolo VIII, sezione 7 e dell’obiettivo che consiste nell’evitare di
-influenzare il prezzo sul mercato dell’oro o di stabilirne un prezzo fisso.
+all’articolo VIII, sezione 7 e dell’obiettivo che consiste nell’evitare di influenzare il prezzo sul mercato dell’oro o di stabilirne un prezzo fisso.
 
 b)
 
@@ -742,31 +711,29 @@ Il Fondo può vendere oro contro valuta di uno Stato membro, previa consultazion
 venduto; resta inteso che la vendita non deve produrre l’effetto, senza
 l’assenso dello Stato in questione, di portare le disponibilità del Fondo nella
 valuta dello Stato membro depositato sul Conto delle risorse generali, oltre il
-livello a partire dal quale esse sono soggette a provvigione ai sensi del
-presente articolo, sezione 8, comma b) numero ii); resta inteso inoltre che, a
-richiesta dello Stato membro, il Fondo scambia, al momento della vendita, la
+livello a partire dal quale esse sono soggette a provvigione ai sensi del presente articolo, sezione 8, comma b) numero ii); resta inteso inoltre che, a richiesta dello Stato membro, il Fondo scambia, al momento della vendita, la
 valuta ricevuta con la valuta di un altro Stato membro, in proporzioni atte a
 evitare di superare tale livello. Lo scambio di una valuta contro la valuta di
 un altro Stato membro ha luogo previa consultazione di questo e non deve
-13
-
-0.979.1
-
-Cooperazione economica e tecnica
-
 produrre l’effetto di portare le disponibilità del Fondo nella valuta dello Stato membro oltre il livello a partire dal quale esse sono soggette a provvigione ai sensi dei presente articolo, sezione 8, comma b) numero ii). Il Fondo
 adotta politiche e procedure relative agli scambi che tengono conto dei principi applicati ai sensi del presente articolo, sezione 7, comma i). Le vendite
 ad uno Stato membro ai sensi della presente disposizione avvengono ad un
 prezzo convenuto, per ogni transazione, sulla base dei prezzi di mercato.
 
-14
-
 d)
 
 Il Fondo può accettare in pagamento dagli Stati membri oro al posto di diritti
-speciali di prelievo o di valuta per tutte le operazioni o transazioni autorizzate dal presente statuto. I pagamenti ricevuti dal Fondo ai sensi della presente
+speciali di prelievo o di valuta per tutte le operazioni o transazioni autorizza13
+
+0.979.1
+
+Cooperazione economica e tecnica
+
+te dal presente statuto. I pagamenti ricevuti dal Fondo ai sensi della presente
 disposizione avvengono ad un prezzo convenuto, per ogni transazione, sulla
 base dei prezzi di mercato.
+
+14
 
 e)
 
@@ -779,9 +746,10 @@ di sviluppo che accetta di acquistarlo quel quantitativo di oro che, se venduto
 conformemente al precedente comma c), avrebbe procurato la plusvalenza
 che gli si sarebbe potuta distribuire ai sensi del seguente comma f) numero
 iii). L’oro, destinato ai sensi della presente disposizione ad uno Stato membro dichiarato decaduto dal diritto di utilizzare le risorse generali del Fondo
-in conformità della sezione 5 del presente articolo, gli è venduto quando
-viene reintegrato nel suo diritto, a meno che il Fondo non decida di venderglielo prima. La vendita di oro ad uno Stato membro ai sensi delle disposizioni del presente comma e) si effettua scambiando la sua moneta a un prezzo equivalente al momento della vendita, a un diritto speciale di prelievo per
-0,888 671 grammi di oro fino.
+in conformità della sezione 5 del presente articolo, gli è venduto quando viene reintegrato nel suo diritto, a meno che il Fondo non decida di venderglielo
+prima. La vendita di oro ad uno Stato membro ai sensi delle disposizioni del
+presente comma e) si effettua scambiando la sua moneta a un prezzo equivalente al momento della vendita, a un diritto speciale di prelievo per 0,888
+671 grammi di oro fino.
 
 f)
 
@@ -798,24 +766,22 @@ ii) per operazioni e transazioni non autorizzate da altre disposizioni del
 presente statuto ma compatibili con gli scopi del Fondo. Un aiuto ai fini
 della bilancia dei pagamenti può essere accordato a condizioni speciali,
 ai sensi del presente numero ii), agli Stati membri in via di sviluppo che
-si trovino in situazione difficile, al riguardo, il Fondo tiene conto del
-livello del reddito pro capite;
+si trovino in situazione difficile, al riguardo, il Fondo tiene conto del livello del reddito pro capite;
+iii) per distribuzioni agli Stati membri in via di sviluppo, che erano tali alla
+data del 31 agosto 1975, in proporzione alle loro quote a quella data, di
+qualsiasi parte degli attivi che il Fondo decida di impiegare ai fini del
+precedente numero ii) corrispondente alla percentuale costituita, alla data della distribuzione, dalla quota di ciascuno Stato membro in via di
+sviluppo sul totale delle quote di tutti gli Stati membri a tale data; resta
+inteso che la distribuzione ai sensi della presente disposizione ad uno
+Stato membro che è stato dichiarato decaduto dal diritto di utilizzare le
+risorse generali del Fondo in conformità della sezione 5 del presente ar-
 
 Fondo monetario internazionale
 
 0.979.1
 
-iii) per distribuzioni agli Stati membri in via di sviluppo, che erano tali alla
-data del 31 agosto 1975, in proporzione alle loro quote a quella data, di
-qualsiasi parte degli attivi che il Fondo decida di impiegare ai fini del
-precedente numero ii) corrispondente alla percentuale costituita, alla
-data della distribuzione, dalla quota di ciascuno Stato membro in via di
-sviluppo sul totale delle quote di tutti gli Stati membri a tale data; resta
-inteso che la distribuzione ai sensi della presente disposizione ad uno
-Stato membro che è stato dichiarato decaduto dal diritto di utilizzare le
-risorse generali del Fondo in conformità della sezione 5 del presente
-articolo, è effettuata quando viene reintegrato nel suddetto diritto, a
-meno che il Fondo non decida di procedere prima alla distribuzione.
+ticolo, è effettuata quando viene reintegrato nel suddetto diritto, a meno
+che il Fondo non decida di procedere prima alla distribuzione.
 Le decisioni relative all’impiego degli attivi ai sensi del precedente numero
 i) sono adottate a maggioranza del settanta per cento dei voti complessivi
 mentre le decisioni ai sensi dei precedenti punti ii) e iii) sono adottate a
@@ -830,11 +796,9 @@ delle disposizioni dell’articolo XII, sezione 6, comma f).
 h)
 
 Finché gli attivi del Conto speciale dei versamenti non sono stati impiegati
-come previsto dal precedente comma f), il Fondo può investire le valute
-degli Stati membri depositate su tale conto in obbligazioni negoziabili emesse da questi Stati membri o in obbligazioni negoziabili emesse da organizzazioni finanziarie internazionali. Il reddito derivante da questi investimenti e
-l’interesse percepito ai sensi del precedente comma f), numero ii) sono
-versati sul Conto speciale dei versamenti. Nessun investimento può essere
-effettuato senza l’assenso degli Stati membri di cui si utilizza la valuta per
+come previsto dal precedente comma f), il Fondo può investire le valute degli Stati membri depositate su tale conto in obbligazioni negoziabili emesse
+da questi Stati membri o in obbligazioni negoziabili emesse da organizzazioni finanziarie internazionali. Il reddito derivante da questi investimenti e
+l’interesse percepito ai sensi del precedente comma f), numero ii) sono versati sul Conto speciale dei versamenti. Nessun investimento può essere effettuato senza l’assenso degli Stati membri di cui si utilizza la valuta per
 l’investimento. Il Fondo investe solo in obbligazioni denominate in diritti
 speciali di prelievo o nella valuta utilizzata per l’investimento.
 
@@ -858,12 +822,6 @@ immediato in operazioni e transazioni. A maggioranza del settanta per cento
 dei voti complessivi il Fondo adotta norme e regolamenti relativi alla
 amministrazione del Conto speciale dei versamenti.
 
-15
-
-0.979.1
-
-Cooperazione economica e tecnica
-
 Art. VI
 
 Trasferimenti di capitali
@@ -878,8 +836,12 @@ esercitare opportuni controlli per impedire tale uso delle proprie risorse. Se,
 dopo aver ricevuto tale invito, lo Stato membro non esercita adeguati
 controlli, il Fondo può dichiararlo decaduto dal diritto di usare le proprie
 risorse.
+15
 
+0.979.1
 b)
+
+Cooperazione economica e tecnica
 
 Nessun disposto nella presente sezione è considerato come avente l’effetto di:
 i) impedire l’uso delle risorse generali del Fondo per operazioni di capitale per un valore ragionevole, che siano indispensabili per l’espansione
@@ -909,20 +871,13 @@ Stato membro depositate sul Conto delle risorse generali, di cui necessiti per l
 transazioni, può prendere l’una o l’altra delle seguenti misure, o entrambe:
 i)
 
-16
-
 può proporre allo Stato membro di accordargli un prestito nella sua valuta,
 secondo termini e condizioni da concordare tra loro, oppure può prendere in
 prestito tale valuta, con il consenso dello Stato membro interessato, da
 qualche altra fonte, all’interno o all’esterno del territorio di questo; tuttavia,
-nessuno Stato membro è tenuto ad accordare al Fondo tali prestiti né a
-consentire che il Fondo prenda in prestito la sua valuta da un’altra fonte;
-
-Fondo monetario internazionale
+nessuno Stato membro è tenuto ad accordare al Fondo tali prestiti né a consentire che il Fondo prenda in prestito la sua valuta da un’altra fonte;
 
 ii)
-
-0.979.1
 
 può esigere che lo Stato membro, se è partecipante, gli venda valuta in cambio di diritti speciali di prelievo depositati sul Conto delle risorse generali,
 con riserva dell’applicazione delle disposizioni dell’articolo XIX, sezione 4.
@@ -933,6 +888,13 @@ Sezione 2: Scarsità generale di una valuta
 Qualora il Fondo constati la tendenza di una valuta a divenire in genere scarsa, può
 informarne gli Stati membri e pubblicare una relazione che spieghi le cause di tale
 scarsezza e presenti raccomandazioni intese a porvi fine. Alla stesura di tale relazione partecipa un rappresentante dello Stato membro la cui moneta è in causa.
+
+16
+
+Fondo monetario internazionale
+
+0.979.1
+
 Sezione 3: Disponibilità del Fondo in una valuta scarsa
 a)
 
@@ -958,8 +920,7 @@ appena le circostanze lo consentano.
 
 c)
 
-L’autorizzazione di cui al precedente comma b) decade quando il Fondo
-dichiari ufficialmente che la valuta in questione non è più scarsa.
+L’autorizzazione di cui al precedente comma b) decade quando il Fondo dichiari ufficialmente che la valuta in questione non è più scarsa.
 
 Sezione 4: Applicazione delle restrizioni
 Ciascuno Stato membro che, in conformità delle disposizioni del presente articolo,
@@ -970,13 +931,6 @@ Sezione 5: Effetti di altri accordi internazionali sulle restrizioni di cambio
 Gli Stati membri accettano di non appellarsi ad obblighi previsti in impegni, stipulati
 nei confronti di altri Stati membri in epoca precedente al presente statuto, secondo
 modalità tali da ostacolare l’attuazione delle disposizioni del presente articolo.
-
-17
-
-0.979.1
-
-Cooperazione economica e tecnica
-
 Art. VIII
 
 Obblighi generali degli Stati membri
@@ -988,10 +942,14 @@ Sezione 2: Non ricorso a restrizioni in materia di pagamenti correnti
 a)
 
 Fatte salve le disposizioni dell’articolo VII, sezione 3, comma b) e dell’articolo XIV, sezione 2, nessuno Stato membro impone, senza l’approvazione
-del Fondo, restrizioni dei pagamenti e trasferimenti inerenti a transazioni
-internazionali correnti.
+del Fondo, restrizioni dei pagamenti e trasferimenti inerenti a transazioni internazionali correnti.
 
+17
+
+0.979.1
 b)
+
+Cooperazione economica e tecnica
 
 I contratti di cambio riguardanti la valuta di uno Stato membro che risultino
 contrari alla regolamentazione dei cambi in esso vigenti o introdotti in conformità del presente statuto, non sono esecutivi sul territorio degli altri Stati
@@ -1013,35 +971,35 @@ Sezione 4: Convertibilità delle disponibilità detenute da altri Stati membri
 a)
 
 Ciascuno Stato membro è tenuto ad acquistare le disponibilità nella propria
-moneta detenute da un altro Stato membro se questo, sollecitandone
-l’acquisto, si appelli ai seguenti motivi:
+moneta detenute da un altro Stato membro se questo, sollecitandone l’acquisto, si appelli ai seguenti motivi:
 i) tali disponibilità siano state acquisite di recente mediante transazioni
 correnti; oppure
 ii) ne sia necessaria la conversione per pagamenti relativi a transazioni
 correnti.
-Lo Stato membro acquirente ha la facoltà di pagare in diritti speciali di
-prelievo, fatte salve le disposizioni dell’articolo XIX, sezione 4, o nella valuta dello Stato membro richiedente.
-
-18
-
-Fondo monetario internazionale
+Lo Stato membro acquirente ha la facoltà di pagare in diritti speciali di prelievo, fatte salve le disposizioni dell’articolo XIX, sezione 4, o nella valuta
+dello Stato membro richiedente.
 
 b)
 
-0.979.1
+18
 
 L’obbligo previsto al precedente comma a) non si applica qualora:
-i) si sia ridotta la convertibilità delle disponibilità in conformità del
-presente articolo, sezione 2, o dell’articolo VI, sezione 3, oppure
+i) si sia ridotta la convertibilità delle disponibilità in conformità del presente articolo, sezione 2, o dell’articolo VI, sezione 3, oppure
 ii) le disponibilità si siano accumulate in seguito a transazioni effettuate
-prima dell’abrogazione, da parte di uno Stato membro, di restrizioni
-tenute in vigore o introdotte in conformità dell’articolo XIV, sezione 2,
+prima dell’abrogazione, da parte di uno Stato membro, di restrizioni tenute in vigore o introdotte in conformità dell’articolo XIV, sezione 2,
 oppure
 iii) le disponibilità siano state acquisite violando la regolamentazione dei
 cambi dello Stato membro invitato ad acquistarle, oppure
 iv) sia stata dichiarata scarsa, in conformità dell’articolo VII, sezione 3,
 comma a), la valuta dello Stato membro che sollecita l’acquisto, oppure
-v) lo Stato membro invitato ad effettuare l’acquisto non abbia il diritto, per
+
+Fondo monetario internazionale
+
+v)
+
+0.979.1
+
+lo Stato membro invitato ad effettuare l’acquisto non abbia il diritto, per
 qualsiasi motivo, di acquistare dal Fondo la valuta di altri Stati membri
 in cambio della propria.
 
@@ -1066,43 +1024,37 @@ viii) reddito nazionale;
 ix) indici dei prezzi, cioè dei prezzi delle merci all’ingrosso e al minuto e
 dei prezzi all’importazione e all’esportazione;
 x) corsi di acquisto e di vendita delle valute estere;
-xi) regolamentazione dei cambi, cioè indicazione integrale delle regole
-vigenti al momento dell’ammissione dello Stato membro al Fondo e
-precisazione particolareggiata delle modifiche successive, man mano
-che vengano adottate;
+xi) regolamentazione dei cambi, cioè indicazione integrale delle regole vigenti al momento dell’ammissione dello Stato membro al Fondo e precisazione particolareggiata delle modifiche successive, man mano che
+vengano adottate;
+xii) qualora vigano accordi ufficiali di clearing, indicazione particolareggiata degli importi in corso di compensazione a titolo di regolamento di
+operazioni commerciali e finanziarie, nonché dei lassi di tempo durante
+i quali gli arretrati siano rimasti non pagati.
 
+b)
+
+Nel sollecitare queste informazioni, il Fondo tiene conto dei limiti in cui lo
+Stato membro possa fornire i dati richiesti. Gli Stati membri non sono tenuti
+a dare precisazioni tali da divulgare gli affari di singole persone o società.
+Nondimeno gli Stati membri si impegnano a trasmettere le informazioni richieste con la massima minuziosità e precisione, evitando quanto più possibile di fornire semplici stime.
+
+c)
+
+Il Fondo può prendere disposizioni al fine di ottenere, in accordo con gli Stati membri, informazioni complementari; esso funge da centro di raccolta e di
 19
 
 0.979.1
 
 Cooperazione economica e tecnica
 
-xii) qualora vigano accordi ufficiali di clearing, indicazione particolareggiata degli importi in corso di compensazione a titolo di regolamento di
-operazioni commerciali e finanziarie, nonché dei lassi di tempo durante
-i quali gli arretrati siano rimasti non pagati.
-b)
-
-Nel sollecitare queste informazioni, il Fondo tiene conto dei limiti in cui lo
-Stato membro possa fornire i dati richiesti. Gli Stati membri non sono tenuti
-a dare precisazioni tali da divulgare gli affari di singole persone o società.
-Nondimeno gli Stati membri si impegnano a trasmettere le informazioni
-richieste con la massima minuziosità e precisione, evitando quanto più possibile di fornire semplici stime.
-
-c)
-
-Il Fondo può prendere disposizioni al fine di ottenere, in accordo con gli
-Stati membri, informazioni complementari; esso funge da centro di raccolta
-e di scambio di informazioni sui problemi monetari e finanziari, agevolando
-in tal modo la realizzazione di studi intesi ad assistere gli Stati membri nella
-elaborazione delle politiche atte a promuovere il conseguimento degli scopi
+scambio di informazioni sui problemi monetari e finanziari, agevolando in
+tal modo la realizzazione di studi intesi ad assistere gli Stati membri nella elaborazione delle politiche atte a promuovere il conseguimento degli scopi
 del Fondo.
-
 Sezione 6: Consultazioni tra gli Stati membri riguardo agli accordi
 internazionali vigenti
 Nel caso che, ai termini del presente statuto e nelle circostanze speciali o temporanee
 ivi precisate, uno Stato membro sia autorizzato a tenere in vigore o a introdurre
-restrizioni delle operazioni di cambio e che, d’altro canto, tra gli Stati membri
-vigano impegni diversi, conclusi in epoca anteriore al presente statuto e incompatibili con l’applicazione di simili restrizioni, le Parti contraenti dei suddetti impegni si
+restrizioni delle operazioni di cambio e che, d’altro canto, tra gli Stati membri vigano impegni diversi, conclusi in epoca anteriore al presente statuto e incompatibili
+con l’applicazione di simili restrizioni, le Parti contraenti dei suddetti impegni si
 consultano per apportarvi i necessari emendamenti accettabili in via reciproca. Le
 disposizioni del presente articolo non costituiscono ostacolo all’applicazione
 dell’articolo VII, sezione 5.
@@ -1122,15 +1074,9 @@ Sezione 2: Statuto giuridico del Fondo
 Il Fondo è persona giuridica a pieno titolo; in particolare detiene la capacità di:
 i)
 
-20
-
 negoziare;
 
-Fondo monetario internazionale
-
 ii)
-
-0.979.1
 
 acquistare beni mobili e immobili e disporne;
 
@@ -1142,11 +1088,17 @@ Sezione 4: Altre immunità
 I beni e le disponibilità del Fondo, dovunque si trovino e chiunque li detenga, non
 possono formare oggetto di perquisizione, requisizione, confisca, esproprio né di
 ogni altro tipo di sequestro da parte del potere esecutivo o legislativo.
+
+20
+
+Fondo monetario internazionale
+
+0.979.1
+
 Sezione 5: Inviolabilità degli archivi
 Gli archivi del Fondo sono inviolabili.
 Sezione 6: Esenzione da restrizioni
-Per tutto quanto necessario ai fini dell’espletamento delle attività previste nel
-presente statuto, i beni e le disponibilità del Fondo sono esenti da restrizioni, regolamentazioni, controlli e moratorie di qualsiasi tipo.
+Per tutto quanto necessario ai fini dell’espletamento delle attività previste nel presente statuto, i beni e le disponibilità del Fondo sono esenti da restrizioni, regolamentazioni, controlli e moratorie di qualsiasi tipo.
 Sezione 7: Privilegio in materia di comunicati
 I comunicati ufficiali del Fondo vengono trattati da ogni Stato membro alla stessa
 stregua dei comunicati ufficiali degli altri Stati membri.
@@ -1156,8 +1108,7 @@ scelti a norma dell’articolo XII, sezione 3, comma j), i consiglieri di tutti 
 funzionari e dipendenti del Fondo:
 i)
 
-non possono essere perseguiti per gli atti da loro compiuti nell’esercizio
-ufficiale delle loro funzioni, salvo se il Fondo non rinunci a tale immunità;
+non possono essere perseguiti per gli atti da loro compiuti nell’esercizio ufficiale delle loro funzioni, salvo se il Fondo non rinunci a tale immunità;
 
 ii)
 
@@ -1175,11 +1126,6 @@ a)
 
 Il Fondo, le sue disponibilità, beni e redditi e le sue operazioni e transazioni
 autorizzate dal presente statuto sono esenti da ogni imposta e dazio doganale. Il Fondo è pure esente da ogni obbligo relativo all’esazione o al pagamento di qualsiasi imposta o dazio.
-21
-
-0.979.1
-
-Cooperazione economica e tecnica
 
 b)
 
@@ -1189,13 +1135,18 @@ siano cittadini o sudditi del paese in cui esercitano le loro funzioni.
 
 c)
 
-Nessuna imposta di nessuna natura è percepita sulle obbligazioni o titoli
-emessi dal Fondo, chiunque li detenga, né sui relativi dividendi e interessi,
-nel caso che:
+Nessuna imposta di nessuna natura è percepita sulle obbligazioni o titoli emessi dal Fondo, chiunque li detenga, né sui relativi dividendi e interessi, nel
+caso che:
 i) l’imposta sulle suddette obbligazioni o titoli presenti carattere discriminatorio fondato esclusivamente sulla loro origine;
 ii) l’imposta abbia come unico fondamento giuridico il luogo o la moneta
 di emissione, il luogo o la moneta di pagamento previsto od effettivo
 oppure l’ubicazione territoriale di un ufficio o agenzia del Fondo.
+
+21
+
+0.979.1
+
+Cooperazione economica e tecnica
 
 Sezione 10: Applicazione del presente articolo
 Ciascuno Stato membro adotta, sul rispettivo territorio, tutte le disposizioni necessarie per rendere operanti e incorporare nei propri testi di legge i principi enunciati
@@ -1217,8 +1168,7 @@ Gli Stati membri s’impegnano:
 i)
 
 a non effettuare essi stessi, e a non consentire di effettuare a nessuna istituzione finanziaria di cui all’articolo V, sezione 1, transazioni con uno Stato
-non membro o con individui ivi residenti contrarie alle disposizioni del
-presente statuto o agli scopi del Fondo;
+non membro o con individui ivi residenti contrarie alle disposizioni del presente statuto o agli scopi del Fondo;
 
 ii)
 
@@ -1229,13 +1179,6 @@ Fondo;
 iii) a cooperare con il Fondo ai fini dell’applicazione sul rispettivo territorio di
 provvedimenti atti a impedire transazioni con Stati non membri o con individui ivi residenti contrarie alle disposizioni del presente statuto o agli scopi
 del Fondo.
-
-22
-
-Fondo monetario internazionale
-
-0.979.1
-
 Sezione 2: Restrizioni alle transazioni con Stati non membri
 Nessuna disposizione del presente statuto lede il diritto di ciascuno Stato membro
 d’imporre restrizioni alle transazioni di cambio con Stati non membri o con individui
@@ -1250,14 +1193,19 @@ Il Fondo comprende il Consiglio dei governatori, il Consiglio dei direttori esec
 il Direttore generale e il personale; comprenderà inoltre un Collegio di consiglieri se
 il Consiglio dei governatori, a maggioranza dell’ottantacinque per cento dei voti
 complessivi, deciderà l’applicazione delle disposizioni dell’allegato D.
+
+22
+
+Fondo monetario internazionale
+
+0.979.1
+
 Sezione 2: Il Consiglio dei governatori
 a)
 
 Tutti i poteri che, a norma del presente statuto, non sono conferiti direttamente al Consiglio dei governatori, al Consiglio dei direttori esecutivi o al
 direttore generale, sono devoluti al Consiglio dei governatori. Questo si
-compone di un governatore e di un supplente per ciascuno degli Stati membri, da essi nominati secondo le rispettive procedure. I governatori e i
-supplenti restano in carica sino alla nomina dei loro successori. Nessun
-supplente è ammesso a votare, tranne in assenza del titolare. Il Consiglio dei
+compone di un governatore e di un supplente per ciascuno degli Stati membri, da essi nominati secondo le rispettive procedure. I governatori e i supplenti restano in carica sino alla nomina dei loro successori. Nessun supplente è ammesso a votare, tranne in assenza del titolare. Il Consiglio dei
 governatori sceglie tra i governatori il proprio presidente.
 
 b)
@@ -1278,27 +1226,17 @@ maggioranza di governatori che disponga di almeno i due terzi dei voti complessi
 
 e)
 
-Ciascun governatore dispone del numero di voti attribuito, a norma della
-sezione 5 del presente articolo, allo Stato membro che l’ha nominato.
+Ciascun governatore dispone del numero di voti attribuito, a norma della sezione 5 del presente articolo, allo Stato membro che l’ha nominato.
 
 f)
 
-Il Consiglio dei governatori può, per regolamento e qualora lo ritenga
-conforme agli interessi del Fondo, stabilire una procedura che consenta al
-Consiglio dei direttori esecutivi di ottenere il voto dei governatori senza
-convocare una riunione del Consiglio dei governatori.
+Il Consiglio dei governatori può, per regolamento e qualora lo ritenga conforme agli interessi del Fondo, stabilire una procedura che consenta al Consiglio dei direttori esecutivi di ottenere il voto dei governatori senza convocare una riunione del Consiglio dei governatori.
 
 g)
 
 Il Consiglio dei governatori e, nei limiti in cui vi è autorizzato, il Consiglio
 dei direttori esecutivi possono adottare le norme e regolamenti necessari o
 adeguati per gestire gli affari del Fondo.
-
-23
-
-0.979.1
-
-Cooperazione economica e tecnica
 
 h)
 
@@ -1311,31 +1249,31 @@ loro supplenti ed il trattamento e le clausole contrattuali del Direttore genera
 
 j)
 
-Il Consiglio dei governatori e il Consiglio dei direttori esecutivi possono
-costituire tutti i comitati che ritengano utili. La composizione di questi non è
+Il Consiglio dei governatori e il Consiglio dei direttori esecutivi possono costituire tutti i comitati che ritengano utili. La composizione di questi non è
 necessariamente limitata ai governatori, ai direttori esecutivi ed ai loro supplenti.
 
 Sezione 3: Il Consiglio dei direttori esecutivi
 a)
 
 Il Consiglio dei direttori esecutivi è responsabile della gestione generale del
-Fondo; a tale scopo, esercita tutti i poteri delegatigli dal Consiglio dei
-governatori.
+Fondo; a tale scopo, esercita tutti i poteri delegatigli dal Consiglio dei governatori.
 
+23
+
+0.979.1
 b)
 
-Il Consiglio dei direttori esecutivi si compone di direttori esecutivi ed è
-presieduto dal Direttore generale. I direttori esecutivi vengono scelti secondo
-la seguente procedura:
+Cooperazione economica e tecnica
+
+Il Consiglio dei direttori esecutivi si compone di direttori esecutivi ed è presieduto dal Direttore generale. I direttori esecutivi vengono scelti secondo la
+seguente procedura:
 i) cinque sono nominati dai cinque Stati membri che detengono le quote
 più elevate;
 ii) quindici sono eletti dagli altri Stati membri.
-Ai fini di ogni elezione ordinaria di direttori esecutivi, il Consiglio dei
-governatori, a maggioranza dell’ottantacinque per cento dei voti complessivi, può aumentare o ridurre il numero di direttori esecutivi indicato al precedente numero ii). Il numero dei direttori esecutivi viene ridotto di uno o due
-unità, a seconda dei casi, se si nominino direttori esecutivi a norma del
-seguente comma c), a meno che il Consiglio dei governatori, a maggioranza
-dell’ottantacinque per cento dei voti complessivi, non ritenga una simile
-riduzione inopportuna per il Consiglio dei direttori esecutivi o per i direttori
+Ai fini di ogni elezione ordinaria di direttori esecutivi, il Consiglio dei governatori, a maggioranza dell’ottantacinque per cento dei voti complessivi,
+può aumentare o ridurre il numero di direttori esecutivi indicato al precedente numero ii). Il numero dei direttori esecutivi viene ridotto di uno o due unità, a seconda dei casi, se si nominino direttori esecutivi a norma del seguente
+comma c), a meno che il Consiglio dei governatori, a maggioranza
+dell’ottantacinque per cento dei voti complessivi, non ritenga una simile riduzione inopportuna per il Consiglio dei direttori esecutivi o per i direttori
 esecutivi stessi nel normale esercizio delle loro funzioni o tale da turbare
 l’equilibrio auspicato all’interno del Consiglio dei direttori esecutivi.
 
@@ -1360,25 +1298,17 @@ che il Fondo ritenga opportuni. Per ogni elezione ordinaria di direttori esecuti
 le percentuali di voti necessarie, a norma dell’allegato E, per l’elezione dei
 direttori esecutivi.
 
-Fondo monetario internazionale
-
-3
-
-0.979.1
-
 e)
 
 Ciascun direttore esecutivo nomina un supplente avente pieni poteri di agire
-al suo posto in sua assenza. Quando sono presenti alle riunioni i direttori
-esecutivi che li hanno nominati, i supplenti possono partecipare alle riunioni
+al suo posto in sua assenza. Quando sono presenti alle riunioni i direttori esecutivi che li hanno nominati, i supplenti possono partecipare alle riunioni
 ma non hanno diritto di voto.
 
 f)
 
 I direttori esecutivi restano in funzione sino alla nomina o all’elezione dei
 loro successori. Se il posto di un direttore esecutivo eletto diviene vacante
-più di novanta giorni prima dello scadere del suo mandato, per il periodo
-rimanente eleggono un altro direttore esecutivo gli Stati membri che avevano
+più di novanta giorni prima dello scadere del suo mandato, per il periodo rimanente eleggono un altro direttore esecutivo gli Stati membri che avevano
 eletto quello precedente. L’elezione avviene a maggioranza dei voti espressi.
 Sinché resta vacante il posto, il supplente del precedente direttore esecutivo
 ne esercita i poteri, eccettuato quello di nominare un supplente.
@@ -1387,6 +1317,10 @@ g)
 
 Il Consiglio dei direttori esecutivi siede in permanenza presso la sede del
 Fondo e si riunisce con la frequenza necessaria per gestirne gli affari.
+
+Fondo monetario internazionale
+
+0.979.1
 
 h)
 
@@ -1398,15 +1332,13 @@ i)
 
 i)
 
-Ciascun direttore esecutivo nominato ha il diritto di esprimere un
-numero di voti pari a quello attribuito, a norma del presente articolo,
-sezione 5, allo Stato membro che l’ha nominato.
+Ciascun direttore esecutivo nominato ha il diritto di esprimere un numero di voti pari a quello attribuito, a norma del presente articolo, sezione
+5, allo Stato membro che l’ha nominato.
 ii) Se, in seguito all’ultima elezione ordinaria dei direttori esecutivi, i voti
 attribuiti ad uno Stato membro che nomina un direttore esecutivo a
 norma del precedente comma c) siano stati espressi da un direttore esecutivo che esprime al tempo stesso i voti attribuiti ad altri Stati membri,
-lo Stato membro interessato può accordarsi con ciascuno degli altri
-Stati membri perché i voti attribuitigli siano espressi dal suddetto direttore esecutivo. Lo Stato membro che conclude un simile accordo non
-partecipa all’elezione dei direttori esecutivi.
+lo Stato membro interessato può accordarsi con ciascuno degli altri Stati membri perché i voti attribuitigli siano espressi dal suddetto direttore
+esecutivo. Lo Stato membro che conclude un simile accordo non partecipa all’elezione dei direttori esecutivi.
 iii) Ciascun direttore esecutivo dispone del numero di voti che ha contato
 per la sua elezione.
 iv) Quando si applichino le disposizioni del presente articolo, sezione 5,
@@ -1415,12 +1347,30 @@ di cui avrebbe disposto un direttore esecutivo. Ciascun direttore esecutivo deve
 v)3 Qualora, ai sensi della sezione 2 b dell’articolo XXVI, venga revocata
 la sospensione dei diritti di voto di uno Stato membro e quest’ultimo
 non sia autorizzato a nominare un direttore esecutivo, il suddetto Stato
-può convenire con tutti gli altri Stati membri che abbiano eletto un
-direttore esecutivo che tutti i voti attribuitigli siano espressi da tale
-direttore esecutivo, con la riserva che, qualora durante il periodo di
-sospensione non si sia tenuta nessuna elezione ordinaria di direttori esecutivi, il direttore esecutivo alla cui elezione lo Stato membro aveva
-partecipato prima di essere sospeso dai diritti di voto, o il suo successoIntrodotto dal no 3 del decreto approvato dal consiglio dei governatori il 28 giu. 1990,
-entrato in vigore per la Svizzera l’11 nov. 1992 (RU 1993 2351).
+può convenire con tutti gli altri Stati membri che abbiano eletto un direttore esecutivo che tutti i voti attribuitigli siano espressi da tale direttore esecutivo, con la riserva che, qualora durante il periodo di sospensione non si sia tenuta nessuna elezione ordinaria di direttori esecutivi,
+il direttore esecutivo alla cui elezione lo Stato membro aveva partecipato prima di essere sospeso dai diritti di voto, o il suo successore eletto
+secondo quanto disposto al paragrafo 3 (c, i) dell’allegato L o del comma f precedente, sarà abilitato ad esprimere i voti attribuiti allo Stato
+membro suddetto. Si assume che lo Stato membro abbia partecipato
+all’elezione del direttore esecutivo abilitato ad esprimere i voti attribuiti
+allo Stato membro suddetto.
+
+j)
+
+Il Consiglio dei governatori adotta norme che consentano ad uno Stato
+membro non abilitato, ai termini del precedente comma b), a nominare un direttore esecutivo, d’inviare un rappresentante ad ogni riunione del Consiglio
+dei direttori esecutivi in cui si esamini una domanda presentata da questo
+stesso Stato membro o una questione che lo riguardi in particolare.
+
+Sezione 4: Il Direttore generale e il personale
+a)
+
+3
+
+Il Consiglio dei direttori esecutivi sceglie un Direttore generale, che non è né
+un governatore né un direttore esecutivo del Fondo. Il Direttore generale
+
+Introdotto dal no 3 del D approvato dal consiglio dei governatori il 28 giu. 1990, in vigore
+per la Svizzera dal’11 nov. 1992 (RU 1993 2351).
 
 25
 
@@ -1428,29 +1378,10 @@ entrato in vigore per la Svizzera l’11 nov. 1992 (RU 1993 2351).
 
 Cooperazione economica e tecnica
 
-re eletto secondo quanto disposto al paragrafo 3 (c, i) dell’allegato L o
-del comma f precedente, sarà abilitato ad esprimere i voti attribuiti allo
-Stato membro suddetto. Si assume che lo Stato membro abbia partecipato all’elezione del direttore esecutivo abilitato ad esprimere i voti
-attribuiti allo Stato membro suddetto.
-j)
-
-Il Consiglio dei governatori adotta norme che consentano ad uno Stato
-membro non abilitato, ai termini del precedente comma b), a nominare un
-direttore esecutivo, d’inviare un rappresentante ad ogni riunione del
-Consiglio dei direttori esecutivi in cui si esamini una domanda presentata da
-questo stesso Stato membro o una questione che lo riguardi in particolare.
-
-Sezione 4: Il Direttore generale e il personale
-a)
-
-Il Consiglio dei direttori esecutivi sceglie un Direttore generale, che non è né
-un governatore né un direttore esecutivo del Fondo. Il Direttore generale
-presiede le riunioni del Consiglio dei direttori esecutivi, senza partecipare
-alle votazioni, ma ha voto preponderante quando non vi sia maggioranza;
-può partecipare alle riunioni del Consiglio dei governatori, ma senza diritto
-di voto. Le funzioni del Direttore generale cessano quando decida in tal
-senso il Consiglio dei direttori esecutivi.
-
+presiede le riunioni del Consiglio dei direttori esecutivi, senza partecipare alle votazioni, ma ha voto preponderante quando non vi sia maggioranza; può
+partecipare alle riunioni del Consiglio dei governatori, ma senza diritto di
+voto. Le funzioni del Direttore generale cessano quando decida in tal senso il
+Consiglio dei direttori esecutivi.
 b)
 
 Il Direttore generale è a capo dei servizi del Fondo e ne gestisce gli affari
@@ -1460,8 +1391,7 @@ c)
 
 Nell’esercizio delle loro funzioni, il Direttore generale e il personale hanno
 doveri soltanto nei confronti del Fondo: ogni Stato membro deve rispettare il
-carattere internazionale di tali funzioni e astenersi da qualsiasi iniziativa
-intesa a influire sul personale del Fondo nell’esercizio di queste sue funzioni.
+carattere internazionale di tali funzioni e astenersi da qualsiasi iniziativa intesa a influire sul personale del Fondo nell’esercizio di queste sue funzioni.
 
 d)
 
@@ -1469,14 +1399,10 @@ Nel nominare il personale, fatto salvo l’interesse primario di assicurare al
 Fondo i contributi più efficaci e competenti sotto il profilo tecnico, il Direttore generale deve tenere nella debita considerazione l’importanza di procedere alle assunzioni su una base geografica quanto più ampia possibile.
 
 Sezione 5: I voti
-
-26
-
 a)
 
-Ciascuno Stato membro dispone di duecentocinquanta voti, più un voto
-supplementare per ogni frazione della sua quota equivalente a centomila
-diritti speciali di prelievo.
+Ciascuno Stato membro dispone di duecentocinquanta voti, più un voto supplementare per ogni frazione della sua quota equivalente a centomila diritti
+speciali di prelievo.
 
 b)
 
@@ -1484,32 +1410,29 @@ Quando si deve procedere a votazione a norma dell’articolo V, sezioni 4 o 5,
 ciascuno Stato membro dispone del numero di voti al quale ha diritto ai sensi
 del precedente comma a), numero che viene modificato:
 i) aggiungendo un voto per ogni frazione equivalente a quattrocentomila
-diritti speciali di prelievo dell’importo netto delle vendite della sua
-moneta, depositata sul Conto delle risorse generali, effettuate sino alla
-data della votazione;
-
-Fondo monetario internazionale
-
-ii)
-
-0.979.1
-
-oppure sottraendo un voto per ogni frazione equivalente a quattrocentomila diritti speciali di prelievo dell’importo netto degli acquisti da esso
+diritti speciali di prelievo dell’importo netto delle vendite della sua moneta, depositata sul Conto delle risorse generali, effettuate sino alla data
+della votazione;
+ii) oppure sottraendo un voto per ogni frazione equivalente a quattrocentomila diritti speciali di prelievo dell’importo netto degli acquisti da esso
 effettuati, sino alla data della votazione, in virtù dell’articolo V,
 sezione 3, commi b) e f);
-
 fermo restando che né gli acquisti netti né le vendite nette possono superare
 in qualsiasi momento un importo pari alla quota dello Stato membro interessato.
+
 c)
 
-Tranne nei casi esplicitamente previsti, tutte le decisioni del Fondo sono
-adottate a maggioranza dei voti espressi.
+Tranne nei casi esplicitamente previsti, tutte le decisioni del Fondo sono adottate a maggioranza dei voti espressi.
 
 Sezione 6: Riserve, distribuzione del reddito netto e investimenti
 a)
 
+26
+
 Il Fondo determina ogni anno la parte del suo reddito netto da destinare alla
 riserva generale o alla riserva speciale e la parte eventualmente da distribuire.
+
+Fondo monetario internazionale
+
+0.979.1
 
 b)
 
@@ -1518,21 +1441,18 @@ fondi della riserva generale, tranne che per la distribuzione.
 
 c)
 
-In caso di distribuzione del reddito di un anno, questa viene effettuata tra
-tutti gli Stati membri in proporzione delle rispettive quote.
+In caso di distribuzione del reddito di un anno, questa viene effettuata tra tutti gli Stati membri in proporzione delle rispettive quote.
 
 d)
 
-A maggioranza del settanta per cento dei voti complessivi, il Fondo può
-decidere in qualsiasi momento di distribuire una qualsiasi parte della riserva
+A maggioranza del settanta per cento dei voti complessivi, il Fondo può decidere in qualsiasi momento di distribuire una qualsiasi parte della riserva
 generale. Ogni distribuzione di questo tipo viene effettuata tra tutti gli Stati
 membri in proporzione delle rispettive quote.
 
 e)
 
 I versamenti di cui ai precedenti commi c) e d) vengono effettuati in diritti
-speciali di prelievo, fermo restando che il Fondo o lo Stato membro può
-decidere che il pagamento avvenga nella valuta dello Stato membro interessato.
+speciali di prelievo, fermo restando che il Fondo o lo Stato membro può decidere che il pagamento avvenga nella valuta dello Stato membro interessato.
 
 f)
 
@@ -1545,23 +1465,16 @@ ii) Ai termini dell’articolo V, sezione 12, comma g), il Fondo può decidere
 di trasferire sul Conto degli investimenti una parte dell’incasso della
 vendita d’oro; inoltre, a maggioranza del settanta per cento dei voti
 complessivi, può decidere di trasferire sul Conto degli investimenti, ai
-fini di investimenti immediati, le valute depositate sul Conte delle
-risorse generali. L’ammontare di tali trasferimenti non può essere superiore all’importo totale, al momento della decisione, della riserva generale e della riserva speciale.
+fini di investimenti immediati, le valute depositate sul Conte delle risorse generali. L’ammontare di tali trasferimenti non può essere superiore
+all’importo totale, al momento della decisione, della riserva generale e
+della riserva speciale.
 iii) Il Fondo può investire la valuta di uno Stato membro depositata sul
 Conto degli investimenti in obbligazioni negoziabili emesse dallo Stato
 membro medesimo oppure da organizzazioni finanziarie internazionali.
 Non si può procedere a nessun investimento senza il consenso dello
 Stato membro di cui si utilizzi la valuta. Il Fondo investe soltanto in
-obbligazioni denominate in diritti speciali di prelievo o nella valuta
-utilizzata per l’investimento.
-27
-
-0.979.1
-
-Cooperazione economica e tecnica
-
-iv) Il reddito degli investimenti può essere investito in conformità delle
-disposizioni del presente comma f). Il reddito non investito viene depositato sul Conto degli investimenti oppure può servire a coprire le spese
+obbligazioni denominate in diritti speciali di prelievo o nella valuta utilizzata per l’investimento.
+iv) Il reddito degli investimenti può essere investito in conformità delle disposizioni del presente comma f). Il reddito non investito viene depositato sul Conto degli investimenti oppure può servire a coprire le spese
 inerenti alla gestione degli affari del Fondo.
 v) Il Fondo può utilizzare la valuta di uno Stato membro depositata sul
 Conto degli investimenti per procurarsi le valute necessarie per coprire
@@ -1571,13 +1484,17 @@ Fondo. Lo si può chiudere, o si può ridurre l’ammontare degli investimenti, 
 del settanta per cento dei voti complessivi. Con la medesima maggioranza, il Fondo adotta norme e regolamenti per l’amministrazione del
 Conto degli investimenti, in compatibilità con le disposizioni dei
 numeri vii), viii) e ix) qui di seguito.
-vii) Nel caso che si chiuda il Conto degli investimenti a seguito della liquidazione del Fondo, gli attivi ivi depositati vengono distribuiti in
-conformità delle disposizioni dell’allegato K, restando inteso che la
-parte di tali attivi corrispondente alla percentuale degli attivi trasferiti
-sul Conto ai termini dell’articolo V, sezione 12, comma g), sul totale
-degli attivi trasferiti sul medesimo, viene considerata a titolo di attivi
-depositati sul Conto speciale dei versamenti e viene distribuita in
-conformità delle disposizioni dell’allegato K, comma 2 a) ii).
+vii) Nel caso che si chiuda il Conto degli investimenti a seguito della liquidazione del Fondo, gli attivi ivi depositati vengono distribuiti in con27
+
+0.979.1
+
+Cooperazione economica e tecnica
+
+formità delle disposizioni dell’allegato K, restando inteso che la parte di
+tali attivi corrispondente alla percentuale degli attivi trasferiti sul Conto
+ai termini dell’articolo V, sezione 12, comma g), sul totale degli attivi
+trasferiti sul medesimo, viene considerata a titolo di attivi depositati sul
+Conto speciale dei versamenti e viene distribuita in conformità delle disposizioni dell’allegato K, comma 2 a) ii).
 viii) Nel caso che si chiuda il Conto degli investimenti prima della liquidazione del Fondo, la parte degli attivi ivi depositati corrispondente alla
 percentuale degli attivi trasferiti su tale Conto ai termini dell’articolo V,
 sezione 12, comma g), sul totale degli attivi trasferiti sul medesimo,
@@ -1587,26 +1504,16 @@ in operazioni e transazioni.
 ix) Nel caso che il Fondo riduca l’ammontare degli investimenti, la frazione della riduzione corrispondente alla parte degli attivi trasferiti sul
 Conto degli investimenti ai termini dell’articolo V, sezione 12, comma g), sul totale degli attivi trasferiti sul medesimo, viene trasferita sul
 Conto speciale dei versamenti, se non lo si sia chiuso, mentre il saldo
-della riduzione viene trasferito sul Conto delle risorse generali, per
-impiego immediato in operazioni e transazioni.
+della riduzione viene trasferito sul Conto delle risorse generali, per impiego immediato in operazioni e transazioni.
 Sezione 7: Pubblicazione di relazioni
-
-28
-
 a)
 
-Il Fondo pubblica una relazione annuale nella quale presenta la sua situazione contabile dopo verifica; inoltre, a intervalli massimi di un trimestre,
-pubblica la ricapitolazione delle sue operazioni e transazioni e delle sue
-disponibilità in diritti speciali di prelievo, in oro e in valute degli Stati membri.
+Il Fondo pubblica una relazione annuale nella quale presenta la sua situazione contabile dopo verifica; inoltre, a intervalli massimi di un trimestre, pubblica la ricapitolazione delle sue operazioni e transazioni e delle sue disponibilità in diritti speciali di prelievo, in oro e in valute degli Stati membri.
 
 b)
 
 Il Fondo può pubblicare ogni altra relazione che ritenga utile per conseguire
 i suoi obiettivi.
-
-Fondo monetario internazionale
-
-0.979.1
 
 Sezione 8: Comunicazione della posizione del Fondo agli Stati membri
 In qualsiasi momento, il Fondo può render nota ufficiosamente a uno Stato membro
@@ -1617,7 +1524,14 @@ degli Stati membri. Se lo Stato membro destinatario non è abilitato a nominare 
 amministratore, ha il diritto di farsi rappresentare in conformità del presente articolo,
 sezione 3, comma j). Il Fondo non pubblica relazioni che implichino modifiche della
 struttura essenziale dell’organizzazione economica degli Stati membri.
+
+28
+
+Fondo monetario internazionale
+
 Art. XIII
+
+0.979.1
 
 Sede e depositari
 
@@ -1634,8 +1548,7 @@ questa, ogni altro istituto che ottenga l’approvazione del Fondo.
 b)
 
 Il Fondo può conservare le sue altre disponibilità, compreso l’oro, presso
-depositari designati dai cinque Stati membri che detengono le quote più
-elevate e altri depositari a scelta del Fondo stesso. All’inizio, almeno la metà
+depositari designati dai cinque Stati membri che detengono le quote più elevate e altri depositari a scelta del Fondo stesso. All’inizio, almeno la metà
 delle disponibilità del Fondo viene detenuta dal depositario designato dallo
 Stato membro sul cui territorio ha sede il Fondo e almeno il quaranta per
 cento delle restanti disponibilità è detenuto dai depositari designati dagli altri
@@ -1656,12 +1569,6 @@ Ciascuno Stato membro deve notificare al Fondo se intenda avvalersi delle dispos
 gli obblighi di cui all’articolo VIII, sezioni 2, 3 e 4. Non appena uno Stato membro
 che si sia avvalso delle disposizioni transitorie sia pronto ad assumersi i suddetti
 obblighi, lo notifica al Fondo.
-29
-
-0.979.1
-
-Cooperazione economica e tecnica
-
 Sezione 2: Restrizioni di cambio
 Fatte salve le disposizioni di ogni altro articolo del presente statuto, gli Stati membri
 che hanno notificato al Fondo la propria intenzione di avvalersi delle disposizioni
@@ -1671,46 +1578,65 @@ internazionali correnti, in vigore alla data alla quale sono diventati membri. N
 considerazione gli scopi del Fondo e, non appena le condizioni lo consentano, devono dispiegare tutti i mezzi possibili per concordare con gli altri Stati membri disposizioni commerciali e finanziarie atte ad agevolare i pagamenti internazionali ed a
 promuovere un sistema stabile di tassi di cambio. In particolare, gli Stati membri
 abrogano le restrizioni ancora vigenti in applicazione della presente sezione non
+29
+
+0.979.1
+
+Cooperazione economica e tecnica
+
 appena si ritengano in grado di conseguire, senza simili restrizioni, l’equilibrio della
 propria bilancia dei pagamenti, secondo modalità che non ostacolino indebitamente
 il loro accesso alle risorse generali del Fondo.
 Sezione 3: Azione del Fondo in materia di restrizioni
 Il Fondo redige ogni anno una relazione sulle restrizioni di cambio vigenti in virtù
-del presente articolo, sezione 2. Ogni Stato membro che mantenga restrizioni
-incompatibili con l’articolo VIII, sezioni 2, 3 e 4, consulta ogni anno il Fondo
-riguardo alla loro proroga. Se lo ritenga necessario in presenza di circostanze eccezionali, il Fondo può comunicare allo Stato membro interessato che sussistono le
-condizioni favorevoli per l’abrogazione di una simile restrizione particolare o
-dell’insieme delle restrizioni contrarie alle disposizioni di ogni altro articolo dello
-statuto. Allo Stato membro interessato viene accordato, per la risposta, un sufficiente
-lasso di tempo. Se il Fondo constati che lo Stato membro persiste a mantenere restrizioni incompatibili con gli scopi del Fondo medesimo, tale Stato membro diventa
-passibile di applicazione delle disposizioni dell’articolo XXVI, sezione 2, comma a).
+del presente articolo, sezione 2. Ogni Stato membro che mantenga restrizioni incompatibili con l’articolo VIII, sezioni 2, 3 e 4, consulta ogni anno il Fondo riguardo
+alla loro proroga. Se lo ritenga necessario in presenza di circostanze eccezionali, il
+Fondo può comunicare allo Stato membro interessato che sussistono le condizioni
+favorevoli per l’abrogazione di una simile restrizione particolare o dell’insieme delle
+restrizioni contrarie alle disposizioni di ogni altro articolo dello statuto. Allo Stato
+membro interessato viene accordato, per la risposta, un sufficiente lasso di tempo. Se
+il Fondo constati che lo Stato membro persiste a mantenere restrizioni incompatibili
+con gli scopi del Fondo medesimo, tale Stato membro diventa passibile di applicazione delle disposizioni dell’articolo XXVI, sezione 2, comma a).
 Art. XV
 
 Diritti speciali di prelievo
 
-Sezione 1: Autorizzazione di assegnare diritti speciali di prelievo
-Al fine di integrare, se e nella misura in cui si renderà necessario, gli strumenti di
-riserva esistenti, il Fondo è autorizzato ad assegnare diritti speciali di prelievo agli
-Stati membri partecipanti al Conto speciale di prelievo.
+Sezione 1:4 Autorizzazione di assegnare diritti speciali di prelievo
+a)
+
+Al fine di integrare, se e nella misura in cui si renderà necessario, gli strumenti di riserva esistenti, il Fondo è autorizzato ad assegnare diritti speciali
+di prelievo, conformemente alle disposizioni dell’articolo XVIII, agli Stati
+membri partecipanti al Conto speciale di prelievo.
+
+b)
+
+Il Fondo assegna inoltre diritti speciali di prelievo, conformemente alle disposizioni dell’allegato M, agli Stati membri partecipanti al Conto speciale
+di prelievo.
+
 Sezione 2: Computo del valore del diritto speciale di prelievo
 Il metodo di computo del valore del diritto speciale di prelievo è fissato dal Fondo a
 maggioranza del settanta per cento dei voti complessivi; resta inteso tuttavia che la
 maggioranza dell’ottantacinque per cento dei voti complessivi è necessaria per
 modificare il principio di fissazione del valore o introdurre una modifica fondamentale nell’applicazione del principio in vigore.
-
-30
-
-Fondo monetario internazionale
-
 Art. XVI
-
-0.979.1
 
 Conto generale e Conto speciale di prelievo
 
 Sezione 1: Separazione delle operazioni e delle transazioni
 Tutte le operazioni e le transazioni relative ai diritti speciali di prelievo sono effettuate attraverso il Conto speciale di prelievo. Tutte le altre operazioni e transazioni
 del Fondo autorizzate dal presente statuto o in virtù di questo, sono effettuate attraverso il Conto generale. Le operazioni e le transazioni autorizzate dalla sezione 2
+
+4
+
+30
+
+Nuovo testo giutsa il n. 1 della dec. approvata dal Consiglio dei governatori il
+23 set. 1997, in vigore per la Svizzera dal 10 ago. 2009 (RU 2012 3619).
+
+Fondo monetario internazionale
+
+0.979.1
+
 dell’articolo XVII si effettuano attraverso sia il Conto generale sia il Conto speciale
 di prelievo.
 Sezione 2: Separazione delle attività e dei beni
@@ -1744,6 +1670,11 @@ adottato tutte le misure necessarie per poter adempiere a tali obblighi. Tuttavi
 nessun membro avrà la qualità di partecipante prima dell’entrata in vigore delle
 disposizioni del presente statuto che riguardano esclusivamente il Conto speciale di
 prelievo e prima che siano stati depositati, ai sensi della presente sezione, i documenti formali da parte di un numero di membri rappresentanti almeno il settantacinque per cento del totale delle quote.
+Sezione 2: Possesso da parte del Conto generale
+Il Fondo può detenere diritti speciali di prelievo nel Conto delle risorse generali e
+può accettarli e utilizzarli per operazioni e transazioni effettuate per il tramite del
+Conto delle risorse generali con i partecipanti, conformemente alle disposizioni del
+presente statuto, o con dei possessori abilitati, nel rispetto dei termini e delle condizioni prescritti dalla sezione 3 del presente articolo.
 
 31
 
@@ -1751,28 +1682,19 @@ prelievo e prima che siano stati depositati, ai sensi della presente sezione, i 
 
 Cooperazione economica e tecnica
 
-Sezione 2: Possesso da parte del Conto generale
-Il Fondo può detenere diritti speciali di prelievo nel Conto delle risorse generali e
-può accettarli e utilizzarli per operazioni e transazioni effettuate per il tramite del
-Conto delle risorse generali con i partecipanti, conformemente alle disposizioni del
-presente statuto, o con dei possessori abilitati, nel rispetto dei termini e delle condizioni prescritti dalla sezione 3 del presente articolo.
 Sezione 3: Altri possessori
 Il Fondo può:
 i)
 
 attribuire la qualità di possessore a Paesi non membri, a Paesi membri che
-non siano partecipanti, ad istituzioni che svolgano le funzioni di banca
-centrale per conto di più di uno Stato membro e ad altri organismi ufficiali;
+non siano partecipanti, ad istituzioni che svolgano le funzioni di banca centrale per conto di più di uno Stato membro e ad altri organismi ufficiali;
 
 ii)
 
 stabilire i termini e le condizioni in base ai quali questi possessori possono
-essere autorizzati ad accettare, detenere ed utilizzare diritti speciali di
-prelievo in operazioni e transazioni con i partecipanti; e
+essere autorizzati ad accettare, detenere ed utilizzare diritti speciali di prelievo in operazioni e transazioni con i partecipanti; e
 
-iii) stabilire i termini e le condizioni in base ai quali i partecipanti e il Fondo
-attraverso il Conto delle risorse generali possono effettuare operazioni e
-transazioni in diritti speciali di prelievo con i suddetti possessori.
+iii) stabilire i termini e le condizioni in base ai quali i partecipanti e il Fondo attraverso il Conto delle risorse generali possono effettuare operazioni e transazioni in diritti speciali di prelievo con i suddetti possessori.
 Si richiede la maggioranza dell’ottantacinque per cento dei voti complessivi per le
 decisioni cui si riferisce il precedente numero i). I termini e le condizioni stabiliti dal
 Fondo sono conformi alle disposizioni del presente statuto e compatibili con il
@@ -1797,20 +1719,15 @@ La prima assegnazione di diritti speciali di prelievo tiene conto, come consider
 meccanismi di aggiustamento in futuro.
 
 Sezione 2: Assegnazione e annullamento
-a)
 
 32
+
+a)
 
 Le decisioni del Fondo relative alla assegnazione ed all’annullamento dei
 diritti speciali di prelievo sono prese per periodi di base consecutivi, la cui
 durata è di cinque anni. L’inizio del primo periodo di base coincide con il
-giorno in cui viene decisa la prima assegnazione di diritti speciali di
-prelievo, o a quella data successiva che fosse stabilita in tale decisione. Le
-assegnazioni e gli annullamenti avvengono ad intervalli annui.
-
-Fondo monetario internazionale
-
-0.979.1
+giorno in cui viene decisa la prima assegnazione di diritti speciali di prelievo, o a quella data successiva che fosse stabilita in tale decisione. Le assegnazioni e gli annullamenti avvengono ad intervalli annui.
 
 b)
 
@@ -1818,6 +1735,10 @@ Le assegnazioni sono espresse in percentuale delle quote di partecipazione al
 Fondo risultanti al momento dell’assegnazione. Gli annullamenti di diritti
 speciali di prelievo sono espressi in percentuale delle assegnazioni cumulative nette di diritti speciali di prelievo esistenti al momento della decisione di
 annullamento. Le percentuali sono uguali per tutti i partecipanti.
+
+Fondo monetario internazionale
+
+0.979.1
 
 c)
 
@@ -1831,16 +1752,13 @@ quelle delle decisioni di assegnazione o di annullamento.
 
 d)
 
-Uno Stato membro che ottenga la qualità di partecipante dopo che un
-periodo di base sia già iniziato, riceve assegnazioni a partire dall’inizio del
-periodo di base durante il quale vengono effettuate assegnazioni, successivo
-al momento in cui ha acquisito la qualità di partecipante, a meno che il Fondo non decida che il nuovo partecipante comincia a ricevere assegnazioni a
-partire dalla prima assegnazione successiva alla data in cui esso ha acquisito
-la qualità di partecipante. Qualora il Fondo decida che un membro che
-acquisisca la qualità di partecipante nel corso di un periodo di base debba
-ricevere le assegnazioni nel corso del restante periodo e qualora tale partecipante non fosse membro alle date stabilite ai commi b) e c) di cui sopra, il
-Fondo fissa la base sulla quale tali assegnazioni sono attribuite al suddetto
-partecipante.
+Uno Stato membro che ottenga la qualità di partecipante dopo che un periodo di base sia già iniziato, riceve assegnazioni a partire dall’inizio del periodo di base durante il quale vengono effettuate assegnazioni, successivo al
+momento in cui ha acquisito la qualità di partecipante, a meno che il Fondo
+non decida che il nuovo partecipante comincia a ricevere assegnazioni a partire dalla prima assegnazione successiva alla data in cui esso ha acquisito la
+qualità di partecipante. Qualora il Fondo decida che un membro che acquisisca la qualità di partecipante nel corso di un periodo di base debba ricevere
+le assegnazioni nel corso del restante periodo e qualora tale partecipante non
+fosse membro alle date stabilite ai commi b) e c) di cui sopra, il Fondo fissa
+la base sulla quale tali assegnazioni sono attribuite al suddetto partecipante.
 
 e)
 
@@ -1864,36 +1782,32 @@ il proprio saldo negativo nel più breve tempo compatibile con la posizione
 delle sue riserve lorde e, a tal fine, si consulta con il Fondo. I diritti speciali
 di prelievo ottenuti dal partecipante dopo la data di entrata in vigore dell’annullamento, vengono detratti dal suo saldo negativo ed annullati.
 
+Sezione 3: Circostanze importanti e impreviste
+Il Fondo ha la facoltà di variare le percentuali e la frequenza delle assegnazioni e
+degli annullamenti nel restante periodo di durata di un periodo di base, modificare la
+durata di un periodo di base o iniziare un nuovo periodo di base qualora, in un
+momento qualsiasi, lo ritenga opportuno a causa di circostanze importanti ed impreviste.
+
 33
 
 0.979.1
 
 Cooperazione economica e tecnica
 
-Sezione 3: Circostanze importanti e impreviste
-Il Fondo ha la facoltà di variare le percentuali e la frequenza delle assegnazioni e
-degli annullamenti nel restante periodo di durata di un periodo di base, modificare la
-durata di un periodo di base o iniziare un nuovo periodo di base qualora, in un
-momento qualsiasi, lo ritenga opportuno a causa di circostanze importanti ed impreviste.
 Sezione 4: Decisioni relative ad assegnazioni ed annullamenti
 a)
 
-Le decisioni di cui alla sezione 2, commi a), b) e c) e alla sezione 3 del
-presente articolo sono prese dal Consiglio dei governatori sulla base delle
-proposte avanzate dal Direttore generale, sentito il Consiglio dei direttori
-esecutivi.
+Le decisioni di cui alla sezione 2, commi a), b) e c) e alla sezione 3 del presente articolo sono prese dal Consiglio dei governatori sulla base delle proposte avanzate dal Direttore generale, sentito il Consiglio dei direttori esecutivi.
 
 b)
 
 Prima di formulare una qualsiasi proposta, il Direttore generale, dopo aver
 verificato che essa sia conforme alle disposizioni contenute nella sezione 1,
 comma a) del presente articolo, procede a consultazioni per accertare che la
-proposta raccolga ampia adesione fra i partecipanti. Inoltre, prima di formulare una proposta in merito alla prima assegnazione, il Direttore generale
-accerta che siano state osservate le disposizioni di cui alla sezione 1, comma
-b) del presente articolo e che sussista una larga adesione fra i partecipanti
-circa l’inizio delle assegnazioni; dopo l’istituzione del Conto speciale di
-prelievo, una volta accertato ciò, egli formula una proposta per la prima
-assegnazione.
+proposta raccolga ampia adesione fra i partecipanti. Inoltre, prima di formulare una proposta in merito alla prima assegnazione, il Direttore generale accerta che siano state osservate le disposizioni di cui alla sezione 1, comma b)
+del presente articolo e che sussista una larga adesione fra i partecipanti circa
+l’inizio delle assegnazioni; dopo l’istituzione del Conto speciale di prelievo,
+una volta accertato ciò, egli formula una proposta per la prima assegnazione.
 
 c)
 
@@ -1909,29 +1823,29 @@ iv) al massimo sei mesi dopo averne ricevuta richiesta da parte del Consiglio de
 con la riserva che, se ai sensi dei suindicati numeri i) iii) e iv), il Direttore
 generale abbia accertato che nessuna delle proposte che egli ritiene compatibili con le disposizioni contenute nella sezione 1 del presente articolo goda
 di un’ampia adesione tra i partecipanti in conformità del comma b) di cui
-sopra, ne riferisce al Consiglio dei governatori e al Consiglio dei direttori
-esecutivi.
+sopra, ne riferisce al Consiglio dei governatori e al Consiglio dei direttori esecutivi.
 
 d)
-
-34
 
 È richiesta la maggioranza dell’ottantacinque per cento dei voti complessivi
 per ogni decisione adottata ai sensi della sezione 2, commi a), b) e c) o della
 sezione 3 del presente articolo, salvo che per le decisioni di cui alla sezione 3
 relative ad una riduzione delle percentuali di assegnazione.
 
-Fondo monetario internazionale
-
 Art. XIX
-
-0.979.1
 
 Operazioni e transazioni in diritti speciali di prelievo
 
 Sezione 1: Utilizzazione dei diritti speciali di prelievo
 I diritti speciali di prelievo possono essere utilizzati per le operazioni e le transazioni
 autorizzate ai sensi del presente statuto.
+
+34
+
+Fondo monetario internazionale
+
+0.979.1
+
 Sezione 2: Operazioni e transazioni fra partecipanti
 a)
 
@@ -1940,9 +1854,8 @@ per ottenere una somma equivalente di valuta da un altro partecipante designato 
 
 b)
 
-Ogni partecipante può, d’accordo con un altro partecipante, utilizzare i
-propri diritti speciali di prelievo per ottenere da lui una somma equivalente
-di valuta.
+Ogni partecipante può, d’accordo con un altro partecipante, utilizzare i propri diritti speciali di prelievo per ottenere da lui una somma equivalente di
+valuta.
 
 c)
 
@@ -1983,33 +1896,29 @@ i principi stabiliti al comma a) di cui sopra, al fine di ottenere da un altro
 partecipante – designato conformemente alla sezione 5 del presente articolo
 – un ammontare equivalente di valuta che favorisca la ricostituzione della
 sua posizione da parte dell’altro partecipante, ai sensi della sezione 6, comma a) del presente articolo, che eviti o riduca un saldo negativo dell’altro
+partecipante o compensi l’effetto della non osservanza da parte dell’altro
+partecipante del principio enunciato al comma a) di cui sopra.
 
+Sezione 4: Obbligo di fornire valuta
+a)
+
+Il partecipante designato dal Fondo secondo il disposto della sezione 5 del
+presente articolo, fornisce, a richiesta, ad un partecipante che utilizzi diritti
 35
 
 0.979.1
 
 Cooperazione economica e tecnica
 
-partecipante o compensi l’effetto della non osservanza da parte dell’altro
-partecipante del principio enunciato al comma a) di cui sopra.
-Sezione 4: Obbligo di fornire valuta
-a)
-
-Il partecipante designato dal Fondo secondo il disposto della sezione 5 del
-presente articolo, fornisce, a richiesta, ad un partecipante che utilizzi diritti
 speciali di prelievo ai sensi della sezione 2, comma a) del presente articolo,
 valuta convertibile di fatto. L’obbligo imposto ad un partecipante di fornire
 valuta non può superare il limite in corrispondenza del quale le sue disponibilità di diritti speciali di prelievo in eccesso alla sua assegnazione cumulativa abbiano raggiunto un ammontare pari a due volte l’assegnazione cumulativa netta ricevuta o a quel limite più elevato convenuto tra il partecipante
 ed il Fondo.
-
 b)
 
 Ogni partecipante può fornire valuta in misura superiore al limite obbligatorio o ad ogni limite più elevato convenuto.
 
 Sezione 5: Designazione dei partecipanti chiamati a fornire valuta
-
-36
-
 a)
 
 Il Fondo fa sì che un partecipante sia in grado di utilizzare i propri diritti
@@ -2020,8 +1929,7 @@ volta il Fondo ritiene opportuno adottare:
 i) un partecipante può essere designato se la posizione della sua bilancia
 dei pagamenti e delle sue riserve lorde è sufficientemente forte; il che
 non esclude, tuttavia, la possibilità di designare partecipanti con forti
-posizioni di riserva, ma con bilance dei pagamenti che presentino
-moderati disavanzi. Tali partecipanti vengono designati in modo che sia
+posizioni di riserva, ma con bilance dei pagamenti che presentino moderati disavanzi. Tali partecipanti vengono designati in modo che sia
 possibile ottenere nel corso del tempo una equilibrata distribuzione tra
 questi delle disponibilità in diritti speciali di prelievo;
 ii) un partecipante può essere designato per favorire la ricostituzione di cui
@@ -2042,27 +1950,28 @@ designazione enunciate nell’allegato F o le norme che potranno essere adottate
 c)
 
 Le norme di designazione possono essere oggetto di riesame in ogni momento e, se del caso, possono venire adottate nuove norme. A meno che non ne
+vengano adottate di nuove, continuano ad applicarsi le norme in vigore al
+momento del riesame.
+
+Sezione 6: Ricostituzione
+a)
+
+36
+
+I partecipanti che utilizzano i diritti speciali di prelievo devono ricostituire le
+loro disponibilità in tali diritti ai sensi delle norme di ricostituzione contenu-
 
 Fondo monetario internazionale
 
 0.979.1
 
-vengano adottate di nuove, continuano ad applicarsi le norme in vigore al
-momento del riesame.
-Sezione 6: Ricostituzione
-a)
-
-I partecipanti che utilizzano i diritti speciali di prelievo devono ricostituire le
-loro disponibilità in tali diritti ai sensi delle norme di ricostituzione contenute nell’allegato G o di qualsiasi altra norma che venisse adottata ai sensi del
+te nell’allegato G o di qualsiasi altra norma che venisse adottata ai sensi del
 seguente comma b).
-
 b)
 
-Le norme di ricostituzione possono essere oggetto di riesame in ogni
-momento e, se del caso, possono venire adottate nuove norme. A meno che
-non ne vengano adottate nuove norme o non venga decisa l’abrogazione
-delle norme concernenti la ricostituzione, continuano ad applicarsi le norme
-in vigore al momento del riesame. Per l’adozione, l’emendamento o l’abrogazione delle norme concernenti la ricostituzione è richiesta la maggioranza
+Le norme di ricostituzione possono essere oggetto di riesame in ogni momento e, se del caso, possono venire adottate nuove norme. A meno che non
+ne vengano adottate nuove norme o non venga decisa l’abrogazione delle
+norme concernenti la ricostituzione, continuano ad applicarsi le norme in vigore al momento del riesame. Per l’adozione, l’emendamento o l’abrogazione delle norme concernenti la ricostituzione è richiesta la maggioranza
 dell’ottantacinque per cento del totale dei voti complessivi.
 
 Sezione 7: Tassi di cambio
@@ -2079,8 +1988,7 @@ b)
 
 A maggioranza dell’ottantacinque per cento del totale dei voti complessivi, il
 Fondo può adottare politiche che, in circostanze eccezionali, a maggioranza
-del settanta per cento del totale dei voti complessivi, autorizzino i partecipanti che effettuano transazioni, ai sensi della sezione 2, comma b) del
-presente articolo, a concordare tassi di cambio diversi da quelli applicabili in
+del settanta per cento del totale dei voti complessivi, autorizzino i partecipanti che effettuano transazioni, ai sensi della sezione 2, comma b) del presente articolo, a concordare tassi di cambio diversi da quelli applicabili in
 conformità dei precedente comma a).
 
 c)
@@ -2105,6 +2013,9 @@ riscosse sia sufficiente o no per pagare l’interesse.
 Sezione 2: Provvigioni
 Il Fondo percepisce da ogni partecipante provvigioni ad un tasso uguale per ogni
 partecipante sull’ammontare delle assegnazioni cumulative nette di diritti speciali di
+prelievo da loro ricevute e dell’eventuale saldo negativo del partecipante o dell’importo corrispondente alle provvigioni non pagate.
+Sezione 3: Tassi d’interesse e di provvigioni
+Il Fondo stabilisce, a maggioranza del settanta per cento del totale dei voti complessivi, il tasso di interesse. Il tasso delle provvigioni è uguale al tasso di interesse.
 
 37
 
@@ -2112,9 +2023,6 @@ partecipante sull’ammontare delle assegnazioni cumulative nette di diritti spe
 
 Cooperazione economica e tecnica
 
-prelievo da loro ricevute e dell’eventuale saldo negativo del partecipante o dell’importo corrispondente alle provvigioni non pagate.
-Sezione 3: Tassi d’interesse e di provvigioni
-Il Fondo stabilisce, a maggioranza del settanta per cento del totale dei voti complessivi, il tasso di interesse. Il tasso delle provvigioni è uguale al tasso di interesse.
 Sezione 4: Ripartizione delle spese
 Quando sia stabilito di procedere al rimborso previsto dall’articolo XVI, sezione 2, il
 Fondo effettua a questo scopo prelevamenti sulle assegnazioni cumulative nette, allo
@@ -2138,12 +2046,9 @@ Amministrazione del Conto generale e del Conto speciale di prelievo
 Il Conto generale e il Conto speciale di prelievo vengono amministrati in
 conformità delle disposizioni dell’articolo XII, fatto salvo quanto segue:
 i) Per le riunioni del Consiglio dei governatori o per le decisoni da esso
-adottate in merito a questioni concernenti esclusivamente il Conto
-speciale di prelievo, si tiene conto, ai fini delle convocazioni o per
-determinare se esista il quorum necessario o se una decisione sia stata
-presa con la maggioranza dei voti prescritta, delle richieste o della
-presenza e dei voti dei governatori nominati dagli Stati che hanno la
-qualità di partecipanti.
+adottate in merito a questioni concernenti esclusivamente il Conto speciale di prelievo, si tiene conto, ai fini delle convocazioni o per determinare se esista il quorum necessario o se una decisione sia stata presa
+con la maggioranza dei voti prescritta, delle richieste o della presenza e
+dei voti dei governatori nominati dagli Stati che hanno la qualità di partecipanti.
 ii) Per le decisioni del Consiglio dei direttori esecutivi su questioni concernenti esclusivamente il Conto speciale di prelievo, hanno diritto di
 votare soltanto i direttori esecutivi nominati o eletti da almeno uno
 Stato membro che ha la qualità di partecipante. Ciascuno di questi direttori esecutivi ha diritto al numero di voti attribuiti allo Stato membro
@@ -2154,17 +2059,18 @@ prescritta, si tiene conto soltanto della presenza dei direttori esecutivi
 nominati od eletti dagli Stati membri che hanno la qualità di
 partecipanti e dei voti attribuiti a questi ultimi. Ai fini della presente
 disposizione, un accordo concluso secondo il disposto dell’articolo XII,
-
-Fondo monetario internazionale
-
-0.979.1
-
 sezione 3, numeri i) ii) abilita un direttore esecutivo a votare e ad
 esprimere il numero di voti attribuiti allo Stato membro.
 iii) Per tutto quanto riguarda l’amministrazione generale del Fondo, ivi
 compresi i rimborsi ai sensi dell’articolo XVI, sezione 2 e per stabilire
 se una questione interessi contemporaneamente ai due conti o soltanto
-al Conto speciale di prelievo, le decisioni vengono prese come se si trattasse esclusivamente del Conto generale. Le decisioni relative al metodo di computo del diritto speciale di prelievo, all’accettazione e al possesso di diritti speciali di prelievo nel Conto delle risorse generali del
+al Conto speciale di prelievo, le decisioni vengono prese come se si trattasse esclusivamente del Conto generale. Le decisioni relative al meto-
+
+Fondo monetario internazionale
+
+0.979.1
+
+do di computo del diritto speciale di prelievo, all’accettazione e al possesso di diritti speciali di prelievo nel Conto delle risorse generali del
 Conto generale e alla loro utilizzazione, come ogni altra decisione relativa alle operazioni e alle transazioni effettuate attraverso il Conto delle
 risorse generali del Conto generale e il Conto speciale di prelievo sono
 prese alle maggioranze prescritte per le decisioni relative alle questioni
@@ -2173,8 +2079,7 @@ indicato in ogni decisione riguardante questioni concernenti il Conto
 speciale di prelievo.
 b)
 
-Oltre ai privilegi e alle immunità accordate ai sensi dell’articolo IX del
-presente statuto, i diritti speciali di prelievo e le operazioni e le transazioni di
+Oltre ai privilegi e alle immunità accordate ai sensi dell’articolo IX del presente statuto, i diritti speciali di prelievo e le operazioni e le transazioni di
 cui saranno oggetto non sono soggetti a imposte di alcun genere.
 
 c)
@@ -2206,6 +2111,7 @@ Oltre agli obblighi assunti in materia di diritti speciali di prelievo ai sensi 
 articoli del presente statuto, ogni partecipante si impegna a collaborare con il Fondo
 e con gli altri partecipanti al fine di facilitare il funzionamento corretto del Conto
 speciale di prelievo e l’adeguato impiego dei diritti speciali di prelievo, conformemente alle disposizioni del presente statuto e con l’obiettivo di rendere i diritti
+speciali di prelievo lo strumento principale di riserva del sistema monetario internazionale.
 
 39
 
@@ -2213,7 +2119,6 @@ speciale di prelievo e l’adeguato impiego dei diritti speciali di prelievo, co
 
 Cooperazione economica e tecnica
 
-speciali di prelievo lo strumento principale di riserva del sistema monetario internazionale.
 Art. XXIII
 
 Sospensione delle operazioni e transazioni in diritti speciali
@@ -2222,10 +2127,9 @@ di prelievo
 Sezione 1: Disposizioni di emergenza
 Nel caso di emergenza o di circostanze impreviste, tali da minacciare lo svolgimento
 delle operazioni del Fondo per quanto attiene al Conto speciale di prelievo, il Consiglio dei direttori esecutivi può, a maggioranza dell’ottantacinque per cento dei voti
-complessivi, decidere di sospendere, per un periodo non superiore all’anno,
-l’applicazione di qualsiasi disposizione relativa ai diritti speciali di prelievo. In tal
-caso diventano esecutive le disposizioni di cui all’articolo XXVII, sezione 1, commi
-b), c) e d).
+complessivi, decidere di sospendere, per un periodo non superiore all’anno, l’applicazione di qualsiasi disposizione relativa ai diritti speciali di prelievo. In tal caso
+diventano esecutive le disposizioni di cui all’articolo XXVII, sezione 1, commi b),
+c) e d).
 Sezione 2: Mancato adempimento degli obblighi
 
 40
@@ -2243,8 +2147,7 @@ speciali di prelievo acquistati dopo la sospensione.
 c)
 
 Saranno adottate norme esecutive allo scopo di assicurare che, prima che si
-proceda nei confronti di un partecipante ai sensi del comma a) o b) di cui
-sopra, il partecipante sia informato immediatamente degli addebiti ad esso
+proceda nei confronti di un partecipante ai sensi del comma a) o b) di cui sopra, il partecipante sia informato immediatamente degli addebiti ad esso
 mossi e gli sia data la possibilità di esporre le sue ragioni, sia verbalmente
 sia per iscritto. Il partecipante, informato degli addebiti mossigli ai sensi del
 comma a) di cui sopra, si astiene dal fare uso dei diritti speciali di prelievo
@@ -2254,8 +2157,7 @@ d)
 
 Le sospensioni decise ai sensi del precedente comma a) o b), o le limitazioni
 imposte ai sensi del comma c) di cui sopra, non hanno alcun effetto
-sull’obbligo del partecipante di fornire valuta ai sensi del l’articolo XIX,
-sezione 4.
+sull’obbligo del partecipante di fornire valuta ai sensi del l’articolo XIX, sezione 4.
 
 e)
 
@@ -2271,15 +2173,15 @@ f)
 Il diritto di un partecipante ad utilizzare i propri diritti speciali di prelievo
 non sarà sospeso in conseguenza del fatto che egli abbia perduto la facoltà di
 utilizzare le risorse del Fondo ai sensi dell’articolo V, sezione 5, dell’articolo
-
-Fondo monetario internazionale
-
-0.979.1
-
 VI, sezione 1 o dell’articolo XXVI, sezione 2, comma a). L’articolo XXVI,
 sezione 2 non è applicato qualora il partecipante non abbia adempiuto ad uno
 qualsiasi dei suoi obblighi relativi ai diritti speciali di prelievo.
+
+Fondo monetario internazionale
+
 Art. XXIV
+
+0.979.1
 
 Cessazione della partecipazione
 
@@ -2301,29 +2203,23 @@ a)
 Quando un partecipante pone termine alla propria partecipazione al Conto
 speciale di prelievo, cessano tutte le sue operazioni e transazioni in diritti
 speciali di prelievo, salvo autorizzazione altrimenti concordata ai sensi del
-seguente comma c), al fine di facilitare un regolamento o ai sensi delle
-sezioni 3, 5 e 6 del presente articolo o dell’allegato H. L’interesse e le
-commissioni maturate alla data della cessazione della partecipazione e le
-spese ripartite prima di tale data, ma non ancora pagate, sono regolati in
-diritti speciali di prelievo.
+seguente comma c), al fine di facilitare un regolamento o ai sensi delle sezioni 3, 5 e 6 del presente articolo o dell’allegato H. L’interesse e le commissioni maturate alla data della cessazione della partecipazione e le spese ripartite prima di tale data, ma non ancora pagate, sono regolati in diritti speciali
+di prelievo.
 
 b)
 
 Il Fondo è tenuto a riacquistare tutti i diritti speciali di prelievo detenuti dal
 partecipante uscente; quest’ultimo è obbligato a pagare al Fondo una somma
-uguale alla propria assegnazione cumulativa netta nonché di ogni altro
-ammontare dovuto e maturato per effetto della sua partecipazione al Conto
-speciale di prelievo. Questi impegni sono compensati tra loro e l’ammontare
-dei diritti speciali di prelievo detenuti dal partecipante uscente, che servono
-per estinguere i suoi obblighi verso il Fondo, è annullato.
+uguale alla propria assegnazione cumulativa netta nonché di ogni altro ammontare dovuto e maturato per effetto della sua partecipazione al Conto speciale di prelievo. Questi impegni sono compensati tra loro e l’ammontare dei
+diritti speciali di prelievo detenuti dal partecipante uscente, che servono per
+estinguere i suoi obblighi verso il Fondo, è annullato.
 
 c)
 
 È concordato con ragionevole sollecitudine tra il partecipante uscente e il
 Fondo il regolamento di ogni obbligo del partecipante uscente o del Fondo
 che potrebbe sussistere dopo la compensazione di cui al precedente comma
-b). Qualora non si riuscisse a raggiungere sollecitamente un accordo, si
-applicano le norme di cui all’allegato H.
+b). Qualora non si riuscisse a raggiungere sollecitamente un accordo, si applicano le norme di cui all’allegato H.
 
 Sezione 3: Interessi e provvigioni
 A partire dalla data di cessazione della partecipazione, il Fondo corrisponde un
@@ -2334,14 +2230,15 @@ speciali di prelievo. Il partecipante uscente ha diritto di acquistare diritti s
 prelievo con valuta convertibile di fatto, in pagamento di provvigioni o quote di
 spesa, per mezzo di una transazione con un partecipante designato dal Fondo, o
 mediante accordo con un qualsiasi altro possessore, o di poter disporre di diritti
-speciali di prelievo ricevuti a titolo di interessi in una transazione con un parte41
+speciali di prelievo ricevuti a titolo di interessi in una transazione con un partecipante designato ai sensi dell’articolo XIX, sezione 5 o mediante accordo con un
+altro possessore.
+
+41
 
 0.979.1
 
 Cooperazione economica e tecnica
 
-cipante designato ai sensi dell’articolo XIX, sezione 5 o mediante accordo con un
-altro possessore.
 Sezione 4: Regolamento degli obblighi verso il Fondo
 Il Fondo utilizza la valuta ricevuta dal partecipante uscente per riacquistare i diritti
 speciali di prelievo detenuti dai partecipanti in rapporto all’ammontare in cui le
@@ -2388,16 +2285,15 @@ Si può procedere alla liquidazione del Conto speciale di prelievo soltanto a
 seguito di una decisione del Consiglio dei governatori. In caso di emergenza,
 ove il Consiglio dei direttori esecutivi riconosca la necessità che si provveda
 alla liquidazione del Conto speciale di prelievo, esso può, in attesa di una
-decisione del Consiglio dei governatori, sospendere temporaneamente le
-assegnazioni, gli annullamenti e ogni altra operazione e transazione in diritti
+decisione del Consiglio dei governatori, sospendere temporaneamente le assegnazioni, gli annullamenti e ogni altra operazione e transazione in diritti
 speciali di prelievo. La decisione del Consiglio dei governatori di liquidare il
+Fondo implica automaticamente quella di liquidare anche il Conto generale e
+il Conto speciale di prelievo.
 
 Fondo monetario internazionale
 
 0.979.1
 
-Fondo implica automaticamente quella di liquidare anche il Conto generale e
-il Conto speciale di prelievo.
 b)
 
 La decisione del Consiglio dei governatori di liquidare il Conto speciale di
@@ -2415,12 +2311,9 @@ XXIV, fatto salvo quanto disposto dall’allegato H, comma 4 e dall’allegato I
 c)
 
 In caso di liquidazione del Conto speciale di prelievo, l’interesse e le provvigioni maturati fino alla data di tale liquidazione e le spese ripartite prima
-di quella data, ma non ancora pagate, sono regolati in diritti speciali di
-prelievo. Il Fondo è obbligato a riacquistare tutti i diritti speciali di prelievo
-detenuti dai possessori ed ogni partecipante deve versare al Fondo un
-ammontare uguale alla assegnazione cumulativa netta di diritti speciali di
-prelievo ed ogni altro ammontare dovuto per effetto della partecipazione al
-Conto speciale di prelievo.
+di quella data, ma non ancora pagate, sono regolati in diritti speciali di prelievo. Il Fondo è obbligato a riacquistare tutti i diritti speciali di prelievo detenuti dai possessori ed ogni partecipante deve versare al Fondo un ammontare uguale alla assegnazione cumulativa netta di diritti speciali di prelievo
+ed ogni altro ammontare dovuto per effetto della partecipazione al Conto
+speciale di prelievo.
 
 d)
 
@@ -2434,9 +2327,9 @@ Sezione 1: Diritto di ritiro degli Stati membri
 Ogni partecipante può recedere dal Fondo, in qualsiasi momento, inviando una
 comunicazione scritta al Fondo presso la sede centrale. Il ritiro diventa operante
 dalla data di ricevimento di tale comunicazione.
-Sezione 2 4: Ritiro obbligatorio
+Sezione 2 5: Ritiro obbligatorio
 
-4
+5
 
 a)
 
@@ -2448,12 +2341,12 @@ VI sezione 1.
 b)
 
 Qualora, dopo un lasso di tempo ragionevole dal momento in cui è dichiarato decaduto ai sensi del precedente comma a), lo Stato membro persista a
-non ottemperare ad uno degli obblighi contenuti nel presente statuto, a
-maggioranza del settanta per cento dei voti complessivi, il Fondo può
-sospendere lo Stato membro dal diritto di voto. Durante il periodo di sospen-
+non ottemperare ad uno degli obblighi contenuti nel presente statuto, a maggioranza del settanta per cento dei voti complessivi, il Fondo può sospendere
+lo Stato membro dal diritto di voto. Durante il periodo di sospensione si
+applicano le disposizioni dell’allegato L. Il Fondo può revocare la sospen-
 
-Nuovo testo giusta il n. 2 del decreto approvato dal Consiglio dei governatori il
-28 gui. 1990, entrato in vigore per la Svizzera l’11 nov. 1992 (RU 1993 2351).
+Nuovo testo giusta il n. 2 del D approvato dal Consiglio dei governatori il
+28 gui. 1990, in vigore per la Svizzera dall’11 nov. 1992 (RU 1993 2351).
 
 43
 
@@ -2461,15 +2354,13 @@ Nuovo testo giusta il n. 2 del decreto approvato dal Consiglio dei governatori i
 
 Cooperazione economica e tecnica
 
-sione si applicano le disposizioni dell’allegato L. Il Fondo può revocare la
-sospensione in qualsiasi momento a maggioranza del settanta per cento dei
-voti complessivi.
+sione in qualsiasi momento a maggioranza del settanta per cento dei voti
+complessivi.
 c)
 
-Qualora, dopo un lasso di tempo ragionevole dal momento in cui è stata
-decisa la sospensione ai sensi del precedente comma b), lo Stato membro
-persista a non ottemperare ad uno degli obblighi contenuti nel presente statuto, una decisione del Consiglio dei governatori, presa a maggioranza
-dell’ottantacinque per cento dei voti complessivi, può ingiungergli di recedere dal Fondo.
+Qualora, dopo un lasso di tempo ragionevole dal momento in cui è stata decisa la sospensione ai sensi del precedente comma b), lo Stato membro persista a non ottemperare ad uno degli obblighi contenuti nel presente statuto,
+una decisione del Consiglio dei governatori, presa a maggioranza dell’ottantacinque per cento dei voti complessivi, può ingiungergli di recedere dal
+Fondo.
 
 d)
 
@@ -2549,10 +2440,8 @@ La liquidazione è effettuata secondo le modalità previste dall’allegato K.
 Art. XXVIII Emendamenti
 a)
 
-Ogni proposta, da parte di uno Stato membro, di un governatore o del
-Consiglio dei direttori esecutivi, intesa ad apportare modifiche al presente
-statuto viene inoltrata al presidente del Consiglio dei governatori, il quale la
-trasmette a quest’ultimo. Se il Consiglio approva l’emendamento proposto, il
+Ogni proposta, da parte di uno Stato membro, di un governatore o del Consiglio dei direttori esecutivi, intesa ad apportare modifiche al presente statuto
+viene inoltrata al presidente del Consiglio dei governatori, il quale la trasmette a quest’ultimo. Se il Consiglio approva l’emendamento proposto, il
 Fondo chiede a tutti gli Stati membri, con lettera circolare o telegramma, se
 lo accettino. Quando l’emendamento proposto sia stato accettato dai tre
 quinti degli Stati membri, che dispongano dell’ottantacinque per cento dei
@@ -2594,12 +2483,10 @@ In tutti i casi in cui il Consiglio dei direttori esecutivi ha adottato una deci
 data di tale decisione, ogni Stato membro può chiedere che la questione sia
 deferita al Consiglio dei governatori, la cui decisione è definitiva. Ogni questione deferita al Consiglio dei governatori viene esaminata da un Comitato
 di interpretazione del suddetto Consiglio, i cui membri dispongono ciascuno
-di un voto. Il Consiglio dei governatori determina la composizione del comitato, le procedure che esso deve seguire e la maggioranza richiesta nelle
-diverse votazioni. Ogni decisione adottata da tale comitato è una decisione
-del Consiglio dei governatori, a meno che questo non decida altrimenti, a
-maggioranza dell’ottantacinque per cento dei voti complessivi. In attesa che
-il Consiglio dei governatori si pronunci, se lo ritiene necessario, il Fondo
-può agire in conformità della decisione del Consiglio dei direttori esecutivi.
+di un voto. Il Consiglio dei governatori determina la composizione del comitato, le procedure che esso deve seguire e la maggioranza richiesta nelle diverse votazioni. Ogni decisione adottata da tale comitato è una decisione del
+Consiglio dei governatori, a meno che questo non decida altrimenti, a maggioranza dell’ottantacinque per cento dei voti complessivi. In attesa che il
+Consiglio dei governatori si pronunci, se lo ritiene necessario, il Fondo può
+agire in conformità della decisione del Consiglio dei direttori esecutivi.
 
 c)
 
@@ -2631,8 +2518,7 @@ conformità dell’articolo III, sezione 4.
 b)
 
 Per accordo stand-by, si intende una decisione con la quale il Fondo assicura
-uno Stato membro della sua possibilità di effettuare, in conformità della
-decisione stessa, acquisti presso il Conto delle risorse generali in un determinato lasso di tempo e sino a concorrenza di un determinato importo.
+uno Stato membro della sua possibilità di effettuare, in conformità della decisione stessa, acquisti presso il Conto delle risorse generali in un determinato lasso di tempo e sino a concorrenza di un determinato importo.
 
 c)
 
@@ -2660,10 +2546,8 @@ Per pagamenti per transazioni correnti, si intendono i pagamenti il cui oggetto 
 1) tutti i pagamenti dovuti nell’ambito del commercio estero e delle altre
 operazioni correnti, compresi i servizi, oltre alle normali agevolazioni
 bancarie e creditizie a breve termine;
-2) i pagamenti dovuti per interessi su prestiti o per redditi netti da altri
-investimenti;
-3) i pagamenti di importo modesto per l’ammortamento di prestiti o di
-investimenti diretti;
+2) i pagamenti dovuti per interessi su prestiti o per redditi netti da altri investimenti;
+3) i pagamenti di importo modesto per l’ammortamento di prestiti o di investimenti diretti;
 4) l’invio di fondi di importo modesto per oneri di famiglia.
 Il Fondo può, previa consultazione degli Stati membri interessati, decidere se
 alcune transazioni specifiche debbano essere considerate come transazioni
@@ -2672,8 +2556,7 @@ correnti o come transazioni in capitale.
 e)
 
 Per assegnazione cumulativa netta di diritti speciali di prelievo, si intende
-l’insieme di diritti speciali di prelievo assegnati a un partecipante, previa
-detrazione dei diritti annullati in conformità dell’articolo XVIII, sezione 2,
+l’insieme di diritti speciali di prelievo assegnati a un partecipante, previa detrazione dei diritti annullati in conformità dell’articolo XVIII, sezione 2,
 comma a).
 
 f)
@@ -2697,8 +2580,7 @@ ogni altro atto nel corso del quale il Fondo utilizzi o riceva attivi monetari.
 i)
 
 Per transazione in diritti speciali di prelievo, si intende lo scambio di diritti
-speciali di prelievo contro altri attivi monetari; per operazione in diritti
-speciali di prelievo, si intende ogni altro impiego di diritti speciali di prelievo.
+speciali di prelievo contro altri attivi monetari; per operazione in diritti speciali di prelievo, si intende ogni altro impiego di diritti speciali di prelievo.
 
 Art. XXXI
 
@@ -2720,8 +2602,7 @@ maggio 1945.
 Sezione 2: Firma
 a)
 
-Ciascuno dei governi a nome dei quali viene firmato il presente accordo
-deve depositare presso il governo degli Stati Uniti d’America uno strumento
+Ciascuno dei governi a nome dei quali viene firmato il presente accordo deve depositare presso il governo degli Stati Uniti d’America uno strumento
 nel quale dichiari di aver accettato il presente accordo in conformità delle
 proprie leggi e di aver preso tutti i provvedimenti necessari per poter adempire a tutti gli obblighi che si assume in base al presente statuto.
 
@@ -2741,8 +2622,7 @@ stati depositati.
 
 d)
 
-Nel momento in cui il presente accordo è firmato a suo nome, ciascun
-governo consegna al governo degli Stati Uniti d’America un centesimo
+Nel momento in cui il presente accordo è firmato a suo nome, ciascun governo consegna al governo degli Stati Uniti d’America un centesimo
 dell’uno per cento della totalità della propria sottoscrizione in oro o in dollari
 degli Stati Uniti, per coprire le spese amministrative del Fondo. Il governo
 degli Stati Uniti d’America detiene tali fondi in deposito su un conto speciale e li trasferisce al Consiglio dei governatori del Fondo, alla prima riunione
@@ -2752,8 +2632,7 @@ ai governi che li hanno versati.
 
 e)
 
-Il presente accordo può essere firmato a Washington, a nome dei governi
-degli Stati elencati all’allegato A, sino al 31 dicembre 1945.
+Il presente accordo può essere firmato a Washington, a nome dei governi degli Stati elencati all’allegato A, sino al 31 dicembre 1945.
 
 f)
 
@@ -2768,21 +2647,18 @@ delle proprie colonie, dei territori d’oltremare, dei territori sotto la loro 
 
 h)
 
-Il precedente comma d) entra in vigore per ogni governo firmatario con
-decorrenza dalla data della firma.
+Il precedente comma d) entra in vigore per ogni governo firmatario con decorrenza dalla data della firma.
 (Nel testo originale, la disposizione seguente, relativa alla firma e al deposito
 dello statuto, figura dopo l’articolo XX).
 
-48
+Fatto a Washington, in un’unica copia, depositata presso gli archivi del governo
+degli Stati Uniti d’America, il quale deve trasmetterne copie autenticate tutti i go48
 
 Fondo monetario internazionale
 
 0.979.1
 
-Fatto a Washington, in un’unica copia, depositata presso gli archivi del governo
-degli Stati Uniti d’America, il quale deve trasmetterne copie autenticate tutti i
-governi elencati all’allegato A e a tutti gli altri che saranno ammessi i qualità di
-membri a norma delle disposizioni dell’articolo II, sezione 2.
+verni elencati all’allegato A e a tutti gli altri che saranno ammessi i qualità di membri a norma delle disposizioni dell’articolo II, sezione 2.
 (Seguono le firme)
 
 49
@@ -2970,9 +2846,8 @@ fino;
 b)
 
 vendere inoltre l’oro detenuto al 31 agosto 1975, sino a concorrenza di
-25 milioni di once di oro fino, a beneficio degli Stati membri in via di sviluppo che erano tali a quella data; resta peraltro inteso che viene trasferita
-direttamente a ciascuno dei suddetti Stati membri la frazione di ogni profitto
-o plusvalenza sull’oro corrispondente alla percentuale costituita, al 31 agosto
+25 milioni di once di oro fino, a beneficio degli Stati membri in via di sviluppo che erano tali a quella data; resta peraltro inteso che viene trasferita direttamente a ciascuno dei suddetti Stati membri la frazione di ogni profitto o
+plusvalenza sull’oro corrispondente alla percentuale costituita, al 31 agosto
 1975, dalla quota di ognuno di questi Stati membri sul totale delle quote di
 tutti gli Stati membri alla medesima data. L’obbligo imposto al Fondo in certi casi, ai termini dell’articolo V, sezione 12, comma c), di consultare uno
 Stato membro, di ottenerne l’assenso o di scambiarne la valuta con quella di
@@ -3014,11 +2889,11 @@ Fondo vi fa obiezione; in tal caso lo Stato membro interessato deve conformarsi 
 disposizioni del precedente paragrafo 3. Il Fondo non può formulare obiezioni
 fondate sugli orientamenti sociali o politici dello Stato membro che propone la
 parità.
-5. Ciascuno Stato membro che fissi una parità per la sua moneta s’impegna,
-mediante adeguate misure consone al presente statuto, a vigilare perché i tassi minimo e massimo ai quali la sua moneta si cambia sul proprio territorio, nelle transazioni di cambio in contanti, contro le valute di altri Stati membri che abbiano fissato la
-parità della rispettiva moneta, non differiscano dalla parità per più del quattro e
-mezzo per cento o nella misura del o degli altri margini che il Fondo può adottare a
-maggioranza dell’ottantacinque per cento dei voti complessivi.
+5. Ciascuno Stato membro che fissi una parità per la sua moneta s’impegna, mediante adeguate misure consone al presente statuto, a vigilare perché i tassi minimo e
+massimo ai quali la sua moneta si cambia sul proprio territorio, nelle transazioni di
+cambio in contanti, contro le valute di altri Stati membri che abbiano fissato la parità
+della rispettiva moneta, non differiscano dalla parità per più del quattro e mezzo per
+cento o nella misura del o degli altri margini che il Fondo può adottare a maggioranza dell’ottantacinque per cento dei voti complessivi.
 6. Uno Stato membro può proporre di modificare la parità della sua moneta soltanto
 per correggere o prevenire uno squilibrio strutturale. Si può operare una modifica
 solo per proposta dello Stato membro interessato e previa consultazione del Fondo.
@@ -3057,19 +2932,16 @@ ai suoi obblighi di cui all’articolo IV, sezione 1.
 moneta di uno Stato membro, questo può proporre in qualsiasi momento un’altra
 parità.
 11. Fatte salve le disposizioni del precedente paragrafo 6, a maggioranza del settanta per cento dei voti complessivi il Fondo può modificare secondo percentuali uniformi tutte le parità, se il diritto speciale di prelievo costituisce il denominatore
-comune e se la modifica non incide sul valore del diritto speciale di prelievo.
-Nondimeno, la parità della moneta di uno Stato membro non viene modificata in
-applicazione della presente disposizione se, nei sette giorni successivi alla decisione
-del Fondo, lo Stato membro interessato gli notifichi di non desiderare una modifica
-della parità della sua moneta in base alla suddetta decisione.
+comune e se la modifica non incide sul valore del diritto speciale di prelievo. Nondimeno, la parità della moneta di uno Stato membro non viene modificata in applicazione della presente disposizione se, nei sette giorni successivi alla decisione del
+Fondo, lo Stato membro interessato gli notifichi di non desiderare una modifica della
+parità della sua moneta in base alla suddetta decisione.
 
 54
 
-0.979.1
-
 Fondo monetario internazionale
 
-Allegato D5
+0.979.1
+Allegato D7
 
 Il Collegio
 1 a)
@@ -3078,8 +2950,7 @@ Ogni Stato membro che nomina un direttore esecutivo ed ogni gruppo di
 Stati membri che incarica un direttore esecutivo eletto di esprimere il numero di voti attribuitogli nominano come membro del Collegio un consigliere,
 il quale deve essere un governatore o un ministro del governo di uno Stato
 membro o una persona di rango comparabile, e possono nominare un massimo di sette associati. A maggioranza dell’ottantacinque per cento dei voti
-complessivi, il Consiglio dei governatori può modificare il numero di associati che si possono nominare. Il consigliere o associato resta in funzione
-sino alla nomina del suo successore o sino alla successiva elezione ordinaria
+complessivi, il Consiglio dei governatori può modificare il numero di associati che si possono nominare. Il consigliere o associato resta in funzione sino alla nomina del suo successore o sino alla successiva elezione ordinaria
 dei direttori esecutivi, se questa abbia luogo prima della nomina.
 
 b)
@@ -3094,10 +2965,8 @@ abilitato appieno ad agire al suo posto.
 2. a)
 
 Il Collegio vigila sulla gestione e sull’adeguato funzionamento del sistema
-monetario internazionale e in particolare sullo svolgimento continuo del
-processo di aggiustamento e sull’evoluzione della liquidità globale; a tale
-riguardo, segue l’andamento dei trasferimenti di risorse reali ai Paesi in via
-di sviluppo.
+monetario internazionale e in particolare sullo svolgimento continuo del processo di aggiustamento e sull’evoluzione della liquidità globale; a tale riguardo, segue l’andamento dei trasferimenti di risorse reali ai Paesi in via di
+sviluppo.
 
 b)
 
@@ -3118,26 +2987,24 @@ membri può esprimere separatamente i voti attribuiti a ciascuno Stato membro de
 essere espresso da un direttore esecutivo, lo Stato membro interessato può
 accordarsi con un consigliere perché questi esprima il numero di voti attribuitogli.
 
-c)
+7
 
-Nell’esercizio dei poteri delegatigli dal Consiglio dei governatori, il Collegio
-non può prendere decisioni incompatibili con una decisione presa dal suddetto Consiglio; nell’esercizio dei poteri delegatigli dal Consiglio dei governa-
-
-5
-
-Emendato mediante il n. 4 del decreto approvato dal Consiglio dei governatori il
-28 giu. 1990, entrato in vigore per la Svizzera l’11 nov. 1992 (RU 1993 2351).
+Emendato mediante il n. 4 del D approvato dal Consiglio dei governatori il
+28 giu. 1990, in vigore per la Svizzera dall’11 nov. 1992 (RU 1993 2351).
 
 55
 
 0.979.1
+c)
 
 Cooperazione economica e tecnica
 
-tori, il Consiglio dei direttori esecutivi non può prendere decisioni incompatibili con una decisione presa dal suddetto Consiglio o dal Collegio.
+Nell’esercizio dei poteri delegatigli dal Consiglio dei governatori, il Collegio
+non può prendere decisioni incompatibili con una decisione presa dal suddetto Consiglio; nell’esercizio dei poteri delegatigli dal Consiglio dei governatori, il Consiglio dei direttori esecutivi non può prendere decisioni incompatibili con una decisione presa dal suddetto Consiglio o dal Collegio.
+
 4. Il Collegio sceglie il proprio presidente, adotta i regolamenti che ritenga necessari
-od opportuni per svolgere le proprie funzioni e determina tutti gli aspetti delle
-proprie procedure. Il Collegio tiene le riunioni da esso decise o convocate dal Consiglio dei direttori esecutivi.
+od opportuni per svolgere le proprie funzioni e determina tutti gli aspetti delle proprie procedure. Il Collegio tiene le riunioni da esso decise o convocate dal Consiglio
+dei direttori esecutivi.
 5. a)
 
 I poteri del Collegio sono quelli conferiti al Consiglio dei direttori esecutivi
@@ -3156,8 +3023,7 @@ nell’ultima frase del comma b) del precedente paragrafo 3.
 c)
 
 Per regolamento, il Collegio può fissare una procedura per consentire al
-Consiglio dei direttori esecutivi di ottenere il voto dei consiglieri su una
-determinata questione senza indire una riunione del Collegio stesso, quando
+Consiglio dei direttori esecutivi di ottenere il voto dei consiglieri su una determinata questione senza indire una riunione del Collegio stesso, quando
 questo, a giudizio del Consiglio dei direttori esecutivi, debba prendere una
 decisione che non si possa procrastinare sino alla riunione successiva, ma
 non tale da giustificare la convocazione di una riunione speciale.
@@ -3170,8 +3036,7 @@ e ad ogni altra persona abilitata ad assistere a una riunione del Collegio.
 e)
 
 Ai fini del precedente comma b) e del comma b) del precedente paragrafo 3,
-un accordo concluso, ai termini dell’articolo XII, sezione 3, comma i) numero ii), da uno Stato membro o da uno Stato membro avente la qualità di partecipante abilita un consigliere a votare e ad esprimere il numero di voti
-attribuito allo Stato membro interessato.
+un accordo concluso, ai termini dell’articolo XII, sezione 3, comma i) numero ii), da uno Stato membro o da uno Stato membro avente la qualità di partecipante abilita un consigliere a votare e ad esprimere il numero di voti attribuito allo Stato membro interessato.
 
 f)
 
@@ -3227,8 +3092,7 @@ Cooperazione economica e tecnica
 Allegato F
 
 Designazione
-Durante il primo periodo di base, le regole in materia di designazione sono le
-seguenti:
+Durante il primo periodo di base, le regole in materia di designazione sono le seguenti:
 
 58
 
@@ -3263,9 +3127,7 @@ i)
 Ogni partecipante deve utilizzare e ricostituire le sue disponibilità in
 diritti speciali di prelievo in modo tale che, cinque anni dopo la prima
 assegnazione e alla fine di ogni trimestre successivo, la media
-dell’ammontare totale delle sue disponibilità giornaliere in diritti
-speciali di prelievo, durante il periodo degli ultimi cinque anni, non sia
-inferiore al trenta per cento della media della sua assegnazione cumulativa netta giornaliera dei diritti speciali di prelievo durante tale periodo.
+dell’ammontare totale delle sue disponibilità giornaliere in diritti speciali di prelievo, durante il periodo degli ultimi cinque anni, non sia inferiore al trenta per cento della media della sua assegnazione cumulativa netta giornaliera dei diritti speciali di prelievo durante tale periodo.
 ii) Due anni dopo la prima assegnazione e alla fine di ogni mese successivo, il Fondo deve effettuare dei calcoli per ogni partecipante per accertare se, e eventualmente per quale importo, il partecipante abbia diritto
 di acquistare diritti speciali di relievo fra la data in cui il calcolo è effettuato e la fine del periodo quinquennale allo scopo di adempiere a quanto previsto dal comma a) numero i) di cui sopra. Il Fondo deve fissare
 norme per quanto concerne le basi sulle quali effettuare tali calcoli così
@@ -3286,8 +3148,8 @@ fatto, da un partecipante designato dal Fondo.
 
 b)
 
-I partecipanti devono inoltre tenere nel debito conto l’opportunità di
-raggiungere nel corso del tempo, un rapporto equilibrato tra le loro disponibilità in diritti speciali di prelievo e le loro altre riserve.
+I partecipanti devono inoltre tenere nel debito conto l’opportunità di raggiungere nel corso del tempo, un rapporto equilibrato tra le loro disponibilità
+in diritti speciali di prelievo e le loro altre riserve.
 
 2. Qualora un partecipante non rispetti le regole di ricostituzione, il Fondo stabilisce
 se le circostanze giustifichino la sospensione prevista all’articolo XXIII, sezione 2,
@@ -3350,8 +3212,8 @@ cui questi riacquisti debbano essere effettuati, secondo ciò che stabilirà il 
 primo versamento semestrale viene effettato sei mesi dopo la data della decisione di
 porre in liquidazione il Conto speciale di prelievo.
 2. Nel caso in cui la liquidazione del Fondo venga decisa meno di sei mesi dopo la
-data di decisione di porre in liquidazione il Conto speciale di prelievo, la liquidazione del Conto speciale di prelievo viene sospesa fintanto che i diritti speciali di
-prelievo detenuti nel Conto delle risorse generali siano distribuiti secondo le seguenti modalità:
+data di decisione di porre in liquidazione il Conto speciale di prelievo, la liquidazione del Conto speciale di prelievo viene sospesa fintanto che i diritti speciali di prelievo detenuti nel Conto delle risorse generali siano distribuiti secondo le seguenti
+modalità:
 Una volta effettuata la ripartizione prevista al paragrafo 2, comma a) e b)
 dell’allegato K, il Fondo ripartisce i diritti speciali di prelievo detenuti nel Conto
 delle risorse generali fra tutti gli Stati membri aventi la qualità di partecipanti, proporzionalmente all’ammontare dovuto ad ogni partecipante, dopo la ripartizione
@@ -3365,8 +3227,7 @@ a)
 
 i diritti speciali di prelievo detenuti dagli Stati membri la cui partecipazione
 sia cessata più di sei mesi prima della data della decisione del Consiglio dei
-governatori di liquidare il Conto speciale di prelievo, sono riacquistati
-secondo i termini di qualunque accordo ai sensi dell’articolo XXIV o
+governatori di liquidare il Conto speciale di prelievo, sono riacquistati secondo i termini di qualunque accordo ai sensi dell’articolo XXIV o
 dell’allegato H;
 
 b)
@@ -3379,9 +3240,9 @@ c)
 il Fondo stabilisce la proporzione di diritti speciali di prelievo in possesso di
 ogni partecipante in rapporto alla rispettiva assegnazione cumulativa netta. Il
 Fondo riacquista dapprima i diritti speciali di prelievo dai partecipanti la cui
-proporzione è maggiore, fino a che questa proporzione sia ricondotta al livello di quella immediatamente inferiore; il Fondo riacquista allora i diritti
-speciali di prelievo detenuti da questi partecipanti secondo la loro assegnazione cumulativa netta fino a che la loro proporzione sia condotta al livello
-di quella immediatamente inferiore; e questo processo continua fino ad esaurimento dei fondi disponibili per i riacquisti.
+proporzione è maggiore, fino a che questa proporzione sia ricondotta al livello di quella immediatamente inferiore; il Fondo riacquista allora i diritti speciali di prelievo detenuti da questi partecipanti secondo la loro assegnazione
+cumulativa netta fino a che la loro proporzione sia condotta al livello di
+quella immediatamente inferiore; e questo processo continua fino ad esaurimento dei fondi disponibili per i riacquisti.
 61
 
 0.979.1
@@ -3511,8 +3372,7 @@ Allegato K
 Procedura di liquidazione
 1. In casi di liquidazione del Fondo, sono prioritari nella distribuzione degli attivi
 gli impegni dell’organizzazione che non consistano nel rimborso delle sottoscrizioni.
-Per far fronte ad ognuno di questi impegni, il Fondo utilizza i propri attivi nel
-seguente ordine:
+Per far fronte ad ognuno di questi impegni, il Fondo utilizza i propri attivi nel seguente ordine:
 a)
 
 la valuta nella quale la passività deve essere pagata;
@@ -3547,8 +3407,7 @@ quella data. Si distribuisce agli Stati membri ogni tipo di attivo in queste ste
 b)
 
 È Fondo distribuisce le sue restanti disponibilità in oro agli Stati membri nella cui valuta esso detiene un importo inferiore alla quota in proporzione
-all’importo per il quale le loro quote superano le disponibilità del Fondo
-nella loro valuta e fino a concorrenza di questo importo.
+all’importo per il quale le loro quote superano le disponibilità del Fondo nella loro valuta e fino a concorrenza di questo importo.
 
 c)
 
@@ -3559,10 +3418,11 @@ della rispettiva quota.
 d)
 
 Il Fondo ripartisce:
-i) il resto delle proprie disponibilità in oro e in ogni valuta tra tutti gli
-Stati membri in proporzione all’ammontare dovuto a ognuno di essi,
-dopo aver effettuato le distribuzioni di cui ai precedenti commi b) e c) e
-fino a concorrenza di questo ammontare; resta inteso che la distribuzione di cui al precedente paragrafo 2, comma a) non è presa in considerazione per determinare gli importi dovuti, e
+i) il resto delle proprie disponibilità in oro e in ogni valuta tra tutti gli Stati membri in proporzione all’ammontare dovuto a ognuno di essi, dopo
+aver effettuato le distribuzioni di cui ai precedenti commi b) e c) e fino
+a concorrenza di questo ammontare; resta inteso che la distribuzione di
+cui al precedente paragrafo 2, comma a) non è presa in considerazione
+per determinare gli importi dovuti, e
 ii) ogni disponibilità eccedentaria di oro e valuta tra tutti gli Stati membri,
 in proporzione alle loro quote.
 
@@ -3590,14 +3450,11 @@ questo Stato membro attribuito agli altri Stati membri che hanno raggiunto un ac
 nella valuta dello Stato membro cui era stata attribuita.
 6. Dopo aver applicato le disposizioni di cui ai precedenti paragrafi, il Fondo versa
 ad ogni Stato membro le restanti valute depositate sul suo conto.
-7. Ogni Stato membro la cui valuta è stata distribuita ad altri Stati membri in
-conformità del paragrafo 6 di cui sopra deve riacquistarla nella valuta dello Stato
-membro che domanda il riacquisto o in ogni altro modo convenuto. A meno che gli
-Stati membri interessati non dispongano altrimenti, lo Stato membro che ha
-l’obbligo di riacquistare la propria moneta deve procedere al riacquisto entro i
-cinque anni successivi alla data della ripartizione, ma non è tenuto a riacquistare in
-un semestre più di un decimo dell’importo attribuito a ciascuno degli altri Stati
-membri. Se lo Stato membro non ottempera a questo obbligo, l’importo da riacquistare può essere liquidato gradualmente su qualsiasi mercato.
+7. Ogni Stato membro la cui valuta è stata distribuita ad altri Stati membri in conformità del paragrafo 6 di cui sopra deve riacquistarla nella valuta dello Stato membro che domanda il riacquisto o in ogni altro modo convenuto. A meno che gli Stati
+membri interessati non dispongano altrimenti, lo Stato membro che ha l’obbligo di
+riacquistare la propria moneta deve procedere al riacquisto entro i cinque anni successivi alla data della ripartizione, ma non è tenuto a riacquistare in un semestre più
+di un decimo dell’importo attribuito a ciascuno degli altri Stati membri. Se lo Stato
+membro non ottempera a questo obbligo, l’importo da riacquistare può essere liquidato gradualmente su qualsiasi mercato.
 8. Ogni Stato membro la cui valuta è stata distribuita agli altri Stati membri ai sensi
 del precedente paragrafo 6 garantisce che tale valuta sia utilizzabile senza restrizioni
 ed in ogni momento per l’acquisto di beni o per il pagamento di somme dovute a
@@ -3617,7 +3474,7 @@ comma b) del presente statuto.
 Fondo monetario internazionale
 
 0.979.1
-Allegato L6
+Allegato L8
 
 Sospensione dei diritti di voto
 In caso di sospensione di uno Stato membro dai diritti di voto ai sensi della sezione 2
@@ -3656,19 +3513,18 @@ al massimo a decorrere dalla data della sospensione.
 
 c)
 
-Il direttore esecutivo nominato o eletto da uno Stato membro o alla cui
-elezione lo Stato abbia partecipato, è sollevato dal proprio incarico, fatto
-salvo il caso in cui il direttore esecutivo in questione sia abilitato ad esprimere il numero di voti di altri Stati che non abbiano perso i propri diritti di
-voto, nel qual caso:
-i) se mancano più di ottanta giorni alla successiva elezione ordinaria di
-direttori esecutivi, gli Stati membri summenzionati eleggono, a maggioranza dei voti espressi, un nuovo direttore esecutivo che resterà in funzione fino al termine del mandato; in attesa della nuova elezione, il
+Il direttore esecutivo nominato o eletto da uno Stato membro o alla cui elezione lo Stato abbia partecipato, è sollevato dal proprio incarico, fatto salvo
+il caso in cui il direttore esecutivo in questione sia abilitato ad esprimere il
+numero di voti di altri Stati che non abbiano perso i propri diritti di voto, nel
+qual caso:
+i) se mancano più di ottanta giorni alla successiva elezione ordinaria di direttori esecutivi, gli Stati membri summenzionati eleggono, a maggioranza dei voti espressi, un nuovo direttore esecutivo che resterà in funzione fino al termine del mandato; in attesa della nuova elezione, il
 direttore nominato o eletto rimane in carica per un lasso di tempo di
 trenta giorni al massimo a decorrere dalla data della sospensione;
 
-6
+8
 
-Introdotto dal n. 2 del decreto approvato dal Consiglio dei governatori il 28 giu. 1990,
-entrato in vigore per la Svizzera l’11 nov. 1992 (RU 1992 2351).
+Introdotto dal n. 2 del D approvato dal Consiglio dei governatori il 28 giu. 1990, in vigore
+per la Svizzera dall’11 nov. 1992 (RU 1992 2351).
 
 67
 
@@ -3679,8 +3535,7 @@ Cooperazione economica e tecnica
 ii)
 
 se mancano meno di ottanta giorni alla successiva elezione ordinaria di
-direttori esecutivi, il direttore esecutivo nominato o eletto continua a
-esercitare le proprie funzioni fino al termine dei mandato.
+direttori esecutivi, il direttore esecutivo nominato o eletto continua a esercitare le proprie funzioni fino al termine dei mandato.
 
 4. Lo Stato membro ha la facoltà di delegare un rappresentante che può assistere
 all’esame di una domanda da esso presentata o di una questione che lo interessi da
@@ -3690,14 +3545,139 @@ organi.
 
 68
 
+Fondo monetario internazionale
+
 0.979.1
+Allegato M9
+
+Assegnazione speciale di diritti speciali di prelievo
+a titolo eccezionale
+1. Fatto salvo il paragrafo 4, qualsiasi Stato membro che, il 19 settembre 1997,
+partecipa al Conto speciale di prelievo percepisce, il trentesimo giorno successivo
+alla data di entrata in vigore del quarto emendamento del presente Statuto,
+un’assegnazione di diritti speciali di prelievo il cui ammontare equivale alla sua
+assegnazione cumulativa netta dei diritti speciali di prelievo pari al 29,315788813
+per cento della sua quota al 19 settembre 1997, fermo restando che nel caso dei
+partecipanti le cui quote non sono state modificate come proposto dalla risoluzione
+n. 45-2 del Consiglio dei Governatori, il calcolo si effettua sulla base delle quote
+proposte in questa risoluzione.
+2. a)
+
+Fatto salvo il paragrafo 4, qualsiasi Paese che diventa partecipante al Conto
+speciale di prelievo dopo il 19 settembre 1997, ma entro tre mesi dalla data
+della sua ammissione al Fondo, percepisce un’assegnazione di diritti speciali
+di prelievo il cui ammontare viene calcolato conformemente ai seguenti
+comma b) e c) il trentesimo giorno successivo dalla più tardiva delle due date seguenti:
+i) la data in cui il nuovo Stato membro diventa partecipante al Conto speciale di prelievo; oppure
+ii) la data di entrata in vigore del quarto emendamento del presente Statuto.
+
+b)
+
+Ai fini del comma a) di cui sopra, ogni partecipante percepisce un ammontare di diritti speciali di prelievo che aumenta le sue assegnazioni cumulative
+nette fino al 29,315788813 per cento della sua quota alla data in cui lo Stato
+membro diventa partecipante del Conto speciale di prelievo, dopo ottenimento della modifica:
+i) in primo luogo, moltiplicando il 29,315788813 per cento con il rapporto
+tra il totale delle quote calcolato – conformemente al paragrafo 1 – dei
+partecipanti di cui al comma c) e il totale delle quote di questi partecipanti alla data in cui lo Stato membro diventa partecipante al Conto
+speciale di prelievo; e
+ii) in secondo luogo, moltiplicando il prodotto ottenuto al precedente numero i) con il rapporto tra, da un lato, le assegnazioni cumulative nette
+dei diritti speciali di prelievo che i partecipanti di cui al comma c) hanno percepito in virtù dell’articolo XVIII alla data in cui lo Stato membro diviene partecipante al Conto speciale di prelievo sommate alle assegnazioni che questi partecipanti hanno percepito in virtù del paragrafo
+1 e, dall’altro lato, le assegnazioni cumulative nette dei diritti speciali di
+prelievo che questi partecipanti hanno percepito in virtù dell’articolo
+
+9
+
+Introdotto dal n. 2 della dec. approvata dal Consiglio dei governatori il 23 set. 1997,
+in vigore per la Svizzera dal 10 ago. 2009 (RU 2012 3619).
+
+69
+
+0.979.1
+
+Cooperazione economica e tecnica
+
+XVIII fino al 19 settembre 1997 sommate alle assegnazioni che questi
+partecipanti hanno percepito in virtù del paragrafo 1.
+c)
+
+Ai fini delle modifiche da effettuare in applicazione del comma b), i partecipanti al Conto speciale di prelievo sono gli Stati membri partecipanti al
+19 settembre 1997, e:
+i) che continuano ad essere dei partecipanti al Conto speciale di prelievo
+alla data in cui lo Stato membro diventa partecipante al Conto speciale
+di prelievo; e
+ii) che hanno percepito tutte le assegnazioni fatte dal Fondo dopo il 19 settembre 1997.
+
+3. a)
+
+Fatto salvo il paragrafo 4 di cui sotto, se la Repubblica federale di Jugoslavia
+(Serbia/Montenegro) succede in qualità di membro del Fondo e di partecipante al Conto speciale di prelievo all’ex Repubblica Socialista Federale di
+Jugoslavia conformemente alle disposizioni e condizioni della decisione n.
+10237-(92/150), adottata dal Consiglio dei direttori esecutivi il 14 dicembre
+1992, percepisce un’assegnazione dei diritti speciali il cui ammontare è calcolato conformemente al comma b) il trentesimo giorno successivo dalla più
+tardiva delle due date seguenti:
+i) la data in cui la Repubblica federale di Jugoslavia (Serbia/Montenegro)
+succede in qualità di membro del Fondo e di partecipante al Conto speciale di prelievo conformemente alle disposizioni e condizioni della decisione numero 10237-(92/150); oppure
+ii) la data di entrata in vigore del quarto emendamento del presente Statuto.
+
+b)
+
+Ai fini del comma a), la Repubblica federale di Jugoslavia (Serbia/Montenegro) percepisce un ammontare di diritti speciali di prelievo che aumenta le
+sue assegnazioni cumulative nette fino al 29,315788813 per cento della quota proposta al paragrafo 2, comma b) ii) e c) alla data in cui la Repubblica
+federale di Jugoslavia (Serbia/Montenegro) può percepire un’assegnazione
+conformemente al comma a).
+
+4. Il Fondo non assegna diritti speciali di prelievo a titolo del presente allegato ai
+partecipanti che, prima della data di assegnazione, gli hanno notificato per scritto di
+non desiderare assegnazioni.
+5. a)
+
+Se, alla data in cui un’assegnazione è conferita a un partecipante in virtù dei
+paragrafi 1, 2 o 3, il partecipante ha degli scoperti a titolo di obblighi verso il
+Fondo i diritti speciali di prelievo assegnati sono depositati e detenuti su un
+conto bloccato nel Conto speciale di prelievo e sono messi a disposizione del
+partecipante alla completa estinzione degli scoperti a titolo di obblighi verso
+il Fondo.
+
+b)
+
+I diritti speciali di prelievo detenuti su un conto bloccato non possono essere
+utilizzati e non sono inclusi nel calcolo di assegnazione o di disponibilità di
+diritti speciali di prelievo ai fini dello Statuto, tranne che per i calcoli ai sensi
+del presente allegato. I diritti speciali di prelievo di un partecipante detenuti
+su un conto bloccato al momento in cui pone termine alla sua partecipazione
+
+70
 
 Fondo monetario internazionale
 
-Campo d’applicazione il 14 settembre 2004
+0.979.1
+
+al Conto speciale di prelievo o in cui decide di liquidare il Conto speciale di
+prelievo, sono annullati.
+c)
+
+Ai fini del presente paragrafo, gli scoperti a titolo di obblighi verso il Fondo
+sono gli scoperti a titolo di riacquisti e provvigioni sul Conto delle risorse
+generali, a titolo di ammortamenti e interessi sul capitale sul Conto speciale
+dei versamenti, a titolo di provvigioni e quote di spesa sul Conto speciale di
+prelievo e a titolo di obblighi verso il Fondo nella sua qualità di fiduciario.
+
+d)
+
+Fatte salve le disposizioni del presente paragrafo, è mantenuto il principio
+della separazione del Conto generale e del Conto speciale di prelievo, come
+pure il carattere di attivo di riserva incondizionato dei diritti speciali di prelievo.
+
+71
+
+0.979.1
+
+Cooperazione economica e tecnica
+
+Campo d’applicazione il 14 aprile 201110
 Stati partecipanti
 
-Accettazione7
+Accettazione11
 Dichiarazione di
 successione (S)
 
@@ -3722,8 +3702,10 @@ Belize
 Benin
 Bhutan
 Bolivia
+Bosnia ed Erzegovina
 Botswana
 Brasile
+Brunei
 Bulgaria
 Burkina Faso
 Burundi
@@ -3731,14 +3713,12 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina
+Hong-Kong
 Cipro
-Colombia
-Comore
-Congo (Brazzaville)
-Congo (Kinshasa)
 
 14 luglio
 15 ottobre
@@ -3761,8 +3741,10 @@ Congo (Kinshasa)
 10 luglio
 28 settembre
 27 dicembre
+25 febbraio
 24 luglio
 14 gennaio
+10 ottobre
 25 settembre
 2 maggio
 28 settembre
@@ -3770,16 +3752,18 @@ Congo (Kinshasa)
 10 luglio
 27 dicembre
 20 novembre
+1° gennaio
 10 luglio
 31 dicembre
 17 aprile
+18 giugno
 21 dicembre
-27 dicembre
-21 settembre
-10 luglio
-28 settembre
 
-7
+10
+
+11
+
+72
 
 Entrata in vigore
 
@@ -3804,8 +3788,10 @@ Entrata in vigore
 1963
 1981
 1945
+1993 S
 1968
 1946
+1995
 1990
 1963
 1963
@@ -3813,14 +3799,12 @@ Entrata in vigore
 1963
 1945
 1978
+1993 S
 1963
 1945
 1980
+1997
 1961
-1945
-1976
-1963
-1963
 
 14 luglio
 15 ottobre
@@ -3843,8 +3827,10 @@ Entrata in vigore
 10 luglio
 28 settembre
 27 dicembre
+25 febbraio
 24 luglio
 14 gennaio
+10 ottobre
 25 settembre
 2 maggio
 28 settembre
@@ -3852,14 +3838,17 @@ Entrata in vigore
 10 luglio
 27 dicembre
 20 novembre
+20 settembre
 10 luglio
 31 dicembre
 17 aprile
+1° luglio
 21 dicembre
-27 dicembre
-21 settembre
-10 luglio
-28 settembre
+
+RU 1992 2641, 2005 2109 e 2011 1737.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+La data d’accettazione e la data di firma coincidono.
 
 1955
 1991
@@ -3882,8 +3871,10 @@ Entrata in vigore
 1963
 1981
 1945
+1993
 1968
 1946
+1995
 1990
 1963
 1963
@@ -3891,35 +3882,34 @@ Entrata in vigore
 1963
 1945
 1978
+1990
 1963
 1945
 1980
+1997
 1961
-1945
-1976
-1963
-1963
-
-La data d’accettazione e la data di firma coincidono.
-
-69
 
 0.979.1
 
-Cooperazione economica e tecnica
+Fondo monetario internazionale
 
 Stati partecipanti
 
-Accettazione
+Accettazione11
 Dichiarazione di
 successione (S)
 
+Colombia
+Comore
+Congo (Brazzaville)
+Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
-Croazia
 Côte d’Ivoire
+Croazia
 Danimarca
 Dominica
+Domenicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -3953,18 +3943,18 @@ India
 Indonesia
 Iran
 Iraq
-Irlanda
-Islanda
-Isole Marshall
-Israele
-Italia
 
+27 dicembre
+21 settembre
+10 luglio
+28 settembre
 26 agosto
 8 gennaio
-14 dicembre
 11 marzo
+14 dicembre
 30 marzo
 12 dicembre
+28 dicembre
 28 dicembre
 26 dicembre
 14 marzo
@@ -3998,22 +3988,20 @@ Italia
 21 febbraio
 29 dicembre
 26 dicembre
-8 agosto
-27 dicembre
-21 maggio
-12 luglio
-27 marzo
-
-70
 
 Entrata in vigore
 
+1945
+1976
+1963
+1963
 1955
 1946
-1992 S
 1963
+1992 S
 1946
 1978
+1945
 1945
 1945
 1946
@@ -4047,18 +4035,18 @@ Entrata in vigore
 1967
 1945
 1945
-1957
-1945
-1992
-1954
-1947
 
+27 dicembre
+21 settembre
+10 luglio
+28 settembre
 26 agosto
 8 gennaio
-14 dicembre
 11 marzo
+14 dicembre
 30 marzo
 12 dicembre
+28 dicembre
 28 dicembre
 27 dicembre
 14 marzo
@@ -4092,18 +4080,18 @@ Entrata in vigore
 21 febbraio
 29 dicembre
 27 dicembre
-8 agosto
-27 dicembre
-21 maggio
-12 luglio
-27 marzo
 
+1945
+1976
+1963
+1963
 1955
 1946
-1992
 1963
+1992
 1946
 1978
+1945
 1945
 1945
 1946
@@ -4137,26 +4125,28 @@ Entrata in vigore
 1967
 1945
 1945
-1957
-1945
-1992
-1954
-1947
+73
 
 0.979.1
 
-Fondo monetario internazionale
+Cooperazione economica e tecnica
 
 Stati partecipanti
 
-Accettazione
+Accettazione11
 Dichiarazione di
 successione (S)
 
+Irlanda
+Islanda
+Isole Marshall
+Israele
+Italia
 Kazakstan
 Kenya
 Kirghizistan
 Kiribati
+Kosovo
 Kuwait
 Laos
 Lesotho
@@ -4180,6 +4170,7 @@ Messico
 Micronesia
 Moldova
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
@@ -4190,18 +4181,17 @@ Nigeria
 Norvegia
 Nuova Zelanda
 Oman
-Paesi Bassi
-Pakistan
-Panama
-Papua Nuova Guinea
-Paraguay
-Perù
-Polonia
 
+8 agosto
+27 dicembre
+21 maggio
+12 luglio
+27 marzo
 15 luglio
 3 febbraio
 8 maggio
 3 giugno
+22 giugno
 13 settembre
 5 luglio
 25 luglio
@@ -4225,6 +4215,7 @@ Polonia
 24 giugno
 12 agosto
 14 febbraio
+18 gennaio
 24 settembre
 3 gennaio
 25 settembre
@@ -4235,20 +4226,21 @@ Polonia
 27 dicembre
 31 agosto
 23 dicembre
-26 dicembre
-11 luglio
-14 marzo
-9 ottobre
-28 dicembre
-31 dicembre
-12 giugno
+
+74
 
 Entrata in vigore
 
+1957
+1945
+1992
+1954
+1947
 1992
 1964
 1992
 1986
+2009
 1962
 1961
 1968
@@ -4272,6 +4264,7 @@ Entrata in vigore
 1993
 1992
 1991
+2007
 1984
 1952
 1990
@@ -4282,18 +4275,17 @@ Entrata in vigore
 1945
 1961
 1971
-1945
-1950
-1946
-1975
-1945
-1945
-1986
 
+8 agosto
+27 dicembre
+21 maggio
+12 luglio
+27 marzo
 15 luglio
 3 febbraio
 8 maggio
 3 giugno
+22 giugno
 13 settembre
 5 luglio
 25 luglio
@@ -4317,6 +4309,7 @@ Entrata in vigore
 24 giugno
 12 agosto
 14 febbraio
+18 gennaio
 24 settembre
 3 gennaio
 25 settembre
@@ -4327,18 +4320,17 @@ Entrata in vigore
 27 dicembre
 31 agosto
 23 dicembre
-27 dicembre
-11 luglio
-14 marzo
-9 ottobre
-28 dicembre
-31 dicembre
-12 giugno
 
+1957
+1945
+1992
+1954
+1947
 1992
 1964
 1992
 1986
+2009
 1962
 1961
 1968
@@ -4362,6 +4354,7 @@ Entrata in vigore
 1993
 1992
 1991
+2007
 1984
 1952
 1990
@@ -4372,31 +4365,29 @@ Entrata in vigore
 1945
 1961
 1971
-1945
-1950
-1946
-1975
-1945
-1945
-1986
-71
 
 0.979.1
 
-Cooperazione economica e tecnica
+Fondo monetario internazionale
 
 Stati partecipanti
 
-Accettazione
+Accettazione11
 Dichiarazione di
 successione (S)
 
+Paesi Bassi
+Pakistan
+Palau
+Panama
+Papua Nuova Guinea
+Paraguay
+Perù
+Polonia
 Portogallo
 Qatar
 Regno Unito
 Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
 Romania
 Ruanda
 Russia
@@ -4406,8 +4397,10 @@ Saint Vincent e Grenadine
 Salomone, Isole
 Samoa
 San Marino
+São Tomé e Príncipe
 Seicelle
 Senegal
+Serbia
 Sierra Leone
 Singapore
 Siria
@@ -4423,25 +4416,23 @@ Suriname
 Svezia
 Svizzera
 Swaziland
-São Tomé e Príncipe
 Tagikistan
 Tanzania
 Thailandia
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
-Turkmenistan
-Ucraina
-Uganda
+Timor Est
 
+26 dicembre
+11 luglio
+16 dicembre
+14 marzo
+9 ottobre
+28 dicembre
+31 dicembre
+12 giugno
 29 marzo
 8 settembre
 27 dicembre
 10 luglio
-1° gennaio
-28 dicembre
 15 dicembre
 30 settembre
 1° giugno
@@ -4451,8 +4442,10 @@ Uganda
 22 settembre
 28 dicembre
 23 settembre
+30 settembre
 30 giugno
 31 agosto
+25 febbraio
 10 settembre
 3 agosto
 10 aprile
@@ -4468,29 +4461,25 @@ Uganda
 31 agosto
 29 maggio
 22 settembre
-30 settembre
 27 aprile
 10 settembre
 3 maggio
-1° agosto
-13 settembre
-16 settembre
-14 aprile
-11 marzo
-22 settembre
-3 settembre
-27 settembre
-
-72
+23 luglio
 
 Entrata in vigore
 
+1945
+1950
+1997
+1946
+1975
+1945
+1945
+1986
 1961
 1972
 1945
 1963
-1993 S
-1945
 1972
 1963
 1992
@@ -4501,7 +4490,9 @@ Entrata in vigore
 1971
 1992
 1977
+1977
 1962
+1993
 1962
 1966
 1947
@@ -4517,25 +4508,23 @@ Entrata in vigore
 1951
 1992
 1969
-1977
 1993
 1962
 1949
-1962
-1985
-1963
-1958
-1947
-1992
-1992
-1963
+2002
 
+27 dicembre
+11 luglio
+16 dicembre
+14 marzo
+9 ottobre
+28 dicembre
+31 dicembre
+12 giugno
 29 marzo
 8 settembre
 27 dicembre
 10 luglio
-20 settembre
-28 dicembre
 15 dicembre
 30 settembre
 1° giugno
@@ -4545,8 +4534,10 @@ Entrata in vigore
 22 settembre
 28 dicembre
 23 settembre
+30 settembre
 30 giugno
 31 agosto
+25 febbraio
 10 settembre
 3 agosto
 10 aprile
@@ -4562,25 +4553,23 @@ Entrata in vigore
 31 agosto
 29 maggio
 22 settembre
-30 settembre
 27 aprile
 10 settembre
 3 maggio
-1° agosto
-13 settembre
-16 settembre
-14 aprile
-11 marzo
-22 settembre
-3 settembre
-27 settembre
+23 luglio
 
+1945
+1950
+1997
+1946
+1975
+1945
+1945
+1986
 1961
 1972
 1945
 1963
-1990
-1945
 1972
 1963
 1992
@@ -4591,7 +4580,9 @@ Entrata in vigore
 1971
 1992
 1977
+1977
 1962
+1993
 1962
 1966
 1947
@@ -4607,29 +4598,31 @@ Entrata in vigore
 1951
 1992
 1969
-1977
 1993
 1962
 1949
-1962
-1985
-1963
-1958
-1947
-1992
-1992
-1963
+2002
+75
 
 0.979.1
 
-Fondo monetario internazionale
+Cooperazione economica e tecnica
 
 Stati partecipanti
 
-Accettazione
+Accettazione11
 Dichiarazione di
 successione (S)
 
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia
+Turkmenistan
+Tuvalu
+Ucraina
+Uganda
 Ungheria
 Uruguay
 Uzbekistan
@@ -4640,6 +4633,15 @@ Yemen
 Zambia
 Zimbabwe
 
+1° agosto
+13 settembre
+16 settembre
+14 aprile
+11 marzo
+22 settembre
+24 giugno
+3 settembre
+27 settembre
 6 maggio
 11 marzo
 21 settembre
@@ -4649,9 +4651,20 @@ Zimbabwe
 29 settembre
 23 settembre
 29 settembre
+
+76
 
 Entrata in vigore
 
+1962
+1985
+1963
+1958
+1947
+1992
+2010
+1992
+1963
 1982
 1946
 1992
@@ -4662,6 +4675,15 @@ Entrata in vigore
 1965
 1980
 
+1° agosto
+13 settembre
+16 settembre
+14 aprile
+11 marzo
+22 settembre
+24 giugno
+3 settembre
+27 settembre
 6 maggio
 11 marzo
 21 settembre
@@ -4672,6 +4694,15 @@ Entrata in vigore
 23 settembre
 29 settembre
 
+1962
+1985
+1963
+1958
+1947
+1992
+2010
+1992
+1963
 1982
 1946
 1992
@@ -4681,11 +4712,3 @@ Entrata in vigore
 1969
 1965
 1980
-
-73
-
-0.979.1
-
-74
-
-Cooperazione economica e tecnica
