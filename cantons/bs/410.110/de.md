@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.110"
 title: "Schulordnung"
 lang: "de"
-version: "2006-09-17"
-source: "https://www.lexfind.ch/tolv/11994/de"
+version: "2009-08-10"
+source: "https://www.lexfind.ch/tolv/11995/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3051"
 format: "pdf"
 ---
@@ -13,84 +13,90 @@ Schulordnung
 
 410.110
 
-Schulordnung1)
+CS Schulordnung
+2010-119
+Vom 1. Oktober 1975
+Vom Regierungsrat genehmigt am 21. Oktober 1975
+
+Vorbemerkung
+Mit Beschluss vom 22. Juni 2009 hat der Erziehungsrat die Änderung
+der Schulordnung vom 10. November 1975 beschlossen. Die Änderungen der §§ 1–3, 5–6, 8–10, Titel 4. vor § 12, §§ 13, 15–24, 26–33a, 35–42,
+44, Titel C. vor § 45, §§ 46a–56, 57 samt Titel, 59–60, 62–63 sowie 65–70
+werden auf Beginn des Schuljahres 2009/10 am 10. August 2009 wirksam. Bei den §§ 4, 7, 11–12, 14, 46, 58, 61 und 64 ist der unterschiedliche
+Wirksamkeitstermin für die Kindergärten und Primarschulen in der
+Stadt Basel und für die übrigen Schulen zu beachten. Für die Kindergärten und Primarschulen in der Stadt Basel werden die Änderungen
+auf Beginn des Schuljahres 2011/12 am 15. August 2011 wirksam, für
+die übrigen Schulen auf Beginn des Schuljahres 2009/10 am 10. August
+2009.
+Der besseren Übersichtlichkeit wegen sind die §§ 4, 7, 11–12, 14, 46,
+58, 61 und 64 doppelt aufgeführt. Die mit einem Balken gekennzeichneten Paragraphen gelten für die Kindergärten und Primarschulen in
+der Stadt Basel, die ohne Balken gekennzeichneten Paragraphen für
+die übrigen Schulen.
+
+Schulordnung
 Vom 1. Oktober 1975
 Vom Regierungsrat genehmigt am 21. Oktober 1975
 Der Erziehungsrat des Kantons Basel-Stadt erlässt, gestützt auf § 79
-des Schulgesetzes vom 4. April 1929, folgende Ordnung:
+des Schulgesetzes vom 4. April 19291), folgende Ordnung:
 
 a. administratives
 1. Schulpflicht
-§ 1. Die Kontrolle über die Erfüllung der Schulpflicht ist dem Erziehungsrat übertragen.
-2
-Das Sicherheitsdepartement2) stellt diesem alljährlich ein Verzeichnis der mit Beginn des Schuljahres schulpflichtig werdenden Kinder zu
-und gibt ihm ferner monatlich Kenntnis von den im Laufe des Schuljahres zuziehenden schulpflichtigen Kindern.
-§ 2. Die Leiter von privaten Schulen und Erziehungsanstalten, die
-schulpflichtige Kinder aufnehmen, haben zu Beginn jedes Schuljahres
-dem Erziehungsdepartement ein genaues Schülerverzeichnis vorzulegen. Ausserdem haben sie fortlaufend von allen während des Jahres
-eintretenden Veränderungen ihrer Schülerschaft Kenntnis zu geben.
-§ 3. Eltern, welche schulpflichtige Kinder zu Hause unterrichten lassen wollen, haben beim Erziehungsdepartement schriftlich um Erlaubnis nachzusuchen.
-2
-Ebenso ist eine schriftliche Mitteilung unter Beilegung eines ärztlichen Zeugnisses zu erstatten, wenn Kinder wegen geistiger oder körperlicher Gebrechen keinen Unterricht erhalten können.
-2. Anmeldung
-§ 4. Alle Anmeldungen von Schülern sind durch ihre Eltern an die
-Leitung der in Frage kommenden Schule zu richten.
-§ 5. Für die Anmeldung der auf Beginn eines neuen Schuljahres
-schulpflichtig werdenden Kinder wird das Erziehungsdepartement bestimmte Tage festsetzen und in den öffentlichen Blättern anzeigen,
-ebenso für die Anmeldung der Kinder, die mit Beginn eines neuen
-Schuljahres in eine andere Schule eintreten sollen.
+§ 1.2) Die Kontrolle über die Erfüllung der Schulpflicht ist für die vom
+Kanton geführten Schulen der Volksschulleitung, für die von den Gemeinden geführten Schulen der zuständigen Stelle der Gemeinden
+übertragen.
 
 1)
-
-In dieser O bedeutet das Wort «Eltern» sowohl die Eltern als auch ihre Stellvertreter, das Wort «Lehrer» sowohl Lehrer als auch Lehrerinnen und das
-Wort «Schüler» sowohl Schüler als auch Schülerinnen (Fussnote ist Bestandteil
-des Erlasses).
 2)
-§ 1 Abs. 2: Umbenennung «Polizei- und Militärdepartement des Kantons Basel-Stadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch RRB
-vom 14. 9. 2004 (wirksam seit 1. 1. 2005).
+
+SG 410. 100.
+§§ 1, 2 und 4 in der Fassung des ERB vom 22. 6. 2009 (wirksam seit 10. 8.
+2009).
 
 1
-1. 10. 2006 74
+1. 5. 2010 84
 
 410.110
 
-Schulen
+Schulordnung
 
-§ 6. Anzumelden sind auch die Kinder, die in einer Privatschule unterrichtet werden sollen.
+§ 2.3) Die Leitungen von privaten Kindergärten und Schulen, die
+schulpflichtige Kinder aufnehmen, haben zu Beginn jedes Schuljahres
+dem Erziehungsdepartement ein genaues Verzeichnis der Schülerinnen und Schüler vorzulegen. Ausserdem haben sie fortlaufend von
+allen während des Jahres eintretenden Veränderungen ihrer Schülerinnen und Schüler Kenntnis zu geben.
+§ 3.4) Erziehungsberechtigte, welche schulpflichtige Kinder zu Hause
+unterrichten lassen wollen, haben beim Erziehungsdepartement
+schriftlich um Erlaubnis nachzusuchen.
+2. Anmeldung
+§ 4. Alle Anmeldungen von Schülern sind durch ihre Eltern an die
+Leitung der in Frage kommenden Schule zu richten.
+§ 4.5) Die Anmeldungen von Schülerinnen und Schülern sind durch
+ihre Erziehungsberechtigten für die vom Kanton geführten Schulen in
+der Volksschule an die Volksschulleitung und in den weiterführenden
+allgemein bildenden Schulen an die Rektorate der in Frage kommenden Schule, für die von den Gemeinden geführten Schulen an die zuständige Stelle der Gemeinden zu richten.
+§ 5.6) Für die Anmeldung der auf Beginn eines neuen Schuljahres
+schulpflichtig werdenden Kinder wird das Erziehungsdepartement
+bzw. für die von den Gemeinden geführten Schulen die zuständige
+Stelle der Gemeinden bestimmte Tage festsetzen und in den öffentlichen Blättern anzeigen, ebenso für die Anmeldung der Kinder, die mit
+Beginn eines neuen Schuljahres in eine andere Schule eintreten sollen.
+§ 6.7) Anzumelden sind auch die Kinder, die in einem privaten Kindergarten oder einer privaten Schule unterrichtet werden sollen.
 § 7. Schulpflichtige Kinder, die auf Beginn oder während des Schuljahres zuziehen, sind unverzüglich bei der zuständigen Schulleitung anzumelden.
 2
-Das Sicherheitsdepartement3) wird zu diesem Zwecke jedem, der um
+Das Sicherheitsdepartement8) wird zu diesem Zwecke jedem, der um
 eine Aufenthalts- oder Niederlassungsbewilligung nachsucht und Kinder schulpflichtigen Alters hat, eine entsprechende gedruckte Anweisung übergeben.
-§ 8. Die Unterlassung der Anmeldung schulpflichtiger Kinder wird
-nach erfolgloser Mahnung nach § 56 des Polizeistrafgesetzes4) verfolgt.
-3. Aufnahme
-§ 9. In die Klassen der öffentlichen Schulen werden nur Schüler aufgenommen, die das vom Gesetz vorgeschriebene Alter erreicht haben
-und, falls es sich um die Aufnahme in eine andere als die erste Primarklasse handelt, die erforderlichen Kenntnisse besitzen.
-§ 10. Schüler, welche zu Beginn des Schuljahres in eine höhere als die
-1. Klasse der Primarschule oder während des Schuljahres in diese oder
-in eine andere Klasse eintreten wollen, haben sich durch ein Zeugnis
-über ihren bisherigen Unterricht auszuweisen und, falls sie eine Schule
-besucht haben, deren Entlassungsschein vorzulegen. Aufgrund dieser
-Ausweise, eventuell aufgrund bestehender Promotionsordnungen, entscheidet die Schulleitung über die Aufnahme oder die Zulassung zur
-Aufnahmeprüfung.
-§ 11.5) Über Gesuche um Aufnahme von Kindern in eine höhere als
-die ihrem Alter entsprechende Klasse entscheidet das zuständige Rektorat aufgrund einer Empfehlung des Schulpsychologischen Dienstes
-und unter Berücksichtigung der Stellungnahme der Lehrpersonen. Bei
-einem Stufenwechsel ist das Rektorat der aufnehmenden Schule zuständig.
-4. Verteilung der Schüler auf die Schulhäuser
-§ 12. Bei der Bildung der Klassen derjenigen Schulanstalten, die in
-verschiedenen Schulhäusern untergebracht sind, wird die Schulleitung
-die Lage der Wohnung der Schüler nach Möglichkeit berücksichtigen.
 
 3)
 
-§ 7 Abs. 2: Siehe Fussnote 2.
-Das Polizeistrafgesetz von 1872 ist aufgehoben; vgl. jetzt § 49 des Kantonalen
-Übertretungsstrafgesetzes vom 15. 6. 1978.
-5)
-§ 11 in der Fassung des ERB vom 7. 6. 2004 (wirksam seit 5. 12. 2004, publiziert
-am 29. 12. 2004).
+§ 2: Siehe Fussnote 2.
+§ 3 geändert durch ERB vom 22. 6. 2009 (wirksam seit 10. 8. 2009).
+§ 4: Siehe Fussnote 2.
+6)
+§§ 5 und 6 geändert durch ERB vom 22. 6. 2009 (wirksam seit 10. 8. 2009).
+7)
+§ 6: Siehe Fussnote 6.
+8)
+§ 7 Abs. 2: Departementsbezeichnung seit 1. 1. 2009 im Zuge der Regierungs- und Verwaltungsreform RV09: Justiz- und Sicherheitsdepartement.
 4)
+5)
 
 2
 
@@ -98,76 +104,92 @@ Schulordnung
 
 410.110
 
-§ 13. Schüler, die während des Schuljahres die Wohnung wechseln,
-werden, wenn möglich, in das ihrer Wohnung zunächst gelegene Schulhaus versetzt; doch kann ihnen auf Wunsch der Eltern das Verbleiben
-in der bisherigen Klasse gestattet werden.
-§ 14.6) Die Schulleitung trifft die organisatorischen Anordungen für
-die Zuweisung der Kinder in die Schulhäuser.
-5. Zeugnisse
-§ 15. In allen öffentlichen Schulen sind den Schülern zuhanden der
-Eltern Zeugnisse auszustellen, in die Noten über Leistungen, gegebenenfalls Bemerkungen über Betragen und Fleiss, die Anzahl der Versäumnisse und Verspätungen, Bemerkungen über Beförderung oder
-Zurückversetzung sowie alle andern notwendigen Angaben einzutragen sind.
-§ 16. Die Eltern haben durch ihre Unterschrift zu bezeugen, dass sie
-die Zeugnisse eingesehen haben. Die Zeugnisse sind dem Klassenlehrer wieder abzuliefern.
-§ 17. Im übrigen gelten die Bestimmungen der Verordnungen über
-die Zeugnisse und die Promotionen und Remotionen7).
-6. Austritt und Entlassung
-§ 18. Der Austritt schulpflichtiger Schüler aus einer Schule ist nur
-statthaft, wenn die Eltern wegziehen, wenn ein Schüler auswärts untergebracht wird, wenn er in eine andere hiesige Schule übertritt oder in
-eine kantonale Erziehungsanstalt aufgenommen wird. In allen diesen
-Fällen ist der Schulleitung rechtzeitig schriftliche Anzeige zu erstatten.
-§ 19. In allen andern Fällen ist eine Bewilligung des Vorstehers des
-Erziehungsdepartementes einzuholen. Diese wird nur erteilt, wenn für
-richtige Erfüllung der Schulpflicht Gewähr geleistet wird.
-§ 20. Der Austritt nicht mehr schulpflichtiger Schüler soll in der
-Regel nur nach Vollendung des Jahreskurses stattfinden. Er ist in allen
-Fällen der Schulleitung rechtzeitig schriftlich anzuzeigen.
-§ 21. Alle ordnungsgemäss austretenden Schüler erhalten einen Entlassungsschein und ihr Zeugnis.
-§ 22. Schülern, die ohne Bewilligung austreten, dürfen keinerlei Ausweise ausgehändigt werden.
+§ 7.9) Schulpflichtige Kinder, die auf Beginn oder während des Schuljahres zuziehen, sind unverzüglich bei der gemäss § 4 zuständigen Stelle
+anzumelden.
+2
+Das Justiz- und Sicherheitsdepartement wird zu diesem Zwecke
+jeder Person, die um eine Aufenthalts- oder Niederlassungsbewilligung
+nachsucht und Kinder schulpflichtigen Alters hat, eine entsprechende
+gedruckte Anweisung übergeben.
+§ 8.10) Bei Unterlassung der Anmeldung schulpflichtiger Kinder werden die Erziehungsberechtigten nach erfolgloser Mahnung mit einer
+Ordnungsbusse gemäss § 91 Schulgesetz belegt.
+3. Aufnahme
+§ 9.11) In den Kindergarten werden nur Schülerinnen und Schüler aufgenommen, die das vom Gesetz vorgeschriebene Alter erreicht haben.
+§ 10.12) Schülerinnen und Schüler, welche zu Beginn des Schuljahres
+in eine höhere als die 1. Klasse der Primarschule oder während des
+Schuljahres in diese oder in eine andere Klasse eintreten wollen, haben
+sich durch ein Zeugnis über ihren bisherigen Unterricht auszuweisen
+und, falls sie eine Schule besucht haben, deren Entlassungsschein vorzulegen. Aufgrund dieser Ausweise, eventuell aufgrund bestehender
+Promotionsordnungen, entscheidet die Schulleitung über die Aufnahme oder die Zulassung zur Aufnahmeprüfung.
+§ 11.13) Über Gesuche um Aufnahme von Kindern in eine höhere als
+die ihrem Alter entsprechende Klasse entscheidet das zuständige Rektorat aufgrund einer Empfehlung des Schulpsychologischen Dienstes
+und unter Berücksichtigung der Stellungnahme der Lehrpersonen. Bei
+einem Stufenwechsel ist das Rektorat der aufnehmenden Schule zuständig.
+§ 11.14) Über Gesuche um Aufnahme von Kindern in eine höhere als
+die ihrem Alter entsprechende Klasse entscheidet die zuständige
+Schulleitung aufgrund einer Empfehlung des Schulpsychologischen
+Dienstes und unter Berücksichtigung der Stellungnahme der Lehrpersonen. Bei einem Stufenwechsel ist die Schulleitung der aufnehmenden
+Schule zuständig.
 
-6)
-7)
+9)
 
-§ 14 in der Fassung des ERB vom 21. 8. 2006 (wirksam seit 17. 9. 2006).
-§ 17: Diese V ist aufgehoben.
+§§ 7, 8 und 9 in der Fassung des ERB vom 22. 6. 2009 (wirksam seit 10. 8.
+2009).
+§ 8: Siehe Fussnote 9.
+11)
+§ 9: Siehe Fussnote 9.
+12)
+§ 10 geändert durch ERB vom 22. 6. 2009 (wirksam seit 10. 8. 2009).
+13)
+§ 11 in der Fassung des ERB vom 7. 6. 2004 (wirksam seit 5. 12. 2004, publizert am 29. 12. 2004).
+14)
+§ 11 geändert durch ERB vom 22. 6. 2009 (wirksam seit 10. 8. 2009).
+10)
 
 3
-1. 10. 2006 74
+1. 5. 2010 84
 
 410.110
 
-Schulen
+Schulordnung
 
-§ 23. Schüler, deren körperlicher oder geistiger Zustand den Schulbesuch als erfolglos erscheinen lässt, können durch den Vorsteher des
-Erziehungsdepartementes nach Einholung eines Gutachtens des
-Hauptschularztes auf Antrag der Schulleitung oder auf Gesuch der Eltern nach Anhörung der Schulleitung vorübergehend oder dauernd aus
-der Schule entlassen werden.
+4. Verteilung der Schülerinnen und Schüler auf die Schulen15)
+§ 12. Bei der Bildung der Klassen derjenigen Schulanstalten, die in
+verschiedenen Schulhäusern untergebracht sind, wird die Schulleitung
+die Lage der Wohnung der Schüler nach Möglichkeit berücksichtigen.
+§ 12.16)
+§ 13.17) Schülerinnen und Schüler, die während des Schuljahres den
+Aufenthaltsort wechseln, werden, wenn möglich, in die zunächst gelegene Schule versetzt; doch kann ihnen auf Wunsch der Erziehungsberechtigten das Verbleiben in der bisherigen Klasse gestattet werden.
+§ 14.18) Die Schulleitung trifft die organisatorischen Anordnungen
+für die Zuweisung der Kinder in die Schulhäuser.
+§ 14.19) Die Volksschulleitung bzw. die zuständige Stelle der Gemeinden trifft die organisatorischen Anordnungen für die Zuweisung der
+Kinder in die Schulen.
+2
+Im Kindergarten, der Primarschule und der Orientierungsschule
+wird der Aufenthaltsort der Schülerinnen und Schüler nach Möglichkeit berücksichtigt.
+5. Zeugnisse
+§ 15.20)
+§ 16.21)
+§ 17.22)
 
-b. schulbesuch
-1. Schulbesuch und Beurlaubung8) 9)
-§ 24. Die Schüler sind verpflichtet, alle obligatorischen Lektionen
-und fakultativen Stunden, für die sie angemeldet sind, regelmässig zu
-besuchen. Der Klassenlehrer hat die Pflicht, den Schulbesuch der Schüler zu kontrollieren. Er wird dabei von den andern Lehrern, die in der
-Klasse unterrichten, unterstützt. In jeder Klasse wird nach den Weisungen der Schulleitung eine Versäumnisliste geführt.
-§ 25. Als Versäumnis gilt die Abwesenheit während mindestens einer
-Lektion pro Halbtag.
-§ 26. Als Verspätung gilt es, wenn der Schüler nach der für den Unterrichtsbeginn festgesetzten Zeit am Unterrichtsort erscheint.
-§ 27. Versäumnisse und Verspätungen werden aufgrund der Versäumnisliste ins Zeugnis eingetragen.
-§ 28. Versäumnisse und Verspätungen sind von den Eltern oder, sofern er mündig ist, vom Schüler mit genauer Angabe der Ursache und
-der Dauer schriftlich zu begründen, und zwar unmittelbar nach Wiedereintritt des Schülers, spätestens aber acht Tage danach. Die Begründung ist dem Klassenlehrer abzugeben.
+15)
 
-8)
-
-Für das Gymnasium Leonhard gilt anstelle der §§ 24–33 für die dritten bis fünften Klassen (sechsten bis achten Klassen im alten System) versuchsweise für
-die Schuljahre 1998/99 bis 2000/01 das Kontingentenreglement für die dritten
-bis fünften Klassen (sechsten bis achten Klassen im alten System) vom 4. Mai
-1998 (Dieses Reglement kann auf dem Sekretariat des Gymnasiums Leonhard
-bezogen werden). (Fussnote, eingefügt durch ERB vom 4. 5. 1998, wirksam seit
-10. 8. 1998, ist Bestandteil des Erlasses.)
-9)
-Der am Gymnasium Leonhard mit ERB vom 4. Mai 1998 beschlossene Versuch betreffend Einführung des Kontingentreglements wird bis Ende des
-Schuljahres 2004/2005 verlängert. (Fussnote, in der Fassung des ERB vom 7. 4.
-2004, wirksam seit 9. 8. 2004, ist Bestandteil des Erlasses.)
+Titel geändert durch ERB vom 22. 6. 2009 (wirksam seit 10. 8. 2009).
+§ 12 aufgehoben durch ERB vom 22. 6. 2009 (wirksam seit 10. 8. 2009).
+17)
+§ 13 in der Fassung des ERB vom 22. 6. 2009 (wirksam seit 10. 8. 2009).
+18)
+§ 14 in der Fassung des ERB vom 21. 8. 2006 (wirksam seit 17. 9. 2006).
+19)
+§ 14 in der Fassung des ERB vom 22. 6. 2009 (wirksam seit 10. 8. 2009).
+20)
+§§ 15, 16, 17, 20 und 23 aufgehoben durch ERB vom 22. 6. 2009 (wirksam
+seit 10. 8. 2009).
+21)
+§ 16: Siehe Fussnote 20.
+22)
+§ 17: Siehe Fussnote 20.
+16)
 
 4
 
@@ -175,20 +197,100 @@ Schulordnung
 
 410.110
 
-§ 29. Soll ein Schüler aus einem zum voraus bekannten wichtigen
-Grund fehlen, so haben die Eltern oder der mündige Schüler rechtzeitig ein Gesuch einzureichen. An den oberen Schulen nimmt die Schulleitung das Gesuch entgegen.
+6. Austritt und Entlassung
+§ 18.23) Der Austritt schulpflichtiger Schülerinnen und Schüler aus
+einer Schule ist nur statthaft, wenn die Erziehungsberechtigten wegziehen, wenn eine Schülerin oder ein Schüler auswärts untergebracht
+wird, wenn sie bzw. er in eine andere hiesige Schule übertritt oder in
+eine kantonale Einrichtung aufgenommen wird. In allen diesen Fällen
+ist der Schulleitung rechtzeitig schriftliche Anzeige zu erstatten.
+§ 19.24) In allen andern Fällen ist eine Bewilligung der Volksschulleitung oder der Leitung der weiterführenden Schulen des Erziehungsdepartements einzuholen. Diese wird nur erteilt, wenn für die richtige Erfüllung der Schulpflicht Gewähr geleistet wird.
+§ 20.25)
+§ 21.26) Alle ordnungsgemäss austretenden Schülerinnen und Schüler
+erhalten eine Bestätigung über den Schulbesuch.
+§ 22.27) Schülerinnen und Schülern, die ohne Bewilligung austreten,
+dürfen keinerlei Ausweise ausgehändigt werden.
+§ 23.28)
+
+23)
+
+§§ 18, 19, 21 und 22 geändert durch ERB vom 22. 6. 2009 (wirksam seit 10. 8.
+2009).
+§ 19: Siehe Fussnote 23.
+25)
+§ 20: Siehe Fussnote 20.
+26)
+§ 21: Siehe Fussnote 23.
+27)
+§ 22: Siehe Fussnote 23.
+28)
+§ 23: Siehe Fussnote 20.
+24)
+
+5
+1. 5. 2010 84
+
+410.110
+
+Schulordnung
+
+b. schulbesuch
+1. Schulbesuch und Beurlaubung29) 30)
+§ 24.31) Die Schülerinnen und Schüler sind verpflichtet, alle obligatorischen Lektionen und fakultativen Stunden, für die sie angemeldet
+sind, regelmässig zu besuchen. Die Klassenlehrperson hat die Pflicht,
+den Schulbesuch der Schülerinnen und Schüler zu kontrollieren. Sie
+wird dabei von den andern Lehrpersonen, die in der Klasse unterrichten, unterstützt. In jeder Klasse wird nach den Weisungen der Schulleitung eine Versäumnisliste geführt.
+§ 25. Als Versäumnis gilt die Abwesenheit während mindestens einer
+Lektion pro Halbtag.
+§ 26. Als Verspätung gilt es, wenn die Schülerin oder der Schüler
+nach der für den Unterrichtsbeginn festgesetzten Zeit am Unterrichtsort erscheint.
+§ 27.32)
+§ 28.33) Versäumnisse und Verspätungen sind von den Erziehungsberechtigten oder, sofern sie bzw. er mündig ist, von der Schülerin oder
+vom Schüler mit genauer Angabe der Ursache und der Dauer schriftlich zu begründen, und zwar unmittelbar nach Wiedereintritt der Schülerin oder des Schülers, spätestens aber acht Tage danach. Die Begründung ist der Klassenlehrperson abzugeben.
+§ 29.34) Soll eine Schülerin oder ein Schüler aus einem zum Voraus bekannten wichtigen Grund fehlen, so haben die Erziehungsberechtigten
+oder die mündige Schülerin bzw. der mündige Schüler rechtzeitig ein
+Gesuch einzureichen.
 2
-An den übrigen Schulen nimmt der Lehrer das Gesuch entgegen; er
-leitet es, sofern der Entscheid nicht in seine Kompetenz fällt, an die zuständige Stelle weiter.
+Die Klassenlehrperson nimmt das Gesuch entgegen und leitet es an
+die zuständige Stelle weiter.
 3
-Zur Begutachtung von Urlaubsgesuchen aus medizinischen Gründen kann der Schularzt beigezogen werden.
-§ 30. Als Gründe für Versäumnisse und für Beurlaubungen werden
+Zur Begutachtung von Urlaubsgesuchen aus medizinischen Gründen kann die Schulärztin oder der Schularzt beigezogen werden.
+
+29)
+
+Für das Gymnasium Leonhard gilt anstelle der §§ 24–33 für die dritten bis
+fünften Klassen (sechsten bis achten Klassen im alten System) versuchsweise für die Schuljahre 1998/99 bis 2000/01 das Kontingentenreglement
+für die dritten bis fünften Klassen (sechsten bis achten Klassen im alten System) vom 4. Mai 1998. (Dieses Reglement kann auf dem Sekretariat des
+Gymnasiums Leonhard bezogen werden.) (Fussnote, eingefügt durch
+ERB vom 4. 5. 1998, wirksam seit 10. 8. 1998, ist Bestandteil des Erlasses.)
+30)
+Der am Gymnasium Leonhard mit ERB vom 4. Mai 1998 beschlossene
+Versuch betreffend Einführung des Kontingentreglements wird bis Ende
+des Schuljahres 2004/2005 verlängert. (Fussnote, in der Fassung des ERB
+vom 7. 4. 2004, wirksam seit 9. 8. 2004, ist Bestandteil des Erlasses.)
+31)
+§ 24 in der Fassung des ERB vom 22. 6. 2009 (wirksam seit 10. 8. 2009).
+32)
+§ 27 aufgehoben durch ERB vom 22. 6. 2009 (wirksam seit 10. 8. 2009).
+33)
+§§ 28 und 29 in der Fassung des ERB vom 22. 6. 2009 (wirksam seit 10. 8.
+2009).
+34)
+§ 29: Siehe Fussnote 33.
+
+6
+
+Schulordnung
+
+410.110
+
+§ 30.35) Als Gründe für Versäumnisse und für Beurlaubungen werden
 anerkannt:
-a) Krankheit oder starkes Unwohlsein des Schülers;
-b) aussergewöhnliche Familienereignisse, auch Krankheit der Eltern,
-wenn keine andere Pflege als durch die Kinder möglich ist, ferner
-die Bestattung nahestehender Personen;
-c) Konsultationen bei Ärzten, Zahnärzten usw., wenn die Konsultationen nicht ausserhalb der Unterrichtszeit stattfinden können;
+a) Krankheit oder starkes Unwohlsein der Schülerin oder des Schülers;
+b) aussergewöhnliche Familienereignisse, auch Krankheit der Erziehungsberechtigten, wenn keine andere Pflege als durch die Kinder
+möglich ist, ferner die Bestattung nahestehender Personen;
+c) Konsultationen bei Ärztinnen und Ärzten, Zahnärztinnen und
+Zahnärzten usw., wenn die Konsultationen nicht ausserhalb der
+Unterrichtszeit stattfinden können;
 d) Wohnungswechsel;
 e) religiöse Gründe in folgendem Ausmass: Angehörige religiöser
 Gemeinschaften dürfen an den gebotenen Feiertagen die Schule
@@ -196,142 +298,86 @@ versäumen. Ihre Abwesenheit an diesen Tagen kann durch eine
 allgemeine Erklärung, die zu Beginn des Schuljahres abzugeben
 ist, begründet werden;
 f) weitere Gründe können von der Schulleitung anerkannt werden.
-§ 31. Werden einzelne Versäumnisse oder Verspätungen nicht zureichend begründet oder waren sie nicht berechtigt, so geht der Klassenlehrer den Ursachen nach. Unbegründet versäumte Unterrichtszeit ist
-gemäss den Weisungen des Klassenlehrers nachzuholen.
-§ 32. Nach weiteren unbegründeten oder unberechtigten Versäumnissen oder Verspätungen innerhalb des gleichen Semesters mahnt der
-Klassenlehrer den Inhaber der elterlichen Sorge10) schriftlich mit Kopie
-an die Schulleitung.
-§ 33. Bleibt diese Mahnung erfolglos, so übergibt der Klassenlehrer
-die Angelegenheit der Schulleitung.
-
-10)
-
-§§ 32 und 58: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
-
-5
-1. 10. 2006 74
-
-410.110
-
-Schulen
-
-2. Bestimmungen für die Stufen zehntes bis zwölftes Schuljahr (ohne
-zehntes Schuljahr der Weiterbildungsschule)11)
-§ 33a.12) Die Schüler haben sich nach dem für ihre Schule geltenden
-Absenzenreglement zu richten.
+§ 31.36) Werden einzelne Versäumnisse oder Verspätungen nicht zureichend begründet oder waren sie nicht berechtigt, so geht die Klassenlehrperson den Ursachen nach. Unbegründet versäumte Unterrichtszeit ist gemäss den Weisungen der Klassenlehrperson nachzuholen.
+§ 32.37) Nach weiteren unbegründeten oder unberechtigten Versäumnissen oder Verspätungen innerhalb des gleichen Semesters mahnt die
+Klassenlehrperson die Erziehungsberechtigten schriftlich mit Kopie an
+die Schulleitung.
+§ 33.38) Bleibt diese Mahnung erfolglos, so übergibt die Klassenlehrperson die Angelegenheit der Schulleitung.
+2. Bestimmungen für die Stufen 12. bis 14. Schuljahr39)
+§ 33a.40) Die Schülerinnen und Schüler haben sich nach dem für ihre
+Schule geltenden Absenzenreglement zu richten.
 2
 Das Absenzenreglement hat zum Ziel, eine möglichst lückenlose
-Präsenz der Schüler zu gewährleisten. Das Reglement entspricht den
-§§ 24 bis 27. Von den §§ 28 bis 33 kann abgewichen werden.
-3
-Die Schulleitung erlässt nach Anhörung der Schülerschaft das Absenzenreglement. Dieses unterliegt der Genehmigung des Erziehungsrates.
-3. Dispensation (Befreiung vom Besuch einzelner Fächer)13)
-§ 34. Über die Befreiung vom Besuch einzelner Unterrichtsfächer
-entscheidet die Schulleitung. Sie ist berechtigt, die zur Abklärung der
-Gründe notwendigen Unterlagen zu verlangen.
-§ 35. Dispensationen werden auf bestimmte Zeit, höchstens jedoch
-für die Dauer des laufenden Schuljahres bewilligt. Wird eine Verlängerung der Dispensation notwendig, so ist ein neues Gesuch zu stellen.
-§ 36. Soll ein Schüler aus Gesundheitsrücksichten für länger als drei
-Wochen dispensiert werden, so reicht der Privatarzt einen Antrag auf
-dem amtlich vorgeschriebenen Formular direkt dem Schularztamt14)
-ein. Dieser Antrag muss eine genaue Begründung der Dispensation
-und Angaben über deren Umfang und Dauer enthalten. Der Schularzt
-überprüft den Antrag des Privatarztes, wobei es ihm freisteht, eine Untersuchung des Schülers durch das Schularztamt14) anzuordnen. Die
-Entscheidung fällt die Schulleitung auf Bericht und Antrag des Schularztes.
-§ 37. Soll ein Schüler dauernd vom Turnunterricht befreit werden, so
-sind die eidgenössischen Verfügungen über die Dispensation vom obligatorischen Turnunterricht zu beachten.
-2
-Schüler, die vom Turnen oder Sport dispensiert sind, können während dieser Stunden zu organisatorischen Arbeiten im Rahmen des
-Turn- oder Sportunterrichts beigezogen werden.
+Präsenz der Schülerinnen und Schüler zu gewährleisten. Das Reglement entspricht den §§ 24–27. Von den §§ 28–33 kann abgewichen werden.
 
-11)
+35)
 
-2. Zwischentitel sowie § 33a eingefügt durch ERB vom 11. 4. 2005 (wirksam
-seit 15. 8. 2005); dadurch wurden die bisherigen Zwischentitel 2.–4. zu Zwischentitel 3.–5.
-12)
-§ 33a: Siehe Fussnote 11.
-13)
-3. Zwischentitel: Siehe Fussnote 11.
-14)
-§ 36: Jetzt Kinder- und Jugendgesundheitsdienst (KID).
+§ 30 lit. a, b und c geändert durch ERB vom 22. 6. 2009 (wirksam seit 10. 8.
+2009).
+36)
+§§ 31, 32 und 33 geändert durch ERB vom 22. 6. 2009 (wirksam seit 10. 8.
+2009).
+37)
+§ 32: Siehe Fussnote 36.
+38)
+§ 33: Siehe Fussnote 36.
+39)
+Titel in der Fassung des ERB vom 22. 6. 2009 (wirksam seit 10. 8. 2009).
+40)
+§§ 33a und 35 geändert durch ERB vom 22. 6. 2009 (wirksam seit 10. 8.
+2009).
 
-6
+7
+1. 5. 2010 84
+
+410.110
 
 Schulordnung
 
-410.110
+3
 
-4. Kurse und Anlässe ausserhalb des regulären Unterrichts15)
-§ 38. Der Unterricht in fakultativen Fächern soll in der Regel nur von
-Schülern besucht werden, die in den obligatorischen Fächern befriedigende Leistungen aufweisen.
+Die Schulleitung erlässt nach Anhörung der Schülerinnen und Schüler das Absenzenreglement. Dieses unterliegt der Genehmigung des
+Erziehungsrates.
+3. Dispensation (Befreiung vom Besuch einzelner Fächer)
+
+§ 34. Über die Befreiung vom Besuch einzelner Unterrichtsfächer
+entscheidet die Schulleitung. Sie ist berechtigt, die zur Abklärung der
+Gründe notwendigen Unterlagen zu verlangen.
+§ 35.41) Dispensationen werden auf bestimmte Zeit, höchstens jedoch
+für die Dauer des laufenden Schulsemesters bewilligt. Wird eine Verlängerung der Dispensation notwendig, so ist ein neues Gesuch zu stellen.
+§ 36.42) Soll eine Schülerin oder ein Schüler aus gesundheitlichen
+Gründen für länger als drei Wochen dispensiert werden, so reicht die
+behandelnde Ärztin oder der behandelnde Arzt einen Antrag auf dem
+amtlich vorgeschriebenen Formular direkt dem Kinder- und Jugendgesundheitsdienst ein. Dieser Antrag muss eine genaue Begründung der
+Dispensation und Angaben über deren Umfang und Dauer enthalten.
+Die Schulärztin oder der Schularzt überprüft den Antrag der Ärztin
+oder des Arztes, wobei es ihr bzw. ihm freisteht, eine Untersuchung der
+Schülerin oder des Schülers durch den Kinder- und Jugendgesundheitsdienst anzuordnen. Die Entscheidung fällt die Schulleitung auf Bericht
+und Antrag der Schulärztin oder des Schularztes.
+§ 37.43) Soll eine Schülerin oder ein Schüler dauernd vom Sportunterricht befreit werden, so sind die eidgenössischen Verfügungen über die
+Dispensation vom obligatorischen Sportunterricht zu beachten.
+2
+Schülerinnen und Schüler, die vom Sportunterricht dispensiert sind,
+können während dieser Stunden zu organisatorischen Arbeiten im
+Rahmen des Sportunterrichts beigezogen werden.
+4. Kurse und Anlässe ausserhalb des regulären Unterrichts
+§ 38.44) Der Unterricht in fakultativen Fächern soll in der Regel nur
+von Schülerinnen und Schülern besucht werden, die in den obligatorischen Fächern befriedigende Leistungen aufweisen.
 2
 Die Anmeldung für ein fakultatives Fach ist für ein Jahr bindend (für
 halbjährige oder kürzere Kurse für die Dauer des Kurses).
-§ 39. Bei Nachlassen der Leistungen in obligatorischen Fächern oder
-ungenügendem Fleiss in fakultativen Fächern können Schüler vom Unterricht in fakultativen Fächern ausgeschlossen werden. Den Entscheid
-fällt die Schulleitung auf Antrag des Klassen- oder des Fakultativfachlehrers. Eine vorzeitige Abmeldung kann von der Schulleitung auf ein
-begründetes Gesuch der Eltern hin nach Rücksprache mit Klassenoder Fachlehrern gestattet werden.
-§ 40. Förderkurse können für Schüler eingerichtet werden, die vorübergehend dem Unterricht in ihrer Klasse in einzelnen Fächern nicht
-zu folgen vermögen, sowie für Schüler, die von einer andern Schule
-kommen und in einzelnen Fächern den Stand der Klasse noch nicht erreicht haben.
-§ 41. Anlässe, die im Rahmen des Schulprogramms durch die Schule
-organisiert werden, können von der Schulleitung obligatorisch erklärt
-werden, selbst wenn sie das reguläre Schülerpensum überschreiten.
-§ 42. Zur Teilnahme an den von der Schule entsprechend der Vorschrift des Schulgesetzes angeordneten Spaziergängen, Exkursionen
-und Wanderungen sind alle Schüler verpflichtet. Für Wegbleiben gelten die Bestimmungen über die Schulversäumnisse.
 
-15)
+41)
 
-4. Zwischentitel: Siehe Fussnote 11.
-
-7
-1. 10. 2006 74
-
-410.110
-
-Schulen
-
-5. Ferien16)
-§ 43. Die im Schulgesetz vorgesehenen Ferien werden für jedes Jahr
-vom Erziehungsrat festgesetzt. Dabei sind die nachfolgenden Bestimmungen massgebend.
-§ 44.17) Schulfrei sind:
-6 Wochen und der vorangehende Samstag im Sommer;
-2 Wochen und der vorangehende Samstag im Herbst;
-1 Woche und 3 Tage im Winter, vom 24. Dezember bis und mit 2. Januar;
-2 Wochen und der vorangehende Samstag zur Fasnachtszeit, wobei die
-Basler Fasnacht entweder in der ersten oder der zweiten Woche liegt;
-10 Tage ab Gründonnerstag im Frühling.
-2
-Ausserdem sind schulfrei:
-der Samstag vor Pfingsten sowie die in die Schulzeit fallenden öffentlichen Ruhetage.
-
-c. der schüler
-1. Ordnung in der Schule
-§ 45.18) Der Erziehungsrat setzt den Unterrichtsbeginn und Schulschluss an Vor- und Nachmittagen, die Dauer sowie die Maximalzahl
-der Lektionen pro Tag fest.
-§ 46. Der Schulbetrieb und die Ordnung in den Pausen wird durch
-eine Hausordnung geregelt. Diese Ordnung wird durch die Schulhauskonferenzen in Zusammenarbeit mit dem Schülerparlament (soweit
-ein solches vorhanden ist) aufgestellt; sie bedarf der Genehmigung der
-Schulleitung.
-§ 46a.19) Das Rauchen auf Schulareal ist nur den Schülern der 10. bis
-12. Klassen, an den von den Schulleitungen bezeichneten Orten, gestattet.
-§ 47.20) Ausserhalb der Unterrichtszeit dürfen sich die Schüler nur gemäss den Weisungen der Schulleitung oder der Schulhausleitung im
-Schulhaus aufhalten.
-§ 48. Für alle Beschädigungen oder Verunreinigungen des Eigentums der Schule, der Lehrer oder der Schüler haftet der Täter oder
-seine Eltern. Eine Gruppe von Schülern ist dann haftbar, wenn sie kollektiv als Täter oder Mittäter auftritt.
-
-16)
-
-5. Zwischentitel: Siehe Fussnote 11.
-§ 44 in der Fassung des ERB vom 19. 12. 1994 (wirksam seit 14. 8. 1995).
-§ 45 in der Fassung des ERB vom 3. 6. 1996 (wirksam seit 12. 8. 1996, publiziert
-am 23. 7. 1997).
-19)
-§ 46a eingefügt durch ERB vom 23. 9. 1987 (wirksam seit 5. 11. 1987).
-20)
-§ 47 geändert durch ERB vom 27. 3. 2000 (wirksam seit 1. 7. 2000).
-17)
-18)
+§ 35: Siehe Fussnote 40.
+§§ 36, 37, 39, 41, 42, 44 und 46 in der Fassung des ERB vom 22. 6. 2009
+(wirksam seit 10. 8. 2009).
+43)
+§ 37: Siehe Fussnote 36.
+44)
+§§ 38 Abs. 1 und 40 geändert durch ERB vom 22. 6. 2009 (wirksam seit
+10. 8. 2009).
+42)
 
 8
 
@@ -339,165 +385,182 @@ Schulordnung
 
 410.110
 
-2. Rechte und Pflichten der Schüler
-§ 49. Jeder Schüler hat das Recht, von seinen Lehrern sowie der
-Schulleitung angehört zu werden. Jeder Schüler hat das Recht, persönliche Vorschläge oder Beschwerden vorzubringen. Der Schülerschaft
-in ihrer Gesamtheit steht das Recht zu, über ihre repräsentativen Vertreter der Lehrerkonferenz und der Schulleitung schriftliche Anträge
-einzureichen. Der Entscheid über solche Anträge ist den Schülern zu
-erläutern.
-§ 50. Die Schüler haben ein Recht auf Information über jene Entscheidungen, die ihre Rechte und Pflichten betreffen.
-§ 51. Den Schülern der mittleren und oberen Schulen steht das Recht
-zu, sich als Schülerparlament zu organisieren; die Satzungen unterliegen der Genehmigung der Schulleitung.
-§ 52. Jede Klasse hat das Recht, mit einfacher Mehrheit eine Konferenz der ganzen Klasse mit den in ihr unterrichtenden Lehrern zu verlangen. Diese Veranstaltungen bedürfen der Genehmigung der Schulleitung; sie müssen ausserhalb der Schulzeit stattfinden.
-§ 53. Im Rahmen der gesetzlichen Bestimmungen und Verordnungen kann die Schulleitung im Einverständnis mit der Lehrerkonferenz
-den Schülern weitergehende Rechte zusprechen.
-§ 54. Die Schüler haben im wesentlichen folgende Pflichten: Einhalten der Hausordnung, Befolgung der Anordnungen der Schulleitung
-und der Lehrer, Respektierung der Persönlichkeit aller Glieder der
-Schulgemeinschaft, Erledigung der Hausaufgaben, Pünktlichkeit, Beachtung von Anzeigen und Mitteilungen, zuverlässige Erledigung administrativer Aufträge. Zu den Lehrmitteln ist Sorge zu tragen. Beschädigte oder verlorene Lehrmittel sind zu Lasten der Schüler oder deren
-Eltern zu ersetzen.
-3. Hausaufgaben
-§ 55. Jede übermässige Belastung der Schüler durch Hausaufgaben
-ist zu vermeiden. Vom Vormittag zum Nachmittag desselben Tages
-sowie vom Samstag auf den Montag, über öffentliche Feiertage und
-über die Ferien dürfen keine Hausaufgaben gegeben werden.
-§ 56. Der Klassenlehrer sorgt in Zusammenarbeit mit den in der
-Klasse unterrichtenden Lehrern dafür, dass die Hausaufgaben möglichst gleichmässig auf die einzelnen Tage verteilt werden.
+§ 39.45) Bei Nachlassen der Leistungen in obligatorischen Fächern
+oder ungenügendem Fleiss in fakultativen Fächern können Schülerinnen und Schüler vom Unterricht in fakultativen Fächern ausgeschlossen werden. Den Entscheid fällt die Schulleitung auf Antrag der Klassen- oder der Fakultativfachlehrperson. Eine vorzeitige Abmeldung
+kann von der Schulleitung auf ein begründetes Gesuch der Erziehungsberechtigten hin nach Rücksprache mit Klassen- oder Fachlehrpersonen gestattet werden.
+§ 40.46) Förderkurse können für Schülerinnen und Schüler eingerichtet werden, die vorübergehend dem Unterricht in ihrer Klasse in einzelnen Fächern nicht zu folgen vermögen, sowie für Schülerinnen und
+Schüler, die von einer andern Schule kommen und in einzelnen Fächern den Stand der Klasse noch nicht erreicht haben.
+§ 41.47) Anlässe, die im Rahmen des Schulprogramms durch die
+Schule organisiert werden, können von der Schulleitung obligatorisch
+erklärt werden, selbst wenn sie das reguläre Pensum überschreiten.
+2
+Einzelne Schülerinnen und Schüler können im Rahmen der individuellen Förderung zu zusätzlichem Schulbesuch verpflichtet werden.
+§ 42.48) Zur Teilnahme an den von der Schule angeordneten Spaziergängen, Exkursionen, Wanderungen und Schullagern sind alle Schülerinnen und Schüler verpflichtet. Für Wegbleiben gelten die Bestimmungen über die Schulversäumnisse.
+5. Ferien
+§ 43. Die im Schulgesetz vorgesehenen Ferien werden für jedes Jahr
+vom Erziehungsrat festgesetzt. Dabei sind die nachfolgenden Bestimmungen massgebend.
+§ 44.49) Schulfrei sind:
+6 Wochen im Sommer;
+2 Wochen im Herbst;
+1 Woche und 3 Tage im Winter, vom 24. Dezember bis und mit 2. Januar;
+2 Wochen zur Fasnachtszeit, wobei die Basler Fasnacht entweder in der
+ersten oder der zweiten Woche liegt;
+10 Tage ab Gründonnerstag im Frühling.
+2
+Ausserdem sind schulfrei:
+der Freitag nach Auffahrt sowie die in die Schulzeit fallenden öffentlichen Ruhetage.
+
+45)
+
+§ 39: Siehe Fussnote 42.
+§ 40: Siehe Fussnote 44.
+§ 41: Siehe Fussnote 42.
+48)
+§ 42: Siehe Fussnote 42.
+49)
+§ 44: Siehe Fussnote 42.
+46)
+47)
 
 9
-1. 10. 2006 74
+1. 5. 2010 84
 
 410.110
 
-Schulen
+Schulordnung
 
-4. Strafen
-§ 57.21) Schüler, die gegen die Schulordnung, gegen die Hausordnung
-oder gegen ein Absenzenreglement gemäss § 33a verstossen, werden
-zur Rechenschaft gezogen.
-§ 58. Gegen fehlbare Schüler können folgende Massnahmen ergriffen werden:
-a) Strafarbeiten in mässigem Umfang und unter Berücksichtigung
-der Belastung des Schülers durch Hausaufgaben. Die Strafarbeiten sind durch den anordnenden Lehrer zu kontrollieren; nachlässig ausgeführte Arbeiten haben schärfere Strafmassnahmen zur
-Folge;
-b) beaufsichtigter Arrest ausserhalb der gewöhnlichen Schulzeit,
-unter Mitteilung an den Inhaber der elterlichen Sorge22). Im Laufe
-einer Woche darf ein Schüler nicht mehr als mit vier Stunden Arrest bestraft werden;
-c) schriftliche Verwarnung durch die Schulleitung;
-d) Wegweisung aus dem Unterricht in einzelnen Fächern für höchstens eine Woche durch den Schulleiter auf Antrag des Fachlehrers. Die Eltern sind zu benachrichtigen;
-e) Wegweisung aus der Schule durch die Schulleitung auf die Dauer
-von höchstens einer Woche. Die Eltern und der Präsident der Inspektion sind zu benachrichtigen.
-§ 59. Wenn ein Schüler wiederholt bestraft werden musste und die
-Massnahmen der Schule keine Besserung herbeiführen, ist mit den Eltern Rücksprache zu nehmen.
-§ 60. In schweren Fällen kann die Schulleitung nach vorausgegangener Warnung und nach Anhörung des Schülers und seiner Eltern ein
-Ausschlussverfahren gemäss § 61 Schulgesetz einleiten.
-d. beziehungen des elternhauses zur schule23)
-§ 61. Die Eltern besprechen Schulprobleme ihrer Kinder zunächst
-mit den Lehrern. Können sie sich mit diesen nicht verständigen, so wenden sie sich an die Schulleitung. Kommt keine Einigung zustande, können sich die Eltern an die Schulinspektion wenden.
+c. schülerinnen und schüler50)
+1. Ordnung in der Schule
+§ 45.51) Der Erziehungsrat setzt den Unterrichtsbeginn und Schulschluss an Vor- und Nachmittagen, die Dauer sowie die Maximalzahl
+der Lektionen pro Tag fest.
+§ 46. Der Schulbetrieb und die Ordnung in den Pausen wird durch
+eine Hausordnung geregelt. Diese Ordnung wird durch die Schulhauskonferenzen in Zusammenarbeit mit dem Schülerparlament (soweit
+ein solches vorhanden ist) aufgestellt; sie bedarf der Genehmigung der
+Schulleitung.
+§ 46.52) Der Schulbetrieb und die Ordnung in den Pausen werden
+durch eine Hausordnung geregelt. Diese Ordnung wird in der Volksschule von der Schulleitung unter Mitwirkung der Schulkonferenz, der
+Schülerinnen und Schüler sowie der Hauswartung erlassen; sie unterliegt in den vom Kanton geführten Schulen der Genehmigung durch
+den Schulrat. In den weiterführenden allgemein bildenden Schulen
+wird sie durch die Schulkonferenz in Zusammenarbeit mit dem Schülerinnen- und Schülerparlament (soweit ein solches vorhanden ist) aufgestellt; sie bedarf der Genehmigung des Rektorats.
+§ 46a.53)
+§ 47.54)
+§ 48.55) Für alle Beschädigungen oder Verunreinigungen des Eigentums der Schule, der Lehrpersonen oder der Schülerinnen und Schüler
+haftet die Verursacherin bzw. der Verursacher oder ihre bzw. seine Erziehungsberechtigten. Eine Gruppe von Schülerinnen und Schülern ist
+dann haftbar, wenn sie kollektiv als Verursachende auftritt.
 
-21)
-22)
-23)
+50)
+
+Titel geändert durch ERB vom 22. 6. 2009 (wirksam seit 10. 8. 2009).
+§ 45 in der Fassung des ERB vom 3. 6. 1996 (wirksam seit 12. 8. 1996, publiziert am 23. 7. 1997).
+52)
+§ 46 in der Fassung des ERB vom 22. 6. 2009 (wirksam seit 10. 8. 2009).
+53)
+§§ 46a und 47 aufgehoben durch ERB vom 22. 6. 2009 (wirksam seit 10. 8.
+2009).
+54)
+§ 47: Siehe Fussnote 53.
+55)
+§§ 48, 49 samt Titel, 51, 54 und 55 in der Fassung des ERB vom 22. 6. 2009
+(wirksam seit 10. 8. 2009).
+51)
 
 10
-
-§ 57 in der Fassung des ERB vom 11. 4. 2005 (wirksam seit 15. 8. 2005).
-§ 58: Siehe Fussnote 9.
-Für die Orientierungsschule gilt anstelle der §§ 61–69 die O betreffend die Zusammenarbeit von Eltern und Lehrkräften an der Orientierungsschule vom
-19. 10. 1992 (SG 413.110), für die Weiterbildungsschule die O betreffend die
-Zusammenarbeit von Eltern, Schülerinnen und Schülern, Lehrpersonen sowie
-Schulhausleitung und Schulleitung an der Weiterbildungsschule vom 3. 2. 1997
-(SG 413.350).
 
 Schulordnung
 
 410.110
 
-§ 62. Bis zum zehnten Schuljahr hat in jeder Klasse mindestens alle
-zwei Jahre, wenigstens aber zweimal in vier Jahren, ein Elternabend
-stattzufinden. Die Eltern sind zu diesem Anlass schriftlich einzuladen.
-Den Eltern ist Gelegenheit zu geben, Diskussionsthemen vorzuschlagen. Sie können ausserdem zusätzliche Elternabende beantragen.
-§ 63. Die Eltern haben das Recht, jedes Jahr zu bestimmten von der
-Schulleitung festgelegten Zeiten dem Unterricht beizuwohnen.
-§ 64.24) Die Schulleitungen oder die Schulhausleitung laden die Eltern zu ausserordentlichen Schulanlässen (Schulfesten, Sportstagen,
-Orientierung über Probleme der ganzen Schule usw.) ein.
-§ 65. Wenn es sich zur Wahrung des allgemeinen Mitsprache- und
-Mitberatungsrechtes der Eltern (Schulgesetz § 91) als nötig erweist,
-können Elternbeiräte eingesetzt werden.
-§ 66.25) Elternversammlungen zur Wahl des Elternbeirates einer
-Klasse werden von der Schulhausleitung oder der Schulleitung schriftlich einberufen auf Wunsch mindestens eines Viertels der Eltern der in
-der Klasse unterrichteten Schülerinnen und Schüler oder auf Anregung der Klassenlehrkraft.
-2
-Die Wahlversammlung wird von einer Vertretung der einladenden
-Stelle geleitet.
-3
-Die Wahl der Beiräte erfolgt in offener Stimmabgabe, sofern alle
-Versammelten damit einverstanden sind. Andernfalls erfolgt geheime
-Wahl.
-4
-Die Versammlung ist beschlussfähig, wenn ein Viertel der Schülerinnen und Schüler durch die Eltern oder einen erziehungsberechtigten
-Elternteil vertreten sind. Dieser ist aktiv und passiv wahlberechtigt; pro
-Schülerin oder Schüler zählt eine Stimme.
-5
-Die Versammlung wählt eine Elternsprecherin oder einen Elternsprecher und deren bzw. dessen Stellvertretung, insgesamt also zwei
-Beiräte. Bezieht sich der Beirat nur auf die Klasse und ist nicht Bestandteil einer Schulhaus- oder Schulbeiratsstruktur, so kann ein weiteres Mitglied gewählt werden.
-6
-Gewählt ist, wer am meisten Stimmen erhält. Bei Stimmengleichheit
-entscheidet das Los.
+2. Rechte und Pflichten der Schülerinnen und Schüler56)
+§ 49.56) Jede Schülerin oder jeder Schüler hat das Recht, von seinen
+Lehrpersonen sowie der Schulleitung angehört zu werden. Jede Schülerin oder jeder Schüler hat das Recht, persönliche Vorschläge oder Beschwerden vorzubringen. Den Schülerinnen und Schülern in ihrer Gesamtheit steht das Recht zu, über ihre repräsentativen Vertretungen
+der Schulkonferenz und der Schulleitung schriftliche Anträge einzureichen. Der Entscheid über solche Anträge ist den Schülerinnen und
+Schülern zu erläutern.
+§ 50.57) Die Schülerinnen und Schüler haben ein Recht auf Information
+über jene Entscheidungen, die ihre Rechte und Pflichten betreffen.
+§ 51.58) Den Schülerinnen und Schülern steht das Recht zu, sich als
+Schülerinnen- und Schülerparlament zu organisieren; die Satzungen
+unterliegen der Genehmigung der Schulleitung.
+§ 52.59) Jede Klasse hat das Recht, mit einfacher Mehrheit eine Konferenz der ganzen Klasse mit den in ihr unterrichtenden Lehrpersonen zu
+verlangen. Diese Veranstaltungen bedürfen der Genehmigung der
+Schulleitung; sie müssen ausserhalb der Schulzeit stattfinden.
+§ 53.60) Im Rahmen der gesetzlichen Bestimmungen und Verordnungen kann die Schulleitung im Einverständnis mit der Schulkonferenz
+den Schülerinnen und Schülern weitergehende Rechte zusprechen.
+§ 54.61) Die Schülerinnen und Schüler haben im Wesentlichen folgende Pflichten: Selbstverantwortung für ihr Lernen, Eingliederung in
+die Schulgemeinschaft und Respektierung der anderen Mitglieder, Erledigung der Hausaufgaben, Pünktlichkeit, Beachtung von Anzeigen
+und Mitteilungen, zuverlässige Erledigung administrativer Aufträge
+sowie sorgfältiger Umgang mit den Lehrmitteln.
+3. Hausaufgaben
+§ 55.62) Jede übermässige Belastung der Schülerinnen und Schüler
+durch Hausaufgaben ist zu vermeiden.
+§ 56.63) Die Klassenlehrperson sorgt in Zusammenarbeit mit den in
+der Klasse unterrichtenden Lehrpersonen dafür, dass die Hausaufgaben möglichst gleichmässig auf die einzelnen Tage verteilt werden.
+56)
 
-24)
-25)
-
-§ 64 geändert durch ERB vom 27. 3. 2000 (wirksam seit 1. 7. 2000).
-§§ 66, 67 und 68 in der Fassung des RRB vom 19. 6. 2000 (wirksam seit 14. 8.
-2000, publiziert am 26. 8. 2000).
+§ 49 samt Titel: Siehe Fussnote 55.
+§§ 50, 52, 53, 56 und 57 geändert durch ERB vom 22. 6. 2009 (wirksam seit
+10. 8. 2009).
+58)
+§ 51: Siehe Fussnote 55.
+59)
+§ 52: Siehe Fussnote 57.
+60)
+§ 53: Siehe Fussnote 57.
+61)
+§ 54: Siehe Fussnote 55.
+62)
+§ 55: Siehe Fussnote 55.
+63)
+§ 56: Siehe Fussnote 57.
+57)
 
 11
-1. 10. 2006 74
+1. 5. 2010 84
 
 410.110
 
-Schulen
+Schulordnung
 
-§ 67.26) Das Wahlverfahren für Elternbeiräte, die einem Schulhaus
-oder einer Schule zugeordnet sind, wird von der Schulleitung unter Beachtung der folgenden Regeln festgelegt:
-a) ein Viertel der wahlberechtigten Eltern können die Einleitung des
-Wahlverfahrens verlangen, die Schulleitung kann es aber auch von
-sich aus im Sinne der Sicherstellung der Zusammenarbeit mit Eltern durchführen.
-b) Die Beiräte können sich aus den gemäss § 66 Abs. 5 gewählten Elternsprecherinnen und -sprechern zusammensetzen. Stellen sich
-die gemäss § 66 Abs. 5 Gewählten nicht zur Verfügung oder entscheidet sich die Schulleitung für einen anderen Modus, so setzt sie
-die Zahl der Beiräte fest und gibt den Eltern Gelegenheit, Wahlvorschläge einzureichen.
-c) Die Wahl kann schriftlich erfolgen; sie ist gültig, wenn sich mindestens ein Viertel der Eltern beteiligen.
-§ 68.27) Die Beiräte einer Klasse oder eines Schulhauses oder einer
-Schule konstituieren sich selbst.
-2
-Für ihre Versammlungen wird ihnen unentgeltlich Schulraum zur
-Verfügung gestellt.
-3
-Sie sind auf ein Schuljahr gewählt. Liegt aus dem Kreise der Eltern
-kein entgegenstehender Antrag vor, so erfolgt stillschweigende Bestätigung für die Dauer der Klasse und sofern die Beiräte über die Wahlberechtigung gemäss § 66 Abs. 4 verfügen.
-4
-Für die Orientierungsschule und die Weiterbildungsschule gelten die
-Sondervorschriften der Ordnung betreffend die Zusammenarbeit von
-Eltern und Lehrkräften an der Orientierungsschule vom 19. Oktober
-1992 bzw. der Ordnung betreffend die Zusammenarbeit von Eltern,
-Schülerinnen und Schülern, Lehrpersonen sowie Schulhausleitung und
-Schulleitung an der Weiterbildungsschule vom 3. Februar 1997.
-§ 69. Die Elternbeiräte behandeln Fragen, welche die von ihren Kindern besuchten Schulen bzw. Klassen betreffen und die ihnen entweder
-von den Schulinspektionen, den Schulleitungen oder den Lehrern vorgelegt wurden oder deren Beratung sie selbst beschlossen haben.
-2
-Die Beiräte haben beratende Funktion. Sie richten ihre Anregungen
-und Wünsche an die Klassenlehrer, die Schulleitung, die Schulinspektionen oder die Behörden. Die Eingaben sind schriftlich zu formulieren
-und sollen in jedem Fall in einer Kopie der Schulleitung zur Orientierung zugestellt werden.
-3
-Zu den Sitzungen der Beiräte können je nach Traktanden Schulleitung, Schulhausleitung, Lehrer und Schülerdelegationen eingeladen
-werden.28)
+4. Massnahmen64)
+§ 57.65) Schülerinnen und Schüler, die gegen die Schulordnung, gegen
+die Hausordnung oder gegen ein Absenzenreglement gemäss § 33a verstossen, werden zur Rechenschaft gezogen.
+§ 58. Gegen fehlbare Schüler können folgende Massnahmen ergriffen werden:
+a) Strafarbeiten in mässigem Umfang und unter Berücksichtigung der
+Belastung des Schülers durch Hausaufgaben. Die Strafarbeiten sind
+durch den anordnenden Lehrer zu kontrollieren; nachlässig ausgeführte Arbeiten haben schärfere Strafmassnahmen zur Folge;
+b) beaufsichtigter Arrest ausserhalb der gewöhnlichen Schulzeit,
+unter Mitteilung an den Inhaber der elterlichen Sorge66). Im Laufe
+einer Woche darf ein Schüler nicht mehr als mit vier Stunden Arrest bestraft werden;
+c) schriftliche Verwarnung durch die Schulleitung;
+d) Wegweisung aus dem Unterricht in einzelnen Fächern für höchstens eine Woche durch den Schulleiter auf Antrag des Fachlehrers. Die Eltern sind zu benachrichtigen;
+e) Wegweisung aus der Schule durch die Schulleitung auf die Dauer
+von höchstens einer Woche. Die Eltern und der Präsident der Inspektion sind zu benachrichtigen.
+§ 58.67) Gegen fehlbare Schülerinnen und Schüler können folgende
+Massnahmen ergriffen werden:
+a) Strafarbeiten in mässigem Umfang und unter Berücksichtigung
+der Belastung der Schülerin oder des Schülers durch Hausaufgaben. Die Strafarbeiten sind durch die anordnende Lehrperson zu
+kontrollieren; nachlässig ausgeführte Arbeiten haben schärfere
+Massnahmen zur Folge;
+b) beaufsichtigter Arrest ausserhalb der gewöhnlichen Schulzeit,
+unter Mitteilung an die Erziehungsberechtigten. Im Laufe einer
+Woche darf eine Schülerin oder ein Schüler nicht mehr als mit vier
+Stunden Arrest bestraft werden;
+c) schriftliche Verwarnung durch die Schulleitung;
+d) Wegweisung aus dem Unterricht in einzelnen Fächern für höchstens eine Woche durch die Schulleitung auf Antrag der Fachlehrperson. Die Erziehungsberechtigten sind zu benachrichtigen;
+e) Wegweisung aus der Schule durch die Schulleitung auf die Dauer
+von höchstens einer Woche. Die Erziehungsberechtigten sowie für
+die vom Kanton geführten Schulen in der Volksschule die Volksschulleitung und in den weiterführenden allgemein bildenden
+Schulen das Präsidium der Schulkommission oder für die von den
+Gemeinden geführten Schulen die zuständige Stelle der Gemeinden sind zu benachrichtigen.
+64)
 
-26)
-
-§ 67: Siehe Fussnote 25.
-§ 68: Siehe Fussnote 25.
-28)
-§ 69 Abs. 3 geändert durch ERB vom 27. 3. 2000 (wirksam seit 1. 7. 2000).
-27)
+4. Zwischentitel in der Fassung des ERB vom 22. 6. 2009 (wirksam seit
+10. 8. 2009).
+§ 57: Siehe Fussnote 57.
+66)
+§ 58: Siehe Fussnote 30.
+67)
+§ 58 in der Fassung des ERB vom 22. 6. 2009 (wirksam seit 10. 8. 2009).
+65)
 
 12
 
@@ -505,19 +568,87 @@ Schulordnung
 
 410.110
 
-e. rekurse
-§ 70.29) Gegen Entscheide, welche die Schulleitungen im Rahmen dieser Ordnung treffen, kann nach den allgemeinen Bestimmungen an
-den zuständigen Departementsvorsteher rekurriert werden.
-§ 71.30)
-Durch diese Ordnung wird die Schulordnung vom 27. Juni 1932 aufgehoben.
-Diese Ordnung ist zu publizieren; sie tritt am 21. Oktober 1975 in
-Kraft.
+§ 59.68) Wenn eine Schülerin oder ein Schüler wiederholt bestraft werden musste und die Massnahmen der Schule keine Besserung herbeiführen, ist mit den Erziehungsberechtigten Rücksprache zu nehmen.
+§ 60.69) In schweren Fällen kann die Schulleitung nach vorausgegangener Warnung und nach Anhörung der Schülerin oder des Schülers
+und ihrer bzw. seiner Erziehungsberechtigten ein Ausschlussverfahren
+gemäss § 61 Schulgesetz einleiten.
 
-29)
-30)
+d. beziehungen des elternhauses zur schule
+§ 61. Die Eltern besprechen Schulprobleme ihrer Kinder zunächst
+mit den Lehrern. Können sie sich mit diesen nicht verständigen, so wenden sie sich an die Schulleitung. Kommt keine Einigung zustande, können sich die Eltern an die Schulinspektion wenden.
+§ 61.70) Die Erziehungsberechtigten besprechen Schulprobleme ihrer
+Kinder zunächst mit den Lehrpersonen. Können sie sich mit diesen
+nicht verständigen, so wenden sie sich an die Schulleitung. Kommt
+keine Einigung zustande, können sich die Erziehungsberechtigten in
+der Volksschule für ein Vermittlungsverfahren an den Schulrat und in
+den weiterführenden allgemein bildenden Schulen an die Schulkommission wenden. Zudem können sich die Erziehungsberechtigten an
+die der Schulleitung vorgesetzte Stelle wenden.
+§ 62.71) Bis einschliesslich des elften Schuljahres hat in jeder Klasse
+mindestens einmal jährlich ein Elternabend stattzufinden. Die Erziehungsberechtigten sind zu diesem Anlass schriftlich einzuladen. Den
+Erziehungsberechtigten ist Gelegenheit zu geben, Diskussionsthemen
+vorzuschlagen. Sie können ausserdem zusätzliche Elternabende beantragen.
+§ 63.72) Die Erziehungsberechtigten haben das Recht, jedes Jahr zu
+bestimmten von der Schulleitung festgelegten Zeiten dem Unterricht
+beizuwohnen.
+§ 64.73) Die Schulleitungen oder die Schulhausleitung laden die Eltern zu ausserordentlichen Schulanlässen (Schulfesten, Sportstagen,
+Orientierung über Probleme der ganzen Schule usw.) ein.
 
-§ 70 in der Fassung des ERB vom 22. 6. 1977.
-§ 71 gestrichen durch ERB vom 22. 6. 1977.
+68)
+
+§ 59 geändert durch ERB vom 22. 6. 2009 (wirksam seit 10. 8. 2009).
+§ 60, 61, 62 und 70 in der Fassung des ERB vom 22. 6. 2009 (wirksam seit
+10. 8. 2009).
+70)
+§ 61: Siehe Fussnote 69.
+71)
+§ 62: Siehe Fussnote 69.
+72)
+§ 63 geändert durch ERB vom 22. 6. 2009 (wirksam seit 10. 8. 2009).
+73)
+§ 64 geändert durch ERB vom 27. 3. 2000 (wirksam seit 1. 7. 2000).
+69)
 
 13
-1. 10. 2006 74
+1. 5. 2010 84
+
+410.110
+
+Schulordnung
+
+§ 64.74) Die Schulleitungen laden die Erziehungsberechtigten zu ausserordentlichen Schulanlässen (Schulfesten, Sportstagen, Orientierung
+über Probleme der ganzen Schule usw.) ein.
+§ 65.75)
+§ 66.76)
+§ 67.77)
+§ 68.78)
+§ 69.79)
+
+e. rekurse
+§ 70.80) Gegen Entscheide aufgrund der vorliegenden Ordnung kann
+bei den vom Kanton geführten Schulen nach den Bestimmungen des
+Organisationsgesetzes an die zuständige Departementsvorsteherin
+bzw. den zuständigen Departementsvorsteher und bei den von den Gemeinden geführten Schulen nach Massgabe des kommunalen Rechtsrekurriert werden.
+§ 71.81)
+Durch diese Ordnung wird die Schulordnung vom 27. Juni 1932 aufgehoben. Diese Ordnung ist zu publizieren; sie tritt am 21. Oktober
+1975 in Kraft.
+
+74)
+
+§ 64 geändert durch ERB vom 22. 6. 2009 (wirksam seit 10. 8. 2009).
+§§ 65, 66, 67, 68 und 69 aufgehoben durch ERB vom 22. 6. 2009 (wirksam
+seit 10. 8. 2009).
+76)
+§ 66: Siehe Fussnote 75.
+77)
+§ 67: Siehe Fussnote 75.
+78)
+§ 68: Siehe Fussnote 75.
+79)
+§ 69: Siehe Fussnote 75.
+80)
+§ 70: Siehe Fussnote 69.
+81)
+§ 71 gestrichen durch ERB vom 22. 6. 1977.
+75)
+
+14
