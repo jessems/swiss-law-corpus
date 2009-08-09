@@ -3,110 +3,88 @@ jurisdiction: "BS"
 number: "414.300"
 title: "Ordnung für das Verfahren bei der Beschaffung von Lehrmitteln"
 lang: "de"
-version: "1967-09-11"
-source: "https://www.lexfind.ch/tolv/14371/de"
+version: "2009-08-10"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/414.300/versions/3474/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3445"
-format: "pdf"
+format: "lexwork"
 ---
 
-Lehrmittelbeschaffung: O
-
 414.300
 
-Ordnung für das Verfahren bei der Beschaffung
-von Lehrmitteln
-Vom 11. September 1967
-Vom Regierungsrat genehmigt am 18. September 1967
-Der Erziehungsrat erlässt, gestützt auf § 79 des Schulgesetzes1), folgende Ordnung für das Verfahren bei der Beschaffung von Lehrmitteln:
+Ordnung für das Verfahren bei der Beschaffung von Lehrmitteln[^1]
 
-i. allgemeine grundsätze
-1. Erweisen sich an einzelnen oder mehreren Schulen Veränderungen
-im Bestande der offiziellen Lehrmittel als erwünscht, so stellen die
-Rektoren dieser Schulen unter Wahrung der Rechte der Lehrerkonferenzen (vgl. § 120 des Schulgesetzes) und der Inspektionen
-(vgl. § 86 des Schulgesetzes) entsprechende Anträge an das Erziehungsdepartement.
-2
-Für Lehrmittel in Sprachlaboratorien werden die in dieser Ordnung den Rektoren zugewiesenen Befugnisse von der Kommission
-für Sprachlaboratorien ausgeübt.
-2. Das Erziehungsdepartement prüft die Anträge unter Beizug des
-Kantonalen Lehrmittelverlags und leitet sie an den Erziehungsrat
-weiter, der darüber entscheidet. Das Erziehungsdepartement kann
-auch Experten beiziehen.
-3. Der Erziehungsrat setzt fest, ob neue Lehrmittel
-a) obligatorisch oder fakultativ verwendet werden sollen,
-b) ob sie in den Besitz des Schülers übergehen sollen,
-c) ob sie lediglich für die Klassenlektüre abgegeben werden sollen,
-d) ob sie definitiv oder provisorisch eingeführt werden sollen.
-2
-Im zuletzt genannten Fall setzt er auch die Dauer des Provisoriums fest.
+Vom 11. September 1967 (Stand 10. August 2009)
 
-ii. das vorgehen bei den verschiedenen beschaffungsarten
-A. Beschaffung durch Kauf
-4. Das Erziehungsdepartement kann von der Lehrmittelkommission
-der Schulsynode (vgl. § 126 des Schulgesetzes) ein Gutachten über
-die Marktlage und über die Verwendungsdichte ähnlicher Lehrmittel verlangen. Es kann ferner mit anderen Kantonen ein gemeinsames Vorgehen vereinbaren.2)
+Der Erziehungsrat
 
-1)
-2)
+erlässt, gestützt auf § 79 des Schulgesetzes[^2], folgende Ordnung für das Verfahren bei der Beschaffung von Lehrmitteln:
 
-SG 410.100.
-Ziff. 4: Der Kanton Basel-Stadt ist Mitglied der interkantonalen Lehrmittelzentrale, deren Zweck die gemeinsame Schaffung und Herausgabe von Lehrmitteln ist. Vgl. hiezu das Statut der Interkantonalen Zentralstelle für die Lehrmittelkoordination (Lehrmittelzentrale) vom 27. 3. 1973.
+# I. Allgemeine Grundsätze
 
-1
-1. 5. 1998
+###### Ziff. 1
 
-49
+<sup>1</sup> Erweisen sich an einzelnen oder mehreren Schulen Veränderungen im Bestande der offiziellen Lehrmittel als erwünscht, so stellen die Volksschulleitung, die zuständige Stelle der Gemeinde oder die Rektorinnen und Rektoren dieser Schulen unter Wahrung der Rechte der Lehrerkonferenzen (vgl. § 120 des Schulgesetzes) und der Inspektionen (vgl. § 86 des Schulgesetzes) entsprechende Anträge an das Erziehungsdepartement. \*
 
-414.300
+<sup>2</sup> … \*
 
-Lehrmittel / Schulmaterial / Bibliotheken
+###### Ziff. 2 \*
 
-B. Eigenproduktion und Überarbeitung von Lehrmitteln
-5. In ihren Anträgen auf Eigenproduktion oder Überarbeitung von
-Lehrmitteln schlagen die Rektoren jener Schulen, für die das Lehrmittel gedacht ist, den Verfasser bzw. den Bearbeiter vor. Werden
-Gruppen von Autoren bzw. Überarbeitern vorgesehen, so ist ein
-Präsident vorzuschlagen.
-6. Das Erziehungsdepartement prüft, ob sich die Eigenproduktion
-bzw. die Überarbeitung eines Lehrmittels rechtfertigt. Es kann die
-Lehrmittelbibliothekkommission zur Erteilung von Auskünften
-über die Verwendungsdichte bereits bestehender Lehrmittel ähnlicher Art heranziehen. Ausserdem prüft es, ob in andern Kantonen
-ein ähnliches Bedürfnis nach Schaffung eines Lehrmittels besteht;
-nach Möglichkeit ist ein gemeinsames Vorgehen anzustreben.
-7. Der Erziehungsrat entscheidet auf den Antrag des Erziehungsdepartementes über die Schaffung oder Überarbeitung eines Lehrmittels; er bestimmt allenfalls den oder die Verfasser bzw. Bearbeiter und setzt eine Frist für die Fertigstellung des Manuskriptes.
-8. Das Erziehungsdepartement schliesst unter Beizug des Kantonalen
-Lehrmittelverlags mit dem Verfasser oder Bearbeiter oder mit dem
-Präsidenten der Autorengemeinschaft bzw. Bearbeitergruppe
-einen Autorenvertrag ab.
-9. Der Verfasser hat sich mit den zuständigen Rektoren rechtzeitig
-über Aufbau und Inhalt seines Manuskriptes zu verständigen.
-2
-Ist das Manuskript fertiggestellt, so wird es vom Verfasser den zuständigen Rektoren zur Prüfung unterbreitet. Die Rektoren begutachten das Manuskript, wobei sie die an ihrer Schule unterrichtenden Lehrkräfte zuziehen. Sie beauftragen allenfalls den Verfasser,
-Änderungen vorzunehmen.
-10. Ist das Manuskript bereinigt, so wird es von den Rektoren zusammen mit ihrem Gutachten dem Erziehungsdepartement zuhanden
-des Erziehungsrates zur Genehmigung vorgelegt.
-11. Der Erziehungsrat entscheidet über die Genehmigung des Manuskriptes.
-2
-Alle mit der Drucklegung sowie dem technischen und kaufmännischen Ablauf der Lehrmittelproduktion verbundenen Arbeiten
-werden vom Lehrmittelverlag übernommen.
+<sup>1</sup> Das Erziehungsdepartement prüft die Anträge und leitet sie an den Erziehungsrat weiter, der darüber entscheidet. Das Erziehungsdepartement kann auch Experten beiziehen.
 
-2
+###### Ziff. 3
 
-Lehrmittelbeschaffung: O
+<sup>1</sup> Der Erziehungsrat setzt fest, ob neue Lehrmittel
 
-414.300
+- a) obligatorisch oder fakultativ verwendet werden sollen,
+- b) \* …
+- c) \* …
+- d) \* ob sie definitiv oder provisorisch und befristet eingeführt werden sollen.
 
-C. Übernahme von Lehrmitteln, die ohne Auftrag erstellt wurden
-12. Ohne ausdrücklichen Auftrag des Erziehungsrates von Lehrern erstellte Unterrichtsmaterialien, die einen grösseren Sachbereich behandeln, können dem Erziehungsdepartement mit dem Antrag auf
-Annahme als offizielles Lehrmittel eingereicht werden.
-13. Das Erziehungsdepartement unterbreitet das Lehrmittel zusammen mit seiner Stellungnahme dem Erziehungsrat, der über die Anerkennung und über die Art der Benützung (vgl. Ziff. 3) entscheidet.
-14. Wird ein unveröffentlichtes Lehrmittel offiziell übernommen, so
-wird eine Entschädigung ausgerichtet, deren Höhe vom Erziehungsdepartement unter Beizug des Kantonalen Lehrmittelverlags
-mit dem Verfasser vereinbart wird.
+<sup>2</sup> Im zuletzt genannten Fall setzt er auch die Dauer des Provisoriums fest.
 
-iii. schlussbestimmung
-15. Durch diese Ordnung wird die Ordnung für das Verfahren bei der
-Beschaffung von neuen Lehrmitteln vom 22. November 1959 aufgehoben. Diese Ordnung tritt sofort in Kraft.
+# II. Das Vorgehen bei den verschiedenen Beschaffungsarten
 
-3
-1. 5. 1998
+## A. Beschaffung durch Kauf
 
-49
+###### Ziff. 4.-14 \*
+
+## B. Eigenproduktion und Überarbeitung von Lehrmitteln
+
+## C. Übernahme von Lehrmitteln, die ohne Auftrag erstellt wurden
+
+# III. Schlussbestimmung
+
+###### Ziff. 15
+
+<sup>1</sup> Durch diese Ordnung wird die Ordnung für das Verfahren bei der Beschaffung von neuen Lehrmitteln vom 22. November 1959 aufgehoben. Diese Ordnung tritt sofort in Kraft.
+
+KB 30.09.1967
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 11.09.1967 | 11.09.1967 | Erlass | Erstfassung | KB 30.09.1967 |
+| 27.04.2009 | 10.08.2009 | Ziff. 1 Abs. 1 | geändert | - |
+| 27.04.2009 | 10.08.2009 | Ziff. 1 Abs. 2 | aufgehoben | - |
+| 27.04.2009 | 10.08.2009 | Ziff. 2 | totalrevidiert | - |
+| 27.04.2009 | 10.08.2009 | Ziff. 3 Abs. 1, lit. b) | geändert | - |
+| 27.04.2009 | 10.08.2009 | Ziff. 3 Abs. 1, lit. c) | aufgehoben | - |
+| 27.04.2009 | 10.08.2009 | Ziff. 3 Abs. 1, lit. d) | geändert | - |
+| 27.04.2009 | 10.08.2009 | Ziff. 4.-14 | aufgehoben | - |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.09.1967 | 11.09.1967 | Erstfassung | KB 30.09.1967 |
+| Ziff. 1 Abs. 1 | 27.04.2009 | 10.08.2009 | geändert | - |
+| Ziff. 1 Abs. 2 | 27.04.2009 | 10.08.2009 | aufgehoben | - |
+| Ziff. 2 | 27.04.2009 | 10.08.2009 | totalrevidiert | - |
+| Ziff. 3 Abs. 1, lit. b) | 27.04.2009 | 10.08.2009 | geändert | - |
+| Ziff. 3 Abs. 1, lit. c) | 27.04.2009 | 10.08.2009 | aufgehoben | - |
+| Ziff. 3 Abs. 1, lit. d) | 27.04.2009 | 10.08.2009 | geändert | - |
+| Ziff. 4.-14 | 27.04.2009 | 10.08.2009 | aufgehoben | - |
+
+[^1]: Vom Regierungsrat genehmigt am 18. 9. 1967.
+[^2]: SG 410.100.
