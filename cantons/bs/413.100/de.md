@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.100"
 title: "Verordnung betreffend die Beurteilung des Lernens der Orientierungsschülerinnen und -schüler sowie den Übertritt von der Orientierungsschule an die Weiterbildungsschule oder an ein Gymnasium"
 lang: "de"
-version: "2006-08-14"
-source: "https://www.lexfind.ch/tolv/18500/de"
+version: "2009-08-10"
+source: "https://www.lexfind.ch/tolv/18501/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4328"
 format: "pdf"
 ---
@@ -41,15 +41,16 @@ ihn mit den Inhaberinnen und Inhabern der elterlichen Sorge sowie
 den Schülerinnen und Schülern. Im Lernbericht wird das Datum des
 stattgefundenen Gespräches festgehalten.
 4
-Die Rektorinnen und Rektoren der OS sind zur Einsichtnahme in die
-Lernberichte berechtigt.
+Die Schulleitung ist zur Einsichtnahme in die Lernberichte berechtigt.2)
 
 1)
+2)
 
 SG 410.100.
+§ 2 Abs. 4 geändert durch RRB vom 4. 8. 2009 (wirksam seit 10. 8. 2009).
 
 1
-1. 10. 2006 74
+1. 1. 2010 83
 
 413.100
 
@@ -102,9 +103,9 @@ Orientierungsschule: Lernbeurteilungsverordnung
 
 iii. übertritte von der os in die weiterführenden schulen
 Zuteilungsentscheid
-§ 8. Die Schülerinnen und Schüler werden entweder der Weiterbildungsschule (WBS I) oder dem Gymnasium zugeteilt.
+§ 8.3) Die Schülerinnen und Schüler werden entweder der Weiterbildungsschule (WBS) oder dem Gymnasium zugeteilt.
 Grundlage
-§ 9.2) Massgebend für den Zuteilungsentscheid sind die in der
+§ 9.4) Massgebend für den Zuteilungsentscheid sind die in der
 3. Klasse erbrachten Leistungen in allen Pflichtfächern sowie das
 Lern-, Arbeits- und Sozialverhalten. Die Leistungen werden mit Punkten erfasst.
 2
@@ -128,24 +129,28 @@ Skala der Leistungserfassung
 § 10. Die Skala reicht in jedem Fach von 4 bis 1 Punkten.
 Die Punkte bedeuten:
 4 = Die fachlichen Leistungen entsprechen den Anforderungen im
-Gymnasium
+Gymnasium.
 3 = Die fachlichen Leistungen entsprechen den Anforderungen im
-E-Zug der WBS I
+E-Zug der WBS.
 2 = Die fachlichen Leistungen entsprechen den Anforderungen im
-A-Zug der WBS I
-1 = Die fachlichen Leistungen entsprechen teilweise den Anforderungen im A-Zug der WBS I.
+A-Zug der WBS.
+1 = Die fachlichen Leistungen entsprechen teilweise den Anforderungen im A-Zug der WBS.5)
 3
 Der Zuteilungsentscheid erfolgt lernzielorientiert und unabhängig
 vom Besuch des Grund- oder Erweiterungskurses in Deutsch, Französisch und Mathematik.
 2
 
-2)
+3)
 
+§ 8 geändert durch RRB vom 4. 8. 2009 (wirksam seit 10. 8. 2009).
 § 9: Abs. 4 1. Lemma geändert durch RRB vom 24. 1. 2006 (wirksam seit 14. 8.
 2006); 2. Lemma eingefügt durch denselben RRB; dadurch wurden die bisherigen Lemmata 2 und 3 zu Lemmata 3 und 4.
+5)
+§ 10 Abs. 2 geändert durch RRB vom 4. 8. 2009 (wirksam seit 10. 8. 2009).
+4)
 
 3
-1. 10. 2006 74
+1. 1. 2010 83
 
 413.100
 
@@ -161,9 +166,9 @@ Definitive Zuteilung
 entsprechend den erreichten Punkten für folgende weiterführende
 Schulen:
 ab 17 Punkte: Anforderungen für Gymnasium erfüllt
-ab 13 Punkte: Anforderungen für E-Zug WBS I erfüllt
-ab 09 Punkte: Anforderungen für A-Zug WBS I erfüllt
-ab 05 Punkte: Anforderungen für A-Zug WBS I teilweise erfüllt.
+ab 13 Punkte: Anforderungen für E-Zug WBS erfüllt
+ab 09 Punkte: Anforderungen für A-Zug WBS erfüllt
+ab 05 Punkte: Anforderungen für A-Zug WBS teilweise erfüllt.6)
 2
 Eine definitive Zuteilung berechtigt zum Übertritt ohne Probezeit.
 Provisorische Zuteilung
@@ -171,10 +176,8 @@ Provisorische Zuteilung
 2
 Eine provisorische Zuteilung berechtigt zum Übertritt mit einer Probezeit von einem Semester.
 Aufnahmeprüfung
-§ 13. Schülerinnen und Schüler, welche die Punkte für eine definitive
-Zuteilung in die gewünschte weiterführende Schule nicht erreicht
-haben, werden mit dem Bestehen einer Aufnahmeprüfung am Gymnasium bzw. an der WBS I, ohne Probezeit in die entsprechende Schule
-aufgenommen.
+§ 13.7) Schülerinnen und Schüler, welche die Punkte für eine definitive Zuteilung in die gewünschte weiterführende Schule nicht erreicht
+haben, werden mit dem Bestehen einer Aufnahmeprüfung am Gymnasium bzw. an der WBS, ohne Probezeit in die entsprechende Schule aufgenommen.
 
 iv. freiwillige klassenwiederholungen
 § 14. Die Schulleitung kann auf begründeten Antrag der Inhaberinnen und Inhaber der elterlichen Sorge eine freiwillige Klassenwiederholung genehmigen.
@@ -184,9 +187,12 @@ einem Mitglied des Teams, den Inhaberinnen und Inhabern der elterlichen Sorge so
 3
 Eine freiwillige Klassenwiederholung ist ein Mal möglich.
 
-v. schulbestätigung
-§ 15. Schülerinnen und Schüler, welche von der OS austreten, erhalten eine Schulbestätigung, welche über die Schuldauer und die in der
-letzten Klasse besuchten Wahl- und Freiwahlfächer Auskunft gibt.
+6)
+
+§ 11 Abs. 1 und § 13 geändert durch RRB vom 4. 8. 2009 (wirksam seit 10. 8.
+2009).
+7)
+§ 13: Siehe Fussnote 6.
 
 4
 
@@ -194,15 +200,19 @@ Orientierungsschule: Lernbeurteilungsverordnung
 
 413.100
 
+v. schulbestätigung
+§ 15. Schülerinnen und Schüler, welche von der OS austreten, erhalten eine Schulbestätigung, welche über die Schuldauer und die in der
+letzten Klasse besuchten Wahl- und Freiwahlfächer Auskunft gibt.
+
 vi. rechtsmittel
-§ 16. Gegen Verfügungen der Schulleitung und gegen Verfügungen
+§ 16.8) Gegen Verfügungen der Schulleitung und gegen Verfügungen
 betreffend die Niveauzuweisung oder -umteilung, die Verweigerung
-der definitiven Zuteilung ins Gymnasium oder in den E-Zug der WBS I
-kann nach den allgemeinen Bestimmungen an die zuständige Departementsvorsteherin bzw. den zuständigen Departementsvorsteher rekurriert werden; diese bzw. dieser entscheidet endgültig.
+der definitiven Zuteilung ins Gymnasium oder in den E-Zug der WBS
+kann nach den Bestimmungen des Organisationsgesetzes an die zuständige Departementsvorsteherin bzw. den zuständigen Departementsvorsteher rekurriert werden.
 2
 Bei den Verfügungen betreffend die Niveauzuweisung oder -umteilung, die Verweigerung der definitiven Zuteilung ins Gymnasium oder
-in den E-Zug der WBS I gilt die Verfügung mit Abschluss des Gesprächs als eröffnet. Ab diesem Zeitpunkt beginnt die Rekursfrist zu
-laufen.
+in den E-Zug der WBS gilt die Verfügung mit Abschluss des Gesprächs
+als eröffnet. Ab diesem Zeitpunkt beginnt die Rekursfrist zu laufen.
 
 vii. schlussbestimmungen
 § 17. Durch diese Verordnung wird die Verordnung betreffend die
@@ -213,5 +223,10 @@ OS) vom 14. September 1993 aufgehoben.
 Diese Verordnung ist zu publizieren; sie wird auf den Beginn des
 Schuljahres 2003/2004 am 11. August 2003 wirksam.
 
+8)
+
+§ 16: Abs. 1 in der Fassung des RRB vom 4. 8. 2009 (wirksam seit 10. 8. 2009);
+Abs. 2 geändert durch denselben RRB.
+
 5
-1. 10. 2006 74
+1. 1. 2010 83
