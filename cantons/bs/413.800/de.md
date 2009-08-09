@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.800"
 title: "Verordnung über die Aufnahmebedingungen der Gymnasien"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/19379/de"
+version: "2009-08-10"
+source: "https://www.lexfind.ch/tolv/19381/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4496"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ die Maturität spätestens in dem Kalenderjahr erreichen können, in welchem sie
 SG 410.100.
 
 1
-1. 1. 2006 72
+1. 1. 2010 83
 
 413.800
 
@@ -89,14 +89,14 @@ Aufnahmeverordnung Gymnasien
 
 Aufnahmeprüfung
 § 8. Die zuständige Stelle des Erziehungsdepartements sorgt für die
-Durchführung der Aufnahmeprüfung bis spätestens Ende März. Sie
-bestimmt in Absprache mit den Rektoraten der OS, WBS und der
-Gymnasien die Prüfungsmodalitäten und Prüfungsinhalte.
+Durchführung der Aufnahmeprüfung. Sie bestimmt in Absprache mit
+der Volksschulleitung und der Leitung der weiterführenden Schulen
+die Prüfungsmodalitäten und Prüfungsinhalte.2)
 2
 Eine nicht bestandene Prüfung kann nicht wiederholt werden.
 Aufnahme von der WBS ins Gymnasium
-§ 9. In begründeten Fällen können Schülerinnen und Schüler mit
-sehr guten Leistungen aus dem E-Zug auf Empfehlung des WBS-Rektorates bis Ende des 1. Semesters der 1. Klasse von der WBS provisorisch ins Gymnasium übertreten.
+§ 9.3) In begründeten Fällen können Schülerinnen und Schüler mit
+sehr guten Leistungen aus dem E-Zug auf Empfehlung der Schulleitung bis Ende des 1. Semesters der 1. Klasse von der WBS provisorisch ins Gymnasium übertreten.
 
 iii. aufnahme von der weiterbildungsschule in die
 übergangsklassen der gymnasien
@@ -118,22 +118,27 @@ Aufnahmeprüfung
 § 12. Schülerinnen und Schüler des E-Zugs, welche die Bedingungen
 für die prüfungsfreie Aufnahme nach § 11 dieser Verordnung nicht erfüllen, können eine Aufnahmeprüfung absolvieren.
 
+2)
+3)
+
+§ 8 Abs. 1 und § 9 geändert durch RRB vom 4. 8. 2009 (wirksam seit 10. 8. 2009).
+§ 9: Siehe Fussnote 2.
+
 3
-1. 1. 2006 72
+1. 1. 2010 83
 
 413.800
 
 Mittelschulen
 
 Aufnahmeprüfung: Durchführung und Modalitäten
-§ 13. Die Konferenz der Rektorinnen und Rektoren der Oberen
-Schulen Basel-Stadt legt in Richtlinien zusammen mit der Rektorin
-und dem Rektor der Weiterbildungsschule Basel-Stadt die Regeln der
-Aufnahmeprüfung fest.
+§ 13.4) Die Leitung der weiterführenden Schulen legt in Richtlinien
+zusammen mit der Volksschulleitung die Regeln der Aufnahmeprüfung fest.
 2
 Die Aufnahmeprüfung wird von einer Rektorin oder einem Rektor
-eines Gymnasiums durchgeführt. Sie erfolgt jeweils Mitte Februar, und
-zwar in den Fächern Deutsch, Französisch und Mathematik. Die Rektorin oder der Rektor bestimmt die übrigen Prüfungsmodalitäten.
+eines Gymnasiums durchgeführt. Sie erfolgt in den Fächern Deutsch,
+Französisch und Mathematik. Die Rektorin oder der Rektor bestimmt
+die übrigen Prüfungsmodalitäten.
 3
 Eine nicht bestandene Prüfung kann nicht wiederholt werden.
 
@@ -147,19 +152,21 @@ Differenz zwischen einer ungenügenden Note und der Note 4 verstanden.
 Klassenwiederholung
 § 15. Die Übergangsklasse kann nicht wiederholt werden.
 
-iva. aufnahmen in die sportklassen2)
-§ 15a.3) In die Sportklassen werden auf Antrag Schülerinnen und
+iva. aufnahmen in die sportklassen5)
+§ 15a.6) In die Sportklassen werden auf Antrag Schülerinnen und
 Schüler aufgenommen, welche kumulativ folgende Voraussetzungen
 erfüllen:
 1. Sie erfüllen beim Eintritt in die 1. Klasse des Gymnasiums die schulischen Bedingungen für eine definitive Aufnahme gemäss § 6 dieser
 Verordnung. Bei ausserkantonalen Schülerinnen und Schülern entscheidet die Rektorin oder der Rektor, ob die schulischen Leistungen den Anforderungen genügen.
 
-2)
+4)
 
+§ 13 Abs. 1 und 2 geändert durch RRB vom 4. 8. 2009 (wirksam seit 10. 8. 2009).
 Abschnitt IVa mit den §§ 15a, 15b und 15c eingefügt durch RRB vom 29. 11.
 2005 (wirksam seit 1. 1. 2006).
-3)
-§ 15a: Siehe Fussnote 2.
+6)
+§ 15a: Siehe Fussnote 5.
+5)
 
 4
 
@@ -180,23 +187,23 @@ werden wollen, unterzeichnen die Charta für die Sportklassen und verpflichten s
 3.
 In einer Sportklasse removierte Schülerinnen und Schüler werden
 wie Neueintritte behandelt.
-§ 15b.4) Übersteigt die Zahl der Schülerinnen und Schüler, die die
+§ 15b.7) Übersteigt die Zahl der Schülerinnen und Schüler, die die
 Voraussetzungen für den Eintritt in eine Sportklasse erfüllen, die Zahl
 der offenen Plätze, entscheidet die Schulleitung über die Reihenfolge
 der Aufnahme. Sie achtet dabei auf Ausgewogenheit der Sportarten,
 der Geschlechter sowie auf das sportliche und schulische Potenzial.
-§ 15c.5) Bei Nichterfüllung (§ 15a Abs. 1 Ziffer 1 bis 2) oder wiederholter Nichteinhaltung der Aufnahmevoraussetzungen (§ 15a Abs. 2)
+§ 15c.8) Bei Nichterfüllung (§ 15a Abs. 1 Ziffer 1 bis 2) oder wiederholter Nichteinhaltung der Aufnahmevoraussetzungen (§ 15a Abs. 2)
 oder der übrigen gesetzlich vorgesehenen Pflichten kann die Schulleitung nach schriftlicher Verwarnung die Versetzung in eine Klasse der
 allgemeinen Richtung anordnen.
 
-4)
-5)
+7)
+8)
 
-§ 15b: Siehe Fussnote 2.
-§ 15c: Siehe Fussnote 2.
+§ 15b: Siehe Fussnote 5.
+§ 15c: Siehe Fussnote 5.
 
 5
-1. 1. 2006 72
+1. 1. 2010 83
 
 413.800
 
@@ -204,9 +211,11 @@ Mittelschulen
 
 v. rechtsmittel
 Rekurs
-§ 16. Gegen Verfügungen, die auf Grund dieser Verordnung von der
+§ 16.9) Gegen Verfügungen, die auf Grund dieser Verordnung von der
 zuständigen Stelle des Erziehungsdepartements oder von der Rektorin
-oder dem Rektor erlassen werden, kann nach den allgemeinen Bestimmungen an die zuständige Departementsvorsteherin bzw. den zuständigen Departementsvorsteher rekurriert werden; diese bzw. dieser entscheidet endgültig.
+oder dem Rektor erlassen werden, kann nach den Bestimmungen des
+Organisationsgesetzes an die zuständige Departementsvorsteherin
+bzw. den zuständigen Departementsvorsteher rekurriert werden.
 
 vi. schlussbestimmungen
 § 17. Durch diese Verordnung wird die Verordnung über die Aufnahmebedingungen der Gymnasien (Aufnahmeverordnung Gymnasien) vom 9. Mai 2000 aufgehoben.
@@ -214,10 +223,12 @@ vi. schlussbestimmungen
 Für Schülerinnen und Schüler, welche die WBS I am Ende des Schuljahres 2004/2005 abschliessen, gilt die Verordnung über die Aufnahmebedingungen der Gymnasien (Aufnahmeverordnung Gymnasien) vom
 9. Mai 2000 weiterhin.
 3
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam.6)
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam.10)
 
-6)
+9)
+10)
 
 6
 
+§ 16 in der Fassung des RRB vom 4. 8. 2009 (wirksam seit 10. 8. 2009).
 Wirksam seit 14. 12. 2003.
