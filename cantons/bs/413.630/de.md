@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.630"
 title: "Verordnung über die Abschlüsse an der Fachmaturitätsschule Basel-Stadt"
 lang: "de"
-version: "2008-08-11"
-source: "https://www.lexfind.ch/tolv/17781/de"
+version: "2009-08-10"
+source: "https://www.lexfind.ch/tolv/17783/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4126"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Praktika, der selbstständigen Arbeit und der Fachmaturitätsarbeit, soweit sie 
 SG 410.100.
 
 1
-1. 7. 2009 82
+1. 1. 2010 83
 
 413.630
 
@@ -114,10 +114,11 @@ Liste.
 
 2)
 
-§ 8 Abs. 2: Liste geändert durch RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008).
+§ 8 Abs. 2: Liste geändert durch RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008)
+und geändert durch RRB vom 26. 5. 2009 (wirksam seit 10. 8. 2009).
 
 3
-1. 7. 2009 82
+1. 1. 2010 83
 
 413.630
 
@@ -285,8 +286,6 @@ der Mathematik
 
 AbschlussV FMS
 
-1. Sprache
-
 Fachrichtung
 Gestaltung / Kunst
 
@@ -297,22 +296,23 @@ Tanz
 Fachrichtung
 Kommunikation / Medien
 
+1. Sprache
+
 –c) Deutsch
+– Italienisch
 
 –c) Deutsch
 
 –c) Deutsch
-
-c)
 
 2. Sprache
 
-– Französisch
+–c) Französisch
 – Englisch
 – Spanischa)
 – Türkischa)
 
-– Französisch
+–c) Französisch
 – Italienisch
 – Englisch
 – Spanischa)
@@ -331,21 +331,15 @@ Mathematik
 
 –c) Mathematik
 
-c)
-
-c)
-
-c)
-
 Berufsfeldbezogenes
 Fach
 
-– Bildnerisches
+–c) Bildnerisches
 Gestalten
 – Visuelle
 Kommunikation
 
-– Musik
+–c) Musik
 – Körper / Stimme /
 Bewegung
 – Instrumental- /
@@ -474,7 +468,7 @@ b)
 c)
 
 5
-1. 7. 2009 82
+1. 1. 2010 83
 
 413.630
 
@@ -559,7 +553,7 @@ Als Note wird in den nicht geprüften Fächern die Erfahrungsnote des
 entsprechenden Faches in den Fachmittelschulausweis eingetragen.
 
 7
-1. 7. 2009 82
+1. 1. 2010 83
 
 413.630
 
@@ -642,7 +636,7 @@ Eine Aussprache hat über all jene Kandidatinnen und Kandidaten zu
 erfolgen, deren Fachmittelschulabschluss in Frage gestellt ist.
 
 9
-1. 7. 2009 82
+1. 1. 2010 83
 
 413.630
 
@@ -732,7 +726,7 @@ iii. fachmittelschulausweis
 – die Unterschriften der Vorsteherin bzw. des Vorstehers des Erziehungsdepartementes und der Rektorin oder des Rektors der Fachmaturitätsschule.
 
 11
-1. 7. 2009 82
+1. 1. 2010 83
 
 413.630
 
@@ -756,9 +750,8 @@ zusätzlichen Allgemeinbildung für den Zugang an eine Pädagogische Hochschule,
 – die Unterschriften der Vorsteherin bzw. des Vorstehers des Erziehungsdepartementes und der Rektorin oder des Rektors der Fachmaturitätsschule.
 
 v. rechtsmittel
-§ 30. Gegen Verfügungen der Prüfungsleitung und der Abschlusskonferenz bzw. der Fachmaturitätskonferenz kann nach den allgemeinen Bestimmungen an die zuständige Departementsvorsteherin bzw.
-den zuständigen Departementsvorsteher rekurriert werden. Diese
-bzw. dieser entscheidet endgültig.
+§ 30.4) Gegen Verfügungen der Prüfungsleitung und der Abschlusskonferenz bzw. der Fachmaturitätskonferenz kann nach den allgemeinen Bestimmungen an die zuständige Departementsvorsteherin bzw.
+den zuständigen Departementsvorsteher rekurriert werden.
 
 vi. schluss- und übergangsbestimmungen
 § 31. Durch die vorliegende Verordnung wird die Verordnung über
@@ -775,5 +768,10 @@ Diplomprüfungen der Diplommittelschule Basel-Stadt vom 9. Mai
 2000 geprüft.
 4
 Diese Verordnung ist zu publizieren; sie wird auf Beginn des Schuljahres 2005/2006 am 15. August 2005 wirksam.
+
+4)
+
+§ 30 zweiter Satz aufgehoben durch RRB vom 20. 1. 2009 (wirksam seit 3. 12.
+2009).
 
 12
