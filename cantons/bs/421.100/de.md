@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BS"
 number: "421.100"
-title: "Gesetz betreffend die Allgemeine Gewerbeschule Basel"
+title: "Gesetz betreffend die Allgemeine Gewerbeschule Basel (AGS Basel) und die Schule für Gestaltung Basel (SfG Basel)"
 lang: "de"
-version: "2000-07-01"
-source: "https://www.lexfind.ch/tolv/18120/de"
+version: "2009-08-10"
+source: "https://www.lexfind.ch/tolv/18123/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4238"
 format: "pdf"
 ---
@@ -13,87 +13,93 @@ Allgemeine Gewerbeschule: G
 
 421.100
 
-Gesetz betreffend die Allgemeine Gewerbeschule Basel
+Gesetz betreffend die Allgemeine Gewerbeschule Basel (AGS
+Basel) und die Schule für Gestaltung Basel (SfG Basel)1)
 Vom 20. Dezember 1962
 Der Grosse Rat des Kantons Basel-Stadt, in der Absicht, das gewerbliche Bildungswesen zu entwickeln und zu fördern, beschliesst was
 folgt:
 I. Allgemeine Bestimmungen
-§ 1. Die Allgemeine Gewerbeschule ist eine vom Staat errichtete Unterrichtsanstalt für allgemeine gewerbliche Vorbildung und fachliche
-Aus- und Weiterbildung. Sie besteht aus einer gewerblichen und einer
-kunstgewerblichen Abteilung. Jeder Abteilung steht ein Direktor als
-Leiter vor.
-§ 2. Die Allgemeine Gewerbeschule ist dem Erziehungsdepartement
-unterstellt.
+§ 1.2) Die Allgemeine Gewerbeschule und die Schule für Gestaltung
+sind vom Kanton errichtete und geführte Berufsfachschulen für allgemeine gewerbliche bzw. gestalterisch-künstlerische Vorbildung,
+Grundbildung, Nachholbildung, Weiterbildung und höhere Berufsbildung. Jeder Schule steht eine Direktorin oder ein Direktor als Leiterin
+bzw. Leiter vor.
 2
-Zur Beaufsichtigung und allgemeinen Leitung der Anstalt wird eine
-Kommission bestellt, die aus einem Präsidenten, einem Statthalter und
-13 weiteren Mitgliedern besteht. Sie wird vom Regierungsrat auf eine
-Amtsdauer von vier Jahren gewählt. Die Direktoren wohnen den Sitzungen der Kommission von Amtes wegen mit beratender Stimme bei.
+Wenn ein allgemeines Bedürfnis vorliegt, können die Allgemeine
+Gewerbeschule und die Schule für Gestaltung in Lehrwerkstätten und
+Fachschulen auch die volle Berufsausbildung – sowohl praktisch wie
+theoretisch – vermitteln. Nichtgewerbetreibenden, namentlich Lernenden hiesiger Schulen, Studierenden der Universität und Fachhochschule sowie Lehrpersonen hiesiger Schulen, soll sie im Rahmen der
+Schule Gelegenheit zur gestalterisch-künstlerischen Ausbildung
+geben.
+§ 2.3) Die Allgemeine Gewerbeschule und die Schule für Gestaltung
+sind dem zuständigen Departement unterstellt.
+2
+Zur Beaufsichtigung wird für jede Schule eine Schulkommission bestellt, die aus einer Präsidentin oder einem Präsidenten und bei der Allgemeinen Gewerbeschule aus zehn und bei der Schule für Gestaltung
+aus sechs Mitgliedern besteht. Sie wird vom Regierungsrat auf eine
+Amtsdauer von vier Jahren gewählt.
 3
-Der Vertreter der Lehrerschaft nimmt an den Sitzungen der Kommission mit beratender Stimme teil.
+Die Direktorin bzw. der Direktor wohnt den Sitzungen der Schulkommission von Amtes wegen mit beratender Stimme bei.
 4
-Bei Bestellung der Kommission sollen die Arbeitgeber und Arbeitnehmer in angemessener Weise berücksichtigt werden.1)
-§ 3. Die Kommission wählt für jede Abteilung einen Ausschuss, der
-von einem Mitglied der Kommission geleitet wird. Die Ausschüsse
-haben die Aufgabe, die Schulführung zu beaufsichtigen. Ihnen steht das
-Vorschlagsrecht bei Wahlen zuhanden der Kommission zu. Die Kommission kann auch in Fällen, die Spezialkenntnisse verlangen, Fachkräfte beiziehen. Sie kann ferner dauernde oder vorübergehende Spezialkommissionen, die aus Fachkräften bestehen, ernennen. Solche
-Kommissionen werden vom Präsidenten oder von einem andern Mitglied der Aufsichtskommission geleitet; sie haben dieser über die Erledigung ihrer Aufträge Bericht zu erstatten und ihr die Beschlüsse zur
-Genehmigung zu unterbreiten.
-§ 4.2) Die Kommission hat dem Erziehungsdepartement alljährlich
-den Voranschlag der Einnahmen und Ausgaben der Gewerbeschule
-einzureichen, über die Entwicklung der Anstalt zu berichten und deren
-Betriebsrechnung zur Genehmigung vorzulegen.
+Die Schulkonferenz wählt für eine Amtsdauer von vier Jahren in geheimer Abstimmung aus ihrer Mitte zwei ständige Vertretungen in die
+Schulkommission sowie je einen Ersatz. Diese nehmen an den Sitzungen der Schulkommission mit beratender Stimme teil. Sie können nicht
+mehr als eine vollständige Amtsperiode als solche in die Schulkommission abgeordnet werden; nach vierjährigem Unterbruch ist dagegen
+eine frühere Vertretung wieder wählbar.
+5
+Die Lernenden können aus ihrem Kreis zwei Vertretungen in die
+Schulkommission wählen. Ausser bei der Besprechung von Personalangelegenheiten nehmen sie an den Sitzungen der Schulkommission
+teil. Sie haben dabei eine beratende Stimme.
 1)
 
-§ 2 Abs. 4: Ein zweiter Satz aufgehoben durch V betreffend das Gewerbemuseum vom 29. 9. 1987 (gestützt auf §§ 54 und 56 des Organisationsgesetzes,
-wirksam seit 4. 10. 1987).
+Titel, §§ 1, 2 und 3 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8.
+2009; Ratschlag Nr. 08.1828.01).
 2)
-§ 4 in der Fassung der V betreffend das Gewerbemuseum vom 29. 9. 1987 (gestützt auf §§ 54 und 56 des Organisationsgesetzes, wirksam seit 4. 10. 1987). §§ 5
-und 36 Abs. 1 teilweise gestrichen durch dieselbe V.
+§ 1: Siehe Fussnote 1.
+3)
+§ 2: Siehe Fussnote 1.
 
 1
-1. 9. 2000 56
+1. 1. 2010 83
 
 421.100
 
 Allgemeine Gewerbeschule
 
-§ 5.3) Der Präsident, der Statthalter und zwei Mitglieder der Kommission bilden zusammen den Kommissionsausschuss, dem die Direktoren
-der Gewerbeschule mit beratender Stimme angehören. Dieser Ausschuss hat die Aufgabe, alle der Kommission obliegenden Geschäfte
-vorzubereiten und für die richtige Durchführung ihrer Beschlüsse zu
-sorgen. Die Obliegenheiten dieses Ausschusses können durch eine
-Ordnung geregelt werden, die auf Vorschlag der Kommission vom Erziehungsrat erlassen wird.
-§ 6. Die Mitglieder der Kommission erhalten eine jährliche Pauschalentschädigung, die auf Antrag des Erziehungsdepartementes vom Regierungsrat festgesetzt wird.4)
-§ 7. Die Ausgaben der Schule werden vom Staate bestritten, soweit
-sie nicht durch den Beitrag des Bundes und durch das Schulgeld gedeckt werden.
+6
+
+Bei der Bestellung der Schulkommission sollen die verschiedenen
+politischen Parteien und die Berufsfelder in angemessener Weise berücksichtigt werden.
+
+§ 3.4) Die Schulkommission ist ermächtigt, sich in Subkommissionen
+zu gliedern. Die Schulkommission kann in Fällen, die Spezialkenntnisse verlangen, Fachkräfte beiziehen. Sie kann ferner dauernde oder
+vorübergehende Spezialkommissionen, die aus Fachkräften bestehen,
+ernennen. Solche Kommissionen werden von der Präsidentin oder vom
+Präsidenten oder von einem andern Mitglied der Schulkommission geleitet; sie haben dieser über die Erledigung ihrer Aufträge Bericht zu
+erstatten und ihr die Beschlüsse zur Genehmigung zu unterbreiten.
+§§ 4, 55)
+§ 6.6) Die Präsidentin oder der Präsident und die Mitglieder der
+Schulkommission erhalten ein Sitzungsgeld und eine jährliche Entschädigung, die auf Antrag des zuständigen Departements vom Regierungsrat festgesetzt wird.
+§ 7.7)
 II. Einrichtung der Schule
-§ 8. Die Allgemeine Gewerbeschule hat folgende Aufgaben: Sie soll
-den Angehörigen der Gewerbe und Kunstgewerbe, Lehrlingen, Gehilfen und Meistern die für ihren Beruf nötige theoretische, praktische
-und künstlerische Ausbildung bieten, soweit diese in der Werkstatt
-nicht genügend erlangt werden kann.
-2
-Wenn ein allgemeines Bedürfnis vorliegt, kann die Allgemeine Gewerbeschule in Lehrwerkstätten und Fachschulen auch die volle Berufsausbildung – sowohl praktisch wie theoretisch – vermitteln. Nichtgewerbetreibenden, namentlich Schülern hiesiger Schulen, Studierenden der Universität, Lehramtskandidaten und Lehrern hiesiger Schulen, soll sie im Rahmen der Schule Gelegenheit zur kunstgewerblichen
-Ausbildung geben.
-§ 9. Der Unterricht wird in halbjährlichen Kursen erteilt, die an
-Werktagen in Tages- und Abendstunden stattfinden.
-§ 10. Um die Aufgaben nach § 8 erfüllen zu können, ist die Schule innerhalb der beiden Abteilungen zurzeit in folgende Ausbildungszweige
-und Kurse gegliedert:
-Vorkurse für kunst- und baugewerbliche Berufe
-Metall- und Holzvorlehr-Klassen5)
-Obligatorische und fakultative Lehrlingskurse
-Lehrwerkstätte für Mechaniker
-Tagesfachklassen für volle berufskundlich-künstlerische Ausbildung
-Seminar für Zeichen-, Schreib- und Handarbeitslehrer
-Anlernkurse für Teilberufe
+§ 8.8) Die Allgemeine Gewerbeschule und die Schule für Gestaltung
+sind wie folgt gegliedert: Direktion, Schulleitung, Abteilungen und
+Bereiche.
+§§ 9, 109)
 
-3)
-
-§ 5: Siehe Fussnote 2.
-§ 6: Die jährliche Entschädigung beträgt für den Präsidenten der Kommission
-Fr. 600.–, für die übrigen Mitglieder Fr. 300.– (RRB vom 31. 3. 1968).
-5)
-Jetzt als «Vorkurse» bezeichnet.
 4)
+
+§ 3: Siehe Fussnote 1.
+§§ 4 und 5 aufgehoben durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009;
+Ratschlag Nr. 08.1828.01).
+6)
+§§ 6 und 8 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009;
+Ratschlag Nr. 08.1828.01).
+7)
+§§ 7, 9 und 10 aufgehoben durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009;
+Ratschlag Nr. 08.1828.01).
+8)
+§ 8: Siehe Fussnote 6.
+9)
+§§ 9 und 10: Siehe Fussnote 7.
+5)
 
 2
 
@@ -101,165 +107,184 @@ Allgemeine Gewerbeschule: G
 
 421.100
 
-Kurse zur Weiterbildung für Gehilfen, ältere Lehrlinge, angelernte
-Berufsleute und Ungelernte
-Tagesfachklassen für berufliche Weiterbildung
-Schweizerische Metallbautechnikerschule
-Praktisch-gewerbliche Kurse
-Kurse für Gewerbelehrer.
-§ 11. Die Kommission wird die den verschiedenen Berufsarten entsprechenden Kurse anordnen und kann nach Bedürfnis neue Kurse
-und neue Lehrfächer einführen. In letzterem Falle ist die Genehmigung
-des Erziehungsrates einzuholen.
+§ 11.10) Das zuständige Departement, auf Antrag der Direktion, wird
+das den verschiedenen Berufsarten entsprechende Bildungsangebot
+anordnen und kann innerhalb der Grenzen des Budgets nach Bedürfnis
+neue Bildungsangebote und neue Lehrfächer einführen.
 2
-Neue Lehrfächer, die dauernd eingerichtet werden sollen, unterliegen nach einer Probezeit von zwei Jahren der Genehmigung des Erziehungsrates. Die Kommission ist befugt, bei ungenügender Schülerzahl
-einzelne Kurse vorübergehend ausfallen zu lassen.
-§ 12. Der Unterrichtsplan, der die Lehrgänge der einzelnen Berufsarten enthält, wird von der Kommission festgelegt.
-§ 13. Bei der Einrichtung der Kurse und beim Unterricht sind die
-Vorbildung, die Befähigung, der Beruf und die in diesem angestrebte
-Stellung der Schüler zu berücksichtigen.
-2
-In den Vorkursen – und soweit als möglich auch in den Fachkursen –
-sollen Schüler mit gleichem Unterrichtsziel und gleicher Vorbildung
-zusammengenommen werden. In den Fachkursen sollen insbesondere
-Angehörige gleichartiger Gewerbe zusammengefasst werden.
-§ 14. Die Unterrichtsmethode soll sich da, wo es der Art des Lehrfaches entspricht, auf Einzelunterricht gründen.
-§ 15. Die Schulordnung wird auf Antrag der Kommission vom Erziehungsrate erlassen und unterliegt der Genehmigung des Regierungsrates.
-§ 16. Der Staat kann praktische gewerbliche Kurse, die von den Berufsverbänden oder sonstigen Gesellschaften veranstaltet werden,
+Neue Lehrfächer, die dauernd eingerichtet werden sollen, unterliegen nach einer Probezeit von zwei Jahren der Genehmigung des Erziehungsrates. Das zuständige Departement ist befugt, bei einer ungenügenden Zahl von Lernenden einzelne Bildungsangebote vorübergehend ausfallen zu lassen.
+§ 12.11) Die Lehrpläne werden vom Erziehungsrat erlassen, sofern sie
+sich nicht nach Bundesrecht richten.
+§ 13.12) Bei der Einrichtung der Bildungsangebote und beim Unterricht sind die Vorbildung, die Befähigung, der Beruf und die in diesem
+angestrebte Stellung der Lernenden zu berücksichtigen.
+§ 14.13)
+§ 15.14) Die Schulordnung wird auf Antrag der Schulkommission vom
+Erziehungsrate erlassen und unterliegt der Genehmigung des Regierungsrates.
+§ 16.15) Der Kanton kann praktische Bildungsangebote, die von den
+Berufsverbänden oder sonstigen Gesellschaften veranstaltet werden,
 durch Beiträge unterstützen.
 2
 Die Bedingungen, an welche diese Beiträge geknüpft sind, sowie die
-Vorschriften für die Durchführung dieser Kurse wird der Erziehungsrat auf Antrag der Kommission festsetzen.
+Vorschriften für die Durchführung dieser Bildungsangebote wird das
+zuständige Departement festsetzen.
 3
-Diese Kurse stehen unter der Aufsicht der Kommission.
+Diese Bildungsangebote stehen unter der Aufsicht der Schulkommission.
 § 17. Die Schulferien sind durch das Schulgesetz des Kantons BaselStadt geregelt.
-III. Schüler
-§ 18. Wo immer das Gesetz von Schülern spricht, sind damit beide
-Geschlechter gemeint.
+
+10)
+
+§§ 11, 12 und 13 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8.
+2009; Ratschlag Nr. 08.1828.01).
+11)
+§ 13: Siehe Fussnote 10.
+12)
+§ 12: Siehe Fussnote 10.
+13)
+§ 14 aufgehoben durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+14)
+§ 15 geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag
+Nr. 08.1828.01).
+15)
+§ 16 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
 
 3
-1. 9. 2000 56
+1. 1. 2010 83
 
 421.100
 
 Allgemeine Gewerbeschule
 
-§ 19. Die Aufnahme in die Allgemeine Gewerbeschule findet vor Semesterbeginn statt.
-§ 20. Nach vollendetem 14. Lebensjahr, bzw. 15. Lebensjahr für Lehrlinge, und unter den in den folgenden Paragraphen festgesetzten Bedingungen werden in die Schule aufgenommen:
-1. Lehrlinge, deren Lehrmeister ihr Geschäftsdomizil im Kanton
-haben;
-2. freiwillige Schüler der Tages- und Abendkurse, die Kantonsbürger
-sind oder die im Kanton wohnen. Soweit in den betreffenden Kursen Platz vorhanden ist, können auch Bewerber, die nicht Kantonsbürger sind und nicht im Kanton wohnen, aufgenommen werden.
-§ 21. Wenn die Schule – gemäss Bundesgesetz über die berufliche
-Ausbildung – durch interkantonale Absprachen auch für Schüler zuständig ist, deren Lehrmeister nicht unter der hiesigen Gesetzgebung
-stehen, dann können diese Schüler nur aufgenommen werden, wenn
-sich die Meister zu dem verpflichten, was dieses Gesetz und die Schulordnung von den Meistern verlangen.
-§ 22. Angehörige des Handwerks und der Gewerbe sowie solche, die
-anderen Berufen oder keinem angehören, werden in diejenigen Kurse
-aufgenommen, für die sie die notwendigen Vorkenntnisse besitzen.
-§ 23. Schüler hiesiger Schulen können zum Besuch der Allgemeinen
-Gewerbeschule zugelassen werden, sofern sie das 14. Altersjahr zurückgelegt haben.
-2
-Die Bedingungen für die Aufnahme hiesiger Schüler werden in der
-Schulordnung festgelegt.
-§ 24. Die Aufnahme in die Schule kann unsittlichen Lebenswandels
-oder grober Vergehen wegen verweigert werden.
-2
-Die Schule ist nicht verpflichtet, Schüler aufzunehmen oder zu behalten, die der deutschen Sprache so wenig mächtig sind, dass sie dem Unterricht nicht zu folgen vermögen oder bildungsunfähig sind.
-§ 25. Für Lehrlinge wird die wöchentliche Pflichtstundenzahl – entsprechend den Bestimmungen der eidgenössischen und kantonalen
-Gesetze über die berufliche Ausbildung – durch den Unterrichtsplan
-festgesetzt.
-2
-Die Ausbildung der Schüler erfolgt nach den von den Direktoren
-aufgestellten und von der Kommission genehmigten Pensen. Die Direktoren sorgen dafür, dass jeder Schüler zweckmässig ausgebildet
-wird. Dabei sind im Rahmen der geltenden Lehrprogramme und nach
-Möglichkeit die Vorkenntnisse, der zu erlernende Beruf, die darin angestrebte Stellung sowie allfällige Wünsche der Lehrer, der Eltern,
-oder deren gesetzlicher Stellvertreter, der Lehrmeister oder der Schüler zu berücksichtigen.
+III. Lernende16)
+§ 18.17)
+§ 19.18) Die Aufnahme in die Ausbildungsgänge der Grundbildung
+und der höheren Berufsbildung der Allgemeinen Gewerbeschule und
+der Schule für Gestaltung regeln Verordnungen, welche der Regierungsrat auf Antrag des Erziehungsrates erlässt. Die Aufnahme in die
+übrigen Angebote richtet sich nach den von der Direktion erlassenen
+angebotsspezifischen Bedingungen.
+§§ 20–2319)
+§ 24.20) Die Aufnahme in die Schule kann grober Vergehen wegen
+verweigert werden.
+§ 25.21)
+Die Ausbildung der Lernenden erfolgt nach den von der Direktion
+aufgestellten Pensen. Die Direktion sorgt dafür, dass alle Lernenden
+zweckmässig ausgebildet werden. Dabei sind im Rahmen der geltenden Lehrprogramme und nach Möglichkeit die Vorkenntnisse, der zu
+erlernende Beruf, die darin angestrebte Stellung sowie allfällige Wünsche der Lehrpersonen, der Erziehungsberechtigten, der Berufsbildnerinnen und Berufsbildner sowie der Lernenden zu berücksichtigen.
 3
 Sämtliche Lehrer können bei den Aufnahmen zur Mithilfe verpflichtet werden.
+2
+
+16)
+
+Abschnittstitel III in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8.
+2009; Ratschlag Nr. 08.1828.01).
+17)
+§ 18 aufgehoben durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+18)
+§ 19 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+19)
+§§ 20, 21, 22 und 23 aufgehoben durch GRB vom 14. 1. 2009 (wirksam seit 10. 8.
+2009; Ratschlag Nr. 08.1828.01).
+20)
+§ 24: Abs. 1 geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01). Abs. 2 aufgehoben durch denselben GRB.
+21)
+§ 25: Abs. 1 aufgehoben durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009;
+Ratschlag Nr. 08.1828.01). Abs. 2 in der Fassung desselben GRB.
+
 4
 
 Allgemeine Gewerbeschule: G
 
 421.100
 
-§ 26. Die Lehrmeister sind verpflichtet, ihren Lehrlingen die notwendige Zeit zum regelmässigen und rechtzeitigen Besuch der für ihren
-Beruf festgesetzten Unterrichtsstunden zu gewähren.
+§ 26.22) Die Berufsbildnerinnen und -bildner sind verpflichtet, ihren
+Lernenden die notwendige Zeit zum regelmässigen und rechtzeitigen
+Besuch der für ihren Beruf festgesetzten Unterrichtsstunden zu gewähren.
+§ 27.23) Die Anzahl der Lernenden in einer Klasse soll 24 nicht überschreiten.
 2
-Die Anzahl der Stunden, die in die Arbeitszeit fallen dürfen, richtet
-sich nach den Vorschriften des Bundesgesetzes über die berufliche
-Ausbildung und den Bestimmungen des kantonalen Gesetzes über das
-Lehrlingswesen.6)
-§ 27. Die Anzahl der Schüler in einer Klasse soll bei praktischen Kursen 16, bei zeichnerischen und theoretischen Kursen 24 nicht überschreiten. Diese Bestimmung gilt nicht für Kurse, in denen der Unterricht in Form von Vorträgen erteilt wird.
+In allen Bildungsangeboten soll die Anzahl der Lernenden acht nicht
+unterschreiten.
+§ 28.24) Für Lernende mit Lernort im Kanton oder in einem Kanton,
+mit dem der Kanton Basel-Stadt ein Schulabkommen abgeschlossen
+hat, ist der Besuch der schulischen beruflichen Vorbildung, Grundbildung und Nachholbildung unentgeltlich.
 2
-In allen Kursen soll die Anzahl der Schüler acht nicht unterschreiten.
-§ 28. Der Besuch des obligatorischen Unterrichts für Lehrlinge mit
-Lehrort im Kanton und der Vorlehrklassen und Vorkurse für Schüler
-mit Wohnsitz im Kanton ist unentgeltlich. Alle übrigen Schüler haben
-der Schulordnung entsprechend am Anfang eines jeden Semesters ein
-Schulgeld zu entrichten, das durch die Kursgeldverordnung festgesetzt
-ist.
-§ 29. Begabten, unterstützungswürdigen Schülern können auf besonderes Gesuch hin von den zuständigen Stellen Stipendien ausgerichtet
-werden.
-§ 30. Die Schulordnung setzt fest, was der Schüler an Unterrichtsmaterial und Handwerkszeug anzuschaffen hat und was ihm die Schule liefert oder leihweise überlässt.
-§ 31. Am Ende jedes Semesters haben die Lehrer für jeden Schüler
-Leistungsnoten und Absenzen, sowie bei Lehrlingen gegebenenfalls
-Bemerkungen über Fleiss und Betragen, in die Schulbesuchslisten einzutragen.7)
-2
-Eine Abschrift dieser Angaben wird nach Schluss des Semesters von
-der Schule aus dem Lehrmeister eines jeden Lehrlings zugestellt. Andern Schülern wird nur auf Verlangen eine Abschrift ihrer Semesternoten verabfolgt.
+Für die übrigen Lernenden, insbesondere für Lernende in Weiterbildungsangeboten und Angeboten für die höhere Berufsbildung, ist der
+Besuch kostenpflichtig.
 3
-Beim Austritt aus der Schule hat jeder Schüler das Recht auf ein Gesamtzeugnis.
+Der Regierungsrat legt in einer Verordnung die Höhe des Kursgeldes
+fest.
+§ 29.25) Begabten, unterstützungswürdigen Lernenden können auf
+besonderes Gesuch hin von den zuständigen Stellen Stipendien ausgerichtet werden.
+§ 30.26) Die Direktion setzt fest, was die Lernenden an Unterrichtsmaterial anzuschaffen haben und was ihnen die Schule liefert oder leihweise überlässt.
+§ 31.27) Die Lernenden der beruflichen Vor- und Grundbildung erhalten am Ende des Semesters ein Zeugnis. Die übrigen Lernenden erhalten am Ende des Semesters ein Zeugnis oder eine Kursbestätigung.
+§ 32.28) Die Lernenden haben die Schulordnung einzuhalten und die
+Weisungen der Direktion und der Lehrpersonen zu befolgen. Auch
+haben sie sich eines anständigen Betragens zu befleissigen. Insbesondere sind sie zum regelmässigen Besuche des Unterrichts verpflichtet.
 
-6)
+22)
 
-§ 26 Abs. 2: Vgl. jetzt das BG über die Berufsbildung vom 19. 4. 1978 und die zugehörige V vom 7. 11. 1979. Das kantonale G betreffend das Lehrlingswesen
-vom 13. 5. 1943 ist aufgehoben und ersetzt durch das kantonale Berufsbildungsgesetz vom 21. 2. 1985.
-7)
-§ 31 Abs. 1 in der Fassung vom 20. 1. 1977.
+§§ 26, 27 und 28 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8.
+2009; Ratschlag Nr. 08.1828.01).
+23)
+§ 27: Siehe Fussnote 22.
+24)
+§ 28: Siehe Fussnote 22.
+25)
+§ 29 geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag
+Nr. 08.1828.01).
+26)
+§§ 30 und 31 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009;
+Ratschlag Nr. 08.1828.01).
+27)
+§ 31: Siehe Fussnote 26.
+28)
+§ 32: Erster Satz in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8.
+2009; Ratschlag Nr. 08.1828.01); Sätze vier und fünf aufgehoben durch denselben GRB.
 
 5
-1. 9. 2000 56
+1. 1. 2010 83
 
 421.100
 
 Allgemeine Gewerbeschule
 
-§ 32. Die Schüler haben die Vorschriften der Schulordnung sowie die
-Weisungen der Direktoren und der Lehrer zu befolgen. Auch haben sie
-sich eines anständigen Betragens zu befleissigen. Insbesondere sind sie
-zum regelmässigen Besuche des Unterrichts verpflichtet. Unentschuldigte Versäumnisse sind den Eltern oder deren gesetzlichen Stellvertretern oder dem Lehrmeister schriftlich mitzuteilen. Erwachsene erhalten diese Mitteilung direkt.
-§ 33. Wegen grober Vergehen, unsittlichen Lebenswandels, fortgesetzter Übertretung der Disziplinarvorschriften der Schule oder wiederholten unregelmässigen Schulbesuchs kann durch Beschluss der
-Kommission ein Schüler zeitweise oder dauernd von der Schule verwiesen werden. Der dauernde Ausschluss bedarf der Genehmigung des
-Vorstehers des Erziehungsdepartements. Das Nähere über die Strafmittel und deren Handhabung ist in der Schulordnung festgesetzt.
-IV. Direktion, Lehrer
-§ 34. Die Leitung und Verwaltung der Schule liegt zwei Direktoren
-ob. Ihre Pflichten und Befugnisse werden durch Amtsordnungen geregelt. Diese werden auf Antrag der Kommission vom Erziehungsrat erlassen und unterliegen der Genehmigung des Regierungsrates. Die Direktoren wohnen den Sitzungen der Kommissionen, soweit nicht ihre
-persönlichen Verhältnisse in Frage kommen, mit beratender Stimme
-bei.
-§ 35. Die Wahl der Direktoren erfolgt durch den Regierungsrat aufgrund eines Antrages des Erziehungsrates, der vorher einen Vorschlag
-der Kommission einzuholen hat.
-§ 36. Die Kommission kann den Direktoren neben der Leitung der
-Schule auch die Erteilung von Unterricht übertragen. Mit Zustimmung
-des Erziehungsrates können sie auch mit der Leitung der Lehrwerkstätte für Mechaniker betraut werden.8)
+§ 33.29) Wegen grober Vergehen oder fortgesetzter Übertretung der
+Disziplinarvorschriften der Schule oder wiederholten unregelmässigen
+Schulbesuchs kann durch Beschluss der Schulkommission eine Lernende oder ein Lernender zeitweise oder dauernd von der Schule verwiesen werden. Bei unmündigen Lernenden ist vor Erlass der Verfügung der Vormundschaftsbehörde Gelegenheit zur Vernehmlassung zu
+geben.
 2
-Die Besoldung der Direktoren regelt das Gesetz betreffend die Besoldung des Basler Staatspersonals vom 8. Juli 1954.9)
+In dringenden Fällen ist die Direktion berechtigt, vorsorglich von
+sich aus die auszuweisende Lernende oder den auszuweisenden Lernenden, unter schriftlicher Meldung an die Vormundschaftsbehörde
+und die Schulkommission, vorläufig vom Schulbesuch auszuschliessen.
+IV. Direktion, Lehrpersonen30)
+§ 34.31) Die Leitung liegt für jede Schule einer Direktorin oder einem
+Direktor ob. Ihre Pflichten und Befugnisse werden durch Amtsordnungen geregelt. Diese werden vom Erziehungsrat erlassen und unterliegen der Genehmigung des Regierungsrates. Die Direktorinnen und Direktoren wohnen den Sitzungen der Schulkommissionen, soweit nicht
+ihre persönlichen Verhältnisse in Frage kommen, mit beratender
+Stimme bei.
+§ 35.32) Anstellungsbehörde für die Direktorin bzw. den Direktor ist
+die vorgesetzte Stelle. Der Vorstand der Schulkonferenz und die Präsidentin bzw. der Präsident der Schulkommission sind vor der Anstellung anzuhören. Die Anstellung unterliegt der Genehmigung der Departementsvorsteherin bzw. des Departementsvorstehers. Die Vorstandsmitglieder der Schulkonferenz und die Präsidentin bzw. der Präsident der Schulkommission unterstehen – als an der Anstellung Beteiligte – der Schweigepflicht.
+§ 36.33) Das zuständige Departement kann der Direktorin bzw. dem
+Direktor neben der Leitung der Schule auch die Erteilung von Unterricht übertragen.
+§ 37.34) Anstellungsbehörde für die Lehrpersonen ist die Direktorin
+bzw. der Direktor. Jede Anstellung ist der Schulkommission zur Genehmigung vorzulegen.
+2
+Massnahmen gemäss §§ 24 und 25 des Personalgesetzes sowie die
+Entlassung gemäss §§ 27ff. des Personalgesetzes unterliegen der Genehmigung der Schulkommission.
 3
-Die Direktoren unterstehen dem Beamtengesetz vom 25. November
-1926.10)
-§ 37. Die Wahl und die Besoldung sowie die übrigen Dienstverhältnisse der Lehrer regeln die Bestimmungen des Schulgesetzes vom
-4. April 1929, Abschn. IV, und das Gesetz betreffend die Besoldung des
-Basler Staatspersonals vom 8. Juli 1954.11)
+Im Übrigen gelten für die Anstellung die Bestimmungen des Schulgesetzes.
+29)
 
-8)
-
-§ 36 Abs. 1: Siehe Fussnote 2.
-§ 36 Abs. 2: Sämtliche Besoldungen sind nunmehr durch das Lohngesetz vom
-18. 1. 1995 (SG 164.100) geregelt.
-10)
-§ 36 Abs. 3: Jetzt Personalgesetz vom 17. 11. 1999.
-11)
-§ 37: Siehe Fussnote 9.
-9)
+§ 33, Abschnittstitel IV, §§ 34, 35, 36, 37 und 38 in der Fassung des GRB vom
+14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+Abschnittstitel IV: Siehe Fussnote 29.
+31)
+§ 34: Siehe Fussnote 29.
+32)
+§ 35: Siehe Fussnote 29.
+33)
+§ 36: Siehe Fussnote 29.
+34)
+§ 37: Siehe Fussnote 29.
+30)
 
 6
 
@@ -267,53 +292,54 @@ Allgemeine Gewerbeschule: G
 
 421.100
 
-§ 38. Zur Unterstützung der Direktoren können auf deren Antrag
-von der Kommission Lehrer als Abteilungsvorsteher ernannt werden.
-Ihre Wahl unterliegt der Genehmigung durch den Erziehungsrat. Die
-Obliegenheiten der Abteilungsvorsteher werden vom Erziehungsrat in
-einer Amtsordnung festgelegt.
-§ 39. Die Kommission kann vorübergehend Hilfslehrern einzelne
-Kurse übertragen.
-§ 40. Alle an der Schule angestellten Lehrer und Hilfslehrer bilden
-unter dem Vorsitz des Präsidenten der Konferenz die allgemeine Lehrerkonferenz, der auch die beiden Direktoren angehören. Die Lehrerkonferenz wird vom Konferenzpräsidenten einberufen, wenn die Geschäfte es erfordern oder wenn ein Fünftel der Lehrer es verlangt.
+§ 38.35) Die Direktorin oder der Direktor kann zur Unterstützung
+Abteilungsvorsteherinnen und Abteilungsvorsteher ernennen. Die
+Anstellung unterliegt der Genehmigung durch die Schulkommission.
+Die Obliegenheiten der Abteilungsvorsteherinnen und -vorsteher werden vom Erziehungsrat in einer Amtsordnung festgelegt.
+§ 39.36)
+§ 40.37) Alle an der Schule mit pädagogischem Auftrag angestellten
+Personen bilden unter der Leitung eines Vorstandes aus einer oder
+mehreren Personen die Schulkonferenz. Die Schulkonferenz wird vom
+Vorstand einberufen, wenn die Geschäfte es erfordern oder wenn ein
+Fünftel der Konferenzmitglieder es verlangt.
 2
-Die Lehrerkonferenz hat das Recht, Anträge an die Kommission zu
-stellen. Für die Lehrerkonferenz gilt eine vom Erziehungsrat zu erlassende Geschäftsordnung.
+Die Schulkonferenz hat das Recht, Anträge an die Schulkommission
+zu stellen. Für die Schulkonferenz gilt eine vom Erziehungsrat zu erlassende Geschäftsordnung.
 V. Verwalter, Sekretär und das übrige Personal
-§ 41. Die Dienstverhältnisse des Verwalters, des Sekretärs und des
-übrigen Personals sind durch das Beamtengesetz vom 25. November
-1926 sowie durch das Gesetz betreffend die Besoldungen des Basler
-Staatspersonals vom 8. Juli 1954 geregelt.12)
-§ 42. Das Erziehungsdepartement wählt auf Antrag der Kommission,
-die vorgängig den Vorschlag der Direktoren eingeholt hat, das für den
-Schulbetrieb notwendige Personal.
+§ 41.38)
+§ 42.39) Die Direktorin bzw. der Direktor stellt das für den Schulbetrieb notwendige Personal an.
 VI. Strafbestimmung
-§ 43. Als Strafbestimmungen finden die einschlägigen Bestimmungen des Beamtengesetzes13) und des Schulgesetzes Anwendung.
+§ 43.40)
+VII. Einführungsbestimmungen
+§ 44. Der Regierungsrat bestimmt den Zeitpunkt der Wirksamkeit
+dieses Gesetzes41). Dieses tritt an die Stelle des Gesetzes betreffend die
+Allgemeine Gewerbeschule Basel vom 9. April 1908. Mit seinem Inkrafttreten fallen alle frühern diesem Gesetz widersprechenden Bestimmungen dahin.
 
-12)
-13)
+35)
 
-§ 41: Jetzt Personalgesetz vom 17. 11. 1999 bzw. Lohngesetz vom 18. 1. 1995.
-§ 43: Dieses G ist aufgehoben. Massgebend ist jetzt das Personalgesetz vom
-17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
+§ 38: Siehe Fussnote 29.
+§ 39 aufgehoben durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+37)
+§ 40 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+38)
+§ 41 aufgehoben durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+39)
+§ 42 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+40)
+§ 43 aufgehoben durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+41)
+Der RR hat dieses G am 5. 2. 1963 auf den 1. 4. 1963 in Wirksamkeit erklärt.
+36)
 
 7
-1. 9. 2000 56
+1. 1. 2010 83
 
 421.100
 
 Allgemeine Gewerbeschule
 
-VII. Einführungsbestimmungen
-§ 44. Der Regierungsrat bestimmt den Zeitpunkt der Wirksamkeit
-dieses Gesetzes14). Dieses tritt an die Stelle des Gesetzes betreffend die
-Allgemeine Gewerbeschule Basel vom 9. April 1908. Mit seinem Inkrafttreten fallen alle frühern diesem Gesetz widersprechenden Bestimmungen dahin.
 § 45. Der Regierungsrat erlässt auf den Vorschlag der Kommission
 und auf den Antrag des Erziehungsrates die zur Ausführung dieses Gesetzes notwendige Vollziehungsverordnung.
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum.
 
-14)
-
 8
-
-Der RR hat dieses G am 5. 2. 1963 auf den 1. 4. 1963 in Wirksamkeit erklärt.
