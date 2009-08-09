@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.310"
 title: "Verordnung betreffend die Promotion und Leistungsbeurteilung an der Weiterbildungsschule"
 lang: "de"
-version: "2007-08-13"
-source: "https://www.lexfind.ch/tolv/15217/de"
+version: "2009-08-10"
+source: "https://www.lexfind.ch/tolv/15219/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3599"
 format: "pdf"
 ---
@@ -36,7 +36,7 @@ für die Ausfertigung der Zeugnisse verantwortlich und die Klassenlehrerin bzw. 
 Inhaber der elterlichen Sorge bestätigen mit ihrer Unterschrift, vom
 Zeugnis Kenntnis genommen zu haben.
 Notengebung
-§ 2. Die Leistungen werden durch ganze Noten 6 bis 1 (6 = sehr gut,
+§ 2.3) Die Leistungen werden durch ganze Noten 6 bis 1 (6 = sehr gut,
 5 = gut, 4 = genügend, 3 = ungenügend, 2 = schlecht, 1 = sehr schlecht)
 und durch halbe Noten (5,5; 4,5; 3,5; 2,5; 1,5) bewertet. Noten unter 4
 stehen für ungenügende Leistungen.
@@ -45,31 +45,39 @@ Für die Erteilung von Fachnoten ist ausschliesslich die in dem betreffenden Fac
 3
 Eine Note, die Leistungen aus verschiedenen Fächern zusammenfassend beurteilt, wird durch die beteiligten Lehrpersonen gemeinsam
 festgesetzt.
-4
-Die Lehrpersonen sind verpflichtet, in ihrem Fach allen Schülerinnen
-und Schülern eine Note zu erteilen. Fehlen ihnen dazu die nötigen Unterlagen, so kann die Schulhausleitung auf Antrag der Fachlehrperson
-eine Semester- oder Jahresprüfung anordnen. Für eine ohne triftigen
-Grund versäumte Semester- oder Jahresprüfung wird die Note 1 gesetzt.
+
 1)
 2)
+3)
 
 Titel geändert durch RRB vom 7. 12. 2004 (wirksam seit 1. 1. 2005).
 SG 410.100.
+§ 2: Abs. 4 geändert durch RRB vom 4. 8. 2009 (wirksam seit 10. 8. 2009); Abs. 5
+2. Satz in der Fassung des RRB vom 24. 1. 2006 (wirksam seit 14. 8. 2006).
+Abschn. II dieses RRB enthält folgende Übergangsbestimmung: Für Schülerinnen und Schüler, die im Schuljahr 2006/2007 bereits in die 2. Klasse übertreten,
+gelten die bisherigen Bestimmungen fort. Abs. 5 zudem geändert durch den
+vorerwähnten RRB vom 4. 8. 2009.
 
 1
-1. 10. 2007 77
+1. 1. 2010 83
 
 413.310
 
 Mittelschulen
 
-5
+4
 
+Die Lehrpersonen sind verpflichtet, in ihrem Fach allen Schülerinnen
+und Schülern eine Note zu erteilen. Fehlen ihnen dazu die nötigen Unterlagen, so kann die Schulleitung auf Antrag der Fachlehrperson eine
+Semester- oder Jahresprüfung anordnen. Für eine ohne triftigen Grund
+versäumte Semester- oder Jahresprüfung wird die Note 1 gesetzt.
+5
 Noten werden in jedem Zeugnis in allen Pflichtfächern, ausser in den
 Fächern Laufbahnvorbereitung, Lernen am Projekt und Klassenstunde, sowie in allen Pflichtwahlfächern erteilt, welche während der
 vorangehenden Zeugnisperiode unterrichtet wurden. Die Noten für
 das Fach Informatik werden in der 1. Klasse, diejenigen von Hauswirtschaft in der 1. und 2. Klasse im Zeugnis am Schuljahresende erfasst.
-Ob in den Freiwahlfächern Noten erteilt werden, entscheidet die Schulleitung zu Schuljahresbeginn.3)
+Ob in den Freiwahlfächern Noten erteilt werden, entscheidet die
+Volksschulleitung zu Schuljahresbeginn.
 Fächer der allgemeinen Richtung4)
 § 3.5) Die Pflichtfächer sind:
 – Laufbahnvorbereitung,
@@ -93,22 +101,21 @@ Die Pflichtwahlfächer sind:
 – Gestalten Textil,
 – Musik
 3
-Die Freiwahlfächer werden von den Schulhausleitungen zu Schuljahresbeginn festgelegt.
+Die Freiwahlfächer werden von den Schulleitungen zu Schuljahresbeginn festgelegt und der Volksschulleitung zum Entscheid über die
+Notengebung unterbreitet.
 
-3)
-
-§ 2 Abs. 5 2. Satz in der Fassung des RRB vom 24. 1. 2006 (wirksam seit 14. 8.
-2006). Abschn. II dieses RRB enthält folgende Übergangsbestimmung: Für
-Schülerinnen und Schüler, die im Schuljahr 2006/2007 bereits in die 2. Klasse
-übertreten, gelten die bisherigen Bestimmungen fort.
 4)
-§ 3 Titel in der Fassung des RRB vom12. 10. 2004 (wirksam seit 1. 1. 2005).
+
 5)
-§ 3 Abs. 1 und 2 geändert durch RRB vom 24. 1. 2006 (wirksam seit 14. 8. 2006).
-Abschn. II dieses RRB enthält folgende Übergangsbestimmung: Für Schülerinnen und Schüler, die im Schuljahr 2006/2007 bereits in die 2. Klasse übertreten,
-gelten die bisherigen Bestimmungen fort.
 
 2
+
+§ 3 Titel in der Fassung des RRB vom12. 10. 2004 (wirksam seit 1. 1. 2005); Abs.
+5 zudem geändert durch den vorerwähnten RRB vom 4. 8. 2009).
+§ 3: Abs. 1 und 2 geändert durch RRB vom 24. 1. 2006 (wirksam seit 14. 8. 2006).
+Abschn. II dieses RRB enthält folgende Übergangsbestimmung: Für Schülerinnen und Schüler, die im Schuljahr 2006/2007 bereits in die 2. Klasse übertreten,
+gelten die bisherigen Bestimmungen fort. Abs. 3 in der Fassung des RRB vom
+4. 8. 2009 (wirskam seit 10. 8. 2009).
 
 LernbeurteilungsV WBS
 
@@ -162,7 +169,7 @@ Die Pflichtwahlfächer entfallen.
 § 3b: Siehe Fussnote 6
 
 3
-1. 10. 2007 77
+1. 1. 2010 83
 
 413.310
 
@@ -180,15 +187,14 @@ Der Zeugniskonferenz gehören alle Lehrpersonen des entsprechenden WBS-Standorte
 In der Zeugniskonferenz werden die von den Klassenkonferenzen zu
 den Zeugnissen gestellten Anträge behandelt und die Beschlüsse gefasst.
 Beschlussfassung
-§ 5. Datum und Zeitpunkt des Noteneintrags in die Zeugnistabellen
-sowie der Zeugniskonferenz werden von der Schulhausleitung anfangs
-Semester festgelegt. Zwischen Noteneintrag und Zeugniskonferenz
-sind die Klassenkonferenzen durchzuführen.
+§ 5.8) Datum und Zeitpunkt des Noteneintrags in die Zeugnistabellen
+sowie der Zeugniskonferenz werden von der Schulleitung anfangs Semester festgelegt. Zwischen Noteneintrag und Zeugniskonferenz sind
+die Klassenkonferenzen durchzuführen.
 § 6. Die Klassenkonferenz beschliesst ihre Anträge zuhanden der
 Zeugniskonferenz mit einfacher Mehrheit. Bei den Anträgen zu einzelnen Schülerinnen und Schülern sind sämtliche sie unterrichtenden
 Lehrpersonen stimmberechtigt.
 2
-Nach der Klassenkonferenz dürfen die Noten und die übrigen Beschlüsse betreffend die Promotion nur mit Zustimmung der Schulhausleitung geändert werden, wenn einer Fachlehrperson oder bei der Beschlussfassung der Klassenkonferenz nachweisbar ein Irrtum unterlaufen ist, oder wenn die Voraussetzungen einer Wiedererwägung gegeben sind.
+Nach der Klassenkonferenz dürfen die Noten und die übrigen Beschlüsse betreffend die Promotion nur mit Zustimmung der Schulleitung geändert werden, wenn einer Fachlehrperson oder bei der Beschlussfassung der Klassenkonferenz nachweisbar ein Irrtum unterlaufen ist, oder wenn die Voraussetzungen einer Wiedererwägung gegeben sind.9)
 3
 Die Beschlüsse der Zeugniskonferenz bedürfen der einfachen Mehrheit. Jede an der Zeugniskonferenz anwesende Lehrperson hat eine
 Stimme.
@@ -199,20 +205,29 @@ mit Zustimmung der Zeugniskonferenz validiert.
 Beschlüsse betreffend die Promotion grundsätzlich nur geändert werden, wenn einer Fachlehrperson oder bei der Beschlussfassung der
 Zeugniskonferenz nachweisbar ein Irrtum unterlaufen ist, oder wenn
 die Voraussetzungen einer Wiedererwägung gegeben sind.
-2
-Änderungen von Leistungsbewertungen und der übrigen Beschlüsse
-gemäss Abs. 1, welche keine Auswirkungen auf den Promotionsentscheid haben, bedürfen der Genehmigung durch die Schulhausleitung.
-Alle übrigen Änderungen müssen durch die Zeugniskonferenz genehmigt werden.
-3
-Zeugnisse, welche keine ordnungsgemässe Beförderung beinhalten,
-sind sogleich nach der Zeugniskonferenz von den Klassenlehrpersonen
-den Inhaberinnen und Inhabern der elterlichen Sorge zuzustellen.
+
+8)
+
+§§ 5, 6 Abs. 2, 7 Abs. 2 und 9 Abs. 2 geändert durch RRB vom 4. 8. 2009 (wirksam seit 10. 8. 2009).
+9)
+§ 6 Abs. 2: Siehe Fussnote 8.
 
 4
 
 LernbeurteilungsV WBS
 
 413.310
+
+2
+
+Änderungen von Leistungsbewertungen und der übrigen Beschlüsse
+gemäss Abs. 1, welche keine Auswirkungen auf den Promotionsentscheid haben, bedürfen der Genehmigung durch die Schulleitung. Alle
+übrigen Änderungen müssen durch die Zeugniskonferenz genehmigt
+werden.10)
+3
+Zeugnisse, welche keine ordnungsgemässe Beförderung beinhalten,
+sind sogleich nach der Zeugniskonferenz von den Klassenlehrpersonen
+den Inhaberinnen und Inhabern der elterlichen Sorge zuzustellen.
 
 ii. promotion und umstufung
 Promotionsfächer
@@ -224,8 +239,8 @@ Umstufung in E-Zug innerhalb des ersten Semesters
 können im ersten Semester auf Antrag des Teams spätestens bis Ende
 Oktober probeweise in einen E-Zug umgestuft werden.
 2
-Über die definitive Umstufung entscheidet die Schulhausleitung auf
-Antrag des Teams am Ende des ersten Semesters aufgrund der erbrachten Leistungen.
+Über die definitive Umstufung entscheidet die Schulleitung auf Antrag des Teams am Ende des ersten Semesters aufgrund der erbrachten
+Leistungen.11)
 Promotion im A-Zug am Ende des zweiten Semesters
 § 10. Schülerinnen und Schüler, welche am Ende des zweiten Semesters einen A-Zug besuchen, werden im A-Zug befördert.
 2
@@ -242,6 +257,20 @@ Im Zeugnis wird in der Rubrik «Bemerkungen» vermerkt: Klassenwiederholung im E
 3
 Die Inhaberinnen und Inhaber der elterlichen Sorge bzw. die Schülerin oder der Schüler teilen der Schulleitung innert 10 Tagen seit Zustellung des Zeugnisses mit, ob ihr Kind in die 2. Klasse eines A-Zuges
 übertritt oder die 1. Klasse in einem E-Zug wiederholt.
+
+10)
+11)
+
+§ 7 Abs. 2: Siehe Fussnote 8.
+§ 9 Abs. 2: Siehe Fussnote 8.
+
+5
+1. 1. 2010 83
+
+413.310
+
+Mittelschulen
+
 Umstufung in A-Zug am Ende des ersten Semesters
 § 12. Schülerinnen und Schüler eines E-Zuges, welche mit einer Probezeit von einem Semester aus der Orientierungsschule übergetreten
 sind, werden am Ende des ersten Semesters in einen A-Zug umgestuft,
@@ -250,14 +279,6 @@ Promotionsfächer von 4 nach unten grösser ist als die Summe deren
 Notenabweichungen von 4 nach oben.
 2
 Die Eintragung im Zeugnis lautet: Umstufung in A-Zug.
-
-5
-1. 10. 2007 77
-
-413.310
-
-Mittelschulen
-
 Promotion im E-Zug am Ende des zweiten Semesters
 § 13. Schülerinnen und Schüler, welche am Ende des zweiten Semesters einen E-Zug besuchen, werden im E-Zug befördert, sofern sie
 nicht in einen A-Zug umgestuft werden.
@@ -291,16 +312,15 @@ erteilt werden können.
 In diesen Fällen lautet die Eintragung im Zeugnis: Befördert gemäss
 § 16.
 
-iii. lernberichte
-Allgemeines
-§ 17. Für jede Schülerin und jeden Schüler wird einmal jährlich zusammen mit dem Zeugnis des ersten und dritten Semesters ein Lernbericht abgegeben.
-
 6
 
 LernbeurteilungsV WBS
 
 413.310
 
+iii. lernberichte
+Allgemeines
+§ 17. Für jede Schülerin und jeden Schüler wird einmal jährlich zusammen mit dem Zeugnis des ersten und dritten Semesters ein Lernbericht abgegeben.
 Inhalt
 § 18. Der Lernbericht dient der Förderung des eigenverantwortlichen Lernverhaltens sowie der Orientierung und ist nicht promotionsrelevant.
 2
@@ -325,37 +345,40 @@ Schüler ausgehändigt.
 
 iv. orientierungsarbeiten
 Allgemeines
-§ 21. Im ersten Semester der 2. Klasse werden im Sinne einer Standortbestimmung zwei schulhausübergreifende schriftliche Orientierungsarbeiten durchgeführt.8)
-2
-Eine Orientierungsarbeit dauert je max. 90 Minuten.
-3
-Grundlage der Orientierungsarbeiten sind die in den Fachlehrplänen
-festgelegten Basislernziele der 1. Klasse im entsprechenden Zug.
-4
-Die Schulleitung trägt die Verantwortung für die Vorbereitung, die
-Durchführung und die Auswertung der Orientierungsarbeiten. Sie erlässt die näheren Bestimmungen, soweit sie nicht in dieser Verordnung
-festgelegt sind.
+§ 21.12) Im ersten Semester der 2. Klasse werden im Sinne einer Standortbestimmung zwei schulübergreifende schriftliche Orientierungsarbeiten durchgeführt.13)
+12)
+13)
 
-8)
-
+§ 21 Abs. 1 und 4 geändert durch RRB vom 4. 8. 2009 (wirksam seit 10. 8. 2009).
 In den Schuljahren 2004/05 und 2005/06 werden die Orientierungsarbeiten im
 Juni, statt im ersten Semester der 2. Klasse durchgeführt (Fussnote, eingefügt
 durch RRB vom 7. 12. 2004, wirksam seit 1. 1. 2005, ist Bestandteil des Erlasses).
 
 7
-1. 10. 2007 77
+1. 1. 2010 83
 
 413.310
 
 Mittelschulen
 
-§ 22.9) Die Orientierungsarbeiten werden benotet. Diese Noten werden zusammen mit den übrigen Noten im entsprechenden Fach für die
+2
+
+Eine Orientierungsarbeit dauert je max. 90 Minuten.
+Grundlage der Orientierungsarbeiten sind die in den Fachlehrplänen
+festgelegten Basislernziele der 1. Klasse im entsprechenden Zug.
+4
+Die Volksschulleitung trägt die Verantwortung für die Vorbereitung,
+die Durchführung und die Auswertung der Orientierungsarbeiten. Sie
+erlässt die näheren Bestimmungen, soweit sie nicht in dieser Verordnung festgelegt sind.
+3
+
+§ 22.14) Die Orientierungsarbeiten werden benotet. Diese Noten werden zusammen mit den übrigen Noten im entsprechenden Fach für die
 Notensetzung im ersten Semesterzeugnis der 2. Klasse verwendet.
 Fächer und Aufgabenstellung
-§ 23. Die Schulleitung bestimmt neben Deutsch oder Mathematik
-das zweite zu prüfende Pflichtfach der 1. Klasse.
+§ 23.15) Die Volksschulleitung bestimmt neben Deutsch oder Mathematik das zweite zu prüfende Pflichtfach der 1. Klasse.
 2
-Von der Schulleitung bezeichnete Fachlehrpersonen der WBS formulieren die Aufgaben, welche vom schulhausübergreifenden Fachausschuss nach Rücksprache mit Vertreterinnen und Vertretern der abnehmenden Schulen und Organisationen gutgeheissen werden.
+Von der Volksschulleitung bezeichnete Fachlehrpersonen der WBS
+formulieren die Aufgaben, welche vom schulübergreifenden Fachausschuss nach Rücksprache mit Vertreterinnen und Vertretern der abnehmenden Schulen und Organisationen gutgeheissen werden.
 
 v. schlussprüfungen
 Allgemeines
@@ -369,34 +392,38 @@ Prüfungen sowie einer mündlichen oder praktischen Prüfung.
 4
 Grundlage der Schlussprüfungen sind die in den Fachlehrplänen festgelegten Basislernziele der 1. und 2. Klasse im entsprechenden Zug.
 5
-Die Schulleitung trägt die Verantwortung für die Vorbereitung, die
-Durchführung und die Auswertung der Prüfungen. Sie erlässt die näheren Bestimmungen, soweit sie nicht in dieser Verordnung festgelegt
-sind.
+Die Volksschulleitung trägt die Verantwortung für die Vorbereitung,
+die Durchführung und die Auswertung der Prüfungen. Sie erlässt die
+näheren Bestimmungen, soweit sie nicht in dieser Verordnung festgelegt sind.16)
 § 25. Die Schlussprüfungen werden benotet. Die Noten werden im
 zweiten Semesterzeugnis der 2. Klasse separat ausgewiesen. Schlussprüfungen können vorbehältlich §§ 30 und 31 nicht wiederholt werden.
 
-9)
-
-8
+14)
 
 In den Schuljahren 2004/05 und 2005/06 werden die Noten mit einer Beilage
 zum Zeugnis ausgewiesen und für die Zeugnisnote nicht mitberechnet (Fussnote, eingefügt durch RRB vom 7. 12. 2004, wirksam seit 1. 1. 2005, ist Bestandteil des Erlasses).
+15)
+§§ 23 und 24 Abs. 5 geändert durch RRB vom 4. 8. 2009 (wirksam seit 10. 8.
+2009).
+16)
+§ 24 Abs. 5: Siehe Fussnote 15.
+
+8
 
 LernbeurteilungsV WBS
 
 413.310
 
 Projektarbeit
-§ 26. Die Schülerinnen und Schüler erstellen allein oder in einer
+§ 26.17) Die Schülerinnen und Schüler erstellen allein oder in einer
 Gruppe von max. 4 Personen eine grössere eigenständige schriftliche
 oder praktische Arbeit und präsentieren sie mündlich.
 2
-Das Thema der Projektarbeit wird von den Schülerinnen und Schülern vorgeschlagen und von einer Lehrperson des Schulhauses, welche
-die Projektarbeit begleitet, genehmigt. Es kann aus jedem Pflichtfach
-der 1. und 2. Klasse oder jedem Pflichtwahlfach hervorgehen oder
-innerhalb dieser fächerübergreifend sein.10)
+Das Thema der Projektarbeit wird von den Schülerinnen und Schülern vorgeschlagen und von einer Lehrperson der Schule, welche die
+Projektarbeit begleitet, genehmigt. Es kann aus jedem Pflichtfach der
+1. und 2. Klasse oder jedem Pflichtwahlfach hervorgehen oder innerhalb dieser fächerübergreifend sein.
 3
-Die Schulleitung legt im voraus das Zustandekommen der Projektnote fest.
+Die Volksschulleitung legt im voraus das Zustandekommen der Projektnote fest.
 4
 Bei Gruppenarbeiten wird für die Projektarbeit grundsätzlich für alle
 Mitglieder eine einheitliche Note gesetzt. Die die Arbeit begleitende
@@ -410,42 +437,43 @@ schriftlich geprüft. Die Schülerinnen und Schüler bestimmen, in welchem Fach 
 2
 Im E-Zug werden die Pflichtfächer Deutsch und Mathematik schriftlich geprüft.
 3
-Von der Schulleitung bezeichnete Fachlehrpersonen der WBS formulieren die Prüfungsaufgaben, welche vom schulhausübergreifenden
+Von der Volksschulleitung bezeichnete Fachlehrpersonen der WBS
+formulieren die Prüfungsaufgaben, welche vom schulübergreifenden
 Fachausschuss nach Rücksprache mit Vertreterinnen und Vertretern
-der abnehmenden Schulen und Organisationen gutgeheissen werden.
+der abnehmenden Schulen und Organisationen gutgeheissen werden.18)
 4
 Eine schriftliche Prüfung dauert max. 90 Minuten.
+
+17)
+
+§ 26: Abs. 2 1. Satz geändert durch RRB vom 4. 8. 2009 (wirksam seit 10. 8.
+2009); Abs. 2 2. Satz geändert durch RRB vom 24. 1. 2006 (wirksam seit 14. 8.
+2006). Abschn. II dieses RRB enthält folgende Übergangsbestimmung: Für
+Schülerinnen und Schüler, die im Schuljahr 2006/2007 bereits in die 2. Klasse
+übertreten, gelten die bisherigen Bestimmungen fort. Abs. 3 geändert durch
+den vorerwähnten RRB vom 4. 8. 2009.
+18)
+§ 27 Abs. 3 geändert durch RRB vom 4. 8. 2009.
+
+9
+1. 1. 2010 83
+
+413.310
+
+Mittelschulen
+
 Mündliche Prüfungen
-§ 28.11) Im A- und E-Zug werden Schülerinnen und Schüler einzeln in
+§ 28.19) Im A- und E-Zug werden Schülerinnen und Schüler einzeln in
 einem Pflichtfach (ohne Deutsch, Mathematik und die Fächer der
 praktischen Prüfungen) oder – wo vorhanden – einem Pflichtwahlfach
 ihrer Wahl oder im A-Zug im Freiwahlfach Englisch von der in ihrer
 Klasse unterrichtenden Fachlehrperson mündlich geprüft.
 2
 Eine mündliche Prüfung dauert max. 20 Minuten.
-10)
-
-§ 26 Abs. 2 2. Satz geändert durch RRB vom 24. 1. 2006 (wirksam seit 14. 8.
-2006). Abschn. II dieses RRB enthält folgende Übergangsbestimmung: Für
-Schülerinnen und Schüler, die im Schuljahr 2006/2007 bereits in die 2. Klasse
-übertreten, gelten die bisherigen Bestimmungen fort.
-11)
-§ 28: Abs. 1 in der Fassung des RRB vom 24. 1. 2006 (wirksam seit 14. 8. 2006)
-und geändert durch RRB vom 17. 4. 2007 (wirksam seit 13. 8. 2007). Abschn. II
-des RRB vom 24. 1. 2006 enthält folgende Übergangsbestimmung: Für Schülerinnen und Schüler, die im Schuljahr 2006/2007 bereits in die 2. Klasse übertreten, gelten die bisherigen Bestimmungen fort. Abs. 2 aufgehoben durch den
-erstgenannten RRB vom 24. 1. 2006, dadurch wurde der bisherige Abs. 3 zu
-Abs. 2.
-
-9
-1. 10. 2007 77
-
-413.310
-
-Mittelschulen
-
 Praktische Prüfungen
-§ 29.12) Schülerinnen und Schüler werden einzeln in einem Fach ihrer
-Wahl von der in ihrer Klasse unterrichtenden oder im Falle der Sportklassen für das Fach Sport von einer vom Rektorat bestimmten Fachlehrperson praktisch geprüft.
+§ 29.20) Schülerinnen und Schüler werden einzeln in einem Fach ihrer
+Wahl von der in ihrer Klasse unterrichtenden oder im Falle der Sportklassen für das Fach Sport von einer von der Schulleitung bestimmten
+Fachlehrperson praktisch geprüft.
 2
 Prüfungsfach der allgemeinen Richtung kann Informatik, Hauswirtschaft, Sport, Bildnerisches Gestalten, Gestalten Werken oder Gestalten Textil sein.
 3
@@ -463,6 +491,25 @@ wird im Zeugnis vermerkt.
 Im Falle eines Ausschlusses ist eine einmalige Wiederholung der
 Schlussprüfung anlässlich der folgenden ordentlichen Schlussprüfung
 möglich.
+
+19)
+
+§ 28: Abs. 1 in der Fassung des RRB vom 24. 1. 2006 (wirksam seit 14. 8. 2006)
+und geändert durch RRB vom 17. 4. 2007 (wirksam seit 13. 8. 2007). Abschn. II
+des RRB vom 24. 1. 2006 enthält folgende Übergangsbestimmung: Für Schülerinnen und Schüler, die im Schuljahr 2006/2007 bereits in die 2. Klasse übertreten, gelten die bisherigen Bestimmungen fort. Abs. 2 aufgehoben durch den
+erstgenannten RRB vom 24. 1. 2006, dadurch wurde der bisherige Abs. 3 zu
+Abs. 2.
+20)
+§ 29: Abs. 1 und 2 geändert durch RRB vom 12. 10. 2004 (wirksam seit 1. 1.
+2005); Abs. 1 erneut geändert durch RRB vom 4. 8. 2009 (wirksam seit 10. 8.
+2009); Abs. 3 in der Fassung und Abs. 4 und 5 beigefügt durch denselben RRB.
+
+10
+
+LernbeurteilungsV WBS
+
+413.310
+
 Fernbleiben und Rücktritt von den Schlussprüfungen
 § 31. Die Schulleitung ist über das Fernbleiben oder den Rücktritt
 einer Schülerin oder eines Schülers von den Schlussprüfungen umgehend zu benachrichtigen.
@@ -481,31 +528,36 @@ Im Falle eines Ausschlusses ist eine einmalige Wiederholung der
 Schlussprüfung anlässlich der folgenden ordentlichen Schlussprüfung
 möglich.
 
-12)
+vi. ein- und austritte sowie klassenwiederholungen
+Aufnahme
+§ 32.21) Die Aufnahme in die WBS wird in einer eigenen Verordnung
+geregelt.
+Austritt
+§ 33.22) Treten Schülerinnen oder Schüler innerhalb acht Tagen vor
+der Zeugniskonferenz aus der WBS aus, so erhalten sie ein vollständiges Zeugnis.
+Wiedereintritt
+§ 34. Wünschen umgestufte Schülerinnen oder Schüler nach vorübergehendem Austritt wieder in die WBS einzutreten, so können sie
+nur in einem Klassenzug Aufnahme finden, zu dessen Besuch sie nach
+dem letzten Zeugnis berechtigt sind.23)
+2
+Ausnahmen können nur gestattet werden, wenn besondere Verhältnisse vorliegen. Für den Entscheid ist die Schulleitung zuständig.
 
-10
+21)
 
-§ 29: Abs. 1 und 2 geändert durch RRB vom 12. 10. 2004 (wirksam seit 1. 1.
-2005); Abs. 3 in der Fassung und Abs. 4 und 5 beigefügt durch denselben RRB.
+§§ 32, 33, 34 Abs. 1 sowie 36 Abs. 1 und 3 geändert durch RRB vom 4. 8. 2009
+(wirksam seit 10. 8. 2009).
+22)
+§ 33: Siehe Fussnote 21.
+23)
+§ 34 Abs. 1: Siehe Fussnote 21.
 
-LernbeurteilungsV WBS
+11
+1. 1. 2010 83
 
 413.310
 
-vi. ein- und austritte sowie klassenwiederholungen
-Aufnahme
-§ 32. Die Aufnahme in die WBS I wird in einer eigenen Verordnung
-geregelt.
-Austritt
-§ 33. Treten Schülerinnen oder Schüler innerhalb acht Tagen vor der
-Zeugniskonferenz aus der WBS I aus, so erhalten sie ein vollständiges
-Zeugnis.
-Wiedereintritt
-§ 34. Wünschen umgestufte Schülerinnen oder Schüler nach vorübergehendem Austritt wieder in die WBS I einzutreten, so können sie
-nur in einem Klassenzug Aufnahme finden, zu dessen Besuch sie nach
-dem letzten Zeugnis berechtigt sind.
-2
-Ausnahmen können nur gestattet werden, wenn besondere Verhältnisse vorliegen. Für den Entscheid ist die Schulleitung zuständig.
+Mittelschulen
+
 Klassenwiederholung
 § 35. In der 1. Klasse ist eine Klassenwiederholung nur in den in den
 §§ 11 und 15 geregelten Fällen ein Mal möglich.
@@ -516,24 +568,17 @@ In der 2. Klasse sind keine Klassenwiederholungen möglich.
 
 vii. klassen mit besonderem lehrplan
 Promotion und Lernbeurteilung
-§ 36. Die Klassen mit besonderem Lehrplan – Kleinklassen und Integrationsgruppen – haben sich an den für die WBS I geltenden Promotionsformen und Lernbeurteilungen zu orientieren.
+§ 36.24) Die Klassen mit besonderem Lehrplan – Kleinklassen und
+Fremdsprachenklassen – haben sich an den für die WBS geltenden Promotionsformen und Lernbeurteilungen zu orientieren.
 2
 Damit sie ihrer spezifischen Zielsetzung gerecht werden, sind entsprechende Modifikationen vorzunehmen.
 3
-Die Schulleitung der Kleinklassen und der WBS I legen die Modifikationen in enger Zusammenarbeit untereinander sowie mit jenen
-Lehrpersonen fest, welche in Klassen mit besonderem Lehrplan unterrichten.
-
-11
-1. 10. 2007 77
-
-413.310
-
-Mittelschulen
+Die Volksschulleitung legt die Modifikationen in enger Zusammenarbeit mit jenen Lehrpersonen fest, welche in Klassen mit besonderem
+Lehrplan unterrichten.
 
 viii. rechtsmittel
-§ 37. Gegen Zeugnisse und gegen Verfügungen der Schulleitung
-sowie gegen Verfügungen der Schulhausleitungen gemäss dieser Verordnung kann nach den allgemeinen Bestimmungen an die zuständige
-Departementsvorsteherin bzw. den zuständigen Departementsvorsteher rekurriert werden; diese bzw. dieser entscheidet endgültig.
+§ 37.25) Gegen Zeugnisse und gegen Verfügungen gemäss dieser Verordnung kann nach den Bestimmungen des Organisationsgesetzes an
+die zuständige Departementsvorsteherin bzw. den zuständigen Departementsvorsteher rekurriert werden.
 
 ix. schluss- und übergangsbestimmungen
 § 38. Durch diese Verordnung wird die Verordnung betreffend die
@@ -546,4 +591,10 @@ WBS) vom 4. Juni 1996 weiterhin.
 Diese Verordnung ist zu publizieren; sie wird auf den Beginn des
 Schuljahres 2004/2005 am 9. August 2004 wirksam.
 
+24)
+25)
+
 12
+
+§ 36 Abs. 1 und 3: Siehe Fussnote 21.
+§ 37 in der Fassung des RRB vom 4. 8. 2009 (wirksam seit 10. 8. 2009).
