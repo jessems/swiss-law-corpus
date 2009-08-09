@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BS"
 number: "423.100"
-title: "Gesetz betreffend die Berufs- und Frauenfachschule"
+title: "Gesetz betreffend die Berufsfachschule Basel (BFS Basel)"
 lang: "de"
-version: "1977-01-20"
-source: "https://www.lexfind.ch/tolv/18106/de"
+version: "2009-08-10"
+source: "https://www.lexfind.ch/tolv/18107/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4236"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Berufs- und Frauenfachschule: G
 
 423.100
 
-Gesetz betreffend die Berufs- und Frauenfachschule1)
+Gesetz betreffend die Berufsfachschule Basel (BFS Basel)1)
 Vom 27. Juni 1963
 Der Grosse Rat des Kantons Basel-Stadt, in der Absicht, gemäss
 §§ 11 und 12 der Verfassung vom 2. Dezember 1889, die Ausbildung für
@@ -21,57 +21,84 @@ Hauswirtschaft und vorwiegend weibliche Berufe zu fördern, beschliesst was folg
 
 i. allgemeine bestimmungen
 Name der Schule
-§ 1. Die unter dem Namen «Frauenarbeitsschule Basel» vom Staat
-errichtete öffentliche Unterrichtsanstalt wird mit Inkrafttreten des revidierten Gesetzes unter dem Namen «Berufs- und Frauenfachschule»
-(BFS2)) weitergeführt.
+§ 1.2)
 Zweck der Schule
-§ 2. Die Berufs- und Frauenfachschule3) dient
-a) der Berufsvorbereitung,
-b) der Aus- und Weiterbildung in gewerblichen Berufen,
-c) der Aus- und Weiterbildung in Berufen des Detailhandels,
-d) der Ausbildung von Lehrerinnen gemäss § 8 lit. d,
-e) der hauswirtschaftlichen Aus- und Weiterbildung.
-Kommission
-§ 3. Zur Beaufsichtigung und allgemeinen Leitung der Schule wird
-eine Kommission bestellt, die aus einem Präsidenten und acht Mitgliedern besteht. Sie wird vom Regierungsrat auf eine Amtsdauer von vier
-Jahren gewählt.
+§ 2.3) Die Berufsfachschule ist eine vom Kanton errichtete und geführte Schule für die berufliche Vorbildung, Grundbildung, Nachholbildung, Weiterbildung und höhere Berufsbildung.
 2
-Der Direktor wohnt von Amtes wegen den Sitzungen der Kommission mit beratender Stimme bei.
+Wenn ein allgemeines Bedürfnis vorliegt, kann die Berufsfachschule
+in Lehrwerkstätten und Fachschulen auch die volle Berufsausbildung –
+sowohl praktisch wie theoretisch – vermitteln.
+Schulkommission4)
+§ 3.4) Zur Beaufsichtigung der Schule wird eine Schulkommission bestellt, die aus einer Präsidentin oder einem Präsidenten und zehn Mitgliedern besteht. Sie wird vom Regierungsrat auf eine Amtsdauer von
+vier Jahren gewählt.
+2
+Die Direktorin bzw. der Direktor wohnt von Amtes wegen den Sitzungen der Schulkommission mit beratender Stimme bei.
 3
-Der von der Lehrerkonferenz gewählte Vertreter der Lehrerschaft
-nimmt mit beratender Stimme an den Sitzungen der Kommission teil.
+Die Schulkonferenz wählt für eine Amtsdauer von vier Jahren in geheimer Abstimmung aus ihrer Mitte zwei ständige Vertretungen in die
+Schulkommission sowie je einen Ersatz. Diese nehmen an den Sitzungen der Schulkommission mit beratender Stimme teil. Sie können nicht
+mehr als eine vollständige Amtsperiode als solche in die Schulkommission abgeordnet werden; nach vierjährigem Unterbruch ist dagegen
+eine frühere Vertretung wieder wählbar.
 4
-Bei der Bestellung der Kommission sind nach Möglichkeit Vertreter
-und Vertreterinnen der interessierten Berufs- und Fachgruppen zu berücksichtigen.
-
+Die Lernenden können aus ihrem Kreis zwei Vertretungen in die
+Schulkommission wählen. Ausser bei der Besprechung von Personalangelegenheiten, nehmen sie an den Sitzungen der Schulkommission
+teil. Sie haben dabei eine beratende Stimme.
 1)
 
-Titel: Seit 12. 10. 2005: Berufsfachschule Basel (BFS Basel).
-§ 1: Seit 12. 10. 2005: Berufsfachschule Basel (BFS Basel).
+Titel in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+§ 1 aufgehoben durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag
+Nr. 08.1828.01).
 3)
-§ 2: Seit 12. 10. 2005: Berufsfachschule Basel (BFS Basel).
+§§ 2, 3 samt Titel und 4 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit
+10. 8. 2009; Ratschlag Nr. 08.1828.01).
+4)
+§ 3 samt Titel: Siehe Fussnote 3.
 2)
 
 1
-1. 5. 2008 79
+1. 1. 2010 83
 
 423.100
 
 Berufs- und Frauenfachschule
 
+5
+
+Bei der Bestellung der Schulkommission sollen die verschiedenen
+politischen Parteien und die Berufsfelder in angemessener Weise berücksichtigt werden.
+
 Ausschüsse
-§ 4. Die Kommission ist ermächtigt, sich in Subkommissionen zu gliedern. In Fällen, die Spezialkenntnisse verlangen, kann sie Fachkräfte
-beiziehen. Sie kann ferner dauernde oder vorübergehende Spezialkommissionen ernennen, die aus Fachkräften bestehen. Solche Spezialkommissionen werden vom Präsidenten oder von einem andern Mitglied der Kommission geleitet. Sie haben dieser über die Erledigung
-ihrer Aufträge Bericht zu erstatten und ihr die Beschlüsse zur Genehmigung zu unterbreiten.
+§ 4.5) Die Schulkommission ist ermächtigt, sich in Subkommissionen
+zu gliedern. In Fällen, die Spezialkenntnisse verlangen, kann sie Fachkräfte beiziehen. Sie kann ferner dauernde oder vorübergehende Spezialkommissionen ernennen, die aus Fachkräften bestehen. Solche Spezialkommissionen werden von der Präsidentin bzw. vom Präsidenten
+oder von einem andern Mitglied der Schulkommission geleitet. Sie
+haben dieser über die Erledigung ihrer Aufträge Bericht zu erstatten
+und ihr die Beschlüsse zur Genehmigung zu unterbreiten.
 Pflichten der Kommission
-§ 5. Die Pflichten der Kommission sind in einer vom Erziehungsrat
-erlassenen Ordnung festgelegt.
+§ 5.6)
 Entschädigungen
-§ 6. Die Mitglieder der Kommission erhalten eine jährliche Pauschalentschädigung, die auf Antrag des Erziehungsdepartements vom Regierungsrat festgesetzt wird. Den Mitgliedern von dauernd eingesetzten Kommissionen wird ein den bestehenden Ordnungen entsprechendes Sitzungsgeld ausgerichtet.
+§ 6.7) Die Präsidentin oder der Präsident und die Mitglieder der
+Schulkommission erhalten ein Sitzungsgeld und eine jährliche Entschädigung, die auf Antrag des zuständigen Departements vom Regierungsrat festgesetzt wird.
 Bestreitung der Ausgaben
-§ 7. Die Ausgaben der Schule werden vom Staate bestritten, soweit
-sie nicht durch Beiträge des Bundes und durch das Kursgeld gedeckt
-werden.
+§ 7.8) Die Ausgaben der Schule werden vom Kanton bestritten, soweit sie nicht durch Beiträge des Bundes und durch das Kursgeld gedeckt werden.
+
+ii. einrichtung der schule
+Gliederung der Schule
+§ 8.9) Die Berufsfachschule ist wie folgt gegliedert: Direktion, Schulleitung, Abteilungen und Bereiche.
+
+5)
+
+§ 4: Siehe Fussnote 3.
+§ 5 aufgehoben durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag
+Nr. 08.1828.01).
+7)
+§ 6 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag
+Nr. 08.1828.01).
+8)
+§ 7 geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag
+Nr. 08.1828.01).
+9)
+§§ 8, 9 samt Titel und 10 samt Titel in der Fassung des GRB vom 14. 1. 2009
+(wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+6)
 
 2
 
@@ -79,72 +106,96 @@ Berufs- und Frauenfachschule: G
 
 423.100
 
-ii. einrichtung der schule
-Gliederung der Schule
-§ 8. Die Schule umfasst fünf Abteilungen:
-a) Vorbereitungsklassen in Form eines 9. Schuljahres zur Berufsvorbereitung und hauswirtschaftlichen Schulung;
-b) eine gewerbliche Berufsschule: Pflicht- und Wahlunterricht für die
-der Schule zugeteilten Berufsschülerinnen, berufliche Weiterbildung und Vorbereitung auf die Meisterprüfung sowie berufliche
-Ausbildung in Lehrwerkstätten;
-c) eine Verkaufsschule: Pflicht- und Wahlunterricht für Berufsschülerinnen des Detailhandels, Weiterbildungskurse;
-d) Kurse für die Fachlehrerinnen und Hausbeamtinnen: Fachausbildung von Arbeitslehrerinnen, Fachausbildung von Hauswirtschaftslehrerinnen, Ausbildung von Gewerbelehrerinnen für berufskundliche Fächer, Ausbildung von Hausbeamtinnen;
-e) eine hauswirtschaftliche Abteilung: Kurse mit vorgeschriebenen
-oder freigewählten Fächern zur fachlichen und hauswirtschaftlichen Weiterbildung, Kurse, die der Heimgestaltung und der Familienpflege dienen.
-Einführung von neuen Kursen und Schulfächern
-§ 9. Die Kommission kann mit Genehmigung des Erziehungsrates innerhalb der Grenzen des Budgets vorübergehend oder dauernd neue
-Kurse und Lehrfächer einführen. Neue Lehrfächer, die dauernd eingerichtet werden, müssen nach der vom Erziehungsrate bewilligten Probezeit von ihm genehmigt werden.
+Einführung von neuen Bildungsangeboten10)
+§ 9.10) Das zuständige Departement, auf Antrag der Direktion, kann
+innerhalb der Grenzen des Budgets vorübergehend oder dauernd neue
+Kurse und Lehrfächer einführen. Neue Lehrfächer, die dauernd eingerichtet werden, müssen nach einer Probezeit vom Erziehungsrat genehmigt werden.
 2
-Die Kommission kann in Zusammenarbeit mit Berufsverbänden
-oder sonstigen Organisationen und unter ihrer Aufsicht berufsfördernde oder hauswirtschaftliche Kurse veranstalten.
+Die Direktion kann in Absprache mit der vorgesetzten Stelle und in
+Zusammenarbeit mit Berufsverbänden oder sonstigen Organisationen
+und unter Aufsicht der Schulkommission praktische Bildungsangebote
+veranstalten.
 3
-Werden solche Kurse vom Staat durch einen Beitrag unterstützt, so
-wird der Erziehungsrat auf Antrag der Kommission die Bedingungen
-festsetzen, an die der Beitrag geknüpft ist. Bei ungenügender Schülerzahl kann die Kommission vorübergehend einzelne Kurse ausfallen lassen.
-Unterrichtspläne, Schulordnung
-§ 10. Die Unterrichtspläne und die Schulordnung werden auf Antrag
-der Kommission vom Erziehungsrat erlassen. Die Schulordnung unterliegt der Genehmigung des Regierungsrates.
+Werden solche Bildungsangebote vom Kanton durch einen Beitrag
+unterstützt, so wird der Erziehungsrat die Bedingungen festsetzen, an
+die der Beitrag geknüpft ist. Bei einer ungenügenden Anzahl von Lernenden kann das zuständige Departement vorübergehend einzelne Bildungsangebote ausfallen lassen.
+Lehrpläne, Schulordnung11)
+§ 10.11) Die Lehrpläne werden vom Erziehungsrat erlassen, sofern sie
+sich nicht nach Bundesrecht richten.
+2
+Die Schulordnung wird auf Antrag der Schulkommission vom Erziehungsrate erlassen und unterliegt der Genehmigung des Regierungsrates.
 Kursdauer
-§ 11. Der Unterricht wird in Semesterkursen erteilt, sofern das Programm eines geschlossenen Kurses keine andere Regelung vorsieht.
-Die Kurse finden tagsüber und abends statt.
+§ 11.12)
+Schulferien
+§ 12. Die Schulferien sind durch das Schulgesetz des Kantons BaselStadt geregelt.
+
+iii. lernende13)
+Hinweis auf beide Geschlechter
+§ 13.14)
+
+10)
+
+§ 9 samt Titel: Siehe Fussnote 9.
+§ 10 samt Titel: Siehe Fussnote 9.
+§ 11 aufgehoben durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+13)
+Abschnittstitel III in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8.
+2009; Ratschlag Nr. 08.1828.01).
+14)
+§ 13 aufgehoben durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+11)
+12)
 
 3
-1. 5. 2008 79
+1. 1. 2010 83
 
 423.100
 
 Berufs- und Frauenfachschule
 
-Schulferien
-§ 12. Die Schulferien sind durch das Schulgesetz des Kantons BaselStadt geregelt.
-
-iii. schülerinnen und schüler
-Hinweis auf beide Geschlechter
-§ 13. Wo in diesem Gesetz die Rede von Schülerinnen bzw. Lehrtöchtern ist, gelten die entsprechenden Bestimmungen sinngemäss für
-Schüler bzw. Lehrlinge.
-Aufnahmetermine
-§ 14. Die Aufnahme erfolgt für alle Kursteilnehmer vor Semesterbeginn.
+Aufnahme15)
+§ 14.15) Die Aufnahme in die Ausbildungsgänge der Grundbildung
+und der höheren Berufsbildung der Berufsfachschule regeln Verordnungen, welche der Regierungsrat auf Antrag des Erziehungsrates erlässt. Die Aufnahme in die übrigen Angebote richtet sich nach den von
+der Direktion erlassenen angebotsspezifischen Bedingungen.
 Aufnahme, Alter
-§ 15. Zur Aufnahme von Schülerinnen ist das zurückgelegte 14., für
-Lehrtöchter das 15. Altersjahr erforderlich. In besonderen Fällen kann
-der Direktor Ausnahmen bewilligen.
+§ 15.16)
 Aufnahmebedingungen für Berufsschülerinnen
-§ 16. Für die gewerbliche Berufsschule und die Verkaufsschule gelten folgende Aufnahmebedingungen:
-a) Aufgenommen werden Lehrtöchter, deren Lehrmeister ihr Geschäftsdomizil im Kanton Basel-Stadt haben.
-b) Ist die Schule – gemäss Bundesgesetz über die Berufsausbildung –
-durch interkantonale Vereinbarung auch für Schülerinnen zuständig, deren Lehrmeister nicht unter der hiesigen Gesetzgebung
-steht, so können diese Schülerinnen nur aufgenommen werden,
-wenn sich der Lehrmeister verpflichtet, sich den Bestimmungen
-von Basel-Stadt zu fügen.
-c) Die Weiterbildungskurse sind Berufsleuten zugänglich, die über
-einen Fähigkeitsausweis verfügen, oder solchen Schülerinnen, die
-sich über genügend Vorkenntnisse ausweisen.
+§ 16.17)
 Aufnahmebedingungen an den übrigen Abteilungen
-§ 17. Schülerinnen, die im Kanton Basel-Stadt wohnen, geniessen die
-in der Kursgeldverordnung festgelegten Vorrechte.
+§ 17.18)
+Anzahl der Lernenden pro Klasse19)
+§ 18.19) Die Anzahl der Lernenden einer Klasse soll 24 nicht über- und
+8 nicht unterschreiten.
+Pflichtunterricht der Schülerinnen
+§ 19.20)
+Kursgeld
+§ 20.21) Für Lernende mit Lernort im Kanton oder in einem Kanton,
+mit dem der Kanton Basel-Stadt ein Schulabkommen abgeschlossen
+hat, ist der Besuch der schulischen beruflichen Vorbildung, Grundbildung und Nachholbildung unentgeltlich.
 2
-Schülerinnen, die nicht im Kanton Basel-Stadt wohnen, werden gemäss den Schulabkommen von Basel-Stadt mit andern Kantonen aufgenommen, soweit deren Aufnahme nicht die Errichtung neuer Klassen notwendig macht.
+Für die übrigen Lernenden, insbesondere für Lernende in Weiterbildungsangeboten und Angeboten für die höhere Berufsbildung, ist der
+Besuch kostenpflichtig.
 3
-Für Kurse mit vorgeschriebenen Fächern gelten die in den Wegleitungen und Reglementen festgelegten Aufnahmebedingungen.
+Der Regierungsrat legt in einer Verordnung die Höhe des Kursgeldes
+fest.
+15)
+
+§ 14 samt Titel in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8.
+2009; Ratschlag Nr. 08.1828.01).
+16)
+§§ 15, 16 und 17 aufgehoben durch GRB vom 14. 1. 2009 (wirksam seit 10. 8.
+2009; Ratschlag Nr. 08.1828.01).
+17)
+§ 16: Siehe Fussnote 16.
+18)
+§ 17: Siehe Fussnote 16.
+19)
+§ 18 samt Titel in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8.
+2009; Ratschlag Nr. 08.1828.01).
+20)
+§ 19 aufgehoben durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+21)
+§ 20 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
 
 4
 
@@ -152,204 +203,174 @@ Berufs- und Frauenfachschule: G
 
 423.100
 
-Anzahl der Schülerinnen pro Klasse
-§ 18. Die Anzahl der Schülerinnen einer Klasse soll in praktischen
-Kursen 16, in theoretischen Kursen 24 nicht über- und 8 nicht unterschreiten. Die Beschränkung der Schülerzahl gilt nicht für Kurse, in
-denen der Unterricht in Form von Vorträgen erteilt wird.
-Pflichtunterricht der Schülerinnen
-§ 19. Die Lehrmeister sind verpflichtet, ihren Lehrtöchtern die nötige Zeit zum regelmässigen und rechtzeitigen Besuch der für ihren
-Beruf festgesetzten Unterrichtsstunden zu gewähren.
-2
-Die Anzahl der Stunden, die in die Arbeitszeit fallen dürfen, richtet
-sich nach den Vorschriften des Bundesgesetzes über die berufliche
-Ausbildung und nach den Bestimmungen des kantonalen Gesetzes
-über das Lehrlingswesen.4)
-Kursgeld
-§ 20. Der Unterricht ist unentgeltlich für Lehrtöchter, die ihre Berufslehre im Gebiet des Kantons Basel-Stadt oder in einem Kanton absolvieren, mit dem der Kanton Basel-Stadt ein Schulabkommen abgeschlossen hat,
-2
-ferner für Schülerinnen der allgemeinen Vorbereitungsklassen, wenn
-diese Schülerinnen oder deren gesetzlicher Vertreter Wohnsitz im Kanton Basel-Stadt oder in Kantonen und Gemeinden haben, mit denen
-der Kanton Basel-Stadt ein Schulabkommen abgeschlossen hat.
-3
-Die übrigen Schülerinnen haben am Anfang jedes Semesters der
-Schulordnung gemäss ein Kursgeld zu entrichten, das durch die Kursgeldverordnung geregelt ist.
 Erlass des Kursgeldes
-§ 21. Kantonsbürgerinnen oder Schülerinnen, die im Kanton BaselStadt wohnen, kann die Kommission das Kursgeld ermässigen oder erlassen, wenn sie sich über Bedürftigkeit ausweisen.
-Unterrichtsmaterial und Handwerkszeug
-§ 22. Die Schulordnung setzt fest, was die Schülerinnen an Unterrichtsmaterial und Handwerkszeug anzuschaffen haben, was ihnen die
-Schule liefert oder leihweise überlässt und in welchen Fällen sie ihnen
-einen besonderen Beitrag gewähren kann.
+§ 21.22) Lernenden, die im Kanton Basel- Stadt wohnen, kann das zuständige Departement das Kursgeld ermässigen oder erlassen, wenn sie
+sich über Bedürftigkeit ausweisen.
+Unterrichtsmaterial23)
+§ 22.23) Die Direktion setzt fest, was die Lernenden an Unterrichtsmaterial anzuschaffen haben, was ihnen die Schule liefert oder leihweise überlässt und in welchen Fällen sie ihnen einen besonderen Beitrag gewähren kann.
+Pflichten der Lernenden24)
+§ 23.24) Die Lernenden haben die Hausordnung einzuhalten und die
+Weisungen der Direktion und der Lehrpersonen zu befolgen. Auch
+haben sie sich eines anständigen Betragens zu befleissigen. Insbesondere sind sie zum regelmässigen Besuch des Unterrichts verpflichtet.
+Ausschluss25)
+§ 24.25) Wegen grober Vergehen oder fortgesetzter Übertretung der
+Disziplinarvorschriften der Schule oder wiederholten unregelmässigen
+Schulbesuchs kann durch Beschluss der Schulkommission eine Lernende oder ein Lernender zeitweise oder dauernd von der Schule verwiesen werden.
+2
+Bei unmündigen Lernenden ist vor Erlass der Verfügung der Vormundschaftsbehörde Gelegenheit zur Vernehmlassung zu geben.
+3
+In dringenden Fällen ist die Direktion berechtigt, vorsorglich von
+sich aus die auszuweisende Lernende oder den auszuweisenden Lernenden, unter schriftlicher Meldung an die Vormundschaftsbehörde
+und die Schulkommission, vorläufig vom Schulbesuch auszuschliessen.
+Zeugnisse
+§ 25.26) Die Lernenden der beruflichen Vor- und Grundbildung erhalten am Ende des Semesters ein Zeugnis. Die übrigen Lernenden erhalten am Ende des Semesters ein Zeugnis oder eine Kursbestätigung.
 
-4)
+22)
 
-§ 19 Abs. 2: Vgl. jetzt das BG über die Berufsbildung vom 19. 4. 1978 (SR 421.1)
-und die zugehörige V vom 7. 11. 1979 (SR 412.101). Das kantonale G betreffend das Lehrlingswesen ist aufgehoben und ersetzt durch das Kantonale Berufsbildungsgesetz vom 12. 9. 2007 (SG 420.200).
+§ 21 geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag
+Nr. 08.1828.01).
+23)
+§ 22 samt Titel in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8.
+2009; Ratschlag Nr. 08.1828.01).
+24)
+§ 23 samt Titel in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8.
+2009; Ratschlag Nr. 08.1828.01).
+25)
+§§ 24 samt Titel und 25 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit
+10. 8. 2009; Ratschlag Nr. 08.1828.01).
+26)
+§ 25: Siehe Fussnote 25.
 
 5
-1. 5. 2008 79
+1. 1. 2010 83
 
 423.100
 
 Berufs- und Frauenfachschule
 
-Pflichten der Schülerinnen
-§ 23. Die Schülerinnen haben die Vorschriften der Schulordnung
-sowie die Weisungen des Direktors und der Lehrer zu befolgen und
-sich eines anständigen Betragens zu befleissigen; insbesondere sind sie
-zu regelmässigem und pünktlichem Schulbesuch verpflichtet. Unentschuldigte Versäumnisse werden den Eltern oder Lehrmeistern schriftlich mitgeteilt. Mündige Schülerinnen werden persönlich gemahnt.
-Disziplinarvorschriften
-§ 24. Wegen grober Vergehen, unsittlichen Lebenswandels, fortgesetzter Übertretung der Disziplinarvorschriften oder wiederholten unregelmässigen Schulbesuchs kann durch Beschluss der Kommission
-eine Schülerin zeitweise oder dauernd von der Schule verwiesen werden.
-2
-Der dauernde Ausschluss bedarf der Genehmigung des Vorstehers
-des Erziehungsdepartements.
-3
-Das Nähere über die Strafmittel ist in der Schulordnung festgesetzt.
-Zeugnisse
-§ 25.5) Lehrtöchter und Schülerinnen der Kurse mit vorgeschriebenen Fächern erhalten am Ende eines Semesters ein Zeugnis, das die
-Leistungsnoten, die Absenzen sowie gegebenenfalls Bemerkungen
-über Fleiss und Betragen enthält. Schülerinnen freigewählter Kurse
-wird nur auf Verlangen und bei regelmässigem Schulbesuch ein Zeugnis abgegeben.
-2
-Die Lehrer haben für jede Schülerin die Leistungsnoten und die Absenzen sowie allfällige Bemerkungen über Fleiss und Betragen in die
-Tabelle einzutragen.
-
-iv. direktion und lehrkräfte
+iv. direktion und lehrpersonen27)
 a) Leitung
 Leitung und Verwaltung der Schule
-§ 26. Die Schule wird von einem Direktor oder einer Direktorin geleitet und verwaltet. Ihre Pflichten und Befugnisse werden durch eine
-Amtsordnung geregelt, die auf Antrag der Kommission vom Erziehungsrat erlassen wird und der Genehmigung des Regierungsrates unterliegt.
-2
-Der Direktor wohnt den Sitzungen der Kommission, soweit nicht
-seine persönlichen Verhältnisse in Frage stehen, mit beratender
-Stimme bei.
+§ 26.28) Die Schule wird von einem Direktor oder einer Direktorin geleitet. Seine bzw. ihre Pflichten und Befugnisse werden durch eine
+Amtsordnung geregelt, die vom Erziehungsrat erlassen wird und der
+Genehmigung des Regierungsrates unterliegt.
+Lehrtätigkeit
+§ 27.29) Das zuständige Departement kann der Direktorin oder dem
+Direktor auch die Erteilung von Unterricht an der Schule übertragen.
+Anstellung und Bestätigung30)
+§ 28.30) Anstellungsbehörde für die Direktorin bzw. den Direktor ist
+die vorgesetzten Stelle. Der Vorstand der Schulkonferenz und die Präsidentin bzw. der Präsident der Schulkommission sind vor der Anstellung anzuhören. Die Anstellung unterliegt der Genehmigung der Departementsvorsteherin bzw. des Departementsvorstehers. Die Vorstandsmitglieder der Schulkonferenz und die Präsidentin bzw. der Präsident der Schulkommission unterstehen – als an der Anstellung Beteiligte – der Schweigepflicht.
+Besoldungsverhältnisse
+§ 29.31)
+Stellvertretung32)
+§ 30.32) Anstellungsbehörde für die Stellvertretung der Direktorin
+bzw. des Direktors ist die Direktorin bzw. der Direktor. Ihre Anstellung unterliegt der Genehmigung durch die Schulkommission.
+b) Lehrpersonen33)
+Anstellung und Bestätigung34)
+§ 31.34) Anstellungsbehörde für die Lehrpersonen ist die Direktorin
+bzw. der Direktor. Jede Anstellung ist der Schulkommission zur Genehmigung vorzulegen.
 
-5)
+27)
+
+Abschnittstitel IV. geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8.
+2009; Ratschlag Nr. 08.1828.01).
+28)
+§§ 26, 27 und 28 samt Titel in der Fassung des GRB vom 14. 1. 2009 (wirksam
+seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+29)
+§ 27: Siehe Fussnote 28.
+30)
+§ 28 samt Titel: Siehe Fussnote 28.
+31)
+§ 29 aufgehoben durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+32)
+§ 30 samt Titel, Titel b) vor § 31 und § 31 samt Titel in der Fassung des GRB
+vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+33)
+Titel b) vor § 31: Siehe Fussnote 32.
+34)
+§ 31 samt Titel: Siehe Fussnote 32.
 
 6
 
-§ 25 in der Fassung des G vom 20. 1. 1977.
-
 Berufs- und Frauenfachschule: G
 
 423.100
 
-Lehrtätigkeit
-§ 27. Die Kommission kann dem Direktor auch die Erteilung von
-Unterricht an der Schule übertragen.
-Wahlart und Bestätigung
-§ 28. Der Direktor wird durch den Regierungsrat gewählt aufgrund
-eines Antrages des Erziehungsrates, der vorgängig einen Vorschlag der
-Kommission einzuholen hat.
-Besoldungsverhältnisse
-§ 29. Die Besoldung des Direktors regelt das Gesetz betreffend die
-Besoldungen des Basler Staatspersonals vom 8. Juli 1954.6)
 2
-Der Direktor untersteht dem Beamtengesetz vom 25. November
-1926.7)
-Stellvertreter
-§ 30. Die Wahl eines Stellvertreters des Direktors erfolgt auf Antrag
-der Kommission durch den Erziehungsrat auf eine Amtsdauer von vier
-Jahren. Bei der Wahl eines neuen Direktors erlischt dessen Amtsdauer.
-Der Stellvertreter ist wieder wählbar. Seine Befugnisse sind durch eine
-Ordnung geregelt.
-b) Lehrkräfte
-Dienstverhältnisse
-§ 31. Für die Wahl und Besoldung sowie für die übrigen Dienstverhältnisse der Lehrer gelten die Bestimmungen des Schulgesetzes vom
-4. April 1929, Abschn. IV, sowie die des Gesetzes betreffend die Besoldungen des Basler Staatspersonals vom 8. Juli 1954.8)
+
+Massnahmen gemäss §§ 24 und 25 des Personalgesetzes sowie die
+Entlassung gemäss §§ 27 ff. des Personalgesetzes unterliegen der Genehmigung der Schulkommission.
+3
+Im Übrigen gelten für die Anstellung die Bestimmungen des Schulgesetzes.
 Amtsordnung
-§ 32. Eine vom Erziehungsrat erlassene Amtsordnung legt die
-Rechte und Pflichten der Lehrer fest.
-Abteilungsvorsteher
-§ 33. Zur Unterstützung des Direktors können auf dessen Antrag
-von der Kommission Lehrer als Abteilungsvorsteher ernannt werden.
-Ihre Wahl unterliegt der Genehmigung durch den Erziehungsrat.
+§ 32.35) Eine vom Erziehungsrat erlassene Amtsordnung legt die
+Rechte und Pflichten der Lehrpersonen fest.
+Abteilungsvorsteherinnen und Abteilungsvorsteher36)
+§ 33.36) Die Direktorin oder der Direktor kann Abteilungsvorsteherinnen und Abteilungsvorsteher anstellen. Ihre Anstellung unterliegt
+der Genehmigung durch die Schulkommission.
 2
-Die Obliegenheiten der Abteilungsvorsteher werden vom Erziehungsrat in einer Amtsordnung festgelegt.
+Die Obliegenheiten der Abteilungsvorsteherinnen und Abteilungsvorsteher werden vom Erziehungsrat in einer Amtsordnung festgelegt.
 Hilfslehrkräfte
-§ 34. Die Kommission kann vorübergehend Fachleute als Hilfslehrer
-anstellen und ihnen einzelne Kurse übertragen.
+§ 34.37)
+Schulkonferenz38)
+§ 35.38) Alle an der Schule mit pädagogischem Auftrag angestellten
+Personen und Leitungspersonen bilden unter der Leitung eines Vorstandes aus einer oder mehreren Personen die Schulkonferenz.
+2
+Diese Konferenz wird vom Vorstand einberufen, wenn die Geschäfte
+es erfordern oder wenn ein Fünftel der Konferenzmitglieder es verlangt. Die Schulkonferenz hat das Recht, Anträge an die Schulkommission zu stellen. Für die Schulkonferenz gilt eine vom Erziehungsrat erlassene Geschäftsordnung.
+3
+Zur Behandlung von Fragen, die eine einzelne Abteilung betreffen,
+werden Abteilungskonferenzen durchgeführt. Die Direktorin bzw. der
+Direktor wird zu den Abteilungskonferenzen eingeladen.
 
-6)
+v. sekretariats- und verwaltungsangestellte
+§ 36.39)
 
-Jetzt: Lohngesetz vom 18. 1. 1995 (SG 164.100).
-Jetzt: Personalgesetz vom 17. 11. 1999 (SG 162.100).
-8)
-Jetzt: Lohngesetz vom 18. 1. 1995 (SG 164.100).
-7)
+35)
+
+§ 32 geändert durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag
+Nr. 08.1828.01).
+36)
+§ 33 samt Titel in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8.
+2009; Ratschlag Nr. 08.1828.01).
+37)
+§ 34 aufgehoben durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+38)
+§ 35 samt Titel in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8.
+2009; Ratschlag Nr. 08.1828.01).
+39)
+§ 36 aufgehoben durch GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
 
 7
-1. 5. 2008 79
+1. 1. 2010 83
 
 423.100
 
 Berufs- und Frauenfachschule
 
-Lehrerkonferenz
-§ 35. Alle an der Schule angestellten Lehrer und Hilfslehrer bilden
-unter dem Vorsitz ihres Präsidenten die allgemeine Lehrerkonferenz.
-Ihr gehört für Fragen, welche die gesamte Schule betreffen, auch der
-Direktor an.
-2
-Diese Konferenz wird vom Konferenzpräsidenten einberufen, wenn
-die Geschäfte es erfordern oder wenn ein Fünftel der Konferenzmitglieder es verlangt. Die Lehrerkonferenz hat das Recht, Anträge an die
-Kommission zu stellen. Für die Lehrerkonferenz gilt eine vom Erziehungsrat erlassene Geschäftsordnung.
-3
-Zur Behandlung von Fragen, die eine einzelne Abteilung betreffen,
-werden Abteilungskonferenzen durchgeführt. Ihre Befugnisse sind in
-der Geschäftsordnung für die allgemeine Lehrerkonferenz festgelegt.
-Der Direktor wird zu den Abteilungskonferenzen eingeladen.
-
-v. sekretariats- und verwaltungsangestellte
-§ 36. Die Dienstverhältnisse des Sekretärs und des übrigen Personals
-sind durch das Beamtengesetz vom 25. November 19269) sowie durch
-das Gesetz betreffend die Besoldungen des Basler Staatspersonals vom
-8. Juli 195410) geregelt.
-
 vi. übriges personal
-§ 37. Das Erziehungsdepartement wählt auf Antrag der Kommission,
-die vorgängig den Vorschlag des Direktors einzuholen hat, das für den
-Schulbetrieb notwendige Personal.
+§ 37.40) Die Direktorin bzw. der Direktor stellt das für den Schulbetrieb notwendige Personal an.
 
 vii. strafbestimmungen
-§ 38. Als Strafbestimmungen finden die einschlägigen Bestimmungen des Gesetzes betreffend das Lehrlingswesen vom 13. Mai 194311)
-und der Verordnung über den Vollzug des Gesetzes betreffend das
-Lehrlingswesen vom 13. Mai 194312), des Beamtengesetzes13) sowie des
-Schulgesetzes Anwendung.
-
-9)
-
-Jetzt: Personalgesetz vom 17. 11. 1999 (SG 162.100).
-Jetzt: Lohngesetz vom 18. 1. 1995 (SG 164.100).
-Ersetzt durch das Kantonale G über die Berufsbildung vom 12. 9. 2007 (SG
-420.200).
-12)
-Diese V ist aufgehoben.
-13)
-Jetzt: Personalgesetz vom 17. 11. 1999 (SG 162.100).
-10)
-11)
-
-8
-
-Berufs- und Frauenfachschule: G
-
-423.100
+§ 38.41)
 
 viii. einführungsbestimmungen
-§ 39. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens
-dieses Gesetzes.
-2
-Dieses tritt an die Stelle des Gesetzes betreffend die Errichtung einer
-Frauenarbeitsschule vom 11. Oktober 1894 mit den späteren Gesetzesänderungen in der Fassung der Basler Gesetzessammlung Bd. 1, S.
-738ff.
-3
-Mit seinem Inkrafttreten fallen alle früheren, diesem Gesetze widersprechenden Bestimmungen dahin.
+§ 39.42)
 Vollziehungsverordnung
-§ 40. Der Regierungsrat erlässt auf den Vorschlag der Kommission
-und auf den Antrag des Erziehungsrates die zur Ausführung dieses Gesetzes notwendige Vollziehungsverordnung.
+§ 40.43)
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
 tritt sofort in Kraft und Wirksamkeit.
 
-9
-1. 5. 2008 79
+40)
+
+§ 37 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 10. 8. 2009; Ratschlag Nr. 08.1828.01).
+§§ 38, 39 und 40 aufgehoben durch GRB vom 14. 1. 2009 (wirksam seit 10. 8.
+2009; Ratschlag Nr. 08.1828.01).
+42)
+§ 39: Siehe Fussnote 41.
+43)
+§ 40: Siehe Fussnote 41.
+41)
+
+8
