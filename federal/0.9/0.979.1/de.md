@@ -4,8 +4,8 @@ sr: "0.979.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571"
 title: "Übereinkommen vom 22. Juli 1944 über den Internationalen Währungsfonds (mit Anhängen)"
 lang: "de"
-version: "2004-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571/20040914/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2571_2571_2571-20040914-de-pdf-a.pdf"
+version: "2009-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2571_2571_2571/20090810/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2571_2571_2571-20090810-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. Oktober 19912
 Durch die Schweiz unterzeichnet und angenommen am 29. Mai 1992
 In Kraft getreten für die Schweiz am 29. Mai 1992
 
-(Stand am 10. Mai 2005)
+(Stand am 10. August 2009)
 
 Die Regierungen, in deren Namen dieses Übereinkommen unterzeichnet wird,
 kommen wie folgt überein:
@@ -52,9 +52,7 @@ und Zusammenarbeit bei internationalen Währungsproblemen zur Verfügung steht;
 
 ii)
 
-die Ausweitung und ein ausgewogenes Wachstum des Welthandels zu
-erleichtern und dadurch zur Förderung und Aufrechterhaltung eines hohen
-Beschäftigungsgrads und Realeinkommens sowie zur Entwicklung des Produktionspotentials aller Mitglieder als oberste Ziele der Wirtschaftspolitik
+die Ausweitung und ein ausgewogenes Wachstum des Welthandels zu erleichtern und dadurch zur Förderung und Aufrechterhaltung eines hohen Beschäftigungsgrads und Realeinkommens sowie zur Entwicklung des Produktionspotentials aller Mitglieder als oberste Ziele der Wirtschaftspolitik
 beizutragen;
 
 AS 1992 2571; BBl 1991 II 1153
@@ -94,8 +92,7 @@ Mitgliedschaft
 Abschnitt 1: Ursprüngliche Mitglieder
 Ursprüngliche Mitglieder des Fonds sind die auf der Währungs- und Finanzkonferenz der Vereinten Nationen vertretenen Länder, deren Regierungen die Mitgliedschaft vor dem 31. Dezember 1945 erwerben.
 Abschnitt 2: Andere Mitglieder
-Die Mitgliedschaft steht anderen Ländern zu den Zeitpunkten und unter den
-Bedingungen offen, die der Gouverneursrat festsetzen kann. Diese Bedingungen einschliesslich der Bedingungen für Subskriptionen beruhen auf Grundsätzen, die mit
+Die Mitgliedschaft steht anderen Ländern zu den Zeitpunkten und unter den Bedingungen offen, die der Gouverneursrat festsetzen kann. Diese Bedingungen einschliesslich der Bedingungen für Subskriptionen beruhen auf Grundsätzen, die mit
 denen vereinbar sind, welche für andere Länder galten, die bereits Mitglieder sind.
 Art. III
 
@@ -104,7 +101,8 @@ Quoten und Subskriptionen
 Abschnitt 1: Quoten und Subskriptionszahlungen
 Jedem Mitglied wird eine in Sonderziehungsrechten ausgedrückte Quote zugeteilt.
 Die Quoten der auf der Währungs- und Finanzkonferenz der Vereinten Nationen
-vertretenen Mitglieder, welche die Mitgliedschaft vor dem 31. Dezember 1945 erwerben, sind in Anhang A aufgeführt. Die Quoten anderer Mitglieder werden vom
+vertretenen Mitglieder, welche die Mitgliedschaft vor dem 31. Dezember 1945
+erwerben, sind in Anhang A aufgeführt. Die Quoten anderer Mitglieder werden vom
 Gouverneursrat festgesetzt. Die Subskription jedes Mitglieds entspricht seiner Quote
 und ist in voller Höhe bei der zuständigen Hinterlegungsstelle an den Fonds zu
 zahlen.
@@ -126,9 +124,9 @@ b)
 
 Für Fondsmitglieder, die am 31. August 1975 Mitglied waren, kann der
 Fonds jederzeit eine den Quotenanteilen zu diesem Zeitpunkt entsprechende
-Erhöhung ihrer Quoten vorschlagen, höchstens aber bis zur Summe der
-Beträge, die nach Artikel V Abschnitt 12 Buchstabe f Ziffer i und Buchstabe j vom Konto für Sonderverwendungen an das Allgemeine Konto des
-Fonds übertragen wurden.
+Erhöhung ihrer Quoten vorschlagen, höchstens aber bis zur Summe der Beträge, die nach Artikel V Abschnitt 12 Buchstabe f Ziffer i und Buchstabe j
+vom Konto für Sonderverwendungen an das Allgemeine Konto des Fonds
+übertragen wurden.
 
 c)
 
@@ -164,12 +162,10 @@ Jedes Mitglied, das einer Erhöhung seiner Quote nach Abschnitt 2 Buchstabe b zu
 c)
 
 Stimmt ein Mitglied einer Herabsetzung seiner Quote zu, so hat der Fonds
-innerhalb von sechzig Tagen an das Mitglied einen der Herabsetzung entsprechenden Betrag zu zahlen. Die Zahlung erfolgt in der Währung des Mitglieds und insoweit in Sonderziehungsrechten oder den vom Fonds
-bestimmten Währungen anderer Mitglieder mit deren Zustimmung, wie es
-nötig ist, um das Absinken der Bestände des Fonds an dieser Währung unter
-die neue Quote zu verhindern; in Ausnahmefällen kann der Fonds jedoch
-seine Bestände an dieser Währung durch Zahlung an das Mitglied in dessen
-Währung auf einen unter der neuen Quote liegenden Stand senken.
+innerhalb von sechzig Tagen an das Mitglied einen der Herabsetzung entsprechenden Betrag zu zahlen. Die Zahlung erfolgt in der Währung des Mitglieds und insoweit in Sonderziehungsrechten oder den vom Fonds bestimmten Währungen anderer Mitglieder mit deren Zustimmung, wie es nötig ist,
+um das Absinken der Bestände des Fonds an dieser Währung unter die neue
+Quote zu verhindern; in Ausnahmefällen kann der Fonds jedoch seine Bestände an dieser Währung durch Zahlung an das Mitglied in dessen Währung
+auf einen unter der neuen Quote liegenden Stand senken.
 3
 
 0.979.1
@@ -232,8 +228,7 @@ Abschnitt 1 anzuwenden beabsichtigt, und teilt dem Fonds sofort jede Änderung s
 b)
 
 Im Rahmen eines internationalen Währungssystems der am 1. Januar 1976
-bestehenden Art sind unter anderen folgenden Wechselkursregelungen
-zulässig:
+bestehenden Art sind unter anderen folgenden Wechselkursregelungen zulässig:
 i) Aufrechterhaltung des Wertes einer Währung durch das betreffende
 Mitglied in Sonderziehungsrechten oder in einem anderen, vom Mitglied gewählten Massstab ausser Gold,
 ii) Gemeinschaftsregelungen, nach denen Mitglieder den Wert ihrer Währungen im Verhältnis zum Wert der Währung oder Währungen anderer
@@ -245,8 +240,7 @@ c)
 Um der Entwicklung des internationalen Währungssystems Rechnung zu
 tragen, kann der Fonds mit einer Mehrheit von fünfundachtzig Prozent aller
 Stimmen Vorkehrungen für allgemeine Wechselkursregelungen treffen, ohne
-jedoch das Recht der Mitglieder einzuschränken, Wechselkursregelungen
-eigener Wahl anzuwenden, die mit den Zielen des Fonds und den Verpflichtungen aus Abschnitt 1 vereinbar sind.
+jedoch das Recht der Mitglieder einzuschränken, Wechselkursregelungen eigener Wahl anzuwenden, die mit den Zielen des Fonds und den Verpflichtungen aus Abschnitt 1 vereinbar sind.
 
 Abschnitt 3: Überwachung der Wechselkursregelungen
 a)
@@ -256,8 +250,7 @@ Der Fonds überwacht das internationale Währungssystem, um sicherzustellen, das
 b)
 
 Um seine Aufgaben nach Buchstabe a zu erfüllen, unterstellt der Fonds die
-Wechselkurspolitik der Mitglieder einer strikten Überwachung und stellt
-besondere Grundsätze auf, von denen sich alle Mitglieder bei ihrer Wechselkurspolitik leiten lassen. Jedes Mitglied liefert dem Fonds die für eine solche
+Wechselkurspolitik der Mitglieder einer strikten Überwachung und stellt besondere Grundsätze auf, von denen sich alle Mitglieder bei ihrer Wechselkurspolitik leiten lassen. Jedes Mitglied liefert dem Fonds die für eine solche
 Überwachung notwendigen Informationen und konsultiert den Fonds auf
 dessen Ersuchen über seine Wechselkurspolitik. Die vom Fonds aufgestellten Grundsätze müssen mit den Gemeinschaftsregelungen, nach denen Mitglieder den Wert ihrer Währungen im Verhältnis zum Wert der Währung
 oder Währungen anderer Mitglieder aufrechterhalten, und mit anderen
@@ -286,8 +279,7 @@ a)
 Es wird davon ausgegangen, dass jede Massnahme eines Mitglieds für seine
 Währung nach diesem Artikel auch für die verschiedenen Währungen aller
 Hoheitsgebiete gilt, für die das Mitglied dieses Übereinkommen nach Artikel XXXI Abschnitt 2 Buchstabe g angenommen hat, sofern nicht das Mitglied erklärt, dass sich seine Massnahme entweder nur auf die Währung des
-Mutterlands oder nur auf eine oder mehrere besonders bezeichnete Sonderwährungen oder auf die Währung des Mutterlands und eine oder mehrere
-besonders bezeichnete Sonderwährungen bezieht.
+Mutterlands oder nur auf eine oder mehrere besonders bezeichnete Sonderwährungen oder auf die Währung des Mutterlands und eine oder mehrere besonders bezeichnete Sonderwährungen bezieht.
 
 b)
 
@@ -309,8 +301,7 @@ Abschnitt 2: Begrenzung der Operationen und Transaktionen des Fonds
 
 a)
 
-Vorbehaltlich anderslautender Bestimmungen dieses Übereinkommens
-beschränken sich Transaktionen für Rechnung des Fonds auf Transaktionen,
+Vorbehaltlich anderslautender Bestimmungen dieses Übereinkommens beschränken sich Transaktionen für Rechnung des Fonds auf Transaktionen,
 durch die einem Mitglied auf seinen Antrag gegen Zahlung in seiner Währung Sonderziehungsrechte oder die Währungen anderer Mitglieder aus den
 allgemeinen Fondsmitteln, die im Allgemeinen Konto zu halten sind, zur
 Verfügung gestellt werden.
@@ -332,8 +323,8 @@ a)
 
 Für die Inanspruchnahme seiner allgemeinen Mittel, auch im Rahmen von
 Bereitschaftskredit- oder ähnlichen Vereinbarungen, beschliesst der Fonds
-Geschäftsgrundsätze, wobei er für besondere Zahlungsbilanzprobleme
-besondere Geschäftsgrundsätze beschliessen kann; diese Geschäftsgrundsätze sind darauf auszurichten, dass sie den Mitgliedern bei der diesem Übereinkommen gemässen Lösung ihrer Zahlungsbilanzprobleme helfen und ausreichende Sicherungen dafür schaffen, dass die allgemeinen Fondsmittel nur
+Geschäftsgrundsätze, wobei er für besondere Zahlungsbilanzprobleme besondere Geschäftsgrundsätze beschliessen kann; diese Geschäftsgrundsätze
+sind darauf auszurichten, dass sie den Mitgliedern bei der diesem Übereinkommen gemässen Lösung ihrer Zahlungsbilanzprobleme helfen und ausreichende Sicherungen dafür schaffen, dass die allgemeinen Fondsmittel nur
 zeitweise in Anspruch genommen werden.
 
 b)
@@ -343,8 +334,7 @@ Zahlung eines entsprechenden Betrags in seiner Währung die Währungen
 anderer Mitglieder zu kaufen:
 i) Die Inanspruchnahme der allgemeinen Fondsmittel durch das Mitglied
 entspricht den Bestimmungen dieses Übereinkommens und den hiernach beschlossenen Geschäftsgrundsätzen;
-ii) das Mitglied legt dar, dass dieser Kauf wegen seiner Zahlungsbilanzoder Reservesituation oder wegen der Entwicklung seiner Reserven
-erforderlich ist;
+ii) das Mitglied legt dar, dass dieser Kauf wegen seiner Zahlungsbilanzoder Reservesituation oder wegen der Entwicklung seiner Reserven erforderlich ist;
 iii) der beantragte Kauf stellt einen Kauf in der Reservetranche dar oder
 bewirkt nicht, dass die Bestände des Fonds an der Währung des kaufenden Mitglieds zweihundert Prozent seiner Quote übersteigen;
 iv) der Fonds hat nicht vorher nach Abschnitt 5 dieses Artikels, nach Artikel VI Abschnitt 1 oder nach Artikel XXVI Abschnitt 2 Buchstabe a
@@ -358,16 +348,13 @@ Reservetranche kann jedoch nicht widersprochen werden.
 
 d)
 
-Für die Auswahl der zu verkaufenden Währungen beschliesst der Fonds
-Geschäftsgrundsätze und Verfahren, bei denen in Konsultation mit den Mitgliedern die Zahlungsbilanz- und Reservesituation der Mitglieder sowie die
+Für die Auswahl der zu verkaufenden Währungen beschliesst der Fonds Geschäftsgrundsätze und Verfahren, bei denen in Konsultation mit den Mitgliedern die Zahlungsbilanz- und Reservesituation der Mitglieder sowie die
 Entwicklung der Devisenmärkte ebenso berücksichtigt werden wie das Ziel
 des Ausgleichs der Fondspositionen im Zeitverlauf; legt jedoch ein Mitglied
 dar, dass es den Kauf der Währung eines anderen Mitglieds beantragt, weil
 es einen entsprechenden Betrag seiner eigenen Währung erwerben möchte,
 den das andere Mitglied angeboten hat, so ist es zum Kauf der Währung des
-anderen Mitglieds berechtigt, sofern nicht der Fonds nach Artikel VII
-Abschnitt 3 mitgeteilt hat, dass seine Bestände an dieser Währung knapp
-geworden sind.
+anderen Mitglieds berechtigt, sofern nicht der Fonds nach Artikel VII Abschnitt 3 mitgeteilt hat, dass seine Bestände an dieser Währung knapp geworden sind.
 
 7
 
@@ -391,13 +378,9 @@ verwendbaren Währungen anderer Mitglieder umgetauscht werden
 können.
 iii) Der Umtausch einer nicht frei verwendbaren Währung nach Ziffer i
 wird von dem Mitglied vorgenommen, dessen Währung gekauft wurde,
-sofern sich nicht dieses Mitglied und das kaufende Mitglied auf ein
-anderes Verfahren einigen.
-iv) Ein Mitglied, das beim Fonds die frei verwendbare Währung eines
-anderen Mitglieds kauft und sie zum Zeitpunkt des Kaufes gegen eine
-andere frei verwendbare Währung umzutauschen wünscht, hat den
-Umtausch bei dem anderen Mitglied vorzunehmen, wenn dieses Mitglied es verlangt. Der Umtausch erfolgt in eine vom anderen Mitglied
-gewählte frei verwendbare Währung zu dem unter Ziffer i genannten
+sofern sich nicht dieses Mitglied und das kaufende Mitglied auf ein anderes Verfahren einigen.
+iv) Ein Mitglied, das beim Fonds die frei verwendbare Währung eines anderen Mitglieds kauft und sie zum Zeitpunkt des Kaufes gegen eine andere frei verwendbare Währung umzutauschen wünscht, hat den Umtausch bei dem anderen Mitglied vorzunehmen, wenn dieses Mitglied
+es verlangt. Der Umtausch erfolgt in eine vom anderen Mitglied gewählte frei verwendbare Währung zu dem unter Ziffer i genannten
 Wechselkurs.
 
 f)
@@ -438,9 +421,7 @@ Abschnitt 6: Sonstige Käufe und Verkäufe von Sonderziehungsrechten
 durch den Fonds
 a)
 
-Der Fonds kann Sonderziehungsrechte, die ihm ein Teilnehmer anbietet,
-gegen einen entsprechenden Betrag in den Währungen anderer Mitglieder
-annehmen.
+Der Fonds kann Sonderziehungsrechte, die ihm ein Teilnehmer anbietet, gegen einen entsprechenden Betrag in den Währungen anderer Mitglieder annehmen.
 
 b)
 
@@ -468,9 +449,9 @@ b)
 
 Von einem Mitglied, das einen Kauf nach Abschnitt 3 vorgenommen hat,
 wird grundsätzlich erwartet, dass es entsprechend der Verbesserung seiner
-Zahlungsbilanz- und Reservesituation diejenigen Bestände des Fonds an seiner Währung zurückkauft, die aus dem Kauf stammen und der Gebührenpflicht nach Abschnitt 8 Buchstabe b unterliegen. Ein Mitglied hat diese
-Bestände dann zurückzukaufen, wenn der Fonds in Einklang mit den von
-ihm zu beschliessenden Geschäftsgrundsätzen für Rückkäufe und nach Konsultation mit dem Mitglied diesem mitteilt, dass es wegen einer Verbesserung seiner Zahlungsbilanz- und Reservesituation zurückkaufen soll.
+Zahlungsbilanz- und Reservesituation diejenigen Bestände des Fonds an seiner Währung zurückkauft, die aus dem Kauf stammen und der Gebührenpflicht nach Abschnitt 8 Buchstabe b unterliegen. Ein Mitglied hat diese Bestände dann zurückzukaufen, wenn der Fonds in Einklang mit den von ihm
+zu beschliessenden Geschäftsgrundsätzen für Rückkäufe und nach Konsultation mit dem Mitglied diesem mitteilt, dass es wegen einer Verbesserung
+seiner Zahlungsbilanz- und Reservesituation zurückkaufen soll.
 
 c)
 
@@ -514,10 +495,8 @@ g)
 
 Auf Antrag eines Mitglieds kann der Fonds den Zeitpunkt für die Erfüllung
 einer Rückkaufsverpflichtung hinausschieben, jedoch nicht über die Höchstlaufzeit hinaus, die sich nach Buchstabe c oder d oder nach Geschäftsgrundsätzen ergibt, die der Fonds nach Buchstabe e beschliesst; der Fonds
-kann jedoch mit einer Mehrheit von siebzig Prozent aller Stimmen
-beschliessen, dass eine längere, mit dem Grundsatz der vorübergehenden
-Inanspruchnahme der allgemeinen Fondsmittel zu vereinbarende Rückkaufsfrist gerechtfertigt ist, weil die fristgemässe Erfüllung für das Mitglied eine
-aussergewöhnliche Härte bedeuten würde.
+kann jedoch mit einer Mehrheit von siebzig Prozent aller Stimmen beschliessen, dass eine längere, mit dem Grundsatz der vorübergehenden Inanspruchnahme der allgemeinen Fondsmittel zu vereinbarende Rückkaufsfrist
+gerechtfertigt ist, weil die fristgemässe Erfüllung für das Mitglied eine aussergewöhnliche Härte bedeuten würde.
 
 h)
 
@@ -534,8 +513,7 @@ mit den vom Fonds bestimmten Währungen anderer Mitglieder zu leisten.
 Der Fonds beschliesst Geschäftsgrundsätze und Verfahren für die bei Rückkäufen von den Mitgliedern zu verwendenden Währungen, wobei er die
 Grundsätze des Abschnitts 3 Buchstabe d beachtet. Die Bestände des Fonds
 an einer bei Rückkäufen verwendeten Währung eines Mitglieds dürfen durch
-den Rückkauf nicht das Mass übersteigen, ab welchem Gebühren nach
-Abschnitt 8 Buchstaben b Ziffer ii zu zahlen wären.
+den Rückkauf nicht das Mass übersteigen, ab welchem Gebühren nach Abschnitt 8 Buchstaben b Ziffer ii zu zahlen wären.
 
 Internationaler Währungsfonds
 
@@ -547,11 +525,9 @@ i)
 
 Ist die vom Fonds nach Buchstabe i bestimmte Währung eines Mitglieds keine frei verwendbare Währung, so hat das Mitglied zu gewährleisten, dass das rückkaufende Mitglied sie sich zum Zeitpunkt des
 Rückkaufs gegen eine frei verwendbare Währung beschaffen kann, die
-das Mitglied auswählt, dessen Währung bestimmt worden ist. Der
-Umtausch der Währung nach dieser Bestimmung erfolgt zu einem
-Wechselkurs zwischen den beiden Währungen, der dem Wechselkurs
-dieser beiden Währungen auf der Grundlage des Artikels XIX
-Abschnitt 7 Buchstabe a entspricht.
+das Mitglied auswählt, dessen Währung bestimmt worden ist. Der Umtausch der Währung nach dieser Bestimmung erfolgt zu einem Wechselkurs zwischen den beiden Währungen, der dem Wechselkurs dieser
+beiden Währungen auf der Grundlage des Artikels XIX Abschnitt 7
+Buchstabe a entspricht.
 ii) Jedes Mitglied, dessen Währung vom Fonds für Rückkäufe bestimmt
 wird, arbeitet mit dem Fonds und anderen Mitgliedern zusammen, um
 rückkaufende Mitglieder zum Zeitpunkt des Rückkaufs in die Lage zu
@@ -579,8 +555,7 @@ Reservetranche kann er jedoch, eine niedrigere Bearbeitungsgebühr als
 für sonstige Käufe erheben. Für Käufe in der Reservetranche darf die
 Bearbeitungsgebühr nicht über einem halben Prozent liegen.
 Der Fonds kann eine Gebühr für Bereitschaftskredit- oder ähnliche
-Vereinbarungen erheben. Er kann beschliessen, dass die Gebühr für
-eine solche Vereinbarung mit der Bearbeitungsgebühr verrechnet wird,
+Vereinbarungen erheben. Er kann beschliessen, dass die Gebühr für eine solche Vereinbarung mit der Bearbeitungsgebühr verrechnet wird,
 die nach Ziffer i auf Käufe auf Grund der Vereinbarung erhoben wird.
 
 Der Fonds erhebt Gebühren auf seine durchschnittlichen Tagesbestände an
@@ -589,8 +564,7 @@ i) nach Geschäftsgrundsätzen erworben wurden, die eine Ausklammerung
 nach Artikel XXX Buchstabe c vorsehen, oder
 ii) die Quote des Mitglieds nach Abzug der Bestände, auf die unter Ziffer i
 Bezug genommen ist, übersteigen.
-Normalerweise steigen die Gebührensätze periodisch an, solange diese
-Bestände vorhanden sind.
+Normalerweise steigen die Gebührensätze periodisch an, solange diese Bestände vorhanden sind.
 
 11
 
@@ -612,8 +586,7 @@ Mehrheit von siebzig Prozent aller Stimmen erforderlich.
 
 e)
 
-Ein Mitglied hat alle Gebühren in Sonderziehungsrechten zu entrichten;
-unter aussergewöhnlichen Umständen kann der Fonds einem Mitglied gestatten, Gebühren in den vom Fonds bestimmten Währungen anderer Mitglieder, die der Fonds vorher konsultiert, oder in seiner eigenen Währung zu
+Ein Mitglied hat alle Gebühren in Sonderziehungsrechten zu entrichten; unter aussergewöhnlichen Umständen kann der Fonds einem Mitglied gestatten, Gebühren in den vom Fonds bestimmten Währungen anderer Mitglieder, die der Fonds vorher konsultiert, oder in seiner eigenen Währung zu
 zahlen. Die Bestände des Fonds an der Währung eines Mitglieds dürfen als
 Folge von Zahlungen anderer Mitglieder nach dieser Bestimmung nicht das
 Mass übersteigen, ab welchem Gebühren nach Buchstabe b Ziffer ii zu zahlen wären.
@@ -627,9 +600,7 @@ a)
 Der Fonds zahlt Vergütung auf denjenigen Betrag, um den der Prozentsatz
 der Quote nach Buchstabe b oder c die im Allgemeinen Konto gehaltenen
 durchschnittlichen Tagesbestände des Fonds an der Währung des Mitglieds
-übersteigt; dabei bleiben diejenigen Bestände unberücksichtigt, die nach
-Geschäftsgrundsätzen erworben wurden, welche eine Ausklammerung nach
-Artikel XXX Buchstabe c vorsehen. Der Vergütungssatz, der vom Fonds mit
+übersteigt; dabei bleiben diejenigen Bestände unberücksichtigt, die nach Geschäftsgrundsätzen erworben wurden, welche eine Ausklammerung nach Artikel XXX Buchstabe c vorsehen. Der Vergütungssatz, der vom Fonds mit
 einer Mehrheit von siebzig Prozent aller Stimmen festgesetzt wird, muss für
 alle Mitglieder einheitlich sein und darf nicht höher sein als der Zinssatz
 nach Artikel XX Abschnitt 3 und nicht niedriger als vier Fünftel dieses Zinssatzes. Bei der Festsetzung des Vergütungssatzes hat der Fonds die Gebührensätze nach Artikel V Abschnitt 8 Buchstabe b in Betracht zu ziehen.
@@ -644,8 +615,7 @@ Mitglied wurde, ein Prozentsatz der Quote, der sich errechnet als Summe derjenig
 Mitglieder am Tag des Beginns der Mitgliedschaft des Mitglieds entsprechen, geteilt durch die Summe der am gleichen Tag geltenden Quoten der anderen Mitglieder, zuzüglich
 ii) der Beträge, die das Mitglied seit dem Zeitpunkt, der nach Ziffer i
 zugrunde zu legen ist, in Währung oder Sonderziehungsrechten nach
-Artikel III Abschnitt 3 Buchstabe a an den Fonds gezahlt hat, und
-abzüglich
+Artikel III Abschnitt 3 Buchstabe a an den Fonds gezahlt hat, und abzüglich
 
 Internationaler Währungsfonds
 
@@ -697,9 +667,7 @@ Eine Anpassung der Bestände des Fonds an der Währung eines Mitglieds
 nach diesem Abschnitt erfolgt anlässlich der Verwendung dieser Währung
 bei einer Operation oder Transaktion zwischen dem Fonds und einem anderen Mitglied und zu jedem anderen Zeitpunkt, den der Fonds bestimmen
 oder das Mitglied verlangen kann. Zahlungen des Fonds oder an den Fonds
-im Zusammenhang mit einer Anpassung sind innerhalb einer vom Fonds
-bestimmten angemessenen Frist nach dem Zeitpunkt der Anpassung und zu
-jedem anderen vom Mitglied verlangten Zeitpunkt zu leisten.
+im Zusammenhang mit einer Anpassung sind innerhalb einer vom Fonds bestimmten angemessenen Frist nach dem Zeitpunkt der Anpassung und zu jedem anderen vom Mitglied verlangten Zeitpunkt zu leisten.
 
 Abschnitt 12: Sonstige Operationen und Transaktionen
 a)
@@ -724,19 +692,14 @@ Beschlüsse des Fonds über die Durchführung von Operationen und Transaktionen 
 c)
 
 Der Fonds kann Gold gegen die Währung eines jeden Mitglieds nach Konsultation mit ihm verkaufen, jedoch dürfen die Bestände der Währung eines
-Mitglieds, die der Fonds im Allgemeinen Konto hält, durch den Verkauf
-ohne Zustimmung des Mitglieds nicht das Mass übersteigen, ab welchem
-Gebühren nach Abschnitt 8 Buchstabe b Ziffer ii zu zahlen wären; ferner hat
+Mitglieds, die der Fonds im Allgemeinen Konto hält, durch den Verkauf ohne Zustimmung des Mitglieds nicht das Mass übersteigen, ab welchem Gebühren nach Abschnitt 8 Buchstabe b Ziffer ii zu zahlen wären; ferner hat
 der Fonds auf Verlangen des Mitglieds zum Zeitpunkt des Verkaufs so viel
-der empfangenen Währung in die Währung eines anderen Mitglieds
-umzutauschen, dass ein solcher Anstieg verhindert wird. Dem Umtausch
-einer Währung in die Währung eines anderen Mitglieds geht eine Konsultation mit diesem Mitglied voraus; durch den Umtausch dürfen die Bestände
-des Fonds an der Währung dieses Mitglieds nicht über das Mass hinaus
-erhöht werden, ab welchem Gebühren nach Abschnitt 8 Buchstabe b Ziffer ii
-zu zahlen wären. Der Fonds beschliesst Geschäftsgrundsätze und Verfahren
-für die Umtauschoperationen und trägt dabei den Grundsätzen des
-Abschnitts 7 Buchstabe i Rechnung. Für Verkäufe an ein Mitglied nach dieser Bestimmung gilt ein Preis, der für jede Transaktion auf der Grundlage
-von Marktpreisen vereinbart wird.
+der empfangenen Währung in die Währung eines anderen Mitglieds umzutauschen, dass ein solcher Anstieg verhindert wird. Dem Umtausch einer
+Währung in die Währung eines anderen Mitglieds geht eine Konsultation mit
+diesem Mitglied voraus; durch den Umtausch dürfen die Bestände des Fonds
+an der Währung dieses Mitglieds nicht über das Mass hinaus erhöht werden,
+ab welchem Gebühren nach Abschnitt 8 Buchstabe b Ziffer ii zu zahlen wären. Der Fonds beschliesst Geschäftsgrundsätze und Verfahren für die Umtauschoperationen und trägt dabei den Grundsätzen des Abschnitts 7 Buchstabe i Rechnung. Für Verkäufe an ein Mitglied nach dieser Bestimmung gilt
+ein Preis, der für jede Transaktion auf der Grundlage von Marktpreisen vereinbart wird.
 
 d)
 
@@ -759,8 +722,7 @@ iii hätte ausgeschüttet werden können. Gold, das nach dieser Bestimmung an
 ein Mitglied verkauft werden könnte, dem die Berechtigung zur Inanspruchnahme der allgemeinen Fondsmittel nach Abschnitt 5 entzogen worden ist,
 wird ihm nach Aufhebung dieses Entzugs verkauft, sofern nicht der Fonds
 einen früheren Verkauf beschliesst. Der Verkauf von Gold an ein Mitglied
-nach dem vorliegenden Buchstaben erfolgt gegen seine Währung und zu
-einem Preis, der zum Zeitpunkt des Verkaufs einem Sonderziehungsrecht für
+nach dem vorliegenden Buchstaben erfolgt gegen seine Währung und zu einem Preis, der zum Zeitpunkt des Verkaufs einem Sonderziehungsrecht für
 0,888 671 Gramm Feingold entspricht.
 
 f)
@@ -826,10 +788,9 @@ Das Konto für Sonderverwendungen wird im Fall der Liquidation des Fonds
 geschlossen; mit einer Mehrheit von siebzig Prozent aller Stimmen kann es
 vor der Liquidation des Fonds geschlossen werden. Bei Schliessung des
 Kontos wegen Liquidation des Fonds werden die Vermögenswerte dieses
-Kontos nach Massgabe des Anhangs K verteilt. Bei Schliessung vor der
-Liquidation des Fonds werden vorhandene Vermögenswerte dieses Kontos
-an das Allgemeine Konto zur unmittelbaren Verwendung bei Operationen
-und Transaktionen übertragen. Mit einer Mehrheit von siebzig Prozent aller
+Kontos nach Massgabe des Anhangs K verteilt. Bei Schliessung vor der Liquidation des Fonds werden vorhandene Vermögenswerte dieses Kontos an
+das Allgemeine Konto zur unmittelbaren Verwendung bei Operationen und
+Transaktionen übertragen. Mit einer Mehrheit von siebzig Prozent aller
 Stimmen beschliesst der Fonds Geschäftsbestimmungen für die Verwaltung
 des Kontos für Sonderverwendungen.
 
@@ -851,9 +812,9 @@ Fondsmittel entziehen.
 b)
 
 Dieser Abschnitt ist nicht so auszulegen,
-i) als solle er die Verwendung der allgemeinen Fondsmittel für
-Kapitalübertragungen angemessenen Umfangs verhindern, soweit sie
-für die Ausweitung der Ausfuhr oder im gewöhnlichen Handels-, Bankoder Geschäftsverkehr notwendig sind, oder
+i) als solle er die Verwendung der allgemeinen Fondsmittel für Kapitalübertragungen angemessenen Umfangs verhindern, soweit sie für die
+Ausweitung der Ausfuhr oder im gewöhnlichen Handels-, Bank- oder
+Geschäftsverkehr notwendig sind, oder
 ii) als solle er Kapitalbewegungen beeinträchtigen, die das Mitglied selbst
 finanziert;
 die Mitglieder werden jedoch dafür sorgen, dass solche Kapitalbewegungen
@@ -864,8 +825,7 @@ Ein Mitglied ist berechtigt, zur Deckung von Kapitalübertragungen Käufe in der
 Reservetranche vorzunehmen.
 Abschnitt 3: Kontrolle von Kapitalübertragungen
 Die Mitglieder dürfen die zur Kontrolle internationaler Kapitalbewegungen notwendigen Massnahmen treffen; kein Mitglied darf jedoch diese Kontrollen in einer
-Weise handhaben, dass, abgesehen von den Bestimmungen des Artikels VII
-Abschnitt 3 Buchstabe b und des Artikels XIV Abschnitt 2, Zahlungen für laufende
+Weise handhaben, dass, abgesehen von den Bestimmungen des Artikels VII Abschnitt 3 Buchstabe b und des Artikels XIV Abschnitt 2, Zahlungen für laufende
 
 16
 
@@ -897,15 +857,13 @@ ii)
 
 Er kann von dem Mitglied, falls es Teilnehmer ist, verlangen, dem Fonds
 vorbehaltlich des Artikels XIX Abschnitt 4 seine Währung gegen Sonderziehungsrechte zu verkaufen, die im Allgemeinen Konto gehalten werden.
-Bei der Wiederauffüllung mit Sonderziehungsrechten nimmt der Fonds
-gebührend Rücksicht auf die Designierungsgrundsätze des Artikels XIX
-Abschnitt 5.
+Bei der Wiederauffüllung mit Sonderziehungsrechten nimmt der Fonds gebührend Rücksicht auf die Designierungsgrundsätze des Artikels XIX Abschnitt 5.
 
 Abschnitt 2: Allgemeine Knappheit von Währungen
 Stellt der Fonds fest, dass sich in einer bestimmten Währung eine allgemeine
-Knappheit entwickelt, so kann er die Mitglieder davon unterrichten und einen
-Bericht vorlegen, in dem die Ursachen der Knappheit dargelegt und Empfehlungen
-zu ihrer Behebung enthalten sind. An der Abfassung des Berichts nimmt ein Vertreter des Mitglieds teil, um dessen Währung es sich handelt.
+Knappheit entwickelt, so kann er die Mitglieder davon unterrichten und einen Bericht vorlegen, in dem die Ursachen der Knappheit dargelegt und Empfehlungen zu
+ihrer Behebung enthalten sind. An der Abfassung des Berichts nimmt ein Vertreter
+des Mitglieds teil, um dessen Währung es sich handelt.
 Abschnitt 3: Knappheit der Fondsbestände
 a)
 
@@ -919,17 +877,15 @@ und anderer in Betracht kommender Gesichtspunkte auf. Der Fonds legt ferner übe
 
 b)
 
-Eine förmliche Erklärung nach Buchstabe a gilt für jedes Mitglied als
-Ermächtigung, nach Konsultation mit dem Fonds den freien Devisenverkehr
-in der knappen Währung zeitweilig zu beschränken. Vorbehaltlich des Artikels IV und des Anhangs C hat das Mitglied volle Handlungsfreiheit in der
-17
+Eine förmliche Erklärung nach Buchstabe a gilt für jedes Mitglied als Ermächtigung, nach Konsultation mit dem Fonds den freien Devisenverkehr in
+der knappen Währung zeitweilig zu beschränken. Vorbehaltlich des Artikels
+IV und des Anhangs C hat das Mitglied volle Handlungsfreiheit in der Be17
 
 0.979.1
 
 Wirtschaftliche und technische Zusammenarbeit
 
-Bestimmung der Art dieser Beschränkungen; sie dürfen aber nicht einschneidender sein, als es notwendig ist, um die Nachfrage nach der knappen
-Währung auf die bei dem betreffenden Mitglied vorhandenen oder ihm zufliessenden Mittel zu beschränken, und sie müssen gelockert und beseitigt
+stimmung der Art dieser Beschränkungen; sie dürfen aber nicht einschneidender sein, als es notwendig ist, um die Nachfrage nach der knappen Währung auf die bei dem betreffenden Mitglied vorhandenen oder ihm zufliessenden Mittel zu beschränken, und sie müssen gelockert und beseitigt
 werden, sobald es die Umstände erlauben.
 c)
 
@@ -978,15 +934,13 @@ Internationaler Währungsfonds
 oder Praktiken nach diesem Übereinkommen zulässig oder vom Fonds genehmigt
 sind. Bestehen solche Regelungen und Praktiken zu dem Zeitpunkt, in dem dieses
 Übereinkommen in Kraft tritt, so hat das betreffende Mitglied den Fonds über ihre
-allmähliche Aufhebung zu konsultieren, sofern sie nicht nach Artikel XIV Abschnitt
-2 aufrechterhalten oder eingeführt werden und somit unter die Bestimmungen des
-Abschnitts 3 jenes Artikels fallen.
+allmähliche Aufhebung zu konsultieren, sofern sie nicht nach Artikel XIV Abschnitt 2 aufrechterhalten oder eingeführt werden und somit unter die Bestimmungen
+des Abschnitts 3 jenes Artikels fallen.
 Abschnitt 4: Konvertibilität von Guthaben des Auslands
 a)
 
 Jedes Mitglied hat auf seine Währung lautende Guthaben eines anderen Mitglieds zu kaufen, wenn das Mitglied darum ersucht und dabei geltend macht,
-i) dass die zu kaufenden Guthaben kürzlich aus laufenden Geschäften
-angefallen sind oder
+i) dass die zu kaufenden Guthaben kürzlich aus laufenden Geschäften angefallen sind oder
 ii) dass ihr Umtausch zwecks Zahlungen für laufende Geschäfte erforderlich ist.
 Das kaufende Land hat die Wahl, entweder in Sonderziehungsrechten nach
 Massgabe des Artikels XIX Abschnitt 4 oder in der Währung des ersuchenden Landes zu zahlen.
@@ -999,8 +953,7 @@ ii) wenn die Guthaben aus Geschäften aufgelaufen sind, die vor dem Zeitpunkt ge
 Abschnitt 2 aufrechterhaltenen oder eingeführten Beschränkungen aufgehoben hat;
 iii) wenn die Guthaben entgegen den Devisenvorschriften des Mitglieds
 erworben worden sind, das zum Kauf angefordert wird;
-iv) wenn die Währung des um Ankauf ersuchenden Mitglieds nach Artikel
-VII Abschnitt 3 Buchstabe a für knapp erklärt worden ist oder
+iv) wenn die Währung des um Ankauf ersuchenden Mitglieds nach Artikel VII Abschnitt 3 Buchstabe a für knapp erklärt worden ist oder
 v) wenn das um Ankauf ersuchte Mitglied aus irgendeinem Grund nicht
 berechtigt ist, vom Fonds Währungen anderer Mitglieder gegen seine
 eigene Währung zu kaufen.
@@ -1049,10 +1002,8 @@ blosse Schätzungen tunlichst zu vermeiden.
 c)
 
 Der Fonds kann mit den Mitgliedern Vereinbarungen über die Erteilung weiterer Informationen treffen. Er hat die Aufgabe einer Zentralstelle für die
-Sammlung und den Austausch von Informationen über Währungs- und
-Finanzprobleme und erleichtert auf diese Weise die Durchführung von
-Untersuchungen zur Unterstützung der Mitglieder bei der Verfolgung einer
-die Ziele des Fonds fördernden Politik.
+Sammlung und den Austausch von Informationen über Währungs- und Finanzprobleme und erleichtert auf diese Weise die Durchführung von Untersuchungen zur Unterstützung der Mitglieder bei der Verfolgung einer die
+Ziele des Fonds fördernden Politik.
 
 Abschnitt 6: Konsultation zwischen Mitgliedern über bestehende internationale
 Übereinkünfte
@@ -1060,8 +1011,7 @@ Ist ein Mitglied nach diesem Übereinkommen unter den darin genannten besonderen
 oder vorübergehenden Umständen berechtigt, Devisenbeschränkungen aufrechtzuerhalten oder einzuführen, und bestehen zwischen Mitgliedern andere Verpflichtungen, die vor diesem Übereinkommen eingegangen wurden und mit der Anwendung
 solcher Beschränkungen im Widerspruch stehen, so haben die durch solche Verpflichtungen gebundenen Vertragsparteien einander mit dem Ziel zu konsultieren, in
 beiderseitigem Einvernehmen die notwendigen Anpassungen vorzunehmen. Artikel
-VII Abschnitt 5 wird von den Bestimmungen des vorliegenden Artikels nicht
-berührt.
+VII Abschnitt 5 wird von den Bestimmungen des vorliegenden Artikels nicht berührt.
 
 20
 
@@ -1133,10 +1083,8 @@ Abschnitt 9: Befreiung von der Besteuerung
 a)
 
 Der Fonds, seine Vermögenswerte und Einkünfte sowie seine nach diesem
-Übereinkommen zugelassenen Operationen und Transaktionen sind von
-jeder Besteuerung und von allen Zollabgaben befreit. Der Fonds ist ferner
-von der Verpflichtung zur Einziehung oder Entrichtung von Steuern oder
-sonstigen Abgaben jeder Art befreit.
+Übereinkommen zugelassenen Operationen und Transaktionen sind von jeder Besteuerung und von allen Zollabgaben befreit. Der Fonds ist ferner von
+der Verpflichtung zur Einziehung oder Entrichtung von Steuern oder sonstigen Abgaben jeder Art befreit.
 
 b)
 
@@ -1154,8 +1102,7 @@ i) welche diese Schuldverschreibungen oder Wertpapiere lediglich auf
 Grund ihrer Herkunft benachteiligen oder
 ii) wenn der einzige Anknüpfungspunkt bezüglich der Zuständigkeit für
 eine solche Besteuerung im Ort liegt, an dem sie ausgegeben, zahlbar
-gestellt oder bezahlt werden, oder in der Währung, in der dies
-geschieht, oder im Ort, an dem der Fonds ein Büro oder eine Geschäftsstelle unterhält.
+gestellt oder bezahlt werden, oder in der Währung, in der dies geschieht, oder im Ort, an dem der Fonds ein Büro oder eine Geschäftsstelle unterhält.
 
 Abschnitt 10: Anwendung des Artikels
 Jedes Mitglied trifft diejenigen Massnahmen, die in seinen Hoheitsgebieten erforderlich sind, um entsprechend seinen eigenen Rechtsvorschriften den in diesem Artikel
@@ -1194,8 +1141,8 @@ mit einem Nichtmitglied oder mit Personen in den Hoheitsgebieten eines
 Nichtmitglieds nicht bei der Anwendung von Praktiken zusammenzuarbeiten, die den Bestimmungen dieses Übereinkommens oder den Zielen des
 Fonds zuwiderlaufen würden, und
 
-iii) mit dem Fonds in der Absicht zusammenzuarbeiten, in seinen Hoheitsgebieten geeignete Massnahmen zu treffen, um Transaktionen mit Nichtmitgliedern oder mit Personen in deren Hoheitsgebieten zu verhindern, die den
-Bestimmungen dieses Übereinkommens oder den Zielen des Fonds zuwiderlaufen würden.
+iii) mit dem Fonds in der Absicht zusammenzuarbeiten, in seinen Hoheitsgebieten geeignete Massnahmen zu treffen, um Transaktionen mit Nichtmitgliedern oder mit Personen in deren Hoheitsgebieten zu verhindern, die den Bestimmungen dieses Übereinkommens oder den Zielen des Fonds
+zuwiderlaufen würden.
 Abschnitt 2: Beschränkung von Transaktionen mit Nichtmitgliedländern
 Das Recht eines Mitglieds, Devisengeschäfte mit Nichtmitgliedern oder mit Personen in deren Hoheitsgebieten Beschränkungen zu unterwerfen, wird durch dieses
 Übereinkommen nicht berührt, sofern nicht solche Beschränkungen nach Ansicht
@@ -1207,8 +1154,7 @@ Organisation und Geschäftsführung
 
 Abschnitt 1: Aufbau des Fonds
 Der Fonds hat einen Gouverneursrat, ein Exekutivdirektorium, einen Geschäftsführenden Direktor und Personal sowie, falls der Gouverneursrat mit einer Mehrheit
-von fünfundachtzig Prozent aller Stimmen die Anwendung des Anhangs D
-beschliesst, einen Rat auf Ministerebene.
+von fünfundachtzig Prozent aller Stimmen die Anwendung des Anhangs D beschliesst, einen Rat auf Ministerebene.
 
 23
 
@@ -1220,8 +1166,7 @@ Abschnitt 2: Gouverneursrat
 a)
 
 Alle Befugnisse aus diesem Übereinkommen, die weder dem Gouverneursrat noch dem Exekutivdirektorium oder dem Geschäftsführenden Direktor
-unmittelbar übertragen sind, liegen beim Gouverneursrat. Der Gouverneursrat besteht aus je einem Gouverneur und je einem Stellvertreter, die von
-jedem Mitglied in einer von ihm bestimmten Weise bestellt werden. Jeder
+unmittelbar übertragen sind, liegen beim Gouverneursrat. Der Gouverneursrat besteht aus je einem Gouverneur und je einem Stellvertreter, die von jedem Mitglied in einer von ihm bestimmten Weise bestellt werden. Jeder
 Gouverneur und jeder Stellvertreter übt sein Amt bis zu einer Neubestellung
 aus. Ein Stellvertreter darf nur bei Abwesenheit des Vertretenen mitstimmen. Der Gouverneursrat wählt einen der Gouverneure zum Vorsitzenden.
 
@@ -1272,8 +1217,7 @@ Direktors und die Einzelheiten seines Dienstvertrags fest.
 j)
 
 Der Gouverneursrat und das Exekutivdirektorium können Ausschüsse einsetzen, wie sie es für ratsam halten. Die Besetzung der Ausschüsse braucht
-nicht auf Gouverneure oder Exekutivdirektoren oder deren Stellvertreter
-beschränkt zu sein.
+nicht auf Gouverneure oder Exekutivdirektoren oder deren Stellvertreter beschränkt zu sein.
 
 Abschnitt 3: Exekutivdirektorium
 a)
@@ -1289,8 +1233,7 @@ b)
 
 0.979.1
 
-Das Exekutivdirektorium setzt sich aus den Exekutivdirektoren und dem
-Geschäftsführenden Direktor als Vorsitzendem zusammen. Von den Exekutivdirektoren werden
+Das Exekutivdirektorium setzt sich aus den Exekutivdirektoren und dem Geschäftsführenden Direktor als Vorsitzendem zusammen. Von den Exekutivdirektoren werden
 i) fünf von den fünf Mitgliedern mit den grössten Quoten ernannt und
 ii) fünfzehn von den anderen Mitgliedern gewählt.
 Bei jeder ordentlichen Wahl von Exekutivdirektoren kann der Gouverneursrat mit einer Mehrheit von fünfundachtzig Prozent aller Stimmen die unter
@@ -1303,10 +1246,11 @@ Verminderung die wirksame Erfüllung der Aufgaben des Exekutivdirektoriums oder 
 
 c)
 
-Gehören bei der zweiten ordentlichen Wahl von Exekutivdirektoren und
-danach zu den nach Buchstabe b Ziffer i zur Ernennung von Exekutivdirektoren berechtigten Mitgliedern nicht die beiden Mitglieder, deren Währungen in den Fondsbeständen des Allgemeinen Kontos im Durchschnitt der
-beiden vorangegangenen Jahre um die grössten absoluten Beträge – ausgedrückt in Sonderziehungsrechten – unter ihren Quoten lagen, so kann je nach
-Lage des Falles jedes oder eines der beiden Mitglieder einen Exekutivdirektor ernennen.
+Gehören bei der zweiten ordentlichen Wahl von Exekutivdirektoren und danach zu den nach Buchstabe b Ziffer i zur Ernennung von Exekutivdirektoren berechtigten Mitgliedern nicht die beiden Mitglieder, deren Währungen
+in den Fondsbeständen des Allgemeinen Kontos im Durchschnitt der beiden
+vorangegangenen Jahre um die grössten absoluten Beträge – ausgedrückt in
+Sonderziehungsrechten – unter ihren Quoten lagen, so kann je nach Lage des
+Falles jedes oder eines der beiden Mitglieder einen Exekutivdirektor ernennen.
 
 d)
 
@@ -1322,8 +1266,7 @@ sie ernennen, anwesend, so können die Stellvertreter an Sitzungen teilnehmen; s
 
 f)
 
-Die Exekutivdirektoren bleiben so lange im Amt, bis ihre Nachfolger
-ernannt oder gewählt sind. Wird das Amt eines gewählten Exekutivdirektors
+Die Exekutivdirektoren bleiben so lange im Amt, bis ihre Nachfolger ernannt oder gewählt sind. Wird das Amt eines gewählten Exekutivdirektors
 früher als neunzig Tage vor dem Ende seiner Amtszeit frei, so wird für die
 restliche Amtszeit von den Mitgliedern, die den früheren Exekutivdirektor
 gewählt haben, ein anderer Exekutivdirektor gewählt. Für die Wahl ist die
@@ -1354,14 +1297,11 @@ i)
 
 i)
 
-Jeder ernannte Exekutivdirektor ist berechtigt, so viele Stimmen
-abzugeben, wie dem Mitglied, das ihn ernannt hat, nach Abschnitt 5
-zugeteilt sind.
+Jeder ernannte Exekutivdirektor ist berechtigt, so viele Stimmen abzugeben, wie dem Mitglied, das ihn ernannt hat, nach Abschnitt 5 zugeteilt sind.
 ii) Wurden die Stimmen, die einem Mitglied zugeteilt sind, das nach
-Buchstabe c einen Exekutivdirektor ernennt, als Folge der letzten
-ordentlichen Wahl von Exekutivdirektoren von einem Exekutivdirektor
-zusammen mit den anderen Mitgliedern zugeteilten Stimmen abgegeben, so kann das Mitglied mit jedem anderen dieser Mitglieder vereinbaren, dass die diesem zugeteilte Anzahl von Stimmen von dem
-ernannten Exekutivdirektor abgegeben wird. Ein Mitglied, das eine solche Vereinbarung trifft, nimmt an der Wahl der Exekutivdirektoren
+Buchstabe c einen Exekutivdirektor ernennt, als Folge der letzten ordentlichen Wahl von Exekutivdirektoren von einem Exekutivdirektor
+zusammen mit den anderen Mitgliedern zugeteilten Stimmen abgegeben, so kann das Mitglied mit jedem anderen dieser Mitglieder vereinbaren, dass die diesem zugeteilte Anzahl von Stimmen von dem ernannten Exekutivdirektor abgegeben wird. Ein Mitglied, das eine
+solche Vereinbarung trifft, nimmt an der Wahl der Exekutivdirektoren
 nicht teil.
 iii) Jeder gewählte Exekutivdirektor ist zur Abgabe derjenigen Anzahl von
 Stimmen berechtigt, mit der er gewählt wurde.
@@ -1377,8 +1317,7 @@ stattgefunden hat, derjenige Exekutivdirektor, an dessen Wahl sich das
 Mitglied vor der Aussetzung beteiligt hatte, oder sein nach Abschnitt 3
 Buchstabe c Ziffer i von Anhang L oder nach vorstehendem Buchstaben f gewählter Nachfolger berechtigt ist, die dem Mitglied zugeteilten
 Stimmen abzugeben. Das Mitglied wird hierbei so gestellt, als ob es
-sich an der Wahl desjenigen Exekutivdirektors beteiligt hätte, der
-berechtigt ist, die dem Mitglied zugeteilten Stimmen abzugeben.
+sich an der Wahl desjenigen Exekutivdirektors beteiligt hätte, der berechtigt ist, die dem Mitglied zugeteilten Stimmen abzugeben.
 
 j)
 
@@ -1398,11 +1337,11 @@ Internationaler Währungsfonds
 Abschnitt 4: Geschäftsführender Direktor und Personal
 a)
 
-Das Exekutivdirektorium wählt einen Geschäftsführenden Direktor, der
-weder Gouverneur noch Exekutivdirektor sein darf. Der Geschäftsführende
-Direktor ist Vorsitzender des Exekutivdirektoriums, hat aber kein Stimmrecht ausser einer entscheidenden Stimme bei Stimmengleichheit. Er kann an
-den Sitzungen des Gouverneursrats teilnehmen, hat aber bei solchen Sitzungen kein Stimmrecht. Der Geschäftsführende Direktor verliert sein Amt,
-wenn das Exekutivdirektorium dies beschliesst.
+Das Exekutivdirektorium wählt einen Geschäftsführenden Direktor, der weder Gouverneur noch Exekutivdirektor sein darf. Der Geschäftsführende Direktor ist Vorsitzender des Exekutivdirektoriums, hat aber kein Stimmrecht
+ausser einer entscheidenden Stimme bei Stimmengleichheit. Er kann an den
+Sitzungen des Gouverneursrats teilnehmen, hat aber bei solchen Sitzungen
+kein Stimmrecht. Der Geschäftsführende Direktor verliert sein Amt, wenn
+das Exekutivdirektorium dies beschliesst.
 
 b)
 
@@ -1429,13 +1368,11 @@ Jedes Mitglied hat zweihundertfünfzig Stimmen und eine zusätzliche Stimme für
 
 b)
 
-In Fällen, in denen nach Artikel V Abschnitt 4 oder 5 eine Abstimmung
-erforderlich ist, wird die Anzahl der Stimmen, auf die jedes Mitglied nach
+In Fällen, in denen nach Artikel V Abschnitt 4 oder 5 eine Abstimmung erforderlich ist, wird die Anzahl der Stimmen, auf die jedes Mitglied nach
 Buchstabe a Anspruch hat, so geändert, dass sie
 i) für jeden Betrag seiner Währung im Gegenwert von vierhunderttausend
 Sonderziehungsrechten, der bis zum Zeitpunkt der Abstimmung netto
-aus den allgemeinen Fondsmitteln verkauft wurde, um eine Stimme
-erhöht wird oder
+aus den allgemeinen Fondsmitteln verkauft wurde, um eine Stimme erhöht wird oder
 ii) für jeden von ihm vor dem Zeitpunkt der Abstimmung nach Artikel V
 Abschnitt 3 Buchstaben b und f netto gekauften Betrag im Gegenwert
 von vierhunderttausend Sonderziehungsrechten um eine Stimme vermindert wird,
@@ -1456,8 +1393,7 @@ Abschnitt 6: Rücklagen, Verteilung des Nettoeinkommens und Anlagen
 
 a)
 
-Der Fonds bestimmt jährlich, welcher Teil seines Nettoeinkommens der allgemeinen Rücklage oder der Sonderrücklage zugeführt und welcher Teil
-gegebenenfalls verteilt wird.
+Der Fonds bestimmt jährlich, welcher Teil seines Nettoeinkommens der allgemeinen Rücklage oder der Sonderrücklage zugeführt und welcher Teil gegebenenfalls verteilt wird.
 
 b)
 
@@ -1486,8 +1422,7 @@ f)
 i)
 
 Für die Zwecke dieses Buchstabens kann der Fonds ein Anlagekonto
-einrichten. Die Vermögenswerte des Anlagekontos werden von den
-übrigen Konten der Allgemeinen Abteilung getrennt gehalten.
+einrichten. Die Vermögenswerte des Anlagekontos werden von den übrigen Konten der Allgemeinen Abteilung getrennt gehalten.
 ii) Der Fonds kann beschliessen, einen Teil der Erlöse aus dem Verkauf
 von Gold nach Artikel V Abschnitt 12 Buchstabe g an das Anlagekonto
 zu übertragen; mit einer Mehrheit von siebzig Prozent aller Stimmen
@@ -1503,8 +1438,7 @@ Währung lauten.
 iv) Der Ertrag aus Anlagen kann im Einklang mit diesem Buchstaben angelegt werden. Nicht angelegte Erträge werden im Anlagekonto gehalten
 oder können zur Bestreitung der Kosten verwendet werden, die bei den
 Geschäften des Fonds entstehen.
-v) Der Fonds kann die im Anlagekonto gehaltenen Beträge in der Währung eines Mitglieds dazu verwenden, diejenigen Währungen zu
-beschaffen, die gebraucht werden, um die bei den Geschäften des Fonds
+v) Der Fonds kann die im Anlagekonto gehaltenen Beträge in der Währung eines Mitglieds dazu verwenden, diejenigen Währungen zu beschaffen, die gebraucht werden, um die bei den Geschäften des Fonds
 entstehenden Kosten zu bestreiten.
 vi) Das Anlagekonto wird im Fall der Liquidation des Fonds geschlossen;
 mit einer Mehrheit von siebzig Prozent aller Stimmen kann das Konto
@@ -1514,8 +1448,8 @@ Internationaler Währungsfonds
 0.979.1
 
 bereits vor der Liquidation des Fonds geschlossen oder der Umfang der
-Anlagen vermindert werden. Mit einer Mehrheit von siebzig Prozent
-aller Stimmen beschliesst der Fonds Geschäftsbestimmungen zur Verwaltung des Anlagekontos, die mit den Ziffern vii, viii und ix in Einklang stehen müssen.
+Anlagen vermindert werden. Mit einer Mehrheit von siebzig Prozent aller Stimmen beschliesst der Fonds Geschäftsbestimmungen zur Verwaltung des Anlagekontos, die mit den Ziffern vii, viii und ix in Einklang
+stehen müssen.
 vii) Bei Schliessung des Anlagekontos wegen Liquidation des Fonds werden die Vermögenswerte dieses Kontos nach Anhang K mit der Massgabe verteilt, dass derjenige Teil der Vermögenswerte, der dem Anteil
 der nach Artikel V Abschnitt 12 Buchstabe g an dieses Konto übertragenen Vermögenswerte an dem Gesamtbetrag der an dieses Konto
 übertragenen Vermögenswerte entspricht, als Vermögenswert des Kontos für Sonderverwendungen angesehen und nach Anhang K Absatz 2
@@ -1528,8 +1462,7 @@ die verbleibenden Vermögenswerte des Anlagekontos werden an das
 Allgemeine Konto zur sofortigen Verwendung bei Operationen und
 Transaktionen übertragen.
 ix) Vermindert der Fonds den angelegten Betrag, so wird derjenige Teil der
-Verminderung, der dem Anteil der nach Artikel V Abschnitt 12 Buchstabe g an das Anlagekonto übertragenen Vermögenswerte an dem
-Gesamtbetrag der an dieses Konto übertragenen Vermögenswerte entspricht, an das Konto für Sonderverwendungen übertragen, falls dieses
+Verminderung, der dem Anteil der nach Artikel V Abschnitt 12 Buchstabe g an das Anlagekonto übertragenen Vermögenswerte an dem Gesamtbetrag der an dieses Konto übertragenen Vermögenswerte entspricht, an das Konto für Sonderverwendungen übertragen, falls dieses
 nicht bereits geschlossen wurde; der Rest der Verminderung wird an
 das Allgemeine Konto zur sofortigen Verwendung bei Operationen und
 Transaktionen übertragen.
@@ -1609,14 +1542,14 @@ Abschnitt 2: Devisenbeschränkungen
 Ungeachtet anderer Artikel dieses Übereinkommens darf ein Mitglied, das den
 Fonds von seiner Absicht unterrichtet hat, von den Übergangsregelungen nach dieser
 Bestimmung Gebrauch zu machen, diejenigen Zahlungs- und Überweisungsbeschränkungen für laufende internationale Transaktionen aufrechterhalten und
-wechselnden Umständen anpassen, die zum Zeitpunkt seines Beitritts in Kraft
-waren. In ihrer Devisenpolitik haben die Mitglieder jedoch ständig die Ziele des
-Fonds im Auge zu behalten und, sobald es die Umstände erlauben, alle möglichen
-Massnahmen zu treffen, um mit anderen Mitgliedern Handels- und Finanzvereinbarungen zur Erleichterung des internationalen Zahlungsverkehrs und zur Förderung
-eines stabilen Wechselkurssystems auszuarbeiten. Insbesondere haben die Mitglieder die nach diesem Abschnitt aufrechterhaltenen Beschränkungen aufzuheben,
-sobald sie davon überzeugt sind, dass sie auch ohne diese Beschränkungen in der
-Lage sein werden, ihre Zahlungsbilanz derart auszugleichen, dass sie ihre Zugriffsmöglichkeiten auf die allgemeinen Fondsmittel nicht übermässig stark in Anspruch
-nehmen müssen.
+wechselnden Umständen anpassen, die zum Zeitpunkt seines Beitritts in Kraft waren. In ihrer Devisenpolitik haben die Mitglieder jedoch ständig die Ziele des Fonds
+im Auge zu behalten und, sobald es die Umstände erlauben, alle möglichen Massnahmen zu treffen, um mit anderen Mitgliedern Handels- und Finanzvereinbarungen
+zur Erleichterung des internationalen Zahlungsverkehrs und zur Förderung eines
+stabilen Wechselkurssystems auszuarbeiten. Insbesondere haben die Mitglieder die
+nach diesem Abschnitt aufrechterhaltenen Beschränkungen aufzuheben, sobald sie
+davon überzeugt sind, dass sie auch ohne diese Beschränkungen in der Lage sein
+werden, ihre Zahlungsbilanz derart auszugleichen, dass sie ihre Zugriffsmöglichkeiten auf die allgemeinen Fondsmittel nicht übermässig stark in Anspruch nehmen
+müssen.
 Abschnitt 3: Massnahmen des Fonds in Bezug auf Beschränkungen
 Der Fonds erstattet Jahresberichte über die nach Abschnitt 2 geltenden Beschränkungen. Ein Mitglied, das noch Beschränkungen beibehält, die mit Artikel VIII
 Abschnitt 2, 3 oder 4 unvereinbar sind, konsultiert alljährlich den Fonds über deren
@@ -1632,22 +1565,35 @@ Art. XV
 
 Sonderziehungsrechte
 
-Abschnitt 1: Befugnis zur Zuteilung von Sonderziehungsrechten
-Der Fonds ist befugt, den Mitgliedern, die Teilnehmer der Sonderziehungsrechts-Abteilung sind, Sonderziehungsrechte zuzuteilen, um im Bedarfsfall die
-bestehenden Währungsreserven ergänzen zu können.
+Abschnitt 1:4 Befugnis zur Zuteilung von Sonderziehungsrechten
+
+4
+
+a)
+
+Der Fonds ist befugt, den Mitgliedern, die Teilnehmer der Sonderziehungsrechts-Abteilung sind, Sonderziehungsrechte gemäss den Bestimmungen des
+Artikels XVIII zuzuteilen, um im Bedarfsfall die bestehenden Währungsreserven ergänzen zu können.
+
+b)
+
+Zusätzlich teilt der Fonds den Mitgliedern, die Teilnehmer der Sonderziehungsrechts-Abteilung sind, Sonderziehungsrechte gemäss den Bestimmungen des Anhangs M zu.
+
+Fassung gemäss Ziff. 1 des Beschlusses des Gouverneursrats vom 23. Sept. 1997, in Kraft
+getreten für die Schweiz am 10. Aug. 2009 (AS 2012 3619).
+
+31
+
+0.979.1
+
+Wirtschaftliche und technische Zusammenarbeit
+
 Abschnitt 2: Bewertung des Sonderziehungsrechts
 Die Methode der Bewertung des Sonderziehungsrechts wird vom Fonds mit einer
 Mehrheit von siebzig Prozent aller Stimmen mit der Massgabe festgelegt, dass für
 eine Änderung der Bewertungsgrundsätze oder eine grundlegende Änderung in der
 Anwendung der geltenden Grundsätze eine Mehrheit von fünfundachtzig Prozent
 aller Stimmen erforderlich ist.
-
-31
-
-0.979.1
 Art. XVI
-
-Wirtschaftliche und technische Zusammenarbeit
 
 Allgemeine Abteilung und Sonderziehungsrechts-Abteilung
 
@@ -1682,17 +1628,16 @@ Teilnehmer und sonstige Inhaber von Sonderziehungsrechten
 Abschnitt 1: Teilnehmer
 Jedes Mitglied des Fonds, das beim Fonds eine Urkunde des Inhalts hinterlegt, dass
 es nach seinem Recht alle Pflichten eines Teilnehmers der Sonderziehungsrechts-Abteilung übernimmt und dass es alle erforderlichen Schritte unternommen
-hat, um alle diese Pflichten erfüllen zu können, wird zum Zeitpunkt der Hinterlegung der Urkunde Teilnehmer der Sonderziehungsrechts-Abteilung; ein Mitglied
-wird jedoch erst dann Teilnehmer, wenn die Bestimmungen dieses Übereinkommens, die sich ausschliesslich auf die Sonderziehungsrechts-Abteilung beziehen, in
-Kraft getreten sind und wenn Mitglieder mit mindestens fünfundsiebzig Prozent der
-gesamten Quoten Urkunden nach diesem Abschnitt hinterlegt haben.
-
 32
 
 Internationaler Währungsfonds
 
 0.979.1
 
+hat, um alle diese Pflichten erfüllen zu können, wird zum Zeitpunkt der Hinterlegung der Urkunde Teilnehmer der Sonderziehungsrechts-Abteilung; ein Mitglied
+wird jedoch erst dann Teilnehmer, wenn die Bestimmungen dieses Übereinkommens, die sich ausschliesslich auf die Sonderziehungsrechts-Abteilung beziehen, in
+Kraft getreten sind und wenn Mitglieder mit mindestens fünfundsiebzig Prozent der
+gesamten Quoten Urkunden nach diesem Abschnitt hinterlegt haben.
 Abschnitt 2: Der Fonds als Inhaber
 Der Fonds kann Sonderziehungsrechte im Allgemeinen Konto halten und sie bei
 solchen Operationen und Transaktionen des Allgemeinen Kontos entgegennehmen
@@ -1731,27 +1676,25 @@ Beim ersten Beschluss über die Zuteilung von Sonderziehungsrechten sind
 als besondere Erwägungen in Betracht zu ziehen, dass nach gemeinsamer
 Beurteilung ein weltweiter Bedarf nach Ergänzung der Währungsreserven
 besteht, dass ein besseres Gleichgewicht der Zahlungsbilanzen erreicht ist
-und dass ein besseres Funktionieren des Anpassungsprozesses in der
-Zukunft wahrscheinlich ist.
-
-Abschnitt 2: Zuteilung und Einziehung
-a)
-
-Beschlüsse des Fonds, Sonderziehungsrechte zuzuteilen oder einzuziehen,
-werden für aufeinander folgende Basisperioden von fünf Jahren gefasst. Die
-erste Basisperiode beginnt zum Zeitpunkt des ersten Beschlusses über die
-Zuteilung von Sonderziehungsrechten oder zu einem in diesem Beschluss
-
+und dass ein besseres Funktionieren des Anpassungsprozesses in der Zukunft wahrscheinlich ist.
 33
 
 0.979.1
 
 Wirtschaftliche und technische Zusammenarbeit
 
-festgesetzten späteren Zeitpunkt. Zuteilungen oder Einziehungen erfolgen in
-jährlichen Abständen.
+Abschnitt 2: Zuteilung und Einziehung
 
 34
+
+a)
+
+Beschlüsse des Fonds, Sonderziehungsrechte zuzuteilen oder einzuziehen,
+werden für aufeinander folgende Basisperioden von fünf Jahren gefasst. Die
+erste Basisperiode beginnt zum Zeitpunkt des ersten Beschlusses über die
+Zuteilung von Sonderziehungsrechten oder zu einem in diesem Beschluss
+festgesetzten späteren Zeitpunkt. Zuteilungen oder Einziehungen erfolgen in
+jährlichen Abständen.
 
 b)
 
@@ -1764,8 +1707,7 @@ c)
 Ungeachtet der Buchstaben a und b kann der Fonds in seinem Beschluss für
 eine Basisperiode bestimmen,
 i) dass die Basisperiode eine andere Dauer als fünf Jahre hat;
-ii) dass die Zuteilungen oder Einziehungen in anderen als jährlichen
-Abständen erfolgen oder
+ii) dass die Zuteilungen oder Einziehungen in anderen als jährlichen Abständen erfolgen oder
 iii) dass den Zuteilungen oder Einziehungen die Quoten oder kumulativen
 Nettozuteilungen zu anderen Zeitpunkten als denjenigen der Zuteilungs- oder Einziehungsbeschlüsse zugrunde gelegt werden.
 
@@ -1787,21 +1729,20 @@ gestimmt und
 ii) der Teilnehmer hat dem Fonds gegenüber vor der ersten Zuteilung von
 Sonderziehungsrechten nach diesem Beschluss schriftlich mitgeteilt,
 dass er keine Sonderziehungsrechte nach diesem Beschluss zugeteilt
-erhalten möchte. Auf Ersuchen eines Teilnehmers kann der Fonds
-beschliessen, die Wirkung dieser Mitteilung für diejenigen Zuteilungen
+erhalten möchte. Auf Ersuchen eines Teilnehmers kann der Fonds beschliessen, die Wirkung dieser Mitteilung für diejenigen Zuteilungen
 von Sonderziehungsrechten aufzuheben, die nach dem Aufhebungsbeschluss erfolgen.
 
 f)
 
 Ist zum Zeitpunkt der Fälligkeit einer Einziehung der Bestand eines Teilnehmers an Sonderziehungsrechten kleiner als sein Anteil an den einzuziehenden Sonderziehungsrechten, so beseitigt der Teilnehmer seinen Fehlbetrag, so schnell es seine Brutto-Reservesituation erlaubt, und bleibt zu
-diesem Zweck in Konsultation mit dem Fonds. Sonderziehungsrechte, die
-der Teilnehmer nach dem Zeitpunkt der Fälligkeit einer Einziehung erwirbt,
-werden auf seinen Fehlbetrag angerechnet und eingezogen.
 
 Internationaler Währungsfonds
 
 0.979.1
 
+diesem Zweck in Konsultation mit dem Fonds. Sonderziehungsrechte, die
+der Teilnehmer nach dem Zeitpunkt der Fälligkeit einer Einziehung erwirbt,
+werden auf seinen Fehlbetrag angerechnet und eingezogen.
 Abschnitt 3: Unerwartete wichtige Entwicklungen
 Der Fonds kann jederzeit die Sätze oder die Abstände der Zuteilungen oder Einziehungen für den Rest einer Basisperiode oder die Dauer einer Basisperiode ändern
 oder eine neue Basisperiode beginnen, wenn er es wegen unerwarteter wichtiger
@@ -1810,8 +1751,7 @@ Abschnitt 4: Beschlüsse über Zuteilungen und Einziehungen
 a)
 
 Beschlüsse nach Abschnitt 2 Buchstaben a, b und c oder Abschnitt 3 fasst
-der Gouverneursrat auf Grund von Vorschlägen des Geschäftsführenden
-Direktors, denen das Exekutivdirektorium zugestimmt hat.
+der Gouverneursrat auf Grund von Vorschlägen des Geschäftsführenden Direktors, denen das Exekutivdirektorium zugestimmt hat.
 
 b)
 
@@ -1826,8 +1766,7 @@ c)
 
 Der Geschäftsführende Direktor unterbreitet Vorschläge
 i) spätestens sechs Monate vor Ablauf einer jeden Basisperiode;
-ii) sofern für eine Basisperiode kein Zuteilungs- oder Einziehungsbeschluss gefasst worden ist, wann immer er überzeugt ist, dass die
-Bestimmungen des Buchstabens b erfüllt sind;
+ii) sofern für eine Basisperiode kein Zuteilungs- oder Einziehungsbeschluss gefasst worden ist, wann immer er überzeugt ist, dass die Bestimmungen des Buchstabens b erfüllt sind;
 iii) wenn er es nach Abschnitt 3 für erwünscht hält, die Sätze oder Abstände von Zuteilungen oder Einziehungen oder die Dauer einer Basisperiode zu ändern oder eine neue Basisperiode zu beginnen, oder
 iv) innerhalb von sechs Monaten nach einer Aufforderung durch den Gouverneursrat oder das Exekutivdirektorium;
 stellt jedoch der Geschäftsführende Direktor in den Fällen der Ziffern i, iii
@@ -1912,9 +1851,7 @@ Internationaler Währungsfonds
 entsprechenden Währungsbetrags von einem nach Abschnitt 5 designierten
 Teilnehmer verwendet und dadurch eine Rekonstitution nach Abschnitt 6
 Buchstabe a durch den anderen Teilnehmer fördert, einen Fehlbetrag bei
-dem anderen Teilnehmer verhindert oder ihn vermindert oder die Folgen
-einer Nichterfüllung der Erwartung nach Buchstabe a durch den anderen
-Teilnehmer aufhebt.
+dem anderen Teilnehmer verhindert oder ihn vermindert oder die Folgen einer Nichterfüllung der Erwartung nach Buchstabe a durch den anderen Teilnehmer aufhebt.
 Abschnitt 4: Verpflichtung, Währungsbeträge zur Verfügung zu stellen
 a)
 
@@ -1927,8 +1864,8 @@ Fonds etwa vereinbarte höhere Grenze nicht überschreiten.
 
 b)
 
-Ein Teilnehmer darf über diese obligatorische Annahmegrenze oder über
-eine etwa vereinbarte höhere Grenze hinaus Währungsbeträge zur Verfügung stellen.
+Ein Teilnehmer darf über diese obligatorische Annahmegrenze oder über eine etwa vereinbarte höhere Grenze hinaus Währungsbeträge zur Verfügung
+stellen.
 
 Abschnitt 5: Designierung von Teilnehmern zur Abgabe von Währungsbeträgen
 a)
@@ -1960,16 +1897,14 @@ c)
 
 Wirtschaftliche und technische Zusammenarbeit
 
-Die Designierungsregeln können jederzeit überprüft werden; erforderlichenfalls werden neue Regeln beschlossen. Werden keine neuen Regeln
-beschlossen, so gelten die zur Zeit der Überprüfung geltenden Regeln fort.
+Die Designierungsregeln können jederzeit überprüft werden; erforderlichenfalls werden neue Regeln beschlossen. Werden keine neuen Regeln beschlossen, so gelten die zur Zeit der Überprüfung geltenden Regeln fort.
 
 Abschnitt 6: Rekonstitution
 a)
 
 Teilnehmer, die ihre Sonderziehungsrechte verwenden, haben ihre Bestände
 an Sonderziehungsrechten nach den Rekonstitutionsregeln des Anhangs G
-oder nach sonstigen Regeln zu rekonstituieren, die nach Buchstabe b
-beschlossen werden können.
+oder nach sonstigen Regeln zu rekonstituieren, die nach Buchstabe b beschlossen werden können.
 
 b)
 
@@ -2049,33 +1984,30 @@ Die Allgemeine Abteilung und die Sonderziehungsrechts-Abteilung sind
 nach Artikel XII vorbehaltlich folgender Bestimmungen zu verwalten:
 i) Soweit Versammlungen oder Beschlüsse des Gouverneursrats ausschliesslich Angelegenheiten der Sonderziehungsrechts-Abteilung
 betreffen, werden zum Zweck der Einberufung von Versammlungen
-und der Feststellung der Beschlussfähigkeit oder der für einen
-Beschluss erforderlichen Mehrheit nur Anträge oder die Anwesenheit
-und die Stimmen derjenigen Gouverneure berücksichtigt, die von Mitgliedern ernannt sind, welche Teilnehmer sind.
+und der Feststellung der Beschlussfähigkeit oder der für einen Beschluss erforderlichen Mehrheit nur Anträge oder die Anwesenheit und
+die Stimmen derjenigen Gouverneure berücksichtigt, die von Mitgliedern ernannt sind, welche Teilnehmer sind.
 ii) Soweit Beschlüsse des Exekutivdirektoriums ausschliesslich Angelegenheiten der Sonderziehungsrechts-Abteilung betreffen, sind nur diejenigen Exekutivdirektoren stimmberechtigt, die von mindestens einem
 Mitglied ernannt oder gewählt worden sind, das Teilnehmer ist. Jeder
 dieser Exekutivdirektoren hat so viele Stimmen wie das Mitglied, das
 Teilnehmer ist und ihn ernannt hat, oder wie die Mitglieder, die Teilnehmer sind und mit deren Stimmen er gewählt wurde. Bei der Feststellung der Beschlussfähigkeit oder der für einen Beschluss erforderlichen
-Mehrheit wird nur die Anwesenheit derjenigen Exekutivdirektoren
-39
+Mehrheit wird nur die Anwesenheit derjenigen Exekutivdirektoren be39
 
 0.979.1
 
 Wirtschaftliche und technische Zusammenarbeit
 
-berücksichtigt, die von Mitgliedern ernannt oder gewählt wurden, welche Teilnehmer sind; es werden auch nur die Stimmen derjenigen Mitglieder gezählt, die Teilnehmer sind. Für die Zwecke dieser Bestimmung gibt die von einem Mitglied, das Teilnehmer ist, getroffene
-Vereinbarung nach Artikel XII Abschnitt 3 Buchstabe i Ziffer ii einem
-ernannten Exekutivdirektor das Recht, bei Abstimmungen die dem Mitglied zugeteilten Stimmen abzugeben.
+rücksichtigt, die von Mitgliedern ernannt oder gewählt wurden, welche
+Teilnehmer sind; es werden auch nur die Stimmen derjenigen Mitglieder gezählt, die Teilnehmer sind. Für die Zwecke dieser Bestimmung
+gibt die von einem Mitglied, das Teilnehmer ist, getroffene Vereinbarung nach Artikel XII Abschnitt 3 Buchstabe i Ziffer ii einem ernannten
+Exekutivdirektor das Recht, bei Abstimmungen die dem Mitglied zugeteilten Stimmen abzugeben.
 iii) Fragen der allgemeinen Verwaltung des Fonds einschliesslich Erstattungen nach Artikel XVI Abschnitt 2 und jede Frage darüber, ob eine
 Angelegenheit beide Abteilungen oder ausschliesslich die Sonderziehungsrechts-Abteilung betrifft, werden so entschieden, als ob sich diese
-Fragen ausschliesslich auf die Allgemeine Abteilung bezögen.
-Beschlüsse zur Bewertungsmethode des Sonderziehungsrechts, über die
+Fragen ausschliesslich auf die Allgemeine Abteilung bezögen. Beschlüsse zur Bewertungsmethode des Sonderziehungsrechts, über die
 Entgegennahme und das Halten von Sonderziehungsrechten im Allgemeinen Konto der Allgemeinen Abteilung und über die Verwendung
 dieser Sonderziehungsrechte sowie sonstige Beschlüsse, die Operationen und Transaktionen betreffen, welche sowohl über das Allgemeine
 Konto der Allgemeinen Abteilung als auch über die Sonderziehungsrechts-Abteilung abgewickelt werden, sind mit denjenigen Mehrheiten
 zu fassen, die jeweils für die Angelegenheiten der einen oder anderen
-der beiden Abteilungen erforderlich sind. Ein Beschluss in einer Angelegenheit der Sonderziehungsrechts-Abteilung ist als solcher zu
-bezeichnen.
+der beiden Abteilungen erforderlich sind. Ein Beschluss in einer Angelegenheit der Sonderziehungsrechts-Abteilung ist als solcher zu bezeichnen.
 
 40
 
@@ -2087,20 +2019,17 @@ sind Sonderziehungsrechte sowie Operationen und Transaktionen in Sonderziehungsr
 c)
 
 Fragen der Auslegung dieses Übereinkommens, die ausschliesslich Angelegenheiten der Sonderziehungsrechts-Abteilung betreffen, werden dem Exekutivdirektorium nach Artikel XXIX Buchstabe a nur auf Verlangen eines
-Teilnehmers unterbreitet. Hat das Exekutivdirektorium in einer ausschliesslich die Sonderziehungsrechts-Abteilung betreffenden Auslegungsfrage
-einen Beschluss gefasst, so kann nur ein Teilnehmer verlangen, dass die
-Frage nach Artikel XXIX Buchstabe b an den Gouverneursrat verwiesen
-wird. Der Gouverneursrat beschliesst, ob ein Gouverneur, der von einem
-Mitglied ernannt ist, das nicht Teilnehmer ist, im Auslegungsausschuss
-berechtigt sein soll, über Fragen abzustimmen, die ausschliesslich die Sonderziehungsrechts-Abteilung betreffen.
+Teilnehmers unterbreitet. Hat das Exekutivdirektorium in einer ausschliesslich die Sonderziehungsrechts-Abteilung betreffenden Auslegungsfrage einen Beschluss gefasst, so kann nur ein Teilnehmer verlangen, dass die Frage
+nach Artikel XXIX Buchstabe b an den Gouverneursrat verwiesen wird. Der
+Gouverneursrat beschliesst, ob ein Gouverneur, der von einem Mitglied ernannt ist, das nicht Teilnehmer ist, im Auslegungsausschuss berechtigt sein
+soll, über Fragen abzustimmen, die ausschliesslich die Sonderziehungsrechts-Abteilung betreffen.
 
 d)
 
 Entsteht zwischen dem Fonds und einem Teilnehmer, der die Teilnahme an
 der Sonderziehungsrechts-Abteilung beendet hat, oder zwischen dem Fonds
 und einem Teilnehmer während der Liquidation der Sonderziehungsrechts-Abteilung eine Meinungsverschiedenheit, die sich ausschliesslich aus
-der Teilnahme an der Sonderziehungsrechts-Abteilung ergibt, so wird sie
-einem Schiedsverfahren nach Artikel XXIX Buchstabe c unterworfen.
+der Teilnahme an der Sonderziehungsrechts-Abteilung ergibt, so wird sie einem Schiedsverfahren nach Artikel XXIX Buchstabe c unterworfen.
 
 Internationaler Währungsfonds
 
@@ -2146,8 +2075,7 @@ c)
 Durch Regelungen ist sicherzustellen, dass ein Teilnehmer sofort von der
 gegen ihn vorgebrachten Beschwerde unterrichtet wird, bevor gegen ihn
 nach Buchstabe a oder b vorgegangen wird, und dass ihm ausreichend Gelegenheit gegeben wird, seinen Fall mündlich und schriftlich darzulegen. Wird
-ein Teilnehmer von einer sich auf Buchstabe a beziehenden Beschwerde
-unterrichtet, so darf er bis zur Erledigung der Beschwerde keine Sonderziehungsrechte verwenden.
+ein Teilnehmer von einer sich auf Buchstabe a beziehenden Beschwerde unterrichtet, so darf er bis zur Erledigung der Beschwerde keine Sonderziehungsrechte verwenden.
 
 d)
 
@@ -2198,8 +2126,7 @@ a)
 Beendet ein Teilnehmer seine Teilnahme an der SonderziehungsrechtsAbteilung, so werden alle Operationen und Transaktionen dieses Teilnehmers mit Sonderziehungsrechten eingestellt, soweit sie nicht durch eine Vereinbarung nach Buchstabe c gestattet werden, um den Ausgleich zu
 erleichtern, oder soweit nicht in den Abschnitt 3, 5 und 6 oder in Anhang H
 etwas anders bestimmt ist. Zinsen und Gebühren, die bis zum Zeitpunkt der
-Beendigung aufgelaufen sind, sowie Umlagen, die vor diesem Zeitpunkt
-erhoben, aber noch nicht bezahlt wurden, sind in Sonderziehungsrechten zu
+Beendigung aufgelaufen sind, sowie Umlagen, die vor diesem Zeitpunkt erhoben, aber noch nicht bezahlt wurden, sind in Sonderziehungsrechten zu
 zahlen.
 
 b)
@@ -2258,9 +2185,8 @@ Fonds beschliessen, dass ein ausscheidender Teilnehmer
 i)
 
 Sonderziehungsrechte, die er nach der Aufrechnung nach Abschnitt 2 Buchstabe b hält und die zurückzuerwerben sind, dazu verwendet, im Wege einer
-Transaktion mit dem Allgemeinen Konto beim Fonds nach dessen Wahl
-Beträge in seiner eigenen Währung oder einer frei verwendbaren Währung
-zu erwerben, oder
+Transaktion mit dem Allgemeinen Konto beim Fonds nach dessen Wahl Beträge in seiner eigenen Währung oder einer frei verwendbaren Währung zu
+erwerben, oder
 
 43
 
@@ -2282,21 +2208,20 @@ a)
 
 Die Sonderziehungsrechts-Abteilung kann nur auf Beschluss des Gouverneursrats liquidiert werden. Kommt das Exekutivdirektorium in einem
 Notstand zu dem Schluss, dass die Liquidation der SonderziehungsrechtsAbteilung erforderlich sein könnte, so kann es bis zum Beschluss des Gouverneursrats Zuteilungen oder Einziehungen sowie alle Operationen und
-Transaktionen in Sonderziehungsrechten vorübergehend aussetzen. Ein
-Beschluss des Gouverneursrats, den Fonds zu liquidieren, bedeutet, dass
-sowohl die Allgemeine Abteilung als auch die SonderziehungsrechtsAbteilung zu liquidieren sind.
+Transaktionen in Sonderziehungsrechten vorübergehend aussetzen. Ein Beschluss des Gouverneursrats, den Fonds zu liquidieren, bedeutet, dass sowohl die Allgemeine Abteilung als auch die SonderziehungsrechtsAbteilung zu liquidieren sind.
 
 b)
 
-Beschliesst der Gouverneursrat, die Sonderziehungsrechts-Abteilung zu
-liquidieren, so werden alle Zuteilungen oder Einziehungen und alle Operationen und Transaktionen in Sonderziehungsrechten sowie alle Tätigkeiten
-des Fonds bezüglich der Sonderziehungsrechts-Abteilung eingestellt, soweit
-sie nicht zur ordnungsgemässen Erfüllung der Verpflichtungen der Teilnehmer und des Fonds im Zusammenhang mit Sonderziehungsrechten gehören;
-alle nach diesem Übereinkommen bestehenden Verpflichtungen des Fonds
-und der Teilnehmer im Zusammenhang mit Sonderziehungsrechten erlöschen mit Ausnahme der Verpflichtungen aus diesem Artikel, Artikel XX,
-Artikel XXI Buchstabe d, Artikel XXIV, Artikel XXIX Buchstabe c und
-Anhang H oder einer Vereinbarung auf Grund des Artikels XXIV nach
-Massgabe von Absatz 4 des Anhangs H sowie Anhang I.
+Beschliesst der Gouverneursrat, die Sonderziehungsrechts-Abteilung zu liquidieren, so werden alle Zuteilungen oder Einziehungen und alle Operationen und Transaktionen in Sonderziehungsrechten sowie alle Tätigkeiten des
+Fonds bezüglich der Sonderziehungsrechts-Abteilung eingestellt, soweit sie
+nicht zur ordnungsgemässen Erfüllung der Verpflichtungen der Teilnehmer
+und des Fonds im Zusammenhang mit Sonderziehungsrechten gehören; alle
+nach diesem Übereinkommen bestehenden Verpflichtungen des Fonds und
+der Teilnehmer im Zusammenhang mit Sonderziehungsrechten erlöschen
+mit Ausnahme der Verpflichtungen aus diesem Artikel, Artikel XX, Artikel
+XXI Buchstabe d, Artikel XXIV, Artikel XXIX Buchstabe c und Anhang H
+oder einer Vereinbarung auf Grund des Artikels XXIV nach Massgabe von
+Absatz 4 des Anhangs H sowie Anhang I.
 
 c)
 
@@ -2325,7 +2250,7 @@ Internationaler Währungsfonds
 
 0.979.1
 
-Abschnitt 2 : 4 Zwangsweises Ausscheiden
+Abschnitt 2 :5 Zwangsweises Ausscheiden
 a)
 
 Erfüllt ein Mitglied eine seiner Verpflichtungen nach diesem Übereinkommen nicht, so kann der Fonds dem Mitglied die Berechtigung zur Inanspruchnahme der allgemeinen Fondsmittel entziehen. Artikel V Abschnitt 5
@@ -2348,16 +2273,15 @@ Austritt aus dem Fonds veranlasst werden.
 
 d)
 
-Durch Regelungen ist sicherzustellen, dass das Mitglied innerhalb einer
-angemessenen Frist von der gegen es erhobenen Beschwerde unterrichtet
-wird und dass ihm ausreichend Gelegenheit gegeben wird, seinen Fall mündlich und schriftlich vorzutragen, bevor gegen das Mitglied nach Buchstabe a,
-b oder c vorgegangen wird.
+Durch Regelungen ist sicherzustellen, dass das Mitglied innerhalb einer angemessenen Frist von der gegen es erhobenen Beschwerde unterrichtet wird
+und dass ihm ausreichend Gelegenheit gegeben wird, seinen Fall mündlich
+und schriftlich vorzutragen, bevor gegen das Mitglied nach Buchstabe a, b
+oder c vorgegangen wird.
 
 Abschnitt 3: Abrechnung mit ausscheidenden Mitgliedern
 Mit dem Ausscheiden eines Mitglieds aus dem Fonds enden die normalen Operationen und Transaktionen des Fonds in dessen Währung, und die Abrechnung aller
 zwischen ihm und dem Fonds bestehenden Konten wird im Einvernehmen zwischen
-ihm und dem Fonds so schnell wie möglich vorgenommen. Wird dieses Einvernehmen nicht alsbald erzielt, so findet Anhang J auf die Abrechnung der Konten
-Anwendung.
+ihm und dem Fonds so schnell wie möglich vorgenommen. Wird dieses Einvernehmen nicht alsbald erzielt, so findet Anhang J auf die Abrechnung der Konten Anwendung.
 Art. XXVII
 
 Bestimmungen für den Notstand
@@ -2365,11 +2289,11 @@ Bestimmungen für den Notstand
 Abschnitt 1: Zeitweilige Ausserkraftsetzung
 a)
 
-4
+5
 
-Im Falle eines Notstands oder der Entwicklung unvorhergesehener
-Umstände, welche die Tätigkeit des Fonds gefährden, kann das Exekutivdirektorium mit einer Mehrheit von fünfundachtzig Prozent aller Stimmen
-für einen Zeitraum von höchstens einem Jahr jede der folgenden Bestimmungen ausser Kraft setzen:
+Im Falle eines Notstands oder der Entwicklung unvorhergesehener Umstände, welche die Tätigkeit des Fonds gefährden, kann das Exekutivdirektorium
+mit einer Mehrheit von fünfundachtzig Prozent aller Stimmen für einen Zeitraum von höchstens einem Jahr jede der folgenden Bestimmungen ausser
+Kraft setzen:
 i) Artikel V Abschnitte 2, 3, 7, 8 Buchstabe a Ziffer i und Buchstabe e;
 ii) Artikel VI Abschnitt 2;
 
@@ -2441,16 +2365,14 @@ b)
 
 Ungeachtet des Buchstabens a ist die Zustimmung aller Mitglieder erforderlich zur Änderung
 i) des Rechts zum Austritt aus dem Fonds (Artikel XXVI Abschnitt 1);
-ii) der Bestimmung, wonach die Quote eines Mitglieds ohne seine
-Zustimmung nicht geändert werden darf (Artikel III Abschnitt 2 Buchstabe d) sowie
+ii) der Bestimmung, wonach die Quote eines Mitglieds ohne seine Zustimmung nicht geändert werden darf (Artikel III Abschnitt 2 Buchstabe d) sowie
 
 Internationaler Währungsfonds
 
 0.979.1
 
 iii) der Bestimmung, wonach die Parität der Währung eines Mitglieds nur
-auf Vorschlag dieses Mitglieds geändert werden darf (Anhang C
-Absatz 6).
+auf Vorschlag dieses Mitglieds geändert werden darf (Anhang C Absatz 6).
 c)
 
 Änderungen treten für alle Mitglieder drei Monate nach dem Zeitpunkt der
@@ -2462,11 +2384,9 @@ Auslegung
 
 a)
 
-Alle Fragen der Auslegung dieses Übereinkommens, die sich zwischen
-einem Mitglied und dem Fonds oder zwischen Mitgliedern des Fonds ergeben, werden dem Exekutivdirektorium zur Entscheidung unterbreitet.
-Betrifft die Frage besonders ein Mitglied, das nicht zur Ernennung eines
-Exekutivdirektors berechtigt ist, so hat dieses Mitglied nach Artikel XII
-Abschnitt 3 Buchstabe j das Recht, vertreten zu sein.
+Alle Fragen der Auslegung dieses Übereinkommens, die sich zwischen einem Mitglied und dem Fonds oder zwischen Mitgliedern des Fonds ergeben,
+werden dem Exekutivdirektorium zur Entscheidung unterbreitet. Betrifft die
+Frage besonders ein Mitglied, das nicht zur Ernennung eines Exekutivdirektors berechtigt ist, so hat dieses Mitglied nach Artikel XII Abschnitt 3 Buchstabe j das Recht, vertreten zu sein.
 
 b)
 
@@ -2485,19 +2405,17 @@ c)
 Entsteht zwischen dem Fonds und einem ausgeschiedenen Mitglied oder
 zwischen dem Fonds und einem Mitglied während der Liquidation des
 Fonds eine Meinungsverschiedenheit, so ist diese zur Entscheidung einem
-Schiedsgericht zu unterbreiten, das aus drei Schiedsrichtern besteht, von
-denen einer vom Fonds, ein weiterer von dem Mitglied oder dem ausgeschiedenen Mitglied ernannt wird, und der Obmann, wenn die Parteien
-nichts anderes vereinbaren, vom Präsidenten des Internationalen Gerichtshofs oder einer anderen durch Verfügung des Fonds bestimmten Stelle
-ernannt wird. Der Obmann hat unbegrenzte Befugnis, alle Verfahrensfragen
-zu regeln, über die sich die Parteien nicht einigen können.
+Schiedsgericht zu unterbreiten, das aus drei Schiedsrichtern besteht, von denen einer vom Fonds, ein weiterer von dem Mitglied oder dem ausgeschiedenen Mitglied ernannt wird, und der Obmann, wenn die Parteien nichts anderes vereinbaren, vom Präsidenten des Internationalen Gerichtshofs oder
+einer anderen durch Verfügung des Fonds bestimmten Stelle ernannt wird.
+Der Obmann hat unbegrenzte Befugnis, alle Verfahrensfragen zu regeln,
+über die sich die Parteien nicht einigen können.
 
 Artikel XXX Erläuterung von Begriffen
 Bei der Auslegung dieses Übereinkommens lassen sich der Fonds und seine Mitglieder von folgenden Bestimmungen leiten:
 a)
 
 Die Bestände des Fonds an der Währung eines Mitglieds im Allgemeinen
-Konto schliessen Schuldurkunden ein, die der Fonds nach Artikel III
-Abschnitt 4 entgegengenommen hat.
+Konto schliessen Schuldurkunden ein, die der Fonds nach Artikel III Abschnitt 4 entgegengenommen hat.
 
 47
 
@@ -2518,8 +2436,8 @@ Konto gehaltenen Bestände des Fonds an der Währung des Mitglieds dessen
 Quote übersteigen; für die Zwecke dieser Begriffsbestimmung kann der
 Fonds jedoch Käufe und Bestände ausklammern, die unter die Geschäftsgrundsätze für folgende Vorgänge fallen:
 i) Verwendung seiner allgemeinen Mittel für die kompensierende Finanzierung von Ausfuhrschwankungen;
-ii) Verwendung seiner allgemeinen Mittel im Zusammenhang mit der
-Finanzierung von Beiträgen zu internationalen Rohstoff-Ausgleichslagern sowie
+ii) Verwendung seiner allgemeinen Mittel im Zusammenhang mit der Finanzierung von Beiträgen zu internationalen Rohstoff-Ausgleichslagern
+sowie
 iii) Verwendung seiner allgemeinen Mittel, für die der Fonds mit einer
 Mehrheit von fünfundachtzig Prozent aller Stimmen eine Ausklammerung beschliesst.
 
@@ -2543,10 +2461,7 @@ oder als Kapitaltransaktionen anzusehen sind.
 
 e)
 
-Unter kumulativer Nettozuteilung von Sonderziehungsrechten ist der
-Gesamtbetrag der einem Teilnehmer zugeteilten Sonderziehungsrechte
-abzüglich seines Anteils an den nach Artikel XVIII Abschnitt 2 Buchstabe a
-eingezogenen Sonderziehungsrechten zu verstehen.
+Unter kumulativer Nettozuteilung von Sonderziehungsrechten ist der Gesamtbetrag der einem Teilnehmer zugeteilten Sonderziehungsrechte abzüglich seines Anteils an den nach Artikel XVIII Abschnitt 2 Buchstabe a eingezogenen Sonderziehungsrechten zu verstehen.
 
 f)
 
@@ -2571,8 +2486,7 @@ verstehen.
 
 i)
 
-Unter Transaktionen in Sonderziehungsrechten ist der Tausch von Sonderziehungsrechten gegen andere monetäre Vermögenswerte zu verstehen.
-Unter Operationen in Sonderziehungsrechten sind andere Arten der Verwendung von Sonderziehungsrechten zu verstehen.
+Unter Transaktionen in Sonderziehungsrechten ist der Tausch von Sonderziehungsrechten gegen andere monetäre Vermögenswerte zu verstehen. Unter Operationen in Sonderziehungsrechten sind andere Arten der Verwendung von Sonderziehungsrechten zu verstehen.
 
 Art. XXXI
 
@@ -2586,15 +2500,13 @@ Abschnitt 2: Unterzeichnung
 a)
 
 Jede Regierung, in deren Namen dieses Übereinkommen unterzeichnet wird,
-hinterlegt bei der Regierung der Vereinigten Staaten von Amerika eine
-Urkunde, aus der hervorgeht, dass sie das Übereinkommen in Übereinstimmung mit ihrem innerstaatlichen Recht angenommen und alle erforderlichen
+hinterlegt bei der Regierung der Vereinigten Staaten von Amerika eine Urkunde, aus der hervorgeht, dass sie das Übereinkommen in Übereinstimmung mit ihrem innerstaatlichen Recht angenommen und alle erforderlichen
 Schritte unternommen hat, um alle ihr aus dem Übereinkommen erwachsenden Verpflichtungen erfüllen zu können.
 
 b)
 
 Jedes Land wird an dem Tag Mitglied des, Fonds, an dem in seinem Namen
-die unter Buchstabe a genannte Urkunde hinterlegt wird; kein Land kann
-jedoch Mitglied werden, bevor dieses Übereinkommen nach Abschnitt 1 in
+die unter Buchstabe a genannte Urkunde hinterlegt wird; kein Land kann jedoch Mitglied werden, bevor dieses Übereinkommen nach Abschnitt 1 in
 Kraft tritt.
 
 c)
@@ -2800,20 +2712,20 @@ V Abschnitt 7 Buchstabe i in Einklang stehen.
 6. Alle Geschäftsbestimmungen, Sätze, Verfahren und Beschlüsse, die zum Zeitpunkt der zweiten Änderung dieses Übereinkommens gelten, bleiben in Kraft, bis sie
 in Einklang mit diesem Übereinkommen geändert werden.
 7. Soweit Massnahmen, die in ihrer Wirkung den Buchstaben a und b gleichkommen, nicht vor dem Zeitpunkt der zweiten Änderung dieses Übereinkommens abgeschlossen sind, hat der Fonds
-a)
 
 52
-
-bis zu 25 Millionen Unzen Feingold, das er am 31. August 1975 gehalten
-hat, an diejenigen kaufwilligen Mitglieder zu verkaufen, die zu diesem Zeit-
 
 Internationaler Währungsfonds
 
 0.979.1
 
-punkt Mitglieder waren, und zwar im Verhältnis ihrer zu diesem Zeitpunkt
+a)
+
+bis zu 25 Millionen Unzen Feingold, das er am 31. August 1975 gehalten
+hat, an diejenigen kaufwilligen Mitglieder zu verkaufen, die zu diesem Zeitpunkt Mitglieder waren, und zwar im Verhältnis ihrer zu diesem Zeitpunkt
 geltenden Quoten. Der Verkauf an ein Mitglied nach diesem Buchstaben
 wird gegen seine Währung und zu einem Preis ausgeführt, der zum Zeitpunkt des Verkaufs einem Sonderziehungsrecht für 0,888671 Gramm Feingold entspricht;
+
 b)
 
 bis zu 25 Millionen Unzen Feingold, das er am 31. August 1975 gehalten
@@ -2823,8 +2735,7 @@ wird. Die Erfordernisse nach Artikel V Abschnitt 12 Buchstabe c, wonach
 der Fonds ein Mitglied konsultiert, Einvernehmen mit ihm herbeiführt oder
 unter gewissen Umständen die Währung eines Mitglieds gegen die Währungen anderer Mitglieder tauscht, gelten auch für Währungen, die der Fonds
 bei Goldverkäufen nach dieser Bestimmung erhält und dem Allgemeinen
-Konto zuführt; ausgenommen sind Verkäufe an ein Mitglied gegen seine
-eigene Währung.
+Konto zuführt; ausgenommen sind Verkäufe an ein Mitglied gegen seine eigene Währung.
 
 Nach dem Verkauf von Gold nach diesem Absatz wird derjenige dabei erlöste
 Währungsbetrag, der zum Zeitpunkt des Verkaufs dem Verhältnis von einem
@@ -2907,7 +2818,7 @@ durch diesen Beschluss nicht wünscht.
 
 Wirtschaftliche und technische Zusammenarbeit
 
-Anhang D5
+Anhang D6
 
 Rat auf Ministerebene
 1. a)
@@ -2940,8 +2851,7 @@ Der Rat auf Ministerebene prüft Vorschläge zur Änderung des Übereinkommens n
 3. a)
 
 Der Gouverneursrat kann dem Rat auf Ministerebene das Recht übertragen,
-jede Befugnis des Gouverneursrats auszuüben; ausgenommen sind diejenigen Befugnisse, die dem Gouverneursrat durch dieses Übereinkommen
-unmittelbar übertragen werden.
+jede Befugnis des Gouverneursrats auszuüben; ausgenommen sind diejenigen Befugnisse, die dem Gouverneursrat durch dieses Übereinkommen unmittelbar übertragen werden.
 
 b)
 
@@ -2953,7 +2863,7 @@ der Gruppe zustehenden Stimmen getrennt abgeben. Können die einem Mitglied zust
 werden, so kann das Mitglied mit einem Ratsmitglied Vereinbarungen über
 die Abgabe der diesem Mitglied zustehenden Stimmen treffen.
 
-5
+6
 
 56
 
@@ -2967,8 +2877,7 @@ c)
 0.979.1
 
 Der Rat auf Ministerebene unternimmt im Rahmen der ihm vom Gouverneursrat übertragenen Befugnisse nichts, was mit Massnahmen des Gouverneursrats unvereinbar ist, das Exekutivdirektorium unternimmt im Rahmen
-der ihm vom Gouverneursrat übertragenen Befugnisse nichts, was mit Massnahmen entweder des Gouverneursrats oder des Rates auf Ministerebene
-unvereinbar ist.
+der ihm vom Gouverneursrat übertragenen Befugnisse nichts, was mit Massnahmen entweder des Gouverneursrats oder des Rates auf Ministerebene unvereinbar ist.
 
 4. Der Rat auf Ministerebene wählt ein Ratsmitglied zu seinem Vorsitzenden,
 beschliesst die für die Durchführung seiner Aufgaben etwa erforderliche oder geeignete Geschäftsordnung und legt die Einzelheiten seines Verfahrens fest. Der Rat auf
@@ -2985,19 +2894,15 @@ b)
 
 Bei Beschlüssen des Rates auf Ministerebene, die sich ausschliesslich auf
 die Sonderziehungsrechts-Abteilung beziehen, sind nur diejenigen Ratsmitglieder stimmberechtigt, die von einem Mitglied ernannt wurden, das Teilnehmer ist, oder die von einer Mitgliedergruppe ernannt wurden, aus der
-mindestens ein Mitglied Teilnehmer ist. Jedes dieser Ratsmitglieder ist
-berechtigt, diejenige Anzahl von Stimmen abzugeben, die dem Mitglied, das
-es ernannt hat und Teilnehmer ist, oder den Mitgliedern, die es ernannt
-haben und Teilnehmer sind, zustehen; das Ratsmitglied kann auch die einem
-Teilnehmer zustehenden Stimmen abgeben, mit dem Vereinbarungen nach
-Absatz 3 Buchstabe b letzter Satz getroffen worden sind.
+mindestens ein Mitglied Teilnehmer ist. Jedes dieser Ratsmitglieder ist berechtigt, diejenige Anzahl von Stimmen abzugeben, die dem Mitglied, das es
+ernannt hat und Teilnehmer ist, oder den Mitgliedern, die es ernannt haben
+und Teilnehmer sind, zustehen; das Ratsmitglied kann auch die einem Teilnehmer zustehenden Stimmen abgeben, mit dem Vereinbarungen nach Absatz 3 Buchstabe b letzter Satz getroffen worden sind.
 
 c)
 
 Der Rat auf Ministerebene kann ein Verfahren einführen, das es dem Exekutivdirektorium erlaubt, über eine besondere Frage ein Votum der Ratsmitglieder ohne Einberufung einer Ratssitzung einzuholen, wenn nach Ansicht
-des Exekutivdirektoriums vom Rat auf Ministerebene eine Massnahme
-getroffen werden muss, die nicht bis zur nächsten Sitzung des Rates verschoben werden sollte und welche die Einberufung einer Sondersitzung
-nicht rechtfertigt.
+des Exekutivdirektoriums vom Rat auf Ministerebene eine Massnahme getroffen werden muss, die nicht bis zur nächsten Sitzung des Rates verschoben werden sollte und welche die Einberufung einer Sondersitzung nicht
+rechtfertigt.
 
 d)
 
@@ -3193,8 +3098,8 @@ der Fonds seine im Allgemeinen Konto befindlichen Sonderziehungsrechte auf alle
 Mitglieder, die Teilnehmer sind, und zwar im Verhältnis der Beträge, die jedem
 Teilnehmer nach der Verteilung gemäss Absatz 2 Buchstabe b zustehen. Bei der
 Ermittlung des Betrags, der jedem Mitglied für die Zwecke der Verteilung des
-Restes der Fondsbestände an jeder Währung nach Absatz 2 Buchstabe d des
-Anhangs K zusteht, zieht der Fonds die nach dieser Regel vorgenommene Verteilung von Sonderziehungsrechten ab.
+Restes der Fondsbestände an jeder Währung nach Absatz 2 Buchstabe d des Anhangs K zusteht, zieht der Fonds die nach dieser Regel vorgenommene Verteilung
+von Sonderziehungsrechten ab.
 3. Mit den nach Absatz 1 erhaltenen Beträgen erwirbt der Fonds die Sonderziehungsrechte der Inhaber auf folgende Weise und in folgender Reihenfolge zurück:
 a)
 
@@ -3216,8 +3121,7 @@ Der Fonds errechnet das Verhältnis der von jedem Teilnehmer gehaltenen
 Sonderziehungsrechte zu dessen kumulativer Nettozuteilung. Zuerst erwirbt
 der Fonds Sonderziehungsrechte vom Teilnehmer mit dem höchsten Verhältnissatz zurück, bis dieses Verhältnis dem zweithöchsten Verhältnissatz
 angeglichen ist; sodann erwirbt der Fonds Sonderziehungsrechte von diesen
-Teilnehmern in den Proportionen ihrer kumulativen Nettozuteilungen
-zurück, bis das Verhältnis dem dritthöchsten Verhältnissatz angeglichen ist;
+Teilnehmern in den Proportionen ihrer kumulativen Nettozuteilungen zurück, bis das Verhältnis dem dritthöchsten Verhältnissatz angeglichen ist;
 
 63
 
@@ -3243,8 +3147,7 @@ Verhältnissatz von den Teilnehmern mit einem höheren Verhältnissatz nach Mass
 Verhältnissätze ihrer Bestände an Sonderziehungsrechten anzugleichen. Jeder in
 Verzug befindliche Teilnehmer zahlt an den Fonds den Betrag der Verzugsschuld in
 seiner eigenen Währung. Der Fonds verteilt diese Währungsbeträge und etwaige
-Restforderungen an die Teilnehmer im Verhältnis der von jedem Teilnehmer gehaltenen Sonderziehungsrechte; diese Sonderziehungsrechte werden eingezogen.
-Sodann schliesst der Fonds die Bücher der Sonderziehungsrechts-Abteilung; alle
+Restforderungen an die Teilnehmer im Verhältnis der von jedem Teilnehmer gehaltenen Sonderziehungsrechte; diese Sonderziehungsrechte werden eingezogen. Sodann schliesst der Fonds die Bücher der Sonderziehungsrechts-Abteilung; alle
 Verbindlichkeiten des Fonds aus Zuteilungen von Sonderziehungsrechten und der
 Verwaltung der Sonderziehungsrechts-Abteilung erlöschen damit.
 8. Jeder Teilnehmer, dessen Währung nach diesem Anhang an andere Teilnehmer
@@ -3308,8 +3211,7 @@ verfügbar ist.
 Verwendbarkeit der nach den Absätzen 4 und 5 veräusserten Währungsbeträge für
 den Kauf von Gütern oder für die Zahlung von Beträgen, die ihm oder Personen in
 seinen Hoheitsgebieten geschuldet werden. Es hat den Fonds für alle Verluste schadlos zu halten, die sich aus dem Unterschied zwischen dem Wert seiner Währung in
-Sonderziehungsrechten am Tag des Ausscheidens und dem in Sonderziehungsrechten ausgedrückten Wert ergeben, den der Fonds bei Veräusserungen nach den
-Absätzen 4 und 5 erzielt.
+Sonderziehungsrechten am Tag des Ausscheidens und dem in Sonderziehungsrechten ausgedrückten Wert ergeben, den der Fonds bei Veräusserungen nach den Absätzen 4 und 5 erzielt.
 7. Ist das ausscheidende Mitglied gegenüber dem Fonds als Folge von Transaktionen über das Konto für Sonderverwendungen nach Artikel V Abschnitt 12 Buchstabe f Ziffer ii verschuldet, so wird die Verschuldung nach den Konditionen der
 Verschuldung getilgt.
 8. Hält der Fonds die Währung des ausscheidenden Mitglieds im Konto für Sonderverwendungen oder im Anlagekonto, so kann er den in jedem dieser Konten nach
@@ -3371,9 +3273,8 @@ diejenigen Mitglieder, die am 31. August 1975 Mitglied waren, im Verhältnis zu 
 
 b)
 
-Der Fonds verteilt seine verbleibenden Goldbestände auf diejenigen Mitglieder, deren Währungen vom Fonds in Beträgen gehalten werden, die unter
-ihrer Quote liegen, und zwar im Verhältnis und höchstens im Ausmass der
-Beträge, um die ihre Quoten die Fondsbestände an ihren Währungen übersteigen.
+Der Fonds verteilt seine verbleibenden Goldbestände auf diejenigen Mitglieder, deren Währungen vom Fonds in Beträgen gehalten werden, die unter ihrer Quote liegen, und zwar im Verhältnis und höchstens im Ausmass der Beträge, um die ihre Quoten die Fondsbestände an ihren Währungen
+übersteigen.
 
 c)
 
@@ -3453,7 +3354,7 @@ Abschnitt 2 Buchstabe b hätten erhöht werden können.
 
 Wirtschaftliche und technische Zusammenarbeit
 
-Anhang L6
+Anhang L7
 
 Aussetzung von Stimmrechten
 Im Falle einer Aussetzung der Stimmrechte eines Mitglieds nach Artikel XXVI
@@ -3500,7 +3401,7 @@ von Exekutivdirektoren, so wählen diese anderen Mitglieder mit Mehrheit der abg
 restliche Amtszeit; bis zu dieser Wahl bleibt der Exekutivdirektor im
 Amt, jedoch nicht länger als dreissig Tage nach der Aussetzung;
 
-6
+7
 
 70
 
@@ -3528,14 +3429,136 @@ wird.
 
 Wirtschaftliche und technische Zusammenarbeit
 
-Geltungsbereich am 14. September 2004
+Anhang M8
+
+Aussetzung von Stimmrechten
+Einmalige Sonderzuteilung von Sonderziehungsrechten
+1. Vorbehaltlich des Absatzes 4 erhält jedes Mitglied, das am 19. September 1997
+Teilnehmer der Sonderziehungsrechts-Abteilung ist, am 30. Tag nach dem Inkrafttreten der Vierten Änderung dieses Übereinkommens eine Zuteilung von Sonderziehungsrechten in einer Höhe, die dazu führt, dass seine kumulative Nettozuteilung
+von Sonderziehungsrechten 29,315788813 Prozent seiner Quote vom 19. September
+1997 beträgt mit der Massgabe, dass für Teilnehmer, deren Quoten nicht gemäss
+dem Vorschlag in der Resolution Nr. 45-2 des Gouverneursrats geändert wurden, die
+Berechnungen auf der Grundlage der in dieser Resolution vorgeschlagenen Quoten
+erfolgen.
+2. a)
+
+Vorbehaltlich des Absatzes 4 erhält jedes Land, das nach dem 19. September
+1997, jedoch innerhalb von drei Monaten ab dem Zeitpunkt seiner Mitgliedschaft im Fonds Teilnehmer der Sonderziehungsrechts-Abteilung wird, eine
+Zuteilung von Sonderziehungsrechten in einer gemäss den nachfolgenden
+Buchstaben b und c berechneten Höhe am 30. Tag nach:
+i) dem Tag, an dem das neue Mitglied Teilnehmer der Sonderziehungsrechts-Abteilung wird; oder
+ii) dem Zeitpunkt des Inkrafttretens der Vierten Änderung dieses Übereinkommens, je nachdem, welches der spätere Zeitpunkt ist.
+
+b)
+
+Für die Zwecke von Buchstabe a erhält jeder Teilnehmer einen Betrag an
+Sonderziehungsrechten, der dazu führt, dass die kumulative Nettozuteilung
+dieses Teilnehmers 29,315788813 Prozent seiner Quote zu dem Zeitpunkt
+beträgt, zu dem das Mitglied Teilnehmer der SonderziehungsrechtsAbteilung wird, wobei dieser Betrag angepasst wird:
+i) erstens durch Multiplikation von 29,315788813 Prozent mit dem Verhältnis des nach Absatz 1 errechneten Gesamtbetrags der Quoten der
+unter Buchstabe c beschriebenen Teilnehmer zu dem Gesamtbetrag der
+Quoten dieser Teilnehmer zu dem Zeitpunkt, zu dem das Mitglied Teilnehmer der Sonderziehungsrechts-Abteilung wurde; und
+ii) zweitens durch Multiplikation des Ergebnisses der vorstehenden Ziffer i
+mit dem Verhältnis des Gesamtbetrags aus der Summe der kumulativen
+Nettozuteilungen von Sonderziehungsrechten gemäss Artikel XVIII, die
+die unter Buchstabe c beschriebenen Teilnehmer bis zu dem Zeitpunkt
+erhalten haben, zu dem das Mitglied Teilnehmer der Sonderziehungsrechts-Abteilung wurde, und der Summe der Zuteilungen, die diese
+Teilnehmer gemäss Absatz 1 erhalten haben, zu dem Gesamtbetrag der
+Summe der kumulativen Nettozuteilungen von Sonderziehungsrechten
+
+8
+
+72
+
+Eingefügt durch Ziff. 2 des Beschlusses des Gouverneursrats vom 23. Sept. 1997, in Kraft
+getreten für die Schweiz am 10. Aug. 2009 (AS 2012 3619).
+
+Internationaler Währungsfonds
+
+0.979.1
+
+dieser Teilnehmer gemäss Artikel XVIII, die diese Teilnehmer bis zum
+19. September 1997 erhalten haben, und der Summe der Zuteilungen,
+die diese Teilnehmer gemäss Absatz 1 erhalten haben.
+c)
+
+Für die Zwecke der gemäss Buchstabe b vorzunehmenden Anpassungen gelten als Teilnehmer der Sonderziehungsrechts-Abteilung diejenigen Mitglieder, die am 19. September 1997 Teilnehmer sind und die:
+i) zu dem Zeitpunkt, zu dem das Mitglied Teilnehmer der Sonderziehungsrechts-Abteilung wurde, weiterhin Teilnehmer der Sonderziehungsrechts-Abteilung sind; und die
+ii) alle Zuteilungen erhalten haben, die der Fonds nach dem 19. September
+1997 vorgenommen hat.
+
+3. a)
+
+Vorbehaltlich des Absatzes 4 erhält die Bundesrepublik Jugoslawien (Serbien/Montenegro) für den Fall, dass sie im Einklang mit den Bestimmungen
+und Bedingungen des Beschlusses Nr. 10237-(92/150) des Exekutivdirektoriums vom 14. Dezember 1992 der ehemaligen Sozialistischen Föderativen
+Republik Jugoslawien als Mitglied des Fonds und als Teilnehmer der Sonderziehungsrechts-Abteilung nachfolgt, eine Zuteilung von Sonderziehungsrechten in einer gemäss Buchstabe b berechneten Höhe am 30. Tag nach:
+i) dem Tag, an dem die Bundesrepublik Jugoslawien (Serbien/Montenegro) im Einklang mit den Bestimmungen und Bedingungen des Beschlusses Nr. 10237-(92/150) des Exekutivdirektoriums als Mitglied
+des Fonds und als Teilnehmer der Sonderziehungsrechts-Abteilung
+nachfolgt; oder
+ii) dem Zeitpunkt des Inkrafttretens der Vierten Änderung dieses Übereinkommens, je nachdem, welches der spätere Zeitpunkt ist.
+
+b)
+
+Für die Zwecke von Buchstabe a erhält die Bundesrepublik Jugoslawien
+(Serbien/Montenegro) einen Betrag von Sonderziehungsrechten, der dazu
+führt, dass ihre kumulative Nettozuteilung 29,315788813 Prozent der ihr
+gemäss Abschnitt 3 Buchstabe c des Beschlusses Nr. 10237-(92/150) des
+Exekutivdirektoriums vorgeschlagenen Quote mit den gemäss Absatz 2
+Buchstabe b Ziffer ii und Buchstabe c erfolgten Anpassungen entspricht,
+wobei die Anpassungen bezogen werden auf den Tag, an dem sich die Bundesrepublik Jugoslawien (Serbien/Montenegro) für eine Zuteilung gemäss
+Buchstabe a qualifiziert.
+
+4. Der Fonds teilt denjenigen Teilnehmern keine Sonderziehungsrechte nach diesem
+Anhang zu, die den Fonds vor dem Zeitpunkt der Zuteilung schriftlich von ihrem
+Wunsch in Kenntnis gesetzt haben, keine Zuteilung zu erhalten.
+5. a)
+
+Hat zum Zeitpunkt der Zuteilung an einen Teilnehmer gemäss Absatz 1, 2
+oder 3 der Teilnehmer Zahlungsrückstände gegenüber dem Fonds, so sind
+die auf diese Weise zugeteilten Sonderziehungsrechte auf einem Sperrkonto
+in der Sonderziehungsrechts-Abteilung zu hinterlegen und dort zu halten und
+dem Teilnehmer nach Begleichung aller Zahlungsrückstände gegenüber dem
+Fonds zur Verfügung zu stellen.
+
+73
+
+0.979.1
+
+74
+
+Wirtschaftliche und technische Zusammenarbeit
+
+b)
+
+Sonderziehungsrechte, die in einem Sperrkonto gehalten werden, können
+nicht verwendet werden und werden nicht in die Berechnung von Zuteilungen oder Beständen von Sonderziehungsrechten für die Zwecke des Übereinkommens einbezogen, mit Ausnahme der Berechnungen nach diesem
+Anhang. Sofern einem Teilnehmer zugeteilte Sonderziehungsrechte zu dem
+Zeitpunkt in einem Sperrkonto gehalten werden, zu dem dieser seine Teilnahme an der Sonderziehungsrechts-Abteilung beendet oder zu dem die Liquidation der Sonderziehungsrechts-Abteilung beschlossen wird, so werden
+diese Sonderziehungsrechte eingezogen.
+
+c)
+
+Für die Zwecke dieses Absatzes sind Zahlungsrückstände gegenüber dem
+Fonds überfällige Rückkäufe und Gebühren im Allgemeinen Konto, überfällige Tilgungen und Zinsen auf Darlehen im Konto für Sonderverwendungen,
+überfällige Gebühren und Umlagen in der Sonderziehungsrechts-Abteilung
+und überfällige Verbindlichkeiten gegenüber dem Fonds als Treuhänder.
+
+d)
+
+Mit Ausnahme der Bestimmungen dieses Absatzes bleiben der Grundsatz
+der Trennung zwischen der Allgemeinen Abteilung und der Sonderziehungsrechts-Abteilung und die Eigenschaft der Sonderziehungsrechte als unkonditionierte Währungsreserven unangetastet.
+
+0.979.1
+
+Internationaler Währungsfonds
+
+Geltungsbereich am 14. April 20119
 Vertragsstaaten
 
-Annahme7
-Nachfolgeerklärung
-(N)
+Annahme10
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -3559,24 +3582,22 @@ Belize
 Benin
 Bhutan
 Bolivien
+Bosnien und Herzegowina
 Botsuana
 Brasilien
+Brunei
 Bulgarien
 Burkina Faso
 Burundi
 Chile
 China
+Hongkong
 Costa Rica
 Côte d’Ivoire
 Dänemark
 Deutschland
 Dominica
 Dominikanische Republik
-Dschibuti
-Ecuador
-El Salvador
-Eritrea
-Estland
 
 14. Juli
 1955
@@ -3610,10 +3631,14 @@ Estland
 1963
 28. September 1981
 27. Dezember 1945
+25. Februar
+1993 N
 24. Juli
 1968
 14. Januar
 1946
+10. Oktober
+1995
 25. September 1990
 2. Mai
 1963
@@ -3621,6 +3646,8 @@ Estland
 31. Dezember 1945
 17. April
 1980
+18. Juni
+1997
 8. Januar
 1946
 11. März
@@ -3631,14 +3658,6 @@ Estland
 1952
 12. Dezember 1978
 28. Dezember 1945
-29. Dezember 1978
-28. Dezember 1945
-14. März
-1946
-6. Juli
-1994
-26. Mai
-1992
 
 14. Juli
 1955
@@ -3672,10 +3691,14 @@ Estland
 1963
 28. September 1981
 27. Dezember 1945
+25. Februar
+1993
 24. Juli
 1968
 14. Januar
 1946
+10. Oktober
+1995
 25. September 1990
 2. Mai
 1963
@@ -3683,6 +3706,8 @@ Estland
 31. Dezember 1945
 17. April
 1980
+1. Juli
+1997
 8. Januar
 1946
 11. März
@@ -3693,33 +3718,31 @@ Estland
 1952
 12. Dezember 1978
 28. Dezember 1945
-29. Dezember 1978
-28. Dezember 1945
-14. März
-1946
-6. Juli
-1994
-26. Mai
-1992
 
-7
+9
+10
 
-72
-
+AS 1992 2641, 2005 2109 und 2011 1737. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 Das Datum der Annahme ist auch das Unterzeichnungsdatum.
+
+75
 
 0.979.1
 
-Internationaler Währungsfonds
+Wirtschaftliche und technische Zusammenarbeit
 
 Vertragsstaaten
 
 Annahme
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Dschibuti
+Ecuador
+El Salvador
+Eritrea
+Estland
 Fidschi
 Finnland
 Frankreich
@@ -3759,12 +3782,15 @@ Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Süd-)
-Kroatien
-Kuwait
-Laos
 
+29. Dezember 1978
+28. Dezember 1945
+14. März
+1946
+6. Juli
+1994
+26. Mai
+1992
 28. Mai
 1971
 14. Januar
@@ -3822,14 +3848,15 @@ Laos
 21. September 1976
 10. Juli
 1963
-28. September 1963
-26. August
-1955
-14. Dezember 1992 N
-13. September 1962
-5. Juli
-1961
 
+29. Dezember 1978
+28. Dezember 1945
+14. März
+1946
+6. Juli
+1994
+26. Mai
+1992
 28. Mai
 1971
 14. Januar
@@ -3887,27 +3914,26 @@ Laos
 21. September 1976
 10. Juli
 1963
-28. September 1963
-26. August
-1955
-14. Dezember 1992
-13. September 1962
-5. Juli
-1961
-73
+
+76
 
 0.979.1
 
-Wirtschaftliche und technische Zusammenarbeit
+Internationaler Währungsfonds
 
 Vertragsstaaten
 
 Annahme
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Kongo (Kinshasa)
+Korea (Süd-)
+Kosovo
+Kroatien
+Kuwait
+Laos
 Lesotho
 Lettland
 Libanon
@@ -3930,6 +3956,7 @@ Mexiko
 Mikronesien
 Moldau
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
@@ -3943,16 +3970,18 @@ Norwegen
 Oman
 Österreich
 Pakistan
+Palau
 Panama
-Papua-Neuguinea
-Paraguay
-Peru
-Philippinen
-Polen
-Portugal
-Ruanda
-Rumänien
 
+28. September 1963
+26. August
+1955
+22. Juni
+2009
+14. Dezember 1992 N
+13. September 1962
+5. Juli
+1961
 25. Juli
 1968
 19. Mai
@@ -3988,6 +4017,8 @@ Rumänien
 1992
 14. Februar
 1991
+18. Januar
+2007
 24. September 1984
 3. Januar
 1952
@@ -4008,20 +4039,19 @@ Rumänien
 1948
 11. Juli
 1950
+16. Dezember 1997
 14. März
 1946
-9. Oktober
-1975
-28. Dezember 1945
-31. Dezember 1945
-21. Dezember 1945
-12. Juni
-1986
-29. März
-1961
-30. September 1963
-15. Dezember 1972
 
+28. September 1963
+26. August
+1955
+22. Juni
+2009
+14. Dezember 1992
+13. September 1962
+5. Juli
+1961
 25. Juli
 1968
 19. Mai
@@ -4057,6 +4087,8 @@ Rumänien
 1992
 14. Februar
 1991
+18. Januar
+2007
 24. September 1984
 3. Januar
 1952
@@ -4077,34 +4109,30 @@ Rumänien
 1948
 11. Juli
 1950
+16. Dezember 1997
 14. März
 1946
-9. Oktober
-1975
-28. Dezember 1945
-31. Dezember 1945
-27. Dezember 1945
-12. Juni
-1986
-29. März
-1961
-30. September 1963
-15. Dezember 1972
-
-74
+77
 
 0.979.1
 
-Internationaler Währungsfonds
+Wirtschaftliche und technische Zusammenarbeit
 
 Vertragsstaaten
 
 Annahme
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Papua-Neuguinea
+Paraguay
+Peru
+Philippinen
+Polen
+Portugal
+Ruanda
+Rumänien
 Russland
 Salomoninseln
 Sambia
@@ -4115,6 +4143,7 @@ Saudi-Arabien
 Schweden
 Schweiz
 Senegal
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
@@ -4135,21 +4164,23 @@ Syrien
 Tadschikistan
 Tansania
 Thailand
+Timor-Leste
 Togo
 Tonga
 Trinidad und Tobago
 Tschad
-Tschechische Republik
-Tunesien
-Turkmenistan
-Türkei
-Uganda
-Ukraine
-Ungarn
-Uruguay
-Usbekistan
-Vanuatu
 
+9. Oktober
+1975
+28. Dezember 1945
+31. Dezember 1945
+21. Dezember 1945
+12. Juni
+1986
+29. März
+1961
+30. September 1963
+15. Dezember 1972
 1. Juni
 1992
 22. September 1978
@@ -4165,6 +4196,8 @@ Vanuatu
 1992
 31. August
 1962
+25. Februar
+1993
 30. Juni
 1977
 10. September 1962
@@ -4195,28 +4228,26 @@ Vanuatu
 10. September 1962
 3. Mai
 1949
+23. Juli
+2002
 1. August
 1962
 13. September 1985
 16. September 1963
 10. Juli
 1963
-1. Januar
-1993 N
-14. April
-1958
-22. September 1992
-11. März
-1947
-27. September 1963
-3. September 1992
-6. Mai
-1982
-11. März
-1946
-21. September 1992
-28. September 1981
 
+9. Oktober
+1975
+28. Dezember 1945
+31. Dezember 1945
+27. Dezember 1945
+12. Juni
+1986
+29. März
+1961
+30. September 1963
+15. Dezember 1972
 1. Juni
 1992
 22. September 1978
@@ -4232,6 +4263,8 @@ Vanuatu
 1992
 31. August
 1962
+25. Februar
+1993
 30. Juni
 1977
 10. September 1962
@@ -4261,40 +4294,39 @@ Vanuatu
 10. September 1962
 3. Mai
 1949
+23. Juli
+2002
 1. August
 1962
 13. September 1985
 16. September 1963
 10. Juli
 1963
-20. September 1990
-14. April
-1958
-22. September 1992
-11. März
-1947
-27. September 1963
-3. September 1992
-6. Mai
-1982
-11. März
-1946
-21. September 1992
-28. September 1981
-75
+
+78
 
 0.979.1
 
-Wirtschaftliche und technische Zusammenarbeit
+Internationaler Währungsfonds
 
 Vertragsstaaten
 
 Annahme
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Tschechische Republik
+Tunesien
+Turkmenistan
+Türkei
+Tuvalu
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staaten
@@ -4303,6 +4335,23 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+1. Januar
+1993 N
+14. April
+1958
+22. September 1992
+11. März
+1947
+24. Juni
+2010
+27. September 1963
+3. September 1992
+6. Mai
+1982
+11. März
+1946
+21. September 1992
+28. September 1981
 30. Dezember 1946
 22. September 1972
 20. Dezember 1945
@@ -4313,6 +4362,22 @@ Zypern
 1963
 21. Dezember 1961
 
+20. September 1990
+14. April
+1958
+22. September 1992
+11. März
+1947
+24. Juni
+2010
+27. September 1963
+3. September 1992
+6. Mai
+1982
+11. März
+1946
+21. September 1992
+28. September 1981
 30. Dezember 1946
 22. September 1972
 27. Dezember 1945
@@ -4323,4 +4388,10 @@ Zypern
 1963
 21. Dezember 1961
 
-76
+79
+
+0.979.1
+
+80
+
+Wirtschaftliche und technische Zusammenarbeit
