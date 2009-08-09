@@ -3,125 +3,137 @@ jurisdiction: "BS"
 number: "414.200"
 title: "Verordnung über die Abgabe von Lehrmitteln und Verbrauchsmaterialien"
 lang: "de"
-version: "2004-08-09"
-source: "https://www.lexfind.ch/tolv/11902/de"
+version: "2009-08-10"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/414.200/versions/3473/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3040"
-format: "pdf"
+format: "lexwork"
 ---
 
-Lehrmittelabgabe: V
-
 414.200
 
-Verordnung
-über die Abgabe von Lehrmitteln und Verbrauchsmaterialien
-Vom 25. März 1975
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 75 Abs. 3
-des Schulgesetzes vom 4. April 19291), auf den Antrag des Erziehungsrates, erlässt folgende Verordnung:
-I. Abgabe von Lehrmitteln und Verbrauchsmaterialien
-während der Dauer der Schulpflicht
-§ 1. Die Lehrmittel, einschliesslich Schreib- und Zeichenmaterial,
-werden in den Klassen 1–9, d. h. während der Dauer der Schulpflicht,
-im Rahmen der zur Verfügung stehenden Kredite grundsätzlich unentgeltlich abgegeben. Dasselbe gilt für Material, das im Werk- und Handarbeitsunterricht/Fachbereich Manuelle Gestaltung (textil und nichttextil) verwendet wird, sofern die Schülerin und der Schüler keinen
-erheblichen materiellen Gegenwert erhalten.2)
-2
-Das Erziehungsdepartement bestimmt aufgrund der von den Schulinspektionen begutachteten Anträge der Lehrerkonferenzen für jedes
-Lehrmittel, ob es nach Gebrauch den Schülern überlassen wird oder ob
-es zurückzugeben ist. Beim Übertritt von der Unter- in die Oberstufe
-werden für Bücher, welche die Schüler behalten, keine Zahlungen erhoben.
-3
-Schreib- und Zeichengeräte sowie Rechenhilfsmittel werden den
-Schülern ebenfalls grundsätzlich unentgeltlich abgegeben. Das Erziehungsdepartement entscheidet aufgrund des von der Schulleitung begutachteten Antrages der Lehrerkonferenz, ob die Abgabe leihweise
-oder zu Eigentum erfolgt.
-§ 2. Für die Lehrmittel sind Minimalgebrauchszeiten festzusetzen.
-Für Lehrbücher beträgt die Minimalgebrauchszeit ein Jahr. Gut erhaltene Lehrmittel sind, auch wenn deren Gebrauchsdauer abgelaufen
-ist, weiter zu verwenden. Der Entscheid über die Festsetzung der Minimalgebrauchszeiten der Lehrmittel steht dem Erziehungsdepartement
-zu, das zuvor einen Bericht der Schulvorsteher und der Schulmaterialverwaltung einzuholen hat.
-2
+Verordnung über die Abgabe von Lehrmitteln und Verbrauchsmaterialien
 
-§ 3. Die Schüler sind verpflichtet, zu den ihnen übergebenen Lehrmitteln und Materialien Sorge zu tragen. Die Lehrer haben über die
-sorgsame Behandlung der Lehrmittel und Materialien zu wachen.
-2
-Die Verwalter der obligatorischen Lehrmittel und des allgemeinen
-Schulmaterials sind befugt, durch persönliche Besuche in den Klassen
-die Einhaltung der bestehenden Vorschriften zu überwachen.
+Vom 25. März 1975 (Stand 10. August 2009)
 
-1)
-2)
+Der Regierungsrat des Kantons Basel-Stadt,
 
-SG 410.100.
-§ 1 Abs. 1 in der Fassung des RRB vom 6. 9. 1994 (wirksam seit 1. 1. 1995).
+gestützt auf § 75 Abs. 3 des Schulgesetzes vom 4. April 1929[^1], auf den Antrag des Erziehungsrates,
 
-1
-1. 10. 2004 68
+erlässt folgende Verordnung:
 
-414.200
+# I. Abgabe von Lehrmitteln und Verbrauchsmaterialien während der Dauer der Schulpflicht
 
-Lehrmittel / Schulmaterial / Bibliotheken
+###### § 1
 
-§ 4. Die leihweise abgebenen Lehrmittel tragen einen Kontrollzettel,
-auf dem der Schüler seinen Namen, das Empfangs- und das Rückgabedatum einzutragen hat.
-§ 5. Verlorengegangene, beschmutzte oder beschädigte Lehrmittel,
-die vor Ablauf der Gebrauchsdauer ausgeschaltet werden müssen, sind
-durch die Schüler oder deren gesetzliche Vertreter auf eigene Kosten
-zu ersetzen. Die Höhe der Entschädigung ist anhand der von der Schulmaterialverwaltung herausgegebenen Preisliste festzusetzen.
-II. Abgabe von Lehrmitteln, Verbrauchs- und Unterrichtsmaterialien
-an der Oberstufe (10.–12. Schuljahr)3)
-§ 6.4) An der Oberstufe werden die Lehrmittel von den Schülern beschafft und bezahlt. Die Schulen können gewisse Lehrmittel leihweise
-abgeben.
-§ 7.5)
-§ 8.6) Den Schülern in den Klassen der Oberstufe werden die Anschaffungskosten für das Verbrauchs- und Unterrichtsmaterial in Form
-eines Pauschalbeitrags auferlegt. Dieser entspricht dem Durchschnitt
-der Kosten pro Schüler.
-§ 9.7) Hinsichtlich der Behandlung der leihweise abgegebenen Lehrmittel und der Verbrauchsmaterialien gelten sinngemäss die §§ 3 und 5.
-§ 10. Die Kosten der Praktika übernimmt der Staat, sofern der Schüler keinen erheblichen materiellen Gegenwert erhält.
-2
-Dasselbe gilt für das Übungsmaterial, das im Zeichen-, Werk- und
-Handarbeitsunterricht verwendet wird.
-§ 11.8)
+<sup>1</sup> Die Lehrmittel, einschliesslich Schreib- und Zeichenmaterial, werden in den Klassen 1–11, d. h. während der Dauer der Schulpflicht, im Rahmen der zur Verfügung stehenden Kredite grundsätzlich unentgeltlich abgegeben. Dasselbe gilt für Material, das in den Gestaltungsfächern verwendet wird, sofern die Schülerin und der Schüler keinen erheblichen materiellen Gegenwert erhalten. \*
 
-3)
+<sup>2</sup> ... \*
 
-Abschnittstitel II in der Fassung des RRB vom 6. 4. 2004 (wirksam seit 9. 8.
-2004).
-§§ 4, 8, 9 und 12 in der Fassung des RRB vom 6. 4. 2004 (wirksam seit 9. 8. 2004).
-5)
-§§ 7 und 11 aufgehoben durch RRB vom 6. 4. 2004 (wirksam seit 9. 8. 2004).
-6)
-§ 8: Siehe Fussnote 4.
-7)
-§ 9: Siehe Fussnote 4.
-8)
-§ 11: Siehe Fussnote 5.
-4)
+<sup>3</sup> ... \*
 
-2
+###### § 2 \* …
 
-Lehrmittelabgabe: V
+###### § 3 \*
 
-414.200
+<sup>1</sup> Die Schülerinnen und Schüler sind verpflichtet, zu den ihnen übergebenen Lehrmitteln und Materialien Sorge zu tragen. Die Lehrpersonen haben über die sorgsame Behandlung der Lehrmittel und Materialien zu wachen.
 
-III. Lehrmittel und Verbrauchsmaterialien an den Berufsschulen9)
-§ 12.10) Die Finanzierung der Lehrmittel und Verbrauchsmaterialien
-während der beruflichen Grundbildung (Berufslehren inkl. Berufsmaturität) wird in den Erlassen über die Berufsbildung geregelt.
-2
-Für die berufliche Vorbildung sowie die berufsorientierte Weiterbildung gelten die Bestimmungen für die Oberen Schulen.
-IV. Übergangsbestimmung
-§ 13. Für die Fortbildungsabteilung der Realschule gelten bis zur Zusammenlegung mit der Mädchenoberschule die Bestimmungen des
-Abschn. I.
-V. Schlussbestimmungen
-§ 14. Durch die vorliegende Verordnung wird die Verordnung über
-die Abgabe von Lehrmitteln und Verbrauchsmaterialien vom 2. Mai
-1962 aufgehoben.
-Diese Verordnung ist zu publizieren; sie tritt auf den Beginn des
-Schuljahres 1975/76 in Wirksamkeit.
+###### § 4 \* …
 
-9)
+###### § 5
 
-Abschnittstitel III in der Fassung des RRB vom 6. 4. 2004 (wirksam seit 9. 8.
-2004).
-10)
-§ 12: Siehe Fussnote 4.
+<sup>1</sup> Verlorengegangene, beschmutzte oder beschädigte Lehrmittel, die vor Ablauf der Gebrauchsdauer ausgesondert werden müssen, sind durch die Schülerinnen und Schüler oder deren gesetzlichen Vertretungen auf eigene Kosten zu ersetzen. Die Höhe der Entschädigung ist anhand der von der Schulmaterialverwaltung herausgegebenen Preisliste festzusetzen. \*
 
-3
-1. 10. 2004 68
+# II. Abgabe von Lehrmitteln, Verbrauchs- und Unterrichtsmaterialien im 12.–14. Schuljahr \*
+
+###### § 6 \*
+
+<sup>1</sup> Im 12.–14. Schuljahr werden die Lehrmittel von den Schülerinnen und Schülern beschafft und bezahlt. Die Schulen können gewisse Lehrmittel leihweise abgeben.
+
+###### § 7 \* …
+
+###### § 8 \*
+
+<sup>1</sup> Den Schülerinnen und Schülern werden im 12.–14. Schuljahr die Anschaffungskosten für das Verbrauchs- und Unterrichtsmaterial in Form eines Pauschalbeitrags auferlegt. Dieser entspricht dem Durchschnitt der Kosten pro Schülerin bzw. pro Schüler.
+
+###### § 9 \*
+
+<sup>1</sup> Hinsichtlich der Behandlung der leihweise abgegebenen Lehrmittel und der Verbrauchsmaterialien gelten sinngemäss die §§ 3 und 5.
+
+###### § 10
+
+<sup>1</sup> Die Kosten der Praktika übernimmt der Staat, sofern der Schüler keinen erheblichen materiellen Gegenwert erhält.
+
+<sup>2</sup> Dasselbe gilt für das Übungsmaterial, das in den Gestaltungsfächern verwendet wird.[^2]
+
+###### § 11 \* …
+
+# III. Lehrmittel und Verbrauchsmaterialien an den Berufsfachschulen \*
+
+###### § 12
+
+<sup>1</sup> Die Finanzierung der Lehrmittel und Verbrauchsmaterialien während der beruflichen Grundbildung (Berufslehren inkl. Berufsmaturität) wird in den Erlassen über die Berufsbildung geregelt. \*
+
+<sup>2</sup> Für die berufliche Vorbildung sowie die berufsorientierte Weiterbildung gelten die Bestimmungen für das 12.–14. Schuljahr. \*
+
+# IV. Übergangsbestimmung
+
+###### § 13
+
+<sup>1</sup> Für die Fortbildungsabteilung der Realschule gelten bis zur Zusammenlegung mit der Mädchenoberschule die Bestimmungen des Abschnitts I.
+
+# V. Schlussbestimmungen
+
+###### § 14
+
+<sup>1</sup> Durch die vorliegende Verordnung wird die Verordnung über die Abgabe von Lehrmitteln und Verbrauchsmaterialien vom 2. Mai 1962 aufgehoben.
+
+Diese Verordnung ist zu publizieren; sie tritt auf den Beginn des Schuljahres 1975/76 in Wirksamkeit.
+
+KB 05.04.1975
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 25.03.1975 | 25.03.1975 | Erlass | Erstfassung | KB 05.04.1975 |
+| 06.04.2004 | 09.08.2004 | § 7 | aufgehoben | - |
+| 06.04.2004 | 09.08.2004 | § 9 | totalrevidiert | - |
+| 06.04.2004 | 09.08.2004 | § 11 | aufgehoben | - |
+| 06.04.2004 | 09.08.2004 | § 12 Abs. 1 | geändert | - |
+| 26.05.2009 | 10.08.2009 | § 1 Abs. 1 | geändert | - |
+| 26.05.2009 | 10.08.2009 | § 1 Abs. 2 | aufgehoben | - |
+| 26.05.2009 | 10.08.2009 | § 1 Abs. 3 | aufgehoben | - |
+| 26.05.2009 | 10.08.2009 | § 2 | aufgehoben | - |
+| 26.05.2009 | 10.08.2009 | § 3 | totalrevidiert | - |
+| 26.05.2009 | 10.08.2009 | § 4 | aufgehoben | - |
+| 26.05.2009 | 10.08.2009 | § 5 Abs. 1 | geändert | - |
+| 26.05.2009 | 10.08.2009 | Titel II. | geändert | - |
+| 26.05.2009 | 10.08.2009 | § 6 | totalrevidiert | - |
+| 26.05.2009 | 10.08.2009 | § 8 | totalrevidiert | - |
+| 26.05.2009 | 10.08.2009 | Titel III. | geändert | - |
+| 26.05.2009 | 10.08.2009 | § 12 Abs. 2 | geändert | - |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.03.1975 | 25.03.1975 | Erstfassung | KB 05.04.1975 |
+| § 1 Abs. 1 | 26.05.2009 | 10.08.2009 | geändert | - |
+| § 1 Abs. 2 | 26.05.2009 | 10.08.2009 | aufgehoben | - |
+| § 1 Abs. 3 | 26.05.2009 | 10.08.2009 | aufgehoben | - |
+| § 2 | 26.05.2009 | 10.08.2009 | aufgehoben | - |
+| § 3 | 26.05.2009 | 10.08.2009 | totalrevidiert | - |
+| § 4 | 26.05.2009 | 10.08.2009 | aufgehoben | - |
+| § 5 Abs. 1 | 26.05.2009 | 10.08.2009 | geändert | - |
+| Titel II. | 26.05.2009 | 10.08.2009 | geändert | - |
+| § 6 | 26.05.2009 | 10.08.2009 | totalrevidiert | - |
+| § 7 | 06.04.2004 | 09.08.2004 | aufgehoben | - |
+| § 8 | 26.05.2009 | 10.08.2009 | totalrevidiert | - |
+| § 9 | 06.04.2004 | 09.08.2004 | totalrevidiert | - |
+| § 11 | 06.04.2004 | 09.08.2004 | aufgehoben | - |
+| Titel III. | 26.05.2009 | 10.08.2009 | geändert | - |
+| § 12 Abs. 1 | 06.04.2004 | 09.08.2004 | geändert | - |
+| § 12 Abs. 2 | 26.05.2009 | 10.08.2009 | geändert | - |
+
+[^1]: SG 410.100.
+[^2]: § 10 Abs. 2 geändert durch RRB vom 26. 5. 2009 (wirksam seit 10. 8. 2009).
