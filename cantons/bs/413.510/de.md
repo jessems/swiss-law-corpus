@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.510"
 title: "Verordnung über die Zeugnisse, die Promotionen und Remotionen an der Verkehrsschule"
 lang: "de"
-version: "2000-08-14"
-source: "https://www.lexfind.ch/tolv/14243/de"
+version: "2009-08-10"
+source: "https://www.lexfind.ch/tolv/14245/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3428"
 format: "pdf"
 ---
@@ -22,16 +22,21 @@ Abs. 1 des Schulgesetzes vom 4. April 19291), auf Antrag des Erziehungsrates, fo
 
 i. zeugnisse
 Allgemeines
-§ 1. Die Zeugnisse werden jeweils auf Semesterende ausgestellt.
-Die Zeugnisse geben über die Leistungen der Schülerinnen und
-Schüler sowie über die Regelmässigkeit des Schulbesuches Aufschluss
-und halten die Beschlüsse der Zeugniskonferenz fest.
-3
-Die Klassenlehrkräfte sind für die Ausstellung der Zeugnisse verantwortlich und unterzeichnen sie. Die mündigen Schülerinnen und Schüler oder die Inhaberinnen und Inhaber der elterlichen Gewalt bestätigen mit ihrer Unterschrift, vom Zeugnis Kenntnis genommen zu
-haben.
+§ 1.2) Die Zeugnisse geben über die Leistungen der Schülerinnen und
+Schüler sowie über die Regelmässigkeit des Schulbesuchs Aufschluss
+und halten die massgeblichen Beschlüsse der Zeugnisklassenkonferenz
+fest.
 2
-
-§ 2. Allfällige Ausführungsbestimmungen werden vom Rektorat erlassen.
+Die Zeugnisse werden zweimal jährlich, vor dem Semesterwechsel
+und vor Schuljahresschluss, ausgestellt.
+3
+Der Zeugnisklassenkonferenz gehören all jene Lehrkräfte einer
+Klasse an, welche eine Note setzen oder an der Notensetzung beteiligt
+sind.
+4
+Die Klassenlehrkraft unterzeichnet die Zeugnisse. Die mündigen
+Schülerinnen und Schüler oder die Inhaberinnen und Inhaber der elterlichen Sorge bestätigen mit ihrer Unterschrift, vom Zeugnis Kenntnis genommen zu haben.
+§ 2.3)Allfällige Ausführungsbestimmungen werden von der Schulleitung erlassen.
 Notengebung
 § 3. Die Leistungen werden durch ganze Noten 6 bis 1 (6 = sehr gut,
 5 = gut, 4 = genügend, 3 = ungenügend, 2 = schlecht, 1 = sehr schlecht)
@@ -40,29 +45,39 @@ stehen für ungenügende Leistungen.
 2
 Leistungsnoten werden in jedem Zeugnis in allen Promotionsfächern
 erteilt, welche während der vorangehenden Zeugnisperiode unterrichtet worden sind. Ob und wann in den übrigen Fächern Noten erteilt
-werden, entscheidet das Rektorat in Absprache mit der betroffenen
-Fachkonferenz.
+werden, entscheidet die Schulleitung in Absprache mit der betroffenen
+Fachkonferenz.4)
+
+1)
+
+SG 410.100.
+§§ 1, 9, 10 samt Titel, 17 und 23 samt Titel in der Fassung des RRB vom 22. 9.
+2009 (wirksam seit 10. 8. 2009, publiziert am 26. 9. 2009).
+3)
+§§ 2, 3 Abs. 2, 4 Abs. 3, 6 Abs. 2 und 3, 20 Abs. 2, 21 und 22 geändert durch RRB
+vom 22. 9. 2009 (wirksam seit 10. 8. 2009, publiziert am 26. 9. 2009).
+4)
+§ 3 Abs. 2: Siehe Fussnote 3.
+2)
+
+1
+1. 1. 2010 83
+
+413.510
+
+Mittelschulen
+
 § 4. Für die Erteilung der Fachnoten ist die in dem betreffenden Fach
 unterrichtende Lehrkraft zuständig.
 2
 Die Fachlehrkräfte sind verpflichtet, in ihrem Fach allen Schülerinnen und Schülern eine Note zu erteilen.
 3
 Fehlen für die Erteilung der Noten die nötigen Unterlagen, so kann
-das Rektorat auf Antrag der Fachlehrkraft eine Semesterprüfung anordnen.
+die Schulleitung auf Antrag der Fachlehrkraft eine Semesterprüfung
+anordnen.5)
 4
 Für eine ohne triftigen Grund versäumte angekündigte Prüfung bzw.
 Semesterprüfung wird die Note 1 gesetzt.
-1)
-
-SG 410.100.
-
-1
-1. 9. 2000 56
-
-413.510
-
-Mittelschulen
-
 Promotionsfächer
 § 5. Für das weitere Fortkommen sind die Leistungsnoten in den
 nachstehend aufgeführten Promotionsfächern massgebend:
@@ -80,20 +95,25 @@ Informatik
 Pflichtwahlfächer 1. Klasse (ein Fach ist gemäss Stundentafel zu belegen)
 Pflichtwahlfächer 2. Klasse (ein Fach ist gemäss Stundentafel zu belegen)
 Schulbesuch und Teilnahme an obligatorischen Schulveranstaltungen
-§ 6. Die Schülerinnen und Schüler sind zum regelmässigen Schulbesuch verpflichtet.
+§ 6.6) Die Schülerinnen und Schüler sind zum regelmässigen Schulbesuch verpflichtet.
 2
-Die Schülerinnen und Schüler sind verpflichtet, an allen vom Rektorat als obligatorisch erklärten Schulveranstaltungen teilzunehmen.
+Die Schülerinnen und Schüler sind verpflichtet, an allen von der
+Schulleitung als obligatorisch erklärten Schulveranstaltungen teilzunehmen.
 3
-Das Rektorat entscheidet in begründeten Fällen über Ausnahmen.
+Die Schulleitung entscheidet in begründeten Fällen über Ausnahmen.
 Klassenkonferenz
-§ 7. An den Klassenkonferenzen besprechen die Klassenlehrkräfte
-mit den in derselben Klasse unterrichtenden Lehrkräften die Zeugnisse der Schülerinnen und Schüler, insbesondere derjenigen, deren
-Fortkommen in der Klasse als gefährdet erscheint. Sie fassen Beschluss
-über die an der Zeugniskonferenz zu stellenden Anträge.
+§ 7.7)
 Zeugniskonferenz
-§ 8. Der Zeugniskonferenz gehören alle Lehrkräfte des Wirtschaftsgymnasiums und der Wirtschaftsmittelschule an.
-2
-In den Zeugniskonferenzen stellen die Klassenlehrkräfte die Anträge gemäss § 7 dieser Verordnung. Diese werden von der Zeugniskonferenz behandelt und die entsprechenden Beschlüsse validiert.
+§ 8.8)
+5)
+
+§ 4 Abs. 3: Siehe Fussnote 3.
+§ 6 Abs. 2 und 3: Siehe Fussnote 3.
+§§ 7 und 8 aufgehoben durch RRB vom 22. 9. 2009 (wirksam seit 10. 8. 2009, publiziert am 26. 9. 2009).
+8)
+§ 8: Siehe Fussnote 7.
+6)
+7)
 
 2
 
@@ -102,18 +122,29 @@ Promotionsverordnung VS
 413.510
 
 Beschlussfassung
-§ 9. Spätestens vier Tage vor der Zeugniskonferenz, deren Datum
-das Rektorat festlegt, müssen die Noten dem Rektorat bekannt gegeben werden. An einem der drei nachfolgenden Tage findet die Klassenkonferenz statt.
+§ 9.9) Zu Beginn des Schuljahres legt die Schulleitung fest, bis zu welchem Datum die Noten in den Zeugnistabellen eingetragen sein müssen. In der Folge finden an den von der Schulleitung bestimmten Daten
+unter der Leitung der Klassenlehrkräfte die Zeugnisklassenkonferenzen statt. In der Zeugnisklassenkonferenz werden die Zeugnisnoten
+durch die Fachlehrkräfte festgesetzt, die Zeugnisse namentlich jener
+Schülerinnen und Schüler besprochen, deren Fortkommen in der
+Klasse als gefährdet erscheint, und Beschlüsse über die Verfügungen
+gemäss §§ 10–17 gefasst.
 2
-Am Tag vor der Zeugniskonferenz stehen dem Rektorat die von der
-Klassenkonferenz beschlossenen Notenanträge zur Verfügung. Noten
-dürfen ab diesem Zeitpunkt nur mit Zustimmung des Rektorates geändert werden.
+Die Zeugnisnoten und Verfügungen gemäss §§ 10–17 werden im Anschluss an die Zeugnisklassenkonferenz durch deren Mitglieder mittels
+Unterschrift definitiv festgesetzt bzw. erlassen.
 3
-Nach der Zeugniskonferenz dürfen Noten und die übrigen Beschlüsse nur geändert werden, wenn der Fachlehrkraft oder bei der Beschlussfassung der Zeugniskonferenz nachweisbar ein Irrtum unterlaufen ist oder die Voraussetzungen einer Wiedererwägung gegeben sind.
-In diesem Falle bedarf die Änderung der Genehmigung durch die
-Zeugniskonferenz.
-Zeugnisversand
-§ 10. Zeugnisse, welche keine ordnungsgemässe Promotion beinhalten, sind sogleich nach der Zeugniskonferenz von den Klassenlehrkräften an die mündigen Schülerinnen und Schüler oder an die Inhaberinnen und Inhaber der elterlichen Gewalt zuzustellen.
+Nach der Zeugnisklassenkonferenz dürfen Zeugnisnoten und Verfügungen nur geändert werden, wenn bei der Notengebung durch die
+Fachlehrkräfte oder bei der Beschlussfassung der Zeugnisklassenkonferenz nachweisbar ein Irrtum unterlaufen ist. In diesem Fall bedarf die
+Änderung der Genehmigung durch die Schulleitung.
+4
+Die Zeugnisklassenkonferenz fällt ihre Entscheide mit Mehrheitsbeschluss. Jede an der Zeugnisklassenkonferenz anwesende Lehrperson
+hat eine Stimme.
+Abgabe der Zeugnisse10)
+§ 10.10) Nach der Zeugnisklassenkonferenz werden die Zeugnisse von
+der Klassenlehrkraft unterzeichnet und an einem von der Schulleitung
+festgesetzten Datum den Schülerinnen und Schülern persönlich ausgehändigt.
+2
+Zeugnisse, welche keine ordnungsgemässe Beförderung beinhalten,
+sind an dem von der Schulleitung festgesetzten Datum den Inhaberinnen und Inhabern der elterlichen Sorge oder den mündigen Schülerinnen und Schülern zuzustellen.
 Beförderung
 § 11. Befördert werden diejenigen Schülerinnen und Schüler, auf die
 die §§ 13, 14, 15 und 16 dieser Verordnung keine Anwendung finden.
@@ -122,6 +153,20 @@ Der Eintrag im Zeugnis lautet: befördert.
 Definitive Aufnahme bei vorangehender probeweiser Aufnahme
 § 12. Schülerinnen und Schüler, welche probeweise in die Verkehrsschule aufgenommen wurden, werden definitiv in die Schule aufgenommen, wenn auf sie der § 15 dieser Verordnung keine Anwendung
 findet.
+
+9)
+10)
+
+§ 9: Siehe Fussnote 2.
+§ 10 samt Titel: Siehe Fussnote 2.
+
+3
+1. 1. 2010 83
+
+413.510
+
+Mittelschulen
+
 Probeweise Beförderung
 § 13. Probeweise befördert wird, wer im Semesterzeugnis mindestens
 eines der folgenden Kriterien erfüllt:
@@ -130,14 +175,6 @@ grösser als die Summe aller Notenabweichungen von 4 nach oben;
 – im Zeugnis sind mehr als drei ungenügende Noten gesetzt.
 2
 Der Eintrag im Zeugnis lautet: probeweise befördert.
-
-3
-1. 9. 2000 56
-
-413.510
-
-Mittelschulen
-
 Nichtbeförderung
 § 14. Nicht befördert wird nach vorausgehender probeweiser Beförderung oder Probe auf Antrag, wer im Semesterzeugnis mindestens
 eines der in § 13 Abs. 1 dieser Verordnung genannten Kriterien erfüllt
@@ -151,36 +188,42 @@ Verordnung genannten Kriterien erfüllt ist.
 2
 Der Eintrag im Zeugnis lautet: removiert.
 Probe auf Antrag
-§ 16. Die Zeugniskonferenz kann auf Antrag der Klassenkonferenz
-eine Schülerin oder einen Schüler auch dann probeweise befördern,
-wenn die in § 13 dieser Verordnung genannten Voraussetzungen zwar
-nicht erfüllt sind, aber eine unzureichende Unterrichtspräsenz oder
-eine ungenügende Leistungsbereitschaft das erfolgreiche Weiterkommen an der Verkehrsschule ungewiss erscheinen lassen.
+§ 16.11) Die Zeugnisklassenkonferenz kann im Einverständnis der
+Schulleitung eine Schülerin oder einen Schüler auch dann probeweise
+befördern, wenn die in § 13 dieser Verordnung genannten Voraussetzungen zwar nicht erfüllt sind, aber eine unzureichende Unterrichtspräsenz oder eine ungenügende Leistungsbereitschaft das erfolgreiche
+Weiterkommen an der Verkehrsschule ungewiss erscheinen lassen.
 2
 Die auf Antrag erfolgte Beförderung auf Probe begründet die Klassenlehrkraft gegenüber der mündigen Schülerin oder dem mündigen
-Schüler oder den Inhaberinnen und Inhabern der elterlichen Gewalt in
-der Beilage zum Zeugnis schriftlich.
+Schüler oder den Inhaberinnen und Inhabern der elterlichen Sorge
+schriftlich.
 3
-Der Eintrag im Zeugnis lautet: probeweise befördert nach § 16 Promotionsverordnung.
-Ausnahmen
-§ 17. Auch wenn die Voraussetzungen gemäss den §§ 14 und 15 dieser
-Verordnung für eine Nichtbeförderung bzw. eine Wegweisung erfüllt
-sind, kann die Zeugniskonferenz auf Antrag der Klassenkonferenz von
-einer solchen absehen, wenn die Leistungen von Schülerinnen und
-Schülern durch unregelmässige Vorbildung, längere Krankheit oder
-ungünstige häusliche Verhältnisse entscheidend beeinträchtigt worden
-sind.
-2
-Der Eintrag im Zeugnis lautet: probeweise befördert nach § 17 Promotionsverordnung.
-3
-Eine probeweise Beförderung nach Abs. 1 soll für eine Schülerin
-bzw. einen Schüler grundsätzlich nur einmal zur Anwendung gelangen.
+In diesen Fällen lautet der Eintrag im Zeugnis: Probeweise befördert
+gemäss § 16 Promotionsverordnung.
+
+11)
 
 4
+
+§ 16: Abs. 1 und 2 geändert durch RRB vom 22. 9. 2009 (wirksam seit 10. 8.
+2009, publiziert am 26. 9. 2009); Abs. 3 in der Fassung desselben RRB.
 
 Promotionsverordnung VS
 
 413.510
+
+Ausnahmen
+§ 17.12) Auch wenn die Voraussetzungen für eine Nichtbeförderung
+bzw. eine Wegweisung gemäss §§ 14 und 15 erfüllt sind, kann die Zeugnisklassenkonferenz im Einverständnis der Schulleitung von einer solchen absehen, wenn die Leistungen einer Schülerin bzw. eines Schülers
+durch unregelmässige Vorbildung, längere Krankheit oder ungünstige
+häusliche Verhältnisse so beeinträchtigt worden sind, dass in einzelnen
+Fächern keine oder keine genügenden Noten erteilt werden konnten.
+2
+In diesen Fällen lautet die Eintragung im Zeugnis: Probeweise befördert gemäss § 14 Promotionsverordnung.
+3
+Die mündige Schülerin oder der mündige Schüler bzw. die Inhaberin
+oder der Inhaber der elterlichen Sorge sind dafür verantwortlich, dass
+die Klassenlehrkraft über die in Abs. 1 genannten Beeinträchtigungen
+spätestens acht Tage vor der Zeugnisklassenkonferenz in Kenntnis gesetzt wird. Spätestens bis zur Zeugnisklassenkonferenz sind entsprechende Dokumente beizubringen.
 
 ii. beurteilungsgespräche
 § 18. Mit jeder Schülerin und mit jedem Schüler wird pro Schuljahr
@@ -195,17 +238,34 @@ Klassenwiederholung
 § 20. Schülerinnen und Schüler, die an der Verkehrsschule mehr als
 einmal wegen ungenügender Leistungen nicht befördert werden, werden von der Schule gewiesen.
 2
-Das Rektorat entscheidet in begründeten Fällen über Ausnahmen.
+Die Schulleitung entscheidet in begründeten Fällen über Ausnahmen.13)
+
+12)
+13)
+
+§ 17: Siehe Fussnote 2.
+§ 20 Abs. 2: Siehe Fussnote 3.
+
+5
+1. 1. 2010 83
+
+413.510
+
+Mittelschulen
+
 Austritt
-§ 21. Treten Schülerinnen und Schüler innerhalb von acht Tagen vor
-der Zeugniskonferenz aus der Schule aus, so erhalten sie ein vollständiges Zeugnis.
+§ 21.14) Treten Schülerinnen und Schüler innerhalb von acht Tagen
+vor der Zeugnisklassenkonferenz aus der Schule aus, so erhalten sie ein
+vollständiges Zeugnis.
 Wiedereintritt
-§ 22. Das Rektorat entscheidet über die Bedingungen eines Wiedereintritts.
+§ 22.15) Die Schulleitung entscheidet über die Bedingungen eines
+Wiedereintritts.
 
 iv. rechtsmittel
-§ 23. Gegen Zeugnisse und gegen Verfügungen des Rektorates kann
-nach den allgemeinen Bestimmungen an die Vorsteherin bzw. den Vorsteher des Erziehungsdepartementes rekurriert werden. Diese bzw.
-dieser entscheidet endgültig.
+Rekurs16)
+§ 23.16) Gegen Zeugnisse und gegen Verfügungen der Schulleitung
+kann nach den Bestimmungen des Organisationsgesetzes an die Vorsteherin bzw. den Vorsteher des Erziehungsdepartements rekurriert
+werden.
 
 v. schluss- und übergangsbestimmungen
 § 24. Auf die ab Schuljahr 2000/2001 neu gebildeten Klassen der Verkehrsschule findet die Verordnung über die Zeugnisse und die Promotionen und Remotionen für die Kantonale Handelsschule Basel vom
@@ -213,5 +273,12 @@ v. schluss- und übergangsbestimmungen
 2
 Diese Verordnung ist zu publizieren; sie wird auf Beginn des Schuljahres 2000/2001 am 14. August 2000 wirksam.
 
-5
-1. 9. 2000 56
+14)
+
+§ 21: Siehe Fussnote 3.
+§ 22: Siehe Fussnote 3.
+16)
+§ 23 samt Titel: Siehe Fussnote 2.
+15)
+
+6
