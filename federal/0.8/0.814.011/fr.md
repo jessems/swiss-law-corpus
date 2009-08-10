@@ -4,8 +4,8 @@ sr: "0.814.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/802"
 title: "Protocole de Kyoto du 11 décembre 1997 à la Convention-cadre des Nations Unies sur les changements climatiques (avec annexes)"
 lang: "fr"
-version: "2007-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20071115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20071115-fr-pdf-a.pdf"
+version: "2009-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20090811/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20090811-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 2 juin 20031
 Instrument de ratification déposé par la Suisse le 9 juillet 2003
 Entré en vigueur pour la Suisse le 16 février 2005
 
-(Etat le 17 janvier 2008)
+(Etat le 11 août 2009)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention-cadre des Nations Unies sur les changements climatiques (ci-après dénommée la «Convention»),
@@ -417,8 +417,7 @@ Toutes les Parties, tenant compte de leurs responsabilités communes mais diffé
 de leurs objectifs et de leur situation, sans prévoir de nouveaux engagements pour
 les Parties qui ne sont pas visées à l’annexe I mais en réaffirmant ceux qui sont déjà
 énoncés au par. 1 de l’art. 4 de la Convention et en continuant à progresser dans
-l’exécution de ces engagements afin de parvenir à un développement durable,
-compte tenu des par. 3, 5 et 7 de l’art. 4 de la Convention.
+l’exécution de ces engagements afin de parvenir à un développement durable, compte tenu des par. 3, 5 et 7 de l’art. 4 de la Convention.
 a)
 
 10
@@ -435,8 +434,7 @@ Changements climatiques - Prot. de Kyoto
 
 l’absorption par les puits des gaz à effet de serre non réglementés par le Protocole de Montréal, en utilisant des méthodologies comparables qui devront
 être arrêtées par la Conférence des Parties et être conformes aux directives
-pour l’établissement des communications nationales adoptées par cette
-même Conférence;
+pour l’établissement des communications nationales adoptées par cette même Conférence;
 b)
 
 élaborent, appliquent, publient et mettent régulièrement à jour des programmes nationaux et, là où il y a lieu, régionaux, contenant des mesures destinées à atténuer les changements climatiques et des mesures destinées à faciliter une adaptation appropriée à ces changements;
@@ -460,9 +458,7 @@ c)
 coopèrent afin de promouvoir des modalités efficaces pour mettre au point,
 appliquer et diffuser des technologies, savoir-faire, pratiques et procédés
 écologiquement rationnels présentant un intérêt du point de vue des changements climatiques, et prennent toutes les mesures possibles pour promouvoir, faciliter et financer, selon qu’il convient, l’accès à ces ressources ou
-leur transfert, en particulier au profit des pays en développement, ce qui
-passe notamment par l’élaboration de politiques et de programmes visant à
-assurer efficacement le transfert de technologies écologiquement rationnelles
+leur transfert, en particulier au profit des pays en développement, ce qui passe notamment par l’élaboration de politiques et de programmes visant à assurer efficacement le transfert de technologies écologiquement rationnelles
 appartenant au domaine public ou relevant du secteur public et l’instauration
 d’un environnement porteur pour le secteur privé afin de faciliter et de renforcer l’accès aux technologies écologiquement rationnelles ainsi que leur
 transfert;
@@ -1133,7 +1129,13 @@ Ukraine*
 
 Pays en transition vers une économie de marché.
 
-Champ d’application le 17 janvier 20084
+25
+
+0.814.011
+
+Protection de l'équilibre écologique
+
+Champ d’application le 11 août 20094
 Etats parties
 
 Ratification
@@ -1148,6 +1150,7 @@ Antigua-et-Barbuda
 Arabie Saoudite
 Argentine*
 Arménie
+Australie*
 Autriche
 Azerbaïdjan
 Bahamas
@@ -1165,6 +1168,17 @@ Botswana
 Brésil
 Bulgarie
 Burkina Faso
+Burundi
+Cambodge
+Cameroun
+Canada
+Cap-Vert
+Chili
+Chine
+Hong Kong
+Macao
+Chypre
+Colombie
 
 31 juillet
 1er avril
@@ -1175,6 +1189,7 @@ Burkina Faso
 31 janvier
 28 septembre
 25 avril
+12 décembre
 31 mai
 28 septembre
 9 avril
@@ -1192,8 +1207,21 @@ Burkina Faso
 23 août
 15 août
 31 mars
+18 octobre
+22 août
+28 août
+17 décembre
+10 février
+26 août
+30 août
+8 avril
+14 janvier
+16 juillet
+30 novembre
 
 4
+
+26
 
 Entrée en vigueur
 
@@ -1206,6 +1234,7 @@ Entrée en vigueur
 2005 A
 2001
 2003 A
+2007
 2002
 2000 A
 1999 A
@@ -1223,6 +1252,17 @@ Entrée en vigueur
 2002
 2002
 2005 A
+2001 A
+2002 A
+2002 A
+2002
+2006 A
+2002
+2002
+2003
+2008
+1999 A
+2001 A
 
 16 février
 30 juin
@@ -1233,6 +1273,7 @@ Entrée en vigueur
 1er mai
 16 février
 16 février
+11 mars
 16 février
 16 février
 16 février
@@ -1250,6 +1291,17 @@ Entrée en vigueur
 16 février
 16 février
 29 juin
+16 février
+16 février
+16 février
+16 février
+11 mai
+16 février
+16 février
+16 février
+14 janvier
+16 février
+16 février
 
 2005
 2005
@@ -1260,6 +1312,7 @@ Entrée en vigueur
 2005
 2005
 2005
+2008
 2005
 2005
 2005
@@ -1277,31 +1330,33 @@ Entrée en vigueur
 2005
 2005
 2005
+2005
+2005
+2005
+2005
+2006
+2005
+2005
+2005
+2008
+2005
+2005
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
-25
-
 0.814.011
 
-Protection de l'équilibre écologique
+Changements climatiques - Prot. de Kyoto
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Burundi
-Cambodge
-Cameroun
-Canada
-Cap-Vert
-Chili
-Chinea
-Hong Kong
-Chypre
-Colombie
+Entrée en vigueur
+
+Comores
 Communauté européenne
 (CE/UE/CEE)*
 Congo (Brazzaville)
@@ -1312,7 +1367,7 @@ Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba
-Danemarkb
+Danemarka
 Djibouti
 Dominique
 Egypte
@@ -1337,50 +1392,23 @@ Guinée
 Guinée équatoriale
 Guinée-Bissau
 Guyana
+Haïti
+Honduras
+Hongrie
+Iles Cook
+Iles Marshall
+Iles Salomon
+Inde
+Indonésie
+Iran
 
-18 octobre
-22 août
-28 août
-17 décembre
-10 février
-26 août
-30 août
-8 avril
-16 juillet
-30 novembre
+10 avril
 
-2001 A
-2002 A
-2002 A
-2002
-2006 A
-2002
-2002
-2003
-1999 A
-2001 A
+2008 A
 
-16 février
-16 février
-16 février
-16 février
-11 mai
-16 février
-16 février
-16 février
-16 février
-16 février
+9 juillet
 
-2005
-2005
-2005
-2005
-2006
-2005
-2005
-2005
-2005
-2005
+2008
 
 31 mai
 12 février
@@ -1416,6 +1444,15 @@ Guyana
 16 août
 18 novembre
 5 août
+6 juillet
+19 juillet
+21 août
+27 août
+11 août
+13 mars
+26 août
+3 décembre
+22 août
 
 2002
 2007 A
@@ -1451,6 +1488,15 @@ Guyana
 2000 A
 2005 A
 2003 A
+2005 A
+2000
+2002 A
+2001
+2003
+2003
+2002 A
+2004
+2005 A
 
 16 février
 13 mai
@@ -1486,6 +1532,15 @@ Guyana
 16 février
 16 février
 16 février
+4 octobre
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+3 mars
+20 novembre
 
 2005
 2007
@@ -1521,29 +1576,26 @@ Guyana
 2005
 2006
 2005
-
-26
-
-Entrée en vigueur
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+27
 
 0.814.011
 
-Changements climatiques - Prot. de Kyoto
+Protection de l'équilibre écologique
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Haïti
-Honduras
-Hongrie
-Iles Cook
-Iles Marshall
-Iles Salomon
-Inde
-Indonésie
-Iran
 Irlande
 Islande
 Israël
@@ -1551,6 +1603,7 @@ Italie
 Jamaïque
 Japon
 Jordanie
+Kazakhstan
 Kenya
 Kirghizistan
 Kiribati*
@@ -1580,16 +1633,15 @@ Moldova
 Monaco
 Mongolie
 Monténégro
+Mozambique
+Myanmar
+Namibie
+Nauru*
+Népal
+Nicaragua
+Niger
+Nigéria
 
-6 juillet
-19 juillet
-21 août
-27 août
-11 août
-13 mars
-26 août
-3 décembre
-22 août
 31 mai
 23 mai
 15 mars
@@ -1597,6 +1649,7 @@ Monténégro
 28 juin
 4 juin
 17 janvier
+19 juin
 25 février
 13 mai
 7 septembre
@@ -1626,18 +1679,19 @@ Monténégro
 27 février
 15 décembre
 4 juin
+18 janvier
+13 août
+4 septembre
+16 août
+16 septembre
+18 novembre
+30 septembre
+10 décembre
+
+28
 
 Entrée en vigueur
 
-2005 A
-2000
-2002 A
-2001
-2003
-2003
-2002 A
-2004
-2005 A
 2002
 2002 A
 2004
@@ -1645,6 +1699,7 @@ Entrée en vigueur
 1999 A
 2002
 2003 A
+2009
 2005 A
 2003 A
 2000 A
@@ -1674,16 +1729,15 @@ Entrée en vigueur
 2006
 1999 A
 2007 A
+2005 A
+2003 A
+2003 A
+2001 A
+2005 A
+1999
+2004
+2004 A
 
-4 octobre
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-3 mars
-20 novembre
 16 février
 16 février
 16 février
@@ -1691,6 +1745,7 @@ Entrée en vigueur
 16 février
 16 février
 16 février
+17 septembre
 26 mai
 16 février
 16 février
@@ -1720,6 +1775,14 @@ Entrée en vigueur
 28 mai
 16 février
 2 septembre
+18 avril
+16 février
+16 février
+16 février
+15 décembre
+16 février
+16 février
+10 mars
 
 2005
 2005
@@ -1728,15 +1791,7 @@ Entrée en vigueur
 2005
 2005
 2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
+2009
 2005
 2005
 2005
@@ -1766,28 +1821,27 @@ Entrée en vigueur
 2006
 2005
 2007
-27
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
 
 0.814.011
 
-Protection de l'équilibre écologique
+Changements climatiques - Prot. de Kyoto
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Mozambique
-Myanmar
-Namibie
-Nauru*
-Népal
-Nicaragua
-Niger
-Nigéria
 Nioué
 Norvège
-Nouvelle-Zélandec
+Nouvelle-Zélandeb
 Oman
 Ouganda
 Ouzbékistan
@@ -1796,12 +1850,13 @@ Palaos
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
-Pays-Basd
+Pays-Basc
 Pérou
 Philippines
 Pologne
 Portugal
 Qatar
+République centrafricaine
 République dominicaine
 République tchèque
 Roumanie
@@ -1815,22 +1870,21 @@ Iles Falkland
 Jersey
 Russie*
 Rwanda
+Saint-Kitts-et-Nevis
 Sainte-Lucie
 Saint-Vincent-et-les Grenadines
 Samoa
+Sao Tomé-et-Principe
 Sénégal
 Serbie
 Seychelles
 Sierra Leone
+Singapour
+Slovaquie
+Slovénie
+Soudan
+Sri Lanka
 
-18 janvier
-13 août
-4 septembre
-16 août
-16 septembre
-18 novembre
-30 septembre
-10 décembre
 6 mai
 30 mai
 19 décembre
@@ -1848,6 +1902,7 @@ Sierra Leone
 13 décembre
 31 mai
 11 janvier
+18 mars
 12 février
 15 novembre
 19 mars
@@ -1861,26 +1916,23 @@ Sierra Leone
 7 mars
 18 novembre
 22 juillet
+8 avril
 20 août
 31 décembre
 27 novembre
+25 avril
 20 juillet
 19 octobre
 22 juillet
 10 novembre
-
-28
+12 avril
+31 mai
+2 août
+2 novembre
+3 septembre
 
 Entrée en vigueur
 
-2005 A
-2003 A
-2003 A
-2001 A
-2005 A
-1999
-2004
-2004 A
 1999
 2002
 2002
@@ -1898,6 +1950,7 @@ Entrée en vigueur
 2002
 2002
 2005 A
+2008 A
 2002 A
 2001
 2001
@@ -1911,22 +1964,21 @@ Entrée en vigueur
 2007
 2004
 2004 A
+2008 A
 2003
 2004
 2000
+2008 A
 2001 A
 2007 A
 2002
 2006 A
+2006 A
+2002
+2002
+2004 A
+2002 A
 
-18 avril
-16 février
-16 février
-16 février
-15 décembre
-16 février
-16 février
-10 mars
 16 février
 16 février
 16 février
@@ -1944,6 +1996,7 @@ Entrée en vigueur
 16 février
 16 février
 11 avril
+16 juin
 16 février
 16 février
 16 février
@@ -1957,13 +2010,20 @@ Entrée en vigueur
 7 mars
 16 février
 16 février
+7 juillet
 16 février
 31 mars
 16 février
+24 juillet
 16 février
 17 janvier
 16 février
 8 février
+11 juillet
+16 février
+16 février
+16 février
+16 février
 
 2005
 2005
@@ -1982,14 +2042,7 @@ Entrée en vigueur
 2005
 2005
 2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
+2008
 2005
 2005
 2005
@@ -2003,39 +2056,46 @@ Entrée en vigueur
 2007
 2005
 2005
-2005
+2008
 2005
 2005
 2005
 2008
 2005
+2008
+2005
 2007
+2006
+2005
+2005
+2005
+2005
+29
 
 0.814.011
 
-Changements climatiques - Prot. de Kyoto
+Protection de l'équilibre écologique
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Singapour
-Slovaquie
-Slovénie
-Soudan
-Sri Lanka
 Suède
 Suisse
 Suriname
 Swaziland
 Syrie
+Tadjikistan
 Tanzanie
 Thaïlande
+Timor-Leste
 Togo
+Tonga
 Trinité-et-Tobago
 Tunisie
 Turkménistan
+Turquie
 Tuvalu
 Ukraine
 Uruguay
@@ -2044,23 +2104,23 @@ Venezuela
 Vietnam
 Yémen
 Zambie
+Zimbabwe
 
-12 avril
-31 mai
-2 août
-2 novembre
-3 septembre
 31 mai
 9 juillet
 25 septembre
 13 janvier
 27 janvier
+29 décembre
 26 août
 28 août
+14 octobre
 2 juillet
+14 janvier
 28 janvier
 22 janvier
 11 janvier
+28 mai
 16 novembre
 12 avril
 5 février
@@ -2069,32 +2129,27 @@ Zambie
 25 septembre
 15 septembre
 7 juillet
+30 juin
 
 *
 
-a
-b
-c
-d
-
 Entrée en vigueur
 
-2006 A
-2002
-2002
-2004 A
-2002 A
 2002
 2003
 2006 A
 2006 A
 2006 A
+2008 A
 2002 A
 2002
+2008 A
 2004 A
+2008 A
 1999
 2003 A
 1999
+2009 A
 1998
 2004
 2001
@@ -2103,23 +2158,23 @@ Entrée en vigueur
 2002
 2004 A
 2006
+2009 A
 
-11 juillet
-16 février
-16 février
-16 février
-16 février
 16 février
 16 février
 24 décembre
 13 avril
 27 avril
+29 mars
+16 février
+16 février
+12 janvier
+16 février
+13 avril
 16 février
 16 février
 16 février
-16 février
-16 février
-16 février
+26 août
 16 février
 16 février
 16 février
@@ -2128,23 +2183,23 @@ Entrée en vigueur
 16 février
 16 février
 5 octobre
+28 septembre
 
-2006
-2005
-2005
-2005
-2005
 2005
 2005
 2006
 2006
 2006
+2009
+2005
+2005
+2009
+2005
+2008
 2005
 2005
 2005
-2005
-2005
-2005
+2009
 2005
 2005
 2005
@@ -2153,22 +2208,15 @@ Entrée en vigueur
 2005
 2005
 2006
+2009
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
 pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-Le Protocole ne s’applique pas à Macao, Région administrative spéciale (RAS) de la
-République populaire de Chine.
-Le Protocole ne s’applique pas aux Iles Féroé.
-Le Protocole ne s’applique pas aux Tokélaou.
-Le Protocole s’applique au Royaume en Europe.
-
-29
-
-0.814.011
+a Le Protocole ne s’applique pas aux Iles Féroé.
+b Le Protocole ne s’applique pas aux Tokélaou.
+c Le Protocole s’applique au Royaume en Europe.
 
 30
-
-Protection de l'équilibre écologique
