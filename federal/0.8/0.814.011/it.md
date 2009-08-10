@@ -4,8 +4,8 @@ sr: "0.814.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/802"
 title: "Protocollo di Kyoto dell' 11 dicembre 1997 della Convenzione quadro delle Nazioni Unite sui cambiamenti climatici (con all.)"
 lang: "it"
-version: "2007-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20071115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20071115-it-pdf-a.pdf"
+version: "2009-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20090811/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20090811-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 2 giugno 20032
 Ratificato con strumenti depositati dalla Svizzera il 9 luglio 2003
 Entrato in vigore per la Svizzera il 16 febbraio 2005
 
-(Stato 17 gennaio 2008)
+(Stato 11 agosto 2009)
 
 Le Parti del presente Protocollo,
 in qualità di Parti della Convenzione quadro delle Nazioni Unite sui cambiamenti
@@ -110,7 +110,7 @@ coopera con le altre Parti incluse nell’Allegato I per rafforzare l’efficaci
 individuale e combinata delle politiche e misure adottate a titolo del presente
 articolo, conformemente all’articolo 4 paragrafo 2 lettera e comma i della
 
-Cambiamenti climatici - Prot. di Kyoto
+Cambiamenti climatici. Prot. di Kyoto
 
 0.814.011
 
@@ -207,7 +207,7 @@ fonte netta di emissione di gas ad effetto serra includono nelle emissioni relat
 1990 o ad altro periodo di riferimento le emissioni antropiche aggregate, espresse in
 4
 
-Cambiamenti climatici - Prot. di Kyoto
+Cambiamenti climatici. Prot. di Kyoto
 
 0.814.011
 
@@ -296,7 +296,7 @@ raccomandazioni fornite dall’Organo sussidiario per l’assistenza scientifica
 Protocollo, esamina regolarmente e, se opportuno, rivede le metodologie, le rettifiche
 6
 
-Cambiamenti climatici - Prot. di Kyoto
+Cambiamenti climatici. Prot. di Kyoto
 
 0.814.011
 
@@ -400,7 +400,7 @@ norma dell’articolo 7 paragrafo 1 da ciascuna delle Parti incluse nell’Alleg
 vengono esaminate come parte della compilazione annuale degli inventari delle
 emissioni e delle quantità assegnate e della relativa contabilità. Inoltre, le informa8
 
-Cambiamenti climatici - Prot. di Kyoto
+Cambiamenti climatici. Prot. di Kyoto
 
 0.814.011
 
@@ -504,7 +504,7 @@ processi ecologicamente compatibili con i cambiamenti climatici, ed adottano
 tutte le misure necessarie per promuovere, facilitare e finanziare, se
 necessario, l’accesso a dette fonti o il loro trasferimento, in particolare a
 
-Cambiamenti climatici - Prot. di Kyoto
+Cambiamenti climatici. Prot. di Kyoto
 
 0.814.011
 
@@ -613,7 +613,7 @@ a)
 
 partecipazione volontaria approvata da ogni Parte coinvolta;
 
-Cambiamenti climatici - Prot. di Kyoto
+Cambiamenti climatici. Prot. di Kyoto
 
 0.814.011
 
@@ -738,7 +738,7 @@ Protocollo, a meno che la Conferenza delle Parti, nella sua funzione di riunione
 Parti del presente Protocollo, decida altrimenti per consenso.
 14
 
-Cambiamenti climatici - Prot. di Kyoto
+Cambiamenti climatici. Prot. di Kyoto
 
 0.814.011
 
@@ -823,7 +823,7 @@ presente Protocollo.
 
 16
 
-Cambiamenti climatici - Prot. di Kyoto
+Cambiamenti climatici. Prot. di Kyoto
 
 0.814.011
 
@@ -912,7 +912,7 @@ aperto alla firma. Gli strumenti di ratifica, accettazione, approvazione o adesi
 depositati presso il Depositario.
 18
 
-Cambiamenti climatici - Prot. di Kyoto
+Cambiamenti climatici. Prot. di Kyoto
 
 0.814.011
 
@@ -974,7 +974,7 @@ Fatto a Kyoto il giorno undici dicembre millenovecentonovantasette.
 
 20
 
-Cambiamenti climatici - Prot. di Kyoto
+Cambiamenti climatici. Prot. di Kyoto
 
 0.814.011
 Allegato A
@@ -1108,7 +1108,7 @@ Protezione dell'equilibrio ecologico
 
 0.814.011
 
-Cambiamenti climatici - Prot. di Kyoto
+Cambiamenti climatici. Prot. di Kyoto
 
 Allegato B
 
@@ -1211,9 +1211,9 @@ Paesi in transizione verso un’economia di mercato.
 
 0.814.011
 
-Cambiamenti climatici - Prot. di Kyoto
+Cambiamenti climatici. Prot. di Kyoto
 
-Campo d’applicazione il 17 gennaio 20085
+Campo d'applicazione il 11 agosto 20095
 Stati partecipanti
 
 Ratifica
@@ -1226,6 +1226,7 @@ Antigua e Barbuda
 Arabia Saudita
 Argentina*
 Armenia
+Australia*
 Austria
 Azerbaigian
 Bahamas
@@ -1250,15 +1251,14 @@ Canada
 Capo Verde
 Ceca, Repubblica
 Cile
-Cinaa
+Cina
 Hong Kong
+Macao
 Cipro
 Colombia
+Comore
 Comunità europea (CE/UE/CEE)*
 Congo (Brazzaville)
-Congo (Kinshasa)
-Corea (Nord)
-Corea (Sud)
 
 1° aprile
 16 febbraio
@@ -1267,6 +1267,7 @@ Corea (Sud)
 31 gennaio
 28 settembre
 25 aprile
+12 dicembre
 31 maggio
 28 settembre
 9 aprile
@@ -1293,13 +1294,12 @@ Corea (Sud)
 26 agosto
 30 agosto
 8 aprile
+14 gennaio
 16 luglio
 30 novembre
+10 aprile
 31 maggio
 12 febbraio
-23 marzo
-27 aprile
-8 novembre
 
 5
 
@@ -1312,6 +1312,7 @@ Entrata in vigore
 2005 A
 2001
 2003 A
+2007
 2002
 2000 A
 1999 A
@@ -1338,13 +1339,12 @@ Entrata in vigore
 2002
 2002
 2003
+2008
 1999 A
 2001 A
+2008 A
 2002
 2007 A
-2005 A
-2005 A
-2002
 
 30 giugno
 17 maggio
@@ -1353,6 +1353,7 @@ Entrata in vigore
 1° maggio
 16 febbraio
 16 febbraio
+11 marzo
 16 febbraio
 16 febbraio
 16 febbraio
@@ -1379,13 +1380,12 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 16 febbraio
+14 gennaio
 16 febbraio
 16 febbraio
+9 luglio
 16 febbraio
 13 maggio
-21 giugno
-26 luglio
-16 febbraio
 
 2005
 2005
@@ -1394,6 +1394,7 @@ Entrata in vigore
 2005
 2005
 2005
+2008
 2005
 2005
 2005
@@ -1420,16 +1421,15 @@ Entrata in vigore
 2005
 2005
 2005
+2008
 2005
 2005
+2008
 2005
 2007
-2005
-2005
-2005
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 25
 
@@ -1442,11 +1442,14 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Congo (Kinshasa)
+Corea (Nord)
+Corea (Sud)
 Costa Rica
-Côte d’Ivoire
+Côte d'Ivoire
 Croazia
 Cuba
-Danimarcab
+Danimarcaa
 Dominica
 Dominicana, Repubblica
 Ecuador
@@ -1484,10 +1487,10 @@ Iran
 Irlanda
 Islanda
 Isole Cook
-Isole Marshall
-Israele
-Italia
 
+23 marzo
+27 aprile
+8 novembre
 9 agosto
 23 aprile
 30 maggio
@@ -1530,14 +1533,14 @@ Italia
 31 maggio
 23 maggio
 27 agosto
-11 agosto
-15 marzo
-31 maggio
 
 26
 
 Entrata in vigore
 
+2005 A
+2005 A
+2002
 2002
 2007 A
 2007
@@ -1580,10 +1583,10 @@ Entrata in vigore
 2002
 2002 A
 2001
-2003
-2004
-2002
 
+21 giugno
+26 luglio
+16 febbraio
 16 febbraio
 22 luglio
 28 agosto
@@ -1626,10 +1629,10 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
 
+2005
+2005
+2005
 2005
 2007
 2007
@@ -1672,19 +1675,20 @@ Entrata in vigore
 2005
 2005
 2005
-2005
-2005
-2005
 
 0.814.011
 
-Cambiamenti climatici - Prot. di Kyoto
+Cambiamenti climatici. Prot. di Kyoto
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Isole Marshall
+Israele
+Italia
+Kazakstan
 Kenya
 Kirghizistan
 Kiribati*
@@ -1724,13 +1728,13 @@ Niger
 Nigeria
 Niue
 Norvegia
-Nuova Zelandac
+Nuova Zelandab
 Oman
-Paesi Bassid
-Pakistan
-Palau
-Panama
 
+11 agosto
+15 marzo
+31 maggio
+19 giugno
 25 febbraio
 13 maggio
 7 settembre
@@ -1772,13 +1776,13 @@ Panama
 30 maggio
 19 dicembre
 19 gennaio
-31 maggio
-11 gennaio
-10 dicembre
-5 marzo
 
 Entrata in vigore
 
+2003
+2004
+2002
+2009
 2005 A
 2003 A
 2000 A
@@ -1820,11 +1824,11 @@ Entrata in vigore
 2002
 2002
 2005 A
-2002
-2005 A
-1999 A
-1999
 
+16 febbraio
+16 febbraio
+16 febbraio
+17 settembre
 26 maggio
 16 febbraio
 16 febbraio
@@ -1866,14 +1870,14 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 19 aprile
-16 febbraio
-11 aprile
-16 febbraio
-16 febbraio
 
 2005
 2005
 2005
+2009
+2005
+2005
+2005
 2005
 2005
 2005
@@ -1900,10 +1904,6 @@ Entrata in vigore
 2006
 2005
 2007
-2005
-2005
-2005
-2005
 2005
 2005
 2005
@@ -1927,6 +1927,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Paesi Bassic
+Pakistan
+Palau
+Panama
 Papua Nuova Guinea
 Paraguay
 Perù
@@ -1941,13 +1945,16 @@ Isola di Man
 Isole Caimane
 Isole Falkland
 Jersey
+Rep. Centrafricana
 Romania
 Ruanda
 Russia*
+Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
 Salomone, Isole
 Samoa
+São Tomé e Príncipe
 Seicelle
 Senegal
 Serbia
@@ -1964,15 +1971,12 @@ Suriname
 Svezia
 Svizzera
 Swaziland
-Tanzania
-Thailandia
-Togo
-Trinidad e Tobago
-Tunisia
-Turkmenistan
-Tuvalu
-Ucraina
+Tagikistan
 
+31 maggio
+11 gennaio
+10 dicembre
+5 marzo
 28 marzo
 27 agosto
 12 settembre
@@ -1987,13 +1991,16 @@ Ucraina
 7 marzo
 7 marzo
 7 marzo
+18 marzo
 19 marzo
 22 luglio
 18 novembre
+8 aprile
 20 agosto
 31 dicembre
 13 marzo
 27 novembre
+25 aprile
 22 luglio
 20 luglio
 19 ottobre
@@ -2010,19 +2017,16 @@ Ucraina
 31 maggio
 9 luglio
 13 gennaio
-26 agosto
-28 agosto
-2 luglio
-28 gennaio
-22 gennaio
-11 gennaio
-16 novembre
-12 aprile
+29 dicembre
 
 28
 
 Entrata in vigore
 
+2002
+2005 A
+1999 A
+1999
 2002
 1999
 2002
@@ -2037,13 +2041,16 @@ Entrata in vigore
 2007
 2007
 2007
+2008 A
 2001
 2004 A
 2004
+2008 A
 2003
 2004
 2003
 2000
+2008 A
 2002
 2001 A
 2007 A
@@ -2060,15 +2067,12 @@ Entrata in vigore
 2002
 2003
 2006 A
-2002 A
-2002
-2004 A
-1999
-2003 A
-1999
-1998
-2004
+2008 A
 
+16 febbraio
+11 aprile
+16 febbraio
+16 febbraio
 16 febbraio
 16 febbraio
 16 febbraio
@@ -2083,13 +2087,16 @@ Entrata in vigore
 7 marzo
 7 marzo
 7 marzo
+16 giugno
 16 febbraio
 16 febbraio
 16 febbraio
+7 luglio
 16 febbraio
 31 marzo
 16 febbraio
 16 febbraio
+24 luglio
 16 febbraio
 16 febbraio
 17 gennaio
@@ -2106,15 +2113,12 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 13 aprile
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
-16 febbraio
+29 marzo
 
+2005
+2005
+2005
+2005
 2005
 2005
 2005
@@ -2129,13 +2133,16 @@ Entrata in vigore
 2007
 2007
 2007
+2008
+2005
+2005
+2005
+2008
 2005
 2005
 2005
 2005
-2005
-2005
-2005
+2008
 2005
 2005
 2008
@@ -2152,24 +2159,28 @@ Entrata in vigore
 2005
 2005
 2006
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
+2009
 
 0.814.011
 
-Cambiamenti climatici - Prot. di Kyoto
+Cambiamenti climatici. Prot. di Kyoto
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Tanzania
+Thailandia
+Timor-Leste
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia
+Turkmenistan
+Tuvalu
+Ucraina
 Uganda
 Ungheria
 Uruguay
@@ -2179,7 +2190,19 @@ Venezuela
 Vietnam
 Yemen
 Zambia
+Zimbabwe
 
+26 agosto
+28 agosto
+14 ottobre
+2 luglio
+14 gennaio
+28 gennaio
+22 gennaio
+28 maggio
+11 gennaio
+16 novembre
+12 aprile
 25 marzo
 21 agosto
 5 febbraio
@@ -2189,9 +2212,21 @@ Zambia
 25 settembre
 15 settembre
 7 luglio
+30 giugno
 
 Entrata in vigore
 
+2002 A
+2002
+2008 A
+2004 A
+2008 A
+1999
+2003 A
+2009 A
+1999
+1998
+2004
 2002 A
 2002 A
 2001
@@ -2201,7 +2236,19 @@ Entrata in vigore
 2002
 2004 A
 2006
+2009 A
 
+16 febbraio
+16 febbraio
+12 gennaio
+16 febbraio
+13 aprile
+16 febbraio
+16 febbraio
+26 agosto
+16 febbraio
+16 febbraio
+16 febbraio
 16 febbraio
 16 febbraio
 16 febbraio
@@ -2211,7 +2258,19 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 5 ottobre
+28 settembre
 
+2005
+2005
+2009
+2005
+2008
+2005
+2005
+2009
+2005
+2005
+2005
 2005
 2005
 2005
@@ -2221,18 +2280,16 @@ Entrata in vigore
 2005
 2005
 2006
+2009
 
 * Riserve e dichiarazioni.
-Le riserve e dichiarazioni, non sono pubblicate nella RU. I testi francesi e inglesi Le riserve e
-dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere
-consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/
-oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
-Trattati internazionali, 3003 Berna.
-a Il Prot. non si applica a Macao, Regione amministrativa speciale (RAS) della Repubblica
-popolare di Cina.
-b Il Prot. non s’applica alle Isole Färöer.
-c Il Prot. non s’applica a Tokelau.
-d Il Prot. s’applica al Regno in Europa.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
+essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Il Prot. non s’applica alle Isole Färöer.
+b Il Prot. non s’applica a Tokelau.
+c Il Prot. s’applica al Regno in Europa.
 
 29
 
