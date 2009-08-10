@@ -4,8 +4,8 @@ sr: "0.814.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/802"
 title: "Protokoll von Kyoto vom 11. Dezember 1997 zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (mit Anhängen)"
 lang: "de"
-version: "2007-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20071115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20071115-de-pdf-a.pdf"
+version: "2009-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20090811/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20090811-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Juni 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 9. Juli 2003
 Inkrafttreten für die Schweiz am 16. Februar 2005
 
-(Stand am 17. Januar 2008)
+(Stand am 11. August 2009)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Rahmenübereinkommens der Vereinten Nationen über
@@ -46,14 +46,11 @@ Vereinten Nationen gemeinsam eingerichtete Zwischenstaatliche Sachverständigeng
 zu einem Abbau der Ozonschicht führen;
 AS 2004 5205; BBl 2002 6385
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 AS 2004 5203
 3
 SR 0.814.01
-4
-SR 0.814.021
 
 1
 
@@ -72,6 +69,8 @@ Art. 2
 1. Um eine nachhaltige Entwicklung zu fördern, wird jede in Anhang I aufgeführte Vertragspartei bei der Erfüllung ihrer quantifizierten Emissionsbegrenzungsund -reduktionsverpflichtungen nach Artikel 3
 a)
 
+4
+
 2
 
 entsprechend ihren nationalen Gegebenheiten Politiken und Massnahmen
@@ -85,9 +84,10 @@ unter Berücksichtigung von Überlegungen zu Klimaänderungen;
 iv) Erforschung und Förderung, Entwicklung und vermehrte Nutzung von
 neuen und erneuerbaren Energieformen, von Technologien zur Bindung
 von Kohlendioxid und von fortschrittlichen und innovativen umweltverträglichen Technologien;
-v) fortschreitende Verringerung oder schrittweise Abschaffung von
-Marktverzerrungen, steuerlichen Anreizen, Steuer- und Abgabenbefreiungen und Subventionen, die im Widerspruch zum Ziel des Übereinkommens stehen, in allen Treibhausgase emittierenden Sektoren und
-Anwendung von Marktinstrumenten;
+v) fortschreitende Verringerung oder schrittweise Abschaffung von Marktverzerrungen, steuerlichen Anreizen, Steuer- und Abgabenbefreiungen
+und Subventionen, die im Widerspruch zum Ziel des Übereinkommens
+stehen, in allen Treibhausgase emittierenden Sektoren und Anwendung
+von Marktinstrumenten;
 vi) Ermutigung zu geeigneten Reformen in massgeblichen Bereichen mit
 dem Ziel, Politiken und Massnahmen zur Begrenzung oder Reduktion
 von Emissionen von nicht durch das Montrealer Protokoll geregelten
@@ -95,24 +95,23 @@ Treibhausgasen zu fördern;
 vii) Massnahmen zur Begrenzung und/oder Reduktion von Emissionen von
 nicht durch das Montrealer Protokoll geregelten Treibhausgasen im
 Verkehrsbereich;
-viii) Begrenzung und/oder Reduktion von Methanemissionen durch Rückgewinnung und Nutzung im Bereich der Abfallwirtschaft sowie bei
-Gewinnung, Beförderung und Verteilung von Energie;
+
+SR 0.814.021
 
 Klimaänderungen - Prot. von Kyoto
 
-b)
-
 0.814.011
+
+viii) Begrenzung und/oder Reduktion von Methanemissionen durch Rückgewinnung und Nutzung im Bereich der Abfallwirtschaft sowie bei Gewinnung, Beförderung und Verteilung von Energie;
+b)
 
 mit den anderen in Anhang I aufgeführten Vertragsparteien nach Artikel 4
 Absatz 2 Buchstabe e Ziffer i des Übereinkommens zusammenarbeiten, um
 die Wirksamkeit ihrer auf Grund dieses Artikels beschlossenen einzelnen
 Politiken und Massnahmen sowie deren Wirksamkeit in ihrer Kombination
 zu verstärken. Zu diesem Zweck unternehmen diese Vertragsparteien Schritte, um die eigenen Erfahrungen sowie Informationen über diese Politiken
-und Massnahmen auszutauschen, wozu auch die Entwicklung von Möglichkeiten zur Verbesserung ihrer Vergleichbarkeit, Transparenz und Wirksamkeit gehört. Die als Tagung der Vertragsparteien dieses Protokolls dienende
-Konferenz der Vertragsparteien wird auf ihrer ersten Tagung oder möglichst
-bald danach unter Berücksichtigung aller einschlägigen Informationen über
-Möglichkeiten der Erleichterung dieser Zusammenarbeit beraten.
+und Massnahmen auszutauschen, wozu auch die Entwicklung von Möglichkeiten zur Verbesserung ihrer Vergleichbarkeit, Transparenz und Wirksamkeit gehört. Die als Tagung der Vertragsparteien dieses Protokolls dienende Konferenz der Vertragsparteien wird auf ihrer ersten Tagung oder
+möglichst bald danach unter Berücksichtigung aller einschlägigen Informationen über Möglichkeiten der Erleichterung dieser Zusammenarbeit beraten.
 
 2. Die in Anhang I aufgeführten Vertragsparteien setzen ihre Bemühungen um eine
 Begrenzung oder Reduktion der Emissionen von nicht durch das Montrealer Protokoll geregelten Treibhausgasen aus dem Luftverkehr und der Seeschifffahrt im
@@ -125,8 +124,7 @@ insbesondere derjenigen, die in Artikel 4 Absätze 8 und 9 des Übereinkommens
 bezeichnet sind. Die als Tagung der Vertragsparteien dieses Protokolls dienende
 Konferenz der Vertragsparteien kann gegebenenfalls weitere Schritte zur Förderung
 der Durchführung der Bestimmungen dieses Absatzes unternehmen.
-4. Beschliesst die als Tagung der Vertragsparteien dieses Protokolls dienende
-Konferenz der Vertragsparteien, dass es nützlich wäre, irgendwelche der in Absatz 1
+4. Beschliesst die als Tagung der Vertragsparteien dieses Protokolls dienende Konferenz der Vertragsparteien, dass es nützlich wäre, irgendwelche der in Absatz 1
 Buchstabe a genannten Politiken und Massnahmen unter Berücksichtigung der
 unterschiedlichen nationalen Gegebenheiten und der möglichen Auswirkungen zu
 koordinieren, so prüft sie Mittel und Wege, um die Koordinierung dieser Politiken
@@ -135,22 +133,22 @@ Art. 3
 1. Die in Anhang I aufgeführten Vertragsparteien sorgen einzeln oder gemeinsam
 dafür, dass ihre gesamten anthropogenen Emissionen der in Anhang A aufgeführten
 Treibhausgase in Kohlendioxidäquivalenten die ihnen zugeteilten Mengen, berechnet auf der Grundlage ihrer in Anhang B niedergelegten quantifizierten Emissionsbegrenzungs- und -reduktionsverpflichtungen und in Übereinstimmung mit diesem
-Artikel, nicht überschreiten, mit dem Ziel, innerhalb des Verpflichtungszeitraums
-2008 bis 2012 ihre Gesamtemissionen solcher Gase um mindestens 5 Prozent unter
-das Niveau von 1990 zu senken.
-
 3
 
 0.814.011
 
 Schutz des ökologischen Gleichgewichts
 
+Artikel, nicht überschreiten, mit dem Ziel, innerhalb des Verpflichtungszeitraums
+2008 bis 2012 ihre Gesamtemissionen solcher Gase um mindestens 5 Prozent unter
+das Niveau von 1990 zu senken.
 2. Jede in Anhang I aufgeführte Vertragspartei muss bis zum Jahr 2005 bei der
 Erfüllung ihrer Verpflichtungen aus diesem Protokoll nachweisbare Fortschritte
 erzielt haben.
 3. Die Nettoänderungen der Emissionen von Treibhausgasen aus Quellen und des
-Abbaus solcher Gase durch Senken als Folge unmittelbar vom Menschen verursachter Landnutzungsänderungen und forstwirtschaftlicher Massnahmen, die auf Aufforstung, Wiederaufforstung und Entwaldung seit 1990 begrenzt sind, gemessen als
-nachprüfbare Veränderungen der Kohlenstoffbestände in jedem Verpflichtungszeitraum, werden zur Erfüllung der jeder in Anhang I aufgeführten Vertragspartei
+Abbaus solcher Gase durch Senken als Folge unmittelbar vom Menschen verursachter Landnutzungsänderungen und forstwirtschaftlicher Massnahmen, die auf
+Aufforstung, Wiederaufforstung und Entwaldung seit 1990 begrenzt sind, gemessen
+als nachprüfbare Veränderungen der Kohlenstoffbestände in jedem Verpflichtungszeitraum, werden zur Erfüllung der jeder in Anhang I aufgeführten Vertragspartei
 obliegenden Verpflichtungen nach diesem Artikel verwendet. Die Emissionen von
 Treibhausgasen aus Quellen und der Abbau solcher Gase durch Senken, die mit
 diesen Massnahmen verbunden sind, werden nach Massgabe der Artikel 7 und 8 in
@@ -165,39 +163,36 @@ Tagung oder möglichst bald danach über Modalitäten, Regeln und Leitlinien im
 Hinblick darauf, welche zusätzlichen vom Menschen verursachten Tätigkeiten in
 Bezug auf Änderungen der Emissionen von Treibhausgasen aus Quellen und des
 Abbaus solcher Gase durch Senken in den Kategorien landwirtschaftliche Böden
-sowie Landnutzungsänderungen und Forstwirtschaft den den in Anhang I aufgeführten Vertragsparteien zugeteilten Mengen hinzugerechnet oder von ihnen abgezogen
-werden müssen, und auf welche Weise dies erfolgen soll, wobei Unsicherheiten, die
-Transparenz der Berichterstattung, die Nachprüfbarkeit, die methodische Arbeit der
-Zwischenstaatlichen Sachverständigengruppe für Klimaänderungen, die von dem
-Nebenorgan für wissenschaftliche und technologische Beratung nach Artikel 5
-abgegebenen Empfehlungen und die Beschlüsse der Konferenz der Vertragsparteien
-zu berücksichtigen sind. Ein solcher Beschluss kommt in dem zweiten und den
-nachfolgenden Verpflichtungszeiträumen zur Anwendung. Eine Vertragspartei hat
-die Wahl, einen solchen Beschluss über diese zusätzlichen vom Menschen verursachten Tätigkeiten auf ihren ersten Verpflichtungszeitraum anzuwenden, sofern
-diese Tätigkeiten ab 1990 stattgefunden haben.
+sowie Landnutzungsänderungen und Forstwirtschaft den den in Anhang I aufgeführten Vertragsparteien zugeteilten Mengen hinzugerechnet oder von ihnen abgezogen werden müssen, und auf welche Weise dies erfolgen soll, wobei Unsicherheiten, die Transparenz der Berichterstattung, die Nachprüfbarkeit, die methodische
+Arbeit der Zwischenstaatlichen Sachverständigengruppe für Klimaänderungen, die
+von dem Nebenorgan für wissenschaftliche und technologische Beratung nach
+Artikel 5 abgegebenen Empfehlungen und die Beschlüsse der Konferenz der Vertragsparteien zu berücksichtigen sind. Ein solcher Beschluss kommt in dem zweiten
+und den nachfolgenden Verpflichtungszeiträumen zur Anwendung. Eine Vertragspartei hat die Wahl, einen solchen Beschluss über diese zusätzlichen vom Menschen
+verursachten Tätigkeiten auf ihren ersten Verpflichtungszeitraum anzuwenden,
+sofern diese Tätigkeiten ab 1990 stattgefunden haben.
 5. Die in Anhang I aufgeführten und im Übergang zur Marktwirtschaft befindlichen
 Vertragsparteien, deren Basisjahr oder Basiszeitraum in Anwendung des Beschlusses 9/CP.2 der Konferenz der Vertragsparteien auf deren zweiter Tagung festgelegt
 wurde, verwenden dieses Basisjahr oder diesen Basiszeitraum bei der Erfüllung ihrer
 in diesem Artikel genannten Verpflichtungen. Jede andere in Anhang I aufgeführte
 und im Übergang zur Marktwirtschaft befindliche Vertragspartei, die ihre erste
 nationale Mitteilung nach Artikel 12 des Übereinkommens noch nicht vorgelegt hat,
-kann der als Tagung der Vertragsparteien dieses Protokolls dienenden Konferenz der
-Vertragsparteien auch notifizieren, dass sie ein anderes, vergangenes Basisjahr oder
-einen anderen, vergangenen Basiszeitraum als 1990 bei der Erfüllung ihrer in die4
+4
 
 Klimaänderungen - Prot. von Kyoto
 
 0.814.011
 
-sem Artikel genannten Verpflichtungen anzuwenden gedenkt. Die als Tagung der
+kann der als Tagung der Vertragsparteien dieses Protokolls dienenden Konferenz der
+Vertragsparteien auch notifizieren, dass sie ein anderes, vergangenes Basisjahr oder
+einen anderen, vergangenen Basiszeitraum als 1990 bei der Erfüllung ihrer in diesem Artikel genannten Verpflichtungen anzuwenden gedenkt. Die als Tagung der
 Vertragsparteien des Protokolls dienende Konferenz der Vertragsparteien entscheidet über die Annahme einer solchen Notifikation.
 6. Unter Berücksichtigung des Artikels 4 Absatz 6 des Übereinkommens wird den
 in Anhang I aufgeführten Vertragsparteien, die sich im Übergang zur Marktwirtschaft befinden, von der als Tagung der Vertragsparteien dieses Protokolls dienenden Konferenz der Vertragsparteien bei der Erfüllung ihrer Verpflichtungen aus dem
 Protokoll mit Ausnahme derjenigen, die in diesem Artikel genannt sind, ein gewisses Mass an Flexibilität gewährt.
 7. In dem ersten Verpflichtungszeitraum für eine quantifizierte Emissionsbegrenzung und -reduktion von 2008 bis 2012 entspricht die jeder in Anhang I aufgeführten Vertragspartei zugeteilte Menge dem für sie in Anhang B niedergelegten
-Prozentanteil ihrer gesamten anthropogenen Emissionen der in Anhang A aufgeführten Treibhausgase in Kohlendioxidäquivalenten im Jahr 1990 oder dem nach Absatz 5 bestimmten Basisjahr oder Basiszeitraum, multipliziert mit fünf. Diejenigen in
-Anhang I aufgeführten Vertragsparteien, für die Landnutzungsänderungen und
-Forstwirtschaft 1990 eine Nettoquelle von Treibhausgasemissionen darstellten,
+Prozentanteil ihrer gesamten anthropogenen Emissionen der in Anhang A aufgeführten Treibhausgase in Kohlendioxidäquivalenten im Jahr 1990 oder dem nach
+Absatz 5 bestimmten Basisjahr oder Basiszeitraum, multipliziert mit fünf. Diejenigen in Anhang I aufgeführten Vertragsparteien, für die Landnutzungsänderungen
+und Forstwirtschaft 1990 eine Nettoquelle von Treibhausgasemissionen darstellten,
 beziehen in ihr Emissionsbasisjahr 1990 oder ihren entsprechenden Emissionsbasiszeitraum die gesamten anthropogenen Emissionen aus Quellen in Kohlendioxidäquivalenten abzüglich des Abbaus solcher Emissionen durch Senken im Jahr 1990
 durch Landnutzungsänderungen ein, um die ihnen zugeteilte Menge zu berechnen.
 8. Jede in Anhang I aufgeführte Vertragspartei kann für die in Absatz 7 bezeichnete
@@ -212,8 +207,6 @@ erwirbt, werden der der erwerbenden Vertragspartei zugeteilten Menge hinzugerech
 11. Alle Emissionsreduktionseinheiten oder jeder Teil einer zugeteilten Menge, die
 eine Vertragspartei nach Artikel 6 oder Artikel 17 einer anderen Vertragspartei überträgt, werden von der der übertragenden Vertragspartei zugeteilten Menge abgezogen.
 12. Alle zertifizierten Emissionsreduktionen, die eine Vertragspartei nach Artikel 12 von einer anderen Vertragspartei erwirbt, werden der der erwerbenden Vertragspartei zugeteilten Menge hinzugerechnet.
-13. Sind die Emissionen einer in Anhang I aufgeführten Vertragspartei in einem
-Verpflichtungszeitraum niedriger als die ihr zugeteilte Menge nach diesem Artikel,
 
 5
 
@@ -221,13 +214,14 @@ Verpflichtungszeitraum niedriger als die ihr zugeteilte Menge nach diesem Artike
 
 Schutz des ökologischen Gleichgewichts
 
+13. Sind die Emissionen einer in Anhang I aufgeführten Vertragspartei in einem
+Verpflichtungszeitraum niedriger als die ihr zugeteilte Menge nach diesem Artikel,
 so wird diese Differenz auf Ersuchen dieser Vertragspartei der ihr zugeteilten Menge
 für nachfolgende Verpflichtungszeiträume hinzugerechnet.
 14. Jede in Anhang I aufgeführte Vertragspartei ist bestrebt, die in Absatz 1 genannten Verpflichtungen in einer Weise zu erfüllen, dass nachteilige Auswirkungen auf
 den Sozialbereich, die Umwelt und die Wirtschaft der Vertragsparteien, die Entwicklungsländer sind, insbesondere derjenigen, die in Artikel 4 Absätze 8 und 9 des
 Übereinkommens bezeichnet sind, so gering wie möglich gehalten werden. In Einklang mit massgeblichen Beschlüssen der Konferenz der Vertragsparteien über die
-Durchführung dieser Absätze prüft die als Tagung der Vertragsparteien dieses
-Protokolls dienende Konferenz der Vertragsparteien auf ihrer ersten Tagung, welche
+Durchführung dieser Absätze prüft die als Tagung der Vertragsparteien dieses Protokolls dienende Konferenz der Vertragsparteien auf ihrer ersten Tagung, welche
 Schritte erforderlich sind, um die nachteiligen Auswirkungen der Klimaänderungen
 und/oder die Auswirkungen von Gegenmassnahmen auf die in jenen Absätzen
 genannten Vertragsparteien so gering wie möglich zu halten. Zu den zu prüfenden
@@ -236,7 +230,8 @@ Art. 4
 1. Ist zwischen in Anhang I aufgeführten Vertragsparteien eine Vereinbarung getroffen worden, ihre Verpflichtungen nach Artikel 3 gemeinsam zu erfüllen, so wird
 angenommen, dass sie diese Verpflichtungen erfüllt haben, sofern die Gesamtmenge
 ihrer zusammengefassten anthropogenen Emissionen der in Anhang A aufgeführten
-Treibhausgase in Kohlendioxidäquivalenten die ihnen zugeteilten Mengen, berechnet auf der Grundlage ihrer in Anhang B niedergelegten quantifizierten Emissionsbegrenzungs- und -reduktionsverpflichtungen und in Übereinstimmung mit Artikel 3, nicht überschreitet. Das jeder der Parteien der Vereinbarung zugeteilte
+Treibhausgase in Kohlendioxidäquivalenten die ihnen zugeteilten Mengen, berechnet auf der Grundlage ihrer in Anhang B niedergelegten quantifizierten Emissionsbegrenzungs- und -reduktionsverpflichtungen und in Übereinstimmung mit
+Artikel 3, nicht überschreitet. Das jeder der Parteien der Vereinbarung zugeteilte
 Emissionsniveau wird in der Vereinbarung festgelegt.
 2. Die Parteien einer solchen Vereinbarung notifizieren dem Sekretariat die Bedingungen der Vereinbarung am Tag der Hinterlegung ihrer Ratifikations-, Annahme-,
 Genehmigungs- oder Beitrittsurkunden zu diesem Protokoll. Das Sekretariat unterrichtet seinerseits die Vertragsparteien und Unterzeichner des Übereinkommens über
@@ -293,15 +288,15 @@ ihrer dritten Tagung vereinbarten globalen Treibhauspotenziale verwendet. Das
 Treibhauspotenzial jedes dieser Treibhausgase wird von der als Tagung der Vertragsparteien dieses Protokolls dienenden Konferenz der Vertragsparteien auf der
 Grundlage der unter anderem von der Zwischenstaatlichen Sachverständigengruppe
 für Klimaänderungen geleisteten Arbeit und der von dem Nebenorgan für wissenschaftliche und technologische Beratung abgegebenen Empfehlungen unter voller
-Berücksichtigung aller massgeblichen Beschlüsse der Konferenz der Vertragspartei7
+Berücksichtigung aller massgeblichen Beschlüsse der Konferenz der Vertragspar7
 
 0.814.011
 
 Schutz des ökologischen Gleichgewichts
 
-en regelmässig überprüft und gegebenenfalls überarbeitet. Eine Überarbeitung eines
-globalen Treibhauspotenzials gilt nur für Verpflichtungen nach Artikel 3, die einen
-nach dieser Überarbeitung beschlossenen Verpflichtungszeitraum betreffen.
+teien regelmässig überprüft und gegebenenfalls überarbeitet. Eine Überarbeitung
+eines globalen Treibhauspotenzials gilt nur für Verpflichtungen nach Artikel 3, die
+einen nach dieser Überarbeitung beschlossenen Verpflichtungszeitraum betreffen.
 Art. 6
 1. Zur Erfüllung ihrer Verpflichtungen nach Artikel 3 kann jede in Anhang I aufgeführte Vertragspartei Emissionsreduktionseinheiten, die sich aus Projekten zur
 Reduktion der anthropogenen Emissionen von Treibhausgasen aus Quellen oder zur
@@ -356,13 +351,12 @@ ihrer Verpflichtungen aus diesem Protokoll erforderlichen Zusatzinformationen au
 die nach Absatz 4 zu bestimmen sind.
 3. Jede in Anhang I aufgeführte Vertragspartei legt die nach Absatz 1 geforderten
 Informationen jährlich vor, beginnend mit dem ersten Verzeichnis, das auf Grund
-des Übereinkommens für das erste Jahr des Verpflichtungszeitraums nach Inkrafttreten dieses Protokolls für diese Vertragspartei fällig ist. Jede in Anhang I aufgeführte
-Vertragspartei legt die nach Absatz 2 geforderten Informationen im Rahmen der
-ersten nationalen Mitteilung vor, die auf Grund des Übereinkommens nach Inkrafttreten des Protokolls für diese Vertragspartei und nach Annahme der in Absatz 4
-vorgesehenen Leitlinien fällig ist. Die als Tagung der Vertragsparteien des Protokolls dienende Konferenz der Vertragsparteien bestimmt die Zeitabstände, in denen
-nach diesem Artikel geforderte spätere Mitteilungen vorzulegen sind, wobei ein von
-der Konferenz der Vertragsparteien beschlossener etwaiger Zeitplan für die Vorlage
-nationaler Mitteilungen zu berücksichtigen ist.
+des Übereinkommens für das erste Jahr des Verpflichtungszeitraums nach Inkrafttreten dieses Protokolls für diese Vertragspartei fällig ist. Jede in Anhang I aufgeführte Vertragspartei legt die nach Absatz 2 geforderten Informationen im Rahmen der ersten nationalen Mitteilung vor, die auf Grund des Übereinkommens nach
+Inkrafttreten des Protokolls für diese Vertragspartei und nach Annahme der in Absatz 4 vorgesehenen Leitlinien fällig ist. Die als Tagung der Vertragsparteien des
+Protokolls dienende Konferenz der Vertragsparteien bestimmt die Zeitabstände, in
+denen nach diesem Artikel geforderte spätere Mitteilungen vorzulegen sind, wobei
+ein von der Konferenz der Vertragsparteien beschlossener etwaiger Zeitplan für die
+Vorlage nationaler Mitteilungen zu berücksichtigen ist.
 4. Die als Tagung der Vertragsparteien dieses Protokolls dienende Konferenz der
 Vertragsparteien nimmt auf ihrer ersten Tagung Leitlinien für die Erstellung der
 nach diesem Artikel geforderten Informationen an und überprüft sie danach regelmässig, wobei sie die von der Konferenz der Vertragsparteien angenommenen
@@ -391,11 +385,11 @@ Schutz des ökologischen Gleichgewichts
 
 3. Durch das Überprüfungsverfahren werden alle Aspekte der Durchführung dieses
 Protokolls durch eine Vertragspartei gründlich und umfassend fachlich beurteilt. Die
-sachkundigen Überprüfungsgruppen erstellen für die als Tagung der Vertragsparteien des Protokolls dienende Konferenz der Vertragsparteien einen Bericht, in
-dem sie die Erfüllung der Verpflichtungen der Vertragspartei beurteilen und mögliche Probleme sowie massgebliche Faktoren bei der Erfüllung der Verpflichtungen
-aufzeigen. Diese Berichte werden vom Sekretariat an alle Vertragsparteien des
-Übereinkommens weitergeleitet. Das Sekretariat stellt eine Liste der in den Berichten genannten Fragen der Durchführung zur weiteren Prüfung durch die als Tagung
-der Vertragsparteien des Protokolls dienende Konferenz der Vertragsparteien auf.
+sachkundigen Überprüfungsgruppen erstellen für die als Tagung der Vertragsparteien des Protokolls dienende Konferenz der Vertragsparteien einen Bericht, in dem
+sie die Erfüllung der Verpflichtungen der Vertragspartei beurteilen und mögliche
+Probleme sowie massgebliche Faktoren bei der Erfüllung der Verpflichtungen aufzeigen. Diese Berichte werden vom Sekretariat an alle Vertragsparteien des Übereinkommens weitergeleitet. Das Sekretariat stellt eine Liste der in den Berichten
+genannten Fragen der Durchführung zur weiteren Prüfung durch die als Tagung der
+Vertragsparteien des Protokolls dienende Konferenz der Vertragsparteien auf.
 4. Die als Tagung der Vertragsparteien dieses Protokolls dienende Konferenz der
 Vertragsparteien nimmt auf ihrer ersten Tagung Leitlinien für die Überprüfung der
 Durchführung des Protokolls durch die sachkundigen Überprüfungsgruppen an und
@@ -442,9 +436,10 @@ um eine nachhaltige Entwicklung unter Berücksichtigung des Artikels 4 Absätze 
 5 und 7 des Übereinkommens zu erreichen,
 a)
 
-soweit von Belang und sofern möglich, kostengünstige nationale und gegebenenfalls regionale Programme zur Verbesserung der Qualität lokaler Emissionsfaktoren, von Aktivitätsdaten und/oder Modellen, in denen sich die
-sozioökonomischen Bedingungen jeder Vertragspartei widerspiegeln, für die
-Erstellung und regelmässige Aktualisierung nationaler Verzeichnisse der
+soweit von Belang und sofern möglich, kostengünstige nationale und gegebenenfalls regionale Programme zur Verbesserung der Qualität lokaler
+Emissionsfaktoren, von Aktivitätsdaten und/oder Modellen, in denen sich
+die sozioökonomischen Bedingungen jeder Vertragspartei widerspiegeln, für
+die Erstellung und regelmässige Aktualisierung nationaler Verzeichnisse der
 anthropogenen Emissionen aller nicht durch das Montrealer Protokoll geregelten Treibhausgase aus Quellen und des Abbaus solcher Gase durch Senken unter Anwendung von der Konferenz der Vertragsparteien zu vereinbarender vergleichbarer Methoden und im Einklang mit den von der Konferenz
 der Vertragsparteien angenommenen Leitlinien für die Erstellung nationaler
 Mitteilungen erarbeiten;
@@ -458,24 +453,25 @@ einer angemessenen Anpassung an die Klimaänderungen vorgesehen sind;
 i) diese Programme würden unter anderem den Energie-, den Verkehrsund den Industriebereich sowie die Landwirtschaft, die Forstwirtschaft
 und die Abfallwirtschaft betreffen. Ausserdem würden Anpassungstechnologien und Methoden zur Verbesserung der Raumplanung die
 Anpassung an Klimaänderungen verbessern;
-ii) die in Anhang I aufgeführten Vertragsparteien legen nach Artikel 7 Informationen über im Rahmen dieses Protokolls eingeleitete Massnahmen einschliesslich nationaler Programme vor, und die anderen Vertragsparteien bemühen sich, in ihre nationalen Mitteilungen nach
+ii) die in Anhang I aufgeführten Vertragsparteien legen nach Artikel 7 Informationen über im Rahmen dieses Protokolls eingeleitete Massnahmen einschliesslich nationaler Programme vor, und die anderen
+Vertragsparteien bemühen sich, in ihre nationalen Mitteilungen nach
 Bedarf auch Informationen über Programme aufzunehmen, die Massnahmen enthalten, welche nach Ansicht der Vertragspartei zur Bekämpfung der Klimaänderungen und ihrer nachteiligen Auswirkungen beitragen, einschliesslich der Bekämpfung der Zunahme von Treibhausgasemissionen, der Verstärkung von Senken und des Abbaus durch
 Senken, des Aufbaus von Kapazitäten sowie Anpassungsmassnahmen;
 
 c)
 
 bei der Förderung wirksamer Modalitäten für die Entwicklung, Anwendung
-und Verbreitung von die Klimaänderungen betreffenden umweltverträglichen Technologien, Know-how, Methoden und Verfahren zusammenarbeiten und alle nur möglichen Massnahmen ergreifen, um deren Weitergabe insbesondere an Entwicklungsländer oder den Zugang dazu, soweit
-dies angebracht ist, zu fördern, zu erleichtern und zu finanzieren, wozu auch
-11
+und Verbreitung von die Klimaänderungen betreffenden umweltverträglichen Technologien, Know-how, Methoden und Verfahren zusammenarbeiten und alle nur möglichen Massnahmen ergreifen, um deren Weitergabe
+insbesondere an Entwicklungsländer oder den Zugang dazu, soweit dies angebracht ist, zu fördern, zu erleichtern und zu finanzieren, wozu auch die Er11
 
 0.814.011
 
 Schutz des ökologischen Gleichgewichts
 
-die Erarbeitung von Politiken und Programmen für die wirksame Weitergabe
-umweltverträglicher Technologien gehört, die öffentliches Eigentum oder
-der Öffentlichkeit frei zugänglich sind, sowie die Schaffung eines förderlichen Umfelds für die Privatwirtschaft, um die Weitergabe umweltverträglicher Technologien und den Zugang dazu zu fördern und zu verbessern;
+arbeitung von Politiken und Programmen für die wirksame Weitergabe umweltverträglicher Technologien gehört, die öffentliches Eigentum oder der
+Öffentlichkeit frei zugänglich sind, sowie die Schaffung eines förderlichen
+Umfelds für die Privatwirtschaft, um die Weitergabe umweltverträglicher
+Technologien und den Zugang dazu zu fördern und zu verbessern;
 d)
 
 in der wissenschaftlichen und technischen Forschung zusammenarbeiten und
@@ -597,16 +593,12 @@ dem Ziel, die Transparenz, Effizienz und Zurechenbarkeit durch eine unabhängige
 Rechnungsprüfung und Kontrolle der Projektmassnahmen zu gewährleisten.
 8. Die als Tagung der Vertragsparteien dieses Protokolls dienende Konferenz der
 Vertragsparteien stellt sicher, dass ein Teil der Erlöse aus zertifizierten Projektmassnahmen dazu verwendet wird, die Verwaltungskosten zu decken sowie die für die
-nachteiligen Auswirkungen der Klimaänderungen besonders anfälligen Vertragsparteien, die Entwicklungsländer sind, dabei zu unterstützen, die Anpassungskosten zu
-tragen.
-9. Die Teilnahme an dem Mechanismus für umweltverträgliche Entwicklung,
-einschliesslich der in Absatz 3 Buchstabe a genannten Massnahmen und des Erwerbs zertifizierter Emissionsreduktionen, steht privaten und/oder öffentlichen
-Einrichtungen offen und unterliegt den vom Exekutivrat des Mechanismus für
-umweltverträgliche Entwicklung erteilten Massgaben.
+nachteiligen Auswirkungen der Klimaänderungen besonders anfälligen Vertragsparteien, die Entwicklungsländer sind, dabei zu unterstützen, die Anpassungskosten
+zu tragen.
+9. Die Teilnahme an dem Mechanismus für umweltverträgliche Entwicklung, einschliesslich der in Absatz 3 Buchstabe a genannten Massnahmen und des Erwerbs
+zertifizierter Emissionsreduktionen, steht privaten und/oder öffentlichen Einrichtungen offen und unterliegt den vom Exekutivrat des Mechanismus für umweltverträgliche Entwicklung erteilten Massgaben.
 10. Zertifizierte Emissionsreduktionen, die in der Zeit zwischen dem Jahr 2000 und
-dem Beginn des ersten Verpflichtungszeitraums erworben werden, können als
-Beitrag zur Erfüllung der Verpflichtungen in dem ersten Verpflichtungszeitraum
-genutzt werden.
+dem Beginn des ersten Verpflichtungszeitraums erworben werden, können als Beitrag zur Erfüllung der Verpflichtungen in dem ersten Verpflichtungszeitraum genutzt werden.
 Art. 13
 1. Die Konferenz der Vertragsparteien als oberstes Gremium des Übereinkommens
 dient als Tagung der Vertragsparteien dieses Protokolls.
@@ -639,7 +631,8 @@ b)
 sie prüft im Hinblick auf das Ziel des Übereinkommens, die bei seiner
 Durchführung gewonnenen Erfahrungen und die Weiterentwicklung der
 wissenschaftlichen und technologischen Kenntnisse in regelmässigen Abständen die Verpflichtungen der Vertragsparteien auf Grund dieses Protokolls unter gebührender Berücksichtigung aller nach Artikel 4 Absatz 2
-Buchstabe d und Artikel 7 Absatz 2 des Übereinkommens notwendigen Überprüfungen und prüft und beschliesst in dieser Hinsicht regelmässige Berichte über die Durchführung des Protokolls;
+Buchstabe d und Artikel 7 Absatz 2 des Übereinkommens notwendigen
+Überprüfungen und prüft und beschliesst in dieser Hinsicht regelmässige Berichte über die Durchführung des Protokolls;
 
 c)
 
@@ -712,11 +705,25 @@ ein Drittel der anwesenden Vertragsparteien widerspricht. Die Zulassung und Teil
 
 16
 
-Klimaänderungen - Prot. von Kyoto
-
 0.814.011
 
-nahme von Beobachtern unterliegen der in Absatz 5 bezeichneten Geschäftsordnung.
+Klimaänderungen - Prot. von Kyoto
+
+nahme von Beobachtern
+schäftsordnung.
+
+unterliegen
+
+der
+
+in
+
+Absatz 5
+
+bezeichneten
+
+Ge-
+
 Art. 14
 1. Das nach Artikel 8 des Übereinkommens eingesetzte Sekretariat dient als Sekretariat dieses Protokolls.
 2. Artikel 8 Absatz 2 des Übereinkommens über die Aufgaben des Sekretariats und
@@ -735,7 +742,8 @@ gefasst.
 3. Erfüllen die auf Grund der Artikel 9 und 10 des Übereinkommens eingesetzten
 Nebenorgane ihre Aufgaben im Zusammenhang mit Angelegenheiten, die dieses
 Protokoll betreffen, so wird jedes Mitglied der Präsidien dieser Nebenorgane, das
-eine Vertragspartei des Übereinkommens, aber zu dem Zeitpunkt keine Vertragspartei des Protokolls vertritt, durch ein zusätzliches Mitglied ersetzt, das von den Vertragsparteien des Protokolls aus den eigenen Reihen zu wählen ist.
+eine Vertragspartei des Übereinkommens, aber zu dem Zeitpunkt keine Vertragspartei des Protokolls vertritt, durch ein zusätzliches Mitglied ersetzt, das von den
+Vertragsparteien des Protokolls aus den eigenen Reihen zu wählen ist.
 Art. 16
 Die als Tagung der Vertragsparteien dieses Protokolls dienende Konferenz der
 Vertragsparteien wird im Licht der von der Konferenz der Vertragsparteien gefassten massgeblichen Beschlüsse so bald wie möglich die Anwendung des in Artikel 13
@@ -847,9 +855,6 @@ Organisation und ihre Mitgliedstaaten über ihre jeweiligen Verantwortlichkeiten
 hinsichtlich der Erfüllung ihrer Verpflichtungen aus dem Protokoll. In diesen Fällen
 sind die Organisation und die Mitgliedstaaten nicht berechtigt, die Rechte auf Grund
 des Protokolls gleichzeitig auszuüben.
-3. In ihren Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden erklären die Organisationen der regionalen Wirtschaftsintegration den Umfang ihrer
-Zuständigkeiten in Bezug auf die durch dieses Protokoll erfassten Angelegenheiten.
-Diese Organisationen teilen auch jede wesentliche Änderung des Umfangs ihrer
 
 20
 
@@ -857,6 +862,9 @@ Klimaänderungen - Prot. von Kyoto
 
 0.814.011
 
+3. In ihren Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden erklären die Organisationen der regionalen Wirtschaftsintegration den Umfang ihrer
+Zuständigkeiten in Bezug auf die durch dieses Protokoll erfassten Angelegenheiten.
+Diese Organisationen teilen auch jede wesentliche Änderung des Umfangs ihrer
 Zuständigkeiten dem Verwahrer mit, der seinerseits die Vertragsparteien unterrichtet.
 Art. 25
 1. Dieses Protokoll tritt am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu dem
@@ -882,9 +890,6 @@ Art. 27
 genannten späteren Zeitpunkt wirksam.
 3. Eine Vertragspartei, die von dem Übereinkommen zurücktritt, gilt auch als von
 dem Protokoll zurückgetreten.
-Art. 28
-Die Urschrift dieses Protokolls, dessen arabischer, chinesischer, englischer, französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist, wird
-beim Generalsekretär der Vereinten Nationen hinterlegt.
 
 21
 
@@ -892,6 +897,9 @@ beim Generalsekretär der Vereinten Nationen hinterlegt.
 
 Schutz des ökologischen Gleichgewichts
 
+Art. 28
+Die Urschrift dieses Protokolls, dessen arabischer, chinesischer, englischer, französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist, wird
+beim Generalsekretär der Vereinten Nationen hinterlegt.
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Protokoll an den angegebenen Tagen mit ihrer Unterschrift versehen.
 Geschehen zu Kyoto am 11. Dezember 1997.
 (Es folgen die Unterschriften)
@@ -1137,7 +1145,7 @@ Länder, die sich im Übergang zur Marktwirtschaft befinden.
 
 Klimaänderungen - Prot. von Kyoto
 
-Geltungsbereich am 17. Januar 20085
+Geltungsbereich am 11. August 20095
 Vertragsstaaten
 
 Ratifikation
@@ -1155,6 +1163,7 @@ Argentinien*
 Armenien
 Aserbaidschan
 Äthiopien
+Australien*
 Bahamas
 Bahrain
 Bangladesch
@@ -1172,19 +1181,18 @@ Bulgarien
 Burkina Faso
 Burundi
 Chile
-Chinaa
+China
 Hongkong
 Macau
 Cook-Inseln
 Costa Rica
 Côte d’Ivoire
-Dänemarkb
+Dänemarka
 Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
-El Salvador
 
 12. Januar
 2005
@@ -1203,6 +1211,7 @@ El Salvador
 28. September 2000 B
 14. April
 2005 B
+12. Dezember 2007
 9. April
 1999 B
 31. Januar
@@ -1259,7 +1268,6 @@ El Salvador
 2002 B
 13. Januar
 2000
-30. November 1998
 
 12. April
 2005
@@ -1281,6 +1289,8 @@ El Salvador
 2005
 13. Juli
 2005
+11. März
+2008
 16. Februar
 2005
 1. Mai
@@ -1338,8 +1348,6 @@ El Salvador
 2005
 16. Februar
 2005
-16. Februar
-2005
 
 5
 
@@ -1357,6 +1365,9 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+El Salvador
 Eritrea
 Estland
 Europäische Gemeinschaft
@@ -1391,27 +1402,26 @@ Kambodscha
 Kamerun
 Kanada
 Kap Verde
+Kasachstan
 Katar
 Kenia
 Kirgisistan
 Kiribati*
 Kolumbien
+Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
-Korea (Süd-)
-Kroatien
-Kuba
 
+30. November 1998
 28. Juli
-14. Oktober
-
-28
-
-Inkrafttreten
-
 2005 B
+14. Oktober
 2002
+
+16. Februar
+26. Oktober
+16. Februar
 
 31. Mai
 2002
@@ -1468,6 +1478,8 @@ Inkrafttreten
 17. Dezember 2002
 10. Februar
 2006 B
+19. Juni
+2009
 11. Januar
 2005 B
 25. Februar
@@ -1476,23 +1488,14 @@ Inkrafttreten
 2003 B
 7. September 2000 B
 30. November 2001 B
+10. April
+2008 B
 12. Februar
 2007 B
 23. März
 2005 B
 27. April
 2005 B
-8. November 2002
-30. Mai
-2007
-30. April
-2002
-
-26. Oktober
-16. Februar
-
-2005
-2005
 
 16. Februar
 2005
@@ -1555,6 +1558,7 @@ Inkrafttreten
 2005
 11. Mai
 2006
+17. September 2009
 11. April
 2005
 26. Mai
@@ -1565,17 +1569,19 @@ Inkrafttreten
 2005
 16. Februar
 2005
+9. Juli
+2008
 13. Mai
 2007
 21. Juni
 2005
 26. Juli
 2005
-16. Februar
+
+28
+
 2005
-28. August
-2007
-16. Februar
+2005
 2005
 
 0.814.011
@@ -1589,6 +1595,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Korea (Süd-)
+Kroatien
+Kuba
 Kuwait
 Laos
 Lesotho
@@ -1621,9 +1630,9 @@ Myanmar
 Namibia
 Nauru*
 Nepal
-Neuseelandc
+Neuseelandb
 Nicaragua
-Niederlanded
+Niederlandec
 Niger
 Nigeria
 Niue
@@ -1631,10 +1640,12 @@ Norwegen
 Oman
 Österreich
 Pakistan
-Palau
-Panama
-Papua-Neuguinea
 
+8. November 2002
+30. Mai
+2007
+30. April
+2002
 11. März
 2005 B
 6. Februar
@@ -1702,12 +1713,13 @@ Papua-Neuguinea
 2002
 11. Januar
 2005 B
-10. Dezember 1999 B
-5. März
-1999
-28. März
-2002
 
+16. Februar
+2005
+28. August
+2007
+16. Februar
+2005
 9. Juni
 2005
 16. Februar
@@ -1789,12 +1801,6 @@ Papua-Neuguinea
 2005
 11. April
 2005
-16. Februar
-2005
-16. Februar
-2005
-16. Februar
-2005
 29
 
 0.814.011
@@ -1808,6 +1814,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Palau
+Panama
+Papua-Neuguinea
 Paraguay
 Peru
 Philippinen
@@ -1819,6 +1828,7 @@ Russland*
 Salomoninseln
 Sambia
 Samoa
+São Tomé und Príncipe
 Saudi-Arabien
 Schweden
 Schweiz
@@ -1826,11 +1836,13 @@ Senegal
 Serbien
 Seychellen
 Sierra Leone
+Simbabwe
 Singapur
 Slowakei
 Slowenien
 Spanien
 Sri Lanka
+St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
@@ -1838,22 +1850,21 @@ Sudan
 Suriname
 Swasiland
 Syrien
+Tadschikistan
 Tansania
 Thailand
+Timor-Leste
 Togo
+Tonga
 Trinidad und Tobago
 Tschechische Republik
 Tunesien
-Turkmenistan
-Tuvalu
-Uganda
-Ukraine
-Ungarn
-Uruguay
-Usbekistan
-Vanuatu
-Venezuela
 
+10. Dezember 1999 B
+5. März
+1999
+28. März
+2002
 27. August
 1999
 12. September 2002
@@ -1871,6 +1882,8 @@ Venezuela
 7. Juli
 2006
 27. November 2000
+25. April
+2008 B
 31. Januar
 2005 B
 31. Mai
@@ -1884,6 +1897,8 @@ Venezuela
 22. Juli
 2002
 10. November 2006 B
+30. Juni
+2009 B
 12. April
 2006 B
 31. Mai
@@ -1893,6 +1908,8 @@ Venezuela
 31. Mai
 2002
 3. September 2002 B
+8. April
+2008 B
 20. August
 2003
 31. Dezember 2004
@@ -1904,35 +1921,29 @@ Venezuela
 2006 B
 27. Januar
 2006 B
+29. Dezember 2008 B
 26. August
 2002 B
 28. August
 2002
+14. Oktober
+2008 B
 2. Juli
 2004 B
+14. Januar
+2008 B
 28. Januar
 1999
 15. November 2001
 22. Januar
 2003 B
-11. Januar
-1999
-16. November 1998
-25. März
-2002 B
-12. April
-2004
-21. August
-2002 B
-5. Februar
-2001
-12. Oktober
-1999
-17. Juli
-2001 B
-18. Februar
-2005 B
 
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
 16. Februar
 2005
 16. Februar
@@ -1955,6 +1966,8 @@ Venezuela
 2006
 16. Februar
 2005
+24. Juli
+2008
 1. Mai
 2005
 16. Februar
@@ -1969,6 +1982,7 @@ Venezuela
 2005
 8. Februar
 2007
+28. September 2009
 11. Juli
 2006
 16. Februar
@@ -1979,6 +1993,8 @@ Venezuela
 2005
 16. Februar
 2005
+7. Juli
+2008
 16. Februar
 2005
 31. März
@@ -1992,35 +2008,23 @@ Venezuela
 2006
 27. April
 2006
+29. März
+2009
+16. Februar
+2005
+16. Februar
+2005
+12. Januar
+2009
+16. Februar
+2005
+13. April
+2008
 16. Februar
 2005
 16. Februar
 2005
 16. Februar
-2005
-16. Februar
-2005
-16. Februar
-2005
-16. Februar
-2005
-16. Februar
-2005
-16. Februar
-2005
-16. Februar
-2005
-16. Februar
-2005
-16. Februar
-2005
-16. Februar
-2005
-16. Februar
-2005
-16. Februar
-2005
-19. Mai
 2005
 
 30
@@ -2036,6 +2040,16 @@ Beitritt (B)
 
 Inkrafttreten
 
+Türkei
+Turkmenistan
+Tuvalu
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Vanuatu
+Venezuela
 Vereinigte Arabische Emirate
 Vereinigtes Königreich
 Bermudas
@@ -2046,8 +2060,28 @@ Insel Man
 Jersey
 Kaimaninseln
 Vietnam
+Zentralafrikanische Republik
 Zypern
 
+28. Mai
+2009 B
+11. Januar
+1999
+16. November 1998
+25. März
+2002 B
+12. April
+2004
+21. August
+2002 B
+5. Februar
+2001
+12. Oktober
+1999
+17. Juli
+2001 B
+18. Februar
+2005 B
 26. Januar
 2005 B
 31. Mai
@@ -2067,9 +2101,21 @@ Zypern
 7. März
 2007
 25. September 2002
+18. März
+2008 B
 16. Juli
 1999 B
 
+26. August
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+19. Mai
 26. April
 16. Februar
 7. März
@@ -2080,6 +2126,7 @@ Zypern
 7. März
 7. März
 16. Februar
+16. Juni
 16. Februar
 
 *
@@ -2087,8 +2134,17 @@ Zypern
 a
 b
 c
-d
 
+2009
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
 2005
 2005
 2007
@@ -2099,6 +2155,7 @@ d
 2007
 2007
 2005
+2008
 2005
 
 Vorbehalte und Erklärungen.
@@ -2106,8 +2163,6 @@ Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentl
 Die französischen und englischen Texte können auf der Internetseite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern bezogen werden.
-Das Protokoll gilt nicht für Macao, Besondere Verwaltungsregion (SAR) der
-Volksrepublik China.
 Das Protokoll gilt nicht für die Färöer.
 Das Protokoll gilt nicht für Tokelau.
 Das Protokoll findet Anwendung auf das Königreich in Europa.
