@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.03"
 title: "Règlement d'organisation du Département de la gestion du territoire"
 lang: "fr"
-version: "2008-11-12"
-source: "https://www.lexfind.ch/tolv/55553/fr"
+version: "2009-08-12"
+source: "https://www.lexfind.ch/tolv/55554/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10470"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 d'organisation du Département de la gestion du territoire
 
 Etat au
-12 novembre 2008
+12 août 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l’organisation du Conseil d’Etat et de l'administration cantonale
@@ -59,12 +59,14 @@ i) le service des automobiles et de la navigation.
 
 Les chefs des services se réunissent régulièrement sous la présidence du
 chef du département pour régler les affaires générales du département.
+
 3
 
 Ils sont en outre convoqués individuellement et régulièrement par le chef du
 département pour régler les affaires spécifiques à chaque service. Le
 secrétaire général du département assure la liaison entre le chef du
 département et les services; il participe à ces réunions.
+
 Etablissement
 cantonal
 d’assurance et de
@@ -73,13 +75,15 @@ prévention
 Art. 3 Le département procède à l’examen de la gestion de l’établissement
 cantonal d’assurance et de prévention sur la base du budget, des comptes et
 
-FO 2006 No 19
+o
+
+FO 2006 N 19
 1)
 RSN 152.100
 2)
 RSN 152.100.0
 3)
-Teneur selon A du 5 mars 2008 (FO 2008 N° 16) et A du 12 novembre 2008 (FO 2008
+Teneur selon A du 5 mars 2008 (FO 2008 N° 16) et A d u 12 novembre 2008 (FO 2008
 N° 52)
 
 1
@@ -103,7 +107,6 @@ Secrétariat général Art. 5
 Le secrétariat général a pour champ d’activité la coordination, la
 gestion, l’information, le contrôle et la supervision de l’ensemble des services
 rattachés au département.
-
 2
 
 Il assure le secrétariat du chef du département. Il coordonne et contrôle les
@@ -241,22 +244,19 @@ f) l’information en matière d’énergie.
 Il remplit en outre la fonction d'office cantonal de certification, selon le contrat
 de licence pour l'utilisation du label de qualité MINERGIE, conclu avec
 l'association MINERGIE.
+
 4
 
 Il est l’autorité chargée, en cas de litige, de fixer les conditions de
 raccordement des producteurs indépendants, dans le cadre de la législation
 fédérale sur l’énergie.
+
 Service de
+Art. 11 1Le service de l’aménagement du territoire a pour champ d’activité:
 l’aménagement du
 territoire
-
-Art. 11
-
-1
-
-Le service de l’aménagement du territoire a pour champ d’activité:
-
 a) l’élaboration, la gestion et la révision des plans directeurs cantonaux;
+
 b) l’application de la législation en matière d’aménagement du territoire et
 l’information;
 c) la direction de la communauté de travail pour l’aménagement du territoire
@@ -358,23 +358,17 @@ recensements et de statistiques.
 Service de la
 faune
 
-Art. 14 Le service de la faune a pour champ d’activité:
-a) la gestion de la faune aquatique et terrestre;
+Art. 147)
+
 6)
+7)
 
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+Abrogé par A du 12 août 2009 (FO 2009 N° 32)
 
 5
 
 152.100.03
-b) l’organisation de la pêche et de la chasse;
-c) l’exploitation des piscicultures de l’Etat;
-d) des tâches particulières dans le domaine de la protection de la nature et de
-l’environnement;
-e) la surveillance des réserves naturelles;
-f) la gestion des zones protégées au niveau fédéral: districts francs et
-réserves d’oiseaux et de migrateurs d’importance internationale et
-nationale.
 Service des
 bâtiments
 
@@ -400,16 +394,16 @@ la navigation
 Art. 16 Le service des automobiles et de la navigation accomplit les tâches
 qui lui sont attribuées:
 a) par la loi d’introduction des prescriptions fédérales sur la circulation routière,
-du 1er octobre 19687);
+du 1er octobre 19688);
 b) par la loi d’introduction de la législation fédérale en matière de navigation
-intérieure, du 14 octobre 19868).
+intérieure, du 14 octobre 19869).
 
-Service du registre Art. 179)
+Service du registre Art. 1710)
 foncier
 Abrogation
 
 Art. 18 Le règlement d’organisation du Département de la gestion du
-territoire, du 5 juillet 199310), est abrogé.
+territoire, du 5 juillet 199311), est abrogé.
 
 Dispositions
 finales
@@ -421,14 +415,14 @@ entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-7)
+8)
 
 RSN 761.10
 RSN 766.10
-9)
-Abrogé par A du 2 juillet 2008 (FO 2008 N° 33)
 10)
+Abrogé par A du 2 juillet 2008 (FO 2008 N° 33)
+11)
 FO 1993 N° 53
-8)
+9)
 
 6
