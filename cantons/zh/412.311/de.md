@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.311"
 title: "Lehrpersonalverordnung"
 lang: "de"
-version: "2008-08-16"
-source: "https://www.lexfind.ch/tolv/127478/de"
+version: "2009-08-16"
+source: "https://www.lexfind.ch/tolv/127482/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22767"
 format: "pdf"
 ---
@@ -27,10 +27,10 @@ Schülerzahl × Sozialindex × Korrekturfaktor
 Basiswert × 100
 2 Die Schülerzahl entspricht der Anzahl Schülerinnen und Schüler,
 die eine Gemeinde am 15. September des Vorjahres aufweist.
-3 Der Basiswert beträgt:23
+3 Der Basiswert beträgt:25
 a. auf der Kindergartenstufe 20,41
-b. auf der Primarstufe 19,23
-c. auf der Sekundarstufe 17,77.
+b.26 auf der Primarstufe 18,74
+c. auf der Sekundarstufe 17,27.
 4 Der Korrekturfaktor verhindert, dass sich die Gesamtzahl der
 zugeteilten Vollzeiteinheiten durch eine Änderung des durchschnittlichen Sozialindexes erhöht oder vermindert. Die Bildungsdirektion
 legt ihn jährlich fest.
@@ -45,7 +45,7 @@ festgelegt:
 a. Höhe der Arbeitslosigkeit in der Gemeinde,
 b. Ausländeranteil der Gemeinde,
 
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 1
 
@@ -125,7 +125,7 @@ und der Schulleiterinnen und Schulleiter auswirken sowie die Anstellung und die 
 und Schulleitungen.16
 2 Sie verwendet dafür die von der Bildungsdirektion zur Verfügung
 gestellten Formulare.
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 3
 
@@ -210,7 +210,7 @@ der Unterrichtsverpflichtung gemäss Lektionenplan und die weiteren
 Berufspflichten sowie durch die obligatorische und freiwillige Weiterbildung.
 2 Die §§ 81–83, § 96 Abs. 5 sowie §§ 116–134 der Vollzugsverordnung zum Personalgesetz3 sind nicht anwendbar.16
 
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 5
 
@@ -300,7 +300,7 @@ des Schulferienanteils gemäss § 18 ausgerichtet.
 pensums während einer Schulwoche entspricht einem Wert von
 9,69 Kalendertagen. Die Grundlage der Berechnung bilden 39 Schulwochen pro Jahr.
 
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 7
 
@@ -384,7 +384,7 @@ Lehrpersonen sowie Schulleiterinnen und Schulleiter den Stufenaufstieg und die B
 der gesetzlich vorgeschriebene mittelfristige Ausgleich der Laufenden
 Rechnung dies gebietet.
 
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 9
 
@@ -478,7 +478,7 @@ Stufe in die Kategorie V und von dort betragsmässig in die Lohnklasse
 ein, wird sie oder er gemäss § 16 eingestuft und gemäss Abs. 2 dieser
 Bestimmung in die Lohnklasse 21 übergeführt.
 
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 11
 
@@ -568,7 +568,7 @@ treten am 1. Januar 2001 in Kraft.
 4 Die Lehrerbesoldungsverordnung vom 5. März 1986 wird mit
 Ausnahme von § 33, der bis 15. August 2009 in Kraft bleibt, aufgehoben.20
 
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 13
 
@@ -636,7 +636,11 @@ seit 16. August 2008.
 seit 16. August 2008.
 24 Eingefügt gemäss RRB vom 13. August 2008 (OS 63, 479; ABl 2008, 1417). In
 Kraft seit 16. August 2008.
-1. 4. 09 - 64
+25 Fassung gemäss RRB vom 20. August 2008 (OS 63, 485; ABl 2008, 1441). In
+Kraft seit 16. August 2009.
+26 Fassung gemäss RRB vom 9. Dezember 2008 (OS 63, 672; ABl 2008, 2340). In
+Kraft seit 16. August 2009.
+1. 10. 09 - 66
 
 15
 
@@ -809,7 +813,7 @@ Anlaufstufen
 78 143
 75 029
 
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 17
 
@@ -987,7 +991,7 @@ Anlaufstufen
 91 840
 88 279
 
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 19
 
@@ -1124,7 +1128,7 @@ Fr. 76.95
 h. Förderlehrperson und Lehrperson an Einschulungsund Kleinklassen der Primarstufe mit Lehrdiplom
 in Schulischer Heilpädagogik
 Fr. 84.86
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 21
 
@@ -1179,36 +1183,3 @@ Ab 44 Jahren
 95 478
 
 22
-
-Lehrpersonalverordnung (LPVO)
-
-412.311
-
-Anhang
-
-Lehrerbesoldungsverordnung3
-(vom 5. März 1986)
-§ 33.1 1 Die Schulpflege entlastet Primar- und Oberstufenlehrer Altersab Beginn des Schuljahres, in welchem sie das 57. Altersjahr vollenden, entlastung
-auf ihr Begehren bis zu drei Stunden.
-2 Werden Mehrstunden erteilt, besteht kein Anspruch auf Altersentlastung. Über Ausnahmen entscheidet die Bildungsdirektion2 auf
-schriftlichen Antrag der Schulpflege.
-3 Eine frühere oder weitergehende Entlastung richtet sich nach den
-Bestimmungen über die Beurlaubung bei Krankheit, Unfall oder aus
-andern Gründen.
-4 Lehrer mit Teilpensum und solche, die durch Nebenbeschäftigungen erheblich in Anspruch genommen sind, werden nicht entlastet.
-5 Die durch die Altersentlastung entstehende Freizeit darf nicht zur
-Übernahme zusätzlicher Unterrichtsstunden oder anderer bezahlter
-Tätigkeiten verwendet werden.
-6 Lehrer, welche die volle oder teilweise Altersentlastung nicht
-beanspruchen, erhalten für die Stunden, die sie im Rahmen der Entlastungsberechtigung selbst erteilen, keine zusätzliche Entschädigung.
-
-1
-
-Fassung gemäss RRB vom 2. November 1994 (OS 53, 126). In Kraft seit
-16. August 1995.
-2 Fassung gemäss RRB vom 14. April 1999 (OS 55, 333). In Kraft seit Beginn
-des Schuljahres 1999/2000.
-3 In Kraft bis 15. August 2009 (§ 33 Abs. 4 LPVO).
-1. 4. 09 - 64
-
-23
