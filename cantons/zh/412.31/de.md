@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.31"
 title: "Lehrpersonalgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/130355/de"
+version: "2009-08-16"
+source: "https://www.lexfind.ch/tolv/130358/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23168"
 format: "pdf"
 ---
@@ -28,23 +28,31 @@ gemäss kantonalem Recht beschäftigt.
 sich das Arbeitsverhältnis der Lehrpersonen, einschliesslich der beruf- Personalgesetz
 lichen Vorsorge, nach den für das übrige Staatspersonal anwendbaren
 Bestimmungen.
-§ 3.9 1 Die für das Bildungswesen zuständige Direktion teilt den Stellenplan
-Gemeindeschulpflegen auf Grund der Schülerzahlen und des Sozialindexes die Anzahl Lehrstellen in Vollzeiteinheiten zu. Die Verordnung5 regelt die Zuteilungsberechnung.
-2 Die Gemeindeschulpflegen legen in einem Stellenplan die Aufteilung der Vollzeiteinheiten auf die Abteilungen und Klassen fest.
-3 Bei geänderten Verhältnissen kann die Anzahl der Vollzeiteinheiten während des Jahres auf Antrag oder nach Anhören der Gemeindeschulpflege angepasst werden.
-4 . . .16
+§ 3.17 1 Die für das Bildungswesen zuständige Direktion teilt den Stellenplan
+Schulpflegen auf Grund der Schülerzahlen, eines pro Schulstufe festgelegten Basiswerts und des Sozialindexes die Anzahl der Lehrerstellen in Vollzeiteinheiten zu. Die Verteilung ist so vorzunehmen, dass
+der kantonale Schülerdurchschnitt pro Vollzeiteinheit, einschliesslich
+des Unterrichts in Handarbeit und Hauswirtschaft, auf der Primarstufe
+höchstens 16,4 Schülerinnen und Schüler beträgt, auf der Sekundarstufe höchstens 15,1 Schülerinnen und Schüler. Änderungen der Strukturen der Volksschule und der Lektionentafel werden bei der Festlegung der Zahl der Vollzeiteinheiten berücksichtigt. Die Direktion
+kann besondere Verhältnisse einer Schulgemeinde berücksichtigen.
+Die Verordnung regelt die Zuteilungsberechnung.
+2 Die Schulpflegen legen in einem Stellenplan die Aufteilung der
+Vollzeiteinheiten auf die Abteilungen und Klassen fest.
+3 Bei geänderten Verhältnissen kann die Anzahl der Vollzeiteinheiten während des Jahres auf Antrag oder nach Anhören der Schulpflege
+angepasst werden.
 § 4.16
-§ 5. 1 Die Lehrpersonen werden grundsätzlich unbefristet ange- Anstellungsverhältnis
-stellt.15
-2 Für die Stellvertretung von Lehrpersonen können Vikariate eingerichtet werden.
 
-1. 1. 08 - 59
+1. 10. 09 - 66
 
 1
 
 412.31
 
 Lehrpersonalgesetz
+
+Anstellungsverhältnis
+
+§ 5. 1 Die Lehrpersonen werden grundsätzlich unbefristet angestellt.15
+2 Für die Stellvertretung von Lehrpersonen können Vikariate eingerichtet werden.
 
 Pensen
 
@@ -77,24 +85,18 @@ gemäss Abs. 2.
 4 Im ersten Anstellungsjahr an einem Schulort besteht kein Anspruch auf Einräumung einer Bewährungsfrist.
 5 Der Anspruch auf eine Abfindung im Sinne von § 26 des Personalgesetzes3 entfällt, wenn die Lehrperson unter gleichen Bedingungen ohne zeitlichen Unterbruch wieder angestellt wird.8
 
-Stellenvermittlung
-
-§ 9. 1 Die Gemeinden melden der für das Bildungswesen zuständigen Direktion die Besetzung und das Freiwerden von Stellen der
-Volksschule.
-2 Die für das Bildungswesen zuständige Direktion führt ein öffentlich zugängliches Verzeichnis der offenen Stellen.
-
-Rechtsweg
-
-§ 10. 1 Gegen Anordnungen der Schulpflege11, welche das Arbeitsverhältnis der Lehrperson betreffen, kann an die für das Bildungswesen zuständige Direktion rekurriert werden.
-
 2
 
 Lehrpersonalgesetz
 
 412.31
 
+§ 9. 1 Die Gemeinden melden der für das Bildungswesen zustän- Stellendigen Direktion die Besetzung und das Freiwerden von Stellen der vermittlung
+Volksschule.
+2 Die für das Bildungswesen zuständige Direktion führt ein öffentlich zugängliches Verzeichnis der offenen Stellen.
+§ 10. 1 Gegen Anordnungen der Schulpflege11, welche das Arbeits- Rechtsweg
+verhältnis der Lehrperson betreffen, kann an die für das Bildungswesen zuständige Direktion rekurriert werden.
 2 Den Rechtsmitteln gegen die Freistellung kommt keine aufschiebende Wirkung zu.
-
 § 11. 1 Die für das Bildungswesen zuständige Direktion kann Aufsichtsrechtswidrige Anordnungen der Schulpflege11 betreffend eine Lehr- rechtliches
 Einschreiten
 person aufheben. Vorbehalten bleibt § 10 Abs. 1.
@@ -121,18 +123,23 @@ möglichster Gleichbehandlung durch die Gemeinden.
 § 15. 1 Die Löhne und Zulagen werden vom Staat ausgerichtet. Lohnauszahlung
 2 Für die Lohnadministration leisten die Gemeinden eine jährliche
 Pauschale. Die Verordnung5 regelt deren Höhe.9
-§ 16. Die Lehrpersonen können nicht verpflichtet werden, in der Niederlassungsfreiheit
-Gemeinde, in der sie unterrichten, Wohnsitz zu nehmen.
-§ 17. Die Mitspracherechte gemäss § 47 des Personalgesetzes3 Mitsprache
-stehen den Vereinigungen zu, die wesentliche Teile der Volksschullehrerschaft vertreten.
-
-1. 1. 08 - 59
+1. 10. 09 - 66
 
 3
 
 412.31
 
 Lehrpersonalgesetz
+
+Niederlassungsfreiheit
+
+§ 16. Die Lehrpersonen können nicht verpflichtet werden, in der
+Gemeinde, in der sie unterrichten, Wohnsitz zu nehmen.
+
+Mitsprache
+
+§ 17. Die Mitspracherechte gemäss § 47 des Personalgesetzes3
+stehen den Vereinigungen zu, die wesentliche Teile der Volksschullehrerschaft vertreten.
 
 B. Pflichten
 Berufsauftrag
@@ -172,18 +179,19 @@ Schulpflege
 § 21.11 1 Die Schulpflege und die Schulleitung üben die Aufsicht
 über die Erfüllung der Berufspflichten der Lehrpersonen aus. Die
 Schulpflege bestimmt überdies den Umfang der administrativen Arbeiten und der Zusammenarbeit der Schulen.
-2 Die Schulpflege kann die Teilnahme an Anlässen, Konventen und
-Weiterbildungsveranstaltungen der ganzen Gemeinde, die Schulleitung
-die Teilnahme an schulinternen Anlässen, Konventen und Weiterbildungsveranstaltungen für obligatorisch erklären.
-3 Entschädigungen durch die Gemeinde sind nur gestattet, soweit
-sie ein angemessenes Entgelt für ausserordentliche Aufwendungen
-darstellen. Dasselbe gilt für den Ersatz dienstlicher Auslagen.
 
 4
 
 Lehrpersonalgesetz
 
 412.31
+
+2 Die Schulpflege kann die Teilnahme an Anlässen, Konventen und
+Weiterbildungsveranstaltungen der ganzen Gemeinde, die Schulleitung
+die Teilnahme an schulinternen Anlässen, Konventen und Weiterbildungsveranstaltungen für obligatorisch erklären.
+3 Entschädigungen durch die Gemeinde sind nur gestattet, soweit
+sie ein angemessenes Entgelt für ausserordentliche Aufwendungen
+darstellen. Dasselbe gilt für den Ersatz dienstlicher Auslagen.
 
 § 22. Die Ausübung einer Nebenbeschäftigung oder eines öffent- 2. Nebenlichen Amtes kann von der Schulpflege11 untersagt werden, wenn die beschäftigungen
 öffentliche
@@ -213,8 +221,7 @@ Schuldienst freistellen und ein Vikariat errichten.
 4 Wird während der Freistellung die Besoldung ausgerichtet, kann
 sie nachträglich zurückgefordert werden, wenn die freigestellte Lehrperson wiederholt oder schwer ihre Berufspflichten verletzt oder in
 anderer Weise, insbesondere wegen Verurteilung zu einer Freiheitsstrafe infolge eines Verbrechens oder Vergehens, ihre Vertrauenswürdigkeit schwer beeinträchtigt hat.
-
-1. 1. 08 - 59
+1. 10. 09 - 66
 
 5
 
@@ -268,22 +275,22 @@ sind auf diese Kündigungen anwendbar.
 
 Lehrpersonalgesetz
 
-412.31
-
-§ 30. Die nachstehenden Gesetze werden wie folgt geändert:
 a.
 b.
 c.
 d.
 e.
 
-Änderung bisherigen Rechts
+412.31
 
+§ 30. Die nachstehenden Gesetze werden wie folgt geändert:
 das Wahlgesetz vom 4. September 1983: . . .2, 7
 das Unterrichtsgesetz vom 23. Dezember 1859: . . .2, 7
 das Volksschulgesetz vom 11. Juni 1899: . . .7
 das Schulleistungsgesetz vom 2. Februar 1919: . . .7
 das Lehrerbildungsgesetz vom 24. September 1978: . . .7
+
+Änderung bisherigen Rechts
 
 § 31. Mit dem Inkrafttreten dieses Gesetzes wird das Lehrer- Aufhebung bisherigen Rechts
 besoldungsgesetz vom 3. Juli 1949 aufgehoben.
@@ -315,8 +322,10 @@ seit 20. August 2007.
 412). In Kraft seit 1. Januar 2008 (OS 61, 219).
 16 Aufgehoben durch Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl
 2005, 412). In Kraft seit 1. Januar 2008 (OS 61, 219).
+17 Fassung gemäss G vom 5. November 2007 (OS 63, 493; ABl 2006, 449). In
+Kraft seit 16. August 2009.
 2
 
-1. 1. 08 - 59
+1. 10. 09 - 66
 
 7
