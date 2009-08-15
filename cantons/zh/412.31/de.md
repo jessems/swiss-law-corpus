@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.31"
 title: "Lehrpersonalgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/412.31-059.html"
+version: "2009-08-16"
+source: "https://zh.odat.ch/cc/412.31-066.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23168"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -32,25 +32,23 @@ Enthält dieses Gesetz keine ausdrückliche Regelung, richtet sich das Arbeitsve
 
 ###### § 3[^4] Stellenplan
 
-<sup>1</sup> Die für das Bildungswesen zuständige Direktion teilt den Gemeindeschulpflegen auf Grund der Schülerzahlen und des Sozialindexes die Anzahl Lehrstellen in Vollzeiteinheiten zu. Die Verordnung[^5] regelt die Zuteilungsberechnung.
+<sup>1</sup> Die für das Bildungswesen zuständige Direktion teilt den Schulpflegen auf Grund der Schülerzahlen, eines pro Schulstufe festgelegten Basiswerts und des Sozialindexes die Anzahl der Lehrerstellen in Vollzeiteinheiten zu. Die Verteilung ist so vorzunehmen, dass der kantonale Schülerdurchschnitt pro Vollzeiteinheit, einschliesslich des Unterrichts in Handarbeit und Hauswirtschaft, auf der Primarstufe höchstens 16,4 Schülerinnen und Schüler beträgt, auf der Sekundarstufe höchstens 15,1 Schülerinnen und Schüler. Änderungen der Strukturen der Volksschule und der Lektionentafel werden bei der Festlegung der Zahl der Vollzeiteinheiten berücksichtigt. Die Direktion kann besondere Verhältnisse einer Schulgemeinde berücksichtigen. Die Verordnung regelt die Zuteilungsberechnung.
 
-<sup>2</sup> Die Gemeindeschulpflegen legen in einem Stellenplan die Aufteilung der Vollzeiteinheiten auf die Abteilungen und Klassen fest.
+<sup>2</sup> Die Schulpflegen legen in einem Stellenplan die Aufteilung der Vollzeiteinheiten auf die Abteilungen und Klassen fest.
 
-<sup>3</sup> Bei geänderten Verhältnissen kann die Anzahl der Vollzeiteinheiten während des Jahres auf Antrag oder nach Anhören der Gemeindeschulpflege angepasst werden.
+<sup>3</sup> Bei geänderten Verhältnissen kann die Anzahl der Vollzeiteinheiten während des Jahres auf Antrag oder nach Anhören der Schulpflege angepasst werden.
 
-<sup>4</sup> ...[^6]
-
-###### § 4[^6]
+###### § 4[^5]
 
 ###### § 5 Anstellungsverhältnis
 
-<sup>1</sup> Die Lehrpersonen werden grundsätzlich unbefristet angestellt.[^7]
+<sup>1</sup> Die Lehrpersonen werden grundsätzlich unbefristet angestellt.[^6]
 
 <sup>2</sup> Für die Stellvertretung von Lehrpersonen können Vikariate eingerichtet werden.
 
 ###### § 6 Pensen
 
-<sup>1</sup> Die Lehrpersonen und die Schulleitungen werden auf ein festes Pensum angestellt. Die Verordnung[^5] regelt das Mindestpensum für Lehrpersonen sowie den Mindestumfang und die Entlastung der Schulleitungen von der Unterrichtstätigkeit.[^3]
+<sup>1</sup> Die Lehrpersonen und die Schulleitungen werden auf ein festes Pensum angestellt. Die Verordnung[^7] regelt das Mindestpensum für Lehrpersonen sowie den Mindestumfang und die Entlastung der Schulleitungen von der Unterrichtstätigkeit.[^3]
 
 <sup>2</sup> Für Lehrpersonen der Handarbeit und Hauswirtschaft können jährlich ändernde Pensen geschaffen werden. Die Anstellungsverfügung enthält die minimale und maximale Lektionenzahl des Pensums.
 
@@ -109,7 +107,7 @@ Enthält dieses Gesetz keine ausdrückliche Regelung, richtet sich das Arbeitsve
 
 ###### § 13 Lohn
 
-<sup>1</sup> Die Verordnung[^5] regelt die Entlöhnung der Lehrpersonen und der Schulleitungen.[^3]
+<sup>1</sup> Die Verordnung[^7] regelt die Entlöhnung der Lehrpersonen und der Schulleitungen.[^3]
 
 <sup>2</sup> Der ortsübliche Mietwert einer von der Gemeinde zur Verfügung gestellten Dienstwohnung und andere Vergünstigungen durch die Gemeinde werden an die Entlöhnung angerechnet.
 
@@ -119,13 +117,13 @@ Enthält dieses Gesetz keine ausdrückliche Regelung, richtet sich das Arbeitsve
 
 <sup>2</sup> Die Direktion kann den Vollzug der Einstufung an die Gemeinden delegieren.
 
-<sup>3</sup> Die Verordnung[^5] regelt die Grundsätze der Einstufung im Sinne möglichster Gleichbehandlung durch die Gemeinden.
+<sup>3</sup> Die Verordnung[^7] regelt die Grundsätze der Einstufung im Sinne möglichster Gleichbehandlung durch die Gemeinden.
 
 ###### § 15 Lohnauszahlung
 
 <sup>1</sup> Die Löhne und Zulagen werden vom Staat ausgerichtet.
 
-<sup>2</sup> Für die Lohnadministration leisten die Gemeinden eine jährliche Pauschale. Die Verordnung[^5] regelt deren Höhe.[^4]
+<sup>2</sup> Für die Lohnadministration leisten die Gemeinden eine jährliche Pauschale. Die Verordnung[^7] regelt deren Höhe.[^12]
 
 ###### § 16 Niederlassungsfreiheit
 
@@ -139,7 +137,7 @@ Die Mitspracherechte gemäss § 47 des Personalgesetzes[^9] stehen den Vereinigu
 
 ###### § 18[^8] Berufsauftrag
 
-<sup>1</sup> Die Lehrperson unterrichtet und erzieht die Schülerinnen und Schüler im Sinne der Volksschulgesetzgebung[^12] und nach den im Lehrplan und dem Schulprogramm festgelegten Grundsätzen. Sie achtet die Persönlichkeit der Kinder.
+<sup>1</sup> Die Lehrperson unterrichtet und erzieht die Schülerinnen und Schüler im Sinne der Volksschulgesetzgebung[^13] und nach den im Lehrplan und dem Schulprogramm festgelegten Grundsätzen. Sie achtet die Persönlichkeit der Kinder.
 
 <sup>2</sup> Die Lehrperson bereitet den Unterricht gewissenhaft vor, gestaltet ihn und wertet ihn aus. Sie verwendet die obligatorischen Lehrmittel und Lernmaterialien und beachtet die Beschlüsse der Schulkonferenz. Im Übrigen gilt Methodenfreiheit.
 
@@ -151,13 +149,13 @@ Die Mitspracherechte gemäss § 47 des Personalgesetzes[^9] stehen den Vereinigu
 
 ###### § 19 Lektionenzahl
 
-Die Verordnung[^5] regelt die Zahl der wöchentlichen Pflichtlektionen und der zulässigen Mehrstunden der Lehrpersonen.
+Die Verordnung[^7] regelt die Zahl der wöchentlichen Pflichtlektionen und der zulässigen Mehrstunden der Lehrpersonen.
 
 ###### § 20 Periodische Beurteilung
 
 <sup>1</sup> Die für das Bildungswesen zuständige Direktion schafft für die Gemeinden verbindliche und einheitliche Instrumente für die periodische Beurteilung der Lehrpersonen.
 
-<sup>2</sup> Die Beurteilung bezweckt insbesondere, die fachliche und soziale Kompetenz der Lehrpersonen zu fördern.[^13]
+<sup>2</sup> Die Beurteilung bezweckt insbesondere, die fachliche und soziale Kompetenz der Lehrpersonen zu fördern.[^14]
 
 ###### § 21[^8] Aufsicht der Schulpflege – 1. Allgemeines
 
@@ -211,19 +209,19 @@ Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes kann von 
 
 ###### § 27 Lohn
 
-<sup>1</sup> Die Verordnung[^5] regelt die Entlöhnung der Vikarinnen und Vikare.
+<sup>1</sup> Die Verordnung[^7] regelt die Entlöhnung der Vikarinnen und Vikare.
 
-<sup>2</sup> Die Gemeinden tragen die Kosten für ein Vikariat, soweit diese von der für das Bildungswesen zuständigen Direktion nicht Dritten auferlegt werden.[^7]
+<sup>2</sup> Die Gemeinden tragen die Kosten für ein Vikariat, soweit diese von der für das Bildungswesen zuständigen Direktion nicht Dritten auferlegt werden.[^6]
 
 # IV. Schlussbestimmungen
 
 ###### § 28 Vollzug
 
-<sup>1</sup> Der Regierungsrat erlässt eine Verordnung[^5] zum Vollzug des Gesetzes.
+<sup>1</sup> Der Regierungsrat erlässt eine Verordnung[^7] zum Vollzug des Gesetzes.
 
 <sup>2</sup> Bestimmungen in Ausführung von § 13 Abs. 1 bedürfen der Genehmigung durch den Kantonsrat.
 
-###### § 29[^14] Überführung ins Angestelltenverhältnis
+###### § 29[^15] Überführung ins Angestelltenverhältnis
 
 <sup>1</sup> Die bei Inkrafttreten des Gesetzes gewählten Lehrpersonen behalten den Wahlstatus bis zum Ablauf der Amtsperiode.
 
@@ -235,11 +233,11 @@ Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes kann von 
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. das Wahlgesetz vom 4. September 1983: . . .[^14][^15]
-- b. das Unterrichtsgesetz vom 23. Dezember 1859: . . .[^14][^15]
-- c. das Volksschulgesetz vom 11. Juni 1899: . . .[^15]
-- d. das Schulleistungsgesetz vom 2. Februar 1919: . . .[^15]
-- e. das Lehrerbildungsgesetz vom 24. September 1978: . . .[^15]
+- a. das Wahlgesetz vom 4. September 1983: . . .[^15][^16]
+- b. das Unterrichtsgesetz vom 23. Dezember 1859: . . .[^15][^16]
+- c. das Volksschulgesetz vom 11. Juni 1899: . . .[^16]
+- d. das Schulleistungsgesetz vom 2. Februar 1919: . . .[^16]
+- e. das Lehrerbildungsgesetz vom 24. September 1978: . . .[^16]
 
 ###### § 31 Aufhebung bisherigen Rechts
 
@@ -248,16 +246,17 @@ Mit dem Inkrafttreten dieses Gesetzes wird das Lehrerbesoldungsgesetz vom 3. Jul
 [^1]: Fassung gemäss G vom 15. Januar 2007 (OS 62, 151; ABl 2006, 1117). In Kraft seit 20. August 2007.
 [^2]: OS 56, 34. In Kraft seit 1. Oktober 2000 (OS 56, 216).
 [^3]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 16. August 2007 (OS 61, 219).
-[^4]: Fassung gemäss G vom 15. März 2004 (OS 59, 480). In Kraft seit 1. Januar 2005 (OS 59, 482).
-[^5]: LS 412.311.
-[^6]: Aufgehoben durch Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 1. Januar 2008 (OS 61, 219).
-[^7]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 1. Januar 2008 (OS 61, 219).
+[^4]: Fassung gemäss G vom 5. November 2007 (OS 63, 493; ABl 2006, 449). In Kraft seit 16. August 2009.
+[^5]: Aufgehoben durch Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 1. Januar 2008 (OS 61, 219).
+[^6]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 1. Januar 2008 (OS 61, 219).
+[^7]: LS 412.311.
 [^8]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 16. August 2006 (OS 61, 219).
 [^9]: LS 177.10.
 [^10]: Eingefügt durch G vom 15. März 2004 (OS 59, 480). In Kraft seit 1. Januar 2005 (OS 59, 482).
 [^11]: Eingefügt durch Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 16. August 2006 (OS 61, 219).
-[^12]: LS 412.100.
-[^13]: Eingefügt durch G vom 15. Januar 2007 (OS 62, 151; ABl 2006, 1117). In Kraft seit 20. August 2007.
-[^14]: In Kraft seit 1. Februar 2000 (OS 56, 53).
-[^15]: Text siehe OS 56, 39.
-[^16]: LS 412.322.
+[^12]: Fassung gemäss G vom 15. März 2004 (OS 59, 480). In Kraft seit 1. Januar 2005 (OS 59, 482).
+[^13]: LS 412.100.
+[^14]: Eingefügt durch G vom 15. Januar 2007 (OS 62, 151; ABl 2006, 1117). In Kraft seit 20. August 2007.
+[^15]: In Kraft seit 1. Februar 2000 (OS 56, 53).
+[^16]: Text siehe OS 56, 39.
+[^17]: LS 412.322.
