@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "175.2"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/122608/de"
+version: "2009-08-17"
+source: "https://www.lexfind.ch/tolv/122613/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Erledigung.
 § 5. 1 Bevor eine Verwaltungsbehörde auf die Behandlung einer I a. Prüfung der
 Sache eintritt, hat sie von Amtes wegen ihre Zuständigkeit zu prüfen. Zuständigkeit35
 
-1. 1. 09 - 63
+1. 10. 09 - 66
 
 1
 
@@ -130,7 +130,7 @@ a. dem Gesuchsteller, sofern zu seinem Gesuch nicht sofort münd- 1. Grundsätze
 lich Stellung genommen wurde;
 b. den weiteren am Verfahren Beteiligten;
 
-1. 1. 09 - 63
+1. 10. 09 - 66
 
 3
 
@@ -190,8 +190,8 @@ Säumigen keine grobe Nachlässigkeit zur Last fällt und er innert zehn
 Tagen nach Wegfall des Grundes, der die Einhaltung der Frist verhindert hat, ein Gesuch um Wiederherstellung einreicht. Wird die
 Wiederherstellung gewährt, so beträgt die Frist zur Nachholung der
 versäumten Rechtshandlung zehn Tage.35
-§ 13. 1 Die Verwaltungsbehörden können für ihre Amtshandlun- VII. Kosten und
-gen Gebühren und Kosten auferlegen. Der Regierungsrat bezeichnet Parteientschädidie kostenpflichtigen Amtshandlungen und die hiefür zu erhebenden gung
+§ 13. 1 Die Verwaltungsbehörden können für ihre Amtshandlun- VII. Kosten
+gen Gebühren und Kosten auferlegen. Der Regierungsrat bezeichnet und Parteidie kostenpflichtigen Amtshandlungen und die hiefür zu erhebenden entschädigung
 1. VerfahrensGebühren in einer Verordnung17.
 kosten und
 2 Mehrere am Verfahren Beteiligte tragen die Kosten in der Regel Kostenauflage
@@ -214,7 +214,7 @@ abhängig gemacht werden.
 Begehren sonst nicht eingetreten werde, zur Sicherstellung der Verfahrenskosten angehalten werden:
 a.35 wenn er in der Schweiz keinen Wohnsitz hat;
 
-1. 1. 09 - 63
+1. 10. 09 - 66
 
 5
 
@@ -309,7 +309,7 @@ Beachtung desselben in gleichartigen Fällen für die Gemeinde
 besondere finanzielle Auswirkungen hat.
 a.
 
-1. 1. 09 - 63
+1. 10. 09 - 66
 
 7
 
@@ -407,7 +407,7 @@ Stundung und Ratenzahlung in begründeten Fällen.
 2 Nach Ablauf der Zahlungsfrist wird der Schuldner gemahnt. Ab
 Datum der Mahnung schuldet er Verzugszins von 5%.
 
-1. 1. 09 - 63
+1. 10. 09 - 66
 
 9
 
@@ -494,11 +494,12 @@ aus der Zahl der vollamtlichen Richter zu wählen.
 § 37. 1 Der Kantonsrat ordnet die Besoldung der Mitglieder und VI. Besoldung
 die Entschädigung der Ersatzrichter8.
 2 . . .38
-§ 38.35 1 Das Verwaltungsgericht erledigt Streitigkeiten in Dreier- VII. Geschäftsbesetzung. Über offensichtlich unzulässige, offensichtlich unbegrün- erledigung
-dete oder offensichtlich begründete Rechtsmittel entscheidet das
-Gericht bei Einstimmigkeit auf dem Zirkulationsweg und mit summarischer Begründung.
+§ 38.35 1 Das Verwaltungsgericht erledigt Streitigkeiten in Dreier- VII. Geschäftsbesetzung. Über offensichtlich unzulässige, offensichtlich unbegründe- erledigung
+te oder offensichtlich begründete Rechtsmittel entscheidet das Gericht
+bei Einstimmigkeit auf dem Zirkulationsweg und mit summarischer
+Begründung.
 
-1. 1. 09 - 63
+1. 10. 09 - 66
 
 11
 
@@ -596,7 +597,7 @@ Entschädigungen.
 * Die Beschwerde ist unzulässig gegen Anordnungen, die unmittelbar bei einer
 Verwaltungsbehörde des Bundes oder beim Bundesverwaltungsgericht angefochten werden können (OS 61, 480).
 ** Unter der Verwaltungsgerichtsbeschwerde an das Bundesgericht ist die ordentliche Beschwerde an das Bundesgericht zu verstehen (OS 61, 480).
-1. 1. 09 - 63
+1. 10. 09 - 66
 
 13
 
@@ -688,8 +689,8 @@ Interessen kann die am Verfahren beteiligte Verwaltungsbehörde einzelne, dem Ve
 zurückbehalten. Soweit es ohne Verletzung der zu schützenden Interessen möglich ist, soll sie dem Gericht über deren Inhalt schriftlich
 Bericht erstatten.
 § 58. Die Vorinstanz und die am Verfahren Beteiligten erhalten 3. Schriftliches
-Gelegenheit zur schriftlichen Vernehmlassung. Das Verwaltungs- Verfahren
-gericht kann einen weitern Schriftenwechsel anordnen.
+Gelegenheit zur schriftlichen Vernehmlassung. Das Verwaltungsgericht Verfahren
+kann einen weitern Schriftenwechsel anordnen.
 § 59. 1 Das Verwaltungsgericht, dessen Vorsitzende oder die Ein- 4. Mündliche
 zelrichter können von Amtes wegen oder auf Antrag der Parteien eine Verhandlung
 mündliche Verhandlung anordnen. Diese kann neben der schriftlichen
@@ -701,7 +702,7 @@ Standpunktes angenommen werde.
 weisverfahrens kann ganz oder teilweise einer Abordnung oder einem
 Mitglied des Gerichtes übertragen werden. Die Bestimmungen der
 Zivilprozessordnung über das Beweisverfahren25 sind sinngemäss anzuwenden.
-1. 1. 09 - 63
+1. 10. 09 - 66
 
 15
 
@@ -807,7 +808,7 @@ anderer Organe angefochten werden.37
 * Durch das Fachhochschulgesetz vom 2. April 2007 wurde der Ausdruck «des
 Bildungsrates» ersetzt durch die Ausdrücke «des Universitätsrates» und «des
 Fachhochschulrates» (OS 62, 189, 202).
-1. 1. 09 - 63
+1. 10. 09 - 66
 
 17
 
@@ -822,8 +823,10 @@ Verwaltungsrechtspflegegesetz (VRG)
 III. Klage
 
 § 79.35 Im Klageverfahren beurteilt das Verwaltungsgericht als
-einzige Instanz vermögensrechtliche Streitigkeiten aus dem Dienstverhältnis zwischen Angestellten und Körperschaften des kantonalen öffentlichen Rechts, einschliesslich der Schadenersatzforderungen, soweit
-nicht das Beschwerde- oder Disziplinarrekursverfahren offen steht.
+einzige Instanz vermögensrechtliche Streitigkeiten aus dem Dienstverhältnis zwischen Angestellten und Körperschaften des kantonalen
+öffentlichen Rechts, einschliesslich der Schadenersatzforderungen,
+soweit nicht das Beschwerde- oder Disziplinarrekursverfahren offen
+steht.
 
 IV. Verfahren
 1. Rechtsmittel
@@ -870,8 +873,6 @@ des Verwaltungsgerichts
 § 80 d.34 1 Erstinstanzliche personalrechtliche Anordnungen sowie
 erstinstanzliche Disziplinarmassnahmen des Verwaltungsgerichts können mit Beschwerde beziehungsweise mit Disziplinarrekurs beim
 Obergericht angefochten werden.
-2 Im Klageverfahren beurteilt das Obergericht vermögensrechtliche Streitigkeiten aus dem Dienstverhältnis zwischen Angestellten
-des Verwaltungsgerichts und dem Verwaltungsgericht.
 
 18
 
@@ -879,6 +880,8 @@ Verwaltungsrechtspflegegesetz (VRG)
 
 175.2
 
+2 Im Klageverfahren beurteilt das Obergericht vermögensrechtliche Streitigkeiten aus dem Dienstverhältnis zwischen Angestellten
+des Verwaltungsgerichts und dem Verwaltungsgericht.
 3 Für personalrechtliche Verfahren vor dem Obergericht sind die
 für das Verwaltungsgericht als Personalgericht geltenden Bestimmungen anwendbar.
 
@@ -890,35 +893,46 @@ schen Gemeinden oder Gemeindeverbänden, soweit ein Gesetz zwischen
 Körperschaften
 deren Beurteilung nicht einer anderen Behörde überträgt;
 des öffentlichen
-b.27 Streitigkeiten über die Ablösung staatlicher Leistungen für kirch- Rechts
+27
+b. Streitigkeiten über die Ablösung staatlicher Leistungen für kirch- Rechts
 liche Zwecke;
 c. Streitigkeiten über Rückgriffsansprüche von Planungs- und
-Werkträgern;
-d.29 Streitigkeiten zwischen dem Staat und einem bisherigen Berufsschulträger über Abschluss, Inhalt und Vollzug von Vereinbarungen gemäss §§ 10 und 12 sowie über Streitigkeiten gemäss § 11
-des Gesetzes über die Trägerschaft der Berufsschulen14.
+Werkträgern.
+d.61
 a.
 
 § 82. Das Verwaltungsgericht beurteilt ferner als einzige Instanz: 2. Andere
-Streitigkeiten
-a.33
-aus öffentlichem
-b. vermögensrechtliche Streitigkeiten zwischen dem Inhaber einer Recht
+33
+
+a.
+b.
+
+c.
+
+d.31
+e.
+
+vermögensrechtliche Streitigkeiten zwischen dem Inhaber einer
 behördlichen Konzession und der die Konzession erteilenden
 Körperschaft des kantonalen öffentlichen Rechtes;
-c. Streitigkeiten zwischen dem Beliehenen und andern Nutzungsberechtigten oder der Verleihungsbehörde nach Art. 70 und 71
+Streitigkeiten zwischen dem Beliehenen und andern Nutzungsberechtigten oder der Verleihungsbehörde nach Art. 70 und 71
 Abs. 1 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 191622;
-31
-d. Streitigkeiten im Sinne von Art. 35 und 37 des Bundesgesetzes über
+Streitigkeiten im Sinne von Art. 35 und 37 des Bundesgesetzes über
 die Nutzbarmachung der Wasserkräfte vom 22. Dezember 191622;
-e. Ansprüche des Viehbesitzers gegen öffentliche Viehversicherungskassen;
+Ansprüche des Viehbesitzers gegen öffentliche Viehversicherungskassen;
+
 f.40
 g.35 Streitigkeiten über Rückforderungen von im Enteignungsverfahren abgetretenen Rechten;
 h.32 Streitigkeiten über das Vorkaufsrecht, das Kaufrecht, das Rückgriffsrecht gegenüber Dritten und den Übernahmeanspruch des
 Gemeinwesens nach dem Planungs- und Baugesetz18, dem Abfallgesetz20 und dem Einführungsgesetz zum Gewässerschutzgesetz19;
 
-1. 1. 09 - 63
+1. 10. 09 - 66
 
 19
+
+Streitigkeiten
+aus öffentlichem
+Recht
 
 175.2
 i.28
@@ -944,7 +958,7 @@ Behebung des Mangels an unter der Androhung, dass sonst auf die
 Klage nicht eingetreten würde.
 3 Die Beweismittel, auf die sich der Kläger beruft, sollen bezeichnet
 und soweit möglich der Klageschrift beigelegt werden.
-4 …33
+4 . . .33
 
 2. Weitere
 Rechtsschriften;
@@ -1013,7 +1027,7 @@ Finanzen, einen Budgetentwurf sowie einen Bericht über ihre Tätigkeit mit Eins
 3 Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG15 gelten sinngemäss.
 § 88.
 son37.
-1. 1. 09 - 63
+1. 10. 09 - 66
 
 1
 
@@ -1109,7 +1123,7 @@ a. die betroffene Person einverstanden ist oder
 b. schwerwiegende öffentliche oder private Interessen überwiegen,
 die eine Weitergabe von Informationen rechtfertigen.
 
-1. 1. 09 - 63
+1. 10. 09 - 66
 
 23
 
@@ -1217,7 +1231,7 @@ LS 101.
 15 LS 611.
 2
 
-1. 1. 09 - 63
+1. 10. 09 - 66
 
 25
 
@@ -1319,7 +1333,9 @@ Kraft seit 1. Januar 2008.
 60 Fassung gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung
 und Konkurs vom 26. November 2007 (OS 63, 553; ABl 2006, 1201). In Kraft
 seit 1. Januar 2009.
+61 Aufgehoben durch EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006,
+1153). In Kraft seit 17. August 2009 (OS 64, 389).
 
-1. 1. 09 - 63
+1. 10. 09 - 66
 
 27
