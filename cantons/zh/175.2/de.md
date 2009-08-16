@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "175.2"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://zh.odat.ch/cc/175.2-063.html"
+version: "2009-08-17"
+source: "https://zh.odat.ch/cc/175.2-066.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -630,22 +630,22 @@ Das Verwaltungsgericht beurteilt als einzige Instanz:
 
 - a. vermögensrechtliche Streitigkeiten aus öffentlichem Recht zwischen Gemeinden oder Gemeindeverbänden, soweit ein Gesetz deren Beurteilung nicht einer anderen Behörde überträgt;
 - b. [^39] Streitigkeiten über die Ablösung staatlicher Leistungen für kirchliche Zwecke;
-- c. Streitigkeiten über Rückgriffsansprüche von Planungs- und Werkträgern;
-- d. [^40] Streitigkeiten zwischen dem Staat und einem bisherigen Berufsschulträger über Abschluss, Inhalt und Vollzug von Vereinbarungen gemäss §§ 10 und 12 sowie über Streitigkeiten gemäss § 11 des Gesetzes über die Trägerschaft der Berufsschulen[^41].
+- c. Streitigkeiten über Rückgriffsansprüche von Planungs- und Werkträgern.
+- d. [^40]
 
 ###### § 82 2. Andere Streitigkeiten aus öffentlichem Recht
 
 Das Verwaltungsgericht beurteilt ferner als einzige Instanz:
 
-- a. 33
+- a. [^11]
 - b. vermögensrechtliche Streitigkeiten zwischen dem Inhaber einer behördlichen Konzession und der die Konzession erteilenden Körperschaft des kantonalen öffentlichen Rechtes;
-- c. Streitigkeiten zwischen dem Beliehenen und andern Nutzungsberechtigten oder der Verleihungsbehörde nach Art. 70 und 71 Abs. 1 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916[^42];
-- d. [^43] Streitigkeiten im Sinne von Art. 35 und 37 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916[^42];
+- c. Streitigkeiten zwischen dem Beliehenen und andern Nutzungsberechtigten oder der Verleihungsbehörde nach Art. 70 und 71 Abs. 1 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916[^41];
+- d. [^42] Streitigkeiten im Sinne von Art. 35 und 37 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916[^41];
 - e. Ansprüche des Viehbesitzers gegen öffentliche Viehversicherungskassen;
-- f. [^44]
+- f. [^43]
 - g. [^3] Streitigkeiten über Rückforderungen von im Enteignungsverfahren abgetretenen Rechten;
-- h. [^45] Streitigkeiten über das Vorkaufsrecht, das Kaufrecht, das Rückgriffsrecht gegenüber Dritten und den Übernahmeanspruch des Gemeinwesens nach dem Planungs- und Baugesetz[^46], dem Abfallgesetz[^47] und dem Einführungsgesetz zum Gewässerschutzgesetz[^48];
-- i. [^49] Streitigkeiten der Elektrizitätswerke des Kantons Zürich mit den Wiederverkäufern über die Verteilung der elektrischen Energie im Absatzgebiet sowie mit Selbstversorgern über die Abnahme überschüssiger Energie gemäss § 7 Abs. 2 und 3 des EKZ-Gesetzes[^50];
+- h. [^44] Streitigkeiten über das Vorkaufsrecht, das Kaufrecht, das Rückgriffsrecht gegenüber Dritten und den Übernahmeanspruch des Gemeinwesens nach dem Planungs- und Baugesetz[^45], dem Abfallgesetz[^46] und dem Einführungsgesetz zum Gewässerschutzgesetz[^47];
+- i. [^48] Streitigkeiten der Elektrizitätswerke des Kantons Zürich mit den Wiederverkäufern über die Verteilung der elektrischen Energie im Absatzgebiet sowie mit Selbstversorgern über die Abnahme überschüssiger Energie gemäss § 7 Abs. 2 und 3 des EKZ-Gesetzes[^49];
 - k. [^4] Streitigkeiten aus verwaltungsrechtlichen Verträgen.
 
 ###### § 83 II. Verfahren – 1. Klageschrift
@@ -656,7 +656,7 @@ Das Verwaltungsgericht beurteilt ferner als einzige Instanz:
 
 <sup>3</sup> Die Beweismittel, auf die sich der Kläger beruft, sollen bezeichnet und soweit möglich der Klageschrift beigelegt werden.
 
-<sup>4</sup> …[^11]
+<sup>4</sup> ...[^11]
 
 ###### § 84 2. Weitere Rechtsschriften; mündliche Verhandlung
 
@@ -705,15 +705,15 @@ Die Revision erfolgt, indem die Behörde die fragliche Anordnung aufhebt und ein
 
 <sup>2</sup> Ersatzleute amten nur, wenn die Ombudsperson[^24] ihre Obliegenheiten nicht rechtzeitig erfüllen kann.
 
-<sup>3</sup> ...[^51]
+<sup>3</sup> ...[^50]
 
-###### § 87a[^52] Controlling und Rechnungslegung, Ausgabenbewilligung
+###### § 87a[^51] Controlling und Rechnungslegung, Ausgabenbewilligung
 
-<sup>1</sup> Die Ombudsperson ist dem Gesetz über Controlling und Rechnungslegung (CRG)[^53] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
+<sup>1</sup> Die Ombudsperson ist dem Gesetz über Controlling und Rechnungslegung (CRG)[^52] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
 
 <sup>2</sup> Sie führt eine eigene Rechnung. Sie unterbreitet dem Kantonsrat jährlich eine Übersicht über die Entwicklung der Leistungen und Finanzen, einen Budgetentwurf sowie einen Bericht über ihre Tätigkeit mit Einschluss einer Rechnung.
 
-<sup>3</sup> Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG[^53] gelten sinngemäss.
+<sup>3</sup> Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG[^52] gelten sinngemäss.
 
 ###### § 88 II. Sitz und Organisation
 
@@ -721,9 +721,9 @@ Die Revision erfolgt, indem die Behörde die fragliche Anordnung aufhebt und ein
 
 <sup>2</sup> Die Ombudsperson[^24] bestellt ihre Kanzlei im Rahmen des vom Kantonsrat festzulegenden Stellenplans. Auf das Personal finden die Vorschriften für das Kanzleipersonal des Verwaltungsgerichts entsprechende Anwendung.
 
-<sup>3</sup> Übernimmt die Ombudsperson Aufgaben gemäss Art. 81 Abs. 4 KV[^54] in einer Gemeinde, nimmt sie ihre Tätigkeit spätestens ein Jahr nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung auf.[^55]
+<sup>3</sup> Übernimmt die Ombudsperson Aufgaben gemäss Art. 81 Abs. 4 KV[^53] in einer Gemeinde, nimmt sie ihre Tätigkeit spätestens ein Jahr nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung auf.[^54]
 
-###### § 89[^56] III. Aufgabenbereich – 1. Grundsatz
+###### § 89[^55] III. Aufgabenbereich – 1. Grundsatz
 
 <sup>1</sup> Die Ombudsperson[^24] prüft, ob die Behörden nach Recht und Billigkeit verfahren.
 
@@ -776,7 +776,7 @@ Die Inanspruchnahme der Ombudsperson[^24] ist unentgeltlich.
 
 <sup>4</sup> Verzichtet eine Gemeinde wieder auf die Tätigkeit der Ombudsperson, bleibt die finanzielle Verpflichtung gemäss Abs. 3 noch während eines Jahres nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung bestehen.
 
-###### § 94a[^55] 5. Schweigepflicht
+###### § 94a[^54] 5. Schweigepflicht
 
 <sup>1</sup> Die Ombudsperson und ihr Personal haben über ihre Wahrnehmungen gegenüber Behörden und Privaten zu schweigen. Vorbehalten bleibt § 21 StPO[^17].
 
@@ -799,11 +799,11 @@ Das Gesetz über die Streitigkeiten im Verwaltungsfach vom 23. Juni 1831 sowie d
 
 ###### § 97 3. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
-Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wird wie folgt abgeändert: . . .[^57]
+Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wird wie folgt abgeändert: . . .[^56]
 
 ###### § 98 4. Armenfürsorgegesetz
 
-Das Gesetz über die Armenfürsorge vom 23. Oktober 1927 wird wie folgt abgeändert und ergänzt: . . .[^57]
+Das Gesetz über die Armenfürsorge vom 23. Oktober 1927 wird wie folgt abgeändert und ergänzt: . . .[^56]
 
 ###### § 99 5. Steuergesetze
 
@@ -813,7 +813,7 @@ Das Gesetz über die Armenfürsorge vom 23. Oktober 1927 wird wie folgt abgeänd
 
 ###### § 100 6. Verschiedene Gesetze
 
-Die nachstehenden Gesetze werden wie folgt abgeändert: . . .[^57]
+Die nachstehenden Gesetze werden wie folgt abgeändert: . . .[^56]
 
 ###### § 101 II. Übergangsbestimmungen – 1. Anhängige Verfahren
 
@@ -882,24 +882,25 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^37]: LS 631.1; LS 632.1.
 [^38]: Fassung gemäss G vom 29. November 1998 (OS 55, 71). In Kraft seit 1. Juli 1999 (OS 55, 231).
 [^39]: Fassung gemäss G über die Bezirksverwaltung vom 10. März 1985 (OS 49, 363). In Kraft seit 1. Juli 1985 (OS 49, 369).
-[^40]: Eingefügt durch G Aufgabenteilung und Lastenausgleich (Trägerschaft der Berufsschulen) vom 2. Dezember 1984 (OS 49, 232). In Kraft seit 1. Januar 1986 (OS 49, 404).
-[^41]: LS 413.30.
-[^42]: SR 721.80.
-[^43]: Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In Kraft seit 1. Januar 1993 (OS 52, 255).
-[^44]: Aufgehoben durch Gesetz über die Gebäudeversicherung vom 7. Februar 1999 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
-[^45]: Fassung gemäss Abfallgesetz vom 25. September 1994 (OS 52, 950). In Kraft seit 1. Januar 1996 (OS 53, 46).
-[^46]: LS 700.1.
-[^47]: LS 712.1.
-[^48]: LS 711.1.
-[^49]: Eingefügt durch EKZ-Gesetz vom 19. Juni 1983 (OS 48, 753). In Kraft seit 1. Oktober 1985 (OS 49, 435).
-[^50]: LS 732.1.
-[^51]: Aufgehoben durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
-[^52]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
-[^53]: LS 611.
-[^54]: LS 101.
-[^55]: Eingefügt durch G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
-[^56]: Fassung gemäss G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
-[^57]: Text siehe OS 40, 566 ff.
-[^58]: Fassung gemäss G vom 15. März 1998 (OS 54, 502). In Kraft seit 1. Oktober 1998 (OS 54, 672).
-[^59]: Eingefügt durch Anwaltsgesetz vom 17. November 2003 (; OS 59, 72ABl 2002, 1977). In Kraft seit 1. Januar 2005 (OS 59, 144).
-[^60]: Fassung gemäss Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl 2006, 268). In Kraft seit 1. August 2007, mit Übergangsregelung (OS 62, 271).
+[^40]: Aufgehoben durch EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006, 1153). In Kraft seit 17. August 2009 (OS 64, 389).
+[^41]: SR 721.80.
+[^42]: Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In Kraft seit 1. Januar 1993 (OS 52, 255).
+[^43]: Aufgehoben durch Gesetz über die Gebäudeversicherung vom 7. Februar 1999 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
+[^44]: Fassung gemäss Abfallgesetz vom 25. September 1994 (OS 52, 950). In Kraft seit 1. Januar 1996 (OS 53, 46).
+[^45]: LS 700.1.
+[^46]: LS 712.1.
+[^47]: LS 711.1.
+[^48]: Eingefügt durch EKZ-Gesetz vom 19. Juni 1983 (OS 48, 753). In Kraft seit 1. Oktober 1985 (OS 49, 435).
+[^49]: LS 732.1.
+[^50]: Aufgehoben durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+[^51]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+[^52]: LS 611.
+[^53]: LS 101.
+[^54]: Eingefügt durch G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
+[^55]: Fassung gemäss G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
+[^56]: Text siehe OS 40, 566 ff.
+[^57]: LS 413.30.
+[^58]: Eingefügt durch G Aufgabenteilung und Lastenausgleich (Trägerschaft der Berufsschulen) vom 2. Dezember 1984 (OS 49, 232). In Kraft seit 1. Januar 1986 (OS 49, 404).
+[^59]: Fassung gemäss G vom 15. März 1998 (OS 54, 502). In Kraft seit 1. Oktober 1998 (OS 54, 672).
+[^60]: Eingefügt durch Anwaltsgesetz vom 17. November 2003 (; OS 59, 72ABl 2002, 1977). In Kraft seit 1. Januar 2005 (OS 59, 144).
+[^61]: Fassung gemäss Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl 2006, 268). In Kraft seit 1. August 2007, mit Übergangsregelung (OS 62, 271).
