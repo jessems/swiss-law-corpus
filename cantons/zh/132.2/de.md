@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "132.2"
 title: "Staatsbeitragsgesetz"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/127789/de"
+version: "2009-08-17"
+source: "https://www.lexfind.ch/tolv/127792/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22798"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Privater für die Dauer von längstens acht Jahren.
 II. Bemessung
 § 5. 1 Gesuche werden nach dem im Zeitpunkt der Zusicherung Allgemeines
 geltenden Recht behandelt.
-1. 4. 08 - 60
+1. 10. 09 - 66
 
 1
 
@@ -93,8 +93,8 @@ Anrechenbare
 Aufwendungen
 
 § 8. 1 Aufwendungen werden nur angerechnet, soweit sie für die
-wirksame, wirtschaftliche und sparsame Aufgabenerfüllung erforderlich sind und die Ansätze des Staates für gleichartige Ausgaben nicht
-überschreiten.
+wirksame, wirtschaftliche und sparsame Aufgabenerfüllung erforderlich sind und den Aufwand des Staates für gleichartige Leistungen
+nicht übersteigen.12
 2 Abgaben, Bau- und Kapitalzinsen sind nur anrechenbar, soweit
 die Gesetzgebung dies bestimmt.
 
@@ -106,8 +106,7 @@ Staatsbeitragsgesetz
 
 3 Ist der Erwerb von Grundeigentum beitragsberechtigt, werden
 die tatsächlichen Aufwendungen angerechnet, höchstens aber der Verkehrswert.
-4 Bei der Übertragung vom Finanz- ins Verwaltungsvermögen werden der Erwerbspreis und seine angemessene Verzinsung sowie
-wertvermehrende Aufwendungen für die Liegenschaft, vermindert um
+4 Bei der Übertragung vom Finanz- ins Verwaltungsvermögen werden der Erwerbspreis und seine angemessene Verzinsung sowie wertvermehrende Aufwendungen für die Liegenschaft, vermindert um
 deren Erträge, angerechnet, höchstens aber der Verkehrswert.
 
 III. Verfahren
@@ -133,7 +132,7 @@ gungen und Auflagen erfüllt sind und die Berechnungsgrundlagen vorliegen.
 a. die Bedingungen und Auflagen nicht, nicht mehr oder nicht vollständig erfüllt sind,
 b. nicht sämtliche Berechnungsgrundlagen vorliegen,
 
-1. 4. 08 - 60
+1. 10. 09 - 66
 
 3
 
@@ -222,7 +221,7 @@ Bestimmungen dieses Gesetzes anwendbar.
 2 Der Regierungsrat beschliesst innert zwei Jahren, vom Inkrafttreten dieses Gesetzes an gerechnet, über die Beitragsberechtigung
 Privater gemäss § 4.
 
-1. 4. 08 - 60
+1. 10. 09 - 66
 
 5
 
@@ -250,6 +249,8 @@ Kraft seit 1. Juli 2001 (OS 56, 500).
 10 Fassung gemäss Gesetz über die Schaffung rechtlicher Grundlagen für Kostenbeiträge vom 7. März 2005 (OS 60, 277). In Kraft seit 1. Januar 2006.
 11 Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006
 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+12 Fassung gemäss EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006, 1153).
+In Kraft seit 17. August 2009 (OS 64, 389).
 2
 
 6
