@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.10"
 title: "Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/124400/de"
+version: "2009-08-17"
+source: "https://www.lexfind.ch/tolv/124405/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22345"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ gesehen ist.
 Staatsschreiber, das Kassationsgericht, das Obergericht, das Sozialversicherungsgericht, das Verwaltungsgericht, die Ombudsperson, die
 Bezirksräte und die Bezirksgerichte sowie die weiteren für die Anstellung zuständigen Instanzen.
 
-1. 7. 09 - 65
+1. 10. 09 - 66
 
 1
 
@@ -123,7 +123,7 @@ sich diese nicht aus der Verfassung oder besondern gesetzlichen
 Bestimmungen ergibt. Er bezeichnet ferner die Fälle, in denen ein
 Vertrag zulässig ist, und regelt das Verfahren der Anstellung.
 
-1. 7. 09 - 65
+1. 10. 09 - 66
 
 3
 
@@ -226,7 +226,7 @@ oder mit dem
 frist von längstens sechs Monaten ein. Von einer Bewährungsfrist kann Verhalten
 ausnahmsweise abgesehen werden, wenn feststeht, dass sie ihren
 Zweck nicht erfüllen kann.
-1. 7. 09 - 65
+1. 10. 09 - 66
 
 5
 
@@ -328,7 +328,7 @@ neuen Stelle wird das Anstellungsverhältnis aufgelöst und eine reduzierte Abfi
 7 Wer eine Abfindung zugesprochen erhalten hat, informiert die
 verfügende Stelle über das Einkommen während der Abfindungsdauer. Die verfügende Stelle fordert Abfindungen, die sich als ungerechtfertigt erweisen, zurück.
 
-1. 7. 09 - 65
+1. 10. 09 - 66
 
 7
 
@@ -424,7 +424,7 @@ c. für Staatskalender, Behördenverzeichnisse und ähnliche Nachschlagewerke im
 2 Nach dem Austritt von Angestellten aus dem Staatsdienst ist die
 Bekanntgabe ihrer Personendaten nur nach Abs. 1 lit. a und b zulässig.
 
-1. 7. 09 - 65
+1. 10. 09 - 66
 
 9
 
@@ -521,7 +521,7 @@ Leistungen und ihr Verhalten Auskunft gibt.
 auf Angaben über die Art und Dauer des Arbeitsverhältnisses zu
 beschränken.
 
-1. 7. 09 - 65
+1. 10. 09 - 66
 
 11
 
@@ -604,11 +604,12 @@ Untersuchung
 
 IV. Schlussbestimmungen
 § 56. 1 Der Regierungsrat erlässt gemäss §§ 2, 11 Abs. 2, 12 Abs. 3, Vollzug
-17 Abs. 2, 26 Abs. 4, 40, 41, 47 Abs. 2 sowie 48 Abs. 1 und 2 Personalverordnungen für die Verwaltung und für die Angehörigen der Kantonspolizei, sowie für die Lehrkräfte an den Mittelschulen, an Seminaren und an den Berufsschulen. Diese Verordnungen bedürfen der
-Genehmigung des Kantonsrates.
+17 Abs. 2, 26 Abs. 4, 40, 41, 47 Abs. 2 sowie 48 Abs. 1 und 2 Personalverordnungen für die Verwaltung und für die Angehörigen der
+Kantonspolizei, sowie für die Lehrpersonen an den Mittelschulen, an
+höheren Fachschulen und an den Berufsfachschulen. Diese Verordnungen bedürfen der Genehmigung des Kantonsrates.14
 2 Der Regierungsrat erlässt die weiteren Verordnungen zum Vollzug des Gesetzes.
 
-1. 7. 09 - 65
+1. 10. 09 - 66
 
 13
 
@@ -681,8 +682,10 @@ seit 1. Mai 2007 (OS 62, 152).
 317).
 13 Fassung gemäss EG FamZG vom 19. Januar 2009 (OS 64, 142; ABl 2008,
 1046). In Kraft seit 1. Juli 2009.
+14 Fassung gemäss EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006, 1153).
+In Kraft seit 17. August 2009 (OS 64, 389).
 5
 
-1. 7. 09 - 65
+1. 10. 09 - 66
 
 15
