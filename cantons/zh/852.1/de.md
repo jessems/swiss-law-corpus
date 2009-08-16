@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.1"
 title: "Gesetz über die Jugendhilfe"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/852.1-059.html"
+version: "2009-08-17"
+source: "https://zh.odat.ch/cc/852.1-066.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22899"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -18,7 +18,7 @@ Gesetz über die Jugendhilfe (Jugendhilfegesetz)
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Dieses Gesetz regelt die generelle und die individuelle Hilfe an Kinder und Jugendliche unter Einbezug der Familie, insbesondere durch Beratung und Betreuung, Mütterberatung und Säuglingsfürsorge, Heilpädagogische Früherziehung, pädagogisch-therapeutische Massnahmen im Vor- und Nachschulbereich, Erziehungsberatung, allgemeine Berufsberatung, Elternbildung, Inkasso und Bevorschussung von Unterhaltsbeiträgen, sowie bei der Freizeitgestaltung.[^2]
+<sup>1</sup> Dieses Gesetz regelt die generelle und die individuelle Hilfe an Kinder und Jugendliche unter Einbezug der Familie, insbesondere durch Beratung und Betreuung, Mütterberatung und Säuglingsfürsorge, Heilpädagogische Früherziehung, pädagogisch-therapeutische Massnahmen im Vor- und Nachschulbereich, Erziehungsberatung, Elternbildung, Inkasso und Bevorschussung von Unterhaltsbeiträgen, sowie bei der Freizeitgestaltung.[^2]
 
 <sup>2</sup> Vorbehalten bleiben besondere Bestimmungen, namentlich im Bereich der Schule, der Berufsbildung, der ausserfamiliären Unterbringung von Kindern und Jugendlichen, der Jugendstrafrechtspflege und des Vormundschaftswesens.
 
@@ -74,7 +74,7 @@ In jedem Bezirk besteht eine Bezirksjugendkommission mit sieben bis elf Mitglied
 
 - a. legt die Aufgaben des Bezirksjugendsekretariats fest;
 - b. übt die Aufsicht über das Bezirksjugendsekretariat aus;
-- c. kann im Einverständnis mit der zuständigen Direktion Zweigstellen eröffnen;
+- c. kann im Einverständnis mit der zuständigen Direktion[^5] Zweigstellen eröffnen;
 - d. gewährleistet die Zusammenarbeit zwischen dem Bezirksjugendsekretariat und Organisationen sowie Behörden in den Gemeinden und im Bezirk und führt periodisch Zusammenkünfte mit Vertretern der Gemeinden über Fach- und Finanzfragen durch;
 - e. kann weitere Aufgaben im Bereich der Jugendhilfe erfüllen.
 
@@ -92,9 +92,9 @@ Die Aufteilung der Kosten der Bezirksjugendkommissionen richtet sich nach § 14.
 
 ###### § 10 Personal
 
-<sup>1</sup> Das Personal der Bezirksjugendsekretariate wird im Einverständnis mit der zuständigen Direktion im Rahmen der durch den Regierungsrat bewilligten Stellenpläne durch die Bezirksjugendkommission angestellt. Sie kann damit eines ihrer Organe oder den Bezirksjugendsekretär betrauen.
+<sup>1</sup> Das Personal der Bezirksjugendsekretariate wird im Einverständnis mit der zuständigen Direktion[^5] im Rahmen der durch den Regierungsrat bewilligten Stellenpläne durch die Bezirksjugendkommission angestellt. Sie kann damit eines ihrer Organe oder den Bezirksjugendsekretär betrauen.
 
-<sup>2</sup> Das Arbeitsverhältnis des Personals ist öffentlichrechtlich.[^5] Die Bestimmungen für das Staatspersonal sind sinngemäss anwendbar.
+<sup>2</sup> Das Arbeitsverhältnis des Personals ist öffentlichrechtlich.[^6] Die Bestimmungen für das Staatspersonal sind sinngemäss anwendbar.
 
 <sup>3</sup> Das Personal ist zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, soweit an der Geheimhaltung ein schützenswertes öffentliches oder privates Interesse besteht. Diese Pflicht bleibt nach Auflösung des Arbeitsverhältnisses bestehen. Die Bezirksjugendkommission oder das von ihr als zuständig bezeichnete Organ kann im Einzelfall von der Schweigepflicht entbinden.
 
@@ -116,9 +116,9 @@ Der Regierungsrat kann dem Bezirksjugendsekretariat schulische, ärztliche und w
 
 ###### § 13 Erwachsenenhilfe
 
-<sup>1</sup> Dem Bezirksjugendsekretariat können aus wichtigen Gründen durch Vereinbarung zwischen der Bezirksjugendkommission und der betroffenen Gemeinde zu deren Lasten Aufgaben der persönlichen Hilfe an Erwachsene gemäss Sozialhilfegesetz[^6] übertragen werden. Dadurch darf die Erfüllung der Aufgaben der Jugendhilfe nicht beeinträchtigt werden.
+<sup>1</sup> Dem Bezirksjugendsekretariat können aus wichtigen Gründen durch Vereinbarung zwischen der Bezirksjugendkommission und der betroffenen Gemeinde zu deren Lasten Aufgaben der persönlichen Hilfe an Erwachsene gemäss Sozialhilfegesetz[^7] übertragen werden. Dadurch darf die Erfüllung der Aufgaben der Jugendhilfe nicht beeinträchtigt werden.
 
-<sup>2</sup> Die Vereinbarung bedarf der Zustimmung der zuständigen Direktion[^7].
+<sup>2</sup> Die Vereinbarung bedarf der Zustimmung der zuständigen Direktion[^5].
 
 ###### § 14 Finanzierung
 
@@ -286,12 +286,12 @@ Das Gesetz über die Organisation der Jugendhilfe vom 24. November 1957 wird auf
 <sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^17].
 
 [^1]: OS 48, 210.
-[^2]: Fassung gemäss G über die Ablösung der Leistungen der Invalidenversicherung an die Sonderpädagogik vom 1. Oktober 2007 (OS 62, 565; ABl 2007, 835). In Kraft seit 1. Januar 2008.
+[^2]: Fassung gemäss EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006, 1153). In Kraft seit 17. August 2009 (OS 64, 389).
 [^3]: Eingefügt durch G vom 25. September 2000 (OS 56, 437). In Kraft seit 1. März 2001 (OS 56, 498).
 [^4]: SR 210.
-[^5]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
-[^6]: LS 851.1.
-[^7]: Erziehungsdirektion.
+[^5]: Bildungsdirektion.
+[^6]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^7]: LS 851.1.
 [^8]: Fassung gemäss G vom 1. Dezember 1996 (OS 54, 33). In Kraft seit 1. Januar 1997 (OS 54, 65).
 [^9]: Aufgehoben durch G vom 15. März 2004 (OS 59, 499). In Kraft seit 1. Januar 2005 (OS 59, 500).
 [^10]: Fassung gemäss G betreffend Anpassung des Prozessrechts im Personen- und Familienrecht vom 27. März 2000 (OS 56, 187). Vom Bund genehmigt am 14. Juli 2000. In Kraft seit 1. Januar 2001 (OS 56, 245).
