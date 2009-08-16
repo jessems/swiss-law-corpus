@@ -3,20 +3,20 @@ jurisdiction: "AI"
 number: "177.301"
 title: "Reglement über die Prüfungen für die Zulassung zum Anwaltsberuf"
 lang: "de"
-version: "2007-09-11"
-source: "https://www.lexfind.ch/tolv/3893/de"
+version: "2009-08-17"
+source: "https://www.lexfind.ch/tolv/3895/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1138"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – August 2009
 1
 
 177.301
 
 Reglement über die Prüfungen für die Zulassung zum
 Anwaltsberuf
-vom 20. September 2002 1
+vom 20. September 20021
 
 Die Anwaltskammer des Kantons Appenzell I.Rh.,
 gestützt auf Art. 7 des Anwaltsgesetzes vom 28. April 2002 (AnwG),
@@ -26,7 +26,7 @@ Art. 1
 Das Reglement beinhaltet:
 a) Prüfungskommission;
 b) Anwaltsexamen;
-c) Eignungsprüfung nach Art. 31 BGFA 2 ;
+c) Eignungsprüfung nach Art. 31 BGFA2;
 d) Prüfungsgespräch nach Art. 32 BGFA;
 e) Rechtspflege.
 
@@ -40,16 +40,16 @@ Allgemeine
 Verfahrensvorschriften
 
 II. Prüfungskommission
-Art. 3 3
+Art. 33
 1
 
-Die Anwaltskammer bestellt eine Prüfungskommission, welche aus einem Präsidenten ∗ , zwei ordentlichen Mitgliedern und einem Ersatzmitglied besteht. Die Amtsdauer beträgt vier Jahre und ist identisch mit derjenigen des Grossen Rates.
+Die Anwaltskammer bestellt eine Prüfungskommission, welche aus einem Präsidenten∗, zwei ordentlichen Mitgliedern und einem Ersatzmitglied besteht. Die Amtsdauer beträgt vier Jahre und ist identisch mit derjenigen des Grossen Rates.
 2
 
 Wählbar sind ausschliesslich Personen, die im Kanton Appenzell I.Rh. nach Art. 4
 BGFA zur Ausübung des Rechtsanwaltsberufes befugt sind oder diesbezüglich
 mindestens fünf Jahre Berufserfahrung aufweisen, sowie Professoren schweizerischer Rechtsfakultäten.
-1 Mit Revision vom 11. September 2007.
+1 Mit Revisionen vom 11. September 2007 und 17. August 2009.
 2 Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) vom
 23. Juni 2000 (SR 935.61).
 3 Abgeändert (Abs. 2) durch Beschluss der Anwaltskammer vom 11. September 2007.
@@ -59,7 +59,7 @@ Wahl,
 Zusammensetzung,
 Amtsdauer
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – August 2009
 
 177.301
 
@@ -84,20 +84,25 @@ Art. 31 BGFA und das Prüfungsgespräch nach Art. 32 BGFA durch.
 
 Die Mitglieder teilen sich in die Abnahme der Prüfungsfächer.
 III. Anwaltsexamen
-Art. 5
+Art. 51
 
 Praktikum
 
+1
+
 Zum Anwaltsexamen werden nur Kandidaten zugelassen, welche ein juristisches
 Praktikum von mindestens einem Jahr, grundsätzlich im Kanton Appenzell I.Rh.,
-abgelegt haben. Eine entsprechende Tätigkeit in einem andern Kanton kann ganz
+abgelegt haben. Eine entsprechende Tätigkeit in einem anderen Kanton kann ganz
 oder teilweise angerechnet werden. In jedem Fall sind mindestens sechs Monate in
 einer der nachfolgenden Stellen zu absolvieren:
 a) auf der Gerichtskanzlei Appenzell I.Rh.;
 b) im Rechtsdienst der Ratskanzlei des Kantons Appenzell I.Rh.;
 c) bei einem im Anwaltsregister des Kantons Appenzell I.Rh. eingetragenen Anwalt.
-Art. 6
+2
 
+Eine praktische Tätigkeit nach dem juristischen Bachelorabschluss, aber vor dem
+juristischen Masterabschluss wird im Hinblick auf die in Abs. 1 verlangte Praktikumsdauer im Umfang von 50 % angerechnet.
+Art. 6
 Anmeldung
 
 Anmeldungen zum Anwaltsexamen sind der Prüfungskommission mit folgenden
@@ -109,18 +114,20 @@ d) Strafregisterauszug;
 e) Betreibungsregisterauszug;
 f) Handlungsfähigkeitszeugnis;
 g) Erklärung des Kandidaten, dass Behörden und Private gegenüber der Kommission zur Überprüfung der Zulassungsvoraussetzungen vom Amts- und Berufsgeheimnis entbunden sind und entsprechende Akteneinsicht gewähren können.
+
+1 Angefügt (Abs. 2) durch Beschluss der Anwaltskammer vom 17. August 2009.
+
+Gesetzessammlung Appenzell I. Rh. – August 2009
+3
+
+177.301
+
 Art. 7
-
-Prüfungstermine
-
 Das Anwaltsexamen wird in der Regel zweimal pro Jahr durchgeführt. Die ordentlichen Termine sind:
 a) im Frühling mit einer Anmeldefrist bis zum 1. Februar;
 b) im Herbst mit einer Anmeldefrist bis zum 1. August.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-3
-
-177.301
+Prüfungstermine
 
 Art. 8
 Das Anwaltsexamen umfasst einen schriftlichen und einen mündlichen Prüfungsteil
@@ -175,22 +182,23 @@ auch der mündliche Prüfungsteil bestanden wurde.
 2
 
 Wird nur ein Prüfungsteil bestanden, der andere Prüfungsteil hingegen nicht bestanden, so kann der Kandidat den nicht bestandenen Prüfungsteil beim nächsten
-Prüfungstermin wiederholen. In besonderen Fällen kann für die Wiederholungsprüfung ein früherer Termin angesetzt werden. Wird der wiederholte Prüfungsteil wiederum als ungenügend bewertet, gilt das Anwaltsexamen als nicht bestanden.
-3
-
-Tritt der Kandidat einen Prüfungsteil ohne vorherige schriftliche Abmeldung nicht
-an, gilt der Prüfungsteil als nicht bestanden. Die Abmeldung gilt als vollständiger
+Prüfungstermin wiederholen. In besonderen Fällen kann für die Wiederholungsprü-
 
 Bestehen,
 Nichtbestehen,
 Wiederholung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
+Gesetzessammlung Appenzell I. Rh. – August 2009
 
 177.301
 
 4
 
+fung ein früherer Termin angesetzt werden. Wird der wiederholte Prüfungsteil wiederum als ungenügend bewertet, gilt das Anwaltsexamen als nicht bestanden.
+3
+
+Tritt der Kandidat einen Prüfungsteil ohne vorherige schriftliche Abmeldung nicht
+an, gilt der Prüfungsteil als nicht bestanden. Die Abmeldung gilt als vollständiger
 Rückzug der Anmeldung. Bei erneuter Anmeldung für den nächsten Prüfungstermin
 wird ein bereits bestandener Prüfungsteil angerechnet.
 4
@@ -244,19 +252,20 @@ Dem Gesuch sind beizulegen:
 a) Darstellung des beruflichen Werdegangs und der erworbenen Berufskenntnisse;
 b) nach Art. 31 Abs. 1 BGFA erforderliche Bescheinigungen;
 c) Erklärung des Gesuchstellers, dass Behörden und Private gegenüber der Kommission zur Überprüfung der Zulassungsvoraussetzungen vom Amts- und Berufsgeheimnis entbunden sind und entsprechende Akteneinsicht gewähren können.
-Art. 15
-Gegenstand und
-Durchführung
 
+Gesetzessammlung Appenzell I. Rh. – August 2009
+5
+
+177.301
+
+Art. 15
 1
 
 Die Eignungsprüfung wird grundsätzlich in der Art und im Umfang des Anwaltsexamens abgenommen. Die Bestimmungen über das Anwaltsexamen nach Art. 7 ff.
 dieses Reglements sind sinngemäss anwendbar.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2008
-5
-
-177.301
+Gegenstand und
+Durchführung
 
 2
 
@@ -306,8 +315,14 @@ werden.
 
 Rekurs
 
+Gesetzessammlung Appenzell I. Rh. – August 2009
+
+177.301
+
+6
+
 VII. Schussbestimmung
 Art. 20
-Dieses Reglement tritt sofort in Kraft und findet auf hängige Verfahren Anwendung.
-
 Inkrafttreten
+
+Dieses Reglement tritt sofort in Kraft und findet auf hängige Verfahren Anwendung.
