@@ -1,321 +1,497 @@
 ---
 jurisdiction: "ZH"
 number: "413.311"
-title: "Berufsbildungsverordnung"
+title: "Verordnung zum EG BBG"
 lang: "de"
-version: "1988-01-01"
-source: "https://zh.odat.ch/cc/413.311-028.html"
+version: "2009-08-17"
+source: "https://zh.odat.ch/cc/413.311-066.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21838"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Berufsbildungsverordnung
+Verordnung zum EG BBG (VEG BBG)
+
+(vom 8. Juli 2009)[^1]
+
+Der Regierungsrat beschliesst:
+
+# 1. Teil: Grundlagen
+
+###### § 1 Gegenstand
+
+Diese Verordnung regelt den Vollzug des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung (EG BBG) vom 14. Januar 2008[^2] mit Ausnahme der §§ 26 a–26 e (Berufsbildungsfonds) und 35–40 EG BBG (Leistungsvereinbarungen und Finanzierung).
+
+###### § 2 Vollzug und Koordination
+
+<sup>1</sup> Der Vollzug des EG BBG und dieser Verordnung obliegt dem Mittelschul- und Berufsbildungsamt (Amt), soweit keine andere Direktion des Regierungsrates zuständig ist und diese Verordnung nichts anderes bestimmt.
+
+<sup>2</sup> Das Amt unterstützt und koordiniert die Leistungserbringung der kantonalen und nicht kantonalen Bildungsinstitutionen mit Leistungsvereinbarungen.
+
+<sup>3</sup> Es pflegt die Beziehungen zu den Organisationen der Arbeitswelt und Institutionen des Bildungswesens im Bereich der Berufs- und Weiterbildung.
+
+###### § 3 Aufsicht
+
+<sup>1</sup> Der Aufsicht des Amtes unterstehen die interkantonalen Fachkurse, überbetrieblichen Kurse und Kurse für Berufsbildnerinnen und Berufsbildner, die auf dem Gebiet des Kantons durchgeführt werden.
+
+<sup>2</sup> Das Amt ist berechtigt, Betriebs- und Kursbesuche durchzuführen oder durchführen zu lassen und Einsicht in die Akten zu nehmen.
+
+###### § 4 Sicherstellung des beruflichen Nachwuchses
+
+<sup>1</sup> Besteht ein öffentliches Interesse an einem Angebot der beruflichen Grundbildung oder der höheren Berufsbildung und ist die Versorgung des Arbeitsmarktes gefährdet, kann der Regierungsrat unter Einbezug der Organisationen der Arbeitswelt in Ergänzung zur Lehrstellenförderung gemäss § 8 EG BBG weitere Fördermassnahmen ergreifen.
+
+<sup>2</sup> Als Fördermassnahmen gelten insbesondere:
+
+- a. Werbeaktivitäten und Rekrutierungsmassnahmen,
+- b. Unterstützung der Bildung von Lehrbetriebsverbünden und deren Begleitung durch Fachpersonen,
+- c. Beiträge an Lernende, die während der Ausbildung berufspraktische Einsätze leisten,
+- d. Förderung des beruflichen Wiedereinstiegs,
+- e. Förderung der schulisch organisierten Grundbildung.
+
+# 2. Teil: Berufliche Grundbildung
+
+## 1. Abschnitt: Organisationen der Arbeitswelt
+
+###### § 5 Zuständige Organisation
+
+Ansprechpartner des Kantons sind die jeweiligen für einen Beruf oder ein Berufsfeld zuständigen Organisationen der Arbeitswelt. Die Bildungsdirektion und das Amt können zusätzlich weitere Organisationen anhören.
+
+## 2. Abschnitt: Berufsvorbereitungsjahr
+
+###### § 6 Zuständigkeiten
+
+<sup>1</sup> Die Bildungsdirektion
+
+- a. legt die Angebote der Berufsvorbereitungsjahre nach Massgabe von § 5 Abs. 2 EG BBG einschliesslich der Lerninhalte (Rahmenlehrplan) sowie die maximale Klassengrösse fest,
+- b. regelt das Verfahren, mit dem die Notwendigkeit der Ausbildung und die Zulassung zum Berufsvorbereitungsjahr festgestellt wird,
+- c. kann zur Weiterentwicklung der Angebote Pilotversuche bewilligen.
+
+<sup>2</sup> Das Amt
+
+- a. ermittelt den Bedarf an Angebotstypen und Angebotsprofilen in Zusammenarbeit mit den Gemeinden und den Anbietenden der Berufsvorbereitungsjahre,
+- b. entscheidet, welche Angebote gemäss Abs. 1 lit. a der Kanton selbst anbietet,
+- c. genehmigt die kommunalen Angebote, für die Staatsbeiträge ausgerichtet werden,
+- d. genehmigt die Leistungsvereinbarungen gemäss § 7 Abs. 2.
+
+###### § 7 Kommunale Angebote
+
+<sup>1</sup> Die Gemeinden, die für die Oberstufe der Schule zuständig sind, stellen das Angebot an Berufsvorbereitungsjahren sicher. Massgebend ist der stipendienrechtliche Wohnsitz der Schulabgängerinnen und Schulabgänger.
+
+<sup>2</sup> Sie können Berufsvorbereitungsjahre gemäss § 6 Abs. 1 EG BBG selbst anbieten oder durch Dritte mit Leistungsvereinbarung anbieten lassen.
+
+###### § 8 Bewilligung für die berufspraktische Bildung
+
+<sup>1</sup> Anbietende von Berufsvorbereitungsjahren gemäss § 6 Abs. 1 EG BBG oder einer damit in Zusammenhang stehenden berufspraktischen Bildung benötigen eine Bewilligung des Amtes, sofern sie nicht schon über eine Bildungsbewilligung gemäss § 11 verfügen.
+
+<sup>2</sup> Die Bewilligung wird erteilt, wenn die betrieblichen und personellen Voraussetzungen Gewähr für eine zweckmässige Ausbildung bieten. Im Übrigen gelten §§ 11–16 sinngemäss.
+
+###### § 9 Aufnahmeentscheide
+
+Die anbietende Organisation entscheidet über die Aufnahme und die Zuteilung zu einem Berufvorbereitungsjahr.
+
+###### § 10 Vorlehre
+
+Wird das Berufsvorbereitungsjahr als Vorlehre geführt, ist der Vorlehrvertrag mit dem vom Amt bezeichneten Vertragsformular abzuschliessen und dem Amt vor Beginn des Schuljahres einzureichen.
+
+## 3. Abschnitt: Berufliche Praxis
+
+###### § 11 Bildungsbewilligung
+
+<sup>1</sup> Der Bewilligungspflicht unterstehen:
+
+- a. Lehrbetriebe,
+- b. Lehrwerkstätten,
+- c. Leitorganisationen oder Leitbetriebe von Lehrbetriebsverbünden,
+- d. Anbietende von schulisch organisierten Grundbildungen als Verantwortliche für die Praktika gemäss Art. 15 Abs. 2 der Berufsbildungsverordnung vom 19. November 2003 (BBV)[^3].
+
+<sup>2</sup> Das Amt erteilt die Bildungsbewilligung, wenn die betrieblichen und personellen Voraussetzungen für die betriebliche Bildung von Lernenden erfüllt sind.
+
+###### § 12 Offene Lehrstellen
+
+Das Amt kann die Lehrbetriebe, die über offene Lehrstellen verfügen, öffentlich bekannt geben.
+
+###### § 13 Beratung und Begleitung
+
+Das Amt berät und begleitet die Lehrbetriebe und die Lernenden sowie die übrigen Anbietenden der Bildung in beruflicher Praxis.
+
+###### § 14 Lehrvertrag
+
+<sup>1</sup> Der Lehrvertrag ist mit dem vom Amt bezeichneten Vertragsformular abzuschliessen und dem Amt zur Genehmigung einzureichen.
+
+<sup>2</sup> Das Amt genehmigt den Lehrvertrag, wenn eine Bildungsbewilligung vorliegt und die übrigen gesetzlichen Voraussetzungen erfüllt sind.
+
+<sup>3</sup> Verträge über die schulisch organisierte Grundbildung gemäss § 39, mit denen die Bildung in beruflicher Praxis gegen Schulgeld vereinbart wird, werden nicht als Lehrverträge genehmigt. Nicht als Schulgeld gelten angemessene Kostenbeiträge für die obligatorischen Lehrmittel und für das Material.
+
+###### § 15 Lehrbeginn
+
+Die Lehre beginnt spätestens bei Unterrichtsaufnahme der Berufsfach- und Berufsmaturitätsschulen im Kanton. Über Ausnahmen entscheidet das Amt nach Rücksprache mit den Lehrvertragsparteien und der Berufsfachschule.
+
+###### § 16 Verkürzung oder Verlängerung der Lehrzeit
+
+<sup>1</sup> Um den individuellen Bildungsbedürfnissen Rechnung zu tragen, kann das Amt in besonderen Fällen mit Zustimmung der Vertragsparteien die Lehrzeit verkürzen oder verlängern.
+
+<sup>2</sup> Das Amt entscheidet unter Einbezug der Berufsfachschule.
+
+## 4. Abschnitt: Berufsbildungsverantwortliche
+
+###### § 17 Ausbildung
+
+<sup>1</sup> Das Amt entscheidet über die Anerkennung von eidgenössischen Diplomen und Kursausweisen von Bildungsgängen für Berufsbildungsverantwortliche gemäss Art. 51 Abs. 1 lit. a BBV.
+
+<sup>2</sup> Es legt die kantonalen Bildungsprogramme für die berufspädagogische Qualifikation im Äquivalent von 100 Lernstunden und 40 Kursstunden fest.
+
+<sup>3</sup> Das Amt kann Berufsbildnerinnen und Berufsbildner ganz oder teilweise vom Besuch der Bildungsgänge befreien, falls sie die notwendigen Kompetenzen anderweitig erworben haben.
+
+## 5. Abschnitt: Berufsfachschulunterricht
+
+### A. Schulkommissionen der kantonalen Schulen
+
+###### § 18 Mitglieder und Präsidium
+
+<sup>1</sup> Die Schulkommissionen der kantonalen Berufsfachschulen umfassen je sieben bis elf Mitglieder. Ihnen gehören Vertretungen der Organisationen der Arbeitswelt, der Arbeitgeber- und der Arbeitnehmerschaft an.
+
+<sup>2</sup> Die Schulordnung
+
+- a. regelt die Vertretung der Lehrpersonen und der Lernenden gemäss § 11 Abs. 3 EG BBG, die je eine bis zwei Personen umfasst,
+- b. kann vorsehen, dass für Aufsichtsaufgaben oder zur Vorbereitung von Geschäften der Schulkommission Subkommissionen eingesetzt werden.
+
+<sup>3</sup> Die Schulkommission schlägt aus ihrem Kreis eine Präsidentin oder einen Präsidenten sowie eine Vizepräsidentin oder einen Vizepräsidenten zur Wahl durch die Bildungsdirektion vor.
+
+###### § 19 Einberufung und Sekretariat
+
+<sup>1</sup> Die Schulkommission wird durch die Präsidentin oder den Präsidenten oder auf Antrag von mindestens einem Drittel der Kommissionsmitglieder einberufen.
+
+<sup>2</sup> Das Sekretariat wird durch die Schule geführt. Es trifft die administrativen und organisatorischen Massnahmen zur Vorbereitung und Erledigung der Geschäfte der Schulkommission.
+
+###### § 20 Sitzungen
+
+<sup>1</sup> Die Mitglieder der Schulkommission haben Antrags- und Stimmrecht. Sie sind zur Stimmabgabe verpflichtet.
+
+<sup>2</sup> Die Schulkommission ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist. Sie fasst ihre Beschlüsse mit dem einfachen Mehr der Stimmen. Bei Stimmengleichheit hat die Präsidentin oder der Präsident den Stichentscheid.
+
+<sup>3</sup> Die Präsidentin oder der Präsident kann über weniger wichtige oder dringliche Geschäfte selbst entscheiden oder die Beschlussfassung auf dem Zirkularweg anordnen. Für einen Zirkularbeschluss ist die Zustimmung der Mehrheit der Mitglieder erforderlich.
+
+<sup>4</sup> Die Schulkommission legt fest, in welcher Form über Beschlüsse und Präsidialverfügungen informiert wird.
+
+<sup>5</sup> Das Amt ist berechtigt, mit beratender Stimme an den Sitzungen teilzunehmen.
+
+###### § 21 Protokoll
+
+Über die Sitzungen wird ein Protokoll geführt, das insbesondere die Beschlüsse enthält. Das Protokoll wird den Teilnehmenden und dem Amt zugestellt.
+
+###### § 22 Präsidialkonferenz
+
+<sup>1</sup> Die Präsidentinnen und Präsidenten der Schulkommissionen bilden die Präsidialkonferenz.
+
+<sup>2</sup> Diese wählt aus ihrem Kreis eine Vorsitzende oder einen Vorsitzenden sowie eine Stellvertretung.
+
+<sup>3</sup> Die Präsidialkonferenz sorgt für die Koordination zwischen den Schulkommissionen. Die Vorsitzende oder der Vorsitzende vertritt die Präsidialkonferenz gegenüber der Bildungsdirektion und dem Amt.
+
+<sup>4</sup> Das Amt und eine Vertretung der Konferenz der Rektorinnen und Rektoren sind berechtigt, mit beratender Stimme an der Konferenz teilzunehmen.
+
+### B. Schulleitung der kantonalen Berufsfachschulen
+
+###### § 23 Ausschreibung und Ernennung
+
+<sup>1</sup> Neu zu besetzende Stellen für die Schulleitungsmitglieder werden öffentlich ausgeschrieben.
+
+<sup>2</sup> Die Schulkommission stellt nach Anhören des Gesamtkonvents der Bildungsdirektion zuhanden des Regierungsrates Antrag auf Ernennung der Rektorinnen oder Rektoren und der Prorektorinnen oder Prorektoren.
+
+<sup>3</sup> Bei Erneuerungswahlen werden die Stellen nicht öffentlich ausgeschrieben. Die Schulkommission holt die Stellungnahme des Gesamtkonvents ein und reicht dem Amt ihre Wahlvorschläge ein.
+
+###### § 24 Rektorin oder Rektor
+
+<sup>1</sup> Die Rektorin oder der Rektor steht der Schulleitung vor und trägt die Gesamtverantwortung für die Schule.
+
+<sup>2</sup> Sie oder er bestimmt ihre oder seine Stellvertretung aus dem Kreis der Prorektorinnen oder Prorektoren.
+
+###### § 25 Konferenz der Rektorinnen und Rektoren
+
+<sup>1</sup> Die Rektorinnen und Rektoren der kantonalen und der nicht kantonalen Berufsfachschulen bilden die Konferenz der Rektorinnen und Rektoren.
+
+<sup>2</sup> Diese wählt aus ihrem Kreis eine Vorsitzende oder einen Vorsitzenden sowie eine Stellvertretung. Die Vorsitzende oder der Vorsitzende vertritt die Konferenz gegenüber der Bildungsdirektion und dem Amt.
+
+<sup>3</sup> Der Konferenz obliegt die Koordination zwischen den Schulleitungen. Sie regelt ihre Geschäftstätigkeit in einem Reglement, das der Genehmigung durch die Bildungsdirektion bedarf.
+
+<sup>4</sup> Das Reglement kann vorsehen, dass Teilversammlungen durchgeführt werden.
+
+<sup>5</sup> Das Amt und eine Vertretung der Lehrpersonenkonferenz der Berufsfachschulen sind berechtigt, mit beratender Stimme an der Konferenz teilzunehmen.
+
+### C. Lernende
+
+###### § 26 Schulpflicht
+
+<sup>1</sup> Lernende besuchen den Unterricht gemäss Stundenplan. Die Schulleitung kann die Teilnahme an Schulanlässen ausserhalb des Stundenplans für obligatorisch erklären. Die Interessen der Lehrbetriebe sind zu berücksichtigen.
+
+<sup>2</sup> Die Bildungsdirektion regelt das Absenzenwesen in der Disziplinarordnung.
+
+###### § 27 Dispensation von Lektionen
+
+Die Schulleitung kann aus wichtigen Gründen Lernende vom Besuch einzelner Lektionen befreien.
+
+### D. Schulbetrieb
+
+###### § 28 Schulort Umteilungen
+
+<sup>1</sup> Das Amt entscheidet nach Anhörung der Lehrvertragsparteien und der betroffenen Schulen über Umteilungsgesuche von Lernenden und Lehrbetrieben.
+
+<sup>2</sup> Massgebend sind dabei die vorgesehenen Klassenbestände sowie die besonderen Umstände, welche die lernende Person oder der Lehrbetrieb geltend macht.
+
+###### § 29 Beratung und vertrauensärztliche Aufgaben
+
+<sup>1</sup> Die Schulleitung stellt die nach der Gesundheitsgesetzgebung erforderlichen Beratungsangebote für die Gesundheitsförderung und die Suchtprävention sowie die Beratung bei sexueller Belästigung und bei Diskriminierung sicher.
+
+<sup>2</sup> Sie kann Ärztinnen oder Ärzte beauftragen, vertrauensärztliche Abklärungen vorzunehmen, namentlich wenn Zweifel über gesundheitlich bedingte Absenzen oder die Schulfähigkeit bestehen.
+
+###### § 30 Schulferien
+
+<sup>1</sup> Die Bildungsdirektion legt die Schulferien fest. Sie richtet sich dabei nach den Schulferien der Mittelschulen.
+
+<sup>2</sup> In Ausnahmefällen kann das Amt auf Antrag der Schulen branchenspezifische Regelungen treffen.
+
+### E. Fördermassnahmen
+
+###### § 31 Stütz- und Freikurse
+
+<sup>1</sup> Die Schule organisiert die Förderangebote.
+
+<sup>2</sup> Das Amt entscheidet bei Uneinigkeiten hinsichtlich des Besuchs von Stütz- und Freikursen gemäss Art. 20 Abs. 3 BBV.
+
+###### § 32 Fachkundige individuelle Begleitung
+
+<sup>1</sup> Die Bildungsdirektion erlässt Richtlinien über die fachkundige individuelle Begleitung gemäss Art. 10 Abs. 4 BBV.
+
+<sup>2</sup> Die Richtlinien regeln insbesondere die Feststellung der Anspruchsberechtigung, das Leistungsangebot und die Anforderungen an die Begleiterinnen und Begleiter.
+
+### F. Organisation der nicht kantonalen Berufsfachschulen
+
+###### § 33 Schulleitung
+
+<sup>1</sup> Die in der Schulordnung bezeichnete Schulleitung ist für die pädagogische, personelle, finanzielle und administrative Führung der Schule verantwortlich.
+
+<sup>2</sup> Das gegenüber der Bildungdirektion verantwortliche Mitglied der Schulleitung nimmt an der Konferenz der Rektorinnen und Rektoren gemäss § 25 teil.
+
+###### § 34 Aufsichtsorgan
+
+<sup>1</sup> Das Aufsichtsorgan der nicht kantonalen Berufsfachschule ist von der operativen Führung der Schule unabhängig.
+
+<sup>2</sup> Dem Aufsichtsorgan gehören Vertretungen der Organisationen der Arbeitswelt und der Arbeitgeber- und der Arbeitnehmerschaft an. Es bestellt eine Person, die als Mitglied an der Präsidialkonferenz gemäss § 22 teilnimmt.
+
+<sup>3</sup> Das Aufsichtsorgan prüft regelmässig die Qualität und die Wirtschaftlichkeit der Auftragserfüllung.
+
+<sup>4</sup> Das Amt ist berechtigt, mit beratender Stimme an den Sitzungen teilzunehmen, sofern die Traktanden den Leistungsauftrag betreffen.
+
+## 6. Abschnitt: Weitere Formen der beruflichen Grundbildung und Berufsmaturitätsunterricht
+
+### A. Lehrwerkstätten, Vollzeitschulen und Berufsmaturitätsschulen
+
+###### § 35 Kantonale Schulen – a. Organisation
+
+Die Bestimmungen über die Organisation der kantonalen Berufsfachschulen gelten sinngemäss für kantonale Vollzeitschulen der beruflichen Grundbildung, Lehrwerkstätten, Berufsmaturitätsschulen und Schulen mit Angeboten der berufsorientierten Weiterbildung.
+
+###### § 36 b. Aufnahme
+
+<sup>1</sup> Im Aufnahmeverfahren müssen die Lernenden die besondere Eignung und die schulischen Voraussetzungen nachweisen.
+
+<sup>2</sup> Die Schulleitung entscheidet über die Zulassung nach Massgabe der von der Bildungsdirektion festgelegten Aufnahmekriterien und der verfügbaren Plätze. Es besteht kein Anspruch auf Aufnahme in einen Ausbildungsgang einer Vollzeitschule oder eine Lehrwerkstätte gemäss § 35.
+
+###### § 37 Berufliche Grundbildung an Mittelschulen
+
+<sup>1</sup> Werden Bildungsgänge, die zum Erwerb des eidgenössischen Fähigkeitszeugnisses und der Berufsmaturität führen, an kantonalen Mittelschulen gemäss § 1 des Mittelschulgesetzes vom 13. Juni 1999[^4] angeboten, ist bei disziplinarischen Verstössen das Disziplinarrecht der Mittelschulen anwendbar.
+
+<sup>2</sup> Während der Schulferien der Mittelschulen können die Lernenden zu überbetrieblichen Kursen oder Praktika aufgeboten werden, sofern der Ferienanspruch nach den Bestimmungen des Obligationenrechts gewahrt bleibt.
+
+### B. Nachholbildung
+
+###### § 38 Kantonales Angebot
+
+<sup>1</sup> Das Amt sorgt in Absprache mit den Berufsfachschulen für ergänzende Angebote der Nachholbildung, die ausserhalb eines geregelten Bildungsgangs zum Erwerb eines eidgenössischen Fähigkeitszeugnisses oder eines eidgenössischen Berufsattests führen (Art. 31 und 32 BBV).
+
+<sup>2</sup> Es kann Berufsfachschulen oder Dritte mit der Organisation und Durchführung beauftragen.
+
+<sup>3</sup> Die Schulleitung entscheidet über die Zulassung nach Massgabe der von der Bildungsdirektion festgelegten Aufnahmekriterien und der verfügbaren Plätze. Es besteht kein Anspruch auf Aufnahme in einen Ausbildungsgang der Nachholbildung.
+
+### C. Private Angebote der Grundbildung
+
+###### § 39 Bewilligung
+
+<sup>1</sup> Das Amt erteilt privaten Schulen und vergleichbaren Anbietenden gemäss § 23 EG BBG die Bewilligung zur Durchführung einer schulisch organisierten Grundbildung, wenn
+
+- a. die Bildungsinstitution die schulischen, betrieblichen und personellen Voraussetzungen für die Ausbildung erfüllt,
+- b. die erforderlichen Praktikumsplätze nachgewiesen sind,
+- c. die Berufsbildungsverantwortlichen über die notwendigen fachlichen und persönlichen Eigenschaften verfügen,
+- d. Gewähr besteht, dass die Ziele und Anforderungen der schulischen, berufspraktischen und der überbetrieblichen Bildung erfüllt werden sowie
+- e. die Mitwirkung im Qualifikationsverfahren gewährleistet ist.
+
+<sup>2</sup> Die Bewilligung wird auf höchstens acht Jahre befristet und kann unter Bedingungen und Auflagen erteilt werden.
+
+<sup>3</sup> Erfüllt eine Bildungsinstitution die Voraussetzungen nicht mehr, kann das Amt anstelle des Widerrufs der Bewilligung verfügen, dass während einer begrenzten Zeit auf Kosten der durchführenden Bildungsinstitution einzelne Angebote oder Teile des Qualifikationsverfahrens
+
+- a. durch Dritte ausgeführt werden oder
+- b. durch eine vom Amt anerkannte Fachperson begleitet werden.
+
+<sup>4</sup> Ersatzabgaben gemäss § 23 Abs. 3 EG BBG werden durch das Amt erhoben.
+
+###### § 40 Praktika
+
+<sup>1</sup> Die Bildungsinstitutionen koordinieren und überwachen die praktischen Einsätze der Lernenden.
+
+<sup>2</sup> Sie schliessen mit den Anbietenden von Praktikumsplätzen einen Vertrag ab und verwenden dabei das vom Amt bezeichnete Vertragsformular.
+
+<sup>3</sup> Dauert ein Praktikum länger als sechs Monate, ist der Vertrag vor Beginn des Praktikums dem Amt zur Genehmigung einzureichen.
+
+### D. Überbetriebliche Kurse und vergleichbare dritte Lernorte
+
+###### § 41 Allgemeines
+
+<sup>1</sup> Das Amt bezeichnet die Organisationen der Arbeitswelt, die für Lernende von Betrieben mit Standort im Kanton obligatorische überbetriebliche Kurse und vergleichbare dritte Lernorte durchführen.
+
+<sup>2</sup> Anbietende von überbetrieblichen Kursen mit Standort im Kanton bezeichnen die für die operative Führung zuständige Kurskommission und die unabhängige Aufsichtskommission. Das Amt und die Berufsfachschulen sind in der Kurskommission mit beratender Stimme vertreten.
+
+<sup>3</sup> Das Amt schliesst mit den Anbietenden über die Durchführung der Kurse Leistungsvereinbarungen ab.
+
+<sup>4</sup> In besonderen Fällen kann der Kanton überbetriebliche Kurse selbst anbieten, insbesondere wenn ein Angebot weder von einer Organisation der Arbeitswelt noch von einem anderen Kanton geführt wird.
+
+###### § 42 Lernende ohne Lehrvertrag
+
+Zum Besuch der überbetrieblichen Kurse sind Lernende ohne Lehrvertrag berechtigt, sofern sie
+
+- a. sich als Repetierende auf den Erwerb des eidgenössischen Fähigkeitszeugnisses oder des eidgenössischen Berufsattests vorbereiten,
+- b. zwecks Zulassung zum Qualifikationsverfahren gemäss Art. 31 und 32 BBV eine Nachholbildung absolvieren,
+- c. Lernende einer kantonalen oder nicht kantonalen Vollzeitschule der beruflichen Grundbildung mit Leistungsvereinbarung sind.
+
+###### § 43 Befreiung vom Besuch des überbetrieblichen Kurses
+
+<sup>1</sup> Das Amt kann auf Gesuch eines Anbietenden der Bildung in beruflicher Praxis dessen Lernende vom Besuch des überbetrieblichen Kurses gemäss § 41 Abs. 1 befreien, wenn
+
+- a. das Kursangebot in einem betrieblichen Bildungszentrum oder in einer Lehrwerkstätte vermittelt wird,
+- b. das Kursangebot sachlich und zeitlich gegenüber der vorgeschriebenen beruflichen Praxis im Lehrbetrieb abgegrenzt ist,
+- c. die personellen Voraussetzungen für die Ausbildung und die Mitwirkung im Qualifikationsverfahren erfüllt sind.
+
+<sup>2</sup> Eine Befreiung gemäss Abs. 1 begründet keinen Anspruch auf Ausrichtung von Staatsbeiträgen. Der Kanton kann nach Absprache mit der Organisation der Arbeitswelt gemäss § 41 Abs. 1 Staatsbeiträge leisten, wenn mit der Befreiung nicht auf ein Kursangebot verzichtet wird, für dessen Bereitstellung der Kanton bereits Beiträge zugesichert oder geleistet hat.
+
+### E. Berufsmaturitätsunterricht
+
+###### § 44 Kantonale Berufsmaturitätskommission
+
+<sup>1</sup> Die kantonale Berufsmaturitätskommission überwacht die Vorbereitung und Durchführung der Abschlussprüfung und erwahrt die Prüfungsergebnisse. Die Kommission erlässt die erforderlichen fachtechnischen und organisatorischen Anweisungen.
+
+<sup>2</sup> Die Kommission umfasst sieben bis elf Mitglieder. Es gehören ihr Vertretungen der Berufsmaturitätsschulen, der Fachhochschulen, der Arbeitgeber- und der Arbeitnehmerschaft sowie des Amtes an. Für die Amtsdauer gilt § 11 Abs. 2 EG BBG.
+
+###### § 45 Anforderungen an die Lernenden
+
+Der Besuch des Berufsmaturitätsunterrichts setzt genügende Leistungen im Betrieb und in der Berufsfachschule voraus. Besteht zwischen den Lehrvertragsparteien und der Schule keine Einigkeit über die weitere Zulassung der lernenden Person zum Berufsmaturitätsunterricht, entscheidet das Amt.
+
+## 7. Abschnitt: Qualifikationsverfahren
+
+###### § 46 Prüfungskommissionen
+
+<sup>1</sup> Die Prüfungskommissionen führen die ihnen zugewiesenen Qualifikationsverfahren durch. Sie
+
+- a. legen ihre Organisation fest,
+- b. bestellen und instruieren die Prüfungsexpertinnen und Prüfungsexperten,
+- c. erlassen die erforderlichen fachtechnischen und organisatorischen Anweisungen für die Durchführung der Qualifikationsverfahren,
+- d. stellen die Prüfungsergebnisse fest und eröffnen diese den Lernenden und den Lehrbetrieben,
+- e. organisieren die Aushändigung oder den Versand der vom Amt ausgestellten eidgenössischen Fähigkeitszeugnisse und eidgenössischen Berufsatteste an die Absolventinnen und Absolventen,
+- f. entscheiden über Einsprachen und nehmen zu Rekursen Stellung,
+- g. entscheiden über die Anerkennung von nicht formalisiert erworbenen Bildungsleistungen und stellen entsprechende Leistungsausweise aus.
+
+<sup>2</sup> Die Amtsdauer der Kommissionsmitglieder beträgt vier Jahre. Wiederwahl ist möglich.
+
+<sup>3</sup> Als Mitglied einer Prüfungskommission ist wählbar, wer die Anforderungen an Berufsbildungsverantwortliche erfüllt und vorzugsweise über Erfahrungen als Prüfungsexpertin oder Prüfungsexperte verfügt. Das Amt kann Ausnahmen gestatten.
+
+###### § 47 Prüfungsexpertinnen und -experten
+
+<sup>1</sup> Als Prüfungsexpertin oder Prüfungsexperte ist wählbar, wer die Anforderungen an Berufsbildungsverantwortliche erfüllt.
+
+<sup>2</sup> Die Prüfungsexpertinnen und Prüfungsexperten sind verpflichtet, Schulungs- und Instruktionsveranstaltungen des Bundes, des Amtes und der Prüfungskommission zu besuchen.
+
+###### § 48 Amt
+
+Im Qualifikationsverfahren erfüllt das Amt folgende Aufgaben:
+
+- a. Es entscheidet über die Zulassung und die Durchführung von Prüfungen und Validierungsverfahren nach den Weisungen der Bildungsdirektion gemäss § 4 Abs. 2 lit. b EG BBG.
+- b. Es entscheidet über die Zulassung von Personen ohne Lehrvertrag zum Qualifikationsverfahren.
+- c. Es legt die Entschädigung der Mitglieder der Prüfungskommissionen und der Prüfungsexpertinnen und Prüfungsexperten sowie der Hilfspersonen fest.
+- d. Es erlässt Regelungen über die Bewirtschaftung der Prüfungsunterlagen und die Akteneinsicht.
+
+###### § 49 Lehrbetriebe
+
+Die Lehrbetriebe wirken im Rahmen der Bildungsverordnungen und der Weisungen der Prüfungsorgane im Qualifikationsverfahren mit. Sie erstellen die Leistungsdokumentation und teilen dem Amt die für die Qualifikation erforderliche Erfahrungsnote des Betriebs rechtzeitig mit.
+
+###### § 50 Gebührenerlass
+
+Für Personen, die weder über ein eidgenössisches Fähigkeitszeugnis oder eidgenössisches Berufsattest noch über einen Abschluss der höheren Berufsbildung verfügen, ist das Qualifikationsverfahren kostenlos. § 41 Abs. 2 EG BBG bleibt vorbehalten.
+
+###### § 51 Durchführung der Qualifikationsverfahren
+
+<sup>1</sup> Nach Möglichkeit werden Sammelprüfungen durchgeführt. In der Regel werden interkantonal ausgearbeitete einheitliche Prüfungsaufgaben verwendet.
+
+<sup>2</sup> Die Qualifikationsverfahren sind nicht öffentlich.
+
+<sup>3</sup> Die Bildungsdirektion regelt das Qualifikationsverfahren in einem Reglement, insbesondere
+
+- a. Dispensationen und Prüfungserleichterungen,
+- b. die Leistungsbewertung sowie Massnahmen bei Absenzen und anderen Unregelmässigkeiten.
+
+# 3. Teil: Berufs-, Studien- und Laufbahnberatung
+
+###### § 52 Allgemeines
+
+<sup>1</sup> Das Amt für Jugend und Berufsberatung führt die Berufs-, Studien- und Laufbahnberatung durch.
+
+<sup>2</sup> Die Bildungsdirektion legt die Standorte der Berufs-, Studien- und Laufbahnberatung fest.
+
+###### § 53 Leistungen
+
+Die Leistungen der Berufs-, Studien- und Laufbahnberatung umfassen
+
+- a. Information und Beratung von Jugendlichen und Erwachsenen bei der Berufs- und Studienwahl, der Weiterbildung und der Laufbahngestaltung,
+- b. Führung von Infotheken mit Informationsangeboten über alle Bildungsstufen, Ausbildungsmöglichkeiten und Berufsaussichten,
+- c. Führung von spezialisierten Informations- und Beratungsstellen,
+- d. Unterstützung und Begleitung von Jugendlichen und Erwachsenen, insbesondere von Personen mit Migrationshintergrund, bei ihrer Integration in das Bildungssystem und in die Berufs- und Arbeitswelt,
+- e. Unterstützung der Lehrpersonen der Sekundarstufe I und II bei der Vorbereitung auf die Schul-, Berufs- und Studienwahl ihrer Lernenden,
+- f. Unterstützung und Begleitung Erwachsener bei der Zusammenstellung ihrer informell erworbenen Bildungsleistungen sowie die Mitwirkung in Validierungsverfahren,
+- g. Zusammenarbeit mit den Aus- und Weiterbildungsinstitutionen aller Stufen sowie mit den Lehrbetrieben und den Organisationen der Arbeitswelt.
+
+# 4. Teil: Rechtspflege
+
+###### § 54 Einsprache
+
+Der Einsprache an das prüfende Organ unterstehen:
+
+- a. Qualifikationsentscheide der beruflichen Grundbildung und der Berufsmaturität sowie der kantonalen höheren Fachschulen und der höheren Fachschulen mit Leistungsvereinbarung,
+- b. Entscheide betreffend Anerkennung nicht formalisiert erworbener Bildung.
+
+# 5. Teil: Schlussbestimmungen
+
+###### § 55 Amtszeitbeschränkung
+
+Für die im Amt stehenden Schulleitungsmitglieder beginnt die für die Amtszeitbeschränkung massgebliche Amtszeit gemäss § 12 Abs. 3 EG BBG mit der Inkraftsetzung dieser Verordnung zu laufen.
+
+###### § 56 Inkrafttreten
+
+Diese Verordnung tritt auf Beginn des Schuljahres 2009/ 2010 (17. August 2009) in Kraft.
+
+# Anhang
+
+# Berufsbildungsverordnung
 
 (vom 16. Dezember 1987)[^1]
 
 Der Regierungsrat,
 
-gestützt auf das Einführungsgesetz zum Bundesgesetz über die Berufsbildung (EG zum Berufsbildungsgesetz) vom 21. Juni 1987[^2],
+gestützt auf das Einführungsgesetz zum Bundesgesetz über die Berufsbildung (EG zum Berufsbildungsgesetz) vom 21. Juni 1987[^4],
 
 beschliesst:
 
-# I. Ausdehnung des gesetzlichen Geltungsbereichs
+§§ 1–39.[^2]
 
-###### § 1 Voraussetzungen
-
-Ein Beruf kann dem EG zum Berufsbildungsgesetz[^2] (Gesetz) unterstellt werden, wenn
-
-- a) er nicht bereits auf Grund anderer Vorschriften öffentlich anerkannt ist,
-- b) die Bedingungen für den Erlass eines Ausbildungsreglements im Sinne des Bundesgesetzes über die Berufsbildung (BBG)[^3] erfüllt sind,
-- c) in diesem Beruf genügend Ausbildungsverhältnisse bestehen, welche die Bildung von Berufsklassen an der Berufsschule ermöglichen.
-
-###### § 2 Fähigkeitszeugnis
-
-Wer die Ausbildung erfolgreich abgeschlossen hat, erhält ein kantonales Fähigkeitszeugnis, das vom Amt für Berufsbildung ausgestellt wird.
-
-# II. Organisation
-
-###### § 3 Amt für Berufsbildung
-
-Der Vollzug obliegt dem Amt für Berufsbildung (Amt), soweit die Verordnung nichts anderes bestimmt.
-
-###### § 4 Berufsbildungsrat
-
-Der Berufsbildungsrat wird durch seinen Präsidenten einberufen, oder sofern dies drei Mitglieder verlangen.
-
-Das Amt führt das Sekretariat.
-
-###### § 5 Konferenzen – a) Zusammensetzung und Aufgaben
-
-Die Lehrerkonferenz besteht aus den Lehrern und Leitern der staatlichen sowie der anerkannten Berufsschulen und Lehrwerkstätten.
-
-Die Schulleiterkonferenz besteht aus den Leitern dieser Schulen und Lehrwerkstätten.
-
-Die Konferenzen haben neben dem Informationsaustausch und der Koordination insbesondere folgende Aufgaben:
-
-- a) Unterbreitung von Wahlvorschlägen für die Vertretung im Berufsbildungsrat und in Kommissionen,
-- b) Stellungnahme vor wichtigen Massnahmen gemäss § 8 des Gesetzes,
-- c) Beschlussfassung über Vorschläge zuhanden der Volkswirtschaftsdirektion und des Berufsbildungsrates.
-
-###### § 6 b) Organisation – 1. Schulleiterkonferenz
-
-Die Schulleiterkonferenz wählt einen Präsidenten, einen Vizepräsidenten und einen Aktuar. Präsident und Vizepräsident dürfen nicht Berufsschulen der gleichen Richtung angehören.
-
-Die Schulleiterkonferenz wird durch ihren Präsidenten mindestens einmal jährlich einberufen oder wenn dies fünf Rektoren oder das Amt verlangen. Die Teilnahme ist für die Rektoren und im Verhinderungsfall für deren Stellvertreter obligatorisch. Das Amt, die Leiter von interkantonalen Fachkursen mit Standort im Kanton Zürich sowie ein Vorstandsmitglied der Lehrerkonferenz werden zu den Sitzungen eingeladen.
-
-Unter dem Vorsitz des Präsidenten oder des Vizepräsidenten können Teilversammlungen der Rektoren der gewerblich-industriellen oder der kaufmännischen Schulen durchgeführt werden.
-
-###### § 7 2. Lehrerkonferenz
-
-Die Organe der Lehrerkonferenz sind:
-
-- a) die Vollversammlung der Mitglieder,
-- b) die Delegiertenversammlung, die aus den Vorstandsmitgliedern sowie mindestens einem Vertreter jeder Schule und Lehrwerkstätte, mit Ausnahme der Heim- und Sonderschulen, besteht,
-- c) der Vorstand. Die Vollversammlung wählt den Präsidenten, die Delegierten und den Vorstand, der sich im Übrigen selbst konstituiert. Der Vorstand beruft ordentlicherweise jährlich die Vollversammlung und nach Bedarf die Delegiertenversammlung ein. Das Amt wird zu den Versammlungen eingeladen; es kann weitere Versammlungen einberufen. Die Teilnahme an den Versammlungen und Sitzungen ist für die stimmberechtigten Konferenzmitglieder obligatorisch. Stimmberechtigt sind Hauptlehrer und Lehrbeauftragte mit einer wöchentlichen Unterrichtsverpflichtung von mindestens zwölf Lektionen sowie die Mitglieder der Schulleitungen.
-
-###### § 8 3. Reglemente
-
-Die Konferenzen ordnen ihre Organisation im Übrigen in einem Reglement, das der Genehmigung der Volkswirtschaftsdirektion bedarf.
-
-###### § 9 Vollzugsvereinbarungen
-
-Vereinbarungen über den Besuch von Ausbildungsstätten und die Leistung von Beiträgen an deren Betriebskosten regeln insbesondere die Zulassung von Schülern und Kursteilnehmern, die Höhe des Schulgeldes sowie den höchstens kostendeckenden Beitrag des Wohnsitzkantons an die nach Abzug des Bundesbeitrags und des Schulgeldes verbleibenden Betriebskosten der Ausbildungsstätte.
-
-Die Volkswirtschaftsdirektion wird ermächtigt, solche Vereinbarungen abzuschliessen, wenn sie im Interesse der beruflichen Aus- und Weiterbildung von Jugendlichen oder Erwachsenen liegen.
-
-# III. Berufsberatung
-
-###### § 10 Organisation und Aufgaben
-
-Öffentliche Berufsberatungsstellen sind die Bezirksberufsberatungsstellen, die Berufsberatungsstellen der Städte Zürich und Winterthur und die Studien- und Berufsberatung des Kantons Zürich.
-
-Aufgabe der öffentlichen Berufsberatung sind insbesondere Berufswahlvorbereitung, individuelle Beratung von Schülern, Jugendlichen und Erwachsenen bei Fragen der beruflichen Ausbildung und Laufbahn, Öffentlichkeitsarbeit, Erarbeitung und Vermittlung von Informationen über Ausbildung, Beruf und Weiterbildung sowie Hilfe bei der Verwirklichung des Berufswahlentscheides.
-
-###### § 11 Allgemeine Berufsberatung
-
-Die Bezirksberufsberatungsstellen und die Berufsberatungsstellen der Städte Zürich und Winterthur informieren und beraten Jugendliche sowie Erwachsene, insbesondere Volksschüler der Oberstufe und Lehrlinge sowie Absolventen einer Berufsausbildung.
-
-###### § 12 Kantonale Zentralstelle für Berufsberatung
-
-Die kantonale Zentralstelle für Berufsberatung erfüllt insbesondere folgende Aufgaben:
-
-- a) sie fördert die Aus- und Fortbildung sowie den Informationsstand der in der Allgemeinen Berufsberatung tätigen Personen und unterstützt die Zusammenarbeit von Berufsberatung, Schule und Wirtschaft,
-- b) sie führt eine Informations- und Dokumentationsstelle,
-- c) sie führt mit den Leitern der Berufsberatungsstellen der Bezirke zur Erörterung von fachlichen und administrativen Fragen der Beratungstätigkeit Konferenzen durch und sorgt für die Koordination mit den Berufsberatungsstellen der Städte Zürich und Winterthur,
-- d) sie erlässt zur Erfüllung der Aufgaben der Allgemeinen Berufsberatung Richtlinien in Fachfragen,
-- e) sie informiert die Berufsschulen regelmässig über ihre Tätigkeit.
-
-###### § 13 Akademische Berufsberatung
-
-Die Studien- und Berufsberatung des Kantons Zürich nimmt die Aufgaben einer Informations- und Beratungsstelle insbesondere für Studierende und Absolventen von Mittel- und Hochschulen wahr.
-
-# IV. Berufliche Grundausbildung
-
-## 1. Berufslehre a) Lehrverhältnis
-
-###### § 14 Ausbildungsbewilligung
-
-Das Amt prüft die betrieblichen und personellen Voraussetzungen des Lehrbetriebs für die Ausbildung von Lehrlingen. Es führt zur Abklärung Betriebsbesuche durch und kann Auskünfte einholen sowie Sachverständige einsetzen.
-
-Die Ausbildungsbewilligung kann mit Bedingungen und Auflagen zur Sicherstellung einer geordneten Ausbildung verbunden werden.
-
-###### § 15 Lehrvertrag
-
-Der Lehrmeister reicht dem Amt den Lehrvertrag vor Lehrbeginn in dreifacher Ausfertigung zur Genehmigung ein.
-
-###### § 16 Aufsicht
-
-Das Amt besorgt die Aufsicht über die Lehrverhältnisse in Betrieben, Lehrwerkstätten und Einführungskursen durch Inspektoren und zieht nach Bedarf Sachverständige bei.
-
-Es kann Informationsveranstaltungen und zusammen mit den Berufsverbänden eine Lehrlingsberatung an Einführungskursen durchführen.
-
-###### § 17 Zwischenprüfungen
-
-Zwischenprüfungen dienen der Feststellung des Ausbildungsstandes während der Berufslehre.
-
-Das Amt kann sie im Einzelfall anordnen und durchführen oder für alle Lehrlinge eines Berufes vorschreiben und die Durchführung auf dessen Antrag einem Berufsverband übertragen.
-
-Vom Amt angeordnete Zwischenprüfungen erfolgen nach einem von ihm festgelegten Programm. Berufsverbände erstellen für die von ihnen durchgeführten Zwischenprüfungen ein Programm, das vom Amt zu genehmigen ist. Die Ergebnisse der Zwischenprüfungen sind dem Amt zur Verfügung zu stellen.
-
-Die Kosten der angeordneten Zwischenprüfungen trägt der Staat. Vertragsparteien, die eine Zwischenprüfung verlangt haben, beteiligen sich in der Regel an den Kosten. Zwischenprüfungen der Berufsverbände erfolgen auf deren Kosten, abzüglich allfälliger Staatsbeiträge.
-
-###### § 18 Einführungskurse
-
-Das Amt beaufsichtigt die Einführungskurse durch Kursbesuch und Vertretung in den Kursorganen.
-
-Kursprogramme, Kursberichte und Protokolle der Kursorgane sind dem Amt zuzustellen.
-
-Soweit es Amt und Berufsschulen zumutbar ist, unterstützen sie die Berufsverbände bei der Durchführung der Kurse, indem sie ihnen helfen, die kurspflichtigen Lehrlinge zu erfassen, Kursräume zu beschaffen und einzurichten sowie die Kurse mit dem beruflichen Unterricht und unter mehreren Veranstaltern zu koordinieren.
-
-Das Amt vermittelt und entscheidet bei Differenzen zwischen Kursorganen und Lehrvertragsparteien oder Berufsschulen.
-
-###### § 19 Nichtstaatliche Lehrmeisterkurse
-
-Das Amt beaufsichtigt nichtstaatliche Lehrmeisterkurse gemäss BBG[^3] und entscheidet über deren Gleichwertigkeit mit den staatlichen Kursen. Entsprechende Entscheide anderer Kantone werden anerkannt.
-
-## b) Beruflicher Unterricht
-
-###### § 20 Unterrichtsorganisation
-
-Die Volkswirtschaftsdirektion legt den Schuljahresbeginn für alle Berufsschulen einheitlich fest. Das Schuljahr wird in zwei möglichst gleich lange Semester eingeteilt. Die Aufsichtskommission der Schule legt die Ferientermine in Abstimmung mit den Volks- und Mittelschulen der Region fest.
-
-Abweichungen von der Organisation des Pflichtunterrichts gemäss Art. 33 Abs. 3 BBG[^3] bedürfen der Genehmigung des Amtes. Ein Schultag besteht grundsätzlich aus höchstens neun Lektionen Pflichtunterricht, einschliesslich Turnen und Sport.
-
-Der Unterricht darf wegen der Durchführung der Lehrabschlussprüfungen in der Regel während höchstens einer Woche eingestellt werden. Ausnahmen bedürfen der Bewilligung des Amtes.
-
-Die Lehrlinge haben den Pflichtunterricht und nach Möglichkeit den Berufsmittelschulunterricht auch während der Einführungskurse zu besuchen.
-
-Die Berufsschulen bieten nach Möglichkeit Freifächer und Veranstaltungen für die berufliche Weiterbildung an. Bei Bedarf führen sie Stützkurse durch. Neue Freifächer und Kurse bedürfen der Bewilligung des Amtes.
-
-Die Volkswirtschaftsdirektion erlässt Bestimmungen über das Absenzenwesen und die Disziplinarordnung an Berufsschulen[^4].
-
-###### § 21 Zulassung von Schülern
-
-Lehrlinge besuchen den Pflichtunterricht gemäss Schulkreiseinteilung. In besonderen Fällen kann das Amt den Besuch des Unterrichts abweichend von der Schulkreiseinteilung anordnen oder bewilligen.
-
-Die Lehrmeister haben ihre Lehrlinge sofort nach Genehmigung des Lehrvertrages bei der zuständigen Berufsschule anzumelden.
-
-Die Lehrlinge sind berechtigt, geeignete Freifachveranstaltungen auch an einer andern als an der für den Pflichtunterricht zuständigen Berufsschule zu besuchen, sofern dadurch die Abwesenheit vom Lehrbetrieb nicht unverhältnismässig verlängert wird.
-
-Personen, die sich auf die Wiederholung der Lehrabschlussprüfung oder auf die Lehrabschlussprüfung ohne Berufslehre vorbereiten, sind grundsätzlich zum Unterricht zugelassen. Sie haben sich bei der für den entsprechenden Lehrlingsunterricht zuständigen Berufsschule anzumelden. Das Amt kann für diese Personen besondere Unterrichtsveranstaltungen an bestimmten Berufsschulen anordnen.
-
-Die Schulen können den Besuch des Pflicht- und Freifachunterrichts weiteren Personen als Hospitanten bewilligen, insbesondere Jugendlichen, die eine Ausbildung ausserhalb des Geltungsbereiches des BBG[^3] absolvieren.
-
-Sie entscheiden über die Zulassung zu Veranstaltungen für die berufliche Weiterbildung.
-
-###### § 22 Zeugnisse
-
-Die Berufsschulen bewerten die Leistungen der Lehrlinge in Semesterzeugnissen. Sie verwenden dabei vom Amt genehmigte Formulare.
-
-Sie sorgen dafür, dass der Lehrling, dessen gesetzlicher Vertreter sowie der Lehrbetrieb Kenntnis vom Inhalt der Zeugnisse erhalten.
-
-###### § 23 Kostentragung für Lehrmittel
-
-Die Kosten für die persönlichen Lehrmittel gehen zu Lasten des Schülers, soweit sie nicht von Dritten getragen werden.
-
-###### § 24 Schulärztlicher Dienst
-
-Die Berufsschulen ermöglichen ihren Pflichtschülern die kostenlose ärztliche Untersuchung gemäss Bundesrecht auf Grund der Weisungen der Volkswirtschaftsdirektion.
-
-Das Amt und die Berufsschulen können Veranstaltungen zur Förderung der Unfallverhütung und der Gesundheitsvorsorge durchführen.
-
-###### § 25 Zusammenarbeit mit der Lehraufsicht
-
-Die Berufsschulen melden dem Amt Vorkommnisse, die den Erfolg der Lehre in Frage stellen, insbesondere ungenügende Schulleistungen und häufige Schulabsenzen. Sie übermitteln Anfragen und Begehren der Lehrlinge zuhanden der Lehraufsicht.
-
-Das Amt trifft nach Anhören der Vertragsparteien und der Berufsschule die erforderlichen Massnahmen.
-
-###### § 26 Anerkennung
-
-Nichtstaatliche Berufsschulen und Lehrwerkstätten können durch die Volkswirtschaftsdirektion anerkannt werden, wenn
-
-- a) sie im Rahmen des gesetzlichen Auftrages einem Bedürfnis entsprechen, das mit den bestehenden Einrichtungen nicht erfüllt werden kann,
-- b) sie Gewähr bieten, dass sie fachkundig und gemäss den Vorschriften geführt werden,
-- c) die Lehrkräfte den Ausbildungsanforderungen des Bundes und des Kantons entsprechen,
-- d) sie über die notwendigen Räume und Einrichtungen verfügen,
-- e) der Träger mindestens die gesetzliche Eigenleistung erbringt.
-
-###### § 27 Lehrerbildung
-
-Das Amt bietet ergänzend zum Angebot des Bundes Aus- und Fortbildungsveranstaltungen für Berufsschullehrer an.
-
-Zu geeigneten Kursen sind auch Instruktoren an Einführungskursen, vollamtliche Lehrlingsausbilder und Lehrer an privaten Fachschulen zugelassen.
-
-## c) Lehrabschlussprüfungen
-
-###### § 28 Prüfungskommissionen – a) Bestellung und Konstituierung
-
-Die Volkswirtschaftsdirektion legt im Rahmen von § 27 des Gesetzes die Mitgliederzahl und die Zusammensetzung der Prüfungskommissionen fest. Die Berufsschulen sollen in den Prüfungskommissionen angemessen vertreten sein. Zur Sicherung einer ausgewogenen Vertretung der Berufe kann das Amt Wahlvorschläge unterbreiten, wenn Berufsverbände fehlen oder nicht genügend Wahlvorschläge eingereicht werden.
-
-Als Mitglied einer Prüfungskommission ist wählbar, wer die erforderlichen aktuellen beruflichen Kenntnisse und Erfahrungen auf dem Gebiet der Lehrlingsausbildung besitzt, vorzugsweise über Erfahrungen als Prüfungsexperte verfügt und in der Regel das 65. Altersjahr nicht überschritten hat.
-
-Die Kommissionen konstituieren sich selbst. Sie wählen einen Präsidenten und einen Vizepräsidenten sowie einen Aktuar, der insbesondere für die Protokollführung und den Schriftverkehr verantwortlich ist.
-
-###### § 29 b) Aufgaben
-
-Die Prüfungskommissionen haben insbesondere folgende Aufgaben:
-
-- a) Durchführung der Prüfungen oder Prüfungsteile, die ihnen vom Amt zugewiesen werden,
-- b) Wahl der Prüfungsexperten,
-- c) Feststellung der Prüfungsergebnisse und deren Mitteilung an Lehrling, Lehrbetrieb und Berufsschule,
-- d) Ausstellung der Fähigkeitszeugnisse unter Vorbehalt von Abs. 3. Die Volkswirtschaftsdirektion legt die Pflichtenhefte der Prüfungskommissionen fest. Für die Ausstellung von Fähigkeitszeugnissen gemäss Art. 43 Abs. 2 BBG[^3] ist das Amt zuständig. Einer Kommission ist nach Möglichkeit die Durchführung der Prüfungen einer Gruppe verwandter Berufe für den ganzen Kanton zu übertragen.
-
-###### § 30 Prüfungsexperten
-
-Die Lehrabschlussprüfungen werden durch Experten abgenommen, die auf Amtsdauer der kantonalen Behörden gewählt werden.
-
-Die Aufgaben der Experten richten sich nach den eidgenössischen und kantonalen Bestimmungen und den Anweisungen des Amtes und der Prüfungskommission.
-
-Als Experte ist wählbar, wer mindestens die fachlichen Anforderungen erfüllt, die an Lehrmeister oder Berufsschullehrer im entsprechenden Beruf zu stellen sind, in der Berufsausbildung aktiv tätig ist, die erforderlichen persönlichen Eigenschaften besitzt und das 65. Altersjahr nicht überschritten hat.
-
-Bei der Wahl von Experten sind die Vorschläge der Berufsverbände der Arbeitnehmer und Arbeitgeber sowie diejenigen der Berufsschulen zu berücksichtigen.
-
-###### § 31 Instruktionskurse für Experten
-
-Das Amt unterstützt die Prüfungskommissionen bei der Instruktion und Ausbildung der Experten, sichert die Zusammenarbeit bei den eidgenössischen Instruktionskursen und führt solche Kurse im Auftrag des Bundes durch. Bei Bedarf kann es kantonale Kurse durchführen lassen.
-
-Die Prüfungsexperten sind verpflichtet, Instruktionsveranstaltungen des Bundes, des Amtes und der Prüfungskommission zu besuchen.
-
-###### § 32 Zulassung
-
-Das Amt entscheidet über die Zulassung von Personen ohne Berufslehre und Schülern privater Fachschulen zur Lehrabschlussprüfung.
-
-###### § 33 Durchführung der Prüfung
-
-Nach Möglichkeit werden Sammelprüfungen durchgeführt.
-
-In der Regel sind interkantonal ausgearbeitete einheitliche Prüfungsaufgaben zu verwenden.
-
-Die Prüfungen sind nicht öffentlich. Zutritt haben neben den Durchführungs- und Aufsichtsorganen nur Personen mit einer schriftlichen Bewilligung der Prüfungskommission oder des Amtes.
-
-###### § 34 Aufsicht
-
-Das Amt übt die Aufsicht über das Prüfungswesen aus und ordnet die Durchführung der Prüfungen im Rahmen der Vorschriften sowie der Weisungen der Volkswirtschaftsdirektion.
-
-Es kann die Prüfungen durch Fachleute überwachen lassen.
-
-###### § 35 Interkantonale Zusammenarbeit
-
-Das Amt sorgt durch Zusammenarbeit mit den Prüfungsorganen der andern Kantone für die Koordination im Prüfungswesen.
-
-Zur Sicherstellung einer zweckmässigen Prüfungsorganisation kann das Amt die Durchführung in einzelnen Berufen andern Kantonen oder im Auftrag anderer Kantone den Prüfungskommissionen übertragen.
-
-Auf Gesuch der Vertragsparteien kann die Durchführung im Einzelfall andern Kantonen übertragen werden.
-
-###### § 36 Übertragung an Berufsverbände
-
-Ist die Durchführung von Prüfungen von Bund oder Kanton an Berufsverbände übertragen worden, gilt diese Verordnung ergänzend zum Reglement des Verbandes über die Organisation der Prüfung.
-
-###### § 37 Gebühren
-
-Für die Durchführung der Prüfungen entrichtet der Lehrmeister Gebühren. Diese sind auch bei unentschuldigtem Fernbleiben von der Prüfung geschuldet. Die Prüfungskommissionen können in solchen Fällen weitere entstandene Kosten dem Kandidaten überbinden.
-
-## 2. Anlehre
-
-###### § 38 Vollzug und Abschluss
-
-Die Bestimmungen dieser Verordnung über die Berufslehre sowie die Vorschriften des Bundes über die Höchstzahl der Lehrlinge in einem Betrieb gelten sinngemäss auch für die Anlehre.
-
-Über den Schulbesuch der Jugendlichen in einer Anlehre ist semesterweise ein Schulbericht zu erstellen. Am Ende der Anlehre erstattet die Schule dem Amt Bericht über die Erfüllung der Besuchspflicht.
-
-Im Einvernehmen mit dem Kursträger kann Jugendlichen in einer Anlehre der Besuch von Einführungskursen für Lehrlinge bewilligt werden, sofern dadurch die Ausbildung gefördert und die Durchführung des Kurses nicht beeinträchtigt wird.
-
-Das Ausbildungsprogramm bildet die Grundlage für die Abschlusskontrolle gemäss Bundesrecht. Deren Durchführung ist Sache des Amtes. Es erlässt die notwendigen Weisungen und kann für die Durchführung Experten beiziehen und Prüfungskommissionen sowie Berufsverbände mit Aufgaben betrauen.
-
-Für die Durchführung der Abschlusskontrollen entrichtet der Lehrmeister Gebühren.
-
-# V. Berufliche Weiterbildung
-
-###### § 39 Staatliche Schulen und Kurse
-
-Der Staat kann Schulen oder Kurse für die berufliche Weiterbildung führen oder führen lassen, wenn sie einem öffentlichen Bedürfnis entsprechen, keine entsprechenden Einrichtungen bestehen oder deren Träger keine zumutbare Eigenleistung erbringen.
-
-# VI. Gebühren, Kostenbeiträge und Entschädigungen
+## VI. Gebühren, Kostenbeiträge und Entschädigungen
 
 ###### § 40 Gebühren, Schul- und Kursgelder
 
-Die Volkswirtschaftsdirektion legt die Gebühren des Amtes und der Prüfungskommissionen, die Schulgelder für ausserkantonale Lehrlinge, die Kursgelder an staatlichen Berufsschulen[^5] und das Kursgeld für kantonale Lehrmeisterkurse fest.
+Die Volkswirtschaftsdirektion legt die Gebühren des Amtes und der Prüfungskommissionen, die Schulgelder für ausserkantonale Lehrlinge, die Kursgelder an staatlichen Berufsschulen[^4] und das Kursgeld für kantonale Lehrmeisterkurse fest.
 
 ###### § 41 Erlass von Gebühren und Kursgeldern
 
@@ -325,39 +501,12 @@ Gebühren und Kursgelder können im Einzelfall auf Gesuch hin ermässigt oder er
 
 Die Volkswirtschaftsdirektion regelt die Entschädigungen für nebenamtliche Tätigkeit beim Vollzug des Gesetzes, insbesondere für die Durchführung der Lehrabschlussprüfungen.
 
-# VII. Verwaltungsrechtspflege
+§§ 43–47.[^2]
 
-###### § 43 Einsprache
-
-Neben den im Gesetz genannten Fällen ist die Einsprache zulässig gegen alle erstinstanzlichen Entscheide des Amtes, die ein Gesuch ganz oder teilweise ablehnen oder die ein Verbot enthalten.
-
-###### § 44 Verfahren
-
-Mit der Einsprache kann verlangt werden, dass die entscheidende Instanz ihren Entscheid überprüft. Einsprachen haben einen Antrag und dessen Begründung zu enthalten.
-
-Für das Verfahren gilt das Verwaltungsrechtspflegegesetz[^6] sinngemäss.
-
-###### § 45 Einsprache gegen Zeugnisnoten
-
-Zuständig für den Einspracheentscheid bei Zeugnisnoten der Schulen ist der Schulleiter nach Anhören der zuständigen Abteilungsleiter und Lehrer.
-
-# VIII. Schlussbestimmungen
-
-###### § 46 Aufhebung bisherigen Rechts
-
-Die nachstehenden Erlasse werden aufgehoben:
-
-- a) Verordnung über die Lehrabschluss- und Zwischenprüfungen vom 23. Juli 1970,
-- b) Verordnung über die Kommission für berufliche Ausbildung vom 4. März 1943,
-- c) Reglement für die Lehrerkonferenz der Berufsschulen des Kantons Zürich vom 28. August 1968. Es bleibt jedoch als Übergangsrecht vorbehältlich abweichender Bestimmungen dieser Verordnung bis zur Genehmigung des neuen Reglements durch die Volkswirtschaftsdirektion in Kraft.
-
-###### § 47 Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 1988 in Kraft.
-
-[^1]: OS 50, 277.
-[^2]: 413.31.
-[^3]: SR 412.10.
-[^4]: 413.322.
-[^5]: 413.312.
-[^6]: 175.2.
+[^1]: OS 64, 390; Begründung siehe ABl 2009, 1263.
+[^2]: LS 413.31.
+[^3]: SR 412.101.
+[^4]: LS 413.21.
+[^5]: OS 50, 277.
+[^6]: LS 413.312.
+[^7]: Aufgehoben durch RRB vom 8. Juli 2009 (OS 64, 405; ABl 2009, 1263). In Kraft seit 16. August 2009.
