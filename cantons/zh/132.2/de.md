@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "132.2"
 title: "Staatsbeitragsgesetz"
 lang: "de"
-version: "2008-04-01"
-source: "https://zh.odat.ch/cc/132.2-060.html"
+version: "2009-08-17"
+source: "https://zh.odat.ch/cc/132.2-066.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22798"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -82,7 +82,7 @@ Staatsbeiträge an Gemeinden und Gemeindeverbindungen, die nach der finanziellen
 
 ###### § 8 Anrechenbare Aufwendungen
 
-<sup>1</sup> Aufwendungen werden nur angerechnet, soweit sie für die wirksame, wirtschaftliche und sparsame Aufgabenerfüllung erforderlich sind und die Ansätze des Staates für gleichartige Ausgaben nicht überschreiten.
+<sup>1</sup> Aufwendungen werden nur angerechnet, soweit sie für die wirksame, wirtschaftliche und sparsame Aufgabenerfüllung erforderlich sind und den Aufwand des Staates für gleichartige Leistungen nicht übersteigen.[^7]
 
 <sup>2</sup> Abgaben, Bau- und Kapitalzinsen sind nur anrechenbar, soweit die Gesetzgebung dies bestimmt.
 
@@ -129,7 +129,7 @@ Die Leistung von Staatsbeiträgen setzt voraus, dass der Gesuchsteller
 
 <sup>4</sup> Die Schlusszahlung wird verfügt, wenn die Schlussabrechnung durch die Subventionsbehörde genehmigt ist.
 
-###### § 11a[^7] Finanzaufsicht
+###### § 11a[^8] Finanzaufsicht
 
 Staatsbeitragsempfänger haben der Finanzkontrolle die für die Prüfung der Beitragsleistungen notwendigen Unterlagen auf Verlangen zur Verfügung zu stellen und die erforderlichen Auskünfte zu erteilen.
 
@@ -162,7 +162,7 @@ Der Regierungsrat kann, wenn die Beitragsvoraussetzungen nicht mehr erfüllt sin
 
 ###### § 16[^2] Rechtsmittel
 
-Entscheide über die Gewährung von Kostenanteilen sowie über den Widerruf und die Rückforderung von Staatsbeiträgen unterliegen der Beschwerde an das Verwaltungsgericht gemäss Verwaltungsrechtspflegegesetz[^8].
+Entscheide über die Gewährung von Kostenanteilen sowie über den Widerruf und die Rückforderung von Staatsbeiträgen unterliegen der Beschwerde an das Verwaltungsgericht gemäss Verwaltungsrechtspflegegesetz[^9].
 
 ###### § 17 Strafbestimmung
 
@@ -177,9 +177,9 @@ Entscheide über die Gewährung von Kostenanteilen sowie über den Widerruf und 
 
 <sup>4</sup> Anstiftung und Gehilfenschaft sind strafbar.
 
-# IVa. Staatsbeitragscontrolling[^9]
+# IVa. Staatsbeitragscontrolling[^10]
 
-###### § 17a[^9]
+###### § 17a[^10]
 
 <sup>1</sup> Das Staatsbeitragscontrolling dient der Zielfestlegung, Planung und Steuerung der Staatsbeiträge.
 
@@ -189,7 +189,7 @@ Entscheide über die Gewährung von Kostenanteilen sowie über den Widerruf und 
 
 ###### § 18 Änderung bisherigen Rechts
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^10]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^11]
 
 # VI. Schlussbestimmungen
 
@@ -201,7 +201,7 @@ Die nachstehenden Gesetze werden wie folgt geändert: . . .[^10]
 
 ###### § 20 Inkrafttreten
 
-Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^11].
+Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^12].
 
 [^1]: OS 51, 77.
 [^2]: Fassung gemäss Gesetz über die Schaffung rechtlicher Grundlagen für Kostenbeiträge vom 7. März 2005 (OS 60, 277). In Kraft seit 1. Januar 2006.
@@ -209,8 +209,9 @@ Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zei
 [^4]: Eingefügt durch Verwaltungsreformrahmengesetz vom 1. Dezember 1996 (OS 54, 29). In Kraft seit 1. Januar 1997 (OS 54, 32).
 [^5]: LS 131.1.
 [^6]: Vgl. § 4 Abs. 3 der Staatsbeitragsverordnung vom 19. Dezember 1990 (LS 132.21).
-[^7]: Eingefügt durch Finanzkontrollgesetz vom 30. Oktober 2000 (OS 56, 465). In Kraft seit 1. Juli 2001 (OS 56, 500).
-[^8]: LS 175.2.
-[^9]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
-[^10]: Text siehe OS 51, 81.
-[^11]: In Kraft seit 1. Januar 1991 (OS 51, 350).
+[^7]: Fassung gemäss EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006, 1153). In Kraft seit 17. August 2009 (OS 64, 389).
+[^8]: Eingefügt durch Finanzkontrollgesetz vom 30. Oktober 2000 (OS 56, 465). In Kraft seit 1. Juli 2001 (OS 56, 500).
+[^9]: LS 175.2.
+[^10]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+[^11]: Text siehe OS 51, 81.
+[^12]: In Kraft seit 1. Januar 1991 (OS 51, 350).
