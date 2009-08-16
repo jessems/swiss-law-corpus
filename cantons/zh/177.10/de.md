@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.10"
 title: "Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2009-07-01"
-source: "https://zh.odat.ch/cc/177.10-065.html"
+version: "2009-08-17"
+source: "https://zh.odat.ch/cc/177.10-066.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22345"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -447,7 +447,7 @@ Die Angestellten können in begründeten Fällen verpflichtet werden, sich einer
 
 ###### § 56 Vollzug
 
-<sup>1</sup> Der Regierungsrat erlässt gemäss §§ 2, 11 Abs. 2, 12 Abs. 3, 17 Abs. 2, 26 Abs. 4, 40, 41, 47 Abs. 2 sowie 48 Abs. 1 und 2 Personalverordnungen für die Verwaltung und für die Angehörigen der Kantonspolizei, sowie für die Lehrkräfte an den Mittelschulen, an Seminaren und an den Berufsschulen. Diese Verordnungen bedürfen der Genehmigung des Kantonsrates.
+<sup>1</sup> Der Regierungsrat erlässt gemäss §§ 2, 11 Abs. 2, 12 Abs. 3, 17 Abs. 2, 26 Abs. 4, 40, 41, 47 Abs. 2 sowie 48 Abs. 1 und 2 Personalverordnungen für die Verwaltung und für die Angehörigen der Kantonspolizei, sowie für die Lehrpersonen an den Mittelschulen, an höheren Fachschulen und an den Berufsfachschulen. Diese Verordnungen bedürfen der Genehmigung des Kantonsrates.[^12]
 
 <sup>2</sup> Der Regierungsrat erlässt die weiteren Verordnungen zum Vollzug des Gesetzes.
 
@@ -467,13 +467,13 @@ Die Angestellten können in begründeten Fällen verpflichtet werden, sich einer
 
 ###### § 58 Änderung bisherigen Rechts
 
-Die nachstehenden Gesetze werden wie folgt geändert: . . .[^12]
+Die nachstehenden Gesetze werden wie folgt geändert: . . .[^13]
 
 ###### § 59 Inkrafttreten
 
 Dieses Gesetz untersteht der Volksabstimmung.
 
-Ein Inkrafttreten dieses Gesetzes setzt die Annahme der Verfassungsbestimmungen über die Änderung des Personalrechts in der Volksabstimmung voraus. Der Regierungsrat bestimmt den Zeitpunkt[^13].
+Ein Inkrafttreten dieses Gesetzes setzt die Annahme der Verfassungsbestimmungen über die Änderung des Personalrechts in der Volksabstimmung voraus. Der Regierungsrat bestimmt den Zeitpunkt[^14].
 
 [^1]: OS 54, 752.
 [^2]: Fassung gemäss G vom 26. September 2005 (OS 60, 517; ABl 2005, 4). In Kraft seit 1. Januar 2006.
@@ -486,5 +486,6 @@ Ein Inkrafttreten dieses Gesetzes setzt die Annahme der Verfassungsbestimmungen 
 [^9]: Fassung gemäss EG FamZG vom 19. Januar 2009 (OS 64, 142; ABl 2008, 1046). In Kraft seit 1. Juli 2009.
 [^10]: Fassung gemäss G über die Teilrevision der Strafprozessgesetzgebung vom 27. Januar 2003 (OS 59, 22; ABl 2001, 504). In Kraft seit 1. Januar 2005 (OS 59, 302).
 [^11]: Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
-[^12]: Text siehe OS 54, 765.
-[^13]: In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^12]: Fassung gemäss EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006, 1153). In Kraft seit 17. August 2009 (OS 64, 389).
+[^13]: Text siehe OS 54, 765.
+[^14]: In Kraft seit 1. Juli 1999 (OS 55, 62).
