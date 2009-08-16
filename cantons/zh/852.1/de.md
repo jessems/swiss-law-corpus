@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.1"
 title: "Gesetz über die Jugendhilfe"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/128485/de"
+version: "2009-08-17"
+source: "https://www.lexfind.ch/tolv/128488/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22899"
 format: "pdf"
 ---
@@ -21,8 +21,8 @@ A. Allgemeine Bestimmungen
 § 1. 1 Dieses Gesetz regelt die generelle und die individuelle Hilfe Geltungsbereich
 an Kinder und Jugendliche unter Einbezug der Familie, insbesondere
 durch Beratung und Betreuung, Mütterberatung und Säuglingsfürsorge,
-Heilpädagogische Früherziehung, pädagogisch-therapeutische Massnahmen im Vor- und Nachschulbereich, Erziehungsberatung, allgemeine
-Berufsberatung, Elternbildung, Inkasso und Bevorschussung von Unterhaltsbeiträgen, sowie bei der Freizeitgestaltung.18
+Heilpädagogische Früherziehung, pädagogisch-therapeutische Massnahmen im Vor- und Nachschulbereich, Erziehungsberatung, Elternbildung, Inkasso und Bevorschussung von Unterhaltsbeiträgen, sowie
+bei der Freizeitgestaltung.18
 2 Vorbehalten bleiben besondere Bestimmungen, namentlich im
 Bereich der Schule, der Berufsbildung, der ausserfamiliären Unterbringung von Kindern und Jugendlichen, der Jugendstrafrechtspflege
 und des Vormundschaftswesens.
@@ -38,7 +38,7 @@ dungsgrundlagen für die Weiterentwicklung der Familien-, Kinderund Jugendhilfe 
 abgewichen werden, soweit der Grundanspruch auf Hilfeleistung
 gewährleistet bleibt. Die Versuche werden befristet und evaluiert.
 
-1. 1. 08 - 59
+1. 10. 09 - 66
 
 1
 
@@ -109,7 +109,7 @@ Jugendhilfegesetz
 Die Bezirksjugendkommission
 a. legt die Aufgaben des Bezirksjugendsekretariats fest;
 b. übt die Aufsicht über das Bezirksjugendsekretariat aus;
-c. kann im Einverständnis mit der zuständigen Direktion Zweigstellen eröffnen;
+c. kann im Einverständnis mit der zuständigen Direktion6 Zweigstellen eröffnen;
 d. gewährleistet die Zusammenarbeit zwischen dem Bezirksjugendsekretariat und Organisationen sowie Behörden in den Gemeinden und im Bezirk und führt periodisch Zusammenkünfte mit Vertretern der Gemeinden über Fach- und Finanzfragen durch;
 e. kann weitere Aufgaben im Bereich der Jugendhilfe erfüllen.
 § 8. Die Aufteilung der Kosten der Bezirksjugendkommissionen Finanzierung
@@ -121,7 +121,7 @@ Organisation
 2 Der Regierungsrat kann eine Gemeinde aus wichtigen Gründen
 dem Bezirksjugendsekretariat eines angrenzenden Bezirks anschliessen.
 § 10. 1 Das Personal der Bezirksjugendsekretariate wird im Ein- Personal
-verständnis mit der zuständigen Direktion im Rahmen der durch den
+verständnis mit der zuständigen Direktion6 im Rahmen der durch den
 Regierungsrat bewilligten Stellenpläne durch die Bezirksjugendkommission angestellt. Sie kann damit eines ihrer Organe oder den
 Bezirksjugendsekretär betrauen.
 2 Das Arbeitsverhältnis des Personals ist öffentlichrechtlich.14 Die
@@ -130,15 +130,15 @@ Bestimmungen für das Staatspersonal sind sinngemäss anwendbar.
 öffentliches oder privates Interesse besteht. Diese Pflicht bleibt nach
 Auflösung des Arbeitsverhältnisses bestehen. Die Bezirksjugendkommission oder das von ihr als zuständig bezeichnete Organ kann im
 Einzelfall von der Schweigepflicht entbinden.
-§ 11. 1 Das Bezirksjugendsekretariat ist im Bezirk das ausfüh- Allgemeine
-rende Organ für die Erfüllung der generellen und der individuellen Aufgaben
-Hilfe an Kinder und Jugendliche sowie an ihre Familien.
+§ 11. 1 Das Bezirksjugendsekretariat ist im Bezirk das ausführen- Allgemeine
+de Organ für die Erfüllung der generellen und der individuellen Hilfe Aufgaben
+an Kinder und Jugendliche sowie an ihre Familien.
 2 Das Bezirksjugendsekretariat
 a. leistet auf Ersuchen Beratung und Hilfe im Einzelfall;
 b. übernimmt im Auftrag von Behörden die Betreuung von Kindern
 und Jugendlichen;
 
-1. 1. 08 - 59
+1. 10. 09 - 66
 
 3
 
@@ -217,7 +217,7 @@ einer zürcherischen Gemeinde zivilrechtlichen Wohnsitz hat.
 4 Lebt der Pflichtige mit dem andern Elternteil oder mit dem Kind
 im gleichen Haushalt, werden die Unterhaltsbeiträge nicht bevorschusst.
 
-1. 1. 08 - 59
+1. 10. 09 - 66
 
 5
 
@@ -227,8 +227,7 @@ Jugendhilfegesetz
 
 Umfang
 
-§ 21. 1 Die Bevorschussung erfolgt bis zu einem durch Verordnung4 festgelegten Höchstbetrag unter Berücksichtigung von Einkommen und Vermögen des Kindes sowie des nicht verpflichteten
-Elternteils.
+§ 21. 1 Die Bevorschussung erfolgt bis zu einem durch Verordnung4 festgelegten Höchstbetrag unter Berücksichtigung von Einkommen und Vermögen des Kindes sowie des nicht verpflichteten Elternteils.
 2 Die Gemeinden können höhere als die durch die Verordnung vorgesehenen Beiträge ausrichten.
 
 Zuständigkeit
@@ -311,7 +310,7 @@ Verhalten des Empfängers, werden die Beiträge samt Zins von jährlich
 mit Busse bis zu Fr. 3000 bestraft.
 § 26 h.17
 
-1. 1. 08 - 59
+1. 10. 09 - 66
 
 7
 
@@ -390,7 +389,7 @@ LS 132.1.
 3 LS 851.1.
 4 LS 852.11.
 5 SR 210.
-6 Erziehungsdirektion.
+6 Bildungsdirektion.
 7 Text siehe OS 48, 215 f.
 8 Text siehe OS 48, 216.
 9 In Kraft seit 1. Januar 1982 (OS 48, 384).
@@ -411,10 +410,10 @@ Familienrecht vom 27. März 2000 (OS 56, 187). Vom Bund genehmigt am
 2001 (OS 56, 498).
 17 Aufgehoben durch G vom 15. März 2004 (OS 59, 499). In Kraft seit 1. Januar
 2005 (OS 59, 500).
-18 Fassung gemäss G über die Ablösung der Leistungen der Invalidenversicherung an die Sonderpädagogik vom 1. Oktober 2007 (OS 62, 565; ABl 2007,
-835). In Kraft seit 1. Januar 2008.
+18 Fassung gemäss EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006, 1153).
+In Kraft seit 17. August 2009 (OS 64, 389).
 2
 
-1. 1. 08 - 59
+1. 10. 09 - 66
 
 9
