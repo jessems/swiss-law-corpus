@@ -1,0 +1,88 @@
+---
+jurisdiction: "TI"
+number: "901.200"
+title: "Decreto legislativo concernente lo stanziamento di un credito quadro di fr. 19'500’000.-- per attuare misure di politica regionale cantonale complementari alla politica regionale della Confederazione per il quadriennio 2008-2011"
+lang: "it"
+version: "2009-08-18"
+source: "https://www.lexfind.ch/tolv/129765/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23084"
+format: "pdf"
+---
+
+11.3.1.2
+Decreto legislativo
+concernente lo stanziamento di un credito quadro di fr. 19'500’000.-per attuare misure di politica regionale cantonale complementari
+alla politica regionale della Confederazione
+per il quadriennio 2008-2011
+(del 22 giugno 2009)
+IL GRAN CONSIGLIO
+DELLA REPUBBLICA E CANTONE TICINO
+-
+
+visto il messaggio 11 febbraio 2009 n. 6174 del Consiglio di Stato;
+visto il rapporto 12 maggio 2009 n. 6173R / 6174R della Commissione della gestione e delle
+finanze,
+decreta:
+
+Art. 1
+Per il quadriennio 2008-2011 è stanziato un credito di 19.5 milioni di franchi per attuare
+misure di politica regionale cantonale complementari alla politica regionale della Confederazione.
+Art. 2
+Il credito di cui all’art. 1 è destinato alla concessione di aiuti cantonali per progetti che
+rientrano nelle seguenti categorie:
+a) implementazione di filiere escluse dalla Convenzione 2008-2011 con la Confederazione per
+l’attuazione della politica regionale;
+b) attività con un indotto economico diretto (investimento finanziario e posti di lavoro) e indiretto
+(ricadute indotte e posti di lavoro creati nella regione funzionale sul medio termine) capaci di
+incidere in maniera significativa e duratura sullo sviluppo occupazionale e sulla realtà socioeconomica regionale e cantonale;
+c) micro-progetti destinati a colmare lacune nell’ambito dei servizi o a valorizzare risorse locali.
+Art. 3
+Per la concessione degli aiuti per l’implementazione delle filiere di cui all’art. 2 lett. a)
+sono applicabili le condizioni di sussidiamento e la procedura previsti dalla Legge di applicazione
+della Legge federale sulla politica regionale.
+1Per le attività con un indotto economico diretto e indiretto di cui all’art. 2 lett. b),
+Art. 4
+possono essere concessi i seguenti tipi di sussidio:
+a) mutui a tassi d’interesse agevolati o senza interesse;
+b) contributi a fondo perso.
+2Il sostegno ai progetti sottostà ai seguenti vincoli:
+a) i promotori di un progetto assicurano l’apporto di mezzi propri pari ad almeno il 25%
+dell’investimento complessivo;
+b) i mutui stanziati ad un singolo progetto non possono superare il 30% dell’importo
+computabile;
+c) i contributi a fondo perso stanziati ad un singolo progetto non possono superare il 50%
+dell’importo computabile;
+d) il cumulo dei mutui e dei contributi a fondo perso stanziati ad un singolo progetto non può
+superare il 50% dell’importo computabile;
+e) fanno eccezione gli studi di base e di fattibilità, per i quali è possibile stanziare contributi a
+fondo perso fino al 90% dell’importo computabile.
+3Il Consiglio di Stato decide gli aiuti per importi fino a 1'000’000.-- di franchi; per importi superiori
+la competenza appartiene al Gran Consiglio.
+4Il Consiglio di Stato assegna agli Enti regionali per lo sviluppo i mezzi necessari al sostegno dei
+micro-progetti di cui all’art. 2 lett. c.
+5Il Consiglio di Stato stabilisce il Dipartimento competente e la procedura per le domande intese
+ad ottenere gli aiuti.
+6Per il resto sono applicabili le disposizioni di cui al capitolo 3 della legge sui sussidi cantonali del
+22 giugno 1994.
+7Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo
+entro 15 giorni dall’intimazione.
+
+1
+
+Art. 5
+Il credito di cui all’art. 1 è iscritto al conto degli investimenti del Dipartimento delle
+finanze e dell’economia, Sezione della promozione economica.
+1Trascorsi i termini per l’esercizio del diritto di referendum, il presente decreto è
+Art. 6
+pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in
+1
+vigore.
+2Il presente decreto resta in vigore fino al 31 dicembre 2011.
+
+Pubblicato nel BU 2009, 346.
+
+1
+
+Entrata in vigore: 18 agosto 2009 - BU 2009, 346.
+
+2
