@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.111"
 title: "Verordnung über die Kantonsschule"
 lang: "de"
-version: "2007-12-01"
-source: "https://www.lexfind.ch/tolv/102558/de"
+version: "2009-08-22"
+source: "https://www.lexfind.ch/tolv/102562/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19860"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ BGS 412.113
 2)
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 414.111
 §3
@@ -126,7 +126,7 @@ sowie für die Abschlussprüfungen fest.
 Bei der definitiven Anmeldung kann eine Gebühr erhoben werden, die
 im Falle des Nichteintritts verfällt.
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 414.111
 3. Abschnitt
@@ -206,7 +206,7 @@ Die Kantonsschule wird durch eine Direktorin bzw. einen Direktor geführt. Der W
 BGS 154.215
 
 5
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 414.111
 § 16
@@ -216,10 +216,8 @@ Die Schulleitung besteht aus der Direktorin bzw. dem Direktor und den
 Rektorinnen bzw. Rektoren. Sie wird von der Direktorin bzw. vom Direktor
 geführt.
 2
-Die Mitglieder der Schulleitung unterrichten ein Teilpensum.
+Die Mitglieder der Schulleitung unterrichten in der Regel ein Teilpensum. Dieses wird von der Direktion für Bildung und Kultur festgelegt.1)
 3
-Besoldung und Unterrichtspensum der Mitglieder der Schulleitung werden in einem separaten Beschluss des Regierungsrats geregelt.
-4
 Die Schulleitung ist für alle Bereiche zuständig, die nicht in den Kompetenzbereich des Amtes für Mittelschulen, der Direktorin bzw. des Direktors
 oder einer Rektorin bzw. eines Rektors fallen. Sie hat insbesondere folgende
 Aufgaben: Sie
@@ -239,12 +237,16 @@ k) regelt das Feedback der Schülerinnen und Schüler zum Unterricht;
 l) ist verantwortlich für eine zwischen den einzelnen Fächern und Lehrpersonen vergleichbare Leistungsbeurteilung;
 m) behandelt weitere, ihr von der Schulkommission und der Direktion für
 Bildung und Kultur übertragene Aufgaben.
-5
+4
 Die Schulleitung organisiert sich bezüglich der Zuteilung der Fachschaften und Lehrpersonen sowie spezieller Funktionen und Projekte selber.
-6
+5
 Die Beschlüsse der Schulleitung werden nach dem Mehrheitsprinzip gefasst. Die Direktorin bzw. der Direktor hat den Stichentscheid.
 
+1)
+
 6
+
+Fassung gemäss Änderung vom 18. Aug. 2009 (GS 30, 249); in Kraft am 22. Aug. 2009.
 
 414.111
 § 17
@@ -285,7 +287,7 @@ Sie haben insbesondere folgende Aufgaben: Sie
 a) schlagen der Schulleitung die Klassenlehrpersonen vor und unterstützen
 diese;
 7
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 414.111
 b) sind dafür verantwortlich, dass die gesetzlichen Vorschriften, die Weisungen der übergeordneten Organe und die Entscheide der Schulleitung in
@@ -366,7 +368,7 @@ bewilligten Lehrmittel innerhalb der Fachschaft;
 b) wirken bei der Anstellung und Beförderung der Lehrpersonen für ihre
 Fachschaft mit;
 9
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 414.111
 c) sind Kontaktpersonen zwischen Fachschaft und der zuständigen Rektorin
@@ -451,7 +453,7 @@ c) genehmigt das Konzept für die Personalführung;
 BGS 414.11
 
 11
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 414.111
 d) entscheidet über eine Vertretung der Schülerschaft an ihren Sitzungen;
