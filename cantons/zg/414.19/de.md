@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.19"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2007-12-01"
-source: "https://www.lexfind.ch/tolv/106041/de"
+version: "2009-08-22"
+source: "https://www.lexfind.ch/tolv/106046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20201"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ BGS 412.113
 2)
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 414.19
 §3
@@ -128,7 +128,7 @@ Anstellung
 Hauptlehrerinnen und -lehrer werden unbefristet angestellt. Die Anstellung setzt das Lehrdiplom für Maturitätsschulen oder eine andere fachliche
 und pädagogische Ausbildung mit gleichem Niveau voraus. Für Fächer, in
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 414.19
 denen die wissenschaftliche Ausbildung an einer universitären Hochschule
@@ -190,10 +190,8 @@ ein Co-Leitungsmodell möglich.
 2
 Die Schulleitung besteht aus der Rektorin bzw. dem Rektor und der Prorektorin bzw. dem Prorektor. Die Schulleitung organisiert sich selbst.
 3
-Die Mitglieder der Schulleitung unterrichten ein Teilpensum.
+Die Mitglieder der Schulleitung unterrichten in der Regel ein Teilpensum. Dieses wird von der Direktion für Bildung und Kultur festgelegt.2)
 4
-Besoldung und Unterrichtspensum der Mitglieder der Schulleitung werden in einem separaten Beschluss des Regierungsrats geregelt.
-5
 Die Schulleitung ist für alle Bereiche zuständig, die nicht in den Kompetenzbereich des Amtes für Mittelschulen oder der Rektorin bzw. des Rektors fallen. Sie hat insbesondere folgende Aufgaben: Sie
 a) ist für die personelle, pädagogische, organisatorische sowie administrative Führung der Schule zuständig;
 b) vertritt die Schule nach aussen;
@@ -203,11 +201,13 @@ die notwendigen Planungen und Massnahmen. Sie legt der Schulkommission Rechensch
 e) erlässt die in der Schulordnung genannten Reglemente, soweit nicht andere Instanzen zuständig sind;
 f) ist dafür verantwortlich, dass die gesetzlichen Vorschriften sowie die Weisungen der übergeordneten Organe eingehalten werden;
 1)
+2)
 
 BGS 154.215
+Fassung gemäss Änderung vom 19. Aug. 2009 (GS 30, 249); in Kraft am 22. Aug. 2009.
 
 5
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 414.19
 g) nimmt mit beratender Stimme an den Sitzungen der Schulkommission
@@ -283,7 +283,7 @@ sofern eine Assistentin bzw. ein Assistent in der Fachschaft bzw. Fachgruppe ang
 3
 Die Schulleitung kann den Fachvorständen bzw. Fachgruppenverantwortlichen weitere Aufgaben übertragen.
 7
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 414.19
 § 19
@@ -370,7 +370,7 @@ Anstellungsverhältnis bestehen.
 BGS 414.11
 
 9
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 414.19
 § 26
