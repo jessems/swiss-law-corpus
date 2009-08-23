@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.126.1"
 title: "Einführungsgesetz zum Bundesgesetz vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/121339/de"
+version: "2009-08-24"
+source: "https://www.lexfind.ch/tolv/121341/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21937"
 format: "pdf"
 ---
@@ -70,7 +70,7 @@ Art. 7
 Fremdenverkehrsgemeinden
 1 Die Volkswirtschaftsdirektion bestimmt auf Antrag des Gemeinderats kantonal letztinstanzlich [Fassung
 
-vom 10. 4. 2008] die Fremdenverkehrsgemeinden im Sinn von Artikel 9 Absatz 3 BewG. [SR 211.412.41]
+vom 10. 4. 2008] die Fremdenverkehrsgemeinden im Sinn von Artikel 9 Absatz 3 BewG [SR 211.412.41].
 2 Sie hört den Regierungsstatthalter sowie die Baudirektion an und holt die Genehmigung des Bundesrats
 
 ein.
@@ -242,11 +242,11 @@ Reichenbach [Eingefügt am 30. 4. 2001]
 Amtsbezirk Interlaken
 Beatenberg
 
-Iseltwald
+Lauterbrunnen
 
 Bönigen [Eingefügt am 8. 2. 2002]
 
-Lauterbrunnen
+Lütschental [Eingefügt am 23. 3. 2009]
 
 Brienz [Eingefügt am 17. 6. 1996]
 
@@ -276,6 +276,7 @@ Hofstetten bei Brienz [Eingefügt am 27. 1. 2003]
 
 Wilderswil [Eingefügt am 28. 2. 2002]
 
+Iseltwald
 Amtsbezirk Konolfingen
 Bowil *
 
@@ -301,6 +302,7 @@ Hasliberg
 Schattenhalb *
 
 Amtsbezirk Obersimmental
+
 Boltigen
 
 Zweisimmen
@@ -361,10 +363,10 @@ BAG 00–133, in Kraft am 25. 12. 2000
 30.4.2001 EG
 BAG 01–33, in Kraft am 25. 6. 2001
 8.2.2002 EG
-BAG 02–17, in Kraft am 22. 4. 2002
 
 Lützelflüh
 
+BAG 02–17, in Kraft am 22. 4. 2002
 28.2.2002 EG
 BAG 02–21, in Kraft am 22. 4. 2002
 12.8.2002 EG
@@ -379,3 +381,5 @@ BAG 08–31, in Kraft am 28. 4. 2008
 BAG 08–35, in Kraft am 26. 5. 2008
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+23.3.2009 EG
+BAG 09–74, in Kraft am 24. 8. 2009
