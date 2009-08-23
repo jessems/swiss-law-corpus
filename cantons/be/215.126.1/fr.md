@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.126.1"
 title: "Einführungsgesetz zum Bundesgesetz vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/121339/fr"
+version: "2009-08-24"
+source: "https://www.lexfind.ch/tolv/121341/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21937"
 format: "pdf"
 ---
@@ -246,6 +246,10 @@ Beatenberg
 
 Lauterbrunnen
 
+Bönigen [Introduit le 8. 2. 2002]
+
+Lütschental [Introduit le 23. 3. 2009]
+
 Brienz [Introduit le 17. 6. 1996]
 
 Niederried [Introduit le 19. 6. 1997]
@@ -254,27 +258,26 @@ Brienzwiler [Introduit le 12. 8. 2002]
 
 Oberried [Introduit le 18. 9. 1996]
 
-Bönigen [Introduit le 8. 2. 2002]
+Därligen
 
 Ringgenberg*
 
-Därligen
+Grindelwald [Introduit le 22. 9. 1997]
 
 Schwanden [Introduit le 7. 11. 2000]
 
-Grindelwald [Introduit le 22. 9. 1997]
+Gründlischwand [Introduit le 29. 4. 2005]
 
 Saxeten [Introduit le 28. 2. 2008]
 
-Gründlischwand [Introduit le 29. 4. 2005]
+Habkern [Introduit le 7. 11. 2000]
 
 Unterseen [Introduit le 15. 2. 1999]
 
-Habkern [Introduit le 7. 11. 2000]
+Hofstetten bei Brienz [Introduit le 27. 1. 2003]
 
 Wilderswil [Introduit le 28. 2. 2002]
 
-Hofstetten bei Brienz [Introduit le 27. 1. 2003]
 Iseltwald*
 District de Konolfingen
 Bowil*
@@ -382,3 +385,5 @@ ROB 08–31; en vigueur dès le 28. 4. 2008
 ROB 08–35; en vigueur dès le 26. 5. 2008
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+23.3.2009 Li
+ROB 09–74; en vigueur dès le 24. 8. 2009
