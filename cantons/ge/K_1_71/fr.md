@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 71"
 title: "Loi d'application de la législation fédérale sur les sites contaminés"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/172314/fr"
+version: "2009-08-25"
+source: "https://www.lexfind.ch/tolv/172316/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31134"
 format: "pdf"
 ---
@@ -55,9 +55,10 @@ b) les buts et l’urgence de l’assainissement;
 c) les mesures qu’il a prises ou prescrites en vue de protéger l’environnement.
 2 Le département rend une décision constatant la nécessité d'assainir ou de surveiller un site.
 3 Il supprime l’inscription d’un site pollué au cadastre :
-si les investigations démontrent qu’il n’est pas pollué par des substances dangereuses pour l’environnement; ousi les substances dangereuses pour l’environnement ont été
-éliminées.4 Les coûts liés aux investigations demandées par le département sont pris en charge par l’Etat si celles-ci démontrent que le site n’est pas pollué par des substances
-dangereuses pour l’environnement.
+a) si les investigations démontrent qu’il n’est pas pollué par des substances dangereuses pour l’environnement; ou
+b) si les substances dangereuses pour l’environnement ont été éliminées.
+4 Les coûts liés aux investigations demandées par le département sont pris en charge par l’Etat si celles-ci démontrent que le site n’est pas pollué par des substances dangereuses
+pour l’environnement.
 Art. 6 Mention « site contaminé »
 1 La nécessité d'assainir un site, figurant sur le cadastre des sites pollués, fait l'objet d'une mention « site contaminé » inscrite au registre foncier.
 2 La réquisition émane du département une fois la décision constatant la nécessité d'assainir entrée en force. Elle est accompagnée des renseignements prescrits par l'ordonnance.
@@ -94,8 +95,8 @@ d) toutes mesures nécessaires à la réhabilitation d’un bien naturel ou envi
 Art. 10 Procédure
 Le département notifie aux intéressés les mesures qu’il ordonne. Il fixe un délai pour leur exécution, à moins qu’il n’invoque le danger imminent.
 Art. 11 Travaux d'office
-1 En cas d’urgence, les mesures qui n’ont pas été exécutées dans les 10 jours qui suivent la notification sont entreprises d’office.
 
+1 En cas d’urgence, les mesures qui n’ont pas été exécutées dans les 10 jours qui suivent la notification sont entreprises d’office.
 2 Toutefois, en cas de danger imminent, le département peut prendre immédiatement les mesures nécessaires. Il en informe les intéressés dans les délais les plus courts.
 3 Dans les autres cas, si le délai d’exécution est expiré sans résultat, il n’est procédé d’office aux mesures ordonnées qu’à l’échéance d’un nouveau délai de 5 jours au moins.
 Art. 12 Réfection des travaux
@@ -107,7 +108,7 @@ libère des conséquences civiles, pénales et administratives des infractions c
 
 Chapitre V Sanctions
 Art. 14 Amendes
-1 Est passible d’une amende administrative de 100 à 60 000 F tout contrevenant :
+1 Est passible d’une amende administrative de 200 F à 400 000 F tout contrevenant : (3)
 a) à la présente loi;
 b) au règlement d'application édicté en vertu de la présente loi;
 c) aux décisions édictées par le département dans les limites de la présente loi et de son règlement d'application.
@@ -184,10 +185,14 @@ Entrée en vigueur
 
 17.11.2006
 18.09.2008
+25.06.2009
 
 27.01.2007
 01.01.2009
+25.08.2009
 
 Modifications :
+
 1. n.t. : 14/2; a. : 14/3, 14/4
 2. n.t. : 22
+3. n.t. : 14/1 phr. 1
