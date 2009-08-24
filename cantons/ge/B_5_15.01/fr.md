@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.01"
 title: "Règlement d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/171013/fr"
+version: "2009-08-25"
+source: "https://www.lexfind.ch/tolv/171014/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31000"
 format: "pdf"
 ---
@@ -158,16 +158,16 @@ avec le traitement du mois coïncidant avec ses 30 ans de service.
 Art. 13E (4) Allocation à la naissance
 1 L’allocation prévue par l’article 21 de la loi est versée :
 a) au père ou à la mère lorsque :
-1° les 2 conjoints travaillent à l’Etat de Genève ou dans l’un de ses établissements publics médicaux;
-2° et que l’un et l’autre ont accompli une année d’activité égale ou supérieure à 50% au service de l’Etat au moment de la naissance;
+1° les 2 conjoints travaillent à l’Etat de Genève ou dans l’un de ses établissements publics médicaux,
+2° et que l’un et l’autre ont accompli une année d’activité égale ou supérieure à 50% au service de l’Etat au moment de la naissance,
 3° l’avis de naissance, dûment accompagné de la renonciation écrite de l’un des parents au versement de l’allocation, a été notifié. A défaut de renonciation écrite de l’un des
 parents, l’allocation est versée par moitié au père et par moitié à la mère;
 b) au père ou à la mère lorsque :
-1° l’un d’eux seulement travaille à l’Etat de Genève ou dans l’un de ses établissements publics médicaux;
-2° et que ce parent a accompli une année d’activité égale ou supérieure à 50% au service de l’Etat au moment de la naissance;
+1° l’un d’eux seulement travaille à l’Etat de Genève ou dans l’un de ses établissements publics médicaux,
+2° et que ce parent a accompli une année d’activité égale ou supérieure à 50% au service de l’Etat au moment de la naissance,
 3° l’avis de naissance a été notifié.
-2 Le placement d’un enfant en vue d’adoption donne droit à une allocation d’accueil de 300 F le mois au cours duquel l’enfant est placé dans sa future famille et pour autant que l’enfant
-soit âgé de moins de 10 ans. Le versement de l’allocation d’accueil est soumis aux mêmes conditions que le versement de l’allocation à la naissance.
+2 Le placement d’un enfant en vue d’adoption donne droit à une allocation d’accueil de 500 F le mois au cours duquel l’enfant est placé dans sa future famille et pour autant que l’enfant
+soit âgé de moins de 10 ans. Le versement de l’allocation d’accueil est soumis aux mêmes conditions que le versement de l’allocation à la naissance.(25)
 Art. 13F(23) Prestations aux survivants
 L’allocation globale visée à l’article 22 de la loi, qui correspond à 3/13 du montant du salaire annuel, n’est pas soumise à la retenue AVS.
 Art. 13G(24) Indemnité prévue à l’article 23A de la loi
@@ -503,7 +503,7 @@ Directeur logistique
 
 Direction générale de l'enseignement primaire
 
-Directrice générale ordre d’enseignement a.i.
+Directrice générale ordre d’enseignement
 
 Secrétariat général du DIP
 
@@ -528,7 +528,7 @@ Directeur du contrôle interne
 27
 32
 27
-26
+30(26)
 27
 27
 
@@ -553,6 +553,7 @@ Département des institutions
 6.17
 6.18
 6.19
+6.20
 7.
 
 Secrétariat général – DI
@@ -631,6 +632,10 @@ Corps de police
 
 Chef de la police judiciaire
 
+Direction départementale des finances
+
+Directrice départementale des finances
+
 32
 33
 27
@@ -639,36 +644,33 @@ Chef de la police judiciaire
 28
 28
 28
-30
+27(26)
 29
 27
 27
 27
 28
 29
-33
+28(26)
 29
 31
 29
+27(26)
 
 Département des constructions et des technologies de l'information
 7.1
 7.2
-7.3
 
 Secrétariat général – DCTI
 
 Secrétaire général de département
 
 Direction générale du projet quartier Praille-Acacias-Vernet (PAV) Chargée de mission – PAV
-Office des autorisations de construire
-
-Directeur des autorisations de construire
 
 32
 30
-28
 
+7.3
 7.4
 7.5
 7.6
@@ -681,7 +683,10 @@ Directeur des autorisations de construire
 7.13
 7.14
 7.15
-8.
+
+Office des autorisations de construire
+
+Directeur des autorisations de construire
 
 Direction de support
 
@@ -733,6 +738,7 @@ Direction sécurité civile et insp. cant. feu + SC
 
 28
 28
+28
 27
 30
 27
@@ -743,6 +749,38 @@ Direction sécurité civile et insp. cant. feu + SC
 27
 28
 29
+
+7.16 Centre des technologies
+de l'information
+
+Directeur-trice
+« Pôle clients »
+
+27(26)
+
+7.17 Centre des technologies
+de l'information
+
+Directeur-trice
+« Centre de solutions »
+
+27(26)
+
+7.18 Centre des technologies
+de l'information
+
+Directeur-trice « Infrastructures »
+
+7.19 Centre des technologies
+de l'information
+
+Directeur-trice
+« Services »
+
+8.
+
+27(26)
+27(26)
 
 Département du territoire
 8.1
@@ -822,9 +860,9 @@ Direction générale de l’eau
 
 Directeur général de l’eau
 
-DGAT – Service planif. directrice cant. et régionale
+DGAT – Service planification directrice cantonale et régionale
 
-Directrice du projet d’agglomération
+Directrice du projet d'agglomération
 
 Aménagement du territoire
 
@@ -852,7 +890,7 @@ Directeur du service des ressources humaines et gestion
 27
 29
 28
-27
+28(26)
 29
 28
 27
@@ -867,13 +905,6 @@ Département de la solidarité et de l’emploi
 9.7
 9.8
 9.9
-
-9.10
-10.
-10.1
-10.2
-10.3
-10.4
 
 Secrétariat général – DSE
 
@@ -891,7 +922,7 @@ Direction générale de l'action sociale
 
 Directeur EMS
 
-Service du contrôle interne / GE-Pilote
+Service du contrôle interne
 
 Directeur contrôle interne
 
@@ -911,43 +942,22 @@ Direction générale de l'action sociale
 
 Directeur de l’action sociale
 
-OCIRT
-
-Directeur de l’OCIRT
-
 32
 27
-29
+28(26)
 27
-32
+28(26)
 27
 28
 30
 31
-27
 
-Département de l'économie et de la santé
-Secrétariat général – DES
-
-Secrétaire générale de département
-
-Direction générale de la santé
-
-Directeur de la santé – DES
-
-Service de la consommation et des affaires vétérinaires
-
-Chimiste cantonal
-
-Service du commerce – Direction
-
-Directeur Scom
-
-32
-31
-29
-28
-
+9.10
+10.
+10.1
+10.2
+10.3
+10.4
 10.5
 10.6
 10.7
@@ -957,7 +967,9 @@ Directeur Scom
 10.11
 10.12
 10.13
-11.
+
+OCIRT
+
 11.1
 11.2
 12.
@@ -986,17 +998,22 @@ Directeur Scom
 16.3
 17.
 17.1
-17.2
-17.3
-17.4
-17.5
-17.6
-17.7
-17.8
-17.9
-17.10
-17.11
-17.12
+
+Secrétariat général – DES
+
+Secrétaire générale de département
+
+Direction générale de la santé
+
+Directeur de la santé – DES
+
+Service de la consommation et des affaires vétérinaires
+
+Chimiste cantonal
+
+Service du commerce – Direction
+
+Directeur Scom
 
 DGCASSRS
 
@@ -1035,7 +1052,16 @@ Vétérinaire cantonal
 Service de la promotion économique
 
 Directeur du service de la promotion économique
+Chimiste cantonal adjoint
 
+17.4
+17.5
+17.6
+
+32
+31
+29
+28
 31
 27
 31
@@ -1045,6 +1071,7 @@ Directeur du service de la promotion économique
 27
 28
 28
+27(26)
 
 Université
 Université
@@ -1188,6 +1215,29 @@ SG – Secrétariat général
 
 Secrétaire général
 
+17.2
+
+17.3
+
+27
+
+Département de l'économie et de la santé
+
+10.14 Service de la consommation et des affaires vétérinaires
+11.
+
+Directeur de l’OCIRT
+
+32
+28
+
+27
+28
+28
+31
+
+17.7
+
 DS – Direction des soins
 
 Directeur des soins
@@ -1211,67 +1261,6 @@ Directeur des ressources humaines
 DLS – Direction de la logistique des soins
 
 Directrice de la logistique des soins
-
-32
-28
-27
-28
-28
-31
-30
-30
-30
-31
-30
-28
-
-17.13
-17.14
-17.15
-17.16
-17.17
-17.18
-17.19
-17.20
-17.21
-17.22
-17.23
-17.24
-17.25
-17.26
-17.27
-17.28
-17.29
-17.30
-17.31
-17.32
-17.33
-17.34
-17.35
-17.36
-17.37
-17.38
-17.39
-17.40
-17.41
-
-17.42
-17.43
-17.44
-17.45
-17.46
-17.47
-17.48
-17.49
-17.50
-17.51
-17.52
-17.53
-17.54
-17.55
-17.56
-17.57
-17.58
 
 DEXP – Département d'exploitation
 
@@ -1389,9 +1378,54 @@ AP - Psychopharmacologie clinique
 
 Médecin adjoint agrégé
 
-AP – Unité d'anesthésie chir. ambulatoire
+17.42 AP – Unité d'anesthésie chir. ambulatoire
 
 Médecin adjoint agrégé
+
+17.8
+17.9
+17.10
+17.11
+17.12
+17.13
+17.14
+17.15
+17.16
+17.17
+17.18
+17.19
+17.20
+17.21
+17.22
+17.23
+17.24
+17.25
+17.26
+17.27
+17.28
+17.29
+17.30
+17.31
+17.32
+17.33
+17.34
+17.35
+17.36
+17.37
+17.38
+17.39
+17.40
+17.41
+
+17.43
+17.44
+17.45
+17.46
+17.47
+17.48
+17.49
+17.50
+17.51
 
 AP – un anest pédiatrie
 
@@ -1429,6 +1463,99 @@ CH – Clinique de chirurgie viscérale n-c
 
 Médecin chef de service
 
+30
+30
+30
+31
+30
+28
+30
+27
+27
+27
+27
+28
+30
+27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+28
+27
+27
+27
+28
+28
+28
+28
+27
+27
+27
+27
+28
+28
+28
+
+17.52
+17.53
+17.54
+17.55
+17.56
+17.57
+17.58
+17.59
+17.60
+17.61
+17.62
+17.63
+17.64
+17.65
+17.66
+17.67
+17.68
+17.69
+17.70
+17.71
+17.72
+17.73
+17.74
+17.75
+17.76
+17.77
+17.78
+17.79
+17.80
+17.81
+17.82
+17.83
+17.84
+17.85
+17.86
+17.87
+17.88
+17.89
+17.90
+17.91
+17.92
+17.93
+17.94
+17.95
+17.96
+17.97
+
 CH – Clinique d'urologie n-c
 
 Médecin chef de service
@@ -1456,102 +1583,6 @@ Médecin adjoint agrégé
 CH – Administration, centre des admissions et de f
 
 Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-30
-27
-27
-27
-27
-28
-30
-27
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-28
-27
-27
-27
-28
-
-28
-28
-28
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-
-17.59
-17.60
-17.61
-17.62
-17.63
-17.64
-17.65
-17.66
-17.67
-17.68
-17.69
-17.70
-17.71
-17.72
-17.73
-17.74
-17.75
-17.76
-17.77
-17.78
-
-17.79
-17.80
-17.81
-17.82
-17.83
-17.84
-17.85
-17.86
-17.87
-17.88
-17.89
-17.90
-17.91
-17.92
-17.93
-17.94
-17.95
-17.96
-17.97
-17.98
-17.99
-17.100
-17.101
-17.102
-17.103
-17.104
 
 CH – Clinique d'orthopédie n-c
 
@@ -1631,27 +1662,6 @@ Médecin adjoint agrégé
 
 MGL – Spc-unité de neuropathologie
 
-27
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-
 Médecin adj. resp. d’unité (sans privat doc.) / 7
 
 MGL – Laboratoire des agents infectieux
@@ -1730,34 +1740,33 @@ PE – UM/Unité d'orthopédie pédiatrique
 
 Médecin chef de service
 
-PE – Unité de soins intensifs
-
-Médecin adjoint agrégé resp. d’unité
-
-PE – Service SPEA staff
-
-Médecin chef de service
-
-PE – Santé jeunes
-
-Médecin adjoint agrégé resp. d’unité
-
-PE – Unité d’immuno-vaccinologie
-
-Médecin adjoint agrégé resp. d’unité
-
-PE – Allergologie
-
-Médecin adjoint agrégé
-
-PE – UM/Unité de néonatologie
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-PE – Unités d'endocrinologie et diabétologie pédia
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
 27
 28
 28
@@ -1777,14 +1786,14 @@ Médecin adj. resp. d’unité (sans privat doc.) / 7
 28
 28
 28
-28
-28
-28
-27
-27
-27
-27
 
+17.98
+17.99
+17.100
+17.101
+17.102
+17.103
+17.104
 17.105
 17.106
 17.107
@@ -1793,6 +1802,7 @@ Médecin adj. resp. d’unité (sans privat doc.) / 7
 17.110
 17.111
 17.112
+
 17.113
 17.114
 17.115
@@ -1824,13 +1834,34 @@ Médecin adj. resp. d’unité (sans privat doc.) / 7
 17.141
 17.142
 17.143
-17.144
-17.145
-17.146
-17.147
-17.148
-17.149
-17.150
+
+PE – Unité de soins intensifs
+
+Médecin adjoint agrégé resp. d’unité
+
+PE – Service SPEA staff
+
+Médecin chef de service
+
+PE – Santé jeunes
+
+Médecin adjoint agrégé resp. d’unité
+
+PE – Unité d’immuno-vaccinologie
+
+Médecin adjoint agrégé resp. d’unité
+
+PE – Allergologie
+
+Médecin adjoint agrégé
+
+PE – UM/Unité de néonatologie
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+PE – Unités d'endocrinologie et diabétologie pédia
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
 
 PE – Gestion psychiatrie enfant / adolescent
 
@@ -1988,6 +2019,57 @@ ME – Hématologie
 
 Médecin chef de service
 
+28
+28
+28
+27
+27
+27
+27
+27
+27
+27
+27
+27
+28
+28
+28
+
+28
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+27
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+
+17.144
+17.145
+
 ME – Service de médecine interne générale
 
 Médecin chef de service
@@ -1996,73 +2078,11 @@ ME – Endocrinologie
 
 Médecin chef de service
 
-ME – Unité de nutrition
-
-Médecin adjoint agrégé resp. d’unité
-
-ME – Service de pneumologie
-
-Médecin chef de service
-
-ME – Cardiologie invasive
-
-Médecin adjoint agrégé resp. d’unité
-
-ME – Unité d'onco-chirurgie
-
-Médecin adjoint agrégé resp. d’unité
-
-ME – Service d'oncologie
-
-Médecin chef de service
-
-27
-27
-27
-27
-27
-28
-28
-28
-28
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-27
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-
+17.146 ME – Unité de nutrition
+17.147
+17.148
+17.149
+17.150
 17.151
 17.152
 17.153
@@ -2095,7 +2115,6 @@ Médecin chef de service
 17.180
 17.181
 17.182
-
 17.183
 17.184
 17.185
@@ -2103,13 +2122,24 @@ Médecin chef de service
 17.187
 17.188
 17.189
-17.190
-17.191
-17.192
-17.193
-17.194
-17.195
-17.196
+
+Médecin adjoint agrégé resp. d’unité
+
+ME – Service de pneumologie
+
+Médecin chef de service
+
+ME – Cardiologie invasive
+
+Médecin adjoint agrégé resp. d’unité
+
+ME – Unité d'onco-chirurgie
+
+Médecin adjoint agrégé resp. d’unité
+
+ME – Service d'oncologie
+
+Médecin chef de service
 
 ME – Service d'immunologie et d'allergologie
 
@@ -2267,6 +2297,82 @@ PS – Unité de psychopathologie morphologique
 
 Médecin chef de service
 
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+28
+
+17.190
+17.191
+17.192
+17.193
+17.194
+17.195
+17.196
+17.197
+17.198
+17.199
+17.200
+17.201
+17.202
+17.203
+17.204
+18.
+18.1
+19.
+19.1
+20.
+20.1
+20.2
+20.3
+20.4
+20.5
+20.6
+21.
+21.1
+
 PS – Gestion psychiatrie de liaison
 
 Médecin chef de service
@@ -2294,76 +2400,6 @@ Médecin adjoint agrégé resp. d’unité
 PS – Gestion psychiatrie adulte
 
 Médecin adjoint agrégé
-
-28
-28
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-28
-
-28
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-
-17.197
-17.198
-17.199
-17.200
-17.201
-17.202
-17.203
-17.204
-18.
-18.1
-19.
-19.1
-20.
-20.1
-20.2
-20.3
-20.4
-20.5
-20.6
-21.
-21.1
 
 PS – Gestion service abus de substances
 
@@ -2397,6 +2433,13 @@ PS – Unité de psychopathologie morphologique
 
 Médecin adjoint agrégé
 
+28
+28
+28
+28
+28
+28
+28
 28
 28
 27
@@ -2523,6 +2566,8 @@ vigueur
 23.07.2008
 18.12.2008
 14.01.2009
+01.04.2009
+13.05.2009
 
 28.11.2002
 06.11.2003
@@ -2533,6 +2578,8 @@ vigueur
 01.10.2008
 01.01.2009
 01.01.2009
+25.08.2009
+21.05.2009
 
 Modifications et commentaires:
 1. n. : 13A-13F, 14/2;
@@ -2564,3 +2611,6 @@ a. : 2/2, 5/3, 5A/2, 6, tableaux
 22. n.t. : 11C
 23. n. : 8/5, 9/6, 16; n.t. : 3/2, 13A, 13C, 13F
 24. n. : 13G, annexe; n.t. : 16/1b
+25. n.t. : 13E/2
+26. n. : annexe (6.20, 7.16, 7.17, 7.18, 7.19, 10.14);
+n.t. : annexe (5.16, 6.9, 6.16, 8.15, 9.3, 9.5)
