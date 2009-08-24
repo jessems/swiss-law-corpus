@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux"
 lang: "fr"
-version: "2009-03-17"
-source: "https://www.lexfind.ch/tolv/174223/fr"
+version: "2009-08-25"
+source: "https://www.lexfind.ch/tolv/174224/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31310"
 format: "pdf"
 ---
@@ -65,7 +65,9 @@ Art. 3 Fonctions permanentes et non permanentes – Rapports de service
 l’administration ou aux établissements.
 3 Sont non permanentes les fonctions exercées par les auxiliaires et les agents spécialisés pour permettre l’accomplissement de tâches dévolues occasionnellement à l’administration
 ou aux établissements, ou le remplacement temporaire du titulaire d’une fonction permanente.
-4 Les rapports de service sont régis par des dispositions statutaires.
+4 Lorsqu’une fonction permanente est à pourvoir, une inscription est ouverte au sein de l’administration. (11)
+5 Cette inscription fait notamment l’objet d’une publication dans les quotidiens genevois selon les procédures arrêtées par le Conseil d’Etat. (11)
+6 Les rapports de service sont régis par des dispositions statutaires. (11)
 Art. 4 Catégories
 1 Le personnel de la fonction publique se compose de fonctionnaires, d’employés, d’auxiliaires, d’agents spécialisés et de personnel en formation.
 2 Le Conseil d’Etat ou le conseil d’administration précise les caractéristiques de chaque catégorie; il peut leur donner des dénominations particulières.
@@ -87,9 +89,9 @@ Art. 9 Personnel en formation
 2 Est un stagiaire le membre du personnel engagé en cette qualité pour, notamment, acquérir ou compléter une formation professionnelle.
 Art. 9A (4) Secret de fonction
 1 Les membres du personnel de la fonction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la
+
 mesure où la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
 2 L’obligation de garder le secret subsiste après la cessation des rapports de service.
-
 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
 4 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé.
 5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est :
@@ -171,7 +173,6 @@ Art. 20 Délais de résiliation
 5 Les cas de résiliation des rapports de service avec effet immédiat sont réservés. (9)
 
 Section 2 Fonctionnaires et employés
-
 Art. 21(9) Résiliation
 1 Pendant le temps d'essai et la période probatoire, chacune des parties peut mettre fin aux rapports de service; le membre du personnel n'ayant pas qualité de fonctionnaire est
 entendu par l'autorité compétente; il peut demander que le motif de résiliation lui soit communiqué.
@@ -250,8 +251,8 @@ Art. 31 Recours contre une décision de résiliation des rapports de service
 2 Si le tribunal retient que la résiliation des rapports de service est contraire au droit, il peut proposer à l’autorité compétente la réintégration.
 3 En cas de décision négative de l'autorité compétente, le tribunal fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à
 l'exclusion de tout autre élément de rémunération; concernant un employé, l'indemnité ne peut être supérieure à 6 mois. (9)
-Art. 31A(1) Recours en matière de certificat de travail
 
+Art. 31A(1) Recours en matière de certificat de travail
 Tout membre du personnel peut recourir au Tribunal administratif contre les décisions relatives à un certificat de travail le concernant.
 Art. 32 Procédure
 1 Le recours au Tribunal administratif contre une sanction disciplinaire doit être exercé par une requête écrite, motivée sommairement et accompagnée des pièces justificatives
@@ -318,8 +319,10 @@ Entrée en vigueur
 31.05.2007
 
 13.06.2008
+25.06.2009
 
 17.03.2009
+25.08.2009
 
 Modifications :
 1. n. : 31A
@@ -333,3 +336,4 @@ Modifications :
 9. n. : 17/4, 17/5, (d. : 20/4 >> 20/5) 20/4, 27/7, 33/2;
 n.t. : 2B, 11, 12/3, 15, 16, 17/2, 17/3, 21, 22, 23, section 1 du chap. III du titre III, 27/2, 27/4, 27/5, 28/4 phr. 2, 30, 31/3
 10. n.t. : 1/4b
+11. n. : (d. : 3/4 >> 3/6) 3/4-5
