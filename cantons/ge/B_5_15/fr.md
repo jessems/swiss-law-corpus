@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/175935/fr"
+version: "2009-08-25"
+source: "https://www.lexfind.ch/tolv/175937/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31466"
 format: "pdf"
 ---
@@ -36,6 +36,12 @@ Chapitre I Détermination
 Art. 2 (29) Echelle des traitements
 1 Les traitements annuels, 13 e salaire inclus, sont déterminés selon l'échelle suivante, état au 31 décembre 2007 :
 Classe
+Pos.
+1 à 3 et
+Augmentations 12 à 22
+annuelles
+Pos.
+4 à 11
 
 4
 
@@ -45,12 +51,6 @@ Classe
 
 7
 
-Pos.
-Augmentations
-1 à 3 et
-annuelles
-12 à 22
-
 564
 
 562
@@ -58,9 +58,6 @@ annuelles
 566
 
 591
-
-Pos.
-4 à 11
 
 1'493 1'490 1'498 1'565
 
@@ -173,12 +170,6 @@ Classe
 
 14
 
-Pos.
-Augmentations
-1 à 3 et
-annuelles
-12 à 22
-
 618
 
 633
@@ -193,10 +184,16 @@ annuelles
 
 788
 
-1'636 1'676 1'751 1'830 1'912 1'998
+1'636 1'676 1'751 1'830 1'912
+
+1'998
 
 2'088
 
+Pos.
+1 à 3 et
+Augmentations 12 à 22
+annuelles
 Pos.
 4 à 11
 Position
@@ -293,6 +290,12 @@ Position
 82'241 85'494 89'330 93'354 97'552 101'934 106'523
 
 Classe
+Pos.
+1 à 3 et
+Augmentations 12 à 22
+annuelles
+Pos.
+4 à 11
 
 15
 
@@ -308,12 +311,6 @@ Classe
 
 21
 
-Pos.
-Augmentations
-1 à 3 et
-annuelles
-12 à 22
-
 824
 
 861
@@ -328,8 +325,7 @@ annuelles
 
 1'073
 
-Pos.
-4 à 11
+2'182
 
 2'280
 
@@ -342,8 +338,6 @@ Pos.
 2'719
 
 2'842
-
-2'182
 
 Position
 0
@@ -439,6 +433,12 @@ Position
 111'325 116'331 121'573 127'035 132'746 138'731 144'976
 
 Classe
+Pos.
+1 à 3 et
+Augmentations 12 à 22
+annuelles
+Pos.
+4 à 11
 
 22
 
@@ -452,12 +452,6 @@ Classe
 
 27
 
-Pos.
-Augmentations
-1 à 3 et
-annuelles
-12 à 22
-
 1'121
 
 1'171
@@ -470,8 +464,7 @@ annuelles
 
 1'397
 
-Pos.
-4 à 11
+2'970
 
 3'103
 
@@ -482,8 +475,6 @@ Pos.
 3'541
 
 3'701
-
-2'970
 
 Position
 0
@@ -579,6 +570,12 @@ Position
 151'496 158'303 165'433 172'878 180'658 188'791
 
 Classe
+Pos.
+1 à 3 et
+Augmentations 12 à 22
+annuelles
+Pos.
+4 à 11
 
 28
 
@@ -592,12 +589,6 @@ Classe
 
 33
 
-Pos.
-Augmentations
-1 à 3 et
-annuelles
-12 à 22
-
 1'460
 
 1'525
@@ -610,8 +601,7 @@ annuelles
 
 1'819
 
-Pos.
-4 à 11
+3'867
 
 4'041
 
@@ -622,8 +612,6 @@ Pos.
 4'611
 
 4'819
-
-3'867
 
 Position
 0
@@ -874,10 +862,10 @@ Art. 20(2) Gratification pour années de service
 1 Les membres du personnel reçoivent, après 25 ans de service, une gratification de 2 000 F. Une nouvelle gratification de 2 000 F leur est versée après 30 ans de service. (13)
 2 Les années de service sont comptées conformément aux dispositions de l’article 17.
 3 Au 1 er janvier 1990, tous les membres du personnel qui ont plus de 25 ans de service reçoivent une gratification de 2 000 F. (13)
-Art. 21(2) Allocation à la naissance
+Art. 21(30) Allocation à la naissance
 
-Les membres du personnel reçoivent une allocation de 300 F lors de la naissance de chacun de leurs enfants, sans préjudice des prestations prévues par la loi cantonale sur les
-allocations familiales.
+Les membres du personnel reçoivent une allocation de 500 F lors de la naissance ou de l’adoption de chacun de leurs enfants, sans préjudice des prestations prévues par la loi sur les
+allocations familiales, du 1er mars 1996.
 Art. 22(26) Prestations aux survivants
 Lors du décès de membres du personnel, leur conjoint ou partenaire enregistré survivant, leurs enfants mineurs ou, à défaut, toute personne qui constituait pour eux une charge légale
 complète de famille, reçoivent une allocation globale égale à 3 mois du dernier traitement du défunt, en sus de celui du mois courant.
@@ -1049,6 +1037,10 @@ des établissements hospitaliers
 
 01.01.2009
 
+25.06.2009
+
+25.08.2009
+
 Modifications :
 1. n. : (d. : chap. IV (15-18) >> chap. V (28-31) ) chap. IV (15-27), 32;
 n.t. : 1/1-2
@@ -1091,3 +1083,4 @@ a. : chap. I du titre V, 38, chap. II du titre V, 40, chap. III du titre V, 41, 
 29. n. : 23A, 44/5, 46;
 n.t. : 1/1, 2, 10/2, 14/3, 14/4, 14/5, chap. II du titre III, 16, 18, 24/1;
 a. : 17/4, 19
+30. n.t. : 21
