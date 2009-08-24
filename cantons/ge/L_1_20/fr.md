@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 20"
 title: "Loi sur la gestion des déchets"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/172106/fr"
+version: "2009-08-25"
+source: "https://www.lexfind.ch/tolv/172107/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31108"
 format: "pdf"
 ---
@@ -348,7 +348,7 @@ le libère des conséquences civiles, pénales et administratives des infraction
 Section 2 Sanctions
 
 Art. 43 Amendes
-1 Est passible d’une amende administrative de 100 F à 60 000 F tout contrevenant :
+1 Est passible d’une amende administrative de 200 F à 400 000 F tout contrevenant : (7)
 a) à la présente loi;
 b) aux règlements et arrêtés édictés en vertu de la présente loi;
 c) aux ordres donnés par l’autorité compétente dans les limites de la présente loi et des règlements et arrêtés édictés en vertu de celle-ci.
@@ -448,8 +448,10 @@ Entrée en vigueur
 01.01.2008
 
 18.09.2008
+25.06.2009
 
 01.01.2009
+25.08.2009
 
 Modifications :
 1. n.t. : 49-51
@@ -460,3 +462,4 @@ Modifications :
 n.t. : 32A, 32B/2a, 32D/2, 32D/3;
 a. : 32F, 32H
 6. n.t. : 50
+7. n.t. : 43/1 phr. 1
