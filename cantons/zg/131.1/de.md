@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "131.1"
 title: "Gesetz über die Wahlen und Abstimmungen"
 lang: "de"
-version: "2006-12-16"
-source: "https://www.lexfind.ch/tolv/111611/de"
+version: "2009-08-27"
+source: "https://www.lexfind.ch/tolv/111614/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20756"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ GS 28, 883
 BGS 111.1
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 4. 2010 – 10
 
 131.1
 B. Stimmrecht; politischer Wohnsitz
@@ -129,7 +129,7 @@ Das Stimmmaterial besteht aus dem Stimmrechtsausweis, der Abstimmungsvorlage mit
 Kuvert zugestellt, das als Rücksendekuvert für die briefliche Stimmabgabe
 verwendet werden kann.
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 4. 2010 – 10
 
 131.1
 2
@@ -211,7 +211,7 @@ vorliegt, werden ausgesondert und fallen für den Urnengang ausser Betracht.
 Am Abstimmungssonntag öffnet das Stimmbüro die Stimmzettelkuverts
 unter Wahrung des Stimmgeheimnisses und stempelt die Wahl- und Stimmzettel auf der Rückseite ab.
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 4. 2010 – 10
 
 131.1
 4
@@ -237,8 +237,7 @@ jegliche Beeinflussung zu unterlassen und unterliegt der Geheimhaltungspflicht.
 § 17
 Elektronische Stimmabgabe
 1
-Der Regierungsrat kann örtlich, zeitlich oder sachlich begrenzte Versuche zur elektronischen Stimmabgabe bewilligen, wenn die technischen,
-sicherheitstechnischen und organisatorischen Voraussetzungen erfüllt sind.
+Der Regierungsrat kann örtlich, zeitlich oder sachlich begrenzte Versuche zur elektronischen Stimmabgabe bewilligen, wenn die technischen, sicherheitstechnischen und organisatorischen Voraussetzungen erfüllt sind.
 2
 Die Kontrolle der Stimmberechtigung, das Stimmgeheimnis und die Erfassung aller Stimmen müssen gewährleistet und Missbräuche ausgeschlossen bleiben.
 3
@@ -292,7 +291,7 @@ Feststellung und Mitteilung der Ergebnisse
 Bei eidgenössischen und kantonalen Wahlen und Abstimmungen stellt
 die Staatskanzlei das Ergebnis fest, bei Gemeindeabstimmungen und -wahlen
 7
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 4. 2010 – 10
 
 131.1
 sowie bei Kantonsrats- und Friedensrichterwahlen das kommunale Stimmbüro.
@@ -339,16 +338,15 @@ Den Stimmberechtigten können zur selben Sache Varianten unterbreitet
 werden. Es sind höchstens zwei Varianten zulässig.
 2
 Paragraph 27 ist sinngemäss anwendbar.
-
 3. Abschnitt
 
 Wahlen
 A. Kantonale Wahlen
 1. Gemeinsame Bestimmungen
-§ 29
+§ 291)
 Ausschreibung
-Sämtliche Wahlen sind von der Staatskanzlei acht Wochen vor dem Wahltag im Amtsblatt auszuschreiben, unter Angabe des Termins für allfällige
-Ergänzungswahlen.
+Sämtliche Wahlen sind von der Staatskanzlei zehn Wochen vor dem Wahltag unter Angabe des Termins für allfällige Ergänzungswahlen und zweite
+Wahlgänge im Majorzverfahren im Amtsblatt auszuschreiben.
 § 30
 Termin der Gesamterneuerungswahlen
 1
@@ -357,28 +355,32 @@ des Kantonsrates finden jeweils am ersten Oktobersonntag, diejenigen der
 richterlichen Behörden am letzten Sonntag im Juni, diejenigen der Mitglieder
 des Ständerates gleichzeitig mit den Nationalratswahlen statt.
 2
-Ergänzungswahlen finden am sechsten Sonntag nach der Hauptwahl
-statt.
+Ergänzungswahlen finden am sechsten Sonntag nach der Hauptwahl statt.
 3
 Der Regierungsrat kann die Wahltermine verschieben, wenn besondere
 Verhältnisse es nahe legen.
 4
 Die Amtsdauer der Mitglieder des Ständerates beginnt mit Beginn der
 Wintersession des Ständerates.
+1)
+
+Fassung gemäss Änderung vom 27. Aug. 2009 (GS 30, 457); in Kraft am ………
+
 9
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 4. 2010 – 10
 
 131.1
 § 31
 Wahlvorschläge
 a) Einreichung; Wahlanmeldeschluss
 1
-Die Wahlvorschläge sind bis zum sechstletzten Montag vor dem Wahltag, 17.00 Uhr, einzureichen, und zwar
+Die Wahlvorschläge sind bis zum achtletzten Montag vor dem Wahltag,
+17.00 Uhr, einzureichen, und zwar1)
 a) für die Wahlen der Mitglieder des Ständerates, des Regierungsrates, des
 Verwaltungs-, Ober-, Kantons- und Strafgerichtes der Staatskanzlei;
 b) für die Mitglieder des Kantonsrates der Gemeindekanzlei.
 2
-Ist der sechstletzte Montag ein gesetzlicher Feiertag, so sind die Wahlvorschläge bis um 12.00 Uhr des darauffolgenden Dienstags einzureichen.
+Ist der achtletzte Montag ein gesetzlicher Feiertag, so sind die Wahlvorschläge bis 17.00 Uhr des darauffolgenden Dienstags einzureichen.1)
 3
 Die Gemeindekanzlei gibt der Staatskanzlei von den eingereichten
 Wahlvorschlägen für die Kantonsratswahlen umgehend Kenntnis.
@@ -404,14 +406,19 @@ zurückgezogen werden.
 Die erstunterzeichnende Person gilt als Vertreterin des betreffenden
 Wahlvorschlages, sofern nicht ausdrücklich etwas anderes festgelegt wurde.
 Wer den Wahlvorschlag vertritt, ist berechtigt und verpflichtet, die zur Beseitigung von Mängeln erforderlichen Erklärungen rechtsverbindlich abzugeben.
-3
-Hat jemand mehr als einen Wahlvorschlag unterzeichnet, sind alle seine
-Unterschriften ungültig. Das ist den Vertreterinnen oder Vertretern des Wahlvorschlages mitzuteilen, damit allenfalls Ersatzunterschriften beigebracht
+1)
+
+Fassung gemäss Änderung vom 27. Aug. 2009 (GS 30, 457); in Kraft am ………
+
 10
 
 131.1
+3
+Hat jemand mehr als einen Wahlvorschlag unterzeichnet, sind alle seine
+Unterschriften ungültig. Das ist den Vertreterinnen oder Vertretern des Wahlvorschlages mitzuteilen, damit allenfalls Ersatzunterschriften beigebracht
 werden können. Diese sind bis am Mittwoch nach dem Wahlanmeldeschluss,
 17.00 Uhr, einzureichen.
+
 § 34
 Mehrfach Vorgeschlagene
 1
@@ -447,13 +454,14 @@ wenn seit der Einreichung Vorgeschlagene gestorben sind oder die Wahlfähigkeit 
 3
 Die für den Ersatz Vorgeschlagenen müssen schriftlich bestätigen, dass
 sie den Wahlvorschlag annehmen. Fehlt diese Bestätigung, wird der Ersatzvorschlag gestrichen.
+11
+2. A. – 1. 4. 2010 – 10
+
+131.1
 4
 Verlangt die Vertreterin oder der Vertreter des Wahlvorschlages nichts
 anderes, werden die Ersatzvorschläge am Ende des Wahlvorschlages angereiht.
-11
-2. A. – 1. 1. 2007 – 0
 
-131.1
 § 37
 Listen
 1
@@ -461,25 +469,13 @@ Die bereinigten Wahlvorschläge heissen Listen.
 2
 Die Listen werden in alphabetischer Reihenfolge nach den Anfangsbuchstaben der Titel aufgeführt.
 3
-Die Listen werden mit den Bezeichnungen und dem Hinweis auf
-Listenverbindungen (§ 38) im Amtsblatt veröffentlicht.
-§ 38
-Verbundene Listen
-1
-Zwei oder mehr Listen können bis zum Ende der Bereinigungsfrist (§ 36
-Abs. 1) durch übereinstimmende Erklärung ihrer Vertretungen miteinander
-verbunden werden.
-2
-Erklärungen über Listenverbindungen können nicht widerrufen werden.
-3
-Listenverbindungen sind auf den Wahlzetteln mit Vordruck zu vermerken.
-4
-Unterlistenverbindungen sind nicht zulässig.
+Die Listen werden mit den Bezeichnungen im Amtsblatt veröffentlicht.1)
+§ 382)
 § 39
 Erstellung und Zustellung der Wahlzettel
 1
-Für sämtliche Listen werden Wahlzettel erstellt, auf denen die Listenbezeichnung, allenfalls Listenverbindung, und Kandidatenangaben (mindestens
-Familien- und Vornamen, Jahrgang und Wohnadresse) vorgedruckt sind, sowie Wahlzettel ohne Vordruck.
+Für sämtliche Listen werden Wahlzettel erstellt, auf denen die Listenbezeichnung und Kandidatenangaben (mindestens Familien- und Vornamen,
+Jahrgang und Wohnadresse) vorgedruckt sind, sowie Wahlzettel ohne Vordruck.1)
 2
 Den Stimmberechtigten wird ein vollständiger Satz aller Wahlzettel ihres Wahlkreises zugestellt.
 § 40
@@ -496,6 +492,12 @@ Unvereinbarkeit
 1
 Werden Personen gewählt, die nach § 20 der Kantonsverfassung nicht
 gleichzeitig Mitglieder derselben Behörde sein dürfen, und tritt niemand von
+1)
+2)
+
+Fassung gemäss Änderung vom 27. Aug. 2009 (GS 30, 457); in Kraft am ………
+Aufgehoben durch Änderung vom 27. Aug. 2009 (GS 30, 457); in Kraft am ………
+
 12
 
 131.1
@@ -541,7 +543,7 @@ Bereinigung der veränderten Wahlzettel
 1
 Die veränderten Wahlzettel sind inhaltlich zu bereinigen.
 13
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 4. 2010 – 10
 
 131.1
 Zu diesem Zwecke sind zu streichen:
@@ -559,12 +561,11 @@ protokolliert:
 a) die Zahl der Wahlberechtigten und der Wählenden;
 b) die Zahl der gültigen, ungültigen und leeren Wahlzettel.
 2
-Aus der Zahl der gültigen Wahlzettel werden festgestellt:
+Aus der Zahl der gültigen Wahlzettel werden festgestellt:1)
 a) die Zahl der Stimmen, welche die einzelnen Kandidatinnen und Kandidaten jeder Liste erhalten haben (Kandidatenstimmen);
 b) die Zahl der Zusatzstimmen jeder Liste (§ 43);
 c) die Summe der Kandidaten- und Zusatzstimmen jeder Partei (Parteistimmen);
-d) für die verbundenen Listen die Gesamtzahl der auf die Listengruppe entfallenden Stimmen;
-e) die Zahl der leeren Stimmen.
+d) die Zahl der leeren Stimmen.
 § 46
 Erste Verteilung der Mandate
 1
@@ -579,6 +580,10 @@ Weitere Verteilungen
 Sind noch nicht alle Mandate verteilt, so werden die verbliebenen Mandate einzeln und nacheinander nach folgenden Regeln zugeteilt:
 a) Die Stimmenzahl jeder Liste wird durch die um eins vergrösserte Anzahl
 der ihr bereits zugeteilten Mandate geteilt;
+1)
+
+Fassung gemäss Änderung vom 27. Aug. 2009 (GS 30, 457); in Kraft am ………
+
 14
 
 131.1
@@ -595,14 +600,7 @@ f) Sind auch diese Stimmenzahlen gleich, entscheidet das Los.
 2
 Dieses Vorgehen wird solange wiederholt, bis alle Mandate zugeteilt
 sind.
-§ 48
-Verteilung der Mandate auf verbundene Listen
-1
-Jede Gruppe miteinander verbundener Listen wird bei der Verteilung der
-Mandate zunächst wie eine einzige Liste behandelt.
-2
-Anschliessend werden die Mandate auf die einzelnen Listen der Gruppe
-nach den §§ 46 und 47 verteilt.
+§ 481)
 § 49
 Ermittlung der Gewählten
 1
@@ -621,15 +619,18 @@ statt (§ 52).
 Nachrücken
 Lehnt jemand die Wahl ab oder wird während der Amtsperiode ein Sitz
 frei, so erklärt der Gemeinderat bei Kantonsratswahlen und der Regierungsrat bei Regierungsratswahlen die erste Ersatzkandidatin oder den ersten Ersatzkandidaten für gewählt. Der Beschluss ist im Amtsblatt zu publizieren.
+1)
+
+Aufgehoben durch Änderung vom 27. Aug. 2009 (GS 30, 457); in Kraft am ………
+
 15
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 4. 2010 – 10
 
 131.1
 § 52
 Ergänzungswahl
 1
-Kann ein Sitz nicht durch Nachrücken besetzt werden, ordnet der Regierungsrat eine Ergänzungswahl an. Sofern weniger als drei Mitglieder der
-Behörde zu wählen sind, kommt das Majorzverfahren (§§ 53 ff.) zur Anwendung.
+Kann ein Sitz nicht durch Nachrücken besetzt werden, ordnet der Regierungsrat eine Ergänzungswahl an. Sofern weniger als drei Mitglieder der Behörde zu wählen sind, kommt das Majorzverfahren (§§ 53 ff.) zur Anwendung.
 2
 Kandidatinnen und Kandidaten, die im Hauptwahlgang zugunsten einer
 Mitkandidatin oder eines Mitkandidaten zurückgetreten sind, dürfen für die
@@ -637,8 +638,8 @@ betreffende Amtsdauer nicht mehr vorgeschlagen werden.
 3
 Ergänzungswahlen sind in der Regel innert drei Monaten seit Freiwerden des Sitzes durchzuführen.
 4
-Die Wahlvorschläge für Ergänzungswahlen sind bis zum fünftletzten
-Montag vor dem Wahltag, 17.00 Uhr, einzureichen.
+Die Wahlvorschläge für Ergänzungswahlen sind bis zum achtletzten
+Montag vor dem Wahltag, 17.00 Uhr, einzureichen.1)
 5
 Keine Ergänzungswahl wird durchgeführt, wenn im betreffenden Jahr
 Gesamterneuerungswahlen stattfinden und die Vakanz bis zum Ende der laufenden Amtsperiode nicht mehr als sechs Monate beträgt.
@@ -663,6 +664,10 @@ Kandidaten erhalten haben (Kandidatenstimmen).
 Ermittlung der Gewählten; absolutes Mehr
 1
 Gewählt ist, wer das absolute Mehr und die höchsten Stimmenzahlen erreicht hat. Bei Stimmengleichheit entscheidet das Los.
+1)
+
+Fassung gemäss Änderung vom 27. Aug. 2009 (GS 30, 457); in Kraft am ………
+
 16
 
 131.1
@@ -678,8 +683,8 @@ ein zweiter Wahlgang statt.
 2
 Der Regierungsrat setzt den Wahltag fest.
 3
-Wahlvorschläge sind bis zum fünftletzten Montag vor dem Wahltag,
-17.00 Uhr, einzureichen. Es können auch neue Kandidatinnen oder Kandidaten vorgeschlagen werden.
+Wahlvorschläge sind bis zum achtletzten Montag vor dem Wahltag,
+17.00 Uhr, einzureichen. Es können auch neue Kandidatinnen oder Kandidaten vorgeschlagen werden.1)
 4
 Beim zweiten Wahlgang entscheidet das relative Mehr. In der Reihenfolge der erhaltenen Stimmen sind so viele Kandidatinnen oder Kandidaten
 für gewählt zu erklären, als noch Mandate zu besetzen sind. Bei Stimmengleichheit entscheidet das Los.
@@ -702,8 +707,12 @@ Der Kantonsrat stellt die Gültigkeit der Kantonsrats-, Regierungsrats-,
 Ständerats- und Richterwahlen fest.
 2
 Ratsmitglieder, deren Wahl bestritten ist, treten in den Ausstand.
+1)
+
+Fassung gemäss Änderung vom 27. Aug. 2009 (GS 30, 457); in Kraft am ………
+
 17
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 4. 2010 – 10
 
 131.1
 B. Gemeindewahlen
@@ -716,15 +725,16 @@ Gesamterneuerungswahlen
 Die Gesamterneuerungswahlen finden in den Einwohner-, Bürger- und
 Korporationsgemeinden sowie in den Kirchgemeinden am ersten Oktobersonntag statt.
 2
-Ergänzungswahlen finden am sechsten Sonntag nach der Hauptwahl
-statt.
+Ergänzungswahlen finden am achten Sonntag nach der Hauptwahl statt.
+Wahlvorschläge sind bis zum siebtletzten Montag vor dem Wahltag, 17.00
+Uhr, einzureichen.1)
 3
 Der Regierungsrat kann die Wahltermine verschieben, wenn besondere
 Verhältnisse es nahe legen.
 § 61
 Ausschreibung
-Die Staatskanzlei schreibt sämtliche Wahlen acht Wochen vor dem Wahltag im Amtsblatt aus. Gleichzeitig ist der Termin für allfällige Nachwahlen
-anzugeben.
+Die Staatskanzlei schreibt sämtliche Wahlen zehn Wochen vor dem Wahltag im Amtsblatt aus. Gleichzeitig ist der Termin für allfällige Nachwahlen
+anzugeben.1)
 § 62
 Ergänzungswahlen
 1
@@ -738,14 +748,18 @@ Wahl des Präsidiums
 Mit den Wahlvorschlägen kann gleichzeitig angegeben werden, wer als
 Präsidentin oder Präsident der betreffenden Behörde vorgeschlagen wird.
 2
-Zur Präsidentin oder zum Präsidenten einer Behörde kann nur gewählt
-werden, wer auch als Mitglied gewählt wird oder dieser Behörde bereits angehört.
-3
-Wird jemand zwar als Präsidentin oder Präsident, nicht aber als Mitglied
-der Behörde gewählt, so findet eine Ergänzungswahl statt.
+Zur Präsidentin oder zum Präsidenten einer Behörde kann nur gewählt werden, wer auch als Mitglied gewählt wird oder dieser Behörde bereits angehört.
+1)
+
+Fassung gemäss Änderung vom 27. Aug. 2009 (GS 30, 457); in Kraft am ………
+
 18
 
 131.1
+3
+Wird jemand zwar als Präsidentin oder Präsident, nicht aber als Mitglied
+der Behörde gewählt, so findet eine Ergänzungswahl statt.
+
 C. Nationalratswahlen
 § 64
 Zuständige Behörde
@@ -771,7 +785,6 @@ Wahlanmeldeschluss
 Wahlanmeldeschluss gemäss Art. 21 BPR ist der achtletzte Montag vor
 dem ordentlichen Wahltag. Die Wahlvorschläge müssen spätestens an diesem
 Tag um 17.00 Uhr bei der Staatskanzlei eintreffen.
-
 4. Abschnitt
 
 Strafbestimmungen
@@ -781,13 +794,12 @@ Strafbestimmung
 Mit Busse wird bestraft, wer
 a) als Mitglied des Stimmbüros seinen Pflichten vorsätzlich zuwiderhandelt;
 b) im Abstimmungslokal oder in dessen Umgebung Ruhe und Ordnung stört.
-
 1)
 
 SR 161.1
 
 19
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 4. 2010 – 10
 
 131.1
 Versuch und Gehilfenschaft sind strafbar.
@@ -855,4 +867,4 @@ Inkrafttreten am 16. Dez. 2006
 2)
 
 21
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 4. 2010 – 10
