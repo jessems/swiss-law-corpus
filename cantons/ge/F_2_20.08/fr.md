@@ -1,19 +1,19 @@
 ---
 jurisdiction: "GE"
 number: "F 2 20.08"
-title: "Règlement relatif à la délivrance de renseignements et de documents, ainsi qu’à la perception de diverses taxes, par l’office cantonal de la population"
+title: "Règlement relatif à la délivrance de renseignements et de documents, ainsi qu'à la perception de diverses taxes, par l'office cantonal de la population et les communes"
 lang: "fr"
-version: "2008-02-14"
-source: "https://www.lexfind.ch/tolv/169628/fr"
+version: "2009-08-27"
+source: "https://www.lexfind.ch/tolv/169629/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30871"
 format: "pdf"
 ---
 
 Règlement relatif à la délivrance de
-renseignements et de documents, ainsi qu’à la
-perception de diverses taxes, par l’office cantonal
-de la population (12)
-(RDROCP)
+renseignements et de documents, ainsi qu'à la
+perception de diverses taxes, par l'office cantonal
+de la population et les communes(20)
+(RDROCPC)
 
 F 2 20.08
 
@@ -27,37 +27,48 @@ vu l'ordonnance du Conseil fédéral sur les émoluments perçus en application 
 arrête :
 
 Chapitre I Dispositions générales
-Art. 1 (5) Renseignements
-1 L’office cantonal de la population est autorisé à fournir au public, contre paiement d’une taxe, des renseignements sur le nom, le prénom, la date et le lieu de naissance, la profession,
-le canton ou la commune d’origine (Suisses) et l’adresse actuelle sur le territoire genevois de toute personne enregistrée; est exceptée la communication des nom et prénom d’une
-personne selon une adresse indiquée.(12)
-2 L’office cantonal de la population est autorisé à fournir au bailleur, contre paiement d’une taxe et sur présentation du bail, l’adresse et l’état civil du preneur, ainsi que les nom, prénom
-et adresse de son conjoint.(12)
-3 L’office cantonal de la population est autorisé à fournir aux services de l’Etat et de la Confédération, aux communes et aux établissements de droit public, ainsi qu'au conseil de
-surveillance du marché de l'emploi et de ses groupes de travail, les renseignements nécessaires à l'accomplissement de leurs tâches. L’étendue de ces renseignements est fixée par
-directive du département des institutions.(17)
-4 Le département des institutions peut, dans certains cas, autoriser la communication d'informations en dérogation au présent règlement. (19)
-5 L’office cantonal de la population peut fournir aux particuliers, sur leur état personnel, d’autres renseignements et délivrer des attestations. (12)
+Art. 1 (20) Renseignements
+1 L'office cantonal de la population (ci-après : l’office) est autorisé à fournir au public, contre paiement d'une taxe, des renseignements sur le nom, le prénom, la date et le lieu de
+naissance, le canton ou la commune d'origine (Suisses) et l'adresse actuelle sur le territoire genevois de toute personne enregistrée. La communication des nom et prénom d'une
+personne selon une adresse indiquée n'est pas autorisée.
+2 L'office est autorisé à fournir au bailleur, contre paiement d'une taxe et sur présentation du contrat de bail, l'adresse et l'état civil du locataire, ainsi que les nom, prénom et adresse de
+son conjoint.
+3 L'office est autorisé à fournir au sous-bailleur, contre paiement d'une taxe et sur présentation du contrat de bail principal et du contrat de sous-location, l'adresse et l'état civil du souslocataire, ainsi que les nom, prénom et adresse de son conjoint.
+4 L'office est autorisé à fournir aux services de l'Etat, des autres cantons et de la Confédération, aux communes et aux établissements de droit public, ainsi qu'au conseil de surveillance
+du marché de l'emploi et à ses groupes de travail, les renseignements nécessaires à l'accomplissement de leurs tâches.
+5 Le département des institutions peut, sur demande dûment motivée et contre paiement d'une taxe, autoriser la communication d'informations au public en dérogation au présent
+règlement.
+6 L’office peut fournir aux particuliers, contre paiement d'une taxe, sur leur état personnel, d’autres renseignements et délivrer des attestations. Il ne peut attester que des séjours
+légaux.
+Renseignements sur une personne décédée
+
+7 L'office peut fournir des renseignements et délivrer des attestations aux descendants et aux ascendants en ligne directe d'une personne décédée, si un intérêt privé prépondérant le
+justifie.
+Adresse non communicable
+
+8 Les particuliers qui se prévalent d'un juste motif peuvent demander à l'office que leur adresse ne soit pas communiquée au public.
+9 La durée de la mesure prévue à l'alinéa 8 est de 2 ans. Passé ce délai, l’interdiction sera automatiquement levée. Toute demande de renouvellement doit parvenir à l'office, avec toute
+pièce utile démontrant l'actualité du juste motif, un mois avant l'échéance.
+10 L’interdiction de divulguer l’adresse n’est pas opposable aux autorités administratives et judiciaires. Elle n'est pas non plus opposable à une personne physique ou morale qui
+démontre qu'elle doit faire valoir ses droits en justice.
+11 En cas de danger imminent, l’office est autorisé à instaurer sans instruction préalable la mesure prévue à l’alinéa 8. Le bénéficiaire doit cependant démontrer, dans le mois qui suit,
+que l’interdiction de divulguer son adresse est justifiée.
 Art. 1A (5) Protection
 Les renseignements obtenus sont soumis aux dispositions relatives aux informations traitées automatiquement par ordinateur et à la protection de la personnalité.
-Art. 2 (12) Responsabilité
-Les renseignements sont fournis sur la base des données enregistrées à l’office cantonal de la population. Ils ne comportent aucune responsabilité pour l’Etat, notamment dans le cas
-où ils ne se trouvent pas conformes à la réalité.
-Art. 3 Compétences
-1 L’office cantonal de la population est chargé de percevoir les taxes afférentes au séjour et à l’établissement des Confédérés et des étrangers. (12)
-2 Il peut toutefois, avec l’accord des départements intéressés, déléguer tout ou partie de cette compétence à un autre service de l’administration.
+Art. 2 (20) Responsabilité
+Les renseignements sont fournis sur la base des données enregistrées à l'office. Ils ne comportent aucune responsabilité pour l'Etat, notamment dans le cas où ils ne se trouvent pas
+conformes à la réalité.
+Art. 3 (20) Compétences
+1 L'office et les communes sont chargés de percevoir les taxes afférentes au séjour et au domicile des Confédérés.
+2 L’office peut toutefois, avec l'accord des départements intéressés, déléguer tout ou partie de cette compétence à un autre service de l'administration cantonale ou communale.
 
 Chapitre II Taxes
 Art. 4 (18) Taxes générales
-L’office cantonal de la population est autorisé à percevoir les taxes suivantes :
-a) pour une recherche d’adresse ou de renseignements concernant la nationalité ou le lieu de naissance d’une personne
-(trouvée ou pas)
+1 Les taxes suivantes sont perçues : (20)
+a) pour une recherche d’adresse ou de renseignements au sens de l’article 1 (personne trouvée ou non) 10 F(20)
+b) pour la délivrance d'une attestation
 
-10 F
-
-b) pour une attestation de résidence ou de départ
-
-25 F
+25 F(20)
 
 c) pour une opération nécessitée par la négligence de l’intéressé :
 1° rappel par courrier simple
@@ -77,33 +88,28 @@ d) supplément pour une opération effectuée en urgence :
 
 125 F
 
-2 Les taxes sont dues même en cas de refus ou de retrait de la demande.
-3 Les frais d’acheminement postal sont à la charge du destinataire, sauf en cas d’envoi par lettre standard au tarif de base du courrier B (gratuit).
-Art. 5 (18) Taxes pour les Confédérés
-L'office cantonal de la population est autorisé à percevoir les taxes suivantes :
-a) pour la délivrance d’une attestation d’établissement (la taxe n’est pas perçue lors d’une naissance, de la majorité ou d’un
-changement d’adresse)
+2 Les taxes prélevées pour les décisions rendues et les prestations d'une étendue extraordinaire ou présentant des difficultés particulières, peuvent être majorées jusqu'à concurrence
+de 50% du montant de base. (20)
+3 Les taxes sont perçues d'avance. Elles sont dues même en cas de refus ou de retrait de la demande. Sur demande dûment motivée, la direction de l'office peut accorder l'exonération
+ou la réduction des taxes. (20)
+4 Les frais d’acheminement postal sont à la charge du destinataire, sauf en cas d’envoi par lettre standard au tarif de base du courrier B (gratuit). (20)
+Art. 5 (20) Taxes pour les Confédérés
+L'autorité communale du lieu de résidence ou l'office sont autorisés à percevoir les taxes suivantes :
+a) pour la délivrance d'un certificat de domicile (la taxe n'est pas perçue lors d'une naissance ou d'un changement d'adresse)
 
 50 F
 
-b) pour la délivrance d’une attestation de séjour, par personne
-
-50 F
-
-c) pour un changement d’état civil impliquant un changement de nom
-
-50 F
-
-d) pour une déclaration destinée à légitimer le séjour hors du canton (déclaration de domicile)
+b) pour la délivrance d'un certificat de séjour ou professionnel, (la taxe n'est pas perçue lors d'une naissance ou d'un changement d'adresse) 50 F
+c) pour une déclaration destinée à légitimer le séjour hors du canton (déclaration de domicile)
 
 25 F
 
-e) pour l’établissement d’un duplicata des attestations mentionnées aux lettres a et b
+d) pour l'établissement d'un duplicata des certificats mentionnés aux lettres a et b
 
 50 F
 
 Art. 6 (19) Taxes pour étrangers prévues par le droit fédéral
-1 L’office cantonal de la population perçoit les taxes cantonales suivantes conformément à l'ordonnance :
+1 L’office perçoit les taxes cantonales suivantes conformément à l'ordonnance : (20)
 a) pour l’autorisation habilitant à délivrer un visa ou pour l’assurance d’une autorisation
 
 95 F
@@ -112,9 +118,9 @@ b) pour l’autorisation de séjour de courte durée, de séjour, ou pour fronta
 
 95 F
 
-c) pour l’autorisation de prise d’emploi, de changement de canton, de place ou de profession (décisions internes)
+c) pour l’autorisation de prise d’emploi
 
-95 F
+95 F(20)
 
 d)
 e) pour l’autorisation d’établissement
@@ -126,7 +132,9 @@ f) pour la prolongation de la validité du livret pour étrangers établis
 65 F
 
 g) pour la prolongation du délai pendant lequel l’autorisation d’établissement d’un étranger séjournant hors de Suisse demeure valable
+
 65 F
+
 h) pour la modification ou le remplacement (duplicata) du livret pour étranger
 
 65 F
@@ -151,10 +159,13 @@ m) pour les confirmations d'annonce des travailleurs
 
 25 F
 
+n) pour la prolongation du délai de départ
+
+25 F(20)
+
 2 Les personnes célibataires de moins de 18 ans, paient un émolument de 18 F pour les prestations visées à l'alinéa 1, lettres i et j, et de 45 F au maximum dans les autres cas. Celles
 qui peuvent se prévaloir de l'accord sur la libre circulation des personnes, du 21 juin 1999, ou de la Convention instituant l'Association européenne de libre-échange, du 4 janvier 1960,
 paient respectivement un émolument de 12 F et de 30 F au maximum. Il n’est pas perçu de taxe pour une naissance.
-
 3 Les étrangers qui peuvent se prévaloir des dispositions de l'accord sur la libre circulation des personnes, du 21 juin 1999, ou de la Convention instituant l'Association européenne de
 libre-échange, du 4 janvier 1960, paient un émolument de 65 F au maximum pour les prestations visées à l'alinéa 1, lettres a, b et c.
 Art. 7 (14) Autres taxes pour étrangers
@@ -170,10 +181,14 @@ d) pour la validation d'une déclaration de garantie
 40 F
 
 e) pour la légalisation du signalement de la photographie et de la signature du requérant, d’un document de voyage
+
 25 F
+
 f) (15)
 g) pour la délivrance d’une autorisation de séjour pour l’exercice d’un emploi journalier de durée limitée (sans prise de résidence)
+
 20 F
+
 h) pour la délivrance d’autorisations collectives de séjour et de travail d’un jour, par tranches de 10 personnes
 
 50 F
@@ -209,8 +224,8 @@ Intitulé
 
 F 2 20.08
 
-R relatif à la délivrance de renseignements et de documents, ainsi qu’à la perception de diverses taxes,
-par l’office cantonal de la population
+R relatif à la délivrance de renseignements et de documents, ainsi qu’à la perception de diverses taxes, par
+l’office cantonal de la population et les communes
 
 Date
 d'adoption
@@ -262,6 +277,10 @@ vigueur
 01.01.2007
 14.02.2008
 
+18.08.2009
+
+27.08.2009
+
 Modifications :
 1. n.t. : 4/c
 2. n.t. : 4-5, 7
@@ -283,3 +302,5 @@ Modifications :
 18. n.t. : 4, 5, 6
 19. n.t. : 1°cons., 2°cons., 1/4, 6, 7/b, 7A;
 a. : 7/c
+20. n. : (d. : 4/3 >> 4/4) 4/3, 6/1n;
+n.t. : intitulé du règlement, 1, 2, 3, 4/1 phr. 1, 4/1a, 4/1b, 4/2, 5, 6/1 phr. 1, 6/1c
