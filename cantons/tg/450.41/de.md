@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "450.41"
 title: "Verordnung des Regierungsrates zur Bundesgesetzgebung über den Tierschutz"
 lang: "de"
-version: "2009-08-28"
-source: "https://www.lexfind.ch/tolv/86008/de"
+version: "2009-08-29"
+source: "https://www.lexfind.ch/tolv/86009/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17497"
 format: "pdf"
 ---
@@ -48,7 +48,11 @@ Veterinäramt
 
 tember 2001.
 
-5) Fassung gemäss RRV vom 25. August 2009.
+5) Fassung gemäss RRV vom 25. August 2009, in Kraft getreten am 29. August
+
+2009.
+
+1/2010
 
 1
 
@@ -61,19 +65,19 @@ Hundehaltung
 Tierschutzverordnung - RRV
 
 § 5 1)
-1
 Das Veterinäramt prüft Baugesuche, die Tierhaltungen betreffen, in baulicher und technischer Hinsicht und erlässt die erforderlichen Anordnungen.
 2
 Die Gemeinden haben die entsprechenden Gesuche samt den zur Überprüfung notwendigen Unterlagen dem Departement für Bau und Umwelt
 einzureichen.
+1
+
 § 6 2)
 1
 Soweit das Tierschutzrecht die Hundehaltung regelt, damit Mensch und
 Tier nicht gefährdet oder belästigt werden, richtet sich der Vollzug nach
 der Gesetzgebung über das Halten von Hunden.
 2
-Für den Vollzug von Artikel 75 der eidgenössischen Tierschutzverordnung 3) über die Ausbildung von Jagdhunden ist die Jagd- und
-Fischereiverwaltung zuständig.
+Für den Vollzug von Artikel 75 der eidgenössischen Tierschutzverordnung 3) über die Ausbildung von Jagdhunden ist die Jagd- und Fischereiverwaltung zuständig.
 
 Strassenverkehrsamt
 
@@ -102,11 +106,16 @@ Betäubung und das Entbluten der Tiere.
 
 ber 2005, in Kraft gesetzt auf den 1. Oktober 2005.
 
-2) Fassung gemäss RRV vom 25. August 2009.
+2) Fassung gemäss RRV vom 25. August 2009, in Kraft getreten am 29. August
+
+2009.
+
 3) SR 455.1
 4) SR 455
 
 2
+
+1/2010
 
 Tierschutzverordnung - RRV
 
@@ -168,6 +177,8 @@ tember 2001.
 
 4) SR 455.1
 
+1/2010
+
 3
 
 450.41
@@ -220,6 +231,8 @@ Bei den Kontrollen ist insbesondere zu prüfen, ob
 
 4
 
+1/2010
+
 Tierschutzverordnung - RRV
 
 2.
@@ -258,5 +271,7 @@ Inkrafttreten
 1) Fassung gemäss RRV vom 12. Mai 1992, vom Bund genehmigt am 29. Juni
 
 1992.
+
+1/2010
 
 5
