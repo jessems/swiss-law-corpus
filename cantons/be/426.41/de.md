@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.41"
 title: "Gesetz über die Denkmalpflege"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/117194/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/117197/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21329"
 format: "pdf"
 ---
@@ -452,9 +452,7 @@ Personen, die besonders berührt und in schutzwürdigen Interessen betroffen sin
 
 b
 
-private Organisationen in Form einer juristischen Person, wenn sie seit mindestens fünf Jahren
-bestehen und die Wahrung von Anliegen dieses Gesetzes nach den Statuten zu ihren dauernden
-Hauptaufgaben gehört,
+die privaten Organisationen nach Artikel 40a BauG [BSG 721.0], [Fassung vom 28. 1. 2009]
 
 c
 
@@ -471,7 +469,6 @@ Inventar der Kunstaltertümer
 
 und Urkunden in das Inventar der Kunstaltertümer aufgenommen worden sind, gelten als unter Schutz
 gestellt nach den Vorschriften dieses Gesetzes.
-
 2 Im Bewilligungsverfahren für die Veränderung eines Objektes nach Absatz 1 findet das
 
 Koordinationsgesetz keine Anwendung.
@@ -510,3 +507,5 @@ BAG 00–123, in Kraft am 1. 1. 2001
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
+28.1.2009 G
+Baugesetz, BAG 09–64 (II.), in Kraft am 1. 9. 2009
