@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.41"
 title: "Gesetz über die Denkmalpflege"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/117194/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/117197/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21329"
 format: "pdf"
 ---
@@ -451,9 +451,7 @@ dignes de protection;
 
 b
 
-les organisations privées, constituées en personnes morales, si elles ont au moins cinq ans
-d'existence et si, en vertu de leurs statuts, la poursuite des objectifs fixés dans la présente loi est
-une de leurs tâches principales durables;
+les organisations privées visées à l’article 40a LC [RSB 721.0]; [Teneur du 28. 1. 2009]
 
 c
 
@@ -466,7 +464,6 @@ Confédération, dans la mesure où des intérêts publics de leur compétence s
 VIII. Dispositions transitoires et finales
 Art. 39
 Inventaire des antiquités
-
 1 Tous les objets qui, en vertu de la loi du 16 mars 1902 sur la conservation des objets d'art et
 
 monuments historiques, figurent dans l'inventaire des antiquités ont valeur de biens classés selon les
@@ -510,3 +507,5 @@ ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA)
 29.10.2008 O
 ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
+28.1.2009 L
+ROB 09–64 (II.); L sur les constructions (LC); en vigueur dès le 1. 9. 2009
