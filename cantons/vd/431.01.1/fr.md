@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "431.01.1"
 title: "RÈGLEMENT d'application de la loi du 15 septembre 1999 sur la statistique cantonale"
 lang: "fr"
-version: "2006-08-16"
-source: "https://www.lexfind.ch/tolv/121010/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/121018/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21895"
 format: "pdf"
 ---
 
-Adopté le 07.02.2000, entrée en vigueur le 07.02.2000 - Etat au 16.08.2006 (en vigueur)
+Adopté le 07.02.2000, entrée en vigueur le 07.02.2000 - Etat au 01.09.2009 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi du 15 septembre 1999 sur la statistique cantonale
@@ -258,12 +258,12 @@ Entrée en vigueur
 Le Département des finances est chargé de l'exécution du présent règlement qui entre immédiatement en vigueur.
 
 ANNEXE
-Enquêtes réalisées en application des articles 8 et 9
-de la loi sur la statistique cantonaleA
+Enquête réalisée en application des articles 8 et 9
+de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service de recherche et d’information
+Service de recherche
 statistiques (SCRIS)
 
 Définition de l’enquête
@@ -308,26 +308,30 @@ recensement fédéral des logements vacants
 
 Coût de l’enquête pour le canton
 
-5 jours équivalent plein temps
+5 jours équivalent plein-temps
 
 But de l’enquête
 
-Suivre l’évolution des surfaces
-commerciales et industrielles vacantes dans
-les communes vaudoises
+Suivre l’évolution des surfaces commerciales
+et industrielles vacantes dans les communes
+vaudoises
 
-Fiche no 1
+Fiche n° 1
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-1/28
+1
 
-Enquêtes réalisées en application des articles 8 et 9
+et
+
+d’information
+
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service de recherche et d’information
+Service de recherche
 statistiques (SCRIS)
 
 Définition de l’enquête
@@ -353,7 +357,7 @@ Facultatif
 
 Date de l’enquête
 
--
+–
 
 Périodicité
 
@@ -361,35 +365,39 @@ Annuelle
 
 Milieu participant à l’enquête
 
--
+–
 
 Dispositions particulières
 
--
+–
 
 Coût de l’enquête pour le canton
 
-3 jours équivalent plein temps
+3 jours équivalent plein-temps
 
 But de l’enquête
 
-Connaître la quantité de gaz consommée
-dans le canton et participer à l’estimation de
-la consommation globale d’énergie au
-niveau cantonal
+Connaître la quantité de gaz consommée dans
+le canton et participer à l’estimation de la
+consommation globale d’énergie au niveau
+cantonal
 
-Fiche no 2
+Fiche n° 2
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-2/28
+2
 
-Enquêtes réalisées en application des articles 8 et 9
+et
+
+d’information
+
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service de recherche et d’information
+Service de recherche
 statistiques (SCRIS)
 
 Définition de l’enquête
@@ -399,11 +407,12 @@ communes
 
 Objet de l’enquête
 
-Estimation des quantités de déchets
-collectés annuellement par catégorie,
-destinataires et transporteurs,
-caractéristiques diverses relatives à la
-gestion des déchets
+Estimation des quantités de déchets collectés
+annuellement par catégorie, destinataires et
+transporteurs,
+caractéristiques
+diverses
+relatives à la gestion des déchets
 
 Type et méthode de l’enquête
 
@@ -419,7 +428,7 @@ Obligatoire
 
 Date de l’enquête
 
--
+–
 
 Périodicité
 
@@ -437,31 +446,35 @@ déchets (OTD)
 
 Coût de l’enquête pour le canton
 
-30 jours équivalents plein temps
+30 jours équivalent plein-temps
 
 But de l’enquête
 
-Connaître les flux de déchets collectés par
-les communes et leur destination finale
+Connaître les flux de déchets collectés par les
+communes et leur destination finale
 
-Fiche no 3
+Fiche n° 3
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-3/28
+3
 
-Enquêtes réalisées en application des articles 8 et 9
+et
+
+d’information
+
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service de recherche et d’information
+Service de recherche
 statistiques (SCRIS)
 
 Définition de l’enquête
 
-Statistique des personnes occupées dans
-les branches de l’industrie vaudoise de la
+Statistique des personnes occupées dans les
+branches de l’industrie vaudoise de la
 construction
 
 Objet de l’enquête
@@ -484,7 +497,7 @@ Facultatif
 
 Date de l’enquête
 
--
+–
 
 Périodicité
 
@@ -492,98 +505,45 @@ Trimestrielle
 
 Milieu participant à l’enquête
 
--
+–
 
 Dispositions particulières
 
--
+–
 
 Coût de l’enquête pour le canton
 
-2 jours équivalents plein temps
+2 jours équivalent plein-temps
 
 But de l’enquête
 
-Suivre l’évolution trimestrielle des emplois
-et des entreprises dans le domaine de la
+Suivre l’évolution trimestrielle des emplois et
+des entreprises dans le domaine de la
 construction
 
-Fiche no 4
+Fiche n° 4
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-4/28
+4
 
-Enquêtes réalisées en application des articles 8 et 9
+et
+
+d’information
+
+Fiche n° 5
+
+Adoptée par le Conseil d’Etat le 07.02.2000
+et supprimée par règlement du 12.08.2009
+
+5
+
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service de recherche et d’information
-statistiques (SCRIS)
-
-Définition de l’enquête
-
-Enquête auprès des assureurs maladie
-
-Objet de l’enquête
-
-Nombre d’assurés adultes et enfants par type
-d’assurance et nombre d’assurés par type de
-franchise pour l’assurance de base
-
-Type et méthode de l’enquête
-
-Exhaustive
-
-Milieux interrogés
-
-Assureurs maladie vaudois
-
-Renseignement
-
-Facultatif
-
-Date de l’enquête
-
-1er janvier
-
-Périodicité
-
-Annuelle
-
-Milieu participant à l’enquête
-
--
-
-Dispositions particulières
-
--
-
-Coût de l’enquête pour le canton
-
-20 heures
-
-But de l’enquête
-
-Ex : Suivre l’évolution des contrats privés
-d’assurance maladie, le développement des
-diverses formes d’assurance (HMO,
-Bonus, …) et la répartition des assurés dans
-les divers niveaux de franchises à option
-
-Fiche no 5
-
-Adoptée par le Conseil d’Etat le 07.02.2000
-
-5/28
-
-Enquêtes réalisées en application des articles 8 et 9
-de la loi sur la statistique cantonale
-
-Organe responsable de l’enquête
-
-Service de recherche et d’information
+Service de recherche
 statistiques (SCRIS)
 
 Définition de l’enquête
@@ -596,8 +556,8 @@ de la statistique (OFS)
 Objet de l’enquête
 
 Relevé de l’établissement de provenance, de
-l’établissement de destination et de la
-localité de domicile des patients hospitalisés
+l’établissement de destination et de la localité
+de domicile des patients hospitalisés
 
 Type et méthode de l’enquête
 
@@ -613,7 +573,7 @@ Obligatoire
 
 Date de l’enquête
 
--
+–
 
 Périodicité
 
@@ -621,11 +581,15 @@ Annuelle
 
 Milieu participant à l’enquête
 
--
+–
 
 Dispositions particulières
 
-Arrêté du Conseil d’Etat réglant
+Arrêté
+du
+Conseil
+d’Etat
+réglant
 l’organisation des relevés d’informations
 hospitalières.
 Ce relevé complète la statistique médicale
@@ -639,21 +603,24 @@ Coût additionnel négligeable
 But de l’enquête
 
 Améliorer l’information sur les flux de
-patients entre les établissements et les
-régions
+patients entre les établissements et les régions
 
-Fiche no 6
+Fiche n° 6
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-6/28
+6
 
-Enquêtes réalisées en application des articles 8 et 9
+et
+
+d’information
+
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service de recherche et d’information
+Service de recherche
 statistiques (SCRIS)
 
 Définition de l’enquête
@@ -664,10 +631,10 @@ Objet de l’enquête
 
 Recensement des personnes présentes dans
 les établissements médico-sociaux (EMS).
-Variables relevées : identifiant anonyme,
-date de naissance, sexe, commune dernier
-domicile, provenance, date d’entrée, statut
-du pensionnaire, type de cas, type de séjour
+Variables relevées : identifiant anonyme, date
+de naissance, sexe, commune dernier
+domicile, provenance, date d’entrée, statut du
+pensionnaire, type de cas, type de séjour
 
 Type et méthode de l’enquête
 
@@ -696,11 +663,11 @@ Service de la santé publique
 
 Dispositions particulières
 
--
+–
 
 Coût de l’enquête pour le canton
 
-40 jours équivalents plein temps
+40 jours équivalent plein-temps
 
 But de l’enquête
 
@@ -708,23 +675,29 @@ Connaître le nombre et les caractéristiques
 des personnes hébergées dans le canton et
 suivre leur évolution dans le temps
 
-Fiche no 7
+Fiche n° 7
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-7/28
+7
 
-Enquêtes réalisées en application des articles 8 et 9
+et
+
+d’information
+
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service de recherche et d’information
+Service de recherche
 statistiques (SCRIS)
 
 Définition de l’enquête
 
-Recensement d’activité des Unités
+Recensement
+d’activité
+des
 d’accueil temporaire (UAT)
 
 Objet de l’enquête
@@ -740,7 +713,7 @@ Exhaustive
 
 Milieux interrogés
 
-Etablissements médico-sociaux disposant
+Etablissements
 d’une UAT
 
 Renseignement
@@ -749,7 +722,7 @@ Obligatoire
 
 Date de l’enquête
 
--
+–
 
 Périodicité
 
@@ -776,18 +749,29 @@ temporaire, ainsi que les caractéristiques de
 ces personnes et suivre l’évolution de ce
 mode de prise en charge
 
-Fiche no 8
+Fiche n° 8
 
 Adoptée par le Conseil d’Etat le 07.02.2000
+et modifiée par règlement du 18.12.2003
 
-8/28
+8
 
-Enquêtes réalisées en application des articles 8 et 9
+et
+
+d’information
+
+médico-sociaux
+
+Unités
+
+disposant
+
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service de recherche et d’information
+Service de recherche
 statistiques (SCRIS)
 
 Définition de l’enquête
@@ -823,15 +807,18 @@ Annuelle
 
 Milieu participant à l’enquête
 
--
+–
 
 Dispositions particulières
 
-Arrêté du Conseil d’Etat fixant les critères
-de classification des communes selon leur
+Arrêté du Conseil d’Etat fixant les critères de
+classification des communes selon leur
 capacité financière.
 Cette enquête comprend également une
-question relative aux fonctionnaires
+question
+relative
+aux
+fonctionnaires
 internationaux à laquelle les communes
 répondent dans la mesure de leurs
 possibilités. De même, les communes
@@ -842,9 +829,13 @@ information
 
 Coût de l’enquête pour le canton
 
-15 jours équivalent plein temps
+15 jours équivalent plein-temps
 
-9/28
+9
+
+et
+
+d’information
 
 But de l’enquête
 
@@ -855,18 +846,18 @@ contributions des communes), à des fins
 descriptives, d’analyse démographique et de
 perspectives démographiques
 
-Fiche no 9
+Fiche n° 9
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-10/28
+10
 
-Enquêtes réalisées en application des articles 8 et 9
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service de recherche et d’information
+Service de recherche
 statistiques (SCRIS)
 
 Définition de l’enquête
@@ -877,8 +868,8 @@ des Suisses établis
 Objet de l’enquête
 
 Nombre d’arrivées et de départs de Suisses
-établis par commune selon le sexe, l’âge et
-le type de mouvement
+établis par commune selon le sexe, l’âge et le
+type de mouvement
 
 Type et méthode de l’enquête
 
@@ -902,16 +893,16 @@ Annuelle
 
 Milieu participant à l’enquête
 
--
+–
 
 Dispositions particulières
 
-Ordonnance concernant l’exécution des
+Ordonnance concernant l’exécution
 relevés statistiques fédéraux
 
 Coût de l’enquête pour le canton
 
-5 jours équivalent plein temps
+5 jours équivalent plein-temps
 
 But de l’enquête
 
@@ -922,13 +913,19 @@ population des communes et du canton et un
 élément important pour l’établissement de
 perspectives démographiques régionalisées
 
-Fiche no 10
+Fiche n° 10
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-11/28
+11
 
-Enquêtes réalisées en application des articles 8 et 9
+et
+
+d’information
+
+des
+
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
@@ -945,7 +942,9 @@ spécialisé
 Objet de l’enquête
 
 Recensement des élèves suivant un ou
-plusieurs enseignements spécialisés.
+plusieurs
+enseignements
+spécialisés.
 Variables relevées: nom, date de naissance,
 sexe, lieu de naissance, nationalité, langue
 maternelle, domicile, type de handicap
@@ -986,9 +985,9 @@ développement
 
 Coût de l’enquête pour le canton
 
-25 jours équivalent plein temps
+25 jours équivalent plein-temps
 
-12/28
+12
 
 But de l’enquête
 
@@ -996,13 +995,13 @@ Recenser les élèves suivant un enseignement
 spécialisé selon les types de handicap ou
 troubles
 
-Fiche no 11
+Fiche n° 11
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-13/28
+13
 
-Enquêtes réalisées en application des articles 8 et 9
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
@@ -1057,29 +1056,30 @@ Conseillers en orientation OCOSP
 
 Dispositions particulières
 
--
+–
 
 Coût de l’enquête pour le canton
 
-80 jours équivalent plein temps
+80 jours équivalent plein-temps
 
-14/28
+14
 
 But de l’enquête
 
 Observer les projets de formation des élèves
-à la fin de leur scolarité obligatoire selon
-leur filière scolaire, évaluer les taux d’élèves
+à la fin de leur scolarité obligatoire selon leur
+filière scolaire, évaluer les taux d’élèves
 quittant l'école obligatoire sans projet de
 formation ultérieure, etc …
 
-Fiche no 12
+Fiche n° 12
 
 Adoptée par le Conseil d’Etat le 07.02.2000
+et modifiée par règlement du 18.12.2003
 
-15/28
+15
 
-Enquêtes réalisées en application des articles 8 et 9
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
@@ -1107,8 +1107,8 @@ profession
 Type et méthode de l’enquête
 
 Enquête basée sur un questionnaire rempli
-par les gymnasiens. L’enquête cherche à
-être exhaustive
+par les gymnasiens. L’enquête cherche à être
+exhaustive
 
 Milieux interrogés
 
@@ -1133,37 +1133,38 @@ Gymnases cantonaux
 
 Dispositions particulières
 
--
+–
 
 Coût de l’enquête pour le canton
 
-100 jours équivalent plein temps
+100 jours équivalent plein-temps
 
-16/28
+16
 
 But de l’enquête
 
-Observer les projets professionnels des
-élèves en fin de scolarité post-obligatoire et
-les types de formation envisagés. La
-périodicité de l’enquête permet une
-comparaison dans le temps et l’observation
-des voies privilégiées, l’étude des débouchés
-selon les voies, le taux d’élèves faisant une
-année de transition, etc …
+Observer les projets professionnels des élèves
+en fin de scolarité post-obligatoire et les
+types de formation envisagés. La périodicité
+de l’enquête permet une comparaison dans le
+temps et l’observation des voies privilégiées,
+l’étude des débouchés selon les voies, le taux
+d’élèves faisant une année de transition,
+etc …
 
-Fiche no 13
+Fiche n° 13
 
 Adoptée par le Conseil d’Etat le 07.02.2000
+et modifiée par règlement du 18.12.2003
 
-17/28
+17
 
-Enquêtes réalisées en application des articles 8 et 9
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service de recherche et d’information
+Service de recherche
 statistiques (SCRIS)
 
 Définition de l’enquête
@@ -1171,19 +1172,19 @@ Définition de l’enquête
 Complément cantonal à la statistique des
 établissements de santé (Statistique
 administrative des hôpitaux) de l’Office
-fédéral de la statistique (OFS).
+fédéral de la statistique (OFS)
 
 Objet de l’enquête
 
 Relevé par division (A, B - réadaptation, B soins palliatifs, B – autre, C) : des journées
 d’hospitalisation sur l’année, de l’effectif des
 personnes hospitalisées au 31 décembre, du
-nombre total d’admissions durant l’année, des
-admissions par transfert interne durant l’année,
-du nombre de sorties durant l’année, des sorties
-par transfert interne durant l’année. Relevé du
-nombre de cas ambulatoires (patients traités)
-durant l’année.
+nombre total d’admissions durant l’année,
+des admissions par transfert interne durant
+l’année, du nombre de sorties durant l’année,
+des sorties par transfert interne durant
+l’année. Relevé du nombre de cas
+ambulatoires (patients traités) durant l’année.
 
 Type et méthode de l’enquête
 
@@ -1199,7 +1200,7 @@ Obligatoire
 
 Date de l’enquête
 
--
+–
 
 Périodicité
 
@@ -1207,372 +1208,114 @@ Annuelle
 
 Milieu participant à l’enquête
 
--
+–
 
 Dispositions particulières
 
-Arrêté du Conseil d’Etat réglant l’organisation
-des relevés statistiques, administratifs et
-comptables effectués auprès des établissements
-de santé hospitaliers et non hospitaliers. Ce
-relevé complète la statistique administrative des
-hôpitaux, volet de la statistique fédérale des
-établissements de santé.
+Arrêté
+du
+Conseil
+d’Etat
+réglant
+l’organisation des relevés statistiques,
+administratifs et comptables effectués auprès
+des établissements de santé hospitaliers et
+non hospitaliers. Ce relevé complète la
+statistique administrative des hôpitaux, volet
+de la statistique fédérale des établissements
+de santé.
 
 Coût de l’enquête pour le canton
 
 Coût additionnel négligeable
 
+18
+
+et
+
+d’information
+
 But de l’enquête
 
-Disposer, pour la planification hospitalière, de
-décompte d’activité par division (A, B, C) et de
-données sur le volume des cas traités en
-ambulatoire dans les hôpitaux.
+Disposer, pour la planification hospitalière,
+de décompte d’activité par division (A, B, C)
+et de données sur le volume des cas traités en
+ambulatoire dans les hôpitaux
 
-18/28
+Fiche n° 14
 
-Fiche no 14
+Adoptée par le Conseil d’Etat le 05.05.2000
 
-Adopté par le Conseil d’Etat le 5 mai 2000
+19
 
-Fiche no 15
+Fiche n° 15
 
 Adoptée par le Conseil d’Etat le 14.08.2000
+et supprimée par règlement du 18.12.2003
 
-Fiche no 16
+Fiche n° 16
 
 Adoptée par le Conseil d’Etat le 08.10.2001
+et supprimée par règlement du 18.12.2003
 
-19/28
-
-Enquête réalisée en application des articles 8 et 9
-de la loi sur la statistique cantonale
-(Annexe au règlement d’application du 7 février 2000
-de la loi sur la statistique cantonale)
-
-Organe responsable de l’enquête
-
-Office cantonal d’orientation scolaire et
-professionnelle (OCOSP)
-
-Définition de l’enquête
-
-Etude sur la réalisation des projets de
-formation et des projets professionnels des
-élèves issus de l’Ecole de diplôme
-
-Objet de l’enquête
-
-Connaissance des filières de formation et des
-filières professionnelles effectivement choisies
-2 ans après l’obtention du titre
-
-Type et méthode de l’enquête
-
-Questionnaires anonymes soumis par poste,
-dépouillement et analyse des réponses
-individuelles
-
-Milieux interrogés
-
-Les 600 élèves ayant réussi leur diplôme en juin
-2000
-
-Renseignement
-
-Facultatif
-
-Périodicité
-
-Occasionnelle
-
-Date de l’enquête
-
-Septembre 2002
-
-Milieu participant à l’enquête
-
-OCOSP (Office cantonal d’orientation scolaire
-et professionnelle, secteur gymnases), CDGV
-(conférence des directeurs des gymnases
-vaudois)
-
-20/28
-
-Dispositions particulières
-
-Arrêté du Conseil d’Etat ordonnant la mise sur
-pied d’une enquête directe portant sur la
-réalisation des projets de formation et projets
-professionnels des élèves issus de l’Ecole de
-diplôme
-
-Coût de l’enquête
-
-1’100 francs et 120 jours de travail à plein
-temps à la charge de l’OCOSP
-
-Fiche no 17
+Fiche n° 17
 
 Adoptée par le Conseil d’Etat le 12.08.2002
+et supprimée par règlement du 12.08.2009
 
-21/28
-
-Enquête réalisée en application des articles 8 et 9
-de loi sur la statistique cantonale
-(annexe au règlement d’application du 7 février 2000
-de la loi sur la statistique cantonale)
-
-Organe responsable de l’enquête
-
-Le Département de la sécurité et de
-l’environnement, par le Service de
-l’aménagement du territoire (SAT).Le Canton
-de Vaud a identifié ces dernières décennies un
-étalement urbain important. Les centres urbains
-sont peu à peu délaissés au profit de zones
-périurbaines et rurales, principalement lors de la
-recherche d’un logement. Existe-t-il des
-alternatives à la ville étalée ? Est-ce que de
-nouveaux types d’habitats seraient susceptibles
-de concurrencer ce modèle ? Les habitants sontils très attachés à l’idée de la villa individuelle
-ou sont il prêts à quelques concessions : Quel est
-le degré de flexibilité des aspirations
-résidentielles des ménages ?
-Le Département de l’économie, par le Service
-de l’économie, du logement et du tourisme
-(SELT). Le SELT mène actuellement des
-réflexions sur la politique cantonale du
-logement. L’objectif est de proposer, en
-collaboration avec les acteurs privés et publics
-concernés, des mesures qui visent à diminuer la
-pénurie et à réguler le marché du logement. Un
-constat partagé par tous les participants est qu’il
-y a un manque important d’informations sur la
-demande du marché du logement.
-Le Département des finances, par le Service
-cantonal de recherche et d’informations
-statistiques (SCRIS) participe à l’élaboration du
-plan de sondage. Il fonctionne aussi comme
-conseiller dans l’élaboration du questionnaire et
-l’analyse des données récoltées.
-
-Définition de l’enquête
-
-Approfondissement des connaissances
-concernant la demande sur le marché du
-logement.
-
-22/28
-
-Objet de l’enquête
-
-Par l’enquête nous envisageons d’obtenir des
-informations des ménages sur les quatre
-domaines suivants :
-- le logement (confort, surface, nombre de
-pièces, adaptabilité du logement, etc.);
-- l’environnement social (relations de voisinage,
-identification au quartier, etc.);
-- l’accessibilité aux services de base (écoles,
-garderies, commerces, transports, etc.);
-- la qualité de vie (air, bruit, espaces publics,
-etc.).
-
-Type et méthode de l’enquête
-
-Sondage téléphonique (questionnaire) par
-échantillonnage.
-
-Milieux interrogés
-
-Ménages qui résident actuellement dans
-l’agglomération Lausanne – Morges (périmètre
-OFS 2000).
-
-Renseignement
-
-La réponse au questionnaire est facultative.
-
-Date de l’enquête
-
-Mai – juin 2004.
-
-Milieux participant à l’enquête
-
-L’étude est effectuée en collaboration avec
-l’Institut de Géographie de l’Université de
-Lausanne (IGUL – professeur A. Da Cunha). Le
-pilotage de l’étude se fait en collaboration entre
-le SELT, le SCRIS, et le SAT. Un institut
-spécialisé dans la réalisation de sondages
-téléphoniques effectuera le sondage.
-
-Coûts pour le canton
-
-La collaboration avec l’IGUL est organisée sur
-la base d’un contrat de coopération entre le
-canton et les Hautes écoles. L’objectif de ce
-contrat est que les services cantonaux puissent
-bénéficier des connaissances et expériences des
-Hautes Écoles et que les Hautes écoles puissent
-enrichir leurs connaissances et expériences en
-travaillent sur des projets concrets.
-Le coût du sondage par questionnaire auprès de
-la population de l’agglomération Lausanne –
-Morges est estimé à SFr. 90'000.– (3'000
-entretiens téléphoniques) selon le tableau cidessous :
-
-23/28
-
-planning
-
-action
-
-responsable
-
-décembre2003/janvier 2004
-
-la démarche
-
-IGUL-SELT-SCRIS-SAT -
-
-février/mars 2004
-
-coûts
-
-la méthodologie
-
-IGUL-SELT-SCRIS-SAT -
-
-le plan de sondage
-
-IGUL-SCRIS
-
--
-
-la rédaction du questionnaire
-
-IGUL
-
--
-
-mai 2004
-
-administration de l’enquête par un institut de sondage
-
-institut de sondage
-
-mai 2004
-
-analyse des résultats du questionnaire
-
-IGUL
-
--
-
-entretiens avec les acteurs offrant des logements
-
-IGUL
-
--
-
-document final
-
-IGUL
-
-mai/juin 2004
-
-SFr. 90'000
-
-total (estimation)
-
-SFr. 90'000
-
-Le financement se fait par le budget du Plan
-directeur cantonal, validé par le Grand Conseil.
-Les demandes de cofinancement en cours
-viendront en déduction de la part cantonale.
-Deux cofinancements importants sont déjà
-acquis :
-- Conseil économique du canton de Vaud
-SFr. 15'000.–
-- Société vaudoise de logements à loyer modérés
-SFr. 12'500.–.
-Quatre demandes de cofinancement sont
-actuellement encore à l’étude :
-- Chambre vaudoise immobilière (CVI)
-- Asloca Vaud
-- Commune de Lausanne
-- Lausanne Région.
-But de l’enquête
-
-Identifier les aspirations résidentielles des
-ménages qui résident actuellement dans
-l’agglomération Lausanne – Morges (périmètre
-OFS 2000).
-
-Fiche no 18
+Fiche n° 18
 
 Adoptée par le Conseil d’Etat le 28.04.2004
+et supprimée par règlement du 12.08.2009
 
-24/28
+Fiche n° 19
 
-Enquête réalisée en application des articles 8 et 9
+Adoptée par le Conseil d’Etat le 25.08.2004
+et supprimée par règlement du 12.08.2009
+
+Fiche n° 20
+
+Adoptée par le Conseil d’Etat le 16.08.2006
+et supprimée par règlement du 12.08.2009
+
+20
+
+Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
-(Annexe au règlement d’application du 7 février 2000
-de la loi sur la statistique cantonale)
 
 Organe responsable de l’enquête
 
-Service de l’éducation physique et du sport
-(SEPS)
-Service de recherche et d’informations
-statistiques (SCRIS)
+Service
+cantonal
+de
+recherche
+d’information statistiques (SCRIS)
 
 Définition de l’enquête
 
-Enquête sur les activités physiques et
-sportives des jeunes Vaudois durant leurs
-loisirs
+Enquête sur l’accueil de jour des enfants
+en milieu préscolaire et parascolaire
 
 Objet de l’enquête
 
-•
-
-Activités physiques et sportives pratiquées
-par les jeunes dès l’âge de 5 ans hors du
-cadre scolaire : types d’activités, fréquences,
-appartenance à des clubs sportifs
-
-•
-
-Raisons des choix effectués, respectivement
-les freins à certains de ces choix
-
-•
-
-Activités non sportives auxquelles les jeunes
-consacrent leur temps libre
-
-•
-
-Caractéristiques socio-démographiques
-pouvant avoir une influence sur la pratique
-sportive
+Données financières des réseaux d’accueil de
+jour. Offre, utilisation, personnel et données
+financières des institutions d’accueil collectif
+de jour. Offre, utilisation et données
+financières des structures de coordination de
+l’accueil familial de jour
 
 Type et méthode de l’enquête
 
-Enquête par sondage
+Enquête exhaustive par questionnaire à l’aide
+d’une application de type Internet
 
 Milieux interrogés
 
-Elèves des classes de degré enfantin (2ème
-année), primaire et secondaire inférieur y
-compris classes de développement, les élèves
-des Ecoles de diplôme et de maturité, ainsi que
-ceux de la formation professionnelle.
+Institutions d’accueil collectif de jour des
+enfants, structures de coordination de
+l’accueil familial de jour et réseaux d’accueil
+de jour des enfants
 
 Renseignement
 
@@ -1580,135 +1323,61 @@ Obligatoire
 
 Date de l’enquête
 
-Janvier-février 2005
+Période de référence : novembre
 
-Milieu participant à l’enquête
+Périodicité
 
-Service de l’éducation physique et du sport
-(SEPS)
-Etablissements scolaires DGEO, DGEP
-Service cantonal de recherche et d’information
-statistiques (SCRIS)
+Annuelle
 
-25/28
+Milieux participant à l’enquête
+
+Fondation d’accueil de jour des enfants
+(FAJE), réseaux d’accueil de jour des
+enfants, institutions d’accueil collectif de jour
+des enfants, structures de coordination de
+l’accueil familial de jour
 
 Dispositions particulières
 
-–
+Le Service de protection de la jeunesse (SPJ)
+fournit chaque année la liste des institutions
+d’accueil collectif de jour préscolaire et
+parascolaire au sens de l’article 9 LAJE.
+Les institutions d’accueil collectif de jour
+non subventionnées n’ont pas à renseigner les
+données financières
 
-Coût de l’enquête
+21
 
-Frs 125'000.– et 4 mois ETP
+et
 
-But de l’enquête
+Coût de l’enquête pour le Canton
 
-Permettre de repenser, tant du point de vue de
-l’école que de celui des clubs sportifs, les
-contenus de la formation de l’encadrement et
-ceux de l’enseignement, de donner les moyens
-de suivre à terme l’évolution des mentalités et
-des pratiques sportives, de mieux orienter la
-promotion des activités afin de répondre de
-manière adéquate aux besoins exprimés et de
-stimuler les jeunes dans une pratique sportive
-saine, motivante et régulière
-Adoptée par le Conseil d’Etat le 25.08.2004
-
-Fiche n° 19
-
-26/28
-
-Enquête réalisée en application des articles 8 et 9
-de la loi sur la statistique cantonale
-(Annexe au règlement d’application du 7 février 2000
-de la loi sur la statistique cantonale)
-Organe responsable de l’enquête
-
-Le Service des assurances sociales et de
-l’hébergement et le Service de prévoyance et
-d’aide sociales
-
-Définition de l’enquête
-
-Evaluation des besoins en prestations de relève à
-domicile et d’accueil temporaire en institution,
-en faveur des familles qui vivent à domicile avec
-une personne handicapée de 18 ans et plus
-
-Objet de l’enquête
-
-Evaluer le volume de prestations de relève et
-d’accueil temporaire en institution à planifier au
-plan régional, afin d’estimer le financement
-nécessaire dès 2008
-
-Type et méthode de l’enquête
-
-Questionnaire épistolaire
-
-Milieux interrogés
-
-Les parents ou proches qui vivent à domicile
-avec une personne handicapée âgée de 18 ans et
-plus, au bénéfice d’une allocation pour impotent
-à domicile
-
-Renseignement
-
-Facultatif
-
-Date de l’enquête
-
-octobre 2006
-
-Milieu participant à l’enquête
-
-Service cantonal de recherche et d’information
-statistiques (SCRIS), Office cantonal de
-l’assurance invalidité
-
-Disposition particulière
-
-Arrêté du Conseil d’Etat ordonnant la mise sur
-pied d’une enquête directe auprès des parents ou
-proches qui vivent à domicile avec une personne
-handicapée âgée de 18 ans et plus, au bénéfice
-d’une allocation pour impotent
-L’Office cantonal de l’Assurance invalidité se
-charge de l’envoi des questionnaires sur la base
-de son propre fichier d’adresses
-
-Coût de l’enquête pour le canton
-
-Fr. 5'000 francs et 18 jours (EPT)
-
-27/28
+25 jours équivalent plein-temps par an
 
 But de l’enquête
 
-Confirmer ou infirmer l’opportunité de
-développer les prestations de relève à domicile
-de l’unité PHARE de Pro Infirmis Vaud en
-faveur des familles vivant à domicile avec une
-personne handicapée de 18 ans et plus (les
-prestations sont actuellement limitées aux
-familles avec un mineur handicapé), et les
-prestations d’accueil temporaire en institution
-Evaluer les besoins par type de prestation, afin
-d’estimer les coûts d’un renforcement dès 2008
+Collecter des informations en vue d’évaluer
+les besoins, l’offre et leur adéquation dans le
+domaine de l’accueil de jour des enfants.
+Ceci dans le cadre de la mission de la
+Fondation d’accueil de jour des enfants qui
+vise notamment à coordonner et à favoriser le
+développement de l’offre en matière
+d’accueil de jour
 
-Fiche no 20
+Fiche n° 21
 
-Adoptée par le Conseil d’Etat le 16.08.2006
+Adoptée par le Conseil d’Etat le 12.08.2009
 
-28/28
+22
 
 Tableau des modifications ( RLStat )
 
 431.01.1
 
 en vigueur
-Etat au 16.08.2006
+Etat au 01.09.2009
 
 Règlement d'application de la loi du 15 septembre 1999 sur la
 statistique cantonale (RLStat)
@@ -1913,10 +1582,34 @@ Annexe
 
 Alinéa(s)
 
+431.01.1-09
+
 En vigueur le
+
+modif. en
 
 Etat
 Introduction
+
+(RA/FAO 21.08.2009)
+
+historique
+
+ev le 01.09.2009
+
+(RA/FAO 21.08.2009)
+
+bloc le 12.08.2009
+Actes liés
+Art.
+Annexe
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Modification
 
 historique
 
@@ -1961,12 +1654,12 @@ Comm. A :
 Loi du 15.09.1999 sur la statistique cantonale ( RSV 431.01)
 
 ANNEXE
-Enquêtes réalisées en application des articles 8 et 9
-de la loi sur la statistique cantonaleA
+Enquête réalisée en application des articles 8 et 9
+de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service de recherche et d’information
+Service de recherche
 statistiques (SCRIS)
 
 Définition de l’enquête
@@ -2011,26 +1704,30 @@ recensement fédéral des logements vacants
 
 Coût de l’enquête pour le canton
 
-5 jours équivalent plein temps
+5 jours équivalent plein-temps
 
 But de l’enquête
 
-Suivre l’évolution des surfaces
-commerciales et industrielles vacantes dans
-les communes vaudoises
+Suivre l’évolution des surfaces commerciales
+et industrielles vacantes dans les communes
+vaudoises
 
-Fiche no 1
+Fiche n° 1
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-1/28
+1
 
-Enquêtes réalisées en application des articles 8 et 9
+et
+
+d’information
+
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service de recherche et d’information
+Service de recherche
 statistiques (SCRIS)
 
 Définition de l’enquête
@@ -2056,7 +1753,7 @@ Facultatif
 
 Date de l’enquête
 
--
+–
 
 Périodicité
 
@@ -2064,35 +1761,39 @@ Annuelle
 
 Milieu participant à l’enquête
 
--
+–
 
 Dispositions particulières
 
--
+–
 
 Coût de l’enquête pour le canton
 
-3 jours équivalent plein temps
+3 jours équivalent plein-temps
 
 But de l’enquête
 
-Connaître la quantité de gaz consommée
-dans le canton et participer à l’estimation de
-la consommation globale d’énergie au
-niveau cantonal
+Connaître la quantité de gaz consommée dans
+le canton et participer à l’estimation de la
+consommation globale d’énergie au niveau
+cantonal
 
-Fiche no 2
+Fiche n° 2
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-2/28
+2
 
-Enquêtes réalisées en application des articles 8 et 9
+et
+
+d’information
+
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service de recherche et d’information
+Service de recherche
 statistiques (SCRIS)
 
 Définition de l’enquête
@@ -2102,11 +1803,12 @@ communes
 
 Objet de l’enquête
 
-Estimation des quantités de déchets
-collectés annuellement par catégorie,
-destinataires et transporteurs,
-caractéristiques diverses relatives à la
-gestion des déchets
+Estimation des quantités de déchets collectés
+annuellement par catégorie, destinataires et
+transporteurs,
+caractéristiques
+diverses
+relatives à la gestion des déchets
 
 Type et méthode de l’enquête
 
@@ -2122,7 +1824,7 @@ Obligatoire
 
 Date de l’enquête
 
--
+–
 
 Périodicité
 
@@ -2140,31 +1842,35 @@ déchets (OTD)
 
 Coût de l’enquête pour le canton
 
-30 jours équivalents plein temps
+30 jours équivalent plein-temps
 
 But de l’enquête
 
-Connaître les flux de déchets collectés par
-les communes et leur destination finale
+Connaître les flux de déchets collectés par les
+communes et leur destination finale
 
-Fiche no 3
+Fiche n° 3
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-3/28
+3
 
-Enquêtes réalisées en application des articles 8 et 9
+et
+
+d’information
+
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service de recherche et d’information
+Service de recherche
 statistiques (SCRIS)
 
 Définition de l’enquête
 
-Statistique des personnes occupées dans
-les branches de l’industrie vaudoise de la
+Statistique des personnes occupées dans les
+branches de l’industrie vaudoise de la
 construction
 
 Objet de l’enquête
@@ -2187,7 +1893,7 @@ Facultatif
 
 Date de l’enquête
 
--
+–
 
 Périodicité
 
@@ -2195,98 +1901,45 @@ Trimestrielle
 
 Milieu participant à l’enquête
 
--
+–
 
 Dispositions particulières
 
--
+–
 
 Coût de l’enquête pour le canton
 
-2 jours équivalents plein temps
+2 jours équivalent plein-temps
 
 But de l’enquête
 
-Suivre l’évolution trimestrielle des emplois
-et des entreprises dans le domaine de la
+Suivre l’évolution trimestrielle des emplois et
+des entreprises dans le domaine de la
 construction
 
-Fiche no 4
+Fiche n° 4
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-4/28
+4
 
-Enquêtes réalisées en application des articles 8 et 9
+et
+
+d’information
+
+Fiche n° 5
+
+Adoptée par le Conseil d’Etat le 07.02.2000
+et supprimée par règlement du 12.08.2009
+
+5
+
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service de recherche et d’information
-statistiques (SCRIS)
-
-Définition de l’enquête
-
-Enquête auprès des assureurs maladie
-
-Objet de l’enquête
-
-Nombre d’assurés adultes et enfants par type
-d’assurance et nombre d’assurés par type de
-franchise pour l’assurance de base
-
-Type et méthode de l’enquête
-
-Exhaustive
-
-Milieux interrogés
-
-Assureurs maladie vaudois
-
-Renseignement
-
-Facultatif
-
-Date de l’enquête
-
-1er janvier
-
-Périodicité
-
-Annuelle
-
-Milieu participant à l’enquête
-
--
-
-Dispositions particulières
-
--
-
-Coût de l’enquête pour le canton
-
-20 heures
-
-But de l’enquête
-
-Ex : Suivre l’évolution des contrats privés
-d’assurance maladie, le développement des
-diverses formes d’assurance (HMO,
-Bonus, …) et la répartition des assurés dans
-les divers niveaux de franchises à option
-
-Fiche no 5
-
-Adoptée par le Conseil d’Etat le 07.02.2000
-
-5/28
-
-Enquêtes réalisées en application des articles 8 et 9
-de la loi sur la statistique cantonale
-
-Organe responsable de l’enquête
-
-Service de recherche et d’information
+Service de recherche
 statistiques (SCRIS)
 
 Définition de l’enquête
@@ -2299,8 +1952,8 @@ de la statistique (OFS)
 Objet de l’enquête
 
 Relevé de l’établissement de provenance, de
-l’établissement de destination et de la
-localité de domicile des patients hospitalisés
+l’établissement de destination et de la localité
+de domicile des patients hospitalisés
 
 Type et méthode de l’enquête
 
@@ -2316,7 +1969,7 @@ Obligatoire
 
 Date de l’enquête
 
--
+–
 
 Périodicité
 
@@ -2324,11 +1977,15 @@ Annuelle
 
 Milieu participant à l’enquête
 
--
+–
 
 Dispositions particulières
 
-Arrêté du Conseil d’Etat réglant
+Arrêté
+du
+Conseil
+d’Etat
+réglant
 l’organisation des relevés d’informations
 hospitalières.
 Ce relevé complète la statistique médicale
@@ -2342,21 +1999,24 @@ Coût additionnel négligeable
 But de l’enquête
 
 Améliorer l’information sur les flux de
-patients entre les établissements et les
-régions
+patients entre les établissements et les régions
 
-Fiche no 6
+Fiche n° 6
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-6/28
+6
 
-Enquêtes réalisées en application des articles 8 et 9
+et
+
+d’information
+
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service de recherche et d’information
+Service de recherche
 statistiques (SCRIS)
 
 Définition de l’enquête
@@ -2367,10 +2027,10 @@ Objet de l’enquête
 
 Recensement des personnes présentes dans
 les établissements médico-sociaux (EMS).
-Variables relevées : identifiant anonyme,
-date de naissance, sexe, commune dernier
-domicile, provenance, date d’entrée, statut
-du pensionnaire, type de cas, type de séjour
+Variables relevées : identifiant anonyme, date
+de naissance, sexe, commune dernier
+domicile, provenance, date d’entrée, statut du
+pensionnaire, type de cas, type de séjour
 
 Type et méthode de l’enquête
 
@@ -2399,11 +2059,11 @@ Service de la santé publique
 
 Dispositions particulières
 
--
+–
 
 Coût de l’enquête pour le canton
 
-40 jours équivalents plein temps
+40 jours équivalent plein-temps
 
 But de l’enquête
 
@@ -2411,23 +2071,29 @@ Connaître le nombre et les caractéristiques
 des personnes hébergées dans le canton et
 suivre leur évolution dans le temps
 
-Fiche no 7
+Fiche n° 7
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-7/28
+7
 
-Enquêtes réalisées en application des articles 8 et 9
+et
+
+d’information
+
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service de recherche et d’information
+Service de recherche
 statistiques (SCRIS)
 
 Définition de l’enquête
 
-Recensement d’activité des Unités
+Recensement
+d’activité
+des
 d’accueil temporaire (UAT)
 
 Objet de l’enquête
@@ -2443,7 +2109,7 @@ Exhaustive
 
 Milieux interrogés
 
-Etablissements médico-sociaux disposant
+Etablissements
 d’une UAT
 
 Renseignement
@@ -2452,7 +2118,7 @@ Obligatoire
 
 Date de l’enquête
 
--
+–
 
 Périodicité
 
@@ -2479,18 +2145,29 @@ temporaire, ainsi que les caractéristiques de
 ces personnes et suivre l’évolution de ce
 mode de prise en charge
 
-Fiche no 8
+Fiche n° 8
 
 Adoptée par le Conseil d’Etat le 07.02.2000
+et modifiée par règlement du 18.12.2003
 
-8/28
+8
 
-Enquêtes réalisées en application des articles 8 et 9
+et
+
+d’information
+
+médico-sociaux
+
+Unités
+
+disposant
+
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service de recherche et d’information
+Service de recherche
 statistiques (SCRIS)
 
 Définition de l’enquête
@@ -2526,15 +2203,18 @@ Annuelle
 
 Milieu participant à l’enquête
 
--
+–
 
 Dispositions particulières
 
-Arrêté du Conseil d’Etat fixant les critères
-de classification des communes selon leur
+Arrêté du Conseil d’Etat fixant les critères de
+classification des communes selon leur
 capacité financière.
 Cette enquête comprend également une
-question relative aux fonctionnaires
+question
+relative
+aux
+fonctionnaires
 internationaux à laquelle les communes
 répondent dans la mesure de leurs
 possibilités. De même, les communes
@@ -2545,9 +2225,13 @@ information
 
 Coût de l’enquête pour le canton
 
-15 jours équivalent plein temps
+15 jours équivalent plein-temps
 
-9/28
+9
+
+et
+
+d’information
 
 But de l’enquête
 
@@ -2558,18 +2242,18 @@ contributions des communes), à des fins
 descriptives, d’analyse démographique et de
 perspectives démographiques
 
-Fiche no 9
+Fiche n° 9
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-10/28
+10
 
-Enquêtes réalisées en application des articles 8 et 9
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service de recherche et d’information
+Service de recherche
 statistiques (SCRIS)
 
 Définition de l’enquête
@@ -2580,8 +2264,8 @@ des Suisses établis
 Objet de l’enquête
 
 Nombre d’arrivées et de départs de Suisses
-établis par commune selon le sexe, l’âge et
-le type de mouvement
+établis par commune selon le sexe, l’âge et le
+type de mouvement
 
 Type et méthode de l’enquête
 
@@ -2605,16 +2289,16 @@ Annuelle
 
 Milieu participant à l’enquête
 
--
+–
 
 Dispositions particulières
 
-Ordonnance concernant l’exécution des
+Ordonnance concernant l’exécution
 relevés statistiques fédéraux
 
 Coût de l’enquête pour le canton
 
-5 jours équivalent plein temps
+5 jours équivalent plein-temps
 
 But de l’enquête
 
@@ -2625,13 +2309,19 @@ population des communes et du canton et un
 élément important pour l’établissement de
 perspectives démographiques régionalisées
 
-Fiche no 10
+Fiche n° 10
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-11/28
+11
 
-Enquêtes réalisées en application des articles 8 et 9
+et
+
+d’information
+
+des
+
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
@@ -2648,7 +2338,9 @@ spécialisé
 Objet de l’enquête
 
 Recensement des élèves suivant un ou
-plusieurs enseignements spécialisés.
+plusieurs
+enseignements
+spécialisés.
 Variables relevées: nom, date de naissance,
 sexe, lieu de naissance, nationalité, langue
 maternelle, domicile, type de handicap
@@ -2689,9 +2381,9 @@ développement
 
 Coût de l’enquête pour le canton
 
-25 jours équivalent plein temps
+25 jours équivalent plein-temps
 
-12/28
+12
 
 But de l’enquête
 
@@ -2699,13 +2391,13 @@ Recenser les élèves suivant un enseignement
 spécialisé selon les types de handicap ou
 troubles
 
-Fiche no 11
+Fiche n° 11
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-13/28
+13
 
-Enquêtes réalisées en application des articles 8 et 9
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
@@ -2760,29 +2452,30 @@ Conseillers en orientation OCOSP
 
 Dispositions particulières
 
--
+–
 
 Coût de l’enquête pour le canton
 
-80 jours équivalent plein temps
+80 jours équivalent plein-temps
 
-14/28
+14
 
 But de l’enquête
 
 Observer les projets de formation des élèves
-à la fin de leur scolarité obligatoire selon
-leur filière scolaire, évaluer les taux d’élèves
+à la fin de leur scolarité obligatoire selon leur
+filière scolaire, évaluer les taux d’élèves
 quittant l'école obligatoire sans projet de
 formation ultérieure, etc …
 
-Fiche no 12
+Fiche n° 12
 
 Adoptée par le Conseil d’Etat le 07.02.2000
+et modifiée par règlement du 18.12.2003
 
-15/28
+15
 
-Enquêtes réalisées en application des articles 8 et 9
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
@@ -2810,8 +2503,8 @@ profession
 Type et méthode de l’enquête
 
 Enquête basée sur un questionnaire rempli
-par les gymnasiens. L’enquête cherche à
-être exhaustive
+par les gymnasiens. L’enquête cherche à être
+exhaustive
 
 Milieux interrogés
 
@@ -2836,37 +2529,38 @@ Gymnases cantonaux
 
 Dispositions particulières
 
--
+–
 
 Coût de l’enquête pour le canton
 
-100 jours équivalent plein temps
+100 jours équivalent plein-temps
 
-16/28
+16
 
 But de l’enquête
 
-Observer les projets professionnels des
-élèves en fin de scolarité post-obligatoire et
-les types de formation envisagés. La
-périodicité de l’enquête permet une
-comparaison dans le temps et l’observation
-des voies privilégiées, l’étude des débouchés
-selon les voies, le taux d’élèves faisant une
-année de transition, etc …
+Observer les projets professionnels des élèves
+en fin de scolarité post-obligatoire et les
+types de formation envisagés. La périodicité
+de l’enquête permet une comparaison dans le
+temps et l’observation des voies privilégiées,
+l’étude des débouchés selon les voies, le taux
+d’élèves faisant une année de transition,
+etc …
 
-Fiche no 13
+Fiche n° 13
 
 Adoptée par le Conseil d’Etat le 07.02.2000
+et modifiée par règlement du 18.12.2003
 
-17/28
+17
 
-Enquêtes réalisées en application des articles 8 et 9
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
 
 Organe responsable de l’enquête
 
-Service de recherche et d’information
+Service de recherche
 statistiques (SCRIS)
 
 Définition de l’enquête
@@ -2874,19 +2568,19 @@ Définition de l’enquête
 Complément cantonal à la statistique des
 établissements de santé (Statistique
 administrative des hôpitaux) de l’Office
-fédéral de la statistique (OFS).
+fédéral de la statistique (OFS)
 
 Objet de l’enquête
 
 Relevé par division (A, B - réadaptation, B soins palliatifs, B – autre, C) : des journées
 d’hospitalisation sur l’année, de l’effectif des
 personnes hospitalisées au 31 décembre, du
-nombre total d’admissions durant l’année, des
-admissions par transfert interne durant l’année,
-du nombre de sorties durant l’année, des sorties
-par transfert interne durant l’année. Relevé du
-nombre de cas ambulatoires (patients traités)
-durant l’année.
+nombre total d’admissions durant l’année,
+des admissions par transfert interne durant
+l’année, du nombre de sorties durant l’année,
+des sorties par transfert interne durant
+l’année. Relevé du nombre de cas
+ambulatoires (patients traités) durant l’année.
 
 Type et méthode de l’enquête
 
@@ -2902,7 +2596,7 @@ Obligatoire
 
 Date de l’enquête
 
--
+–
 
 Périodicité
 
@@ -2910,372 +2604,114 @@ Annuelle
 
 Milieu participant à l’enquête
 
--
+–
 
 Dispositions particulières
 
-Arrêté du Conseil d’Etat réglant l’organisation
-des relevés statistiques, administratifs et
-comptables effectués auprès des établissements
-de santé hospitaliers et non hospitaliers. Ce
-relevé complète la statistique administrative des
-hôpitaux, volet de la statistique fédérale des
-établissements de santé.
+Arrêté
+du
+Conseil
+d’Etat
+réglant
+l’organisation des relevés statistiques,
+administratifs et comptables effectués auprès
+des établissements de santé hospitaliers et
+non hospitaliers. Ce relevé complète la
+statistique administrative des hôpitaux, volet
+de la statistique fédérale des établissements
+de santé.
 
 Coût de l’enquête pour le canton
 
 Coût additionnel négligeable
 
+18
+
+et
+
+d’information
+
 But de l’enquête
 
-Disposer, pour la planification hospitalière, de
-décompte d’activité par division (A, B, C) et de
-données sur le volume des cas traités en
-ambulatoire dans les hôpitaux.
+Disposer, pour la planification hospitalière,
+de décompte d’activité par division (A, B, C)
+et de données sur le volume des cas traités en
+ambulatoire dans les hôpitaux
 
-18/28
+Fiche n° 14
 
-Fiche no 14
+Adoptée par le Conseil d’Etat le 05.05.2000
 
-Adopté par le Conseil d’Etat le 5 mai 2000
+19
 
-Fiche no 15
+Fiche n° 15
 
 Adoptée par le Conseil d’Etat le 14.08.2000
+et supprimée par règlement du 18.12.2003
 
-Fiche no 16
+Fiche n° 16
 
 Adoptée par le Conseil d’Etat le 08.10.2001
+et supprimée par règlement du 18.12.2003
 
-19/28
-
-Enquête réalisée en application des articles 8 et 9
-de la loi sur la statistique cantonale
-(Annexe au règlement d’application du 7 février 2000
-de la loi sur la statistique cantonale)
-
-Organe responsable de l’enquête
-
-Office cantonal d’orientation scolaire et
-professionnelle (OCOSP)
-
-Définition de l’enquête
-
-Etude sur la réalisation des projets de
-formation et des projets professionnels des
-élèves issus de l’Ecole de diplôme
-
-Objet de l’enquête
-
-Connaissance des filières de formation et des
-filières professionnelles effectivement choisies
-2 ans après l’obtention du titre
-
-Type et méthode de l’enquête
-
-Questionnaires anonymes soumis par poste,
-dépouillement et analyse des réponses
-individuelles
-
-Milieux interrogés
-
-Les 600 élèves ayant réussi leur diplôme en juin
-2000
-
-Renseignement
-
-Facultatif
-
-Périodicité
-
-Occasionnelle
-
-Date de l’enquête
-
-Septembre 2002
-
-Milieu participant à l’enquête
-
-OCOSP (Office cantonal d’orientation scolaire
-et professionnelle, secteur gymnases), CDGV
-(conférence des directeurs des gymnases
-vaudois)
-
-20/28
-
-Dispositions particulières
-
-Arrêté du Conseil d’Etat ordonnant la mise sur
-pied d’une enquête directe portant sur la
-réalisation des projets de formation et projets
-professionnels des élèves issus de l’Ecole de
-diplôme
-
-Coût de l’enquête
-
-1’100 francs et 120 jours de travail à plein
-temps à la charge de l’OCOSP
-
-Fiche no 17
+Fiche n° 17
 
 Adoptée par le Conseil d’Etat le 12.08.2002
+et supprimée par règlement du 12.08.2009
 
-21/28
-
-Enquête réalisée en application des articles 8 et 9
-de loi sur la statistique cantonale
-(annexe au règlement d’application du 7 février 2000
-de la loi sur la statistique cantonale)
-
-Organe responsable de l’enquête
-
-Le Département de la sécurité et de
-l’environnement, par le Service de
-l’aménagement du territoire (SAT).Le Canton
-de Vaud a identifié ces dernières décennies un
-étalement urbain important. Les centres urbains
-sont peu à peu délaissés au profit de zones
-périurbaines et rurales, principalement lors de la
-recherche d’un logement. Existe-t-il des
-alternatives à la ville étalée ? Est-ce que de
-nouveaux types d’habitats seraient susceptibles
-de concurrencer ce modèle ? Les habitants sontils très attachés à l’idée de la villa individuelle
-ou sont il prêts à quelques concessions : Quel est
-le degré de flexibilité des aspirations
-résidentielles des ménages ?
-Le Département de l’économie, par le Service
-de l’économie, du logement et du tourisme
-(SELT). Le SELT mène actuellement des
-réflexions sur la politique cantonale du
-logement. L’objectif est de proposer, en
-collaboration avec les acteurs privés et publics
-concernés, des mesures qui visent à diminuer la
-pénurie et à réguler le marché du logement. Un
-constat partagé par tous les participants est qu’il
-y a un manque important d’informations sur la
-demande du marché du logement.
-Le Département des finances, par le Service
-cantonal de recherche et d’informations
-statistiques (SCRIS) participe à l’élaboration du
-plan de sondage. Il fonctionne aussi comme
-conseiller dans l’élaboration du questionnaire et
-l’analyse des données récoltées.
-
-Définition de l’enquête
-
-Approfondissement des connaissances
-concernant la demande sur le marché du
-logement.
-
-22/28
-
-Objet de l’enquête
-
-Par l’enquête nous envisageons d’obtenir des
-informations des ménages sur les quatre
-domaines suivants :
-- le logement (confort, surface, nombre de
-pièces, adaptabilité du logement, etc.);
-- l’environnement social (relations de voisinage,
-identification au quartier, etc.);
-- l’accessibilité aux services de base (écoles,
-garderies, commerces, transports, etc.);
-- la qualité de vie (air, bruit, espaces publics,
-etc.).
-
-Type et méthode de l’enquête
-
-Sondage téléphonique (questionnaire) par
-échantillonnage.
-
-Milieux interrogés
-
-Ménages qui résident actuellement dans
-l’agglomération Lausanne – Morges (périmètre
-OFS 2000).
-
-Renseignement
-
-La réponse au questionnaire est facultative.
-
-Date de l’enquête
-
-Mai – juin 2004.
-
-Milieux participant à l’enquête
-
-L’étude est effectuée en collaboration avec
-l’Institut de Géographie de l’Université de
-Lausanne (IGUL – professeur A. Da Cunha). Le
-pilotage de l’étude se fait en collaboration entre
-le SELT, le SCRIS, et le SAT. Un institut
-spécialisé dans la réalisation de sondages
-téléphoniques effectuera le sondage.
-
-Coûts pour le canton
-
-La collaboration avec l’IGUL est organisée sur
-la base d’un contrat de coopération entre le
-canton et les Hautes écoles. L’objectif de ce
-contrat est que les services cantonaux puissent
-bénéficier des connaissances et expériences des
-Hautes Écoles et que les Hautes écoles puissent
-enrichir leurs connaissances et expériences en
-travaillent sur des projets concrets.
-Le coût du sondage par questionnaire auprès de
-la population de l’agglomération Lausanne –
-Morges est estimé à SFr. 90'000.– (3'000
-entretiens téléphoniques) selon le tableau cidessous :
-
-23/28
-
-planning
-
-action
-
-responsable
-
-décembre2003/janvier 2004
-
-la démarche
-
-IGUL-SELT-SCRIS-SAT -
-
-février/mars 2004
-
-coûts
-
-la méthodologie
-
-IGUL-SELT-SCRIS-SAT -
-
-le plan de sondage
-
-IGUL-SCRIS
-
--
-
-la rédaction du questionnaire
-
-IGUL
-
--
-
-mai 2004
-
-administration de l’enquête par un institut de sondage
-
-institut de sondage
-
-mai 2004
-
-analyse des résultats du questionnaire
-
-IGUL
-
--
-
-entretiens avec les acteurs offrant des logements
-
-IGUL
-
--
-
-document final
-
-IGUL
-
-mai/juin 2004
-
-SFr. 90'000
-
-total (estimation)
-
-SFr. 90'000
-
-Le financement se fait par le budget du Plan
-directeur cantonal, validé par le Grand Conseil.
-Les demandes de cofinancement en cours
-viendront en déduction de la part cantonale.
-Deux cofinancements importants sont déjà
-acquis :
-- Conseil économique du canton de Vaud
-SFr. 15'000.–
-- Société vaudoise de logements à loyer modérés
-SFr. 12'500.–.
-Quatre demandes de cofinancement sont
-actuellement encore à l’étude :
-- Chambre vaudoise immobilière (CVI)
-- Asloca Vaud
-- Commune de Lausanne
-- Lausanne Région.
-But de l’enquête
-
-Identifier les aspirations résidentielles des
-ménages qui résident actuellement dans
-l’agglomération Lausanne – Morges (périmètre
-OFS 2000).
-
-Fiche no 18
+Fiche n° 18
 
 Adoptée par le Conseil d’Etat le 28.04.2004
+et supprimée par règlement du 12.08.2009
 
-24/28
+Fiche n° 19
 
-Enquête réalisée en application des articles 8 et 9
+Adoptée par le Conseil d’Etat le 25.08.2004
+et supprimée par règlement du 12.08.2009
+
+Fiche n° 20
+
+Adoptée par le Conseil d’Etat le 16.08.2006
+et supprimée par règlement du 12.08.2009
+
+20
+
+Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
-(Annexe au règlement d’application du 7 février 2000
-de la loi sur la statistique cantonale)
 
 Organe responsable de l’enquête
 
-Service de l’éducation physique et du sport
-(SEPS)
-Service de recherche et d’informations
-statistiques (SCRIS)
+Service
+cantonal
+de
+recherche
+d’information statistiques (SCRIS)
 
 Définition de l’enquête
 
-Enquête sur les activités physiques et
-sportives des jeunes Vaudois durant leurs
-loisirs
+Enquête sur l’accueil de jour des enfants
+en milieu préscolaire et parascolaire
 
 Objet de l’enquête
 
-•
-
-Activités physiques et sportives pratiquées
-par les jeunes dès l’âge de 5 ans hors du
-cadre scolaire : types d’activités, fréquences,
-appartenance à des clubs sportifs
-
-•
-
-Raisons des choix effectués, respectivement
-les freins à certains de ces choix
-
-•
-
-Activités non sportives auxquelles les jeunes
-consacrent leur temps libre
-
-•
-
-Caractéristiques socio-démographiques
-pouvant avoir une influence sur la pratique
-sportive
+Données financières des réseaux d’accueil de
+jour. Offre, utilisation, personnel et données
+financières des institutions d’accueil collectif
+de jour. Offre, utilisation et données
+financières des structures de coordination de
+l’accueil familial de jour
 
 Type et méthode de l’enquête
 
-Enquête par sondage
+Enquête exhaustive par questionnaire à l’aide
+d’une application de type Internet
 
 Milieux interrogés
 
-Elèves des classes de degré enfantin (2ème
-année), primaire et secondaire inférieur y
-compris classes de développement, les élèves
-des Ecoles de diplôme et de maturité, ainsi que
-ceux de la formation professionnelle.
+Institutions d’accueil collectif de jour des
+enfants, structures de coordination de
+l’accueil familial de jour et réseaux d’accueil
+de jour des enfants
 
 Renseignement
 
@@ -3283,125 +2719,51 @@ Obligatoire
 
 Date de l’enquête
 
-Janvier-février 2005
+Période de référence : novembre
 
-Milieu participant à l’enquête
+Périodicité
 
-Service de l’éducation physique et du sport
-(SEPS)
-Etablissements scolaires DGEO, DGEP
-Service cantonal de recherche et d’information
-statistiques (SCRIS)
+Annuelle
 
-25/28
+Milieux participant à l’enquête
+
+Fondation d’accueil de jour des enfants
+(FAJE), réseaux d’accueil de jour des
+enfants, institutions d’accueil collectif de jour
+des enfants, structures de coordination de
+l’accueil familial de jour
 
 Dispositions particulières
 
-–
+Le Service de protection de la jeunesse (SPJ)
+fournit chaque année la liste des institutions
+d’accueil collectif de jour préscolaire et
+parascolaire au sens de l’article 9 LAJE.
+Les institutions d’accueil collectif de jour
+non subventionnées n’ont pas à renseigner les
+données financières
 
-Coût de l’enquête
+21
 
-Frs 125'000.– et 4 mois ETP
+et
 
-But de l’enquête
+Coût de l’enquête pour le Canton
 
-Permettre de repenser, tant du point de vue de
-l’école que de celui des clubs sportifs, les
-contenus de la formation de l’encadrement et
-ceux de l’enseignement, de donner les moyens
-de suivre à terme l’évolution des mentalités et
-des pratiques sportives, de mieux orienter la
-promotion des activités afin de répondre de
-manière adéquate aux besoins exprimés et de
-stimuler les jeunes dans une pratique sportive
-saine, motivante et régulière
-Adoptée par le Conseil d’Etat le 25.08.2004
-
-Fiche n° 19
-
-26/28
-
-Enquête réalisée en application des articles 8 et 9
-de la loi sur la statistique cantonale
-(Annexe au règlement d’application du 7 février 2000
-de la loi sur la statistique cantonale)
-Organe responsable de l’enquête
-
-Le Service des assurances sociales et de
-l’hébergement et le Service de prévoyance et
-d’aide sociales
-
-Définition de l’enquête
-
-Evaluation des besoins en prestations de relève à
-domicile et d’accueil temporaire en institution,
-en faveur des familles qui vivent à domicile avec
-une personne handicapée de 18 ans et plus
-
-Objet de l’enquête
-
-Evaluer le volume de prestations de relève et
-d’accueil temporaire en institution à planifier au
-plan régional, afin d’estimer le financement
-nécessaire dès 2008
-
-Type et méthode de l’enquête
-
-Questionnaire épistolaire
-
-Milieux interrogés
-
-Les parents ou proches qui vivent à domicile
-avec une personne handicapée âgée de 18 ans et
-plus, au bénéfice d’une allocation pour impotent
-à domicile
-
-Renseignement
-
-Facultatif
-
-Date de l’enquête
-
-octobre 2006
-
-Milieu participant à l’enquête
-
-Service cantonal de recherche et d’information
-statistiques (SCRIS), Office cantonal de
-l’assurance invalidité
-
-Disposition particulière
-
-Arrêté du Conseil d’Etat ordonnant la mise sur
-pied d’une enquête directe auprès des parents ou
-proches qui vivent à domicile avec une personne
-handicapée âgée de 18 ans et plus, au bénéfice
-d’une allocation pour impotent
-L’Office cantonal de l’Assurance invalidité se
-charge de l’envoi des questionnaires sur la base
-de son propre fichier d’adresses
-
-Coût de l’enquête pour le canton
-
-Fr. 5'000 francs et 18 jours (EPT)
-
-27/28
+25 jours équivalent plein-temps par an
 
 But de l’enquête
 
-Confirmer ou infirmer l’opportunité de
-développer les prestations de relève à domicile
-de l’unité PHARE de Pro Infirmis Vaud en
-faveur des familles vivant à domicile avec une
-personne handicapée de 18 ans et plus (les
-prestations sont actuellement limitées aux
-familles avec un mineur handicapé), et les
-prestations d’accueil temporaire en institution
-Evaluer les besoins par type de prestation, afin
-d’estimer les coûts d’un renforcement dès 2008
+Collecter des informations en vue d’évaluer
+les besoins, l’offre et leur adéquation dans le
+domaine de l’accueil de jour des enfants.
+Ceci dans le cadre de la mission de la
+Fondation d’accueil de jour des enfants qui
+vise notamment à coordonner et à favoriser le
+développement de l’offre en matière
+d’accueil de jour
 
-Fiche no 20
+Fiche n° 21
 
-Adoptée par le Conseil d’Etat le 16.08.2006
+Adoptée par le Conseil d’Etat le 12.08.2009
 
-28/28
+22
