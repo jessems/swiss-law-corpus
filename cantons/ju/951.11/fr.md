@@ -3,234 +3,225 @@ jurisdiction: "JU"
 number: "951.11"
 title: "Loi sur la Banque cantonale du Jura"
 lang: "fr"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/48657/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/48659/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9185"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-951.11
+Loi sur la Banque cantonale du Jura
 
-Loi
-sur la Banque cantonale du Jura
 du 26 octobre 1978
 
 L'Assemblée constituante de la République et Canton du Jura,
-vu l'article 127 de la Constitution cantonale1),
+
+vu l'article 127 de la Constitution cantonale[^1],
+
 arrête :
 
 l. Dispositions générales
-Forme juridique
 
-Article premier 1 La Banque cantonale du Jura (ci-après appelée : "la
-Banque") est une société anonyme au sens de la présente loi.
-2
+###### Article premier Forme juridique
 
-Pour autant que cette dernière ne contienne pas de dispositions
-contraires, ce sont les prescriptions du Code des obligations2) qui
-s'appliquent, sous réserve des dispositions de la loi fédérale sur les
-banques et les caisses d'épargne3).
-Siège
+<sup>1</sup> La Banque cantonale du Jura (dénommée ci-après : "la Banque") est créée sous la forme d'une société anonyme au sens de la présente loi.[^2]
 
-Art. 2 La Banque a son siège et sa direction générale à Porrentruy. Elle
-peut ouvrir des succursales, agences et bureaux sur le territoire du
-Canton.
+<sup>2</sup> Pour autant que cette dernière ne contienne pas de dispositions contraires, ce sont les prescriptions du Code des obligations[^3] qui s'appliquent, sous réserve des dispositions de la loi fédérale sur les banques et les caisses d'épargne[^4].
 
-But
+###### Art. 1a[^5] Terminologie
 
-Art. 3 La Banque a pour but de contribuer au développement
-économique et social du Canton en pourvoyant aux besoins d'argent et
-de crédits, ainsi qu'en offrant des dépôts d'épargne productifs d'intérêts.
-II. Fonds propres et garantie de l'Etat
+Les termes utilisés dans la présente loi pour désigner des personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-Capital social
+###### Art. 2[^2] Siège
 
-Art. 4 1 Le capital social de la Banque est divisé en actions au porteur,
-entièrement libérées. Le montant du capital social et la procédure
-d'augmentation sont fixés par les statuts.
-2
+La Banque a son siège et sa direction à Porrentruy. Elle peut ouvrir des succursales, agences et bureaux.
 
-Le Canton détient au moins 51% du capital social; il ne peut aliéner
-cette participation minimale. Au-delà de ce minimum, tout porteur
-d'actions est un actionnaire privé.
+###### Art. 3 But
 
-1
+La Banque a pour but de contribuer au développement économique et social du Canton en pourvoyant aux besoins d'argent et de crédits, ainsi qu'en offrant des dépôts d'épargne productifs d'intérêts.
 
-951.11
+# II. Fonds propres et garantie de l'Etat
 
-Autres fonds
-propres
+###### Art. 4[^2] Capital social
 
-Art. 5 La Banque peut se créer d'autres fonds propres en constituant
-des réserves.
+<sup>1</sup> Le capital social de la Banque est divisé en actions, entièrement libérées. Le montant du capital social et sa procédure de modification sont fixés par les statuts.
 
-Garantie de l'Etat
+<sup>2</sup> Le Canton détient au moins 51% du capital social. Au-delà de ce minimum, tout titulaire d'actions est un actionnaire privé.
 
-Art. 6 Le canton du Jura garantit les engagements de la Banque dans la
-mesure où les fonds propres de cette dernière n'y suffisent pas.
-III. Domaine d'activité
+###### Art. 5 Autres fonds propres
 
-Champ d'activité
+La Banque peut se créer d'autres fonds propres en constituant des réserves.
 
-Art. 7 La Banque traite toutes affaires hypothécaires et commerciales y
-compris le commerce de titres.
+###### Art. 6[^2] Garantie de l'Etat
 
-Rayon d'activité
+<sup>1</sup> La République et Canton du Jura garantit les engagements de la Banque dans la mesure où les fonds propres de cette dernière et les créances découlant d'engagements de rang subordonné n'y suffisent pas.
 
-Art. 8 1 Dans le domaine des crédits, la Banque exerce essentiellement
-son activité sur le territoire du canton du Jura.
-2
+<sup>2</sup> La Banque rémunère la garantie en versant annuellement à l'Etat un montant compris entre 0,6 et 1 pour cent de ses fonds propres exigibles. Ceux-ci sont déterminés d'après la législation fédérale sur les banques, sans tenir compte du privilège des banques cantonales, et sur la base des comptes de la Banque de l'année précédente.
 
-Il lui est possible de traiter des affaires avec le reste de la Suisse et
-l'étranger, pour autant qu'il n'en résulte, pour elle, aucun risque particulier
-et que les besoins en argent et en crédits du Canton n'en soient pas
-lésés.
-IV. Organisation
-Statuts
+<sup>3</sup> Après consultation du conseil d'administration, le Gouvernement fixe chaque année le montant de la rémunération, par voie d'arrêté, en tenant compte de la situation financière de la Banque, notamment de son taux de couverture des fonds propres exigibles, et de la conjoncture.
 
-Art. 9 La Banque est régie par les statuts adoptés par l'assemblée
-générale des actionnaires.
+# III. Domaine d'activité
 
-Règlement
-général
+###### Art. 7[^2] Champ d'activité
 
-Art. 10 Le règlement concernant la conduite des affaires est élaboré par
-le conseil d'administration après consultation du Gouvernement.
+<sup>1</sup> Dans le respect d'une saine gestion, la Banque offre les prestations usuelles d'une banque universelle de proximité.
 
-Organes de la
-Banque
+<sup>2</sup> La Banque exerce et développe son activité en maintenant un niveau approprié des risques.
 
-Art. 11 1 Les organes de la Banque sont :
-a) l'assemblée générale des actionnaires;
-b) le conseil d'administration;
-c) le comité de Banque;
-d) la direction;
-e) l'organe de contrôle (selon le Code des obligations).
-2
+###### Art. 8 Rayon d'activité
 
-Les fonctionnaires des contributions ainsi que le personnel d'autres
-établissements bancaires ne peuvent pas faire partie des organes de la
-Banque. Pour le reste, les incompatibilités sont réglées par la loi
-d'incompatibilité4)5).
-3
+<sup>1</sup> Dans le domaine des crédits, la Banque exerce essentiellement son activité sur le territoire du canton du Jura.
 
-…8)
+<sup>2</sup> Il lui est possible de traiter des affaires avec le reste de la Suisse et l'étranger, pour autant qu'il n'en résulte, pour elle, aucun risque particulier et que les besoins en argent et en crédits du Canton n'en soient pas lésés.
 
-2
+# IV. Organisation
 
-951.11
+###### Art. 9 Statuts
 
-Assemblée
-générale
+La Banque est régie par les statuts adoptés par l'assemblée générale des actionnaires.
 
-Art. 12 L'assemblée générale est l'organe suprême de la Banque.
+###### Art. 10[^2] Règlement général
 
-Conseil
-d'administration
+Après consultation du Gouvernement, le conseil d'administration adopte un règlement général d'organisation de la Banque qui régit la conduite des affaires.
 
-Art. 13 1 Le conseil d'administration se compose de onze membres,
-dont six sont élus par le Gouvernement et cinq par les actionnaires
-privés, lors de l'assemblée générale.
-2
+###### Art. 11 Organes de la Banque
 
-Il comprendra au maximum un membre du Gouvernement.
+<sup>1</sup> Les organes de la Banque sont :
 
-3
+- a) l'assemblée générale des actionnaires;
+- b) le conseil d'administration;
+- c) la direction;
+- d) l'organe de révision.[^2]
 
-Il se constitue lui-même, à l'exception du président qui est nommé par
-le Gouvernement.
-Comité de
-Banque
+<sup>2</sup> Les collaborateurs du Service des contributions ne peuvent pas faire partie des organes de la Banque. Pour le reste, les incompatibilités sont réglées par la loi d'incompatibilité[^6].[^2]
 
-Art. 14 1 Le comité de Banque se compose de trois membres choisis au
-sein du conseil d'administration et nommés conformément aux statuts.
-2
+<sup>3</sup> …[^7]
 
-Aucun membre du Gouvernement ne peut faire partie du comité de
-Banque.
-3
+###### Art. 12 Assemblée générale
 
-Le président du conseil d'administration préside également le comité de
-Banque.
-Direction
-générale
+<sup>1</sup> L'assemblée générale est l'organe suprême de la Banque.
 
-Art. 15 La gestion de la Banque est confiée à une direction générale
-dont les membres sont nommés conformément aux statuts.
+<sup>2</sup> Le Gouvernement désigne les représentants de l'Etat à l'assemblée générale.[^5]
 
-Organe de
-contrôle
+###### Art. 13[^2] Conseil d'administration
 
-Art. 16 1 L'organe de contrôle assume le contrôle prévu par la législation
-fédérale pour les sociétés anonymes.
-2
+<sup>1</sup> Le conseil d'administration se compose de sept membres dont quatre sont désignés par le Gouvernement et trois sont élus par les actionnaires privés lors de l'assemblée générale.
 
-Représentation
-envers les tiers
+<sup>2</sup> Les membres doivent disposer des compétences nécessaires.
 
-Sa composition et sa nomination sont fixées par les statuts.
+<sup>3</sup> Le conseil d'administration se constitue lui-même, à l'exception du président qui est nommé par le Gouvernement.
 
-Art. 17 La Banque est engagée par la signature collective à deux de
-personnes autorisées.
-V. Responsabilité
-Art. 18 Tous les organes ainsi que l'ensemble du personnel de la
-Banque sont responsables de l'exécution de leurs obligations
-conformément à la législation fédérale en vigueur.
+###### Art. 14[^8]
 
-3
+###### Art. 15[^2] Direction
 
-951.11
+La gestion de la Banque est confiée à la direction dont les membres sont nommés conformément aux statuts.
 
-VI. Répartition du bénéfice
-Art. 196) 1 Cinq pour cent au minimum du bénéfice net est attribué au
-fonds de réserve.
-2
+###### Art. 16 Organe de révision[^2]
 
-Après versement d'un dividende de 5%, le solde est distribué comme
-super-dividende ou consacré à la constitution de réserves.
-VII. Dispositions finales
-Dissolution
+<sup>1</sup> L'organe de révision assume le contrôle conformément au Code des obligations[^3].[^2]
 
-Art. 20 1 La dissolution de la société peut être décidée par l'assemblée
-générale réunissant les voix des trois quarts du capital social, après
-consultation du conseil d'administration et avec l'approbation du
-Parlement.
-2
+<sup>2</sup> Sa composition et sa nomination sont fixées par les statuts.
 
-La liquidation de la Banque se fait selon les dispositions du Code des
-obligations2).
-Entrée en
-vigueur
+###### Art. 17[^2] Représentation envers les tiers
 
-Art. 21 Le Gouvernement fixe la date de l'entrée en vigueur7) de la
-présente loi.
+La Banque est engagée par la signature collective à deux de personnes autorisées conformément à ses statuts.
+
+###### Art. 17a[^5] Obligation d'information
+
+<sup>1</sup> La Banque, notamment son conseil d'administration, a l'obligation d'informer, sans délai et de manière appropriée, d'office ou sur requête, le Gouvernement de tout élément nécessaire ou utile à l'Etat pour lui permettre d'exercer ses droits ou d'évaluer les conséquences d'une éventuelle obligation.
+
+<sup>2</sup> Cette obligation d'information existe indépendamment des droits de l'Etat en tant qu'actionnaire ou de ceux des membres du conseil d'administration nommés par le Gouvernement.
+
+<sup>3</sup> En outre, eu égard à la garantie de l'Etat, le conseil d'administration remet chaque année au Gouvernement un rapport de l'organe de révision ou d'un réviseur indépendant portant notamment sur :
+
+- a) tout élément susceptible d'avoir une incidence sur la garantie de l'Etat;
+- b) la stratégie arrêtée par le conseil d'administration;
+- c) la situation des fonds propres;
+- d) l'inventaire et l'évaluation des risques;
+- e) la vérification des provisions et des amortissements;
+- f) tout élément susceptible de s'écarter des dispositions légales, réglementaires ou statutaires ou des principes commerciaux, notamment du but, du champ d'activité et du rayon d'activité de la Banque;
+- g) la situation de la Banque par rapport aux autres banques cantonales et les mesures qu'elle envisage de prendre en cas d'écart à la moyenne;
+- h) les résultats annuels et intermédiaires de la Banque;
+- i) le plan financier, le budget et les prévisions.
+
+<sup>4</sup> En tous les cas, le secret bancaire et le secret des affaires sont respectés.
+
+# V. Responsabilité
+
+###### Art. 18
+
+Tous les organes ainsi que l'ensemble du personnel de la Banque sont responsables de l'exécution de leurs obligations conformément à la législation fédérale en vigueur.
+
+# VI. Répartition du bénéfice
+
+###### Art. 19[^8]
+
+# VII. Dispositions finales
+
+###### Art. 20[^2] Dissolution
+
+<sup>1</sup> La dissolution de la société nécessite l'approbation du Parlement, après consultation du Gouvernement et du conseil d'administration.
+
+<sup>2</sup> Au surplus, les dispositions du Code des obligations[^3] s'appliquent.
+
+###### Art. 20a[^5] Disposition transitoire
+
+<sup>1</sup> Les dispositions concernant le nombre de membres du conseil d'administration, le comité de banque et la qualité de membre du conseil d'administration d'un membre du Gouvernement s'appliquent dans leur teneur précédant l'entrée en vigueur du présent article jusqu'au terme de la période de fonction en cours de tous les membres du conseil d'administration.
+
+<sup>2</sup> Si les dispositions concernant la rémunération de la garantie de l'Etat entrent en vigueur en cours d'année, la rémunération due par la banque est calculée pro rata temporis.
+
+###### Art. 20b[^5] Modification du droit en vigueur
+
+<sup>1</sup> La loi d'incompatibilité du 29 avril 1982[^9] est modifiée comme il suit :
+
+Article 6, chiffre 4
+
+…[^10]
+
+<sup>2</sup> Le décret du 23 mars 1994 concernant la révision générale des valeurs officielles d'immeubles et de forces hydrauliques[^11] est modifié comme il suit :
+
+###### Article 20
+
+, alinéa 2
+
+…[^12]
+
+<sup>3</sup> Le décret du 6 décembre 1978 concernant le fonds des dommages causés par les éléments[^13] est modifié comme il suit :
+
+Article 4
+
+…[^12]
+
+<sup>4</sup> La loi du 26 octobre 1978 sur l'assurance du bétail[^14] est modifiée comme il suit :
+
+Article 28
+
+…[^10]
+
+<sup>5</sup> Le décret du 21 décembre 1978 sur la Banque cantonale du Jura est abrogé.
+
+###### Art. 21 Entrée en vigueur
+
+Le Gouvernement fixe la date de l'entrée en vigueur[^15] de la présente loi.
+
 Delémont, le 26 octobre 1978
 
-AU NOM DE L'ASSEMBLEE CONSTITUANTE
-DE LA REPUBLIQUE ET CANTON DU JURA
-Le président : François Lachat
-Le secrétaire général : Joseph Boinay
+AU NOM DE L'ASSEMBLEE CONSTITUANTE DE LA REPUBLIQUE ET CANTON DU JURA Le président : François Lachat Le secrétaire général : Joseph Boinay
 
-1)
-2)
-3)
-4)
-5)
-
-6)
-
-7)
-8)
-
-RSJU 101
-RS 220
-RS 952.0
-RSJU 170.31
-Nouvelle teneur selon l'art. 13, al. 3, de la loi d'incompatibilité du 29 avril 1982, en
-vigueur depuis le 1er janvier 1983
-Nouvelle teneur selon le ch. I de la loi du 5 juillet 1984, en vigueur depuis le 1er
-octobre 1984
-1er janvier 1985
-Abrogé par le ch. l de la loi du 26 avril 2006, en vigueur depuis le 1er août 2006
-
-4
+[^1]: RSJU 101
+[^2]: Nouvelle teneur selon le ch. I de la loi du 27 mai 2009, en vigueur depuis le 1er septembre 2009
+[^3]: RS 220
+[^4]: RS 952.0
+[^5]: Introduit par le ch. I de la loi du 27 mai 2009, en vigueur depuis le 1er septembre 2009
+[^6]: RSJU 170.31
+[^7]: Abrogé par le ch. l de la loi du 26 avril 2006, en vigueur depuis le 1er août 2006
+[^8]: Abrogé par le ch. I de la loi du 27 mai 2009, en vigueur depuis le 1er septembre 2009
+[^9]: RSJU 170.31
+[^10]: Texte inséré dans ladite loi
+[^11]: RSJU 641.543.1
+[^12]: Texte inséré dans ledit décret
+[^13]: RSJU 874.1
+[^14]: RSJU 916.61
+[^15]: 1er janvier 1985
+[^16]: Nouvelle teneur selon l'art. 13, al. 3, de la loi d'incompatibilité du 29 avril 1982, en vigueur depuis le 1er janvier 1983
+[^17]: Nouvelle teneur selon le ch. I de la loi du 5 juillet 1984, en vigueur depuis le 1er octobre 1984
