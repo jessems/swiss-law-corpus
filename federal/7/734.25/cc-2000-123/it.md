@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/123"
 title: "Ordinanza del 2 febbraio 2000 sulla procedura d'approvazione dei piani di impianti elettrici (OPIE)"
 short: "OPIE"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-123-20070101-it-pdf-a.pdf"
+version: "2009-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20090901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-123-20090901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di impianti elettrici
 734.25
 
 (OPIE)
-del 2 febbraio 2000 (Stato 12 dicembre 2006)
+del 2 febbraio 2000 (Stato 1° settembre 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 16 capoverso 7 delle legge del 24 giugno 19021 sugli impianti
@@ -65,9 +65,9 @@ RS 611.010
 3
 RS 734.1
 4
-[RU 1989 1834, 1992 2499 art. 15 n. 1, 1997 1008 all. n.3, 1998 54 all. n. 4, 1999 704 n.
-II 20, 2000 762 n. I 4. RU 2002 128 art. 43]. Vedi ora l’O del 7 nov. 2001 concernente gli
-impianti elettrici a bassa tensione (RS 734.27).
+[RU 1989 1834, 1992 2499 art. 15 n. 1, 1997 1008 all. n.3, 1998 54 all. n. 4, 1999 704
+n. II 20, 2000 762 n. I 4. RU 2002 128 art. 43]. Vedi ora l’O del 7 nov. 2001 concernente
+gli impianti elettrici a bassa tensione (RS 734.27).
 
 1
 
@@ -89,6 +89,81 @@ sugli apparecchi e i sistemi di protezione utilizzati in ambienti esplosivi.
 
 veicoli si applica l’ordinanza del 2 febbraio 20007 sulla procedura d’approvazione
 dei piani di impianti ferroviari.
+
+Sezione 1a:8 Procedura del piano settoriale
+Art. 1a
+1 Le linee ad alta tensione con una tensione nominale di 220 kV e superiore (50 Hz)
+
+possono essere approvate soltanto se in precedenza sono state definite dato acquisito
+in una procedura del piano settoriale.
+2 Le nuove linee possono essere approvate senza previa procedura del piano setto-
+
+riale se:
+a.
+
+la loro lunghezza non supera i due chilometri;
+
+b.
+
+le zone protette in virtù del diritto federale e cantonale sono rispettate; e
+
+c.
+
+i requisiti definiti nell’ordinanza del 23 dicembre 19999 sulla protezione
+dalle radiazioni non ionizzanti (ORNI) possono essere soddisfatti senza
+dover ricorrere ad un permesso speciale.
+
+3 La sostituzione, la modifica e l’ampliamento delle linee esistenti possono essere
+
+approvati senza previa procedura del piano settoriale se:
+
+5
+6
+7
+8
+9
+
+2
+
+a.
+
+sono state esaurite le possibilità di raggruppamento delle linee esistenti con
+altre linee;
+
+b.
+
+i pali esistenti vengono spostati di non oltre 50 metri lateralmente all’asse
+della linea e innalzati di non oltre 10 metri;
+
+c.
+
+i conflitti di utilizzazione all’interno del corridoio della linea esistente possono essere risolti;
+
+d.
+
+i conflitti concernenti zone protette in virtù del diritto federale e cantonale
+possono essere appianati mediante provvedimenti di sostituzione; e
+
+e.
+
+i requisiti definiti nell’ORNI possono essere soddisfatti senza dover ricorrere
+ad un permesso speciale.
+
+RS 734.26
+RS 734.6
+RS 742.142.1
+Introdotta dal n. I dell’O del 24 giu. 2009, in vigore dal 1° set. 2009
+(RU 2009 3507).
+RS 814.710
+
+Procedura d’approvazione dei piani di impianti elettrici
+
+734.25
+
+4 Previa consultazione con i servizi specializzati della Confederazione e dei Cantoni
+
+interessati competenti in materia, l’Ufficio federale dell’energia (Ufficio federale)
+decide se è necessario svolgere una procedura del piano settoriale.
 
 Sezione 2: Procedura d’approvazione dei piani
 Art. 2
@@ -122,8 +197,10 @@ gli effetti sull’ambiente e la pianificazione del territorio;
 f.
 
 la conformità alla pianificazione del territorio, in particolare ai piani direttori
-e d’utilizzazione cantonali.
+e d’utilizzazione cantonali;
 
+g.10 l’esito degli accertamenti volti a stabilire la necessità di svolgere o no una
+procedura del piano settoriale ed eventualmente l’esito di quest’ultima.
 2 L’Ispettorato emana direttive concernenti il genere, la presentazione, il contenuto e
 
 la quantità dei documenti da presentargli.
@@ -145,22 +222,20 @@ a corrente forte
 1 Nei piani di un impianto a corrente forte devono figurare gli impianti a corrente
 
 debole situati nell’area d’influenza dell’impianto a corrente forte progettato.
-5
-6
-7
 
-2
+10
 
-RS 734.26
-RS 734.6
-RS 742.142.1
+Introdotta dal n. I dell’O del 24 giu. 2009, in vigore dal 1° set. 2009
+(RU 2009 3507).
 
-Procedura d’approvazione dei piani di impianti elettrici
+3
 
 734.25
 
+Energia
+
 2 Se, in seguito alla costruzione di un impianto a corrente forte, un impianto a corrente debole esistente è sottoposto all’obbligo d’approvazione conformemente
-all’articolo 8a capoverso 1 dell’ordinanza del 30 marzo 19948 sulla corrente debole,
+all’articolo 8a capoverso 1 dell’ordinanza del 30 marzo 199411 sulla corrente debole,
 i piani devono parimenti indicare quali sono i provvedimenti previsti per la protezione dell’impianto a corrente debole.
 3 Gli esercenti di impianti a corrente debole sono obbligati a mettere gratuitamente a
 
@@ -182,21 +257,53 @@ opposizione e raccoglie i pareri dei Cantoni e delle autorità federali interess
 2 L’Ispettorato valuta i differenti pareri, assume le prove necessarie e, se del caso,
 
 ordina le necessarie ispezioni. Esso concilia le parti.
-Art. 6
+3 L’Ispettorato può decidere di non condurre le trattative concernenti le opposizioni,
 
-Procedura seguita dall’Ufficio federale dell’energia
+nel caso in cui un’intesa tra le parti si prospetti irraggiungibile.12
+Art. 613
+
+Procedura seguita dall’Ufficio federale in caso di mancata intesa fra
+le parti
 
 1 Se entro sei mesi dal ricevimento delle opposizioni e dei pareri dei Cantoni e delle
 
-autorità federali interessate non è stato possibile trovare un’intesa con tutti gli opponenti e le autorità federali, l’Ispettorato invia i documenti, accompagnati da un rapporto sullo stato della procedura, all’Ufficio federale dell’energia (Ufficio federale).
-In casi eccezionali quest’ultimo può prolungare congruamente il termine.
-2 L’Ufficio federale sottopone il rapporto dell’Ispettorato agli opponenti e agli uffici
+autorità federali interessate non è stato possibile trovare un’intesa con tutti gli opponenti e le autorità, l’Ispettorato invia i documenti, accompagnati da un rapporto sullo
+stato della procedura, all’Ufficio federale per decisione.
+2 In casi eccezionali, l’Ufficio federale può prolungare congruamente il termine.
+3 L’Ufficio federale sottopone il rapporto dell’Ispettorato agli opponenti e agli uffici
 
-federali con i quali non è stato possibile trovare un’intesa perché si pronuncino in
+federali con i quali non è stato possibile trovare un’intesa affinché si pronuncino in
 merito.
-3 Esso può assumere prove ulteriori, ordinare ispezioni e condurre trattative concer-
+4 L’Ufficio federale può assumere ulteriori prove, ordinare ispezioni e condurre
 
-nenti le opposizioni.
+trattative concernenti le opposizioni.
+
+11
+12
+13
+
+4
+
+RS 734.1
+Introdotto dal n. I dell’O del 24 giu. 2009, in vigore dal 1° set. 2009
+(RU 2009 3507).
+Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° set. 2009
+(RU 2009 3507).
+
+Procedura d’approvazione dei piani di impianti elettrici
+
+Art. 6a14
+
+734.25
+
+Procedura seguita dall’Ufficio federale in caso di rinuncia a trattative
+concernenti le opposizioni
+
+1 Se decide di non condurre trattative concernenti le opposizioni, l’Ispettorato invia
+all’Ufficio federale i documenti accompagnati da un rapporto sullo stato della procedura.
+2 L’Ufficio federale conduce quindi una trattativa concernente le opposizioni.
+3 L’Ufficio federale può assumere ulteriori prove e ordinare ispezioni.
+
 Art. 7
 
 Modifiche del piano nel corso della procedura
@@ -212,17 +319,6 @@ Termini di trattazione
 1 Per la trattazione di una domanda d’approvazione dei piani l’Ispettorato applica di
 
 regola i seguenti termini:
-
-8
-
-RS 734.1
-
-3
-
-734.25
-
-Energia
-
 a.
 
 dieci giorni lavorativi dal ricevimento della domanda completa all’inoltro ai
@@ -248,6 +344,17 @@ opponenti, alle autorità federali interessate nonché ai Cantoni e ai Comuni pa
 2 È possibile rilasciare una concessione parziale per parti incontestate di un impianto
 
 a condizione che la linea non venga pregiudicata nel settore contestato.
+
+14
+
+Introdotto dal n. I dell’O del 24 giu. 2009, in vigore dal 1° set. 2009
+(RU 2009 3507).
+
+5
+
+734.25
+
+Energia
 
 Sezione 3: Inizio dei lavori e attivazione
 Art. 10
@@ -278,14 +385,7 @@ Attivazione
 L’impresa deve notificare per scritto all’Ispettorato il completamento dell’impianto e
 allegare una conferma del costruttore dalla quale risulti che l’impianto soddisfa i
 requisiti legali e le norme tecniche riconosciute.
-
-4
-
-Procedura d’approvazione dei piani di impianti elettrici
-
 Art. 13
-
-734.25
 
 Controllo
 
@@ -304,7 +404,14 @@ uffici cantonali competenti.
 2 Il piano generale deve permettere la valutazione globale di un progetto in rapporto
 
 agli impianti già esistenti.
+
+6
+
+Procedura d’approvazione dei piani di impianti elettrici
+
 Art. 15
+
+734.25
 
 Garanzia della sicurezza con condizioni modificate
 
@@ -317,49 +424,57 @@ dell’impianto devono essere notificati all’Ispettorato.
 
 documenti devono essere sottoposti per approvazione all’Ispettorato.
 
-Sezione 5: Spese di pubblicazione9
-Art. 1610
+Sezione 5: Spese di pubblicazione15
+Art. 1616
 Art. 17
 
-...11
+…17
 
 Le spese di pubblicazione della domanda sono a carico del richiedente. L’organo
 preposto alla pubblicazione le incassa direttamente dal richiedente.
-
-9
-10
-11
-
-Nuovo testo giusta il n. 3 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti e sulle tasse
-di vigilanza dell’Ufficio federale dell’energia, in vigore dal 1° gen. 2007 (RS 730.05).
-Abrogato dal n. 3 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti e sulle tasse di
-vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RS 730.05).
-Abrogatadal n. 3 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti e sulle tasse di
-vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RS 730.05).
-
-5
-
-734.25
-
-Energia
 
 Sezione 6: Disposizioni finali
 Art. 18
 
 Diritto previgente: abrogazione
 
-1 L’ordinanza del 26 giugno 199112 sulla procedura d’approvazione dei piani d’im-
+1 L’ordinanza del 26 giugno 199118 sulla procedura d’approvazione dei piani d’im-
 
 pianti a corrente forte è abrogata.
 Art. 19
 
 Modifica del diritto vigente
 
-1. L’ordinanza del 30 marzo 199413 sulla corrente debole è modificata
+1. L’ordinanza del 30 marzo 199419 sulla corrente debole è modificata
 come segue:
 Art. 8a cpv. 1 lett. f
-...
-2. L’ordinanza del 9 aprile 199714 sui prodotti elettrici a bassa tensione
+…
+
+15
+
+16
+17
+18
+19
+
+Nuovo testo giusta il n. 3 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti e sulle tasse
+di vigilanza dell’Ufficio federale dell’energia, in vigore dal 1° gen. 2007
+(RS 730.05).
+Abrogato dal n. 3 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti e sulle tasse di
+vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RS 730.05).
+Abrogatadal n. 3 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti e sulle tasse di
+vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RS 730.05).
+[RU 1991 1476, 1992 2499 art. 15 n. 2, 1997 1016 all. n. 4, 1998 54 all. n. 3,
+1999 704 II 19 754 all. n. 2]
+RS 734.1. La modifica qui appresso è inserita nell’O menzionata.
+
+7
+
+734.25
+
+Energia
+
+2. L’ordinanza del 9 aprile 199720 sui prodotti elettrici a bassa tensione
 è modificata come segue:
 Sostituzione di espressioni:
 1 Nell’articolo 11 l’espressione «prodotto a bassa tensione» è sostituita da «prodotto
@@ -374,13 +489,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2000.
 
-12
-13
-14
+20
 
-6
+8
 
-[RU 1991 1476, 1992 2499 art. 15 n. 2, 1997 1016 all. n. 4, 1998 54 all. n. 3,
-1999 704 II 19 754 all. n. 2]
-RS 734.1. La modifica qui appresso è inserita nell’O menzionata.
 RS 734.26. Le modifiche qui appresso sono inserite nell’O menzionata.

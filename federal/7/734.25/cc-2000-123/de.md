@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/123"
 title: "Verordnung vom 2. Februar 2000 über das Plangenehmigungsverfahren für elektrische Anlagen (VPeA)"
 short: "VPeA"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-123-20070101-de-pdf-a.pdf"
+version: "2009-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20090901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-123-20090901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ für elektrische Anlagen
 734.25
 
 (VPeA)
-vom 2. Februar 2000 (Stand am 12. Dezember 2006)
+vom 2. Februar 2000 (Stand am 1. September 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 16 Absatz 7 des Elektrizitätsgesetzes
@@ -49,7 +49,6 @@ sind.
 
 nungsverteilnetzen, soweit es sich um Anlagen in Schutzgebieten nach eidgenössischem oder kantonalem Recht handelt. Die übrigen Niederspannungsanlagen werden vom Eidgenössischen Starkstrominspektorat (Inspektorat) anlässlich der regelmässigen Inspektionen genehmigt. Die Betriebsinhaber führen zu diesem Zweck
 Pläne und Unterlagen dauernd nach.
-3 Sie gilt nicht für die Erstellung und die Änderung von:
 
 AS 2000 734
 1
@@ -64,6 +63,8 @@ SR 734.1
 734.25
 
 Energie
+
+3 Sie gilt nicht für die Erstellung und die Änderung von:
 
 a.
 
@@ -85,6 +86,85 @@ Bereichen.
 4 Für elektrische Anlagen, die ganz oder überwiegend dem Eisenbahn- oder Trolley-
 
 busverkehr dienen, gilt die Verordnung vom 2. Februar 20007 über das Plangenehmigungsverfahren für Eisenbahnanlagen.
+
+1a. Abschnitt:8 Sachplanverfahren
+Art. 1a
+1 Hochspannungsleitungen mit einer Nennspannung von 220 kV und höher (50 Hz)
+
+können nur genehmigt werden, wenn sie zuvor in einem Sachplanverfahren festgesetzt wurden.
+2 Neue Leitungen können ohne vorgängiges Sachplanverfahren genehmigt werden,
+
+wenn:
+a.
+
+sie nicht länger sind als 2 Kilometer;
+
+b.
+
+keine Schutzgebiete nach eidgenössischem und kantonalem Recht berührt
+werden; und
+
+c.
+
+die Anforderungen der Verordnung vom 23. Dezember 19999 über den
+Schutz vor nichtionisierender Strahlung (NISV) eingehalten werden können,
+ohne dass eine Ausnahmebewilligung beansprucht werden muss.
+
+3 Ersatz, Änderung und Ausbau bestehender Leitungen können ohne vorgängiges
+
+Sachplanverfahren genehmigt werden, wenn:
+
+4
+
+5
+6
+7
+8
+9
+
+2
+
+a.
+
+die Möglichkeiten zur Zusammenlegung mit anderen Leitungen ausgeschöpft wurden;
+
+b.
+
+die bestehenden Masten nicht mehr als 50 Meter seitlich zur Leitungsachse
+verschoben werden und um nicht mehr als 10 Meter erhöht werden;
+
+[AS 1989 1834, 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54 Anhang
+Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4. AS 2002 128 Art. 43]. Siehe heute: die V
+vom 7. Nov. 2001 (SR 734.27).
+SR 734.26
+SR 734.6
+SR 742.142.1
+Eingefügt durch Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Sept. 2009
+(AS 2009 3507).
+SR 814.710
+
+Plangenehmigungsverfahren für elektrische Anlagen
+
+734.25
+
+c.
+
+Nutzungskonflikte im bestehenden Leitungskorridor gelöst werden können;
+
+d.
+
+Konflikte in Schutzgebieten nach eidgenössischem und kantonalem Recht
+durch Ersatzmassnahmen ausgeglichen werden können; und
+
+e.
+
+die Anforderungen der NISV eingehalten werden können, ohne dass eine
+Ausnahmebewilligung beansprucht werden muss.
+
+4 Das Bundesamt für Energie (Bundesamt) entscheidet nach Rücksprache mit den
+
+zuständigen Fachstellen des Bundes und der betroffenen Kantone darüber, ob ein
+Sachplanverfahren durchgeführt werden muss.
 
 2. Abschnitt: Plangenehmigungsverfahren
 Art. 2
@@ -118,8 +198,9 @@ die Auswirkungen auf die Umwelt und die Landschaft;
 f.
 
 die Abstimmung mit der Raumplanung, insbesondere mit den Richt- und
-Nutzungsplänen der Kantone.
+Nutzungsplänen der Kantone;
 
+g.10 das Ergebnis der Abklärungen, ob ein Sachplanverfahren durchgeführt werden muss oder nicht, und gegebenenfalls, das Ergebnis des Sachplanverfahrens.
 2 Das Inspektorat erlässt Richtlinien über Art, Darstellung, Inhalt und Anzahl der
 
 einzureichenden Unterlagen.
@@ -130,30 +211,21 @@ der Technik entsprechen.
 4 Die Gesuchstellerin hat die Grundlagen der eingereichten Unterlagen den Geneh-
 
 migungsbehörden auf Verlangen vorzulegen.
-
-4
-
-5
-6
-7
-
-2
-
-[AS 1989 1834, 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54 Anhang
-Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4. AS 2002 128 Art. 43]. Siehe heute: die V
-vom 7. Nov. 2001 (SR 734.27).
-SR 734.26
-SR 734.6
-SR 742.142.1
-
-Plangenehmigungsverfahren für elektrische Anlagen
-
-734.25
-
 5 Soll eine Anlage nach Plänen erstellt oder geändert werden, die bereits einmal
+
 genehmigt worden sind, so kann für die technischen Belange auf die damalige Plangenehmigung verwiesen werden.
 
+10
+
+Eingefügt durch Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Sept. 2009
+(AS 2009 3507).
+
+3
+
+734.25
 Art. 3
+
+Energie
 
 Schwachstromanlagen im Einflussbereich von Starkstromanlagen
 
@@ -162,7 +234,7 @@ Schwachstromanlagen im Einflussbereich von Starkstromanlagen
 liegen, sind in den Planunterlagen für diese Starkstromanlage einzutragen.
 2 Bedarf eine bestehende Schwachstromanlage als Folge der Erstellung einer Stark-
 
-stromanlage der Genehmigung nach Artikel 8a Absatz 1 der Schwachstromverordnung vom 30. März 19948, so ist in den Planunterlagen für die geplante Starkstromanlage zusätzlich anzugeben, welche Massnahmen zum Schutz der Schwachstromanlage vorgesehen sind.
+stromanlage der Genehmigung nach Artikel 8a Absatz 1 der Schwachstromverordnung vom 30. März 199411, so ist in den Planunterlagen für die geplante Starkstromanlage zusätzlich anzugeben, welche Massnahmen zum Schutz der Schwachstromanlage vorgesehen sind.
 3 Die Betreiberinnen von Schwachstromanlagen sind verpflichtet, die Informationen
 
 unentgeltlich zur Verfügung zu stellen, die für die Erstellung der Planunterlagen
@@ -182,31 +254,55 @@ fahren durch und holt die Stellungnahmen der Kantone und der betroffenen Bundesb
 2 Es würdigt die eingegangenen Stellungnahmen, erhebt die notwendigen Beweise
 
 und ordnet nötigenfalls Begehungen an. Es vermittelt zwischen den Parteien.
-Art. 6
+3 Es kann auf die Durchführung von Einspracheverhandlungen verzichten, wenn
 
-Verfahren durch das Bundesamt für Energie
+eine Vermittlung zwischen den Parteien aussichtslos erscheint.12
+Art. 613
 
-1 Kann innerhalb von sechs Monaten nach dem Eingang der Einsprachen und der
+Verfahren durch das Bundesamt bei Nichteinigung
 
-Stellungnahmen der Kantone und der betroffenen Bundesbehörden nicht mit allen
-Einsprechern und Behörden eine Einigung erzielt werden, so überweist das Inspektorat die Unterlagen mit einem Bericht über den Stand des Verfahrens dem Bundesamt für Energie (Bundesamt) zum Entscheid. Dieses kann die Frist in Ausnahmefällen angemessen verlängern.
-2 Das Bundesamt legt den Einsprechern und Bundesstellen, mit denen keine Eini-
+1 Kann innerhalb von sechs Monaten nach Eingang der Einsprachen und der Stel-
 
-gung erzielt werden konnte, den Bericht des Inspektorates zur Stellungnahme vor.
-3 Es kann zusätzliche Beweise erheben, Begehungen anordnen und Einsprachever-
+lungnahmen der Kantone und der betroffenen Bundesbehörden nicht mit allen Einsprechern und Behörden eine Einigung erzielt werden, so überweist das Inspektorat
+die Unterlagen mit einem Bericht über den Stand des Verfahrens dem Bundesamt
+zum Entscheid.
+2 Das Bundesamt kann die Frist in Ausnahmefällen angemessen verlängern.
+3 Es legt den Einsprechern und Bundesstellen, mit denen keine Einigung erzielt
+
+werden konnte, den Bericht des Inspektorats zur Stellungnahme vor.
+4 Es kann zusätzliche Beweise erheben, Begehungen anordnen und Einsprachever-
 
 handlungen durchführen.
 
-8
+11
+12
+13
+
+4
 
 SR 734.1
+Eingefügt durch Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Sept. 2009
+(AS 2009 3507).
+Fassung gemäss Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Sept. 2009
+(AS 2009 3507).
 
-3
+Plangenehmigungsverfahren für elektrische Anlagen
+
+Art. 6a14
 
 734.25
-Art. 7
 
-Energie
+Verfahren durch das Bundesamt bei Verzicht
+auf Einspracheverhandlung
+
+1 Verzichtet das Inspektorat auf die Durchführung von Einspracheverhandlungen, so
+
+überweist es die Unterlagen mit einem Bericht über den Stand des Verfahrens dem
+Bundesamt.
+2 Das Bundesamt führt dann eine Einspracheverhandlung durch.
+3 Es kann zusätzliche Beweise erheben und Begehungen anordnen.
+
+Art. 7
 
 Projektänderungen während des Verfahrens
 
@@ -248,6 +344,17 @@ Gemeinden zu eröffnen.
 
 wenn dadurch die Anlage im bestrittenen Bereich nicht präjudiziert wird.
 
+14
+
+Eingefügt durch Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Sept. 2009
+(AS 2009 3507).
+
+5
+
+734.25
+
+Energie
+
 3. Abschnitt: Bau und Inbetriebnahme
 Art. 10
 
@@ -265,14 +372,7 @@ durchzuführen.
 
 verfahren durchführen; die Bauarbeiten für die von der Änderung nicht betroffenen
 Teile der Anlage dürfen fortgeführt werden.
-
-4
-
-Plangenehmigungsverfahren für elektrische Anlagen
-
 Art. 11
-
-734.25
 
 Verlängerung der Geltungsdauer der Plangenehmigung
 
@@ -305,7 +405,14 @@ Stellen auf Verlangen zur Verfügung gestellt werden.
 2 Der Übersichtsplan muss die gesamtheitliche Beurteilung eines Projektes im Ver-
 
 hältnis zu den bestehenden Anlagen ermöglichen.
+
+6
+
+Plangenehmigungsverfahren für elektrische Anlagen
+
 Art. 15
+
+734.25
 
 Gewährleistung der Sicherheit bei geänderten Verhältnissen
 
@@ -326,17 +433,11 @@ Massnahmen, die auf Grund von geänderten Verhältnissen getroffen oder
 geplant werden, sind mit den entsprechenden Unterlagen dem Inspektorat zur
 Genehmigung vorzulegen.
 
-5
-
-734.25
-
-Energie
-
-5. Abschnitt: Finanzierung der Publikationen9
-Art. 1610
+5. Abschnitt: Finanzierung der Publikationen15
+Art. 1616
 Art. 17
 
-... 11
+…17
 
 Die Gesuchstellerin trägt die Kosten für die Publikation des Gesuches. Sie sind von
 der herausgebenden Stelle bei der Gesuchstellerin direkt einzuziehen.
@@ -346,16 +447,39 @@ Art. 18
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 26. Juni 199112 über das Plangenehmigungsverfahren für
+Die Verordnung vom 26. Juni 199118 über das Plangenehmigungsverfahren für
 Starkstromanlagen wird aufgehoben.
 Art. 19
 
 Änderung bisherigen Rechts
 
-1. Die Schwachstromverordnung vom 30. März 199413 wird wie folgt geändert:
+1. Die Schwachstromverordnung vom 30. März 199419 wird wie folgt geändert:
 Art. 8a Abs. 1 Bst. f
-...
-2. Die Verordnung vom 9. April 199714 über elektrische Niederspannungserzeugnisse wird wie folgt geändert:
+…
+
+15
+16
+17
+18
+19
+
+Fassung gemäss Anhang 2 Ziff. 3 der Gebührenverordnung BFE vom 22. Nov. 2006,
+in Kraft seit 1. Jan. 2007 (SR 730.05).
+Aufgehoben durch Anhang 2 Ziff. 3 der Gebührenverordnung BFE vom 22. Nov. 2006,
+mit Wirkung seit 1. Jan. 2007 (SR 730.05).
+Aufgehoben durch Anhang 2 Ziff. 3 der Gebührenverordnung BFE vom 22. Nov. 2006,
+mit Wirkung seit 1. Jan. 2007 (SR 730.05).
+[AS 1991 1476, 1992 2499 Art. 15 Ziff. 2, 1997 1016 Anhang Ziff. 4, 1998 54,
+Anhang Ziff. 3, 1999 Ziff. II 19 754 Anhang Ziff. 2]
+SR 734.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+7
+
+734.25
+
+Energie
+
+2. Die Verordnung vom 9. April 199720 über elektrische Niederspannungserzeugnisse wird wie folgt geändert:
 Ersatz von Ausdrücken:
 1 In Artikel 11 wird der Ausdruck «Niederspannungserzeugnis» durch «elektrisches
 
@@ -367,22 +491,9 @@ Art. 20
 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2000 in Kraft.
-9
-10
-11
-12
-13
-14
 
-6
+20
 
-Fassung gemäss Anhang 2 Ziff. 3 der Gebührenverordnung BFE vom 22. Nov. 2006, in
-Kraft seit 1. Jan. 2007 (SR 730.05).
-Aufgehoben durch Anhang 2 Ziff. 3 der Gebührenverordnung BFE vom 22. Nov. 2006,
-mit Wirkung seit 1. Jan. 2007 (SR 730.05).
-Aufgehoben durch Anhang 2 Ziff. 3 der Gebührenverordnung BFE vom 22. Nov. 2006,
-mit Wirkung seit 1. Jan. 2007 (SR 730.05).
-[AS 1991 1476, 1992 2499 Art. 15 Ziff. 2, 1997 1016 Anhang Ziff. 4, 1998 54,
-Anhang Ziff. 3, 1999 Ziff. II 19 754 Anhang Ziff. 2]
-SR 734.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+8
+
 SR 734.26
