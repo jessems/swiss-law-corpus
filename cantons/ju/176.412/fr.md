@@ -1,98 +1,51 @@
 ---
 jurisdiction: "JU"
 number: "176.412"
-title: "Décret fixant les émoluments en matière d’établissement et de séjour des citoyens suisses"
+title: "Décret fixant les émoluments communaux en matière de contrôle des habitants"
 lang: "fr"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/47390/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/47393/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8898"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-176.412
+Décret fixant les émoluments communaux en matière de contrôle des habitants
 
-Décret
-fixant les émoluments en matière d’établissement et de
-séjour des citoyens suisses1)
-du 6 décembre 1978
+du 18 février 2009
 
-L'Assemblée constituante de la République et Canton du Jura,
-vu l'article 3 des dispositions finales et transitoires de la Constitution
-cantonale2),
-vu l'article 15 de la loi du 9 novembre 1978 sur l'établissement et le
-séjour des citoyens suisses3),
-vu l'article 16 du décret du 6 décembre 1978 concernant l'établissement
-et le séjour des citoyens suisses4),
+Le Parlement de la République et Canton du Jura,
+
+vu l'article 13 de la loi du 18 février 2009 concernant le contrôle des habitants[^1],
+
 arrête :
-Article premier Pour les opérations à entreprendre en relation avec
-l'établissement et le séjour, les communes perçoivent les émoluments
-suivants :
-1.
-2.
-3.
 
-4.
-5.
-6.
-7.
-8.
+###### Article premier Tarif
 
-9.
+Pour les opérations à entreprendre en relation avec le contrôle des habitants, les communes peuvent percevoir les émoluments suivants :
 
-Permis d'établissement
-Permis d'établissement en cas de changement de
-domicile à l'intérieur du Canton
-Renouvellement du permis d'établissement en cas de
-modification de l'état civil et remplacement du permis en
-cas de perte
-Permis de séjour
-Prolongation du permis de séjour
-Certificat d'origine
-Prolongation du certificat d'origine ou modification au
-nom d'une autre commune
-Convocation pour régularisation des conditions de
-présence, sommation de remise ou de renouvellement
-des papiers, envoi de ces derniers
-Attestations de domicile et autres
+| 1. | Annonce d’arrivée dans la commune (par ménage) : |  | 25 francs |
+|---|---|---|---|
+| 2. | Instruction d’un dossier concernant la régularisation de l’annonce d’arrivée, sommation de s'annoncer et de remettre les documents requis : |  | de 25 à 200 francs |
+| 3. | Décision concernant l’établissement ou le séjour de la personne : |  | de 50 à 100 francs |
+| 4. | Attestation de séjour ou d’établissement : |  | 25 francs |
 
-Fr.
-9.6.-
+###### Art. 2 Port; remise
 
-6.6.4.6.4.-
+<sup>1</sup> Les frais de port sont facturés en sus.
 
-3.3.- à 6.-
+<sup>2</sup> Il peut être fait remise intégrale ou partielle des émoluments aux personnes de condition modeste.
 
-Art. 2 1 Les ports seront portés en compte séparément.
-2
+###### Art. 3 Abrogation
 
-Il peut être fait remise intégrale ou partielle des émoluments aux
-personnes de condition modeste.
-1
+Le décret du 6 décembre 1978 fixant les émoluments en matière d’établissement et de séjour des citoyens suisses est abrogé.
 
-176.412
-Art. 3 Le Gouvernement fixe la date de l'entrée en vigueur5) du présent
-décret.
-Delémont, le 6 décembre 1978
+###### Art. 4 Entrée en vigueur
 
-AU NOM DE L'ASSEMBLEE CONSTITUANTE
-DE LA REPUBLIQUE ET CANTON DU JURA
-Le président : François Lachat
-Le secrétaire général : Joseph Boinay
+Le Gouvernement fixe l'entrée en vigueur[^2] du présent décret.
 
-1)
+Delémont, le 18 février 2009
 
-2)
-3)
-4)
-5)
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Vincent Wermeille Le secrétaire : Jean-Claude Montavon
 
-Conformément à l’art. 23, al. 3, de la loi sur les émoluments, les montants des
-émoluments sont sujets à indexation; voir arrêtés du Gouvernement (RSJU
-176.210.1; 176.210.2; etc.)
-RSJU 101
-RSJU 142.11
-RSJU 142.111
-er
-1 janvier 1979
-
-2
+[^1]: RSJU 142.11
+[^2]: 1er septembre 2009
