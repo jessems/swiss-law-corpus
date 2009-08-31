@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "701.1"
 title: "Loi sur les constructions et l'aménagement du territoire"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49888/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/49889/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9424"
 format: "pdf"
 ---
@@ -838,12 +838,12 @@ Pour les créances et l’intérêt, il existe une hypothèque légale qui prend
 rang après les gages immobiliers conventionnels inscrits.
 3
 
-Les contestations relatives à l’exécution par substitution sont, sur
-recours, tranchées souverainement par le Département.
 6. Ordonnances
 des autorités
 cantonales de
 surveillance
+
+…30)
 
 Art. 39 1 Si l’autorité communale néglige ses devoirs en matière de
 police des constructions et que des intérêts publics se trouvent de ce fait
@@ -2643,6 +2643,9 @@ Nouvelle numérotation selon le ch. l de la loi du 20 avril 2005, en vigueur dep
 Nouvelle teneur selon le ch. XVl de la loi du 22 novembre 2006 modifiant les actes
 législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier
 2007
+30)
+Abrogé par le ch. V de la modification du 27 mai 2009 du Code de procédure
+administrative, en vigueur depuis le 1er septembre 2009
 13)
 
 46
