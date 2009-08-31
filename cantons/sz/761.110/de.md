@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "761.110"
 title: "Kantonale Jagd- und Wildschutzverordnung"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/83961/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/83966/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17001"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ n) den Erlass aller weiteren Vorkehren, Bewilligungen und Massnahmen, die
 angetan sind, einen weidmännischen Jagdbetrieb unter Berücksichtigung
 der Artenvielfalt und der Lebensräume der wildlebenden Säugetiere und Vögel zu gewährleisten (Art. 3 Abs. 1 JSG);
 
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 1
 
@@ -164,7 +164,7 @@ a) wenn die Jagd während mehr als zehn Jahren nicht mehr ausgeübt worden
 ist, wobei die Tätigkeit als Wildhutorgan der Jagdausübung gleichgestellt ist;
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 3
 
@@ -296,7 +296,7 @@ Bekämpfung von Tierseuchen, bei der Wildschadenverhütung und bei andern
 hegerischen Massnahmen mitzuhelfen.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 5
 
@@ -408,7 +408,7 @@ zwei Läufen sowie Selbstlade- und halbautomatische Nachladeflinten.
 Während der Haarraubwildjagd ist der Gebrauch von Kastenfallen gestattet.
 Auf der Pass- und Lusserjagd dürfen kombinierte Waffen (Büchs-, Bockbüchsflinten, Drillinge) verwendet werden.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 7
 
@@ -536,7 +536,7 @@ gestattet. Bei nachfolgender Wiederaufnahme der Jagd ist das Motorfahrzeug auf
 den vorherigen Standort zurückzuführen und die Jagd von dort aus aufzunehmen.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 9
 
@@ -655,7 +655,7 @@ Für die Errichtung von Fütterungsstellen für das Wild ist eine kantonale Bewi
 
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 11
 
@@ -759,7 +759,7 @@ Jagdpolizei
 
 Die Jagdpolizei wird durch die Wildhüter, die Polizeiorgane und das kantonale
 Forstpersonal ausgeübt.
-§ 50
+§ 50 23
 
 Pflichten und Rechte
 
@@ -773,11 +773,16 @@ und den Inhalt von Rucksäcken, Weidtaschen, Transportmitteln und Motorfahrzeuge
 1
 2
 
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 13
 
 761.110
+Sie zeigen Widerhandlungen gegen die Jagdgesetzgebung bei der zuständigen
+Strafverfolgungsbehörde an, sofern nicht das Ordnungsbussenverfahren zur
+Anwendung gelangt.
+4
+
 § 51
 
 Wildhut
@@ -793,39 +798,42 @@ vereidigt.
 4
 Ihre Rechte und Pflichten werden in einem Dienstreglement umschrieben.
 
-§ 52
+§ 52 24
 
 Irrtumsabschuss
 
-1
 Wer geschütztes Rot-, Gems- oder Rehwild irrtümlich erlegt, wird strafrechtlich
 nicht verfolgt, sofern er umgehend das Tier einem Kontrollorgan vorweist und
 den Sachverhalt wahrheitsgetreu schildert.
 2
 Lässt der Sachverhalt nicht auf einen Irrtum, sondern auf grobe Fahrlässigkeit
-schliessen, ist der Erleger zu verzeigen. Wird der Tatbestand bestritten, so ist
-das erlegte Wild zu beschlagnahmen.
+schliessen, ist der Erleger zu verzeigen, sofern nicht das Ordnungsbussenverfahren zur Anwendung gelangt. Wird der Tatbestand bestritten, so ist das erlegte
+Wild zu beschlagnahmen.
 3
 Kann Irrtumsabschuss angenommen werden, so hat der Erleger eine vom Regierungsrat festzusetzende lrrtumsabschussgebühr zu bezahlen.
 4
 Trifft weder Irrtum noch grobe Fahrlässigkeit zu, so kann das zuständige Departement anstelle einer Verzeigung die Bezahlung des Wertersatzes des erlegten Tieres verfügen.
+1
 
 § 53
 
 Saugende Tiere
 
-1
 Besteht ein Irrtum im Abschuss eines saugenden (führenden) Tieres, und
 anerkennt der Erleger den Kontrollbefund über den Milchgehalt des Gesäuges
 nicht, so ist eine Gesäugehälfte wissenschaftlich begutachten zu lassen.
 2
 Bestätigt der Befund den Milchgehalt, trägt der Erleger die Kosten der Begutachtung, andernfalls werden sie zu Lasten des Kantons übernommen.
+1
 
 § 54
 
 Fallwild
 
 Tot aufgefundene wildlebende Tiere und geschützte Vögel gemäss der Bundesgesetzgebung sowie Fallwild dieser Arten sind der Wildhut zu melden. Die Trophäen können dem Finder abgegeben werden.
+14
+
+761.110
 X. Strafbestimmungen
 § 55
 
@@ -834,16 +842,11 @@ X. Strafbestimmungen
 Mit Busse wird bestraft, wer vorsätzlich
 a) diese Verordnung oder die regierungsrätlichen Jagdvorschriften übertritt;
 b) ein Jagdpatent bezieht, ohne dazu berechtigt zu sein.
-1
-
-14
-
-761.110
 2
-3
-
 Handelt der Täter fahrlässig, so ist die Strafe Busse bis Fr. 2000.-.
+3
 Versuch und Gehilfenschaft sind strafbar.
+1
 
 § 56
 
@@ -885,6 +888,11 @@ zehn Jahre entzogen, wenn der Träger der Berechtigung
 a) vorweisungspflichtiges Wild in Umgehung der Kontrollpflicht als Täter oder
 Gehilfe liegen lässt, wegschafft, verheimlicht oder verwertet oder den Versuch dazu unternimmt;
 b) innert fünf Jahren wiederholt ein in Art. 17 JSG genanntes Vergehen fahrlässig begeht.
+SRSZ 1.2.2010
+
+15
+
+761.110
 XIII. Schlussbestimmungen
 § 60
 
@@ -894,29 +902,24 @@ Referendum, Genehmigung
 Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
 Kantonsverfassung unterstellt.
 2
-Der Regierungsrat holt die Genehmigung des Bundesrates ein.23
+Der Regierungsrat holt die Genehmigung des Bundesrates ein.25
 
-SRSZ 1.2.2009
-
-15
-
-761.110
 § 61
 
 Veröffentlichung, Inkraftsetzung
 
 Diese Verordnung wird im Amtsblatt veröffentlicht und nach ihrem Inkrafttreten in die Gesetzsammlung aufgenommen.
 2
-Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.24 Die kantonale
+Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.26 Die kantonale
 Vollziehungsverordnung zum Bundesgesetz über Jagd und Vogelschutz und zum
-Gesetz über die Jagd im Kanton Schwyz vom 8. Mai 197325 wird auf diesen
+Gesetz über die Jagd im Kanton Schwyz vom 8. Mai 197327 wird auf diesen
 Zeitpunkt hin aufgehoben.
 1
 
 1
 GS 18-1 und Änderungen vom 8. Mai 1996 (GS 19-126), vom 21. Oktober 1998 (GS 19-334),
-vom 26. November 2003 (GS 20-449), vom 28. März 2007 (Umsetzung NFA, GS 21-115j) und
-vom 19. September 2007 (GS 21-146d).
+vom 26. November 2003 (GS 20-449), vom 28. März 2007 (Umsetzung NFA, GS 21-115j), vom
+19. September 2007 (GS 21-146d) und vom 18. Februar 2009 (KOBV, GS 22-60e).
 2
 SRSZ 100.000.
 3
@@ -961,14 +964,25 @@ Abs. 1 in der Fassung vom 19. September 2007.
 22
 Abs. 2 neu eingefügt am 26. November 2003.
 23
-Vom Bundesrat am 19. Juni 1990 genehmigt.
+Abs. 4 neu eingefügt am 18. Februar 2009.
 24
+Abs. 2 in der Fassung vom 18. Februar 2009.
+25
+Vom Bundesrat am 19. Juni 1990 genehmigt.
+
+16
+
+761.110
+26
 Am 1. März 1991 in Kraft getreten (Abl 1990 1129); Änderungen vom 8. Mai 1996 am 1.
 Januar 1997 (Abl 1996 1738), vom 21. Oktober 1998 am 1. Januar 1999 (Abl 1999 8), vom
 26. November 2003 am 1. August 2004 (alle ausser § 7 Abs. 1 Bst. c) bzw. am 1. Januar 2005
-(§ 7 Abs. 1 Bst. c) (Abl. 2004 141), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398)
-und vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314).
-25
+(§ 7 Abs. 1 Bst. c) (Abl. 2004 141), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398),
+vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) und vom 18. Februar 2009 am 1.
+September 2009 (Abl 2009 1986).
+27
 GS 16-257.
 
-16
+SRSZ 1.2.2010
+
+17
