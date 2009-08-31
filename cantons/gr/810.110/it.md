@@ -3,580 +3,262 @@ jurisdiction: "GR"
 number: "810.110"
 title: "Verordnung zum Wasserrechtsgesetz des Kantons Graubünden"
 lang: "it"
-version: "1995-07-01"
-source: "https://www.lexfind.ch/tolv/41719/it"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/263394/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7938"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-810.110 Ordinanza relativa alla legge sui diritti d'acqua del Cantone dei Grigioni (OGDA)
-emanata dal Gran Consiglio il 1o dicembre 1994 1
-in base all'art. 78 della Legge sui diritti d'acqua del Cantone dei Grigioni (LGDA) 2
-I.
-Art.
+Ordinanza relativa alla legge sui diritti d'acqua del Cantone dei Grigioni (OGDA)
 
-Disposizioni generali
-1
+del 1 dicembre 1994 (stato 1 settembre 2009)
 
-1. Diritto di chiedere informazioni e diritto di accesso
+emanata dal Gran Consiglio il 1° dicembre 1994[^1]
 
-Su richiesta il concessionario deve ai comuni e al Cantone rispettivamente ai loro organi:
-a)
+in base all'art. 78 della Legge sui diritti d'acqua del Cantone dei Grigioni (LGDA)[^2]
 
-rilasciare informazioni su questioni tecniche e giuridiche relative alla sua azienda concernenti lo sfruttamento della
-forza idrica e l'approvvigionamento energetico;
+# 1. Disposizioni generali
 
-b)
+###### Art. 1 1. Diritto di chiedere informazioni e diritto di accesso
 
-garantire il libero accesso ai suoi impianti e alle sue installazioni.
+<sup>1</sup> Su richiesta il concessionario deve ai comuni e al Cantone rispettivamente ai loro organi:
 
-Art.
+- a) rilasciare informazioni su questioni tecniche e giuridiche relative alla sua azienda concernenti lo sfruttamento della forza idrica e l'approvvigionamento energetico;
+- b) garantire il libero accesso ai suoi impianti e alle sue installazioni.
 
-2
+###### Art. 2 2. Catasto centrali idriche a) contenuto
 
-2. Catasto centrali idriche
-a) contenuto
+<sup>1</sup> E' allestito permanentemente un catasto di tutte le centrali idroelettriche e stazioni di pompaggio importanti site nel Cantone dei Grigioni.
 
-1 E' allestito permanentemente un catasto di tutte le centrali idroelettriche e stazioni di pompaggio importanti site nel
+<sup>2</sup> Il catasto comprende tutta la documentazione essenziale, giuridica e tecnica delle centrali idroelettriche e delle stazioni di pompaggio. Questa è raccolta in modo completo dall'Ufficio dell'energia e presentata sotto forma di schedari, tabelle e piani di facile lettura.
 
-Cantone dei Grigioni.
-2 Il catasto comprende tutta la documentazione essenziale, giuridica e tecnica delle centrali idroelettriche e delle stazioni
+<sup>3</sup> I concessionari e i comuni sono tenuti a mettere a disposizione gratuitamente la relativa documentazione.
 
-di pompaggio. Questa è raccolta in modo completo dall'Ufficio dell'energia e presentata sotto forma di schedari, tabelle e
-piani di facile lettura.
-3 I concessionari e i comuni sono tenuti a mettere a disposizione gratuitamente la relativa documentazione.
+###### Art. 3 b) presa in visione
 
-Art.
+<sup>1</sup> Si può prendere visione del catasto centrali idriche come segue:
 
-3
+- a) in documenti che nel quadro della procedura di concessione sono stati esposti pubblicamente;
+- b) in altri documenti conformemente agli obblighi legali di segretezza.
 
-b) presa in visione
+<sup>2</sup> L'Ufficio dell'energia decide sulla presa in visione ai sensi del capoverso 1 lettera b.
 
-1 Si può prendere visione del catasto centrali idriche come segue:
+###### Art. 4 Archiviazione della documentazione
 
-a)
+<sup>1</sup> La copia originale del contratto di concessione unitamente alla relativa documentazione (piani, rapporti, ecc.) sono archiviate nell'Archivio di Stato e nel catasto centrali idriche.
 
-in documenti che nel quadro della procedura di concessione sono stati esposti pubblicamente;
+# 2. Sfruttamento della forza idrica
 
-b)
+## 2.1. COMPETENZE
 
-in altri documenti conformemente agli obblighi legali di segretezza.
+###### Art. 5 Dipartimento competente
 
-2 L'Ufficio dell'energia decide sulla presa in visione ai sensi del capoverso 1 lettera b.
+<sup>1</sup> Il Dipartimento competente ai sensi della legge e della presente ordinanza è il Dipartimento infrastrutture, energia e mobilità.
 
-Art.
+###### Art. 6 Modifiche di concessione di natura secondaria
 
-4
+<sup>1</sup> Trattasi di modifiche di concessione di natura secondaria se non toccano né l'estensione del diritto di sfruttamento né le prestazioni economiche concordate dalle parti.
 
-Archiviazione della documentazione
+<sup>2</sup> Piccole modifiche dell'estensione dello sfruttamento, necessarie per ragioni di sicurezza, sono considerate parimenti modifiche di concessione di natura secondaria.
 
-La copia originale del contratto di concessione unitamente alla relativa documentazione (piani, rapporti, ecc.) sono
-archiviate nell'Archivio di Stato e nel catasto centrali idriche.
-II.
+###### Art. 7 Vigilanza
 
-Sfruttamento della forza idrica
+<sup>1</sup> Per casi particolari il Governo può delegare la vigilanza sullo sfruttamento delle acque pubbliche al Dipartimento competente.
 
-1.
+## 2.2. CONCESSIONARIO E CONTENUTO DELLA CONCESSIONE
 
-COMPETENZE
+###### Art. 8 Rappresentanza cantonale
 
-Art.
+<sup>1</sup> Il Governo designa la rappresentanza del Cantone in seno all'amministrazione delle società idroelettriche.
 
-5
+###### Art. 9 Valutazione della partecipazione
 
-Dipartimento competente
+<sup>1</sup> Se il Cantone partecipa a società che già gestiscono centrali proprie nel Cantone, per la valutazione delle azioni da rilevare può essere tenuto adeguatamente conto delle riserve dichiarate e occulte della società.
 
-Il Dipartimento competente ai sensi della legge e della presente ordinanza è il Dipartimento costruzioni, trasporti e
-foreste.
-Art.
+###### Art. 10 Estensione del diritto di sfruttamento concesso
 
-6
+<sup>1</sup> Per stabilire l'estensione del diritto di sfruttamento concesso ai sensi dell'articolo 23 lettera b LGDA[^3] i seguenti dati sono determinanti e devono essere annotati nella concessione:
 
-Modifiche di concessione di natura secondaria
+- a) la capacità di assorbimento dell'impianto in metri cubi al secondo oppure in litri al secondo, nonché
+- b) le altitudini del prelievo d'acqua e della restituzione all'acqua concessa.
 
-1 Trattasi di modifiche di concessione di natura secondaria se non toccano né l'estensione del diritto di sfruttamento né le
+###### Art. 11 \* Prestazioni economiche del concessionario
 
-prestazioni economiche concordate dalle parti.
-2 Piccole modifiche dell'estensione dello sfruttamento, necessarie per ragioni di sicurezza, sono considerate parimenti
+<sup>1</sup> Sono prestazioni economiche del concessionario ai sensi dell'articolo 23 lettera g LGDA[^4] in particolare:
 
-modifiche di concessione di natura secondaria.
-Art.
+- a) il canone d'acqua;
+- b) le tasse di concessione;
+- c) l'energia di concessione (energia gratuita e energia preferenziale).
 
-7
+###### Art. 12 Contenuto facoltativo della concessione
 
-Vigilanza
+<sup>1</sup> Le concessioni possono contenere disposizioni supplementari su:
 
-Per casi particolari il Governo può delegare la vigilanza sullo sfruttamento delle acque pubbliche al Dipartimento
-competente.
+- a) i conteggi di costruzione e di esercizio annuale;
+- b) il dividendo minimo, se i comuni partecipano alla società idroelettrica;
+- c) la partecipazione all'utile della società, se i comuni non partecipano alla società idroelettrica;
+- d) le prestazioni in natura;
+- e) la fornitura di energia supplementare;
+- f) l'assunzione da parte del concessionario di compiti d'approvvigionamento
+- g) la partecipazione del concessionario alla manutenzione e alla correzione dei corsi d'acqua;
+- h) il destino alla fine della concessione di eventuali prestazioni sostitutive ad altri concessionari o ad altri autorizzati allo sfruttamento;
+- i) l'utilizzo di parti di impianto da parte dell'ente pubblico;
+- k) l'obbligo del concessionario di costruire linee elettriche e il co-uso di queste da parte dei comuni;
+- l) ulteriori oneri e condizioni stabiliti in base ad altre leggi, segnatamente nell'interesse della protezione dell'ambiente.
 
-2.
+## 2.3. ESERCIZIO DELLA CONCESSIONE
 
-CONCESSIONARIO E CONTENUTO DELLA CONCESSIONE
+###### Art. 13 Sfruttamento razionale
 
-Art.
+<sup>1</sup> Lo sfruttamento della forza idrica è considerato razionale se:
 
-8
+- a) viene sfruttata una quota possibilmente elevata del potenziale consentito dalla legge di un tratto di corso d'acqua e trasformata in energia elettrica;
+- b) nell'utilizzazione pianificata sono inclusi ulteriori potenziali di sfruttamento nella zona circostante, per quanto questi non possano essere sfruttati in modo autonomo nel quadro di altri progetti;
+- c) centrali che si susseguono vengono gestite in modo che la loro produzione di energia è coordinata in maniera ottimale.
 
-Rappresentanza cantonale
+###### Art. 14 Collaudo
 
-Il Governo designa la rappresentanza del Cantone in seno all'amministrazione delle società idroelettriche.
-Art.
+<sup>1</sup> L'inizio dei lavori e l'ultimazione dell'impianto devono essere notificati al Dipartimento competente.
 
-9
+<sup>2</sup> Questo esamina l'impianto ultimato e lo collauda, se l'impianto corrisponde alle disposizioni relative all'approvazione.
 
-Valutazione della partecipazione
+<sup>3</sup> Eventuali divergenze di poco conto dal progetto approvato devono essere riportate nei piani.
 
-Se il Cantone partecipa a società che già gestiscono centrali proprie nel Cantone, per la valutazione delle azioni da
-rilevare può essere tenuto adeguatamente conto delle riserve dichiarate e occulte della società.
-Art.
+<sup>4</sup> Se le divergenze risultano rilevanti, l'impianto deve essere adattato conformemente al progetto.
 
-10
+###### Art. 15 Messa in esercizio dell'impianto
 
-Estensione del diritto di sfruttamento concesso
+<sup>1</sup> Per la messa in esercizio ordinaria dell'impianto fa stato il momento della fornitura continua di energia elettrica alla rete. Questo momento è stabilito dal Dipartimento competente nel quadro del collaudo.
 
-Per stabilire l'estensione del diritto di sfruttamento concesso ai sensi dell'articolo 23 lettera b LGDA i seguenti dati sono
-determinanti e devono essere annotati nella concessione:
-a)
+## 2.4. PRESTAZIONI DEL CONCESSIONARIO
 
-la capacità di assorbimento dell'impianto in metri cubi al secondo oppure in litri al secondo, nonché
+###### Art. 16 1. Installazioni di misurazione
 
-b)
+<sup>1</sup> Su richiesta del Cantone il concessionario deve costruire, mantenere e far funzionare le installazioni di misurazione necessarie alla determinazione della potenza lorda soggetta a tassazione. I costi sono a carico del concessionario.
 
-le altitudini del prelievo d'acqua e della restituzione all'acqua concessa.
+###### Art. 17 2. Energia a costo annuo a) obbligo di consegna di energia
 
-Art.
+<sup>1</sup> Per impianti nuovi l'obbligo di consegna di energia inizia con la messa in esercizio della centrale, negli altri casi in conformità al decreto di approvazione.
 
-11
+###### Art. 18 b) prezzo di costo annuo
 
-Prestazioni economiche del concessionario
+<sup>1</sup> Quale prezzo di costo annuo ai sensi dell'articolo 36 LGDA[^5] si devono computare:
 
-Sono prestazioni economiche del concessionario ai sensi dell'articolo 23 lettera f LGDA 3 in particolare:
-a)
+- a) le spese di amministrazione, esercizio, manutenzione corrente, assicurazioni e prestazioni di previdenza del personale previste dagli statuti o dal contratto;
+- b) le prestazioni secondo la concessione per l'utilizzo della forza idrica, imposte;
+- c) il tasso d'interesse dei fondi di terzi, compreso l'ammortamento delle spese di approvvigionamento di denaro; il tasso d'interesse dei mezzi propri all'aliquota applicabile alla fissazione dell'imposta cantonale. Agli enti pubblici viene computata a titolo di mezzi propri la sostanza imponibile in sede cantonale. Per la parte rimanente si devono applicare i tassi d'interesse usuali per i prestiti a centrali idroelettriche;
+- d) le riserve e gli ammortamenti secondo i tassi determinanti di volta in volta per la fissazione dell'imposta cantonale; le assegnazioni a fondi di riserva legale.
 
-il canone d'acqua;
+###### Art. 19 c) utilizzo
 
-b)
+<sup>1</sup> L'energia a costo annuo può essere utilizzata in primo luogo per i comuni senza impianti propri o senza sufficienti diritti di prelievo. Possono essere tenuti in considerazione anche altri utenti di corrente nel Cantone.
 
-le tasse di concessione;
+<sup>2</sup> Il Governo decide in merito all'attribuzione dell'energia.
 
-c)
+###### Art. 20 3. Condizioni mutate
 
-l'energia di concessione (energia gratuita e energia preferenziale).
+<sup>1</sup> Per condizioni mutate ai sensi dell'articolo 31 capoverso 3 e dell'articolo 34 capoverso 5 LGDA[^6] s'intende in particolare:
 
-Art.
+- a) il rincaro dei prezzi al consumo per l'elettricità;
+- b) ogni mutamento del canone d'acqua massimo del diritto federale.
 
-12
+<sup>2</sup> Vi sono condizioni mutate ai sensi dell'articolo 32 capoverso 2 LGDA[^7] in caso di variazione dell'indice nazionale dei prezzi al consumo di dieci punti.
 
-Contenuto facoltativo della concessione
+###### Art. 21 4. Possibilità di riduzione
 
-Le concessioni possono contenere disposizioni supplementari su:
-a)
+<sup>1</sup> Per pregiudizio notevole all'esercizio di una centrale idroelettrica ai sensi dell'articolo 35 LGDA[^8] s'intendono eventi che non sono da attribuire a carente manutenzione o a altro comportamento colposo e che hanno come conseguenza un'importante interruzione dell'esercizio.
 
-i conteggi di costruzione e di esercizio annuale;
+###### Art. 22 Impianti per il trasporto di energia elettrica
 
-b)
+<sup>1</sup> Per impianti destinati al trasporto di energia elettrica s'intendono segnatamente le linee che si estendono dalla centrale di produzione alla rete di distribuzione o a un impianto per il trasporto a lunga distanza. Sono determinanti le condizioni alla fine della concessione.
 
-il dividendo minimo, se i comuni partecipano alla società idroelettrica;
+## 2.5. FINE DELLA CONCESSIONE
 
-c)
+###### Art. 23 Centrali per l'approvvigionamento locale
 
-la partecipazione all'utile della società, se i comuni non partecipano alla società idroelettrica;
+<sup>1</sup> Per centrali destinate all'approvvigionamento locale ai sensi dell'articolo 42 capoverso 3 LGDA[^9] si intendono le centrali idroelettriche costruite e mantenute in esercizio per coprire il fabbisogno base di energia elettrica del comune o di alcuni comuni.
 
-d)
+<sup>2</sup> Se una centrale, a confronto con il fabbisogno annuo di energia dei comuni interessati, produce regolarmente più energia elettrica, non è da considerarsi una centrale ai sensi dell'articolo 42 capoverso 3 LGDA. Sono determinanti le condizioni vigenti nella seconda metà della durata della concessione.
 
-le prestazioni in natura;
+## 2.6. PROCEDURA
 
-e)
+###### Art. 24 Conduzione della procedura
 
-la fornitura di energia supplementare;
+<sup>1</sup> La conduzione e il coordinamento della procedura di approvazione della concessione e del progetto spettano al Dipartimento competente.
 
-f)
+###### Art. 25 Domanda di approvazione della concessione
 
-l'assunzione da parte del concessionario di compiti d'approvvigionamento
+<sup>1</sup> Di regola unitamente alla domanda di approvazione della concessione si devono inoltrare le seguenti indicazioni:
 
-g)
+- a) la descrizione degli impianti e del loro esercizio;
+- b) una carta sinottica;
+- c) un piano di situazione degli impianti più importanti;
+- d) un profilo longitudinale;
+- e) un preventivo dei costi di costruzione, la prova del relativo finanziamento nonché una nota delle spese;
+- f) un rapporto geologico generale;
+- g) un rapporto dell'esame sull'impatto ambientale o, se indicato, altri dati relativi alle ripercussioni sull'ambiente;
+- h) le indicazioni sull'utilizzo e sul trasporto dell'energia elettrica.
 
-la partecipazione del concessionario alla manutenzione e alla correzione dei corsi d'acqua;
+<sup>2</sup> Il Dipartimento competente stabilisce nel singolo caso genere e numero della documentazione da inoltrarsi.
 
-h)
+###### Art. 26 Pubblica esposizione del progetto
 
-il destino alla fine della concessione di eventuali prestazioni sostitutive ad altri concessionari o ad altri autorizzati
-allo sfruttamento;
+<sup>1</sup> I comuni concedenti devono attestare per iscritto al Dipartimento competente, una volta eseguita, la regolare esposizione della domanda di concessione unitamente alla ulteriore documentazione.
 
-i)
+<sup>2</sup> Le opposizioni inoltrate ai comuni durante il periodo di esposizione devono essere trasmesse al Dipartimento competente unitamente all'attestazione di esposizione.
 
-l'utilizzo di parti di impianto da parte dell'ente pubblico;
+###### Art. 27 Approvazione del progetto
 
-k)
+<sup>1</sup> Ai comuni concedenti deve essere data la possibilità di prendere posizione scritta prima di decidere in merito all'approvazione di un progetto.
 
-l'obbligo del concessionario di costruire linee elettriche e il co-uso di queste da parte dei comuni;
+<sup>2</sup> Il Governo tiene conto di tale presa di posizione al momento di prendere la propria decisione riguardo all'approvazione del progetto.
 
-l)
+# 3. Approvvigionamento di energia elettrica
 
-ulteriori oneri e condizioni stabiliti in base ad altre leggi, segnatamente nell'interesse della protezione dell'ambiente.
+###### Art. 28 \*…
 
-3.
+###### Art. 29 \*…
 
-ESERCIZIO DELLA CONCESSIONE
+###### Art. 30 \*…
 
-Art.
+# 4. Disposizioni finali
 
-13
+###### Art. 31 Abrogazioni
 
-Sfruttamento razionale
+<sup>1</sup> Il regolamento d'applicazione della legge sull'utilizzazione delle acque pubbliche del Cantone dei Grigioni per l'erezione d'opere idrauliche del 12 novembre 1907[^10] viene abrogato.
 
-Lo sfruttamento della forza idrica è considerato razionale se:
-a)
+###### Art. 32 Entrata in vigore
 
-viene sfruttata una quota possibilmente elevata del potenziale consentito dalla legge di un tratto di corso d'acqua e
-trasformata in energia elettrica;
+<sup>1</sup> La presente ordinanza entra in vigore insieme con la legge sui diritti d'acqua del Cantone dei Grigioni.[^11]
 
-b)
+Tabella modifiche - Secondo decisione
 
-nell'utilizzazione pianificata sono inclusi ulteriori potenziali di sfruttamento nella zona circostante, per quanto questi
-non possano essere sfruttati in modo autonomo nel quadro di altri progetti;
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 01.12.1994 | 01.07.1995 | atto normativo | prima versione | - |
+| 23.04.2009 | 01.09.2009 | Art. 11 | revisione totale | - |
+| 23.04.2009 | 01.09.2009 | Art. 28 | abrogazione | - |
+| 23.04.2009 | 01.09.2009 | Art. 29 | abrogazione | - |
+| 23.04.2009 | 01.09.2009 | Art. 30 | abrogazione | - |
 
-c)
+Tabella modifiche - Secondo articolo
 
-centrali che si susseguono vengono gestite in modo che la loro produzione di energia è coordinata in maniera
-ottimale.
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 01.12.1994 | 01.07.1995 | prima versione | - |
+| Art. 11 | 23.04.2009 | 01.09.2009 | revisione totale | - |
+| Art. 28 | 23.04.2009 | 01.09.2009 | abrogazione | - |
+| Art. 29 | 23.04.2009 | 01.09.2009 | abrogazione | - |
+| Art. 30 | 23.04.2009 | 01.09.2009 | abrogazione | - |
 
-Art.
-
-14
-
-Collaudo
-
-1 L'inizio dei lavori e l'ultimazione dell'impianto devono essere notificati al Dipartimento competente.
-2 Questo esamina l'impianto ultimato e lo collauda, se l'impianto corrisponde alle disposizioni relative all'approvazione.
-3 Eventuali divergenze di poco conto dal progetto approvato devono essere riportate nei piani.
-4 Se le divergenze risultano rilevanti, l'impianto deve essere adattato conformemente al progetto.
-
-Art.
-
-15
-
-Messa in esercizio dell'impianto
-
-Per la messa in esercizio ordinaria dell'impianto fa stato il momento della fornitura continua di energia elettrica alla rete.
-Questo momento è stabilito dal Dipartimento competente nel quadro del collaudo.
-
-4.
-Art.
-
-PRESTAZIONI DEL CONCESSIONARIO
-16
-
-1. Installazioni di misurazione
-
-Su richiesta del Cantone il concessionario deve costruire, mantenere e far funzionare le installazioni di misurazione
-necessarie alla determinazione della potenza lorda soggetta a tassazione. I costi sono a carico del concessionario.
-Art.
-
-17
-
-2. Energia a costo annuo
-a) obbligo di consegna di energia
-
-Per impianti nuovi l'obbligo di consegna di energia inizia con la messa in esercizio della centrale, negli altri casi in
-conformità al decreto di approvazione.
-Art.
-
-18
-
-b) prezzo di costo annuo
-
-Quale prezzo di costo annuo ai sensi dell'articolo 36 LGDA 4 si devono computare:
-a)
-
-le spese di amministrazione, esercizio, manutenzione corrente, assicurazioni e prestazioni di previdenza del
-personale previste dagli statuti o dal contratto;
-
-b)
-
-le prestazioni secondo la concessione per l'utilizzo della forza idrica, imposte;
-
-c)
-
-il tasso d'interesse dei fondi di terzi, compreso l'ammortamento delle spese di approvvigionamento di denaro; il
-tasso d'interesse dei mezzi propri all'aliquota applicabile alla fissazione dell'imposta cantonale. Agli enti pubblici
-viene computata a titolo di mezzi propri la sostanza imponibile in sede cantonale. Per la parte rimanente si
-devono applicare i tassi d'interesse usuali per i prestiti a centrali idroelettriche;
-
-d)
-
-le riserve e gli ammortamenti secondo i tassi determinanti di volta in volta per la fissazione dell'imposta cantonale;
-le assegnazioni a fondi di riserva legale.
-
-Art.
-
-19
-
-c) utilizzo
-
-1 L'energia a costo annuo può essere utilizzata in primo luogo per i comuni senza impianti propri o senza sufficienti diritti
-
-di prelievo. Possono essere tenuti in considerazione anche altri utenti di corrente nel Cantone.
-2 Il Governo decide in merito all'attribuzione dell'energia.
-
-Art.
-
-20
-
-3. Condizioni mutate
-
-1 Per condizioni mutate ai sensi dell'articolo 31 capoverso 3 e dell'articolo 34 capoverso 5 LGDA 5 s'intende in
-
-particolare:
-a)
-
-il rincaro dei prezzi al consumo per l'elettricità;
-
-b)
-
-ogni mutamento del canone d'acqua massimo del diritto federale.
-
-2 Vi sono condizioni mutate ai sensi dell'articolo 32 capoverso 2 LGDA 6 in caso di variazione dell'indice nazionale dei
-
-prezzi al consumo di dieci punti.
-Art.
-
-21
-
-4. Possibilità di riduzione
-
-Per pregiudizio notevole all'esercizio di una centrale idroelettrica ai sensi dell'articolo 35 LGDA 7 s'intendono eventi che
-non sono da attribuire a carente manutenzione o a altro comportamento colposo e che hanno come conseguenza
-un'importante interruzione dell'esercizio.
-
-Art.
-
-22
-
-Impianti per il trasporto di energia elettrica
-
-Per impianti destinati al trasporto di energia elettrica s'intendono segnatamente le linee che si estendono dalla centrale
-di produzione alla rete di distribuzione o a un impianto per il trasporto a lunga distanza. Sono determinanti le condizioni
-alla fine della concessione.
-
-5.
-Art.
-
-FINE DELLA CONCESSIONE
-23
-
-Centrali per l'approvvigionamento locale
-
-1 Per centrali destinate all'approvvigionamento locale ai sensi dell'articolo 42 capoverso 3 LGDA 8 si intendono le centrali
-
-idroelettriche costruite e mantenute in esercizio per coprire il fabbisogno base di energia elettrica del comune o di alcuni
-comuni.
-2 Se una centrale, a confronto con il fabbisogno annuo di energia dei comuni interessati, produce regolarmente più
-
-energia elettrica, non è da considerarsi una centrale ai sensi dell'articolo 42 capoverso 3 LGDA. 9 Sono determinanti le
-condizioni vigenti nella seconda metà della durata della concessione.
-
-6.
-Art.
-
-PROCEDURA
-24
-
-Conduzione della procedura
-
-La conduzione e il coordinamento della procedura di approvazione della concessione e del progetto spettano al
-Dipartimento competente.
-Art.
-
-25
-
-Domanda di approvazione della concessione
-
-1 Di regola unitamente alla domanda di approvazione della concessione si devono inoltrare le seguenti indicazioni:
-
-a)
-
-la descrizione degli impianti e del loro esercizio;
-
-b)
-
-una carta sinottica;
-
-c)
-
-un piano di situazione degli impianti più importanti;
-
-d)
-
-un profilo longitudinale;
-
-e)
-
-un preventivo dei costi di costruzione, la prova del relativo finanziamento nonché una nota delle spese;
-
-f)
-
-un rapporto geologico generale;
-
-g)
-
-un rapporto dell'esame sull'impatto ambientale o, se indicato, altri dati relativi alle ripercussioni sull'ambiente;
-
-h)
-
-le indicazioni sull'utilizzo e sul trasporto dell'energia elettrica.
-
-2 Il Dipartimento competente stabilisce nel singolo caso genere e numero della documentazione da inoltrarsi.
-
-Art.
-
-26
-
-Pubblica esposizione del progetto
-
-1 I comuni concedenti devono attestare per iscritto al Dipartimento competente, una volta eseguita, la regolare
-
-esposizione della domanda di concessione unitamente alla ulteriore documentazione.
-2 Le opposizioni inoltrate ai comuni durante il periodo di esposizione devono essere trasmesse al Dipartimento
-
-competente unitamente all'attestazione di esposizione.
-Art.
-
-27
-
-Approvazione del progetto
-
-1 Ai comuni concedenti deve essere data la possibilità di prendere posizione scritta prima di decidere in merito
-
-all'approvazione di un progetto.
-2 Il Governo tiene conto di tale presa di posizione al momento di prendere la propria decisione riguardo all'approvazione
-
-del progetto.
-III.
-Art.
-
-Approvvigionamento di energia elettrica
-28
-
-Acquisto e scambio di elettricità
-
-Il Governo è competente per la conclusione di contratti di acquisto e scambio di energia.
-Art.
-
-29
-
-Piano cantonale di approvvigionamento
-
-Il Governo elabora un piano cantonale d'approvvigionamento. Il piano d'approvvigionamento contiene:
-a)
-
-i requisiti generali di sicurezza dell'approvvigionamento di regioni o parti di regioni del Cantone;
-
-b)
-
-i provvedimenti che possono aumentare la sicurezza dell'approvvigionamento;
-
-c)
-
-le possibilità di collaborazione fra regioni e fra regioni e il Cantone.
-
-Art.
-
-30
-
-Domanda di contributi finanziari del Cantone
-
-1 La domanda di versamento di un contributo finanziario ai sensi dell'articolo 66 LGDA 10 deve essere presentata al
-
-Dipartimento competente.
-2 La domanda deve contenere le seguenti indicazioni:
-
-a)
-
-statuti e rapporti d'attività del richiedente nonché un piano sull'esercizio degli enti di erogazione di energia (EEE)
-sovraregionali oppure sulla collaborazione di EEE regionali;
-
-b)
-
-spiegazioni su fino a che punto i provvedimenti progettati sono conformi al piano cantonale di approvvigionamento;
-
-c)
-
-spiegazioni su fino a che punto viene migliorato l'approvvigionamento sovraregionale di energia mediante i
-provvedimenti progettati;
-
-d)
-
-una dettagliata nota delle spese per i provvedimenti progettati;
-
-e)
-
-una giustificazione sui motivi per cui i provvedimenti progettati superano le possibilità finanziarie dei richiedenti.
-
-IV.
-
-Disposizioni finali
-
-Art.
-
-31
-
-Abrogazioni
-
-Il regolamento d'applicazione della legge sull'utilizzazione delle acque pubbliche del Cantone dei Grigioni per l'erezione
-d'opere idrauliche del 12 novembre 1907 11 viene abrogato.
-Art.
-
-32
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore insieme con la legge sui diritti d'acqua del Cantone dei Grigioni. 12
-Note finali
-1
-
-M 13 giu. 1994, 193; PGC 1994/95, 334 (1a lettura), 733 (2a lettura)
-
-2
-
-CSC 810.100
-
-3
-
-CSC 810.100
-
-4
-
-CSC 810.100
-
-5
-
-CSC 810.100
-
-6
-
-CSC 810.100
-
-7
-
-CSC 810.100
-
-8
-
-CSC 810.100
-
-9
-
-CSC 810.100
-
-10
-
-CSC 810.100
-
-11
-
-PDG, 354
-
-12
-
-Dichiarata in vigore per il 1o luglio 1995 con DG 20 giu. 1995
+[^1]: M 13 giugno 1994, 193; PGC 1994/95, 334 (1a lettura), 733 (2a lettura)
+[^2]: CSC 810.100
+[^3]: CSC 810.100
+[^4]: CSC 810.100
+[^5]: CSC 810.100
+[^6]: CSC 810.100
+[^7]: CSC 810.100
+[^8]: CSC 810.100
+[^9]: CSC 810.100
+[^10]: aRB 1024 e modifiche nell'AGS conformemente all'indice delle voci CSC
+[^11]: Posta in vigore per il 1° luglio 1995 con DG del 20 giugno 1995
