@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Ordinanza del 22 agosto 2007 sull'abilitazione e la sorveglianza dei revisori (Ordinanza sui revisori, OSRev)"
 short: "OSRev"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20090101-it-pdf-a.pdf"
+version: "2009-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20090901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20090901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’abilitazione e la sorveglianza dei revisori
 221.302.3
 
 (Ordinanza sui revisori, OSRev)1
-del 22 agosto 2007 (Stato 1° gennaio 2009)
+del 22 agosto 2007 (Stato 1° settembre 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10 capoverso 2, 15 capoverso 2, 21 capoverso 3, 33 capoverso 2,
@@ -158,10 +158,12 @@ b.
 
 sorveglia l’adeguatezza e l’efficacia dei principi e delle misure di assicurazione della qualità.
 
-2 Le imprese di revisione in cui soltanto una persona fornisce servizi di revisione
+2 Le
 
-devono sottoporsi a un sistema di valutazione periodica della loro attività di controllo
-da parte di professionisti di pari grado.5
+imprese di revisione in cui soltanto una persona dispone dell’abilitazione
+necessaria devono sottoporsi a un sistema di valutazione periodica della loro attività
+di controllo da parte di professionisti di pari grado.5
+
 Art. 10
 
 Riconoscimento di autorità di sorveglianza estere
@@ -209,12 +211,11 @@ che non hanno registrato alcun onorario versato da società con azioni quotate i
 5 In singoli casi l’autorità di sorveglianza può aumentare l’importo di copertura se non
 
 è adeguato all’attività commerciale, ai rischi a essa connessi e alla gestione dei rischi.
-6 L’autorità di sorveglianza determina nei singoli casi quali garanzie finanziarie sono
 
-da considerare equivalenti ai sensi del capoverso 1.
 5
 
-RU 2007 4419
+Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° set. 2009
+(RU 2009 3965).
 
 3
 
@@ -222,6 +223,9 @@ RU 2007 4419
 
 Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
 
+6 L’autorità di sorveglianza determina nei singoli casi quali garanzie finanziarie sono
+
+da considerare equivalenti ai sensi del capoverso 1.
 7 L’impresa di revisione sotto sorveglianza statale deve comunicare immediatamente
 
 all’autorità di sorveglianza ogni modifica del contratto di assicurazione. L’obbligo di
@@ -798,16 +802,16 @@ Tassa di sorveglianza
 1 L’autorità di sorveglianza riscuote dalle imprese di revisione sotto sorveglianza
 
 statale una tassa annua per finanziare le spese non coperte dagli emolumenti.
-2 La tassa di sorveglianza è calcolata in base al rapporto tra l’onorario percepito dalla
 
-singola impresa di revisione e la somma di tutti gli onorari contabilizzati dalle imprese
-di revisione sotto sorveglianza statale. Essa ammonta almeno a 10 000 franchi.
 11
 
 221.302.3
 
 Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
 
+2 La tassa di sorveglianza è calcolata in base al rapporto tra l’onorario percepito dalla
+singola impresa di revisione e la somma di tutti gli onorari contabilizzati dalle imprese
+di revisione sotto sorveglianza statale. Essa ammonta almeno a 10 000 franchi.
 3 Sono determinanti gli onorari ai sensi dell’articolo 11 capoverso 3.
 
 Art. 43
@@ -854,7 +858,14 @@ Art. 46
 Abrogazione e modifica del diritto vigente
 
 L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
+
+12
+
+Ordinanza sui revisori
+
 Art. 47
+
+221.302.3
 
 Abilitazione provvisoria
 
@@ -866,12 +877,6 @@ che si tratta di un’abilitazione provvisoria.
 2 Se le condizioni di abilitazione non sono manifestamente soddisfatte, l’abilitazione
 
 provvisoria è negata.
-12
-
-Ordinanza sui revisori
-
-221.302.3
-
 3 Le persone fisiche impiegate presso un’impresa di revisione, o che vi partecipano, e
 
 l’impresa di revisione devono coordinare la presentazione delle loro domande.
@@ -910,17 +915,6 @@ un esame per dimostrare di possedere le conoscenze necessarie del diritto svizze
 nei tre anni prima della presentazione della domanda, hanno lavorato principalmente
 per un’impresa di revisione con sede in Svizzera e hanno prevalentemente fornito
 servizi di revisione sulla base del diritto svizzero.
-Art. 49
-
-Sistema di assicurazione della qualità
-
-Le imprese di revisione in cui soltanto una persona fornisce servizi di revisione
-devono aderire, entro il 31 agosto 2010, a un sistema di valutazione periodica della
-loro attività di controllo da parte di professionisti di pari grado (art. 9 cpv. 2).12
-
-12
-
-RU 2007 4419
 
 13
 
@@ -928,6 +922,12 @@ RU 2007 4419
 
 Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
 
+Art. 4912
+
+Sistema di assicurazione della qualità
+
+Le imprese di revisione in cui soltanto una persona dispone dell’abilitazione necessaria devono aderire, entro il 31 agosto 2013, a un sistema di valutazione periodica
+della loro attività di controllo da parte di professionisti di pari grado (art. 9 cpv. 2).
 Art. 50
 
 Abilitazione di persone fisiche che hanno operato in base al diritto
@@ -968,11 +968,14 @@ temporaneamente all’articolo 8 LSR.
 3 L’articolo 21 entra in vigore il 1° settembre 2009.
 4 I numeri II/7, II/8 e II/9 dell’allegato entrano in vigore il 1° gennaio 2008.
 
+12
 13
 14
 
 14
 
+Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° set. 2009
+(RU 2009 3965).
 [RU 1992 1210]
 RU 2007 4751
 
