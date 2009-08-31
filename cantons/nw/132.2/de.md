@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "132.2"
 title: "Gesetz über die politischen Rechte im Kanton"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/68226/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/68230/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13308"
 format: "pdf"
 ---
@@ -50,9 +50,9 @@ Fristen
 2 Fällt der letzte Tag der Frist auf einen Samstag, einen öffentlichen Ruhetag gemäss dem Ruhetagsgesetz 2 oder
 
 einen arbeitsfreien Tag gemäss Abs. 4, endigt sie am nächstfolgenden Werktag.
-3 Die Frist ist eingehalten, wenn die Eingabe am letzten Tag der Frist der Staatskanzlei 3 übergeben wird oder den
+3 Die Frist ist eingehalten, wenn die Eingabe am letzten Tag der Frist bis 12.00 Uhr beim kantonalen Abstimmungsbüro
 
-Poststempel des letzten Tages trägt.
+eingetroffen ist. 16
 4 Als arbeitsfreie Tage gelten: Berchtoldstag, Ostermontag, Pfingstmontag, Nationalfeiertag 4 und Stefanstag.
 
 Art. 5
@@ -136,7 +136,7 @@ Sachvorlage enthalten; sie sind unverzüglich im Amtsblatt zu veröffentlichen.
 enthalten.
 4 Ist der Titel irreführend oder enthält er werbeartige Zusätze, wird er von der Staatskanzlei geändert.
 5 Werden mehrere Gegenvorschläge eingereicht, ist der Titel von der Staatskanzlei mit einem Vermerk zu ergänzen.
-6 Ist eine Unterschriftensammlung notwendig, gelten zusätzlich die Bestimmungen von Art. 25-32.
+6 Ist eine Unterschriftensammlung notwendig, gelten zusätzlich die Bestimmungen von Art. 25–32.
 
 Art. 11
 
@@ -323,7 +323,7 @@ Art. 29
 2. Verweigerung der Bescheinigung
 
 Das Stimmrecht der Unterzeichnenden darf nur bescheinigt werden, wenn der Bogen und die Unterschriften die
-Voraussetzungen der Art. 25-27 erfüllen.
+Voraussetzungen der Art. 25–27 erfüllen.
 Art. 30
 
 Einreichung
@@ -410,19 +410,19 @@ Wahlanordnung
 
 1.
 
-die Mitglieder des Landrates: Art. 53-58;
+die Mitglieder des Landrates: Art. 53–58;
 
 2.
 
-die Mitglieder des Regierungsrates: Art. 59-73;
+die Mitglieder des Regierungsrates: Art. 59–73;
 
 3.
 
-die Abordnung in den Ständerat: Art. 74-76;
+die Abordnung in den Ständerat: Art. 74–76;
 
 4.
 
-... 13
+… 13
 
 2 Der Regierungsrat setzt die Fristen für die Einreichung der Wahlvorschläge, die öffentliche Auflage sowie die
 Einsprachen gegen die Wahlvorschläge fest; dieser Beschluss ist im Amtsblatt zu veröffentlichen.
@@ -440,9 +440,9 @@ Wahlen beträgt diese Frist mindestens zehn Wochen.
 
 Art. 38a
 
-Abstimmungszeit 14
+Abstimmungszeit 16
 
-Am Abstimmungstag sind die Urnen in den Haupt- und Nebenlokalen von 09.30 Uhr bis 11.00 Uhr geöffnet.
+Der Regierungsrat legt in seinen Weisungen die Abstimmungszeit der Urnen in den Haupt- und Nebenlokalen fest.
 Art. 39
 
 Stimmrechtsausweis
@@ -455,9 +455,9 @@ Stimmaterial
 1 Frühestens vier und spätestens drei Wochen vor dem Abstimmungstag ist den stimmberechtigten Personen durch
 die Gemeinde folgendes Stimmaterial zuzustellen:
 
-1.
+1. 16
 
-der Stimmrechtsausweis, kombiniert als Rückantwortkuvert für die briefliche Stimmabgabe;
+der Stimmrechtsausweis;
 
 2.
 
@@ -472,11 +472,11 @@ der Stimmzettel beziehungsweise der Wahlzettel;
 bei Erlassen und Sachgeschäften: der Wortlaut der Vorlage, die Begründung der Antragstellerin oder des
 Antragstellers sowie die allfällige Stellungnahme des Regierungsrates;
 
-5.
+5. 16
 
-bei Wahlen: die Liste der fristgerecht vorgeschlagenen, wählbaren Kandidatinnen und Kandidaten.
+…
+
 2 Begründung und Stellungnahme müssen kurz und sachlich sein.
-
 3 Bei Wahlen sind die das Vorschlagsrecht ausübenden Personen berechtigt, einen Wahlprospekt beizulegen; das
 kantonale Abstimmungsbüro erlässt verbindliche Weisungen über die Form und den Umfang des Wahlprospektes.
 4 Abstimmungsvorlage, Begründung und Stellungnahme beziehungsweise die Wahlunterlagen können je Haushalt nur
@@ -544,8 +544,8 @@ Vorlage die stimmberechtigte Person der anderen vorzieht. Die jeweils vorgezogen
 2 Für die Ermittlung des Mehrs der Zusatzfragen werden nur die gültigen Rangordnungen berücksichtigt. Ist aufgrund
 der Rangordnung eine der Zusatzfragen nicht beantwortet, gilt dies als Stimmenthaltung.
 3 Werden aufgrund der Auswertung der Hauptfragen mehrere Vorlagen angenommen, entscheidet das Ergebnis der
-Zusatzfragen; bei gleicher Anzahl Siege entscheidet der höhere Ja-Überschuss aus den entsprechenden Hauptfragen,
 
+Zusatzfragen; bei gleicher Anzahl Siege entscheidet der höhere Ja-Überschuss aus den entsprechenden Hauptfragen,
 welche Vorlage in Kraft tritt.
 Art. 45
 
@@ -585,28 +585,32 @@ Ausfüllen der Stimm- beziehungsweise Wahlzettel
 Die Stimm- beziehungsweise Wahlzettel sind handschriftlich auszufüllen.
 Art. 48
 
-Ungültige Stimmabgabe
+Ungültige Stimmabgabe 16
 
-1 Stimm- beziehungsweise Wahlzettel sind ungültig, wenn sie:
+1 Stimm- beziehungsweise Wahlzettel sind ungültig, wenn:
 
 1.
 
-nicht amtlich sind;
+sie nicht amtlich sind;
 
 2.
 
-anders als handschriftlich ausgefüllt sind;
+sie anders als handschriftlich ausgefüllt sind;
 
 3.
 
-den Willen der Person, die das Aktivbürgerrecht ausübt, nicht eindeutig erkennen lassen;
+mehr Kandidaturen als freie Sitze angekreuzt worden sind;
 
 4.
 
-ehrverletzende Äusserungen, Bemerkungen oder offensichtliche Kennzeichnungen enthalten.
+sie den Willen der Person, die das Aktivbürgerrecht ausübt, nicht eindeutig erkennen lassen;
+
+5.
+
+sie ehrverletzende Äusserungen, Bemerkungen oder offensichtliche Kennzeichnungen enthalten.
 
 2 Enthält ein Stimm- beziehungsweise Wahlkuvert für die gleiche Abstimmung mehrere Stimm- beziehungsweise
-Wahlzettel, sind alle Stimm- beziehungsweise Wahlzettel ungültig.
+Wahlzettel, sind sie alle ungültig. Sie zählen zusammen als eine ungültige Stimme.
 
 VI.
 
@@ -628,10 +632,9 @@ Art. 50
 2. Wahlen
 
 1 Das Abstimmungsergebnis der Wahlen in den Landrat ist gemäss den Bestimmungen über die Verhältniswahl des
-Landrates und jenes der Wahlen in den Regierungsrat gemäss Art. 71-73 zu ermitteln.
-2 Das Abstimmungsergebnis für die Wahl der Abordnung in den Ständerat ist sinngemäss nach Art. 71-73 zu ermitteln.
-
-13
+Landrates und jenes der Wahlen in den Regierungsrat gemäss Art. 71–73 zu ermitteln.
+2 Das Abstimmungsergebnis für die Wahl der Abordnung in den Ständerat ist sinngemäss nach Art. 71–73 zu
+ermitteln. 13
 
 Art. 51
 
@@ -735,7 +738,6 @@ Art. 59
 Wahltag
 
 1 Die Regierungsratswahlen sind gleichzeitig mit den Landratswahlen durchzuführen.
-
 2 Ersatzwahlen können jederzeit vorgenommen werden.
 
 Art. 60
@@ -756,7 +758,8 @@ Art. 62
 
 3. Einreichung
 
-1 Wahlvorschläge sind bis zum siebten Freitag vor dem Wahltag beim kantonalen Abstimmungsbüro einzureichen.
+1 Wahlvorschläge müssen bis zum 48. Tag (7. Montag) vor dem Wahltag bis 12.00 Uhr beim kantonalen
+Abstimmungsbüro eingetroffen sein. 16
 2 Nach diesem Zeitpunkt eingereichte Wahlvorschläge fallen ausser Betracht.
 3 Wahlvorschläge können nach ihrer Veröffentlichung nicht mehr zurückgezogen werden.
 
@@ -764,8 +767,9 @@ Art. 63
 
 4. Wahlablehnung
 
-1 Untersteht eine vorgeschlagene Person nicht dem Amtszwang, kann sie die Wahlablehnung binnen dreier Tage seit
-Erhalt der amtlichen Mitteilung schriftlich bekanntgeben.
+1 Untersteht eine vorgeschlagene Person nicht dem Amtszwang, kann sie die Wahlablehnung binnen fünf Tagen seit
+
+Erhalt der amtlichen Mitteilung schriftlich bekanntgeben. 16
 2 Das kantonale Abstimmungsbüro hat in diesem Fall den Namen zu streichen.
 
 Art. 64
@@ -783,26 +787,31 @@ Art. 65
 
 6. Auflage
 
-Die Wahlvorschläge sind nach erfolgter Bereinigung bis zum Abstimmungstag zur Einsichtnahme in der
-Staatskanzlei öffentlich aufzulegen.
+Die Wahlvorschläge sind nach erfolgter Bereinigung bis zum Abstimmungstag zur Einsichtnahme in der Staatskanzlei
+öffentlich aufzulegen.
 Art. 66
 
 Kandidatinnen- und Kandidatenliste
 
-1 Das kantonale Abstimmungsbüro erstellt unmittelbar nach der Bereinigung der Wahlvorschläge die Kandidatinnenund Kandidatenliste.
+1 Das kantonale Abstimmungsbüro erstellt unmittelbar nach der Bereinigung der Wahlvorschläge den Wahlzettel mit
+
+den vorgedruckten Kandidaturen. 16
 2 Werden bei Erneuerungswahlen bisherige Mitglieder in Vorschlag gebracht, sind diese in der Reihenfolge ihres
-Wahlalters an die Spitze der Kandidatinnen- und Kandidatenliste zu setzen; im übrigen sind die Namen der
-vorgeschlagenen Personen in alphabetischer Reihenfolge aufzuführen.
+Wahlalters an die Spitze des Wahlzettels zu setzen; im Übrigen sind die Namen der vorgeschlagenen Personen in
+alphabetischer Reihenfolge aufzuführen. 16
 3 Sofern der Wahlvorschlag im Auftrag einer politischen Interessengruppe eingereicht wurde, ist die Zugehörigkeit der
 vorgeschlagenen Person zu dieser Interessengruppe in Klammer anzugeben; ebenso ist der Zusatz «bisher»
 anzubringen.
 
 Art. 67
 
-Wahlakt
+Wahlakt 16
 1. Grundsatz
 
-Es können nur Personen gewählt werden, die auf der Kandidatinnen- und Kandidatenliste stehen.
+1 Es können nur Personen gewählt werden, die auf dem Wahlzettel vorgedruckt sind.
+2 Für die Stimmabgabe kreuzt die Wählerin oder der Wähler eigenhändig das Feld neben dem Namenszug der
+Kandidaturen an.
+
 Art. 68
 
 2. stille Wahl
@@ -814,7 +823,6 @@ Art. 69
 3. erster Wahlgang
 
 1 Findet keine stille Wahl statt, ist der erste Wahlgang durchzuführen.
-
 2 Wenn durch eine stille Wahl nicht alle Sitze besetzt werden, ist ebenfalls der erste Wahlgang durchzuführen; in
 diesem Fall hat der Regierungsrat für die Einreichung von Wahlvorschlägen eine Nachfrist anzusetzen und allenfalls den
 Abstimmungstag neu festzulegen.
@@ -830,32 +838,22 @@ Personen, die für den ersten Wahlgang keine Wahlvorschläge eingereicht haben, 
 für den zweiten Wahlgang einzureichen.
 3 Untersteht eine neu vorgeschlagene Person nicht dem Amtszwang, hat sie vor dem Ablauf der Einreichungsfrist
 schriftlich zu erklären, dass sie die allfällige Wahl annehmen wird.
-4 Das kantonale Abstimmungsbüro erstellt unmittelbar nach der Bereinigung der Wahlvorschläge die Kandidatinnenund Kandidatenliste für den zweiten Wahlgang; auf diese hat es auch alle vorgeschlagenen Personen zu setzen, die im
-ersten Wahlgang nicht gewählt worden sind und deren Wahlvorschlag nicht binnen dreier Tage nach dem ersten
-Wahlgang durch die Antragstellerin oder den Antragsteller schriftlich zurückgezogen wird.
-5 Die Kandidatinnen- und Kandidatenliste für den zweiten Wahlgang ist zusammen mit dem übrigen Stimmaterial den
-Stimmberechtigten spätestens sieben Tage vor dem Abstimmungstag zuzustellen.
+4 Das kantonale Abstimmungsbüro erstellt unmittelbar nach der Bereinigung der Wahlvorschläge den Wahlzettel für
+den zweiten Wahlgang; auf diesen hat es auch alle vorgeschlagenen Personen zu setzen, die im ersten Wahlgang nicht
+gewählt worden sind und deren Wahlvorschlag nicht binnen dreier Tage nach dem ersten Wahlgang durch die
+Antragstellerin oder den Antragsteller schriftlich zurückgezogen wird. 16
+5 Der Wahlzettel für den zweiten Wahlgang ist zusammen mit dem übrigen Stimmmaterial den Stimmberechtigten
 
+spätestens sieben Tage vor dem Abstimmungstag zuzustellen. 16
 Art. 71
 
 Ermittlung des Wahlergebnisses
 1. Bereinigung der Wahlzettel
 
 1 Für die Ermittlung des Wahlergebnisses fallen die ungültigen Wahlzettel ausser Betracht.
-2 Auf den gültigen Wahlzetteln sind vom Abstimmungsbüro zu streichen:
+2 Auf den gültigen Wahlzetteln sind Stimmen, die auf nicht vorgedruckte Kandidaturen lauten, vom Abstimmungsbüro
 
-1.
-
-Namen, soweit diese mehr als einmal aufgeführt sind;
-
-2.
-
-Namen, die unleserlich sind oder die Kandidatin beziehungsweise den Kandidaten nicht genügend klar bezeichnen;
-
-3.
-
-Namen, die nicht auf der Kandidatinnen- und Kandidatenliste stehen.
-
+zu streichen. 16
 Art. 72
 
 2. massgebendes Mehr
@@ -893,8 +891,9 @@ Art. 76
 Wahl
 
 1 Die Wahl der Abordnung in den Ständerat erfolgt zusammen mit der Nationalratswahl.
+
 2 Ersatzwahlen können jederzeit vorgenommen werden.
-3 Im übrigen gelten die Bestimmungen von Art. 60-73 sinngemäss.
+3 Im übrigen gelten die Bestimmungen von Art. 60–73 sinngemäss.
 
 VIII.
 
@@ -961,25 +960,26 @@ Art. 83
 Änderung bestehender Gesetze
 1. Proporzgesetz
 
-Das Gesetz vom 26. April 1981 über die Verhältniswahl des Landrates 6 wird wie folgt geändert: ...
+Das Gesetz vom 26. April 1981 über die Verhältniswahl des Landrates 6 wird wie folgt geändert: …
 Art. 84
 
 2. Behördengesetz
 
 Das Gesetz vom 25. April 1971 über die kantonalen und kommunalen Behörden (Behördengesetz) 5 wird wie folgt
-geändert: ...
+geändert: …
 Art. 85
 
 3. Gerichtsgesetz
 
 Das Gesetz vom 28. April 1968 über die Organisation und das Verfahren der Gerichte (Gerichtsgesetz) 7 wird wie folgt
-geändert: ...
+geändert: …
 Art. 86
 
 Amtsdauer des Regierungsrates und der Abordnung in den Ständerat
 
 1 Die amtierenden Mitglieder des Regierungsrates bleiben bis zum 30. Juni 1998 im Amt.
 2 Der amtierende Landammann und der amtierende Landesstatthalter bleiben bis zum 30. Juni 1997 im Amt.
+
 3 Das amtierende Mitglied des Ständerates bleibt bis zum 26. April 1998 im Amt.
 
 Art. 87
@@ -987,7 +987,6 @@ Art. 87
 Landratsverordnung und Regierungsratsverordnung
 
 Bis zum Erlass des Geschäftsverkehrsgesetzes für den Landrat (Landratsgesetz) und des Geschäftsverkehrsgesetzes
-
 für den Regierungsrat (Regierungsratsgesetz) bleiben die Landratsverordnung 8 und die Regierungsratsverordnung 9
 in Kraft.
 Art. 88
@@ -1010,7 +1009,7 @@ A 1997, 509, 859; vom Bund genehmigt am 30. April 1997; in Kraft seit 15. Juni 1
 
 2
 
-NG 933.1
+NG 921.1
 
 3
 
@@ -1064,3 +1063,7 @@ Fassung gemäss Landratsbeschluss vom 12. Juni 2002, A 2002, 978, 1311; in Kraft
 15
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+16
+
+Fassung gemäss Landratsbeschluss vom 27. Mai 2009, A 2009, 919, 1524; in Kraft seit 1. September 2009
