@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 05"
 title: "Loi sur le séjour et l’établissement des Confédérés"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/170059/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/170060/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30906"
 format: "pdf"
 ---
@@ -16,79 +16,101 @@ Confédérés
 F 2 05
 
 Tableau historique
-du 16 septembre 1983
-(Entrée en vigueur : 1 er janvier 1984)
+du 28 août 2008
+(Entrée en vigueur : 1 er septembre 2009)
 
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
-Art. 1 Obligation de s’annoncer
+Art. 1 Obligation de s'annoncer
 Principe
 
-1 Tout citoyen suisse peut s’établir en un lieu quelconque du pays.
-2 Tout Confédéré non domicilié dans le canton, qui entend s’y établir, y séjourner ou y exercer une activité lucrative doit s’annoncer au département des institutions (5) (ci-après : le
-département) dans les 15 jours qui suivent son arrivée.
-3 De même, celui qui entend s’établir hors du canton, mettre fin à son séjour ou cesser son activité lucrative doit l’annoncer au département avant son départ. (1)
+1 Tout citoyen suisse a le droit de s'établir en un lieu quelconque du pays.
+2 Tout Confédéré, non domicilié dans le canton, qui entend s'y établir, y séjourner ou y exercer une activité lucrative doit s'annoncer auprès de l'autorité communale compétente de son
+lieu de résidence (ci-après : la commune) ou de l'office cantonal de la population (ci-après : l’office) dans les 15 jours qui suivent son arrivée.
+3 De même, celui qui entend s'établir hors du canton, mettre fin à son séjour ou cesser son activité lucrative doit l'annoncer à la commune ou à l'office avant son départ.
 Art. 2 Exceptions
-Sont dispensés de l’obligation de s’annoncer :
-a) les personnes qui séjournent dans le canton pour une durée n’excédant pas 3 mois;
+Sont dispensés de l'obligation de s'annoncer :
+a) les personnes qui séjournent dans le canton pour une durée n'excédant pas 3 mois;
 b) celles qui séjournent dans un établissement hospitalier pour y être soignées;
-c) celles qui sont internées dans une maison d’éducation au travail ou un pénitencier;
-d) les salariés domiciliés dans un autre canton.
-Art. 3 Obligation de renseigner
-Les personnes qui ont l’obligation de s’annoncer doivent fournir au département tous les renseignements personnels ou professionnels qui sont nécessaires pour déterminer leur statut
-au sens de la présente loi.
-Art. 4 Etablissement
-1 Sont considérées comme établies dans le canton les personnes qui y sont domiciliées.
-2 Sont en outre présumées être établies dans le canton les personnes qui y résident et dont la situation personnelle ou professionnelle démontre qu’elles y ont le centre de leurs
-intérêts.
-Art. 5 Séjour
-Sont considérées comme séjournant dans le canton les personnes qui y résident dans un but particulier et pour une durée limitée.
-Art. 6 Pièces justificatives
-Les personnes qui sont établies dans le canton doivent déposer leur acte d’origine; celles qui sont en séjour, une déclaration de domicile de la commune dans laquelle elles sont
-établies ou leur acte d’origine.
-Art. 7 Attestations
-Genres
+c) celles qui sont internées dans une maison d'éducation au travail ou un pénitencier;
+d) les salariés domiciliés dans un autre canton ou à l'étranger.
+Art. 3 Tâches des communes
+1 Les communes sont chargées de l'application de la loi.
+2 Elles ont notamment pour tâches :
+a) de recevoir les déclarations d'arrivée et de départ ainsi que les avis de changement de situation;
+b) d'inscrire dans le registre des habitants les renseignements contenus dans les déclarations d'arrivée et de départ ainsi que dans les avis de changement de situation;
+c) d'établir et de délivrer les certificats de séjour, de domicile et professionnels;
+d) de révoquer les certificats de séjour, de domicile et professionnels, si les conditions qui y sont rattachées ne sont pas ou plus remplies;
+e) d'établir et de délivrer les attestations de résidence.
+Art. 4 Office cantonal de la population
+1 Le département des institutions, par l'office cantonal de la population, est l'autorité supérieure de surveillance.
+2 L'office agit par voie de directives et d'instructions particulières.
+3 Il est également chargé de l'application de la loi; il peut à cet égard exercer toutes les compétences dévolues aux communes.
+4 En tant qu'autorité de surveillance, il a en particulier pour tâches :
+a) de veiller à ce que toutes les personnes concernées remplissent les obligations que leur impose la présente loi;
+b) de procéder aux contrôles nécessaires;
+c) de statuer sur les contestations portant sur le domicile ou le séjour;
+d) de corriger d'office, si nécessaire en collaborant avec d'autres services de l'Etat, les données inscrites dans le registre cantonal de la population, s'il s'avère que les
+renseignements ne correspondent pas à la situation de fait.
+Art. 5 Obligation de renseigner
+Les personnes qui ont l'obligation de s'annoncer doivent fournir aux communes ou à l'office tous les renseignements personnels ou professionnels qui sont nécessaires pour déterminer
+leur statut au sens de la présente loi.
+Art. 6 Définitions
+Domicile
 
-1 Le département délivre :
-a) une attestation d’établissement aux personnes qui sont établies dans le canton et qui ont déposé leur acte d’origine;
-b) une attestation de séjour aux personnes qui séjournent dans le canton et qui ont déposé une déclaration de domicile ou leur acte d’origine.
-2 Les personnes qui exercent une activité lucrative indépendante dans le canton reçoivent une attestation d’établissement ou de séjour, selon la nature des papiers déposés.
-Art. 8 Durée de validité
-1 L’attestation d’établissement a une durée indéterminée.
-2 L'attestation de séjour est délivrée pour une durée de cinq ans; elle ne peut être renouvelée que si les conditions mises à son obtention continuent à être réalisées. (4)
-3 En tout état de cause, les attestations deviennent caduques dès l’instant où elles ne correspondent plus à la situation réelle de leurs titulaires.
-Art. 9 Délivrance
-1 L’attestation est en principe personnelle.
-2 Une attestation commune est remise aux conjoints et aux partenaires enregistrés. Cependant, chacun d’eux peut exiger une attestation individuelle. Il en va de même des enfants
-mineurs qui ne vivent pas chez leurs parents.(7)
-Art. 10 Renouvellement
-Lorsque l’attestation est limitée dans le temps, son titulaire doit en demander le renouvellement dans le mois qui précède l’expiration du délai de validité.
+1 Une personne ne peut avoir qu’un domicile.
+2 Une personne est réputée avoir son domicile dans le canton lorsqu’elle y réside avec l’intention de s’y établir durablement et d’y avoir le centre de ses intérêts.
+Séjour
+
+3 Sont considérées comme séjournant dans le canton les personnes qui y résident dans un but particulier et pour une durée limitée.
+But particulier
+
+4 Par but particulier assigné au séjour, il faut notamment entendre les études, les stages de formation, l'apprentissage ou le placement au pair dans une famille.
+Salariés domiciliés dans un autre canton ou à l'étranger
+
+Sont réputés salariés domiciliés dans un autre canton ou à l'étranger les salariés journaliers et ceux ne logeant que de façon temporaire dans le canton.
+Art. 7 Pièces justificatives
+1 Les personnes qui prennent domicile dans le canton doivent présenter tout document de l'état civil, tel que l'acte d'origine, le certificat individuel d'état civil ou le certificat de famille,
+attestant de leur situation personnelle ou familiale.
+2 Les personnes qui sont en séjour ou qui exploitent dans le canton un établissement en la forme commerciale en tant qu'indépendant doivent présenter une déclaration de domicile de
+la commune dans laquelle elles sont domiciliées.
+Art. 8 Certificats
+Les communes ou l'office délivrent :
+a) un certificat de domicile aux personnes qui sont domiciliées dans le canton;
+b) un certificat de séjour aux personnes qui séjournent dans le canton;
+c) un certificat professionnel aux personnes qui exploitent dans le canton un établissement en la forme commerciale en tant qu'indépendant.
+Art. 9 Durée de validité
+1 Le certificat de domicile et le certificat professionnel ont une durée indéterminée.
+2 Le certificat de séjour est délivré pour une durée de 5 ans. Il doit être renouvelé dans le mois qui précède l'expiration du délai de validité et les conditions mises à son obtention
+doivent continuer à être réalisées.
+3 En tout état de cause, les certificats de domicile, de séjour et professionnels deviennent caducs dès l'instant où ils ne correspondent plus à la situation réelle de leur titulaire.
+Art. 10 Délivrance
+Les certificats de domicile, de séjour et professionnels sont personnels; un certificat individuel de domicile ou de séjour est remis à chaque membre de la famille ou du partenariat
+enregistré.
 Art. 11 Avis obligatoire
-1 Les titulaires d’une attestation doivent communiquer au département tout changement survenant dans leur état personnel, tel que mariage, partenariat enregistré, divorce, dissolution
-du partenariat enregistré, veuvage, naissance, changement de nom. La même obligation incombe à celui qui atteint sa majorité civile.(7)
-2 En outre, le département doit être avisé de tout changement d’adresse.
-3 Les communications doivent parvenir au département dans le mois qui suit la modification intervenue.
+1 Les titulaires d'un certificat doivent communiquer aux communes ou à l'office tout changement survenant dans leur état personnel, tel que mariage, divorce, veuvage, naissance,
+changement de nom.
+2 En outre, les communes ou l'office doivent être avisés de tout changement d'adresse.
+3 Les communications doivent parvenir aux communes ou à l'office dans le mois qui suit la modification intervenue.
 Art. 12 Dispositions pénales
-1 Est passible d’une amende de 500 F au plus :
-a) celui qui séjourne dans le canton sans s’être annoncé alors qu’il avait l’obligation de le faire;
-b) celui qui refuse de fournir au département les renseignements dont il a besoin pour déterminer son statut ou lui fournit des renseignements inexacts ou erronés;
-c) celui qui refuse de déposer les papiers exigibles;
-d) celui qui ne régularise pas sa situation d’état civil après avoir été dûment invité à le faire.
-2 Est également passible d’une amende de 100 F au plus :
-a) celui qui omet de demander le renouvellement de son attestation, alors qu’il avait l’obligation de le faire;
-b) celui qui ne communique pas au département un changement dans son état personnel ou d’adresse;
-c) celui qui n’annonce pas son départ du canton ou la fin de son activité lucrative.
-3 Le département des institutions prononce l'amende; il peut déléguer cette compétence à l'un de ses services. (6)
-4 Les articles 212 à 216 du code de procédure pénale s'appliquent. (6)
-Art. 13(3)
-Art. 14 Dispositions d’exécution et émoluments
-Le Conseil d’Etat édicte les dispositions d’exécution nécessaires et fixe les émoluments.
-Art. 15 Clause abrogatoire
-La loi sur les permis de séjour et d’établissement des Confédérés, du 14 octobre 1905, est abrogée.
+1 Est passible d'une amende de 1 000 F au plus :
+a) celui qui séjourne dans le canton sans s'être annoncé alors qu'il avait l'obligation de le faire;
+b) celui qui refuse de fournir aux communes ou à l'office les renseignements utiles pour déterminer son statut ou leur fournit des renseignements inexacts ou erronés;
+c) celui qui omet de demander le renouvellement de son certificat de séjour, alors qu'il avait l'obligation de le faire;
+d) celui qui ne communique pas aux communes ou à l'office un changement d'adresse;
+e) celui qui n'annonce pas son départ du canton ou la fin de son activité lucrative indépendante.
+2 Le département des institutions prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
+3 Les articles 212 à 216 du code de procédure pénale, du 29 septembre 1977, s'appliquent.
+
+Art. 13 Dispositions d'exécution et émoluments
+Le Conseil d'Etat édicte les dispositions d'exécution nécessaires et fixe les émoluments.
+Art. 14 Clause abrogatoire
+La loi sur le séjour et l'établissement des Confédérés, du 16 septembre 1983, est abrogée.
+Art. 15 Evaluation
+Le Conseil d'Etat, en collaboration avec l'Association des communes genevoises, établit une évaluation deux ans après l'entrée en vigueur de la présente loi et adresse un rapport au
+Grand Conseil.
 Art. 16 Entrée en vigueur
-Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
-Art. 17 Disposition transitoire
-Les permis de séjour établis selon l’ancienne loi sont remplacés par une attestation de séjour lors du renouvellement annuel.
+Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 RSG
 
@@ -98,35 +120,10 @@ F 2 05
 
 L sur le séjour et l’établissement des Confédérés
 
+Modification : néant
+
 Date d'adoption
+28.08.2008
 
 Entrée en vigueur
-
-16.09.1983
-
-01.01.1984
-
-14.10.1983
-28.04.1994
-11.06.1999
-29.11.2002
-28.02.2006
-17.11.2006
-24.01.2008
-
-10.12.1983
-25.06.1994
-01.01.2000
-01.01.2003
-28.02.2006
-27.01.2007
-01.07.2008
-
-Modifications :
-1. n.t. : 1/3
-2. n.t. : dénomination du département (1/2)
-3. a. : 13
-4. n.t. : 8/2
-5. n.t. : rectification selon 7C/1, B 2 05 (1)
-6. n. : 12/3-4
-7. n.t. : 9/2, 11/1
+01.09.2009
