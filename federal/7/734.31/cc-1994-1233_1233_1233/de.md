@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1233_1233_1233"
 title: "Verordnung vom 30. März 1994 über elektrische Leitungen (Leitungsverordnung, LeV)"
 short: "LeV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1233_1233_1233/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1233_1233_1233-20080101-de-pdf-a.pdf"
+version: "2009-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1233_1233_1233/20090901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1233_1233_1233-20090901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 734.31
 
 (Leitungsverordnung, LeV)
-vom 30. März 1994 (Stand am 1. Januar 2008)
+vom 30. März 1994 (Stand am 1. September 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 des Bundesgesetzes vom 24. Juni 19021
@@ -246,6 +246,40 @@ und Instandhaltung von elektrischen Leitungen zu beachten.
 2 Elektrische Leitungen sind so auszuführen, dass sie unter Berücksichtigung der
 
 sicheren und wirtschaftlichen Energieversorgung sowie einer technisch verantwortbaren Lösung das Landschaftsbild sowie Natur und Umwelt möglichst wenig beeinträchtigen.
+Art. 11a15
+
+Schutz vor nichtionisierender Strahlung bei bestehenden
+Leitungen
+
+Die für die Erteilung einer Baubewilligung oder die Genehmigung von Nutzungsänderungen von Grundstücken zuständige kommunale oder kantonale Behörde muss
+vor der Erteilung einer Baubewilligung oder der Genehmigung einer Nutzungsänderung die Betreiberin einer Hochspannungsleitung anhören, wenn:
+a.
+
+15
+16
+
+4
+
+die zulässige Nutzung von Flächen in bestehenden Bauzonen so erweitert
+oder geändert wird, dass neue Orte mit empfindlicher Nutzung (Art. 3 Abs. 3
+Bst. a und b der V vom 23. Dez. 199916 über den Schutz vor nichtionisierender Strahlung, NISV) entstehen können innerhalb des Bereiches um eine
+bestehende Hochspannungsleitung, in welchem der Anlagegrenzwert
+Eingefügt durch Ziff. II 2 der V vom 24. Juni 2009, in Kraft seit 1. Sept. 2009
+(AS 2009 3507).
+SR 814.710
+
+Leitungsverordnung
+
+734.31
+
+(Anhang 1 Ziff. 14 NISV) im massgebenden Betriebszustand (Anhang 1
+Ziff. 13 NISV) erreicht oder überschritten ist;
+b.
+
+Gebäude so erstellt oder geändert werden, dass neue Orte mit empfindlicher
+Nutzung (Art. 3 Abs. 3 Bst. a und b NISV) innerhalb des Bereiches um eine
+bestehende Hochspannungsleitung entstehen, in welchem der Anlagegrenzwert (Anhang 1 Ziff. 14 NISV) im massgebenden Betriebszustand (Anhang 1
+Ziff. 13 NISV) erreicht oder überschritten ist.
 
 2. Titel: Bauvorschriften
 1. Kapitel: Freileitungen
@@ -260,14 +294,7 @@ nicht durch Bäume und Sträucher beeinträchtigt werden.
 2 Leiter dürfen nur an den für sie erstellten und zugelassenen Tragwerken befestigt
 
 werden.
-
-4
-
-Leitungsverordnung
-
 Art. 13
-
-734.31
 
 Abstand der Leiter unter sich und zu den Tragwerken
 
@@ -298,6 +325,13 @@ Art. 16
 Abstand zu Gewässern
 
 Für den Abstand von Schwachstromfreileitungen zu Gewässern gilt Artikel 40.
+
+5
+
+734.31
+
+Energie
+
 Art. 17
 
 Leiter und Tragelemente von Luftkabeln
@@ -317,11 +351,11 @@ Grösster Leiterzug
 grund folgender Annahmen zu berechnen:
 a.
 
-einer Leitertemperatur von –20 C ohne Zusatzlast;
+einer Leitertemperatur von –20 °C ohne Zusatzlast;
 
 b.
 
-einer Leitertemperatur von 0 C und einer gleichmässig verteilten Zusatzlast
+einer Leitertemperatur von 0 °C und einer gleichmässig verteilten Zusatzlast
 von mindestens 8 N/m, ohne Wind.
 
 2 Sind
@@ -333,13 +367,6 @@ Zusatzlasten zu erwarten, so sind diese der Berechnung zugrunde zu legen.
 
 Kabelgewicht bzw. die nicht als Tragelement dienenden Leiter sind zur Zusatzlast zu
 addieren.
-
-5
-
-734.31
-
-Energie
-
 Art. 19
 
 Grösster Leiterdurchhang
@@ -349,11 +376,11 @@ Grösster Leiterdurchhang
 gender Annahmen zu berechnen:
 a.
 
-einer Leitertemperatur von 40 C;
+einer Leitertemperatur von 40 °C;
 
 b.
 
-einer Leitertemperatur von 0 C und einer gleichmässig verteilten Zusatzlast
+einer Leitertemperatur von 0 °C und einer gleichmässig verteilten Zusatzlast
 von mindestens 8 N/m ohne Wind.
 
 2 Sind
@@ -378,7 +405,14 @@ kabeln müssen die Anforderungen nach Artikel 17 erfüllen.
 3 Freileitungen dürfen nicht aus mehreren kurzen Leiterstücken zusammengesetzt
 
 werden.
+
+6
+
+Leitungsverordnung
+
 Art. 21
+
+734.31
 
 Isolatoren
 
@@ -408,18 +442,12 @@ Verstrebungen und Verankerungen
 
 sind so zu dimensionieren und zu konstruieren, dass sie den grössten Belastungen
 standhalten.
-6
-
-Leitungsverordnung
-
-734.31
-
 2 Als grösste Belastung gilt die ungünstigste Kombination aller Kräfte, die auf ein
 
 Tragwerk oder einen Bestandteil davon einwirken können. Zu berücksichtigen sind:
 a.
 
-die Leiterkräfte bei 0 C und eine gleichmässig verteilte Zusatzlast von mindestens 8 N/m pro Leiter oder Luftkabel;
+die Leiterkräfte bei 0 °C und eine gleichmässig verteilte Zusatzlast von mindestens 8 N/m pro Leiter oder Luftkabel;
 
 b.
 
@@ -445,6 +473,13 @@ dern, ist die Druckfläche zu vergrössern.
 3 Holzmaste, die in den Boden einbetoniert werden, sind spätestens nach drei Jahren
 
 wieder zu entfernen.
+
+7
+
+734.31
+
+Energie
+
 4 Als besondere Fundamente dürfen nur Stangenfüsse aus Material verwendet wer-
 
 den, das gegen die Einwirkungen des Erdbodens widerstandsfähig ist. Die Holzmasten müssen auswechselbar und vor Erdfeuchtigkeit und Wasseransammlung
@@ -472,12 +507,6 @@ Schutz der Tragwerke
 
 Einflüsse so geschützt werden, dass Standfestigkeit und Tragfähigkeit dauernd
 gewährleistet sind.
-7
-
-734.31
-
-Energie
-
 2 Tragwerke und Tragwerkteile aus Holz müssen imprägniert oder auf gleichwertige
 
 Weise geschützt sein.
@@ -501,7 +530,14 @@ Art. 29
 Störschutz
 
 Für Hochspannungsleitungen und deren Konstruktionselemente gelten die Störschutzwerte nach Anhang 5.
+
+8
+
+Leitungsverordnung
+
 Art. 30
+
+734.31
 
 Vogelschutz
 
@@ -537,14 +573,7 @@ Besteigen der Tragwerke
 
 Die Tragwerke sind so zu gestalten oder auszurüsten, dass unbefugtes Besteigen nur
 mit Hilfsmitteln oder mit ausserordentlicher Anstrengung möglich ist.
-
-8
-
-Leitungsverordnung
-
 Art. 33
-
-734.31
 
 Abstand der Leiter unter sich und zu den Tragwerken
 
@@ -574,6 +603,12 @@ begangenen Wanderwegen sind auch die mittleren Schneehöhen zu berücksichtigen.
 4 Die Kontrollstelle kann in begründeten Ausnahmefällen kleinere Abstände bewilli-
 
 gen. Sie bestimmt dabei die zu treffenden Schutzmassnahmen.
+9
+
+734.31
+
+Energie
+
 Art. 35
 
 Abstand zu Bäumen
@@ -604,13 +639,6 @@ Art. 36
 Abstand zu Gebäuden
 
 Freileitungen müssen so weit von Gebäuden entfernt erstellt oder so ausgeführt werden, dass sie weder Menschen oder Gebäude gefährden noch bei einem Gebäudebrand Rettungs- und Löschmassnahmen behindern.
-
-9
-
-734.31
-
-Energie
-
 Art. 37
 
 Abstand von Niederspannungsleitungen zu Gebäuden
@@ -648,6 +676,13 @@ Ein Horizontalabstand von insgesamt 20 m genügt in jedem Fall.
 4 Überragt die Hochspannungsfreileitung das Gebäude, darf der Horizontalabstand
 
 ausnahmsweise unterschritten werden. Die Kontrollstelle entscheidet über:
+
+10
+
+Leitungsverordnung
+
+734.31
+
 a.
 
 die Zulässigkeit der Unterschreitung;
@@ -684,25 +719,19 @@ befinden, auf denen zeitweise grosse Menschenmengen vorkommen (Versammlungs-, Ma
 Areale dürfen ausnahmsweise überführt werden. Über Zulässigkeit der
 Überführung, Abstände und Schutzmassnahmen entscheidet die Kontrollstelle.
 
-10
-
-Leitungsverordnung
-
-734.31
-
 3 Im Freileitungsbereich dürfen sich keine Wasserzonen (Bassin, See, Fluss usw.)
 
 von öffentlichen Schwimmbädern befinden. Für kleine Bassins kann die Kontrollstelle Ausnahmen bewilligen. Sie legt die zu treffenden Schutzmassnahmen fest.
 4 Werden
 
-Fussballfelder überführt, so ist zu Leitern und Luftkabeln ein Bodenabstand von mindestens 15 m einzuhalten. Dabei ist von einem Durchhang bei 40 C
+Fussballfelder überführt, so ist zu Leitern und Luftkabeln ein Bodenabstand von mindestens 15 m einzuhalten. Dabei ist von einem Durchhang bei 40 °C
 Leitertemperatur auszugehen. Für Spielfelder von untergeordneter Bedeutung kann
 die Kontrollstelle ausnahmsweise kleinere Abstände bewilligen.
 
 5 Werden Spiel- und Sportanlagen überführt, so ist zwischen Leitern oder Luftkabeln
 und allfälligen Umzäunungen, Ballfangnetzen oder dergleichen ein Vertikalabstand
 von mindestens 2,50 m plus 0,01 m pro kV Nennspannung einzuhalten. Dabei ist
-von einem Durchhang bei 40 C Leitertemperatur auszugehen.
+von einem Durchhang bei 40 °C Leitertemperatur auszugehen.
 6 Tribünen, Klubhäuser, Garderoben und dergleichen von Spiel- und Sportanlagen
 
 gelten als Gebäude.
@@ -724,6 +753,11 @@ Rhein, vom Bodensee bis zur Landesgrenze in Basel;
 b.
 
 Aare vom Bielersee bis Koblenz (Aaremündung);
+11
+
+734.31
+
+Energie
 
 c.
 
@@ -759,13 +793,7 @@ möglicher Schifffahrt werden die Sicherheitsabstände und die zu treffenden Sch
 
 stand und grösstem Durchhang mindestens 4 m plus 0,01 m pro kV Nennspannung
 betragen.
-
-11
-
-734.31
 Art. 41
-
-Energie
 
 Beleuchtungskörper an Hochspannungs-Tragwerken
 
@@ -799,6 +827,13 @@ Kandelaber
 1 Hochspannungsleiter und -luftkabel müssen zu Kandelabern und Beleuchtungskör-
 
 pern mindestens die Abstände nach Anhang 9 aufweisen.
+
+12
+
+Leitungsverordnung
+
+734.31
+
 2 Kandelaber dürfen nur im Einverständnis mit dem Betriebsinhaber der Hochspan-
 
 nungsfreileitung aufgestellt oder umgelegt werden, wenn die Gefahr besteht, dass
@@ -826,13 +861,6 @@ Verkehrsschilder und Schutzwände
 1 Für Verkehrsschilder und permanente Schutzwände gelten die gleichen Abstände
 
 wie für Kandelaber.
-
-12
-
-Leitungsverordnung
-
-734.31
-
 2 Instandhaltungsarbeiten
 
 an Verkehrsschildern, Schutzwänden oder dergleichen
@@ -844,9 +872,8 @@ Schiessplätze
 
 1 Die Abstände zwischen Freileitungen und Schiessanlagen für das Schiesswesen
 
-ausser Dienst mit Ordonnanzmunition bestimmen sich nach Anhang 10. Die
-Abstände können unterschritten werden, wenn die Leitungen durch Blenden
-geschützt sind oder in schusstoten Räumen liegen.
+ausser Dienst mit Ordonnanzmunition bestimmen sich nach Anhang 10. Die Abstände können unterschritten werden, wenn die Leitungen durch Blenden geschützt sind
+oder in schusstoten Räumen liegen.
 2 Die Abstände zwischen Freileitungen und Schiessanlagen für Sport- und Jagd-
 
 schiessen werden von der Kontrollstelle festgelegt. Diese bestimmt zudem die zu
@@ -863,6 +890,13 @@ Leiter und Tragelemente von Luftkabeln
 
 mindestens 19,6 mm2 sowie eine Mindestbruchkraft von 5,5 kN aufweisen. Für Leiter aus Reinaluminium sowie metallene Tragelemente von Luftkabeln muss der
 Querschnitt mindestens 50 mm2 betragen.
+
+13
+
+734.31
+
+Energie
+
 2 Für Leiter mit einem Querschnitt von mehr als 50 mm2 und für alle Reinalu-
 
 miniumleiter sowie für metallene Tragelemente von Luftkabeln sind nur Seile zulässig.
@@ -888,17 +922,12 @@ Grösster Leiterzug
 Annahmen zu berechnen:
 a.
 
-einer Leitertemperatur von –20 C ohne Zusatzlast;
+einer Leitertemperatur von –20 °C ohne Zusatzlast;
 
 b.
 
-einer Leitertemperatur von 0 C und einer gleichmässig verteilten Zusatzlast
+einer Leitertemperatur von 0 °C und einer gleichmässig verteilten Zusatzlast
 von mindestens 20 N/m pro Leiter oder Teilleiter, ohne Wind.
-13
-
-734.31
-
-Energie
 
 2 Sind
 
@@ -919,11 +948,11 @@ maximal zu erwartende Durchhang eines Leiters ist aufgrund folgender
 Annahmen zu berechnen:
 a.
 
-einer Leitertemperatur von 40 C;
+einer Leitertemperatur von 40 °C;
 
 b.
 
-einer Leitertemperatur von 0 C und einer gleichmässig verteilten Zusatzlast
+einer Leitertemperatur von 0 °C und einer gleichmässig verteilten Zusatzlast
 von mindestens 20 N/m pro Leiter oder Teilleiter, ohne Wind.
 
 2 Sind
@@ -935,7 +964,14 @@ Zusatzlasten zu erwarten, so sind diese der Berechnung zugrunde zu legen.
 
 Kabelgewicht bzw. die nicht als Tragelement dienenden Leiter sind zur Zusatzlast zu
 addieren.
+
+14
+
+Leitungsverordnung
+
 Art. 48
+
+734.31
 
 Zugbeanspruchung und Leiterdurchhang von Regelleitungen
 
@@ -961,9 +997,6 @@ Isolatoren
 1 Stab-, Stütz- und Stützenisolatoren aus keramischen Werkstoffen oder aus Glas
 
 müssen, bezogen auf ihre Mindestbruchkraft folgende Sicherheitsfaktoren aufweisen:
-
-14
-
 a.
 
 mindestens 1,25 bei Beanspruchung durch die elektrodynamischen Kräfte
@@ -972,10 +1005,6 @@ der Leiter infolge Kurzschlussströmen;
 b.
 
 mindestens 2,8 bei Beanspruchung durch die grössten statischen Belastungen.
-
-Leitungsverordnung
-
-734.31
 
 2 Kappen-Bolzen-Isolatoren aus keramischen Werkstoffen oder aus Glas müssen fol-
 
@@ -996,12 +1025,10 @@ Art. 51
 
 Isolatoren in Mehrfachketten
 
-1 Werden
+1 Werden Mehrfachaufhängungen oder Mehrfachabspannungen der Leiter als zusätz-
 
-Mehrfachaufhängungen oder Mehrfachabspannungen der Leiter als
-zusätzliche Schutzmassnahme verlangt, so müssen die Sicherheitsfaktoren nach Artikel 50 auch nach dem Versagen einer Teilaufhängung oder Teilabspannung noch
-gewährleistet sein.
-
+liche Schutzmassnahme verlangt, so müssen die Sicherheitsfaktoren nach Artikel 50
+auch nach dem Versagen einer Teilaufhängung oder Teilabspannung noch gewährleistet sein.
 2 Die Isolatorenketten sind in diesem Fall an mindestens zwei getrennten Punkten an
 
 den Tragwerken zu befestigen.
@@ -1009,6 +1036,12 @@ den Tragwerken zu befestigen.
 
 Mehrfachaufhängung oder -abspannung den auftretenden dynamischen Belastungen
 standhalten.
+15
+
+734.31
+
+Energie
+
 4 Die einzelnen Isolatorenketten solcher Mehrfachaufhängungen dürfen aus höchs-
 
 tens drei Isolatoren bestehen, wenn die einzelnen Isolatoren kürzer sind als 0,5 m.
@@ -1043,12 +1076,6 @@ Tragwerkarten
 
 225 m und Leitungswinkel von 195 bis 205 gon. Sie dürfen nicht mit Abspannketten
 ausgerüstet werden.
-15
-
-734.31
-
-Energie
-
 2 Tragmasten sind zulässig für Abspannstrecken bis 4 km und Leitungswinkel von
 
 180 bis 220 gon. Sie dürfen nicht mit Abspannketten ausgerüstet werden. Die Kontrollstelle kann Ausnahmen bewilligen.
@@ -1073,6 +1100,12 @@ standhalten.
 2 Als Werkstoffe sind für Tragwerke Stahl, Stahlbeton oder Holz zu verwenden.
 
 Tragwerke aus solchen Werkstoffen sind nach Anhang 13 zu dimensionieren.
+16
+
+Leitungsverordnung
+
+734.31
+
 3 Andere Werkstoffe oder unübliche Konstruktionen dürfen nur verwendet werden,
 
 wenn ihre Eignung, insbesondere hinsichtlich Festigkeit und Dauerhaftigkeit, nachgewiesen wird. Die Kontrollstelle kann Prüfatteste von anerkannten Prüfstellen oder
@@ -1102,13 +1135,6 @@ Verankerungen, Dachständer
 aufweisen. Im Erdboden ist für Rundstahl ein Mindestdurchmesser von 10 mm, bei
 Stahldrahtseilen ein Mindestquerschnitt von 70 mm2 erforderlich.
 2 Verankerungen müssen jederzeit nachgespannt werden können.
-
-16
-
-Leitungsverordnung
-
-734.31
-
 3 In elektrisch leitende Verankerungen von isolierenden Tragwerken muss mindes-
 
 tens 1 m unterhalb des tiefsten spannungsführenden Teiles ein Isolierstück eingebaut
@@ -1138,6 +1164,13 @@ Kennzeichnung der Tragwerke
 1 Tragwerke müssen die Initialen des Leitungsinhabers tragen sowie mit einer Ord-
 
 nungsnummer und mit der Jahreszahl der Aufstellung versehen sein (Hinweistafel).
+
+17
+
+734.31
+
+Energie
+
 2 Holzmasten sind 4,5 m über dem Fussende mit der Jahreszahl der Imprägnierung
 
 und dem Kennzeichen des Lieferanten dauerhaft zu markieren.
@@ -1164,12 +1197,6 @@ Einflüsse zu berücksichtigen.
 
 länger als drei Jahre bestehen bleiben, sind besondere Fundamente oder Sockel zu
 erstellen.
-
-17
-
-734.31
-
-Energie
 
 2. Kapitel: Kabelleitungen
 1. Abschnitt: Allgemeine Bestimmungen
@@ -1203,6 +1230,12 @@ Sicherung freigelegter Leitungsabschnitte
 1 Freigelegte Leitungsabschnitte sind durch den Betriebsinhaber zu identifizieren und
 
 soweit nötig zu schützen.
+18
+
+Leitungsverordnung
+
+734.31
+
 2 Die Gefährdung Dritter ist durch Schutzmassnahmen zu verhindern.
 
 Art. 65
@@ -1232,13 +1265,6 @@ Verlegung von Kabelleitungen
 1 Kabelleitungen sind so zu verlegen, dass sie im normalen Betrieb vor Beschädi-
 
 gungen geschützt sind.
-
-18
-
-Leitungsverordnung
-
-734.31
-
 2 Hochspannungskabel
 
 sind nach Möglichkeit von Niederspannungskabeln sowie
@@ -1280,6 +1306,13 @@ Verlegung in Kabelschutzrohren
 1 Kabelschutzrohre aus Kunststoff müssen die von der Kontrollstelle vorgeschriebe-
 
 nen Eigenschaften aufweisen.
+
+19
+
+734.31
+
+Energie
+
 2 Kabel, Kabelschutzrohre und Kabelrohrblöcke in oder bei Kunstbauten müssen so
 
 beschaffen sein, dass sie den zu erwartenden Wärmedehnungen, Erschütterungen
@@ -1312,12 +1345,6 @@ Verlegung in Gewässern
 1 Kabelleitungen sind in Gewässern so zu verlegen, dass sie weder durch Geschiebe
 
 oder Ablagerungen noch bei Uferauswaschungen beschädigt werden.
-19
-
-734.31
-
-Energie
-
 2 In schiffbaren Gewässern sind die Kabel zudem gegen mechanische Einwirkungen
 
 der Schifffahrt zu schützen.
@@ -1342,10 +1369,21 @@ erden.
 bei Kabeln mit einseitig geerdeten oder ausgekreuzt geerdeten Metallmänteln einzuhalten.
 4 Die Erdung von Schwachstromkabelleitungen richtet sich nach den Bestimmungen
 
-der Schwachstromverordnung vom 30. März 199415.
+der Schwachstromverordnung vom 30. März 199417.
 5 Die Erdung von Starkstromkabelleitungen richtet sich nach den Bestimmungen der
 
-Starkstromverordnung vom 30. März 199416.
+Starkstromverordnung vom 30. März 199418.
+17
+18
+
+20
+
+SR 734.1
+SR 734.2
+
+Leitungsverordnung
+
+734.31
 
 2. Abschnitt:
 Besondere Bestimmungen für Starkstromkabelleitungen
@@ -1372,19 +1410,6 @@ Netzkabel
 
 telektrischen – Leitungen sind so zu bemessen, dass keine unzulässigen gegenseitigen Beeinflussungen möglich sind und dass Arbeiten an der einen Leitung ohne
 grosse Beeinträchtigung der anderen ausgeführt werden können.
-
-15
-16
-
-20
-
-SR 734.1
-SR 734.2
-
-Leitungsverordnung
-
-734.31
-
 2 Hochspannungskabel ohne geerdete leitende Umhüllung sind als unter Spannung
 
 stehend zu behandeln und so zu verlegen, dass sie auch bei Unachtsamkeit nicht
@@ -1406,8 +1431,14 @@ Art. 77
 
 Markierung
 
-Die Trassees der Hochspannungskabelleitungen müssen markiert werden (z. B.
-durch Warnbänder). In dicht besiedelten Gebieten kann darauf verzichtet werden.
+Die Trassees der Hochspannungskabelleitungen müssen markiert werden (z. B. durch
+Warnbänder). In dicht besiedelten Gebieten kann darauf verzichtet werden.
+
+21
+
+734.31
+
+Energie
 
 3. Kapitel:
 Annäherungen, Parallelführungen und Kreuzungen von elektrischen
@@ -1419,7 +1450,7 @@ Zulässigkeit und Leitungsführung
 
 1 Annäherungen, Parallelführungen und Kreuzungen von Freileitungen unter sich auf
 
-gemeinsamen Tragwerken sind nur zulässig, wenn:17
+gemeinsamen Tragwerken sind nur zulässig, wenn:19
 a.
 
 alle Leitungen dem gleichen Betriebsinhaber unterstellt sind;
@@ -1429,26 +1460,14 @@ b.
 die beteiligten Betriebsinhaber Erstellung, Betrieb und Instandhaltung
 schriftlich vereinbart haben.
 
-2 ...18
+2 …20
 3 Freileitungen sind so zu planen und zu erstellen, dass wenig Kreuzungen mit ande-
 
 ren Freileitungen entstehen.
 4 Lassen sich Kreuzungen nicht vermeiden, so sind sie möglichst nahe bei den Über-
 
 führungstragwerken anzulegen.
-
-17
-18
-
-Fassung gemäss Anhang Ziff. 5 der V vom 8. Dez. 1997 (AS 1998 54).
-Aufgehoben durch Anhang Ziff. 5 der V vom 8. Dez. 1997 (AS 1998 54).
-
-21
-
-734.31
 Art. 79
-
-Energie
 
 Anordnung von Freileitungen
 
@@ -1481,21 +1500,33 @@ Spannungsübertritte auftreten können.
 Abstände, die bei Annäherungen, Parallelführungen und Kreuzungen von
 elektrischen Leitungen unter sich eingehalten werden müssen, bestimmen sich nach
 Anhang 17. Annäherungen, Parallelführungen und Kreuzungen von isolierten
+
+19
+20
+
+22
+
+Fassung gemäss Anhang Ziff. 5 der V vom 8. Dez. 1997 (AS 1998 54).
+Aufgehoben durch Anhang Ziff. 5 der V vom 8. Dez. 1997 (AS 1998 54).
+
+Leitungsverordnung
+
+734.31
+
 Schwachstromleitungen unter sich sind ohne Einhaltung von Sicherheitsabständen
 zulässig.
-
 3 Der
 
 Sicherheitsabstand bei Kreuzungen ist aufgrund folgender Annahmen zu
 berechnen:
 a.
 
-oberer Leiter: 0 C Leitertemperatur und Zusatzlast, unter Berücksichtigung
+oberer Leiter: 0 °C Leitertemperatur und Zusatzlast, unter Berücksichtigung
 einer möglichen Durchhangsvergrösserung bei bedingt gleitender Leiterbefestigung oder beweglicher Leiteraufhängung;
 
 b.
 
-unterer Leiter: 0 C Leitertemperatur ohne Zusatzlast.
+unterer Leiter: 0 °C Leitertemperatur ohne Zusatzlast.
 
 4 Die Betriebsinhaber sind verpflichtet, sich gegenseitig die für die Berechnung der
 
@@ -1506,12 +1537,6 @@ Besteigen der Tragwerke
 
 Unterkreuzende Leitungen dürfen das Besteigen der Tragwerke nicht behindern oder
 gefährden.
-
-22
-
-Leitungsverordnung
-
-734.31
 
 2. Abschnitt:
 Annäherungen, Parallelführungen und Kreuzungen
@@ -1539,11 +1564,21 @@ Art. 85
 Parallelführungen von Schwachstrom- und Hochspannungsleitungen
 auf gemeinsamen Tragwerken
 
-1 ...19
+1 …21
 2 Auf der ganzen Länge der Parallelführung müssen die blanken Hochspannungslei-
 
 ter durch starre Befestigungen gehalten werden. Die Schwachstromleiter müssen den
 Bestimmungen über die mechanische Sicherheit der Hochspannungsleiter entsprechen.
+21
+
+Aufgehoben durch Anhang Ziff. 5 der V vom 8. Dez. 1997 (AS 1998 54).
+
+23
+
+734.31
+
+Energie
+
 3 Parallelführungen
 
 von Schwachstromleitungen und Hochspannungs-Luftkabeln
@@ -1557,26 +1592,14 @@ Art. 86
 Kreuzungen von Schwachstrom- und Hochspannungsleitungen
 auf gemeinsamen Tragwerken
 
-1 ...20
+1 …22
 2 Kreuzungen von Schwachstromleitungen mit Hochspannungs-Luftkabeln sind auf
 
 gemeinsamen Tragwerken zulässig.
 3 Die Schwachstromleitungen müssen für den 1,3 fachen Wert der höchstmöglichen
 
 Erdungsspannung isoliert werden.
-
-19
-20
-
-Aufgehoben durch Anhang Ziff. 5 der V vom 8. Dez. 1997 (AS 1998 54).
-Aufgehoben durch Anhang Ziff. 5 der V vom 8. Dez. 1997 (AS 1998 54).
-
-23
-
-734.31
 Art. 87
-
-Energie
 
 Kreuzungen von Schwachstrom- und Starkstromleitungen
 bei getrennten Tragwerken
@@ -1600,17 +1623,28 @@ Abstände
 
 Bei Parallelführung von Starkstromfreileitungen auf getrennten Tragwerken dürfen
 die Direktabstände statt nach Anhang 17 nach Anhang 6 berechnet werden, wenn:
+
+22
+
+24
+
 a.
 
-der unterste Leiter der einen Leitung bei 0 C und Zusatzlast um mindestens
-1 m höher ist als der oberste Leiter der anderen Leitung bei 0 C ohne
+der unterste Leiter der einen Leitung bei 0 °C und Zusatzlast um mindestens
+1 m höher ist als der oberste Leiter der anderen Leitung bei 0 °C ohne
 Zusatzlast; und
 
 b.
 
 die beteiligten Betriebsinhaber ihr Einverständnis gegeben haben.
 
+Aufgehoben durch Anhang Ziff. 5 der V vom 8. Dez. 1997 (AS 1998 54).
+
+Leitungsverordnung
+
 Art. 90
+
+734.31
 
 Nachträgliche Kreuzungen
 
@@ -1629,12 +1663,6 @@ Regelleitungen zu führen.
 
 leitung geführt werden. Die Regelleitung muss dabei den Bestimmungen über die
 mechanische Sicherheit von Weitspannleitungen entsprechen.
-
-24
-
-Leitungsverordnung
-
-734.31
 
 4. Abschnitt: Parallelführungen und Kreuzungen von Kabelleitungen
 Art. 92
@@ -1669,6 +1697,13 @@ gegen Schäden infolge von Wärmestauungen zu treffen.
 
 so sind Massnahmen gegen Brandverschleppungen über die Kabelleitungen oder
 -kanäle zu treffen.
+
+25
+
+734.31
+
+Energie
+
 Art. 94
 
 Kabelleitungen für Anlagen mit Schutzfunktionen
@@ -1691,12 +1726,6 @@ Abstände und Abdeckungen
 
 Starkstrom- mit Schwachstromkabelleitungen parallel geführt oder
 gekreuzt, so sind folgende Mindestabstände einzuhalten:
-25
-
-734.31
-
-Energie
-
 a.
 
 in Gebäuden oder in Kabelkanälen 0,005 m pro kV Nennspannung, mindestens jedoch 0,1 m horizontal oder 0,2 m vertikal;
@@ -1739,6 +1768,12 @@ sind.
 4 Niederspannungs- und Schwachstromleiter dürfen bei entsprechender Isolierung in
 
 einem gemeinsamen Kabel zusammengefasst werden, wenn die Leitungen dem gleichen Betriebsinhaber unterstehen.
+26
+
+Leitungsverordnung
+
+734.31
+
 5 Bei Parallelführungen und Kreuzungen von Starkstromkabelleitungen unter sich
 
 oder mit anderen Leitungen in Betonrohrblöcken ist zwischen den einzelnen Kabelrohren eine Betonschicht von mindestens 4 cm anzubringen.
@@ -1751,13 +1786,6 @@ Art. 97
 1 Annäherungen, Parallelführungen und Kreuzungen von elektrischen Leitungen mit
 
 anderen Anlagen sind zu vermeiden oder auf möglichst wenige Stellen zu beschränken.
-
-26
-
-Leitungsverordnung
-
-734.31
-
 2 Annäherungen, Parallelführungen oder Kreuzungen von elektrischen Leitungen mit
 
 anderen Anlagen sind so anzuordnen, dass sich Leitungen und Anlagen gegenseitig
@@ -1796,6 +1824,13 @@ Abstand bei Annäherungen und Parallelführungen
 1 Der Mindestabstand zwischen elektrischen Leitungen und Tragwerken oder Leitern
 
 der Fahrleitungsanlage (inkl. Spurhalter) und Schutzseilen muss betragen:
+
+27
+
+734.31
+
+Energie
+
 a.
 
 mindestens 3 m plus 0,01 m pro kV der höchsten Nennspannung;
@@ -1821,12 +1856,6 @@ Abstand des Kabels zur äusseren Schiene mindestens 1,3 m betragen.
 5 Die Kontrollstellen können für Kabelleitungen kleinere Abstände oder die Ver-
 
 legung zwischen Gleiskörper und Tragwerkfundamenten bewilligen, wenn:
-27
-
-734.31
-
-Energie
-
 a.
 
 keine gegenseitigen Beeinträchtigungen zu befürchten sind; oder
@@ -1879,6 +1908,13 @@ Abstand bei Kreuzungen
 
 gross zu halten, dass ein gefahrloses Arbeiten an den Fahrleitungsanlagen möglich
 ist.
+
+28
+
+Leitungsverordnung
+
+734.31
+
 2 Der Abstand zwischen übergeführten blanken Leitern und der Fahrleitungsanlage
 
 muss beim grössten Leiterdurchhang mindestens 3 m plus 0,01 m pro kV der höchsten Nennspannung plus 0,02 m pro Meter Abstand zwischen der Kreuzungsstelle und
@@ -1899,13 +1935,7 @@ und Schienenoberkante 7 m plus 0,01 m pro kV der Nennspannung betragen.
 
 Lichtraumprofil) die Höhe von 4 m, so ist der Mindestabstand nach Absatz 5 um
 diese Differenz zu vergrössern.
-28
-
-Leitungsverordnung
-
 Art. 102
-
-734.31
 
 Kreuzungen von Bahnen ohne Fahrleitung
 
@@ -1936,8 +1966,21 @@ trächtigen.
 4 Metallene
 
 Schutzverkleidungen und Kabelarmaturen im Nahbereich der Gleise
-müssen den Bestimmungen der Verordnung vom 7. Juli 193321 über die Erstellung,
+müssen den Bestimmungen der Verordnung vom 7. Juli 193323 über die Erstellung,
 den Betrieb und den Unterhalt der elektrischen Einrichtungen von Bahnen entsprechen.
+
+23
+
+[BS 4 866; AS 1957 613, 1994 1199 Art. 85, 1989 1834 Art. 42 Ziff. 3. AS 1995 1024
+Art. 58]. Heute: der V vom 5. Dez. 1994 über elektrische Anlagen von Bahnen
+(SR 734.42).
+
+29
+
+734.31
+
+Energie
+
 Art. 104
 
 Unterführung von Hochspannungsfreileitungen unter Bahnbrücken
@@ -1947,7 +1990,7 @@ Unterführung von Hochspannungsfreileitungen unter Bahnbrücken
 müssen Leiter, Erdleiter und Luftkabel zu Konstruktionsteilen und Betriebseinrichtungen der Brücke folgende Mindestabstände aufweisen:
 a.
 
-einen Direktabstand von mindestens 2,5 m plus 0,01 m pro kV Nennspannung bei 0 C Leitertemperatur ohne Zusatzlast;
+einen Direktabstand von mindestens 2,5 m plus 0,01 m pro kV Nennspannung bei 0 °C Leitertemperatur ohne Zusatzlast;
 
 b.
 
@@ -1961,18 +2004,6 @@ Dieses Gitter muss beidseitig mindestens 2 m über die Leitungsbreite hinausreic
 3 Instandhaltungsarbeiten, Schneeräumungen und Reparaturen an und auf der Brücke
 
 dürfen durch die Hochspannungsleitung nicht beeinträchtigt werden. Sie sind schriftlich zu vereinbaren.
-
-21
-
-[BS 4 866; AS 1957 613, 1994 1199 Art. 85, 1989 1834 Art. 42 Ziff. 3. AS 1995 1024
-Art. 58]. Heute: der V vom 5. Dez. 1994 über elektrische Anlagen von Bahnen
-(SR 734.42).
-
-29
-
-734.31
-
-Energie
 
 3. Abschnitt:
 Annäherungen, Parallelführungen und Kreuzungen elektrischer
@@ -2006,7 +2037,14 @@ brachten Schutzkonstruktionen müssen sich ausserhalb der gefährlichen Einfluss
 4 Sind Verschleppung von Potentialdifferenzen über die Seilbahnanlage möglich, so
 
 ordnen die Kontrollstellen die Schutzmassnahmen an.
+
+30
+
+Leitungsverordnung
+
 Art. 107
+
+734.31
 
 Skilifte, Materialseilbahnen
 
@@ -2025,8 +2063,6 @@ Annäherungen und Parallelführungen
 und Lichtraumprofilen von Luftseilbahnen (Seile und Fahrzeuge und daran angehängten Lasten) muss mindestens 1,5 m plus 0,01 m pro kV Nennspannung betragen.
 2 Der Direktabstand darf nicht unterschritten werden bei der Annäherung:
 
-30
-
 a.
 
 der durch Windeinfluss (bei Staudruck 1 kN/m2) ausgelenkten Teile der
@@ -2036,10 +2072,6 @@ b.
 
 der durch Windeinfluss nach Anhang 6 ausgelenkten Leiter der Freileitung
 an die nicht ausgelenkten Teile der Luftseilbahn.
-
-Leitungsverordnung
-
-734.31
 
 3 Beim Absinken oder Hochschnellen von Leitern der Freileitung bzw. von Seilen
 
@@ -2075,6 +2107,13 @@ Abstand übergeführter Hochspannungsfreileitungen
 
 profilen von Luftseilbahnen muss mindestens 1,5 m plus 0,01 m pro kV Nennspannung plus je 0,01 m pro Meter Abstand der Kreuzungsstelle zur nächstliegenden
 Seilbahnstütze einerseits und zum nächstliegenden Tragwerk der Freileitung andererseits betragen.
+
+31
+
+734.31
+
+Energie
+
 2 Zwischen den Stützen der Luftseilbahn und den Leitern der Freileitung muss der
 
 Direktabstand mindestens 1,5 m plus 0,01 m pro kV Nennspannung plus 0,02 m pro
@@ -2085,14 +2124,14 @@ vergrössern.
 
 a.
 
-einer Leitertemperatur von 0 °C mit Zusatzlast auf der Freileitung und 0,7
-fachem Durchhang bei unbelasteten Seilen und Drähten der Luftseilbahn bei
-0 C Seiltemperatur;
+einer Leitertemperatur von 0 °C mit Zusatzlast auf der Freileitung und
+0,7 fachem Durchhang bei unbelasteten Seilen und Drähten der Luftseilbahn
+bei 0 °C Seiltemperatur;
 
 b.
 
-einer Leitertemperatur der Freileitung von 40 C und 0,7 fachem Durchhang
-bei unbelasteten Seilen und Drähten der Luftseilbahn bei 15 C Seiltemperatur;
+einer Leitertemperatur der Freileitung von 40 °C und 0,7 fachem Durchhang
+bei unbelasteten Seilen und Drähten der Luftseilbahn bei 15 °C Seiltemperatur;
 
 c.
 
@@ -2101,13 +2140,6 @@ der Windauslenkungen nach Artikel 108 Absatz 2.
 4 Beim Absinken oder Hochschnellen von Leitern der Freileitung bzw. von Seilen
 
 oder Drähten der Luftseilbahn darf ein Direktabstand von 0,01 m pro kV Nennspannung, mindestens aber von 1,5 m, nicht unterschritten werden.
-
-31
-
-734.31
-
-Energie
-
 Art. 112
 
 Schutzkonstruktion über Luftseilbahnen
@@ -2141,6 +2173,13 @@ Untergeführte Hochspannungsfreileitungen
 1 Muss eine Hochspannungsfreileitung ausnahmsweise unter einer Luftseilbahn hin-
 
 durchgeführt werden, so ist eine Schutzkonstruktion zu erstellen, damit herabhängende oder -fallende Seile der Luftseilbahn sich den Leitern nicht unzulässig annähern können.
+
+32
+
+Leitungsverordnung
+
+734.31
+
 2 Auf die Erstellung der Schutzkonstruktion kann verzichtet werden, wenn:
 
 a.
@@ -2171,12 +2210,6 @@ ausgeführt sein, dass die Seile nicht beschädigt werden.
 geborgen werden, so muss die Schutzkonstruktion so ausgeführt sein, dass das
 Abseilen der Reisenden möglich ist.
 
-32
-
-Leitungsverordnung
-
-734.31
-
 4. Abschnitt:
 Annäherungen, Parallelführungen und Kreuzungen
 elektrischer Leitungen mit Nationalstrassen
@@ -2203,6 +2236,13 @@ Art. 116
 Zusätzliche Bewilligung
 
 Leitungsteile von Freileitungen innerhalb der Bauverbotszonen oder Baulinienabstände von Nationalstrassen müssen auch von der für die Nationalstrasse zuständigen kantonalen Behörde bewilligt werden.
+
+33
+
+734.31
+
+Energie
+
 Art. 117
 
 Erdungen
@@ -2233,13 +2273,6 @@ nungsfreileitungen unterführt werden.
 2 Hochspannungsfreileitungen sind so anzulegen, dass wenig Kreuzungen mit Natio-
 
 nalstrassen und den dazugehörenden Rastplätzen entstehen.
-
-33
-
-734.31
-
-Energie
-
 3 Die
 
 Bodenabstände der Erdleiter, Leiter und Luftkabel bestimmen sich nach
@@ -2253,7 +2286,7 @@ Freileitungsunterführungen bei Brücken
 so müssen Leiter, Erdleiter und Luftkabel zu Konstruktionsteilen und Betriebseinrichtungen der Brücke folgende Mindestabstände aufweisen:
 a.
 
-einen Direktabstand von mindestens 2,5 m plus 0,01 m pro kV Nennspannung bei 0 C Leitertemperatur ohne Zusatzlast;
+einen Direktabstand von mindestens 2,5 m plus 0,01 m pro kV Nennspannung bei 0 °C Leitertemperatur ohne Zusatzlast;
 
 b.
 
@@ -2267,7 +2300,14 @@ Dieses Gitter muss beidseitig mindestens 2 m über die Leitungsbreite hinausreic
 3 Instandhaltungsarbeiten, Schneeräumungen und Reparaturen an und auf der Brücke
 
 dürfen durch die Hochspannungsleitung nicht beeinträchtigt werden. Sie sind schriftlich zu vereinbaren.
+
+34
+
+Leitungsverordnung
+
 Art. 121
+
+734.31
 
 Kabelleitungen
 
@@ -2293,12 +2333,6 @@ mungen verursachen.
 
 schen Anlagen liegen und Brände verschleppen können, sind feuerhemmend abzudichten.
 
-34
-
-Leitungsverordnung
-
-734.31
-
 5. Abschnitt:
 Annäherungen, Parallelführungen und Kreuzungen
 elektrischer Leitungen mit Rohrleitungsanlagen
@@ -2309,7 +2343,7 @@ Parallelführung
 1 Sollen
 
 Freileitungen und Rohrleitungen, die dem Rohrleitungsgesetz vom
-4. Oktober 196322 unterstellt sind, parallel geführt werden, so ist abzuklären:
+4. Oktober 196324 unterstellt sind, parallel geführt werden, so ist abzuklären:
 a.
 
 ob durch induktive Kopplungen unzulässig hohe elektrische Spannungen an
@@ -2337,6 +2371,17 @@ aus nicht leitendem Material besteht.
 3 Die Abklärung erübrigt sich vollständig, wenn der Sternpunkt des Hochspannungs-
 
 netzes von der Erde isoliert betrieben wird oder mit Erdschlusslöschung versehen ist.
+
+24
+
+SR 746.1
+
+35
+
+734.31
+
+Energie
+
 4 Der Gefahr der Gleichstrom- und der Wechselstromkorrosion ist Rechnung zu
 
 tragen.
@@ -2366,20 +2411,8 @@ Art. 125
 
 Oberirdische Rohrleitungen
 
-Bei Annäherungen und Parallelführungen von Hochspannungsfreileitungen mit
-oberirdischen und von der Erde isolierten Rohrleitungen sind Schutzmassnahmen zu
+Bei Annäherungen und Parallelführungen von Hochspannungsfreileitungen mit oberirdischen und von der Erde isolierten Rohrleitungen sind Schutzmassnahmen zu
 treffen, wenn beim Berühren der Rohrleitung spürbare Ableitströme entstehen können.
-
-22
-
-SR 746.1
-
-35
-
-734.31
-
-Energie
-
 Art. 126
 
 Elektrische Auftrennung
@@ -2401,6 +2434,12 @@ Art. 128
 Nicht dem Rohrleitungsgesetz unterstellte Rohrleitungen
 
 Die Bestimmungen dieser Verordnung gelten sinngemäss, wenn Hochspannungsleitungen mit Rohrleitungsanlagen zusammentreffen, die zum Transport von brennbaren Gasen und Flüssigkeiten oder von Wärmemedien dienen und nicht dem Rohrleitungsgesetz unterstellt sind.
+
+36
+
+Leitungsverordnung
+
+734.31
 
 6. Abschnitt:
 Annäherungen, Parallelführungen und Kreuzungen
@@ -2441,13 +2480,6 @@ mindestens 10 m, wenn die Leiter im Annäherungsbereich höher liegen.
 
 Windauslenkung mindestens der Explosionszone der Tankanlage plus 0,01 m pro kV
 Nennspannung entsprechen.
-
-36
-
-Leitungsverordnung
-
-734.31
-
 3 Der Horizontalabstand von Freileitungen zu allgemein zugänglichen Treibstoff-
 
 tankstellen muss mindestens 5 m betragen.
@@ -2470,7 +2502,13 @@ teilweise zerstört, so sind mit den zuständigen Feuerwehrorganen Schutzmassnah
 3 Elektrische Leitungen, die bei Katastrophenfällen in Tankanlagen unentbehrlich
 
 sind, müssen besonders geschützt werden.
+
+37
+
+734.31
 Art. 133
+
+Energie
 
 Abstand von Kabelleitungen
 
@@ -2502,11 +2540,6 @@ mindestens aber 10 m, betragen.
 
 Teile elektrischer Kabelleitungen oder die Teile der Tankanlage zusätzlich gegen das
 umgebende Erdreich elektrisch isoliert sind. Ein Direktabstand von 0,5 m (Erdschicht) darf aber nie unterschritten werden.
-37
-
-734.31
-
-Energie
 
 3. Titel:
 Betrieb, Instandhaltung und Kontrolle von elektrischen Leitungen
@@ -2525,13 +2558,18 @@ schiffbaren Gewässern regelmässig überprüfen.
 
 fünf Jahre und bei Hochspannungsfreileitungen zwei Jahre nicht überschreiten.
 Art. 136
+1 Die
 
 Kontrollbericht
 
-1 Die
-
 Betriebsinhaber erstellen über jede Kontrolle einen Kontrollbericht. Darin
 beurteilen sie die Leitung und halten fest, wie und bis wann Mängel behoben werden.
+
+38
+
+Leitungsverordnung
+
+734.31
 
 2 Die Kontrollberichte sind mindestens zehn Jahre aufzubewahren und auf Verlangen
 
@@ -2556,7 +2594,7 @@ Art. 139
 
 Arbeiten an Starkstromleitungen
 
-Für das Arbeiten an Starkstromleitungen gelten die Bestimmungen der Starkstromverordnung vom 30. März 199423.
+Für das Arbeiten an Starkstromleitungen gelten die Bestimmungen der Starkstromverordnung vom 30. März 199425.
 Art. 140
 
 Arbeiten an Kabelleitungen
@@ -2564,17 +2602,6 @@ Arbeiten an Kabelleitungen
 1 Kabelleitungen, an denen gearbeitet werden soll sind vorgängig eindeutig zu iden-
 
 tifizieren sowie freizuschalten und zu erden.
-
-23
-
-38
-
-SR 734.2
-
-Leitungsverordnung
-
-734.31
-
 2 Können unzulässige Berührungsspannungen auftreten, so müssen die freien Enden
 
 der leitenden Umhüllungen elektrisch leitend miteinander verbunden und an die
@@ -2596,7 +2623,17 @@ massnahmen.
 3 Bei drohender Gefahr kann die Kontrollstelle die sofortige Einstellung der Arbeiten
 
 oder des Betriebes der ihrer Aufsicht unterstellten Anlage anordnen.
+
+25
+
+SR 734.2
+
+39
+
+734.31
 Art. 142
+
+Energie
 
 Massnahmen bei der Bergung von Reisenden aus Fahrzeugen
 von Luftseilbahnen
@@ -2616,33 +2653,20 @@ dem Betriebspersonal beider Anlagen jederzeit zugänglich sein.
 die bei einer Bergung zu treffen sind, instruieren.
 
 4. Titel: Schlussbestimmungen
-Art. 14324
+Art. 14326
 Art. 144
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Juli 193325 über die Parallelführungen und Kreuzungen
+Die Verordnung vom 7. Juli 193327 über die Parallelführungen und Kreuzungen
 elektrischer Leitungen unter sich und mit Eisenbahnen wird aufgehoben.
-
-24
-25
-
-Aufgehoben durch Ziff. IV 25 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[BS 4 848]
-
-39
-
-734.31
 Art. 145
-
-Energie
 
 Änderung bisherigen Rechts
 
-Die Seilbahnverordnung vom 10. März 198626 wird wie folgt geändert:
+Die Seilbahnverordnung vom 10. März 198628 wird wie folgt geändert:
 Art. 5 Abs. 2
-...
+…
 Art. 146
 
 Übergangsbestimmung
@@ -2658,17 +2682,20 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Juni 1994 in Kraft.
 
 26
-
-[AS 1986 632, 1991 1476 Art. 34 Ziff. 4, 1997 1008 Anhang Ziff. 6, 1999 754 Anhang
-
-Ziff. 5, 2000 2103 Anhang Ziff. II 3 2538, 2005 4957. AS 2007 39 Art. 70 Bst. a]
+27
+28
 
 40
+
+Aufgehoben durch Ziff. IV 25 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[BS 4 848]
+[AS 1986 632, 1991 1476 Art. 34 Ziff. 4, 1997 1008 Anhang Ziff. 6, 1999 754 Anhang
+Ziff. 5, 2000 2103 Anhang Ziff. II 3 2538, 2005 4957. AS 2007 39 Art. 70 Bst. a]
 
 Leitungsverordnung
 
 734.31
-
 Anhang 1
 (Art. 4)
 
@@ -2909,7 +2936,7 @@ stehen.
 
 37
 
-Windauslenkung der Leiter: Auslenkung der Leiter durch die Krafteinwirkung des Windes auf Leiter und Leiteraufhängungen bei einer Leitertemperatur von 10 C.
+Windauslenkung der Leiter: Auslenkung der Leiter durch die Krafteinwirkung des Windes auf Leiter und Leiteraufhängungen bei einer Leitertemperatur von 10 °C.
 
 38
 
@@ -2921,7 +2948,6 @@ oder auf Luftkabeln oder Leitern und Gerüsten von Freiluftanlagen.
 Leitungsverordnung
 
 734.31
-
 Anhang 2
 (Art. 9)
 
@@ -3170,7 +3196,6 @@ s = 0,01 m pro kV Nennspannung
 Leitungsverordnung
 
 734.31
-
 Anhang 4
 (Art. 24)
 
@@ -3375,7 +3400,7 @@ Betriebsspannung
 
 *)
 
-27
+29
 
 Medianwert der mit Rahmenantenne gemessenen Störfeldstärke, bezogen auf
 eine Distanz von 20 m vom nächsten Leiter.
@@ -3389,7 +3414,7 @@ zu vereinbaren.
 
 3.
 
-Messanordnungen und Messmethoden richten sich nach der CISPR27-Publikation 16, Ziffer 21.
+Messanordnungen und Messmethoden richten sich nach der CISPR29-Publikation 16, Ziffer 21.
 
 Comité International Spécial des Perturbations Radioélectriques.
 
@@ -3518,7 +3543,7 @@ Legende und Erläuterungen zu obigen Formeln und zu Tabelle 2.4.1
 
 – f
 
-= Durchhang der Leiter in m bei 10 C Leitertemperatur
+= Durchhang der Leiter in m bei 10 °C Leitertemperatur
 
 – df
 
@@ -3773,21 +3798,10 @@ Faktor k
 20
 
 30
-
 40
-
 50
-
 60
-
-70
-
-80
-
-90
-
-Systemwinkel β [°]
-–––––––
+Systemwinkel β [ ° ]
 
 0 < w ≤ 16,8
 
@@ -3799,8 +3813,6 @@ Al, Ad
 : A > 95 mm2
 : A > 600 mm2
 
-··············
-
 16,8 < w ≤ 28,5
 
 Cu
@@ -3811,8 +3823,6 @@ Al, Ad
 : 50 ≤ A ≤ 95 mm2
 : 300 ≤ A ≤ 600 mm2
 
------------
-
 28,5 < w ≤ 42,8
 
 Ac
@@ -3821,13 +3831,17 @@ Al, Ad
 : A < 50 mm2
 : 185 ≤ A < 300 mm2
 
--·-·-·-·-·-·
-
 42,8 < w
 
 Al, Ad
 
 : A < 185 mm2
+
+70
+
+80
+
+90
 
 55
 
@@ -3849,20 +3863,17 @@ Faktor k
 0,6
 0
 
+56
+
 10
 
 20
 
 30
-
 40
-
 50
-
 60
-
-Systemwinkel β [°]
-–––––––
+Systemwinkel β [ ° ]
 
 0 < w ≤ 12,9
 
@@ -3874,8 +3885,6 @@ Al, Ad
 : A > 150 mm2
 : A > 1000 mm2
 
-··············
-
 12,9 < w ≤ 22,0
 
 Cu
@@ -3885,8 +3894,6 @@ Al, Ad
 : 50 ≤ A ≤ 95 mm2
 : 70 ≤ A ≤ 150 mm2
 : 500 ≤ A ≤ 1000 mm2
-
------------
 
 22,0 < w ≤ 33,0
 
@@ -3898,15 +3905,11 @@ Al, Ad
 : A < 70 mm2
 : 240 ≤ A < 500 mm2
 
--·-·-·-·-·-·
-
 33,0 < w
 
 Al, Ad
 
 : A < 240 mm2
-
-56
 
 70
 
@@ -4020,7 +4023,6 @@ anderen Gebäudeteilen
 Leitungsverordnung
 
 734.31
-
 Anhang 8
 (Art. 38)
 
@@ -4035,7 +4037,7 @@ Gebäude überragt den untersten Leiter nicht
 
 = Gerade durch den Befestigungspunkt der Hänge-/Abspannketten auf nächsten Masten
 am Ort der Gebäudeannäherung
-f10 = Leiterdurchhang bei 10 C am Ort der Gebäudeannäherung
+f10 = Leiterdurchhang bei 10 °C am Ort der Gebäudeannäherung
 lk = Länge der Hängekette (bei Abspannketten lk = 0, bei einseitiger Hängekette lk im
 Verhältnis der Teilspannweiten reduziert)
 ϕ
@@ -4070,9 +4072,9 @@ s
 
 60
 
-Leitungsverordnung
-
 734.31
+
+Leitungsverordnung
 
 Anhang 9
 (Art. 42)
@@ -4080,8 +4082,9 @@ Anhang 9
 Abstände zu Kandelabern
 Kandelaber ohne fest angebrachte Steigvorrichtung
 
--·-·-·-·-·-·-·
-················
+-·-·-·-·-··-·
+············
+····
 
 Abstände bei grösstem Durchhang des ruhenden Leiters bzw. Luftkabels
 a = 2,5 m + 0,01 m/kV Nennspannung
@@ -4129,8 +4132,8 @@ Gewicht
 
 Elastizitäts- WärmeDehn- Bruch- ZuläsModul
 ausdehgrenze grenze sige
-[kN/mm2] nungskoeffi- 0,2 %
-[N/mm2] Beanzient
+[N/mm2] Bean[kN/mm2] nungskoeffi- 0,2 %
+zient
 [N/mm2]
 spru[l/°C]
 chung
@@ -4142,9 +4145,7 @@ Draht A ≤ 50 mm2
 
 115
 
-17 · 10–6
-
-250
+17 · 10–6 250
 
 280
 
@@ -4156,9 +4157,7 @@ Draht A ≤ 50 mm2
 
 125
 
-17 · 10–6
-
-350
+17 · 10–6 350
 
 380
 
@@ -4190,7 +4189,7 @@ Draht A ≤ 50 mm2
 
 2,75 · 10–6 70
 
-23 · 10–6
+23 · 10–6 270
 
 310
 
@@ -4251,8 +4250,6 @@ Querschnitt
 200
 185
 
-270
-
 Zulässige Belastung im Aluminium ≤ 139 N/mm2 bei Stahl/Aluminium-Seil
 Dehngrenze 1 Prozent
 
@@ -4273,10 +4270,10 @@ Leiter
 Leiterdurchhang in cm
 für Spannweiten von m
 
+Zustand
+
 Beanspruchung in N/mm2
 für Spannweiten von m
-
-Zustand
 
 Material
 
@@ -4725,14 +4722,6 @@ Leiterdurchhang in cm
 für Spannweiten von m
 ∅
 
-50
-
-60
-
-20
-
-30
-
 30
 
 40
@@ -4908,6 +4897,15 @@ für Spannweiten von m
 40
 0+Z
 
+Querschnitt
+mm2
+
+60
+
+20
+
+30
+
 70
 44
 35
@@ -4932,8 +4930,7 @@ Zustand
 
 mm
 
-Querschnitt
-mm2
+50
 
 Beanspruchung in N/mm2
 für Spannweiten von m
@@ -5059,8 +5056,7 @@ Zur Erzeugung der Vorspannung dürfen nur Stähle hoher Festigkeit verwendet wer
 
 2.6
 
-Für Tragwerke, die aus Rüttelbeton hergestellt sind, ist der Sicherheitsfaktor, bezogen auf die rechnerischen Grenzspannungen, 1,7. Er ist
-zusammengesetzt aus einem Faktor für den Tragwiderstand von 1,3 und
+Für Tragwerke, die aus Rüttelbeton hergestellt sind, ist der Sicherheitsfaktor, bezogen auf die rechnerischen Grenzspannungen, 1,7. Er ist zusammengesetzt aus einem Faktor für den Tragwiderstand von 1,3 und
 einem Faktor für die Lasten von 1,3.
 
 2.7
@@ -5095,9 +5091,9 @@ Abscheren quer zur Faserrichtung
 
 σb
 σz
-σd║,
+σdº,
 σd
-τ║,
+τº,
 τ
 
 45
@@ -5823,6 +5819,14 @@ Abstände bei Parallelführungen und Kreuzungen von elektrischen Leitungen unter
 
 Energie
 
+S
+S
+S
+S
+N
+N
+H
+
 N
 H
 H
@@ -5832,14 +5836,6 @@ H
 N
 
 blank
-
-S
-S
-S
-S
-N
-N
-H
 
 Kabel
 
@@ -5960,11 +5956,8 @@ z
 
 z
 
-> 60 m
-
 Spannweite
-
-≤ 60 m
+≤ 60 m > 60 m
 
 N
 N
@@ -6051,9 +6044,7 @@ z
 z
 
 Spannweite
->60 m
-
-≤ 60 m
+≤ 60 m >60 m
 
 H = Hochspannungsleitung – N = Niederspannungsleitung – S = Schwachstromleitung
 
@@ -6170,11 +6161,8 @@ z
 
 z
 
-> 60 m
-
 Spannweite
-
-≤ 60 m
+≤ 60 m > 60 m
 
 H
 
@@ -6259,9 +6247,7 @@ z
 z
 
 Spannweite
->60 m
-
-≤ 60 m
+≤ 60 m >60 m
 
 H = Hochspannungsleitung – N = Niederspannungsleitung – S = Schwachstromleitung
 
@@ -6335,6 +6321,8 @@ z
 z
 z
 
+≤ 60 m
+
 z
 z
 
@@ -6382,7 +6370,6 @@ Kabel
 blank
 
 Spannweite
-≤ 60 m
 
 blank
 
@@ -6405,6 +6392,8 @@ z
 z
 z
 
+≤ 60 m
+
 80
 
 z
@@ -6419,7 +6408,6 @@ z
 >60 m
 
 Spannweite
-≤ 60 m
 
 H = Hochspannungsleitung – N = Niederspannungsleitung – S = Schwachstromleitung
 
@@ -6526,6 +6514,8 @@ z
 
 > 60 m
 
+≤ 60 m
+
 H
 H
 H
@@ -6569,7 +6559,6 @@ Kabel
 blank
 
 Spannweite
-≤ 60 m
 
 blank
 
@@ -6598,6 +6587,8 @@ z
 z
 z
 
+≤ 60 m
+
 81
 
 z
@@ -6617,7 +6608,6 @@ z
 >60 m
 
 Spannweite
-≤ 60 m
 
 H = Hochspannungsleitung – N = Niederspannungsleitung – S = Schwachstromleitung
 
@@ -6749,7 +6739,7 @@ Tabelle 5
 Leitungsverordnung
 
 Anhang 18
-(art. 101)
+(Art. 101)
 
 Bahnprofil
 
@@ -6768,7 +6758,7 @@ Abstand vom näher liegenden Überführungstragwerk
 
 Energie
 
-Anhang 1928
+Anhang 1930
 (Art. 124 und 133)
 
 Rohrleitungsanlagen
@@ -6816,16 +6806,6 @@ Erdschlussstrom
 Erdschlussstrom
 30 m
 
-Tragwerke inkl. Erdungen
-bis 50 kV
-3m
-über 50 kV
-3 m + 0,5 m/kA
-Erdschlussstrom
-
-30 m
-30 m
-
 blanke oder isolierte
 Leiter von Freileitungen:
 bis 50 kV
@@ -6833,12 +6813,21 @@ bis 50 kV
 über 50 kV
 10 m
 
+Tragwerke inkl. Erdungen
+bis 50 kV
+3m
+über 50 kV
+3 m + 0,5 m/kA
+Erdschlussstrom
+
 2
 
 10 m
 30 m
 
 50 m
+30 m
+30 m
 
 10 m
 10 m + 0,5 m/kA
@@ -6874,11 +6863,12 @@ mit einer Rohrleitung
 Weist die Kabelleitung eine zusätzliche Isolation auf, so kann der Abstand auf 0,5 m
 Erdschicht reduziert werden. Vorbehalten bleibt Artikel 11 RLSV.
 
-28
+30
 
 84
 
-Fassung gemäss Art. 63 der V vom 4. April 2007 über Sicherheitsvorschriften für Rohrleitungsanlagen (SR 746.12).
+Fassung gemäss Art. 63 der V vom 4. April 2007 über Sicherheitsvorschriften für
+Rohrleitungsanlagen (SR 746.12).
 
 734.31
 
