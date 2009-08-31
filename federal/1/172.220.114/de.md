@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/487"
 title: "Personalverordnung des Bundesgerichts vom 27. August 2001 (PVBger)"
 short: "PVBger"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-487-20090101-de-pdf-a.pdf"
+version: "2009-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20090901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-487-20090901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Personalverordnung des Bundesgerichts
 172.220.114
 
 (PVBger)
-vom 27. August 2001 (Stand am 1. Januar 2009)
+vom 27. August 2001 (Stand am 1. September 2009)
 
 Das Schweizerische Bundesgericht,
 gestützt auf Artikel 37 Absatz 2 des Bundespersonalgesetzes vom
@@ -31,8 +31,11 @@ Art. 1
 
 Verordnung regelt die Arbeitsverhältnisse des Personals2 des Bundesgerichts. Sie wird durch Weisungen und Richtlinien ergänzt.3
 
-2 Die Bundespersonalverordnung vom 3. Juli 20014 (Bundespersonalverordnung)
-findet Anwendung, soweit auf sie verwiesen wird.
+2 Die
+
+Bundespersonalverordnung vom 3. Juli 20014 (BPV) findet Anwendung,
+soweit auf sie verwiesen wird.
+
 3 Diese Verordnung gilt nicht für:
 
 a.
@@ -112,7 +115,8 @@ bevorzugt noch benachteiligt werden.
 ergreifen alle notwendigen Massnahmen gegen sexuelle oder andere persönlichkeitsverletzende Belästigungen.
 3 Der Personaldienst sorgt für die angemessene Information des Personals über das
 
-Gleichstellungsgesetz vom 24. März 19957. Anlaufstelle für Gleichstellungsprobleme ist der Personaldienst.
+Bundesgesetz vom 24. März 19957 über die Gleichstellung von Frau und Mann
+(Gleichstellungsgesetz). Anlaufstelle für Gleichstellungsprobleme ist der Personaldienst.
 Art. 4
 
 Ärztlicher Dienst und Eingliederungsmassnahmen8
@@ -197,34 +201,32 @@ Art. 910
 Beurteilungsstufen
 (Art. 4 Abs. 3 BPG)
 
-Die Leistungen des Personals werden mit folgenden fünf Stufen beurteilt:
-A++:
+Die Leistungen des Personals werden mit folgenden vier Stufen beurteilt:
 A+:
+A:
 10
 
-Hervorragend:
 Sehr gut:
+Gut:
 
-Übertrifft die Anforderungen in hohem Masse;
 Übertrifft die Anforderungen deutlich;
+Entspricht den Anforderungen voll und ganz;
 
-Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5627).
+Fassung gemäss Ziff. I der V des BGer vom 3. Aug. 2009, in Kraft seit 1. Sept. 2009
+(AS 2009 3961).
 
 3
 
 172.220.114
-A:
+
 B:
 C:
 
 Bundespersonal
 
-Gut:
 Genügend:
 Ungenügend:
 
-Entspricht den Anforderungen voll und ganz;
 Entspricht den Anforderungen;
 Entspricht den Anforderungen nicht.
 
@@ -233,8 +235,8 @@ Art. 10
 
 (Art. 5 BPG)
 
-Der Personaldienst erfasst periodisch zuhanden der Leitungsorgane und des Parlaments die Kenndaten zur Zielerreichung des Bundespersonalgesetzes und stellt die
-Berichterstattung sicher.
+Der Personaldienst erfasst periodisch zuhanden der Leitungsorgane und des Parlaments die Kenndaten zur Zielerreichung des BPG und stellt die Berichterstattung
+sicher.
 
 5. Abschnitt:
 Entstehung, Änderung und Auflösung des Arbeitsverhältnisses
@@ -298,13 +300,13 @@ e.
 
 die Probezeit;
 
-Personalverordnung des Bundesgerichts
-
-172.220.114
-
 f.
 
 den Beschäftigungsgrad;
+
+Personalverordnung des Bundesgerichts
+
+172.220.114
 
 g.
 
@@ -367,6 +369,7 @@ gelten die Kündigungsfristen nach Artikel 12 Absätze 2 und 3 BPG.
 
 finden die Schutzbestimmungen nach Artikel 336c OR11 auch während der Dauer
 der vereinbarten Probezeit Anwendung.
+
 11
 
 SR 220
@@ -478,7 +481,7 @@ Art. 22
 Lohnklassen
 (Art. 15 BPG)
 
-Der Lohn wird im Rahmen der Lohnklassen gemäss Artikel 36 Bundespersonalverordnung vom 3. Juli 200112 (Beurteilungsstufe A) festgesetzt.
+Der Lohn wird im Rahmen der Lohnklassen gemäss Artikel 36 BPV12 (Beurteilungsstufe A) festgesetzt.
 Art. 23
 
 Anfangslohn
@@ -522,69 +525,51 @@ Lohnentwicklung
 1 Berechnungsgrundlage für die Lohnentwicklung aufgrund von Leistung und Erfah-
 
 rung ist der Höchstbetrag der Lohnklasse.
-2 Bis
+2 Bis zum Höchstbetrag der Lohnklasse 26 wird der Lohn jährlich wie folgt erhöht:
 
-zum Maximalbetrag der Lohnklasse 26 wird der Lohn jährlich wie folgt
-erhöht:
 a.
 
-ein halbes Prozent bei genügenden Leistungen;
+1 Prozent bei genügenden Leistungen;
 
 b.
 
-drei Prozent bei guten Leistungen;
+3,5 Prozent bei guten Leistungen;
 
 c.
 
-vier Prozent bei sehr guten Leistungen;
+5 Prozent bei sehr guten Leistungen.
 
-d.
-
-sechs Prozent bei hervorragenden Leistungen.
-
-3 Über dem Maximum der Lohnklasse 26 wird der Lohn jährlich bis zum Maximal-
+3 Über dem Höchstbetrag der Lohnklasse 26 wird der Lohn jährlich bis zum Höchst-
 
 betrag der Lohnklasse 29 wie folgt erhöht:
 a.
 
-zweieinhalb Prozent bei guten Leistungen;
+2,5 Prozent bei guten Leistungen;
 
 b.
 
-drei Prozent bei sehr guten Leistungen;
+3,5 Prozent bei sehr guten Leistungen.
 
-c.
-
-vier Prozent bei hervorragenden Leistungen.
-
-4 Über dem Maximum der Lohnklasse 29 wird der Lohn jährlich bis zum Maximal-
+4 Über dem Höchstbetrag der Lohnklasse 29 wird der Lohn jährlich bis zum Höchst-
 
 betrag der Lohnklasse 31 wie folgt erhöht:
 a.
 
-eineinhalb Prozent bei guten Leistungen;
+1,5 Prozent bei guten Leistungen;
 
 b.
 
-zwei Prozent bei sehr guten Leistungen;
+2,5 Prozent bei sehr guten Leistungen.
 
-c.
-
-drei Prozent bei hervorragenden Leistungen.
-
-5 Über dem Maximum der Lohnklasse 31 wird der Lohn jährlich wie folgt erhöht:
+5 Über dem Höchstbetrag der Lohnklasse 31 wird der Lohn jährlich wie folgt erhöht:
 
 a.
 
-ein Prozent bei guten Leistungen;
+1 Prozent bei guten Leistungen;
 
 b.
 
-zwei Prozent bei sehr guten Leistungen;
-
-c.
-
-drei Prozent bei hervorragenden Leistungen.
+2 Prozent bei sehr guten Leistungen.
 
 6 Reichen die bewilligten Mittel nicht aus, so werden die vorgesehenen Lohnerhö-
 
@@ -599,18 +584,6 @@ oder neuer Funktionsbewertung
 
 Funktionsbewertung zugewiesen ist, kann der Lohn nach zwei Jahren auf den
 Höchstlohn dieser Lohnklasse gesenkt werden.
-
-14
-
-8
-
-Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5627).
-
-Personalverordnung des Bundesgerichts
-
-172.220.114
-
 2 Statt einer Lohnsenkung kann der zu hohe Lohn im Einverständnis mit der ange-
 
 stellten Person vom Teuerungsausgleich ausgenommen werden, bis der Lohn den
@@ -618,7 +591,19 @@ Höchstbetrag der Lohnklasse nicht mehr übersteigt, die auf Grund der Funktions
 3 Liegt der Lohn im Vergleich zu den anderen Löhnen zu tief, kann er angehoben
 
 werden. Dabei darf der Höchstbetrag der massgeblichen Lohnklasse nicht überschritten werden.
+
+14
+
+8
+
+Fassung gemäss Ziff. I der V des BGer vom 3. Aug. 2009, in Kraft seit 1. Sept. 2009
+(AS 2009 3961).
+
+Personalverordnung des Bundesgerichts
+
 Art. 27
+
+172.220.114
 
 Auszahlung
 (Art. 15 BPG)
@@ -658,26 +643,7 @@ Pikettdienst.
 
 2 Die Grundsätze des EFD werden sinngemäss angewendet.18
 
-15
-16
-17
-18
-
-Fassung gemäss Ziff. I der V des BGer vom 21. Aug. 2008, in Kraft seit 1. Juli 2008
-(AS 2008 4299).
-Fassung gemäss Ziff. I der V des BGer vom 2. Juni 2008, in Kraft seit 2. Juni 2008
-(AS 2008 2921).
-Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5957).
-Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5627).
-
-9
-
-172.220.114
 Art. 31
-
-Bundespersonal
 
 Besondere Massnahmen
 (Art. 15 BPG)
@@ -691,6 +657,29 @@ tragen.
 
 29 und höher gekürzt. Die Kürzung beträgt im ersten Jahr ein Prozent und ab dem
 zweiten Jahr zwei Prozent.19
+15
+16
+17
+18
+19
+
+Fassung gemäss Ziff. I der V des BGer vom 21. Aug. 2008, in Kraft seit 1. Juli 2008
+(AS 2008 4299).
+Fassung gemäss Ziff. I der V des BGer vom 2. Juni 2008, in Kraft seit 2. Juni 2008
+(AS 2008 2921).
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5957).
+Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+
+9
+
+172.220.114
+
+Bundespersonal
+
 3 Führen die Massnahmen nicht zu besseren Leistungen, wird das Arbeitsverhältnis
 
 gekündigt.20
@@ -711,52 +700,34 @@ betrag gemäss Arbeitsvertrag und dem Höchstbetrag der Lohnklasse der höher
 bewerteten Funktion.
 3 Die Berechnungsgrundsätze des EFD werden sinngemäss angewendet.
 
-Art. 33
+Art. 3321
 
-Einsatzprämie
+Leistungsprämie in Form einer Einsatzprämie
 (Art. 15 BPG)
 
-1 Besondere Einsätze können mit einmaligen Einsatzprämien von bis zu 6 % des
+1 Besondere
 
-Höchstbetrags der Lohnklasse abgegolten werden.
+Einsätze können mit Leistungsprämien in Form von einmaligen
+Einsatzprämien von bis zu 6 Prozent des Höchstbetrags der Lohnklasse abgegolten
+werden.
+
 2 Zur spontanen Auszeichnung besonderer Einsätze können kleinere Naturalprämien
 
-ausgerichtet werden.21
-3 Die Einsatzprämie kann auch an Gruppen von Angestellten ausgerichtet werden.22
-4 Die Grundsätze des EFD werden sinngemäss angewendet.23
+ausgerichtet werden.
+3 Die Prämie kann auch an Gruppen von Angestellten ausgerichtet werden.
 
-19
-20
-21
-22
-23
+Art. 3422
 
-10
-
-Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5627).
-Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5627).
-Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5627).
-Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5627).
-Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5627).
-
-Personalverordnung des Bundesgerichts
-
-Art. 34
-
-172.220.114
-
-Anerkennungsprämie
+Leistungsprämie in Form einer Anerkennungsprämie
 (Art. 15 BPG)
 
-1 Hat die Lohnentwicklung den Höchstbetrag der Lohnklasse erreicht, kann eine
+1 Hat die Lohnentwicklung den Höchstbetrag der Lohnklasse erreicht, so kann eine
 
-Anerkennungsprämie ausgerichtet werden, wenn die Leistungen der Beurteilungsstufe A+ oder A++ entsprechen.24
-2 Der Anerkennungsprämie beträgt bis zu 6 % des Höchstbetrages der Lohnklasse.
+Leistungsprämie in Form einer Anerkennungsprämie ausgerichtet werden, wenn die
+Leistungen der Beurteilungsstufe A+ entsprechen.
+2 Die Anerkennungsprämie beträgt bis zu 5 Prozent des Höchstbetrags der Lohn-
+
+klasse.
 3 Auf
 
 die Anerkennungsprämie besteht kein Anspruch. Sie wird jährlich neu
@@ -764,41 +735,52 @@ beschlossen.
 
 4 Anerkennungsprämien
 
-können höchstens an 18% der Gerichtsschreiber sowie
-18 % der übrigen Angestellten ausgerichtet werden.
+können höchstens an 18 Prozent der Gerichtsschreiber
+sowie 18 Prozent der übrigen Angestellten ausgerichtet werden.
+
+20
+21
+22
+
+10
+
+Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+Fassung gemäss Ziff. I der V des BGer vom 3. Aug. 2009, in Kraft seit 1. Sept. 2009
+(AS 2009 3961).
+Fassung gemäss Ziff. I der V des BGer vom 3. Aug. 2009, in Kraft seit 1. Sept. 2009
+(AS 2009 3961).
+
+Personalverordnung des Bundesgerichts
+
 Art. 35
+
+172.220.114
 
 Arbeitsmarktzulage
 (Art. 15 BPG)
 
 Zur Gewinnung und Erhaltung ausgewiesener Personen kann eine Arbeitsmarktzulage von bis zu 20 % des Höchstbetrages der Lohnklasse gewährt werden.
-Art. 3625
+Art. 3623
 
 Anspruch auf Familienzulage
 (Art. 31 Abs. 1 und 2 BPG)
 
 Die Familienzulage wird bis zum vollendeten 18. Altersjahr des Kindes ausgerichtet.
 Für in Ausbildung stehende Kinder und für erwerbsunfähige Kinder (Art. 7 des BG
-vom 6. Okt. 200026 über den Allgemeinen Teil des Sozialversicherungsrechts) wird
+vom 6. Okt. 200024 über den Allgemeinen Teil des Sozialversicherungsrechts) wird
 sie längstens bis zum vollendeten 25. Altersjahr ausgerichtet.
-Art. 36a27
+Art. 36a25
 
 Ergänzende Leistungen zur Familienzulage
 
 Das Bundesgericht richtet betragsmässig im gleichen Umfang ergänzende Leistungen zur Familienzulage aus wie die allgemeine Bundesverwaltung.
-Art. 36b28
+Art. 36b26
 
 Zulage für Verwandtschaftsunterstützung
 
 Der halbe Betrag der Zulage, die für jedes weitere zulagenberechtigte Kind bis zum
 vollendeten 16. Altersjahr gilt, kann ausgerichtet werden an Angestellte:
-
-24
-25
-26
-27
-28
-
 a.
 
 deren Ehefrau, Ehemann, eingetragene Partnerin oder eingetragener Partner
@@ -808,22 +790,6 @@ gehindert ist;
 b.
 
 die nahe Verwandte auf behördliche Anordnung unterstützen.
-
-Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5627).
-Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5957).
-SR 830.1
-Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5957).
-Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5957).
-
-11
-
-172.220.114
-
-Bundespersonal
 
 8. Abschnitt: Funktionsbewertung
 Art. 37
@@ -838,6 +804,24 @@ Aufgabenkreises sowie das Mass der betrieblichen Anforderungen, Verantwortlichke
 3 Der Personalchef erstattet das Gutachten. Er wendet die Richtlinien des Finanz-
 
 departements sinngemäss an und kann die Meinung des Personalamtes einholen.
+23
+24
+25
+26
+
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5957).
+SR 830.1
+Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5957).
+Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5957).
+
+11
+
+172.220.114
+
+Bundespersonal
 
 9. Abschnitt: Arbeitszeit, Ferien, Urlaub
 Art. 38
@@ -864,7 +848,7 @@ zusätzlichen Ferientagen gegen Lohnreduktion angeboten.
 4 Angestellten mit Vertrauensarbeitszeit, die sich bereit erklären, Überstunden ohne
 
 Zeitkompensation zu leisten, kann die gleiche Vergütung gewährt werden wie dem
-Personal der allgemeinen Bundesverwaltung.29
+Personal der allgemeinen Bundesverwaltung.27
 Art. 39
 
 Mehrarbeit und Überzeit
@@ -878,18 +862,6 @@ Antrag des Vorgesetzten vorübergehend Mehrarbeit und Überzeit angeordnet werde
 2 Mehrarbeit und Überzeit sind in der Regel durch Freizeit von gleicher Dauer aus-
 
 zugleichen.
-
-29
-
-12
-
-Fassung gemäss Ziff. I der V des BGer vom 23. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2009 353).
-
-Personalverordnung des Bundesgerichts
-
-172.220.114
-
 3 Ist der Ausgleich durch Freizeit nicht möglich, können Ausgleichstage auf das
 
 nächste Kalenderjahr übertragen oder in begründeten Fällen Barvergütungen ausgerichtet werden.
@@ -910,6 +882,18 @@ durch eine Barvergütung abgegolten werden.
 6 Auf das folgende Kalenderjahr dürfen insgesamt höchstens 100 Stunden Mehr-
 
 arbeit und Überzeit übertragen werden.
+
+27
+
+12
+
+Fassung gemäss Ziff. I der V des BGer vom 23. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2009 353).
+
+Personalverordnung des Bundesgerichts
+
+172.220.114
+
 7 Für Teilzeitarbeitende gelten die Absätze 4–6 entsprechend dem Beschäftigungs-
 
 grad.
@@ -932,32 +916,15 @@ mehr als 63 Sonn- und Feiertage, so verringert sich der Ferienanspruch entsprech
 2 In Lausanne gelten als Feiertage Neujahr, Berchtoldstag, Karfreitag, Ostermontag,
 
 Auffahrt, Pfingstmontag, Bundesfeiertag, Bettagmontag, Weihnachten und der
-Stephanstag. Die Nachmittage von Heiligabend und Sylvester sind ebenfalls arbeitsfrei.30
+Stephanstag. Die Nachmittage von Heiligabend und Sylvester sind ebenfalls arbeitsfrei.28
 3 In Luzern gelten als Feiertage Neujahr, Berchtoldstag, Karfreitag, Ostermontag,
 
 Auffahrt, Pfingstmontag, Fronleichnam, Bundesfeiertag, Mariä Himmelfahrt, Leodegar, Allerheiligen, Mariä Empfängnis, Weihnachten und der Stephanstag. Ebenfalls arbeitsfrei sind je ein halber Arbeitstag am Schmutzigen Donnerstag und
-Güdismontag sowie die Nachmittage von Heiligabend und Sylvester.31
+Güdismontag sowie die Nachmittage von Heiligabend und Sylvester.29
 4 Für Angestellte des Bundesgerichts an anderen Arbeitsorten gelten die am jeweili-
 
-gen Standort massgeblichen Bundesvorschriften.32
-
-30
-31
-32
-
-Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5627).
-Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5627).
-Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5627).
-
-13
-
-172.220.114
+gen Standort massgeblichen Bundesvorschriften.30
 Art. 41
-
-Bundespersonal
 
 Ferien
 (Art. 17 BPG)
@@ -986,6 +953,24 @@ vollenden.
 2 Ferien sind so anzusetzen, dass der Ablauf der Arbeiten nicht beeinträchtigt und
 
 die Erholung gewährleistet wird.
+
+28
+29
+30
+
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+
+13
+
+172.220.114
+
+Bundespersonal
+
 3 Ferien
 
 sind grundsätzlich in dem Kalenderjahr zu beziehen, in welchem der
@@ -1022,14 +1007,7 @@ Dienstkleidung
 
 Die Mitarbeiter des Weibel- und des Hausdienstes tragen Dienstkleidung. Diese
 wird unentgeltlich abgegeben.
-
-14
-
-Personalverordnung des Bundesgerichts
-
 Art. 45
-
-172.220.114
 
 Spesen
 (Art. 18 Abs. 2 BPG)
@@ -1038,6 +1016,8 @@ Spesen
 
 Einsätze entstehen.
 2 Die Ansätze des EFD werden sinngemäss angewendet für:
+
+14
 
 a.
 
@@ -1059,7 +1039,11 @@ e.
 
 Repräsentationsauslagen.
 
-Art. 46
+Personalverordnung des Bundesgerichts
+
+Art. 4631
+
+172.220.114
 
 Treueprämie
 (Art. 32 Bst. b BPG)
@@ -1071,25 +1055,25 @@ Vollendung des 10. Anstellungsjahres sowie nach je fünf weiteren Anstellungsjah
 
 a.
 
-nach dem 5., dem 10. und dem 15. Anstellungsjahr je zwei Wochen bezahlten Urlaub;
+nach dem 5., dem 10. und dem 15. Anstellungsjahr je einem halben Monatslohn;
 
 b.
 
 nach dem 20. Anstellungsjahr und nach je fünf weiteren Anstellungsjahren
-einem Monat bezahlten Urlaub.
+einem Monatslohn.
 
-3 Die
+3 Die Treueprämie wird grundsätzlich als Barbetrag ausgerichtet. Die Angestellten
 
-Treueprämie kann bis zur Hälfte als Barbetrag ausgerichtet werden. Aus
-besonderen Gründen kann ausnahmsweise mehr als die Hälfte als Barbetrag ausgerichtet werden.
-
+können sie im Einvernehmen mit den Vorgesetzten ausnahmsweise als bezahlten
+Urlaub beziehen.
 4 Angestellten, deren Leistungen oder Verhalten nur teilweise genügen, kann die
 
 Treueprämie ganz oder teilweise verweigert werden.
 5 Für die Berechnung der Anzahl Anstellungsjahre zählen unabhängig des Beschäf-
 
 tigungsgrades die Arbeitsverhältnisse, die in den Verwaltungseinheiten des Bundes
-bestanden haben. Die Lehrzeit nach Berufsbildungsgesetz wird nicht berücksichtigt.
+bestanden haben. Die Lehrzeit nach dem Berufsbildungsgesetz vom 13. Dezember
+200232 wird nicht berücksichtigt.
 Art. 47
 
 Verbesserungsvorschläge
@@ -1101,13 +1085,7 @@ halten und fördern die Umsetzung von Verbesserungsvorschlägen.
 2 Realisierte Ideen können mit einer Barprämie oder anderen Leistungen im gleichen
 
 Gegenwert belohnt werden.
-
-15
-
-172.220.114
 Art. 48
-
-Bundespersonal
 
 Unterstützung von Einrichtungen zu Gunsten des Personals
 (Art. 32 Bst. e und f BPG)
@@ -1127,6 +1105,20 @@ der Betrieb von Personalrestaurants, Erfrischungsräumen und anderen leistungser
 
 personals und Hypothekardarlehen oder Zinsvergünstigungen für solche Darlehen
 gelten die Vorschriften der zuständigen Institutionen.
+
+31
+32
+
+Fassung gemäss Ziff. I der V des BGer vom 3. Aug. 2009, in Kraft seit 1. Sept. 2009
+(AS 2009 3961).
+SR 412.10
+
+15
+
+172.220.114
+
+Bundespersonal
+
 3 Anlässe zur Pflege der Beziehungen zwischen den aktiven und den pensionierten
 
 Angestellten können unterstützt werden.
@@ -1182,11 +1174,6 @@ vertreter eine Entschädigung nach Artikel 51 Absatz 1 ausgerichtet.
 3 Weitere Entschädigungen nach Artikel 19 Absatz 5 BPG können unter Vorbehalt
 
 von Absatz 4 bei Auflösung des Arbeitsverhältnisses ausgerichtet werden:
-
-16
-
-Personalverordnung des Bundesgerichts
-
 a.
 
 in Einzelfällen höheren Kaderangehörigen;
@@ -1195,9 +1182,11 @@ b.
 
 den unter den Sozialplan fallenden Angestellten.
 
-172.220.114
-
 4 Keine Entschädigung wird ausgerichtet, wenn
+
+33
+
+16
 
 a.
 
@@ -1211,6 +1200,13 @@ bezieht;
 c.
 
 das Arbeitsverhältnis aus eigenem Verschulden (Art. 18) aufgelöst wird.
+
+Ausdruck gemäss Ziff. I der V des BGer vom 21. Aug. 2008, in Kraft seit 1. Juli 2008
+(AS 2008 4299). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+
+Personalverordnung des Bundesgerichts
+
+172.220.114
 
 5 Wird die Person innerhalb von zwei Jahren nach der Auflösung des Arbeitsver-
 
@@ -1245,10 +1241,6 @@ Leistungen bei Einsatz in internationalen Organisationen
 
 Zur Förderung des Einsatzes von Angestellten in internationalen Organisationen
 können insbesondere folgende Leistungen erbracht werden:
-
-33
-34
-
 a.
 
 Gewährung von bezahltem, teilweise bezahltem oder unbezahltem Urlaub
@@ -1260,16 +1252,6 @@ b.
 nicht durch entsprechende Leistungen der internationalen Organisation
 abgegolten werden.
 
-Ausdruck gemäss Ziff. I der V des BGer vom 21. Aug. 2008, in Kraft seit 1. Juli 2008
-(AS 2008 4299). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-SR 220
-
-17
-
-172.220.114
-
-Bundespersonal
-
 10a. Abschnitt:35 Berufliche Vorsorge
 Art. 52a
 
@@ -1278,11 +1260,27 @@ Versicherbarer Lohn
 
 1 Bei PUBLICA versichert werden im Rahmen der reglementarischen Bestimmun-
 
-gen der Lohn sowie die Lohnbestandteile nach Anhang 2 der Bundespersonalverordnung vom 3. Juli 200136.
+gen der Lohn sowie die Lohnbestandteile nach Anhang 2 der BPV36.
 2 Wird einer angestellten Person nach Artikel 26 Absatz 2 keine Teuerungszulage
 
 ausgerichtet oder wird ihr Lohn nach Artikel 67 Absatz 2 oder 3 herabgesetzt, so
 bleibt der bisherige versicherbare Lohn bis zu dem Zeitpunkt unverändert, in dem
+
+34
+35
+36
+
+SR 220
+Eingefügt durch Ziff. I der V des BGer vom 21. Aug. 2008, in Kraft seit 1. Juli 2008
+(AS 2008 4299).
+SR 172.220.111.3
+
+17
+
+172.220.114
+
+Bundespersonal
+
 die Teuerungszulage wieder ausgerichtet wird oder der Lohnanspruch bei Krankheit
 oder Unfall erlischt.
 3 Wählt eine angestellte Person ein Arbeitszeitmodell nach Artikel 38 Absatz 3, so
@@ -1321,19 +1319,6 @@ Urlaubsmonat weiterbestehen sollen.
 
 mie nicht mehr übernommen, so meldet der Arbeitgeber den Urlaub PUBLICA. Die
 angestellte Person kann den bisherigen Versicherungsschutz aufrechterhalten, indem
-35
-36
-
-18
-
-Eingefügt durch Ziff. I der V des BGer vom 21. Aug. 2008, in Kraft seit 1. Juli 2008
-(AS 2008 4299).
-SR 172.220.111.3
-
-Personalverordnung des Bundesgerichts
-
-172.220.114
-
 sie nebst den eigenen Sparbeiträgen auch die Sparbeiträge des Arbeitgebers und die
 Risikoprämie bezahlt, oder die Versicherung auf die Risiken Tod und Invalidität
 beschränken.
@@ -1347,6 +1332,8 @@ Berufsinvalidität
 
 1 Angestellte haben Anspruch auf eine Berufsinvalidenleistung, wenn:
 
+18
+
 a.
 
 sie das 50. Altersjahr vollendet haben;
@@ -1355,6 +1342,10 @@ b.
 
 der ärztliche Dienst auf Antrag des Arbeitgebers feststellt, dass sie aus
 gesundheitlichen Gründen nicht oder nur noch teilweise fähig sind, ihre bisherige oder eine andere zumutbare Beschäftigung auszuüben;
+
+Personalverordnung des Bundesgerichts
+
+172.220.114
 
 c.
 
@@ -1378,7 +1369,7 @@ Art. 52f
 
 so übernimmt der Arbeitgeber einen Teil der Kosten zur Finanzierung der effektiv
 bezogenen Überbrückungsrente. Die Höhe der Arbeitgeberbeteiligung richtet sich
-nach Anhang 1 der Bundespersonalverordnung vom 3. Juli 200137.
+nach Anhang 1 der BPV37.
 2 Kein Anspruch auf die Arbeitgeberbeteiligung besteht, wenn das Arbeitsverhältnis
 
 unmittelbar vor dem Altersrücktritt weniger als fünf Jahre gedauert hat.
@@ -1393,17 +1384,7 @@ Wohnort
 2 Der Chef des Hausdienstes und sein Stellvertreter sind verpflichtet, in der zuge-
 
 wiesenen Wohnung zu wohnen.
-
-37
-
-SR 172.220.111.3
-
-19
-
-172.220.114
 Art. 54
-
-Bundespersonal
 
 Dienstwohnung
 (Art. 21 Abs. 1 Bst. b BPG)
@@ -1420,6 +1401,9 @@ Nebenbeschäftigung
 Ämter und andere Tätigkeiten, die Angestellte ausserhalb ihres
 Arbeitsverhältnisses mit dem Bundesgericht ausüben, bedürfen einer Bewilligung,
 wenn sie:
+
+37
+
 a.
 
 gegen Entgelt ausgeübt werden oder
@@ -1429,7 +1413,14 @@ b.
 die Angestellten in einem Umfang beanspruchen, der ihre Leistungsfähigkeit
 im Arbeitsverhältnis mit dem Bundesgericht vermindern kann, oder
 
+SR 172.220.111.3
+
+19
+
+172.220.114
 c.
+
+Bundespersonal
 
 auf Grund ihrer Art die Gefahr eines Konfliktes mit den dienstlichen Interessen mit sich bringen.
 
@@ -1464,14 +1455,7 @@ Besuchen gemacht werden.
 2 In Zweifelsfällen klären die Angestellten die Zulässigkeit der Annahme von Vor-
 
 teilen zusammen mit ihren Vorgesetzten ab.
-
-20
-
-Personalverordnung des Bundesgerichts
-
 Art. 58
-
-172.220.114
 
 Berufs- und Amtsgeheimnis
 (Art. 22 BPG)
@@ -1493,6 +1477,19 @@ Funktion gemacht haben und die sich auf ihre dienstlichen Aufgaben beziehen, nur
 4 Vorbehalten bleiben Artikel 150−156 in Verbindung mit Artikel 162 Absatz 1
 
 Buchstabe c des Parlamentsgesetzes vom 13. Dezember 200238.39
+38
+39
+
+20
+
+SR 171.10
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+
+Personalverordnung des Bundesgerichts
+
+172.220.114
+
 Art. 5940
 
 12. Abschnitt: Verletzung der arbeitsrechtlichen Pflichten
@@ -1508,11 +1505,9 @@ im öffentlichen Interesse ein Einschreiten von Amtes wegen erfordert.
 3 Die Administrativuntersuchung wird durch Untersuchungsorgane geführt, die nicht
 
 im betreffenden Aufgabenbereich tätig sind. Mit der Untersuchung können ausserhalb des Gerichts stehende Personen betraut werden.
-4 Das
+4 Das Verfahren richtet sich sinngemäss nach dem Bundesgesetz über das Verwal-
 
-Verfahren richtet sich sinngemäss nach dem Verwaltungsverfahrensgesetz
-vom 20. Dezember 196841.
-
+tungsverfahren vom 20. Dezember 196841.
 Art. 61
 
 Disziplinarische Untersuchungen
@@ -1522,28 +1517,9 @@ Disziplinarische Untersuchungen
 
 der Untersuchung beauftragt wird. Mit der Untersuchung können ausserhalb des
 Gerichts stehende Personen betraut werden.
+2 Das erstinstanzliche Disziplinarverfahren richtet sich nach dem Bundesgesetz über
 
-38
-39
-40
-41
-
-SR 171.10
-Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5627).
-Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit
-1. Jan. 2007 (AS 2006 5627).
-SR 172.021
-
-21
-
-172.220.114
-
-Bundespersonal
-
-2 Das erstinstanzliche Disziplinarverfahren richtet sich nach dem Verwaltungsver-
-
-fahrensgesetz vom 20. Dezember 196842.
+das Verwaltungsverfahren vom 20. Dezember 196842.
 3 Endet das Arbeitsverhältnis, so fällt das Disziplinarverfahren dahin.
 4 Führt die Verletzung arbeitsrechtlicher Pflichten gleichzeitig zu einer Disziplinar-
 
@@ -1562,6 +1538,22 @@ den.
 2 Gegen Angestellte, die ihre arbeitsrechtlichen Pflichten schuldhaft verletzen, kön-
 
 nen folgende Disziplinarmassnahmen ergriffen werden:
+
+40
+41
+42
+
+Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit
+1. Jan. 2007 (AS 2006 5627).
+SR 172.021
+SR 172.021
+
+21
+
+172.220.114
+
+Bundespersonal
+
 a.
 
 Verwarnung;
@@ -1599,21 +1591,7 @@ nach der letzten Verletzung dieser Pflichten.
 
 ren durchgeführt wird oder solange über Rechtsmittel noch nicht entschieden ist, die
 im Disziplinarverfahren ergriffen worden sind.
-
-42
-43
-
-22
-
-SR 172.021
-Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5627).
-
-Personalverordnung des Bundesgerichts
-
 Art. 64
-
-172.220.114
 
 Haftung der Angestellten
 (Art. 25 BPG)
@@ -1632,7 +1610,23 @@ in Betracht kommt, so sind die Akten mit den Einvernahmeprotokollen der Bundesan
 2 Ist gegen eine angestellte Person ein Strafverfahren einzuleiten, richtet sich das
 
 Verfahren nach Artikel 7 der Verordnung vom 30. Dezember 195845 zum Verantwortlichkeitsgesetz.
+
+43
+44
+45
+
+22
+
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+SR 170.32
+SR 170.321
+
+Personalverordnung des Bundesgerichts
+
 Art. 66
+
+172.220.114
 
 Freistellung vom Dienst
 (Art. 26 BPG)
@@ -1671,18 +1665,6 @@ als die Leistungen der obligatorischen Unfallversicherung oder als die Leistunge
 der Pensionskasse des Bundes (PUBLICA), auf die der Angestellte bei Invalidität
 Anspruch hätte.
 
-44
-45
-
-SR 170.32
-SR 170.321
-
-23
-
-172.220.114
-
-Bundespersonal
-
 3 Die Lohnfortzahlung nach Absatz 2 kann in begründeten Ausnahmefällen bis zum
 
 Abschluss der medizinischen Abklärungen oder bis zur Ausrichtung einer Rente,
@@ -1710,9 +1692,15 @@ Kürzung des Lohnanspruchs
 Sozialzulagen werden auch während der Lohnfortzahlung nach Artikel 67
 Absätze 2 und 3 ungekürzt ausgerichtet; danach entfällt der Anspruch.
 
-2 Die Kürzung nach Artikel 67 unterbleibt, wenn die Arbeit infolge eines Berufsun-
+2 Die Kürzung nach Artikel 67 unterbleibt, wenn die Arbeit infolge eines Berufs-
 
-falls oder einer gleichzusetzenden Berufskrankheit ausgesetzt werden muss.
+unfalls oder einer gleichzusetzenden Berufskrankheit ausgesetzt werden muss.
+23
+
+172.220.114
+
+Bundespersonal
+
 3 Der Lohnanspruch ist zu kürzen oder zu entziehen, wenn eine Krankheit oder ein
 
 Unfall absichtlich oder grobfahrlässig herbeigeführt oder bewusst eine aussergewöhnliche Gefahr oder ein Wagnis eingegangen worden ist.
@@ -1741,15 +1729,7 @@ Militär-, Zivilschutz- und ziviler Ersatzdienst
 
 1 Bei Arbeitsaussetzung wegen obligatorischen schweizerischen Militär- und Zivil-
 
-schutzdienstes und während der Dauer des zivilen Ersatzdienstes wird der unge-
-
-24
-
-Personalverordnung des Bundesgerichts
-
-172.220.114
-
-kürzte Lohn ausgerichtet. Die gesetzlichen Erwerbsausfallentschädigungen fallen an
+schutzdienstes und während der Dauer des zivilen Ersatzdienstes wird der ungekürzte Lohn ausgerichtet. Die gesetzlichen Erwerbsausfallentschädigungen fallen an
 den Arbeitgeber.
 2 Wird während der Dienstleistung eine Soldzulage bezogen, wird der Lohn um den
 
@@ -1778,7 +1758,13 @@ kunft ausgesetzt werden.
 3 Im Einvernehmen mit dem zuständigen Dienst kann die Mitarbeiterin die Hälfte
 
 des Mutterschaftsurlaubs in Form einer Reduktion des vereinbarten Beschäftigungsgrades beziehen. Arbeitet der Vater des Kindes ebenfalls beim Bundesgericht, können die Eltern diese Arbeitszeitreduktion unter sich aufteilen.
+24
+
+Personalverordnung des Bundesgerichts
+
 Art. 72
+
+172.220.114
 
 Lohnfortzahlung bei Adoption
 (Art. 29 Abs. 1 BPG)
@@ -1804,23 +1790,12 @@ Höhe eines Sechstels des Jahreslohnes.
 2 In gleichem Masse wird die Zulage für Verwandtschaftsunterstützung nach Arti-
 
 kel 36b ausgerichtet.46
-
-46
-
-Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5957).
-
-25
-
-172.220.114
 Art. 74
-
-Bundespersonal
 
 Leistungen bei Berufsunfall
 (Art. 29 Abs. 1 BPG)
 
-Die Leistungen bei Berufsunfall richten sich sinngemäss nach Artikel 63 Bundespersonalverordnung vom 3. Juli 200147.
+Die Leistungen bei Berufsunfall richten sich sinngemäss nach Artikel 63 BPV47.
 Art. 75
 
 Ersatz von Schäden
@@ -1839,6 +1814,21 @@ Verjährung
 
 Die Verjährungsfristen für Ansprüche aus dem Arbeitsverhältnis richten sich nach
 den Artikeln 127 und 128 OR48.
+
+46
+47
+48
+
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5957).
+SR 172.220.111.3
+SR 220
+
+25
+
+172.220.114
+
+Bundespersonal
 
 14. Abschnitt: Umstrukturierungen
 Art. 77
@@ -1879,22 +1869,7 @@ aktiv an den eingeleiteten Massnahmen mit und entwickeln Eigeninitiative, insbes
 für die Ausarbeitung und Unterzeichnung des Sozialplanes mit den
 Sozialpartnern ist die Verwaltungskommission.50
 
-47
-48
-49
-
-26
-
-SR 172.220.111.3
-SR 220
-Aufgehoben durch Ziff. I der V des BGer vom 24. Mai 2004, mit Wirkung seit
-1. Juli 2004 (AS 2004 2995).
-
-Personalverordnung des Bundesgerichts
-
 Art. 78
-
-172.220.114
 
 Leistungen bei vorzeitiger Pensionierung
 (Art. 19 Abs. 8, Art. 31 Abs. 5 BPG)
@@ -1918,6 +1893,24 @@ aufgehoben wird.
 2 Der angestellten Person werden eine Altersrente von PUBLICA und eine nicht
 
 rückzahlbare Überbrückungsrente nach Artikel 64 VRAB ausgerichtet. Diese Altersrente wird wie eine Invalidenrente nach Artikel 57 VRAB berechnet.51
+
+49
+50
+51
+
+26
+
+Aufgehoben durch Ziff. I der V des BGer vom 24. Mai 2004, mit Wirkung seit
+1. Juli 2004 (AS 2004 2995).
+Fassung gemäss Ziff. I der V des BGer vom 24. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2995).
+Fassung gemäss Ziff. I der V des BGer vom 21. Aug. 2008, in Kraft seit 1. Juli 2008
+(AS 2008 4299).
+
+Personalverordnung des Bundesgerichts
+
+172.220.114
+
 3 Das Gericht erstattet der PUBLICA den nicht finanzierten Teil der Leistungen
 
 nach Absatz 2 im Zeitpunkt des vorzeitigen Ausscheidens der Angestellten zurück.
@@ -1943,24 +1936,7 @@ bände.
 4 Übernimmt das Bundesgericht im Wesentlichen eine Regelung der allgemeinen
 
 Bundesverwaltung, so beschränken sich Information und Konsultation auf die Personaldelegation des Bundesgerichts.
-
-50
-51
-52
-
-Fassung gemäss Ziff. I der V des BGer vom 24. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 2995).
-Fassung gemäss Ziff. I der V des BGer vom 21. Aug. 2008, in Kraft seit 1. Juli 2008
-(AS 2008 4299).
-Fassung gemäss Ziff. I der V des BGer vom 24. Mai 2004, in Kraft seit 1. Juli 2004
-(AS 2004 2995).
-
-27
-
-172.220.114
 Art. 80
-
-Bundespersonal
 
 Personaldelegation
 (Art. 33 Abs. 4 BPG)
@@ -1986,10 +1962,25 @@ Art. 80a53
 
 Schlichtungskommission gemäss Gleichstellungsgesetz
 
-1 Die Schlichtungskommission gemäss dem Bundesgesetz vom 24. März 199554
+1 Die Schlichtungskommission gemäss dem Gleichstellungsgesetz vom 24. März
 
-über die Gleichstellung von Mann und Frau besteht aus vier Mitgliedern. Sie zählt
-gleich viele Frauen wie Männer.
+199554 besteht aus vier Mitgliedern. Sie zählt gleich viele Frauen wie Männer.
+52
+53
+54
+
+Fassung gemäss Ziff. I der V des BGer vom 24. Mai 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2995).
+Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+SR 151.1
+
+27
+
+172.220.114
+
+Bundespersonal
+
 2 Der Arbeitgeber wird durch zwei wissenschaftliche Mitarbeiter des Generalsekre-
 
 tariates unterschiedlichen Geschlechts vertreten. Die Personaldelegation bezeichnet
@@ -1997,7 +1988,7 @@ zwei Mitglieder, davon mindestens eines aus ihrer Mitte und mindestens einen
 Gerichtsschreiber. Der Vorsitz wird vom Personalchef ausgeübt.
 3 Für das Verfahren sind die Bestimmungen der Verordnung vom 10. Dezember
 
-200455 über die Schlichtungskommission gemäss Gleichstellungsgesetz sinngemäss
+200455 über die Schlichtungskommission Gleichstellungsgesetz sinngemäss
 anwendbar.
 
 16. Abschnitt: Rechtsschutz
@@ -2017,23 +2008,6 @@ Beschwerde ist ausgeschlossen bei nichtdisziplinarischen Versetzungsentscheiden 
 
 Verwaltungsverfahren vom 20. Dezember 196856.
 
-53
-54
-55
-56
-
-28
-
-Eingefügt durch Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5627).
-SR 151.1
-SR 172.327.1
-SR 172.021
-
-Personalverordnung des Bundesgerichts
-
-172.220.114
-
 17. Abschnitt: Kompetenzordnung
 Art. 8257
 
@@ -2049,6 +2023,15 @@ Verwaltungskommission
 1 Die Verwaltungskommission ist zuständig zur Behandlung der Personalangelegen-
 
 heiten der Gerichtsschreiber und der dem Generalsekretär direkt unterstellten wissenschaftlichen Mitarbeiter.59 Sie entscheidet insbesondere über:
+
+55
+56
+57
+58
+59
+
+28
+
 a.
 
 die Anstellung (Art. 13);
@@ -2056,6 +2039,19 @@ die Anstellung (Art. 13);
 b.
 
 die Änderung oder Auflösung des Arbeitsverhältnisses (Art. 17 und 18);
+
+SR 172.327.1
+SR 172.021
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit
+1. Jan. 2007 (AS 2006 5627).
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+
+Personalverordnung des Bundesgerichts
+
+172.220.114
 
 c.
 
@@ -2102,24 +2098,7 @@ Art. 85
 Generalsekretär
 
 Der Generalsekretär ist zuständig für die Entscheidungen in Personalangelegenheiten, die das übrige Personal betreffen.
-
-57
-58
-59
-
-Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5627).
-Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit
-1. Jan. 2007 (AS 2006 5627).
-Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5627).
-
-29
-
-172.220.114
 Art. 86
-
-Bundespersonal
 
 Antragsrecht
 
@@ -2149,7 +2128,28 @@ den Leitern der Dienste für ihre Mitarbeiter.
 
 2 …63
 
+60
+
+61
+62
+63
+
+Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit
+1. Jan. 2007
+(AS 2006 5627).
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit
+1. Jan. 2007 (AS 2006 5627).
+Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit
+1. Jan. 2007 (AS 2006 5627).
+
+29
+
+172.220.114
 Art. 87
+
+Bundespersonal
 
 Ausführungsvorschriften
 
@@ -2160,16 +2160,6 @@ setzungen, Anfangslohn und Laufbahn der Gerichtsschreiber (Art. 21 und 23).64
 
 und Generalsekretär erlassen je die Weisungen und
 Richtlinien zu dieser Verordnung, namentlich betreffend:
-
-60
-
-61
-62
-63
-64
-
-30
-
 a.
 
 Weiterbildung der Gerichtsschreiber (Art. 2 Abs. 6);
@@ -2210,22 +2200,6 @@ j.
 
 Personaldelegation (Art. 80).
 
-Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit
-1. Jan. 2007
-(AS 2006 5627).
-Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5627).
-Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit
-1. Jan. 2007 (AS 2006 5627).
-Aufgehoben durch Ziff. I der V des BGer vom 20. Nov. 2006, mit Wirkung seit
-1. Jan. 2007 (AS 2006 5627).
-Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5627).
-
-Personalverordnung des Bundesgerichts
-
-172.220.114
-
 18. Abschnitt: Schlussbestimmungen
 Art. 88
 
@@ -2242,6 +2216,21 @@ Art. 19 Abs. 1 Ziff. 5 und 7
 7. …
 Art. 28 Ziff. 2
 Aufgehoben
+
+64
+65
+
+30
+
+Fassung gemäss Ziff. I der V des BGer vom 20. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5627).
+[AS 1979 46, 1991 378, 1993 3165, 1994 294, 2000 2191, 2001 3258 Art. 88 Ziff. 1,
+2004 2343, 2005 483, 2006 2343. AS 2006 5635 Art. 65 Ziff. 1]
+
+Personalverordnung des Bundesgerichts
+
+172.220.114
+
 Art. 29 Abs. 2 Ziff. 3 bis 8
 …
 Gliederungstitel vor Art. 32
@@ -2254,18 +2243,6 @@ Art. 34
 …
 Art. 35
 …
-
-65
-
-[AS 1979 46, 1991 378, 1993 3165, 1994 294, 2000 2191, 2001 3258 Art. 88 Ziff. 1,
-2004 2343, 2005 483, 2006 2343. AS 2006 5635 Art. 65 Ziff. 1]
-
-31
-
-172.220.114
-
-Bundespersonal
-
 2. Richtlinien vom 24. August 199466 betreffend die Gerichtsberichterstattung am
 Bundesgericht
 Art. 19
@@ -2295,11 +2272,16 @@ Art. 90
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
-
 66
 67
 
-32
-
 [AS 1994 2152, 2001 3258 Art. 88 Ziff. 2. AS 2006 5663 Art. 16]
 [AS 2001 1846. AS 2007 4477 Ziff. I 7]
+
+31
+
+172.220.114
+
+32
+
+Bundespersonal
