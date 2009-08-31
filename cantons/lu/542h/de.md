@@ -1,425 +1,216 @@
 ---
 jurisdiction: "LU"
 number: "542h"
-title: "Studien- und Prüfungsordnung für den Masterstudiengang Religion - Wirtschaft - Politik"
+title: "Studien- und Prüfungsordnung für den Joint-Degree-Masterstudiengang Religion – Wirtschaft – Politik"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/62010/de"
+version: "2009-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/542h/versions/3632/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11719"
-format: "pdf"
+format: "lexwork"
 ---
 
-Studien- und Prüfungsordnung
-für den Masterstudiengang Religion - Wirtschaft - Politik
-vom 25. Juni 2008 *
+542h
+
+Studien- und Prüfungsordnung<br>für den Joint-Degree-Masterstudiengang Religion – Wirtschaft – Politik
+
+vom 24.06.2009 (Stand 01.09.2009)
 
 Der Universitätsrat der Universität Luzern,
-gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1 ,
+
+gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^1],
+
 auf Antrag des Senats,
 
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§1
+# 1 Allgemeine Bestimmungen
 
-Studienangebot
+###### § 1 Studienangebot und Geltungsbereich
 
-Die Fakultät I für Römisch-Katholische Theologie sowie die Fakultät II für Kultur- und Sozialwissenschaften
-der Universität Luzern (nachfolgend TF und KSF) bieten in Verbindung mit dem Zentrum für Religion,
-Wirtschaft und Politik (nachfolgend ZRWP) einen Masterstudiengang in Religion - Wirtschaft - Politik
-(nachfolgend MA RWP) an.
-§2
+<sup>1</sup> Die Fakultät I für Römisch-katholische Theologie sowie die Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern (nachfolgend TF beziehungsweise KSF) bieten zusammen mit der Theologischen Fakultät der Universität Basel und der Theologischen Fakultät der Universität Zürich in Verbindung mit dem Zentrum für Religion, Wirtschaft und Politik (nachfolgend ZRWP) einen Joint-Degree-Masterstudiengang in Religion – Wirtschaft – Politik (nachfolgend MA RWP) an.
 
-Profil
+<sup>2</sup> Diese Studienordnung gilt für alle Studierenden, die an der Universität Luzern im MA RWP eingeschrieben sind.
 
-Der MA RWP ist ein Gemeinschaftsprojekt der Universitäten Luzern, Zürich, Basel und Lausanne sowie des
-Collegium Helveticum. Er wird koordiniert vom ZRWP. Der MA RWP zielt auf eine akademische
-Qualifizierung im Schnittfeld von Religion, Wirtschaft und Politik im öffentlichen Leben. An ihm sind
-Religionswissenschaft, Theologie, Politikwissenschaft und Wirtschaftswissenschaften beteiligt.
-§3
+###### § 2 Verliehener Grad
 
-Trägerschaft
+<sup>1</sup> Die Trägerfakultäten verleihen gemeinsam den Titel «Master of Arts in Religion – Wirtschaft – Politik der Universitäten Basel, Luzern und Zürich».
 
-Die TF und die KSF sind gemeinsame Trägerinnen des MA RWP und arbeiten für diesen Studiengang mit
-dem ZRWP zusammen.
-§4
+# 2 Organe
 
-Verliehener Grad
+###### § 3 Studiengangsleitung
 
-Die Trägerfakultäten verleihen gemeinsam den Titel Master of Arts in Religion - Wirtschaft - Politik (Master
-of Arts in Religion - Economy - Politics).
-§5
+<sup>1</sup> Die Zusammensetzung, Aufgaben und Kompetenzen der Studiengangsleitung sind in der Kooperationsvereinbarung der Universitäten Basel, Luzern und Zürich über den Joint-Degree-Masterstudiengang (MA RWP) vom 9. April 2009 geregelt.
 
-Berechnung der Studienleistungen in Credits
+<sup>2</sup> Die KSF und die TF entsenden je ein Mitglied in die Studiengangsleitung. Beide haben gemeinsam nur eine Stimme.
 
-Die Studienleistungen werden gemäss dem European Credit Transfer System (ECTS) in Credits (Cr)
-berechnet.
+###### § 4 Fakultätsversammlung
 
-II. Organe
-§6
+<sup>1</sup> Die Fakultätsversammlungen der KSF und der TF können jeweils sie betreffende Wegleitungen zu dieser Studien- und Prüfungsordnung erlassen.
 
-Dekaninnen oder Dekane
+# 3 Zulassungs- und Studienvoraussetzungen
 
-Die Dekaninnen oder Dekane der beiden Trägerfakultäten sind für den Studienbetrieb verantwortlich und
-entscheiden im Regelungsbereich dieser Studien- und Prüfungsordnung über alle Angelegenheiten, soweit
+###### § 5 Zulassung
 
-nicht ein anderes Organ für zuständig erklärt wird.
-§7
+<sup>1</sup> Zum MA RWP wird nur zugelassen, wer mindestens über einen Bachelorabschluss oder einen äquivalenten Abschluss verfügt. Nicht zugelassen wird, wer in einer der in Absatz 2 genannten Studienrichtungen an einer anderen Fakultät des In- oder Auslandes wegen ungenügender Leistungen endgültig abgewiesen worden ist.
 
-Fakultätsversammlung
+<sup>2</sup> Zum Studiengang MA RWP wird zugelassen, wer über ein Bachelordiplom in den Studienrichtungen Religionswissenschaften, Theologie, Volkswirtschaftslehre, Betriebswirtschaftslehre oder Politikwissenschaft bzw. anderer Studiengänge verfügt, die mindestens 60 ECTS in einer der genannten Studienrichtungen umfassen.
 
-Die Fakultätsversammlungen der Trägerfakultäten können jeweils sie betreffende Wegleitungen zu dieser
-Studien- und Prüfungsordnung erlassen.
-§8
+<sup>3</sup> Von Inhaberinnen und Inhabern von Bachelordiplomen anderer Studienrichtungen kann vor der Zulassung der Erwerb zusätzlicher Kenntnisse und Fähigkeiten verlangt werden (Zulassung mit Bedingungen).
 
-Studienleitung
+<sup>4</sup> In allen Fällen kann der Abschluss des Masterstudiums vom Nachweis weiterer Kenntnisse und Fähigkeiten abhängig gemacht werden, die im absolvierten Bachelorstudium nicht erworben wurden (Zulassung mit Auflagen).
 
-1 Die Studienleitung des MA RWP besteht mindestens aus je einem ordentlichen Professor bzw. einer
+###### § 6 Studienbeginn
 
-ordentlichen Professorin der beiden Trägerfakultäten (wissenschaftliche Gesamtleitung), die von ihrer
-Fakultätsversammlung gewählt werden, sowie einem operativen Leiter oder einer operativen Leiterin, der
-oder die einstimmig von der wissenschaftlichen Gesamtleitung ernannt wird.
+<sup>1</sup> Der Studiengang kann jeweils zum Herbstsemester begonnen werden.
 
-2 Die Studienleitung entscheidet im Regelungsbereich der vorliegenden Studien- und Prüfungsordnung über
+# 4 Studienstruktur
 
-Anträge der Studierenden.
+###### § 7 Studiendauer und Umfang
 
-3 Der Studienleitung obliegt die Entscheidung in Zulassungsfragen sowie die Zuordnung von
+<sup>1</sup> Der Studiengang MA RWP umfasst 120 Credits und hat eine Regelstudiendauer von 4 Semestern. Bei Teilzeitstudierenden verlängert sich die Studiendauer entsprechend.
 
-Lehrveranstaltungen zu den Modulen. Sie bestimmt, welche zwei der drei Basismodule die
-Masterstudierenden zu absolvieren haben, und entscheidet über die Anrechnung von Vorleistungen sowie
-von extern erbrachten Studienleistungen.
+<sup>2</sup> Die Berechnung der Studienleistungen in Credits richtet sich nach dem European Credit Transfer and Accumulation System (ECTS).
 
-III. Zulassungs- und Studienvoraussetzungen
-§9
+###### § 8 Module
 
-Zulassung
+<sup>1</sup> Der MA RWP setzt sich aus folgenden Modulen zusammen:
 
-1 Zum MA RWP wird nur zugelassen, wer mindestens über einen Bachelorabschluss oder einen äquivalenten
+- a. Einführungsmodul,
+- b. Basismodule:
+  -  Religion,
+  -  Wirtschaft,
+  -  Politik,
+- c. Meisterkurs,
+- d. Vertiefungsmodule:
+  -  Wirtschaft und Religion,
+  -  Politik und Religion,
+  -  Öffentlichkeit und Religion,
+  -  Weltgesellschaft, Globalisierung,
+  -  Institutionen, Verbände, Religionsgemeinschaften,
+- e. Profilierungsbereich,
+- f. Masterabschluss (Forschungskolloquium, Masterarbeit und mündliche Verteidigung der Masterarbeit) im Umfang von 30 Credits.
 
-Abschluss verfügt. Nicht zugelassen wird, wer in einer der in Absatz 2 genannten Studienrichtungen an einer
-anderen Fakultät des In- oder Auslandes wegen ungenügender Leistungen endgültig abgewiesen worden ist.
+###### § 9 Modultypen
 
-2 Zum Studiengang MA RWP wird zugelassen, wer über ein Bachelordiplom in den Studienrichtungen
+<sup>1</sup> Pflichtmodule sind das Einführungsmodul, der Meisterkurs sowie das Abschlussmodul.
 
-Religionswissenschaft, Theologie, Volkswirtschaftslehre, Betriebswirtschaftslehre oder Politikwissenschaft
-bzw. anderer Studiengänge verfügt, die mindestens 60 ECTS in einer der genannten Studienrichtungen
-umfassen.
+<sup>2</sup> Wahlpflichtmodule sind die Basismodule (2 von 3) sowie die Vertiefungsmodule (4 von 5).
 
-3 Von Inhaberinnen und Inhabern von Bachelordiplomen anderer Studienrichtungen kann vor der Zulassung
+<sup>3</sup> Der Profilierungsbereich bildet einen Wahlbereich. Er umfasst das Erbringen von vier (4) Credits zur «Erweiterung der Sozialkompetenz».
 
-der Erwerb zusätzlicher Kenntnisse und Fähigkeiten verlangt werden (Zulassung mit Bedingungen).
+# 5 Studienleistungen
 
-4 In allen Fällen kann der Abschluss des Masterstudiums vom Nachweis weiterer Kenntnisse und
+###### § 10 Erwerb von Credits
 
-Fähigkeiten abhängig gemacht werden, die im absolvierten Bachelorstudium nicht erworben wurden
-(Zulassung mit Auflagen).
+<sup>1</sup> Für Leistungsnachweise, Prüfungen und Anzahl der Credits, die während des Studiums im Studiengang MA RWP erbracht werden, gelten die Bestimmungen der jeweiligen Institution, von der die Lehrveranstaltung angeboten wird.
 
-IV. Studienstruktur
-§ 10
+<sup>2</sup> Credits werden durch erfolgreich erbrachte Studienleistungen erworben.
 
-Studiendauer und Umfang
+<sup>3</sup> Die Studiengangsleitung entscheidet über die Anrechnung von auswärts erbrachten Studienleistungen sowie über deren Zuordnung zu den Modulen.
 
-Der Studiengang MA RWP umfasst 120 Credits und hat eine Regelstudiendauer von 4 Semestern.
-§ 11
+<sup>4</sup> Die im Rahmen des MA RWP an den Partnerfakultäten erbrachten Studienleistungen werden angerechnet.
 
-Module
+<sup>5</sup> Es sind nur Studienleistungen anrechenbar, deren Erwerb nicht mehr als zwölf Jahre zurückliegt.
 
-Der MA RWP setzt sich aus folgenden Modulen zusammen:
-a.
+###### § 11 Leistungsnachweise
 
-Grundlagenvorlesung;
+<sup>1</sup> Die Studierenden erhalten für erfolgreich erbrachte Studienleistungen einen Leistungsnachweis.
 
-b. Basismodule:
-–
+<sup>2</sup> Leistungsnachweise enthalten den Titel der Lehrveranstaltung sowie die Anzahl der erworbenen Credits und das Ergebnis einer allfälligen Prüfung oder schriftlichen Arbeit.
 
-Religion;
+###### § 12 Wiederholung
 
-–
+<sup>1</sup> Ein nicht bestandenes Pflichtmodul kann einmal wiederholt werden.
 
-Wirtschaft;
+<sup>2</sup> Bestandene Module können nicht wiederholt werden.
 
-–
+###### § 13 Bewertungen
 
-Politik;
+<sup>1</sup> Prüfungen und schriftliche Arbeiten werden mit Noten von 6 bis 1 in ganzen oder halben Noten bewertet.
 
-c.
+<sup>2</sup> Den einzelnen Noten entsprechen die folgenden Wertungen:
 
-Modul Methoden;
+| Note | Wertung |
+|---|---|
+| 6 | ausgezeichnet |
+| 5,5 | sehr gut |
+| 5 | gut |
+| 4,5 | befriedigend |
+| 4 | genügend |
+| 3 | ungenügend |
+| 2 | schwach |
+| 1 | sehr schwach |
 
-d. Thematische Module:
-–
+<sup>3</sup> Unbenotete Prüfungen werden mit den Prädikaten «bestanden» oder «nicht bestanden» bewertet.
 
-Individuum, Gemeinschaft, soziale Ordnung;
+# 6 Masterprüfungsverfahren und Studienabschluss
 
-–
+###### § 14 Masterprüfungsverfahren
 
-Institutionen, Verbände, Religionsgemeinschaften;
+<sup>1</sup> Das Masterverfahren des MA RWP wird – sofern nicht im Folgenden anders geregelt – von und nach den Bestimmungen der KSF durchgeführt.
 
-–
+<sup>2</sup> Der Masterabschluss besteht im erfolgreichen Bestehen des Moduls Masterabschluss.
 
-Staat, Ökonomie, Zivilgesellschaft;
+<sup>3</sup> Zulassungsbedingungen, Anmeldeverfahren und Abläufe sind in der Wegleitung zum Masterverfahren der KSF geregelt.
 
-–
+<sup>4</sup> Die Masterarbeit befasst sich mit einer Fragestellung aus dem Bereich von Religion und ihrer Wechselwirkung mit Wirtschaft und/oder Politik.
 
-Weltgesellschaft, Globalisierung;
+###### § 15 Studienabschluss und Zusammensetzung der Gesamtnote
 
-–
+<sup>1</sup> Den Masterstudiengang kann abschliessen, wer allfällige Auflagen erfüllt, alle erforderlichen Credits erworben und das Masterprüfungsverfahren bestanden hat.
 
-Öffentlichkeit, Repräsentation, Transformation;
+<sup>2</sup> Die Gesamtnote des Masterabschlusses berechnet sich wie folgt:
 
-e.
+- a. 4 benotete schriftliche Masterseminararbeiten (jeweils einfach gewichtet):
+- b. Masterarbeit (fünffach gewichtet):
+- c. Verteidigung der Masterarbeit (einfach gewichtet):
 
-Sozialkompetenz;
+<sup>3</sup> Sind extern erbrachte Studienleistungen anzurechnen, legt die Studiengangsleitung die Zusammensetzung der Gesamtnote fest.
 
-f.
+###### § 16 Diplom und Diplomzusatz
 
-Masterabschluss (Masterarbeit und Prüfungen).
+<sup>1</sup> Das Diplom bestätigt den erfolgreichen Abschluss des MA RWP. Es enthält die genaue Bezeichnung des Studiengangs sowie den erworbenen Grad und die Gesamtnote.
 
-§ 12
+<sup>2</sup> Das Diplom wird von der Dekanin oder dem Dekan beider Trägerfakultäten unterzeichnet.
 
-Grundstruktur
+<sup>3</sup> Mit dem Diplom erhält die Absolventin oder der Absolvent einen Diplomzusatz ausgestellt. Dieser enthält detaillierte Angaben zum absolvierten Studium, zur Fächerkombination und zu den in den Prüfungen und Arbeiten erzielten Einzelbewertungen.
 
-Die insgesamt 120 Credits sind wie folgt zu erwerben:
-–
+# 7 Schlussbestimmungen
 
-2 Cr durch die Grundlagenvorlesung;
+###### § 17 Gebühren
 
-–
+<sup>1</sup> Die Gebühren für Studien, Prüfungen, Diplome, Abschlusszeugnisse und Zertifikate richten sich nach der Schulgeldverordnung[^2].
 
-16 Cr durch Lehrveranstaltungen aus zwei der drei Basismodule sowie eine schriftliche Arbeit;
+###### § 18 Rechtsmittel
 
-–
+<sup>1</sup> Gegen Entscheide in Zusammenhang mit dieser Studien- und Prüfungsordnung kann nach den Bestimmungen des Universitätsgesetzes[^3] und des Gesetzes über die Verwaltungsrechtspflege[^4] beim Bildungs- und Kulturdepartement Verwaltungsbeschwerde geführt werden.
 
-4 Cr im Modul Methoden;
+<sup>2</sup> Die Beschwerdefrist beträgt 30 Tage.
 
-–
+###### § 19 Aufhebung bisherigen Rechts
 
-14 Cr durch Lehrveranstaltungen aus vier verschiedenen thematischen Modulen;
+<sup>1</sup> Diese Studien- und Prüfungsordnung ersetzt die bisherige Studien- und Prüfungsordnung für den Masterstudiengang Religion – Wirtschaft – Politik vom 25. Juni 2008[^5].
 
-–
+###### § 20 Inkrafttreten
 
-16 Cr durch vier Masterseminare aus vier verschiedenen thematischen Modulen;
+<sup>1</sup> Die Studien- und Prüfungsordnung tritt am 1. September 2009 in Kraft. Sie ist zu veröffentlichen.
 
-–
+G 2009 229
 
-mindestens 9 Cr durch die Abfassung von drei Masterseminararbeiten;
+# Änderungstabelle - nach Paragraf
 
-–
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 24.06.2009 | 01.09.2009 | Erstfassung | G 2009 229 |
 
-4 Cr durch ein Forschungsseminar;
+# Änderungstabelle - nach Beschlussdatum
 
-–
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 24.06.2009 | 01.09.2009 | Erlass | Erstfassung | G 2009 229 |
 
-6 Cr Freie Studienleistungen;
-
-–
-
-4 Cr in Sozialkompetenz;
-
-–
-
-30 Cr durch die Masterarbeit;
-
-–
-
-15 Cr durch die Masterprüfungen.
-
-V. Studienleistungen
-§ 13
-
-Erwerb von Credits
-
-1 Für Leistungsnachweise, Prüfungen und Anzahl der Credits, die während des Studiums im Studiengang
-
-MA RWP erbracht werden, gelten die Bestimmungen der jeweiligen Institution, von der die
-Lehrveranstaltung angeboten wird.
-
-2 Credits werden durch erfolgreich erbrachte Studienleistungen erworben.
-
-3 Die Studienleitung entscheidet über die Anrechnung von auswärts erbrachten Studienleistungen.
-
-4 Es sind nur Studienleistungen für den jeweiligen Abschluss anrechenbar, deren Erwerb nicht mehr als
-
-zwölf Jahre zurückliegt.
-§ 14
-
-Leistungsnachweise
-
-1 Die Studierenden erhalten für erfolgreich erbrachte Studienleistungen einen Leistungsnachweis.
-
-2 Leistungsnachweise enthalten den Titel der Lehrveranstaltung sowie die Anzahl der erworbenen Credits
-
-und das Ergebnis einer allfälligen Prüfung oder schriftlichen Arbeit.
-§ 15
-
-Bewertungen
-
-1 Prüfungen und schriftliche Arbeiten werden mit Noten von 6 bis 1 in ganzen oder halben Noten bewertet.
-
-2 Den einzelnen Noten entsprechen die folgenden Wertungen:
-
-a.
-
-6 sehr gut;
-
-b. 5 gut;
-c.
-
-4 genügend;
-
-d. 3 ungenügend;
-e.
-
-2 schwach;
-
-f.
-
-1 sehr schwach.
-
-3 Unbenotete Prüfungen werden mit den Prädikaten «bestanden» oder «nicht bestanden» bewertet.
-
-VI. Masterprüfungsverfahren und Studienabschluss
-§ 16
-
-Masterprüfungsverfahren
-
-1 Das Masterverfahren des MA RWP wird von und nach den Bestimmungen der KSF durchgeführt.
-
-2 Das Masterverfahren besteht aus einer schriftlichen Masterarbeit, der mündlichen Masterprüfung und der
-
-schriftlichen Masterprüfung. Die einzelnen Bestandteile des Verfahrens können nicht getrennt, sondern nur
-innerhalb eines Prüfungszeitraumes absolviert werden.
-
-3 Zulassungsbedingungen, Anmeldeverfahren, Abläufe und die detaillierten Prüfungsleistungen sind in einer
-
-Wegleitung zum Masterprüfungsverfahren geregelt.
-
-4 Die Masterarbeit befasst sich mit einer Fragestellung aus dem Bereich von Religion und ihrer
-
-Wechselwirkung mit Wirtschaft und/oder Politik.
-
-5 Die Themen der Prüfungen sollen eine hinreichende historische und systematische Bandbreite abdecken
-
-und dürfen weder untereinander noch mit dem Thema der Masterarbeit übereinstimmen.
-§ 17
-
-Voraussetzung und Zusammensetzung der Gesamtnote
-
-1 Den Masterstudiengang kann abschliessen, wer alle erforderlichen Credits erworben und das
-
-Masterprüfungsverfahren bestanden hat.
-
-2 Die Gesamtnote des Masterabschlusses berechnet sich wie folgt:
-
-a.
-
-4 benotete schriftliche Arbeiten (jeweils einfach gewichtet): 4⁄20;
-
-b. Masterarbeit (zehnfach gewichtet): 10⁄20;
-c.
-
-Masterprüfungen (sechsfach gewichtet): 6⁄20.
-
-3 Sind extern erbrachte Studienleistungen anzurechnen, legt die Studienleitung die Zusammensetzung der
-
-Gesamtnote fest.
-§ 18
-
-Diplom und Diplomzusatz
-
-1 Das Diplom bestätigt den erfolgreichen Abschluss des MA RWP. Es enthält die genaue Bezeichnung des
-
-Studiengangs sowie den erworbenen Grad, die Gesamtnote und das entsprechende Prädikat.
-
-2 Das Diplom wird vom Dekan oder von der Dekanin beider Trägerfakultäten unterzeichnet.
-
-3 Mit dem Diplom erhält die Absolventin oder der Absolvent einen Diplomzusatz ausgestellt. Dieser enthält
-
-detaillierte Angaben zum absolvierten Studium, zur Fächerkombination und zu den in den Prüfungen und
-Arbeiten erzielten Einzelbewertungen.
-§ 19
-
-Prädikate
-
-Bei einem Durchschnitt von 5,75–6,00: summa cum laude
-Bei einem Durchschnitt von 5,25–5,74: insigni cum laude
-Bei einem Durchschnitt von 4,75–5,24: magna cum laude
-Bei einem Durchschnitt von 4,25–4,74: cum laude
-Bei einem Durchschnitt von 4,00–4,24: rite
-
-VII. Schlussbestimmungen
-§ 20
-
-Gebühren
-
-Die Gebühren für Studien, Prüfungen, Diplome, Abschlusszeugnisse und Zertifikate richten sich nach der
-Schulgeldverordnung 2 .
-§ 21
-
-Rechtsmittel
-
-1 Gegen Entscheide in Zusammenhang mit dieser Studien- und Prüfungsordnung kann nach den
-
-Bestimmungen des Universitätsgesetzes 3 und des Gesetzes über die Verwaltungsrechtspflege 4 beim
-Bildungs- und Kulturdepartement Verwaltungsbeschwerde geführt werden.
-
-2 Die Beschwerdefrist beträgt 30 Tage. 5
-
-§ 22
-
-Inkrafttreten
-
-Die Studien- und Prüfungsordnung tritt am 1. September 2008 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 25. Juni 2008
-
-Im Namen des Universitätsrates
-Der Präsident: Dr. Anton Schwingruber
-
-Der Rektor: Prof. Dr. Rudolf Stichweh
-
-* G 2008 306
-1 SRL Nr. 539
-2 SRL Nr. 544
-3 SRL Nr. 539
-4 SRL Nr. 40
-5 Fassung gemäss Änderung vom 29. April 2009, in Kraft seit dem 1. Januar 2009 (G 2009 154).
-
-Tabelle der Änderungen der Studien- und Prüfungsordnung für den Masterstudiengang Religion –
-Wirtschaft – Politik vom 25. Juni 2008 (G 2008 306)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-
-Änderung
-
-29. 4. 09
-
-—
-
-G 2009 154
-
-§ 21
-
-geändert
-
-1
+[^1]: SRL Nr. 539
+[^2]: SRL Nr. 544
+[^3]: SRL Nr. 539
+[^4]: SRL Nr. 40
+[^5]: G 2008 306 (SRL Nr. 542h)
