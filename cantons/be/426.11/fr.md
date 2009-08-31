@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.11"
 title: "Naturschutzgesetz"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/117422/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/117426/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21359"
 format: "pdf"
 ---
@@ -667,9 +667,8 @@ la décision de mise sous protection; [Teneur du 10. 4. 2008]
 
 b
 
-les organisations privées dotées de la personnalité morale à la condition qu'elles existent depuis
-cinq ans au moins et que la sauvegarde d'impératifs relevant de la protection de la nature compte
-au nombre de leurs tâches statutaires principales;
+les organisations privées visées aux articles 35a et 35c, alinéa 3 de la loi du 9 juin 1985 sur les
+constructions (LC) [RSB 721.0]; [Teneur du 28. 1. 2009]
 
 c
 
@@ -704,7 +703,6 @@ fondamentale en matière de construction.
 2 La procédure relative à une modification minime de plans d'affectation s'applique par analogie à de
 
 minimes modifications de la décision de mise sous protection.
-
 3 Le préfet ou la préfète statue sur les dérogations aux décisions de mise sous protection. Les
 
 prescriptions sur la procédure d'octroi du permis de construire s'appliquent par analogie à cette procédure.
@@ -768,6 +766,7 @@ Décisions de l'autorité cantonale de surveillance
 
 l'économie publique lui impartit un délai convenable pour qu'elle prenne les mesures nécessaires, sous
 commination d'exécution par substitution.
+
 2 Lorsque les mesures nécessaires ne sont pas prises durant le délai fixé ou ne sont pas exécutées
 
 conformément aux prescriptions, la Direction de l'économie publique les fait exécuter aux frais de la
@@ -830,7 +829,6 @@ biotopes et pour les mesures de compensation écologique d'importance locale.
 
 Art. 53
 Dédommagements et indemnités
-
 1 Un dédommagement équitable est convenu en compensation des charges imposées à l'exploitation
 
 ainsi que des mesures prises en matière d'entretien, d'aménagement et de plantation. Il n'excédera pas le
@@ -901,8 +899,8 @@ Prescription
 2 La prescription absolue survient après six ans.
 
 Art. 59
-
 Dispositions diverses
+
 1 Lorsque l'acte punissable a été commis dans l'entreprise commerciale d'une personne morale ou d'une
 
 société en nom collectif ou en commandite, celle-ci répond solidairement de l'amende, du gain à restituer,
@@ -917,18 +915,12 @@ Compétence et procédure [Teneur du 10. 4. 2008]
 recours devant la Direction de l’économie publique.
 2 Au surplus, les dispositions de la loi sur la procédure et la juridiction administratives sont applicables.
 
-Art. 61 [Teneur du 10. 4. 2008]
+Art. 61 [Teneur du 28. 1. 2009]
 Qualité pour recourir des communes et des organisations [Teneur du 10. 4. 2008]
-1 Les autorités communales compétentes de même que les organisations privées dotées de la
-
-personnalité juridique, à la condition qu’elles existent depuis cinq ans au moins et que la sauvegarde
-d’impératifs relevant de la protection de la nature compte au nombre de leurs tâches statutaires principales
-et permanentes, ont qualité pour recourir contre les décisions touchant des mesures provisoires, des
-autorisations, des dérogations, la saisie, le rétablissement de l’état conforme à la loi et la réparation du
-dommage.
-2 Le service compétent de la Direction de l’économie publique tient une liste des organisations ayant
-
-qualité pour recourir qu’il communique aux communes et aux préfectures.
+Ont également qualité pour recourir contre les décisions concernant des mesures provisoires, des
+autorisations, des dérogations, la saisie, le rétablissement de l’état conforme à la loi ou la réparation du
+dommage les autorités communales compétentes et les organisations privées visées à l’article 40a LC
+[RSB 721.0] .
 6. Exécution
 Art. 62
 Le Conseil-exécutif édicte les prescriptions d'exécution nécessaires.
@@ -956,13 +948,13 @@ dispositions de la présente loi lors de la prochaine révision complète du pla
 2 L'article 146 de la loi sur les constructions [RSB 721.0] s'applique par analogie à la procédure.
 
 Berne, 15 septembre 1992
-
 Au nom du Grand Conseil,
 la présidente: Zbinden
 le vice-chancelier: Krähenbühl
 ACE no 3993 du 17 novembre 1993:
 entrée en vigueur le 1er janvier 1994
 Appendice
+
 15.9.1992 L
 BL 1993/6; en vigueur dès le 1. 1. 1994
 Modifications
@@ -982,3 +974,5 @@ ROB 02–68 (art. 36); L sur la chasse et la protection de la faune sauvage (LCh
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+28.1.2009 L
+ROB 09–64 (II.); L sur les constructions (LC); en vigueur dès le 1. 9. 2009
