@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "313.110"
 title: "Kantonale Verordnung zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/82594/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/82596/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16749"
 format: "pdf-layout"
 ---
@@ -205,7 +205,7 @@ Die Erhebung von Gebühren und Entschädigungen richtet sich nach der kantonalen
 
 Wer einem Feuer- oder Feuerwerksverbot nach § 14a zuwiderhandelt, wird mit Haft oder Busse bestraft, sofern nicht ein mit einer höheren Strafe bedrohter Straftatbestand des Bundesrechts erfüllt ist.
 
-###### § 24 Strafverfahren
+###### § 24[^18] Strafverfahren
 
 <sup>1</sup> Die Angehörigen des zuständigen Amtes verfügen bei begründetem Verdacht der Widerhandlung gegen die Waldgesetzgebung über folgende polizeilichen Befugnisse:
 
@@ -213,7 +213,7 @@ Wer einem Feuer- oder Feuerwerksverbot nach § 14a zuwiderhandelt, wird mit Haft
 - b) Sicherstellung von widerrechtlich gebrauchten Werkzeugen sowie widerrechtlich gefällten Bäumen;
 - c) Kontrolle von Fahrzeugen und Behältnissen.
 
-<sup>2</sup> Sie zeigen Widerhandlungen gegen die Waldgesetzgebung bei der zuständigen Strafverfolgungsbehörde an.
+<sup>2</sup> Sie zeigen Widerhandlungen gegen die Waldgesetzgebung bei der zuständigen Strafverfolgungsbehörde an, sofern nicht das Ordnungsbussenverfahren zur Anwendung gelangt.
 
 <sup>3</sup> Strafentscheide, die Widerhandlungen gegen die Waldgesetzgebung betreffen, sind dem zuständigen Amt zuzustellen.
 
@@ -225,12 +225,12 @@ Die beim Inkrafttreten dieser Verordnung hängigen Verfahren werden von den nach
 
 Es werden aufgehoben:
 
-- a) die Kantonale Vollzugsverordnung zum Bundesgesetz betreffend die Oberaufsicht über die Forstpolizei vom 14. April 1967;[^18]
-- b) die Verordnung zum Bundesgesetz über Investitionskredite für die Forstwirtschaft im Berggebiet und zu den Artikeln 35 bis 40 des Bundesgesetzes über den Wald vom 27. September 1994.[^19]
+- a) die Kantonale Vollzugsverordnung zum Bundesgesetz betreffend die Oberaufsicht über die Forstpolizei vom 14. April 1967;[^19]
+- b) die Verordnung zum Bundesgesetz über Investitionskredite für die Forstwirtschaft im Berggebiet und zu den Artikeln 35 bis 40 des Bundesgesetzes über den Wald vom 27. September 1994.[^20]
 
 ###### § 27 Änderung bisherigen Rechts
 
-- a) Die Kantonale Jagd- und Wildschutzverordnung vom 20. Dezember 1989[^20] wird wie folgt geändert:
+- a) Die Kantonale Jagd- und Wildschutzverordnung vom 20. Dezember 1989[^21] wird wie folgt geändert:
 
 § 4 Abs. 1 und 2
 
@@ -249,7 +249,7 @@ Es werden aufgehoben:
 
 <sup>2</sup> Der Regierungsrat setzt die Gebühren für die Jagdpatente nach Abs. 1 fest. Sie haben mittelfristig den Aufwand für die Jagd und Wildhut zu decken.
 
-- b) Die Verordnung über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege vom 9. September 1974[^21] wird wie folgt geändert:
+- b) Die Verordnung über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege vom 9. September 1974[^22] wird wie folgt geändert:
 
 § 1 Abs. 2 (neu)
 
@@ -263,11 +263,11 @@ Es werden aufgehoben:
 
 <sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten[^22] in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten[^23] in die Gesetzsammlung aufgenommen.
 
 <sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
-[^1]: GS 19-329 mit Änderungen vom 16. Oktober 2002 (GesundheitsV, GS 20-379) und vom 14. November 2004 (GS 20-604), vom 28. März 2007 (Umsetzung NFA, GS 115d) und vom 19. September 2007 (PBG, GS 21-146h).
+[^1]: GS 19-329 mit Änderungen vom 16. Oktober 2002 (GesundheitsV, GS 20-379) und vom 14. November 2004 (GS 20-604), vom 28. März 2007 (Umsetzung NFA, GS 115d), vom 19. September 2007 (PBG, GS 21-146h) und vom 18. Februar 2009 (KOBV, GS 22-60c).
 [^2]: SR 921.0 (WaV: SR 921.1).
 [^3]: SRSZ 100.000.
 [^4]: SRSZ 210.100.
@@ -284,8 +284,9 @@ Es werden aufgehoben:
 [^15]: Fassung vom 14. November 2004 (Bisherige Abs. 2 und 3 aufgehoben).
 [^16]: SRSZ 173.111.
 [^17]: Neu eingefügt am 14. November 2004.
-[^18]: GS 15-399.
-[^19]: GS 18-357.
-[^20]: SRSZ 761.110.
-[^21]: SRSZ 782.120.
-[^22]: Am 1. Januar 1999 (Abl 1999 8) in Kraft getreten; Änderungen vom 16. Oktober 2002 am 1. Januar 2004 (Abl 2003 1514), vom 14. November 2004 am 1. Januar 2005 (Abl 2005 147), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398) und vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314).
+[^18]: Abs. 2 in der Fassung vom 18. Februar 2009.
+[^19]: GS 15-399.
+[^20]: GS 18-357.
+[^21]: SRSZ 761.110.
+[^22]: SRSZ 782.120.
+[^23]: Am 1. Januar 1999 (Abl 1999 8) in Kraft getreten; Änderungen vom 16. Oktober 2002 am 1. Januar 2004 (Abl 2003 1514), vom 14. November 2004 am 1. Januar 2005 (Abl 2005 147), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) und vom 18. Februar 2009 am 1. September 2009 (Abl 2009 1986).
