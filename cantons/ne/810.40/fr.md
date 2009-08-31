@@ -1,167 +1,307 @@
 ---
 jurisdiction: "NE"
 number: "810.40"
-title: "Arrêté concernant l'institution d'un office cantonal de conciliation en matière de conflits de travail"
+title: "Règlement concernant l'office cantonal de conciliation en matière de conflits collectifs du travail"
 lang: "fr"
-version: "1990-02-21"
-source: "https://www.lexfind.ch/tolv/57055/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/57057/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10799"
 format: "pdf"
 ---
 
 810.40
-21
-février
-1990
+31
+août
+2009
 
-Arrêté
-concernant l'institution d'un office cantonal
-de conciliation en matière de conflits de travail
+Règlement
+concernant l'office cantonal de conciliation
+en matière de conflits collectifs du travail
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu les articles 30 à 35 de la loi fédérale sur le travail dans les fabriques, du 18
-juin 19141);
-sur la proposition du conseiller d'Etat, chef du département de l'Economie
-publique,
+vu les articles 30, 31, 33, 34 et 35 de la loi fédérale sur le travail dans les
+fabriques, du 18 juin 19141);
+vu l'article 9 de la loi cantonale sur l'emploi et l'assurance-chômage (LEmpl),
+du 25 mai 20042);
+sur la proposition du conseiller d'Etat, chef du Département de l'économie,
 arrête:
 
 CHAPITRE PREMIER
 Dispositions générales
-Article premier En vue de régler les différends d'ordre collectif entre
-employeurs et travailleurs, il est institué un office cantonal permanent de
-conciliation (dénommé ci-après: l'office de conciliation).
-Art. 2 1Sont considérés comme différends d'ordre collectif, dans le sens du
-présent arrêté, les différends entre un employeur et au moins cinq de ses
-travailleurs concernant les conditions de travail, ainsi que l'élaboration,
-l'application et l'interprétation de la convention collective de travail.
+But
+
+Article premier Le présent règlement institue un office cantonal de
+conciliation en matière de conflits collectifs de travail (ci-après: office de
+conciliation) et en fixe les compétences, l'organisation et le fonctionnement.
+
+Compétence
+
+Art. 2 1L'office de conciliation a pour mission de prévenir et de régler les
+conflits collectifs de travail (conciliation) et de statuer sur ces conflits, à
+condition qu’il ait été investi de ce pouvoir par les parties (arbitrage).
 2
 
-Les différends d'ordre collectif en rapport avec les conditions de travail qui,
-par leur nature, constituent des contestations de droit civil peuvent toutefois
-être soumis à l'office de conciliation, si les deux parties intéressées le
-demandent.
-Art. 3 1Dans les professions où employeurs et travailleurs ont créé, en vue du
-règlement de conflits collectifs, leurs propres organes de conciliation, c'est à
-ces derniers qu'incombe la tâche d'intervenir en lieu et place de l'office de
-conciliation.
-2
+Sont considérés comme conflits d'ordre collectif les différends entre un ou
+plusieurs employeurs ou leurs associations d’une part et les syndicats ou des
+groupes de travailleurs d’autre part concernant les conditions de travail, les
+licenciements collectifs, l'élaboration, l'application et l'interprétation d'une
+convention collective de travail.
 
-Les organisations et les professions ont l'obligation de donner connaissance
-au Conseil d'Etat de la création de tels organes et des prescriptions adaptées
-pour leur fonctionnement.
 3
 
-Les organes privés de conciliation ont l'obligation d'informer l'office de
-conciliation des litiges collectifs qui leur sont soumis et des solutions
-intervenues. Ils lui communiquent les décisions prises à cet égard.
-Art. 4 1L'office de conciliation intervient à la demande des personnes,
-organisations, groupements professionnels ou autorités intéressés.
-RLN XIV 437
+Le Département de l’économie (ci-après: le département) peut, dans le même
+domaine d’activité, charger l’office de conciliation d’autres tâches.
+
+Exceptions
+a) organes privés
+de conciliation
+ou d'arbitrage
+
+Art. 3 L'office de conciliation n'est pas compétent lorsqu’une partie établit
+qu'un organe de conciliation ou d’arbitrage est déjà institué entre les parties et
+qu'il est constitué et agit en temps opportun.
+
+b) droit public
+
+Art. 4 Le présent règlement n'est pas applicable lorsque les rapports de
+travail relèvent du droit public.
+
+c) conflit
+extracantonal
+
+Art. 5 En cas de conflit collectif de travail dépassant les limites du canton,
+l'office de conciliation informera le Secrétariat d’Etat à l’économie, en vertu de
+
+o
+
+FO 2009 N 35
 1)
 RS 821.41
+2)
+RSN 813.10
 
 1
 
 810.40
-2
+la loi fédérale concernant l'Office fédéral de conciliation en matière de conflits
+collectifs du travail, du 12 février 19493).
+d) compétence
+fédérale
 
-Il intervient d'office s'il s'agit d'un différend d'ordre collectif entrant dans ses
-attributions et dont les parties tardent à l'informer.
-Art. 5 Si le conflit s'étend au-delà des limites du canton, les intéressés qui y
-sont domiciliés doivent en aviser immédiatement l'office de conciliation ou le
-Conseil d'Etat.
-Art. 6 Le présent arrêté n'est pas applicable lorsque les rapports de travail
-relèvent du droit public.
+Art. 6 L'office de conciliation n'est pas compétent lorsque le conflit est du
+ressort d'un organe de conciliation ou d’arbitrage institué par la législation
+fédérale.
+
+e) loi sur la
+participation
+
+Art. 7 L'office de conciliation n'est pas compétent pour trancher les litiges
+découlant de la loi fédérale sur l'information et la consultation des travailleurs
+dans les entreprises, du 17 décembre 19934).
 
 CHAPITRE 2
-Attributions de l'office de conciliation
-Art. 7
+Organisation et composition de l’office de conciliation
+Compétences de
+l'office de
+conciliation
 
-1
-
-L'office de conciliation s'efforce de concilier les parties.
-
+Art. 8 1L'office de conciliation s'efforce de concilier les parties. Il peut, d'office
+ou sur demande, formuler des propositions d'arrangement.
 2
-
-S'il n'y parvient pas, il peut, d'office ou sur demande, formuler des
-propositions d'arrangement.
-3
 
 Avec l'accord des parties, il peut aussi rendre une sentence arbitrale
 obligatoire pour elles.
-Art. 8 L'office de conciliation réunit les actes de la procédure, les décisions
-sur les conflits collectifs et adresse au Conseil d'Etat un rapport sur la solution
-intervenue dans chaque cas, ainsi que sur son activité pendant l'année.
+Rapports
 
-CHAPITRE 3
-Organisation
-Art. 9 L'office de conciliation est composé de cinq membres permanents: un
-président, deux vice-présidents et deux autres membres dont l'un ou l'autre
-fonctionne comme secrétaire, ainsi que d'assesseurs employeurs et
-travailleurs, en nombre égal.
-Art. 10 Les membres permanents sont nommés au début de chaque période
-administrative par le Conseil d'Etat qui nomme également trois à cinq
-membres suppléants.
-Art. 11 Le président de l'office de conciliation, sur proposition des parties, du
-groupement professionnel intéressé ou des associations d'employeurs et
-travailleurs, nomme dans chaque cas deux, quatre ou six assesseurs pris en
-nombre égal chez les employeurs et les travailleurs.
-Art. 12 1Peuvent être nommés membres de l'office de conciliation les
-citoyens suisses habitant le canton et jouissant de leurs droits civiques, ainsi
-que les ressortissants étrangers au bénéfice d'un permis d'établissement.
+Art. 9 L'office de conciliation adresse au département un rapport sur la
+solution intervenue dans chaque cas, ainsi que sur son activité pendant
+l'année.
+
+Composition
+a) membres
+permanents
+
+Art. 10 1L'office de conciliation est composé de cinq membres permanents:
+un président, un vice-président et trois membres.
 2
 
-Les fonctions de membres assesseurs sont obligatoires.
+Les membres permanents sont nommés au début de chaque période
+administrative par le Conseil d'État.
+b) assesseurs
+
+Art. 11 Le président de l'office de conciliation, sur proposition des parties, du
+groupement professionnel intéressé ou des associations d'employeurs et
+travailleurs, nomme dans les cas prévus par le présent règlement, deux ou
+quatre assesseurs pris en nombre égal chez les employeurs et les travailleurs.
+
+c) suppléants
+
+Art. 12 En cas de récusation, le président, respectivement le vice-président,
+peut nommer un ou plusieurs suppléants.
+
+Fonctionnement
 
 Art. 13 Les membres de l'office de conciliation participent à son activité selon
 les règles suivantes:
-
-2
-
-810.40
-a) dans les conflits qui intéressent de cinq à dix travailleurs: deux membres
-permanents, dans la règle, le président et le secrétaire;
+a) dans les conflits qui intéressent jusqu’à dix travailleurs: trois membres
+permanents, soit le président ou le vice-président et deux membres;
 b) lorsque plus de dix travailleurs sont intéressés: les membres permanents,
 deux assesseurs employeurs et deux assesseurs travailleurs; dans les cas
-importants, à la demande des intéressés le nombre des assesseurs peut
-être augmenté;
+importants, à la demande des intéressés, des assesseurs non permanents
+peuvent être désignés;
 c) en matière de conciliation, le président peut, selon l'opportunité, réduire
 l'effectif de l'office de conciliation qui doit cependant comporter au minimum
-deux membres permanents; avec l'accord des parties, il en va de même en
-matière d'arbitrage et de propositions d'arrangement.
+3)
+4)
 
-CHAPITRE 4
+2
+
+RS 821.42
+RS 822.14
+
+810.40
+trois membres permanents; avec l'accord des parties, il en va de même en
+matière d'arbitrage et de propositions d'arrangement.
+Éligibilité
+
+Art. 14 1Peuvent être nommés membres de l'office de conciliation les
+citoyens suisses et les ressortissants étrangers au bénéfice d'un permis
+d'établissement, habitant le canton, jouissant de leurs droits civiques et ne
+faisant pas l’objet d’une condamnation pénale incompatible avec leurs
+charges. En outre un des membres permanents doit être titulaire du brevet
+d’avocat ou de notaire.
+2
+
+Les membres de l'office de conciliation sont rééligibles au terme de la période
+administrative. Ils quittent leurs fonctions à la fin de l’année au cours de
+laquelle ils atteignent l’âge de 65 ans révolus ou lorsque les conditions
+prescrites à l’alinéa précédent ne sont plus remplies.
+Assermentation
+
+Art. 15 Les membres permanents de l’office de conciliation sont assermentés
+par le Conseil d’Etat. Les membres assesseurs et les membres suppléants le
+sont par le président de l’office de conciliation. Les articles 43 de la loi
+d’organisation du Grand Conseil (OGC), du 22 mars 19935), et 4a de la loi
+d’organisation judiciaire neuchâteloise (OJN), du 27 juin 19796), s’appliquent
+par analogie.
+
+Indemnisation
+
+Art. 16 Le département fixe les indemnités à payer par l’Etat aux membres de
+l’office de conciliation.
+
+Secrétariat
+
+Art. 17 1Le secrétariat de l'office de conciliation est assuré par le secrétariat
+général du département. En particulier, un membre dudit secrétariat assume
+les tâches administratives lors des séances de l’office de conciliation et en vue
+de la préparation de celles-ci.
+2
+
+En outre, le secrétariat réunit et met à la disposition de l’office de conciliation
+tous renseignements et documentations nécessaires à sa tâche.
+
+Locaux
+
+Art. 18 1Le département met à disposition de l’office de conciliation les locaux
+nécessaires.
+2
+
+Lorsqu’elles en sont requises, les communes mettent à disposition de l’office
+de conciliation les locaux nécessaires.
+
+CHAPITRE 3
 Procédure
 Section 1: Conciliation
-Art. 14 Les parties intéressées ou leurs associations sont tenues de porter à
-la connaissance de l'office de conciliation, dans le mois qui suit l'échec des
-pourparlers, les conflits collectifs au sujet desquels aucune entente n'a pu
-intervenir.
-Art. 15 1Le président fixe aux intéressés un délai pour proposer des
-assesseurs. Puis il convoque ces derniers, les parties et, le cas échéant, les
-associations intéressées.
-2
+Saisine
 
-Il est compétent pour se prononcer sur toute demande de récusation.
+Art. 19 1L'office de conciliation, respectivement son secrétariat, doit être avisé
+sans délai de tout conflit déclaré ou imminent. Cette obligation incombe à
+quiconque est concerné par un conflit collectif de travail. L’office de conciliation
+peut également intervenir à la demande du département ou encore d’office. Le
+cas échéant, l’office de conciliation peut fixer un délai aux parties pour prendre
+position.
 
-Art. 16 1L'instruction doit être aussi simple et rapide que la nature du conflit le
-permet.
-2
+5)
+6)
 
-L'office de conciliation peut notamment entendre des témoins et des experts,
-leur demander des rapports, procéder à des visions locales, se faire
-renseigner sur les listes de salaires, les amendes et le contrôle de la durée du
-travail.
+RSN 151.10
+RSN 161.1
+
 3
 
-Toutes les personnes citées sont tenues, sous peine d'amende jusqu'à 300
-francs infligée par l'office de conciliation, de comparaître, de prendre part aux
-débats et de fournir tous renseignements.
-Art. 17 Si l'accord s'établit, son contenu est consigné dans un procès-verbal
-signé par l'office de conciliation et par les parties.
+810.40
+2
+
+La saisine s’opère par une requête écrite et motivée de l’une des parties
+intéressée à un conflit collectif ou de leurs associations. La requête contient
+des conclusions.
+
+3
+
+Le président peut, seul dans un premier temps, tenter d’obtenir un accord
+entre les parties. A cet effet, il les convoque à un entretien informel. En cas
+d’accord, un procès-verbal est signé par les parties et le président. En cas
+d’échec, les parties sont convoquées devant l’office de conciliation.
+
+Prise de position
+
+Art. 20 Lorsque l’office de conciliation est saisi d’une requête, le président en
+communique le contenu à l’autre partie, en lui impartissant un bref délai pour
+se déterminer.
+
+Convocation
+
+Art. 21 Le président convoque les membres appelés à siéger, les parties et,
+le cas échéant, les associations intéressées, au plus tôt à l’échéance du délai
+mentionné à l’article précédent.
+
+Récusation
+
+Art. 22
+civile7).
+
+1
+
+Les motifs de récusation sont ceux prévus par le code de procédure
+
+2
+
+Le président statue sur les récusations des membres. S'il est lui-même
+récusé, les dispositions du code de procédure civile sur la récusation des juges
+sont applicables. Il est remplacé par le vice-président.
+
+Instruction
+
+Art. 23 1L’office de conciliation entend les parties ensemble. Chacune d’elle
+dispose de deux tours de paroles.
+2
+
+Il peut procéder à toutes mesures d'instruction utiles. Au besoin, une nouvelle
+séance est fixée, à brève échéance. En tous les cas, l’instruction doit être
+simple et rapide.
+
+3
+
+La conciliation est tentée une fois l’instruction menée. Au préalable, l’office de
+conciliation peut se retirer pour délibérer, après avoir entendu les parties. Ses
+décisions sont prises à huis clos, à la majorité des voix.
+
+En cas d'accord
+
+Art. 24 Si un accord intervient, son contenu est consigné dans un procèsverbal signé par l'office de conciliation et par les parties.
+
+En cas de
+désaccord
+
+Art. 25 A défaut d’accord, l’office de conciliation peut adresser aux parties
+une proposition pour tenter de mettre fin au litige en leur fixant un délai pour se
+prononcer.
 
 Section 2: Arbitrage
-Art. 18 1Si l'accord ne peut s'établir, l'office de conciliation propose aux
+Saisine
+
+Art. 26 1Si l'accord ne peut s'établir, l'office de conciliation propose aux
 parties de trancher leur différend par une sentence arbitrale obligatoire.
 2
 
@@ -170,7 +310,11 @@ constatant qu'elles se soumettent à l'arbitrage de l'office, spécifiant les
 questions qui les divisent et, s'il y a lieu, les noms, qualités et domiciles des
 mandataires qu'elles choisissent pour les représenter.
 
-3
+7)
+
+4
+
+RSN 251.1
 
 810.40
 3
@@ -178,74 +322,167 @@ mandataires qu'elles choisissent pour les représenter.
 Sinon, il est dressé un procès-verbal constatant que l'arbitrage a été refusé
 par les parties ou par l'une d'elles. Les parties sont de même invitées à signer
 ce procès-verbal avec l'office.
-Art. 19 Malgré leur refus de soumettre leur différend à un arbitrage, les
-parties peuvent toujours recourir ultérieurement à cet arbitrage par une
-déclaration écrite transmise au président de l'office.
-Art. 20 L'office de conciliation doit se réunir d'urgence pour examiner les
-questions et réclamations qui font l'objet de l'arbitrage. Il peut, selon la nature
-du litige, fixer aux parties un délai pour présenter un exposé succinct de leurs
-motifs et pour produire à l'appui tous actes, documents et pièces quelconques.
-Il peut aussi décider que les parties seront entendues contradictoirement,
-recueillir tous témoignages et procéder à toutes enquêtes et expertises
-nécessaires à la vérification des faits et circonstances du litige. Il n'est,
-d'ailleurs, assujetti à aucune forme de procédure; celle-ci doit être aussi rapide
-que possible. Il ne peut toutefois siéger et délibérer que si tous ses membres
-sont présents.
-Art. 21 L'office de conciliation statue ensuite à la majorité des voix. Une
-expédition de la sentence arbitrale est délivrée sans retard aux intéressés.
-L'office peut en décider la publication.
-
-Section 3: Propositions d'arrangement
-Art. 22 1Si l'une des parties ou toutes deux refusent l'arbitrage, l'office de
-conciliation peut, d'office ou sur demande, formuler des propositions
-d'arrangement et, le cas échéant, en décider la publication.
-2
-
-Les parties sont tenues de participer à la procédure et de se prononcer sur
-l'arrangement proposé, une acceptation partielle valant refus.
-3
-
-La procédure est la même qu'en cas d'arbitrage.
-
-Section 4: Dispositions communes
-Art. 23 Les débats ne sont publics que pour autant que les parties y
-consentent. Si rien ne s'y oppose, l'office de conciliation renseigne le public par
-la voie de la presse sur le résultat de son intervention.
-Art. 24 Pendant la durée de la procédure et jusqu'au moment où une
-décision est intervenue, les parties sont tenues de s'abstenir de toute publicité
-et de toute mesure de représailles qui pourrait aggraver le conflit.
-Art. 25 Lorsqu'un employeur donne communication de ses livres ou de
-correspondances, papiers et documents intéressant sont exploitation, les
-membres de l'office de conciliation sont tenus au secret de fonction.
-Art. 26 Les procès-verbaux et les décisions relatifs aux conciliations,
-arbitrages et propositions d'arrangement sont conservés en originaux au
-secrétariat de l'office de conciliation.
 
 4
 
-810.40
-Art. 27 La conciliation, l'arbitrage et les propositions d'arrangement sont sans
-frais à l'égard des parties.
+Les parties peuvent toujours recourir ultérieurement à cet arbitrage par une
+déclaration écrite transmise au président de l'office de conciliation. Cette
+possibilité est rappelée dans le procès-verbal.
 
-CHAPITRE 5
-Pénalités et dispositions finales
-Art. 28 Sont passibles de l'amende jusqu'à 2000 francs ou des arrêts jusqu'à
-quinze jours:
-1. toute infraction aux dispositions du présent arrêté;
-2. toute inexécution d'une décision de l'office de conciliation.
-Art. 29 1Le présent arrêté abroge l'arrêté concernant l'institution d'un office
-cantonal de conciliation en matière de conflits de travail, du 9 avril 19182).
+Procédure
+
+Art. 27 1Le président convoque les membres appelés à siéger, les parties et,
+le cas échéant, les associations intéressées en vue d’examiner les questions
+et réclamations qui font l'objet de l'arbitrage.
 2
 
-Il entre en vigueur dès son approbation par le Conseil fédéral.
+Sous réserve des dispositions du présent chapitre, l'office de conciliation n'est
+assujetti à aucune forme de procédure. Celle-ci doit être aussi rapide que la
+nature du conflit le permet.
+Instruction et
+délibération
+
+Art. 28 1Le président peut, selon la nature du litige, fixer aux parties un délai
+pour présenter un exposé succinct de leurs motifs et pour produire à l'appui
+tous actes, documents et pièces utiles. Les parties sont entendues. L’office
+peut procéder à toutes mesures d’instruction nécessaires à la vérification des
+faits et circonstances du litige.
+2
+
+L’instruction terminée, chacune des parties peut développer sa position
+oralement, éventuellement par écrit si l’importance de la cause le justifie. Dans
+ce dernier cas, un délai est fixé par l’office de conciliation.
+
+3
+
+L’office de conciliation siège et délibère en présence de tous ses membres.
+
+Sentence
+
+Art. 29 1L'office de conciliation statue à huis clos à la majorité des voix. Ses
+sentences sont obligatoires et assimilées, pour leur exécution, à des décisions
+judiciaires. Une expédition de la sentence arbitrale est délivrée sans retard aux
+intéressés. L'office peut en décider la publication.
+2
+
+Les voies de droit sont rappelées aux parties.
+
+Section 3: Dispositions communes
+Droit supplétif
+
+Art. 30 Les règles du code de procédure civile sont applicables par analogie,
+pour autant qu’elles ne soient pas en contradiction avec les dispositions du
+présent chapitre.
+
+Obligations
+
+Art. 31 Toutes les personnes citées sont tenues, sous peine d'amende, de
+comparaître, de prendre part aux débats et de fournir tous renseignements
+demandés.
+
+Débats
+
+Art. 32 Les débats ne sont publics que pour autant que les parties et l’office
+de conciliation y consentent. Si rien ne s'y oppose, l'office de conciliation, par
+l’intermédiaire de son président, peut renseigner le public par la voie de la
+presse sur le résultat de son intervention.
+
+Police d'audience
+
+Art. 33
+
+1
+
+Le président exerce la police de l'audience.
+
+2
+
+Il dirige les opérations, accorde et retire la parole.
+
+5
+
+810.40
+Suspension
+
+Art. 34 La procédure devant l’office de conciliation peut être suspendue si les
+parties conviennent de résoudre le conflit par la voie de pourparlers privés. Le
+cas échéant, elles informent sans délai le président de l’office de conciliation.
+La procédure est reprise à la demande de la partie la plus diligente.
+
+Maintien de la paix Art. 35 1Pendant la durée de la procédure, les parties et leurs associations
+sociale
+ont l’obligation de sauvegarder la paix du travail et de s’abstenir de toute
+
+mesure de coercition ou de rétorsion.
+2
+
+L’office de conciliation prend acte des violations de la paix du travail et peut
+les rendre publiques si la partie fautive ne renonce pas à son comportement.
+
+Obligation de
+garder le secret
+
+Art. 36 Les membres de l'office de conciliation sont tenus de garder le secret
+sur les renseignements, documents et pièces dont ils ont connaissance dans
+le cadre de leur activité. L’article 32 demeure réservé.
+
+Archivage
+
+Art. 37 Les décisions et les procès-verbaux relatifs aux conciliations,
+arbitrages et propositions d'arrangement sont conservés en originaux au
+secrétariat de l'office de conciliation.
+
+Gratuité de la
+procédure
+
+Art. 38 1La conciliation, l'arbitrage et les propositions d'arrangement sont
+sans frais à l'égard des parties. Il n’est pas alloué de dépens.
+2
+
+Toutefois, en cas de témérité ou d’usage de procédés de mauvaise foi, des
+frais et des dépens peuvent être mis à la charge de la partie fautive.
+
+CHAPITRE 4
+Pénalités et dispositions finales
+Inexécution d'une
+décision
+
+Art. 39 1Celui qui ne respecte pas une décision de l’office de conciliation ou
+viole une prescription du présent règlement, notamment en cas de retard,
+défaut de comparution ou de méconduite à une séance, est passible de
+l'amende jusqu'à 3000 francs.
+2
+
+La sanction est prononcée par l’office de conciliation en ce qui concerne les
+parties et par le président en ce qui concerne ses membres. Les voies de
+recours sont celles prévues par le code de procédure civile.
+
+Abrogation
+
+Art. 40 L'arrêté concernant l'institution d'un office cantonal de conciliation en
+matière de conflits de travail, du 21 février 19908), est abrogé.
+
+Entrée en vigueur,
+exécution et
+publication
+
+Art. 41
+
+1
+
+Le présent règlement entre en vigueur le 1er septembre 2009.
+
+2
+
+Le département est chargé de son exécution.
 
 3
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-2)
+8)
 
-RLN I 363
+6
 
-5
+RLN XIV 437
