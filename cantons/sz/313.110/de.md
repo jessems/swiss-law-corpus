@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "313.110"
 title: "Kantonale Verordnung zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/82594/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/82596/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16749"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ Im Übrigen findet das Verfahren nach den Bestimmungen der Planungs- und
 Baugesetzgebung Anwendung.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 1
 
@@ -66,8 +66,7 @@ SRSZ 1.2.2009
 Ausgleich
 
 Grundeigentümer, die durch eine Rodungsbewilligung erhebliche Vorteile
-erlangen (Art. 9 WaG), haben einen Ausgleich in Höhe von 50 Prozent des
-Mehrwertes zu leisten.
+erlangen (Art. 9 WaG), haben einen Ausgleich in Höhe von 50 Prozent des Mehrwertes zu leisten.
 2
 Der Mehrwert entspricht der Differenz zwischen dem bisherigen und dem
 neuen Verkehrswert des Grundstückes. Die Kosten des Realersatzes und allfällige Ersatzabgaben (Art. 7 und 8 WaG) können abgezogen werden.
@@ -183,7 +182,7 @@ Bedarf die Veräusserung oder Teilung von Wald (Art. 25 WaG) zugleich einer
 Bewilligung nach dem Bundesgesetz über das bäuerliche Bodenrecht (BGBB),9
 ergeht eine Gesamtverfügung. Das Beschwerdeverfahren richtet sich nach der
 Allgemeinen Landwirtschaftsverordnung (ALV).10
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 3
 
@@ -293,7 +292,7 @@ Zuständiges Amt
 
 Das zuständige Amt vollzieht die Waldgesetzgebung, soweit diese Verordnung
 oder deren Ausführungsbestimmungen nichts anderes vorsehen.
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 5
 
@@ -322,7 +321,7 @@ Strafbestimmung
 Wer einem Feuer- oder Feuerwerksverbot nach § 14a zuwiderhandelt, wird mit
 Haft oder Busse bestraft, sofern nicht ein mit einer höheren Strafe bedrohter
 Straftatbestand des Bundesrechts erfüllt ist.
-§ 24
+§ 24 18
 
 Strafverfahren
 
@@ -334,7 +333,8 @@ b) Sicherstellung von widerrechtlich gebrauchten Werkzeugen sowie widerrechtlich
 c) Kontrolle von Fahrzeugen und Behältnissen.
 2
 Sie zeigen Widerhandlungen gegen die Waldgesetzgebung bei der zuständigen
-Strafverfolgungsbehörde an.
+Strafverfolgungsbehörde an, sofern nicht das Ordnungsbussenverfahren zur
+Anwendung gelangt.
 3
 Strafentscheide, die Widerhandlungen gegen die Waldgesetzgebung betreffen,
 sind dem zuständigen Amt zuzustellen.
@@ -345,25 +345,25 @@ sind dem zuständigen Amt zuzustellen.
 Übergangsrecht
 
 Die beim Inkrafttreten dieser Verordnung hängigen Verfahren werden von den
-nach bisherigem Recht zuständigen Behörden in Anwendung des neuen
-Rechts erledigt (Art. 56 Abs. 1 WaG).
+nach bisherigem Recht zuständigen Behörden in Anwendung des neuen Rechts
+erledigt (Art. 56 Abs. 1 WaG).
 § 26
 
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-a) die Kantonale Vollzugsverordnung zum Bundesgesetz betreffend die Oberaufsicht über die Forstpolizei vom 14. April 1967;18
+a) die Kantonale Vollzugsverordnung zum Bundesgesetz betreffend die Oberaufsicht über die Forstpolizei vom 14. April 1967;19
 6
 
 313.110
 b) die Verordnung zum Bundesgesetz über Investitionskredite für die Forstwirtschaft im Berggebiet und zu den Artikeln 35 bis 40 des Bundesgesetzes
-über den Wald vom 27. September 1994.19
+über den Wald vom 27. September 1994.20
 
 § 27
 
 Änderung bisherigen Rechts
 
-a) Die Kantonale Jagd- und Wildschutzverordnung vom 20. Dezember 1989 20
+a) Die Kantonale Jagd- und Wildschutzverordnung vom 20. Dezember 1989 21
 wird wie folgt geändert:
 
 § 4 Abs. 1 und 2
@@ -384,7 +384,7 @@ haben mittelfristig den Aufwand für die Jagd und Wildhut zu decken.
 2
 
 b) Die Verordnung über die Verwendung von Motorfahrzeugen ausserhalb der
-öffentlichen Strassen und Wege vom 9. September 1974 21 wird wie folgt
+öffentlichen Strassen und Wege vom 9. September 1974 22 wird wie folgt
 geändert:
 
 § 1 Abs. 2 (neu)
@@ -395,7 +395,7 @@ der Waldgesetzgebung geregelt.
 c) auf Schlittelwegen, Skipisten, Fuss- und Wanderwegen anderer Art, die sich
 für den Verkehr mit Motorfahrzeugen nicht eignen oder offensichtlich nicht
 dafür bestimmt sind sowie im offenen Gelände.
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 7
 
@@ -407,15 +407,14 @@ Referendum und Inkrafttreten
 Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
 Kantonsverfassung unterstellt.
 2
-Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten 22 in die Gesetzsammlung aufgenommen.
+Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten 23 in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 1
 
 1
 GS 19-329 mit Änderungen vom 16. Oktober 2002 (GesundheitsV, GS 20-379) und vom 14.
-November 2004 (GS 20-604), vom 28. März 2007 (Umsetzung NFA, GS 115d) und vom 19.
-September 2007 (PBG, GS 21-146h).
+November 2004 (GS 20-604), vom 28. März 2007 (Umsetzung NFA, GS 115d), vom 19. September 2007 (PBG, GS 21-146h) und vom 18. Februar 2009 (KOBV, GS 22-60c).
 2
 SR 921.0 (WaV: SR 921.1).
 3
@@ -451,17 +450,19 @@ SRSZ 173.111.
 17
 Neu eingefügt am 14. November 2004.
 18
-GS 15-399.
+Abs. 2 in der Fassung vom 18. Februar 2009.
 19
-GS 18-357.
+GS 15-399.
 20
-SRSZ 761.110.
+GS 18-357.
 21
-SRSZ 782.120.
+SRSZ 761.110.
 22
+SRSZ 782.120.
+23
 Am 1. Januar 1999 (Abl 1999 8) in Kraft getreten; Änderungen vom 16. Oktober 2002 am
 1. Januar 2004 (Abl 2003 1514), vom 14. November 2004 am 1. Januar 2005 (Abl 2005 147),
-vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398) und vom 19. September 2007 am 1.
-Juli 2008 (Abl 2008 1314).
+vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli
+2008 (Abl 2008 1314) und vom 18. Februar 2009 am 1. September 2009 (Abl 2009 1986).
 
 8
