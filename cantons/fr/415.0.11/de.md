@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.0.11"
 title: "Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/22577/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/22579/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "pdf"
 ---
@@ -405,7 +405,7 @@ Lehrpersonal – R
 Art. 21
 Altersentlastung
 1 Lehrpersonen, die für mindestens ein Jahr und mehr angestellt sind, wird
-vom Schuljahr an, das auf ihr vollendetes 55. Altersjahr folgt, eine
+vom Schuljahr an, das auf ihr vollendetes 50. Altersjahr folgt, eine
 Altersentlastung gewährt.
 2 Vollzeitlich angestellte Lehrerpersonen haben Anspruch auf eine
 Reduktion ihrer Unterrichtszeit um zwei Unterrichtseinheiten pro Woche.
@@ -419,7 +419,7 @@ die
 in
 der
 Besoldungsberechnung berücksichtigt wird.
-4 Lehrpersonen, die die Reduktion bereits im Monat, der auf den 55.
+4 Lehrpersonen, die die Reduktion bereits im Monat, der auf den 50.
 Geburtstag folgt, beanspruchen möchten, erhalten auf ihr Gesuch hin ab
 Schuljahresbeginn bis zum Geburtstagsmonat einen entsprechenden
 Teilurlaub.
@@ -603,20 +603,35 @@ ganzen Urlaubsdauer unterbrochen.
 
 11
 
-415.0.11
-
 Lehrpersonal – R
+
+415.0.11
 
 Art. 34
 Urlaub bei Heirat oder Eintragung einer Partnerschaft
 Der Heiratsurlaub oder der Urlaub bei Eintragung einer Partnerschaft kann
 nur zum Zeitpunkt des betreffenden Ereignisses und an den
 vorhergehenden oder darauf folgenden Tagen bezogen werden.
+Art. 34a Urlaub im 15. Dienstjahr
+1 Den Lehrpersonen des Kindergartens, der Primarschule und der
+Orientierungsschule wird nach dem vollendeten 15. Dienstjahr ein
+bezahlter Urlaub gewährt.
+2 Der Urlaub beträgt, je nach dem Beschäftigungsgrad im 15. Dienstjahr,
+zwei Wochen (zehn Schultage).
+3 Der Urlaub kann in einem Mal oder in zwei Tranchen bezogen werden.
+Der Zeitpunkt des Bezugs wird auf Antrag der Lehrperson von der direkt
+vorgesetzten Person nach Massgabe der Bedürfnisse der Schule festgesetzt.
+4 Bei Aufgabe der Arbeitstätigkeit wird der fällig gewordene, aber nicht
+bezogene Urlaub auf der Grundlage des letzten Monatsgehalts im
+entsprechenden Verhältnis ausbezahlt.
 6. KAPITEL
 Vergütung für Dienstreisen
 Art. 35
+
 Dienstreisen
+
 1 Als Dienstreise im Sinne des StPR gilt die von der oder dem zuständigen
+
 Vorgesetzten angeordnete Reise der Lehrperson zu einem vom
 Unterrichtsort verschiedenen Arbeitsort.
 2 Die Dienstreise gibt Anspruch auf Fahrkostenvergütung gemäss Artikel
@@ -633,6 +648,12 @@ Lehrpersonen für Technisches Gestalten mit mehreren Arbeitsorten.
 Fahrten entschädigt:
 a) zum Arbeitsort ausserhalb der Wohngemeinde, sofern die
 Wohngemeinde ebenfalls ein Arbeitsort ist;
+12
+
+415.0.11
+
+Lehrpersonal – R
+
 b) an Arbeitsorte, die ausserhalb eines Radius liegen, der der Distanz von
 der Wohngemeinde zum nächstgelegenen Arbeitsort entspricht, wenn
 alle Arbeitsorte ausserhalb der Wohngemeinde liegen. Die oder der
@@ -646,12 +667,6 @@ Anrechnung der Fahrzeit
 Die Dauer der Fahrten wird wie folgt in Unterrichtseinheiten umgerechnet:
 Anzahl zurückgelegte km in 1 Woche × 0,5
 60 km/h
-
-12
-
-Lehrpersonal – R
-
-415.0.11
 
 Art. 38
 Vergütung der Fahrkosten
@@ -679,6 +694,12 @@ Lehrtätigkeit.
 4 Nach Erwerb eines Diploms einer nachfolgenden Unterrichtsstufe
 entspricht das neue Gehalt bei Personen, die die Unterrichtsstufe wechseln,
 mindestens dem bisherigen Gehalt, erhöht um eine Gehaltsstufe.
+13
+
+Lehrpersonal – R
+
+415.0.11
+
 Art. 40
 
 b) an einer öffentlichen Schule eines anderen Kantons oder
@@ -693,18 +714,14 @@ c) in einer Privatschule
 Die Unterrichtsjahre an einer Privatschule können berücksichtigt werden.
 Die Anstellungsbehörde entscheidet aufgrund der Diplome und einer
 schriftlichen Arbeitsbestätigung der Privatschule, die über die Art der
-
-13
-
-Lehrpersonal – R
-
-415.0.11
-
 Unterrichtstätigkeit, die Unterrichtsstufe, den Anstellungsgrad und die
 Anstellungsdauer Auskunft gibt.
 Art. 42
+
 Anerkennung anderer Tätigkeiten
+
 1 Berufliche Erfahrungen, die ausserhalb des Unterrichtswesens gesammelt
+
 wurden und einem Beschäftigungsgrad von mindestens 50 % entsprachen,
 können bei der Festsetzung des Gehalts durch die Gewährung einer bis zu
 drei Gehaltsstufen ebenfalls berücksichtigt werden.
@@ -728,6 +745,13 @@ Anstellungsbehörde kann, wenn nötig, eine ergänzende Ausbildung
 verlangen. Zu ergänzende Elemente und finanzielle Auswirkungen werden
 in einer Vereinbarung zwischen der Anstellungsbehörde und der
 betroffenen Person festgelegt.
+
+14
+
+Lehrpersonal – R
+
+415.0.11
+
 8. KAPITEL
 Entschädigung von Stellvertretungen
 Art. 44
@@ -744,12 +768,6 @@ Unterrichtserfahrung erhalten die der Funktion zugeordneten
 Lohnklasse Stufe 4;
 d) Lehrpersonen mit mehr als sechs Jahren Unterrichtserfahrung erhalten
 die der Funktion zugeordneten Lohnklasse Stufe 7.
-14
-
-Lehrpersonal – R
-
-415.0.11
-
 Art. 45
 Stellvertretungen von unter drei Monaten
 Stellvertretungen von unter drei Monaten werden entsprechend der Formel
@@ -769,7 +787,16 @@ Teilpensum beschäftigen.
 2 Die oder der Studierende muss an einer Universität oder einer
 Pädagogischen Hochschule eingeschrieben sein, und das Pensum beträgt
 weniger als 50 %.
-3 Der Vertrag wird für ein Jahr ausgestellt, mit der Möglichkeit einer
+
+15
+
+Lehrpersonal – R
+
+415.0.11
+
+3
+
+Der Vertrag wird für ein Jahr ausgestellt, mit der Möglichkeit einer
 höchstens zweimaligen Verlängerung um ein Jahr. In diesem Fall wird
 keine Gehaltsstufenerhöhung gewährt.
 4 Die Einstufung erfolgt sechs Gehaltsklassen unter der Funktion der
@@ -788,16 +815,7 @@ Unterrichtsstufe unterrichtet, so wird das Gehalt in derselben Lohnklasse
 und Gehaltsstufe festgelegt wie auf der Unterrichtsstufe, für die sie oder er
 das Diplom besitzt. Die Lektionenzahl richtet sich nach dem Pensum der
 neuen Unterrichtsstufe.
-
-15
-
-Lehrpersonal – R
-
-415.0.11
-
-3
-
-Unterrichtet eine Lehrperson mit einem höheren Unterrichtsdiplom in
+3 Unterrichtet eine Lehrperson mit einem höheren Unterrichtsdiplom in
 einer tieferen Schulstufe, so entspricht ihr Gehalt bei gleicher Gehaltsstufe
 der Funktionsklasse der neuen Unterrichtsstufe.
 4 Nach einer von der die Anstellungsbehörde verlangten Zusatzausbildung
@@ -817,6 +835,12 @@ Art. 50
 Aufhebung
 Das Reglement vom 20. August 1991 über die besonderen Bestimmungen
 betreffend die besonderen Bestimmungen über das Dienstverhältnis des
+16
+
+Lehrpersonal – R
+
+415.0.11
+
 Lehrpersonals, das der Direktion für Erziehung, Kultur und Sport
 untersteht (SGF 415.0.11), wird aufgehoben.
 Art. 51
@@ -828,4 +852,4 @@ Art. 52
 Inkrafttreten
 Dieses Reglement tritt am 1. September 2004 in Kraft.
 
-16
+17

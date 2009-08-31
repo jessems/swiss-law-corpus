@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.0.11"
 title: "Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/22577/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/22579/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "pdf"
 ---
@@ -395,7 +395,7 @@ Art. 21
 Décharge pour raison d’âge
 1 Une décharge pour raison d’âge est accordée aux enseignants et
 enseignantes engagés pour un an et plus à partir du début de l’année
-scolaire qui suit la date où ils ont 55 ans révolus.
+scolaire qui suit la date où ils ont 50 ans révolus.
 7
 
 Personnel enseignant – R
@@ -410,7 +410,7 @@ décharge de deux unités hebdomadaires.
 décharge proportionnelle à leur taux d’activité, prise en compte dans le
 calcul de leur traitement.
 4 Les enseignants et enseignantes qui souhaitent obtenir la décharge dès le
-mois qui suit la date de leur 55e anniversaire peuvent obtenir un congé
+mois qui suit la date de leur 50e anniversaire peuvent obtenir un congé
 partiel non payé depuis le début de l’année scolaire jusqu’à la fin du mois
 de leur anniversaire.
 Art. 22
@@ -612,6 +612,17 @@ Personnel enseignant – R
 
 415.0.11
 
+Art. 34a Congé lors de la quinzième année de service
+1 Un congé payé est octroyé aux enseignants et enseignantes de l’école
+enfantine, de l’école primaire et du cycle d’orientation au terme de leur
+quinzième année de service.
+2 Le congé est de deux semaines (dix jours de classe), selon le taux
+d’activité en vigueur lors de la quinzième année de service.
+3 Le congé peut être pris en une ou deux fois. La date du congé est fixée en
+fonction des besoins de l’école par le ou la supérieur-e immédiat-e, sur la
+proposition de l’enseignant ou de l’enseignante.
+4 En cas de cessation d’activité, les congés échus et non pris sont payés sur
+la base du dernier traitement mensuel, en proportion de celui-ci.
 CHAPITRE 6
 Indemnité de transport
 Art. 35
@@ -639,7 +650,14 @@ lorsque les lieux de travail sont tous situés hors de la commune de
 domicile. Le ou la supérieur-e immédiat-e s’assure que l’horaire
 hebdomadaire des maîtres et maîtresses itinérants implique des
 déplacements organisés de manière rationnelle et économique.
+12
+
+Personnel enseignant – R
+
+415.0.11
+
 3 L’indemnisation se fait par la prise en compte de la durée des trajets dans
+
 l’horaire d’enseignement et par le versement d’une indemnité de transport.
 Art. 37
 Prise en compte de la durée des trajets
@@ -652,12 +670,6 @@ Art. 38
 Montant de l’indemnité
 L’indemnité de transport est calculée selon le barème figurant dans
 l'annexe II du règlement du personnel de l’Etat.
-12
-
-Personnel enseignant – R
-
-415.0.11
-
 CHAPITRE 7
 Prise en compte d’une activité antérieure lors de la fixation du
 traitement
@@ -680,6 +692,13 @@ cessation d’activité.
 4 A la suite de l’obtention d’un diplôme dans un degré subséquent, le
 traitement de la personne qui change de degré est au moins égal à l’ancien,
 majoré d’un palier.
+
+13
+
+Personnel enseignant – R
+
+415.0.11
+
 Art. 40
 
 b) dans un autre canton ou une institution spécialisée
@@ -697,15 +716,9 @@ prises en compte. L’autorité d’engagement statue sur la base des diplômes
 et d’une attestation de travail de l’école privée précisant le type
 d’enseignement, le degré concerné, le taux d’activité et la durée.
 
-13
-
-Personnel enseignant – R
-
-415.0.11
-
 Art. 42
 Prise en compte d’une autre activité antérieure
-1 L’expérience professionnelle acquise dans des domaines autres que
+L’expérience professionnelle acquise dans des domaines autres que
 l’enseignement à un taux d’activité d’au moins 50 % peut être prise en
 compte, lors de la fixation du nouveau traitement, par l’octroi d’un à trois
 paliers suivant le type et la durée de l’activité.
@@ -715,6 +728,8 @@ l’enfant le plus jeune), ou qui ont exercé une activité socio-éducative,
 socio-culturelle ou humanitaire s’inscrivant dans le cadre d’institutions
 publiques ou reconnues d’intérêt public, peuvent obtenir un palier pour
 trois années complètes d’activité, mais au maximum trois paliers.
+1
+
 Art. 43
 Compléments de formation
 Lors du réengagement, l’autorité d’engagement s’assurera de l’actualité
@@ -723,6 +738,13 @@ en exigeant de sa part, si nécessaire, une formation complémentaire. Les
 compléments de formation ainsi que les modalités financières font l’objet
 d’une convention entre l’autorité d’engagement et l’enseignant ou
 l’enseignante.
+
+14
+
+Personnel enseignant – R
+
+415.0.11
+
 CHAPITRE 8
 Traitements du personnel enseignant remplaçant
 Art. 44
@@ -739,13 +761,6 @@ et plus mais moins de six ans obtiennent la classe attribuée à la
 fonction, palier 4 ;
 d) les enseignants et enseignantes jouissant d'une expérience de six ans et
 plus obtiennent la classe attribuée à la fonction, palier 7.
-
-14
-
-Personnel enseignant – R
-
-415.0.11
-
 Art. 45
 Remplacements d’une durée inférieure à trois mois
 Les remplacements d’une durée inférieure à trois mois sont rémunérés à
@@ -766,7 +781,15 @@ pour assurer un enseignement à temps partiel.
 2 L’étudiant ou l’étudiante doit être inscrit-e à l’Université ou dans une
 Haute Ecole pédagogique, et son horaire d’enseignement doit être inférieur
 à un mi-temps.
+
+15
+
+Personnel enseignant – R
+
+415.0.11
+
 3 Le contrat est établi pour une année, avec une possibilité de prolongation
+
 durant deux ans au plus. Dans ce cas, aucun palier n’est octroyé.
 4 La rémunération est fixée six classes en dessous de la classe attribuée à la
 fonction. Toutefois, si la personne a terminé l’ensemble de la formation
@@ -784,15 +807,7 @@ d’enseignement.
 à celui qui correspond à son diplôme, sa rémunération est fixée dans la
 même classe et le même palier que le degré pour lequel il ou elle est
 diplômé-e. En revanche, son horaire est celui du nouveau degré.
-
-15
-
-Personnel enseignant – R
-
-415.0.11
-
 3 Lorsqu’un enseignant ou une enseignante enseigne à un degré précédant
-
 celui qui correspond à son diplôme, sa rémunération est fixée dans la
 classe attribuée à la fonction du nouveau degré, le palier acquis étant
 maintenu.
@@ -809,6 +824,13 @@ relatives au statut du personnel enseignant dépendant de la Direction de
 l’instruction publique, de la culture et du sport reste applicable aux
 conseillers et conseillères en orientation jusqu’à l’entrée en vigueur du
 règlement spécial y relatif.
+
+16
+
+Personnel enseignant – R
+
+415.0.11
+
 Art. 50
 Abrogation
 Le règlement du 20 août 1991 fixant les prescriptions particulières
@@ -823,4 +845,4 @@ Art. 52
 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er septembre 2004.
 
-16
+17
