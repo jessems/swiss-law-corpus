@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.16"
 title: "Verordnung über die Gebühren im Bereich der Fremdenpolizei"
 lang: "de"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/20296/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/20297/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4667"
 format: "pdf"
 ---
@@ -164,7 +164,7 @@ Büro-Öffnungszeiten erbrachten Leistungen
 2 Die Auslagen werden wie folgt verrechnet:
 a) für Fotokopien, je Kopie
 1.–
-b) für Porto, Telefon- oder Faxkosten
+b) für Porto-, Telefon-, Faxund Inkassokosten
 tatsächliche Auslagen
 
 3
@@ -173,6 +173,10 @@ Fremdenpolizei, Gebühren – V
 
 114.22.16
 
+Art. 3a
+c) Inkasso
+Die Gebühren, die gestützt auf diese Verordnung erhoben werden, können
+bei der Einreichung des Gesuchs einkassiert werden.
 Art. 4
 Anfechtung, Ermässigung und Erlass
 Die in dieser Verordnung vorgesehenen Gebühren können gemäss den
