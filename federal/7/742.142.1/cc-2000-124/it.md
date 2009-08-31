@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/124"
 title: "Ordinanza del 2 febbraio 2000 sulla procedura d'approvazione dei piani di impianti ferroviari (OPAPIF)"
 short: "OPAPIF"
 lang: "it"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20010401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-124-20010401-it-pdf-a.pdf"
+version: "2009-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/124/20090901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-124-20090901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,50 +17,39 @@ di impianti ferroviari
 742.142.1
 
 (OPAPIF)
-del 2 febbraio 2000 (Stato 1° maggio 2001)
+del 2 febbraio 2000 (Stato 1° settembre 2009)
 
 Il Consiglio federale svizzero,
-visti l’articolo 97 della legge del 20 dicembre 19571 sulle ferrovie (Lferr) e l’articolo
-16 della legge del 24 giugno 19022 sugli impianti elettrici,
+visti l’articolo 97 della legge del 20 dicembre 19571 sulle ferrovie (Lferr)
+e l’articolo 16 della legge del 24 giugno 19022 sugli impianti elettrici,
 ordina:
-
 Art. 1
 
 Oggetto
 
-1 La presente ordinanza disciplina la procedura d’approvazione dei piani per le co-
+1 La presente ordinanza disciplina la procedura d’approvazione dei piani per le
 
-struzioni e gli impianti, compresi quelli a corrente forte e a corrente debole, che servono esclusivamente o prevalentemente all’esercizio di una ferrovia (impianto ferroviario).
+costruzioni e gli impianti, compresi quelli a corrente forte e a corrente debole, che
+servono esclusivamente o prevalentemente all’esercizio di una ferrovia (impianti
+ferroviari). Alle linee ad alta tensione con una tensione nominale di 132 kV e superiore (16,7 Hz) si applica inoltre l’articolo 1a dell’ordinanza del 2 febbraio 20003
+sulla procedura d’approvazione dei piani di impianti elettrici.4
 2 I requisiti concernenti i progetti dei veicoli e la procedura per la loro approvazione
 
-sono disciplinati dall’ordinanza del 23 novembre 19833 sulle ferrovie (Oferr), dalle
+sono disciplinati dall’ordinanza del 23 novembre 19835 sulle ferrovie (Oferr), dalle
 disposizioni d’esecuzione dell’Oferr del 15 dicembre 1983 (DE-Oferr) e, a titolo
 sussidiario, dalla presente ordinanza.
-3 La procedura d’approvazione dei piani di impianti ferroviari si applica per analo-
+3 La procedura d’approvazione dei piani di impianti ferroviari si applica per analogia
 
-gia alla determinazione delle zone riservate e degli allineamenti.
+alla determinazione delle zone riservate e degli allineamenti.
 Art. 2
 
 Coordinamento delle procedure d’approvazione dei piani
 e di concessione d’infrastruttura
 
 Le procedure d’approvazione dei piani e di concessione d’infrastruttura possono
-essere riunite. In tal caso, i progetti devono soddisfare le esigenze della presente ordinanza, mentre la domanda di concessione deve soddisfare quelle dell’ordinanza
-del 25 novembre 19984 sul rilascio di concessioni per l’infrastruttura ferroviaria.
-Art. 3
-
-Domanda d’approvazione dei piani
-
-1 La domanda d’approvazione dei piani deve contenere tutti i dati necessari alla va-
-
-lutazione del progetto, segnatamente i seguenti documenti:
-a.
-
-un rapporto tecnico con la motivazione del progetto;
-
-b.
-
-un piano d’insieme;
+essere riunite. In tal caso, i progetti devono soddisfare le esigenze della presente
+ordinanza, mentre la domanda di concessione deve soddisfare quelle dell’ordinanza
+del 25 novembre 19986 sul rilascio di concessioni per l’infrastruttura ferroviaria.
 
 RU 2000 741
 1
@@ -68,15 +57,34 @@ RS 742.101
 2
 RS 734.0
 3
-RS 742.141.1
+RS 734.25
 4
+Nuovo testo giusta il n. II 3 dell'O del 24 giu. 2009, in vigore dal 1° set. 2009
+(RU 2009 3507).
+5
+RS 742.141.1
+6
 RS 742.121
 
 1
 
 742.142.1
+Art. 3
 
 Ferrovie
+
+Domanda d’approvazione dei piani
+
+1 La domanda d’approvazione dei piani deve contenere tutti i dati necessari alla
+
+valutazione del progetto, segnatamente i seguenti documenti:
+a.
+
+un rapporto tecnico con la motivazione del progetto;
+
+b.
+
+un piano d’insieme;
 
 c.
 
@@ -130,13 +138,16 @@ il concetto di picchettamento o la motivazione nel caso in cui vi si rinunci.
 
 può esigere ulteriori documenti.
 3 L’Ufficio federale dei trasporti (Ufficio federale) emana direttive circa il genere, le
-caratteristiche, il contenuto e il numero dei documenti richiesti.
 
+caratteristiche, il contenuto e il numero dei documenti richiesti.
 Art. 4
 
 Picchettamento
 
 Le seguenti prescrizioni si applicano al picchettamento di cui all’articolo 18c capoverso 1 Lferr:
+
+2
+
 a.
 
 le delimitazioni delle proprietà fondiarie da acquisire nonché tutte le superfici ad esse appartenenti necessarie ai fini delle misure di sostituzione ecologiche devono apparire chiaramente;
@@ -151,20 +162,18 @@ c.
 qualora sia necessario procedere a un dissodamento del terreno, si devono
 indicare le superfici interessate e gli alberi che devono essere asportati.
 
+Procedura d'approvazione dei piani
+
 Art. 5
+
+742.142.1
 
 Procedura in caso di modifiche sostanziali del progetto
 
-1 Se, nel corso della procedura d’approvazione, i progetti subiscono modifiche so-
+1 Se,
 
-stanziali rispetto al progetto iniziale, il progetto modificato deve essere nuovamente
-sottoposto agli interessati o, se del caso, pubblicato.
-
-2
-
-Procedura d’approvazione dei piani
-
-742.142.1
+nel corso della procedura d’approvazione, i progetti subiscono modifiche
+sostanziali rispetto al progetto iniziale, il progetto modificato deve essere nuovamente sottoposto agli interessati o, se del caso, pubblicato.
 
 2 Se i piani sono modificati dopo essere stati approvati, le parti interessate devono
 
@@ -187,16 +196,17 @@ una decisione separata passata in giudicato.
 3 La costruzione dell’impianto può essere iniziata soltanto sulla base di una deci-
 
 sione d’approvazione dei piani passata in giudicato.
-Art. 6a5
+Art. 6a7
 
 Emolumenti
 
-Gli emolumenti si conformano all’ordinanza del 25 novembre 19986 sugli emolumenti dell’UFT.
+Gli emolumenti si conformano all’ordinanza del 25 novembre 19988 sugli emolumenti dell’UFT.
 Art. 7
 
 Costi delle pubblicazioni
 
-La ferrovia assume i costi relativi alla pubblicazione della domanda negli organi ufficiali dei Cantoni e dei Comuni.
+La ferrovia assume i costi relativi alla pubblicazione della domanda negli organi
+ufficiali dei Cantoni e dei Comuni.
 Art. 8
 
 Termine di trattazione
@@ -222,41 +232,36 @@ Art. 9
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 23 dicembre 19327 sui progetti di costruzioni ferroviarie è abrogata.
-
-5
-6
+L’ordinanza del 23 dicembre 19329 sui progetti di costruzioni ferroviarie è abrogata.
 7
+8
 
 Introdotto dal n. II dell’O del 16 mar. 2001 (RU 2001 1081).
 RS 742.102
-[CS 7 31; RU 1984 1436, 1991 1476 art. 34 n. 2, 1999 689 art. 11 cpv. 2 704 n. II 24]
 
 3
 
 742.142.1
-
 Art. 10
 
 Ferrovie
 
 Modifica del diritto vigente
 
-1. Ordinanza del 5 dicembre 19948 sulle installazioni elettriche delle ferrovie
+1. Ordinanza del 5 dicembre 199410 sulle installazioni elettriche delle ferrovie
 (OIEF):
 Per quanto la presente ordinanza non preveda disposizioni derogatorie, si applicano
 anche le seguenti ordinanze:
 Art. 2 lett. g
 ...
-2. Ordinanza del 25 novembre 19989 sugli emolumenti relativi ai compiti dell’Ufficio federale dei trasporti:
+2. Ordinanza del 25 novembre 199811 sugli emolumenti relativi ai compiti dell’Ufficio federale dei trasporti:
 Art. 23 cpv. 4
 ...
-
 Art. 25 cpv. 1 e 2
 1 ...
 2 Abrogato
 
-3. Ordinanza del 26 febbraio 199210 sui binari di raccordo (OBR):
+3. Ordinanza del 26 febbraio 199212 sui binari di raccordo (OBR):
 Art. 7
 ...
 Art. 11
@@ -270,12 +275,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2000.
 
-8
 9
 10
+11
+12
 
 4
 
-RS 734.42. La modificazione qui appresso è stata inserita nel testo menzionato.
-RS 742.102. Le modificazioni qui appresso sono state inserite nel testo menzionato.
-RS 742.141.51. La modificazione qui appresso è stata inserita nel testo menzionato.
+[CS 7 31; RU 1984 1436, 1991 1476 art. 34 n. 2, 1999 689 art. 11 cpv. 2 704 n. II 24]
+RS 734.42. La modificazione qui appresso è inserita nel testo menzionato.
+RS 742.102. Le modificazioni qui appresso sono inserite nel testo menzionato.
+RS 742.141.51. La modificazione qui appresso è inserita nel testo menzionato.
