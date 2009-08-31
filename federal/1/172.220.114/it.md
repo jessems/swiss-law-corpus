@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/487"
 title: "Ordinanza del 27 agosto 2001 sul personale del Tribunale federale (OPersTF)"
 short: "OPersTF"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-487-20090101-it-pdf-a.pdf"
+version: "2009-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20090901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-487-20090901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul personale del Tribunale federale
 172.220.114
 
 (OPersTF)
-del 27 agosto 2001 (Stato 1° gennaio 2009)
+del 27 agosto 2001 (Stato 1° settembre 2009)
 
 Il Tribunale federale svizzero,
 visto l’articolo 37 capoverso 2 della legge federale del 24 marzo 20001 sul personale
@@ -29,9 +29,11 @@ Art. 1
 1 La presente ordinanza disciplina i rapporti di lavoro del personale2 del Tribunale
 
 federale. Circolari e direttive la completano.3
-2 L’ordinanza del 3 luglio 2001 sul personale federale4 (ordinanza sul personale
+2 L’ordinanza del 3 luglio 20014 sul personale federale
 
-federale) è applicabile nella misura in cui la presente ordinanza vi si riferisce.
+è applicabile nella misura in
+
+cui la presente ordinanza vi si riferisce.
 3 La presente ordinanza non si applica:
 
 a.
@@ -124,9 +126,9 @@ RS 151.1
 Nuovo testo giusta il n. I dell’O del TF del 21 ago. 2008, in vigore dal 1° lug. 2008
 (RU 2008 4299).
 
-Personale del Tribunale federale
-
 172.220.114
+
+Personale del TF
 
 2 Nel caso di impedimento al lavoro dovuto a malattia o infortunio dell’impiegato, si
 ricorrerà a tutte le possibilità sensate e opportune per reintegrare la persona interessata nel mondo del lavoro (provvedimenti d’integrazione). Nell’effettuare gli accertamenti possono essere coinvolti servizi specializzati idonei.9
@@ -195,35 +197,20 @@ Personale federale
 Livelli di valutazione
 (art. 4 cpv. 3 LPers)
 
-Le prestazioni del personale sono valutate secondo i seguenti cinque livelli:
-A++:
-
-eccellente:
-
-supera ampiamente le aspettative;
-
+Le prestazioni del personale sono valutate secondo i seguenti quattro livelli:
 A+:
-
-molto buono:
-
-supera chiaramente le aspettative;
-
 A:
-
-buono:
-
-risponde pienamente alle aspettative;
-
 B:
-
-sufficiente:
-
-risponde alle aspettative;
-
 C:
 
+molto buono:
+buono:
+sufficiente:
 insufficiente:
 
+supera chiaramente le aspettative;
+risponde pienamente alle aspettative;
+risponde alle aspettative;
 non risponde alle aspettative.
 
 Sezione 4: Resoconto
@@ -232,7 +219,7 @@ Art. 10
 (art. 5 LPers)
 
 Il Servizio del personale raccoglie periodicamente, all’intenzione degli organi superiori e dell’Assemblea federale, i dati specifici sull’adempimento degli obiettivi della
-legge sul personale federale e ne assicura il resoconto.
+LPers e ne assicura il resoconto.
 
 Sezione 5: Costituzione, modifica e risoluzione del rapporto di lavoro
 Art. 11
@@ -271,14 +258,14 @@ cittadinanza svizzera.
 
 4
 
-Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5627).
-
-Personale del Tribunale federale
-
-Art. 13
+Nuovo testo giusta il n. I dell’O del TF del 3 ago. 2009, in vigore dal 1° set. 2009
+(RU 2009 3961).
 
 172.220.114
+
+Personale del TF
+
+Art. 13
 
 Contratto di lavoro
 (art. 8 LPers)
@@ -432,11 +419,11 @@ capoverso 2, la disdetta è considerata non dovuta a una colpa.
 
 RS 220
 
-Personale del Tribunale federale
+172.220.114
+
+Personale del TF
 
 Art. 19
-
-172.220.114
 
 Nomina per la durata della funzione
 (art. 9 cpv. 4 LPers)
@@ -525,76 +512,62 @@ Art. 2514
 Evoluzione dello stipendio
 (art. 15 LPers)
 
-1 L’importo massimo della classe di stipendio funge da base di calcolo per l’evolu-
+1 L’importo massimo della classe di stipendio funge da base di calcolo per l’evo-
 
-zione dello stipendio in funzione della prestazione e dell’esperienza.
-2 Sino all’importo massimo della classe di stipendio 26, lo stipendio viene aumenta-
+luzione dello stipendio in funzione della prestazione e dell’esperienza.
+2 Sino all’importo massimo della classe di stipendio 26, lo stipendio viene aumen-
 
-to annualmente come segue:
+tato annualmente come segue:
 a.
 
-un mezzo per cento in caso di prestazioni sufficienti;
+1 per cento in caso di prestazioni sufficienti;
 
 b.
 
-tre per cento in caso di buone prestazioni;
+3,5 per cento in caso di buone prestazioni;
 
 c.
 
-quattro per cento in caso di prestazioni molto buone;
+5 per cento in caso di prestazioni molto buone.
 
-d.
+3 Al di sopra dell’importo massimo della classe di stipendio 26 lo stipendio viene
 
-sei per cento in caso di prestazioni eccellenti.
-
-3 Al di sopra del massimo della classe di stipendio 26 lo stipendio viene aumentato
-
-annualmente come segue sino all’importo massimo della classe di stipendio 29:
+aumentato annualmente come segue, sino all’importo massimo della classe di
+stipendio 29:
 a.
 
-due e mezzo per cento in caso di buone prestazioni;
+2,5 per cento in caso di buone prestazioni;
 
 b.
 
-tre per cento in caso di prestazioni molto buone;
+3,5 per cento in caso di prestazioni molto buone.
 
-c.
+4 Al di sopra dell’importo massimo della classe di stipendio 29 lo stipendio viene
 
-quattro per cento in caso di prestazioni eccellenti.
-
-4 Al di sopra del massimo della classe di stipendio 29 lo stipendio viene aumentato
-
-annualmente come segue sino all’importo massimo della classe di stipendio 31:
+aumentato annualmente come segue, sino all’importo massimo della classe di stipendio 31:
 a.
 
-uno e mezzo per cento in caso di buone prestazioni;
+1,5 per cento in caso di buone prestazioni;
 
 b.
 
-due per cento in caso di prestazioni molto buone;
+2,5 per cento in caso di prestazioni molto buone.
 
-c.
+5 Al di sopra dell’importo massimo della classe di stipendio 31 lo stipendio viene
 
-tre per cento in caso di prestazioni eccellenti.
-
-5 Al di sopra del massimo della classe di stipendio 31 lo stipendio viene aumentato
-
-annualmente come segue:
+aumentato annualmente come segue:
 a.
 
-uno per cento in caso di buone prestazioni;
+1 per cento in caso di buone prestazioni;
 
 b.
 
-due per cento in caso di prestazioni molto buone;
-
-c.
-
-tre per cento in caso di prestazioni eccellenti.
+2 per cento in caso di prestazioni molto buone.
 
 6 Se i crediti attribuiti al datore di lavoro non sono sufficienti, gli aumenti previsti
 
 sono ridotti in modo corrispondente.
+
 13
 14
 
@@ -602,14 +575,14 @@ sono ridotti in modo corrispondente.
 
 Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2008, in vigore dal 1° gen. 2009
 (RU 2008 5957).
-Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5627).
-
-Personale del Tribunale federale
-
-Art. 26
+Nuovo testo giusta il n. I dell’O del TF del 3 ago. 2009, in vigore dal 1° set. 2009
+(RU 2009 3961).
 
 172.220.114
+
+Personale del TF
+
+Art. 26
 
 Adeguamento straordinario dello stipendio in caso di nuovi compiti
 o di nuova valutazione della funzione
@@ -695,8 +668,8 @@ Misure particolari
 
 misure di sviluppo delle attitudini, l’attribuzione a un posto meno esigente o altre
 misure appropriate. I casi sociali gravi sono tenuti adeguatamente in considerazione.
-2 Qualora la valutazione globale risulti insufficiente, a partire dalla classe di stipendio 29 lo stipendio viene ridotto. La riduzione è dell’uno per cento per il primo anno
-e del due per cento dal secondo anno.19
+2 Qualora la valutazione globale risulti insufficiente, a partire dalla classe di stipendio 29 lo stipendio viene ridotto. La riduzione è dell’1 per cento per il primo anno e
+del 2 per cento dal secondo anno.19
 3 Se nonostante le misure adottate le prestazioni non migliorano, il rapporto di
 
 lavoro è disdetto.20
@@ -716,25 +689,23 @@ previsto dal contratto di lavoro e l’importo massimo della classe di stipendio
 funzione superiore.
 3 Le basi di calcolo del Dipartimento federale delle finanze sono applicate per analogia.
 
-Art. 33
+Art. 3321
 
-Premi per prestazioni
+Premi di risultato sotto forma di premi per prestazioni
 (art. 15 LPers)
 
-1 Prestazioni particolari possono essere onorate con premi unici fino al 6 per cento
+1 Prestazioni particolari possono essere onorate con premi di risultato sotto forma di
 
-dell’importo massimo della classe di stipendio.
+premi unici per prestazioni fino al 6 per cento dell’importo massimo della classe di
+stipendio.
 2 Quale ricompensa per prestazioni particolari possono essere corrisposti piccoli
 
-premi in natura.21
-3 Premi per prestazioni possono essere assegnati anche a gruppi di impiegati.22
-4 I principi del Dipartimento federale delle finanze sono applicati per analogia.23
+premi in natura.
+3 I premi possono essere assegnati anche a gruppi di impiegati.
 
 19
 20
 21
-22
-23
 
 10
 
@@ -742,29 +713,24 @@ Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° g
 (RU 2006 5627).
 Introdotto dal n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5627).
-Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5627).
-Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5627).
-Introdotto dal n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5627).
-
-Personale del Tribunale federale
-
-Art. 34
+Nuovo testo giusta il n. I dell’O del TF del 3 ago. 2009, in vigore dal 1° set. 2009
+(RU 2009 3961).
 
 172.220.114
 
-Premi di riconoscimento
+Personale del TF
+
+Art. 3422
+
+Premi di risultato sotto forma di premi di riconoscimento
 (art. 15 LPers)
 
 1 Qualora lo stipendio abbia raggiunto l’importo massimo della classe di stipendio,
 
-può essere corrisposto un premio di riconoscimento, a condizione che le prestazioni
-corrispondano ai livelli di valutazione A+ o A++.24
-2 Il premio di riconoscimento ammonta al massimo al 6 per cento dell’importo mas-
+può essere corrisposto un premio di risultato sotto forma di premio di riconoscimento, a condizione che le prestazioni corrispondano al livello di valutazione A+.
+2 Il premio di riconoscimento ammonta al massimo al 5 per cento dell’importo
 
-simo della classe di stipendio.
+massimo della classe di stipendio.
 3 Non sussiste alcun diritto al premio di riconoscimento. Ogni anno, esso è oggetto
 
 di una nuova decisione.
@@ -779,35 +745,35 @@ Indennità in funzione del mercato del lavoro
 Per acquisire e mantenere personale particolarmente qualificato e indurlo a rimanere,
 può essere versata un’indennità in funzione del mercato del lavoro fino al 20 per
 cento dell’importo massimo della classe di stipendio.
-Art. 3625
+Art. 3623
 
 Diritto all’assegno familiare
 (art. 31 cpv. 1 e 2 LPers)
 
 L’assegno familiare è versato fino a che il figlio ha compiuto i 18 anni d’età. Per i
-figli in formazione e i figli incapaci al guadagno (art. 7 della LF del 6 ott. 200026
+figli in formazione e i figli incapaci al guadagno (art. 7 della LF del 6 ott. 200024
 sulla parte generale del diritto delle assicurazioni sociali), l’assegno familiare è
 versato al massimo fino al compimento del 25° anno d’età.
-Art. 36a27
+Art. 36a25
 
 Prestazioni complementari all’assegno familiare
 
 Il Tribunale federale versa prestazioni complementari all’assegno familiare di
 importo uguale a quelle versate nell’amministrazione generale della Confederazione.
-Art. 36b28
+Art. 36b26
 
 Assegno per l’assistenza a congiunti
 
 La metà dell’importo dell’assegno previsto per ogni ulteriore figlio fino al compimento del 16° anno d’età può essere versato all’impiegato:
 
+22
+23
 24
 25
 26
-27
-28
 
-Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5627).
+Nuovo testo giusta il n. I dell’O del TF del 3 ago. 2009, in vigore dal 1° set. 2009
+(RU 2009 3961).
 Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2008, in vigore dal 1° gen. 2009
 (RU 2008 5957).
 RS 830.1
@@ -866,20 +832,20 @@ giorni di vacanza supplementari contro riduzione dello stipendio.
 4 Agli impiegati che hanno convenuto l’orario di lavoro basato sulla fiducia e che si
 
 dichiarano disposti a fornire ore supplementari senza compensazione del tempo di
-lavoro può essere concessa la stessa indennità riconosciuta al personale dell’amministrazione generale della Confederazione.29
+lavoro può essere concessa la stessa indennità riconosciuta al personale dell’amministrazione generale della Confederazione.27
 
-29
+27
 
 12
 
 Nuovo testo giusta il n. I dell’O del TF del 23 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2009 353).
 
-Personale del Tribunale federale
+172.220.114
+
+Personale del TF
 
 Art. 39
-
-172.220.114
 
 Lavoro aggiuntivo e lavoro supplementare
 (art. 17 LPers)
@@ -937,13 +903,13 @@ sulle vacanze.
 
 Santo, il Lunedì di Pasqua, l’Ascensione, il Lunedì di Pentecoste, il 1° agosto (giorno della Festa nazionale), il Lunedì della Festa federale di ringraziamento, il Natale
 e il giorno di Santo Stefano. Il personale ha libero anche il pomeriggio della vigilia
-di Natale e il pomeriggio di san Silvestro.30
+di Natale e il pomeriggio di san Silvestro.28
 3 A Lucerna sono considerati giorni festivi il Capodanno, il 2 gennaio, il Venerdì
 
 Santo, il Lunedì di Pasqua, l’Ascensione, il Lunedì di Pentecoste, il Corpus Domini,
 il 1° agosto (giorno della Festa nazionale), l’Assunzione di Maria, il 2 ottobre,
 Ognissanti, l’Immacolata Concezione, il Natale e il giorno di Santo Stefano. Il
-30
+28
 
 Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5627).
@@ -956,10 +922,9 @@ Personale federale
 
 personale ha libero anche una mezza giornata in occasione del giovedì grasso e del
 lunedì grasso, come pure il pomeriggio della vigilia di Natale e il pomeriggio di san
-Silvestro.31
-4 Per gli impiegati del Tribunale federale che lavorano altrove valgono le prescrizio-
+Silvestro.29
+4 Per gli impiegati del Tribunale federale che lavorano altrove valgono le prescrizioni federali in vigore per le relative sedi.30
 
-ni federali in vigore per le relative sedi.32
 Art. 41
 
 Vacanze
@@ -969,23 +934,22 @@ Vacanze
 
 a.
 
-6 settimane di vacanza fino all’anno civile incluso in cui compiono il
+sei settimane di vacanza fino all’anno civile incluso in cui compiono il
 20° anno d’età;
 
 b.
 
-5 settimane di vacanza a partire dall’anno civile in cui compiono il 21° anno
-d’età;
+cinque settimane di vacanza a partire dall’anno civile in cui compiono il
+21° anno d’età;
 
 c.
 
-6 settimane di vacanza a partire dall’anno civile in cui compiono il 50° anno
-d’età;
+sei settimane di vacanza a partire dall’anno civile in cui compiono il 50° anno d’età;
 
 d.
 
-7 settimane di vacanza a partire dall’anno civile in cui compiono il 60° anno
-d’età.
+sette settimane di vacanza a partire dall’anno civile in cui compiono il
+60° anno d’età.
 
 2 Le vacanze devono essere stabilite in modo da non pregiudicare l’andamento del
 
@@ -1007,8 +971,8 @@ essere presi in considerazione.
 
 analogia.
 
-31
-32
+29
+30
 
 14
 
@@ -1017,9 +981,9 @@ Introdotto dal n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 200
 Introdotto dal n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5627).
 
-Personale del Tribunale federale
-
 172.220.114
+
+Personale del TF
 
 Sezione 10: Altre prestazioni del datore di lavoro
 Art. 43
@@ -1068,41 +1032,48 @@ e.
 
 le spese di rappresentanza.
 
-Art. 46
+Art. 4631
 
 Premi di fedeltà
 (art. 32 lett. b LPers)
 
-1 Un premio di fedeltà può essere attribuito dopo 5 anni d’impiego, per i cancellieri
+1 Un premio di fedeltà può essere attribuito dopo cinque anni d’impiego, per i can-
 
-la prima volta dopo 10 anni, e in seguito dopo ogni 5° anno d’impiego.
+cellieri la prima volta dopo 10 anni, e in seguito dopo ogni 5° anno d’impiego.
 2 Il premio di fedeltà consiste in:
 
 a.
 
-due settimane di congedo pagato dopo il 5°, il 10° e il 15° anno d’impiego;
+metà di uno stipendio mensile dopo il 5°, il 10° e il 15° anno d’impiego;
 
 b.
 
-un mese di congedo pagato dopo il 20° anno e in seguito dopo ogni 5° anno
+uno stipendio mensile dopo il 20° anno e in seguito dopo ogni 5° anno
 d’impiego.
 
-3 Il premio di fedeltà può essere corrisposto in contanti al massimo per la metà. Per
+3 Il premio di fedeltà viene in linea di principio corrisposto in contanti. D’intesa con
 
-motivi particolari il premio può essere eccezionalmente corrisposto in contanti per
-più della metà.
-4 Il premio può essere rifiutato totalmente o in parte agli impiegati le cui prestazioni
-o il cui comportamento sono soltanto parzialmente soddisfacenti.
-5 Per determinare il numero degli anni d’impiego, sono presi in considerazione,
+il superiore e a titolo eccezionale gli impiegati lo possono prendere sotto forma di
+congedo pagato.
 
-indipendentemente dal tasso d’occupazione, i rapporti di lavoro presso unità ammi15
+31
+
+Nuovo testo giusta il n. I dell’O del TF del 3 ago. 2009, in vigore dal 1° set. 2009
+(RU 2009 3961).
+
+15
 
 172.220.114
 
 Personale federale
 
-nistrative della Confederazione. Il periodo di tirocinio secondo la legislazione sulla
-formazione professionale non è preso in considerazione.
+4 Il premio può essere rifiutato totalmente o in parte agli impiegati le cui prestazioni
+o il cui comportamento sono soltanto parzialmente soddisfacenti.
+5 Per determinare il numero degli anni d’impiego sono presi in considerazione,
+
+indipendentemente dal tasso d’occupazione, i rapporti di lavoro presso unità
+amministrative della Confederazione. Il periodo di tirocinio secondo la legge del
+13 dicembre 200232 sulla formazione professionale non è preso in considerazione.
 Art. 47
 
 Proposte di miglioramento
@@ -1148,6 +1119,11 @@ Spese di procedura e ripetibili
 
 volti in un procedimento civile o penale in seguito all’esercizio della loro attività di
 servizio, se:
+
+32
+
+16
+
 a.
 
 il procedimento è in relazione con l’attività di servizio;
@@ -1160,9 +1136,15 @@ c.
 
 la Confederazione ha un interesse allo svolgimento del processo.
 
-2 Fintanto che la decisione non sia cresciuta in giudicato, sono fornite unicamente
+RS 412.10
 
+172.220.114
+
+Personale del TF
+
+2 Fintanto che la decisione non sia cresciuta in giudicato, sono fornite unicamente
 garanzie di pagamento. Per motivi importanti le spese possono essere eccezionalmente rimborsate prima della crescita in giudicato della decisione.
+
 Art. 50
 
 Versamento di indennità
@@ -1171,12 +1153,6 @@ Versamento di indennità
 1 Se il datore di lavoro disdice i rapporti di lavoro senza che agli impiegati sia impu-
 
 tata una colpa, hanno diritto a un’indennità, fatto salvo il capoverso 4:
-16
-
-Personale del Tribunale federale
-
-172.220.114
-
 a.
 
 gli impiegati che rivestono una funzione altamente specializzata, per la quale
@@ -1238,7 +1214,15 @@ pendio mensile e al massimo a due stipendi annuali.
 corrisponde:
 
 33
-34
+
+Nuova espr. giusta il n. I dell’O del TF del 21 ago. 2008, in vigore dal 1° lug. 2008
+(RU 2008 4299). Di detta modifica é stato tenuto conto in tutto il presente testo.
+
+17
+
+172.220.114
+
+Personale federale
 
 a.
 
@@ -1249,16 +1233,7 @@ b.
 almeno a tre stipendi mensili e al massimo a due stipendi annuali negli altri
 casi.
 
-Nuova espr. giusta il n. I dell’O del TF del 21 ago. 2008, in vigore dal 1° lug. 2008
-(RU 2008 4299). Di detta modifica é stato tenuto conto in tutto il presente testo.
-RS 220
-
-17
-
-172.220.114
 Art. 52
-
-Personale federale
 
 Prestazioni in caso d’impegno in organizzazioni internazionali
 (art. 17 e 18 cpv. 2 Lpers)
@@ -1304,6 +1279,21 @@ Comunicazione
 
 Il salario assicurabile è comunicato a PUBLICA quale stipendio determinante dal
 servizio del personale del Tribunale federale.
+34
+35
+36
+
+18
+
+RS 220
+Introdotta dal n. I dell’O del TF del 21 ago. 2008, in vigore dal 1° lug. 2008
+(RU 2008 4299).
+RS 172.220.111.3
+
+172.220.114
+
+Personale del TF
+
 Art. 52c
 
 Partecipazione al riscatto
@@ -1312,26 +1302,12 @@ Partecipazione al riscatto
 Il datore di lavoro può partecipare al riscatto regolamentare finanziandolo mediante i
 propri crediti per il personale se, in occasione di una nuova assunzione, la previdenza sembra inadeguata rispetto all’importanza della funzione e delle qualifiche della
 persona da assumere.
-35
-36
-
-18
-
-Introdotta dal n. I dell’O del TF del 21 ago. 2008, in vigore dal 1° lug. 2008
-(RU 2008 4299).
-RS 172.220.111.3
-
-Personale del Tribunale federale
-
 Art. 52d
-
-172.220.114
 
 Congedo
 (art. 17 e 31 cpv. 5 LPers)
 
 1 In caso di congedo non pagato o parzialmente pagato la copertura assicurativa
-
 rimane immutata per almeno due mesi.
 2 Se il datore di lavoro accorda un congedo non pagato o parzialmente pagato di più
 di due mesi, prima dell’inizio di tale congedo conviene con l’impiegato se e come
@@ -1376,7 +1352,13 @@ infruttuosi senza che vi fosse colpa dell’impiegato.
 e l’importo della stessa sono disciplinati nel Regolamento di previdenza per gli
 impiegati e i beneficiari di rendite della Cassa di previdenza della Confederazione
 (RPIC).
+
+19
+
+172.220.114
 Art. 52f
+
+Personale federale
 
 Rendita transitoria
 (art. 32k cpv. 2 LPers)
@@ -1385,16 +1367,6 @@ Rendita transitoria
 
 toria secondo il RPIC, il datore di lavoro assume una parte dei costi per il finanziamento della rendita transitoria effettivamente percepita. L’importo della partecipazione del datore di lavoro è disciplinato nell’allegato 1 dell’ordinanza del 3 luglio
 200137 sul personale federale.
-37
-
-RS 172.220.111.3
-
-19
-
-172.220.114
-
-Personale federale
-
 2 Il diritto alla partecipazione del datore di lavoro non sussiste se la durata del rap-
 
 porto di lavoro che precede immediatamente il pensionamento è inferiore a cinque
@@ -1447,6 +1419,16 @@ di cui al capoverso 1 lettere b e c.
 4 Gli impiegati informano l’autorità competente sui fatti che possono far sorgere
 
 l’obbligo di autorizzazione.
+37
+
+20
+
+RS 172.220.111.3
+
+172.220.114
+
+Personale del TF
+
 Art. 56
 
 Obbligo di fornire tutto o parte del reddito ricavato da attività
@@ -1456,13 +1438,6 @@ a favore di terzi
 1 L’autorizzazione di esercitare un’attività accessoria può essere gravata dell’obbligo
 
 di fornire al datore di lavoro una parte del reddito corrispondente.
-
-20
-
-Personale del Tribunale federale
-
-172.220.114
-
 2 Se l’attività esercitata a favore di terzi riveste un notevole interesse per la Confede-
 
 razione, gli impiegati possono essere esentati totalmente o in parte dall’obbligo di
@@ -1501,17 +1476,6 @@ autorizzazione scritta del datore di lavoro.
 lettera c della legge federale del 13 dicembre 200238 sull’Assemblea federale.39
 Art. 5940
 
-Sezione 12: Violazione degli obblighi professionali
-Art. 60
-
-Inchiesta amministrativa
-(art. 25 LPers)
-
-1 L’inchiesta amministrativa è intesa ad accertare se sussiste una situazione che
-
-richiede, nell’interesse pubblico, un intervento d’ufficio.
-2 L’inchiesta amministrativa non è diretta contro una determinata persona.
-
 38
 39
 40
@@ -1528,6 +1492,16 @@ Abrogato dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 200
 
 Personale federale
 
+Sezione 12: Violazione degli obblighi professionali
+Art. 60
+
+Inchiesta amministrativa
+(art. 25 LPers)
+
+1 L’inchiesta amministrativa è intesa ad accertare se sussiste una situazione che
+
+richiede, nell’interesse pubblico, un intervento d’ufficio.
+2 L’inchiesta amministrativa non è diretta contro una determinata persona.
 3 L’inchiesta amministrativa è condotta da organi d’inchiesta non operanti nel set-
 
 tore in causa. Essa può essere affidata a persone esterne al Tribunale federale.
@@ -1575,6 +1549,19 @@ modifica dell’ambito di attività.
 
 per negligenza grave possono inoltre essere pronunciate le misure disciplinari
 seguenti:
+
+41
+42
+
+22
+
+RS 172.021
+RS 172.021
+
+172.220.114
+
+Personale del TF
+
 a.
 
 riduzione dello stipendio fino al 10 per cento, per un anno al massimo;
@@ -1584,23 +1571,7 @@ b.
 multa fino a 1/5 dello stipendio mensile lordo;
 
 c.43 cambiamento della durata del lavoro.
-
-41
-42
-43
-
-22
-
-RS 172.021
-RS 172.021
-Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5627).
-
-Personale del Tribunale federale
-
 Art. 63
-
-172.220.114
 
 Prescrizione
 (art. 25 LPers)
@@ -1654,9 +1625,12 @@ c.
 
 2 Simultaneamente, possono essere ridotti o soppressi lo stipendio e altre prestazioni.
 
+43
 44
 45
 
+Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5627).
 RS 170.32
 RS 170.321
 
@@ -1719,13 +1693,13 @@ Computo delle prestazioni delle assicurazioni sociali sullo stipendio
 
 curazione contro gli infortuni (SUVA) o di un’altra assicurazione obbligatoria contro gli infortuni sono computate sullo stipendio al quale l’impiegato ha diritto in caso
 di malattia o infortunio. Le rendite e le indennità giornaliere dell’assicurazione per
-l’invalidità sono computate nella misura in cui, aggiunte allo stipendio comprensivo
 24
-
-Personale del Tribunale federale
 
 172.220.114
 
+Personale del TF
+
+l’invalidità sono computate nella misura in cui, aggiunte allo stipendio comprensivo
 delle prestazioni computate dell’assicurazione militare, della SUVA o di un’altra
 assicurazione obbligatoria contro gli infortuni, superano lo stipendio al quale
 l’impiegato aveva diritto prima della riduzione.
@@ -1748,7 +1722,7 @@ dell’importo corrispondente.
 3 Per la durata dell’istruzione di base può essere chiesta la restituzione dello stipen-
 
 dio, nella misura in cui eccede l’importo dell’indennità per perdita di guadagno, se il
-rapporto di lavoro è durato meno di 4 anni.
+rapporto di lavoro è durato meno di quattro anni.
 4 In caso di servizio volontario lo stipendio può essere versato al massimo durante
 
 10 giorni lavorativi all’anno.
@@ -1782,7 +1756,6 @@ due mesi.
 2 Se i rapporti di lavoro sono di durata determinata il pagamento continuato dello
 
 stipendio secondo il capoverso 1 termina con la scadenza del contratto.
-
 25
 
 172.220.114
@@ -1851,11 +1824,11 @@ Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2008, in vigore dal 1° g
 RS 172.220.111.3
 RS 220
 
-Personale del Tribunale federale
+172.220.114
+
+Personale del TF
 
 b.
-
-172.220.114
 
 il collocamento degli impiegati minacciati di licenziamento presso un datore
 di lavoro che non sia la Confederazione;
@@ -2003,9 +1976,9 @@ Introdotto dal n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 200
 RS 151.1
 RS 172.327.1
 
-Personale del Tribunale federale
-
 172.220.114
+
+Personale del TF
 
 Sezione 16: Protezione giuridica
 Art. 81
@@ -2184,9 +2157,9 @@ Abrogata dal n. I dell’O del TF del 20 nov. 2006, con effetto dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del TF del 20 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5627).
 
-Personale del Tribunale federale
-
 172.220.114
+
+Personale del TF
 
 d.
 
