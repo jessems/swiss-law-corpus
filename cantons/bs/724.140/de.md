@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "724.140"
 title: "Verordnung über die Inanspruchnahme der Allmend"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/14999/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/15001/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3559"
 format: "pdf"
 ---
@@ -14,25 +14,56 @@ Allmendverordnung
 724.140
 
 Verordnung über die Inanspruchnahme der Allmend
-(Allmendverordnung)1)
-Vom 5. November 1974
+(Allmendverordnung)
+Vom 4. August 2009
 Der Regierungsrat des Kantons Basel-Stadt, gestützt auf das Gesetz
 über die Inanspruchnahme der Allmend durch die Verwaltung und
-durch Private vom 24. März 19272) und auf das Bau- und Planungsgesetz vom 17. November 19993), beschliesst:4)
-I. Anfragepflicht5)
-§ 1.6) Wer die Allmend des Kantons oder der Einwohnergemeinde
-der Stadt Basel durch Bauten, Anlagen, Leitungen, Mobiliar, Aufschriften und Bemalungen, als Lager- oder Abstellplatz oder für Bepflanzungen benutzen oder öffentliche Bauten und Anlagen auf Allmend verändern will, muss vorher eine Anfrage an das Tiefbauamt
-richten.
+durch Private vom 24. März 19271) und auf das Bau- und Planungsgesetz (BPG) vom 17. November 19992), beschliesst:
+
+I. Bewilligungspflicht
+1. Bewilligungspflichtige Allmendnutzung
+§ 1. Eine Bewilligung ist erforderlich für jede über den Gemeingebrauch hinausgehende Benutzung der Allmend, insbesondere für bauliche Massnahmen und Grabungen, die Benutzung durch Bauten und
+Anlagen, als Standort von Mobiliar, Pflanzentrögen und anderen Gegenständen; zur Licht- und Schallprojektion, zur Bewirtung, Unterhaltung, zur Werbung oder als Lagerplatz.
 2
-Das Tiefbauamt kann im Einvernehmen mit der Stadtbildkommission Ausnahmen von der Anfragepflicht für Vorhaben zulassen, die
-keiner Baubewilligung bedürfen und gebührenfrei zugelassen werden
-können.
-3
 Die besonderen Vorschriften über Messen und Märkte, das Gastgewerbe und über den Strassenverkehr bleiben vorbehalten.
-4
-Die Landgemeinden ordnen die Benutzung der Allmend im Rahmen
-des übergeordneten Rechts selbständig.
-§ 1a.7) Reklamereiter, Plakatständer und Ähnliches werden nur auf
+3
+Soweit für die Allmendnutzung eine Verleihung von Benützungsrechten im Sinne von § 15ff. des Gesetzes über die Inanspruchnahme
+der Allmend durch die Verwaltung und durch Private vom 24. März
+1927 erforderlich ist, richtet sich das Verfahren nach den entsprechenden Vorschriften dieses Gesetzes.
+§ 2. Bewilligungen auf dem Areal der Rheinhäfen im Zusammenhang mit der Nutzung der Landflächen oder Gewässern können durch
+das Tiefbauamt koordiniert und erteilt werden. Die zuständige Behörde der Schweizerischen Rheinhäfen ist jeweils als prüfende Fachinstanz mit einzubeziehen. Deren Entscheid gilt als verbindlich.
+§ 3. Die Landgemeinden ordnen die Benutzung der Allmend im
+Rahmen des übergeordneten Rechts selbständig.
+2. Nicht bewilligungspflichtige Allmendnutzung
+§ 4. Von der Bewilligungspflicht ausgenommen sind folgende Arten
+der Allmendnutzung:
+a) musikalische oder theatralische Darbietungen im Rahmen der
+Vorschriften der Verordnung betreffend Strassenmusizieren vom
+17. März 1981;
+b) der Aushang von Flaggen ohne Werbecharakter, oder Darstellungen an öffentlichen Feiertagen und während Anlässen, an denen
+die Beflaggung üblich ist oder im öffentlichen Interesse liegt.
+1)
+2)
+
+SG 724.100.
+SG 730.100.
+
+1
+1. 1. 2010 83
+
+724.140
+
+Allmend
+
+2
+
+Die Befreiung von der Bewilligungspflicht entbindet nicht von der
+Pflicht, die Vorschriften des materiellen Rechts einzuhalten.
+3
+Das Tiefbauamt kann im Einvernehmen mit der Stadtbildkommission weitere Arten der Allmendnutzung von der Bewilligungspflicht
+entbinden.
+3. Beschränkung der Bewilligung
+§ 5. Reklamereiter, Plakatständer und Ähnliches werden nur auf
 begründetes Gesuch bewilligt, wenn
 a) sie auf Geschäftsräume hinweisen, die sich nicht im Erdgeschoss
 befinden oder die nicht über ein von der Strasse einzusehendes
@@ -40,165 +71,105 @@ Schaufenster verfügen, und
 b) der Zugang und die Sicht auf die Schaufenster sowie zum Eingang
 im Erdgeschoss nicht beeinträchtigt werden, und
 c) die örtlichen Verhältnisse es zulassen.
+§ 6. Werbeveranstaltungen auf der Allmend werden nur auf begründetes Gesuch bewilligt, wenn sie aufgrund eines präventiven, sportlichen oder kulturellen Charakters im öffentlichen Interesse liegen.
 
-1)
+II. Verfahrensarten
+1. Ordentliches Bewilligungsverfahren
+§ 7. Im ordentlichen Bewilligungsverfahren werden die Vorhaben öffentlich angezeigt. Das Tiefbauamt legt fest, welche Unterlagen einzureichen sind.
+2. Vereinfachtes Bewilligungsverfahren
+§ 8. Im vereinfachten Bewilligungsverfahren ohne Publikation werden Vorhaben von geringer Bedeutung, die keine wesentliche Beeinträchtigung Dritter hervorrufen, geprüft. Das Tiefbauamt führt eine
+Liste der Vorhaben, die dieser Anforderung genügen. Es legt fest, welche Unterlagen einzureichen sind.
+3. Reservationen für Grossanlässe
+§ 9. Reservationen von Veranstaltungsorten für Anlässe, welche
+ganze Plätze oder Anlagen beanspruchen, sind mittels Verfügung zu eröffnen. Reservationen verfallen automatisch 3 Monate vor dem ersten
+reservierten Zeitpunkt, wenn bis dahin kein vollständiges Begehren
+zur entsprechenden Reservation eingereicht wurde.
 
-Titel, Ingress, §§ 1, 2, 3, 5 und 26 in der Fassung von § 109 der Bau- und PlanungsV vom 19. 12. 2000 (wirksam seit 1. 1. 2001, SG 730.110).
-2)
-SG 724.100.
-3)
-SG 730.100.
-4)
-Ingress: Siehe Fussnote 1.
-5)
-Überschriften I und II in der Fassung von § 109 der Bau- und PlanungsV vom
-19. 12. 2000 (wirksam seit 1. 1. 2001, SG 730.110).
-6)
-§ 1 samt Titel: Siehe Fussnote 1.
-7)
-§ 1a eingefügt durch RRB vom 9. 11. 2004 (wirksam seit 1. 1. 2005).
+2
 
-1
-1. 1. 2005 69
+Allmendverordnung
+
+724.140
+
+III. Zuständigkeit und Koordination
+1. Tiefbauamt
+§ 10. Wenn nichts anderes bestimmt ist, ist das Tiefbauamt für den
+Vollzug der Vorschriften bezüglich Allmend zuständig.
+2. Koordinationspflicht
+§ 11. Das Tiefbauamt sorgt für eine ausreichende Koordination der
+Verfahren und der Beurteilungen, wenn ein Vorhaben von mehreren
+Stellen zu prüfen ist.
+2
+Es überwacht die Ausführung bzw. Durchführung.
+3
+Es erlässt die zur Erfüllung seiner Aufgaben nötigen Verfügungen.
+§ 12. Ist ein Vorhaben auf der Allmend von mehreren Behörden zu
+prüfen, sind die Entscheide aufeinander abzustimmen.
+
+IV. Ablauf des Bewilligungsverfahrens
+1. Allmendnutzungsbegehren
+§ 13. Begehren sind auf dem amtlichen Formular einzureichen. Die
+zur Prüfung des Vorhabens nötigen Pläne und Beschreibungen sowie
+Anträge auf Ausnahmebewilligungen sind beizulegen.
+2
+Das Begehren ist von der Gesuchstellerin oder dem Gesuchsteller
+und der von ihr bezeichneten verantwortlichen natürlichen Person im
+Original zu unterzeichnen, soweit es nicht mit Zustimmung des Tiefbauamtes per E-Mai eingereicht wird.
+3
+Auf unvollständige Begehren tritt das Tiefbauamt nicht ein.
+2. Beurteilung
+a) Zulassungs- und Prüfungsverfahren
+§ 14. Das Tiefbauamt führt eine Vorprüfung durch. Sind die Gesuchsunterlagen vollständig, überweist es das Begehren an die zur Mitwirkung zuständigen Behörden.
+2
+Das Tiefbauamt kann zur Abklärung von Grundsatzfragen oder wesentlichen Teilfragen ein Zulassungsverfahren durchführen. Nach Abschluss des Zulassungsverfahrens wird das Prüfungsverfahren eingeleitet.
+3
+Werden bei der Vorprüfung oder im Zulassungsverfahren schwerwiegende Verstösse gegen öffentlichrechtliche Vorschriften festgestellt, wird das Begehren ohne Publikation abgewiesen.
+
+3
+1. 1. 2010 83
 
 724.140
 
 Allmend
 
-II. Planzirkulation8)
-1. Zweck9)
-§ 2.9) Die Planzirkulation dient der Koordination von Bauvorhaben
-mit bestehenden Bauten und Anlagen auf Allmend und auf Grundstücksteilen, die in Nutzungsplänen als künftige Allmend bezeichnet
+b) Stellungnahmen mitwirkender Behörden
+§ 15. Das Tiefbauamt entscheidet aufgrund einer umfassenden Interessenabwägung über die Stellungnahmen mitwirkender Behörden.
+2
+Ausgenommen sind Stellungnahmen, die eine Rechtsnorm als verbindlich bezeichnet.
+3
+Ablehnende Stellungnahmen sowie Anträge für Auflagen oder Bedingungen sind von den mitwirkenden Behörden zu begründen.
+c) Bearbeitungsfristen
+§ 16. Im Zulassungsverfahren erfolgt die Prüfung durch die mitwirkenden Behörden in der Regel parallel je innerhalb von zwei Wochen.
+2
+Im Prüfungsverfahren bearbeiten die mitwirkenden Behörden die
+Begehren je innerhalb von zwei Wochen. Bei komplizierten Begehren
+kann das Tiefbauamt eine Verlängerung der Frist für eine mitwirkende
+Behörde gewähren, soweit damit die Bearbeitungsfrist des Tiefbauamts gemäss § 22 eingehalten werden kann.
+d) Fristüberschreitung
+§ 17. Werden Bearbeitungsfristen nicht eingehalten, kann das Tiefbauamt die säumige Behörde nochmals zur Stellungnahme aufbieten
+oder andere Behörden oder Sachverständige mit den Beurteilungen
+beauftragen, die es für seinen Entscheid braucht.
+e) Sachverständige
+§ 18. Bei Vorhaben, deren Prüfung Sachwissen erfordert, über das
+die mitwirkenden Behörden selbst nicht verfügen, kann das Tiefbauamt auf Kosten der Gesuchstellerin oder des Gesuchstellers externe
+Sachverständige beiziehen.
+3. Auflage- und Einspracheverfahren
+a) Publikation
+§ 19. Das Tiefbauamt zeigt Gesuche, die im ordentlichen Verfahren
+behandelt werden, im Kantonsblatt an.
+b) Einsichtnahme
+§ 20. Die Gesuchsunterlagen können während der Einsprachefrist
+beim Tiefbauamt (zentrale Anlaufstelle) eingesehen werden.
+c) Einsprachen
+§ 21. Einsprachen sind innert 30 Tagen nach der Publikation des Begehrens im Kantonsblatt im Doppel beim Tiefbauamt einzureichen. Sie
+müssen eine Begründung enthalten.
+2
+Privatrechtliche Ansprüche können nicht geltend gemacht werden.
+3
+Das Tiefbauamt stellt die Einsprachen der Gesuchstellerin oder dem
+Gesuchsteller zu. Es setzt ihr oder ihm eine Frist zur Stellungnahme,
+wenn die Einwände nicht offensichtlich unzulässig oder unbegründet
 sind.
-2
-Sie soll sicherstellen, dass Benutzungen, die keiner Baubewilligung
-bedürfen, den Anforderungen an die Gestaltung des öffentlichen
-Grundes und seiner Ausstattung genügen.
-2. Verfahren10)
-§ 3.10) Vorhaben, die einer Planzirkulation bedürfen, sind in Plänen
-der amtlichen Vermessung oder des Leitungskatasters darzustellen
-und wenn nötig zu beschreiben. Die Pläne sind dem Tiefbauamt im Format A 4 im Doppel einzureichen. Pläne des bestehenden Zustands dürfen nicht älter als 3 Monate sein.
-2
-Das Tiefbauamt legt Gesuche Privater, die keiner Baubewilligung
-bedürfen, aber Interessen Dritter beeinträchtigen könnten, während
-mindestens 30 Tagen öffentlich auf. Es weist durch öffentliche Anzeige
-auf die Planauflage und darauf hin, dass Einsprachen innerhalb von
-30 Tagen nach der Publikation der Anzeige mit schriftlicher Begründung an das Tiefbauamt zu richten sind.
-3
-Es übergibt die Gesuche zur Stellungnahme:
-a) den Verwaltungsabteilungen, Anstalten und Unternehmen, die
-die Allmend zum Bau, zum Betrieb und zur Ausstattung öffentlicher Verkehrswege und Leitungsnetze in Anspruch nehmen;
-b) dem Amt Stadtgärtnerei und Friedhöfe, wenn Vegetation oder
-Grünflächen betroffen sind;
-c) der Begutachterin oder dem Begutachter der Stadtbildkommission, wenn es sich um raumwirksame Vorhaben handelt, die keiner
-Baubewilligung bedürfen;
-d) dem Forstamt beider Basel, wenn es sich um Vorhaben im Wald
-oder innerhalb des gesetzlichen Waldabstandes von 15 m handelt,
-die keiner Baubewilligung bedürfen.
-4
-Es kann den Beteiligten Frist zur Stellungnahme setzen und Schweigen als Zustimmung werten. Bei Meinungsverschiedenheiten bemüht
-es sich um eine Verständigung.
-5
-Gesuche für Veranstaltungen auf Allmend, die der Bildung, der Unterhaltung, der Geselligkeit oder ähnlichen Zwecken dienen, werden
-öffentlich aufgelegt, wenn die Veranstaltungen länger als fünf Tage
-dauern und Lautsprecher oder laute Musikinstrumente verwendet
-oder vergleichbare Immissionen verursacht werden.
-
-8)
-
-Überschrift II: Siehe Fussnote 5.
-§ 2 samt Titel: Siehe Fussnote 1.
-10)
-§ 3: Titel sowie Abs. 1–4: Siehe Fussnote 1. Abs. 5 beigefügt durch RRB vom
-25. 3. 2003 (wirksam seit 3. 4. 2003).
-9)
-
-2
-
-Allmendverordnung
-
-724.140
-
-3. Folgen11)
-§ 4.11) Werden gegen das Vorhaben im Planzirkulationsverfahren
-keine Hinderungsgründe geltend gemacht, erteilt das Tiefbauamt seine
-Zustimmung zu den nötigen Planungs-, Bewilligungs- und Verleihungsverfahren. Es entscheidet über Gesuche um Allmendbenutzung und
-dagegen erhobene Einsprachen, wenn es dafür zuständig ist. Vorhaben,
-die keiner behördlichen Zulassung bedürfen, gibt es zur Ausführung
-frei.
-2
-Wird die Zulässigkeit des Vorhabens im Planzirkulationsverfahren
-ganz oder teilweise verneint, entscheidet das Tiefbauamt nach einer Interessenabwägung. Gegen seinen Entscheid kann Rekurs beim Baudepartement erhoben werden. Rekurse der kantonalen Verwaltung und
-unselbständiger Anstalten des Kantons an das Verwaltungsgericht sind
-ausgeschlossen.
-3
-Die Planzirkulation ist zu wiederholen, wenn nicht innerhalb eines
-Jahres eine Baubewilligung beantragt wird oder innerhalb von zwei
-Jahren mit der Erstellung nicht baubewilligungspflichtiger Bauten und
-Anlagen begonnen wird. Das Tiefbauamt kann Ausnahmen zulassen.
-Die Gültigkeitsdauer von Bewilligungen richtet sich nach den Erlassen, die ihre Erteilung regeln.
-4. Ausnahmen12)
-§ 5.12) Für Arbeiten an Hausanschlüssen und dringende Reparaturen
-ist keine Planzirkulation erforderlich.
-2
-Das Tiefbauamt kann allgemein oder im Einzelfall weitere Ausnahmen oder einfachere Verfahren zulassen, wenn keine öffentlichen Interessen und keine schutzwürdigen privaten Interessen berührt werden.
-3
-Wenn keine Planzirkulation erforderlich ist, ist eine Aufgrabungsbewilligung (§ 8) einzuholen.
-4
-Das Tiefbauamt kann auch Vorhaben, die einer Baubewilligung bedürfen, durch die für den Stadtbildschutz zuständige Behörde prüfen
-lassen. Die Stellungnahme gilt in diesem Fall auch für das Baubewilligungsverfahren, sofern nicht Einsprachen oder ein Vorbehalt im Beurteilungsbericht eine weitere Prüfung erfordern.
-III. Vornahme der Arbeiten in der Allmend
-§ 6. Für die Vornahme der Grabarbeiten in der Allmend und die Wiederherstellung aufgebrochener Strassen, Trottoirs, Plätze und Promenaden erlässt das Baudepartement besondere Vorschriften.
-
-11)
-
-§ 4: Titel sowie Abs. 2 und 3 in der Fassung von § 109 der Bau- und PlanungsV
-vom 19. 12. 2000 (wirksam seit 1. 1. 2001, SG 730.110); Abs. 1 in der Fassung
-des RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002).
-12)
-§ 5 samt Titel: Siehe Fussnote 1.
-
-3
-1. 1. 2005 69
-
-724.140
-
-Allmend
-
-§ 7. Die Absteckung auf dem Terrain haben die betreffenden Verwaltungen und Betriebe zu besorgen; sind jedoch auf dem Terrain zukünftiger Strassen und Plätze noch keine genügenden Anhaltspunkte vorhanden, so wird das Tiefbauamt die Strassenlinien oder die Strassenachse in Höhe und Richtung abstecken lassen. Zu diesen Arbeiten
-kann auch das Grundbuch- und Vermessungsamt beigezogen werden.13)
-2
-Muss bei der Ausführung von den bewilligten Plänen abgewichen
-werden, sind dem Tiefbauamt Ergänzungspläne einzureichen.
-§ 8. Vor Inangriffnahme von Grabarbeiten in der Allmend ist das Gesuch um eine Aufgrabungsbewilligung bei der Allmendverwaltung des
-Tiefbauamtes einzureichen, wobei gleichzeitig Termin und Strecke der
-auszuführenden Arbeiten mitzuteilen sind. Bei dringenden Reparaturen an Leitungen und dergleichen ist eine nachträgliche Bewilligung
-einzuholen.
-§ 9. Das Tiefbauamt orientiert die zuständigen Stellen des Sicherheitsdepartementes14) über die vorgesehenen Aufgrabungen. Gesuche
-für Strassenabsperrungen sind dem Tiefbauamt mindestens zehn Tage
-vor Beginn der Arbeiten zu unterbreiten. Die Bewilligung wird im Einvernehmen mit dem Sicherheitsdepartement14) erteilt.
-§ 10.15) Die Verwaltungen und Betriebe haben vor Beginn der Grabarbeiten ihre Unternehmer über bereits vorhandene Leitungen und andere Objekte zu orientieren und sie auf alle mit der Arbeit verbundenen Gefahren und Verantwortlichkeiten aufmerksam zu machen.
-§ 11. Die Veranlasser der Aufgrabungen haben für die Sicherheit des
-Verkehrs im Bereich der Baustellen zu sorgen und die von der Allmendverwaltung des Tiefbauamtes oder von den zuständigen Polizeiorganen für die Verkehrssicherheit und Ordnung auf der Baustelle getroffenen Anordnungen zu befolgen.
-§ 12.16)
-§ 13. Bei jeder Aufgrabung ist durch eine oder mehrere Tafeln die
-Verwaltung zu bezeichnen, welche die Arbeiten vornimmt.
-
-13)
-
-§§ 7 Abs. 1, 15 und 18 Abs. 1: «Vermessungsamt» geändert in «Grundbuchund Vermessungsamt» durch § 109 der Bau- und PlanungsV vom 19. 12. 2000
-(wirksam seit 1. 1. 2001, SG 730.110).
-14)
-§§ 9, 17 Abs. 1 sowie 34: Umbenennung «Polizei- und Militärdepartement des
-Kantons Basel-Stadt» in «Sicherheitsdepartement des Kantons Basel-Stadt»
-durch RRB vom 14. 9. 2004 (wirksam seit 1. 1. 2005).
-15)
-§§ 10, 18 Abs. 1 und 19: Bei den Bezeichnungen «öffentliche Betriebe» bzw.
-«öffentliche Verwaltungen» «öffentlich» gestrichen durch RRB vom 21. 3.
-2000 (wirksam seit 26. 3. 2000).
-16)
-§§ 12, 35 und 36 aufgehoben durch § 109 der Bau- und PlanungsV vom 19. 12.
-2000 (wirksam seit 1. 1. 2001, SG 730.110).
 
 4
 
@@ -206,193 +177,274 @@ Allmendverordnung
 
 724.140
 
-§ 14. Wenn bei einer Aufgrabung Leitungen oder andere Objekte
-freigelegt oder beschädigt werden, so ist diejenige Instanz, welche die
-Arbeiten ausführen lässt, verpflichtet, den in Betracht kommenden Eigentümern der Anlage sofort Mitteilung zu machen.
-§ 15.17) Die Verwaltungen und Betriebe haben das Grundbuch- und
-Vermessungsamt über die vorzunehmenden Einmessungen neuer und
-freigelegter alter Leitungen und Einrichtungen zur Nachführung des
-Leitungskatasters rechtzeitig in Kenntnis zu setzen und bei diesen Arbeiten die gewünschten Auskünfte zu erteilen. Neue Leitungen sollen
-vor dem Zudecken der Gräben, Schächte vor dem Anbringen der Dekkenschalung, eingemessen werden können.
-IV. Kostenverteilung bei Beschädigungen, Verlegungen und
-Sicherung von Leitungen, Geleisen und Vermessungsfixpunkten
-§ 16. Bei Beschädigungen von Leitungen, Geleisen, Vermessungsfixpunkten und anderen Einrichtungen hat diejenige Instanz für die Kosten aufzukommen, die den Schaden verursacht hat.
-§ 17. Bedingt die Ausführung von Leitungs- und Geleiseanlagen, Fixpunktversicherungen und Strassenkorrektionen die Verlegung von
-Einrichtungen anderer Verwaltungen und Betriebe, so hat diejenige
-Verwaltung, welche die Verlegung veranlasst, deren Kosten wie folgt zu
-übernehmen:
-– Die veranlassende Instanz hat die gesamten Kosten zu übernehmen,
-wenn die Forderung des einzelnen Eigentümers (Industrielle Werke,
-Verkehrsbetriebe, Sicherheitsdepartement18)) nicht mehr als
-Fr. 5000.– beträgt. Sind die Kosten höher, so wird die Entschädigung
-wie folgt berechnet:
-– Bei einem Alter der Leitungen oder Einrichtungen von weniger als
-15 Jahren fallen die Kosten ebenfalls zu Lasten des Veranlassers. Für
-jedes weitere Jahr hat der Eigentümer der Leitungen oder Einrichtungen einen Kostenanteil von 3% des Neuwertes zu übernehmen.
-Nach 48 Jahren kommt somit jede Entschädigung in Wegfall.
+V. Entscheid
+1. Form, Inhalt und Bearbeitungsfrist
+§ 22. Das Tiefbauamt entscheidet über das Begehren in Verfügungsform.
 2
-Wird mit den vorzunehmenden Änderungen eine wesentliche Verbesserung der bestehenden Anlage erzielt, so ist der Mehrwert ganz
-durch den Eigentümer der Einrichtung zu übernehmen.
+Im Entscheid werden auch die Dauer, Gebühr und Auflagen sowie
+allfällige Abnahme-, Freigabe- und Anzeigebestimmungen festgelegt
+und die Entscheide, Bedingungen und Auflagen von übergeordneten
+und mitwirkenden eidgenössischen, kantonalen und kommunalen Behörden eröffnet.
 3
-Für die Verlegung von Anlagen Privater gelten § 19 des Allmendgesetzes und die Vorschriften des Bundes über Fernmeldedienste.19)
+Über Begehren und Einsprachen entscheidet das Tiefbauamt in der
+Regel innerhalb von drei Monaten. Die Frist bemisst sich ab Eingang
+eines prüfbaren Begehrens.
+2. Einsprachebeantwortung
+§ 23. Einspracheantworten sind gleichzeitig mit der oder vor der Eröffnung des Entscheides über das Begehren zu eröffnen.
+2
+Bei einer grossen Zahl von Einsprecherinnen und Einsprechern können die Einsprachen durch Publikation im Kantonsblatt und im Internet beantwortet werden.
+3
+Bei Einsprachen mit mehreren Unterschriften wird die Einsprachebeantwortung nur der Erstunterzeichnerin oder dem Erstunterzeichner eröffnet.
+3. Rekurs
+§ 24. Gegen einen Entscheid des Tiefbauamtes kann nach den allgemeinen Bestimmungen Rekurs erhoben werden.
 
-17)
-
-§ 15: Siehe Fussnote 13.
-§ 17 Abs. 1: Siehe Fussnote 14.
-19)
-§ 17 Abs. 3 beigefügt durch RRB vom 21. 3. 2000 (wirksam seit 26. 3. 2000).
-18)
+VI. Umsetzung des Entscheides
+1. Verantwortliche Person
+§ 25. Die Bewilligungsinhaberin oder der Bewilligungsinhaber ist für
+die Einhaltung der Vorschriften verantwortlich.
+2
+Für juristische Personen ist der Bewilligungsbehörde entsprechend
+eine natürliche Person als die verantwortliche Person zu nennen.
+2. Anzeigen
+§ 26. Die verantwortliche Person oder die Gesuchstellerin resp. der
+Gesuchsteller hat den Beginn und das Ende der bewilligten Aktivitäten
+dem Tiefbauamt mit dem amtlichen Formular anzuzeigen, soweit dies
+im Entscheid vorgesehen ist.
 
 5
-1. 1. 2005 69
+1. 1. 2010 83
 
 724.140
 
 Allmend
 
-§ 18. Wird eine bestehende Einrichtung einer Verwaltung oder eines
-Betriebes unterfahren oder durch Grabung in deren Nähe gefährdet,
-ist sie nach den Anweisungen des betreffenden Eigentümers zu sichern
-oder anzupassen. Vermessungsfixpunkte sind nach den Anordnungen
-des Grundbuch- und Vermessungsamtes zu schützen. Für die sachgemässe Ausführung solcher Massnahmen haftet der Veranlasser der
-Grabarbeiten nach den einschlägigen gesetzlichen Bestimmungen.20)
+VII. Abnahme und Freigabe von Bauten und Anlagen
+1. Abnahmeanforderung
+§ 27. Folgende Vorschriften betreffend Abnahme und Freigabe gelten bei Bauten und Anlagen, soweit dies im Entscheid vorgesehen ist.
+2. Abnahmen
+a) Durch das Tiefbauamt
+§ 28. Nach Eingang der Fertigstellungsanzeigen ordnet das Tiefbauamt die erforderlichen Abnahmen an. Wenn nötig bietet es dazu die
+mitwirkenden Behörden auf.
 2
-Die Kosten sämtlicher Sicherungs- und Anpassungsmassnahmen
-trägt in jedem Falle ebenfalls der Veranlasser.
-V. Massnahmen zur Vermeidung des Aufbruches neuer Strassenbeläge
-§ 19.21) Zwecks Koordination der Arbeiten auf Allmend erstellt das
-Tiefbauamt ein Aufgrabungsprogramm aufgrund der Angaben, die
-ihm von den Verwaltungen und Betrieben über die geplanten Arbeiten
-(Leitungsverlegungen, Korrektionen, Belagserneuerungen, Teerungen
-usw.) gemacht werden. Das Tiefbauamt bestimmt in Zusammenarbeit
-mit den beteiligten Instanzen den zweckmässigen zeitlichen Planungsund Revisionsablauf für dieses Programm.
-§ 20. Vor Ausführung neuer oder der Korrektion bestehender Strassen- und Kanalisationsbauten sowie von Geleiseanlagen, vor der Auffüllung für neu zu erstellende Strassen, vor dem Einbau von neuen
-Fahrbahn- und Trottoirbelägen und vor der Pflanzung von neuen Alleebäumen sind alle Verwaltungen und Betriebe rechtzeitig schriftlich
-zu benachrichtigen, damit allfällige neue Leitungen und dergleichen
-oder Änderungen an bestehenden Anlagen vorher projektiert und
-gleichzeitig ausgeführt werden können.
+Das Tiefbauamt und die mitwirkenden Behörden können die Gesuchstellerin oder den Gesuchsteller vor Abnahmen zu technischen
+Prüfungen verpflichten.
+b) Durch mitwirkende Behörden
+§ 29. Wenn bei der Abnahme durch das Tiefbauamt eine abschliessende Prüfung nicht möglich ist, können die mitwirkenden Behörden
+weitere Abnahmen anordnen.
+3. Fristen und Mängelbehebung
+§ 30. Abnahmen sind innerhalb von zwei Wochen nach den angezeigten Fertigstellungsterminen oder dem Eingang zusätzlich verlangter
+Prüfberichte vorzunehmen.
 2
-Bei grösseren Strassen- oder Kanalisationsbauten, sowie der hiefür
-erforderlichen Festsetzung neuer Strassenlinien, ist den Verwaltungen
-und Betrieben vor der Beschlussfassung durch die Oberbehörden Einsicht in die Projektpläne im Zirkulationsverfahren gemäss § 3 zu gewähren.
-§ 21. Vor Erstellung oder Abänderung von Geleiseanlagen und
-Strassenbelägen haben die Verwaltungen und Betriebe nach voraussichtlichem späterem Bedarf Reserveröhren einzulegen.
-
-20)
-21)
+Das Tiefbauamt oder die mitwirkende Behörde, die eine weitere Abnahme angeordnet hat, verzeichnet festgestellte und gemeldete Mängel in einem Abnahmeprotokoll und setzt der Gesuchstellerin oder
+dem Gesuchsteller Frist zu ihrer Behebung.
+3
+Für die Behebung von Mängeln, die nach der Abnahme festgestellt
+oder gemeldet werden, hat die sachlich zuständige Behörde zu sorgen.
+4. Freigabe
+§ 31. Das Tiefbauamt verfügt die Freigabe der Bauten und Anlagen,
+wenn sie bei der Abnahme keine wesentlichen Sicherheitsmängel aufweisen und den Anforderungen des Umwelt- und Gesundheitsschutzes
+entsprechen.
+2
+Bauten und Anlagen dürfen erst in Betrieb genommen werden, wenn
+sie vom Tiefbauamt freigegeben worden sind und wenn die nötigen Betriebsbewilligungen vorliegen.
+3
+Mit der Prüfung und Bewilligung einer Baute oder Anlage sowie mit
+der Abnahme und Freigabe der Bau- und Einrichtungsarbeiten übernimmt die Behörde keine Verantwortung für den durch die Benutzung
+der Baute oder Anlage oder deren Betrieb entstehenden Schaden.
 
 6
 
-§ 18 Abs. 1: Siehe Fussnoten 13 und 15.
-§ 19: Siehe Fussnote 15.
-
 Allmendverordnung
 
 724.140
 
-§ 22. Nach der Durchführung von Strassenkorrektionen oder dem
-Einbau von neuen Fahrbahnbelägen dürfen Strassen während mindestens fünf Jahren nicht aufgebrochen werden, es sei denn zur Reparatur
-der in der Fahrbahn liegenden Leitungen und Geleise, zur Errichtung
-von Vermessungsfixpunkten sowie zur Erstellung von HausanschlussLeitungen, sofern die Interessenten nachweisen können, dass der Bau
-der Zuleitung nicht aufschiebbar ist und vorher nicht erstellt werden
-konnte.
+VIII. Abwehr- und Vollstreckungsmassahmen
+§ 32. Das zuständige Vollzugsorgan verfügt die Einstellung der Veränderung oder Nutzung der Allmend,
+a) wenn für das Vorhaben nötige Bewilligungen fehlen;
+b) wenn vom bewilligten Projekt abgewichen wird oder Vorschriften
+missachtet werden;
+c) bei drohender Gefahr.
 2
-Sofern die technischen Voraussetzungen gegeben sind, kann vorgeschrieben werden, dass solche Anschlussleitungen im Stollenbau ausgeführt werden.
+Die gestützt auf diese Bestimmungen erlassenen Verfügungen werden sofort wirksam. Das zuständige Vollzugsorgan kann die Durchsetzung der Verfügung aufschieben, wenn es wichtige Interessen von Nutzungsberechtigten rechtfertigen.
+§ 33. Zur Vollstreckung von Verfügungen ergreift das Tiefbauamt
+folgende Massnahmen:
+a) Ersatzvornahme durch das Tiefbauamt selbst oder durch beauftragte Dritte auf Kosten der säumigen oder verhinderten Pflichtigen. Die Kosten sind durch besondere Verfügung festzusetzen.
+b) Verzeigungen wegen Widerhandlung gegen § 56 Übertretungsstrafgesetz Basel-Stadt nach den Vorschriften der Strafprozessordnung.
+c) Verzeigung wegen Ungehorsams nach Art. 292 des Schweizerischen Strafgesetzbuches, soweit keine andere Strafbestimmung
+anwendbar ist.
+2
+Bevor das Tiefbauamt zu Zwangsmitteln greift, droht es sie den
+Pflichtigen an und räumt ihnen eine angemessene Erfüllungsfrist ein.
 3
-Im Tränkverfahren erstellte Fahrbahnen dürfen während mindestens
-zwei Jahren nur unter den im Abs. 1 aufgeführten Voraussetzungen aufgebrochen werden.
-§ 23. Die Bestimmungen von § 22 finden sinngemäss auch Anwendung auf die mit festen Belägen versehenen Trottoirs. Die Frist, während der Aufgrabungen nur unter den in § 22 Abs. 1 erwähnten Vorbehalten gestattet sind, beträgt zwei Jahre.
+Bei der Ersatzvornahme kann das Tiefbauamt auf die Androhung
+und die Einräumung einer Erfüllungsfrist verzichten, wenn Gefahr im
+Verzug ist.
+
+IX. Vorschriften über Arbeiten in der Allmend
+1. Allgemeines
+§ 34. Für die Vornahme der Grabarbeiten in der Allmend und die
+Wiederherstellung aufgebrochener Strassen, Trottoirs, Plätze und Promenaden erlässt das Bau- und Verkehrsdepartement besondere Vorschriften.
+§ 35. Die Absteckung auf dem Terrain hat die Veranlasserin oder der
+Veranlasser der Grabarbeiten zu besorgen; sind jedoch auf dem Terrain
+zukünftiger Strassen und Plätze noch keine genügenden Anhaltspunkte vorhanden, so wird das Tiefbauamt die Strassenlinien oder die
+Strassenachse in Höhe und Richtung abstecken lassen.
 2
-Geteerte Fahrbahnen und Trottoirs sollen im Jahr der Neuteerung
-nicht mehr aufgebrochen werden.
-§ 24. Vor der Ausführung von Korrektionen oder dem Einbau von
-Belägen in Fahrbahnen und Trottoirs orientiert das Tiefbauamt die Eigentümer der angrenzenden Liegenschaften über die bevorstehenden
-Karenzfristen für Neuaufgrabungen. Die Eigentümer sind einzuladen,
-allfällig notwendige Neuerstellungen oder Änderungen von Zuleitungen bei den betreffenden Verwaltungen und Betrieben rechtzeitig in
-Auftrag zu geben, unter Hinweis auf die Folgen, welche ihnen beim Zuwarten entstehen könnten.
-VI. Leitungstunnels
-§ 25. Bei der Neuanlage und Korrektion von wichtigen Strassen oder
-beim Erstellen von grösseren Werkleitungsstrassen verschiedener Verwaltungen und Betriebe kann der Bau von Leitungstunnels angeordnet
-werden.
-§ 26.22) Über die Erstellung von Leitungstunnels entscheidet das Tiefbauamt im Einvernehmen mit der Koordinationskommission für Arbeiten auf der Allmend und den Verwaltungseinheiten, die zur Benutzung des Tunnels verpflichtet werden sollen. Bei Uneinigkeit entscheidet der Regierungsrat.
-
-22)
-
-§ 26: Siehe Fussnote 1.
+Muss bei der Ausführung von den bewilligten Plänen abgewichen
+werden, sind dem Tiefbauamt Ergänzungspläne einzureichen.
 
 7
-1. 1. 2005 69
+1. 1. 2010 83
 
 724.140
 
 Allmend
 
-§ 27. Wird die Erstellung eines Leitungstunnels beschlossen, sind
-sämtliche Verwaltungen und Betriebe verpflichtet, ihre Leitungen in
-den Tunnel zu verlegen. Dabei müssen die aus der mittelfristigen Planung (zehn Jahre) erkennbaren Reservetrassen mitübernommen werden. Ausnahmen können nur bei Vorliegen wichtiger Gründe gestattet
-werden.
-§ 28. Die Kostenbeteiligung an der Erstellung des baulichen Teils von
-Leitungstunnels richtet sich nach dem durch die betreffenden Verwaltungen oder Betriebe beanspruchten Raumanteil. Das Baudepartement (Tiefbauamt) beteiligt sich in der Regel an den Kosten gemeinsam erstellter Leitungstunnels aufgrund des verminderten Unterhaltes
-und des ungehinderten Betriebes der Strasse.
-§ 29. Die Leitungstunnels sollen in der Regel durch das Baudepartement projektiert und ausgeführt werden. Ist das Baudepartement nicht
-oder nur unwesentlich beteiligt, wird die Projektleitung durch den Veranlasser besorgt. Der Unterhalt der Leitungstunnels erfolgt durch das
-Tiefbauamt. An die Betriebs- und Unterhaltskosten des baulichen Teils
-des Tunnels haben die Benützer einen ihrem beanspruchten Raum entsprechenden Kostenanteil zu übernehmen.23)
-2
-Die Betriebs- und Unterhaltskosten der werkeigenen Anlagen, Leitungen und Aufhängungen in Tunnels sind in vollem Umfang Sache der
-Eigentümer.
-§ 30. Die Benützer der Leitungstunnels haften für alle im Zusammenhang mit dem Einbau, Bestand, Betrieb, Unterhalt, Auswechseln
-oder Entfernen ihrer Leitungen und Einrichtungen entstehenden Schäden am Leitungstunnel, an den übrigen Leitungen und Einrichtungen,
-an anderen Sachwerten oder an Personen, soweit eine gesetzliche Haftpflicht besteht. Werden entsprechende Forderungen beim Baudepartement als dem Verwalter der Allmend geltend gemacht, haben die verantwortlichen Verwaltungen und Betriebe hiefür einzustehen.
-§ 31. Eigentümer des baulichen Teils von Leitungstunnels ist das
-Baudepartement (Tiefbauamt). Für jeden einzelnen Leitungstunnel ist
-im Sinne der vorstehenden Bestimmungen eine vertragliche Vereinbarung zwischen dem Baudepartement, den beteiligten Verwaltungen
-und Betrieben sowie den allenfalls beteiligten privaten Institutionen
-erforderlich. Über vorläufig nicht beanspruchte Raumanteile für langfristige Reserven verfügt das Baudepartement oder der Ersteller.
-
-23)
+§ 36. Dem Tiefbauamt sind Grabarbeiten in der Allmend mindestens
+zehn Tage vor Beginn der Ausführung zur Kenntnis zu bringen, wobei
+gleichzeitig Beginn und Dauer sowie die Strecke der auszuführenden
+Arbeiten mitzuteilen sind. Bei dringenden Reparaturen an Leitungen
+und dergleichen hat eine nachträgliche Information zu erfolgen.
+§ 37. Das Tiefbauamt orientiert die zuständigen Stellen des Justizund Sicherheitsdepartements über die vorgesehenen Aufgrabungen.
+Gesuche für Strassenabsperrungen sind dem Tiefbauamt mindestens
+zehn Tage vor Beginn der Arbeiten zu unterbreiten. Die Bewilligung
+wird im Einvernehmen mit dem Justiz- und Sicherheitsdepartement erteilt.
+§ 38. Die Veranlasserin oder der Veranlasser der Grabarbeiten resp.
+deren Unternehmerinnen und Unternehmer hat sich vor Beginn der
+Grabarbeiten über bereits vorhandene Leitungen und andere Objekte
+zu informieren und die mit der Arbeit verbundenen Gefahren und Verantwortlichkeiten zu berücksichtigen.
+§ 39. Die Veranlasserin oder der Veranlasser der Grabarbeiten hat
+für die Sicherheit des Verkehrs im Bereich der Baustellen zu sorgen
+und die vom Tiefbauamt oder von den zuständigen Polizeiorganen für
+die Verkehrssicherheit und Ordnung auf der Baustelle getroffenen Anordnungen zu befolgen.
+§ 40. Bei jeder Aufgrabung ist durch eine oder mehrere Tafeln die
+Veranlasserin oder der Veranlasser der Grabarbeiten zu bezeichnen.
+§ 41. Wenn bei einer Aufgrabung Leitungen oder andere Objekte
+freigelegt oder beschädigt werden, so ist diejenige Instanz, welche die
+Arbeiten ausführen lässt, verpflichtet, den in Betracht kommenden
+Eigentümerinnen und Eigentümern der Anlage sofort Mitteilung zu
+machen.
+§ 42. Die Veranlasserin oder der Veranlasser der Grabarbeiten hat
+das Grundbuch- und Vermessungsamt über die vorzunehmenden Einmessungen neuer und freigelegter alter Leitungen und Einrichtungen
+zur Nachführung des Leitungskatasters rechtzeitig in Kenntnis zu setzen und bei diesen Arbeiten die gewünschten Auskünfte zu erteilen.
+Neue Leitungen sollen vor dem Zudecken der Gräben, Schächte vor
+dem Anbringen der Deckenschalung, eingemessen werden können.
+2. Kostenverteilung bei Beschädigungen, Verlegungen und Sicherung
+von Leitungen, Geleisen und Vermessungsfixpunkten
+§ 43. Bei Beschädigungen von Leitungen, Geleisen, Vermessungsfixpunkten und anderen Einrichtungen hat diejenige Instanz für die
+Kosten aufzukommen, die den Schaden verursacht hat.
 
 8
-
-§ 29 Abs. 1 geändert durch § 109 der Bau- und PlanungsV vom 19. 12. 2000
-(wirksam seit 1. 1. 2001, SG 730.110).
 
 Allmendverordnung
 
 724.140
 
-VII. Haftungsbestimmungen
-§ 32. Die ausführenden Verwaltungen oder Betriebe sind dem Baudepartement gegenüber verantwortlich für:
-a) die Befolgung der gesetzlichen Bestimmungen sowie der Vorschriften des Regierungsrates und des Baudepartements;
-b) die technisch einwandfreie Durchführung der Grab- und Instandstellungsarbeiten auf der Allmend;
-c) die Einhaltung der Termine.
-§ 33. Für die Behebung aller Mängel, die infolge fehlerhaften Materials oder unsachgemässer Ausführung der Arbeiten entstehen, haften
-die Auftraggeber vom Zeitpunkt der Arbeitsabnahme und der Beseitigung aller dabei festgestellten Mängel, in der Regel auf die Dauer von
-zwei Jahren. Falls sich jedoch später Fehler in konstruktiver Hinsicht
-zeigen, so kommt Art. 371 des OR (Haftung von fünf Jahren) zur Anwendung.
-§ 34. Diejenigen Verwaltungen oder Betriebe, die Aufgrabungen in
-der Allmend vornehmen, haften allein für allfällige Schäden, welche infolge ihrer Arbeiten Drittpersonen gegenüber entstanden sind. Dies
-gilt auch für Schäden, welche durch später auftretende Mängel entstehen. Der Hinweis darauf, dass das Baudepartement und das Sicherheitsdepartement24) den Arbeitsvorgang überwachen und gutgeheissen
-haben, entbindet die Auftraggeber nicht von ihrer Haftung.
-VIII. Lärmbekämpfung
-§ 35.25)
-IX. Schlussbestimmungen
-§ 36.26)
-§ 37. Das Baudepartement erlässt die zum Vollzuge dieser Verordnung erforderlichen Ausführungsvorschriften und Richtlinien.
-§ 38. Die Ordnung des Regierungsrates betreffend die Benützung
-der Allmend durch die öffentlichen Verwaltungen vom 20. Januar 1933
-wird aufgehoben.
-Diese Verordnung ist zu publizieren; sie tritt sofort in Kraft und
-Wirksamkeit.
-
-24)
-
-§ 34: Siehe Fussnote 14.
-§ 35: Siehe Fussnote 16.
-26)
-§ 36: Siehe Fussnote 16.
-25)
+§ 44. Bedingt die Ausführung von Leitungs- und Geleiseanlagen, Fixpunktversicherungen und Strassenkorrektionen die Verlegung von
+Einrichtungen anderer Verwaltungen und Betriebe, so hat die Veranlasserin resp. der Veranlasser dieser Arbeiten die Kosten der anderen
+Verwaltungen und Betriebe wie folgt zu übernehmen:
+a) Die Veranlasserin resp. der Veranlasser hat die gesamten Kosten
+zu übernehmen, wenn die Forderung der einzelnen Eigentümerin
+oder des einzelnen Eigentümers (IWB, BVB, Departemente etc.)
+nicht mehr als CHF 5000.– beträgt.
+b) Sind die Kosten höher, so wird die Entschädigung wie folgt berechnet: Bei einem Alter der Leitungen oder Einrichtungen von weniger als 15 Jahren gehen die Kosten ebenfalls zu Lasten der Veranlasserin oder des Veranlassers. Für jedes weitere Jahr hat die
+Eigentümerin resp. der Eigentümer der Leitungen oder Einrichtungen einen Kostenanteil von 3% des Neuwertes zu übernehmen.
+Nach 48 Jahren kommt somit jede Entschädigung in Wegfall.
+2
+Wird mit den vorzunehmenden Änderungen eine wesentliche Verbesserung der bestehenden Anlage erzielt, so ist der Mehrwert ganz
+durch die Eigentümerin resp. den Eigentümer der Einrichtung zu übernehmen.
+3
+Für die Verlegung von Anlagen Privater gelten § 19 des Allmendgesetzes und die Vorschriften des Bundes über Fernmeldedienste.
+§ 45. Wird eine bestehende Einrichtung einer Verwaltung oder eines
+Betriebes unterfahren oder durch Grabung in deren Nähe gefährdet,
+ist sie nach den Anweisungen der betreffenden Eigentümerin oder des
+betreffenden Eigentümers zu sichern oder anzupassen. Vermessungsfixpunkte sind nach den Anordnungen des Grundbuch- und Vermessungsamtes zu schützen. Für die sachgemässe Ausführung solcher
+Massnahmen haftet die Veranlasserin oder der Veranlasser der Grabarbeiten nach den einschlägigen gesetzlichen Bestimmungen.
+2
+Die Kosten sämtlicher Sicherungs- und Anpassungsmassnahmen
+trägt in jedem Falle ebenfalls die Veranlasserin oder der Veranlasser.
+3. Massnahmen zur Vermeidung des Aufbruches neuer Strassenbeläge
+§ 46. Zwecks Koordination der Infrastrukturen auf Allmend erstellt
+das Bau- und Verkehrsdepartement behördenverbindliche Massnahmenpläne und beauftragt die entsprechenden Instanzen mit deren Umsetzung.
+§ 47. Vor Erstellung oder Abänderung von Geleiseanlagen und
+Strassenbelägen haben die Werkeigentümerinnen und Werkeigentümer ihre Anlagen und Bauten nach voraussichtlichem späterem Bedarf
+anzupassen bzw. auszubauen.
 
 9
-1. 1. 2005 69
+1. 1. 2010 83
+
+724.140
+
+Allmend
+
+§ 48. Nach dem Einbau von Belägen dürfen Fahrbahnen während
+mindestens fünf Jahren nicht aufgebrochen werden, es sei denn zur Reparatur der in der Fahrbahn liegenden Leitungen und Geleise, zur Errichtung von Vermessungsfixpunkten sowie zur Erstellung von Hausanschlussleitungen, sofern die Interessentinnen und Interessenten
+nachweisen können, dass der Bau der Zuleitung nicht aufschiebbar ist
+und vorher nicht erstellt werden konnte.
+2
+Sofern die technischen Voraussetzungen gegeben sind, kann vorgeschrieben werden, dass solche Anschlussleitungen im Stollenbau ausgeführt werden.
+§ 49. Die Bestimmungen von § 48 finden sinngemäss auch Anwendung auf die mit festen Belägen versehenen Trottoirs. Die Frist, während der Aufgrabungen nur unter den in § 48 Abs. 1 erwähnten Vorbehalten gestattet sind, beträgt zwei Jahre.
+4. Leitungstunnels
+§ 50. Bei der Neuanlage und Korrektion von wichtigen Strassen oder
+beim Erstellen von grösseren Werkleitungsstrassen verschiedener Verwaltungen und Betriebe kann der Bau von Leitungstunnels angeordnet
+werden.
+§ 51. Über die Erstellung von Leitungstunnels entscheidet das Tiefbauamt im Einvernehmen mit den Industriellen Werken Basel. Bei Uneinigkeit entscheidet der Regierungsrat.
+§ 52. Wird die Erstellung eines Leitungstunnels beschlossen, sind
+sämtliche Verwaltungen und Betriebe verpflichtet, ihre Leitungen in
+den Tunnel zu verlegen. Dabei müssen die aus der mittelfristigen Planung (zehn Jahre) erkennbaren Reservetrassen mit übernommen werden. Ausnahmen können nur bei Vorliegen wichtiger Gründe gestattet
+werden.
+§ 53. Die Kostenbeteiligung an der Erstellung des baulichen Teils von
+Leitungstunnels richtet sich nach dem durch die betreffenden Verwaltungen oder Betriebe beanspruchten Raumanteil. Das Bau- und Verkehrsdepartement (Tiefbauamt) beteiligt sich in der Regel an den
+Kosten gemeinsam erstellter Leitungstunnels aufgrund des verminderten Unterhaltes und des ungehinderten Betriebes der Strasse.
+§ 54. Die Leitungstunnels sollen in der Regel durch das Bau- und
+Verkehrsdepartement projektiert und ausgeführt werden. Der Unterhalt der Leitungstunnels erfolgt durch das Tiefbauamt. An die Betriebs- und Unterhaltskosten des baulichen Teils des Tunnels haben die
+Benützerinnen und Benützer einen ihrem beanspruchten Raum entsprechenden Kostenanteil zu übernehmen.
+2
+Die Betriebs- und Unterhaltskosten der werkeigenen Anlagen, Leitungen und Aufhängungen in Tunnels sind in vollem Umfang Sache der
+Eigentümerschaft.
+
+10
+
+Allmendverordnung
+
+724.140
+
+§ 55. Die Benützerinnen und Benützer der Leitungstunnels haften
+für alle im Zusammenhang mit dem Einbau, Bestand, Betrieb, Unterhalt, Auswechseln oder Entfernen ihrer Leitungen und Einrichtungen
+entstehenden Schäden am Leitungstunnel, an den übrigen Leitungen
+und Einrichtungen, an anderen Sachwerten oder an Personen, soweit
+eine gesetzliche Haftpflicht besteht. Werden entsprechende Forderungen beim Bau- und Verkehrsdepartement geltend gemacht, haben die
+verantwortlichen Verwaltungen und Betriebe hiefür einzustehen.
+§ 56. Eigentümer des baulichen Teils von Leitungstunnels ist das
+Bau- und Verkehrsdepartement (Tiefbauamt). Für jeden einzelnen
+Leitungstunnel ist im Sinne der vorstehenden Bestimmungen eine vertragliche Vereinbarung zwischen dem Bau- und Verkehrsdepartement
+und den Benützerinnen und Benützer der Leitungstunnels erforderlich. Über vorläufig nicht beanspruchte Raumanteile für langfristige
+Reserven verfügt das Bau- und Verkehrsdepartement.
+5. Haftungsbestimmungen
+§ 57. Die Veranlasserinnen und Veranlasser von Grabarbeiten sind
+dem Bau- und Verkehrsdepartement gegenüber verantwortlich für:
+a) die Befolgung der gesetzlichen Bestimmungen sowie der Vorschriften des Regierungsrates und des Bau- und Verkehrsdepartements;
+b) die technisch einwandfreie Durchführung der Grab- und Instandstellungsarbeiten auf der Allmend;
+c) die Einhaltung der Termine.
+§ 58. Für die Behebung aller Mängel, die infolge fehlerhaften Materials oder unsachgemässer Ausführung der Arbeiten entstehen, haften
+die Veranlasserinnen und Veranlasser der Grabarbeiten vom Zeitpunkt der Arbeitsabnahme und der Beseitigung aller dabei festgestellten Mängel, in der Regel auf die Dauer von zwei Jahren. Falls sich jedoch später Fehler in konstruktiver Hinsicht zeigen, so kommt Art. 371
+des OR (Haftung von fünf Jahren) zur Anwendung.
+§ 59. Die Veranlasserinnen oder Veranlasser der Aufgrabungen in
+der Allmend haften allein für allfällige Schäden, welche infolge ihrer
+Arbeiten Drittpersonen entstanden sind. Dies gilt auch für Schäden,
+welche durch später auftretende Mängel entstehen. Der Hinweis darauf, dass das Bau- und Verkehrsdepartement und das Justiz- und Sicherheitsdepartement den Arbeitsvorgang überwachen und gutgeheissen haben, entbindet die Veranlasserinnen und Veranlasser der Grabarbeiten nicht von ihrer Haftung.
+
+11
+1. 1. 2010 83
+
+724.140
+
+Allmend
+
+X. Schlussbestimmungen
+§ 60. Das Bau- und Verkehrsdepartement erlässt die zum Vollzuge
+dieser Verordnung erforderlichen Ausführungsvorschriften und Richtlinien.
+Diese Verordnung ist zu publizieren; sie wird am 1. September 2009
+wirksam. Auf den gleichen Zeitpunkt wird die Verordnung über die Inanspruchnahme der Allmend (Allmendverordnung) vom 5. November
+1974 aufgehoben.
+
+12
