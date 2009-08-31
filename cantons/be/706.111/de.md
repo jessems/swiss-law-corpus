@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "706.111"
 title: "Verordnung über die Leistungen des Kantons an Massnahmen und Entschädigungen im Interesse der Raumplanung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/108600/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/108605/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20453"
 format: "pdf"
 ---
@@ -107,9 +107,14 @@ Planungen
 1 An regionale Planungen kann ein Beitrag von höchstens 75 Prozent der Kosten gewährt werden. Die
 
 Beitragshöhe bemisst sich nach dem kantonalen Interesse.
-2 An die regionalen Gesamtverkehrs- und Siedlungskonzepte (RGSK) nach Artikel 98a BauG werden
+2 An die regionalen Gesamtverkehrs- und Siedlungskonzepte (RGSK) nach Artikel 98a BauG [BSG 721.0]
 
-Beiträge von 75 Prozent der Kosten ausgerichtet.
+werden Beiträge von 75 Prozent der Kosten ausgerichtet.
+Art. 7a [Eingefügt am 24. 6. 2009]
+Koordinierte Planungen mehrerer Gemeinden
+An Planungen, die mehrere Gemeinden koordiniert erarbeiten, kann ein Beitrag von höchstens 50 Prozent
+der Kosten gewährt werden. Die Beitragshöhe bemisst sich nach dem kantonalen Interesse an der
+Planung sowie der Anzahl beteiligter Gemeinden.
 III. Beiträge an Projekte (Grundlagen, Planungen und Massnahmen) nach Artikel 139 Absatz 1
 Buchstabe b BauG [BSG 721.0]
 Art. 8
@@ -143,7 +148,6 @@ werden können.
 IV. Verfahren und Aufsicht
 Art. 9
 Gesuch
-
 1 Vor der Aufnahme der Arbeiten ist beim Amt für Gemeinden und Raumordnung ein Beitragsgesuch zu
 
 stellen.
@@ -211,7 +215,6 @@ Zustimmung des Amtes für Gemeinden und Raumordnung.
 Energiedirektion.
 V. Beitragsberechtigte Organisationen und Mitgliedschaften
 Art. 15
-
 Beitragsberechtigte Organisationen
 Im Sinne von Artikel 139 Absatz 1 Buchstabe c des Baugesetzes [BSG 721.0] gelten folgende
 Organisationen als beitragsberechtigt:
@@ -274,3 +277,5 @@ BAG 01–63, in Kraft am 1. 10. 2001
 BAG 03–95, in Kraft am 1. 1. 2004 bzw. 1. 1. 2006 (Art. 15)
 24.10.2007 V
 über die Regionalkonferenzen, BAG 07–119 (Art. 12), in Kraft am 1. 1. 2008
+24.6.2009 V
+Bauverordnung, BAG 09–71 (II.), in Kraft am 1. 9. 2009

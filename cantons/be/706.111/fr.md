@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "706.111"
 title: "Verordnung über die Leistungen des Kantons an Massnahmen und Entschädigungen im Interesse der Raumplanung"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/108600/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/108605/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20453"
 format: "pdf"
 ---
@@ -116,6 +116,11 @@ montant de la subvention est déterminé en fonction de l’intérêt qu’ils p
 
 721.0] bénéficient d’une subvention de 75 pour cent des frais.
 
+Art. 7a [Introduit le 24. 6. 2009]
+Planifications coordonnées entre plusieurs communes
+Les planifications élaborées de manière coordonnée par plusieurs communes peuvent bénéficier d’une
+subvention de 50 pour cent des frais au plus. Le montant de la subvention est déterminé en fonction de
+l’intérêt qu’elles présentent pour le canton et du nombre de communes participantes.
 III. Subventions accordées à des projets (études de base, plans et mesures) au sens de l'article
 139, 1er alinéa, lettre b LC [RSB 721.0]
 Art. 8
@@ -213,7 +218,6 @@ Surveillance
 2 Toute modification importante des bases ou du programme de travail, ou des autres éléments sur
 
 lesquels repose la décision de subvention, de même que l'octroi de mandats à d'autres spécialistes que
-
 prévu requièrent l'accord de l'Office des affaires communales et de l'organisation du territoire.
 3 La surveillance des chemins de randonnée et des itinéraires cyclables incombe au service compétent de
 
@@ -281,6 +285,7 @@ Modifications
 29.8.2001 O
 ROB 01–63; en vigueur dès le 1. 10. 2001
 22.10.2003 O
+
 ROB 03–95; en vigueur dès le 1. 1. 2004 et le 1. 1. 2006
 Entrée en vigueur
 a
@@ -295,3 +300,5 @@ article 15
 
 24.10.2007 O
 ROB 07–119 (art. 12); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2008
+24.6.2009 O
+ROB 09–71 (II.); O sur les constructions (OC); en vigueur dès le 1. 9. 2009
