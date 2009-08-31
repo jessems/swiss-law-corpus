@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "220.100"
 title: "Gesetz über das kantonale Strafrecht"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/84959/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/84960/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17220"
 format: "pdf-layout"
 ---
@@ -69,19 +69,29 @@ Wer ein Tier so hält, dass andere Menschen gefährdet werden, wer vorsätzlich 
 
 Wer vorsätzlich Schlüssel, behördliche, private oder Firmenstempel unbefugt anfertigt, missbraucht oder einem Unbefugten liefert, wird mit Haft oder Busse bestraft.
 
-###### § 17[^18]
+###### § 17[^18] 4. Gegen den öffentlichen Frieden – a) Betteln
 
-###### § 18[^19] 5. Gegen den öffentlichen Frieden: – a) Grobe Belästigung
+Wer bettelt oder Kinder oder Personen, die von ihr oder ihm abhängig sind, zum Betteln schickt, wird mit Busse bestraft.
+
+###### § 18[^19] b) Grobe Belästigung
 
 Wer andere grob belästigt, wer ungebührlich Lärm verursacht, namentlich die Nachtruhe stört, wer durch sein Benehmen in der Öffentlichkeit Sitte und Anstand grob verletzt, wird mit Busse bestraft.
 
-###### § 19[^20] b) Beunruhigung der Bevölkerung, falscher Alarm
+###### § 19[^20] c) Beunruhigung der Bevölkerung, falscher Alarm
 
 Wer durch falsche Nachrichten oder falschen Alarm Angst und Schrecken verbreitet, wer vorsätzlich durch falsche Meldung Behörden, Beamte oder Organe der öffentlichen oder gemeinnützigen Dienste (wie Polizei, Feuerwehr, Rettungsstationen, Ärzte, Hebammen oder Geistliche) alarmiert, wird mit Busse bestraft.
 
-###### § 20[^21]
+###### § 20[^21] 5. Gegen das Eigentum – a) Wegwerfen von Kleinabfällen
 
-###### § 21[^22]
+Wer unbefugt Kleinabfälle wie Verpackungsmaterialien, Getränkebehältnisse oder andere Gegenstände und Stoffe wegwirft oder liegen lässt, wird, sofern das Verhalten nicht nach einer anderen Norm strafbar ist, mit Busse bestraft.
+
+###### § 21[^22] b) Andere Verunreinigungen
+
+<sup>1</sup> Wer innerhalb bewohnter Gebiete seine Notdurft ausserhalb sanitärer Einrichtungen verrichtet, wird mit Busse bestraft.
+
+<sup>2</sup> Wer unbefugt Gebäude und Anlagen verunreinigt oder verunstaltet und sie dadurch in ihrem Aussehen oder dem bestimmungsgemässen Gebrauch beeinträchtigt, wird, sofern das Verhalten nicht nach einer anderen Norm strafbar ist, mit Busse bestraft.
+
+<sup>3</sup> Wer unbefugt an Gebäuden, Anlagen oder Bäumen Werbe- oder Informationsmaterial anbringt oder anbringen lässt, wird mit Busse bestraft.
 
 ###### § 22[^23]
 
@@ -135,7 +145,7 @@ Mit Inkrafttreten dieses Gesetzes sind aufgehoben:
 
 <sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt der Inkraftsetzung.[^35]
 
-[^1]: GS 16-120 mit Änderungen vom 25. März 1992 (GS 18-220) und vom 15. Februar 2006 (Rechtspflegeerlasse; GS 21-61e).
+[^1]: GS 16-120 mit Änderungen vom 25. März 1992 (GS 18-220), vom 15. Februar 2006 (Rechtspflegeerlasse; GS 21-61e) und vom 18. Februar 2009 (KOBV, GS 22-60a).
 [^2]: Angenommen in der Volksabstimmung vom 5. März 1972 mit 7311 Ja gegen 4657 Nein (Abl 1972 265).
 [^3]: Fassung vom 15. Februar 2006.
 [^4]: Fassung vom 15. Februar 2006.
@@ -152,11 +162,11 @@ Mit Inkrafttreten dieses Gesetzes sind aufgehoben:
 [^15]: Fassung vom 15. Februar 2006.
 [^16]: Aufgehoben am 25. März 1992.
 [^17]: Fassung vom 25. März 1992.
-[^18]: Aufgehoben am 25. März 1992.
-[^19]: Fassung vom 15. Februar 2006.
-[^20]: Fassung vom 15. Februar 2006.
-[^21]: Aufgehoben am 25. März 1992.
-[^22]: Aufgehoben am 25. März 1992.
+[^18]: Neu eingefügt am 18. Februar 2009.
+[^19]: Fassung vom 15. Februar 2006; Überschrift in der Fassung vom 18. Februar 2009.
+[^20]: Fassung vom 15. Februar 2006; Überschrift in der Fassung vom 18. Februar 2009.
+[^21]: Neu eingefügt am 18. Februar 2009.
+[^22]: Neu eingefügt am 18. Februar 2009.
 [^23]: Aufgehoben am 25. März 1992.
 [^24]: Fassung vom 15. Februar 2006.
 [^25]: Fassung vom 15. Februar 2006.
@@ -169,4 +179,4 @@ Mit Inkrafttreten dieses Gesetzes sind aufgehoben:
 [^32]: Aufgehoben am 25. März 1992.
 [^33]: Abs. 1 Bst. b aufgehoben am 25. März 1992.
 [^34]: Vom Bundesrat am 26. September 1972 genehmigt.
-[^35]: Am 13. Oktober 1972 in Kraft getreten (Abl 1972 1075); Änderungen vom 25. März 1992 am 1. Juli 1992 (Abl 1992 770) und vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090).
+[^35]: Am 13. Oktober 1972 in Kraft getreten (Abl 1972 1075); Änderungen vom 25. März 1992 am 1. Juli 1992 (Abl 1992 770), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090) und vom 18. Februar 2009 am 1. September 2009 (Abl 2009 1986).
