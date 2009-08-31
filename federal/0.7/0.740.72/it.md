@@ -4,8 +4,8 @@ sr: "0.740.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/257"
 title: "Accordo del 21 giugno 1999 fra la Confederazione Svizzera e la Comunità europea sul trasporto di merci e di passeggeri su strada e per ferrovia (con allegati e atto finale)"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-257-20070701-it-pdf-a.pdf"
+version: "2009-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20090901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-257-20090901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,10 +22,12 @@ Approvato dall’Assemblea federale l’8 ottobre 19991
 Ratificato con strumenti depositati il 16 ottobre 2000
 Entrato in vigore il 1° giugno 2002
 
-(Stato 1° luglio 2007)
+(Stato 1° settembre 2009)
 
-La Confederazione Svizzera, in appresso denominata «la Svizzera»,
-la Comunità europea, in appresso denominata «la Comunità»,
+La Confederazione Svizzera,
+in appresso denominata «la Svizzera»,
+la Comunità europea,
+in appresso denominata «la Comunità»,
 entrambe denominate in appresso «le parti contraenti»,
 consapevoli del reciproco interesse delle parti contraenti nel promuovere la cooperazione e gli scambi, in particolare attraverso la reciproca concessione dell’accesso ai
 rispettivi mercati dei trasporti, come previsto dall’articolo 13 dell’Accordo del
@@ -107,7 +109,7 @@ scopo di lucro, nonché qualsiasi organismo che rivesta funzioni di autorità
 pubblica, il quale abbia personalità giuridica o dipenda da un’autorità avente
 personalità giuridica;
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
 
@@ -244,7 +246,7 @@ soddisfare i tre requisiti seguenti:
 
 4
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 a.
 
@@ -348,7 +350,7 @@ Nel testo attuale, modificato dal regolamento CEE n. 484/2002 (vedi art. 3 della
 n. 2/2004 del Comitato dei trasporti terrestri Comunità/Svizzera del 22 giu. 2004 –
 RU 2004 3679).
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 Art. 10
 
@@ -461,7 +463,7 @@ soddisfi le regolamentazioni in materia di sicurezza stradale per quanto concern
 
 8
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
 
@@ -567,7 +569,7 @@ separare la gestione dell’infrastruttura ferroviaria dall’esercizio dei serv
 trasporto delle imprese ferroviarie, perlomeno a livello contabile. L’aiuto
 concesso ad una di queste due attività non può essere trasferito all’altra.
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 Art. 24
 
@@ -669,7 +671,7 @@ livello di servizio pubblico o un uso efficace delle capacità di infrastruttura
 consentire il finanziamento di nuove infrastrutture.
 12
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
 
@@ -782,7 +784,7 @@ criteri relativi al tipo di veicolo;
 
 trasparenza;
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 –
 
@@ -877,7 +879,7 @@ Parametri di qualità
 
 16
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
 
@@ -985,7 +987,7 @@ importi massimi non possono superare, per un veicolo il cui peso effettivo a
 pieno carico non sia superiore a 34 tonnellate e per un tragitto di 300 km
 attraverso la catena alpina, rispettivamente 205 CHF per i veicoli non con-
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
 
@@ -1095,7 +1097,7 @@ dalle autorità competenti dello Stato di rilascio.
 RS 0.631.242.05
 RS 0.631.242.04
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 Art. 45
 
@@ -1159,8 +1161,8 @@ dall’inizio del primo periodo di applicazione delle misure di salvaguardia.
 
 –
 
-In casi specifici il Comitato misto può decidere di comune accordo deroghe
-alle limitazioni di cui sopra.
+In casi specifici il Comitato misto può decidere di comune accordo deroghe alle
+limitazioni di cui sopra.
 4. Prima di ricorrere alle misure di cui ai paragrafi precedenti, la parte contraente
 interessata informa della propria intenzione il Comitato misto, che si riunisce per
 esaminare la questione. In assenza di una decisione contraria del Comitato misto, la
@@ -1192,7 +1194,7 @@ alle derrate deperibili.
 
 22
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
 
@@ -1292,7 +1294,7 @@ e che figurano nell’allegato 1 trovino applicazione nelle loro relazioni.
 
 24
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 Art. 53
 
@@ -1416,7 +1418,7 @@ RS 0.946.526.81
 RS 0.172.052.68
 RS 0.420.513.1
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
 
@@ -1450,8 +1452,8 @@ Elenco dei diritti esistenti, derivanti dagli accordi bilaterali in vigore
 Allegato 6
 
 articolo 15, paragrafo 2:
-Esenzioni dal limite di peso e dal divieto di circolare la notte e la
-domenica
+Esenzioni dal limite di peso e dal divieto di circolare la notte e
+la domenica
 
 Allegato 7
 
@@ -1483,26 +1485,27 @@ Ordinamento generale e trasporto combinato
 Allegato 113
 
 Disposizioni applicabili
-Conformemente all’articolo 52 paragrafo 6 del presente Accordo la Svizzera applica
-disposizioni legali equivalenti alle disposizioni menzionate qui di seguito:
+Conformemente all’articolo 52, paragrafo 6, del presente Accordo la Svizzera
+applica disposizioni legali equivalenti alle disposizioni menzionate qui di seguito:
 Disposizioni pertinenti del diritto comunitario
 
 Sezione 1: Accesso alla professione
 Direttiva 96/26/CE del Consiglio, del 29 aprile 1996, riguardante l’accesso alla
-professione di trasportatore su strada di merci e di passeggeri, nonché il riconoscimento reciproco di diplomi, certificati e altri titoli allo scopo di favorire l’esercizio
-effettivo della libertà di stabilimento di detti trasportatori nel settore dei trasporti
-nazionali ed internazionali (GU L 124 del 23.5.1996, pag. 1), modificata da ultimo
-dalla direttiva 98/76/CE del Consiglio, del 1° ottobre 1998 (GU L 277 del
+professione di trasportatore su strada di merci e di passeggeri, nonché il riconoscimento reciproco di diplomi, certificati e altri titoli allo scopo di favorire
+l’esercizio effettivo della libertà di stabilimento di detti trasportatori nel settore dei
+trasporti nazionali ed internazionali (GU L 124 del 23.5.1996, pag. 1), modificata da
+ultimo dalla direttiva 98/76/CE del Consiglio del 1° ottobre 1998 (GU L 277 del
 14.10.1998, pag. 17).
 
 Sezione 2: Norme sociali
 Regolamento (CEE) n. 3821/85 del Consiglio, del 20 dicembre 1985, relativo
 all’apparecchio di controllo nel settore dei trasporti su strada (GU L 370 del
 31.12.1985, pag. 8), modificato da ultimo dal regolamento (CE) n. 1360/2002 della
-Commissione, del 13 giugno 2002 (GU L 207 del 5.8.2002, pag. 1).
-Regolamento (CEE) n. 3820/85 del Consiglio, del 20 dicembre 1985, relativo all’armonizzazione di talune disposizioni in materia sociale nel settore dei trasporti su
-strada (GU L 370 del 31.12.1985, pag. 1) o regole equivalenti stabilite dall’Accordo
-AETR, ivi compresi i suoi emendamenti.
+Commissione del 13 giugno 2002 (GU L 207 del 5.8.2002, pag. 1).
+Regolamento (CEE) n. 3820/85 del Consiglio, del 20 dicembre 1985, relativo
+all’armonizzazione di talune disposizioni in materia sociale nel settore dei trasporti
+su strada (GU L 370 del 31.12.1985, pag. 1) o regole equivalenti stabilite
+dall’accordo AETR, ivi compresi i suoi emendamenti.
 Regolamento (CE) n. 484/2002 del Parlamento europeo e del Consiglio, del
 1° marzo 2002, che modifica i regolamenti (CEE) n. 881/92 e (CEE) n. 3118/93 del
 Consiglio al fine di istituire un attestato di conducente (GU L 76 del 19.3.2002,
@@ -1513,38 +1516,40 @@ Ai fini del presente Accordo:
 
 28
 
-a)
+a.
 
 è applicabile solo l’articolo 1 del regolamento (CE) n. 484/2002;
 
-b)
+b.
 
-la Comunità europea e la Confederazione Svizzera esentano dall’obbligo di
+la Comunità europea e la Confederazione elvetica esentano dall’obbligo di
 essere muniti dell’attestato di conducente i cittadini della Confederazione
-Svizzera, degli Stati membri della Comunità europea e degli Stati membri
+elvetica, degli Stati membri della Comunità europea e degli Stati membri
 dello Spazio economico europeo;
 
-Nuovo testo giusta l’art. 1 della Dec. n. 2/2007 del Comitato dei trasporti terrestri
-Comunità/Svizzera del 22 giu. 2007 (RU 2007 6947).
+Nuovo testo giusta l’art. 1 della Dec. n. 1/2009 del Comitato dei trasporti terrestri
+Comunità/Svizzera del 17 giu. 2009, in vigore dal 10 set. 2009 (RU 2009 3157).
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
-c)
+c.
 
 0.740.72
 
-la Confederazione Svizzera potrà esentare cittadini di altri Stati, diversi da
+la Confederazione elvetica potrà esentare cittadini di altri Stati, diversi da
 quelli menzionati alla lettera b), dall’obbligo di essere muniti dell’attestato
 di conducente solo previa consultazione e accordo della Comunità europea.
 
-Direttiva 88/599/CEE del Consiglio, del 23 novembre 1988, sulle procedure uniformi concernenti l’applicazione del regolamento (CEE) n. 3820/85 relativo all’armonizzazione di talune disposizioni in materia sociale nel settore dei trasporti su strada
-e del regolamento (CEE) n. 3821/85 concernente l’apparecchio di controllo nel
-settore dei trasporti su strada (GU L 325 del 29.11.1988, pag. 55), modificato da
-ultimo dal regolamento (CE) n. 2135/98 del Consiglio, del 24 settembre 1998 (GU L
-274 del 9.10.1998, pag. 1).
-Direttiva 76/914/CEE del Consiglio, del 16 dicembre 1976, sul livello minimo di
-formazione di alcuni conducenti di veicoli adibiti al trasporto su strada (GU L 357
-del 29.12.1976, pag. 36).
+Direttiva 2006/22/CE del Parlamento europeo e del Consiglio, del 15 marzo 2006,
+sulle norme minime per l’applicazione dei regolamenti (CEE) n. 3820/85 e (CEE)
+n. 3821/85 del Consiglio relativi a disposizioni in materia sociale nel settore dei
+trasporti su strada e che abroga la direttiva 88/599/CEE del Consiglio (GU L 102
+dell’11.4.2006, pag. 35)
+Direttiva 2003/59/CE del Parlamento europeo e del Consiglio, del 15 luglio 2003,
+sulla qualificazione iniziale e formazione periodica dei conducenti di taluni veicoli
+stradali adibiti al trasporto di merci o passeggeri, che modifica il regolamento (CEE)
+3820/85 del Consiglio e la direttivia 91/439/CEE del Consiglio e che abroga la
+direttiva 76/914/CEE del Consiglio (GU L 226 del 10.9.2003, pag. 4)
 
 Sezione 3: Norme tecniche
 Veicoli a motore
@@ -1557,7 +1562,7 @@ del 25.10.1991, pag. 1).
 Direttiva 92/6/CEE del Consiglio, del 10 febbraio 1992, concernente il montaggio e
 l’impiego di limitatori di velocità per talune categorie di autoveicoli nella Comunità
 (GU L 57 del 23.2.1992, pag. 27), modificata da ultimo dalla direttiva 2002/85/CE
-del Parlamento europeo e del Consiglio, del 5 novembre 2002 (GU L 327 del
+del Parlamento europeo e del Consiglio del 5 novembre 2002 (GU L 327 del
 4.12.2002, pag. 8).
 Direttiva 92/24/CEE del Consiglio, del 31 marzo 1992, relativa ai dispositivi di
 limitazione della velocità o sistemi analoghi di limitazione della velocità montati a
@@ -1569,8 +1574,9 @@ motore (GU L 371 del 19.12.1992, pag. 1).
 Direttiva 96/53/CE del Consiglio, del 25 luglio 1996, che stabilisce, per taluni
 veicoli stradali che circolano nella Comunità, le dimensioni massime autorizzate nel
 traffico nazionale e internazionale e i pesi massimi autorizzati nel traffico internazionale (GU L 235 del 17.9.1996, pag. 59), modificata da ultimo dalla direttiva
-2002/7/CE del Parlamento europeo e del Consiglio, del 18 febbraio 2002 (GU L 67
+2002/7/CE del Parlamento europeo e del Consiglio del 18 febbraio 2002 (GU L 67
 del 9.3.2002, pag. 47).
+
 29
 
 0.740.72
@@ -1579,26 +1585,32 @@ Ordinamento generale e trasporto combinato
 
 Direttiva 96/96/CE del Consiglio, del 20 dicembre 1996, concernente il ravvicinamento delle legislazioni degli Stati membri relative al controllo tecnico dei veicoli a
 motore e dei loro rimorchi (GU L 46 del 17.2.1997, pag. 1), modificata da ultimo
-dalla direttiva 2003/27/CE della Commissione, del 13 aprile 2003 (GU L 90
+dalla direttiva 2003/27/CE della Commissione del 13 aprile 2003 (GU L 90
 dell’8.4.2003, pag. 41).
+Direttiva 2000/30/CE del Parlamento europeo e del Consiglio, del 6 giugno 2000,
+relativa ai controlli tecnici su strada dei veicoli commerciali circolanti nella Comunità (GU L 203 del 10.8.2000, pag. 1)
 Direttiva 2003/20/CE del Parlamento europeo e del Consiglio, dell’8 aprile 2003,
 che modifica la direttiva 91/671/CEE del Consiglio per il ravvicinamento delle
 legislazioni degli Stati membri relative all’uso obbligatorio delle cinture di sicurezza
 sugli autoveicoli di peso inferiore a 3,5 tonnellate (GU L 115 del 9.5.2003, pag. 63).
+Direttiva 2003/26/CE della Commissione, del 3 aprile 2003, che adegua al progresso
+tecnico la direttiva 2000/30/CE del Parlamento europeo e del Consiglio relativamente ai limitatori di velocità e alle emissioni di gas di scarico dei veicoli commerciali
+(GU L 90 dell’8.4.2003, pag. 37)
 Trasporto su strada di merci pericolose
 Direttiva 94/55/CE del Consiglio, del 21 novembre 1994, concernente il ravvicinamento delle legislazioni degli Stati membri relative al trasporto di merci pericolose
 su strada (GU L 319 del 12.12.1994, pag. 7), modificata da ultimo dalla direttiva
-2006/89/CE della Commissione, del 3 novembre 2006 (GU L 305 del 4.11.2006,
+2006/89/CE della Commissione del 3 novembre 2006 (GU L 305 del 4.11.2006,
 pag. 4).
 Direttiva 95/50/CE del Consiglio, del 6 ottobre 1995, sull’adozione di procedure
-uniformi in materia di controllo dei trasporti su strada di merci pericolose (GU L
-249 del 17.10.1995, pag. 35), modificata da ultimo dalla direttiva 2001/26/CE del
-Consiglio, del 7 maggio 2001 (GU L 168 del 23.6.2001, pag. 23).
+uniformi in materia di controllo dei trasporti su strada di merci pericolose (GU
+L 249 del 17.10.1995, pag. 35), modificata da ultimo dalla direttiva 2008/54/CE del
+Parlamento europeo e del Consiglio del 17 giugno 2008 (GU L 162 del 21.6.2008,
+pag. 11).
 Trasporto per ferrovia di merci pericolose
 Direttiva 96/49/CE del Consiglio, del 23 luglio 1996, per il ravvicinamento delle
 legislazioni degli Stati membri relative al trasporto di merci pericolose per ferrovia
 (GU L 235 del 17.9.1996, pag. 25), modificata da ultimo dalla direttiva 2006/90/CE
-della Commissione, del 3 novembre 2006 (GU L 305 del 4.11.2006, pag. 6).
+della Commissione del 3 novembre 2006 (GU L 305 del 4.11.2006, pag. 6).
 Consulenti in materia di sicurezza
 Direttiva 96/35/CE del Consiglio, del 3 giugno 1996, relativa alla designazione e
 alla qualificazione professionale dei consulenti per la sicurezza dei trasporti su
@@ -1606,8 +1618,14 @@ strada, per ferrovia o per via navigabile di merci pericolose (GU L 145 del
 19.6.1996, pag. 10).
 Direttiva 2000/18/CE del Parlamento europeo e del Consiglio, del 17 aprile 2000,
 relativa alle prescrizioni minime applicabili all’esame di consulente per la sicurezza
-dei trasporti su strada, per ferrovia e per via navigabile di merci pericolose (GU L
-118 del 19.5.2000, pag. 41).
+dei trasporti su strada, per ferrovia e per via navigabile di merci pericolose (GU
+L 118 del 19.5.2000, pag. 41).
+
+30
+
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+
+0.740.72
 
 Sezione 4: Diritti di accesso e di transito ferroviario
 Direttiva 95/18/CE del Consiglio, del 19 giugno 1995, relativa alle licenze delle
@@ -1615,13 +1633,6 @@ imprese ferroviarie (GU L 143 del 27.6.1995, pag. 70).
 Direttiva 95/19/CE del Consiglio, del 19 giugno 1995, riguardante la ripartizione
 delle capacità di infrastruttura ferroviaria e la riscossione dei diritti per l’utilizzo
 dell’infrastruttura (GU L 143 del 27.6.1995, pag. 75).
-
-30
-
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
-
-0.740.72
-
 Direttiva 91/440/CEE del Consiglio, del 29 luglio 1991, relativa allo sviluppo delle
 ferrovie comunitarie (GU L 237 del 24.8.1991, pag. 25).
 
@@ -1665,7 +1676,7 @@ cui all’articolo 40.
 
 0.740.72
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 Allegato 3
 
@@ -1746,7 +1757,8 @@ L’autorità competente dello Stato membro che l’ha rilasciata può ritirarla
 trasportatore:
 –
 
-abbia omesso di osservare tutte le condizioni cui è soggetto l’uso della licenza;
+abbia omesso di osservare tutte le condizioni cui è soggetto l’uso della
+licenza;
 
 –
 
@@ -1769,7 +1781,7 @@ Per «veicolo» s’intende un veicolo a motore immatricolato in uno Stato membr
 veicolo combinato di cui almeno il veicolo a motore sia immatricolato in uno Stato
 membro, adibiti esclusivamente al trasporto merci.
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
 
@@ -1827,7 +1839,7 @@ le attività dell’impresa.
 
 36
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
 Allegato 5
@@ -2039,7 +2051,7 @@ RS 0.741.619.372
 RS 0.741.619.518
 RS 0.741.619.636
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
 
@@ -2163,7 +2175,7 @@ Comitato misto istituito nel quadro dell’Accordo del 1992, svoltasi a Bruxelle
 2 apr. 1998. In linea di massima, si tratta di una zona di un raggio di 10 km misurato
 a partire dall’ufficio doganale.
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 b)
 
@@ -2242,7 +2254,7 @@ occasionale per il fatto di essere effettuati con una certa frequenza.
 2.3 I servizi occasionali possono essere offerti da un gruppo di trasportatori
 che agiscono per conto del medesimo committente.
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
 
@@ -2351,7 +2363,7 @@ con riguardo ai documenti di trasporto dei viaggiatori mediante autobus. GU L 26
 3.10.1998, pag. 10.
 RS 744.11
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 Art. 4
 
@@ -2459,7 +2471,7 @@ dell’articolo 2, paragrafo 3 del presente allegato.
 
 RS 744.11
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
 
@@ -2565,7 +2577,7 @@ parte contraente sul territorio della quale è stabilito il trasportatore. Esse 
 
 48
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
 
@@ -2726,7 +2738,7 @@ RS 0.741.619.372
 RS 0.741.619.518
 RS 0.741.619.636
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
 
@@ -2792,10 +2804,9 @@ costi di quello stradale (tariffe stradali e costi variabili).
 2. La Svizzera ha preso provvedimenti atti a migliorare la competitività del trasporto combinato e del trasporto ferroviario di merci attraverso il suo territorio.
 3. I parametri utilizzati per valutare la competitività del trasporto ferroviario di
 merci e del trasporto combinato comprendono almeno:
+–
 
 52
-
-–
 
 l’adeguamento degli orari e della velocità alle esigenze degli utenti;
 
@@ -2812,7 +2823,7 @@ caso di mancato rispetto di questi impegni da parte degli operatori svizzeri;
 
 le condizioni di prenotazione.
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
 Allegato 10
@@ -2859,7 +2870,7 @@ Hans van den Broek
 
 54
 
-Trasporto di merci e di passeggeri su strada e per ferrovia - Acc. con la CE
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
 
@@ -2868,7 +2879,8 @@ Le Parti contraenti dichiarano che le disposizioni dell’articolo 38, paragrafo
 pregiudicano l’applicazione, nel quadro del sistema federale svizzero, degli strumenti attinenti alla perequazione finanziaria federale.
 
 Dichiarazione comune in merito a futuri negoziati supplementari
-La Comunità europea e la Confederazione Svizzera dichiarano che intendono avviare negoziati per la conclusione di accordi nei settori di comune interesse quali
+La Comunità europea e la Confederazione Svizzera dichiarano che intendono
+avviare negoziati per la conclusione di accordi nei settori di comune interesse quali
 l’aggiornamento del protocollo n. 250 dell’Accordo di libero scambio del 1972 e la
 partecipazione svizzera a determinati programmi comunitari per la formazione, la
 gioventù, i media, le statistiche e l’ambiente. I negoziati dovranno essere preparati
