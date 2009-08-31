@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.0"
 title: "Baugesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/107943/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/107960/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20386"
 format: "pdf"
 ---
@@ -18,48 +18,40 @@ auf Antrag des Regierungsrates,
 beschliesst:
 I. Öffentliches Baurecht
 1. Voraussetzungen des Bauens
-Art. 1
-1. Bewilligungserfordernis
-1 Alle Bauten, Anlagen und Vorkehren, die unter die Bestimmungen der Baugesetzgebung fallen (in
+Art. 1 [Fassung vom 28. 1. 2009]
+1. Geltungsbereich
+Dieses Gesetz gilt für alle planungspflichtigen sowie baubewilligungspflichtigen und baubewilligungsfreien
+raumwirksamen Tätigkeiten, die nicht durch andere Gesetzgebungen abschliessend geregelt sind.
+Art. 1a [Eingefügt am 28. 1. 2009]
+2. Bewilligungserfordernis
+2.1 Baubewilligungspflichtige Bauvorhaben
+1 Baubewilligungspflichtig sind alle künstlich geschaffenen und auf Dauer angelegten Bauten, Anlagen
 
-diesem Gesetz als «Bauvorhaben» oder als «Bauten und Anlagen» zusammengefasst), erfordern eine
-Baubewilligung. Das gilt insbesondere für
-a
+und Einrichtungen (Bauvorhaben), die in fester Beziehung zum Erdboden stehen und geeignet sind, die
+Nutzungsordnung zu beeinflussen, indem sie zum Beispiel den Raum äusserlich erheblich verändern, die
+Erschliessung belasten oder die Umwelt beeinträchtigen.
+2 Baubewilligungspflichtig sind auch die Zweckänderung und der Abbruch von Bauten, Anlagen und
 
-die Erstellung, die wesentliche Änderung (einschliesslich der wesentlichen Zweckänderung) und
-den Abbruch von Gebäuden, Gebäudeteilen und sonstigen Bauten;
+Einrichtungen sowie wesentliche Terrainveränderungen.
+3 Baubewilligungspflichtige Bauvorhaben dürfen erst begonnen werden, wenn die Baubewilligung und die
 
-b
+erforderlichen weiteren Bewilligungen oder die Gesamtbewilligung rechtskräftig erteilt sind. Vorbehalten
+bleiben die Bestimmungen über die vorsorglichen Massnahmen, insbesondere der vorzeitige Baubeginn.
+Art. 1b [Eingefügt am 28. 1. 2009]
+2.2 Baubewilligungsfreie Bauvorhaben
+1 Keiner Baubewilligung bedürfen insbesondere der Unterhalt von Bauten und Anlagen, für eine kurze
 
-die Errichtung oder Erweiterung von Campingplätzen, Lager- und Abstellplätzen, Ablagerungsund Materialentnahmestellen;
+Dauer erstellte Bauten und Anlagen sowie andere geringfügige Bauvorhaben. Im Übrigen bestimmt das
+Baubewilligungsdekret die baubewilligungsfreien Bauvorhaben.
+2 Die Befreiung von der Baubewilligungspflicht entbindet nicht von der Einhaltung der anwendbaren
 
-c
+Vorschriften und der Einholung anderer Bewilligungen.
+3 Stören baubewilligungsfreie Bauten und Anlagen die öffentliche Ordnung (Art. 45 Abs. 2 Bst. c), ordnet
 
-wesentliche Terrainveränderungen.
-
-2 Bewilligungsbedürftige Bauvorhaben dürfen erst begonnen werden, wenn die Baubewilligung und die
-
-nach anderen Gesetzen erforderlichen weiteren Bewilligungen rechtskräftig erteilt sind; vorbehalten bleibt
-ein von den zuständigen Behörden gestatteter vorzeitiger Baubeginn.
-3 Keiner Baubewilligung im Sinne dieses Gesetzes bedürfen
-
-a
-
-Bauvorhaben, die nach der eidgenössischen Gesetzgebung nicht der kantonalen Bauhoheit
-unterliegen;
-
-b
-
-nach den näheren Bestimmungen des Baubewilligungsdekretes [BSG 725.1]
-aa Bauvorhaben, die durch andere Gesetze umfassend geregelt sind;
-bb Unterhaltsarbeiten, geringfügige Bauvorhaben und für eine kurze Dauer erstellte Bauten
-und Anlagen.
-
-4 Die Überbauungsordnung gilt als Baubewilligung, soweit sie das Bauvorhaben mit der Genauigkeit der
-
-Baubewilligung festlegt. [Eingefügt am 22. 3. 1994]
+die Baupolizeibehörde die erforderlichen baupolizeilichen Massnahmen an, insbesondere im Interesse der
+Sicherheit und Gesundheit sowie des Ortsbild-, Landschafts- oder Umweltschutzes.
 Art. 2 [Fassung vom 22. 3. 1994]
-2. Allgemeine Voraussetzungen der Bewilligung [Fassung vom 22. 3. 1994]
+2. [Korrekte Nummer 2.3] Allgemeine Voraussetzungen der Bewilligung [;Fassung vom 22. 3. 1994]
 1 Bauvorhaben sind zu bewilligen, wenn sie den bau- und planungsrechtlichen Vorschriften und den nach
 
 anderen Gesetzen im Baubewilligungsverfahren zu prüfenden Vorschriften entsprechen, die öffentliche
@@ -76,7 +68,6 @@ Koordinationsgesetz.
 2 Ausgenommen sind die Baubewilligungsverfahren, welche die kleine Gemeinde durchführt (Art. 33 Abs.
 
 2). Hier gilt:
-
 a
 
 Die Baubewilligung ist erst auszustellen, wenn die für das Bauvorhaben nach anderen Gesetzen
@@ -132,13 +123,32 @@ Art. 5
 
 Bauvorhaben grundsätzlich nicht zugelassen. Vorbehalten bleiben Ausnahmebewilligungen gemäss Artikel
 81 ff.
-Art. 6
-6. Gefahrengebiete [Fassung vom 22. 3. 1994]
+Art. 6 [Fassung vom 28. 1. 2009]
+6. Gefahrengebiete
 1 In Gebieten, in welchen Leben und Eigentum erfahrungsgemäss oder voraussehbar durch Steinschlag,
 
-Rutschungen, Lawinen, Überschwemmungen oder andere Naturereignisse bedroht sind, dürfen keine für
-den Aufenthalt von Menschen oder Tieren bestimmte Bauvorhaben bewilligt werden.
-2 Dem Grundeigentümer bleibt der Nachweis offen, dass die Gefährdung des Baugrundstücks und des
+Rutschungen, Lawinen, Überschwemmungen oder ähnliche Naturereignisse erheblich bedroht sind (rote
+Gefahrengebiete), dürfen keine Bauten und Anlagen errichtet oder erweitert werden, die dem Aufenthalt
+von Mensch und Tier dienen. Andere Bauten und Anlagen dürfen nur bewilligt werden, wenn sie auf eine
+Lage im Gefahrengebiet angewiesen und Menschen, Tiere und erhebliche Sachwerte nicht gefährdet sind.
+Umbauten und Zweckänderungen sind gestattet, wenn dadurch das Risiko vermindert wird.
+2 In Gefahrengebieten mit mittlerer Gefährdung (blaue Gefahrengebiete) dürfen Bauten und Anlagen nur
+
+bewilligt werden, wenn mit Massnahmen zur Gefahrenbehebung sichergestellt ist, dass Menschen, Tiere
+und erhebliche Sachwerte nicht gefährdet sind.
+
+3 In Gefahrengebieten mit geringer Gefährdung (gelbe Gefahrengebiete) ist bei besonders sensiblen
+
+Bauvorhaben wie beispielsweise Spitälern oder Kläranlagen sicherzustellen, dass Menschen und
+erhebliche Sachwerte nicht gefährdet sind.
+4 In Gefahrengebieten mit nicht bestimmter Gefahrenstufe ist diese spätestens im Rahmen des
+
+Baubewilligungsverfahrens zu bestimmen.
+5 Bei Bauvorhaben in roten und blauen Gefahrengebieten und bei besonders sensiblen Bauvorhaben in
+
+gelben Gefahrengebieten hat der Bauherr nachzuweisen, dass die nötigen Schutzmassnahmen getroffen
+werden.
+6 Dem Grundeigentümer bleibt der Nachweis offen, dass die Gefährdung des Baugrundstücks und des
 
 Zugangs durch sichernde Massnahmen behoben ist.
 Art. 7
@@ -147,7 +157,6 @@ Art. 7
 1 Bauvorhaben dürfen nur bewilligt werden, wenn sichergestellt ist, dass das Baugrundstück auf den
 
 Zeitpunkt der Fertigstellung des Baus oder der Anlage, wenn nötig bereits bei Baubeginn, genügend
-
 erschlossen sein wird.
 2 Die Erschliessung ist genügend, wenn
 
@@ -203,9 +212,8 @@ Art. 9
 Strassenbilder nicht beeinträchtigen. Zur Verhinderung einer störenden Baugestaltung (störende Farboder Materialwahl, ortsfremde Bau- oder Dachform und dgl.) können im Baubewilligungsverfahren
 Bedingungen und Auflagen verfügt oder Projektänderungen verlangt werden.
 2 ... [Aufgehoben am 8. 9. 1999]
-3 Die Gemeinden können nähere Vorschriften erlassen, insbesondere auch das Verbot von
+3 Die Gemeinden können nähere Vorschriften erlassen. [Fassung vom 28. 1. 2009]
 
-Aussenantennen für Gebiete mit Gemeinschaftsantennenanlagen vorsehen.
 Art. 10 [Fassung vom 8. 9. 1999]
 1.2 Besonderer Landschaftsschutz
 1 In besonderem Masse ist Rücksicht zu nehmen auf
@@ -235,7 +243,6 @@ geschichtliche und archäologische Stätten, Fundstellen und Ruinen.
 2 Die Gemeinden können nähere Vorschriften erlassen.
 
 Art. 10a [Eingefügt am 8. 9. 1999]
-
 1.3 Baudenkmäler
 1.3.1 Begriffe
 1 Baudenkmäler sind herausragende Objekte und Ensembles von kulturellem, historischem oder
@@ -282,6 +289,7 @@ Gemeinden.
 Art. 10d [Eingefügt am 8. 9. 1999]
 1.5 Inventare
 1.5.1 Gegenstand, Verfahren
+
 1 Inventare sind zu erstellen über
 
 a
@@ -309,7 +317,6 @@ Art. 10e [Eingefügt am 8. 9. 1999]
 1 Die Aufnahme der schützenswerten und der erhaltenswerten Baudenkmäler in das Bauinventar ist
 
 Voraussetzung für den Schutz nach Artikel 10b.
-
 2 Ergänzungen eines bestehenden Bauinventars, die ausserhalb einer Gesamtrevision und weniger als
 
 sechs Monate vor dem Einreichen eines Baugesuchs vorgenommen worden sind, berühren das
@@ -331,10 +338,9 @@ Bauverzögerungen zu vermeiden.
 erhaltenswert einzustufen, veranlasst die zuständige Fachstelle eine Ergänzung der Inventare.
 Art. 11
 2. Bauvorhaben in und an Gewässern
-1 In Gewässern und im geschützten Uferbereich von Seen und der vom Regierungsrat bezeichneten
+1 In Gewässern und im geschützten Uferbereich sind Bauvorhaben nur zulässig, wenn sie
 
-Flüsse sind Bauvorhaben nur zulässig, wenn sie standortgebunden sind und im öffentlichen Interesse
-liegen.
+standortgebunden sind und im öffentlichen Interesse liegen. [Fassung vom 28. 1. 2009]
 2 Sofern keine überwiegenden Interessen entgegenstehen, können ausserdem die folgenden privaten
 
 Bauvorhaben bewilligt werden:
@@ -349,10 +355,10 @@ b
 die Erneuerung, der Umbau und der Wiederaufbau von Bauten und Anlagen. Für den
 Wiederaufbau gilt Artikel 82. [Fassung vom 4. 4. 2001]
 
-3 Der geschützte Uferbereich von Seen und Flüssen wird durch die Vorschriften und Pläne der
+3 Der geschützte Uferbereich von Gewässern wird durch das Gesetz vom 14. Februar 1989 über
 
-Gemeinden bestimmt. Solange eine genügende Regelung fehlt, gilt ein Uferstreifen von 30 m, im
-weitgehend überbauten Gebiet ein solcher von 10 m, als geschützt.
+Gewässerunterhalt und Wasserbau (Wasserbaugesetz, WBG [ BSG 751.11] ) und die gestützt darauf
+erlassenen Gemeindevorschriften bestimmt. [Fassung vom 28. 1. 2009]
 4 Das Gesetz über See- und Flussufer [BSG 704.1] sowie die Vorschriften der besonderen Gesetzgebung
 
 und der Gemeinden bleiben vorbehalten.
@@ -382,7 +388,6 @@ erfordern. Soweit die Vorschriften der Gemeinde darüber nichts enthalten, gelte
 3 Vorbehalten bleiben die Konstruktionsvorschriften dieses Gesetzes (Art. 21 ff.) und seiner
 
 Ausführungserlasse.
-
 Art. 14
 5. Umgebung (Aussenräume)
 1 Die Umgebung (Aussenräume) von Bauten und von Anlagen ist so zu gestalten, dass sich eine gute
@@ -435,6 +440,7 @@ die Kosten zumutbar sind.
 3 Wohnhygienisch oder für das Orts- oder Landschaftsbild wertvolle Bäume, Vorgärten, Innenhöfe und
 
 dergleichen dürfen nicht zur Anlage von Abstellplätzen beseitigt beziehungsweise beansprucht werden.
+
 Art. 17
 7.2 Ausreichende Parkfläche
 1 Der Regierungsrat umschreibt die Bemessung der ausreichenden Parkfläche näher. Er sorgt dabei
@@ -455,7 +461,6 @@ Parkbedürfnisse verschiedener Betriebe oder Betriebszweige.
 Art. 18
 7.3 Gemeindevorschriften
 Die Gemeinden können in ihren Vorschriften bestimmen, dass
-
 a
 
 in Gebieten, die vom Fahrzeugverkehr zu entlasten oder freizuhalten sind, nur beschränkt oder
@@ -515,6 +520,7 @@ m2 aufweisen. Unter «Geschäftsgebiet» sind die in den Nutzungsplänen (Art. 5
 Geschäftszonen und Kernzonen verstanden sowie bestehende Orts- und Quartierzentren, soweit diese
 bereits überwiegend mit Dienstleistungsbetrieben belegt sind. Das Nähere bestimmt die Verordnung des
 Regierungsrates.
+
 4 Keiner Überbauungsordnung bedürfen
 
 a
@@ -542,7 +548,6 @@ Lager- und Abstellplätze in Industriezonen (unbeschränkt), ausserhalb von Indu
 
 3. Konstruktion, Betrieb und Unterhalt
 Art. 21
-
 1. Sicherheit und Gesundheit
 1 Bauten und Anlagen sind so zu erstellen, zu betreiben und zu unterhalten, dass weder Personen noch
 
@@ -599,6 +604,7 @@ gestalten, dass sie für Behinderte zugänglich und benützbar sind.
 
 entsprechend anzupassen, sofern nicht unverhältnismässige Kosten entstehen und keine überwiegenden
 Interessen, insbesondere solche des Ortsbildschutzes und der Denkmalpflege, entgegenstehen.
+
 Art. 24
 3. Immissionen, Umweltschutz
 1 Bauten und Anlagen dürfen nicht zu Einwirkungen auf die Nachbarschaft führen, die der Zonenordnung
@@ -616,7 +622,6 @@ können darüber nähere Vorschriften erlassen.
 
 Art. 25
 4. Energierechtliche Bauvorschriften
-
 1 Bauten und Anlagen sind nach den Vorschriften der Energiegesetzgebung zu gestalten, zu betreiben
 
 und zu unterhalten.
@@ -669,6 +674,7 @@ vom 4. 6. 2008]
 3 Für die ausnahmsweise Bewilligung von Kleinbauten ausserhalb der Bauzone gelten die Artikel 81–84.
 
 Die Forstgesetzgebung bleibt vorbehalten.
+
 Art. 29
 3. Nebenbestimmungen und Anmerkungen im Grundbuch
 1 Ausnahmebewilligungen können für eine bestimmte Zeitdauer oder mit dem Vorbehalt jederzeitigen
@@ -739,37 +745,62 @@ b
 wenn die Klagefrist nicht eingehalten ist.
 
 6. Baubewilligungsverfahren
-Art. 32
-1. Bedeutung; Arten
-1 Im Baubewilligungsverfahren wird von Amtes wegen geprüft, ob ein Bauvorhaben den Anforderungen
+Art. 32 [Fassung vom 28. 1. 2009]
+1. Baubewilligung
+1.1 Arten
+1 Die Baubewilligung wird erteilt als
 
-gemäss Artikel 2 Absatz 1 entspricht.
-2 Gestützt auf die ordentliche oder die kleine Baubewilligung kann das Bauvorhaben ausgeführt werden.
-
-Die Baubewilligung ist als Teilbaubewilligung zulässig, wenn einzelne Gesuchsgegenstände, für die kein
-Koordinationsbedarf besteht, erst nach Baubeginn bewilligt werden müssen. [Fassung vom 22. 3. 1994]
-3 Die kleine Baubewilligung wird in den im Baubewilligungsdekret genannnten Fällen in einem
-
-vereinfachten Verfahren ohne Veröffentlichung ausgestellt. [Fassung vom 22. 3. 1994]
-4 Der Bauherr kann bei grösseren Bauvorhaben oder unklarer Rechtslage zunächst um die generelle
-
-Baubewilligung nachsuchen. Für diesen Fall gilt:
 a
 
-Das generelle Baugesuch kann namentlich die vorgesehene Nutzung, die Erschliessung des
-Baugrundstücks, die Lage und die äussere Gestaltung des Bauobjekts, dessen Einordnung in die
-Umgebung sowie ähnliche Einzelfragen zum Gegenstand haben.
+ordentliche Baubewilligung,
 
 b
 
-Die generelle Baubewilligung gilt für die damit beurteilten Gegenstände, sofern innert zwei
-Jahren seit ihrer Rechtskraft für das Bauvorhaben das Ausführungsprojekt zur Bewilligung
-eingereicht wird. [Entspricht dem bisherigen Absatz 2]
+kleine Baubewilligung,
 
-5 Vorbehalten bleibt die Genehmigung für Haustechnik gemäss Artikel 44. [Entspricht dem bisherigen
+c
 
-Absatz 4]
+Teilbaubewilligung,
 
+d
+
+generelle Baubewilligung.
+
+2 Die Baubewilligung gilt als Reklamebewilligung nach der eidgenössischen Signalisationsverordnung
+
+vom 5. September 1979 (SSV [SR 741.21]).
+Art. 32a [Eingefügt am 28. 1. 2009]
+1.2 Ordentliche Baubewilligung
+Die ordentliche Baubewilligung wird in einem Verfahren mit Veröffentlichung des Baugesuchs erteilt.
+Art. 32b [Eingefügt am 28. 1. 2009]
+1.3 Kleine Baubewilligung
+1 Die kleine Baubewilligung wird in einem vereinfachten Verfahren ohne Veröffentlichung des Baugesuchs
+
+erteilt.
+2 Das Baubewilligungsdekret bestimmt die Bauvorhaben, die wegen ihrer beschränkten Auswirkungen im
+
+vereinfachten Verfahren beurteilt werden.
+Art. 32c [Eingefügt am 28. 1. 2009]
+1.4 Teilbaubewilligung
+1 Die Teilbaubewilligung muss alle Gegenstände umfassen, für die ein Koordinationsbedarf besteht.
+
+Gestützt auf die Teilbaubewilligung kann mit dem Bau der bereits bewilligten Gegenstände begonnen
+werden.
+2 Diejenigen Gegenstände, die nicht Bestandteil der ersten Teilbaubewilligung sind, werden in einer
+
+weiteren Teilbaubewilligung beurteilt.
+Art. 32d [Eingefügt am 28. 1. 2009]
+1.5 Generelle Baubewilligung
+1 Bei grösseren Bauvorhaben oder bei unklarer Rechtslage kann ein Gesuch um die Erteilung einer
+
+generellen Baubewilligung gestellt werden.
+2 Die generelle Baubewilligung kann die vorgesehene Nutzung, die Erschliessung des Baugrundstücks,
+
+die Lage und die äussere Gestaltung des Bauobjekts, dessen Einordnung in die Umgebung sowie
+ähnliche Einzelfragen zum Gegenstand haben.
+3 Sie erlischt, wenn nicht innerhalb von drei Jahren seit ihrer rechtskräftigen Erteilung das Baugesuch für
+
+das Ausführungsprojekt eingereicht wird.
 Art. 33 [Fassung vom 22. 3. 1994]
 2. Zuständigkeit
 1 Baubewilligungsbehörde ist der Regierungsstatthalter oder die zuständige Behörde von Gemeinden, die
@@ -790,6 +821,7 @@ Vorschriften für die grossen Gemeinden. [Fassung vom 10. 4. 2008]
 Organ über die Baugesuche.
 Art. 33a [Eingefügt am 22. 3. 1994]
 3. Fachwissen
+
 1 Die Gemeinden sorgen dafür, dass ihnen das nötige Fachwissen zugänglich ist.
 2 Verfügen sie nicht über eigene Fachleute, lassen sie die Baugesuche durch ein regionales
 
@@ -819,10 +851,7 @@ betroffen sind, [Fassung vom 22. 3. 1994]
 
 b
 
-private Organisationen in Form einer juristischen Person, soweit die Wahrung von Anliegen
-dieses Gesetzes nach den Statuten zu ihren dauernden Hauptaufgaben gehört und soweit sie
-zum Zeitpunkt der Bekanntmachung des Bauvorhabens mindestens fünf Jahre bestanden haben,
-[Fassung vom 22. 3. 1994]
+... [Aufgehoben am 28. 1. 2009]
 
 c
 
@@ -832,20 +861,61 @@ Bundes. [Fassung vom 22. 3. 1994]
 3 Einsprachen sind schriftlich mit Begründung bei der Baubewilligungsbehörde einzureichen. [Fassung
 
 vom 22. 3. 1994]
-4 Kollektiveinsprachen und vervielfältigte Einzeleinsprachen sind nur rechtsgültig, wenn sie angeben, wer
+4 ... [Aufgehoben am 28. 1. 2009]
 
-die Einsprechergruppe rechtsverbindlich zu vertreten befugt ist.
-Art. 35a [Eingefügt am 22. 3. 1994]
-5.2 Einsprachegründe
-1 Die Personen im Sinne von Artikel 35 Absatz 2 Buchstabe a müssen an jeder Rüge ein eigenes
+Art. 35a
+5.2 Einsprachebefugnis der privaten Organisationen [Fassung vom 28. 1. 2009]
+1 Zur Einsprache befugt sind private Organisationen, wenn sie [Fassung vom 28. 1. 2009]
 
-schutzwürdiges Interesse haben.
+a
+
+eine juristische Person sind,
+
+b
+
+rein ideelle Zwecke verfolgen.
+
 2 Die privaten Organisationen können Rügen zur Wahrung ihres statutarischen Zweckes geltend machen.
-3 Die Behörden und Organe können Rügen zur Wahrung der ihnen anvertrauten öffentlichen Interessen
+3 Zuständig zur Einspracheerhebung ist das oberste Exekutivorgan der privaten Organisation. [Fassung
 
-geltend machen.
+vom 28. 1. 2009]
+4 Die privaten Organisationen können ihre rechtlich selbstständigen Unterorganisationen für deren
+
+örtliches Tätigkeitsgebiet generell zur Erhebung von Einsprachen ermächtigen. [Fassung vom 28. 1. 2009]
+Art. 35b [Eingefügt am 28. 1. 2009]
+5.3 Kollektiveinsprachen und vervielfältigte oder weitgehend identische Einsprachen
+1 In Kollektiveinsprachen und vervielfältigten oder weitgehend identischen Einsprachen ist anzugeben,
+
+wer befugt ist, die Einsprechergruppe rechtsverbindlich zu vertreten.
+2 Fehlt diese Angabe bei Kollektiveinsprachen, gilt die erstunterzeichnete Person als Vertretung.
+3 Fehlt diese Angabe bei vervielfältigten oder weitgehend identischen Einsprachen, räumt die Behörde
+
+den Einsprecherinnen und Einsprechern eine Nachfrist zur Verbesserung ein und bezeichnet eine
+Vertretung für den Fall, dass innert der Nachfrist keine Vertretung angegeben wird.
+Art. 35c [Eingefügt am 28. 1. 2009]
+5.4 Einsprachegründe
+
+1 Die Personen nach Artikel 35 Absatz 2 Buchstabe a müssen an jeder Rüge ein eigenes schutzwürdiges
+
+Interesse haben.
+2 Die Behörden und Organe nach Artikel 35 Absatz 2 Buchstabe c können nur Rügen zur Wahrung der
+
+ihnen anvertrauten öffentlichen Interessen erheben.
+3 Die privaten Organisationen nach Artikel 35a können nur Rügen erheben in Rechtsbereichen, die seit
+
+mindestens zehn Jahren Gegenstand ihres statutarischen Zwecks bilden.
+Art. 35d [Eingefügt am 28. 1. 2009]
+6. Veröffentlichung von Verfügungen
+Verfahrensleitende Verfügungen können nach vorgängiger Ankündigung im Amtsanzeiger oder im
+Amtsblatt veröffentlicht werden, wenn die Postzustellung wegen der grossen Zahl der Einsprachen mit
+unverhältnismässigem Aufwand verbunden wäre.
+Art. 35e [Eingefügt am 28. 1. 2009]
+7. Vorzeitiger Baubeginn
+Die Baubewilligungsbehörde kann den Baubeginn schon nach Ablauf der Einsprachefrist gestatten,
+soweit der Ausgang des Verfahrens die Arbeiten nicht beeinflussen kann.
 Art. 36
-6. Anwendbares Recht [Fassung vom 22. 3. 1994]
+8. Bauentscheid
+8.1 Anwendbares Recht [Fassung vom 28. 1. 2009]
 1 Soweit das Bundesrecht nichts anderes bestimmt, sind Bauvorhaben nach dem zur Zeit der Einreichung
 
 des Baugesuchs geltenden Recht zu beurteilen. [Fassung vom 22. 3. 1994]
@@ -860,7 +930,7 @@ Baubewilligung nicht vorzeitig erteilt werden kann (Art. 37). [Fassung vom 22. 3
 4 Die Bestimmungen über die Planungszone (Art. 62 f.) bleiben vorbehalten.
 
 Art. 37 [Fassung vom 22. 3. 1994]
-7. Vorzeitige Baubewilligung [Fassung vom 22. 3. 1994]
+8.2 Vorzeitige Baubewilligung [Fassung vom 28. 1. 2009]
 Aufgrund von Bauvorschriften, die die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion
 [Fassung vom 29. 10. 1997] noch nicht genehmigt hat, kann eine vorzeitige Baubewilligung erteilt werden,
 
@@ -879,8 +949,7 @@ die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 
 zustimmt.
 
 Art. 38
-8. Bauentscheid
-8.1 Prüfung; Gegenstände [Fassung vom 22. 3. 1994]
+8.3 Prüfung; Gegenstände [Fassung vom 28. 1. 2009]
 1 Nach der formellen Prüfung leitet die Gemeindeverwaltung die Bau- und Ausnahmegesuche sofort an
 
 die Baubewilligungsbehörde weiter und weist auf offenkundige materielle Mängel hin. [Fassung vom 22. 3.
@@ -901,11 +970,36 @@ beizubringen hat, [Fassung vom 22. 3. 1994]
 
 b
 
-welche Gesuchsgegenstände im Fall der Teilbaubewilligung (Art. 32 Abs. 2) noch beurteilt
-werden müssen. [Fassung vom 22. 3. 1994]
+welche Gesuchsgegenstände im Fall der Teilbaubewilligung (Art. 32c) noch beurteilt werden
+müssen. [Fassung vom 28. 1. 2009]
 
-Art. 39 [Fassung vom 22. 3. 1994]
-8.2 Weiterer Inhalt und Eröffnung [Fassung vom 22. 3. 1994]
+Art. 38a [Eingefügt am 28. 1. 2009]
+8.4 Vereinbarungen zwischen Gesuchstellern und privaten Organisationen
+1 Treffen Gesuchstellerinnen, Gesuchsteller und private Organisationen Vereinbarungen über
+
+Verpflichtungen, die Belange des öffentlichen Rechts betreffen, so gelten diese ausschliesslich als
+gemeinsame Anträge an die Behörde. Diese berücksichtigt das Ergebnis in ihrer Verfügung oder ihrem
+Entscheid. Sie verzichtet darauf, wenn die Vereinbarung Mängel nach Artikel 66 des Gesetzes vom 23.
+Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21] aufweist.
+2 Vereinbarungen zwischen Gesuchstellerinnen, Gesuchstellern und privaten Organisationen über
+
+finanzielle oder andere Leistungen sind nicht zulässig, soweit diese bestimmt sind für
+a
+
+die Durchsetzung von Verpflichtungen des öffentlichen Rechts, insbesondere behördlicher
+Auflagen,
+
+b
+
+Massnahmen, die das öffentliche Recht nicht vorsieht oder die in keinem Zusammenhang mit
+dem Vorhaben stehen,
+
+c
+
+die Abgeltung eines Rechtsmittelverzichts oder eines anderen prozessualen Verhaltens.
+
+Art. 39
+8.5 Weiterer Inhalt und Eröffnung [Fassung vom 28. 1. 2009]
 1 Für die Begründung des Bauentscheides und für die Rechtsmittelbelehrung gilt das Gesetz über die
 
 Verwaltungsrechtspflege [BSG 155.21].
@@ -927,10 +1021,14 @@ d
 
 der Gemeindebehörde.
 
-3 ... [Aufgehoben am 22. 3. 1994]
+3 Die Baubewilligungsbehörde kann nach vorgängiger Ankündigung das Dispositiv des Bauentscheids
 
+zusammen mit der Rechtsmittelbelehrung im Amtsanzeiger oder im Amtsblatt veröffentlichen, wenn die
+Postzustellung wegen der grossen Zahl der Einsprachen mit unverhältnismässigem Aufwand verbunden
+wäre. [Fassung vom 28. 1. 2009]
 Art. 40
-9. Baubeschwerde [Fassung vom 22. 3. 1994]
+9. Baubeschwerden
+9.1 Allgemeines [Fassung vom 28. 1. 2009]
 1 Bauentscheide können innert 30 Tagen seit Eröffnung mit Baubeschwerde angefochten werden. Diese
 
 ist schriftlich bei der kantonalen Bau-, Verkehrs- und Energiedirektion [Fassung vom 10. 4. 2008]
@@ -942,30 +1040,54 @@ und die zuständige Gemeindebehörde.
 
 prüft das Bauvorhaben frei und kann den angefochtenen Entscheid nach Anhörung der Parteien von
 Amtes wegen abändern, wenn er erhebliche Mängel aufweist. [Fassung vom 22. 3. 1994]
-4 ... [Aufgehoben am 10. 4. 2008]
+4 Verfügungen und Entscheide können nach Artikel 35d und 39 Absatz 3 veröffentlicht werden. [Fassung
+
+vom 28. 1. 2009]
 5 Im Übrigen gelten die Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege
 
 (VRPG [BSG 155.21]). Die Beschwerdeantwort ist innert 30 Tagen einzureichen. Für die
 Beschwerdebefugnis im Verfahren vor dem Verwaltungsgericht gilt Absatz 2 sinngemäss. [Fassung vom
 10. 4. 2008]
 
-Art. 41
-... [Aufgehoben am 22. 3. 1994]
+Art. 40a [Eingefügt am 28. 1. 2009]
+
+9.2 Beschwerderecht der privaten Organisationen
+1 Die privaten Organisationen sind im Rahmen ihrer Einsprachegründe zur Beschwerde befugt.
+2 Rechtlich selbstständige Unterorganisationen bedürfen zur Beschwerdeerhebung einer Ermächtigung
+
+der Organisation im Einzelfall.
+3 Die Rechtsmittelbehörde tritt auf eine Beschwerde nicht ein, wenn die private Organisation unzulässige
+
+Leistungen im Sinne von Artikel 38a Absatz 2 gefordert hat.
+Art. 41 [Fassung vom 28. 1. 2009]
+9.3 Kollektivbeschwerden und vervielfältigte oder weitgehend identische Beschwerden
+1 Bei Kollektivbeschwerden und vervielfältigten oder weitgehend identischen Beschwerden ist ein
+
+gemeinsames Zustelldomizil anzugeben.
+2 Fehlt diese Angabe bei Kollektivbeschwerden, ist die Adresse der erstunterzeichneten Person das
+
+Zustelldomizil.
+3 Fehlt diese Angabe bei vervielfältigten oder weitgehend identischen Beschwerden, räumt die Behörde
+
+den Beschwerdeführerinnen und Beschwerdeführern eine Nachfrist zur Verbesserung ein und bezeichnet
+ein Zustelldomizil für den Fall, dass innert der Nachfrist kein Zustelldomizil angegeben wird.
 Art. 42
 10. Geltung der Baubewilligung [Fassung vom 22. 3. 1994]
 1 Die Baubewilligung gilt für den Gesuchsteller und den Eigentümer des Baugrundstücks; für deren
 
 Rechtsnachfolger gilt sie nur, wenn die Erteilung nicht vom Nachweis besonderer Voraussetzungen
 abhängig war.
-2 Sie erlischt, wenn innerhalb von zwei Jahren seit ihrer rechtskräftigen Erteilung mit der Ausführung des
+2 Sie erlischt, wenn innerhalb von drei Jahren [Fassung vom 28. 1. 2009] seit ihrer rechtskräftigen Erteilung
 
-Bauvorhabens nicht begonnen oder die Ausführung während mehr als einem Jahr unterbrochen wird.
-Vorbehalten bleiben nach den näheren Bestimmungen des Baubewilligungsdekretes [BSG 725.1] Fälle, in
-denen die Baubewilligung aus rechtlichen Gründen noch nicht genutzt werden kann.
-3 Die Baubewilligungsbehörde kann die Geltungsdauer aus wichtigen Gründen um höchstens zwei Jahre
+mit der Ausführung des Bauvorhabens nicht begonnen oder die Ausführung während mehr als einem Jahr
+unterbrochen wird. Vorbehalten bleiben nach den näheren Bestimmungen des Baubewilligungsdekretes
+[BSG 725.1] Fälle, in denen die Baubewilligung aus rechtlichen Gründen noch nicht genutzt werden kann.
+3 Die Baubewilligungsbehörde kann die Geltungsdauer nach Anhörung der betroffenen Behörden
 
-verlängern. Die Verlängerung ist ausgeschlossen, wenn sich die massgebenden tatsächlichen oder
-rechtlichen Verhältnisse seit dem Bauentscheid wesentlich verändert haben.
+[Fassung vom 28. 1. 2009] um höchstens zwei Jahre verlängern. Die Verlängerung ist ausgeschlossen,
+wenn sich die massgebenden tatsächlichen oder rechtlichen Verhältnisse seit dem Bauentscheid
+wesentlich verändert haben.
+
 Art. 43
 11. Widerruf der Baubewilligung [Fassung vom 22. 3. 1994]
 1 Eine im Widerspruch zu öffentlich-rechtlichen Vorschriften erteilte oder bei ihrer Ausübung mit der
@@ -987,22 +1109,28 @@ wenn der Gesuchsteller die Bewilligung durch Irreführung erwirkt hat.
 3 Die Widerrufsverfügung ist sofort vollstreckbar. Sie kann wie ein Bauentscheid angefochten werden.
 
 Art. 44
-12. Genehmigung für Haustechnik [Fassung vom 22. 3. 1994]
-1 Die Baubewilligungsbehörde kann auf Antrag des Baugesuchstellers in begründeten Fällen, wie bei
+12. Genehmigung für Gegenstände von untergeordneter Bedeutung [Fassung vom 28. 1. 2009]
+1 Die Baubewilligungsbehörde kann mit der Baubewilligung verfügen, dass die Unterlagen über
 
-Bauvorhaben mit gemischter oder noch nicht bestimmter Nutzung, im Bauentscheid verfügen, dass die
-Unterlagen über Einzelheiten der Gebäudeinstallation oder die innere technische Gestaltung
+untergeordnete Gegenstände des Bauvorhabens wie beispielsweise Einzelheiten der Gebäudeinstallation
+oder die Haustechnik erst vor Baubeginn zur Genehmigung vorgelegt werden müssen. [Fassung vom 28. 1.
+2009]
+2 Dieses Genehmigungsverfahren ist nicht zulässig, wenn die Unterlagen zur Beurteilung und zum
 
-(Haustechnik), soweit sie für den Bauentscheid nicht massgebend sind, erst vor Baubeginn zur
-Genehmigung vorgelegt werden müssen.
-2 Das Gesuch um Genehmigung für Haustechnik ist mit den erforderlichen Angaben und
+Entscheid über das Baugesuch notwendig sind oder wenn wegen diesen untergeordneten Gegenstände
+Dritten Parteirechte zustehen. [Fassung vom 28. 1. 2009]
+3 Das Gesuch um Genehmigung ist mit den erforderlichen Unterlagen bei der zuständigen
 
-Installationsplänen bei der zuständigen Gemeindebehörde zuhanden der Baubewilligungsbehörde
-einzureichen. Diese entscheidet ohne weiteres Verfahren. Artikel 38 Absätze 1 und 3 gelten sinngemäss.
-3 Gegen den Entscheid der Baubewilligungsbehörde kann vom Gesuchsteller innert 30 Tagen seit
+Gemeindebehörde zuhanden der Baubewilligungsbehörde einzureichen. Diese entscheidet ohne weiteres
 
-Eröffnung Beschwerde bei der zuständigen Fachdirektion geführt werden. [Fassung vom 10. 4. 2008]
-4 Abweichende Bestimmungen der besonderen Gesetzgebung bleiben vorbehalten.
+Verfahren. Die Absätze 1 und 3 von Artikel 38 gelten sinngemäss. [Fassung vom 28. 1. 2009]
+4 Gegen den Entscheid der Baubewilligungsbehörde kann vom Gesuchsteller innert 30 Tagen seit
+
+Eröffnung Beschwerde bei der zuständigen Fachdirektion geführt werden. [Die Absätze 4 und 5 entsprechen
+den bisherigen Absätzen 3 und 4]
+5 Abweichende Bestimmungen der besonderen Gesetzgebung bleiben vorbehalten. [Die Absätze 4 und 5
+
+entsprechen den bisherigen Absätzen 3 und 4]
 
 7. Baupolizei
 Art. 45
@@ -1049,8 +1177,8 @@ Ersatzvornahme. Für das Wiederherstellungsverfahren gilt:
 a
 
 Dem Anzeiger, der als Nachbar betroffen ist, sowie den anzeigenden privatrechtlichen
-Organisationen im Sinne von Artikel 35 Absatz 2 Buchstabe b ist Gelegenheit zur Teilnahme als
-Partei einzuräumen.
+Organisationen im Sinne von Artikel 35a [Fassung vom 28. 1. 2009] ist Gelegenheit zur Teilnahme
+als Partei einzuräumen.
 
 b
 
@@ -1079,6 +1207,7 @@ neue Frist.
 
 des rechtmässigen Zustandes nur verlangt werden, wenn zwingende öffentliche Interessen es erfordern.
 Art. 47
+
 3. Ersatzvornahme
 1 Rechtskräftig verfügte Massnahmen, die der Pflichtige innerhalb der angesetzten Frist nicht oder nicht
 
@@ -1113,18 +1242,22 @@ Bauunternehmer, ein Bauvorhaben ohne Baubewilligung oder in Missachtung von Bedi
 oder Vorschriften ausführt oder ausführen lässt, oder wer vollstreckbaren baupolizeilichen Anordnungen,
 die ihm gegenüber ergangen sind, nicht nachkommt, wird mit Busse von 1000 Franken bis 40 000
 Franken bestraft.
-2 In schweren Fällen, insbesondere bei Ausführung von Bauvorhaben trotz rechtskräftigem Bauabschlag,
+2 Wer für die baupolizeiliche Selbstdeklaration notwendige amtliche Formulare nicht oder falsch ausfüllt,
+
+wird mit Busse von 1000 Franken bis 40 000 Franken bestraft. [Fassung vom 28. 1. 2009]
+3 In schweren Fällen, insbesondere bei Ausführung von Bauvorhaben trotz rechtskräftigem Bauabschlag,
 
 bei Verletzung von Vorschriften aus Gewinnstreben und im Wiederholungsfall kann die Busse bis auf 100
 000 Franken erhöht werden. Ausserdem sind widerrechtliche Gewinne gemäss Artikel 70 und 71 des
-Schweizerischen Strafgesetzbuches [SR 311.0] einzuziehen. [Fassung vom 14. 12. 2004]
-3 In leichten Fällen beträgt die Busse 50 Franken bis 1000 Franken.
+Schweizerischen Strafgesetzbuches [SR 311.0] einzuziehen. [Die Absätze 3 und 4 entsprechen den
+bisherigen Absätzen 2 und 3]
+4 In leichten Fällen beträgt die Busse 50 Franken bis 1000 Franken. [Die Absätze 3 und 4 entsprechen den
 
-Art. 51
+bisherigen Absätzen 2 und 3]
+
+Art. 51 [Fassung vom 28. 1. 2009]
 2. Verjährung
-1 Widerhandlungen gemäss Artikel 50 verjähren in drei Jahren seit Erkennbarkeit.
-2 Die absolute Verjährung tritt nach sechs Jahren ein.
-
+Widerhandlungen gemäss Artikel 50 verjähren nach sieben Jahren.
 Art. 52
 3. Verschiedene Bestimmungen
 1 Ist die strafbare Handlung im Geschäftsbetrieb einer juristischen Person oder einer Kollektiv- oder
@@ -1135,8 +1268,8 @@ Gebühren und Kosten.
 3 Kanton [Fassung vom 25. 11. 2004] und Gemeinden können im Strafverfahren Parteirechte ausüben. Sie
 
 sind befugt, auch hinsichtlich des Strafmasses zu appellieren.
-
 II. Planungsrecht
+
 1. Allgemeines
 1.1 Aufgaben und Organisation der Raumplanung
 Art. 53
@@ -1224,8 +1357,8 @@ ungenügender Planung gefährdet sind.
 4 Der Regierungsrat übt durch die Justiz-, Gemeinde- und Kirchendirektion die Oberaufsicht über die
 
 Raumplanung aus.
-
 Art. 56
+
 4. Informations- und Auskunftspflicht
 1 Die Planungsorgane unterrichten die Bevölkerung über Ziele und Ablauf der Planungen nach diesem
 
@@ -1297,10 +1430,10 @@ und Kirchendirektion [Fassung vom 29. 10. 1997] zur Vorprüfung einzureichen. [F
 Planungsregionen bzw. Regionalkonferenzen [Fassung vom 17. 6. 2007] und den Gemeinden andererseits
 und stellt ein rasches Vorprüfungsverfahren sicher. [Fassung vom 18. 6. 1997]
 3 ... [Aufgehoben am 18. 6. 1997]
-
 4 Dauert die Vorprüfung länger als 3 Monate, so ist die Gemeinde davon unter Angabe der Gründe zu
 
 benachrichtigen.
+
 Art. 60
 3. Einspracheverfahren
 1 Vorlagen, welche die baurechtliche Grundordnung oder eine Überbauungsordnung betreffen, sind
@@ -1308,9 +1441,10 @@ Art. 60
 während wenigstens 30 Tagen öffentlich aufzulegen.
 2 Während der Auflagefrist kann schriftlich Einsprache erhoben werden; diese ist zu begründen. Artikel 35
 
-Absätze 2 bis 4 und Artikel 35a sind sinngemäss anwendbar. Einspracheverhandlungen sind vor dem
-Beschluss, in Gemeinden, in welchen die Vorlage vom Grossen Gemeinderat oder vom Stadtrat beraten
-wird, vor dieser Beratung durchzuführen. [Fassung vom 18. 6. 1997]
+Absätze 2 und 3 sowie Artikel 35a bis 35d sind sinngemäss anwendbar. [Fassung vom 28. 1. 2009]
+Einspracheverhandlungen sind vor dem Beschluss, in Gemeinden, in welchen die Vorlage vom Grossen
+Gemeinderat oder vom Stadtrat beraten wird, vor dieser Beratung durchzuführen. [Fassung vom 18. 6.
+1997]
 3 Soweit öffentlich aufgelegte Vorschriften oder Pläne vor oder bei der Beschlussfassung oder im
 
 Genehmigungsverfahren geändert werden, ist den davon Betroffenen Kenntnis und Gelegenheit zur
@@ -1327,6 +1461,9 @@ Art. 60a [Eingefügt am 22. 3. 1994]
 Errichtung einer Zone mit Planungspflicht vor, ist auch zu orientieren über die Planungskosten für die
 Überbauungsordnung, über die Kosten für Landerwerb und Erschliessungsanlagen und über den
 vorgesehenen Kostenanteil der Grundeigentümer.
+3 Die baurechtliche Grundordnung und Überbauungsordnungen sind vor dem Beschluss der
+
+Stimmberechtigten nicht erneut öffentlich aufzulegen. [Eingefügt am 28. 1. 2009]
 Art. 61
 5. Genehmigung [Fassung vom 22. 3. 1994]
 1 Die Vorschriften und Pläne der Gemeinden und der Planungsregionen bzw. Regionalkonferenzen
@@ -1335,17 +1472,26 @@ Art. 61
 Kirchendirektion [Fassung vom 29. 10. 1997] . Diese prüft, ob sie rechtmässig und mit den übergeordneten
 Planungen vereinbar sind. Sie entscheidet über die Einsprachen mit voller Überprüfungsbefugnis.
 [Fassung vom 18. 6. 1997]
-2 Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion kann nach Anhörung des
+2 Für Vereinbarungen zwischen Gesuchstellerinnen, Gesuchstellern und privaten Organisationen gilt
+
+Artikel 38a. [Fassung vom 28. 1. 2009]
+3 Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion kann nach Anhörung des
 
 Gemeinderates, der Planungsregion bzw. Regionalkonferenz und der Betroffenen nicht
 genehmigungsfähige Pläne und Vorschriften in der Genehmigungsverfügung ändern. Artikel 65 Absatz 1
-bleibt vorbehalten. [Fassung vom 17. 6. 2007]
-3 Benötigt die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion für das
+bleibt vorbehalten. [Die Absätze 3 bis 5 entsprechen den bisherigen Absätzen 2 bis 4]
+4 Benötigt die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion für das
 
 Genehmigungsverfahren mehr als drei Monate, so ist die Gemeinde oder die Planungsregion bzw.
-Regionalkonferenz unter Angabe der Gründe zu benachrichtigen. [Fassung vom 17. 6. 2007]
-4 Für die Behandlung mutwilliger Einsprachen wird eine Gebühr erhoben. [Fassung vom 25. 11. 2004]
-5 ... [Aufgehoben am 23. 6. 1993]
+Regionalkonferenz unter Angabe der Gründe zu benachrichtigen. [Die Absätze 3 bis 5 entsprechen den
+bisherigen Absätzen 2 bis 4]
+5 Für die Behandlung mutwilliger Einsprachen wird eine Gebühr erhoben. [Die Absätze 3 bis 5 entsprechen
+
+den bisherigen Absätzen 2 bis 4]
+6 Der Regierungsrat kann vorschreiben, dass Zonenpläne und deren Änderungen zusätzlich in
+
+digitalisierter Form zur Genehmigung einzureichen sind. Er bezeichnet das anzuwendende Datenmodell.
+[Fassung vom 28. 1. 2009]
 
 Art. 61a [Eingefügt am 23. 6. 1993]
 6. Rechtsmittel [Fassung vom 22. 3. 1994]
@@ -1370,8 +1516,7 @@ Gemeinden bezüglich sie betreffende regionale Vorschriften und Pläne.
 3 Die Justiz-, Gemeinde- und Kirchendirektion entscheidet kantonal letztinstanzlich über die Genehmigung
 
 von Richtplänen. [Fassung vom 10. 4. 2008]
-
-4 ... [Aufgehoben am 22. 3. 1994]
+4 Die Artikel 35d, 39 Absatz 3, 40a und 41 sind sinngemäss anwendbar. [Fassung vom 28. 1. 2009]
 
 1.3 Planungszone
 Art. 62
@@ -1433,6 +1578,7 @@ Art. 63
 
 bekanntzumachen (Art. 60). Die Publikation bezeichnet das betroffene Gebiet und die mit der
 Planungszone verbundene Planungsabsicht.
+
 2 Mit schriftlicher Einsprache kann innert 30 Tagen seit Bekanntmachung geltend gemacht werden, die
 
 verfügte Planungszone oder ihre Dauer seien nicht notwendig oder die bekanntgegebene Planungsabsicht
@@ -1530,7 +1676,6 @@ Art. 66
 1 Planungsbehörde ist der Gemeinderat. Er nimmt alle Befugnisse wahr, die nicht nach Gesetz oder
 
 Gemeindereglement einem anderen Gemeindeorgan zustehen.
-
 2 Die Stimmberechtigten sind zuständig für den Erlass und die Änderung der baurechtlichen
 
 Grundordnung sowie für den Erlass, die Änderung und die Aufhebung von Überbauungsordnungen.
@@ -1607,6 +1752,7 @@ Gemeinde die Verbindlichkeit auf zustimmende regionale Organe und kantonale Beh�
 besondere Erschliessungsträger ausdehnen.
 2.3 Baurechtliche Grundordnung
 Art. 69
+
 1. Baureglement
 1 Das Baureglement enthält die allgemeinen Bauvorschriften der Gemeinde, die Vorschriften zum
 
@@ -1659,7 +1805,13 @@ l
 die Gemeinschafts- und Nebenanlagen zu Bauten, die Gemeinschaftsantennenanlagen, die
 wesentlichen Terrainveränderungen und dergleichen.
 
-3 Sie können im Baureglement oder in besonderen Reglementen die nachgenannten Abgaben vorsehen:
+3 Sie dürfen in ihrer baurechtlichen Grundordnung keine Vorschriften für baubewilligungsfreie
+
+Bauvorhaben nach Artikel 1b erlassen. Solche sind nur zulässig für Gebiete des Ortsbild- und
+Landschaftsschutzes sowie in Überbauungsordnungen. [Fassung vom 28. 1. 2009]
+4 Sie können im Baureglement oder in besonderen Reglementen die nachgenannten Abgaben vorsehen:
+
+[Entspricht dem bisherigen Absatz 3]
 
 a
 
@@ -1698,7 +1850,7 @@ die Bauweise und die Grundsätze der Baugestaltung;
 
 b
 
-die Begrenzung der Geschosszahl auf zwei Vollgeschosse mit Dachausbau;
+... [Aufgehoben am 28. 1. 2009]
 
 c
 
@@ -1718,6 +1870,7 @@ die subsidiäre Geltung privatrechtlicher Bauvorschriften als öffentliches Baur
 nur lückenhaft ordnen, gilt das Normalbaureglement als ergänzendes Recht, wenn es eine den
 Verhältnissen der Gemeinde angemessene Regelung enthält.
 Art. 71
+
 3. Zonenplan
 1 Der Zonenplan legt die Bauzone und ihre Einteilung, die Landwirtschaftszone, die Bauernhofzone, die
 
@@ -1735,7 +1888,6 @@ b
 der Wald und die kantonalen Naturschutzgebiete.
 
 Art. 72
-
 4. Bauzone
 4.1 Festlegung und Einteilung
 1 Die Bauzone umfasst Land, das weitgehend überbaut ist oder voraussichtlich innert 15 Jahren für die
@@ -1796,6 +1948,7 @@ sichergestellt ist.
 3 Die Gemeinden können in der Grundordnung eine weitergehende Gestaltungsfreiheit vorsehen. Absatz
 
 2 hievor bleibt anwendbar.
+
 4 Die Gestaltungsfreiheit ist ausgeschlossen
 
 a
@@ -1814,7 +1967,6 @@ sollen nur in Gebieten ausgeschieden werden, die der touristischen Entwicklung b
 entsprechendes Entwicklungskonzept verfügen und im Richtplan nach Raumplanungsgesetz [SR 700]
 (Art. 103 ff.) vorgesehen sind. Sie dürfen den land- und forstwirtschaftlichen Interessen nicht
 zuwiderlaufen.
-
 2 Für jede Ferienhauszone ist eine Überbauungsordnung zu erlassen. Artikel 93 ist sinngemäss
 
 anwendbar.
@@ -1878,6 +2030,7 @@ Gerätemagazine, Bauten zum Schutz vor schlechter Witterung und dergleichen, ers
 Jugendorganisationen, Sporthallen und dergleichen, vorsehen. Für diesen Fall haben sie nähere
 baupolizeiliche Vorschriften zu erlassen.
 Art. 79
+
 8. Grünzonen
 1 Grünzonen (Grünflächen) gliedern die Siedlung, halten im Ortsinnern Grünräume frei, dienen dem
 
@@ -1892,7 +2045,6 @@ Art. 80 [Fassung vom 4. 4. 2001]
 
 produzierenden Gartenbau eignet und zur Erfüllung der verschiedenen Aufgaben der Landwirtschaft
 benötigt wird oder im Gesamtinteressse landwirtschaftlich bewirtschaftet werden soll.
-
 2 In der Landwirtschaftszone sind sämtliche zonenkonformen Bauten, Anlagen und Vorkehren gestattet,
 
 die das Bundesrecht und das kantonale Recht zulassen.
@@ -1974,7 +2126,6 @@ einen wesentlichen öffentlichen Erschliessungsaufwand verursacht.
 Art. 82 [Fassung vom 4. 4. 2001]
 10a Bestehende zonenwidrige Bauten und Anlagen [Fassung vom 4. 4. 2001]
 Die Erneuerung, die teilweise Änderung, die massvolle Erweiterung oder der Wiederaufbau von
-
 bestimmungsgemäss nutzbaren Bauten und Anlagen ausserhalb der Bauzone, die nicht mehr
 zonenkonform sind, richtet sich nach Artikel 24c RPG [SR 700].
 Art. 83
@@ -2024,6 +2175,7 @@ Art. 86
 Siedlungsteile von besonderer Schönheit, Eigenart, geschichtlichem oder kulturellem Wert sowie von
 ökologischer oder gesundheitlicher Bedeutung, wie See-, Fluss- und Bachufer, Baumbestände, Hecken,
 Aussichtslagen, Orts- und Strassenbilder, sowie einzelne schützenswerte Objekte mit ihrer Umgebung.
+
 2 Die Gemeinden legen die dem Schutzzweck dienenden Bau- und Nutzungsbeschränkungen fest.
 3 In Schutzgebieten sind nur Bauvorhaben gestattet, die den Schutzzweck nicht beeinträchtigen und den
 
@@ -2037,7 +2189,6 @@ Lärm, Erschütterungen und dergleichen ausgesetzt sind. In diesen Gebieten gilt
 
 Wohngebieten und immissionsempfindlichen Bauten sowie von Erholungsgebieten und Lebensräumen für
 Tiere und Pflanzen gegenüber Einwirkungen aus Zonen anderer Nutzungsart festlegen.
-
 3 Weitergehende Vorschriften der Umweltschutzgesetzgebung bleiben vorbehalten.
 
 2.4 Überbauungsordnungen
@@ -2088,10 +2239,11 @@ i
 
 weitere in Artikel 69 genannte Gegenstände.
 
-2 Die Überbauungsordnung kann mit Zustimmung des Strassenverkehrsamtes Angaben über die
+2 Die Überbauungsordnung kann mit Zustimmung der zuständigen Stelle der Bau-, Verkehrs- und
 
-vorgesehene Verkehrsführung und Strassensignalisation enthalten. Deren rechtsverbindliche Festsetzung
-richtet sich nach dem Strassenverkehrsrecht.
+Energiedirektion [Fassung vom 28. 1. 2009] Angaben über die vorgesehene Verkehrsführung und
+Strassensignalisation enthalten. Deren rechtsverbindliche Festsetzung richtet sich nach dem
+Strassenverkehrsrecht.
 3 Sofern die Ausgaben für Landerwerb und Erschliessung nicht höher sind als die gemäss Artikel 60a
 
 Absatz 2 erwarteten Kosten, beschliesst das für die Überbauungsordnung zuständige Organ gleichzeitig
@@ -2102,6 +2254,9 @@ der Gemeinde für die Ausgaben. [Fassung vom 22. 3. 1994]
 
 Überbauungsordnung erst, wenn er die Beiträge verbindlich zugesichert hat. Die Gemeinde kann die
 Sicherstellung der Beiträge verlangen. [Eingefügt am 22. 3. 1994]
+6 Die Überbauungsordnung gilt als Baubewilligung, soweit sie das Bauvorhaben mit der Genauigkeit der
+
+Baubewilligung festlegt. [Eingefügt am 28. 1. 2009]
 Art. 89
 2. Form; Verhältnis zur Grundordnung
 1 Die Überbauungsordnung wird in Form eines Überbauungsplans mit zugehörigen Vorschriften
@@ -2168,6 +2323,7 @@ Aussenräume festzulegen.
 vorsehen.
 Art. 93 [Fassung vom 22. 3. 1994]
 2. Grundsatz des Bauens nach Überbauungsordnung
+
 1 Das Bauen in einer Zone mit Planungspflicht setzt eine rechtskräftige Überbauungsordnung (Art. 88)
 
 voraus. Wenn aber die Festlegungen der Grundordnung und gegebenenfalls die Richtlinien eingehalten
@@ -2180,8 +2336,8 @@ zustimmen;
 b
 
 auf den Erlass der Überbauungsordnung verzichten, wenn ein Vorhaben das Ergebnis eines
-Projektwettbewerbs ist, der nach den Regeln des Schweizerischen Ingenieur- und
-Architektenvereins durchgeführt wurde;
+Projektwettbewerbs ist, der nach anerkannten Verfahrensregeln durchgeführt wurde; [Fassung
+vom 28. 1. 2009]
 
 c
 
@@ -2193,7 +2349,6 @@ das Planungsziel in der ganzen Zone mit Planungspflicht erfüllt.
 
 nur noch gestattet, wenn sie den Festlegungen der Grundordnung und allfälligen Richtlinien entsprechen
 und sich in die bestehenden Bauten einordnen; andernfalls lebt die Planungspflicht wieder auf.
-
 3 Die Grundeigentümer haben Anspruch, dass ihnen das Bauen nach einer Überbauungsordnung innert
 
 angemessener Frist ermöglicht wird.
@@ -2243,6 +2398,7 @@ Art. 95a [Eingefügt am 22. 3. 1994]
 
 wird, bewilligt der Gemeinderat den Kredit für die Kosten des Verfahrens auf Erlass der
 Überbauungsordnung.
+
 2 Gilt die Überbauungsordnung auch als Baubewilligung, erhebt die Gemeinde die
 
 Baubewilligungsgebühr.
@@ -2257,7 +2413,6 @@ Art. 97
 1 Die Gemeinden schliessen sich zur Erfüllung gemeinsamer Aufgaben der Raumplanung zu öffentlich-
 
 rechtlichen oder privatrechtlichen Vereinigungen, den Planungsregionen [Fassung vom 25. 11. 2004] ,
-
 zusammen.
 2 Für die Organisation eines öffentlich-rechtlichen Gemeindeverbandes sind die Bestimmungen des
 
@@ -2315,10 +2470,11 @@ Siedlung, Verkehr sowie Versorgung und Entsorgung. Regionale Richtpläne haben f
 Mitgliedsgemeinden und für zugewiesene Gemeinden (Art. 97 Abs. 3) verbindliche Wirkung (Art. 57 Abs.
 1). Die Genehmigungsbehörde kann auf Antrag der Planungsregion bzw. Regionalkonferenz [Fassung vom
 17. 6. 2007] die Pläne für kantonale Behörden verbindlich erklären, soweit diese zugestimmt haben.
-[Fassung vom 25. 11. 2004]
-4 Die Mitgliedergemeinden können den Planungsregionen [Fassung vom 25. 11. 2004] im Rahmen des
 
-Organisationsreglementes oder der Statuten weitere Aufgaben übertragen.
+[Fassung vom 25. 11. 2004]
+4 Die Mitgliedergemeinden können den Planungsregionen bzw. Regionalkonferenzen im Rahmen der
+
+Statuten oder eines Reglementes weitere Aufgaben übertragen. [Fassung vom 28. 1. 2009]
 5 Wird eine Gemeinde durch eine im regionalen Interesse beschlossene Massnahme besonders schwer
 
 belastet, kann ein regionaler Lastenausgleich stattfinden.
@@ -2332,7 +2488,6 @@ Abstimmung von Gesamtverkehr und Siedlung.
 
 die Erarbeitung der RGSK fest. Er stützt sich dabei insbesondere auf die kantonale Richtplanung. Die
 Vorgaben umfassen namentlich die Grundsätze und Schwerpunkte für die Bevölkerungs-, Siedlungs- und
-
 Verkehrsentwicklung, die verkehrsintensiven Vorhaben und die Erschliessungsqualität mit dem
 öffentlichen Verkehr.
 4 Der Regierungsrat stimmt die von den Regionen eingereichten RGSK mit den kantonalen Planungen
@@ -2389,11 +2544,10 @@ erscheinen; Artikel 65 Absatz 2 Buchstabe c bleibt vorbehalten.
 4 Die Beschwerdeführung an das Bundesgericht in den Fällen gemäss Artikel 34 des Bundesgesetzes
 
 über die Raumplanung [SR 700] ist Sache jener Direktion, die den Regierungsrat im Verfahren vor dem
-Verwaltungsgericht vertreten hat.
-5 Der Regierungsrat bestellt die kantonale Planungskommission. Sie berät die Raumplanungsberichte und
 
-begutachtet die weiteren ihr vom Regierungsrat oder von der Justiz-, Gemeinde- und Kirchendirektion
-unterbreiteten Geschäfte der Raumplanung.
+Verwaltungsgericht vertreten hat.
+5 ... [Aufgehoben am 28. 1. 2009]
+
 Art. 100
 2. Raumplanungsbericht
 1 Der Regierungsrat bringt dem Grossen Rat einmal in jeder Legislaturperiode den Raumplanungsbericht
@@ -2473,6 +2627,7 @@ Gemeinden und Planungsregionen bzw. Regionalkonferenzen [Fassung vom 17. 6. 2007
 
 5. Richtplan nach Raumplanungsgesetz
 Art. 103 [Fassung vom 25. 11. 2004]
+
 1. Bedeutung
 Im Richtplan nach Raumplanungsgesetz stimmen die Gemeinden, die Planungsregionen bzw.
 Regionalkonferenzen [Fassung vom 17. 6. 2007] , der Kanton und der Bund ihre Planungen und weiteren
@@ -2631,6 +2786,12 @@ c
 
 Planung und Bau der Anlagen stehen unter der Aufsicht der Gemeinde.
 
+d
+
+Die Anlagen sind ohne Verzug, spätestens aber innerhalb von zwei Jahren seit Baubeginn fertig
+zu stellen. Bei besonderen Verhältnissen kann der Gemeinderat diese Frist verlängern.
+[Eingefügt am 28. 1. 2009]
+
 2 Die Anlagen gehen nach ihrer ordnungsgemässen Erstellung von Gesetzes wegen an die Gemeinde zu
 
 Eigentum und Unterhalt über. Der Gemeinderat stellt den Eigentumsübergang in einer Verfügung fest,
@@ -2649,25 +2810,14 @@ Art. 110
 
 Gemeinde und der übrigen Grundeigentümer zinslos vorzuschiessen. Für die endgültige Kostenverteilung
 gelten die Artikel 112–114.
+2 Der Gemeindeanteil wird ein Jahr nach der amtlichen Abnahme der fertig gestellten Anlagen fällig.
 
-2 Die Fälligkeit des Gemeindeanteils tritt ein
+[Fassung vom 28. 1. 2009]
+3 Die Beiträge der übrigen Grundeigentümer werden mit der Nutzung ihrer Grundstücke als Bauland,
 
-a
+spätestens aber ein Jahr nach der amtlichen Abnahme der fertig gestellten Anlagen fällig. [Fassung vom
+28. 1. 2009]
 
-im Zeitpunkt, in dem die Anlage nach dem Erschliessungsprogramm der Gemeinde gebaut
-werden soll;
-
-b
-
-beim Fehlen eines Erschliessungsprogramms nach Massgabe der baulichen Entwicklung;
-
-c
-
-spätestens aber 15 Jahre nach Vollendung der Anlage.
-
-3 Die Beiträge der übrigen Grundeigentümer werden mit der Nutzung ihrer Grundstücke als Bauland zur
-
-Zahlung fällig, spätestens aber in dem nach Absatz 2 massgebenden Zeitpunkt.
 Art. 111
 6. Erschliessungsabgaben der Grundeigentümer [Fassung vom 22. 3. 1994]
 1 Erschliessungsabgaben der Grundeigentümer sind
@@ -2716,6 +2866,7 @@ Mehrkosten aufzukommen.
 4 Die Gemeinde trägt die Strassenbaukosten, die nach den vorstehenden Grundsätzen nicht auf die
 
 Grundeigentümer überwälzt werden können oder die nicht einbringlich sind.
+
 Art. 113
 7.2 Verfahren
 7.2.1 Kostenanteil der Grundeigentümer [Fassung vom 22. 3. 1994]
@@ -2734,7 +2885,6 @@ werden. [Fassung vom 10. 4. 2008]
 
 Artikel 114 nicht mehr angefochten werden. [Fassung vom 22. 3. 1994]
 Art. 114
-
 7.2.2 Festsetzung der Beiträge [Fassung vom 22. 3. 1994]
 1 Die einzelnen Grundeigentümerbeiträge (Art. 112 Abs. 2) werden von der Gemeinde in einem
 
@@ -2788,6 +2938,7 @@ Rast- und Spielplätze angelegt und Aussichtspunkte erschlossen werden.
 3 Auf Natur und Landschaft wie auch auf andere Interessen, insbesondere solche der Landwirtschaft und
 
 der Forstwirtschaft, ist Rücksicht zu nehmen.
+
 Art. 117
 2. Planung
 1 Die Planungsregion bzw. Regionalkonferenz [Fassung vom 17. 6. 2007] erstellt zusammen mit der Justiz-
@@ -2806,7 +2957,6 @@ Art. 118
 1 Die Gemeinden sorgen für die plangemässe Ausführung der vorgesehenen Anlagen und Massnahmen
 
 einschliesslich der Markierung, soweit diese nicht Aufgabe des Kantons ist. Sie arbeiten dabei mit den in
-
 Artikel 117 Absatz 2 genannten Organisationen und bei Anlagen im Wald mit den Forstorganen
 zusammen. [Fassung vom 4. 6. 2008]
 2 Sie unterhalten die Wege und Anlagen, soweit diese Aufgabe nicht gemäss besonderer Vorschrift oder
@@ -2861,6 +3011,7 @@ Grundeigentümern davon Kenntnis. Während des Umlegungsverfahrens sind rechtlic
 3 Durchgeführt wird die Baulandumlegung im Verfahren durch Vereinbarung, durch Gründung einer
 
 Umlegungsgenossenschaft oder von Amtes wegen.
+
 Art. 121
 1.3 Umlegung nach Vereinbarung
 Sind alle Beteiligten mit der geplanten Umlegung einverstanden, so können sie ohne Gründung einer
@@ -2879,7 +3030,6 @@ Energiedirektion [Fassung vom 29. 10. 1997] .
 3 Gegen die Beschlüsse der Gründungsversammlung und anderer Genossenschaftsversammlungen kann
 
 Beschwerde [Fassung vom 29. 10. 2008] bei der zuständigen Stelle der Bau-, Verkehrs- und
-
 Energiedirektion [Fassung vom 29. 10. 1997] erhoben werden. [Fassung vom 17. 9. 1992]
 4 Die Beschwerde- und Genehmigungsentscheide der zuständigen Stelle der Bau-, Verkehrs- und
 
@@ -2949,7 +3099,6 @@ Folge rechtfertigen würde.
 
 Ablösungs- oder Verlegungsverfügung eingeleitet. Gegen die Verfügung kann Beschwerde [Fassung vom
 29. 10. 2008] beim Regierungsstatthalter erhoben werden. Dessen Beschwerdeentscheid kann beim
-
 Verwaltungsgericht angefochten werden. [Fassung vom 17. 9. 1992]
 3 Der Dienstbarkeitsberechtigte ist nach enteignungsrechtlichen Grundsätzen zu entschädigen. Der
 
@@ -3003,6 +3152,7 @@ Enteignungsrecht besteht.
 Gesetz zur Ausführung des Vorhabens befugt sind.
 Art. 130
 3. Materielle Enteignung
+
 3.1 Im allgemeinen
 1 Eigentumsbeschränkungen, wie der dauernde Einbezug eines Grundstücks in eine Zone für öffentliche
 
@@ -3022,14 +3172,18 @@ vom 25. 11. 2004];
 
 c
 
-in den übrigen Fällen an die Gemeinde.
+bei Eigentumsbeschränkungen aus regionalen Überbauungsordnungen (Art. 98b) an die
+Regionalkonferenzen; [Fassung vom 28. 1. 2009]
+
+d
+
+in den übrigen Fällen an die Gemeinde. [Entspricht dem bisherigen Buchstaben c]
 
 3 Der Entschädigungspflichtige kann auf den Rückgriff nehmen, in dessen Interesse oder an dessen Stelle
 
 der Eingriff vorgenommen worden ist. Wer in Anspruch genommen werden soll, ist zum Verfahren vor dem
 Enteignungsrichter beizuladen.
 Art. 131
-
 3.2 Erschliessungsanlagen
 1 Die Festlegung einer Erschliessungsanlage in einem Überbauungsplan begründet in der Regel keinen
 
@@ -3083,6 +3237,7 @@ ersuchen kann.
 3 Unterlässt das Gemeinwesen die rechtzeitige Planungsanzeige oder werden die massgebenden
 
 Vorschriften oder Pläne nicht fristgemäss aufgehoben oder geändert, so gilt die vom Enteignungsrichter
+
 festgelegte Entschädigung als gebundene Ausgabe des pflichtigen Gemeinwesens. Dasselbe gilt für eine
 vom Enteignungsrichter auf Ersuchen des Berechtigten neu bestimmte Enteignungsentschädigung (Abs. 2
 Bst. d).
@@ -3158,6 +3313,7 @@ Vorbehalt der Appellation an den Präsidenten der zuständigen Abteilung des Ver
 beurteilt. [Fassung vom 17. 9. 1992]
 5. Finanzierung
 Art. 138
+
 1. Kostentragung; Grundsatz
 1 Die Gemeinden tragen die Kosten der Ortsplanung und der zugehörigen weiteren Aufgaben (Art. 64).
 2 Die Kosten der Regionalplanung werden von den Planungsregionen bzw. Regionalkonferenzen
@@ -3188,7 +3344,13 @@ sind;
 c
 
 Organisationen für ihre Beratungs-, Instruktions- und Informationstätigkeit auf dem Gebiete des
-Bau-, Planungs- und Umweltrechts und für Leistungen für Wander- und Radwanderwege.
+Bau-, Planungs- und Umweltrechts und für Leistungen für Wander- und Radwanderwege;
+
+d
+
+kommunale Planungen, die mehrere Gemeinden koordiniert erarbeiten und in denen die
+Anliegen und Bedürfnisse der einzelnen Gemeinden aufeinander und grenzüberschreitend
+abgestimmt werden. [Eingefügt am 28. 1. 2009]
 
 2 Auf Staatsbeiträge besteht kein Rechtsanspruch.
 3 Soweit dieses Gesetz nichts anderes bestimmt, gilt das Staatsbeitragsgesetz.
@@ -3211,7 +3373,8 @@ c
 
 die Kriterien für die Bestimmung der anrechenbaren Kosten, wobei bei den Planungsregionen
 bzw. Regionalkonferenzen [Fassung vom 17. 6. 2007] auch die Sekretariatskosten, bei den
-Projekten die Bedeutung für das kantonale Interesse massgebend zu berücksichtigen sind;
+Projekten und bei den Planungen nach Artikel 139 Absatz 1 Buchstabe d die Bedeutung für das
+kantonale Interesse massgebend zu berücksichtigen sind; [Fassung vom 28. 1. 2009]
 
 d
 
@@ -3234,6 +3397,7 @@ besonderen Vorteil bringen, nach Massgabe dieses Sondervorteils Beiträge zu lei
 3 Reglemente gemäss Absatz 2 bedürfen obligatorisch der Zustimmung der Stimmberechtigten.
 
 Art. 142
+
 4. Ausgleich von Planungsvorteilen
 Die Planungsvorteile werden durch die Steuergesetzgebung erfasst. Ausserdem können sich die
 Grundeigentümer, denen durch Planungsmassnahmen zusätzliche Vorteile verschafft werden,
@@ -3324,7 +3488,12 @@ Raumplanungsgesetz,
 k
 
 die Zonenkonformität von Vorhaben in der Landwirtschaftszone und die möglichen Ausnahmen
-nach den Artikeln 24 bis 24d RPG. [Eingefügt am 4. 4. 2001]
+nach den Artikeln 24 bis 24d RPG, [Eingefügt am 4. 4. 2001]
+
+l
+
+die Festlegung qualitätssichernder Verfahrensregeln für Projektwettbewerbe nach Artikel 93
+Absatz 1 Buchstabe b. [Eingefügt am 28. 1. 2009]
 
 3 Gegenstand besonderer Verordnungen können insbesondere sein
 
@@ -3338,8 +3507,8 @@ die feuerpolizeilichen Anforderungen an Bauvorhaben;
 
 c
 
-die Kommission zur Pflege der Orts- und Landschaftsbilder (OLK), die Kommission zur Wahrung
-der Interessen der Behinderten im Bauwesen (BBK) und die Planungskommission (PLK).
+die Kommission zur Pflege der Orts- und Landschaftsbilder (OLK) und die Kommission zur
+Wahrung der Interessen der Behinderten im Bauwesen (BBK); [Fassung vom 28. 1. 2009]
 
 d
 
@@ -3401,6 +3570,7 @@ baupolizeiliche Massnahmen zum Gegenstand haben, werden nach bisherigem Recht zu
 dessen Frist später abläuft, andernfalls nach bisherigem Recht.
 Art. 149
 2. Vorschriften und Pläne
+
 2.1 Im allgemeinen
 1 Die aufgrund des bisherigen Rechts geltenden Vorschriften und Pläne der Gemeinden (u. a.
 
@@ -3429,7 +3599,6 @@ Art. 150
 voraussetzt, legt die Gemeinde innert drei Jahren nach Inkrafttreten dieser Bestimmung eine
 Überbauungsordnung oder die Festlegungen nach Artikel 92 Absatz 1 auf. Gleiches gilt für
 Ferienhauszonen nach Artikel 25 des Baugesetzes vom 7. Juni 1970. [Fassung vom 18. 6. 1997]
-
 2 Nach unbenütztem Ablauf dieser Frist können die Grundeigentümer verlangen,
 
 a
@@ -3475,6 +3644,7 @@ Art. 152 [Fassung vom 8. 9. 1999]
 1 Die kantonale Fachstelle bezeichnet in Zusammenarbeit mit der Gemeinde bis zum 31. Dezember 2004
 
 wenigstens für die Bauzone die Baudenkmäler durch Errichtung eines Bauinventars nach Artikel 10d. Mit
+
 Zustimmung der Fachstelle kann das Bauinventar durch die Gemeinde erstellt werden.
 2 Solange die Baudenkmäler weder durch ein Bauinventar (Art. 10d) noch durch Erlass von Plänen und
 
@@ -3496,7 +3666,6 @@ Der Staatsschreiber: i. V. Wissmann
 Beschluss des Bundesrates vom 24. September 1985:
 Die Artikel 29 Absatz 3, 47 Absatz 2, 115 Absatz 2 und 120 Absatz 2 werden genehmigt
 Anhang
-
 9.6.1985 G
 GS 1985/186, in Kraft am 1. 1. 1986
 Änderungen
@@ -3527,6 +3696,7 @@ BAG 97–100, in Kraft am 1. 1. 1998
 8.9.1999 G
 über die Denkmalpflege, BAG 00–123 (Art. 41), in Kraft am 1. 1. 2001
 4.4.2001 G
+
 BAG 01–65, in Kraft am 1. 11. 2001
 25.3.2002 G
 Feuerschutz- und Feuerwehrgesetz, BAG 02-67 (II.), in Kraft am 1. 1. 2003
@@ -3546,3 +3716,12 @@ Gemeindegesetz, BAG 07–103 (II.), in Kraft am 1. 1. 2008
 Strassengesetz, BAG 08–131 (Art. 96), in Kraft am 1. 1. 2009
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
+28.1.2009 V
+BAG 09–64, in Kraft am 1. 9. 2009
+Übergangsbestimmungen
+1. Private Organisationen, die nach bisherigem Recht zur Einsprache befugt waren, können
+während fünf Jahren nach Inkrafttreten dieser Änderung Rügen erheben in Rechtsbereichen, die
+während mindestens fünf Jahren vor Inkrafttreten dieser Änderung Gegenstand ihres
+statutarischen Zwecks bildeten.
+2. Bestehende Vorschriften der Gemeinden im Sinne von Artikel 69 Absatz 3 BauG sind mit dem
+Inkrafttreten dieser Änderung auf baubewilligungsfreie Bauvorhaben nicht mehr anwendbar.
