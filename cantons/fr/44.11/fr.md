@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "44.11"
 title: "Reglement über die Stipendien und Studiendarlehen"
 lang: "fr"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/19577/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/19579/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4534"
 format: "pdf"
 ---
@@ -163,17 +163,14 @@ Changement de formation (art. 9 LBPE)
 1 En cas de changement de formation sans raison majeure, la durée d’octroi
 
 des bourses ne peut pas dépasser la durée fixée à l’article 7.
-
 2 Sont notamment des raisons majeures la maladie ou l’accident empêchant
 
 la poursuite de la formation entreprise.
-
 3 Seuls deux changements de formation sont admis par degré de formation.
 
 Au-delà, l’octroi de bourses n’est plus possible.
 CHAPITRE 3
 Bourses
-
 Art. 9
 Montants (art. 13 LBPE)
 1 Le montant minimal annuel d’une bourse est de 600 francs.
@@ -285,7 +282,6 @@ Bourses et prêts d'études – R
 2 Si les parents sont mariés ou vivent en ménage commun sans être mariés,
 
 un budget commun est établi.
-
 3 Si les parents ne sont pas mariés et ne vivent pas en ménage commun,
 
 vivent séparés ensuite d’une décision judiciaire, sont divorcés ou sont
@@ -360,19 +356,16 @@ des parents sur la base des revenus d’un seul parent, notamment lorsque la
 recherche des informations concernant la situation financière de l’autre
 parent requiert la mise en œuvre d’un dispositif manifestement
 disproportionné.
+10 Les revenus déterminant la participation financière des parents ou des
+autres personnes légalement tenues à l’entretien de la personne en
+formation peuvent être diminués d’un forfait jusqu’à 2000 francs par
+enfant en formation selon les disponibilités budgétaires de l’Etat et le
+nombre de bénéficiaires.
 Art. 18
-
 Fortune
-
 1 Les revenus pris en compte dans le budget de la famille sont majorés de
-
 5 % de la fortune imposable figurant sur l’avis de taxation de la période
 fiscale qui précède l’année de formation.
-2 En l’absence d’avis de taxation, il est procédé conformément à l’article
-17 al. 5.
-3 Au-delà d’une fortune brute totale de 1 million de francs, aucune bourse
-n’est accordée, cela indépendamment du niveau que pourraient atteindre la
-fortune imposable et le revenu net.
 
 8
 
@@ -380,6 +373,13 @@ Bourses et prêts d'études – R
 
 44.11
 
+2 En l’absence d’avis de taxation, il est procédé conformément à l’article
+
+17 al. 5.
+3 Au-delà d’une fortune brute totale de 1 million de francs, aucune bourse
+
+n’est accordée, cela indépendamment du niveau que pourraient atteindre la
+fortune imposable et le revenu net.
 Art. 19
 Frais d’entretien de la famille
 Les frais d’entretien, dont les montants maximaux sont fixés dans
@@ -415,18 +415,18 @@ pour l’enfant en formation auquel des frais de logement ont été accordés
 correspond au double de la part de ceux qui logent chez les parents.
 2 Le résultat est imputé aux recettes du budget de la personne en formation.
 Pour les personnes en formation âgées de plus de 25 ans ne sont imputés
-au budget personnel que 50 % du résultat réalisé pour l’année de formation
-qui débute après les 25 ans révolus.
-3 Un éventuel solde négatif est réparti selon le nombre de personnes dans
-la famille. La part de la personne en formation est prise en compte à titre
-de frais d’entretien dans son budget personnel. Cependant, si des frais de
-logement sont accordés, le solde négatif n’est pas reporté.
 9
 
 Bourses et prêts d'études – R
 
 44.11
 
+au budget personnel que 50 % du résultat réalisé pour l’année de formation
+qui débute après les 25 ans révolus.
+3 Un éventuel solde négatif est réparti selon le nombre de personnes dans
+la famille. La part de la personne en formation est prise en compte à titre
+de frais d’entretien dans son budget personnel. Cependant, si des frais de
+logement sont accordés, le solde négatif n’est pas reporté.
 3. Budget de la personne en formation
 Art. 25
 Disposition générale
@@ -458,7 +458,15 @@ Fortune
 1 Les revenus pris en compte dans le budget de la personne en formation
 sont majorés de 10 % de la fortune imposable figurant sur l’avis de
 taxation de la période fiscale qui précède l’année de formation.
+
+10
+
+Bourses et prêts d'études – R
+
+44.11
+
 2 En l’absence d’avis de taxation, il est procédé conformément à l’article
+
 17 al. 5.
 Art. 28
 
@@ -468,15 +476,7 @@ Frais de la personne en formation
 
 l’éventuelle part du découvert du budget de la famille définie à l’article 24
 al. 3.
-
-10
-
-Bourses et prêts d'études – R
-
-44.11
-
 2 Des frais de logement sont accordés lorsqu’une personne en formation ne
-
 peut pas avoir son domicile chez ses parents pour des motifs impérieux.
 3 Constituent en particulier des motifs impérieux les déplacements de plus
 d’une heure entre le domicile des parents et le lieu de formation, la gestion
@@ -502,7 +502,6 @@ a) pour une formation inachevée dans la durée selon les articles 7 et 8 ;
 b) pour le doctorat et le stage effectués après une formation achevée.
 2 Le subside de formation prend également la forme du prêt pour une
 formation par correspondance.
-
 Art. 31
 Age de la personne en formation
 Les prêts ne sont accordés qu’aux personnes en formation qui sont
@@ -512,16 +511,6 @@ Art. 32
 Montants
 
 1 Le montant minimal d’un prêt est de 1500 francs.
-2 Le montant total des prêts accordés à une personne en formation ne peut
-
-dépasser 30 000 francs.
-
-Art. 33
-Présentation des demandes
-La demande de prêt doit être présentée annuellement, à l’aide de la
-formule officielle.
-
-1
 
 11
 
@@ -529,10 +518,17 @@ Bourses et prêts d'études – R
 
 44.11
 
-2 Aucun prêt n’est accordé lorsque la demande est déposée durant les deux
+2 Le montant total des prêts accordés à une personne en formation ne peut
 
+dépasser 30 000 francs.
+Art. 33
+Présentation des demandes
+La demande de prêt doit être présentée annuellement, à l’aide de la
+formule officielle.
+2 Aucun prêt n’est accordé lorsque la demande est déposée durant les deux
 mois précédant la fin des cours de l’année de formation ou de la formation
 elle-même.
+1
 
 Art. 34
 Devoirs de la personne en formation (art. 14 LBPE)
@@ -564,26 +560,25 @@ prêt est réclamée immédiatement.
 immédiatement.
 1
 
-Art. 38
-
-Intérêts
-
-1 En principe, le prêt ne porte pas d’intérêts.
-2 Lorsque les délais de remboursement ne sont pas respectés, un intérêt de
-
-5 % peut être exigé.
-
 12
 
 Bourses et prêts d'études – R
 
 44.11
 
+Art. 38
+Intérêts
+1 En principe, le prêt ne porte pas d’intérêts.
+2 Lorsque les délais de remboursement ne sont pas respectés, un intérêt de
+5 % peut être exigé.
 CHAPITRE 6
 Commission des subsides de formation
 Art. 39
+
 Composition (art. 18 LBPE)
+
 1 La Commission des subsides de formation (ci-après : la Commission) se
+
 compose d’un président ou d’une présidente, d’un vice-président ou d’une
 vice-présidente et de neuf membres nommés par le Conseil d’Etat.
 2 Elle comprend une personne représentant les milieux suivants :
@@ -604,35 +599,30 @@ Séances
 1 La Commission se réunit au moins une fois par année, sur convocation de
 
 la présidence.
-
 2 Elle ne peut prendre de décision que si la majorité de ses membres est
 
 présente.
-
 3 Elle prend ses décisions à la majorité des voix exprimées. La présidence
 
 tranche en cas d’égalité. Si un membre le demande, le vote a lieu au
 bulletin secret.
 4 Les délibérations de la Commission font l’objet d’un procès-verbal.
-Art. 41
 
-Sous-commissions
-
-1 La Commission peut constituer des sous-commissions en son sein pour
-
-l’examen de questions particulières. Les sous-commissions ont les
-compétences décisionnelles qui lui sont déléguées.
-2 Les sous-commissions se réunissent chaque fois que cela est nécessaire,
-sur convocation de leur président ou présidente nommé-e par la
-Commission.
 13
 
 Bourses et prêts d'études – R
 
 44.11
 
+Art. 41
+Sous-commissions
+1 La Commission peut constituer des sous-commissions en son sein pour
+l’examen de questions particulières. Les sous-commissions ont les
+compétences décisionnelles qui lui sont déléguées.
+2 Les sous-commissions se réunissent chaque fois que cela est nécessaire,
+sur convocation de leur président ou présidente nommé-e par la
+Commission.
 3 Les délibérations des sous-commissions font l’objet d’un procès-verbal.
-
 CHAPITRE 7
 Dispositions finales
 Art. 42
@@ -642,11 +632,9 @@ Abrogation
 1 Le règlement du 27 octobre 1992 d’exécution de la loi sur les bourses et
 
 prêts de formation (RSF 44.11) est abrogé.
-
 2 Les règlements communaux relatifs à l’octroi de subsides de formation
 
 sont abrogés.
-
 Art. 43
 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er septembre 2008.
