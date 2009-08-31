@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "170.11"
 title: "LOI sur la responsabilité de l'Etat, des communes et de leurs agents"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/122712/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/122726/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22115"
 format: "pdf"
 ---
 
-Adopté le 16.05.1961, entrée en vigueur le 02.06.1961 - Etat au 01.01.2007 (en vigueur)
+Adopté le 16.05.1961, entrée en vigueur le 02.06.1961 - Etat au 01.09.2009 (en vigueur)
 
 LOI
 sur la responsabilité de l'Etat, des communes et de leurs agents
@@ -35,14 +35,22 @@ La présente loi règle la réparation des dommages causés illicitement ou en v
 de la fonction publique cantonale ou communale.
 2
 
-Les dispositions impératives du droit fédéral Asont réservées.
+A
 
-Art. 2 4
+Les dispositions impératives du droit fédéral sont réservées.
+
+Art. 2
+
+4
+
 1
 
 Les corporations communales, au sens de la présente loi, sont les communes, les fractions de communes, les associations
 de communes, les fédérations de communes et les agglomérations.
-Art. 3 1, 2, 3, 5
+Art. 3
+
+1, 2, 3, 5, 6
+
 1
 
 Les agents qui exercent la fonction publique cantonale sont, notamment :
@@ -65,13 +73,15 @@ le procureur général et ses substituts ;
 les membres des commissions permanentes et temporaires ;
 9.
 les collaborateurs de l'Etat au sens de loi sur le personnel de l'Etat de
-Vaud A ;
+A
+Vaud ;
 10. ...
 11. le personnel rétribué par un établissement public doté de la personnalité
 juridique ;
 12. les agents de corporations de droit public ;
 13. les agents des personnes privées, physiques ou morales, chargées de
-tâches de droit public.
+tâches de droit public ;
+14. le médiateur administratif.
 2
 
 Exercent la fonction publique communale, les membres des autorités, les fonctionnaires, les employés et les autres agents
@@ -91,6 +101,10 @@ Art. 5
 
 L'agent n'est pas personnellement tenu envers le lésé de réparer le dommage.
 
+170.11
+
+L. responsabilité de l'Etat, des communes et de leurs agents
+
 Art. 6
 1
 
@@ -100,11 +114,6 @@ mort d'homme, à la famille, une indemnité équitable à titre de réparation m
 
 Celui qui subit une atteinte dans ses intérêts personnels peut réclamer des dommages-intérêts et, en outre, une indemnité à
 titre de réparation morale lorsqu'elle est justifiée par la gravité particulière du préjudice subi.
-
-170.11
-
-L. responsabilité de l'Etat, des communes et de leurs agents
-
 Art. 7
 1
 
@@ -113,7 +122,9 @@ l'acte dommageable.
 Art. 8
 1
 
-Les dispositions du code des obligations Arelatives aux obligations résultant d'actes illicites sont, au surplus, applicables
+A
+
+Les dispositions du code des obligations relatives aux obligations résultant d'actes illicites sont, au surplus, applicables
 par analogie à titre de droit cantonal.
 
 Chapitre III
@@ -160,13 +171,19 @@ Art. 12
 
 Lorsque, par leur comportement intentionnel ou gravement fautif, plusieurs personnes ont contribué soit à causer un
 dommage à l'Etat ou à une corporation communale (art.9), soit à causer à un tiers un dommage réparé par l'Etat ou par une
-corporation communale (art.10), chacune d'entre elles en répond envers la corporation publique pour une part
-proportionnée à sa faute.
+corporation communale (art.10), chacune d'entre elles en répond envers la corporation publique pour une part proportionnée
+à sa faute.
 Art. 13
 1
 
-Les dispositions du code des obligations Arelatives aux obligations résultant d'actes illicites sont, au surplus, applicables
+A
+
+Les dispositions du code des obligations relatives aux obligations résultant d'actes illicites sont, au surplus, applicables
 par analogie à titre de droit cantonal.
+
+170.11
+
+Responsabilité de l'État
 
 Chapitre IV
 
@@ -192,11 +209,6 @@ Art. 16
 
 Lorsque, saisi par le Conseil d'Etat ou par voie de motion, le Grand Conseil doit statuer sur l'ouverture d'un procès contre
 un conseiller d'Etat ou contre un juge cantonal, la question est soumise à l'examen préliminaire d'une commission.
-
-Responsabilité de l'État
-
-170.11
-
 2
 
 La commission est élue au scrutin de liste et à la majorité absolue des suffrages. Les groupes qui composent l'assemblée
@@ -222,12 +234,12 @@ La cause est jugée par un tribunal arbitral, de cinq membres, siégeant au chef
 2
 
 Les membres de ce tribunal sont désignés sous l'autorité du président du Tribunal cantonal et ne peuvent faire partie de
-l'administration quand le défendeur est un conseiller d'Etat; ils sont désignés sous l'autorité du président du Conseil d'Etat et
-ne peuvent appartenir à l'ordre judiciaire quand le défendeur est un juge cantonal.
+l'administration quand le défendeur est un conseiller d'Etat ; ils sont désignés sous l'autorité du président du Conseil d'Etat
+et ne peuvent appartenir à l'ordre judiciaire quand le défendeur est un juge cantonal.
 3
 
-Dans le mois qui suit la notification de la décision du Grand Conseil d'intenter action, chaque partie propose comme
-arbitres quatre personnes.
+Dans le mois qui suit la notification de la décision du Grand Conseil d'intenter action, chaque partie propose
+comme arbitres quatre personnes.
 4
 
 Dans les vingt jours suivants, le président du Conseil d'Etat ou du Tribunal cantonal décide si ces personnes remplissent
@@ -239,7 +251,7 @@ Il invite ensuite chaque partie à lui faire savoir dans les dix jours quels son
 partie qu'elle accepte, faute de quoi il les désigne lui-même.
 6
 
-Ces quatre arbitres choisissent leur président à l'unanimité; s'ils ne s'entendent pas, le président du tribunal arbitral est
+Ces quatre arbitres choisissent leur président à l'unanimité ; s'ils ne s'entendent pas, le président du tribunal arbitral est
 désigné par le président du Conseil d'Etat ou du Tribunal cantonal.
 7
 
@@ -248,19 +260,25 @@ Une fois formé, le tribunal désigne son greffier et son ou ses huissiers.
 Art. 18
 1
 
-Le jugement du tribunal arbitral peut être attaqué par un recours en nullité au Tribunal cantonal:
-1. s'il porte sur des faits autres que ceux que concerne la décision du Grand Conseil d'intenter action;
-2. s'il viole des formes essentielles de tout jugement, notamment si le dispositif est incomplet, inintelligible ou en
-contradiction avec les considérants;
-3. s'il y a application arbitraire de la loi.
+Le jugement du tribunal arbitral peut être attaqué par un recours en nullité au Tribunal cantonal :
+
+
+
 
 2
-
-Les règles ordinaires sur la récusation et sur la procédure de seconde instance sont applicables.
-
 3
 
+s'il porte sur des faits autres que ceux que concerne la décision du Grand Conseil d'intenter action ;
+s'il viole des formes essentielles de tout jugement, notamment si le dispositif est incomplet, inintelligible ou en
+contradiction avec les considérants ;
+s'il y a application arbitraire de la loi.
+
+Les règles ordinaires sur la récusation et sur la procédure de seconde instance sont applicables.
 Si le jugement est annulé, la cause est renvoyée à un autre tribunal arbitral, constitué conformément à l'article 17.
+
+170.11
+
+L. responsabilité de l'Etat, des communes et de leurs agents
 
 Art. 19
 1
@@ -269,17 +287,12 @@ Le Conseil d'Etat ne peut intenter une action directe ou récursoire fondée sur
 judiciaire sans l'accord du Tribunal cantonal.
 Art. 20
 1
-
-S'il donne son accord, le Tribunal cantonal désigne le tribunal devant lequel l'action doit être portée.
-
 2
 
+S'il donne son accord, le Tribunal cantonal désigne le tribunal devant lequel l'action doit être portée.
 La cause est instruite en la forme ordinaire.
 
-170.11
 Chapitre V
-
-L. responsabilité de l'Etat, des communes et de leurs agents
 
 Dispositions finales
 
@@ -287,39 +300,39 @@ Art. 21
 1
 
 Les actes législatifs ci-après sont modifiés comme il suit:
-a. loi du 25 novembre 1863 sur la responsabilité du Conseil d'Etat.
-– Art.1, 2, 3 et 24 à 32. - Abrogés.
-b. loi d'organisation judiciaire du 16 décembre 1947:
-– Art.19. - La responsabilité des agents de l'ordre judiciaire est réglée par la loi sur la responsabilité de l'Etat
+ loi du 25 novembre 1863 sur la responsabilité du Conseil d'Etat.
+Art.1, 2, 3 et 24 à 32. - Abrogés.
+ loi d'organisation judiciaire du 16 décembre 1947:
+Art.19. - La responsabilité des agents de l'ordre judiciaire est réglée par la loi sur la responsabilité de l'Etat
 et de ses agents.
-– Art.20. - Les dispositions du code civil sur la responsabilité des autorités de tutelle sont réservées.
-– Le magistrat, membre d'une autorité de tutelle, qui est attaqué directement en dommages-intérêts pour une
+Art.20. - Les dispositions du code civil sur la responsabilité des autorités de tutelle sont réservées.
+Le magistrat, membre d'une autorité de tutelle, qui est attaqué directement en dommages-intérêts pour une
 faute commise dans l'exercice de ses fonctions doit en aviser sans délai le Conseil d'Etat.
-– Si, après avoir pris l'avis du président du Tribunal cantonal, le Conseil d'Etat estime l'action injustifiée, il
+Si, après avoir pris l'avis du président du Tribunal cantonal, le Conseil d'Etat estime l'action injustifiée, il
 prend aux frais de l'Etat toutes mesures propres à assurer la défense du magistrat.
-c. loi du 9 juin 1947 sur le statut général des fonctions publiques cantonales:
-– Art.30. - Abrogé.
-– Art.31. - Sont réservées les dispositions de droit fédéral qui prévoient une responsabilité différente du
+ loi du 9 juin 1947 sur le statut général des fonctions publiques cantonales:
+Art.30. - Abrogé.
+Art.31. - Sont réservées les dispositions de droit fédéral qui prévoient une responsabilité différente du
 fonctionnaire envers les tiers, notamment celles qui se rapportent aux fonctionnaires de l'état civil, des
 tutelles, du registre foncier, du registre du commerce et des offices de poursuites et faillites.
-– Le fonctionnaire attaqué en dommages-intérêts en raison d'un acte accompli dans l'exercice de ses
+Le fonctionnaire attaqué en dommages-intérêts en raison d'un acte accompli dans l'exercice de ses
 fonctions doit en aviser sans délai le Conseil d'Etat.
-– Si, après avoir pris le cas échéant l'avis du président du Tribunal cantonal, le Conseil d'Etat estime l'action
+Si, après avoir pris le cas échéant l'avis du président du Tribunal cantonal, le Conseil d'Etat estime l'action
 injustifiée, il prend aux frais de l'Etat toutes mesures propres à assurer la défense du fonctionnaire.
-– Art.32.-Abrogé.
-d. loi du 28 février 1956 sur les communes.
-– Art.101. - Abrogé.
-– Art.102. - Abrogé.
-– Art.103 al.1. - Le fonctionnaire attaqué pénalement pour une faute commise dans l'exercice de ses
+Art.32.-Abrogé.
+ loi du 28 février 1956 sur les communes.
+Art.101. - Abrogé.
+Art.102. - Abrogé.
+Art.103 al.1. - Le fonctionnaire attaqué pénalement pour une faute commise dans l'exercice de ses
 fonctions doit en aviser sans délai la municipalité.
-– Al. 2. - Sans changement.
-– Art.136. - Abrogé.
-– Art.182. - Les membres du Conseil de régie et de la Commission de contrôle sont assimilés à des
+Al. 2. - Sans changement.
+Art.136. - Abrogé.
+Art.182. - Les membres du Conseil de régie et de la Commission de contrôle sont assimilés à des
 fonctionnaires publics cantonaux au sens de la loi sur la responsabilité de l'Etat, des communes et de leurs
 agents et de la loi sur le statut général des fonctions publiques cantonales.
-e. code de procédure civile du 20 novembre 1911.
-– Art. 84 lettre c.- Abrogé
-– Art. 491 à 498.- Abrogé
+ code de procédure civile du 20 novembre 1911.
+Art. 84 lettre c.- Abrogé
+Art. 491 à 498.- Abrogé
 
 Art. 22
 1
@@ -331,14 +344,14 @@ Art. 23
 
 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
 
-Entrée en vigueur: 02.06.1961.
+Entrée en vigueur : 02.06.1961.
 
 Tableau des modifications ( LRECA )
 
 170.11
 
 en vigueur
-Etat au 01.01.2007
+Etat au 01.09.2009
 
 Loi sur la responsabilité de l'Etat, des communes et de leurs
 agents (LRECA)
@@ -499,7 +512,31 @@ bloc le 03.05.2005
 
 Alinéa(s)
 
+historique
+
 (RA/FAO 23.01.2007)
+
+ev le 01.01.2007
+
+(RA/FAO 16.03.2007)
+
+1er débat :
+13.12.2006 pm 6934,
+19.12.2006 pm 7131,
+20.12.2006 am 7179
+
+2ème débat :
+09.01.2007, pm 7403
+
+3ème débat :
+09.01.2007, pm 7403
+
+Actes liés
+
+En vigueur le
+
+Etat
+Abrogation
 
 170.11-05
 
@@ -508,65 +545,105 @@ modif. en
 EMPL :
 13.12.2006 pm 6839
 
-1er débat :
-13.12.2006 pm 6934,
-19.12.2006 pm 7131,
-20.12.2006 am 7179
-
 Art.
 3
 
-En vigueur le
-
-historique
-
-ev le 01.01.2007
-
-(RA/FAO 16.03.2007)
-
 bloc le 09.01.2007
-
-170.11-06
 
 Alinéa(s)
 1 ch.7
 
-Actes liés
+170.11-06
 
-Etat
-Abrogation
-
-historique
+modif. en
 
 (RA/FAO 09.06.2009)
 
-modif. en
-bloc le 19.05.2009
+historique
 
+ev le 01.09.2009
+
+(RA/FAO 18.08.2009)
+
+bloc le 19.05.2009
 Actes liés
 Art.
+3
 
 Alinéa(s)
+1 ch.14
 
 En vigueur le
 
 Etat
+Introduction
+
+historique
 
 170.11-07
 
+modif. en
+
 (RA/FAO 16.06.2009)
 
-modif. en
-bloc le 19.05.2009
+ev le 01.01.2011
 
+(RA/FAO 27.04.2010)
+
+bloc le 19.05.2009
 Actes liés
 Art.
+3
 
 Alinéa(s)
+1 ch.6
+
+170.11-08
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 26.01.2010)
+
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 27.04.2010)
+
+bloc le 16.12.2009
+Actes liés
+Art.
+17
+17
+18
+18
+20
+
+Alinéa(s)
+1,2
+3-7
+1
+2,3
 
 En vigueur le
 
 Etat
+Modification
+Abrogation
+Modification
+Abrogation
+Abrogation
+
+historique
+historique
+historique
+historique
+historique
 
 170.11
 
@@ -590,3 +667,6 @@ Comm. A : Code fédéral des obligations du 30.03.1911 (RS 220)
 
 Art. 13 lien vers article
 Comm. A : Code fédéral des obligations du 30.03.1911 (RS 220)
+
+Art. 18 lien vers article
+Comm. A : Code de procédure civile suisse du 05.10.2007 (RS 272)
