@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Verordnung vom 31. August 1983 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsverordnung, AVIV)"
 short: "AVIV"
 lang: "de"
-version: "2009-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20090401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20090401-de-pdf-a.pdf"
+version: "2009-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20090901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20090901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und die Insolvenzentschädigung
 837.02
 
 (Arbeitslosenversicherungsverordnung, AVIV)
-vom 31. August 1983
+vom 31. August 1983 (Stand am 1. September 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -453,9 +453,9 @@ Art. 10d25
 Monatliche freiwillige Leistungen
 (Art. 11a und 13 AVIG)
 
-1 Wird eine für einen bestimmten Zeitraum in Monatsraten auszurichtende freiwilli-
+1 Wird eine für einen bestimmten Zeitraum in Monatsraten auszurichtende freiwil-
 
-ge Leistung vereinbart, so wird von der Summe dieser monatlichen Leistungen der
+lige Leistung vereinbart, so wird von der Summe dieser monatlichen Leistungen der
 Jahreshöchstbetrag nach Artikel 3 Absatz 2 AVIG abgezogen und das Ergebnis
 durch die vereinbarte Anzahl Monate geteilt. Der sich daraus ergebende Betrag wird
 von der Arbeitslosenentschädigung abgezogen.
@@ -5152,51 +5152,29 @@ Verordnung
 Anhang356
 (Art. 41c Abs. 9)
 
-Erhöhung der Höchstzahl der Taggelder in Kantonen,
+Erhöhung der Anzahl der Taggelder in Kantonen,
 die von erhöhter Arbeitslosigkeit betroffen sind
 Gebiet
 
 Alterskategorie
 
+Kanton Neuenburg, 30 Jahre und älter
+Region MS 103 und
+MS 104
+
+356
+
 Erhöhung
 
 Geltungsdauer
 
-Kanton Genf
-
-50 Jahre und älter
-
 120
 
-1. Januar 2007–
-31. März 2007
+1. September 2009–
+28. Februar 2010
 
-Kanton Neuenburg,
-Region MS 103
-
-50 Jahre und älter
-
-120
-
-1. Juli 2006 –
-30. September 2006
-
-Kanton Waadt
-Region MS 084
-
-50 Jahre und älter
-
-120
-
-1. Oktober 2006–
-31. März 2007
-
-356
-
-Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Aufgehoben durch
-Ziff. II der V vom 15. Nov. 2000 (AS 2000 3097). Fassung gemäss Ziff. II der V vom
-16. Juni 2006 (AS 2006 2489). Bereinigt gemäss Ziff. I der V vom 13. Sept. 2006
-(AS 2006 3945) und 8. Dez. 2006 (AS 2006 5373).
+Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071. Fassung gemäss
+Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Sept. 2009 (AS 2009 4237).
 
 77
 

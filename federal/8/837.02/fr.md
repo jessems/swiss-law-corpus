@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI)"
 short: "OACI"
 lang: "fr"
-version: "2009-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20090401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20090401-fr-pdf-a.pdf"
+version: "2009-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20090901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20090901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et l’indemnité en cas d’insolvabilité
 837.02
 
 (Ordonnance sur l’assurance-chômage, OACI)
-du 31 août 1983 (Etat le 1er avril 2009)
+du 31 août 1983 (Etat le 1er septembre 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -33,12 +33,6 @@ du travail
 Art. 1
 Sont réputées mesures collectives relatives au marché du travail au sens de l’art. 1,
 al. 3, LACI:
-
-1
-2
-3
-4
-
 a.
 
 les mesures de formation collectives (art. 60, al. 1, LACI);
@@ -53,10 +47,15 @@ les mesures collectives spécifiques que les cantons ou l’organe de compensati
 l’assurance-chômage en faveur des personnes au chômage ou menacées de
 chômage.
 
+RO 1983 1205
+1
 RS 830.1
+2
 RS 837.0
+3
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3945).
+4
 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juillet 2003
 (RO 2003 1828).
 
@@ -1702,7 +1701,7 @@ Limite inférieure du gain assuré
 
 mensuellement 500 francs ou 300 francs pour les travailleurs à domicile. Les gains
 résultant de plusieurs rapports de travail s’additionnent.
-2 et 3 ...137
+2 et 3 …137
 
 Art. 40a138 139 Conversion du gain mensuel en gain journalier
 (art. 23, al. 1, LACI)
@@ -5306,49 +5305,29 @@ OACI
 Annexe363
 (art. 41c, al. 9)
 
-Augmentation du nombre maximum d’indemnités journalières
-dans les cantons touchés par un fort taux de chômage
+Augmentation du nombre d’indemnités journalières dans les
+cantons touchés par un fort taux de chômage
 Région
 
 Classe d’âge
 
-Augmentation
-
-Durée de validité
-
-Canton de Genève
-
-50 ans et plus
-
-120
-
-1er janvier 2007 au
-31 mars 2007
-
-Canton de Neuchâtel
-région MS 103
-
-50 ans et plus
-
-120
-
-1er juillet 2006 au
-30 septembre 2006
-
-Canton de Vaud
-région MS 084
-
-50 ans et plus
-
-120
-
-1er juillet 2006 au
-31 mars 2007
+Canton de Neuchâtel 30 ans et plus
+régions MS 103 et
+MS 104
 
 363
 
-Nouvelle teneur selon le ch. II de l’O du 16 juin 2006 (RO 2006 2489). Mise à jour selon
-le ch. I des O du 13 sept. 2006 (RO 2006 3945) et du 8 déc. 2006 (RO 2006 5373).
+Augmentation
+
+120
+
+Durée de validité
+
+1er septembre 2009–
+28 février 2010
+
+Introduite par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Nouvelle teneur selon
+le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er sept. 2009 (RO 2009 4237).
 
 79
 
