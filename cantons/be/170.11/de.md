@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/122856/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/122861/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -724,7 +724,7 @@ Art. 54
 Erlassverfahren
 1 Die von den Stimmberechtigten zu erlassenden Reglemente sind während 30 Tagen vor dem Beschluss
 
-öffentlich aufzulegen.
+öffentlich aufzulegen, soweit keine abweichende Regelung besteht. [Fassung vom 28. 1. 2009]
 2 Hat die Gemeinde ein Reglement durch eine kantonale Stelle vorprüfen lassen, so ist deren Bericht den
 
 Auflageakten beizulegen.
@@ -1990,3 +1990,5 @@ RRB Nr. 1214 vom 2. Juli 2008:
 Artikel 141 Absatz 1 Buchstabe c tritt am 1. Juli 2008 in Kraft.
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+28.1.2009 G
+Baugesetz, BAG 09–64 (II.), in Kraft am 1. 9. 2009
