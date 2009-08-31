@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "751.111.1"
 title: "Wasserbauverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/106937/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/106939/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20286"
 format: "pdf"
 ---
@@ -115,6 +115,21 @@ Das Tiefbauamt kann die Zuständigkeit in Wasserbaupolizeiangelegenheiten teilwe
 3 Das Fischereiinspektorat und das Naturschutzinspektorat sind die nach Artikel 20 Absatz 2 Buchstabe b des Wasserbaugesetz
 
 der Volkswirtschaftsdirektion. [Fassung vom 29. 10. 1997]
+Art. 2b [Eingefügt am 24. 6. 2009]
+Geschützter Uferbereich; Berechnung
+1 Der Zustand des Fliessgewässers wird gemäss der Tabelle in Anhang I in eine von vier Klassen eingeteilt. Jeder Klasse ist ein
+
+Multiplikation der gemessenen Sohlenbreite des Fliessgewässers mit diesem Faktor ergibt die massgebende Sohlenbreite.
+
+2 Die massgebende Sohlenbreite ergibt mithilfe der Schlüsselkurve in Anhang I die minimale Breite des geschützten Uferbereich
+
+Fliessgewässers.
+3 Der minimale Freihalteraum über eingedolten Fliessgewässern beträgt zehn Meter (je Uferseite fünf Meter).
+
+4 Die nach Absatz 2 und 3 berechnete minimale Breite des geschützten Uferbereichs ist zu vergrössern, wenn es die höheren An
+
+Hochwasserschutz bei grösseren Flüssen oder der Schutz der Ufervegetation nach Artikel 21 des Bundesgesetzes vom 1. Juli 19
+Heimatschutz (NHG [SR 451]) erfordern.
 II. Gewässerunterhalt und Wasserbau
 Art. 3
 1. Unterhalt
@@ -158,6 +173,7 @@ und die zu erwartende Überflutungshäufigkeit die landwirtschaftliche Nutzung n
 2 Die Ausscheidung von Überflutungsgebieten kann mit den erforderlichen Nutzungsbeschränkungen verbunden werden.
 
 Art. 7
+
 3. Notarbeiten
 
 1 Zur Notarbeit zählen die Massnahmen, die unmittelbar nach einem Hochwasser nötig sind, um innert nützlicher Frist eine ange
@@ -171,7 +187,6 @@ Art. 8
 1 Zu den Massnahmen von geringer wasserbaulicher Bedeutung im Sinne von Artikel 20 Absatz 2 Buchstabe a des Wasserbaug
 
 gehören vor allem
-
 a
 
 Vorhaben, welche die Abflussverhältnisse nicht wesentlich beeinflussen;
@@ -415,6 +430,7 @@ Materielle Prüfung
 2 Das Tiefbauamt prüft zusätzlich, ob die angezeigten Arbeiten den Handlungsgrundsätzen von Artikel 15 des Wasserbaugesetz
 
 Gewässerrichtplan entsprechen.
+
 Art. 24
 Beitragsverfügung [Fassung vom 22. 8. 2001]
 1 Das Tiefbauamt orientiert den Wasserbau- oder Erfüllungspflichtigen über das Ergebnis der Prüfung nach Artikel 23. [Fassung
@@ -427,7 +443,6 @@ werden im Folgejahr behandelt. [Absätze 3 und 4 entsprechen den bisherigen Abs�
 4 Die Beitragsverfügung und die Auszahlung des Staatsbeitrages erfolgen am Ende des Jahres. Die definitive Höhe des Staatsbe
 
 den zur Verfügung stehenden Krediten und der Summe aller nach Absatz 1 in Aussicht gestellten Unterhaltsbeiträge. [Absätze 3 u
-
 bisherigen Absätzen 2 und 3]
 
 5. Kantonaler Wasserbauplan
@@ -594,7 +609,6 @@ notwendig ist, um
 
 1. das Durchflussvermögen des Gewässers zu gewährleisten;
 2. die Stabilität des Gewässerbettes oder die Funktionstüchtigkeit der Wasserbauwerke zu erhalten;
-
 3. das Gewässer naturnäher zu gestalten;
 4. den Uferweg zu erhalten, falls dieser ausschliesslich dem Gewässerunterhalt dient.
 2 Einzelheiten regelt das Tiefbauamt in Weisungen oder Wegleitungen.
@@ -653,6 +667,7 @@ Art. 36
 Art. 37
 ... [Aufgehoben am 22. 8. 2001]
 V. Aufsicht
+
 Art. 38
 1. Entscheid des Tiefbauamtes bei Zweifeln über den Anwendungsbereich des Gesetzes (Art. 3 WBG)
 
@@ -662,7 +677,6 @@ Artikel 3 des Wasserbaugesetzes [BSG 751.11] vorliegt.
 2 Sein Entscheid ist nach Artikel 51 Absatz 2 des Wasserbaugesetzes [BSG 751.11] anfechtbar.
 
 Art. 39
-
 2. Wasserbaupolizei
 2.1 örtlicher Bereich gemäss Art. 48 WBG
 
@@ -816,7 +830,11 @@ für jedes Grundstück, dessen Eigentümer es ist, und
 für jedes Baurecht und,
 
 falls die Durchleitungs- und Wegberechtigten in die Schwellenkorporation aufgenommen werden sollen (Art. 42 Abs. 4), eine Stim
-– für jedes Durchleitungsrecht und
+
+–
+
+für jedes Durchleitungsrecht und
+
 –
 
 für jedes Wegrecht.
@@ -827,7 +845,6 @@ für jedes Wegrecht.
 
 Zahl derer, die zu wählen sind, vergrössert worden, ist für die Wahl eine neue Versammlung einzuberufen.
 Art. 49 [Fassung vom 29. 10. 2008]
-
 Genehmigung des Korporationsreglementes
 
 Das Tiefbauamt genehmigt das Korporationsreglement und entscheidet über die unerledigten Einsprachen. Es hört das Amt für G
@@ -901,7 +918,6 @@ Erfüllungspflicht für die Wasserbauaufgaben unmittelbar auf die Gemeinde über
 
 Art. 55
 Liquidation
-
 1 Die Liquidation obliegt den Organen der Schwellenkorporation.
 
 2 Ergibt sich ein Liquidationsüberschuss und hat die Gemeinde der Korporation in den letzten fünf Jahren Beiträge geleistet, die n
@@ -958,6 +974,7 @@ auch die Androhung verbinden, nach unbenütztem Ablauf der Nachfrist die Korpora
 Art. 61
 2.4 Anwendbares Verfahren
 Im übrigen erfolgt die Anpassung der Vorschriften im Verfahren gemäss Artikel 52.
+
 Art. 62
 3. Anpassung der Vorschriften in bestehenden Gemeindeverbänden
 
@@ -965,12 +982,109 @@ Soweit hier nicht etwas anderes bestimmt wird, erfolgt die Änderung des Verband
 VIII. Schlussbestimmungen
 Art. 63
 Das Wasserbaugesetz [Fassung vom 15. 12. 1993] und diese Verordnung treten am 1. Januar 1990 in Kraft.
-
 Bern, 15. November 1989
 Im Namen des Regierungsrates
 Der Präsident: Augsburger
 Der Staatsschreiber: Nuspliger
-Anhang I–III [Aufgehoben am 22. 8. 2001]
+Anhang I [Fassung vom 24. 6. 2009]
+Geschützter Uferbereich
+1. Begriffe und Messweisen
+Die Mittelwasserlinie bezeichnet den Beginn jenes Bereichs, der bei einem Gewässer frei von mehrjähriger Vegetation ist.
+Die Sohlenbreite wird an der Mittelwasserlinie gemessen.
+Der geschützte Uferbereich wird ab der Mittelwasserlinie gemessen.
+2. Tabelle: Zustand des Fliessgewässers
+Zustand des Fliessgewässers (gemäss ökomorphologischer
+Kartierung*)
+
+Faktoren
+
+Klasse 1: natürlich/naturnah: unverbautes Gewässer mit Wechsel der
+Bachbreite
+
+1
+
+Klasse 2: wenig beeinträchtigt: teilweise begradigtes Ufer mit nur kleinen 1.5
+Ausbuchtungen, punktuell verbaut, schmaler Streifen mit Ufervegetation
+Klasse 3 und 4: stark beeinträchtigt, naturfremd, künstlich: begradigtes
+bis vollständig verbautes Bachbett
+
+2
+
+* GSA/WWA, 2003, Ökomorphologie der Fliessgewässer im Kanton Bern – Übersichtskarte Natürlichkeitsgrad
+3. Schlüsselkurve
+Geschützter Uferbereich in Metern (einseitig)
+
+massgebende Sohlenbreite in Metern
+Die Schlüsselkurve wird wie folgt angewendet:
+•
+
+Die Kurve «Breite zur Sicherung des Hochwasserschutzes und der natürlichen Funktionen» wird in der Bauzone angewende
+
+•
+
+Die Kurve «Biodiversität» gilt als notwendiger Raumbedarf in der Landwirtschaftszone sowie in Schutzgebieten und Inventare
+ökologische Zielsetzung Vorrang hat, z.B. in nationalen, kantonalen oder kommunalen Biotopen, Natur- und Landschaftsschu
+nationalen, kantonalen und regionalen Vorranggebieten oder in Räumen, in denen die ökologische Vernetzung besonders be
+
+4. Berechnungsbeispiele
+Beispiel 1
+
+Beispiel 2
+
+Beispiel 3
+
+1 Gemessene Sohlenbreite
+
+1m
+
+1m
+
+1m
+
+2 Zustand des Fliessgewässers
+
+natürlich/ naturnah (1)
+
+wenig beeinträchtigt (2)
+
+stark beeinträcht
+
+3 Faktor
+
+x1
+
+x 1.5
+
+x2
+
+4 Massgebende Sohlenbreite
+
+1m
+
+1,5 m
+
+2m
+
+5a Uferbereichsbreite gemäss
+Kurve «Hochwasserschutz und
+natürliche Funktionen»
+
+5m
+
+5m
+
+5m
+
+5b Uferbereichsbreite gemäss
+Kurve «Biodiversität»
+
+5m
+
+6,25 m
+
+7,5 m
+
+Anhang II–III [Aufgehoben am 22. 8. 2001]
 Anhang IV [Aufgehoben am 22. 2. 1995]
 
 Anhang V [Anhang eingefügt am 26. 2. 1997] Kostenanteile der anstossenden und nutzniessenden Gemeinden an die Unterh
@@ -1052,3 +1166,5 @@ BAG 04–5, in Kraft am 1. 1. 2004
 BAG 08–122, in Kraft am 1. 1. 2009
 29.10.2008 V
 über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 08–125 (II.), in Kraft am 1. 1. 2009
+24.6.2009 V
+Bauverordnung, BAG 09–71 (II.), in Kraft am 1. 9. 2009
