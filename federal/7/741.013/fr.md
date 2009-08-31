@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/296"
 title: "Ordonnance du 28 mars 2007 sur le contrôle de la circulation routière (OCCR)"
 short: "OCCR"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-296-20080101-fr-pdf-a.pdf"
+version: "2009-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20090901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-296-20090901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur le contrôle de la circulation routière
 741.013
 
 (OCCR)
-du 28 mars 2007 (Etat le 1er janvier 2008)
+du 28 mars 2007 (Etat le 1er septembre 2009)
 
 Le Conseil fédéral suisse,
-vu les art. 30, al. 4, 55, al. 7, 56, al. 1, 57, al. 3, let. b, 103 et 106, al. 1, de la loi
-fédérale du 19 décembre 1958 sur la circulation routière1,
+vu les art. 30, al. 4, 55, al. 7, 56, al. 1, 57, al. 3, let. b, 103 et 106, al. 1,
+de la loi fédérale du 19 décembre 1958 sur la circulation routière1,
 arrête:
 
 Chapitre 1
@@ -228,8 +228,7 @@ Art. 7
 
 Détournement de véhicules
 
-La police peut détourner des véhicules automobiles et des remorques de leur itinéraire afin de les peser sur des balances ou de les soumettre à des contrôles plus
-complets dans des centres prévus à cet effet.
+La police peut détourner des véhicules automobiles et des remorques de leur itinéraire afin de les peser sur des balances ou de les soumettre à des contrôles plus complets dans des centres prévus à cet effet.
 Art. 8
 
 Administration des preuves
@@ -381,8 +380,7 @@ d’alcool au moyen de l’éthylomètre et à leur maniement.
 4 Il y a lieu d’effectuer deux mesures. Si elles divergent de plus de 0,10 pour mille, il
 
 convient de procéder à deux nouvelles mesures. Si la différence dépasse de nouveau
-0,10 pour mille et s’il y a des indices de consommation d’alcool, il y a lieu
-d’ordonner une analyse de sang.
+0,10 pour mille et s’il y a des indices de consommation d’alcool, il y a lieu d’ordonner une analyse de sang.
 5 L’incapacité de conduire est réputée établie si la personne concernée a conduit:
 
 a.
@@ -462,7 +460,9 @@ contrôle au moyen de l’éthylomètre, à une prise de sang, à une récolte d
 al. 1, let. d, en relation avec l’al. 2 et l’art. 91a, al. 1, LCR).
 3 Le déroulement du contrôle au moyen de l’éthylomètre, la récolte des urines, les
 constatations de la police, la reconnaissance du résultat dudit contrôle ainsi que le
-mandat de procéder à un prélèvement de sang et à la récolte des urines, ou la confirmation du mandat, doivent être consignés dans un rapport. L’OFROU fixe les exigences minimales relatives au contenu et à la forme de ce rapport.
+mandat de procéder à un prélèvement de sang et à la récolte des urines, ou la
+confirmation du mandat, doivent être consignés dans un rapport. L’OFROU fixe les
+exigences minimales relatives au contenu et à la forme de ce rapport.
 
 Art. 14
 
@@ -772,6 +772,24 @@ fait effectuer le service d’entretien du système antipollution.
 2 Elle peut effectuer des contrôles subséquents des gaz d’échappement selon l’art. 36
 OETV sur la route et en collaboration avec l’autorité d’immatriculation.
 
+14
+
+15
+16
+
+10
+
+Directive 2000/30/CE du Parlement européen et du Conseil du 6 juin 2000 relative au
+contrôle technique routier des véhicules utilitaires circulant dans la Communauté
+(JO L 203 du 10.8.2000, p. 1; modifiée en dernier lieu par la directive 2003/26/CE,
+JO L 90 du 8.4.2003, p. 37)
+RS 741.41
+RS 741.11
+
+741.013
+
+Contrôle
+
 Section 2
 
 Contrôle des marchandises dangereuses
@@ -783,30 +801,6 @@ Contrôles routiers
 1 Le contrôle des transports de marchandises dangereuses doit se faire selon la liste
 
 de l’annexe I de la directive 95/50/CE17.
-
-14
-
-15
-16
-17
-
-10
-
-Directive 2000/30/CE du Parlement européen et du Conseil du 6 juin 2000 relative au
-contrôle technique routier des véhicules utilitaires circulant dans la Communauté
-(JO L 203 du 10.8.2000, p. 1; modifiée en dernier lieu par la directive 2003/26/CE,
-JO L 90 du 8.4.2003, p. 37)
-RS 741.41
-RS 741.11
-Directive 95/50/CE du Conseil du 6 octobre 1995 concernant des procédures uniformes
-en matière de contrôle des transports de marchandises dangereuses par route (JO L 249 du
-17.10.1995, p. 35; modifiée en dernier lieu par la directive 2004/112/CE, JO L 367 du
-14.12.2004, p. 23)
-
-741.013
-
-Contrôle
-
 2 Les autorités cantonales veillent à ce qu’une proportion représentative des trans-
 
 ports routiers de marchandises dangereuses soit soumise à des contrôles.
@@ -845,8 +839,22 @@ ne constitue pas un danger pour la sécurité. Ils sont adressés, en vue de leu
 
 peuvent être interdits ou les emballages saisis.
 
+17
+
+Directive 95/50/CE du Conseil du 6 oct. 1995 concernant des procédures uniformes en
+matière de contrôle des transports de marchandises dangereuses par route
+(JO L 249 du 17.10.1995, p. 35; modifiée en dernier lieu par la directive 2008/54/CE
+du Parlement européen et du Conseil du 17 juin 2008 (JO L 162 du 21.6.2008, p. 11),
+(voir RO 2009 3139).
+
+11
+
+741.013
+
 Chapitre 4
 Section 1
+
+Circulation routière
 
 Mesures
 Conformité aux prescriptions
@@ -862,12 +870,6 @@ véhicule jusqu’au poids autorisé et surveille l’opération.
 3 Si le service d’entretien obligatoire du système antipollution n’a pas été effectué,
 
 elle ordonne qu’il soit accompli.
-
-11
-
-741.013
-
-Circulation routière
 
 Section 2
 
@@ -914,6 +916,11 @@ Saisie du permis d’élève conducteur ou du permis de conduire
 1 La police saisit le permis d’élève conducteur ou le permis de conduire sur-le-
 
 champ si le conducteur:
+
+18
+
+12
+
 a.
 
 est manifestement pris de boisson ou présente un taux d’alcool dans le sang
@@ -923,6 +930,12 @@ b.
 
 est manifestement incapable de conduire pour d’autres raisons; ou qu’il
 
+RS 741.51
+
+741.013
+
+Contrôle
+
 c.
 
 effectue une course d’apprentissage sans être accompagné conformément
@@ -931,11 +944,6 @@ aux prescriptions.
 2 Le permis d’élève conducteur ou le permis de conduire peut être saisi lorsque le
 
 conducteur met en danger la circulation, notamment s’il:
-
-18
-
-12
-
 a.
 
 dépasse la vitesse maximale autorisée de plus de 30 km/h à l’intérieur des
@@ -955,12 +963,6 @@ sans visibilité; ou qu’il
 d.
 
 provoque un accident causant la mort d’une personne ou des lésions corporelles parce qu’il a violé gravement les règles de la circulation.
-
-RS 741.51
-
-741.013
-
-Contrôle
 
 3 La saisie du permis d’élève conducteur ou du permis de conduire pour une catégo-
 
@@ -1003,6 +1005,13 @@ en indiquant les conséquences juridiques de ces mesures.
 
 canton de domicile chargée des retraits de permis; les plaques et les permis de circulation saisis, à l’autorité chargée des retraits de permis du canton de stationnement
 du véhicule. Le rapport de police sera joint dans les deux cas.
+
+13
+
+741.013
+
+Circulation routière
+
 3 Si les motifs qui ont donné lieu à la saisie d’un permis ou à l’interdiction de
 
 reprendre la route deviennent sans objet, le permis, les plaques et le véhicule seront
@@ -1019,17 +1028,6 @@ qui se trouvent manifestement dans un état non réglementaire.
 
 si les permis ou les plaques sont utilisés abusivement. L’art. 60, ch. 4, 2e phrase, de
 l’ordonnance du 20 novembre 1959 sur l’assurance des véhicules19 est réservé.
-
-19
-
-RS 741.31
-
-13
-
-741.013
-
-Circulation routière
-
 3 Les mesures ordonnées selon l’al. 1 doivent être annulées lorsque le véhicule
 
 incriminé se trouve de nouveau dans l’état réglementaire. S’il n’est pas possible de
@@ -1066,6 +1064,19 @@ routière du canton de domicile de l’auteur les dénonciations pour cause d’
 à des prescriptions en la matière. Il n’y a pas lieu de communiquer les dénonciations
 effectuées en vertu de l’art. 6, al. 3, dernière phrase, de la loi du 24 juin 1970 sur les
 amendes d’ordre20.
+
+19
+20
+
+14
+
+RS 741.31
+RS 741.03
+
+741.013
+
+Contrôle
+
 Art. 37
 
 Soupçon d’inaptitude à la conduite
@@ -1075,7 +1086,8 @@ Art. 38
 
 Véhicules défectueux
 
-La police signale à l’autorité d’immatriculation les véhicules ayant subi des dommages importants lors d’accidents ou présentant des défectuosités graves lors de contrôles.
+La police signale à l’autorité d’immatriculation les véhicules ayant subi des dommages importants lors d’accidents ou présentant des défectuosités graves lors de
+contrôles.
 Art. 39
 
 Diplomates et personnes ayant un statut analogue
@@ -1083,16 +1095,6 @@ Diplomates et personnes ayant un statut analogue
 La police signale immédiatement au Département fédéral des affaires étrangères les
 infractions constatées qui sont le fait de conducteurs bénéficiant de privilèges ou
 d’immunités diplomatiques ou consulaires. Il en va de même lorsque l’interdiction
-20
-
-14
-
-RS 741.03
-
-741.013
-
-Contrôle
-
 de reprendre la route a dû être prononcée en vertu de l’art. 35, al. 3. Cette communication indique le véhicule et l’identité du conducteur.
 
 Chapitre 5
@@ -1124,7 +1126,15 @@ Durée du travail, de la conduite et du repos
 graves ou répétées aux prescriptions relatives à la durée du travail, de la conduite et
 du repos, les autorités cantonales les signalent, de même que les mesures prises le
 cas échéant, aux autorités compétentes de l’Etat dans lequel l’entreprise du conducteur est établie. Les autorités cantonales peuvent demander à l’Etat étranger de
-procéder à un contrôle dans les locaux de l’entreprise concernée et de leur en communiquer le résultat.
+
+15
+
+741.013
+
+Circulation routière
+
+procéder à un contrôle dans les locaux de l’entreprise concernée et de leur en
+communiquer le résultat.
 2 Si des conducteurs suisses commettent des infractions graves ou répétées aux
 
 prescriptions relatives à la durée du travail, de la conduite et du repos dans un Etat
@@ -1144,12 +1154,7 @@ de prendre les mesures appropriées et de leur en communiquer le résultat.
 
 un véhicule utilitaire immatriculé en Suisse, les autorités cantonales communiquent les
 mesures prises à l’Etat qui signale ces faits ou qui demande ces renseignements.
-15
-
-741.013
 Art. 43
-
-Circulation routière
 
 Communications des Etats membres de l’Union européenne
 
@@ -1167,6 +1172,10 @@ Art. 44
 Communications à l’OFROU
 
 1 Les cantons communiquent annuellement à l’OFROU:
+
+21
+
+16
 
 a.
 
@@ -1193,6 +1202,11 @@ les infractions commises en matière de périodes de travail, de conduite et de
 repos par les conducteurs étrangers en Suisse et les sanctions infligées ainsi
 que les sanctions pour les infractions commises par des conducteurs suisses
 dans un Etat membre de l’Union européenne.
+RS 822.221
+
+741.013
+
+Contrôle
 
 2 L’OFROU règle les modalités des communications et la procédure qui s’y rap-
 
@@ -1218,16 +1232,6 @@ muniquées.
 
 procédure qui s’y rapporte lors d’infractions aux dispositions relatives au transport
 de voyageurs et à l’admission des transporteurs routiers.
-
-21
-
-16
-
-RS 822.221
-
-741.013
-
-Contrôle
 
 Section 2
 
@@ -1266,7 +1270,12 @@ a.
 à établir les statistiques relatives aux contrôles exécutés conformément à la
 présente ordonnance;
 
+17
+
+741.013
 b.
+
+Circulation routière
 
 à dresser le rapport à l’intention de la Commission européenne et du secrétariat de la CEMT concernant les contrôles exécutés conformément à la présente ordonnance.
 
@@ -1281,6 +1290,9 @@ Art. 48
 Contenu de la base de données
 
 La base contient les données suivantes:
+
+18
+
 a.
 
 à titre de statistiques:
@@ -1291,19 +1303,11 @@ a.
 5. genre et nombre des véhicules contrôlés et nombre des conducteurs
 contrôlés,
 6. nationalité du conducteur contrôlé,
-17
+7. Etat d’immatriculation des véhicules contrôlés,
+8. genre et nombre des infractions constatées,
+9. genre et nombre des mesures ordonnées;
 
-741.013
-7.
-8.
-9.
 b.
-
-Circulation routière
-
-Etat d’immatriculation des véhicules contrôlés,
-genre et nombre des infractions constatées,
-genre et nombre des mesures ordonnées;
 
 à titre de rapport:
 1. sur les contrôles relatifs aux marchandises dangereuses:
@@ -1323,9 +1327,18 @@ nationalités, par transports de personnes et par transports de marchandises,
 – nombre des conducteurs concernés par contrôle d’entreprise, classés par transports de personnes et par transports de marchandises,
 – nombre des jours de travail relevés par contrôle routier, classés par
 transports de personnes et par transports de marchandises,
-– nombre des jours de travail relevés par contrôle d’entreprise, classés par transports de personnes et par transports de marchandises,
-– nombre des entreprises contrôlées,
-– genre et nombre des infractions constatées.
+
+741.013
+
+Contrôle
+
+–
+–
+–
+
+nombre des jours de travail relevés par contrôle d’entreprise, classés par transports de personnes et par transports de marchandises,
+nombre des entreprises contrôlées,
+genre et nombre des infractions constatées.
 
 Chapitre 7
 
@@ -1336,9 +1349,6 @@ Art. 49
 Dispositions pénales
 
 Sera puni de l’amende quiconque:
-
-18
-
 a.
 
 refuse de présenter aux autorités d’exécution, sur leur demande, les permis,
@@ -1354,10 +1364,6 @@ c.
 
 entrave intentionnellement ou essaie de faire échouer de toute autre manière
 les contrôles prévus par la présente ordonnance.
-
-741.013
-
-Contrôle
 
 Art. 50
 
