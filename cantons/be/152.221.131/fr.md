@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/127227/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/127231/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -224,7 +224,7 @@ Commission de protection des sites et du paysage (CPS),
 
 e
 
-Commission cantonale de l’aménagement du territoire, [Teneur du 25. 5. 2005]
+... [Abrogée le 24. 6. 2009]
 
 f
 
@@ -454,8 +454,7 @@ accomplit les tâches de haute surveillance du canton sur l’aménagement du te
 
 g
 
-assume le secrétariat de la Commission cantonale de l’aménagement du territoire et de la Commission de protection des
-sites et du paysage; [Teneur du 25. 5. 2005]
+assume le secrétariat de la Commission de protection des sites et du paysage; [Teneur du 24. 6. 2009]
 
 h
 
@@ -464,7 +463,12 @@ prépare la législation dans son domaine; [Ancienne lettre [g]]
 i
 
 s'occupe, dans son domaine d'activité, de la planification des tâches et des ressources, de leur exécution et des rapports y
-relatifs. [Ancienne lettre [h]]
+relatifs; [Ancienne lettre [h]]
+
+k
+
+prépare les propositions relatives aux procédures prioritaires au sens de l’article 2a de la loi de coordination du 21 mars
+1994 (LCoord) [RSB 724.1] présentées au Conseil-exécutif. [Introduite le 24. 6. 2009]
 
 Art. 13
 Office des mineurs du canton de Berne (OM)
@@ -538,7 +542,6 @@ conventions de La Haye sur la protection des enfants et des adultes (LF-EEA); il
 l’article 12, alinéa 1 LF-EEA lors de retours d’enfants. [Introduite le 8. 4. 2009]
 
 Art. 14
-
 Office juridique (OJ JCE)
 1. Généralités
 L'Office juridique
@@ -715,3 +718,5 @@ ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi 
 dès le 1. 1. 2009
 8.4.2009 O
 ROB 09–47; en vigueur dès le 1. 7. 2009
+24.6.2009 O
+ROB 09–71 (II.); O sur les constructions (OC); en vigueur dès le 1. 9. 2009
