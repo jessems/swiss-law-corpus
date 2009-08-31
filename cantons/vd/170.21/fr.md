@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "170.21"
 title: "LOI sur l'information"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e950c570-c699-4712-8691-b2b9003efc7c/html"
+version: "2009-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/09ac0ffe-edd4-470c-b796-57111038d7f2/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20678"
 format: "portal-html"
 ---
@@ -49,6 +49,8 @@ aux autorités communales et à leurs administration, à l'exclusion de leurs fo
 aux personnes physiques et morales auxquelles le canton ou une commune confie des tâches publiques.
 
 <sup>2</sup> …
+
+<sup>3</sup> La loi ne s'applique pas au Bureau cantonal de médiation administrative.
 
 # Chapitre II Politique générale d'information
 
