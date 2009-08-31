@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "701.81"
 title: "Décret concernant le remembrement de terrains à bâtir"
 lang: "fr"
-version: "1993-03-01"
-source: "https://www.lexfind.ch/tolv/47286/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/47290/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8884"
 format: "pdf"
 ---
@@ -72,9 +72,7 @@ mainlevée et
 hypothèque
 légale
 
-1
-Art. 4
-Les décisions et les arrêtés pris par les organes du
+Art. 4 1 Les décisions et les arrêtés pris par les organes du
 remembrement et ayant force de chose jugée sont assimilés à un
 jugement exécutoire au sens de l’article 80, alinéa 2, de la loi fédérale
 sur la poursuite pour dettes et la faillite3).
@@ -125,6 +123,7 @@ Département.
 
 TITRE DEUXIEME : Remembrement de terrains à bâtir
 CHAPITRE PREMIER : Généralités
+
 Remembrement
 pour équiper et
 rajuster des
@@ -151,14 +150,14 @@ c) par décision du Département.
 2
 
 La décision concernant l’engagement de la procédure est fondée sur :
-
-− un avant-projet consistant en un plan du périmètre contenant des
+un avant-projet consistant en un plan du périmètre contenant des
 indications précises sur les différentes parcelles, la représentation de
 I’équipement prévu dans ses grandes lignes, ainsi qu’un rapport
 concernant le projet;
-− un devis des dépenses présumées et des charges approximatives des
+un devis des dépenses présumées et des charges approximatives des
 propriétaires fonciers;
-− le cas échéant, un projet de statuts.
+le cas échéant, un projet de statuts.
+
 3
 
 La décision d’engager la procédure (al. 1) et l’annulation de cette
@@ -175,17 +174,17 @@ périmètre en tenant compte des intérêts des fonds voisins et de manière
 à pouvoir réaliser un remembrement rationnel. Le périmètre de
 remembrement peut être constitué de parcelles qui ne sont pas
 contiguës.
+
+3
+
+701.81
+
 2
 
 Les fonds qui ne doivent pas être modifiés, ainsi que ceux dont
 l’inclusion dans le remembrement rendrait la réalisation de celui-ci
 sensiblement plus difficile, peuvent être laissés de côté ou partiellement
 englobés dans le périmètre.
-
-3
-
-701.81
-
 3
 
 Des fonds ou des parties de fonds bâtis ou utilisés à des fins
@@ -238,6 +237,11 @@ refusée que si la modification porte préjudice au projet.
 Les décisions d’autorisation prises en vertu de l’alinéa 1, lettre b,
 peuvent être attaquées auprès du juge administratif, sous réserve de
 recours à la Cour administrative.
+
+4
+
+701.81
+
 Mention au
 registre foncier
 
@@ -250,11 +254,6 @@ eu lieu, il en informe les propriétaires participants.
 La mention s’éteint dès que la procédure de remembrement a pris fin
 ou après que la dissolution de la coopérative a été décidée ou approuvée
 par le Département. Le Département en informe le registre foncier.
-
-4
-
-701.81
-
 Contribution de
 la commune aux
 travaux
@@ -298,8 +297,12 @@ modifications à apporter au registre foncier.
 
 Sous réserve de recours au Tribunal cantonal, le président du tribunal
 tranche par ailleurs les différends découlant de ladite procédure.
-CHAPITRE Ill : La coopérative de remembrement
 
+5
+
+701.81
+
+CHAPITRE Ill : La coopérative de remembrement
 SECTION 1 : Fondation
 Mise à l’enquête
 publique,
@@ -311,11 +314,6 @@ procédure, le conseil communal met à l’enquête publique :
 a) l’avant-projet accompagné d’un état de propriété;
 b) le projet de statuts;
 c) le devis.
-
-5
-
-701.81
-
 2
 
 Le conseil communal doit, en règle générale, inviter les participants à
@@ -354,6 +352,11 @@ Oppositions
 Art. 17 1 Le conseil communal transmet au Service de l’aménagement
 du territoire les actes et les oppositions auxquels il joint une proposition
 motivée.
+
+6
+
+701.81
+
 2
 
 Le Service de l’aménagement du territoire entend sans retard les
@@ -362,6 +365,7 @@ opposants et tente de concilier les parties.
 
 II transmet le dossier, accompagné de son rapport et de sa proposition,
 au Département.
+
 Approbation
 
 Art. 18 1 Le Département statue sur les oppositions non vidées. II
@@ -370,15 +374,8 @@ remembrement soit d’intérêt public, rationnel et qu’il ne lèse pas les
 intérêts privés qui méritent d’être sauvegardés.
 2
 
-Les décisions du Département qui concernent les statuts de la
-coopérative peuvent être attaquées auprès du Gouvernement dans les
-30 jours dès leur notification. Les autres décisions sont susceptibles de
-recours à la Cour administrative, dans le même délai.
-
-6
-
-701.81
-
+Les décisions du Département sont susceptibles de recours
+conformément au Code de procédure administrative6).5)
 Fondation
 d’office
 
@@ -412,6 +409,11 @@ supplémentaires. Tout membre peut, en vertu de l’article 17, faire
 opposition contre cette décision auprès du Département s’il est chargé
 de façon excessive. Le Département statue sous réserve de recours à la
 Cour administrative.
+
+7
+
+701.81
+
 Acquisition de
 droits par la
 coopérative
@@ -438,11 +440,6 @@ a) l’assemblée de la coopérative;
 b) le comité;
 c) la commission;
 d) l’organe de contrôle.
-
-7
-
-701.81
-
 2
 
 II n’est pas nécessaire que le président, le secrétaire, le caissier et les
@@ -471,6 +468,11 @@ autorisée. Les statuts peuvent restreindre le droit de représentation.
 
 Les copropriétaires d’un fonds et les propriétaires en main commune
 désignent la personne habilitée à exercer le droit de vote en leur nom.
+
+8
+
+701.81
+
 5
 
 Les statuts peuvent régler spécialement l’exercice du droit de vote pour
@@ -506,11 +508,6 @@ pouvoir d’appréciation.
 Le recours, écrit et motivé, doit être déposé dans les 30 jours auprès du
 juge administratif. Celui-ci statue sous réserve de recours à la Cour
 administrative.
-
-8
-
-701.81
-
 Comité
 
 Art. 28 1 Le comité exécute les décisions de l’assemblée de la
@@ -530,6 +527,11 @@ avec le chef technique, à :
 a) l’élaboration du plan de remembrement (art. 43);
 b) toutes les estimations en rapport avec l’entreprise;
 c) la clé de répartition des frais.
+
+9
+
+701.81
+
 SECTION 3 : Dissolution de la coopérative
 
 Dissolution
@@ -539,8 +541,8 @@ Art. 30 1 La coopérative doit être dissoute lorsque, le remembrement
 2
 
 La décision relative à la dissolution doit être approuvée par le
-Département. La décision du Département est susceptible de recours au
-Gouvernement dans les 30 jours dès sa notification.
+Département. La décision du Département est susceptible de recours
+conformément au Code de procédure administrative6).5)
 3
 
 L’article 3, alinéa 2, est réservé.
@@ -566,11 +568,6 @@ spécial.
 Sauf prescription contraire des statuts, les fonds réservés selon le plan
 de répartition pour des équipements et autres constructions publiques
 sont remis en toute propriété à la collectivité publique.
-
-9
-
-701.81
-
 Principe de
 répartition
 
@@ -591,6 +588,10 @@ droit à la répartition tendra à l’attribution de parcelles susceptibles d�
 construites de façon rationnelle, au même endroit ou à un endroit
 équivalent. Les intérêts de tous les participants seront équitablement
 sauvegardés.
+
+10
+
+701.81
 
 Répartition sur la
 base des valeurs
@@ -633,11 +634,6 @@ Le délai est fixé dans le plan de répartition ou par la commune. II peut
 Lorsque le fonds n’est pas construit, la commune peut faire usage du
 droit d’expropriation. L’indemnité sera fixée par le juge compétent en
 matière d’expropriation.
-
-10
-
-701.81
-
 Indemnités dues:
 a) par la
 collectivité à la
@@ -659,6 +655,11 @@ Art. 38 1 En cas de remembrement sur la base des surfaces, une
 indemnité pour la perte de droits réels restreints doit être versée, pour
 autant que l’intérêt au maintien de ce droit ne disparaisse pas du fait du
 remembrement.
+
+11
+
+701.81
+
 2
 
 L’indemnité est mise à charge du propriétaire du fonds grevé jusqu’à
@@ -667,10 +668,10 @@ concurrence de l’avantage qu’il en retire.
 
 En cas de remembrement sur la base des valeurs, une indemnité sera
 versée, pour autant :
-− que la compensation n’ait pas été réalisée lors de la répartition, ou
-− que le fonds en question ne soit pas situé dans le périmètre de
+que la compensation n’ait pas été réalisée lors de la répartition, ou
+que le fonds en question ne soit pas situé dans le périmètre de
 remembrement, ou
-− qu’une servitude personnelle soit abolie.
+qu’une servitude personnelle soit abolie.
 c) par la
 coopérative aux
 propriétaires
@@ -702,16 +703,17 @@ attribution;
 e) lors de remembrement sur la base des surfaces, pour compenser la
 perte de constructions, de plantations ou autres installations et
 jouissances;
-
-11
-
-701.81
 f) pour les inconvénients résultant de la perte de constructions, de
 plantations ou autres installations et jouissances.
 2
 
 L’article 804 du Code civil suisse4) est applicable au paiement des
 indemnités.
+
+12
+
+701.81
+
 Avantages en
 matière de
 construction
@@ -770,7 +772,7 @@ Le plan de remembrement comprend :
 a) le plan de répartition;
 b) le plan des servitudes;
 
-12
+13
 
 701.81
 c) l’état de remembrement;
@@ -835,16 +837,16 @@ S’il est contesté que la valeur du fonds réparti soit au moins égale à la
 valeur déterminante du fonds versé dans la masse, lors de
 remembrements sur la base des valeurs, cette valeur est estimée à
 nouveau en se basant sur le moment de l’estimation du nouvel état.
+
+14
+
+701.81
+
 3
 
 A la même condition, lors de remembrements sur la base des
 superficies, les valeurs d’expropriation de l’ancien et du nouvel état sont
 déterminées en appliquant par analogie l’article 42.
-
-13
-
-701.81
-
 4
 
 La décision de la commission est motivée et notifiée par écrit aux
@@ -895,8 +897,12 @@ Art. 54 Pour le recouvrement de créance en espèces, la commission
 peut fixer un terme d’échéance général, à partir duquel le débiteur est
 astreint à un intérêt correspondant au taux de l’intérêt moratoire en
 matière d’impôt cantonal.
-SECTION 3 : Les frais de remembrement
 
+15
+
+701.81
+
+SECTION 3 : Les frais de remembrement
 Principe
 concernant les
 charges
@@ -916,11 +922,6 @@ attribuées, participer aux frais de remembrement dans la mesure où
 celles-ci ne profitent pas uniquement aux habitants du périmètre de
 remembrement, telles en particulier les surfaces réservées aux routes
 publiques de transit général et aux constructions publiques.
-
-14
-
-701.81
-
 2
 
 Les frais d’un remembrement décidé par la collectivité publique sont
@@ -955,6 +956,10 @@ le plan de répartition des frais et le dépose à l’enquête publique.
 
 Pour les contestations, les articles 50 à 54 sont applicables.
 
+16
+
+701.81
+
 SECTION 4 : Approbation et exécution du plan de remembrement
 Approbation par
 le Département
@@ -985,11 +990,6 @@ L’approbation rend le plan de remembrement exécutoire.
 Art. 60 1 Le Département peut, d’office ou sur requête, autoriser les
 participants à prendre possession par anticipation de tout ou partie des
 parcelles ou à exercer d’autres droits.
-
-15
-
-701.81
-
 2
 
 La décision d’envoi en possession anticipé peut être attaquée devant le
@@ -1016,6 +1016,11 @@ dispositions du Code civil suisse, notamment les articles 802, 803, 804 et
 Les charges publiques grevant d’anciens fonds passent à charge des
 nouveaux fonds sis aux mêmes endroits, même lorsqu’elles ne sont pas
 mentionnées dans le plan de remembrement.
+
+17
+
+701.81
+
 Contestation
 concernant le
 paiement
@@ -1053,12 +1058,8 @@ Mensuration
 
 Art. 65 Le Service de l’aménagement du territoire fait procéder à la
 mensuration du périmètre remanié aux frais de la coopérative.
-
-16
-
-701.81
-
 TITRE TROISIEME : Rajustement de limites
+
 Conditions
 
 Art. 66 1 Lorsque le tracé de la limite ne permet pas une implantation
@@ -1075,6 +1076,11 @@ réunis à une parcelle contiguë, aux conditions citées à l’alinéa 1.
 
 Dans la mesure exigée par l’ajustement de limites, des droits réels
 restreints peuvent être réglés à nouveau.
+
+18
+
+701.81
+
 Principes
 concernant
 l’échange
@@ -1112,11 +1118,6 @@ s’emploie à mettre d’accord les participants.
 Lorsqu’un accord ne peut être réalisé, l’autorité communale compétente
 transmet la proposition au Service de l’aménagement du territoire avec
 son rapport et l’avis des participants.
-
-17
-
-701.81
-
 4
 
 Le Service de l’aménagement du territoire se prononce sur la
@@ -1136,6 +1137,11 @@ informe les participants.
 
 Le plan de rajustement des limites doit être conforme aux exigences de
 l’inscription du nouvel état de droit au registre foncier.
+
+19
+
+701.81
+
 Oppositions
 
 Art. 71 Opposition écrite et motivée contre un plan de rajustement de
@@ -1188,11 +1194,6 @@ rajustement est assurée.
 
 Par l’approbation, l’ancien état de droit est remplacé par le nouvel état
 de droit prévu dans le plan de rajustement des limites.
-
-18
-
-701.81
-
 Modifications à
 porter au registre
 foncier
@@ -1206,6 +1207,11 @@ approuvé sert de justificatif pour la réquisition des modifications au
 registre foncier. Doivent en outre être présentés au registre foncier les
 justificatifs concernant le paiement des indemnités. L’article 804 du Code
 civil suisse est applicable.
+
+20
+
+701.81
+
 Application par
 analogie des
 prescriptions
@@ -1240,10 +1246,20 @@ Le vice-chancelier : Jean-Claude Montavon
 2)
 3)
 4)
+5)
+
+6)
 
 RSJU 101
 RSJU 701.1
 RS 281.1
 RS 210
+Nouvelle teneur selon le ch. VI de la modification du 27 mai 2009 du Code de
+procédure administrative, en vigueur depuis le 1er septembre 2009
+RSJU 175.1
 
-19
+21
+
+701.81
+
+22
