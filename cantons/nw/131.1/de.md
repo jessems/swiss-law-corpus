@@ -1,670 +1,678 @@
 ---
 jurisdiction: "NW"
 number: "131.1"
-title: "Einführungsverordnung zum Bundesgesetz über die politischen Rechte"
+title: "Einführungsgesetz zur Bundesgesetzgebung über die politischen Rechte"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/68296/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/68303/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13323"
 format: "pdf"
 ---
 
-131.1 Einführungsverordnung zum Bundesgesetz über die politischen Rechte
-vom 12. Oktober 1979 1
-Der Landrat,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 17. Dezember 1976 über die
-politischen Rechte (Bundesgesetz) 2 ,
-beschliesst:
+131.1
+Einführungsgesetz
+zur Bundesgesetzgebung über die politischen Rechte
+vom 27. Mai 2009
+
+De r Landrat vo n Nid wa ld en,
+gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 17. Dezember 1976 über die politischen Rechte2 und des
+Bundesgesetzes vom 19. Dezember 1975 über die politischen Rechte
+der Auslandschweizer3,
+b e sch li e s st:
+
 I.
 
 ALLGEMEINE BESTIMMUNGEN
 
-§ 1
+Art. 1
 
 Geltungsbereich
 
-1 Diese Verordnung gilt für alle Volksabstimmungen sowie das Referendum und die Volksinitiative in eidgenössischen
-Angelegenheiten.
-2 Abstimmungen im Sinne dieser Verordnung sind sowohl Wahlen als auch Entscheide über Sachfragen.
+Dieses Gesetz gilt für die Ausübung der politischen Rechte in eidgenössischen Angelegenheiten.
+Art. 2
 
-§ 2
+Nationalratswahlen, stille Wahl
 
-Stimmrecht
+Wahlvorschläge für den Sitz des Kantons Nidwalden im Nationalrat
+müssen bis zum 48. Tag (7. Montag) vor der Wahl um 12.00 Uhr beim
+kantonalen Abstimmungsbüro eingetroffen sein.
+1
 
-Das Stimmrecht in eidgenössischen Angelegenheiten richtet sich nach Art. 74 der Bundesverfassung 3 sowie den
-Artikeln 1 und 2 des Bundesgesetzes.
-§ 3
+Wird nur eine einzige gültige Kandidatur angemeldet, erklärt der Regierungsrat diese Person als gewählt.
+2
 
-Politischer Wohnsitz 15
-
-1 Die Stimmabgabe erfolgt in der Gemeinde, in welcher die stimmberechtigte Person wohnt und angemeldet ist
-(politischer Wohnsitz).
-2 Personen, deren politischer Wohnsitz unklar ist, können von der Stimmregisterführerin oder vom Stimmregisterführer
-aufgefordert werden, sich darüber auszuweisen, dass sie nicht an einem anderen Ort stimmberechtigt sind; dieser
-Ausweis kann insbesondere von Bevormundeten und Wochenaufenthaltern verlangt werden.
-
-§ 3a
-
-Nationalratswahlen; stille Wahl 9
-
-1 Wahlvorschläge für den Sitz des Kantons Nidwalden im Nationalrat sind bis spätestens 30 Tage vor dem Wahltag
-
-dem kantonalen Abstimmungsbüro, Staatskanzlei 12 , 6370 Stans, einzureichen.
-2 Wird nur eine gültige Kandidatur angemeldet, erklärt der Regierungsrat diese Person als gewählt.
-
-§ 4
+Art. 3
 
 Rechtsmittel
 
-Die Rechtsmittel richten sich nach den Artikeln 77 bis 82 des Bundesgesetzes.
+Die Rechtsmittel richten sich nach den Art. 77-80 des Bundesgesetzes
+über die politischen Rechte2 und Art. 6 des Bundesgesetzes über die
+politischen Rechte der Auslandschweizer3.
+
+Stand: 1. September 2009
+
+1
+
+131.1
 II.
+
+Politische Rechte - EG
 
 ORGANISATION
 
-§ 5
+Art. 4
 
-Gemeindeweise Durchführung
+Durchführung
 
 Die eidgenössischen Abstimmungen werden in den politischen Gemeinden durchgeführt.
-§ 6
+Art. 5
 
-Abstimmungsbüro 6
-1. in der Gemeinde
-a) lokales Abstimmungsbüro
+Abstimmungsbüro
+1. kommunales Abstimmungsbüro
 
-1 Der Gemeinderat wählt:
+Der Gemeinderat wählt:
+1. für das Hauptlokal ein Abstimmungsbüro von mindestens drei Mitgliedern;
+2. für jedes Nebenlokal ein Abstimmungsbüro von mindestens zwei
+Mitgliedern.
+1
 
-1.
+Das kommunale Abstimmungsbüro setzt sich zusammen aus dem
+Abstimmungsbüro des Hauptlokals und mindestens je einem Mitglied,
+das der Gemeinderat aus den Abstimmungsbüros allfälliger Nebenlokale bezeichnet.
+2
 
-für das Hauptlokal ein Abstimmungsbüro von drei Mitgliedern und mindestens zwei Ersatzmitgliedern;
+Der Gemeinderat bestimmt die Präsidentin oder den Präsidenten und
+die Vizepräsidentin oder den Vizepräsidenten des kommunalen Abstimmungsbüros.
+3
 
-2.
+Art. 6
 
-für jedes Nebenlokal ein Abstimmungsbüro von zwei bis vier Mitgliedern und mindestens einem Ersatzmitglied.
-2 In den Abstimmungsbüros sollen die verschiedenen Volksstände und Parteien angemessen vertreten sein.
+2. kantonales Abstimmungsbüro
 
-§ 7
-
-b) kommunales Abstimmungsbüro
-
-1 Das kommunale Abstimmungsbüro setzt sich zusammen aus dem Abstimmungsbüro des Hauptlokals und
-mindestens je einem Mitglied, das der Gemeinderat aus den Abstimmungsbüros allfälliger Nebenlokale bezeichnet.
-2 Der Gemeinderat bestimmt den Präsidenten und den Vizepräsidenten des kommunalen Abstimmungsbüros.
-
-§ 8
-
-2. im Kanton 7
-
-Das kantonale Abstimmungsbüro (Zentralstelle beziehungsweise Wahlbüro) ist die Regierungsratskanzlei.
-§ 9
+Das kantonale Abstimmungsbüro besteht aus drei Mitgliedern, die vom
+Regierungsrat gewählt werden; die Landschreiberin oder der Landschreiber hat von Amtes wegen den Vorsitz.
+Art. 7
 
 Aufsicht
 
-1 Der Regierungsrat übt die Aufsicht über die Durchführung von eidgenössischen Abstimmungen aus.
-2 Er trifft die zum Vollzug dieser Verordnung notwendigen Massnahmen.
+Der Regierungsrat übt die Aufsicht über die Durchführung von eidgenössischen Abstimmungen aus.
+1
 
-§ 10
+2
+
+Er trifft die zum Vollzug dieses Gesetzes notwendigen Massnahmen.
+
+Art. 8
 
 Stimmregister
-1. Anlage
 
-1 Jede politische Gemeinde führt mit dem Stimmregister ein Verzeichnis jener Personen, die in eidgenössischen
-Angelegenheiten stimmberechtigt sind und ihren politischen Wohnsitz in der Gemeinde haben.
-2 Für die Erstellung des Stimmregisters vor jedem Urnengang steht den Gemeinden gegen Verrechnung der Kosten
-die elektronische Datenverarbeitungsanlage des Kantons zur Verfügung; diese Register sind jeweils am viertletzten
-Montag vor dem Abstimmungstag zu erstellen.
-3 Über die ins Stimmregister aufzunehmenden Angaben sowie die Meldung der Mutationen an die elektronische
-Datenverarbeitungsanlage des Kantons erlässt der Regierungsrat Weisungen.
+Jede politische Gemeinde führt mit dem Stimmregister ein Verzeichnis
+jener Personen, die in eidgenössischen Angelegenheiten stimmberechtigt
+sind und ihren politischen Wohnsitz in der Gemeinde haben. Der Gemeinderat bezeichnet die für die Führung des Stimmregisters zuständige
+Person.
+1
 
-§ 11
+2
 
-2. Auflage
+Politische Rechte - EG
 
-Das Stimmregister liegt ab dem viertletzten Mittwoch vor dem Abstimmungstag bis zum Freitag nach dem
-Abstimmungstag bei der Gemeindekanzlei auf; es kann von jedermann eingesehen werden.
-§ 12
+131.1
 
-3. Einsprachen
+Der Regierungsrat legt fest, ob das Stimmregister für Auslandschweizerinnen und -schweizer zentral bei der Kantonsverwaltung oder
+bei der Verwaltung des Hauptortes Stans geführt wird.
+2
 
-1 Einsprachen gegen das Stimmregister sind spätestens bis zum letzten Montag vor dem Abstimmungstag bei der
-Gemeindekanzlei schriftlich einzureichen.
-2 Der Entscheid des Gemeindepräsidenten über eine Einsprache ist dem Einsprecher spätestens bis zum Freitag vor
-dem Abstimmungstag schriftlich zu eröffnen; auf dem Stimmregister ist ein entsprechender Nachtrag oder eine
-entsprechende Streichung vorzunehmen.
+Eintragungen ins Stimmregister sind jeweils bis spätestens fünf Tage
+vor dem Wahl- und Abstimmungstag zulässig, wenn feststeht, dass die
+Voraussetzungen zur Teilnahme an der Abstimmung erfüllt sind.
+3
 
-§ 13
+Das Stimmregister liegt bei den Gemeindekanzleien zur Einsichtnahme auf.
+4
 
-4. Bereinigung während der Abstimmungszeit
-
-1 Hat jemand, der zu Unrecht im Stimmregister nicht eingetragen ist, eine Einsprache gemäss § 12 versäumt, kann er
-bis zum Schluss der Abstimmung sein begründetes Begehren dem Abstimmungsbüro unterbreiten.
-2 Das Abstimmungsbüro entscheidet unverzüglich und stellt allenfalls für die betreffende Abstimmung einen
-Stimmrechtsausweis gemäss § 24 aus.
-3 Das Stimmregister ist entsprechend zu ergänzen.
-
-§ 14
-
-5. Registerführer
-
-Der Gemeinderat bezeichnet den Gemeindeschreiber oder einen andern Beamten der Gemeindeverwaltung, der für die
-mit der Führung des Stimmregisters zusammenhängenden Arbeiten zuständig ist.
-§ 15
+Art. 9
 
 Abstimmungslokal
 1. Anforderungen
 
-1 Die Abstimmungen sind in einem öffentlichen Lokal durchzuführen, das ungehindert betreten werden kann, und in
-welchem die Wahrung des Stimmgeheimnisses gewährleistet ist.
-2 Wo kein öffentliches Lokal zur Verfügung steht, ist die Abstimmung in einem andern geeigneten Lokal durchzuführen.
+Die Abstimmungen sind in einem öffentlichen Lokal durchzuführen,
+das ungehindert betreten werden kann und in welchem die Wahrung
+des Stimmgeheimnisses gewährleistet ist.
+1
 
-§ 16
+Der Gemeinderat kann zusätzlich zum Hauptlokal Nebenlokale
+bestimmen.
+2
 
-2. Nebenlokale
+Art. 10
 
-In weitläufigen Gemeinden kann der Gemeinderat zusätzlich zum Hauptlokal Nebenlokale bestimmen.
-§ 17
+2. Propaganda, Sammlungen
 
-3. Propaganda, Sammlungen aller Art
+In dem Gebäude sowie im unmittelbaren Zugangsbereich des Gebäudes, in dem sich das Abstimmungslokal befindet, ist jede Propaganda und jeder Beeinflussungsversuch untersagt.
+1
 
-1 In und vor dem Gebäude, in welchem sich das Abstimmungslokal befindet, ist jede Propaganda und jeder
-Beeinflussungsversuch untersagt.
-2 Ebenso ist das Sammeln von Unterschriften oder von Gaben verboten.
+2
 
-§ 18
+Ebenso ist das Sammeln von Unterschriften oder von Gaben verboten.
+
+Art. 11
 
 Urnen
 
-1 Für alle eidgenössischen Abstimmungen sind Urnen zu verwenden; sie sind durch die Gemeinden zu beschaffen.
+Für alle Abstimmungen sind verschliessbare Urnen zu verwenden;
+Einwurföffnung und Verschluss müssen versiegelt oder plombiert werden können.
+1
 
-2 Die Urnen müssen verschliessbar sein; Einwurföffnung und Verschluss müssen ausserdem versiegelt oder plombiert
-werden können.
+2
 
-§ 19
+Die Urnen sind durch die Gemeinden zu beschaffen.
 
-... 11
+Art. 12
 
-§ 20
+Abstimmungszeit
 
-Abstimmungszeit 13
+Der Regierungsrat legt in seinen Weisungen die Abstimmungszeit der
+Urnen in den Haupt- und Nebenlokalen fest.
 
-Am Abstimmungstag sind die Urnen in den Haupt- und Nebenlokalen von 09.30 Uhr bis 11.00 Uhr geöffnet.
+Stand: 1. September 2009
+
+3
+
+131.1
+
+Politische Rechte - EG
+
 III.
 
 VERFAHREN
 
-1.
+A.
 
-Persönliche Stimmabgabe
-Grundsatz 8
+Vorbereitungshandlungen
 
-§ 21
-
-Die Stimmberechtigten geben ihre Stimme persönlich an der Urne ihrer Wohnsitzgemeinde oder brieflich ab.
-§ 22
+Art. 13
 
 Veröffentlichung
 
-1 Sobald der Bundesrat eine Abstimmung anordnet, hat der Regierungsrat den Abstimmungstag im Amtsblatt zu
-veröffentlichen und die Gemeinderäte aufzufordern, die nötigen Anordnungen zu treffen.
-2 Mindestens drei Wochen vor dem Abstimmungstag hat der Regierungsrat im Amtsblatt das Aufgebot zu erlassen; in
-diesem sind die Vorschriften über die Stimmberechtigung zu veröffentlichen und für alle Gemeinden Zeit und Ort der
-Abstimmung sowie der Ort, wo briefliche Stimmen abgegeben werden können, bekannt zu geben.
+Sobald der Bundesrat eine Abstimmung anordnet, hat der Regierungsrat den Abstimmungstag im Amtsblatt zu veröffentlichen und die
+Gemeinderäte aufzufordern, die nötigen Anordnungen zu treffen.
+1
 
-Stimmaterial 9
-1. Zustellung
+Mindestens drei Wochen vor dem Abstimmungstag hat der Regierungsrat im Amtsblatt das Aufgebot zu erlassen; in diesem sind die Vorschriften über die Stimmberechtigung zu veröffentlichen und für alle
+Gemeinden Zeit und Ort der Abstimmung sowie der Ort, wo briefliche
+Stimmen abgegeben werden können, bekannt zu geben.
+2
 
-§ 23
+Art. 14
 
-1 Spätestens drei Wochen, aber frühestens vier Wochen vor dem Abstimmungstag ist den Stimmberechtigten durch
-die Gemeinde folgendes Stimmaterial zuzustellen:
+Stimmrechtsausweis
+
+Die Gemeinden erstellen auf Grund des Stimmregisters für die
+Stimmberechtigten einen Stimmrechtsausweis.
+1
+
+Der Stimmrechtsausweis enthält folgende Angaben:
+1. Vorderseite
+a) Name und Adresse der stimmberechtigten Person;
+b) Name der Gemeinde, in der die stimmberechtigte Person ihren Wohnsitz hat;
+c) Datum der Abstimmung;
+d) Abstimmungszeiten;
+e) Abstimmungslokale.
+2. Rückseite
+a) Hinweis auf die Vorschriften zur persönlichen und brieflichen
+Stimmabgabe;
+b) Adresse des Abstimmungsbüros.
+2
+
+Das Rückantwortkuvert hat den Hinweis zu enthalten, dass den
+Stimmrechtsausweis vor der Entsorgung zu zerreissen hat, wer sein
+Stimmrecht nicht ausüben will.
+3
+
+Art. 15
+
+Zustellung des Stimmmaterials
+
+Spätestens drei, aber frühestens vier Wochen vor dem Abstimmungstag
+ist den Stimmberechtigten durch die Gemeinde folgendes Stimmmaterial zuzustellen:
+
+4
+
+Politische Rechte - EG
 
 1.
-
-der Stimmrechtsausweis, kombiniert als Rückantwortkuvert für die briefliche Stimmabgabe;
-
 2.
-
-das Stimmkuvert;
-
 3.
-
-der Stimmzettel;
-
 4.
 
+B.
+
+131.1
+
+der Stimmrechtsausweis;
+das Stimmkuvert;
+der Stimmzettel;
 bei Abstimmungen über Sachfragen die Abstimmungsvorlage sowie die Erläuterung des Bundesrates.
+Stimmabgabe
 
-2 Abstimmungsvorlage und Erläuterung können je Haushalt nur einmal zugestellt werden, es sei denn, ein
-Haushaltmitglied verlange die persönliche Zustellung durch die Gemeindeverwaltung.
+Art. 16
 
-2. Stimmrechtsausweis, Rückantwortkuvert 8
+Grundsätze
 
-§ 24
+Die Stimmberechtigten geben unter Vorbehalt von Art. 22 f. ihre
+Stimme persönlich an der Urne ihrer Wohnsitzgemeinde oder brieflich
+ab; das planmässige Sammeln von Stimmmaterial ist unzulässig.
+1
 
-1 Die Gemeinden erstellen auf Grund des Stimmregisters für die Stimmberechtigten einen Stimmrechtsausweis in der
-Form eines Kuverts, das gleichzeitig als Rückantwortkuvert für die briefliche Stimmabgabe dient; zu diesem Zweck steht
-diesen gegen Verrechnung der Kosten die kantonale Datenverarbeitungsanlage zur Verfügung.
-2 Der Stimmrechtsausweis, beziehungsweise das Rückantwortkuvert enthalten die folgenden Angaben:
+Schreibunfähige Stimmberechtigte können den Stimmzettel durch eine stimmberechtigte Person ihrer Wahl nach ihren Anweisungen ausfüllen lassen. Diese setzt ihre eigene Unterschrift zum Namenszug der
+schreibunfähigen Person auf das Stimmkuvert und bewahrt über den
+Inhalt der empfangenen Anweisungen Stillschweigen.
+2
 
-1.
+3
 
-2.
+Es sind die amtlichen Stimmkuverts zu verwenden.
 
-§ 25
+Bei den Abstimmungen üben die Stimmberechtigten ihr Stimmrecht
+mit dem vom Bund oder von der Staatskanzlei gelieferten amtlichen
+Stimmzettel aus. Ihnen sind die kantonalen Erfassungsbelege gleichgestellt, sofern die elektronische Datenverarbeitung vorgesehen ist.
+4
 
-Vorderseite
-a)
+Art. 17
 
-Name und Adresse der stimmberechtigten Person sowie Name der Gemeinde, in der die stimmberechtigte
-Person ihren Wohnsitz hat;
+Durchführung
 
-b)
+Bei der Eröffnung und während des Urnenganges müssen mindestens zwei Mitglieder des Abstimmungsbüros anwesend sein.
+1
 
-Datum der Wahl oder Abstimmung;
+Vor dem Beginn hat das Abstimmungsbüro den Verschluss der leeren Urne zu versiegeln oder zu plombieren.
+2
 
-c)
+Das Abstimmungsbüro überwacht die Abgabe der Stimmrechtsausweise und überprüft in Zweifelsfällen die Identität der Stimmenden.
+3
 
-Abstimmungszeiten;
+Art. 18
 
-d)
+Persönliche Stimmabgabe
 
-Hinweis, dass bei brieflicher Stimmabgabe die Unterschrift eigenhändig erfolgen muss;
+Die Stimmberechtigung ist durch die Abgabe des Stimmrechtsausweises nachzuweisen.
+1
 
-e)
+2
 
-Hinweis auf die Vorschriften zur persönlichen und brieflichen Stimmabgabe.
+Stimmzettel sind im Stimmkuvert in die Urne einzuwerfen.
 
-Rückseite
-a)
+Stand: 1. September 2009
 
-Auszug der Vorschriften über die briefliche Stimmabgabe (§§ 32, 33 und 34);
+5
 
-b)
+131.1
+Art. 19
 
-Adresse des Abstimmungsbüros.
-3. Stimmkuvert
-
-1 Bei allen eidgenössischen Abstimmungen sind die amtlichen Stimmkuverts zu verwenden.
-2 Diese sind mit der entsprechenden Aufschrift zu versehen und den Stimmberechtigten von den Gemeinden zur
-Verfügung zu stellen.
-
-§ 26
-
-4. Stimmzettel
-
-Bei den Abstimmungen übt der Stimmberechtigte sein Stimmrecht mit dem vom Bund oder von der Staatskanzlei 12
-gelieferten Stimmzettel aus.
-§ 27
-
-Abstimmungshandlung
-1. Eröffnung
-
-1 Die Eröffnung des Urnenganges darf nicht vor dem festgesetzten und im Amtsblatt veröffentlichten Zeitpunkt
-erfolgen.
-2 Vor dem Beginn hat das Abstimmungsbüro den Verschluss der leeren Urne zu versiegeln oder zu plombieren.
-
-§ 28
-
-2. Stimmabgabe
-
-1 Der Stimmende hat bei der Urne durch die Abgabe seines Stimmrechtsausweises seine Stimmberechtigung
-nachzuweisen.
-2 Hierauf hat er seinen Stimmzettel im unverschlossenen Stimmkuvert in die Urne zu legen.
-
-§ 29
-
-Lokales Abstimmungsbüro
-
-1 Bei der Eröffnung und während des Urnenganges müssen mindestens zwei Mitglieder des lokalen
-Abstimmungsbüros anwesend sein.
-2 Das Abstimmungsbüro überwacht die Abgabe der Stimmrechtsausweise und überprüft in Zweifelsfällen die Identität
-der Stimmenden.
-3 Es sorgt für die vorschriftsgemässe Durchführung der Abstimmung.
-
-§ 30
-
-Versiegelung der Urne
-
-1 An den Vortagen ist nach dem Ablauf der Öffnungszeit die Einwurföffnung der Urne durch das Abstimmungsbüro zu
-versiegeln oder zu plombieren und die Urne einzuschliessen.
-2 Die Siegel oder Plomben der Einwurfsöffnung sind in Anwesenheit des Abstimmungsbüros erst bei der Fortsetzung
-der Abstimmung wieder zu entfernen.
-
-§ 31
-
-Schliessung der Urne
-
-1 Die Abstimmungslokale sind zur festgesetzten Zeit zu schliessen; die im Abstimmungslokal anwesenden
-Stimmberechtigten können ihr Stimmrecht noch ausüben.
-2 Nach Schluss der Abstimmung dürfen keine Stimmkuverts mehr angenommen werden.
-
-2.
+Politische Rechte - EG
 
 Briefliche Stimmabgabe
+1. Vorgehen
 
-§ 32
+Wer brieflich abstimmen will, legt den Stimmzettel in das amtliche
+Stimmkuvert und dieses zusammen mit dem unterschriebenen Stimmrechtsausweis in das Rückantwortkuvert.
+Art. 20
 
-Grundsatz 9
+2. Zustellung
 
-1 Wer brieflich abstimmt, kann seine Stimme von einem beliebigen Ort aus absenden oder sie bei der
-Gemeindeverwaltung seines Wohnsitzes abgeben. 11
-2 Die briefliche Stimmabgabe ist ab Erhalt der Unterlagen bis zum Schluss des Urnenganges möglich.
+Wer brieflich abstimmt, kann seine Stimme mit dem Rückantwortkuvert der Post übergeben, bei der Gemeindeverwaltung abgeben, in den
+Briefkasten der Gemeindeverwaltung einwerfen oder durch eine Vertreterin oder einen Vertreter dem Abstimmungsbüro übergeben.
+1
 
-§ 33
+Die briefliche Stimmabgabe ist ab Erhalt der Unterlagen bis zum
+Schluss des Urnenganges möglich.
+2
 
-Vorgehen 8
+Art. 21
 
-Wer brieflich abstimmen will, legt den Stimm- oder Wahlzettel in das amtliche Stimmkuvert und dieses in das
-Rückantwortkuvert, klebt letzteres zu und setzt seine Unterschrift auf die Vorderseite des Rückantwortkuverts.
-§ 34
+3. Prüfung
 
-Zustellung 8
+Mindestens zwei Mitglieder des Abstimmungsbüros haben während
+des Urnenganges zu prüfen, ob die brieflichen Stimmabgaben gültig
+sind; zu diesem Zweck sind die eingegangenen Rückantwortkuverts
+ungeöffnet zu übergeben.
+1
 
-Das Rückantwortkuvert kann der Post übergeben, bei der Gemeindeverwaltung abgegeben, in den Briefkasten der
-Gemeindeverwaltung eingeworfen oder durch einen Vertreter dem Abstimmungsbüro übergeben werden.
-§ 35
+Briefliche Stimmabgaben sind gültig, wenn:
+1. die oder der Stimmende im Stimmregister eingetragen ist;
+2. die Stimme vor dem Schluss des Urnenganges beim Abstimmungsbüro eingetroffen ist;
+3. der Stimmrechtsausweis handschriftlich unterzeichnet ist.
+2
 
-... 8
+Die Stimmkuverts der als gültig anerkannten brieflichen Stimmabgaben sind unter Wahrung des Stimmgeheimnisses in die Urne zu legen.
+3
 
-Prüfung 8
+Als ungültig erklärte briefliche Stimmabgaben sind wie ungültige
+Stimmzettel zu behandeln; die Stimmzettel dürfen aber nicht aus dem
+Stimmkuvert herausgenommen werden.
+4
 
-§ 36
+Art. 22
 
-1 Mindestens zwei Mitglieder des Abstimmungsbüros haben während des Urnengangs zu prüfen, ob die brieflichen
-Stimmabgaben gültig sind; zu diesem Zweck sind die eingegangenen Rückantwortkuverts ungeöffnet zu übergeben.
-2 Briefliche Stimmabgaben sind gültig, wenn:
+Elektronische Stimmabgabe
+1. Durchführung von Versuchen
 
-1.
+Im Einvernehmen mit dem Bund und den interessierten Gemeinden
+kann der Regierungsrat örtlich, zeitlich und sachlich begrenzte Versuche zur elektronischen Stimmabgabe durchführen.
+1
 
-der Stimmende im Stimmregister eingetragen ist;
+2
 
-2. 10
-3.
+6
 
-die Stimme vor dem Schluss des Urnenganges beim Abstimmungsbüro eingetroffen ist;
+Der Regierungsrat regelt die Einzelheiten in Weisungen.
 
-das Rückantwortkuvert handschriftlich unterzeichnet ist.
+Politische Rechte - EG
 
-3 Die Stimmkuverts der als gültig anerkannten brieflichen Stimmabgaben sind unter Wahrung des Stimmgeheimnisses
-in die Urne zu legen.
-4 Als ungültig erklärte briefliche Stimmabgaben sind wie ungültige Stimmzettel zu behandeln; die Stimmzettel dürfen
-aber nicht aus dem Stimmkuvert herausgenommen werden.
+Art. 23
 
-3.
+131.1
 
-Ausserordentliches Verfahren
+2. Stimmabgabe von Auslandschweizerinnen
+und -schweizern
 
-§ 37
+Der Regierungsrat kann die elektronische Stimmabgabe von Auslandschweizerinnen und –schweizern in Zusammenarbeit mit anderen Kantonen sicherstellen.
+Art. 24
 
-Höhere Gewalt
+Verfahren in ausserordentlichen Situationen
 
-Für die Stimmabgabe in Epidemie- und Seuchegebieten sowie in sonstigen Fällen höherer Gewalt kann der
-Regierungsrat im Rahmen des Bundesrechts besondere Vorschriften erlassen.
-§ 38
+Für die Stimmabgabe in Epidemie- und Seuchegebieten sowie in sonstigen Fällen höherer Gewalt kann der Regierungsrat im Rahmen des
+Bundesrechts besondere Vorschriften erlassen.
 
-Stimmabgabe Wehrpflichtiger
-
-Im Dienst stehende Wehrpflichtige und Dienstleistende im Zivilschutz können ihr Stimmrecht über die briefliche
-Stimmabgabe ausüben.
 IV.
-§ 39
 
 ABSTIMMUNGSERGEBNISSE
-Kommunales Abstimmungsbüro
 
-1 Bei der Auszählung der Stimmen muss das kommunale Abstimmungsbüro vollzählig sein; abwesende Mitglieder sind
-durch Ersatzmitglieder zu ersetzen.
-2 Das Abstimmungsbüro trifft seine Entscheide mit Stimmenmehrheit.
-
-§ 40
+Art. 25
 
 Urnen von Nebenlokalen
 
-1 Die Urnen von Nebenlokalen sind versiegelt oder plombiert nach Schluss der Abstimmung ins Hauptlokal zu bringen.
-2 Vor der Zählung sind die Stimmkuverts der verschiedenen Urnen einer Gemeinde zu mischen.
+Die Urnen von Nebenlokalen sind nach Schluss der Abstimmung
+versiegelt ins Hauptlokal zu bringen.
+1
 
-§ 41
+Vor der Zählung sind die Stimmkuverts der verschiedenen Urnen einer Gemeinde zu mischen.
+2
+
+Art. 26
+
+Kommunales Abstimmungsbüro
+
+Das kommunale Abstimmungsbüro ermittelt das Abstimmungsergebnis
+und trifft seine Entscheide mit Stimmenmehrheit.
+Art. 27
 
 Vorgängige Feststellungen
 1. allgemein
 
 Das Abstimmungsbüro hat vor der Ermittlung des Abstimmungsergebnisses festzustellen:
-1.
-
-die Zahl der im Stimmregister eingetragenen Stimmberechtigten;
-
-2.
-
-die Zahl der abgegebenen Stimmzettel;
-
-3.
-
-die Zahl der leeren, ungültigen und gültigen Stimmzettel.
-
-§ 42
+1. die Zahl der im Stimmregister eingetragenen Stimmberechtigten;
+2. die Zahl der abgegebenen Stimmzettel;
+3. die Zahl der leeren, ungültigen und gültigen Stimmzettel.
+Art. 28
 
 2. ungültige Stimmzettel
 
-1 Stimmzettel sind ungültig, wenn sie:
+Stimmzettel sind ungültig, wenn sie:
+1. nicht amtlich sind;
+2. anders als handschriftlich ausgefüllt sind;
+3. den Willen der oder des Stimmenden nicht eindeutig erkennen
+lassen;
+1
 
-1.
+Stand: 1. September 2009
 
-nicht amtlich sind;
+7
 
-2.
-
-anders als handschriftlich ausgefüllt sind;
-
-3.
-
-den Willen des Stimmenden nicht eindeutig erkennen lassen;
-
+131.1
 4.
-
-ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen enthalten;
-
 5.
-
-nicht in einem amtlichen Stimmkuvert abgegeben werden;
-
 6.
 
-falls brieflich gestimmt wird, die Erfordernisse gemäss § 36 nicht erfüllen;
+Politische Rechte - EG
 
-7.
+ehrverletzende Äusserungen oder offensichtliche Kennzeichnungen enthalten;
+nicht in einem amtlichen Stimmkuvert abgegeben werden;
+falls brieflich gestimmt wird, die Erfordernisse gemäss Art. 21 nicht
+erfüllen.
 
-bei Wahlen den Namen verschiedener Personen enthalten.
-2 Enthält ein Stimmkuvert für ein und dieselbe Abstimmung mehrere Stimmzettel, sind alle Stimmzettel ungültig.
+Enthält ein Stimmkuvert für die gleiche Abstimmung mehrere Stimmzettel, sind sie alle ungültig. Sie zählen zusammen als eine ungültige
+Stimme.
+2
 
-3 Auf den gemäss Abs. 1 Ziff. 5 und 7 sowie Abs. 2 ungültig erklärten Stimmzetteln ist der Grund der Ungültigkeit zu
-vermerken.
+Auf den gemäss Abs. 1 Ziff. 5 und 6 sowie Abs. 2 ungültig erklärten
+Stimmzetteln ist der Grund der Ungültigkeit zu vermerken.
+3
 
-§ 43
+Art. 29
+1
 
 Stimmenmehr
 
-1 Leere und ungültige Stimmzettel fallen ausser Betracht.
-2 Bei Abstimmungen über Sachfragen ist die Vorlage angenommen, wenn die Mehrheit der in Betracht fallenden
-gültigen Stimmen auf Annahme lautet.
-3 Bei Wahlen ist der Kandidat mit den meisten Stimmen gewählt.
+Leere und ungültige Stimmzettel fallen ausser Betracht.
 
-§ 44
+Bei Abstimmungen über Sachfragen ist die Vorlage angenommen,
+wenn die Mehrheit der in Betracht fallenden gültigen Stimmen auf Annahme lautet.
+2
 
-Übermittlung des Abstimmungsergebnisses 7
+Bei Wahlen ist die Kandidatin oder der Kandidat mit den meisten
+Stimmen gewählt.
+3
 
-Das Abstimmungsergebnis der Gemeinde ist durch das kommunale Abstimmungsbüro unverzüglich mittels Fernkopierer
-der Regierungsratskanzlei mitzuteilen.
-§ 45
+Art. 30
+
+Erfassung
+
+Das Abstimmungsergebnis der Gemeinde wird im kantonalen Abstimmungsprogramm elektronisch erfasst.
+Art. 31
 
 Abstimmungsprotokoll
 
-1 Über das Ergebnis jeder Abstimmung ist ein Protokoll in dreifacher Ausfertigung zu erstellen, das von allen
-Mitgliedern des kommunalen Abstimmungsbüros unterzeichnet werden muss.
-2 Das Protokoll hat zu enthalten:
+Über das Ergebnis jeder Abstimmung ist ein Protokoll in dreifacher
+Ausfertigung zu erstellen, das von allen Mitgliedern des kommunalen
+Abstimmungsbüros unterzeichnet werden muss.
+1
 
-1.
+Das Protokoll hat zu enthalten:
+1. die Zahl der Stimmberechtigten;
+2. die Zahl der Stimmenden;
+3. die Zahl der leeren, ungültigen und gültigen Stimmzettel;
+4. die Zahl der Ja- und Neinstimmen beziehungsweise bei Initiativen
+mit Gegenentwurf die Zahl der «ohne Antwort»-Stimmen;
+5. bei Wahlen die Zahl der auf jede Kandidatin beziehungsweise jeden
+Kandidaten entfallenden Stimmen.
+2
 
-die Zahl der Stimmberechtigten;
+8
 
-2.
+Politische Rechte - EG
 
-die Zahl der Stimmenden;
+131.1
 
-3.
+Zwei Exemplare des Protokolls sind gemäss Art. 32 Abs. 2 dem kantonalen Abstimmungsbüro zu übergeben; das dritte Exemplar des Protokolls ist im Gemeindearchiv aufzubewahren.
+3
 
-die Zahl der leeren, ungültigen und gültigen Stimmzettel;
-
-4.
-
-die Zahl der Ja- und Neinstimmen beziehungsweise bei Initiativen mit Gegenentwurf die Zahl der «ohne Antwort»Stimmen;
-
-5.
-
-bei Wahlen die Zahl der auf jeden Kandidaten entfallenden Stimmen.
-
-3 Zwei Exemplare des Protokolls sind gemäss § 46 Abs. 2 der Regierungsratskanzlei zu übergeben; das dritte
-Exemplar des Protokolls ist im Gemeindearchiv aufzubewahren. 7
-
-§ 46
+Art. 32
 
 Stimmzettel
 
-1 Die eingegangenen Stimmzettel werden nach der Abfassung des Protokolls verpackt, zugeklebt und mit einer den
-Inhalt bezeichnenden Aufschrift versehen.
-2 Sie sind spätestens einen Tag nach der Abstimmung mit zwei Exemplaren des Protokolls, jedoch von diesen
-getrennt, der Regierungsratskanzlei zu übergeben. 7
-3 Die Stimmzettel sind nach der Erwahrung des Abstimmungsergebnisses durch den Bundesrat beziehungsweise den
-Nationalrat von der Regierungsratskanzlei zu vernichten. 7
+Die eingegangenen Stimmzettel werden nach der Abfassung des
+Protokolls verpackt, zugeklebt und mit einer den Inhalt bezeichnenden
+Aufschrift versehen.
+1
 
-§ 47
+Sie sind spätestens einen Tag nach der Abstimmung mit zwei Exemplaren des Protokolls, jedoch von diesen getrennt, dem kantonalen
+Abstimmungsbüro zu übergeben.
+2
 
-Zusammenstellung im Kanton 7
+Die Stimmzettel sind nach der Erwahrung des Abstimmungsergebnisses durch den Bundesrat beziehungsweise den Nationalrat vom kantonalen Abstimmungsbüro zu vernichten.
+3
+
+Art. 33
+
+Zusammenstellung im Kanton
 1. durch das kantonale Abstimmungsbüro
 
-1 Die Regierungsratskanzlei nimmt aufgrund der mittels Fernkopierer übermittelten Meldungen der kommunalen
-Abstimmungsbüros die Zusammenstellung der Ergebnisse der Gemeinden vor und errechnet das vorläufige Resultat des
-Kantons.
-2 Sie hat das vorläufige Resultat über Fernschreiber oder telefonisch der Bundeskanzlei zu melden.
-3 Nach dem Eintreffen der Abstimmungsprotokolle ist das endgültige Abstimmungsergebnis zu ermitteln und dem
-Regierungsrat zur Kenntnis zu bringen.
+Das kantonale Abstimmungsbüro nimmt aufgrund der elektronischen
+Erfassung die Zusammenstellung der Ergebnisse der Gemeinden vor
+und errechnet das vorläufige Resultat des Kantons.
+1
 
-§ 48
+Es hat das vorläufige Resultat elektronisch, per Fax oder telefonisch
+der Bundeskanzlei zu melden.
+2
+
+Nach dem Eintreffen der Abstimmungsprotokolle ist das endgültige
+Abstimmungsergebnis zu ermitteln und dem Regierungsrat zur Kenntnis
+zu bringen.
+3
+
+Art. 34
 
 2. Überprüfung der Stimmzettel
 
-1 Die verpackten Stimmzettel dürfen mit Zustimmung des Regierungsrates geöffnet werden.
-2 Öffnung und allfällige Korrektur des Ergebnisses sind in einem Protokoll in dreifacher Ausfertigung festzuhalten.
+Die verpackten Stimmzettel dürfen nur mit Zustimmung des kantonalen Abstimmungsbüros geöffnet werden.
+1
 
-§ 49
+Öffnung und allfällige Korrektur des Ergebnisses sind in einem Protokoll in dreifacher Ausfertigung festzuhalten.
+2
 
-3. Erwahrung des Abstimmungsergebnisses
+Art. 35
 
-1 Der Regierungsrat stellt auf Grund der Abstimmungsprotokolle und allfälliger Korrekturprotokolle das endgültige
-kantonale Abstimmungsergebnis fest.
-2 Das Abstimmungsergebnis ist nach Gemeinden getrennt im Amtsblatt zu veröffentlichen.
-3 Der Regierungsrat teilt das Abstimmungsergebnis der Bundeskanzlei zuhanden des Bundesrates mit unter Beilage je
-eines Exemplares aller Protokolle und des Amtsblattes.
+3. Feststellung, Veröffentlichung und Mitteilung
+
+Der Regierungsrat stellt auf Grund der Abstimmungsprotokolle und
+allfälliger Korrekturprotokolle das kantonale Abstimmungsergebnis fest.
+1
+
+Es ist nach Gemeinden getrennt im Amtsblatt unter Hinweis auf die
+Beschwerdemöglichkeit zu veröffentlichen.
+2
+
+Stand: 1. September 2009
+
+9
+
+131.1
+
+Politische Rechte - EG
+
+Der Regierungsrat teilt das Ergebnis des Urnengangs der Bundeskanzlei zuhanden des Bundesrates oder des Nationalrates mit, dies
+unter Beilage je eines Exemplars aller Protokolle und des Amtsblattes.
+3
 
 V.
 
-REFERENDUM UND VOLKSINITIATIVE
+REFERENDUM, VOLKSINITIATIVE
 
-§ 50
+Art. 36
 
 Stimmrechtsbescheinigung
 
-1 Die Stimmrechtsbescheinigung für Unterschriftenlisten für ein fakultatives Referendum oder für eine Volksinitiative
-obliegt dem Stimmregisterführer der zuständigen politischen Gemeinde.
-2 Die Bescheinigung muss in Worten oder Ziffern die Zahl der bescheinigten Unterschriften angeben; sie muss datiert
-sein und die eigenhändige Unterschrift des Stimmregisterführers aufweisen sowie dessen amtliche Eigenschaft durch
-Stempel oder Zusatz kennzeichnen.
-3 Das Stimmrecht der Unterzeichner kann für mehrere Listen gesamthaft bescheinigt werden.
+Die Stimmrechtsbescheinigung für Unterschriftenlisten für ein fakultatives Referendum oder für eine Volksinitiative obliegt der Stimmregisterführerin beziehungsweise dem Stimmregisterführer der zuständigen
+politischen Gemeinde.
+1
+
+Die Bescheinigung muss in Worten oder Ziffern die Zahl der bescheinigten Unterschriften angeben; sie muss datiert sein und die eigenhändige Unterschrift der Stimmregisterführerin beziehungsweise des
+Stimmregisterführers aufweisen sowie deren oder dessen amtliche Eigenschaft durch Stempel oder Zusatz kennzeichnen.
+2
+
+Das Stimmrecht der Unterzeichnerinnen oder Unterzeichner kann für
+mehrere Listen gesamthaft bescheinigt werden. Massgebend sind die
+Weisungen der Bundeskanzlei.
+3
 
 VI.
 
 STRAF- UND SCHLUSSBESTIMMUNGEN
 
-§ 51
+Art. 37
 
 Strafbestimmung
 
-Widerhandlungen gegen Vorschriften dieser Verordnung werden unter Vorbehalt der Bestimmungen des
-Schweizerischen Strafgesetzbuches 4 mit Busse 14 bestraft.
-§ 52
+Widerhandlungen gegen Vorschriften dieses Gesetzes werden unter
+Vorbehalt der Bestimmungen des Schweizerischen Strafgesetzbuches4
+mit Busse bestraft.
+Art. 38
 
-Rechtskraft
+Änderung bisherigen Rechts
+1. Gesetz über die Verhältniswahl des Landrates
 
-1 Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
-2 Sie tritt unter Vorbehalt der Genehmigung durch den Bundesrat gemäss Art. 46 des Organisationsgesetzes 5 in
-Kraft und ist in die Gesetzessammlung aufzunehmen.
-3 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Einführungsverordnung
-vom 15. April 1967 zur Bundesgesetzgebung über die eidgenössischen Wahlen und Abstimmungen.
+Das Gesetz vom 26. April 1981 über die Verhältniswahl des Landrates5
+wird wie folgt geändert: ...
+Art. 39
 
-Endnoten
+2. Proporzverordnung
+
+Die Vollziehungsverordnung vom 13. November 1981 zum Gesetz über
+die Verhältniswahl des Landrates (Proporzverordnung)9 wird wie folgt
+geändert: ...
+10
+
+Politische Rechte - EG
+
+Art. 40
+
+131.1
+
+3. Wahl- und Abstimmungsgesetz
+
+Das Gesetz vom 26. März 1997 über die politischen Rechte im Kanton
+(Wahl- und Abstimmungsgesetz)6 wird wie folgt geändert: ...
+Art. 41
+
+4. Gemeindegesetz
+
+Das Gesetz vom 28. April 1974 über Organisation und Verwaltung der
+Gemeinden (Gemeindegesetz)8 wird wie folgt geändert: ...
+Art. 42
+
+Aufhebung bisherigen Rechts
+
+Die Einführungsverordnung vom 17. Dezember 1979 zur Bundesgesetzgebung über die politischen Rechte11 wird aufgehoben.
+Art. 43
 1
 
-A 1979, 1333, 1980, 38; vom Bundesrat genehmigt am 9. April 1980
+Inkrafttreten
 
+Dieses Gesetz untersteht dem fakultativen Referendum.
+
+Es bedarf gemäss Art. 91 Abs. 2 des Bundesgesetzes über die politischen Rechte2 und Art. 8 Abs. 3 des Bundesgesetzes über die politischen Rechte der Auslandschweizer3 der Genehmigung des Bundes.
 2
-
-SR 161.1
 
 3
 
-SR 101 (heute Art. 136 BV)
+Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest.
 
+____________________
+1
+
+A 2009, 919, 1524; vom Bund genehmigt am 5. August 2009; Datum des Inkrafttretens:
+1. September 2009
+2
+SR 161.1
+3
+SR 161.5
 4
-
 SR 311.0
-
 5
-
-NG 151.1 (heute aufgehoben)
-
+NG 132.1
 6
-
-Fassung gemäss Landratsbeschluss vom 13. November 1981, A 1981, 1208; 1982, 58; vom Bund genehmigt am 18.
-Dezember 1996
-
+NG 132.2
 7
-
-Fassung gemäss Landratsbeschluss vom 9. Dezember 1992, A 1992, 2001; 1993, 322; vom Bund genehmigt am 18.
-Dezember 1996
-
+NG 131.1
 8
-
-Fassung gemäss Landratsbeschluss vom 19. April 1994, A 1994, 997, 1552; vom Bundesrat genehmigt am 16. Januar
-1995
-
+NG 171.1
 9
-
-Fassung gemäss Landratsbeschluss vom 23. November 1994, A 1994, 2411; 1995, 194; vom Bundesrat genehmigt am
-16. Januar 1995
-
+NG 132.11
 10
+A 1979, 1333; 1980, 38
 
-Fassung gemäss Landratsbeschluss vom 22. März 1995, A 1995, 625, 1010; vom Bundesrat genehmigt am 11. April
-1995
+Stand: 1. September 2009
 
 11
-
-Fassung gemäss Landratsbeschluss vom 4. Juni 1997, A 1997, 852 (A Nr. 24), 1318; vom Bund genehmigt am 26.
-August 1997
-
-12
-
-Der Begriff «Standeskanzlei» ist durch den Begriff «Staatskanzlei» ersetzt; Fassung gemäss Landratsbeschluss
-vom 4. Februar 1998, A 1998, 216, 699
-
-13
-
-Fassung gemäss Landratsbeschluss vom 12. Juni 2002, A 2002, 978, 1311; vom Bund genehmigt am 2. September
-2002
-
-14
-
-Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
-
-15
-
-Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
