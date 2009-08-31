@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "416.100"
 title: "Reglement zur Berechnung der Stipendien und Ausbildungsdarlehen"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/94693/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/94695/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18769"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Reglement
 zur Berechnung der Stipendien
 und Ausbildungsdarlehen
 vom 16. Juni 2000
-
+______________________________________________________________
 Der Staatsrat des Kantons Wallis
 eingesehen die Bestimmungen der Artikel 62 bis 65 des Gesetzes über das
 öffentliche Unterrichtswesen vom 4. Juli 1962;
@@ -25,7 +25,7 @@ von Stipendien und Ausbildungsdarlehen vom 14. Mai 1986;
 auf Antrag des Departements für Erziehung, Kultur und Sport,
 beschliesst:
 
-1. Abschnitt: Berechnung der Beiträge
+1. Abs chnitt: Berechnung der Beiträge
 Art. 12
 Höchstansätze
 Die Höchstansätze, die als Stipendien und Ausbildungsdarlehen gewährt werden, sind folgende:
@@ -201,8 +201,7 @@ Ausbildungsdarlehen gelangen.
 Art. 10
 Berufsbegleitende Weiterbildung
 1
-Wer Weiterbildungs- oder Umschulungskurse berufsbegleitend besucht
-(Abendkurse, Kurse für Meisterprüfung usw.), kann in Form eines Ausbildungsdarlehens in den Genuss einer finanziellen Hilfe des Staates gelangen.
+Wer Weiterbildungs- oder Umschulungskurse berufsbegleitend besucht (Abendkurse, Kurse für Meisterprüfung usw.), kann in Form eines Ausbildungsdarlehens in den Genuss einer finanziellen Hilfe des Staates gelangen.
 2
 Der besuchte Kurs muss zum Erlangen eines vom Departement für Erziehung, Kultur und Sport anerkannten Zeugnisses oder Diploms führen. Die
 Hilfe entspricht den dem Gesuchsteller entstandenen Auslagen für Taxen oder
@@ -316,49 +315,39 @@ So beschlossen im Staatsrat zu Sitten, den 16. Juni 2000.
 Der Präsident des Staatsrates: Jean-René Fournier
 Der Staatskanzler: Henri v. Roten
 Titel und Änderungen
-
-Publikation
-
 R zur Berechnung der Stipendien und Ausbil dungsdarlehen vom 16. Juni 2000
 1
 Änderung vom 28. Mai 2003: n.W.: Art. 4, 6, 12
 2
 Änderung vom 8. Juni 2005: n.W.: Art. 1, 3
+3
+Änderung vom 6. Mai 2009: n.W.: Anhang
 a.: aufgehoben; n.: neu; n. W.: neuer Wortlaut
+
+Publikation
 
 In Kraft
 9.2000
 
 GS/VS 2000, 209
 GS/VS 2003, 215
-Abl. Nr. 25/2005
+GS/VS 2005, 236
+Abl. Nr. 27/2009
 
 9.2003
 9.2005
-
-Anhang
-Tabelle für die Berechnung des Elternbeitrages
-Massgebendes Einkommen in Franken
-21 000.–
-25 000.–
-30 000.–
-35 000.–
-
-Beitrag der Eltern in Franken
-Für Stipendien
-für Darlehen
-278.–
-1 533.–
-3 280.–
-5 100.–
-
-152.–
-843.–
-1 804.–
-2 805.–
+9.2009
 
 416.100
--740 000.–
+-7-
+
+Anhang 3
+Tabelle für die Berechnung des Elternbeitrages
+Massgebendes Einkommen in Franken
+26 000.–
+30 000.–
+35 000.–
+40 000.–
 45 000.–
 50 000.–
 55 000.–
@@ -372,8 +361,16 @@ für Darlehen
 95 000.–
 100 000.–
 105 000.–
-110 000.– und mehr
+110 000.–
+115 000.– und mehr
 
+Beitrag der Eltern in Franken
+Für Stipendien
+für Darlehen
+278.–
+1 533.–
+3 280.–
+5 100.–
 6 982.–
 9 110.–
 12 202.–
@@ -382,14 +379,18 @@ für Darlehen
 22 313.–
 25 596.–
 28 899.–
-32 534.–
-36 169.–
-39 808.–
-43 448.–
-47 088.–
-50 888.–
+32 899.–
+37 149.–
+41 649.–
+46 149.–
+50 649.–
+55 149.–
 50 %
 
+152.–
+843.–
+1 804.–
+2 805.–
 3 840.–
 5 010.–
 6 711.–
@@ -398,10 +399,10 @@ für Darlehen
 12 272.–
 14 077.–
 15 894.–
-17 893.–
-19 892.–
-21 894.–
-23 896.–
-25 898.–
-27 988.–
+18 094.–
+20 431.–
+22 906.–
+25 381.–
+27 856.–
+30 331.–
 27,5 %
