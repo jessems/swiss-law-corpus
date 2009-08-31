@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "722.11"
 title: "Loi sur la construction et l'entretien des routes"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/49711/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/49714/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9394"
 format: "pdf"
 ---
@@ -2183,9 +2183,9 @@ substitution seront mis à la charge du contrevenant.
 2
 
 Les mesures relatives à l'exécution de décisions prises par les autorités
-compétentes peuvent faire l'objet d'un recours au Gouvernement.
-Lorsque le recours est rejeté, la décision fera mention d'un nouveau délai
-pour l'exécution des travaux.
+compétentes peuvent faire l'objet d'un recours conformément au Code de
+procédure administrative5). Lorsque le recours est rejeté, la décision fait
+mention d'un nouveau délai pour l'exécution des travaux.21)
 3
 
 Les travaux qui n'ont pas été exécutés dans le délai imparti ou selon les
@@ -2194,7 +2194,8 @@ contrevenants dès que la décision sera devenue exécutoire. L'autorité
 ordonnant les travaux doit veiller à ce que ceux-ci soient effectués de
 façon rationnelle, aux prix usuels. Les contestations concernant
 l'exécution par substitution sont tranchées par le Département, sous
-réserve de recours au Gouvernement.
+réserve de recours conformément au Code de procédure
+administrative5).21)
 
 38
 
@@ -2356,9 +2357,16 @@ péréquation financière (RSJU 651), en vigueur depuis le 1er janvier 2005
 19)
 Nouvelle teneur selon le ch. XVll de la loi du 22 novembre 2006 modifiant les actes
 législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
-20
+20)
 Nouvelle teneur selon le ch. l de la loi du 26 septembre 2007, en vigueur depuis le
 1er janvier 2008
+21)
+Nouvelle teneur selon le ch. VIl de la modification du 27 mai 2009 du Code de
+procédure administrative, en vigueur depuis le 1er septembre 2009
 2)
 
 41
+
+722.11
+
+42
