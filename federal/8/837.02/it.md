@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI)"
 short: "OADI"
 lang: "it"
-version: "2009-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20090401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20090401-it-pdf-a.pdf"
+version: "2009-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20090901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20090901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ la disoccupazione e l’indennità per insolvenza
 837.02
 
 (Ordinanza sull’assicurazione contro la disoccupazione, OADI1)
-del 31 agosto 1983 (Stato 1° aprile 2009)
+del 31 agosto 1983 (Stato 1° settembre 2009)
 
 II Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
@@ -5056,8 +5056,8 @@ OADI
 Allegato357
 (art. 41c cpv. 9)
 
-Aumento del numero massimo di indennità giornaliere
-nei Cantoni colpiti da una disoccupazione elevata
+Aumento del numero di indennità giornaliere nei Cantoni colpiti
+da una disoccupazione elevata
 Regione
 
 Classe d’età
@@ -5066,41 +5066,21 @@ Aumento
 
 Durata di validità
 
-Cantone di Ginevra
+Cantone di
+Neuchâtel, regioni
+MS 103 e MS 104
 
-50 anni e oltre
-
-120
-
-1° gennaio 2007–
-31 marzo 2007
-
-Cantone di Neuchâtel,
-regione MS 103
-
-50 anni e oltre
+30 anni e oltre
 
 120
 
-1° luglio 2006 –
-30 settembre 2006
-
-Cantone di Vaud,
-Regione MS 084
-
-50 anni e oltre
-
-120
-
-1° ottobre 2006–
-31 marzo 2007
+1° settembre 2009–
+28 febbraio 2010
 
 357
 
-Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Abrogato dal n. I dell’O del
-15 nov. 2000 (RU 2000 3097). Nuovo testo giusta il n. II dell’O del 16 giu. 2006
-(RU 2006 2489). Aggiornato dai n. I dell’O del 13 set. 2006 (RU 2006 3945) e
-dell’8 dic. 2006 (RU 2006 5373).
+Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Nuovo testo giusta il n. I
+dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4237).
 
 75
 
