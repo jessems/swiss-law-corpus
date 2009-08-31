@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/127227/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/127231/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -214,7 +214,7 @@ die Kommission zur Pflege der Orts- und Landschaftsbilder (OLK), [Fassung vom 18
 
 e
 
-die Kantonale Planungskommission (PLK),
+... [Aufgehoben am 24. 6. 2009]
 
 f
 
@@ -444,8 +444,7 @@ erfüllt die Aufgaben der Oberaufsicht des Kantons über die Raumplanung. [Entsp
 
 g
 
-führt die Sekretariate der Kantonalen Planungskommission und der Kommission zur Pflege der Orts- und Landschaftsbilder;
-[Fassung vom 25. 5. 2005]
+führt das Sekretariat der Kommission zur Pflege der Orts- und Landschaftsbilder; [Fassung vom 24. 6. 2009]
 
 h
 
@@ -454,8 +453,13 @@ und h]
 
 i
 
-besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel. [Die
+besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel; [Die
 Buchstaben h und i entsprechen den bisherigen Buchstaben g und h]
+
+k
+
+bereitet den Antrag an den Regierungsrat betreffend die prioritären Verfahren nach Artikel 2a des Koordinationsgesetzes
+vom 21. März 1994 (KoG [BSG 724.1]) vor. [Eingefügt am 24. 6. 2009]
 
 Art. 13
 Kantonales Jugendamt (KJA)
@@ -534,6 +538,7 @@ Art. 14
 Rechtsamt (RA JGK)
 1. Allgemein
 Das Rechtsamt
+
 a
 
 instruiert die Beschwerdeverfahren zuhanden des Regierungsrates und der Direktion;
@@ -706,3 +711,5 @@ Datenschutzverordnung, BAG 08–119 (Art. 17), in Kraft am 1. 1. 2009
 BAG 08–122, in Kraft am 1. 1. 2009
 8.4.2009 V
 BAG 09–47, in Kraft am 1. 7. 2009
+24.6.2009 V
+Bauverordnung, BAG 09–71 (II.), in Kraft am 1. 9. 2009
