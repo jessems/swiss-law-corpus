@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "874.1"
 title: "Décret concernant le fonds des dommages causés par les éléments"
 lang: "fr"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/49017/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/49022/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9252"
 format: "pdf"
 ---
@@ -60,12 +60,13 @@ c) par d'autres moyens financiers éventuels
 
 874.1
 
-3. Placement
+Gestion du fonds
 
-Art. 4 Le fonds est placé à la Banque cantonale du Jura qui sert les
-intérêts sur la base des taux en vigueur pour ce genre de placements.
+Art. 45) 1 Le fonds est un financement spécial au sens de la loi sur les
+finances cantonales6).
+2 Il est géré par l'Office de l'environnement.
+
 SECTION 2 : Subsides ordinaires
-
 1. Evénements
 naturels entrant
 en ligne de
@@ -121,12 +122,12 @@ c) des dommages qui sont dus à la nature défavorable du terrain, à une
 installation défectueuse ou à un entretien insuffisant de l'ouvrage
 endommagé;
 d) des dommages qui sont la conséquence directe ou indirecte de
-fouilles, de constructions ou d'autres interventions sur le bien-fonds
-atteint ou en dehors de celui-ci;
 
 2
 
 874.1
+fouilles, de constructions ou d'autres interventions sur le bien-fonds
+atteint ou en dehors de celui-ci;
 e) la dépréciation générale d'un bien-fonds et les pertes de salaire ou de
 gain en rapport avec un phénomène naturel.
 4. Restrictions
@@ -135,9 +136,8 @@ Art. 8 1 Pour les dommages causés aux cultures et aux arbres fruitiers
 en raison de la pression exercée par le poids de la neige, des subsides
 ne seront versés que si ces dommages sont survenus pendant la période
 de végétation.
-2
+2 Les dommages en forêt causés par les bourrasques ou les ouragans, la
 
-Les dommages en forêt causés par les bourrasques ou les ouragans, la
 foudre et la pression exercée par le poids de la neige, dommages qui
 n'ont touché que des arbres isolés, n'entrent pas en ligne de compte.
 3
@@ -166,9 +166,8 @@ d'entretenir des pâturages, des chemins agricoles, forestiers ou
 d'alpage, des adductions d'eau, des corrections de torrents ou de
 rivières ou des améliorations foncières. L'article 11 demeure réservé.
 
-2
+2 Sont réputées corporations et fondations privées d'utilité publique celles
 
-Sont réputées corporations et fondations privées d'utilité publique celles
 qui, en vertu de leurs statuts, poursuivent un but d'utilité publique,
 refusent expressément à leurs membres toute participation au gain et ne
 procurent à ces derniers aucun autre avantage.
@@ -191,15 +190,13 @@ subsides
 
 Art. 12 1 Le Gouvernement fixe par voie d'ordonnance le mode de calcul
 des subsides ordinaires à prélever sur le fonds.
-2
+2 L'ordonnance tient compte à cet effet des recettes et de l'état du fonds,
 
-L'ordonnance tient compte à cet effet des recettes et de l'état du fonds,
 de la situation financière des sinistrés, ainsi que des prestations que ces
 derniers obtiennent du Fonds suisse de secours ou d'ailleurs, lors de
 dommages non assurables causés par les éléments.
-3
+3 Elle fixe notamment la limite de revenu et de fortune au-delà de laquelle
 
-Elle fixe notamment la limite de revenu et de fortune au-delà de laquelle
 le sinistré n'a pas droit au subside.
 7. Procédure
 a) Communication du
@@ -227,9 +224,8 @@ Art. 14 1 Si un subside n'est pas manifestement exclu en vertu des
 articles 5 à 11 du présent décret, le conseil communal fait constater et
 estimer sans délai le dommage annoncé par les experts désignés par lui
 (estimateurs communaux).
-2
+2 Les instructions et barèmes publiés par le Fonds suisse de secours
 
-Les instructions et barèmes publiés par le Fonds suisse de secours
 servent de règle pour l'estimation, sauf disposition dérogatoire du
 Gouvernement.
 3
@@ -237,9 +233,9 @@ Gouvernement.
 Les estimateurs communaux donnent aux sinistrés les instructions
 voulues quant aux travaux de déblaiement, de remise en état ou de
 sécurité commandés par les circonstances ou qu'on peut exiger d'eux.
-4
+4 Les
 
-Les constatations et estimations officielles, ainsi que les instructions
+constatations et estimations officielles, ainsi que les instructions
 données aux sinistrés, sont consignées par les estimateurs communaux,
 pour chaque cas de sinistre, dans un procès-verbal d'estimation.
 
@@ -253,9 +249,8 @@ Art. 15 1 Les avis de dommages et les procès-verbaux d'estimation sont
 établis en double exemplaire et transmis par le conseil communal, avec
 un bref rapport, au Département, dans les trois mois à compter de l'avis
 du dommage.
-2
+2 Le Département fait au besoin vérifier les constatations et estimations
 
-Le Département fait au besoin vérifier les constatations et estimations
 des organes communaux par des experts nommés par le Gouvernement,
 puis il transmet un exemplaire de l'avis de dommage et des procèsverbaux d'estimation à l'administration du Fonds suisse de secours.
 3
@@ -278,23 +273,19 @@ paiement
 
 Art. 17 1 Les décisions du Département sont notifiées au conseil
 communal à l'intention des sinistrés.
-2
+2 Les subsides alloués sont versés globalement à la caisse communale à
 
-Les subsides alloués sont versés globalement à la caisse communale à
 l'intention des sinistrés.
-3
+3 Le conseil communal ne peut faire verser le subside au sinistré qu'au
 
-Le conseil communal ne peut faire verser le subside au sinistré qu'au
 moment où les travaux ordonnés de déblaiement, de remise en état ou
 de sécurité ont été effectués ou si la garantie est donnée qu'ils le seront.
-4
+4 Il veille au besoin à ce que le subside soit affecté au paiement des frais
 
-Il veille au besoin à ce que le subside soit affecté au paiement des frais
 occasionnés par ces travaux. Les experts cantonaux se rendent compte
 de l'exécution des travaux en procédant à des sondages.
-5
+5 La compensation des subsides par des créances que la commune a à
 
-La compensation des subsides par des créances que la commune a à
 l'égard des sinistrés n'est pas admise.
 SECTION 3 : Subsides extraordinaires
 1. Subsides en
@@ -314,23 +305,19 @@ communal, au Département.
 
 Le Département fait préaviser la requête par l'expert cantonal
 compétent à raison du lieu (art. 15, al. 2).
-3
+3 Le Département se prononce d'après sa libre appréciation sur l'octroi et
 
-Le Département se prononce d'après sa libre appréciation sur l'octroi et
 le montant d'un subside.
-4
+4 Si le Département considère comme nécessaire une subvention dont
 
-Si le Département considère comme nécessaire une subvention dont
 l'octroi entraînerait une diminution du capital du fonds supérieure à
 100 000 francs, sa décision doit être soumise à l'approbation du
 Gouvernement.
-5
+5 L'article 17 est applicable par analogie.
 
 2. Participation
 aux campagnes
 de secours
-
-L'article 17 est applicable par analogie.
 
 Art. 19 Les subsides au sens de l'article 2, lettre b, sont alloués par le
 Gouvernement sur proposition du Département.
@@ -356,10 +343,8 @@ déblaiement, de remise en état ou de sécurité.
 décisions
 
 Art. 22 1 Les décisions du Département sont susceptibles de recours
-conformément aux dispositions du Code de procédure administrative3).
-2
-
-Les décisions du Gouvernement sont définitives.
+conformément aux dispositions du Code de procédure administrative 3).
+2 Les décisions du Gouvernement sont définitives.
 
 4. Restitution des
 subsides
@@ -370,9 +355,7 @@ Art. 23 Les subsides indûment touchés doivent être restitués.
 
 Art. 24 1 Les communes supportent les frais des mesures qui leur
 incombent en vertu des articles 13, 14, 15, alinéa 1 et 17, alinéas 3 et 4.
-2
-
-Les autres frais sont à la charge du fonds.
+2 Les autres frais sont à la charge du fonds.
 
 6
 
@@ -396,11 +379,21 @@ Le secrétaire général : Joseph Boinay
 2)
 3)
 4)
+5)
+
+6)
 
 Décret du 7 novembre 1974 concernant le fonds des dommages causés par les
 éléments (RSB 874.1)
 RSJU 752.41
 RSJU 175.1
 1er janvier 1979
+Nouvelle teneur selon l'art. 20b, al. 3, de la loi sur la Banque cantonale du Jura, en
+vigueur depuis le 1er septembre 2009
+RSJU 611
 
 7
+
+874.1
+
+8
