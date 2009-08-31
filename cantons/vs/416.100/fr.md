@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "416.100"
 title: "Reglement zur Berechnung der Stipendien und Ausbildungsdarlehen"
 lang: "fr"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/94693/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/94695/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18769"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Règlement
 pour le calcul des bourses et des prêts d’honneur
 du 16 juin 2000
-
+______________________________________________________________
 Le Conseil d’Etat du canton du Valais
 vu les dispositions des articles 62 à 65 de la loi sur l'instruction publique du 4
 juillet 1962;
@@ -309,24 +309,27 @@ d’honneur du 16 juin 2000
 modification du 28 mai 2003: n.t.: art. 4, 6, 12
 2
 modification du 8 juin 2005: n.t.: art. 1, 3
+3
+modification du 6 mai 2009 : n.t.: annexe
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 RO/VS 2000, 210
 RO/VS 2003, 206
-BO No 25/2005
+RO/VS 2005, 230
+BO No 27/2009
 
 Entrée en
 vigueur
 9.2000
 9.2003
 9.2005
+9.2009
 
-Annexe
-Tableau de la contribu tion des parents
+Annexe3
+Tableau de la contribution des parents
 Revenu déterminant en francs
 
-21 000.–
-25 000.–
+26 000.–
 30 000.–
 35 000.–
 40 000.–
@@ -343,7 +346,8 @@ Revenu déterminant en francs
 95 000.–
 100 000.–
 105 000.–
-110 000.– et plus
+110 000.–
+115 000.– et plus
 
 Contribution des parents en francs
 barème "bourse"
@@ -362,12 +366,12 @@ barème "prêt"
 22 313.–
 25 596.–
 28 899.–
-32 534.–
-36 169.–
-39 808.–
-43 448.–
-47 088.–
-50 888.–
+32 899.–
+37 149.–
+41 649.–
+46 149.–
+50 649.–
+55 149.–
 50 %
 
 152.–
@@ -382,10 +386,10 @@ barème "prêt"
 12 272.–
 14 077.–
 15 894.–
-17 893.–
-19 892.–
-21 894.–
-23 896.–
-25 898.–
-27 988.–
+18 094.–
+20 431.–
+22 906.–
+25 381.–
+27 856.–
+30 331.–
 27,5 %
