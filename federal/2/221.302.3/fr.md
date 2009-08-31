@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Ordonnance du 22 août 2007 sur l'agrément et la surveillance des réviseurs (Ordonnance sur la surveillance de la révision, OSRev)"
 short: "OSRev"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20090101-fr-pdf-a.pdf"
+version: "2009-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20090901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20090901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’agrément et la surveillance des réviseurs
 221.302.3
 
 (Ordonnance sur la surveillance de la révision, OSRev)
-du 22 août 2007 (Etat le 1er janvier 2009)
+du 22 août 2007 (Etat le 1er septembre 2009)
 
 Le Conseil fédéral,
 vu les art. 10, al. 2, 15, al. 2, 21, al. 3, 33, al. 2, 39, al. 1, let. d, et 41 de la loi
@@ -161,10 +161,10 @@ b.
 l’adéquation et l’efficacité des principes et des mesures d’assurance-qualité
 font l’objet d’une supervision.
 
-2 Les entreprises de révision dans lesquelles seulement une personne fournit des
+2 Les entreprises de révision dans lesquelles seulement une personne dispose de
+l’agrément nécessaire doivent soumettre leur activité de révision à un système
+d’évaluation régulière menée par des professionnels de même rang.4
 
-prestations en matière de révision doivent soumettre leur activité de révision à un
-système d’évaluation régulière menée par des professionnels de même rang.
 Art. 10
 
 Reconnaissance des autorités de surveillance étrangères
@@ -213,6 +213,10 @@ sociétés ouvertes au public.
 
 l’Etat qui n’enregistrent aucun honoraire de révision provenant de sociétés ouvertes
 au public.
+4
+
+Nouvelle teneur selon le ch. I de l'O du 19 août 2009, en vigueur depuis le 1er sept. 2009
+(RO 2009 3965).
 
 3
 
@@ -285,7 +289,7 @@ Section 2
 
 Registre des réviseurs
 
-Art. 164
+Art. 165
 Art. 17
 
 Exigences relatives au registre
@@ -312,7 +316,7 @@ Personnes physiques
 
 L’inscription d’une personne physique agréée comprend les indications suivantes:
 
-4
+5
 
 a.
 
@@ -341,7 +345,8 @@ le cas échéant, la mention du caractère provisoire de l’agrément;
 g.
 
 le cas échéant, la raison de commerce ou le nom inscrit au registre du commerce, l’adresse et le numéro d’identification de l’entreprise de révision dont
-la personne est le chef, à laquelle elle participe, par laquelle elle est employée ou à laquelle elle est liée de manière similaire;
+la personne est le chef, à laquelle elle participe, par laquelle elle est
+employée ou à laquelle elle est liée de manière similaire;
 
 h.
 
@@ -428,10 +433,10 @@ a.
 pour une personne physique, le nom et le prénom et, pour une entreprise, la
 raison de commerce ou le nom, tels qu’ils sont inscrits au registre du commerce;
 
-b.5 le numéro d’enregistrement personnel de la personne ou le numéro
+b.6 le numéro d’enregistrement personnel de la personne ou le numéro
 d’identification de l’entreprise;
 
-5
+6
 
 6
 
@@ -442,8 +447,8 @@ Ordonnance sur la surveillance de la révision
 
 221.302.3
 
-c.6 la nature et la base juridique de l’agrément; et
-d.7 la date de l’agrément.
+c.7 la nature et la base juridique de l’agrément; et
+d.8 la date de l’agrément.
 4 Les autorités de surveillance instituées en vertu de lois spéciales et l’autorité de
 
 surveillance se communiquent mutuellement tout retrait d’agrément pour une durée
@@ -504,8 +509,8 @@ des données
 de pièces doivent remplir les exigences suivantes:
 a.
 
-6
 7
+8
 
 l’existence et la qualité des données saisies doivent être garanties à long
 terme;
@@ -729,11 +734,11 @@ Principe
 1 L’autorité de surveillance perçoit des émoluments pour ses décisions, ses contrôles
 
 et ses prestations.
-2 L’ordonnance générale du 8 septembre 2004 sur les émoluments8 est applicable
+2 L’ordonnance générale du 8 septembre 2004 sur les émoluments9 est applicable
 
 sauf disposition particulière de la présente ordonnance.
 
-8
+9
 
 10
 
@@ -937,16 +942,15 @@ suisse.
 13
 
 221.302.3
-Art. 49
+Art. 4910
 
 Dispositions complémentaires et d’exécution du CO
 
 Système d’assurance-qualité
 
-Les entreprises de révision dans lesquelles seule une personne fournit des prestations
-en matière de révision doivent s’affilier, d’ici au 31 août 2010, à un système
-d’évaluation régulière de leurs activités de révision par des professionnels de même
-rang (art. 9, al. 2).
+Les entreprises de révision dans lesquelles seulement une personne dispose de
+l’agrément nécessaire doivent s’affilier, d’ici au 31 août 2013, à un système d’évaluation régulière de leur activité de révision par des professionnels de même rang
+(art. 9, al. 2).
 Art. 50
 
 Agrément de personnes physique selon l’ancien droit
@@ -957,7 +961,7 @@ en tant qu’experts-réviseurs ou en tant que réviseurs si elles prouvent:
 a.
 
 qu’elles avaient accompli, au 1er juillet 1992, l’une des formations requises
-par l’art. 1, al. 1, de l’ordonnance du 15 juin 1992 sur les qualifications professionnelles des réviseurs particulièrement qualifiés9 et qu’elles avaient
+par l’art. 1, al. 1, de l’ordonnance du 15 juin 1992 sur les qualifications professionnelles des réviseurs particulièrement qualifiés11 et qu’elles avaient
 l’expérience pratique requise par cette disposition;
 
 b.
@@ -974,7 +978,7 @@ Devoir de rotation
 
 Le délai de sept ans fixé pour la rotation des personnes qui dirigent la révision
 (art. 730a, al. 2, CO) commence à courir dès l’entrée en vigueur de la modification
-du code des obligations du 16 décembre 200510. Une fois cette dernière entrée en
+du code des obligations du 16 décembre 200512. Une fois cette dernière entrée en
 vigueur, la personne qui dirige la révision ne peut réviser plus que sept exercices
 comptables.
 Art. 52
@@ -989,11 +993,14 @@ l’art. 8, LSR.
 3 L’art. 21 entre en vigueur le 1er septembre 2009.
 4 Les ch. II/7, II/8 et II/9 de l’annexe entrent en vigueur le 1er janvier 2008.
 
-9
 10
+11
+12
 
 14
 
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er sept. 2009
+(RO 2009 3965).
 [RO 1992 1210]
 RO 2007 4791
 
@@ -1006,30 +1013,30 @@ Annexe
 Abrogation et modification du droit en vigueur
 I
 L’ordonnance du 15 juin 1992 sur les qualifications professionnelles des réviseurs
-particulièrement qualifiés11 est abrogée.
+particulièrement qualifiés13 est abrogée.
 II
 Sont modifiés comme suit:
 
 1. Ordonnance du 25 novembre 1998
-sur l’organisation du gouvernement et de l’administration12
+sur l’organisation du gouvernement et de l’administration14
 Annexe
 …
 
 2. Ordonnance du 17 novembre 1999
-sur l’organisation du Département fédéral de justice et police13
+sur l’organisation du Département fédéral de justice et police15
 Titre précédant l’art. 29a
 …
 Art. 29a
 …
 
 3. Ordonnance du 24 août 2005
-concernant l’organe de révision des fondations14
+concernant l’organe de révision des fondations16
 Art. 1, al. 1 et 2
 …
-11
-12
 13
 14
+15
+16
 
 [RO 1992 1210]
 RS 172.010.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
@@ -1047,31 +1054,31 @@ Dispositions complémentaires et d’exécution du CO
 Art. 2
 Abrogé
 
-4. Ordonnance sur la communication du 10 novembre 200415
+4. Ordonnance sur la communication du 10 novembre 200417
 Art. 3, ch. 25bis
 …
 Annexe, ch. 21bis
 …
 
-5. Règlement du 1er juin 1948 de la Fondation Gottfried Keller16
+5. Règlement du 1er juin 1948 de la Fondation Gottfried Keller18
 Art. 26a, al. 1
 …
 
-6. Ordonnance du 20 novembre 1956 sur la navigation maritime17
+6. Ordonnance du 20 novembre 1956 sur la navigation maritime19
 Art. 5f
 …
 
 7. Ordonnance du 18 avril 1984
-sur la prévoyance professionnelle vieillesse, survivants et invalidité18
+sur la prévoyance professionnelle vieillesse, survivants et invalidité20
 Art. 33
 …
 Art. 36, al. 3
 …
 
-15
-16
 17
 18
+19
+20
 
 16
 
@@ -1086,7 +1093,7 @@ Ordonnance sur la surveillance de la révision
 
 221.302.3
 
-8. Ordonnance du 27 juin 1995 sur l’assurance-maladie19
+8. Ordonnance du 27 juin 1995 sur l’assurance-maladie21
 Art. 86
 …
 Art. 87, al. 1
@@ -1096,23 +1103,23 @@ Art. 88, al. 1 et 2
 Disposition transitoire relative à la modification du 22 août 2007
 …
 
-9. Ordonnance du 24 septembre 2004 sur les maisons de jeu20
+9. Ordonnance du 24 septembre 2004 sur les maisons de jeu22
 Art. 75, al. 1, 1bis et 1ter
 …
 
-10. Ordonnance du 22 novembre 2006 sur les placements collectifs21
+10. Ordonnance du 22 novembre 2006 sur les placements collectifs23
 Art. 136
 …
 
 11. Ordonnance du 9 novembre 2005
-sur la surveillance des entreprises d’assurance privées22
+sur la surveillance des entreprises d’assurance privées24
 Art. 14, al. 2
 …
 
-19
-20
 21
 22
+23
+24
 
 RS 832.102. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
