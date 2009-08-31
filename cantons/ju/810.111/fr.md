@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "810.111"
 title: "Arrêté d'approbation du plan hospitalier"
 lang: "fr"
-version: "2005-11-23"
-source: "https://www.lexfind.ch/tolv/45361/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/45362/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8457"
 format: "pdf"
 ---
@@ -56,11 +56,47 @@ AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Alain Schweingruber
 Le vice-chancelier : Jean-Claude Montavon
+
+2
+
+810.111
+
+Arrêté
+portant modification du plan hospitalier
+du 18 février 2009
+
+Le Parlement de la République et Canton du Jura,
+vu l'article 26 de la Constitution cantonale1),
+vu l'article 34 de la loi sanitaire du 14 décembre 19902),
+vu l'article 11 de la loi du 22 juin 1994 sur les hôpitaux3),
+vu le message du Gouvernement au Parlement du 18 novembre 2008
+concernant une modification du plan hospitalier,
+arrête :
+
+Article premier Sont approuvées les modifications suivantes du plan
+hospitalier du 26 juin 2002 :
+…6)
+Art. 2 Le Gouvernement fixe l'entrée en vigueur7) du présent arrêté.
+Delémont, le 18 février 2009
+
+AU NOM DU PARLEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Vincent Wermeille
+Le secrétaire : Jean-Claude Montavon
+
+3
+
+810.111
+
 1)
 2)
 3)
 4)
 5)
+
+6)
+
+7)
 
 RSJU 101
 RSJU 810.01
@@ -68,5 +104,8 @@ RSJU 810.11
 Le plan hospitalier n'est pas publié dans le Recueil systématique du droit jurassien.
 Les modifications ne sont pas publiées dans le Recueil systématique du droit jurassien,
 mais elles se trouvent dans le JO n° 43 du 30 novembre 2005, p. 625
+Les modifications ne sont pas publiées dans le Recueil systématique du droit jurassien,
+mais elles se trouvent dans le JO n° 8 du 25 février 2009, p. 129
+1er septembre 2009
 
-2
+4
