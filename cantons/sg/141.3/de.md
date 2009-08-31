@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.3"
 title: "Geschäftsreglement der Regierung und der Staatskanzlei"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/80003/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/80005/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16155"
 format: "pdf"
 ---
@@ -250,48 +250,52 @@ Aufgaben
 a) im Allgemeinen
 Art. 34.22
 1
-Die Staatskanzlei besorgt unter der Leitung des Staatssekretärs die
-Sekretariats- und Kanzleigeschäfte des Kantonsrates, der Regierung und des
-Regierungspräsidenten.
+Die Staatskanzlei unterstützt Regierung und Kantonsrat durch Erledigung
+der ihr durch Gesetz23 sowie ergänzende Anordnungen von Regierung und
+zuständigen Organen des Kantonsrates übertragenen Aufgaben.
+2
+Sie unterstützt den Regierungspräsidenten bei Erfüllung seiner Aufgaben.
 b) im Besonderen
-Art. 35.23
-1
-Der Staatskanzlei obliegt insbesondere:
+Art. 35.24
+1 Der Staatskanzlei obliegt insbesondere:
 a) die Redaktion der Beschlüsse, Botschaften und Vorlagen der Regierung
-aufgrund der Departementalanträge,
-b) die Ausfertigung der Protokolle der Regierungssitzungen,
+aufgrund der Departementalanträge;
+b) die Ausfertigung der Protokolle der Regierungssitzungen;
 c) die Verbreitung von amtlichen Informationen durch Medienmitteilungen
 und Medienorientierungen sowie über den Internet-Auftritt des Kantons;
 d) die Ausfertigung und der Versand der von der Regierung oder vom
-Regierungspräsidenten ausgehenden Schriftstücke,
+Regierungspräsidenten ausgehenden Schriftstücke;
 e) die Herausgabe der Gesetzessammlung, des Amtsblattes, des
-Staatskalenders und allfälliger weiterer Veröffentlichungen,
-f) die Drucksachen- und Büromaterialverwaltung,
-g) die Beglaubigung von Unterschriften,
+Staatskalenders und allfälliger weiterer Veröffentlichungen;
+ebis) die Leitung von und die Mitwirkung in Rechtsetzungsvorhaben im
+Auftrag der Regierung oder nach vereinbartem Leistungsauftrag mit dem
+zuständigen Departement;
+eter) die Vorprüfung von Erlassentwürfen der Departemente;
+equater) Beratung und Wissensvermittlung in Rechtsetzungsfragen;
+f) die Drucksachen- und Büromaterialverwaltung;
+g) die Beglaubigung von Unterschriften;
 h) der Einzug der Gebühren der Regierung und der Staatskanzlei.
 Materialzentrale
-Art. 36.24
+Art. 36.25
 1
 Die Dienststellen der kantonalen Verwaltung beziehen Büromaterial und drucksachen sowie Bürogeräte bei der Materialzentrale der Staatskanzlei.
-Art. 37. 25
+Art. 37. 26
 1
 
 V. Schlussbestimmung
 Vollzug;
 Aufhebung bisherigen Rechtes
 Art. 38.
-1
-Dieses Reglement gelangt ab 1. Januar 1952 zur Anwendung. Das
-
+1 Dieses Reglement gelangt ab 1. Januar 1952 zur Anwendung. Das
 Geschäftsreglement des Regierungsrates und der Staatskanzlei vom 7. August
-194226 wird aufgehoben.
+194227 wird aufgehoben.
 
-Schlussbestimmungen des II. Nachtrags vom 16. Dezember 199727
+Schlussbestimmungen des II. Nachtrags vom 16. Dezember 199728
 III.
 Für Verfahren, die im Zeitpunkt des Vollzugsbeginns dieses Nachtrags
 hängig sind, bleibt die Zuständigkeit nach bisherigem Recht bestehen.
 
-Schlussbestimmungen des III. Nachtrags vom 11. November 200328
+Schlussbestimmungen des III. Nachtrags vom 11. November 200329
 VI.
 1 Dieser Erlass wird mit Ausnahme der Bestimmungen über den Ersatz der
 Bezeichnung «Departement für Inneres und Militär» durch «Departement
@@ -300,12 +304,12 @@ des Innern» ab 1. Januar 2004 angewendet.
 Inneres und Militär» durch «Departement des Innern» werden ab 1. Juni
 2004 angewendet.
 
-Schlussbestimmungen des IV. Nachtrags vom 31. Mai 200529
+Schlussbestimmungen des IV. Nachtrags vom 31. Mai 200530
 VI.
 Für Verfahren, die im Zeitpunkt des Vollzugsbeginns dieses Erlasses hängig
 sind, bleibt die Zuständigkeit nach bisherigem Recht bestehen.
 
-Schlussbestimmungen des Vl. Nachtrags vom 30. Oktober 200730
+Schlussbestimmungen des Vl. Nachtrags vom 30. Oktober 200731
 lV.
 Das Departement des Innern schliesst Verfahren nach dem Vormundschaftsund Kindesrecht ab, die bei Vollzugsbeginn dieses Erlasses beim Justiz- und
 Polizeidepartement hängig sind.
@@ -313,14 +317,14 @@ Im Übrigen schliesst das nach bisherigem Recht zuständige Departement
 Verfahren ab, die bei Vollzugsbeginn dieses Erlasses bei ihm hängig sind.
 V.
 1. Art. 22 Bst. cter und Art. 23 Bst. c des Geschäftsreglementes der Regierung
-und der Staatskanzlei vom 7. Dezember 195131 in der Fassung gemäss
+und der Staatskanzlei vom 7. Dezember 195132 in der Fassung gemäss
 diesem Erlass werden ab Vollzugsbeginn des vom Kantonsrat am
-24. April 2007 erlassenen Finanzausgleichsgesetzes32 angewendet.
+24. April 2007 erlassenen Finanzausgleichsgesetzes33 angewendet.
 2. Im Übrigen wird dieser Erlass ab 1.Januar 2008 angewendet.
 
 1 Fassung gemäss II. Nachtrag.
 2 GS 20, 74; bGS 1, 118; nGS 7, 421; nGS 19-75; nGS 39-100. In Vollzug
-ab 1. Januar 1952. Geändert durch Art. 34 Ziff. 4 der V über das Kassen- und
+ab 1. Januar1952. Geändert durch Art. 34 Ziff. 4 der V über das Kassen- und
 Rechnungswesen des Staates vom 17. Dezember 1955, GS 20, 1090 (sGS
 831.11, aufgehoben); Ziff. 2 der Bereinigungsverordnung vom 24. Dezember
 1955, GS 20, 1163 (aufgehoben); Abschnitt II des Nachtrags zur V über die
@@ -334,13 +338,13 @@ und Zuständigkeit der Departemente vom 1. April 1970, nGS 7, 57 (sGS
 Dezember 1974, nGS 9, 881 (sGS 141.35); Art. 2 des RRB über das
 Gesundheitsdepartement vom 28. Mai 1980, nGS 15-19 (sGS 141.36); Art. 13
 der Bibliotheksverordnung vom 22. März 1983, nGS 18-34 (sGS 271.0,
+
 aufgehoben); Abschnitt II Ziff. 1 des Nachtrags zur NSV vom 29. Mai 1984,
 nGS 19-42 (sGS 671.1); Art. 3 der VV zum BG über die berufliche Alters-,
 Hinterlassenen- und Invalidenvorsorge vom 14. August 1984, nGS 19-66
 (sGS 355.1, aufgehoben); Nachtrag vom 21. Januar 1986, nGS 21-1; Art. 15
 der WGV vom 21. Januar 1986, nGS 21-23 (sGS 552.41); Abschnitt II des
 Nachtrags zur VV zum G über die Verhütung und Bekämpfung des
-
 Alkoholmissbrauchs vom 2. Dezember 1996, nGS 32-13 (sGS 385.11,
 überholt); Art. 29 der GeschO vom 5. Mai 1997, nGS 32-38 (sGS 141.2); II.
 Nachtrag vom 16. Dezember 1997, nGS 33-1; Art. 13 KJV vom 21.
@@ -353,7 +357,7 @@ Betagten- und Pflegeheime vom 3. Februar 2004, nGS 39-41 (sGS 381.18);
 Art. 9 der V zum G über Ruhetag und Ladenöffnung vom 17. August 2004,
 nGS 39-89 (sGS 552.11); IV. Nachtrag vom 31. Mai 2005, nGS 40-48; V.
 Nachtrag vom 2. Mai 2007, nGS 42-59; VI. Nachtrag vom 30. Oktober 2007,
-nGS 42-101.
+nGS 42-101; VII. Nachtrag vom 25. August 2009, nGS 44-100.
 3 Fassung gemäss II. Nachtrag.
 4 Aufgehoben durch GeschO, sGS 141.2.
 5 Fassung gemäss II. Nachtrag.
@@ -374,14 +378,16 @@ Zuständigkeit der Departemente; aufgehoben durch II. Nachtrag.
 19 Aufgehoben durch RRB über das Justiz- und Polizeidepartement.
 20 Fassung gemäss VI. Nachtrag.
 21 Aufgehoben durch GeschO.
-22 Fassung gemäss VI. Nachtrag.
-23 Fassung gemäss VI. Nachtrag.
-24 Fassung gemäss VI. Nachtrag.
-25 Aufgehoben durch GeschO, sGS 141.2.
-26 GS 17, 367.
-27 nGS 33-1.
-28 nGS 38-91.
-29 nGS 40-48.
-30 nGS 42-101.
-31 sGS 141.3.
-32 Abstimmungsvorlage ABl 2997, 2430 ff.
+22 Fassung gemäss VII. Nachtrag.
+23 Insbesondere Art. 7 Abs. 1 Bst. a sowie Art. 32 und 33 StVG, (sGS
+140.1).
+24 Fassung gemäss VII. Nachtrag.
+25 Fassung gemäss VI. Nachtrag.
+26 Aufgehoben durch GeschO, sGS 141.2.
+27 GS 17, 367.
+28 nGS 33-1.
+29 nGS 38-91.
+30 nGS 40-48.
+31 nGS 42-101.
+32 sGS 141.3.
+33 Abstimmungsvorlage ABl 2997, 2430 ff.
