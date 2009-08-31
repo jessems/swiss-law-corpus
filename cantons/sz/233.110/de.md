@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "233.110"
 title: "Verordnung über den Strafprozess im Kanton Schwyz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/82864/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/82867/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16788"
 format: "pdf-layout"
 ---
@@ -23,19 +23,19 @@ beschliesst:
 
 - 1. Anwendung der Verordnung
 
-###### § 1 Geltungsbereich
+###### § 1[^3] Geltungsbereich
 
 <sup>1</sup> Das Strafverfahren richtet sich nach den Bestimmungen dieser Verordnung und den einschlägigen Bestimmungen der Gerichtsordnung.
 
 <sup>2</sup> Fehlt eine Vorschrift, ist nach der Regel zu entscheiden, welche der Verordnung am besten entspricht.
 
-<sup>3</sup> Vorbehalten bleiben Bundesrecht und Staatsverträge.
+<sup>3</sup> Vorbehalten bleiben Bundesrecht und Staatsverträge sowie die Vorschriften der kantonalen Ordnungsbussenverordnung vom 18. Februar 2009
 
 ###### § 2 Wahrheit
 
 Die in einem Strafverfahren mitwirkenden Behörden und Beamten haben alles vorzukehren, was der Erforschung der materiellen Wahrheit dient.
 
-###### § 3[^3] Strafverfolgung
+###### § 3[^4] Strafverfolgung
 
 <sup>1</sup> Die strafbaren Handlungen werden von Amtes wegen verfolgt und beurteilt.
 
@@ -45,7 +45,7 @@ Die in einem Strafverfahren mitwirkenden Behörden und Beamten haben alles vorzu
 
 <sup>4</sup> In dringenden Fällen können, wenn die Stellung des Strafantrages wahrscheinlich oder wenigstens nicht ausgeschlossen ist, die notwendigen sichernden Massnahmen schon getroffen werden, bevor der Strafantrag eingereicht worden ist.
 
-###### § 3a[^4] Ausnahme vom Verfolgungszwang
+###### § 3a[^5] Ausnahme vom Verfolgungszwang
 
 <sup>1</sup> Die Untersuchungs-, Anklage- oder Gerichtsbehörde verzichtet auf die Verfolgung oder Bestrafung, wenn
 
@@ -74,7 +74,7 @@ Gegen die Mitglieder des Kantons- und des Regierungsrates ist die Strafverfolgun
 
 Die Bestimmungen des Strafgesetzbuches über die örtliche Zuständigkeit gelten auch für das kantonale Strafrecht.
 
-###### § 7[^5] Interkantonaler Gerichtsstand
+###### § 7[^6] Interkantonaler Gerichtsstand
 
 <sup>1</sup> Der Untersuchungsrichter klärt den Gerichtsstand ab. Hält er den schwyzerischen Gerichtsstand nicht für gegeben und kann er sich mit der ausserkantonalen Behörde nicht einigen oder bestreitet der Angeschuldigte die Zuständigkeit des Kantons Schwyz, so überweist der Untersuchungsrichter die Akten mit seinem Antrag der Staatsanwaltschaft.
 
@@ -84,7 +84,7 @@ Die Bestimmungen des Strafgesetzbuches über die örtliche Zuständigkeit gelten
 
 Aus Gründen der Zweckmässigkeit kann die Trennung des Verfahrens oder die Vereinigung von Verfahren angeordnet werden.
 
-###### § 9[^6] Bestrittene Zuständigkeit
+###### § 9[^7] Bestrittene Zuständigkeit
 
 Über die bestrittene Zuständigkeit wird mit Verfügung entschieden.
 
@@ -92,7 +92,7 @@ Aus Gründen der Zweckmässigkeit kann die Trennung des Verfahrens oder die Vere
 
 Ist die Zuständigkeit unbestritten oder bejaht, fällt das angerufene Gericht in jedem Fall das Urteil.
 
-###### § 11[^7] Nachträgliche gerichtliche Entscheide nach Strafgesetzbuch
+###### § 11[^8] Nachträgliche gerichtliche Entscheide nach Strafgesetzbuch
 
 <sup>1</sup> Die Behörde, welche den rechtskräftigen Entscheid gefällt hat, ist in folgenden Fällen zuständig:
 
@@ -116,13 +116,13 @@ Ist die Zuständigkeit unbestritten oder bejaht, fällt das angerufene Gericht i
 - g) Verlängerung der Probezeit, Verlängerung oder Neuanordnung von Weisungen (Art. 87 Abs. 3);
 - h) Vollstreckung der Busse (Art. 107 Abs. 3).
 
-<sup>3</sup> Der Einzelrichter des Bezirks entscheidet über Anträge von Verwaltungsbehörden auf Anordnung von Ersatzfreiheitsstrafen für Bussen und Geldstrafen (Art. 36 Abs. 2 und 106 Abs. 5 des Strafgesetzbuches). Die örtliche Zuständigkeit richtet sich sinngemäss nach Art. 22 Abs. 1 des Bundesgesetzes vom 22. März 1974 über das Verwaltungsstrafrecht.[^8]
+<sup>3</sup> Der Einzelrichter des Bezirks entscheidet über Anträge von Verwaltungsbehörden auf Anordnung von Ersatzfreiheitsstrafen für Bussen und Geldstrafen (Art. 36 Abs. 2 und 106 Abs. 5 des Strafgesetzbuches). Die örtliche Zuständigkeit richtet sich sinngemäss nach Art. 22 Abs. 1 des Bundesgesetzes vom 22. März 1974 über das Verwaltungsstrafrecht.[^9]
 
 <sup>4</sup> Der Einzelrichter des kantonalen Strafgerichts entscheidet über Anträge auf Anordnung von Ersatzfreiheitsstrafen für Bussen wegen Übertretungen des Steuerrechts.
 
 <sup>5</sup> Parteien im gerichtlichen Verfahren sind die Anklagebehörde und die verurteilte Person. Ist die Verwaltungs- oder Vollzugsbehörde antragsberechtigt, reicht sie ihren Antrag bei der Anklagebehörde ein.
 
-###### § 12[^9] Fachkommission für gemeingefährliche Straftäter
+###### § 12[^10] Fachkommission für gemeingefährliche Straftäter
 
 <sup>1</sup> Der Regierungsrat setzt eine Fachkommission für gemeingefährliche Straftäter ein und erlässt die erforderlichen Bestimmungen.
 
@@ -130,19 +130,19 @@ Ist die Zuständigkeit unbestritten oder bejaht, fällt das angerufene Gericht i
 
 <sup>3</sup> Die Fachkommission gibt auf Anfrage der Gerichte oder der Vollzugsbehörden Empfehlungen ab. Sie hat keine Entscheidbefugnis.
 
-###### § 13[^10]
+###### § 13[^11]
 
-###### § 14[^11] Antragsrecht nach Art. 217 Abs. 2 StGB
+###### § 14[^12] Antragsrecht nach Art. 217 Abs. 2 StGB
 
 Das Antragsrecht bei Vernachlässigung von Unterhaltspflichten nach Art. 217 Abs. 2 des Strafgesetzbuches steht der Vormundschafts- und der Fürsorgebehörde zu.
 
-###### § 14a[^12] Absehen von Strafverfolgung oder Bestrafung
+###### § 14a[^13] Absehen von Strafverfolgung oder Bestrafung
 
 Kann von Gesetzes wegen von der Strafverfolgung oder Bestrafung abgesehen werden, ist dafür die entsprechend dem Verfahrensstand tätige Untersuchungs-, Anklage- oder Gerichtsbehörde zuständig.
 
 ## 3. Die gerichtliche Polizei
 
-###### § 15[^13] Aufgaben der Polizei
+###### § 15[^14] Aufgaben der Polizei
 
 <sup>1</sup> Die Polizei klärt im Rahmen der gesetzlichen Befugnisse den Sachverhalt so umfassend ab, dass die Untersuchungsbehörde über die Eröffnung der Untersuchung befinden kann. Die Polizei trifft im Rahmen der gesetzlichen Befugnisse die nötigen sichernden Massnahmen.
 
@@ -157,7 +157,7 @@ Kann von Gesetzes wegen von der Strafverfolgung oder Bestrafung abgesehen werden
 
 <sup>3</sup> § 85 der Gerichtsordnung ist sinngemäss anwendbar.
 
-###### § 15a[^14] Besondere Bestimmungen für die Befragungen
+###### § 15a[^15] Besondere Bestimmungen für die Befragungen
 
 <sup>1</sup> Bei Befragungen ist die Bestimmung von § 23 Abs. 4 über unzulässige Einwirkungen zu beachten.
 
@@ -165,7 +165,7 @@ Kann von Gesetzes wegen von der Strafverfolgung oder Bestrafung abgesehen werden
 
 <sup>3</sup> Bei Befragungen von Auskunftspersonen ist das Zeugnisverweigerungsrecht gemäss Zivilprozessordnung anzuwenden. Wird diese Vorschrift nicht beachtet, ist die Aussage ungültig.
 
-###### § 15b[^15] Durchführung der Ermittlungen – a) Regel
+###### § 15b[^16] Durchführung der Ermittlungen – a) Regel
 
 <sup>1</sup> Die Polizei führt die Ermittlungen unter Vorbehalt von § 15c selbstständig durch.
 
@@ -173,7 +173,7 @@ Kann von Gesetzes wegen von der Strafverfolgung oder Bestrafung abgesehen werden
 
 <sup>3</sup> Über die Ergebnisse der Ermittlungen erstattet die Polizei der Untersuchungsbehörde so rasch als möglich Bericht. Sie kann davon absehen, wenn eine Untersuchung offensichtlich nicht an die Hand zu nehmen ist und keine Zwangsmassnahmen vorgenommen wurden.
 
-###### § 15c[^16] b) Übernahme der Leitung durch die Untersuchungsbehörde
+###### § 15c[^17] b) Übernahme der Leitung durch die Untersuchungsbehörde
 
 <sup>1</sup> Die Untersuchungsbehörde kann jederzeit die Leitung der polizeilichen Ermittlungen selber übernehmen.
 
@@ -193,16 +193,16 @@ Wer sich den Anordnungen der Untersuchungsbehörden unberechtigt widersetzt, kan
 
 ## 5. Parteien und Verteidigung
 
-###### § 17[^17] Parteien
+###### § 17[^18] Parteien
 
 Parteien im Strafverfahren sind:
 
 - a) der Angeschuldigte oder Angeklagte,
 - b) der Geschädigte, das Opfer und der Strafantragsberechtigte, sofern sie Parteirechte ausüben wollen,
 - c) der öffentliche Ankläger im Haupt- und Rechtsmittelverfahren,
-- d) der Kanton, soweit er einen Anspruch geltend macht, welcher nach Art. 14 Abs. 2 des Opferhilfegesetzes[^18] auf ihn übergegangen ist.
+- d) der Kanton, soweit er einen Anspruch geltend macht, welcher nach Art. 14 Abs. 2 des Opferhilfegesetzes[^19] auf ihn übergegangen ist.
 
-###### § 17a[^19] Stellung des Angeschuldigten
+###### § 17a[^20] Stellung des Angeschuldigten
 
 <sup>1</sup> Niemand darf vor seiner Verurteilung als schuldig betrachtet werden.
 
@@ -210,7 +210,7 @@ Parteien im Strafverfahren sind:
 
 <sup>3</sup> Gesetzmässigen Eingriffen in seine persönlichen Rechte muss er sich unterziehen.
 
-###### § 18[^20] Verteidiger
+###### § 18[^21] Verteidiger
 
 <sup>1</sup> Der Angeschuldigte hat das Recht, unter Vorbehalt der Bestimmungen über die Ausübung des Rechtsanwaltsberufes einen gut beleumundeten Verteidiger zu bestellen. Ist der Angeschuldigte nicht handlungsfähig, steht dieses Recht auch seinem gesetzlichen Vertreter zu.
 
@@ -220,7 +220,7 @@ Parteien im Strafverfahren sind:
 - b) während der Untersuchungshaft, sobald diese mehr als 14 Tage dauert,
 - c) in den übrigen Fällen, wenn besondere Umstände dies erfordern, namentlich wenn der Angeschuldigte wegen seiner Jugend oder Unerfahrenheit oder aus anderen Gründen nicht imstande ist, seine Rechte zu wahren, wenn eine Freiheitsstrafe von mehr als sechs Monaten oder eine freiheitsentziehende Massnahme von erheblicher Tragweite wie etwa Verwahrung in Frage steht, oder wenn die Bedeutung der Strafsache es rechtfertigt.
 
-###### § 19[^21] Parteivertretung
+###### § 19[^22] Parteivertretung
 
 <sup>1</sup> Die Parteien gemäss § 17 Bst. b sind berechtigt, sich vertreten zu lassen.
 
@@ -228,13 +228,13 @@ Parteien im Strafverfahren sind:
 
 ## 6. Privatrechtliche Ansprüche
 
-###### § 20[^22] Adhäsionsklage
+###### § 20[^23] Adhäsionsklage
 
 <sup>1</sup> Privatrechtliche Ansprüche aus strafbaren Handlungen sind auf Antrag des Geschädigten oder des Opfers im Strafverfahren zu beurteilen.
 
 <sup>2</sup> Ist eine Partei nicht handlungs- oder prozessfähig, finden die Bestimmungen der Zivilprozessordnung über die Parteien sinngemäss Anwendung.
 
-###### § 21[^23] Geltendmachung
+###### § 21[^24] Geltendmachung
 
 <sup>1</sup> Der privatrechtliche Anspruch muss bis zum Abschluss der Strafuntersuchung geltend gemacht werden.
 
@@ -250,7 +250,7 @@ Parteien im Strafverfahren sind:
 
 ## 7. Einvernahme des Angeschuldigten
 
-###### § 23[^24] Form der Einvernahme
+###### § 23[^25] Form der Einvernahme
 
 <sup>1</sup> Dem Angeschuldigten ist zu Beginn jeder Einvernahme die Tat, welcher er beschuldigt wird, mitzuteilen.
 
@@ -268,13 +268,13 @@ Parteien im Strafverfahren sind:
 
 <sup>5</sup> Geständnisse sind zu überprüfen.
 
-###### § 24[^25] Schlusseinvernahme
+###### § 24[^26] Schlusseinvernahme
 
 Am Schluss der Untersuchung sind dem Angeschuldigten die wesentlichen Ergebnisse der Untersuchung nochmals mitzuteilen. In Verfahren, welche mit Strafbefehl erledigt werden, kann darauf verzichtet werden.
 
-7a. Sühneversuch bei Antragsdelikten[^26]
+7a. Sühneversuch bei Antragsdelikten[^27]
 
-###### § 25[^27]
+###### § 25[^28]
 
 <sup>1</sup> Bei Straftaten, die nur auf Antrag zu verfolgen sind, kann bis zum Schluss des Beweisverfahrens vor erster Instanz ein Sühneversuch durchgeführt werden.
 
@@ -286,7 +286,7 @@ Am Schluss der Untersuchung sind dem Angeschuldigten die wesentlichen Ergebnisse
 
 ## 8. Untersuchungshaft
 
-###### § 26[^28] Haftgründe
+###### § 26[^29] Haftgründe
 
 <sup>1</sup> Ein Angeschuldigter darf nur dann in Untersuchungshaft genommen werden, wenn er eines Verbrechens oder Vergehens dringend verdächtigt ist und ausserdem eine der folgenden Voraussetzungen zutrifft:
 
@@ -297,11 +297,11 @@ Am Schluss der Untersuchung sind dem Angeschuldigten die wesentlichen Ergebnisse
 
 <sup>2</sup> Vorbehalten bleibt § 107.
 
-###### § 26a[^29] Ersatzmittel
+###### § 26a[^30] Ersatzmittel
 
 Untersuchungshaft darf nicht verhängt werden, wenn sich ihr Zweck durch mildere Anordnungen, wie Auflagen, Ausweissperre, Sicherheitsleistung, erreichen lässt.
 
-###### § 27[^30] Durchführung
+###### § 27[^31] Durchführung
 
 <sup>1</sup> Die Untersuchungshaft ist durch Haftbefehl unter Angabe des Haftgrundes anzuordnen. Zuständig sind die Untersuchungsrichter und nach Eingang der Anklage beim Gericht der Gerichtspräsident.
 
@@ -309,7 +309,7 @@ Untersuchungshaft darf nicht verhängt werden, wenn sich ihr Zweck durch mildere
 
 <sup>3</sup> Widersetzt sich der Angeschuldigte der Verhaftung, darf Gewalt angewendet werden.
 
-###### § 28[^31] Haftbeschwerde
+###### § 28[^32] Haftbeschwerde
 
 <sup>1</sup> Beschwerden gegen Haftbefehle, abgelehnte Haftentlassungsgesuche sowie Verfügungen der für die Haft zuständigen Instanz über Haftbedingungen sind beim Kantonsgerichtspräsidenten anzubringen.
 
@@ -317,7 +317,7 @@ Untersuchungshaft darf nicht verhängt werden, wenn sich ihr Zweck durch mildere
 
 <sup>3</sup> Der Entscheid ist endgültig.
 
-###### § 29[^32] Festnahme durch die Polizei
+###### § 29[^33] Festnahme durch die Polizei
 
 <sup>1</sup> Wenn die Umstände es erfordern, ist jeder Polizeibeamte verpflichtet, eine Person festzunehmen.
 
@@ -329,13 +329,13 @@ Untersuchungshaft darf nicht verhängt werden, wenn sich ihr Zweck durch mildere
 
 <sup>3</sup> Jede Festnahme ist sofort dem zuständigen Untersuchungsrichter mitzuteilen.
 
-###### § 29a[^33] Dauer der Polizeihaft
+###### § 29a[^34] Dauer der Polizeihaft
 
 <sup>1</sup> Die Polizei darf die Haft nur solange aufrechterhalten, als nach Massgabe ihrer Abklärungen ein Haftgrund besteht. Sie muss den Festgenommenen jedoch spätestens 24 Stunden nach der Festnahme entlassen oder der Untersuchungsbehörde zuführen. Sofern die Identität des Festgenommenen innert 24 Stunden nicht abgeklärt werden kann oder kein fester inländischer Wohnsitz oder eine Gefährdung Dritter besteht, kann die Polizeihaft bis höchstens 48 Stunden verlängert werden.
 
 <sup>2</sup> Bei Festnahmen ausserhalb des Kantonsgebietes berechnet sich die Frist von dem Zeitpunkt an, in welchem der Festgenommene einer schwyzerischen Polizeistation übergeben wird.
 
-###### § 29b[^34] Festnahme durch Privatpersonen: Voraussetzungen und Dauer
+###### § 29b[^35] Festnahme durch Privatpersonen: Voraussetzungen und Dauer
 
 <sup>1</sup> Sofern nach den gegebenen Umständen polizeiliche Hilfe nicht rechtzeitig erlangt werden kann, sind Privatpersonen berechtigt, den mutmasslichen Täter eines Verbrechens oder Vergehens festzunehmen,
 
@@ -345,7 +345,7 @@ Untersuchungshaft darf nicht verhängt werden, wenn sich ihr Zweck durch mildere
 
 <sup>2</sup> Der Festgenommene ist unverzüglich der Polizei zu übergeben.
 
-###### § 30[^35] Ausschreibung, Steckbrief, Belohnung
+###### § 30[^36] Ausschreibung, Steckbrief, Belohnung
 
 <sup>1</sup> Die polizeiliche Ausschreibung oder ein Steckbrief kann erlassen werden:
 
@@ -361,11 +361,11 @@ Untersuchungshaft darf nicht verhängt werden, wenn sich ihr Zweck durch mildere
 
 Für den Schaden, der Privatpersonen aus Hilfeleistung bei einer Verhaftung, Verfolgung oder Festnahme erwächst, haftet der Staat.
 
-###### § 32[^36] Einvernahme Erste
+###### § 32[^37] Einvernahme Erste
 
 Der Verhaftete ist in der Regel sofort, spätestens aber am Tag nach der Zuführung, durch den Untersuchungsrichter einzuvernehmen.
 
-###### § 32a[^37] Aufrechterhaltung der Untersuchungshaft
+###### § 32a[^38] Aufrechterhaltung der Untersuchungshaft
 
 <sup>1</sup> Wird die Untersuchungshaft aufrechterhalten, so sind dem Verhafteten die Gründe mitzuteilen.
 
@@ -373,13 +373,13 @@ Der Verhaftete ist in der Regel sofort, spätestens aber am Tag nach der Zuführ
 
 <sup>3</sup> Der Verhaftete darf in seiner Freiheit nicht weiter eingeschränkt werden, als es der Zweck der Untersuchungshaft oder die Anstaltsordnung erfordern.
 
-###### § 33[^38] Mitteilung der Verhaftung
+###### § 33[^39] Mitteilung der Verhaftung
 
 <sup>1</sup> Wird eine Person verhaftet, so ist ihren Angehörigen und, wo ihre Interessen oder diejenigen ihrer Familie es erfordern, der Vormundschaftsbehörde darüber unverzüglich Mitteilung zu machen.
 
 <sup>2</sup> Auf Wunsch des Verhafteten kann die Mitteilung an die Angehörigen unterbleiben.
 
-###### § 34[^39] Freilassung
+###### § 34[^40] Freilassung
 
 <sup>1</sup> Der Verhaftete ist freizulassen, sobald kein Grund mehr vorliegt, die Untersuchungshaft aufrechtzuerhalten. Er kann verpflichtet werden, jeder Vorladung Folge zu leisten, die ihm an den Ort, den er bezeichnet, zugestellt wird.
 
@@ -397,17 +397,17 @@ Der Verhaftete ist in der Regel sofort, spätestens aber am Tag nach der Zuführ
 
 <sup>3</sup> Beschlagnahmte Gegenstände werden nötigenfalls freihändig verkauft oder öffentlich versteigert.
 
-###### § 36[^40] Sicherstellung des Geschädigten
+###### § 36[^41] Sicherstellung des Geschädigten
 
 Wollen der Geschädigte oder das Opfer im Arrestverfahren nach Art. 271 ff. des Bundesgesetzes über Schuldbetreibung und Konkurs ihre Schadenersatzforderungen sicherstellen lassen, sind ihnen auf Verlangen die zur Glaubhaftmachung notwendigen Bescheinigungen auszustellen.
 
-## 10. Durchsuchung, Überwachung und Beschlagnahme[^41]
+## 10. Durchsuchung, Überwachung und Beschlagnahme[^42]
 
 ###### § 37 Wahrung der Geheimsphäre
 
 Bei der Durchsuchung und Beschlagnahme sind Privat- und Geschäftsgeheimnisse möglichst schonend zu behandeln. Berufsgeheimnisse müssen gewahrt werden.
 
-###### § 38[^42] Körperliche Durchsuchung
+###### § 38[^43] Körperliche Durchsuchung
 
 <sup>1</sup> Der Angeschuldigte und andere Personen können, sofern es der Zweck der Untersuchung erfordert, körperlich durchsucht oder untersucht werden. Es kann namentlich die Entnahme von Blut, Urin und anderen Körpersubstanzen angeordnet werden.
 
@@ -415,7 +415,7 @@ Bei der Durchsuchung und Beschlagnahme sind Privat- und Geschäftsgeheimnisse m�
 
 <sup>3</sup> Die Beseitigung von erkennungsdienstlichem Material und die Löschung von erkennungsdienstlichen Daten richten sich im Übrigen nach Bundesrecht.
 
-<sup>4</sup> Der Präsident des Kantonsgerichts entscheidet auf Antrag der zuständigen Untersuchungsbehörde über die Durchführung von Massenuntersuchungen sowie über die invasive Probenahme und die Analyse zur Erstellung eines DNA-Profils im Sinne von Art. 7 Abs. 3 DNA-Profil-Gesetz.[^43]
+<sup>4</sup> Der Präsident des Kantonsgerichts entscheidet auf Antrag der zuständigen Untersuchungsbehörde über die Durchführung von Massenuntersuchungen sowie über die invasive Probenahme und die Analyse zur Erstellung eines DNA-Profils im Sinne von Art. 7 Abs. 3 DNA-Profil-Gesetz.[^44]
 
 ###### § 39 Durchsuchung von Räumlichkeiten
 
@@ -425,13 +425,13 @@ Bei der Durchsuchung und Beschlagnahme sind Privat- und Geschäftsgeheimnisse m�
 
 <sup>3</sup> Zur Nachtzeit sowie an Sonn- und Feiertagen darf eine Durchsuchung nur bei Verfolgung auf frischer Tat oder dringender Gefahr durchgeführt werden.
 
-###### § 40[^44] Durchsuchung von Schriftstücken
+###### § 40[^45] Durchsuchung von Schriftstücken
 
 <sup>1</sup> Dem Inhaber der Schriftstücke oder anderer Träger menschlicher Gedankenäusserungen ist womöglich Gelegenheit zu geben, sich vor der Durchsuchung über den Inhalt auszusprechen. Erhebt er gegen die Durchsuchung Einsprache, werden die Schriftstücke oder andere Träger menschlicher Gedankenäusserungen versiegelt oder verwahrt. In diesem Fall entscheidet bis zur Anklage der Kantonsgerichtspräsident, im Hauptverfahren das Gericht, ob die Durchsuchung zulässig ist.
 
 <sup>2</sup> Zum Zwecke einer allfälligen Schriftvergleichung können vom Angeschuldigten oder von Drittpersonen Schriftproben verlangt werden.
 
-###### § 41[^45] Amtliche Überwachung
+###### § 41[^46] Amtliche Überwachung
 
 - a) Voraussetzungen und Umfang
 
@@ -443,19 +443,19 @@ Bei der Durchsuchung und Beschlagnahme sind Privat- und Geschäftsgeheimnisse m�
 
 <sup>4</sup> Beschwerden gegen Überwachungsanordnungen im Sinne von Art. 10 Abs. 5 BÜPF entscheidet die Staatsanwaltschaft.
 
-###### § 41a[^46] Verdeckte Ermittlung
+###### § 41a[^47] Verdeckte Ermittlung
 
-<sup>1</sup> Für die verdeckte Ermittlung gilt das Bundesgesetz über die verdeckte Ermittlung (BVE) vom 20. Juni 2003.[^47]
+<sup>1</sup> Für die verdeckte Ermittlung gilt das Bundesgesetz über die verdeckte Ermittlung (BVE) vom 20. Juni 2003.[^48]
 
 <sup>2</sup> Der Präsident des Kantonsgerichts ist richterliche Genehmigungsbehörde.
 
-###### §§ 41b – 41d[^48]
+###### §§ 41b – 41d[^49]
 
-###### § 42[^49] Beschlagnahme von Beweisgegenständen
+###### § 42[^50] Beschlagnahme von Beweisgegenständen
 
 <sup>1</sup> Gegenstände, die als Beweismittel von Bedeutung sein können, oder die einzuziehen sind, werden beschlagnahmt.
 
-<sup>2</sup> Die Beschlagnahme von Gegenständen einer Person, welche auf Grund ihrer Amts- oder Berufspflicht zur Zeugnisverweigerung berechtigt ist, ist unzulässig.
+<sup>2</sup> Die Beschlagnahme von Gegenständen einer Person, welche auf Grund ihrer Amts- oder Berufspflicht zur Zeugnisverweigerung berechtigt ist, ist unzuläs- sig.
 
 <sup>3</sup> Sind die beschlagnahmten Gegenstände schneller Wertverminderung ausgesetzt, oder erfordern sie einen kostspieligen Unterhalt, können sie öffentlich versteigert oder freihändig verkauft werden. Der Erlös tritt an die Stelle des Gegenstandes.
 
@@ -465,7 +465,7 @@ Bei der Durchsuchung und Beschlagnahme sind Privat- und Geschäftsgeheimnisse m�
 
 ## 11. Augenschein und Sachverständige
 
-###### § 43[^50] Augenschein
+###### § 43[^51] Augenschein
 
 <sup>1</sup> Ein Augenschein ist anzuordnen, wenn er zur Aufklärung des Sachverhaltes beitragen kann.
 
@@ -497,9 +497,9 @@ Bei der Durchsuchung und Beschlagnahme sind Privat- und Geschäftsgeheimnisse m�
 
 <sup>3</sup> Erscheint ein Gutachten mangelhaft oder unklar, können Ergänzungen oder Erläuterungen angeordnet oder andere Sachverständige beigezogen werden.
 
-## 12. Zeugen, Auskunftspersonen und Opfer[^51]
+## 12. Zeugen, Auskunftspersonen und Opfer[^52]
 
-###### § 47[^52] Zeugnispflicht, Auskunftspersonen
+###### § 47[^53] Zeugnispflicht, Auskunftspersonen
 
 <sup>1</sup> Jedermann ist verpflichtet, der gerichtlichen Polizei, den Untersuchungsbehörden und dem Gericht Auskunft zu erteilen.
 
@@ -507,25 +507,25 @@ Bei der Durchsuchung und Beschlagnahme sind Privat- und Geschäftsgeheimnisse m�
 
 <sup>3</sup> Personen, die befangen erscheinen oder die Tragweite einer Zeugenaussage nicht erfassen können, sind als Auskunftspersonen zu befragen. Die Bestimmungen über das Aussageverweigerungsrecht sind analog anzuwenden.
 
-###### § 47a[^53] Schutz und Rechte des Opfers
+###### § 47a[^54] Schutz und Rechte des Opfers
 
 Für den Schutz und die Rechte des Opfers gelten die Bestimmungen der Art. 5 ff. des Opferhilfegesetzes.
 
-## 13. Berichte als Beweismittel[^54]
+## 13. Berichte als Beweismittel[^55]
 
-###### § 48[^55] Amtliche Berichte
+###### § 48[^56] Amtliche Berichte
 
 <sup>1</sup> Berichte von Behörden, Beamten und Ärzten dienen als Beweismittel.
 
 <sup>2</sup> Der Angeschuldigte ist berechtigt, die Einvernahme einer Person, auf deren Bericht abgestellt wurde, zu verlangen.
 
-## 14. Kosten und Entschädigungen[^56]
+## 14. Kosten und Entschädigungen[^57]
 
-###### § 49[^57] Kosten
+###### § 49[^58] Kosten
 
 Die Kosten des Verfahrens bestehen in den Barauslagen, den Gebühren und den Kosten der Untersuchungs- und Sicherheitshaft.
 
-###### § 49a[^58] Sicherstellung der Kosten
+###### § 49a[^59] Sicherstellung der Kosten
 
 Für die Kosten des Verfahrens bei Ehrverletzungen hat der Antragsteller Sicherheit zu leisten. Davon kann Abstand genommen werden, wenn die Voraussetzungen der unentgeltlichen Rechtspflege vorliegen.
 
@@ -545,7 +545,7 @@ Für die Kosten des Verfahrens bei Ehrverletzungen hat der Antragsteller Sicherh
 
 <sup>3</sup> Bei Freispruch wegen Unzurechnungsfähigkeit des Angeklagten entscheidet der Richter über die Kostentragung nach freiem Ermessen.
 
-###### § 52[^59] Entschädigung bei Freispruch
+###### § 52[^60] Entschädigung bei Freispruch
 
 <sup>1</sup> Dem freigesprochenen Angeklagten ist auf Begehren eine Entschädigung für ungerechtfertigte Nachteile auszurichten.
 
@@ -555,13 +555,13 @@ Für die Kosten des Verfahrens bei Ehrverletzungen hat der Antragsteller Sicherh
 
 <sup>4</sup> Die Entschädigung kann verweigert werden, wenn der Freigesprochene durch verwerfliches oder leichtfertiges Benehmen die Untersuchung verschuldet oder das Verfahren erschwert hat.
 
-###### § 53[^60] Ersatzpflicht Dritter
+###### § 53[^61] Ersatzpflicht Dritter
 
 <sup>1</sup> Anzeiger, Strafantragsberechtigte, Geschädigte oder Opfer, welche das Verfahren vorsätzlich oder grob fahrlässig durch unrichtige Angaben veranlasst oder erschwert haben, können dem Staat gegenüber zum ganzen oder teilweisen Ersatz der Kosten und allfälliger Entschädigungen an den Angeklagten verurteilt werden.
 
 <sup>2</sup> Es ist ihm Gelegenheit zur Vernehmlassung zu geben.
 
-###### § 54[^61] Kostenauflage bei Nichteröffnung oder bei Einstellung
+###### § 54[^62] Kostenauflage bei Nichteröffnung oder bei Einstellung
 
 <sup>1</sup> Wird ein Verfahren nicht eröffnet oder eingestellt, trägt in der Regel der Staat die Kosten.
 
@@ -577,7 +577,7 @@ Für die Kosten des Verfahrens bei Ehrverletzungen hat der Antragsteller Sicherh
 
 <sup>2</sup> Wird von einem Angehörigen eines verstorbenen Angeklagten die gerichtliche Beurteilung der Schuldfrage verlangt oder ein Rechtsmittel ergriffen, haftet er persönlich für die dadurch entstandenen Kosten, soweit diese nicht dem Staat oder einem Dritten auferlegt werden.
 
-###### § 56[^62] Parteikosten
+###### § 56[^63] Parteikosten
 
 <sup>1</sup> Wird der privatrechtliche Anspruch des Geschädigten oder des Opfers ganz oder teilweise gutgeheissen, hat der Angeklagte dem Geschädigten oder dem Opfer auf Verlangen die Parteikosten ganz oder teilweise zu ersetzen.
 
@@ -585,9 +585,9 @@ Für die Kosten des Verfahrens bei Ehrverletzungen hat der Antragsteller Sicherh
 
 <sup>3</sup> Wird über den privatrechtlichen Anspruch mangels Verurteilung nicht befunden oder der privatrechtliche Anspruch zum Entscheid an den Zivilrichter gewiesen, hat dieser auf Antrag über die mit der Behandlung des Anspruches zusammenhängenden Parteikosten zu entscheiden.
 
-## 15. Rechtskraft[^63]
+## 15. Rechtskraft[^64]
 
-###### § 57[^64]
+###### § 57[^65]
 
 <sup>1</sup> Endentscheide werden mit der Ausfällung rechtskräftig.
 
@@ -607,13 +607,13 @@ Für die Kosten des Verfahrens bei Ehrverletzungen hat der Antragsteller Sicherh
 
 <sup>3</sup> Personen, welchen das Zeugnisverweigerungsrecht zusteht, sind von der Anzeigepflicht entbunden.
 
-###### § 59[^65] Eröffnung
+###### § 59[^66] Eröffnung
 
 <sup>1</sup> Sind die Voraussetzungen der Strafverfolgung gegeben, eröffnet der Untersuchungsrichter die Untersuchung.
 
 <sup>2</sup> Ist zweifelhaft, ob eine strafbare Handlung vorliegt, führt der Untersuchungsrichter die nötigen Erhebungen durch und entscheidet dann über die Eröffnung der Untersuchung.
 
-###### § 60[^66] Nichteröffnung
+###### § 60[^67] Nichteröffnung
 
 <sup>1</sup> Besteht kein Anlass, die Untersuchung einzuleiten, verfügt der Untersuchungsrichter die Nichteröffnung.
 
@@ -641,13 +641,13 @@ Ist der Täter geständig und bestätigt er das Ergebnis der polizeilichen Ermit
 
 Ist der Täter unbekannt, oder befindet sich der Angeschuldigte ausser Bereich des Untersuchungsrichters, ist die Untersuchung soweit als möglich durchzuführen.
 
-###### § 65[^67] Recht auf Verteidigung, Parteistellung des Geschädigten
+###### § 65[^68] Recht auf Verteidigung, Parteistellung des Geschädigten
 
 <sup>1</sup> In den Fällen gemäss § 18 Abs. 2 bestellt der Untersuchungsrichter den amtlichen Verteidiger.
 
 <sup>2</sup> Der bekannte Geschädigte sowie das bekannte Opfer mit Zustelladresse in der Schweiz sind anzufragen, ob sie die Bestrafung des Täters verlangen (Strafkläger) oder lediglich Zivilansprüche (Zivilkläger) geltend machen wollen.
 
-###### § 66[^68] Teilnahme an Untersuchungshandlungen
+###### § 66[^69] Teilnahme an Untersuchungshandlungen
 
 <sup>1</sup> Die Parteien können dem Untersuchungsrichter Beweisaufnahmen beantragen.
 
@@ -657,7 +657,7 @@ Ist der Täter unbekannt, oder befindet sich der Angeschuldigte ausser Bereich d
 
 <sup>4</sup> In gleicher Weise ist dem Verteidiger der schriftliche und mündliche Verkehr mit dem verhafteten Angeschuldigten zu gewähren.
 
-###### § 67[^69] Ergänzung der Untersuchung
+###### § 67[^70] Ergänzung der Untersuchung
 
 <sup>1</sup> Findet der Untersuchungsrichter, der Zweck der Untersuchung sei erreicht, setzt er den Parteien eine Frist von mindestens zehn Tagen an, innert der sie eine Ergänzung der Untersuchung beantragen können. Der Untersuchungsrichter weist den Geschädigten und das Opfer darauf hin, dass innert dieser Frist auch allfällige privatrechtliche Ansprüche geltend zu machen sind. Befindet sich der Angeschuldigte in Untersuchungshaft, kann die Frist auf fünf Tage beschränkt werden.
 
@@ -665,7 +665,7 @@ Ist der Täter unbekannt, oder befindet sich der Angeschuldigte ausser Bereich d
 
 <sup>3</sup> Lehnt der Untersuchungsrichter die Anträge ab, steht es den Parteien frei, sie dem Gericht erneut zu unterbreiten.
 
-###### § 68[^70] Akteneinsicht, Verkehr mit dem Verteidiger
+###### § 68[^71] Akteneinsicht, Verkehr mit dem Verteidiger
 
 <sup>1</sup> Mit der Fristansetzung zur Untersuchungsergänzung steht den Parteien das Recht zu, die Akten einzusehen.
 
@@ -679,13 +679,13 @@ Sind die Beweisanträge erledigt, schliesst der Untersuchungsrichter die Untersu
 
 ## 3. Einstellung der Untersuchung
 
-###### § 70[^71] Allgemeinen Im
+###### § 70[^72] Allgemeinen Im
 
 <sup>1</sup> Liegt nach Durchführung des Verfahrens gemäss § 67 kein Grund zur weiteren Verfolgung vor, ist die Untersuchung durch die Untersuchungsbehörde und nach Überweisung zur Anklage durch die Anklagebehörde einzustellen.
 
 <sup>2</sup> Der Staatsanwalt kann innert zehn Tagen die Einstellungsverfügung der Untersuchungsbehörden aufheben.
 
-###### § 71[^72] Unzurechnungsfähigkeit Bei
+###### § 71[^73] Unzurechnungsfähigkeit Bei
 
 Wird das Verfahren wegen Unzurechnungsfähigkeit des Angeschuldigten eingestellt, hat die Anklagebehörde, sofern eine Massnahme angebracht erscheint, die Akten dem in der Sache zuständigen Gericht zu überweisen.
 
@@ -711,11 +711,11 @@ Die Anklage bezeichnet:
 - d) die Beweismittel für die Hauptverhandlung,
 - e) das zuständige Gericht.
 
-###### § 75[^73] Zustellung
+###### § 75[^74] Zustellung
 
 Die Anklage wird den Parteien zugestellt mit dem Hinweis, dass gegen die Zuständigkeit des angerufenen Gerichts innert zehn Tagen Beschwerde beim Kantonsgericht erhoben werden kann.
 
-###### § 76[^74]
+###### § 76[^75]
 
 ###### § 77 Tod des Angeklagten
 
@@ -731,7 +731,7 @@ Ist Anklage erhoben, können beim Tode des Angeklagten seine Verwandten und Vers
 
 <sup>3</sup> Sind die Voraussetzungen der Strafverfolgung vor Eröffnung der Hauptverhandlung nicht mehr gegeben, verfügt er die Einstellung des Verfahrens. Vorbehalten bleibt § 77.
 
-###### § 79[^75] Ergänzung der Untersuchung
+###### § 79[^76] Ergänzung der Untersuchung
 
 <sup>1</sup> Im erstinstanzlichen Verfahren kann der Gerichtspräsident oder der Einzelrichter die Anklage an die Anklagebehörde zur Änderung oder zur Vervollständigung der Untersuchung innert angemessener Frist zurückweisen,
 
@@ -739,7 +739,7 @@ Ist Anklage erhoben, können beim Tode des Angeklagten seine Verwandten und Vers
 
 <sup>3</sup> Wird die Frist nicht eingehalten, wird Verzicht der Anklagebehörde auf Vorkehren im Sinne von Abs. 1 angenommen.
 
-###### § 80[^76] Ergänzung der Beweismittel
+###### § 80[^77] Ergänzung der Beweismittel
 
 <sup>1</sup> Es ist Sache der Parteien, die Vorladung einzelner Zeugen und Sachverständiger oder andere Beweismassnahmen zu beantragen. Die Anklage hat darauf hinzuweisen.
 
@@ -747,7 +747,7 @@ Ist Anklage erhoben, können beim Tode des Angeklagten seine Verwandten und Vers
 
 <sup>3</sup> Die Beweiseingaben sind dem Ankläger zur Vernehmlassung und eventuellen Ergänzung der Beweismittel mitzuteilen.
 
-###### § 81[^77] Anordnung von Beweismassnahmen
+###### § 81[^78] Anordnung von Beweismassnahmen
 
 Der Präsident kann von sich aus Zeugen oder Sachverständige vorladen oder andere Beweismassnahmen treffen oder ablehnen. Werden Beweismassnahmen abgelehnt, sind die Parteien berechtigt, ihre Anträge an das Gericht zu stellen.
 
@@ -777,7 +777,7 @@ Der Präsident kann von sich aus Zeugen oder Sachverständige vorladen oder ande
 
 <sup>4</sup> Der Präsident kann auf schriftliches Gesuch hin einen Angeklagten aus wichtigen Gründen vom persönlichen Erscheinen vor Gericht befreien.
 
-###### § 85[^78] Verfahren bei Abwesenheit des Angeklagten
+###### § 85[^79] Verfahren bei Abwesenheit des Angeklagten
 
 <sup>1</sup> Kann der Angeklagte nicht vor Gericht gestellt werden, vertagt das Gericht die Hauptverhandlung, wenn es das persönliche Erscheinen des Angeklagten als notwendig erachtet.
 
@@ -785,7 +785,7 @@ Der Präsident kann von sich aus Zeugen oder Sachverständige vorladen oder ande
 
 <sup>3</sup> Das Gesuch um Aufhebung hemmt den Vollzug des Urteils nur, wenn der Präsident es verfügt.
 
-###### § 86[^79] Teilnahme des Geschädigten
+###### § 86[^80] Teilnahme des Geschädigten
 
 <sup>1</sup> Dem Geschädigten und dem Opfer ist das persönliche Erscheinen vor Gericht freigestellt.
 
@@ -837,7 +837,7 @@ Der Präsident kann von sich aus Zeugen oder Sachverständige vorladen oder ande
 
 <sup>2</sup> In gleicher Weise können Fragen an den Angeklagten gestellt werden.
 
-###### § 93[^80] Ergänzung und Berichtigung der Anklage
+###### § 93[^81] Ergänzung und Berichtigung der Anklage
 
 <sup>1</sup> Bis zum Schluss des Beweisverfahrens steht dem Staatsanwalt das Recht zu, die Anklage zu ergänzen, zu berichtigen oder zurückzuziehen. Den anderen Parteien ist Gelegenheit zu geben, sich dazu zu äussern.
 
@@ -847,7 +847,7 @@ Der Präsident kann von sich aus Zeugen oder Sachverständige vorladen oder ande
 
 <sup>4</sup> Das Gericht kann den Untersuchungsrichter mit Ergänzungen der Untersuchung beauftragen.
 
-###### § 94[^81] Parteivorträge
+###### § 94[^82] Parteivorträge
 
 <sup>1</sup> Nach Schluss des Beweisverfahrens folgen die Parteivorträge.
 
@@ -863,7 +863,7 @@ Der Präsident kann von sich aus Zeugen oder Sachverständige vorladen oder ande
 
 <sup>3</sup> Erweist sich die Beurteilung aus prozessrechtlichen Gründen als unzulässig, wird das Verfahren eingestellt.
 
-###### § 96[^82] Stellung des Richters zur Anklage
+###### § 96[^83] Stellung des Richters zur Anklage
 
 <sup>1</sup> Der Richter urteilt nach freiem Ermessen, ist aber bezüglich Sachverhalt an die Anklage gebunden.
 
@@ -871,7 +871,7 @@ Der Präsident kann von sich aus Zeugen oder Sachverständige vorladen oder ande
 
 <sup>3</sup> Eine Verurteilung auf Grund einer anderen Strafbestimmung als der in der Anklage angerufenen darf jedoch nur erfolgen, wenn der Angeklagte vorher darauf hingewiesen und ihm Gelegenheit gegeben wurde, sich dazu auszusprechen. Zu diesem Zweck ist die Urteilsberatung zu unterbrechen und die Parteiverhandlung wieder aufzunehmen.
 
-###### § 97[^83] Sicherheitshaft
+###### § 97[^84] Sicherheitshaft
 
 <sup>1</sup> Lautet das Urteil auf eine unbedingt vollziehbare Freiheitsstrafe oder eine freiheitsentziehende Massnahme, und ist zu befürchten, dass sich die verurteilte Person dem Vollzug entzieht, kann der Präsident bis zum Entscheid der Vollzugsbehörde die Sicherheitshaft anordnen.
 
@@ -883,9 +883,9 @@ Der Präsident kann von sich aus Zeugen oder Sachverständige vorladen oder ande
 
 Die Vorschriften über die Vorbereitung und Durchführung der Hauptverhandlung finden Anwendung unter Vorbehalt der nachfolgenden Bestimmungen.
 
-###### § 99[^84]
+###### § 99[^85]
 
-###### § 100[^85] Teilnahme des öffentlichen Anklägers
+###### § 100[^86] Teilnahme des öffentlichen Anklägers
 
 <sup>1</sup> Dem öffentlichen Ankläger ist es freigestellt, an der Hauptverhandlung persönlich teilzunehmen oder dem Gericht schriftliche Anträge einzureichen.
 
@@ -897,9 +897,9 @@ Die Vorschriften über die Vorbereitung und Durchführung der Hauptverhandlung f
 
 <sup>2</sup> Die Parteien können auf die Vorträge verzichten und die Würdigung der Akten dem Richter überlassen.
 
-## 8. Der Straf- und Massnahmebefehl[^86]
+## 8. Der Straf- und Massnahmebefehl[^87]
 
-###### § 102[^87]
+###### § 102[^88]
 
 <sup>1</sup> Hat der Angeschuldigte den Sachverhalt unterschriftlich eingestanden, erlässt der Untersuchungsrichter einen Straf- bzw. Massnahmebefehl, wenn er eine Freiheitsstrafe von nicht mehr als sechs Monaten und/oder eine Geldstrafe von nicht mehr als 180 Tagessätzen oder gemeinnützige Arbeit oder eine nicht freiheitsentziehende Massnahme für angemessen hält.
 
@@ -919,9 +919,9 @@ Die Vorschriften über die Vorbereitung und Durchführung der Hauptverhandlung f
 
 <sup>9</sup> Wird keine Einsprache erhoben, oder wird sie zurückgezogen, kommt dem Straf- bzw. Massnahmebefehl die Wirkung eines Urteils zu.
 
-## 9. Selbstständiges Einziehungs- oder Verwendungsverfahren[^88]
+## 9. Selbstständiges Einziehungs- oder Verwendungsverfahren[^89]
 
-###### § 103[^89] Einziehung
+###### § 103[^90] Einziehung
 
 <sup>1</sup> Unterliegt ein Gegenstand oder Vermögenswert der Einziehung nach Art. 69 bis 72 des Strafgesetzbuches, wird darüber eine besondere Untersuchung geführt:
 
@@ -930,7 +930,7 @@ Die Vorschriften über die Vorbereitung und Durchführung der Hauptverhandlung f
 
 <sup>2</sup> Zuständig ist die Untersuchungsbehörde, die sachlich zuständig wäre.
 
-###### § 104[^90] Einziehungsverfügung
+###### § 104[^91] Einziehungsverfügung
 
 <sup>1</sup> Sind die Voraussetzungen für eine Einziehung erfüllt, so erlässt der Untersuchungsrichter eine Einziehungsverfügung und entscheidet nach Möglichkeit über eine Verwendung zu Gunsten des Geschädigten (Art. 73 des Strafgesetzbuches).
 
@@ -938,7 +938,7 @@ Die Vorschriften über die Vorbereitung und Durchführung der Hauptverhandlung f
 
 <sup>3</sup> Ist nach Abschluss eines Einziehungsverfahrens über die Verwendung zu Gunsten des Geschädigten zu entscheiden, wird dafür nachträglich ein selbstständiges Verfahren nach den Bestimmungen dieses Abschnitts durchgeführt.
 
-###### § 104a[^91] Einsprache
+###### § 104a[^92] Einsprache
 
 <sup>1</sup> Gegen die Einziehungsverfügung können der Betroffene und der Staatsanwalt innert zehn Tagen Einsprache beim Untersuchungsrichter erheben.
 
@@ -956,7 +956,7 @@ Die Vorschriften über die Vorbereitung und Durchführung der Hauptverhandlung f
 
 Die Bestimmungen des I. und II. Teiles dieser Verordnung finden sinngemäss Anwendung, soweit nichts anderes bestimmt wird.
 
-###### § 107[^92] Verhaft
+###### § 107[^93] Verhaft
 
 <sup>1</sup> Personen, welche bei einer Übertretung betroffen werden und in der Schweiz keinen festen Wohnsitz haben oder sich nicht ausweisen können und nicht sofort für Busse und allfällige Kosten Sicherheit leisten, sind sofort der zuständigen Behörde zuzuführen. Die Untersuchungshaft darf höchstens 24 Stunden dauern.
 
@@ -978,11 +978,11 @@ Erscheint der Tatbestand durch den Bericht einer Behörde oder eines Beamten gen
 
 In den übrigen Fällen erlässt der Untersuchungsrichter eine Strafverfügung.
 
-###### § 111[^93] Einsprache
+###### § 111[^94] Einsprache
 
 Der Bestrafte und der Staatsanwalt können innert zehn Tagen Einsprache beim Untersuchungsrichter erheben.
 
-###### § 112[^94] Ergänzung der Untersuchung, Weisung an Einzelrichter
+###### § 112[^95] Ergänzung der Untersuchung, Weisung an Einzelrichter
 
 <sup>1</sup> Wird Einsprache erhoben, ist der Bestrafte aufzufordern, seine Beweismittel anzugeben. Hierauf sind die noch notwendigen Untersuchungshandlungen vorzunehmen; der Bestrafte ist einzuvernehmen.
 
@@ -992,21 +992,21 @@ Der Bestrafte und der Staatsanwalt können innert zehn Tagen Einsprache beim Unt
 
 <sup>4</sup> Der Bestrafte kann die Einsprache mit Zustimmung des Untersuchungsrichters bis zum Abschluss des Beweisverfahrens zurückziehen.
 
-# IV. Teil Das Verfahren gegen Jugendliche[^95]
+# IV. Teil Das Verfahren gegen Jugendliche[^96]
 
-###### § 113[^96] Anwendbares Verfahren
+###### § 113[^97] Anwendbares Verfahren
 
 <sup>1</sup> Das Verfahren gegen Jugendliche richtet sich nach den Art. 5 ff. und 39 ff. des Jugendstrafgesetzes. Im Übrigen sind die Vorschriften des ordentlichen Verfahrens sinngemäss anzuwenden, soweit sie den folgenden Bestimmungen nicht widersprechen.
 
 <sup>2</sup> Für die Verteidigung gilt insbesondere Art. 40 des Jugendstrafgesetzes.
 
-###### § 114[^97] Beschränkte Öffentlichkeit
+###### § 114[^98] Beschränkte Öffentlichkeit
 
 <sup>1</sup> Das Verfahren ist unter Vorbehalt von Art. 39 Abs. 2 des Jugendstrafgesetzes nicht öffentlich.
 
 <sup>2</sup> Ferner können die Eltern, der Vormund, die Vertreter der zuständigen Vormundschafts-, Fürsorge- und Schulbehörde und die Bewährungshilfe zu den nicht öffentlichen Verhandlungen zugelassen werden oder es kann ihnen Akteneinsicht gewährt werden.
 
-###### § 115[^98] Berichterstattung
+###### § 115[^99] Berichterstattung
 
 <sup>1</sup> Die Berichterstattung in den Medien ist nur mit Bewilligung der Untersuchungsbehörde oder des Gerichtspräsidenten zulässig.
 
@@ -1014,15 +1014,15 @@ Der Bestrafte und der Staatsanwalt können innert zehn Tagen Einsprache beim Unt
 
 <sup>3</sup> Der Angeschuldigte oder dessen gesetzlicher Vertreter ist in jedem Fall vorher anzuhören.
 
-###### § 116[^99] Kenntnisgabe an gesetzliche Vertreter und Behörden
+###### § 116[^100] Kenntnisgabe an gesetzliche Vertreter und Behörden
 
 Der gesetzliche Vertreter des Jugendlichen und gegebenenfalls die zuständige Vormundschafts- und Fürsorgebehörde sind über Untersuchungshandlungen und die Anordnung vorsorglicher Schutzmassnahmen in der Regel unverzüglich in Kenntnis zu setzen.
 
-###### § 117[^100] Änderung von Massnahmen
+###### § 117[^101] Änderung von Massnahmen
 
 Die Vollzugsbehörde entscheidet über Änderungen im Sinne von Art. 18 des Jugendstrafgesetzes. Für härtere Massnahmen gelangt sie an die zuständige Jugendanwaltschaft, die vorsorgliche Massnahmen anordnen kann.
 
-###### § 118[^101] Zusammenarbeit
+###### § 118[^102] Zusammenarbeit
 
 <sup>1</sup> Den Jugendanwälten steht die Bewährungshilfe zur Verfügung, die rechtzeitig beizuziehen ist. Sie können auch die Dienste der Vormundschafts- und Schulbehörden sowie die Sozialdienste in Anspruch nehmen.
 
@@ -1030,9 +1030,9 @@ Die Vollzugsbehörde entscheidet über Änderungen im Sinne von Art. 18 des Juge
 
 <sup>3</sup> Dem Jugendanwalt steht das Recht zu, die Beschlüsse der Behörden des Zivilrechts anzufechten.
 
-###### § 119 -131[^102]
+###### § 119 -131[^103]
 
-###### § 132[^103] Verfügung und Anklage
+###### § 132[^104] Verfügung und Anklage
 
 <sup>1</sup> Der Jugendanwalt führt die Untersuchung und hört den Jugendlichen und dessen gesetzlichen Vertreter an, falls sich eine Anhörung zur Abklärung des Sachverhalts oder der persönlichen Verhältnisse als notwendig erweist.
 
@@ -1042,7 +1042,7 @@ Die Vollzugsbehörde entscheidet über Änderungen im Sinne von Art. 18 des Juge
 
 <sup>4</sup> In den übrigen Fällen erhebt der Jugendanwalt beim kantonalen Jugendgericht oder beim Einzelrichter in Strafsachen Anklage. Vorbehalten bleibt § 37 Abs. 2 der Gerichtsordnung.
 
-###### § 133[^104] Einsprache
+###### § 133[^105] Einsprache
 
 <sup>1</sup> Gegen die Massnahme- oder Strafverfügung können der Bestrafte, dessen gesetzlicher Vertreter, das Opfer und der Staatsanwalt innert zehn Tagen beim Jugendanwalt Einsprache erheben.
 
@@ -1050,9 +1050,9 @@ Die Vollzugsbehörde entscheidet über Änderungen im Sinne von Art. 18 des Juge
 
 <sup>3</sup> Hält der Jugendanwalt an der Verfügung fest oder erfolgt gegen seinen neuen Entscheid wiederum Einsprache, werden die Akten dem kantonalen Jugendgericht oder dem Einzelrichter in Strafsachen überwiesen. Die Verfügung ersetzt die Anklage.
 
-# V. Teil Öffentlichkeit und Personenschutz[^105]
+# V. Teil Öffentlichkeit und Personenschutz[^106]
 
-###### § 134[^106] Öffentlichkeit des Verfahrens
+###### § 134[^107] Öffentlichkeit des Verfahrens
 
 <sup>1</sup> Strafverfahren sind mit Ausnahme des Untersuchungs- und Anklageverfahrens öffentlich.
 
@@ -1060,7 +1060,7 @@ Die Vollzugsbehörde entscheidet über Änderungen im Sinne von Art. 18 des Juge
 
 <sup>3</sup> Zur Gerichtsberichterstattung kann in Ausnahmefällen Einsicht in die Verfahrensakten gewährt werden.
 
-###### § 134a[^107] Orientierung der Öffentlichkeit
+###### § 134a[^108] Orientierung der Öffentlichkeit
 
 <sup>1</sup> Die Untersuchungs- und Anklagebehörde sowie im Gerichtsverfahren der Gerichtspräsident sind befugt, die Medien zuhanden der Öffentlichkeit über ein Strafverfahren zu orientieren.
 
@@ -1070,7 +1070,7 @@ Die Vollzugsbehörde entscheidet über Änderungen im Sinne von Art. 18 des Juge
 
 <sup>4</sup> Die Untersuchungsbehörde kann das Polizeikommando mit der Information der Öffentlichkeit beauftragen.
 
-###### § 134b[^108] Personenschutz
+###### § 134b[^109] Personenschutz
 
 <sup>1</sup> Bei dringendem Verdacht auf Straftaten, insbesondere gegen Leib und Leben oder die sexuelle Integrität, informiert der Untersuchungsrichter die gefährdeten oder in Schulen, Heimen, Spitälern oder Freizeitorganisationen verantwortlichen Personen, wenn dies zum Schutz der gefährdeten Personen erforderlich erscheint.
 
@@ -1082,7 +1082,7 @@ Die Vollzugsbehörde entscheidet über Änderungen im Sinne von Art. 18 des Juge
 
 ## 1. Allgemeine Bestimmungen
 
-###### § 135[^109] Legimitation
+###### § 135[^110] Legimitation
 
 <sup>1</sup> Die Rechtsmittel stehen zu:
 
@@ -1112,9 +1112,9 @@ Hat ein Rechtsmittel zur Folge, dass ein Entscheid zugunsten eines Angeklagten a
 
 <sup>3</sup> Wird im Zivilpunkt Berufung erklärt und ist wegen des Schuldspruches oder Strafmasses nur die Nichtigkeitsbeschwerde gegeben, entscheidet das Kantonsgericht im Berufungsverfahren auch über die Nichtigkeitsbeschwerde.
 
-###### § 139[^110] Sicherstellung und Tragung der Kosten
+###### § 139[^111] Sicherstellung und Tragung der Kosten
 
-<sup>1</sup> Der Geschädigte und das Opfer sind zur Sicherstellung der Kosten und einer allfälligen Entschädigung verpflichtet, wenn sie Einsprache, Berufung oder Nichtigkeitsbeschwerde wegen des Schuldspruches oder des Strafmasses erklären. Vorbehalten bleiben § 19 Abs. 2 Strafprozessordnung sowie die Bestimmungen des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz).[^111]
+<sup>1</sup> Der Geschädigte und das Opfer sind zur Sicherstellung der Kosten und einer allfälligen Entschädigung verpflichtet, wenn sie Einsprache, Berufung oder Nichtigkeitsbeschwerde wegen des Schuldspruches oder des Strafmasses erklären. Vorbehalten bleiben § 19 Abs. 2 Strafprozessordnung sowie die Bestimmungen des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz).[^112]
 
 <sup>2</sup> Für die Kostenvorschuss- und Kautionspflicht im Zusammenhang mit der Beurteilung privatrechtlicher Ansprüche sind die Bestimmungen der Zivilprozessordnung anwendbar.
 
@@ -1124,7 +1124,7 @@ Hat ein Rechtsmittel zur Folge, dass ein Entscheid zugunsten eines Angeklagten a
 
 ## 2. Die Beschwerde
 
-###### § 140[^112] Zulässigkeit
+###### § 140[^113] Zulässigkeit
 
 <sup>1</sup> Die Beschwerde ist zulässig, sofern das Gesetz sie nicht ausdrücklich ausschliesst:
 
@@ -1139,7 +1139,7 @@ Hat ein Rechtsmittel zur Folge, dass ein Entscheid zugunsten eines Angeklagten a
 
 <sup>2</sup> Beschlüsse, die das Gericht während der Hauptverhandlung erlassen hat, können nur mit der gegen das Urteil eingelegten Berufung oder Nichtigkeitsbeschwerde angefochten werden.
 
-###### § 141a[^113] Aufschiebende Wirkung
+###### § 141a[^114] Aufschiebende Wirkung
 
 Die Beschwerde hemmt den Vollzug nur, wenn dies von der Beschwerdeinstanz verfügt wird.
 
@@ -1149,7 +1149,7 @@ Für das Verfahren gelten die Bestimmungen der Gerichtsordnung.
 
 ## 3. Die Berufung
 
-###### § 143[^114] Zulässigkeit
+###### § 143[^115] Zulässigkeit
 
 Die Berufung ist zulässig gegen Urteile wegen Verbrechen und Vergehen.
 
@@ -1161,7 +1161,7 @@ Die Berufung hemmt Rechtskraft und Vollstreckbarkeit des Urteils im Umfang der B
 
 Das Kantonsgericht überprüft Verfahren und Entscheid der ersten Instanz im Rahmen der Berufungsanträge.
 
-###### § 146[^115] Frist und Form
+###### § 146[^116] Frist und Form
 
 <sup>1</sup> Die Berufung ist innert zehn Tagen seit Zustellung des begründeten Urteils schriftlich bei der ersten Instanz zu erklären.
 
@@ -1169,7 +1169,7 @@ Das Kantonsgericht überprüft Verfahren und Entscheid der ersten Instanz im Rah
 
 <sup>3</sup> Die Berufungserklärung ist mit den Akten und allfälligen Bemerkungen unverzüglich an die Berufungsinstanz weiterzuleiten, unter Mitteilung an die andern Parteien.
 
-###### § 147[^116] Prüfung der Berufungserklärung, Anschlussberufung
+###### § 147[^117] Prüfung der Berufungserklärung, Anschlussberufung
 
 <sup>1</sup> Findet der Präsident des Kantonsgerichtes die Voraussetzungen der Berufung als nicht erfüllt, weist er sie zurück und setzt eine kurze Frist an zur Erklärung, ob an der Berufung festgehalten werde.
 
@@ -1177,7 +1177,7 @@ Das Kantonsgericht überprüft Verfahren und Entscheid der ersten Instanz im Rah
 
 <sup>3</sup> Wird die Berufung vor Beginn der Hauptverhandlung zurückgezogen, fällt auch die Anschlussberufung dahin.
 
-###### § 148[^117] Verfahren
+###### § 148[^118] Verfahren
 
 <sup>1</sup> Für das Verfahren vor Kantonsgericht gelten vorbehältlich der Berufungsbestimmungen diejenigen über das Verfahren vor erster Instanz.
 
@@ -1194,13 +1194,13 @@ In diesen Fällen wird in der Regel ein einfacher Schriftenwechsel angesetzt.
 
 <sup>2</sup> Neue Beweismittel sind zulässig. Mit der Durchführung der neuen Beweisaufnahmen kann der Untersuchungsrichter beauftragt werden. Die Parteien sind zur Teilnahme vorzuladen. Haben sie nicht teilgenommen, ist ihnen vom Beweisergebnis vor der Hauptverhandlung Kenntnis zu geben.
 
-###### § 150[^118] Dispens vom Erscheinen: Ausbleiben des Berufungsklägers
+###### § 150[^119] Dispens vom Erscheinen: Ausbleiben des Berufungsklägers
 
 <sup>1</sup> Der Präsident kann Parteien, deren Anwesenheit vor Kantonsgericht nicht erforderlich ist, vom Erscheinen befreien.
 
 <sup>2</sup> Hat der Präsident den Berufungskläger vom persönlichen Erscheinen nicht befreit und bleibt dieser der Verhandlung ohne genügende Entschuldigung fern, wird die Berufung abgeschrieben.
 
-###### § 151[^119] Rückweisung an die Vorinstanz
+###### § 151[^120] Rückweisung an die Vorinstanz
 
 Eine Rückweisung an die erste Instanz findet nur statt, wenn diese über einen Anklagepunkt nicht entschieden hat und eine Partei die Rückweisung beantragt, oder wenn ein schwerer Verfahrensmangel vorliegt.
 
@@ -1220,7 +1220,7 @@ Gegen Urteile, die nicht der Berufung unterliegen, ist die Nichtigkeitsbeschwerd
 
 <sup>2</sup> Das Kantonsgericht überprüft Verfahren und Entscheid der ersten Instanz im Rahmen der Beschwerdeanträge.
 
-###### § 154[^120] Frist und Form
+###### § 154[^121] Frist und Form
 
 <sup>1</sup> Die Nichtigkeitsbeschwerde ist innert zehn Tagen seit Zustellung des begründeten Urteils bei der ersten Instanz schriftlich und begründet einzureichen.
 
@@ -1242,7 +1242,7 @@ Gegen Urteile, die nicht der Berufung unterliegen, ist die Nichtigkeitsbeschwerd
 
 ## 5. Die Revision
 
-###### § 157[^121] Voraussetzungen
+###### § 157[^122] Voraussetzungen
 
 Ein rechtskräftig erledigtes Strafverfahren kann jederzeit wieder aufgenommen werden, wenn
 
@@ -1251,37 +1251,37 @@ Ein rechtskräftig erledigtes Strafverfahren kann jederzeit wieder aufgenommen w
 - c) seit Erlass des Entscheides ein anderer ausgefällt wurde, der mit dem früheren unvereinbar ist,
 - d) der Entscheid einer internationalen Behörde es erfordert.
 
-###### § 157a[^122] Berechtigung
+###### § 157a[^123] Berechtigung
 
 <sup>1</sup> Die Revision kann vom Verurteilten, der Staatsanwaltschaft, der Jugendanwaltschaft und dem Opfer unter den Voraussetzungen von Art. 8 Abs. 1 Buchst. c des Opferhilfegesetzes verlangt werden.
 
 <sup>2</sup> Zugunsten des Verurteilten können nach dessen Ableben auch der Ehegatte, die Verwandten in gerader Linie bis und mit zweitem Grad oder bei deren Fehlen die Geschwister die Revision verlangen.
 
-###### § 157b[^123] Frist und Tragweite
+###### § 157b[^124] Frist und Tragweite
 
 <sup>1</sup> Die Revision ist an keine Frist gebunden. Zuungunsten eines Freigesprochenen oder Verurteilten kann sie nur verlangt werden, wenn die Verfolgungsverjährung noch nicht eingetreten ist.
 
 <sup>2</sup> Die Revision erstreckt sich von Gesetzes wegen auf alle Beteiligten der strafbaren Handlung, die Gegenstand des Urteils war und wofür Revision verlangt wird.
 
-###### § 157c[^124] Form und Wirkung
+###### § 157c[^125] Form und Wirkung
 
 <sup>1</sup> Das Gesuch ist beim Kantonsgericht einzureichen. Die Revisionsgründe und die Beweismittel sind anzugeben.
 
 <sup>2</sup> Das Gesuch hemmt den Vollzug des Urteils nur, wenn der Präsident dies verfügt.
 
-###### § 157d[^125] Verfahren – a) Im allgemeinen
+###### § 157d[^126] Verfahren – a) Im allgemeinen
 
 <sup>1</sup> Erweist sich das Gesuch nicht zum vornherein als unbegründet, so ordnet der Präsident die zur Prüfung des Gesuches erforderlichen Erhebungen und Beweisaufnahmen an. Er kann den Untersuchungsrichter mit der Durchführung betrauen.
 
 <sup>2</sup> Der Präsident kann schon vor dem Entscheid des Kantonsgerichtes die einstweilige Freilassung des Verurteilten verfügen oder die Untersuchungshaft anordnen.
 
-###### § 157e[^126] b) Vernehmlassung
+###### § 157e[^127] b) Vernehmlassung
 
 <sup>1</sup> Sind die Erhebungen oder Beweisaufnahmen durchgeführt, so setzt der Präsident den Parteien eine Frist zur Vernehmlassung und Einreichung schriftlicher Anträge.
 
 <sup>2</sup> Zu diesem Zwecke sind den Parteien die Akten aufzulegen.
 
-###### § 157f[^127] c) Entscheid: – aa) Mündliche Verhandlung
+###### § 157f[^128] c) Entscheid: – aa) Mündliche Verhandlung
 
 <sup>1</sup> Hierauf entscheidet das Kantonsgericht über das Gesuch.
 
@@ -1289,15 +1289,15 @@ Ein rechtskräftig erledigtes Strafverfahren kann jederzeit wieder aufgenommen w
 
 <sup>3</sup> Auf Begehren einer Partei kann eine mündliche Verhandlung angeordnet werden. Es ist der Gegenpartei freigestellt, persönlich vor Gericht zu erscheinen oder schriftliche Anträge einzureichen.
 
-###### § 157g[^128] bb) Zugunsten des Verurteilten
+###### § 157g[^129] bb) Zugunsten des Verurteilten
 
 Sofern die Revision zugunsten des Verurteilten erfolgt, kann das Kantonsgericht sofort das Urteil fällen.
 
-###### § 157h[^129] cc) Übrige Fälle
+###### § 157h[^130] cc) Übrige Fälle
 
 In den übrigen Fällen entscheidet das Kantonsgericht, ob die Sache an die Untersuchungsbehörde oder zur neuen Hauptverhandlung an das erstinstanzliche Gericht zu weisen ist.
 
-###### § 157i[^130] dd) Weiteres Verfahren
+###### § 157i[^131] dd) Weiteres Verfahren
 
 Das weitere Verfahren richtet sich nach den Bestimmungen dieser Verordnung.
 
@@ -1309,7 +1309,7 @@ Das weitere Verfahren richtet sich nach den Bestimmungen dieser Verordnung.
 
 Soweit das Bundesrecht für den Vollzug von Strafen und Massnahmen Erleichterungen gestattet, können die Vollzugsbehörden diese anwenden.
 
-###### § 159[^131] Vollstreckbarkeit, Vollzugsbehörden
+###### § 159[^132] Vollstreckbarkeit, Vollzugsbehörden
 
 <sup>1</sup> Vollstreckbar sind rechtskräftige Entscheide. Vorbehalten bleiben besondere Anordnungen über die aufschiebende Wirkung von Rechtsmitteln.
 
@@ -1319,7 +1319,7 @@ Soweit das Bundesrecht für den Vollzug von Strafen und Massnahmen Erleichterung
 
 <sup>4</sup> Veröffentlichungen und Mitteilungen an die Strafregisterbehörden besorgen die Gerichtskanzleien.
 
-###### § 159a[^132] Vorzeitiger Antritt des Straf- und Massnahmevollzugs
+###### § 159a[^133] Vorzeitiger Antritt des Straf- und Massnahmevollzugs
 
 <sup>1</sup> Auf Ersuchen des Angeschuldigten, der eine Freiheitsstrafe oder eine freiheitsentziehende Massnahme zu erwarten hat, kann die im Strafverfahren zuständige Instanz den vorzeitigen Antritt des Straf- oder Massnahmevollzugs anordnen. Sie macht den Angeschuldigten auf diese Möglichkeit aufmerksam, sobald es der Verfahrensstand erlaubt.
 
@@ -1327,11 +1327,11 @@ Soweit das Bundesrecht für den Vollzug von Strafen und Massnahmen Erleichterung
 
 <sup>3</sup> Haftbeschwerden im Sinne von § 28 und Haftentlassungsgesuche im Sinne von § 32 Abs. 3 bleiben jederzeit möglich.
 
-###### § 160[^133] Rechtsmittel
+###### § 160[^134] Rechtsmittel
 
 Verfügungen der Strafvollzugsbehörden können innert zehn Tagen seit Zustellung beim Verwaltungsgericht angefochten werden.
 
-###### § 161[^134] Zeitpunkt
+###### § 161[^135] Zeitpunkt
 
 <sup>1</sup> Strafen und freiheitsentziehende Massnahmen sind sofort zu vollziehen.
 
@@ -1343,27 +1343,27 @@ Verfügungen der Strafvollzugsbehörden können innert zehn Tagen seit Zustellun
 
 <sup>2</sup> Der Regierungsrat ist ermächtigt, mit ausserkantonalen staatlichen und privaten Anstalten Vereinbarungen über den Vollzug von Strafen und Massnahmen zu treffen.
 
-###### § 163[^135] Geldstrafen und Bussen
+###### § 163[^136] Geldstrafen und Bussen
 
 <sup>1</sup> Der Vollzug der Geldstrafen und Bussen erfolgt nach den Art. 35 ff. und 106 ff. des Strafgesetzbuches.
 
 <sup>2</sup> Die Vollzugsbehörde wird mit dem Vollzug der Ersatzfreiheitsstrafe beauftragt.
 
-###### § 164[^136] Vollzugskosten
+###### § 164[^137] Vollzugskosten
 
 <sup>1</sup> Die Kosten des Vollzugs einer Freiheitsstrafe oder einer Massnahme trägt der Staat.
 
 <sup>2</sup> Die verurteilte Person hat diese Kosten zu ersetzen, soweit dadurch ihre Resozialisierung nicht gefährdet wird. Vorbehalten bleiben Art. 380 des Strafgesetzbuches und Art. 43 des Jugendstrafgesetzes.
 
-###### § 165[^137]
+###### § 165[^138]
 
-###### § 166[^138] Anfall von Geldstrafen, Bussen und Einziehungen
+###### § 166[^139] Anfall von Geldstrafen, Bussen und Einziehungen
 
 <sup>1</sup> Die durch kantonale Gerichte oder Behörden ausgesprochenen Geldstrafen und Bussen werden zuhanden des Kantons, die übrigen zuhanden des Bezirks eingezogen, soweit nicht eine abweichende Regelung besteht.
 
 <sup>2</sup> Die gleiche Regelung gilt für den Erlös aus eingezogenen Gegenständen, verfallenen Sicherheitsleistungen, Geschenken oder anderen Zuwendungen, soweit er nicht dem Geschädigten oder dem Opfer zuerkannt wurde.
 
-###### § 167[^139] Vollzugsverfügung nach StGB
+###### § 167[^140] Vollzugsverfügung nach StGB
 
 <sup>1</sup> Die Vollzugsbehörde ist zuständig für Entscheide, die im Strafgesetzbuch vorgesehen und nicht dem Gericht vorbehalten sind.
 
@@ -1382,7 +1382,7 @@ Verfügungen der Strafvollzugsbehörden können innert zehn Tagen seit Zustellun
 
 <sup>3</sup> Für den Vollzug gemeinnütziger Arbeit (Art. 375) kann der Regierungsrat eine besondere Verwaltungsstelle oder Institution bestimmen.
 
-###### § 168[^140] Verfahren
+###### § 168[^141] Verfahren
 
 <sup>1</sup> Für den Straf- und Massnahmevollzug, nachträgliche gerichtliche Entscheide oder Begnadigungen kann die Untersuchungsbehörde mit der Durchführung von Beweismassnahmen beauftragt werden.
 
@@ -1392,40 +1392,40 @@ Verfügungen der Strafvollzugsbehörden können innert zehn Tagen seit Zustellun
 
 ## 2. Strafregister
 
-###### § 169[^141] Registerbehörden
+###### § 169[^142] Registerbehörden
 
 Über die Führung des Strafregisters erlässt der Regierungsrat die erforderlichen Vollzugsvorschriften.
 
-###### § 170[^142]
+###### § 170[^143]
 
-## 3. Bewährungshilfe[^143]
+## 3. Bewährungshilfe[^144]
 
-###### § 171[^144] Zuständigkeit
+###### § 171[^145] Zuständigkeit
 
 Der Regierungsrat bezeichnet die für die Durchführung der Bewährungshilfe zuständige Verwaltungsstelle oder Institution. Er kann dieser weitere Aufgaben übertragen.
 
 ## 4. Begnadigung
 
-###### § 172[^145] Zuständigkeit
+###### § 172[^146] Zuständigkeit
 
 Das Recht der Begnadigung wird ausgeübt:
 
 - a) bei Verbrechen und Vergehen gegen den Staat und die Landesverteidigung und bei Straftaten, die mit einem solchen Verbrechen oder Vergehen in Zusammenhang stehen, vom Kantonsrat,
 - b) in den übrigen Fällen von der zuständigen Kommission des Kantonsrates.
 
-###### § 173[^146] Einleitung
+###### § 173[^147] Einleitung
 
 <sup>1</sup> Begnadigungsgesuche sind an das zuständige Departement zu richten.
 
 <sup>2</sup> Das zuständige Departement holt die Akten des Strafverfahrens, die Stellungnahme der Vollzugsanstalt sowie des Gerichts, das in der Sache selbst geurteilt hat, ein. Es leitet das Begnadigungsgesuch zusammen mit den Akten an die Begnadigungsbehörde weiter.
 
-###### § 174[^147] Wirkung
+###### § 174[^148] Wirkung
 
 <sup>1</sup> Das Begnadigungsgesuch hemmt den Vollzug des Urteils nicht.
 
 <sup>2</sup> Das zuständige Departement kann die Vollstreckung aufschieben, wenn das Begnadigungsgesuch nicht aussichtslos erscheint.
 
-###### § 175[^148] Verfahren
+###### § 175[^149] Verfahren
 
 <sup>1</sup> Die Begnadigungsbehörde prüft bei Verbrechen und Vergehen gegen den Staat und die Landesverteidigung und bei Straftaten, die mit einem solchen Verbrechen oder Vergehen in Zusammenhang stehen, das Gesuch und stellt dem Kantonsrat begründeten Antrag, ob und in welchem Umfang dem Gesuch entsprochen werden soll.
 
@@ -1447,7 +1447,7 @@ Die Begnadigung hat keinen Einfluss auf die Prozesskosten und die zivilrechtlich
 
 ## 5. Der Vollzug der Ordnungsbussen, Kosten und Entschädigungen
 
-###### § 178[^149] Ordnungsbussen
+###### § 178[^150] Ordnungsbussen
 
 Die Ordnungsbussen sind von der Instanz zu vollziehen, die den Entscheid gefällt hat.
 
@@ -1459,21 +1459,21 @@ Die Ordnungsbussen sind von der Instanz zu vollziehen, die den Entscheid gefäll
 
 # Vlll. Teil Übergangs- und Schlussbestimmungen
 
-###### § 180[^150] Übergangsbestimmung
+###### § 180[^151] Übergangsbestimmung
 
 Auf hängige Strafprozesse ist mit Ausnahme der Zulässigkeit von Rechtsmitteln gegen bereits gefällte Entscheide das neue Recht anwendbar. Vorbehalten bleiben die jeweiligen bundesrechtlichen Übergangsbestimmungen.
 
-###### § 180a[^151]
+###### § 180a[^152]
 
-###### § 181[^152] Vollzugserlasse – a) des Kantonsrates
+###### § 181[^153] Vollzugserlasse – a) des Kantonsrates
 
-###### § 182[^153] b) des Regierungsrates
+###### § 182[^154] b) des Regierungsrates
 
 Der Regierungsrat erlässt die notwendigen Vollzugsverordnungen, insbesondere zur gerichtlichen Polizei, zum Strafregister und zum Straf- und Massnahmenvollzug.
 
-###### § 183[^154] Anpassung eines Erlasses
+###### § 183[^155] Anpassung eines Erlasses
 
-Die Verordnung über die Kantonspolizei (Polizeiverordnung)[^155] vom 22. März 2000 wird wie folgt geändert:
+Die Verordnung über die Kantonspolizei (Polizeiverordnung)[^156] vom 22. März 2000 wird wie folgt geändert:
 
 § 17 Abs. 3 Satz 2[^3] ... Sie ist nach Wegfall des Grundes, spätestens nach 24 Stunden, oder wenn die Voraussetzungen von § 29a Abs. 1 der Strafprozessordnung gegeben sind nach 48 Stunden, zu entlassen oder der richterlichen Behörde oder der Fremdenpolizei zuzuführen.
 
@@ -1481,7 +1481,7 @@ Die Verordnung über die Kantonspolizei (Polizeiverordnung)[^155] vom 22. März 
 
 <sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten[^156] in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten[^157] in die Gesetzsammlung aufgenommen.
 
 ###### § 185 Vollzug
 
@@ -1491,129 +1491,129 @@ Der Regierungsrat ist mit dem Vollzug beauftragt.
 
 Die beim Inkrafttreten der revidierten Verordnung hängigen Strafprozesse sind, sofern Anklage erhoben ist, nach den Bestimmungen der bisherigen Strafprozessordnung zu Ende zu führen.
 
-[^1]: GS 16-509 mit Änderungen vom 3. Februar 1982 (GS 17-354), vom 24. Februar 1983 (GS 17-392), vom 1. Dezember 1988 (GS 17-817), vom 12. Mai 1993 (GS 18-340), vom 16. September 1998 (GS 19-324), vom 29. Mai 2002 (AnwV; GS 20-224), vom 16. Oktober 2002 (GS 20-283), vom 27. November 2003 (GS 20-443) und vom 15. Februar 2006 (Rechtspflegeerlasse; GS 21-61b).
+[^1]: GS 16-509 mit Änderungen vom 3. Februar 1982 (GS 17-354), vom 24. Februar 1983 (GS 17-392), vom 1. Dezember 1988 (GS 17-817), vom 12. Mai 1993 (GS 18-340), vom 16. September 1998 (GS 19-324), vom 29. Mai 2002 (AnwV; GS 20-224), vom 16. Oktober 2002 (GS 20-283), vom 27. November 2003 (GS 20-443), vom 15. Februar 2006 (Rechtspflegeerlasse; GS 21-61b) und vom 18. Februar 2009 (KOBV, GS 22-60b).
 [^2]: SRSZ 100.000.
-[^3]: Abs. 2 neu eingefügt am 1. Dezember 1988, bisherige Abs. 2 und 3 werden zu Abs. 3 und 4.
-[^4]: Abs. 1 und 3 in der Fassung vom 15. Februar 2006.
-[^5]: Abs. 1 in der Fassung vom 1. Dezember 1988 und Abs. 2 in der Fassung vom 15. Februar 2008.
-[^6]: Fassung vom 16. Oktober 2002.
-[^7]: Fassung vom 15. Februar 2006 (Abs. 4 und 5 neu).
-[^8]: SR 313.0.
-[^9]: Fassung vom 15. Februar 2006 (Abs. 2 und 3 neu).
-[^10]: Aufgehoben am 16. Oktober 2002.
-[^11]: Fassung vom 16. Oktober 2002.
-[^12]: Neu eingefügt am 16. Oktober 2002.
-[^13]: Fassung vom 16. Oktober 2002.
-[^14]: Neu eingefügt am 16. Oktober 2002.
+[^3]: Abs. 3 in der Fassung vom 18. Februar 2009.
+[^4]: Abs. 2 neu eingefügt am 1. Dezember 1988, bisherige Abs. 2 und 3 werden zu Abs. 3 und 4.
+[^5]: Abs. 1 und 3 in der Fassung vom 15. Februar 2006.
+[^6]: Abs. 1 in der Fassung vom 1. Dezember 1988 und Abs. 2 in der Fassung vom 15. Februar 2008.
+[^7]: Fassung vom 16. Oktober 2002.
+[^8]: Fassung vom 15. Februar 2006 (Abs. 4 und 5 neu).
+[^9]: SR 313.0.
+[^10]: Fassung vom 15. Februar 2006 (Abs. 2 und 3 neu).
+[^11]: Aufgehoben am 16. Oktober 2002.
+[^12]: Fassung vom 16. Oktober 2002.
+[^13]: Neu eingefügt am 16. Oktober 2002.
+[^14]: Fassung vom 16. Oktober 2002.
 [^15]: Neu eingefügt am 16. Oktober 2002.
 [^16]: Neu eingefügt am 16. Oktober 2002.
-[^17]: Bst. b und d (neu) in der Fassung vom 12. Mai 1993.
-[^18]: SR 312.5.
-[^19]: Abs. 2 aufgehoben am 16. Oktober 2002; bisherige Abs. 3 und 4 werden zu Abs. 2 und 3.
-[^20]: Abs. 2 Bst. b, c in der Fassung vom 1. Dezember 1988; Abs. 1 in der Fassung vom und Abs. 3 aufgehoben am 29. Mai 2002.
-[^21]: Fassung vom 16. Oktober 2002.
-[^22]: Abs. 1 in der Fassung vom 12. Mai 1993.
-[^23]: Abs. 1 in der Fassung vom 12. Mai 1993 und Abs. 2 in der Fassung vom 15. Februar 2006.
-[^24]: Fassung vom 16. Oktober 2002 (Abs. 3 bis 5 neu).
-[^25]: Fassung vom 16. Oktober 2002.
-[^26]: Neu eingefügt am 16. Oktober 2002.
+[^17]: Neu eingefügt am 16. Oktober 2002.
+[^18]: Bst. b und d (neu) in der Fassung vom 12. Mai 1993.
+[^19]: SR 312.5.
+[^20]: Abs. 2 aufgehoben am 16. Oktober 2002; bisherige Abs. 3 und 4 werden zu Abs. 2 und 3.
+[^21]: Abs. 2 Bst. b, c in der Fassung vom 1. Dezember 1988; Abs. 1 in der Fassung vom und Abs. 3 aufgehoben am 29. Mai 2002.
+[^22]: Fassung vom 16. Oktober 2002.
+[^23]: Abs. 1 in der Fassung vom 12. Mai 1993.
+[^24]: Abs. 1 in der Fassung vom 12. Mai 1993 und Abs. 2 in der Fassung vom 15. Februar 2006.
+[^25]: Fassung vom 16. Oktober 2002 (Abs. 3 bis 5 neu).
+[^26]: Fassung vom 16. Oktober 2002.
 [^27]: Neu eingefügt am 16. Oktober 2002.
-[^28]: Abs. 1 Bst. c und d (neu) in der Fassung vom 1. Dezember 1988 sowie Bst. a in der Fassung vom 15. Februar 2006.
-[^29]: Neu eingefügt am 1. Dezember 1988.
-[^30]: Abs. 1 in der Fassung vom 16. Oktober 2002 (Satz 2 neu).
-[^31]: Abs. 1 und 2 in der Fassung vom 16. Oktober 2002.
-[^32]: Überschrift, Abs. 1 und 2 in der Fassung vom 1. Dezember 1988.
-[^33]: Abs. 1 in der Fassung vom 16. Oktober 2002 (Satz 3 neu).
-[^34]: Neu eingefügt am 1. Dezember 1988.
-[^35]: Abs. 3 in der Fassung vom 15. Februar 2006.
-[^36]: Fassung vom 1. Dezember 1988.
-[^37]: Neu eingefügt am 1. Dezember 1988.
-[^38]: Fassung vom 1. Dezember 1988.
-[^39]: Abs. 3 in der Fassung vom 15. Februar 2006.
-[^40]: Fassung vom 12. Mai 1993.
-[^41]: Fassung vom 24. Februar 1983.
-[^42]: Abs. 1 bis 3 in der Fassung vom 16. Oktober 2002; Abs. 4 (neu) in der Fassung vom 27. November 2003.
-[^43]: Bundesgesetz über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen vom 20. Juni 2003, BBl 2003 4436 ff.
-[^44]: Abs. 1 in der Fassung vom 16. Oktober 2002.
-[^45]: Fassung vom 16. Oktober 2002.
-[^46]: Neu eingefügt am 27. November 2003.
-[^47]: BBl 2003 4465 ff.
-[^48]: Aufgehoben am 16. Oktober 2002.
-[^49]: Abs. 2 neu eingefügt am 16. Oktober 2002; bisherige Abs. 2 - 4 werden zu Abs. 3 - 5.
-[^50]: Abs. 3 neu eingefügt am 16. Oktober 2002.
-[^51]: Fassung vom 12. Mai 1993.
-[^52]: Abs. 2 in der Fassung vom 1. Dezember 1988 und Abs. 3 in der Fassung vom 16. Oktober 2002.
-[^53]: Neu eingefügt am 12. Mai 1993.
-[^54]: Untertitel (neu) und § 48 Fassung vom 1. Dezember 1988.
+[^28]: Neu eingefügt am 16. Oktober 2002.
+[^29]: Abs. 1 Bst. c und d (neu) in der Fassung vom 1. Dezember 1988 sowie Bst. a in der Fassung vom 15. Februar 2006.
+[^30]: Neu eingefügt am 1. Dezember 1988.
+[^31]: Abs. 1 in der Fassung vom 16. Oktober 2002 (Satz 2 neu).
+[^32]: Abs. 1 und 2 in der Fassung vom 16. Oktober 2002.
+[^33]: Überschrift, Abs. 1 und 2 in der Fassung vom 1. Dezember 1988.
+[^34]: Abs. 1 in der Fassung vom 16. Oktober 2002 (Satz 3 neu).
+[^35]: Neu eingefügt am 1. Dezember 1988.
+[^36]: Abs. 3 in der Fassung vom 15. Februar 2006.
+[^37]: Fassung vom 1. Dezember 1988.
+[^38]: Neu eingefügt am 1. Dezember 1988.
+[^39]: Fassung vom 1. Dezember 1988.
+[^40]: Abs. 3 in der Fassung vom 15. Februar 2006.
+[^41]: Fassung vom 12. Mai 1993.
+[^42]: Fassung vom 24. Februar 1983.
+[^43]: Abs. 1 bis 3 in der Fassung vom 16. Oktober 2002; Abs. 4 (neu) in der Fassung vom 27. November 2003.
+[^44]: Bundesgesetz über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen vom 20. Juni 2003, BBl 2003 4436 ff.
+[^45]: Abs. 1 in der Fassung vom 16. Oktober 2002.
+[^46]: Fassung vom 16. Oktober 2002.
+[^47]: Neu eingefügt am 27. November 2003.
+[^48]: BBl 2003 4465 ff.
+[^49]: Aufgehoben am 16. Oktober 2002.
+[^50]: Abs. 2 neu eingefügt am 16. Oktober 2002; bisherige Abs. 2 - 4 werden zu Abs. 3 - 5.
+[^51]: Abs. 3 neu eingefügt am 16. Oktober 2002.
+[^52]: Fassung vom 12. Mai 1993.
+[^53]: Abs. 2 in der Fassung vom 1. Dezember 1988 und Abs. 3 in der Fassung vom 16. Oktober 2002.
+[^54]: Neu eingefügt am 12. Mai 1993.
 [^55]: Untertitel (neu) und § 48 Fassung vom 1. Dezember 1988.
-[^56]: Fassung vom 1. Dezember 1988.
-[^57]: Fassung vom 16. Oktober 2002.
-[^58]: Neu eingefügt am 16. Oktober 2002.
-[^59]: Abs. 2 und 3 (neu) in der Fassung vom 1. Dezember 1988, der bisherige Abs. 3 wird zu Abs. 4.
-[^60]: Abs. 1 in der Fassung vom 12. Mai 1993.
-[^61]: Überschrift, Abs. 1 – 3 in der Fassung vom 16. Oktober 2002; bisheriger Abs. 3 wird zu Abs. 4.
-[^62]: Abs. 1 und 2 in der Fassung vom 12. Mai 1993 und Abs. 3 in der Fassung vom 16. Oktober 2002.
-[^63]: Fassung vom 1. Dezember 1988.
-[^64]: Abs. 2 in der Fassung vom 27. November 2003.
-[^65]: Abs. 3 aufgehoben am 16. Oktober 2002.
-[^66]: Abs. 2 und 3 (neu) in der Fassung vom 16. Oktober 2002.
-[^67]: Abs. 1 aufgehoben am 16. Oktober 2002; bisherige Abs. 2 und 3 werden zu Abs. 1 und 2.
-[^68]: Fassung vom 16. Oktober 2002 (Abs. 4 neu).
-[^69]: Abs. 1 und 2 in der Fassung vom 16. Oktober 2002.
-[^70]: Abs. 2 neu eingefügt am 16. Oktober 2002; bisheriger Abs. 2 wird zu Abs. 3.
-[^71]: Fassung vom 16. Oktober 2002.
+[^56]: Untertitel (neu) und § 48 Fassung vom 1. Dezember 1988.
+[^57]: Fassung vom 1. Dezember 1988.
+[^58]: Fassung vom 16. Oktober 2002.
+[^59]: Neu eingefügt am 16. Oktober 2002.
+[^60]: Abs. 2 und 3 (neu) in der Fassung vom 1. Dezember 1988, der bisherige Abs. 3 wird zu Abs. 4.
+[^61]: Abs. 1 in der Fassung vom 12. Mai 1993.
+[^62]: Überschrift, Abs. 1 – 3 in der Fassung vom 16. Oktober 2002; bisheriger Abs. 3 wird zu Abs. 4.
+[^63]: Abs. 1 und 2 in der Fassung vom 12. Mai 1993 und Abs. 3 in der Fassung vom 16. Oktober 2002.
+[^64]: Fassung vom 1. Dezember 1988.
+[^65]: Abs. 2 in der Fassung vom 27. November 2003.
+[^66]: Abs. 3 aufgehoben am 16. Oktober 2002.
+[^67]: Abs. 2 und 3 (neu) in der Fassung vom 16. Oktober 2002.
+[^68]: Abs. 1 aufgehoben am 16. Oktober 2002; bisherige Abs. 2 und 3 werden zu Abs. 1 und 2.
+[^69]: Fassung vom 16. Oktober 2002 (Abs. 4 neu).
+[^70]: Abs. 1 und 2 in der Fassung vom 16. Oktober 2002.
+[^71]: Abs. 2 neu eingefügt am 16. Oktober 2002; bisheriger Abs. 2 wird zu Abs. 3.
 [^72]: Fassung vom 16. Oktober 2002.
 [^73]: Fassung vom 16. Oktober 2002.
-[^74]: Aufgehoben am 16. Oktober 2002.
-[^75]: Abs. 1 in der Fassung vom 1. Dezember 1988.
-[^76]: Abs. 1 und 2 in der Fassung vom 16. Oktober 2002.
-[^77]: Abs. 2 aufgehoben am 16. Oktober 2002.
-[^78]: Abs. 2 in der Fassung vom 1. Dezember 1988.
-[^79]: Abs. 1 und 2 (neu) in der Fassung vom 12. Mai 1993.
-[^80]: Abs. 4 neu eingefügt am 16. Oktober 2002.
-[^81]: Abs. 2 in der Fassung vom 12. Mai 1993.
-[^82]: Abs. 1 und 2 (neu) in der Fassung vom 1. Dezember 1988, der bisherige Abs. 2 wird zu Abs. 3.
-[^83]: Abs. 1 in der Fassung vom 15. Februar 2006.
-[^84]: Aufgehoben am 16. Oktober 2002.
-[^85]: Abs. 2 in der Fassung vom 1. Dezember 1988.
-[^86]: Fassung vom 15. Februar 2006.
-[^87]: Abs. 2 in der Fassung vom 16. Oktober 2002; Abs. 1, 3 bis 6 und 9 in der Fassung vom 15. Februar 2006.
-[^88]: Fassung vom 15. Februar 2006.
-[^89]: Abs. 1 in der Fassung vom 15. Februar 2006; Abs. 2 in der Fassung vom 16. Oktober 2002.
-[^90]: Überschrift und Abs. 2 in der Fassung vom 16. Oktober 2002; Abs. 1 und 3 (neu) in der Fassung vom 15. Februar 2006.
-[^91]: Neu eingefügt am 16. Oktober 2002.
-[^92]: Abs. 1 in der Fassung vom 16. Oktober 2002.
-[^93]: Fassung vom 1. Dezember 1988.
-[^94]: Abs. 4 neu eingefügt am 1. Dezember 1988.
-[^95]: Fassung vom 15. Februar 2006; bisherige Abschnittstitel werden aufgehoben.
-[^96]: Fassung vom 15. Februar 2006 (Abs. 2 neu).
-[^97]: Fassung vom 15. Februar 2006.
-[^98]: Abs. 1 in der Fassung vom 16. Oktober 2002.
-[^99]: Fassung vom 15. Februar 2006.
-[^100]: Fassung vom 15. Februar 2006, bisheriger Abs. 2 aufgehoben.
-[^101]: Fassung vom 15. Februar 2006 (Abs. 2 und 3 neu).
-[^102]: Aufgehoben am 15. Februar 2006.
-[^103]: Fassung vom 15. Februar 2006 (Abs. 4 neu).
-[^104]: Abs. 1 und 3 in der Fassung vom 15. Februar 2006.
-[^105]: Fassung vom 15. Februar 2006.
-[^106]: Fassung vom 15. Februar 2006; bisheriger Abs. 2 wird neu zu Abs. 3.
-[^107]: Neu eingefügt am 16. Oktober 2002.
-[^108]: Neu eingefügt am 15. Februar 2006.
-[^109]: Berichtigung von Abs. 1 Bst. b: Abl 1974 1246.
-[^110]: Fassung vom 16. Oktober 2002 (Abs. 3 und 4 neu).
-[^111]: SR 312.5.
-[^112]: Abs. 1 Bst. b in der Fassung vom 1. Dezember 1988 und Abs. 2 in der Fassung vom 15. Februar 2006.
-[^113]: Neu eingefügt am 1. Dezember 1988.
-[^114]: Fassung vom 16. Oktober 2002.
-[^115]: Abs. 1 und 3 in der Fassung vom 27. November 2003.
-[^116]: Abs. 2 in der Fassung vom 27. November 2003.
-[^117]: Fassung vom 15. Februar 2006 (Abs. 2 neu).
-[^118]: Abs. 2 in der Fassung vom 27. November 2003.
-[^119]: Fassung vom 1. Dezember 1988.
-[^120]: Abs. 1 und 3 in der Fassung vom 27. November 2003.
-[^121]: Fassung vom 1. Dezember 1988.
-[^122]: Neu eingefügt am 1. Dezember 1988 und Abs. 1 in der Fassung vom 12. Mai 1993.
-[^123]: Neu eingefügt am 1. Dezember 1988.
+[^74]: Fassung vom 16. Oktober 2002.
+[^75]: Aufgehoben am 16. Oktober 2002.
+[^76]: Abs. 1 in der Fassung vom 1. Dezember 1988.
+[^77]: Abs. 1 und 2 in der Fassung vom 16. Oktober 2002.
+[^78]: Abs. 2 aufgehoben am 16. Oktober 2002.
+[^79]: Abs. 2 in der Fassung vom 1. Dezember 1988.
+[^80]: Abs. 1 und 2 (neu) in der Fassung vom 12. Mai 1993.
+[^81]: Abs. 4 neu eingefügt am 16. Oktober 2002.
+[^82]: Abs. 2 in der Fassung vom 12. Mai 1993.
+[^83]: Abs. 1 und 2 (neu) in der Fassung vom 1. Dezember 1988, der bisherige Abs. 2 wird zu Abs. 3.
+[^84]: Abs. 1 in der Fassung vom 15. Februar 2006.
+[^85]: Aufgehoben am 16. Oktober 2002.
+[^86]: Abs. 2 in der Fassung vom 1. Dezember 1988.
+[^87]: Fassung vom 15. Februar 2006.
+[^88]: Abs. 2 in der Fassung vom 16. Oktober 2002; Abs. 1, 3 bis 6 und 9 in der Fassung vom 15. Februar 2006.
+[^89]: Fassung vom 15. Februar 2006.
+[^90]: Abs. 1 in der Fassung vom 15. Februar 2006; Abs. 2 in der Fassung vom 16. Oktober 2002.
+[^91]: Überschrift und Abs. 2 in der Fassung vom 16. Oktober 2002; Abs. 1 und 3 (neu) in der Fassung vom 15. Februar 2006.
+[^92]: Neu eingefügt am 16. Oktober 2002.
+[^93]: Abs. 1 in der Fassung vom 16. Oktober 2002.
+[^94]: Fassung vom 1. Dezember 1988.
+[^95]: Abs. 4 neu eingefügt am 1. Dezember 1988.
+[^96]: Fassung vom 15. Februar 2006; bisherige Abschnittstitel werden aufgehoben.
+[^97]: Fassung vom 15. Februar 2006 (Abs. 2 neu).
+[^98]: Fassung vom 15. Februar 2006.
+[^99]: Abs. 1 in der Fassung vom 16. Oktober 2002.
+[^100]: Fassung vom 15. Februar 2006.
+[^101]: Fassung vom 15. Februar 2006, bisheriger Abs. 2 aufgehoben.
+[^102]: Fassung vom 15. Februar 2006 (Abs. 2 und 3 neu).
+[^103]: Aufgehoben am 15. Februar 2006.
+[^104]: Fassung vom 15. Februar 2006 (Abs. 4 neu).
+[^105]: Abs. 1 und 3 in der Fassung vom 15. Februar 2006.
+[^106]: Fassung vom 15. Februar 2006.
+[^107]: Fassung vom 15. Februar 2006; bisheriger Abs. 2 wird neu zu Abs. 3.
+[^108]: Neu eingefügt am 16. Oktober 2002.
+[^109]: Neu eingefügt am 15. Februar 2006.
+[^110]: Berichtigung von Abs. 1 Bst. b: Abl 1974 1246.
+[^111]: Fassung vom 16. Oktober 2002 (Abs. 3 und 4 neu).
+[^112]: SR 312.5.
+[^113]: Abs. 1 Bst. b in der Fassung vom 1. Dezember 1988 und Abs. 2 in der Fassung vom 15. Februar 2006.
+[^114]: Neu eingefügt am 1. Dezember 1988.
+[^115]: Fassung vom 16. Oktober 2002.
+[^116]: Abs. 1 und 3 in der Fassung vom 27. November 2003.
+[^117]: Abs. 2 in der Fassung vom 27. November 2003.
+[^118]: Fassung vom 15. Februar 2006 (Abs. 2 neu).
+[^119]: Abs. 2 in der Fassung vom 27. November 2003.
+[^120]: Fassung vom 1. Dezember 1988.
+[^121]: Abs. 1 und 3 in der Fassung vom 27. November 2003.
+[^122]: Fassung vom 1. Dezember 1988.
+[^123]: Neu eingefügt am 1. Dezember 1988 und Abs. 1 in der Fassung vom 12. Mai 1993.
 [^124]: Neu eingefügt am 1. Dezember 1988.
 [^125]: Neu eingefügt am 1. Dezember 1988.
 [^126]: Neu eingefügt am 1. Dezember 1988.
@@ -1621,29 +1621,30 @@ Die beim Inkrafttreten der revidierten Verordnung hängigen Strafprozesse sind, 
 [^128]: Neu eingefügt am 1. Dezember 1988.
 [^129]: Neu eingefügt am 1. Dezember 1988.
 [^130]: Neu eingefügt am 1. Dezember 1988.
-[^131]: Abs. 2 in der Fassung vom 15. Februar 2006.
-[^132]: Fassung vom 15. Februar 2006.
-[^133]: Fassung vom 1. Dezember 1988.
-[^134]: Fassung vom 15. Februar 2006.
-[^135]: Fassung vom 15. Februar 2006; Abs. 3 aufgehoben.
-[^136]: Abs. 1 in der Fassung vom 16. Oktober 2002 und Abs. 2 in der Fassung vom 15. Februar 2006.
-[^137]: Aufgehoben am 16. Oktober 2002.
-[^138]: Überschrift und Abs. 1 in der Fassung vom 15. Februar 2006; Abs. 2 in der Fassung vom 12. Mai 1993.
-[^139]: Fassung vom 15. Februar 2006 (Abs. 3 neu).
-[^140]: Abs. 1 in der Fassung vom 15. Februar 2006.
-[^141]: Fassung vom 16. Oktober 2002.
-[^142]: Aufgehoben am 16. Oktober 2002.
-[^143]: Fassung vom 15. Februar 2006.
-[^144]: Neu eingefügt am 15. Februar 2006.
-[^145]: Buchstabe b in der Fassung vom 16. September 1998.
-[^146]: Fassung vom 15. Februar 2006.
-[^147]: Abs. 2 in der Fassung vom 15. Februar 2006.
-[^148]: Abs. 4 neu eingefügt am 16. Oktober 2002.
-[^149]: Abs. 2, 3 und 4 am 16. Oktober 2002 aufgehoben.
-[^150]: Fassung vom 15. Februar 2006.
-[^151]: Aufgehoben am 15. Februar 2006.
-[^152]: Aufgehoben durch § 242 der Zivilprozessordnung vom 25. Oktober 1974 (GS 16-563).
-[^153]: Fassung vom 15. Februar 2006.
-[^154]: Fassung vom 16. Oktober 2002.
-[^155]: SRSZ 520.110.
-[^156]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 24. Februar 1983 am 22. April 1983 (Abl 1983 330), vom 1. Dezember 1988 am 1. Februar 1989 (GS 17-826), vom 12. Mai 1993 am 1. August 1993 (GS 18-342), vom 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332), vom 29. Mai 2002 am 1. September 2002 (Abl 2002 1346), vom 16. Oktober 2002 am 1. Januar 2003 (Abl 2002 2059), vom 27. November 2003 (ohne §§ 38 Abs. 4 und 41a) am 1. Februar 2004 (Abl 2004 42) bzw. am 1. Januar 2005 (§§ 38 Abs. 4 und 41a; Abl 2004 2098) und vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090).
+[^131]: Neu eingefügt am 1. Dezember 1988.
+[^132]: Abs. 2 in der Fassung vom 15. Februar 2006.
+[^133]: Fassung vom 15. Februar 2006.
+[^134]: Fassung vom 1. Dezember 1988.
+[^135]: Fassung vom 15. Februar 2006.
+[^136]: Fassung vom 15. Februar 2006; Abs. 3 aufgehoben.
+[^137]: Abs. 1 in der Fassung vom 16. Oktober 2002 und Abs. 2 in der Fassung vom 15. Februar 2006.
+[^138]: Aufgehoben am 16. Oktober 2002.
+[^139]: Überschrift und Abs. 1 in der Fassung vom 15. Februar 2006; Abs. 2 in der Fassung vom 12. Mai 1993.
+[^140]: Fassung vom 15. Februar 2006 (Abs. 3 neu).
+[^141]: Abs. 1 in der Fassung vom 15. Februar 2006.
+[^142]: Fassung vom 16. Oktober 2002.
+[^143]: Aufgehoben am 16. Oktober 2002.
+[^144]: Fassung vom 15. Februar 2006.
+[^145]: Neu eingefügt am 15. Februar 2006.
+[^146]: Buchstabe b in der Fassung vom 16. September 1998.
+[^147]: Fassung vom 15. Februar 2006.
+[^148]: Abs. 2 in der Fassung vom 15. Februar 2006.
+[^149]: Abs. 4 neu eingefügt am 16. Oktober 2002.
+[^150]: Abs. 2, 3 und 4 am 16. Oktober 2002 aufgehoben.
+[^151]: Fassung vom 15. Februar 2006.
+[^152]: Aufgehoben am 15. Februar 2006.
+[^153]: Aufgehoben durch § 242 der Zivilprozessordnung vom 25. Oktober 1974 (GS 16-563).
+[^154]: Fassung vom 15. Februar 2006.
+[^155]: Fassung vom 16. Oktober 2002.
+[^156]: SRSZ 520.110.
+[^157]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 24. Februar 1983 am 22. April 1983 (Abl 1983 330), vom 1. Dezember 1988 am 1. Februar 1989 (GS 17-826), vom 12. Mai 1993 am 1. August 1993 (GS 18-342), vom 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332), vom 29. Mai 2002 am 1. September 2002 (Abl 2002 1346), vom 16. Oktober 2002 am 1. Januar 2003 (Abl 2002 2059), vom 27. November 2003 (ohne §§ 38 Abs. 4 und 41a) am 1. Februar 2004 (Abl 2004 42) bzw. am 1. Januar 2005 (§§ 38 Abs. 4 und 41a; Abl 2004 2098), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090) und vom 18. Februar 2009 am 1. September 2009 (Abl 2009 1986).
