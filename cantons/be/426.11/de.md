@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.11"
 title: "Naturschutzgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/117422/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/117426/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21359"
 format: "pdf"
 ---
@@ -654,9 +654,8 @@ betroffen sind, [Fassung vom 10. 4. 2008]
 
 b
 
-private Organisationen in Form einer juristischen Person, wenn sie seit mindestens fünf Jahren
-bestehen und die Wahrung von Anliegen des Naturschutzes nach den Statuten zu ihren
-dauernden Hauptaufgaben gehört,
+die privaten Organisationen nach Artikel 35a und 35c Absatz 3 des Baugesetzes vom 9. Juni
+1985 (BauG [ BSG 721.0] ), [Fassung vom 28. 1. 2009]
 
 c
 
@@ -700,8 +699,8 @@ Art. 42
 Beratung
 Die zuständige Stelle der Volkswirtschaftsdirektion [Fassung vom 29. 10. 1997] berät und unterstützt die
 Gemeinden bei der Durchführung der Naturschutzaufgaben.
-
 Art. 43
+
 Naturschutzpolizei
 1. Aufgaben
 1 Die Naturschutzpolizei ist unter Aufsicht der Volkswirtschaftsdirektion Sache der zuständigen Stelle der
@@ -765,6 +764,7 @@ Formelle Enteignung
 1 Mit dem Schutzbeschluss nach Artikel 40 ist dem Kanton oder den Gemeinden das Enteignungsrecht für
 
 die Erreichung der im Beschluss festgehaltenen Schutzziele erteilt.
+
 2 Das Enteignungsrecht erstreckt sich auf die dinglichen und obligatorischen Rechte sowie
 
 Nachbarrechte, die zur Erreichung des Schutzzieles nötig sind oder ihm entgegenstehen.
@@ -832,8 +832,8 @@ aufgenommen.
 
 Jahres der Teuerung angepasst, sobald diese zehn Prozent erreicht hat.
 Art. 54
-
 Vergütungen
+
 1 Der Kanton vergütet den von ihm beauftragten Organisationen und Fachstellen die Aufwendungen, die
 
 mit der zweckmässigen und rationellen Aufgabenerfüllung verbunden sind und nicht durch Einnahmen
@@ -899,18 +899,12 @@ Zuständigkeit und Verfahren
 Beschwerde geführt werden.
 2 Im Übrigen gilt das VRPG.
 
-Art. 61 [Fassung vom 10. 4. 2008]
-
+Art. 61 [Fassung vom 28. 1. 2009]
 Beschwerdebefugnis von Gemeinden und Organisationen
-1 Gegen Verfügungen über vorläufige Massnahmen, Bewilligungen, Ausnahmen, Beschlagnahmung,
 
+Gegen Verfügungen über vorläufige Massnahmen, Bewilligungen, Ausnahmen, Beschlagnahmung,
 Wiederherstellung und Ersatz sind auch die zuständigen Gemeindebehörden und private Organisationen
-in Form einer juristischen Person zur Beschwerde befugt, wenn sie seit mindestens fünf Jahren bestehen
-und die Wahrung von Anliegen des Naturschutzes nach den Statuten zu ihren dauernden Hauptaufgaben
-gehört.
-2 Die zuständige Stelle der Volkswirtschaftsdirektion führt ein Verzeichnis der beschwerdeberechtigten
-
-Organisationen und teilt dieses den Gemeinden und den Regierungsstatthalterämtern mit.
+nach Artikel 40a des Baugesetzes [BSG 721.0] zur Beschwerde befugt.
 6. Vollzug
 Art. 62
 Der Regierungsrat erlässt die zum Vollzug erforderlichen Ausführungsbestimmungen.
@@ -953,13 +947,15 @@ Fischereigesetz, BAG 95–110 (Art. 72), in Kraft am 1. 1. 1996
 18.6.1997 G
 Baugesetz, BAG 97–130 (III.), in Kraft am 1. 1. 1998
 29.10.1997 V
-
 BAG 97–94, in Kraft am 1. 1. 1998
 27.11.2000 G
 über den Finanz- und Lastenausgleich, BAG 01–48 (Art. 53), in Kraft am 1. 1. 2002
 25.3.2002 G
+
 über Jagd und Wildtierschutz, BAG 02–68 (Art. 36), in Kraft am 1. 5. 2003
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+28.1.2009 G
+Baugesetz, BAG 09–64 (II.), in Kraft am 1. 9. 2009
