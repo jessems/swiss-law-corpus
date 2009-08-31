@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "722.411"
 title: "Verordnung über den Schutz wildwachsender Pflanzen"
 lang: "de"
-version: "1979-08-20"
-source: "https://www.lexfind.ch/tolv/84615/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/84616/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17145"
 format: "pdf"
 ---
@@ -17,16 +17,10 @@ Verordnung über den Schutz wildwachsender Pflanzen
 (Vom 29. Juni 1965)
 
 Der Kantonsrat des Kantons Schwyz,
-gestützt auf Art. 20 Abs. 2 des Bundesgesetzes über den Natur- und Heimatschutz, auf Art. 699 des Zivilgesetzbuches und auf § 67 des Einführungsgeset2
-zes zum ZGB,
+gestützt auf Art. 20 Abs. 2 des Bundesgesetzes über den Natur- und Heimatschutz, auf Art. 699 des Zivilgesetzbuches und auf § 67 des Einführungsgesetzes zum ZGB, 2
 
 beschliesst:
-§1
-
-3
-
-1
-
+§13
 Von den wildwachsenden Pflanzen nachfolgender Arten dürfen nicht mehr als
 drei Exemplare gepflückt werden:
 Flacher Bärlapp
@@ -41,10 +35,9 @@ alle Seerosen-Arten
 Nymphaeaceae-Arten
 2
 In Riedgebieten dürfen Föhren und Birken nicht zu Verkaufszwecken ausgegraben werden.
-§2
+1
 
-4
-
+§24
 Von den wildwachsenden Pflanzen folgender Arten dürfen nicht mehr als fünf
 Exemplare gepflückt werden:
 Alpen-Aster
@@ -81,7 +74,7 @@ Kätzchenblüten der Weiden,
 Erlen, Birken, Espen und Hasel
 alle Knabenkräuter und
 Orchidaceae-Arten
-SRSZ 31.1.2000
+SRSZ 1.2.2010
 
 1
 
@@ -98,8 +91,6 @@ Der Regierungsrat ist ermächtigt, das Verzeichnis der geschützten Pflanzen abz
 Geschützte Pflanzen dürfen nicht ausgegraben, ausgerissen, versandt, verkauft
 oder gekauft werden.
 §5
-1
-
 Der Regierungsrat kann im Einvernehmen mit dem Gemeinderat bestimmte
 Gebiete als Pflanzenschutzgebiete bezeichnen und darin das Pflücken, Ausreissen und Ausgraben aller oder bestimmter Arten verbieten.
 2
@@ -108,41 +99,37 @@ Der Regierungsrat erlässt Vorschriften für die Pflanzenschutzgebiete.
 Der Regierungsrat unterstützt Bestrebungen der Naturschutzvereine, seltene
 schützenswerte Pflanzen an ihren Standorten zu mehren und entblösste Gebiete
 wieder zu bepflanzen.
-§6
-Polizeiorgane, Wildhüter, Forstbeamte und vom zuständigen Departement ernannte freiwillige Pflanzenschutzaufseher überwachen die Einhaltung der Verordnung und zeigen Übertretungen dem zuständigen Untersuchungsrichter an.
-§7
 1
 
+§65
+Polizeiorgane, Wildhüter, Forstbeamte und vom zuständigen Departement ernannte freiwillige Pflanzenschutzaufseher überwachen die Einhaltung der Verordnung und zeigen Übertretungen dem zuständigen Untersuchungsrichter an,
+sofern nicht das Ordnungsbussenverfahren zur Anwendung gelangt.
+§7
+1
 Widerhandlungen gegen die Pflanzenschutzvorschriften werden mit Bussen von
 Fr. 10.- bis Fr. 300.- bestraft. In leichten Fällen kann eine Verwarnung ausgesprochen werden.
 2
 Für Übertretungen durch Unmündige sind deren gesetzliche Vertreter verantwortlich, sofern sie es an der nötigen Aufsicht fehlen liessen.
 3
 Widerrechtlich angeeignete oder erworbene Pflanzen werden beschlagnahmt.
+
 §8
 Die landwirtschaftliche und forstwirtschaftliche Nutzung wird durch diese Verordnung nicht betroffen.
 §9
-Die Verordnung betreffend Pflanzenschutz vom 30. November 1916
-aufgehoben.
+Die Verordnung betreffend Pflanzenschutz vom 30. November 19166 wird aufgehoben.
 2
-
-5
-
-wird
 
 722.411
 § 10
-1
-
 Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
 Kantonsverfassung unterstellt.
 2
-Der Regierungsrat wird mit dem Vollzug beauftragt.
-
+Der Regierungsrat wird mit dem Vollzug beauftragt.7
 1
 
-GS 15-107 mit Abänderungen vom 30. August 1971 (GS 16-73) und vom 20. August 1979
-(GS 16-73).
+1
+GS 15-107 mit Abänderungen vom 30. August 1971 (GS 16-73), vom 20. August 1979 (GS
+17-159) und vom 18. Februar 2009 (KOBV, GS 22-60d).
 2
 Ingress in der Fassung vom 20. August 1979; EG zum ZGB (Abl 1978 979).
 3
@@ -150,8 +137,12 @@ Fassung vom 30. August 1971.
 4
 Fassung vom 30. August 1971.
 5
+Fassung vom 18. Februar 2009.
+6
 GS 9-119.
+7
+Änderung vom 18. Februar 2009 ist am 1. September 2009 (Abl 2009 1986) in Kraft getreten.
 
-SRSZ 31.1.2000
+SRSZ 1.2.2010
 
 3
