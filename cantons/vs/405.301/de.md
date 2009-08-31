@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.301"
 title: "Verordnung über die Besoldung des Lehrpersonals der Primar-, Orientierungs- und Mittelschulen"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/95144/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/95145/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18830"
 format: "pdf"
 ---
@@ -17,7 +17,6 @@ Verordnung
 Primar-, Orientierungs- und Mittelschulen
 vom 30. September 1983
 ______________________________________________________________
-
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 der Kantonsverfassung;
 eingesehen das Gesetz vom 12. November 1982 über die Besoldung des Lehrpersonals der Primar-, Orientierungs- und Mittelschulen;
@@ -128,7 +127,6 @@ Art. 83,16
 
 Entschädigung für andere amtliche Tätigkeiten ausserhalb der
 Unterrichtsstunden
-1
 Der Lehrer, der vom Staatsrat oder vom Departement und dessen Dienststellen während seiner Unterrichtszeit zu Aufgaben herangezogen wird, die nicht
 in seinem Pflichtenheft stehen, erhält dafür keine Entschädigung.
 2
@@ -137,6 +135,8 @@ Dienststelle ausserhalb ihrer Unterrichtszeit zu Aufgaben herangezogen wird,
 die nicht in ihrem Pflichtenheft stehen (in Kommissionen oder Arbeitsgruppen) erhält dafür eine Entschädigung von 35 Franken die Stunde.
 3
 Ferner erhält er Reiseentschädigungen, wie sie üblicherweise den Staatsangestellten ausbezahlt werden.
+1
+
 Art. 8bis16 Besondere Ereignisse
 Bei Abwesenheiten infolge von Katastrophen und/oder ausserordentlichen
 Lagen kann der Staatsrat die Bedingungen aufgrund dieser Ereignisse festhalten.
@@ -374,7 +374,7 @@ der Schule fernbleibt, um als Mitglied einer lokalen Feuerwehrkommission
 tätig zu sein. In diesem Fall erhält er die Entschädigung.
 4
 In allen Fällen ist eine Fotokopie des Aufgebots an die zuständige Dienststelle des Departements zu richten.
-Art. 183,16 Sonderurlaube
+Art. 183,16,19 Sonderurlaube
 1
 Dem Lehrpersonal der Primar-, Orientierungs- und Mittelschulen werden
 während des Schuljahres je nach Ereignis folgende Sonderurlaube gewährt:
@@ -400,8 +400,9 @@ c) bei Heirat während des Schuljahres:
 1. eigene Hochzeit: drei Unterrichtstage auf fünf Arbeitstage ;
 2. eines Vor- oder Nachfahren, eines Bruders oder einer Schwester, eines
 Schwagers oder einer Schwägerin, wenn die Feier an einem Unterrichtstag stattfindet: ein Tag;
-d) Vaterschaftsurlaub: fünf Unterrichtstage, die auf Vorlegen der Geburtsurkunde oder der Vaterschaftserklärung gewährt werden und die spätestens
-in den zwei Wochen nach der Geburt zu beziehen sind;
+d) Vaterschaftsurlaub: der Gegenwert seiner wöchentlichen Unterrichtsstunden, der auf Vorlegen der Geburtsurkunde oder der Vaterschaftserklärung
+gewährt wird, der nach der Geburt, spätestens zwei Wochen nach Heimkehr der Mutter und des Kindes, jedoch nicht später als 30 Tage nach der
+Geburt zu beziehen ist;
 e) bei Umzug der Hauptwohnung: ein Unterrichtstag.
 2
 Bei Krankheit oder Unfall eines nahen Verwandten ist der betroffene Dienstchef ermächtigt, einen Sonderurlaub von höchstens zwei Unterrichtstagen für
@@ -436,15 +437,13 @@ Schuljahr dieselbe Stellvertretung während 19 und mehr Wochen innehaben.
 Lehrpersonen, die während einem Schuljahr 19 und mehr Wochen Stellvertretungen übernehmen, wobei es sich jedoch um verschiedene Stellvertretungen handelt, erhalten im folgenden Jahr einen Erfahrungsanteil.
 6
 Bei einer späteren Ernennung sind die Anlaufstufen anwendbar.
-Art. 19bis5
-
-Besoldung der Stellvertreter bei Krankheit, Unfall und obligatorischem Militärdienst
-1
-Sofern in demselben Schuljahr eine Stellvertretung länger als neun effektive
-Wochen gedauert hat oder die Stellvertreter für mehr als neun effektive Wo-
 
 405.301
-- 10 chen angestellt wurden, haben sie bei nicht selbstverschuldeten Absenzen bei
+- 10 Art. 19bis5
+
+Besoldung der Stellvertreter bei Krankheit, Unfall und obligatorischem Militärdienst
+Sofern in demselben Schuljahr eine Stellvertretung länger als neun effektive
+Wochen gedauert hat oder die Stellvertreter für mehr als neun effektive Wochen angestellt wurden, haben sie bei nicht selbstverschuldeten Absenzen bei
 Krankheit, Unfall oder obligatorischem Militärdienst Anrecht auf folgende
 Besoldungen:
 Dauer der Stellvertretung
@@ -459,6 +458,8 @@ acht Wochen
 Bei einem Unfall wird dem Stellvertreter kein Lohn ausbezahlt, sofern er
 obligatorisch gegen Unfall versichert ist. Er bezieht aber direkt die Leistungen
 der Versicherung.
+1
+
 Art. 19ter15 Besoldung der Stellvertreter bei Mutterschaft und Adoption
 1
 Bei Mutterschaft geniessen die Stellvertreter einen unterschiedlichen Besoldungsanspruch als jenen, der in Artikel 19bis der vorliegenden Verordnung
@@ -493,11 +494,11 @@ Der Lehrer einer Orientierungs- oder Mittelschule im Vollamt, hat keinen
 Anspruch auf eine Entschädigung für geleistete Stellvertretungen.
 2
 Die Direktoren und die Rektoren der Orientierungs- und Mittelschulen werden als Lehrer im Vollamt betrachtet.
-3
-In Sonderfällen entscheidet das Departement.
 
 405.301
-- 11 -
+- 11 3
+
+In Sonderfällen entscheidet das Departement.
 
 6. Kapitel: Primarschule
 Art. 222,3,11,16 Stellvertretung
@@ -537,12 +538,13 @@ Art. 232,3 Stellvertretung der Lehrkräfte für Handarbeit und Werken
 1
 Lehrkräfte, die im Besitz der Diplome für den Unterricht in Handarbeit und
 Werken sind, erhalten für eine Stellvertretung in diesen Fächern zwischen
-37.10 und 53.80 Franken je effektive Stunde Stellvertretung. Andere Stellvierter(innen) erhalten einen Stundentarif von 29.75 Franken.
-2
-Wenn eine Handarbeitslehrerin oder ein Werklehrer im Laufe des Schuljahres eine Stellvertretung übernimmt, die 19 Wochen und länger dauert, erhält
+37.10 und 53.80 Franken je effektive Stunde Stellvertretung. Andere Stellvier-
 
 405.301
-- 12 der(die) diplomierte Stellvertreter(in) die im Gesetz festgelegte Besoldung.
+- 12 ter(innen) erhalten einen Stundentarif von 29.75 Franken.
+2
+Wenn eine Handarbeitslehrerin oder ein Werklehrer im Laufe des Schuljahres eine Stellvertretung übernimmt, die 19 Wochen und länger dauert, erhält
+der(die) diplomierte Stellvertreter(in) die im Gesetz festgelegte Besoldung.
 Die definitive Abrechnung erfolgt am Ende der Stellvertretung.
 Art. 243,18
 Die Lehrperson, die 58 Jahre alt ist und das Rentenalter BVG vor Beginn des
@@ -575,11 +577,11 @@ ihrer Ausbildung und beruflichen Erfahrung vom Departement festgelegt.
 Art. 26bis18
 Die Lehrperson, die 58 Jahre alt ist und das Rentenalter BVG vor Beginn des
 Schuljahres noch nicht erreicht hat, kann vom Departement um drei Unterrichtsstunden pro Woche für die Orientierungsschule entlastet werden, ohne
-Einfluss auf die Besoldung, wenn sie ihren Beruf während mindestens 20 Jahren in den öffentlichen Schulen des Kantons oder in den durch den Staat anerkannten und subventionierten Privatschulen ausgeübt und in den vergangenen
-fünf Jahren im Durchschnitt 75 Prozent gearbeitet hat. Die Anwendungsbe-
+Einfluss auf die Besoldung, wenn sie ihren Beruf während mindestens 20 Jah-
 
 405.301
-- 13 stimmungen dieser Massnahme, insbesondere ihre etappenweise Einführung,
+- 13 ren in den öffentlichen Schulen des Kantons oder in den durch den Staat anerkannten und subventionierten Privatschulen ausgeübt und in den vergangenen
+fünf Jahren im Durchschnitt 75 Prozent gearbeitet hat. Die Anwendungsbestimmungen dieser Massnahme, insbesondere ihre etappenweise Einführung,
 fallen in den Kompetenzbereich des Departements für Erziehung, Kultur und
 Sport.
 Art. 272,3,4,11 Stellvertretung, Aufsicht
@@ -623,11 +625,10 @@ einer Stellvertretung oder die Möglichkeit einer Zusammenlegung ohne Stellvertr
 7
 Für eine Stellvertretung, die sich gegenüber der Schulkommission und dem
 Departement vor Beginn des Schuljahres verpflichtet, eine Lehrperson zu
-vertreten, deren absehbare Abwesenheit länger als zehn Tage dauert, und die
-Vertretung auch tatsächlich wahrnimmt, gelten die Tarife in Absatz 1 Buchstabe a oder b, je nach Diplom und Ausbildung.
 
 405.301
-- 14 -
+- 14 vertreten, deren absehbare Abwesenheit länger als zehn Tage dauert, und die
+Vertretung auch tatsächlich wahrnimmt, gelten die Tarife in Absatz 1 Buchstabe a oder b, je nach Diplom und Ausbildung.
 
 8. Kapitel: Mittelschule
 Art. 283
@@ -672,14 +673,14 @@ ob diese Unterrichtsstunden zur Entlastung teilweise oder vollständig entschäd
 4
 Die Mittelschullehrperson, die für ein regelmässiges Teilpensum während
 des ganzen Schuljahres angestellt ist, wird für die Unterrichtsstunden, die sie
-als Stellvertretung an der Schule, bei der sie angestellt ist, erteilt, aufgrund
+
+405.301
+- 15 als Stellvertretung an der Schule, bei der sie angestellt ist, erteilt, aufgrund
 ihrer Besoldung entlöhnt. Beträgt ihr Wochenprogramm aber 20 oder mehr
 Unterrichtsstunden, erhalten sie für die ersten sechs Unterrichtsstunden eines
 Semesters keine Entschädigung. Beträgt ihr Wochenprogramm zwölf oder
 mehr, jedoch weniger als 20 Unterrichtstunden, erhalten sie für die ersten drei
-
-405.301
-- 15 Unterrichtsstunden eines Semesters keine Entschädigung.
+Unterrichtsstunden eines Semesters keine Entschädigung.
 5
 Dauert eine und dieselbe Stellvertretung im Laufe eines Schuljahres 19 effektive Wochen oder mehr, erhält der Stellvertreter die in der Verordnung
 oder im Gesetz festgelegte Besoldung. Die definitive Abrechnung erfolgt am
@@ -708,17 +709,14 @@ oder in den durch den Staat anerkannten und subventionierten Privatschulen
 ausgeübt und in den vergangenen fünf Jahren im Durchschnitt 75 Prozent
 gearbeitet hat. Die Anwendungsbestimmungen dieser Massnahme, insbesondere ihre etappenweise Einführung, fallen in den Kompetenzbereich des Departements für Erziehung, Kultur und Sport.
 
+405.301
+- 16 -
+
 9. Kapitel: Schluss- und Übergangsbestimmungen
 Art. 31
-
 Ausführung
-
 Das Erziehungsdepartement und das Finanzdepartement sind mit der Ausführung dieser Verordnung beauftragt.
-
-405.301
-- 16 6
-
-Art. 32
+Art. 326
 Sinngemässe Anwendung
 Für alle in dieser Verordnung nicht vorgesehenen Fälle, die auch nicht in anderen Verordnungen, Reglementen oder spezifischen Entscheiden behandelt
 werden, sind die Bestimmungen des Gesetzes vom 12. November 1982 über
@@ -768,7 +766,7 @@ n.W.: Art. 3, 4, 8, 9, 12, 13, 15, 18, 20-23, 26-30
 Änderung vom 23. Februar 1994; n.: Art. 19bis
 6
 Änderung vom 13. Dezember 1995: a.: Art. 3; n.:
-Art . 15bis, 15ter, 15quater; n.W.: Art. 1, 13, 15, 19,
+Art. 15bis, 15ter, 15quater; n.W.: Art. 1, 13, 15, 19,
 32
 7
 Änderung vom 15. September 1999: n.W.: Art. 15
@@ -801,6 +799,8 @@ n.W.: Art. 7
 18
 Änderung vom 23./30. April 2008: n.: Art. 24,
 26bis, 30bis, 30ter; n.W.: Art. 24
+19
+Änderung vom 2. September 2009: n.W.: Art. 18
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 Publikation
@@ -856,5 +856,7 @@ Abl. Nr. 17/2008
 1.5.2008
 
 Abl. Nr. 28/2008
+Abl. Nr. 45/2009
 
 1.9.2008
+1.9.2009

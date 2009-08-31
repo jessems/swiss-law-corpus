@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.301"
 title: "Verordnung über die Besoldung des Lehrpersonals der Primar-, Orientierungs- und Mittelschulen"
 lang: "fr"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/95144/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/95145/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18830"
 format: "pdf"
 ---
@@ -136,9 +136,7 @@ Art. 83,16
 
 Indemnités pour autres activités officielles en dehors des heures
 d'enseignement
-
 1
-
 Aucune indemnité n'est allouée à l'enseignant appelé par le Conseil d'Etat ou
 le département et ses services à accomplir pendant les heures d'enseignement
 des tâches ne figurant pas dans son cahier des charges.
@@ -198,7 +196,6 @@ Art. 1115
 
 Droit au traitement en cas d'interruption de travail pour d'autres
 causes liées à la maternité
-1
 Les absences liées à des complications d'ordre médical en rapport avec la
 grossesse, attestées par le médecin, survenant deux semaines avant l'accouchement, sont comptées dans le congé de maternité, dans la mesure où celui-ci
 dépasse 14 semaines.
@@ -213,6 +210,7 @@ dès le premier jour de l'absence.
 En aucun cas, un double traitement ne peut être servi.
 5
 Les situations particulières sont de la compétence du Conseil d'Etat.
+1
 
 405.301
 -5Art. 11bis15 Allocation de maternité
@@ -398,7 +396,7 @@ Dans ce cas, l'indemnité servie lui est acquise.
 4
 Dans tous les cas, une photocopie de la convocation doit être adressée au
 service compétent du Département.
-Art. 183,16 Congés spéciaux
+Art. 183,16,19 Congés spéciaux
 1
 Des congés spéciaux, à prendre en relation avec l’événement, sont accordés
 pendant l’année scolaire au personnel enseignant des écoles primaires et secondaires conformément au barème suivant:
@@ -424,9 +422,11 @@ c) pendant l'année scolaire, en cas de mariage:
 
 405.301
 -9de cours: un jour;
-d) congé de paternité: cinq jours de cours accordés sur présentation de
-l’extrait de naissance ou de la reconnaissance de paternité, à prendre au
-plus tard dans les deux semaines suivant l’accouchement;
+d) congé de paternité: l’équivalent d’un horaire hebdomadaire accordé sur
+présentation de l’extrait de naissance ou de la reconnaissance de paternité,
+à prendre à partir de l’accouchement, au plus tard dans les deux semaines
+suivant le retour au foyer de la mère et de l’enfant, mais pas au-delà des
+trente jours suivant l’accouchement;
 e) en cas de déménagement de la résidence principale: un jour de cours.
 2
 Pour les cas de maladie ou d’accident d'un proche, le chef du service concerné est compétent pour accorder un congé spécial ne dépassant pas deux jours
@@ -481,12 +481,13 @@ jusqu'à 28 semaines effectives
 quatre semaines
 jusqu'à 38 semaines effectives
 huit semaines
-2
-En cas d'accident, lorsque le remplaçant est assuré obligatoirement contre les
-accidents, le salaire ne lui est pas versé, mais il perçoit directement les prestations de l'assurance.
 
 405.301
-- 10 Art. 19ter15
+- 10 2
+
+En cas d'accident, lorsque le remplaçant est assuré obligatoirement contre les
+accidents, le salaire ne lui est pas versé, mais il perçoit directement les prestations de l'assurance.
+Art. 19ter15
 Traitement des remplaçants en cas de maternité et d'adoption
 1
 En cas de maternité, les remplaçantes bénéficient d'un droit au traitement
@@ -532,12 +533,12 @@ Art. 222,3,11,16 Remplaçants
 1
 Les tarifs horaires de remplacement sont les suivants:
 1. remplaçants des classes primaires, enfantines, spéciales et d'application
-remplissant les conditions requises en matière de titres et diplômes ou possédant une formation reconnue équivalente par le Département:
-a) lorsque la durée du remplacement ne dépasse pas quatre jours et demi
-effectifs et consécutifs de classe, de 28 fr. 50 à 41 fr. 35;
 
 405.301
-- 11 b) lorsque la durée du remplacement est supérieure à quatre jours et demi
+- 11 remplissant les conditions requises en matière de titres et diplômes ou possédant une formation reconnue équivalente par le Département:
+a) lorsque la durée du remplacement ne dépasse pas quatre jours et demi
+effectifs et consécutifs de classe, de 28 fr. 50 à 41 fr. 35;
+b) lorsque la durée du remplacement est supérieure à quatre jours et demi
 effectifs et consécutifs de classe, de 41 fr. 35 à 59 fr. 95;
 2. autres remplaçants:
 a) lorsque la durée du remplacement ne dépasse pas quatre jours et demi
@@ -580,12 +581,12 @@ Art. 243,18
 Le maître âgé de 58 ans révolus et n’ayant pas atteint l’âge de la retraite LPP
 avant le début de l’année scolaire peut être déchargé par le département de
 trois heures d’enseignement par semaine pour l’école enfantine et l’école primaire, sans préjudice pour son traitement, pour autant qu’il ait exercé sa profession pendant 20 ans au minimum dans les écoles publiques du canton ou
-dans les écoles privées reconnues et subventionnées par l’Etat et qu’il ait assuré un horaire moyen de plus de 75 pour cent durant les cinq dernières années.
-Les dispositions d’application de cette mesure, en particulier son introduction
-par étape, sont de la compétence du Département de l’éducation, de la culture
 
 405.301
-- 12 et du sport.
+- 12 dans les écoles privées reconnues et subventionnées par l’Etat et qu’il ait assuré un horaire moyen de plus de 75 pour cent durant les cinq dernières années.
+Les dispositions d’application de cette mesure, en particulier son introduction
+par étape, sont de la compétence du Département de l’éducation, de la culture
+et du sport.
 Art. 253
 Abrogé.
 
@@ -624,13 +625,12 @@ Art. 272,3,4,11 Remplaçants surveillants
 Les remplaçants et les surveillants sont payés par période aux tarifs suivants:
 a) les remplaçants remplissant les conditions requises en matière de titres et
 diplômes ou possédant une formation reconnue équivalente par le département, de 52 fr. 40 à 76 francs;
-b) les autres remplaçants, de 42 fr. 95 à 62 fr. 25;
-c) les surveillants de classe en l’absence des maîtres pendant les heures figurant à la grille horaire: 35 francs. (indice au 1er janvier 2002).
-2
-Son considérées comme remplacements au sens du présent règlement et ré-
 
 405.301
-- 13 munérées comme tels, les périodes de remplacement effectuées pour le même
+- 13 b) les autres remplaçants, de 42 fr. 95 à 62 fr. 25;
+c) les surveillants de classe en l’absence des maîtres pendant les heures figurant à la grille horaire: 35 francs. (indice au 1er janvier 2002).
+2
+Son considérées comme remplacements au sens du présent règlement et rémunérées comme tels, les périodes de remplacement effectuées pour le même
 maître dans le même établissement, pendant une durée supérieure à trois jours
 effectifs et consécutifs d'école. Les remplacements ne remplissant pas ces
 conditions sont rémunérés au tarif horaire des surveillants prévus à l'alinéa
@@ -673,13 +673,13 @@ secondaire du deuxième degré.
 2
 Demeure réservée la situation des enseignants en activité dans ces écoles
 sans avoir la formation requise avant l'entrée en vigueur du présent règlement.
-Art. 292,3 Traitements des enseignants non diplômés
+
+405.301
+- 14 Art. 292,3 Traitements des enseignants non diplômés
 Les enseignants à plein emploi (23 ou 26 périodes par semaine) ne remplissant
 pas les conditions requises en matière de titres et diplômes pour enseigner
 dans les écoles secondaires du deuxième degré reçoivent les traitements annuels de base suivants:
-
-405.301
-- 14 a) les enseignants expérimentés ayant les qualités requises pour enseigner
+a) les enseignants expérimentés ayant les qualités requises pour enseigner
 avec succès à ce niveau et au bénéfice d'une autorisation du département,
 de 63 251 à 91 714 francs;
 b) les autres enseignants admis à occuper un poste par suite de circonstances
@@ -721,12 +721,12 @@ Pour les absences d’enseignants dispensant des cours faisant l’objet d’un
 dédoublement, la direction d’école examine de cas en cas la nécessité du remplacement ou la possibilité de regroupement sans remplacement.
 7
 Le remplaçant s’engageant avant le début de l’année scolaire auprès du département à assumer, et assumant, le remplacement d’un enseignant dont les
-absences prévisibles sont supérieures à l’équivalent de dix jours est mis au
-bénéfice du tarif de remplacement figurant à l’article 30 alinéa 1 lettre a ou b
-selon les titres ou la formation dont il dispose.
 
 405.301
-- 15 Art. 30bis18
+- 15 absences prévisibles sont supérieures à l’équivalent de dix jours est mis au
+bénéfice du tarif de remplacement figurant à l’article 30 alinéa 1 lettre a ou b
+selon les titres ou la formation dont il dispose.
+Art. 30bis18
 Le maître âgé de 58 ans révolus et n’ayant pas atteint l’âge de la retraite LPP
 avant le début de l’année scolaire peut être déchargé par le département de
 trois périodes d’enseignement par semaine pour les écoles secondaires du 2e
@@ -764,15 +764,14 @@ Art. 34
 Litiges
 1
 Les difficultés qui peuvent résulter de l'interprétation ou de l'application de la
-présente ordonnance sont tranchées par le Département de l'instruction publique, le Département des finances entendu, sous réserve de recours au Conseil
+présente ordonnance sont tranchées par le Département de l'instruction publi-
+
+405.301
+- 16 que, le Département des finances entendu, sous réserve de recours au Conseil
 d’Etat dans les 30 jours.
 2
 La procédure de recours est régie par la loi sur la procédure et la juridiction
 administratives.
-
-405.301
-- 16 -
-
 Art. 35
 Entrée en vigueur
 1
@@ -835,6 +834,8 @@ modification du 29 janvier 2008: n.t.: art. 10
 18
 modification du 23/30 avril 2008: n.: art. 24,
 26bis, 30bis, 30ter
+19
+modification du 2 septembre 2009: n.t.: art. 18
 a.: abrogé, n.: nouveau, n.t.: nouvelle teneur
 
 Publication
@@ -893,5 +894,7 @@ BO No 17/2008
 1.5.2008
 
 BO No 28/2008
+BO No 45/2009
 
 1.9.2008
+1.9.2009
