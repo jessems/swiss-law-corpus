@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "44.11"
 title: "Reglement über die Stipendien und Studiendarlehen"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/19577/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/19579/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4534"
 format: "pdf"
 ---
@@ -287,7 +287,6 @@ Rückerstattung (Art. 15 StiG)
 1 Die Rückerstattung von bezogenen Ausbildungsbeiträgen hat innert 30
 
 Tagen ab Zustellung des Rückforderungsentscheids des Amtes zu erfolgen.
-
 2 Wird diese Frist nicht eingehalten und wird ein neuer Beitrag für ein
 
 weiteres Ausbildungsjahr gewährt, so wird der geschuldete Betrag vom
@@ -399,6 +398,11 @@ der Grundlage der Einkommen eines Elternteils ermitteln; dies vor allem
 dann, wenn die Abklärung der finanziellen Situation des anderen
 Elternteils einen offensichtlich unverhältnismässigen Aufwand erfordern
 würde.
+10 Auf dem Einkommen, das für die Bemessung der finanziellen
+Beteiligung der Eltern oder anderer unterhaltspflichtiger Personen
+massgebend ist, kann je nach den verfügbaren Mitteln des Staates und der
+Anzahl Begünstigter ein Pauschalabzug gewährt werden, der bis zu 2000
+Franken pro Kind in Ausbildung beträgt.
 Art. 18
 
 Vermögen
@@ -430,11 +434,6 @@ voraussetzungslos
 eine
 Integrationszulage im Sinne der Sozialhilfegesetzgebung von 100 Franken
 pro Monat gewährt.
-Art. 21
-Integrationszulage für Alleinerziehende
-Alleinerziehenden mit einem oder mehreren Kindern unter 16 Jahren wird
-eine Integrationszulage im Sinne der Sozialhilfegesetzgebung von 200
-Franken pro Monat gewährt.
 
 9
 
@@ -442,6 +441,11 @@ Stipendien und Studiendarlehen – R
 
 44.11
 
+Art. 21
+Integrationszulage für Alleinerziehende
+Alleinerziehenden mit einem oder mehreren Kindern unter 16 Jahren wird
+eine Integrationszulage im Sinne der Sozialhilfegesetzgebung von 200
+Franken pro Monat gewährt.
 Art. 22
 Wohnkosten der Familie
 Die Wohnkosten, deren Höchstsätze im Anhang festgelegt sind,
@@ -476,6 +480,12 @@ Das Budget der Person in Ausbildung (das persönliche Budget, siehe
 Anhang) dient dazu, ihre finanzielle Situation und gegebenenfalls die ihrer
 Ehegattin oder ihres Ehegatten oder der eingetragenen Partnerin oder des
 eingetragenen Partners zu erfassen.
+10
+
+Stipendien und Studiendarlehen – R
+
+44.11
+
 Art. 26
 Einkommen
 Das Einkommen der Person in Ausbildung setzt sich zusammen aus:
@@ -487,12 +497,6 @@ Eltern
 und
 anderer
 unterstützungspflichtiger Personen gemäss Artikel 24 Abs. 2;
-10
-
-Stipendien und Studiendarlehen – R
-
-44.11
-
 b) allfälligen Renten und Versicherungsleistungen, abzüglich 10 %;
 wohnt jedoch die Person in Ausbildung bei ihren Eltern, so werden
 diese Beträge zum anrechenbaren Einkommen der Eltern
@@ -530,8 +534,6 @@ zwingenden Gründen nicht bei ihren Eltern wohnen kann.
 3 Als zwingende Gründe gelten insbesondere eine Reisezeit von mehr als
 einer Stunde zwischen dem elterlichen Wohnort und dem Ausbildungsort
 sowie das Führen eines Haushalts mit eigenen Kindern oder auch eine
-familiäre Konfliktsituation, die die Schlichtung durch eine öffentliche
-Instanz erfordert.
 
 11
 
@@ -539,6 +541,8 @@ Stipendien und Studiendarlehen – R
 
 44.11
 
+familiäre Konfliktsituation, die die Schlichtung durch eine öffentliche
+Instanz erfordert.
 Art. 29
 Integrationszulage
 Es wird eine Integrationszulage im Sinne der Sozialhilfegesetzgebung von
@@ -567,7 +571,6 @@ Darlehensbeträge
 2 Der Gesamtbetrag der einer Person in Ausbildung gewährten Darlehen
 
 darf 30 000 Franken nicht übersteigen.
-
 Art. 33
 Einreichen der Gesuche
 Das Darlehensgesuch ist jährlich mit dem amtlichen Formular
@@ -577,17 +580,17 @@ zwei Monate vor Ende des Ausbildungsjahres oder der Ausbildung
 eingereicht wird.
 1
 
+12
+
+Stipendien und Studiendarlehen – R
+
+44.11
+
 Art. 34
 Pflichten der Person in Ausbildung (Art. 14 StiG)
 Mit ihrer Unterschrift bescheinigt die Person in Ausbildung:
 a) dass die Angaben in den Unterlagen vollständig sind und der Wahrheit
 entsprechen;
-12
-
-44.11
-
-Stipendien und Studiendarlehen – R
-
 b) dass sie zur Kenntnis genommen hat, dass jede Änderung ihrer
 persönlichen oder finanziellen Situation dem Amt mitzuteilen ist;
 c) dass sie sich verpflichtet, das gewährte Darlehen ausschliesslich zum
@@ -624,35 +627,19 @@ Zinsen
 2 Werden die festgelegten Rückzahlungsfristen nicht eingehalten, so kann
 
 ein Verzugszins von 5 % verlangt werden.
-6. KAPITEL
-Kommission für Ausbildungsbeiträge
-Art. 39
 
-Zusammensetzung (Art. 18 StiG)
-
-1 Die Kommission für Ausbildungsbeiträge (die Kommission) setzt sich
-
-zusammen
-
-aus
-
-einer
-
-Präsidentin
-
-oder
-
-einem
-
-Präsidenten,
-
-einer
 13
 
 Stipendien und Studiendarlehen – R
 
 44.11
 
+6. KAPITEL
+Kommission für Ausbildungsbeiträge
+Art. 39
+Zusammensetzung (Art. 18 StiG)
+1 Die Kommission für Ausbildungsbeiträge (die Kommission) setzt sich
+zusammen aus einer Präsidentin oder einem Präsidenten, einer
 Vizepräsidentin oder einem Vizepräsidenten und neun Mitgliedern. Die
 Kommissionsmitglieder werden vom Staatsrat ernannt.
 2 Der Kommission gehören Vertreterinnen und Vertreter folgender
@@ -675,11 +662,9 @@ Sitzungen
 1 Die Kommission tritt jährlich mindestens einmal auf Einberufung durch
 
 den Präsidenten zusammen.
-
 2 Sie ist entscheidungsfähig, wenn die Mehrheit der Mitglieder anwesend
 
 ist.
-
 3
 
 Die Mehrheit der stimmenden Mitglieder entscheidet. Bei
@@ -691,9 +676,7 @@ Unterkommissionen
 Die Kommission kann für die Prüfung besonderer Fragen
 Unterkommissionen bilden. Die Unterkommissionen üben die ihnen
 übertragenen Entscheidungsbefugnisse aus.
-2 Die Unterkommissionen treten nach Bedarf auf Einberufung durch ihren
-Präsidenten zusammen, der von der Kommission ernannt wird.
-3 Über die Beratungen der Unterkommissionen wird Protokoll geführt.
+
 1
 
 14
@@ -702,13 +685,22 @@ Stipendien und Studiendarlehen – R
 
 44.11
 
+2 Die Unterkommissionen treten nach Bedarf auf Einberufung durch ihren
+
+Präsidenten zusammen, der von der Kommission ernannt wird.
+3 Über die Beratungen der Unterkommissionen wird Protokoll geführt.
+
 7. KAPITEL
 Schlussbestimmungen
 Art. 42
+
 Aufhebung bisherigen Rechts
+
 1 Das Ausführungsreglement vom 27. Oktober 1992 zum Gesetz über die
+
 Stipendien und Studiendarlehen (SGF 44.11) wird aufgehoben.
 2 Die Gemeindereglemente über die Gewährung von Ausbildungsbeiträgen
+
 werden aufgehoben.
 Art. 43
 Inkrafttreten
