@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2008-06-03"
-source: "https://www.lexfind.ch/tolv/115196/it"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/115205/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -18,6 +18,7 @@ DELLA REPUBBLICA E CANTONE TICINO
 richiamata la Legge sugli stipendi degli impiegati dello Stato e dei docenti del 5 novembre
 1954, ed in particolare l’art. 1a,
 d e c r e t a :
+[1]
 Art. 1
 Ai dipendenti dello Stato sono attribuite le seguenti funzioni e classi di stipendio:
 **** Classificazione secondo i titoli di studio ed il curricolo professionale
@@ -63,7 +64,6 @@ Classe speciale
 19-21
 
 ***
-33 (36)
 
 Dipartimenti / Funzioni
 CANCELLERIA DELLO STATO
@@ -115,14 +115,15 @@ Ufficio della comunicazione elettronica
 Ufficio della documentazione
 Ufficio della legislazione e delle pari opportunità
 – Capoarea (FD)
+
+33 (36)
+
 – Capoufficio (con titolo accademico) (FD)
 
 30-31(34)
-
-– Perito organizzatore(trice) di I
-
 28-31 (34)
 
+– Perito organizzatore(trice) di I
 – Collaboratore(trice) scientifico(a) (con titolo
 accademico)
 – Documentarista (bibliotecario(a) diplomato(a))
@@ -251,10 +252,7 @@ o Ispettore(trice)
 – Ispettore(trice)
 – Segretario(a)
 – Segretario(a) aggiunto(a) (contabile)
-SEZIONE DEI PERMESSI E DELL’IMMIGRAZIONE
 
-Ufficio degli stranieri - Uffici regionali
-Ufficio giuridico
 35 (38)
 32 (35)
 30 (32)
@@ -317,6 +315,9 @@ Classe speciale
 
 33 (36)
 
+SEZIONE DEI PERMESSI E DELL’IMMIGRAZIONE
+Ufficio degli stranieri - Uffici regionali
+Ufficio giuridico
 Ufficio dei permessi
 – Caposezione (FD)
 – Capoufficio (con titolo accademico) (FD)
@@ -400,76 +401,16 @@ Bellinzona, Riviera, Blenio e Leventina
 29-30 (31)
 28-31 (34)
 28 (30)
+
+– Supplente ufficiale
+– Collaboratore(trice) scientifico (con titolo accademico)
+– Capo Cancelleria
+
 26-28
 25-28 (29)
 23-24
 23-24
 
-35 (38)
-35 (38)
-32 (35)
-32 (35)
-30 (32)
-28-31 (34)
-28 (30)
-28 (30)
-28 (30)
-27-28
-26-28
-25
-25-26
-25-26
-24-25
-23-25
-23-25
-23-25
-21-25
-23-24
-23
-21-24
-20-24
-19-22
-19-21
-17-19
-17
-35 (38)
-33 (36)
-32 (35)
-32 (35)
-27-29
-26
-25-26
-22-24
-Classe speciale
-32 (35)
-30 (32)
-32 (35)
-30 (32)
-Contr. Spec.
-32 (35)
-28 (30)
-32 (35)
-28-31 (34)
-27-29
-26-27
-25-26
-23-24
-21-24
-28-31 (34)
-25-26
-22-24
-32 (35)
-28 (30)
-26-28
-26-28
-25
-25
-21-24
-32 (35)
-
-– Supplente ufficiale
-– Collaboratore(trice) scientifico (con titolo accademico)
-– Capo Cancelleria
 – Caposervizio
 – Collaboratore(trice) tecnico-amministrativo
 – Segretario(a)
@@ -547,8 +488,69 @@ o Educatore(trice) con certificato d’esame
 – Segretario(a)
 UFFICIO DEL GIUDICE DELL’APPLICAZIONE DELLA PENA
 PRETURA PENALE
-– Cancelliere(a) (FD)
 
+35 (38)
+35 (38)
+32 (35)
+32 (35)
+30 (32)
+28-31 (34)
+28 (30)
+28 (30)
+28 (30)
+27-28
+26-28
+25
+25-26
+25-26
+24-25
+23-25
+23-25
+23-25
+21-25
+23-24
+23
+21-24
+20-24
+19-22
+19-21
+17-19
+17
+35 (38)
+33 (36)
+32 (35)
+32 (35)
+27-29
+26
+25-26
+22-24
+Classe speciale
+32 (35)
+30 (32)
+32 (35)
+30 (32)
+Contr. Spec.
+32 (35)
+28 (30)
+32 (35)
+28-31 (34)
+27-29
+26-27
+25-26
+23-24
+21-24
+28-31 (34)
+25-26
+22-24
+32 (35)
+28 (30)
+26-28
+26-28
+25
+25
+21-24
+
+32 (35)
 32 (35)
 22-24
 
@@ -607,8 +609,8 @@ Classe speciale
 25-28 (29)
 25-26
 24
-23-25
 
+– Cancelliere(a) (FD)
 – Vice-cancelliere(a) redattore(trice)
 – Segretario(a)
 PRETURE
@@ -689,8 +691,8 @@ I
 – Collaboratore(trice) tecnico(a)-amministrativo(a)
 – Caposervizio
 – Capogruppo
-– Segretario(a)-ispettore(trice)
 
+23-25
 23
 21
 17-19
@@ -756,6 +758,7 @@ Contr. Spec.
 Contr. Spec.
 Contr. Spec.
 
+– Segretario(a)-ispettore(trice)
 – Segretario(a)
 – Sostituto(a) capo operaio(a)
 – Custode e capo materiale
@@ -908,7 +911,6 @@ Contr. Spec.
 26
 25
 23-25
-23-25
 
 – Collaboratore(trice) scientifico(a) (con titolo
 accademico)
@@ -991,8 +993,8 @@ accademico)
 – Ispettore(trice) capo
 – Laboratorista capo
 – Ispettore(trice) derrate alimentari
-– Ispettore(trice) dei prodotti chimici
 
+23-25
 23
 22-24
 21-23
@@ -1062,8 +1064,8 @@ Classe speciale
 20
 20
 17-19
-17
 
+– Ispettore(trice) dei prodotti chimici
 – Segretario(a)
 – Controllore delle derrate alimentari e/o delle acque
 – Laboratorista in chimica o biologia
@@ -1144,10 +1146,11 @@ o Operatore(trice) sociale con certificato d’esame
 – Governante
 – Vegliatore
 – Cuoco(a)
-– Custode
 
+17
 15
 
+– Custode
 – Personale ai servizi alberghieri
 UFFICIO DEL SOSTEGNO A ENTI E ATTIVITÀ PER LE
 FAMIGLIE E I GIOVANI
@@ -1156,6 +1159,13 @@ FAMIGLIE E I GIOVANI
 – Operatore(trice) sociale con diploma
 o Operatore(trice) sociale con certificato d’esame
 – Controllore(a) di gestione
+
+32 (35)
+30 (32)
+26-28
+25
+24-26 (28)
+
 UFFICIO DELLE FAMIGLIE E DEI MINORENNI
 – Capoufficio (con titolo accademico) (FD)
 – Capoufficio (FD)
@@ -1169,11 +1179,6 @@ o Capo équipe
 o Assistente sociale con certificato d’esame
 UFFICIO DEL TUTORE UFFICIALE
 
-32 (35)
-30 (32)
-26-28
-25
-24-26 (28)
 32 (35)
 30 (32)
 28-31 (34)
@@ -1228,7 +1233,6 @@ Stipendio fisso
 17-19
 17-19
 17
-15
 15
 
 – Tutore(trice) ufficiale-capoufficio (con titolo
@@ -1290,8 +1294,8 @@ studente)
 – Cuoco(a)
 – Cuoco(a) senza attestato
 – Aiuto cuoco(a)
-– Addetto(a) alla mescita
 
+15
 14
 (DS)
 (USR)
@@ -1361,8 +1365,8 @@ Classe speciale
 33-34
 32-33
 31-32
-30-31
 
+– Addetto(a) alla mescita
 – Aiuto cucina
 DIVISIONE DELLA SCUOLA
 Ufficio studi e ricerche
@@ -1443,8 +1447,8 @@ Scuola cantonale di commercio
 – Docente SMS
 – Aggiunto(a)
 – Docente di musica strumentale con titolo accademico
-– Docente di musica strumentale con titolo intermedio
 
+30-31
 29-31
 23
 17
@@ -1514,6 +1518,7 @@ Come doc. SPAI
 32-33
 31-32
 
+– Docente di musica strumentale con titolo intermedio
 – Docente di musica strumentale senza titolo specifico
 – Segretario(a)
 – Bidello(a)
@@ -1596,6 +1601,20 @@ o Vicedirettore(trice) SAA, SAM, LA, SMP, SA con titolo
 intermedio
 
 30-32
+
+o Vicedirettore(trice) SAA, SAM, LA, SMP, SA senza titolo
+specifico
+– Vicedirettore(trice) SPAI, SA con titolo accademico
+o Vicedirettore(trice) SPAI, SA con titolo intermedio
+o Vicedirettore(trice) SPAI, SA senza titolo specifico
+– Capoufficio tecnico SAM con titolo accademico
+o Capoufficio tecnico SAM con titolo intermedio
+– Docente SSSAA, SSST con titolo accademico
+o Docente SSSAA, SSST con titolo intermedio (bachelor
+SUP o U o equivalente)
+o Docente SSSAA, SSST con diploma SSS, maestria o
+attestato professionale
+
 31-32
 30-31
 29-31
@@ -1614,6 +1633,7 @@ intermedio
 Come doc. SPAI
 Sec. formazione
 (UFCS)
+(SSSE)
 (SSIG)
 (SSAT)
 (SMC)
@@ -1662,21 +1682,7 @@ Come doc. SSAT
 29-31
 (DCSU)
 (ASP)
-Classe speciale
-36-37 (38)
 
-o Vicedirettore(trice) SAA, SAM, LA, SMP, SA senza titolo
-specifico
-– Vicedirettore(trice) SPAI, SA con titolo accademico
-o Vicedirettore(trice) SPAI, SA con titolo intermedio
-o Vicedirettore(trice) SPAI, SA senza titolo specifico
-– Capoufficio tecnico SAM con titolo accademico
-o Capoufficio tecnico SAM con titolo intermedio
-– Docente SSSAA, SSST con titolo accademico
-o Docente SSSAA, SSST con titolo intermedio (bachelor
-SUP o U o equivalente)
-o Docente SSSAA, SSST con diploma SSS, maestria o
-attestato professionale
 o Docente SSSAA, SSST con attestato di capacità
 – Docente SAM, SAA, SMP, LA con titolo accademico
 o Docente SAM, SAA, SMP, LA con titolo intermedio
@@ -1688,6 +1694,7 @@ o Docente SPAI, SA senza titolo specifico
 – Modello(a) CSIA
 UFFICIO DELLA FORMAZIONE COMMERCIALE E DEI
 SERVIZI
+Scuola superiore di economia
 Scuola specializzata superiore di informatica di
 gestione
 Scuola specializzata superiore alberghiera e del
@@ -1696,19 +1703,19 @@ Scuole medie di commercio
 Scuole medie professionali
 Scuole professionali commerciali
 – Capoufficio (FD)
-– Direttore(trice) SSIG, SSAT (FD)
+– Direttore(trice) SSSE, SSAT (FD)
 – Direttore(trice) SMC, SMP E SPC (FD)
-– Vicedirettore(trice) SSAT, SSIG
+– Vicedirettore(trice) SSAT, SSSE
 – Vicedirettore(trice) CPC
 – Vicedirettore(trice) SPC con titolo accademico
 o Vicedirettore(trice) SPC con titolo intermedio
 o Vicedirettore(trice) SPC senza titolo specifico
-– Docente SSIG, SSAT con titolo accademico
-o Docente SSIG, SSAT con titolo intermedio (bachelor
+– Docente SSSE, SSAT con titolo accademico
+o Docente SSSE, SSAT con titolo intermedio (bachelor
 SUP o U o equivalente)
-o Docente SSIG, SSAT con diploma SSS, maestria o
+o Docente SSSE, SSAT con diploma SSS, maestria o
 attestato professionale
-o Docente SSIG, SSAT con attestato di capacità
+o Docente SSSE, SSAT con attestato di capacità
 – Docente SMC con titolo accademico
 o Docente SMC con titolo intermedio o senza titolo
 specifico
@@ -1745,11 +1752,13 @@ o Docente senza titolo specifico
 DIVISIONE DELLA CULTURA E DEGLI STUDI
 UNIVERSITARI
 Alta scuola pedagogica
-– Direttore(trice) (FD)
-– Direttore(trice) dell’Alta scuola pedagogica (ASP) (FD)
 
+Classe speciale
+36-37 (38)
 35-36 (37)
 
+– Direttore(trice) (FD)
+– Direttore(trice) dell’Alta scuola pedagogica (ASP) (FD)
 – Responsabili di settore dell’Alta scuola pedagogica
 (ASP)
 – Docenti Alta scuola pedagogica (ASP)
@@ -1760,8 +1769,6 @@ accademico)
 – Consulente informatico di II
 – Bibliotecario(a) diplomato(a)
 – Consulente informatico di III
-– Segretario(a)
-– Addetto(a) tecnico(a) agli audiovisivi
 
 34-35
 29-30
@@ -1820,9 +1827,9 @@ Stipendio fisso
 
 Classe speciale
 35 (38)
-35 (38)
-33 (36)
 
+– Segretario(a)
+– Addetto(a) tecnico(a) agli audiovisivi
 – Custode e capo(a) del materiale
 – Bidello(a)
 – Assistente all’informazione e alla documentazione
@@ -1888,9 +1895,9 @@ Ufficio delle domande di costruzione
 Ufficio dell’Aeroporto cantonale, Locarno
 – Capo (FD)
 – Delegato cantonale per l’aviazione civile (FD)
-– Capo staff
-– Capoufficio (FD)
 
+35 (38)
+33 (36)
 32 (35)
 30 (32)
 28-31 (34)
@@ -1901,6 +1908,7 @@ Ufficio dell’Aeroporto cantonale, Locarno
 28-30 (31)
 28 (30)
 28 (30)
+
 25-26
 26
 26
@@ -1946,6 +1954,8 @@ Classe speciale
 18-19
 (SPAAS)
 
+– Capo staff
+– Capoufficio (FD)
 – Capoufficio (FD)
 – Capoufficio (FD)
 – Collaboratore(trice) scientifico(a) (con titolo
@@ -2026,8 +2036,6 @@ Ufficio delle industrie, della sicurezza e della
 protezione del suolo
 Ufficio della prevenzione dei rumori
 Ufficio della gestione dei rifiuti
-Ufficio del risparmio energetico
-Laboratorio
 
 35 (38)
 32 (35)
@@ -2088,6 +2096,8 @@ Classe speciale
 23
 18-22
 
+Ufficio del risparmio energetico
+Laboratorio
 Ufficio dei servizi tecnico-amministrativi
 – Caposezione (FD)
 – Capoufficio e sostituto(a) caposezione (FD)
@@ -2167,24 +2177,6 @@ accademico)
 – Segretario(a)
 – Disegnatore(trice)
 SEZIONE DELLO SVILUPPO TERRITORIALE
-Ufficio del piano direttore
-Ufficio della pianificazione locale
-
-Ufficio della natura e del paesaggio
-Ufficio dei beni culturali
-– Caposezione (FD)
-– Capoufficio (FD)
-– Conservatore(trice) (dei monumenti) caposervizio
-– Aggiunto(a) al Caposezione (con titolo accademico)
-(FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico) sostituto(a) capoufficio
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
-– Ricercatore(trice) caposervizio
-– Archeologo(a) caposervizio
-– Funzionario(a) tecnico(a)
-– Tecnico(a) disegnatore(trice) di I
 
 35 (38)
 32 (35)
@@ -2245,8 +2237,24 @@ Classe speciale
 35 (38)
 32 (35)
 30 (32)
-28-31 (34)
 
+Ufficio del piano direttore
+Ufficio della pianificazione locale
+Ufficio della natura e del paesaggio
+Ufficio dei beni culturali
+– Caposezione (FD)
+– Capoufficio (FD)
+– Conservatore(trice) (dei monumenti) caposervizio
+– Aggiunto(a) al Caposezione (con titolo accademico)
+(FD)
+– Collaboratore(trice) scientifico(a) (con titolo
+accademico) sostituto(a) capoufficio
+– Collaboratore(trice) scientifico(a) (con titolo
+accademico)
+– Ricercatore(trice) caposervizio
+– Archeologo(a) caposervizio
+– Funzionario(a) tecnico(a)
+– Tecnico(a) disegnatore(trice) di I
 – Collaboratore(trice) tecnico amministrativo(a)
 – Tecnico(a) disegnatore(trice)
 – Segretario(a)
@@ -2311,9 +2319,8 @@ Ufficio della direzione lavori del Sopraceneri
 – Capoarea (FD)
 – Capoufficio (con titolo accademico) (FD)
 – Capoufficio (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
 
+28-31 (34)
 28-30 (31)
 27
 26
@@ -2373,8 +2380,9 @@ Stipendio fisso
 21-25 (27)
 21-22
 13-19
-12-19
 
+– Collaboratore(trice) scientifico(a) (con titolo
+accademico)
 – Funzionario(a) tecnico(a)
 – Capo assistente
 – Tecnico(a) disegnatore(trice) o tecnico(a) assistente di
@@ -2454,9 +2462,8 @@ attesti l’equivalenza)
 – Funzionario(a) di direzione
 – Segretario(a) aggiunto(a)
 o Funzionario(a) amministrativo(a)
-– Impiegato(a) amministrativo(a)
-AMMINISTRAZIONE DELLA CASSA PENSIONI
-Ufficio tecnico
+
+12-19
 
 Classe speciale
 32 (35)
@@ -2517,10 +2524,10 @@ Classe speciale
 27-29
 27-29
 27-29
-27-29
-27-29
-27-29
 
+– Impiegato(a) amministrativo(a)
+AMMINISTRAZIONE DELLA CASSA PENSIONI
+Ufficio tecnico
 Ufficio previdenza e amministrazione
 Amministratore(trice) della cassa pensioni (FD)
 – Capoufficio previdenza e amministrazione (FD)
@@ -2599,10 +2606,10 @@ servizio utente
 – Consulente informatico di II
 – Analista-programmatore(trice)
 – Sistemista di II
-– Progettista di II
-– Relationship Manager di II
-– Pianificatore(trice) di architetture di II
 
+27-29
+27-29
+27-29
 26-28
 25-26
 25-26
@@ -2621,7 +2628,61 @@ servizio utente
 22
 21-22
 21-22
+21-22
+21-22
+21
+21
+20
+18-19
 
+35 (38)
+33 (36)
+32 (35)
+32-33
+30 (32)
+Contr. Spec.
+30 (32)
+28-31 (34)
+28-31 (34)
+28-30 (31)
+28-30
+28 (30)
+26-28
+26
+25-26
+25-26
+23-25
+23-25
+23-24
+23
+
+35 (38)
+32 (35)
+28-31 (34)
+28-31 (34)
+28-30 (31)
+28-30
+26-28
+26
+25-29 (30)
+25-29 (30)
+25-29 (30)
+25-29 (30)
+25-28 (29)
+25-26
+25-26
+23-26
+23-25
+23-25
+23
+22
+20-21
+18-22
+17-19
+
+– Progettista di II
+– Relationship Manager di II
+– Pianificatore(trice) di architetture di II
 – Capo settore produzione
 – Specialista di produzione
 – Caposervizio
@@ -2640,14 +2701,6 @@ servizio utente
 – Capo operaio(a) tipografo(a)
 – Programmatore(trice) di II
 – Consulente informatico di IV
-
-21-22
-21-22
-21
-21
-20
-18-19
-
 – Operatore(trice) di II
 – Operatore(trice) di post-elaborazione di II
 – Sostituto(a) capo operaio(a) tipografo(a)
@@ -2709,75 +2762,8 @@ accademico)
 – Operaio(a) specialista
 – Disegnatore(trice) di II
 – Operaio(a)
-DIVISIONE DELLE CONTRIBUZIONI
-Cancelleria
 
-35 (38)
-33 (36)
-32 (35)
-32-33
-30 (32)
-Contr. Spec.
-30 (32)
-28-31 (34)
-28-31 (34)
-28-30 (31)
-28-30
-28 (30)
-26-28
-26
-25-26
-25-26
-23-25
-23-25
-23-24
-23
-
-35 (38)
-32 (35)
-28-31 (34)
-28-31 (34)
-28-30 (31)
-28-30
-26-28
-26
-25-29 (30)
-25-29 (30)
-25-29 (30)
-25-29 (30)
-25-28 (29)
-25-26
-25-26
-23-26
-23-25
-23-25
-23
-22
-20-21
-18-22
-17-19
 (DdC)
-
-Ufficio delle imposte alla fonte
-Ufficio esazione e condoni
-Ufficio giuridico
-Ufficio delle procedure speciali
-Ufficio di tassazione delle persone giuridiche
-Ispettorato fiscale
-Ufficio della tassa militare
-Ufficio delle imposte di successione e donazione
-Uffici circondariali di tassazione
-Ufficio del bollo
-– Direttore(trice) (FD)
-– Vice direttore(trice) (FD)
-– Giurista capo del contenzioso (FD)
-– Capo ispettorato (FD)
-– Capoufficio (FD)
-– Capoufficio (FD)
-– Perito fiscale-capogruppo
-– Capoufficio (FD)
-– Giurista sostituto(a) capo del contenzioso
-– Commissario(a)
 
 Classe speciale
 Classe speciale
@@ -2839,10 +2825,29 @@ Classe speciale
 28-31 (34)
 28-31 (34)
 27-30 (31)
-25-28 (29)
-27-28
-27-28
 
+DIVISIONE DELLE CONTRIBUZIONI
+Cancelleria
+Ufficio delle imposte alla fonte
+Ufficio esazione e condoni
+Ufficio giuridico
+Ufficio delle procedure speciali
+Ufficio di tassazione delle persone giuridiche
+Ispettorato fiscale
+Ufficio della tassa militare
+Ufficio delle imposte di successione e donazione
+Uffici circondariali di tassazione
+Ufficio del bollo
+– Direttore(trice) (FD)
+– Vice direttore(trice) (FD)
+– Giurista capo del contenzioso (FD)
+– Capo ispettorato (FD)
+– Capoufficio (FD)
+– Capoufficio (FD)
+– Perito fiscale-capogruppo
+– Capoufficio (FD)
+– Giurista sostituto(a) capo del contenzioso
+– Commissario(a)
 – Perito(a) fiscale
 – Esattore(trice) capo e sostituto(a) capoufficio
 – Capoufficio (FD)
@@ -2902,10 +2907,10 @@ Locarno)
 – Collaboratore(trice) (con titolo accademico)
 – Giurista
 – Coordinatore(trice)
-– Collaboratore(trice) tecnico(a) amministrativo(a)
-– Caposervizio
-– Consulente del personale URC capo gruppo
 
+25-28 (29)
+27-28
+27-28
 26-27
 24-26
 25-26
@@ -2914,6 +2919,9 @@ Locarno)
 24
 23
 
+– Collaboratore(trice) tecnico(a) amministrativo(a)
+– Caposervizio
+– Consulente del personale URC capo gruppo
 – Consulente del personale URC (con brevetto)
 o Consulente del personale URC (senza brevetto)
 – Ispettore(trice)
@@ -2932,8 +2940,6 @@ Ufficio pianificazione agricola
 o Capoufficio (FD)
 – Economista
 – Economista per i crediti agricoli di investimento
-– Ingegnere(a) agronomo(a) aggiunto(a)
-– Ingegnere(a) agronomo(a)
 
 35 (38)
 32 (35)
@@ -2992,10 +2998,9 @@ o Capoufficio (FD)
 23-26
 23-25
 23-25
-23
-18-22
-17-19
 
+– Ingegnere(a) agronomo(a) aggiunto(a)
+– Ingegnere(a) agronomo(a)
 – Funzionario(a) tecnico(a)
 o Ingegnere(a) agricolo STS
 – Analista-programmatore(trice)
@@ -3047,17 +3052,18 @@ circondario
 – Ingegnere(a) o architetto(a) STS
 – Geometra tecnico(a) STS
 – Collaboratore(trice) tecnico(a) amministrativo(a)
-– Estimatore(trice) (ingegnere(a) o architetto(a) STS)
+– Estimatore(trice) (ingegnere(a) o architetto(a)
+STS)
 o Estimatore(trice)
 – Tecnico(a) catastale con certificati federali
 – Estimatore(trice) responsabile di circondario
 – Tecnico(a) verificatore(trice)
 – Tecnico(a) disegnatore(trice)
 – Segretario(a)-ispettore(trice)
-– Segretario(a)
-– Disegnatore(trice)
-– Canneggiatore(trice)
 
+23
+18-22
+17-19
 32 (35)
 28-31 (34)
 28 (30)
@@ -3081,6 +3087,9 @@ Classe speciale
 13-19
 12-19
 
+– Segretario(a)
+– Disegnatore(trice)
+– Canneggiatore(trice)
 AZIENDA AGRARIA CANTONALE
 Demanio agricolo
 – Direttore(trice) (FD)
@@ -3113,8 +3122,14 @@ Art. 2
 Il Regolamento concernente le funzioni e le classiﬁcazioni dei dipendenti dello
 Stato del 21 febbraio 2006 è abrogato.
 Art. 3
+
 Il presente Regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti
-esecutivi ed entra in vigore immediatamente.[1]
+[2]
+esecutivi ed entra in vigore immediatamente.
 Pubblicato nel BU 2008, 244, 567.
 
-[1] Entrata in vigore: 3 giugno 2008 - BU 2008, 244.
+[1]
+[2]
+
+Art. modificato dal R 26.8.2009; in vigore dal 1.9.2009 - BU 2009, 359.
+Entrata in vigore: 3 giugno 2008 - BU 2008, 244.
