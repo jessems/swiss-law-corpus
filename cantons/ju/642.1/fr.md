@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "642.1"
 title: "Loi sur l'impôt de succession et de donation"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49310/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/49312/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9305"
 format: "pdf"
 ---
@@ -228,6 +228,12 @@ succession ou de donation.
 Si les conditions auxquelles le privilège est subordonné ne sont pas
 respectées, celui-ci est révocable avec effet rétroactif à la date de l'octroi.
 
+4
+
+Les décisions rendues par le Gouvernement, sur la base du présent article,
+revêtent un caractère politique prépondérant au sens de l'article 162 du Code
+de procédure administrative6).5)
+
 CHAPITRE III : Estimation des biens
 I. Principes
 
@@ -248,17 +254,16 @@ officielle.
 Toutefois, les immeubles agricoles et sylvicoles sont estimés à la valeur de
 rendement.
 
+4
+
+642.1
+
 B. Titres,
 créances et
 droits
 
 Art. 15 1 Les titres cotés en bourse sont estimés au cours du jour de leur
 acquisition à titre de succession ou de donation ou du dernier cours connu.
-
-4
-
-642.1
-
 2
 
 Les titres non cotés en bourse au cours de l'année fiscale de leur acquisition
@@ -764,10 +769,18 @@ Le vice-chancelier : Jean-Claude Montavon
 2)
 3)
 4)
+5)
+6)
 
 RSJU 101
 RS 210
 RSJU 641.11
 1er janvier 2007
+Introduit par le ch. I de la loi du 25 mars 2009, en vigueur depuis le 1er septembre 2009
+RSJU 175.1
 
 13
+
+642.1
+
+14
