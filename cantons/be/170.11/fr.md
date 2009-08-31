@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/122856/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/122861/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -723,9 +723,9 @@ peuvent pas faire l'objet d'une délégation.
 règlement l'y autorise ou que l'objet à réglementer est de portée mineure.
 Art. 54
 Procédure d'édiction
-1 Les règlements ressortissant au corps électoral font l'objet d'un dépôt public durant les 30 jours qui
+1 Sauf disposition contraire, les règlements ressortissant au corps électoral font l’objet d’un dépôt public
 
-précèdent la décision.
+durant les 30 jours qui précèdent la décision. [Teneur du 28. 1. 2009]
 2 Si la commune a soumis un règlement pour examen préalable à un service cantonal, le rapport de ce
 
 dernier sera joint aux documents déposés.
@@ -1992,3 +1992,5 @@ ACE no 1214 du 2 juillet 2008:
 Art. 141, alinéa 1, lettre c en vigueur dès le 1. 7. 2008
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+28.1.2009 L
+ROB 09–64 (II.); L sur les constructions (LC); en vigueur dès le 1. 9. 2009
