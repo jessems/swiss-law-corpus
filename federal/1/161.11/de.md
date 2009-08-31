@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/712_712_712"
 title: "Verordnung vom 24. Mai 1978 über die politischen Rechte (VPR)"
 short: "VPR"
 lang: "de"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/712_712_712/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-712_712_712-20090201-de-pdf-a.pdf"
+version: "2009-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/712_712_712/20090901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-712_712_712-20090901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 
 161.11
 
-vom 24. Mai 1978 (Stand am 1. Februar 2009)
+vom 24. Mai 1978 (Stand am 1. September 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 91 Absatz 1 des Bundesgesetzes über die politischen Rechte
@@ -44,7 +44,7 @@ Art. 23
 Wechsel des politischen Wohnsitzes
 
 Wer während der letzten vier Wochen vor einem eidgenössischen Urnengang den
-politischen Wohnsitz wechselt, erhält am neuen Wohnsitz das Stimmaterial für diesen Urnengang nur gegen den Nachweis, dass er das Stimmrecht nicht bereits am
+politischen Wohnsitz wechselt, erhält am neuen Wohnsitz das Stimmmaterial für diesen Urnengang nur gegen den Nachweis, dass er das Stimmrecht nicht bereits am
 bisherigen politischen Wohnsitz ausgeübt hat.
 Art. 2a4
 
@@ -227,8 +227,7 @@ Formulare
 1 Die
 
 Kantonsregierung regelt die Zusammensetzung der Gemeindewahlbüros,
-instruiert sie und stellt ihnen die Auszählformulare zu. Diese müssen den Formularen
-1–5 im Anhang 2 entsprechen.
+instruiert sie und stellt ihnen die Auszählformulare zu. Diese müssen den Formularen 1–5 im Anhang 2 entsprechen.
 
 2 Die Kantone können die Auszählformulare bei der Bundeskanzlei zum Selbst-
 
@@ -746,8 +745,8 @@ Abstimmungsergebnisse rechtlich bindende Wirkungen zeitigen.
 2 Der Bundesrat achtet darauf, dass kein Versuch mehr als 10 Prozent der eidgenös-
 
 sischen Stimmberechtigten betrifft. Bei obligatorischen Referenden, bei denen auch
-das Ständemehr entscheidend ist, werden zusätzlich nicht mehr als 20 Prozent der
-jeweils betroffenen kantonalen Elektorate zur elektronischen Stimmabgabe zugelassen.48
+das Ständemehr entscheidend ist, werden überdies nicht mehr als 20 Prozent der
+jeweils betroffenen kantonalen Elektorate zur elektronischen Stimmabgabe zugelassen; bei der Berechnung des Anteils werden die stimmberechtigten Auslandschweizer nicht mitgezählt.48
 3 Nach mindestens fünf aufeinanderfolgenden pannenfreien Einzelversuchen eines
 
 Kantons bei eidgenössischen Volksabstimmungen kann der Bundesrat diesem Kanton gestatten, die elektronische Stimmabgabe zeitlich, sachlich und örtlich begrenzt
@@ -761,18 +760,15 @@ Voraussetzungen der Genehmigung
 1 Der Bundesrat erteilt die Genehmigung nur, soweit die Anforderungen nach den
 
 Artikeln 27d–27p erfüllt sind. Insbesondere muss sichergestellt sein, dass:
-a.
 
 47
 48
 49
 
-nur stimmberechtigte Personen am Urnengang teilnehmen können (Kontrolle
-der Stimmberechtigung);
 Fassung gemäss Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4639).
-Eingefügt durch Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 4639).
+Eingefügt durch Ziff. I der V vom 21. Sept. 2007 (AS 2007 4639). Fassung gemäss Ziff. I
+der V vom 17. Juni 2009, in Kraft seit 1. Sept. 2009 (AS 2009 3169).
 Eingefügt durch Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4639).
 
@@ -781,6 +777,11 @@ Eingefügt durch Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
 161.11
 
 Politische Rechte
+
+a.
+
+nur stimmberechtigte Personen am Urnengang teilnehmen können (Kontrolle
+der Stimmberechtigung);
 
 b.
 
@@ -849,9 +850,6 @@ dieser Meldung Kenntnis nehmen konnte.
 4 Manipulative Einblendungen systematischer Art auf dem zur Stimmabgabe ver-
 
 wendeten Gerät während des Stimmvorgangs müssen ausgeschlossen werden können.
-5 Die Stimmberechtigten müssen bis zum Absenden ihrer Stimme die Möglichkeit
-
-haben, ihre Eingabe zu korrigieren oder die Stimmabgabe abzubrechen.
 50
 
 12
@@ -863,6 +861,9 @@ Fassung gemäss Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
 
 Verordnung
 
+5 Die Stimmberechtigten müssen bis zum Absenden ihrer Stimme die Möglichkeit
+
+haben, ihre Eingabe zu korrigieren oder die Stimmabgabe abzubrechen.
 6 Die Übermittlung muss für die stimmende Person auf dem zur Stimmabgabe ver-
 
 wendeten Gerät erkennbar sein.
@@ -937,7 +938,8 @@ von sämtlichen anderen Anwendungen klar getrennt sein.
 3 Während der Öffnung der elektronischen Urne muss jeder Zugriff auf das System
 
 oder auf eine seiner Komponenten durch mindestens zwei Personen erfolgen; er
-muss protokolliert werden, und er muss von einer Vertretung der zuständigen Behörde kontrolliert werden können.
+muss protokolliert werden, und er muss von einer Vertretung der zuständigen
+Behörde kontrolliert werden können.
 4 Es müssen alle erforderlichen Massnahmen getroffen werden, damit keine Informa-
 
 tionen, die während der elektronischen Bearbeitung nötig sind, zur Verletzung des
@@ -999,11 +1001,10 @@ nach neustem Stand der Technik beurteilt.
 schen Wahl- oder Abstimmungssystems müssen von einer unabhängigen, von der
 Bundeskanzlei anerkannten externen Stelle bestätigt sein. Diese Anforderung gilt
 auch für jegliche Änderung des Systems.
-3 Urne
+3 Urne und Wahl- oder Abstimmungsserver müssen vor jeglichen Angriffen ge-
 
-und Wahl- oder Abstimmungsserver müssen vor jeglichen Angriffen
-geschützt sein. Der Zugriff auf Stimmdaten und der Zutritt zu den Geräten dürfen
-nur autorisierten Personen möglich sein:
+schützt sein. Der Zugriff auf Stimmdaten und der Zutritt zu den Geräten dürfen nur
+autorisierten Personen möglich sein:
 a.
 
 zur Überprüfung der Stimmberechtigung;
@@ -1542,10 +1543,6 @@ Politische Rechte
 
 1
 
-Gemeinde
-Commune
-Comune _________________
-
 21
 
 66
@@ -1578,6 +1575,8 @@ Gültige Wahlzettel/
 
 10
 
+Unveränderte Wahlzettel/Bulletins non modifiés/Schede invariate
+
 Bereinigt gemäss Ziff. I der V vom 27. Sept. 1982 (AS 1982 1787), 9. Juni 1986 (AS 1986 1059) und Ziff. II der V vom 14. Juni 2002, in Kraft seit
 1. Aug. 2002 (AS 2002 1755).
 
@@ -1588,19 +1587,17 @@ Stimmenzähler
 Nom des scrutateurs
 Nomi degli scrutatori
 
-Wahltag
-Jour du scrutin
-Giorno dell’elezione _____________
-
 Anhang 266
 
 161.11
 
-Unveränderte Wahlzettel/Bulletins non modifiés/Schede invariate
-
+Gemeinde
 Wahlkreis, Kanton
+Wahltag
+Commune
 Arrondissement électoral, canton
-Circondario elettorale, cantone ____________________
+Jour du scrutin
+Comune _________________ Circondario elettorale, cantone ____________________ Giorno dell’elezione ____________
 
 Erneuerungswahl von
 Mitgliedern des Nationalrates
@@ -1712,6 +1709,7 @@ Genere dei suffragi
 
 1
 2
+
 …
 15
 16
@@ -1777,8 +1775,8 @@ Suffragi di partito, totale
 93
 
 Leere Stimmen*
-Suffrages blancs*
 94
+Suffrages blancs*
 Suffragi in bianco*
 *
 Die Zahl der leeren Stimmen ist nur einmal, und zwar auf dem Formular der letzten Liste anzugeben.
@@ -1914,9 +1912,7 @@ Stimmen haben erhalten
 Ont obtenu des suffrages
 Hanno ottenuto voti
 
-Wahlkreis, Kanton
-Arrondissement électoral, canton
-Circondario elettorale, cantone ____________________
+161.11
 
 1
 
@@ -1959,13 +1955,17 @@ vom veränderten Wahlzettel Nr./du bulletin modifié No/della scheda variata N.
 
 43
 
-161.11
-
 44
 
 45
 
 46
+
+Erneuerungswahl von
+Mitgliedern des Nationalrates
+membres du Conseil national
+Election pour le renouvellement de
+Elezione per il rinnovo dei _____ membri del Consiglio nazionale
 
 47
 
@@ -1983,19 +1983,13 @@ Totale
 
 ______
 
-Wahltag
-Jour du scrutin
-Giorno dell’elezione _____________
-
-Erneuerungswahl von
-Mitgliedern des Nationalrates
-membres du Conseil national
-Election pour le renouvellement de
-Elezione per il rinnovo dei _____ membri del Consiglio nazionale
-
 Gemeinde
+Wahlkreis, Kanton
+Wahltag
 Commune
-Comune _________________
+Arrondissement électoral, canton
+Jour du scrutin
+Comune _________________ Circondario elettorale, cantone ____________________ Giorno dell’elezione ____________
 
 Zählbogen Nr.
 Feuille de dépouillement No
@@ -2347,18 +2341,6 @@ Formular 3 Rückseite / Formule 3 verso / Modulo 3 retro
 
 10
 
-vom Zählbogen/de la feuille de dépouillement/dal foglio di conteggio
-
-1
-
-Stimmen haben erhalten
-Ont obtenu des suffrages
-Hanno ottenuto voti
-
-Kanton
-Canton
-Cantone ______________________________________
-
 ⎟⎟⎟
 ⎟⎟⎟
 ⎟⎟⎟
@@ -2484,8 +2466,6 @@ Cantone ______________________________________
 
 15
 
-161.11
-
 ⎟⎟⎟
 ⎟⎟⎟
 ⎟⎟⎟
@@ -2535,6 +2515,22 @@ Cantone ______________________________________
 ⎟⎟⎟
 
 17
+
+Erneuerungswahl von
+Mitgliedern des Nationalrates
+Election pour le renouvellement de
+membres du Conseil national
+Elezione per il rinnovo dei ______ membri del Consiglio nazionale
+
+vom Zählbogen/de la feuille de dépouillement/dal foglio di conteggio
+
+1
+
+Stimmen haben erhalten
+Ont obtenu des suffrages
+Hanno ottenuto voti
+
+161.11
 
 ⎟⎟⎟
 ⎟⎟⎟
@@ -2642,19 +2638,13 @@ Totale
 
 ______
 
-Wahltag
-Jour du scrutin
-Giorno dell’elezione _____________
-
-Erneuerungswahl von
-Mitgliedern des Nationalrates
-Election pour le renouvellement de
-membres du Conseil national
-Elezione per il rinnovo dei______ membri del Consiglio nazionale
-
 Gemeinde
+Kanton
+Wahltag
 Commune
-Comune _________________
+Canton
+Jour du scrutin
+Comune _________________ Cantone ______________________________________ Giorno dell’elezione ____________
 
 Zusammenzug der Zählbogen
 Récapitulation des feuilles de dépouillement
@@ -3341,7 +3331,7 @@ Formular 3a Rückseite / Formule 3a verso / Modulo 3a retro
 ⎟⎟⎟⎟
 ⎟⎟⎟⎟
 ⎟⎟⎟⎟
-Überrtrag/à reporter/da riportare ⎟ ⎟ ⎟ ⎟
+Übertrag/à reporter/da riportare ⎟ ⎟ ⎟ ⎟
 
 29
 
@@ -3547,18 +3537,6 @@ X
 
 XI
 
-von veränderten Wahlzetteln der Liste/des bulletins modifiés de la liste/dalle schede variate della lista
-
-I
-
-Stimmen haben erhalten
-Ont obtenu des suffrages
-Hanno ottenuto voti
-
-Kanton
-Canton
-Cantone ______________________________________
-
 ⎟⎟⎟⎟
 ⎟⎟⎟⎟
 ⎟⎟⎟⎟
@@ -3580,8 +3558,6 @@ Cantone ______________________________________
 ⎟⎟⎟⎟
 
 XII
-
-161.11
 
 ⎟⎟⎟⎟
 ⎟⎟⎟⎟
@@ -3626,6 +3602,22 @@ XIII
 ⎟⎟⎟⎟
 
 XIV
+
+Erneuerungswahl von
+Mitgliedern des Nationalrates
+Election pour le renouvellement de
+membres du Conseil national
+Elezione per il rinnovo dei ______ membri del Consiglio nazionale
+
+von veränderten Wahlzetteln der Liste/des bulletins modifiés de la liste/dalle schede variate della lista
+
+I
+
+Stimmen haben erhalten
+Ont obtenu des suffrages
+Hanno ottenuto voti
+
+161.11
 
 ⎟⎟⎟⎟
 ⎟⎟⎟⎟
@@ -3703,19 +3695,13 @@ Alle Listen
 Ensemble des listes
 Tutte le liste
 
-Wahltag
-Jour du scrutin
-Giorno dell’elezione _____________
-
-Erneuerungswahl von
-Mitgliedern des Nationalrates
-Election pour le renouvellement de
-membres du Conseil national
-Elezione per il rinnovo dei______ membri del Consiglio nazionale
-
 Gemeinde
+Kanton
+Wahltag
 Commune
-Comune _________________
+Canton
+Jour du scrutin
+Comune _________________ Cantone ______________________________________ Giorno dell’elezione ____________
 
 Zusammenzug aller Listen.
 Récapitulation de toutes les listes
@@ -3864,7 +3850,7 @@ Certificano l’esattezza del conteggio gli scrutatori:
 
 …
 
-Überrtrag/Report/Riporto
+Übertrag/Report/Riporto
 
 II
 
@@ -4235,17 +4221,17 @@ Processo verbale
 Mitgliedern des Nationalrates
 de l’élection pour le renouvellement de
 membres du Conseil national
-dell’elezione per il rinnovo dei
 ___________ membri del Consiglio nazionale
+dell’elezione per il rinnovo dei
 Wahltag
 Jour du scrutin
 Giorno dell’elezione _________________________________________________________
 Zahl der Stimmberechtigten:
 Nombre des électeurs:
 Numero degli elettori:
-Männer
 Frauen
 Total
+Männer
 Hommes
 Femmes
 Uomini _____________ Donne ______________ Totale _____________ (81)
@@ -4442,17 +4428,17 @@ Foglio principale
 
 Wahlkreis, Kanton
 Arrondissement électoral, canton
-Circondario elettorale, cantone...................................................................................................
+Circondario elettorale, cantone ...................................................................................................
 
 Protokoll
 Procès-verbal
 Processo verbale
-über die Erneuerungswahl von
 Mitgliedern des Nationalrates
-de l’élection pour le renouvellement de
+über die Erneuerungswahl von
 membres du Conseil national
-dell’elezione per il rinnovo dei
+de l’élection pour le renouvellement de
 ......................... membri del Consiglio nazionale
+dell’elezione per il rinnovo dei
 Wahltag
 Jour du scrutin
 Giorno dell’elezione .....................................................................................................................
@@ -4461,12 +4447,12 @@ Nombre des électeurs:
 Numero degli elettori:
 Männer
 Hommes
-.........................................
 Uomini
+.........................................
 Frauen
 Femmes
-.........................................
 Donne
+.........................................
 Zahl der Stimmenden
 Nombre des votants
 Numero dei votanti
@@ -4488,6 +4474,17 @@ Total/Totale .........................................
 ...............................................................................................
 ...............................................................................................
 ...............................................................................................
+
+............................................
+............................................
+............................................
+............................................
+............................................
+............................................
+
+Liste Nr.
+Liste No
+Lista N.
 
 ..............................................
 ..............................................
@@ -4561,8 +4558,7 @@ Formular 5 Seite 2 / Formule 5 page 2 / Modulo 5 pagina 2
 
 XXVI: ............................ ............................................ .............................................. .............................................. .............................................
 XXVII: ............................ ............................................ .............................................. .............................................. .............................................
-XXVIII ............................ ............................................ .............................................. .............................................. .............................................
-:
+XXVIII: ............................ ............................................ .............................................. .............................................. .............................................
 XXIX: ............................ ............................................ .............................................. .............................................. .............................................
 XXX: ............................ ............................................ .............................................. .............................................. .............................................
 Zusammen/Total/Totale
@@ -4576,17 +4572,22 @@ Avvertenza: In queste colonne devono essere indicati e sommati i numeri dei voti
 
 …
 
-............................ ............................................
-............................ ............................................
-............................ ............................................
-............................ ............................................
-............................ ............................................
-............................ ............................................
-
 Numero dei voti di partito di tutte
 le liste
 
 Denominazione delle liste
+
+............................
+............................
+............................
+............................
+............................
+............................
+
+Nombre des suffrages de parti
+de toutes les listes
+
+Dénomination des listes
 
 I:
 II:
@@ -4594,15 +4595,6 @@ III:
 IV:
 V:
 VI:
-
-Nombre des suffrages de parti
-de toutes les listes
-
-Dénomination des listes
-
-Liste Nr.
-Liste No
-Lista N.
 
 Parteistimmenzahlen sämtlicher
 Listen
@@ -4645,17 +4637,17 @@ Bemerkungen/Remarques/Osservazioni
 Verteilungszahl/Quotient provisoire/Quoziente provvisorio
 Anmerkung: Die Gesamtzahl der Parteistimmen aller Listen (Kandidaten- und Zusatzstimmen) wird durch die um 1 vermehrte Zahl der im Wahlkreis zu
 wählenden Vertreter (Mandate) geteilt. Die nächsthöhere ganze Zahl, die auf den so erhaltenen Quotienten folgt, gilt als Verteilungszahl.
-Remarque:Le nombre total des suffrages de parti de toutes les listes (suffrages nominatifs et suffrages complémentaires) est divisé par le nombre plus un des
+Remarque: Le nombre total des suffrages de parti de toutes les listes (suffrages nominatifs et suffrages complémentaires) est divisé par le nombre plus un des
 députés à élire dans l’arrondissement (mandats). Le nombre entier immédiatement supérieur au quotient ainsi obtenu constitue le quotient provisoire.
 Avvertenza: Il numero totale dei voti di partito di tutte le liste (suffragi personali e suffragi di complemento) viene diviso per il numero dei deputati da eleggersi
 nel circondario aumentati di uno. Il numero intiero immediatamente superiore al quoziente cosí ottenuto costituisce il quoziente elettorale provvisorio.
 
 ........................................... : .................................. = .................. ...................................................................
 
+=Verteilungszahl
 Gesamtstimmenzahl
 : Zahl der Mandate
 +1=Ergebnis nächsthöhere ganze Zahl
-=Verteilungszahl
 Nombre total des suffrages : Nombre des mandats +1=Résultat nombre entier immédiatement supérieur =Quotient
 Numero totale dei suffragi : Numero dei mandati +1=Risultato numero intero immediatamente superiore =Quoziente
 
@@ -5273,9 +5265,9 @@ immediatamente superiore al quoziente cosí ottenuto costituisce il quoziente pr
 
 ........................................................................ : .......................................... = ..................  ..................................................................
 
-Gesamtstimmenzahl der Listengruppe
 : Zahl der erworbenen Sitze +1=Ergebnis nächsthöhere ganze Zahl
 =Quotient
+Gesamtstimmenzahl der Listengruppe
 Nombre total des suffrages du groupe de listes : Nombre des sièges obtenus +1=Résultat nombre entier immédiatement supérieur =Quotient
 Numero totale dei suffragi del gruppo di liste : Numero dei seggi ottenuti +1=Risultato numero intero immediatamente superiore =Quoziente
 
@@ -5966,7 +5958,7 @@ Certificano l’esattezza del presente processo verbale
 
 46
 
-Der Vorstand des kantonalesn Wahlbüros:
+Der Vorstand des kantonalen Wahlbüros:
 Pour le bureau électoral cantonal:
 Per l’Ufficio elettorale cantonale: ..................................
 
@@ -5976,8 +5968,8 @@ GeGeburtsdatum
 schlecht (Tag/Monat/Jahr)
 Sexe
 Date de naissance
-Sesso
 (jour/mois/année)
+Sesso
 Data di nascita
 (giorno/mese/anno)
 
@@ -6086,8 +6078,6 @@ Kanton/Canton/Cantone
 
 Verordnung
 
-No.
-
 48
 
 *
@@ -6096,24 +6086,15 @@ No.
 
 *
 
-Vorname
+…
 
-Nome
-
-Prénom
-
-Geburtsdatum (Tag/Monat/Jahr)
+Cognome
 
 Data di nascita (giorno/mese/anno)
 
-Date de naissance (jour/mois/année)
 Via
 
 Rue
-
-Strasse
-
-Nr.
 No.
 
 N°
@@ -6158,17 +6139,29 @@ Se il partito si è fatto iscrivere nel registro dei partiti della Cancelleria f
 Internet esatto. Se il partito presenta inoltre una sola proposta nel Cantone, basta la firma delle persone preposte alla presidenza e alla segreteria del partito
 cantonale; l’obbligo di far firmare la proposta da un numero minimo di elettori con domicilio politico nel circondario elettorale decade.
 
-Cognome
+Nome
 
-N°
+Date de naissance (jour/mois/année)
 
-……
+Nr.
 
-Name
+No.
+
+Prénom
+
+Strasse
 
 Nom
 
+N°
+
+Geburtsdatum (Tag/Monat/Jahr)
+
+Name
+
 Nr.
+
+Vorname
 
 (Weitere) Unterzeichnerinnen und Unterzeichner des Wahlvorschlags
 (Autres) signataires de la liste
