@@ -4,8 +4,8 @@ sr: "741.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/364"
 title: "Verordnung vom 23. August 2000 über das Fahrberechtigungsregister"
 lang: "de"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20070201-de-pdf-a.pdf"
+version: "2009-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20090901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20090901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,12 @@ Verordnung
 
 741.53
 
-vom 23. August 2000 (Stand am 16. Januar 2007)
+vom 23. August 2000 (Stand am 1. September 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 104c des Strassenverkehrsgesetzes vom 19. Dezember 19582
-sowie die Artikel 7 Absatz 2, 16 Absatz 2 und 36 Absatz 1 des Bundesgesetzes vom
-19. Juni 19923 über den Datenschutz (DSG),4
+sowie die Artikel 7 Absatz 2, 16 Absatz 2 und 36 Absatz 1 des Bundesgesetzes
+vom 19. Juni 19923 über den Datenschutz (DSG),4
 verordnet:
 Art. 15
 
@@ -305,12 +305,18 @@ Art. 5a28
 Zollorgane dürfen Daten aus dem FABER in eigene andere Datensysteme übernehmen, wenn sie den Schutz und die Sicherheit der Daten gewährleisten und die Daten
 ausschliesslich für die Erstellung von Rapporten oder Berichten im Rahmen einer
 Fahndung oder einer Strafverfolgung verwenden.
-2 Die für die Prüfung, Erfassung und Mutation der Daten der Fahrerkarte zum digita-
+2 Die für die Prüfung, Erfassung und Mutation der Daten der Fahrerkarte zum digi-
 
-len Fahrtschreiber zuständigen kantonalen Behörden dürfen Daten aus dem FABER
-in das Fahrtschreiberkartenregister (FKR) übernehmen, Daten abgleichen oder sich
-auf Daten aus dem FABER beziehen. Für die Datensicherheit und den Datenschutz
-gelten zusätzlich die Bestimmungen der FKRV29.
+talen Fahrtschreiber zuständigen kantonalen Behörden dürfen Daten aus dem
+FABER in das Fahrtschreiberkartenregister (FKR) übernehmen, Daten abgleichen
+oder sich auf Daten aus dem FABER beziehen. Für die Datensicherheit und den
+Datenschutz gelten zusätzlich die Bestimmungen der FKRV29.
+3 Die für die Erteilung des Fähigkeitsausweises nach Artikel 9 Absatz 3 der Chauf-
+
+feurzulassungsverordnung vom 15. Juni 200730 zuständigen Behörden dürfen Daten
+aus dem FABER übernehmen, Daten abgleichen oder sich auf Daten aus dem
+FABER beziehen, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben notwendig
+ist.31
 Art. 6
 
 Auskunfts- und Berichtigungsrecht der betroffenen Person
@@ -329,46 +335,48 @@ begehrens vollständig, unentgeltlich und in der Regel schriftlich bekannt.
 3 Personen nach Absatz 1 können verlangen, dass unrichtige Daten, die sie betreffen,
 
 berichtigt, ergänzt oder aus dem FABER entfernt werden. Sie müssen das Begehren
-schriftlich bei der zuständigen Behörde einreichen.30
+schriftlich bei der zuständigen Behörde einreichen.32
 4 Anfragen und Berichtigungsbegehren von Privatpersonen mit Wohnsitz im Aus-
 
-land werden vom Bundesamt an die Behörde weitergeleitet, welche die letzte Mutation im FABER vorgenommen hat.31
-Art. 732
-
-Wohnsitzänderung
-
-Nach der Verlegung des Wohnsitzes in einen andern Kanton erfolgt die Adressänderung im FABER durch den neuen Wohnsitzkanton. Der bisherige Wohnsitzkanton
-erhält eine Mutationsmeldung.
+land werden vom Bundesamt an die Behörde weitergeleitet, welche die letzte Mutation im FABER vorgenommen hat.33
 
 28
 29
 30
 31
 32
+33
 
 Eingefügt durch Ziff. I der V vom 3. Sept. 2003 (AS 2003 3375). Fassung gemäss Ziff. I
 der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1685).
 SR 822.223
+SR 741.521
+Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009
+(AS 2008 5575).
 Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
 (AS 2002 3316).
 Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
 (AS 2002 3316).
-Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1685).
 
 5
 
 741.53
-Art. 833
+Art. 734
 
 Strassenverkehr
+
+Wohnsitzänderung
+
+Nach der Verlegung des Wohnsitzes in einen andern Kanton erfolgt die Adressänderung im FABER durch den neuen Wohnsitzkanton. Der bisherige Wohnsitzkanton
+erhält eine Mutationsmeldung.
+Art. 835
 
 Entfernen von Daten; Archivierung
 
 1 Verzichtet eine Person freiwillig auf einen Ausweis oder wird das Ableben einer
 
 Person von der zuständigen Behörde gemeldet, so werden die entsprechenden Daten
-von der für die Erteilung von Lernfahr-, Führer- und Fahrlehrerausweisen zuständigen kantonalen Behörde aus dem FABER entfernt.34
+von der für die Erteilung von Lernfahr-, Führer- und Fahrlehrerausweisen zuständigen kantonalen Behörde aus dem FABER entfernt.36
 2 Das Bundesamt sorgt dafür, dass die entfernten Daten noch während fünf Jahren
 
 offline verfügbar sind.
@@ -378,9 +386,9 @@ Datensicherheit und Protokollierung
 
 1 Für die Gewährleistung der Datensicherheit haben die zugriffsberechtigten Behör-
 
-den die Verordnung vom 14. Juni 199335 zum Bundesgesetz über den Datenschutz
+den die Verordnung vom 14. Juni 199337 zum Bundesgesetz über den Datenschutz
 und den Abschnitt über die Informatiksicherheit in der Bundesinformatikverordnung
-vom 23. Februar 200036 zu beachten.
+vom 23. Februar 200038 zu beachten.
 2 Im Rahmen der Datenbearbeitung wird vom System selber protokolliert, welcher
 
 Benutzer oder welche Benutzerin wann den aktuellen Datenstand herbeigeführt hat.
@@ -400,20 +408,17 @@ der Amtsstelle, welche die Daten in das System eingibt.
 2 Das Bundesamt für Informatik und Telekommunikation ist für den technischen
 
 Unterhalt und die Einhaltung der Sicherheitsanforderungen sowie für die Verwaltung der Zugriffsberechtigungen verantwortlich.
-Art. 11a37
 
-Statistik über die Fahrberechtigungen
-
-Das Bundesamt veröffentlicht jährlich eine Statistik über die Fahrberechtigungen.
-
-33
 34
 35
 36
 37
+38
 
 6
 
+Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
+(AS 2006 1685).
 Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
 (AS 2002 3316).
 Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
@@ -421,20 +426,23 @@ Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
 SR 235.11
 [AS 2000 1227. AS 2003 3687 Anhang Ziff. I 1]. Heute: die V vom 26. Sept. 2003
 (SR 172.010.58).
-Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
-(AS 2002 3316).
 
 Fahrberechtigungsregister
 
-Art. 11b38
+Art. 11a39
 
 741.53
+
+Statistik über die Fahrberechtigungen
+
+Das Bundesamt veröffentlicht jährlich eine Statistik über die Fahrberechtigungen.
+Art. 11b40
 
 Bekanntgabe von Daten zu Statistik- oder Forschungszwecken
 
 Die Bekanntgabe von im FABER erfassten Daten zu Statistik- oder Forschungszwecken richtet sich nach den Bestimmungen des DSG und der Verordnung vom
-14. Juni 199339 zum Bundesgesetz über den Datenschutz sowie nach dem Bundesstatistikgesetz vom 9. Oktober 199240.
-Art. 11c41
+14. Juni 199341 zum Bundesgesetz über den Datenschutz sowie nach dem Bundesstatistikgesetz vom 9. Oktober 199242.
+Art. 11c43
 
 Bekanntgabe von Daten an ausländische Behörden
 
@@ -446,11 +454,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2000 in Kraft.
 
-38
 39
 40
 41
+42
+43
 
+Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
 Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
 (AS 2002 3316).
 SR 235.11

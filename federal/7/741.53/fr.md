@@ -4,8 +4,8 @@ sr: "741.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/364"
 title: "Ordonnance du 23 août 2000 sur le registre des autorisations de conduire"
 lang: "fr"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20070201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20070201-fr-pdf-a.pdf"
+version: "2009-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20090901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20090901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur le registre des autorisations de conduire1
 
 741.53
 
-du 23 août 2000 (Etat le 16 janvier 2007)
+du 23 août 2000 (Etat le 1er septembre 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 104c de la loi fédérale du 19 décembre 1958 sur la circulation routière2,
@@ -189,13 +189,13 @@ ch. 11 et 12, et f, ch. 6 et 7).22
 22
 
 Introduit par le ch. I de l’O du 3 juillet 2002 (RO 2002 3316). Nouvelle teneur selon le
-ch. I de l'O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 105).
+ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 105).
 Introduit par le ch. I de l’O du 3 juillet 2002 (RO 2002 3316). Nouvelle teneur selon le
-ch. I de l'O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 105).
+ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 105).
 Introduit par le ch. I de l’O du 3 juillet 2002 (RO 2002 3316). Nouvelle teneur selon le
-ch. I de l'O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 105).
+ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 105).
 Introduit par le ch. I de l’O du 3 juillet 2002 (RO 2002 3316). Nouvelle teneur selon le
-ch. I de l'O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 105).
+ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007 (RO 2007 105).
 Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
 (RO 2006 1685).
 Introduit par le ch. I de l’O du 3 juillet 2002 (RO 2002 3316). Nouvelle teneur selon le
@@ -308,6 +308,11 @@ tion des données de la carte de conducteur du tachygraphe numérique peuvent co
 des données de FABER dans le registre des cartes de tachygraphe (RCT), ajuster des
 données ou se référer à des données de FABER. Les dispositions de l’ORCT29
 s’appliquent en outre à la sécurité et à la protection des données.
+3 Les autorités chargées de délivrer le certificat de capacité selon l’art. 9, al. 3, de
+
+l’ordonnance du 15 juin 2007 réglant l’admission des chauffeurs30 peuvent copier
+des données de FABER, ajuster des données ou se référer à des données de FABER,
+pour autant que cela soit nécessaire à l’exécution de leurs tâches légales.31
 Art. 6
 
 Droit de la personne concernée à obtenir des renseignements
@@ -323,12 +328,6 @@ identité et présenter une demande écrite.
 2 L’autorité fournit de manière exhaustive, gratuitement et en règle générale par écrit
 
 les renseignements dans les 30 jours à compter de la réception de la demande.
-3 Les personnes visées à l’al. 1 peuvent exiger que les données erronées les concer-
-
-nant soient rectifiées, complétées ou éliminées de FABER. La requête doit être présentée par écrit à l’autorité compétente.30
-4 L’office fédéral transmet à l’autorité qui a procédé à la dernière mutation dans
-
-FABER les questions et les demandes de rectification de données émanant de particuliers domiciliés à l’étranger.31
 
 27
 28
@@ -341,24 +340,30 @@ Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avri
 Introduit par le ch. I de l’O du 3 sept. 2003 (RO 2003 3375). Nouvelle teneur selon le
 ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1685).
 RS 822.223
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3316).
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3316).
+RS 741.521
+Introduit par le ch. I de l'O du 22 oct. 2008, en vigueur depuis le 1er sept. 2009
+(RO 2008 5575).
 
 5
 
 741.53
-Art. 732
 
 Circulation routière
+
+3 Les personnes visées à l’al. 1 peuvent exiger que les données erronées les concer-
+
+nant soient rectifiées, complétées ou éliminées de FABER. La requête doit être présentée par écrit à l’autorité compétente.32
+4 L’office fédéral transmet à l’autorité qui a procédé à la dernière mutation dans
+
+FABER les questions et les demandes de rectification de données émanant de particuliers domiciliés à l’étranger.33
+Art. 734
 
 Changement de domicile
 
 Lorsqu’une personne transfère son domicile dans un autre canton, le nouveau canton
 de domicile rectifie l’adresse dans FABER. L’ancien canton de domicile reçoit un
 avis de mutation.
-Art. 833
+Art. 835
 
 Elimination de données; archivage
 
@@ -366,7 +371,7 @@ Elimination de données; archivage
 
 annonce le décès d’une personne, les données y relatives sont éliminées de FABER
 par l’autorité cantonale compétente en matière de délivrance des permis d’élève
-conducteur, de conduire et de moniteur de conduite.34
+conducteur, de conduire et de moniteur de conduite.36
 2 L’office fédéral veille à ce que les données éliminées demeurent disponibles hors
 
 ligne pendant cinq ans.
@@ -377,11 +382,39 @@ Sécurité des données et journalisation
 1 Afin de garantir la sécurité des données, les autorités ayant accès à FABER sont
 
 tenus d’observer les dispositions de l’ordonnance du 14 juin 1993 relative à la loi
-fédérale sur la protection des données35 et de la section consacrée à la sécurité informatique de l’ordonnance du 23 février 2000 sur l’informatique et la télécommunication dans l’administration fédérale36.
+fédérale sur la protection des données37 et de la section consacrée à la sécurité informatique de l’ordonnance du 23 février 2000 sur l’informatique et la télécommunication dans l’administration fédérale38.
 2 Dans le cadre du traitement des données, le système journalise lui-même les utilisateurs qui sont à l’origine de l’état actuel des données et quand l’opération a été
 effectuée.
 
+32
+33
+34
+35
+36
+37
+38
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
+(RO 2002 3316).
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
+(RO 2002 3316).
+Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1685).
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
+(RO 2002 3316).
+Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1685).
+RS 235.11
+[RO 2000 1227. RO 2003 3687 annexe ch. I 1]. Voir actuellement l’O du 26 sept. 2003
+(RS 172.010.58).
+
+Registre des autorisations de conduire
+
 Art. 10
+
+741.53
 
 Contrôle interne de la protection des données
 
@@ -398,44 +431,21 @@ par le service de l’administration qui introduit les données dans le système
 
 l’entretien technique, du respect des exigences en matière de sécurité ainsi que de la
 gestion des autorisations d’accès.
-
-32
-33
-34
-35
-36
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
-(RO 2006 1685).
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3316).
-Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
-(RO 2006 1685).
-RS 235.11
-[RO 2000 1227. RO 2003 3687 annexe ch. I 1]. Voir actuellement l’O du 26 sept. 2003
-(RS 172.010.58).
-
-Registre des autorisations de conduire
-
-Art. 11a37
-
-741.53
+Art. 11a39
 
 Statistiques des autorisations de conduire
 
 L’office fédéral publie chaque année des statistiques concernant les autorisations de
 conduire.
-Art. 11b38
+Art. 11b40
 
 Communication de données à des fins de statistiques
 ou de recherche
 
 La communication, à des fins de statistiques ou de recherche, de données enregistrées dans FABER est soumise aux dispositions de la LPD, de l’ordonnance du
-14 juin 1993 relative à la loi fédérale sur la protection des données39 et de la loi
-fédérale du 9 octobre 1992 sur la statistique fédérale40.
-Art. 11c41
+14 juin 1993 relative à la loi fédérale sur la protection des données41 et de la loi
+fédérale du 9 octobre 1992 sur la statistique fédérale42.
+Art. 11c43
 
 Communication de données à des autorités étrangères
 
@@ -447,11 +457,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2000.
 
-37
-38
 39
 40
 41
+42
+43
 
 Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3316).
