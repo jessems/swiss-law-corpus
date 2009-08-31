@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.16"
 title: "Verordnung über die Gebühren im Bereich der Fremdenpolizei"
 lang: "fr"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/20296/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/20297/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4667"
 format: "pdf"
 ---
@@ -141,7 +141,8 @@ q) pour les prestations effectuées sur demande en dehors
 des heures normales d’ouverture des bureaux
 2 Les débours suivants sont perçus :
 a) pour les photocopies, par copie
-b) pour les frais de port, de téléphone ou de fax
+b) pour les frais de port, de téléphone,
+de fax ou d’encaissement
 
 60.– à 120.–
 60.– à 350.–
@@ -168,6 +169,10 @@ Police des étrangers, émoluments – O
 
 114.22.16
 
+Art. 3a
+c) Perception
+Les émoluments prévus par la présente ordonnance peuvent être perçus
+lors du dépôt de la demande.
 Art. 4
 Contestation, réduction et remise
 Les émoluments prévus par la présente ordonnance peuvent être contestés
