@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "170.11"
 title: "LOI sur la responsabilité de l'Etat, des communes et de leurs agents"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d7109398-84a4-4632-a629-37797eb0a6b3/html"
+version: "2009-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1cbb9955-2406-4257-82b5-97bd38d4844d/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22115"
 format: "portal-html"
 ---
@@ -53,7 +53,8 @@ décrète
 | 10. | ... |
 | 11. | le personnel rétribué par un établissement public doté de la personnalité juridique ; |
 | 12. | les agents de corporations de droit public ; |
-| 13. | les agents des personnes privées, physiques ou morales, chargées de tâches de droit public. |
+| 13. | les agents des personnes privées, physiques ou morales, chargées de tâches de droit public ; |
+| 14. | le médiateur administratif. |
 
 <sup>2</sup> Exercent la fonction publique communale, les membres des autorités, les fonctionnaires, les employés et les autres agents des corporations communales.
 
