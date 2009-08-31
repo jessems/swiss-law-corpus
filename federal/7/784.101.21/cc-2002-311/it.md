@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 14 giugno 2002 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20090101-it-pdf-a.pdf"
+version: "2009-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20090901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20090901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,14 @@ sugli impianti di telecomunicazione
 
 784.101.21
 
-del 14 giugno 2002 (Stato 1° gennaio 2009)
+del 14 giugno 2002 (Stato 1° settembre 2009)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971
 sulle telecomunicazioni (LTC);
 visti gli articoli 3 capoversi 1 e 2, 7 capoverso 4, 9 capoverso 4, 11 capoverso 3,
-20a, 21 capoverso 4 bis e 31 capoverso 1 dell’ordinanza del 14 giugno 20022 sugli
-impianti di telecomunicazione (OIT) 3, 4
+20a, 21 capoverso 4bis e 31 capoverso 1 dell’ordinanza del 14 giugno 20022 sugli
+impianti di telecomunicazione (OIT),3 4
 ordina:
 Art. 1
 
@@ -150,15 +150,12 @@ nelle istruzioni per l’uso, sull’imballaggio o sull’impianto, che l’eser
 quest’ultimo è, se del caso, vietato, sottostà a restrizioni, a una concessione o
 a un’autorizzazione.9
 2bis Il capoverso 2 lettera a numero 1 non si applica se:
-a.
 
 8
 9
 
 2
 
-l’impianto in questione fa uso di bande di frequenze armonizzate a livello
-internazionale e il suo esercizio non sottostà a nessuna restrizione, concessione o autorizzazione; tenendo conto della pratica internazionale, l’ufficio
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore
 dal 1° gen. 2008 (RU 2007 7081).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
@@ -167,7 +164,12 @@ Impianti di telecomunicazione. O dell’UFCOM
 
 784.101.21
 
+a.
+
+l’impianto in questione fa uso di bande di frequenze armonizzate a livello
+internazionale e il suo esercizio non sottostà a nessuna restrizione, concessione o autorizzazione; tenendo conto della pratica internazionale, l’ufficio
 stabilisce gli impianti di radiocomunicazione che non devono essere accompagnati da questa informazione e ne compila un elenco;
+
 b.
 
 l’impianto non può essere esercitato in Svizzera.10
@@ -191,11 +193,8 @@ a.
 
 il contrassegno di conformità svizzero così come definito all’allegato 4 numero 1; oppure
 
-b.
-
-un contrassegno di conformità straniero così come definito all’allegato 4
+b.13 un contrassegno di conformità straniero così come riprodotto all’allegato 4
 numero 2.
-
 Art. 4
 
 Numero d’identificazione
@@ -222,6 +221,20 @@ verso 1 hanno il seguente significato:
 10
 11
 12
+13
+
+Introdotto dal n. I dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore
+dal 1° gen. 2008 (RU 2007 7081).
+Introdotto dal n. I dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 ago. 2009, in vigore dal 1° set. 2009
+(RU 2009 4229).
+
+3
+
+784.101.21
+
+Telecomunicazioni
 
 a.
 
@@ -232,24 +245,10 @@ b.
 X:
 1. III per la procedura del controllo di fabbricazione interno più prove
 specifiche;
+2. IV per la procedura del dossier tecnico di fabbricazione;
+3. V per la procedura della garanzia qualità totale.
 
-Introdotto dal n. I dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore
-dal 1° gen. 2008 (RU 2007 7081).
-Introdotto dal n. I dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
-
-3
-
-784.101.21
-2.
-3.
-
-Telecomunicazioni
-
-IV per la procedura del dossier tecnico di fabbricazione;
-V per la procedura della garanzia qualità totale.
-
-Art. 513
+Art. 514
 
 Identificatori di categoria
 
@@ -273,13 +272,10 @@ LTC).
 2 I trasmettitori per radioamatori disponibili in commercio, nuovi o usati, possono
 essere ceduti unicamente:
 
-a.
-
-ai titolari di una concessione per radioamatori ai sensi dell’articolo 23
-dell’ordinanza del 6 ottobre 199714 sulla gestione delle frequenze e sulle
+a.15 ai titolari di una concessione per radioamatori ai sensi dell’articolo 30
+dell’ordinanza del 9 marzo 200716 sulla gestione delle frequenze e sulle
 concessioni di radiocomunicazione, dietro presentazione di una ricevuta e
 della concessione stessa;
-
 b.
 
 ai commercianti, dietro ricevuta.
@@ -290,26 +286,26 @@ cazione ceduti, l’indirizzo e la firma della persona a cui essi sono stati ced
 4 Chiunque cede uno degli impianti di telecomunicazione elencati nei capoversi 1
 
 e 2 deve conservare la ricevuta per due anni.
-5 Chiunque cede impianti di cui all’articolo 6 capoverso 4 OIT deve conservare per
 
-cinque anni le pezze giustificative dell’immissione in commercio, in particolare bolletta di consegna e fattura.15
-
-13
 14
 15
+16
 
 4
 
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 ago. 2009, in vigore dal 1° set. 2009
+(RU 2009 4229).
 RS 784.102.1
-Introdotto dal n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5193). Nuovo testo
-giusta il n. I dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 1001).
 
 Impianti di telecomunicazione. O dell’UFCOM
 
-Art. 6a16
-
 784.101.21
+
+5 Chiunque cede impianti di cui all’articolo 6 capoverso 4 OIT deve conservare per
+
+cinque anni le pezze giustificative dell’immissione in commercio, in particolare bolletta di consegna e fattura.17
+Art. 6a18
 
 Messa in servizio ed esercizio di impianti di telecomunicazione usati
 
@@ -343,24 +339,22 @@ Art. 9
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’Ufficio federale delle comunicazioni del 9 dicembre 199717 sugli
+L’ordinanza dell’Ufficio federale delle comunicazioni del 9 dicembre 199719 sugli
 impianti di telecomunicazione è abrogata.
-Art. 9a18
+Art. 9a20
 
 Disposizione transitoria della modifica del 28 aprile 2008
 
 Gli impianti di telecomunicazione sul cui imballaggio non è stato apposto il contrassegno di conformità, se del caso, il numero d’identificazione e l’identificatore di
 categoria (art. 3 cpv. 2 lett. a n. 2), possono essere ancora offerti e immessi in commercio fino al 30 aprile 2009.
-Art 10
 
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° luglio 2002.
-
-16
 17
 18
+19
+20
 
+Introdotto dal n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5193). Nuovo testo
+giusta il n. I dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 1001).
 Introdotto dal n. I dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 1001).
 [RU 1998 485, 2000 1077 3017, 2001 968 2881]
 Introdotto dal n. I dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
@@ -368,10 +362,20 @@ Introdotto dal n. I dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
 5
 
 784.101.21
+Art 10
 
 Telecomunicazioni
 
-Allegato 119
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° luglio 2002.
+
+6
+
+Impianti di telecomunicazione. O dell’UFCOM
+
+784.101.21
+Allegato 121
 (art. 1 cpv. 1)
 
 Esigenze fondamentali applicabili giusta l’articolo 7 capoverso 4
@@ -428,11 +432,9 @@ Ed. 2
 
 PTA 05
 
-19
+21
 
 9
-
-6
 
 Impianti di ricerca in
 valanga/art. 7 cpv. 4 lett. e
@@ -447,17 +449,20 @@ art. 7 cpv. 4 lett. e OIT
 
 Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFCOM del 19 mag. 2005 (RU 2005 2219).
 Aggiornato giusta il n. I dell’O dell’UFCOM del 21 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5139).
+(RU 2005 5139)
 GU n. L 46 del 17.2.1997. Il testo di questa direttiva è ottenibile presso l’Ufficio federale
 delle comunicazioni, Rue de l’Avenir 44, casella postale, 2501 Bienne.
 
-Impianti di telecomunicazione. O dell’UFCOM
+7
 
 784.101.21
-Allegato 220
+
+Telecomunicazioni
+
+Allegato 222
 (art. 1 cpv. 2)
 
-Interfacce prescritte giusta l’articolo 3 capoverso 1 OIT21
+Interfacce prescritte giusta l’articolo 3 capoverso 1 OIT23
 Numero
 
 Titolo del documento
@@ -466,6 +471,7 @@ RIR0000
 RIR0101
 RIR0102
 RIR0103
+RIR0104
 RIR0201
 RIR0203
 RIR0301
@@ -475,6 +481,7 @@ RIR0503
 RIR0504
 RIR0506
 RIR0507
+RIR0510
 RIR0601
 RIR0603
 RIR0604
@@ -489,90 +496,84 @@ RIR1003
 RIR1004
 RIR1005
 RIR1006
-RIR1007
-RIR1008
-RIR1009
-RIR1010
 
 Prescrizioni tecniche d’interfacce: documento di base
 4
 Comunicazione aeronautica
-4
+5
 Navigazione aeronautica
 4
 Sorveglianza aeronautica
 4
+1
+Sistemi d’emergenza aeronautica
 Emittenti di radiodiffusione terrestre
 6
 Impianti ausiliari di radiodiffusione (ENG/OB e SAP/SAB)
-6
+7
+5
 Ponti radio punto a multipunto
-5
 Ponti radio punto a punto
-9
+10
 Telefonia digitale cellulare
-5
+6
 Telefoni senza filo
 3
 Impianti di radiocomunicazione del servizio di emergenza
-4
+5
 Impianti di ricerca di persona (Pager)
 3
-Impianti di radiocomunicazione PMR/PAMR
 6
-Stazioni terminali per il sistema mondiale di soccorso e sicurezza in mare 5
+Impianti di radiocomunicazione PMR/PAMR
+Sistemi di trasporto intelligenti (ITS)
+1
+Stazioni terminali per il sistema mondiale di soccorso e sicurezza in mare 6
 Comunicazione marittima
 5
 Navigazione marittima
-4
+5
 Sonde meteorologiche
 3
-Radar meteorologici
 4
+Radar meteorologici
 Wind-Profiler
 3
 Stazioni terrestri fisse di comunicazioni via satellite (FSS)
 5
-Stazioni terrestri mobili di comunicazioni via satellite (MSS)
 6
+Stazioni terrestri mobili di comunicazioni via satellite (MSS)
 Sistemi d’allarme
 6
 Applicazioni ferroviarie
 5
+5
 Ricerca, seguito ed acquisizione di dati
-4
 Radiodeterminazione
-7
+8
 Applicazioni induttive
 6
+5
 Applicazioni senza filo nel settore sanitario
-5
-Telecomandi di modelli ridotti
-3
-Applicazioni non specifiche a corta portata
-7
-Microfoni senza filo
-8
-Sistemi di trasmissione dati a banda larga
-5
 
-20
-21
+22
+
+23
+
+8
 
 Edizione
 
-Nuovo testo giusta il n. II dell’O dell’UFCOM del 5 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6471).
-Le prescrizioni d’interfacce sono ottenibili presso l’Ufficio federale delle comunicazioni,
-rue de l’Avenir 44, casella postale, 2501 Bienne oppure sul sito Internet www.ufcom.ch
-alla rubrica «L’UFCOM», poi «Basi legali», poi «Prassi d’esecuzione», poi «Apparecchi
-e impianti», poi «Prescrizioni tecniche delle interfacce (RIR)».
+Nuovo testo giusta il n. II dell’O dell’UFCOM del 5 dic. 2008 (RU 2008 6471).
+Aggiornato dal n. II dell’O dell’UFCOM del 17 ago. 2009, in vigore dal 1° set. 2009
+(RU 2009 4229).
+Le prescrizioni relative alle interfacce sono ottenibili presso l’Ufficio federale delle
+comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure sul sito Internet
+«www.ufcom.ch» alla rubrica «L’UFCOM», e in seguito «Basi legali», «Prassi
+d’esecuzione», «Apparecchi e impianti», «Prescrizioni tecniche delle interfacce (RIR)».
 
-7
+Impianti di telecomunicazione. O dell’UFCOM
 
 784.101.21
-
-Telecomunicazioni
 
 Numero
 
@@ -580,6 +581,10 @@ Titolo del documento
 
 Edizione
 
+RIR1007
+RIR1008
+RIR1009
+RIR1010
 RIR1011
 RIR1012
 RIR1013
@@ -590,6 +595,10 @@ RIR1101
 RIR1102
 RIR1108
 
+Telecomandi di modelli ridotti
+Applicazioni non specifiche a corta portata
+Microfoni senza filo
+Sistemi di trasmissione dati a banda larga
 Identificazione per frequenze radio (RFID)
 Telematica dei trasporti e del traffico stradali
 Applicazioni audio senza filo
@@ -600,23 +609,27 @@ Impianti per radioamatori
 Impianti di radiocomunicazione CB
 Radiolocalizzazione (civile)
 
+3
+7
+8
+6
 7
 5
 8
 5
 3
-3
-6
+4
+7
 3
 3
 
-8
-
-Impianti di telecomunicazione. O dell’UFCOM
+9
 
 784.101.21
 
-Allegato 322
+Telecomunicazioni
+
+Allegato 324
 (art. 6a)
 
 Messa in servizio ed esercizio di impianti di telecomunicazione
@@ -632,17 +645,16 @@ Fatta salva una concessione corrispondente,
 l’esercizio deve cessare al più tardi il
 31 dicembre 2007.
 
-22
+24
+
+10
 
 Introdotto dal n. II dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 1001).
 
-9
+Impianti di telecomunicazione. O dell’UFCOM
 
 784.101.21
-
-Telecomunicazioni
-
-Allegato 423
+Allegato 425
 (art. 3a)
 
 Contrassegno di conformità giusta l’articolo 21 capoverso 1
@@ -661,15 +673,21 @@ Il contrassegno ha una grandezza di almeno 5 mm. In caso di riduzione o di ingra
 Contrassegno di conformità straniero
 
 Il seguente contrassegno di conformità è definito nell’allegato VII della Direttiva
-1999/5/CE del Parlamento europeo e del Consiglio del 9 marzo 199924 riguardante
+1999/5/CE del Parlamento europeo e del Consiglio del 9 marzo 199926 riguardante
 le apparecchiature radio e le apparecchiature terminali di telecomunicazione e il
 reciproco riconoscimento della loro conformità. L’illustrazione è puramente informativa.
 
-23
-24
-
-10
+25
+26
 
 Introdotto dal n. II cpv. 2 dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
 GU L 91 del 7.4.1999, pag. 27. Il testo di questa direttiva è ottenibile presso l’Ufficio
 federale delle comunicazioni, Rue de l’Avenir, casella postale, 2501 Bienne.
+
+11
+
+784.101.21
+
+12
+
+Telecomunicazioni
