@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Ordinanza del 28 giugno 2000 sulla pianificazione del territorio (OPT)"
 short: "OPT"
 lang: "it"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20070901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20070901-it-pdf-a.pdf"
+version: "2009-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20090901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20090901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla pianificazione del territorio
 700.1
 
 (OPT)
-del 28 giugno 2000 (Stato 1° settembre 2007)
+del 28 giugno 2000 (Stato 1° settembre 2009)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 22 giugno 19791 sulla pianificazione del territorio (LPT),
@@ -147,7 +147,7 @@ della collaborazione con la Confederazione, i Cantoni vicini e i Paesi limitrofi
 vista dello sviluppo territoriale auspicato; definisce l’indirizzo della pianificazione e
 2
 
-Pianificazione del territorio – O
+Pianificazione del territorio. O
 
 700.1
 
@@ -288,7 +288,7 @@ proposta di decisione (art. 12 cpv. 3 LPT).
 
 4
 
-Pianificazione del territorio – O
+Pianificazione del territorio. O
 
 700.1
 
@@ -371,10 +371,9 @@ e partecipazione (art. 19).
 5
 
 700.1
+Art. 17
 
 Sistemazione nazionale, regionale e locale del territorio
-
-Art. 17
 
 Elaborazione e adattamento
 
@@ -424,22 +423,29 @@ Art. 19
 Audizione dei Cantoni e dei Comuni; informazione e partecipazione
 della popolazione
 
-1 Il servizio federale competente sottopone il progetto di concezione o di piano settoriale ai Cantoni interessati. Esso comunica loro come devono essere pubblicate
-l’informazione e le possibilità di partecipazione della popolazione nei fogli ufficiali.
+1 Il servizio federale competente sottopone il progetto di concezione o di piano
+
+settoriale ai Cantoni interessati. In relazione ad aspetti territoriali concreti, il servizio
+federale comunica inoltre ai Cantoni come devono essere pubblicate nei fogli ufficiali l’informazione e le possibilità di partecipazione della popolazione.2
 2 L’ufficio cantonale per la pianificazione del territorio sente i servizi cantonali,
 
 regionali e comunali interessati e provvede a un’adeguata partecipazione della
 popolazione.
-3 Il servizio federale competente si assume le spese per gli annunci pubblicati nei
 
-fogli ufficiali.
+2
 
 6
 
-Pianificazione del territorio – O
+Nuovo testo giusta il n. II 1 dell'O del 24 giu. 2009, in vigore dal 1° set. 2009
+(RU 2009 3507).
+
+Pianificazione del territorio. O
 
 700.1
 
+3 Il servizio federale competente si assume le spese per gli annunci pubblicati nei
+
+fogli ufficiali.
 4 Il deposito pubblico del progetto di concezione o piano settoriale deve durare
 
 almeno 20 giorni. La procedura di consultazione dura di regola 3 mesi. Nel caso di
@@ -487,7 +493,22 @@ esigenze di incidenza territoriale della Confederazione e dei Cantoni.
 3 Esso approva i pertinenti adattamenti dei piani direttori cantonali, se possibile,
 
 contemporaneamente all’adozione della concezione o del piano settoriale.
+4 Il Dipartimento competente può adottare gli adattamenti dei piani settoriali in
+
+vigore se tali adattamenti non sono né fonte di nuovi conflitti né hanno ripercussioni
+rilevanti sul territorio e l’ambiente.3
+
+3
+
+Introdotto dal n. II 1 dell'O del 24 giu. 2009, in vigore dal 1° set. 2009
+(RU 2009 3507).
+
+7
+
+700.1
 Art. 22
+
+Sistemazione nazionale, regionale e locale del territorio
 
 Obbligatorietà
 
@@ -500,13 +521,7 @@ siano affidati loro compiti pubblici.
 
 ripercussioni su territorio e ambiente sulla scorta dei documenti relativi ai piani settoriali e dello stato delle pianificazioni della Confederazione e dei Cantoni al
 momento in cui l’avvenuta coordinazione è decisa.
-
-7
-
-700.1
 Art. 23
-
-Sistemazione nazionale, regionale e locale del territorio
 
 Rapporto dei piani settoriali nei confronti
 dei piani direttori cantonali
@@ -549,6 +564,13 @@ Principi
 
 all’agricoltura (art. 6 cpv. 2 lett. a LPT); esse sono costituite dalle superfici coltive
 idonee, comprendenti soprattutto i campi, i prati artificiali in rotazione, come pure i
+
+8
+
+Pianificazione del territorio. O
+
+700.1
+
 prati naturali confacenti alla campicoltura, e sono assicurate con provvedimenti della
 pianificazione del territorio.
 2 Esse sono designate in funzione delle condizioni climatiche (durata della vegeta-
@@ -559,14 +581,7 @@ meccanici) come pure nel rispetto delle necessità dell’equilibrio ecologico.
 3 Un’estensione totale minima delle superfici per l’avvicendamento delle colture è
 
 necessaria onde assicurare, in periodi perturbati, una base sufficiente per l’approvvigionamento del Paese ai sensi del piano di alimentazione.
-
-8
-
-Pianificazione del territorio – O
-
 Art. 27
-
-700.1
 
 Valori di massima fissati dalla Confederazione
 
@@ -611,6 +626,12 @@ l’avvicendamento delle colture attribuita loro (art. 29) sia assicurata costan
 Nella misura in cui tale quota non possa essere garantita fuori delle zone edificabili,
 essi designano zone di pianificazione (art. 27 LPT) per territori non urbanizzati
 situati in zone edificabili.
+9
+
+700.1
+
+Sistemazione nazionale, regionale e locale del territorio
+
 3 Onde garantire superfici per l’avvicendamento delle colture in zone edificabili, il
 
 Consiglio federale può fissare zone d’utilizzazione transitorie (art. 37 LPT).
@@ -618,12 +639,6 @@ Consiglio federale può fissare zone d’utilizzazione transitorie (art. 37 LPT)
 
 delle superfici per l’avvicendamento delle colture; essi comunicano le modifiche
 all’Ufficio federale almeno ogni quattro anni (art. 9 cpv. 1).
-
-9
-
-700.1
-
-Sistemazione nazionale, regionale e locale del territorio
 
 Capitolo 5: Piani di utilizzazione
 Sezione 1: Urbanizzazione
@@ -666,7 +681,7 @@ preveda nella rappresentazione grafica o nel testo.
 
 10
 
-Pianificazione del territorio – O
+Pianificazione del territorio. O
 
 700.1
 
@@ -726,14 +741,14 @@ l’esistenza dell’impresa è prevedibile a lungo termine.
 5 Gli edifici e gli impianti per l’agricoltura esercitata a titolo ricreativo non sono
 
 considerati conformi alla zona agricola.
-Art. 34a2
+Art. 34a4
 
 Edifici e impianti necessari alla produzione di energia a partire
 dalla biomassa (art. 16a cpv. 1bis LPT)
 
 1 Sono ammessi edifici e impianti necessari per:
 
-2
+4
 
 a.
 
@@ -784,7 +799,7 @@ Art. 35
 Costruzioni di stalle in comune
 
 Gli edifici e gli impianti per la tenuta di animali, di proprietà esclusiva di una persona fisica, possono essere costruiti in comune per più aziende se:
-a.3 le aziende costituiscono una comunità aziendale o una comunità aziendale
+a.5 le aziende costituiscono una comunità aziendale o una comunità aziendale
 settoriale riconosciuta dal servizio cantonale competente;
 b.
 
@@ -802,10 +817,10 @@ Ampliamenti interni nell’ambito della tenuta di animali
 
 1 È considerata ampliamento interno (art. 16a cpv. 2 LPT) la costruzione di edifici e
 
-impianti per la tenuta di animali non dipendente dal suolo se:4
+impianti per la tenuta di animali non dipendente dal suolo se:6
 
-3
-4
+5
+6
 
 12
 
@@ -823,7 +838,7 @@ Nuovo testo giusta il n. III dell’O del 26 nov. 2003, in vigore dal 1° gen. 2
 Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
 (RU 2007 3641).
 
-Pianificazione del territorio – O
+Pianificazione del territorio. O
 
 700.1
 
@@ -846,7 +861,7 @@ produttivo
 impianti per l’orticoltura e il giardinaggio non dipendenti dal suolo, se la superficie
 coltivata in modo indipendente dal suolo non supera il 35 per cento della superficie
 coltivata destinata all’orticoltura e al giardinaggio dell’azienda e non è superiore a
-5000 m2.5
+5000 m2.7
 2 La produzione è considerata non dipendente dal suolo se non sussiste una relazione
 
 sufficientemente stretta con il suolo naturale.
@@ -870,7 +885,7 @@ del paesaggio
 cantonale, e nei quali l’insediamento duraturo dev’essere rafforzato in vista dello
 sviluppo auspicabile del territorio, i Cantoni possono autorizzare, siccome d’ubicazione vincolata (art. 24 lett. a LPT):
 
-5
+7
 
 a.
 
@@ -945,7 +960,7 @@ f.
 
 non vi si oppongono interessi preponderanti (art. 24 lett. b LPT).
 
-Art. 406
+Art. 408
 
 Aziende accessorie non agricole (art. 24b LPT)
 
@@ -967,14 +982,14 @@ il carattere di azienda agricola rimanga essenzialmente immutato;
 d.
 
 l’azienda agricola di ubicazione sia un’azienda ai sensi dell’articolo 5 o 7
-della legge federale del 4 ottobre 19917 sul diritto fondiario rurale.
+della legge federale del 4 ottobre 19919 sul diritto fondiario rurale.
 
 2 La necessità di un reddito supplementare (art. 24b cpv. 1 LPT) dev’essere compro-
 
 vata mediante un piano aziendale.
 
-6
-7
+8
+9
 
 14
 
@@ -982,7 +997,7 @@ Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
 (RU 2007 3641).
 RS 211.412.11
 
-Pianificazione del territorio – O
+Pianificazione del territorio. O
 
 700.1
 
@@ -992,7 +1007,8 @@ considerate aziende accessorie con uno stretto legame materiale con
 l’azienda agricola in particolare:
 a.
 
-le offerte agrituristiche quali ristorazione in fattoria, pernottamento sulla paglia, affitto di stanze nella fattoria, bagni di fieno;
+le offerte agrituristiche quali ristorazione in fattoria, pernottamento sulla
+paglia, affitto di stanze nella fattoria, bagni di fieno;
 
 b.
 
@@ -1033,7 +1049,7 @@ trovava l’edificio o l’impianto al momento della modifica legislativa o dei 
 
 tata va valutato tenendo conto di tutte le circostanze. In ogni caso valgono le seguenti regole:
 
-8
+10
 
 a.
 
@@ -1046,7 +1062,7 @@ dell’edificio, si può procedere ad un ampliamento esterno; in questo caso,
 l’ampliamento totale non deve superare i 100 m2 o il 30 per cento della
 superficie utilizzata in modo non conforme alla destinazione della zona; gli
 ampliamenti all’interno del volume esistente dell’edificio sono computati
-solo per metà.8
+solo per metà.10
 
 Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
 (RU 2007 3641).
@@ -1063,8 +1079,8 @@ distruzione o della demolizione era ancora utilizzabile secondo la destinazione 
 era ancora un interesse alla sua utilizzazione. Il volume dell’edificio può essere
 ricostruito entro i limiti necessari per realizzare la superficie ammessa ai sensi del
 capoverso 3. Il capoverso 3 lettera a non è applicabile. Ove risulti indicato dal profilo oggettivo, l’ubicazione dell’edificio o dell’impianto sostitutivo può divergere in
-misura minima da quella dell’edificio o dell’impianto preesistente.9
-Art. 42a10
+misura minima da quella dell’edificio o dell’impianto preesistente.11
+Art. 42a12
 
 Trasformazione di edifici abitativi agricoli in vista di
 un’utilizzazione a scopi abitativi extra–agricoli (art. 24d cpv. 1 LPT)
@@ -1076,11 +1092,11 @@ indispensabili per un’utilizzazione a scopo abitativo al passo con i tempi.
 
 diventasse parte della zona non edificabile ai sensi del diritto federale, possono
 essere ammessi ampliamenti all’interno del volume esistente dell’edificio entro i
-limiti definiti nell’articolo 42 capoverso 3.11
+limiti definiti nell’articolo 42 capoverso 3.13
 3 In entrambi i casi può essere ammessa la ricostruzione degli edifici distrutti per
 cause di forza maggiore.
 
-Art. 42b12
+Art. 42b14
 
 Trasformazione di edifici o di parti di edificio disabitati per la tenuta
 di animali a scopo di hobby (art. 24d cpv. 1bis LPT)
@@ -1091,7 +1107,7 @@ zione a scopo abitativo dell’abitazione situata nelle vicinanze.
 2 Essa è computata nelle possibilità di ampliamento dell’edificio abitativo secondo
 
 gli articoli 42 capoverso 3 o 42a capoverso 2.
-Art. 42c13
+Art. 42c15
 
 Tenuta particolarmente rispettosa degli animali
 (art. 24d cpv. 1bis LPT)
@@ -1099,38 +1115,39 @@ Tenuta particolarmente rispettosa degli animali
 1 Se il diritto federale fissa criteri supplementari rispetto a quelli definiti dalla legi-
 
 slazione sulla protezione degli animali per una tenuta particolarmente rispettosa
-degli animali14, le installazioni per la tenuta di animali a scopo di hobby negli edifici
+degli animali16, le installazioni per la tenuta di animali a scopo di hobby negli edifici
 e negli impianti esistenti devono soddisfare tali criteri.
 
-9
-10
 11
 12
 13
 14
+15
+16
 
 16
 
 Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
 (RU 2007 3641).
-Introdotto dal n. I dell’O del 21 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1489).
+Introdotto dal n. I dell’O del 21 mag. 2003, in vigore dal 1° lug. 2003
+(RU 2003 1489).
 Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
 (RU 2007 3641).
 Introdotto dal n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
 (RU 2007 3641).
 Introdotto dal n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
 (RU 2007 3641).
-Secondo il diritto vigente, in particolare l’O del DFE del 7 dic. 1998 concernente i sistemi
-di stabulazione particolarmente rispettosi degli animali (RS 910.132.4).
+Secondo il diritto vigente, in particolare l’O del DFE del 25 giu. 2008 concernente i
+programmi etologici (RS 910.132.4).
 
-Pianificazione del territorio – O
+Pianificazione del territorio. O
 
 700.1
 
-2 Se
+2 Se il diritto federale non stabilisce criteri supplementari, l’autorità preposta all’au-
 
-il diritto federale non stabilisce criteri supplementari, l’autorità preposta
-all’autorizzazione stabilisce per ogni singolo caso i requisiti minimi che garantiscono una tenuta particolarmente rispettosa degli animali.
+torizzazione stabilisce per ogni singolo caso i requisiti minimi che garantiscono una
+tenuta particolarmente rispettosa degli animali.
 Art. 43
 
 Edifici e impianti aziendali divenuti non conformi alla destinazione
@@ -1259,7 +1276,7 @@ della pianificazione del territorio nei Cantoni.
 
 18
 
-Pianificazione del territorio – O
+Pianificazione del territorio. O
 
 700.1
 
@@ -1268,7 +1285,7 @@ Pianificazione del territorio – O
 Consiglio federale.
 4 Esso è autorizzato, nell’ambito della pianificazione territoriale, a presentare ricorso
 
-secondo le disposizioni generali concernenti l’organizzazione giudiziaria.15
+secondo le disposizioni generali concernenti l’organizzazione giudiziaria.17
 Art. 49
 
 Coordinazione della procedura
@@ -1276,9 +1293,9 @@ Coordinazione della procedura
 L’obbligo di coordinazione della procedura da parte dell’autorità cantonale a cui
 compete decidere sui progetti edilizi fuori della zona edificabile (art. 25 cpv. 2 LPT)
 si applica per analogia in conformità dell’articolo 4a dell’ordinanza del 4 ottobre
-199316 sul diritto fondiario rurale, se non è possibile escludere che sia necessaria
+199318 sul diritto fondiario rurale, se non è possibile escludere che sia necessaria
 l’autorizzazione di una eccezione ai divieti di divisione materiale e di frazionamento
-giusta l’articolo 60 della legge federale del 4 ottobre 199117 sul diritto fondiario
+giusta l’articolo 60 della legge federale del 4 ottobre 199119 sul diritto fondiario
 rurale o se occorre emanare una decisione d’accertamento secondo cui il fondo in
 questione non soggiace al campo d’applicazione della legge federale sul diritto
 fondiario rurale.
@@ -1286,28 +1303,28 @@ Art. 50
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 2 ottobre 198918 sulla pianificazione del territorio è abrogata.
+L’ordinanza del 2 ottobre 198920 sulla pianificazione del territorio è abrogata.
 Art. 51
 
 Modifica del diritto vigente
 
-L’ordinanza del 4 ottobre 199319 sul diritto fondiario rurale è modificata come
+L’ordinanza del 4 ottobre 199321 sul diritto fondiario rurale è modificata come
 segue:
 Titolo prima dell’articolo 4a
-...
+…
 Art. 4a
-...
+…
 Titolo prima dell’articolo 5
 Abrogato
 Art. 5, titolo
-...
+…
 
-15
-
-16
 17
+
 18
 19
+20
+21
 
 Nuovo testo giusta il n. II 57 dell’O dell’8 nov. 2006 concernente l’adeguamento di
 ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
@@ -1328,7 +1345,7 @@ Disposizioni transitorie
 
 1 Le procedure pendenti al momento dell’entrata in vigore della presente ordinanza e
 
-della modifica della LPT del 20 marzo 199820 sono giudicate secondo il nuovo
+della modifica della LPT del 20 marzo 199822 sono giudicate secondo il nuovo
 diritto.
 2 Procedure ricorsuali pendenti sono portate a termine secondo il diritto vigente nella
 
@@ -1339,7 +1356,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° settembre 2000
 
-20
+22
 
 20
 
