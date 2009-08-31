@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/124621/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/124627/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -4200,6 +4200,15 @@ Prestations de l’atelier de
 l’OACOT pour des tiers (à
 l’extérieur de la JCE)
 
+selon le temps requis, 100 au
+minimum
+
+2.24 [Introduit le 24. 6. 2009]
+
+Attribution d’un crédit de trajets
+
+400
+
 3.
 
 Emoluments de l'Office des
@@ -4213,14 +4222,9 @@ placement d'enfants pour autant
 qu'il n'y ait pas d'exonération de
 frais
 
-selon le temps requis, 100 au
-minimum
-
 3.2
 
 Décisions en matière d'adoption
-
-350 à 800
 
 3.3
 
@@ -4242,6 +4246,8 @@ d'adoptions
 Emoluments de l'Office des
 assurances sociales et de la
 surveillance des fondations
+
+350 à 800
 
 300 à 500
 
@@ -4325,12 +4331,12 @@ francs
 
 900
 
+4.1.7
+
 ne dépassant pas 20 000 000
 francs
 
 1300
-
-4.1.7
 
 ne dépassant pas 50 000 000
 francs
@@ -4424,12 +4430,12 @@ francs
 
 800 à 1600
 
+4.1.10
+
 ne dépassant pas 4 000 000
 francs
 
 1000 à 2000
-
-4.1.10
 
 ne dépassant pas 5 000 000
 francs
@@ -4753,7 +4759,6 @@ la décision de rejet ou au
 traitement du retrait est calculé
 en fonction du temps employé. Il
 est de 100 points au moins.
-
 1.4
 
 Remaniement de plans
@@ -5463,11 +5468,7 @@ commune d’origine (art. 49, al. 1
 OEC [RS 211.112.2] et art. 21, al.
 1 OCEC [RSB 212.121])
 
-200 à 500
-
 100 à 1000
-
-a
 
 sur demande, dans un cas
 particulier
@@ -5489,8 +5490,6 @@ liste d’effectifs, par liste
 
 100
 
-3.1.3
-
 Les autres émoluments du
 service de l’état civil sont régis
 par l’ordonnance fédérale sur les
@@ -5509,6 +5508,15 @@ sport et des affaires militaires
 chiffre 5 selon teneur du 29. 5.
 1996]
 
+Par abri, pour des abris
+contenant:
+
+200 à 500
+
+a
+
+3.1.3
+
 5.1
 
 100 à 200
@@ -5519,8 +5527,6 @@ conformément aux «Instructions
 techniques pour la construction
 d'abris privés, ITAP 1984»
 
-Par abri, pour des abris
-contenant:
 5.1.1
 
 jusqu'à 13 places
@@ -5772,6 +5778,8 @@ conduite de véhicules ou de
 bateaux ne figurant pas dans le
 présent tarif
 
+80.– à 400.–
+
 1.5
 
 Examens théoriques de conduite 40.– à 200.–
@@ -5809,8 +5817,6 @@ d’examen de moniteurs de
 conduite pour la Suisse du NordOuest
 
 741.522]
-
-80.– à 400.–
 
 1.8
 
@@ -5909,8 +5915,6 @@ motocycles à trois roues,
 cyclomoteurs (expertise
 complète, expertise partielle)
 
-60.– à 300.–
-
 1.8.12
 
 Contrôles périodiques, y compris 60.– à 300.–
@@ -5930,6 +5934,8 @@ b
 
 avec préavis, (expertise
 complète)
+
+60.– à 300.–
 
 30.– à 150.–
 tarif selon l'émolument applicable
@@ -6006,11 +6012,12 @@ contrôle des données et de
 l'équipement, mesures,
 inspection de contrôle, inspection
 partielle
-
 a
 
 bateaux de plaisance et de
 sport
+
+50.– à 300.–
 
 b
 
@@ -6028,8 +6035,6 @@ d
 
 mesure des émissions de
 bruit
-
-50.– à 300.–
 
 150.– à 750.–
 
@@ -6130,6 +6135,14 @@ monitrices de conduite
 
 Traitement d'une demande
 
+a
+
+en vue d'obtenir un permis
+d'élève conducteur ou
+conductrice ou un permis
+de conduire (en fonction
+de la catégorie)
+
 20.– à 100.–
 
 tarif selon l'émolument applicable
@@ -6138,13 +6151,7 @@ tarif selon l'émolument applicable
 tarif selon l'émolument applicable
 au contrôle concerné
 
-a
-
-en vue d'obtenir un permis
-d'élève conducteur ou
-conductrice ou un permis
-de conduire (en fonction
-de la catégorie)
+20.– à 100.–
 
 b
 
@@ -6169,8 +6176,6 @@ en vue d'être admis à
 l'examen de contrôle des
 moniteurs ou monitrices de
 conduite
-
-20.– à 100.–
 
 20.– à 60.–
 
@@ -6337,13 +6342,14 @@ international
 
 3.2.10
 
+Traitement d'une demande en
+vue d'obtenir un permis de
+circulation collectif
+
 3.2.11
 
 3.2.12
 
-Traitement d'une demande en
-vue d'obtenir un permis de
-circulation collectif
 a
 
 pour motocycles et
@@ -6557,6 +6563,7 @@ tonne
 bb exception relative à la
 largeur et à la hauteur, par
 tranche de 25 centimètres
+
 cc exception relative à la
 longueur, par tranche de 5
 mètres
@@ -6615,18 +6622,18 @@ jusqu'à un mois et
 autorisations pour les
 courses d'intérêt public
 
-b
-
-autorisations valables
-durant plusieurs mois
-
 50.– à 250.–
 
-100.– à 500.–
+b
 
 3.3.4
 
 3.3.5
+
+autorisations valables
+durant plusieurs mois
+
+100.– à 500.–
 
 Autorisations pour les véhicules
 réservés au trafic interne d'une
@@ -10577,3 +10584,5 @@ ROB 09–49 (art. 16); O sur l’utilisation d’appareils de vidéosurveillance
 dans les lieux publics (O sur la vidéosurveillance, OVid); en vigueur dès le 1. 7. 2009
 27.5.2009 O
 ROB 09–57; en vigueur dès le 1. 8. 2009
+24.6.2009 O
+ROB 09–71 (II.); O sur les constructions (OC); en vigueur dès le 1. 9. 2009
