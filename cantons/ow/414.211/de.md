@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "414.211"
 title: "Ausführungsbestimmungen über die Kantonsschule"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/69513/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/69515/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13606"
 format: "pdf"
 ---
@@ -74,13 +74,13 @@ Das Schulgeld ist nach folgender Regelung zu entrichten:
 a. es beträgt nach Abschluss der Schulpflicht Fr. 500.– je Jahr für
 Studierende, deren unterstützungspflichtige Erziehungsberechtigte
 zivilrechtlichen Wohnsitz im Kanton haben;
+b. es entspricht für ausserkantonale Schülerinnen und Schüler sowie
+Studierende aus Kantonen, die im Rahmen des Regionalen
 
 Ausführungsbestimmungen über die Kantonsschule
 
 414.211
 
-b. es entspricht für ausserkantonale Schülerinnen und Schüler sowie
-Studierende aus Kantonen, die im Rahmen des Regionalen
 Schulabkommens Innerschweiz Beiträge für den ausserkantonalen
 Schulbesuch ihrer Studierenden entrichten, dem Schulgeld für
 Obwaldner Schülerinnen und Schüler sowie Studierende;
@@ -106,17 +106,22 @@ Art. 6
 Erlass und Ermässigung des Schulgeldes
 
 1
-
 Das Bildungs- und Kulturdepartement kann in Ausnahmefällen
-Schülerinnen und Schülern sowie Studierenden, deren unterstützungspflichtige Erziehungsberechtigte zivilrechtlichen Wohnsitz im Kanton haben,
-das Schulgeld ganz oder teilweise erlassen, wenn besondere Verhältnisse
-dies rechtfertigen.
+Schülerinnen
+und
+Schülern
+sowie
+Studierenden,
+deren
+unterstützungspflichtige Erziehungsberechtigte zivilrechtlichen Wohnsitz im
+Kanton haben, das Schulgeld ganz oder teilweise erlassen, wenn besondere
+Verhältnisse dies rechtfertigen.
 2
-
 Das Bildungs- und Kulturdepartement kann in begründeten Fällen
 ausserkantonalen Schülerinnen und Schülern sowie Studierenden den
 eigentlichen Schulgeldbeitrag und in besonderen Härtefällen auch den
 Betriebskostenbeitrag ganz oder teilweise erlassen.
+
 Art. 7
 
 Weitere Kosten
@@ -148,23 +153,24 @@ Erklärung der Erziehungsberechtigten oder der volljährigen Studierenden.
 Bei vorzeitigem Austritt besteht Anspruch auf eine Bestätigung über den
 Schulbesuch.
 Art. 9
-1
 
 Mitverantwortung und Mitspracherecht
+
+1
 
 Die Schülerinnen und Schüler sowie Studierenden tragen eine ihrem Alter
 entsprechende Mitverantwortung im Schulbetrieb und es wird ihnen ein
 angemessenes Mitspracherecht eingeräumt.
-
-Ausführungsbestimmungen über die Kantonsschule
-
-414.211
-
 2
 
 Sie können zu diesem Zweck eine Schülerorganisation bilden, deren
 Statuten der Genehmigung durch das Rektorat bedürfen.
+
+Ausführungsbestimmungen über die Kantonsschule
+
 Art. 10
+
+414.211
 
 Schülervereine
 
@@ -182,17 +188,30 @@ Klassengrösse
 Die Schülerzahl einer Klasse beträgt in der Regel auf Dauer höchstens 24.
 
 2
+
 Über die Anzahl der zu führenden Klassen je Ausbildungsjahr entscheidet
 das Bildungs- und Kulturdepartement unter Berücksichtigung der
 erzieherischen, schulischen und finanziellen Bedingungen.
+Art. 124
+1
 
-Art. 12
+Lehrplan und Stundentafel
 
-Lehrpläne
+Der Lehrplan enthält die Unterrichtsziele und -inhalte.
 
-Die Lehrpläne der 1. und 2. Klassen der Kantonsschule haben mit jenen der
+2
+
+Der Lehrplan der 1. und 2. Klassen der Kantonsschule hat mit jenen der
 Orientierungsschule soweit übereinzustimmen, dass ein Übertritt von einem
 Schultyp in den andern gewährleistet ist.
+3
+Die Stundentafel bestimmt die Aufteilung der Unterrichtszeit auf die Fächer
+und Fächergruppen. Sie legt fest, welches Mindestangebot an fakultativem
+Unterricht die Schulen bereitzustellen haben.
+4
+
+Der Lehrplan und die Stundentafel werden vom Regierungsrat erlassen.
+
 Art. 13
 
 Lektionsdauer
@@ -212,7 +231,7 @@ mit der
 
 Schulgesundheitsdienst
 
-Für den Schulgesundheitsdienst gilt die Schulgesundheitsverordnung4
+Für den Schulgesundheitsdienst gilt die Schulgesundheitsverordnung5
 sinngemäss.
 
 IV. Schlussbestimmungen
@@ -221,7 +240,7 @@ Art. 16
 Änderung bisherigen Rechts
 
 Die Ausführungsbestimmungen über die Berufsbildung
-Weiterbildung vom 27. März 20075 werden wie folgt geändert:
+Weiterbildung vom 27. März 20076 werden wie folgt geändert:
 
 und
 
@@ -233,30 +252,35 @@ zur
 
 Art. 23 Abs. 2
 2
-
 Das Rektorat des Berufs- und Weiterbildungszentrums
 Zusammenarbeit mit dem Rektorat der Kantonsschule verpflichtet.
 
-Art. 17
-1
-
-Ablösung und Aufhebung bisherigen Rechts
-
-Durch diese Ausführungsbestimmungen wird im Sinne von Art. 132 Abs. 3
-Bst. a des Bildungsgesetzes6 die Verordnung über die Kantonsschule vom
-11. Oktober 19847 abgelöst und ausser Kraft gesetzt.
-
 Ausführungsbestimmungen über die Kantonsschule
+
+Art. 17
 
 414.211
 
+Ablösung und Aufhebung bisherigen Rechts
+
+1
+
+Durch diese Ausführungsbestimmungen wird im Sinne von Art. 132 Abs. 3
+Bst. a des Bildungsgesetzes7 die Verordnung über die Kantonsschule vom
+11. Oktober 19848 abgelöst und ausser Kraft gesetzt.
 2
 
 Es werden aufgehoben:
 a. die Ausführungsbestimmungen über die Kantonsschule (übergangsrechtliche Bestimmungen über die Organe der Kantonsschule und die
-Zuständigkeiten) vom 4. Juli 20068,
-b. die Ausführungsbestimmungen über das Schulgeld der ausserkantonalen externen Schüler an der Kantonsschule vom 18. Januar
-19949.
+Zuständigkeiten) vom 4. Juli 20069,
+b. die
+Ausführungsbestimmungen
+über
+das
+Schulgeld
+der
+ausserkantonalen externen Schüler an der Kantonsschule vom
+18. Januar 199410.
 Art. 18
 
 Inkrafttreten
@@ -270,13 +294,16 @@ Diese Ausführungsbestimmungen treten am 1. Januar 2009 in Kraft.
 5
 6
 7
-
 8
-9
 
-ABl 2008, 1998
+9
+10
+
+ABl 2008, 1998; geändert durch Nachtrag vom 8. September 2009, in Kraft
+rückwirkend seit 1. September 2009 (ABl 2009, 1550)
 GDB 410.1
 GDB 410.1
+Fassung gemäss Nachtrag vom 8. September 2009
 GDB 410.51
 GDB 416.111
 GDB 410.1
