@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "215.326.2"
 title: "Loi réglant les droits de mutation et les droits perçus pour la constitution de gages"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/45485/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/45486/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8479"
 format: "pdf"
 ---
@@ -415,7 +415,7 @@ La décision peut être assortie de conditions.
 
 3
 
-Le Gouvernement statue définitivement.
+…15)
 
 CHAPITRE VI : Dispositions finales
 Prescriptions de
@@ -482,5 +482,8 @@ janvier 2006
 Nouvelle teneur selon le ch. XlX de l'annexe à la loi du 22 novembre 2006 portant
 application de la loi fédérale sur le partenariat enregistré entre personnes du même
 sexe (RSJU 211.2), en vigueur depuis le 1er janvier 2007
+15)
+Abrogé par le ch. III de la modification du 27 mai 2009 du Code de procédure
+administrative, en vigueur depuis le 1er septembre 2009
 
 8
