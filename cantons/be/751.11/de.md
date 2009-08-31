@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "751.11"
 title: "Gesetz über Gewässerunterhalt und Wasserbau"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/107041/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/107044/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20297"
 format: "pdf"
 ---
@@ -55,14 +55,31 @@ Brienzersees bis Murgenthal und den Wasserstand des Brienzer-, Thuner- und Biele
 auch die Grundsätze des Artikels 15 zu beachten. Die anderen zuständigen Behörden holen den
 Mitbericht und für die Einleitung in den Vorfluter die Zustimmung der kantonalen Direktion für Bau, Verkehr
 und Energie ein.
+Art. 4a [Eingefügt am 28. 1. 2009]
+4. Geschützter Uferbereich
+1 Mit dem Schutz des Uferbereichs wird der Raumbedarf der Gewässer gesichert, der für die
+
+Gewährleistung ihrer natürlichen Funktionen und den Schutz vor Hochwasser erforderlich ist.
+2 Bei Fliessgewässern ist der geschützte Uferbereich insbesondere in Abhängigkeit von der Sohlenbreite
+
+und vom Zustand des Gewässers festzulegen.
+
+3 Der geschützte Uferbereich von Fliessgewässern beträgt mindestens fünf Meter. Dieses Mindestmass
+
+kann im weitgehend überbauten Gebiet aus wichtigen, insbesondere raumplanerischen und
+städtebaulichen Gründen unterschritten werden.
+4 Die Gemeinden bestimmen den geschützten Uferbereich in ihrer baurechtlichen Grundordnung oder in
+
+Überbauungsordnungen.
+5 Solange eine genügende Regelung fehlt, gilt ein Uferbereich von 15 Meter als geschützt.
+
 Art. 5
-4. Vorbehalt besonderer Bewilligungen
+5. Vorbehalt besonderer Bewilligungen [Fassung vom 28. 1. 2009]
 Die nach eidgenössischen oder andern kantonalen Gesetzen notwendigen besonderen Bewilligungen für
 Wasserbauwerke, Unterhaltsarbeiten und andere Bauten, Anlagen und Vorkehren in und am Gewässer
 bleiben vorbehalten.
 Art. 5a [Eingefügt am 7. 6. 2001]
-
-5. Partnerschaft
+6. Partnerschaft [Fassung vom 28. 1. 2009]
 Der Kanton, die Gemeinden und die Erfüllungspflichtigen arbeiten beim Vollzug dieses Gesetzes
 partnerschaftlich zusammen.
 II. Aufgaben, Träger, Organisation
@@ -121,6 +138,7 @@ Massnahmen des passiven Hochwasserschutzes.
 
 eines Gewässers und die Erneuerung oder der Ersatz vorhandener Schutzbauten, womöglich unter
 gleichzeitiger Wiederherstellung eines naturnahen Zustandes des Gewässers, bilden den
+
 Hauptgegenstand des aktiven Hochwasserschutzes.
 4 Die Vorkehren gegen Bodenbewegungen zum Nutzen des Gewässers, wie Hangstabilisierungen durch
 
@@ -201,6 +219,7 @@ Gemeindeverbände
 1 Mehrere Gemeinden oder Schwellenkorporationen können sich zur Betreuung der Gewässer zu einem
 
 Gemeindeverband zusammenschliessen.
+
 2 Soweit dieses Gesetz nichts anderes bestimmt, richten sich Bildung, Änderung, Auflösung und
 
 Organisation des Gemeindeverbandes nach den Bestimmungen des Gemeindegesetzes [BSG 170.11].
@@ -216,7 +235,6 @@ die Finanzierung des Verbandes. Sie entlässt einzelne Gemeinden oder Schwellenk
 der Verband seine Aufgabe trotzdem noch erfüllen kann. Sie löst den Verband auf, sobald seine Aufgabe
 erfüllt ist oder auf anderem Weg erfüllt werden kann. Sie holt dabei stets den Mitbericht der zuständigen
 Stelle der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 4. 2008] ein.
-
 Art. 12
 Schwellenkorporation
 1 Mit Reglement kann die Gemeinde der Schwellenkorporation mit deren Einverständnis für alle oder
@@ -273,6 +291,7 @@ Art. 15
 1 Hochwasserschutz ist mit Gewässerunterhalt und mit Massnahmen des passiven Hochwasserschutzes
 
 zu gewährleisten. Wo dies nicht möglich ist und ernsthafte Gefahr für Personen oder für Sachen von
+
 erheblichem materiellem oder immateriellem Wert abzuwehren ist, soll die Massnahme des aktiven
 Hochwasserschutzes getroffen werden, welche verhältnismässig ist und die Gefahr bannt.
 2 Im übrigen ist im Umgang mit dem Gewässer und seiner Umgebung darauf zu achten, dass nach
@@ -458,6 +477,7 @@ Wasserbaumassnahmen.
 5 Die nach Absatz 1-4 zulässigen Massnahmen bedürfen keiner Baubewilligung nach Baugesetz.
 
 3.2 Wasserbauplan
+
 Art. 21
 1. Recht zum Planerlass
 1 Der Wasserbauplan wird von der Gemeinde, vom Gemeindeverband oder von der Schwellenkorporation
@@ -471,7 +491,6 @@ Erfüllungspflichtigen. Der Regierungsrat regelt das Verfahren.
 Art. 22
 2. Gegenstand
 Der Wasserbauplan kann namentlich regeln
-
 a
 
 die Überflutungsgebiete und die nötigen Baubeschränkungen;
@@ -520,10 +539,8 @@ betroffen sind; [Fassung vom 10. 4. 2008]
 
 b
 
-Organisationen in Form einer juristischen Person, soweit die Wahrung von Anliegen dieses
-Gesetzes, namentlich des Natur- und Umweltschutzes, nach ihren Statuten zu ihren dauernden
-Hauptaufgaben gehört; nicht einsprachebefugt sind Organisationen, die erst nach der
-öffentlichen Auflage des Vorhabens gegründet worden sind;
+die privaten Organisationen nach Artikel 35a und 35c Absatz 3 des Baugesetzes vom 9. Juni
+1985 (BauG [BSG 721.0]), [Fassung vom 28. 1. 2009]
 
 c
 
@@ -541,6 +558,7 @@ Art. 25
 1 In der Gemeinde sind die Stimmberechtigten zum Beschluss über den Wasserbauplan zuständig. Das
 
 Gemeindereglement kann die Zuständigkeit des Grossen Gemeinderates oder Stadtrates vorsehen.
+
 2 Im Gemeindeverband und in der Schwellenkorporation richtet sich die Zuständigkeit nach dem
 
 Reglement.
@@ -621,7 +639,6 @@ kantonalen Wasserbauplan erlassen. [Fassung vom 10. 4. 2008]
 3.3 Wasserbaubewilligung
 Art. 30
 Voraussetzungen
-
 1 Auf das Gesuch des Wasserbaupflichtigen oder des Erfüllungspflichtigen wird die Wasserbaubewilligung
 
 erteilt,
@@ -680,6 +697,7 @@ Zuständigkeit und Voraussetzungen
 dem Beschluss über den Wasserbauplan oder im Wasserbaubewilligungsverfahren nach Ablauf der
 Auflagefrist die vorzeitige Ausführung geplanter Massnahmen auf entsprechendes Gesuch gestatten,
 wenn keine Einsprachen vorliegen und der Wasserbauplan als genehmigungsfähig, das
+
 Wasserbaugesuch als bewilligungsfähig erscheint.
 2 Die Bewilligung der vorzeitigen Ausführung gilt nicht als Beitragszusicherung.
 
@@ -690,7 +708,6 @@ Stelle der Direktion für Bau, Verkehr und Energie [Fassung vom 29. 10. 1997] di
 interessierten kantonalen Amtsstellen ein, koordiniert die Beschaffung der besonderen Bewilligungen und
 verkehrt mit den Bundesbehörden.
 4. Gewässerunterhalt
-
 Art. 35
 1 Die Gewässerunterhaltsarbeiten können ohne Wasserbaubewilligung und ohne Baubewilligung
 
@@ -763,6 +780,7 @@ aufkommt.
 
 der Bau-, Verkehrs- und Energiedirektion 33 Prozent der Entschädigungen in den Überflutungsgebieten.
 [Fassung vom 7. 6. 2001]
+
 4 Die Kosten, die dem Kanton [Fassung vom 7. 6. 2001] durch den laufenden Unterhalt des Kanalnetzes
 
 der I. und II. Juragewässerkorrektion erwachsen, sind auf Verfügung der Bau-, Verkehrs- und
@@ -775,7 +793,6 @@ berücksichtigt. Die Kosten für Gesamterneuerungen von Kanalsystemen werden bes
 Gemeinde zu angemessenen Beiträgen an die Wasserbaukosten einer anderen Gemeinde oder des
 dortigen Erfüllungspflichtigen verpflichten, wenn ihr eine Wasserbaumassnahme in ganz besonderem
 Masse dient, beispielsweise
-
 –
 
 wenn sie dank dem Wasserbau des Ober- oder Unterliegers ganz oder zu einem wesentlichen
@@ -852,7 +869,6 @@ Beitragszusicherung.
 
 Finanzkompetenz und kann im Härtefall den Beitrag angemessen erhöhen.
 Art. 41
-
 4. Grundeigentümerbeiträge
 1 Die Gemeinde und der Gemeindeverband können mit Reglement vorsehen, vom Grundeigentümer oder
 
@@ -917,7 +933,6 @@ Gewässer.
 ihre Beurteilung der Gewässer, besonders über die drohenden Gefahren. [Fassung vom 24. 3. 1993]
 Art. 45
 Vernachlässigung der Wasserbaupflicht
-
 1 Vernachlässigt der Wasserbaupflichtige oder der Erfüllungspflichtige den Gewässerunterhalt oder den
 
 Wasserbau, veranlasst die zuständige Stelle der Direktion für Bau, Verkehr und Energie [Fassung vom 29.
@@ -983,6 +998,7 @@ zurückgezogen, tritt die Wiederherstellungsverfügung wieder in Kraft.
 
 Frist ausführt, lässt die zuständige Stelle der Direktion für Bau, Verkehr und Energie [Fassung vom 29. 10.
 1997] auf dessen Kosten durch Dritte vornehmen.
+
 2. Wasserbaupolizei
 Art. 47
 1. Zuständigkeit
@@ -999,12 +1015,13 @@ Direktion für Bau, Verkehr und Energie auch über Wasserbaupolizeibewilligung. 
 Art. 48
 2. Bewilligung, Ausnahme, Konzession
 2.1 Bewilligungspflicht und -voraussetzungen, Ausnahmen
-1 Bauten und Anlagen im, am, über oder unter dem Gewässer, die weniger als 10 Meter vom Gewässer
+1 Bauten und Anlagen im oder am Gewässer, über oder unter dem Gewässer und im geschützten
 
-erstellt werden sollen, sowie andere Vorkehren im Gewässerbereich, die auf die Wasserführung, den
-Abfluss, die Sicherheit und Gestaltung des Gewässerbettes und Ufers oder den Zugang zum Gewässer
-Einfluss haben, bedürfen einer Wasserbaupolizeibewilligung, im Fall der Kiesentnahme einer Konzession
-oder einer Bewilligung. Absatz 2 bleibt vorbehalten.
+Uferbereich sowie andere Vorkehren im Gewässerbereich, die auf die Wasserführung, den Abfluss, die
+Sicherheit und Gestaltung des Gewässerbettes und Ufers, die natürliche Funktionsfähigkeit oder den
+Zugang zum Gewässer Einfluss haben, bedürfen einer Wasserbaupolizeibewilligung, im Fall der
+Kiesentnahme einer Konzession oder einer Bewilligung. Absatz 2 bleibt vorbehalten. [Fassung vom 28. 1.
+2009]
 2 Für Arbeiten des Gewässerunterhaltes oder des Wasserbaus brauchen die Berechtigten keine
 
 Wasserbaupolizeibewilligung.
@@ -1064,6 +1081,7 @@ Konzessionär gelten die Regeln des Enteignungsrechts.
 
 wiederherzustellen. Installationen sind vom Berechtigten auf eigene Kosten zu entfernen. Bei Erteilung der
 Konzession oder der Bewilligung kann für die Kosten einer Ersatzvornahme die Leistung einer Sicherheit
+
 verlangt werden.
 Art. 50
 3. Verfahren
@@ -1075,7 +1093,6 @@ Betroffenen.
 
 die Einholung der übrigen besonderen Bewilligungen, die im Zusammenhang mit dem Gewässer nötig
 sind.
-
 VI. Rechtspflege und Strafen
 1. Rechtspflege
 Art. 51 [Fassung vom 10. 4. 2008]
@@ -1122,16 +1139,16 @@ Franken bis 40 000 Franken bestraft.
 2 In schweren Fällen, im Wiederholungsfall und bei Gewinnsucht kann auf eine Busse bis 100 000
 
 Franken erkannt werden. [Fassung vom 14. 12. 2004]
+
 3 In leichten Fällen beträgt der Bussenrahmen 50 Franken bis 1000 Franken.
 
-Art. 56
+Art. 56 [Fassung vom 28. 1. 2009]
 Verjährung
-Der Anspruch auf Strafverfolgung verjährt nach Ablauf von drei Jahren.
+Widerhandlungen nach Artikel 55 verjähren nach sieben Jahren.
 Art. 57
 Ergänzendes Recht
 Im übrigen bleibt ergänzendes eidgenössisches und kantonales Strafrecht vorbehalten.
 VII. Vollzugs-, Übergangs- und Schlussbestimmungen
-
 1. Vollzug
 Art. 58
 Wasserbauverordnung
@@ -1172,6 +1189,7 @@ Anpassung von Gemeindeverbandsreglementen
 Enthält das Reglement eines bestehenden Gemeindeverbandes Bestimmungen, die diesem Gesetz oder
 den Ausführungsvorschriften widersprechen, so passt der Gemeindeverband das Reglement innert drei
 Jahren seit Inkrafttreten dieses Gesetzes an.
+
 Art. 63
 Wohlerworbene Rechte von Konzessionären
 Gehen wohlerworbene Rechte aus Konzessionen, die vor Inkrafttreten dieses Gesetzes erteilt wurden,
@@ -1181,8 +1199,11 @@ Beiträge nach Art. 37 Abs. 5 [Fassung vom 2. 5. 1995]
 Artikel 37 Absatz 5 ist anwendbar auf Baugebiete, die beim Inkrafttreten dieses Gesetzes noch ganz oder
 zu einem wesentlichen Teil unüberbaut sind und deren Überbauung Wasserbaumassnahmen am Vorfluter
 nötig macht.
+Art. 64a [Eingefügt am 28. 1. 2009]
+Anpassung von Vorschriften zum geschützten Uferbereich
+Die Gemeinden setzen innerhalb von zehn Jahren seit dem Inkrafttreten von Artikel 4a den geschützten
+Uferbereich fest.
 3. Schlussbestimmungen
-
 Art. 65
 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. [1. 1. 1990]
@@ -1227,6 +1248,7 @@ Inkraftsetzung gemäss Artikel 63 der Wasserbauverordnung vom 15. November 1989 
 Anhang
 14.2.1989 G
 GS 1989/106, in Kraft am 1. 1. 1990
+
 Änderungen
 17.9.1992 D
 GS 1992/332, in Kraft am 15. 12. 1992
@@ -1242,8 +1264,9 @@ BAG 95-75, in Kraft am 1. 1. 1996
 BAG 97–100, in Kraft am 1. 1. 1998
 7.6.2001 G
 BAG 01–87, in Kraft am 1. 1. 2002
-
 14.12.2004 G
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+28.1.2009 G
+Baugesetz, BAG 09–64 (II.), in Kraft am 1. 9. 2009

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "751.11"
 title: "Gesetz über Gewässerunterhalt und Wasserbau"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/107041/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/107044/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20297"
 format: "pdf"
 ---
@@ -58,14 +58,31 @@ d'aménagement des eaux au sens de l'article 7 de la présente loi, les principe
 également être respectés. Les autres autorités compétentes requièrent le corapport de la Direction des
 travaux publics, des transports et de l'énergie [Teneur du 24. 3. 1993] et, s'il y a déversement dans un
 émissaire, son approbation.
+Art. 4a [Introduit le 28. 1. 2009]
+4. Zones riveraines protégées
+1 La protection des zones riveraines permet de garantir que les eaux disposent de l’espace minimal
+
+nécessaire à la préservation de leurs fonctions écologiques et à la protection contre les crues.
+
+2 Les zones riveraines protégées des cours d’eau doivent être délimitées en particulier en fonction de
+
+l’état des cours d’eau et de la largeur de leur lit.
+3 Les zones riveraines protégées des cours d’eau ont au moins cinq mètres de large. Dans les terrains
+
+déjà largement bâtis, une valeur inférieure est admissible pour des raisons importantes relevant en
+particulier de l’aménagement du territoire ou de l’urbanisme.
+4 Les communes définissent les zones riveraines protégées dans leur réglementation fondamentale en
+
+matière de construction ou dans les plans de quartier.
+5 En l’absence d’une réglementation suffisante, la largeur de la zone riveraine protégée est de 15 mètres.
+
 Art. 5
-4. Réserve d'autorisations et de permis spéciaux
+5. Réserve d’autorisations et de permis spéciaux [Teneur du 28. 1. 2009]
 Les autorisations et permis spéciaux requis par les lois fédérales ou cantonales pour les ouvrages
 hydrauliques, les travaux d'entretien et autres constructions, installations et objets sur les eaux et sur leurs
-
 rives sont réservés.
 Art. 5a [Introduit le 7. 6. 2001]
-5. Partenariat
+6. Partenariat [Teneur du 28. 1. 2009]
 Le canton, les communes et les assujettis à l'exécution collaborent à la mise en application de la présente
 loi sur la base d'un partenariat.
 II. Tâches, assujettissement et organisation
@@ -136,7 +153,6 @@ Assainissement
 Les eaux et les tronçons de cours d'eau ayant subi des altérations doivent en général être assainis à
 l'occasion des travaux de réfection des ouvrages. On peut procéder à un assainissement anticipé si la
 sécurité est suffisamment assurée et si
-
 a
 
 les inconvénients écologiques sont particulièrement graves,
@@ -204,6 +220,7 @@ une corporation de digues.
 2 La commune peut en outre déléguer au riverain, avec l'accord de ce dernier, l'exécution de l'obligation
 
 d'entretenir les eaux revêtant peu d'importance pour l'aménagement.
+
 Art. 11
 Syndicat de communes
 1 Plusieurs communes ou corporations de digues peuvent se regrouper en un syndicat de communes
@@ -277,6 +294,7 @@ Responsabilité
 1 La responsabilité de la commune, du syndicat de communes et de la corporation de digues en ce qui
 
 concerne les dommages dus à la mauvaise exécution ou à la violation de l'obligation d'aménager les eaux
+
 est régie par la loi sur les communes [RSB 170.11]. La commune d'une part et le syndicat de communes
 ou la corporation de digues d'autre part répondent solidairement.
 2 La responsabilité du riverain et du propriétaire du bien-fonds riverain d'un lac est régie par le droit civil.
@@ -289,7 +307,6 @@ Art. 15
 protection contre les crues. En cas d'impossibilité et lorsqu'il faut écarter de graves dangers menaçant des
 personnes ou des biens d'une grande valeur matérielle ou immatérielle, on procédera à la mesure active
 de protection contre les crues qui est proportionnée et propre à écarter le danger.
-
 2 En ce qui concerne les eaux et leur proximité, les principes suivants doivent en outre si possible être
 
 respectés:
@@ -538,6 +555,7 @@ Art. 24
 1 Le projet doit faire l'objet d'une publication et d'un dépôt public pendant au moins 30 jours dans toute
 
 commune sur le territoire de laquelle le plan prévoit une mesure. Le droit de former opposition doit être
+
 mentionné.
 2 Ont qualité pour former opposition
 
@@ -548,10 +566,8 @@ de protection; [Teneur du 10. 4. 2008]
 
 b
 
-les organisations constituées sous forme de personnes morales, dans la mesure où, en vertu de
-leurs statuts, la poursuite de certains objectifs de la présente loi, en particulier la protection de la
-nature et de l'environnement, est un de leurs principaux buts durables; les organisations qui se
-sont constituées après la mise en dépôt public du projet n'ont pas qualité pour former opposition;
+les organisations privées visées aux articles 35a et 35c, alinéa 3 de la loi du 9 juin 1985 sur les
+constructions (LC) [RSB 721.0]; [Teneur du 28. 1. 2009]
 
 c
 
@@ -615,6 +631,7 @@ Art. 27
 1 S'il y a péril en la demeure, le service compétent de la Direction des travaux publics, des transports et
 
 de l'énergie [Teneur du 29. 10. 1997] peut renoncer à l'information et à la participation de la population, à
+
 l'examen préalable et à la tenue de pourparlers de conciliation.
 2 Dans ce cas, la durée du dépôt public, le délai d'opposition et le délai de recours sont de dix jours.
 3 La décision du service compétent de la Direction des travaux publics, des transports et de l'énergie
@@ -626,7 +643,6 @@ Art. 28
 1 Le conseil communal peut arrêter des modifications mineures du plan d'aménagement des eaux sans
 
 information et sans participation de la population au sens de l'article 23, 2e alinéa, sans examen préalable
-
 et sans dépôt public.
 2 Avant la décision, les personnes concernées doivent être informées par lettre recommandée; le droit de
 
@@ -688,6 +704,7 @@ jours en mentionnant le droit de former opposition.
 2 Le projet détaillé, qui concrétise le projet général du plan d'aménagement des eaux, est publié
 
 uniquement si les intérêts publics concernés le sont plus que par le projet général. S'il n'est pas publié, les
+
 personnes concernées doivent être informées par écrit de sa mise en dépôt public. Une mesure prévue
 dans le plan d'aménagement des eaux ne peut plus faire l'objet d'une opposition en procédure d'octroi du
 permis d'aménagement des eaux.
@@ -698,11 +715,11 @@ la Direction des travaux publics, des transports et de l'énergie [Teneur du 29.
 demande, accompagnée d'un rapport et d'une proposition, au service compétent de la Direction des
 travaux publics, des transports et de l'énergie [Teneur du 29. 10. 1997] . Ce dernier statue sur la demande et
 étudie les oppositions. [Teneur du 17. 9. 1992]
-
 Art. 32
 Révocation
 Le service compétent de la Direction des travaux publics, des transports et de l'énergie [Teneur du 29. 10.
 1997] peut révoquer le permis d'aménagement des eaux si les conditions prévues à l'article 29, 1er alinéa
+
 sont remplies.
 3.4 Exécution anticipée
 Art. 33
@@ -752,6 +769,7 @@ des eaux ou la procédure d'octroi du permis d'aménagement des eaux.
 IV. Financement
 Art. 36
 1. Coût des eaux
+
 Le coût des eaux englobe
 a
 
@@ -840,6 +858,7 @@ fait que l'entretien des eaux a été négligé.
 4 ... [Abrogé le 2. 5. 1995]
 
 Art. 39
+
 3.2 Indemnités versées aux personnes lésées dans les zones inondables
 1 Dans les zones inondables du plan directeur, l'ayant-droit a droit à une indemnité équitable ou à une
 
@@ -849,7 +868,6 @@ le montant des indemnités et des contributions.
 3 Le Conseil-exécutif a la compétence financière de verser les indemnités. La délégation de compétences
 
 en matière de dépenses au sens de la loi sur les finances de l'Etat est réservée.
-
 4 Le Conseil-exécutif peut confier la réparation des dommages à la Direction des travaux publics, des
 
 transports et de l'énergie [Teneur du 2. 5. 1995] ou à des tiers.
@@ -910,13 +928,13 @@ régulièrement auprès de ses membres des contributions déterminées en foncti
 retirent des activités de la corporation en matière d'aménagement et d'entretien des eaux.
 2 L'article 41, 2e et 3e alinéas est applicable à la détermination de l'avantage et des contributions.
 3 La corporation de digues peut constituer des réserves adéquates.
+
 4 La commune peut fournir des contributions à la corporation de digues en les finançant par ses moyens
 
 généraux.
 V. Surveillance
 1. Surveillance en général
 Art. 43
-
 Compétence
 1 Le Conseil-exécutif exerce la haute surveillance des eaux et de leur aménagement; la Direction des
 
@@ -988,7 +1006,6 @@ du droit de la surveillance.
 lui incombe et que la commune ne lui retire pas elle-même cette obligation, la Direction des travaux
 publics, des transports et de l'énergie [Teneur du 24. 3. 1993] peut ordonner la dissolution de la corporation
 de digues.
-
 Art. 46
 Mesures illicites
 1 Le service compétent de la Direction des travaux publics, des transports et de l'énergie [Teneur du 29.
@@ -1048,12 +1065,14 @@ l'énergie [Teneur du 29. 10. 1997] .
 Art. 48
 2. Autorisation, dérogation, concession
 2.1 Régime de l'autorisation et conditions d'octroi, dérogations
-1 Les bâtiments et installations dans les eaux, au bord, au-dessus ou sous celles-ci ainsi que les autres
+1 Les bâtiments et installations dans les eaux, au bord, au-dessus ou sous celles-ci et dans les zones
 
-mesures dans le secteur à proximité des eaux nécessitent une autorisation de police des eaux si
-respectivement ils doivent être exécutés à moins de 10 mètres des eaux ou qu'ils ont une influence sur le
-débit, l'écoulement, la sécurité et la configuration du lit et des rives ou sur l'accès aux eaux. Une
-concession ou une autorisation sont nécessaires en cas d'extraction de gravier. Le 2e alinéa est réservé.
+riveraines protégées, ainsi que les autres mesures dans le secteur à proximité des eaux nécessitent une
+autorisation de police des eaux s’ils ont une influence sur le débit, l’écoulement, la sécurité et la
+configuration du lit et des rives, sur la préservation des fonctions écologiques ou sur l’accès aux eaux. Une
+concession ou une autorisation sont nécessaires en cas d’extraction de gravier. L’alinéa 2 est réservé.
+
+[Teneur du 28. 1. 2009]
 2 Les travaux d'entretien et d'aménagement des eaux exécutés par les ayants-droit ne nécessitent pas
 
 d'autorisation de police des eaux.
@@ -1138,6 +1157,7 @@ cantonal d’aménagement des eaux sont susceptibles de recours devant le Consei
 
 de digues sont susceptibles de recours devant la Direction; les décisions sur recours rendues par cette
 dernière peuvent faire l’objet d’un recours devant le Conseil-exécutif, qui statue en qualité de dernière
+
 instance cantonale.
 3 Au surplus, les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives
 
@@ -1183,9 +1203,9 @@ amende allant de 1000 à 40 000 francs.
 être portée à 100 000 francs au plus. [Teneur du 14. 12. 2004]
 3 Dans les cas de peu de gravité, l'amende est comprise entre 50 et 1000 francs.
 
-Art. 56
+Art. 56 [Teneur du 28. 1. 2009]
 Prescription
-La poursuite pénale se prescrit par trois ans.
+Les infractions au sens de l’article 55 se prescrivent par sept ans.
 Art. 57
 Droit supplétif
 Au demeurant, le droit pénal cantonal et fédéral supplétif est réservé.
@@ -1194,13 +1214,13 @@ VII. Dispositions d'exécution, dispositions transitoires et dispositions finale
 Art. 58
 Ordonnance sur l'aménagement des eaux
 Le Conseil-exécutif édicte les prescriptions nécessaires à l'exécution de la présente loi.
+
 Art. 58a [Introduit le 2. 5. 1995]
 Règlements communaux
 1 Les communes sans corporation de digues édictent les règlements nécessaires à l'organisation et à
 
 l'exécution de l'obligation d'aménager les eaux.
 2 Les règlements communaux ne requièrent pas l'approbation du canton.
-
 3 Le service [Teneur du 29. 10. 1997] compétent de la Direction des travaux publics, des transports et de
 
 l'énergie élabore des règlements-types, conseille les communes lorsqu'elles édictent des règlements et
@@ -1242,6 +1262,11 @@ Contributions au sens de l'article 37, 5e alinéa [Teneur du 2. 5. 1995]
 L'article 37, 5e alinéa est applicable aux zones à bâtir qui, lors de l'entrée en vigueur de la présente loi, ne
 sont pas encore bâties ou ne le sont que pour une part négligeable, et dont la construction nécessitera des
 aménagements hydrauliques sur l'émissaire.
+Art. 64a [Introduit le 28. 1. 2009]
+Adaptation des prescriptions sur les zones riveraines protégées
+Les communes délimitent les zones riveraines protégées dans un délai de dix ans à compter de l’entrée
+en vigueur de l’article 4a.
+
 3. Dispositions finales
 Art. 65
 Entrée en vigueur
@@ -1249,7 +1274,6 @@ Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi [1. 1
 Art. 66
 Abrogation de textes législatifs
 L'entrée en vigueur de la présente loi abroge les textes législatifs suivants:
-
 a
 
 la loi du 3 avril 1857 concernant l'entretien et la correction des eaux, ainsi que le dessèchement
@@ -1301,6 +1325,9 @@ ROB 97–100; en vigueur dès le 1. 1. 1998
 7.6.2001 L
 ROB 01–87; en vigueur dès le 1. 1. 2002
 14.12.2004 L
+
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+28.1.2009 L
+ROB 09–64 (II.); L sur les constructions (LC); en vigueur dès le 1. 9. 2009
