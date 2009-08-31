@@ -1,367 +1,134 @@
 ---
 jurisdiction: "NE"
 number: "225.44"
-title: "Contrat-type de travail du personnel de vente dans le commerce de détail"
+title: "Arrêté relatif au contrat-type du personnel de vente dans le commerce de détail"
 lang: "fr"
-version: "1992-01-01"
-source: "https://www.lexfind.ch/tolv/52984/fr"
+version: "2009-09-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/225.44.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9966"
-format: "pdf"
+format: "portal-html"
 ---
 
-225.44
-13
-mars
-1991
-
-Contrat-type
-de travail du personnel de vente
-dans le commerce de détail
-
-L'office cantonal de conciliation,
-vu les articles 359 et suivants du Code des obligations1);
-vu l'arrêté cantonal désignant les autorités compétentes pour rédiger les
-contrats-type de travail2);
-vu les préavis recueillis lors de la procédure de consultation préalable;
-vu le résultat de la procédure de consultation, et les avis des milieux
-professionnels intéressés;
-établit le contrat-type ci-après, réglant les conditions de travail du personnel de
-vente dans le commerce de détail:
-
-Section 1: Champ d'application et effets
-Champ
-d'application
-
-Article premier 1Le présent contrat-type de travail est applicable sur tout le
-territoire du canton de Neuchâtel.
-2
-
-Il régit les rapports de travail entre les employeurs du commerce de détail et
-les travailleurs qu'ils occupent au service de la vente.
-3
-
-Il ne s'applique pas:
-
-a) aux travailleurs à temps partiel dont la durée de travail ne dépasse pas 4
-heures par semaine;
-b) aux travailleurs effectuant des remplacements dont la durée d'activité ne
-dépasse pas 3 mois par période de 12 mois;
-c) aux apprentis.
-Effet
-
-Art. 2 1Les dispositions du contrat-type de travail sont applicables pour autant
-que les clauses d'un contrat individuel de travail ou d'une convention collective
-n'y dérogent pas.
-2
-
-Doivent être passées en la forme écrite, sauf si elles sont plus favorables aux
-travailleurs, les dérogations aux dispositions concernant:
-a) la résiliation (art. 7);
-b) la durée du travail (art. 8);
-c) les heures supplémentaires (art. 9);
-d) les congés (art. 11);
-e) les vacances (art. 13);
-f) le salaire (art. 14);
-g) les suppléments de salaire (art. 15);
-RLN XV 392
-1)
-RS 220
-2)
-RLN III 714
-
-1
-
-225.44
-h) l'assurance-maladie (art. 17).
-3
-
-Les dispositions du Code des obligations relatives au contrat de travail
-(art. 319 et ss) régissent pour le surplus les rapports entre employeur et
-travailleur.
-4
-
-Au moment de l'engagement, l'employeur signale au travailleur l'existence du
-présent contrat-type de travail et en tient un exemplaire à sa disposition;
-l'employeur lié à une convention collective de travail est dispensé de cette
-obligation.
-
-Section 2: Droits et obligations de portée générale
-Devoir et diligence
-
-Art. 3
-
-1
-
-Le travailleur exécute avec soin le travail qui lui est confié.
-
-2
-
-Le travailleur avise, sans retard, l'employeur ou son remplaçant, lorsqu'il
-constate que des installations ou des marchandises sont endommagées ou
-défectueuses.
-Perfectionnement
-professionnel
-
-Art. 4 1L'employeur accorde des congés payés au travailleur pour lui
-permettre de fréquenter des cours de perfectionnement professionnel. Leur
-durée n'excédera pas, en principe, 5 jours par période de 2 ans.
-2
-
-Le temps consacré, en dehors des heures de travail normales, pour participer
-à des cours de formation ou de perfectionnement commandés par l'employeur,
-sera compensé dans un délai raisonnable, avec le consentement du
-travailleur.
-Obligation de
-l'employeur
+13 mai 2009
 
-Art. 5 L'employeur doit veiller au bien-être et à la santé du travailleur,
-notamment en lui donnant la possibilité de s'asseoir dans la mesure
-compatible avec les exigences du service.
+Arrêté relatif au contrat-type du personnel de vente dans le commerce de détail
 
-Section 3: Conditions de travail
-Temps d'essai
+[^1]
 
-Art. 6 1Si le contrat n'a pas été conclu pour une durée déterminée, et que sa
-durée ne résulte pas du but pour lequel le travail a été promis, les deux
-premiers mois sont considérés comme temps d'essai.
-2
+Le Conseil d'Etat de la République et Canton de Neuchâtel,
 
-Durant cette période, chaque partie peut résilier le contrat 7 jours d'avance
-pour la fin d'une semaine.
-Résiliation
+vu les articles 359 et suivants du code des obligations (CO)[^2];
 
-Art. 7 1Après le temps d'essai, le contrat de durée indéterminée peut être
-dénoncé pendant la première année de service, 1 mois d'avance pour la fin
-d'un mois; dès la deuxième année, 2 mois d'avance pour la fin d'un mois; dès
-la dixième année, 3 mois d'avance pour la fin d'un mois.
-2
+vu l'article 18 de la loi sur l'emploi et l'assurance-chômage (LEmpl), du 25 mai 2004[^3];
 
-La résiliation est nulle lorsqu'elle est donnée en temps inopportun, au sens du
-code des obligations (art. 336c et d CO).
-Durée du travail
+sur la proposition du conseiller d'Etat, chef du Département de l'économie,
 
-Art. 8
-2
+arrête:
 
-1
+###### Article premier Champ d'application
 
-La durée maximale de la semaine de travail est de 43 heures.
+<sup>1</sup> Le présent contrat-type de travail s’applique sur tout le territoire du canton de Neuchâtel.
 
-En fixant l'horaire de travail, l'employeur doit tenir compte des intérêts du
-travailleur, dans une mesure compatible avec ceux de l'entreprise.
+<sup>2</sup> Il régit les rapports de travail entre
 
-2
+- a) les entreprises de commerce de détail qui exercent leur activité sur le territoire du canton, indépendamment de l'implantation du siège social; on entend par commerce de détail tous les magasins ou locaux sur rue ou à l'étage, munis ou non de vitrines, accessibles à la clientèle, qu'une entreprise commerciale ou artisanale utilise, même occasionnellement ou partiellement, pour la vente aux consommateurs; et
+- b) les travailleurs qu’elles occupent, indépendamment de leur mode de rémunération, à l'exception du personnel administratif, des membres de la direction et des apprentis.
 
-225.44
-Heures
-supplémentaires
+  <sup>3</sup>Les gérants sont soumis au présent contrat-type.
 
-Art. 9 1Si l'employeur le demande et que les circonstances exigent des
-heures de travail plus nombreuses que ne le prévoit le contrat, le travailleur est
-tenu d'exécuter ce travail supplémentaire dans la mesure où il peut s'en
-charger et où les règles de la bonne foi permettent de le lui demander.
-2
+###### Art. 2 Effets
 
-Le travail supplémentaire est payé à 125%. Avec l'accord du travailleur, le
-travail supplémentaire peut être compensé par un congé de même durée au
-lieu d'être payé.
-3
+<sup>1</sup> Les dispositions du présent contrat-type de travail s’appliquent directement aux rapports de travail, à moins que les parties, dans les limites fixées par la loi, n’en conviennent autrement, conformément à l'alinéa 2, dans un contrat individuel de travail ou dans un contrat collectif de travail et pour autant qu'elles ne dérogent pas aux dispositions d’une convention collective de travail.
 
-En cas d'ouverture extraordinaire (par exemple nocturne), le congé
-compensatoire ne sera fractionné que si le travailleur l'accepte.
-4
+<sup>2</sup> Tout accord dérogeant au présent contrat-type doit être fait en la forme écrite.
 
-D'entente entre parties, plusieurs congés compensatoires peuvent être
-groupés.
-Repos quotidien
+<sup>3</sup> Le droit fédéral impératif est réservé.
 
-Art. 10 Entre deux journées de travail, le repos des travailleurs doit durer
-consécutivement au moins 11 heures, 12 heures pour les travailleurs n'ayant
-pas 20 ans révolus.
+<sup>4</sup> Au moment de l’engagement, l’employeur signale au travailleur l’existence du présent contrat-type de travail et en tient un exemplaire à sa disposition.
 
-Section 4: Repos hebdomadaire, vacances
-Congés
+###### Art. 3 Temps d'essai
 
-Art. 11
+Le temps d’essai est d’un mois. Il peut, par accord écrit, être prolongé jusqu’à trois mois au plus. Durant le temps d’essai, les rapports de travail peuvent être résiliés moyennant un délai de congé de 7 jours.
 
-1
+###### Art. 4 Durée du travail
 
-Le travailleur a droit à 2 jours de congé par semaine.
+<sup>1</sup> La durée maximale de travail hebdomadaire est de 40 heures pour un poste à temps complet.
 
-2
+<sup>2</sup> En fixant l’horaire de travail, l’employeur doit tenir compte des intérêts du travailleur, en particulier des obligations familiales de celui-ci, dans une mesure compatible avec ceux de l’entreprise.
 
-En outre, il a droit à un jour de congé à l'occasion des jours fériés et des jours
-de fermeture des magasins prévus par la loi.
-3
+<sup>3</sup> La planification des horaires est établie dès que possible mais au moins 21 jours à l’avance.
 
-Lorsque le congé hebdomadaire coïncide avec l'un de ces jours, il n'est pas
-remplacé; il subsiste si ce jour tombe un autre jour de la semaine.
-4
+###### Art. 5 Heures supplémentaires
 
-Les dérogations prévues par la loi ou par les CCT, pour certains commerces,
-sont réservées.
-Congés
-extraordinaires
+<sup>1</sup> Le travailleur peut être tenu d’effectuer des heures supplémentaires ordonnées par l’employeur, s’il peut s’en charger et si les règles de la bonne foi permettent de le lui demander.
 
-Art. 12 Le travailleur a droit à des jours de congés payés, sauf s'il s'agit de
-dimanches ou de jours fériés, aux occasions suivantes:
-a) son mariage ..............................................................................
-b) la naissance d'un enfant ...........................................................
-c) le décès du conjoint, d'un enfant, du père ou de la mère .........
-d) le décès d'un frère, d'une sœur, de beaux-parents ..................
-e) le décès d'un beau-frère, d'une belle-sœur ..............................
-f) son déménagement ..................................................................
+<sup>2</sup> Les heures supplémentaires doivent être compensées, dans les 14 semaines qui suivent, par un congé de même durée.
 
-Vacances
+<sup>3</sup> Si elles ne peuvent être compensées par un congé de même durée, les heures supplémentaires doivent être rémunérées avec une majoration de 25%.
 
-3 jours
-1 jour
-3 jours
-2 jours
-1 jour
-1 jour
+###### Art. 6 Repos quotidien
 
-Art. 13 1Les jeunes travailleurs jusqu'à 20 ans révolus ont droit au moins à 5
-semaines de vacances par année.
-2
+Le repos quotidien des travailleurs doit durer consécutivement 11 heures, respectivement 12 heures pour les jeunes gens âgés de moins de 18 ans révolus.
 
-Dès 20 ans révolus, la durée des vacances payées est d'au moins 4
-semaines.
-3
+###### Art. 7 Congés hebdomadaires
 
-Les travailleurs âgés de 50 ans et plus ont droit au moins à 5 semaines de
-vacances payées s'ils comptent plus de 5 ans d'activité dans l'entreprise.
+<sup>1</sup> Le travailleur a droit à deux jours de congé par semaine. Au moins une fois par mois, un des deux jours de congé doit tomber sur un samedi.
 
-Section 5: Salaire
-Salaire
+<sup>2</sup> Lorsqu’un jour férié coïncide avec le congé hebdomadaire, le congé hebdomadaire n’est pas remplacé; lorsque le jour férié tombe un autre jour de la semaine, le congé hebdomadaire subsiste.
 
-Art. 14 1Le salaire doit correspondre aux tâches, au niveau de formation, aux
-capacités et aux années de service du travailleur.
-2
+###### Art. 8 Congés extraordinaires
 
-Les salaires mensuels minimaux bruts sont les suivants y compris la part
-proportionnelle d'un éventuel 13e salaire:
-3
+Le travailleur a droit à des jours de congé payé lors des évènements suivants:
 
-225.44
-a) Fr. 1.400.–
+- a) son mariage.............................................................................. 3 jours
+- b) décès du conjoint, du partenaire enregistré, décès d’un enfant, d’un enfant adoptif ou du père ou de la mère.................................................................... 3 jours
+- c) décès d’un parent proche en ligne ascendante ou descendante 1 jour
+- d) naissance de son enfant........................................................... 3 jours
+- e) son déménagement.................................................................. 1 jour
 
-à la sortie de la scolarité obligatoire;
+###### Art. 9 Vacances
 
-b) Fr. 2.100.–
+<sup>1</sup> L’employeur accorde au travailleur, chaque année de service, quatre semaines de vacances au moins.
 
-pour un travailleur sans CFC, dès 20 ans;
+<sup>2</sup> Jusqu’à l’âge de 20 ans révolus ainsi que dès l'âge de 50 ans et 5 ans de service dans l’entreprise, le droit aux vacances est de cinq semaines au moins.
 
-c) Fr. 2.250.–
+<sup>3</sup> Les congés payés au sens de l’article 8 ne doivent pas être déduits des vacances.
 
-pour un titulaire de CFC ou pour un travailleur ayant 3 ans de
-pratique accomplie après 20 ans.
+###### Art. 10 Salaire
 
-3
+<sup>1</sup> Le salaire doit correspondre aux tâches, au niveau de formation, aux capacités et à l'expérience professionnelle, ainsi qu'aux années de service du travailleur.
 
-Les salaires minimaux sont adaptés chaque début d'année, dès 1992, à
-l'indice suisse des prix à la consommation du mois d'octobre de l'année
-précédente. L'indice de référence est celui du mois de décembre 1990 (124,7).
-Suppléments de
-salaire
+<sup>2</sup> Le salaire doit être payé mensuellement douze ou treize fois par année.
 
-Art. 15
+<sup>3</sup> Les salaires annuels minima de base sont les suivants:
 
-1
+- travailleur non qualifié............................................................... Fr. 42.000.–
+- travailleur qualifié...................................................................... Fr. 43.800.–
 
-Le travailleur a droit à un supplément de salaire de:
+Par travailleur non qualifié, il faut entendre un travailleur qui n'a accompli aucune formation à l'issue de sa scolarité obligatoire et qui n'a pas d'expérience professionnelle.
 
-a) 25% pour le travail de nuit;
-b) 50% pour le travail du dimanche et des jours fériés légaux.
-2
+<sup>4</sup> Les salaires sont adaptés chaque début d'année, dès 2010, à l'indice suisse des prix à la consommation du mois d'octobre de l'année précédente. L'indice de référence est celui du mois de janvier 2009.
 
-En cas de cumul de suppléments de salaire à ce titre ou en raison d'heures
-supplémentaires, seul le plus élevé est dû.
-Empêchement de
-travailler
+###### Art. 11 Maladie
 
-Art. 16 1Si le travailleur est empêché d'exécuter son travail sans qu'il y ait
-faute de sa part, pour des causes inhérentes à sa personne, telles que
-maladie, accident, grossesse, accomplissement d'une obligation légale ou
-d'une fonction publique, il a droit au cours de 12 mois:
-a) à la totalité du salaire pour 1 mois d'empêchement pendant la première
-année de service;
-b) à la totalité du salaire pour 2 mois d'empêchement pendant la deuxième
-année de service;
-c) dès la troisième année de service, à une durée plus longue fixée
-équitablement compte tenu de la durée des rapports de travail et des
-circonstances particulières.
+Les travailleurs annoncent immédiatement une éventuelle incapacité de travailler à l’employeur, qui se réserve le droit de demander un certificat médical.
 
-Section 6: Assurances
-Assurancemaladie
+###### Art. 12 Dispositions supplétives
 
-Art. 17 1L'employeur assure l'employé auprès d'une caisse-maladie
-garantissant le libre passage pour une indemnité journalière égale au 80% au
-moins du salaire durant 720 jours dans une période de 900 jours consécutifs,
-dès le 31e jour de maladie.
-2
+Les dispositions du code des obligations concernant le contrat de travail et la loi sur le travail dans l’industrie, l’artisanat et le commerce (LTr), du 13 mars 1964[^4], sont applicables à toutes les questions qui ne sont pas réglées par le contrat-type de travail.
 
-Après le temps d'essai, l'employeur verse le salaire intégral durant le premier
-mois.
-3
+###### Art. 13 Abrogation
 
-L'employeur et le travailleur payeront chacun la moitié des primes, ce qui
-libère l'employeur des obligations de l'article précédent.
+Le contrat-type de travail du personnel de vente dans le commerce de détail, du 13 mars 1991[^5] est abrogé.
 
-Assuranceaccident
+###### Art. 14 Entrée en vigueur et publication
 
-Art. 18 1L'employeur doit assurer le travailleur conformément à la loi sur
-l'assurance-accidents (LAA), du 20 mars 19813).
-2
+<sup>1</sup> Le présent contrat-type de travail entre en vigueur le 1<sup>er</sup> septembre 2009.
 
-Les primes de l'assurance obligatoire contre les accidents non professionnels
-sont à la charge du travailleur à moins que l'employeur ne les assume.
-Assurance pour
-perte de gain
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Art. 19 Si l'employeur paie le salaire, les prestations des assurances
-compensant la perte de gain du travailleur lui sont acquises.
-
-3)
-
-4
-
-RS 832.20
-
-225.44
-Section 7: Indemnité de départ
-Indemnité à raison
-de longs rapports
-de travail
-
-Art. 20 1Si les rapports de travail d'un travailleur âgé d'au moins 50 ans
-prennent fin après 20 ans de service ou plus, l'employeur doit verser au
-travailleur une indemnité correspondant au montant du salaire pour 2 ou 8
-mois conformément aux dispositions des articles 339b et 339c CO sous
-réserve des déductions prévues à l'article 339d CO.
-2
-
-Le montant de l'indemnité est au moins celui du barème indicatif figurant en
-annexe du présent contrat-type de travail.
-
-Section 8: Dispositions transitoires et finales
-Disposition
-transitoire
-
-Art. 21 Dès son entrée en vigueur le contrat-type de travail s'applique aux
-contrats individuels en cours.
-
-Entrée en vigueur
-
-Art. 22
-
-1
-
-Le présent contrat-type de travail entre en vigueur le 1er janvier 1992.
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-5
+[^1]: FO 2009 No 19
+[^2]: RS 220
+[^3]: RSN 813.10
+[^4]: RS 822.11
+[^5]: RLN XV 392
