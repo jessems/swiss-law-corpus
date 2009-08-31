@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.20"
 title: "Verordnung über den Staatsdienst"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/80372/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/80373/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16245"
 format: "pdf"
 ---
@@ -767,7 +767,7 @@ Wahl durch Departemente, Staatskanzlei,
 Staatsanwaltschaft und Gerichte
 
 Staatskanzlei
-Leiter Rechtsdienst
+Leiter Ratsdienst
 
 Volkswirtschaftsdepartement
 Leiter Rechtsdienst
@@ -1131,7 +1131,8 @@ III. Nachtrags zum GeschR vom 11. November 2003, nGS 38-91 (sGS
 141.3); III. Nachtrag vom 9. Dezember 2003, nGS 39-3; IV. Nachtrag vom
 29. Juni 2004, nGS 39-102; V. Nachtrag vom 28. Juni 2005, nGS 40-50;
 Abschnitt II Ziff. 2 des VI. Anhangs zum GeschR vom 30. Oktober 2007,
-nGS 42-101 (sGS 141.3); VI. Nachtrag vom 4. Dezember 2007, nGS 43-2.
+nGS 42-101 (sGS 141.3); VI. Nachtrag vom 4. Dezember 2007, nGS 43-2;
+Abschnitt III des VII. Nachtrags zum GeschR vom 25. August 2009, nGS 44100 (sGS 141.3).
 2 sGS 140.1.
 3 Fassung gemäss III. Nachtrag.
 4 Fassung gemäss V. Nachtrag.
@@ -1142,9 +1143,9 @@ nGS 42-101 (sGS 141.3); VI. Nachtrag vom 4. Dezember 2007, nGS 43-2.
 9 Fassung gemäss II. Nachtrag.
 10 Aufgehoben durch II. Nachtrag.
 11 Aufgehoben durch II. Nachtrag.
+
 12 Fassung gemäss IV. Nachtrag.
 13 Aufgehoben durch V. Nachtrag.
-
 14 Aufgehoben durch V. Nachtrag.
 15 Fassung gemäss V. Nachtrag.
 16 SR 834.1.
@@ -1169,7 +1170,7 @@ nGS 42-101 (sGS 141.3); VI. Nachtrag vom 4. Dezember 2007, nGS 43-2.
 34 nGS 40-50
 35 Geändert durch VI. Nachtrag zum GeschR.
 36 Art. 18 PG, sGS 451.1.
-37 Geändert durch VI. Nachtrag zum GeschR.
+37 Geändert durch VII. Nachtrag zum GeschR.
 38 Art. 14 StP, sGS 962.1.
 39 Art. 33 Abs. 1 lit. b GerG, sGS 941.1.
 40 Geändert durch VI. Nachtrag zum GeschR.
