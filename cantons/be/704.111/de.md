@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "704.111"
 title: "See- und Flussuferverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/108730/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/108736/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20462"
 format: "pdf"
 ---
@@ -308,11 +308,10 @@ Art. 20
 1. Verfahren
 1 Unterlässt die Gemeinde die Verwirklichung einer Massnahme des Uferschutzplanes, die im
 
-Realisierungsprogramm vorgesehen ist und an die der Beitrag seitens des Kantons zugesichert ist, oder
-vernachlässigt sie den Unterhalt einer Uferschutzmassnahme, setzt ihr die Bau-, Verkehrs- und
-Energiedirektion [Fassung vom 13. 9. 1995] eine angemessene Frist und droht ihr die Ersatzvornahme an.
-Gegen die Verfügung der Bau-, Verkehrs- und Energiedirektion [Fassung vom 13. 9. 1995] kann Einsprache
-erhoben werden. [Fassung vom 2. 12. 1992]
+Realisierungsprogramm vorgesehen ist [Fassung vom 24. 6. 2009] oder vernachlässigt sie den Unterhalt
+einer Uferschutzmassnahme, setzt ihr die Bau-, Verkehrs- und Energiedirektion [Fassung vom 13. 9. 1995]
+eine angemessene Frist und droht ihr die Ersatzvornahme an. Gegen die Verfügung der Bau-, Verkehrsund Energiedirektion [Fassung vom 13. 9. 1995] kann Einsprache erhoben werden. [Fassung vom 2. 12.
+1992]
 2 Nach unbenütztem Ablauf einer Nachfrist veranlasst die Bau-, Verkehrs- und Energiedirektion [Fassung
 
 vom 13. 9. 1995] die Ersatzvornahme durch Organe des Staates oder durch Dritte auf Rechnung der
@@ -422,3 +421,5 @@ BAG 01–23, in Kraft am 1. 5. 2001
 über den Finanz- und Lastenausgleich, BAG 01–60 (Art. 31), in Kraft am 1. 1. 2002
 29.10.2008 V
 BAG 08–122, in Kraft am 1. 1. 2009
+24.6.2009 V
+Bauverordnung, BAG 09–71 (II.), in Kraft am 1. 9. 2009

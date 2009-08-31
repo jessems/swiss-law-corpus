@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "704.111"
 title: "See- und Flussuferverordnung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/108730/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/108736/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20462"
 format: "pdf"
 ---
@@ -352,11 +352,11 @@ Art. 20
 1. Procédure
 1 Si la commune omet de réaliser une mesure du plan de protection des rives, qui est prévue dans le
 
-programme de réalisation et sur laquelle porte la promesse de subvention cantonale, ou qu'elle néglige
-l'entretien d'une mesure de protection des rives, la Direction des travaux publics, des transports et de
-l'énergie [Teneur du 13. 9. 1995] lui fixe un délai convenable pour réaliser cette mesure, sous commination
-d'exécution par substitution. La décision de la Direction des travaux publics, des transports et de l'énergie
-[Teneur du 13. 9. 1995] peut faire l'objet d'une opposition. [Teneur du 2. 12. 1992]
+programme de réalisation [Teneur du 24. 6. 2009] , ou qu'elle néglige l'entretien d'une mesure de protection
+des rives, la Direction des travaux publics, des transports et de l'énergie [Teneur du 13. 9. 1995] lui fixe un
+délai convenable pour réaliser cette mesure, sous commination d'exécution par substitution. La décision
+de la Direction des travaux publics, des transports et de l'énergie [Teneur du 13. 9. 1995] peut faire l'objet
+d'une opposition. [Teneur du 2. 12. 1992]
 2 Si après expiration d'un délai supplémentaire, la commune n'a toujours pas réalisé la mesure, la
 
 Direction des travaux publics, des transports et de l'énergie [Teneur du 13. 9. 1995] la fait exécuter par des
@@ -447,7 +447,7 @@ Au nom du Conseil-exécutif,
 le vice-président: Krähenbühl
 le chancelier: Josi
 Appendice
-29.6.1983. O
+29.6.1983 O
 BL 1983/204; en vigueur dès le 3. 9. 1983
 Modifications
 13.11.1985 O
@@ -473,3 +473,5 @@ dès le 1. 1. 2002
 29.10.2008 O
 ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
+24.6.2009 O
+ROB 09–71 (II.); O sur les constructions (OC); en vigueur dès le 1. 9. 2009
