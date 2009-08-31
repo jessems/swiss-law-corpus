@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "188.11"
 title: "Loi concernant la profession d'avocat"
 lang: "fr"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/50158/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/50159/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9476"
 format: "pdf"
 ---
@@ -616,9 +616,7 @@ Art. 39 1 Les décisions rendues par la Chambre des avocats relatives à la
 tenue du registre et du tableau (inscriptions et radiations), à la fixation
 d'émoluments, aux prononcés disciplinaires et aux demandes de levée du
 secret professionnel, ainsi que celles rendues par la commission des
-examens d'avocat, à l’exception des décisions sur le résultat d’examens
-(art. 162, lettre f, du Code de procédure administrative6)), sont sujettes à
-recours à la Chambre administrative.
+examens d'avocat, sont sujettes à recours à la Chambre administrative.15)
 2
 
 Le délai de recours est de 30 jours.
@@ -732,6 +730,9 @@ Introduit par le ch. l de la loi du 20 décembre 2006, en vigueur depuis le 1er 
 14)
 Nouvelle teneur selon le ch. l de la loi du 20 décembre 2006, en vigueur depuis le 1er avril
 2007
+15)
+Nouvelle teneur selon le ch. Il de la modification du 27 mai 2009 du Code de procédure
+administrative, en vigueur depuis le 1er septembre 2009
 2)
 
 14
