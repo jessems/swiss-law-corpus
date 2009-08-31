@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZG"
 number: "414.366"
-title: "Verordnung über die Studiengebühren an der Pädagogischen Hochschule Zentralschweiz"
+title: "Verordnung über die Gebühren an der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/112694/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/112696/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20874"
 format: "pdf"
 ---
@@ -12,163 +12,251 @@ format: "pdf"
 414.366
 
 Verordnung
-über die Studiengebühren
+über die Gebühren
 an der Pädagogischen Hochschule Zentralschweiz
 (PHZ-Gebührenverordnung)
-vom 13. März 20031)
+vom 18. Dezember 20081)
 Der Konkordatsrat der Pädagogischen Hochschule Zentralschweiz,
-gestützt auf Art. 12 Abs. 4 des Konkordates über die Pädagogische Hochschule Zentralschweiz (PHZ- Konkordat) vom 15. Dezember 2000,2)
+gestützt auf Art. 12 Absatz 4 des Konkordates über die Pädagogische Hochschule Zentralschweiz (PHZ- Konkordat) vom 15. Dezember 20002),
 beschliesst:
-I. Aufnahmeverfahren
-Art. 1
-Die Gebühr für die Aufnahme gemäss Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz (PHZ-Aufnahmereglement) vom
-13. September 2002 beträgt für alle Studierenden 200 Franken.
-2
-…3)
-1
 
-II. Studien- und Prüfungsgebühren
-Art. 2
-Diplomstudium
-Die allgemeinen Studiengebühren für die immatrikulierten Studierenden
-der Pädagogischen Hochschule Zentralschweiz betragen pro Semester 550
-Franken.4)
-GS 27, 727
-BGS 414, 361
-3)
-Aufgehoben durch Änderung vom 17. Nov. 2005 (GS 28, 555).
-4)
-Fassung gemäss Änderung vom 17. Nov. 2005 (GS 28, 555); in Kraft am 1. Aug. 2006.
+I. Allgemeine Bestimmungen
+Art. 1
+Geltungsbereich
+1
+Diese Verordnung regelt die Gebühren für
+a) das erweiterte Aufnahmeverfahren gemäss dem PHZ-Aufnahmereglement und
+b) sämtliche Studienangebote des Kompetenzbereichs Ausbildung (Diplomstudien).
+2
+Für Bildungsangebote, welche in Zusammenarbeit mit anderen Institutionen erstellt werden, kann der Direktor PHZ oder die Direktorin PHZ auf
+Antrag der Direktionskonferenz von dieser Verordnung abweichende Bestimmungen erlassen.
+
 1)
 2)
 
+GS 30, 65
+BGS 414.361
+
 1
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2009 – 8
 
 414.366
-Art. 31)
+II. Aufnahmegebühren
+Art. 2
+Aufnahmegebühren
+1
+Die Aufnahmegebühren betragen:
+a) Diplomstudien ohne Masterstudium
+Schulische Heilpädagogik
+Fr.
+200.–
+b) Masterstudium Schulische Heilpädagogik
+Fr.
+400.–
+2
+Sofern kein Studienunterbruch erfolgt, wird bei einem Wechsel des
+Studiengangs keine zusätzliche Aufnahmegebühr erhoben.
+
+III. Teilnahme- und Studiengebühren
+Art. 3
 Vorbereitungskurs
 1
-Die Kursgebühren für den Vorbereitungskurs gemäss Art. 9 des PHZAufnahmereglements betragen für Teilnehmende mit Wohnsitz in einem
-Konkordatskanton oder in einem Kanton, der Mitglied eines regionalen oder
-bilateralen Abkommens ist, 500 Franken, für Studierende mit Wohnsitz in
-einem anderen Kanton 8400 Franken. Für die Feststellung des Wohnsitzes
-gilt die entsprechende Bestimmung der Interkantonalen Fachhochschulvereinbarung (FHV).
+Für den Besuch des Vorbereitungskurses im Rahmen des erweiterten
+Aufnahmeverfahrens werden folgende Teilnahmegebühren erhoben:
+a) für Teilnehmende mit Wohnsitz in einem Konkordatskanton oder in einem
+Kanton, der Mitglied eines regionalen oder bilateralen Abkommens ist:
+Vorbereitungskurs Niveau I
+Fr.
+500.–
+Vorbereitungskurs Niveau II
+Fr.
+750.–
+b) für alle übrigen Teilnehmenden
+Vorbereitungskurs Niveau I
+Fr. 8 400.–
+Vorbereitungskurs Niveau II
+Fr. 14 000.–
 2
-Für Studierende, die infolge Nichtbestehens der Eintrittsprüfung gemäss
-Art. 10 und 11 des PHZ-Aufnahmereglements den Vorbereitungskurs oder
-Teile davon wiederholen, beträgt die Kursgebühr unabhängig vom Wohnsitz
-500 Franken.2)
+Für die Feststellung des Wohnsitzes gelten die Bestimmungen der Interkantonalen Fachhochschulvereinbarung (FHV).
+3
+Für Teilnehmende, die infolge Nichtbestehens der Eintrittsprüfung den
+Vorbereitungskurs oder Teile davon wiederholen, beträgt die Teilnahmegebühr unabhängig vom Wohnsitz:
+Vorbereitungskurs Niveau I
+Fr.
+500.–
+Vorbereitungskurs Niveau II
+Fr.
+750.–
 Art. 4
-Gaststudierende
+Diplomstudien
+1
+Die allgemeinen Studiengebühren betragen
+a) für immatrikulierte Studierende pro Semester
+b) für Hörerinnen und Hörer pro Semesterwochenstunde
+2
+
+Fr.
+Fr.
+
+550.–
+150.–
+
+414.366
+2
 Für Gaststudierende im Rahmen nationaler oder internationaler Mobilitätsprogramme gehen allfällige Studiengeldregelungen der entsprechenden
 Abkommen den Bestimmungen dieser Verordnung vor.
+3
+Falls Nachprüfungen in den ersten vier Wochen des neuen Semesters
+durchgeführt werden, wird keine Studiengebühr erhoben.
 
 Art. 5
-Hörerinnen und Hörer
-Die Studiengebühren für Hörerinnen und Hörer betragen pro Semesterwochenstunde 150 Franken.
-Art. 6
 Instrumental- oder Gesangsunterricht
 1
-Die Gebühr für den Instrumental- oder Sologesangsunterricht pro Lektion von 45 Minuten während eines Semesters beträgt:2)
+Im Bereich Diplomstudien beträgt die Gebühr für den Instrumental- oder
+Sologesangsunterricht pro Lektion von 45 Minuten während eines Semesters:
 a) obligatorischer Instrumentalunterricht
 unentgeltlich
 b) freiwilliger Unterricht in Sologesang während
-des stufenübergreifenden Grundstudiums
+des stufenübergreifenden Grundjahrs
 unentgeltlich
 c) freiwilliger Instrumentalunterricht für Studierende
-ohne Studienfach Musik während des stufenübergreifenden Grundstudiums
+ohne Studienfach Musik während des stufenübergreifenden Grundjahrs
 unentgeltlich
-Fassung gemäss Änderung vom 17. Nov. 2005 (GS 28, 555); in Kraft am 1. Aug. 2006.
-Fassung gemäss Änderung vom 7. Dez. 2007 (GS 29, 643); in Kraft am 1. Jan. 2008.
-3)
-Abs. 1 Fassung gemäss Änderung vom 19. Sept. 2003 (GS 27, 833); in Kraft rückwirkend am 1. Mai 2003.
-1)
-2)
-
-2
-
-414.366
 d) freiwilliger Instrumentalunterricht für Studierende
-mit Studienfach Musik während des stufenübergreifenden Grundstudiums:
+mit Studienfach Musik während des stufenübergreifenden Grundjahrs:
 Einzelunterricht (in begründeten Ausnahmefällen)
-Fr. 900.–
+Fr.
+900.–
 Gruppenunterricht
-Fr. 450.–
+Fr.
+450.–
 e) freiwilliger Instrumentalunterricht oder freiwilliger
-Unterricht in Sologesang für alle Studierenden ab dem
-zweiten Studienjahr:
+Unterricht in Sologesang für alle Studierenden ab
+dem zweiten Studienjahr:
 Einzelunterricht (in begründeten Ausnahmefällen)
-Fr. 900.–
+Fr.
+900.–
 Gruppenunterricht
-Fr. 450.–
+Fr.
+450.–
 2
 Die Lektionen bei Instrumental- oder Gesangsunterricht dauern 45 Minuten. Gilt eine andere Lektionsdauer, sind die entsprechenden Gebühren im
 massgebenden Verhältnis zu bezahlen.
 3
 Eine allfällige Instrumentenmiete geht zu Lasten der Studierenden.
 
-Art. 71)
-Prüfungsgebühren
-Die Prüfungsgebühren werden wie folgt festgesetzt:
-a) Schlussdiplomprüfung
-b) Wiederholungsprüfung bei Nichtbestehen
-der Schlussdiplomprüfung
-Müssen nur einzelne Teile der Prüfung wiederholt werden,
-so wird die Prüfungsgebühr angemessen reduziert.
-Zuständig für den Entscheid ist die Direktionskonferenz.
-c) Eintrittsprüfung im Rahmen des erweiterten Aufnahmeverfahrens gemäss Art.7 bis11 des PHZ-Aufnahmereglements
-d) Wiederholungsprüfung bei nicht Bestehen der Eintrittsprüfung im Rahmen des erweiterten Aufnahmeverfahrens
-gemäss Art. 7 bis 11 des PHZ-Aufnahmereglements
+IV. Prüfungsgebühren
+Art. 6
+Eintrittsprüfung
+1
+Die Gebühr für die Eintrittsprüfung beträgt
+2
+Muss die Eintrittsprüfung wiederholt werden,
+beträgt die Gebühr
 
-Fr. 400.–
-Fr. 400.–
+Fr.
 
-Fr. 250.–
+250.–
 
-Fr. 200.–
+Fr.
 
-Art 7bis 1)
-Diplom-, Zeugnis-, Zertifikats- und Bescheinigungsgebühren
-Für das Ausfertigen von Diplomen, Zeugnissen, Zertifikaten und Bescheinigungen werden folgende Gebühren erhoben:
-
-1)
-
-Fassung gemäss Änderung vom 17. Nov. 2005 (GS 28, 555); in Kraft am 1. Aug. 2006.
-
+125.–
 3
-2. A. – 10. 4. 2008 – 4
+
+2. A. – 1. 8. 2009 – 8
 
 414.366
-a) Diplome:
-– Bachelor-Diplom/Lehrdiplom
-– Master-Diplom/Lehrdiplom
-b) alle übrigen Diplome und Zertifikate
-c) Bescheinigungen über abgelegte Prüfungen
-d) Nachträgliche Ausstellung von Duplikaten:
-– Semesterzeugnisse, pro Stück
-– der Diplome und Zertifikate
-
-Fr. 270.–
-Fr. 135.–
-Fr. 220.–
-Fr. 100.–
-Fr. 50.–
-Fr. 100.–
-
-III. Schlussbestimmungen
-Art. 8
-Fälligkeit
+Art. 7
+Diplomstudien
 1
-Die Aufnahmegebühr wird mit der Anmeldung fällig; bei einer Abmeldung erfolgt keine Rückerstattung.
+Die Prüfungsgebühren werden wie folgt festgelegt:
+a) Bachelorprüfung
+Fr.
+400.–
+b) Masterprüfung
+Fr.
+200.–
+c) Prüfung Erweiterungsdiplom
+Fr.
+200.–
 2
-Die Studien- oder Kursgebühren sind bei Beginn des Studiensemesters
-oder des Kurses fällig.
-3
-Die Bezahlung der Prüfungsgebühren ist Voraussetzung für die Zulassung zu den Prüfungen.
-4
-Die Gebühren sind von den Rektoraten einzuziehen.
+Die Gebühren für Wiederholungsprüfungen betragen die Hälfte der
+Gebühren nach Absatz 1.
+
+V. Dokumentengebühren
+Art. 8
+Dokumentengebühren
+Für die Ausfertigung von Diplomen und Bescheinigungen werden folgende Gebühren erhoben:
+a) Bachelor mit Lehrdiplom/Master mit Lehrdiplom
+Fr.
+220.–
+b) Nachträgliche Ausstellung von Duplikaten,
+pro Stück
+Fr.
+50.–
+
+VI. Übrige Gebühren
 Art. 9
+Lehrmittel, Exkursionen
+In den Teilnahme- und Studiengebühren sind die Kosten für persönliche
+Lehrmittel, Schulmaterialien, Exkursionen etc. nicht enthalten. Diese werden
+separat in Rechnung gestellt.
+Art. 10
+Hochschulsport Campus Luzern
+Die Rektorate sind berechtigt, für die Benützung von Angeboten des
+Hochschulsports Campus Luzern einen Beitrag von maximal Fr. 50.– pro
+Semester zu erheben. Bei besonders personal- oder materialintensiven Angeboten kann der Beitrag entsprechend den anfallenden Kosten erhöht
+werden.
+4
+
+414.366
+VII. Ausnahmeregelungen
+Art. 11
+Beurlaubung und Studienunterbruch
+1
+Eine Beurlaubung berechtigt nicht zur Reduktion von Gebühren.
+2
+Bei einem Studienunterbruch sind keine Gebühren geschuldet. Bei der
+Wiederaufnahme des Studiums nach einem mehr als einjährigen Unterbruch
+wird die Aufnahmegebühr erneut erhoben.
+Art. 12
+Abmeldung und Studienabbruch
+1
+Erfolgt beim Vorbereitungskurs eine Abmeldung oder ein Abbruch
+innerhalb der ersten zwei Wochen seit Kursbeginn, bleiben die in Artikel 3
+Absatz 1 Buchstabe a) bestimmten Teilnahmegebühren geschuldet. Teilnehmenden gemäss Buchstabe b) wird die Differenz zu Buchstabe a) zurückerstattet.
+2
+Bei einer Abmeldung von einer Prüfung mindestens vier Wochen vor
+deren Durchführung werden allfällige Prüfungs- und Dokumentengebühren
+zurückerstattet.
+Art. 13
+Härtefälle
+1
+In Härtefällen können die Rektorate im Rahmen der Richtlinien der
+Direktionskonferenz die Gebühren ganz oder teilweise erlassen oder Teilzahlungen bewilligen.
+2
+Aufnahmegebühren können nicht erlassen werden.
+
+VIII. Schlussbestimmungen
+Art. 14
+Zahlungspflicht
+1
+Die Bezahlung der Aufnahme- und Studien- beziehungsweise Teilnahmegebühr ist Voraussetzung für die Zulassung zum Studium beziehungsweise
+zum Vorbereitungskurs.
+2
+Die Bezahlung der Prüfungsgebühren ist Voraussetzung für die Zulassung zur entsprechenden Prüfung.
+3
+Die Bezahlung der Dokumentengebühr ist Voraussetzung für den Erhalt
+der entsprechenden Dokumente.
+5
+2. A. – 1. 8. 2009 – 8
+
+414.366
+Art. 15
+Fälligkeit
+Die Gebühren werden mit der Rechnungsstellung fällig. Sie werden vom
+zuständigen Rektorat eingezogen.
+Art. 16
 Rechtsmittel
 1
 Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach
@@ -176,9 +264,16 @@ den Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons
 Luzern vom 3. Juli 1972 beim Bildungsdepartement des Kantons Luzern
 schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 2
-Die Beschwerdefrist beträgt 20 Tage.
-Art. 10
+Die Beschwerdefrist beträgt 30 Tage.
+Art. 17
+Aufhebung eines Erlasses
+Die Verordnung über die Studiengebühren an der Pädagogischen Hochschule Zentralschweiz vom 13. März 20031) wird aufgehoben.
+Art. 18
 Inkrafttreten
-Diese Verordnung tritt auf den 1. April 2003 in Kraft. Sie ist zu veröffentlichen.
+Die Verordnung tritt am 1. September 2009 in Kraft. Sie ist zu veröffentlichen.
 
-4
+1)
+
+6
+
+GS 27, 727
