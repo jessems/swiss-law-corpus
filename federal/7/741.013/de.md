@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/296"
 title: "Verordnung vom 28. März 2007 über die Kontrolle des Strassenverkehrs (Strassenverkehrskontrollverordnung, SKV)"
 short: "SKV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-296-20080101-de-pdf-a.pdf"
+version: "2009-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20090901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-296-20090901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 741.013
 
 (Strassenverkehrskontrollverordnung, SKV)
-vom 28. März 2007 (Stand am 1. Januar 2008)
+vom 28. März 2007 (Stand am 1. September 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 30 Absatz 4, 55 Absatz 7, 56 Absatz 1, 57 Absatz 3
@@ -214,10 +214,9 @@ Art. 6
 
 Kontrolle von Ausweisen und Bewilligungen
 
-Auf öffentlichen Strassen ist die Kontrolle von Ausweisen und Bewilligungen
-jederzeit zulässig; ausserhalb ist sie nur zur Abklärung von Widerhandlungen und
-Unfällen oder bei Verdacht auf Widerhandlungen, die in einem unmittelbaren örtlichen und zeitlichen Zusammenhang zur Kontrolle stehen, zulässig. Vorbehalten
-bleiben Betriebskontrollen nach den Artikeln 22 und 27.
+Auf öffentlichen Strassen ist die Kontrolle von Ausweisen und Bewilligungen jederzeit zulässig; ausserhalb ist sie nur zur Abklärung von Widerhandlungen und Unfällen oder bei Verdacht auf Widerhandlungen, die in einem unmittelbaren örtlichen
+und zeitlichen Zusammenhang zur Kontrolle stehen, zulässig. Vorbehalten bleiben
+Betriebskontrollen nach den Artikeln 22 und 27.
 Art. 7
 
 Umleitung von Fahrzeugen
@@ -322,7 +321,7 @@ aufweist.
 
 5 Ergibt der Vortest hinsichtlich Alkoholkonsums ein positives Resultat oder hat die
 
-Polizei auf den Einsatz eines Vortestgerätes verzichtet, so führt sie eine AtemAlkoholprobe durch.
+Polizei auf den Einsatz eines Vortestgerätes verzichtet, so führt sie eine Atem-Alkoholprobe durch.
 Art. 11
 
 Durchführung der Atem-Alkoholprobe
@@ -463,11 +462,10 @@ durch eine sachkundige Person.
 
 portsicher zu verpacken, gekühlt aufzubewahren und auf dem schnellsten Weg an
 ein vom ASTRA anerkanntes Laboratorium zur Auswertung zu senden.
-3 Das
+3 Das ASTRA anerkennt auf Antrag der Kantone Laboratorien, welche die für foren-
 
-ASTRA anerkennt auf Antrag der Kantone Laboratorien, welche die für
-forensische Blut- und Urinanalysen erforderlichen Einrichtungen besitzen und für
-eine zuverlässige Untersuchung Gewähr bieten. Es überprüft die Tätigkeit der anerkannten Laboratorien oder lässt sie überprüfen.
+sische Blut- und Urinanalysen erforderlichen Einrichtungen besitzen und für eine
+zuverlässige Untersuchung Gewähr bieten. Es überprüft die Tätigkeit der anerkannten Laboratorien oder lässt sie überprüfen.
 Art. 15
 
 Ärztliche Untersuchung
@@ -631,14 +629,13 @@ Strassenverkehrskontrollverordnung
 
 741.013
 
-4 Anstelle einer Kontrolle vor Ort kann die Kontrolle anhand von Kontrolldokumen-
+4 Anstelle einer Kontrolle vor Ort kann die Kontrolle anhand von Kontrolldoku-
 
-ten erfolgen. Erfasst ein Betrieb sämtliche Daten mit Kontrollmitteln nach Artikel 13
-Buchstaben b, c und d ARV 112, so können die Daten der Kontrollbehörde in der
-von ihr verlangten Form und unter Einhaltung der notwendigen Sicherheitsvorkehrungen auch auf elektronischem Weg übermittelt werden.
-5 Nach Möglichkeit sind mindestens die Kontrollmittel eines Monats in die Auswer-
+menten erfolgen. Erfasst ein Betrieb sämtliche Daten mit Kontrollmitteln nach
+Artikel 13 Buchstaben b, c und d ARV 112, so können die Daten der Kontrollbehörde in der von ihr verlangten Form und unter Einhaltung der notwendigen Sicherheitsvorkehrungen auch auf elektronischem Weg übermittelt werden.
+5 Nach Möglichkeit sind mindestens die Kontrollmittel eines Monats in die Aus-
 
-tung einzubeziehen.
+wertung einzubeziehen.
 6 Gegenstand der Kontrollen sind:
 
 a.
@@ -754,9 +751,9 @@ Abgaswartungskontrolle
 
 wartung unterstehen, anhand des Abgas-Wartungsdokuments (Art. 35 Abs. 4
 VTS16), ob der Halter oder die Halterin die Abgaswartung durchgeführt hat.
-2 Sie
+2 Sie kann in Zusammenarbeit mit der Zulassungsbehörde im Verkehr Abgas-Nach-
 
-kann in Zusammenarbeit mit der Zulassungsbehörde im Verkehr AbgasNachkontrollen nach Artikel 36 VTS durchführen.
+kontrollen nach Artikel 36 VTS durchführen.
 
 2. Abschnitt: Gefahrgutkontrollen
 Art. 26
@@ -783,9 +780,9 @@ Strassenverkehr teilnehmen (ABl. L 203 vom 10.8.2000, S. 1; zuletzt geändert du
 Richtlinie 2003/26/EG, ABl. L 90 vom 8.4.2003, S. 37)
 SR 741.11
 SR 741.41
-Richtlinie 95/50/EG des Rates vom 6. Okt. 1995 über einheitliche Verfahren für die
-Kontrolle von Gefahrguttransporten auf der Strasse (ABl. L 249 vom 17.10.1995, S. 35;
-zuletzt geändert durch Richtlinie 2004/112/EG, ABl. L 367 vom 14.12.2004, S. 23)
+Richtlinie 95/50/EG des Rates vom 6. Okt. 1995 über einheitliche Verfahren für die Kontrolle von Gefahrguttransporten auf der Strasse (ABl. L 249 vom 17.10.1995, S. 35),
+zuletzt geändert durch die Richtlinie 2008/54/EG des Europäischen Parlaments und
+des Rates vom 17. Juni 2008 (ABl. L 162 vom 21.6.2008, S. 11), (siehe AS 2009 3139).
 
 Strassenverkehrskontrollverordnung
 
