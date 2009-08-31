@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "142.11"
-title: "Loi sur l'établissement et le séjour des citoyens suisses"
+title: "Loi concernant le contrôle des habitants"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/50348/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/50350/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9515"
 format: "pdf"
 ---
@@ -12,230 +12,493 @@ format: "pdf"
 142.11
 
 Loi
-sur l'établissement et le séjour des citoyens suisses1)
-du 9 novembre 1978
+concernant le contrôle des habitants
+du 18 février 2009
 
-L'Assemblée constituante de la République et Canton du Jura,
-vu l'article 45 de la Constitution fédérale,
-vu l'article 3 des dispositions finales et transitoires de la Constitution
-cantonale,
-vu l'article 8, lettre l, de la Constitution cantonale,
+Le Parlement de la République et Canton du Jura,
+vu la loi fédérale du 23 juin 2006 sur l'harmonisation des registres des
+habitants et d'autres registres officiels de personnes (loi fédérale sur
+l'harmonisation de registres, LHR)1),
+vu les articles 9, alinéa 1, 98, alinéa 3, et 124, alinéa 2, de la loi fédérale du
+16 décembre 2005 sur les étrangers (LEtr)2),
+vu l'article 50e, alinéa 3, de la loi fédérale du 20 décembre 1946 sur
+l'assurance-vieillesse et survivants (LAVS)3),
 arrête :
 
-Obligation
-d'annoncer
-l'arrivée
+CHAPITRE PREMIER : Dispositions générales
+But et champ
+d'application
 
-Article premier 1 Les citoyens suisses qui arrivent dans une commune
-ont l'obligation de s'annoncer personnellement à l'autorité de police
-locale (contrôle des habitants) dans un délai de quatorze jours.
+Article premier 1 La présente loi a pour but d'organiser le contrôle de la
+population et de fournir aux administrations publiques les renseignements
+dont celles-ci ont besoin au sujet des personnes qui sont établies ou qui
+séjournent dans une commune du canton.
 2
 
-La personne qui loge un arrivant est aussi responsable qu'il soit satisfait
-à temps à cette obligation.
-Exceptions
+Elle règle en particulier :
 
-Art. 2 1 Est libéré de cette obligation :
-a) celui qui n'entend résider en dehors de son lieu de domicile qu'à titre
-passager et pas pour plus de trois mois, notamment dans un but de
-visite ou de convalescence, ou en vue d'exécuter des travaux
-déterminés;
-b) celui qui est placé dans un foyer ou dans un établissement.
-2
+a) l'établissement et le séjour sur le territoire cantonal des personnes
+physiques suisses et étrangères;
+b) l'harmonisation des registres cantonaux et communaux;
+c) l'échange de données personnelles entre les autorités cantonales et
+communales;
+d) l'application de la loi fédérale sur l'harmonisation des registres des
+habitants et d'autres registres officiels de personnes (dénommée ci-après :
+"LHR")1).
+Terminologie
 
-Les personnes non soumises à l'obligation d'annoncer leur arrivée
-justifieront, sur demande, de leur domicile.
-3
-
-Les prescriptions de contrôle auxquelles sont soumis
-établissements hébergeant des hôtes demeurent réservées.
-Etablissement
-
-les
-
-Art. 3 1 Celui qui entend résider dans une commune avec l'intention de
-s'y établir est tenu, en annonçant son arrivée, de déposer son acte
-d'origine ou une autre pièce analogue.
-2
-
-Il a droit à la délivrance du permis d'établissement. Les ressortissants
-de la commune reçoivent, en lieu et place de ce permis, un certificat
-d'établissement.
+Art. 2 1 Les termes utilisés dans la présente loi pour désigner des personnes
+s'appliquent indifféremment aux femmes et aux hommes.
 
 1
 
 142.11
 
+2
+
+Les termes "administrations publiques" utilisés dans la présente loi
+désignent les entités mentionnées à l'article 3, alinéa 2, de la loi sur la
+protection des données à caractère personnel4).
+
+CHAPITRE II : Contrôle de l'établissement et du séjour
+SECTION 1 : Organisation
+Responsabilité
+
+Art. 3 1 Les communes sont responsables du contrôle des personnes qui
+sont établies ou qui séjournent sur leur territoire.
+2
+
+Préposé
+communal
+
+Elles en assument les frais.
+
+Art. 4 1 Les communes désignent le préposé chargé du contrôle des
+habitants (dénommé ci-après : "le préposé communal").
+2
+
+Celui-ci exerce les tâches prévues par la présente loi et ses dispositions
+d'application.
+Registre
+communal des
+habitants
+
+Art. 5 1 Le préposé communal tient le registre communal des habitants.
+2
+
+Il y inscrit toutes les données mentionnées à l'article 21.
+
 3
 
-Les requérants justifieront de l'effectif de leur famille. Les pièces y
-relatives ne sont pas prises en dépôt par le contrôle des habitants; elles
-ne constituent pas une condition d'octroi d'un permis d'établissement ou
-de séjour.
-Séjour
+Il s'assure de leur caractère exact, actuel et exhaustif.
 
-Art. 4 1 Celui qui n'entend séjourner que passagèrement dans une
-commune, mais pour plus de trois mois cependant, doit, en annonçant
-son arrivée, déposer un certificat de domicile, son acte d'origine ou une
-autre pièce analogue.
-2
-
-La personne qui séjourne doit uniquement être en possession d'une
-autorisation de séjour ou, si elle est ressortissante de la commune, d'un
-permis de séjour.
-3
-
-Etablissement et
-séjour de la
-famille
-
-L'article 3, alinéa 3, est applicable en pareil cas.
-
-Art. 5 1 Le permis d'établissement ou de séjour délivré à une personne
-mariée est également valable pour le conjoint et les enfants mineurs du
-couple, pour autant qu'ils vivent en commun ménage avec elle.4)
-2
-
-S'il est délivré à un personne liée par un partenariat enregistré, il est
-également valable pour le partenaire enregistré, pour autant qu'ils vivent
-en ménage commun.5)
-Durée des
-permis
-
-Art. 6 1 Le permis d'établissement est de durée illimitée.
-2
-
-La validité du permis de séjour dépend du temps probable que durera
-ce dernier ou est fonction de la validité des papiers déposés. Elle peut
-être prolongée.
-Autorité
-compétente
-
-Art. 7 Les permis d'établissement et de séjour sont délivrés par le
-contrôle des habitants.
-
-Expulsion
-
-Art. 8 Celui qui, bien qu'ayant été condamné en application de l'article
-14 de la présente loi, omet d'annoncer son arrivée ou de déposer ses
-papiers peut être expulsé par décision écrite du conseil communal. Les
-ressortissants du canton sont conduits dans la commune de leur dernier
-domicile dans le canton ou, faute d'un tel domicile, à leur commune
-d'origine; les ressortissants d'autres cantons sont conduits dans leur
-canton d'origine.
-
-2
-
-142.11
-
-Refus et retrait
-du permis
-
-Art. 9 1 Le refus ou le retrait du permis à l'égard de ressortissants
-d'autres cantons selon l'article 45 de la Constitution fédérale demeure
-réservé. C'est le Gouvernement qui statue sur proposition du
-Département de la Justice et de l'Intérieur et de celui de l'Education et
-des Affaires sociales.
-2
-
-Annonce de
-modifications
-
-Les communes ont un droit de proposition.
-
-Art. 10 1 Les personnes établies ou en séjour sont tenues d'annoncer
-dans les quatorze jours au contrôle des habitants les modifications
-survenues dans leur état civil, les naissances, les adoptions, les
-reconnaissances d'enfant, les déclarations de paternité avec effet d'état
-civil, ainsi que leurs changements d'adresse à l'intérieur de la commune.
-2
-
-Les proches sont tenus d'annoncer les cas de décès dans le même
-délai.
-3
-
-Les communes peuvent, dans leurs règlements, prévoir d'autres faits
-encore impliquant l'obligation de s'annoncer.
 4
 
-En cas de modification de l'état civil, les nouveaux papiers de
-légitimation doivent être déposés dans les quarante jours.
-Fin du séjour ou
-de l'établissement
+Le registre est tenu par voie électronique.
 
-Art. 11 Au moment où le séjour ou l'établissement prend fin, l'intéressé
-est tenu d'annoncer son départ le jour de ce dernier au plus tard. Les
-papiers de légitimation qu'il avait déposés lui sont rendus séance tenante
-contre restitution du permis.
+SECTION 2 : Etablissement et séjour des citoyens suisses
+Obligation
+d'annoncer
+l'arrivée
 
-Registres
+Art. 6 La personne qui déménage afin de s'établir (art. 3, lettre b, LHR) ou de
+séjourner (art. 3, lettre c, LHR) dans une commune a l'obligation de
+s'annoncer personnellement auprès du préposé communal dans un délai de
+14 jours.
 
-Art. 12 Les communes tiennent un registre des habitants et un registre
-des annonces d'arrivées.
+Exception
 
-Recours
+Art. 7 1 Celui qui n'entend résider en dehors de son lieu de domicile qu'à titre
+passager et pour une période inférieure à trois mois est libéré de l'obligation
+de s'annoncer. Il doit, sur demande, justifier de son domicile.
 
-Art. 13 Il peut être recouru contre la décision des organes communaux
-auprès du juge administratif du district, conformément aux dispositions
-du Code de procédure administrative2).
-
-Sanctions
-
-Art. 14 1 Les infractions aux dispositions de la présente loi et des
-ordonnances édictées en application de celle-ci sont punies d'amende
-jusqu'à 200 francs.
 2
 
-Est passible de la même peine celui qui fournit des indications fausses
-aux communes concernant des circonstances ou des faits jouant un rôle
-important dans la délivrance du permis d'établissement ou de séjour.
+142.11
+
+2
+
+Dans tous les cas, une personne qui séjourne dans une commune doit
+s'annoncer après trois mois de résidence consécutifs ou répartis sur une
+même année.
+Contenu de
+l'annonce
+
+Art. 8 1 Lors de l'annonce, la personne communique, de façon conforme à la
+vérité, l'ensemble des données visées à l'article 21.
+2
+
+Sur demande du préposé communal, elle est tenue de produire les pièces
+nécessaires à la vérification des données précitées.
+
+Dépôt
+
+Art. 9 1 La personne qui annonce son établissement dépose auprès du
+préposé communal un certificat individuel d'état civil pour chacune des
+personnes concernées.
+2
+
+Celle qui annonce son séjour remet une pièce officielle attestant qu'elle est
+établie dans une autre commune.
+Changement de
+situation; départ
+
+Art. 10 1 La personne établie ou en séjour doit communiquer au préposé
+communal, dans les 14 jours, tout changement relatif à une donnée visée à
+l'article 21, à moins que la communication de celui-ci ait lieu d'office.
+2
+
+La personne qui quitte la commune où elle est établie ou en séjour est tenue
+d'annoncer son départ le jour de celui-ci au plus tard et d'indiquer sa
+destination.
+Contentieux
+
+Art. 11 1 Lorsqu'une personne ne s'acquitte pas de ses obligations au sens
+des articles 6 et suivants, le conseil communal lui impartit un bref délai pour
+procéder à l'annonce de son arrivée et au dépôt des documents requis ou
+pour exercer son droit d'être entendu.
+2
+
+Après instruction du dossier, le conseil communal statue sur l'établissement
+ou le séjour de la personne.
+3
+
+La décision est notifiée à la personne. Elle est sujette à opposition et à
+recours conformément à l'article 56 de la loi sur les communes5).
+4
+
+Une fois la décision entrée en force, le préposé communal procède à
+l'inscription au registre communal des habitants.
 
 3
 
 142.11
 
+Obligation de
+l'employeur, du
+bailleur, du
+logeur et du
+gérant
+d'immeubles
+
+Art. 12 Sur demande du préposé communal, l'employeur, le bailleur, le
+logeur et le gérant d'immeubles sont tenus de communiquer gratuitement les
+renseignements relatifs aux personnes tenues de s'annoncer, si celles-ci ne
+s'acquittent pas de leurs obligations au sens des articles 6 et suivants.
+
+Emolument
+
+Art. 13 Le Parlement fixe, par voie de décret, les émoluments à prélever par
+les communes pour leurs activités liées au contrôle des habitants.
+SECTION 3 : Etablissement et séjour des personnes étrangères
+
+Service de la
+population
+
+Art. 14 Le Service de la population est l'autorité compétente pour les affaires
+touchant à la police des étrangers.
+
+Communes
+
+Art. 15 1 Les communes appuient le Service de la population dans
+l'accomplissement de ses tâches.
+2
+
+Elles procèdent aux contrôles nécessaires et informent le Service de la
+population de tout événement pertinent.
+
 3
 
-Les communes appliqueront en cette matière les dispositions du décret
-concernant le pouvoir répressif des communes.
-Décret
+Elles exercent en particulier les tâches suivantes :
 
-Art. 15 Le Parlement édicte par voie de décret les dispositions réglant la
-tenue des registres, le dépôt de papiers en cas d'établissement multiple,
-la procédure d'annonce des arrivées et des départs, ainsi que les
-émoluments3) à prélever dans le cadre des prescriptions fédérales.
+a) elles veillent à ce que les personnes étrangères déclarent leur arrivée et
+leur départ;
+b) elles veillent à ce que les décisions du Service de la population soient
+appliquées.
+4
+
+Avant que le Service de la population ne statue dans une procédure
+d'autorisation, il demande le préavis de la commune. Celui-ci ne lie pas le
+Service de la population.
+Obligation de
+communiquer
+
+Art. 16 1 Sur requête du Service de la population, l'autorité compétente en
+matière d'exécution des peines et mesures l'informe préalablement de la date
+à laquelle une personne étrangère privée de liberté sera libérée.
+2
+
+Celui qui loge une personne étrangère à titre lucratif doit spontanément la
+déclarer au préposé communal.
+
+Renvoi
+
+Art. 17 Pour le surplus, les articles 6 à 13 s'appliquent par analogie.
+
+4
+
+142.11
+
+CHAPITRE III : Plate-forme
+cantonale
+d'échange
+de
+données
+personnelles et registre cantonal des habitants
+SECTION 1 : Plate-forme cantonale d'échange de données personnelles
+Principe
+
+Art. 18 1 Une plate-forme informatique est instaurée afin de gérer les
+données utilisées par les administrations publiques.
+2
+
+Elle est composée du registre cantonal des habitants et d'autres registres
+qui en font partie, désignés par le Gouvernement par voie d'ordonnance.
+3
+
+La plate-forme permet aux administrations publiques d'avoir accès aux
+données des registres par le biais d'interfaces.
+4
+
+Elle sert en particulier à transmettre des données à la Confédération.
+
+5
+
+Le Service de l'informatique est chargé d'exploiter la plate-forme.
+
+SECTION 2 : Registre cantonal des habitants
+Principe
+
+Art. 19 1 Un registre cantonal des habitants est créé.
+2
+
+Il contient des données concernant toutes les personnes, suisses et
+étrangères, établies ou séjournant sur le territoire cantonal.
+Exhaustivité
+
+Art. 20 1 Les données du registre doivent être actuelles, exactes et
+complètes.
+2
+
+Données saisies
+
+Les autorités compétentes veillent à ce qu'elles soient à jour.
+
+Art. 21 Le registre cantonal des habitants contient :
+a) les données visées à l'article 6 LHR;
+b) les données suivantes :
+1. nom et prénom du père et de la mère, le cas échéant nom de jeune
+fille de celle-ci;
+2. nom et prénom de l'époux ou du partenaire enregistré;
+3. date du mariage ou de l'enregistrement du partenariat,
+respectivement date de la fin de ceux-ci;
+4. nom et prénom des enfants;
+5. mesures tutélaires ayant fait l'objet d'une publication officielle.
+5
+
+142.11
+
+Transmission et
+mise à jour des
+données
+a) par l'office de
+l'état civil
+
+Art. 22 Lorsqu'il procède à une inscription dans un registre de l'état civil,
+l'office de l'état civil communique au Service de la population le numéro AVS
+ainsi que tous les faits d'état civil concernant des personnes mentionnées à
+l'article 19, alinéa 2.
+
+b) par les
+communes
+
+Art. 23 Les communes transmettent gratuitement et régulièrement au Service
+de la population l'ensemble des données mentionnées à l'article 21, à
+l'exception de celles visées à l'article 22, portant sur les personnes établies ou
+séjournant sur leur territoire, par le biais de leur registre communal des
+habitants.
+
+c) par les
+services de
+l'administration
+cantonale et
+d'autres organes
+
+Art. 24 Lorsque les administrations publiques ont connaissance de la
+modification d'une donnée, elles la communiquent au Service de la
+population; celui-ci en avise la commune de la personne concernée.
+
+Accès aux
+données par
+procédure
+d'appel
+a) Données
+usuelles
+
+Art. 25 1 Les services de l'administration cantonale disposent, par procédure
+d'appel, d'un accès électronique aux données suivantes :
+a) nom officiel et autres noms enregistrés à l'état civil (art. 6, lettre e, LHR);
+b) prénoms (art. 6, lettre f, LHR);
+c) adresse et adresse postale, y compris le numéro postal d'acheminement
+et le lieu (art. 6, lettre g, LHR);
+d) date de naissance et lieu de naissance (art. 6, lettre h, LHR);
+e) lieu d'origine, si la personne est de nationalité suisse (art. 6, lettre i, LHR);
+f) sexe (art. 6, lettre j, LHR);
+g) état civil (art. 6, lettre k, LHR);
+h) nationalité (art. 6, lettre m, LHR);
+i) établissement ou séjour dans la commune (art. 6, lettre o, LHR);
+j) commune d'établissement ou commune de séjour (art. 6, lettre p, LHR);
+k) date de décès (art. 6, lettre u, LHR).
+2
+
+Le Gouvernement peut attribuer, par voie d'ordonnance, un accès aux
+données mentionnées à l'alinéa 1 en faveur de personnes ou d'organes
+publics ou privés qui accomplissent des tâches d'intérêt public ou déléguées
+par l'Etat ou les communes, pour autant qu'ils en aient besoin dans
+l'accomplissement de celles-ci.
+
+b) Données
+sensibles
+
+Art. 26 Le Service des contributions dispose d'un accès électronique aux
+données relatives à l'appartenance à une communauté religieuse reconnue
+des personnes assujetties à l'impôt (art. 6, lettre l, LHR).
+
+6
+
+142.11
+
+c) Numéro AVS
+
+Art. 27 Les services de l'administration cantonale, les personnes ou organes
+qui se sont vu attribuer un accès au sens de l'article 25, alinéa 2, ainsi que les
+communes peuvent avoir connaissance du numéro AVS et l'utiliser
+systématiquement pour l'accomplissement de leurs tâches légales.
+
+d) Accès défini
+par le
+Gouvernement
+
+Art. 28 1 Le Gouvernement peut définir, par voie d'ordonnance, dans quelle
+mesure un service de l'administration cantonale ou une personne ou un
+organe qui s'est vu attribuer un accès au sens de l'article 25, alinéa 2, dispose
+d'un accès électronique à certaines données.
+2
+
+Un tel accès ne peut être prévu qu'aux conditions cumulatives suivantes :
+
+a) la personne, le service ou l'organe a régulièrement besoin, dans le cadre
+de l'accomplissement de ses tâches, d'avoir connaissance d'une donnée
+inscrite au registre cantonal des habitants qui n'est pas mentionnée à
+l'article 25, alinéa 1;
+b) la personne et les collaborateurs du service ou de l'organe sont soumis au
+secret professionnel ou de fonction;
+c) la transmission de la donnée en cause est proportionnée par rapport au
+but recherché et repose sur un intérêt public ou privé suffisant.
+Tenue du
+registre,
+coordination et
+surveillance
+
+Art. 29 1 Le Service de la population est responsable de la tenue du registre
+cantonal des habitants.
+2
+
+Il exerce en outre les tâches suivantes :
+
+a) il coordonne et applique les mesures d'harmonisation et procède aux
+contrôles de qualité s'y rapportant;
+b) il livre les données requises à la Confédération;
+c) il exerce la surveillance sur les communes dans le cadre du contrôle de
+l'établissement et du séjour;
+d) il édicte les directives nécessaires.
+Numéro de
+logement
+
+Art. 30 1 Les communes veillent à l'attribution d'un numéro de logement
+conformément aux directives de la Confédération.
+2
+
+Les services industriels, les organes visés à l'article 25, alinéa 2, les
+bailleurs et les propriétaires ainsi que tout autre service communal ou
+cantonal tenant des registres mettent gratuitement à la disposition des
+communes les données dont celles-ci ont besoin pour déterminer et mettre à
+jour les numéros de logement.
+
+7
+
+142.11
+3
+
+Les personnes chargées de la numérotation des logements ont accès aux
+locaux communs des immeubles.
+CHAPITRE IV : Disposition pénale
+Art. 31 Sous réserve du droit fédéral, les infractions à la présente loi ou à ses
+dispositions d'application sont passibles d'une amende.
+CHAPITRE V : Dispositions finales
+Exécution
+
+Art. 32 1 Le Gouvernement règle, par voie d'ordonnance, les dispositions
+nécessaires à l'exécution de la présente loi.
+2
+
+Il peut notamment édicter des dispositions concernant :
+
+a) la procédure et les modalités de l'enregistrement des habitants;
+b) les tâches des communes;
+c) les pièces devant être remises au préposé communal;
+d) l'échange de données en cas de déménagement;
+e) les programmes informatiques devant être utilisés pour la tenue du
+registre communal des habitants;
+f) les modalités techniques du transfert des données;
+g) les modalités de la tenue et de la mise à jour du numéro de logement.
+3
+
+Les dispositions régissant la sécurité de l'information et la protection des
+données sont mises en œuvre par des mesures techniques et
+organisationnelles appropriées.
+
+Abrogation
+
+Art. 33 La loi du 9 novembre 1978 sur l'établissement et le séjour des
+citoyens suisses et le décret du 6 décembre 1978 concernant l'établissement
+et le séjour des citoyens suisses sont abrogés.
+
+Référendum
+
+Art. 34 La présente loi est soumise au référendum facultatif.
+
+8
+
+142.11
 
 Entrée en
 vigueur
 
-Art. 16 Le Gouvernement fixe la date de l'entrée en vigueur de la
-présente loi.
-Delémont, le 9 novembre 1978
+Art. 35 Le Gouvernement fixe l’entrée en vigueur6) de la présente loi.
+Delémont, le 18 février 2009
 
-AU NOM DE L'ASSEMBLEE CONSTITUANTE
-DE LA REPUBLIQUE ET CANTON DU JURA
-Le président : François Lachat
-Le secrétaire général : Joseph Boinay
+AU NOM DU PARLEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Vincent Wermeille
+Le secrétaire : Jean-Claude Montavon
 
 1)
-
 2)
 3)
-
 4)
-
 5)
+6)
 
-Loi du 22 octobre 1961 sur l'établissement et le séjour des citoyens suisses (RSB
-122.11)
-RSJU 175.1
-Décret fixant les émoluments en matière d'établissement et de séjour des citoyens
-suisses
-Nouvelle teneur selon le ch. l de l'annexe à la loi du 22 novembre 2006 portant
-application de la loi fédérale sur le partenariat enregistré entre personnes du même
-sexe (RSJU 211.2), en vigueur depuis le 1er janvier 2007
-Introduit par le ch. l de l'annexe à la loi du 22 novembre 2006 portant application de
-la loi fédérale sur le partenariat enregistré entre personnes du même sexe (RSJU
-211.2), en vigueur depuis le 1er janvier 2007
+RS 431.02
+RS 142.20
+RS 831.10
+RSJU 170.41
+RSJU 190.11
+1er septembre 2009
 
-4
+9
+
+142.11
+
+10
