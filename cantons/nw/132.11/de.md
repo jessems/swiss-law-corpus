@@ -1,15 +1,15 @@
 ---
 jurisdiction: "NW"
 number: "132.11"
-title: "Vollziehungsverordnung zum Gesetz über die Verhältniswahl des Landrates"
+title: "Vollzugsverordnung zum Gesetz über die Verhältniswahl des Landrates"
 lang: "de"
-version: "1981-11-13"
-source: "https://www.lexfind.ch/tolv/68261/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/68263/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13316"
 format: "pdf"
 ---
 
-132.11 Vollziehungsverordnung zum Gesetz über die Verhältniswahl des Landrates
+132.11 Vollzugsverordnung zum Gesetz über die Verhältniswahl des Landrates
 (Proporzverordnung)
 vom 13. November 1981 1
 Der Landrat,
@@ -35,11 +35,10 @@ Gemeinde politischen Wohnsitz haben.
 Gemeinde vorgeschlagen sind.
 
 § 3
-1
 
 Fristen
-Bei der Berechnung der Fristen wird der Tag der Zustellung nicht mitgezählt.
 
+1 Bei der Berechnung der Fristen wird der Tag der Zustellung nicht mitgezählt.
 2 Fällt der letzte Tag einer Frist auf einen Samstag oder auf einen öffentlichen Ruhetag, verlängert sich die Frist bis
 zum nächstfolgenden Werktag.
 
@@ -51,14 +50,8 @@ WAHLVORSCHLÄGE
 
 Vorschlagsrecht
 
-1
-
-Jeder Aktivbürger darf nur einen Wahlvorschlag unterzeichnen.
-
-2
-
-Zur Wiederwahl Vorgeschlagene können mit dem Zusatz «(bisher)» bezeichnet werden.
-
+1 Jeder Aktivbürger darf nur einen Wahlvorschlag unterzeichnen.
+2 Zur Wiederwahl Vorgeschlagene können mit dem Zusatz «(bisher)» bezeichnet werden.
 3 Erscheint die Unterschrift eines Aktivbürgers auf mehr als einem Wahlvorschlag, ist sie vom Gemeinderat auf allen
 diesen Wahlvorschlägen zu streichen.
 
@@ -80,79 +73,59 @@ welcher er nachträglich Mängel des Wahlvorschlages beheben, Bezeichnungen, die
 Wahlzettel
 1. allgemein
 
-1 Die Wahlzettel sind in allen Gemeinden nach einem einheitlichen Muster und in einheitlicher Farbe zu gestalten;
-das kantonale Abstimmungsbüro legt die Einzelheiten in einem entsprechenden Muster fest.
-2
+1 Die Wahlzettel sind in allen Gemeinden nach einem einheitlichen Muster und in einheitlicher Farbe zu gestalten; das
+kantonale Abstimmungsbüro legt die Einzelheiten in einem entsprechenden Muster fest.
+2 Von privater Seite dürfen keine Wahlzettel hergestellt oder verteilt werden.
 
 § 8
 
-Von privater Seite dürfen keine Wahlzettel hergestellt oder verteilt werden.
 2. Reihenfolge der Kandidaten
 
 1 Auf den vom Gemeinderat erstellten amtlichen Wahlzetteln werden die Kandidaten in der gleichen Reihenfolge
 aufgeführt, in welcher sie auf den Wahlvorschlägen aufgeführt sind.
-2
-
-Die Unterzeichner sind bei der Einreichung der Wahlvorschläge in der Gestaltung der Reihenfolge der Kandidaten
-
+2 Die Unterzeichner sind bei der Einreichung der Wahlvorschläge in der Gestaltung der Reihenfolge der Kandidaten
 frei.
+
 § 9
 
 3. Numerierung
 
-1
-
-Zum Zwecke der Auszählung sind die Wahlzettel mit einer Kontrollnummer zu versehen.
-
-2 Die Wahlzettel werden so mit Nummern versehen, dass jede an der Wahl teilnehmende Partei oder Gruppe in
-jedem Wahlkreis die gleiche Listennummer erhält.
-3 Die Listennummern werden unmittelbar nach der Bereinigung der Wahlvorschläge den Parteien oder Gruppen
-durch das kantonale Abstimmungsbüro zugelost.
+1 Zum Zwecke der Auszählung sind die Wahlzettel mit einer Kontrollnummer zu versehen.
+2 Die Wahlzettel werden so mit Nummern versehen, dass jede an der Wahl teilnehmende Partei oder Gruppe in jedem
+Wahlkreis die gleiche Listennummer erhält.
+3 Die Listennummern werden unmittelbar nach der Bereinigung der Wahlvorschläge den Parteien oder Gruppen durch
+das kantonale Abstimmungsbüro zugelost.
 
 § 10
 
 Zustellung der Wahlunterlagen
 
-1 Die vom Gemeinderat an die Aktivbürger vorzunehmende Zustellung der Wahlunterlagen darf neben einem
-vollständigen Satz der Wahlzettel, eingeschlossen einen Blankowahlzettel, der vom Regierungsrat erlassenen
-Wahlanleitung, dem Stimmkuvert und dem Stimmrechtsausweis keine weiteren Beilagen enthalten.
-2
+1 Die vom Gemeinderat an die Aktivbürgerinnen und Aktivbürger vorzunehmende Zustellung der Wahlunterlagen darf
+neben einem vollständigen Satz der Wahlzettel, eingeschlossen einen Blankowahlzettel, der vom Regierungsrat
+erlassenen Wahlanleitung, dem Stimmkuvert, dem Stimmrechtsausweis und den Wahlprospekten keine weiteren
+Beilagen enthalten. 4
+2 Alle in einer Gemeinde gültigen amtlichen Wahlzettel liegen im Wahllokal auf.
 
 III.
 § 11
 
-Alle in einer Gemeinde gültigen amtlichen Wahlzettel liegen im Wahllokal auf.
 WAHLAKT
 Ausübung des Stimmrechts
 
-1
-
-Der Wahlzettel ist im Stimmkuvert in die Urne zu legen.
-
-2
-
-Wahlzettel, die sich ausserhalb eines Kuverts in der Urne befinden, sind nichtig.
-
-3
-
-Enthält ein Kuvert mehr als einen Wahlzettel, ist die Stimme ungültig.
+1 Der Wahlzettel ist im Stimmkuvert in die Urne zu legen.
+2 Wahlzettel, die sich ausserhalb eines Kuverts in der Urne befinden, sind nichtig.
+3 Enthält ein Kuvert mehr als einen Wahlzettel, ist die Stimme ungültig.
 
 § 12
-1
 
 Veränderte Wahlzettel
 1. Änderung der Listenbezeichnung
-Die Listenbezeichnung kann handschriftlich ersatzlos gestrichen werden.
 
+1 Die Listenbezeichnung kann handschriftlich ersatzlos gestrichen werden.
 2 Eine handschriftlich gestrichene Listenbezeichnung kann durch die Listenbezeichnung eines andern amtlichen
 Wahlzettels ersetzt werden.
-3
-
-Es können auch Wahlzettel ohne Listenbezeichnung in die Urne gelegt werden.
-
-4
-
-Für die Zuteilung der Listenstimmen ist die Kontrollnummer in keinem Fall massgebend.
+3 Es können auch Wahlzettel ohne Listenbezeichnung in die Urne gelegt werden.
+4 Für die Zuteilung der Listenstimmen ist die Kontrollnummer in keinem Fall massgebend.
 
 § 13
 
@@ -175,20 +148,19 @@ auszugehen ist, dass der Stimmende diesen Namen kumulieren wollte.
 Streichungen
 a) allgemein
 
-1 Wählbar ist nur ein Kandidat, dessen Name auf einem der amtlichen Wahlzettel des betreffenden Wahlkreises
-steht; andere Namen sind vom Abstimmungsbüro zu streichen.
+1 Wählbar ist nur ein Kandidat, dessen Name auf einem der amtlichen Wahlzettel des betreffenden Wahlkreises steht;
+andere Namen sind vom Abstimmungsbüro zu streichen.
 2 Ein Name darf auf einem Wahlzettel höchstens zweimal aufgeführt sein; eine weitere Kumulierung ist ungültig und
 vom Abstimmungsbüro zu streichen.
-3
+3 Unleserliche oder ungenügende Kandidatenbezeichnungen sind vom Abstimmungsbüro zu streichen.
 
 § 15
 
-Unleserliche oder ungenügende Kandidatenbezeichnungen sind vom Abstimmungsbüro zu streichen.
 b) Reihenfolge der Streichungen
 
 Enthält ein Wahlzettel nach Vornahme der Streichungen gemäss den Paragraphen 13 und 14 immer noch mehr
-Kandidaten als im betreffenden Wahlkreis Mandate zur Vergebung gelangen, sind die überzähligen Kandidaten in
 
+Kandidaten als im betreffenden Wahlkreis Mandate zur Vergebung gelangen, sind die überzähligen Kandidaten in
 folgender Reihenfolge zu streichen:
 1.
 
@@ -218,31 +190,26 @@ ERMITTLUNG DES WAHLERGEBNISSES
 
 § 16
 
-Formulare für die Auszählung
+Elektronische Erfassung 4
 
-1 In allen Wahlkreisen müssen durch die kommunalen Abstimmungsbüros die gleichen Formulare für die Auszählung
-verwendet werden.
-2
-
+Alle Wahlkreise erfassen die Wahlergebnisse elektronisch.
 § 17
 
-Die Gestaltung und die Einzelheiten dieser Formulare werden durch das kantonale Abstimmungsbüro festgelegt.
 Feststellung der Wahlergebnisse
 
-1 Die kommunalen Abstimmungsbüros stellen nach Massgabe der Gesetzgebung die Ergebnisse der Wahl
-zusammen.
+1 Die kommunalen Abstimmungsbüros stellen nach Massgabe der Gesetzgebung die Ergebnisse der Wahl zusammen.
 2 Das kantonale Abstimmungsbüro erlässt Weisungen für eine einheitliche Auszählung der Stimmen und eine
 einheitliche Zusammenstellung der Wahlergebnisse durch die kommunalen Abstimmungsbüros.
 
 § 18
 
-Meldung der Wahlergebnisse
+Meldung der Wahlergebnisse 4
 
-1 Die kommunalen Abstimmungsbüros melden die Wahlergebnisse telephonisch dem kantonalen Abstimmungsbüro
-bis spätestens 11.00 Uhr des auf den Wahltag folgenden Montags.
-2 Der Gemeinderat hat ein Exemplar des Protokolls über die Landratswahlen unverzüglich dem Regierungsrat
-einzusenden; ein Exemplar ist im Gemeindearchiv aufzubewahren.
-3 Die Wahlunterlagen sind durch die Gemeinden aufzubewahren, bis die Validierung aller Wahlen durch den Landrat
+1 Die kommunalen Abstimmungsbüros melden die Wahlergebnisse dem kantonalen Abstimmungsbüro, sobald sie die
+Wahlen vollständig erfasst haben.
+2 Der Gemeinderat hat ein Exemplar des Protokolls über die Landratswahlen unverzüglich dem kantonalen
+Abstimmungsbüro einzusenden; ein Exemplar ist im Gemeindearchiv aufzubewahren.
+3 Die Wahlunterlagen sind durch die Gemeinden aufzubewahren, bis die Erwahrung aller Wahlen durch den Landrat
 erfolgt ist.
 
 § 19
@@ -255,11 +222,10 @@ Nachprüfung des Wahlmaterials durch eine kantonale oder kommunale Instanz anord
 Wahlergebnisses oder die Aufhebung des Wahlganges.
 
 § 20
-1
 
 Abstimmungsbeschwerde, Berichtigung, Aufhebung
-Als unrichtig festgestellte Wahlergebnisse sind im Beschwerdeentscheid richtigzustellen.
 
+1 Als unrichtig festgestellte Wahlergebnisse sind im Beschwerdeentscheid richtigzustellen.
 2 Der Wahlgang ist durch den Beschwerdeentscheid ganz oder teilweise aufzuheben, wenn Verfahrensmängel
 festgestellt sind, und sich die Möglichkeit, dass sie das Abstimmungsergebnis entscheidend verändert haben, nicht
 ausschliessen lässt, sofern sich ihre Auswirkungen nicht durch den Beschwerdeentscheid beseitigen lassen.
@@ -267,28 +233,34 @@ ausschliessen lässt, sofern sich ihre Auswirkungen nicht durch den Beschwerdeen
 Wahl.
 
 § 21
-
-Subsidiäres Recht
-
-Soweit diese Verordnung nichts anderes bestimmt, finden die Vorschriften der Einführungsverordnung zum
-Bundesgesetz über die politischen Rechte 3 sinngemäss Anwendung.
 V.
 § 22
 
+... 4
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-Änderung der Einführungsverordnung zum Bundes
-gesetz über die politischen Rechte
+Änderung der Einführungsverordnung zum Bundesgesetz über die politischen Rechte
 
-§ 6 der Einführungsverordnung vom 12. Oktober 1979 zum Bundesgesetz über die politischen Rechte lautet neu:
-...
+§ 6 der Einführungsverordnung vom 12. Oktober 1979 zum Bundesgesetz über die politischen Rechte lautet neu: ...
 § 23
 
 Rechtskraft
 
+1 Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
+2 Sie tritt gemäss Art. 46 des Organisationsgesetzes 3 in Kraft und ist in die Gesetzessammlung aufzunehmen.
+
+Endnoten
 1
 
-Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
+A 1981, 1208; 1982, 58
 
 2
 
-Sie tritt gemäss Art. 46 des Organisationsgesetzes 4 in Kraft und ist in die Gesetzessammlung aufzunehmen.
+NG 132.1
+
+3
+
+NG 151.1 (aufgehoben)
+
+4
+
+Fassung gemäss Landratsbeschluss vom 27. Mai 2009, A 2009, 919, 1524; in Kraft seit 1. September 2009
