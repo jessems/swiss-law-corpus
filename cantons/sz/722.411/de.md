@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "722.411"
 title: "Verordnung über den Schutz wildwachsender Pflanzen"
 lang: "de"
-version: "1979-08-20"
-source: "https://www.lexfind.ch/tolv/84615/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/84616/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17145"
 format: "pdf-layout"
 ---
@@ -25,10 +25,11 @@ beschliesst:
 
 | Flacher Bärlapp | Lycopodium complanatum |
 |---|---|
-| Edelweiss | Leontopodium alpinum |
-| Siebenstern | Trientalis europaea |
-| Zwergbirke | Betula nana |
+
+Edelweiss Leontopodium alpinum Siebenstern Trientalis europaea Zwergbirke Betula nana
+
 | alle Seerosen-Arten | Nymphaeaceae-Arten |
+|---|---|
 
 <sup>2</sup> In Riedgebieten dürfen Föhren und Birken nicht zu Verkaufszwecken ausgegraben werden.
 
@@ -36,27 +37,24 @@ beschliesst:
 
 Von den wildwachsenden Pflanzen folgender Arten dürfen nicht mehr als fünf Exemplare gepflückt werden:
 
-| Alpen-Aster | Aster alpinus |
-|---|---|
-| Alpen-Anemone | Pulsatilla alpina |
-| Alpen-Veilchen | Cyclamen purpurascens |
-| Aronstab | Arum maculatum |
-| Aurikel | Primula auricula |
+Alpen-Aster Aster alpinus Alpen-Anemone Pulsatilla alpina Alpen-Veilchen Cyclamen purpurascens Aronstab Arum maculatum Aurikel Primula auricula
+
 | alle Enzian-Arten, | Gentiana-Arten |
-
-ausgenommen Frühlingsenzian (Gentiana verna), Schwalbenwurzenzian (Gentiana asclepiadea) und Feldenzian (Gentiana campestris)
-
-| Maiglöckchen | Convallaria majalis |
 |---|---|
+
+ausgenommen Frühlingsenzian (Gentiana verna), Schwalbenwurzenzian (Gentiana asclepiadea) und Feldenzian (Gentiana campestris) Maiglöckchen Convallaria majalis
+
 | alle Rohrkolben-Arten | Typhaceae-Arten |
+|---|---|
 | alle Seidelbast-Arten | Daphne-Arten |
 | alle Steinbrech-Arten | Saxifraga-Arten |
-| Steinnelke | Dianthus silvester |
-| Stechpalme | Ilex aquifolium |
-| Kätzchenblüten der Weiden, Erlen, Birken, Espen und Hasel alle Knabenkräuter und | Orchidaceae-Arten |
-| Schwertlilien-Arten, | Iridaceae-Arten |
 
-die nicht bundesrechtlich geschützt sind.
+Steinnelke Dianthus silvester Stechpalme Ilex aquifolium Kätzchenblüten der Weiden, Erlen, Birken, Espen und Hasel
+
+| alle Knabenkräuter und | Orchidaceae-Arten |
+|---|---|
+
+Schwertlilien-Arten, Iridaceae-Arten die nicht bundesrechtlich geschützt sind.
 
 ###### § 3
 
@@ -74,9 +72,9 @@ Geschützte Pflanzen dürfen nicht ausgegraben, ausgerissen, versandt, verkauft 
 
 <sup>3</sup> Der Regierungsrat unterstützt Bestrebungen der Naturschutzvereine, seltene schützenswerte Pflanzen an ihren Standorten zu mehren und entblösste Gebiete wieder zu bepflanzen.
 
-###### § 6
+###### § 6[^5]
 
-Polizeiorgane, Wildhüter, Forstbeamte und vom zuständigen Departement ernannte freiwillige Pflanzenschutzaufseher überwachen die Einhaltung der Verordnung und zeigen Übertretungen dem zuständigen Untersuchungsrichter an.
+Polizeiorgane, Wildhüter, Forstbeamte und vom zuständigen Departement ernannte freiwillige Pflanzenschutzaufseher überwachen die Einhaltung der Verordnung und zeigen Übertretungen dem zuständigen Untersuchungsrichter an, sofern nicht das Ordnungsbussenverfahren zur Anwendung gelangt.
 
 ###### § 7
 
@@ -92,16 +90,18 @@ Die landwirtschaftliche und forstwirtschaftliche Nutzung wird durch diese Verord
 
 ###### § 9
 
-Die Verordnung betreffend Pflanzenschutz vom 30. November 1916[^5] wird aufgehoben.
+Die Verordnung betreffend Pflanzenschutz vom 30. November 1916[^6] wird aufgehoben.
 
 ###### § 10
 
 <sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
 
-<sup>2</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
+<sup>2</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.[^7]
 
-[^1]: GS 15-107 mit Abänderungen vom 30. August 1971 (GS 16-73) und vom 20. August 1979 (GS 16-73).
+[^1]: GS 15-107 mit Abänderungen vom 30. August 1971 (GS 16-73), vom 20. August 1979 (GS 17-159) und vom 18. Februar 2009 (KOBV, GS 22-60d).
 [^2]: Ingress in der Fassung vom 20. August 1979; EG zum ZGB (Abl 1978 979).
 [^3]: Fassung vom 30. August 1971.
 [^4]: Fassung vom 30. August 1971.
-[^5]: GS 9-119.
+[^5]: Fassung vom 18. Februar 2009.
+[^6]: GS 9-119.
+[^7]: Änderung vom 18. Februar 2009 ist am 1. September 2009 (Abl 2009 1986) in Kraft getreten.
