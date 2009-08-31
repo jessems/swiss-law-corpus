@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/487"
 title: "Ordonnance du 27 août 2001 sur le personnel du Tribunal fédéral (OPersTF)"
 short: "OPersTF"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-487-20090101-fr-pdf-a.pdf"
+version: "2009-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/487/20090901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-487-20090901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le personnel du Tribunal fédéral
 172.220.114
 
 (OPersTF)
-du 27 août 2001 (Etat le 1er janvier 2009)
+du 27 août 2001 (Etat le 1er septembre 2009)
 
 Le Tribunal fédéral suisse,
 vu l’art. 37, al. 2, de la loi du 24 mars 2000 sur le personnel de la Confédération
@@ -208,14 +208,12 @@ Personnel fédéral
 Echelons d’appréciation
 (art. 4, al. 3, LPers)
 
-Les prestations du personnel sont évaluées selon les cinq échelons suivants:
-A++:
+Les prestations du personnel sont évaluées selon les quatre échelons suivants:
 A+:
 A:
 B:
 C:
 
-excellentes:
 très bonnes:
 bonnes:
 suffisantes:
@@ -223,7 +221,6 @@ insuffisantes:
 
 Section 4
 
-dépassent très largement les exigences;
 dépassent clairement les exigences;
 satisfont entièrement aux exigences;
 satisfont aux exigences;
@@ -279,8 +276,8 @@ suisses.
 
 4
 
-Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5627).
+Nouvelle teneur selon le ch. I de l’O du TF du 3 août 2009, en vigueur depuis le
+1er sept. 2009 (RO 2009 3961).
 
 Personnel du Tribunal fédéral
 
@@ -542,71 +539,56 @@ Evolution du salaire
 salaire fondée sur la prestation et l’expérience.
 2 Jusqu’au maximum de la classe de salaire 26, le salaire est augmenté chaque année
 
-comme il suit:
+comme suit:
 a.
 
-d’un demi pour cent en cas de prestations suffisantes;
+1 % en cas de prestations suffisantes;
 
 b.
 
-de trois pour cent en cas de bonnes prestations;
+3,5 % en cas de bonnes prestations;
 
 c.
 
-de quatre pour cent en cas de très bonnes prestations;
-
-d.
-
-de six pour cent en cas d’excellentes prestations.
+5 % en cas de très bonnes prestations.
 
 3 Au-dessus du maximum de la classe de salaire 26, le salaire est augmenté chaque
 
-année jusqu’au maximum de la classe de salaire 29 comme il suit:
+année jusqu’au maximum de la classe de salaire 29 comme suit:
 a.
 
-deux et demi pour cent en cas de bonnes prestations;
+2,5 % en cas de bonnes prestations;
 
 b.
 
-trois pour cent en cas de très bonnes prestations;
-
-c.
-
-quatre pour cent en cas d’excellentes prestations.
+3,5 % en cas de très bonnes prestations.
 
 4 Au-dessus du maximum de la classe de salaire 29, le salaire est augmenté chaque
 
-année jusqu’au maximum de la classe de salaire 31 comme il suit:
+année jusqu’au maximum de la classe de salaire 31 comme suit:
 a.
 
-un et demi pour cent en cas de bonnes prestations;
+1,5 % en cas de bonnes prestations;
 
 b.
 
-deux pour cent en cas de très bonnes prestations;
-
-c.
-
-trois pour cent en cas d’excellentes prestations.
+2,5 % en cas de très bonnes prestations.
 
 5 Au-dessus du maximum de la classe de salaire 31, le salaire est augmenté chaque
 
-année comme il suit:
+année comme suit:
 a.
 
-un pour cent en cas de bonnes prestations;
+1 % en cas de bonnes prestations;
 
 b.
 
-deux pour cent en cas de très bonnes prestations;
-
-c.
-
-trois pour cent en cas d’excellentes prestations.
+2 % en cas de très bonnes prestations.
 
 6 Si les crédits accordés à l’employeur ne suffisent pas, les augmentations prévues
 
 sont réduites en conséquence.
+
 13
 14
 
@@ -614,8 +596,8 @@ sont réduites en conséquence.
 
 Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 5957).
-Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5627).
+Nouvelle teneur selon le ch. I de l’O du TF du 3 août 2009, en vigueur depuis le
+1er sept. 2009 (RO 2009 3961).
 
 Personnel du Tribunal fédéral
 
@@ -733,25 +715,23 @@ prévu par le contrat de travail et le maximum de la classe de la fonction supé
 3 Les bases de calcul du Département fédéral des finances sont appliquées par ana-
 
 logie.
-Art. 33
+Art. 3321
 
-Prime de prestations
+Prime de performance sous forme de prime de prestations
 (art. 15 LPers)
 
-1 Une prime unique, correspondant au plus à 6 % du maximum de la classe de
+1 Une prime de performance sous forme de prime de prestations unique, correspon-
 
-salaire, peut être versée pour des prestations particulières.
+dant au plus à 6 % du maximum de la classe de salaire, peut être versée pour des
+prestations particulières.
 2 De modestes primes en nature peuvent être accordées pour récompenser sponta-
 
-nément des prestations particulières.21
-3 La prime de prestations peut également être attribuée à un groupe d’employés.22
-4 Les principes du Département fédéral des finances sont appliqués par analogie.23
+nément des prestations particulières.
+3 La prime peut également être attribuée à un groupe d’employés.
 
 19
 20
 21
-22
-23
 
 10
 
@@ -759,27 +739,23 @@ Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis
 1er janv. 2007 (RO 2006 5627).
 Introduit par le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5627).
-Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5627).
-Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5627).
-Introduit par le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5627).
+Nouvelle teneur selon le ch. I de l’O du TF du 3 août 2009, en vigueur depuis le
+1er sept. 2009 (RO 2009 3961).
 
 Personnel du Tribunal fédéral
 
-Art. 34
+Art. 3422
 
 172.220.114
 
-Prime de reconnaissance
+Prime de performance sous forme de prime de reconnaissance
 (art. 15 LPers)
 
-1 Lorsque le salaire a progressé jusqu’au maximum de la classe, une prime de recon-
+1 Lorsque le salaire a progressé jusqu’au maximum de la classe, une prime de per-
 
-naissance peut être versée, si les prestations correspondent à l’échelon A+ ou à
-A++.24
-2 La prime de reconnaissance s’élève au plus à 6 % du maximum de la classe.
+formance sous forme de prime de reconnaissance peut être versée, si les prestations
+correspondent à l’échelon A+.
+2 La prime de reconnaissance s’élève au plus à 5 % du maximum de la classe.
 3 L’employé n’a aucun droit à la prime de reconnaissance. Chaque année, celle-ci
 
 fait l’objet d’une nouvelle décision.
@@ -792,29 +768,29 @@ Allocation liée au marché de l’emploi
 (art. 15 LPers)
 
 Afin de recruter ou retenir une personne tout particulièrement qualifiée, une allocation correspondant à 20 % au plus du maximum de la classe de salaire peut être versée.
-Art. 3625
+Art. 3623
 
 Droit à l’allocation familiale
 (art. 31, al. 1 et 2, LPers)
 
 L’allocation familiale est versée jusqu’à l’âge de 18 ans révolus. Pour l’enfant en
 formation et l’enfant en incapacité de gain (art. 7 de la LF du 6 oct. 2000 sur la
-partie générale du droit des assurances sociales26), elle est versée au maximum
+partie générale du droit des assurances sociales24), elle est versée au maximum
 jusqu’à l’âge de 25 ans révolus.
-Art. 36a27
+Art. 36a25
 
 Prestations complémentaires à l’allocation familiale
 
 Le Tribunal fédéral verse des prestations complémentaires à l’allocation familiale du
 même montant que celles versées dans l’administration générale de la Confédération.
 
+22
+23
 24
 25
-26
-27
 
-Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5627).
+Nouvelle teneur selon le ch. I de l’O du TF du 3 août 2009, en vigueur depuis le
+1er sept. 2009 (RO 2009 3961).
 Nouvelle teneur selon le ch. I de l’O du TF du 20 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 5957).
 RS 830.1
@@ -824,7 +800,7 @@ Introduit par le ch. I de l’O du TF du 20 nov. 2008, en vigueur depuis le 1er 
 11
 
 172.220.114
-Art. 36b28
+Art. 36b26
 
 Personnel fédéral
 
@@ -881,7 +857,7 @@ heures en plus ou en moins par supplément ou réduction des vacances ou du sala
 Les greffiers peuvent bénéficier des combinaisons comportant des jours de vacances
 supplémentaires avec réduction du salaire.
 
-28
+26
 
 12
 
@@ -896,7 +872,7 @@ Personnel du Tribunal fédéral
 
 fournir des heures de travail supplémentaires non compensées par des jours de
 congé, peuvent recevoir la même indemnité que le personnel de l’administration
-générale de la Confédération.29
+générale de la Confédération.27
 Art. 39
 
 Heures d’appoint et heures supplémentaires
@@ -940,7 +916,7 @@ Jours de repos
 
 1 Lorsque une année civile comprend:
 
-29
+27
 
 a.
 
@@ -965,17 +941,17 @@ Personnel fédéral
 
 dredi-Saint, le lundi de Pâques, l’Ascension, le lundi de Pentecôte, le 1er août, le
 lundi du Jeûne fédéral, Noël et le 26 décembre. Le personnel a également congé les
-après-midi du 24 et du 31 décembre.30
+après-midi du 24 et du 31 décembre.28
 3 A Lucerne, sont considérés comme jours fériés Nouvel-an, le 2 janvier, le Vendre-
 
 di-Saint, le lundi de Pâques, l’Ascension, le lundi de Pentecôte, la Fête-Dieu, le
 1er août, l’Assomption, le 2 octobre, la Toussaint, l’Immaculée conception, Noël et
 le 26 décembre. Le personnel a également congé une demi-journée ouvrable le
 «Schmutziger Donnerstag» et le «Güdismontag» ainsi que les après-midi du 24 et du
-31 décembre.31
+31 décembre.29
 4 Pour les employés du Tribunal fédéral travaillant à d’autres endroits, les prescrip-
 
-tions fédérales valables dans ces lieux sont applicables.32
+tions fédérales valables dans ces lieux sont applicables.30
 Art. 41
 
 Vacances
@@ -1016,15 +992,14 @@ Congés
 particulières, il doit demander un congé payé, partiellement payé ou non payé.
 2 Lors de l’examen de la demande, le motif invoqué et la situation du marché de
 
-l’emploi sont prises en considération de façon appropriée. On peut aussi tenir
-compte de la prestation et du comportement.
+l’emploi sont prises en considération de façon appropriée. On peut aussi tenir compte de la prestation et du comportement.
 3 Pour le surplus, les directives du Département fédéral des finances sont applicables
 
 par analogie.
 
+28
+29
 30
-31
-32
 
 14
 
@@ -1086,7 +1061,7 @@ e.
 
 les frais de représentation.
 
-Art. 46
+Art. 4631
 
 Prime de fidélité
 (art. 32, let. b, LPers)
@@ -1094,25 +1069,26 @@ Prime de fidélité
 1 Après accomplissement de la cinquième année de travail, pour la première fois
 
 après la dixième année pour les greffiers, et ensuite après chaque nouvelle cinquième année de travail, une prime de fidélité peut être versée.
-2 La prime de fidélité consiste en:
+2 La prime de fidélité s’élève à:
 
 a.
 
-deux semaines de congé payé après les cinquième, dixième et quinzième
+la moitié du salaire mensuel après les cinquième, dixième et quinzième
 années;
 
 b.
 
-un mois de congé payé après la vingtième année et après chaque cinquième
+un salaire mensuel après la vingtième année et après chaque cinquième
 année suivante.
 
-3 A concurrence de la moitié, la prime de fidélité peut être versée en argent. En rai-
+3 La prime de fidélité consiste en principe en une somme d’argent. En accord avec le
 
-son de motifs particuliers, le versement peut exceptionnellement intervenir pour plus
-de la moitié.
-4 L’employeur peut refuser tout ou partie de la prime de fidélité à l’employé dont la
+supérieur hiérarchique, elle peut à titre exceptionnel être prise sous la forme d’un
+congé payé.
+31
 
-prestation ou le comportement ne donnent que partiellement satisfaction.
+Nouvelle teneur selon le ch. I de l’O du TF du 3 août 2009, en vigueur depuis le
+1er sept. 2009 (RO 2009 3961).
 
 15
 
@@ -1120,9 +1096,14 @@ prestation ou le comportement ne donnent que partiellement satisfaction.
 
 Personnel fédéral
 
-5 Pour la constatation du nombre d’années accomplies, les rapports de travail au ser-
+4 L’employeur peut refuser tout ou partie de la prime de fidélité à l’employé dont la
 
-vice d’unités administratives de la Confédération sont pris en considération indépendamment du taux d’activité. L’apprentissage selon la loi fédérale sur la formation professionnelle n’est pas pris en considération.
+prestation ou le comportement ne donnent que partiellement satisfaction.
+5 Pour la constatation du nombre d’années accomplies, les rapports de travail au
+
+service d’unités administratives de la Confédération sont pris en considération
+indépendamment du taux d’activité. L’apprentissage selon la loi fédérale du
+13 décembre 2002 sur la formation professionnelle32 n’est pas pris en considération.
 Art. 47
 
 Propositions d’améliorations
@@ -1183,7 +1164,18 @@ la Confédération est intéressée à la conduite du procès.
 
 des motifs importants, des remboursements peuvent exceptionnellement intervenir
 avant le jugement définitif.
+
+32
+
+16
+
+RS 412.10
+
+Personnel du Tribunal fédéral
+
 Art. 50
+
+172.220.114
 
 Versement d’indemnités
 (art. 19 LPers)
@@ -1191,12 +1183,6 @@ Versement d’indemnités
 1 Lorsque l’employeur résilie les rapports de travail sans que l’employé n’ait com-
 
 mis de faute, une indemnité est versée, sous réserve de l’al. 4:
-16
-
-Personnel du Tribunal fédéral
-
-172.220.114
-
 a.
 
 à l’employé qui accomplit une activité hautement spécialisée, pour laquelle
@@ -2020,7 +2006,7 @@ général de sexe différent. La Délégation du personnel désigne deux membres
 l’un au moins en son sein et au moins un greffier. Le chef du personnel préside.
 3 La procédure est réglée par les dispositions de l’ordonnance du 10 décembre 2004
 
-sur la commission de conciliation55 prévue par la loi sur l’égalité, applicables par
+concernant la commission de conciliation selon la loi sur l’égalité55, applicables par
 analogie.
 
 Section 16
@@ -2269,7 +2255,7 @@ Art. 3, ch. 1, 2e tiret
 Art. 10
 …
 Art. 19, al. 1, ch. 5 et 7
-...
+…
 5.
 
 abrogé
@@ -2290,8 +2276,6 @@ Art. 33
 …
 Art. 34
 …
-Art. 35
-…
 
 65
 
@@ -2304,8 +2288,10 @@ Art. 35
 
 Personnel fédéral
 
-2. Directives du 24 août 1994 concernant la chronique de l’activité judiciaire
-du Tribunal fédéral66
+Art. 35
+…
+2. Directives du 24 août 1994 concernant la chronique de l’activité judiciaire du
+Tribunal fédéral66
 Art. 19
 …
 Art. 89
