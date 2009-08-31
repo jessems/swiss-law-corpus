@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "211.61.1"
 title: "RÈGLEMENT fixant le tarif des émoluments du registre foncier"
 lang: "fr"
-version: "2001-08-13"
-source: "https://www.lexfind.ch/tolv/132938/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/132951/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23683"
 format: "pdf"
 ---
 
-Adopté le 17.12.1993, entrée en vigueur le 01.01.1994 - Etat au 01.04.2004 (en vigueur)
+Adopté le 17.12.1993, entrée en vigueur le 01.01.1994 - Etat au 01.09.2009 (en vigueur)
 
 RÈGLEMENT
 fixant le tarif des émoluments du registre foncier
@@ -21,10 +21,7 @@ du 17 décembre 1993
 
 LE CONSEIL D'ETAT DU CANTON DE VAUD
 
-vu l'article 37 de la loi du 23 mai 1972 sur le registre foncier
-
-A
-
+vu l'article 37 de la loi du 23 mai 1972 sur le registre foncier A
 vu le préavis du Département des finances
 arrête
 
@@ -34,11 +31,15 @@ Dispositions générales
 
 Art. 1
 1
-2
-3
 
 Les émoluments à payer à l'Etat pour les opérations au registre foncier sont perçus par le conservateur de ce registre.
+
+2
+
 Les émoluments sont dus par le requérant; ils ne comprennent pas les débours.
+
+3
+
 Le conservateur ne délivre aucun acte, extrait ou copie sans paiement simultané des émoluments et débours.
 
 4
@@ -58,21 +59,15 @@ des immeubles ayant la plus forte estimation fiscale.
 Le certificat d'héritier, la déclaration écrite ou les avis obligatoires font, en revanche, l'objet d'un émolument distinct par
 district.
 
-211.61.1
 Chapitre II
-Art. 2
-1
-
-R. émoluments du registre foncier
 
 Emoluments
-Propriété
 
+Art. 2
+Propriété 1
 1
-
 Il est perçu:
 Fr.
-
 a. pour toute inscription relative à la propriété (y compris
 succession): 1,5°/oo du prix ou de la valeur fixé dans l'acte, à
 ce défaut, du montant de l'estimation fiscale; la valeur du
@@ -102,24 +97,17 @@ superficie, l'émolument de l'article 2, lettre a est ajouté
 selon la valeur du bâtiment;
 2. de concession ou de source ou autre...
 
-20.50'000.20.-
-
-20.20.200.100.20.-
+20.50'000.20.20.20.200.100.20.-
 
 100.-
 
 211.61.1
 
-Registre foncier, mensuration cadastrale
+R. émoluments du registre foncier
 
 Art. 3
-
-Gages immobiliers
-
-1, 2
-
+Gages immobiliers 1, 2
 1
-
 Il est perçu:
 a. pour l'inscription ou l'augmentation d'un gage immobilier y compris
 hypothèques légales: 1,5°/oo du montant de la créance ou de son
@@ -147,99 +135,76 @@ e. pour la novation de titres de gages, par titre ancien et nouveau;
 100.h. pour toute inscription au registre des créanciers, par gage,
 20.radiation comprise.
 Art. 4
-
 Servitudes
-
 1
-
 Il est perçu:
 a. pour l'inscription d'une servitude ou d'une charge foncière,
 radiation totale comprise;
 b. pour toute modification ou réinscription.
 Art. 5
-
-100.50.-
-
 Annotations et mentions
-
 1
-
 Il est perçu:
 a. pour toute annotation ou mention, radiation totale comprise;
 b. pour une modification.
-Art. 6
 
-Consultation et diffusion
+100.50.-
 
 50.50.-
 
-2
-
+Art. 6
+Consultation et diffusion 2, 3
 1
+Il est perçu :
+a.
 
-Il est perçu:
-a. pour toute consultation du registre foncier nécessitant le
-concours d'un employé :
-- par ¼ d'heure
-- minimum
-b. pour tout droit à la consultation ou diffusion informatique de
-données du registre foncier :
-- minimum par an
-- maximum
+pour toute consultation du registre foncier nécessitant le concours d'un employé :
+– par 1/4 d'heure : Fr. 15.– minimum : Fr. 5.b. pour tout droit à la consultation ou diffusion informatique de données du registre foncier, en fonction du
+volume d'interrogations :
+– minimum par an : Fr. 500.- ;
+c. pour tout droit à la consultation ou diffusion informatique de données du registre foncier aux communes :
+– minimum par an : Fr. 200.- ;
+– maximum par an : Fr. 7'500.-.
 2
-
-15. 5. -
-
-200. 10'000. -
-
-Le prix des extraits, consultations, diffusions et reproductions est fixé par le Département des finances.
-
-211.61.1
+Le prix des extraits, consultations, diffusions et reproductions est fixé par le département en charge du registre foncier.
 Art. 7
-
-R. émoluments du registre foncier
-
-Opérations diverses
-
-2
-
+Opérations diverses 2, 3
 1
-
 Il est perçu :
 a. pour la rédaction et l'envoi d'un avis ;
 b. pour une relation d'inscription en sus de la première ;
 c. pour la rédaction d'une réquisition par le registre foncier selon la
 nature de l'affaire ;
 d. pour l'examen d'un projet d'acte selon la nature de l'affaire ;
-e. pour la rédaction et la publication dans la Feuille d'avis officielle ;
+e. pour la rédaction et la publication d'acquisitions de propriété ;
 f. pour les formalités et l'avis de rejet de réquisition ;
 g. pour la gestion des utilisateurs Internet (p.e. mutation)
+
+20.20.20.à 200.20.à 200.100,50.50.-
+
+Registre foncier, mensuration cadastrale
+
+211.61.1
+
 Art. 8
+Exonérations 2
 1
-
-2
-
-Exonérations
-
-2
-
 Aucun émolument n'est perçu:
- lorsque les frais de l'opération sont à la charge de l'Etat de Vaud;
- lorsque l'opération est déterminée par des améliorations du sol ou par des échanges de terrains faits en vue
-A
-d'arrondir une exploitation agricole (art. 954, al. 2, CC );
- pour l'indication des nouvelles désignations des immeubles agricoles après un remaniement parcellaire à but
+a. lorsque les frais de l'opération sont à la charge de l'Etat de Vaud;
+b. lorsque l'opération est déterminée par des améliorations du sol ou par des échanges de terrains faits en vue
+d'arrondir une exploitation agricole (art. 954, al. 2, CC A);
+c. pour l'indication des nouvelles désignations des immeubles agricoles après un remaniement parcellaire à but
 agricole;
- pour la mention des restrictions de la propriété foncière résultant du droit public fédéral ou cantonal;
- pour l'inscription ou la modification d'un bâtiment;
- pour la communication d'une estimation fiscale à un contribuable qui remplit une déclaration d'impôt.
+d. pour la mention des restrictions de la propriété foncière résultant du droit public fédéral ou cantonal;
+e. pour l'inscription ou la modification d'un bâtiment;
+f. pour la communication d'une estimation fiscale à un contribuable qui remplit une déclaration d'impôt.
+2
+
 Les demandes d'exonération doivent figurer dans la réquisition.
 
 Chapitre III
 Art. 9
 1
-
-20.20.20.à 200.20.à 200.100,50.50.-
 
 Dispositions finales
 
@@ -267,7 +232,7 @@ Tableau des modifications ( RE-RF )
 211.61.1
 
 en vigueur
-Etat au 01.04.2004
+Etat au 01.09.2009
 
 Règlement fixant le tarif des émoluments du registre foncier (RE-RF)
 
@@ -329,10 +294,15 @@ Art.
 
 Alinéa(s)
 1f
+
+En vigueur le
+
 1g
 1f
 
-En vigueur le
+211.61.1-03
+
+modif. en
 
 Etat
 Modification
@@ -340,27 +310,50 @@ Modification
 Introduction
 Introduction
 
+(RA/FAO 01.09.2009)
+
 historique
 historique
 historique
 historique
 
-211.61.1
+ev le 01.09.2009
+
+(RA/FAO 01.09.2009)
+
+bloc le 19.08.2009
+Art.
+6
+7
+
+Alinéa(s)
+1e
+
+En vigueur le
+
+Etat
+Modification
+Modification
+
+historique
+historique
 
 Tableau des commentaires (RE-RF)
 
-en vigueur
-
+211.61.1
 lien vers acte en vigueur
 
 Règlement fixant le tarif des émoluments du registre foncier (RE-RF)
 du 17.12.1993
 Préambule
-Comm. A : Loi du 23.05.1972 sur le registre foncier, le cadastre et le système d'information sur le territoire
-( RSV 211.61)
+Comm. A :
 
 Art. 8
 
 lien vers article
 
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
+Comm. A :
+
+Code civil suisse du 10.12.1907 (RS 210)
+
+en vigueur
