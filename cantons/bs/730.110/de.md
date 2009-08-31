@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.110"
 title: "Bau- und Planungsverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/17086/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/17088/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3935"
 format: "pdf"
 ---
@@ -108,7 +108,7 @@ IV. Kennzeichnung der Gebäude (§ 76 BPG) . . . . . . . . . . . . . . . . . . .
 11
 
 1
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.110
 
@@ -329,7 +329,7 @@ B. Verfahren der Nutzungsplanung (§§ 109–118 BPG) . . . . . . . . . . . . . 
 27
 
 3
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.110
 
@@ -487,7 +487,7 @@ Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten inn
 SG 730.100.
 
 5
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.110
 
@@ -581,7 +581,7 @@ Einfriedungen im Einzelfall verfügt.
 2006).
 
 7
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.110
 
@@ -665,7 +665,7 @@ Auf Entscheide über Planentwürfe, die nicht oder nur teilweise berücksichtigt
 § 16 Abs. 2 in der Fassung des RRB vom 28. 10. 2003 (wirksam seit 1. 1. 2004).
 
 9
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.110
 
@@ -733,7 +733,7 @@ Bettingen und Riehen dürfen nur mit Zustimmung des Gemeinderates
 erteilt werden.
 
 11
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.110
 
@@ -828,7 +828,7 @@ Titel vor § 32 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5.
 12)
 
 13
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.110
 
@@ -851,10 +851,11 @@ Es erlässt die zur Erfüllung seiner Aufgaben nötigen Verfügungen.
 Sträucher an der Grenze zur Allmend (§ 61 Abs. 2 BPG).
 2
 Das Tiefbauamt oder die zuständige Gemeindeverwaltung leitet das
-Bewilligungsverfahren für öffentliche Bauten, die unmittelbar dem
-Verkehr auf öffentlichen Strassen und Wegen dienen und die nicht bereits im Verfahren der Nutzungsplanung genehmigt worden sind. Über
-unberücksichtigte Einsprachen und Anträge mitwirkender Behörden
-entscheidet das Bauinspektorat.
+Bewilligungsverfahren für Bauten und Anlagen auf der Allmend, die
+nicht bereits im Verfahren der Nutzungsplanung genehmigt worden
+sind. Die Zuständigkeit in den Fällen, in welchen durch die Baute oder
+Anlage sowohl die Allmend als auch Privatparzellen betroffen sind,
+wird in den Ausführungsbestimmungen gemäss § 67 geregelt.
 3
 Das Bauinspektorat überweist Baubegehren für Vorhaben, die aufgrund der Energiegesetzgebung bewilligungspflichtig sind, an das Amt
 für Umwelt und Energie zur Behandlung und zum Entscheid, soweit
@@ -877,8 +878,10 @@ gleichen Aufgaben und Befugnisse wie das Bauinspektorat.
 
 § 33 Abs. 1 in der Fassung des RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002).
 § 34: Abs. 1 (eingefügt durch RRB vom 16. 4. 2002, wodurch die bisherigen
-Abs. 1–3 zu Abs. 2–4 wurden) in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006); Abs. 3 und 4 in der Fassung von § 3 Ziff. 74 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009,
-SG 153.110); Abs. 5 und 6 beigefügt durch die vorgenannte V vom 9. 12. 2008.
+Abs. 1–3 zu Abs. 2–4 wurden) in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006); Abs. 2 in der Fassung des RRB vom 4. 8. 2009 (wirksam
+seit 1. 9. 2009); Abs. 3 und 4 in der Fassung von § 3 Ziff. 74 der ZuständigkeitsV
+vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110);
+Abs. 5 und 6 beigefügt durch die vorgenannte V vom 9. 12. 2008.
 
 Bau- und PlanungsV
 
@@ -914,7 +917,7 @@ Koordinationspflicht bezeichnen.
 § 35 Abs. 2 in der Fassung des RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002).
 
 15
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.110
 
@@ -1006,7 +1009,7 @@ b) andere Behörden oder Sachverständige mit den Beurteilungen beauftragen, die
 2006).
 
 17
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.110
 
@@ -1098,7 +1101,7 @@ Ein begonnenes Bauwerk muss innerhalb angemessener Frist beendet werden. Das Bau
 2006).
 
 19
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.110
 
@@ -1190,7 +1193,7 @@ oder gemeldet werden, hat die sachlich zuständige Behörde zu sorgen.
 Abs. 2 aufgehoben durch RRB vom 28. 10. 2003 (wirksam seit 1. 1. 2004).
 
 21
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.110
 
@@ -1282,7 +1285,7 @@ beauftragt war.
 Abs. 3 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
 
 23
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.110
 
@@ -1361,7 +1364,7 @@ notwendigen Inhalt des Richtplanes gehörenden Gegenstand kein Beschluss der Pla
 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 25
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.110
 
@@ -1442,7 +1445,7 @@ kantonalen Fachstelle für Raumplanung die Nachführung der Zonenpläne für die
 33)
 
 27
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.110
 
@@ -1522,7 +1525,7 @@ Stelle zu entscheiden hat.
 § 86 Abs. 1 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
 
 29
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.110
 
@@ -1601,7 +1604,7 @@ die Planwerke der amtlichen Vermessung.
 § 93 Abs. 2 aufgehoben durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
 
 31
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.110
 
@@ -1684,7 +1687,7 @@ Berechnungsgrundlagen wesentlich geändert haben.39)
 § 101 Abs. 2 beigefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
 
 33
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.110
 
@@ -1765,7 +1768,7 @@ die nicht mehr erhoben werden können.
 Abs. 5) in der Fassung des vorgenannten RRB.
 
 35
-1. 1. 2009 81
+1. 1. 2010 83
 
 730.110
 
