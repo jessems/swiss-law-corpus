@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "641.11"
 title: "Loi d'impôt"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/47964/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/47965/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9034"
 format: "pdf"
 ---
@@ -4303,7 +4303,12 @@ l'autorité statue par appréciation.
 Lorsque la taxation est arrêtée d'office (art. 140), il peut être exigé du
 contribuable un émolument allant jusqu'à 500 francs pour la décision sur
 réclamation.
+Renvoi
+
+Art. 159b57) Au surplus, la procédure est régie par le Code de procédure
+administrative11).
 CHAPITRE II : Recours à la Commission cantonale des recours
+
 Commission
 cantonale des
 recours
@@ -4327,14 +4332,15 @@ moyens de preuve y sont joints.
 
 Toute erreur dans la décision attaquée et tout vice de procédure constituent
 des motifs de recours.
+72
+
+641.11
+
 Déroulement de
 la procédure
 
 Art. 162 1 La Commission cantonale des recours invite le Service des
 contributions à se déterminer et à produire le dossier officiel.
-72
-
-641.11
 2
 
 Elle établit les faits d'office et prend les mesures d'instruction nécessaires.
@@ -4453,6 +4459,29 @@ l'Administration fédérale des contributions ont qualité pour recourir.52)
 
 En matière d'impôt à la source, la qualité pour recourir appartient également
 au débiteur de la créance fiscale.
+CHAPITRE IIIbis : Recours au Gouvernement58)
+
+Décisions
+revêtant un
+caractère
+politique
+prépondérant
+
+Art. 168b57) 1 En principe, revêtent un caractère politique prépondérant au
+sens de l'article 162 du Code de procédure administrative11) notamment les
+décisions rendues :
+a) en matière d'allègement fiscal (art. 4);
+b) en matière de privilège fiscal (art. 5);
+c) dans le cas de déductions dépassant le 10 % du revenu net au sens de
+l'article 32, alinéa 1, lettre d;
+d) en application de l'article 69, alinéa 2;
+e) dans le cas de déductions dépassant le 10 % du bénéfice net au sens de
+l'article 71, alinéa 1, lettre c.
+2
+
+Cas échéant, le recours devant le juge administratif et la Cour administrative
+n'est pas recevable et le recours devant le Gouvernement est seul ouvert si
+celui-ci n'a pas rendu la décision.
 CHAPITRE IV : Révision
 Motifs de
 révision
@@ -4475,6 +4504,10 @@ Délai
 Art. 170 La demande de révision doit être déposée dans les 90 jours qui
 suivent la découverte du motif, mais au plus tard dans les dix ans qui suivent
 la notification de la décision.
+
+75
+
+641.11
 
 Procédure de
 révision
@@ -4500,10 +4533,6 @@ décisions
 Art. 172 1 Les erreurs de calcul et de transcription figurant dans une décision
 entrée en force peuvent être corrigées par l'autorité qui les a commises, sur
 demande ou d'office, dans les cinq ans qui suivent la notification.
-
-75
-
-641.11
 2
 
 La correction de l'erreur ou le refus d'y procéder peuvent être attaqués par
@@ -4528,6 +4557,11 @@ Prescription
 Art. 174 1 Le droit d'introduire une procédure de rappel d'impôt s'éteint dix
 ans après la fin de la période fiscale pour laquelle, indûment, la taxation n'a
 pas été effectuée ou pour laquelle la taxation entrée en force était incomplète.
+
+76
+
+641.11
+
 2
 
 L'introduction d'une poursuite pénale ensuite de soustraction d'impôt ou de
@@ -4555,11 +4589,6 @@ héritiers.
 
 Pour le surplus, les dispositions concernant les principes généraux de
 procédure, les procédures de taxation et de recours s'appliquent par analogie.
-
-76
-
-641.11
-
 TITRE TROISIEME : Perception
 CHAPITRE PREMIER : Autorités, modalités de perception
 Autorités de
@@ -4579,6 +4608,11 @@ communes.
 
 Dans ce cas, les communes répondent de l'encaissement et du versement
 des impôts cantonaux.
+
+77
+
+641.11
+
 5
 
 Le Département des Finances peut allouer aux communes une bonification
@@ -4608,20 +4642,16 @@ taxation définitive.
 c) Décompte
 intermédiaire
 
-Le Parlement fixe les modalités de perception par voie de décret.
-
 Art. 177b28) 1 Pour les impôts périodiques, un décompte intermédiaire est
 envoyé au contribuable vers la fin de l'année fiscale ou, lorsque l'année
 fiscale ne correspond pas à l'année civile, durant l'année au cours de laquelle
 la période fiscale prend fin.
-
-77
-
-641.11
 2
 
 d) Décompte
 final
+
+Le Parlement fixe les modalités de perception par voie de décret.
 
 Les voies de droit ne sont pas ouvertes contre le décompte intermédiaire.
 
@@ -4643,6 +4673,10 @@ séparés
 Art. 177d28) 1 Lorsque des montants d'impôt perçus sur la base d'une
 taxation conjointe doivent être remboursés à des époux vivant en ménage
 commun, chaque époux est habilité à recevoir ces montants.
+
+78
+
+641.11
 
 2. Epoux
 séparés
@@ -4674,7 +4708,6 @@ commercial.28)
 
 A l'exception des échéances prévues aux alinéas 3 et 4, l'échéance n'est
 pas subordonnée à une facturation.28)
-
 3
 
 Sont échus dès la notification de la décision :
@@ -4682,10 +4715,6 @@ Sont échus dès la notification de la décision :
 a) les impôts fixés selon les articles 12, 37 et 37a;27)
 b) l'impôt sur les gains immobiliers;
 c) les rappels d'impôt et les amendes fiscales.
-
-78
-
-641.11
 4
 
 L'impôt est en outre échu :
@@ -4705,6 +4734,10 @@ l'échéance
 
 Art. 179 1 L'échéance s'applique aux montants d'impôt fixés par les décisions
 de taxation ou figurant aux décomptes provisoires.
+
+79
+
+641.11
 2
 
 Si le montant définitif de l'impôt est inférieur au montant initialement fixé,
@@ -4723,19 +4756,17 @@ le bénéfice et le capital doivent être acquittés au terme général d'éché
 
 Les impôts découlant du décompte final doivent être payés dans un délai de
 30 jours.
+
 3
 
 Les autres impôts ainsi que les amendes et les frais doivent être acquittés
 dans les 30 jours qui suivent l'échéance.
+
 Paiements
 volontaires
 
 Art. 180a28) Le contribuable peut effectuer des paiements volontaires jusqu'au
 décompte final.
-
-79
-
-641.11
 
 Intérêts
 compensatoires
@@ -4770,9 +4801,13 @@ réservé.27)
 
 3
 
-Taux
-
 …29)
+
+80
+
+641.11
+
+Taux
 
 Art. 181a28) 1 Le Gouvernement fixe pour chaque année fiscale les taux
 d'intérêts compensatoires, moratoire et rémunératoire, ainsi que le taux de
@@ -4800,10 +4835,6 @@ lettres b et c, et alinéa 3, est applicable par analogie.27)
 
 La prescription est acquise dans tous les cas dix ans à compter de la fin de
 la période fiscale au cours de laquelle la taxation est entrée en force.28)
-80
-
-641.11
-
 Sommation
 
 Art. 183 1 Le contribuable qui n'a pas payé l'impôt dû dans les délais est
@@ -4830,6 +4861,11 @@ l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite10)
 
 L'autorité est dispensée de produire les créances d'impôt dans les
 inventaires officiels et lors des appels aux créanciers.
+
+81
+
+641.11
+
 Facilités de
 paiement
 
@@ -4842,6 +4878,7 @@ paiement est différé.
 
 Les facilités de paiement peuvent être subordonnées à des conditions ou à
 l'obtention de garanties appropriées.
+
 3
 
 Les facilités de paiement qui ont été accordées sont révoquées lorsque les
@@ -4855,17 +4892,13 @@ Les autorités de perception se prononcent de manière définitive.54)
 
 Le Département des Finances précise les modalités d'octroi des facilités de
 paiement.
+
 Remise
 a) Demande
 
 Art. 185 1 La dette fiscale est remise partiellement ou totalement au
 contribuable qui est tombé dans le dénuement ou pour qui le paiement
 entraînerait des conséquences très dures.
-
-81
-
-641.11
-
 2
 
 Les demandes de remise doivent être présentées à la commune de domicile
@@ -4879,18 +4912,24 @@ manifestement infondée.28)
 b) Décision,
 recours
 
-Art. 186 1 Le Département des Finances statue lorsque la demande de
-remise porte sur une dette fiscale cantonale supérieure à 10 000 francs; dans
-les autres cas, le Service des contributions est compétent.
+Art. 186 1 Le Service des contributions statue sur la demande en remise
+d'impôt.59)
+1bis
+
 2
+
+La procédure en remise d'impôt ne déploie pas d'effet suspensif.57)
 
 La décision de remise peut être assortie de conditions.
 
 3
 
-Elle est sujette à opposition et à recours administratif au Gouvernement de
-la part du contribuable ou de la commune selon les règles du Code de
-procédure administrative.
+Elle est sujette à opposition et à recours, de la part du contribuable ou de la
+commune, conformément au Code de procédure administrative11).59)
+
+82
+
+641.11
 4
 
 La décision de remise s'applique également aux impôts communaux.
@@ -4916,16 +4955,10 @@ La demande en restitution doit être adressée au Service des contributions
 dans les cinq ans suivant la fin de l'année civile au cours de laquelle le
 paiement a eu lieu. Le rejet de la demande en restitution ouvre les mêmes
 voies de droit qu'une décision de taxation.
-
 4
 
 Le droit à la restitution s'éteint dix ans après la fin de l'année au cours de
 laquelle a eu lieu le paiement.
-
-82
-
-641.11
-
 CHAPITRE V : Amnistie fiscale
 Amnistie fiscale
 
@@ -4950,17 +4983,24 @@ d'une hypothèque légale au profit de l'Etat et de la commune.
 
 L'hypothèque légale existe sans inscription et prime tous les autres droits de
 gage. L'Etat précède la commune.
+
+83
+
+641.11
+
 3
 
 Elle garantit l'impôt sur le gain immobilier ainsi que l'impôt sur la fortune
 afférent aux immeubles et aux forces hydrauliques dû pour l'année de
 l'ouverture de la faillite ou de la réquisition de vente ainsi que pour les deux
 années précédentes.
+
 4
 
 La décision d'hypothèque légale est sujette à recours de droit administratif à
 la Cour administrative dans les 30 jours qui suivent sa notification; elle n'est
 pas soumise à opposition.54)
+
 Sûretés
 
 Art. 191 1 Si le contribuable n'a pas de domicile en Suisse ou que la créance
@@ -4972,10 +5012,6 @@ décision entrée en force.
 La demande de sûretés indique le montant à garantir; elle est
 immédiatement exécutoire. Dans la procédure de poursuite, elle produit les
 mêmes effets qu'un jugement exécutoire.22)
-
-83
-
-641.11
 
 3
 
@@ -5006,6 +5042,10 @@ compétent.
 
 L'opposition à l'ordonnance de séquestre prévue à l'article 278 de la loi
 fédérale sur la poursuite pour dettes et la faillite est irrecevable.27)
+
+84
+
+641.11
 
 Radiation du
 registre du
@@ -5042,11 +5082,6 @@ enfants mineurs sous son autorité parentale.
 
 Les faits qui revêtent de l'importance pour la taxation sont établis et
 mentionnés dans l'inventaire.
-
-84
-
-641.11
-
 Procédure
 
 Art. 194 1 Afin d'assurer l'exactitude de l'inventaire, la succession est mise
@@ -5077,6 +5112,10 @@ Les héritiers et les représentants légaux des héritiers qui faisaient ménag
 commun avec le défunt ou avaient la garde ou l'administration de certains de
 ses biens doivent également permettre la visite de leurs propres locaux et
 meubles.
+
+85
+
+641.11
 3
 
 Les héritiers, les représentants légaux d'héritiers, l'administrateur de la
@@ -5101,14 +5140,10 @@ remplie, le tiers peut fournir directement à l'autorité compétente les
 renseignements demandés.
 3
 
-Pour le surplus, les articles 144 et 145 s'appliquent par analogie.
-
-85
-
-641.11
-
 Dispositions
 d'application
+
+Pour le surplus, les articles 144 et 145 s'appliquent par analogie.
 
 Art. 197
 décret.
@@ -5143,6 +5178,10 @@ ses mesures d'application, est puni d'une amende.
 L'amende s'élève à 1 000 francs27) au plus, et à 10 000 francs au plus dans
 les cas graves ou de récidive.
 
+86
+
+641.11
+
 Soustraction
 d'impôt
 
@@ -5166,10 +5205,6 @@ Tentative
 Art. 200 Celui qui tente intentionnellement de commettre une soustraction
 d'impôt est puni d'une amende fixée aux deux tiers de celle qui aurait été
 infligée en cas de soustraction consommée.
-
-86
-
-641.11
 
 Instigation et
 complicité
@@ -5204,6 +5239,11 @@ Les articles 200 et 201 s'appliquent par analogie.
 Art. 203 1 Lorsque des obligations de procédure ont été violées ou qu'une
 soustraction consommée ou tentée a été commise au profit d'une personne
 morale, les amendes prévues frappent directement celle-ci.
+
+87
+
+641.11
+
 1bis
 
 Lorsqu'une personne morale a incité, prêté assistance ou participé, dans
@@ -5213,6 +5253,7 @@ lui est applicable par analogie.28)
 
 Les peines encourues par les organes ou ses représentants en vertu de
 l'article 201 demeurent réservées.
+
 3
 
 Les alinéas 1 et 2 s'appliquent par analogie aux corporations et
@@ -5230,10 +5271,6 @@ sont propres. L'article 201 est réservé.
 
 Le seul fait de contresigner la déclaration d'impôt commune n'est pas
 constitutif d'une infraction au sens de l'article 201.
-
-87
-
-641.11
 
 Autorités
 
@@ -5258,6 +5295,10 @@ son encontre.
 Dans les cas d'ouverture d'une procédure pour soustraction d'impôt,
 l'intéressé est en outre informé de son droit de refuser de déposer et de
 collaborer.
+
+88
+
+641.11
 
 3
 
@@ -5289,10 +5330,6 @@ j) de brefs motifs.
 
 Les dispositions concernant les principes généraux de procédure, les
 procédures de taxation et de recours s'appliquent par analogie.
-88
-
-641.11
-
 7
 
 Les frais occasionnés par des mesures spéciales d'instruction (expertise
@@ -5311,11 +5348,16 @@ en cas de violation des obligations de procédure, par deux ans et, en cas
 de tentative de soustraction d'impôt, par quatre ans à compter de la
 clôture définitive de la procédure au cours de laquelle l'infraction a été
 commise;
-b)27) en cas de soustraction consommée, par dix ans après la fin de la période
+27)
+b) en cas de soustraction consommée, par dix ans après la fin de la période
 fiscale touchée ou pour laquelle l'impôt à la source n'a pas été perçu
 conformément à la loi, ou par dix ans à compter de la fin de l'année civile
 au cours de laquelle une restitution ou une remise d'impôt injustifiée a été
 obtenue;
+
+89
+
+641.11
 c) en cas de dissimulation ou de distraction de biens successoraux, par dix
 ans après la clôture de l'inventaire ou de la procédure de mise sous
 scellés.
@@ -5326,6 +5368,7 @@ prescription; l'interruption de prescription vaut à l'égard de l'ensemble des
 participants. Aucune sanction ne peut cependant plus être prononcée après
 l'écoulement d'une durée égale au délai de prescription initial augmenté de la
 moitié.27)
+
 Perception
 
 Art. 208 1 Les amendes et frais qui résultent d'une procédure pénale sont
@@ -5343,10 +5386,6 @@ comptables, bilans, comptes de résultats, certificats de salaire et autres
 attestations de tiers, dans le dessein de tromper l’autorité fiscale, est puni
 d'une peine privative de liberté de trois ans au plus ou d'une peine
 pécuniaire.41)46)
-
-89
-
-641.11
 2
 
 La répression de la soustraction est réservée.
@@ -5376,6 +5415,9 @@ applicables sous réserve des prescriptions contraires de la présente loi.
 2
 
 La procédure se déroule selon les règles du Code de procédure pénale14).
+90
+
+641.11
 
 SIXIEME PARTIE : Dispositions transitoires et finales
 Evaluation
@@ -5400,11 +5442,6 @@ Pour l'impôt sur la fortune de l'année fiscale 1996, la valeur officielle
 définitivement fixée dans le cadre de la révision générale des valeurs
 officielles doit être prise en compte lorsqu'elle est inférieure à la valeur
 officielle actuelle majorée de 30 %.26)
-
-90
-
-641.11
-
 Déduction des
 pertes
 
@@ -5437,6 +5474,11 @@ Un impôt spécial calculé conformément à l'article 62 peut en outre être pe
 de manière générale sur les revenus extraordinaires réalisés en 1987 et 1988
 lorsqu'à défaut d'une telle imposition le contribuable réaliserait une économie
 notable d'impôt en raison du passage à l'imposition annuelle.
+
+91
+
+641.11
+
 4
 
 Les revenus extraordinaires comprennent notamment les bénéfices en
@@ -5445,6 +5487,7 @@ participations, les gains provenant du commerce d'immeubles, les
 réévaluations comptables d'éléments de fortune, les provisions et réserves
 dissoutes, les amortissements et provisions justifiés par l'usage commercial
 qui ont été omis, ainsi que les abandons de créances non justifiés.
+
 Introduction de la Art. 215a28) 1 Pour la première période fiscale (2001) suivant la modification
 taxation annuelle
 mentionnée à l'article 56, la taxation relative à l'impôt sur le revenu des
@@ -5463,11 +5506,6 @@ fiscale où ils ont été acquis; les articles 36, 37 et 37a sont réservés. Le
 charges qui sont en rapport immédiat avec l'acquisition des revenus
 extraordinaires peuvent être déduites. Les déductions prévues à l'article 34 ne
 sont pas octroyées.
-
-91
-
-641.11
-
 3
 
 Sont en particulier considérés comme des revenus extraordinaires les
@@ -5496,6 +5534,11 @@ professionnelle pour le rachat d'années de cotisation;
 c) les frais de maladie, d'accident, d'invalidité, de perfectionnement et de
 reconversion professionnels, dans la mesure où ils dépassent les frais
 déjà pris en compte.
+
+92
+
+641.11
+
 b) Dépôt d'une
 déclaration
 d'impôt
@@ -5523,11 +5566,6 @@ et 1988 est supérieur ou inférieur de 30 %, mais au minimum de 5 000 francs
 et dans tous les cas dès 50 000 francs, au bénéfice calculé selon l'alinéa 1,
 l'impôt sera déterminé sur la base de la moyenne entre ce dernier et le
 bénéfice imposable réalisé en 1987/1988.
-
-92
-
-641.11
-
 3
 
 Un impôt spécial, calculé conformément à l'article 86, alinéa 2, sera perçu
@@ -5567,6 +5605,11 @@ contribution est versée.
 
 Le droit à cette déduction disparaît si la contribution d'entretien a été
 modifiée après le 1er janvier 1994.
+
+93
+
+641.11
+
 Compensation
 des effets de la
 fluctuation de
@@ -5592,11 +5635,6 @@ lettre e, lors de la taxation de l'année 1994.
 Ces frais ne donnent pas droit à une remise d'impôt pour l'année fiscale
 1993 (art. 185), sauf s'ils sont répétitifs et dus à un état ou une maladie
 chronique (placement dans un home, diabète).
-
-93
-
-641.11
-
 Assurances de
 capitaux
 acquittées au
@@ -5623,6 +5661,11 @@ Pour les participations détenues avant le 1er janvier 2000, les valeurs
 déterminantes pour l'impôt sur le bénéfice, au début de l'exercice commercial
 qui est clos pendant l'année civile 2000, sont considérées comme coût
 d'investissement (art. 74a, al. 5, et 78, al. 5, lettre a).
+
+94
+
+641.11
+
 3
 
 Si une société de capitaux ou une société coopérative transfère une
@@ -5654,11 +5697,6 @@ l'indice des prix
 Art. 217g28) 1 L'adaptation des déductions de l'impôt sur le revenu à
 l'évolution de l'indice des prix à la consommation (art. 38 LI) est supprimée
 pour l'année fiscale 2001.
-
-94
-
-641.11
-
 2
 
 L'indice de départ déterminant pour l'adaptation suivante est celui du 31 août
@@ -5685,6 +5723,11 @@ De 2009 à 2020, il est diminué de 1 % chaque année.
 Les taux de l'impôt à la source perçu sur les recettes brutes dans les cas
 prévus à l'article 122, alinéa 1, lettres b à fbis (art. 123, al. 2 et 3) sont réduits
 de 5 %. De 2009 à 2020, ils sont diminués de 1 % chaque année.
+
+95
+
+641.11
+
 Adaptation au
 droit en matière
 d'impôt fédéral
@@ -5716,9 +5759,6 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Claude Hêche
 Le vice-chancelier : Jean-Claude Montavon
 
-95
-
-641.11
 * Montants sujets à indexation (art. 38); voir arrêtés du Gouvernement et du Parlement
 (RSJU 641.111.01 et suivants)
 ** Montants sujets à indexation (art. 49); voir arrêtés du Gouvernement et du Parlement
@@ -5747,9 +5787,13 @@ RS 281.1
 RSJU 175.1
 12)
 RSJU 172.111
+
+96
+
+641.11
 13)
+
 RS 311.0
-14)
 RSJU 321.1
 15)
 RS 642.11
@@ -5809,12 +5853,7 @@ Nouvelle teneur selon le ch. I de la loi du 18 février 2004, en vigueur depuis 
 2005
 38)
 Introduit par le ch. I de la loi du 18 février 2004, en vigueur depuis le 1er janvier 2005
-
-96
-
-641.11
 39)
-
 Nouvelle teneur selon le ch. l de la loi du 31 août 2005, en vigueur depuis le 1er janvier
 2006
 40)
@@ -5845,7 +5884,13 @@ Nouvelle teneur selon le ch. l de la loi du 25 janvier 2006, en vigueur depuis l
 Introduit par le ch. l de la loi du 25 mars 2009, en vigueur depuis le 1er janvier 2008
 50)
 RS 822.41
+14)
+
+97
+
+641.11
 51)
+
 Nouvelle teneur selon le ch. l de la loi du 25 mars 2009, en vigueur depuis le 1er janvier
 2008
 52)
@@ -5859,8 +5904,17 @@ Introduit(e) par le ch. l de la loi du 25 mars 2009, en vigueur depuis le 1er ja
 Abrogé(e)(s) par le ch. l de la loi du 25 mars 2009, en vigueur depuis le 1er janvier 2009
 56)
 RS 831.10
+57)
+Introduit par le ch. IV de la modification du 27 mai 2009 du Code de procédure
+administrative, en vigueur depuis le 1er septembre 2009
+58)
+Titre introduit par le ch. IV de la modification du 27 mai 2009 du Code de procédure
+administrative, en vigueur depuis le 1er septembre 2009
+59)
+Nouvelle teneur selon le ch. IV de la modification du 27 mai 2009 du Code de procédure
+administrative, en vigueur depuis le 1er septembre 2009
 
-97
+98
 
 641.11
 
@@ -5872,109 +5926,109 @@ Genre d'impôt .................................................................
 Impôt simple et quotité................................................................................................... 2
 Droit fiscal intercantonal et international ........................................................................ 3
 Allégements ................................................................................................................... 4
-Privilège fiscal ................................................................................................................ 5
-Conventions fiscales ...................................................................................................... 6
+Privilège fiscal................................................................................................................ 5
+Conventions fiscales...................................................................................................... 6
 TITRE DEUXIEME : Imposition des personnes physiques
 CHAPITRE PREMIER : Assujettissement
-Assujettissement en raison d'un rattachement personnel .............................................. 7
+Assujettissement en raison d'un rattachement personnel.............................................. 7
 Assujettissement en raison d'un rattachement économique
 a) Entreprises, établissements stables, immeubles ....................................................... 8
 b) Autres éléments......................................................................................................... 9
-Exemption .................................................................................................................... 9a
+Exemption.................................................................................................................... 9a
 Etendue ....................................................................................................................... 10
 Pertes subies à l'étranger .......................................................................................... 10a
 Calcul de l'impôt en cas d'assujettissement partiel ...................................................... 11
 Début et fin de l'assujettissement ................................................................................ 12
 CHAPITRE II : Impôt sur le revenu
 SECTION 1 : Revenu soumis à l'impôt
-Principe ........................................................................................................................ 13
-Revenus exonérés ....................................................................................................... 14
-Produit d'une activité lucrative dépendante.................................................................. 15
+Principe........................................................................................................................ 13
+Revenus exonérés....................................................................................................... 14
+Produit d'une activité lucrative dépendante ................................................................. 15
 Produit d'une activité lucrative indépendante............................................................... 16
 c) Imposition partielle des revenus produits par des participations
-de la fortune commerciale.......................................................................................... 16b
+de la fortune commerciale ......................................................................................... 16b
 Restructurations........................................................................................................... 17
 Rendement de la fortune
 a) Fortune mobilière..................................................................................................... 18
 Cas particuliers .......................................................................................................... 18a
-b) Fortune immobilière ................................................................................................. 19
+b) Fortune immobilière................................................................................................. 19
 Rentes viagères et revenus périodiques analogues .................................................... 20
-Revenus provenant de la prévoyance sociale ou professionnelle................................ 21
+Revenus provenant de la prévoyance sociale ou professionnelle ............................... 21
 Autres revenus............................................................................................................. 22
 
-98
+99
 
 641.11
 Article
 SECTION 2 : Détermination du revenu net
 Activité lucrative dépendante
 a) Frais effectifs ........................................................................................................... 23
-b) Déductions forfaitaires............................................................................................. 24
+b) Déductions forfaitaires ............................................................................................. 24
 Activité lucrative indépendante
 a) En général ............................................................................................................... 25
-b) Amortissements....................................................................................................... 26
+b) Amortissements ....................................................................................................... 26
 c) Provisions ................................................................................................................ 27
-d) Remploi ................................................................................................................... 28
+d) Remploi.................................................................................................................... 28
 e) Déduction des pertes............................................................................................... 29
 Fortune privée.............................................................................................................. 30
 Déductions générales
 a) Prévoyance, assurances ......................................................................................... 31
-b) Autres déductions.................................................................................................... 32
+b) Autres déductions .................................................................................................... 32
 SECTION 3 : Détermination du revenu imposable
-Principe........................................................................................................................ 33
-Déductions personnelles ............................................................................................. 34
+Principe ........................................................................................................................ 33
+Déductions personnelles.............................................................................................. 34
 SECTION 4 : Calcul de l'impôt
 Taux unitaires .............................................................................................................. 35
 Indemnités en capital remplaçant des prestations périodiques.................................... 36
 Prestations en capital à caractère de prévoyance ....................................................... 37
 Gains de loterie.......................................................................................................... 37a
-Procédure simplifiée selon la loi fédérale sur le travail au noir .................................. 37b
+Procédure simplifiée selon la loi fédérale sur le travail au noir................................... 37b
 SECTION 5 :Compensation des effets de la fluctuation de l'indice des prix
-Compensation des effets de la fluctuation de l'indice des prix..................................... 38
+Compensation des effets de la fluctuation de l'indice des prix ..................................... 38
 CHAPITRE III : Impôt sur la fortune
 SECTION 1 : Objet
-Principe........................................................................................................................ 39
-Exonérations................................................................................................................ 40
+Principe ........................................................................................................................ 39
+Exonérations ................................................................................................................ 40
 Dettes .......................................................................................................................... 41
 SECTION 2 : Evaluation
-Principe........................................................................................................................ 42
+Principe ........................................................................................................................ 42
 Immeubles
-a) Principe ................................................................................................................... 43
+a) Principe.................................................................................................................... 43
 b) Lieu........................................................................................................................ 43a
-c) Durée..................................................................................................................... 43b
-d) Revision générale...................................................................................................43c
+c) Durée ..................................................................................................................... 43b
+d) Revision générale .................................................................................................. 43c
 e) Mise à jour
-1. ordinaire................................................................................................................. 43d
-99
+1. ordinaire ................................................................................................................. 43d
+100
 
 641.11
 Article
-2. extraordinaire ......................................................................................................... 43e
+2. extraordinaire......................................................................................................... 43e
 Fortune commerciale ................................................................................................... 44
-Titres, créances et droits.............................................................................................. 45
+Titres, créances et droits ............................................................................................. 45
 Assurances sur la vie................................................................................................... 46
 SECTION 3 : Déductions
 Montant des déductions............................................................................................... 47
 SECTION 4 : Calcul de l'impôt
 Taux unitaire ................................................................................................................ 48
-Compensation des effets de la fluctuation de l'indice des prix ..................................... 49
+Compensation des effets de la fluctuation de l'indice des prix..................................... 49
 CHAPITRE IV : Règles particulières
-Epoux, enfants sous autorité parentale........................................................................ 50
+Epoux, enfants sous autorité parentale ....................................................................... 50
 Partenariat enregistré ................................................................................................ 50a
 Communautés de personnes sans personnalité juridique ........................................... 51
 Communauté héréditaire, sociétés de personnes et placements collectifs de capitaux
 ................................................................................................................................... 51a
 Succession fiscale ....................................................................................................... 52
-Responsabilité pour le paiement de l'impôt.................................................................. 53
+Responsabilité pour le paiement de l'impôt ................................................................. 53
 Impôt d'après la dépense............................................................................................. 54
 CHAPITRE V : Imposition dans le temps
 SECTION 1 : Année fiscale
 Année fiscale ............................................................................................................... 55
 SECTION 2 : Taxation ordinaire
-Calcul du revenu .......................................................................................................... 56
-Calcul de la fortune ...................................................................................................... 58
-Epoux......................................................................................................................... 58a
-Enfant mineur............................................................................................................. 58b
+Calcul du revenu.......................................................................................................... 56
+Calcul de la fortune...................................................................................................... 58
+Epoux ........................................................................................................................ 58a
+Enfant mineur ............................................................................................................ 58b
 SECTION 3 : Taxation intermédiaire
 (articles 59 et 60 abrogés)
 SECTION 4 : Eléments extraordinaires
@@ -5983,8 +6037,8 @@ SECTION 5 : Taxation spéciale
 Prestations en capital, gains de loterie et gains immobiliers........................................ 63
 TITRE TROISIEME : Imposition des personnes morales
 CHAPITRE PREMIER : Assujettissement
-Rattachement personnel .............................................................................................. 64
-100
+Rattachement personnel.............................................................................................. 64
+101
 
 641.11
 Article
@@ -5992,8 +6046,8 @@ Rattachement économique .......................................................
 Etendue de l'assujettissement ..................................................................................... 66
 Pertes subies à l'étranger .......................................................................................... 66a
 Début et fin de l'assujettissement ................................................................................ 67
-Responsabilité solidaire............................................................................................... 68
-Exonérations................................................................................................................ 69
+Responsabilité solidaire ............................................................................................... 68
+Exonérations ................................................................................................................ 69
 CHAPITRE II : Impôt sur le bénéfice
 Objet ............................................................................................................................ 70
 Charges ....................................................................................................................... 71
@@ -6001,33 +6055,33 @@ Eléments non déterminants ....................................................
 Restructurations........................................................................................................... 73
 Evaluation .................................................................................................................... 74
 Amortissements ......................................................................................................... 74a
-Remploi ..................................................................................................................... 74b
-Déduction des pertes................................................................................................... 75
+Remploi...................................................................................................................... 74b
+Déduction des pertes ................................................................................................... 75
 Associations, fondations et placements collectifs de capitaux ..................................... 76
 Calcul de l'impôt
 a) En général ............................................................................................................... 77
-b) Réduction ................................................................................................................ 78
+b) Réduction................................................................................................................. 78
 c) Placements collectifs de capitaux .......................................................................... 78a
 CHAPITRE III : Impôt sur le capital
 Objet ............................................................................................................................ 79
-Evaluation des réserves .............................................................................................. 80
+Evaluation des réserves............................................................................................... 80
 Associations, fondations et fonds de placement .......................................................... 81
-Calcul de l'impôt .......................................................................................................... 82
+Calcul de l'impôt........................................................................................................... 82
 CHAPITRE IV : Sociétés holding et de domicile
-Sociétés holding .......................................................................................................... 83
-Sociétés de domicile.................................................................................................... 84
+Sociétés holding........................................................................................................... 83
+Sociétés de domicile .................................................................................................... 84
 Conventions de double imposition ............................................................................. 84a
-Changement de statut ............................................................................................... 84b
+Changement de statut................................................................................................ 84b
 CHAPITRE V : Imposition dans le temps
 Période fiscale ............................................................................................................. 85
-Base d'évaluation ........................................................................................................ 86
+Base d'évaluation......................................................................................................... 86
 TITRE QUATRIEME : Impôt sur les gains immobiliers
 CHAPITRE PREMIER : Généralités
 Objet ............................................................................................................................ 87
 Assujettissement.......................................................................................................... 88
 Aliénation ..................................................................................................................... 89
 
-101
+102
 
 641.11
 Article
@@ -6035,7 +6089,7 @@ Exceptions à l'imposition
 a) (Non-assujettissement : article 90 abrogé)
 b) Imposition différée ................................................................................................... 91
 CHAPITRE II : Evaluation du gain immobilier
-Principe ........................................................................................................................ 92
+Principe........................................................................................................................ 92
 Prix d'acquisition
 a) En général ............................................................................................................... 93
 b) (Acquisition par voie de succession ou donation : article 94 abrogé)
@@ -6044,54 +6098,54 @@ d) En cas d'aliénation partielle ..............................................
 Impenses ..................................................................................................................... 97
 Produit ........................................................................................................................ 98
 Imposition dans le temps ........................................................................................... 100
-Calcul du gain immobilier ........................................................................................... 101
+Calcul du gain immobilier........................................................................................... 101
 CHAPITRE III : Calcul de l'impôt
-Tarif ........................................................................................................................... 102
+Tarif .......................................................................................................................... 102
 Majoration de l'impôt ................................................................................................. 103
-Réduction de l'impôt .................................................................................................. 104
+Réduction de l'impôt ................................................................................................. 104
 DEUXIEME PARTIE : Impôts communaux
 TITRE PREMIER : Impôts communaux ordinaires
 Principe ..................................................................................................................... 105
 Quotité ...................................................................................................................... 106
 Règlement d'impôt ..................................................................................................... 107
 Relations intercommunales
-a) Principe.................................................................................................................. 108
+a) Principe ................................................................................................................. 108
 b) Plan de partage ..................................................................................................... 109
-c) Dispositions d'exécution......................................................................................... 110
-d) Droit complémentaire............................................................................................. 111
+c) Dispositions d'exécution ........................................................................................ 110
+d) Droit complémentaire ............................................................................................ 111
 TITRE DEUXIEME : Impôt communal spécial (taxe immobilière)
 Assujettissement........................................................................................................ 112
 Exceptions ................................................................................................................. 113
 Taux et calcul de la taxe ............................................................................................ 114
 Taxation et perception ............................................................................................... 115
 TITRE TROISIEME : Impôts communaux extraordinaires
-Principe ...................................................................................................................... 116
-Règlement.................................................................................................................. 117
+Principe...................................................................................................................... 116
+Règlement ................................................................................................................. 117
 
-102
+103
 
 641.11
 Article
 TROISIEME PARTIE : Imposition à la source
 TITRE PREMIER : Personnes physiques domiciliées ou en séjour dans le Canton
-Personnes soumises à l'impôt à la source................................................................. 118
+Personnes soumises à l'impôt à la source ................................................................. 118
 Prestations imposables.............................................................................................. 119
 Barème ...................................................................................................................... 120
 Impôt à la source et procédure ordinaire ................................................................... 121
 TITRE DEUXIEME : Personnes sans domicile ou séjour en Suisse
-Personnes soumises à l'impôt à la source................................................................. 122
+Personnes soumises à l'impôt à la source ................................................................. 122
 Prestations imposables ............................................................................................. 123
-Substitution à l'impôt ordinaire................................................................................... 124
+Substitution à l'impôt ordinaire ................................................................................... 124
 TITRE TROISIEME : Débiteur
 Obligations du débiteur des prestations imposables.................................................. 125
 Taxation par le Service des contributions .................................................................. 126
 TITRE QUATRIEME : Relations intercantonales
-Relations intercantonales .......................................................................................... 127
-Dispositions d'exécution ............................................................................................ 128
+Relations intercantonales........................................................................................... 127
+Dispositions d'exécution............................................................................................. 128
 QUATRIEME PARTIE : Taxation et perception
 TITRE PREMIER : Procédure de taxation
 CHAPITRE PREMIER : Autorités
-Autorités .................................................................................................................... 129
+Autorités..................................................................................................................... 129
 Devoirs des autorités
 a) En général ............................................................................................................. 130
 b) Secret .................................................................................................................... 131
@@ -6099,16 +6153,16 @@ Organisation, procédure .......................................................
 CHAPITRE II : Droits et obligations du contribuable
 SECTION 1 : Droits du contribuable
 Droit d'allégation ........................................................................................................ 133
-Droit d'être entendu ................................................................................................... 134
-Droit de consulter le dossier ...................................................................................... 135
-Représentation .......................................................................................................... 136
+Droit d'être entendu.................................................................................................... 134
+Droit de consulter le dossier....................................................................................... 135
+Représentation........................................................................................................... 136
 Renvoi au Code de procédure administrative ............................................................ 137
 SECTION 2 : Obligations du contribuable
 Collaboration.............................................................................................................. 138
-Défaillance et insoumission ....................................................................................... 139
-Taxation d'office......................................................................................................... 140
+Défaillance et insoumission........................................................................................ 139
+Taxation d'office ......................................................................................................... 140
 
-103
+104
 
 641.11
 Article
@@ -6119,153 +6173,154 @@ Obligation de renseigner
 a) Collaboration entre les autorités ............................................................................ 143
 b) Attestations de tiers ............................................................................................... 144
 c) Informations de tiers .............................................................................................. 145
-Parties........................................................................................................................ 146
-Subrogation................................................................................................................ 147
+Parties ....................................................................................................................... 146
+Subrogation ............................................................................................................... 147
 Situation des époux ................................................................................................... 148
-Délais ......................................................................................................................... 149
+Délais......................................................................................................................... 149
 Sommes arrondies..................................................................................................... 150
 Prescription du droit de taxer ..................................................................................... 151
 CHAPITRE IV : Déroulement de la procédure
-Lieu de taxation.......................................................................................................... 152
+Lieu de taxation ......................................................................................................... 152
 Remise de la déclaration d'impôt ............................................................................... 153
-Dépôt de la déclaration d'impôt.................................................................................. 154
+Dépôt de la déclaration d'impôt ................................................................................. 154
 Préavis de la commune, transmission ....................................................................... 155
-Décision de taxation................................................................................................... 156
+Décision de taxation .................................................................................................. 156
 Obligations de procédure......................................................................................... 156a
 Décision ................................................................................................................... 156b
-Paiement complémentaire et restitution d'impôt ...................................................... 156c
-Voies de droit ........................................................................................................... 156d
+Paiement complémentaire et restitution d'impôt .......................................................156c
+Voies de droit........................................................................................................... 156d
 TITRE DEUXIEME : Voies de droit
 CHAPITRE PREMIER : Réclamation
-Introduction de la réclamation .................................................................................... 157
+Introduction de la réclamation.................................................................................... 157
 Nouvelle décision....................................................................................................... 158
 Frais........................................................................................................................... 159
+Renvoi ..................................................................................................................... 159b
 CHAPITRE II : Recours à la Commission cantonale des recours
-Commission cantonale des recours ........................................................................... 160
-Délai, forme, motifs .................................................................................................... 161
-Déroulement de la procédure..................................................................................... 162
+Commission cantonale des recours........................................................................... 160
+Délai, forme, motifs.................................................................................................... 161
+Déroulement de la procédure .................................................................................... 162
 Décision ..................................................................................................................... 163
 Frais et dépens .......................................................................................................... 164
 CHAPITRE III : Recours au Tribunal cantonal et au Tribunal fédéral
 SECTION 1 : Recours au Tribunal cantonal
-Droit de recours, qualité de partie .............................................................................. 165
-Délai, forme, motifs .................................................................................................... 166
-Compétence, pouvoir de décision.............................................................................. 167
-104
-
-641.11
-Article
-Procédure .................................................................................................................. 168
-SECTION 2 : Recours au Tribunal fédéral
-Droit de recours, qualité de partie............................................................................ 168a
-CHAPITRE IV : Révision
-Motifs de révision....................................................................................................... 169
-Délai .......................................................................................................................... 170
-Procédure de révision................................................................................................ 171
-CHAPITRE V : Erreurs de calcul et de transcription
-Rectification des décisions ........................................................................................ 172
-CHAPITRE VI : Rappel d'impôt
-Conditions.................................................................................................................. 173
-Prescription................................................................................................................ 174
-Procédure .................................................................................................................. 175
-TITRE TROISIEME : Perception
-CHAPITRE PREMIER : Autorités, modalités de perception
-Autorités de perception.............................................................................................. 176
-Modalités de perception
-a) Principe ................................................................................................................. 177
-b) Acomptes............................................................................................................. 177a
-c) Décompte intermédiaire....................................................................................... 177b
-d) Décompte final......................................................................................................177c
-e) Remboursement d'impôt
-1. Epoux non séparés.............................................................................................. 177d
-2. Epoux séparés..................................................................................................... 177d
-CHAPITRE II : Échéances
-Termes ...................................................................................................................... 178
-Portée de l'échéance ................................................................................................. 179
-CHAPITRE III : Paiement, intérêts
-Délais de paiement .................................................................................................... 180
-Paiements volontaires ............................................................................................. 180a
-Intérêts compensatoires .......................................................................................... 180b
-Intérêt moratoire et rémunératoire
-a) Intérêt moratoire .................................................................................................... 181
-b) Intérêt rémunératoire ............................................................................................. 181
-Taux......................................................................................................................... 181a
-
+Droit de recours, qualité de partie.............................................................................. 165
+Délai, forme, motifs.................................................................................................... 166
 105
 
 641.11
 Article
-CHAPITRE IV : Recouvrement
-Prescription du droit de percevoir .............................................................................. 182
-Sommation................................................................................................................. 183
-Poursuite.................................................................................................................... 183
-Facilités de paiement ................................................................................................. 184
-Remise
-a) Demande ............................................................................................................... 185
-b) Décision, recours ................................................................................................... 186
-c) Dispositions d'exécution......................................................................................... 187
-Restitution de l'impôt.................................................................................................. 188
-CHAPITRE V : Amnistie fiscale
-Amnistie fiscale .......................................................................................................... 189
-CHAPITRE VI : Garanties de la créance fiscale
-SECTION 1 : Garanties directes
-Hypothèque légale ..................................................................................................... 190
-Sûretés ...................................................................................................................... 191
-Séquestre ................................................................................................................ 191a
-Radiation du registre du commerce ......................................................................... 191b
-SECTION 2 : Inventaire fiscal
-Obligation d'établir un inventaire ................................................................................ 192
-Objet de l'inventaire ................................................................................................... 193
-Procédure .................................................................................................................. 194
-Obligation de collaborer ............................................................................................. 195
-Obligation de renseigner ............................................................................................ 196
-Dispositions d'application........................................................................................... 197
-CINQUIEME PARTIE : Dispositions pénales
-TITRE PREMIER : Infractions de droit administratif
-Violation des obligations de procédure ...................................................................... 198
-Soustraction d'impôt................................................................................................... 199
-Tentative .................................................................................................................... 200
-Instigation et complicité.............................................................................................. 201
-Dissimulation ou distraction de biens successoraux .................................................. 202
-Personnes morales .................................................................................................... 203
-Responsabilité des époux en cas de soustraction ..................................................... 204
-Autorités..................................................................................................................... 205
-Procédure .................................................................................................................. 206
-Prescription de la poursuite pénale............................................................................ 207
-Perception.................................................................................................................. 208
-
+Compétence, pouvoir de décision.............................................................................. 167
+Procédure .................................................................................................................. 168
+SECTION 2 : Recours au Tribunal fédéral
+Droit de recours, qualité de partie ............................................................................ 168a
+CHAPITRE IIIbis : Recours au Gouvernement
+Décisions revêtant un caractère politique prépondérant .......................................... 168b
+CHAPITRE IV : Révision
+Motifs de révision ....................................................................................................... 169
+Délai........................................................................................................................... 170
+Procédure de révision ................................................................................................ 171
+CHAPITRE V : Erreurs de calcul et de transcription
+Rectification des décisions......................................................................................... 172
+CHAPITRE VI : Rappel d'impôt
+Conditions .................................................................................................................. 173
+Prescription ................................................................................................................ 174
+Procédure .................................................................................................................. 175
+TITRE TROISIEME : Perception
+CHAPITRE PREMIER : Autorités, modalités de perception
+Autorités de perception .............................................................................................. 176
+Modalités de perception
+a) Principe.................................................................................................................. 177
+b) Acomptes............................................................................................................. 177a
+c) Décompte intermédiaire ....................................................................................... 177b
+d) Décompte final..................................................................................................... 177c
+e) Remboursement d'impôt
+1. Epoux non séparés .............................................................................................. 177d
+2. Epoux séparés ..................................................................................................... 177d
+CHAPITRE II : Échéances
+Termes....................................................................................................................... 178
+Portée de l'échéance ................................................................................................. 179
+CHAPITRE III : Paiement, intérêts
+Délais de paiement .................................................................................................... 180
+Paiements volontaires.............................................................................................. 180a
+Intérêts compensatoires........................................................................................... 180b
+Intérêt moratoire et rémunératoire
+a) Intérêt moratoire .................................................................................................... 181
 106
 
 641.11
 Article
+b) Intérêt rémunératoire ............................................................................................. 181
+Taux......................................................................................................................... 181a
+CHAPITRE IV : Recouvrement
+Prescription du droit de percevoir .............................................................................. 182
+Sommation................................................................................................................. 183
+Poursuite ................................................................................................................... 183
+Facilités de paiement................................................................................................. 184
+Remise
+a) Demande ............................................................................................................... 185
+b) Décision, recours................................................................................................... 186
+c) Dispositions d'exécution ........................................................................................ 187
+Restitution de l'impôt.................................................................................................. 188
+CHAPITRE V : Amnistie fiscale
+Amnistie fiscale.......................................................................................................... 189
+CHAPITRE VI : Garanties de la créance fiscale
+SECTION 1 : Garanties directes
+Hypothèque légale..................................................................................................... 190
+Sûretés ...................................................................................................................... 191
+Séquestre ................................................................................................................ 191a
+Radiation du registre du commerce ......................................................................... 191b
+SECTION 2 : Inventaire fiscal
+Obligation d'établir un inventaire................................................................................ 192
+Objet de l'inventaire ................................................................................................... 193
+Procédure .................................................................................................................. 194
+Obligation de collaborer............................................................................................. 195
+Obligation de renseigner............................................................................................ 196
+Dispositions d'application........................................................................................... 197
+CINQUIEME PARTIE : Dispositions pénales
+TITRE PREMIER : Infractions de droit administratif
+Violation des obligations de procédure ...................................................................... 198
+Soustraction d'impôt .................................................................................................. 199
+Tentative .................................................................................................................... 200
+Instigation et complicité ............................................................................................. 201
+Dissimulation ou distraction de biens successoraux.................................................. 202
+Personnes morales.................................................................................................... 203
+Responsabilité des époux en cas de soustraction ..................................................... 204
+Autorités .................................................................................................................... 205
+Procédure .................................................................................................................. 206
+107
+
+641.11
+Article
+Prescription de la poursuite pénale............................................................................ 207
+Perception.................................................................................................................. 208
 TITRE DEUXIEME : Délits
 Escroquerie................................................................................................................ 209
-Détournement de l'impôt à la source ......................................................................... 210
-Prescription................................................................................................................ 211
-Renvois...................................................................................................................... 212
+Détournement de l'impôt à la source.......................................................................... 210
+Prescription ................................................................................................................ 211
+Renvois ...................................................................................................................... 212
 SIXIEME PARTIE : Dispositions transitoires et finales
 Evaluation officielle des immeubles ........................................................................... 213
-Déduction des pertes................................................................................................. 214
-Introduction de la taxation annuelle pour les personnes physiques........................... 215
+Déduction des pertes ................................................................................................. 214
+Introduction de la taxation annuelle pour les personnes physiques ........................... 215
 Introduction de la taxation annuelle postnumerando pour les personnes physiques
-a) Principes.............................................................................................................. 215a
-b) Dépôt d'une déclaration d'impôt .......................................................................... 215b
+a) Principes .............................................................................................................. 215a
+b) Dépôt d'une déclaration d'impôt........................................................................... 215b
 Introduction de la taxation annuelle pour les personnes morales
 assimilées aux personnes physiques selon l'ancien droit .......................................... 216
 Application du nouveau droit aux sociétés de capitaux et sociétés
-coopératives .............................................................................................................. 217
-Indemnités de l'assurance-chômage ....................................................................... 217a
+coopératives............................................................................................................... 217
+Indemnités de l'assurance-chômage........................................................................ 217a
 Bénéficiaires de contributions d'entretien pour enfants à charge............................. 217b
-Compensation des effets de la fluctuation de l'indice des prix..................................217c
-Fais de maladie, accidents ou invalidité .................................................................. 217d
-Assurances de capitaux acquittées au moyen d'une prime unique ......................... 217e
+Compensation des effets de la fluctuation de l'indice des prix ................................. 217c
+Fais de maladie, accidents ou invalidité................................................................... 217d
+Assurances de capitaux acquittées au moyen d'une prime unique.......................... 217e
 Gains en capital réalisés par les sociétés mixtes...................................................... 217f
-Compensation des effets de la fluctuation de l'indice des prix................................. 217g
-Prestations en capital .............................................................................................. 217h
-Adaptation des taux ...................................................................................................217i
-Adaptation au droit en matière d'impôt fédéral direct................................................. 218
-Abrogation ................................................................................................................. 219
+Compensation des effets de la fluctuation de l'indice des prix ................................. 217g
+Prestations en capital............................................................................................... 217h
+Adaptation des taux .................................................................................................. 217i
+Adaptation au droit en matière d'impôt fédéral direct ................................................. 218
+Abrogation.................................................................................................................. 219
 Référendum ............................................................................................................... 220
-Entrée en vigueur ...................................................................................................... 221
+Entrée en vigueur....................................................................................................... 221
 
-107
+108
