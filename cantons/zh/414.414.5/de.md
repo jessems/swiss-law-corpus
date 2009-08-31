@@ -1,81 +1,80 @@
 ---
 jurisdiction: "ZH"
 number: "414.414.5"
-title: "Reglement für den Instrumentalunterricht an der Pädagogischen Hochschule Zürich"
+title: "Reglement für den Instrumental- und Sologesangsunterricht an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2006-10-23"
-source: "https://zh.odat.ch/cc/414.414.5-055.html"
+version: "2009-09-01"
+source: "https://zh.odat.ch/cc/414.414.5-066.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23402"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Reglement für den Instrumentalunterricht an der Pädagogischen Hochschule Zürich
+Reglement für den Instrumental- und Sologesangsunterricht an der Pädagogischen Hochschule Zürich
 
-(vom 6. November 2006)[^1]
+(vom 6. Juli 2009)[^1]
 
-Die Schulleitung der Pädagogischen Hochschule beschliesst:
+Die Hochschulleitung,
 
-# I. Studienbetrieb
+gestützt auf § 24 des Fachhochschulgesetzes vom 2. April 2007[^2],
 
-###### § 1 Allgemeines
+beschliesst:
 
-Das Diplomstudium mit Musik setzt musikalische Kompetenzen voraus, zu denen die Fertigkeit auf einem Instrument gehört. Diese soll während des Studiums zu den für eine Lehrbefähigung in Musik erforderlichen instrumentalen Fähigkeiten (Ausgangskompetenz) weiterentwickelt werden.
+###### § 1 Grundsätzliches
 
-###### § 2 Umfang des Instrumentalunterrichts
+<sup>1</sup> Der Instrumentalunterricht ist Bestandteil des Fachs Musik. Studierende ohne Diplomfach Musik können keinen Instrumental- oder Sologesangsunterricht besuchen.
 
-<sup>1</sup> Der Instrumental-/Sologesangsunterricht wird als Einzelunterricht erteilt und soweit möglich während der 14 Wochen mit Semesterbetrieb durchgeführt. Pro Semester sind mindestens 12 Lektionen abzuhalten.
+<sup>2</sup> Der Instrumentalunterricht wird mit einer Prüfung abgeschlossen, deren Note ein Bestandteil der Diplomnote Musik ist.
 
-<sup>2</sup> Die Dauer einer Unterrichtslektion hängt von der Anzahl Unterrichtswochen ab. In der Regel beträgt sie 45 Minuten.
+###### § 2 Obligatorischer und fakultativer Instrumentalunterricht
 
-<sup>3</sup> Pro Semesterlektion werden 1,5 ECTS-Punkte vergeben. Die Anrechnung der ECTS-Punkte an die für das Diplom nötigen Punkte wird im Studienplan festgelegt.
+<sup>1</sup> Die obligatorischen Instrumentalmodule (Schulpraktische Liedbegleitung) werden von Dozierenden der Pädagogischen Hochschule Zürich (PHZH) erteilt. Zusätzlich wird fakultativer Instrumental- oder Sologesangsunterricht angeboten, der an der PHZH oder an einem der Kooperationsinstitute der PHZH stattfinden kann. Die Zuteilung erfolgt über das Ressort Instrumentalunterricht.
 
-###### § 3 Studierende mit Diplomfach Musik
+<sup>2</sup> Die obligatorischen Instrumentalmodule stehen in einem engen Zusammenhang mit der Fachdidaktik Musik. Die schulpraktische Liedbegleitung bildet einen Schwerpunkt. Für diesen obligatorischen Unterricht ist ein Harmonieinstrument zu wählen (Klavier, Gitarre oder Akkordeon).
 
-<sup>1</sup> Studierende mit Diplomfach Musik können den Instrumental- oder Sologesangsunterricht unentgeltlich belegen. Für die Studierenden der Vorschulstufe und der Primarstufe umfasst der unentgeltliche Unterricht maximal 6 Semesterlektionen, für die Studierenden der Sekundarstufe I maximal 9 Semesterlektionen. Dieser Unterricht kann auf ein oder auf zwei Instrumente (bzw. ein Instrument und Sologesang) verteilt werden.
+<sup>3</sup> Im fakultativen Unterricht können auch andere Instrumente oder Sologesang gewählt werden. Die Liste der angebotenen Instrumente wird vom Ressort Instrumentalunterricht festgelegt.
 
-<sup>2</sup> Für weitergehenden Unterricht wird eine Semestergebühr von Fr. 500 erhoben. Dieser ist auf maximal 4 Semesterlektionen begrenzt.
+<sup>4</sup> Der Instrumental- und Sologesangsunterricht wird in der Regel als Einzelunterricht während 14 Wochen des Semesterbetriebs durchgeführt. Eine Lektion dauert 45 Minuten. Fakultative Module, die auf die obligatorischen Module vorbereiten, werden in Kleingruppen von zwei bis drei Personen durchgeführt. Pro Semester können maximal zwei Module besucht werden.
 
-<sup>3</sup> Studierende in der Zusatzausbildung können 2 Semesterlektionen unentgeltlichen Instrumental- oder Sologesangsunterricht und zwei weitere Semesterlektionen gegen eine Semestergebühr von Fr. 500 belegen.
+<sup>5</sup> Die PHZH stellt keine Instrumente zur Verfügung.
 
-###### § 4 Studierende ohne Diplomfach Musik
+###### § 3 Gebühren
 
-<sup>1</sup> Studierende ohne Diplomfach Musik können gegen einen Semesterbeitrag von Fr. 500 Instrumental-/Sologesangsunterricht belegen. Der Unterricht ist auf maximal 4 Semesterlektionen begrenzt.
+<sup>1</sup> Der obligatorische Instrumentalunterricht ist unentgeltlich.
 
-<sup>2</sup> Studierende in der Zusatzausbildung können keinen Instrumental-/Sologesangsunterricht über die PHZH belegen.
+<sup>2</sup> Im fakultativen Instrumental- und Sologesangsunterricht können die Studierenden der Studiengänge Kindergarten, Kindergarten-/ Unterstufe und Primarstufe zwei Module unentgeltlich und vier weitere Module gegen eine Gebühr von Fr. 500 besuchen.
 
-<sup>3</sup> Für Erstsemestrige erfolgt die Rechnungsstellung erst nach der Wahl des Fächerprofils.
+<sup>3</sup> Studierende des Studiengangs Sekundarstufe I können im fakultativen Instrumental- und Sologesangsunterricht zwei Module unentgeltlich und fünf weitere Module gegen eine Gebühr von Fr. 500 besuchen.
 
-###### § 5 Standortbestimmung
+<sup>4</sup> Studierende eines Ergänzungsstudiums im Fach Musik können im fakultativen Instrumental- und Sologesangsunterricht zwei Module gegen eine Gebühr von Fr. 500 besuchen.
 
-Vor oder zu Beginn des ersten Diplom-Moduls Musik findet eine Standortbestimmung statt. Diese dient der persönlichen Einschätzung/Beratung in den Bereichen Stimme, Instrument, Bewegung und elementare Musiklehre (siehe Erläuterungen «Standortbestimmung»).
+<sup>5</sup> Die Gebühren verstehen sich pro Modul und Semester.
 
-###### § 6 Prüfung
+###### § 4 An- und Abmeldung
 
-<sup>1</sup> Einmal pro Semester besteht die Möglichkeit, auf dem persönlichen Instrument die Ausgangskompetenz prüfen zu lassen. Die erreichte Note ist Bestandteil der Diplomprüfung Musik ( <sup>1</sup>⁄<sub>3</sub> Instrument, <sup>2</sup>⁄<sub>3</sub> Schulmusik).
+<sup>1</sup> Für die fakultativen Vorbereitungsmodule, die obligatorischen Instrumentalmodule und den fakultativen Instrumental- und Sologesangsunterricht ist eine Anmeldung erforderlich. Die Anmeldung ist verbindlich und muss auf jedes Semester hin erneuert werden. Die Anmeldefristen, die vom Ressort Instrumentalunterricht publiziert werden, sind einzuhalten.
 
-<sup>2</sup> Im Übrigen gelten das Reglement über die Prüfungen an der PHZH sowie die Richtlinie über die Prüfungsmodalitäten an der PHZH.
+<sup>2</sup> Bei Abmeldungen, die nach Ablauf der Anmeldefrist erfolgen, bleibt die Gebühr von Fr. 500 geschuldet. Studierenden im fakultativen Instrumental- oder Sologesangsunterricht kann das Prorektorat Ausbildung, sofern die Umstände dies rechtfertigen, anstelle der Gebühr die Semesterkosten in Rechnung stellen (Fr. 1680 pro Semester).
 
-###### § 7 Ausgangskompetenz
+###### § 5 Unterrichtsbesuch
 
-Die erforderliche Ausgangskompetenz sowie die zugelassenen Instrumente werden gemäss Vorgaben des Fachbereichs Musik vom Prorektorat Ausbildung festgelegt (siehe Erläuterungen «Ausgangskompetenz»). Die PHZH stellt keine Instrumente zur Verfügung.
+<sup>1</sup> Studierende, die für den Instrumental- und Sologesangsunterricht angemeldet sind, sind verpflichtet, diesen regelmässig zu besuchen und sich darauf vorzubereiten. Wird der Unterricht mehr als zweimal pro Semester nicht besucht, ist die Dozentin oder der Dozent verpflichtet, das Ressort Instrumentalunterricht umgehend zu informieren.
 
-###### § 8 Leistungsnachweis
+<sup>2</sup> Ab der dritten Absenz werden die Kosten für diese und alle weiteren nicht besuchten Lektionen den betroffenen Studierenden in Rechnung gestellt (Fr. 120 pro Lektion). Bei begründeten Abwesenheiten, z. B. infolge gesundheitlicher Beeinträchtigungen oder Militärdienst, kann das Ressort Instrumentalunterricht die betroffenen Studierenden aufgrund entsprechender Belege von der Kostenpflicht befreien. Über weitere Folgen entscheidet das Prorektorat Ausbildung.
 
-Die Voraussetzungen für die Erfüllung des Leistungsnachweises werden durch das Prorektorat Ausbildung festgelegt.
+###### § 6 Weitere Bestimmungen
 
-###### § 9 Unterrichtsbesuch
+Das Prorektorat Ausbildung erlässt weitere Bestimmungen zum Instrumental- und Sologesangsunterricht (z. B. Verteilung der Module auf die verschiedenen Semester, Anzahl der obligatorischen Module, Inhalt der Module, Leistungsnachweise, ECTS-Punkte) und legt die Prüfungsmodalitäten und -anforderungen fest.
 
-Studierende, die für Instrumental-/Sologesangsunterricht eingeschrieben sind, sind verpflichtet, den Unterricht regelmässig zu besuchen und sich darauf vorzubereiten. Wird der Unterricht mehr als zweimal pro Semester nicht besucht, ist die Instrumentallehrperson verpflichtet, das Ressort Instrumentalunterricht umgehend zu informieren. Ab der 3. Absenz werden die Kosten für diese und alle weiteren nicht besuchten Lektionen den betreffenden Studierenden in Rechnung gestellt (Fr. 120/Lektion). Bei begründeten Abwesenheiten, zum Beispiel infolge gesundheitlicher Beeinträchtigungen oder Militärdienst, kann das Ressort Instrumentalunterricht die betroffenen Studierenden auf Grund entsprechender Belege von der Kostenpflicht befreien. Über weitere Folgen entscheidet das Prorektorat Ausbildung.
+###### § 7 Übergangsbestimmung
 
-# II. Schluss- und Übergangsbestimmungen
+<sup>1</sup> Dieses Reglement gilt für alle Studierenden, die ab Herbstsemester 2009 in die PHZH eintreten oder einem Studiengang ab Herbst 2009 zugeteilt sind.
 
-###### § 10 Übergangsbestimmung
+<sup>2</sup> Für Studierende, die im Herbstsemester 2009 ein Ergänzungsstudium im Fach Musik aufnehmen, kommt noch das Reglement für den Instrumentalunterricht vom 6. November 2006 zur Anwendung.
 
-Studierende, die ihr Studium an der PHZH vor dem Wintersemester 2006/07 aufgenommen haben und vor Eintritt in die PHZH von einer privaten Instrumentallehrperson unterrichtet worden sind, können bis zum Erreichen der Ausgangskompetenz diesen Privatunterricht weiterhin besuchen. Die betreffende Instrumentallehrperson muss im Besitz eines staatlich anerkannten Lehrdiploms sein und wird von den Studierenden privat bezahlt. Für Studierende mit Diplomfach Musik leistet der Staat an diese Kosten einen Beitrag von Fr. 580 pro Semester für das erste Instrument/Sologesang.
+###### § 8 Inkrafttreten
 
-###### § 11 Inkrafttreten
+Dieses Reglement tritt auf den 1. September 2009 in Kraft und wird in der kantonalen Gesetzessammlung und im Internet publiziert. Es ersetzt das Reglement für den Instrumentalunterricht an der Pädagogischen Hochschule Zürich vom 6. November 2006.
 
-Das Reglement ersetzt jenes vom 5. Juni 2003 und tritt auf das Wintersemester 2006/07 (23. Oktober 2006) in Kraft. Es wird in der kantonalen Gesetzessammlung und im Intranet der PHZH publiziert.
-
-[^1]: OS 61, 599. Vom Schulrat der Pädagogischen Hochschule genehmigt am 16. November 2006.
+[^1]: OS 64, 473.
+[^2]: LS 414.10.
