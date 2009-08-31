@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "725.1"
 title: "Dekret über das Baubewilligungsverfahren"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/107693/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/107701/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20365"
 format: "pdf"
 ---
@@ -16,7 +16,10 @@ Dekret
 über das Baubewilligungsverfahren
 (Baubewilligungsdekret, BewD)
 Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 143 Absatz 1 Buchstabe b des Baugesetzes vom 9. Juni 1985 [BSG 721.0],
+gestützt auf Artikel 143 Absatz 1 Buchstabe b des Baugesetzes vom 9. Juni 1985 [BSG 721.0] und Artikel
+99 der eidgenössischen Signalisationsverordnung vom 5. September 1979 (SSV [SR 741.21]), [Ingress
+Fassung vom 28. 1. 2009]
+
 auf Antrag des Regierungsrates,
 beschliesst:
 I. Allgemeines
@@ -52,229 +55,192 @@ Gemeindebehörde
 Gemeindebehörde im Sinne dieses Dekrets ist der Gemeinderat oder ein anderes im Gemeindereglement
 bezeichnetes Organ.
 II. Baubewilligungspflicht, Baubewilligungsfreiheit
-Art. 4
+Art. 4 [Fassung vom 28. 1. 2009]
 Bewilligungspflichtige Bauvorhaben
-1 Eine Baubewilligung ist – unter Vorbehalt von Artikel 5 – erforderlich für:
+Eine Baubewilligung ist unter Vorbehalt der nachfolgenden Bestimmungen erforderlich für Bauten,
+Anlagen und Einrichtungen nach Artikel 1a des Baugesetzes.
+Art. 5 [Fassung vom 28. 1. 2009]
+Baubewilligungsfreie Bauvorhaben
+1. Allgemein
+Keiner Baubewilligung bedürfen
 
 a
 
-Gebäude und Gebäudeteile,
+Bauvorhaben, die nach der eidgenössischen Gesetzgebung nicht der kantonalen Bauhoheit
+unterliegen,
 
 b
 
-andere bauliche Anlagen, wie
-1. Tankanlagen, Speicheranlagen der öffentlichen Gasversorgung, Zapfsäulen für Treibund Schmierstoffe,
-2. Türme, Kamine, Antennenmasten, Parabolantennen,
-3. feste Einfriedigungen, Stütz- und Futtermauern, äussere Kellereingänge, Rampen,
-Schwimmbassins,
-4. Biogasanlagen und Jauchegruben,
-5. private Strassen und andere oberirdische Anlagen der Baulanderschliessung
-(Zufahrten, Leitungen), Abstellplätze für Motorfahrzeuge,
-6. Hafen- und Landeanlagen, Ein- und Auswasserungsanlagen für Boote (Slipanlagen),
-Bootsanbindestellen, Schiffsbojen, Anlagen für die Ausübung des Bade- und
-Wassersports,
-7. Luftseilbahnen, Skilifte und Schrägaufzüge,
+Bauvorhaben, die durch andere Gesetzgebungen umfassend geregelt sind und deren
+Bewilligung in einem Verfahren erfolgt, welches die Einsprachemöglichkeit entsprechend der
+Baugesetzgebung vorsieht.
+
+Art. 6 [Fassung vom 28. 1. 2009]
+2. Einzelne Bauvorhaben
+1 Keiner Baubewilligung bedürfen unter Vorbehalt von Artikel 7
+
+a
+
+unbeheizte Kleinbauten mit einer Grundfläche von höchstens zehn Quadratmetern und einer
+Höhe von höchstens 2,50 Metern, die weder bewohnt sind noch gewerblich genutzt werden und
+die funktionell zu einer Hauptbaute gehören;
+
+b
+
+kleine Nebenanlagen wie mobile Einfriedungen, kurze Sichtschutzwände bis zu zwei Metern
+Höhe, Unterstände bei Haltestellen des öffentlichen Verkehrs, Feuerstellen, auf zwei Seiten
+offene, ungedeckte Gartensitzplätze, unbeheizte Schwimmbecken bis zu 15 Quadratmeter
+Fläche, beheizte Schwimmbecken bis zu acht Kubikmeter Inhalt, Pergolen, Gartencheminées,
+Brunnen, Teiche, künstlerische Plastiken, Sandkästen für Kinder, Gehege oder kleine Ställe für
+einzelne Kleintiere;
 
 c
 
-Materialentnahmestellen (Steinbrüche, Kies- und Lehmgruben u. dgl.),
+das Unterhalten und Ändern (einschliesslich Umnutzen) von Bauten und Anlagen, wenn keine
+bau- oder umweltrechtlich relevanten Tatbestände betroffen sind;
 
 d
 
-Lagerplätze für gewerbliche und industrielle Erzeugnisse, Bau- und andere Materialien,
-Abstellplätze für Mobilheime, Wohnwagen oder Boote, Ablagerungsplätze für ausgediente
-Fahrzeuge, Maschinen und Geräte sowie für Abfälle, Bauschutt und Aushubmaterial jeder Art
-(Deponien),
+bauliche Änderungen im Gebäudeinnern, die nicht mit einer baubewilligungspflichtigen
+Nutzungsänderung verbunden sind und nicht die Brandsicherheit betreffen;
 
 e
 
-Campingplätze,
+bis zu 0,8 Quadratmeter grosse Parabolantennen, wenn sie die gleiche Farbe haben wie die
+Fassade, an der sie angebracht sind;
 
 f
 
-das Aufstellen von mobilen Wohnheimen, Wohnwagen, Zelten und dergleichen ausserhalb eines
-bewilligten Campingplatzes für die Dauer von mehr als drei Monaten im Kalenderjahr am
-gleichen Ort,
+Anlagen zur Gewinnung erneuerbarer Energie, wenn sie an Gebäuden angebracht oder als
+kleine Nebenanlage zu Gebäuden installiert werden und den kantonalen Richtlinien entsprechen;
 
 g
 
-Terrainveränderungen (Auffüllungen und Abgrabungen) von mehr als 1,20 m Höhe,
+bis zu zwei höchstens 0,8 Quadratmeter grosse Dachflächenfenster pro Hauptdachfläche;
 
 h
 
-die Beseitigung der natürlichen Pflanzendecke für den Bau oder den Ausbau von Skipisten,
-ausgenommen die Behebung einzelner örtlich begrenzter Gefahrenstellen auf einer Fläche von
-höchstens 500 m2,
+das Abbrechen von baubewilligungsfreien Bauten und Anlagen;
 
 i
 
-das Trockenlegen geschützter Feuchtgebiete,
+bis zu 1,20 Meter hohe Einfriedungen, Stützmauern, Schrägrampen und Terrainveränderungen
+zur Umgebungsgestaltung bis zu 100 Kubikmeter Inhalt;
 
 k
 
-die technische Beschneiung einer Fläche und die dazu gehörigen festen Anlagen, [Fassung vom
-5. 9. 2000]
+das Aufstellen mobiler Einrichtungen der bodenabhängig produzierenden Landwirtschaft
+(unbeheizte Plastiktunnel, Schutzabdeckungen für Kulturen und ähnliche Einrichtungen) während
+einer Dauer von bis zu neun Monaten pro Kalenderjahr;
 
 l
 
-generelle Überzeitbewilligungen von Gastgewerbebetrieben. [Eingefügt am 10. 4. 2000]
+Automaten sowie kleine Behälter mit bis zu zwei Kubikmeter Inhalt wie Robidogs,
+Kompostbehälter, Verteilkabinen und Ähnliches;
 
-2 Einer Baubewilligung bedarf jede wesentliche Änderung der Bauten und Anlagen nach Absatz 1. Als
-
-wesentliche Änderung gilt insbesondere [Absatz 2 Fassung vom 6. 9. 2000]
-a
-
-die äussere Umgestaltung, wie die Änderung von Fassaden (einschliesslich wichtiger
-Stilelemente) oder der Dachform (einschliesslich von Aufbauten, Einschnitte,
-Dachflächenfenster), die Wahl nicht ortsüblicher Materialien oder Anstriche, bei Baudenkmälern
-auch die Änderung der Umgebung,
-
-b
-
-die Änderung von inneren Bauteilen, Raumstrukturen und festen Ausstattungen in
-schützenswerten Baudenkmälern,
-
-c
-
-die Änderung von Raumstrukturen in erhaltenswerten Baudenkmälern,
-
-d
-
-die Änderung der Zweckbestimmung und die Erneuerung von Bauten und Anlagen, wenn durch
-diese Änderungen baurechtlich relevante Tatbestände betroffen werden, wie bei Änderungen
-[Buchstabe d entspricht dem bisherigen Buchstaben b.]
-
-1. an Bauten, welche über eine Baulinie hinausragen,
-2. welche die Zonenvorschriften, die Umweltschutzgesetzgebung oder die
-Abstandsvorschriften berühren,
-3. welche zu einer wesentlichen Mehrbelastung der Erschliessungsanlagen führen,
-
-e
-
-der Abbruch von Gebäuden und Gebäudeteilen sowie die Beseitigung oder
-Ausserbetriebsetzung von oberirdischen Anlagen der Baulanderschliessung. [Entspricht dem
-bisherigen Buchstaben c.]
-
-Art. 5
-Bewilligungsfreie Bauvorhaben
-1 Keiner Baubewilligung bedürfen
-
-a
-
-Bauten und Anlagen, die nach der eidgenössischen Gesetzgebung nicht der kantonalen
-Bauhoheit unterliegen,
-
-b
-
-Bauten und Anlagen, deren Bewilligung nach der Gesetzgebung Gegenstand eines besonderen
-Verfahrens ist, sofern dieses die Einsprachemöglichkeit entsprechend diesem Dekret vorsieht,
-
-c
-
-ausser in Ortsbildschutzgebieten und an Baudenkmälern [Buchstabe c Fassung vom 6. 9. 2000]
-1. einzelne Parabolantennen bis 60 cm Durchmesser an Fassaden in deren Farbe,
-2. bis zu zwei höchstens 0,8 m2 grosse Dachflächenfenster pro Hauptdachfläche,
-
-d
-
-Anlagen der Garten- oder Aussenraumgestaltung wie Brunnen, Teiche, künstlerische Plastiken,
-
-e
-
-Einfriedungen, Stütz- und Futtermauern sowie Schrägrampen, je bis 1,20 m Höhe,
-
-f
-
-die Einrichtung und Abänderung von selbständigen Feuerstellen und Gartencheminées,
-
-g
-
-Änderungen im Innern eines Gebäudes, die mit keiner baubewilligungspflichtigen
-Nutzungsänderung verbunden sind, keine baubewilligungspflichtigen Änderungen der äusseren
-Gestaltung des Baus bewirken und keine inneren Bauteile, Raumstrukturen und festen
-Ausstattungen eines schützenswerten Baudenkmals bzw. keine Raumstrukturen eines
-erhaltenswerten Baudenkmals betreffen, [Fassung vom 6. 9. 2000]
-
-h
-
-kleine Nebenanlagen wie mindestens auf zwei Seiten offene, ungedeckte Gartensitzplätze,
-Sandkästen und Planschbecken für Kinder, Pergolen, Fahrradunterstände, Werkzeugtruhen,
-Ställe oder Gehege für einzelne Kleintiere,
-
-i
-
-Fahrnisbauten wie Festhütten, Zirkuszelte, Tribünen und die Lagerung von Material bis zu einer
-Dauer von drei Monaten,
-
-k
-
-das Abstellen von Fahrzeugen des fahrenden Volkes bis zu einer Dauer von sechs Monaten, an
-den von der Gemeindebehörde mit Zustimmung der Grundeigentümerinnen und
-Grundeigentümer erlaubten Standorten,
-
-l
-
-auf bestehenden Abstellflächen das Aufstellen einzelner Mobilheime, Wohnwagen oder Boote
-während der Nichtbetriebszeit, sofern ausreichende Abstellplätze für Motorfahrzeuge verbleiben
-und weder Umgebung noch Aussenbereiche erheblich beeinträchtigt werden,
-
-m mobile Einrichtungen der Landwirtschaft wie Plastiktunnel und ähnliche Einrichtungen bis zu
-einer Dauer von sechs Monaten,
+m das Aufstellen von Fahrnisbauten wie Festhütten, Zirkuszelte, Tribünen sowie das Lagern von
+Material während einer Dauer von bis zu drei Monaten pro Kalenderjahr;
 n
 
-... [Aufgehoben am 4. 6. 2008]
+das Aufstellen während der Nichtbetriebszeit von einzelnen Mobilheimen, Wohnwagen oder
+Booten auf bestehenden Abstellflächen;
 
 o
 
-kleine Nebenanlagen zu Strassen wie Unterstände bei Haltestellen, Behälter für das
-Winderdienststreugut,
+das Aufstellen einer kleinen Fahrnisbaute wie eine Verpflegungs- und Verkaufsstätte, eine
+Servicestation für Sport- und Freizeitgeräte oder ein Kleinskilift während einer Dauer von bis zu
+sechs Monaten pro Kalenderjahr;
 
 p
 
-Automaten sowie kleine Behälter wie Robidogs, Kompostbehälter und ähnliches, bis 2 m3 Inhalt,
+das Abstellen von Fahrzeugen von Fahrenden während einer Dauer von bis zu sechs Monaten
+pro Kalenderjahr an Standorten, welche die Gemeindebehörde mit Zustimmung der
+Grundeigentümerinnen und Grundeigentümer zur Verfügung stellt;
 
 q
 
-alle kleinen Bauvorhaben, die von geringerer Bedeutung sind als die in Artikel 4 umschriebenen.
+unterirdische Leitungen für Hausanschlüsse;
 
-2 Stören baubewilligungsfreie Bauten und Anlagen die öffentliche Ordnung (Art. 45 Abs. 2 Bst. c BauG
+r
 
-[BSG 721.0]), so ordnet die Baupolizeibehörde die erforderlichen baupolizeilichen Massnahmen an,
-insbesondere im Interesse der Sicherheit und Gesundheit sowie des Ortsbild- und Landschaftsschutzes.
+Pflanzungen;
 
-Art. 6
-Energiekollektoren
-1 Anlagen zur Gewinnung erneuerbarer Energie (Energiekollektoren) sind baubewilligungsfrei, wenn sie
+s
 
-an Gebäuden angebracht oder als kleine Nebenanlagen zu Gebäuden installiert werden. Absatz 2 bleibt
-vorbehalten.
-2 In Schutzgebieten und an Schutzobjekten sind Energiekollektoren immer baubewilligungspflichtig.
+das Aufstellen von Stühlen und Tischen von Gastgewerbebetrieben während einer Dauer von bis
+zu acht Monaten pro Kalenderjahr mit Zustimmung der Gemeindebehörden auf öffentlichem
+Grund oder an Standorten, welche private Grundeigentümerinnen und Grundeigentümer zur
+Verfügung stellen.
 
-3 Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 29. 10. 1997] und die
+2 Baubewilligungsfrei sind auch alle Vorhaben, die von gleicher oder geringerer Bedeutung sind als die in
 
-zuständige Stelle der Bau-, Verkehrs- und Energiedirektion [Fassung vom 29. 10. 1997] geben gemeinsam
-Empfehlungen heraus, wie die Anlagen angeordnet werden können, ohne das Ortsbild oder das
-Landschaftsbild zu beeinträchtigen. Dabei sind die betroffenen Fachorganisationen anzuhören.
-4 Beeinträchtigt ein bewilligungsfreier Energiekollektor das Ortsbild oder das Landschaftsbild und weicht
+Absatz 1 genannten Vorhaben.
+Art. 6a [Eingefügt am 28. 1. 2009]
+3. Strassenreklamen
+1 Keiner Baubewilligung bedürfen unter Vorbehalt von Artikel 7
 
-er von den in Absatz 3 erwähnten Empfehlungen wesentlich ab, ordnet die Baupolizeibehörde die
-erforderlichen baupolizeilichen Massnahmen an.
-Art. 7
-Besondere Gesetzgebung
-1 Das Baubewilligungsverfahren ist auch durchzuführen, wenn die besondere Gesetzgebung dies
-
-verlangt, insbesondere für
 a
 
-Änderungen, welche die Brandsicherheit in Frage stellen,
+Firmenanschriften oder Firmensignete an oder vor den Fassaden bis zu insgesamt 1,2
+Quadratmetern pro Gebäudeseite, wenn sie flach an der Fassade angebracht oder unmittelbar
+vor der Fassade parallel dazu aufgestellt werden,
 
 b
 
-Aussen- und Schwimmbadheizungen, Warmluftvorhänge, Lüftungs- und Klimaanlagen.
+innerorts eine Fahne mit Firmenanschrift oder Firmensignet pro Betrieb,
 
-2 Ausserdem bleiben für alle Bauvorhaben die nach besonderer Gesetzgebung geltenden Vorschriften
+c
 
-und erforderlichen weiteren Verfügungen vorbehalten.
+Fahnen und Flaggen, sofern es sich um Hoheitszeichen handelt,
+
+d
+
+Reklamen in Schaufenstern und Schaukästen,
+
+e
+
+Eigenreklamen an oder vor den Fassaden bis zu insgesamt 1,2 Quadratmetern pro
+Gebäudeseite, wenn sie flach an der Fassade angebracht oder unmittelbar vor der Fassade
+parallel dazu aufgestellt werden,
+
+f
+
+Angebotstafeln beim Eingang von Betrieben, sofern sie nur während der
+Geschäftsöffnungszeiten aufgestellt sind,
+
+g
+
+bis zu insgesamt 1,2 Quadratmetern grosse Werbeanlagen für den Verkauf oder für
+Dienstleistungen auf landwirtschaftlichen Produktionsbetrieben,
+
+h
+
+innerorts auf Baugrundstücken Unternehmerreklamen sowie Vermietungs- und
+Verkaufsreklamen bis zu insgesamt zwölf Quadratmetern ab Baubeginn bis sechs Monate nach
+Bauabnahme,
+
+i
+
+innerorts Reklamen für Veranstaltungen, Wahlen und Abstimmungen während höchstens sechs
+Wochen vor und bis fünf Tage nach der Veranstaltung.
+
+2 Baubewilligungsfrei sind auch alle Vorhaben, die von gleicher oder geringerer Bedeutung sind als die in
+
+Absatz 1 genannten Vorhaben.
+Art. 7 [Fassung vom 28. 1. 2009]
+Einschränkung der Baubewilligungsfreiheit
+1 Liegt ein Bauvorhaben nach Artikel 6 oder 6a ausserhalb der Bauzone und ist es geeignet, die
+
+Nutzungsordnung zu beeinflussen, indem es zum Beispiel den Raum äusserlich erheblich verändert, die
+Erschliessung belastet oder die Umwelt beeinträchtigt, ist es baubewilligungspflichtig.
+2 Betrifft ein Bauvorhaben nach Artikel 6 und 6a den geschützten Uferbereich, den Wald, ein Naturschutz-
+
+oder Ortsbildschutzgebiet, ein Naturschutzobjekt, ein Baudenkmal oder dessen Umgebung und ist das
+entsprechende Schutzinteresse betroffen, ist es baubewilligungspflichtig.
+3 Anlagen zur Gewinnung erneuerbarer Energie nach Artikel 6 Absatz 1 Buchstabe f an schützenswerten
+
+und an erhaltenswerten Baudenkmälern nach Artikel 10c Absatz 1 des Baugesetzes erfordern eine
+Baubewilligung.
 III. Zuständigkeit
 Art. 8
 Grundsatz
@@ -291,6 +257,7 @@ Gastgewerbebetriebe und für Bauvorhaben, die für Zwecke der Gemeinde bestimmt 
 Voraussetzungen von Artikel 9 Absatz 2 vorliegen.
 Art. 9
 Zuständigkeit der kleinen Gemeinden
+
 1 Die Baubewilligungskompetenz der kleinen Gemeinden nach Artikel 33 Absatz 2 des Baugesetzes [BSG
 
 721.0] ist beschränkt auf Bauvorhaben, die neben der Baubewilligung nicht mehr erfordern als
@@ -302,7 +269,8 @@ Kanalisation,
 
 b
 
-den Anschluss an das PTT-Leitungsnetz, die Gemeinschaftsantennenanlagen und dergleichen,
+den Anschluss an Fernmeldeanlagen, Gemeinschaftsantennenanlagen und dergleichen,
+[Fassung vom 28. 1. 2009]
 
 c
 
@@ -344,7 +312,6 @@ Strassengesetzes vom 4. Juni 2008 (SG [BSG 732.11]). [Fassung vom 4. 6. 2008]
 2 Die Baubewilligungskompetenz der kleinen Gemeinden entfällt und die Regierungsstatthalterin oder der
 
 Regierungsstatthalter ist zuständig, wenn das Vorhaben eine Umweltverträglichkeitsprüfung erfordert oder
-
 die Baukosten eine Million Franken übersteigen. Die Justiz-, Gemeinde- und Kirchendirektion kann diesen
 Betrag dem Baukostenindex anpassen.
 3 Ist sie nicht offensichtlich selbst zuständig, stellt die kleine Gemeinde der Regierungsstatthalterin oder
@@ -384,7 +351,8 @@ Art. 11
 a
 
 Name und Adresse der Grundeigentümerin oder des Grundeigentümers, der Bauherrschaft
-(allenfalls der Vertreterin oder des Vertreters) sowie der Projektverfassenden,
+(allenfalls der Vertreterin oder des Vertreters), der Projektverfassenden sowie der für die
+baupolizeiliche Selbstdeklaration verantwortlichen Person, [Fassung vom 28. 1. 2009]
 
 b
 
@@ -441,14 +409,17 @@ Objekt oder ein anderes Objekt des besonderen Landschaftsschutzes nach einem Inv
 Art. 12
 Situationsplan
 1. Form
-1 Der Situationsplan ist im vermessenen Kantonsgebiet auf einer vom Kreisgeometer unterzeichneten
+1 Der Situationsplan ist im vermessenen Kantonsgebiet auf einer von der Nachführungsgeometerin oder
 
-Kopie des Grundbuchplanes zu erstellen. Wo die Grundbuchvermessung noch fehlt, zeichnen die
-Projektverfassenden den Situationsplan mit den Eintragungen, wie sie einem Grundbuchplan entsprechen.
-2 Die Projektverfassenden haben im Situationsplan die nach Artikel 13 verlangten baupolizeilichen
+vom Nachführungsgeometer unterzeichneten Kopie des Plans für das Grundbuch zu erstellen. Wo die
+amtliche Vermessung noch fehlt, zeichnen die Projektverfasserinnen und Projektverfasser den
+Situationsplan mit den Eintragungen, wie sie einem Plan für das Grundbuch entsprechen. [Fassung vom
+28. 1. 2009]
+2 Die Projektverfasserinnen und Projektverfasser haben im Situationsplan die nach Artikel 13 verlangten
 
-Angaben einzutragen. Diese sind durch die Verwendung einer besonderen Farbe deutlich von den von der
-Kreisgeometerin oder vom Kreisgeometer bescheinigten Eintragungen zu unterscheiden.
+baupolizeilichen Angaben einzutragen. Diese sind durch die Verwendung einer besonderen Farbe deutlich
+von den von der Nachführungsgeometerin oder vom Nachführungsgeometer bescheinigten Eintragungen
+zu unterscheiden. [Fassung vom 28. 1. 2009]
 3 Das zuständige Gemeindeorgan bestätigt auf dem Plan die Richtigkeit und die Vollständigkeit der
 
 baupolizeilichen Eintragungen, im nicht vermessenen Kantonsgebiet die Richtigkeit des gesamten
@@ -465,7 +436,8 @@ bewilligten Bauten und Anlagen,
 b
 
 die Nutzungszone, in welcher das Baugrundstück liegt, das Gefahrengebiet, das Schutzgebiet,
-das Immissionsgebiet oder den Übergangsbereich (Art. 6, 86 und 87 BauG [BSG 721.0]),
+den geschützten Uferbereich, das Immissionsgebiet oder den Übergangsbereich (Art. 6, 86, 87
+BauG und Art. 4a WBG [BSG 751.11]), [Fassung vom 28. 1. 2009]
 
 c
 
@@ -498,8 +470,8 @@ eingezeichneten Bau- und Strassenlinien, Höhenkoten und öffentlichen Leitungen
 
 i
 
-die Gewässer, den Uferschutzbereich, die Abstandslinie und das Überflutungsgebiet (Art. 7 Abs.
-2 WBG [BSG 751.11]).
+die Gewässer, die Abstandslinie und das Überflutungsgebiet (Art. 7 Abs. 2 WBG). [Fassung vom
+28. 1. 2009]
 
 Art. 14
 Projektpläne
@@ -574,8 +546,8 @@ beurteilen erlaubt, ob das Vorhaben den im Baubewilligungsverfahren zu prüfende
 entspricht. Zuständig ist
 a
 
-die Behörde, welche eine Überbauungsordnung genehmigt, die als Baubewilligung gilt (Art. 1
-Abs. 4 BauG [BSG 721.0]), oder
+die Behörde, welche eine Überbauungsordnung genehmigt, die als Baubewilligung gilt (Art. 88
+Abs. 6 BauG [BSG 721.0]), [Fassung vom 28. 1. 2009] oder
 
 b
 
@@ -601,7 +573,6 @@ die gestellten Profile wesentlich von den Projektplänen abweichen, ist die Beka
 Behebung des Mangels zu wiederholen mit entsprechender Verlängerung der Einsprachefrist.
 V. Vorläufige Prüfung
 Art. 17
-
 Prüfung durch die Gemeindeverwaltung
 1 Innert sieben Arbeitstagen nach Eingang der Baueingabe und nach erfolgter Profilierung nimmt die
 
@@ -635,6 +606,7 @@ Hat es offenkundige materielle Mängel, für deren Beurteilung sie selber zustä
 30 Tagen ab.
 VI. Materielle Prüfung
 Art. 19 [Fassung vom 25. 11. 2004]
+
 Bauvorhaben ausserhalb der Bauzone
 Betrifft ein Gesuch ein Bauvorhaben ausserhalb der Bauzone, stellt es die Baubewilligungsbehörde der
 zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion zum Entscheid über die Zonenkonformität
@@ -674,7 +646,13 @@ Missachtung von Vorschriften über Vorkehren im Interesse Behinderter,
 
 e
 
-Verletzung von Umweltvorschriften.
+Verletzung von Umweltvorschriften,
+
+f
+
+Gefährdung durch Naturgefahren in roten und blauen Gefahrengebieten, in Gefahrengebieten mit
+noch nicht bestimmter Gefahrenstufe und bei besonders sensiblen Bauten in gelben
+Gefahrengebieten. [Eingefügt am 28. 1. 2009]
 
 2 Wo leistungsfähige örtliche Fachstellen bestehen, können diese konsultiert werden.
 3 Betrifft ein Bauvorhaben ein Objekt oder die Umgebung eines Objektes, das Gegenstand eines
@@ -699,6 +677,7 @@ Stellungnahme.
 Gesuch ohne Bekanntmachung ab, sofern sie ihre Beurteilung nicht geändert hat.
 VII. Bekanntmachung, Auflage
 Art. 25
+
 Zeitpunkt der Bekanntmachung
 Die Baubewilligungsbehörde kann bis nach der materiellen Prüfung mit der Bekanntmachung des
 Gesuchs zuwarten, sofern die Gesuchstellenden diese nicht früher verlangen.
@@ -738,92 +717,87 @@ die für das Bauvorhaben beanspruchten Ausnahmen,
 f
 
 die Bekanntgabe von Ort und Zeit der Auflage der Gesuchsakten, der Einsprachemöglichkeit, der
-Einsprachestelle und der Einsprachefrist sowie
+Einsprachestelle und der Einsprachefrist,
 
 g
 
 die Androhung der Verwirkung von Lastenausgleichsansprüchen, die der Gemeindebehörde
-nicht innert der Einsprachefrist angemeldet werden (Art. 31 Abs. 4 Bst. a BauG).
-
-Art. 27
-Kleine Baubewilligung ohne Veröffentlichung
-1 Für die kleine Baubewilligung genügt die Mitteilung an die Nachbarinnnen und Nachbarn, und zwar im
-
-Falle folgender Bauvorhaben:
-a
-
-Kleinbauten, kleinere Gebäudeerweiterungen,
-
-b
-
-die wesentlichen Änderungen nach Artikel 4 Absatz 2, ausgenommen jedoch wesentliche
-Abweichungen von Art oder Mass der zulässigen Nutzung sowie Änderungen an Baudenkmälern
-oder ihrer Umgebung,
-
-c
-
-Bauten, die ohne die Absicht bleibenden Bestandes aufgestellt werden (Fahrnisbauten),
-
-d
-
-das Aufstellen von mobilen Wohnheimen, Wohnwagen, Zelten und dergleichen,
-
-e
-
-Terrainveränderungen,
-
-f
-
-Zapfsäulen für Treib- und Schmierstoffe,
-
-g
-
-Kamine, die nicht freistehen und freistehende Kamine bis zu 5 m Höhe,
+nicht innert der Einsprachefrist angemeldet werden (Art. 31 Abs. 4 Bst. a BauG),
 
 h
 
-Antennen für den Empfang elektronischer Massenmedien,
+den Hinweis, dass Kollektiveinsprachen und vervielfältigte oder weitgehend identische
+Einsprachen anzugeben haben, wer befugt ist, die Einsprechergruppe rechtsverbindlich zu
+vertreten, [Eingefügt am 28. 1. 2009]
 
 i
 
-feste Einfriedigungen, Stütz- und Futtermauern, Rampen, äussere Kellereingänge, kleine
-Schwimmbassins,
+den Hinweis, dass Verfügungen und Entscheide im Amtsanzeiger oder im Amtsblatt veröffentlicht
+werden können, wenn die Postzustellung wegen der grossen Zahl der Einsprachen mit
+unverhältnismässigem Aufwand verbunden wäre. [Eingefügt am 28. 1. 2009]
 
-k
+Art. 27 [Fassung vom 28. 1. 2009]
+Kleine Baubewilligung ohne Veröffentlichung
+1 Betrifft ein baubewilligungspflichtiges Bauvorhaben nur die Nachbarinnen und Nachbarn, genügt die
 
-Biogasanlagen und Jauchegruben,
+Mitteilung an diese Personen. Als solche Bauvorhaben gelten unter Vorbehalt von Absatz 5 insbesondere
+a
 
-l
+Kleinbauten, Nebenbauten und Nebenanlagen,
 
-private Strassen und andere oberirdische Anlagen der Baulanderschliessung (Zufahrten,
-Leitungen), einzelne Abstellplätze für Motorfahrzeuge,
+b
 
-m Schrägaufzüge der privaten Erschliessung.
-2 Die Mitteilung erfolgt mit eingeschriebenem Brief und enthält die in Artikel 26 Absatz 3 genannten
+Unterhaltsarbeiten und Änderungen,
 
-Angaben.
-3 Die Mitteilung kann unterbleiben, soweit die Gesuchstellenden die schriftliche Zustimmung betroffener
+c
 
-Nachbarinnen und Nachbarn vorgelegt haben. In diesem Fall entscheidet die Baubewilligungsbehörde
-innert 30 Tagen nach Erhalt der nötigen Unterlagen und nach Eingang der weiteren Entscheide.
-Vorbehalten bleibt Artikel 2a Absatz 2 Buchstabe b des Baugesetzes [BSG 721.0].
-4 Kann der Kreis der betroffenen Nachbarinnen und Nachbarn nicht eindeutig bestimmt werden, ist das
+Einfriedungen, Stützmauern, Schrägrampen und Terrainveränderungen,
 
-Gesuch zu veröffentlichen.
+d
+
+Fahrnisbauten,
+
+e
+
+oberirdische Anlagen zur Baulanderschliessung,
+
+f
+
+Strassenreklamen.
+
+2 Betrifft ein baubewilligungspflichtiges Bauvorhaben nur innere Bauteile, Raumstrukturen, feste
+
+Ausstattungen in schützenswerten Baudenkmälern oder Raumstrukturen in erhaltenswerten
+Baudenkmälern, genügt die Mitteilung an die zuständige kantonale Fachstelle und an die privaten
+Organisationen nach Artikel 38 Absatz 1 Buchstabe b des Gesetzes vom 8. September 1999 über die
+Denkmalpflege (Denkmalpflegegesetz, DPG [BSG 426.41]).
+3 Die Mitteilung an die Nachbarinnen und Nachbarn sowie an die privaten Organisationen erfolgt mit
+
+eingeschriebenem Brief und enthält die in Artikel 26 Absatz 3 genannten Angaben. Die Mitteilung an die
+kantonale Fachstelle erfolgt mit gewöhnlicher Post und unter Beilage einer Kopie der Gesuchsunterlagen.
+4 Die Mitteilung kann unterbleiben, wenn die betroffenen Nachbarinnen und Nachbarn, die privaten
+
+Organisationen sowie die kantonale Fachstelle dem Bauvorhaben schriftlich zugestimmt haben. In diesem
+Fall entscheidet die Baubewilligungsbehörde innert 30 Tagen nach Erhalt der nötigen Unterlagen und nach
+
+Eingang der weiteren Verfügungen, Amts- und Fachberichte. Vorbehalten bleibt Artikel 2a Absatz 2
+Buchstabe b des Baugesetzes.
 5 Die Erteilung der Baubewilligung als kleine Baubewilligung ist nicht möglich, wenn
 
 a
 
-das Bauvorhaben mit einem andern zusammenhängt, das veröffentlicht werden muss,
+der Kreis der betroffenen Nachbarinnen und Nachbarn und die privaten Organisationen nicht
+eindeutig bestimmt werden können,
 
 b
 
-die Gesetzgebung eine Veröffentlichung vorsieht, [Fassung vom 29. 4. 1996]
+die Gesetzgebung eine Veröffentlichung vorsieht,
 
 c
 
-wesentliche öffentliche Interessen berührt werden, insbesondere solche des Natur-, Heimat- oder
-Landschaftsschutzes, der Verkehrssicherheit oder der Ortsplanung.
+andere als die in Absatz 2 genannten wesentliche öffentliche Interessen berührt werden,
+insbesondere solche des Natur-, Ortsbild- oder Landschaftsschutzes, der Verkehrssicherheit, der
+Hindernisfreiheit oder der Ortsplanung.
 
 Art. 28
 Auflage
@@ -831,34 +805,9 @@ Das Gesuch, die zugehörigen Pläne und die weiteren Unterlagen sind bis zum Abl
 nach Artikel 31 bei der Gemeindeverwaltung zur Einsichtnahme aufzulegen.
 VIII. Einsprache, Rechtsverwahrung
 Art. 29
-Einsprachebefugnis
-Zur Einsprache sind befugt
-a
-
-Personen, welche durch das Bauvorhaben unmittelbar in eigenen schützenswerten Interessen
-betroffen sind,
-
-b
-
-private Organisationen in Form einer juristischen Person, soweit die Wahrung von Anliegen des
-Baugesetzes nach den Statuten zu ihren dauernden Hauptaufgaben gehört und sie zum
-Zeitpunkt der Bekanntmachung des Bauvorhabens mindestens fünf Jahre bestanden haben,
-
-c
-
-die Behörden der Gemeinden und die Organe von Gemeindeverbindungen, des Kantons
-[Fassung vom 25. 11. 2004] und des Bundes.
-
+... [Aufgehoben am 28. 1. 2009]
 Art. 30
-
-Einsprachegründe
-1 Die Personen im Sinne von Artikel 29 Buchstabe a müssen an jeder Rüge ein eigenes schutzwürdiges
-
-Interesse haben.
-2 Die privaten Organisationen können Rügen zur Wahrung ihres statutarischen Zweckes geltend machen.
-3 Die Behörden und Organe können Rügen zur Wahrung der ihnen anvertrauten öffentlichen Interessen
-
-geltend machen.
+... [Aufgehoben am 28. 1. 2009]
 Art. 31
 Frist und Form
 1 Die Einsprachefrist beträgt 30 Tage und beginnt mit der ersten Veröffentlichung bzw. mit der Zustellung
@@ -867,9 +816,8 @@ der schriftlichen Mitteilung.
 2 Die Einsprachen sind schriftlich und begründet, im Doppel, bei der Baubewilligungsbehörde
 
 einzureichen.
-3 Kollektiveinsprachen und vervielfältigte Einzeleinsprachen sind nur rechtsgültig, wenn sie angeben, wer
+3 ... [Aufgehoben am 28. 1. 2009]
 
-die Einsprechergruppe rechtsverbindlich zu vertreten befugt ist.
 Art. 32
 Rechtsverwahrung
 1 Die Rechtsverwahrung bezweckt die Orientierung der Gesuchstellenden und der Behörden über
@@ -910,8 +858,16 @@ Bauentscheid
 und den nach anderen Gesetzen im Baubewilligungsverfahren zu prüfenden Vorschriften entspricht, die
 öffentliche Ordnung nicht gefährdet und wenn ihm keine Hindernisse der Planung nach Artikel 36 und 62
 des Baugesetzes [BSG 721.0] entgegenstehen. Andernfalls ist das Gesuch abzuweisen (Bauabschlag).
-2 Mit der Baubewilligung können Bedingungen und Auflagen verbunden werden.
-3 Die Baubewilligungsbehörde bezeichnet die Pläne, auf die sich der Bauentscheid bezieht.
+2 Die Baubewilligungsbehörde würdigt das Ergebnis des Beweisverfahrens frei. Sie kann von den Amts-
+
+und Fachberichten der Fachstellen abweichen. Sie hat die Abweichung im Bauentscheid zu begründen.
+[Fassung vom 28. 1. 2009]
+3 Mit der Baubewilligung können Bedingungen und Auflagen verbunden werden. [Die Absätze 3 und 4
+
+entsprechen den bisherigen Absätzen 2 und 3]
+4 Die Baubewilligungsbehörde bezeichnet die Pläne, auf die sich der Bauentscheid bezieht. [Die Absätze
+
+3 und 4 entsprechen den bisherigen Absätzen 2 und 3]
 
 Art. 36
 2. Inhalt
@@ -977,6 +933,7 @@ haben oder
 
 Art. 37
 3. Eröffnung
+
 1 Die Baubewilligungsbehörde eröffnet ihren Entscheid den Gesuchstellenden, den verbliebenen
 
 Einsprechenden und der Gemeinde.
@@ -999,10 +956,9 @@ Baugrundstücks. Für deren Rechtsnachfolgerinnen und Rechtsnachfolger gilt sie 
 nicht vom Nachweis besonderer Voraussetzungen abhängig war.
 Art. 39
 Vorzeitiger Baubeginn
-1 Liegen gegen ein Bauvorhaben keine Einsprachen vor und sind keine öffentlichen Interessen betroffen,
+1 Die Baubewilligungsbehörde kann den Baubeginn schon nach Ablauf der Einsprachefrist gestatten,
 
-kann die Baubewilligungsbehörde den Baubeginn schon nach Ablauf der Einsprachefrist gestatten.
-
+soweit der Ausgang des Verfahrens die Arbeiten nicht beeinflussen kann. [Fassung vom 28. 1. 2009]
 2 Muss das Bauvorhaben von mehreren Behörden beurteilt werden, müssen alle dem vorzeitigen
 
 Baubeginn zustimmen.
@@ -1019,23 +975,17 @@ Erlaubnis kann davon abhängig gemacht werden, dass die Gesuchstellenden für di
 Pflicht angemessene Sicherheit leisten.
 Art. 40
 Befristung
-1. Allgemeines
-1 Die Baubewilligung erlischt, wenn innerhalb von zwei Jahren seit ihrer rechtskräftigen Erteilung mit der
+1. Fristenlauf [Fassung vom 28. 1. 2009]
+1 ... [Aufgehoben am 28. 1. 2009]
+2 Der Fristenlauf der Baubewilligung beginnt nicht oder wird gehemmt, wenn die Baubewilligung aus
 
-Ausführung des Vorhabens nicht begonnen oder wenn die Ausführung während mehr als einem Jahr
-unterbrochen wird.
-2 Der Fristenlauf beginnt nicht oder wird gehemmt, wenn die Baubewilligung aus rechtlichen Gründen
-
-nicht ausgenützt werden kann und die Bauherrschaft die zumutbaren Schritte zur Beseitigung der
-Hinderung unternimmt.
+rechtlichen Gründen nicht ausgenützt werden kann und die Bauherrschaft die zumutbaren Schritte zur
+Beseitigung der Hinderung unternimmt. [Fassung vom 28. 1. 2009]
 3 Nach Wegfall der Hinderung läuft die Frist noch mindestens ein Jahr.
 
 Art. 41
 2. Verlängerung der Geltungsdauer
-1 Die Baubewilligungsbehörde kann die Geltungsdauer der Baubewilligung aus wichtigen Gründen um
-
-höchstens zwei Jahre verlängern. Die Verlängerung ist ausgeschlossen, wenn sich die massgebenden
-rechtlichen oder tatsächlichen Verhältnisse seit dem Bauentscheid wesentlich verändert haben.
+1 ... [Aufgehoben am 28. 1. 2009]
 2 Das Gesuch um Verlängerung einer Baubewilligung ist zu veröffentlichen, wenn die Verlängerung
 
 wesentliche öffentliche Interessen berühren könnte. Erfolgt keine Veröffentlichung, so ist das Gesuch den
@@ -1050,8 +1000,9 @@ statt.
 XI. Besondere Vorschriften
 Art. 42
 Generelles Baugesuch
-Für das generelle Baugesuch (Art. 32 Abs. 4 BauG [BSG 721.0]) gelten die nachfolgenden
-Bestimmungen:
+Für das generelle Baugesuch (Art. 32d BauG [BSG 721.0]) gelten die nachfolgenden Bestimmungen:
+[Einleitungssatz Fassung vom 28. 1. 2009]
+
 a
 
 Die Baueingabe kann namentlich die vorgesehene Nutzung, die Erschliessung des
@@ -1139,53 +1090,70 @@ dem Bau zu beginnen, der Gemeinde schriftlich an.
 
 weiteren fünf Jahren das Ausführungsgesuch einreichen oder mit dem Bau beginnen.
 XII. Baupolizei
-Art. 47
+Art. 47 [Fassung vom 28. 1. 2009]
 Pflichten der Gemeindebaupolizeibehörden
 1 Die Gemeindebaupolizeibehörde hat darüber zu wachen, dass bei der Ausführung von Bauvorhaben die
 
-gesetzlichen Vorschriften und die Bestimmungen der Baubewilligung eingehalten werden. Dazu kontrolliert
+gesetzlichen Vorschriften sowie die Bestimmungen, Auflagen und Bedingungen der Baubewilligung
+eingehalten werden.
+2 Sie kontrolliert die Ausführung der Bauvorhaben auf der Grundlage einer baupolizeilichen
 
-sie insbesondere
+Selbstdeklaration der dafür verantwortlichen Person.
+3 Sie kann kantonale Fachstellen zur Baukontrolle beiziehen, sofern deren Fachwissen für die Kontrolle
+
+nötig ist.
+4 Sie führt folgende Pflichtkontrollen vor Ort durch:
+
 a
 
-vor Aufnahme der Bauarbeiten
-1. die Einhaltung der Bedingungen und Auflagen der Bewilligungen, die bei Baubeginn
-erfüllt sein müssen,
-2. das Vorliegen der für das Bauvorhaben erforderlichen weiteren Bewilligungen,
-3. die Sicherung eines für das Bauvorhaben gewählten Fixpunktes (Art. 14 Abs. 1 Bst. b),
+die Schnurgerüstabnahme,
 
 b
 
-bei Hochbauten und bei speziellen Tiefbauarbeiten nach dem Aushub der Baugrube
-1. das Schnurgerüst und
-2. die Einhaltung der bewilligten Höhe von oberkant Erdgeschossboden,
+die Kontrolle des Abwasseranschlusses an das öffentliche Netz,
 
 c
 
-während den Bauarbeiten die Beachtung
-1. der Sicherheitsvorschriften und der hygienischen Bedingungen insbesondere der
-Arbeiterunterkünfte,
-2. der Pflicht, eine Beschmutzung der Fahrbahn durch den Bauverkehr tunlichst zu
-vermeiden bzw. ungesäumt zu beseitigen,
+die Kontrolle der Versickerungsanlagen.
 
-d
+5 Soweit sie die Baubewilligung nicht selber erteilt hat, stellt sie der Baubewilligungsbehörde ein Doppel
 
-nach Vollendung der Bauarbeiten die Einhaltung der Baubewilligung und der Bedingungen und
-Auflagen. Hat sie nicht selber die Baubewilligung erteilt, stellt sie der Baubewilligungsbehörde ein
-Doppel des Aufnahmeprotokolls zu.
-
-2 Sie veranlasst die Wiederherstellung des rechtmässigen Zustandes bei widerrechtlicher Bauausführung
+des Aufnahmeprotokolls durchgeführter Baukontrollen zu.
+6 Sie veranlasst die Wiederherstellung des rechtmässigen Zustandes bei widerrechtlicher Bauausführung
 
 oder bei nachträglicher Missachtung von Bauvorschriften, Bedingungen und Auflagen (Art. 46 und 47
 BauG [BSG 721.0]). Sie berücksichtigt dabei die Grundsätze der Verhältnismässigkeit und des
 Vertrauensschutzes.
-3 Sie sorgt für die Beseitigung von Störungen der öffentlichen Ordnung, welche von unvollendeten,
+7 Sie sorgt für die Beseitigung von Störungen der öffentlichen Ordnung, welche von unvollendeten,
 
 mangelhaft unterhaltenen oder sonstwie ordnungswidrigen Bauten und Anlagen ausgehen (Art. 45 Abs. 2
 Bst. c und Art. 47 BauG).
-4 Sie zeigt denjenigen, die eine Lastenausgleichsforderung angemeldet haben, den Baubeginn mit
+8 Sie zeigt denjenigen, die eine Lastenausgleichsforderung angemeldet haben, den Baubeginn mit
 
 Gerichtsurkunde oder eingeschriebenem Brief an (Art. 31 Abs. 2 BauG).
+Art. 47a [Eingefügt am 28. 1. 2009]
+Baupolizeiliche Selbstdeklaration
+1 Die für die baupolizeiliche Selbstdeklaration verantwortliche Person gibt der
+
+Gemeindebaupolizeibehörde unter Verwendung der amtlichen Formulare vor Beginn und nach Vollendung
+der Bauarbeiten Erklärungen über die Einhaltung der Baubewilligung und der darin enthaltenen
+Bedingungen und Auflagen ab.
+2 Sie meldet der Gemeindebaupolizeibehörde den Zeitpunkt für die durchzuführenden Pflichtkontrollen
+
+und sorgt dafür, dass der Baufortschritt die ordnungsgemässe Abwicklung dieser Kontrollen nicht
+verhindert oder erschwert.
+3 Sie ist verpflichtet, die Gemeindebaupolizeibehörde zu benachrichtigen, sobald im Verlaufe der
+
+Bauarbeiten baubewilligungspflichtige Abweichungen von den Vorgaben der Baubewilligung und den darin
+enthaltenen Bedingungen und Auflagen erkennbar werden.
+4 Die Gemeindebaupolizeibehörde ist jederzeit berechtigt, auf Baustellen oder, soweit dafür Anlass
+
+besteht, in bestehenden Bauten und Anlagen Baukontrollen durchzuführen und die dafür erforderlichen
+Angaben und Unterlagen zu verlangen.
+5 Die in die Zuständigkeit der Regierungsstatthalterinnen und Regierungsstatthalter sowie der kantonalen
+
+Fachstellen fallenden Kontrollen werden von der baupolizeilichen Selbstdeklaration nicht erfasst und
+bleiben vorbehalten.
 Art. 48
 Befugnisse der Regierungsstatthalter [Fassung vom 25. 11. 2004]
 1 Die Regierungsstatthalterin oder der Regierungsstatthalter übt die Aufsicht über die Gemeindebaupolizei
@@ -1216,7 +1184,6 @@ namentlich Stellung zu Fragen der Bau- und Ausnahmebewilligungspflicht, des
 Baubewilligungsverfahrens, der baupolizeilichen Vorschriften und der Ausnützungsberechnung.
 Art. 50
 Widerhandlungen
-
 Widerhandlungen gegen die Bestimmungen dieses Dekrets und der gestützt darauf erlassenen
 Verordnungen und Einzelverfügungen werden nach den Strafbestimmungen des Artikels 50 des
 Baugesetzes [BSG 721.0] geahndet (Busse bis zu 40 000 Franken, in schweren Fällen Busse bis zu 100
@@ -1246,6 +1213,7 @@ von einer vollen Kostenüberwälzung an die Gesuchstellenden abgesehen werden.
 3 Den Einsprechenden können die amtlichen Kosten auferlegt werden, die sie durch eine offensichtlich
 
 unbegründete Einsprache verursacht haben.
+
 Art. 53
 Vorschusspflicht und Kostensicherheit
 1 Die Baubewilligungsbehörde kann die Gesuchstellenden zur Leistung eines angemessenen
@@ -1271,7 +1239,6 @@ Anpassung von Vorschriften
 Das Dekret vom 4. Februar 1987 über die Staatsleistungen an die Energieversorgung [BSG 741.61] wird
 wie folgt geändert:
 Art. 58
-
 Inkrafttreten
 1 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. Für den Fall, dass die «Sonnenkollektor-
 
@@ -1314,6 +1281,7 @@ Höhe der Anlagen bei Flachdächern maximal 1,0 m über oberkant Dachrand.
 Dekret zu diesem Zeitpunkt bereits in Kraft gesetzt, so treten die Artikel 6 und 57 am Tag nach der
 Volksabstimmung in Kraft. Andernfalls setzt der Regierungsrat sie mit dem Dekret in Kraft.
 Bern, 22. März 1994
+
 Im Namen des Grossen Rates
 Der Präsident: Bieri
 Der Staatsschreiber:Nuspliger
@@ -1340,7 +1308,6 @@ BAG 05–50, in Kraft am 1. 8. 2005
 14.12.2004 D
 betreffend die Gebühren in Strafsachen, BAG 06–81, in Kraft am 1. 1. 2007
 RRB Nr. 1671 vom 6. September 2006 (BAG 06–89):
-
 3.
 Die weiteren vom Grossen Rat am 14. Dezember 2004 beschlossenen Änderungen des Dekretes vom 7.
 November 1996 betreffend die Gebühren in Strafsachen mit indirekten Änderungen des Dekretes vom 25.
@@ -1349,3 +1316,5 @@ Normalbaureglement sowie des Dekretes vom 22. März 1994 über das Baubewilligun
 (Baubewilligungsdekret, BewD) treten am 1. Januar 2007 in Kraft.
 4.6.2008 D
 BAG 08–132, in Kraft am 1. 1. 2009
+28.1.2009 D
+BAG 09–65, in Kraft am 1. 9. 2009
