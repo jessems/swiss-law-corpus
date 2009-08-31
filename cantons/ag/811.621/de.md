@@ -3,345 +3,197 @@ jurisdiction: "AG"
 number: "811.621"
 title: "Vollziehungsverordnung zur Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/3225/de"
+version: "2009-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/811.621/versions/878/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/998"
-format: "pdf"
+format: "lexwork"
 ---
 
 811.621
 
-Vollziehungsverordnung
-zur Bundesgesetzgebung über die in die Schweiz
-entsandten Arbeitnehmerinnen und Arbeitnehmer
+Vollziehungsverordnung zur Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
+
 (VEA)
-Vom 15. Oktober 2003
+
+Vom 15.10.2003 (Stand 01.09.2009)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf Art. 7 Abs. 1 und 5 des Bundesgesetzes über die minimalen
-Arbeits- und Lohnbedingungen für in die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen (Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer [Bundesgesetz]) vom 8. Oktober 1999 1), Art. 360b Abs. 1 des
-Obligationenrechts (OR) 2), Art. 6 Abs. 7 und Art. 9 der Verordnung über
-die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
-(EntsV) vom 21. Mai 2003 3), § 2 Abs. 1 des Dekrets über die durch den
-Staat zu beziehenden Gebühren vom 23. November 1977 4) sowie § 91
-Abs. 2bis der Kantonsverfassung, 5)
+
+gestützt auf Art. 7 Abs. 1 und 5 des Bundesgesetzes über die minimalen Arbeits- und Lohnbedingungen für in die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen (Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer [Bundesgesetz]) vom 8. Oktober 1999[^1], Art. 360b Abs. 1 des Obligationenrechts (OR)[^2], Art. 6 Abs. 7 und Art. 9 der Verordnung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (EntsV) vom 21. Mai 2003[^3], § 2 Abs. 1 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^4], § 91 Abs. 2bis der Kantonsverfassung sowie § 7 des Einführungsgesetzes zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG) vom 14. September 2004[^5], \*
+
 beschliesst:
-§ 1
-1
-Die tripartite Kommission (TPK) gemäss Art. 360b OR besteht aus A. Tripartite
-Kommission
-zwölf Mitgliedern.
-1. Zusammen2
-Die Vorsteherin oder der Vorsteher des Departements Volkswirtschaft setzung und Wahl
-und Inneres, die Leiterin oder der Leiter des Migrationsamtes (MKA)
 
-1) SR 823.20
-2) SR 220
-3) SR 823.201
-4) SAR 661.110
-5) Fassung gemäss Verordnung vom 15. Juni 2005, in Kraft seit 1. August 2005
+###### § 1 \* A. Tripartite Kommission 1. Zuständigkeit
 
-(AGS 2005 S. 290).
+<sup>1</sup> Die Tripartite Kommission (TPK) ist zuständig für den Vollzug
 
-1
+- a) der flankierenden Massnahmen zur Personenfreizügigkeit,
+- b) des Arbeitslosenversicherungsgesetzes.
 
-811.621
+###### § 2 \* 2. Zusammensetzung
 
-VV Entsendegesetz (VEA)
+<sup>1</sup> Die TPK besteht aus zwölf stimmberechtigten und zwei nicht stimmberechtigten Mitgliedern.
 
-sowie die Leiterin oder der Leiter des Amtes für Wirtschaft und Arbeit
-(AWA) gehören der Kommission von Amtes wegen an. 1)
-3
-Der Regierungsrat wählt für die ordentliche Amtsperiode:
-a) vier Mitglieder auf Vorschlag der Arbeitnehmerorganisationen;
-b) vier Mitglieder auf Vorschlag der Arbeitgeberverbände;
-c) 2) eine weitere Vertreterin oder einen weiteren Vertreter des Kantons.
+<sup>2</sup> Der Regierungsrat wählt für die ordentliche Amtsperiode
 
-2. Organisation
-und Verfahren
-a) Allgemeines
+- a) vier stimmberechtigte Mitglieder auf Vorschlag der Arbeitnehmendenorganisationen,
+- b) vier stimmberechtigte Mitglieder auf Vorschlag der Arbeitgebendenorganisationen,
+- c) ein stimmberechtigtes Mitglied auf Vorschlag der Gemeindeammänner-Vereinigung.
 
-b) Beschlussfassung
+<sup>3</sup> Der Kommission gehören von Amtes wegen als stimmberechtigte Mitglieder an
 
-c) Ausschuss
+- a) die Vorsteherin beziehungsweise der Vorsteher des Departements Volkswirtschaft und Inneres,
+- b) die Leiterin beziehungsweise der Leiter des Migrationsamtes (MKA),
+- c) die Leiterin beziehungsweise der Leiter des Amts für Wirtschaft und Arbeit (AWA).
 
-§ 2
-1
-Die Vorsteherin oder der Vorsteher des Departements Volkswirtschaft
-und Inneres führt den Vorsitz. Die Stellvertretung der oder des Vorsitzenden obliegt der Leiterin oder dem Leiter des MKA. 3)
-2
-Die TPK kann zur Vorbereitung von Geschäften ständige oder nicht
-ständige Arbeitsgruppen einsetzen, in denen auch Personen, die nicht
-Mitglieder der TPK sind, mitwirken können.
-3
-Anstelle eines Mitglieds der TPK können andere Arbeitnehmer-, Arbeitgeber- oder Kantonsvertreterinnen und -vertreter ohne Stimmrecht an
-Sitzungen teilnehmen.
-4
-Die TPK kann an ihre Sitzungen Expertinnen und Experten als Auskunftspersonen einladen.
-5
-Die TPK regelt die Einzelheiten ihrer Organisation, insbesondere die
-Aufgaben- und Kompetenzaufteilung zwischen ihr und den beiden Organisationseinheiten Ausschuss (§ 4) und Geschäftsstelle (§ 5), in einem
-Reglement.
-§ 3
-Die TPK ist beschlussfähig, wenn mindestens sieben Mitglieder, darunter
-mindestens zwei Arbeitnehmer-, zwei Arbeitgeber- und zwei Kantonsvertreterinnen oder -vertreter, anwesend sind.
-§ 4
-1
-Die TPK setzt zur Beschlussfassung über dringende Geschäfte und für
-weitere in dieser Verordnung und im Reglement vorgesehene Aufgaben
-einen Ausschuss ein, bestehend aus je einer Vertreterin beziehungsweise
-1) Fassung
+<sup>4</sup> Die Mitglieder ohne Stimmrecht werden wie folgt bestimmt:
 
-gemäss Ziff. 102 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 444).
-2) Fassung gemäss Verordnung vom 15. Juni 2005, in Kraft seit 1. August 2005
-(AGS 2005 S. 290).
-3) Fassung gemäss Ziff. 102 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 444).
+- a) eine Vertretung der öffentlichen Arbeitslosenkasse durch das AWA,
+- b) eine Vertretung der Berufsbildungsbehörde durch die Abteilung Berufsbildung und Mittelschule.
 
-2
+###### § 3 \* 3. Organisation und Verfahren
 
-VV Entsendegesetz (VEA)
+<sup>1</sup> Die Vorsteherin oder der Vorsteher des Departements Volkswirtschaft und Inneres führt den Vorsitz. Im Übrigen konstituiert sich die Kommission selbst.
 
-811.621
+<sup>2</sup> Die Kommission kann zur Beschlussfassung über dringende Geschäfte und für weitere in dieser Verordnung und in einem Reglement vorgesehene Aufgaben Ausschüsse einsetzen.
 
-einem Vertreter der Arbeitnehmer- und Arbeitgeberverbände sowie des
-Kantons.
-2
-Die Vertreterin beziehungsweise der Vertreter des Kantons führt den
-Vorsitz.
-§ 5
-d) Geschäftsstelle
-Das MKA führt die Geschäftsstelle der TPK. 1)
-Neben allgemeinen Sekretariatsarbeiten hat die Geschäftsstelle insbesondere folgende Aufgaben:
-a) Bereitstellen der Unterlagen und Informationen (Berichte, Statistiken,
-Übersichten über Löhne usw.), welche die TPK und ihre Arbeitsgruppen zur Erfüllung ihrer Aufgaben brauchen;
-b) Vorbereiten der Sitzungen der TPK, des Ausschusses der TPK und
-von Arbeitsgruppen der TPK sowie Protokollführung in diesen Sitzungen;
-c) Durchführen von Kontrollen, für die gemäss Bundesgesetz die TPK
-zuständig ist.
-3
-Mitglieder der TPK können mit Zustimmung des Ausschusses der TPK
-an Kontrollen gemäss Abs. 2 lit. c teilnehmen.
-1
-2
+<sup>3</sup> Die Kommission ist beschlussfähig, wenn mindestens sieben Mitglieder, darunter mindestens je zwei Mitglieder der Arbeitnehmenden-, der Arbeitgebenden- und der Behördenvertretung anwesend sind.
 
-§ 6
-1
-In Berufen und Branchen ohne allgemein verbindliche Vorschriften über 3. Aufgaben
-die Höhe der Löhne und andere Arbeitsbedingungen prüft die TPK, ob
-Arbeitgeberinnen und Arbeitgeber mit ihren Löhnen und anderen Arbeitsbedingungen wiederholt und in missbräuchlicher Weise von dem abweichen, was nach Feststellung der TPK als orts-, berufs- oder branchenüblich gilt (Art. 360a Abs. 1 OR, Art. 1a des Bundesgesetzes über die
-Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen [AVEG] vom
-28. September 1956 2)).
-2
-Stellt sie entsprechende Abweichungen fest, versucht sie sich mit den
-betreffenden Arbeitgeberinnen und Arbeitgebern zu verständigen. Ist auf
-diesem Weg innert nützlicher Frist - in der Regel innert zwei Monaten keine befriedigende Lösung zu erzielen, leitet die TPK gemeinsam mit
-den für Gesamtarbeitsverträge zuständigen Arbeitnehmer- und Arbeitgeberorganisationen das Verfahren zur Allgemeinverbindlicherklärung
-von Bestimmungen über die minimale Entlöhnung, die dieser entsprechenden Arbeitszeit und über die paritätischen Kontrollen ein (Art. 1a
-AVEG).
-1) Fassung gemäss Verordnung vom 15. Juni 2005, in Kraft seit 1. August 2005
+<sup>4</sup> Die Kommission legt in einem Reglement die Einzelheiten ihrer Organisation fest, insbesondere die Aufgaben- und Kompetenzaufteilung zwischen ihr und ihren Ausschüssen sowie der Geschäftsstelle.
 
-(AGS 2005 S. 290).
-2) SR 221.215.311
+###### § 4 \* 4. Geschäftsstelle und Administration
 
-3
+<sup>1</sup> Das MKA führt die Geschäftsstelle der TPK.
 
-811.621
+<sup>2</sup> Neben administrativen Aufgaben führt die Geschäftsstelle Kontrollen durch, für die gemäss Bundesgesetz die TPK zuständig ist.
 
-VV Entsendegesetz (VEA)
+<sup>3</sup> Für Geschäfte, die den Vollzug des AVIG betreffen, führt das AWA die administrativen Aufgaben.
 
-Ist die Allgemeinverbindlicherklärung gesamtarbeitsvertraglicher Lohnund Arbeitszeitvorschriften auf Grund von Art. 2 Ziff. 3bis AVEG nicht
-möglich oder unverhältnismässig aufwändig, beantragt die TPK dem
-Regierungsrat den Erlass eines Normalarbeitsvertrags mit für die betreffenden Branchen oder Berufe allgemein verbindlichen Mindestlöhnen
-(Art. 360a OR). Ändert sich die Arbeitsmarktsituation in den betroffenen
-Branchen, so beantragt die TPK dem Regierungsrat die Änderung oder
-die Aufhebung des Normalarbeitsvertrags (360b Abs. 4 OR).
-4
-Die TPK legt fest und veröffentlicht allgemeine Grundsätze und Kriterien für die Beurteilung
-a) der Orts-, Berufs- und Branchenüblichkeit von Mindestlöhnen und
-Arbeitszeiten;
-b) der Frage, was unter einer wiederholten und missbräuchlichen
-Lohnunterbietung zu verstehen ist.
-5
-Die TPK beobachtet die Wirtschafts- und Arbeitsmarktentwicklung, um
-bei der Feststellung wiederholter und missbräuchlicher Lohnunterbietungen gezielt vorgehen zu können.
-6
-Um die ihnen übertragenen Aufgaben wahrnehmen zu können, haben die
-TPK, die Geschäftsstelle der TPK, von der TPK beauftragte unabhängige
-Expertinnen und Experten sowie die Inspektorinnen und Inspektoren des
-MKA in den Betrieben das Recht auf Auskunft und Einsichtnahme in alle
-Dokumente, die für die Durchführung von Prüfungen gemäss Absatz 1
-erforderlich sind (Art. 7 Bundesgesetz). Im Streitfall entscheidet der
-Regierungsrat (Art. 360b Abs. 5 OR). 1)
-3
+###### § 5 \* 5. Durchführung der Kontrollen
 
-4. Entschädigung
+<sup>1</sup> Um die ihnen übertragenen Aufgaben wahrnehmen zu können, haben die TPK, die Geschäftsstelle der TPK, von der TPK beauftragte unabhängige Expertinnen und Experten sowie die Inspektorinnen und Inspektoren des MKA in den Betrieben das Recht auf Auskunft und Einsichtnahme in alle Dokumente, die für die Durchführung von Prüfungen gemäss Art. 360a Abs. 1 OR und Art. 1a des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen [AVEG] vom 28. September 1956[^6] erforderlich sind (Art. 360b Abs. 5 OR und Art. 7 Bundesgesetz). Im Streitfall entscheidet der Regierungsrat.
 
-§ 7
-Die Mitglieder der TPK und weitere Personen gemäss § 2 Abs. 2 und 3
-haben Anspruch auf Entschädigungen gemäss Dekret über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000 2) und
-Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen
-vom 31. Januar 2001 3) .
+###### § 6 \* …
 
-1) Fassung gemäss Verordnung vom 15. Juni 2005, in Kraft seit 1. August 2005
+###### § 7 \* 6. Entschädigung
 
-(AGS 2005 S. 290).
-2) SAR 165.170
-3) SAR 165.171
+<sup>1</sup> Die Mitglieder der TPK haben Anspruch auf Entschädigung gemäss Dekret über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000[^7] und Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen vom 31. Januar 2001[^8].
 
-4
+###### § 8 B. Sonstige zuständige Behörden und Organe 1. Meldestelle für entsandte Arbeitnehmerinnen und Arbeitnehmer
 
-VV Entsendegesetz (VEA)
+<sup>1</sup> Die ausländischen Arbeitgeberinnen und Arbeitgeber melden dem kantonalen Migrationsamt (MKA) die Arbeitnehmerinnen und Arbeitnehmer, die sie zur Ausführung von Arbeiten in den Aargau entsenden wollen (Art. 6 Bundesgesetz und Art. 6 EntsV).
 
-811.621
+<sup>2</sup> Auf Verlangen der Arbeitgeberin oder des Arbeitgebers bestätigt das MKA den Eingang der Meldung. Die Gebühr für die Eingangsbestätigung beträgt Fr. 25.–.
 
-§ 8
-1
-Die ausländischen Arbeitgeberinnen und Arbeitgeber melden dem kan- B. Sonstige
-tonalen Migrationsamt (MKA) die Arbeitnehmerinnen und Arbeitnehmer, zuständige
-Behörden und
-die sie zur Ausführung von Arbeiten in den Aargau entsenden wollen Organe
-1. Meldestelle für
-(Art. 6 Bundesgesetz und Art. 6 EntsV).
-entsandte Arbeit2
-Auf Verlangen der Arbeitgeberin oder des Arbeitgebers bestätigt das nehmerinnen und
-Arbeitnehmer
-MKA den Eingang der Meldung. Die Gebühr für die Eingangsbestätigung
-beträgt Fr. 25.–.
-3
-Das MKA prüft, ob die betreffenden Arbeitskräfte und ihre Arbeitgeberinnen und Arbeitgeber die Voraussetzungen für die vorgesehene Entsendung erfüllen. Sind die Voraussetzungen nicht erfüllt, informiert es die
-betreffende ausländische Arbeitgeberin oder den betreffenden ausländischen Arbeitgeber.
-4
-Das MKA leitet eine Kopie der Meldung, auf der das Ergebnis der
-Prüfung gemäss Absatz 3 vermerkt ist, an die mit der Durchsetzung des
-allgemein verbindlich erklärten Gesamtarbeitsvertrags betrauten
-paritätischen Organe weiter, sofern die Tätigkeitsbereiche der entsandten
-Arbeitnehmerinnen und Arbeitnehmer in dessen Geltungsbereich fallen.
-Von fremdenpolizeilichen Bewilligungen des MKA für entsandte
-Arbeitnehmerinnen und Arbeitnehmer erhalten sie ebenfalls eine Kopie. 1)
-§ 9
-1
-Die Kontrollorgane gemäss Art. 7 Abs. 1 Bundesgesetz und Art. 6 2. Paritätische
-AVEG melden jeden Verstoss gegen die Bundesgesetzgebung über die in Kommissionen
-und MKA 2)
-die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer dem
-MKA. 3)
-2
-Das MKA verfügt Sanktionen und auferlegt Kontrollkosten gemäss Art.
-9 Abs. 2 Bundesgesetz. 4)
-3
-Das Rechtsmittelverfahren gegen Verfügungen gemäss Abs. 2 richtet
-sich nach den §§ 7 ff. des Einführungsgesetzes zum Ausländerrecht
-(EGAR) vom 14. Januar 1997 5). 6)
+<sup>3</sup> Das MKA prüft, ob die betreffenden Arbeitskräfte und ihre Arbeitgeberinnen und Arbeitgeber die Voraussetzungen für die vorgesehene Entsendung erfüllen. Sind die Voraussetzungen nicht erfüllt, informiert es die betreffende ausländische Arbeitgeberin oder den betreffenden ausländischen Arbeitgeber.
 
-1) Fassung gemäss Verordnung vom 15. Juni 2005, in Kraft seit 1. August 2005
+<sup>4</sup> Das MKA leitet eine Kopie der Meldung, auf der das Ergebnis der Prüfung gemäss Absatz 3 vermerkt ist, an die mit der Durchsetzung des allgemein verbindlich erklärten Gesamtarbeitsvertrags betrauten paritätischen Organe weiter, sofern die Tätigkeitsbereiche der entsandten Arbeitnehmerinnen und Arbeitnehmer in dessen Geltungsbereich fallen. Von fremdenpolizeilichen Bewilligungen des MKA für entsandte Arbeitnehmerinnen und Arbeitnehmer erhalten sie ebenfalls eine Kopie. \*
 
-(AGS 2005 S. 290).
-2) Fassung gemäss Verordnung vom 15. Juni 2005, in Kraft seit 1. August 2005
+###### § 9 2. Paritätische Kommissionen und MKA \*
 
-(AGS 2005 S. 290).
-3) Fassung gemäss Verordnung vom 15. Juni 2005, in Kraft seit 1. August 2005
+<sup>1</sup> Die Kontrollorgane gemäss Art. 7 Abs. 1 Bundesgesetz und Art. 6 AVEG melden jeden Verstoss gegen die Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer dem MKA. \*
 
-(AGS 2005 S. 290).
-4) Fassung gemäss Verordnung vom 15. Juni 2005, in Kraft seit 1. August 2005
+<sup>2</sup> Das MKA verfügt Sanktionen und auferlegt Kontrollkosten gemäss Art. 9 Abs. 2 Bundesgesetz. \*
 
-(AGS 2005 S. 290).
-5) SAR 122.500
-6) Eingefügt durch Verordnung vom 15. Juni 2005, in Kraft seit 1. August 2005
+<sup>3</sup> Das Rechtsmittelverfahren gegen Verfügungen gemäss Abs. 2 richtet sich nach den §§ 7 ff. des Einführungsgesetzes zum Ausländerrecht (EGAR) vom 14. Januar 1997[^9]. \*
 
-(AGS 2005 S. 290).
+###### § 9a \* 3. Kontrollkosten, Gebühren und Auslagen
 
-5
+<sup>1</sup> Für Handlungen der TPK oder des MKA im Zusammenhang mit einer Betriebskontrolle werden unabhängig von einem allfälligen Strafverfahren folgende Gebühren und Auslagen beim kontrollierten Betrieb erhoben, sofern bei ihm ein Verstoss gegen die bundesrechtlichen Entsendebestimmungen festgestellt wird:
 
-811.621
+- a) Pro Viertelstunde Zeitaufwand wird eine Gebühr von Fr. 30.– berechnet. Die Dauer des Fahrweges ist zum Zeitaufwand zu zählen und damit für die Gebühr massgebend.
+- b) Auslagen wie insbesondere Fahrtkosten, Post-, Fax- und Telefontaxen sowie Inkassokosten werden gemäss Aufwand belastet.
 
-VV Entsendegesetz (VEA)
+<sup>2</sup> Als Handlung im Zusammenhang mit einer Betriebskontrolle gilt jede Verrichtung, die geeignet ist, einen Verstoss gegen die bundesrechtlichen Entsendebestimmungen festzustellen oder zu belegen.
 
-3.
-Kontrollkosten,
-Gebühren und
-Auslagen
+<sup>3</sup> Das MKA erhebt zusätzlich je nach Zeitaufwand eine Gebühr von bis zu Fr. 600.– für die Auferlegung eines Dienstleistungsverbots gemäss Art. 9 Abs. 2 lit. b Bundesgesetz.
 
-1
+###### § 10 4. Besonderes Kontrollorgan \*
 
-4. Besonderes
-Kontrollorgan 2)
+<sup>1</sup> Zuständige Behörde zur Einsetzung eines besonderen Kontrollorgans im Sinne von Art. 6 AVEG ist das AWA.
 
-5. Finanzierung
-der paritätischen
-Kommissionen 3)
+###### § 11 5. Finanzierung der paritätischen Kommissionen \*
 
-§ 9a 1)
-Für Handlungen der TPK oder des MKA im Zusammenhang mit einer
-Betriebskontrolle werden unabhängig von einem allfälligen Strafverfahren
-folgende Gebühren und Auslagen beim kontrollierten Betrieb erhoben,
-sofern bei ihm ein Verstoss gegen die bundesrechtlichen
-Entsendebestimmungen festgestellt wird:
-a) Pro Viertelstunde Zeitaufwand wird eine Gebühr von Fr. 30.–
-berechnet. Die Dauer des Fahrweges ist zum Zeitaufwand zu zählen
-und damit für die Gebühr massgebend.
-b) Auslagen wie insbesondere Fahrtkosten, Post-, Fax- und
-Telefontaxen sowie Inkassokosten werden gemäss Aufwand belastet.
-2
-Als Handlung im Zusammenhang mit einer Betriebskontrolle gilt jede
-Verrichtung, die geeignet ist, einen Verstoss gegen die bundesrechtlichen
-Entsendebestimmungen festzustellen oder zu belegen.
-3
-Das MKA erhebt zusätzlich je nach Zeitaufwand eine Gebühr von bis zu
-Fr. 600.– für die Auferlegung eines Dienstleistungsverbots gemäss Art. 9
-Abs. 2 lit. b Bundesgesetz.
-§ 10
-Zuständige Behörde zur Einsetzung eines besonderen Kontrollorgans im
-Sinne von Art. 6 AVEG ist das AWA.
-§ 11
-1
-Das Departement Volkswirtschaft und Inneres legt nach Anhörung der
-Vertragsparteien eines allgemein verbindlich erklärten Gesamtarbeitsvertrags die Höhe und die Modalitäten der Entschädigung der Mehrkosten
-fest, die den paritätischen Kommissionen durch den Vollzug des Bundesgesetzes im Vergleich zum üblichen Vollzug eines Gesamtarbeitsvertrags
-entstehen und gemäss Art. 9 EntsV durch den Kanton zu entschädigen
-sind. 4)
+<sup>1</sup> Das Departement Volkswirtschaft und Inneres legt nach Anhörung der Vertragsparteien eines allgemein verbindlich erklärten Gesamtarbeitsvertrags die Höhe und die Modalitäten der Entschädigung der Mehrkosten fest, die den paritätischen Kommissionen durch den Vollzug des Bundesgesetzes im Vergleich zum üblichen Vollzug eines Gesamtarbeitsvertrags entstehen und gemäss Art. 9 EntsV durch den Kanton zu entschädigen sind. \*
 
-1) Eingefügt durch Verordnung vom 15. Juni 2005, in Kraft seit 1. August 2005
+<sup>2</sup> Entschädigt werden nur Massnahmen, die in vorgängiger Absprache mit dem MKA ergriffen worden sind. \*
 
-(AGS 2005 S. 290).
-2) Fassung gemäss Verordnung vom 15. Juni 2005, in Kraft seit 1. August 2005
+###### § 12 C. Schlussbestimmungen; Publikation und Inkrafttreten
 
-(AGS 2005 S. 290).
-3) Fassung gemäss Verordnung vom 15. Juni 2005, in Kraft seit 1. August 2005
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren.
 
-(AGS 2005 S. 290).
-gemäss Ziff. 102 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 444).
+<sup>2</sup> Sie wird, mit Ausnahme der §§ 1–5 und 7, auf den 1. Juni 2004 in Kraft gesetzt.
 
-4) Fassung
+<sup>3</sup> Die §§ 1–5 und 7 treten auf den 1. Dezember 2003 in Kraft.
 
-6
+Aarau, 15. Oktober 2003
 
-VV Entsendegesetz (VEA)
+Regierungsrat Aargau
 
-811.621
+Landammann
 
-2
-Entschädigt werden nur Massnahmen, die in vorgängiger Absprache mit
-dem MKA ergriffen worden sind. 1)
+Beyeler
 
-§ 12
-1
-C. SchlussDiese Verordnung ist in der Gesetzessammlung zu publizieren.
-bestimmungen;
-2
-Sie wird, mit Ausnahme der §§ 1–5 und 7, auf den 1. Juni 2004 in Kraft Publikation und
-Inkrafttreten
-gesetzt.
-3
-Die §§ 1–5 und 7 treten auf den 1. Dezember 2003 in Kraft
+Staatsschreiber
 
-1) Fassung gemäss Verordnung vom 15. Juni 2005, in Kraft seit 1. August 2005
+Pfirter
 
-(AGS 2005 S. 290).
+2003 S. 269
 
-7
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 15.10.2003 | 01.12.2003 | Erlass | Erstfassung | 2003 S. 269 |
+| 15.06.2005 | 01.08.2005 | § 8 Abs. 4 | geändert | 2005 S. 290 |
+| 15.06.2005 | 01.08.2005 | § 9 | Titel geändert | 2005 S. 290 |
+| 15.06.2005 | 01.08.2005 | § 9 Abs. 1 | geändert | 2005 S. 290 |
+| 15.06.2005 | 01.08.2005 | § 9 Abs. 2 | geändert | 2005 S. 290 |
+| 15.06.2005 | 01.08.2005 | § 9 Abs. 3 | geändert | 2005 S. 290 |
+| 15.06.2005 | 01.08.2005 | § 9a | totalrevidiert | 2005 S. 290 |
+| 15.06.2005 | 01.08.2005 | § 10 | Titel geändert | 2005 S. 290 |
+| 15.06.2005 | 01.08.2005 | § 11 | Titel geändert | 2005 S. 290 |
+| 15.06.2005 | 01.08.2005 | § 11 Abs. 2 | geändert | 2005 S. 290 |
+| 10.08.2005 | 01.09.2005 | § 11 Abs. 1 | geändert | 2005 S. 444 |
+| 17.06.2009 | 01.09.2009 | Ingress | geändert | 2009 S. 172 |
+| 17.06.2009 | 01.09.2009 | § 1 | totalrevidiert | 2009 S. 172 |
+| 17.06.2009 | 01.09.2009 | § 2 | totalrevidiert | 2009 S. 172 |
+| 17.06.2009 | 01.09.2009 | § 3 | totalrevidiert | 2009 S. 172 |
+| 17.06.2009 | 01.09.2009 | § 4 | totalrevidiert | 2009 S. 172 |
+| 17.06.2009 | 01.09.2009 | § 5 | totalrevidiert | 2009 S. 172 |
+| 17.06.2009 | 01.09.2009 | § 6 | aufgehoben | 2009 S. 172 |
+| 17.06.2009 | 01.09.2009 | § 7 | totalrevidiert | 2009 S. 172 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.10.2003 | 01.12.2003 | Erstfassung | 2003 S. 269 |
+| Ingress | 17.06.2009 | 01.09.2009 | geändert | 2009 S. 172 |
+| § 1 | 17.06.2009 | 01.09.2009 | totalrevidiert | 2009 S. 172 |
+| § 2 | 17.06.2009 | 01.09.2009 | totalrevidiert | 2009 S. 172 |
+| § 3 | 17.06.2009 | 01.09.2009 | totalrevidiert | 2009 S. 172 |
+| § 4 | 17.06.2009 | 01.09.2009 | totalrevidiert | 2009 S. 172 |
+| § 5 | 17.06.2009 | 01.09.2009 | totalrevidiert | 2009 S. 172 |
+| § 6 | 17.06.2009 | 01.09.2009 | aufgehoben | 2009 S. 172 |
+| § 7 | 17.06.2009 | 01.09.2009 | totalrevidiert | 2009 S. 172 |
+| § 8 Abs. 4 | 15.06.2005 | 01.08.2005 | geändert | 2005 S. 290 |
+| § 9 | 15.06.2005 | 01.08.2005 | Titel geändert | 2005 S. 290 |
+| § 9 Abs. 1 | 15.06.2005 | 01.08.2005 | geändert | 2005 S. 290 |
+| § 9 Abs. 2 | 15.06.2005 | 01.08.2005 | geändert | 2005 S. 290 |
+| § 9 Abs. 3 | 15.06.2005 | 01.08.2005 | geändert | 2005 S. 290 |
+| § 9a | 15.06.2005 | 01.08.2005 | totalrevidiert | 2005 S. 290 |
+| § 10 | 15.06.2005 | 01.08.2005 | Titel geändert | 2005 S. 290 |
+| § 11 | 15.06.2005 | 01.08.2005 | Titel geändert | 2005 S. 290 |
+| § 11 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 444 |
+| § 11 Abs. 2 | 15.06.2005 | 01.08.2005 | geändert | 2005 S. 290 |
+
+[^1]: SR 823.20
+[^2]: SR 220
+[^3]: SR 823.201
+[^4]: SAR 661.110
+[^5]: SAR 811.400
+[^6]: SR 221.215.311
+[^7]: SAR 165.170
+[^8]: SAR 165.171
+[^9]: AGS 1997 S. 150; aufgehoben (AGS 2009 S. 73)
