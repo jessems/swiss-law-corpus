@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "751.111.1"
 title: "Wasserbauverordnung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/106937/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/106939/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20286"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ arrête:
 I. Dispositions générales
 Art. 1
 Objet
-La présente ordonnance renferme les dispositions d'exécution de la loi sur l'aménagement des eaux (LAE)[RSB
+La présente ordonnance renferme les dispositions d'exécution de la loi sur l'aménagement des eaux (LAE) [RSB
 751.11] pour autant qu'il n'existe pas d'ordonnances ou d'arrêtés du Conseil-exécutif spéciaux ou que la présente
 ordonnance ne prévoie pas d'instructions de la Direction des travaux publics, des transports et de l'énergie [Teneur
 du 24. 3. 1993] ou de l'Office des ponts et chaussées.
@@ -120,6 +120,23 @@ ingénieurs en chef d’arrondissement.
 3 L'Inspection de la pêche et l'Inspection de la protection de la nature sont les services compétents de la Direction
 
 de l'économie publique au sens de l'article 20, 2e alinéa, lettre b de la loi sur l'aménagement des eaux.
+Art. 2b [Introduit le 24. 6. 2009]
+Zone riveraine protégée, calcul
+1 L’état des cours d’eau est réparti en quatre classes conformément au tableau présenté à l’annexe I. Un facteur est
+
+attribué à chaque classe. La multiplication par ce facteur de la largeur du fond du lit mesurée donne la largeur
+déterminante du lit du cours d’eau.
+2 La largeur déterminante du lit du cours d’eau permet de calculer, à l’aide de l’abaque figurant à l’annexe I, la
+
+largeur de la zone riveraine protégée du cours d’eau superficiel.
+3 L’espace minimal à maintenir libre de toute construction au-dessus des cours d’eau mis sous terre est de dix
+
+mètres (cinq mètres sur chaque rive).
+4 La largeur minimale de la zone riveraine protégée calculée selon les alinéas 2 et 3 doit être agrandie lorsque les
+
+exigences plus élevées de la protection contre les crues de rivières d’une certaine importance ou la protection de la
+végétation des rives au sens de l’article 21 de la loi fédérale du 1er juillet 1966 sur la protection de la nature et du
+paysage (LPN) [RS 451] le requièrent.
 II. Entretien et aménagement des eaux
 Art. 3
 1. Entretien
@@ -149,6 +166,7 @@ plus du quart du coût du remplacement complet de l'ouvrage.
 5 Est par ailleurs réputé de faible envergure, quel que soit le coût de la mesure, le remplacement, par des ouvrages
 
 de même nature, des rampes en enrochement, des seuils en rondins, des déversoirs en pierres ou en bois et des
+
 ouvrages qui leur sont assimilés, dans la mesure où la hauteur de la chute n'entrave pas la migration des poissons.
 Art. 5
 1.3 Autres travaux d'entretien
@@ -162,7 +180,6 @@ Art. 6
 1 Des zones inondables peuvent être délimitées à condition qu'aucun être humain ni bâtiment ou installation
 
 importants ne s'en trouvent gravement menacés et que la fréquence probable des crues ne nuise pas exagérément à
-
 l'exploitation agricole.
 2 La délimitation des zones inondables peut être assortie des restrictions d'affectation requises.
 
@@ -211,6 +228,7 @@ L'Office des ponts et chaussées mène la procédure de participation en appliqu
 sur les constructions [RSB 721.0].
 Art. 11
 1.3 Décision
+
 1 Une fois que le projet a été mis au point par l'Office des ponts et chaussées, la Direction des travaux publics, des
 
 transports et de l'énergie [Teneur du 24. 3. 1993] mène la procédure de corapport auprès des Directions et soumet
@@ -298,6 +316,7 @@ l'échelle 1:10 000 ou 1:5 000, la présentation séparée de certains ouvrages 
 un inventaire des biotopes, un plan des plantations ou un plan d'aménagement, le descriptif des travaux futurs
 d'entretien des eaux, si ces documents sont indispensables à l'appréciation du projet.
 Art. 16
+
 1.3 Forme et contenu
 La forme et le contenu des documents sont définis dans les directives et les instructions de l'Office des ponts et
 chaussées.
@@ -309,7 +328,6 @@ Art. 17
 services cantonaux intéressés.
 Art. 18 [Teneur du 18. 10. 1995]
 1.5 Autorisations et permis spéciaux au sens de l'article 5 LAE
-
 La coordination avec les autorisations et permis spéciaux au sens de l'article 5 de la loi sur l'aménagement des eaux
 [RSB 751.11] est régie par la loi de coordination [RSB 724.1] .
 
@@ -375,6 +393,7 @@ construction prévu, sans qu'il en résulte de frais disproportionnés.
 détaillé, indiquer au minimum leur type avec autant de précision que possible. L'indication du type suffit également
 pour les aménagements hydrauliques réalisés sur les eaux stagnantes. L'Office des ponts et chaussées peut publier
 un catalogue indicatif des divers aménagements hydrauliques.
+
 4. Avis d'entretien
 Art. 21
 Avis
@@ -452,6 +471,7 @@ Le montant définitif de cette dernière est déterminé par les crédits dispon
 d'entretien prévues selon le premier alinéa. [Ancien alinéa 3]
 5. Plan cantonal d'aménagement des eaux
 Art. 25
+
 Elaboration du projet; information et participation
 L'Office des ponts et chaussées élabore le projet. Les articles 9, 10, 14 et 20 sont applicables. On peut renoncer à
 l'information et à la participation si le projet fait l'objet du plan directeur des eaux.
@@ -464,7 +484,6 @@ dépôt en mentionnant le droit de former opposition.
 2 L'article 24, 2e et 3e alinéas de la loi sur l'aménagement des eaux [RSB 751.11] est applicable au droit de former
 
 opposition et aux conditions de forme.
-
 3 Le préfet mène les pourparlers de conciliation en présence d'une délégation de l'Office des ponts et chaussées. Il
 
 transmet le projet accompagné du procès-verbal des pourparlers de conciliation et de son rapport à l'Office des ponts
@@ -513,6 +532,7 @@ est nécessaire à la protection de ses ouvrages et installations (protection sp
 IV. Financement
 1. Dispositions générales
 Art. 29 [Teneur du 18. 10. 1995]
+
 Frais donnant droit à subvention
 1 Le canton n'alloue de subventions qu'en faveur des frais attestés, engendrés
 
@@ -536,7 +556,6 @@ par la planification conceptuelle et les projets généraux.
 
 ou 12 pour cent du prix de l'ouvrage. Des dérogations sont possibles dans des cas particuliers qu'il convient de
 motiver, par exemple lors de mesures d'accompagnement indispensables et onéreuses.
-
 3 Les frais suivants, notamment, ne donnent pas droit à des subventions:
 
 a
@@ -607,6 +626,7 @@ Entretien majeur
 1 L'entretien au sens de l'article 6 de la loi sur l'aménagement des eaux et des articles 3 à 5 de la présente
 
 ordonnance est majeur si [Alinéa 1 selon teneur du 18. 10. 1995]
+
 a
 
 par avis d'entretien, il engendre des frais subventionnables bruts supérieurs à 8000 francs et
@@ -622,7 +642,6 @@ il est indispensable pour
 2 L'Office des ponts et chaussées règle les modalités de détail dans des instructions ou des directives.
 
 Art. 33
-
 ... [Abrogé le 22. 8. 2001]
 Art. 33a [Indroduit le 26. 2. 1997]
 Frais d'entretien de la Ire et de la IIe correction des eaux du Jura
@@ -671,6 +690,7 @@ Art. 36
 4. Subventions cantonales en faveur des autres postes du coût des eaux (art. 36, lit. a, d, e, f et g, et art. 40
 LAE [RSB 751.11]) [Teneur du 22. 8. 2001]
 Art. 37
+
 ... [Abrogé le 22. 8. 2001]
 V. Surveillance
 Art. 38
@@ -756,7 +776,6 @@ exemplaires pour examen préalable.
 2 L'Office des ponts et chaussées procède à l'examen préalable en consultant l’Office des affaires communales et
 
 de l’organisation du territoire [Teneur du 29. 10. 2008] .
-
 Art. 44
 Procédure d'opposition
 1 Le conseil communal dépose publiquement les projets de règlements, de plan du périmètre et de registre des
@@ -883,6 +902,7 @@ et de la corporation.
 
 périmètre. Pour être adoptée, la modification du périmètre doit être approuvée par les deux assemblées. La nouvelle
 assemblée statue ensuite sur la modification du règlement de la corporation.
+
 4 Les modifications sont soumises à l'approbation de l’Office des ponts et chaussée qui consulte l’Office des affaires
 
 communales et de l’organisation du territoire. [Teneur du 29. 10. 2008]
@@ -953,7 +973,6 @@ l'aménagement des eaux sur les eaux dont la corporation de digues devait s'occu
 déléguée au sens de l'article 12, 2e alinéa de la loi sur l'aménagement des eaux [RSB 751.11].
 Art. 59
 2.2 Décision de la commune
-
 1 La commune décide, dans un délai d'un an à compter de l'entrée en vigueur de la loi sur l'aménagement des eaux
 
 [RSB 751.11], si elle entend déléguer également à la corporation de digues les tâches concernant les autres eaux ou
@@ -985,7 +1004,115 @@ Berne, 15 novembre 1989
 Au nom du Conseil-exécutif,
 le président: Augsburger
 le chancelier: Nuspliger
-Annexes I à III [Abrogées le 22. 8. 2001]
+Annexe I [Teneur du 24. 6. 2009]
+Zone riveraine protégée
+1. Notions et mode de mesures
+La ligne des eaux moyennes est la limite à partir de laquelle un cours d’eau est dépourvu de végétation
+pluriannuelle.
+La largeur du fond du lit est la largeur mesurée entre la ligne des eaux moyennes de chacune des deux rives.
+La zone riveraine protégée est mesurée sur chaque rive à partir de la ligne des eaux moyennes.
+2. Tableau: état des cours d’eau
+Etat du cours d’eau (selon la carte Ecomorphologie
+des eaux courantes*)
+
+Facteur
+
+Classe 1: naturel/proche de l’état naturel: cours d’eau 1
+non aménagé avec largeur du fond du lit variable
+Classe 2: peu modifié: rives en partie rectifiées avec
+de faibles élargissements seulement, ponctuellement
+aménagées, cordon végétal étroit
+
+1,5
+
+Classes 3 et 4: fortement modifié, peu naturel,
+artificiel: lit rectifié, voire totalement aménagé
+
+2
+
+* OPDE/OEH, 2003, Ecomorphologie des eaux courantes du canton de Berne – Carte d’ensemble du degré
+d’aménagement des cours d’eau
+3. Abaque
+Largeur de la zone riveraine protégée en mètres (une rive)
+
+Largeur déterminante du fond du lit en mètres
+L’abaque est utilisé comme suit:
+•
+
+La courbe «Protection contre les crues/fonctions écologiques» est utilisée dans la zone à bâtir.
+
+•
+
+La courbe «Biodiversité» représente l’espace de liberté nécessaire en zone agricole et dans les zones
+protégées ou inventoriées où les objectifs écologiques sont prioritaires, comme les biotopes nationaux,
+cantonaux ou communaux, les réserves naturelles et les zones de protection du paysage, les régions
+prioritaires nationales, cantonales et régionales ou les zones où la mise en réseau écologique est
+particulièrement importante.
+
+4. Exemples de calcul
+Exemple 1
+
+Exemple 2
+
+Exemple 3
+
+1 Largeur du fond du lit
+mesurée
+
+1m
+
+1m
+
+1m
+
+2 Etat du cours d’eau
+
+Naturel/ proche de l’état
+naturel (1)
+
+Peu modifié (2)
+
+Fortement modifié (3 et 4)
+
+3 Facteur
+
+x1
+
+x 1,5
+
+x2
+
+4 Largeur déterminante du
+fond du lit
+
+1m
+
+1,5 m
+
+2m
+
+5a Largeur de la zone
+5m
+riveraine, courbe
+«Protection contre les crues
+et préservation des
+fonctions écologiques»
+
+5m
+
+5m
+
+5b Largeur de la zone
+riveraine, courbe
+«Biodiversité»
+
+6,25 m
+
+7,5 m
+
+5m
+
+Annexes II à III [Abrogées le 22. 8. 2001]
 Annexe IV [ Abrogée le 22. 2. 1995]
 Annexe V [Annexe introduite le 26. 2. 1997]
 Quote-parts des communes riveraines et bénéficiaires aux frais d'entretien du réseau des canaux de la Ire et
@@ -1018,7 +1145,6 @@ superficie des cultures irriguées à partir des canaux (par exemple installatio
 superficie des bassins versants des canaux.
 
 Les quote-parts des communes figurent dans le tableau A ci-dessous.
-
 b) Canal de la Broye et de la Thielle, canal Nidau-Büren et Aar en aval de Büren s. A. jusqu'à la limite
 cantonale Berne/Soleure (IIe correction des eaux du Jura) ainsi que le Häftli et l'Ancienne Thielle (Ire
 correction des eaux du Jura)
@@ -1069,3 +1195,5 @@ administratives; en vigueur dès le 1. 1. 2009
 29.10.2008 O
 ROB 08–125 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et de l’énergie
 (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
+24.6.2009 O
+ROB 09–71 (II.); O sur les constructions (OC); en vigueur dès le 1. 9. 2009
