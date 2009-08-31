@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/296"
 title: "Ordinanza del 28 marzo 2007 sul controllo della circolazione stradale (OCCS)"
 short: "OCCS"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-296-20080101-it-pdf-a.pdf"
+version: "2009-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20090901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-296-20090901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul controllo della circolazione stradale
 741.013
 
 (OCCS)
-del 28 marzo 2007 (Stato 1° gennaio 2008)
+del 28 marzo 2007 (Stato 1° settembre 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 30 capoverso 4, 55 capoverso 7, 56 capoverso 1, 57 capoverso 3
@@ -780,8 +780,8 @@ RS 741.41
 RS 741.11
 Direttiva 95/50/CE del Consiglio, del 6 ott. 1995, sull’adozione di procedure uniformi in
 materia di controllo dei trasporti su strada di merci pericolose (GU L 249 del 17.10.1995,
-pag. 35; modificata l’ultima volta dalla direttiva 2004/112/CE, GU L 367 del 14.12.2004,
-pag. 3)
+pag. 35); modificata l’ultima volta dalla direttiva 2008/54/CE del Parlamento europeo e
+del Consiglio, del 17 giu. 2008 (GU L 162 del 21.6.2008, pag. 11), (vedi RU 2009 3139).
 
 Controllo della circolazione stradale
 
