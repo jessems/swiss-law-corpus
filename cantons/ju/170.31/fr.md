@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "170.31"
 title: "Loi d’incompatibilité"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/47904/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/47906/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9025"
 format: "pdf"
 ---
@@ -48,8 +48,8 @@ publiques
 Art. 4 L’autorité apte à nommer peut interdire à un fonctionnaire d’assumer
 une charge publique lorsque l’exercice de celle-ci nuit à l’accomplissement du
 devoir de service.
-
 CHAPITRE II : Incompatibilités tenant à la parenté
+
 Parents
 
 Art. 5 1 Les parents en ligne directe et collatérale jusqu’au troisième degré
@@ -72,27 +72,41 @@ Députés et
 suppléants
 
 Art. 6 Ne peuvent être ni député, ni suppléant au Parlement :
-1. les magistrats et les juges désignés ci-après :
-a) les ministres;
-b) les magistrats de l’ordre judiciaire et les autres juges au sens de l’article
+1.
+a)
+b)
+
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+
+les magistrats et les juges désignés ci-après :
+les ministres;
+les magistrats de l’ordre judiciaire et les autres juges au sens de l’article
 6 de la loi d’organisation judiciaire (LOJ)4), lorsqu’ils sont élus par le
 Parlement;3)
-c) …5) ;
-d) …5) ;
-e) …5) ;
-f) …5) ;
-g) …5) ;
-h) le président de la Commission cantonale des recours en matière d’impôts;
-i) les préposés aux Offices des poursuites et faillites;
-2. les fonctionnaires de l’administration cantonale à l’exception des
+…5) ;
+…5) ;
+…5) ;
+…5) ;
+…5) ;
+le président de la Commission cantonale des recours en matière
+d’impôts;
+les préposés aux Offices des poursuites et faillites;
+
+2.
+
+les fonctionnaires de l’administration cantonale à l’exception des
 enseignants;
 3. les directeurs des écoles cantonales;
-4. le directeur général, le directeur adjoint et les directeurs des succursales
-de la Banque cantonale du Jura;
+4.14) les membres de la direction de la Banque cantonale du Jura;
 5. le directeur de l’Etablissement d’assurance immobilière;
 6. l’administrateur de la Caisse de pensions.
 SECTION 2 : Tribunaux
-
 Tribunaux et
 ministère public
 
@@ -116,9 +130,9 @@ fédéraux
 
 Art. 86) Le mandat de parlementaire fédéral est incompatible avec les
 fonctions suivantes :
-− député et suppléant au Parlement cantonal;
-− magistrats de l’ordre judiciaire (art. 6, al. 1, LOJ)3);
-− membre du Gouvernement.
+député et suppléant au Parlement cantonal;
+magistrats de l’ordre judiciaire (art. 6, al. 1, LOJ)3);
+membre du Gouvernement.
 SECTION 4 : Communes3)
 
 Autorité
@@ -154,6 +168,7 @@ pu se mettre d’accord dans le délai fixé par le président du Tribunal canto
 Lorsque, du fait d’une personne déjà en fonction, un nouvel élu tombe sous
 le coup de l’article 5, l’élection est nulle si la personne en fonction ne se retire
 pas.
+
 Nouvelle fonction
 
 Art. 12 Si un problème d’incompatibilité surgit lors de la création d’une
@@ -185,6 +200,7 @@ La loi du 26 octobre 1978 sur la Banque cantonale du Jura9) est modifiée
 comme suit :
 Article 11, alinéa 2
 …8)
+
 4
 
 Le règlement du Parlement du 26 avril 197910) est modifié comme suit :
@@ -220,14 +236,12 @@ RSJU 101
 RSJU 190.11
 3)
 Nouvelle teneur selon le ch. II de l’annexe à la loi d’organisation judiciaire du 23 février
-er
-2000, en vigueur depuis le 1 janvier 2001 (RSJU 181.1)
+2000, en vigueur depuis le 1er janvier 2001 (RSJU 181.1)
 4)
 RSJU 181.1
 5)
 Abrogée par le ch. II de l'annexe à la loi d'organisation judiciaire du 23 février 2000, en
-er
-vigueur depuis le 1 janvier 2001 (RSJU 181.1)
+vigueur depuis le 1er janvier 2001 (RSJU 181.1)
 6)
 Nouvelle teneur selon le ch. I de la loi du 17 juin 1992, en vigueur depuis le 5 avril 1987
 7)
@@ -244,6 +258,13 @@ Texte inséré dans ledit règlement
 RSJU 161.1
 13) er
 1 janvier 1983
+14)
+Nouvelle teneur selon l'art. 20b, al. 1, de la loi sur la Banque cantonale du Jura, en vigueur
+depuis le 1er septembre 2009
 2)
 
 5
+
+170.31
+
+6
