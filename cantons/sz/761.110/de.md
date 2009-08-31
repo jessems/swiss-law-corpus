@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "761.110"
 title: "Kantonale Jagd- und Wildschutzverordnung"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/83961/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/83966/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17001"
 format: "pdf-layout"
 ---
@@ -467,13 +467,15 @@ Das zuständige Departement sorgt dafür, dass die Bevölkerung über die Lebens
 
 Die Jagdpolizei wird durch die Wildhüter, die Polizeiorgane und das kantonale Forstpersonal ausgeübt.
 
-###### § 50 Pflichten und Rechte
+###### § 50[^23] Pflichten und Rechte
 
 <sup>1</sup> Die Jagdpolizeibeamten sind Organe der gerichtlichen Polizei.
 
 <sup>2</sup> Ihre Pflichten richten sich nach dem Reglement über die Organisation und die Befugnisse der gerichtlichen Polizei.
 
 <sup>3</sup> Die Jagdpolizeiorgane sind berechtigt, sich die Ausweise vorzeigen zu lassen, Wild, Waffen und Jagdgeräte zu kontrollieren, bei Gefahr zu beschlagnahmen und den Inhalt von Rucksäcken, Weidtaschen, Transportmitteln und Motorfahrzeugen zu untersuchen.
+
+<sup>4</sup> Sie zeigen Widerhandlungen gegen die Jagdgesetzgebung bei der zuständigen Strafverfolgungsbehörde an, sofern nicht das Ordnungsbussenverfahren zur Anwendung gelangt.
 
 ###### § 51 Wildhut
 
@@ -485,11 +487,11 @@ Die Jagdpolizei wird durch die Wildhüter, die Polizeiorgane und das kantonale F
 
 <sup>4</sup> Ihre Rechte und Pflichten werden in einem Dienstreglement umschrieben.
 
-###### § 52 Irrtumsabschuss
+###### § 52[^24] Irrtumsabschuss
 
 <sup>1</sup> Wer geschütztes Rot-, Gems- oder Rehwild irrtümlich erlegt, wird strafrechtlich nicht verfolgt, sofern er umgehend das Tier einem Kontrollorgan vorweist und den Sachverhalt wahrheitsgetreu schildert.
 
-<sup>2</sup> Lässt der Sachverhalt nicht auf einen Irrtum, sondern auf grobe Fahrlässigkeit schliessen, ist der Erleger zu verzeigen. Wird der Tatbestand bestritten, so ist das erlegte Wild zu beschlagnahmen.
+<sup>2</sup> Lässt der Sachverhalt nicht auf einen Irrtum, sondern auf grobe Fahrlässigkeit schliessen, ist der Erleger zu verzeigen, sofern nicht das Ordnungsbussenverfahren zur Anwendung gelangt. Wird der Tatbestand bestritten, so ist das erlegte Wild zu beschlagnahmen.
 
 <sup>3</sup> Kann Irrtumsabschuss angenommen werden, so hat der Erleger eine vom Regierungsrat festzusetzende lrrtumsabschussgebühr zu bezahlen.
 
@@ -553,15 +555,15 @@ Die Jagdberechtigung wird vom Departement für mindestens zwei und höchstens ze
 
 <sup>1</sup> Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der Kantonsverfassung unterstellt.
 
-<sup>2</sup> Der Regierungsrat holt die Genehmigung des Bundesrates ein.[^23]
+<sup>2</sup> Der Regierungsrat holt die Genehmigung des Bundesrates ein.[^25]
 
 ###### § 61 Veröffentlichung, Inkraftsetzung
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach ihrem Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.[^24] Die kantonale Vollziehungsverordnung zum Bundesgesetz über Jagd und Vogelschutz und zum Gesetz über die Jagd im Kanton Schwyz vom 8. Mai 1973[^25] wird auf diesen Zeitpunkt hin aufgehoben.
+<sup>2</sup> Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.[^26] Die kantonale Vollziehungsverordnung zum Bundesgesetz über Jagd und Vogelschutz und zum Gesetz über die Jagd im Kanton Schwyz vom 8. Mai 1973[^27] wird auf diesen Zeitpunkt hin aufgehoben.
 
-[^1]: GS 18-1 und Änderungen vom 8. Mai 1996 (GS 19-126), vom 21. Oktober 1998 (GS 19-334), vom 26. November 2003 (GS 20-449), vom 28. März 2007 (Umsetzung NFA, GS 21-115j) und vom 19. September 2007 (GS 21-146d).
+[^1]: GS 18-1 und Änderungen vom 8. Mai 1996 (GS 19-126), vom 21. Oktober 1998 (GS 19-334), vom 26. November 2003 (GS 20-449), vom 28. März 2007 (Umsetzung NFA, GS 21-115j), vom 19. September 2007 (GS 21-146d) und vom 18. Februar 2009 (KOBV, GS 22-60e).
 [^2]: SRSZ 100.000.
 [^3]: SR 922.0.
 [^4]: SR 922.01.
@@ -583,6 +585,8 @@ Die Jagdberechtigung wird vom Departement für mindestens zwei und höchstens ze
 [^20]: Abs. 3 und 6 (neu) in der Fassung vom 26. November 2003; bisherige Abs. 3 und 4 werden zu Abs. 4 und 5; bisheriger Abs. 5 wird aufgehoben.
 [^21]: Abs. 1 in der Fassung vom 19. September 2007.
 [^22]: Abs. 2 neu eingefügt am 26. November 2003.
-[^23]: Vom Bundesrat am 19. Juni 1990 genehmigt.
-[^24]: Am 1. März 1991 in Kraft getreten (Abl 1990 1129); Änderungen vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 21. Oktober 1998 am 1. Januar 1999 (Abl 1999 8), vom 26. November 2003 am 1. August 2004 (alle ausser § 7 Abs. 1 Bst. c) bzw. am 1. Januar 2005 (§ 7 Abs. 1 Bst. c) (Abl. 2004 141), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398) und vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314).
-[^25]: GS 16-257.
+[^23]: Abs. 4 neu eingefügt am 18. Februar 2009.
+[^24]: Abs. 2 in der Fassung vom 18. Februar 2009.
+[^25]: Vom Bundesrat am 19. Juni 1990 genehmigt.
+[^26]: Am 1. März 1991 in Kraft getreten (Abl 1990 1129); Änderungen vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 21. Oktober 1998 am 1. Januar 1999 (Abl 1999 8), vom 26. November 2003 am 1. August 2004 (alle ausser § 7 Abs. 1 Bst. c) bzw. am 1. Januar 2005 (§ 7 Abs. 1 Bst. c) (Abl. 2004 141), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) und vom 18. Februar 2009 am 1. September 2009 (Abl 2009 1986).
+[^27]: GS 16-257.
