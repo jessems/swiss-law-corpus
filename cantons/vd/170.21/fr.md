@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "170.21"
 title: "LOI sur l'information"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/111002/fr"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/111037/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20678"
 format: "pdf"
 ---
 
-Adopté le 24.09.2002, entrée en vigueur le 01.09.2003 - Etat au 01.01.2009 (en vigueur)
+Adopté le 24.09.2002, entrée en vigueur le 01.09.2003 - Etat au 01.01.2014 (en vigueur)
 
 LOI
 sur l'information
@@ -40,7 +40,7 @@ des autorités, s'agissant notamment :
 a. de l'information transmise d'office par les autorités;
 b. de l'information transmise sur demande.
 Art. 2
-Champ d'application 2
+Champ d'application 2, 5
 1
 La présente loi s'applique aux autorités suivantes :
 a.
@@ -59,12 +59,14 @@ aux personnes physiques et morales auxquelles le canton ou une commune confie de
 
 …
 
+3
+
+La loi ne s'applique pas au Bureau cantonal de médiation administrative.
+
 Chapitre II
-
-Politique générale d'information
-
 SECTION I
 
+Politique générale d'information
 GÉNÉRALITÉS
 
 Art. 3
@@ -100,18 +102,18 @@ Accréditation
 1
 Les journalistes professionnels appelés à suivre régulièrement les affaires publiques vaudoises sont accrédités sur
 demande.
-2
-3
-
-Les autorités concernées sont compétentes pour régler l'octroi et le retrait de l'accréditation.
-
-Les autorités compétentes peuvent accréditer d'autres personnes, notamment les journalistes non professionnels, dans des
-situations particulières.
 
 170.21
+2
 
 L. information
 
+Les autorités concernées sont compétentes pour régler l'octroi et le retrait de l'accréditation.
+
+3
+
+Les autorités compétentes peuvent accréditer d'autres personnes, notamment les journalistes non professionnels, dans des
+situations particulières.
 Art. 7
 Droits des journalistes accrédités
 1
@@ -206,6 +208,10 @@ La consultation des documents officiels s'exerce sur place ou par l'obtention d'
 
 La réglementation en matière d'archives cantonales est réservée.
 
+170.21
+
+Information du public
+
 Art. 14
 Compétence 4
 1
@@ -217,19 +223,18 @@ Les mesures à prendre à cette fin sont du ressort :
 a.
 b.
 c.
+d.
+e.
 
 du Bureau du Grand Conseil pour le pouvoir législatif cantonal ;
 du Conseil d'Etat pour le pouvoir exécutif cantonal, l'administration cantonale et les personnes morales et
 autres organismes de droit privé ou public prévus à l'article 2, alinéa 2 de la présente loi ;
 du Tribunal cantonal pour l'ordre judiciaire et son administration ;
+...
+des autorités communales pour ce qui les concerne et pour leurs administrations.
 
-170.21
-
-Information du public
-
-d. ...
-e. des autorités communales pour ce qui les concerne et pour leurs administrations.
 3
+
 Les requêtes envoyées à une autorité qui n'est pas concernée sont transmises d'office et sans délai par celle-ci à l'autorité
 compétente.
 4
@@ -298,6 +303,11 @@ Secret de fonction
 Il est interdit aux collaborateurs de la fonction publique ainsi qu'aux délégataires d'une tâche publique de divulguer des
 informations ou des documents officiels dont ils ont eu connaissance dans l'exercice de leur fonction, et qui doivent rester
 secrets en raison de la loi ou d'un intérêt public ou privé prépondérant.
+
+170.21
+
+L. information
+
 2
 
 Cette obligation de garder le secret subsiste après la cessation des rapports de service.
@@ -326,16 +336,10 @@ doit porter la déposition du collaborateur. L'autorisation peut être général
 
 Les mêmes règles s'appliquent à la production des pièces officielles et à la remise d'attestations.
 
-170.21
-
-L. information
-
 Chapitre VI
-
-Procédure et droit de recours
-
 SECTION I
 
+Procédure et droit de recours
 DEMANDES PORTANT SUR L'ACTIVITÉ DE L'ADMINISTRATION CANTONALE
 
 Art. 20
@@ -407,6 +411,11 @@ Grand Conseil
 1
 Sous réserve des dispositions de la loi sur le Grand Conseil A, le bureau du Grand Conseil statue définitivement sur les
 demandes concernant l'activité du Grand Conseil.
+
+170.21
+
+Information du public
+
 Art. 26
 Autorités communales 1, 4
 1
@@ -437,15 +446,9 @@ Surveillance 2
 1
 Le Préposé est chargé :
 a.
-
-de la procédure de recours prévue à l'article 21 de la présente loi ;
-
-170.21
-
-Information du public
-
 b.
 
+de la procédure de recours prévue à l'article 21 de la présente loi ;
 d'informer, d'office ou à la demande de particuliers ou d'entités, des modalités d'accès à des documents
 officiels.
 
@@ -477,13 +480,12 @@ Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publier
 de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 Entrée en vigueur : 01.09.2003
 
+en vigueur
+Etat au 01.01.2014
+
 Tableau des modifications ( LInfo )
 
 170.21
-
-en vigueur
-Etat au 01.01.2009
-
 Loi sur l'information (LInfo)
 du 24.09.2002
 
@@ -520,13 +522,29 @@ bloc le 12.06.2007
 Actes liés
 Art.
 21
-26
-27
 
 Alinéa(s)
 1-2
+
+26
+27
+
+Etat
+Modification
+
+historique
+
 2
+
+Modification
+
+historique
+
 1
+
+Modification
+
+historique
 
 170.21-02
 
@@ -534,16 +552,7 @@ En vigueur le
 
 modif. en
 
-Etat
-Modification
-Modification
-Modification
-
 (RA/FAO 28.09.2007)
-
-historique
-historique
-historique
 
 ev le 01.11.2008
 
@@ -553,65 +562,105 @@ bloc le 11.09.2007
 Actes liés
 Art.
 C6bis
-2
-2
-16
-16
-20
-20
-21
-21
-21a
-27a
-27b
 
 Alinéa(s)
 
-En vigueur le
-
-1
 2
-1,4
-5
-1
-2
-1-3
-4,5
-
-170.21-03
-
-modif. en
 
 Etat
 Introduction
+
+historique
+
+1
+
 Modification
+
+historique
+
+2
+
+2
+
 Abrogation
+
+historique
+
+16
+
+1,4
+
 Modification
+
+historique
+
+16
+
+5
+
 Introduction
+
+historique
+
+20
+
+1
+
 Modification
+
+historique
+
+20
+
+2
+
 Introduction
+
+historique
+
+21
+
+1-3
+
 Modification
+
+historique
+
+21
+
+4,5
+
 Introduction
+
+historique
+
+21a
+
 Introduction
+
+historique
+
+27a
+
 Introduction
+
+historique
+
+27b
+
 Introduction
+
+historique
+
+170.21-03
+
+En vigueur le
+
+modif. en
 
 (RA/FAO 20.05.2008)
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.01.2009
+ev le 31.12.2008
 
 (RA/FAO 12.09.2008)
 
@@ -625,11 +674,12 @@ Alinéa(s)
 170.21-04
 
 En vigueur le
-
-modif. en
+01.01.2009
 
 Etat
 Modification
+
+modif. en
 
 (RA/FAO 11.11.2008)
 
@@ -641,45 +691,125 @@ ev le 01.01.2009
 
 bloc le 28.10.2008
 Actes liés
+Les modiﬁcations 3 et 4 entrent en vigueur au 1er janvier 2009. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur diﬀérentes
+sont mentionnées.
 Art.
 14
-14
-21
-21a
-26
-27
-27
-27
 
 Alinéa(s)
 2c
-2d
-1
-3
-2
-1
-2
-3
+
+14
 
 En vigueur le
 
 Etat
 Modification
-Abrogation
-Modification
-Abrogation
-Abrogation
-Modification
-Abrogation
-Introduction
 
 historique
+
+2d
+
+Abrogation
+
 historique
+
+21
+
+1
+
+Modification
+
 historique
+
+21a
+
+3
+
+Abrogation
+
 historique
+
+26
+
+2
+
+Abrogation
+
 historique
+
+27
+
+1
+
+Modification
+
 historique
+
+27
+
+2
+
+Abrogation
+
 historique
+
+27
+
+3
+
+170.21-05
+
+Introduction
+
+modif. en
+
+(RA/FAO 09.06.2009)
+
+historique
+
+ev le 01.09.2009
+
+(RA/FAO 18.08.2009)
+
+bloc le 19.05.2009
+Actes liés
+Art.
+2
+
+Alinéa(s)
+3
+
+170.21-06
+
+En vigueur le
+
+modif. en
+
+Etat
+Introduction
+
+(RA/FAO 26.03.2013)
+
+historique
+
+ev le 01.01.2014
+
+(RA/FAO 25.06.2013)
+
+bloc le 12.03.2013
+Actes liés
+Art.
+2
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
+
 historique
 
 170.21
@@ -692,23 +822,25 @@ lien vers acte en vigueur
 
 Loi sur l'information (LInfo)
 du 24.09.2002
+
 Art. 16 lien vers article
-Comm. A : Loi du 11.09.2007 sur la protection des données personnelles (RSV 172.65)
+Comm. A : Loi du 11.09.2007 sur la protection des données personnelles ( RSV 172.65)
 
 Art. 18 lien vers article
 Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
 
 Art. 21 lien vers article
-Comm. A : Loi du 11.09.2007 sur la protection des données personnelles (RSV 172.65)
+Comm. A : Loi du 11.09.2007 sur la protection des données personnelles ( RSV 172.65)
 
 Art. 25 lien vers article
-Comm. A : Loi du 03.02.1998 sur le Grand Conseil ( RSV 171.01)
+Comm. A : Loi du 03.02.1998 sur le Grand Conseil (RSV 171.01)
 
 Art. 27 lien vers article
-Comm. A : Loi du 28.10.2008 sur la procédure administrative (RSV 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 28 lien vers article
-Comm. A : Arrêté du 16.08.2008 concernant le bureau cantonal de médiation administrative (RSV 170.31.1)
+Comm. A : Arrêté du 16.08.2008 concernant le bureau cantonal de médiation administrative (RSV 170.31.1).
+Abrogé le 01.06.2010
 
 Art. 29 lien vers article
-Comm. A : Règlement du 25.09.2003 d’application de la loi du 24.09.2002 sur l’information ( RSV 170.21.1)
+Comm. A : Règlement du 25.09.2003 d’application de la loi du 24.09.2002 sur l’information (RSV 170.21.1)
