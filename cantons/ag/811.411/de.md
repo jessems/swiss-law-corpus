@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "811.411"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/4074/de"
+version: "2009-09-01"
+source: "https://www.lexfind.ch/tolv/4075/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1187"
 format: "pdf"
 ---
@@ -112,39 +112,16 @@ V EG AVIG/AVG
 
 811.411
 
-§ 5
-1
-Tripartite
-Die Tripartite Kommission setzt sich zusammen aus:
-Kommission
-a) vier Vertreterinnen oder Vertretern der Arbeitnehmerorganisationen;
-b) vier Vertreterinnen oder Vertretern der Arbeitgeberorganisationen;
-c) drei Vertreterinnen oder Vertretern der Gemeinden;
-d) der Vorsteherin oder dem Vorsteher des AWA als Vorsitzende beziehungsweise Vorsitzender sowie
-e) der Vertreterin oder dem Vertreter der öffentlichen Arbeitslosenkasse
-und der Vertreterin oder dem Vertreter der Abteilung Berufsbildung
-und Mittelschule des Departements Bildung, Kultur und Sport (BKS)
-mit beratender Stimme.
-2
-Das Departement Volkswirtschaft und Inneres wählt 1):
-a) auf Vorschlag der Arbeitnehmerorganisationen deren Vertreterinnen
-und Vertreter sowie deren Stellvertreterinnen und Stellvertreter;
-b) auf Vorschlag der Arbeitgeberorganisationen deren Vertreterinnen
-oder Vertreter sowie deren Stellvertreterinnen und Stellvertreter;
-c) auf Vorschlag der Gemeindeammännervereinigung die Vertretung
-der Gemeinden sowie deren Stellvertretung.
-3
-Die Vertretung der öffentlichen Arbeitslosenkasse wird durch das AWA
-bestimmt. Die Abteilung Berufsbildung und Mittelschule des BKS
-bestimmt ihre Vertretung.
-4
-Die Tripartite Kommission regelt die Einzelheiten ihrer Organisation in
-einem Reglement.
+§ 5 1)
+Die in der Vollziehungsverordnung zur Bundesgesetzgebung über die in Tripartite
+die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (VEA) Kommission
+vom 15. Oktober 2003 2) erwähnte Tripartite Kommission nimmt auch die
+Aufgaben der Tripartiten Kommission gemäss § 7 EG AVIG/AVG wahr.
 § 6
 1
 Arbeitsamt im Sinne von Art. 32 Abs. 2 des Bundesgesetzes über die Vollzug des
 Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz, Arbeitsvermittlungsgesetzes
-AVG) vom 6. Oktober 1989 2) ist das AWA.
+AVG) vom 6. Oktober 1989 3) ist das AWA.
 2
 Das Bewilligungsgesuch für die Arbeitsvermittlung und den Personalverleih ist beim AWA einzureichen.
 3
@@ -154,13 +131,33 @@ Konten werden von der Staatsbuchhaltung geführt.
 1
 Die Verordnung zum Einführungsgesetz zum Bundesgesetz über die Aufhebung
 obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung bisherigen Rechts
-(Verordnung EG AVIG) vom 24. März 1986 1) wird aufgehoben.
-1) Fassung
+(Verordnung EG AVIG) vom 24. März 1986 4) wird aufgehoben.
+2
+Die Verordnung über die regionalen Arbeitsvermittlungszentren (RAVVerordnung) vom 17. April 1996 5) wird aufgehoben.
+3
+Die Verordnung über die Einführung der Meldepflicht bei Arbeitsmangel vom 14. April 1975 6) wird aufgehoben.
+4
+Die Verordnung über den Fonds für Arbeitslosenhilfe vom 23. Juli
+1979 7) wird aufgehoben.
+§ 8
+1
+Publikation und
+Diese Verordnung ist in der Gesetzessammlung zu publizieren.
+Inkrafttreten
+2
+Sie tritt nach der Genehmigung durch den Bund am 1. Mai 2005 in
+Kraft.
 
-gemäss Ziff. 100 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 443).
-2) SR 823.11
+1) Fassung gemäss Ziff. II. der Vollziehungsverordnung zur Bundesgesetzgebung
+
+über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer
+(VEA) vom 17. Juni 2009, in Kraft seit 1. September 2009 (AGS 2009 S. 175).
+2) SAR 811.621
+3) SR 823.11
+4) AGS Bd. 12 S. 40; 1996 S. 109, 110 (SAR 811.511)
+5) AGS 1996 S. 107; 1997 S. 390; 2003 S. 80 (SAR 811.551)
+6) AGS Bd. 9 S. 101 (SAR 811.331)
+7) AGS Bd. 10 S. 89 (SAR 811.581)
 
 3
 
@@ -168,30 +165,7 @@ Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 
 V EG AVIG/AVG
 
-Die Verordnung über die regionalen Arbeitsvermittlungszentren (RAVVerordnung) vom 17. April 1996 2) wird aufgehoben.
-3
-Die Verordnung über die Einführung der Meldepflicht bei Arbeitsmangel vom 14. April 1975 3) wird aufgehoben.
-4
-Die Verordnung über den Fonds für Arbeitslosenhilfe vom 23. Juli
-1979 4) wird aufgehoben.
-2
-
-Publikation und
-Inkrafttreten
-
-§ 8
-Diese Verordnung ist in der Gesetzessammlung zu publizieren.
-2
-Sie tritt nach der Genehmigung durch den Bund am 1. Mai 2005 in
-Kraft.
-1
-
 Vom Bund genehmigt am 22. Februar 2005
-
-1) AGS Bd. 12 S. 40; 1996 S. 109, 110 (SAR 811.511)
-2) AGS 1996 S. 107; 1997 S. 390; 2003 S. 80 (SAR 811.551)
-3) AGS Bd. 9 S. 101 (SAR 811.331)
-4) AGS Bd. 10 S. 89 (SAR 811.581)
 
 4
 
