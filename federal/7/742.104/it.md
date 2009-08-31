@@ -5,23 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/47_47_47"
 title: "Legge federale del 4 ottobre 1991 concernente la costruzione di una ferrovia transalpina (Legge sul transito alpino; LTAlp)"
 short: "LTAlp"
 lang: "it"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/47_47_47/20031201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-47_47_47-20031201-it-pdf-a.pdf"
+version: "2009-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/47_47_47/20090901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-47_47_47-20090901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Decreto federale
-concernente la costruzione
-di una ferrovia transalpina
-
 742.104
-
-(Decreto sul transito alpino)
-del 4 ottobre 1991 (Stato 14 ottobre 2003)
+Legge federale
+concernente la costruzione di una ferrovia transalpina
+(Legge sul transito alpino, LTAlp)1
+del 4 ottobre 1991 (Stato 1° settembre 2009) (Stato 1° settembre 2009)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 23, 26 e 36ter della Costituzione federale1;
-visti i messaggi del Consiglio federale del 23 maggio 19902 e del 26 giugno 19913,
+visti gli articoli 81, 87 e 196 numero 3 della Costituzione federale2;3
+visti i messaggi del Consiglio federale del 23 maggio 19904 e del 26 giugno 19915,
 decreta:
 
 Sezione 1: Principio
@@ -34,7 +31,7 @@ nuove immissioni dannose all’ecologia. Il progetto deve garantire la costruzio
 un corridoio ferroviario efficace, che alleggerisca le strade dal traffico merci su
 grande distanza, serva al trasporto di viaggiatori e riduca gli eccessivi carichi
 ambientali preesistenti.
-Art. 24
+Art. 26
 
 Provvedimenti promozionali
 
@@ -45,12 +42,18 @@ per principio su rotaia.
 
 RU 1993 47
 1
-[CS 1 3; RU 1983 445]
+Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2009 sullo sviluppo futuro
+dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RS 742.140.2).
 2
-FF 1990 II 812
+RS 101
 3
-FF 1991 III 935
+Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2009 sullo sviluppo futuro
+dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RS 742.140.2).
 4
+FF 1990 II 812
+5
+FF 1991 III 935
+6
 Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
 (RU 1999 769 744; FF 1996 IV 551).
 
@@ -61,8 +64,8 @@ Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
 Ferrovie
 
 Sezione 2: Concezione
-Art. 35
-Art. 3bis6
+Art. 37
+Art. 3bis 8
 
 Programma NFTA
 
@@ -80,30 +83,44 @@ Art. 4
 Aspettative dei Cantoni
 
 Nell’ambito della pianificazione e realizzazione delle opere devono essere soddisfatte adeguatamente le aspettative dei Cantoni interessati circa un tracciato conforme alle esigenze ambientali.
-Art. 57
-Art. 5bis8
+Art. 59
+Art. 5bis 10
 
 Investimenti della NFTA finanziati
 
-Il finanziamento previsto dall’articolo 23 delle disposizioni transitorie della Costituzione federale9 include i seguenti progetti della NFTA:
-
-5
-6
-7
-8
-9
-
-2
-
-a.
-
-San Gottardo: la rete delle Ferrovie federali svizzere (FFS) è completata con
+Il finanziamento previsto dall’articolo 196 numero 3 della Costituzione federale
+include i seguenti progetti della NFTA:11
+a.12 San Gottardo: la rete delle Ferrovie federali svizzere (FFS) è completata con
 una galleria di base del San Gottardo tra l’area di Altdorf/Erstfeld e quella di
 Bodio/Biasca, con una nuova linea fino alla regione della Giustizia e con una
 galleria di base del Ceneri tra le aree di S. Antonino/Cadenazzo e Lugano
-(Massagno)/Vezia, compresi i raccordi alle linee esistenti. Il raccordo con i
-cantieri della Surselva avviene mediante la rete ferroviaria esistente, che va
-potenziata in funzione dei relativi bisogni.
+(Massagno)/Vezia, compresi i raccordi alle linee esistenti. L’approvvigionamento energetico delle ferrovie e i lavori di messa in esercizio di queste
+opere sono inclusi. Il raccordo con i cantieri della Surselva avviene mediante
+la rete ferroviaria esistente, che va potenziata in funzione dei relativi bisogni.
+
+7
+8
+9
+10
+11
+12
+
+2
+
+Abrogato dal n. I del DF del 20 mar. 1998 (RU 1999 769; FF 1996 IV 551).
+Introdotto dal n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
+(RU 1999 769 774; FF 1996 IV 551).
+Abrogato dal n. I del DF del 20 mar. 1998 (RU 1999 769; FF 1996 IV 551).
+Introdotto dal n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
+(RU 1999 769 774; FF 1996 IV 551).
+Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2009 sullo sviluppo futuro
+dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RS 742.140.2).
+Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2009 sullo sviluppo futuro
+dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RS 742.140.2).
+
+742.104
+
+Transito alpino
 
 b.
 
@@ -111,42 +128,22 @@ Lötschberg: la rete della BLS Lötschbergbahn AG è completata con una
 nuova galleria di base del Lötschberg, in parte a binario unico, che allaccia
 l’area di Frutigen a quella di Steg/Baltschieder, compresi i raccordi alle linee
 esistenti. La nuova linea deve essere concepita in modo tale da garantire il
-
-Abrogato dal n. I del DF del 20 mar. 1998 (RU 1999 769; FF 1996 IV 551).
-Introdotto dal n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
-(RU 1999 769 774; FF 1996 IV 551).
-Abrogato dal n. I del DF del 20 mar. 1998 (RU 1999 769; FF 1996 IV 551).
-Introdotto dal n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
-(RU 1999 769 774; FF 1996 IV 551).
-RS 101
-
-742.104
-
-Transito alpino
-
 raccordo alla linea del Sempione e rendere possibile il carico degli autoveicoli.
-c.
 
-Svizzera orientale: la Confederazione migliora il collegamento della Svizzera
-orientale alla linea del San Gottardo. A tale scopo la rete delle FFS è segnatamente completata con una nuova galleria dello Zimmerberg tra l’area di
-Thalwil e quella di Litti/Baar, compresi i raccordi alle linee esistenti, nonché
-con un collegamento fra la linea che costeggia la riva sinistra del lago di Zurigo e la linea del San Gottardo. La tratta fra San Gallo e Arth-Goldau viene
-in parte potenziata.
-
-Art. 6–810
-Art. 8bis11
+c.13 Svizzera orientale: la Confederazione migliora il collegamento della Svizzera
+orientale alla linea del San Gottardo; a tale scopo la tratta tra San Gallo e
+Arth-Goldau viene in parte potenziata.
+Art. 6–814
+Art. 8bis 15
 
 Piano settoriale
 
 1 La Confederazione coordina i progetti per farne un insieme coerente. A tale scopo
 
 il Consiglio federale emana un piano settoriale conformemente all’articolo 13 della
-legge sulla pianificazione del territorio12. Nel piano dovranno figurare almeno:
-a.
-
-i collegamenti tra le gallerie di base del San Gottardo, del Ceneri e dello
-Zimmerberg;
-
+legge del 22 giugno 197916 sulla pianificazione del territorio. Nel piano dovranno
+figurare almeno:
+a.17 i collegamenti tra le gallerie di base del San Gottardo e del Ceneri e la galleria di Thalwil (Nidelbad);
 b.
 
 gli impianti di carico degli autoveicoli nelle valli della Kander e del Rodano,
@@ -160,7 +157,7 @@ e il suo raccordo alla linea del Sempione.
 2 La realizzazione e il finanziamento dei progetti non menzionati nell’articolo 5bis
 
 sono disciplinati da singoli decreti federali di obbligatorietà generale.
-Art. 913
+Art. 918
 
 Adattamento alla rete ferroviaria esistente
 
@@ -170,15 +167,21 @@ regola il finanziamento; provvede al coordinamento con le ferrovie private. Le F
 le ferrovie private interessate adattano le proprie reti alle condizioni risultanti dalle
 nuove linee entro la messa in servizio di quest’ultime.
 
-10
-11
-12
 13
+14
+15
+16
+17
+18
 
+Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2009 sullo sviluppo futuro
+dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RS 742.140.2).
 Abrogati dal n. I del DF del 20 mar. 1998 (RU 1999 769; FF 1996 IV 551).
 Introdotto dal n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
 (RU 1999 769 774; FF 1996 IV 551).
 RS 700
+Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2009 sullo sviluppo futuro
+dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RS 742.140.2).
 Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
 (RU 1999 769 744; FF 1996 IV 551).
 
@@ -188,8 +191,8 @@ Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
 
 Ferrovie
 
-Art. 1014
-Art. 10bis15
+Art. 1019
+Art. 10bis 20
 
 Scadenze della NFTA
 
@@ -199,24 +202,18 @@ a.
 
 la prima fase comprende la costruzione delle gallerie di base del San Gottardo e del Lötschberg;
 
-b.
-
-la seconda fase comprende la costruzione delle gallerie del Ceneri e dello
-Zimmerberg, la sistemazione della tratta tra San Gallo e Arth-Goldau,
-nonché la costruzione di un collegamento diretto tra la riva sinistra del lago
-di Zurigo e la linea del San Gottardo.
-
+b.21 la seconda fase comprende la realizzazione dei progetti di cui all’articolo 5bis.
 2 Il Consiglio federale stabilisce la data di inizio dei lavori della seconda fase.
 3 Il programma di esercizio va ottimizzato, tenendo conto dei progressi tecnologici in
 
 campo ferroviario.
-Art. 10ter16
+Art. 10ter 22
 
-Altri grandi progetti ferroviari previsti dall’articolo 23
-delle disposizioni transitorie della Costituzione federale17
+Altri grandi progetti ferroviari previsti dall’articolo 196 numero 3
+della Costituzione federale23
 
-Per mezzo di singoli decreti federali di obbligatorietà generale sono definite le modalità di realizzazione dei seguenti grandi progetti ferroviari previsti dall’articolo 23
-delle disposizioni transitorie della Costituzione federale:
+Per mezzo di singole legge federali sono definite le modalità di realizzazione dei
+seguenti grandi progetti ferroviari previsti dall’articolo 196 numero 3 della Costituzione federale:24
 a.
 
 Ferrovia 2000;
@@ -238,23 +235,28 @@ Progetti preliminari
 1 I progetti preliminari delle nuove linee del programma NFTA ragguagliano in par-
 
 ticolare in merito al tracciato, ai punti di raccordo, alle dimensioni delle aree delle
-stazioni e dei terminali nonché alle opere di incrocio.18
-2 Tengono conto delle esigenze della pianificazione del territorio, della protezione
-dell’ambiente, della natura e del paesaggio nonché della difesa nazionale.
-14
-15
-16
-17
-18
+stazioni e dei terminali nonché alle opere di incrocio.25
+19
+20
+21
+22
+23
+24
+25
 
 4
 
 Abrogato dal n. I del DF del 20 mar. 1998 (RU 1999 769; FF 1996 IV 551).
 Introdotto dal n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
 (RU 1999 769 774; FF 1996 IV 551).
+Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2009 sullo sviluppo futuro
+dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RS 742.140.2).
 Introdotto dal n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
 (RU 1999 769 774; FF 1996 IV 551).
-RS 101
+Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2009 sullo sviluppo futuro
+dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RS 742.140.2).
+Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2009 sullo sviluppo futuro
+dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RS 742.140.2).
 Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
 (RU 1999 769 744; FF 1996 IV 551).
 
@@ -262,11 +264,13 @@ Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
 
 Transito alpino
 
+2 Tengono conto delle esigenze della pianificazione del territorio, della protezione
+dell’ambiente, della natura e del paesaggio nonché della difesa nazionale.
 3 Essi sono presentati all’Ufficio federale dei trasporti.
 4 L’Ufficio federale dei trasporti sente le autorità federali, i Cantoni e le aziende ferroviarie interessati. I Comuni sono consultati dai Cantoni.
 5 I progetti preliminari devono essere approvati dal Consiglio federale. Esso deter-
 
-mina il tracciato.19
+mina il tracciato.26
 6 In
 
 applicazione della legislazione sulla protezione dell’ambiente, la procedura
@@ -275,16 +279,18 @@ d’esame e d’approvazione dei progetti preliminari include parimenti lo studi
 7 Sono ammesse misure preparatorie per la messa a punto dei progetti o per la veri-
 
 fica delle basi decisionali. Il Dipartimento federale dell’ambiente, dei trasporti,
-dell’energia e delle comunicazioni20 decide sulle obiezioni di terzi. I proprietari
-sono avvertiti preliminarmente conformemente alla legge federale sull’espropriazione21. Le conseguenze giuridiche a livello d’indennizzo sono rette dalla legislazione federale in materia di espropriazione.
+dell’energia e delle comunicazioni27 decide sulle obiezioni di terzi. I proprietari sono
+avvertiti preliminarmente conformemente alla legge federale del 20 giugno 193028
+sull’espropriazione. Le conseguenze giuridiche a livello d’indennizzo sono rette
+dalla legislazione federale in materia di espropriazione.
 Art. 12
 
 Progetti messi in consultazione
 
 1 I progetti messi in consultazione concernenti le nuove linee del progetto NFTA,
 
-comprese le opere annesse, sottostanno al decreto federale del 21 giugno 199122
-concernente la procedura d’approvazione dei piani per i grandi progetti ferroviari.23
+comprese le opere annesse, sottostanno al decreto federale del 21 giugno 199129
+concernente la procedura d’approvazione dei piani per i grandi progetti ferroviari.30
 2 Per evitare doppioni con la procedura d’approvazione dei progetti preliminari giu-
 
 sta l’articolo 11, il Consiglio federale può ordinare che si rinunci alla procedura
@@ -305,18 +311,18 @@ assicura, per ogni tronco di linea, la libera concorrenza per i lavori di pianif
 progettazione e costruzione.
 2 Per i candidati svizzeri e stranieri si esigeranno pari condizioni di concorrenza.
 
-19
-20
-21
-22
-23
+26
+27
+28
+29
+30
 
 Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
 (RU 1999 769 744; FF 1996 IV 551).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 RS 711
-[RU 1991 1319. RU 1999 3071 disp. fin. mod. 18.6.1999 cpv. 1]. Vedi ora la LF del 20
-dic. 1957 sulle ferrovie (RS 742.101).
+[RU 1991 1319. RU 1999 3071 disp. fin. mod. 18.6.1999 cpv. 1]. Vedi ora la LF del
+20 dic. 1957 sulle ferrovie (RS 742.101).
 Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
 (RU 1999 769 744; FF 1996 IV 551).
 
@@ -327,7 +333,7 @@ Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
 Ferrovie
 
 Sezione 4: Finanziamento
-Art. 1424
+Art. 1431
 
 Condizioni di finanziamento
 
@@ -344,10 +350,9 @@ contabilizzati nel bilancio. I loro interessi sono capitalizzati e remunerati fi
 della concessione dei mutui e dei contributi a fondo perso.
 4 I fondi provenienti dal prodotto dei dazi sui carburanti di cui all’articolo 36ter
 
-capoverso 1 lettera c della Costituzione federale25 sono concessi a fondo perso alle
-ferrovie. Il Consiglio federale li ripartisce tra le linee di base.
-Art. 1526
-Art. 1627
+capoverso 1 lettera c della Costituzione federale sono concessi a fondo perso alle ferrovie. Il Consiglio federale li ripartisce tra le linee di base.
+Art. 1532
+Art. 1633
 
 Crediti d’impegno
 
@@ -360,30 +365,31 @@ Conto speciale
 
 1 Le FFS e la BLS tengono contabilità separata per l’allestimento dei progetti, la
 
-costruzione e l’esercizio delle linee del San Gottardo, del Lötschberg e dello Zimmerberg/Hirzel.
+costruzione e l’esercizio delle linee del San Gottardo e del Lötschberg.34
 2 Il Consiglio federale emana le necessarie prescrizioni.
 
-24
-25
-26
-27
+31
+32
+33
+34
 
 6
 
 Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
 (RU 1999 769 744; FF 1996 IV 551).
-RS 101
 Abrogato dal n. I del DF del 20 mar. 1998 (RU 1999 769; FF 1996 IV 551).
 Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
 (RU 1999 769 744; FF 1996 IV 551).
+Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2009 sullo sviluppo futuro
+dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RS 742.140.2).
 
 742.104
 
 Transito alpino
 
 Sezione 5: Coordinamento, controllo, rendiconto
-Art. 1828
-Art. 1929
+Art. 1835
+Art. 1936
 
 Sorveglianza e controllo
 
@@ -393,7 +399,7 @@ Sorveglianza e controllo
 del progetto.
 Art. 20
 
-Rendiconto e alta vigilanza30
+Rendiconto e alta vigilanza37
 
 1 Annualmente, la prima volta nel 1992, il Consiglio federale informa le Camere
 
@@ -426,20 +432,20 @@ al calcolo aggiornato della redditività.
 della NFTA. Questa è composta di membri delle Commissioni delle finanze, delle
 Commissioni della gestione e delle Commissioni dei trasporti e delle telecomunicazioni delle due Camere. Nel quadro del presente decreto la delegazione di vigilanza
 della NFTA esercita i diritti e osserva i doveri stabiliti dagli articoli 51, 154 e 155
-della legge del 13 dicembre 200231 sul Parlamento 32.33
+della legge del 13 dicembre 200238 sul Parlamento39.40
 4 Le Commissioni delle finanze, le Commissioni della gestione e le Commissioni dei
 
 trasporti e delle telecomunicazioni delle due Camere nominano ognuna due loro
 membri nella delegazione di vigilanza della NFTA. La presidenza è esercitata per un
 anno, a turno, da un deputato del Consiglio nazionale e da un deputato del Consiglio
-degli Stati. Per il resto, la delegazione si costituisce autonomamente.34
-28
-29
-30
-31
-32
-33
-34
+degli Stati. Per il resto, la delegazione si costituisce autonomamente.41
+35
+36
+37
+38
+39
+40
+41
 
 Abrogato dal n. I del DF del 20 mar. 1998 (RU 1999 769; FF 1996 IV 551).
 Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
@@ -463,7 +469,7 @@ Ferrovie
 5 La delegazione di vigilanza della NFTA presenta ogni anno un rapporto sulla sua
 
 attività di vigilanza alle Commissioni delle finanze, alle Commissioni della gestione
-e alle Commissioni dei trasporti e delle telecomunicazioni delle due Camere.35
+e alle Commissioni dei trasporti e delle telecomunicazioni delle due Camere.42
 
 Sezione 6: Disposizioni finali
 Art. 21
@@ -478,13 +484,13 @@ Referendum, entrata in vigore e validità
 
 1 Il presente decreto, di obbligatorietà generale, sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
-3 ...36
+3 …43
 
-Data dell’entrata in vigore: 1° dicembre 199237
+Data dell’entrata in vigore: 1° dicembre 199244
 
-35
-36
-37
+42
+43
+44
 
 8
 
