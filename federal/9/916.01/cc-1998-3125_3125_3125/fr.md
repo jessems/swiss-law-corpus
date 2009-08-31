@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2009-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20090801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20090801-fr-pdf-a.pdf"
+version: "2009-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20090901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20090901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 1er août 2009)
+du 7 décembre 1998 (Etat le 1er septembre 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril 1998
@@ -1159,8 +1159,8 @@ le ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327), le ch. III al. 1 de l’
 14 nov. 2007 (RO 2007 6225), le ch. I de l’O du DFE du 22 sept. 2008 (RO 2008 4491),
 le ch. IV al. 1 de l’O du 25 juin 2008 (RO 2008 3559), le ch. I de l’O du DFE du
 24 mars 2009 (RO 2009 1173), le ch. I de l’O du 6 mai 2009 (RO 2009 2585), le ch. I de
-l'O du DFE du 18 juin 2009 (RO 2009 3141) et le ch. I de l'O de l'OFAG du 24 juillet
-2009, en vigueur depuis le 1er août 2009 (RO 2009 3751).
+l'O du DFE du 18 juin 2009 (RO 2009 3141) et le ch. I de l'O de l'OFAG du 21 août 2009,
+en vigueur depuis le 1er sept. 2009 (RO 2009 4343).
 
 18
 
@@ -2466,17 +2466,17 @@ du tarif
 
 6.00 0508.0091
 5.00 0708.9010
-7.00 0713.1012
+9.00 * 0713.1012
 4.85 0713.2011
-7.00 0713.2092
+9.00 * 0713.2092
 0.35 0713.3191
-0.60 0713.3213
-6.00 0713.3312
+0.80 * 0713.3213
+8.00 * 0713.3312
 4.85 0713.3911
-6.00 0713.3992
+8.00 * 0713.3992
 0.35 0713.4091
-0.60 0713.5014
-7.00 0713.9012
+0.80 * 0713.5014
+9.00 * 0713.9012
 4.85 0714.1010
 0.00 0802.2120
 0.00 0802.3120
@@ -2488,7 +2488,7 @@ du tarif
 0.95 1003.0030
 51.00 1003.0070
 0.95 1004.0031
-1.00 * 1005.1000
+1.00 1005.1000
 45.90 1005.9030
 0.00 1006.2010
 0.00 1006.4010
@@ -2496,7 +2496,7 @@ du tarif
 0.15 1008.2010
 0.95 1008.3030
 28.35 1008.9033
-14.00 * 1008.9071
+16.00 * 1008.9071
 
 Droit de
 douane
@@ -2506,38 +2506,38 @@ Numéro
 du tarif
 
 6.00 0511.9110
-6.00 0709.9091
-0.70 0713.1013
-7.00 0713.2012
+8.00 * 0709.9091
+0.90 * 0713.1013
+9.00 * 0713.2012
 4.85 0713.3111
-6.00 0713.3192
+8.00 * 0713.3192
 1.25 0713.3291
-0.60 0713.3313
-6.00 0713.3912
+0.80 * 0713.3313
+8.00 * 0713.3912
 4.85 0713.4011
-6.00 0713.4092
+8.00 * 0713.4092
 0.35 0713.5091
-0.70 0713.9013
+0.90 * 0713.9013
 17.00 0714.2010
 0.00 0802.2210
 0.00 0802.3210
 0.00 0813.5012
 5.00 0901.9011
-14.00 * 1001.1070
-14.00 * 1001.9070
-13.00 1002.0070
-8.00 * 1003.0040
-16.00 * 1003.0080
-0.70 * 1004.0039
+16.00 * 1001.1070
+16.00 * 1001.9070
+15.00 * 1002.0070
+9.00 * 1003.0040
+18.00 * 1003.0080
+0.70 1004.0039
 43.00 1005.9010
-11.00 * 1005.9040
+17.00 * 1005.9040
 0.95 1006.2020
 3.35 1006.4020
 0.40 1008.1010
 0.95 1008.2030
 8.00 1008.3040
 17.00 1008.9034
-0.40 * 1101.0051
+0.50 * 1101.0051
 
 Droit de
 douane
@@ -2547,56 +2547,56 @@ Numéro
 du tarif
 
 0.00 0511.9911
-11.00 * 0712.9070
+17.00 * 0712.9070
 1.25 0713.1091
-0.70 0713.2013
-6.00 0713.3112
+0.90 * 0713.2013
+8.00 * 0713.3112
 4.85 0713.3211
-6.00 0713.3292
+8.00 * 0713.3292
 1.25 0713.3391
-0.60 0713.3913
-6.00 0713.4012
+0.80 * 0713.3913
+8.00 * 0713.4012
 4.85 0713.5012
-6.00 0713.5092
+8.00 * 0713.5092
 0.35 0713.9091
 0.00 0714.9010
 2.00 0802.2220
 2.00 0802.3220
 5.00 0813.5021
 0.00 1001.1011
-1.40 * 1001.9011
-1.40 * 1002.0011
-1.30 1003.0010
-0.50 * 1003.0061
-2.40 * 1004.0010
+1.60 * 1001.9011
+1.60 * 1002.0011
+1.50 * 1003.0010
+0.55 * 1003.0061
+2.70 * 1004.0010
 45.90 1004.0040
 0.85 1005.9021
-1.10 * 1006.1010
+1.70 * 1006.1010
 0.00 1006.3010
 0.00 1007.0010
 0.95 1008.1030
 0.00 1008.2040
 0.25 1008.9013
 1.70 1008.9041
-19.00 * 1101.0059
+21.00 * 1101.0059
 
 Droit de
 douane
 [1]
 
 5.00
-11.00 *
-7.00
+17.00 *
+9.00 *
 0.35
-0.60
-6.00
+0.80 *
+8.00 *
 4.85
-6.00
+8.00 *
 1.25
-0.60
-6.00
+0.80 *
+8.00 *
 4.85
-7.00
+9.00 *
 0.00
 0.00
 0.00
@@ -2605,10 +2605,10 @@ douane
 40.00
 55.00
 51.50
-3.70 *
+4.15 *
 42.00
-4.00 *
-2.75 *
+4.00
+4.25 *
 0.95
 3.35
 0.95
@@ -2616,20 +2616,11 @@ douane
 0.00
 57.00
 0.95
-16.00 *
+18.00 *
 
 29
 
 916.01
-
-Agriculture
-
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
 
 Numéro
 du tarif
@@ -2691,138 +2682,90 @@ du tarif
 1213.0099
 1404.9010
 
-18.00
-3.00
-38.00
-38.00
-4.85
-37.00
-10.35
-37.00
-10.35
-10.35
-10.35
-10.35
-26.30
-10.35
-10.00
-3.00
-5.00
-0.00
-0.00
-5.00
-6.00
-18.65
-7.00
-0.10
-61.80
-8.00
-0.10
-50.05
-0.00
-0.10
-60.00
-0.00
-0.10
-60.00
-0.00
-0.10
-65.60
-5.00
-0.10
-71.40
-3.00
-0.10
-57.15
-6.00
-0.10
-60.35
-10.00
-0.10
-35.75
-12.00
-0.10
-4.00
-1.50
-11.00
-1.00
-0.00
-
-1102.1059
-1102.9062
-1103.1192
-1103.1912
-1103.1932
-1103.2012
-1103.2092
-1104.1912
-1104.1993
-1104.2320
-1104.2923
-1104.2993
-1104.3039
-1104.3093
-1106.2010
-1107.1091
-1107.2091
-1108.1210
-1108.1410
-1108.1991
-1201.0010
-1201.0026
-1202.1021
-1202.1027
-1202.2024
-1203.0021
-1203.0027
-1204.0024
-1205.1021
-1205.1027
-1205.1054
-1205.9021
-1205.9027
-1205.9054
-1206.0021
-1206.0027
-1206.0054
-1207.2021
-1207.2027
-1207.4024
-1207.5021
-1207.5027
-1207.9115
-1207.9922
-1207.9926
-1207.9934
-1207.9942
-1207.9946
-1207.9954
-1207.9993
-1207.9997
-1209.2911
-1209.9991
-1212.9922
-1214.1010
-1501.0012
-
 30
+
+Agriculture
 
 Droit de
 douane
 [1]
 
-16.00
-19.00 *
-19.00 *
-19.00
-4.00
-19.00 *
+Numéro
+du tarif
+
+20.00 * 1102.1059
+3.00 1102.9062
+38.00 1103.1192
+38.00 1103.1912
+4.85 1103.1932
+37.00 1103.2012
+10.35 1103.2092
+37.00 1104.1912
+10.35 1104.1993
+10.35 1104.2320
+10.35 1104.2923
+10.35 1104.2993
+26.30 1104.3039
+10.35 1104.3093
+12.00 * 1106.2010
+3.00 1107.1091
+5.00 1107.2091
+0.00 1108.1210
+0.00 1108.1410
+5.00 1108.1991
+6.00 1201.0010
+18.65 1201.0026
+7.00 1202.1021
+0.10 1202.1027
+61.80 1202.2024
+8.00 1203.0021
+0.10 1203.0027
+50.05 1204.0024
+0.00 1205.1021
+0.10 1205.1027
+60.00 1205.1054
+0.00 1205.9021
+0.10 1205.9027
+60.00 1205.9054
+0.00 1206.0021
+0.10 1206.0027
+65.60 1206.0054
+5.00 1207.2021
+0.10 1207.2027
+71.40 1207.4024
+3.00 1207.5021
+0.10 1207.5027
+57.15 1207.9115
+6.00 1207.9922
+0.10 1207.9926
+60.35 1207.9934
+10.00 1207.9942
+0.10 1207.9946
+35.75 1207.9954
+12.00 1207.9993
+0.10 1207.9997
+4.00 1209.2911
+1.50 1209.9991
+11.00 1212.9922
+1.00 1214.1010
+0.00 1501.0012
+
+Droit de
+douane
+[1]
+
+18.00 *
 21.00 *
-19.00 *
-25.00 *
-16.00 *
+21.00 *
+21.00 *
+4.00
+21.00 *
+23.00 *
+21.00 *
+27.00 *
+22.00 *
 2.00
-24.00 *
+26.00 *
 88.55
 13.00
 20.00
@@ -2865,7 +2808,7 @@ douane
 8.00
 16.00
 0.00
-4.00
+5.00 *
 0.00
 
 Numéro
@@ -2935,7 +2878,7 @@ douane
 Numéro
 du tarif
 
-13.00 * 1102.9013
+19.00 * 1102.9013
 4.85 1103.1112
 4.85 1103.1320
 10.35 1103.1922
@@ -2997,16 +2940,16 @@ douane
 [1]
 
 20.00
-19.00 *
-16.00 *
-17.00 *
 21.00 *
-19.00
+22.00 *
+17.00
+23.00 *
+21.00 *
+20.00
+26.00 *
+20.00
 20.00 *
-24.00 *
-20.00 *
-18.00 *
-24.00 *
+26.00 *
 68.70
 13.00
 12.00
@@ -3050,7 +2993,7 @@ douane
 15.00
 7.00
 0.00
-3.00
+4.00 *
 0.00
 
 916.01
@@ -3118,7 +3061,7 @@ du tarif
 8.00 2302.5010
 0.00 2303.2010
 2.00 2306.1010
-2.00 * 2306.4910
+5.00 * 2306.4910
 13.00 2306.9021
 10.00 2308.0050
 0.00 2309.9081
@@ -3156,12 +3099,12 @@ douane
 10.00 2301.1011
 8.00 2302.3020
 8.00 2303.1011
-8.00 2303.3010
+13.00 * 2303.3010
 1.00 2306.2010
-2.00 * 2306.5010
+5.00 * 2306.5010
 2.00 2308.0020
-3.00 2308.0060
-164.25 * 2309.9082
+8.00 * 2308.0060
+165.00 * 2309.9082
 13.00 3809.1010
 0.00
 
@@ -3178,19 +3121,19 @@ douane
 0.00
 31.00
 31.00
-0.00 *
+3.00 *
 0.00
 0.00
 0.00
 17.00
 8.00
 0.00
-2.00 *
+2.00
 0.00
 0.00
 4.00
-4.00 *
-8.15 *
+4.00
+10.05 *
 19.00
 
 Numéro
@@ -3252,8 +3195,8 @@ douane
 0.00
 9.00
 0.00
-8.15 *
-8.15 *
+10.05 *
+10.05 *
 0.00
 
 [1] Les droits de douane modifiés sont signalés par un «*»
@@ -6269,8 +6212,6 @@ contingent
 tarifaire
 [1]
 
-07
-
 Produit
 
 Numéro(s)
@@ -6280,11 +6221,15 @@ du tarif
 
 [1]
 
-Produits laitiers en équivalents de lait,
-dont:
+07
 
-0401/0406
+Produits laitiers en équivalents de lait,
+
+0401/
+0406
 [2]
+
+dont:
 
 Volume du
 contingent
@@ -6308,21 +6253,19 @@ Lait provenant des zones franches
 
 Poudre de lait
 
-042111 300
-02.
+0402. 2111
 2911
 
-07.2
+300
 
 07.3
 
 Divers produits laitiers
 
-041091 200
-03.
+0403. 1091
 9041
 
-07.3
+200
 
 (tonnes)
 
@@ -6339,16 +6282,11 @@ Beurre et autres matières grasses du lait
 Autres produits laitiers
 
 9051
-ex9091
-04
-03.
-049081
-04.
-042011
-05.
+ex.0403. 9091
+0404. 9081
+.0405. 2011
 2019
-041011 100
-05.
+.0405 1011
 1091
 9010
 ex 0406. 9051
@@ -6372,8 +6310,14 @@ ex
 9079
 0404. 1000
 9011
+9019
+9099
+0406. 1010
+1020
+1090
+2010
 
-07.4
+100
 
 2 624
 [7]
@@ -6399,17 +6343,14 @@ du tarif
 
 [1]
 
+ex
+ex
+
 Volume du
 contingent
 tarifaire (t)
 [1]
 
-9019
-9099
-0406. 1010
-1020
-1090
-2010
 2090
 3010
 3090
@@ -6423,12 +6364,11 @@ tarifaire (t)
 9021
 9031
 9039
-ex
 9051
-ex
 9059
 9091
 9099
+
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
 [2] Sans 0401.1090, 2090; 0402.2119, 2919; 0403.1010; 0403.1099, 9049, 9059, 9099;
@@ -6471,11 +6411,24 @@ l’industrie alimentaire
 16 428
 17 307
 
+09.2.1
+
+Œufs de fabrication destinés à
+l’industrie alimentaire pour l’année
+200871
+Seuls peuvent être importés des oeufs
+
+0407. 0010
+
+2 000
+
 70
+71
 
 56
 
 RS 632.111.72
+Valable dès le 1er décembre 2008
 
 Numéro du tarif
 
@@ -6503,19 +6456,11 @@ Contingent tarifaire
 
 [1]
 
-09.2.1
-
-Œufs de fabrication destinés à
-0407. 0010
-l’industrie alimentaire pour l’année
-200871
-Seuls peuvent être importés des oeufs
 provenant de poules domestiques élevées
 conformément aux exigences visées à
 l’annexe 1, tableau 9, de l’ordonnance
 du 23 avril 2008 sur la protection des
 animaux72.
-
 10
 
 Produits d’œufs séchés
@@ -6535,8 +6480,6 @@ Produits d’œufs autrement que séchés
 3502. 1910
 
 6 866
-
-2 000
 
 [1] Les indications qui s’écartent du tarif général sont imprimées en caractères
 italiques gras
@@ -6577,23 +6520,13 @@ tarifaire
 
 [1] Le dépassement du contingent tarifaire est possible
 
-71
-72
-
-Valable dès le 1er décembre 2008
-RS 455.1
-
-57
-
-916.01
-
-Agriculture
-
 7. Organisation du marché: pommes de terre, y compris plants
 de pommes de terre et produits à base de pommes de terre
 Numéro du
 contingent
 tarifaire
+
+72
 
 Désignation de la marchandise
 
@@ -6604,9 +6537,13 @@ Contingent
 tarifaire
 (tonnes)
 
-[1]
+RS 455.1
 
-[1]
+57
+
+916.01
+
+Agriculture
 
 [1]
 
@@ -6631,6 +6568,10 @@ Produits à base de pommes de terre
 14.1.2
 14.1.3
 14.2
+
+[1]
+
+[1]
 
 0701. 1010
 9010
@@ -6689,21 +6630,28 @@ Légumes
 
 58
 
+Numéro(s)
+du tarif
+[1]
+
 valable à partir du 3 février 2009
 valable à partir du 7 mai 2009
 valable à partir du 2 juin 2009
 
-Numéro(s)
-du tarif
-[1]
+0702. 0010
+0011
+0020
+0021
+0030
+0031
+0090
+0091
+0703. 1011
 
 Contingent
 tarifaire
 (en tonnes)
 [1]
-
-0702. 0010
-0011
 
 166 076
 [2]
@@ -6727,13 +6675,6 @@ tarifaire
 (en tonnes)
 [1]
 
-0020
-0021
-0030
-0031
-0090
-0091
-0703. 1011
 1013
 1020
 1021
@@ -6781,6 +6722,13 @@ tarifaire
 0705. 1111
 1118
 1120
+1121
+1191
+1198
+1910
+1911
+1920
+1921
 
 59
 
@@ -6798,13 +6746,6 @@ Numéro(s)
 du tarif
 [1]
 
-1121
-1191
-1198
-1910
-1911
-1920
-1921
 1930
 1931
 1940
@@ -6853,6 +6794,13 @@ ex
 0011
 0020
 0021
+0030
+0031
+0040
+0041
+0050
+0708. 1010
+1011
 
 60
 
@@ -6880,13 +6828,6 @@ tarifaire
 (en tonnes)
 [1]
 
-0030
-0031
-0040
-0041
-0050
-0708. 1010
-1011
 1020
 1021
 2010
@@ -6932,34 +6873,18 @@ tarifaire
 9070
 9071
 9080
-
-61
-
-916.01
-
-Numéro du
-contingent
-tarifaire
-
-Agriculture
-
-Désignation de la marchandise
-
-Numéro(s)
-du tarif
-[1]
-
-Contingent
-tarifaire
-(en tonnes)
-[1]
-
 9083
 9084
 9099
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
 [2] Le dépassement du contingent tarifaire est possible
+
+61
+
+916.01
+
+Agriculture
 
 9. Organisation de marché: légumes congelés
 Numéro du
@@ -7044,26 +6969,6 @@ Abricots, cerises, prunes et prunelles
 16 340
 [2]
 
-62
-
-916.01
-
-Importations agricoles
-
-Numéro du
-contingent
-tarifaire
-[1]
-
-Désignation de la marchandise
-
-Numéro(s)
-du tarif
-
-[1]
-
-[1]
-
 19
 
 Autres fruits, frais
@@ -7088,11 +6993,6 @@ ex
 ex
 9096
 
-Contingent
-tarifaire
-(tonnes)
-[1]
-
 13 360
 [2]
 [3]
@@ -7100,6 +7000,32 @@ tarifaire
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
 [2] Le dépassement du contingent tarifaire est possible
+
+62
+
+916.01
+
+Importations agricoles
+
+Numéro du
+contingent
+tarifaire
+[1]
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+
+[1]
+
+[1]
+
+Contingent
+tarifaire
+(tonnes)
+[1]
+
 [3] Sans les produits destinés à la transformation industrielle
 
 11. Organisation de marché: fruits à cidre et produits de fruits
@@ -7167,36 +7093,6 @@ contingent tarifaire autonome
 8028
 8031
 8041
-
-3100
-
-ex
-
-63
-
-916.01
-
-Numéro du
-contingent
-tarifaire
-[1]
-
-Agriculture
-
-Désignation de la marchandise
-
-Numéro(s)
-du tarif
-
-[1]
-
-[1]
-
-Contingent
-tarifaire
-(tonnes)
-[1]
-
 9011
 9031
 9041
@@ -7207,8 +7103,19 @@ tarifaire
 9051
 9071
 2206. 0011
+
+3100
+
+ex
+
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
+
+63
+
+916.01
+
+Agriculture
 
 12. Organisation de marché: blé dur, blé panifiable et
 céréales secondaires destinés à l’alimentation de l’homme
@@ -7260,27 +7167,19 @@ pour 2008
 27.2
 28
 
+30 000
+30 000
+
 Céréales secondaire destinées à l’alimentation de
 l’homme
 
-[1] Les indications qui s’écartent du tarif général sont imprimées
-en caractères italiques gras
-[2] Dépassement du contingent tarifaire possible
-
-64
-
-30 000
-30 000
 1003. 0061
 1004. 0031
 1005. 9021
 
-70 000
-[2]
-
-916.01
-
-Importations agricoles
+[1] Les indications qui s’écartent du tarif général sont imprimées
+en caractères italiques gras
+[2] Dépassement du contingent tarifaire possible
 
 13. Organisation de marché: vin, jus de raisin et moût de raisin
 Numéro du
@@ -7316,12 +7215,35 @@ Jus de raisin
 2921
 2922
 2931
-2932
 
 1 700 000
 
 23, 24 et 25 Vin
 
+64
+
+70 000
+[2]
+
+916.01
+
+Importations agricoles
+
+Numéro du
+contingent
+tarifaire
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+
+Contingent
+tarifaire
+(hectolitres)
+[1]
+
+2932
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
 [2] Dépassement du contingent tarifaire possible
