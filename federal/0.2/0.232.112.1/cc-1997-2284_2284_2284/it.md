@@ -4,8 +4,8 @@ sr: "0.232.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284"
 title: "Trattato del 27 ottobre 1994 sul diritto dei marchi (con RE)"
 lang: "it"
-version: "2007-09-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284/20070912/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2284_2284_2284-20070912-it-pdf-a.pdf"
+version: "2009-09-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284/20090903/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2284_2284_2284-20090903-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvato dall’Assemblea federale il 1° ottobre 19961
 Ratificato dalla Svizzera con strumento depositato il 1° febbraio 1997
 Entrato in vigore per la Svizzera il 1° maggio 1997
 
-(Stato 16 ottobre 2007)
+(Stato 3 settembre 2009)
 
 Elenco degli articoli
 Articolo 1:
@@ -143,7 +143,7 @@ restando che solo le Parti contraenti che accettano di registrare i marchi tridi
 RS 0.232.04
 RS 0.232.112.9
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 b)
 
@@ -256,7 +256,7 @@ b)
 Nonostante il comma a), ogni Parte contraente può richiedere che le dichiarazioni di cui al paragrafo 1)a)xvii) e b) siano firmate dal depositante anche
 se ha un rappresentante.
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 0.232.112.1
 
@@ -360,7 +360,7 @@ riguarda gli elementi oggetto di tali paragrafi.
 
 6
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 0.232.112.1
 
@@ -481,7 +481,7 @@ detta Parte contraente e ha il suo indirizzo sul territorio di quest’ultima, c
 venga usato un sigillo, in vece di una firma manoscritta,
 8
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 0.232.112.1
 
@@ -592,7 +592,7 @@ concerne la richiesta menzionata nel presente articolo. In particolare, non può
 richiesto che venga presentato un certificato relativo al cambiamento.
 10
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 0.232.112.1
 
@@ -702,7 +702,7 @@ Se il cambiamento di titolare non riguarda la totalità dei prodotti o dei servi
 l’iscrizione di un tale cambiamento, l’ufficio crea una registrazione distinta
 che menziona i prodotti o i servizi ai quali si riferisce il cambiamento di titolare.
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 0.232.112.1
 
@@ -809,7 +809,7 @@ errori, d’ufficio o su richiesta, senza esigere una tassa.
 
 14
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 Art. 13
 
@@ -923,7 +923,7 @@ riguardano i marchi.
 
 16
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 Art. 16
 
@@ -1041,7 +1041,7 @@ Ogni dichiarazione fatta in virtù del comma b) può essere ritirata totalmente
 o in parte in qualsiasi momento. Tale ritiro ha validità il giorno in cui il
 Direttore generale riceve la notifica del ritiro.
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 Art. 20
 
@@ -1145,7 +1145,7 @@ c)
 Ogni dichiarazione fatta in virtù dei paragrafi 1) a 6) può essere ritirata in
 qualsiasi momento.
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 0.232.112.1
 
@@ -1223,7 +1223,7 @@ Il Direttore generale è il depositario del presente trattato.
 
 22
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 0.232.112.1
 
@@ -1351,7 +1351,7 @@ contiene una dichiarazione che esprime il desiderio del depositante di
 registrare e pubblicare il marchio nei caratteri standard usati dall’ufficio
 di tale Parte contraente;
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 ii)
 
@@ -1464,7 +1464,7 @@ ufficio ha ricevuto la comunicazione per telefax.
 
 26
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 Regola 6
 
@@ -1589,7 +1589,7 @@ Per «Stabilimento» s’intende uno stabilimento industriale o commerciale effe
 
 0.232.112.1
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 (Formulario n. 1, pag. 2)
 2.5
@@ -1752,7 +1752,7 @@ rivendicata la priorità, certificata conforme dall’ufficio che ha ricevuto ta
 Da compilare se il depositante desidera presentare una prova in virtù dell’articolo
 6quinquies A.1) della Convenzione di Parigi al momento del deposito della domanda.
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 0.232.112.1
 
@@ -1866,7 +1866,7 @@ servizi dev’essere presentato secondo l’ordine delle classi della classifica
 Se tutti i prodotti o servizi appartengono ad una sola classe della classificazione di Nizza,
 dev’essere indicato il numero di tale classe.
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 0.232.112.1
 
@@ -1985,7 +1985,7 @@ da indicare è quello del titolare, come figura nel registro dei marchi. Se tale
 persona interessata ma non è né un depositante né un titolare, si deve indicare il nome
 completo di tale persona o il nome che questa persona usa d’abitudine.
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 0.232.112.1
 
@@ -2053,8 +2053,8 @@ rappresentante:
 Compilare se la procura è depositata presso l’ufficio unitamente alle domande.
 Se la domanda non ha ancora un numero o se il depositante o il suo rappresentante non ne
 sono a conoscenza, è possibile designare la domanda nel modo seguente:
-i)
 con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
+i)
 ii) fornendo una copia della domanda, o
 iii) fornendo una riproduzione del marchio accompagnata dall’indicazione della data in
 cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto la
@@ -2125,7 +2125,7 @@ il numero di riferimento attribuito dal mandatario alla presente richiesta.
 
 0.232.112.1
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 2.3
 
@@ -2190,8 +2190,8 @@ Numero d’ordine della procura:29
 
 Se la domanda non ha ancora un numero o se il depositante o il suo rappresentante non ne
 sono a conoscenza, è possibile designare la domanda nel modo seguente:
-i)
 con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
+i)
 ii) fornendo una copia della domanda, o
 iii) fornendo una riproduzione del marchio accompagnata dall’indicazione della data in
 cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto la
@@ -2284,7 +2284,7 @@ Non indicare nulla se alla procura non è ancora stato attribuito un numero d’
 titolare o il depositante o il suo rappresentante non ne sono a conoscenza.
 Indicare i nomi o gl’indirizzi modificati.
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 0.232.112.1
 
@@ -2337,8 +2337,8 @@ Indicare eventualmente il numero di riferimento attribuito dal titolare o dal de
 il numero di riferimento attribuito dal mandatario alla presente richiesta.
 Se la domanda non ha ancora un numero o se il depositante o il suo rappresentante non ne
 sono a conoscenza, è possibile designare la domanda nel modo seguente:
-i)
 con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
+i)
 ii) fornendo una copia della domanda, o
 iii) fornendo una riproduzione del marchio accompagnata dall’indicazione della data in
 cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto la
@@ -2423,7 +2423,7 @@ che apporta la prova del cambiamento.
 
 0.232.112.1
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 (Formulario n. 4, pag. 3)
 5.
@@ -2588,7 +2588,7 @@ sottolineato sul foglio supplementare.
 
 0.232.112.1
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 (Formulario n. 4, pag. 5)
 9.2.1.1
@@ -2698,7 +2698,7 @@ indicare il numero totale dei fogli e degli allegati:
 
 44
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 0.232.112.1
 
@@ -2754,8 +2754,8 @@ cessione e indicare i prodotti o i servizi interessati dalla cessione:
 
 Se la domanda non ha ancora un numero o se il cedente o il suo rappresentante non ne
 sono a conoscenza, è possibile designare la domanda nel modo seguente:
-i)
 con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
+i)
 ii) fornendo una copia della domanda, o
 iii) fornendo una riproduzione del marchio accompagnata dall’indicazione della data in
 cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto la
@@ -2847,7 +2847,7 @@ nomi usati d’abitudine da quest’ultimo.
 
 0.232.112.1
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 (Formulario n. 5, pag. 3)
 5.3
@@ -2972,8 +2972,8 @@ indicare i prodotti o i servizi che sono interessati dalla cessione:
 
 Se la domanda non ha ancora un numero o se il cedente o il suo rappresentante non ne
 sono a conoscenza, è possibile designare la domanda nel modo seguente:
-i)
 con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
+i)
 ii) fornendo una copia della domanda, o
 iii) fornendo una riproduzione del marchio accompagnata dall’indicazione della data in
 cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto la
@@ -2982,7 +2982,7 @@ dal suo rappresentante.
 
 0.232.112.1
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 (Formulario n. 6, pag. 2)
 3.3
@@ -3137,7 +3137,7 @@ delle pagine dell’allegato e il numero degli eventuali fogli supplementari che
 
 0.232.112.1
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 Allegato del formulario n. 6
 
@@ -3216,7 +3216,7 @@ La cessione è valida a decorrere dalla data seguente:__________________
 
 52
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 0.232.112.1
 
@@ -3261,8 +3261,8 @@ Indicare eventualmente il numero di riferimento attribuito dal titolare o dal de
 il numero di riferimento attribuito dal mandatario alla presente richiesta.
 Se una domanda non ha ancora un numero o se il depositante o il suo rappresentante non
 ne sono a conoscenza, è possibile designare la domanda nel modo seguente:
-i)
 con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
+i)
 ii) fornendo una copia della domanda, o
 iii) fornendo una riproduzione del marchio accompagnata dall’indicazione della data in
 cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto la
@@ -3358,7 +3358,7 @@ iscritti nelle registrazioni, alle quali si riferisce la presente richiesta.
 Non indicare nulla se alla procura non è ancora stato attribuito un numero d’ordine o se
 tale numero non è ancora noto al titolare o al depositante o al suo rappresentante.
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 0.232.112.1
 
@@ -3478,7 +3478,7 @@ registrazione alla quale si riferisce la presente richiesta.
 
 0.232.112.1
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 (Formulario n. 8, pag. 2)
 3.3
@@ -3639,7 +3639,7 @@ Firma o sigillo:
 
 58
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 0.232.112.1
 
@@ -3667,7 +3667,7 @@ Barrare questa casella se sono acclusi dei fogli supplementari e indicare il num
 
 Proprietà industriale
 
-Campo d’applicazione il 12 settembre 200767
+Campo d'applicazione il 3 settembre 200967
 Stati partecipanti
 
 Ratifica
@@ -3675,18 +3675,20 @@ Adesione (A)
 
 Australia
 Bahrein
-Belgio
-Bosnia ed Erzegovina
+Bosnia e Erzegovina
 Ceca, Repubblica
 Cipro
 Corea (Sud)
+Costa Rica
 Croazia
 Danimarca*
 Egitto
+El Salvador
 Estonia
 Francia
 Germania
 Giappone*
+Honduras
 Indonesia
 Irlanda
 Kazakstan
@@ -3694,9 +3696,11 @@ Kirghizistan
 Lettonia
 Liechtenstein
 Lituania
+Marocco
 Moldova
 Monaco
 Montenegro
+Nicaragua
 Oman
 Regno Unito
 Isola di Man
@@ -3709,23 +3713,23 @@ Spagna*
 Sri Lanka*
 Stati Uniti
 Svizzera
-Trinidad e Tobago
-Turchia
 
 21 ottobre
 18 dicembre
-28 giugno
 22 settembre
 3 aprile
 17 gennaio
 25 novembre
+17 luglio
 4 aprile
 28 ottobre
 7 luglio
+14 agosto
 7 ottobre
 15 settembre
 16 luglio
 1° gennaio
+22 gennaio
 5 giugno
 13 luglio
 7 agosto
@@ -3733,9 +3737,11 @@ Turchia
 28 settembre
 17 dicembre
 27 gennaio
+6 aprile
 19 dicembre
 27 giugno
 15 giugno
+22 giugno
 16 luglio
 1° maggio
 1° maggio
@@ -3748,8 +3754,6 @@ Turchia
 6 marzo
 12 maggio
 1° febbraio
-16 gennaio
-1° ottobre
 
 67
 
@@ -3759,18 +3763,20 @@ Entrata in vigore
 
 1997 A
 2006 A
-1994
 2006
 1996
 1997
 2002 A
+2008
 2006 A
 1997
 1999 A
+2008 A
 2002 A
 2006
 2004
 1997 A
+2008 A
 1997
 1999 A
 2002 A
@@ -3778,9 +3784,11 @@ Entrata in vigore
 1999
 1997
 1998
+2009
 1995
 1996
 1998 A
+2009 A
 2007 A
 1996
 1996
@@ -3793,23 +3801,23 @@ Entrata in vigore
 1996 A
 2000
 1997
-1998
-2004
 
 21 gennaio
 18 marzo
-28 giugno
 22 dicembre
 1° agosto
 17 aprile
 25 febbraio
+17 ottobre
 4 luglio
 28 gennaio
 7 ottobre
+14 novembre
 7 gennaio
 15 dicembre
 16 ottobre
 1° aprile
+22 aprile
 5 settembre
 13 ottobre
 7 novembre
@@ -3817,9 +3825,11 @@ Entrata in vigore
 28 dicembre
 17 marzo
 27 aprile
+6 luglio
 1° agosto
 27 settembre
 3 giugno
+22 settembre
 16 ottobre
 1° agosto
 1° agosto
@@ -3832,26 +3842,26 @@ Entrata in vigore
 1° agosto
 12 agosto
 1° maggio
-16 aprile
-1° gennaio
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 1998
 2007
-2004
 2006
 1996
 1997
 2003
+2008
 2006
 1998
 1999
+2008
 2003
 2006
 2004
 1997
+2008
 1997
 1999
 2002
@@ -3859,9 +3869,11 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1999
 1998
 1998
+2009
 1996
 1996
 2006
+2009
 2007
 1996
 1996
@@ -3874,22 +3886,24 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1996
 2000
 1997
-1998
-2005
 
 0.232.112.1
 
-Diritto dei marchi – Tratt.
+Diritto dei marchi. Tratt.
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Trinidad e Tobago
+Turchia
 Ucraina
 Ungheria
 Uzbekistan
 
+16 gennaio
+1° ottobre
 30 gennaio
 26 agosto
 4 giugno
@@ -3898,21 +3912,27 @@ Uzbekistan
 
 Entrata in vigore
 
+1998
+2004
 1996
 1998
 1998 A
 
+16 aprile
+1° gennaio
 1° agosto
 26 novembre
 4 settembre
 
+1998
+2005
 1996
 1998
 1998
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si
-possono consultare sul sito internet della Organizzazione mondiale della proprietà
+possono consultare sul sito Internet della Organizzazione mondiale della proprietà
 intellettuale: www.ompi.org/treaties/index-fr.html od ottenere alla Direzione del diritto
 internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
