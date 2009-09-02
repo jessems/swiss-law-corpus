@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 2 10.02"
 title: "Règlement d’application des dispositions fédérales sur la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2009-07-30"
-source: "https://www.lexfind.ch/tolv/176111/fr"
+version: "2009-09-03"
+source: "https://www.lexfind.ch/tolv/176112/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31478"
 format: "pdf"
 ---
@@ -21,9 +21,9 @@ du 27 octobre 1976
 (Entrée en vigueur : 4 novembre 1976)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
-vu la loi fédérale sur la protection des biens culturels en cas de conflit armé, du 6 octobre 1966;
-vu l’ordonnance fédérale sur la protection des biens culturels en cas de conflit armé, du 17 octobre 1984; (4)
-vu la loi cantonale d’application des dispositions fédérales sur la protection civile, du 23 mai 1996, (4)
+vu la loi fédérale sur la protection des biens culturels en cas de conflit armé, du 6 octobre 1966; (8)
+vu l'ordonnance sur la protection des biens culturels en cas de conflit armé, du 17 octobre 1984; (8)
+vu la loi d'application des dispositions fédérales en matière de protection civile, du 9 octobre 2008, (8)
 arrête :
 
 Chapitre I Dispositions générales
@@ -94,21 +94,10 @@ b) exécution des mesures pour ces biens :
 c) préparation de l’évacuation des biens meubles désignés.
 2 Les personnes chargées du contrôle des mesures prescrites sont autorisées à pénétrer dans les bâtiments. Elles doivent justifier de leur qualité.
 
-Chapitre III Frais
+Chapitre III(8) Exécution d’office
 
-Art. 10(4) Répartition
-1 La répartition des frais est définie par le règlement d’exécution de la loi d’application des dispositions fédérales sur la protection civile, du 22 janvier 1997.
-2 Les demandes de subventions doivent être adressées à l’office.
-
-Chapitre IV Exécution d’office
-Art. 11 Carence
+Art. 10(8) Carence
 En cas de carence des intéressés, le département est compétent pour ordonner d’office et à leurs frais l’exécution des mesures prescrites.
-
-Chapitre V Dispositions finales et transitoires
-Art. 12 Recours
-1 Le service cantonal de la protection civile statue en dernier ressort sur les recours concernant la procédure d’incorporation, de libération et d’exclusion, conformément à l’article 12,
-alinéa 1, de la loi d’application des dispositions fédérales sur la protection civile, du 23 mai 1996.(4)
-2 Le Tribunal administratif est l’autorité compétente pour connaître de tous les autres recours contre les décisions prises par le département et l’office.
 
 RSG
 
@@ -140,10 +129,12 @@ Entrée en vigueur
 30.05.2006
 02.06.2008
 22.07.2009
+26.08.2009
 
 30.05.2006
 10.06.2008
 30.07.2009
+03.09.2009
 
 Modifications :
 1. n.t. : 12/1
@@ -157,3 +148,5 @@ a. : 7/c 1° phr. 2-3
 5. n.t. : rectification selon 7C/1, B 2 05 (1, 4, 6)
 6. n. : (d. : 4/c-g >> 4/d-h) 4/c
 7. n.t. : 6
+8. n.t. : cons.;
+a. : chap. III et chap. V (d. : chap. IV >> chap. III), 10 et 12 (d. : 11 >> 10)
