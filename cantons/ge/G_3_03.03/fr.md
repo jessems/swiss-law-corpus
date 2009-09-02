@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 03.03"
 title: "Règlement sur l'organisation de l'intervention dans des situations exceptionnelles (dispositif Osiris)"
 lang: "fr"
-version: "2009-07-30"
-source: "https://www.lexfind.ch/tolv/173457/fr"
+version: "2009-09-03"
+source: "https://www.lexfind.ch/tolv/173458/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31240"
 format: "pdf"
 ---
@@ -178,9 +178,8 @@ d) de l’organisation d’équipes médicales.
 3 Lorsque la vie ou l’intégrité corporelle d’un grand nombre de personnes sont menacées, la cellule sanitaire fonctionne en liaison avec la cellule secours.
 Art. 19 Cellule secours
 1 Elle est chargée, lorsque la vie ou l’intégrité corporelle d’un grand nombre de personnes sont menacées, d’analyser la situation sur le plan des secours, soit :
-a) mise en place des spécialistes et des formations d’intervention communales de la protection civile;
-b) mise en service d’installations sanitaires;
-c) organisation de l’hébergement et de l’assistance.
+a) coordination de l'engagement des organisations de protection civile; (7)
+b) organisation de l’hébergement et de l’assistance.(7)
 2 Le responsable de cette cellule est un chef de service de l'office de la sécurité civile ou son remplaçant. (6)
 Art. 20 Cellule nucléaire-radiologique-biologique-chimique (4)
 1 La cellule nucléaire-radiologique-biologique-chimique est chargée d'analyser la situation nucléaire-radiologique-biologique-chimique et de déterminer les mesures adéquates pour
@@ -311,11 +310,13 @@ Entrée en vigueur
 27.08.2008
 11.11.2008
 22.07.2009
+26.08.2009
 
 07.06.2007
 04.09.2008
 11.11.2008
 30.07.2009
+03.09.2009
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2, 34)
@@ -326,3 +327,4 @@ a. : 32, 35
 4. n.t. : 14/2f, 20 (note), 20/1, 20/2
 5. n.t. : rectification selon 7C/1, B 2 05 (2/1b 2°, 2/1b 8°, 14/1, 17/3, 19/2, 29/4)
 6. n.t. : 2/3, 17/3, 19/2
+7. n.t. : 19/1a; a. : 19/1b (d. : 19/1c >> 19/1b)
