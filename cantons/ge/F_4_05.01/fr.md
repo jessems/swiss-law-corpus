@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 05.01"
 title: "Règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers"
 lang: "fr"
-version: "2009-07-30"
-source: "https://www.lexfind.ch/tolv/174579/fr"
+version: "2009-09-03"
+source: "https://www.lexfind.ch/tolv/174580/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31343"
 format: "pdf"
 ---
@@ -75,8 +75,8 @@ public.
 
 3 Le département définit, à l’intention des propriétaires et utilisateurs, les mesures de protection incendie
 applicables, conformément aux directives du présent règlement, ainsi qu’à la norme et aux directives de
-
 l’Association des établissements cantonaux d’assurance incendie (AEAI); cas échéant, il dénonce aux
+
 départements concernés les carences constatées.(5)
 Art. 5A(8) Evacuation
 En vue de faciliter l’évacuation d’une salle de cinéma, l’exploitant doit inviter le public, par moyen audiovisuel ou
@@ -239,8 +239,8 @@ Dérogation
 10 Le département peut accorder une dérogation, sur demande du maire ou du conseil administratif.(4)
 Art. 25 Décision du Conseil d’Etat
 Le Conseil d’Etat décide, sur proposition du département, des grades correspondant à la fonction d’inspecteur
-
 cantonal, d’inspecteur cantonal adjoint, de chef de bataillon, de chef du service d’incendie et de secours; le
+
 grade tient compte des effectifs.
 Art. 26 Absences
 1 Toute absence à un exercice doit faire l’objet d’une excuse écrite auprès du chef de corps avec motif à
@@ -321,14 +321,13 @@ c) le chef du service d’incendie et de secours ou son remplaçant.
 
 2 Elle est présidée par l'un des représentants de la sécurité civile; cette dernière assure le secrétariat.(15)
 Art. 36 Acquisitions
-
 La procédure pour les achats centralisés d’équipement, de matériel et de véhicules est fixée comme suit :
+
 a) la sécurité civile soumet à la commission de l'équipement et du matériel des propositions d'acquisition
 pour préavis;(15)
 b) le département propose aux communes la liste des acquisitions centralisées possibles ainsi que les
 conditions d’achat;
 c) la sécurité civile est responsable de l'organisation de ces acquisitions et en contrôle l'utilisation.(15)
-
 Art. 37 Locaux
 1 Les locaux mis à disposition du corps doivent être affectés exclusivement à ses besoins propres et
 
@@ -387,19 +386,33 @@ varier entre 1,50 m et 2 m.
 5 Les propriétaires sont tenus de laisser les communes poser des plaques aux endroits voulus, choisis en
 fonction des bâtiments, sans avoir droit à une indemnité.
 
-Chapitre VI Directives techniques
-Art. 45
+Chapitre VI(16) Frais d’intervention
+Art. 45(16) Facturation
+1 Les catégories d'intervention des services de défense qui, à teneur de l'article 14B de la loi, peuvent donner
+
+lieu à une participation financière à la charge de leur bénéficiaire, ainsi que leurs tarifs, sont fixés comme suit :
+a) le dépannage d’ascenseurs ou l’ouverture de portes : de 100 F à 2 000 F;
+b) la récupération d’insectes ou d’autres animaux : de 100 F à 1 000 F;
+c) la récupération d’objets : de 100 F à 500 F;
+d) le levage et le treuillage : de 400 F à 2 000 F;
+e) la lutte contre les inondations qui ne découlent pas des forces de la nature (pompage de l'eau) : de
+200 F à 5 000 F;
+f) la prévention de la chute de matériaux non consécutive à un phénomène météorologique : de 100 F
+à 2 000 F;
+g) le déclenchement erroné d’alarme automatique : de 500 F à 2 000 F.
+
+Chapitre VII(16) Directives techniques
+Art. 46(16)
 Le département établit les directives techniques nécessaires à l’application du présent règlement.
 
-Chapitre VII Dispositions finales et transitoires
-Art. 46 Clause abrogatoire
+Chapitre VIII(16) Dispositions finales et transitoires
+Art. 47(16) Clause abrogatoire
 Les règlements suivants sont abrogés :
 a) le règlement d’exécution de la loi sur la défense contre les incendies et les sinistres dus aux éléments
 naturels, du 4 octobre 1960;
 b) le règlement concernant les entreprises et exploitations publiques ou privées importantes ou
 présentant des risques spéciaux en matière de défense contre l’incendie, du 12 mai 1970.
-
-Art. 47 Entrée en vigueur
+Art. 48(16) Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er août 1990.
 
@@ -457,6 +470,7 @@ Cette consigne se trouve dans chaque chambre, affichée en évidence. Elle indiq
 Cette consigne doit rassurer le client en l’informant que la direction a pris toutes les mesures nécessaires pour
 assurer sa sécurité.
 1.9. Plans de situation
+
 Dans certains cas, dès qu’il y a un second cheminement de fuite, des plans schématiques doivent indiquer ou
 rappeler au personnel et aux clients ou aux visiteurs l’emplacement des moyens d’alarme et de lutte contre le
 feu, les cheminements de fuite, les sorties de secours et, dans la mesure du possible, les places de
@@ -469,7 +483,6 @@ Moyens d’alarme
 ¤ Boutons-poussoirs
 
 – alarme directe aux sapeurs-pompiers et interne à l’entreprise (rouge)
-
 – alarme interne uniquement (jaune)
 Moyens de lutte contre le feu
 
@@ -495,7 +508,6 @@ Cheminements de fuite, voies d’évacuation, sorties de secours
 1.15 Exemple schématique pouvant être utile à l'élaboration d'une information complémentaire en
 matière de prévention et sécurité incendie
 INFORMATION
-
 PRÉVENTION
 ¤ Pour votre sécurité et celle des autres, il vous faut connaître les emplacements :
 – des moyens d’alarme;
@@ -553,7 +565,6 @@ L’alarme est donnée à cette équipe immédiatement lors :
 Un seul type de bouton-poussoir est installé.
 L’équipe est avisée par la diffusion d’un code particulier connu des intéressés, soit au moyen d’une recherche
 de personne (bip), de postes mobiles (technologie DECT), de klaxons ou par une installation de sonorisation.
-
 – Recherche de personne (bip) : fréquence alarme, critère « intervention » fonctionnement 2 minutes au
 minimum.
 − Postes mobiles DECT : fréquence alarme, critère « intervention » fonctionnement jusqu’à la quittance
@@ -584,6 +595,7 @@ Pour les aulas et les salles polyvalentes occupés par du public en dehors des h
 combiné (gong et message) doit être installé. Ce type d’installation doit obtenir l’approbation préalable de
 l’office de la sécurité civile(14).
 2.4. Message
+
 Le message est diffusé au moyen d’un circuit numérisé, par exemple sur supports « EPROM », « REPROM »,
 « CD », etc. ou tout autre système passif ne pouvant pas être effacé par l’utilisateur.
 Le lecteur est exclusivement destiné à cet usage.
@@ -631,7 +643,6 @@ Elles sont prioritaires sur toute autre forme de diffusion sonore.
 Exception : voir point 2.4. microphone.
 L’absence d’alimentation électrique du réseau est signalée aux emplacements des commandes, de manière
 acoustique et lumineuse. L’ensemble de ces installations est secouru par des accumulateurs d’une autonomie
-
 de 30 minutes au moins. Dans certains cas, le système peut bénéficier de l’énergie des accumulateurs de
 l’installation de détection ou de l’éclairage de secours, pour autant que la capacité totale soit suffisante et que
 les conditions techniques le permettent.
@@ -663,6 +674,7 @@ suivants :
 − dans la cuisine lorsque cette dernière est utilisée par les cuisines scolaires.
 Un voyant lumineux doit confirmer la mise en fonction de l’installation.
 L’alarme est sans limite de temps, sauf cas particuliers réglés avec l’office de la sécurité civile(14). L’arrêt doit
+
 être manuel et indépendant de la mise en fonction. Cet arrêt doit pouvoir être effectué sur la centrale et
 depuis un autre emplacement à définir.
 Les feux type « flash » ou clignotants verts destinés à signaler les sorties de secours, ainsi que ceux installés
@@ -708,7 +720,6 @@ l’entreprise, assisté d’un ou plusieurs adjoints. Il est composé :
 – d’une équipe chargée de l’évacuation du public et du personnel.
 Ces deux équipes sont distinctes; elles ont chacune à leur tête un chef et un ou plusieurs adjoints. De
 préférence, le choix des équipiers s’effectue dans le personnel stable et employé à un poste non itinérant.
-
 3.6. Cahier des charges, mission du chargé de sécurité
 Ce responsable élabore les plans de sécurité correspondant aux particularités de l’entreprise et définit les
 consignes :
@@ -740,6 +751,7 @@ L’équipe d’intervention est constituée par :
 – le chef (ce cadre ne doit pas revêtir une fonction de chef d’un corps de sapeurs-pompiers non
 permanents);
 – les adjoints;
+
 – les sapeurs-pompiers non permanents qui sont employés par l’entreprise;
 – les femmes et les hommes qui ont été instruits à la lutte contre le feu par la protection civile;
 – les hommes incorporés dans les troupes de sauvetage;
@@ -786,7 +798,6 @@ de l’entreprise, aux risques considérés et à la topographie des lieux.
 Elle se donne en fonction de l’équipement et du matériel à disposition.
 Les consignes, les moyens d’alarme et de lutte contre le feu ainsi que leurs emplacements doivent être connus
 de tous.
-
 3.14. Exercices d’alarme
 Des exercices internes à l’entreprise doivent être organisés périodiquement mais au minimum deux fois l’an.
 L’office de la sécurité civile(14) est avisé en temps opportun de la date de ces exercices et peut y assister.
@@ -815,6 +826,7 @@ ne pas entraver l’action des secours officiels. Suivant leur importance, le ou
 secteurs d’évacuation nantis de responsables chargés du contrôle des locaux.
 Le responsable ou son remplaçant renseigne les services de secours officiels dès leur arrivée de l’état de
 l’évacuation.
+
 L’évacuation terminée, l’accès au bâtiment doit être strictement interdit au public; le personnel de l’équipe
 d’évacuation fait respecter cet impératif par une surveillance accrue des portes. La réintégration dans les
 locaux ne peut intervenir que sur ordre du responsable, d’entente avec le chef d’intervention des secours
@@ -859,7 +871,6 @@ Les communes assument la responsabilité de la préservation incendie des salles
 publiques sises sur leur territoire. Le service de garde nécessaire est assuré par le service du feu de la
 commune.
 Dans des cas exceptionnels et sur autorisation de l’office de la sécurité civile(14), le service de garde peut être
-
 assuré par du personnel dûment formé par cette dernière.
 Le personnel assurant le service de garde doit avoir une bonne connaissance des lieux dont il assure la garde.
 4.3. Obligation d’assurer une garde
@@ -892,6 +903,7 @@ Elles contrôlent notamment :
 – le dégagement des voies d’évacuation;
 – l’ouverture des sorties de secours et, à l’extérieur, leur dégagement;
 – la visibilité de la signalisation des premiers moyens d’intervention, des voies d’évacuation et des sorties
+
 de secours.
 Les gardes n’assurent, en aucun cas, l’évacuation du public; cette dernière doit être exécutée par le personnel
 d’exploitation ou d’organisation.
@@ -936,7 +948,6 @@ Des dispositions particulières peuvent être exigées dans des constructions sp
 5.3. Locaux scolaires ouverts au public
 Les locaux scolaires mis à disposition du public tels que salles de gymnastique, piscines, aulas, salles de
 conférence, salles polyvalentes, théâtres, etc. sont assimilés à la législation sur les établissements recevant du
-
 public. Les mêmes dispositions sont applicables pour les locaux d’enseignement occupés en dehors des heures
 normales d’exploitation (cours du soir, par exemple).
 5.4. Accès
@@ -967,6 +978,7 @@ minimum s'ils sont situés dans les parties accessibles au public;
 b) incombustibles dans les voies d’évacuation, conformément à la directive de l’Association des
 établissements cantonaux d’assurance contre l’incendie.
 Des tests de laboratoires agréés peuvent être exigés.
+
 5.7. Adaptation des moyens de protection incendie
 Les moyens de protection incendie existants (prévention et intervention) doivent être étendus et adaptés lors
 de constructions annexes ou provisoires.
@@ -1012,7 +1024,6 @@ Expositions et manifestations
 Les expositions, kermesses et manifestations similaires publiques ou privées prévues à l'extérieur ou à
 l'intérieur de bâtiments ainsi que sous des tentes sont soumises notamment aux législations suivantes :
 – loi fédérale sur le commerce itinérant, du 23 mars 2001, et l'ordonnance fédérale sur le commerce
-
 itinérant, du 4 septembre 2002;
 – lois et règlements d’application du département de l'économie et de la santé;
 – prescriptions de la Ville de Genève et des communes en ce qui concerne l’empiètement sur le domaine
@@ -1043,6 +1054,7 @@ tels que parois, stands, mobilier, podiums, gradins, estrades et, par voie de co
 circulation, d’évacuation, les sorties de secours, etc., ainsi que les installations d’éclairage de secours, de
 dégagement et de signalisation sont du ressort de ce service.
 Il en est de même pour les diverses installations de cuisson et de chauffage à gaz.
+
 6.4. Installation électrique
 Compétence : Services industriels de Genève (SIG).
 Toute installation électrique, même temporaire, doit être effectuée par un installateur électricien
@@ -1090,7 +1102,6 @@ L’évacuation peut être ordonnée au moyen d’une installation de sonorisati
 un message enregistré prêt à être diffusé. Un texte préparé peut être affiché près du micro, il est alors répété
 plusieurs fois.
 Exemple :
-
 « Pour des raisons techniques, nous vous demandons de quitter les lieux rapidement et calmement. »
 Cette installation doit pouvoir fonctionner de manière autonome pendant 30 minutes au moins (directive N°
 2).
@@ -1118,6 +1129,7 @@ engins du service du feu.
 7.3. Appartements et locaux traversants ou non traversants
 Des emplacements résistants doivent être aménagés de façon à permettre aux engins de sauvetage du
 service du feu d’atteindre, par les façades, chaque cellule de la construction.
+
 7.4. Voies d’accès
 Les chaussées et aires d’accès doivent être construites en matériau dur et supporter une charge de
 18 tonnes. La largeur minimum est de 3 m et le dégagement en hauteur est de 4 m. L’axe de la chaussée
@@ -1276,3 +1288,9 @@ R d’application de la loi sur la prévention des sinistres,
 l’organisation et l’intervention des sapeurs-pompiers
 
 Modifications :
+
+16. n. : (d. : chap. VI-VII >> chap. VII-VIII) chap. VI, (d. : 45-47 >> 46-48) 45
+
+26.08.2009
+
+03.09.2009
