@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 10.01"
 title: "Règlement d'application de la loi fédérale sur les étrangers"
 lang: "fr"
-version: "2009-03-17"
-source: "https://www.lexfind.ch/tolv/179449/fr"
+version: "2009-09-03"
+source: "https://www.lexfind.ch/tolv/179450/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31816"
 format: "pdf"
 ---
@@ -50,7 +50,8 @@ l'office cantonal de l'inspection et des relations du travail, au sens de l'arti
 a) le directeur du service de la main-d'œuvre étrangère de l'office cantonal de l'inspection et des relations du travail, ou son suppléant;
 b) 3 représentants des départements cantonaux intéressés;
 c) 4 représentants des employeurs et 4 représentants des travailleurs.
-3 Assiste aux séances de la commission au titre d'expert, lorsque cela est nécessaire, un représentant du service de la santé ou un représentant du secteur de l'enseignement.
+3 Assistent aux séances de la commission au titre d'experts, un représentant de l'office cantonal de l'emploi et, lorsque cela est nécessaire, un représentant du secteur de la santé ou
+un représentant du secteur de l'enseignement.(1)
 Art. 5 Organisation de la commission
 1 La commission est présidée par le directeur du service de la main-d'œuvre étrangère de l'office cantonal de l'inspection et des relations du travail, ou son suppléant.
 2 L'office cantonal de l'inspection et des relations du travail assure le secrétariat de la commission. Il tient, en particulier, un procès-verbal des séances, dont un exemplaire est remis au
@@ -93,8 +94,8 @@ mars 2004.
 
 Chapitre V Emoluments
 Art. 11 Office cantonal de la population
-L'office cantonal de la population perçoit un émolument conformément à l'ordonnance sur les émoluments perçus en application de la loi sur les étrangers, du 24 octobre 2007.
 
+L'office cantonal de la population perçoit un émolument conformément à l'ordonnance sur les émoluments perçus en application de la loi sur les étrangers, du 24 octobre 2007.
 Art. 12 Office cantonal de l'inspection et des relations du travail
 1 Un émolument est perçu auprès des employeurs et indépendants pour chaque demande instruite par l'office cantonal de l'inspection et des relations du travail en vertu de l'article 83
 de l'ordonnance.
@@ -183,10 +184,17 @@ F 2 10.01
 
 R d’application de la loi fédérale sur les étrangers
 
-Modification : néant
-
 Date d'adoption
-09.03.2009
 
 Entrée en vigueur
+
+09.03.2009
+
 17.03.2009
+
+26.08.2009
+
+03.09.2009
+
+Modification :
+1. n.t. : 4/3
