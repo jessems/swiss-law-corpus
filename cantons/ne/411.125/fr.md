@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.125"
 title: "Règlement général des études des lycées d'enseignement professionnel"
 lang: "fr"
-version: "2007-11-14"
-source: "https://www.lexfind.ch/tolv/61047/fr"
+version: "2009-09-04"
+source: "https://www.lexfind.ch/tolv/61048/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11551"
 format: "pdf"
 ---
@@ -18,30 +18,38 @@ Règlement général
 des études des lycées d'enseignement professionnel
 
 Etat au
-14 novembre 2007
+4 septembre 2009
 
 Le Département de l'instruction publique et des affaires culturelles de la
 République et Canton de Neuchâtel,
-vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
+1)
+
+vu la loi fédérale sur la formation professionnelle, du 19 avril 1978 ;
 vu l'ordonnance fédérale sur la maturité professionnelle, du 30 novembre
-19982);
-vu la loi cantonale sur la formation professionnelle, du 23 juin 19813);
+2)
+1998 ;
+3)
+vu la loi cantonale sur la formation professionnelle, du 23 juin 1981 ;
 vu le règlement organique des lycées d'enseignement professionnel, du 12
 mai 19994),
 arrête:
 
 I. Dispositions générales
-Etablissements de
+Etablissements de Article premier
 formation
 
-Article premier 1Sont habilités à préparer à la maturité professionnelle les
+1
+
+Sont habilités à préparer à la maturité professionnelle les
 lycées d'enseignement professionnel (LEP), dont la gestion appartient au
 Centre de formation professionnelle du Littoral neuchâtelois (CPLN) et au
 Centre intercommunal de formation des Montagnes neuchâteloises (CIFOM).
+
 2
 
 L'Ecole supérieure de commerce de Neuchâtel (Lycée Jean-Piaget) est
 habilitée à préparer à la maturité professionnelle commerciale.
+
 Organisation
 
 Art. 2 1Les études permettant l'obtention de la maturité professionnelle
@@ -55,7 +63,9 @@ Une filière par unités capitalisables peut être mise en place.
 
 Durée
 
-Art. 3 1Pour les modèles intégrés, la formation s'étend sur 6 semestres au
+1
+
+Art. 3 Pour les modèles intégrés, la formation s'étend sur 6 semestres au
 minimum.
 2
 
@@ -66,7 +76,9 @@ compris le temps consacré à l'activité pratique en entreprise.
 Pour les modèles post-CFC et post-diplôme, la formation ne dépasse en
 principe pas 18 mois.
 
-FO 2000 No 76
+o
+
+FO 2000 N 76
 1)
 RS 412.10
 2)
@@ -95,6 +107,7 @@ romand.
 Ils définissent la dotation horaire des branches fondamentales, spécifiques et
 complémentaires à option. Ils précisent les objectifs d'enseignement, ainsi que
 le mode d'évaluation à l'examen final.
+
 3
 
 Pour les filières intégrées ou échelonnées à plein temps en école, le plan
@@ -112,6 +125,7 @@ l'école secondaire ou d'une classe de raccordement.
 En dérogation à l'alinéa 1 du présent article, les candidats à la maturité
 professionnelle technique modèle intégré doivent être promus du degré 9 de la
 section de maturités de l'école secondaire.
+
 3
 
 Les candidats peuvent être tenus de passer un examen d'admission.
@@ -142,6 +156,7 @@ conditions sont fixées dans des directives.
 
 En dérogation à l'article 6 du présent règlement, certains candidats sont tenus
 de passer une évaluation sur dossier.
+
 Capacité d'accueil
 
 Art. 9 Si le nombre de candidats dépasse la capacité d'accueil de la filière
@@ -156,7 +171,8 @@ l'examen d'admission comme un concours d'entrée.
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 Teneur selon A du 14 novembre 2007 (FO 2008 N° 28)
-Teneur selon A du 1er octobre 2001 (FO 2001 N° 75)
+er
+Teneur selon A du 1 octobre 2001 (FO 2001 N° 75)
 
 411.125
 Cours facultatifs
@@ -173,25 +189,30 @@ d) branches spécifiques à la maturité professionnelle.
 
 Ces cours se déroulent durant 3 ans à raison d'une demi-journée
 hebdomadaire et font l'objet d'un examen final.
-Période probatoire
 
-Art. 11 Le premier semestre est considéré comme période probatoire, durant
+Période probatoire Art. 11
+
+Le premier semestre est considéré comme période probatoire, durant
 laquelle il peut être décidé de mettre un terme à la formation.
 
 Obligation de
 fréquenter les
 cours
 
-Art. 12 1Les élèves ont l'obligation de suivre tous les cours prévus au plan
+1
+
+Art. 12 Les élèves ont l'obligation de suivre tous les cours prévus au plan
 d'études.
 2
 
 En cas d'absences trop fréquentes ou de manque d'assiduité manifeste, la
 direction peut prononcer le renvoi d'un élève.
+
 3
 
 Demeurent réservés les cas de maladie ou d'accident grave attestés par un
 certificat médical.
+
 Transfert en cours
 d'études
 
@@ -236,13 +257,13 @@ inutilisable ou non exécuté.
 
 En principe, les notes sont attribuées à la demie ou à l'entier. La première
 note suffisante est 4.0.
+
 Calcul des
 moyennes
 
-Art. 168) A l'exception de la moyenne générale, et sous réserve de l'article 33,
-alinéa 3, du présent règlement, toutes les moyennes se calculent au centième
-de point et sont arrondies au demi-point supérieur à partir de vingt-cinq
-centièmes ou à l'entier supérieur à partir de septante-cinq centièmes.
+Art. 168) A l'exception de la moyenne générale, et sous réserve de l'article
+33, alinéa 3, du présent règlement, toutes les moyennes se calculent au
+centième de point et sont arrondies au demi-point supérieur à partir de vingtcinq centièmes ou à l'entier supérieur à partir de septante-cinq centièmes.
 8)
 
 Teneur selon A du 30 septembre 2002 (FO 2004 N° 50)
@@ -262,15 +283,18 @@ Art. 18 Dans chaque branche, une moyenne annuelle est établie sur la base
 des notes des deux semestres précédents. Cinq notes au minimum sont
 requises.
 
-Moyenne générale
+Moyenne générale Art. 199)
 
-Art. 199) 1Au terme de chaque année scolaire, une moyenne générale est
+1
+
+Au terme de chaque année scolaire, une moyenne générale est
 calculée sur la base des moyennes annuelles.
 2
 
 La moyenne générale s'obtient en calculant la moyenne de toutes les
 moyennes annuelles de branches, à l'exception des branches facultatives et
 des activités sportives.
+
 3
 
 La moyenne générale est calculée au centième de point et arrondie au
@@ -278,8 +302,8 @@ dixième supérieur à partir de cinq centièmes.
 Bulletin semestriel
 
 Art. 20 Les appréciations sont consignées dans des bulletins semestriels qui
-contiennent également les observations éventuelles à valeur promotionnelle ou
-indicative.
+contiennent également les observations éventuelles à valeur promotionnelle
+ou indicative.
 
 Bulletin annuel
 
@@ -311,10 +335,6 @@ décision
 
 Art. 23 La direction décide la promotion en se référant au présent règlement.
 
-Exceptions
-
-Art. 24 La direction peut accorder la promotion conditionnelle lorsque, pour
-cause de maladie ou de circonstances indépendantes de la volonté de l'élève,
 9)
 10)
 
@@ -324,8 +344,13 @@ Teneur selon A du 30 septembre 2002 (FO 2004 N° 50)
 Teneur selon A du 30 septembre 2002 (FO 2004 N° 50)
 
 411.125
+Exceptions
+
+Art. 24 La direction peut accorder la promotion conditionnelle lorsque, pour
+cause de maladie ou de circonstances indépendantes de la volonté de l'élève,
 les résultats ne répondraient pas à l'une ou l'autre des conditions de promotion
 de l'article 22.
+
 Répétition
 
 Art. 25 1En cas de non-promotion, l'élève peut répéter l'année. La répétition
@@ -341,8 +366,8 @@ V. Examens
 Admission aux
 examens
 
-Art. 26 1Sont admis aux examens les candidats qui remplissent les conditions
-de fréquentation et de promotion des filières respectives.
+Art. 26 1Sont admis aux examens les candidats qui remplissent les
+conditions de fréquentation et de promotion des filières respectives.
 2
 
 Des directives fixent les modalités.
@@ -363,6 +388,7 @@ de leur enseignement.
 
 Pour les candidats des modèles échelonnés, la branche pratique est évaluée
 au terme de l'activité pratique en entreprise.
+
 Jury
 
 Art. 28 1Tous les examens sont appréciés et notés par un jury qui comprend
@@ -386,6 +412,7 @@ dans tout le canton.
 Leur organisation incombe aux directions d'écoles, qui veillent notamment à
 ce que le niveau soit équivalent quels que soient le modèle choisi et l'école
 concernée.
+
 Fraude
 
 Art. 30 Le candidat qui a recours à des moyens frauduleux est renvoyé. Le
@@ -395,8 +422,9 @@ peut se prévaloir d'aucun acquis.
 Branches
 d'examens
 
-Art. 31 Les candidats à la maturité professionnelle passent les examens dans
-les branches de maturité professionnelle définies dans les plans d'études.
+Art. 31 Les candidats à la maturité professionnelle passent les examens
+dans les branches de maturité professionnelle définies dans les plans
+d'études.
 
 Durée des
 examens
@@ -406,15 +434,14 @@ Art. 32
 1
 
 Les examens écrits ont une durée minimum de 2 périodes.
+5
 
+411.125
 2
 
 Les examens oraux ont une durée minimum de 15 minutes d'interrogation. En
 principe, ils sont précédés d'un temps de préparation.
 
-5
-
-411.125
 Notes
 
 Art. 3311) 1Dans les branches de maturité soumises à l'examen, une note
@@ -424,8 +451,9 @@ l'article 15.
 
 En cas d'examen écrit et oral, la note d'examen résulte de la moyenne,
 calculée au centième et arrondie au demi-point supérieur à partir de vingt-cinq
-centièmes ou à l'entier supérieur à partir de septante-cinq centièmes des notes
-de chacun de ces examens.
+centièmes ou à l'entier supérieur à partir de septante-cinq centièmes des
+notes de chacun de ces examens.
+
 3
 
 Dans les branches soumises à l'examen, la moyenne de branche correspond
@@ -436,10 +464,10 @@ d'enseignement de la branche.
 4
 Dans chaque branche qui n'est pas soumise à un examen, la moyenne finale
 de maturité est la moyenne de la dernière année où elle a été enseignée.
-Moyenne générale
+Moyenne générale Art. 34
 de maturité
 
-Art. 34 La moyenne générale de maturité professionnelle est égale à la
+La moyenne générale de maturité professionnelle est égale à la
 moyenne arithmétique de toutes les notes des branches d'examen et des
 moyennes des branches non soumises à l'examen. Elle est calculée au
 centième et arrondie au dixième supérieur à partir de cinq centièmes.
@@ -455,47 +483,45 @@ c) la somme des écarts à 4.0 des notes de maturité insuffisantes est égale o
 inférieure à 2.0.
 2
 
-Dans certaines orientations, le candidat doit satisfaire à une condition
-supplémentaire à celles mentionnées à l'alinéa 1 du présent article, à savoir:
-obtenir une note finale de 4.0 au moins au travail personnel. Des directives
-précisent cette exigence supplémentaire.
+Aborgé
+
 3
 
 En dérogation à l'alinéa 1, lettre b, du présent article, une insuffisance
 supplémentaire, mais supérieure ou égale à 3.0 peut être admise dans les
 branches de formation CFC ou diplôme pour les filières intégrées ou
 échelonnées à plein temps en école.
-Articulation de la
-Art. 36 1L'élève qui échoue à l'examen de maturité professionnelle reçoit un
+Articulation de la Art. 36 1L'élève qui échoue à l'examen de maturité professionnelle reçoit un
 maturité avec le
 CFC ou un diplôme, pour autant qu'il remplisse les conditions requises pour
 CFC ou le diplôme
 
 les obtenir.
-
 2
 
 Les candidats à la maturité professionnelle doivent réussir respectivement
 leur examen de CFC ou de diplôme et leur examen de maturité
 professionnelle.
+
 3
 
 Dans ces cas-là, les notes de branches de maturité professionnelle
 s'appliquent également au CFC et au diplôme.
-4
 
-En cas d'échec au CFC ou au diplôme et de réussite des examens de la
-maturité, le titre de maturité est remis au moment où le CFC ou le diplôme est
-acquis.
 11)
 12)
 
 6
 
 Teneur selon A du 30 septembre 2002 (FO 2004 N° 50)
-Teneur selon arrêté du 23 mars 2000
+Teneur selon arrêté du 23 mars 2000 et A du 4 septembre 2009 (FO 2009 N° 37)
 
 411.125
+4
+
+En cas d'échec au CFC ou au diplôme et de réussite des examens de la
+maturité, le titre de maturité est remis au moment où le CFC ou le diplôme est
+acquis.
 Mentions
 
 Art. 37 La mention "Très bien" est décernée aux candidats obtenant la
@@ -505,9 +531,12 @@ ceux dont la moyenne générale est de 5.0 au moins.
 Répétition de
 l'examen
 
-Art. 38 1L'examen final peut être répété une seule fois. Toutes les branches
+Art. 38 L'examen final peut être répété une seule fois. Toutes les branches
 sont réexaminées à l'exception des branches pour lesquelles la note de
 maturité est de 4.0 au moins.
+
+1
+
 2
 
 Selon le modèle suivi, le candidat peut être contraint à refaire l'année.
@@ -539,6 +568,7 @@ s'appliquent dès l'année scolaire 1999-2000.
 
 Les normes relatives aux examens (art. 26 et suivants) s'appliquent dès la
 session 2000.
+
 Abrogations
 
 Art. 42
@@ -560,9 +590,6 @@ e) les directives relatives à l'obtention de la maturité professionnelle
 commerciale – Voie C post-CFC et post-diplôme, du 22 février 1999;
 f) le règlement général de la maturité professionnelle technique, du 12 mai
 1998;
-g) le règlement général de la maturité professionnelle artisanale – admission,
-promotion, examens, du 12 mai 1997;
-
 13)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
@@ -570,6 +597,8 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 7
 
 411.125
+g) le règlement général de la maturité professionnelle artisanale – admission,
+promotion, examens, du 12 mai 1997;
 h) le règlement de l'Ecole professionnelle supérieure technico-agricole
 (EPSTA) de Cernier concernant la maturité professionnelle technicoagricole – admission, promotion, examens, du 15 septembre 1995;
 i) le règlement des cours facultatifs préparatoires aux études du baccalauréat
@@ -578,6 +607,7 @@ professionnel – technique et artisanal, du 15 mars 1995.
 
 Les dispositions non conformes au présent règlement sont adaptées dans un
 délai d'un an dès son entrée en vigueur.
+
 Entrée en vigueur
 
 Art. 43
