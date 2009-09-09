@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 1 10.02"
 title: "Règlement d’application des prescriptions fédérales sur le tir hors du service"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/173361/fr"
+version: "2009-09-10"
+source: "https://www.lexfind.ch/tolv/173363/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31233"
 format: "pdf"
 ---
@@ -20,22 +20,21 @@ du 22 octobre 1997
 (Entrée en vigueur : 1 er novembre 1997)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
-vu les articles 63, 125 et 133 de la loi fédérale sur l'armée et l'administration militaire (LAAM), du 3 février 1995;
+vu les articles 63, 125 et 133 de la loi fédérale sur l'armée et l'administration militaire, du 3 février 1995;
 vu l'ordonnance du Conseil fédéral sur le tir hors du service, du 5 décembre 2003;
-vu l'ordonnance du Département fédéral de la défense, de la protection de la population et des sports (DDPS) sur le tir hors du service, du 11 décembre 2003;
+vu l'ordonnance du Département fédéral de la défense, de la protection de la population et des sports sur le tir hors du service, du 11 décembre 2003;
 vu l'ordonnance sur les installations servant au tir hors du service, du 15 novembre 2004;
-vu l'ordonnance du DDPS sur les cours de tir, du 11 décembre 2003;
-vu l'ordonnance du DDPS sur l'organisation et les tâches des commissions de tir, du 11 décembre 2003, (6)
+vu l'ordonnance du Département fédéral de la défense, de la protection de la population et des sports sur les cours de tir, du 11 décembre 2003;
+vu l'ordonnance du Département fédéral de la défense, de la protection de la population et des sports sur l'organisation et les tâches des commissions de tir, du 11 décembre 2003, (6)
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Compétences des autorités militaires fédérales; subordination
-1 Le Département fédéral de la défense, de la protection de la population et des sports (DDPS) édicte les prescriptions concernant l’organisation des tirs hors du service par les
-sociétés de tir, le déroulement des exercices obligatoires et volontaires, les performances minimales exigées ainsi que les armes et munitions autorisées. (1)
+1 Le Département fédéral de la défense, de la protection de la population et des sports édicte les prescriptions concernant l’organisation des tirs hors du service par les sociétés de tir,
+le déroulement des exercices obligatoires et volontaires, les performances minimales exigées ainsi que les armes et munitions autorisées. (1)
 2 Il définit également – en tenant compte des impératifs de la sécurité et de la protection de l’environnement, de la nature et du paysage – les exigences concernant l’emplacement, la
 construction, l’entretien et l’utilisation des installations de tir à 300, 50 et 25 m servant globalement ou partiellement aux tirs hors du service et où sont tirées des munitions
 d’ordonnance.
-3 Le tir hors du service relève du chef des Forces terrestres, commandement de l'instruction, sports et activités hors du service (SAHS). (6)
 Art. 2 Compétences et tâches du département du territoire (6)
 1 Le département du territoire (ci-après : le département) (5) est l’autorité responsable des tirs hors du service exécutés sur le territoire genevois avec des armes et des munitions
 d’ordonnance.(1)
@@ -59,8 +58,9 @@ l) assure la présidence et le secrétariat de la commission paritaire de gestio
 
 Chapitre II Commission cantonale de tir
 Art. 3 Compétences, tâches
-Il est constitué une commission cantonale de tir qui, travaillant selon les directives de l’officier fédéral de tir, est plus particulièrement chargée de la surveillance des tirs militaires
+1 Il est constitué une commission cantonale de tir qui, travaillant selon les directives de l’officier fédéral de tir, est plus particulièrement chargée de la surveillance des tirs militaires
 organisés par les sociétés et du contrôle des rapports; elle doit en outre renseigner les autorités responsables sur l’état d’entretien des installations de tir.
+2 Les cours pour tireurs restés sont organisés par la commission cantonale de tir, sous la responsabilité de l'officier fédéral de tir compétent. (8)
 Art. 4 (1) Composition
 Le président et les membres de cette commission sont, sur proposition du département, (5) nommés par le Conseil d’Etat pour la durée de la législature. Ils sont majoritairement choisis
 dans le corps des officiers ou des sous-officiers et doivent justifier d’une expérience de plusieurs années dans la direction du tir hors du service.
@@ -135,11 +135,12 @@ c) la construction et l’entretien des installations proprement dites, qui comp
 2° les installations électriques, le cas échéant les liaisons avec la ciblerie (sonnerie ou signaux lumineux),
 3° les mesures nécessaires de protection contre le bruit en vertu de l’ordonnance sur la protection contre le bruit, du 15 décembre 1986,
 4° la ciblerie pour cibles mobiles ou électroniques avec toutes les installations annexes,
-5° les jeux de cadres et de cibles ou les cibles électroniques,
+5° les jeux de cadres et de cibles ou les cibles électroniques avec les installations de récupération des balles, (8)
 6° la butte et le parapet devant les cibles avec la plaque blindée réglementaire,
 7° les pare-balles de hauteur, de profondeur et latéraux, blindés réglementairement et, le cas échéant, les revêtements nécessaires, l’aménagement dans le stand
 d’installations permettant la même hauteur d’épaulement pour les trois positions de tir lorsque des pare-balles l’exigent,
-8° les dispositifs de barrages et d’avertissement.
+8° les dispositifs de barrages et d’avertissement,
+9° toutes les mesures techniques ou de dépollution exigées par la législation fédérale et cantonale sur la protection de l’environnement. (8)
 3 Lorsqu’une commune ou une société envisagent de construire une nouvelle installation de tir, elles doivent en prévenir le département, (5) en précisant l’emplacement proposé et la
 direction du tir. La requête émanant d’une société doit être acheminée au département par l’entremise de la commune, qui l’assortit de son préavis motivé. Après avoir soumis le
 dossier à l’officier fédéral de tir, le département statue sur l’opportunité et la faisabilité du projet.(1)
@@ -161,11 +162,11 @@ Art. 17 Financement
 1 En vertu des dispositions des articles 13 et 14 du présent règlement, les frais engagés pour l'assainissement, la modernisation et l'entretien courant de ces installations sont – pour la
 part qui leur incombe en vertu de la législation fédérale – mis à la charge de l'ensemble des communes du canton.(6)
 2 Les fonds ainsi recueillis sont affectés :
-a) au versement aux propriétaires de stands de la campagne genevoise, à l’exception de celui de Bernex, d’une indemnité pour l’entretien courant de leurs installations à 300 m,
-calculée au prorata du nombre des tireurs astreints les ayant effectivement mises à contribution pour l’accomplissement de leurs tirs obligatoires de l’année précédente. Cette
-indemnité est fixée à 8 F par tireur (0,40 F par coup pour 20 coups);(3)
-b) à la constitution d’une provision permettant de subventionner les réalisations des propriétaires de stands (hormis celui de Bernex) contraints d’adapter leurs installations à 300
-m aux impératifs de l’évolution technologique ou de la protection de l’environnement;
+a) au versement aux propriétaires de stands de la campagne genevoise, à l'exception de celui de Bernex, d'une indemnité pour l'entretien courant de leurs installations à 300, 50
+et 25 m, calculée au prorata du nombre des tireurs astreints les ayant effectivement mises à contribution pour l'accomplissement de leurs tirs obligatoires de l'année précédente.
+Cette indemnité est fixée à 8 F par tireur (0,40 F par coup pour 20 coups);(8)
+b) à la constitution d'une provision permettant de subventionner les réalisations des propriétaires de stands (hormis celui de Bernex) contraints d'adapter leurs installations à 300,
+50 et 25 m aux impératifs de l'évolution technologique ou de la protection de l'environnement;(8)
 c) à la couverture de la part incombant aux communes des travaux d’amélioration et d’entretien du stand cantonal de Bernex. (6)
 Art. 18 Commission paritaire de gestion des fonds (1)
 1 Les fonds visés à l’article 17 sont administrés par une commission de gestion de 10 membres, réunissant à parité des représentants du canton et des communes. (2)
@@ -178,28 +179,27 @@ a) en qualité de représentants du canton:
 5° le président de l'Association sportive genevoise de tir; (6)
 b) en qualité de représentants des communes :
 1° le président de l’Association des communes genevoises (ci-après : l’Association),
-2° le secrétaire général de l’Association,
+2° le directeur général de l’Association, (8)
 3° un délégué de la Ville de Genève,
 4° un délégué des communes de la rive gauche,
 5° un délégué des communes de la rive droite, ces deux derniers désignés par le comité de l’Association.
 3 La commission peut en outre s’entourer, chaque fois qu’elle le juge nécessaire, des avis de tous autres organes ou spécialistes compétents.
 4 Les membres de la commission sont nommés par le Conseil d’Etat au début de chaque législature. Les mutations intervenant en cours de législature font l’objet d’un arrêté rectificatif
+
 ponctuel.
 5 La commission se réunit selon les besoins.
-
 6 Ses attributions consistent notamment à :
 veiller à une affectation des fonds recueillis conforme aux objectifs énoncés à l'article 17, alinéa 2, du présent règlement et fixer, en fonction des besoins, les montants dévolus au
 financement des opérations en découlant;
 donner son accord de principe au sujet des subventions sollicitées en vertu de l'article 17, alinéa 2, du présent règlement et statuer sur leur montant. (6)
 7 Le département (5) assure le secrétariat de la commission. Il est chargé de réunir les informations, de constituer les dossiers et d’émettre les préavis techniques et d’opportunité lui
 permettant de délibérer et rendre ses décisions en connaissance de cause.(1)
-Art. 19(6) Stand cantonal de Bernex
+Art. 19(8) Stand cantonal de Bernex
 1 La gestion du stand cantonal de Bernex, la maintenance de ses installations techniques ainsi que sa conformité avec les exigences de la protection de l'environnement sont du ressort
-du centre d'infrastructure de Saint-Maurice. La maintenance de ses bâtiments est du ressort de l’office des bâtiments(7) du département des constructions et des technologies de
-l'information.
-2 L'utilisation des installations du stand précité donne lieu au paiement de redevances, dont les montants et les modalités sont arrêtés dans le complément au règlement
-d'administration pour l'armée suisse d'une part, dans une convention conclue entre le département des constructions et des technologies de l'information et l'Association sportive
-genevoise de tir d'autre part. Le produit net de ces redevances est viré au fonds constitué en vertu de l'article 17 du présent règlement.
+du département. La maintenance de ses bâtiments est du ressort de l'office des bâtiments du département des constructions et des technologies de l'information.
+2 L'utilisation des installations du stand précité donne lieu au paiement de redevances, dont les montants et les modalités sont arrêtés par le département. Le produit de ces
+redevances est viré aux fonds constitués en vertu de l'article 17 du présent règlement.
+3 La totalité des frais annuels d'entretien des installations de tir du stand cantonal de Bernex est imputée aux fonds constitués en vertu de l'article 17 du présent règlement.
 Art. 20(1) Autres stands
 Les propriétaires des autres stands du canton sont également habilités à percevoir de telles redevances auprès des sociétés qui mettent leurs installations à contribution. L’accord
 formel du département(5) – compétent pour homologuer les tarifs pratiqués – doit toutefois être préalablement requis.
@@ -250,9 +250,14 @@ Entrée en vigueur
 
 a. : 5/2, 17/2 (d. : 17/3 >> 17/2)
 7. n.t. : rectification selon 7C/1, B 2 05 (18/2a 4°, 19/1)
+8. n. : 3/2, 14/2c 9°;
+n.t. : 14/2c 5°, 17/2a, 17/2b, 18/2b 2°, 19;
+a. : 1/3
 
 11.11.2008
+02.09.2009
 
 11.11.2008
+10.09.2009
 
 Modifications :
