@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "5.1.8.4.8"
 title: "Regolamento sulla Commissione di ricorso della CDPE e della CDS"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/127907/it"
+version: "2009-09-10"
+source: "https://www.lexfind.ch/tolv/127923/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22814"
 format: "pdf"
 ---
@@ -15,71 +15,67 @@ sulla Commissione di ricorso della CDPE e della CDS
 (del 6 settembre 2007)
 Il Comitato della Conferenza svizzera dei direttori cantonali della pubblica educazione (CDPE) e
 il Comitato della Conferenza svizzera delle direttrici e dei direttori cantonali della sanità (CDS),
-visto l’art. 10 cpv. 3 dell’Accordo intercantonale sul riconoscimento dei diplomi scolastici e professionali del
-18 febbraio 1993 (Accordo sul riconoscimento dei diplomi)
-d e c r e t a :
+visto l’art. 10 cpv. 3 dell’Accordo intercantonale sul riconoscimento dei diplomi scolastici e
+professionali del 18 febbraio 1993 (Accordo sul riconoscimento dei diplomi)
+decreta:
 I. Campo d’applicazione
-1
-
+1Il presente regolamento statuisce sulla composizione e l’organizzazione della
 Art. 1
-Il presente regolamento statuisce sulla composizione e l’organizzazione della Commissione di
-ricorso della CDPE e della CDS, conformemente all’art. 10 cpv. 3, dell’Accordo sul riconoscimento dei
-diplomi.
-2
-La Commissione di ricorso decide, in particolare, su ricorsi contro le decisioni della CDPE e della CDS in
-merito al riconoscimento di diplomi scolastici e professionali esteri, nonché su ricorsi contro le decisioni
-delle Commissioni intercantonali d’esami di osteopatia e di chiropratica in merito all’ammissione e agli
-esami. Ha la competenza di decidere su ricorsi contro altre decisioni ai sensi dell’Accordo sul
-riconoscimento dei diplomi, nella misura in cui quest’ultime possono essere contestate con ricorso.
-3
-La sede della Commissione di ricorso è Berna.
+Commissione di ricorso della CDPE e della CDS, conformemente all’art. 10 cpv. 3, dell’Accordo
+sul riconoscimento dei diplomi.
+2La Commissione di ricorso decide, in particolare, su ricorsi contro le decisioni della CDPE e della
+CDS in merito al riconoscimento di diplomi scolastici e professionali esteri, nonché su ricorsi
+contro le decisioni delle Commissioni intercantonali d’esami di osteopatia in merito all’ammissione
+e agli esami. Ha la competenza di decidere su ricorsi contro altre decisioni ai sensi dell’Accordo
+sul riconoscimento dei diplomi, nella misura in cui quest’ultime possono essere contestate con
+1
+ricorso.
+3La sede della Commissione di ricorso è Berna.
+
 II. Generalità
 Composizione e nomina
-1
+1La Commissione di ricorso comprende al minimo 15 membri. È composta da:
 Art. 2
-La Commissione di ricorso comprende al minimo 15 membri. È composta da:
 a. un presidente o una presidente;
 b. due vice-presidenti; e
-c.
-due esperti al minimo per ciascuno dei seguenti campi professionali: chiropratica e osteopatia,
-formazione delle insegnanti e degli insegnanti (livello prescolastico/elementare, secondario I, scuole di
-maturità), pedagogia curativa scolastica, logopedia e terapia psicomotoria.
-Tutti i membri della Commissione di ricorso, compresi il presidente o la presidente e i/le due vice-presidenti
-sono nominati congiuntamente dal Comitato della CDPE e dal Comitato della CDS.
-2
-Il presidente/la presidente e i/le due vice-presidenti dispongono di una formazione giuridica.
-3
-La nomina vale per un periodo di quattro anni ed è rinnovabile.
+c. due esperti al minimo per ciascuno dei seguenti campi professionali: chiropratica e
+osteopatia, formazione delle insegnanti e degli insegnanti (livello prescolastico/elementare,
+secondario I, scuole di maturità), pedagogia curativa scolastica, logopedia e terapia
+psicomotoria.
+Tutti i membri della Commissione di ricorso, compresi il presidente o la presidente e i/le due vicepresidenti sono nominati congiuntamente dal Comitato della CDPE e dal Comitato della CDS.
+2Il presidente/la presidente e i/le due vice-presidenti dispongono di una formazione giuridica.
+3La nomina vale per un periodo di quattro anni ed è rinnovabile.
 Indipendenza
-1
+1I membri della Commissione di ricorso sono indipendenti nell’esercizio della loro
 Art. 3
-I membri della Commissione di ricorso sono indipendenti nell’esercizio della loro funzione.
-2
-Attraverso l’esercizio della loro professione o l’esercizio d’eventuali attività accessorie lucrative o di
-volontariato i membri della Commissione non devono compromettere l’indipendenza e la ﬁdabilità della
-Commissione di ricorso.
+funzione.
+2Attraverso l’esercizio della loro professione o l’esercizio d’eventuali attività accessorie lucrative o
+di volontariato i membri della Commissione non devono compromettere l’indipendenza e la
+fidabilità della Commissione di ricorso.
 Segreto d’ufficio
 Art. 4
 I membri della Commissione di ricorso devono rispettare il segreto d’ufficio.
 Rimunerazione
 Art. 5
-I membri della Commissione di ricorso sono retribuiti conformemente alla regolamentazione
-concernente le indennità e il rimborso spese della Conferenza svizzera dei direttori cantonali della pubblica
-educazione.
+I membri della Commissione di ricorso sono retribuiti conformemente alla
+regolamentazione concernente le indennità e il rimborso spese della Conferenza svizzera dei
+direttori cantonali della pubblica educazione.
 III. Organizzazione
 Organizzazione
-1
+1La Commissione di ricorso comporta tre sezioni:
 Art. 6
-La Commissione di ricorso comporta tre sezioni:
+1
+
+Cpv. modificato dal R 10.9.2009; in vigore dal 10.9.2009 - BU 2009, 511.
+
+1
+
 a. sezione professioni dell’insegnamento;
 b. sezione professioni della pedagogia curativa; e
 c. sezione professioni della sanità.
-2
-Il presidente/la presidente e i/le due vice-presidenti sono responsabili ciascuno di una sezione. Si
-
+2Il presidente/la presidente e i/le due vice-presidenti sono responsabili ciascuno di una sezione. Si
 sostituiscono vicendevolmente.
-3
-La Commissione di ricorso si costituisce da sola. Adotta un regolamento interno.
+3La Commissione di ricorso si costituisce da sola. Adotta un regolamento interno.
 Sezioni
 Art. 7
 
@@ -94,35 +90,35 @@ c. la rappresentanza della Commissione di ricorso verso l’esterno.
 IV. Procedura
 Diritto procedurale
 Art. 9
-Nella misura in cui il presente regolamento non disponga altrimenti, la procedura di ricorso è
-retta dalla Legge sul Tribunale amministrativo federale (LTAF).
+Nella misura in cui il presente regolamento non disponga altrimenti, la procedura di
+ricorso è retta dalla Legge sul Tribunale amministrativo federale (LTAF).
 Istruzione
 Art. 10
-L’istruzione delle decisioni di ricorso è svolta da un membro della sezione competente per il caso
-in questione. L’istruzione comprende, in particolare, i seguenti compiti:
+L’istruzione delle decisioni di ricorso è svolta da un membro della sezione competente
+per il caso in questione. L’istruzione comprende, in particolare, i seguenti compiti:
 a. fornire informazioni e documentazione ai membri della Commissione di ricorso; e
 b. redigere ordinanze e decisioni.
 Decisioni
-1
+1Le decisioni devono essere pronunciate dalla sezione nella composizione di tre
 Art. 11
-Le decisioni devono essere pronunciate dalla sezione nella composizione di tre giudici.
-2
-Le decisioni possono essere prese per via circolare.
-3
-La comunicazione ufficiale della decisione spetta alla sezione che ha deciso.
+giudici.
+2Le decisioni possono essere prese per via circolare.
+3La comunicazione ufficiale della decisione spetta alla sezione che ha deciso.
 Spese di procedura
 Art. 12
-Le spese di procedura sono ﬁssate in conformità del Regolamento sulle tasse e gli indennizzi
-della CDPE e dell’Ordinanza sulle tasse della CDS.
+Le spese di procedura sono fissate in conformità del Regolamento sulle tasse e gli
+indennizzi della CDPE e dell’Ordinanza sulle tasse della CDS.
 V. Disposizioni finali
 Entrata in vigore
+2
 Art. 13
-Il presente regolamento entra in vigore 1)contemporaneamente alla versione riveduta dell’Accordo
-intercantonale sul riconoscimento dei diplomi scolastici e professionali.
+Il presente regolamento entra in vigore contemporaneamente alla versione riveduta
+dell’Accordo intercantonale sul riconoscimento dei diplomi scolastici e professionali.
 
 Pubblicato nel BU 2008, 151.
 
-Note:
-1)
+2
 
 Entrata in vigore: 1° gennaio 2006 - BU 2008, 151.
+
+2
