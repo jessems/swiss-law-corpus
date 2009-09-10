@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "916.150"
 title: "Regolamento concernente l’attribuzione della denominazione di origine controllata ai vini ticinesi"
 lang: "it"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/107914/it"
+version: "2009-09-11"
+source: "https://www.lexfind.ch/tolv/107922/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20391"
 format: "pdf"
 ---
@@ -47,25 +47,27 @@ anche gli altri vitigni a condizione che quest’ultimi siano presenti in quanti
 completo ed esteso sull’etichetta principale, e immediatamente seguire la denominazione
 Ticino, Rosso - Bianco - Rosato del Ticino o Ticinese.
 Requisiti vini DOC
+[1]
 Art. 4
-Sentito il parere dell’Interprofessione del vino ticinese (IVT) e dell’Ordine della DOC
-sono ﬁssate le esigenze di cui all’art. 11 cpv. 1 lett. c) dell’Ordinanza sul vino come agli art. 5
-a 11.
+Sentito il parere dell’Interprofessione della vite e del vino ticinese (IVT) e
+dell’Ordine della DOC sono ﬁssate le esigenze di cui all’art. 21 dell’Ordinanza concernente la
+viticoltura e l’importazione di vino.
 Delimitazione delle zone di produzione
 Art. 5
 Sono vini a denominazione di origine controllata solo quelli viniﬁcati nel Cantone
 Ticino ottenuti da uve prodotte sui territori del Cantone Ticino e della Mesolcina.
 Vitigni
-Art. 6[1]
+[2]
+Art. 6
 Sono vini DOC solo quelli prodotti con uve dei seguenti vitigni:
 per le uve rosse:
-l’Ancellotta, la Bondola, il Cabernet Franc,
-il Cabernet Sauvignon, il Carminoir, il
-Diolinoir, il Gamaret, il Garanoir, il Merlot,
-il Pinot Nero e la Syrah;
+la Bondola, il Cabernet Franc, il Cabernet
+Sauvignon, il Carminoir, il Diolinoir, il
+Gamaret, il Garanoir, il Merlot, il Pinot
+Nero e la Syrah;
 per
 le
-uve l o Chardonnay, lo Chasselas, il Doral, il
+uve lo Chardonnay, lo Chasselas, il Doral, il
 bianche:
 Kerner, il Müller Thurgau, il Pinot Bianco, il
 Pinot Grigio, il Sauvignon Bianco, il
@@ -74,43 +76,47 @@ Metodi di coltivazione
 Art. 7
 I procedimenti di coltura devono essere quelli tradizionali della zona e comunque
 atti a conferire alle uve e ai vini le speciﬁche caratteristiche di qualità e tipicità. Sono pertanto
-considerati idonei quelli raccomandati dalle Stazioni federali di ricerche agronomiche e dagli
 
+considerati idonei quelli raccomandati dalle Stazioni federali di ricerche agronomiche e dagli
 organismi incaricati della consulenza viticola.
 Tenori naturali minimi in zucchero
+[3]
 Art. 8
 Le uve destinate alla produzione di vini DOC devono avere i seguenti tenori
 naturali minimi in zucchero:
-uve
-Merlot
-e 17,0% Brix (70° Oe)
-Bondola
+uve Merlot e Bondola 17,0% Brix (69.6° Oe)
 altre uve rosse
-18,0% Brix (74° Oe)
+18,0% Brix (74.1° Oe)
 uve Chasselas
-14,8% Brix (60° Oe)
+15,8% Brix (64.5° Oe)
 altre uve bianche
-16,0% Brix (65° Oe)
+16,0% Brix (65.4° Oe)
 Rese massime per unità di superficie
+[4]
 Art. 9
-La produzione di uve destinate all’elaborazione di mosti per i vini DOC è limitata a:
-1,0 kg/m2 per le uve rosse, più una tolleranza del 5% declassata in IIa,
-1,2 kg/m2 per le uve bianche, più una tolleranza del 5% declassata in IIa.
+La produzione di uve destinate all’elaborazione di mosti per i vini DOC è limitata
+a:
+1,0 kg/mq per le uve rosse,
+1,2 kg/mq per le uve bianche.
 Tecniche di vinificazione
+[5]
 1I procedimenti di viniﬁcazione sono disciplinati dalle disposizioni dell’Ordinanza
-Art. 10[2]
+Art. 10
 del DFI sulle bevande alcoliche e dal Codice delle buone pratiche enologiche svizzere.
 2L’aumento del tenore alcolico nonché il taglio mediante vini di uguale colore e della
 medesima categoria, sono ammessi nei limiti previsti dall’Ordinanza del DFI sulle bevande
 alcoliche.
 3L’uso dei trucioli, delle doghe (staves) e dei bastoncini (sticks) non è ammesso.
-4I vini DOC, oltre ai vitigni citati all’articolo 6, possono contenere ﬁno al 10% dei seguenti
-vitigni complementari a condizione che siano coltivati in Ticino o Mesolcina e che soddisﬁno
-tutti i requisiti richiesti per la produzione di vini DOC:
+4I vini DOC, oltre ai vitigni citati all’art. 6, possono contenere nell’ambito del diritto di taglio,
+ﬁno ad un 10% complessivo dei seguenti vitigni complementari a condizione che siano
+coltivati in Ticino o Mesolcina e che soddisﬁno tutti i requisiti richiesti per la produzione di vini
+DOC:
 per le uve rosse:
-l’Arinarnoa e il Petit Verdot;
-per le uve bianche: lo Johanniter.[3]
-5I vitigni complementari di cui al cpv. 4 non possono essere indicati sull’etichetta.[4]
+l’Ancellotta, l’Arinarnoa e il Petit Verdot;
+[6]
+per le uve bianche: lo Johanniter.
+[7]
+5I vitigni complementari di cui al cpv. 4 non possono essere indicati sull’etichetta.
 Analisi e esame organolettico
 1L’esame organolettico dei vini è eﬀettuato dalla Commissione di degustazione
 Art. 11
@@ -143,12 +149,14 @@ provengono dalle loro immediate vicinanze o dalle relative pendici in caso di co
 e simili.
 4I nomi dei perimetri per i quali esistono nomi identici di altri perimetri devono essere
 completati dal nome del Comune in cui si trovano.
+5
+
 5Le frazioni uﬃciali, i nomi iscritti a RF e quelli dei perimetri di cui al cpv. 1) lett. b) possono
+
 essere usati solo se indicati nei certiﬁcati di produzione e negli attestati di controllo della
 vendemmia.
 6Se il nome o la ragione sociale comprendono, in tutto o in parte, termini riservati ai vini DOC
 che possono creare confusione con essi, è fatto obbligo per l’indicazione degli stessi di
-
 utilizzare caratteri di colore e dimensioni costanti non superiori a 4 mm di altezza per 2 mm di
 larghezza.
 7Per i vini DOC messi in commercio in bottiglie da litro, da 0,2 e 0,5 litri del tipo borgognona
@@ -180,7 +188,8 @@ Specificazione riserva
 1I vini DOC possono portare in etichetta la speciﬁcazione «Riserva» solo se
 Art. 15
 rispettano i criteri ﬁssati nell’allegato dell’Ordinanza sul vino relativo alle Diciture tradizionali
-svizzere.[5]
+[8]
+svizzere.
 2La speciﬁcazione «Riserva» può essere completata con indicazioni geograﬁche di località di
 cui all’articolo 12, la ragione sociale del produttore, o marchi individuali o collettivi, purché
 non abbiano significato laudativo e non siano tali da trarre in inganno il consumatore.
@@ -208,13 +217,13 @@ Registro degli imbottigliatori e commercianti
 Art. 17
 deve ﬁgurare per esteso sull’etichetta principale. Essa può essere sostituita da un codice
 costituito da un numero preceduto dalle lettere RI se l’etichetta reca il nome o la ragione
+
 sociale del commerciante autorizzato dall’Ordine della DOC.
 2L’imbottigliatore è la persona che eﬀettua o fa eﬀettuare per proprio conto l’imbottigliamento
 di un vino DOC che ha vinificato o acquistato.
 3Il commerciante è la persona che non possiede le installazioni per viniﬁcare ed imbottigliare e
 che acquista e rivende unicamente vino DOC confezionato nell’imballaggio deﬁnitivo. Per
 indicare il proprio nome o la ragione sociale sull’etichetta deve richiedere l’autorizzazione
-
 all’Ordine della DOC che rilascerà un attestato da esibire all’imbottigliatore prima
 dell’acquisto.
 4L’Ordine della DOC tiene il registro degli imbottigliatori con i rispettivi numeri di codice e il
@@ -260,8 +269,26 @@ categoria corrispondente in base alla produzione eﬀettiva, senza l’emissione
 certificati di produzione.
 Pubblicato nel BU 2004, 405.
 
-[1] Art. modificato dal R 7.10.2008; in vigore dal 1.9.2008 - BU 2008, 581.
-[2] Art. modificato dal R 26.6.2007; in vigore dal 3.7.2007 - BU 2007, 511.
-[3] Cpv. introdotto dal R 7.10.2008; in vigore dal 1.9.2008 - BU 2008, 581.
-[4] Cpv. introdotto dal R 7.10.2008; in vigore dal 1.9.2008 - BU 2008, 581.
-[5] Cpv. modificato dal R 26.6.2007; in vigore dal 3.7.2007 - BU 2007, 511.
+[1]
+[2]
+
+Art. modificato dal R 26.8.2009; in vigore dal 1.9.2009 - BU 2009, 366.
+
+Art. modiﬁcato dal R 26.8.2009; in vigore dal 1.9.2009 - BU 2009, 366; precedente modiﬁca: BU
+2008, 581.
+[3]
+Art. modificato dal R 8.9.2009; in vigore dall’11.9.2009 - BU 2009, 373.
+
+[4]
+[5]
+[6]
+
+Art. modificato dal R 26.8.2009; in vigore dal 1.9.2009 - BU 2009, 366.
+Art. modificato dal R 26.6.2007; in vigore dal 3.7.2007 - BU 2007, 511.
+
+Cpv. modiﬁcato dal R 26.8.2009; in vigore dal 1.9.2009 - BU 2009, 366; precedente modiﬁca:
+BU 2008, 581.
+[7]
+Cpv. introdotto dal R 7.10.2008; in vigore dal 1.9.2008 - BU 2008, 581.
+[8]
+Cpv. modificato dal R 26.6.2007; in vigore dal 3.7.2007 - BU 2007, 511.
