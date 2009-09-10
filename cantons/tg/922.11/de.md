@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "922.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2002-01-26"
-source: "https://www.lexfind.ch/tolv/90202/de"
+version: "2009-09-11"
+source: "https://www.lexfind.ch/tolv/90205/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18175"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ Entscheiden oder die Erteilung von Bewilligungen nicht einer andern
 Behörde vorbehalten, ist hiezu das Departement befugt.
 § 2
 Die Jagd- und Fischereiverwaltung ist zuständig für
-1. Bewiligungen gemäss Artikel 3 Absatz 1 und Artikel 13 Absatz 1 der
+1. Bewilligungen gemäss Artikel 3 Absatz 1 und Artikel 13 Absatz 1 der
 Verordnung des Bundesrates über die Jagd und den Schutz wildlebender Säugetiere und Vögel 3),
 2. Stellungnahmen zu Projekten kantonaler Amtsstellen, welche die
 Jagd und den Schutz der wildlebenden Säugetiere und Vögel beeinträchtigen können.
@@ -51,7 +51,7 @@ den 1. Januar 1993.
 2) 922.1
 3) SR 922.01
 
-1/2009
+1/2010
 
 1
 
@@ -104,9 +104,7 @@ Sofern andauernde grosse Kälte oder andere tierschützerische Gründe es
 erfordern, kann das Departement die Jagd auf Wasservögel vorübergehend
 einstellen oder vorzeitig schliessen.
 
-1/2009
-
-922.11
+1/2010
 
 Jagd und Schutz wildlebender Säugetiere und Vögel - RRV
 
@@ -115,11 +113,12 @@ In Ergänzung von Artikel 5 des Bundesgesetzes über die Jagd und den
 Schutz wildlebender Säugetiere und Vögel 1) sind folgende Arten geschützt:
 1. 2) Muttertiere von Reh-, Hirsch- und Schwarzwild, die von ihren Jungen begleitet sind,
 2. Gemsen,
-3. Edelmarder,
-4. Rebhühner,
-5. Waldschnepfen,
-6. Kolkraben.
-§ 9 3)
+3. 3) Feldhasen,
+4. 3) Edelmarder,
+5. 3) Rebhühner,
+6. 3) Waldschnepfen,
+7. 3) Kolkraben.
+§ 9 4)
 Jagdbare Tiere, welche aus ihren Gehegen ausgebrochen sind und innerhalb von 10 Tagen nicht eingefangen werden können, dürfen von den
 Jagdberechtigten ohne Entschädigung des früheren Besitzers abgeschossen und verwertet werden.
 § 10
@@ -135,12 +134,7 @@ verzeichneten Reviere gültig. Tageskarten können auch für den Zeitraum
 von Mittag bis Mittag des nächsten Tages ausgestellt werden.
 1
 
-§ 11 3)
-Die Gebühren für Jagdkarten betragen:
-1. für Jagdpächter und Jagdaufseher:
-2. für Jagdgäste:
-mit Wohnsitz im Kanton
-ohne Wohnsitz im Kanton
+922.11
 
 Geschützte Tiere
 
@@ -149,7 +143,30 @@ werdende Tiere
 
 Jagdkarten
 
+1) SR 922.0
+2) Fassung gemäss
+
+RRV vom 21. Januar 2002, vom Bund genehmigt am
+21. Mai 2002.
+3) Fassung gemäss RRV vom 8. September 2009, vom Bund genehmigt am 17. Dezember 2009.
+4) Fassung gemäss RRV vom 21. Januar 2002.
+
+1/2010
+
+3
+
+922.11
+
 Gebühren
+
+Jagd und Schutz wildlebender Säugetiere und Vögel - RRV
+
+§ 11 1)
+Die Gebühren für Jagdkarten betragen:
+1. für Jagdpächter und Jagdaufseher:
+2. für Jagdgäste:
+mit Wohnsitz im Kanton
+ohne Wohnsitz im Kanton
 
 Fr.050.–
 pro Jahr
@@ -166,21 +183,6 @@ pro Tag
 
 20.–
 30.–
-
-1) SR 922.0
-2) Fassung gemäss
-
-RRV vom 21. Januar 2002, vom Bund genehmigt am
-21. Mai 2002.
-3) Fassung gemäss RRV vom 21. Januar 2002.
-
-1/2009
-
-3
-
-922.11
-
-Jagd und Schutz wildlebender Säugetiere und Vögel - RRV
 
 Nachweis der
 Jagdberechtigung
@@ -201,10 +203,6 @@ Fuchs
 
 Flintenmunition
 
-Narkosegewehre
-
-Falknerei
-
 Minimalenergie
 
 bei
@@ -219,7 +217,7 @@ Distanz
 100 m
 
 § 14
-1)1 Schrotläufe mit kleinerem Kaliber als 20 sowie Schrotgrössen über
+2)1 Schrotläufe mit kleinerem Kaliber als 20 sowie Schrotgrössen über
 4 mm sind verboten.
 2
 Die Verwendung von Schrotpatronen für die Jagd auf Schalenwild ist
@@ -231,6 +229,16 @@ Schwarzwild gestattet.
 4
 Am Bodensee, Untersee und Rhein ist die Verwendung von Bleischrot
 für die Jagd auf Wasservögel verboten.
+
+1) Fassung gemäss RRV vom 21. Januar 2002.
+2) Fassung gemäss RRV vom 12. Mai 1998.
+
+4
+
+1/2010
+
+Jagd und Schutz wildlebender Säugetiere und Vögel - RRV
+
 § 15
 Die Verwendung von Narkosegewehren in freier Wildbahn bedarf einer
 Bewilligung der Jagd- und Fischereiverwaltung.
@@ -238,15 +246,6 @@ Bewilligung der Jagd- und Fischereiverwaltung.
 Die Ausübung der Falknerei bedarf einer Bewilligung der Jagd- und
 Fischereiverwaltung. Der Falkner muss im Revier jagdberechtigt oder von
 einem Jagdpächter oder Jagdaufseher begleitet sein.
-
-1) Fassung gemäss RRV vom 12. Mai 1998.
-
-4
-
-1/2009
-
-Jagd und Schutz wildlebender Säugetiere und Vögel - RRV
-
 § 17
 Mit Ausnahme von Hegeabschüssen ist die Schussabgabe aus Motorfahrzeugen auf Rehwild untersagt.
 § 18
@@ -270,16 +269,14 @@ Jahres gestattet.
 Hunde, die als Jagd-, Blinden-, Sanitäts- oder Polizeihunde erkennbar sind
 und bei der Verfolgung von Wild angetroffen werden, dürfen erst nach
 schriftlicher Verwarnung des Halters abgeschossen werden.
-§ 22
-Wildfolgeabkommen sind schriftliche Abmachungen über das Verfolgen
-und Erlegen verletzter Tiere zwischen Jagdgesellschaften benachbarter
-Reviere. Die Jagdgesellschaften haben hiefür das von der Jagd- und
-Fischereiverwaltung zur Verfügung gestellte Muster-Wildfolgeabkommen
-zu benützen.
 
-1/2009
+1/2010
 
 922.11
+
+Narkosegewehre
+
+Falknerei
 
 Motorfahrzeuge
 
@@ -292,13 +289,20 @@ Jagdhunde
 Abschuss
 von Hunden
 
-Wildfolge
-
 5
 
 922.11
 
+Wildfolge
+
 Jagd und Schutz wildlebender Säugetiere und Vögel - RRV
+
+§ 22
+Wildfolgeabkommen sind schriftliche Abmachungen über das Verfolgen
+und Erlegen verletzter Tiere zwischen Jagdgesellschaften benachbarter
+Reviere. Die Jagdgesellschaften haben hiefür das von der Jagd- und
+Fischereiverwaltung zur Verfügung gestellte Muster-Wildfolgeabkommen
+zu benützen.
 
 Wildbret
 
@@ -327,9 +331,6 @@ Haltung,
 Markierung
 von Tieren
 
-Aussetzen von
-jagdbaren Tieren
-
 § 26
 Das Departement sorgt für die Aus- und Weiterbildung der Jäger und der
 Organe der Jagdpolizei. Es kann zu diesem Zwecke mit jagdlichen
@@ -342,19 +343,22 @@ jagdbaren und geschützten Tieren. Die Jagd- und Fischereiverwaltung ist
 anzuhören.
 2
 Die Jagd- und Fischereiverwaltung erteilt Bewilligungen für das Markieren von jagdbaren Tieren.
-§ 28
-Jagdbare Tiere dürfen nur mit Bewilligung des Departements ausgesetzt
-werden.
-
 1) Jetzt Verordnung über das Schlachten und die Fleischkontrolle; SR 817.190.
 
 6
 
-1/2009
+1/2010
 
 Jagd und Schutz wildlebender Säugetiere und Vögel - RRV
 
+§ 28
+Jagdbare Tiere dürfen nur mit Bewilligung des Departements ausgesetzt
+werden.
+
 922.11
+
+Aussetzen von
+jagdbaren Tieren
 
 V. Wildschaden
 § 29
@@ -390,6 +394,6 @@ Inkrafttreten
 
 1) Aufhebung bisherigen Rechtes, ABl. 1992, Seite 1619.
 
-1/2009
+1/2010
 
 7
