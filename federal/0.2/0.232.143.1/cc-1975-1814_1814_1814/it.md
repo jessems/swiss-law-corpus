@@ -4,14 +4,13 @@ sr: "0.232.143.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814"
 title: "Accordo di Strasburgo del 24 marzo 1971 sulla classificazione internazionale dei brevetti"
 lang: "it"
-version: "2006-09-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814/20060919/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-1814_1814_1814-20060919-it-pdf-a.pdf"
+version: "2009-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814/20090915/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-1814_1814_1814-20090915-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.232.143.1
+Traduzione1
 
 Accordo di Strasburgo
 sulla classificazione internazionale
@@ -21,7 +20,7 @@ Approvato dall’Assemblea federale il 3 ottobre 19722
 Istrumento di ratificazione depositato dalla Svizzera il 20 dicembre 1972
 Entrato in vigore per la Svizzera il 7 ottobre 1975
 
-(Stato 14 novembre 2006)
+(Stato 15 settembre 2009)
 
 Le Parti Contraenti,
 Considerando che l’adozione, sul piano mondiale, di un sistema uniforme per la
@@ -87,15 +86,15 @@ Definizione della classificazione
 1) a)
 
 La classificazione consta:
-i) del testo che è stato stabilito in conformità alle disposizioni della
-Convenzione europea sulla classificazione dei brevetti d’invenzione del
+i) del testo che è stato stabilito in conformità alle disposizioni della Convenzione europea sulla classificazione dei brevetti d’invenzione del
 19 dicembre 195412 (denominata in seguito «Convenzione europea») e
 che è entrato in vigore ed è stato pubblicato dal Segretario generale del
 Consiglio d’Europa il 1° settembre 1968;
 ii) delle modificazioni che son entrate in vigore in virtù dell’articolo 2.2)
 della Convenzione europea prima dell’entrata in vigore del presente
 accordo;
-iii) delle modificazioni apportate in seguito in virtù dell’articolo 5 e che entrano in vigore conformemente all’articolo 6.
+iii) delle modificazioni apportate in seguito in virtù dell’articolo 5 e che
+entrano in vigore conformemente all’articolo 6.
 
 b)
 
@@ -127,8 +126,7 @@ Lingue della classificazione
 
 1) La classificazione è redatta nelle lingue inglese e francese, i due testi facendo
 egualmente fede.
-2) L’Ufficio internazionale dell’Organizzazione (denominato in seguito «Ufficio
-internazionale»), previa consultazione dei governi interessati e sulla base di una
+
 12
 13
 
@@ -137,15 +135,15 @@ internazionale»), previa consultazione dei governi interessati e sulla base di 
 [RU 1967 899, 1968 1320. RU 1975 1830]
 RS 0.230
 
-Classificazione internazionale dei brevetti –
+Classificazione internazionale dei brevetti.
 Acc. di Strasburgo
 
 0.232.143.1
 
+2) L’Ufficio internazionale dell’Organizzazione (denominato in seguito «Ufficio
+internazionale»), previa consultazione dei governi interessati e sulla base di una
 traduzione proposta da questi governi o ricorrendo a qualsiasi altro mezzo che non
-abbia incidenze finanziarie sul bilancio dell’Unione particolare o
-sull’Organizzazione, redige dei testi ufficiali nelle lingue tedesca, spagnola, giapponese, portoghese, russa e nelle altre lingue che l’Assemblea, di cui all’articolo 7,
-potrà designare.
+abbia incidenze finanziarie sul bilancio dell’Unione particolare o sull’Organizzazione, redige dei testi ufficiali nelle lingue tedesca, spagnola, giapponese, portoghese, russa e nelle altre lingue che l’Assemblea, di cui all’articolo 7, potrà designare.
 Art. 4
 
 Applicazione della classificazione
@@ -158,8 +156,7 @@ i)
 
 nei brevetti, certificati d’autore d’invenzione, modelli d’utilità e certificati
 d’utilità da esse rilasciati, nonché nelle domande di tali titoli di protezione,
-siano esse pubblicate o soltanto messe a disposizione del pubblico per
-consultazione,
+siano esse pubblicate o soltanto messe a disposizione del pubblico per consultazione,
 
 ii)
 
@@ -174,29 +171,30 @@ i)
 
 ciascun paese può dichiarare che si riserva di non far figurare i simboli dei
 gruppi o sottogruppi della classificazione nelle domande di cui all’alinea 3),
-unicamente messe a disposizione del pubblico per consultazione, né nelle relative comunicazioni;
+unicamente messe a disposizione del pubblico per consultazione, né nelle
+relative comunicazioni;
 
 ii)
 
 ciascun paese che non procede all’esame, immediato o differito, della novità
 delle invenzioni e la cui procedura di rilascio dei brevetti o di altri titoli di
 protezione non prevede una ricerca sullo stato della tecnica, può dichiarare
-che si riserva di non far figurare i simboli dei gruppi e sottogruppi della
-classificazione dei documenti e nelle comunicazioni di cui all’alinea 3). Se
-queste condizioni si verificano soltanto per talune categorie di titoli di protezione o per taluni rami della tecnica, tale paese può far uso della riserva
-soltanto entro questi limiti.
+che si riserva di non far figurare i simboli dei gruppi e sottogruppi della classificazione dei documenti e nelle comunicazioni di cui all’alinea 3). Se queste condizioni si verificano soltanto per talune categorie di titoli di protezione o per taluni rami della tecnica, tale paese può far uso della riserva soltanto
+entro questi limiti.
 
 5) I simboli della classificazione, preceduti dalla menzione «classificazione internazionale dei brevetti» o da un’abbreviazione stabilita dal Comitato di esperti di cui
 all’articolo 5, saranno stampati, in caratteri neri o in altro modo ben visibile, nel
 margine in alto di ogni documento di cui all’alinea 3) i) nel quale devono figurare.
-6) Se un paese dell’Unione particolare affida il rilascio dei brevetti ad un’amministrazione intergovernativa, esso deve prendere tutti i provvedimenti di sua competenza affinché la detta amministrazione applichi la classificazione conformemente al
-presente articolo.
+
 3
 
 0.232.143.1
-Art. 5
 
 Proprietà industriale
+
+6) Se un paese dell’Unione particolare affida il rilascio dei brevetti ad un’amministrazione intergovernativa, esso deve prendere tutti i provvedimenti di sua competenza affinché la detta amministrazione applichi la classificazione conformemente al
+presente articolo.
+Art. 5
 
 Comitato di esperti
 
@@ -246,18 +244,21 @@ esperti in virtù dell’alinea 2) a) e da tutte le altre organizzazioni espress
 invitate dal Comitato di esperti a formulare tali proposte. Le proposte sono comunicate all’Ufficio internazionale, che le sottopone ai membri del Comitato di esperti e
 agli osservatori almeno due mesi prima della sessione del Comitato di esperti nella
 quale esse saranno esaminate.
-6) a)
-b)
 
 4
 
-Ciascun paese membro del Comitato di esperti dispone di un voto.
-Il Comitato di esperti decide con la maggioranza semplice.
-
-Classificazione internazionale dei brevetti –
+Classificazione internazionale dei brevetti.
 Acc. di Strasburgo
 
+6) a)
+
 0.232.143.1
+
+Ciascun paese membro del Comitato di esperti dispone di un voto.
+
+b)
+
+Il Comitato di esperti decide con la maggioranza semplice.
 
 c)
 
@@ -276,8 +277,7 @@ delle altre decisioni
 
 1) Tutte le decisioni del Comitato di esperti relative a modificazioni apportate alla
 classificazione, nonché le raccomandazioni del Comitato di esperti, sono notificate
-dall’Ufficio internazionale alle amministrazioni competenti dei paesi membri
-dell’Unione particolare. Le modificazioni entrano in vigore sei mesi dopo la data
+dall’Ufficio internazionale alle amministrazioni competenti dei paesi membri dell’Unione particolare. Le modificazioni entrano in vigore sei mesi dopo la data
 d’invio delle notificazioni.
 2) L’Ufficio internazionale inserisce nella classificazione le modificazioni entrate in
 vigore. Le modificazioni formano oggetto di avvisi pubblicati nei periodici designati
@@ -308,19 +308,11 @@ Le spese di ciascuna delegazione sono a carico del governo che l’ha designata.
 2) a)
 
 Fatte salve le disposizioni dell’articolo 3, l’Assemblea:
-i) tratta le questioni concernenti il mantenimento e lo sviluppo
-dell’Unione particolare e l’applicazione del presente accordo;
+i) tratta le questioni concernenti il mantenimento e lo sviluppo dell’Unione particolare e l’applicazione del presente accordo;
 ii) impartisce all’Ufficio internazionale le direttive sulla preparazione delle
 conferenze di revisione;
 iii) esamina e approva le relazioni e le attività del Direttore generale relative all’Unione particolare e gli impartisce le necessarie direttive sulle
 questioni che sono di competenza dell’Unione particolare;
-iv) stabilisce il programma, adotta il bilancio biennale14 dell’Unione particolare e ne approva i conti di chiusura;
-v) adotta il regolamento finanziario dell’Unione particolare;
-
-14
-
-Nuovo testo giusta gli emendamenti del 2 ott. 1979, in vigore per la Svizzera dal
-25 feb. 1982 (RU 1983 1093).
 
 5
 
@@ -328,9 +320,11 @@ Nuovo testo giusta gli emendamenti del 2 ott. 1979, in vigore per la Svizzera da
 
 Proprietà industriale
 
-vi) decide che vengano redatti testi ufficiali della classificazione internazionale in lingue diverse dall’inglese e dal francese e da quelle indicate
-nell’articolo 3.2);
-vii) istituisce i comitati di esperti e i gruppi di lavoro che ritiene utili per realizzare gli scopi dell’Unione particolare;
+iv) stabilisce il programma, adotta il bilancio biennale14 dell’Unione particolare e ne approva i conti di chiusura;
+v) adotta il regolamento finanziario dell’Unione particolare;
+vi) decide che vengano redatti testi ufficiali della classificazione internazionale in lingue diverse dall’inglese e dal francese e da quelle indicate nell’articolo 3.2);
+vii) istituisce i comitati di esperti e i gruppi di lavoro che ritiene utili per
+realizzare gli scopi dell’Unione particolare;
 viii) decide, fatte salve le disposizioni dell’alinea 1) c), quali sono i paesi
 non membri dell’Unione particolare, le organizzazioni intergovernative
 e le organizzazioni internazionali non governative che possono essere
@@ -342,6 +336,10 @@ x) svolge qualsiasi altro compito che il presente accordo comporta.
 b)
 
 3) a)
+
+14
+
+6
 
 L’Assemblea delibera su questioni che interessano anche altre Unioni
 amministrate dall’Organizzazione, dopo aver sentito il parere del Comitato
@@ -358,8 +356,10 @@ L’Assemblea può deliberare ancorché il quorum non sia raggiunto; tuttavia,
 le deliberazioni dell’Assemblea, eccettuate quelle concernenti la procedura,
 divengono esecutive solo quando siano soddisfatte le condizioni seguenti.
 L’Ufficio internazionale comunica dette deliberazioni ai paesi membri
-dell’Assemblea che non erano rappresentati, invitandoli a esprimere per iscritto, entro tre mesi dalla data della comunicazione, il loro voto o la loro
-astensione. Se, allo scadere del termine, il numero dei paesi che hanno espresso il loro voto o la loro astensione risulta almeno uguale al numero dei
+dell’Assemblea che non erano rappresentati, invitandoli a esprimere per
+iscritto, entro tre mesi dalla data della comunicazione, il loro voto o la loro
+astensione. Se, allo scadere del termine, il numero dei paesi che hanno
+espresso il loro voto o la loro astensione risulta almeno uguale al numero dei
 paesi mancanti per il conseguimento del quorum durante la sessione, le dette
 deliberazioni divengono esecutive purché nel contempo sia stata raggiunta la
 maggioranza necessaria.
@@ -378,23 +378,19 @@ f)
 Un delegato può rappresentare un solo paese e votare soltanto a nome di
 esso.
 
+Nuovo testo giusta gli emendamenti del 2 ott. 1979, in vigore per la Svizzera dal
+25 feb. 1982 (RU 1983 1093).
+
+Classificazione internazionale dei brevetti.
+Acc. di Strasburgo
+
+0.232.143.1
+
 4) a)
 
 L’Assemblea si riunisce una volta ogni due anni15 in sessione ordinaria, su
 convocazione del Direttore generale e, salvo casi eccezionali, durante il
 medesimo periodo e nel medesimo luogo in cui si svolge l’Assemblea generale dell’Organizzazione.
-
-15
-
-6
-
-Nuovo testo giusta gli emendamenti del 2 ott. 1979, in vigore per la Svizzera dal
-25 feb. 1982 (RU 1983 1093).
-
-Classificazione internazionale dei brevetti –
-Acc. di Strasburgo
-
-0.232.143.1
 
 b)
 
@@ -448,31 +444,31 @@ di voto, alle deliberazioni di dette conferenze.
 4) L’Ufficio internazionale svolge gli altri compiti che gli sono attribuiti.
 Art. 9
 1) a)
+b)
+
+15
 
 Finanze
 L’Unione particolare ha un bilancio preventivo.
+Il bilancio preventivo dell’Unione particolare comprende gli introiti e le spese proprie dell’Unione particolare, il suo contributo al bilancio delle spese
+comuni alle Unioni e, occorrendo, la somma messa a disposizione nel bilancio della Conferenza dell’Organizzazione.
 
-b)
+Nuovo testo giusta gli emendamenti del 2 ott. 1979, in vigore per la Svizzera dal
+25 feb. 1982 (RU 1983 1093).
 
-Il bilancio preventivo dell’Unione particolare comprende gli introiti e le
-spese proprie dell’Unione particolare, il suo contributo al bilancio delle
-spese comuni alle Unioni e, occorrendo, la somma messa a disposizione nel
-bilancio della Conferenza dell’Organizzazione.
-
-c)
-
-Sono comuni alle Unioni le spese che non vengono attribuite esclusivamente
-all’Unione particolare bensì a un’altra o ad altre Unioni amministrate
-dall’Organizzazione. Il contributo dell’Unione particolare a tali spese comuni è proporzionale all’interesse che le medesime presentano per essa.
-
-2) Il bilancio dell’Unione particolare è stabilito tenendo conto delle esigenze di
-coordinamento con i bilanci delle altre Unioni amministrate dall’Organizzazione.
 7
 
 0.232.143.1
+c)
 
 Proprietà industriale
 
+Sono comuni alle Unioni le spese che non vengono attribuite esclusivamente
+all’Unione particolare bensì a un’altra o ad altre Unioni amministrate dall’Organizzazione. Il contributo dell’Unione particolare a tali spese comuni è
+proporzionale all’interesse che le medesime presentano per essa.
+
+2) Il bilancio dell’Unione particolare è stabilito tenendo conto delle esigenze di
+coordinamento con i bilanci delle altre Unioni amministrate dall’Organizzazione.
 3) Il bilancio dell’Unione particolare è finanziato dalle seguenti entrate:
 i)
 
@@ -491,16 +487,13 @@ i canoni d’affitto, gli interessi e altri diversi proventi.
 
 4) a)
 
-Per determinare la quota contributiva secondo l’alinea 3) i), i paesi
-dell’Unione particolare sono assegnati alla classe cui appartengono secondo
-l’Unione di Parigi per la protezione della proprietà industriale e pagano
-contributi annui in rapporto al numero di unità stabilito per tale classe in
+Per determinare la quota contributiva secondo l’alinea 3) i), i paesi dell’Unione particolare sono assegnati alla classe cui appartengono secondo
+l’Unione di Parigi per la protezione della proprietà industriale e pagano contributi annui in rapporto al numero di unità stabilito per tale classe in
 quell’Unione.
 
 b)
 
-Il rapporto tra l’ammontare del contributo annuo di ciascuno dei paesi
-dell’Unione particolare e il totale dei contributi annui al bilancio dell’Unione
+Il rapporto tra l’ammontare del contributo annuo di ciascuno dei paesi dell’Unione particolare e il totale dei contributi annui al bilancio dell’Unione
 particolare pagati da questi paesi è uguale al rapporto tra il numero di unità
 della classe in cui il paese è posto e il numero totale di unità dell’insieme dei
 paesi.
@@ -527,9 +520,16 @@ regolamento finanziario.
 rapporto all’Assemblea.
 6) a)
 
+8
+
 L’Unione particolare possiede un fondo di cassa costituito mediante un
 versamento unico effettuato da ciascun paese dell’Unione particolare. Se il
 fondo diviene insufficiente, l’Assemblea ne decide l’aumento.
+
+Classificazione internazionale dei brevetti.
+Acc. di Strasburgo
+
+0.232.143.1
 
 b)
 
@@ -542,18 +542,10 @@ c)
 La proporzione e le modalità di versamento sono stabilite dall’Assemblea, su
 proposta del Direttore generale e dopo aver consultato il Comitato di coordinamento dell’Organizzazione.
 
-8
-
-Classificazione internazionale dei brevetti –
-Acc. di Strasburgo
-
-0.232.143.1
-
 7) a)
 
-L’accordo di sede concluso con il paese sul cui territorio ha sede l’Organizzazione deve prevedere che, ove il fondo di cassa si riveli insufficiente,
-questo paese conceda delle anticipazioni. L’ammontare delle anticipazioni e
-le condizioni di concessione saranno oggetto, di volta in volta, di un accordo
+L’accordo di sede concluso con il paese sul cui territorio ha sede l’Organizzazione deve prevedere che, ove il fondo di cassa si riveli insufficiente, questo paese conceda delle anticipazioni. L’ammontare delle anticipazioni e le
+condizioni di concessione saranno oggetto, di volta in volta, di un accordo
 particolare tra questo paese e l’Organizzazione.
 
 b)
@@ -593,6 +585,12 @@ d’accettazione, effettuate in conformità alle rispettive regole costituzional
 da parte dei tre quarti dei paesi che erano membri dell’Unione particolare nel
 momento in cui la modificazione è stata adottata.
 
+9
+
+0.232.143.1
+
+Proprietà industriale
+
 b)
 
 Ogni modificazione dei detti articoli in tal modo accettata vincola tutti i
@@ -602,14 +600,11 @@ che hanno notificato di accettarla.
 
 c)
 
-Ogni modificazione accettata conformemente al comma a) vincola tutti i paesi che divengono membri dell’Unione particolare dopo la data alla quale la
-modificazione è entrata in vigore conformemente al comma a).
-9
+Ogni modificazione accettata conformemente al comma a) vincola tutti i
+paesi che divengono membri dell’Unione particolare dopo la data alla quale
+la modificazione è entrata in vigore conformemente al comma a).
 
-0.232.143.1
 Art. 12
-
-Proprietà industriale
 
 Modalità secondo le quali i paesi possono divenire parti dell’accordo
 
@@ -624,8 +619,7 @@ ii)
 con il deposito di uno strumento di adesione.
 
 2) Gli strumenti di ratifica o di adesione vanno depositati presso il Direttore generale.
-3) Sono applicabili al presente accordo le disposizioni dell’articolo 24 della
-Convenzione di Parigi per la protezione della proprietà industriale.
+3) Sono applicabili al presente accordo le disposizioni dell’articolo 24 della Convenzione di Parigi per la protezione della proprietà industriale.
 4) L’alinea 3) non potrà in nessun caso essere interpretato come se implicasse il
 riconoscimento o l’accettazione tacita da parte di un qualunque paese dell’Unione
 particolare della situazione di fatto di qualsiasi territorio al quale il presente accordo
@@ -638,12 +632,12 @@ Entrata in vigore dell’accordo
 
 Il presente accordo entra in vigore un anno dopo il deposito degli strumenti
 di ratifica o di adesione
-i) dei due terzi dei paesi che, il giorno in cui il presente accordo viene aperto alla firma, fanno parte della Convenzione europea, e
+i) dei due terzi dei paesi che, il giorno in cui il presente accordo viene
+aperto alla firma, fanno parte della Convenzione europea, e
 ii) di tre paesi facenti parte della Convenzione di Parigi per la protezione
 industriale ma non della Convenzione europea, uno di essi almeno
-dovendo essere un paese in cui, secondo le più recenti statistiche
-annuali pubblicate dall’Ufficio internazionale al momento del deposito
-del suo strumento di ratifica o di adesione, sono state depositate più di
+dovendo essere un paese in cui, secondo le più recenti statistiche annuali pubblicate dall’Ufficio internazionale al momento del deposito del
+suo strumento di ratifica o di adesione, sono state depositate più di
 40 000 domande di brevetto o di certificato d’autore d’invenzione.
 
 b)
@@ -655,7 +649,14 @@ sia stata indicata nello strumento di ratifica o di adesione. In quest’ultimo
 caso, il presente accordo entra in vigore, nei riguardi di detto paese, alla data
 così indicata.
 
+10
+
+Classificazione internazionale dei brevetti.
+Acc. di Strasburgo
+
 c)
+
+0.232.143.1
 
 I paesi facenti parte della Convenzione europea che ratificano il presente
 accordo o vi aderiscono sono tenuti a denunciare questa Convenzione al più
@@ -664,15 +665,7 @@ vigore nei loro riguardi.
 
 2) La ratifica o l’adesione implica, di pieno diritto, l’accettazione di tutte le clausole
 e l’ammissione a tutti i benefici riconosciuti nel presente accordo.
-
-10
-
-Classificazione internazionale dei brevetti –
-Acc. di Strasburgo
-
 Art. 14
-
-0.232.143.1
 
 Durata dell’accordo
 
@@ -713,8 +706,7 @@ e nelle altre lingue che l’Assemblea potrà indicare.
 
 Il Direttore generale certifica e trasmette due copie del testo firmato del
 presente accordo ai governi dei paesi che l’hanno sottoscritto e al governo di
-qualsiasi altro paese che ne faccia domanda. Inoltre, egli ne certifica e ne
-trasmette una copia al Segretario generale del Consiglio d’Europa.
+qualsiasi altro paese che ne faccia domanda. Inoltre, egli ne certifica e ne trasmette una copia al Segretario generale del Consiglio d’Europa.
 
 b)
 
@@ -727,6 +719,11 @@ c)
 Il Direttore generale invia, a richiesta, al governo di qualsiasi paese che ha
 firmato il presente accordo o vi aderisce un esemplare, certificato conforme,
 della classificazione internazionale nelle lingue inglese o francese.
+11
+
+0.232.143.1
+
+Proprietà industriale
 
 4) Il Direttore generale fa registrare il presente accordo presso la Segreteria dell’Organizzazione delle Nazioni Unite.
 5) Il Direttore generale notifica ai governi di tutti i paesi facenti parte della Convenzione di Parigi per la protezione della proprietà industriale e al Segretario generale
@@ -734,12 +731,8 @@ del Consiglio d’Europa:
 i)
 
 le firme;
-11
 
-0.232.143.1
 ii)
-
-Proprietà industriale
 
 il deposito di strumenti di ratifica o di adesione;
 
@@ -775,10 +768,10 @@ Fatto a Strasburgo il 24 marzo 1971.
 
 0.232.143.1
 
-Classificazione internazionale dei brevetti –
+Classificazione internazionale dei brevetti.
 Acc. di Strasburgo
 
-Campo d'applicazione il 19 settembre 200616
+Campo di applicazione il 15 settembre 200916
 Stati partecipanti
 
 Ratifica
@@ -787,15 +780,18 @@ Dichiarazione di
 successione (S)
 
 Albania
+Argentina
 Armenia
 Australia*
 Austria
 Azerbaigian
 Belarus
 Belgio*
+Bosnia e Erzegovina
 Brasile
 Bulgaria
 Canada
+Ceca, Repubblica
 Cina*
 Corea (Nord)
 Corea (Sud)
@@ -806,7 +802,7 @@ Egitto
 Estonia
 Finlandia*
 Francia*
-Germania*
+Germania
 Giappone
 Grecia
 Guinea*
@@ -821,20 +817,20 @@ Malawi
 Messico
 Moldova
 Monaco*
-Mongolia
-Norvegia*
-Paesi Bassi*
 
 24 luglio
+13 settembre
 6 dicembre
 7 novembre
 3 luglio
 14 luglio
 12 marzo
 30 giugno
+27 ottobre
 3 ottobre
 27 novembre
 11 gennaio
+18 dicembre
 17 giugno
 21 novembre
 8 ottobre
@@ -860,24 +856,24 @@ Paesi Bassi*
 26 ottobre
 1° settembre
 10 giugno
-16 marzo
-30 gennaio
-13 settembre
 
 16
 
 Entrata in vigore
 
 2006 A
+2007 A
 2004 A
 1974 A
 1974
 2003 A
 1998 A
 1975
+2008 A
 1974
 2000 A
 1995 A
+1992 S
 1996 A
 2001 A
 1998 A
@@ -903,20 +899,20 @@ Entrata in vigore
 2000 A
 1997 A
 1975
-2001 A
-1973
-1974
 
 24 luglio
+13 settembre
 6 dicembre
 12 novembre
 7 ottobre
-14 ottobre
+14 luglio
 12 marzo
 4 luglio
+27 ottobre
 7 ottobre
 27 novembre
 11 gennaio
+1° gennaio
 19 giugno
 21 novembre
 8 ottobre
@@ -942,20 +938,20 @@ Entrata in vigore
 26 ottobre
 1° settembre
 13 giugno
-16 marzo
-7 ottobre
-7 ottobre
 
 2007
+2008
 2005
 1975
 1975
-2003
+2004
 1999
 1976
+2009
 1975
 2001
 1996
+1993
 1997
 2002
 1999
@@ -981,12 +977,9 @@ Entrata in vigore
 2001
 1998
 1976
-2002
-1975
-1975
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 13
 
@@ -1001,16 +994,17 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
+Mongolia
+Norvegia*
+Paesi Bassi
 Antille olandesi
 Aruba
 Polonia
 Portogallo
 Regno Unito*
-Repubblica Ceca
 Romania
 Russiaa
+Serbia
 Slovacchia
 Slovenia
 Spagna*
@@ -1022,19 +1016,26 @@ Tagikistan
 Trinidad e Tobago
 Turchia
 Turkmenistan
+Ucraina
 Uruguay
 Uzbekistan
 
+16 marzo
+30 gennaio
+13 settembre
 13 settembre
 
+2001 A
+1973
+1974
 1974
 
 4 dicembre
 28 aprile
 26 maggio
-18 dicembre
 31 marzo
 30 settembre
+15 luglio
 30 dicembre
 10 maggio
 26 novembre
@@ -1046,15 +1047,16 @@ Uzbekistan
 20 dicembre
 1° ottobre
 7 marzo
+7 aprile
 19 ottobre
 12 ottobre
 
 1996 A
 1978 A
 1972
-1992 S
 1998 A
 1975 A
+2009
 1992 S
 2001 A
 1974
@@ -1066,17 +1068,29 @@ Uzbekistan
 1995 A
 1995 A
 2006 A
+2009 A
 1999 A
 2001 A
 
+*
+
+a
+
+14
+
+Entrata in vigore
+
+16 marzo
 7 ottobre
-1er janvier
+7 ottobre
+7 ottobre
+1° gennaio
 4 dicembre
 1° maggio
 7 ottobre
-1° gennaio
 31 marzo
 3 ottobre
+15 luglio
 1° gennaio
 10 maggio
 29 novembre
@@ -1088,17 +1102,21 @@ Uzbekistan
 20 dicembre
 1° ottobre
 7 marzo
+7 aprile
 19 ottobre
 12 ottobre
 
+2002
+1975
+1975
 1975
 1986
 1997
 1979
 1975
-1993
 1999
 1976
+2010
 1993
 2002
 1975
@@ -1110,15 +1128,14 @@ Uzbekistan
 1996
 1996
 2007
+2010
 2000
 2002
 
-* Riserve e dichiarazioni, vedi qui appresso.
+Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si
-possono consultare sul sito internet della Organizzazione mondiale della proprietà
+possono consultare sul sito Internet della Organizzazione mondiale della proprietà
 intellettuale: www.ompi.org/treaties/index-fr.html od ottenere alla Direzione del diritto
 internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-a 30.09.1975: adesione dell'Unione Sovietica, proseguita dalla Federazione Russa, a partire
+30.09.1975: adesione dell’Unione Sovietica, proseguita dalla Federazione Russa, a partire
 dal 25 dic. 1991.
-
-14
