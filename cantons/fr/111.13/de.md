@@ -1,29 +1,29 @@
 ---
 jurisdiction: "FR"
 number: "111.13"
-title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2007"
+title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2009"
 lang: "de"
-version: "2008-09-16"
-source: "https://www.lexfind.ch/tolv/21514/de"
+version: "2009-09-15"
+source: "https://www.lexfind.ch/tolv/21516/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4911"
 format: "pdf"
 ---
 
 111.13
 Verordnung
-vom 16. September 2008
+vom 15. September 2009
 
-über den Bestand der zivilrechtlichen Bevölkerung und der
-Wohnbevölkerung der Gemeinden im Kanton Freiburg am
-31. Dezember 2007
+über den Bestand der «zivilrechtlichen» Bevölkerung und
+der Wohnbevölkerung der Gemeinden im Kanton Freiburg
+am 31. Dezember 2008
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf den Staatsratsbeschluss vom 9. September 1980 betreffend die
 Eidgenössische Volkszählung 1980 und die diesbezüglichen statistischen
 Erhebungen;
 in Erwägung:
-Der Bestand der sogenannten zivilrechtlichen Bevölkerung und der
-Wohnbevölkerung der Gemeinden am 31. Dezember 2007 ist vom Amt für
+Der Bestand der sogenannten «zivilrechtlichen» Bevölkerung und der
+Wohnbevölkerung der Gemeinden am 31. Dezember 2008 ist vom Amt für
 Statistik berechnet worden. Dabei ist es vom Bestand der ständigen
 Wohnbevölkerung ausgegangen, der vom Bundesamt für Statistik ermittelt
 wird.
@@ -31,9 +31,9 @@ Auf Antrag der Volkswirtschaftsdirektion,
 
 beschliesst:
 Art. 1
-Der Bestand der sogenannten zivilrechtlichen Bevölkerung und der
+Der Bestand der sogenannten «zivilrechtlichen» Bevölkerung und der
 Wohnbevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember
-2007 wird in der Anlage dieser Verordnung veröffentlicht.
+2008 wird in der Anlage dieser Verordnung veröffentlicht.
 Art. 2
 Diese Verordnung tritt sofort in Kraft.
 
@@ -41,10 +41,10 @@ Diese Verordnung tritt sofort in Kraft.
 
 111.13
 
-Bestand der Bevölkerung am 31. Dezember 2007 – V
+Bestand der Bevölkerung am 31. Dezember 2008 – V
 
-Bestand der Bevölkerung am 31. Dezember 2007
-Zivilrechtliche
+Bestand der Bevölkerung am 31. Dezember 2008
+«Zivilrechtliche»
 Bevölkerung
 
 Wohnbevölkerung
@@ -55,17 +55,17 @@ Autigny
 Avry
 Belfaux
 
-719
+749
 69
-675
-1 642
-2 350
+683
+1 676
+2 421
 
-718
+748
 77
-673
-1 616
-2 356
+681
+1 650
+2 427
 
 La Brillaz
 Chénens
@@ -73,17 +73,17 @@ Chésopelloz
 Corminbœuf
 Corpataux-Magnedens
 
-1 636
-618
+1 672
+643
 120
-2 114
-1 022
+2 143
+1 107
 
-1 645
-621
+1 681
+646
 123
-2 101
-1 002
+2 130
+1 087
 
 Corserey
 Cottens
@@ -91,17 +91,17 @@ Ependes
 Farvagny
 Ferpicloz
 
-303
-1 150
-1 048
-1 991
-227
+321
+1 208
+1 057
+2 026
+237
 
-299
-1 168
-1 033
-1 969
-222
+317
+1 226
+1 042
+2 004
+232
 
 Freiburg
 Givisiez
@@ -109,17 +109,17 @@ Le Glèbe
 Granges-Paccot
 Grolley
 
-33 836
-2 758
-1 048
-2 322
-1 576
+34 084
+2 945
+1 095
+2 377
+1 609
 
-37 392
-3 101
-1 056
-2 386
-1 576
+37 640
+3 288
+1 103
+2 441
+1 609
 
 Hauterive (FR)
 Marly
@@ -127,32 +127,17 @@ Matran
 Le Mouret
 Neyruz
 
-2 018
-7 383
-1 486
-2 846
-1 996
+2 125
+7 419
+1 464
+2 882
+2 078
 
-2 024
-7 587
-1 466
-2 858
-1 954
-
-Noréaz
-Pierrafortscha
-Ponthaux
-Prez-vers-Noréaz
-
-524
-151
-565
-838
-
-526
-148
-553
-828
+2 131
+7 623
+1 444
+2 894
+2 036
 
 Gemeinden
 SAANEBEZIRK
@@ -160,48 +145,60 @@ SAANEBEZIRK
 
 2
 
-Bestand der Bevölkerung am 31. Dezember 2007 – V
+Bestand der Bevölkerung am 31. Dezember 2008 – V
 
 111.13
 
-Zivilrechtliche
+«Zivilrechtliche»
 Bevölkerung
 
 Wohnbevölkerung
 
+Noréaz
+Pierrafortscha
+Ponthaux
+Prez-vers-Noréaz
 Rossens
 
-1 211
+521
+152
+614
+851
+1 207
 
-1 167
+523
+149
+602
+841
+1 163
 
 Senèdes
 La Sonnaz
 Treyvaux
-Villarsel-sur-Marly
 Villars-sur-Glâne
+Villarsel-sur-Marly
 
-117
-959
-1 391
-79
-10 407
+119
+971
+1 410
+10 733
+89
 
-118
-952
-1 367
-88
-10 635
+120
+964
+1 386
+10 961
+98
 
 Vuisternens-en-Ogoz
 
-782
+800
 
-780
+798
 
-89 977
+91 677
 
-94 185
+95 885
 
 Alterswil
 Bösingen
@@ -209,17 +206,17 @@ Brünisried
 Düdingen
 Giffers
 
-1 890
-3 254
-588
-7 171
-1 375
+1 921
+3 268
+595
+7 174
+1 389
 
-1 892
-3 252
-589
-7 166
-1 447
+1 923
+3 266
+596
+7 169
+1 461
 
 Heitenried
 Oberschrot
@@ -227,16 +224,16 @@ Plaffeien
 Plasselb
 Rechthalten
 
-1 223
-1 035
-1 925
-1 001
+1 271
+1 069
+1 918
+995
 1 079
 
-1 218
-1 042
-1 931
-993
+1 266
+1 076
+1 924
+987
 1 075
 
 St. Antoni
@@ -245,38 +242,17 @@ St. Ursen
 Schmitten
 Tafers
 
-1 935
-924
-1 239
-3 566
-2 659
+1 934
+914
+1 259
+3 629
+2 691
 
-1 912
-920
-1 216
-3 548
-2 787
-
-Tentlingen
-Ueberstorf
-Wünnewil-Flamatt
-Zumholz
-
-1 199
-2 323
-5 104
-427
-
-1 200
-2 302
-5 050
-419
-
-TOTAL
-
-39 917
-
-39 959
+1 911
+910
+1 236
+3 611
+2 819
 
 Gemeinden
 
@@ -286,14 +262,35 @@ SENSEBEZIRK
 
 3
 
-Bestand der Bevölkerung am 31. Dezember 2007 – V
+Bestand der Bevölkerung am 31. Dezember 2008 – V
 
 111.13
 
-Zivilrechtliche
+«Zivilrechtliche»
 Bevölkerung
 
 Wohnbevölkerung
+
+Tentlingen
+Ueberstorf
+Wünnewil-Flamatt
+Zumholz
+
+1 224
+2 353
+5 213
+433
+
+1 225
+2 332
+5 159
+425
+
+TOTAL
+
+40 329
+
+40 371
 
 Bas-Intyamon
 Botterens
@@ -301,17 +298,17 @@ Broc
 Bulle
 Cerniat
 
-1 057
-472
-2 206
-16 850
-340
-
-1 071
+1 085
 466
-2 231
-17 099
-322
+2 204
+17 494
+326
+
+1 099
+460
+2 229
+17 743
+308
 
 Charmey
 Châtel-sur-Montsalvens
@@ -319,17 +316,17 @@ Corbières
 Crésuz
 Echarlens
 
-1 719
-217
-382
-284
-656
+1 772
+234
+389
+274
+662
 
-1 730
-224
-377
-282
-647
+1 783
+241
+384
+272
+653
 
 Grandvillard
 Gruyères
@@ -337,17 +334,17 @@ Hauteville
 Haut-Intyamon
 Jaun
 
-678
-1 687
+684
+1 753
 547
 1 435
-719
+706
 
-668
-1 698
+674
+1 764
 541
 1 422
-690
+677
 
 Marsens
 Morlon
@@ -355,17 +352,17 @@ Le Pâquier
 Pont-en-Ogoz
 Pont-la-Ville
 
-1 536
-618
-1 060
-1 562
-555
+1 544
+605
+1 069
+1 568
+564
 
-1 617
-614
-1 044
-1 554
-555
+1 625
+601
+1 053
+1 560
+564
 
 Riaz
 La Roche
@@ -373,32 +370,17 @@ Sâles
 Sorens
 Vaulruz
 
-1 995
-1 377
-1 328
-911
-940
+2 014
+1 395
+1 343
+931
+946
 
-1 971
-1 409
-1 325
-926
-940
-
-Villarvolard
-Vuadens
-
-271
-1 865
-
-270
-1 882
-
-TOTAL
-
-43 267
-
-43 575
+1 990
+1 427
+1 340
+946
+946
 
 Gemeinden
 
@@ -407,14 +389,31 @@ GREYERZBEZIRK
 
 4
 
-Bestand der Bevölkerung am 31. Dezember 2007 – V
+Bestand der Bevölkerung am 31. Dezember 2008 – V
 
 111.13
 
-Zivilrechtliche
+Gemeinden
+
+«Zivilrechtliche»
 Bevölkerung
 
 Wohnbevölkerung
+
+Villarvolard
+Vuadens
+
+261
+1 946
+
+260
+1 963
+
+TOTAL
+
+44 217
+
+44 525
 
 Barberêche
 Bas-Vully
@@ -422,17 +421,17 @@ Büchslen
 Courgevaux
 Courlevon
 
-526
-1 833
-162
-1 151
-283
+531
+1 874
+172
+1 238
+285
 
-537
-1 903
-164
-1 134
-278
+542
+1 944
+174
+1 221
+280
 
 Courtepin
 Cressier
@@ -440,17 +439,17 @@ Fräschels
 Galmiz
 Gempenach
 
-2 974
-800
-486
-613
-310
-
 2 998
-807
+832
+486
+622
+305
+
+3 022
+839
 477
-610
-309
+619
+304
 
 Greng
 Gurmels
@@ -458,17 +457,17 @@ Haut-Vully
 Jeuss
 Kerzers
 
-160
-3 762
-1 294
-417
-4 416
+168
+3 777
+1 298
+418
+4 490
 
-150
-3 737
-1 277
-436
-4 432
+158
+3 752
+1 281
+437
+4 506
 
 Kleinbösingen
 Lurtigen
@@ -476,16 +475,16 @@ Meyriez
 Misery-Courtion
 Muntelier
 
-570
-187
-607
-1 331
+580
+186
+592
+1 385
 920
 
-566
-187
-598
-1 345
+576
+186
+583
+1 399
 899
 
 Murten
@@ -494,17 +493,33 @@ Salvenach
 Ulmiz
 Villarepos
 
-5 903
-937
-488
-405
-528
+6 024
+956
+501
+398
+512
 
-5 857
-937
-487
-414
-521
+5 978
+956
+500
+407
+505
+
+SEEBEZIRK
+26 Gemeinden
+
+5
+
+Bestand der Bevölkerung am 31. Dezember 2008 – V
+
+111.13
+
+Gemeinden
+
+«Zivilrechtliche»
+Bevölkerung
+
+Wohnbevölkerung
 
 Wallenried
 
@@ -514,46 +529,27 @@ Wallenried
 
 TOTAL
 
-31 497
+31 982
 
-31 496
+31 981
 
-Gemeinden
-
-SEEBEZIRK
-26 Gemeinden
-
-5
-
-Bestand der Bevölkerung am 31. Dezember 2007 – V
-
-Gemeinden
-
-Zivilrechtliche
-Bevölkerung
-
-111.13
-Wohnbevölkerung
-
-GLANEBEZIRK
-20 Gemeinden
 Auboranges
 Billens-Hennens
 Chapelle
 Le Châtelard
 Châtonnaye
 
-253
-608
-247
-341
-643
-
-251
+264
 644
+247
+339
+658
+
+262
+680
 246
-335
-634
+333
+649
 
 Ecublens
 La Folliaz
@@ -561,17 +557,17 @@ Grangettes
 Massonnens
 Mézières
 
-268
-908
-151
-422
-959
+277
+881
+162
+427
+989
 
-275
-897
-149
-419
-944
+284
+870
+160
+424
+974
 
 Montet
 Romont
@@ -579,17 +575,17 @@ Rue
 Siviriez
 Torny
 
-342
-4 169
-1 188
-1 957
-746
+362
+4 272
+1 211
+1 994
+772
 
-342
-4 246
-1 179
-1 971
-739
+362
+4 349
+1 202
+2 008
+765
 
 Ursy
 Villaz-Saint-Pierre
@@ -597,66 +593,73 @@ Villorsonnens
 Vuarmarens
 Vuisternens-devant-Romont
 
-1 643
-942
-1 198
-595
-1 835
-
-1 624
-991
-1 195
+1 722
+943
+1 222
 594
-1 833
+1 900
+
+1 703
+992
+1 219
+593
+1 898
 
 TOTAL
 
-19 415
+19 880
 
-19 508
+19 973
 
-332
-608
-327
-351
-963
+GLANEBEZIRK
+20 Gemeinden
 
-331
-604
-332
-352
-960
+6
 
-BROYEBEZIRK
-31 Gemeinden
+Bestand der Bevölkerung am 31. Dezember 2008 – V
+
+111.13
+
+«Zivilrechtliche»
+Bevölkerung
+
+Wohnbevölkerung
+
 Bussy
 Châbles
 Châtillon
 Cheiry
 Cheyres
 
-6
+353
+620
+328
+344
+1 006
 
-Bestand der Bevölkerung am 31. Dezember 2007 – V
+352
+616
+333
+345
+1 003
 
-111.13
+Cugy
+Delley-Portalban
+Domdidier
+Dompierre
+Estavayer-le-Lac
 
-Zivilrechtliche
-Bevölkerung
+1 370
+848
+2 504
+707
+4 846
 
-Wohnbevölkerung
-
-1 304
-816
-2 358
-678
-4 717
-
-1 279
-805
-2 360
-672
-4 913
+1 345
+837
+2 506
+701
+5 042
 
 Fétigny
 Font
@@ -664,17 +667,17 @@ Gletterens
 Léchelles
 Lully
 
-786
-335
-745
-594
-824
+802
+343
+728
+601
+853
 
-770
-323
-745
-593
-819
+786
+331
+728
+600
+848
 
 Ménières
 Montagny
@@ -682,17 +685,17 @@ Les Montets
 Morens
 Murist
 
-301
-1 965
-1 195
-150
-510
-
-308
-1 936
-1 257
+320
+2 020
+1 211
 154
-508
+533
+
+327
+1 991
+1 273
+158
+531
 
 Nuvilly
 Prévondavaux
@@ -700,17 +703,33 @@ Rueyres-les-Prés
 Russy
 Saint-Aubin
 
-336
-60
-303
-219
-1 340
-
 333
 65
+312
+211
+1 372
+
+330
+70
+306
+206
+1 357
+
+245
+296
+326
+986
+305
+
+237
 297
-214
-1 325
+327
+978
+297
+
+Gemeinden
+BROYEBEZIRK
+31 Gemeinden
 
 Sévaz
 Surpierre
@@ -718,92 +737,71 @@ Vallon
 Vernay
 Villeneuve
 
-229
-289
-315
-959
-306
-
-221
-290
-316
-951
-298
-
-Vuissens
-
-164
-
-157
-
-TOTAL
-
-24 379
-
-24 488
-
-2 779
-1 220
-5 222
-964
-
-2 759
-1 207
-5 218
-951
-
-Gemeinden
-Cugy
-Delley-Portalban
-Domdidier
-Dompierre
-Estavayer-le-Lac
-
-VIVISBACHBEZIRK
-9 Gemeinden
-Attalens
-Bossonnens
-Châtel-Saint-Denis
-Le Flon
-
 7
 
-Bestand der Bevölkerung am 31. Dezember 2007 – V
+Bestand der Bevölkerung am 31. Dezember 2008 – V
 
 Gemeinden
 
-Zivilrechtliche
+«Zivilrechtliche»
 Bevölkerung
-
-Granges
 
 111.13
 Wohnbevölkerung
 
-787
+Vuissens
 
-770
+171
+
+164
+
+TOTAL
+
+25 113
+
+25 222
+
+Attalens
+Bossonnens
+Châtel-Saint-Denis
+Le Flon
+Granges
+
+2 805
+1 260
+5 521
+1 005
+786
+
+2 785
+1 247
+5 517
+992
+769
 
 Remaufens
 Saint-Martin
 Semsales
 La Verrerie
 
-837
-880
-1 098
-1 002
+901
+905
+1 116
+1 040
 
-836
-863
-1 092
-986
+900
+888
+1 110
+1 024
 
 TOTAL
 
-14 789
+15 339
 
-14 682
+15 232
+
+VIVISBACHBEZIRK
+9 Gemeinden
 
 *****
 
@@ -818,26 +816,32 @@ Glanebezirk
 Broyebezirk
 Vivisbachbezirk
 
-89 977
-39 917
-43 267
-31 497
-19 415
-24 379
-14 789
+91 677
+40 329
+44 217
+31 982
+19 880
+25 113
+15 339
 
-94 185
-39 959
-43 575
-31 496
-19 508
-24 488
-14 682
+95 885
+40 371
+44 525
+31 981
+19 973
+25 222
+15 232
 
 Kanton Freiburg
 
-263 241
+268 537
 
-267 893
+273 189
 
 8
+
+Bestand der Bevölkerung am 31. Dezember 2008 – V
+
+111.13
+
+9
