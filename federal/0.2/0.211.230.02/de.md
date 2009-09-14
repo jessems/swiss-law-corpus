@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Übereinkommen vom 25. Oktober 1980 über die zivilrechtlichen Aspekte internationaler Kindesentführung (mit Beilage und Verzeichnis)"
 lang: "de"
-version: "2008-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20080228/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20080228-de-pdf-a.pdf"
+version: "2009-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20090915/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20090915-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 21. Juni 19832
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Oktober 1983
 In Kraft getreten für die Schweiz am 1. Januar 1984
 
-(Stand am 1. April 2008)
+(Stand am 15. September 2009)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in der festen Überzeugung, dass das Wohl des Kindes in allen Angelegenheiten des
@@ -761,13 +761,24 @@ Verzeichnis der Zentralen Behörden, welche die ihr durch dieses
 Übereinkommen übertragenen Aufgaben gemäss
 Artikel 6 wahrnehmen5
 Schweiz
-Bundesamt für Justiz des Eidgenössischen Justiz- und Polizeidepartements
+Bundesamt für Justiz
+Fachbereich Internationales Privatrecht
+Bundesrain 20
+CH-3003 BERN
+Tel.: Sekretariat: +41 (31) 323 88 64
+Fax: +41 (31) 322 78 64
+E-Mail: kindesschutz@bj.admin.ch
+URL: www.ofj.admin.ch/ (for child abduction, see:
+www.ofj.admin.ch/bj/en/home/themen/gesellschaft/internationale_
+kindesentfuehrung.html
+(Kommunikationssprache: deutsch, französisch, englisch, italienisch und spanisch)
 
 5
 
-AS 2003 3781. Das französische und englische Verzeichnis der Zentralen Behörden der
+AS 2009 5375. Das französische und englische Verzeichnis der Zentralen Behörden der
 andern Vertragsstaaten können auf der Internet-Seite der Haager Konferenz:
-http://www.hcch.net/e/authorities/caabduct.html eingesehen werden.
+http://www.hcch.net/index_fr.php?act=conventions.authorities&cid=24 eingesehen
+werden.
 
 17
 
@@ -775,15 +786,15 @@ http://www.hcch.net/e/authorities/caabduct.html eingesehen werden.
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Geltungsbereich am 1. April 20066
+Geltungsbereich am 15. September 20096
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Argentinien
+Armenien* a
 Australien*
 Bahamasa
 Belarus* a
@@ -802,6 +813,7 @@ Dänemark*
 Deutschland*
 Dominikanische Republika
 Ecuadora
+El Salvador* a
 Estland* a
 Fidschia
 Finnland*
@@ -819,11 +831,9 @@ Kolumbiena
 Kroatien
 Lettland* a
 Litauen* a
-Luxemburg*
-Maltaa
-Mauritius* a
 
 19. März
+1. März
 29. Oktober
 1. Oktober
 12. Januar
@@ -836,12 +846,14 @@ Mauritius* a
 23. Februar
 
 6
+7
 
 18
 
-Inkrafttreten
+Inkrafttreten7
 
 1991
+2007 B
 1986
 1993 B
 1998 B
@@ -855,6 +867,7 @@ Inkrafttreten
 
 1. Juni
 1991
+1. November 2009
 1. Januar
 1987
 1. Oktober
@@ -885,6 +898,8 @@ Inkrafttreten
 2004 B
 22. Januar
 1992 B
+5. Februar
+2001 B
 18. April
 2001 B
 16. März
@@ -914,12 +929,6 @@ Inkrafttreten
 15. November 2001 B
 5. Juni
 2002 B
-8. Oktober
-1986
-26. Oktober
-1999 B
-23. März
-1993 B
 
 1. September 1997
 20. Dezember 1999
@@ -931,6 +940,7 @@ Inkrafttreten
 1. April
 2008
 1. September 1992
+1. November 2009
 1. November 2003
 1. November 2003
 1. August
@@ -956,15 +966,10 @@ Inkrafttreten
 1. November 2003
 1. März
 2005
-1. Januar
-1987
-1. Februar
-2001
-1. Oktober
-1994
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/vertraege).
+Datum des Inkrafttretens zwischen der Schweiz und diesem Staat.
 
 Zivilrechtliche Aspekte internationaler Kindesentführung
 
@@ -974,11 +979,13 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Luxemburg*
+Maltaa
+Mauritius* a
 Mazedonien
 Mexikoa
 Moldau* a
@@ -1010,20 +1017,19 @@ Thailand* a
 Tschechische Republik*
 Türkei*
 Turkmenistana
-Ukraine
+Ukraine8
 Ungarna
 Uruguaya
 Usbekistan* a
 Venezuela*
 Vereinigte Staaten*
-Vereinigtes Königreich*
-Anguilla
-Bermudas
-Falklandinseln*
-Insel Man
-Jersey
-Kaimaninseln
 
+8. Oktober
+1986
+26. Oktober
+1999 B
+23. März
+1993 B
 23. September 1993 N
 20. Juni
 1991 B
@@ -1076,30 +1082,13 @@ Kaimaninseln
 31. Mai
 2000
 29. Dezember 1997 B
-2. Juni
-2006 B
-7. April
-1986 B
-16. November 1999 B
-31. Mai
-1999 B
-16. Oktober
-1996
-29. April
-1988
-20. Mai
-1986
-13. Juni
-2007
-21. Dezember 1998
-26. März
-1998
-28. Juni
-1991
-19. Dezember 2005
-8. Mai
-1998
 
+1. Januar
+1987
+1. Februar
+2001
+1. Oktober
+1994
 1. Dezember 1991
 1. September 1992
 1. März
@@ -1152,7 +1141,17 @@ Kaimaninseln
 2000
 1. Februar
 2001
-1. September 2006
+
+7. April
+1986 B
+16. November 1999 B
+31. Mai
+1999 B
+16. Oktober
+1996
+29. April
+1988
+
 1. September 1992
 1. Februar
 2001
@@ -1162,6 +1161,51 @@ Kaimaninseln
 1997
 1. Juli
 1988
+
+8
+
+In Anwendung von Art. 38 ist dieses Übereinkommen zwischen der Schweiz und der
+Ukraine noch nicht in Kraft getreten (AS 2008 2735).
+
+19
+
+0.211.230.02
+
+Personen-, Familien-, Erb- und Sachenrecht
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Vereinigtes Königreich*
+Anguilla
+Bermudas
+Falklandinseln*
+Insel Man
+Jersey
+Kaimaninseln
+Montserrat
+Zyperna
+
+20. Mai
+1986
+13. Juni
+2007
+21. Dezember 1998
+26. März
+1998
+28. Juni
+1991
+19. Dezember 2005
+8. Mai
+1998
+10. Dezember 1998
+4. November 1994 B
+
 1. August
 1986
 1. September 2007
@@ -1174,29 +1218,10 @@ Kaimaninseln
 2006
 1. August
 1998
-19
-
-0.211.230.02
-
-Personen-, Familien-, Erb- und Sachenrecht
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-Inkrafttreten
-
-Montserrat
-Zyperna
-
-10. Dezember 1998
-4. November 1994 B
-
 1. März
+1999
 1. Mai
+1997
 
 *
 
@@ -1204,16 +1229,13 @@ a
 
 20
 
-1999
-1997
-
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Haager Konferenz:
-http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
+der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 In Anwendung von Art. 38 wirkt der Beitritt nur im Verhältnis zwischen dem
 beitretenden Staat und den Vertragsstaaten, die ihre Zustimmung zum Beitritt erklärt
 haben. Eine Übersicht der Vertragsbeziehungen zwischen der einzelnen Vertragsstaaten
-können auf der Internet-Seite der Haager Konferenz bezogen werden
-http://www.hcch.net/f/status/stat28f.html
+können auf der Internetseite der Haager Konferenz bezogen werden
+http://hcch.e-vision.nl/index_fr.php?act=conventions.publications&dtid=36&cid=24

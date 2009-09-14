@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Convenzione del 25 ottobre 1980 sugli aspetti civili del rapimento internazionale dei minori (con all. e lista)"
 lang: "it"
-version: "2008-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20080228/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20080228-it-pdf-a.pdf"
+version: "2009-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20090915/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20090915-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 21 giugno 19832
 Strumento di ratificazione depositato dalla Svizzera l’11 ottobre 1983
 Entrata in vigore per la Svizzera il 1° gennaio 1984
 
-(Stato 1° aprile 2008)
+(Stato 15 settembre 2009)
 
 Gli Stati firmatari della presente Convenzione,
 Profondamente convinti che l’interesse del minore è d’importanza primaria per ogni
@@ -744,24 +744,35 @@ informazione sulla situazione sociale del minore; procura conferita all’Autori
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
-Elenco delle autorità centrali incaricate di soddisfare agli obblighi
-imposti dalla Convenzione conformemente all’articolo 65
+Elenco delle autorità centrali incaricate di soddisfare
+agli obblighi imposti dalla Convenzione conformemente
+all’articolo 65
 Svizzera
-L’Ufficio federale di giustizia del Dipartimento federale di giustizia e polizia
+L’Ufficio federale di giustizia
+Settore Diritto internazionale privato
+Bundesrain 20
+CH-3003 BERNE
+Tel.: +41 (31) 323 88 64
+Faxe: +41 (31) 322 78 64
+E-mail: kindesschutz@bj.admin.ch
+URL: www.ofj.admin.ch/ (for child abduction, see:
+www.ofj.admin.ch/bj/en/home/themen/gesellschaft/internationale_
+kindesentfuehrung.html)
+(Lingue di comunicazione: tedesco, francese, inglese, italiano, spagnolo)
 
 5
 
 16
 
-Gli elenchi integrali, in francese e in inglese, delle autorità centrali degli Stati parti alla
-Conv., possono essere consultati nel sito internet della Conferenza dell’Aja:
-http://www.hcch.net/e/authorities/caabduct.html (RU 2003 3781).
+RU 2009 5375. Gli elenchi integrali, in francese e in inglese, delle autorità centrali degli
+Stati parti alla Convenzione possono essere consultati nel sito internet della conferenza
+dell’Aja: http://www.hcch.net/index_fr.php?act=conventions.authorities&cid=24
 
 0.211.230.02
 
 Aspetti civili del rapimento internazionale di minori
 
-Campo d’applicazione il 1° aprile 20086
+Campo d’applicazione il 15 settembre 20096
 Stati partecipanti
 
 Ratifica
@@ -770,9 +781,10 @@ Dichiarazione di
 successione (S)
 
 Argentina
+Armenia* a
 Australia*
 Austria
-Bahamas* a
+Bahamasa
 Belarus* a
 Belgio
 Belize* a
@@ -793,6 +805,7 @@ Croazia
 Danimarca*
 Dominicana, Repubblicaa
 Ecuadora
+El Salvador* a
 Estonia* a
 Figia
 Finlandia*
@@ -804,12 +817,9 @@ Guatemala* a
 Honduras* a
 Irlanda
 Islanda* a
-Israele*
-Italia
-Lettonia* a
-Lituania* a
 
 19 marzo
+1° marzo
 29 ottobre
 14 luglio
 1° ottobre
@@ -825,6 +835,7 @@ Lituania* a
 23 febbraio
 
 1991
+2007 A
 1986
 1988
 1993 A
@@ -841,6 +852,7 @@ Lituania* a
 
 1° giugno
 1991
+1° novembre 2009
 1° gennaio 1987
 1° ottobre
 1988
@@ -872,6 +884,7 @@ Lituania* a
 17 aprile
 11 agosto
 22 gennaio
+5 febbraio
 18 aprile
 16 marzo
 25 maggio
@@ -883,10 +896,6 @@ Lituania* a
 20 dicembre
 16 luglio
 14 agosto
-4 settembre
-22 febbraio
-15 novembre
-5 giugno
 
 1997
 1999
@@ -898,6 +907,7 @@ Lituania* a
 2004 A
 1992 A
 2001 A
+2001 A
 1999
 1994
 1982
@@ -908,10 +918,6 @@ Lituania* a
 1993 A
 1991
 1996 A
-1991
-1995
-2001 A
-2002 A
 
 1° settembre 1997
 20 dicembre 1999
@@ -926,6 +932,7 @@ Lituania* a
 1° aprile
 2008
 1° settembre 1992
+1° novembre 2009
 1° novembre 2003
 1° novembre 2003
 1° agosto
@@ -942,19 +949,15 @@ Lituania* a
 1991
 1° maggio
 1997
-1° dicembre 1991
-1° maggio
-1995
-1° novembre 2003
-1° marzo
-2005
 
 6
+7
 
-Entrata in vigore
+Entrata in vigore7
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+Una versione aggiornata del campo d’ applicazione è pubblicata sul sito Internet del DFAE
 (http://www.dfae.admin.ch/trattati).
+Data dell’entrata in vigore tra la Svizzera e questo Paese.
 
 17
 
@@ -969,6 +972,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Israele*
+Italia
+Lettonia* a
+Lituania* a
 Lussemburgo*
 Macedonia
 Maltaa
@@ -982,8 +989,8 @@ Norvegia*
 Nuova Zelanda* a
 Paesi Bassi*
 Panama* a
-Paraguay a
-Perù a
+Paraguaya
+Perùa
 Polonia* a
 Portogallo
 Regno Unito*
@@ -996,7 +1003,7 @@ Jersey
 Montserrat
 Romaniaa
 Saint Kitts e Nevis* a
-San Marino*
+San Marino* a
 Serbia
 Slovacchia*
 Sloveniaa
@@ -1009,10 +1016,11 @@ Svizzera
 Thailandia* a
 Turchia*
 Turkmenistana
-Ucraina
-Ungheriaa
-Uruguaya
 
+4 settembre
+22 febbraio
+15 novembre
+5 giugno
 8 ottobre
 23 settembre
 26 ottobre
@@ -1053,14 +1061,15 @@ Uruguaya
 14 agosto
 31 maggio
 29 dicembre
-2 giugno
-7 aprile
-16 novembre
 
 18
 
 Entrata in vigore
 
+1991
+1995
+2001 A
+2002 A
 1986
 1993 S
 1999 A
@@ -1101,10 +1110,13 @@ Entrata in vigore
 2002 A
 2000
 1997 A
-2006 A
-1986 A
-1999 A
 
+1° dicembre 1991
+1° maggio
+1995
+1° novembre 2003
+1° marzo
+2005
 1° gennaio 1987
 1° dicembre 1991
 1° febbraio 2001
@@ -1168,9 +1180,6 @@ Entrata in vigore
 1° agosto
 2000
 1° febbraio 2001
-1° settembre 2006
-1° settembre 1992
-1° febbraio 2001
 
 0.211.230.02
 
@@ -1178,47 +1187,61 @@ Aspetti civili del rapimento internazionale di minori
 
 Stati partecipanti
 
+Ucrainaa 8
+Ungheriaa
+Uruguaya
+Uzbekistan* a
+Venezuela*
+Zimbabwe* a
+*
+
+a
+
+8
+
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
-Uzbekistan* a
-Venezuela*
-Zimbabwe* a
-
+7 aprile
+16 novembre
 31 maggio
 16 ottobre
 4 aprile
 
-*
-
-a
-
 Entrata in vigore
 
+1986 A
+1999 A
 1999 A
 1996
 1995 A
 
+1° settembre
+1° febbraio
 1° febbraio
 1° gennaio
 1° maggio
 
+1992
+2001
 2001
 1997
 1997
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet della Conferenza dell’Aja:
-http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e dichiarazione non sono pubblicate nella RU. Il testo, in francese e inglese, può
+essere consultato sul sito Internet della Conferenza dell’Aja:
+http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 In virtù dell’art. 38, l’adesione ha effetto soltanto nei rapporti fra lo Stato aderente e gli
-Stati contraenti che hanno dichiarato di accettarla.Una tavola riassuntiva delle date di
+Stati contraenti che hanno dichiarato di accettarla. Una tavola riassuntiva delle date di
 entrata in vigore della Conv. nelle relazioni tra i singoli Stati partecipanti può essere
-consultata nel sito Internet della Conferenza dell’Aja
+consultata sul sito Internet della Conferenza dell’Aja
 http://hcch.e-vision.nl/index_fr.php?act=conventions.publications&dtid=36&cid=24
+
+In virtù dell’art. 38, la Conv. non è ancora entrata in vigore tra la Svizzera e l’Ucraina
+(RU 2008 2735).
 
 19
 

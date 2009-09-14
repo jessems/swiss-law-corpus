@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Convention du 25 octobre 1980 sur les aspects civils de l'enlèvement international d'enfants (CLaH 80) (avec annexe et liste)"
 lang: "fr"
-version: "2008-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20080228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20080228-fr-pdf-a.pdf"
+version: "2009-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20090915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20090915-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvée par l’Assemblée fédérale le 21 juin 19831
 Instrument de ratification déposé par la Suisse le 11 octobre 1983
 Entrée en vigueur pour la Suisse le 1er janvier 1984
 
-(Etat le 1er avril 2008)
+(Etat le 15
+
+septembre 2009)
 
 Les Etats signataires de la présente
 Profondément convaincus que l’intérêt de l’enfant est d’une importance primordiale
@@ -73,8 +75,7 @@ son déplacement ou son non-retour; et
 
 b.
 
-que ce droit était exercé de façon effective seul ou conjointement, au
-moment du déplacement ou du non-retour, ou l’eût été si de tels événements
+que ce droit était exercé de façon effective seul ou conjointement, au moment du déplacement ou du non-retour, ou l’eût été si de tels événements
 n’étaient survenus.
 
 Le droit de garde visé en a peut notamment résulter d’une attribution de plein droit,
@@ -197,8 +198,7 @@ une copie authentifiée de toute décision ou de tout accord utiles;
 f.
 
 une attestation ou une déclaration avec affirmation émanant de l’Autorité
-centrale, ou d’une autre autorité compétente de l’Etat de la résidence habituelle, ou d’une personne qualifiée, concernant le droit de l’Etat en la
-matière;
+centrale, ou d’une autre autorité compétente de l’Etat de la résidence habituelle, ou d’une personne qualifiée, concernant le droit de l’Etat en la matière;
 
 g.
 
@@ -241,8 +241,7 @@ Nonobstant les dispositions de l’article précédent, l’autorité judiciaire
 a.
 
 que la personne, l’institution ou l’organisme qui avait le soin de la personne
-de l’enfant n’exerçait pas effectivement le droit de garde à l’époque du
-déplacement ou du non-retour, ou avait consenti ou a acquiescé postérieurement à ce déplacement ou à ce non-retour; ou
+de l’enfant n’exerçait pas effectivement le droit de garde à l’époque du déplacement ou du non-retour, ou avait consenti ou a acquiescé postérieurement à ce déplacement ou à ce non-retour; ou
 
 b.
 
@@ -498,8 +497,7 @@ pour les territoires ou les unités territoriales auxquels la Convention a été
 du calendrier après la notification visée dans ces articles.
 
 Art. 44
-La Convention aura une durée de cinq ans à partir de la date de son entrée en
-vigueur conformément à l’art. 43, al. 1, même pour les Etats qui l’auront postérieurement ratifiée, acceptée ou approuvée ou qui y auront adhéré.
+La Convention aura une durée de cinq ans à partir de la date de son entrée en vigueur conformément à l’art. 43, al. 1, même pour les Etats qui l’auront postérieurement ratifiée, acceptée ou approuvée ou qui y auront adhéré.
 La Convention sera renouvelée tacitement de cinq ans en cinq ans, sauf dénonciation.
 
 11
@@ -702,23 +700,34 @@ information sur la situation sociale de l’enfant; procuration conférée à l�
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-Liste des autorités centrales chargées de satisfaire aux obligations de la convention selon l’art. 64
+Liste des autorités centrales chargées de satisfaire aux
+obligations de la convention selon l’art. 64
 Suisse
-L’Office fédéral de justice du Département fédéral de justice et police
+Office fédéral de la Justice
+Unité Droit international privé
+Bundesrain 20
+CH-3003 BERNE
+Tél. Secrétariat: +41 (31) 323 88 64
+Faxe: +41 (31) 322 78 64
+E-mail: kindesschutz@bj.admin.ch
+URL: www.ofj.admin.ch/ (for child abduction, see:
+www.ofj.admin.ch/bj/en/home/themen/gesellschaft/internationale_
+kindesentfuehrung.html)
+(Langues de communication: allemand, français, anglais, italien, espagnol)
 
 4
 
 16
 
-RO 2003 3781. La liste des autorités centrales de tous les Etats parties à la convention en
-français et en anglais pourront être consultés à l’adresse du site Internet de la Conférence
-de la Haye: http://www.hcch.net/e/authorities/caabduct.html.
+RO 2009 5375. La liste des autorités centrales de tous les Etats parties à la convention en
+français et en anglais pourra être consultée à l’adresse du site Internet de la Conférence de
+La Haye: http://www.hcch.net/index_fr.php?act=conventions.authorities&cid=24
 
 0.211.230.02
 
 Aspects civils de l'enlèvement international d’enfants
 
-Champ d’application le 1er avril 20085
+Champ d’application le 15 septembre 20095
 Etats parties
 
 Ratification
@@ -729,6 +738,7 @@ succession (S)
 Afrique du Sud* a
 Allemagne*
 Argentine
+Arménie* a
 Australie*
 Autriche
 Bahamas a
@@ -749,6 +759,7 @@ Colombiea
 Costa Ricaa
 Croatie
 Danemark*
+El Salvador* a
 Equateura
 Espagne
 Estonie* a
@@ -758,15 +769,11 @@ Finlande*
 France*
 Géorgie a
 Grèce*
-Guatemala* a
-Honduras* a
-Hongriea
-Irlande
-Islande* a
 
 8 juillet
 27 septembre
 19 mars
+1er mars
 29 octobre
 14 juillet
 1er octobre
@@ -783,6 +790,7 @@ Islande* a
 1997 A
 1990
 1991
+2007 A
 1986
 1988
 1993 A
@@ -801,14 +809,15 @@ Islande* a
 1er décembre 1990
 1er juin
 1991
+1er novembre 2009
 1er janvier
 1987
 1er octobre 1988
 1er octobre 1994
 1er février
 2001
-1999
 1er mai
+1999
 1er septembre 1992
 6 mars
 1992
@@ -826,6 +835,7 @@ Islande* a
 9 novembre
 23 avril
 17 avril
+5 février
 22 janvier
 16 juin
 18 avril
@@ -835,11 +845,6 @@ Islande* a
 16 septembre
 24 juillet
 19 mars
-6 février
-20 décembre
-7 avril
-16 juillet
-14 août
 
 1997
 1999
@@ -848,6 +853,7 @@ Islande* a
 1998 A
 1993 S
 1991
+2001 A
 1992 A
 1987
 2001 A
@@ -857,11 +863,6 @@ Islande* a
 1982
 1997 A
 1993
-2002 A
-1993 A
-1986 A
-1991
-1996 A
 
 1er septembre 1997
 20 décembre 1999
@@ -874,6 +875,7 @@ Islande* a
 1er décembre 1991
 1er juillet
 1991
+1er novembre 2009
 1er septembre 1992
 1er septembre 1987
 1er novembre 2003
@@ -886,31 +888,21 @@ Islande* a
 1er novembre 2003
 1er juin
 1993
-1er novembre 2003
-1er octobre 1994
-1er septembre 1992
-1er octobre 1991
-1er mai
-1997
 
 5
+6
 
-Entrée en vigueur
+Entrée en vigueur6
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
+Date d’entrée en vigueur entre la Suisse et ce pays.
 
 17
 
 0.211.230.02
 
 Droit des personnes, de la famille et des successions. Droits réels
-
-Israël*
-
-4 septembre 1991
-
-1er décembre 1991
 
 Etats parties
 
@@ -919,8 +911,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Guatemala* a
+Honduras* a
+Hongriea
+Irlande
+Islande* a
+Israël*
 Italie
 Lettonie* a
 Lituanie* a
@@ -958,85 +954,108 @@ Saint-Marin*
 Serbie
 Slovaquie*
 Slovéniea
-Sri Lanka* a
-Suède*
-Suisse
-Thaïlande* a
-Turkménistana b
 
-22 février
-1995
-15 novembre 2001 A
-5 juin
-2002 A
-8 octobre
-1986
-23 septembre 1993 S
-26 octobre
-1999 A
-23 mars
-1993 A
-20 juin
-1991 A
-10 avril
-1998 A
-12 novembre 1992 A
-1er mars
-2007 S
-14 décembre 2000 A
-9 janvier
-1989
-31 mai
-1991 A
-31 mai
-1999 A
-2 février
-1994 A
-13 mai
-1998 A
-12 juin
-1990
-28 mai
-2001 A
-10 août
-1992 A
-29 septembre 1983
-11 août
-2004 A
-15 décembre 1997
-20 novembre 1992 A
-20 mai
-1986
-13 juin
-2007
-21 décembre 1998
-28 juin
-1991
-8 mai
-1998
-26 mars
-1998
-19 décembre 2005
-10 décembre 1998
-31 mai
-1994 A
-14 décembre 2006 A
-26 avril
-2001 S
-7 novembre 2000
-22 mars
-1994 A
-28. septembre 2001 A
-22 mars
-1989
-11 octobre
-1983
+6 février
+20 décembre
+7 avril
+16 juillet
 14 août
-2002 A
-29 décembre 1997 A
+4 septembre
+22 février
+15 novembre
+5 juin
+8 octobre
+23 septembre
+26 octobre
+23 mars
+20 juin
+10 avril
+12 novembre
+1er mars
+14 décembre
+9 janvier
+31 mai
+31 mai
+2 février
+13 mai
+12 juin
+28 mai
+10 août
+29 septembre
+11 août
+15 décembre
+20 novembre
+20 mai
+13 juin
+21 décembre
+28 juin
+8 mai
+26 mars
+19 décembre
+10 décembre
+31 mai
+14 décembre
+26 avril
+7 novembre
+22 mars
 
-1er mai
+18
+
+Entrée en vigueur
+
+2002 A
+1993 A
+1986 A
+1991
+1996 A
+1991
 1995
+2001 A
+2002 A
+1986
+1993 S
+1999 A
+1993 A
+1991 A
+1998 A
+1992 A
+2007 S
+2000 A
+1989
+1991 A
+1999 A
+1994 A
+1998 A
+1990
+2001 A
+1992 A
+1983
+2004 A
+1997
+1992 A
+1986
+2007
+1998
+1991
+1998
+1998
+2005
+1998
+1994 A
+2006 A
+2001 S
+2000
+1994 A
+
+1er novembre 2003
+1er octobre 1994
+1er septembre 1992
+1er octobre 1991
+1er mai
+1997
+1er décembre 1991
+1995
+1er mai
 1er novembre 2003
 1er mars
 2005
@@ -1045,8 +1064,7 @@ Turkménistana b
 1er décembre 1991
 1er février
 2001
-er
-1 octobre 1994
+1er octobre 1994
 1er septembre 1992
 1er mars
 2005
@@ -1082,8 +1100,8 @@ er
 1998
 1er juin
 1998
-1er mars
 2006
+1er mars
 1er mars
 1999
 1er mai
@@ -1094,16 +1112,6 @@ er
 1er février
 2001
 1er octobre 1994
-1er novembre 2003
-1er juin
-1989
-1er janvier
-1984
-1er novembre 2003
-1er février
-2001
-
-18
 
 0.211.230.02
 
@@ -1116,49 +1124,79 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Sri Lanka* a
+Suède*
+Suisse
+Thaïlande* a
+Turkménistana b
 Turquie*
-Ukraine
+Ukraine7
 Uruguaya
 Venezuela*
 Zimbabwe* a
 
+28. septembre 2001 A
+22 mars
+1989
+11 octobre
+1983
+14 août
+2002 A
+29 décembre 1997 A
 31 mai
-2 juin
+2000
+
+1er novembre
+1er juin
+1er janvier
+1er novembre
+1er février
+1er août
+
+2003
+1989
+1984
+2003
+2001
+2000
+
 16 novembre
 16 octobre
 4 avril
+
+1er février
+1er janvier
+1er mai
+
+2001
+1997
+1997
 
 *
 
 a
 
-Entrée en vigueur
+7
 
-2000
-2006 A
 1999 A
 1996
 1995 A
 
-1er août
-2000
-1er septembre 2006
-1er février
-2001
-1er janvier
-1997
-1er mai
-1997
-
-Réserves et déclarations
+Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet de la Conférence de la Haye:
-www.hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
+http://.hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
 En vertu de l’art. 38, l’adhésion n’a effet que dans les rapports entre l’Etat adhérant et
 les Etats contractants qui auront déclaré accepter cette adhésion. Un tableau concernant
 les rapports individuels d’entrée en vigueur entre les Etats parties à la convention est
-disponible à l’adresse du site Internet de la Conférence de la Haye http://hcch.evision.nl/index_fr.php?act=conventions.publications&dtid=36&cid=24
+disponible à l’adresse du site Internet de la Conférence de la Haye
+http://hcch.e-vision.nl/index_fr.php?act=conventions.publications&dtid=36&cid=24
+
+En vertu de l’art. 38 la convention n’est pas encore entrée en vigueur entre la Suisse et
+l’Ukraine (RO 2008 2735).
 
 19
 
