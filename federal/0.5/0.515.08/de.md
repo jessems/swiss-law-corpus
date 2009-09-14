@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/335_335_335"
 title: "Übereinkommen vom 13. Januar 1993 über das Verbot der Entwicklung, Herstellung, Lagerung und des Einsatzes chemischer Waffen und über die Vernichtung solcher Waffen (Chemiewaffenübereinkommen, CWÜ) (mit Anhängen)"
 short: "CWÜ"
 lang: "de"
-version: "2007-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/335_335_335/20070326/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-335_335_335-20070326-de-pdf-a.pdf"
+version: "2009-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/335_335_335/20090915/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-335_335_335-20090915-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,12 +18,13 @@ format: "pdf"
 über das Verbot der Entwicklung, Herstellung,
 Lagerung und des Einsatzes chemischer Waffen
 und über die Vernichtung solcher Waffen
+(Chemiewaffenübereinkommen, CWÜ)
 Abgeschlossen in Paris am 13. Januar 1993
 Von der Bundesversammlung genehmigt am 7. Oktober 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 10. März 1995
 In Kraft getreten am 29. April 1997
 
-(Stand am 6. April 2007)
+(Stand am 15. September 2009)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens –
@@ -120,8 +121,7 @@ Bedeutung:
 a)
 
 toxische Chemikalien und ihre Vorprodukte, mit Ausnahme derjenigen, die
-für nach diesem Übereinkommen nicht verbotene Zwecke bestimmt sind,
-solange diese nach Art und Menge mit solchen Zwecken vereinbar sind;
+für nach diesem Übereinkommen nicht verbotene Zwecke bestimmt sind, solange diese nach Art und Menge mit solchen Zwecken vereinbar sind;
 
 b)
 
@@ -182,8 +182,7 @@ bedeutet jede Ausrüstung – sowie jedes Gebäude, in dem eine solche Ausrüstu
 i) als Teil jener Stufe der Produktion von Chemikalien («letzter Prozessschritt»), auf der während ihres Betriebs der Materialfluss folgendes
 enthält:
 (1) eine in Liste 1 des Anhangs über Chemikalien genannte Chemikalie oder
-(2) eine andere Chemikalie, die bei mehr als einer Jahrestonne im
-Hoheitsgebiet oder an einem anderen Ort unter der Hoheitsgewalt
+(2) eine andere Chemikalie, die bei mehr als einer Jahrestonne im Hoheitsgebiet oder an einem anderen Ort unter der Hoheitsgewalt
 oder Kontrolle eines Vertragsstaats für nach diesem Übereinkommen nicht verbotene Zwecke keine Verwendung findet, aber für
 Zwecke chemischer Waffen verwendet werden kann.
 oder
@@ -203,8 +202,7 @@ Buchstabe a Ziffer i bezeichneten Chemikalien geringer ist als eine
 Tonne;
 ii) Einrichtungen, in denen eine unter Buchstabe a Ziffer i bezeichnete
 Chemikalie als unvermeidliches Nebenprodukt im Zuge von Tätigkeiten für nach diesem Übereinkommen nicht verbotene Zwecke produziert wird oder wurde, solange die Chemikalie nicht drei Prozent des
-Gesamtprodukts übersteigt und die Einrichtung der Meldung und
-Inspektion nach Massgabe des Anhangs über Durchführung und Verifikation (im folgenden als «Verifikationsanhang» bezeichnet) unterliegt;
+Gesamtprodukts übersteigt und die Einrichtung der Meldung und Inspektion nach Massgabe des Anhangs über Durchführung und Verifikation (im folgenden als «Verifikationsanhang» bezeichnet) unterliegt;
 iii) die in Teil VI des Verifikationsanhangs vorgesehene einzige Kleinanlage zur Produktion von in Liste 1 genannten Chemikalien für nach
 diesem Übereinkommen nicht verbotene Zwecke.
 
@@ -220,13 +218,12 @@ industrielle, landwirtschaftliche, forschungsbezogene, medizinische, pharmazeuti
 b)
 
 Schutzzwecke, das heisst solche Zwecke, die mit dem Schutz gegen toxische
-Chemikalien und dem Schutz gegen chemische Waffen unmittelbar im
-Zusammenhang stehen;
+Chemikalien und dem Schutz gegen chemische Waffen unmittelbar im Zusammenhang stehen;
 
 c)
 
-militärische Zwecke, die nicht mit dem Einsatz chemischer Waffen
-zusammenhängen und die nicht von den toxischen Eigenschaften der Chemikalien als Mittel der Kriegführung abhängen;
+militärische Zwecke, die nicht mit dem Einsatz chemischer Waffen zusammenhängen und die nicht von den toxischen Eigenschaften der Chemikalien
+als Mittel der Kriegführung abhängen;
 
 d)
 
@@ -247,8 +244,7 @@ Verbot chemischer Waffen.
 12. Im Sinne des Artikels VI
 a)
 
-bedeutet «Produktion» einer Chemikalie ihre Bildung durch chemische
-Reaktion;
+bedeutet «Produktion» einer Chemikalie ihre Bildung durch chemische Reaktion;
 
 b)
 
@@ -273,19 +269,21 @@ in Bezug auf chemische Waffen
 i) meldet, ob er Eigentümer oder Besitzer chemischer Waffen ist oder ob
 sich an irgendeinem Ort unter seiner Hoheitsgewalt oder Kontrolle
 chemische Waffen befinden;
-ii) nach Massgabe des Teiles IV (A) Absätze 1–3 des Verifikationsanhangs den genauen Standort, die Gesamtmenge und ein ausführliches
-Verzeichnis der in seinem Eigentum oder Besitz oder an irgendeinem
+
 5
 
 0.515.08
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
+ii)
+
+nach Massgabe des Teiles IV (A) Absätze 1–3 des Verifikationsanhangs den genauen Standort, die Gesamtmenge und ein ausführliches
+Verzeichnis der in seinem Eigentum oder Besitz oder an irgendeinem
 Ort unter seiner Hoheitsgewalt oder Kontrolle befindlichen chemischen
 Waffen angibt, ausgenommen die unter Ziffer iii bezeichneten chemischen Waffen;
 iii) nach Massgabe des Teils IV (A) Absatz 4 des Verifikationsanhangs
-über alle in seinem Hoheitsgebiet an irgendeinem Ort unter der
-Hoheitsgewalt oder Kontrolle eines anderen Staates befindlichen chemischen Waffen berichtet, die im Eigentum oder Besitz eines anderen
+über alle in seinem Hoheitsgebiet an irgendeinem Ort unter der Hoheitsgewalt oder Kontrolle eines anderen Staates befindlichen chemischen Waffen berichtet, die im Eigentum oder Besitz eines anderen
 Staates sind;
 iv) meldet, ob er seit dem 1. Januar 1946 unmittelbar oder mittelbar chemische Waffen weitergegeben oder empfangen hat und nach Massgabe
 des Teiles IV (A) Absatz 5 des Verifikationsanhangs die Weitergabe
@@ -304,9 +302,8 @@ i) meldet, ob sich in seinem Hoheitsgebiet alte chemische Waffen befinden, und n
 ii) meldet, ob sich in seinem Hoheitsgebiet zurückgelassene chemische
 Waffen befinden, und nach Massgabe des Teiles IV (B) Absatz 8 des
 Verifikationsanhangs alle verfügbaren Informationen beibringt;
-iii) meldet, ob er chemische Waffen im Hoheitsgebiet anderer Staaten
-zurückgelassen hat, und nach Massgabe des Teiles IV (B) Absatz 10
-des Verifikationsanhangs alle verfügbaren Informationen beibringt;
+iii) meldet, ob er chemische Waffen im Hoheitsgebiet anderer Staaten zurückgelassen hat, und nach Massgabe des Teiles IV (B) Absatz 10 des
+Verifikationsanhangs alle verfügbaren Informationen beibringt;
 
 c)
 
@@ -315,28 +312,23 @@ i) meldet, ob er Einrichtungen zur Herstellung chemischer Waffen in seinem Eigen
 befunden haben;
 ii) nach Massgabe des Teiles V Absatz 1 des Verifikationsanhangs die
 Einrichtungen zur Herstellung chemischer Waffen angibt, die sich in
-seinem Eigentum oder Besitz oder an irgendeinem Ort unter seiner
-Hoheitsgewalt oder Kontrolle befinden oder zu irgendeinem Zeitpunkt
-seit dem 1. Januar 1946 befunden haben, ausgenommen die unter Ziffer
-iii bezeichneten Einrichtungen;
-iii) nach Massgabe des Teiles V Absatz 2 des Verifikationsanhangs über
-alle Einrichtungen zur Herstellung chemischer Waffen in seinem
-Hoheitsgebiet berichtet, die im Eigentum oder Besitz eines anderen
-Staates sind oder gewesen sind oder die sich zu irgendeinem Zeitpunkt
-seit dem 1. Januar 1946 an irgendeinem Ort unter der Hoheitsgewalt
-oder Kontrolle eines anderen Staates befunden haben;
+seinem Eigentum oder Besitz oder an irgendeinem Ort unter seiner Hoheitsgewalt oder Kontrolle befinden oder zu irgendeinem Zeitpunkt seit
+dem 1. Januar 1946 befunden haben, ausgenommen die unter Ziffer iii
+bezeichneten Einrichtungen;
 
 Chemiewaffenübereinkommen
 
 0.515.08
 
+iii) nach Massgabe des Teiles V Absatz 2 des Verifikationsanhangs über alle Einrichtungen zur Herstellung chemischer Waffen in seinem Hoheitsgebiet berichtet, die im Eigentum oder Besitz eines anderen Staates
+sind oder gewesen sind oder die sich zu irgendeinem Zeitpunkt seit dem
+1. Januar 1946 an irgendeinem Ort unter der Hoheitsgewalt oder Kontrolle eines anderen Staates befunden haben;
 iv) nach Massgabe des Teiles V Absätze 3 bis 5 des Verifikationsanhangs
 meldet, ob er seit dem 1. Januar 1946 unmittelbar oder mittelbar Einrichtungen zur Herstellung chemischer Waffen weitergegeben oder
 empfangen hat, und die Weitergabe oder den Empfang dieser Einrichtungen angibt;
 v) nach Massgabe des Teiles V Absatz 6 des Verifikationsanhangs seinen
-allgemeinen Plan für die Vernichtung der in seinem Eigentum oder
-Besitz oder an irgendeinem Ort unter seiner Hoheitsgewalt oder Kontrolle befindlichen Einrichtungen zur Herstellung chemischer Waffen
-darlegt;
+allgemeinen Plan für die Vernichtung der in seinem Eigentum oder Besitz oder an irgendeinem Ort unter seiner Hoheitsgewalt oder Kontrolle
+befindlichen Einrichtungen zur Herstellung chemischer Waffen darlegt;
 vi) nach Massgabe des Teiles V Absatz 1 Ziffer i des Verifikationsanhangs
 Massnahmen angibt, die zur Schliessung von in seinem Eigentum oder
 Besitz oder an irgendeinem Ort unter seiner Hoheitsgewalt oder Kontrolle befindlichen Einrichtungen zur Herstellung chemischer Waffen
@@ -355,11 +347,8 @@ worden sind. Die Meldung bezieht sich auch auf Laboratorien und Erprobungsstelle
 
 e)
 
-in Bezug auf Mittel zur Bekämpfung von Unruhen die chemische Bezeichnung, die Strukturformel und – falls zugeordnet – die Registriernummer
-jeder Chemikalie nach Chemical Abstracts Service angibt, die er zur
-Bekämpfung von Unruhen besitzt. Diese Meldung wird spätestens 30 Tage,
-nachdem eine Veränderung stattgefunden hat, auf den neuesten Stand
-gebracht.
+in Bezug auf Mittel zur Bekämpfung von Unruhen die chemische Bezeichnung, die Strukturformel und – falls zugeordnet – die Registriernummer jeder Chemikalie nach Chemical Abstracts Service angibt, die er zur Bekämpfung von Unruhen besitzt. Diese Meldung wird spätestens 30 Tage, nachdem
+eine Veränderung stattgefunden hat, auf den neuesten Stand gebracht.
 
 (2) Es steht einem Vertragsstaat frei, die Bestimmungen dieses Artikels und die entsprechenden Bestimmungen des Teiles IV des Verifikationsanhangs auf die vor dem
 1. Januar 1977 in seinem Hoheitsgebiet vergrabenen und dort verbleibenden oder auf
@@ -374,9 +363,10 @@ Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 Chemische Waffen
 
-(1) Dieser Artikel und die genauen Verfahren für seine Durchführung finden
-Anwendung auf alle im Eigentum oder Besitz eines Vertragsstaats oder an irgendeinem Ort unter seiner Hoheitsgewalt oder Kontrolle befindlichen chemischen Waffen, ausgenommen alte chemische Waffen und zurückgelassene chemische Waffen,
-auf die Teil IV (B) des Verifikationsanhangs Anwendung findet.
+(1) Dieser Artikel und die genauen Verfahren für seine Durchführung finden Anwendung auf alle im Eigentum oder Besitz eines Vertragsstaats oder an irgendeinem
+Ort unter seiner Hoheitsgewalt oder Kontrolle befindlichen chemischen Waffen,
+ausgenommen alte chemische Waffen und zurückgelassene chemische Waffen, auf
+die Teil IV (B) des Verifikationsanhangs Anwendung findet.
 (2) Die genauen Verfahren für die Durchführung dieses Artikels sind im Verifikationsanhang dargelegt.
 (3) Alle Orte, an denen die in Absatz 1 bezeichneten chemischen Waffen gelagert
 sind oder vernichtet werden, unterliegen der systematischen Verifikation durch
@@ -419,8 +409,7 @@ Chemiewaffenübereinkommen
 
 0.515.08
 
-(8) Ratifiziert ein Staat dieses Übereinkommen oder tritt er ihm nach dem in
-Absatz 6 festgelegten zehnjährigen Vernichtungszeitraum bei, so vernichtet er die in
+(8) Ratifiziert ein Staat dieses Übereinkommen oder tritt er ihm nach dem in Absatz 6 festgelegten zehnjährigen Vernichtungszeitraum bei, so vernichtet er die in
 Absatz 1 bezeichneten chemischen Waffen so bald wie möglich. Für diesen Vertragsstaat legt der Exekutivrat die Reihenfolge der Vernichtung und die Verfahren
 für eine strenge Verifikation der Vernichtung fest.
 (9) Chemische Waffen, die ein Vertragsstaat nach der Erstmeldung der chemischen
@@ -485,9 +474,7 @@ Art. V
 
 Einrichtungen zur Herstellung chemischer Waffen
 
-(1) Dieser Artikel und die genauen Verfahren für seine Durchführung finden
-Anwendung auf sämtliche im Eigentum oder Besitz eines Vertragsstaats oder an
-irgendeinem Ort unter seiner Hoheitsgewalt oder Kontrolle befindlichen Einrichtungen zur Herstellung chemischer Waffen.
+(1) Dieser Artikel und die genauen Verfahren für seine Durchführung finden Anwendung auf sämtliche im Eigentum oder Besitz eines Vertragsstaats oder an irgendeinem Ort unter seiner Hoheitsgewalt oder Kontrolle befindlichen Einrichtungen zur Herstellung chemischer Waffen.
 (2) Die genauen Verfahren für die Durchführung dieses Artikels sind im Verifikationsanhang festgelegt.
 (3) Alle in Absatz 1 bezeichneten Einrichtungen zur Herstellung chemischer Waffen unterliegen der systematischen Verifikation durch Inspektion vor Ort und Überwachung durch Instrumente vor Ort nach Massgabe des Teiles V des Verifikationsanhangs.
 (4) Jeder Vertragsstaat stellt sogleich alle Tätigkeiten in den in Absatz 1 bezeichneten Einrichtungen zur Herstellung chemischer Waffen ein, soweit es sich nicht um
@@ -525,8 +512,7 @@ vernichten.
 (9) Jeder Vertragsstaat
 a)
 
-legt spätestens 180 Tage vor Beginn der Vernichtung der in Absatz 1
-bezeichneten Einrichtungen zur Herstellung chemischer Waffen ausführliche
+legt spätestens 180 Tage vor Beginn der Vernichtung der in Absatz 1 bezeichneten Einrichtungen zur Herstellung chemischer Waffen ausführliche
 Pläne für die Vernichtung jeder Einrichtung vor;
 
 b)
@@ -617,8 +603,7 @@ anderen Ort unter seiner Hoheitsgewalt oder Kontrolle nur für nach diesem Über
 zurückbehalten, weitergegeben oder verwendet werden. Zu diesem Zweck und um
 zu überprüfen, ob die Tätigkeiten mit seinen Verpflichtungen aus dem Übereinkommen im Einklang sind, unterwirft jeder Vertragsstaat die in den Listen 1, 2 und 3
 des Anhangs über Chemikalien genannten Chemikalien sowie Einrichtungen im
-Zusammenhang mit diesen Chemikalien und andere im Verifikationsanhang
-bezeichnete Einrichtungen, die sich in seinem Hoheitsgebiet oder an einem anderen
+Zusammenhang mit diesen Chemikalien und andere im Verifikationsanhang bezeichnete Einrichtungen, die sich in seinem Hoheitsgebiet oder an einem anderen
 Ort unter seiner Hoheitsgewalt oder Kontrolle befinden, den in dem Verifikationsanhang vorgesehenen Verifikationsmassnahmen.
 (3) Jeder Vertragsstaat unterwirft die in Liste 1 genannten Chemikalien (im folgenden als «Chemikalien der Liste 1» bezeichnet) den in Teil VI des Verifikationsanhangs bezeichneten Verboten über die Produktion, den Erwerb, die Zurückbehaltung, die Weitergabe und die Verwendung. Er unterwirft die Chemikalien der Liste 1
 und die in Teil VI des Verifikationsanhangs bezeichneten Einrichtungen einer systematischen Verifikation durch Inspektion vor Ort und Überwachung durch Instrumente vor Ort nach Massgabe jenes Teiles des Verifikationsanhangs.
@@ -677,8 +662,6 @@ Staatsangehörigkeit an irgendeinem Ort vorgenommen werden.
 (2) Jeder Vertragsstaat arbeitet mit anderen Vertragsstaaten zusammen und gewährt
 in geeigneter Form rechtliche Hilfe, um die Erfüllung der Verpflichtungen nach
 Absatz 1 zu erleichtern.
-(3) Jeder Vertragsstaat sorgt bei der Erfüllung seiner Verpflichtungen aus diesem
-Übereinkommen vorrangig für die Sicherheit des Menschen und den Schutz der
 
 14
 
@@ -686,6 +669,8 @@ Chemiewaffenübereinkommen
 
 0.515.08
 
+(3) Jeder Vertragsstaat sorgt bei der Erfüllung seiner Verpflichtungen aus diesem
+Übereinkommen vorrangig für die Sicherheit des Menschen und den Schutz der
 Umwelt und arbeitet gegebenenfalls mit anderen Vertragsstaaten in dieser Hinsicht
 zusammen.
 Beziehungen zwischen dem Vertragsstaat und der Organisation
@@ -718,8 +703,6 @@ der Exekutivrat und das Technische Sekretariat geschaffen.
 und wirksame Erreichung ihrer Ziele zu gefährden. Sie fordert nur die Informationen
 und Daten an, die zur Erfüllung ihrer Verpflichtungen aus dem Übereinkommen
 erforderlich sind. Sie trifft alle Vorsichtsmassnahmen zum Schutz der Vertraulichkeit von Informationen über zivile und militärische Tätigkeiten und Einrichtungen,
-von denen sie bei der Durchführung des Übereinkommens Kenntnis erhält, und
-beachtet insbesondere die Bestimmungen des Vertraulichkeitsanhangs.
 
 15
 
@@ -727,6 +710,8 @@ beachtet insbesondere die Bestimmungen des Vertraulichkeitsanhangs.
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
+von denen sie bei der Durchführung des Übereinkommens Kenntnis erhält, und
+beachtet insbesondere die Bestimmungen des Vertraulichkeitsanhangs.
 (6) Bei der Durchführung ihrer Verifikationstätigkeiten prüft die Organisation
 Massnahmen, mit denen sie aus den in Wissenschaft und Technik erzielten Fortschritten Nutzen ziehen kann.
 (7) Die Kosten für die Tätigkeiten der Organisation werden von den Vertragsstaaten
@@ -764,8 +749,7 @@ auf Antrag eines Mitglieds, unterstützt von einem Drittel der Mitglieder oder
 
 d)
 
-zur Überprüfung der Wirkungsweise dieses Übereinkommens nach
-Absatz 22.
+zur Überprüfung der Wirkungsweise dieses Übereinkommens nach Absatz 22.
 
 Die ausserordentliche Tagung wird spätestens 30 Tage nach Eingang des Antrags
 beim Generaldirektor des Technischen Sekretariats einberufen, sofern in dem Antrag
@@ -773,14 +757,14 @@ nichts anderes vorgesehen ist und es sich nicht um einen Fall nach Buchstabe d
 handelt.
 (13) Die Konferenz wird auch in Übereinstimmung mit Artikel XV Absatz 2 als
 Änderungskonferenz einberufen.
-(14) Die Tagungen der Konferenz finden am Sitz der Organisation statt, sofern die
-Konferenz nichts anderes beschliesst.
 16
 
 Chemiewaffenübereinkommen
 
 0.515.08
 
+(14) Die Tagungen der Konferenz finden am Sitz der Organisation statt, sofern die
+Konferenz nichts anderes beschliesst.
 (15) Die Konferenz gibt sich eine Geschäftsordnung. Zu Beginn jeder ordentlichen
 Tagung wählt sie ihren Vorsitzenden und sonstige erforderliche Amtsträger. Diese
 bleiben so lange im Amt, bis auf der nächsten ordentlichen Tagung ein neuer Vorsitzender und andere Amtsträger gewählt sind.
@@ -794,8 +778,7 @@ das Zustandekommen eines Konsenses zu erleichtern; vor Ablauf dieser Frist ersta
 zustande, so fasst die Konferenz den Beschluss mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder, sofern in diesem Übereinkommen nichts
 anderes vorgesehen ist. Ist strittig, ob es sich bei einer Frage um eine Sachfrage
 handelt, so wird die Frage als Sachfrage behandelt, sofern nicht die Konferenz mit
-der für Beschlüsse über Sachfragen erforderlichen Mehrheit etwas anderes
-beschliesst.
+der für Beschlüsse über Sachfragen erforderlichen Mehrheit etwas anderes beschliesst.
 Befugnisse und Aufgaben
 (19) Die Konferenz ist das Hauptorgan der Organisation. Sie behandelt alle Fragen,
 Angelegenheiten oder Themen im Rahmen dieses Übereinkommens, einschliesslich
@@ -821,16 +804,16 @@ entscheidet über den Schlüssel für die von den Vertragsstaaten zu entrichtend
 c)
 
 wählt die Mitglieder des Exekutivrats;
-
-d)
-
-ernennt den Generaldirektor des Technischen Sekretariats (im folgenden als
-«Generaldirektor» bezeichnet);
 17
 
 0.515.08
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+d)
+
+ernennt den Generaldirektor des Technischen Sekretariats (im folgenden als
+«Generaldirektor» bezeichnet);
 
 e)
 
@@ -843,15 +826,13 @@ setzt die Nebenorgane ein, die sie zur Wahrnehmung ihrer Aufgaben in
 
 g)
 
-fördert die internationale Zusammenarbeit zu friedlichen Zwecken im
-Bereich der Tätigkeiten auf chemischem Gebiet;
+fördert die internationale Zusammenarbeit zu friedlichen Zwecken im Bereich der Tätigkeiten auf chemischem Gebiet;
 
 h)
 
 überprüft wissenschaftliche und technologische Entwicklungen, die auf die
 Wirksamkeit dieses Übereinkommens Auswirkungen haben könnten, und
-weist in diesem Zusammenhang den Generaldirektor an, einen wissenschaftlichen Beirat einzusetzen, der es ihm in Wahrnehmung seiner Aufgaben
-ermöglicht, der Konferenz, dem Exekutivrat oder Vertragsstaaten auf wissenschaftlichen und technologischen Gebieten, die das Übereinkommen
+weist in diesem Zusammenhang den Generaldirektor an, einen wissenschaftlichen Beirat einzusetzen, der es ihm in Wahrnehmung seiner Aufgaben ermöglicht, der Konferenz, dem Exekutivrat oder Vertragsstaaten auf wissenschaftlichen und technologischen Gebieten, die das Übereinkommen
 berühren, fachliche Beratung zu erteilen. Der wissenschaftliche Beirat setzt
 sich aus unabhängigen Fachleuten zusammen, die aufgrund der von der
 Konferenz angenommenen Aufgabenstellung ernannt werden;
@@ -884,22 +865,22 @@ Um die wirksame Arbeitsweise dieses Übereinkommens zu gewährleisten, setzt sic
 der Exekutivrat unter besonderer Berücksichtigung einer gerechten geographischen
 Verteilung, der Bedeutung der chemischen Industrie sowie der politischen und
 Sicherheitsinteressen wie folgt zusammen:
-a)
 
 18
-
-neun Vertragsstaaten aus Afrika, die von den in dieser Region ansässigen
-Vertragsstaaten bestimmt werden. Es gilt als vereinbart, dass als Grundlage
-für diese Bestimmung in der Regel drei von diesen neun Vertragsstaaten
-aufgrund international gemeldeter und veröffentlichter Daten die Vertrags-
 
 Chemiewaffenübereinkommen
 
 0.515.08
 
-staaten mit der bedeutendsten nationalen chemischen Industrie in der Region
+a)
+
+neun Vertragsstaaten aus Afrika, die von den in dieser Region ansässigen
+Vertragsstaaten bestimmt werden. Es gilt als vereinbart, dass als Grundlage
+für diese Bestimmung in der Regel drei von diesen neun Vertragsstaaten
+aufgrund international gemeldeter und veröffentlichter Daten die Vertragsstaaten mit der bedeutendsten nationalen chemischen Industrie in der Region
 sind; ausserdem vereinbart die regionale Gruppe auch weitere regionale Faktoren, die für die Bestimmung dieser drei Mitglieder zu berücksichtigen
 sind;
+
 b)
 
 neun Vertragsstaaten aus Asien, die von den in dieser Region ansässigen
@@ -930,21 +911,13 @@ e)
 zehn Vertragsstaaten aus der Gruppe der westeuropäischen und anderen
 Staaten, die von den in dieser Region ansässigen Vertragsstaaten bestimmt
 werden. Es gilt als vereinbart, dass als Grundlage für diese Bestimmung in
-der Regel fünf von diesen zehn Vertragsstaaten aufgrund international
-gemeldeter und veröffentlichter Daten die Vertragsstaaten mit der bedeutendsten nationalen chemischen Industrie in der Region sind; ausserdem vereinbart die regionale Gruppe auch weitere regionale Faktoren, die für die
+der Regel fünf von diesen zehn Vertragsstaaten aufgrund international gemeldeter und veröffentlichter Daten die Vertragsstaaten mit der bedeutendsten nationalen chemischen Industrie in der Region sind; ausserdem vereinbart die regionale Gruppe auch weitere regionale Faktoren, die für die
 Bestimmung dieser fünf Mitglieder zu berücksichtigen sind;
 
 f)
 
-ein weiterer Vertragsstaat, der von den in den Regionen Asien sowie Lateinamerika und der Karibik ansässigen Vertragsstaaten der Reihe nach
-bestimmt wird. Es gilt als vereinbart, dass als Grundlage für die Bestimmung
+ein weiterer Vertragsstaat, der von den in den Regionen Asien sowie Lateinamerika und der Karibik ansässigen Vertragsstaaten der Reihe nach bestimmt wird. Es gilt als vereinbart, dass als Grundlage für die Bestimmung
 dieses Mitglieds der Grundsatz der Rotation angewendet wird.
-
-(24) Bei der ersten Wahl in den Exekutivrat werden 20 Mitglieder für eine Amtszeit
-von einem Jahr gewählt; hierbei ist das in Absatz 23 beschriebene Zahlenverhältnis
-zu beachten.
-(25) Nach vollständiger Durchführung der Artikel IV und V kann die Konferenz auf
-Ersuchen der Mehrheit der Mitglieder des Exekutivrats dessen Zusammensetzung im
 
 19
 
@@ -952,6 +925,11 @@ Ersuchen der Mehrheit der Mitglieder des Exekutivrats dessen Zusammensetzung im
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
+(24) Bei der ersten Wahl in den Exekutivrat werden 20 Mitglieder für eine Amtszeit
+von einem Jahr gewählt; hierbei ist das in Absatz 23 beschriebene Zahlenverhältnis
+zu beachten.
+(25) Nach vollständiger Durchführung der Artikel IV und V kann die Konferenz auf
+Ersuchen der Mehrheit der Mitglieder des Exekutivrats dessen Zusammensetzung im
 Licht von Entwicklungen überprüfen, die sich auf die in Absatz 23 bezeichneten und
 die Zusammensetzung des Exekutivrats bestimmenden Grundsätze beziehen.
 (26) Der Exekutivrat arbeitet seine Geschäftsordnung aus und legt sie der Konferenz zur Genehmigung vor.
@@ -972,6 +950,9 @@ ordnungsgemäss und ohne Unterbrechung durchgeführt werden.
 zusammen und erleichtert auf Ersuchen der Vertragsstaaten die Konsultationen und
 die Zusammenarbeit zwischen ihnen.
 (32) Der Exekutivrat
+
+20
+
 a)
 
 prüft den Entwurf des Programms und des Haushalts der Organisation und
@@ -987,19 +968,17 @@ c)
 trifft Vorkehrungen für die Tagungen der Konferenz; insbesondere arbeitet
 er die vorläufige Tagesordnung aus.
 
+Chemiewaffenübereinkommen
+
+0.515.08
+
 (33) Der Exekutivrat kann die Einberufung einer ausserordentlichen Tagung der
 Konferenz beantragen.
 (34) Der Exekutivrat
 a)
 
-20
-
 trifft im Namen der Organisation und vorbehaltlich der vorherigen Genehmigung durch die Konferenz Vereinbarungen oder Regelungen mit Staaten und
 internationalen Organisationen;
-
-Chemiewaffenübereinkommen
-
-0.515.08
 
 b)
 
@@ -1043,6 +1022,13 @@ D. Das Technische Sekretariat
 der Wahrnehmung ihrer Aufgaben. Das Technische Sekretariat führt die in diesem
 Übereinkommen vorgesehenen Verifikationsmassnahmen durch. Es nimmt die übrigen ihm durch das Übereinkommen übertragenen Aufgaben sowie die Aufgaben
 wahr, die ihm von der Konferenz und vom Exekutivrat zugewiesen werden.
+
+21
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
 (38) Das Technische Sekretariat
 a)
 
@@ -1059,16 +1045,9 @@ c)
 
 leistet der Konferenz, dem Exekutivrat und Nebenorganen verwaltungsmässige und technische Hilfe;
 
-21
-
-0.515.08
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
-
 d)
 
-richtet im Namen der Organisation Mitteilungen über Angelegenheiten
-bezüglich der Durchführung dieses Übereinkommens an die Vertragsstaaten
+richtet im Namen der Organisation Mitteilungen über Angelegenheiten bezüglich der Durchführung dieses Übereinkommens an die Vertragsstaaten
 und nimmt von diesen entsprechende Mitteilungen entgegen;
 
 e)
@@ -1103,6 +1082,13 @@ Kenntnis gelangt sind und die es durch seine Konsultationen mit dem betreffenden
 Vertragsstaat nicht hat ausräumen oder klären können.
 (41) Das Technische Sekretariat besteht aus einem Generaldirektor, der dessen Leiter und höchster Verwaltungsbeamter ist, sowie aus Inspektoren und dem gegebenenfalls benötigten wissenschaftlichen, technischen und sonstigen Personal.
 (42) Das Inspektorat ist Teil des Technischen Sekretariats; es untersteht der Aufsicht des Generaldirektors.
+
+22
+
+Chemiewaffenübereinkommen
+
+0.515.08
+
 (43) Der Generaldirektor wird von der Konferenz auf Empfehlung des Exekutivrats
 für eine Amtszeit von vier Jahren ernannt, die einmal verlängert werden kann.
 (44) Der Generaldirektor ist gegenüber der Konferenz und dem Exekutivrat für die
@@ -1111,17 +1097,9 @@ Technischen Sekretariats verantwortlich. Bei der Einstellung des Personals und d
 Festsetzung der Dienstverhältnisse ist vorrangig der Notwendigkeit Rechnung zu
 tragen, dass ein Höchstmass an Leistungsfähigkeit, fachlicher Eignung und Ehrenhaftigkeit gewährleistet ist. Nur Staatsangehörige der Vertragsstaaten dürfen als
 Inspektoren oder als sonstiges Fach- und Büropersonal tätig sein. Die Bedeutung
-
-22
-
-Chemiewaffenübereinkommen
-
-0.515.08
-
 einer Auswahl des Personals auf möglichst breiter geographischer Grundlage ist
 gebührend zu berücksichtigen. Bei der Einstellung ist von dem Grundsatz auszugehen, dass das Personal auf das Mindestmass beschränkt bleibt, das für die ordnungsgemässe Wahrnehmung der Verantwortlichkeiten des Technischen Sekretariats erforderlich ist.
-(45) Der Generaldirektor ist für die Organisation und die Arbeitsweise des in
-Absatz 21 Buchstabe h bezeichneten wissenschaftlichen Beirats verantwortlich. Der
+(45) Der Generaldirektor ist für die Organisation und die Arbeitsweise des in Absatz 21 Buchstabe h bezeichneten wissenschaftlichen Beirats verantwortlich. Der
 Generaldirektor ernennt in Absprache mit den Vertragsstaaten die Mitglieder des
 wissenschaftlichen Beirats, die diesem in persönlicher Eigenschaft angehören. Die
 Mitglieder des Beirats werden aufgrund ihres Fachwissens auf den für die Durchführung dieses Übereinkommens massgeblichen besonderen Wissenschaftsgebieten
@@ -1141,19 +1119,21 @@ Hoheitsgewalt oder Kontrolle eines Vertragsstaats die für die Wahrnehmung ihrer
 Aufgaben erforderliche Rechts- und Geschäftsfähigkeit und geniesst die dafür notwendigen Vorrechte und Immunitäten.
 (49) Die Delegierten der Vertragsstaaten mit ihren Stellvertretern und Beratern, die
 in den Exekutivrat ernannten Vertreter mit ihren Stellvertretern und Beratern, der
-Generaldirektor und das Personal der Organisation geniessen die für die unabhängige Wahrnehmung ihrer Aufgaben im Zusammenhang mit der Organisation erforderlichen Vorrechte und Immunitäten.
-(50) Die Rechts- und Geschäftsfähigkeit, die Vorrechte und Immunitäten, auf die in
-diesem Artikel Bezug genommen wird, werden in Vereinbarungen zwischen der
-Organisation und den Vertragsstaaten sowie in Abkommen zwischen der Organisation und dem Staat, in dem sich der Sitz der Organisation befindet, festgelegt. Diese
-Vereinbarungen und Abkommen werden nach Absatz 21 Buchstabe i von der Konferenz geprüft und genehmigt.
-(51) Unbeschadet der Absätze 48 und 49 geniessen der Generaldirektor und das
-Personal des Technischen Sekretariats während der Durchführung von Verifikations23
+Generaldirektor und das Personal der Organisation geniessen die für die unabhän-
+
+23
 
 0.515.08
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-tätigkeiten die in Teil II Abschnitt B des Verifikationsanhangs genannten Vorrechte
+gige Wahrnehmung ihrer Aufgaben im Zusammenhang mit der Organisation erforderlichen Vorrechte und Immunitäten.
+(50) Die Rechts- und Geschäftsfähigkeit, die Vorrechte und Immunitäten, auf die in
+diesem Artikel Bezug genommen wird, werden in Vereinbarungen zwischen der
+Organisation und den Vertragsstaaten sowie in Abkommen zwischen der Organisation und dem Staat, in dem sich der Sitz der Organisation befindet, festgelegt. Diese
+Vereinbarungen und Abkommen werden nach Absatz 21 Buchstabe i von der Konferenz geprüft und genehmigt.
+(51) Unbeschadet der Absätze 48 und 49 geniessen der Generaldirektor und das
+Personal des Technischen Sekretariats während der Durchführung von Verifikationstätigkeiten die in Teil II Abschnitt B des Verifikationsanhangs genannten Vorrechte
 und Immunitäten.
 Art. IX
 
@@ -1177,12 +1157,16 @@ zweifelhaft betrachtet werden kann, zu Bedenken Anlass gibt. Solche Vereinbarung
 des Übereinkommens unberührt.
 Verfahren bei einem Ersuchen um Klarstellung
 (3) Ein Vertragsstaat hat das Recht, den Exekutivrat zu ersuchen, bei der Klarstellung einer Lage zu helfen, die als zweifelhaft betrachtet werden kann oder die zu
-Bedenken über die Einhaltung dieses Übereinkommens durch einen anderen Vertragsstaat Anlass gibt. Der Exekutivrat legt in seinem Besitz befindliche diesbezügliche geeignete Informationen vor.
-(4) Ein Vertragsstaat hat das Recht, den Exekutivrat zu ersuchen, von einem anderen Vertragsstaat die Klarstellung einer Lage zu erwirken, die als zweifelhaft
-betrachtet werden kann oder die zu Bedenken über die Nichteinhaltung dieses Übereinkommens durch den Vertragsstaat Anlass gibt. In solchem Fall gilt folgendes:
+Bedenken über die Einhaltung dieses Übereinkommens durch einen anderen Ver-
 
 24
 
+Chemiewaffenübereinkommen
+
+0.515.08
+
+tragsstaat Anlass gibt. Der Exekutivrat legt in seinem Besitz befindliche diesbezügliche geeignete Informationen vor.
+(4) Ein Vertragsstaat hat das Recht, den Exekutivrat zu ersuchen, von einem anderen Vertragsstaat die Klarstellung einer Lage zu erwirken, die als zweifelhaft betrachtet werden kann oder die zu Bedenken über die Nichteinhaltung dieses Übereinkommens durch den Vertragsstaat Anlass gibt. In solchem Fall gilt folgendes:
 a)
 
 Der Exekutivrat leitet das Ersuchen um Klarstellung spätestens 24 Stunden
@@ -1192,10 +1176,6 @@ b)
 
 der ersuchte Vertragsstaat legt dem Exekutivrat so bald wie möglich, spätestens jedoch zehn Tage nach Eingang des Ersuchens, die Klarstellung vor;
 
-Chemiewaffenübereinkommen
-
-0.515.08
-
 c)
 
 der Exekutivrat nimmt von der Klarstellung Kenntnis und übermittelt sie
@@ -1204,8 +1184,7 @@ dem ersuchenden Vertragsstaat spätestens 24 Stunden nach ihrem Eingang;
 d)
 
 hält der ersuchende Vertragsstaat die Klarstellung für unzulänglich, so hat er
-das Recht, den Exekutivrat zu ersuchen, von dem ersuchten Vertragsstaat
-eine weitere Klarstellung zu erhalten;
+das Recht, den Exekutivrat zu ersuchen, von dem ersuchten Vertragsstaat eine weitere Klarstellung zu erhalten;
 
 e)
 
@@ -1223,8 +1202,7 @@ Klarstellung für unbefriedigend, so hat er das Recht, eine ausserordentliche
 Tagung des Exekutivrats zu beantragen, an der betroffene Vertragsstaaten,
 die nicht Mitglieder des Exekutivrats sind, teilzunehmen berechtigt sind. Auf
 dieser ausserordentlichen Tagung prüft der Exekutivrat die Angelegenheit;
-er kann jede Massnahme empfehlen, die er zur Bereinigung der Lage für
-angebracht hält.
+er kann jede Massnahme empfehlen, die er zur Bereinigung der Lage für angebracht hält.
 
 (5) Ein Vertragsstaat hat ferner das Recht, den Exekutivrat um Klarstellung einer
 Lage zu ersuchen, die als zweifelhaft betrachtet wird oder die zu Bedenken über die
@@ -1237,7 +1215,15 @@ Nichteinhaltung nicht innerhalb von 60 Tagen beseitigt, nachdem dem Exekutivrat
 das Ersuchen um Klarstellung vorgelegt wurde, oder ist dieser Vertragsstaat der
 Auffassung, dass seine Zweifel eine dringende Prüfung rechtfertigen, so ist er unbeschadet seines Rechts, um eine Verdachtsinspektion zu ersuchen, berechtigt, nach
 Artikel VIII Absatz 12 Buchstabe c eine ausserordentliche Tagung der Konferenz zu
-beantragen. Auf dieser ausserordentlichen Tagung prüft die Konferenz die Angelegenheit; sie kann jede Massnahme empfehlen, die sie zur Bereinigung der Lage für
+beantragen. Auf dieser ausserordentlichen Tagung prüft die Konferenz die Angele-
+
+25
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+genheit; sie kann jede Massnahme empfehlen, die sie zur Bereinigung der Lage für
 angebracht hält.
 Verfahren bei Verdachtsinspektionen
 (8) Jeder Vertragsstaat hat das Recht, um eine Verdachtsinspektion vor Ort jeder
@@ -1246,18 +1232,11 @@ unter der Hoheitsgewalt oder Kontrolle eines anderen Vertragsstaats ausschliessl
 zum Zweck der Klarstellung oder Lösung von Fragen über die mögliche Nichteinhaltung dieses Übereinkommens zu ersuchen und diese Inspektion unverzüglich
 nach Massgabe des Verifikationsanhangs an irgendeinem Ort von einem Inspektionsteam durchführen zu lassen, das vom Generaldirektor bestellt wird.
 (9) Jeder Vertragsstaat ist verpflichtet, dafür zu sorgen, dass das Inspektionsersuchen nicht den Rahmen dieses Übereinkommens überschreitet und dass mit dem
-25
-
-0.515.08
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
-
 Inspektionsersuchen alle sachdienlichen Informationen beigebracht werden, auf
 deren Grundlage Bedenken über eine mögliche Nichteinhaltung des Übereinkommens, wie im Verifikationsanhang festgelegt ist, entstanden sind. Jeder Vertragsstaat
 unterlässt unbegründete Inspektionsersuchen in dem Bemühen, Missbrauch zu
 vermeiden. Eine Verdachtsinspektion wird ausschliesslich zu dem Zweck durchgeführt, Tatsachen über eine mögliche Nichteinhaltung festzustellen.
-(10) Um die Einhaltung dieses Übereinkommens zu überprüfen, erlaubt jeder Vertragsstaat dem Technischen Sekretariat, die Verdachtsinspektion vor Ort nach
-Absatz 8 durchzuführen.
+(10) Um die Einhaltung dieses Übereinkommens zu überprüfen, erlaubt jeder Vertragsstaat dem Technischen Sekretariat, die Verdachtsinspektion vor Ort nach Absatz 8 durchzuführen.
 (11) Aufgrund eines Ersuchens um eine Verdachtsinspektion einer Einrichtung oder
 eines Standorts und nach den im Verifikationsanhang vorgesehenen Verfahren hat
 ein inspizierter Vertragsstaat
@@ -1269,9 +1248,7 @@ das Inspektionsteam in die Lage zu versetzen, seinen Auftrag zu erfüllen;
 
 b)
 
-die Verpflichtung, Zugang zum Inneren des im Ersuchen genannten
-Betriebsgeländes ausschliesslich zu dem Zweck zu gewähren, Tatsachen in
-Bezug auf die Bedenken wegen einer möglichen Nichteinhaltung des Übereinkommens festzustellen;
+die Verpflichtung, Zugang zum Inneren des im Ersuchen genannten Betriebsgeländes ausschliesslich zu dem Zweck zu gewähren, Tatsachen in Bezug auf die Bedenken wegen einer möglichen Nichteinhaltung des Übereinkommens festzustellen;
 
 c)
 
@@ -1281,6 +1258,9 @@ mit diesem Übereinkommen nicht im Zusammenhang stehen, preisgegeben
 werden.
 
 (12) Für die Teilnahme eines Beobachters gilt folgendes:
+
+26
+
 a)
 
 Der ersuchende Vertragsstaat darf, vorbehaltlich der Einwilligung des inspizierten Vertragsstaats, einen Vertreter entsenden, der Staatsangehöriger des
@@ -1292,7 +1272,11 @@ b)
 Der inspizierte Vertragsstaat gewährt sodann dem Beobachter Zugang nach
 Massgabe des Verifikationsanhangs.
 
+Chemiewaffenübereinkommen
+
 c)
+
+0.515.08
 
 Der inspizierte Vertragsstaat lässt in der Regel den vorgeschlagenen Beobachter zu; lehnt er ihn jedoch ab, so wird diese Tatsache im Schlussbericht
 festgehalten.
@@ -1303,13 +1287,6 @@ sofortigen Erledigung vor.
 in Teil X Absatz 4 des Verifikationsanhangs genannten Voraussetzungen erfüllt;
 falls notwendig, hilft er dem ersuchenden Vertragsstaat, das Inspektionsersuchen
 entsprechend abzufassen. Sobald das Inspektionsersuchen die vorgegebenen Voraussetzungen erfüllt, beginnen die Vorbereitungen für die Verdachtsinspektion.
-
-26
-
-Chemiewaffenübereinkommen
-
-0.515.08
-
 (15) Der Generaldirektor übermittelt dem inspizierten Vertragsstaat das Inspektionsersuchen spätestens zwölf Stunden vor der geplanten Ankunft des Inspektionsteams am Punkt der Einreise.
 (16) Nachdem der Exekutivrat das Inspektionsersuchen erhalten hat, nimmt er
 Kenntnis von den Handlungen des Generaldirektors bezüglich des Ersuchens und
@@ -1317,12 +1294,9 @@ verfolgt die Angelegenheit während des gesamten Inspektionsverfahrens. Seine
 Ausführungen dürfen den Inspektionsvorgang jedoch nicht verzögern.
 (17) Der Exekutivrat kann spätestens zwölf Stunden, nachdem er das Inspektionsersuchen erhalten hat, mit Dreiviertelmehrheit aller seiner Mitglieder beschliessen,
 dass die Inspektion nicht vorgenommen wird, wenn er der Auffassung ist, dass das
-Ersuchen nicht stichhaltig, sondern missbräuchlich ist oder, wie in Absatz 8
-beschrieben, ganz eindeutig den Rahmen dieses Übereinkommens überschreitet.
-Weder der ersuchende noch der inspizierte Vertragsstaat nehmen an der Beschlussfassung teil. Fasst der Exekutivrat einen Beschluss gegen die Verdachtsinspektion,
-so werden die Vorbereitungen eingestellt und keine weiteren Handlungen bezüglich
-des Inspektionsersuchens vorgenommen; die betroffenen Vertragsstaaten werden
-entsprechend unterrichtet.
+Ersuchen nicht stichhaltig, sondern missbräuchlich ist oder, wie in Absatz 8 beschrieben, ganz eindeutig den Rahmen dieses Übereinkommens überschreitet. Weder der ersuchende noch der inspizierte Vertragsstaat nehmen an der Beschlussfassung teil. Fasst der Exekutivrat einen Beschluss gegen die Verdachtsinspektion, so
+werden die Vorbereitungen eingestellt und keine weiteren Handlungen bezüglich des
+Inspektionsersuchens vorgenommen; die betroffenen Vertragsstaaten werden entsprechend unterrichtet.
 (18) Der Generaldirektor erteilt einen Inspektionsauftrag für die Durchführung der
 Verdachtsinspektion. Der Inspektionsauftrag ist das in praktische Anordnungen
 umgesetzte Inspektionsersuchen nach den Absätzen 8 und 9; er entspricht dem
@@ -1336,6 +1310,13 @@ Verdachtsinspektion und erleichtert seine Aufgabe. Schlägt der inspizierte Vert
 deren Hilfe die Einhaltung dieses Übereinkommens bewiesen werden kann, als den
 uneingeschränkten und umfassenden Zugang vor, so bemüht er sich nach besten
 Kräften, durch Konsultationen mit dem Inspektionsteam eine Einigung über die
+
+27
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
 Modalitäten, für die Feststellung der Tatsachen herbeizuführen, welche beweisen,
 dass er das Übereinkommen einhält.
 (21) Der Schlussbericht enthält die festgestellten Tatsachen sowie eine Bewertung
@@ -1344,13 +1325,6 @@ wurden. Der Generaldirektor übermittelt den Schlussbericht des Inspektionsteams
 umgehend dem ersuchenden Vertragsstaat, dem inspizierten Vertragsstaat, dem
 Exekutivrat und allen anderen Vertragsstaaten. Der Generaldirektor übermittelt ferner dem Exekutivrat sogleich die Bewertungen des ersuchenden und des inspizierten
 Vertragsstaats sowie die Auffassungen anderer Vertragsstaaten, die dem Generaldirektor für diesen Zweck zugeleitet werden können, und stellt sie dann allen anderen Vertragsstaaten zur Verfügung.
-
-27
-
-0.515.08
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
-
 (22) Der Exekutivrat überprüft den Schlussbericht des Inspektionsteams, sobald er
 ihm vorliegt, im Einklang mit seinen Befugnissen und Aufgaben; er greift alle
 Bedenken auf, die sich auf folgende Fragen beziehen:
@@ -1382,13 +1356,19 @@ Art. X
 Hilfeleistung und Schutz gegen chemische Waffen
 
 (1) Im Sinne dieses Artikels bedeutet «Hilfeleistung» die Koordinierung und die
-Gewährung von Schutz gegen chemische Waffen für die Vertragsstaaten; sie
-umfasst unter anderem folgendes: Nachweisgeräte und Alarmsysteme, Schutzausrüstungen, Entgiftungsausrüstungen und Entgiftungsmittel, medizinische Gegenmittel
+Gewährung von Schutz gegen chemische Waffen für die Vertragsstaaten; sie umfasst unter anderem folgendes: Nachweisgeräte und Alarmsysteme, Schutzausrüstungen, Entgiftungsausrüstungen und Entgiftungsmittel, medizinische Gegenmittel
 und Behandlungen sowie Beratung über jede dieser Schutzmassnahmen.
 (2) Dieses Übereinkommen ist nicht so auszulegen, als beeinträchtige es das Recht
 eines Vertragsstaats, Mittel zum Schutz gegen chemische Waffen für nach diesem
 Übereinkommen nicht verbotene Zwecke zu erforschen, zu entwickeln, herzustellen,
 zu erwerben, weiterzugeben oder einzusetzen.
+
+28
+
+Chemiewaffenübereinkommen
+
+0.515.08
+
 (3) Jeder Vertragsstaat verpflichtet sich, einen möglichst umfangreichen Austausch
 von Ausrüstung, Material sowie wissenschaftlichen und technischen Informationen
 über Mittel zum Schutz gegen chemische Waffen zu erleichtern, und er hat das
@@ -1398,15 +1378,7 @@ mit Schutzmassnahmen übermittelt jeder Vertragsstaat dem Technischen Sekretaria
 jedes Jahr Informationen über seine Programme in Übereinstimmung mit den von
 der Konferenz nach Artikel VIII Absatz 21 Buchstabe i zu prüfenden und zu genehmigenden Verfahren.
 (5) Das Technische Sekretariat richtet spätestens 180 Tage nach Inkrafttreten dieses
-Übereinkommens eine Datenbank ein mit frei zugänglichen Informationen über verschiedene Mittel zum Schutz gegen chemische Waffen sowie mit den von den Ver-
-
-28
-
-Chemiewaffenübereinkommen
-
-0.515.08
-
-tragsstaaten beschafften Informationen und unterhält die Datenbank zur Benutzung
+Übereinkommens eine Datenbank ein mit frei zugänglichen Informationen über verschiedene Mittel zum Schutz gegen chemische Waffen sowie mit den von den Vertragsstaaten beschafften Informationen und unterhält die Datenbank zur Benutzung
 durch jeden ersuchenden Vertragsstaat.
 Das Technische Sekretariat holt auch im Rahmen der ihm zur Verfügung stehenden
 Mittel auf Ersuchen eines Vertragsstaats Sachverständigengutachten ein und hilft
@@ -1449,23 +1421,21 @@ c)
 
 dass er durch Handlungen oder Tätigkeiten eines Staates bedroht wird, die
 für die Vertragsstaaten nach Artikel I verboten sind.
-
-(9) Das Ersuchen, das durch sachdienliche Informationen begründet wird, ist beim
-Generaldirektor einzureichen; dieser übermittelt es sofort dem Exekutivrat und allen
-Vertragsstaaten. Der Generaldirektor leitet das Ersuchen sofort an die Vertragsstaaten weiter, die angeboten haben, nach Absatz 7 Buchstaben b und c gegenüber dem
-betroffenen Vertragsstaat spätestens 12 Stunden nach Eingang des Ersuchens
-Soforthilfemassnahmen bei einem Einsatz von chemischen Waffen oder von Mitteln
-zur Bekämpfung von Unruhen als Mittel der Kriegsführung beziehungsweise humanitäre Hilfe bei einer ernsthaften Bedrohung durch den Einsatz von chemischen
-Waffen oder von Mitteln zur Bekämpfung von Unruhen als Mittel der Kriegführung
-einzuleiten. Der Generaldirektor leitet spätestens 24 Stunden nach Eingang des
-Ersuchens eine Untersuchung ein, auf die sich die später zu ergreifenden weiteren
-Massnahmen stützen sollen. Er schliesst die Untersuchung innerhalb von 72 Stunden
 29
 
 0.515.08
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
+(9) Das Ersuchen, das durch sachdienliche Informationen begründet wird, ist beim
+Generaldirektor einzureichen; dieser übermittelt es sofort dem Exekutivrat und allen
+Vertragsstaaten. Der Generaldirektor leitet das Ersuchen sofort an die Vertragsstaaten weiter, die angeboten haben, nach Absatz 7 Buchstaben b und c gegenüber dem
+betroffenen Vertragsstaat spätestens 12 Stunden nach Eingang des Ersuchens Soforthilfemassnahmen bei einem Einsatz von chemischen Waffen oder von Mitteln
+zur Bekämpfung von Unruhen als Mittel der Kriegsführung beziehungsweise humanitäre Hilfe bei einer ernsthaften Bedrohung durch den Einsatz von chemischen
+Waffen oder von Mitteln zur Bekämpfung von Unruhen als Mittel der Kriegführung
+einzuleiten. Der Generaldirektor leitet spätestens 24 Stunden nach Eingang des
+Ersuchens eine Untersuchung ein, auf die sich die später zu ergreifenden weiteren
+Massnahmen stützen sollen. Er schliesst die Untersuchung innerhalb von 72 Stunden
 ab und leitet dem Exekutivrat einen Bericht zu. Ist für den Abschluss der Untersuchung mehr Zeit erforderlich, so wird innerhalb derselben Frist ein Zwischenbericht vorgelegt. Die für die Untersuchung benötigte zusätzliche Frist darf 72 Stunden nicht überschreiten. Sie kann jedoch durch ähnliche Fristen weiter verlängert
 werden. Am Ende jeder zusätzlicher Frist wird dem Exekutivrat ein Bericht vorgelegt. Die Untersuchung stellt gegebenenfalls und im Einklang mit dem Ersuchen
 und den beigefügten Informationen die mit dem Ersuchen zusammenhängenden
@@ -1474,8 +1444,7 @@ massgeblichen Tatsachen sowie die Art und den Umfang der erforderlichen zusätzl
 24 Stunden beschliesst er mit einfacher Mehrheit über die Frage, ob das Technische
 Sekretariat angewiesen werden soll, zusätzliche Hilfe zu leisten. Das Technische
 Sekretariat übermittelt den Untersuchungsbericht und den vom Exekutivrat getroffenen Beschluss sofort allen Vertragsstaaten und einschlägigen internationalen
-Organisationen. Auf entsprechenden Beschluss des Exekutivrats leistet der Generaldirektor sofort Hilfe. Zu diesem Zweck kann der Generaldirektor mit dem ersuchenden
-Vertragsstaat, mit anderen Vertragsstaaten und mit einschlägigen internationalen
+Organisationen. Auf entsprechenden Beschluss des Exekutivrats leistet der Generaldirektor sofort Hilfe. Zu diesem Zweck kann der Generaldirektor mit dem ersuchenden Vertragsstaat, mit anderen Vertragsstaaten und mit einschlägigen internationalen
 Organisationen zusammenarbeiten. Die Vertragsstaaten bemühen sich nach besten
 Kräften, Hilfe zu leisten.
 (11) Ergeben sich aus den aufgrund der laufenden Untersuchung zur Verfügung
@@ -1493,6 +1462,12 @@ Wirtschaftliche und technologische Entwicklung
 wirtschaftlichen oder technologischen Entwicklung der Vertragsstaaten und der
 internationalen Zusammenarbeit im Bereich der Tätigkeiten auf chemischem Gebiet
 für nach diesem Übereinkommen nicht verbotene Zwecke vermieden wird; dazu
+30
+
+Chemiewaffenübereinkommen
+
+0.515.08
+
 zählt der internationale Austausch wissenschaftlicher und technischer Informationen
 sowie von Chemikalien und Ausrüstungen zur Produktion, zur Verarbeitung und
 zum Einsatz von Chemikalien für nach diesem Übereinkommen nicht verbotene
@@ -1501,29 +1476,21 @@ Zwecke.
 anwendbaren Regeln des Völkerrechts gilt für die Vertragsstaaten folgendes:
 a)
 
-30
-
 Sie haben das Recht, einzeln oder gemeinsam Chemikalien zu erforschen, zu
 entwickeln, zu produzieren, zu erwerben, zurückzuhalten, weiterzugeben
 und einzusetzen;
 
-Chemiewaffenübereinkommen
-
-0.515.08
-
 b)
 
 sie verpflichten sich, einen möglichst umfangreichen Austausch von Chemikalien, Ausrüstungen sowie wissenschaftlichen und technischen Informationen im Zusammenhang mit der Weiterentwicklung und Anwendung der
-Chemie für nach diesem Übereinkommen nicht verbotene Zwecke zu
-erleichtern, und sie haben das Recht, sich daran zu beteiligen;
+Chemie für nach diesem Übereinkommen nicht verbotene Zwecke zu erleichtern, und sie haben das Recht, sich daran zu beteiligen;
 
 c)
 
 sie behalten untereinander keine Beschränkungen bei, die mit dem in diesem
 Übereinkommen übernommenen Verpflichtungen unvereinbar sind – auch
 nicht solche aus internationalen Übereinkünften –, welche den Handel mit
-wissenschaftlichen und technischen Kenntnissen beziehungsweise die Entwicklung und Förderung dieser Kenntnisse im Bereich der Chemie für
-industrielle, landwirtschaftliche, forschungsbezogene, medizinische, pharmazeutische oder sonstige friedliche Zwecke einschränken oder behindern
+wissenschaftlichen und technischen Kenntnissen beziehungsweise die Entwicklung und Förderung dieser Kenntnisse im Bereich der Chemie für industrielle, landwirtschaftliche, forschungsbezogene, medizinische, pharmazeutische oder sonstige friedliche Zwecke einschränken oder behindern
 würden;
 
 d)
@@ -1550,17 +1517,18 @@ steht. Bei der Prüfung der nach diesem Absatz zu ergreifenden Massnahmen berüc
 (2) Ist ein Vertragsstaat vom Exekutivrat aufgefordert worden, Massnahmen zur
 Bereinigung einer Lage zu treffen, die hinsichtlich der Einhaltung dieses Übereinkommens durch den Vertragsstaat Probleme aufwirft, und kommt er der Aufforderung innerhalb der festgesetzten Frist nicht nach, so kann die Konferenz unter anderem auf Empfehlung des Exekutivrats die Rechte und Vorrechte des Vertragsstaats
 aus dem Übereinkommen einschränken oder aussetzen, bis er die notwendigen
+31
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
 Schritte unternimmt, um seinen Verpflichtungen aus dem Übereinkommen nachzukommen.
 (3) Kann durch Tätigkeiten, die nach diesem Übereinkommen, insbesondere nach
 Artikel I, verboten sind, schwerer Schaden für Ziel und Zweck dieses Übereinkommens entstehen, so kann die Konferenz den Vertragsstaaten gemeinsame Massnahmen im Einklang mit dem Völkerrecht empfehlen.
 (4) In besonders schwerwiegenden Fällen bringt die Konferenz die Frage samt sachdienlichen Informationen und Schlussfolgerungen der Generalversammlung und
 dem Sicherheitsrat der Vereinten Nationen zur Kenntnis.
-31
-
-0.515.08
 Art. XIII
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 Beziehung zu anderen internationalen Übereinkünften
 
@@ -1580,19 +1548,11 @@ des Übereinkommens und nach Massgabe der Charta der Vereinten Nationen beigeleg
 mehreren Vertragsstaaten und der Organisation eine Streitigkeit über die Auslegung
 oder Anwendung dieses Übereinkommens, so konsultieren die Parteien einander mit
 dem Ziel, eine umgehende Beilegung der Streitigkeit durch Verhandlung oder andere friedliche Mittel ihrer Wahl herbeizuführen, unter anderem durch Inanspruchnahme der geeigneten Organe des Übereinkommens sowie im gegenseitigen Einvernehmen durch Verweisung an den Internationalen Gerichtshof nach Massgabe
-seines Statuts. Die beteiligten Vertragsstaaten halten den Exekutivrat über die
-getroffenen Massnahmen auf dem Laufenden.
+seines Statuts. Die beteiligten Vertragsstaaten halten den Exekutivrat über die getroffenen Massnahmen auf dem Laufenden.
 (3) Der Exekutivrat kann zur Beilegung einer Streitigkeit durch die von ihm für
 zweckmässig erachteten Mittel beitragen, indem er unter anderem seine guten Dienste anbietet, die an der Streitigkeit beteiligten Vertragsstaaten auffordert, das Beilegungsverfahren ihrer Wahl in Gang zu setzen, und für jedes vereinbarte Verfahren
 eine Frist vorschlägt.
-(4) Die Konferenz prüft Fragen im Zusammenhang mit Streitigkeiten, die von Vertragsstaaten aufgeworfen oder ihr durch den Exekutivrat zur Kenntnis gebracht werden. Soweit sie dies für notwendig hält, schafft sie nach Massgabe des Artikels VIII
-Absatz 21 Buchstabe f Organe für die Beilegung dieser Streitigkeiten oder betraut
-vorhandene Organe mit dieser Aufgabe.
-(5) Die Konferenz und der Exekutivrat werden unabhängig von einander ermächtigt, den Internationalen Gerichtshof vorbehaltlich der Genehmigung durch die
-Generalversammlung der Vereinten Nationen um ein Gutachten zu einer Rechtsfrage zu ersuchen, die sich im Rahmen der Tätigkeiten der Organisation ergibt. Zwischen der Organisation und den Vereinten Nationen wird zu diesem Zweck im
-Einklang mit Artikel VIII Absatz 34 Buchstabe a eine Vereinbarung getroffen.
-
-6
+(4) Die Konferenz prüft Fragen im Zusammenhang mit Streitigkeiten, die von Vertragsstaaten aufgeworfen oder ihr durch den Exekutivrat zur Kenntnis gebracht wer6
 7
 
 32
@@ -1604,6 +1564,12 @@ Chemiewaffenübereinkommen
 
 0.515.08
 
+den. Soweit sie dies für notwendig hält, schafft sie nach Massgabe des Artikels VIII
+Absatz 21 Buchstabe f Organe für die Beilegung dieser Streitigkeiten oder betraut
+vorhandene Organe mit dieser Aufgabe.
+(5) Die Konferenz und der Exekutivrat werden unabhängig von einander ermächtigt, den Internationalen Gerichtshof vorbehaltlich der Genehmigung durch die
+Generalversammlung der Vereinten Nationen um ein Gutachten zu einer Rechtsfrage zu ersuchen, die sich im Rahmen der Tätigkeiten der Organisation ergibt. Zwischen der Organisation und den Vereinten Nationen wird zu diesem Zweck im
+Einklang mit Artikel VIII Absatz 34 Buchstabe a eine Vereinbarung getroffen.
 (6) Dieser Artikel lässt Artikel IX oder die Bestimmungen über Massnahmen zur
 Bereinigung einer Lage und zur Gewährleistung der Einhaltung, einschliesslich
 Sanktionen, unberührt.
@@ -1634,24 +1600,22 @@ Ja-Stimme abgegeben haben, ratifiziert oder angenommen worden sind.
 
 (4) Um die Durchführbarkeit und Wirksamkeit des Übereinkommens zu gewährleisten, werden die Bestimmungen in den Anhängen in Übereinstimmung mit Absatz 5
 modifiziert, soweit sich die vorgeschlagenen Modifikationen nur auf Angelegenheiten verwaltungsmässiger oder technischer Art beziehen. Auch alle Modifikationen des Anhangs über Chemikalien erfolgen in Übereinstimmung mit Absatz 5. Das
-Verfahren der Modifikation nach Absatz 5 findet keine Anwendung auf die
-Abschnitte A und C des Vertraulichkeitsanhangs, Teil X des Verifikationsanhangs
-und die Begriffsbestimmungen in Teil I des Verifikationsanhangs, die sich ausschliesslich auf Verdachtsinspektionen beziehen.
-(5) Die in Absatz 4 bezeichneten Vorschläge von Modifikationen unterliegen folgenden Verfahren:
-a)
-
-Der Wortlaut der vorgeschlagenen Modifikationen wird dem Generaldirektor
-mit den notwendigen Informationen übermittelt. Jeder Vertragsstaat und der
-Generaldirektor können zur Prüfung des Vorschlags zusätzliche Informationen beibringen. Der Generaldirektor leitet diese Vorschläge und Informatio-
-
+Verfahren der Modifikation nach Absatz 5 findet keine Anwendung auf die Abschnitte A und C des Vertraulichkeitsanhangs, Teil X des Verifikationsanhangs und
 33
 
 0.515.08
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-nen umgehend an alle Vertragsstaaten, den Exekutivrat und den Verwahrer
+die Begriffsbestimmungen in Teil I des Verifikationsanhangs, die sich ausschliesslich auf Verdachtsinspektionen beziehen.
+(5) Die in Absatz 4 bezeichneten Vorschläge von Modifikationen unterliegen folgenden Verfahren:
+a)
+
+Der Wortlaut der vorgeschlagenen Modifikationen wird dem Generaldirektor
+mit den notwendigen Informationen übermittelt. Jeder Vertragsstaat und der
+Generaldirektor können zur Prüfung des Vorschlags zusätzliche Informationen beibringen. Der Generaldirektor leitet diese Vorschläge und Informationen umgehend an alle Vertragsstaaten, den Exekutivrat und den Verwahrer
 weiter;
+
 b)
 
 spätestens 60 Tage nach Eingang des Vorschlags wertet der Generaldirektor
@@ -1680,8 +1644,7 @@ des Absatzes 4 erfüllt, als Sachfrage;
 
 f)
 
-der Generaldirektor notifiziert allen Vertragsstaaten und dem Verwahrer
-jeden aufgrund dieses Absatzes gefassten Beschluss;
+der Generaldirektor notifiziert allen Vertragsstaaten und dem Verwahrer jeden aufgrund dieses Absatzes gefassten Beschluss;
 
 g)
 
@@ -1696,19 +1659,18 @@ Geltungsdauer und Rücktritt
 (2) Jeder Vertragsstaat hat in Ausübung seiner staatlichen Souveränität das Recht,
 von diesem Übereinkommen zurückzutreten, wenn er feststellt, dass aussergewöhnliche, mit dem Gegenstand des Übereinkommens zusammenhängende Ereignisse die
 höchsten Interessen seines Landes gefährden. Er zeigt seinen Rücktritt allen andern
+34
+
+Chemiewaffenübereinkommen
+
+0.515.08
+
 Vertragsstaaten, dem Exekutivrat, dem Verwahrer und dem Sicherheitsrat der Vereinten Nationen 90 Tage im voraus an. Diese Anzeige enthält eine Darlegung der
 aussergewöhnlichen Ereignisse, die nach Auffassung des Vertragsstaats seine höchsten Interessen gefährden.
 (3) Der Rücktritt eines Vertragsstaats von diesem Übereinkommen lässt die Pflicht
 der Staaten, weiterhin die aufgrund einschlägiger Regeln des Völkerrechts, insbesondere des Genfer Protokolls von 1925, übernommenen Verpflichtungen zu
 erfüllen, unberührt.
-
-34
-
-Chemiewaffenübereinkommen
-
 Art. XVII
-
-0.515.08
 
 Status der Anhänge
 
@@ -1752,6 +1714,12 @@ Verwahrer
 
 Der Generalsekretär der Vereinten Nationen wird hiermit zum Verwahrer dieses
 Übereinkommens bestimmt; er hat unter anderem folgende Aufgaben:
+35
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
 a)
 
 Er unterrichtet umgehend alle Unterzeichnerstaaten und alle beitretenden
@@ -1766,12 +1734,8 @@ er übermittelt den Regierungen aller Unterzeichnerstaaten und aller beitretende
 c)
 
 er registriert dieses Übereinkommen nach Artikel 102 der Charta der Vereinten Nationen.
-35
 
-0.515.08
 Art. XXIV
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 Verbindliche Wortlaute
 
@@ -1807,8 +1771,7 @@ Voraussetzungen erfüllt:
 i) sie besitzt eine chemische Struktur, die der anderer in Liste 1 genannter
 toxischer Chemikalien sehr ähnlich ist, und hat oder hat mutmasslich
 vergleichbare Eigenschaften;
-ii) sie besitzt eine tödliche oder handlungsunfähig machende Toxizität
-sowie sonstige Eigenschaften, die sie zum Einsatz als chemische Waffe
+ii) sie besitzt eine tödliche oder handlungsunfähig machende Toxizität sowie sonstige Eigenschaften, die sie zum Einsatz als chemische Waffe
 geeignet machen würden;
 iii) sie ist im letzten Prozessschritt bei der Produktion einer in Liste 1
 genannten toxischen Chemikalie als Vorprodukt verwendbar, gleichviel
@@ -1827,8 +1790,7 @@ a)
 
 Sie stellt ein erhebliches Risiko für Ziel und Zweck dieses Übereinkommens
 dar, weil sie eine tödliche oder handlungsunfähig machende Toxizität sowie
-sonstige Eigenschaften besitzt, die sie zum Einsatz als chemische Waffe
-geeignet machen;
+sonstige Eigenschaften besitzt, die sie zum Einsatz als chemische Waffe geeignet machen;
 
 b)
 
@@ -1863,8 +1825,7 @@ b)
 
 sie stellt anderweitig ein Risiko für Ziel und Zweck dieses Übereinkommens
 dar, weil sie eine tödliche oder handlungsunfähig machende Toxizität sowie
-sonstige Eigenschaften besitzt, die sie zum Einsatz als chemische Waffe
-geeignet machen könnte;
+sonstige Eigenschaften besitzt, die sie zum Einsatz als chemische Waffe geeignet machen könnte;
 
 c)
 
@@ -2170,8 +2131,7 @@ Standorts im Hoheitsgebiet oder an einem anderen Ort unter der Hoheitsgewalt ode
 Kontrolle eines Vertragsstaats, um die ein anderer Vertragsstaat nach Artikel IX
 Absätze 8–25 ersucht hat.
 4. «Bestimmte organische Chemikalie» bedeutet jede Chemikalie aus der Klasse der
-Kohlenstoffverbindungen – ausgenommen Kohlenstoffoxide, -sulfide und Metallkarbonate –, die durch ihre chemische Bezeichnung, ihre Strukturformel, falls
-bekannt, und durch ihre CAS-Nummer, falls zugeordnet, charakterisierbar ist.
+Kohlenstoffverbindungen – ausgenommen Kohlenstoffoxide, -sulfide und Metallkarbonate –, die durch ihre chemische Bezeichnung, ihre Strukturformel, falls bekannt, und durch ihre CAS-Nummer, falls zugeordnet, charakterisierbar ist.
 
 8
 
@@ -2191,19 +2151,14 @@ a)
 «Spezialausrüstung» bedeutet
 i) die Prozessstrasse, einschliesslich jedes Reaktors oder jeder Ausrüstung
 für die Produktsynthese, -trennung oder -reinigung, jede unmittelbar für
-die Wärmeübertragung im letzten Prozessschritt verwendete Ausrüstung, wie etwa in Reaktoren oder bei der Produktabtrennung, sowie
-jede sonstige Ausrüstung, die mit einer in Artikel II Absatz 8 Buchstabe
-a Ziffer i bezeichneten Chemikalie in Berührung gekommen ist oder
-wäre, wenn die Einrichtung in Betrieb wäre;
+die Wärmeübertragung im letzten Prozessschritt verwendete Ausrüstung, wie etwa in Reaktoren oder bei der Produktabtrennung, sowie jede sonstige Ausrüstung, die mit einer in Artikel II Absatz 8 Buchstabe a
+Ziffer i bezeichneten Chemikalie in Berührung gekommen ist oder wäre, wenn die Einrichtung in Betrieb wäre;
 ii) alle Maschinen zum Abfüllen chemischer Waffen;
 iii) jede sonstige Ausrüstung, die eigens für den Betrieb der Einrichtung als
 Einrichtung zur Herstellung chemischer Waffen geplant, gebaut oder
 eingebaut wurde, und zwar im Unterschied zu einer Einrichtung, die
-nach geltenden kommerziellen Industrienormen für Einrichtungen
-gebaut wurde, die keine in Artikel II Absatz 8 Buchstabe a Ziffer i
-bezeichneten Chemikalien oder korrosiven Chemikalien produzieren,
-wie etwa Ausrüstungen aus hochnickelhaltigen Legierungen oder einem
-anderen besonders korrosionsbeständigen Werkstoff, Sonderausrüstung
+nach geltenden kommerziellen Industrienormen für Einrichtungen gebaut wurde, die keine in Artikel II Absatz 8 Buchstabe a Ziffer i bezeichneten Chemikalien oder korrosiven Chemikalien produzieren, wie
+etwa Ausrüstungen aus hochnickelhaltigen Legierungen oder einem anderen besonders korrosionsbeständigen Werkstoff, Sonderausrüstung
 für Abfallüberwachung, Abfallbehandlung, Luftfilterung oder Lösungsmittelrückgewinnung, besondere Sicherheitsumhüllungen und Schutzwände, nicht standardmässige Laboratoriumsausrüstung zum Analysieren toxischer Chemikalien zur Verwendung für chemische Waffen,
 kundenspezifische Prozesssteuerpulte oder ausschliesslich für die Spezialausrüstung bestimmte Ersatzteile.
 
@@ -2244,8 +2199,7 @@ iii) Abwasser-/Abfallbehandlungs-/-entsorgungsbereich;
 iv) Kontroll-/Analytisches Laboratorium;
 v) Erste-Hilfe-Station mit dazugehöriger ärztlicher Abteilung und
 vi) Unterlagen im Zusammenhang mit dem Verbringen der gemeldeten
-Chemikalien und ihrer Vorprodukte beziehungsweise der aus ihnen
-gebildeten Produkte in das Betriebsgelände, innerhalb des Betriebsgeländes und aus dem Betriebsgelände.
+Chemikalien und ihrer Vorprodukte beziehungsweise der aus ihnen gebildeten Produkte in das Betriebsgelände, innerhalb des Betriebsgeländes und aus dem Betriebsgelände.
 
 c)
 
@@ -2285,8 +2239,7 @@ Abschnitt A dieses Anhangs bestellte Person, die den Inspektoren bei einer Inspe
 14. «Inspektionsauftrag» bedeutet die dem Inspektionsteam vom Generaldirektor
 für die Durchführung einer bestimmten Inspektion erteilten Anordnungen.
 15. «Inspektionshandbuch» bedeutet die Zusammenstellung der vom Technischen
-Sekretariat ausgearbeiteten zusätzlichen Verfahren für die Durchführung von
-Inspektionen.
+Sekretariat ausgearbeiteten zusätzlichen Verfahren für die Durchführung von Inspektionen.
 16. «Inspektionsstätte» bedeutet jede Einrichtung oder jeden Bereich, in denen eine
 Inspektion durchgeführt wird und die in der betreffenden Vereinbarung über die
 Einrichtung, in dem Inspektionsersuchen oder -auftrag beziehungsweise in dem
@@ -2336,8 +2289,7 @@ Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 22. «Inspektionsdauer» im Sinne des Artikels IX bedeutet den Zeitraum von dem
 Zeitpunkt an, zu dem das Inspektionsteam Zugang zur Inspektionsstätte hat, bis zu
-dem Zeitpunkt, zu dem es die Stätte wieder verlässt; ausgenommen ist die mit
-Besprechungen vor und nach den Verifikationstätigkeiten verbrachte Zeit.
+dem Zeitpunkt, zu dem es die Stätte wieder verlässt; ausgenommen ist die mit Besprechungen vor und nach den Verifikationstätigkeiten verbrachte Zeit.
 23. «Inspektionsdauer» im Sinne der Artikel IV, V und VI bedeutet den Zeitraum
 vom Eintreffen des Inspektionsteams in der Inspektionsstätte bis zu seiner Abreise
 von der Inspektionsstätte; ausgenommen ist die mit Besprechungen vor und nach
@@ -2403,8 +2355,8 @@ dem sie dem Technischen Sekretariat übermittelt werden.
 (11) Zur wirksamen Wahrnehmung ihrer Aufgaben werden den Inspektoren und
 Inspektionsassistenten die unter den Buchstaben a bis i genannten Vorrechte und
 Immunitäten gewährt. Die Vorrechte und Immunitäten werden den Mitgliedern des
-Inspektionsteams im Interesse dieses Übereinkommens und nicht zu ihrem persönlichen Vorteil gewährt. Die Vorrechte und Immunitäten werden ihnen für den
-gesamten Zeitraum zwischen der Ankunft im Hoheitsgebiet des inspizierten Vertragsstaats oder des Gaststaats und der Abreise von dort und danach für die in Ausübung ihrer amtlichen Aufgaben zuvor vorgenommenen Handlungen gewährt.
+Inspektionsteams im Interesse dieses Übereinkommens und nicht zu ihrem persönlichen Vorteil gewährt. Die Vorrechte und Immunitäten werden ihnen für den gesamten Zeitraum zwischen der Ankunft im Hoheitsgebiet des inspizierten Vertragsstaats oder des Gaststaats und der Abreise von dort und danach für die in Ausübung
+ihrer amtlichen Aufgaben zuvor vorgenommenen Handlungen gewährt.
 
 47
 
@@ -2422,9 +2374,7 @@ b)
 
 Die Wohn- und Büroräume des Inspektionsteams, das Inspektionstätigkeiten
 nach diesem Übereinkommen ausübt, geniessen die Unverletzlichkeit und
-den Schutz, die den Räumlichkeiten der Diplomaten nach Artikel 30
-Absatz 1 des Wiener Übereinkommens über diplomatische Beziehungen
-gewährt werden.
+den Schutz, die den Räumlichkeiten der Diplomaten nach Artikel 30 Absatz 1 des Wiener Übereinkommens über diplomatische Beziehungen gewährt werden.
 
 c)
 
@@ -2477,8 +2427,7 @@ Chemiewaffenübereinkommen
 0.515.08
 
 tungsgegenständen, welche die Mitglieder des Inspektionsteams mitführen, werden
-die in Absatz 11 Buchstaben c und d genannten Vorrechte und Immunitäten
-gewährt.
+die in Absatz 11 Buchstaben c und d genannten Vorrechte und Immunitäten gewährt.
 (13) Unbeschadet ihrer Vorrechte und Immunitäten sind die Mitglieder des Inspektionsteams verpflichtet, die Gesetze und sonstigen Vorschriften des inspizierten
 Vertragsstaats oder des Gaststaats zu beachten; soweit mit ihrem Inspektionsauftrag
 vereinbar, sind sie verpflichtet, sich nicht in die inneren Angelegenheiten des betreffenden Staates einzumischen. Ist der inspizierte Vertragsstaat oder der Gaststaat, der
@@ -2487,8 +2436,7 @@ Vertragsstaat und dem Generaldirektor Konsultationen statt, um festzustellen, ob
 solcher Missbrauch vorliegt, und, wenn ja, um eine Wiederholung zu verhindern.
 (14) Die Immunität der Mitglieder des Inspektionsteams von der Gerichtsbarkeit
 kann vom Generaldirektor in den Fällen aufgehoben werden, in denen nach seiner
-Auffassung die Immunität verhindern würde, dass der Gerechtigkeit Genüge
-geschieht, und in denen sie aufgehoben werden kann, ohne dass die Durchführung
+Auffassung die Immunität verhindern würde, dass der Gerechtigkeit Genüge geschieht, und in denen sie aufgehoben werden kann, ohne dass die Durchführung
 dieses Übereinkommens beeinträchtigt wird. Die Aufhebung muss stets ausdrücklich
 erklärt werden.
 (15) Den Beobachtern werden dieselben Vorrechte und Immunitäten gewährt, die
@@ -2542,14 +2490,12 @@ Dieser Absatz findet keine Anwendung, wenn die Einrichtungen oder Bereiche, die
 inspiziert werden sollen, dem Vertragsstaat gehören.
 Regelungen für die Benutzung nicht planmässig verkehrender Luftfahrzeuge
 (22) Bei Inspektionen nach Artikel IX und bei sonstigen Inspektionen kann ein
-Inspektionsteam, wenn sein rechtzeitiges Eintreffen am Bestimmungsort bei Benutzung planmässig verkehrender gewerblicher Verkehrsmittel nicht möglich ist,
-gezwungen sein, Luftfahrzeuge zu benutzen, die dem Technischen Sekretariat gehören oder von ihm gechartert sind. Spätestens 30 Tage, nachdem dieses Übereinkommen für ihn in Kraft getreten ist, unterrichtet jeder Vertragsstaat das Technische
-Sekretariat über die ständige diplomatische Einfluggenehmigungsnummer für nicht
-planmässig verkehrende Luftfahrzeuge, mit denen das Inspektionsteam und die für
-die Inspektion notwendige Ausrüstung in das Hoheitsgebiet und aus dem Hoheitsgebiet, in dem sich eine Inspektionsstätte befindet, befördert werden. Die Flugstrecken zu und von dem bezeichneten Punkt der Einreise verlaufen auf den festgelegten
-internationalen Luftverkehrsstrassen, die zwischen den Vertragsstaaten und dem
-Technischen Sekretariat als Grundlage für die diplomatische Einfluggenehmigung
-vereinbart worden sind.
+Inspektionsteam, wenn sein rechtzeitiges Eintreffen am Bestimmungsort bei Benutzung planmässig verkehrender gewerblicher Verkehrsmittel nicht möglich ist, gezwungen sein, Luftfahrzeuge zu benutzen, die dem Technischen Sekretariat gehören
+oder von ihm gechartert sind. Spätestens 30 Tage, nachdem dieses Übereinkommen
+für ihn in Kraft getreten ist, unterrichtet jeder Vertragsstaat das Technische Sekretariat über die ständige diplomatische Einfluggenehmigungsnummer für nicht planmässig verkehrende Luftfahrzeuge, mit denen das Inspektionsteam und die für die
+Inspektion notwendige Ausrüstung in das Hoheitsgebiet und aus dem Hoheitsgebiet,
+in dem sich eine Inspektionsstätte befindet, befördert werden. Die Flugstrecken zu
+und von dem bezeichneten Punkt der Einreise verlaufen auf den festgelegten internationalen Luftverkehrsstrassen, die zwischen den Vertragsstaaten und dem Technischen Sekretariat als Grundlage für die diplomatische Einfluggenehmigung vereinbart worden sind.
 
 50
 
@@ -2572,8 +2518,7 @@ genehmigt wird, damit das Inspektionsteam zur vorgesehenen Ankunftszeit am
 Punkt der Einreise eintreffen kann.
 (25) Handelt es sich um ein Luftfahrzeug, das dem Technischen Sekretariat gehört
 oder von ihm gechartert ist, so sorgt der inspizierte Vertragsstaat dafür, dass am
-Punkt der Einreise die vom Technischen Sekretariat für das Luftfahrzeug des
-Inspektionsteams verlangten Erleichterungen für Abstellen, Sicherheit, Wartung und
+Punkt der Einreise die vom Technischen Sekretariat für das Luftfahrzeug des Inspektionsteams verlangten Erleichterungen für Abstellen, Sicherheit, Wartung und
 Treibstoffversorgung zur Verfügung stehen. Diese Luftfahrzeuge brauchen keine
 Lande-, Abflug- oder ähnlichen Gebühren zu entrichten. Das Technische Sekretariat
 trägt die Kosten für Treibstoff, Sicherheit und Wartung.
@@ -2626,10 +2571,9 @@ Notifikation
 Inspektionsteams am Punkt der Einreise und innerhalb der vorgeschriebenen Fristen,
 soweit diese festgesetzt sind, mit, dass er die Absicht hat, eine Inspektion durchzuführen.
 (32) Die Notifikationen des Generaldirektors enthalten folgende Informationen:
+a)
 
 52
-
-a)
 
 die Art der Inspektion;
 
@@ -2753,8 +2697,7 @@ umgehend über den Vertreter des inspizierten Vertragsstaats gestellt. Der Vertr
 des inspizierten Vertragsstaats verschafft dem Inspektionsteam während der Inspektion die für die Beseitigung der Zweifelsfrage notwendige Klarstellung. Bleiben
 Fragen in Bezug auf einen Gegenstand oder ein Gebäude innerhalb der Inspektionsstätte offen, so wird der Gegenstand oder das Gebäude, falls darum ersucht wird,
 fotografiert, damit seine Art und seine Funktion festgestellt werden können. Kann
-die Zweifelsfrage während der Inspektion nicht beseitigt werden, so teilen die
-Inspektoren dies sofort dem Technischen Sekretariat mit. Alle nicht gelösten Fragen,
+die Zweifelsfrage während der Inspektion nicht beseitigt werden, so teilen die Inspektoren dies sofort dem Technischen Sekretariat mit. Alle nicht gelösten Fragen,
 die gegebenen Klarstellungen und ein Abzug jeder Fotografie sind in dem Inspektionsbericht enthalten.
 Entnahme, Behandlung und Analyse von Proben
 (52) Die Vertreter des inspizierten Vertragsstaats oder der inspizierten Einrichtung
@@ -2786,14 +2729,12 @@ der Proben aufzustellen;
 
 b)
 
-die Laboratorien zu bestätigen, die zur Durchführung der verschiedenen
-Arten von Analysen festgelegt sind;
+die Laboratorien zu bestätigen, die zur Durchführung der verschiedenen Arten von Analysen festgelegt sind;
 
 c)
 
 die Standardisierung der Ausrüstung und Verfahren in diesen festgelegten
-Laboratorien, die mobilen Analyseausrüstungen und -verfahren zu überwachen sowie die Qualitätskontrolle und die allgemeinen Normen im
-Zusammenhang mit der Bestätigung dieser Laboratorien, mobilen Ausrüstungen und Verfahren zu überprüfen;
+Laboratorien, die mobilen Analyseausrüstungen und -verfahren zu überwachen sowie die Qualitätskontrolle und die allgemeinen Normen im Zusammenhang mit der Bestätigung dieser Laboratorien, mobilen Ausrüstungen und Verfahren zu überprüfen;
 
 d)
 
@@ -2835,12 +2776,11 @@ G. Berichte
 (62) Spätestens zehn Tage nach der Inspektion fertigen die Inspektoren einen sachlichen Schlussbericht über die von ihnen durchgeführten Tätigkeiten und über ihre
 Feststellungen an. Der Bericht enthält nur Tatsachen, die sich auf die Einhaltung
 dieses Übereinkommens beziehen, wie es im Inspektionsauftrag vorgesehen ist. Der
-Bericht gibt auch Auskunft darüber, wie der inspizierte Vertragsstaat mit dem
-Inspektionsteam zusammengearbeitet hat. Abweichende Bemerkungen von Inspektoren können dem Bericht beigefügt werden. Der Bericht wird vertraulich behandelt.
-(63) Der Schlussbericht wird sofort dem inspizierten Vertragsstaat vorgelegt.
-Etwaige sofort abgegebene schriftliche Stellungnahmen des inspizierten Vertragsstaats zu den Feststellungen werden dem Bericht als Anlage beigefügt. Der
-Schlussbericht mit den Stellungnahmen des inspizierten Vertragsstaats wird dem
-Generaldirektor spätestens 30 Tage nach der Inspektion vorgelegt.
+Bericht gibt auch Auskunft darüber, wie der inspizierte Vertragsstaat mit dem Inspektionsteam zusammengearbeitet hat. Abweichende Bemerkungen von Inspektoren können dem Bericht beigefügt werden. Der Bericht wird vertraulich behandelt.
+(63) Der Schlussbericht wird sofort dem inspizierten Vertragsstaat vorgelegt. Etwaige sofort abgegebene schriftliche Stellungnahmen des inspizierten Vertragsstaats
+zu den Feststellungen werden dem Bericht als Anlage beigefügt. Der Schlussbericht
+mit den Stellungnahmen des inspizierten Vertragsstaats wird dem Generaldirektor
+spätestens 30 Tage nach der Inspektion vorgelegt.
 (64) Sollte der Bericht Unklarheiten enthalten oder sollte sich die Zusammenarbeit
 zwischen der nationalen Behörde und den Inspektoren nicht in der gewünschten
 Weise entwickelt haben, so ersucht der Generaldirektor den Vertragsstaat um Klarstellung.
@@ -2848,8 +2788,7 @@ Weise entwickelt haben, so ersucht der Generaldirektor den Vertragsstaat um Klar
 Sachverhalte vermuten, dass mit diesem Übereinkommen übernommene Verpflichtungen nicht eingehalten worden sind, so unterrichtet der Generaldirektor unverzüglich den Exekutivrat.
 H. Anwendung allgemeiner Bestimmungen
 (66) Dieser Teil findet auf alle aufgrund dieses Übereinkommens vorgenommenen
-Inspektionen Anwendung; soweit die Bestimmungen dieses Teiles von den Bestimmungen für spezielle Arten von Inspektionen in den Teilen III bis XI dieses
-Anhangs abweichen, gehen diese letzteren Bestimmungen vor.
+Inspektionen Anwendung; soweit die Bestimmungen dieses Teiles von den Bestimmungen für spezielle Arten von Inspektionen in den Teilen III bis XI dieses Anhangs abweichen, gehen diese letzteren Bestimmungen vor.
 
 57
 
@@ -2946,8 +2885,7 @@ vor Ort oder eine Besichtigung der Einrichtung. Das Technische Sekretariat melde
 jedes derartige Problem sofort nach seiner Entdeckung dem inspizierten Vertragsstaat; dieser hilft bei der Lösung des Problems mit.
 C. Tätigkeiten vor der Inspektion
 (17) Inspektionen werden dem inspizierten Vertragsstaat, sofern in Absatz 18 nichts
-anderes bestimmt ist, spätestens 24 Stunden vor dem geplanten Eintreffen des
-Inspektionsteams am Punkt der Einreise notifiziert.
+anderes bestimmt ist, spätestens 24 Stunden vor dem geplanten Eintreffen des Inspektionsteams am Punkt der Einreise notifiziert.
 (18) Erstinspektionen werden dem inspizierten Vertragsstaat spätestens 72 Stunden
 vor der voraussichtlichen Ankunftszeit des Inspektionsteams am Punkt der Einreise
 notifiziert.
@@ -3039,25 +2977,21 @@ f)
 
 bei aus Mehrkomponenten bestehenden chemischen Waffen erfolgt die Meldung entsprechend der für binäre chemische Waffen;
 
+61
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
 g)
 
 für jede Chemikalie wird die Form der Lagerung gemeldet, d. h. Munition,
 Tochtermunition, Geräte, Ausrüstungen oder Lagerbehälter und sonstige
 Behälter. Für jede Art der Lagerung werden folgende Angaben gemacht:
-61
-
-0.515.08
-i)
-ii)
-iii)
-iv)
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
-
-Art;
-Grösse oder Kaliber;
-Stückzahl;
-Nenngewicht der chemischen Füllung je Stück;
+i) Art;
+ii) Grösse oder Kaliber;
+iii) Stückzahl;
+iv) Nenngewicht der chemischen Füllung je Stück;
 
 h)
 
@@ -3099,11 +3033,6 @@ Stücke angegeben. Sind nicht alle diese Informationen über die Weitergabe oder
 Entgegennahme chemischer Waffen für die Zeit zwischen dem 1. Januar 1946 und
 dem 1. Januar 1970 verfügbar, so meldet der Vertragsstaat alle ihm noch zugänglichen Informationen und erklärt, aus welchem Grund er keine vollständige Meldung
 abgeben kann.
-Vorlage des allgemeinen Plans für die Vernichtung chemischer Waffen
-(6) Der nach Artikel III Absatz 1 Buchstabe a Ziffer v vorgelegte allgemeine Plan
-für die Vernichtung chemischer Waffen gibt einen Überblick über das gesamte
-innerstaatliche Programm des Vertragsstaats für die Vernichtung chemischer Waffen
-und Informationen über die Bemühungen des Vertragsstaats, die in diesem Überein-
 
 62
 
@@ -3111,7 +3040,11 @@ Chemiewaffenübereinkommen
 
 0.515.08
 
-kommen enthaltenen Vorschriften über die Vernichtung zu erfüllen. Der Plan enthält
+Vorlage des allgemeinen Plans für die Vernichtung chemischer Waffen
+(6) Der nach Artikel III Absatz 1 Buchstabe a Ziffer v vorgelegte allgemeine Plan
+für die Vernichtung chemischer Waffen gibt einen Überblick über das gesamte
+innerstaatliche Programm des Vertragsstaats für die Vernichtung chemischer Waffen
+und Informationen über die Bemühungen des Vertragsstaats, die in diesem Übereinkommen enthaltenen Vorschriften über die Vernichtung zu erfüllen. Der Plan enthält
 folgendes:
 a)
 
@@ -3161,18 +3094,20 @@ bis 49 leicht zugänglich sind.
 (9) Während eine Lagereinrichtung für jede Verbringung chemischer Waffen aus
 der Einrichtung heraus geschlossen bleibt, es sei denn zum Zweck ihrer Vernichtung, kann der Vertragsstaat die für die Unterhaltung der Einrichtung üblichen
 Arbeiten fortsetzen, darunter die übliche Instandhaltung chemischer Waffen, die
+
+63
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
 Sicherheitsüberwachung und die Tätigkeiten im Zusammenhang mit dem persönlichen Schutz sowie die Vorbereitung der chemischen Waffen für ihre Vernichtung.
 (10) Zu den Arbeiten zur Instandhaltung chemischer Waffen gehören nicht
 a)
 
 das Auswechseln eines Kampfstoffs oder eines Munitionskörpers;
 
-63
-
-0.515.08
 b)
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 die Veränderung der ursprünglichen Merkmale der Munition, ihrer Teile
 oder Komponenten.
@@ -3192,28 +3127,30 @@ Reihenfolge der Vernichtung
 Artikel I und den anderen Artikeln enthaltenen Verpflichtungen, einschliesslich der
 Verpflichtungen in Bezug auf die systematische Verifikation vor Ort. Sie berücksichtigt das Interesse der Vertragsstaaten an unverminderter Sicherheit während des
 Vernichtungszeitraums, an Vertrauensbildung zu Beginn der Vernichtungsphase, an
-dem allmählichen Sammeln von Erfahrungen im Verlauf der Vernichtung chemischer Waffen und an der Durchführbarkeit unabhängig von der tatsächlichen
-Zusammensetzung der Lagerbestände und der für die Vernichtung chemischer
-Waffen gewählten Methoden. Die Reihenfolge der Vernichtung beruht auf dem
-Grundsatz der Angleichung.
+dem allmählichen Sammeln von Erfahrungen im Verlauf der Vernichtung chemischer Waffen und an der Durchführbarkeit unabhängig von der tatsächlichen Zusammensetzung der Lagerbestände und der für die Vernichtung chemischer Waffen
+gewählten Methoden. Die Reihenfolge der Vernichtung beruht auf dem Grundsatz
+der Angleichung.
 (16) Zum Zweck der Vernichtung werden die von jedem Vertragsstaat gemeldeten
 chemischen Waffen in drei Kategorien eingeteilt:
 Kategorie 1: Chemische Waffen, die mit Hilfe von Chemikalien der Liste 1
 hergestellt wurden, sowie ihre Teile und Komponenten;
 Kategorie 2: chemische Waffen, die mit Hilfe aller anderen Chemikalien hergestellt wurden, sowie ihre Teile und Komponenten;
-Kategorie 3: nicht verfüllte Munition und Geräte sowie Ausrüstungen, die eigens
-dazu bestimmt sind, im unmittelbaren Zusammenhang mit der Verwendung chemischer Waffen eingesetzt zu werden.
-(17) Jeder Vertragsstaat
-a)
 
 64
 
-beginnt mit der Vernichtung von chemischen Waffen der Kategorie 1 spätestens zwei Jahre nach dem Zeitpunkt, zu dem dieses Übereinkommen für ihn
-
 Chemiewaffenübereinkommen
+
+Kategorie 3:
 
 0.515.08
 
+nicht verfüllte Munition und Geräte sowie Ausrüstungen, die eigens
+dazu bestimmt sind, im unmittelbaren Zusammenhang mit der Verwendung chemischer Waffen eingesetzt zu werden.
+
+(17) Jeder Vertragsstaat
+a)
+
+beginnt mit der Vernichtung von chemischen Waffen der Kategorie 1 spätestens zwei Jahre nach dem Zeitpunkt, zu dem dieses Übereinkommen für ihn
 in Kraft getreten ist, und beendet die Vernichtung spätestens zehn Jahre nach
 Inkrafttreten des Übereinkommens. Er vernichtet die chemischen Waffen unter Einhaltung folgender Fristen:
 i) Stufe 1: Spätestens zwei Jahre nach Inkrafttreten dieses Übereinkommens ist die Erprobung der ersten Vernichtungseinrichtung beendet.
@@ -3223,6 +3160,7 @@ ii) Stufe 2: Spätestens fünf Jahre nach Inkrafttreten dieses Übereinkommens s
 iii) Stufe 3: Spätestens sieben Jahre nach Inkrafttreten dieses Übereinkommens sind mindestens 45 Prozent der chemischen Waffen der Kategorie
 1 vernichtet;
 iv) Stufe 4: Spätestens zehn Jahre nach Inkrafttreten dieses Übereinkommens sind sämtliche chemischen Waffen der Kategorie 1 vernichtet;
+
 b)
 
 beginnt mit der Vernichtung von chemischen Waffen der Kategorie 2 spätestens ein Jahr nach dem Zeitpunkt, zu dem dieses Übereinkommen für ihn in
@@ -3246,6 +3184,12 @@ Für die Zwecke der Reihenfolge der Vernichtung gilt die für ein spezielles
 toxisches Endprodukt bestimmte gemeldete Menge (in Tonnen) der Schlüsselkomponente als gleichwertig mit der stöchiometrisch berechneten Menge
 (in Tonnen) dieses toxischen Endprodukts bei Annahme einer 100-prozentigen Reaktionsausbeute.
 
+65
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
 b)
 
 Die Forderung, eine bestimmte Menge der Schlüsselkomponente zu vernichten, bedeutet zugleich die Forderung nach Vernichtung einer entsprechenden
@@ -3255,15 +3199,9 @@ c)
 
 Ist die gemeldete Menge der anderen Komponente unter Berücksichtigung
 des tatsächlichen Gewichtsverhältnisses zwischen den Komponenten grösser
-
-65
-
-0.515.08
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
-
 als erforderlich, so wird der Überschuss im Lauf der ersten beiden Jahre
 nach Beginn der Vernichtungsarbeiten vernichtet.
+
 d)
 
 Am Ende jedes folgenden Jahres der Arbeit kann ein Vertragsstaat die andere gemeldete Komponente in der Menge zurückbehalten, die nach dem tatsächlichen Gewichtsverhältnis zwischen den Komponenten in der betreffenden Art der binären chemischen Munition/des binären chemischen Geräts
@@ -3293,17 +3231,16 @@ ausführlich begründet sein und die Pläne des Vertragsstaats enthalten, aus de
 hervorgeht, dass er seine Verpflichtung zur Einhaltung der nächsten Frist erfüllen
 kann.
 (23) Wird eine Verlängerung gewährt, so bleibt der Vertragsstaat gleichwohl verpflichtet, den kumulativen Umfang der für die nächste Stufe vorgeschriebenen
-Vernichtung innerhalb der dafür festgesetzten Frist zu erreichen. Die aufgrund
-dieses Abschnitts gewährten Verlängerungen ändern keinesfalls die Verpflichtung
-des Vertragsstaats, alle chemischen Waffen der Kategorie 1 spätestens zehn Jahre
-nach Inkrafttreten dieses Übereinkommens vernichtet zu haben.
-
 66
 
 Chemiewaffenübereinkommen
 
 0.515.08
 
+Vernichtung innerhalb der dafür festgesetzten Frist zu erreichen. Die aufgrund
+dieses Abschnitts gewährten Verlängerungen ändern keinesfalls die Verpflichtung
+des Vertragsstaats, alle chemischen Waffen der Kategorie 1 spätestens zehn Jahre
+nach Inkrafttreten dieses Übereinkommens vernichtet zu haben.
 Verlängerung der Frist für die Beendigung der Vernichtung
 (24) Glaubt ein Vertragsstaat, nicht in der Lage zu sein, die Vernichtung aller chemischen Waffen der Kategorie 1 spätestens zehn Jahre nach Inkrafttreten dieses
 Übereinkommens beendet zu haben, so kann er den Exekutivrat um eine Verlängerung dieser Frist ersuchen. Das Ersuchen muss spätestens neun Jahre nach Inkrafttreten des Übereinkommens gestellt werden.
@@ -3342,17 +3279,18 @@ Ausführliche Jahrespläne für die Vernichtung
 (29) Die ausführlichen Jahrespläne für die Vernichtung werden dem Technischen
 Sekretariat spätestens 60 Tage vor Beginn jedes jährlichen Vernichtungszeitraums
 nach Artikel IV Absatz 7 Buchstabe a vorgelegt; sie enthalten im einzelnen folgendes:
-a)
-
-die Menge jeder einzelnen Art von chemischen Waffen, die in jeder Vernichtungseinrichtung zu vernichten sind, und den Zeitpunkt, zu dem die
-Vernichtung jeder einzelnen Art von chemischen Waffen abgeschlossen sein
-wird;
 
 67
 
 0.515.08
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+a)
+
+die Menge jeder einzelnen Art von chemischen Waffen, die in jeder Vernichtungseinrichtung zu vernichten sind, und den Zeitpunkt, zu dem die
+Vernichtung jeder einzelnen Art von chemischen Waffen abgeschlossen sein
+wird;
 
 b)
 
@@ -3363,9 +3301,7 @@ c)
 für jede Einrichtung zur Vernichtung chemischer Waffen das ausführliche
 Tätigkeitsprogramm für das folgende Jahr unter Angabe der erforderlichen
 Zeit für den Entwurf, den Bau oder den Umbau der Einrichtung, den Einbau
-der Ausrüstung, das Überprüfen der Ausrüstung und die Ausbildung des
-Bedienungspersonals, die Vernichtungsarbeiten für jede einzelne Art von
-chemischen Waffen sowie der vorgesehenen Ruhezeiten.
+der Ausrüstung, das Überprüfen der Ausrüstung und die Ausbildung des Bedienungspersonals, die Vernichtungsarbeiten für jede einzelne Art von chemischen Waffen sowie der vorgesehenen Ruhezeiten.
 
 (30) Ein Vertragsstaat übermittelt ausführliche Informationen über jede seiner
 Einrichtungen zur Vernichtung chemischer Waffen, um dem Technischen Sekretariat zu helfen, in dieser Einrichtung anzuwendende vorläufige Inspektionsverfahren zu entwickeln.
@@ -3397,8 +3333,7 @@ Behälter;
 
 e)
 
-ausführliche technische Beschreibungen des Vernichtungsvorgangs einschliesslich Materialflussgeschwindigkeit, Temperatur und Druck und
-geplante Vernichtungsleistung;
+ausführliche technische Beschreibungen des Vernichtungsvorgangs einschliesslich Materialflussgeschwindigkeit, Temperatur und Druck und geplante Vernichtungsleistung;
 
 f)
 
@@ -3412,23 +3347,23 @@ ihrer endgültigen Entsorgung;
 
 h)
 
-eine ausführliche technische Beschreibung der Massnahmen, mit denen
-Inspektionen nach Massgabe dieses Übereinkommens erleichtert werden;
+eine ausführliche technische Beschreibung der Massnahmen, mit denen Inspektionen nach Massgabe dieses Übereinkommens erleichtert werden;
 
 i)
 
 eine ausführliche Beschreibung jedes zeitweiligen Zwischenlagerbereichs in
 der Vernichtungseinrichtung, der dazu dient, chemische Waffen unmittelbar
 der Vernichtungseinrichtung zuzuführen, einschliesslich Zeichnungen des
-Betriebsgeländes und der Einrichtung sowie Informationen über die Lagerkapazität für jede einzelne Art der in der Einrichtung zu vernichtenden chemischen Waffen;
-
-j)
-
-eine ausführliche Beschreibung der Sicherheitsmassnahmen und der medizinischen Versorgung in der Einrichtung;
+Betriebsgeländes und der Einrichtung sowie Informationen über die Lager-
 
 Chemiewaffenübereinkommen
 
 0.515.08
+
+kapazität für jede einzelne Art der in der Einrichtung zu vernichtenden chemischen Waffen;
+j)
+
+eine ausführliche Beschreibung der Sicherheitsmassnahmen und der medizinischen Versorgung in der Einrichtung;
 
 k)
 
@@ -3461,12 +3396,7 @@ Gegebenenfalls werden die Gründe genannt, aus denen die gesetzten Vernichtungsz
 D. Verifikation
 Verifikation der Meldungen chemischer Waffen durch Inspektion vor Ort
 (37) Die Verifikation der Meldungen chemischer Waffen dient dem Zweck, die
-Richtigkeit der nach Artikel III abgegebenen einschlägigen Meldungen durch
-Inspektionen vor Ort zu bestätigen.
-(38) Die Inspektoren führen diese Verifikation umgehend durch, sobald eine Meldung abgegeben wurde. Sie prüfen unter anderem Menge und Identität der Chemikalien, Art und Anzahl der Munition, Geräte und sonstigen Ausrüstungen.
-(39) Die Inspektoren wenden gegebenenfalls vereinbarte Siegel, Markierungen oder
-andere Verfahren der Bestandskontrolle an, um die genaue Bestandsaufnahme der
-chemischen Waffen in jeder Lagereinrichtung zu erleichtern.
+Richtigkeit der nach Artikel III abgegebenen einschlägigen Meldungen durch Inspektionen vor Ort zu bestätigen.
 
 69
 
@@ -3474,6 +3404,10 @@ chemischen Waffen in jeder Lagereinrichtung zu erleichtern.
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
+(38) Die Inspektoren führen diese Verifikation umgehend durch, sobald eine Meldung abgegeben wurde. Sie prüfen unter anderem Menge und Identität der Chemikalien, Art und Anzahl der Munition, Geräte und sonstigen Ausrüstungen.
+(39) Die Inspektoren wenden gegebenenfalls vereinbarte Siegel, Markierungen oder
+andere Verfahren der Bestandskontrolle an, um die genaue Bestandsaufnahme der
+chemischen Waffen in jeder Lagereinrichtung zu erleichtern.
 (40) Im Verlauf der Bestandsaufnahme bringen die Inspektoren die erforderlichen
 vereinbarten Siegel an, damit eindeutig festzustellen ist, ob Bestände entfernt worden sind, und damit die Sicherung der Lagereinrichtung während der Bestandsaufnahme gewährleistet ist. Nach Beendigung der Bestandsaufnahme werden die
 Siegel entfernt, sofern nicht etwas anderes vereinbart wird.
@@ -3505,12 +3439,15 @@ oder Besichtigung im einzelnen fest.
 Eintreffen der Inspektoren und sorgt für ihre zügige Weiterbeförderung von dem
 Punkt ihrer Einreise zu der Lagereinrichtung. Die Vereinbarung über die Einrichtung
 legt die Verwaltungsbestimmungen für die Inspektoren fest.
+70
+
+Chemiewaffenübereinkommen
+
+0.515.08
+
 (47) Der inspizierte Vertragsstaat legt dem Inspektionsteam bei seinem Eintreffen in
 der Lagereinrichtung für chemische Waffen zum Zweck der Durchführung einer
 Inspektion folgende Daten über die Einrichtung vor:
-
-70
-
 a)
 
 die Anzahl der Lagergebäude und Lagerplätze;
@@ -3519,11 +3456,7 @@ b)
 
 für jedes Lagergebäude und jeden Lagerplatz die Art und die Identifizierungsnummer oder die auf dem Lageplan angegebene Bezeichnung;
 
-Chemiewaffenübereinkommen
-
 c)
-
-0.515.08
 
 für jedes Lagergebäude und jeden Lagerplatz in der Einrichtung die Stückzahl jeder einzelnen Art von chemischen Waffen und bei Behältern, die nicht
 Teil binärer Munition sind, die tatsächliche Menge der chemischen Füllung
@@ -3551,9 +3484,7 @@ Inspektoren folgendes:
 a)
 
 Sie haben ungehinderten Zugang zu allen Teilen der Lagereinrichtungen,
-ebenso zu der Munition, den Geräten, Lagerbehältern oder sonstigen dort
-befindlichen Behältern. Bei der Ausübung ihrer Tätigkeit beachten die
-Inspektoren die Sicherheitsvorschriften der Lagereinrichtung. Die zu inspizierenden Gegenstände werden von den Inspektoren ausgewählt;
+ebenso zu der Munition, den Geräten, Lagerbehältern oder sonstigen dort befindlichen Behältern. Bei der Ausübung ihrer Tätigkeit beachten die Inspektoren die Sicherheitsvorschriften der Lagereinrichtung. Die zu inspizierenden Gegenstände werden von den Inspektoren ausgewählt;
 
 b)
 
@@ -3562,10 +3493,15 @@ Lagereinrichtung für chemische Waffen, Munition, Geräte und Behälter zu
 bestimmen, von denen Proben entnommen werden sollen, und die Munition,
 Geräte und Behälter mit einer einmal verwendbaren Plakette zu versehen,
 die jeden Versuch, die Plakette zu ändern oder zu entfernen, erkennen lässt.
-Von einem mit einer Plakette versehenen Gegenstand wird in einer
-Lagereinrichtung für chemische Waffen oder in einer Einrichtung zur
+Von einem mit einer Plakette versehenen Gegenstand wird in einer Lagereinrichtung für chemische Waffen oder in einer Einrichtung zur
 Vernichtung chemischer Waffen eine Probe entnommen, sobald dies im
 Einklang mit den entsprechenden Vernichtungsprogrammen praktisch durchführbar ist; in jedem Fall spätestens vor Beendigung der Vernichtungsarbeiten.
+
+71
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 Systematische Verifikation der Vernichtung chemischer Waffen
 (50) Die Verifikation der Vernichtung chemischer Waffen dient dem Zweck,
@@ -3579,13 +3515,7 @@ b)
 zu bestätigen, dass diese Bestände vernichtet worden sind.
 
 (51) Die Arbeiten zur Vernichtung chemischer Waffen während der ersten 390 Tage
-nach Inkrafttreten dieses Übereinkommens werden durch einstweilige Verifi71
-
-0.515.08
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
-
-kationsregelungen bestimmt. Diese Regelungen, einschliesslich einer einstweiligen
+nach Inkrafttreten dieses Übereinkommens werden durch einstweilige Verifikationsregelungen bestimmt. Diese Regelungen, einschliesslich einer einstweiligen
 Vereinbarung über die Einrichtung, der Bestimmungen für die Verifikation durch
 Inspektion vor Ort und Überwachung durch Instrumente vor Ort sowie der Frist für
 die Anwendung der Regelungen, werden zwischen der Organisation und dem inspizierten Vertragsstaat vereinbart. Die Regelungen werden vom Exekutivrat spätestens
@@ -3610,13 +3540,6 @@ zu erleichtern.
 mit den Vernichtungsarbeiten nach diesem Übereinkommen beginnt, eine erste
 Besichtigung in jeder Einrichtung zur Vernichtung chemischer Waffen des inspizierten Vertragsstaats durch, um sich mit der Einrichtung vertraut zu machen und zu
 beurteilen, ob der Inspektionsplan zweckmässig ist.
-(55) Handelt es sich um eine bereits bestehende Einrichtung, in der die Arbeiten zur
-Vernichtung chemischer Waffen bereits eingeleitet wurden, so ist es nicht erforderlich, dass der inspizierte Vertragsstaat die Einrichtung entgiftet, bevor das Technische Sekretariat seine erste Besichtigung vornimmt. Die Besichtigung darf nicht
-länger als fünf Tage dauern, und die Anzahl des Besichtigungspersonals darf 15
-nicht überschreiten.
-(56) Die vereinbarten ausführlichen Verifikationspläne mit einer entsprechenden
-Empfehlung des Technischen Sekretariats werden dem Exekutivrat zur Überprüfung
-zugeleitet. Der Exekutivrat überprüft die Pläne in der Absicht, sie zu genehmigen,
 
 72
 
@@ -3624,6 +3547,13 @@ Chemiewaffenübereinkommen
 
 0.515.08
 
+(55) Handelt es sich um eine bereits bestehende Einrichtung, in der die Arbeiten zur
+Vernichtung chemischer Waffen bereits eingeleitet wurden, so ist es nicht erforderlich, dass der inspizierte Vertragsstaat die Einrichtung entgiftet, bevor das Technische Sekretariat seine erste Besichtigung vornimmt. Die Besichtigung darf nicht
+länger als fünf Tage dauern, und die Anzahl des Besichtigungspersonals darf 15
+nicht überschreiten.
+(56) Die vereinbarten ausführlichen Verifikationspläne mit einer entsprechenden
+Empfehlung des Technischen Sekretariats werden dem Exekutivrat zur Überprüfung
+zugeleitet. Der Exekutivrat überprüft die Pläne in der Absicht, sie zu genehmigen,
 wobei er die Verifikationsziele und die Verpflichtungen aus diesem Übereinkommen
 zugrunde legt. Durch die Überprüfung soll auch bestätigt werden, dass die Verifikationspläne für die Vernichtung mit den Verifikationszielen übereinstimmen und
 wirksam und durchführbar sind. Die Überprüfung soll spätestens 180 Tage vor
@@ -3635,17 +3565,15 @@ Durchführung gebracht.
 (58) Ergeben sich Schwierigkeiten, so nimmt der Exekutivrat Konsultationen mit
 dem Vertragsstaat auf, um sie zu bereinigen. Bleiben Schwierigkeiten ungeklärt, so
 werden sie an die Konferenz verwiesen.
-(59) Die ausführlichen Vereinbarungen über die Einrichtung in Bezug auf Einrichtungen zur Vernichtung chemischer Waffen legen unter Berücksichtigung der
-besonderen Merkmale der Vernichtungseinrichtung und ihrer Betriebsart folgendes
-im einzelnen fest:
+(59) Die ausführlichen Vereinbarungen über die Einrichtung in Bezug auf Einrichtungen zur Vernichtung chemischer Waffen legen unter Berücksichtigung der besonderen Merkmale der Vernichtungseinrichtung und ihrer Betriebsart folgendes im
+einzelnen fest:
 a)
 
 ausführliche Verfahren für die Inspektion vor Ort;
 
 b)
 
-Bestimmungen für die Verifikation durch ständige Überwachung durch
-Instrumente vor Ort und durch die persönliche Anwesenheit der Inspektoren.
+Bestimmungen für die Verifikation durch ständige Überwachung durch Instrumente vor Ort und durch die persönliche Anwesenheit der Inspektoren.
 
 (60) Die Inspektoren erhalten spätestens 60 Tage vor Beginn der in der Einrichtung
 nach Massgabe dieses Übereinkommens erfolgenden Vernichtung Zugang zu jeder
@@ -3658,33 +3586,31 @@ Waffen bereits eingeleitet wurden, werden die Vernichtungsarbeiten für die Mind
 Ergebnissen der Erprobung und Überprüfung können der Vertragsstaat und das
 Technische Sekretariat vereinbaren, die ausführliche Vereinbarung über die Einrichtung zu ergänzen oder zu ändern.
 (61) Der inspizierte Vertragsstaat notifiziert schriftlich dem Leiter des Inspektionsteams in einer Einrichtung zur Vernichtung chemischer Waffen spätestens vier
-Stunden vor der Beförderung jede Lieferung chemischer Waffen aus einer Lagereinrichtung für chemische Waffen zu der Vernichtungseinrichtung. Die Notifikation
-enthält den Namen der Lagereinrichtung, den vorgesehenen Zeitpunkt der Abfahrt
-und der Ankunft, die einzelnen Arten und die Mengen der beförderten chemischen
-Waffen, die Angabe, ob mit Plaketten versehene Gegenstände verbracht werden, und
-die Art der Beförderung. Die Notifikation kann sich auf eine oder mehrere Lieferungen beziehen. Dem Leiter des Inspektionsteams wird jede Veränderung dieser
-Informationen umgehend schriftlich notifiziert.
-
-73
+Stunden vor der Beförderung jede Lieferung chemischer Waffen aus einer Lagerein73
 
 0.515.08
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
+richtung für chemische Waffen zu der Vernichtungseinrichtung. Die Notifikation
+enthält den Namen der Lagereinrichtung, den vorgesehenen Zeitpunkt der Abfahrt
+und der Ankunft, die einzelnen Arten und die Mengen der beförderten chemischen
+Waffen, die Angabe, ob mit Plaketten versehene Gegenstände verbracht werden, und
+die Art der Beförderung. Die Notifikation kann sich auf eine oder mehrere Lieferungen beziehen. Dem Leiter des Inspektionsteams wird jede Veränderung dieser Informationen umgehend schriftlich notifiziert.
 Lagereinrichtungen für chemische Waffen innerhalb von Einrichtungen
 zur Vernichtung chemischer Waffen
 (62) Die Inspektoren prüfen die Ankunft der chemischen Waffen in der Vernichtungseinrichtung und die Lagerung dieser Waffen. Sie prüfen das Bestandsverzeichnis jeder Lieferung unter Anwendung der mit den Sicherheitsvorschriften der
 Einrichtung übereinstimmenden vereinbarten Verfahren, bevor die Vernichtung der
 chemischen Waffen beginnt. Sie verwenden erforderlichenfalls vereinbarte Siegel,
-Markierungen oder andere Verfahren der Bestandskontrolle, um die genaue
-Bestandsaufnahme der chemischen Waffen vor ihrer Vernichtung zu erleichtern.
+Markierungen oder andere Verfahren der Bestandskontrolle, um die genaue Bestandsaufnahme der chemischen Waffen vor ihrer Vernichtung zu erleichtern.
 (63) Sobald und solange chemische Waffen in Lagereinrichtungen für chemische
 Waffen innerhalb von Einrichtungen zur Vernichtung chemischer Waffen gelagert
 werden, unterliegen diese Lagereinrichtungen der systematischen Verifikation nach
 Massgabe der einschlägigen Vereinbarungen über die Einrichtung.
-(64) Am Ende einer aktiven Vernichtungsphase nehmen die Inspektoren eine
-Bestandsaufnahme der chemischen Waffen vor, die aus der Lagereinrichtung entfernt wurden, um vernichtet zu werden. Sie prüfen die Richtigkeit des Verzeichnisses der verbleibenden chemischen Waffen und wenden dabei die in Absatz 62
-genannten Verfahren der Bestandskontrolle an.
+(64) Am Ende einer aktiven Vernichtungsphase nehmen die Inspektoren eine Bestandsaufnahme der chemischen Waffen vor, die aus der Lagereinrichtung entfernt
+wurden, um vernichtet zu werden. Sie prüfen die Richtigkeit des Verzeichnisses der
+verbleibenden chemischen Waffen und wenden dabei die in Absatz 62 genannten
+Verfahren der Bestandskontrolle an.
 Systematische Verifikationsmassnahmen vor Ort in Einrichtungen
 zur Vernichtung chemischer Waffen
 (65) Die Inspektoren erhalten für die Ausübung ihrer Tätigkeiten während der
@@ -3692,6 +3618,9 @@ gesamten aktiven Vernichtungsphase Zugang zu den Einrichtungen zur Vernichtung
 chemischer Waffen und zu den in diesen Einrichtungen befindlichen Lagereinrichtungen für chemische Waffen.
 (66) Die Inspektoren haben in jeder Einrichtung zur Vernichtung chemischer Waffen das Recht, folgendes durch persönliche Anwesenheit und durch Überwachung
 durch Instrumente vor Ort nachzuprüfen, um sich zu vergewissern, dass keine chemischen Waffen abgezweigt werden und dass der Vernichtungsvorgang abgeschlossen wurde:
+
+74
+
 a)
 
 den Empfang der chemischen Waffen in der Einrichtung;
@@ -3709,6 +3638,10 @@ d)
 
 den Vernichtungsvorgang;
 
+Chemiewaffenübereinkommen
+
+0.515.08
+
 e)
 
 das Endprodukt der Vernichtung;
@@ -3724,12 +3657,6 @@ Ganzes.
 
 (67) Die Inspektoren haben das Recht, Munition, Geräte oder Behälter, die sich in
 den einstweiligen Zwischenlagerbereichen in der Einrichtung zur Vernichtung
-74
-
-Chemiewaffenübereinkommen
-
-0.515.08
-
 chemischer Waffen befinden, zum Zweck der Probenahme mit Plaketten zu versehen.
 (68) Daten über die routinemässigen Arbeiten in der Einrichtung, deren Echtheit
 geprüft wurde, werden für Inspektionszwecke verwendet, soweit sie den Inspektionsanforderungen genügen.
@@ -3741,8 +3668,7 @@ a)
 
 Sie haben ungehinderten Zugang zu allen Teilen der Einrichtung zur Vernichtung chemischer Waffen und den in diesen Einrichtungen befindlichen
 Lagereinrichtungen für chemische Waffen, ebenso zu der dort vorhandenen
-Munition, den Geräten, Lagerbehältern oder sonstigen Behältern. Die zu
-inspizierenden Gegenstände werden von den Inspektoren nach dem Verifikationsplan ausgewählt, der mit dem inspizierten Vertragsstaat vereinbart worden ist und vom Exekutivrat genehmigt wurde;
+Munition, den Geräten, Lagerbehältern oder sonstigen Behältern. Die zu inspizierenden Gegenstände werden von den Inspektoren nach dem Verifikationsplan ausgewählt, der mit dem inspizierten Vertragsstaat vereinbart worden ist und vom Exekutivrat genehmigt wurde;
 
 b)
 
@@ -3761,19 +3687,18 @@ A. Allgemeines
 des Abschnitts C vernichtet.
 B. Regelung für alte chemische Waffen
 (3) Ein Vertragsstaat, in dessen Hoheitsgebiet sich alte chemische Waffen nach der
-Begriffsbestimmung in Artikel II Absatz 5 Buchstabe a befinden, legt dem Technischen Sekretariat spätestens 30 Tage, nachdem dieses Übereinkommen für ihn in
-Kraft getreten ist, alle verfügbaren sachdienlichen Informationen vor, aus denen
-insbesondere, soweit möglich, der Standort, die Art, die Menge und die derzeitige
-Beschaffenheit dieser alten chemischen Waffen hervorgehen. Im Fall von alten
-chemischen Waffen nach der Begriffsbestimmung in Artikel II Absatz 5 Buchstabe
-b legt der Vertragsstaat dem Technischen Sekretariat eine Erklärung nach Artikel III
-
-75
+Begriffsbestimmung in Artikel II Absatz 5 Buchstabe a befinden, legt dem Techni75
 
 0.515.08
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
+schen Sekretariat spätestens 30 Tage, nachdem dieses Übereinkommen für ihn in
+Kraft getreten ist, alle verfügbaren sachdienlichen Informationen vor, aus denen
+insbesondere, soweit möglich, der Standort, die Art, die Menge und die derzeitige
+Beschaffenheit dieser alten chemischen Waffen hervorgehen. Im Fall von alten
+chemischen Waffen nach der Begriffsbestimmung in Artikel II Absatz 5 Buchstabe
+b legt der Vertragsstaat dem Technischen Sekretariat eine Erklärung nach Artikel III
 Absatz 1 Buchstabe b Ziffer i vor, darunter insbesondere, soweit möglich, die in Teil
 IV (A) Absätze 1 bis 3 dieses Anhangs genannten Informationen.
 (4) Ein Vertragsstaat, der alte chemische Waffen entdeckt, nachdem dieses Übereinkommen für ihn in Kraft getreten ist, legt dem Technischen Sekretariat die in
@@ -3801,21 +3726,21 @@ C. Regelung für zurückgelassene chemische Waffen
 (8) Ein Vertragsstaat, in dessen Hoheitsgebiet sich zurückgelassene chemische
 Waffen befinden (im folgenden als «Vertragsstaat des Hoheitsgebiets» bezeichnet)
 legt dem Technischen Sekretariat spätestens 30 Tage, nachdem dieses Übereinkommen für ihn in Kraft getreten ist, alle verfügbaren sachdienlichen Informationen über
-die zurückgelassenen chemischen Waffen vor. Aus den Informationen gehen insbesondere, soweit möglich, der Standort, die Art, die Menge und die derzeitige
-Beschaffenheit dieser zurückgelassenen chemischen Waffen sowie Angaben über
-das Zurücklassen hervor.
-(9) Ein Vertragsstaat, der zurückgelassene chemische Waffen entdeckt, nachdem
-dieses Übereinkommen für ihn in Kraft getreten ist, legt dem Technischen Sekretariat spätestens 180 Tage nach der Entdeckung alle verfügbaren sachdienlichen
-Informationen über die entdeckten zurückgelassenen chemischen Waffen vor. Aus
-den Informationen gehen insbesondere, soweit möglich, der Standort, die Art, die
-Menge und die derzeitige Beschaffenheit der zurückgelassenen chemischen Waffen
-sowie Angaben über das Zurücklassen hervor.
+die zurückgelassenen chemischen Waffen vor. Aus den Informationen gehen insbesondere, soweit möglich, der Standort, die Art, die Menge und die derzeitige Beschaffenheit dieser zurückgelassenen chemischen Waffen sowie Angaben über das
+Zurücklassen hervor.
+
 76
 
 Chemiewaffenübereinkommen
 
 0.515.08
 
+(9) Ein Vertragsstaat, der zurückgelassene chemische Waffen entdeckt, nachdem
+dieses Übereinkommen für ihn in Kraft getreten ist, legt dem Technischen Sekretariat spätestens 180 Tage nach der Entdeckung alle verfügbaren sachdienlichen
+Informationen über die entdeckten zurückgelassenen chemischen Waffen vor. Aus
+den Informationen gehen insbesondere, soweit möglich, der Standort, die Art, die
+Menge und die derzeitige Beschaffenheit der zurückgelassenen chemischen Waffen
+sowie Angaben über das Zurücklassen hervor.
 (10) Ein Vertragsstaat, der im Hoheitsgebiet eines anderen Vertragsstaats chemische Waffen zurückgelassen hat (im folgenden als «zurücklassender Vertragsstaat»
 bezeichnet) legt dem Technischen Sekretariat spätestens 30 Tage, nachdem dieses
 Übereinkommen für ihn in Kraft getreten ist, alle verfügbaren sachdienlichen Informationen über die zurückgelassenen chemischen Waffen vor. Aus den Informationen gehen insbesondere, soweit möglich, der Standort, die Art, die Menge sowie
@@ -3839,10 +3764,6 @@ Kenntnis erhalten hat. Der gemeinsam vereinbarte Vernichtungsplan wird dem
 Technischen Sekretariat spätestens 180 Tage nach dem Zeitpunkt übermittelt, zu
 dem es von dem in Absatz 13 bezeichneten Ersuchen Kenntnis erhalten hat. Auf
 Ersuchen des zurücklassenden Vertragsstaats und des Vertragsstaats des Hoheitsgebiets kann der Exekutivrat die Frist für die Übermittlung des gemeinsam vereinbarten Vernichtungsplans verlängern.
-(15) Der zurücklassende Vertragsstaat bringt alle für die Vernichtung der zurückgelassenen chemischen Waffen notwendigen finanziellen und technischen Mittel,
-Sachkenntnisse, Einrichtungen und sonstige Mittel bei. Der Vertragsstaat des
-Hoheitsgebiets bietet seine angemessene Zusammenarbeit an.
-(16) Kann der zurücklassende Staat nicht festgestellt werden oder ist er kein Vertragsstaat, so kann der Vertragsstaat des Hoheitsgebiets, um die Vernichtung der
 
 77
 
@@ -3850,26 +3771,26 @@ Hoheitsgebiets bietet seine angemessene Zusammenarbeit an.
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
+(15) Der zurücklassende Vertragsstaat bringt alle für die Vernichtung der zurückgelassenen chemischen Waffen notwendigen finanziellen und technischen Mittel,
+Sachkenntnisse, Einrichtungen und sonstige Mittel bei. Der Vertragsstaat des Hoheitsgebiets bietet seine angemessene Zusammenarbeit an.
+(16) Kann der zurücklassende Staat nicht festgestellt werden oder ist er kein Vertragsstaat, so kann der Vertragsstaat des Hoheitsgebiets, um die Vernichtung der
 zurückgelassenen chemischen Waffen sicherzustellen, die Organisation oder andere
 Vertragsstaaten ersuchen, ihm bei der Vernichtung dieser Waffen Hilfe zu leisten.
 (17) Vorbehaltlich der Absätze 8 bis 16 finden Artikel IV sowie Teil IV (A) dieses
 Anhangs auch auf die Vernichtung zurückgelassener chemischer Waffen Anwendung. Im Fall von zurückgelassenen chemischen Waffen, die auch der Begriffsbestimmung für alte chemische Waffen in Artikel II Absatz 5 Buchstabe b entsprechen, kann der Exekutivrat auf Ersuchen des Vertragsstaats des Hoheitsgebiets
 entweder allein oder zusammen mit dem zurücklassenden Vertragsstaat die Anwendung der Bestimmungen über die Vernichtung ändern oder in Ausnahmefällen
 aufheben, wenn er der Auffassung ist, dass dadurch kein Risiko für Ziel und Zweck
-dieses Übereinkommens entsteht. Im Fall von zurückgelassenen chemischen Waffen, die nicht der Begriffsbestimmung für alte chemische Waffen in Artikel II
-Absatz 5 Buchstabe b entsprechen, kann der Exekutivrat auf Ersuchen des Vertragsstaats des Hoheitsgebiets entweder allein oder zusammen mit dem zurücklassenden
+dieses Übereinkommens entsteht. Im Fall von zurückgelassenen chemischen Waffen, die nicht der Begriffsbestimmung für alte chemische Waffen in Artikel II Absatz 5 Buchstabe b entsprechen, kann der Exekutivrat auf Ersuchen des Vertragsstaats des Hoheitsgebiets entweder allein oder zusammen mit dem zurücklassenden
 Vertragsstaat in Ausnahmefällen die Bestimmungen über die Fristen und die Reihenfolge der Vernichtung ändern, wenn er der Auffassung ist, dass dadurch kein Risiko
 für Ziel und Zweck des Übereinkommens entsteht. Jedes aufgrund dieses Absatzes
 gestellte Ersuchen enthält konkrete Vorschläge für die Änderung der Bestimmungen
 und eine ausführliche Begründung für die vorgeschlagenen Änderungen.
 (18) Die Vertragsstaaten können untereinander Vereinbarungen oder Regelungen
 über die Vernichtung zurückgelassener chemischer Waffen treffen. Der Exekutivrat
-kann auf Ersuchen des Vertragsstaats des Hoheitsgebiets entweder allein oder
-zusammen mit dem zurücklassenden Vertragsstaat beschliessen, dass einzelne
-Bestimmungen dieser Vereinbarungen oder Regelungen vor den Bestimmungen
-dieses Abschnitts Vorrang haben, wenn er der Auffassung ist, dass die Vereinbarung
-oder Regelung die Vernichtung der zurückgelassenen chemischen Waffen nach
-Massgabe des Absatzes 17 gewährleistet.
+kann auf Ersuchen des Vertragsstaats des Hoheitsgebiets entweder allein oder zusammen mit dem zurücklassenden Vertragsstaat beschliessen, dass einzelne Bestimmungen dieser Vereinbarungen oder Regelungen vor den Bestimmungen dieses
+Abschnitts Vorrang haben, wenn er der Auffassung ist, dass die Vereinbarung oder
+Regelung die Vernichtung der zurückgelassenen chemischen Waffen nach Massgabe
+des Absatzes 17 gewährleistet.
 
 Teil V
 Vernichtung der Einrichtungen zur Herstellung chemischer Waffen
@@ -3879,6 +3800,10 @@ Meldungen der Einrichtungen zur Herstellung chemischer Waffen
 (1) Die Meldung eines Vertragsstaats von Einrichtungen zur Herstellung chemischer Waffen nach Artikel III Absatz 1 Buchstabe c Ziffer ii enthält für jede Einrichtung folgende Angaben:
 
 78
+
+Chemiewaffenübereinkommen
+
+0.515.08
 
 a)
 
@@ -3891,10 +3816,6 @@ b)
 den genauen Standort der Einrichtung (einschliesslich der Anschrift, des
 Standorts des Komplexes, des Standorts der Einrichtung innerhalb des Komplexes, darunter das bestimmte Gebäude und, falls vorhanden, die Nummer
 des Bauwerks);
-
-Chemiewaffenübereinkommen
-
-0.515.08
 
 c)
 
@@ -3934,6 +3855,12 @@ Herstellungskapazität als die Menge einer Chemikalie angegeben, die
 jedes Jahr in der Einrichtung in jede einzelne Art von chemischer Waffe
 befüllt werden kann;
 
+79
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
 g)
 
 für jede Einrichtung zur Herstellung chemischer Waffen, die nicht vernichtet
@@ -3941,12 +3868,6 @@ wurde, eine Beschreibung der Einrichtung, der folgendes beigefügt ist:
 i) ein Lageplan;
 ii) ein Verfahrensfliessbild der Einrichtung;
 iii) ein Verzeichnis der Gebäude in der Einrichtung und der darin befindlichen Spezialausrüstung sowie etwaiger Ersatzteile für die Ausrüstung;
-
-79
-
-0.515.08
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 h)
 
@@ -3986,19 +3907,20 @@ nicht in der Lage, dieser Verpflichtung nachzukommen, so muss er die Gründe daf
 angeben.
 Meldungen früherer Weitergaben und Entgegennahmen
 (3) Ein Vertragsstaat, der seit dem 1. Januar 1946 Ausrüstung zur Herstellung chemischer Waffen weitergegeben oder entgegengenommen hat, meldet diese Weitergaben und Entgegennahmen nach Massgabe des Artikels III Absatz 1 Buchstabe c
-Ziffer iv und nach Absatz 5 des vorliegenden Teiles. Sind für den Zeitraum zwischen dem 1. Januar 1946 und dem 1. Januar 1970 nicht alle bezeichneten Informationen über die Weitergabe und Entgegennahme solcher Ausrüstung verfügbar, so
+Ziffer iv und nach Absatz 5 des vorliegenden Teiles. Sind für den Zeitraum zwischen dem 1. Januar 1946 und dem 1. Januar 1970 nicht alle bezeichneten Infor80
+
+Chemiewaffenübereinkommen
+
+0.515.08
+
+mationen über die Weitergabe und Entgegennahme solcher Ausrüstung verfügbar, so
 meldet der Vertragsstaat alle ihm zur Verfügung stehenden Informationen und gibt
 die Gründe an, weshalb er keine vollständige Meldung abgeben kann.
 (4) Die in Absatz 3 bezeichnete Ausrüstung zur Herstellung chemischer Waffen
 bedeutet
 a)
-80
 
 Spezialausrüstung;
-
-Chemiewaffenübereinkommen
-
-0.515.08
 
 b)
 
@@ -4071,6 +3993,12 @@ f)
 
 Methode der Vernichtung der umgestellten Einrichtung.
 
+81
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
 Vorlage der jährlichen Vernichtungspläne und der Jahresberichte
 über die Vernichtung
 (8) Der Vertragsstaat legt spätestens 90 Tage vor Beginn des kommenden Vernichtungsjahrs einen jährlichen Vernichtungsplan vor. Dieser Plan enthält folgende Angaben:
@@ -4081,12 +4009,6 @@ die zu vernichtende Kapazität;
 b)
 
 den Namen und den Standort der Einrichtungen, wo die Vernichtung stattfinden wird;
-
-81
-
-0.515.08
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 c)
 
@@ -4132,8 +4054,11 @@ chemischer Waffen
 ist es, die Einrichtung stillzulegen.
 (13) Der Vertragsstaat trifft die vereinbarten Massnahmen zur Schliessung unter
 gebührender Berücksichtigung der besonderen Merkmale jeder einzelnen Einrichtung. Diese Massnahmen umfassen unter anderem:
-
 82
+
+Chemiewaffenübereinkommen
+
+0.515.08
 
 a)
 
@@ -4148,10 +4073,6 @@ Prozesssteuerung sowie Energieversorgungseinrichtungen;
 c)
 
 das Abschalten von Schutzeinrichtungen und -ausrüstungen, die ausschliesslich der Betriebssicherheit der Einrichtung zur Herstellung chemischer Waffen dienen;
-
-Chemiewaffenübereinkommen
-
-0.515.08
 
 d)
 
@@ -4193,6 +4114,13 @@ Grundsätze und Methoden für die zeitweilige Umstellung der Einrichtungen
 zur Herstellung chemischer Waffen in Einrichtungen zur Vernichtung chemischer
 Waffen
 (18) Die Massnahmen im Zusammenhang mit der zeitweiligen Umstellung von Einrichtungen zur Herstellung chemischer Waffen in Einrichtungen zur Vernichtung
+
+83
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
 chemischer Waffen müssen gewährleisten, dass die Regelung für die zeitweilig
 umgestellten Einrichtungen mindestens ebenso zwingend ist wie die für die Einrichtungen zur Herstellung chemischer Waffen, die nicht umgestellt sind.
 (19) Einrichtungen zur Herstellung chemischer Waffen, die vor Inkrafttreten dieses
@@ -4200,12 +4128,6 @@ umgestellten Einrichtungen mindestens ebenso zwingend ist wie die für die Einri
 worden sind, werden unter der Kategorie der Einrichtungen zur Herstellung chemischer Waffen gemeldet.
 Sie unterliegen einer Erstbesichtigung durch die Inspektoren, welche die Richtigkeit
 der Informationen über diese Einrichtungen bestätigen. Ferner ist es erforderlich
-83
-
-0.515.08
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
-
 nachzuprüfen, dass die Umstellung dieser Einrichtungen derart erfolgte, dass sie als
 Einrichtungen zur Herstellung chemischer Waffen betriebsunfähig gemacht sind; die
 Verifikation gehört in den Rahmen der Massnahmen für solche Einrichtungen, die
@@ -4233,6 +4155,12 @@ nach deren besonderen Merkmalen.
 (25) Sämtliche zum Zweck der Umstellung einer Einrichtung zur Herstellung chemischer Waffen in eine Einrichtung zur Vernichtung chemischer Waffen angewandten Massnahmen dürfen nicht geringer sein als die, welche für das Abschalten
 sonstiger Einrichtungen vorgesehen und innerhalb von 90 Tagen anzuwenden sind,
 nachdem dieses Übereinkommen für den Vertragsstaat in Kraft getreten ist.
+84
+
+Chemiewaffenübereinkommen
+
+0.515.08
+
 Grundsätze und Methoden der Vernichtung einer Einrichtung zur Herstellung
 chemischer Waffen
 (26) Ein Vertragsstaat vernichtet Ausrüstungen und Gebäude, die unter die Begriffsbestimmung einer Einrichtung zur Herstellung chemischer Waffen fallen, wie folgt:
@@ -4245,12 +4173,6 @@ b)
 alle Spezial- und Standardgebäude werden physisch vernichtet.
 
 (27) Ein Vertragsstaat vernichtet Einrichtungen zur Herstellung nicht gefüllter chemischer Munition und Ausrüstungen für den Einsatz chemischer Waffen wie folgt:
-84
-
-Chemiewaffenübereinkommen
-
-0.515.08
-
 a)
 
 Einrichtungen, die ausschliesslich für die Herstellung von nichtchemischen
@@ -4285,6 +4207,12 @@ gewählten Methoden. Die Reihenfolge der Vernichtung beruht auf dem Grundsatz
 der Angleichung.
 (29) Ein Vertragsstaat legt für jeden Vernichtungszeitraum fest, welche Einrichtungen zur Herstellung chemischer Waffen vernichtet werden sollen, und führt die
 Vernichtung so durch, dass am Ende jedes Vernichtungszeitraums nicht mehr übrig
+85
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
 bleibt, als in den Absätzen 30 und 31 angegeben ist. Einem Vertragsstaat ist jedoch
 nicht untersagt, seine Einrichtungen schneller zu vernichten.
 (30) Folgende Bestimmungen gelten für Einrichtungen zur Herstellung chemischer
@@ -4294,15 +4222,10 @@ a)
 Ein Vertragsstaat beginnt mit der Vernichtung solcher Einrichtungen spätestens ein Jahr nach dem Zeitpunkt, zu dem dieses Übereinkommen für ihn in
 Kraft getreten ist, und beendet sie spätestens zehn Jahre nach Inkrafttreten
 des Übereinkommens. Für einen Staat, der bei Inkrafttreten des Übereinkommens Vertragspartei ist, wird dieser Gesamtzeitraum in drei getrennte
-85
-
-0.515.08
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
-
 Vernichtungszeiträume aufgeteilt, nämlich in die Jahre 2 bis 5, 6 bis 8 und 9
 bis 10. Für Staaten, die nach Inkrafttreten des Übereinkommens Vertragspartei werden, werden die Vernichtungszeiträume unter Berücksichtigung der
 Absätze 28 und 29 angepasst;
+
 b)
 
 Die Herstellungskapazität dient als Vergleichsfaktor für diese Einrichtungen.
@@ -4336,6 +4259,13 @@ Ausführliche Vernichtungspläne
 (32) Spätestens 180 Tage vor Beginn der Vernichtung einer Einrichtung zur Herstellung chemischer Waffen legt ein Vertragsstaat dem Technischen Sekretariat ausführliche Pläne für die Vernichtung der Einrichtung vor, in denen die von ihm nach
 Absatz 33 Buchstabe f vorgesehenen Massnahmen zur Verifikation der Vernichtung
 enthalten sind und in denen er unter anderem folgendes angibt:
+
+86
+
+Chemiewaffenübereinkommen
+
+0.515.08
+
 a)
 
 Zeitplan für die Anwesenheit der Inspektoren in der zu vernichtenden Einrichtung;
@@ -4346,9 +4276,6 @@ Verfahren für die Verifikation der für jeden Gegenstand im gemeldeten Verzeich
 
 (33) Die ausführlichen Pläne für die Vernichtung jeder einzelnen Einrichtung zur
 Herstellung chemischer Waffen enthalten folgende Angaben:
-
-86
-
 a)
 
 einen ausführlichen Zeitplan für den Vernichtungsvorgang;
@@ -4360,10 +4287,6 @@ einen Übersichtsplan der Einrichtung;
 c)
 
 den Betriebsablaufplan;
-
-Chemiewaffenübereinkommen
-
-0.515.08
 
 d)
 
@@ -4416,8 +4339,7 @@ die Teile der Spezialausrüstung ersichtlich sind, die zum Zweck der Vernichtung
 
 f)
 
-die Siegel und die Inspektionsausrüstung, die möglicherweise von der
-Umstellung betroffen sind;
+die Siegel und die Inspektionsausrüstung, die möglicherweise von der Umstellung betroffen sind;
 
 g)
 
@@ -4427,18 +4349,17 @@ Ausrüstung, Vernichtungsarbeiten und Schliessung.
 (35) Für die Vernichtung einer Einrichtung, die zeitweilig auf eine Einrichtung zur
 Vernichtung chemischer Waffen umgestellt war, sind die in den Absätzen 32 und 33
 bezeichneten Informationen beizubringen.
-Überprüfung der ausführlichen Pläne
-(36) Auf der Grundlage des ausführlichen Vernichtungsplans und der von dem
-Vertragsstaat vorgeschlagenen Verifikationsmassnahmen sowie aufgrund der Erfahrungen aus früheren Inspektionen arbeitet das Technische Sekretariat in enger
-Absprache mit dem Vertragsstaat einen Plan zur Verifikation der Vernichtung der
-Einrichtung aus. Meinungsverschiedenheiten zwischen dem Technischen Sekretariat
-und dem Vertragsstaat über die geeigneten Massnahmen sollen durch Konsultationen beigelegt werden. Nicht beigelegte Fragen werden an den Exekutivrat verwiesen, damit dieser angemessene Massnahmen trifft, um die vollständige Durchführung dieses Übereinkommens zu erleichtern.
 87
 
 0.515.08
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
+Überprüfung der ausführlichen Pläne
+(36) Auf der Grundlage des ausführlichen Vernichtungsplans und der von dem
+Vertragsstaat vorgeschlagenen Verifikationsmassnahmen sowie aufgrund der Erfahrungen aus früheren Inspektionen arbeitet das Technische Sekretariat in enger Absprache mit dem Vertragsstaat einen Plan zur Verifikation der Vernichtung der
+Einrichtung aus. Meinungsverschiedenheiten zwischen dem Technischen Sekretariat
+und dem Vertragsstaat über die geeigneten Massnahmen sollen durch Konsultationen beigelegt werden. Nicht beigelegte Fragen werden an den Exekutivrat verwiesen, damit dieser angemessene Massnahmen trifft, um die vollständige Durchführung dieses Übereinkommens zu erleichtern.
 (37) Die kombinierten Vernichtungs- und Verifikationspläne werden vom Exekutivrat und vom Vertragsstaat genehmigt, damit die Anwendung des Artikels V und dieses Teiles gewährleistet ist. Die Genehmigung soll 60 Tage vor dem geplanten
 Beginn der Vernichtung erteilt sein.
 (38) Jedes Mitglied des Exekutivrats kann das Technische Sekretariat in allen
@@ -4463,10 +4384,14 @@ durch Inspektion vor Ort
 (43) Das Technische Sekretariat führt eine Erstinspektion jeder Einrichtung zur
 Herstellung chemischer Waffen in der Zeitspanne zwischen 90 und 120 Tagen
 durch, nachdem dieses Übereinkommen für den Vertragsstaat in Kraft getreten ist.
-(44) Zweck der Erstinspektion ist es,
 
 88
 
+Chemiewaffenübereinkommen
+
+0.515.08
+
+(44) Zweck der Erstinspektion ist es,
 a)
 
 zu bestätigen, dass die Herstellung chemischer Waffen eingestellt worden ist
@@ -4489,14 +4414,9 @@ Spezialausrüstung zu erlauben;
 
 e)
 
-die für die Planung der Inspektionstätigkeiten in der Einrichtung erforderlichen Informationen zu erhalten, einschliesslich der Anbringung von fäl-
-
-Chemiewaffenübereinkommen
-
-0.515.08
-
-schungssicheren Siegeln und anderer vereinbarter Ausrüstung entsprechend
+die für die Planung der Inspektionstätigkeiten in der Einrichtung erforderlichen Informationen zu erhalten, einschliesslich der Anbringung von fälschungssicheren Siegeln und anderer vereinbarter Ausrüstung entsprechend
 der ausführlichen Vereinbarung über die Einrichtung;
+
 f)
 
 einleitende Gespräche über eine ausführliche Vereinbarung über die Inspektionsverfahren in der Einrichtung zu führen.
@@ -4523,19 +4443,6 @@ und der Einstellung ihrer Tätigkeiten
 (48) Die systematische Verifikation einer Einrichtung zur Herstellung chemischer
 Waffen dient dem Zweck, sicherzustellen, dass eine Wiederaufnahme der Herstellung chemischer Waffen oder eine Beseitigung gemeldeter Gegenstände in der
 Einrichtung entdeckt würde.
-(49) Die ausführliche Vereinbarung über die Einrichtung enthält für jede Einrichtung zur Herstellung chemischer Waffen folgendes:
-a)
-
-ausführliche Verfahren für die Inspektion vor Ort; dazu können gehören
-i) Inaugenscheinnahme;
-ii) Überprüfung und Unterhaltung der Siegel und anderer vereinbarter
-Geräte;
-iii) Entnahme und Analyse von Proben;
-
-b)
-
-Verfahren zur Verwendung fälschungssicherer Siegel und anderer vereinbarter Ausrüstungen, durch die eine unentdeckte Wiederinbetriebnahme der
-Einrichtung verhindert wird; sie enthalten folgende Angaben:
 
 89
 
@@ -4543,29 +4450,35 @@ Einrichtung verhindert wird; sie enthalten folgende Angaben:
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-i)
+(49) Die ausführliche Vereinbarung über die Einrichtung enthält für jede Einrichtung zur Herstellung chemischer Waffen folgendes:
+a)
 
-Art, Ort und Regelungen für die Anbringung der Siegel und Ausrüstungen;
-Instandhaltung der Siegel und Ausrüstungen;
+ausführliche Verfahren für die Inspektion vor Ort; dazu können gehören
+i) Inaugenscheinnahme;
+ii) Überprüfung und Unterhaltung der Siegel und anderer vereinbarter Geräte;
+iii) Entnahme und Analyse von Proben;
 
-ii)
+b)
+
+Verfahren zur Verwendung fälschungssicherer Siegel und anderer vereinbarter Ausrüstungen, durch die eine unentdeckte Wiederinbetriebnahme der
+Einrichtung verhindert wird; sie enthalten folgende Angaben:
+i) Art, Ort und Regelungen für die Anbringung der Siegel und Ausrüstungen;
+ii) Instandhaltung der Siegel und Ausrüstungen;
+
 c)
 
 sonstige vereinbarte Massnahmen.
 
 (50) Die Siegel und die anderen genehmigten Ausrüstungen, die in der ausführlichen Vereinbarung über Inspektionsmassnahmen für die betreffende Einrichtung
 vorgesehen sind, werden spätestens 240 Tage nach dem Zeitpunkt angebracht, zu
-dem dieses Übereinkommen für einen Vertragsstaat in Kraft getreten ist. Den
-Inspektoren ist es erlaubt, jede Einrichtung zur Herstellung chemischer Waffen
-zwecks Anbringung der Siegel oder Ausrüstungen aufzusuchen.
+dem dieses Übereinkommen für einen Vertragsstaat in Kraft getreten ist. Den Inspektoren ist es erlaubt, jede Einrichtung zur Herstellung chemischer Waffen zwecks
+Anbringung der Siegel oder Ausrüstungen aufzusuchen.
 (51) Dem Technischen Sekretariat ist es erlaubt, in jedem Kalenderjahr bis zu vier
 Inspektionen in jeder Einrichtung zur Herstellung chemischer Waffen vorzunehmen.
-(52) Der Generaldirektor notifiziert dem inspizierten Vertragsstaat seinen
-Beschluss, eine Einrichtung zur Herstellung chemischer Waffen zu inspizieren oder
-zu besichtigen, 48 Stunden vor dem geplanten Eintreffen des Inspektionsteams in
-der Einrichtung zur systematischen Inspektion oder Besichtigung. Sollen bei den
-Inspektionen oder Besichtigungen dringende Probleme gelöst werden, so kann diese
-Frist auch verkürzt werden. Der Generaldirektor gibt den Zweck der Inspektion oder
+(52) Der Generaldirektor notifiziert dem inspizierten Vertragsstaat seinen Beschluss, eine Einrichtung zur Herstellung chemischer Waffen zu inspizieren oder zu
+besichtigen, 48 Stunden vor dem geplanten Eintreffen des Inspektionsteams in der
+Einrichtung zur systematischen Inspektion oder Besichtigung. Sollen bei den Inspektionen oder Besichtigungen dringende Probleme gelöst werden, so kann diese Frist
+auch verkürzt werden. Der Generaldirektor gibt den Zweck der Inspektion oder
 Besichtigung an.
 (53) Die Inspektoren haben in Übereinstimmung mit der Vereinbarung über die
 Einrichtung ungehinderten Zutritt zu allen Teilen der Einrichtung zur Herstellung
@@ -4579,18 +4492,17 @@ Inspektion der Einrichtung vorauszusagen.
 Verifikation der Vernichtung der Einrichtungen zur Herstellung chemischer Waffen
 (55) Die systematische Verifikation der Vernichtung der Einrichtungen zur Herstellung chemischer Waffen dient dem Zweck, zu bestätigen, dass die Einrichtung in
 Übereinstimmung mit den Verpflichtungen aus diesem Übereinkommen und jeder
-Gegenstand in dem gemeldeten Verzeichnis in Übereinstimmung mit dem vereinbarten ausführlichen Vernichtungsplan vernichtet worden sind.
-(56) Sobald alle Gegenstände in dem gemeldeten Verzeichnis vernichtet worden
-sind, bestätigt das Technische Sekretariat die diesbezügliche Meldung des Vertragsstaats. Danach beendet das Technische Sekretariat die systematische Verifikation der Einrichtung zur Herstellung chemischer Waffen und entfernt umgehend alle
-von den Inspektoren angebrachten Geräte und Überwachungsinstrumente.
-(57) Im Anschluss an diese Bestätigung meldet der Vertragsstaat, dass die Einrichtung vernichtet worden ist.
-
 90
 
 Chemiewaffenübereinkommen
 
 0.515.08
 
+Gegenstand in dem gemeldeten Verzeichnis in Übereinstimmung mit dem vereinbarten ausführlichen Vernichtungsplan vernichtet worden sind.
+(56) Sobald alle Gegenstände in dem gemeldeten Verzeichnis vernichtet worden
+sind, bestätigt das Technische Sekretariat die diesbezügliche Meldung des Vertragsstaats. Danach beendet das Technische Sekretariat die systematische Verifikation der Einrichtung zur Herstellung chemischer Waffen und entfernt umgehend alle
+von den Inspektoren angebrachten Geräte und Überwachungsinstrumente.
+(57) Im Anschluss an diese Bestätigung meldet der Vertragsstaat, dass die Einrichtung vernichtet worden ist.
 Verifikation der zeitweiligen Umstellung einer Einrichtung zur Herstellung
 chemischer Waffen in eine Einrichtung zur Vernichtung chemischer Waffen
 (58) Die Inspektoren haben das Recht, spätestens 90 Tage nach Erhalt der ersten
@@ -4618,11 +4530,6 @@ in eine Einrichtung zum Zweck der Vernichtung chemischer Waffen und nach
 Beendigung der Arbeit in der Einrichtung zur Vernichtung chemischer Waffen
 unterliegt die Einrichtung den Bestimmungen dieses Teiles, die auf Einrichtungen
 zur Herstellung chemischer Waffen Anwendung finden.
-D. Umstellung der Einrichtungen zur Herstellung chemischer Waffen
-für nach diesem Übereinkommen nicht verbotene Zwecke
-Verfahren bei einem Ersuchen um Umstellung
-(64) Ein Ersuchen um Nutzung einer Einrichtung zur Herstellung chemischer Waffen für nach diesem Übereinkommen nicht verbotene Zwecke kann für jede Einrichtung gestellt werden, die ein Vertragsstaat bereits für solche Zwecke nutzte,
-bevor das Übereinkommen für ihn in Kraft getreten ist, oder die er für solche Zwecke zu nutzen beabsichtigt.
 
 91
 
@@ -4630,6 +4537,11 @@ bevor das Übereinkommen für ihn in Kraft getreten ist, oder die er für solche
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
+D. Umstellung der Einrichtungen zur Herstellung chemischer Waffen
+für nach diesem Übereinkommen nicht verbotene Zwecke
+Verfahren bei einem Ersuchen um Umstellung
+(64) Ein Ersuchen um Nutzung einer Einrichtung zur Herstellung chemischer Waffen für nach diesem Übereinkommen nicht verbotene Zwecke kann für jede Einrichtung gestellt werden, die ein Vertragsstaat bereits für solche Zwecke nutzte,
+bevor das Übereinkommen für ihn in Kraft getreten ist, oder die er für solche Zwecke zu nutzen beabsichtigt.
 (65) Für eine Einrichtung zur Herstellung chemischer Waffen, die für nach diesem
 Übereinkommen nicht verbotene Zwecke genutzt wird, wenn das Übereinkommen
 für den Vertragsstaat in Kraft tritt, wird das Ersuchen spätestens 30 Tage nach dem
@@ -4664,8 +4576,11 @@ verhindern, dass in der Einrichtung die Bereitschaft zur Herstellung chemischer 
 (66) Für eine Einrichtung zur Herstellung chemischer Waffen, die noch nicht für
 nach diesem Übereinkommen nicht verbotene Zwecke genutzt wird, wenn das Übereinkommen für den Vertragsstaat in Kraft tritt, wird das Ersuchen dem Generaldirektor spätestens 30 Tage nach dem Beschluss über die Umstellung der Einrichtung
 vorgelegt, keinesfalls jedoch später als vier Jahre nach dem Inkrafttreten des Übereinkommens für den Vertragsstaat. Das Ersuchen enthält folgende Informationen:
-
 92
+
+Chemiewaffenübereinkommen
+
+0.515.08
 
 a)
 
@@ -4677,11 +4592,6 @@ einen allgemeinen Plan für die Umstellung der Einrichtung, aus dem im einzelnen
 i) die Art der in der Einrichtung vorgesehenen Tätigkeit;
 ii) falls mit der geplanten Tätigkeit Produktion, Verarbeitung oder
 Verbrauch von Chemikalien verbunden ist: den Namen jeder einzelnen
-
-Chemiewaffenübereinkommen
-
-0.515.08
-
 Chemikalie, den Betriebsablaufplan der Einrichtung und die voraussichtlich im Jahr produzierten, verarbeiteten und verbrauchten Mengen;
 iii) die Gebäude oder Bauwerke, die erhalten werden sollen, und etwaige
 Veränderungen daran;
@@ -4692,6 +4602,7 @@ vi) die zur Entfernung und Vernichtung vorgesehene Ausrüstung sowie die
 Pläne zu ihrer Vernichtung;
 vii) der vorgesehene Zeitplan für die Umstellung;
 viii) die Art der Tätigkeit in jeder anderen auf dem Betriebsgelände betriebenen Einrichtung;
+
 c)
 
 eine ausführliche Erklärung darüber, inwieweit die Massnahmen nach Buchstabe b und andere vom Vertragsstaat vorgeschlagene Massnahmen wirksam
@@ -4712,13 +4623,6 @@ Bestätigung nicht gegeben, so stellt der Vertragsstaat nach Artikel V Absatz 4 
 jede Tätigkeit ein. Der Vertragsstaat schliesst die Einrichtung nach Massgabe des
 Absatzes 13 spätestens 90 Tage, nachdem das Übereinkommen für ihn in Kraft
 getreten ist.
-Voraussetzungen für die Umstellung
-(70) Eine Einrichtung zur Herstellung chemischer Waffen darf nur unter der Voraussetzung für nach diesem Übereinkommen nicht verbotene Zwecke umgestellt
-werden, dass alle Spezialausrüstungen in der Einrichtung vernichtet werden und alle
-besonderen Eigenheiten der Gebäude und Bauwerke, die sie von den Gebäuden und
-Bauwerken unterscheiden, welche üblicherweise für nach diesem Übereinkommen
-nicht verbotene Zwecke genutzt werden und nicht mit Chemikalien der Liste 1 im
-Zusammenhang stehen, beseitigt werden.
 
 93
 
@@ -4726,6 +4630,13 @@ Zusammenhang stehen, beseitigt werden.
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
+Voraussetzungen für die Umstellung
+(70) Eine Einrichtung zur Herstellung chemischer Waffen darf nur unter der Voraussetzung für nach diesem Übereinkommen nicht verbotene Zwecke umgestellt
+werden, dass alle Spezialausrüstungen in der Einrichtung vernichtet werden und alle
+besonderen Eigenheiten der Gebäude und Bauwerke, die sie von den Gebäuden und
+Bauwerken unterscheiden, welche üblicherweise für nach diesem Übereinkommen
+nicht verbotene Zwecke genutzt werden und nicht mit Chemikalien der Liste 1 im
+Zusammenhang stehen, beseitigt werden.
 (71) Eine umgestellte Einrichtung darf nicht genutzt werden
 a)
 
@@ -4739,8 +4650,7 @@ hochtoxischen phosphororganischen Chemikalie, oder für jede andere Tätigkeit, 
 stark korrosiven Chemikalien erfordert, es sei denn, der Exekutivrat stellt
 fest, dass durch die Produktion oder die Tätigkeit kein Risiko für Ziel und
 Zweck dieses Übereinkommens entsteht, wobei die Kriterien für Toxizität,
-Korrosionsfähigkeit und gegebenenfalls andere von der Konferenz nach
-Artikel VIII Absatz 21 Buchstabe i zu prüfende und zu genehmigende technische Umstände Berücksichtigung finden.
+Korrosionsfähigkeit und gegebenenfalls andere von der Konferenz nach Artikel VIII Absatz 21 Buchstabe i zu prüfende und zu genehmigende technische Umstände Berücksichtigung finden.
 
 (72) Die Umstellung einer Einrichtung zur Herstellung chemischer Waffen muss
 spätestens sechs Jahre nach Inkrafttreten dieses Übereinkommens abgeschlossen
@@ -4763,19 +4673,18 @@ festzustellen, Informationen über die technischen Merkmale der zur Umstellung
 vorgeschlagenen Einrichtung zu erlangen und die Voraussetzungen festzulegen,
 unter denen die Nutzung für nach diesem Übereinkommen nicht verbotene Zwecke
 erlaubt werden kann. Der Generaldirektor legt dem Exekutivrat, der Konferenz und
-allen Vertragsstaaten umgehend einen Bericht mit seinen Empfehlungen für Massnahmen vor, die für die Umstellung der Einrichtung für nach diesem Übereinkommen nicht verbotene Zwecke sowie für die Zusicherung erforderlich sind, dass die
-umgestellte Einrichtung nur für nach diesem Übereinkommen nicht verbotene Zwecke genutzt wird.
-(74) Wurde die Einrichtung für nach diesem Übereinkommen nicht verbotene
-Zwecke genutzt, bevor das Übereinkommen für den Vertragsstaat in Kraft getreten
-ist, und ist sie weiterhin in Betrieb, wurden aber die Massnahmen nicht getroffen,
-die nach Absatz 68 der Bestätigung bedürfen, so unterrichtet der Generaldirektor
-
-94
+allen Vertragsstaaten umgehend einen Bericht mit seinen Empfehlungen für Mass94
 
 Chemiewaffenübereinkommen
 
 0.515.08
 
+nahmen vor, die für die Umstellung der Einrichtung für nach diesem Übereinkommen nicht verbotene Zwecke sowie für die Zusicherung erforderlich sind, dass die
+umgestellte Einrichtung nur für nach diesem Übereinkommen nicht verbotene Zwecke genutzt wird.
+(74) Wurde die Einrichtung für nach diesem Übereinkommen nicht verbotene
+Zwecke genutzt, bevor das Übereinkommen für den Vertragsstaat in Kraft getreten
+ist, und ist sie weiterhin in Betrieb, wurden aber die Massnahmen nicht getroffen,
+die nach Absatz 68 der Bestätigung bedürfen, so unterrichtet der Generaldirektor
 sofort den Exekutivrat, der die Durchführung von ihm als zweckmässig erachteter
 Massnahmen verlangen kann; dazu gehört unter anderem die Schliessung der Einrichtung und die Beseitigung der Spezialausrüstung sowie eine Veränderung der
 Gebäude oder Bauwerke. Der Exekutivrat setzt eine Frist für die Durchführung der
@@ -4810,6 +4719,12 @@ b)
 
 Verfahren für die Verifikation der für jeden Gegenstand im gemeldeten Verzeichnis zu ergreifenden Massnahmen.
 
+95
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
 (78) Der ausführliche Plan für die Umstellung jeder einzelnen Einrichtung zur
 Herstellung chemischer Waffen enthält folgende Angaben:
 a)
@@ -4825,12 +4740,6 @@ c)
 den Betriebsablaufplan der Einrichtung vor und gegebenenfalls nach der
 Umstellung;
 
-95
-
-0.515.08
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
-
 d)
 
 ein ausführliches Verzeichnis der Ausrüstung, der Gebäude und Bauwerke
@@ -4839,8 +4748,7 @@ Gebäude und Bauwerke;
 
 e)
 
-gegebenenfalls die für jeden im Verzeichnis aufgeführten Gegenstand zu
-ergreifenden Massnahmen;
+gegebenenfalls die für jeden im Verzeichnis aufgeführten Gegenstand zu ergreifenden Massnahmen;
 
 f)
 
@@ -4856,8 +4764,7 @@ h)
 die für die Inspektoren zu schaffenden Arbeits- und Lebensbedingungen.
 
 Überprüfung der ausführlichen Pläne
-(79) Auf der Grundlage des ausführlichen Umstellungsplans und der von dem Vertragsstaat vorgeschlagenen Verifikationsmassnahmen sowie aufgrund der Erfahrungen aus früheren Inspektionen arbeitet das Technische Sekretariat in enger
-Absprache mit dem Vertragsstaat einen Plan zur Verifikation der Umstellung der
+(79) Auf der Grundlage des ausführlichen Umstellungsplans und der von dem Vertragsstaat vorgeschlagenen Verifikationsmassnahmen sowie aufgrund der Erfahrungen aus früheren Inspektionen arbeitet das Technische Sekretariat in enger Absprache mit dem Vertragsstaat einen Plan zur Verifikation der Umstellung der
 Einrichtung aus. Meinungsverschiedenheiten zwischen dem Technischen Sekretariat
 und dem Vertragsstaat über die geeigneten Massnahmen werden durch Konsultationen beigelegt. Nicht beigelegte Fragen werden an den Exekutivrat verwiesen,
 damit dieser angemessene Massnahmen trifft, um die vollständige Durchführung
@@ -4874,19 +4781,18 @@ des Umstellungsplans, die annehmbar sind.
 (83) Kommt eine Einigung mit dem Exekutivrat über einige Aspekte der Verifikation nicht zustande oder kann der genehmigte Verifikationsplan nicht ausgeführt
 werden, so erfolgt die Verifikation der Umstellung durch ständige Überwachung
 durch Instrumente vor Ort und persönliche Anwesenheit der Inspektoren.
-(84) Die Umstellung und die Verifikation verlaufen nach dem vereinbarten Plan.
-Die Verifikation darf den Umstellungsvorgang nicht ungebührlich behindern; sie
-erfolgt durch die Anwesenheit der Inspektoren, die bei der Umstellung zugegen sind.
-(85) Nachdem der Generaldirektor bestätigt hat, dass die Umstellung abgeschlossen
-ist, gewährt der Vertragstaat den Inspektoren jederzeit für die Dauer von zehn Jahren
-ungehinderten Zugang zu der Einrichtung. Die Inspektoren haben das Recht, alle
-
 96
 
 Chemiewaffenübereinkommen
 
 0.515.08
 
+(84) Die Umstellung und die Verifikation verlaufen nach dem vereinbarten Plan.
+Die Verifikation darf den Umstellungsvorgang nicht ungebührlich behindern; sie
+erfolgt durch die Anwesenheit der Inspektoren, die bei der Umstellung zugegen sind.
+(85) Nachdem der Generaldirektor bestätigt hat, dass die Umstellung abgeschlossen
+ist, gewährt der Vertragstaat den Inspektoren jederzeit für die Dauer von zehn Jahren
+ungehinderten Zugang zu der Einrichtung. Die Inspektoren haben das Recht, alle
 Bereiche, alle Tätigkeiten und alle Ausrüstungsgegenstände in der Einrichtung zu
 besichtigen. Die Inspektoren haben das Recht nachzuprüfen, ob die Tätigkeiten in
 der Einrichtung den aufgrund dieses Abschnitts vom Exekutivrat und der Konferenz
@@ -4927,6 +4833,12 @@ b)
 wenn die Chemikalien nach Art und Menge streng auf das beschränkt sind,
 was für solche Zwecke gerechtfertigt werden kann;
 
+97
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
 c)
 
 wenn die Gesamtmenge dieser Chemikalien für solche Zwecke jederzeit eine
@@ -4935,14 +4847,7 @@ Tonne oder weniger beträgt;
 d)
 
 wenn die von einem Vertragsstaat in einem Jahr durch Produktion, durch
-Abzug aus den Beständen an chemischen Waffen und durch Weitergabe
-erworbene Gesamtmenge für solche Zwecke eine Tonne oder weniger
-beträgt.
-97
-
-0.515.08
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+Abzug aus den Beständen an chemischen Waffen und durch Weitergabe erworbene Gesamtmenge für solche Zwecke eine Tonne oder weniger beträgt.
 
 B. Weitergaben
 (3) Ein Vertragsstaat darf Chemikalien der Liste 1 ausserhalb seines Hoheitsgebiets
@@ -4975,11 +4880,6 @@ Einzige Kleinanlage
 pharmazeutische oder Schutzzwecke produziert, nimmt die Produktion in einer von
 ihm zugelassenen einzigen Kleinanlage vor; Ausnahmen hiervon sind in den Absätzen 10, 11 und 12 angegeben.
 (9) Die Produktion in einer einzigen Kleinanlage erfolgt in Reaktoren in Fertigungsstrassen, die nicht für kontinuierlichen Betrieb ausgelegt sind. Der Inhalt eines
-Reaktors darf 100 Liter nicht übersteigen, und der Gesamtinhalt aller Reaktoren mit
-einem Inhalt von mehr als 5 Litern darf 500 Liter nicht übersteigen.
-Sonstige Einrichtungen
-(10) Die Produktion von Chemikalien der Liste 1 in Gesamtmengen von nicht mehr
-als 10 kg im Jahr kann für Schutzzwecke in einer anderen Einrichtung als der einzi-
 
 98
 
@@ -4987,7 +4887,11 @@ Chemiewaffenübereinkommen
 
 0.515.08
 
-gen Kleinanlage vorgenommen werden. Diese Einrichtung muss vom Vertragsstaat
+Reaktors darf 100 Liter nicht übersteigen, und der Gesamtinhalt aller Reaktoren mit
+einem Inhalt von mehr als 5 Litern darf 500 Liter nicht übersteigen.
+Sonstige Einrichtungen
+(10) Die Produktion von Chemikalien der Liste 1 in Gesamtmengen von nicht mehr
+als 10 kg im Jahr kann für Schutzzwecke in einer anderen Einrichtung als der einzigen Kleinanlage vorgenommen werden. Diese Einrichtung muss vom Vertragsstaat
 zugelassen werden.
 (11) Die Produktion von Chemikalien der Liste 1 in Mengen über 100 g im Jahr für
 Forschungs-, medizinische oder pharmazeutische Zwecke kann ausserhalb einer
@@ -5025,23 +4929,22 @@ falls zugeordnet;
 ii) die angewandten Methoden und die hergestellte Menge;
 iii) die Bezeichnung und die Menge der in der Liste 1, 2 oder 3 genannten
 Vorprodukte, die für die Produktion von Chemikalien der Liste 1 verwendet wurden;
-iv) die in der Anlage verbrauchte Menge und den (die) Zweck(e) des
-Verbrauchs,
-v) die aus anderen Einrichtungen in dem Vertragsstaat erhaltenen oder zu
-solchen Einrichtungen versandten Mengen. Für jeden Versand sollen
-Menge, Empfänger und Zweck angegeben werden;
 99
 
 0.515.08
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
+iv) die in der Anlage verbrauchte Menge und den (die) Zweck(e) des
+Verbrauchs,
+v) die aus anderen Einrichtungen in dem Vertragsstaat erhaltenen oder zu
+solchen Einrichtungen versandten Mengen. Für jeden Versand sollen
+Menge, Empfänger und Zweck angegeben werden;
 vi) die im Lauf des Jahres zu irgendeinem Zeitpunkt gelagerte Höchstmenge;
 vii) die am Ende des Jahres gelagerte Menge;
 c)
 
-Informationen über alle Änderungen in der Anlage im Lauf des Jahres
-gegenüber den früher vorgelegten ausführlichen technischen Beschreibungen
+Informationen über alle Änderungen in der Anlage im Lauf des Jahres gegenüber den früher vorgelegten ausführlichen technischen Beschreibungen
 der Anlage, einschliesslich der Verzeichnisse der Ausrüstung und genauer
 Diagramme.
 
@@ -5064,13 +4967,12 @@ Produktion;
 c)
 
 Informationen über voraussichtliche Änderungen in der Anlage im Lauf des
-Jahres gegenüber den früher vorgelegten ausführlichen technischen
-Beschreibungen der Anlage, einschliesslich der Verzeichnisse der Ausrüstung und genauer Diagramme.
+Jahres gegenüber den früher vorgelegten ausführlichen technischen Beschreibungen der Anlage, einschliesslich der Verzeichnisse der Ausrüstung
+und genauer Diagramme.
 
 Sonstige in den Absätzen 10 und 11 bezeichnete Einrichtungen
 (17) Für jede Einrichtung teilt ein Vertragsstaat dem Technischen Sekretariat auf
-dessen Verlangen den Namen, den Standort und eine ausführliche technische
-Beschreibung der Einrichtung oder ihrer betroffenen Teile mit. Die Einrichtung, die
+dessen Verlangen den Namen, den Standort und eine ausführliche technische Beschreibung der Einrichtung oder ihrer betroffenen Teile mit. Die Einrichtung, die
 Chemikalien der Liste 1 für Schutzzwecke produziert, wird gesondert angegeben.
 Für bestehende Einrichtungen werden diese Erstmeldungen spätestens 30 Tage nach
 dem Zeitpunkt abgegeben, zu dem das Übereinkommen für den Vertragsstaat in
@@ -5080,6 +4982,13 @@ vor deren Inbetriebnahme abgegeben.
 gegenüber der Erstmeldung im voraus an. Die Ankündigung erfolgt spätestens
 180 Tage, bevor die Änderungen vorgenommen werden.
 (19) Jeder Vertragsstaat gibt für jede Einrichtung eine ausführliche jährliche Meldung über die Tätigkeiten in der Einrichtung im vorangegangenen Jahr ab. Die
+
+100
+
+Chemiewaffenübereinkommen
+
+0.515.08
+
 Meldung wird spätestens 90 Tage nach Ablauf des betreffenden Jahres abgegeben;
 sie enthält folgendes:
 a)
@@ -5089,16 +4998,7 @@ die genaue Bestimmung der Einrichtung;
 b)
 
 folgende Informationen über jede Chemikalie der Liste 1:
-
-100
-
-Chemiewaffenübereinkommen
-
-0.515.08
-
-i)
-
-die chemische Bezeichnung, die Strukturformel und die CAS-Nummer,
+i) die chemische Bezeichnung, die Strukturformel und die CAS-Nummer,
 falls zugeordnet;
 ii) die produzierte Menge und die bei der Produktion für Schutzzwecke
 angewandten Methoden;
@@ -5111,10 +5011,10 @@ Mengen. Für jede Weitergabe sollen Menge, Empfänger und Zweck
 angegeben werden;
 vi) die im Lauf des Jahres zu irgendeinem Zeitpunkt gelagerte Höchstmenge;
 vii) die am Ende des Jahres gelagerte Menge;
+
 c)
 
-Informationen über alle Änderungen in der Einrichtung oder ihren betroffenen Teilen gegenüber den früher vorgelegten ausführlichen technischen
-Beschreibungen der Einrichtung.
+Informationen über alle Änderungen in der Einrichtung oder ihren betroffenen Teilen gegenüber den früher vorgelegten ausführlichen technischen Beschreibungen der Einrichtung.
 
 (20) Jeder Vertragsstaat gibt für jede Einrichtung eine ausführliche jährliche Meldung über die beabsichtigten Tätigkeiten und die voraussichtliche Produktion in der
 Einrichtung für das kommende Jahr ab. Die Meldung wird spätestens 90 Tage vor
@@ -5133,27 +5033,27 @@ die Produktion voraussichtlich erfolgt, und den Zweck der Produktion;
 
 c)
 
-Informationen über voraussichtliche Änderungen in der Einrichtung oder
-ihren betroffenen Teilen im Lauf des Jahres gegenüber den früher vorgelegten ausführlichen technischen Beschreibungen der Einrichtung.
+Informationen über voraussichtliche Änderungen in der Einrichtung oder ihren betroffenen Teilen im Lauf des Jahres gegenüber den früher vorgelegten
+ausführlichen technischen Beschreibungen der Einrichtung.
 
 E. Verifikation
 Einzige Kleinanlage
 (21) Ziel der Verifikationstätigkeiten in der einzigen Kleinanlage ist es nachzuprüfen, ob die produzierten Mengen von Chemikalien der Liste 1 richtig gemeldet
 wurden und insbesondere, ob ihre Gesamtmenge eine Tonne nicht übersteigt.
-(22) Die Anlage unterliegt der systematischen Verifikation durch Inspektion vor Ort
-und Überwachung durch Instrumente vor Ort.
-(23) Anzahl, Gründlichkeit, Dauer, Zeitpunkt und Einzelheiten der Inspektionen in
-Bezug auf eine bestimmte Anlage hängen von dem Risiko ab, das die betreffenden
-Chemikalien für Ziel und Zweck dieses Übereinkommens darstellen, von den
+
 101
 
 0.515.08
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
+(22) Die Anlage unterliegt der systematischen Verifikation durch Inspektion vor Ort
+und Überwachung durch Instrumente vor Ort.
+(23) Anzahl, Gründlichkeit, Dauer, Zeitpunkt und Einzelheiten der Inspektionen in
+Bezug auf eine bestimmte Anlage hängen von dem Risiko ab, das die betreffenden
+Chemikalien für Ziel und Zweck dieses Übereinkommens darstellen, von den
 Merkmalen der Anlage und der Art der dort durchgeführten Tätigkeiten. Geeignete
-Leitlinien werden von der Konferenz nach Artikel VIII Absatz 21 Buchstabe i
-geprüft und genehmigt.
+Leitlinien werden von der Konferenz nach Artikel VIII Absatz 21 Buchstabe i geprüft und genehmigt.
 (24) Die Erstinspektion dient dem Zweck, die vorgelegten Informationen über die
 Anlage nachzuprüfen, einschliesslich der Prüfung, ob die in Absatz 9 für die Reaktoren festgelegten Grenzen beachtet werden.
 (25) Spätestens 180 Tage, nachdem dieses Übereinkommen für einen Vertragsstaat
@@ -5186,16 +5086,15 @@ Bezug auf eine bestimmte Einrichtung hängen von dem Risiko ab, das die Mengen
 der produzierten Chemikalien für Ziel und Zweck dieses Übereinkommens darstellen, von den Merkmalen der Einrichtung und der Art der dort durchgeführten Tätigkeiten. Geeignete Leitlinien werden von der Konferenz nach Artikel VIII Absatz 21
 Buchstabe i geprüft und genehmigt.
 (31) Spätestens 180 Tage, nachdem dieses Übereinkommen für einen Vertragsstaat
-in Kraft getreten ist, schliesst dieser mit der Organisation eine auf eine Mustervereinbarung gestützte Vereinbarung über die Einrichtung, welche die Inspektionsverfahren für jede Einrichtung im einzelnen festlegt.
-(32) Jeder Vertragsstaat, der eine solche Einrichtung zu errichten beabsichtigt,
-nachdem dieses Übereinkommen für ihn in Kraft getreten ist, schliesst mit der
-
-102
+in Kraft getreten ist, schliesst dieser mit der Organisation eine auf eine Muster102
 
 Chemiewaffenübereinkommen
 
 0.515.08
 
+vereinbarung gestützte Vereinbarung über die Einrichtung, welche die Inspektionsverfahren für jede Einrichtung im einzelnen festlegt.
+(32) Jeder Vertragsstaat, der eine solche Einrichtung zu errichten beabsichtigt,
+nachdem dieses Übereinkommen für ihn in Kraft getreten ist, schliesst mit der
 Organisation eine Vereinbarung über die Einrichtung, bevor diese ihren Betrieb
 aufnimmt oder genutzt wird.
 
@@ -5244,28 +5143,27 @@ a)
 Erstmeldungen nach Absatz 3 spätestens 30 Tage nach dem Zeitpunkt, zu
 dem dieses Übereinkommen für ihn in Kraft getreten ist;
 
-b)
-
-beginnend mit dem folgenden Kalenderjahr jährliche Meldungen über frühere Tätigkeiten spätestens 90 Tage nach dem Ende des vorangegangenen
-Kalenderjahrs;
-
-c)
-
-jährliche Meldungen voraussichtlicher Tätigkeiten spätestens 60 Tage vor
-Beginn des folgenden Kalenderjahrs. Eine nach Abgabe der jährlichen Mel103
+103
 
 0.515.08
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-dung geplante zusätzliche Tätigkeit wird spätestens fünf Tage vor Aufnahme
+b)
+
+beginnend mit dem folgenden Kalenderjahr jährliche Meldungen über frühere Tätigkeiten spätestens 90 Tage nach dem Ende des vorangegangenen Kalenderjahrs;
+
+c)
+
+jährliche Meldungen voraussichtlicher Tätigkeiten spätestens 60 Tage vor
+Beginn des folgenden Kalenderjahrs. Eine nach Abgabe der jährlichen Meldung geplante zusätzliche Tätigkeit wird spätestens fünf Tage vor Aufnahme
 der Tätigkeit gemeldet.
+
 (5) Für Mischungen, die eine geringe Konzentration einer Chemikalie der Liste 2
 enthalten, sind Meldungen nach Absatz 3 im allgemeinen nicht erforderlich. Sie sind
 in Übereinstimmung mit Leitlinien nur dann erforderlich, wenn die leichte Rückgewinnung der Chemikalie der Liste 2 aus der Mischung und die Gesamtmenge der
 Chemikalie als Risiko für Ziel und Zweck dieses Übereinkommens gelten. Die
-Leitlinien werden von der Konferenz nach Artikel VIII Absatz 21 Buchstabe i
-geprüft und genehmigt.
+Leitlinien werden von der Konferenz nach Artikel VIII Absatz 21 Buchstabe i geprüft und genehmigt.
 (6) Die Meldungen eines Werkes nach Absatz 3 enthalten folgendes:
 a)
 
@@ -5278,12 +5176,9 @@ den genauen Standort des Werkes mit Anschrift;
 
 c)
 
-die Anzahl der Betriebe innerhalb des Werkes, die nach Teil VIII dieses
-Anhangs gemeldet sind.
+die Anzahl der Betriebe innerhalb des Werkes, die nach Teil VIII dieses Anhangs gemeldet sind.
 
-(7) Die Meldungen eines Werkes nach Absatz 3 enthalten ebenfalls für jeden
-Betrieb, der sich innerhalb des Werkes befindet und auf den die in jenem Absatz
-enthaltene genaue Beschreibung zutrifft, folgende Informationen:
+(7) Die Meldungen eines Werkes nach Absatz 3 enthalten ebenfalls für jeden Betrieb, der sich innerhalb des Werkes befindet und auf den die in jenem Absatz enthaltene genaue Beschreibung zutrifft, folgende Informationen:
 a)
 
 den Namen des Betriebs, sowie den Namen des Eigentümers, der Gesellschaft oder des Unternehmens, die ihn betreiben;
@@ -5303,8 +5198,7 @@ die Art des Betriebs:
 i) werden in dem Betrieb Chemikalien der Liste 2 produziert, verarbeitet
 oder verbraucht;
 ii) ist der Betrieb auf solche Tätigkeiten spezialisiert oder ist er ein Mehrzweckbetrieb;
-iii) werden in dem Betrieb sonstige Tätigkeiten in Bezug auf die Chemikalie(n) der Liste 2 vorgenommen, einschliesslich einer genauen
-Beschreibung dieser Tätigkeit (z. B. Lagerung);
+iii) werden in dem Betrieb sonstige Tätigkeiten in Bezug auf die Chemikalie(n) der Liste 2 vorgenommen, einschliesslich einer genauen Beschreibung dieser Tätigkeit (z. B. Lagerung);
 
 e)
 
@@ -5312,6 +5206,13 @@ die Produktionskapazität für jede gemeldete Chemikalie der Liste 2.
 
 (8) Die Meldungen eines Werkes nach Absatz 3 enthalten auch folgende Informationen über jede Chemikalie der Liste 2, die den in der Meldung angegebenen
 Schwellenwert überschreitet:
+
+104
+
+Chemiewaffenübereinkommen
+
+0.515.08
+
 a)
 
 die chemische Bezeichnung, den in der Einrichtung verwendeten gewöhnlichen oder handelsüblichen Namen, die Strukturformel und die CASNummer, falls zugeordnet;
@@ -5319,12 +5220,6 @@ die chemische Bezeichnung, den in der Einrichtung verwendeten gewöhnlichen oder
 b)
 
 im Fall der Erstmeldung: die von dem Werk im Lauf jedes der drei vorangegangenen Kalenderjahre produzierte, verarbeitete, verbrauchte, ein- und ausgeführte Gesamtmenge;
-
-104
-
-Chemiewaffenübereinkommen
-
-0.515.08
 
 c)
 
@@ -5345,9 +5240,7 @@ wurde oder werden wird:
 i) Verarbeitung und Verbrauch vor Ort unter genauer Angabe der Produktgruppen;
 ii) Verkauf oder Weitergabe innerhalb des Hoheitsgebiets oder an einen
 anderen Ort unter der Hoheitsgewalt oder Kontrolle des Vertragsstaats
-mit der genauen Beschreibung, ob es sich um eine andere Industrie,
-einen anderen Händler oder eine andere Bestimmung handelt, nach
-Möglichkeit auch unter Angabe der endgültigen Produktgruppen;
+mit der genauen Beschreibung, ob es sich um eine andere Industrie, einen anderen Händler oder eine andere Bestimmung handelt, nach Möglichkeit auch unter Angabe der endgültigen Produktgruppen;
 iii) Direktausfuhr mit einer genauen Beschreibung der betreffenden Staaten;
 iv) sonstige Zwecke unter genauer Angabe dieser Zwecke.
 
@@ -5376,18 +5269,21 @@ d)
 
 für jede Chemikalie der Liste 2, die zur Verwendung für chemische Waffen
 produziert wird,
-i) die chemische Bezeichnung, den in der Einrichtung für Zwecke der
-Herstellung chemischer Waffen verwendeten gewöhnlichen oder handelsüblichen Namen, die Strukturformel und die CAS-Nummer, falls
-zugeordnet;
-ii) die Zeiten, zu denen die Chemikalie produziert wurde, und die produzierte Menge;
-iii) den Ort, an den die Chemikalie geliefert wurde, und, falls bekannt, das
-dort produzierte Endprodukt.
+
 105
 
 0.515.08
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
+i)
+
+die chemische Bezeichnung, den in der Einrichtung für Zwecke der
+Herstellung chemischer Waffen verwendeten gewöhnlichen oder handelsüblichen Namen, die Strukturformel und die CAS-Nummer, falls
+zugeordnet;
+ii) die Zeiten, zu denen die Chemikalie produziert wurde, und die produzierte Menge;
+iii) den Ort, an den die Chemikalie geliefert wurde, und, falls bekannt, das
+dort produzierte Endprodukt.
 Unterrichtung der Vertragsstaaten
 (11) Das Technische Sekretariat übermittelt den Vertragsstaaten auf Ersuchen ein
 Verzeichnis der aufgrund dieses Abschnitts gemeldeten Werke sowie die nach
@@ -5411,19 +5307,24 @@ c)
 
 10 Tonnen einer in Liste 2 Teil B genannten Chemikalie.
 
-(13) Das Programm und der Haushalt der Organisation, die nach Artikel VIII
-Absatz 21, Buchstabe a von der Konferenz verabschiedet werden müssen, enthalten
-als selbständigen Punkt ein Programm und einen Haushalt für die Verifikation
-aufgrund dieses Abschnitts. Bei der Zuweisung der nach Artikel VI für die Verifikation zur Verfügung gestellten Mittel berücksichtigt das Technische Sekretariat
-während der ersten drei Jahre nach Inkrafttreten dieses Übereinkommens vorrangig
-die Erstinspektionen der nach Abschnitt A gemeldeten Werke. Danach wird die
-Mittelzuweisung im Licht der gewonnenen Erfahrungen überprüft.
+(13) Das Programm und der Haushalt der Organisation, die nach Artikel VIII Absatz 21, Buchstabe a von der Konferenz verabschiedet werden müssen, enthalten als
+selbständigen Punkt ein Programm und einen Haushalt für die Verifikation aufgrund
+dieses Abschnitts. Bei der Zuweisung der nach Artikel VI für die Verifikation zur
+Verfügung gestellten Mittel berücksichtigt das Technische Sekretariat während der
+ersten drei Jahre nach Inkrafttreten dieses Übereinkommens vorrangig die Erstinspektionen der nach Abschnitt A gemeldeten Werke. Danach wird die Mittelzuweisung im Licht der gewonnenen Erfahrungen überprüft.
 (14) Das Technische Sekretariat führt die Erstinspektionen und die nachfolgenden
 Inspektionen nach Massgabe der Absätze 15 bis 22 durch.
 Inspektionsziele
 (15) Allgemeines Ziel der Inspektionen ist es, nachzuprüfen, dass die Tätigkeiten
 den Verpflichtungen aus diesem Übereinkommen entsprechen und mit den in den
 Meldungen anzugebenden Informationen übereinstimmen. Zu den besonderen Zielen der Inspektionen in den nach Abschnitt A gemeldeten Werken gehört die Verifikation folgender Punkte:
+
+106
+
+Chemiewaffenübereinkommen
+
+0.515.08
+
 a)
 
 Chemikalien der Liste 1 sind nicht vorhanden, insbesondere werden solche
@@ -5438,12 +5339,6 @@ Chemikalien der Liste 2 stimmt mit den Meldungen überein;
 c)
 
 Chemikalien der Liste 2 werden nicht für nach diesem Übereinkommen verbotene Tätigkeiten abgezweigt.
-
-106
-
-Chemiewaffenübereinkommen
-
-0.515.08
 
 Erstinspektionen
 (16) In jedem nach Absatz 12 zu inspizierenden Werk wird so bald wie möglich,
@@ -5488,10 +5383,6 @@ weiteren Inspektionen.
 (20) Bei der Auswahl bestimmter Werke für die Inspektion und bei der Entscheidung über die Häufigkeit und Gründlichkeit der Inspektionen zieht das Technische
 Sekretariat das durch die betreffende Chemikalie entstehende Risiko für Ziel und
 Zweck dieses Übereinkommens, die Merkmale des Werkes und die Art der dort
-durchgeführten Tätigkeiten gebührend in Betracht, wobei es die jeweilige Vereinbarung über die Einrichtung sowie die Ergebnisse der Erstinspektionen und der
-nachfolgenden Inspektionen berücksichtigt.
-(21) Das Technische Sekretariat wählt ein bestimmtes zu inspizierendes Werk
-derart aus, dass die genaue Voraussage des Zeitpunkts der Inspektion ausgeschlossen ist.
 
 107
 
@@ -5499,6 +5390,10 @@ derart aus, dass die genaue Voraussage des Zeitpunkts der Inspektion ausgeschlos
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
+durchgeführten Tätigkeiten gebührend in Betracht, wobei es die jeweilige Vereinbarung über die Einrichtung sowie die Ergebnisse der Erstinspektionen und der
+nachfolgenden Inspektionen berücksichtigt.
+(21) Das Technische Sekretariat wählt ein bestimmtes zu inspizierendes Werk
+derart aus, dass die genaue Voraussage des Zeitpunkts der Inspektion ausgeschlossen ist.
 (22) In einem Werk dürfen nach Massgabe dieses Abschnitts nicht mehr als zwei
 Inspektionen im Kalenderjahr vorgenommen werden. Die Anzahl der nach Artikel
 IX durchgeführten Inspektionen wird dadurch jedoch nicht eingeschränkt.
@@ -5524,7 +5419,8 @@ keine in den Listen genannten Chemikalien unangemeldet vorhanden sind.
 (28) Die Inspektion kann sich insbesondere auf folgende Bereiche beziehen:
 a)
 
-Bereiche, in denen chemische Ausgangsstoffe (Einsatzstoffe) angeliefert oder gelagert werden;
+Bereiche, in denen chemische Ausgangsstoffe (Einsatzstoffe) angeliefert
+oder gelagert werden;
 
 b)
 
@@ -5541,6 +5437,12 @@ d)
 
 die äussere Beschaffenheit der Reaktoren und der Zusatzausrüstung;
 
+108
+
+Chemiewaffenübereinkommen
+
+0.515.08
+
 e)
 
 Leitungen von den Reaktoren zu einem Lager für Langzeit- oder Kurzzeitlagerung und zu einer Ausrüstung für die Weiterverarbeitung der gemeldeten
@@ -5554,13 +5456,7 @@ g)
 
 Ausrüstung und Bereiche für die Abfall- und Abwasserbehandlung;
 
-108
-
-Chemiewaffenübereinkommen
-
 h)
-
-0.515.08
 
 Ausrüstung und Bereiche für die Beseitigung von nicht spezifikationsgerechten Chemikalien.
 
@@ -5571,8 +5467,7 @@ Notifikation der Inspektion
 C. Weitergabe an Staaten, die nicht Vertragsparteien
 dieses Übereinkommens sind
 (31) Chemikalien der Liste 2 dürfen nur an Vertragsstaaten weitergegeben oder von
-diesen entgegengenommen werden. Diese Verpflichtung wird drei Jahre nach
-Inkrafttreten dieses Übereinkommens wirksam.
+diesen entgegengenommen werden. Diese Verpflichtung wird drei Jahre nach Inkrafttreten dieses Übereinkommens wirksam.
 (32) Während dieser Übergangszeit von drei Jahren verlangt jeder Vertragsstaat für
 die Weitergabe von Chemikalien der Liste 2 an Staaten, die nicht Vertragsparteien
 dieses Übereinkommens sind, eine Bescheinigung über die endgültige Verwendung,
@@ -5598,6 +5493,12 @@ e)
 
 Namen und Anschrift(en) des/der Endverbraucher(s).
 
+109
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
 Teil VIII
 Nach diesem Übereinkommen nicht verbotene Tätigkeiten
 in Übereinstimmung mit Artikel VI
@@ -5606,13 +5507,7 @@ im Zusammenhang mit solchen Chemikalien
 A. Meldungen
 Meldungen zusammengefasster nationaler Daten
 (1) Die von jedem Vertragsstaat nach Artikel VI Absätze 7 und 8 abzugebenden
-Erstmeldungen und jährlichen Meldungen enthalten für das vorangegangene Kalen109
-
-0.515.08
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
-
-derjahr die zusammengefassten nationalen Daten über die produzierten, eingeführten
+Erstmeldungen und jährlichen Meldungen enthalten für das vorangegangene Kalenderjahr die zusammengefassten nationalen Daten über die produzierten, eingeführten
 und ausgeführten Mengen jeder Chemikalie der Liste 3 unter Angabe der Einfuhrund Ausfuhrmengen jedes beteiligten Landes.
 (2) Jeder Vertragsstaat legt folgendes vor:
 a)
@@ -5637,8 +5532,7 @@ dem dieses Übereinkommen für ihn in Kraft getreten ist;
 
 b)
 
-beginnend mit dem folgenden Kalenderjahr jährliche Meldungen über frühere Tätigkeiten spätestens 90 Tage nach dem Ende des vorangegangenen
-Kalenderjahrs;
+beginnend mit dem folgenden Kalenderjahr jährliche Meldungen über frühere Tätigkeiten spätestens 90 Tage nach dem Ende des vorangegangenen Kalenderjahrs;
 
 c)
 
@@ -5651,8 +5545,14 @@ vor Aufnahme der Tätigkeit gemeldet.
 enthalten, sind Meldungen nach Absatz 3 im allgemeinen nicht erforderlich. Sie sind
 in Übereinstimmung mit Leitlinien nur dann erforderlich, wenn die leichte Rückgewinnung der Chemikalie der Liste 3 aus der Mischung und das Gesamtgewicht der
 Chemikalie als Risiko für Ziel und Zweck dieses Übereinkommens gelten. Die
-Leitlinien werden von der Konferenz nach Artikel VIII Absatz 21 Buchstabe i
-geprüft und genehmigt.
+Leitlinien werden von der Konferenz nach Artikel VIII Absatz 21 Buchstabe i geprüft und genehmigt.
+
+110
+
+Chemiewaffenübereinkommen
+
+0.515.08
+
 (6) Die Meldungen eines Werkes nach Absatz 3 enthalten folgendes:
 a)
 
@@ -5665,21 +5565,12 @@ den genauen Standort des Werkes mit Anschrift;
 
 c)
 
-die Anzahl der Betriebe innerhalb des Werkes, die nach Teil VII dieses
-Anhangs gemeldet sind.
+die Anzahl der Betriebe innerhalb des Werkes, die nach Teil VII dieses Anhangs gemeldet sind.
 
-(7) Die Meldungen eines Werkes nach Absatz 3 enthalten ebenfalls für jeden
-Betrieb, der sich innerhalb des Werkes befindet und auf den die in jenem Absatz
-enthaltene genaue Beschreibung zutrifft, folgende Informationen:
+(7) Die Meldungen eines Werkes nach Absatz 3 enthalten ebenfalls für jeden Betrieb, der sich innerhalb des Werkes befindet und auf den die in jenem Absatz enthaltene genaue Beschreibung zutrifft, folgende Informationen:
 a)
 
-110
-
 den Namen des Betriebs sowie den Namen des Eigentümers, der Gesellschaft oder des Unternehmens, die ihn betreiben;
-
-Chemiewaffenübereinkommen
-
-0.515.08
 
 b)
 
@@ -5724,6 +5615,12 @@ b)
 
 den genauen Standort des Werkes mit Anschrift;
 
+111
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
 c)
 
 für jeden Betrieb, der sich innerhalb des Werkes befindet und auf den die in
@@ -5741,12 +5638,6 @@ ii) die Zeiten, zu denen die Chemikalie produziert wurde, und die produzierte Me
 iii) den Ort, an den die Chemikalie geliefert wurde, und falls bekannt, das
 dort produzierte Endprodukt.
 
-111
-
-0.515.08
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
-
 Unterrichtung der Vertragsstaaten
 (11) Das Technische Sekretariat übermittelt den Vertragsstaaten auf Ersuchen ein
 Verzeichnis der aufgrund dieses Abschnitts gemeldeten Werke sowie die nach
@@ -5759,11 +5650,9 @@ vor Ort in den gemeldeten Werken durchgeführt, die während des vorangegangenen
 Kalenderjahrs insgesamt mehr als 200 Tonnen einer Chemikalie der Liste 3 über
 dem in der Meldung angegebenen Schwellenwert von 30 Tonnen produziert haben
 oder voraussichtlich im nächsten Kalenderjahr insgesamt produzieren werden.
-(13) Das Programm und der Haushalt der Organisation, die nach Artikel VIII
-Absatz 21 Buchstabe a von der Konferenz verabschiedet werden müssen, enthalten
-als selbständigen Punkt ein Programm und einen Haushalt für die Verifikation
-aufgrund dieses Abschnitts unter Berücksichtigung des Teiles VII Absatz 13 dieses
-Anhangs.
+(13) Das Programm und der Haushalt der Organisation, die nach Artikel VIII Absatz 21 Buchstabe a von der Konferenz verabschiedet werden müssen, enthalten als
+selbständigen Punkt ein Programm und einen Haushalt für die Verifikation aufgrund
+dieses Abschnitts unter Berücksichtigung des Teiles VII Absatz 13 dieses Anhangs.
 (14) Im Rahmen dieses Abschnitts wendet das Technische Sekretariat bei der Auswahl der Werke zur Inspektion das Zufallsprinzip mit Hilfe geeigneter Methoden an,
 insbesondere eigens hierfür entwickelte EDV-Programme, wobei es folgende Faktoren berücksichtigt:
 a)
@@ -5778,17 +5667,6 @@ Merkmale des Werkes und die Art der dort durchgeführten Tätigkeiten.
 
 (15) In einem Werk dürfen nach Massgabe dieses Abschnitts nicht mehr als zwei
 Inspektionen im Jahr vorgenommen werden. Die Anzahl der nach Artikel IX durchgeführten Inspektionen wird dadurch jedoch nicht eingeschränkt.
-(16) Bei der Auswahl der Werke zur Inspektion aufgrund dieses Abschnitts achtet
-das Technische Sekretariat darauf, dass die kombinierte Anzahl von Inspektionen,
-die ein Vertragsstaat im Kalenderjahr aufgrund dieses Teiles und des Teiles IX
-dieses Anhangs aufzunehmen hat, folgendermassen begrenzt ist: Die kombinierte
-Anzahl der Inspektionen darf drei zuzüglich 5 Prozent der Gesamtzahl der von
-einem Vertragsstaat aufgrund dieses Teiles und des Teiles IX dieses Anhangs
-gemeldeten Werke oder 20 Inspektionen, je nachdem, welche dieser Zahlen niedriger ist, nicht überschreiten.
-Inspektionsziele
-(17) Allgemeines Ziel der Inspektionen der aufgrund des Abschnitts A gemeldeten
-Werke ist es, nachzuprüfen, dass die Tätigkeiten mit den in den Meldungen anzugebenden Informationen übereinstimmen. Besonderes Ziel der Inspektionen ist die
-Verifikation, dass Chemikalien der Liste 1 nicht vorhanden sind und dass ins-
 
 112
 
@@ -5796,12 +5674,21 @@ Chemiewaffenübereinkommen
 
 0.515.08
 
-besondere solche Chemikalien nicht produziert werden, sofern die Produktion nicht
+(16) Bei der Auswahl der Werke zur Inspektion aufgrund dieses Abschnitts achtet
+das Technische Sekretariat darauf, dass die kombinierte Anzahl von Inspektionen,
+die ein Vertragsstaat im Kalenderjahr aufgrund dieses Teiles und des Teiles IX
+dieses Anhangs aufzunehmen hat, folgendermassen begrenzt ist: Die kombinierte
+Anzahl der Inspektionen darf drei zuzüglich 5 Prozent der Gesamtzahl der von
+einem Vertragsstaat aufgrund dieses Teiles und des Teiles IX dieses Anhangs gemeldeten Werke oder 20 Inspektionen, je nachdem, welche dieser Zahlen niedriger
+ist, nicht überschreiten.
+Inspektionsziele
+(17) Allgemeines Ziel der Inspektionen der aufgrund des Abschnitts A gemeldeten
+Werke ist es, nachzuprüfen, dass die Tätigkeiten mit den in den Meldungen anzugebenden Informationen übereinstimmen. Besonderes Ziel der Inspektionen ist die
+Verifikation, dass Chemikalien der Liste 1 nicht vorhanden sind und dass insbesondere solche Chemikalien nicht produziert werden, sofern die Produktion nicht
 im Einklang mit Teil VI dieses Anhangs erfolgt.
 Inspektionsverfahren
 (18) Neben den vereinbarten Leitlinien, anderen einschlägigen Bestimmungen
-dieses Anhangs und des Vertraulichkeitsanhangs finden die Absätze 19 bis 25
-Anwendung.
+dieses Anhangs und des Vertraulichkeitsanhangs finden die Absätze 19 bis 25 Anwendung.
 (19) Eine Vereinbarung über die Einrichtung wird nicht geschlossen, sofern nicht
 der inspizierte Vertragsstaat darum ersucht.
 (20) Die Inspektion konzentriert sich in erster Linie auf die gemeldeten Betriebe im
@@ -5828,6 +5715,12 @@ b)
 Bereiche, in denen die Einsatzstoffe vorbehandelt werden, bevor sie in die
 Reaktoren eingegeben werden;
 
+113
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
 c)
 
 gegebenenfalls Leitungen von den unter Buchstabe a oder b bezeichneten
@@ -5845,8 +5738,7 @@ Chemikalien der Liste 3;
 
 f)
 
-Steuergeräte, die mit einem der unter den Buchstaben a bis e genannten
-Gegenstände verbunden sind;
+Steuergeräte, die mit einem der unter den Buchstaben a bis e genannten Gegenstände verbunden sind;
 
 g)
 
@@ -5855,12 +5747,6 @@ Ausrüstung und Bereiche für die Abfall- und Abwasserbehandlung;
 h)
 
 Ausrüstung und Bereiche für die Beseitigung von nicht spezifikationsgerechten Chemikalien.
-
-113
-
-0.515.08
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 (24) Die Inspektion darf nicht länger dauern als 24 Stunden; zwischen dem Inspektionsteam und dem inspizierten Staat kann jedoch eine Verlängerung vereinbart
 werden.
@@ -5899,6 +5785,12 @@ Notwendigkeit, gegebenenfalls andere Massnahmen hinsichtlich der Weitergabe von
 Chemikalien der Liste 3 an Staaten, die nicht Vertragsparteien des Übereinkommens
 sind, festzulegen.
 
+114
+
+Chemiewaffenübereinkommen
+
+0.515.08
+
 Teil IX
 Nach diesem Übereinkommen nicht verbotene Tätigkeiten
 in Übereinstimmung mit Artikel VI
@@ -5908,21 +5800,14 @@ Verzeichnis sonstiger Einrichtungen zur Produktion von Chemikalien
 (1) Die von jedem Vertragsstaat nach Artikel VI Absatz 7 abzugebende Erstmeldung enthält ein Verzeichnis aller Werke,
 a)
 
-114
-
 die im Lauf des vorangegangenen Kalenderjahrs durch Synthese mehr als
 200 Tonnen von nicht in den Listen genannten bestimmten organischen
 Chemikalien produziert haben, oder
 
-Chemiewaffenübereinkommen
-
 b)
 
-0.515.08
-
-die aus einem oder mehreren Betrieben bestehen, welche im Lauf des vorangegangenen Kalenderjahrs durch Synthese mehr als 30 Tonnen einer
-bestimmten organischen Chemikalie produziert haben, die nicht in den Listen genannt ist und die Elemente Phosphor, Schwefel oder Fluor enthält (im
-folgenden als «PSF-Betriebe» und «PSF-Chemikalie» bezeichnet).
+die aus einem oder mehreren Betrieben bestehen, welche im Lauf des vorangegangenen Kalenderjahrs durch Synthese mehr als 30 Tonnen einer bestimmten organischen Chemikalie produziert haben, die nicht in den Listen
+genannt ist und die Elemente Phosphor, Schwefel oder Fluor enthält (im folgenden als «PSF-Betriebe» und «PSF-Chemikalie» bezeichnet).
 
 (2) Das nach Absatz 1 vorzulegende Verzeichnis der sonstigen Einrichtungen zur
 Produktion von Chemikalien enthält keine Werke, die ausschliesslich Explosivstoffe
@@ -5948,14 +5833,19 @@ die hauptsächlichen Tätigkeiten des Werkes;
 
 d)
 
-die ungefähre Anzahl der Betriebe in dem Werk, welche die in Absatz 1
-bezeichneten Chemikalien produzieren.
+die ungefähre Anzahl der Betriebe in dem Werk, welche die in Absatz 1 bezeichneten Chemikalien produzieren.
 
 (5) Hinsichtlich der nach Absatz 1 Buchstabe a aufgeführten Werke enthält das
 Verzeichnis auch Informationen über die ungefähre Gesamtmenge der im vorangegangenen Kalenderjahr produzierten bestimmten organischen Chemikalien, die
 nicht in den Listen genannt sind; diese Menge wird in den folgenden Grössenordnungen angegeben: unter 1000 Tonnen, 1000 bis 10 000 Tonnen und über 10 000
 Tonnen.
 (6) Hinsichtlich der nach Absatz 1 Buchstabe b aufgeführten Werke gibt das Verzeichnis auch die Anzahl der PSF-Betriebe innerhalb des Werkes an und enthält
+115
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
 Informationen über die ungefähre Gesamtmenge der im vorangegangenen Kalenderjahr in jedem PSF-Betrieb produzierten PSF-Chemikalien; diese Menge wird in
 den folgenden Grössenordnungen angegeben: unter 200 Tonnen, 200 bis 1000
 Tonnen, 1000 bis 10 000 Tonnen und über 10 000 Tonnen.
@@ -5965,13 +5855,6 @@ bei der Zusammenstellung seines Verzeichnisses der Einrichtungen zur Produktion
 von Chemikalien nach Absatz 1 um Hilfe zu bitten, so kann er das Technische
 Sekretariat um Hilfeleistung ersuchen. Fragen über die Vollständigkeit des Verzeichnisses werden dann durch Konsultationen zwischen dem Vertragsstaat und dem
 Technischen Sekretariat geklärt.
-
-115
-
-0.515.08
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
-
 Unterrichtung der Vertragsstaaten
 (8) Das Technische Sekretariat übermittelt den Vertragsstaaten auf Ersuchen die
 nach Absatz 1 vorzulegenden Verzeichnisse der sonstigen Einrichtungen zur Produktion von Chemikalien, einschliesslich der Informationen nach Absatz 4.
@@ -5989,9 +5872,9 @@ in den nach Absatz 1 Buchstabe b angegebenen Werken, die aus einem oder
 mehreren PSF-Betrieben bestehen, welche im Lauf des vorangegangenen
 Kalenderjahrs mehr als 200 Tonnen einer PSF-Chemikalie produzierten.
 
-(10) Das Programm und der Haushalt der Organisation, die nach Artikel VIII
-Absatz 21 Buchstabe a von der Organisation verabschiedet werden müssen, enthalten als selbständigen Punkt ein Programm und einen Haushalt für die Verifikation
-auf Grund dieses Abschnitts, die wirksam werden, sobald der Abschnitt Anwendung
+(10) Das Programm und der Haushalt der Organisation, die nach Artikel VIII Absatz 21 Buchstabe a von der Organisation verabschiedet werden müssen, enthalten
+als selbständigen Punkt ein Programm und einen Haushalt für die Verifikation auf
+Grund dieses Abschnitts, die wirksam werden, sobald der Abschnitt Anwendung
 gefunden hat.
 (11) Bei der Auswahl der Werke zur Inspektion aufgrund dieses Abschnitts wendet
 das Technische Sekretariat das Zufallsprinzip mit Hilfe geeigneter Methoden an,
@@ -6009,6 +5892,12 @@ c)
 
 Vorschläge seitens der Vertragsstaaten über eine nach Absatz 25 zu vereinbarende Grundlage.
 
+116
+
+Chemiewaffenübereinkommen
+
+0.515.08
+
 (12) In einem Werk dürfen nach Massgabe dieses Abschnitts nicht mehr als zwei
 Inspektionen im Jahr vorgenommen werden. Die Anzahl der nach Artikel IX durchgeführten Inspektionen wird dadurch jedoch nicht eingeschränkt.
 (13) Bei der Auswahl von Werken zur Inspektion aufgrund dieses Abschnitts beachtet das Technische Sekretariat folgende Einschränkung der kombinierten Anzahl von
@@ -6019,26 +5908,19 @@ aufgrund dieses Teiles und des Teiles VIII dieses Anhangs gemeldeten Werke oder
 Inspektionsziele
 (14) Allgemeines Ziel der Inspektionen der aufgrund des Abschnitts A angegebenen
 Werke ist es, nachzuprüfen, dass die Tätigkeiten mit den in den Meldungen anzugebenden Informationen übereinstimmen. Besonderes Ziel der Inspektionen ist die
-116
-
-Chemiewaffenübereinkommen
-
-0.515.08
-
 Verifikation, dass Chemikalien der Liste 1 nicht vorhanden sind und dass insbesondere solche Chemikalien nicht produziert werden, sofern die Produktion nicht im
 Einklang mit Teil VI dieses Anhangs erfolgt.
 Inspektionsverfahren
 (15) Neben den vereinbarten Leitlinien, anderen einschlägigen Bestimmungen
-dieses Anhangs und des Vertraulichkeitsanhangs finden die Absätze 16 bis 20
-Anwendung.
+dieses Anhangs und des Vertraulichkeitsanhangs finden die Absätze 16 bis 20 Anwendung.
 (16) Eine Vereinbarung über die Einrichtung wird nicht geschlossen, sofern nicht
 der inspizierte Vertragsstaat darum ersucht.
 (17) Die Inspektion eines zur Inspektion ausgewählten Werkes konzentriert sich in
 erster Linie auf die Betriebe, welche die in Absatz 1 bezeichneten Chemikalien
 produzieren, insbesondere auf die in Absatz 1 Buchstabe b bezeichneten PSFBetriebe. Der inspizierte Vertragsstaat hat das Recht, den Zugang zu diesen Betrieben entsprechend den Regeln über den kontrollierten Zugang nach Teil X Abschnitt
-C dieses Anhangs zu kontrollieren. Verlangt das Inspektionsteam nach Teil II
-Absatz 51 dieses Anhangs Zugang zu anderen Teilen des Werkes, um Zweifelsfragen zu klären, so wird der Umfang des Zugangs zwischen dem Inspektionsteam und
-dem inspizierten Vertragsstaat vereinbart.
+C dieses Anhangs zu kontrollieren. Verlangt das Inspektionsteam nach Teil II Absatz 51 dieses Anhangs Zugang zu anderen Teilen des Werkes, um Zweifelsfragen
+zu klären, so wird der Umfang des Zugangs zwischen dem Inspektionsteam und dem
+inspizierten Vertragsstaat vereinbart.
 (18) Dem Inspektionsteam kann Zugang zu den Akten gewährt werden, wenn das
 Inspektionsteam und der inspizierte Vertragsstaat übereinkommen, dass der Zugang
 dazu beiträgt, die Ziele der Inspektion zu erreichen.
@@ -6048,6 +5930,12 @@ nicht vorhanden sind. Bei nicht geklärten Zweifelsfragen können die Proben mit
 Einwilligung des inspizierten Vertragsstaats in einem festgelegten Laboratorium
 ausserhalb des Betriebsgeländes analysiert werden.
 (20) Die Inspektion darf nicht länger dauern als 24 Stunden; zwischen dem Inspektionsteam und dem inspizierten Vertragsstaat kann jedoch eine Verlängerung vereinbart werden.
+117
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
 Notifikation der Inspektion
 (21) Das Technische Sekretariat notifiziert einem Vertragsstaat die Inspektion
 spätestens 120 Stunden vor dem Eintreffen des Inspektionsteams in dem zu inspizierenden Werk.
@@ -6057,13 +5945,6 @@ Durchführung
 dritten Jahr nach Inkrafttreten des Übereinkommens nicht etwas anderes beschliesst.
 (23) Der Generaldirektor arbeitet für die ordentliche Tagung der Konferenz im
 dritten Jahr nach Inkrafttreten dieses Übereinkommens einen Bericht aus, in dem er
-
-117
-
-0.515.08
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
-
 die vom Technischen Sekretariat bei der Durchführung der Teile VII und VIII dieses
 Anhangs sowie des Abschnitts A dieses Teiles gewonnenen Erfahrungen darlegt.
 (24) Auf ihrer ordentlichen Tagung im dritten Jahr nach Inkrafttreten dieses Übereinkommens kann die Konferenz auch, gestützt auf einen Bericht des Generaldirektors, über die Verteilung der für die Verifikation nach Abschnitt B zur Verfügung stehenden Mittel zwischen «PSF-Betrieben» und sonstigen Einrichtungen
@@ -6085,6 +5966,12 @@ A. Bestellung und Auswahl der Inspektoren und Inspektionsassistenten
 (1) Verdachtsinspektionen nach Artikel IX werden nur von eigens für diese Aufgabe bestellten Inspektoren und Inspektionsassistenten durchgeführt. Für die Bestellung dieser Inspektoren und Inspektionsassistenten legt der Generaldirektor eine
 Liste der vorgeschlagenen Inspektoren und Inspektionsassistenten an, die er unter
 denjenigen auswählt, die Routineinspektionstätigkeiten ausüben. Diese Liste enthält
+118
+
+Chemiewaffenübereinkommen
+
+0.515.08
+
 eine ausreichend grosse Anzahl von Inspektoren und Inspektionsassistenten, die über
 die notwendige Eignung, Erfahrung, Fähigkeit und Ausbildung verfügen, so dass
 eine flexible Auswahl der Inspektoren unter Berücksichtigung ihrer Verfügbarkeit
@@ -6095,12 +5982,6 @@ Mitglieder auch unter Berücksichtigung der Umstände eines bestimmten Ersuchens
 aus. Die Grösse des Inspektionsteams bleibt auf das für die ordnungsgemässe Erfüllung des Inspektionsauftrags notwendige Mindestmass beschränkt. Kein Mitglied
 des Inspektionsteams darf Angehöriger des ersuchenden Vertragsstaats oder des
 inspizierten Vertragsstaats sein.
-118
-
-Chemiewaffenübereinkommen
-
-0.515.08
-
 B. Tätigkeiten vor der Inspektion
 (3) Bevor der Vertragsstaat ein Ersuchen um Verdachtsinspektion einreicht, kann er
 versuchen, vom Generaldirektor die Bestätigung zu erhalten, dass das Technische
@@ -6127,8 +6008,7 @@ die Grösse und Art der Inspektionsstätte;
 d)
 
 die Bedenken wegen einer möglichen Nichteinhaltung dieses Übereinkommens unter Angabe der betreffenden Bestimmungen des Übereinkommens,
-hinsichtlich deren die Bedenken entstanden sind, und der Art und der
-Umstände der möglichen Nichteinhaltung sowie aller einschlägigen Informationen, die zu den Bedenken Anlass gegeben haben;
+hinsichtlich deren die Bedenken entstanden sind, und der Art und der Umstände der möglichen Nichteinhaltung sowie aller einschlägigen Informationen, die zu den Bedenken Anlass gegeben haben;
 
 e)
 
@@ -6137,7 +6017,13 @@ den Namen des Beobachters des ersuchenden Vertragsstaats.
 Der ersuchende Vertragsstaat kann weitere von ihm als notwendig erachtete Informationen beibringen.
 (5) Der Generaldirektor bestätigt dem ersuchenden Vertragsstaat innerhalb einer
 Stunde den Eingang seines Ersuchens.
-(6) Der ersuchende Vertragsstaat teilt dem Generaldirektor den Standort der Inspektionsstätte so rechtzeitig mit, dass der Generaldirektor diese Mitteilung an den inspizierten Vertragsstaat spätestens zwölf Stunden vor dem geplanten Eintreffen des
+(6) Der ersuchende Vertragsstaat teilt dem Generaldirektor den Standort der Inspektionsstätte so rechtzeitig mit, dass der Generaldirektor diese Mitteilung an den inspi119
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+zierten Vertragsstaat spätestens zwölf Stunden vor dem geplanten Eintreffen des
 Inspektionsteams am Punkt der Einreise weitergeben kann.
 (7) Die Inspektionsstätte ist vom ersuchenden Vertragsstaat so genau wie möglich
 durch Vorlage eines Lageplans unter Angabe eines Bezugspunkts mit den geographischen Koordinaten nach Möglichkeit bis auf die nächste Sekunde genau zu
@@ -6148,14 +6034,7 @@ möglich erkennen lässt.
 (8) Die beantragte Aussengrenze
 a)
 
-verläuft in einer Entfernung von mindestens 10 Metern ausserhalb jedes
-Gebäudes und sonstigen Bauwerks;
-
-119
-
-0.515.08
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+verläuft in einer Entfernung von mindestens 10 Metern ausserhalb jedes Gebäudes und sonstigen Bauwerks;
 
 b)
 
@@ -6163,8 +6042,7 @@ schneidet keine bestehenden Sicherheitsumzäunungen;
 
 c)
 
-verläuft in einer Entfernung von mindestens 10 Metern ausserhalb jeder
-bestehenden Sicherheitsumzäunung, die der ersuchende Vertragsstaat in die
+verläuft in einer Entfernung von mindestens 10 Metern ausserhalb jeder bestehenden Sicherheitsumzäunung, die der ersuchende Vertragsstaat in die
 beantragte Aussengrenze einzubeziehen beabsichtigt.
 
 (9) Entspricht die beantragte Aussengrenze nicht den Angaben in Absatz 8, so wird
@@ -6182,7 +6060,15 @@ dem Ersuchen angegebenen Punkt der Einreise ein.
 (14) Ist der inspizierte Vertragsstaat mit der beantragten Aussengrenze einverstanden, so wird diese so früh wie möglich, spätestens jedoch 24 Stunden nach
 Eintreffen des Inspektionsteams am Punkt der Einreise, zur endgültigen Aussengrenze bestimmt. Der inspizierte Vertragsstaat bringt das Inspektionsteam zur endgültigen Aussengrenze der Inspektionsstätte. Falls der inspizierte Vertragsstaat es für
 notwendig hält, kann diese Beförderung bis zu 12 Stunden vor Ablauf der in diesem
-Absatz für die Bestimmung der endgültigen Aussengrenze festgelegten Frist beginnen. In jedem Fall ist die Beförderung spätestens 36 Stunden nach dem Eintreffen
+Absatz für die Bestimmung der endgültigen Aussengrenze festgelegten Frist begin-
+
+120
+
+Chemiewaffenübereinkommen
+
+0.515.08
+
+nen. In jedem Fall ist die Beförderung spätestens 36 Stunden nach dem Eintreffen
 des Inspektionsteams am Punkt der Einreise beendet.
 (15) Auf alle gemeldeten Einrichtungen finden die Verfahren unter den Buchstaben
 a und b Anwendung. (Für die Zwecke dieses Teiles bedeutet «gemeldete Einrichtung» alle aufgrund der Artikel III, IV und V gemeldeten Einrichtungen. Hinsichtlich des Artikels VI bedeutet «gemeldete Einrichtung» nur die Einrichtungen,
@@ -6191,18 +6077,11 @@ die aufgrund des Teiles VI dieses Anhangs gemeldet worden sind, sowie die gemeld
 Anhangs angegeben sind.)
 a)
 
-120
-
 Ist die beantragte Aussengrenze in der gemeldeten Aussengrenze enthalten
 oder entspricht sie ihr, so wird die gemeldete Aussengrenze als endgültige
-Aussengrenze betrachtet. Die endgültige Aussengrenze kann jedoch mit
+Aussengrenze betrachtet. Die endgültige Aussengrenze kann jedoch mit Zustimmung des inspizierten Vertragsstaats verkleinert werden, damit sie der
+vom ersuchenden Vertragsstaat beantragten Aussengrenze entspricht.
 
-Chemiewaffenübereinkommen
-
-0.515.08
-
-Zustimmung des inspizierten Vertragsstaats verkleinert werden, damit sie
-der vom ersuchenden Vertragsstaat beantragten Aussengrenze entspricht.
 b)
 
 Der inspizierte Vertragsstaat bringt das Inspektionsteam so schnell wie praktisch möglich zur endgültigen Aussengrenze und sorgt in jedem Fall dafür,
@@ -6238,6 +6117,12 @@ Aussengrenze aus sichtbar.
 (18) Ist das Inspektionsteam mit der alternativen Aussengrenze einverstanden, so
 wird sie zur endgültigen Aussengrenze, und das Inspektionsteam wird vom Punkt
 der Einreise zu dieser Aussengrenze gebracht. Falls der inspizierte Vertragsstaat es
+121
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
 für notwendig hält, kann diese Beförderung bis zu zwölf Stunden vor Ablauf der in
 Absatz 16 für den Vorschlag einer alternativen Aussengrenze festgelegten Frist
 beginnen. In jedem Fall ist die Beförderung spätestens 36 Stunden nach dem Eintreffen des Inspektionsteams am Punkt der Einreise beendet.
@@ -6250,12 +6135,6 @@ Beförderung bis zu zwölf Stunden vor Ablauf der in Absatz 16 für den Vorschla
 einer alternativen Aussengrenze festgelegten Frist beginnen. In jedem Fall ist die
 Beförderung spätestens 36 Stunden nach dem Eintreffen des Inspektionsteams am
 Punkt der Einreise beendet.
-121
-
-0.515.08
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
-
 (20) Sobald das Inspektionsteam am Standort eingetroffen ist, ermöglicht ihm der
 inspizierte Vertragsstaat umgehend Zugang zu der alternativen Aussengrenze, um
 die Verhandlungen und die Vereinbarung über die endgültige Aussengrenze und den
@@ -6265,8 +6144,7 @@ Standort eine Vereinbarung nicht erzielt, so wird die alternative Aussengrenze z
 endgültigen Aussengrenze erklärt.
 Verifikation des Standorts
 (22) Für die Feststellung, dass die Inspektionsstätte, zu der das Inspektionsteam
-gebracht worden ist, mit der von dem ersuchenden Vertragsstaat bezeichneten
-Inspektionsstätte übereinstimmt, hat das Inspektionsteam das Recht, zugelassene
+gebracht worden ist, mit der von dem ersuchenden Vertragsstaat bezeichneten Inspektionsstätte übereinstimmt, hat das Inspektionsteam das Recht, zugelassene
 Ausrüstung zur Standortbestimmung einzusetzen und diese Ausrüstung nach seinen
 Anweisungen aufstellen zu lassen. Das Inspektionsteam kann seinen Standort anhand örtlicher Geländemarken überprüfen, die es auf Karten erkannt hat. Der inspizierte Vertragsstaat hilft dem Inspektionsteam bei dieser Aufgabe.
 Sicherung des Betriebsgeländes, Überwachung der Ausgänge
@@ -6281,6 +6159,12 @@ Daten aus Ausrüstungen zum Nachweis von Chemikalien sammelt, die von dem
 Inspektionsteam zur Überwachung der Ausfahrbewegungen zur Verfügung gestellt
 werden. Der inspizierte Vertragsstaat kann seinen Verpflichtungen andererseits auch
 dadurch nachkommen, dass er einem oder mehreren Mitgliedern des Inspektionsteams gestattet, völlig selbständig eigene Logbücher zu führen, Fotografien und
+122
+
+Chemiewaffenübereinkommen
+
+0.515.08
+
 Videoaufzeichnungen von den Ausfahrbewegungen zu machen oder Ausrüstungen
 zum Nachweis von Chemikalien zu benutzen und sonstige zwischen dem inspizierten Vertragsstaat und dem Inspektionsteam vereinbarte Tätigkeiten durchzuführen.
 (25) Die Sicherung des Betriebsgeländes, das heisst die Verfahren zur Überwachung der Ausfahrbewegungen durch das Inspektionsteam, beginnt nach dem
@@ -6291,12 +6175,6 @@ Logbüchern, das Anfertigen von Fotografien und Videoaufzeichnungen der das
 Betriebsgelände an den Ausfahrstellen verlassenden Fahrzeuge. Das Inspektionsteam hat das Recht, sich unter Begleitung zu jedem anderen Teil der Aussengrenze
 zu begeben, um sich zu vergewissern, dass dort keine weiteren Ausfahrbewegungen
 stattfinden.
-122
-
-Chemiewaffenübereinkommen
-
-0.515.08
-
 (27) Weitere zwischen dem Inspektionsteam und dem inspizierten Vertragsstaat
 vereinbarte Verfahren zur Überwachung der Ausfahrbewegungen können unter
 anderem folgendes umfassen:
@@ -6329,6 +6207,12 @@ Besprechung vor der Inspektion und Inspektionsplan
 Vertragsstaat dem Inspektionsteam, bevor es das Betriebsgelände betritt, eine Einweisung über Sicherheit und Logistik.
 (33) Die Besprechung vor der Inspektion findet in Übereinstimmung mit Teil II
 Absatz 37 dieses Anhangs statt. Im Verlauf der Besprechung kann der inspizierte
+123
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
 Vertragsstaat das Inspektionsteam auf die Ausrüstung, die Unterlagen oder die
 Bereiche aufmerksam machen, die er als sicherheitsempfindlich und mit dem Zweck
 der Verdachtsinspektion nicht im Zusammenhang stehend betrachtet. Ausserdem
@@ -6339,21 +6223,13 @@ von Personal und Akten der Einrichtung unterrichtet.
 (34) Nach dieser Besprechung stellt das Inspektionsteam anhand der ihm zur Verfügung stehenden und für es geeigneten Informationen einen ersten Inspektionsplan
 auf, in dem die von ihm durchzuführenden Tätigkeiten im einzelnen festgelegt
 werden, einschliesslich der speziellen Bereiche des Betriebsgeländes, zu denen
-Zugang gewünscht wird. In dem Inspektionsplan wird auch festgelegt, ob das
-Inspektionsteam in Untergruppen geteilt wird. Der Inspektionsplan wird den Vertre123
-
-0.515.08
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
-
-tern des inspizierten Vertragsstaats und der Inspektionsstätte zur Verfügung gestellt.
+Zugang gewünscht wird. In dem Inspektionsplan wird auch festgelegt, ob das Inspektionsteam in Untergruppen geteilt wird. Der Inspektionsplan wird den Vertretern des inspizierten Vertragsstaats und der Inspektionsstätte zur Verfügung gestellt.
 Seine Durchführung entspricht den Bestimmungen des Abschnitts C, darunter auch
 denjenigen, die sich auf den Zugang und die Tätigkeiten beziehen.
 Tätigkeiten an der Aussengrenze
 (35) Unmittelbar nach seinem Eintreffen an der endgültigen oder der alternativen
 Aussengrenze, je nachdem, wo es zuerst eintrifft, hat das Inspektionsteam das Recht,
-die Tätigkeiten an der Aussengrenze in Übereinstimmung mit den in diesem
-Abschnitt festgelegten Verfahren aufzunehmen und sie bis zum Abschluss der Verdachtsinspektion fortzusetzen.
+die Tätigkeiten an der Aussengrenze in Übereinstimmung mit den in diesem Abschnitt festgelegten Verfahren aufzunehmen und sie bis zum Abschluss der Verdachtsinspektion fortzusetzen.
 (36) Bei der Durchführung der Tätigkeiten an der Aussengrenze hat das Inspektionsteam das Recht,
 a)
 
@@ -6377,6 +6253,13 @@ Zugang zu allen Gebäuden und Bauwerken innerhalb des Streifens um die Aussengre
 Bei gemeldeten Einrichtungen kann der Streifen nach Ermessen des inspizierten
 Vertragsstaats innen, aussen oder zu beiden Seiten der gemeldeten Aussengrenze
 verlaufen.
+
+124
+
+Chemiewaffenübereinkommen
+
+0.515.08
+
 C. Durchführung der Inspektionen
 Allgemeine Regeln
 (38) Der inspizierte Vertragsstaat gewährt Zugang innerhalb der beantragten Aussengrenze sowie der endgültigen Aussengrenze, falls diese von jener abweicht, Art
@@ -6390,13 +6273,6 @@ dem Eintreffen des Inspektionsteams am Punkt der Einreise, damit die im Inspekti
 Übereinkommens geklärt werden können.
 (40) Auf Ersuchen des Inspektionsteams kann der inspizierte Vertragsstaat Zugang
 zur Inspektionsstätte auf dem Luftweg gewähren.
-
-124
-
-Chemiewaffenübereinkommen
-
-0.515.08
-
 (41) Um den Anforderungen über die Gewährung des Zugangs nach Absatz 38
 gerecht zu werden, ist der inspizierte Vertragsstaat verpflichtet, in möglichst grossem Umfang Zugang zu gewähren, wobei er verfassungsrechtlichen Verpflichtungen, die er in Bezug auf Eigentumsrechte oder Durchsuchungen und Beschlagnahmen hat, Rechnung trägt. Der inspizierte Vertragsstaat hat das Recht, im Rahmen
 des kontrollierten Zugangs die zum Schutz der nationalen Sicherheit erforderlichen
@@ -6413,7 +6289,13 @@ Aussengrenze die Verhandlungen geführt worden sein und erfolgt der kontrolliert
 Zugang.
 (44) Bei der Durchführung der Verdachtsinspektion im Einklang mit dem Inspektionsersuchen wendet das Inspektionsteam nur die für die Beschaffung ausreichender sachdienlicher Tatsachen notwendigen Methoden an, um die Bedenken
 wegen der möglichen Nichteinhaltung dieses Übereinkommens zu klären; es enthält
-sich jeder Tätigkeit, die hierfür nicht zweckdienlich ist. Es sammelt und dokumentiert die Sachverhalte, die mit der möglichen Nichteinhaltung des Übereinkommens durch den inspizierten Vertragsstaat im Zusammenhang stehen; es sucht
+sich jeder Tätigkeit, die hierfür nicht zweckdienlich ist. Es sammelt und dokumentiert die Sachverhalte, die mit der möglichen Nichteinhaltung des Überein125
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+kommens durch den inspizierten Vertragsstaat im Zusammenhang stehen; es sucht
 und dokumentiert jedoch keine Informationen, die eindeutig keinen Bezug hierzu
 haben, sofern der inspizierte Vertragsstaat es nicht ausdrücklich dazu auffordert.
 Gesammeltes Material, bei dem sich nachträglich herausstellt, dass es nicht zweckdienlich ist, wird nicht zurückbehalten.
@@ -6423,12 +6305,6 @@ mit den unaufdringlichsten Verfahren, die es für annehmbar hält, und wendet we
 Kontrollierter Zugang
 (46) Das Inspektionsteam berücksichtigt vorgeschlagene Änderungen des Inspektionsplans und Vorschläge seitens des inspizierten Vertragsstaats in jeder Phase der
 Inspektion, auch während der Besprechung vor der Inspektion, damit sicherheitsempfindliche Ausrüstungen, Informationen oder Bereiche, die mit chemischen Waffen nicht im Zusammenhang stehen, geschützt werden.
-125
-
-0.515.08
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
-
 (47) Der inspizierte Vertragsstaat bestimmt die Punkte der Einreise/Ausreise an der
 Aussengrenze, die für den Zugang benutzt werden sollen. Das Inspektionsteam und
 der inspizierte Vertragsstaat handeln folgendes aus: das Ausmass des Zugangs zu
@@ -6464,11 +6340,18 @@ sind;
 
 f)
 
-Anwendung von Verfahren des nach dem Zufallsprinzip ausgewählten
-Zugangs, wobei die Inspektoren ersucht werden, einen bestimmten Prozentsatz oder eine bestimmte Anzahl von Gebäuden ihrer Wahl für die Inspektion auszuwählen; der gleiche Grundsatz kann auf die Innenräume und den
-Inhalt sicherheitsempfindlicher Gebäude angewendet werden;
+Anwendung von Verfahren des nach dem Zufallsprinzip ausgewählten Zugangs, wobei die Inspektoren ersucht werden, einen bestimmten Prozentsatz
+oder eine bestimmte Anzahl von Gebäuden ihrer Wahl für die Inspektion
+auszuwählen; der gleiche Grundsatz kann auf die Innenräume und den Inhalt
+sicherheitsempfindlicher Gebäude angewendet werden;
+
+126
+
+Chemiewaffenübereinkommen
 
 g)
+
+0.515.08
 
 in Ausnahmefällen wird nur einzelnen Inspektoren Zugang zu bestimmten
 Teilen der Inspektionsstätte gewährt.
@@ -6483,16 +6366,9 @@ Eingang aus oder durch andere Methoden.
 (51) Für die nach den Artikeln IV, V und VI gemeldeten Einrichtungen gilt folgendes:
 a)
 
-126
-
-In den Einrichtungen, für die Vereinbarungen über die Einrichtung geschlossen wurden, unterliegen der Zugang und die Tätigkeiten innerhalb der end-
-
-Chemiewaffenübereinkommen
-
-0.515.08
-
-gültigen Aussengrenze in den durch die Vereinbarung festgelegten Grenzen
+In den Einrichtungen, für die Vereinbarungen über die Einrichtung geschlossen wurden, unterliegen der Zugang und die Tätigkeiten innerhalb der endgültigen Aussengrenze in den durch die Vereinbarung festgelegten Grenzen
 keinen Beschränkungen;
+
 b)
 
 für die Einrichtungen, für die keine Vereinbarung über die Einrichtung
@@ -6502,8 +6378,7 @@ Tätigkeiten nach den aufgrund dieses Übereinkommens festgelegten allgemeinen L
 c)
 
 jeder über den in den Artikeln IV, V und VI für Inspektionen hinausgehende
-gewährte Zugang wird in Übereinstimmung mit den in diesem Abschnitt
-genannten Verfahren geregelt.
+gewährte Zugang wird in Übereinstimmung mit den in diesem Abschnitt genannten Verfahren geregelt.
 
 (52) Für die nach Artikel III Absatz 1 Buchstabe d gemeldeten Einrichtungen gilt
 folgendes: Hat der inspizierte Vertragsstaat unter Anwendung der Verfahren nach
@@ -6517,7 +6392,15 @@ Technischen Sekretariat Verbindung auf, um das Eintreffen des Beobachters an
 demselben Punkt der Einreise, an dem auch das Inspektionsteam eintrifft, innerhalb
 einer angemessenen Frist nach dem Eintreffen des Inspektionsteams abzustimmen.
 (54) Der Beobachter hat das Recht, während der gesamten Inspektionsdauer mit der
-in dem ersuchten Vertragsstaat oder im Gaststaat ansässigen Botschaft des ersuchenden Vertragsstaats oder, ist eine Botschaft nicht vorhanden, mit dem ersuchenden Vertragsstaat selbst in Verbindung zu stehen. Der inspizierte Vertragsstaat stellt
+in dem ersuchten Vertragsstaat oder im Gaststaat ansässigen Botschaft des ersuchenden Vertragsstaats oder, ist eine Botschaft nicht vorhanden, mit dem ersuchen-
+
+127
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+den Vertragsstaat selbst in Verbindung zu stehen. Der inspizierte Vertragsstaat stellt
 dem Beobachter Nachrichtenmittel zur Verfügung.
 (55) Der Beobachter hat das Recht, sich an der alternativen oder der endgültigen
 Aussengrenze der Inspektionsstätte, an der das Inspektionsteam zuerst eintrifft,
@@ -6527,17 +6410,9 @@ Beobachter über die Durchführung der Inspektion und die Feststellungen auf dem
 laufenden.
 (56) Während des gesamten Inlandsaufenthalts stellt der inspizierte Vertragsstaat
 dem Beobachter alles Notwendige zur Verfügung oder lässt es ihm zur Verfügung
-stellen, wie etwa Nachrichtenmittel, Dolmetscherdienste, Beförderungsmittel,
-Arbeitsräume, Unterkunft, Verpflegung und ärztliche Betreuung. Alle Kosten im
+stellen, wie etwa Nachrichtenmittel, Dolmetscherdienste, Beförderungsmittel, Arbeitsräume, Unterkunft, Verpflegung und ärztliche Betreuung. Alle Kosten im
 Zusammenhang mit dem Aufenthalt des Beobachters im Hoheitsgebiet des inspizierten Vertragsstaats oder des Gaststaats werden von dem ersuchenden Vertragsstaat
 getragen.
-
-127
-
-0.515.08
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
-
 Dauer der Inspektion
 (57) Die Inspektionsdauer darf 84 Stunden nicht überschreiten, sofern sie nicht im
 Einvernehmen mit dem inspizierten Vertragsstaat verlängert wird.
@@ -6548,8 +6423,7 @@ wie möglich das Hoheitsgebiet des inspizierten Vertragsstaats.
 Berichte
 (59) Der Inspektionsbericht fasst ganz allgemein die von dem Inspektionsteam
 vorgenommenen Tätigkeiten und seine festgestellten Tatsachen zusammen, insbesondere hinsichtlich der in dem Ersuchen um Verdachtsinspektion angegebenen
-Bedenken wegen der möglichen Nichteinhaltung dieses Übereinkommens; er
-beschränkt sich auf Informationen, die mit dem Übereinkommen in unmittelbarem
+Bedenken wegen der möglichen Nichteinhaltung dieses Übereinkommens; er beschränkt sich auf Informationen, die mit dem Übereinkommen in unmittelbarem
 Zusammenhang stehen. Er enthält auch eine Bewertung seitens des Inspektionsteams
 über Art und Umfang des Zugangs und der Zusammenarbeit, die den Inspektoren
 gewährt wurden, sowie darüber, inwieweit ihnen dies die Erfüllung des Inspektionsauftrags ermöglicht hat. Ausführliche Informationen über die in dem Ersuchen um
@@ -6558,16 +6432,6 @@ Technischen Sekretariat unter Beachtung geeigneter Sicherheitsvorkehrungen zum
 Schutz sicherheitsempfindlicher Informationen aufbewahrt.
 (60) Das Inspektionsteam legt dem Generaldirektor spätestens 72 Stunden nach
 seiner Rückkehr zu seinem Hauptarbeitsplatz einen vorläufigen Inspektionsbericht
-vor, nachdem es insbesondere dem Absatz 17 des Vertraulichkeitsanhangs Rechnung getragen hat. Der Generaldirektor leitet den vorläufigen Inspektionsbericht
-umgehend an den ersuchenden Vertragsstaat, den inspizierten Vertragsstaat und den
-Exekutivrat weiter.
-(61) Der Entwurf des Schlussberichts wird spätestens 20 Tage nach Abschluss der
-Verdachtsinspektion dem inspizierten Vertragsstaat zur Verfügung gestellt. Der
-inspizierte Vertragsstaat hat das Recht, alle mit chemischen Waffen nicht im
-Zusammenhang stehenden Informationen und Daten zu bestimmen, die nach seiner
-Auffassung wegen ihrer Vertraulichkeit nicht ausserhalb des Technischen Sekretariats verteilt werden sollen. Das Technische Sekretariat prüft Vorschläge des inspizierten Vertragsstaats zur Änderung des Entwurfs des Schlussberichts und übernimmt sie soweit möglich und soweit es dies für richtig hält. Der Schlussbericht
-wird spätestens 30 Tage nach Abschluss der Verdachtsinspektion dem Generaldirektor zur weiteren Verteilung und Prüfung nach Artikel IX Absätze 21 bis 25
-vorgelegt.
 
 128
 
@@ -6575,13 +6439,21 @@ Chemiewaffenübereinkommen
 
 0.515.08
 
+vor, nachdem es insbesondere dem Absatz 17 des Vertraulichkeitsanhangs Rechnung getragen hat. Der Generaldirektor leitet den vorläufigen Inspektionsbericht
+umgehend an den ersuchenden Vertragsstaat, den inspizierten Vertragsstaat und den
+Exekutivrat weiter.
+(61) Der Entwurf des Schlussberichts wird spätestens 20 Tage nach Abschluss der
+Verdachtsinspektion dem inspizierten Vertragsstaat zur Verfügung gestellt. Der
+inspizierte Vertragsstaat hat das Recht, alle mit chemischen Waffen nicht im Zusammenhang stehenden Informationen und Daten zu bestimmen, die nach seiner
+Auffassung wegen ihrer Vertraulichkeit nicht ausserhalb des Technischen Sekretariats verteilt werden sollen. Das Technische Sekretariat prüft Vorschläge des inspizierten Vertragsstaats zur Änderung des Entwurfs des Schlussberichts und übernimmt sie soweit möglich und soweit es dies für richtig hält. Der Schlussbericht
+wird spätestens 30 Tage nach Abschluss der Verdachtsinspektion dem Generaldirektor zur weiteren Verteilung und Prüfung nach Artikel IX Absätze 21 bis 25
+vorgelegt.
+
 Teil XI
 Untersuchungen bei behauptetem Einsatz chemischer Waffen
 A. Allgemeines
 (1) Nach Artikel IX oder X dieses Übereinkommens eingeleitete Untersuchungen
-wegen des behaupteten Einsatzes chemischer Waffen oder von Mitteln zur Bekämpfung von Unruhen als Mittel der Kriegführung werden nach Massgabe dieses
-Anhangs und der vom Generaldirektor festzulegenden ausführlichen Verfahren
-durchgeführt.
+wegen des behaupteten Einsatzes chemischer Waffen oder von Mitteln zur Bekämpfung von Unruhen als Mittel der Kriegführung werden nach Massgabe dieses Anhangs und der vom Generaldirektor festzulegenden ausführlichen Verfahren durchgeführt.
 (2) Die folgenden zusätzlichen Bestimmungen beziehen sich auf besondere Verfahren, die im Fall des behaupteten Einsatzes chemischer Waffen erforderlich sind.
 B. Tätigkeiten vor der Inspektion
 Antrag auf Untersuchung
@@ -6616,6 +6488,11 @@ Umfang des behaupteten Einsatzes;
 g)
 
 Merkmale der möglicherweise eingesetzten toxischen Chemikalien;
+129
+
+0.515.08
+
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
 h)
 
@@ -6632,15 +6509,7 @@ Notifikation
 seines Ersuchens und setzt den Exekutivrat und alle Vertragsstaaten davon in
 Kenntnis.
 (6) Der Generaldirektor unterrichtet gegebenenfalls den Vertragsstaat darüber, dass
-in seinem Hoheitsgebiet eine Untersuchung beantragt worden ist. Der Generaldirektor unterrichtet auch andere Vertragsstaaten, sofern der Zugang zu deren
-Hoheitsgebiet im Verlauf der Untersuchung erforderlich wird.
-
-129
-
-0.515.08
-
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
-
+in seinem Hoheitsgebiet eine Untersuchung beantragt worden ist. Der Generaldirektor unterrichtet auch andere Vertragsstaaten, sofern der Zugang zu deren Hoheitsgebiet im Verlauf der Untersuchung erforderlich wird.
 Bestimmung des Inspektionsteams
 (7) Der Generaldirektor stellt eine Liste geeigneter Fachleute zusammen, deren
 Kenntnisse auf einem besonderen Fachgebiet für eine Untersuchung des behaupteten
@@ -6653,8 +6522,7 @@ erklärt.
 aus den bereits für Verdachtsinspektionen bestellten Inspektoren und Inspektionsassistenten aus, wobei er die Umstände und die besondere Art des betreffenden
 Ersuchens in Betracht zieht. Ausserdem können die Mitglieder des Inspektionsteams
 aus der Liste der geeigneten Fachleute ausgewählt werden, wenn nach Auffassung
-des Generaldirektors die für den ordnungsgemässen Verlauf einer bestimmten
-Untersuchung erforderlichen Fachkenntnisse unter den bereits bestellten Inspektoren
+des Generaldirektors die für den ordnungsgemässen Verlauf einer bestimmten Untersuchung erforderlichen Fachkenntnisse unter den bereits bestellten Inspektoren
 nicht vorhanden sind.
 (9) Bei der Einweisung des Inspektionsteams teilt der Generaldirektor zusätzliche
 Informationen mit, die er von dem ersuchenden Vertragsstaat oder aus anderen
@@ -6665,6 +6533,13 @@ Einsatzes chemischer Waffen ersucht der Generaldirektor durch Verbindungen zu
 den betreffenden Vertragsstaaten um Vorkehrungen für die sichere Aufnahme des
 Teams und bestätigt diese Vorkehrungen.
 (11) Der Generaldirektor entsendet das Team bei erster Gelegenheit unter Berücksichtigung seiner Sicherheit.
+
+130
+
+Chemiewaffenübereinkommen
+
+0.515.08
+
 (12) Ist die Entsendung des Teams nicht innerhalb von 24 Stunden nach Eingang
 des Ersuchens erfolgt, so teilt der Generaldirektor dem Exekutivrat und den betreffenden Vertragsstaaten die Gründe für die Verzögerung mit.
 Besprechungen
@@ -6673,13 +6548,6 @@ werden.
 (14) Vor Beginn der Inspektion stellt das Inspektionsteam einen Inspektionsplan
 auf, der unter anderem als Grundlage für Logistik- und Sicherheitsregelungen dient.
 Der Inspektionsplan wird nach Bedarf aktualisiert.
-
-130
-
-Chemiewaffenübereinkommen
-
-0.515.08
-
 C. Durchführung der Inspektionen
 Zugang
 (15) Das Inspektionsteam hat Zugang zu sämtlichen Bereichen, die durch den
@@ -6701,31 +6569,30 @@ gehören toxische Chemikalien, Munition und Geräte, Reste von Munition und Ger�
 biomedizinische Proben von Mensch oder Tier (Blut, Urin, Exkremente, Gewebe
 usw.).
 (18) Ist die Entnahme von Doppelproben nicht möglich und wird die Analyse in
-Laboratorien ausserhalb des Betriebsgeländes vorgenommen, so werden nach
-Abschluss der Analyse übrig gebliebene Proben auf Wunsch an den Vertragsstaat
+Laboratorien ausserhalb des Betriebsgeländes vorgenommen, so werden nach Abschluss der Analyse übrig gebliebene Proben auf Wunsch an den Vertragsstaat
 zurückgegeben.
 Ausdehnung der Inspektionsstätte
 (19) Hält es das Inspektionsteam während der Durchführung einer Inspektion für
 notwendig, die Untersuchung auf einen benachbarten Vertragsstaat auszudehnen, so
 teilt der Generaldirektor dem betreffenden Vertragsstaat mit, dass der Zugang zu
-seinem Hoheitsgebiet notwendig ist, und fordert ihn auf, Vorkehrungen für die
-sichere Aufnahme des Teams zu treffen, und bestätigt diese Vorkehrungen.
-Verlängerung der Inspektionsdauer
-(20) Ist nach Auffassung des Inspektionsteams ein sicherer Zugang zu einem
-bestimmten für die Untersuchung zweckdienlichen Bereich nicht möglich, so wird
-der ersuchende Vertragsstaat sofort davon unterrichtet. Falls erforderlich, wird die
-Inspektionsdauer so lange verlängert, bis ein sicherer Zugang geschaffen ist und das
-Inspektionsteam seinen Auftrag erfüllt hat.
-Befragungen
-(21) Das Inspektionsteam hat das Recht, Personen zu befragen und zu untersuchen,
-die durch den behaupteten Einsatz chemischer Waffen betroffen sein können. Es hat
-auch das Recht, Augenzeugen des behaupteten Einsatzes chemischer Waffen sowie
+
 131
 
 0.515.08
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
+seinem Hoheitsgebiet notwendig ist, und fordert ihn auf, Vorkehrungen für die
+sichere Aufnahme des Teams zu treffen, und bestätigt diese Vorkehrungen.
+Verlängerung der Inspektionsdauer
+(20) Ist nach Auffassung des Inspektionsteams ein sicherer Zugang zu einem bestimmten für die Untersuchung zweckdienlichen Bereich nicht möglich, so wird der
+ersuchende Vertragsstaat sofort davon unterrichtet. Falls erforderlich, wird die
+Inspektionsdauer so lange verlängert, bis ein sicherer Zugang geschaffen ist und das
+Inspektionsteam seinen Auftrag erfüllt hat.
+Befragungen
+(21) Das Inspektionsteam hat das Recht, Personen zu befragen und zu untersuchen,
+die durch den behaupteten Einsatz chemischer Waffen betroffen sein können. Es hat
+auch das Recht, Augenzeugen des behaupteten Einsatzes chemischer Waffen sowie
 medizinisches Personal und andere Personen zu befragen, welche die durch den
 behaupteten Einsatz chemischer Waffen betroffenen Menschen behandelt haben
 oder mit ihnen in Berührung gekommen sind. Das Inspektionsteam hat Zugang zu
@@ -6750,12 +6617,17 @@ Einsatz. Ausserdem enthält der Bericht über die Untersuchung eines behaupteten
 Einsatzes eine Beschreibung des Untersuchungsvorgangs unter Angabe der einzelnen Schritte mit besonderem Hinweis
 a)
 
+132
+
 auf die Orte und die Zeiten der Probenahmen und der vor Ort vorgenommenen Analysen sowie
+
+Chemiewaffenübereinkommen
 
 b)
 
-auf die Beweismittel, wie etwa Aufzeichnungen über die Befragungen,
-Ergebnisse medizinischer Untersuchungen und wissenschaftlicher Analysen
+0.515.08
+
+auf die Beweismittel, wie etwa Aufzeichnungen über die Befragungen, Ergebnisse medizinischer Untersuchungen und wissenschaftlicher Analysen
 und der vom Inspektionsteam geprüften Unterlagen.
 
 (26) Sammelt das Inspektionsteam unter anderem durch die Feststellung der Art
@@ -6766,16 +6638,8 @@ E. Staaten, die nicht Vertragsparteien dieses Übereinkommens sind
 (27) Bezieht sich der behauptete Einsatz chemischer Waffen auf einen Staat, der
 nicht Vertragspartei dieses Übereinkommens ist, oder auf ein Hoheitsgebiet, das
 nicht unter der Kontrolle eines Vertragsstaats steht, so arbeitet die Organisation eng
-
-132
-
-Chemiewaffenübereinkommen
-
-0.515.08
-
-mit dem Generalsekretär der Vereinten Nationen zusammen. Wenn sie darum
-ersucht wird, stellt die Organisation dem Generalsekretär der Vereinten Nationen
-ihre Möglichkeiten zur Verfügung.
+mit dem Generalsekretär der Vereinten Nationen zusammen. Wenn sie darum ersucht wird, stellt die Organisation dem Generalsekretär der Vereinten Nationen ihre
+Möglichkeiten zur Verfügung.
 
 133
 
@@ -6798,9 +6662,7 @@ rechtzeitigen und wirksamen Erfüllung ihrer Aufgaben auf Grund dieses
 
 b)
 
-sie ergreift die erforderlichen Massnahmen, um sicherzustellen, dass die
-Inspektoren und die übrigen Mitglieder des Personals des Technischen Sekretariats ein Höchstmass an Leistungsfähigkeit, fachlicher Eignung und
-Ehrenhaftigkeit besitzen;
+sie ergreift die erforderlichen Massnahmen, um sicherzustellen, dass die Inspektoren und die übrigen Mitglieder des Personals des Technischen Sekretariats ein Höchstmass an Leistungsfähigkeit, fachlicher Eignung und Ehrenhaftigkeit besitzen;
 
 c)
 
@@ -6849,21 +6711,17 @@ ii) jede Information kann mit ausdrücklicher Zustimmung des Vertragsstaats, auf
 iii) als vertraulich eingestufte Informationen werden von der Organisation
 nur aufgrund von Verfahren freigegeben, die gewährleisten, dass die
 Freigabe der Informationen nur unter strenger Beachtung der Erfordernisse dieses Übereinkommens erfolgt. Diese Verfahren werden von der
-Konferenz nach Massgabe des Artikels VIII Absatz 21 Buchstabe i
-geprüft und genehmigt;
+Konferenz nach Massgabe des Artikels VIII Absatz 21 Buchstabe i geprüft und genehmigt;
 
 d)
 
 der Grad der Sicherheitsempfindlichkeit vertraulicher Daten oder Unterlagen
-wird nach einheitlich anzuwendenden Kriterien festgelegt, damit der
-Umgang mit solchen Informationen und ihr Schutz in angemessener Weise
-sichergestellt sind. Zu diesem Zweck wird ein Klassifikationssystem eingeführt, das unter Berücksichtigung der bei der Ausarbeitung dieses Übereinkommens geleisteten diesbezüglichen Arbeit eindeutige Kriterien festlegt,
-welche gewährleisten, dass die Informationen in geeignete Vertraulichkeitsstufen eingeordnet werden und dass die Vertraulichkeit der Informationen so
-lange gewahrt wird, wie dies gerechtfertigt ist. Das Klassifikationssystem
-muss bei seiner Anwendung einerseits die erforderliche Flexibilität aufweisen, andererseits die Rechte der Vertragsstaaten schützen, die vertrauliche
-Informationen zur Verfügung stellen. Das Klassifikationssystem wird von
-der Konferenz nach Massgabe des Artikels VIII Absatz 21 Buchstabe i
-geprüft und genehmigt;
+wird nach einheitlich anzuwendenden Kriterien festgelegt, damit der Umgang mit solchen Informationen und ihr Schutz in angemessener Weise sichergestellt sind. Zu diesem Zweck wird ein Klassifikationssystem eingeführt, das unter Berücksichtigung der bei der Ausarbeitung dieses
+Übereinkommens geleisteten diesbezüglichen Arbeit eindeutige Kriterien
+festlegt, welche gewährleisten, dass die Informationen in geeignete Vertraulichkeitsstufen eingeordnet werden und dass die Vertraulichkeit der Informationen so lange gewahrt wird, wie dies gerechtfertigt ist. Das Klassifikationssystem muss bei seiner Anwendung einerseits die erforderliche
+Flexibilität aufweisen, andererseits die Rechte der Vertragsstaaten schützen,
+die vertrauliche Informationen zur Verfügung stellen. Das Klassifikationssystem wird von der Konferenz nach Massgabe des Artikels VIII Absatz 21
+Buchstabe i geprüft und genehmigt;
 
 e)
 
@@ -6906,9 +6764,8 @@ B. Beschäftigung und Verhalten des Personals des Technischen Sekretariats
 (5) Die Beschäftigungsbedingungen des Personals müssen gewährleisten, dass der
 Zugang zu vertraulichen Informationen und der Umgang mit ihnen den Verfahren
 entsprechen, die der Generaldirektor nach Abschnitt A festgelegt hat.
-(6) Jeder Arbeitsplatz im Technischen Sekretariat wird durch eine förmliche
-Arbeitsplatzbeschreibung geregelt, die den Umfang des gegebenenfalls erforderlichen Zugangs zu vertraulichen Informationen im Rahmen dieses Arbeitsplatzes im
-einzelnen festlegt.
+(6) Jeder Arbeitsplatz im Technischen Sekretariat wird durch eine förmliche Arbeitsplatzbeschreibung geregelt, die den Umfang des gegebenenfalls erforderlichen
+Zugangs zu vertraulichen Informationen im Rahmen dieses Arbeitsplatzes im einzelnen festlegt.
 (7) Der Generaldirektor, die Inspektoren und die anderen Mitglieder des Personals
 geben auch nach Beendigung ihrer Aufgaben vertrauliche Informationen, die ihnen
 in Wahrnehmung ihrer amtlichen Tätigkeit zur Kenntnis gelangen, unbefugten
@@ -6919,8 +6776,7 @@ weiter.
 (8) In Wahrnehmung ihrer Aufgaben fordern die Inspektoren nur die zur Erfüllung
 ihres Auftrags notwendigen Informationen und Daten an. Sie fertigen keine Aufzeichnungen von Informationen an, die zufällig zusammengetragen wurden und zu
 der Verifikation der Einhaltung dieses Übereinkommens keinen Bezug haben.
-(9) Die Mitglieder des Personals unterschreiben persönliche Geheimhaltungsverpflichtungen gegenüber dem Technischen Sekretariat, die für die Dauer ihrer
-Beschäftigung und für weitere fünf Jahre nach Beendigung ihrer Tätigkeit gelten.
+(9) Die Mitglieder des Personals unterschreiben persönliche Geheimhaltungsverpflichtungen gegenüber dem Technischen Sekretariat, die für die Dauer ihrer Beschäftigung und für weitere fünf Jahre nach Beendigung ihrer Tätigkeit gelten.
 (10) Zur Vermeidung einer unzulässigen Preisgabe werden die Inspektoren und die
 Mitglieder des Personals in geeigneter Weise belehrt und an die Sicherheitserwägungen sowie an mögliche Strafen erinnert, die ihnen bei unzulässiger Preisgabe drohen.
 (11) Spätestens 30 Tage, bevor ein Bediensteter zum Zugang zu vertraulichen
@@ -6957,8 +6813,7 @@ Inspektionstätigkeit in den vereinbarten Bereichen, die Entnahme und Analyse vo
 Proben, den Zugang zu Aufzeichnungen und die Benutzung von Instrumenten und
 Ausrüstung für die ständige Überwachung.
 (17) Der nach jeder Inspektion anzufertigende Bericht enthält nur Sachverhalte im
-Zusammenhang mit der Einhaltung dieses Übereinkommens. Er wird in Übereinstimmung mit den von der Organisation für den Umgang mit vertraulichen
-Informationen festgelegten Vorschriften behandelt. Falls erforderlich, werden die in
+Zusammenhang mit der Einhaltung dieses Übereinkommens. Er wird in Übereinstimmung mit den von der Organisation für den Umgang mit vertraulichen Informationen festgelegten Vorschriften behandelt. Falls erforderlich, werden die in
 dem Bericht enthaltenen Informationen in eine weniger sicherheitsempfindliche
 Form gebracht, bevor sie von dem Technischen Sekretariat und dem inspizierten
 Vertragsstaat nach aussen weitergeleitet werden.
@@ -7000,13 +6855,12 @@ Arbeitweise der Kommission.
 
 Chemiewaffenübereinkommen
 
-Geltungsbereich am 6. April 200710
+Geltungsbereich am 15. September 200910
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -7021,6 +6875,7 @@ Armenien
 Aserbaidschan
 Äthiopien
 Australien
+Bahamas
 Bahrain
 Bangladesch
 Barbados
@@ -7044,11 +6899,8 @@ Côte d’Ivoire
 Dänemark
 Deutschland*
 Dominica
+Dominikanische Republik
 Dschibuti
-Ecuador
-El Salvador
-Eritrea
-Estland
 
 24. September 2003
 11. Mai
@@ -7071,6 +6923,8 @@ Estland
 1996
 6. Mai
 1994
+21. April
+2009
 28. April
 1997
 25. April
@@ -7114,15 +6968,10 @@ Estland
 1994
 12. Februar
 2001
+27. März
+2009
 25. Januar
 2006
-6. September 1995
-30. Oktober
-1995
-14. Februar
-2000 B
-26. Mai
-1999
 
 24. Oktober
 2003
@@ -7145,6 +6994,8 @@ Estland
 1997
 29. April
 1997
+21. Mai
+2009
 29. April
 1997
 29. April
@@ -7187,21 +7038,15 @@ Estland
 1997
 14. März
 2001
+26. April
+2009
 24. Februar
 2006
-29. April
-1997
-29. April
-1997
-15. März
-2000
-25. Juni
-1999
 
 10
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 139
 
@@ -7213,11 +7058,14 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Ecuador
+El Salvador
+Eritrea
+Estland
 Fidschi
 Finnland
 Frankreich
@@ -7229,12 +7077,14 @@ Grenada
 Griechenland*
 Guatemala
 Guinea
+Guinea-Bissau
 Guyana
 Haiti
 Heiliger Stuhl*
 Honduras
 Indien
 Indonesien
+Irak
 Iran*
 Irland*
 Island
@@ -7250,19 +7100,20 @@ Kap Verde
 Kasachstan
 Katar
 Kenia
-Kiribati
 Kirgisistan
+Kiribati
 Kolumbien
 Komoren
+Kongo (Brazzaville)
 Kongo (Kinshasa)
-Korea (Süd-)
-Kroatien
-Kuba*
-Kuwait
-Laos
-Lesotho
-Lettland
 
+6. September 1995
+30. Oktober
+1995
+14. Februar
+2000 B
+26. Mai
+1999
 20. Januar
 1993
 7. Februar
@@ -7282,6 +7133,8 @@ Lettland
 2003
 9. Juni
 1997
+20. Mai
+2008
 12. September 1997
 22. Februar
 2006
@@ -7291,6 +7144,8 @@ Lettland
 2005
 3. September 1996
 12. November 1998
+13. Januar
+2009 B
 3. November 1997
 24. Juni
 1996
@@ -7314,28 +7169,24 @@ Lettland
 3. September 1997
 25. April
 1997
-7. September 2000 B
 29. September 2003
+7. September 2000 B
 5. April
 2000
 18. August
 2006
+4. Dezember 2007
 12. Oktober
 2005
-28. April
-1997
-23. Mai
-1995
+
 29. April
 1997
-29. Mai
+29. April
 1997
-25. Februar
-1997
-7. Dezember 1994
-23. Juli
-1996
-
+15. März
+2000
+25. Juni
+1999
 29. April
 1997
 29. April
@@ -7358,6 +7209,8 @@ Lettland
 2003
 9. Juli
 1997
+19. Juni
+2008
 12. Oktober
 1997
 24. März
@@ -7368,6 +7221,8 @@ Lettland
 29. April
 1997
 12. Dezember 1998
+12. Februar
+2009
 3. Dezember 1997
 29. April
 1997
@@ -7394,28 +7249,16 @@ Lettland
 1997
 29. April
 1997
-7. Oktober
-2000
 29. Oktober
 2003
+7. Oktober
+2000
 5. Mai
 2000
 17. September 2006
+3. Januar
+2008
 11. November 2005
-29. April
-1997
-29. April
-1997
-29. Mai
-1997
-28. Juni
-1997
-29. April
-1997
-29. April
-1997
-29. April
-1997
 
 140
 
@@ -7427,11 +7270,18 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Korea (Süd-)
+Kroatien
+Kuba*
+Kuwait
+Laos
+Lesotho
+Lettland
+Libanon
 Liberia
 Libyen
 Liechtenstein
@@ -7468,15 +7318,21 @@ Niger
 Nigeria
 Niue
 Norwegen
-Oman
-Österreich*
-Pakistan*
-Palau
-Panama
-Papua-Neuguinea
-Paraguay
-Peru
 
+28. April
+1997
+23. Mai
+1995
+29. April
+1997
+29. Mai
+1997
+25. Februar
+1997
+7. Dezember 1994
+23. Juli
+1996
+20. November 2008 B
 23. Februar
 2006
 6. Januar
@@ -7543,22 +7399,22 @@ Peru
 2005 B
 7. April
 1994
-8. Februar
-1995
-17. August
-1995
-28. Oktober
-1997
-3. Februar
-2003 B
-7. Oktober
-1998
-17. April
-1996
-1. Dezember 1994
-20. Juli
-1995
 
+29. April
+1997
+29. April
+1997
+29. Mai
+1997
+28. Juni
+1997
+29. April
+1997
+29. April
+1997
+29. April
+1997
+20. Dezember 2008
 25. März
 2006
 5. Februar
@@ -7625,20 +7481,6 @@ Peru
 2005
 29. April
 1997
-29. April
-1997
-29. April
-1997
-27. November 1997
-5. März
-2003
-6. November 1998
-29. April
-1997
-29. April
-1997
-29. April
-1997
 141
 
 0.515.08
@@ -7649,11 +7491,18 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Oman
+Österreich*
+Pakistan*
+Palau
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
 Philippinen
 Polen
 Portugal*
@@ -7689,16 +7538,22 @@ Tadschikistan
 Tansania
 Thailand
 Timor-Leste
-Togo
-Tonga
-Trinidad und Tobago
-Tschad
-Tschechische Republik
-Tunesien
-Türkei
-Turkmenistan
-Tuvalu
 
+8. Februar
+1995
+17. August
+1995
+28. Oktober
+1997
+3. Februar
+2003 B
+7. Oktober
+1998
+17. April
+1996
+1. Dezember 1994
+20. Juli
+1995
 11. Dezember 1996
 23. August
 1995
@@ -7757,24 +7612,21 @@ Tuvalu
 10. Dezember 2002
 7. Mai
 2003 B
-23. April
-1997
-29. Mai
-2003 B
-24. Juni
-1997 B
-13. Februar
-2004
-6. März
-1996
-15. April
-1997
-12. Mai
-1997
-29. September 1994
-19. Januar
-2004 B
 
+29. April
+1997
+29. April
+1997
+27. November 1997
+5. März
+2003
+6. November 1998
+29. April
+1997
+29. April
+1997
+29. April
+1997
 29. April
 1997
 29. April
@@ -7844,24 +7696,6 @@ Tuvalu
 2003
 6. Juni
 2003
-29. April
-1997
-28. Juni
-2003
-24. Juli
-1997
-14. März
-2004
-29. April
-1997
-29. April
-1997
-11. Juni
-1997
-29. April
-1997
-18. Februar
-2004
 
 142
 
@@ -7873,9 +7707,34 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
+Togo
+23. April
+1997
+Tonga
+29. Mai
+2003 B
+Trinidad und Tobago
+24. Juni
+1997 B
+Tschad
+13. Februar
+2004
+Tschechische Republik
+6. März
+1996
+Tunesien
+15. April
+1997
+Türkei
+12. Mai
+1997
+Turkmenistan
+29. September 1994
+Tuvalu
+19. Januar
+2004 B
 Uganda
 30. November 2001
 Ukraine
@@ -7942,8 +7801,11 @@ Pitcairn-Inseln (Ducie, Oeno,
 Henderson und Pitcairn)
 26. Oktober
 2005
-St. Helena und Nebengebiete (As2005
-cension und Tristan da Cunha) 26. Oktober
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
+26. Oktober
+2005
 Südgeorgien und Südliche Sandwichinseln
 26. Oktober
 2005
@@ -7952,16 +7814,27 @@ Turks- und Caicosinseln
 2005
 Vietnam
 30. September 1998
-Zentralafrikanische Republik
-20. September 2006
-Zypern
-28. August
-1998
-*
-a
 
 Inkrafttreten
 
+29. April
+1997
+28. Juni
+2003
+24. Juli
+1997
+14. März
+2004
+29. April
+1997
+29. April
+1997
+11. Juni
+1997
+29. April
+1997
+18. Februar
+2004
 30. Dezember 2001
 15. November 1998
 29. April
@@ -8014,25 +7887,45 @@ Inkrafttreten
 2005
 
 26. Oktober
-2005
 26. Oktober
-2005
 30. Oktober
-1998
-20. Oktober
-2006
-27. September 1998
 
-Vorbehalte und Erklärungen.
-Für das Königreich in Europa.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+2005
+2005
+1998
 
 143
 
 0.515.08
 
+Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Zentralafrikanische Republik
+Zypern
+
+20. September 2006
+28. August
+1998
+
+20. Oktober
+2006
+27. September 1998
+
+*
+a
+
 144
 
-Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
+Vorbehalte und Erklärungen.
+Für das Königreich in Europa.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
