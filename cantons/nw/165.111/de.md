@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/67869/de"
+version: "2009-09-15"
+source: "https://www.lexfind.ch/tolv/67872/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13228"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ ALLGEMEINE BESTIMMUNGEN
 
 Geltungsbereich
 
-Diese Verordnung gilt im Rahmen der Art. 1-3 des Personalgesetzes für alle im öffentlichrechtlichen Arbeitsverhältnis
+Diese Verordnung gilt im Rahmen der Art. 1–3 des Personalgesetzes für alle im öffentlichrechtlichen Arbeitsverhältnis
 beschäftigten Personen, soweit die Spezialgesetzgebung für einzelne Personalkategorien keine abweichenden
 Bestimmungen enthält.
 § 2
@@ -93,11 +93,12 @@ den Nachbezug oder die Nachgewährung von Ferientagen.
 
 § 8
 
-3. Nachbezug
+3. Nachbezug 13
 
-Können die Ferien aus betrieblichen oder anderen wichtigen Gründen im laufenden Kalenderjahr nicht bezogen werden,
-sind sie bis spätestens zum 30. April des folgenden Kalenderjahres nachzubeziehen.
+Können Ferien aus betrieblichen oder anderen wichtigen Gründen im laufenden Kalenderjahr nicht bezogen werden,
+sind sie mit Zustimmung der vorgesetzten Person bis spätestens zum 30. April des folgenden Kalenderjahres
 
+nachzubeziehen. Danach verfallen nicht bezogene Ferien entschädigungslos.
 § 9
 
 4. Nachgewährung
@@ -167,9 +168,8 @@ a)
 
 der Ehegattin, des Ehegatten, der Partnerin oder des
 Partners einer eingetragenen Partnerschaft, der
-Lebenspartnerin beziehungsweise des Lebenspartners oder
-eines Kindes
-
+Lebenspartnerin beziehungsweise des Lebenspartners
+oder eines Kindes
 4 Tage
 
 b)
@@ -180,9 +180,10 @@ von Eltern
 
 c)
 
-von Geschwistern, Grosseltern, Schwiegereltern, Eltern der
-Partnerin oder des Partners einer eingetragenen
-Partnerschaft, Onkeln, Tanten, Enkeln oder Schwägern
+von Geschwistern, Grosseltern, Schwiegereltern,
+Eltern der Partnerin oder des Partners einer
+eingetragenen Partnerschaft, Onkeln, Tanten, Enkeln
+oder Schwägern
 
 1 Tag
 
@@ -192,13 +193,14 @@ bei Wohnungswechsel
 
 6.
 
-für die militärische Rekrutierung die Anzahl Tage gemäss Aufgebot
+für die militärische Rekrutierung die Anzahl Tage gemäss
+Aufgebot
+
+2 Tage
 
 7.
 
 für die Entlassung aus der Militärdienstpflicht
-
-2 Tage
 
 1 Tag 12
 
@@ -259,7 +261,6 @@ Für die folgende Zeit vermindert sich der Entlöhnungsanspruch auf den Betrag d
 Krankentaggeldversicherung. Beträgt die Anstellungszeit bei der gleichen Arbeitgeberin oder beim gleichen Arbeitgeber
 sechs oder mehr Jahre, erhöht sich der Anspruch auf volle Entlöhnung auf sechs Monate.
 2 Anschliessend richtet sich das Krankentaggeld nach dem jeweiligen Versicherungsvertrag; es wird bis zum 730. Tag
-
 zu 80 % des im Durchschnitt der letzten zwölf Monate erzielten Lohnes ausbezahlt. 12
 3 Mitarbeiterinnen und Mitarbeiter, die das ordentliche AHV-Rentenalter erfüllt haben, erhalten während den ersten drei
 beziehungsweise sechs Monaten ebenfalls den vollen Lohn. Anschliessend richtet sich das Krankentaggeld nach dem
@@ -276,12 +277,12 @@ Unfall
 Wiedererlangung der Arbeitsfähigkeit oder Pensionierung sowie auf die Bezahlung der Heilungskosten im Rahmen der
 Versicherungsbedingungen.
 2 Bei Nichtberufsunfällen haben die Mitarbeiterinnen und Mitarbeiter, die acht oder mehr Wochenstunden (Lehrkräfte:
+
 240 Minuten Nettounterrichtsdauer) bei der gleichen Arbeitgeberin oder dem gleichen Arbeitgeber arbeiten, Anspruch
 auf die Bezahlung der Heilungskosten sowie auf die volle Entlöhnung für die Dauer der ersten drei Monate. Für die
 folgende Zeit vermindert sich der Entlöhnungsanspruch auf den Betrag der Versicherungsleistung. Beträgt die
 Anstellungszeit bei der gleichen Arbeitgeberin oder beim gleichen Arbeitgeber sechs oder mehr Jahre, erhöht sich der
 Anspruch auf volle Entlöhnung auf sechs Monate. 10
-
 3 Die Versicherungsleistung fällt an die Arbeitgeberin oder den Arbeitgeber.
 
 § 18
@@ -330,6 +331,12 @@ V.
 
 SCHLUSSBESTIMMUNG
 
+§ 22a
+
+Ferienguthaben 13
+
+Ferienguthaben, die bereits vor dem 1. Januar 2009 bestanden und bis 31. Dezember 2009 nicht bezogen werden
+können, sind gemäss § 10 Abs. 3 zu entschädigen.
 § 23
 
 Inkrafttreten
@@ -393,3 +400,7 @@ SR 834.1
 12
 
 Fassung gemäss Regierungsratsbeschluss vom 13. November 2007, A 2007, 1866; in Kraft seit 1. Januar 2008
+
+13
+
+Fassung gemäss Regierungsratsbeschluss vom 1. September 2009, A 2009, 1605; in Kraft seit 15. September 2009
