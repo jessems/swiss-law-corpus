@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 25.01"
 title: "Règlement d’application de la loi sur l’avance et le recouvrement des pensions alimentaires"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/175318/fr"
+version: "2009-09-15"
+source: "https://www.lexfind.ch/tolv/175320/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31409"
 format: "pdf"
 ---
@@ -53,6 +53,38 @@ Le service entreprend les démarches en vue de récupérer les pensions dès qu�
 Art. 8 Remboursement des frais
 Les frais de poursuite, y compris ceux de la procédure en mainlevée, sont avancés par le service. En cas d’insolvabilité du débiteur, ces frais ne peuvent être mis à la charge du
 bénéficiaire.
+Art. 8A (10) Emoluments
+Le service est autorisé à percevoir les émoluments suivants :
+a)
+copie de documents :
+1°
+par photocopie de page ou fraction de page
+2°
+à partir de la 11 e page, par page
+b)
+c)
+d)
+
+2F
+1F
+
+duplicata, par document
+document ou attestation spécifique, par document
+relevé de compte :
+1°
+par relevé portant sur une période à compter du 1 er janvier 2003
+
+10 F
+10 F
+
+2°
+
+40 F
+
+par relevé comprenant une période antérieure au 1 er janvier 2003
+
+20 F
+
 Art. 9 Représentant légal
 Le représentant légal visé par l’article 11A de la loi est celui qui assume une obligation légale d’entretien.
 Art. 10 Clause abrogatoire
@@ -64,7 +96,7 @@ Modifications du 20 décembre 2006
 
 1 Dès son entrée en vigueur, la modification du 20 décembre 2006 s'applique aux demandes d'avances présentées au service dès le 1 er janvier 2007, ainsi qu'aux demandes d'avances
 en suspens, à savoir celles présentées au service antérieurement sur lesquelles il n'a pas rendu de décision.
-2 Pour les parents créanciers bénéficiant, au 1 er janvier 2007, du versement d'avances en faveur de leurs enfants par le service, la limitation de l'article 4 alinéa 2, s'applique dès le 1 er
+2 Pour les parents créanciers bénéficiant, au 1 er janvier 2007, du versement d'avances en faveur de leurs enfants par le service, la limitation de l'article 4, alinéa 2, s'applique dès le 1 er
 juillet 2007.
 
 RSG
@@ -92,6 +124,7 @@ Entrée en vigueur
 01.11.2006
 20.12.2006
 01.12.2008
+07.09.2009
 
 01.01.1988
 01.01.1989
@@ -102,6 +135,7 @@ Entrée en vigueur
 01.01.2007
 01.01.2007
 01.01.2009
+15.09.2009
 
 Modifications :
 1. n.t. : 4/1, 5/1-2
@@ -113,3 +147,4 @@ Modifications :
 7. n.t. : 4, 5/1-2
 8. n. : 5A, 6, 12; n.t. : 1, 4, 5
 9. n.t. : 4, 5, 5A, 6
+10. n. : 8A
