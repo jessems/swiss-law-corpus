@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Zusatzprotokoll vom 8. Dezember 2005 zu den Genfer Abkommen vom 12. August 1949 über die Annahme eines zusätzlichen Schutzzeichens (Protokoll III)"
 lang: "de"
-version: "2009-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20090311/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20090311-de-pdf-a.pdf"
+version: "2009-09-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20090917/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20090917-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 24. März 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 14. Juli 2006
 In Kraft getreten für die Schweiz am 14. Januar 2007
 
-(Stand am 29. Juli 2009)
+(Stand am 17. September 2009)
 
 Präambel
 Die Hohen Vertragsparteien,
@@ -336,22 +336,29 @@ Einfügung in Übereinstimmung mit Art. 3
 
 Schutz der Kriegsopfer
 
-Geltungsbereich am 29. Juli 20099
+Geltungsbereich am 17. September 20099
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 
 Inkrafttreten
 
 Albanien
+Australien
 Belize
+Brasilien
 Bulgarien
+Chile
 Costa Rica
 Dänemark
+Deutschland
+Dominikanische Republik
 El Salvador
 Estland
 Fidschi
 Finnland
+Frankreich
 Georgien
 Guatemala
 Honduras
@@ -359,6 +366,7 @@ Island
 Israel*
 Italien
 Kanada*
+Kasachstan
 Kroatien
 Lettland
 Liechtenstein
@@ -367,36 +375,43 @@ Mazedonien
 Mexiko
 Moldau*
 Monaco
+Nicaragua
 Niederlandea
-Niederländische Antillen
 Arubab
+Niederländische Antillen
 Norwegen
+Österreich
 Paraguay
 Philippinen
 San Marino
-Schweiz
-Singapur
-Slowakei
-Slowenien
-Tschechische Republik
-Uganda
-Ungarn
 
 6. Februar
 2008 B
+15. Juli
+2009
 3. April
 2007 B
+28. August
+2009
 13. September 2006
+6. Juli
+2009
 30. Juni
 2008
 25. Mai
 2007
+17. Juni
+2009
+1. April
+2009
 12. September 2007
 28. Februar
 2008
 30. Juli
 2008 B
 14. Januar
+2009
+17. Juli
 2009
 19. März
 2007
@@ -409,6 +424,8 @@ Ungarn
 29. Januar
 2009
 26. November 2007
+24. Juni
+2009 B
 13. Juni
 2007
 2. April
@@ -424,39 +441,39 @@ Ungarn
 2008
 12. März
 2007
+2. April
+2009
 13. Dezember 2006
 13. Dezember 2006
 13. Dezember 2006
 13. Juni
 2006
+3. Juni
+2009
 13. Oktober
 2008
 22. August
 2006
 22. Juni
 2007
-14. Juli
-2006
-7. Juli
-2008
-30. Mai
-2007
-10. März
-2008
-23. Mai
-2007
-21. Mai
-2008 B
-15. November 2006
 
 6. August
 2008
+15. Januar
+2010
 3. Oktober
 2007
+28. Februar
+2010
 13. März
 2007
+6. Januar
+2010
 30. Dezember 2008
 25. November 2007
+17. Dezember 2009
+1. Oktober
+2009
 12. März
 2008
 28. August
@@ -465,6 +482,8 @@ Ungarn
 2009
 14. Juli
 2009
+17. Januar
+2010
 19. September 2007
 14. September 2008
 8. Juni
@@ -477,6 +496,7 @@ Ungarn
 2009
 26. Mai
 2008
+24. Dezember 2009
 13. Dezember 2007
 2. Oktober
 2007
@@ -491,6 +511,8 @@ Ungarn
 19. Februar
 2009
 12. September 2007
+2. Oktober
+2009
 13. Juni
 2007
 13. Juni
@@ -499,11 +521,58 @@ Ungarn
 2007
 14. Januar
 2007
+3. Dezember 2009
 13. April
 2009
 22. Februar
 2007
 22. Dezember 2007
+
+9
+
+8
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (http://www.eda.admin.ch/vertraege).
+
+0.518.523
+
+Annahme eines zusätzlichen Schutzzeichens - Prot. III
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Schweiz
+Singapur
+Slowakei
+Slowenien
+Tschechische Republik
+Uganda
+Ungarn
+Vereinigte Staaten
+Zypern
+
+14. Juli
+2006
+7. Juli
+2008
+30. Mai
+2007
+10. März
+2008
+23. Mai
+2007
+21. Mai
+2008 B
+15. November 2006
+8. März
+2007
+27. November 2007
+
 14. Januar
 2007
 7. Januar
@@ -514,31 +583,6 @@ Ungarn
 21. November 2008
 15. Mai
 2007
-
-9
-
-8
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internet-Seite des
-EDA (www.eda.admin.ch/depositar).
-
-0.518.523
-
-Annahme eines zusätzlichen Schutzzeichens - Prot. III
-
-Vertragsstaaten
-
-Ratifikation
-
-Inkrafttreten
-
-Vereinigte Staaten
-Zypern
-
-8. März
-2007
-27. November 2007
-
 8. September 2007
 27. Mai
 2008
@@ -550,7 +594,7 @@ b
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die Texte können
-auf der Internet-Seite des Depositars www.eda.admin.ch/depositar eingesehen oder bei der
+auf der Internetseite des Depositars www.eda.admin.ch/depositar eingesehen oder bei der
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Für das Königreich in Europa.
 Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war, die

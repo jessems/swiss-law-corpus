@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Protocollo aggiuntivo dell' 8 dicembre 2005 alle Convenzioni di Ginevra del 12 agosto 1949 relativo all'adozione di un segno distintivo addizionale (Protocollo III)"
 lang: "it"
-version: "2009-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20090311/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20090311-it-pdf-a.pdf"
+version: "2009-09-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20090917/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20090917-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 24 marzo 20062
 Strumento di ratifica depositato dalla Svizzera il 14 luglio 2006
 Entrato in vigore per la Svizzera il 14 gennaio 2007
 
-(Stato 29 luglio 2009)
+(Stato 17 settembre 2009)
 
 Preambolo
 Le Alte Parti contraenti,
@@ -335,32 +335,40 @@ Incorporazione secondo l’art. 3
 
 Protezione delle vittime della guerra
 
-Campo d’applicazione il 29 luglio 20099
+Campo d’applicazione il 17 settembre 20099
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Albania
+Australia
+Austria
 Belize
+Brasile
 Bulgaria
 Canada*
 Ceca, Repubblica
+Cile
 Cipro
 Costa Rica
 Croazia
 Danimarca
+Dominicana, Repubblica
 El Salvador
 Estonia
 Figi
 Filippine
 Finlandia
+Francia
 Georgia
+Germania
 Guatemala
 Honduras
 Islanda
 Israele*
 Italia
+Kazakistan
 Lettonia
 Liechtenstein
 Lituania
@@ -368,38 +376,37 @@ Macedonia
 Messico
 Moldova*
 Monaco
+Nicaragua
 Norvegia
-Paesi Bassia
-Antille Olandesi
-Arubab
-Paraguay
-San Marino
-Singapore
-Slovacchia
-Slovenia
-Stati Uniti
-Svizzera
 
 6 febbraio
+15 luglio
+3 giugno
 3 aprile
+28 agosto
 13 settembre
 26 novembre
 23 maggio
+6 luglio
 27 novembre
 30 giugno
 13 giugno
 25 maggio
+1° aprile
 12 settembre
 28 febbraio
 30 luglio
 22 agosto
 14 gennaio
+17 luglio
 19 marzo
+17 giugno
 14 marzo
 8 dicembre
 4 agosto
 22 novembre
 29 gennaio
+24 giugno
 2 aprile
 24 agosto
 28 novembre
@@ -407,17 +414,8 @@ Svizzera
 7 luglio
 19 agosto
 12 marzo
+2 aprile
 13 giugno
-13 dicembre
-13 dicembre
-13 dicembre
-13 ottobre
-22 giugno
-7 luglio
-30 maggio
-10 marzo
-8 marzo
-14 luglio
 
 9
 
@@ -426,25 +424,33 @@ Svizzera
 Entrata in vigore
 
 2008 A
+2009
+2009
 2007 A
+2009
 2006
 2007
 2007
+2009
 2007
 2008
 2007
 2007
+2009
 2007
 2008
 2008 A
 2006
 2009
+2009
 2007
+2009
 2008
 2006
 2006
 2007
 2009
+2009 A
 2007
 2006
 2007
@@ -452,38 +458,37 @@ Entrata in vigore
 2008
 2008
 2007
-2006
-2006
-2006
-2006
-2008
-2007
-2008
-2007
-2008
-2007
+2009
 2006
 
 6 agosto
+15 gennaio
+3 dicembre
 3 ottobre
+28 febbraio
 13 marzo
 26 maggio
 23 novembre
+6 gennaio
 27 maggio
 30 dicembre
 13 dicembre
 25 novembre
+1° ottobre
 12 marzo
 28 agosto
 30 gennaio
 22 febbraio
 14 luglio
+17 gennaio
 19 settembre
+17 dicembre
 14 settembre
 8 giugno
 4 febbraio
 22 maggio
 29 luglio
+24 dicembre
 2 ottobre
 24 febbraio
 28 maggio
@@ -491,41 +496,40 @@ Entrata in vigore
 7 gennaio
 19 febbraio
 12 settembre
-14 gennaio
-13 giugno
-13 giugno
-13 giugno
-13 aprile
-22 dicembre
-7 gennaio
-30 novembre
-10 settembre
-8 settembre
+2 ottobre
 14 gennaio
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+Una versione del campo di applicazione aggiornata è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 2008
+2010
+2009
 2007
+2010
 2007
 2008
 2007
+2010
 2008
 2008
 2007
 2007
+2009
 2008
 2008
 2009
 2007
 2009
+2010
 2007
+2009
 2008
 2007
 2007
 2008
 2009
+2009
 2007
 2007
 2008
@@ -533,16 +537,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2009
 2009
 2007
-2007
-2007
-2007
-2007
 2009
-2007
-2009
-2007
-2008
-2007
 2007
 
 0.518.523
@@ -554,9 +549,29 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Paesi Bassia
+Antille Olandesi
+Arubab
+Paraguay
+San Marino
+Singapore
+Slovacchia
+Slovenia
+Stati Uniti
+Svizzera
 Uganda
 Ungheria
 
+13 dicembre
+13 dicembre
+13 dicembre
+13 ottobre
+22 giugno
+7 luglio
+30 maggio
+10 marzo
+8 marzo
+14 luglio
 21 maggio
 15 novembre
 
@@ -567,12 +582,42 @@ b
 
 Entrata in vigore
 
+2006
+2006
+2006
+2008
+2007
+2008
+2007
+2008
+2007
+2006
 2008 A
 2006
 
+13 giugno
+13 giugno
+13 giugno
+13 aprile
+22 dicembre
+7 gennaio
+30 novembre
+10 settembre
+8 settembre
+14 gennaio
 21 novembre
 15 maggio
 
+2007
+2007
+2007
+2009
+2007
+2009
+2007
+2008
+2007
+2007
 2008
 2007
 
