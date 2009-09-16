@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Protocole additionnel du 8 décembre 2005 aux Conventions de Genève du 12 août 1949 relatif à l'adoption d'un signe distinctif additionnel (Protocole III) (avec annexe)"
 lang: "fr"
-version: "2009-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20090311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20090311-fr-pdf-a.pdf"
+version: "2009-09-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20090917/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20090917-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 24 mars 20061
 Instrument de ratification déposé par la Suisse le 14 juillet 2006
 Entré en vigueur pour la Suisse le 14 janvier 2007
 
-(Etat le 29 juillet 2009)
+(Etat le 17 septembre 2009)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -315,10 +315,9 @@ Genève.
 
 RS 0.120
 
-0.518.523
-
 Adoption d'un signe distinctif additionnel - prot. III
 
+0.518.523
 Annexe
 
 Emblème du troisième Protocole
@@ -333,15 +332,26 @@ Usage indicatif de l’emblème du troisième Protocole
 
 Incorporation selon l’art. 3
 
-Champ d’application le 29 juillet 20098
+7
+
+0.518.523
+
+Protection des victimes de la guerre
+
+Champ d’application le 17 septembre 20098
 Etats parties
 
 Ratification
 
 Albanie
+Allemagne
+Australie
+Autriche
 Belize
+Brésil
 Bulgarie
 Canada*
+Chili
 Chypre
 Costa Rica
 Croatie
@@ -350,11 +360,40 @@ El Salvador
 Estonie
 Etats-Unis
 Fidji
+Finlande
+France
+Géorgie
+Guatemala
+Honduras
+Hongrie
+Islande
+Israël*
+Italie
+Kazakhstan
+Lettonie
+Liechtenstein
+Lituanie
+Macédoine
+Mexique
+Moldova*
+Monaco
+Nicaragua
+Norvège
+Ouganda
+Paraguay
+Pays-Basa
+Antilles-néerlandaises
+Arubab
 
 6 février
+17 juin
+15 juillet
+3 juin
 3 avril
+28 août
 13 septembre
 26 novembre
+6 juillet
 27 novembre
 30 juin
 13 juin
@@ -363,15 +402,46 @@ Fidji
 28 février
 8 mars
 30 juillet
+14 janvier
+17 juillet
+19 mars
+14 mars
+8 décembre
+15 novembre
+4 août
+22 novembre
+29 janvier
+24 juin
+2 avril
+24 août
+28 novembre
+14 octobre
+7 juillet
+19 août
+12 mars
+2 avril
+13 juin
+21 mai
+13 octobre
+13 décembre
+13 décembre
+13 décembre
+
+8
 
 8
 
 Entrée en vigueur
 
 2008 A
+2009
+2009
+2009
 2007 A
+2009
 2006
 2007
+2009
 2007
 2008
 2007
@@ -380,11 +450,40 @@ Entrée en vigueur
 2008
 2007
 2008 A
+2009
+2009
+2007
+2008
+2006
+2006
+2006
+2007
+2009
+2009 A
+2007
+2006
+2007
+2008
+2008
+2008
+2007
+2009
+2006
+2008 A
+2008
+2006
+2006
+2006
 
 6 août
+17 décembre
+15 janvier
+3 décembre
 3 octobre
+28 février
 13 mars
 26 mai
+6 janvier
 27 mai
 30 décembre
 13 décembre
@@ -393,11 +492,40 @@ Entrée en vigueur
 28 août
 8 septembre
 30 janvier
+14 juillet
+17 janvier
+19 septembre
+14 septembre
+8 juin
+15 mai
+4 février
+22 mai
+29 juillet
+24 décembre
+2 octobre
+24 février
+28 mai
+14 avril
+7 janvier
+19 février
+12 septembre
+2 octobre
+14 janvier
+21 novembre
+13 avril
+13 juin
+13 juin
+13 juin
 
 2008
+2009
+2010
+2009
 2007
+2010
 2007
 2008
+2010
 2008
 2008
 2007
@@ -406,42 +534,44 @@ Entrée en vigueur
 2008
 2007
 2009
+2009
+2010
+2007
+2008
+2007
+2007
+2007
+2008
+2009
+2009
+2007
+2007
+2008
+2009
+2009
+2009
+2007
+2009
+2007
+2008
+2009
+2007
+2007
+2007
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
-7
-
 0.518.523
 
-Protection des victimes de la guerre
+Adoption d'un signe distinctif additionnel - prot. III
 
 Etats parties
 
 Ratification
 
-Finlande
-Géorgie
-Guatemala
-Honduras
-Hongrie
-Islande
-Israël*
-Italie
-Lettonie
-Liechtenstein
-Lituanie
-Macédoine
-Mexique
-Moldova*
-Monaco
-Norvège
-Ouganda
-Paraguay
-Pays-Basa
-Antilles-néerlandaises
-Arubab
 Philippines
+République dominicaine
 République tchèque
 Saint-Marin
 Singapour
@@ -449,28 +579,8 @@ Slovaquie
 Slovénie
 Suisse
 
-14 janvier
-19 mars
-14 mars
-8 décembre
-15 novembre
-4 août
-22 novembre
-29 janvier
-2 avril
-24 août
-28 novembre
-14 octobre
-7 juillet
-19 août
-12 mars
-13 juin
-21 mai
-13 octobre
-13 décembre
-13 décembre
-13 décembre
 22 août
+1er avril
 23 mai
 22 juin
 7 juillet
@@ -483,32 +593,10 @@ Suisse
 a
 b
 
-8
-
 Entrée en vigueur
 
+2006
 2009
-2007
-2008
-2006
-2006
-2006
-2007
-2009
-2007
-2006
-2007
-2008
-2008
-2008
-2007
-2006
-2008 A
-2008
-2006
-2006
-2006
-2006
 2007
 2007
 2008
@@ -516,28 +604,8 @@ Entrée en vigueur
 2008
 2006
 
-14 juillet
-19 septembre
-14 septembre
-8 juin
-15 mai
-4 février
-22 mai
-29 juillet
-2 octobre
-24 février
-28 mai
-14 avril
-7 janvier
-19 février
-12 septembre
-14 janvier
-21 novembre
-13 avril
-13 juin
-13 juin
-13 juin
 22 février
+1er octobre
 23 novembre
 22 décembre
 7 janvier
@@ -545,28 +613,8 @@ Entrée en vigueur
 10 septembre
 14 janvier
 
+2007
 2009
-2007
-2008
-2007
-2007
-2007
-2008
-2009
-2007
-2007
-2008
-2009
-2009
-2009
-2007
-2007
-2008
-2009
-2007
-2007
-2007
-2007
 2007
 2007
 2009
@@ -583,3 +631,11 @@ Pour le Royaume en Europe.
 Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
 autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
 fonctionnement des relations constitutionnelles internes au sein du Royaume.
+
+9
+
+0.518.523
+
+10
+
+Protection des victimes de la guerre
