@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 20"
 title: "Loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi)"
 lang: "fr"
-version: "2009-06-23"
-source: "https://www.lexfind.ch/tolv/177014/fr"
+version: "2009-09-17"
+source: "https://www.lexfind.ch/tolv/177016/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31561"
 format: "pdf"
 ---
@@ -432,7 +432,7 @@ b) 1 architecte représentant les milieux professionnels de sa branche;
 c) 1 représentant d’organisation de sauvegarde du patrimoine et de l’environnement;
 d) 1 représentant des milieux immobiliers;
 e) 1 représentant des organisations de défense des locataires.
-4 A cet effet, le Conseil d'Etat désigne 4 membres titulaires supplémentaires et 4 suppléants choisis sur proposition des organisations représentatives intéressées.
+4 (12)
 Qualité pour recourir
 
 5 Ont la qualité pour recourir auprès de la commission cantonale de recours en matière administrative et du Tribunal administratif contre les décisions prises en vertu de la présente loi
@@ -490,6 +490,7 @@ faveur des locataires et de l’emploi)
 28.02.2006
 22.02.2008
 18.09.2008
+17.09.2009
 
 13.01.2001
 02.06.2001
@@ -499,6 +500,7 @@ faveur des locataires et de l’emploi)
 28.02.2006
 07.03.2009
 23.06.2009
+17.09.2009
 
 Modifications :
 1. n. : (d. : 17/5-7 >> 17/6-8) 17/5
@@ -514,3 +516,4 @@ a. : 24/3, 47
 9. n.t. : rectification selon 7C/1, B 2 05 (4)
 10. n. : (d. : 8/3 >> 8/4) 8/3, 11/4
 11. n.t. : 24/2, 45
+12. a. : rectification selon 216A/3a, B 1 01 (45/4)
