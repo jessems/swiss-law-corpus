@@ -4,8 +4,8 @@ sr: "0.108.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/44"
 title: "Protocole facultatif du 6 octobre 1999 se rapportant à la Convention sur l'élimination de toutes les formes de discrimination à l'égard des femmes"
 lang: "fr"
-version: "2008-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20081229/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20081229-fr-pdf-a.pdf"
+version: "2009-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20090918/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20090918-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvé par l’Assemblée fédérale le 20 mars 20081
 Instrument de ratification déposé par la Suisse le 29 septembre 2008
 Entré en vigueur pour la Suisse le 29 décembre 2008
 
-(Etat le 29 décembre 2008)
+(Etat le 18
+
+septembre 2009)
 
 Les Etats Parties au présent Protocole,
 notant que la Charte des Nations Unies2 réaffirme la foi dans les droits fondamentaux de l’individu, dans la dignité et la valeur de la personne humaine et dans
@@ -260,14 +262,7 @@ certifiée conforme du présent Protocole à tous les Etats visés à l’art. 2
 Convention.
 (Suivent les signatures)
 
-6
-
-Elimination de toutes les formes de discrimination à l'égard des femmes.
-Prot. facultatif
-
-0.108.1
-
-Champ d’application le 4 novembre 2008
+Champ d’application le 18 septembre 20094
 Etats parties
 
 Ratification
@@ -278,11 +273,46 @@ succession (S)
 Afrique du Sud
 Albanie
 Allemagne
+
+18 octobre
+23 juin
+15 janvier
+
+4
+
+6
+
+Entrée en vigueur
+
+2005 A
+2003 A
+2002
+
+18 janvier
+2006
+23 septembre 2003
+15 avril
+2002
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+Elimination de toutes les formes de discrimination à l'égard des femmes.
+Prot. facultatif
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
 Andorre
 Angola
 Antigua-et-Barbuda
 Argentine*
 Arménie
+Australie
 Autriche
 Azerbaïdjan
 Bangladesh*
@@ -311,20 +341,22 @@ Gabon
 Géorgie
 Grèce
 Guatemala
+Guinée-Bissau
 Hongrie
 Iles Cook
 Irlande
 Islande
 Italie
+Kazakhstan
+Kirghizistan
+Lesotho
 
-18 octobre
-23 juin
-15 janvier
 14 octobre
 1er novembre
 5 juin
 20 mars
 14 septembre
+4 décembre
 6 septembre
 1er juin
 6 septembre
@@ -353,22 +385,26 @@ Italie
 1er août
 24 janvier
 9 mai
+5 août
 22 décembre
 27 novembre
 7 septembre
 6 mars
 22 septembre
+24 août
+22 juillet
+24 septembre
+
+0.108.1
 
 Entrée en vigueur
 
-2005 A
-2003 A
-2002
 2002
 2007 A
 2006 A
 2007
 2006 A
+2008 A
 2000
 2001
 2000
@@ -397,20 +433,22 @@ Entrée en vigueur
 2002 A
 2002
 2002
+2009
 2000 A
 2007 A
 2000
 2001
 2000
+2001
+2002 A
+2004
 
-18 janvier
-23 septembre
-15 avril
 14 janvier
 1er février
 5 septembre
 20 juin
 14 décembre
+4 mars
 22 décembre
 1er septembre
 22 décembre
@@ -439,20 +477,22 @@ Entrée en vigueur
 1er novembre
 24 avril
 9 août
+5 novembre
 22 mars
 27 février
 22 décembre
 6 juin
 22 décembre
+24 novembre
+20 octobre
+24 décembre
 
-2006
-2003
-2002
 2003
 2008
 2006
 2007
 2006
+2009
 2000
 2001
 2000
@@ -481,11 +521,15 @@ Entrée en vigueur
 2002
 2002
 2002
+2009
 2001
 2008
 2000
 2001
 2000
+2001
+2002
+2004
 7
 
 0.108.1
@@ -499,9 +543,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Kazakhstan
-Kirghizistan
-Lesotho
 Libye
 Liechtenstein
 Lituanie
@@ -524,6 +565,7 @@ Nouvelle-Zélandea
 Panama
 Paraguay
 Pays-Bas
+Antilles néerlandaises
 Aruba
 Pérou
 Philippines
@@ -536,16 +578,15 @@ Royaume-Uni
 Ile de Man
 Iles Falkland
 Russie
+Rwanda
 Saint-Kitts-et-Nevis
 Saint-Marin
 Salomon, Iles
 Sénégal
 Serbie
 Slovaquie
+Slovénie
 
-24 août
-22 juillet
-24 septembre
 18 juin
 24 octobre
 5 août
@@ -569,6 +610,7 @@ Slovaquie
 14 mai
 22 mai
 22 mai
+22 mai
 9 avril
 12 novembre
 22 décembre
@@ -580,20 +622,19 @@ Slovaquie
 17 décembre
 17 décembre
 28 juillet
+15 décembre
 20 janvier
 15 septembre
 6 mai
 26 mai
 31 juillet
 17 novembre
+23 septembre
 
 8
 
 Entrée en vigueur
 
-2001
-2002 A
-2004
 2004 A
 2001
 2004
@@ -617,6 +658,7 @@ Entrée en vigueur
 2001
 2002
 2002
+2002
 2001
 2003
 2003 A
@@ -628,16 +670,15 @@ Entrée en vigueur
 2004
 2004
 2004
+2008 A
 2006 A
 2005 A
 2002 A
 2000
 2003 A
 2000
+2004
 
-24 novembre
-20 octobre
-24 décembre
 18 septembre
 24 janvier
 5 novembre
@@ -661,6 +702,7 @@ Entrée en vigueur
 14 août
 22 août
 22 août
+22 août
 9 juillet
 12 février
 22 mars
@@ -672,16 +714,15 @@ Entrée en vigueur
 17 décembre
 17 décembre
 28 octobre
+15 mars
 20 avril
 15 décembre
 6 août
 22 décembre
 31 octobre
 17 février
+23 décembre
 
-2001
-2002
-2004
 2004
 2002
 2004
@@ -704,6 +745,7 @@ Entrée en vigueur
 2001
 2001
 2002
+2005
 2002
 2001
 2004
@@ -716,12 +758,14 @@ Entrée en vigueur
 2004
 2004
 2004
+2009
 2006
 2005
 2002
 2000
 2003
 2001
+2004
 
 Elimination de toutes les formes de discrimination à l'égard des femmes.
 Prot. facultatif
@@ -733,7 +777,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Slovénie
 Sri Lanka
 Suède
 Suisse
@@ -741,13 +784,13 @@ Tanzanie
 Thaïlande
 Timor-Leste
 Tunisie
+Turkménistan
 Turquie
 Ukraine
 Uruguay
 Vanuatu
 Venezuela
 
-23 septembre
 15 octobre
 24 avril
 29 septembre
@@ -755,6 +798,7 @@ Venezuela
 14 juin
 16 avril
 23 septembre
+20 mai
 29 octobre
 26 septembre
 26 juillet
@@ -769,7 +813,6 @@ a
 
 Entrée en vigueur
 
-2004
 2002 A
 2003
 2008
@@ -777,13 +820,13 @@ Entrée en vigueur
 2000
 2003 A
 2008 A
+2009 A
 2002
 2003
 2001
 2007 A
 2002
 
-23 décembre
 15 janvier
 24 juillet
 29 décembre
@@ -791,8 +834,13 @@ Entrée en vigueur
 22 décembre
 16 juillet
 23 décembre
+20 août
+29 janvier
+26 décembre
+26 octobre
+17 août
+13 août
 
-2004
 2003
 2003
 2008
@@ -800,12 +848,8 @@ Entrée en vigueur
 2000
 2003
 2008
-
-26 décembre
-26 octobre
-17 août
-13 août
-
+2009
+2003
 2003
 2001
 2007

@@ -4,8 +4,8 @@ sr: "0.108.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/44"
 title: "Protocollo facoltativo del 6 ottobre 1999 alla Convenzione sull'eliminazione di ogni forma di discriminazione nei confronti della donna"
 lang: "it"
-version: "2008-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20081229/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20081229-it-pdf-a.pdf"
+version: "2009-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20090918/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20090918-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 20 marzo 20082
 Ratificato con strumenti depositati dalla Svizzera il 29 settembre 2008
 Entrato in vigore per la Svizzera il 29 dicembre 2008
 
-(Stato 29 dicembre 2008)
+(Stato 18 settembre 2009)
 
 Gli Stati parte al presente Protocollo,
 visto lo Statuto delle Nazioni Unite3 che riafferma la fede nei diritti fondamentali
@@ -261,7 +261,7 @@ Prot. facoltativo
 
 0.108.1
 
-Campo d’applicazione il 4 novembre 2008
+Campo d'applicazione il 18 settembre 20095
 Stati partecipanti
 
 Ratifica
@@ -277,14 +277,15 @@ Angola
 Antigua e Barbuda
 Argentina*
 Armenia
+Australia
 Austria
 Azerbaigian
 Bangladesh*
+Belarus
 Belgio*
 Belize*
-Bielorussia
 Bolivia
-Bosnia ed Erzegovina
+Bosnia e Erzegovina
 Botswana
 Brasile
 Bulgaria
@@ -294,8 +295,7 @@ Canada
 Ceca, Repubblica
 Cipro
 Colombia*
-Cook, Isole
-Corea del Sud
+Corea (Sud)
 Costa Rica
 Croazia
 Danimarca
@@ -308,10 +308,6 @@ Gabon
 Georgia
 Germania
 Grecia
-Guatemala
-Irlanda
-Islanda
-Italia
 
 23 giugno
 2003 A
@@ -323,15 +319,16 @@ Italia
 20 marzo
 2007
 14 settembre 2006 A
+4 dicembre 2008 A
 6 settembre 2000
 1° giugno
 2001
 6 settembre 2000
+3 febbraio
+2004
 17 giugno
 2004
 9 dicembre 2002 A
-3 febbraio
-2004
 27 settembre 2000
 4 settembre 2002
 21 febbraio
@@ -351,7 +348,6 @@ Italia
 2002
 23 gennaio
 2007
-27 novembre 2007 A
 18 dicembre 2006 A
 20 settembre 2001
 7 marzo
@@ -373,12 +369,6 @@ Italia
 2002
 24 gennaio
 2002
-9 maggio
-2002
-7 settembre 2000
-6 marzo
-2001
-22 settembre 2000
 
 23 settembre 2003
 14 gennaio
@@ -388,14 +378,16 @@ Italia
 20 giugno
 2007
 14 dicembre 2006
+4 marzo
+2009
 22 dicembre 2000
 1° settembre 2001
 22 dicembre 2000
+3 maggio
+2004
 17 settembre 2004
 9 marzo
 2003
-3 maggio
-2004
 27 dicembre 2000
 4 dicembre 2002
 21 maggio
@@ -414,8 +406,6 @@ Italia
 2002
 23 aprile
 2007
-27 febbraio
-2008
 18 gennaio
 2007
 20 dicembre 2001
@@ -437,12 +427,12 @@ Italia
 2002
 24 aprile
 2002
-9 agosto
-2002
-22 dicembre 2000
-6 giugno
-2001
-22 dicembre 2000
+
+5
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 7
 
 0.108.1
@@ -456,7 +446,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Kazakistan
+Guatemala
+Guinea-Bissau
+Irlanda
+Islanda
+Isole Cook
+Italia
+Kazakstan
 Kirghizistan
 Lesotho
 Libia
@@ -471,7 +467,7 @@ Messico
 Moldova
 Mongolia
 Montenegro
-Mozambico
+Monzambico
 Namibia
 Nepal
 Niger
@@ -479,27 +475,27 @@ Nigeria
 Norvegia
 Nuova Zelandaa
 Paesi Bassi
+Antille olandesi
 Aruba
 Panama
 Paraguay
-Peru
+Perù
 Polonia
 Portogallo
 Regno Unito
-Falkland, Isole
-Man, Isola di
+Isola di Man
+Isole Falkland
 Romania
+Ruanda
 Russia
 Saint Kitts e Nevis
-Salomone, Isole
-San Marino
-Senegal
-Serbia
-Slovacchia
-Slovenia
-Spagna
-Sri Lanka
 
+9 maggio
+5 agosto
+7 settembre
+6 marzo
+27 novembre
+22 settembre
 24 agosto
 22 luglio
 24 settembre
@@ -524,6 +520,7 @@ Sri Lanka
 7 settembre
 22 maggio
 22 maggio
+22 maggio
 9 maggio
 14 maggio
 9 aprile
@@ -533,21 +530,20 @@ Sri Lanka
 17 dicembre
 17 dicembre
 25 agosto
+15 dicembre
 28 luglio
 20 gennaio
-6 maggio
-15 settembre
-26 maggio
-31 luglio
-17 novembre
-23 settembre
-6 luglio
-15 ottobre
 
 8
 
 Entrata in vigore
 
+2002
+2009
+2000
+2001
+2007 A
+2000
 2001
 2002 A
 2004
@@ -563,13 +559,14 @@ Entrata in vigore
 2006 A
 2002
 2006 S
-2008
+2008 A
 2000
 2007
 2004 A
 2004
 2002
 2000
+2002
 2002
 2002
 2001
@@ -581,17 +578,16 @@ Entrata in vigore
 2004
 2004
 2003
+2008 A
 2004
 2006 A
-2002 A
-2005 A
-2000
-2003 A
-2000
-2004
-2001
-2002 A
 
+9 agosto
+5 novembre
+22 dicembre
+6 giugno
+27 febbraio
+22 dicembre
 24 novembre
 20 ottobre
 24 dicembre
@@ -616,6 +612,7 @@ Entrata in vigore
 22 dicembre
 22 agosto
 22 agosto
+22 agosto
 9 agosto
 14 agosto
 9 luglio
@@ -625,17 +622,16 @@ Entrata in vigore
 17 dicembre
 17 dicembre
 25 novembre
+15 marzo
 28 ottobre
 20 aprile
-6 agosto
-15 dicembre
-22 dicembre
-31 ottobre
-17 febbraio
-23 dicembre
-6 ottobre
-15 gennaio
 
+2002
+2009
+2000
+2001
+2008
+2000
 2001
 2002
 2004
@@ -659,6 +655,7 @@ Entrata in vigore
 2002
 2000
 2002
+2005
 2002
 2001
 2001
@@ -669,16 +666,9 @@ Entrata in vigore
 2004
 2004
 2003
+2009
 2004
 2006
-2002
-2005
-2000
-2003
-2001
-2004
-2001
-2003
 
 Eliminazione di ogni forma di discriminazione nei confronti della donna.
 Prot. facoltativo
@@ -690,20 +680,37 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Salomone, Isole
+San Marino
+Senegal
+Serbia
+Slovacchia
+Slovenia
+Spagna
+Sri Lanka
 Sudafrica
 Svezia
 Svizzera
 Tanzania
 Thailandia
-Timor Est
+Timor-Leste
 Tunisia
 Turchia
+Turkmenistan
 Ucraina
 Ungheria
 Uruguay
 Vanuatu
 Venezuela
 
+6 maggio
+15 settembre
+26 maggio
+31 luglio
+17 novembre
+23 settembre
+6 luglio
+15 ottobre
 18 ottobre
 24 aprile
 29 settembre
@@ -712,20 +719,25 @@ Venezuela
 16 aprile
 23 settembre
 29 ottobre
+20 maggio
 26 settembre
 22 dicembre
 26 luglio
 17 maggio
 13 maggio
 
-*
-
-a
-
 0.108.1
 
 Entrata in vigore
 
+2002 A
+2005 A
+2000
+2003 A
+2000
+2004
+2001
+2002 A
 2005 A
 2003
 2008
@@ -734,12 +746,21 @@ Entrata in vigore
 2003 A
 2008 A
 2002
+2009 A
 2003
 2000 A
 2001
 2007 A
 2002
 
+6 agosto
+15 dicembre
+22 dicembre
+31 ottobre
+17 febbraio
+23 dicembre
+6 ottobre
+15 gennaio
 18 gennaio
 24 luglio
 29 dicembre
@@ -747,7 +768,22 @@ Entrata in vigore
 22 dicembre
 16 luglio
 23 dicembre
+29 gennaio
+20 agosto
+26 dicembre
+22 marzo
+26 ottobre
+17 agosto
+13 agosto
 
+2002
+2005
+2000
+2003
+2001
+2004
+2001
+2003
 2006
 2003
 2008
@@ -755,25 +791,20 @@ Entrata in vigore
 2000
 2003
 2008
-
-26 dicembre
-22 marzo
-26 ottobre
-17 agosto
-13 agosto
-
+2003
+2009
 2003
 2001
 2001
 2007
 2002
 
-Riserve e dichiarazioni.
+* Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet delle Nazioni unite: http://treaties.un.org/ oppure
-ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
-internazionali, 3003 Berna.
-Il Prot. non si applica a Tokelau.
+può essere consultato sul sito Internet delle Nazioni unite: http://treaties.un.org/
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP),
+Sezione Trattati internazionali, 3003 Berna.
+a Il Prot. non si applica a Tokelau.
 
 9
 
