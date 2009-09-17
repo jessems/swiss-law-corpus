@@ -4,8 +4,8 @@ sr: "0.108.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/44"
 title: "Fakultativprotokoll vom 6. Oktober 1999 zum Übereinkommen zur Beseitigung jeder Form von Diskriminierung der Frau"
 lang: "de"
-version: "2008-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20081229/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20081229-de-pdf-a.pdf"
+version: "2009-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20090918/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-44-20090918-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. März 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 29. September 2008
 In Kraft getreten für die Schweiz am 29. Dezember 2008
 
-(Stand am 29. Dezember 2008)
+(Stand am 18. September 2009)
 
 Die Vertragsstaaten dieses Protokolls,
 im Hinblick darauf, dass die Charta der Vereinten Nationen3 den Glauben an die
@@ -263,13 +263,12 @@ Vereinten Nationen hinterlegt.
 
 Beseitigung jeder Form von Diskriminierung der Frau – Fakultativprot.
 
-Geltungsbereich am 4. November 20085
+Geltungsbereich am 18. September 20095
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -280,6 +279,7 @@ Antigua und Barbuda
 Argentinien*
 Armenien
 Aserbaidschan
+Australien
 Bangladesch*
 Belarus
 Belgien*
@@ -302,6 +302,7 @@ Gabun
 Georgien
 Griechenland
 Guatemala
+Guinea-Bissau
 Irland
 Island
 Italien
@@ -309,9 +310,6 @@ Kamerun
 Kanada
 Kasachstan
 Kirgisistan
-Kolumbien*
-Korea (Süd-)
-Kroatien
 
 23. Juni
 2003 B
@@ -325,6 +323,7 @@ Kroatien
 14. September 2006 B
 1. Juni
 2001
+4. Dezember 2008 B
 6. September 2000
 3. Februar
 2004
@@ -360,6 +359,8 @@ Kroatien
 2002
 9. Mai
 2002
+5. August
+2009
 7. September 2000
 6. März
 2001
@@ -372,11 +373,6 @@ Kroatien
 2001
 22. Juli
 2002 B
-23. Januar
-2007
-18. Dezember 2006 B
-7. März
-2001
 
 23. September 2003
 14. Januar
@@ -388,6 +384,8 @@ Kroatien
 2007
 14. Dezember 2006
 1. September 2001
+4. März
+2009
 22. Dezember 2000
 3. Mai
 2004
@@ -421,6 +419,7 @@ Kroatien
 2002
 9. August
 2002
+5. November 2009
 22. Dezember 2000
 6. Juni
 2001
@@ -432,12 +431,6 @@ Kroatien
 24. November 2001
 20. Oktober
 2002
-23. April
-2007
-18. Januar
-2007
-7. Juni
-2001
 
 5
 
@@ -454,11 +447,13 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kolumbien*
+Korea (Süd-)
+Kroatien
 Lesotho
 Libyen
 Liechtenstein
@@ -478,6 +473,7 @@ Nepal
 Neuseelanda
 Niederlande
 Aruba
+Niederländische Antillen
 Niger
 Nigeria
 Norwegen
@@ -488,6 +484,7 @@ Peru
 Philippinen
 Polen
 Portugal
+Ruanda
 Rumänien
 Russland
 Salomoninseln
@@ -497,12 +494,12 @@ Schweiz
 Senegal
 Serbien
 Slowakei
-Slowenien
-Spanien
-Sri Lanka
-St. Kitts und Nevis
-Südafrika
 
+23. Januar
+2007
+18. Dezember 2006 B
+7. März
+2001
 24. September 2004
 18. Juni
 2004 B
@@ -537,6 +534,8 @@ Südafrika
 2002
 22. Mai
 2002
+22. Mai
+2002
 30. September 2004 B
 22. November 2004
 5. März
@@ -552,6 +551,7 @@ Südafrika
 22. Dezember 2003 B
 26. April
 2002
+15. Dezember 2008 B
 25. August
 2003
 28. Juli
@@ -567,16 +567,13 @@ Südafrika
 31. Juli
 2003 B
 17. November 2000
-23. September 2004
-6. Juli
-2001
-15. Oktober
-2002 B
-20. Januar
-2006 B
-18. Oktober
-2005 B
 
+23. April
+2007
+18. Januar
+2007
+7. Juni
+2001
 24. Dezember 2004
 18. September 2004
 24. Januar
@@ -609,6 +606,8 @@ Südafrika
 2002
 22. August
 2002
+22. August
+2005
 30. Dezember 2004
 22. Februar
 2005
@@ -627,6 +626,8 @@ Südafrika
 2004
 26. Juli
 2002
+15. März
+2009
 25. November 2003
 28. Oktober
 2004
@@ -641,15 +642,6 @@ Südafrika
 2003
 17. Februar
 2001
-23. Dezember 2004
-6. Oktober
-2001
-15. Januar
-2003
-20. April
-2006
-18. Januar
-2006
 
 8
 
@@ -661,17 +653,22 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Slowenien
+Spanien
+Sri Lanka
+St. Kitts und Nevis
+Südafrika
 Tansania
 Thailand
 Timor-Leste
 Tschechische Republik
 Tunesien
 Türkei
+Turkmenistan
 Ukraine
 Ungarn
 Uruguay
@@ -682,6 +679,15 @@ Falklandinseln
 Insel Man
 Zypern
 
+23. September 2004
+6. Juli
+2001
+15. Oktober
+2002 B
+20. Januar
+2006 B
+18. Oktober
+2005 B
 12. Januar
 2006 B
 14. Juni
@@ -693,6 +699,8 @@ Zypern
 23. September 2008 B
 29. Oktober
 2002
+20. Mai
+2009 B
 26. September 2003
 22. Dezember 2000 B
 26. Juli
@@ -707,6 +715,15 @@ Zypern
 26. April
 2002
 
+23. Dezember 2004
+6. Oktober
+2001
+15. Januar
+2003
+20. April
+2006
+18. Januar
+2006
 12. April
 2006
 22. Dezember 2000
@@ -715,11 +732,10 @@ Zypern
 26. Mai
 2001
 23. Dezember 2008
-
-*
-
-a
-
+29. Januar
+2003
+20. August
+2009
 26. Dezember 2003
 22. März
 2001
@@ -736,9 +752,13 @@ a
 26. Juli
 2002
 
+*
+
+a
+
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Protokoll ist nicht auf Tokelau anwendbar.
