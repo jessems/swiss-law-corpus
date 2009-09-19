@@ -3,84 +3,89 @@ jurisdiction: "BS"
 number: "164.160"
 title: "Verordnung über die Beschleunigung und die Verzögerung des Stufenaufstiegs gemäss § 10 des Lohngesetzes"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/12356/de"
+version: "2009-09-20"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/164.160/versions/4770/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3095"
-format: "pdf"
+format: "lexwork"
 ---
 
-Veränderung des Stufenaufstiegs: V
-
 164.160
 
-Verordnung über die Beschleunigung und die Verzögerung
-des Stufenaufstiegs gemäss § 10 des Lohngesetzes
-Vom 14. November 2000
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 10 des
-Gesetzes betreffend Einreihung und Entlöhnung der Mitarbeiterinnen
-und Mitarbeiter des Kantons Basel-Stadt (Lohngesetz) vom 18. Januar
-19951), erlässt folgende Verordnung:
-Grundsatz
-§ 1. Die Anstellungsbehörde kann für einzelne Mitarbeiterinnen
-oder Mitarbeiter bei nachhaltig ausgezeichneten Leistungen oder längerwährend ungenügenden Leistungen Abweichungen vom regulären
-Stufenaufstieg gemäss § 4 Lohngesetz verfügen.
-Geltungsbereich
-§ 2. Abweichungen vom regulären Stufenaufstieg können bei allen
-Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt – unabhängig von Anstellungsverhältnis oder Beschäftigungsgrad – verfügt
-werden.
-Kriterien für die Beschleunigung des Stufenaufstiegs
-§ 3.2) Bei Mitarbeiterinnen und Mitarbeitern, die während mindestens zwei Beurteilungsperioden ausgezeichnete Leistungen erbringen, kann der Stufenwert des ordentlichen Lohns um eine oder zwei zusätzliche Jahresstufen erhöht werden.
-Kriterien für die Verweigerung des Stufenaufstiegs
-§ 4.3) Bei Mitarbeiterinnen und Mitarbeitern, die während mindestens zwei Beurteilungsperioden ungenügende Leistungen erbracht
-haben, kann der automatische Stufenanstieg verweigert werden.
-2
-Die Mitarbeiterin oder der Mitarbeiter muss im Zusammenhang mit
-der ungenügenden Qualifikation auf die mögliche Verweigerung des
-Stufenaufstiegs im Anschluss an das nächstfolgende Mitarbeitergespräch bei weiterhin ungenügender Leistung hingewiesen werden.
+Verordnung über die Beschleunigung und die Verzögerung des Stufenaufstiegs gemäss § 10 des Lohngesetzes
 
-1)
+Vom 1. September 2009 (Stand 20. September 2009)
 
-SG 164.100.
-§§ 3 und 6 samt Titel in der Fassung des RRB vom 20. 3. 2007 (wirksam seit 1. 7.
-2007).
-3)
-§ 4 Abs. 1 in der Fassung des RRB vom 20. 3. 2007 (wirksam seit 1. 7. 2007).
-2)
+Der Regierungsrat des Kantons Basel-Stadt,
 
-1
-1. 10. 2007 77
+gestützt auf § 10 des Gesetzes betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt (Lohngesetz) vom 18. Januar 1995[^1],
 
-164.160
+beschliesst:
 
-Staatspersonal: Lohn und Entschädigungen
+###### § 1 Zuständigkeit
 
-Leistungsbeurteilung
-§ 5. Die Beurteilung der Leistung erfolgt auf der Basis eines schriftlich festgehaltenen Mitarbeitergesprächs, bzw. bei Lehrpersonen auf
-Grund eines analogen Instruments.
-Antrag auf Abweichung vom regulären Stufenaufstieg
-§ 6.4) Die Abweichung vom regulären Stufenaufstieg erfolgt durch
-Verfügung der Anstellungsbehörde aufgrund eines schriftlich begründeten Antrags der bzw. des direkten Vorgesetzten.
-2
-Bei Abweichungen vom regulären Stufenanstieg ist die Gleichbehandlung von Frauen und Männern sowie von Mitarbeitenden in tiefen
-und hohen Lohnklassen zu beachten.
-3
-Der zuständige dezentrale Personaldienst überprüft die Einhaltung
-der Vorgaben und der Gleichbehandlung und interveniert bei deren
-Nichtbeachtung.
-Anspruch auf Beschleunigung des Stufenaufstiegs
-§ 7. Es besteht kein Anspruch auf Gewährung eines beschleunigten
-Stufenaufstiegs.
-Berichtswesen
-§ 8. Der Zentrale Personaldienst erhebt verwaltungsweit die Daten
-über die verfügten Abweichungen vom Stufenaufstieg und berichtet
-darüber jährlich an den Regierungsrat.
-Wirksamkeit
-§ 9. Diese Verordnung ist zu publizieren; sie wird sofort wirksam.5)
+<sup>1</sup> Die Departementsvorstehenden[^2] können für einzelne Mitarbeiterinnen oder Mitarbeiter bei nachhaltig ausgezeichneten Leistungen oder längerwährend ungenügenden Leistungen Abweichungen vom regulären Stufenaufstieg gemäss § 4 Lohngesetz vornehmen.
 
-4)
-5)
+<sup>2</sup> Die Departementsvorstehenden können die Befugnis, Abweichungen vom regulären Stufenaufstieg vorzunehmen, den Anstellungsbehörden übertragen.
 
-2
+###### § 2 Grundsatz
 
-§ 6 samt Titel: Siehe Fussnote 2.
-Wirksam seit 19. 11. 2000.
+<sup>1</sup> Abweichungen vom regulären Stufenaufstieg können bei allen Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt – unabhängig von Anstellungsverhältnis oder Beschäftigungsgrad – vorgenommen werden.
+
+<sup>2</sup> Die Entscheide sind zu begründen.
+
+###### § 3 Kriterien für die Beschleunigung des Stufenaufstiegs
+
+<sup>1</sup> Bei Mitarbeiterinnen und Mitarbeitern, die während mindestens zwei Beurteilungsperioden ausgezeichnete Leistungen erbringen, kann der Stufenwert des ordentlichen Lohns um eine oder zwei zusätzliche Jahresstufen erhöht werden.
+
+<sup>2</sup> Es besteht kein Anspruch auf Gewährung eines beschleunigten Stufenaufstiegs.
+
+###### § 4 Kriterien für die Verweigerung des Stufenaufstiegs
+
+<sup>1</sup> Bei Mitarbeiterinnen und Mitarbeitern, die während mindestens zwei Beurteilungsperioden ungenügende Leistungen erbracht haben, kann der automatische Stufenanstieg verweigert werden.
+
+<sup>2</sup> Die Mitarbeiterin oder der Mitarbeiter muss im Zusammenhang mit der ungenügenden Qualifikation auf die mögliche Verweigerung des Stufenaufstiegs im Anschluss an das nächstfolgende Mitarbeitergespräch bei weiterhin ungenügender Leistung hingewiesen werden.
+
+###### § 5 Leistungsbeurteilung
+
+<sup>1</sup> Die Beurteilung der Leistung erfolgt auf der Basis eines schriftlich festgehaltenen Mitarbeitergesprächs, bzw. bei Lehrpersonen auf Grund eines analogen Instruments.
+
+###### § 6 Antrag auf Abweichung vom regulären Stufenaufstieg
+
+<sup>1</sup> Die Abweichung vom regulären Stufenaufstieg wird von den Departementsvorstehenden oder den Anstellungsbehörden aufgrund eines schriftlich begründeten Antrags der bzw. des direkten Vorgesetzten vorgenommen.
+
+<sup>2</sup> Eine Verweigerung des ordentlichen Stufenaufstiegs erfolgt mittels Verfügung.
+
+###### § 7 Gleichbehandlung
+
+<sup>1</sup> Bei Abweichungen vom regulären Stufenanstieg ist die Gleichbehandlung von Frauen und Männern sowie von Mitarbeitenden in tiefen und hohen Lohnklassen zu beachten.
+
+###### § 8 Überprüfung
+
+<sup>1</sup> Der zuständige dezentrale Personaldienst überprüft die Einhaltung der Vorgaben und der Gleichbehandlung und interveniert bei deren Nichtbeachtung.
+
+###### § 9 Berichtswesen
+
+<sup>1</sup> HR Basel-Stadt[^3] erhebt verwaltungsweit die Daten über die verfügten Abweichungen vom Stufenaufstieg und berichtet darüber jährlich an den Regierungsrat.
+
+###### § 10 Schlussbestimmung
+
+<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^4] Auf den gleichen Zeitpunkt wird die Verordnung über die Beschleunigung und die Verzögerung des Stufenaufstiegs gemäss § 10 des Lohngesetzes vom 14. November 2000 aufgehoben.
+
+KB 19.09.2009
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 01.09.2009 | 20.09.2009 | Erlass | Erstfassung | KB 19.09.2009 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.09.2009 | 20.09.2009 | Erstfassung | KB 19.09.2009 |
+
+[^1]: SG 164.100.
+[^2]: § 1 Abs. 1: In den selbständigen Anstalten (z.B. BVB, IWB) entscheidet die Geschäftsleitung. Bei den Gerichten entscheidet der/die jeweilige Vorsitzende Präsident/in (Fussnote ist Bestandteil des Erlasses).
+[^3]: Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10. 2018.
+[^4]: Wirksam seit 20. 9. 2009.
