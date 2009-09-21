@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.250.1"
 title: "Règlement d'utilisation du fonds cantonal des eaux"
 lang: "fr"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/60353/fr"
+version: "2009-09-22"
+source: "https://www.lexfind.ch/tolv/60354/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11420"
 format: "pdf"
 ---
@@ -16,11 +16,9 @@ novembre
 
 Règlement
 d'utilisation du fonds cantonal des eaux (RUFCE)1)
-§
 
 Etat au
-er
-1 juin 2009
+22 septembre 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 2)
@@ -30,9 +28,7 @@ vu la loi sur le fonds cantonal des eaux, du 23 juin 1999 ;
 vu la loi sur les eaux, du 24 mars 1953
 4)
 vu la loi sur la protection des eaux, du 15 octobre 1984 ;
-er
-5)
-vu la loi sur les subventions, du 1 février 1999 ;
+vu la loi sur les subventions, du 1er février 19995);
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
 territoire,
 arrête:
@@ -41,7 +37,12 @@ CHAPITRE PREMIER
 Dispositions générales
 Buts
 
-Article premier6) 1Conformément à la législation, le fonds cantonal des eaux
+6)
+
+1
+
+Article premier
+Conformément à la législation, le fonds cantonal des eaux
 (ci-après: le fonds) est destiné à financer les études, les mesures
 d'organisation du territoire, les ouvrages et installations nécessaires à:
 a) l'alimentation en eau potable;
@@ -56,7 +57,8 @@ Département
 
 Art. 2 1Le Département de la gestion du territoire (ci-après: le département)
 est chargé de l'exécution de la loi sur le fonds cantonal des eaux, du 23 juin
-19997) (ci-après: la loi) et du présent règlement.
+7)
+1999 (ci-après: la loi) et du présent règlement.
 2
 
 Le département est l'autorité compétente, au sens de la loi sur les
@@ -83,7 +85,7 @@ domaines de l'adduction d'eau et dans celui des eaux usées, en particulier les
 
 Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
 o
-§FO 1999 N 93
+FO 1999 N 93
 2)
 RSN 731.250
 3)
@@ -444,8 +446,8 @@ réservoirs ....................................................................
 20%
 
 Teneur selon A du 6 septembre 2000 (FO 2000 N° 69)
-Teneur selon A du 6 septembre 2000 (FO 2000 N° 69) et selon A du 13 mai 2009 (FO 2009
-N° 19)
+Teneur selon A du 6 septembre 2000 (FO 2000 N° 69), A du 13 mai 2009 (FO 2009 N° 19)
+et A du 22 septembre 2009 (FO 2009 N° 38)
 
 5
 
@@ -472,8 +474,7 @@ mise en place de réseaux de secours d'intérêt régional...........
 
 d)
 
-stations de pompage d'accélération de ......................................
-15 à 25%
+Abrogé
 
 4. Divers:
 a)
@@ -585,8 +586,8 @@ j)
 
 Abrogée
 
-Teneur selon A du 6 septembre 2000 (FO 2000 N° 69) et selon A du 13 mai 2009 (FO 2009
-N° 19)
+Teneur selon A du 6 septembre 2000 (FO 2000 N° 69), A du 13 mai 2009 (FO 2009 N° 19)
+et A du 22 septembre 2009 (FO 2009 N° 38)
 
 731.250.1
 2. Etablissement et révision des plans généraux d'évacuation des eaux
@@ -645,7 +646,7 @@ Abrogée
 20%
 20%
 
-30%
+40%
 
 4. Travaux visant à séparer les eaux claires des eaux usées et à traiter les
 eaux pluviales:
@@ -680,17 +681,10 @@ eaux pluviales .................................................................
 
 30%
 
-5. Les bassins de rétention et les ouvrages de traitement des eaux
-pluviales ....................................................................................
-
-30%
-
+5. Abrogé
 2
 
-Exceptionnellement, une subvention complémentaire peut être accordée aux
-communes qui doivent supporter des frais particulièrement élevés; toutefois, la
-subvention cantonale ne peut être supérieure à 60% des frais ou la somme
-des subventions fédérales et cantonales à 90%.
+Abrogé
 
 7
 
