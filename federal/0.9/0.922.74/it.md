@@ -4,8 +4,8 @@ sr: "0.922.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072"
 title: "Convenzione internazionale del 2 dicembre 1946 che regola la caccia alla balena (con All.)"
 lang: "it"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20081205/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20081205-it-pdf-a.pdf"
+version: "2009-09-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20090922/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20090922-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 4 marzo 19802
 Adesione svizzera notificata il 29 maggio 1980
 Entrata in vigore per la Svizzera il 29 maggio 1980
 
-(Stato 5 dicembre 2008)
+(Stato 22 settembre 2009)
 
 I Governi, i cui rappresentanti debitamente autorizzati hanno firmato la presente
 Convenzione,
@@ -44,8 +44,6 @@ il 18 giugno 1937, e dei protocolli del medesimo, firmati a Londra il 24 giugno 
 e il 26 novembre 1945 e,
 Avendo deciso di conchiudere una convenzione destinata ad assicurare la conservazione appropriata delle popolazioni di balene e desiderando offrire all’industria
 baleniera la possibilità di svilupparsi in maniera metodica,
-Hanno convenuto quanto segue:
-
 RU 1980 1072; FF 1979 III 603
 1
 Traduzione dal testo originale inglese.
@@ -58,6 +56,7 @@ Art. 1 del DF del 4 mar. 1980 (RU 1980 1071)
 
 Caccia
 
+Hanno convenuto quanto segue:
 Art. I
 1. La presente Convenzione comprende l’allegato che ne è parte integrante. Qualsiasi riferimento alla «Convenzione» concerne parimenti l’allegato, sia nella
 ver-sione attuale, sia nella versione eventualmente modificata giusta le disposizioni
@@ -95,8 +94,6 @@ periti o consulenti.
 elaborerà il suo regolamento interno. Essa deciderà alla maggioranza semplice dei
 membri votanti; tuttavia, la maggioranza di tre quarti dei membri votanti sarà richiesta per le decisioni prese in virtù dell’articolo V. Il regolamento interno potrà disporre che le decisioni siano prese anche fuori seduta.
 3. La Commissione potrà designare il proprio segretario e il proprio personale.
-4. La Commissione potrà creare, facendo capo ai propri membri, periti e consulenti,
-tutti i comitati che riterrà opportuni per adempiere le funzioni demandabili.
 
 3
 4
@@ -112,6 +109,8 @@ Regolamentazione della caccia alla balena. Conv. internaz.
 
 0.922.74
 
+4. La Commissione potrà creare, facendo capo ai propri membri, periti e consulenti,
+tutti i comitati che riterrà opportuni per adempiere le funzioni demandabili.
 5. Ogni Governo determinerà e assumerà le spese del suo rappresentante nella
 Commissione, come anche quelle dei periti e consulenti che l’accompagneranno.
 6. Dato che talune istituzioni specializzate dell’Organizzazione delle Nazioni Unite
@@ -151,16 +150,10 @@ scientifici o altre informazioni pertinenti sulle balene e la caccia alla balena
 Art. V
 1.5 La Commissione potrà modificare di quando in quando le disposizioni dell’allegato adottando, per quanto attiene alla conservazione e all’utilizzazione delle risorse
 baleniere, regolamenti concernenti:
-
+a)
 5
 
-a)
-
 le specie protette e non protette;
-
-b)
-
-le stagioni autorizzate e vietate;
 
 Modificato dal Prot. del 19 nov. 1956 alla Conv. internazionale che regola la caccia alla
 balena.
@@ -170,6 +163,10 @@ balena.
 0.922.74
 
 Caccia
+
+b)
+
+le stagioni autorizzate e vietate;
 
 c)
 
@@ -226,6 +223,9 @@ e degli interessi dell’industria baleniera.
 3. Una modificazione siffatta entrerà in vigore, nei confronti dei Governi contraenti,
 novanta giorni dopo la data di notificazione da parte della Commissione a ciascun
 Governo contraente; tuttavia
+
+4
+
 a)
 
 se un Governo presenta alla Commissione un’obiezione contro la modificazione nel termine menzionato, la sua entrata in vigore nei confronti dei
@@ -248,13 +248,11 @@ revoche d’obiezioni ai Governi contraenti, ciascuno di questi essendo tenuto
 a confermare la ricezione delle notificazioni relative alle modificazioni,
 obiezioni o revoche d’obiezioni.
 
-4. Nessuna modificazione entrerà in vigore innanzi il 1° luglio 1949.
-4
-
 Regolamentazione della caccia alla balena. Conv. internaz.
 
 0.922.74
 
+4. Nessuna modificazione entrerà in vigore innanzi il 1° luglio 1949.
 Art. VI
 La Commissione potrà formulare, di quando in quando, in favore di uno qualsiasi o
 di tutti i Governi contraenti, raccomandazioni circa le questioni riguardanti sia le
@@ -289,8 +287,6 @@ potere per procurarsele.
 Art. IX
 1. Ogni Governo contraente adotterà tutti i provvedimenti utili per assicurare
 l’applicazione delle disposizioni della presente Convenzione e punire le infrazioni
-commesse nel corso d’operazioni effettuate da persone o navi sottoposte alla sua
-giurisdizione.
 
 5
 
@@ -298,6 +294,8 @@ giurisdizione.
 
 Caccia
 
+commesse nel corso d’operazioni effettuate da persone o navi sottoposte alla sua
+giurisdizione.
 2. Nessun premio, o altro incentivo commisurato ai risultati del lavoro, verrà versato
 ai cannonieri e agli equipaggi delle baleniere per ogni balena la cui cattura è vietata
 dalla presente Convenzione.
@@ -333,7 +331,6 @@ Governi contraenti potrà, entro un mese dalla data in cui avrà ricevuto, dal G
 depositario, copia della detta notificazione, rendere noto il suo recesso secondo la
 medesima procedura, e la Convenzione cesserà di valere nei suoi confronti a contare
 dal 30 giugno dello stesso anno.
-La presente Convenzione recherà la data nella quale essa è aperta alla firma, e rimarrà aperta alla firma per un periodo di quattordici giorni dopo tale data.
 
 6
 
@@ -341,6 +338,7 @@ Regolamentazione della caccia alla balena. Conv. internaz.
 
 0.922.74
 
+La presente Convenzione recherà la data nella quale essa è aperta alla firma, e rimarrà aperta alla firma per un periodo di quattordici giorni dopo tale data.
 In fede di che i sottoscritti, debitamente autorizzati, hanno firmato la presente
 Convenzione.
 Fatto a Washington il 2 dicembre 1946, in lingua inglese, l’originale dovendo essere
@@ -369,7 +367,7 @@ all’Ufficio veterinario federale, 3000 Berna 6 (RU 1980 1072, 1982 168, 2003 3
 
 Regolamentazione della caccia alla balena. Conv. internaz.
 
-Campo d’applicazione il 5 dicembre 20087
+Campo d’applicazione il 22 settembre 20097
 Stati partecipanti
 
 Ratifica
@@ -383,8 +381,10 @@ Belgio
 Belize
 Benin
 Brasile**
+Bulgaria
 Cambogia
 Camerun
+Ceca, Repubblica
 Cile* **
 Cina*
 Hong Kong
@@ -396,12 +396,16 @@ Côte d’Ivoire
 Croazia
 Danimarca
 Dominica
+Dominicana, Repubblica
 Ecuador
+Eritrea
+Estonia
 Finlandia
 Francia**
 Gabon
 Gambia
 Germania**
+Ghana
 Giappone
 Grecia
 Grenada
@@ -409,11 +413,6 @@ Guatemala
 Guinea
 Guinea-Bissau
 India
-Irlanda
-Islanda*
-Isole Marshall
-Israele
-Italia**
 
 21 luglio
 18 maggio
@@ -423,8 +422,10 @@ Italia**
 17 giugno
 26 aprile
 4 gennaio
+10 agosto
 1° giugno
 14 giugno
+26 gennaio
 6 luglio
 24 settembre
 3 giugno
@@ -436,12 +437,16 @@ Italia**
 10 gennaio
 23 maggio
 18 giugno
+30 luglio
 10 maggio
+10 ottobre
+7 gennaio
 23 febbraio
 3 dicembre
 8 maggio
 17 maggio
 2 luglio
+17 luglio
 21 aprile
 16 maggio
 7 aprile
@@ -449,11 +454,6 @@ Italia**
 21 giugno
 29 maggio
 9 marzo
-2 gennaio
-10 ottobre
-1° giugno
-7 giugno
-12 febbraio
 
 7
 
@@ -467,7 +467,9 @@ Entrata in vigore
 2003 A
 2002 A
 1974 A
+2009 A
 2006 A
+2005 A
 2005 A
 1979
 1980 A
@@ -480,12 +482,16 @@ Entrata in vigore
 2007 A
 1950
 1992 A
+2008 A
 2007 A
+2007 A
+2009 A
 1983 A
 1948
 2002
 2005 A
 1982 A
+2009 A
 1951 A
 2007 A
 1993 A
@@ -493,11 +499,6 @@ Entrata in vigore
 2000 A
 2007 A
 1981 A
-1985 A
-2002 A
-2006 A
-2006 A
-1998 A
 
 21 luglio
 18 maggio
@@ -507,8 +508,10 @@ Entrata in vigore
 17 giugno
 26 aprile
 4 gennaio
+10 agosto
 1° giugno
 14 giugno
+26 gennaio
 6 luglio
 24 settembre
 1° luglio
@@ -520,12 +523,16 @@ Entrata in vigore
 10 gennaio
 23 maggio
 18 giugno
+30 luglio
 10 maggio
+10 ottobre
+7 gennaio
 23 febbraio
 3 dicembre
 8 maggio
 17 maggio
 2 luglio
+17 luglio
 21 aprile
 16 maggio
 7 aprile
@@ -533,11 +540,6 @@ Entrata in vigore
 21 giugno
 29 maggio
 9 marzo
-2 gennaio
-10 ottobre
-1° giugno
-7 giugno
-12 febbraio
 
 1982
 1960
@@ -547,7 +549,9 @@ Entrata in vigore
 2003
 2002
 1974
+2009
 2006
+2005
 2005
 1979
 1980
@@ -560,12 +564,16 @@ Entrata in vigore
 2007
 1950
 1992
+2008
 2007
+2007
+2009
 1983
 1948
 2002
 2005
 1982
+2009
 1951
 2007
 1993
@@ -573,11 +581,6 @@ Entrata in vigore
 2000
 2007
 1981
-1985
-2002
-2006
-2006
-1998
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
@@ -593,6 +596,11 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Irlanda
+Islanda*
+Isole Marshall
+Israele
+Italia**
 Kenya
 Kiribati
 Laos
@@ -615,6 +623,7 @@ Aruba
 Palau
 Panama
 Perù* **
+Polonia
 Portogallo
 Regno Unito* **
 Romania
@@ -632,11 +641,12 @@ Stati Uniti
 Sudafrica
 Suriname
 Svezia**
-Svizzera
-Tanzania
-Togo
-Tuvalu
 
+2 gennaio
+10 ottobre
+1° giugno
+7 giugno
+12 febbraio
 2 dicembre
 28 dicembre
 22 maggio
@@ -659,6 +669,7 @@ Tuvalu
 8 maggio
 12 giugno
 18 giugno
+17 aprile
 14 maggio
 17 giugno
 9 aprile
@@ -676,15 +687,16 @@ Tuvalu
 5 maggio
 14 luglio
 15 giugno
-29 maggio
-23 giugno
-15 giugno
-30 giugno
 
 10
 
 Entrata in vigore
 
+1985 A
+2002 A
+2006 A
+2006 A
+1998 A
 1981 A
 2004 A
 2007 A
@@ -707,6 +719,7 @@ Entrata in vigore
 2002
 2001
 1979
+2009 A
 2002
 1947
 2008 A
@@ -724,11 +737,12 @@ Entrata in vigore
 1948
 2004 A
 1979 A
-1980 A
-2008 A
-2005 A
-2004 A
 
+2 gennaio
+10 ottobre
+1° giugno
+7 giugno
+12 febbraio
 2 dicembre
 28 dicembre
 22 maggio
@@ -751,6 +765,7 @@ Entrata in vigore
 8 maggio
 12 giugno
 18 giugno
+17 aprile
 14 maggio
 10 novembre
 9 aprile
@@ -768,11 +783,12 @@ Entrata in vigore
 10 novembre
 14 luglio
 15 giugno
-29 maggio
-23 giugno
-15 giugno
-30 giugno
 
+1985
+2002
+2006
+2006
+1998
 1981
 2004
 2007
@@ -795,6 +811,7 @@ Entrata in vigore
 2002
 2001
 1979
+2009
 2002
 1948
 2008
@@ -812,10 +829,6 @@ Entrata in vigore
 1948
 2004
 1979
-1980
-2008
-2005
-2004
 
 0.922.74
 
@@ -826,9 +839,17 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Svizzera
+Tanzania
+Togo
+Tuvalu
 Ungheria
 Uruguay
 
+29 maggio
+23 giugno
+15 giugno
+30 giugno
 1° giugno
 27 settembre
 
@@ -837,20 +858,32 @@ Uruguay
 
 Entrata in vigore
 
+1980 A
+2008 A
+2005 A
+2004 A
 2004 A
 2007 A
 
+29 maggio
+23 giugno
+15 giugno
+30 giugno
 1° giugno
 27 settembre
 
+1980
+2008
+2005
+2004
 2004
 2007
 
 Riserve ed obiezioni.
 Dichiarazione.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi originali si possono
-consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE, Sezione trattati
-internazionali, 3003 Berna.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si
+possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE,
+Sezione trattati internazionali, 3003 Berna.
 
 11
 

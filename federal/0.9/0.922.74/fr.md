@@ -4,8 +4,8 @@ sr: "0.922.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072"
 title: "Convention internationale du 2 décembre 1946 pour la réglementation de la chasse à la baleine (avec annexe)"
 lang: "fr"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20081205-fr-pdf-a.pdf"
+version: "2009-09-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20090922/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20090922-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 4 mars 19802
 Adhésion de la Suisse notifiée le 29 mai 1980
 Entrée en vigueur pour la Suisse le 29 mai 1980
 
-(Etat le 5 décembre 2008)
+(Etat le 22 septembre 2009)
 
 Les Gouvernements dont les représentants dûment autorisés ont signé la présente
 Convention,
@@ -35,10 +35,12 @@ baleiniers atteignent leur niveau optimum aussi rapidement que possible, sans pr
 Reconnaissant que, pour atteindre ces objectifs, il faut limiter les opérations de
 chasse aux espèces qui sont le mieux à même de supporter une exploitation, de manière à donner à certains peuplements baleiniers actuellement insuffisants le temps
 de se reconstituer;
-Désirant instituer un système de réglementation internationale de la chasse à la baleine qui soit de nature à assurer d’une manière appropriée et efficace la conservation et l’accroissement des peuplements baleiniers, sur la base des principes incorporés dans les dispositions de l’Accord international pour la réglementation de la
+Désirant instituer un système de réglementation internationale de la chasse à la baleine qui soit de nature à assurer d’une manière appropriée et efficace la conservation et l’accroissement des peuplements baleiniers, sur la base des principes incorpo
+rés dans les dispositions de l’Accord international pour la réglementation de la
 chasse à la baleine, signé à Londres le 8 juin 1937, et des protocoles audit Accord,
 signés à Londres le 24 juin 1938 et le 26 novembre 1945, et
-
+Ayant décidé de conclure une convention destinée à assurer la conservation appropriée des peuplements baleiniers et voulant ainsi donner à l’industrie baleinière la
+possibilité de se développer d’une manière méthodique,
 RO 1980 1072; FF 1979 III 631
 1
 Traduction du texte original anglais.
@@ -51,8 +53,6 @@ Art. 1er de l’AF du 4 mars 1980 (RO 1980 1071)
 
 Chasse
 
-Ayant décidé de conclure une convention destinée à assurer la conservation appropriée des peuplements baleiniers et voulant ainsi donner à l’industrie baleinière la
-possibilité de se développer d’une manière méthodique,
 Sont convenus des dispositions suivantes:
 Art. I
 1. La présente Convention comprend l’annexe jointe, qui en fait partie intégrante.
@@ -90,6 +90,9 @@ accompagner d’un ou de plusieurs experts ou conseillers.
 2. La Commission élira dans son sein un Président et un Vice-président et elle élaborera son propre règlement intérieur. Elle prendra ses décisions à la majorité simple
 des membres votants; toutefois, une majorité des trois quarts des membres votants
 sera requise pour les décisions prises en vertu de l’article V. Le règlement intérieur
+pourra disposer que les décisions pourront être prises autrement qu’au cours des
+séances de la Commission.
+3. La Commission pourra désigner son secrétaire et son personnel.
 
 3
 
@@ -102,9 +105,6 @@ Réglementation de la chasse à la baleine – Conv. internat.
 
 0.922.74
 
-pourra disposer que les décisions pourront être prises autrement qu’au cours des
-séances de la Commission.
-3. La Commission pourra désigner son secrétaire et son personnel.
 4. La Commission pourra créer, en faisant appel à ses propres membres, experts et
 conseillers, les comités qu’elle jugera utiles pour remplir les fonctions qu’elle pourra
 conférer.
@@ -354,7 +354,7 @@ Réglementation de la chasse à la baleine – Conv. internat.
 
 0.922.74
 
-Champ d’application le 5 décembre 20086
+Champ d’application le 22 septembre 20096
 Etats parties
 
 Ratification
@@ -372,6 +372,7 @@ Belgique
 Belize
 Bénin
 Brésil**
+Bulgarie
 Cambodge
 Cameroun
 Chili**
@@ -386,22 +387,21 @@ Croatie
 Danemark
 Dominique
 Equateur
+Erythrée
 Espagne**
+Estonie
 Etats-Unis**
 Finlande
 France**
 Gabon
 Gambie
+Ghana
 Grèce
 Grenade
 Guatemala
 Guinée
 Guinée-Bissau
 Hongrie
-Iles Marshall
-Inde
-Irlande
-Islande*
 
 5 mai
 1948
@@ -422,6 +422,8 @@ Islande*
 2002 A
 4 janvier
 1974 A
+10 août
+2009 A
 1er juin
 2006 A
 14 juin
@@ -448,8 +450,12 @@ Islande*
 1992 A
 10 mai
 2007
+10 octobre
+2007 A
 6 juillet
 1979 A
+7 janvier
+2009 A
 18 juillet
 1947
 23 février
@@ -459,6 +465,8 @@ Islande*
 2002
 17 mai
 2005 A
+17 juillet
+2009 A
 16 mai
 2007 A
 7 avril
@@ -471,14 +479,6 @@ Islande*
 2007 A
 1er juin
 2004 A
-1er juin
-2006 A
-9 mars
-1981 A
-2 janvier
-1985 A
-10 octobre
-2002 A
 
 10 novembre
 2 juillet
@@ -490,6 +490,7 @@ Islande*
 17 juin
 26 avril
 4 janvier
+10 août
 1er juin
 14 juin
 6 juillet
@@ -504,22 +505,21 @@ Islande*
 23 mai
 18 juin
 10 mai
+10 octobre
 6 juillet
+7 janvier
 10 novembre
 23 février
 3 décembre
 8 mai
 17 mai
+17 juillet
 16 mai
 7 avril
 16 mai
 21 juin
 29 mai
 1er juin
-1er juin
-9 mars
-2 janvier
-10 octobre
 
 6
 
@@ -533,6 +533,7 @@ Islande*
 2003
 2002
 1974
+2009
 2006
 2005
 1979
@@ -547,25 +548,24 @@ Islande*
 1950
 1992
 2007
+2007
 1979
+2009
 1948
 1983
 1948
 2002
 2005
+2009
 2007
 1993
 2006
 2000
 2007
 2004
-2006
-1981
-1985
-2002
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).)
+(http://www.dfae.admin.ch/traites).
 
 9
 
@@ -578,6 +578,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Iles Marshall
+Inde
+Irlande
+Islande*
 Israël
 Italie**
 Japon
@@ -603,7 +607,10 @@ Pays-Bas**
 Antilles néerlandaises
 Aruba
 Pérou* **
+Pologne
 Portugal
+République dominicaine
+République tchèque
 Roumanie
 Royaume-Uni* **
 Russie
@@ -616,10 +623,11 @@ Sénégal
 Slovaquie
 Slovénie
 Suède**
-Suisse
-Suriname
-Tanzanie
 
+1er juin
+9 mars
+2 janvier
+10 octobre
 7 juin
 12 février
 21 avril
@@ -645,7 +653,10 @@ Tanzanie
 14 juin
 9 janvier
 18 juin
+17 avril
 14 mai
+30 juillet
+26 janvier
 9 avril
 17 juin
 11 septembre
@@ -658,14 +669,15 @@ Tanzanie
 22 mars
 20 septembre
 15 juin
-29 mai
-14 juillet
-23 juin
 
 10
 
 Entrée en vigueur
 
+2006 A
+1981 A
+1985 A
+2002 A
 2006 A
 1998
 1951 A
@@ -691,7 +703,10 @@ Entrée en vigueur
 1977 A
 1986
 1979
+2009 A
 2002
+2008 A
+2005 A
 2008 A
 1947
 1948
@@ -704,10 +719,11 @@ Entrée en vigueur
 2005 A
 2006 A
 1979 A
-1980 A
-2004 A
-2008 A
 
+1er juin
+9 mars
+2 janvier
+10 octobre
 7 juin
 12 février
 21 avril
@@ -733,7 +749,10 @@ Entrée en vigueur
 14 juin
 1er janvier
 18 juin
+17 avril
 14 mai
+30 juillet
+26 janvier
 9 avril
 10 novembre
 10 novembre
@@ -746,10 +765,11 @@ Entrée en vigueur
 22 mars
 20 septembre
 15 juin
-29 mai
-14 juillet
-23 juin
 
+2006
+1981
+1985
+2002
 2006
 1998
 1951
@@ -775,7 +795,10 @@ Entrée en vigueur
 1977
 1986
 1979
+2009
 2002
+2008
+2005
 2008
 1948
 1948
@@ -788,39 +811,55 @@ Entrée en vigueur
 2005
 2006
 1979
-1980
-2004
-2008
-
-Réglementation de la chasse à la baleine – Conv. internat.
 
 0.922.74
+
+Réglementation de la chasse à la baleine – Conv. internat.
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
+Suisse
+Suriname
+Tanzanie
 Togo
 Tuvalu
 Uruguay
 
+29 mai
+14 juillet
+23 juin
 15 juin
-2005 A
 30 juin
-2004 A
-27 septembre 2007 A
-
-15 juin
-2005
-30 juin
-2004
-27 septembre 2007
+27 septembre
 
 *
 **
+
+Entrée en vigueur
+
+1980 A
+2004 A
+2008 A
+2005 A
+2004 A
+2007 A
+
+29 mai
+14 juillet
+23 juin
+15 juin
+30 juin
+27 septembre
+
+1980
+2004
+2008
+2005
+2004
+2007
 
 Réserves et déclarations.
 Objections.

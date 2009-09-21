@@ -4,8 +4,8 @@ sr: "0.922.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072"
 title: "Internationales Übereinkommen vom 2. Dezember 1946 zur Regelung des Walfangs (mit Anhang)"
 lang: "de"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20081205/de/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20081205-de-pdf-a.pdf"
+version: "2009-09-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20090922/de/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20090922-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 4. März 19802
 Beitritt der Schweiz notifiziert am 29. Mai 1980
 In Kraft getreten für die Schweiz am 29. Mai 1980
 
-(Stand am 5. Dezember 2008)
+(Stand am 22. September 2009)
 
 Die Regierungen, deren ordnungsgemäss bevollmächtigte Vertreter dieses Übereinkommen unterzeichnet haben,
 in Anerkennung des Interesses, das die Nationen der Welt daran haben, den kommenden Generationen den grossen natürlichen Reichtum zu erhalten, den die Walbestände darstellen;
@@ -338,14 +338,14 @@ Anhang5
 8
 
 Dieser Anhang und seine Änd. werden in der AS nicht veröffentlicht. Der englische
-Originaltext ist beim Bundesamt für Veterinärwesen, 3000 Bern 6, erhältlich (AS 1980
-1072, 1982 168, 2003 3831).
+Originaltext ist beim Bundesamt für Veterinärwesen, 3000 Bern 6, erhältlich
+(AS 1980 1072, 1982 168, 2003 3831).
 
 0.922.74
 
 Regelung des Walfangs – Internat. Übereink.
 
-Geltungsbereich am 5. Dezember 20086
+Geltungsbereich am 22. September 20096
 Vertragsstaaten
 
 Ratifikation
@@ -358,6 +358,7 @@ Belgien
 Belize
 Benin
 Brasilien**
+Bulgarien
 Chile* **
 China*
 Hongkong
@@ -366,11 +367,15 @@ Côte d’Ivoire
 Dänemark
 Deutschland**
 Dominica
+Dominikanische Republik
 Ecuador
+Eritrea
+Estland
 Finnland
 Frankreich**
 Gabun
 Gambia
+Ghana
 Grenada
 Griechenland
 Guatemala
@@ -382,15 +387,6 @@ Island*
 Israel
 Italien**
 Japan
-Kambodscha
-Kamerun
-Kenia
-Kiribati
-Kongo (Brazzaville)
-Korea (Süd-)
-Kroatien
-Laos
-Litauen
 
 21. Juli
 18. Mai
@@ -399,6 +395,7 @@ Litauen
 17. Juni
 26. April
 4. Januar
+10. August
 6. Juli
 24. September
 3. Juni
@@ -407,11 +404,15 @@ Litauen
 23. Mai
 2. Juli
 18. Juni
+30. Juli
 10. Mai
+10. Oktober
+7. Januar
 23. Februar
 3. Dezember
 8. Mai
 17. Mai
+17. Juli
 7. April
 16. Mai
 16. Mai
@@ -423,15 +424,6 @@ Litauen
 7. Juni
 12. Februar
 21. April
-1. Juni
-14. Juni
-2. Dezember
-28. Dezember
-29. Mai
-29. Dezember
-10. Januar
-22. Mai
-25. November
 
 6
 
@@ -444,6 +436,7 @@ Inkrafttreten
 2003 B
 2002 B
 1974 B
+2009 B
 1979
 1980 B
 1997
@@ -452,11 +445,15 @@ Inkrafttreten
 1950
 1982 B
 1992 B
+2008 B
 2007
+2007 B
+2009 B
 1983 B
 1948
 2002
 2005 B
+2009 B
 1993 B
 2007 B
 2006 B
@@ -468,15 +465,6 @@ Inkrafttreten
 2006 B
 1998 B
 1951 B
-2006 B
-2005 B
-1981 B
-2004 B
-2008 B
-1978 B
-2007 B
-2007 B
-2008 B
 
 21. Juli
 18. Mai
@@ -485,6 +473,7 @@ Inkrafttreten
 17. Juni
 26. April
 4. Januar
+10. August
 6. Juli
 24. September
 1. Juli
@@ -493,11 +482,15 @@ Inkrafttreten
 23. Mai
 2. Juli
 18. Juni
+30. Juli
 10. Mai
+10. Oktober
+7. Januar
 23. Februar
 3. Dezember
 8. Mai
 17. Mai
+17. Juli
 7. April
 16. Mai
 16. Mai
@@ -509,15 +502,6 @@ Inkrafttreten
 7. Juni
 12. Februar
 21. April
-1. Juni
-14. Juni
-2. Dezember
-28. Dezember
-29. Mai
-29. Dezember
-10. Januar
-22. Mai
-25. November
 
 1982
 1960
@@ -526,6 +510,7 @@ Inkrafttreten
 2003
 2002
 1974
+2009
 1979
 1980
 1997
@@ -534,11 +519,15 @@ Inkrafttreten
 1950
 1982
 1992
+2008
 2007
+2007
+2009
 1983
 1948
 2002
 2005
+2009
 1993
 2007
 2006
@@ -550,15 +539,6 @@ Inkrafttreten
 2006
 2002
 1951
-2006
-2005
-1981
-2004
-2008
-1978
-2007
-2007
-2008
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/vertraege).
@@ -574,6 +554,24 @@ Jagd
 Ratifikation
 Beitritt (B)
 
+Kambodscha
+1. Juni
+Kamerun
+14. Juni
+Kenia
+2. Dezember
+Kiribati
+28. Dezember
+Kongo (Brazzaville)
+29. Mai
+Korea (Süd-)
+29. Dezember
+Kroatien
+10. Januar
+Laos
+22. Mai
+Litauen
+25. November
 Luxemburg
 10. Juni
 Mali
@@ -596,8 +594,8 @@ Neuseeland**
 15. Juni
 Nicaragua
 5. Juni
-14. Juni
 Niederlande**
+14. Juni
 Aruba
 9. Januar
 Niederländische Antillen
@@ -614,6 +612,8 @@ Panama
 12. Juni
 Peru* **
 18. Juni
+Polen
+17. April
 Portugal
 14. Mai
 Rumänien
@@ -643,27 +643,19 @@ St. Lucia
 St. Vincent und die Grenadinen 22. Juli
 Südafrika
 5. Mai
-Suriname
-14. Juli
-Tansania
-23. Juni
-Togo
-15. Juni
-Tuvalu
-30. Juni
-Ungarn
-1. Juni
-Uruguay
-27. September
-Vereinigtes Königreich* **
-17. Juni
-Vereinigte Staaten**
-18. Juli
-
 10
 
 Inkrafttreten
 
+2006 B
+2005 B
+1981 B
+2004 B
+2008 B
+1978 B
+2007 B
+2007 B
+2008 B
 2005 B
 2004 B
 2001 B
@@ -684,6 +676,7 @@ Inkrafttreten
 2002
 2001
 1979
+2009 B
 2002
 2008 B
 1948
@@ -699,15 +692,16 @@ Inkrafttreten
 1981 B
 1981 B
 1948
-2004 B
-2008 B
-2005 B
-2004 B
-2004 B
-2007 B
-1947
-1947
 
+1. Juni
+14. Juni
+2. Dezember
+28. Dezember
+29. Mai
+29. Dezember
+10. Januar
+22. Mai
+25. November
 10. Juni
 17. August
 12. Februar
@@ -728,6 +722,7 @@ Inkrafttreten
 8. Mai
 12. Juni
 18. Juni
+17. April
 14. Mai
 9. April
 10. November
@@ -743,15 +738,16 @@ Inkrafttreten
 29. Juni
 22. Juli
 10. November
-14. Juli
-23. Juni
-15. Juni
-30. Juni
-1. Juni
-27. September
-10. November
-10. November
 
+2006
+2005
+1981
+2004
+2008
+1978
+2007
+2007
+2008
 2005
 2004
 2001
@@ -772,6 +768,7 @@ Inkrafttreten
 2002
 2001
 1979
+2009
 2002
 2008
 1948
@@ -787,14 +784,6 @@ Inkrafttreten
 1981
 1981
 1948
-2004
-2008
-2005
-2004
-2004
-2007
-1948
-1948
 
 0.922.74
 
@@ -805,16 +794,61 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Suriname
+Tansania
+Togo
+Tschechische Republik
+Tuvalu
+Ungarn
+Uruguay
+Vereinigtes Königreich* **
+Vereinigte Staaten**
 Zypern
 
+14. Juli
+23. Juni
+15. Juni
+26. Januar
+30. Juni
+1. Juni
+27. September
+17. Juni
+18. Juli
 26. Februar
 
 Inkrafttreten
 
+2004 B
+2008 B
+2005 B
+2005 B
+2004 B
+2004 B
+2007 B
+1947
+1947
 2007 B
 
+14. Juli
+23. Juni
+15. Juni
+26. Januar
+30. Juni
+1. Juni
+27. September
+10. November
+10. November
 26. Februar
 
+2004
+2008
+2005
+2005
+2004
+2004
+2007
+1948
+1948
 2007
 
 * Vorbehalte und Erklärungen siehe hiernach.
