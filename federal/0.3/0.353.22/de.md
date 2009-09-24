@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Internationales Übereinkommen vom 9. Dezember 1999 zur Bekämpfung der Finanzierung des Terrorismus (mit Anlage)"
 lang: "de"
-version: "2008-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20080402/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20080402-de-pdf-a.pdf"
+version: "2009-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20090925/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20090925-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 12. März 20032
 Schweizerische Ratifikationsurkunde hinterlegt am 23. September 2003
 Für die Schweiz in Kraft getreten am 23. Oktober 2003
 
-(Stand am 2. April 2008)
+(Stand am 25. September 2009)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens,
@@ -184,7 +184,6 @@ Sitz in seinem Hoheitsgebiet hat oder die nach seinem Recht gegründet wurde, zu
 Verantwortung ziehen zu können, wenn eine für die Leitung oder Kontrolle dieser
 juristischen Person zuständige Person in dieser Eigenschaft eine in Artikel 2 genannte Straftat begangen hat. Eine solche Verantwortlichkeit kann strafrechtlicher, zivilrechtlicher oder verwaltungsrechtlicher Art sein.
 2. Die Verantwortlichkeit besteht unabhängig von der strafrechtlichen Verantwortlichkeit von Einzelpersonen, welche die Straftaten begangen haben.
-3. Jeder Vertragsstaat stellt insbesondere sicher, dass gegen die nach Absatz 1 verantwortlichen juristischen Personen wirksame, angemessene und abschreckende
 
 4
 
@@ -192,6 +191,7 @@ Bekämpfung der Finanzierung des Terrorismus
 
 0.353.22
 
+3. Jeder Vertragsstaat stellt insbesondere sicher, dass gegen die nach Absatz 1 verantwortlichen juristischen Personen wirksame, angemessene und abschreckende
 strafrechtliche, zivilrechtliche oder verwaltungsrechtliche Sanktionen verhängt
 werden können. Diese können auch vermögensrechtliche Sanktionen einschliessen.
 Art. 6
@@ -244,13 +244,14 @@ die Straftat an Bord eines Luftfahrzeugs begangen wird, das von der Regierung di
 
 3. Bei der Ratifikation, Annahme oder Genehmigung dieses Übereinkommens oder
 dem Beitritt zu diesem notifiziert jeder Vertragsstaat dem Generalsekretär der Vereinten Nationen, für welche Fälle er in Übereinstimmung mit Absatz 2 seine Gerichtsbarkeit begründet hat. Der betreffende Vertragsstaat notifiziert etwaige Änderungen umgehend dem Generalsekretär.
-4. Jeder Vertragsstaat trifft ferner die erforderlichen Massnahmen, um seine Gerichtsbarkeit über die in Artikel 2 genannten Straftaten für den Fall zu begründen,
+
 5
 
 0.353.22
 
 Auslieferung
 
+4. Jeder Vertragsstaat trifft ferner die erforderlichen Massnahmen, um seine Gerichtsbarkeit über die in Artikel 2 genannten Straftaten für den Fall zu begründen,
 dass der Verdächtige sich in seinem Hoheitsgebiet befindet und er ihn nicht an einen
 der Vertragsstaaten ausliefert, die in Übereinstimmung mit Absatz 1 oder 2 ihre
 Gerichtsbarkeit begründet haben.
@@ -279,8 +280,7 @@ genannte Straftat begangen hat oder verdächtigt wird, eine solche begangen zu
 haben, sich möglicherweise in seinem Hoheitsgebiet befindet, so trifft er die nach
 seinem innerstaatlichen Recht erforderlichen Massnahmen, um den Sachverhalt,
 über den er unterrichtet wurde, zu untersuchen.
-2. Hält der Vertragsstaat, in dessen Hoheitsgebiet sich der Täter oder der Verdächtige befindet, es in Anbetracht der Umstände für gerechtfertigt, so trifft er nach seinem innerstaatlichen Recht die geeigneten Massnahmen, um die Anwesenheit dieser
-Person zum Zweck der Strafverfolgung oder der Auslieferung sicherzustellen.
+2. Hält der Vertragsstaat, in dessen Hoheitsgebiet sich der Täter oder der Verdächtige befindet, es in Anbetracht der Umstände für gerechtfertigt, so trifft er nach sei-
 
 6
 
@@ -288,6 +288,8 @@ Bekämpfung der Finanzierung des Terrorismus
 
 0.353.22
 
+nem innerstaatlichen Recht die geeigneten Massnahmen, um die Anwesenheit dieser
+Person zum Zweck der Strafverfolgung oder der Auslieferung sicherzustellen.
 3. Jede Person, gegen welche die in Absatz 2 genannten Massnahmen getroffen
 werden, ist berechtigt,
 a)
@@ -331,15 +333,15 @@ Recht dieses Staates.
 diesem Staat zurück überstellt wird, um dort die Strafe zu verbüssen, die als Ergebnis des Gerichts- oder anderen Verfahrens verhängt wird, dessentwegen um ihre
 Auslieferung oder Überstellung ersucht wurde, und sind dieser Staat und der um
 Auslieferung ersuchende Staat mit dieser Vorgehensweise und etwaigen anderen
-Bedingungen, die sie für zweckmässig erachten, einverstanden, so entbindet diese
-Auslieferung oder Überstellung unter Vorbehalt den ersuchenden Vertragsstaat von
-der in Absatz 1 genannten Verpflichtung.
 7
 
 0.353.22
 
 Auslieferung
 
+Bedingungen, die sie für zweckmässig erachten, einverstanden, so entbindet diese
+Auslieferung oder Überstellung unter Vorbehalt den ersuchenden Vertragsstaat von
+der in Absatz 1 genannten Verpflichtung.
 Art. 11
 1. Die in Artikel 2 genannten Straftaten gelten als in jeden zwischen Vertragsstaaten
 vor dem Inkrafttreten dieses Übereinkommens bestehenden Auslieferungsvertrag
@@ -372,9 +374,6 @@ das Bankgeheimnis ablehnen.
 3. Der ersuchende Vertragsstaat darf Informationen oder Beweismittel, die vom
 ersuchten Vertragsstaat zur Verfügung gestellt wurden, nicht ohne dessen vorherige
 Zustimmung für Ermittlungen, Strafverfolgungen oder Verfahren, die nicht im Ersuchen genannt sind, weitergeben oder verwenden.
-4. Jeder Vertragsstaat kann die Schaffung von Mechanismen erwägen, um Informationen oder Beweismittel, die zur Begründung strafrechtlicher, zivilrechtlicher oder
-verwaltungsrechtlicher Verantwortlichkeit nach Artikel 5 erforderlich sind, an
-andere Vertragsstaaten weiterzugeben.
 
 8
 
@@ -382,6 +381,9 @@ Bekämpfung der Finanzierung des Terrorismus
 
 0.353.22
 
+4. Jeder Vertragsstaat kann die Schaffung von Mechanismen erwägen, um Informationen oder Beweismittel, die zur Begründung strafrechtlicher, zivilrechtlicher oder
+verwaltungsrechtlicher Verantwortlichkeit nach Artikel 5 erforderlich sind, an
+andere Vertragsstaaten weiterzugeben.
 5. Die Vertragsstaaten erfüllen ihre Verpflichtungen nach den Absätzen 1 und 2 in
 Übereinstimmung mit den zwischen ihnen bestehenden Verträgen oder sonstigen
 Übereinkünften über die gegenseitige Rechtshilfe oder den Informationsaustausch.
@@ -409,6 +411,13 @@ Art. 16
 1. Eine Person, die im Hoheitsgebiet eines Vertragsstaats in Haft gehalten wird oder
 eine Strafe verbüsst und um deren Anwesenheit in einem anderen Vertragsstaat zum
 Zweck der Identifizierung, der Zeugenaussage oder einer sonstigen Form der Unterstützung bei der Beweiserhebung im Rahmen von Ermittlungen oder der Strafverfolgung wegen in Artikel 2 genannter Straftaten ersucht wird, darf unter den folgenden Bedingungen überstellt werden:
+
+9
+
+0.353.22
+
+Auslieferung
+
 a)
 
 Die Person willigt nach vorheriger Aufklärung aus freien Stücken ein;
@@ -417,12 +426,6 @@ b)
 
 die zuständigen Behörden beider Staaten stimmen unter den von diesen
 Staaten für geeignet erachteten Bedingungen zu.
-
-9
-
-0.353.22
-
-Auslieferung
 
 2. Für die Zwecke dieses Artikels gilt Folgendes:
 a)
@@ -717,7 +720,7 @@ SR 0.353.21
 
 Auslieferung
 
-Geltungsbereich am 2. April 200813
+Geltungsbereich am 25. September 200913
 Vertragsstaaten
 
 Ratifikation
@@ -729,6 +732,7 @@ Afghanistan
 Ägypten*
 Albanien
 Algerien*
+Andorra*
 Antigua und Barbuda
 Äquatorialguinea
 Argentinien*
@@ -760,11 +764,8 @@ Côte d’Ivoire
 Dänemark* ** a
 Deutschland**
 Dominica
+Dominikanische Republik
 Dschibuti
-Ecuador*
-El Salvador*
-Estland**
-Finnland**
 
 24. September 2003 B
 1. März
@@ -772,6 +773,8 @@ Finnland**
 10. April
 2002
 8. November 2001
+22. Oktober
+2008
 11. März
 2002 B
 7. Februar
@@ -825,15 +828,9 @@ Finnland**
 17. Juni
 2004
 24. September 2004 B
+4. September 2008
 13. März
 2006
-9. Dezember 2003
-15. Mai
-2003 B
-22. Mai
-2002
-28. Juni
-2002
 
 24. Oktober
 2003
@@ -843,6 +840,7 @@ Finnland**
 2002
 10. April
 2002
+21. November 2008
 10. April
 2002
 9. März
@@ -899,16 +897,10 @@ Finnland**
 2004
 24. Oktober
 2004
+4. Oktober
+2008
 12. April
 2006
-8. Januar
-2004
-14. Juni
-2003
-21. Juni
-2002
-28. Juli
-2002
 
 13
 
@@ -928,6 +920,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Ecuador*
+El Salvador*
+Estland**
+Fidschi
+Finnland**
 Frankreich* **
 Gabun
 Georgien*
@@ -936,6 +933,7 @@ Grenada
 Griechenland
 Guatemala*
 Guinea
+Guinea-Bissau
 Guyana
 Honduras
 Indien
@@ -951,7 +949,8 @@ Kambodscha
 Kamerun
 Kanada**
 Kap Verde
-Kasachstan
+Kasachstan*
+Katar*
 Kenia
 Kirgisistan
 Kiribati
@@ -961,19 +960,21 @@ Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
 Kuba*
+Laos
 Lesotho
 Lettland* **
 Liberia
 Libyen
-Liechtenstein
-Litauen*
-Luxemburg*
-Madagaskar
-Malawi
-Malaysia*
-Malediven
-Mali
 
+9. Dezember 2003
+15. Mai
+2003 B
+22. Mai
+2002
+15. Mai
+2008 B
+28. Juni
+2002
 7. Januar
 2002
 10. März
@@ -987,6 +988,7 @@ Mali
 2002
 14. Juli
 2003
+19. September 2008
 12. September 2007 B
 25. März
 2003
@@ -1017,6 +1019,8 @@ Mali
 24. Februar
 2003 B
 27. Juni
+2008 B
+27. Juni
 2003
 2. Oktober
 2003 B
@@ -1030,27 +1034,24 @@ Mali
 17. Februar
 2004
 15. November 2001
+29. September 2008 B
 12. November 2001
 14. November 2002
 5. März
 2003 B
 9. Juli
 2002
-9. Juli
-2003
-20. Februar
-2003 B
-5. November 2003
-24. September 2003
-11. August
-2003 B
-29. Mai
-2007 B
-20. April
-2004 B
-28. März
-2002
 
+8. Januar
+2004
+14. Juni
+2003
+21. Juni
+2002
+14. Juni
+2008
+28. Juli
+2002
 10. April
 2002
 9. April
@@ -1067,6 +1068,8 @@ Mali
 2002
 13. August
 2003
+19. Oktober
+2008
 12. Oktober
 2007
 24. April
@@ -1099,6 +1102,8 @@ Mali
 26. März
 2003
 27. Juli
+2008
+27. Juli
 2003
 1. November 2003
 15. Oktober
@@ -1114,26 +1119,14 @@ Mali
 2004
 10. April
 2002
+29. Oktober
+2008
 10. April
 2002
 14. Dezember 2002
 4. April
 2003
 8. August
-2002
-8. August
-2003
-22. März
-2003
-5. Dezember 2003
-24. Oktober
-2003
-10. September 2003
-28. Juni
-2007
-20. Mai
-2004
-27. März
 2002
 17
 
@@ -1148,6 +1141,14 @@ Beitritt (B)
 
 Inkrafttreten
 
+Liechtenstein
+Litauen*
+Luxemburg*
+Madagaskar
+Malawi
+Malaysia*
+Malediven
+Mali
 Malta
 Marokko
 Marshallinseln
@@ -1169,8 +1170,10 @@ Niederlande* ** c
 Aruba
 Niger
 Nigeria
+Niue
 Norwegen* **
 Österreich**
+Pakistan*
 Palau
 Panama
 Papua-Neuguinea
@@ -1182,18 +1185,21 @@ Portugal**
 Ruanda
 Rumänien*
 Russland*
-São Tomé und Príncipe
-St. Kitts und Nevis
-St. Vincent und die Grenadinen*
-Samoa
-San Marino
-Saudi-Arabien*
-Schweden**
-Schweiz
-Senegal
-Serbien
-Seychellen
 
+9. Juli
+2003
+20. Februar
+2003 B
+5. November 2003
+24. September 2003
+11. August
+2003 B
+29. Mai
+2007 B
+20. April
+2004 B
+28. März
+2002
 11. November 2001
 19. September 2002
 27. Januar
@@ -1228,10 +1234,14 @@ Seychellen
 30. September 2004 B
 16. Juni
 2003
+22. Juni
+2009 B
 15. Juli
 2002
 15. April
 2002
+17. Juni
+2009 B
 14. November 2001 B
 3. Juli
 2002
@@ -1248,25 +1258,21 @@ Seychellen
 9. Januar
 2003
 27. November 2002
-12. April
-2006 B
-16. November 2001
-28. März
-2002
-27. September 2002
-12. März
-2002
-23. August
-2007
-6. Juni
-2002
-23. September 2003
-24. September 2004 B
-10. Oktober
-2002
-30. März
-2004
 
+8. August
+2003
+22. März
+2003
+5. Dezember 2003
+24. Oktober
+2003
+10. September 2003
+28. Juni
+2007
+20. Mai
+2004
+27. März
+2002
 10. April
 2002
 19. Oktober
@@ -1304,10 +1310,14 @@ Seychellen
 2004
 16. Juli
 2003
+22. Juli
+2009
 14. August
 2002
 15. Mai
 2002
+17. Juli
+2009
 10. April
 2002
 2. August
@@ -1327,26 +1337,6 @@ Seychellen
 8. Februar
 2003
 27. Dezember 2002
-12. Mai
-2006
-10. April
-2002
-27. April
-2002
-27. Oktober
-2002
-11. April
-2002
-22. September 2007
-6. Juli
-2002
-23. Oktober
-2003
-24. Oktober
-2004
-9. November 2002
-29. April
-2004
 
 18
 
@@ -1361,6 +1351,18 @@ Beitritt (B)
 
 Inkrafttreten
 
+São Tomé und Príncipe
+St. Kitts und Nevis
+St. Vincent und die Grenadinen*
+Salomoninseln
+Samoa
+San Marino
+Saudi-Arabien*
+Schweden**
+Schweiz
+Senegal
+Serbien
+Seychellen
 Sierra Leone
 Singapur*
 Slowakei*
@@ -1376,6 +1378,7 @@ Tansania
 Thailand*
 Togo
 Tonga
+Trinidad und Tobago*
 Tschechische Republik
 Tunesien*
 Türkei*
@@ -1389,11 +1392,30 @@ Vanuatu
 Venezuela*
 Vereinigte Arabische Emirate*
 Vereinigte Staaten* **
-Vereinigtes Königreich**
-Vietnam*
-Zentralafrikanische Republik
-Zypern*
+Vereinigtes Königreich
+Guernsey
+Insel Man
+Jersey
 
+12. April
+2006 B
+16. November 2001
+28. März
+2002
+24. September 2009 B
+27. September 2002
+12. März
+2002
+23. August
+2007
+6. Juni
+2002
+23. September 2003
+24. September 2004 B
+10. Oktober
+2002
+30. März
+2004
 26. September 2003
 30. Dezember 2002
 13. September 2002
@@ -1417,6 +1439,7 @@ Zypern*
 10. März
 2003
 9. Dezember 2002 B
+23. September 2009 B
 27. Dezember 2005
 10. Juni
 2003
@@ -1438,13 +1461,29 @@ Zypern*
 23. September 2005 B
 26. Juni
 2002
-7. März
-2001
-25. September 2002 B
-19. Februar
-2008
-30. November 2001
 
+12. Mai
+2006
+10. April
+2002
+27. April
+2002
+24. Oktober
+2009
+27. Oktober
+2002
+11. April
+2002
+22. September 2007
+6. Juli
+2002
+23. Oktober
+2003
+24. Oktober
+2004
+9. November 2002
+29. April
+2004
 26. Oktober
 2003
 29. Januar
@@ -1475,6 +1514,8 @@ Zypern*
 2003
 8. Januar
 2003
+23. Oktober
+2009
 26. Januar
 2006
 10. Juli
@@ -1498,36 +1539,55 @@ Zypern*
 2005
 26. Juli
 2002
-10. April
-2002
-25. Oktober
-2002
-20. März
-2008
-10. April
-2002
 
-*
-**
+25. September 2008
+25. September 2008
+25. September 2008
 
-a
-b
-c
-
-Vorbehalte und Erklärungen.
-Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
-Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Übereink. gilt nicht für die Färöer und für Grönland.
-Das Übereink. gilt nicht für Tokelau.
-Für das Königreich in Europa.
-
+25. September 2008
+25. September 2008
+25. September 2008
 19
 
 0.353.22
 
+Auslieferung
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Vietnam*
+Zentralafrikanische Republik
+Zypern*
+
+25. September 2002 B
+19. Februar
+2008
+30. November 2001
+
+25. Oktober
+20. März
+10. April
+
+*
+
+a
+b
+
 20
 
-Auslieferung
+2002
+2008
+2002
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion
+für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Das Übereink. gilt nicht für die Färöer und für Grönland.
+Das Übereink. gilt nicht für Tokelau.
