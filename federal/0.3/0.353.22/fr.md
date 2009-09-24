@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Convention internationale du 9 décembre 1999 pour la répression du financement du terrorisme (avec annexe)"
 lang: "fr"
-version: "2008-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20080402/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20080402-fr-pdf-a.pdf"
+version: "2009-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20090925/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20090925-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 12 mars 20031
 Instrument de ratification déposé par la Suisse le 23 septembre 2003
 Entrée en vigueur pour la Suisse le 23 octobre 2003
 
-(Etat le 2 avril 2008)
+(Etat le 25
+
+septembre 2009)
 
 Préambule
 Les Etats parties à la présente Convention,
@@ -251,9 +253,7 @@ pour établir sa compétence en ce qui concerne les infractions visées à l’a
 les cas où l’auteur présumé de l’infraction se trouve sur son territoire et où il ne
 l’extrade pas vers l’un quelconque des Etats parties qui ont établi leur compétence
 conformément au par. 1 ou au par. 2.
-5. Lorsque plus d’un Etat partie se déclare compétent à l’égard d’une infraction visée à l’art. 2, les Etats parties intéressés s’efforcent de coordonner leur action
-comme il convient, en particulier pour ce qui est des conditions d’engagement des
-poursuites et des modalités d’entraide judiciaire.
+5. Lorsque plus d’un Etat partie se déclare compétent à l’égard d’une infraction visée à l’art. 2, les Etats parties intéressés s’efforcent de coordonner leur action comme il convient, en particulier pour ce qui est des conditions d’engagement des poursuites et des modalités d’entraide judiciaire.
 6. Sans préjudice des normes du droit international général, la présente Convention
 n’exclut l’exercice d’aucune compétence pénale établie par un Etat partie conformément à son droit interne.
 
@@ -382,10 +382,11 @@ Aucune des infractions visées à l’art. 2 ne peut être considérée, aux fin
 Etats parties ne peuvent invoquer uniquement le caractère fiscal de l’infraction pour
 refuser une demande d’entraide judiciaire ou d’extradition.
 Art. 14
-Pour les besoins de l’extradition ou de l’entraide judiciaire entre Etats parties, aucune des infractions visées à l’art. 2 n’est considérée comme une infraction politique, comme une infraction connexe à une infraction politique ou comme une infraction inspirée par des mobiles politiques. En conséquence, une demande d’extradition
-ou d’entraide judiciaire fondée sur une telle infraction ne peut être rejetée pour la
-seule raison qu’elle concerne une infraction politique, une infraction connexe à une
-infraction politique, ou une infraction inspirée par des mobiles politiques.
+Pour les besoins de l’extradition ou de l’entraide judiciaire entre Etats parties, aucune des infractions visées à l’art. 2 n’est considérée comme une infraction politique,
+comme une infraction connexe à une infraction politique ou comme une infraction
+inspirée par des mobiles politiques. En conséquence, une demande d’extradition ou
+d’entraide judiciaire fondée sur une telle infraction ne peut être rejetée pour la seule
+raison qu’elle concerne une infraction politique, une infraction connexe à une infraction politique, ou une infraction inspirée par des mobiles politiques.
 
 8
 
@@ -704,7 +705,7 @@ RS 0.353.21
 
 Extradition
 
-Champ d’application le 2 avril 200812
+Champ d’application le 25 septembre 200912
 Etats parties
 
 Ratification
@@ -717,6 +718,7 @@ Afrique du Sud
 Albanie
 Algérie*
 Allemagne**
+Andorre*
 Antigua-et-Barbuda
 Arabie Saoudite*
 Argentine*
@@ -751,7 +753,6 @@ Chypre*
 Colombie*
 Comores
 Congo (Brazzaville)
-Congo (Kinshasa)
 
 24 septembre 2003 A
 1er mai
@@ -761,6 +762,8 @@ Congo (Kinshasa)
 8 novembre 2001
 17 juin
 2004
+22 octobre
+2008
 11 mars
 2002 A
 23 août
@@ -816,8 +819,6 @@ Congo (Kinshasa)
 25 septembre 2003
 20 avril
 2007
-28 octobre
-2005
 
 24 octobre
 2003
@@ -829,6 +830,7 @@ Congo (Kinshasa)
 2002
 17 juillet
 2004
+21 novembre 2008
 10 avril
 2002
 22 septembre 2007
@@ -891,7 +893,6 @@ Congo (Kinshasa)
 2003
 20 mai
 2007
-27 novembre 2005
 
 12
 
@@ -909,6 +910,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
 Côte d’Ivoire
@@ -923,6 +925,7 @@ Equateur*
 Espagne* **
 Estonie **
 Etats-Unis* **
+Fidji
 Finlande**
 France* **
 Gabon
@@ -932,6 +935,7 @@ Grèce
 Grenade
 Guatemala*
 Guinée
+Guinée-Bissau
 Guinée équatoriale
 Guyana
 Honduras
@@ -947,14 +951,12 @@ Italie**
 Jamaïque
 Japon**
 Jordanie*
-Kazakhstan
+Kazakhstan*
 Kenya
 Kirghizistan
 Kiribati
-Lesotho
-Lettonie* **
-Libéria
 
+28 octobre
 17 février
 24 janvier
 13 mars
@@ -969,6 +971,7 @@ Libéria
 9 avril
 22 mai
 26 juin
+15 mai
 28 juin
 7 janvier
 10 mars
@@ -978,6 +981,7 @@ Libéria
 13 décembre
 12 février
 14 juillet
+19 septembre
 7 février
 12 septembre
 25 mars
@@ -997,12 +1001,10 @@ Libéria
 27 juin
 2 octobre
 15 septembre
-12 novembre
-14 novembre
-5 mars
 
 Entrée en vigueur
 
+2005
 2004
 2003
 2002 A
@@ -1017,6 +1019,7 @@ Entrée en vigueur
 2002
 2002
 2002
+2008 A
 2002
 2002
 2005
@@ -1026,6 +1029,7 @@ Entrée en vigueur
 2001 A
 2002
 2003
+2008
 2003 A
 2007 A
 2003
@@ -1045,10 +1049,8 @@ Entrée en vigueur
 2003
 2003 A
 2005
-2001
-2002
-2003 A
 
+27 novembre 2005
 18 mars
 2004
 23 février
@@ -1076,6 +1078,8 @@ Entrée en vigueur
 2002
 26 juillet
 2002
+14 juin
+2008
 28 juillet
 2002
 10 avril
@@ -1094,6 +1098,8 @@ Entrée en vigueur
 2002
 13 août
 2003
+19 octobre
+2008
 9 mars
 2003
 12 octobre
@@ -1129,11 +1135,6 @@ Entrée en vigueur
 1er novembre 2003
 15 octobre
 2005
-10 avril
-2002
-14 décembre 2002
-4 avril
-2003
 17
 
 0.353.22
@@ -1145,6 +1146,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Laos
+Lesotho
+Lettonie* **
+Libéria
 Libye
 Liechtenstein
 Lituanie*
@@ -1171,10 +1176,12 @@ Nauru
 Nicaragua*
 Niger
 Nigéria
+Nioué
 Norvège* **
 Nouvelle-Zélande* b
 Ouganda
 Ouzbékistan
+Pakistan*
 Palaos
 Panama
 Papouasie-Nouvelle-Guinée
@@ -1184,13 +1191,11 @@ Aruba
 Pérou
 Philippines*
 Pologne**
-Portugal**
-République centrafricaine
-République tchèque
-Roumanie*
-Royaume-Uni**
-Russie*
 
+29 septembre
+12 novembre
+14 novembre
+5 mars
 9 juillet
 9 juillet
 20 février
@@ -1217,10 +1222,12 @@ Russie*
 14 novembre
 30 septembre
 16 juin
+22 juin
 15 juillet
 4 novembre
 5 novembre
 9 juillet
+17 juin
 14 novembre
 3 juillet
 30 septembre
@@ -1230,17 +1237,15 @@ Russie*
 10 novembre
 7 janvier
 26 septembre
-18 octobre
-19 février
-27 décembre
-9 janvier
-7 mars
-27 novembre
 
 18
 
 Entrée en vigueur
 
+2008 A
+2001
+2002
+2003 A
 2002
 2003
 2003 A
@@ -1267,10 +1272,12 @@ Entrée en vigueur
 2002
 2004 A
 2003
+2009 A
 2002
 2002
 2003
 2001
+2009 A
 2001 A
 2002
 2003 A
@@ -1280,13 +1287,11 @@ Entrée en vigueur
 2001
 2004
 2003
-2002
-2008
-2005
-2003
-2001
-2002
 
+29 octobre
+10 avril
+14 décembre
+4 avril
 8 août
 8 août
 22 mars
@@ -1313,10 +1318,12 @@ Entrée en vigueur
 14 décembre
 30 octobre
 16 juillet
+22 juillet
 14 août
 4 décembre
 5 décembre
 10 avril
+17 juillet
 10 avril
 2 août
 30 octobre
@@ -1326,13 +1333,11 @@ Entrée en vigueur
 10 avril
 6 février
 26 octobre
-17 novembre
-20 mars
-26 janvier
-8 février
-10 avril
-27 décembre
 
+2008
+2002
+2002
+2003
 2002
 2003
 2003
@@ -1359,10 +1364,12 @@ Entrée en vigueur
 2002
 2004
 2003
+2009
 2002
 2002
 2003
 2002
+2009
 2002
 2002
 2003
@@ -1372,12 +1379,6 @@ Entrée en vigueur
 2002
 2004
 2003
-2002
-2008
-2006
-2003
-2002
-2002
 
 0.353.22
 
@@ -1388,10 +1389,22 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Portugal**
+Qatar*
+République centrafricaine
+République dominicaine
+République tchèque
+Roumanie*
+Royaume-Uni**
+Guernesey
+Ile de Man
+Jersey
+Russie*
 Rwanda
 Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les Grenadines*
+Salomon, Iles
 Samoa
 Sao Tomé-et-Principe
 Sénégal
@@ -1412,19 +1425,29 @@ Tanzanie
 Thaïlande*
 Togo
 Tonga
+Trinité-et-Tobago*
 Tunisie*
 Turkménistan
 Turquie*
 Ukraine
 Uruguay
-Vanuatu
-Venezuela*
-Vietnam*
 
+18 octobre
+27 juin
+19 février
+4 septembre
+27 décembre
+9 janvier
+7 mars
+25 septembre
+25 septembre
+25 septembre
+27 novembre
 13 mai
 16 novembre
 12 mars
 28 mars
+24 septembre
 27 septembre
 12 avril
 24 septembre
@@ -1445,28 +1468,31 @@ Vietnam*
 29 septembre
 10 mars
 9 décembre
+23 septembre
 10 juin
 7 janvier
 28 juin
 6 décembre
 8 janvier
-31 octobre
-23 septembre
-25 septembre
-
-*
-**
-
-a
-b
-c
 
 Entrée en vigueur
 
 2002
+2008 A
+2008
+2008
+2005
+2003
+2001
+2008
+2008
+2008
+2002
+2002
 2001
 2002
 2002
+2009 A
 2002
 2006 A
 2004 A
@@ -1487,19 +1513,29 @@ Entrée en vigueur
 2004
 2003
 2002 A
+2009 A
 2003
 2005 A
 2002
 2002
 2004
-2005 A
-2003
-2002 A
 
+17 novembre
+27 juillet
+20 mars
+4 octobre
+26 janvier
+8 février
+10 avril
+25 septembre
+25 septembre
+25 septembre
+27 décembre
 12 juin
 10 avril
 11 avril
 27 avril
+24 octobre
 27 octobre
 12 mai
 24 octobre
@@ -1520,19 +1556,29 @@ Entrée en vigueur
 29 octobre
 9 avril
 8 janvier
+23 octobre
 10 juillet
 6 février
 28 juillet
 5 janvier
 7 février
-30 novembre
-23 octobre
-25 octobre
 
 2002
+2008
+2008
+2008
+2006
+2003
+2002
+2008
+2008
+2008
 2002
 2002
 2002
+2002
+2002
+2009
 2002
 2006
 2004
@@ -1553,11 +1599,48 @@ Entrée en vigueur
 2004
 2003
 2003
+2009
 2003
 2005
 2002
 2003
 2004
+
+19
+
+0.353.22
+
+Extradition
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Entrée en vigueur
+
+Vanuatu
+Venezuela*
+Vietnam*
+
+31 octobre
+2005 A
+23 septembre 2003
+25 septembre 2002 A
+
+30 novembre
+23 octobre
+25 octobre
+
+*
+**
+
+a
+b
+c
+
+20
+
 2005
 2003
 2002
@@ -1571,11 +1654,3 @@ Section des traités internationaux, 3003 Berne.
 La convention ne s’applique pas aux îles Féroé et au Groenland.
 La convention ne s’applique pas aux Tokélau.
 Pour le Royaume en Europe.
-
-19
-
-0.353.22
-
-20
-
-Extradition
