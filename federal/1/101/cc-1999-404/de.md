@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 lang: "de"
-version: "2009-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20090517/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-404-20090517-de-pdf-a.pdf"
+version: "2009-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20090927/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-404-20090927-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der Schweizerischen Eidgenossenschaft
 
 101
 
-vom 18. April 1999 (Stand am 17. Mai 2009)
+vom 18. April 1999 (Stand am 27. September 2009)
 
 Präambel
 Im Namen Gottes des Allmächtigen!
@@ -105,11 +105,7 @@ Art. 7
 Menschenwürde
 
 Die Würde des Menschen ist zu achten und zu schützen.
-Art. 8
 
-Rechtsgleichheit
-
-1 Alle Menschen sind vor dem Gesetz gleich.
 2
 
 2
@@ -120,8 +116,13 @@ Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008
 
 Schweizerische Eidgenossenschaft
 
+Art. 8
+
 101
 
+Rechtsgleichheit
+
+1 Alle Menschen sind vor dem Gesetz gleich.
 2 Niemand darf diskriminiert werden, namentlich nicht wegen der Herkunft, der
 
 Rasse, des Geschlechts, des Alters, der Sprache, der sozialen Stellung, der Lebensform, der religiösen, weltanschaulichen oder politischen Überzeugung oder wegen
@@ -174,18 +175,17 @@ Schutz der Privatsphäre
 Wohnung sowie ihres Brief-, Post- und Fernmeldeverkehrs.
 2 Jede Person hat Anspruch auf Schutz vor Missbrauch ihrer persönlichen Daten.
 
+3
+
+101
 Art. 14
+
+Bundesverfassung
 
 Recht auf Ehe und Familie
 
 Das Recht auf Ehe und Familie ist gewährleistet.
-
-3
-
-101
 Art. 15
-
-Bundesverfassung
 
 Glaubens- und Gewissensfreiheit
 
@@ -243,18 +243,17 @@ Art. 21
 Kunstfreiheit
 
 Die Freiheit der Kunst ist gewährleistet.
-Art. 22
-
-Versammlungsfreiheit
-
-1 Die Versammlungsfreiheit ist gewährleistet.
-
 4
 
 Schweizerische Eidgenossenschaft
 
+Art. 22
+
 101
 
+Versammlungsfreiheit
+
+1 Die Versammlungsfreiheit ist gewährleistet.
 2 Jede Person hat das Recht, Versammlungen zu organisieren, an Versammlungen
 
 teilzunehmen oder Versammlungen fernzubleiben.
@@ -310,13 +309,6 @@ Wirtschaftsfreiheit
 2 Sie umfasst insbesondere die freie Wahl des Berufes sowie den freien Zugang zu
 
 einer privatwirtschaftlichen Erwerbstätigkeit und deren freie Ausübung.
-Art. 28
-
-Koalitionsfreiheit
-
-1 Die Arbeitnehmerinnen und Arbeitnehmer, die Arbeitgeberinnen und Arbeitgeber
-
-sowie ihre Organisationen haben das Recht, sich zum Schutz ihrer Interessen zusammenzuschliessen, Vereinigungen zu bilden und solchen beizutreten oder fernzubleiben.
 
 5
 
@@ -324,6 +316,13 @@ sowie ihre Organisationen haben das Recht, sich zum Schutz ihrer Interessen zusa
 
 Bundesverfassung
 
+Art. 28
+
+Koalitionsfreiheit
+
+1 Die Arbeitnehmerinnen und Arbeitnehmer, die Arbeitgeberinnen und Arbeitgeber
+
+sowie ihre Organisationen haben das Recht, sich zum Schutz ihrer Interessen zusammenzuschliessen, Vereinigungen zu bilden und solchen beizutreten oder fernzubleiben.
 2 Streitigkeiten sind nach Möglichkeit durch Verhandlung oder Vermittlung beizu-
 
 legen.
@@ -369,13 +368,6 @@ Gerichtsstand vorsehen.
 und Urteilsverkündung sind öffentlich. Das Gesetz kann
 
 Ausnahmen vorsehen.
-Art. 31
-
-Freiheitsentzug
-
-1 Die Freiheit darf einer Person nur in den vom Gesetz selbst vorgesehenen Fällen
-
-und nur auf die im Gesetz vorgeschriebene Weise entzogen werden.
 
 3
 
@@ -387,8 +379,15 @@ Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. Jan. 2007
 
 Schweizerische Eidgenossenschaft
 
+Art. 31
+
 101
 
+Freiheitsentzug
+
+1 Die Freiheit darf einer Person nur in den vom Gesetz selbst vorgesehenen Fällen
+
+und nur auf die im Gesetz vorgeschriebene Weise entzogen werden.
 2 Jede Person, der die Freiheit entzogen wird, hat Anspruch darauf, unverzüglich und
 
 in einer ihr verständlichen Sprache über die Gründe des Freiheitsentzugs und über
@@ -443,16 +442,17 @@ Verwirklichung der Grundrechte
 2 Wer staatliche Aufgaben wahrnimmt, ist an die Grundrechte gebunden und ver-
 
 pflichtet, zu ihrer Verwirklichung beizutragen.
-3 Die Behörden sorgen dafür, dass die Grundrechte, soweit sie sich dazu eignen,
-
-auch unter Privaten wirksam werden.
 
 7
 
 101
-Art. 36
 
 Bundesverfassung
+
+3 Die Behörden sorgen dafür, dass die Grundrechte, soweit sie sich dazu eignen,
+
+auch unter Privaten wirksam werden.
+Art. 36
 
 Einschränkungen von Grundrechten
 
@@ -975,9 +975,7 @@ wirkungen bewaffneter Konflikte ist Sache des Bundes.
 2 Der Bund erlässt Vorschriften über den Einsatz des Zivilschutzes bei Katastrophen
 
 und in Notlagen.
-3 Er kann den Schutzdienst für Männer obligatorisch erklären. Für Frauen ist dieser
 
-freiwillig.
 14
 
 15
@@ -995,6 +993,9 @@ Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 20
 
 Bundesverfassung
 
+3 Er kann den Schutzdienst für Männer obligatorisch erklären. Für Frauen ist dieser
+
+freiwillig.
 4 Der Bund erlässt Vorschriften über den angemessenen Ersatz des Erwerbsausfalls.
 5 Personen, die Schutzdienst leisten und dabei gesundheitlichen Schaden erleiden
 
@@ -1031,7 +1032,6 @@ der und Jugendlichen bis längstens zum vollendeten 20. Altersjahr.19
 
 Bereich des Schuleintrittsalters und der Schulpflicht, der Dauer und Ziele der Bildungsstufen und von deren Übergängen sowie der Anerkennung von Abschlüssen
 zustande, so erlässt der Bund die notwendigen Vorschriften.20
-5 Der Bund regelt den Beginn des Schuljahres.21
 
 16
 17
@@ -1040,7 +1040,6 @@ zustande, so erlässt der Bund die notwendigen Vorschriften.20
 19
 
 20
-21
 
 16
 
@@ -1055,13 +1054,12 @@ Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008
 5771; BBl 2002 2291, 2003 6591, 2005 951).
 Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005,
 BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005,
-BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 Schweizerische Eidgenossenschaft
 
 101
 
+5 Der Bund regelt den Beginn des Schuljahres.21
 6 Bei
 
 der Vorbereitung von Erlassen des Bundes, welche die Zuständigkeit der
@@ -1108,14 +1106,12 @@ Art. 64
 Forschung
 
 1 Der Bund fördert die wissenschaftliche Forschung und die Innovation.25
-2 Er kann die Förderung insbesondere davon abhängig machen, dass die Qualitäts-
 
-sicherung und die Koordination sichergestellt sind.26
+21
 22
 23
 24
 25
-26
 
 Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005,
 BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
@@ -1134,6 +1130,9 @@ BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 Bundesverfassung
 
+2 Er kann die Förderung insbesondere davon abhängig machen, dass die Qualitäts-
+
+sicherung und die Koordination sichergestellt sind.26
 3 Er kann Forschungsstätten errichten, übernehmen oder betreiben.
 
 Art. 64a27
@@ -1176,16 +1175,13 @@ Förderung von Kindern und Jugendlichen31
 1 Bund und Kantone tragen bei der Erfüllung ihrer Aufgaben den besonderen Förde-
 
 rungs- und Schutzbedürfnissen von Kindern und Jugendlichen Rechnung.
-2 Der Bund kann in Ergänzung zu kantonalen Massnahmen die ausserschulische
 
-Arbeit mit Kindern und Jugendlichen unterstützen.32
-
+26
 27
 28
 29
 30
 31
-32
 
 18
 
@@ -1204,9 +1200,12 @@ BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 Schweizerische Eidgenossenschaft
 
-Art. 68
-
 101
+
+2 Der Bund kann in Ergänzung zu kantonalen Massnahmen die ausserschulische
+
+Arbeit mit Kindern und Jugendlichen unterstützen.32
+Art. 68
 
 Sport
 
@@ -1256,13 +1255,11 @@ Film
 2 Er kann Vorschriften zur Förderung der Vielfalt und der Qualität des Filmangebots
 
 erlassen.
-Art. 72
 
-Kirche und Staat
+32
 
-1 Für die Regelung des Verhältnisses zwischen Kirche und Staat sind die Kantone
-
-zuständig.
+Angenommen in der Volksabstimmung vom 21. Mai 2006 (BB vom 16. Dez. 2005,
+BRB vom 27. Juli 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 
 19
 
@@ -1270,6 +1267,13 @@ zuständig.
 
 Bundesverfassung
 
+Art. 72
+
+Kirche und Staat
+
+1 Für die Regelung des Verhältnisses zwischen Kirche und Staat sind die Kantone
+
+zuständig.
 2 Bund und Kantone können im Rahmen ihrer Zuständigkeit Massnahmen treffen
 
 zur Wahrung des öffentlichen Friedens zwischen den Angehörigen der verschiedenen Religionsgemeinschaften.
@@ -1314,10 +1318,6 @@ Art. 75a34
 Vermessung
 
 1 Die Landesvermessung ist Sache des Bundes.
-2 Der Bund erlässt Vorschriften über die amtliche Vermessung.
-3 Er kann Vorschriften erlassen über die Harmonisierung amtlicher Informationen,
-
-welche Grund und Boden betreffen.
 
 33
 34
@@ -1332,18 +1332,22 @@ Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008
 
 Schweizerische Eidgenossenschaft
 
-Art. 76
-
 101
+
+2 Der Bund erlässt Vorschriften über die amtliche Vermessung.
+3 Er kann Vorschriften erlassen über die Harmonisierung amtlicher Informationen,
+
+welche Grund und Boden betreffen.
+Art. 76
 
 Wasser
 
 1 Der Bund sorgt im Rahmen seiner Zuständigkeiten für die haushälterische Nutzung
 
 und den Schutz der Wasservorkommen sowie für die Abwehr schädigender Einwirkungen des Wassers.
-2 Er legt Grundsätze fest über die Erhaltung und die Erschliessung der Wasservor-
+2 Er legt Grundsätze fest über die Erhaltung und die Erschliessung der Wasser-
 
-kommen, über die Nutzung der Gewässer zur Energieerzeugung und für Kühlzwecke sowie über andere Eingriffe in den Wasserkreislauf.
+vorkommen, über die Nutzung der Gewässer zur Energieerzeugung und für Kühlzwecke sowie über andere Eingriffe in den Wasserkreislauf.
 3 Er
 
 erlässt Vorschriften über den Gewässerschutz, die Sicherung angemessener
@@ -1385,9 +1389,6 @@ Stätten sowie Natur- und Kulturdenkmäler; er erhält sie ungeschmälert, wenn 
 
 von gesamtschweizerischer Bedeutung vertraglich oder durch Enteignung erwerben
 oder sichern.
-4 Er erlässt Vorschriften zum Schutz der Tier- und Pflanzenwelt und zur Erhaltung
-
-ihrer Lebensräume in der natürlichen Vielfalt. Er schützt bedrohte Arten vor Ausrottung.
 
 21
 
@@ -1395,6 +1396,9 @@ ihrer Lebensräume in der natürlichen Vielfalt. Er schützt bedrohte Arten vor 
 
 Bundesverfassung
 
+4 Er erlässt Vorschriften zum Schutz der Tier- und Pflanzenwelt und zur Erhaltung
+
+ihrer Lebensräume in der natürlichen Vielfalt. Er schützt bedrohte Arten vor Ausrottung.
 5 Moore und Moorlandschaften von besonderer Schönheit und gesamtschweizeri-
 
 scher Bedeutung sind geschützt. Es dürfen darin weder Anlagen gebaut noch Bodenveränderungen vorgenommen werden. Ausgenommen sind Einrichtungen, die
@@ -1458,7 +1462,6 @@ müssen.
 3 Die Benützung öffentlicher Strassen ist gebührenfrei. Die Bundesversammlung
 
 kann Ausnahmen bewilligen.
-
 22
 
 Schweizerische Eidgenossenschaft
@@ -1514,14 +1517,14 @@ Art. 86
 Verbrauchssteuer auf Treibstoffen und übrige Verkehrsabgaben
 
 1 Der Bund kann auf Treibstoffen eine Verbrauchssteuer erheben.
-2 Er erhebt eine Abgabe für die Benützung der Nationalstrassen durch Motorfahr-
-
-zeuge und Anhänger, die nicht der Schwerverkehrsabgabe unterstehen.
 
 *
 35
 
 36
+
+*
+*
 
 Mit Übergangsbestimmung.
 Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008
@@ -1530,6 +1533,8 @@ Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008
 Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008
 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765
 5771; BBl 2002 2291, 2003 6591, 2005 951).
+Mit Übergangsbestimmung.
+Mit Übergangsbestimmung.
 
 23
 
@@ -1537,6 +1542,9 @@ Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008
 
 Bundesverfassung
 
+2 Er erhebt eine Abgabe für die Benützung der Nationalstrassen durch Motorfahr-
+
+zeuge und Anhänger, die nicht der Schwerverkehrsabgabe unterstehen.
 3 Er verwendet die Hälfte des Reinertrags der Verbrauchssteuer auf Treibstoffen
 
 sowie den Reinertrag der Nationalstrassenabgabe für folgende Aufgaben und Aufwendungen im Zusammenhang mit dem Strassenverkehr:
@@ -1576,9 +1584,6 @@ Fuss- und Wanderwege
 2 Er kann Massnahmen der Kantone zur Anlage und Erhaltung solcher Netze unter-
 
 stützen und koordinieren.
-3 Er nimmt bei der Erfüllung seiner Aufgaben Rücksicht auf Fuss- und Wanderweg-
-
-netze und ersetzt Wege, die er aufheben muss.
 
 37
 
@@ -1614,6 +1619,10 @@ Mit Übergangsbestimmung.
 Schweizerische Eidgenossenschaft
 
 101
+
+3 Er nimmt bei der Erfüllung seiner Aufgaben Rücksicht auf Fuss- und Wanderweg-
+
+netze und ersetzt Wege, die er aufheben muss.
 
 6. Abschnitt: Energie und Kommunikation
 Art. 89
@@ -1660,14 +1669,6 @@ Post- und Fernmeldewesen
 2 Der Bund sorgt für eine ausreichende und preiswerte Grundversorgung mit Post-
 
 und Fernmeldediensten in allen Landesgegenden. Die Tarife werden nach einheitlichen Grundsätzen festgelegt.
-Art. 93
-
-Radio und Fernsehen
-
-1 Die Gesetzgebung über Radio und Fernsehen sowie über andere Formen der öf-
-
-fentlichen fernmeldetechnischen Verbreitung von Darbietungen und Informationen
-ist Sache des Bundes.
 
 *
 
@@ -1679,6 +1680,14 @@ Mit Übergangsbestimmung.
 
 Bundesverfassung
 
+Art. 93
+
+Radio und Fernsehen
+
+1 Die Gesetzgebung über Radio und Fernsehen sowie über andere Formen der öf-
+
+fentlichen fernmeldetechnischen Verbreitung von Darbietungen und Informationen
+ist Sache des Bundes.
 2 Radio und Fernsehen tragen zur Bildung und kulturellen Entfaltung, zur freien
 
 Meinungsbildung und zur Unterhaltung bei. Sie berücksichtigen die Besonderheiten
@@ -1721,13 +1730,6 @@ Erwerbstätigkeit.
 
 dass Personen mit einer wissenschaftlichen Ausbildung oder mit einem eidgenössischen, kantonalen oder kantonal anerkannten Ausbildungsabschluss ihren Beruf in
 der ganzen Schweiz ausüben können.
-Art. 96
-
-Wettbewerbspolitik
-
-1 Der Bund erlässt Vorschriften gegen volkswirtschaftlich oder sozial schädliche
-
-Auswirkungen von Kartellen und anderen Wettbewerbsbeschränkungen.
 
 *
 
@@ -1737,8 +1739,15 @@ Mit Übergangsbestimmung.
 
 Schweizerische Eidgenossenschaft
 
+Art. 96
+
 101
 
+Wettbewerbspolitik
+
+1 Der Bund erlässt Vorschriften gegen volkswirtschaftlich oder sozial schädliche
+
+Auswirkungen von Kartellen und anderen Wettbewerbsbeschränkungen.
 2 Er trifft Massnahmen:
 
 a.
@@ -1798,9 +1807,6 @@ Konjunkturpolitik
 1 Der Bund trifft Massnahmen für eine ausgeglichene konjunkturelle Entwicklung,
 
 insbesondere zur Verhütung und Bekämpfung von Arbeitslosigkeit und Teuerung.
-2 Er berücksichtigt die wirtschaftliche Entwicklung der einzelnen Landesgegenden.
-
-Er arbeitet mit den Kantonen und der Wirtschaft zusammen.
 
 27
 
@@ -1808,6 +1814,8 @@ Er arbeitet mit den Kantonen und der Wirtschaft zusammen.
 
 Bundesverfassung
 
+2 Er berücksichtigt die wirtschaftliche Entwicklung der einzelnen Landesgegenden.
+Er arbeitet mit den Kantonen und der Wirtschaft zusammen.
 3 Im Geld- und Kreditwesen, in der Aussenwirtschaft und im Bereich der öffentli-
 
 chen Finanzen kann er nötigenfalls vom Grundsatz der Wirtschaftsfreiheit abweichen.
@@ -1859,13 +1867,13 @@ Landwirtschaft
 
 Markt ausgerichtete Produktion einen wesentlichen Beitrag leistet zur:
 a.
-
+*
 *
 
 28
 
 sicheren Versorgung der Bevölkerung;
-
+Mit Übergangsbestimmung.
 Mit Übergangsbestimmung.
 
 Schweizerische Eidgenossenschaft
@@ -2232,13 +2240,14 @@ a.
 48
 
 *
+*
 
 Die Versicherung gewährt angemessenen Erwerbsersatz und unterstützt
 Massnahmen zur Verhütung und Bekämpfung der Arbeitslosigkeit.
-
 Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008
 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765
 5771; BBl 2002 2291, 2003 6591, 2005 951).
+Mit Übergangsbestimmung.
 Mit Übergangsbestimmung.
 
 33
@@ -2584,20 +2593,24 @@ Direkte Steuern*
 
 1 Der Bund kann eine direkte Steuer erheben:
 
-a.
 56
+*
 *
 
 38
 
-von höchstens 11,5 Prozent auf dem Einkommen der natürlichen Personen;
 Angenommen in der Volksabstimmung vom 2. Dez. 2001 (BB vom 22. Juni 2001,
 BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
+Mit Übergangsbestimmung.
 Mit Übergangsbestimmung.
 
 Schweizerische Eidgenossenschaft
 
+a.
+
 101
+
+von höchstens 11,5 Prozent auf dem Einkommen der natürlichen Personen;
 
 b.57 von höchstens 8,5 Prozent auf dem Reinertrag der juristischen Personen;
 c.
@@ -2641,9 +2654,6 @@ einschliesslich Eigenverbrauch sowie auf Einfuhren eine Mehrwertsteuer mit einem
 Normalsatz von höchstens 6,5 Prozent und einem reduzierten Satz von mindestens
 2,0 Prozent erheben.
 
-2 Das Gesetz kann für die Besteuerung der Beherbergungsleistungen einen Satz
-
-zwischen dem reduzierten Satz und dem Normalsatz festlegen.61
 57
 
 58
@@ -2653,7 +2663,6 @@ zwischen dem reduzierten Satz und dem Normalsatz festlegen.61
 60
 
 *
-61
 
 Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007
 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, –
@@ -2668,9 +2677,6 @@ Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007
 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, –
 AS 2006 1057 1058; BBl 2003 1531, 2004 1363, 2005 951).
 Mit Übergangsbestimmung.
-Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. Art. 36 Abs. 2 des
-BG vom 2. Sept. 1999 über die Mehrwertsteuer (SR 641.20). Danach beträgt der
-Mehrwertsteuersatz mit Wirkung ab 1. Jan. 2001 3,6 % (Sondersatz für Beherbergungsleistungen bis zum 31. Dez. 2010).
 
 39
 
@@ -2678,6 +2684,9 @@ Mehrwertsteuersatz mit Wirkung ab 1. Jan. 2001 3,6 % (Sondersatz für Beherbergu
 
 Bundesverfassung
 
+2 Das Gesetz kann für die Besteuerung der Beherbergungsleistungen einen Satz
+
+zwischen dem reduzierten Satz und dem Normalsatz festlegen.61
 3 Ist wegen der Entwicklung des Altersaufbaus die Finanzierung der Alters-, Hinter-
 
 lassenen- und Invalidenversicherung nicht mehr gewährleistet, so kann in der Form
@@ -2724,6 +2733,28 @@ Stempelsteuer und Verrechnungssteuer
 1 Der Bund kann auf Wertpapieren, auf Quittungen von Versicherungsprämien und
 
 auf anderen Urkunden des Handelsverkehrs eine Stempelsteuer erheben; ausgenommen von der Stempelsteuer sind Urkunden des Grundstück- und Grundpfandverkehrs.
+
+61
+
+62
+
+*
+
+40
+
+Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. Art. 36 Abs. 2 des
+BG vom 2. Sept. 1999 über die Mehrwertsteuer (SR 641.20). Danach beträgt der
+Mehrwertsteuersatz mit Wirkung ab 1. Jan. 2001 3,6 % (Sondersatz für Beherbergungsleistungen bis zum 31. Dez. 2010).
+Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. Art. 36 Abs. 1 und 3
+des BG vom 2. Sept. 1999 über die Mehrwertsteuer (SR 641.20). Danach betragen die
+Mehrwertsteuersätze mit Wirkung ab 1. Jan. 2001 7,6 % (Normalsatz) und 2,4 %
+(ermässigter Satz).
+Mit Übergangsbestimmung.
+
+Schweizerische Eidgenossenschaft
+
+101
+
 2 Der Bund kann auf dem Ertrag von beweglichem Kapitalvermögen, auf Lotterie-
 
 gewinnen und auf Versicherungsleistungen eine Verrechnungssteuer erheben. Vom
@@ -2734,27 +2765,7 @@ Zölle
 
 Die Gesetzgebung über Zölle und andere Abgaben auf dem grenzüberschreitenden
 Warenverkehr ist Sache des Bundes.
-62
-
-*
-63
-
-40
-
-Von dieser Kompetenz hat der Gesetzgeber Gebrauch gemacht; vgl. Art. 36 Abs. 1 und 3
-des BG vom 2. Sept. 1999 über die Mehrwertsteuer (SR 641.20). Danach betragen die
-Mehrwertsteuersätze mit Wirkung ab 1. Jan. 2001 7,6 % (Normalsatz) und 2,4 %
-(ermässigter Satz).
-Mit Übergangsbestimmung.
-Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008
-(BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765
-5771; BBl 2002 2291, 2003 6591, 2005 951).
-
-Schweizerische Eidgenossenschaft
-
 Art. 134
-
-101
 
 Ausschluss kantonaler und kommunaler Besteuerung
 
@@ -2795,6 +2806,23 @@ die steuerliche Wettbewerbsfähigkeit der Kantone im nationalen und internationa
 
 Kantone und den Bund zur Verfügung gestellt. Die Leistungen der ressourcenstarken Kantone betragen mindestens zwei Drittel und höchstens 80 Prozent der Leistungen des Bundes.
 
+63
+
+64
+
+Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008
+(BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765
+5771; BBl 2002 2291, 2003 6591, 2005 951).
+Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008
+(BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765
+5771; BBl 2002 2291, 2003 6591, 2005 951).
+
+41
+
+101
+
+Bundesverfassung
+
 4. Titel: Volk und Stände
 1. Kapitel: Allgemeine Bestimmungen
 Art. 136
@@ -2808,19 +2836,6 @@ zern zu, die das 18. Altersjahr zurückgelegt haben und die nicht wegen Geistesk
 
 nehmen sowie Volksinitiativen und Referenden in Bundesangelegenheiten ergreifen
 und unterzeichnen.
-
-64
-
-Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008
-(BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765
-5771; BBl 2002 2291, 2003 6591, 2005 951).
-
-41
-
-101
-
-Bundesverfassung
-
 Art. 137
 
 Politische Parteien
@@ -2838,27 +2853,13 @@ Volksinitiative auf Totalrevision der Bundesverfassung
 lichung ihrer Initiative eine Totalrevision der Bundesverfassung vorschlagen.65
 2 Dieses Begehren ist dem Volk zur Abstimmung zu unterbreiten.
 
-Art. 139 (neu)66
+Art. 13966
 
-Formulierte Volksinitiative auf Teilrevision der
-Bundesverfassung
+Volksinitiative auf Teilrevision der Bundesverfassung
 
-1 100 000 Stimmberechtigte können innert 18 Monaten seit der amtlichen Veröffent-
+1 100 000 Stimmberechtigte können innert 18 Monaten seit der amtlichen Veröf-
 
-lichung ihrer Initiative in der Form eines ausgearbeiteten Entwurfs eine Teilrevision
-der Bundesverfassung verlangen.
-2 Verletzt die Initiative die Einheit der Form, die Einheit der Materie oder zwingende Bestimmungen des Völkerrechts, so erklärt die Bundesversammlung sie für ganz
-oder teilweise ungültig.
-3 Die Initiative wird Volk und Ständen zur Abstimmung unterbreitet. Die Bundes-
-
-versammlung empfiehlt die Initiative zur Annahme oder zur Ablehnung. Sie kann
-der Initiative einen Gegenentwurf gegenüberstellen.
-Art. 139 (alt)67 Volksinitiative auf Teilrevision der Bundesverfassung
-1 100 000 Stimmberechtigte
-
-können eine Teilrevision der Bundesverfassung ver-
-
-langen.
+fentlichung ihrer Initiative eine Teilrevision der Bundesverfassung verlangen.
 2 Die
 
 Volksinitiative auf Teilrevision der Bundesverfassung kann die Form der
@@ -2868,46 +2869,42 @@ allgemeinen Anregung oder des ausgearbeiteten Entwurfs haben.
 
 gende Bestimmungen des Völkerrechts, so erklärt die Bundesversammlung sie für
 ganz oder teilweise ungültig.
+4 Ist die Bundesversammlung mit einer Initiative in der Form der allgemeinen Anre-
 
+gung einverstanden, so arbeitet sie die Teilrevision im Sinn der Initiative aus und
+unterbreitet sie Volk und Ständen zur Abstimmung. Lehnt sie die Initiative ab, so
+unterbreitet sie diese dem Volk zur Abstimmung; das Volk entscheidet, ob der
 65
 
 66
-
-67
 
 42
 
 Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003
 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 –
 AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
-Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003
-(BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 –
-AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
-Bis auf weiteres bleiben diese Bestimmungen in Kraft und damit die Initiative in der
-Form der allgemeinen Anregung möglich (siehe Ziff. II des BB vom 19. Juni 2003 –
-AS 2003 1953).
+Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009
+(BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907,
+2009 13 8719).
 
 Schweizerische Eidgenossenschaft
 
 101
 
-4 Ist die Bundesversammlung mit einer Initiative in der Form der allgemeinen Anre-
-
-gung einverstanden, so arbeitet sie die Teilrevision im Sinn der Initiative aus und
-unterbreitet sie Volk und Ständen zur Abstimmung. Lehnt sie die Initiative ab, so
-unterbreitet sie diese dem Volk zur Abstimmung; das Volk entscheidet, ob der
 Initiative Folge zu geben ist. Stimmt es zu, so arbeitet die Bundesversammlung eine
 entsprechende Vorlage aus.
-5…
-6 Volk und Stände stimmen gleichzeitig über die Initiative und den Gegenentwurf
+5 Eine Initiative in der Form des ausgearbeiteten Entwurfs wird Volk und Ständen
 
-ab. …
-Art. 139a68
-Art. 139b69
+zur Abstimmung unterbreitet. Die Bundesversammlung empfiehlt die Initiative zur
+Annahme oder zur Ablehnung. Sie kann der Initiative einen Gegenentwurf gegenüberstellen.
+Art. 139a67
+Art. 139b68
 
 Verfahren bei Initiative und Gegenentwurf
 
-1…
+1 Die Stimmberechtigten stimmen gleichzeitig über die Initiative und den Gegen-
+
+entwurf ab.69
 2 Sie können beiden Vorlagen zustimmen. In der Stichfrage können sie angeben,
 
 welcher Vorlage sie den Vorrang geben, falls beide angenommen werden.
@@ -2938,27 +2935,27 @@ zur Abstimmung unterbreitet werden.
 
 2 Dem Volk werden zur Abstimmung unterbreitet:
 
+a.
+67
+
 68
 
 69
 
-a.
-
 die Volksinitiativen auf Totalrevision der Bundesverfassung;
-
-b.
-
-die Volksinitiativen auf Teilrevision der Bundesverfassung in der Form der
-allgemeinen Anregung, die von der Bundesversammlung abgelehnt worden
-sind;
-
 Angenommen in der Volksabstimmung vom 9. Febr. 2003 (BB vom 4. Okt. 2002,
-BRB vom 25. März 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485,
-2003 3111). Dieser Art. ist noch nicht in Kraft.
+BRB vom 25. März 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111).
+Aufgehoben in der Volksabstimmung vom 27. Sept. 2009, mit Wirkung seit 27. Sept.
+2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891
+2907, 2009 13 8719). Dieser Art. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft
+getreten.
 Angenommen in der Volksabstimmung vom 9. Febr. 2003, Abs. 2 und 3 in Kraft seit
 1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 –
-AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). Abs. 1 tritt
-zu einem späteren Zeitpunkt in Kraft.
+AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). Abs. 1 in
+der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft getreten.
+Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009
+(BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907,
+2009 13 8719).
 
 43
 
@@ -2966,6 +2963,10 @@ zu einem späteren Zeitpunkt in Kraft.
 
 Bundesverfassung
 
+abis. …70
+b.71 die Volksinitiativen auf Teilrevision der Bundesverfassung in der Form der
+allgemeinen Anregung, die von der Bundesversammlung abgelehnt worden
+sind;
 c.
 
 die Frage, ob eine Totalrevision der Bundesverfassung durchzuführen ist, bei
@@ -2979,7 +2980,7 @@ Fakultatives Referendum
 
 es 50 000 Stimmberechtigte oder acht Kantone innerhalb von
 100 Tagen seit der amtlichen Veröffentlichung des Erlasses, so werden dem Volk
-zur Abstimmung vorgelegt:70
+zur Abstimmung vorgelegt:72
 a.
 
 Bundesgesetze;
@@ -2997,33 +2998,19 @@ d.
 völkerrechtliche Verträge, die:
 1. unbefristet und unkündbar sind;
 2. den Beitritt zu einer internationalen Organisation vorsehen;
-3.71 wichtige rechtsetzende Bestimmungen enthalten oder deren Umsetzung
+3.73 wichtige rechtsetzende Bestimmungen enthalten oder deren Umsetzung
 den Erlass von Bundesgesetzen erfordert.
 
-2 …72
+2 …74
 
-Art. 141a73
+Art. 141a75
 
 Umsetzung von völkerrechtlichen Verträgen
 
 1 Untersteht
 
 der Genehmigungsbeschluss eines völkerrechtlichen Vertrags dem
-obligatorischen Referendum, so kann die Bundesversammlung die Verfassungsänderungen, die der Umsetzung des Vertrages dienen, in den Genehmigungsbeschluss
-aufnehmen.
-
-2 Untersteht
-
-der Genehmigungsbeschluss eines völkerrechtlichen Vertrags dem
-fakultativen Referendum, so kann die Bundesversammlung die Gesetzesänderungen,
-die der Umsetzung des Vertrages dienen, in den Genehmigungsbeschluss aufnehmen.
-Art. 142
-
-Erforderliche Mehrheiten
-
-1 Die Vorlagen, die dem Volk zur Abstimmung unterbreitet werden, sind angenom-
-
-men, wenn die Mehrheit der Stimmenden sich dafür ausspricht.
+obligatorischen Referendum, so kann die Bundesversammlung die Verfassungsände-
 
 70
 
@@ -3033,8 +3020,21 @@ men, wenn die Mehrheit der Stimmenden sich dafür ausspricht.
 
 73
 
+74
+
+75
+
 44
 
+Angenommen in der Volksabstimmung vom 9. Febr. 2003 (BB vom 4. Okt. 2002,
+BRB vom 25. März 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111).
+Aufgehoben in der Volksabstimmung vom 27. Sept. 2009, mit Wirkung seit 27. Sept.
+2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891
+2907, 2009 13 8719). Dieser Bst. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft
+getreten.
+Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009
+(BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907,
+2009 13 8719).
 Angenommen in der Volksabstimmung vom 9. Febr. 2003, in Kraft seit 1. Aug. 2003
 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 –
 AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
@@ -3052,7 +3052,22 @@ Schweizerische Eidgenossenschaft
 
 101
 
+rungen, die der Umsetzung des Vertrages dienen, in den Genehmigungsbeschluss
+aufnehmen.
+2 Untersteht
+
+der Genehmigungsbeschluss eines völkerrechtlichen Vertrags dem
+fakultativen Referendum, so kann die Bundesversammlung die Gesetzesänderungen,
+die der Umsetzung des Vertrages dienen, in den Genehmigungsbeschluss aufnehmen.
+Art. 142
+
+Erforderliche Mehrheiten
+
+1 Die Vorlagen, die dem Volk zur Abstimmung unterbreitet werden, sind angenom-
+
+men, wenn die Mehrheit der Stimmenden sich dafür ausspricht.
 2 Die Vorlagen, die Volk und Ständen zur Abstimmung unterbreitet werden, sind
+
 angenommen, wenn die Mehrheit der Stimmenden und die Mehrheit der Stände sich
 dafür aussprechen.
 3 Das Ergebnis der Volksabstimmung im Kanton gilt als dessen Standesstimme.
@@ -3089,7 +3104,13 @@ Amtsdauer
 Die Mitglieder des Nationalrates und des Bundesrates sowie die Bundeskanzlerin
 oder der Bundeskanzler werden auf die Dauer von vier Jahren gewählt. Für die
 Richterinnen und Richter des Bundesgerichts beträgt die Amtsdauer sechs Jahre.
+
+45
+
+101
 Art. 146
+
+Bundesverfassung
 
 Staatshaftung
 
@@ -3102,12 +3123,6 @@ Vernehmlassungsverfahren
 Die Kantone, die politischen Parteien und die interessierten Kreise werden bei der
 Vorbereitung wichtiger Erlasse und anderer Vorhaben von grosser Tragweite sowie
 bei wichtigen völkerrechtlichen Verträgen zur Stellungnahme eingeladen.
-
-45
-
-101
-
-Bundesverfassung
 
 2. Kapitel: Bundesversammlung
 1. Abschnitt: Organisation
@@ -3156,7 +3171,14 @@ rufung.
 2 Ein Viertel der Mitglieder eines Rates oder der Bundesrat können die Einberufung
 
 der Räte zu einer ausserordentlichen Session verlangen.
+
+46
+
+Schweizerische Eidgenossenschaft
+
 Art. 152
+
+101
 
 Vorsitz
 
@@ -3170,13 +3192,6 @@ Parlamentarische Kommissionen
 
 1 Jeder Rat setzt aus seiner Mitte Kommissionen ein.
 2 Das Gesetz kann gemeinsame Kommissionen vorsehen.
-
-46
-
-Schweizerische Eidgenossenschaft
-
-101
-
 3 Das
 
 Gesetz kann einzelne Befugnisse, die nicht rechtsetzender Natur sind, an
@@ -3216,17 +3231,25 @@ a.
 
 die Gültigkeit oder Teilungültigkeit einer Volksinitiative;
 
-b.
+b.76 die Umsetzung einer vom Volk angenommenen Volksinitiative in Form der
+allgemeinen Anregung;
 
-…
+76
 
-c.
+Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009
+(BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907,
+2009 13 8719).
 
-…
+47
 
+101
+
+Bundesverfassung
+
+c.77 die Umsetzung eines vom Volk gutgeheissenen Bundesbeschlusses zur Einleitung einer Totalrevision der Bundesverfassung;
 d.
 
-den Voranschlag oder einen Nachtrag.74
+den Voranschlag oder einen Nachtrag.78
 
 Art. 157
 
@@ -3236,9 +3259,6 @@ Gemeinsame Verhandlung
 
 lung unter dem Vorsitz der Nationalratspräsidentin oder des Nationalratspräsidenten,
 um:
-
-74
-
 a.
 
 Wahlen vorzunehmen;
@@ -3250,17 +3270,6 @@ Zuständigkeitskonflikte zwischen den obersten Bundesbehörden zu entscheiden;
 c.
 
 Begnadigungen auszusprechen.
-
-Angenommen in der Volksabstimmung vom 9. Febr. 2003, Bst. a und d in Kraft seit
-1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 –
-AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). Bst. b und
-c treten zu einem späteren Zeitpunkt in Kraft.
-
-47
-
-101
-
-Bundesverfassung
 
 2 Die Vereinigte Bundesversammlung versammelt sich ausserdem bei besonderen
 
@@ -3293,11 +3302,33 @@ Subventionsbestimmungen sowie Verpflichtungskredite und Zahlungsrahmen, die neue
 neue wiederkehrende Ausgaben von mehr als 2 Millionen Franken nach sich
 ziehen;
 
-c.75 die Erhöhung der Gesamtausgaben bei ausserordentlichem Zahlungsbedarf
+c.79 die Erhöhung der Gesamtausgaben bei ausserordentlichem Zahlungsbedarf
 nach Artikel 126 Absatz 3.
+
+77
+
+78
+
+79
+
+48
+
+Angenommen in der Volksabstimmung vom 27. Sept. 2009, in Kraft seit 27. Sept. 2009
+(BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891 2907,
+2009 13 8719).
+Angenommen in der Volksabstimmung vom 9. Febr. 2003, Bst. a und d in Kraft seit
+1. Aug. 2003 (BB vom 4. Okt. 2002, BRB vom 25. März 2003, BB vom 19. Juni 2003 –
+AS 2003 1949 1953; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+Angenommen in der Volksabstimmung vom 2. Dez. 2001 (BB vom 22. Juni 2001,
+BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
+
+Schweizerische Eidgenossenschaft
+
+101
+
 4 Die Bundesversammlung kann die Beträge nach Absatz 3 Buchstabe b mit einer
 
-Verordnung der Teuerung anpassen.76
+Verordnung der Teuerung anpassen.80
 Art. 160
 
 Initiativrecht und Antragsrecht
@@ -3317,21 +3348,7 @@ Instruktionsverbot
 1 Die Mitglieder der Bundesversammlung stimmen ohne Weisungen.
 2 Sie legen ihre Interessenbindungen offen.
 
-75
-76
-
-48
-
-Angenommen in der Volksabstimmung vom 2. Dez. 2001 (BB vom 22. Juni 2001,
-BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
-Angenommen in der Volksabstimmung vom 2. Dez. 2001 (BB vom 22. Juni 2001,
-BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
-
-Schweizerische Eidgenossenschaft
-
 Art. 162
-
-101
 
 Immunität
 
@@ -3362,6 +3379,9 @@ Gesetzgebung
 1 Alle wichtigen rechtsetzenden Bestimmungen sind in der Form des Bundesgeset-
 
 zes zu erlassen. Dazu gehören insbesondere die grundlegenden Bestimmungen über:
+
+80
+
 a.
 
 die Ausübung der politischen Rechte;
@@ -3373,6 +3393,15 @@ die Einschränkungen verfassungsmässiger Rechte;
 c.
 
 die Rechte und Pflichten von Personen;
+
+Angenommen in der Volksabstimmung vom 2. Dez. 2001 (BB vom 22. Juni 2001,
+BRB vom 4. Febr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
+
+49
+
+101
+
+Bundesverfassung
 
 d.
 
@@ -3409,13 +3438,6 @@ werden. Es ist zu befristen.
 
 tritt dieses ein Jahr nach Annahme durch die Bundesversammlung ausser Kraft,
 wenn es nicht innerhalb dieser Frist vom Volk angenommen wird.
-
-49
-
-101
-
-Bundesverfassung
-
 3 Ein dringlich erklärtes Bundesgesetz, das keine Verfassungsgrundlage hat, tritt ein
 
 Jahr nach Annahme durch die Bundesversammlung ausser Kraft, wenn es nicht
@@ -3449,7 +3471,14 @@ den General.
 2 Das Gesetz kann die Bundesversammlung ermächtigen, weitere Wahlen vorzu-
 
 nehmen oder zu bestätigen.
+
+50
+
+Schweizerische Eidgenossenschaft
+
 Art. 169
+
+101
 
 Oberaufsicht
 
@@ -3471,14 +3500,7 @@ Aufträge an den Bundesrat
 
 Die Bundesversammlung kann dem Bundesrat Aufträge erteilen. Das Gesetz regelt
 die Einzelheiten, insbesondere die Instrumente, mit welchen die Bundesversammlung auf den Zuständigkeitsbereich des Bundesrates einwirken kann.
-
-50
-
-Schweizerische Eidgenossenschaft
-
 Art. 172
-
-101
 
 Beziehungen zwischen Bund und Kantonen
 
@@ -3530,6 +3552,12 @@ h.
 Sie entscheidet über Einzelakte, soweit ein Bundesgesetz dies ausdrücklich
 vorsieht.
 
+51
+
+101
+
+Bundesverfassung
+
 i.
 
 Sie entscheidet Zuständigkeitskonflikte zwischen den obersten Bundesbehörden.
@@ -3552,13 +3580,6 @@ Art. 174
 Bundesrat
 
 Der Bundesrat ist die oberste leitende und vollziehende Behörde des Bundes.
-
-51
-
-101
-
-Bundesverfassung
-
 Art. 175
 
 Zusammensetzung und Wahl
@@ -3569,10 +3590,10 @@ Zusammensetzung und Wahl
 Gesamterneuerung des Nationalrates gewählt.
 3 Sie werden aus allen Schweizerbürgerinnen und Schweizerbürgern, welche als
 
-Mitglieder des Nationalrates wählbar sind, auf die Dauer von vier Jahren gewählt.77
+Mitglieder des Nationalrates wählbar sind, auf die Dauer von vier Jahren gewählt.81
 4 Dabei ist darauf Rücksicht zu nehmen, dass die Landesgegenden und Sprachregio-
 
-nen angemessen vertreten sind.78
+nen angemessen vertreten sind.82
 Art. 176
 
 Vorsitz
@@ -3585,7 +3606,25 @@ Vizepräsident des Bundesrates werden von der Bundesversammlung aus den Mitglied
 
 oder der Bundespräsident kann nicht zur Vizepräsidentin oder zum Vizepräsidenten
 des folgenden Jahres gewählt werden.
+
+81
+
+82
+
+52
+
+Angenommen in der Volksabstimmung vom 7. Febr. 1999 (BB vom 9. Okt. 1998,
+BRB vom 2. März 1999 – AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800,
+1999 2475 8768).
+Angenommen in der Volksabstimmung vom 7. Febr. 1999 (BB vom 9. Okt. 1998,
+BRB vom 2. März 1999 – AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800,
+1999 2475 8768).
+
+Schweizerische Eidgenossenschaft
+
 Art. 177
+
+101
 
 Kollegial- und Departementalprinzip
 
@@ -3612,25 +3651,7 @@ ein Mitglied des Bundesrates vor.
 
 können durch Gesetz Organisationen und Personen des
 öffentlichen oder des privaten Rechts übertragen werden, die ausserhalb der Bundesverwaltung stehen.
-
-77
-
-78
-
-52
-
-Angenommen in der Volksabstimmung vom 7. Febr. 1999 (BB vom 9. Okt. 1998,
-BRB vom 2. März 1999 – AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800,
-1999 2475 8768).
-Angenommen in der Volksabstimmung vom 7. Febr. 1999 (BB vom 9. Okt. 1998,
-BRB vom 2. März 1999 – AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800,
-1999 2475 8768).
-
-Schweizerische Eidgenossenschaft
-
 Art. 179
-
-101
 
 Bundeskanzlei
 
@@ -3663,6 +3684,13 @@ soweit er durch Verfassung oder Gesetz dazu ermächtigt ist.
 2 Er sorgt für den Vollzug der Gesetzgebung, der Beschlüsse der Bundesversamm-
 
 lung und der Urteile richterlicher Behörden des Bundes.
+
+53
+
+101
+
+Bundesverfassung
+
 Art. 183
 
 Finanzen
@@ -3693,13 +3721,6 @@ Art. 185
 
 hängigkeit und der Neutralität der Schweiz.
 2 Er trifft Massnahmen zur Wahrung der inneren Sicherheit.
-
-53
-
-101
-
-Bundesverfassung
-
 3 Er kann, unmittelbar gestützt auf diesen Artikel, Verordnungen und Verfügungen
 
 erlassen, um eingetretenen oder unmittelbar drohenden schweren Störungen der
@@ -3733,9 +3754,15 @@ Weitere Aufgaben und Befugnisse
 
 a.
 
+54
+
 Er beaufsichtigt die Bundesverwaltung und die anderen Träger von Aufgaben des Bundes.
 
+Schweizerische Eidgenossenschaft
+
 b.
+
+101
 
 Er erstattet der Bundesversammlung regelmässig Bericht über seine Geschäftsführung sowie über den Zustand der Schweiz.
 
@@ -3749,7 +3776,7 @@ Er behandelt Beschwerden, soweit das Gesetz es vorsieht.
 
 2 Das Gesetz kann dem Bundesrat weitere Aufgaben und Befugnisse übertragen.
 
-4. Kapitel:79 Bundesgericht und andere richterliche Behörden
+4. Kapitel:83 Bundesgericht und andere richterliche Behörden
 Art. 188
 
 Stellung des Bundesgerichts
@@ -3758,19 +3785,7 @@ Stellung des Bundesgerichts
 2 Das Gesetz bestimmt die Organisation und das Verfahren.
 3 Das Gericht verwaltet sich selbst.
 
-79
-
-54
-
-Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. Jan. 2007
-(BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 8. März 2005 – AS 2002 3148,
-2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
-
-Schweizerische Eidgenossenschaft
-
 Art. 189
-
-101
 
 Zuständigkeiten des Bundesgerichts
 
@@ -3802,11 +3817,33 @@ f.
 von eidgenössischen und kantonalen Bestimmungen über die politischen
 Rechte.
 
+1bis …84
 2 Es beurteilt Streitigkeiten zwischen Bund und Kantonen oder zwischen Kantonen.
 3 Das Gesetz kann weitere Zuständigkeiten des Bundesgerichts begründen.
 4 Akte der Bundesversammlung und des Bundesrates können beim Bundesgericht
 
 nicht angefochten werden. Ausnahmen bestimmt das Gesetz.
+
+83
+
+84
+
+Angenommen in der Volksabstimmung vom 12. März 2000, in Kraft seit 1. Jan. 2007
+(BB vom 8. Okt. 1999, BRB vom 17. Mai 2000, BB vom 8. März 2005 – AS 2002 3148,
+2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
+Angenommen in der Volksabstimmung vom 9. Febr. 2003 (BB vom 4. Okt. 2002,
+BRB vom 25. März 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111).
+Aufgehoben in der Volksabstimmung vom 27. Sept. 2009, mit Wirkung seit 27. Sept.
+2009 (BB vom 19. Dez. 2008, BRB vom 1. Dez. 2009 – AS 2009 6409; BBl 2008 2891
+2907, 2009 13 8719). Dieser Abs. in der Fassung des BB vom 4. Okt. 2002 ist nie in Kraft
+getreten.
+
+55
+
+101
+
+Bundesverfassung
+
 Art. 190
 
 Massgebendes Recht
@@ -3827,7 +3864,7 @@ schliessen.
 
 Für offensichtlich unbegründete Beschwerden kann das Gesetz ein vereinfachtes
 Verfahren vorsehen.
-Art. 191a80
+Art. 191a85
 
 Weitere richterliche Behörden des Bundes
 
@@ -3839,19 +3876,8 @@ Gesetz der Gerichtsbarkeit des Bundes zuweist. Das Gesetz kann weitere Zuständi
 Bund bestellt richterliche Behörden für die Beurteilung von öffentlichrechtlichen Streitigkeiten aus dem Zuständigkeitsbereich der Bundesverwaltung.
 
 3 Das Gesetz kann weitere richterliche Behörden des Bundes vorsehen.
-80
 
-Angenommen in der Volksabstimmung vom 12. März 2000, Abs. 1 in Kraft seit
-1. April 2003 und die Abs. 2 und 3 seit 1. Sept. 2005 (BB vom 8. Okt. 1999, BRB vom
-17. Mai 2000, BB vom 24. Sept. 2002 und 2. März 2005 – AS 2002 3148 3147,
-2005 1475; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202, 2004 4787).
-
-55
-
-101
 Art. 191b
-
-Bundesverfassung
 
 Richterliche Behörden der Kantone
 
@@ -3874,6 +3900,19 @@ Art. 192
 Grundsatz
 
 1 Die Bundesverfassung kann jederzeit ganz oder teilweise revidiert werden.
+85
+
+56
+
+Angenommen in der Volksabstimmung vom 12. März 2000, Abs. 1 in Kraft seit
+1. April 2003 und die Abs. 2 und 3 seit 1. Sept. 2005 (BB vom 8. Okt. 1999, BRB vom
+17. Mai 2000, BB vom 24. Sept. 2002 und 2. März 2005 – AS 2002 3148 3147,
+2005 1475; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202, 2004 4787).
+
+Schweizerische Eidgenossenschaft
+
+101
+
 2 Wo die Bundesverfassung und die auf ihr beruhende Gesetzgebung nichts anderes
 
 bestimmen, erfolgt die Revision auf dem Weg der Gesetzgebung.
@@ -3909,17 +3948,11 @@ Inkrafttreten
 Die ganz oder teilweise revidierte Bundesverfassung tritt in Kraft, wenn sie von
 Volk und Ständen angenommen ist.
 
-56
-
-101
-
-Schweizerische Eidgenossenschaft
-
 2. Kapitel: Übergangsbestimmungen
 Art. 196
 
 Übergangsbestimmungen gemäss Bundesbeschluss
-vom 18. Dezember 1998 über eine neue Bundesverfassung81
+vom 18. Dezember 1998 über eine neue Bundesverfassung86
 
 1. Übergangsbestimmung zu Art. 84 (Alpenquerender Transitverkehr)
 Die Verlagerung des Gütertransitverkehrs auf die Schiene muss zehn Jahre nach der
@@ -3932,8 +3965,18 @@ sen auf in- und ausländischen Motorfahrzeugen und Anhängern mit einem Gesamtge
 2 Diese Abgabe beträgt:
 
 a.
+86
 
 für Lastwagen und Sattelmotorfahrzeuge von
+Angenommen in der Volksabstimmung vom 3. März 2002 (BB vom 5. Okt. 2001,
+BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
+
+57
+
+101
+
+Bundesverfassung
+
 Fr.
 
 –
@@ -3972,7 +4015,7 @@ für Gesellschaftswagen
 sofern die Strassenverkehrskosten dies rechtfertigen.
 4 Ausserdem kann der Bundesrat die Tarifkategorie ab 12 t nach Absatz 2 auf dem
 
-Verordnungsweg an allfällige Änderungen der Gewichtskategorien im Strassenverkehrsgesetz vom 19. Dezember 195882 anpassen.
+Verordnungsweg an allfällige Änderungen der Gewichtskategorien im Strassenverkehrsgesetz vom 19. Dezember 195887 anpassen.
 5 Der Bundesrat bestimmt für Fahrzeuge, die nicht das ganze Jahr in der Schweiz im
 
 Verkehr stehen, entsprechend abgestufte Abgabesätze; er berücksichtigt den Erhebungsaufwand.
@@ -3983,25 +4026,12 @@ befreien und Sonderregelungen treffen, insbesondere für Fahrten im Grenzbereich
 Dadurch dürfen im Ausland immatrikulierte Fahrzeuge nicht besser gestellt werden
 als schweizerische. Der Bundesrat kann für Übertretungen Bussen vorsehen. Die
 Kantone ziehen die Abgabe für die im Inland immatrikulierten Fahrzeuge ein.
-81
-82
-
-Angenommen in der Volksabstimmung vom 3. März 2002 (BB vom 5. Okt. 2001,
-BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
-SR 741.01
-
-57
-
-101
-
-Bundesverfassung
-
 7 Auf dem Weg der Gesetzgebung kann ganz oder teilweise auf diese Abgabe ver-
 
 zichtet werden.
 8 Diese Bestimmung gilt bis zum Inkrafttreten des Schwerverkehrsabgabegesetzes
 
-vom 19. Dezember 1997.
+vom 19. Dezember 199788.
 3. Übergangsbestimmung zu Art. 87 (Eisenbahnen und weitere Verkehrsträger)
 1 Die
 
@@ -4014,9 +4044,21 @@ Eisenbahnstrecken durch aktive und passive Massnahmen.
 
 a.
 
+87
+88
+
+58
+
 den vollen Ertrag der pauschalen Schwerverkehrsabgabe nach Artikel 196
 Ziffer 2 bis zur Inkraftsetzung der leistungs- oder verbrauchsabhängigen
 Schwerverkehrsabgabe nach Artikel 85 verwenden und dafür die Abgabesätze bis um höchstens 100 Prozent erhöhen;
+
+SR 741.01
+SR 641.81
+
+Schweizerische Eidgenossenschaft
+
+101
 
 b.
 
@@ -4032,7 +4074,7 @@ d.
 
 Mittel auf dem Kapitalmarkt aufnehmen, höchstens aber 25 Prozent der Gesamtaufwendungen für die NEAT, BAHN 2000 und den Anschluss der Ostund Westschweiz an das europäische Eisenbahn-Hochleistungsnetz;
 
-e.83 die in Artikel 130 Absätze 1–3 festgelegten Sätze der Mehrwertsteuer um
+e.89 die in Artikel 130 Absätze 1–3 festgelegten Sätze der Mehrwertsteuer um
 0,1 Prozentpunkt erhöhen;
 f.
 
@@ -4049,19 +4091,6 @@ Form einer Verordnung.
 desgesetzen beschlossen. Für jedes Grossprojekt als Ganzes sind Bedarf und Ausführungsreife nachzuweisen. Beim NEAT-Projekt bilden die einzelnen Bauphasen
 Bestandteil des Bundesgesetzes. Die Bundesversammlung bewilligt die erforderlichen Mittel mit Verpflichtungskrediten. Der Bundesrat genehmigt die Bauetappen
 und bestimmt den Zeitplan.
-
-83
-
-58
-
-Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007
-(BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, –
-AS 2006 1057 1058; BBl 2003 1531, 2004 1363, 2005 951).
-
-Schweizerische Eidgenossenschaft
-
-101
-
 5 Diese Bestimmung gilt bis zum Abschluss der Bauarbeiten und der Finanzierung
 
 (Rückzahlung der Bevorschussung) der in Absatz 1 erwähnten Eisenbahngrossprojekte.
@@ -4075,6 +4104,18 @@ Bis zum Erlass einer Bundesgesetzgebung sind die Kantone zur gegenseitigen Anerk
 1 Der Bund stellt die Versorgung des Landes mit Brotgetreide und Backmehl sicher.
 2 Diese Übergangsbestimmung bleibt längstens bis zum 31. Dezember 2003 in Kraft.
 
+89
+
+Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007
+(BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, –
+AS 2006 1057 1058; BBl 2003 1531, 2004 1363, 2005 951).
+
+59
+
+101
+
+Bundesverfassung
+
 7. Übergangsbestimmung zu Art. 103 (Strukturpolitik)
 Die Kantone können während längstens zehn Jahren ab Inkrafttreten der Verfassung
 bestehende Regelungen beibehalten, welche zur Sicherung der Existenz bedeutender
@@ -4083,7 +4124,7 @@ Bedürfnis abhängig machen.
 8. Übergangsbestimmung zu Art. 106 (Glücksspiele)
 1 Artikel 106 tritt mit dem Inkrafttreten eines neuen Bundesgesetzes über Glücks-
 
-spiele und Spielbanken in Kraft.
+spiele und Spielbanken90 in Kraft.
 2 Bis zu diesem Zeitpunkt gelten die nachfolgenden Bestimmungen:
 
 a.
@@ -4111,12 +4152,6 @@ Ein Viertel der Roheinnahmen aus dem Spielbetrieb ist dem Bund abzuliefern, der 
 Opfern von Elementarschäden sowie gemeinnützigen Fürsorgeeinrichtungen
 zuwenden soll.
 
-59
-
-101
-
-Bundesverfassung
-
 f.
 
 Der Bund kann auch in Beziehung auf die Lotterien geeignete Massnahmen
@@ -4129,14 +4164,26 @@ Einzelheiten.
 2 Der
 
 Bundesfeiertag wird der Zahl der Feiertage nach Artikel 18 Absatz 2 des
-Arbeitsgesetzes vom 13. März 196484 nicht angerechnet.
+Arbeitsgesetzes vom 13. März 196491 nicht angerechnet.
 
-10. …85
+90
+91
+
+60
+
+SR 935.52
+SR 822.11
+
+Schweizerische Eidgenossenschaft
+
+101
+
+10. …92
 11. Übergangsbestimmung zu Art. 113 (Berufliche Vorsorge)
 Versicherte, die zur Eintrittsgeneration gehören und deswegen nicht über die volle
 Beitragszeit verfügen, sollen je nach Höhe ihres Einkommens innert 10 bis
 20 Jahren nach Inkrafttreten des Gesetzes den gesetzlich vorgeschriebenen Mindestschutz erhalten.
-12. Übergangsbestimmung zu Art. 12686 (Haushaltführung)
+12. Übergangsbestimmung zu Art. 12693 (Haushaltführung)
 1 Die Ausgabenüberschüsse in der Finanzrechnung des Bundes sind durch Einspa-
 
 rungen zu verringern, bis der Rechnungsausgleich im Wesentlichen erreicht ist.
@@ -4158,14 +4205,6 @@ sperren. Gesetzliche Ansprüche und im Einzelfall rechtskräftig zugesicherte Le
 6 Werden die Vorgaben nach Absatz 2 verfehlt, so legt der Bundesrat fest, welcher
 
 Betrag zusätzlich eingespart werden muss. Zu diesem Zweck:
-
-84
-85
-
-86
-
-60
-
 a.
 
 beschliesst er zusätzliche Einsparungen in seiner Zuständigkeit;
@@ -4173,16 +4212,6 @@ beschliesst er zusätzliche Einsparungen in seiner Zuständigkeit;
 b.
 
 beantragt er der Bundesversammlung die für zusätzliche Einsparungen notwendigen Änderungen von Gesetzen.
-
-SR 822.11
-Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008
-(BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765
-5771; BBl 2002 2291, 2003 6591, 2005 951)
-Es handelt sich um Art. 126 in der Fassung vom 18. April 1999.
-
-Schweizerische Eidgenossenschaft
-
-101
 
 7 Der Bundesrat bemisst den Gesamtbetrag der zusätzlichen Einsparungen so, dass
 
@@ -4193,20 +4222,34 @@ Bereich vorgenommen werden.
 
 ben Session und setzen ihren Erlass nach Artikel 165 der Verfassung in Kraft; sie
 sind an den Betrag der Sparvorhaben des Bundesrates nach Absatz 6 gebunden.
-9 Übersteigt der Ausgabenüberschuss in einem späteren Rechnungsjahr erneut 2 Prozent der Einnahmen, so ist er im jeweils folgenden Rechnungsjahr auf diesen Zielwert abzubauen. Wenn die Wirtschaftslage es erfordert, kann die Bundesversammlung die Frist durch eine Verordnung um höchstens zwei Jahre erstrecken. Im
-Übrigen richtet sich das Vorgehen nach den Absätzen 4–8.
+9 Übersteigt der Ausgabenüberschuss in einem späteren Rechnungsjahr erneut 2 Prozent der Einnahmen, so ist er im jeweils folgenden Rechnungsjahr auf diesen Zielwert abzubauen. Wenn die Wirtschaftslage es erfordert, kann die Bundesversamm92
+
+93
+
+Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008
+(BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765
+5771; BBl 2002 2291, 2003 6591, 2005 951)
+Es handelt sich um Art. 126 in der Fassung vom 18. April 1999.
+
+61
+
+101
+
+Bundesverfassung
+
+lung die Frist durch eine Verordnung um höchstens zwei Jahre erstrecken. Im Übrigen richtet sich das Vorgehen nach den Absätzen 4–8.
 10 Diese Bestimmung gilt so lange, bis sie durch verfassungsrechtliche Massnahmen
 zur Defizit- und Verschuldensbegrenzung abgelöst wird.
 
-13.87 Übergangsbestimmung zu Art. 128 (Dauer der Steuererhebung)
+13.94 Übergangsbestimmung zu Art. 128 (Dauer der Steuererhebung)
 Die Befugnis zur Erhebung der direkten Bundessteuer ist bis Ende 2020 befristet.
-14.88 Übergangsbestimmung zu Art. 130 (Dauer der Steuererhebung)
+14.95 Übergangsbestimmung zu Art. 130 (Dauer der Steuererhebung)
 Die Befugnis zur Erhebung der Mehrwertsteuer ist bis Ende 2020 befristet.
 15. Übergangsbestimmung zu Art. 131 (Biersteuer)
 Die Biersteuer wird bis zum Erlass eines Bundesgesetzes nach dem bisherigen Recht
 erhoben.
-16. …89
-Art. 19790
+16. …96
+Art. 19797
 
 Übergangsbestimmungen nach Annahme der Bundesverfassung
 vom 18. April 1999
@@ -4215,76 +4258,76 @@ vom 18. April 1999
 1 Die Schweiz tritt der Organisation der Vereinten Nationen bei.
 2 Der Bundesrat wird ermächtigt, an den Generalsekretär der Organisation der Ver-
 
-einten Nationen (UNO) ein Gesuch der Schweiz um Aufnahme in diese Organisa-
-
-87
-
-88
-
-89
-
-90
+einten Nationen (UNO) ein Gesuch der Schweiz um Aufnahme in diese Organisation und eine Erklärung zur Erfüllung der in der UN-Charta98 enthaltenen Verpflichtungen zu richten.
+2.99 Übergangsbestimmung zu Art. 62 (Schulwesen)
+Die Kantone übernehmen ab Inkrafttreten des Bundesbeschlusses vom 3. Oktober
+2003100 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen
+Bund und Kantonen die bisherigen Leistungen der Invalidenversicherung an die
+Sonderschulung (einschliesslich der heilpädagogischen Früherziehung gemäss
+94
 
 Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007
 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, –
 AS 2006 1057 1058; BBl 2003 1531, 2004 1363, 2005 951).
+95
 Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2007
 (BB vom 19. März 2004, BRB vom 26. Jan. 2005, BRB vom 2. Febr. 2006, –
 AS 2006 1057 1058; BBl 2003 1531, 2004 1363, 2005 951).
+96
 Aufgehoben in der Volksabstimmung vom 28. Nov. 2004, mit Wirkung seit 1. Jan. 2008
 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765
 5771; BBl 2002 2291, 2003 6591, 2005 951)
+97
 Angenommen in der Volksabstimmung vom 3. März 2002 (BB vom 5. Okt. 2001,
 BRB vom 26. April 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
+98
+SR 0.120
+99
+Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008
+(BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765
+5771; BBl 2002 2291, 2003 6591, 2005 951).
+100 AS 2007 5765
 
-61
+62
+
+Schweizerische Eidgenossenschaft
 
 101
 
-Bundesverfassung
-
-tion und eine Erklärung zur Erfüllung der in der UN-Charta91 enthaltenen Verpflichtungen zu richten.
-2.92 Übergangsbestimmung zu Art. 62 (Schulwesen)
-Die Kantone übernehmen ab Inkrafttreten des Bundesbeschlusses vom 3. Oktober
-200393 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen
-Bund und Kantonen die bisherigen Leistungen der Invalidenversicherung an die
-Sonderschulung (einschliesslich der heilpädagogischen Früherziehung gemäss
-Art. 19 des BG vom 19. Juni 195994 über die Invalidenversicherung), bis sie über
+Art. 19 des BG vom 19. Juni 1959101 über die Invalidenversicherung), bis sie über
 kantonal genehmigte Sonderschulkonzepte verfügen, mindestens jedoch während
 drei Jahren.
-3.95 Übergangsbestimmung zu Art. 83 (Nationalstrassen)
-Die Kantone erstellen die im Bundesbeschluss vom 21. Juni 196096 über das Nationalstrassennetz aufgeführten Nationalstrassen (Stand bei Inkrafttreten des BB vom
-3. Okt. 200397 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung
+3.102 Übergangsbestimmung zu Art. 83 (Nationalstrassen)
+Die Kantone erstellen die im Bundesbeschluss vom 21. Juni 1960103 über das Nationalstrassennetz aufgeführten Nationalstrassen (Stand bei Inkrafttreten des BB vom
+3. Okt. 2003104 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung
 zwischen Bund und Kantonen) nach den Vorschriften und unter der Oberaufsicht
 des Bundes fertig. Bund und Kantone tragen die Kosten gemeinsam. Der Kostenanteil der einzelnen Kantone richtet sich nach ihrer Belastung durch die Nationalstrassen, nach ihrem Interesse an diesen Strassen und nach ihrer finanziellen Leistungsfähigkeit.
-4.98 Übergangsbestimmung zu Art. 112b (Förderung der Eingliederung Invalider)
+4.105 Übergangsbestimmung zu Art. 112b (Förderung der Eingliederung Invalider)
 Die Kantone übernehmen ab Inkrafttreten des Bundesbeschlusses vom 3. Oktober
-200399 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen
+2003106 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen
 Bund und Kantonen die bisherigen Leistungen der Invalidenversicherung an Anstalten, Werkstätten und Wohnheime, bis sie über genehmigte Behindertenkonzepte
 verfügen, welche auch die Gewährung kantonaler Beiträge an Bau und Betrieb von
 Institutionen mit ausserkantonalen Platzierungen regeln, mindestens jedoch während
 drei Jahren.
+5.107 Übergangsbestimmung zu Art. 112c (Betagten- und Behindertenhilfe)
+Die bisherigen Leistungen gemäss Artikel 101bis des Bundesgesetzes vom
+20. Dezember 1946108 über die Alters- und Hinterlassenenversicherung an die Hilfe
+und Pflege zu Hause für Betagte und Behinderte werden durch die Kantone weiter
+ausgerichtet bis zum Inkrafttreten einer kantonalen Finanzierungsregelung für die
+Hilfe und Pflege zu Hause.
 
-91
-92
+101
+102
 
-93
-94
-95
+103
+104
+105
 
-96
-97
-98
+106
+107
 
-99
+108
 
-62
-
-SR 0.120
-Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008
-(BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765
-5771; BBl 2002 2291, 2003 6591, 2005 951).
-AS 2007 5765
 SR 831.20
 Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008
 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765
@@ -4295,18 +4338,18 @@ Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008
 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765
 5771; BBl 2002 2291, 2003 6591, 2005 951).
 AS 2007 5765
+Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008
+(BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765
+5771; BBl 2002 2291, 2003 6591, 2005 951).
+SR 831.10
 
-Schweizerische Eidgenossenschaft
+63
 
 101
 
-5.100 Übergangsbestimmung zu Art. 112c (Betagten- und Behindertenhilfe)
-Die bisherigen Leistungen gemäss Artikel 101bis des Bundesgesetzes vom
-20. Dezember 1946101 über die Alters- und Hinterlassenenversicherung an die Hilfe
-und Pflege zu Hause für Betagte und Behinderte werden durch die Kantone weiter
-ausgerichtet bis zum Inkrafttreten einer kantonalen Finanzierungsregelung für die
-Hilfe und Pflege zu Hause.
-7.102 Übergangsbestimmung zu Art. 120 (Gentechnologie im Ausserhumanbereich)
+Bundesverfassung
+
+7.109 Übergangsbestimmung zu Art. 120 (Gentechnologie im Ausserhumanbereich)
 Die schweizerische Landwirtschaft bleibt für die Dauer von fünf Jahren nach Annahme dieser Verfassungsbestimmung gentechnikfrei. Insbesondere dürfen weder
 eingeführt noch in Verkehr gebracht werden:
 a.
@@ -4319,40 +4362,46 @@ b.
 gentechnisch veränderte Tiere, welche für die Produktion von Lebensmitteln
 und anderen landwirtschaftlichen Erzeugnissen bestimmt sind.
 
-Datum des Inkrafttretens: 1. Januar 2000103
-
-100
-
-Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Jan. 2008
-(BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – AS 2007 5765
-5771; BBl 2002 2291, 2003 6591, 2005 951).
-101 SR 831.10
-102 Angenommen in der Volksabstimmung vom 27. Nov. 2005 (BB vom 17. Juni 2005,
-BRB vom 19. Jan. 2006 – AS 2006 89; BBl 2003 6903, 2004 4937, 2005 4039,
-2006 1061).
-103 BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)
-
-63
-
-101
-
-Bundesverfassung
+Datum des Inkrafttretens: 1. Januar 2000110
 
 Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998
 II
 1 Die
 
 Bundesverfassung der Schweizerischen Eidgenossenschaft vom 29. Mai
-1874104 wird aufgehoben.
+1874111 wird aufgehoben.
 
 2 Die folgenden Bestimmungen der Bundesverfassung, die in Gesetzesrecht zu über-
 
 führen sind, gelten weiter bis zum Inkrafttreten der entsprechenden gesetzlichen
 Bestimmungen:
-a. Art. 32quater Abs. 6105
+a. Art. 32quater Abs. 6112
 Das Hausieren mit geistigen Getränken sowie ihr Verkauf im Umherziehen sind
 untersagt.
-b. Art. 36quinquies Abs. 1 erster Satz, 2 zweiter–letzter Satz und 4 zweiter Satz106
+
+109
+
+Angenommen in der Volksabstimmung vom 27. Nov. 2005 (BB vom 17. Juni 2005,
+BRB vom 19. Jan. 2006 – AS 2006 89; BBl 2003 6903, 2004 4937, 2005 4039,
+2006 1061).
+110 BB vom 28. Sept. 1999 (AS 1999 2555; BBl 1999 7922)
+111 [BS 1 3; AS 1949 1511, 1951 606, 1957 1027, 1958 362 768 770, 1959 224 912,
+1961 476, 1962 749 1637 1804, 1964 97, 1966 1672, 1969 1249, 1970 1649,
+1971 325 905 907, 1972 1481 1484, 1973 429 1051 1455, 1974 721, 1975 1205,
+1976 713 715 2003, 1977 807 1849 2228 2230, 1978 212 484 1578, 1979 678,
+1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150, 151 658 659
+1025 1026 1648, 1987 282 1125, 1988 352, 1991 246 247 1122, 1992 1578 1579,
+1993 3040 3041, 1994 258 263 265 267 1096 1097 1099 1101, 1995 1455,
+1996 1490 1491 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
+112 Art. 105
+
+64
+
+Schweizerische Eidgenossenschaft
+
+101
+
+b. Art. 36quinquies Abs. 1 erster Satz, 2 zweiter–letzter Satz und 4 zweiter Satz113
 1 Der Bund erhebt für die Benützung der Nationalstrassen erster und zweiter Klasse
 auf in- und ausländischen Motorfahrzeugen und Anhängern bis zu einem Gesamtgewicht von je 3,5 Tonnen eine jährliche Abgabe von 40 Franken. …
 2 … Der Bundesrat kann bestimmte Fahrzeuge von der Abgabe befreien und Sonder-
@@ -4365,27 +4414,7 @@ Einhaltung der Vorschriften bei allen Fahrzeugen.
 4 … Das Gesetz kann die Abgabe auf weitere Fahrzeugkategorien, die nicht der
 
 Schwerverkehrsabgabe unterstehen, ausdehnen.
-
-104
-
-[BS 1 3; AS 1949 1511, 1951 606, 1957 1027, 1958 362 768 770, 1959 224 912,
-1961 476, 1962 749 1637 1804, 1964 97, 1966 1672, 1969 1249, 1970 1649,
-1971 325 905 907, 1972 1481 1484, 1973 429 1051 1455, 1974 721, 1975 1205,
-1976 713 715 2003, 1977 807 1849 2228 2230, 1978 212 484 1578, 1979 678,
-1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150, 151 658 659
-1025 1026 1648, 1987 282 1125, 1988 352, 1991 246 247 1122, 1992 1578 1579,
-1993 3040 3041, 1994 258 263 265 267 1096 1097 1099 1101, 1995 1455,
-1996 1490 1491 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
-105 Art. 105
-106 Art. 86 Abs. 2
-
-64
-
-Schweizerische Eidgenossenschaft
-
-101
-
-c. Art. 121bis Abs. 1, 2 und Abs. 3 erster und zweiter Satz107
+c. Art. 121bis Abs. 1, 2 und Abs. 3 erster und zweiter Satz114
 1 Beschliesst die Bundesversammlung einen Gegenentwurf, so werden den Stimm-
 
 berechtigten auf dem gleichen Stimmzettel drei Fragen vorgelegt. Jeder Stimmberechtigte kann uneingeschränkt erklären:
@@ -4416,8 +4445,10 @@ IV
 1 Dieser Beschluss wird Volk und Ständen zur Abstimmung unterbreitet.
 2 Die Bundesversammlung bestimmt das Inkrafttreten.
 
-107
+113
+114
 
+Art. 86 Abs. 2
 Art. 139 Abs. 6
 
 65
@@ -4455,13 +4486,12 @@ Abstimmungen
 – obligatorisches Referendum 140, 141a
 – fakultatives Referendum 141, 141a
 – über dringlich erklärte Bundesgesetze 165
-– über Initiativen 138, 139, 139a, 139b
+– über Initiativen 138, 139, 139b
 Adoption 38
 Agglomerationen 50, 86
 Aktivdienst 173, 185
 Alkohol 105
 Alkoholkonsum 105
-Allgemeine Volksinitiative 139a
 Allgemeinverbindlicherklärung
 – von Gesamtarbeitsverträgen 110
 – von interkantonalen Verträgen 48a
@@ -4473,10 +4503,10 @@ Alters-, Hinterlassenen- und Invalidenversicherung 112-112c, 130, 196 Ziff. 10
 Altersjahr 62, 136
 Amnestie 173
 Amt, Unvereinbarkeiten mit einem 144
+Amtshilfe 44
 
 66
 
-Amtshilfe 44
 Amtsdauer
 – Nationalrat, Bundesrat, Bundeskanzler,
 Bundeskanzlerin, Bundesrichter, Bundesrichterin 145
@@ -4498,7 +4528,8 @@ Anlagen
 – in Mooren 78
 – Energieverbrauch von 89
 Anpassung von Revisionsvorlagen Ziff. III
-Anregung, allgemeine 139alt, 140
+Anregung, allgemeine 139, 140, 156 Abs. 3
+Bst.b
 Ansprüche auf staatliche Leistung 41
 Antragsrecht 160
 Appenzell
@@ -4823,8 +4854,8 @@ Eingriffe am lebenden Tier 80
 Einhaltung des Bundesrechts 49, 186
 Einheit
 – allgemein (Präambel)
-– der Materie 139, 194, 139alt
-– der Form 139, 194, 139alt
+– der Materie 139, 194
+– der Form 139, 194
 
 69
 
@@ -4863,7 +4894,7 @@ Entwicklung
 – nachhaltige 2
 – der Kinder und Jugendlichen 11
 Entwurf
-– ausgearbeiteter 139, 139alt
+– ausgearbeiteter 139
 – des Bundesrates 181
 Epidemien 118
 Erbgut
@@ -4971,7 +5002,7 @@ Gebietsveränderungen zwischen Kantonen
 53
 Gebühren für die Strassenbenützung 82
 Gefährdung der Gesundheit 118
-Gegenentwurf 139–139b, 139alt, Ziff. II
+Gegenentwurf 139, 139b, Ziff. II
 Geheimhaltungspflichten gegenüber
 Kommissionen 169
 Gehör, rechtliches 29
@@ -5122,8 +5153,7 @@ Informationsfreiheit 16
 Initiative
 – der Ratsmitglieder, Fraktionen, Kommissionen und Kantone 160
 – des Bundesrates 181
-– des Volkes 138, 139, 139a, 139b, 142,
-139alt
+– des Volkes 138, 139, 139b, 142
 – private 41
 Inkrafttreten
 – von Verfassungsrevisionen 195
@@ -5383,7 +5413,7 @@ Mutterschaftsversicherung 116
 N
 Nachhaltigkeit (Präambel), 2, 73
 Nationalbank 99
-Nationalrat,
+Nationalrat
 – Amtsdauer 145
 – Neuwahl bei Totalrevision der Verfassung
 193
@@ -5487,12 +5517,12 @@ Produktionsformen 104
 Programmbeschwerden 93
 Programmgestaltung 93
 Progression, kalte 128
-Proporz 149
 
 76
 
 Bundesverfassung
 
+Proporz 149
 Prozessrecht
 – Zivilrecht 122
 – Strafrecht 123
@@ -5539,11 +5569,11 @@ Rechtsgleichheit 8, 109
 Rechtshilfe 44
 Rechtsmittel der Konsumentenorganisationen 97
 Rechtspflege, unentgeltliche 29
-Rechtsprechung
-– des Bundesgerichts 188–189
 
 Schweizerische Eidgenossenschaft
 
+Rechtsprechung
+– des Bundesgerichts 188–189
 – in Strafsachen 123
 – in Zivilsachen 122
 Rechtsschutz in der Verwaltung 177
@@ -5591,11 +5621,11 @@ Säulen der Vorsorge 111–113
 Schaden
 – gesundheitlicher 59
 – von Bundesorganen verursachter 146
-Schaffhausen 1
-Schifffahrt 87
 
 101
 
+Schaffhausen 1
+Schifffahrt 87
 Schlichtungsverfahren 97
 Schlichtungsverhandlungen 28
 Schlussbestimmungen Ziff. II–IV
@@ -5641,14 +5671,13 @@ Sexual- und Gewaltstraftäter 123a
 Sicherheit
 – allgemein 2, 57, 121, 173, 185
 – innere 52, 57, 58, 173, 185
-– soziale 41, 110–117
-– von Mensch, Tier und Umwelt 120
-– wirtschaftliche 94
 
 77
 
 101
-
+– soziale 41, 110–117
+– von Mensch, Tier und Umwelt 120
+– wirtschaftliche 94
 Sitzungen, Öffentlichkeit der 158
 Solidarität (Präambel)
 Solothurn 1
@@ -5695,13 +5724,13 @@ Ständerat
 – Unvereinbarkeiten 144
 – Verfahren 156–162
 – Zusammensetzung und Wahl 150
-– Zweikammersystem 148
-Ständemehr 139, 139b, 142, 139alt
 
 78
 
 Bundesverfassung
 
+– Zweikammersystem 148
+Ständemehr 139, 139b, 142
 Standesstimme 142
 Statistik 65
 Stätte, geschichtliche 78
@@ -5746,13 +5775,13 @@ Streitigkeiten
 zwischen Kantonen 44, 189
 Streitwertgrenze
 – im Konsumentenschutz 97
-Strukturpolitik 103, 196 Ziff. 7
-Subsidiarität 3, 5a, 42
 
 101
 
 Schweizerische Eidgenossenschaft
 
+Strukturpolitik 103, 196 Ziff. 7
+Subsidiarität 3, 5a, 42
 Subventionsbestimmungen 159
 Suchtprobleme, Bekämpfung der 131
 
@@ -5761,7 +5790,7 @@ Tabaksteuer 112, 131
 Tarife im Post- und Fernmeldewesen 92
 Tätigkeit staatliche 180
 Teilrevision der Bundesverfassung
-– Initiative auf 139, 139a, 139alt
+– Initiative auf 139
 – obligatorisches Referendum 140, 141a
 – Verfahren 194
 Territorialitätsprinzip bezüglich Sprachen
@@ -5783,7 +5812,7 @@ Totalrevision der Bundesverfassung
 Töten von Tieren 80
 Träger des gemeinnützigen Wohnungsbaus
 108
-Trägerschaften, öffentliche, private ,
+Trägerschaften, öffentliche, private,
 gemischte 83
 Transitverkehr, alpenquerender 84, 196
 Ziff. 1
@@ -5813,7 +5842,7 @@ U
 Umfahrungsstrassen 84, 196 Ziff. 1
 Umsetzung
 – des Bundesrechts 46, 156, 164
-– einer Allgemeinen Volksinitiative 156
+– von Volksentscheiden 156
 – von völkerrechtlichen Verträgen 141a
 Umwelt
 – Zuständigkeit des Bundes 73–80
@@ -5831,8 +5860,7 @@ Uneinigkeit der Räte 140, 156
 Unfall 41
 Unfallversicherung 117
 Unfruchtbarkeit 119
-Ungültigkeit einer Initiative 139, 139a, 156,
-139alt
+Ungültigkeit einer Initiative 139, 156
 UNO Beitritt der Schweiz 197 Ziff. 1
 Unschuldsvermutung 32
 Unterhaltung 93
@@ -5846,13 +5874,13 @@ Unterstützung
 – Angehöriger geschädigter Zivildienstpflichtiger 61
 – der Auslandschweizerinnen und Auslandschweizer 40
 – Bedürftiger 115
+Untersuchungshaft 31
+Unvereinbarkeiten 144
 
 79
 
 101
 
-Untersuchungshaft 31
-Unvereinbarkeiten 144
 Unversehrtheit 10, 11, 124
 Uri 1
 Urteil 31
@@ -5899,12 +5927,12 @@ Verkehrsträger 87
 Verletzung verfassungsmässiger Rechte 189
 Verlust des Bürgerrechts 38
 Vermittlung des Bundes 56
+Vermessung, amtliche 75a
 
 80
 
 Bundesverfassung
 
-Vermessung, amtliche 75a
 Vernehmlassungsverfahren 147
 Verordnungen
 – der Bundesversammlung 163, 173
@@ -5950,8 +5978,7 @@ Vielfalt
 Vögel 79
 Volk (Präambel)
 Volk und Stände 136–142
-Völkerrecht 5, 139, 139a, 141a, 191, 193,
-194, 139alt
+Völkerrecht 5, 139, 141a, 191, 193, 194
 
 Schweizerische Eidgenossenschaft
 
@@ -5961,13 +5988,11 @@ Volksabstimmungen
 – obligatorisches Referendum 140, 141a,
 142
 – über dringlich erklärte Bundesgesetze 165
-– über Initiativen 138, 139, 139a, 139b,
-139alt
+– über Initiativen 138, 139, 139b
 Volksinitiative
-– allgemein 136, 138–139a, 142, 156, 173,
-139alt
-– mit Gegenentwurf 139–139b, Ziff. II
-Volksmehr 139–139b, 142, 139alt
+– allgemein 136, 138, 139, 142, 156, 173
+– mit Gegenentwurf 139, 139b, Ziff. II
+Volksmehr 139, 139b, 142
 Vollzug
 – allgemein 46, 182
 – grundlegende Bestimmungen über den
@@ -6004,10 +6029,10 @@ Wartefrist 39
 Wasser 76
 Wasserbau 76
 Wasserkreislauf 76
+Wasserzins 76
 
 101
 
-Wasserzins 76
 Wasser, gebrannte 105, 131
 Wehrpflichtersatz 59
 Weiterbildung 64a
@@ -6335,10 +6360,8 @@ Politische Parteien ............................................................
 
 2. Kapitel: Initiative und Referendum
 Volksinitiative auf Totalrevision der Bundesverfassung ........... Art. 138
-Formulierte Volksinitiative auf Teilrevision der
-Bundesverfassung ............................................................. Art. 139 (neu)
-Volksinitiative auf Teilrevision der Bundesverfassung ...... Art. 139 (alt)
-................................................................................................. Art. 139a
+Volksinitiative auf Teilrevision der Bundesverfassung ............. Art. 139
+Aufgehoben .............................................................................. Art. 139a
 Verfahren bei Initiative und Gegenentwurf ............................. Art. 139b
 Obligatorisches Referendum ..................................................... Art. 140
 Fakultatives Referendum ........................................................... Art. 141
@@ -6367,14 +6390,14 @@ Parlamentsdienste ..............................................................
 2. Abschnitt: Verfahren
 Getrennte Verhandlung .............................................................. Art. 156
 Gemeinsame Verhandlung......................................................... Art. 157
+Öffentlichkeit der Sitzungen ...................................................... Art. 158
+Verhandlungsfähigkeit und erforderliches Mehr ....................... Art. 159
 88
 
 Schweizerische Eidgenossenschaft
 
 101
 
-Öffentlichkeit der Sitzungen.......................................................Art. 158
-Verhandlungsfähigkeit und erforderliches Mehr........................Art. 159
 Initiativrecht und Antragsrecht ...................................................Art. 160
 Instruktionsverbot .......................................................................Art. 161
 Immunität ...................................................................................Art. 162
@@ -6411,15 +6434,15 @@ Beziehungen zum Ausland ........................................................
 Beziehungen zwischen Bund und Kantonen ..............................Art. 186
 Weitere Aufgaben und Befugnisse .............................................Art. 187
 
+4. Kapitel: Bundesgericht und andere richterliche
+Behörden
+Stellung des Bundesgerichts .......................................................Art. 188
 89
 
 101
 
 Bundesverfassung
 
-4. Kapitel: Bundesgericht und andere richterliche
-Behörden
-Stellung des Bundesgerichts ...................................................... Art. 188
 Zuständigkeiten des Bundesgerichts.......................................... Art. 189
 Massgebendes Recht .................................................................. Art. 190
 Zugang zum Bundesgericht ....................................................... Art. 191
