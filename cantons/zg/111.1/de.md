@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "111.1"
 title: "Verfassung des Kantons Zug"
 lang: "de"
-version: "2007-06-17"
-source: "https://www.lexfind.ch/tolv/103696/de"
+version: "2009-09-27"
+source: "https://www.lexfind.ch/tolv/103703/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19965"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Die Art. 51 und 52 BV sind heute aufgehoben.
 1)
 
 1
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2010 – 11
 
 111.1
 § 51)
@@ -136,7 +136,7 @@ Fassung gemäss Änderung vom 3. Juni 1946, angenommen in der Volksabstimmung vo
 1)
 
 3
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2010 – 11
 
 111.1
 4
@@ -233,7 +233,7 @@ Terminologie in Angleichung an § 19 GO.
 1)
 
 5
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2010 – 11
 
 111.1
 § 22
@@ -287,7 +287,7 @@ Fassung gemäss Änderung vom 24. April 1980 (GS 22, 87), angenommen in der Volk
 1)
 
 7
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2010 – 11
 
 111.1
 3
@@ -316,7 +316,6 @@ Fassung gemäss Änderung vom 25. Okt. 1954, angenommen in der Volksabstimmung v
 3. TITEL
 
 Öffentliche Gewalten
-
 1. Abschnitt
 Souveräne Gewalt
 § 30
@@ -340,19 +339,22 @@ Volke zur Annahme oder Verwerfung vorgelegt werden.
 Das Ergebnis der daherigen Abstimmung gilt zugleich als Standesstimme der Bundesverfassung.
 1
 
+§ 333)
 Fassung gemäss Änderung vom 28. Sept. 2006 (redaktionelle Nachführung des Strafgerichtes); angenommen in der Volksabstimmung vom 17. Juni 2007 (GS 29, 233), gewährleistet durch BB vom 3./6. März 2008.
 2)
 Fassung gemäss Änderung vom 28. März 1996, angenommen in der Volksabstimmung vom 9. Juni 1996
 (GS 25, 287), in Kraft am 1. Jan. 1997, gewährleistet durch BB vom 5. Juni 1997 (BBl 1997 III 955).
+3)
+Aufgehoben durch Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
+(GS 24, 155), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
 1)
 
 9
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2010 – 11
 
 111.1
-§ 331)
-§ 342)
-Gesetze und allgemeinverbindliche Kantonsratsbeschlüsse sowie Beschlüsse, die eine neue einmalige Ausgabe von mehr als 500000 Franken oder
+§ 341)
+Gesetze und allgemeinverbindliche Kantonsratsbeschlüsse sowie Beschlüsse, die eine neue einmalige Ausgabe von mehr als 500 000 Franken oder
 eine neue wiederkehrende Ausgabe von mehr als 50000 Franken im Jahr zur
 Folge haben, unterliegen der Volksabstimmung, wenn ein entsprechendes
 von 1500 Stimmberechtigten unterzeichnetes Begehren eingereicht wird
@@ -373,9 +375,8 @@ mit diesem zusammengelegt werden.
 6
 Dem Kantonsrat steht das Recht zu, ein Gesetz oder einen Beschluss in
 seiner Gesamtheit oder nach Sachgebieten getrennt zur Abstimmung vorzulegen.
+§ 351)
 1
-
-§ 352)
 2000 Stimmberechtigte können unterschriftlich das Begehren um Erlass,
 Aufhebung oder Änderung eines Gesetzes oder eines Kantonsratsbeschlusses
 stellen (Gesetzesinitiative) sowie die Einreichung einer Standesinitiative
@@ -389,24 +390,22 @@ einheitliches Sachgebiet beziehen (Einheit der Materie). Die Initiativen müssen
 Die Stimmberechtigung ist gemeindeweise amtlich auszuweisen.
 4
 Der Kantonsrat nimmt an seiner ersten Sitzung nach der Einreichung der
-Unterschriften von der Initiative Kenntnis. Er hat sie innert Jahresfrist ab1
-
-Aufgehoben durch Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
-(GS 24, 155), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-2)
-Fassung gemäss Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
-(GS 24, 155), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-1)
-
-10
-
-111.1
-schliessend zu behandeln. Ausnahmsweise kann er die Frist aufgrund eines
+Unterschriften von der Initiative Kenntnis. Er hat sie innert Jahresfrist abschliessend zu behandeln. Ausnahmsweise kann er die Frist aufgrund eines
 Zwischenberichts seiner vorberatenden Kommission um längstens sechs
 Monate erstrecken.
 5
 Der Kantonsrat hat zu entscheiden, ob er einer Initiative entsprechen
 oder ob er sie ablehnen will. Entspricht er dem Begehren nicht, ist innert
+1
+
+1)
+
+Fassung gemäss Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
+(GS 24, 155), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
+
+10
+
+111.1
 sechs Monaten seit der Schlussabstimmung eine Volksabstimmung durchzuführen. Findet innert drei Monaten nach Ablauf dieser Frist ein eidgenössischer oder kantonaler Urnengang statt, kann die Abstimmung mit diesem zusammengelegt werden.
 6
 Lehnt der Kantonsrat die Initiative ab, hat er dem Volk die Verwerfung
@@ -431,35 +430,39 @@ Stimmenden.
 § 37
 Alle Volksbegehren sind der Stempelpflicht enthoben. Für Beglaubigung
 der Stimmberechtigung dürfen keine Gebühren bezogen werden.
+
 2. Abschnitt
 Gesetzgebende und aufsehende Gewalt
 § 381)
-Die gesetzgebende und aufsehende Gewalt übt der Kantonsrat aus. Derselbe besteht aus wenigstens 70 und höchstens 80 Mitgliedern. Die Mitglie1
-
-1)
+Die gesetzgebende und aufsehende Gewalt übt der Kantonsrat aus. Derselbe besteht aus wenigstens 70 und höchstens 80 Mitgliedern. Die Mitglieder des Kantonsrates werden durch die Einwohnergemeinden nach Massgabe
+der nachgeführten kantonalen Bevölkerungsstatistik (Stand Ende Dezember
+des vorangehenden Kalenderjahres) gewählt.2)
+1
 
 Fassung gemäss Änderung vom 28. Mai 1914, angenommen in der Volksabstimmung vom 26. Juli 1914
 (GS 10, 287), gewährleistet durch BB vom 23. Dez. 1914 (AS 30, 669).
+2)
+Fassung gemäss Änderung vom 28. Sept. 2006, angenommen in der Volksabstimmung vom 17. Juni 2007
+(GS 29, 227), gewährleistet durch BB vom 3./6. März 2008.
+1)
 
 11
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2010 – 11
 
 111.1
-der des Kantonsrates werden durch die Einwohnergemeinden nach Massgabe
-der nachgeführten kantonalen Bevölkerungsstatistik (Stand Ende Dezember
-des vorangehenden Kalenderjahres) gewählt.1)
 2
 Durch Kantonsratsbeschluss wird jeweilen festgesetzt, auf welche Bevölkerungszahl oder einen Bruchteil je ein Mitglied in den Kantonsrat zu
 wählen ist.
-§ 392)
+
+§ 391)
 § 40
 Der Kantonsrat ernennt durch geheime Abstimmung auf die Dauer von
 zwei Jahren aus seiner Mitte den Präsidenten, den Vizepräsidenten und zwei
 Stimmenzähler.
 2
-. . . 3)
+. . . 2)
 § 41
-Dem Kantonsrat kommen folgende Obliegenheiten zu:4)
+Dem Kantonsrat kommen folgende Obliegenheiten zu:3)
 a) die Entscheidung über die Vollmachten seiner Mitglieder;
 b) das ausschliessliche Recht der Gesetzgebung, mit Vorbehalt der Bestimmungen der §§ 33, 34 und 35;
 c) die Oberaufsicht über die Behörden sowie über die Erhaltung und Vollziehung der Verfassung und der Gesetze;
@@ -468,52 +471,52 @@ e) die Festsetzung der Besoldungen und amtlichen Gebühren;
 f) das Recht der Begnadigung und der Amnestie für politische Verbrechen
 und Vergehen;
 g) die Prüfung der Amtsberichte des Regierungsrates, des Obergerichtes und
-des Verwaltungsgerichtes sowie der vom Regierungsrat jährlich abzulegenden Staatsrechnung;5)
+des Verwaltungsgerichtes sowie der vom Regierungsrat jährlich abzulegenden Staatsrechnung;4)
 h) die Feststellung der Jahres-Voranschläge und Nachtragskredite;
 i) die Genehmigung aller Verträge mit andern Kantonen unter Vorbehalt der
 Bundeskompetenz sowie der Verträge über Salzlieferungen;
 k) die Behandlung eingehender Bittschriften und Beschwerden;
+l) 1. die Festsetzung der Zahl der Mitglieder und der Ersatzmitglieder des
+Kantonsgerichtes und des Strafgerichtes,5)
 1
 
-Fassung gemäss Änderung vom 28. Sept. 2006, angenommen in der Volksabstimmung vom 17. Juni 2007
-(GS 29, 227), gewährleistet durch BB vom 3./6. März 2008.
-2)
 Aufgehoben durch Änderung vom 30. Jan. 1997, angenommen in der Volksabstimmung vom 8. Juni 1997
 (GS 25, 619), gewährleistet durch BB vom 15. Juni 1998 (BBl 1998 IV 3597).
-3)
+2)
 Aufgehoben durch Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
 (GS 24, 159), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-4)
+3)
 Fassung gemäss Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
 (GS 24, 159), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-5)
+4)
 Fassung gemäss Änderung vom 1. April 1976, angenommen in der Volksabstimmung vom 13. Juni 1976
 (GS 20, 689), gewährleistet durch BB vom 17. Dez. 1976 (BBl 1976 III 1547).
+5)
+Fassung gemäss Änderung vom 30. Sept. 1999, angenommen in der Volksabstimmung vom 12. März 2000
+(GS 26, 583 und 585); in Kraft am 1. Jan. 2000, gewährleistet durch BB vom 20. März 2001.
 1)
 
 12
 
 111.1
-l) 1. die Festsetzung der Zahl der Mitglieder und der Ersatzmitglieder des
-Kantonsgerichtes und des Strafgerichtes,1)
 2. die Festsetzung der Zahl der hauptamtlichen Richter in jedem Gericht
-und deren Wahl aus den Mitgliedern des betreffenden Gerichtes,2)
+und deren Wahl aus den Mitgliedern des betreffenden Gerichtes,1)
 3. die Wahl des Präsidenten des Kantonsgerichtes und des Präsidenten
 des Strafgerichtes aus den Mitgliedern des Kantonsgerichtes,
 4. die Wahl des Präsidenten des Obergerichtes und des Verwaltungsgerichtes aus den Mitgliedern dieser Gerichte,
 5. die Wahl ausserordentlicher Ersatzmitglieder des Kantonsgerichtes,
-des Obergerichtes und des Verwaltungsgerichtes; die Einzelheiten regelt das Gesetz.3)
-je auf die Dauer von sechs Jahren;1)
-m) die Wahl des Landschreibers;2)
+des Obergerichtes und des Verwaltungsgerichtes; die Einzelheiten regelt das Gesetz.2)
+je auf die Dauer von sechs Jahren;3)
+m) die Wahl des Landschreibers;1)
 n) die Bestätigung der vom Regierungsrat vorgenommenen Wahl der vom
 Kanton zu wählenden Mitglieder des Bankrates und der Revisionsstelle
 der Zuger Kantonalbank;4)
 o) der Entscheid über Kompetenz-Streitigkeiten zwischen der vollziehenden
-und der richterlichen Gewalt;2)
-p) die Erteilung des Kantonsbürgerrechts;2)
-q) die Ausübung aller übrigen Souveränitätsrechte, insofern selbe nicht ausdrücklich durch die bestehende Bundes- und Kantonsverfassung beschränkt sind;2)
+und der richterlichen Gewalt;1)
+p) … 5)
+q) die Ausübung aller übrigen Souveränitätsrechte, insofern selbe nicht ausdrücklich durch die bestehende Bundes- und Kantonsverfassung beschränkt sind;1)
 r) die Ausübung der den Kantonen in der Bundesverfassung eingeräumten
-bundesstaatlichen Mitwirkungsrechte (Einberufung der Bundesversammlung, Referendum, Standesinitiative).5)
+bundesstaatlichen Mitwirkungsrechte (Einberufung der Bundesversammlung, Referendum, Standesinitiative).6)
 § 42
 Die Mitglieder des Kantonsrates werden vom Kanton entschädigt.
 § 43
@@ -522,25 +525,28 @@ erachtet und wenn der Regierungsrat oder ein Viertel der Kantonsräte in
 schriftlichem Gesuche unter Angabe der Gründe es verlangt.
 1
 
-Fassung gemäss Änderung vom 30. Sept. 1999, angenommen in der Volksabstimmung vom 12. März 2000
-(GS 26, 583 und 585); in Kraft am 1. Jan. 2000, gewährleistet durch BB vom 20. März 2001.
-2)
 Fassung gemäss Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
 (GS 24, 165), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
-3)
+2)
 Fassung gemäss Änderung vom 28. März 1996, angenommen in der Volksabstimmung vom 9. Juni 1996
 (GS 25, 287); in Kraft am 1. Jan. 1997, gewährleistet durch BB vom 5. Juni 1997 (BBl 1997 III 955).
+3)
+Fassung gemäss Änderung vom 30. Sept. 1999, angenommen in der Volksabstimmung vom 12. März 2000
+(GS 26, 583 und 585); in Kraft am 1. Jan. 2000, gewährleistet durch BB vom 20. März 2001.
 4)
 Fassung gemäss Änderung vom 1. Sept. 1994, angenommen in der Volksabstimmung vom 4. Dez. 1994
 (GS 24, 533), gewährleistet durch BB vom 14. März 1996 (BBl 1996 I 1357); Buchstabe o) in der Fassung
 vom 28. Juni 1990 aufgehoben durch Änderung vom 1. Sept. 1994.
 5)
+Aufgehoben durch Änderung vom 29. Jan. 2009, angenommen in der Volksabstimmung vom 27. Sept. 2009
+(GS 30, 277); in Kraft am 27. Sept. 2009, gewährleistet durch BB vom 1./8. Juni 2010.
+6)
 Eingefügt durch Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung vom 2. Dez. 1990
 (GS 24, 155), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
 1)
 
 13
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2010 – 11
 
 111.1
 2
@@ -627,7 +633,7 @@ Siehe KRB vom 25. April 1949 über die Geschäftsordnung des Regierungsrates und
 1)
 
 15
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2010 – 11
 
 111.1
 § 51
@@ -725,7 +731,7 @@ Fassung gemäss Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung v
 1)
 
 17
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2010 – 11
 
 111.1
 § 60
@@ -818,7 +824,7 @@ Aufgehoben durch Änderung vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volk
 1)
 
 19
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2010 – 11
 
 111.1
 § 76
@@ -887,7 +893,7 @@ Aufgehoben durch Änderung vom 4. Sept. 1980 (GS 22, 91), angenommen in der Volk
 1)
 
 21
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2010 – 11
 
 111.1
 5. TITEL
@@ -939,7 +945,7 @@ Eingefügt durch Änderung vom 28. Juni 1990, angenommen in der Volksabstimmung 
 (GS 24, 177), gewährleistet durch BB vom 9. Okt. 1992 (BBl 1992 VI 145).
 
 23
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2010 – 11
 
 111.1
 7. TITEL1)
@@ -987,8 +993,7 @@ Gegenstandslose UeB.
 111.1
 § 71)
 Die am 1.1.2007 beginnende Amtsdauer der Mitglieder des Ständerates
-wird um ein Jahr verlängert. Sie endet mit Beginn der Wintersession des
-Ständerates im Jahre 2011.
+wird um ein Jahr verlängert. Sie endet mit Beginn der Wintersession des Ständerates im Jahre 2011.
 § 81)
 Die Gemeindeschreiber, die vor Inkrafttreten der Änderung in § 78 Abs. 1
 Bst. c) der Kantonsverfassung an der Urne gewählt wurden, bleiben bis zum
@@ -1000,4 +1005,4 @@ Fassung gemäss Änderung vom 28. Sept. 2006, angenommen in der Volksabstimmung 
 (GS 29, 235, 237), gewährleistet durch BB vom 3./6. März 2008.
 
 25
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2010 – 11
