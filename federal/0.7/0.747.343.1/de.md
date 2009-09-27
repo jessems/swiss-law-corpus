@@ -4,8 +4,8 @@ sr: "0.747.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/470_504_490"
 title: "Übereinkommen Nr. 23 vom 23. Juni 1926 über die Heimschaffung der Schiffsleute"
 lang: "de"
-version: "2005-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/470_504_490/20050621/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-470_504_490-20050621-de-pdf-a.pdf"
+version: "2009-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/470_504_490/20090928/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-470_504_490-20090928-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 17. März 19602
 Schweizerische Ratifikationsurkunde hinterlegt am 21. April 1960
 In Kraft getreten für die Schweiz am 21. April 1960.
 
-(Stand am 16. August 2005)
+(Stand am 28. September 2009)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -35,18 +35,16 @@ Die Konferenz nimmt heute, am 23. Juni 1926, das folgende Übereinkommen an,
 das als Übereinkommen über die Heimschaffung der Schiffsleute, 1926, bezeichnet
 wird, zwecks Ratifikation durch die Mitglieder der Internationalen Arbeitsorganisation nach den Bestimmungen der Verfassung der Internationalen Arbeitsorganisation:
 Art. 1
-1 Dieses Übereinkommen findet Anwendung auf alle im Gebiet eines Mitgliedes,
-
+1. Dieses Übereinkommen findet Anwendung auf alle im Gebiet eines Mitgliedes,
 welches das Übereinkommen ratifiziert hat, registrierten Seeschiffen und ihre Reeder, Schiffsführer und Schiffsleute.
-2 Es findet keine Anwendung:
-
+2. Es findet keine Anwendung:
 a.
 
 auf Kriegsschiffe;
 
 b.
 
-auf Staatsschiffe, die nicht der Handelsschiffahrt dienen;
+auf Staatsschiffe, die nicht der Handelsschifffahrt dienen;
 
 c.
 
@@ -76,11 +74,11 @@ Bst. d des BB vom 17. März 1960 (AS 1960 461).
 0.747.343.1
 g.
 
-Schiffahrt
+Schifffahrt
 
 auf Schiffe mit einem Bruttoraumgehalt von weniger als 100 Tonnen oder
 300 Kubikmetern und, sofern es sich um Schiffe im sogenannten «home trade» handelt, mit einem Raumgehalt, der unter der von der innerstaatlichen
-Gesetzgebung zur besonderen Regelung dieses Schiffahrtszweiges festgesetzten und zur Zeit der Annahme dieses Übereinkommens geltenden Grenze
+Gesetzgebung zur besonderen Regelung dieses Schifffahrtszweiges festgesetzten und zur Zeit der Annahme dieses Übereinkommens geltenden Grenze
 bleibt.
 
 Art. 2
@@ -89,7 +87,7 @@ verstehen:
 a.
 
 Der Ausdruck «Schiff» umfasst Schiffe und Boote aller Art, die regelmässig
-zur Seeschiffahrt verwendet werden, gleichviel ob sie in öffentlichem oder
+zur Seeschifffahrt verwendet werden, gleichviel ob sie in öffentlichem oder
 privatem Eigentum stehen;
 
 b.
@@ -111,33 +109,26 @@ der Ausdruck «Schiffe im home trade» findet Anwendung auf Schiffe, die
 den Handelsverkehr zwischen den Häfen eines Landes und eines Nachbarlandes in den von der innerstaatlichen Gesetzgebung gezogenen geographischen Grenzen vermitteln.
 
 Art. 3
-1 Jeder Schiffsmann, der während der Dauer oder bei Beendigung des Vertrages an
-
+1. Jeder Schiffsmann, der während der Dauer oder bei Beendigung des Vertrages an
 Land gesetzt wird, hat nach den Vorschriften der innerstaatlichen Gesetzgebung
 Anspruch auf Rückbeförderung entweder nach seinem Heimatland oder nach dem
 Anheuerungshafen oder nach dem Ausreisehafen des Schiffes. Die innerstaatliche
 Gesetzgebung hat die hiefür erforderlichen Vorschriften zu erlassen und insbesondere zu bestimmen, wen die Verpflichtung zur Heimschaffung trifft.
-2 Die Verpflichtung zur Heimschaffung gilt als erfüllt, wenn dem Schiffsmann eine
-
+2. Die Verpflichtung zur Heimschaffung gilt als erfüllt, wenn dem Schiffsmann eine
 angemessene Beschäftigung an Bord eines Schiffes verschafft worden ist, das nach
 einem der im vorstehenden Absatz bezeichneten Bestimmungsorte fährt.
-3 Die Heimschaffung gilt als vollzogen, wenn der Schiffsmann in seiner Heimat, im
-
-Anheuerungshafen oder in einem benachbarten Hafen oder im Ausreisehafen des
+3. Die Heimschaffung gilt als vollzogen, wenn der Schiffsmann in seiner Heimat,
+im Anheuerungshafen oder in einem benachbarten Hafen oder im Ausreisehafen des
 Schiffes an Land gesetzt ist.
-4 Die
-
-innerstaatliche Gesetzgebung oder, mangels gesetzlicher Vorschriften, der
-Heuervertrag regelt die Voraussetzungen, unter denen ein ausländischer Schiffsmann, der in einem anderen als seinem Heimatland in den Dienst des Schiffes getreten ist, Anspruch auf Heimschaffung hat. Für die Heimschaffung eines Schiffsman-
-
-2
+4. Die innerstaatliche Gesetzgebung oder, mangels gesetzlicher Vorschriften, der
+Heuervertrag regelt die Voraussetzungen, unter denen ein ausländischer Schiffsmann, der in einem anderen als seinem Heimatland in den Dienst des Schiffes getreten ist, Anspruch auf Heimschaffung hat. Für die Heimschaffung eines Schiffs2
 
 Heimschaffung der Seeleute
 
 0.747.343.1
 
-nes, der in seinem Heimatland an Bord gekommen ist, gelten die Bestimmungen der
-vorhergehenden Absätze.
+mannes, der in seinem Heimatland an Bord gekommen ist, gelten die Bestimmungen
+der vorhergehenden Absätze.
 Art. 4
 Die Kosten der Heimschaffung dürfen dem Schiffsmann nicht auferlegt werden,
 wenn er zurückgelassen worden ist infolge:
@@ -159,12 +150,9 @@ d.
 sonstiger unverschuldeter Entlassung.
 
 Art. 5
-1 Die Kosten der Heimschaffung umfassen alle Ausgaben für Beförderung, Unter-
-
-kunft und Beköstigung des Schiffsmannes während der Reise sowie für seinen
+1. Die Kosten der Heimschaffung umfassen alle Ausgaben für Beförderung, Unterkunft und Beköstigung des Schiffsmannes während der Reise sowie für seinen
 Unterhalt bis zu der für seine Abreise festgesetzten Zeit.
-2 Wird der Schiffsmann als Mitglied einer Schiffsmannschaft zurückbefördert, so
-
+2. Wird der Schiffsmann als Mitglied einer Schiffsmannschaft zurückbefördert, so
 hat er Anspruch auf Entgelt für die von ihm während der Reise geleisteten Dienste.
 Art. 6
 Die Behörde des Staates, in dem das Schiff registriert ist, hat in den Fällen, in denen
@@ -174,24 +162,20 @@ Art. 7
 Die förmlichen Ratifikationen dieses Übereinkommens sind nach den Bestimmungen der Verfassung der Internationalen Arbeitsorganisation dem Generaldirektor des
 Internationalen Arbeitsamtes zur Eintragung mitzuteilen.
 Art. 8
-1 Dieses Übereinkommen tritt in Kraft, sobald die Ratifikation zweier Mitglieder
-
+1. Dieses Übereinkommen tritt in Kraft, sobald die Ratifikation zweier Mitglieder
 der Internationalen Arbeitsorganisation durch den Generaldirektor eingetragen
 worden sind.
-2 Es
-
-bindet nur diejenigen Mitglieder, deren Ratifikation beim Internationalen
+2. Es bindet nur diejenigen Mitglieder, deren Ratifikation beim Internationalen
 Arbeitsamt eingetragen ist.
-
-3 In der Folge tritt dieses Übereinkommen für jedes andere Mitglied mit dem Tag in
-
-Kraft, an dem seine Ratifikation beim Internationalen Arbeitsamt eingetragen worden ist.
+3. In der Folge tritt dieses Übereinkommen für jedes andere Mitglied mit dem Tag
+in Kraft, an dem seine Ratifikation beim Internationalen Arbeitsamt eingetragen
+worden ist.
 
 3
 
 0.747.343.1
 
-Schiffahrt
+Schifffahrt
 
 Art. 9
 Sobald die Ratifikationen zweier Mitglieder der Internationalen Arbeitsorganisation
@@ -222,7 +206,7 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 4
 
-SR 0820.1
+SR 0.820.1
 Fassung gemäss Art. 1 des Übereink. (Nr. 116) vom 26. Juni 1961, von der BVers
 genehmigt am 2. Okt. 1962 und in Kraft getreten für die Schweiz am 5. Nov. 1962
 (AS 1962 1357 1359; BBl 1962 I 1365).
@@ -231,13 +215,12 @@ genehmigt am 2. Okt. 1962 und in Kraft getreten für die Schweiz am 5. Nov. 1962
 
 Heimschaffung der Seeleute
 
-Geltungsbereich am 21. Juni 2005
+Geltungsbereich am 28. September 20095
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Ägypten
 4. August
@@ -251,6 +234,9 @@ Aserbaidschan
 Belgien
 3. Oktober
 1927
+Belize
+15. Juli
+2005
 Bosnien und Herzegowina
 2. Juni
 1993 N
@@ -261,6 +247,9 @@ China
 Hongkonga
 6. Juni
 1997
+Macau
+20. Juli
+2005
 Deutschland
 14. März
 1930
@@ -326,29 +315,14 @@ Mauretanien
 8. November 1963
 Mazedonien
 17. November 1991 N
+Montenegro
+23. Oktober
+2006 N
 Neuseelandb
 11. Januar
 1980
-Nicaragua
-12. April
-1934
-Niederlande
-5. Mai
-1948
-Arubac
-1. Januar
-1986
-Niederländische Antillen
-5. Mai
-1948 B
-Panama
-19. Juni
-1970
-Peru
-4. April
-1962
-Philippinen
-17. November 1960
+
+5
 
 In-Kraft-Treten
 
@@ -360,12 +334,16 @@ In-Kraft-Treten
 1992
 16. April
 1928
+15. Juli
+2005
 2. Juni
 1993
 29. November 1929
 2. Dezember 1936
 1. Juli
 1997
+20. Juli
+2005
 14. März
 1930
 3. August
@@ -406,8 +384,56 @@ In-Kraft-Treten
 1928
 8. November 1963
 17. November 1991
+3. Juni
+2006
 11. Januar
 1980
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
+5
+
+0.747.343.1
+
+Schifffahrt
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+In-Kraft-Treten
+
+Nicaragua
+Niederlande
+Arubac
+Niederländische Antillen
+Panama
+Peru
+Philippinen
+Polen
+Portugal
+Russland
+Schweiz
+Serbien
+Slowenien
+Somaliae
+Spanien
+Tadschikistan
+Tunesien
+Ukraine
+Uruguay
+Vereinigtes Königreich
+Anguillad
+Bermudasd
+Britische Jungferninselnd
+Falklandinselnd
+Gibraltard
+Insel Mand
+Zypern
+
 12. April
 1934
 5. Mai
@@ -415,48 +441,12 @@ In-Kraft-Treten
 1. Januar
 1986
 5. Mai
-1948
+1948 B
 19. Juni
 1970
 4. April
 1962
 17. November 1960
-5
-
-0.747.343.1
-
-Schiffahrt
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-In-Kraft-Treten
-
-Polen
-Portugal
-Russland
-Schweiz
-Serbien und Montenegro
-Slowenien
-Somaliad
-Spanien
-Tadschikistan
-Tunesien
-Ukraine
-Uruguay
-Vereinigtes Königreich
-Anguilla
-Bermudas
-Britische Jungferninseln
-Falklandinseln
-Gibraltar
-Insel Man
-Zypern
-
 8. August
 1931
 23. Mai
@@ -492,6 +482,19 @@ Zypern
 1988
 19. September 1995
 
+12. April
+1934
+5. Mai
+1948
+1. Januar
+1986
+5. Mai
+1948
+19. Juni
+1970
+4. April
+1962
+17. November 1960
 8. August
 1931
 23. Mai
@@ -533,6 +536,7 @@ b
 c
 
 d
+e
 
 6
 
@@ -543,6 +547,7 @@ Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Anti
 die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änd. betrifft nur
 die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der
 Niederlande.
+Gilt ohne Änderung
 Die aus dem Übereink. Nr. 23 sich ergebenden Verpflichtungen, die für das frühere
 Gebiet unter Schutzherrschaft galten, sind auf das gesamte Gebiet von Somalia
 ausgedehnt worden.
