@@ -4,8 +4,8 @@ sr: "0.747.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/470_504_490"
 title: "Convention n<sup>o</sup> 23 du 23 juin 1926 concernant le rapatriement des marins"
 lang: "fr"
-version: "2005-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/470_504_490/20050621/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-470_504_490-20050621-fr-pdf-a.pdf"
+version: "2009-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/470_504_490/20090928/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-470_504_490-20090928-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvée par l’Assemblée fédérale le 17 mars 19601
 Instrument de ratification déposé par la Suisse le 21 avril 1960
 Entrée en vigueur pour la Suisse le 21 avril 1960
 
-(Etat le 16 août 2005)
+(Etat le 28
+
+septembre 2009)
 
 La Conférence générale de l’Organisation internationale du Travail
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -38,6 +40,9 @@ Art. 1
 pays de l’un des Membres ayant ratifié la présente convention et aux armateurs,
 capitaines et marins de ces navires.
 2. Elle ne s’applique pas:
+
+1
+
 a)
 
 aux navires de guerre,
@@ -67,8 +72,6 @@ g)
 aux bâtiments d’une jauge brute inférieure à 100 tonneaux ou 300 mètres
 cubes, et, s’il s’agit de navires affectés au «home trade», d’une jauge inférieure à la limite fixée pour le régime particulier de ces navires par la législation nationale en vigueur au moment de l’adoption de la présente convention.
 
-RO 1960 504; FF 1959 II 1101
-1
 Let. d de l’AF du 17 mars 1960 (RO 1960 493)
 
 1
@@ -88,7 +91,8 @@ soit, de propriété publique ou privée, effectuant habituellement une navigati
 b)
 
 le terme «marin» comprend toute personne employée ou engagée à bord, à
-quelque titre que ce soit, et figurant au rôle d’équipage, à l’exception des capitaines, des pilotes, des élèves des navires-écoles, des apprentis lorsqu’ils
+quelque titre que ce soit, et figurant au rôle d’équipage, à l’exception des
+capitaines, des pilotes, des élèves des navires-écoles, des apprentis lorsqu’ils
 sont liés par un contrat spécial d’apprentissage; il exclut les équipages de la
 flotte de guerre et les autres personnes au service permanent de l’Etat;
 
@@ -210,7 +214,7 @@ l’Assemblée fédérale le 2 octobre 1962 et en vigueur pour la Suisse depuis 
 
 Rapatriement des marins
 
-Champ d’application le 21 juin 2005
+Champ d’application le 28 septembre 20094
 Etats parties
 
 Ratification
@@ -218,16 +222,16 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
 Allemagne
 Argentine
 Azerbaïdjan
 Belgique
+Belize
 Bosnie et Herzégovine
 Bulgarie
 Chine
 Hong Konga
+Macao
 Chypre
 Colombie
 Croatie
@@ -256,18 +260,18 @@ Libéria
 Luxembourg
 Macédoine
 Mauritanie
-Nicaragua
-Nouvelle-Zélandeb
-Panama
+Monténégro
 
 14 mars
 14 mars
 19 mai
 3 octobre
+15 juillet
 2 juin
 29 novembre
 2 décembre
 6 juin
+20 juillet
 19 septembre
 20 juin
 8 octobre
@@ -289,10 +293,12 @@ Panama
 1950
 1992 S
 1927
+2005
 1993 S
 1929
 1936
 1997
+2005
 1995
 1933
 1991 S
@@ -314,10 +320,12 @@ Panama
 14 mars
 19 mai
 16 avril
+15 juillet
 2 juin
 29 novembre
 2 décembre
 1er juillet
+20 juillet
 19 septembre
 20 juin
 8 octobre
@@ -339,10 +347,12 @@ Panama
 1950
 1992
 1928
+2005
 1993
 1929
 1936
 1997
+2005
 1995
 1933
 1991
@@ -371,9 +381,7 @@ Panama
 16 avril
 17 novembre
 8 novembre
-12 avril
-11 janvier
-19 juin
+23 octobre
 
 1990
 1965
@@ -386,9 +394,7 @@ Panama
 1928
 1991 S
 1963
-1934
-1980
-1970
+2006 S
 
 18 juin
 18 mars
@@ -401,9 +407,7 @@ Panama
 16 avril
 17 novembre
 8 novembre
-12 avril
-11 janvier
-19 juin
+3 juin
 
 1990
 1965
@@ -416,9 +420,14 @@ Panama
 1928
 1991
 1963
-1934
-1980
-1970
+2006
+
+4
+
+Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 5
 
@@ -433,6 +442,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Nicaragua
+Nouvelle-Zélandeb
+Panama
 Pays-Bas
 Antilles néerlandaises
 Arubac
@@ -441,22 +453,25 @@ Philippines
 Pologne
 Portugal
 Royaume-Uni
-Anguilla
-Bermudes
-Gibraltar
-Ile de Man
-Iles Falkland
-Iles Vierges britanniques
+Anguillad
+Bermudesd
+Gibraltard
+Ile de Mand
+Iles Falklandd
+Iles Vierges britanniquesd
 Russie
-Serbie-et-Monténégro
+Serbie
 Slovénie
-Somalied
+Somaliee
 Suisse
 Tadjikistan
 Tunisie
 Ukraine
 Uruguay
 
+12 avril
+11 janvier
+19 juin
 5 mai
 5 mai
 1er janvier
@@ -481,18 +496,21 @@ Uruguay
 17 juin
 6 juin
 
-*
 a
 
 b
 c
 
 d
+e
 
 6
 
 Entrée en vigueur
 
+1934
+1980
+1970
 1948
 1948 A
 1986
@@ -517,6 +535,9 @@ Entrée en vigueur
 1970
 1933
 
+12 avril
+11 janvier
+19 juin
 5 mai
 5 mai
 1er janvier
@@ -541,6 +562,9 @@ Entrée en vigueur
 17 juin
 6 juin
 
+1934
+1980
+1970
 1948
 1948
 1986
@@ -565,7 +589,6 @@ Entrée en vigueur
 1970
 1933
 
-Réserves et déclarations, voir ci-après.
 En vertu d’une déclaration de la République populaire de Chine du 6 juin 1997,
 la conv. est applicable à la Région administrative spéciale (RAS) de Hong Kong
 à partir du 1er juillet 1997.
@@ -573,5 +596,6 @@ La convention n’est pas applicable aux Iles Tokelau.
 Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
 autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
 fonctionnement des relations constitutionnelles internes au sein du Royaume.
+Applicable sans modification.
 Les obligations découlant de la convention no 23 qui étaient applicables à l’ancien
 territoire sous tutelle, ont été étendues à l’ensemble du territoire national de la Somalie.

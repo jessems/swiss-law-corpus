@@ -4,13 +4,14 @@ sr: "0.747.343.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/470_504_490"
 title: "Convenzione n. 23 del 23 giugno 1926 sul rimpatrio dei marinai"
 lang: "it"
-version: "2005-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/470_504_490/20050621/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-470_504_490-20050621-it-pdf-a.pdf"
+version: "2009-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/470_504_490/20090928/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-470_504_490-20090928-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.747.343.1
 Traduzione1
+
+0.747.343.1
 
 Convenzione no 23
 sul rimpatrio dei marinai
@@ -20,7 +21,7 @@ Approvata dall’Assemblea federale il 17 marzo 19602
 Strumento di ratificazione depositato dalla Svizzera il 21 aprile 1960
 Entrata in vigore per la Svizzera il 21 aprile 1960
 
-(Stato 16 agosto 2005)
+(Stato 28 settembre 2009)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -62,11 +63,6 @@ f.
 
 ai battelli da pesca,
 
-g.
-
-ai bastimenti di stazza lorda inferiore a 100 tonnellate o 300 metri cubi e, ove
-si tratti di navi adibite al «home trade», di una stazza inferiore al limite sta-
-
 RU 1960 490; FF 1959 1145
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
@@ -77,11 +73,14 @@ Lett. d del DF del 17 mar. 1960 (RU 1960 479).
 1
 
 0.747.343.1
+g.
 
 Navigazione
 
-bilito per il regime particolare di queste navi dalla convenzione internazionale
+ai bastimenti di stazza lorda inferiore a 100 tonnellate o 300 metri cubi e, ove
+si tratti di navi adibite al «home trade», di una stazza inferiore al limite stabilito per il regime particolare di queste navi dalla convenzione internazionale
 in vigore al momento in cui è adottata la presente convenzione.
+
 Art. 2
 Per la presente convenzione:
 a.
@@ -126,6 +125,10 @@ cagione:
 
 2
 
+Rimpatrio dei marinai
+
+0.747.343.1
+
 a.
 
 di un incidente sopravvenuto nel servizio della nave;
@@ -133,10 +136,6 @@ di un incidente sopravvenuto nel servizio della nave;
 b.
 
 di un naufragio;
-
-Rimpatrio dei marinai
-
-0.747.343.1
 
 c.
 
@@ -205,14 +204,14 @@ I testi francese e inglese della presente convenzione fanno ugualmente fede.
 
 RS 0.820.1
 Nuovo testo giusta l’art. 1 della Conv. (no 116) del 26 giu. 1961, approvata dall’AF il
-2 ott. 1962 ed entrata in vigore per la Svizzera il 5 nov. 1962 (RU 1962 14 II 1413; FF 1962
-947).
+2 ott. 1962 ed entrata in vigore per la Svizzera il 5 nov. 1962 (RU 1962 14 II 1413;
+FF 1962 947).
 
 0.747.343.1
 
 Rimpatrio dei marinai
 
-Campo d'applicazione il 21 giugno 2005
+Campo di applicazione il 28 settembre 20095
 Stati partecipanti
 
 Ratifica
@@ -220,15 +219,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
 Argentina
 Azerbaigian
 Belgio
+Belize
 Bosnia e Erzegovina
 Bulgaria
 Cina
 Hong Konga
+Macao
 Cipro
 Colombia
 Croazia
@@ -258,20 +257,17 @@ Liberia
 Lussemburgo
 Macedonia
 Mauritania
-Nicaragua
-Nuova Zelandab
-Paesi Bassi
-Antille olandesi
-Arubac
-Panama
+Montenegro
 
 14 marzo
 19 maggio
 3 ottobre
+15 luglio
 2 giugno
 29 novembre
 2 dicembre
 6 giugno
+20 luglio
 19 settembre
 20 giugno
 8 ottobre
@@ -291,10 +287,12 @@ Panama
 1950
 1992 S
 1927
+2005
 1993 S
 1929
 1936
 1997
+2005
 1995
 1933
 1991 S
@@ -314,10 +312,12 @@ Panama
 14 marzo
 19 maggio
 16 aprile
+15 luglio
 2 giugno
 29 novembre
 2 dicembre
 1° luglio
+20 luglio
 19 settembre
 20 giugno
 8 ottobre
@@ -337,10 +337,12 @@ Panama
 1950
 1992
 1928
+2005
 1993
 1929
 1936
 1997
+2005
 1995
 1933
 1991
@@ -370,12 +372,7 @@ Panama
 16 aprile
 17 novembre
 8 novembre
-12 aprile
-11 gennaio
-5 maggio
-5 maggio
-1° gennaio
-19 giugno
+23 ottobre
 
 1990
 1930
@@ -390,12 +387,7 @@ Panama
 1928
 1991 S
 1963
-1934
-1980
-1948
-1948 A
-1986
-1970
+2006 S
 
 18 giugno
 14 marzo
@@ -410,12 +402,7 @@ Panama
 16 aprile
 17 novembre
 8 novembre
-12 aprile
-11 gennaio
-5 maggio
-5 maggio
-1° gennaio
-19 giugno
+3 giugno
 
 1990
 1930
@@ -430,12 +417,15 @@ Panama
 1928
 1991
 1963
-1934
-1980
-1948
-1948
-1986
-1970
+2006
+
+5
+
+Entrata in vigore
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
+
 5
 
 0.747.343.1
@@ -449,20 +439,26 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Nicaragua
+Nuova Zelandaa
+Paesi Bassi
+Antille olandesi
+Arubac
+Panama
 Perù
 Polonia
 Portogallo
 Regno Unito
-Anguilla
-Bermuda
-Gibilterra
-Isola di Man
-Isole Falkland
-Isole Vergini britanniche
+Anguillad
+Bermudad
+Gibilterrad
+Isola di Mand
+Isole Falklandd
+Isole Vergini britanniched
 Russia
-Serbia e Montenegro
+Serbia
 Slovenia
-Somaliad
+Somaliae
 Spagna
 Svizzera
 Tagikistan
@@ -470,6 +466,12 @@ Tunisia
 Ucraina
 Uruguay
 
+12 aprile
+11 gennaio
+5 maggio
+5 maggio
+1° gennaio
+19 giugno
 4 aprile
 8 agosto
 23 maggio
@@ -493,6 +495,12 @@ Uruguay
 
 Entrata in vigore
 
+1934
+1980
+1948
+1948 A
+1986
+1970
 1962
 1931
 1983
@@ -514,6 +522,12 @@ Entrata in vigore
 1970
 1933
 
+12 aprile
+11 gennaio
+5 maggio
+5 maggio
+1° gennaio
+19 giugno
 4 aprile
 8 agosto
 23 maggio
@@ -535,6 +549,12 @@ Entrata in vigore
 17 giugno
 6 giugno
 
+1934
+1980
+1948
+1948
+1986
+1970
 1962
 1931
 1983
@@ -556,13 +576,17 @@ Entrata in vigore
 1970
 1933
 
-In base a una dichiarazione della Repubblica Popolare Cinese del 6 giu. 1997, la Conv. è
+a In base a una dichiarazione della Repubblica Popolare Cinese del 6 giu. 1997, la Conv. è
+
 applicabile dal 1° lug. 1997 alla Regione amministrativa speciale (RAS) di Hong Kong.
+
 b La Conv. non s’applica alle Isole Tokelau.
-c Il 1° gen. 1986 l'isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto l'autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente
-sulle relazioni di diritto costituzionale interne al Regno.
-d Gli obblighi derivanti dalla convenzione n° 23, applicabili all'ex-territorio sotto tutela, sono
-stati estesi all'insieme del territorio nazionale della Somalia.
-a
+c Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
+
+l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti
+unicamente sulle relazioni di diritto costituzionale interne al Regno.
+d Applicabile senza modifica.
+e Gli obblighi derivanti dalla convenzione n° 23, applicabili all’ex-territorio sotto tutela, sono
+stati estesi all’insieme del territorio nazionale della Somalia.
 
 6
