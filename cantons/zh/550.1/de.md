@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "550.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/132730/de"
+version: "2009-09-30"
+source: "https://www.lexfind.ch/tolv/132732/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23646"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Umwelt und Gegenstände sowie zur Beseitigung entsprechender
 Störungen.
 § 4. Die Polizei stellt Straftaten fest und wirkt bei ihrer Auf- Strafverfolgung
 klärung mit.
-1. 7. 09 - 65
+1. 1. 10 - 67
 
 1
 
@@ -142,7 +142,7 @@ einer Sicherstellung entziehen,
 b. fliehen, andere befreien oder selbst befreit werden,
 c. sich töten oder verletzen.
 
-1. 7. 09 - 65
+1. 1. 10 - 67
 
 3
 
@@ -227,7 +227,7 @@ oder nur mit erheblichen Schwierigkeiten erfolgen kann.
 der Person festgestellt wurde oder der Grund für die Erhebung der
 Daten weggefallen ist.
 
-1. 7. 09 - 65
+1. 1. 10 - 67
 
 5
 
@@ -257,14 +257,14 @@ b.
 c.
 d.
 
+Durchführung
+
 § 25. Die Polizei darf eine Person in Gewahrsam nehmen, wenn
 sie sich selber, andere Personen, Tiere oder Gegenstände ernsthaft
 und unmittelbar gefährdet,
 sie voraussichtlich der fürsorgerischen Hilfe bedarf,
 sie sich einer Freiheitsstrafe oder einer freiheitsentziehenden Massnahme durch Flucht entzogen hat oder
 dies zur Sicherstellung einer Vor-, Zu- oder Rückführung notwendig ist.
-
-Durchführung
 
 § 26. 1 Hat die Polizei eine Person in Gewahrsam genommen, gibt
 sie ihr unverzüglich den Grund dafür bekannt.
@@ -278,17 +278,14 @@ Aufsicht verantwortliche Person oder Stelle zu benachrichtigen.
 4 Die Person muss mit den sie bewachenden Personen Kontakt
 aufnehmen können, wenn sie Hilfe benötigt.
 
-Dauer
-
-§ 27. 1 Der Gewahrsam dauert bis zum Wegfall seines Grundes,
-längstens jedoch 24 Stunden.
-
 6
 
 Polizeigesetz (PolG)
 
 550.1
 
+§ 27. 1 Der Gewahrsam dauert bis zum Wegfall seines Grundes, Dauer
+längstens jedoch 24 Stunden.
 2 Ist im Hinblick auf die Zuführung an eine für weitere Massnahmen zuständige Stelle ein Gewahrsam von mehr als 24 Stunden
 notwendig, so stellt die Polizei innert 24 Stunden ab Beginn des
 Gewahrsams der Haftrichterin oder dem Haftrichter einen begründeten Antrag auf Verlängerung. Für das Verfahren sind die Bestimmungen des Gerichtsverfassungsgesetzes7 und der Strafprozessordnung8 über die Haftanordnung sinngemäss anwendbar.
@@ -319,18 +316,21 @@ Personen
 2 Soweit es das Bundesrecht zulässt, können Rückführungen durch
 spezialisierte private Organisationen erfolgen.
 
-F. Überwachung, Wegweisung und Fernhaltung von Personen
-§ 32. Die Polizei darf zur Erfüllung ihrer gesetzlichen Aufgaben Überwachung
-allgemein zugängliche Orte mit technischen Geräten offen oder
-verdeckt überwachen und soweit notwendig Bild- und Tonaufnahmen
-machen.
-1. 7. 09 - 65
+1. 1. 10 - 67
 
 7
 
 550.1
 
 Polizeigesetz (PolG)
+
+F. Überwachung, Wegweisung und Fernhaltung von Personen
+Überwachung
+
+§ 32. Die Polizei darf zur Erfüllung ihrer gesetzlichen Aufgaben
+allgemein zugängliche Orte mit technischen Geräten offen oder
+verdeckt überwachen und soweit notwendig Bild- und Tonaufnahmen
+machen.*
 
 Wegweisung
 und Fernhaltung
@@ -367,15 +367,7 @@ keine aufschiebende Wirkung zu. Im Übrigen gelten für das Verfahren
 sinngemäss die Bestimmungen des Gewaltschutzgesetzes vom 19. Juni
 20069.
 
-G. Durchsuchung
-Personen
-
-§ 35. 1 Die Polizei darf in oder an der Kleidung einer Person, an
-der Körperoberfläche oder in den ohne Hilfsmittel einsehbaren Körperöffnungen und Körperhöhlen nach Gegenständen oder Spuren
-suchen, wenn
-a. dies zum Schutz von Angehörigen der Polizei oder anderer Personen oder von Gegenständen von namhaftem Wert erforderlich ist,
-b. Gründe für einen polizeilichen Gewahrsam dieser Person gegeben
-sind,
+* Aufgehoben durch Urteil des Bundesgerichts 1C_179/2008 vom 30. September 2009.
 
 8
 
@@ -383,6 +375,13 @@ Polizeigesetz (PolG)
 
 550.1
 
+G. Durchsuchung
+§ 35. 1 Die Polizei darf in oder an der Kleidung einer Person, an Personen
+der Körperoberfläche oder in den ohne Hilfsmittel einsehbaren Körperöffnungen und Körperhöhlen nach Gegenständen oder Spuren
+suchen, wenn
+a. dies zum Schutz von Angehörigen der Polizei oder anderer Personen oder von Gegenständen von namhaftem Wert erforderlich ist,
+b. Gründe für einen polizeilichen Gewahrsam dieser Person gegeben
+sind,
 c. der Verdacht besteht, dass sie sicherzustellende Gegenstände bei
 sich hat,
 d. es zur Feststellung ihrer Identität erforderlich ist oder
@@ -408,7 +407,17 @@ oder anderen Gegenständen erforderlich ist.
 Person, welche die Herrschaft ausübt.
 3 Erfolgt sie in Abwesenheit dieser Person, wird die Durchsuchung
 eingehend dokumentiert.
-§ 37. 1 Die Polizei darf Räume durchsuchen, wenn die Umstände Räume
+
+1. 1. 10 - 67
+
+9
+
+550.1
+Räume
+
+Polizeigesetz (PolG)
+
+§ 37. 1 Die Polizei darf Räume durchsuchen, wenn die Umstände
 ein sofortiges Handeln nötig machen, um
 a. eine gegenwärtige erhebliche Gefahr für Leib und Leben oder die
 Freiheit einer Person abzuwehren,
@@ -418,15 +427,6 @@ dass sie sich in den zu durchsuchenden Räumen befindet.
 2 Soweit es die Umstände zulassen, zieht die Polizei für die Durchsuchung des Raumes die Inhaberin oder den Inhaber bei, bei deren
 oder dessen Verhinderung eine Angehörige oder einen Angehörigen,
 eine Hausgenossin oder einen Hausgenossen oder eine Urkundsperson.
-
-1. 7. 09 - 65
-
-9
-
-550.1
-
-Polizeigesetz (PolG)
-
 3 Die Polizei gibt der Inhaberin oder dem Inhaber oder der Vertretung den Grund der Durchsuchung unverzüglich bekannt, soweit dadurch der Zweck der Massnahme nicht vereitelt wird.
 
 H. Sicherstellung
@@ -457,17 +457,17 @@ Vernichtung
 § 40. 1 Erhebt niemand Anspruch auf einen zurückzugebenden
 Gegenstand oder wird er von der berechtigten Person trotz Aufforderung nicht binnen angemessener Frist abgeholt, darf ihn die Polizei
 drei Monate nach Wegfall des Grundes für die Sicherstellung verwerten.
-2 Die Polizei kann den Gegenstand früher verwerten, wenn er
-schneller Wertverminderung ausgesetzt oder seine Aufbewahrung mit
-erheblichen Kosten oder Schwierigkeiten verbunden ist.
-3 Kann der Gegenstand nicht verwertet werden, darf ihn die Polizei
-vernichten.
-
 10
 
 Polizeigesetz (PolG)
 
 550.1
+
+2 Die Polizei kann den Gegenstand früher verwerten, wenn er
+schneller Wertverminderung ausgesetzt oder seine Aufbewahrung mit
+erheblichen Kosten oder Schwierigkeiten verbunden ist.
+3 Kann der Gegenstand nicht verwertet werden, darf ihn die Polizei
+vernichten.
 
 I. Fernhaltung und Wegschaffung von Tieren sowie Fahrzeugen und
 anderen Gegenständen
@@ -498,21 +498,23 @@ Grundlage und die benötigten Informationen.
 3 Die Polizei tätigt Erhebungen bei Amtsstellen und bei der betroffenen Person. Dritte werden nur ausnahmsweise und mit ausdrücklichem Auftrag der ersuchenden Stelle befragt.
 4 Die Berichte müssen sachlich sein. Sie enthalten Wahrnehmungen, Feststellungen und Tatsachen, hingegen keine Wertungen und
 Meinungsäusserungen.
-§ 44. 1 Ist der Aufenthaltsort einer Person nicht bekannt oder hält Personensie sich im Ausland auf, so schreibt sie die Polizei in polizeilichen nachforschung
+
+1. 1. 10 - 67
+
+11
+
+550.1
+Personennachforschung
+
+Polizeigesetz (PolG)
+
+§ 44. 1 Ist der Aufenthaltsort einer Person nicht bekannt oder hält
+sie sich im Ausland auf, so schreibt sie die Polizei in polizeilichen
 Fahndungsmitteln aus, wenn
 a. die Voraussetzungen des polizeilichen Gewahrsams erfüllt sind,
 b. die Person auf Ersuchen der zuständigen Stelle vor- oder zugeführt
 werden muss,
 c. der Person Dokumente polizeilich zugestellt werden müssen,
-
-1. 7. 09 - 65
-
-11
-
-550.1
-
-Polizeigesetz (PolG)
-
 d. sie als vermisst gemeldet wurde,
 e. andere gesetzliche Bestimmungen dies vorschreiben.
 2 Bei der Wahl des geeigneten Fahndungsmittels und der Art der
@@ -548,20 +550,17 @@ schwere Straftat oder eine erhebliche Gefährdung von Rechtsgütern
 fest, so leiten sie, soweit zumutbar, deren Ahndung beziehungsweise
 Beseitigung in die Wege.
 
-Bewaffnete
-Dienstausübung
-
-§ 47. 1 Angehörige der Polizei üben ihren Dienst in der Regel
-bewaffnet aus.
-2 Die Kantonspolizei und die Stadtpolizeien von Zürich und Winterthur können die bewaffnete Dienstausübung auch für polizeiliche
-Hilfskräfte anordnen, soweit das zu deren Sicherheit erforderlich ist.
-
 12
 
 Polizeigesetz (PolG)
 
 550.1
 
+§ 47. 1 Angehörige der Polizei üben ihren Dienst in der Regel Bewaffnete
+Dienstausübung
+bewaffnet aus.
+2 Die Kantonspolizei und die Stadtpolizeien von Zürich und Winterthur können die bewaffnete Dienstausübung auch für polizeiliche
+Hilfskräfte anordnen, soweit das zu deren Sicherheit erforderlich ist.
 § 48. 1 Die Gemeinden schützen die Angehörigen und Hilfskräfte Rechtsschutz
 ihrer Polizeien im Sinne von § 32 des Personalgesetzes vom 27. Sep- und Schadenersatz
 tember 19986.
@@ -590,12 +589,8 @@ zuständig.
 verbieten, im privaten Sicherheitsgewerbe tätig zu sein, wenn
 a. sie wegen eines Verbrechens oder Vergehens verurteilt worden
 sind,
-b. sie wiederholt gegen die Verhaltenspflichten nach Abs. 1 verstossen haben,
-c. die öffentliche Sicherheit und Ordnung dies erfordert.
-4 Gerichts- und Verwaltungsbehörden melden der zuständigen
-Direktion des Regierungsrates den Eintritt von Verbotsgründen.
 
-1. 7. 09 - 65
+1. 1. 10 - 67
 
 13
 
@@ -603,10 +598,13 @@ Direktion des Regierungsrates den Eintritt von Verbotsgründen.
 
 Polizeigesetz (PolG)
 
+b. sie wiederholt gegen die Verhaltenspflichten nach Abs. 1 verstossen haben,
+c. die öffentliche Sicherheit und Ordnung dies erfordert.
+4 Gerichts- und Verwaltungsbehörden melden der zuständigen
+Direktion des Regierungsrates den Eintritt von Verbotsgründen.
 5 Der Erwerb und Besitz von Waffen sowie das Waffentragen richten sich für Personen, die im Sicherheitsgewerbe tätig sind, nach der
 Bundesgesetzgebung über Waffen, Waffenzubehör und Munition
 sowie den entsprechenden kantonalen Ausführungsbestimmungen.
-
 Private Alarmanlagen
 
 § 50. Private Alarmanlagen, mit denen die Polizei direkt alarmiert werden kann, bedürfen einer polizeilichen Bewilligung.
@@ -629,7 +627,7 @@ Aufzeichnungen
 § 53. 1 Aufzeichnungen von Telefongesprächen mit Einsatzzentralen der Polizei werden spätestens nach einem Jahr gelöscht, wenn sie
 nicht zur Beweisführung oder zum Zweck der Personennachforschung
 sichergestellt worden sind.
-2 Aufzeichnungen gemäss § 32 werden gelöscht,
+2 Aufzeichnungen gemäss § 32 werden gelöscht,*
 a. wenn feststeht, dass sie nicht mehr benötigt werden,
 b. spätestens nach einem Jahr, soweit sie nicht weiterhin für ein Straf-,
 Zivil- oder Verwaltungsverfahren benötigt werden.
@@ -639,18 +637,21 @@ Datenweitergabe
 § 54. 1 Die Polizei kann Personendaten an andere Polizeistellen
 und Dritte weiterleiten, wenn dies
 a. gesetzlich vorgesehen ist,
-b. für die Erfüllung der jeweiligen öffentlichen Aufgabe notwendig ist
-oder
-c. für den Schutz der Empfängerinnen und Empfänger notwendig ist.
-2 Behörden und Ämter liefern der Polizei die für die Erfüllung
-polizeilicher Aufgaben erforderlichen Personendaten. Vorbehalten
-bleiben besondere Geheimhaltungspflichten.
+
+* Aufgehoben durch Urteil des Bundesgerichts 1C_179/2008 vom 30. September 2009.
 
 14
 
 Polizeigesetz (PolG)
 
 550.1
+
+b. für die Erfüllung der jeweiligen öffentlichen Aufgabe notwendig ist
+oder
+c. für den Schutz der Empfängerinnen und Empfänger notwendig ist.
+2 Behörden und Ämter liefern der Polizei die für die Erfüllung
+polizeilicher Aufgaben erforderlichen Personendaten. Vorbehalten
+bleiben besondere Geheimhaltungspflichten.
 
 8. Abschnitt: Haftung und Kostenersatz
 A. Haftung
@@ -665,7 +666,6 @@ polizeiliche Tätigkeit verursacht hat oder wenn sie ein grobes Verschulden an d
 § 57. Wenn Private der Polizei bei der Ausübung einer dienst- Schadenersatz
 lichen Verrichtung Hilfe leisten und dabei Schaden erleiden oder bei Hilfeleistungen Privater
 verursachen, leistet der Staat nach Billigkeit Ersatz.
-
 B. Kostenersatz
 § 58. 1 Die Polizei kann Kostenersatz verlangen
 Polizeiliche
@@ -679,21 +679,21 @@ Interesse liegen oder einem ideellen Zweck dienen, kann der Kostenersatz herabge
 3 Bei bewilligten Veranstaltungen, die der Ausübung des verfassungsmässig garantierten Demonstrationsrechts dienen, werden den
 Veranstaltern keine Kosten auferlegt, sofern sie nicht grobfahrlässig
 gegen Auflagen der Bewilligung verstossen haben.
-§ 59. Fallen bei Sicherstellung, Fernhaltung, Wegschaffung, Auf- Sicherstellung,
-bewahrung, Vorkehrungen zur Werterhaltung, Verwertung oder Ver- Wegschaffung,
-Verwertung usw.
-nichtung Kosten an, können sie der Person auferlegt werden, die
-a. am Tier, am Fahrzeug oder am sonstigen Gegenstand berechtigt ist
-oder
-b. die polizeiliche Massnahme verursacht hat.
-
-1. 7. 09 - 65
+1. 1. 10 - 67
 
 15
 
 550.1
+Sicherstellung,
+Wegschaffung,
+Verwertung usw.
 
 Polizeigesetz (PolG)
+
+§ 59. Fallen bei Sicherstellung, Fernhaltung, Wegschaffung, Aufbewahrung, Vorkehrungen zur Werterhaltung, Verwertung oder Vernichtung Kosten an, können sie der Person auferlegt werden, die
+a. am Tier, am Fahrzeug oder am sonstigen Gegenstand berechtigt ist
+oder
+b. die polizeiliche Massnahme verursacht hat.
 
 9. Abschnitt: Schluss- und Übergangsbestimmungen
 Ausführungsbestimmungen
