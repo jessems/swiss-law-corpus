@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "550.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2009-07-01"
-source: "https://zh.odat.ch/cc/550.1-065.html"
+version: "2009-09-30"
+source: "https://zh.odat.ch/cc/550.1-067.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23646"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -258,7 +258,7 @@ Der Transport von in Gewahrsam genommenen, festgenommenen oder gefangenen Person
 
 ###### § 32 Überwachung
 
-Die Polizei darf zur Erfüllung ihrer gesetzlichen Aufgaben allgemein zugängliche Orte mit technischen Geräten offen oder verdeckt überwachen und soweit notwendig Bild- und Tonaufnahmen machen.
+Die Polizei darf zur Erfüllung ihrer gesetzlichen Aufgaben allgemein zugängliche Orte mit technischen Geräten offen oder verdeckt überwachen und soweit notwendig Bild- und Tonaufnahmen machen.\*
 
 ###### § 33 Wegweisung und Fernhaltung
 
@@ -278,7 +278,7 @@ Die Polizei darf eine Person von einem Ort wegweisen oder für längstens 24 Stu
 
 <sup>3</sup> Die Verfügung legt die Dauer und den räumlichen Geltungsbereich der Massnahme fest.
 
-<sup>4</sup> In Fällen von Abs. 2 kann die Verfügung innert fünf Tagen nach ihrer Mitteilung beim Haftrichter angefochten werden. Dem Lauf der Rechtsmittelfrist und der Einreichung des Rechtsmittels kommen keine aufschiebende Wirkung zu. Im Übrigen gelten für das Verfahren sinngemäss die Bestimmungen des Gewaltschutzgesetzes vom 19. Juni 2006[^8].
+<sup>4</sup> In Fällen von Abs. 2 kann die Verfügung innert fünf Tagen nach ihrer Mitteilung beim Haftrichter angefochten werden. Dem Lauf der Rechtsmittelfrist und der Einreichung des Rechtsmittels kommen keine aufschiebende Wirkung zu. Im Übrigen gelten für das Verfahren sinngemäss die Bestimmungen des Gewaltschutzgesetzes vom 19. Juni 2006[^8]. \* Aufgehoben durch Urteil des Bundesgerichts 1C_179/2008 vom 30. September 2009.
 
 ## G. Durchsuchung
 
@@ -474,7 +474,7 @@ Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes
 
 <sup>1</sup> Aufzeichnungen von Telefongesprächen mit Einsatzzentralen der Polizei werden spätestens nach einem Jahr gelöscht, wenn sie nicht zur Beweisführung oder zum Zweck der Personennachforschung sichergestellt worden sind.
 
-<sup>2</sup> Aufzeichnungen gemäss § 32 werden gelöscht,
+<sup>2</sup> Aufzeichnungen gemäss § 32 werden gelöscht,\*
 
 - a. wenn feststeht, dass sie nicht mehr benötigt werden,
 - b. spätestens nach einem Jahr, soweit sie nicht weiterhin für ein Straf-, Zivil- oder Verwaltungsverfahren benötigt werden.
@@ -483,7 +483,7 @@ Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes
 
 <sup>1</sup> Die Polizei kann Personendaten an andere Polizeistellen und Dritte weiterleiten, wenn dies
 
-- a. gesetzlich vorgesehen ist,
+- a. gesetzlich vorgesehen ist, \* Aufgehoben durch Urteil des Bundesgerichts 1C_179/2008 vom 30. September 2009.
 - b. für die Erfüllung der jeweiligen öffentlichen Aufgabe notwendig ist oder
 - c. für den Schutz der Empfängerinnen und Empfänger notwendig ist.
 
