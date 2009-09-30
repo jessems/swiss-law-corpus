@@ -3,168 +3,90 @@ jurisdiction: "VD"
 number: "730.115.5"
 title: "RÈGLEMENT sur la Commission cantonale de surveillance du secteur électrique"
 lang: "fr"
-version: "2006-11-01"
-source: "https://www.lexfind.ch/tolv/134088/fr"
+version: "2009-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/730.115.5?id=740f900d-15f5-4081-a5d7-1c82decba360"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23964"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 04.10.2006, entrée en vigueur le 01.11.2006 - Etat au 01.11.2006 (en vigueur)
-
 RÈGLEMENT
+
 sur la Commission cantonale de surveillance du secteur électrique
-(RCSecEi)
 
-730.115.5
+(RCSecEl)
 
-du 4 octobre 2006
+du 23 septembre 2009
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu l'article 8, alinéa 4 du décret du 5 avril 2005 sur le secteur électrique A
+vu l'article 18, alinéa 4 de la loi du 19 mai 2009 sur le secteur électrique[^1]
+
 vu le préavis du Département de la sécurité et de l'environnement
+
 arrête
 
-Art. 1
-Commission
-1
-Il est institué une "Commission cantonale de surveillance du secteur électrique" (ci-après : la commission) chargée de
-surveiller les entreprises d'approvisionnement en électricité (EAE) titulaires de concessions de distribution et de fourniture
-en électricité du Canton de Vaud.
-2
+###### Art. 1 Commission
 
-Les activités des EAE sur sol vaudois sont soumises au contrôle de la commission.
+<sup>1</sup> Il est institué une "Commission cantonale de surveillance du secteur électrique" (ci-après : la commission) chargée de surveiller les gestionnaires de réseau de distribution (GRD) titulaires de concessions de distribution d'électricité du Canton de Vaud.
 
-Art. 2
-Composition
-1
-La commission est composée de 7 membres nommés par le Conseil d'Etat. Elle est présidée par le chef du Département de
-la sécurité et de l'environnement (ci-après : le département). Son secrétariat, son administration et son financement sont
-assurés par les services de l'Etat.
-2
+<sup>2</sup> Les activités des GRD sur sol vaudois sont soumises au contrôle de la commission.
 
-Des personnes ayant des intérêts prépondérants à défendre, notamment les EAE et les gros consommateurs, ne peuvent
-pas en être membres.
-Art. 3
-Compétences
-1
-La commission agit comme organe consultatif du Conseil d'Etat.
-2
+###### Art. 2 Composition
 
-Elle effectue notamment les missions suivantes :
-a. formuler la teneur des concessions et préaviser l'établissement des charges y relatives;
-b. veiller à la qualité des réseaux;
-c. veiller au respect du service universel et prendre les mesures de lutte contre le raccordement sauvage;
-d. récolter les informations sur les tarifs et proposer les mesures contre d'excessives différences de ceux-ci;
-e. statuer sur les litiges liés à l'application du décret sur le secteur électrique A;
-f. donner son préavis avant toute décision du Conseil d'Etat en matière de distribution et de fourniture en
-électricité.
+<sup>1</sup> La commission est composée de 7 membres nommés par le Conseil d'Etat au début de chaque législature et pour la durée de celle-ci. Son secrétariat, son administration et son financement sont assurés par les services de l'Etat.
 
-3
+<sup>2</sup> Les membres ne peuvent appartenir à des organes de personnes morales actives dans le secteur de la production, de la distribution, du transport ou du commerce de l'électricité, ni être sous contrat de prestations avec de telles personnes morales.
 
-Les décisions de la commission peuvent faire l'objet d'un recours au Tribunal administratif.
+<sup>3</sup> Ne peuvent notamment pas siéger au sein de la commission, les employés, les mandataires et autres conseillers techniques et juridiques des personnes morales précitées. Les bénéficiaires de rentes vieillesse ou invalidité en lien avec une ancienne activité au sein de telles personnes morales peuvent être membres de la commission.
 
-Art. 4
-Fonctionnement
-1
-La commission se réunit sur convocation de son président ou à la demande de l'un de ses membres. Elle tient un
-procès-verbal de ses séances.
-2
+###### Art. 3 Compétences
 
-La commission adresse chaque année au Conseil d'Etat, avant le 1er mai, un rapport sur son activité. Elle lui présente ses
-suggestions quant aux modifications à apporter aux dispositions légales sur les matières de son ressort.
-Art. 5
-Avis extérieurs
-1
-Dans le cadre de ses activités, la commission peut notamment consulter :
-a. les EAE directement concernées par l'objet traité;
-b. les personnes morales et physiques directement concernées par l'objet traité;
-c. les personnes morales qui défendent un intérêt général en lien direct avec l'objet traité;
-d. les collectivités publiques dont le territoire est touché par l'objet traité.
-2
+<sup>1</sup> La commission a les compétences suivantes:
 
-Les autres personnes n'ont pas à être consultées, ni à intervenir dans la procédure.
+- a. rendre un préavis avant toute décision du Conseil d'Etat ou du département en charge de l'énergie (ci-après : le département)[^2] en lien avec le secteur électrique,
+- b. statuer sur les recours contre les décisions concernant l'obligation de raccordement rendues par les gestionnaires de réseau,
+- c. traiter des questions relatives aux concessions de forces hydrauliques, notamment pour la détermination de la valeur initiale du compte de construction de chaque entreprise au début de la concession hydraulique, le taux d'amortissement, le contrôle et la vérification annuels du compte, l'approbation des comptes annuels des entreprises qui versent leur part au bénéfice sous cette forme et les litiges relatifs au versement proportionnel de la part au bénéfice au sens du règlement d'application de la loi du 5 septembre 1944 sur l'utilisation des lacs et cours d'eau dépendant du domaine public[^3] et de la loi du 12 mai 1948 réglant l'occupation et l'exploitation des eaux souterraines dépendant du domaine public cantonal[^4] .
 
-3
+<sup>2</sup> Toute décision de la commission donne lieu à la perception d'un émolument d'un montant de Fr. 500.– à Fr. 2'500.–.
 
-La commission peut, avec l'assentiment du département, confier l'examen d'un problème particulier à un ou à des experts.
+###### Art. 4 Fonctionnement et organisation
 
-Art. 6
-Renseignements et secret
-1
-La commission est autorisée à recueillir les informations utiles sur la distribution et la fourniture en électricité dans le
-canton, notamment auprès des EAE.
+<sup>1</sup> La commission se réunit sur convocation de son président ou à la demande de l'un de ses membres. Elle tient un procès-verbal de ses séances.
 
-730.115.5
+<sup>2</sup> La commission adresse un rapport sur son activité au Conseil d'Etat au moins une fois par législature. Elle lui présente ses suggestions quant aux modifications à apporter aux dispositions légales sur les matières de son ressort.
 
-R. Commission surveillance secteur électrique
+###### Art. 5 Avis extérieurs
 
-2
+<sup>1</sup> Dans le cadre de ses activités, la commission peut notamment consulter :
 
-Les membres de la commission sont soumis à l'obligation de garder le secret, conformément à l'article 6, alinéa 2 du
-décret sur le secteur électrique A.
-Art. 7
-Indemnisation
-1
-Les activités de la commission sont indemnisées conformément à l'arrêté sur les commissions A.
-Art. 8
-Exécution
-1
-Le Département de la sécurité et de l'environnement est chargé de l'exécution du présent règlement qui entre en vigueur le
-1er novembre 2006.
+- a. les entreprises du secteur électrique directement concernées par l'objet traité ;
+- b. les personnes morales et physiques directement concernées par l'objet traité ;
+- c. les personnes morales qui défendent un intérêt général en lien direct avec l'objet traité ;
+- d. les collectivités publiques dont le territoire est touché par l'objet traité.
 
-730.115.5
+<sup>2</sup> Les autres personnes n'ont pas un droit à être consultées, ni à intervenir dans la procédure.
 
-Tableau des modifications ( RCSecEi )
+<sup>3</sup> La commission peut, avec l'assentiment du département, confier l'examen d'un problème particulier à un ou à des experts.
 
-en vigueur
-Etat au 01.11.2006
+###### Art. 6 Renseignements et secret
 
-Règlement sur la Commission cantonale de surveillance du secteur
-électrique (RCSecEi)
-du 04.10.2006
+<sup>1</sup> Les entreprises du secteur de l'électricité, les personnes morales et physiques et les collectivités publiques sont tenues de donner aux autorités compétentes les informations nécessaires à l'exécution de leurs tâches et de mettre à leur disposition les documents requis.
 
-(RA/FAO 27.10.2006)
+<sup>2</sup> Les membres de la commission sont soumis au secret de fonction. Ils ne doivent divulguer aucun secret de fabrication et aucun secret d'affaire.
 
-ev le 01.11.2006
+###### Art. 7 Indemnisation
 
-(RA/FAO 27.10.2006)
+<sup>1</sup> Les activités de la commission sont indemnisées conformément à l'arrêté sur les commissions.
 
-Tableau des commentaires (RCSecEi)
+###### Art. 8 Modification du droit
 
-730.115.5
-lien vers acte en vigueur
+<sup>1</sup> Le règlement du 4 octobre 2006 sur la Commission cantonale de surveillance du secteur électrique est abrogé.
 
-Règlement sur la Commission cantonale de surveillance du secteur
-électrique (RCSecEi)
-du 04.10.2006
-Préambule
-Comm. A :
+###### Art. 9 Exécution
 
-Art. 3
+<sup>1</sup> Le Département de la sécurité et de l'environnement est chargé de l'exécution du présent règlement qui entre en vigueur le 1er octobre 2009.
 
-lien vers article
-
-Comm. A :
-
-Art. 6
-
-Décret du 05.04.2005 sur le secteur électrique ( RSV 730.115)
-
-lien vers article
-
-Comm. A :
-
-Art. 7
-
-Décret du 05.04.2005 sur le secteur électrique ( RSV 730.115)
-
-Décret du 05.04.2005 sur le secteur électrique ( RSV 730.115)
-
-lien vers article
-
-Comm. A :
-
-Arrêté du 19.10.1977 sur les commissions ( RSV 172.115.5)
-
-en vigueur
+[^1]: Loi du 19.05.2009 sur le secteur électrique (BLV 730.11)
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Règlement du 17.07.1953 d'application de la loi du 05.09.1944 sur l'utilisation des lacs et cours d'eau dépendant du domaine public et de la loi du 12.05.1948 réglant l'occupation et l'exploitaion des eaux souterraines dépendant du domaine public cantonal (BLV 731.01.1)
+[^4]: Loi du 12.05.1948 réglant l’occupation et l’exploitation des eaux souterraines dépendant du domaine public cantonal (BLV 721.03)
