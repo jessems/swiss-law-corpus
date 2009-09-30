@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.111"
 title: "Besondere Studienordnung für den Bachelor of Arts in Film der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2009-02-01"
-source: "https://www.lexfind.ch/tolv/132609/de"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/132612/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23622"
 format: "pdf"
 ---
@@ -37,18 +37,20 @@ Fähigkeit zu professionellem Handeln im Bereich der Assistenz in
 einem der folgenden Kerngebiete der Filmgestaltung:
 a. Regie-Assistenz/Script,
 b. Kamera-Assistenz,
-c. Schnitt-Assistenz.
+c. Schnitt-Assistenz,
+d.5 Ton-Assistenz / Sound Design.
 
-B. Zulassung zum Studium
-§ 3. 1 Zum Studium auf Bachelorstufe wird zugelassen, wer
-Vorausa. die Zulassungsvoraussetzungen gemäss den Bestimmungen der setzungen
-Fachhochschulgesetzgebung erfüllt,
-
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 1
 
 414.263.111 Besondere Studienordnung für den Bachelor of Arts in Film
+B. Zulassung zum Studium
+Voraussetzungen
+
+§ 3. 1 Zum Studium auf Bachelorstufe wird zugelassen, wer
+a. die Zulassungsvoraussetzungen gemäss den Bestimmungen der
+Fachhochschulgesetzgebung erfüllt,
 b. einen positiven Entscheid der Eignungsabklärung vorweist,
 c. nachweist, dass sie oder er über genügend Deutsch-, Französischund Englischkenntnisse verfügt, um dem Unterricht folgen zu können,
 d. nachweist, dass sie oder er ein Praxisjahr in einem gestalterischen
@@ -75,19 +77,17 @@ c. Gruppenarbeit: Präsentation und Diskussion gestalterischer Arbeiten,
 d. Individuelles Aufnahmegespräch.
 5 Einzelheiten zu Ablauf, Themen und Dauer werden den Kandidierenden vorgängig im Einladungsschreiben mitgeteilt.
 
-Bewertung
-
-§ 5. Für die Bewertung sind insbesondere folgende Kriterien
-massgebend:
-a. Entwicklungsfähigkeit (künstlerisches Potenzial),
-b. Qualität der Arbeitsproben (Leistungen),
-c. Motivation, Interesse, Neugier (Arbeitsverhalten),
 2
 
 Besondere Studienordnung für den Bachelor of Arts in Film
 
 414.263.111
 
+§ 5. Für die Bewertung sind insbesondere folgende Kriterien Bewertung
+massgebend:
+a. Entwicklungsfähigkeit (künstlerisches Potenzial),
+b. Qualität der Arbeitsproben (Leistungen),
+c. Motivation, Interesse, Neugier (Arbeitsverhalten),
 d. Intensität (Arbeitsdisziplin),
 e. Selbsteinschätzung (Selbstkompetenz/Reflexionsfähigkeit),
 f. Team- und Kommunikationsfähigkeit (soziale Kompetenz).
@@ -105,13 +105,11 @@ D. Struktur des Studiums
 bildungskonzept.
 2 Das Modul- und Kursangebot für das aktuelle Semester wird in
 der Ausschreibung publiziert.
-§ 8. 1 Der Studiengang umfasst Studienleistungen im Umfang von Studiendauer
-180 ECTS-Punkten. Bei einem Vollzeitstudium entspricht dies einer und Studienumfang
-Regelstudienzeit von drei Jahren.
+§ 8.4 1 Der Studiengang umfasst Studienleistungen im Umfang Studiendauer
+und Studienvon 180 ECTS-Punkten.
+umfang
 2 Das Studium ist in mindestens sechs, höchstens aber in zehn
 Semestern abzuschliessen.
-3 In Ausnahmefällen kann das Studium auch als Teilzeitstudium
-absolviert werden. Ein individueller Studienplan wird von der Studiengangsleitung vorgängig zusammen mit dem oder der Teilzeitstudierenden festgelegt und kann mehr als zehn Semester betragen.
 § 9. 1 Der Studiengang ist in eine Grundstufe von zwei und in eine Semesterstrukturen
 Projektstufe von vier Semestern gegliedert.
 2 Die Semester- und die Feriendauer richten sich nach § 12 ASO2.
@@ -119,7 +117,7 @@ Ausnahmen können sich durch bestimmte Projekt- und Produktionserfordernisse erg
 § 10. Die Tages- und Wochenstrukturen richten sich nach dem TagesSemester-Studienplan und den Lehrformen. Ausnahmen können sich und Wochenstrukturen
 durch bestimmte Projekt- und Produktionserfordernisse ergeben.
 
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 3
 
@@ -149,52 +147,48 @@ c. die zu erwerbenden Kompetenzen,
 d. die Anzahl der ECTS-Punkte,
 e. Art, Form und Umfang der Leistungsnachweise.
 
+Wahl und
+Anrechnung
+der Z-ModulLehrangebote
+
+§ 12 a.3 1 Die Studierenden müssen im Verlaufe des Studiums
+9 ECTS-Punkte in den studiengangsübergreifenden Z-Modulen absolvieren. Die Z-Modul-Lehrveranstaltungen sind inter- und transdisziplinär ausgerichtete Wahlpflichtangebote und finden generell als einwöchige Lehrveranstaltung in der Zwischensemesterzeit statt.
+2 Ein Z-Modul erbringt 3 ECTS-Punkte.
+3 Die Z-Module können ab dem zweiten Semester besucht werden.
+4 Auswahl und Belegungsrhythmus der drei Z-Module werden von
+der oder dem Studierenden bestimmt, gegebenenfalls in Abstimmung
+mit der Studiengangsleitung und in Übereinstimmung mit den Vorgaben des Studiengangs.
+
 An- und
 Abmeldung
 
 § 13. 1 Für jedes Modul ist eine Anmeldung innert der Anmeldefrist erforderlich. Die Anmeldung ist verbindlich.
 2 Die Anmeldung zu einem Modul beinhaltet auch die Anmeldung
 für die Leistungsnachweise und verpflichtet dazu, diese zu erbringen.
-3 Die Studiengangsleitung entscheidet über die Zulassung zum
-Modul nach Ablauf der Anmeldefrist.
-4 Wird eine Anmeldung zurückgezogen, gilt § 23 Abs. 1 und 2 sinngemäss.
-
-E. Studienleistungen und Bewertungen
-Leistungsnachweise
-
-§ 14. 1 Leistungsnachweise werden als Einzel- oder Gruppenarbeiten erbracht.
-
 4
 
 Besondere Studienordnung für den Bachelor of Arts in Film
 
 414.263.111
 
-2
+3 Die Studiengangsleitung entscheidet über die Zulassung zum
+Modul nach Ablauf der Anmeldefrist.
+4 Wird eine Anmeldung zurückgezogen, gilt § 23 Abs. 1 und 2 sinngemäss.
 
-a.
-b.
-c.
-d.
-e.
-f.
-g.
-h.
-i.
-j.
-
-Als Leistungsnachweise gelten:
-Projektarbeiten,
-Referate,
-schriftliche, mündliche oder praktische Prüfungen,
-schriftliche Hausarbeiten,
-künstlerische Mitarbeiten,
-Praktika,
-Kolloquien,
-Grundlagenprüfungen,
-Diplomprüfungen,
-Diplomarbeit.
-
+E. Studienleistungen und Bewertungen
+§ 14. 1 Leistungsnachweise werden als Einzel- oder Gruppen- Leistungsnachweise
+arbeiten erbracht.
+2 Als Leistungsnachweise gelten:
+a. Projektarbeiten,
+b. Referate,
+c. schriftliche, mündliche oder praktische Prüfungen,
+d. schriftliche Hausarbeiten,
+e. künstlerische Mitarbeiten,
+f. Praktika,
+g. Kolloquien,
+h. Grundlagenprüfungen,
+i. Diplomprüfungen,
+j. Diplomarbeit.
 § 15. 1 Der Eintritt in die Projektstufe kann erst erfolgen, wenn Grundlagendie Grundlagenprüfungen in Theorie, Methodik und Technik und das prüfungen
 Grundlagen-Kolloquium erfolgreich absolviert wurden.
 2 Die Grundlagenprüfungen werden mit «bestanden» oder «nicht
@@ -209,6 +203,12 @@ a. Mündliche Prüfung in Filmgeschichte (ab dem 3. Semester),
 b. Schriftliche Arbeit (ab dem 3. Semester),
 c. Mündliche und praktische Prüfung im Bereich des gewählten
 Assistenzwissens (Ende 6. Semester),
+
+1. 10. 09 - 66
+
+5
+
+414.263.111 Besondere Studienordnung für den Bachelor of Arts in Film
 d. Präsentation und Diskussion einer filmgestalterischen Projektarbeit, die von der Studentin oder dem Studenten im Verlauf des
 Studiums realisiert wurde und als Diplomarbeit gewählt wird
 (Ende 6. Semester).
@@ -217,12 +217,6 @@ Buchstaben A–F bewertet.
 3 Jeder einzelne Leistungsnachweis muss mindestens mit dem
 Buchstaben E bewertet werden, damit der Bachelortitel verliehen
 werden kann.
-
-1. 4. 09 - 64
-
-5
-
-414.263.111 Besondere Studienordnung für den Bachelor of Arts in Film
 Organisation
 von Grundlagenprüfungen,
 Diplomprüfungen und
@@ -256,6 +250,13 @@ ECTS-Punkten
 § 19. 1 ECTS-Punkte werden erteilt, wenn mindestens 80% eines
 Kurses besucht und die Leistungsnachweise erfolgreich abgeschlossen
 wurden.
+
+6
+
+Besondere Studienordnung für den Bachelor of Arts in Film
+
+414.263.111
+
 2 Für die Ermittlung des Gesamtergebnisses werden überzählige
 ECTS-Punkte nicht berücksichtigt. Massgebend sind die zuerst absolvierten Kurse und Module.
 3 ECTS-Punkte zu einem Kurs oder Modul werden entweder vollständig oder gar nicht vergeben.
@@ -263,12 +264,6 @@ ECTS-Punkte nicht berücksichtigt. Massgebend sind die zuerst absolvierten Kurse
 5 Wer die Kriterien für den Leistungsnachweis eines Kurses oder
 Moduls wegen ungenügender Leistung nicht erfüllt, hat nicht bestanden. Dasselbe gilt bei Fernbleiben oder Abbruch, falls keine Gründe
 gemäss § 23 Abs. 1 und 2 nachgewiesen werden.
-
-6
-
-Besondere Studienordnung für den Bachelor of Arts in Film
-
-414.263.111
 
 20. 1 Bestandene Kurse, Module und Leistungsnachweise können Wiederholung,
 Ersatzleistunnicht wiederholt werden.
@@ -296,17 +291,20 @@ tungsnachweise
 2 Ist der Leistungsnachweis zu bewerten, wird der Buchstabe F
 erteilt. Ist der Leistungsnachweis nicht zu bewerten, wird die Wertung
 «nicht bestanden» erteilt.
-§ 23. 1 Wer einen Leistungsnachweis begründet versäumt, muss Begründet
-diesen nachholen. Als Gründe gelten insbesondere höhere Gewalt, versäumte LeisKrankheit, Militärdienst, Unfall, Todesfall oder Betreuungsnotfall in tungsnachweise
-der Familie.
-2 Der Hinderungsgrund muss der Studiengangsleitung unverzüglich gemeldet und belegt werden. Im Zweifelsfall entscheidet die
-Studiengangsleitung.
-
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 7
 
 414.263.111 Besondere Studienordnung für den Bachelor of Arts in Film
+Begründet
+versäumte Leistungsnachweise
+
+§ 23. 1 Wer einen Leistungsnachweis begründet versäumt, muss
+diesen nachholen. Als Gründe gelten insbesondere höhere Gewalt,
+Krankheit, Militärdienst, Unfall, Todesfall oder Betreuungsnotfall in
+der Familie.
+2 Der Hinderungsgrund muss der Studiengangsleitung unverzüglich gemeldet und belegt werden. Im Zweifelsfall entscheidet die
+Studiengangsleitung.
 3 Wer einen Leistungsnachweis erbracht hat, kann sich nicht nachträglich auf bekannte oder erkennbare Probleme berufen, welche die
 Leistung beeinträchtigten.
 4 Wird ein Leistungsnachweis abgebrochen, gelten § 22 und § 23
@@ -333,17 +331,19 @@ b. Lebenslauf,
 c. Motivationsschreiben für den Studienwechsel,
 d. Bisherige Studienleistungen in ECTS-Punkten,
 e. Qualitative Bescheinigung der erworbenen theoretischen, methodischen, technischen Qualifikationen (Hausarbeiten, Fachprüfungen) und der filmgestalterischen Arbeiten.
+
+8
+
+Besondere Studienordnung für den Bachelor of Arts in Film
+
+414.263.111
+
 3 Die positive Beurteilung dieser Unterlagen ist Voraussetzung für
 die Einladung zum zweiten Teil der Eignungsabklärung, die Prüfungsaufgaben gemäss § 4 Abs. 4 vorsieht.
 4 Ein Wechsel erfolgt auf Semesterbeginn. Die Studiengangsleitung bestimmt den Termin zur Eignungsabklärung. In der Regel
 wird dieser auf das Ende des vorangehenden Semesters angesetzt.
 5 Über die Zulassung, die Anrechnung der ECTS-Punkte und weiterer quantitativer und qualitativer Studienleistungen entscheidet die
 Studiengangsleitung auf Antrag der Prüfungskommission.
-8
-
-Besondere Studienordnung für den Bachelor of Arts in Film
-
-414.263.111
 
 § 26. Das Mitwirkungsrecht der Studierenden kann in den beste- Mitwirkungsrechte
 henden Gremien beansprucht und wahrgenommen werden.
@@ -367,16 +367,17 @@ Maschinen, Apparate, Computer einschliesslich Programme, Netzwerkintegration und
 sind in den Räumen der Fachrichtung Film auszuführen. Ausnahmen
 bedürfen einer Bewilligung durch die Studiengangsleitung.
 
-G. Diplom
-§ 31. Das Bachelordiplom wird verliehen, wenn 180 ECTS- Diplom
-Punkte nachgewiesen werden können und die Diplomprüfungen und
-die Diplomarbeit mindestens mit dem Buchstaben E bewertet wurden.
-
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 9
 
 414.263.111 Besondere Studienordnung für den Bachelor of Arts in Film
+G. Diplom
+Diplom
+
+§ 31. Das Bachelordiplom wird verliehen, wenn 180 ECTSPunkte nachgewiesen werden können und die Diplomprüfungen und
+die Diplomarbeit mindestens mit dem Buchstaben E bewertet wurden.
+
 H. Produktion
 Rechte
 
@@ -394,9 +395,15 @@ Inkrafttreten
 § 33. Diese BSO tritt nach der Genehmigung durch den Fachhochschulrat am 1. Februar 2009 in Kraft.
 
 1
-2
-
-10
 
 OS 64, 34. Vom Fachhochschulrat genehmigt am 16. Dezember 2008.
 LS 414.262.
+3 Eingefügt durch B vom 1. April 2009 (OS 64, 548). In Kraft seit 1. Oktober
+2009.
+4 Fassung gemäss B vom 1. April 2009 (OS 64, 548). In Kraft seit 1. Oktober
+2009.
+5 Eingefügt durch B vom 10. Juni 2009 (OS 64, 550). In Kraft seit 1. Oktober
+2009.
+2
+
+10
