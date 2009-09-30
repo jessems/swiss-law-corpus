@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.413"
 title: "Reglement über die Abschlussprüfungen an den Fachmittelschulen"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/85171/de"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/85173/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17276"
 format: "pdf"
 ---
@@ -16,10 +16,9 @@ Reglement über die Abschlussprüfungen an den Fachmittelschulen
 
 (Vom 11. September 2008)
 
-Der Erziehungsrat des Kantons Schwyz,
-gestützt auf § 29 der Verordnung über die Mittelschulen vom 9. Mai 19732 und
-in Ausführung des Reglements der Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung der Abschlüsse von Fachmittelschulen vom
-12. Juni 2003,
+Der Erziehungsrat des Kantons Schwyz,2
+gestützt auf §§ 7 und 13 der Verordnung über die Mittelschulen vom 20. Mai
+20093 und in Ausführung des Reglements der Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003,
 
 beschliesst:
 
@@ -56,7 +55,7 @@ Dauer
 Die Ausbildung schliesst an die obligatorische Schulzeit an und dauert bis zum
 Erwerb des Fachmittelschulausweises drei Jahre.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 1
 
@@ -192,7 +191,7 @@ Die Dauer der mündlichen Prüfung im berufsfeldbezogenen Fach ‚Bildnerisches 
 1
 2
 
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 3
 
@@ -304,7 +303,7 @@ h) das Thema und die Beurteilung der Fach- bzw. Berufsmaturitätsarbeit;
 i)
 die Unterschrift der Schulleitung und der zuständigen kantonalen Behörde
 sowie der Ort und das Datum.
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 5
 
@@ -422,7 +421,7 @@ der Maturitätskommission beigezogen.
 Für die mündlichen Abschlussprüfungen werden Dozierende von Pädagogischen Hochschulen beigezogen.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 7
 
@@ -444,31 +443,34 @@ Für die Fachmaturität Pädagogik gelten ergänzend die Richtlinien für die Um
 Rechtsmittel
 
 Streitigkeiten, die sich aus der Anwendung dieses Reglements ergeben, werden
-vom Regierungsrat nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege3 beurteilt.
+vom Regierungsrat nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege4 beurteilt.
 § 29
 
 Inkrafttreten
 
-Das Reglement tritt auf den 1. Oktober 20084 in Kraft und findet erstmals
+Das Reglement tritt auf den 1. Oktober 20085 in Kraft und findet erstmals
 Anwendung auf die Abschlussprüfungen für die Fachmaturität im Januar 2009.
 2
 Mit dem Inkrafttreten wird das Reglement über die Abschlussprüfungen an den
-Fachmittelschulen vom 16. September 20045 aufgehoben.
+Fachmittelschulen vom 16. September 20046 aufgehoben.
 3
 Das Reglement wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 1
 
 1
-
-GS 22-32.
-SRSZ 623.110.
-3
-SRSZ 234.110.
-4
-Abl 2008 2140.
-5
-GS 20-586.
+GS 22-32 mit Änderung vom 11. September 2009 (Änderung erziehungsrätliche Weisungen,
+GS 22-75e).
 2
+Ingress in der Fassung vom 11. September 2009.
+3
+SRSZ 623.110.
+4
+SRSZ 234.110.
+5
+Abl 2008 2140. Inkrafttreten der Änderung vom 11. September 2009 am 1. Oktober 2009
+(Abl 2009 2200).
+6
+GS 20-586.
 
 8
