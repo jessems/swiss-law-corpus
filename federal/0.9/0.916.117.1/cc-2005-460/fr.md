@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/460"
 title: "Accord international de 2001 sur le café du 28 septembre 2000 (avec annexe)"
 lang: "fr"
-version: "2008-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20081023/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20081023-fr-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20091001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20091001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,15 +19,13 @@ Approuvé par l’Assemblée fédérale le 14 mars 20021
 Instrument de ratification déposé par la Suisse le 30 avril 2002
 Entré en vigueur pour la Suisse le 17 mai 20052
 
-(Etat le 23 octobre 2008)
+(Etat le 1er octobre 2009)
 
 Les Gouvernements Parties au présent Accord,
 reconnaissant que le café revêt une importance exceptionnelle pour l’économie de
 nombreux pays qui dépendent dans une large mesure de ce produit pour leurs recettes d’exportation et, par conséquent, pour continuer leurs programmes de développement social et économique;
 reconnaissant l’importance du secteur du café qui est la seule source de revenus pour
-des millions de personnes, surtout dans les pays en voie de développement, et
-compte tenu du fait que, dans nombre de ces pays, la production relève de petites
-exploitations familiales;
+des millions de personnes, surtout dans les pays en voie de développement, et compte tenu du fait que, dans nombre de ces pays, la production relève de petites exploitations familiales;
 reconnaissant qu’il est nécessaire d’encourager la mise en valeur des ressources
 productives, d’élever et de maintenir l’emploi et le revenu dans l’industrie caféière
 des pays Membres et d’y obtenir ainsi des salaires équitables, un plus haut niveau de
@@ -340,10 +338,8 @@ b)
 
 Art. 51.
 
-(4) Les Parties Contractantes et les territoires désignés qui entrent en tant que
-groupe indiquent le gouvernement ou l’organisation qui les représentera au Conseil
-pour les questions dont traite le présent Accord, à l’exception de celles qui sont
-énumérées au par. 3) du présent article.
+(4) Les Parties Contractantes et les territoires désignés qui entrent en tant que groupe indiquent le gouvernement ou l’organisation qui les représentera au Conseil pour
+les questions dont traite le présent Accord, à l’exception de celles qui sont énumérées au par. 3) du présent article.
 (5) Le droit de vote du groupe s’exerce de la façon suivante:
 a)
 
@@ -1225,7 +1221,8 @@ et l’autre a de l’autorité et de l’expérience en matière juridique;
 ii) Deux personnes désignées par les Membres importateurs selon les
 mêmes critères; et
 iii) Un président choisi à l’unanimité par les quatre personnes nommées en
-vertu des al. i) et ii) ou, en cas de désaccord, par le Président du Conseil.
+vertu des al. i) et ii) ou, en cas de désaccord, par le Président du
+Conseil.
 b)
 
 Les ressortissants des pays qui sont Parties Contractantes au présent Accord
@@ -1434,7 +1431,8 @@ une telle prorogation du présent Accord en informe par écrit le Conseil et le 
 prorogation et cesse d’être Partie à l’Accord dès le début de la période de prorogation.
 (3) Le Conseil peut, à tout moment, par décision prise à la majorité des Membres
 détenant au moins une majorité répartie des deux tiers du total des voix, décider de
-résilier le présent Accord. La résiliation prend effet à dater du moment que le Conseil décide.
+résilier le présent Accord. La résiliation prend effet à dater du moment que le
+Conseil décide.
 (4) Nonobstant la résiliation de l’Accord, le Conseil continue à exister aussi longtemps qu’il le faut pour prendre toute mesure qui s’impose pendant la période de
 temps requise pour liquider l’Organisation, apurer ses comptes et disposer de ses
 avoirs.
@@ -1451,7 +1449,8 @@ amendement prend effet 100 jours après que des Parties Contractantes qui repré
 des Membres exportateurs, et des Parties Contractantes qui représentent au moins
 70 % des Membres importateurs détenant au minimum 75 % des voix des Membres
 importateurs, ont notifié leur acceptation au Secrétaire général de l’Organisation des
-Nations Unies. Le Conseil fixe un délai avant l’expiration duquel les Parties Contractantes notifient au Secrétaire général de l’Organisation des Nations Unies
+Nations Unies. Le Conseil fixe un délai avant l’expiration duquel les Parties
+Contractantes notifient au Secrétaire général de l’Organisation des Nations Unies
 qu’elles acceptent l’amendement. Si, à l’expiration de ce délai, les conditions relatives au pourcentage exigé pour l’entrée en vigueur de l’amendement ne sont pas
 remplies, il est considéré comme retiré.
 (2) Si une Partie Contractante, ou un territoire qui est Membre ou fait partie d’un
@@ -1460,7 +1459,7 @@ dans le délai imparti par le Conseil à cet effet, cette Partie Contractante ou
 l’amendement entre en vigueur.
 8
 
-Cet accord a été prorogé pour la dernière fois jusqu'au 30 sept. 2009 (RO 2009 215).
+Cet accord a été prorogé pour la dernière fois jusqu’au 30 sept. 2010 (RO 2009 7127).
 
 27
 
@@ -1560,7 +1559,7 @@ Communauté européenne
 
 Accord international de 2001 sur le café
 
-Champ d’application le 23 octobre 20089
+Champ d’application le 13 octobre 20099
 Etats parties
 
 Ratification
@@ -1602,10 +1601,10 @@ Indonésie
 Irlande
 Italie
 Jamaïque
-Japon
 Kenya
 Lettonie
 Madagascar
+Malawi
 
 20 décembre
 2 janvier
@@ -1679,10 +1678,10 @@ Madagascar
 11 juin
 17 mai
 1er novembre
-11 juillet
 1er novembre
 4 janvier
 24 septembre
+12 février
 
 2001
 2001
@@ -1708,12 +1707,11 @@ Madagascar
 2002
 2005
 2001
-2001
 2001 A
 2006 A
 2001
+2003 A
 
-17 mai
 17 mai
 17 mai
 17 mai
@@ -1741,8 +1739,8 @@ Madagascar
 17 mai
 4 janvier
 17 mai
+17 mai
 
-2005
 2005
 2005
 2005
@@ -1770,6 +1768,7 @@ Madagascar
 2005
 2006
 2005
+2005
 
 9
 
@@ -1789,7 +1788,6 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Malawi
 Mexique
 Nicaragua
 Nigéria
@@ -1820,7 +1818,6 @@ Vietnam
 Zambie
 Zimbabwe
 
-12 février
 9 juillet
 12 décembre
 26 février
@@ -1859,8 +1856,6 @@ Pour le Royaume en Europe.
 
 Entrée en vigueur
 
-2003 A
-17 mai
 2002
 17 mai
 2002 A
@@ -1919,7 +1914,6 @@ Entrée en vigueur
 2004 A
 17 mai
 
-2005
 2005
 2005
 2005

@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/460"
 title: "Internationales Kaffee-Übereinkommen von 2001 vom 28. September 2000 (mit Anhang)"
 lang: "de"
-version: "2008-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20081023/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20081023-de-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20091001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20091001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 14. März 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 30. April 2002
 In Kraft getreten für die Schweiz am 17. Mai 20053
 
-(Stand am 23. Oktober 2008)
+(Stand am 1. Oktober 2009)
 
 Die Vertragsregierungen dieses Übereinkommens,
 in Anerkennung der aussergewöhnlichen Bedeutung des Kaffees für die Wirtschaft
@@ -1376,7 +1376,7 @@ ist, scheidet mit dem Zeitpunkt des Inkrafttretens dieser Änderung von der Teil
 
 28
 
-Zuletzt verlängert bis 30. Sept. 2009 (AS 2009 215).
+Zuletzt verlängert bis 30. Sept. 2010 (AS 2009 7127).
 
 Internationales Kaffee-Übereinkommen von 2001
 
@@ -1472,7 +1472,7 @@ Europäische Gemeinschaft
 
 Landwirtschaft
 
-Geltungsbereich am 23. Oktober 200810
+Geltungsbereich am 13. Oktober 200910
 Vertragsstaaten
 
 Ratifikation
@@ -1508,7 +1508,6 @@ Indonesien
 Irland
 Italien
 Jamaika
-Japan
 Kamerun
 Kenia
 Kolumbien
@@ -1596,8 +1595,6 @@ Nicaragua
 17. Mai
 2005
 1. November 2001
-11. Juli
-2001
 28. Mai
 2002 B
 1. November 2001 B
@@ -1635,14 +1632,12 @@ Nicaragua
 17. Mai
 17. Mai
 17. Mai
-17. Mai
 4. Januar
 17. Mai
 17. Mai
 17. Mai
 17. Mai
 
-2005
 2005
 2005
 2005
