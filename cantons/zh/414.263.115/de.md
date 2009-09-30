@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.115"
 title: "Besondere Studienordnung für den Master of Arts in Film der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2009-02-01"
-source: "https://zh.odat.ch/cc/414.263.115-064.html"
+version: "2009-10-01"
+source: "https://zh.odat.ch/cc/414.263.115-066.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23620"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -101,15 +101,13 @@ Für die Bewertung sind insbesondere folgende Kriterien massgebend:
 
 <sup>2</sup> Das Modul- und Kursangebot für das aktuelle Semester wird in der Ausschreibung publiziert.
 
-###### § 8 Studiendauer und Studienumfang
+###### § 8[^3] Studiendauer und Studienumfang
 
-<sup>1</sup> Der Studiengang umfasst Studienleistungen im Umfang von 120 ECTS-Punkten. Bei einem Vollzeitstudium entspricht dies einer Regelstudienzeit von zwei Jahren.
+<sup>1</sup> Der Studiengang umfasst Studienleistungen im Umfang von 120 ECTS-Punkten.
 
 <sup>2</sup> Von den 120 ECTS-Punkten werden 30 ECTS-Punkte an den Partnerhochschulen von «Netzwerk Cinema CH» und insgesamt 10 ECTS-Punkte in einer anderen Sprachregion erworben.
 
 <sup>3</sup> Das Studium ist in mindestens vier, höchstens aber in sechs Semestern abzuschliessen.
-
-<sup>4</sup> In Ausnahmefällen kann das Studium auch als Teilzeitstudium absolviert werden. Ein individueller Studienplan wird von der Studiengangsleitung vorgängig zusammen mit dem oder der Teilzeitstudierenden festgelegt.
 
 ###### § 9 Semesterstrukturen
 
@@ -380,3 +378,4 @@ Diese BSO tritt nach der Genehmigung durch den Fachhochschulrat am 1. Februar 20
 
 [^1]: OS 64, 44. Vom Fachhochschulrat genehmigt am 16. Dezember 2008.
 [^2]: LS 414.262.
+[^3]: Fassung gemäss B vom 1. April 2009 (OS 64, 549). In Kraft seit 1. Oktober 2009.
