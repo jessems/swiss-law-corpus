@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/460"
 title: "Accordo internazionale del 2001 sul caffè del 28 settembre 2000 (con all.)"
 lang: "it"
-version: "2008-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20081023/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20081023-it-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/460/20091001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-460-20091001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvato dall’Assemblea federale il 14 marzo 20022
 Ratificato con strumenti depositati dalla Svizzera il 30 aprile 2002
 Entrato in vigore per la Svizzera il 17 maggio 20053
 
-(Stato 23 ottobre 2008)
+(Stato 1° ottobre 2009)
 
 I Governi Parte al presente Accordo,
 riconoscendo l’eccezionale importanza del caffè per le economie di molti Paesi che
@@ -1424,7 +1424,7 @@ entra in vigore.
 Unite ogni emendamento divulgato alle Parti Contraenti in forza del presente articolo.
 9
 
-Prorogato l'ultima volta fino al 30 sett. 2009 (RU 2009 215).
+Prorogato l'ultima volta fino al 30 set. 2010 (RU 2009 7127).
 
 27
 
@@ -1520,7 +1520,7 @@ Spagna
 
 Agricoltura
 
-Campo d'applicazione il 23 ottobre 200810
+Campo d'applicazione il 13 ottobre 200910
 Stati partecipanti
 
 Ratifica
@@ -1532,7 +1532,7 @@ Angola
 Austria
 Benin
 Bolivia
-Brasilea
+Brasile
 Bulgaria
 Burundi
 Camerun
@@ -1554,7 +1554,6 @@ Francia
 Gabon
 Germania
 Giamaica
-Giappone
 Grecia
 Guatemala
 Guinea
@@ -1568,6 +1567,7 @@ Kenya
 Lettonia
 Madagascar
 Malawi
+Messico
 
 2 gennaio
 2002 A
@@ -1611,8 +1611,6 @@ Malawi
 25 settembre 2001
 20 dicembre 2002
 1° novembre 2001
-11 luglio
-2001
 4 marzo
 2004 A
 5 febbraio
@@ -1634,6 +1632,8 @@ Malawi
 24 settembre 2001
 12 febbraio
 2003 A
+9 luglio
+2002
 
 17 maggio
 17 maggio
@@ -1671,8 +1671,8 @@ Malawi
 17 maggio
 17 maggio
 17 maggio
-17 maggio
 4 gennaio
+17 maggio
 17 maggio
 17 maggio
 
@@ -1719,8 +1719,8 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2005
 2005
 2005
-2005
 2006
+2005
 2005
 2005
 
@@ -1733,7 +1733,6 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Messico
 Nicaragua
 Nigeria
 Norvegia
@@ -1763,7 +1762,6 @@ Vietnam
 Zambia
 Zimbabwe
 
-9 luglio
 12 dicembre
 26 febbraio
 21 maggio
@@ -1797,7 +1795,6 @@ a
 
 Entrata in vigore
 
-2002
 2002 A
 2002 A
 2002 A
@@ -1830,7 +1827,6 @@ Entrata in vigore
 17 maggio
 17 maggio
 17 maggio
-17 maggio
 25 maggio
 26 luglio
 17 maggio
@@ -1857,7 +1853,6 @@ Entrata in vigore
 17 maggio
 17 maggio
 
-2005
 2005
 2005
 2005
