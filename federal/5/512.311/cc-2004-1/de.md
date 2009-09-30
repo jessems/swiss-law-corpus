@@ -4,8 +4,8 @@ sr: "512.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/1"
 title: "Verordnung des VBS vom 11. Dezember 2003 über das Schiesswesen ausser Dienst (Schiessverordnung des VBS)"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/1/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-1-20080101-de-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/1/20091001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-1-20091001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,10 @@ Verordnung des VBS
 512.311
 
 (Schiessverordnung–VBS)
-vom 11. Dezember 2003 (Stand am 1. Januar 2008)
+vom 11. Dezember 2003 (Stand am 1. Oktober 2009)
 
-Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
+Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
+(VBS),
 im Einvernehmen mit dem Eidgenössischen Finanzdepartement,
 gestützt auf die Artikel 3 Absatz 3, 26 Absätze 1 und 2, 40 Absatz 1 Buchstabe a
 und 55 der Schiessverordnung vom 5. Dezember 20031 (Schiessverordnung),
@@ -102,9 +103,9 @@ Art. 4
 
 Schiessen ausserhalb der anerkannten Schiessvereine
 
-1 Schiessen mit Ordonnanzwaffen und Ordonnanzmunition ausserhalb der anerkann-
+1 Schiessen
 
-ten Schiessvereine können auf Gesuch hin durchgeführt werden, wenn:
+mit Ordonnanzwaffen und Ordonnanzmunition ausserhalb der anerkannten Schiessvereine können auf Gesuch hin durchgeführt werden, wenn:
 a.
 
 sie unter der Leitung von Schützenmeisterinnen oder Schützenmeister beziehungsweise von Trainerinnen oder Trainer des SSV stehen;
@@ -144,16 +145,18 @@ Schiessverordnung – VBS
 
 512.311
 
+abis.3 Schiesspflichtige, die im betreffenden Jahr mindestens 45 Tage Ausbildung
+oder Einsatz für die Friedensförderung, die Stärkung der Menschenrechte
+oder die humanitäre Hilfe leisten;
 b.
 
-Schiesspflichtige, die vor dem 1. August einen Auslandurlaub erhalten haben, sowie Militärdienstpflichtige, die aus dem Auslandurlaub zurückkehren
-und erst nach dem 31. Juli wieder mit der persönlichen Waffe ausgerüstet
-werden;
+Schiesspflichtige, die vor dem 1. August einen Auslandurlaub erhalten
+haben, sowie Militärdienstpflichtige, die aus dem Auslandurlaub zurückkehren und erst nach dem 31. Juli wieder mit der persönlichen Waffe ausgerüstet werden;
 
 c.
 
 Schiesspflichtige, deren persönliche Waffe nach Artikel 7 der Verordnung
-vom 5. Dezember 20033 über die persönliche Ausrüstung der Armeeangehörigen vorsorglich abgenommen wurde und die diese erst nach dem 31. Juli
+vom 5. Dezember 20034 über die persönliche Ausrüstung der Armeeangehörigen vorsorglich abgenommen wurde und die diese erst nach dem 31. Juli
 zurück erhalten;
 
 d.
@@ -192,6 +195,21 @@ haben, bis über das Gesuch rechtskräftig entschieden ist.
 Art. 7
 Als einziger Landesschützenverband wird der SSV anerkannt.
 
+3
+
+4
+
+Eingefügt durch Art.12 der V des VBS vom 25. Aug. 2009 über das Personal für die
+Friedens-förderung, die Stärkung der Menschenrechte und die humanitäre Hilfe, in Kraft
+seit 1. Okt. 2009 (SR 172.220.111.91).
+SR 514.10
+
+3
+
+512.311
+
+Ausbildung
+
 2. Abschnitt: Schiessvereine
 Art. 8
 
@@ -205,17 +223,6 @@ hat.
 
 2 Als Schützenmeisterin oder Schützenmeister 25/50 m anerkannt ist, wer einen
 Schützenmeisterkurs 25/50 m erfolgreich absolviert hat.
-
-3
-
-SR 514.10
-
-3
-
-512.311
-
-Ausbildung
-
 3 Die Schützenmeisterinnen und Schützenmeister leiten die Bundesübungen sowie
 den restlichen Schiessbetrieb der anerkannten Schiessvereine und sind insbesondere
 für die Betreuung der schwachen und unerfahrenen Schiesspflichtigen verantwortlich.
@@ -273,6 +280,11 @@ Art. 12
 Schiessvereine unter besonderer Aufsicht
 
 Schiessvereine unter besonderer Aufsicht dürfen Bundesübungen nur in Anwesenheit eines Mitgliedes der kantonalen Schiesskommission durchführen.
+4
+
+Schiessverordnung – VBS
+
+512.311
 
 5. Kapitel: Schiessbetrieb
 Art. 13
@@ -282,14 +294,7 @@ Sicherheitsvorschriften
 1 Für das Schiesswesen ausser Dienst gelten die Waffenreglemente der Armee sowie
 
 die Weisungen der Gruppe Verteidigung für Schiessanlagen.
-
-4
-
-Schiessverordnung – VBS
-
-512.311
-
-2 …4
+2 …5
 
 Art. 14
 
@@ -334,24 +339,23 @@ Schiesskommission zu melden.
 3 Vor dem Instruktionsrapport dürfen die Schiessvereine Bundesübungen nur mit
 
 Einwilligung der Präsidentin oder des Präsidenten der zuständigen Schiesskommission durchführen.
-Art. 17
 
-Teilnahmeberechtigung
-
-1 Wer im betreffenden Jahr das 20. Altersjahr vollendet oder die Rekrutenschule
-
-bestanden hat, ist berechtigt, die Bundesübungen mit der Hand- und der Faustfeuerwaffe pro Jahr und Waffenart je einmal in einem Schiessverein zu schiessen.
-
-4
+5
 
 Aufgehoben durch Ziff. I der V des VBS vom 4. Dez. 2007 (AS 2007 6797).
 
 5
 
 512.311
+Art. 17
 
 Ausbildung
 
+Teilnahmeberechtigung
+
+1 Wer im betreffenden Jahr das 20. Altersjahr vollendet oder die Rekrutenschule
+
+bestanden hat, ist berechtigt, die Bundesübungen mit der Hand- und der Faustfeuerwaffe pro Jahr und Waffenart je einmal in einem Schiessverein zu schiessen.
 2 Die
 
 Bundesübungen der gleichen Waffenart sind im selben Jahr im gleichen
@@ -365,7 +369,7 @@ je einmal geschossen werden. Die Wahl der Distanzen ist freigestellt.
 4 Die Einzelheiten über die Bundesübungen sind in Anhang 1 geregelt.
 5 Zu den Bundesübungen darf nur zugelassen werden, wer Gewähr für eine sichere
 Handhabung der Waffe bietet. Die Vereinsvorstände sind verantwortlich für die
-Zulassung.5
+Zulassung.6
 
 Art. 18
 
@@ -404,13 +408,7 @@ obligatorische Programm 300 m mit ihrer persönlichen Waffe. Die Übungen dürfe
 nur aus zwingenden Gründen mit der Waffe einer anderen Schützin oder eines
 anderen Schützen geschossen werden.
 
-2 Schiesspflichtige Subalternoffiziere schiessen das obligatorische Programm 300 m
-
-mit ihrer persönlichen Leihwaffe. Haben sie keine persönliche Leihwaffe, können
-sie die Waffe einer anderen Schützin oder eines anderen Schützen oder diejenige
-eines Schiessvereins benutzen.
-
-5
+6
 
 6
 
@@ -420,6 +418,11 @@ Schiessverordnung – VBS
 
 512.311
 
+2 Schiesspflichtige Subalternoffiziere schiessen das obligatorische Programm 300 m
+
+mit ihrer persönlichen Leihwaffe. Haben sie keine persönliche Leihwaffe, können
+sie die Waffe einer anderen Schützin oder eines anderen Schützen oder diejenige
+eines Schiessvereins benutzen.
 3 Schiesspflichtige Subalternoffiziere schiessen das obligatorische Programm 25 m
 
 mit ihrer persönlichen Waffe.
@@ -432,11 +435,12 @@ gen mit ihrer Dienstwaffe schiessen.
 6 Die übrigen Schützinnen und Schützen schiessen die Bundesübungen mit Ordon-
 
 nanzwaffen oder den folgenden zugelassenen Waffen; diese müssen den Stempel der
-eidgenössischen Beschussprobe, den Beschussstempel der autorisierten Beschussstellen SAN Swiss Arms oder RUAG Landsystems oder den Stempel eines Beschussamtes des Herkunftslandes tragen:
+eidgenössischen Beschussprobe, den Beschussstempel der autorisierten Beschussstellen SAN Swiss Arms oder RUAG Landsystems oder den Stempel eines
+Beschussamtes des Herkunftslandes tragen:
 Stgw 57 PE und Stgw 90 PE, SG 550-1 CH, den privaten Pistolen SIG
 P 210-1/2/4/6, 6S, SIG P 220, SIG P 225, SIG P 226, SIG P 228, SIG P 229, SIG
 P 239, SIG Pro SPC 2009, SIG Pro SP 2009, SIG Sauer SP 2022, SIG Sauer
-SPC 2022, Sphinx AT 2000, Sphinx 3000, Glock 17, Glock 19, Glock 26.6
+SPC 2022, Sphinx AT 2000, Sphinx 3000, Glock 17, Glock 19, Glock 26.7
 Art. 21
 
 Standblattformulare
@@ -466,6 +470,16 @@ Zeiger
 Als Zeigerinnen und Zeiger dürfen nur Personen eingesetzt werden, die mindestens
 15 Jahre alt sind.
 
+7
+
+Fassung gemäss Ziff. I der V des VBS vom 4. Dez. 2007 (AS 2007 6797).
+
+7
+
+512.311
+
+Ausbildung
+
 2. Abschnitt: Obligatorisches Programm
 Art. 24
 
@@ -479,16 +493,7 @@ geschossen werden.
 2 Der zuständige eidgenössische Schiessoffizier kann auf Gesuch hin Ausnahmen
 
 bewilligen.
-6
-
-Fassung gemäss Ziff. I der V des VBS vom 4. Dez. 2007 (AS 2007 6797).
-
-7
-
-512.311
 Art. 25
-
-Ausbildung
 
 Kontrolle
 
@@ -544,6 +549,13 @@ holung 1 oder 2» zu verwenden.
 
 Programme einzutragen. Wiederholungen sind mit dem entsprechenden Vermerk
 «Wiederholung 1 oder 2» zu bezeichnen.
+
+8
+
+Schiessverordnung – VBS
+
+512.311
+
 4 Die Schiesspflichtigen, welche die Schiesspflicht auf 300 m nach zwei Wiederho-
 
 lungen nicht bestanden haben, gelten als verblieben.
@@ -551,12 +563,6 @@ lungen nicht bestanden haben, gelten als verblieben.
 
 holungen nicht bestanden haben, müssen das obligatorische Programm 300 m
 schiessen (Art. 10 Abs. 2 Schiessverordnung).
-
-8
-
-Schiessverordnung – VBS
-
-512.311
 
 3. Abschnitt: Feldschiessen
 Art. 29
@@ -591,9 +597,15 @@ Bescheinigung
 
 Die geschossenen Resultate des Feldschiessens sind vom durchführenden Schiessverein mit dem Stempel auf dem Standblatt zu bescheinigen.
 
+9
+
+512.311
+
+Ausbildung
+
 7. Kapitel: Waffen
 1. Abschnitt: Allgemeine Bestimmungen
-Art. 327
+Art. 328
 Art. 33
 
 Zulassung von Hilfsmitteln
@@ -605,17 +617,7 @@ Ordonnanzwaffen.
 2 Die Gruppe Verteidigung erstellt ein Verzeichnis der bewilligten Hilfsmittel für
 
 Ordonnanzwaffen.
-
-7
-
-Aufgehoben durch Ziff. I der V des VBS vom 4. Dez. 2007 (AS 2007 6797).
-
-9
-
-512.311
 Art. 34
-
-Ausbildung
 
 Waffenmängel
 
@@ -641,8 +643,20 @@ Aufbewahrung
 1 Waffen dürfen nur in Schützenhäusern aufbewahrt werden, sofern die entspre-
 
 chenden Räumlichkeiten oder Behältnisse den Sicherheitsanforderungen für die
-Munitionseinlagerung genügen.8
+Munitionseinlagerung genügen.9
 2 Waffen und Munition sind getrennt voneinander zu lagern.
+
+8
+9
+
+10
+
+Aufgehoben durch Ziff. I der V des VBS vom 4. Dez. 2007 (AS 2007 6797).
+Fassung gemäss Ziff. I der V des VBS vom 4. Dez. 2007 (AS 2007 6797).
+
+Schiessverordnung – VBS
+
+512.311
 
 2. Abschnitt: Persönliche Leihwaffen
 Art. 37
@@ -671,27 +685,17 @@ Waffe ausgebildet worden sind.
 
 a.
 
-8
-
-10
-
 mit dem Stgw 57, dem Stgw 90 bzw. der Pistole 75 ausgerüstet wenigstens
 45 Tage in einer Rekrutenschule oder 35 Tage in einem Grundausbildungsdienst der Kaderanwärter und Kader geleistet hat;
 
-Fassung gemäss Ziff. I der V des VBS vom 4. Dez. 2007 (AS 2007 6797).
-
-Schiessverordnung – VBS
-
-512.311
-
 b.
 
-einen Ausbildungsdienst geleistet hat, in dessen Verlauf die betreffende
-Formation auf das Stgw 90 bzw. die Pistole 75 umgerüstet worden ist;
+einen Ausbildungsdienst geleistet hat, in dessen Verlauf die betreffende Formation auf das Stgw 90 bzw. die Pistole 75 umgerüstet worden ist;
 
 c.
 
-später mit der Waffe ausgerüstet wurde und einen Wiederholungskurs geleistet hat;
+später mit der Waffe ausgerüstet wurde und einen Wiederholungskurs
+geleistet hat;
 
 d.
 
@@ -709,22 +713,36 @@ Bezugseinschränkungen
 
 1 Leihwaffen dürfen nicht abgegeben werden an Schützinnen und Schützen, die:
 
+10
+11
+12
+
 a.
 
 nach den Ziffern NM IV (R) oder NM 2460–2550, 2580–2621, 2691, 2700–
 2733, 2750, 2770, 2800–2902, 2940–2970, 3060–3074, 3910, 3920 und
 3930 beziehungsweise NM 240–247, 250, 251, 253, 259–262, 270–275,
-280–290, 306, 307, 392 und 393 der Codes der Nosologia Militaris9 dienstuntauglich erklärt worden sind;
+280–290, 306, 307, 392 und 393 der Codes der Nosologia Militaris10 dienstuntauglich erklärt worden sind;
 
 b.
 
-nach Militärgesetz vom 3. Februar 199510 und Militärstrafgesetz vom
-13. Juni 192711 von der persönlichen Dienstleistung oder aus der Armee ausgeschlossen sind;
+nach Militärgesetz vom 3. Februar 199511 und Militärstrafgesetz vom
+13. Juni 192712 von der persönlichen Dienstleistung oder aus der Armee
+ausgeschlossen sind;
 
 c.
 
 zur Annahme Anlass geben, dass sie sich selbst oder Dritte mit der Waffe
 gefährden;
+Regl 59.10; in der AS nicht veröffentlicht.
+SR 510.10
+SR 321.0
+
+11
+
+512.311
+
+Ausbildung
 
 d.
 
@@ -757,22 +775,7 @@ Ausleihe von persönlichen Leihwaffen
 
 Persönliche Leihwaffen dürfen an Dritte zur Teilnahme an ausserdienstlichen
 Schiessübungen und militärischen Wettkämpfen im Sinne von Artikel 41 Absatz 3
-
-9
-10
-11
-
-Regl 59.10; in der AS nicht veröffentlicht.
-SR 510.10
-SR 321.0
-
-11
-
-512.311
-
-Ausbildung
-
-der Verordnung des VBS vom 9. Dezember 200312 über die persönliche Ausrüstung
+der Verordnung des VBS vom 9. Dezember 200313 über die persönliche Ausrüstung
 der Armeeangehörigen ausgeliehen werden, sofern die Benützerin oder der Benützer
 Gewähr für eine den Vorschriften entsprechende Handhabung, Wartung und Aufbewahrung der Waffe bietet.
 Art. 42
@@ -781,6 +784,11 @@ Leihsturmgewehr 90
 
 Folgende am Stgw 90 ausgebildete Personen erhalten, sofern sie nicht mit einem
 persönlichen Stgw ausgerüstet sind, das Stgw 90 als Leihwaffe:
+
+13
+
+12
+
 a.
 
 schiesspflichtige Subalternoffiziere: für die Dauer der Erfüllung der obligatorischen Schiesspflicht;
@@ -813,7 +821,13 @@ g.
 leitende Verbandsfunktionärinnen und Verbandsfunktionäre des SSV auf
 Entscheid der Gruppe Verteidigung: für die Dauer ihres Amtes.
 
+SR 514.101
+
+Schiessverordnung – VBS
+
 Art. 43
+
+512.311
 
 Leihsturmgewehr 57
 
@@ -832,11 +846,6 @@ Leihpistole 75
 
 Folgende an der Pistole 75 ausgebildete Personen erhalten für die Dauer ihrer
 regelmässigen Teilnahme an den Bundesübungen die Pistole 75 als Leihwaffe:
-
-12
-
-12
-
 a.
 
 Schützenmeisterinnen und Schützenmeister 25/50 m: für die Dauer ihres
@@ -846,13 +855,7 @@ b.
 
 ehemalige Angehörige der Armee, die mit einer persönlichen Pistole ausgerüstet waren.
 
-SR 514.101
-
-Schiessverordnung – VBS
-
 Art. 45
-
-512.311
 
 Voraussetzung für den Bezug von persönlichen Leihwaffen
 
@@ -888,6 +891,13 @@ zerinnen und Besitzer einer persönlichen Leihwaffe haben diese mit Dienstbüchl
 Leistungsausweis oder Schiessbüchlein mindestens alle drei Jahre unaufgefordert im
 nächstgelegenen Zeughaus zur Kontrolle vorzuweisen. Gleichzeitig haben sie die
 Berechtigung zur Belassung der Leihwaffe nachzuweisen.
+
+13
+
+512.311
+
+Ausbildung
+
 2 Die Bedingungen zur Belassung der Leihwaffe sind erfüllt, wenn:
 
 a.
@@ -916,13 +926,6 @@ dass sie ihr Amt bzw. ihre Funktion noch innehaben.
 3 Die Besitzerinnen und Besitzer einer Leihwaffe tragen die Reise- und Transport-
 
 kosten.
-
-13
-
-512.311
-
-Ausbildung
-
 4 Das zuständige Zeughaus zieht die Leihwaffe ohne Verzug ein, wenn:
 
 a.
@@ -964,6 +967,13 @@ Gruppe Verteidigung erlassen.
 2 Die Leihwaffen sind drei Wochen vor Kursbeginn beim zuständigen Zeughaus zu
 
 bestellen. Der Bestellung ist die Teilnehmerliste der eingeschriebenen Jungschützinnen und Jungschützen beizulegen.
+
+14
+
+Schiessverordnung – VBS
+
+512.311
+
 3 Die zustehenden Leihsturmgewehre werden den Schiessvereinen ab dem 15. Feb-
 
 ruar des jeweiligen Kursjahres ausgeliefert. Bei Abholung der Leihwaffen im Zeughaus erfolgt die Abgabe nur an Jungschützenleiterinnen oder Jungschützenleiter, die
@@ -977,22 +987,17 @@ Vor der Rückgabe muss ein Parkdienst durchgeführt werden.
 
 Schiessvereins.
 Art. 49
-1 An
 
 Leihwaffen zur Ausbildung von Juniorinnen und Junioren
 im Pistolenschiessen
 
+1 An
+
 der Schweizerischen Pistolenschiessschule ausgebildete Trainerinnen und
 Trainer des SSV sind berechtigt, für die Juniorinnen und Junioren (Art. 18 Abs. 2),
-
-14
-
-Schiessverordnung – VBS
-
-512.311
-
 die an den Bundesübungen und freien Pistolenschiessen teilnehmen, Leihpistolen 75
 zu beziehen.
+
 2 Abgabegesuche sind mit Angabe der Personalien der betreffenden Juniorinnen und
 
 Junioren an die Gruppe Verteidigung zu stellen.
@@ -1025,6 +1030,13 @@ Verantwortung
 
 bildung von Jungschützinnen und Jungschützen, Juniorinnen und Junioren im Pistolenschiessen sowie für Ausländerinnen und Ausländer abgegeben worden sind,
 ordnungsgemäss gewartet, aufbewahrt und verwendet werden.
+
+15
+
+512.311
+
+Ausbildung
+
 2 Die Leihwaffen dürfen nicht zur Aufbewahrung überlassen werden an:
 
 a.
@@ -1049,12 +1061,6 @@ Bundes.
 2 Reparatur- und Reinigungskosten als Folge mangelhafter Wartung oder Vernach-
 
 lässigung der Waffe gehen zu Lasten der Schiessvereine.
-
-15
-
-512.311
-
-Ausbildung
 
 8. Kapitel: Munition
 Art. 53
@@ -1095,14 +1101,21 @@ Bezugsberechtigung für Ordonnanzmunition beschränkt sich für Gewehrschiessver
 
 jährlich im Rahmen der bewilligten Kredite Gratis- und Kaufmunition zur Deckung
 ihres Jahresbedarfs anzufordern.
+
+16
+
+Schiessverordnung – VBS
+
 Art. 57
+
+512.311
 
 Verwendung
 
 1 Für das Schiesswesen ausser Dienst bezogene Munition darf nur auf den bewillig-
 
 ten Schiessanlagen oder Schiessgeländen verwendet werden.
-2 und 3 …13
+2 und 3 …14
 
 Art. 58
 
@@ -1113,10 +1126,6 @@ Weitergabe an Dritte
 und an militärische Einheiten ist verboten.
 2 Ausgenommen hiervon sind:
 
-13
-
-16
-
 a.
 
 Munitionsabgaben für Schiesskurse gegen Gutschein;
@@ -1125,13 +1134,7 @@ b.
 
 Munitionsabgaben für kleinere Schiessanlässe nach Anhang 4 Ziffer 3;
 
-Aufgehoben durch Ziff. I der V des VBS vom 4. Dez. 2007 (AS 2007 6797).
-
-Schiessverordnung – VBS
-
 c.
-
-512.311
 
 Munitionsaustausch unter anerkannten Schiessvereinen bis höchstens
 5000 Schuss.
@@ -1149,6 +1152,9 @@ Munitionsstörungen
 1 Bei Munitionsstörungen sind der Munitionsabgabestelle ohne Verzug zu über-
 
 mitteln:
+
+14
+
 a.
 
 die Patrone oder Hülse, bei der die Störung auftrat;
@@ -1162,12 +1168,22 @@ Packzettel;
 c.
 
 eine Meldung mit:
-1. kurzer Beschreibung der Störung (Versager, Formfehler der Hülse, ungewöhnliche Erscheinung beim Schiessen),
+1. kurzer Beschreibung der Störung (Versager, Formfehler der Hülse,
+ungewöhnliche Erscheinung beim Schiessen),
 2. Waffenbezeichnung und Nummer der Waffe,
 3. Beschreibung des Zustands der Waffe (wenn möglich mit Beilage einer
 Foto),
 4. Beschreibung des Lagerraums der Munition,
-5. Personalien der Schützin oder des Schützen, der Schützenmeisterin oder des Schützenmeisters und der Vereinspräsidentin oder des Vereinspräsidenten.
+5. Personalien der Schützin oder des Schützen, der Schützenmeisterin
+oder des Schützenmeisters und der Vereinspräsidentin oder des Vereinspräsidenten.
+
+Aufgehoben durch Ziff. I der V des VBS vom 4. Dez. 2007 (AS 2007 6797).
+
+17
+
+512.311
+
+Ausbildung
 
 2 Ist mit der Munitionsstörung gleichzeitig ein Waffendefekt eingetreten, so ist die
 
@@ -1190,14 +1206,9 @@ sicher aufbewahrt wird. Die technischen Anforderungen für die Munitionseinlager
 
 mit Lager- und Feuchtigkeitsschäden ist sofort an die Abgabestelle
 zurückzuschieben. Der Bericht über die Schadensursache ist von der zuständigen
-17
-
-512.311
-
-Ausbildung
-
 Schiesskommission zu visieren und der Gruppe Verteidigung zuzustellen. Diese
 entscheidet, ob die Munition ersetzt wird.
+
 3 Beschädigte Patronen sind an die Abgabestelle zurückzusenden. Solche Patronen
 
 werden nicht ersetzt, jedoch dem Schiessverein in der Jahresabrechnung gutgeschrieben.
@@ -1230,6 +1241,13 @@ Leistungen an die Vereine
 1 Die Bundesleistungen an die Vereine werden gemäss Anhang 6 ausgerichtet, wenn
 
 die Standblätter und die Schiessberichte vorschriftsgemäss ausgefüllt und termingerecht eingereicht worden sind.
+
+18
+
+Schiessverordnung – VBS
+
+512.311
+
 2 Die Bundesleistungen werden jährlich einmal pro Bundesübung und nur für die
 
 vorschriftsgemäss geschossenen und beendeten Übungen ausgerichtet, sofern bei
@@ -1250,12 +1268,6 @@ Leistungen an den Versicherungsschutz
 Leihwaffen und Korpsmaterial, die bei anerkannten Schiessvereinen und in deren
 Auftrag bei Dritten lagern.
 2 Sämtliche Schadenfälle sind der Gruppe Verteidigung zu melden.
-
-18
-
-Schiessverordnung – VBS
-
-512.311
 
 10. Kapitel: Verwaltungsbetrieb
 1. Abschnitt: Termine
@@ -1288,6 +1300,12 @@ b.
 
 Waffenart und Waffentyp;
 
+19
+
+512.311
+
+Ausbildung
+
 c.
 
 Bezeichnung der Bundesübung;
@@ -1316,12 +1334,6 @@ Meldung über die erfüllte Schiesspflicht
 
 Die Schiessvereine übermitteln nach jedem Schiesstag die Meldung über die erfüllte
 Schiesspflicht an die kantonale Militärbehörde.
-
-19
-
-512.311
-
-Ausbildung
 
 3. Abschnitt: Verbliebenenverzeichnis
 Art. 71
@@ -1358,7 +1370,14 @@ Aufbewahrung der Standblätter und der Schiessberichte
 
 Der Schiessverein hat die Standblätter und die Schiessberichte nach der Rückgabe
 durch das Mitglied der Schiesskommission während fünf Jahren aufzubewahren.
+
+20
+
+Schiessverordnung – VBS
+
 Art. 74
+
+512.311
 
 Nachkontrolle des Berichtmaterials
 
@@ -1376,14 +1395,7 @@ Art. 76
 Information und Formularwesen
 
 Die Information der Betroffenen und das Formularwesen sind in Anhang 5 geregelt.
-
-20
-
-Schiessverordnung – VBS
-
 Art. 77
-
-512.311
 
 Jahresabrechnung
 
@@ -1414,23 +1426,27 @@ Art. 79
 
 Aufhebung bisherigen Rechts
 
-Die Schiessordnung-VBS vom 29. Februar 199614 wird aufgehoben.
-Art. 80
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2004 in Kraft.
-
-14
+Die Schiessordnung-VBS vom 29. Februar 199615 wird aufgehoben.
+15
 
 [AS 1996 1351, 1999 1378, 2003 362]
 
 21
 
 512.311
+Art. 80
 
 Ausbildung
 
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2004 in Kraft.
+
+22
+
+Schiessverordnung – VBS
+
+512.311
 Anhang 1
 (Art. 17 Abs. 4)
 
@@ -1483,11 +1499,11 @@ zweihändigen Schiessen), dürfen von unten höchstens 45° von der Senkrechten
 abweichen und müssen in dieser Stellung gehalten werden. Wenn die Ladebank dies
 verhindert, müssen die Arme mindestens bis auf diese gesenkt werden.
 
-22
-
-Schiessverordnung – VBS
+23
 
 512.311
+
+Ausbildung
 
 8 In der «Bereitstellung» wartet der Schütze mit abwärts gehaltener Waffe bis auf
 
@@ -1535,11 +1551,11 @@ die Zeiten der Feuer beginnen mit dem Kdo «Feuer» und enden mit dem Kdo
 «Halt»;
 die Zeitangaben erfolgen alle 10 Sekunden und die letzten 5 Sekunden werden ausgezählt.
 
-23
+24
+
+Schiessverordnung – VBS
 
 512.311
-
-Ausbildung
 
 50 m Scheibenanlagen
 «Sind Sie bereit?»;
@@ -1561,10 +1577,12 @@ Führung der Standblätter
 
 Hinweise mit einem «x» als zutreffend zu bezeichnen. Bei den Schiesspflichtigen
 sind alle Angaben dem Dienstbüchlein zu entnehmen.
-2 Der Standblattführerin oder der Standblattführer überträgt die geschossenen Resul-
+2 Der
 
-tate mit Kugelschreiber oder Gummistempel deutlich lesbar auf das Standblatt,
+Standblattführerin oder der Standblattführer überträgt die geschossenen
+Resultate mit Kugelschreiber oder Gummistempel deutlich lesbar auf das Standblatt,
 soweit das nicht durch einen elektronischen Drucker erfolgt.
+
 3 Nur die Schützenmeisterin und der Schützenmeister (Schützenmeister) und die
 
 Schiessleiterin und der Schiessleiter (Schiessleiter) dürfen Standblatteintragungen
@@ -1581,13 +1599,13 @@ nehmen.
 
 drucker bzw. Schusskontrollstreifen erfolgt gemäss Pflichtenheft.
 
-24
+25
 
 512.311
 
-Schiessverordnung – VBS
-
 2
+
+Ausbildung
 
 Obligatorisches Programm 300 m
 
@@ -1689,13 +1707,13 @@ Schusszahl
 tion wiederholt werden.
 3 Die Schützenlinie hat geschlossen und auf Kdo zu schiessen (Ziff. 13 Abs. 5).
 
-25
+26
 
 512.311
 
-4
+Schiessverordnung – VBS
 
-Ausbildung
+4
 
 Obligatorisches Programm 50 m
 
@@ -1804,13 +1822,13 @@ letzten 5 Sekunden werden ausgezählt. Die Zeit des Schnellfeuer beginnt mit dem
 Kdo «Feuer». Die Zeitangabe erfolgt alle 10 Sekunden. Die letzten 5 Sekunden
 werden ausgezählt.
 
-26
+27
 
 512.311
 
-Schiessverordnung – VBS
-
 6
+
+Ausbildung
 
 Pistolenfeldschiessen 25 m
 
@@ -1894,20 +1912,18 @@ B 5er
 6
 
 Total
+2 Die
 
 18
-
-2 Die
 
 Schützenlinie hat geschlossen und auf Kommando zu schiessen (Ziff. 13
 Abs. 5).
 
-27
+28
+
+Schiessverordnung – VBS
 
 512.311
-
-Ausbildung
-
 Anhang 2
 (Art. 22 Abs. 2)
 
@@ -1923,13 +1939,13 @@ eingeteilt.
 
 Kombinierte Scheibe A
 
-28
+29
 
-Schiessverordnung – VBS
+512.311
 
 2
 
-512.311
+Ausbildung
 
 Kombinierte Feldscheibe B
 
@@ -1940,13 +1956,13 @@ ist. Das Trefferfeld von 100 cm Durchmesser ist in vier Felder bzw. zehn gleichm
 
 Kombinierte Feldscheibe B
 
-29
+30
 
-512.311
+Schiessverordnung – VBS
 
 3
 
-Ausbildung
+512.311
 
 Kombinationsscheibe P
 
@@ -1956,13 +1972,13 @@ als Zentrum einen schwarzen Kreis von 20 cm Durchmesser. Das Trefferfeld von
 
 Kombinationsscheibe P
 
-30
+31
 
-Schiessverordnung – VBS
+512.311
 
 4
 
-512.311
+Ausbildung
 
 Kombinierte Pistolenscheibe B
 
@@ -1972,13 +1988,13 @@ Das Trefferfeld von 100 cm Durchmesser ist in fünf Felder bzw. zehn Kreise eing
 
 Kombinierte Pistolenscheibe B
 
-31
+32
 
-512.311
+Schiessverordnung – VBS
 
 5
 
-Ausbildung
+512.311
 
 25 m Ordonnanz-Schnellfeuer-Pistolenscheibe
 
@@ -1996,11 +2012,11 @@ schwarzen Teil der Scheibe ausserhalb des Ringes sechs sind als Nuller zu werten
 
 25 m Ordonnanz-Schnellfeuer-Pistolenscheibe
 
-32
+33
 
 512.311
 
-Schiessverordnung – VBS
+Ausbildung
 
 Anhang 3
 (Art. 22 Abs. 2)
@@ -2058,13 +2074,13 @@ Beim Schiessen der Bundesübungen muss der Scheibentreffer so gezeigt werden,
 dass die Zeigerkelle vom Scheibenrand her so weit zum Zentrum der Scheibe geführt wird, bis der innere Rand der Kelle eine Handbreite vom Schussloch entfernt
 ist.
 
-33
+34
 
-512.311
+Schiessverordnung – VBS
 
 5
 
-Ausbildung
+512.311
 
 Angeschossene Wertungslinie
 
@@ -2090,9 +2106,6 @@ verkleben und zerschossene Scheibenbilder zu ersetzen.
 Trefferbewertung
 
 Die Trefferwerte sind mit folgenden Zeigerkellen anzuzeigen:
-
-34
-
 a.
 
 Scheiben mit 4er-Wertung:
@@ -2119,11 +2132,13 @@ Scheiben mit 10er-Wertung:
 schwarze Kelle zeigt nachher Trefferwert am Scheibenrand
 stehend gemäss folgendem Schema:
 
+35
+
 512.311
 
-Schiessverordnung – VBS
-
 9
+
+Ausbildung
 
 6
 
@@ -2159,13 +2174,15 @@ zugeschaltet werden.
 4 Grundsätzlich gilt jede Trefferanzeige, ausgenommen bei falscher Programmwahl
 
 der Warnerin oder des Warners (Warner) oder bei erwiesener Fremdauslösung der
-Anzeige (Blitz, Schlag auf Schussabnehmer usw.). Ist der Schütze für die Fehlanzeige nicht selbst verantwortlich, so hat er die Wahl, den oder die angezeigten Treffer
-anzuerkennen oder die falsch gezeigten Schüsse zu wiederholen. Sind anlässlich von
-Bundesübungen Einzelschüsse oder ganze Übungen zu wiederholen, gehen die
+Anzeige (Blitz, Schlag auf Schussabnehmer usw.). Ist der Schütze für die Fehlanzeige nicht selbst verantwortlich, so hat er die Wahl, den oder die angezeigten Treffer anzuerkennen oder die falsch gezeigten Schüsse zu wiederholen. Sind anlässlich
+von Bundesübungen Einzelschüsse oder ganze Übungen zu wiederholen, gehen die
 Munitionskosten zu Lasten des Bundes. Die Wiederholungen sind auf dem Schiessbericht zu begründen.
 5 Wird festgestellt, dass die Trefferanzeige aufgrund technischer Mängel oder War-
 
 tungsfehler falsch ist, haben die verantwortlichen Schützenmeister:
+
+36
+
 a.
 
 den Schiessbetrieb auf diesen Scheiben einzustellen;
@@ -2182,13 +2199,11 @@ d.
 
 die betroffenen Schützen zu veranlassen, die annullierten Übungen zu wiederholen.
 
-35
-
-512.311
+Schiessverordnung – VBS
 
 10
 
-Ausbildung
+512.311
 
 Gültige Treffer
 
@@ -2234,13 +2249,13 @@ Drehscheibenanlagen werden als gültige Treffer nur runde Schusslöcher
 gewertet. Angerissene Schusslöcher von mehr als 11 mm Länge, die von zu spät
 abgegebenen Schüssen herrühren, zählen als Null.
 
-36
+37
 
 512.311
 
-Schiessverordnung – VBS
+Ausbildung
 
-Anhang 415
+Anhang 416
 (Art. 54, 56 Abs. 2, 58 Abs. 2)
 
 Bestellung und Rückschub der Munition
@@ -2290,18 +2305,16 @@ Kleinere Schiessanlässe
 1 Munition für kleinere Schiessanlässe kann auf Gesuch hin, bis zu 5000 Schuss pro
 
 Munitionssorte, bei einem Schiessverein bezogen werden.
+2 Das Verfahren richtet sich nach Ziffer 3.
+16
 
-15
+38
 
 Bereinigt durch Ziff. I der V des VBS vom 4. Dez. 2007 (AS 2007 6797).
 
-37
-
 512.311
 
-Ausbildung
-
-2 Das Verfahren richtet sich nach Ziffer 3.
+Schiessverordnung – VBS
 
 2
 Organisation
@@ -2341,9 +2354,9 @@ Rückschub
 
 Rechnung
 
-Rückschubvom LTHU/
-liste/TransAS ZL Uttigen
-portpapier an direkt an
+vom LTHU/
+RückschubAS ZL Uttigen
+liste/Transportpapier an direkt an
 LTHU/AS ZL Besteller (exkl.
 Uttigen. Die Gruppe A)
 Restmunition
@@ -2378,6 +2391,8 @@ Vorjahres
 
 KSV-SSV
 
+Lieferung
+
 Rückschub
 
 Lieferschein
@@ -2388,8 +2403,6 @@ Uttigen
 
 Weisungen
 des SSV
-
-Rechnung
 
 Abrechnung via
 Jahresrechnung
@@ -2414,9 +2427,7 @@ Anlass
 ausserhalb
 der Schiessvereine
 
-38
-
-Lieferung
+Rechnung
 
 Abrechnung via
 Jahresrechnung
@@ -2433,12 +2444,14 @@ direkt an
 Besteller (exkl.
 Gruppe A)
 
-512.311
+39
 
-Schiessverordnung – VBS
+512.311
 
 3
 Organisation
+
+Ausbildung
 
 Munitionsbezug bei einem anerkannten Schiessverein
 (bis zu 5000 Schuss pro Munitionssorte)
@@ -2509,13 +2522,13 @@ Organisationen
 Die nicht verschossene Munition und das Packmaterial sind innert zehn Tagen nach
 Abschluss des Anlasses an die Abgabestelle zurückzusenden.
 
-39
+40
 
-512.311
+Schiessverordnung – VBS
 
 44
 
-Ausbildung
+512.311
 
 Transportkosten
 
@@ -2544,11 +2557,12 @@ vermerken.
 
 zufüllen und der Abgabestelle bis zum 20. September des laufenden Jahres zuzustellen ist.
 
-40
-
-Schiessverordnung – VBS
+41
 
 512.311
+
+Ausbildung
+
 Anhang 5
 (Art. 76)
 
@@ -2619,11 +2633,11 @@ die notwendigen Formulare erhalten, im laufenden Jahr jedoch keinen Jungschütze
 haben die erhaltenen Kursformulare der Nachbarsektion zur Durchführung des
 Kurses weiterzugeben.
 
-41
+42
+
+Schiessverordnung – VBS
 
 512.311
-
-Ausbildung
 
 5 Neu gegründete Schiessvereine oder die Leiter der erstmals zur Durchführung
 
@@ -2635,11 +2649,11 @@ Militärbehörde der Kantone, dem SSV und den Kantonalschützenverbänden bzw.
 Unterverbänden werden von den jeweils gültigen Formularen Muster abgegeben.
 7 Veraltete Formulare dürfen nicht mehr verwendet werden und sind zu vernichten.
 
-42
+43
 
 512.311
 
-Schiessverordnung – VBS
+Ausbildung
 
 Anhang 6
 (Art. 64 und 65 Abs. 1)
@@ -2684,6 +2698,8 @@ Anerkannte Schiessvereine
 die Kosten des Verwaltungs- und Schiessbetriebes sowie des Versicherungsschutzes.
 2 Die Entschädigungen für das OP betragen:
 
+44
+
 a.
 
 160 Franken als Grundbeitrag pro Jahr;
@@ -2703,11 +2719,9 @@ c.
 
 6 Franken pro durch Schiesspflichtige wiederholtes OP.
 
-43
+Schiessverordnung – VBS
 
 512.311
-
-Ausbildung
 
 3 Die Entschädigungen für das Feldschiessen betragen acht Franken pro Feldschies-
 
@@ -2726,8 +2740,6 @@ b.
 
 5 Die Entschädigungen für die Nachschiesskurse betragen:
 
-44
-
 a.
 
 250 Franken als Grundbeitrag pro Kurs;
@@ -2739,3 +2751,11 @@ b.
 c.
 
 6 Franken pro im Kurs wiederholtes OP.
+
+45
+
+512.311
+
+46
+
+Ausbildung

@@ -4,8 +4,8 @@ sr: "512.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/1"
 title: "Ordinanza del DDPS dell' 11 dicembre 2003 sul tiro fuori del servizio (Ordinanza del DDPS sul tiro)"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/1/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-1-20080101-it-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/1/20091001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-1-20091001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ sul tiro fuori del servizio
 512.311
 
 (Ordinanza del DDPS sul tiro)
-dell’11 dicembre 2003 (Stato 1° gennaio 2008)
+dell’11 dicembre 2003 (Stato 1° ottobre 2009)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e dello
-sport,
+sport (DDPS),
 d’intesa con il Dipartimento federale delle finanze,
 visti gli articoli 3 capoverso 3, 26 capoversi 1 e 2, 40 capoverso 1 lettera a e 55
 dell’ordinanza sul tiro del 5 dicembre 20031,
@@ -49,9 +49,10 @@ Art. 2
 
 Consegna di munizione per manifestazioni di tiro
 
-1 La Confederazione consegna munizione gratuita per le manifestazioni di tiro se-
+1 La
 
-guenti:
+Confederazione consegna munizione gratuita per le manifestazioni di tiro
+seguenti:
 a.
 
 esercizi federali;
@@ -94,11 +95,12 @@ segg.
 
 I partecipanti devono essere istruiti al maneggio dell’arma e assistiti da monitori di
 tiro o da allenatori della Federazione sportiva svizzera di tiro (FST).
-3 Le domande devono essere presentate all’Aggruppamento Difesa, allegando i do-
+3 Le
 
-cumenti comprovanti l’esistenza di una copertura assicurativa ai sensi dell’articolo
-5, al più tardi tre mesi prima della manifestazione. L’Aggruppamento Difesa decide
-in merito alla consegna di munizione a pagamento e al prestito di fucili d’assalto 90.
+domande devono essere presentate all’Aggruppamento Difesa, allegando i
+documenti comprovanti l’esistenza di una copertura assicurativa ai sensi dell’articolo 5, al più tardi tre mesi prima della manifestazione. L’Aggruppamento Difesa
+decide in merito alla consegna di munizione a pagamento e al prestito di fucili
+d’assalto 90.
 Art. 4
 
 Tiri al di fuori delle società di tiro riconosciute
@@ -132,34 +134,32 @@ materia di responsabilità civile.
 Capitolo 3: Dispense2
 Art. 6
 Sono dispensati dal tiro obbligatorio segnatamente:
-
-2
-
-2
-
 a.
+
+2
+
+2
 
 gli obbligati al tiro che durante l’anno in questione prestano almeno 45 giorni di servizio militare con soldo;
 
-b.
+Nuovo testo giusta il n. I dell’O del DDPS del 4 dic. 2007 (RU 2007 6797).
 
-gli obbligati al tiro che hanno ottenuto un congedo per l’estero prima del
-1° agosto, nonché le persone soggette all’obbligo di prestare servizio mili-
-
-Nuovo testo giusta il n. I dell'O del DDPS del 4 dic. 2007 (RU 2007 6797).
-
-Tiro fuori del servizio - O del DDPS
+Tiro fuori del servizio. O del DDPS
 
 512.311
 
-tare che rientrano da un congedo all’estero e sono riequipaggiati con l’arma
+abis.3 gli obbligati al tiro che durante l’anno in questione prestano almeno 45 giorni di istruzione o impiego nell’ambito della promozione della pace, del rafforzamento dei diritti dell’uomo e dell’aiuto umanitario;
+b.
+
+gli obbligati al tiro che hanno ottenuto un congedo per l’estero prima del
+1° agosto, nonché le persone soggette all’obbligo di prestare servizio militare che rientrano da un congedo all’estero e sono riequipaggiati con l’arma
 personale soltanto dopo il 31 luglio;
+
 c.
 
 gli obbligati al tiro ai quali l’arma personale è stata ritirata in via cautelare
-conformemente all’articolo 7 dell’ordinanza del 5 dicembre 20033
-sull’equipaggiamento personale dei militari ed è stata riconsegnata soltanto
-dopo il 31 luglio;
+conformemente all’articolo 7 dell’ordinanza del 5 dicembre 20034 sull’equipaggiamento personale dei militari ed è stata riconsegnata soltanto dopo il
+31 luglio;
 
 d.
 
@@ -198,6 +198,21 @@ Sezione 1: Federazione sportiva svizzera di tiro
 Art. 7
 La FST è l’unica associazione nazionale di tiratori riconosciuta.
 
+3
+
+4
+
+Introdotta dall’art. 12 dell’O del DDPS del 25 ago. 2009 sul personale impiegato per la
+promozione della pace, il rafforzamento dei diritti dell’uomo e l’aiuto umanitario, in
+vigore dal 1° ott. 2009 (RS 172.220.111.91).
+RS 514.10
+
+3
+
+512.311
+
+Istruzione
+
 Sezione 2: Società di tiro
 Art. 8
 
@@ -209,17 +224,6 @@ per monitori di tiro a 300 m o un corso per monitori dei giovani tiratori.
 2 È riconosciuto come monitore di tiro a 25/50 m chi ha assolto con successo un
 
 corso per monitori di tiro a 25/50 m.
-
-3
-
-RS 514.10
-
-3
-
-512.311
-
-Istruzione
-
 3 I monitori di tiro dirigono gli esercizi federali nonché l’organizzazione dei rima-
 
 nenti tiri delle società di tiro riconosciute e sono responsabili segnatamente
@@ -275,7 +279,14 @@ Art. 12
 
 Società di tiro sotto sorveglianza speciale
 
-Le società di tiro poste sotto sorveglianza speciale possono organizzare esercizi federali soltanto in presenza di un membro della commissione cantonale di tiro.
+Le società di tiro poste sotto sorveglianza speciale possono organizzare esercizi
+federali soltanto in presenza di un membro della commissione cantonale di tiro.
+
+4
+
+Tiro fuori del servizio. O del DDPS
+
+512.311
 
 Capitolo 5: Organizzazione dei tiri
 Art. 13
@@ -286,18 +297,9 @@ Prescrizioni di sicurezza
 
 dall’esercito e le istruzioni dell’Aggruppamento Difesa concernenti gli impianti di
 tiro.
-2 ...4
-4
-
-4
-
-Abrogato dal n. I dell'O del DDPS del 4 dic. 2007 (RU 2007 6797).
-
-Tiro fuori del servizio - O del DDPS
+2 …5
 
 Art. 14
-
-512.311
 
 Sorveglianza da parte dei monitori di tiro
 
@@ -332,13 +334,25 @@ Avviso concernente gli esercizi federali
 
 meno 14 giorni prima del primo esercizio federale, ma al più tardi entro il 10 aprile,
 la data, l’ora e il luogo di tutti gli esercizi federali previsti fino al 31 agosto.
-2 Le modificazioni sopravvenute dopo l’avviso concernente gli esercizi federali de-
+2 Le
 
-vono essere comunicate immediatamente al membro della commissione di tiro.
+modificazioni sopravvenute dopo l’avviso concernente gli esercizi federali
+devono essere comunicate immediatamente al membro della commissione di tiro.
+
 3 Prima del rapporto d’istruzione, le società possono effettuare esercizi federali sol-
 
 tanto con il consenso del presidente della commissione di tiro competente.
+
+5
+
+Abrogato dal n. I dell’O del DDPS del 4 dic. 2007 (RU 2007 6797).
+
+5
+
+512.311
 Art. 17
+
+Istruzione
 
 Diritto di partecipazione
 
@@ -348,23 +362,17 @@ Diritto di partecipazione
 gli esercizi federali con l’arma corta da fuoco e l’arma da fuoco portatile.
 2 Gli esercizi federali dello stesso genere d’arma devono essere effettuati nel mede-
 
-simo anno e nella medesima società di tiro. Se gli esercizi sono effettuati presso diverse società, ha diritto alle prestazioni della Confederazione soltanto la società di
+simo anno e nella medesima società di tiro. Se gli esercizi sono effettuati presso
+diverse società, ha diritto alle prestazioni della Confederazione soltanto la società di
 tiro presso la quale ha avuto luogo il primo esercizio federale.
 3 Il programma obbligatorio con la pistola e il tiro in campagna con la pistola pos-
 
 sono essere effettuati ognuno soltanto una volta. La scelta delle distanze è libera.
 4 I dettagli concernenti gli esercizi federali sono disciplinati nell’allegato 1.
-
-5
-
-512.311
-
-Istruzione
-
 5 Agli esercizi federali può essere ammesso unicamente chi offre la garanzia di
 
 maneggiare con sicurezza l’arma. I comitati delle società di tiro sono responsabili
-per l’ammissione.5
+per l’ammissione.6
 Art. 18
 
 Diritto di partecipazione per giovani tiratori e per giovani tiratori con
@@ -398,6 +406,17 @@ Armi ammesse
 
 gatorio a 300 m con la loro arma personale. Gli esercizi possono essere eseguiti con
 l’arma di un altro tiratore soltanto per motivi di forza maggiore.
+
+6
+
+6
+
+Nuovo testo giusta il n. I dell’O del DDPS del 4 dic. 2007 (RU 2007 6797).
+
+Tiro fuori del servizio. O del DDPS
+
+512.311
+
 2 Gli
 
 ufficiali subalterni obbligati al tiro eseguono il programma obbligatorio a
@@ -415,21 +434,10 @@ gli esercizi federali con la propria arma di servizio.
 
 ammesse elencate qui di seguito; esse devono portare la punzonatura del collaudo di
 tiro federale, dei banchi di prova autorizzati SAN Swiss Arms o RUAG Landsystems oppure di un banco di prova del Paese di origine:
-
-5
-
-6
-
-Nuovo testo giusta il n. I dell'O del DDPS del 4 dic. 2007 (RU 2007 6797).
-
-Tiro fuori del servizio - O del DDPS
-
-512.311
-
 Fucile d’assalto 57 PE e fucile d’assalto 90 PE, SG 550-1 CH, le pistole private SIG
 P 210-1/2/4/6, 6S, SIG P 220, SIG P 225, SIG P 226, SIG P 228, SIG P 229, SIG
 P 239, SIG Pro SPC 2009, SIG Pro SP 2009, SIG Sauer SP 2022, SIG Sauer SPC
-2022, Sphinx AT 2000, Sphinx 3000, Glock 17, Glock 19, Glock 26.6
+2022, Sphinx AT 2000, Sphinx 3000, Glock 17, Glock 19, Glock 26.7
 Art. 21
 
 Fogli di stand
@@ -457,7 +465,8 @@ Art. 23
 
 Marcatori
 
-Come marcatori possono essere impiegati soltanto persone che hanno compiuto almeno 15 anni.
+Come marcatori possono essere impiegati soltanto persone che hanno compiuto
+almeno 15 anni.
 
 Sezione 2:
 
@@ -470,6 +479,16 @@ Organizzazione
 1 Il programma obbligatorio può essere eseguito unicamente nei giorni di tiro annun-
 
 ciati a tal fine.
+7
+
+Nuovo testo giusta il n. I dell’O del DDPS del 4 dic. 2007 (RU 2007 6797).
+
+7
+
+512.311
+
+Istruzione
+
 2 Su richiesta, l’ufficiale federale di tiro competente può autorizzare eccezioni.
 
 Art. 25
@@ -483,17 +502,7 @@ libretto di tiro.
 2 La società di tiro verifica l’identità degli obbligati al tiro e accerta se non hanno già
 
 eseguito il programma obbligatorio in un’altra società di tiro.
-
-6
-
-Nuovo testo giusta il n. I dell'O del DDPS del 4 dic. 2007 (RU 2007 6797).
-
-7
-
-512.311
 Art. 26
-
-Istruzione
 
 Colpi di prova
 
@@ -540,6 +549,12 @@ a 300 m sono considerati «rimasti».
 a 25 m, devono eseguire il programma obbligatorio a 300 m (art. 10 cpv. 2
 dell’ordinanza sul tiro).
 
+8
+
+Tiro fuori del servizio. O del DDPS
+
+512.311
+
 Sezione 3: Tiro in campagna
 Art. 29
 
@@ -549,17 +564,12 @@ Organizzazione
 2 La FST emana il regolamento concernente il tiro in campagna; tale regolamento
 
 sottostà all’approvazione dell’Aggruppamento Difesa.
-3 Coloro che, trovandosi in servizio militare il giorno del tiro in campagna, non ot-
+3 Coloro che, trovandosi in servizio militare il giorno del tiro in campagna, non
 
-tengono un congedo, sono autorizzati a eseguire detto tiro in servizio militare, sempre che le condizioni del servizio militare lo consentano. A tale scopo, gli interessati
-devono chiedere alla loro società di tiro il foglio di stand ufficiale. La munizione
-necessaria è prelevata dalla dotazione della truppa. Il foglio di stand compilato e vi8
-
-Tiro fuori del servizio - O del DDPS
-
-512.311
-
-stato deve essere inviato dal comandante di truppa, tre giorni prima del tiro in campagna ufficiale, all’organizzazione della piazza di tiro competente.
+ottengono un congedo, sono autorizzati a eseguire detto tiro in servizio militare,
+sempre che le condizioni del servizio militare lo consentano. A tale scopo, gli interessati devono chiedere alla loro società di tiro il foglio di stand ufficiale. La munizione necessaria è prelevata dalla dotazione della truppa. Il foglio di stand compilato
+e vistato deve essere inviato dal comandante di truppa, tre giorni prima del tiro in
+campagna ufficiale, all’organizzazione della piazza di tiro competente.
 4 Con l’autorizzazione dell’Aggruppamento Difesa, il tiro in campagna può essere
 
 organizzato anche in scuole e corsi.
@@ -576,11 +586,12 @@ Art. 31
 
 Attestazione
 
-I risultati ottenuti al tiro in campagna devono essere attestati dalla società di tiro organizzatrice mediante apposizione del timbro sul foglio di stand.
+I risultati ottenuti al tiro in campagna devono essere attestati dalla società di tiro
+organizzatrice mediante apposizione del timbro sul foglio di stand.
 
 Capitolo 7: Armi
 Sezione 1: Disposizioni generali
-Art. 327
+Art. 328
 Art. 33
 
 Mezzi ausiliari autorizzati
@@ -591,7 +602,16 @@ decide quali mezzi ausiliari e dispositivi sono autorizzati per le armi d’ordi
 2 L’Aggruppamento Difesa allestisce un catalogo dei mezzi ausiliari autorizzati per
 le armi d’ordinanza.
 
+8
+
+Abrogato dal n. I dell’O del DDPS del 4 dic. 2007 (RU 2007 6797).
+
+9
+
+512.311
 Art. 34
+
+Istruzione
 
 Armi difettose
 
@@ -606,17 +626,6 @@ Scambio o perdita
 
 avvertire immediatamente l’arsenale e il posto di polizia più vicini. Per le armi in
 prestito a titolo non personale, ciò incombe al comitato della società di tiro responsabile.
-
-7
-
-Abrogato dal n. I dell'O del DDPS del 4 dic. 2007 (RU 2007 6797).
-
-9
-
-512.311
-
-Istruzione
-
 3 Se sulla piazza di tiro rimane un’arma appartenente alla Confederazione della
 
 quale non si conosce il detentore, la società di tiro responsabile deve consegnarla
@@ -628,7 +637,7 @@ Custodia
 1 Le armi possono essere custodite negli stand dei tiratori soltanto se i locali o i
 
 contenitori sono conformi alle prescrizioni di sicurezza per l’immagazzinamento di
-munizione.8
+munizione.9
 2 Le armi e la munizione devono essere immagazzinate separatamente.
 
 Sezione 2: Armi personali in prestito
@@ -657,9 +666,19 @@ istruite alla pertinente arma.
 
 a.
 
+9
+
+10
+
 ha prestato almeno 45 giorni in una scuola reclute o 35 giorni in un servizio
 d’istruzione di base per aspiranti quadri e quadri equipaggiato con il fucile
 d’assalto 57, il fucile d’assalto 90 o la pistola 75;
+
+Nuovo testo giusta il n. I dell’O del DDPS del 4 dic. 2007 (RU 2007 6797).
+
+Tiro fuori del servizio. O del DDPS
+
+512.311
 
 b.
 
@@ -687,24 +706,15 @@ Limitazioni in materia di consegna
 
 a.
 
-8
-
-10
-
 dichiarati inabili al servizio giusta i numeri NM IV (R) oppure NM 2460–
 2550, 2580–2621, 2691, 2700–2733, 2750, 2770, 2800–2902, 2940–2970,
-Nuovo testo giusta il n. I dell'O del DDPS del 4 dic. 2007 (RU 2007 6797).
-
-Tiro fuori del servizio - O del DDPS
-
-512.311
-
 3060–3074, 3910, 3920 e 3930 o NM 240–247, 250, 251, 253, 259–262,
-270–275, 280–290, 306, 307, 392 e 393 dei codici della Nosologia Militaris9;
+270–275, 280–290, 306, 307, 392 e 393 dei codici della Nosologia Militaris10;
+
 b.
 
 esclusi dal servizio o dall’esercito conformemente alla legge militare del
-3 febbraio 199510 e al Codice penale militare del 13 giugno 192711;
+3 febbraio 199511 e al Codice penale militare del 13 giugno 192712;
 
 c.
 
@@ -742,7 +752,23 @@ Armi personali in prestito
 
 Le armi personali in prestito possono essere prestate a terzi per partecipare a esercizi
 di tiro fuori del servizio e a gare militari ai sensi dell’articolo 41 capoverso 3
-dell’ordinanza del DDPS del 9 dicembre 200312 sull’equipaggiamento personale dei
+dell’ordinanza del DDPS del 9 dicembre 200313 sull’equipaggiamento personale dei
+10
+11
+12
+13
+
+Reg. 59.10, non pubblicato nella RU.
+RS 510.10
+RS 321.0
+RS 514.101
+
+11
+
+512.311
+
+Istruzione
+
 militari, sempre che l’utente offra garanzie per un maneggio, una manutenzione e
 una custodia dell’arma conformi alle prescrizioni.
 Art. 42
@@ -751,12 +777,6 @@ Fucile d’assalto 90 in prestito
 
 Le seguenti persone istruite al fucile d’assalto 90 possono ottenere tale arma in
 prestito se non sono equipaggiate con un fucile d’assalto personale:
-
-9
-10
-11
-12
-
 a.
 
 gli ufficiali subalterni obbligati al tiro: per il periodo in cui sono tenuti al tiro
@@ -771,17 +791,6 @@ partecipano regolarmente agli esercizi federali;
 c.
 
 gli alti ufficiali superiori: per la durata della loro funzione;
-
-Regl 59.10, non pubblicato nella RU.
-RS 510.10
-RS 321.0
-RS 514.101
-
-11
-
-512.311
-
-Istruzione
 
 d.
 
@@ -841,6 +850,13 @@ Precondizione per la consegna di un’arma personale in prestito
 
 vano, all’arsenale competente, che negli ultimi tre anni hanno effettuato due volte il
 programma obbligatorio e due volte il tiro in campagna.
+
+12
+
+Tiro fuori del servizio. O del DDPS
+
+512.311
+
 2 Il libretto delle prestazioni o il libretto di tiro deve contenere le relative iscrizioni.
 3 I monitori di tiro e i monitori dei giovani tiratori ottengono un’arma in prestito se
 
@@ -854,22 +870,16 @@ marcia.
 
 la loro arma personale come arma in prestito, sempre che siano in grado di fornire il
 certificato di tiro conformemente al capoverso 1.
-
-12
-
-Tiro fuori del servizio - O del DDPS
-
 Art. 46
-
-512.311
 
 Controllo delle armi in prestito
 
-1 L’arsenale competente tiene un controllo delle armi in prestito consegnate. I de-
+1 L’arsenale competente tiene un controllo delle armi in prestito consegnate. I deten-
 
-tentori di un’arma personale in prestito devono presentarla spontaneamente, unitamente al libretto di servizio, al libretto delle prestazioni o al libretto di tiro, almeno
-ogni tre anni all’arsenale più vicino per il controllo. Nella stessa occasione, devono
-provare che hanno il diritto di conservare l’arma.
+tori di un’arma personale in prestito devono presentarla spontaneamente, unitamente
+al libretto di servizio, al libretto delle prestazioni o al libretto di tiro, almeno ogni tre
+anni all’arsenale più vicino per il controllo. Nella stessa occasione, devono provare
+che hanno il diritto di conservare l’arma.
 2 Le condizioni per conservare un’arma in prestito sono adempiute se:
 
 a.
@@ -916,7 +926,13 @@ adempiute.
 5 L’Aggruppamento Difesa può riesaminare in ogni momento il diritto di conservare
 
 l’arma in prestito.
+
+13
+
+512.311
 Art. 47
+
+Istruzione
 
 Restituzione
 
@@ -926,12 +942,6 @@ vicino se non è più utilizzata o se non sono più adempiute le condizioni per 
 2 Se la situazione lo esige, l’Aggruppamento Difesa può ordinare, in ogni momento,
 
 la restituzione delle armi consegnate in prestito.
-
-13
-
-512.311
-
-Istruzione
 
 Sezione 3: Armi non personali in prestito
 Art. 48
@@ -961,10 +971,10 @@ Art. 49
 
 Armi in prestito per l’istruzione dei giovani al tiro alla pistola
 
-1 Gli allenatori della FST istruiti alla Scuola svizzera di tiro alla pistola possono ot-
+1 Gli allenatori della FST istruiti alla Scuola svizzera di tiro alla pistola possono
 
-tenere pistole 75 in prestito per i giovani (art. 18 cpv. 2) che partecipano agli esercizi
-federali e ai tiri facoltativi alla pistola.
+ottenere pistole 75 in prestito per i giovani (art. 18 cpv. 2) che partecipano agli
+esercizi federali e ai tiri facoltativi alla pistola.
 2 Le domande per ottenere le pistole in prestito devono essere presentate
 all’Aggruppamento Difesa indicando i dati personali dei giovani tiratori.
 
@@ -978,6 +988,13 @@ per i tiratori stranieri autorizzati in possesso di un permesso di domicilio. Lo
 2 L’arsenale competente iscrive la consegna in prestito dell’arma nel libretto delle
 prestazioni o nel libretto di tiro. L’arsenale competente allestisce il libretto delle
 prestazioni necessario.
+
+14
+
+Tiro fuori del servizio. O del DDPS
+
+512.311
+
 3 Le società di tiro responsabili devono presentare spontaneamente, almeno ogni tre
 
 anni, le armi in prestito giusta il capoverso 1 all’arsenale che le ha consegnate, per
@@ -985,13 +1002,7 @@ controllo. Nella stessa occasione, dev’essere provato il diritto di conservare
 in prestito (art. 45 cpv. 1).
 4 Le spese di viaggio e di trasporto sono a carico della società di tiro responsabile.
 
-14
-
-Tiro fuori del servizio - O del DDPS
-
 Art. 51
-
-512.311
 
 Responsabilità
 
@@ -1047,20 +1058,19 @@ Art. 55
 Centri di fornitura
 
 La munizione d’ordinanza per il tiro fuori servizio è consegnata dall’Aggruppamento Difesa.
+
+15
+
+512.311
 Art. 56
+
+Istruzione
 
 Diritto all’ottenimento
 
 1 Il diritto all’ottenimento di munizione d’ordinanza è limitato alle società di tiro con
 
 il fucile per la munizione per fucile e alle società di tiro con la pistola per la munizione per pistola.
-
-15
-
-512.311
-
-Istruzione
-
 2 Le società di tiro riconosciute sono autorizzate a ordinare una volta l’anno, con-
 
 formemente all’allegato 4 e nei limiti dei crediti concessi, la munizione gratuita e a
@@ -1072,7 +1082,7 @@ Utilizzazione
 1 La munizione ritirata per il tiro fuori del servizio può essere utilizzata unicamente
 
 negli impianti di tiro o sulle piazze di tiro autorizzate.
-2 e 3 ...13
+2 e 3 …14
 
 Art. 58
 
@@ -1110,7 +1120,7 @@ Munizione difettosa
 
 fornitura della munizione:
 
-13
+14
 
 16
 
@@ -1129,15 +1139,21 @@ un rapporto con:
 1. una breve descrizione del difetto (cartucce inesplose, deformazione del
 bossolo, fenomeni insoliti durante il tiro),
 2. la designazione e il numero dell’arma,
-3. una descrizione dello stato dell’arma (se possibile allegando una fotografia),
-4. una descrizione del magazzino della munizione,
-5. i dati personali del tiratore, del monitore di tiro e del presidente della
-società.
-Abrogati dal n. I dell'O del DDPS del 4 dic. 2007 (RU 2007 6797).
 
-Tiro fuori del servizio - O del DDPS
+Abrogati dal n. I dell’O del DDPS del 4 dic. 2007 (RU 2007 6797).
+
+Tiro fuori del servizio. O del DDPS
+
+3.
+4.
+5.
 
 512.311
+
+una descrizione dello stato dell’arma (se possibile allegando una fotografia),
+una descrizione del magazzino della munizione,
+i dati personali del tiratore, del monitore di tiro e del presidente della
+società.
 
 2 Se contemporaneamente al difetto della munizione si è manifestato un difetto
 dell’arma, occorre spedire l’arma, etichettata, nello stato in cui si trova e senza che
@@ -1184,7 +1200,13 @@ Prestazioni a favore della FST
 
 Le indennità alla FST sono versate conformemente all’allegato 6 in base ai rapporti
 di tiro ricevuti.
+
+17
+
+512.311
 Art. 65
+
+Istruzione
 
 Prestazioni a favore delle società
 
@@ -1192,13 +1214,6 @@ Prestazioni a favore delle società
 
 all’allegato 6 quando i fogli di stand e i rapporti di tiro sono stati compilati secondo
 le prescrizioni e inoltrati entro i termini fissati.
-
-17
-
-512.311
-
-Istruzione
-
 2 Le prestazioni della Confederazione sono versate una volta l’anno per ogni eserci-
 
 zio federale e soltanto per gli esercizi tirati e terminati conformemente alle prescrizioni, sempre che per i tiratori possa essere dimostrata, tra il 1° gennaio e il
@@ -1236,12 +1251,17 @@ Iscrizione nel libretto delle prestazioni
 1 I risultati degli esercizi federali sono iscritti dalla società di tiro nel libretto delle
 
 prestazioni o nel libretto di tiro.
-2 L’esattezza delle iscrizioni dev’essere attestata dalla firma di un membro del co-
-
-mitato. L’iscrizione deve contenere:
 
 18
 
+Tiro fuori del servizio. O del DDPS
+
+512.311
+
+2 L’esattezza
+
+delle iscrizioni dev’essere attestata dalla firma di un membro del
+comitato. L’iscrizione deve contenere:
 a.
 
 la data del tiro (anno);
@@ -1254,8 +1274,6 @@ c.
 
 la designazione dell’esercizio federale;
 
-Tiro fuori del servizio - O del DDPS
-
 d.
 
 il punteggio raggiunto/il numero di colpiti;
@@ -1264,11 +1282,9 @@ e.
 
 il nome della società di tiro (timbro) e la firma.
 
-512.311
+3 Nel caso di tiratori «rimasti», prima del punteggio occorre iscrivere la parola
 
-3 Nel caso di tiratori «rimasti», prima del punteggio occorre iscrivere la parola «ri-
-
-masto» (art. 28).
+«rimasto» (art. 28).
 4 Il libretto delle prestazioni o il libretto di tiro sono restituiti ai militari subito dopo
 
 il tiro.
@@ -1311,19 +1327,18 @@ c.
 
 l’ordinazione di munizione per il tiro fuori del servizio per l’anno successivo.
 
+19
+
+512.311
 Art. 73
+
+Istruzione
 
 Conservazione dei fogli di stand e dei rapporti di tiro
 
 La società di tiro deve conservare i fogli di stand e i rapporti di tiro per cinque anni
 dalla loro restituzione da parte del membro della commissione di tiro.
-
-19
-
-512.311
 Art. 74
-
-Istruzione
 
 Controllo ulteriore dei rapporti di tiro
 
@@ -1372,7 +1387,7 @@ L’Aggruppamento Difesa è incaricato dell’esecuzione della presente ordinanz
 
 20
 
-Tiro fuori del servizio - O del DDPS
+Tiro fuori del servizio. O del DDPS
 
 Art. 79
 
@@ -1380,12 +1395,12 @@ Art. 79
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DDPS del 29 febbraio 199614 sul tiro fuori del servizio è abrogata.
+L’ordinanza del DDPS del 29 febbraio 199615 sul tiro fuori del servizio è abrogata.
 Art. 80
 Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-14
+15
 
 [RU 1996 1351, 1999 1378, 2003 362]
 
@@ -1422,8 +1437,7 @@ il fucile d’assalto 90, con l’arma su bipiede.
 2 Nella posizione «a terra, arma libera» con il moschetto o il fucile, il busto può
 
 poggiare soltanto sui due gomiti. Né la parte superiore del braccio, né l’avam-braccio, né il paragrilletto possono essere appoggiati. L’arma o la mano che preme il
-grilletto non può toccare il braccio d’appoggio. Non possono essere utilizzati
-cuscini.
+grilletto non può toccare il braccio d’appoggio. Non possono essere utilizzati cuscini.
 3 Nella posizione «a terra, arma appoggiata» con il moschetto o il fucile, l’arma deve
 
 poggiare liberamente e senza fissaggio. Invece di poggiare direttamente l’arma, può
@@ -1443,7 +1457,7 @@ essere abbassate almeno fino sopra detto banco.
 
 22
 
-Tiro fuori del servizio - O del DDPS
+Tiro fuori del servizio. O del DDPS
 
 512.311
 
@@ -1533,7 +1547,7 @@ giusta l’elenco degli obblighi.
 
 512.311
 
-Tiro fuori del servizio - O del DDPS
+Tiro fuori del servizio. O del DDPS
 
 2
 
@@ -1608,12 +1622,11 @@ Genere di fuoco
 
 Bersaglio
 
+N. dei colpi
+
 1
 
 fuoco colpo per colpo
-
-2
-
 fuoco rapido
 1 × 5 colpi in 50 secondi
 1 × 5 colpi in 40 secondi
@@ -1624,11 +1637,12 @@ d’ordinanza per il
 tiro alla pistola a
 fuoco rapido
 
+5
+
+2
+
 Totale
 
-N. dei colpi
-
-5
 5
 5
 5
@@ -1757,7 +1771,7 @@ enunciati.
 
 512.311
 
-Tiro fuori del servizio - O del DDPS
+Tiro fuori del servizio. O del DDPS
 
 6
 
@@ -1770,10 +1784,14 @@ Genere di fuoco
 
 Bersagli
 
+N. dei colpi
+
 1
 
 fuoco colpo per colpo
 20 secondi per colpo
+
+3
 
 2
 
@@ -1788,10 +1806,6 @@ tiro alla pistola a
 fuoco rapido
 
 Totale
-
-N. dei colpi
-
-3
 
 5
 5
@@ -1873,7 +1887,7 @@ Bersaglio A combinato
 
 28
 
-Tiro fuori del servizio - O del DDPS
+Tiro fuori del servizio. O del DDPS
 
 2
 
@@ -1905,7 +1919,7 @@ Bersaglio P combinato
 
 30
 
-Tiro fuori del servizio - O del DDPS
+Tiro fuori del servizio. O del DDPS
 
 4
 
@@ -1931,8 +1945,8 @@ Bersaglio d’ordinanza per il tiro alla pistola a fuoco
 rapido a 25 m
 
 Il fondo nero del bersaglio è alto 76 cm e largo 45 cm ed è circondato da un bordo
-bianco largo 1 cm. Esso è suddiviso in cinque zone di valutazione (da 10 a 6) separate da linee bianche, larghe 1 mm circa. La zona centrale, valutata dieci punti, è delimitata da due linee verticali, lunghe 5 cm e distanti 10 cm l’una dall’altra, collegate
-fra loro alle estremità superiori e inferiori da due semicerchi di 5 cm di raggio.
+bianco largo 1 cm. Esso è suddiviso in cinque zone di valutazione (da 10 a 6) separate da linee bianche, larghe 1 mm circa. La zona centrale, valutata dieci punti, è
+delimitata da due linee verticali, lunghe 5 cm e distanti 10 cm l’una dall’altra, collegate fra loro alle estremità superiori e inferiori da due semicerchi di 5 cm di raggio.
 La zona di 10 punti è larga 10 cm e alta 15 cm. Le zone valutate da nove a sei punti
 hanno una forma analoga. La loro larghezza aumenta di volta in volta di 10 cm
 (5 cm da ogni lato) e la loro altezza di 15 cm (7,5 cm in alto e 7,5 cm in basso). Le
@@ -1943,7 +1957,7 @@ Bersaglio d’ordinanza per il tiro alla pistola a fuoco rapido a 25 m
 
 32
 
-Tiro fuori del servizio - O del DDPS
+Tiro fuori del servizio. O del DDPS
 
 512.311
 Allegato 3
@@ -2049,7 +2063,8 @@ bersagli a quattro punti:
 b.
 
 bersagli a cinque punti:
-5 punti paletta con banderuola rossa, si mostra prima il foro, poi si sventola
+5 punti paletta con banderuola rossa, si mostra prima il foro, poi si
+sventola
 4 punti paletta rossa e bianca, immobile
 3 punti paletta bianca, immobile
 2 punti paletta arancione, immobile
@@ -2063,13 +2078,13 @@ volta sul cerchio del valore 8
 9 punti paletta rossa e bianca, mostrare la posizione dei colpiti e far girare
 una volta sul cerchio del valore 7
 8 punti paletta arancione, per mostrare il foro giusta il numero 4;
-fino a
 in seguito, paletta nera per mostrare il valore dei colpiti sul bordo
+fino a
 1 punto del bersaglio, secondo lo schema seguente:
 
 512.311
 
-Tiro fuori del servizio - O del DDPS
+Tiro fuori del servizio. O del DDPS
 
 9
 
@@ -2098,16 +2113,19 @@ Bersagli elettronici
 le esigenze dell’elenco degli obblighi in vigore. Gli organizzatori del tiro sono tenuti
 a provvedere alla manutenzione accurata di tali impianti secondo le istruzioni del
 fabbricante.
-2 Gli impianti di bersagli elettronici possono essere azionati soltanto da persone appositamente istruite.
+2 Gli impianti di bersagli elettronici possono essere azionati soltanto da persone
+
+appositamente istruite.
 3 Per principio, per gli esercizi federali dev’essere utilizzato il corrispondente pro-
 
 gramma di marcatura. Oltre all’indicazione ordinaria dei colpiti, è consentito utilizzare indicatori supplementari più precisi (marcatura centesimale, monitor o monitor
 LCD).
-4 Per principio, è valevole l’indicazione di ogni colpito, eccetto in caso di scelta er-
+4 Per principio, è valevole l’indicazione di ogni colpito, eccetto in caso di scelta
 
-rata del programma da parte del marcatore o se l’indicatore è stato attivato da una
+errata del programma da parte del marcatore o se l’indicatore è stato attivato da una
 causa esterna dimostrata (fulmine, urto con il sensore ecc.). Se il tiratore non è
-responsabile dell’errore, egli può scegliere se riconoscere il colpito indicato o ripetere il colpo marcato erroneamente. Se in occasione di esercizi federali devono essere ripetuti colpi singoli o esercizi interi, le spese per la munizione sono a carico
+responsabile dell’errore, egli può scegliere se riconoscere il colpito indicato o ripetere il colpo marcato erroneamente. Se in occasione di esercizi federali devono
+essere ripetuti colpi singoli o esercizi interi, le spese per la munizione sono a carico
 della Confederazione. Le ripetizioni devono essere giustificate nel rapporto di tiro.
 5 Se si constata che l’indicazione dei colpiti è sbagliata per motivi tecnici o errori di
 
@@ -2180,9 +2198,9 @@ da colpi sparati troppo tardi, sono considerati come zeri.
 
 512.311
 
-Tiro fuori del servizio - O del DDPS
+Tiro fuori del servizio. O del DDPS
 
-Allegato 415
+Allegato 416
 (art. 54, 56 cpv. 2, 58 cpv. 2)
 
 Ordinazione e restituzione della munizione
@@ -2236,9 +2254,9 @@ richiesta, la munizione per manifestazioni di tiro poco importanti, fino a
 
 2 Per la procedura è applicabile il numero 3.
 
-15
+16
 
-Aggiornato dal n. I dell'O del DDPS del 4 dic. 2007 (RU 2007 6797).
+Aggiornato dal n. I dell’O del DDPS del 4 dic. 2007 (RU 2007 6797).
 
 37
 
@@ -2273,11 +2291,11 @@ pertinente
 manifestazione)
 
 Aggruppa- secondo le bollettino di lista di sgom- dal LTHU/AS
-mento
-prescrizioni consegna del bero/docuZL Uttigen
-Difesa
+prescrizioni consegna del bero/documento
+ZL Uttigen
 della FST
 LTHU/AS ZL mento di
+Difesa
 direttamente al
 Uttigen
 trasporto al
@@ -2361,23 +2379,23 @@ A, B, C Aggruppa- 3 mesi prima bollettino di tutta la muni- dal LTHU/AS
 Manifestamento
 della mani- consegna del zione rima- ZL Uttigen
 zioni di tiro
+LTHU/AS nente va
 Difesa
 festazione
-LTHU/AS nente va
 direttamente al
 al di fuori
 ZL Uttigen interamente committente
 delle società
 resa
 (eccettuato il
-di tiro
 gruppo A)
+di tiro
 
 38
 
 512.311
 
-Tiro fuori del servizio - O del DDPS
+Tiro fuori del servizio. O del DDPS
 
 3
 
@@ -2403,9 +2421,9 @@ Fornitura
 
 accordo
 3 mesi prima fornitura da
-della società della manife-parte della sodi tiro e
+della società della manife-parte della società di tiro
+di tiro e
 stazione
-cietà di tiro
 menzione
 dell’autorizzazione
 dell’Aggrup
@@ -2473,9 +2491,9 @@ Istruzione
 
 Spese di trasporto
 
-1 Le spese di trasporto per la fornitura delle ordinazioni annuali ordinarie delle so-
+1 Le spese di trasporto per la fornitura delle ordinazioni annuali ordinarie delle
 
-cietà di tiro sono a carico della Confederazione.
+società di tiro sono a carico della Confederazione.
 2 Le spese di trasporto delle forniture di ordinazioni suppletive alle società di tiro
 
 sono addebitate sul rendiconto annuale alla tariffa del Servizio cargo. Se le ordinazioni suppletive sono ritirate direttamente presso il centro di fornitura, non vi sono
@@ -2502,7 +2520,7 @@ modulo, è inviata al centro di fornitura entro il 20 settembre dell’anno corr
 
 512.311
 
-Tiro fuori del servizio - O del DDPS
+Tiro fuori del servizio. O del DDPS
 
 Allegato 5
 (art. 76)
@@ -2547,9 +2565,9 @@ h.
 
 ai monitori dei giovani tiratori.
 
-2 Le prescrizioni e i moduli fanno parte degli atti di servizio, che devono essere te-
+2 Le prescrizioni e i moduli fanno parte degli atti di servizio, che devono essere
 
-nuti a giorno e trasmessi al successore in caso di cambiamento di funzione.
+tenuti a giorno e trasmessi al successore in caso di cambiamento di funzione.
 
 2
 
@@ -2566,9 +2584,9 @@ di partecipanti dell’anno precedente, aumentato di una riserva sufficiente.
 ordinazioni suppletive di stampati devono essere indirizzate all’UFCL,
 3003 Berna.
 
-3 Nel mese di agosto, le società di tiro riconosciute ricevono automaticamente i mo-
+3 Nel mese di agosto, le società di tiro riconosciute ricevono automaticamente i
 
-duli per i rapporti di tiro e i moduli di ordinazione della munizione. Le organizzazioni ricevono automaticamente, nello stesso periodo, i moduli di ordinazione della
+moduli per i rapporti di tiro e i moduli di ordinazione della munizione. Le organizzazioni ricevono automaticamente, nello stesso periodo, i moduli di ordinazione della
 munizione per l’anno successivo per le manifestazioni di tiro ricorrenti.
 4 Le società di tiro che ricevono i moduli occorrenti all’organizzazione di un corso
 
@@ -2594,7 +2612,7 @@ cantonali, la FST e le associazioni cantonali di tiratori e le sottoassociazioni
 
 512.311
 
-Tiro fuori del servizio - O del DDPS
+Tiro fuori del servizio. O del DDPS
 
 Allegato 6
 (art. 64 e 65 cpv. 1)
