@@ -1,102 +1,62 @@
 ---
 jurisdiction: "VD"
 number: "730.115.6"
-title: "RÈGLEMENT sur l'émolument cantonal lié à la distribution et la fourniture en électricité"
+title: "RÈGLEMENT sur l'émolument cantonal lié à la distribution d'électricité"
 lang: "fr"
-version: "2006-11-01"
-source: "https://www.lexfind.ch/tolv/134122/fr"
+version: "2009-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5198507f-8bbd-4436-8a6c-2e7922881a75/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23977"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 04.10.2006, entrée en vigueur le 01.11.2006 - Etat au 01.11.2006 (en vigueur)
-
 RÈGLEMENT
-sur l'émolument cantonal lié à la distribution et la fourniture en électricité
-(RE-DFEi)
 
-730.115.6
+sur l'émolument cantonal lié à la distribution d'électricité
 
-du 4 octobre 2006
+(RE-DFEl)
+
+du 23 septembre 2009
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu les articles 22 et 24 du décret du 5 avril 2005 sur le secteur électrique A
+vu l'article 19 de la loi du 19 mai 2009 sur le secteur électrique[^1]
+
 vu le préavis du Département de la sécurité et de l'environnement
+
 arrête
 
-Art. 1
-Objet
-1
-Le Département de la sécurité et de l'environnement (ci-après : le département) perçoit auprès des entreprises
-d'approvisionnement en électricité (EAE) concessionnaires un émolument, afin de permettre le fonctionnement de la
-Commission cantonale de surveillance du secteur électrique et de contribuer aux tâches de l'Etat en matière
-d'approvisionnement en électricité.
-2
+###### Art. 1 Objet[^2]
 
-Les EAE indiquent dans les factures adressées à leurs clients la part d'émolument correspondant à leur consommation.
+<sup>1</sup> Le Département de la sécurité et de l'environnement (ci-après : le département) perçoit auprès des gestionnaires de réseaux de distribution (GRD) concessionnaires un émolument, afin de permettre le fonctionnement de la Commission cantonale de surveillance du secteur électrique et de contribuer aux tâches de l'Etat en matière d'approvisionnement en électricité.
 
-Art. 2
-Calcul
-1
-La quotité des émoluments cantonaux est de 0,025 centimes par kWh distribué sur le territoire cantonal au client final.
-2
+<sup>2</sup> Les GRD indiquent dans les factures adressées à leurs clients la part d'émolument correspondant à leur consommation.
 
-Par kWh distribué au client final, on entend les kWh vendus par l'EAE concernée à toute personne physique ou morale qui
-achète de l'électricité pour sa propre consommation, durant l'année précédant le prélèvement des émoluments.
-Art. 3
-Exonération
-1
-Les nouvelles énergies électriques renouvelables et indigènes au Canton de Vaud ne sont pas soumises à émoluments
-cantonaux pour une période de 5 ans dès leur conception.
-2
+###### Art. 2 Débiteur de l'émolument
 
-Le Conseil d'Etat peut prolonger cette période d'exonération en fonction des circonstances prévalant sur le marché
-cantonal de l'électricité.
-Art. 4
-Perception
-1
-Les EAE remettent au département, au plus tard à la fin du premier trimestre qui suit la fin de l'année civile, le chiffre
-correspondant au total des kWh distribués l'année précédente sur le territoire cantonal au client final, justificatifs à l'appui.
-2
+<sup>1</sup> Le GRD au bénéfice d'une concession est débiteur de l'émolument cantonal.
 
-Le département établit les décomptes correspondants et peut exiger trimestriellement des acomptes.
+###### Art. 3 Calcul[^3]
 
-Art. 5
-Exécution
-1
-Le Département de la sécurité et de l'environnement est chargé de l'exécution du présent règlement qui entre en vigueur le
-1er novembre 2006.
+<sup>1</sup> La quotité des émoluments cantonaux est de 0,02 centimes par kWh acheminé au consommateur final.
 
-730.115.6
+<sup>2</sup> Par kWh acheminé au consommateur final, on entend les kWh acheminés à toute personne physique ou morale qui achète de l'électricité pour sa propre consommation.
 
-Tableau des modifications ( RE-DFEi )
+<sup>3</sup> Le nombre de kWh de référence pour la détermination du tarif d'utilisation du réseau fait foi.
 
-en vigueur
-Etat au 01.11.2006
+###### Art. 4 Perception
 
-Règlement sur l'émolument cantonal lié à la distribution et la
-fourniture en électricité (RE-DFEi)
-du 04.10.2006
+<sup>1</sup> Les GRD remettent au département, au plus tard à la fin du premier semestre qui suit la fin de l'année civile, le chiffre correspondant au total des kWh acheminés l'année précédente sur le territoire cantonal au client final, justificatifs à l'appui.
 
-(RA/FAO 27.10.2006)
+<sup>2</sup> Le département établit les décomptes correspondants et peut exiger trimestriellement des acomptes.
 
-ev le 01.11.2006
+###### Art. 5 Modification du droit
 
-(RA/FAO 27.10.2006)
+<sup>1</sup> Le règlement du 4 octobre 2006 sur l'émolument cantonal lié à la distribution et à la fourniture en électricité est abrogé.
 
-Tableau des commentaires (RE-DFEi)
+###### Art. 6 Exécution
 
-730.115.6
+<sup>1</sup> Le Département de la sécurité et de l'environnement est chargé de l'exécution du présent règlement qui entre en vigueur le 1er octobre 2009.
 
-en vigueur
-
-lien vers acte en vigueur
-
-Règlement sur l'émolument cantonal lié à la distribution et la fourniture en
-électricité (RE-DFEi)
-du 04.10.2006
-Préambule
-Comm. A :
-
-Décret du 05.04.2005 sur le secteur électrique ( RSV 730.115)
+[^1]: Loi du 19.05.2009 sur le secteur électrique (BLV 730.11)
+[^2]: Historique: Modif. 1 du 11.08.2025 (Modification Al. 1; entrée en vigueur au 01.01.2026)
+[^3]: Historique: Modif. 1 du 11.08.2025 (Modification Al. 1; entrée en vigueur au 01.01.2026)
