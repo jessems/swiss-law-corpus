@@ -1,111 +1,159 @@
 ---
 jurisdiction: "ZH"
 number: "414.113"
-title: "Organisationsreglement des Fachhochschulrats"
+title: "Organisationsreglement des Fachhochschulrats der Zürcher Fachhochschule"
 lang: "de"
-version: "1999-02-09"
-source: "https://zh.odat.ch/cc/414.113-028.html"
+version: "2009-10-01"
+source: "https://zh.odat.ch/cc/414.113-066.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22836"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Organisationsreglement des Fachhochschulrats
+Organisationsreglement des Fachhochschulrats der Zürcher Fachhochschule
 
-(vom 9. Februar 1999)[^1]
+(vom 25. August 2009)[^1]
 
-###### § 1 Sitzungen
+Der Fachhochschulrat,
 
-Der Fachhochschulrat tagt auf schriftliche Einladung der Präsidentin oder des Präsidenten.
+gestützt auf § 10 Abs. 5 des Fachhochschulgesetzes vom 2. April 2007[^2],
 
-Der Fachhochschulrat hält in der Regel sechs bis acht ordentliche Sitzungen pro Jahr ab.
+beschliesst:
 
-Ausserordentliche Sitzungen können durch die Präsidentin oder den Präsidenten einberufen werden. Sie werden ferner auf Antrag der Mehrheit der Mitglieder des Fachhochschulrats einberufen.
+# 1. Abschnitt: Leitung
 
-###### § 2 Traktandenliste
+###### § 1 Präsidium
 
-Der Fachhochschulrat berät und beschliesst auf Grund einer vor der Sitzung versandten Traktandenliste. Dringliche Geschäfte können durch Mehrheitsbeschluss der anwesenden Mitglieder zusätzlich an der Sitzung traktandiert werden.
+<sup>1</sup> Die Präsidentin oder der Präsident leitet die Sitzungen des Fachhochschulrats.
 
-Die Traktandenliste wird auf Grund der schriftlich gestellten Anträge der Mitglieder des Fachhochschulrats sowie der im Übrigen antragsberechtigten Organe der Fachhochschule zusammengestellt.
+<sup>2</sup> Sie oder er vertritt den Fachhochschulrat nach aussen.
 
-Die Sitzungsakten werden den Teilnehmerinnen und Teilnehmern der Sitzungen des Fachhochschulrats in der Regel zehn Tage vor der Sitzung zugestellt.
+###### § 2 Vizepräsidium
 
-###### § 3 Sitzungsteilnehmerinnen und -teilnehmer
+<sup>1</sup> Der Fachhochschulrat wählt aus seinen Mitgliedern eine Vizepräsidentin oder einen Vizepräsidenten.
 
-An den Sitzungen des Fachhochschulrats nehmen nebst den Mitgliedern die Chefin oder der Chef des Hochschulamts sowie die Aktuarin oder der Aktuar des Fachhochschulrats teil.
+<sup>2</sup> Sie oder er übernimmt bei Abwesenheit der Präsidentin oder des Präsidenten den Vorsitz.
 
-Das von Amtes wegen im Fachhochschulrat vertretene Mitglied des Regierungsrats kann sich im Falle der Verhinderung durch eine Mitarbeiterin oder einen Mitarbeiter mit beratender Stimme vertreten lassen.
+# 2. Abschnitt: Sitzungen
 
-Der Fachhochschulrat kann für einzelne Geschäfte Vertretungen einer, mehrerer oder aller Teilschulen der Fachhochschule Zürich sowie Fachleute von innerhalb und ausserhalb der Fachhochschule Zürich beiziehen.
+###### § 3 Sitzungen
 
-Die Präsidentin oder der Präsident kann sich bei der Behandlung einzelner Geschäfte begleiten lassen.
+<sup>1</sup> Der Fachhochschulrat hält in der Regel acht bis zehn ordentliche Sitzungen im Jahr ab.
 
-###### § 4 Antrags- und Stimmrecht
+<sup>2</sup> Ausserordentliche Sitzungen können durch die Präsidentin oder den Präsidenten einberufen werden. Sie werden ferner auf Antrag der Mehrheit der Mitglieder des Fachhochschulrats durchgeführt.
 
-Die Mitglieder des Fachhochschulrats haben Antrags- und Stimmrecht. Sie sind zur Stimmabgabe verpflichtet.
+###### § 4 Einladung
 
-Die übrigen Sitzungsteilnehmerinnen und -teilnehmer haben beratende Stimme.
+Die Einladung mit den Sitzungsunterlagen wird den Sitzungsteilnehmerinnen und -teilnehmern in der Regel zehn Tage vor der Sitzung zugestellt.
 
-###### § 5 Beschlussfähigkeit
+###### § 5 Traktandenliste
 
-Der Fachhochschulrat ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
+<sup>1</sup> Das Aktuariat stellt aufgrund der schriftlichen Anträge der Mitglieder des Fachhochschulrats und weiterer antragsberechtigter Organe die Traktandenliste zusammen.
 
-In Ausnahmefällen können drei Mitglieder gültig über ein Geschäft beschliessen, sofern sie einstimmig dessen Erledigung für dringlich erklären.
+<sup>2</sup> Dringliche Geschäfte können durch Mehrheitsbeschluss der anwesenden Mitglieder an der Sitzung traktandiert werden.
 
-###### § 6 Beschlüsse
+###### § 6 Sitzungsteilnehmerinnen und -teilnehmer
+
+<sup>1</sup> An den Sitzungen des Fachhochschulrats nehmen neben den Mitgliedern teil:
+
+- a. die Rektorinnen und Rektoren der staatlichen Hochschulen,
+- b. je eine Vertreterin oder ein Vertreter der Studierenden, der Dozierenden und des übrigen Hochschulpersonals,
+- c. die Leiterin oder der Leiter des Hochschulamts,
+- d. die Aktuarin oder der Aktuar des Fachhochschulrats.
+
+<sup>2</sup> Der Fachhochschulrat kann für einzelne Geschäfte Fachleute beiziehen.
+
+# 3. Abschnitt: Abstimmungen und Wahlen
+
+###### § 7 Antrags- und Stimmrecht
+
+<sup>1</sup> Die Mitglieder des Fachhochschulrats haben Antrags- und Stimmrecht. Sie sind zur Stimmabgabe verpflichtet.
+
+<sup>2</sup> Die übrigen Sitzungsteilnehmerinnen und -teilnehmer gemäss § 6 Abs. 1 lit. a–d haben beratende Stimme.
+
+###### § 8 Beschlussfähigkeit
+
+<sup>1</sup> Der Fachhochschulrat ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
+
+<sup>2</sup> In Ausnahmefällen können drei Mitglieder gültig über ein Geschäft beschliessen, sofern sie einstimmig dessen Erledigung für dringlich erklären.
+
+###### § 9 Beschlüsse
 
 Der Fachhochschulrat fasst seine Beschlüsse mit dem einfachen Mehr der abgegebenen Stimmen. Bei Stimmengleichheit hat die Präsidentin oder der Präsident den Stichentscheid.
 
-Die Präsidentin oder der Präsident kann ausnahmsweise die Beschlussfassung auf dem Zirkularweg anordnen. Für das Zustandekommen von Zirkularbeschlüssen ist die Zustimmung der Mehrheit der Mitglieder des Fachhochschulrats erforderlich.
+###### § 10 Zirkularbeschlüsse
 
-###### § 7 Ausstand
+<sup>1</sup> Die Präsidentin oder der Präsident kann ausnahmsweise die Beschlussfassung auf dem Zirkularweg anordnen.
 
-Die Mitglieder des Fachhochschulrats treten in den Ausstand, wenn sie in der Sache persönlich befangen erscheinen.
+<sup>2</sup> Für einen Zirkularbeschluss ist die Zustimmung der Mehrheit der Mitglieder erforderlich. Jedes Mitglied kann die ordentliche Traktandierung des Geschäfts verlangen.
 
-Ist der Ausstand streitig, entscheidet darüber der Fachhochschulrat unter Ausschluss des betroffenen Mitglieds.
+###### § 11 Ausstand
 
-###### § 8 Protokoll
+<sup>1</sup> Mitglieder des Fachhochschulrats und übrige Sitzungsteilnehmerinnen und -teilnehmer treten in den Ausstand, wenn sie in der Sache persönlich befangen erscheinen.
 
-Über die Sitzungen des Fachhochschulrats wird ein Protokoll geführt, das die Beschlüsse festhält.
+<sup>2</sup> Ist der Ausstand strittig, entscheidet darüber der Fachhochschulrat, wobei betroffene Mitglieder vom Entscheid ausgeschlossen sind.
 
-Eine Minderheit des Fachhochschulrats ist berechtigt, ihre Stimmabgabe unter Anführung der von ihr geltend gemachten Gründe im Protokoll vermerken zu lassen.
+###### § 12 Protokoll
 
-###### § 9 Amtsgeheimnis
+<sup>1</sup> Über die Sitzungen des Fachhochschulrats wird ein Protokoll geführt, das die Beschlüsse festhält.
 
-Die Mitglieder sowie die Teilnehmerinnen und Teilnehmer an den Sitzungen des Fachhochschulrats sind verpflichtet, über vertrauliche Wahrnehmungen sowie über vertrauliche Gegenstände, die ihnen bei der Ausübung ihrer Funktion zur Kenntnis gelangen, Verschwiegenheit zu bewahren.
+<sup>2</sup> Eine Minderheit des Fachhochschulrats ist berechtigt, ihre Stimmabgabe unter Anführung der Gründe im Protokoll vermerken zu lassen.
 
-###### § 10 Präsidium
+###### § 13 Präsidialverfügung
 
-Die Präsidentin oder der Präsident legt die Traktandenliste fest und leitet die Sitzungen.
+<sup>1</sup> Die Präsidentin oder der Präsident entscheidet über dringliche Geschäfte zwischen den Sitzungen durch präsidiale Verfügung.
 
-Die Präsidentin oder der Präsident vertritt den Fachhochschulrat nach aussen.
+<sup>2</sup> Die Präsidialverfügung ist in der folgenden Sitzung dem Fachhochschulrat zur Kenntnis zu bringen.
 
-###### § 11 Präsidialverfügung
+# 4. Abschnitt: Schweigepflicht und Information
 
-Die Präsidentin oder der Präsident entscheidet über dringliche Geschäfte zwischen den Sitzungen durch präsidiale Verfügung.
+###### § 14 Schweigepflicht
 
-Die Präsidialverfügung ist in der folgenden Sitzung dem Fachhochschulrat zur Kenntnis zu bringen und nötigenfalls zur Beschlussfassung zu unterbreiten.
-
-###### § 12 Vizepräsidium
-
-Der Fachhochschulrat wählt aus seinen Mitgliedern eine Vizepräsidentin oder einen Vizepräsidenten.
-
-Die Vizepräsidentin oder der Vizepräsident leitet bei Abwesenheit der Präsidentin oder des Präsidenten die Sitzungen des Fachhochschulrats. Bei Stimmengleichheit hat die Vizepräsidentin oder der Vizepräsident den Stichentscheid.
-
-###### § 13 Ausschüsse
-
-Der Fachhochschulrat kann zur Vorbereitung besonderer Geschäfte Ausschüsse einsetzen, in die auch Personen gewählt werden können, die nicht dem Fachhochschulrat angehören.
-
-###### § 14 Aktuariat
-
-Das Aktuariat trifft die organisatorischen und administrativen Massnahmen zur Vorbereitung und Erledigung der Geschäfte des Fachhochschulrats. Es ist der Präsidentin oder dem Präsidenten des Fachhochschulrats unterstellt.
-
-Das Aktuariat wird vom Hochschulamt der Bildungsdirektion geführt, das auch die Aktuarin oder den Aktuar stellt.
-
-Die Aktenablage erfolgt am Sitz des Aktuariats. Auf Verlangen erhält jedes Mitglied des Fachhochschulrats Einblick in alle Protokolle und Sitzungsakten.
+Die Mitglieder sowie die übrigen Teilnehmerinnen und Teilnehmer an den Sitzungen des Fachhochschulrats sind verpflichtet, über vertrauliche Informationen, die ihnen bei der Ausübung ihrer Funktion zur Kenntnis gelangen, Verschwiegenheit zu bewahren.
 
 ###### § 15 Information der Öffentlichkeit
 
-Der Fachhochschulrat beschliesst an jeder Sitzung, über welche Geschäfte die Medien informiert werden sollen, und legt den Inhalt der Medienorientierung fest.
+Der Fachhochschulrat beschliesst an jeder Sitzung, über welche Geschäfte die Öffentlichkeit informiert werden soll.
 
-[^1]: OS 55, 191.
+# 5. Abschnitt: Ausschüsse und Kommissionen
+
+###### § 16 Ausschüsse
+
+<sup>1</sup> Der Fachhochschulrat kann für wichtige Bereiche wie Strategie und Finanzen ständige Ausschüsse bilden, die sich mit Fragen ihres Bereichs auseinandersetzen und Geschäfte vorbereiten.
+
+<sup>2</sup> Der Fachhochschulrat kann einzelne Mitglieder mit besonderen Aufgaben betrauen.
+
+###### § 17 Zuständigkeit im Personalbereich
+
+<sup>1</sup> Der Fachhochschulrat entscheidet über die Wahl oder die Anstellung der Mitglieder der Hochschulleitungen.
+
+<sup>2</sup> Die Präsidentin oder der Präsident ist für die Modalitäten der Anstellung sowie für Qualifikationen und Beförderungen von Mitgliedern der Hochschulleitungen zuständig. Sie oder er kann der Rektorin oder dem Rektor die Qualifikation der übrigen Mitglieder der Hochschulleitung übertragen.
+
+###### § 18 Kommissionen
+
+Zur Vorbereitung einzelner Geschäfte kann der Fachhochschulrat Kommissionen einsetzen und Personen von innerhalb und ausserhalb der Zürcher Fachhochschule beiziehen.
+
+# 6. Abschnitt: Aktuariat
+
+###### § 19 Aktuariat
+
+<sup>1</sup> Das Aktuariat trifft die organisatorischen und administrativen Massnahmen zur Vorbereitung und Erledigung der Geschäfte des Fachhochschulrats. Es ist der Präsidentin oder dem Präsidenten des Fachhochschulrats unterstellt.
+
+<sup>2</sup> Das Aktuariat wird vom Hochschulamt geführt, das auch die Aktuarin oder den Aktuar stellt.
+
+###### § 20 Aktenablage
+
+Die Aktenablage erfolgt am Sitz des Aktuariats.
+
+# 7. Abschnitt: Schlussbestimmungen
+
+###### § 21 Aufhebung bisherigen Rechts
+
+Das Organisationsreglement des Fachhochschulrats vom 9. Februar 1999 wird auf den 30. September 2009 aufgehoben.
+
+###### § 22 Inkrafttreten
+
+Dieses Reglement tritt am 1. Oktober 2009 in Kraft.
+
+[^1]: OS 64, 544.
+[^2]: LS 414.10.
