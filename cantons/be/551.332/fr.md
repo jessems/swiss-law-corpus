@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.332"
 title: "Verordnung über den Einsatz von Videoüberwachungsgeräten bei Massenveranstaltungen und an öffentlichen Orten"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/111545/fr"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/111559/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20748"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 29 avril 2009
 
 Ordonnance
-sur l’utilisation d’appareils de vidéosurveillance lors de
+sur l'utilisation d'appareils de vidéosurveillance lors de
 manifestations de masse et dans les lieux publics (Ordonnance sur la
 vidéosurveillance, OVid)
 Le Conseil-exécutif du canton de Berne,
@@ -45,7 +45,7 @@ données.
 2 Le recours à la surveillance en vertu des articles 51, alinéa 1, 51a et 51b, alinéas 1 et 3 LPol doit
 
 respecter le principe de proportionnalité.
-2. Enregistrement d’images et de sons lors de manifestations de masse
+2. Enregistrement d'images et de sons lors de manifestations de masse
 Art. 3
 Conditions
 1 Lors de manifestations publiques ou dans le contexte de telles manifestations, la Police cantonale peut
@@ -81,28 +81,10 @@ Ordre et utilisation
 
 du corps de police à partir de l’échelon 3 ou la personne qui le supplée décide de l’utilisation
 d’enregistreurs d’images et de sons.
-2 Des membres du corps de police en uniforme procèdent aux enregistrements d’images et de sons. Il est
+2 Il n'est pas admissible d'enregistrer des images et des sons, qui permettent d'identifier des personnes
 
-admissible d’utiliser des appareils fixes d’enregistrement d’images sur les lieux de manifestations
-publiques ainsi qu’à l’intérieur et à l’extérieur des stades. Les enregistrements d’images et de sons
-peuvent en outre être effectués depuis des bâtiments publics ou privés et depuis des véhicules ainsi que
-des appareils volants reconnaissables comme moyens d’engagement de la police.
-3 Il n’est pas admissible
-
-a
-
-d’enregistrer des images et des sons, qui permettent d’identifier des personnes isolées, depuis
-des appareils volants sans équipage,
-
-b
-
-d’appliquer des appareils d’enregistrements d’images et de sons à des objets portés par les
-personnes participant à la manifestation de masse,
-
-c
-
-de diffuser des enregistrements d’images et de sons en dehors du groupe de coordination de
-l’intervention par le biais de moyens usuels de communication.
+isolées, depuis des appareils volants sans équipage. [Teneur du 16. 9. 2009]
+3 ... [Abrogé le 16. 9. 2009]
 
 Art. 5
 Affectation à des buts précis
@@ -142,14 +124,13 @@ sens de l’article 5, lettre c, sur lesquels des personnes isolées sont identi
 au plus pendant dix ans. Les visages des personnes qui ne doivent pas être reconnaissables pour les
 besoins de la formation doivent être rendus méconnaissables par des moyens techniques sur les
 enregistrements effectués dès l’entrée en vigueur de la présente ordonnance.
-3. Transmission et enregistrement d’images dans le cadre de la vidéosurveillance dans les lieux
+3. Transmission et enregistrement d'images dans le cadre de la vidéosurveillance dans les lieux
 publics et pour protéger les bâtiments publics
 Art. 8
 Approbation et ordre d’utilisation
 1 Les autorités compétentes demandent l’approbation de la Police cantonale avant d’ordonner la
 
 vidéosurveillance au sens des articles 51a et 51b, alinéas 1 et 3 LPol.
-
 2 La demande doit parvenir par écrit à la Police cantonale. Elle doit notamment indiquer
 
 a
@@ -257,6 +238,7 @@ les coûts de la vidéosurveillance.
 
 Art. 12
 Conservation des informations et protection des données
+
 1 L’autorité compétente pour ordonner la vidéosurveillance désigne un service central chargé de
 
 sauvegarder les enregistrements d’images.
@@ -319,6 +301,7 @@ Modification d’un acte législatif
 L’ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale (ordonnance sur les
 émoluments; OEmo) [RSB 154.21] est modifiée comme suit:
 Art. 17
+
 Abrogation d’un acte législatif
 L’ordonnance du 20 décembre 1989 sur l’usage par la Police cantonale d’enregistreurs d'images et de
 sons lors de manifestations de masse (ordonnance sur les enregistrements vidéo; RSB 551.332) est
@@ -326,7 +309,7 @@ abrogée.
 Art. 18
 Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er juillet 2009, sous réserve de l'alinéa 2.
-2 Les articles 4, alinéas 2 et 3, et 13 entrent en vigueur le 1er octobre 2009. [Introduit le 3. 6. 2009]
+2 L'article 13 entre en vigueur le 1er octobre 2009. [Teneur du 16. 9. 2009]
 
 Berne, le 29 avril 2009
 Au nom du Conseil-exécutif,
@@ -335,6 +318,8 @@ le chancelier: Nuspliger
 Appendice
 29.4.2009 O
 ROB 09–49; en vigueur dès le 1. 7. 2009
-Modification
+Modifications
 3.6.2009 O
-ROB 09–59; en vigueur dès le 1.7.2009
+ROB 09–59; en vigueur dès le 1. 7. 2009
+16.9.2009 O
+ROB 09–101; en vigueur dès le 1. 10. 2009
