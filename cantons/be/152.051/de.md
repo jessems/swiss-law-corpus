@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.051"
 title: "Verordnung über die Harmonisierung amtlicher Register"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/131260/de"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/131274/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23339"
 format: "pdf"
 ---
@@ -174,9 +174,10 @@ a
 
 Alle Stellen, die das BEWAN nutzen, zahlen 1000 Franken für die Inbetriebnahme des Zugangs.
 Für Einwohnergemeinden und die Burgergemeinden nach Artikel 14 Buchstabe c ist der
-BEWAN-Zugang im Rahmen des vom KAIO festgelegten normalen Leistungsumfangs im
-Übrigen kostenlos. Alle anderen Stellen, die das BEWAN nutzen, tragen sämtliche Selbstkosten,
-die dem Kanton dafür entstehen.
+BEWAN-Zugang über einen Anschluss und im Rahmen des vom KAIO festgelegten normalen
+Leistungsumfangs im Übrigen kostenlos. Für weitere Anschlüsse und für die BEWAN-Nutzung
+durch andere Stellen sind sämtliche Selbstkosten, die dem Kanton dafür entstehen, zu erstatten.
+[Fassung vom 1. 7. 2009]
 
 b
 
@@ -286,17 +287,32 @@ d
 der Pass- und Identitätskartendienst der Polizei- und Militärdirektion für die Ausstellung von
 Ausweisen.
 
-2.4 Physische Wohnungsnummerierung
-Art. 15
-1 Die Gemeinden können alle oder bestimmte Wohnungen auf ihrem Gebiet mit einer Nummer
+2.4 Wohnungsnummer [Titel Fassung vom 1. 7. 2009]
+Art. 14a [Eingefügt am 1. 7. 2009]
+Administrative Wohnungsnummer
+1 Die Gemeinden können eine administrative Wohnungsnummer vergeben und im Einwohnerregister
 
-beschriften. Sie können Private mit der Beschriftung beauftragen.
+(inkl. Fremdenkontrolle) führen.
+2 Sie übermitteln die Nummer als «Wohnungsnummer des Kantons oder der Gemeinde» nach Artikel 5
+
+Absatz 2 Buchstabe c der Verordnung des Bundesrates vom 31. Mai 2000 über das eidgenössische
+Gebäude- und Wohnungsregister (GWR-VO [SR 431.841]) der für die Führung des GWR zuständigen
+Stelle.
+3 Sie können Dritte mit der Vergabe der Nummer und mit der für die Führung der amtlichen Register
+
+notwendigen Zuordnung von Personen zu Wohnungen beauftragen.
+Art. 15
+Physische Wohnungsnummer [Fassung vom 1. 7. 2009]
+1 Die Gemeinden können alle oder bestimmte Wohnungen auf ihrem Gebiet mit der administrativen
+
+Wohnungsnummer beschriften. [Fassung vom 1. 7. 2009]
 2 Das Nummerierungsschema sowie die Ausgestaltung und Platzierung der Nummernschilder richten sich
 
 nach den Empfehlungen des Bundesamtes für Statistik.
 3 Die Wohnungseigentümerinnen und -eigentümer sowie die Bewohnerinnen und Bewohner sind
 
 verpflichtet, den mit der Beschriftung beauftragten Personen bis vor die Wohnungstür Zugang zu
+
 gewähren und ihnen über Namen und Vornamen der wohnhaften Personen Auskunft zu erteilen.
 4 Sie sind verpflichtet, beschädigte oder entfernte Nummernschilder der Gemeinde zu melden.
 
@@ -307,7 +323,6 @@ Register richtet sich nach der Gemeindegesetzgebung.
 3. Zentrale Personenverwaltung (ZPV)
 Art. 17
 Führung der ZPV-Nummer
-
 1 Die folgenden Register führen die ZPV-Nummer:
 
 a
@@ -347,8 +362,7 @@ Personendaten aus der ZPV und übermitteln Änderungen von Personendaten im Meld
 ZPV:
 a
 
-die Finanzinformationssysteme der Kantonsverwaltung und der kantonalen öffentlich-rechtlichen
-Anstalten,
+... [Aufgehoben am 1. 7. 2009]
 
 b
 
@@ -394,7 +408,12 @@ die Anwendungen der Betreibungs- und Konkursämter,
 
 g
 
-das Informationssystem Ausweisschriften des Pass- und Identitätskartendienstes.
+das Informationssystem Ausweisschriften des Pass- und Identitätskartendienstes,
+
+h
+
+die Finanzinformationssysteme der Kantonsverwaltung und der kantonalen öffentlich-rechtlichen
+Anstalten. [Eingefügt am 1. 7. 2009]
 
 3 Die folgenden Stellen können zur Erfüllung ihrer gesetzlichen Aufgaben im Abrufverfahren
 
@@ -427,7 +446,6 @@ Schulen mit privater Trägerschaft, denen Aufgaben gemäss der Berufsbildungsges
 übertragen sind.
 
 Art. 19
-
 Formen und Kosten der Nutzung der ZPV
 1 Die Nutzung der ZPV erfolgt
 
@@ -492,6 +510,7 @@ Umfang ihrer Berechtigung und ihrer Anfrage.
 
 auf ihre Plausibilität. Bei Anzeichen von Missbrauch sperrt es den Datenabruf durch das betreffende
 Benutzerkonto bis zum Nachweis der Berechtigung der anfragenden Stelle.
+
 4. Aufgaben des KAIO
 4.1 Im Allgemeinen
 Art. 22
@@ -582,6 +601,7 @@ Fachliche Weisungen
 1 Das KAIO erlässt die für die Harmonisierung der kantonalen Register notwendigen fachlichen
 
 Weisungen.
+
 2 Es legt die Anforderungen für die Bearbeitung von Daten auf der GERES-Plattform und der ZPV fest.
 3 Es definiert die Schnittstellenspezifikation für die GERES-Plattform und bestimmt die Versionen dieser
 
@@ -597,7 +617,6 @@ Grundsatz
 1 Das KAIO prüft und zertifiziert auf schriftlichen Antrag hin Softwareschnittstellen für die Übermittlung von
 
 Daten auf die GERES-Plattform.
-
 2 Die Antragstellerinnen und Antragsteller sind zur Mitwirkung an der Prüfung verpflichtet.
 3 Die Zertifizierung bestätigt, dass die geprüfte Version der Schnittstelle für die Datenübermittlung auf die
 
@@ -673,7 +692,6 @@ Kosten
 
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV [BSG 154.21]) erheben, wenn
 ihm im Zusammenhang mit der Erteilung oder dem Entzug der Zertifizierung ein besonderer Aufwand
-
 entsteht, den die Antragstellenden zu vertreten haben, namentlich wegen unzureichender Mitwirkung.
 4.3 Verfügungen
 Art. 31
@@ -726,7 +744,8 @@ Aufenthalt der Schweizer (VNA [BSG 122.161]),
 b
 
 Artikel 14a und 14b der Verordnung vom 19. Juli 1972 über Aufenthalt und Niederlassung der
-Ausländer [BSG 122.21].
+Ausländer [Aufgehoben durch EinführungsV vom 14. 10. 2009 zum Ausländer - und zum Asylgesetz,
+BSG 122.201].
 
 Art. 33
 Übertragung von Computern
@@ -737,7 +756,9 @@ Art. 34
 Weitere Übergangsbestimmungen
 1 Das KAIO hebt GERES- und ZPV-Benutzerkonti, die beim Inkrafttreten dieser Verordnung bereits
 
-bestehen, frühestens am 1. Januar 2009 und spätestens am 1. März 2009 auf,
+bestehen, frühestens am 1. Januar 2009 und spätestens am 31. Dezember 2009 auf, [Fassung vom 1. 7.
+2009]
+
 a
 
 soweit sie mit den Berechtigungen gemäss Anhang 1 bis 3 unvereinbar sind oder
@@ -750,15 +771,21 @@ die betreffenden Konti abstützen lassen.
 2 Das KAIO und die betroffenen Stellen richten die Nummernführung gemäss Artikel 17 sowie den
 
 Datenaustausch gemäss Artikel 14 und 18 Absatz 1 und 2 bis spätestens am 1. Januar 2011 ein.
-3 Die bestehenden Vereinbarungen über die Nutzung des BEWAN durch Stellen ausserhalb der
+3 Das KAIO beginnt mit den Datenlieferungen gemäss Artikel 13 bis spätestens am 31. März 2010.
+
+[Fassung vom 1. 7. 2009]
+4 Die bestehenden Vereinbarungen über die Nutzung des BEWAN durch Stellen ausserhalb der
 
 Kantonsverwaltung werden mit der Verfügung der Zugangsbedingungen (Art. 10 Abs. 2) aufgehoben.
+[Entspricht dem bisherigen Absatz 3]
+5 Die Identifikation gemäss Artikel 21 Absatz 1 Buchstabe a kann bis zum 31. Januar 2014 auch anhand
+
+der Kombination von Vorname, Name und Geburtsdatum erfolgen. [Eingefügt am 1. 7. 2009]
 Art. 35
 Umsetzungsberichterstattung durch die Gemeinden
 1 Die Gemeinden melden dem KAIO zuhanden des Bundesamtes für Statistik alle drei Monate, erstmals
 
 am 1. Juli 2008,
-
 a
 
 wie der Stand der Nachführung und Bereinigung der Daten im GWR, im Einwohnerregister und in
@@ -782,7 +809,8 @@ Art. 36
 Folgende Erlasse werden geändert:
 1. Verordnung vom 18. Juni 1986 über Niederlassung und Aufenthalt der Schweizer (VNA [BSG
 122.161]):
-2. Verordnung vom 19. Juli 1972 über Aufenthalt und Niederlassung der Ausländer [BSG 122.21]:
+2. Verordnung vom 19. Juli 1972 über Aufenthalt und Niederlassung der Ausländer [Aufgehoben
+durch EinführungsV vom 14. 10. 2009 zum Ausländer - und zum Asylgesetz, BSG 122.201]:
 3. Verordnung vom 10. Dezember 1980 über das Stimmregister [BSG 141.113]:
 4. Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Finanzdirektion
 (Organisationsverordnung FIN, OrV FIN [BSG 152.221.171]):
@@ -796,6 +824,7 @@ Art. 38
 Inkrafttreten
 Diese Verordnung tritt am 1. Juni 2008 in Kraft.
 Bern, 12. März 2008
+
 Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
@@ -826,6 +855,10 @@ L
 L
 
 L
+
+7
+
+8
 
 1.
 
@@ -888,8 +921,6 @@ L
 
 L
 
-7
-
 1.1.5
 
 Geburtsjahr (JJJJ)
@@ -920,13 +951,15 @@ L
 
 L
 
-1.1.7
+L
 
 Amtlicher Name
 
 M
 
 M
+
+L
 
 L
 
@@ -949,7 +982,10 @@ L
 
 1.1.9
 
-Datum der Änderung des Nachnamens M
+Datum der Änderung des
+Nachnamens
+
+M
 
 M
 
@@ -1019,7 +1055,8 @@ L
 
 1.1.15
 
-Datum der Änderung der Konfession
+Datum der Änderung der
+Konfession
 
 M
 
@@ -1040,6 +1077,44 @@ M
 M
 
 L
+
+L
+
+L
+
+[Fassung
+vom 1. 7.
+2009]
+
+L
+
+[Fassung
+vom 1. 7.
+2009]
+
+[Fassung
+vom 1. 7.
+2009]
+
+1.1.7
+[Fassung
+vom 1. 7.
+2009]
+
+L
+L
+
+L
+
+L
+
+[Fassung
+vom 1. 7.
+2009]
+
+[Fassung
+vom 1. 7.
+2009]
 
 L
 
@@ -1083,7 +1158,13 @@ M
 
 L
 
-1.1.20
+L
+
+L
+
+L
+
+L
 
 Datum der Änderung der
 Staatsangehörigkeit
@@ -1092,13 +1173,29 @@ M
 
 M
 
-1.1.21
+L
+
+L
+
+L
+
+L
+
+L
 
 Todesdatum
 
 M
 
 M
+
+L
+
+L
+
+L
+
+L
 
 L
 
@@ -1109,6 +1206,10 @@ Todesort
 M
 
 M
+
+L
+
+L
 
 L
 
@@ -1142,8 +1243,8 @@ L
 
 1.1.25
 
-Auflösungsgrund (einer eingetragener
-Partnerschaft)
+Auflösungsgrund (einer
+eingetragener Partnerschaft)
 
 M
 
@@ -1182,7 +1283,10 @@ L
 
 1.1.28
 
-Datum der letzten Zivilstandsänderung M
+Datum der letzten
+Zivilstandsänderung
+
+M
 
 M
 
@@ -1202,8 +1306,8 @@ M
 
 1.2
 
-Adressdaten einer niedergelassenen
-Person
+Adressdaten einer
+niedergelassenen Person
 
 1.2.1
 
@@ -1217,18 +1321,51 @@ L
 
 L
 
+administrative Wohnungsnummer M
+
+M
+
+L
+
+L
+
+L
+
+[Fassung
+vom 1. 7.
+2009]
+
+1.1.20
+[Fassung
+vom 1. 7.
+2009]
+
+1.1.21
+[Fassung
+vom 1. 7.
+2009]
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+[Fassung
+vom 1. 7.
+2009]
+
 1.2.2
 
-Wohnungsnummer der
-Einwohnerkontrolle
-
-M
-
-M
-
-L
-
-L
+[Fassung vom 1. 7. 2009]
 
 1.2.3
 
@@ -1282,48 +1419,13 @@ L
 
 1.3.2
 
-Erwerbsart (Landwirt / unselbständig /
-selbstständig / erwerbslos)
+Erwerbsart (Landwirt /
+unselbständig / selbstständig /
+erwerbslos)
 
 M
 
 M
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
 
 L
 
@@ -1338,10 +1440,6 @@ Berufsbezeichnung
 M
 
 M
-
-L
-
-L
 
 L
 
@@ -1362,7 +1460,8 @@ L
 
 1.3.5
 
-Gültigkeitsperiode des Haupterwerbs
+Gültigkeitsperiode des
+Haupterwerbs
 
 M
 
@@ -1373,6 +1472,12 @@ L
 L
 
 L
+
+L
+
+[Fassung
+vom 1. 7.
+2009]
 
 1.3.6
 
@@ -1409,10 +1514,13 @@ L
 1.4.2
 
 Erwerbsart (Landwirt/
-M
-unselbständig/selbstständig/erwerbslos)
+unselbstständig/selbstständig/erwerbslos)
 
 M
+
+M
+
+L
 
 L
 
@@ -1425,8 +1533,6 @@ Berufsbezeichnung
 M
 
 M
-
-L
 
 L
 
@@ -1447,7 +1553,8 @@ L
 
 1.4.5
 
-Gültigkeitsperiode des Nebenerwerbs
+Gültigkeitsperiode des
+Nebenerwerbs
 
 M
 
@@ -1547,9 +1654,10 @@ Bürgerrechtsangaben
 1.6.1
 
 Nummer des Bundesamtes für
+Flüchtlinge (nur ausländische
+Personen mit N-, S-, und FBewilligungen)
+
 M
-Flüchtlinge (nur ausländische Personen
-mit N-, S-, und F-Bewilligungen)
 
 M
 
@@ -1559,8 +1667,8 @@ L
 
 1.6.2
 
-Kantonale Referenznummer gemäss
-Aufenthaltsgesuch
+Kantonale Referenznummer
+gemäss Aufenthaltsgesuch
 
 M
 
@@ -1572,8 +1680,8 @@ L
 
 1.6.3
 
-Städtische Referenznummer (nur der
-Städte Bern und Thun)
+Städtische Referenznummer (nur
+der Städte Bern und Thun)
 
 M
 
@@ -1597,7 +1705,8 @@ L
 
 1.6.5
 
-Datum der Ausstellung des Ausweises
+Datum der Ausstellung des
+Ausweises
 
 M
 
@@ -1609,9 +1718,7 @@ L
 
 1.6.6
 
-Datum des Verfalls des Ausweises
-
-M
+Datum des Verfalls des Ausweises M
 
 M
 
@@ -1621,7 +1728,8 @@ L
 
 1.6.7
 
-Ausländerkategorie (Ausweis A, B, etc.) M
+Ausländerkategorie (Ausweis A, B, M
+etc.)
 
 M
 
@@ -1633,7 +1741,10 @@ L
 
 1.6.8
 
-Datum der Ausstellung der Bewilligung M
+Datum der Ausstellung der
+Bewilligung
+
+M
 
 M
 
@@ -1698,6 +1809,20 @@ L
 
 L
 
+[Fassung
+vom 1. 7.
+2009]
+
+L
+
+L
+
+L
+
+L
+
+L
+
 1.6.13
 
 Heimatorte
@@ -1705,14 +1830,6 @@ Heimatorte
 M
 
 M
-
-L
-
-L
-
-L
-
-L
 
 L
 
@@ -1739,8 +1856,8 @@ L
 
 1.6.15
 
-Weitere Angaben zum Heimatort (z.B.
-Burgergemeinde)
+Weitere Angaben zum Heimatort
+(z.B. Burgergemeinde)
 
 M
 
@@ -1754,7 +1871,8 @@ L
 
 1.6.16
 
-Adresssperre (Art. 13 Abs. 3 KDSG)
+Adresssperre (Art. 13 Abs. 3
+KDSG)
 
 M
 
@@ -1770,7 +1888,10 @@ L
 
 1.6.17
 
-Auskunftssperre (Art. 1 3 Abs. 1 KDSG) M
+Auskunftssperre (Art. 1 3 Abs. 1
+KDSG)
+
+M
 
 M
 
@@ -1906,10 +2027,9 @@ L
 1.6.27
 
 Steuerpflicht (normale
+M
 Steuerpflicht/quellensteuerpflichtig/
 keine Steuerpflicht)
-
-M
 
 M
 
@@ -1921,7 +2041,8 @@ L
 
 1.6.28
 
-Datum Gültig ab Zugehörigkeit Familie
+Datum Gültig ab Zugehörigkeit
+Familie
 
 M
 
@@ -1935,8 +2056,8 @@ L
 
 1.6.29
 
-Versichertennummer nach AHVG des
-Familienoberhauptes
+Versichertennummer nach AHVG
+des Familienoberhauptes
 
 M
 
@@ -1960,7 +2081,10 @@ M
 
 1.6.31
 
-ZPV-Nummer des Familienoberhauptes M
+ZPV-Nummer des
+Familienoberhauptes
+
+M
 
 M
 
@@ -1975,8 +2099,8 @@ M
 
 1.6.33
 
-Versichertennummer nach AHVG des
-Haushaltsvorstandes
+Versichertennummer nach AHVG
+des Haushaltsvorstandes
 
 M
 
@@ -1994,11 +2118,12 @@ M
 
 1.6.35
 
-ZPV-Nummer des Haushaltsvorstandes M
+ZPV-Nummer des
+Haushaltsvorstandes
 
 M
 
-L
+M
 
 1.7
 
@@ -2008,7 +2133,38 @@ Umzug/Wegzug/Zuzug
 
 Umzug
 
+[Fassung
+vom 1. 7.
+2009]
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+
 1.7.1.1
+[Fassung
+vom 1. 7.
+2009]
+
+1.7.1.2
 
 Adresstyp Umzug
 (Niederlassungsadresse/
@@ -2026,7 +2182,7 @@ L
 
 L
 
-1.7.1.2
+L
 
 Umzugsdatum
 
@@ -2042,6 +2198,18 @@ L
 
 L
 
+L
+
+L
+
+L
+
+L
+
+[Fassung
+vom 1. 7.
+2009]
+
 1.7.2
 
 Wegzug
@@ -2055,12 +2223,6 @@ M
 M
 
 L
-
-L
-
-L
-
-1.7.2.2
 
 Wegzugsdatum
 
@@ -2076,7 +2238,7 @@ L
 
 L
 
-1.7.2.3
+L
 
 Zielgemeinde
 
@@ -2094,25 +2256,10 @@ L
 
 L
 
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-L
-
-L
-
 1.7.2.4
 
-Verwaltungsabteilung der Gemeinde
+Verwaltungsabteilung der
+Gemeinde
 
 M
 
@@ -2137,8 +2284,6 @@ L
 L
 
 L
-
-1.7.2.6
 
 Zielstaat
 
@@ -2188,7 +2333,7 @@ L
 
 L
 
-1.7.3.2
+L
 
 Zuzugsdatum
 
@@ -2204,7 +2349,7 @@ L
 
 L
 
-1.7.3.3
+L
 
 Herkunftsgemeinde
 
@@ -2220,7 +2365,7 @@ L
 
 L
 
-1.7.3.4
+L
 
 Zuzugskanton
 
@@ -2236,7 +2381,7 @@ L
 
 L
 
-1.7.3.5
+L
 
 Herkunftsstaat
 
@@ -2252,7 +2397,7 @@ L
 
 L
 
-1.7.3.6
+L
 
 Herkunftsort Ausland
 
@@ -2267,6 +2412,60 @@ L
 L
 
 L
+
+[Fassung
+vom 1. 7.
+2009]
+
+1.7.2.2
+[Fassung
+vom 1. 7.
+2009]
+
+1.7.2.3
+[Fassung
+vom 1. 7.
+2009]
+
+L
+
+[Fassung
+vom 1. 7.
+2009]
+
+1.7.2.6
+
+L
+
+[Fassung
+vom 1. 7.
+2009]
+
+[Fassung
+vom 1. 7.
+2009]
+
+1.7.3.2
+[Fassung
+vom 1. 7.
+2009]
+
+1.7.3.3
+[Fassung
+vom 1. 7.
+2009]
+
+1.7.3.4
+[Fassung
+vom 1. 7.
+2009]
+
+1.7.3.5
+[Fassung
+vom 1. 7.
+2009]
+
+1.7.3.6
 
 2.
 
@@ -2347,8 +2546,8 @@ L
 
 3.
 
-Angaben zur Beziehung zu anderen
-Personen
+Angaben zur Beziehung zu
+anderen Personen
 
 3.1
 
@@ -2474,16 +2673,17 @@ L
 
 3.1.11
 
-Wohnungsnummer der
-Einwohnerkontrolle
-
-M
+administrative Wohnungsnummer M
 
 M
 
 L
 
 L
+
+L
+
+[Fassung vom 1. 7. 2009]
 
 3.1.12
 
@@ -2529,8 +2729,6 @@ M
 
 L
 
-L
-
 3.1.16
 
 Identifikationsnummer der
@@ -2545,7 +2743,8 @@ L
 
 3.1.17
 
-ZPV-Nummer des neuen Elternteils
+ZPV-Nummer des neuen
+Elternteils
 
 M
 
@@ -2557,12 +2756,13 @@ L
 
 3.2
 
-Angaben zum Sorgerechtsinhaber
+Angaben zum
+Sorgerechtsinhaber
 
 3.2.1
 
-Versichertennummer nach AHVG des
-Adoptivkindes
+Versichertennummer nach AHVG
+des Adoptivkindes
 
 M
 
@@ -2699,18 +2899,17 @@ L
 
 3.2.11
 
-Wohnungsnummer der
-Einwohnerkontrolle
+administrative Wohnungsnummer M
 
 M
 
-M
-
 L
 
 L
 
 L
+
+[Fassung vom 1. 7. 2009]
 
 3.2.12
 
@@ -2845,8 +3044,8 @@ L
 
 3.3.7
 
-Gemeindenummer des Bundesamtes
-für Statistik
+Gemeindenummer des
+Bundesamtes für Statistik
 
 M
 
@@ -2926,18 +3125,19 @@ L
 
 3.3.13
 
-Wohnungsnummer der
-Einwohnerkontrolle
+administrative Wohnungsnummer M
 
 M
 
-M
-
 L
 
 L
 
 L
+
+L
+
+[Fassung vom 1. 7. 2009]
 
 3.3.14
 
@@ -2951,8 +3151,6 @@ L
 
 L
 
-L
-
 3.3.15
 
 Land
@@ -2960,10 +3158,6 @@ Land
 M
 
 M
-
-L
-
-L
 
 L
 
@@ -3061,27 +3255,37 @@ L
 
 L
 
+L
+
+L
+L
+
+L
+
 3.3.24
 
-Datum der letzten Zivilstandsänderung M
+Datum der letzten
+Zivilstandsänderung
+
+M
 
 M
 
 L
 
-L
-
 3.4
 
-Angaben zu vormundschaftlichen
-Organen
+Angaben zu
+vormundschaftlichen Organen
 
 3.4.1
 
-Vormundschaftliche Angaben im
-Allgemeinen
+Vormundschaftliche Angaben
+im Allgemeinen
 
 3.4.1.1
+
+L
 
 Versichertennummer nach AHVG
 
@@ -3130,9 +3334,8 @@ L
 3.4.1.5
 
 Gültigkeitsperiode der
-vormundschaftlichen Massnahme
-
 M
+vormundschaftlichen Massnahme
 
 M
 
@@ -3156,9 +3359,8 @@ L
 3.4.1.7
 
 Artikel des ZGB der
-vormundschaftlichen Massnahme
-
 M
+vormundschaftlichen Massnahme
 
 M
 
@@ -3257,18 +3459,19 @@ L
 
 3.4.2.7
 
-Wohnungsnummer der
-Einwohnerkontrolle
+administrative Wohnungsnummer M
 
 M
 
-M
-
 L
 
 L
 
 L
+
+L
+
+[Fassung vom 1. 7. 2009]
 
 3.4.2.8
 
@@ -3320,13 +3523,8 @@ L
 
 3.4.3
 
-Angaben zur vormundschaftlichen
-Behörde
-
-L
-L
-
-L
+Angaben zur
+vormundschaftlichen Behörde
 
 3.4.3.1
 
@@ -3456,18 +3654,17 @@ L
 
 3.4.3.10
 
-Wohnungsnummer der
-Einwohnerkontrolle
+administrative Wohnungsnummer M
 
 M
 
-M
-
 L
 
 L
 
 L
+
+[Fassung vom 1. 7. 2009]
 
 3.4.3.11
 
@@ -3519,18 +3716,18 @@ L
 
 3.5
 
-Angaben zu einer Kontaktperson
-(Vertretung)
+Angaben zu einer
+Kontaktperson (Vertretung)
 
 3.5.1
 
-Kontaktperson Natürliche Person
-(Vertretung)
+Kontaktperson Natürliche
+Person (Vertretung)
 
 3.5.1.1
 
-Versichertennummer nach AHVG der
-Kontaktperson
+Versichertennummer nach AHVG
+der Kontaktperson
 
 M
 
@@ -3541,7 +3738,8 @@ L
 3.5.1.2
 
 Identifikationsnummer der
-Einwohnerkontrolle der Kontaktperson
+Einwohnerkontrolle der
+Kontaktperson
 
 M
 
@@ -3645,8 +3843,8 @@ L
 
 3.5.2
 
-Kontaktperson Juristische Person
-oder Körperschaften,
+Kontaktperson Juristische
+Person oder Körperschaften,
 Personengemeinschaften und
 Einzelfirmen (Vertretung)
 
@@ -3666,12 +3864,16 @@ L
 
 3.5.2.2
 
-Stammnummer der kommunalen und
-kantonalen Register
+Versichertennummer nach AHVG
+der Kontaktperson
 
 M
 
 M
+
+L
+
+L
 
 L
 
@@ -3682,6 +3884,10 @@ Bezeichnung der Behörde
 M
 
 M
+
+L
+
+L
 
 L
 
@@ -3751,18 +3957,6 @@ L
 
 L
 
-L
-
-L
-L
-
-L
-
-L
-L
-
-L
-
 3.5.2.9
 
 Postleitzahl
@@ -3793,18 +3987,28 @@ L
 
 3.5.2.11
 
-Wohnungsnummer der
-Einwohnerkontrolle
+administrative Wohnungsnummer M
 
 M
 
-M
-
 L
 
 L
 
 L
+
+[Fassung
+vom 1. 7.
+2009]
+
+L
+
+L
+L
+
+L
+
+[Fassung vom 1. 7. 2009]
 
 3.5.2.12
 
@@ -3826,15 +4030,19 @@ M
 
 L
 
-L
-
 4.
 
 Zustelladresse
 
+L
+L
+
+L
+
 4.1
 
-Adresstyp (Postfach/Zustelladresse)
+Adresstyp
+(Postfach/Zustelladresse)
 
 M
 
@@ -3850,8 +4058,8 @@ Zustelladresse (Postfach)
 
 4.2.1
 
-Gültigkeitsperiode der Zustelladresse
-(Postfach)
+Gültigkeitsperiode der
+Zustelladresse (Postfach)
 
 M
 
@@ -3903,7 +4111,8 @@ Zustelladresse
 
 4.3.1
 
-Gültigkeitsperiode der Zustelladresse
+Gültigkeitsperiode der
+Zustelladresse
 
 M
 
@@ -3987,18 +4196,17 @@ L
 
 4.3.7
 
-Wohnungsnummer der
-Einwohnerkontrolle
+administrative Wohnungsnummer M
 
 M
 
-M
-
 L
 
 L
 
 L
+
+[Fassung vom 1. 7. 2009]
 
 4.3.8
 
@@ -4076,6 +4284,11 @@ M
 
 M
 
+L
+L
+
+L
+
 Legende:
 M: Lese- und Schreibberechtigung
 L: Nur Leseberechtigung
@@ -4085,19 +4298,12 @@ Behörden:
 3. Steuerbehörde einer bernischen Gemeinde
 4. Steuerverwaltung des Kantons Bern
 5. Ausgleichskasse des Kantons Bern
-
-L
-L
-
-L
-L
-
-L
-
 6. Burgergemeinden und bürgerliche Korporationen gemäss Artikel 14 Buchstabe c
 7. Pass- und Identitätskartendienst der Polizei- und Militärdirektion
+8. Amt für Bevölkerungsschutz, Sport und Militär (BSM) [Eingefügt am 1. 7. 2009]
 Anhang 2
 zu Artikel 2, 3 und 34
+
 ZPV-Profile
 Nr.
 
@@ -4462,12 +4668,6 @@ L
 
 M
 
-L
-
-L
-
-9
-
 1.2.17
 
 Zivilstand
@@ -4494,15 +4694,38 @@ L
 
 L
 
-L
-
 M
 
 1.2.19
 
+Nummer des früheren
+L
+Zentralen Ausländerregisters
+des Bundes
+
+L
+
+L
+
+L
+
+M
+
+[Fassung
+vom 1. 7.
+2009]
+
+L
+
+L
+
+L
+
+9
+
+1.2.20
+
 Gültigkeitsperiode der
-personenrechtlichen und
-generellen Daten
 
 L
 
@@ -4515,6 +4738,12 @@ L
 L
 
 M
+
+[Entspricht personenrechtlichen und
+der
+generellen Daten
+bisherigen
+Ziffer 1.2.19]
 
 1.3
 
@@ -4833,14 +5062,6 @@ L
 Firmenidentifikationsnummer
 (HR-ID/CH)
 
-L
-
-L
-
-L
-
-M
-
 1.4.11
 
 Gültigkeitsperiode der
@@ -4848,16 +5069,6 @@ L
 Angaben zu Körperschaften,
 Personengemeinschaften und
 Einzelfirmen
-
-L
-
-L
-
-L
-
-L
-
-M
 
 2.
 
@@ -4876,20 +5087,12 @@ Strassenbezeichnung,
 Hausnummer, Postleitzahl,
 Ort)
 
-L
-
-L
-
-L
-
-L
-
-M
-
 2.1.2
 
-Wohnungsnummer der
-Einwohnerkontrolle
+administrative
+Wohnungsnummer [Fassung
+
+L
 
 L
 
@@ -4898,6 +5101,36 @@ L
 L
 
 M
+
+L
+
+L
+
+L
+
+L
+
+M
+
+L
+
+L
+
+L
+
+L
+
+M
+
+L
+
+L
+
+L
+
+M
+
+vom 1. 7. 2009]
 
 2.1.3
 
@@ -5006,8 +5239,8 @@ M
 
 2.2.4
 
-Wohnungsnummer der
-Einwohnerkontrolle
+administrative
+Wohnungsnummer [Fassung
 
 L
 
@@ -5016,6 +5249,16 @@ L
 L
 
 M
+
+L
+
+L
+
+L
+
+M
+
+vom 1. 7. 2009]
 
 2.2.5
 
@@ -5024,14 +5267,6 @@ Postleitzahl
 L
 
 L
-
-L
-
-L
-
-L
-
-M
 
 2.2.6
 
@@ -5155,14 +5390,18 @@ M
 
 2.3.2
 
-Wohnungsnummer der
-Einwohnerkontrolle
+administrative
+Wohnungsnummer [Fassung
 
 L
 
 L
 
 L
+
+M
+
+vom 1. 7. 2009]
 
 M
 
@@ -5210,10 +5449,6 @@ L
 L
 
 L
-
-L
-
-M
 
 L
 
@@ -5294,8 +5529,8 @@ M
 
 2.4.4
 
-Wohnungsnummer der
-Einwohnerkontrolle
+administrative
+Wohnungsnummer [Fassung
 
 L
 
@@ -5305,15 +5540,19 @@ L
 
 M
 
+L
+
+L
+
+L
+
+M
+
+vom 1. 7. 2009]
+
 2.4.5
 
 Postleitzahl
-
-L
-
-L
-
-L
 
 L
 
@@ -5550,6 +5789,8 @@ Personen, Körperschaften
 und
 Personengemeinschaften
 
+M
+
 2.6.1
 
 Elektronische Adresse (EMail/Telefon/Fax)
@@ -5593,10 +5834,6 @@ L
 
 M
 
-M
-
-M
-
 3.
 
 Kontodaten für natürliche
@@ -5616,54 +5853,77 @@ L
 
 L
 
+L
+
+L
+
+M
+
+L
+
 3.1.2
 
 Bankkontonummer
 
 L
 
+L
+
+L
+
+L
+
+M
+
+L
+
 3.1.3
+
+International Bank Account
+Number (IBAN)
+
+L
+
+L
+
+L
 
 Gültigkeitsperiode der
 Bankkontodaten
+
+L
+
+L
+
+L
+
+L
+
+M
+
+L
+
+[Fassung
+vom 1. 7.
+2009]
+
+3.1.4
+[Entspricht
+der
+bisherigen
+Ziffer 3.1.3]
+
+M
+
+L
+
+M
 
 3.2
 
 Postkonto
 
 3.2.1
-
-M
-
-L
-
-L
-
-M
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
 
 Checkamt der Post (ersten
 zwei Ziffern der Postleitzahl
@@ -5928,40 +6188,6 @@ beco Berner Wirtschaft
 
 L
 
-2.2.1
-
-Tourismus und
-Regionalentwicklung
-(TouReg) *
-
-L
-
-3.
-
-Gesundheits- und
-Fürsorgedirektion (GEF)
-
-L
-
-3.1
-
-Regionale Spitalzentren
-
-L
-
-3.2
-
-Inselspital
-
-L
-
-4.
-
-Justiz-, Gemeinde- und
-Kirchendirektion (JGK)
-
-L
-
 1
 
 2
@@ -5969,8 +6195,6 @@ L
 3
 
 4
-
-L
 
 L
 
@@ -5983,6 +6207,44 @@ L
 8
 
 9
+
+2.2.1
+
+Tourismus und
+Regionalentwicklung
+(TouReg) *
+
+L
+
+L
+
+3.
+
+Gesundheits- und
+Fürsorgedirektion (GEF)
+
+L
+
+3.1
+
+Regionale Spitalzentren *
+
+L
+
+L
+
+Inselspital *
+
+L
+
+L
+
+4.
+
+Justiz-, Gemeinde- und
+Kirchendirektion (JGK)
+
+L
 
 4.1
 
@@ -6039,6 +6301,17 @@ L
 Amt für Bevölkerungsschutz, L
 Sport und Militär (BSM) *
 
+L
+
+5.4
+
+Strassenverkehrs- und
+Schifffahrtsamt (SVSA) *
+
+L
+
+L
+
 6.
 
 Finanzdirektion (FIN)
@@ -6051,21 +6324,49 @@ Steuerverwaltung (SV)
 
 L
 
-L
-
 6.1.1
 
 Abteilung Finanzen
 
-L
-
-L
-
-M
-
-M
-
 6.1.2
+6.1.3
+
+[Fassung
+vom 1. 7.
+2009]
+
+3.2
+[Fassung
+vom 1. 7.
+2009]
+
+[Eingefügt
+am 1. 7.
+2009]
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+M
+
+M
+
+L
+
+L
+
+M
+
+M
 
 Abteilung Bezug
 
@@ -6077,9 +6378,7 @@ M
 
 M
 
-6.1.3
-
-Inkassostellen (inkl. Städte)
+Inkassostellen
 
 L
 
@@ -6088,8 +6387,23 @@ L
 M
 
 M
+
+[Fassung
+vom 1. 7.
+2009]
+
+[Fassung
+vom 1. 7.
+2009]
 
 6.1.4
+
+Abteilung
+Veranlagungsunterstützung
+
+L
+
+L
 
 Dienstleistungserbringer im
 Auftragsverhältnis
@@ -6172,43 +6486,6 @@ L
 
 L
 
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-
-L
-
-M
-
-M
-
-M
-
-M
-
-L
-L
-
-L
-
-L
-
-M
-
-M
-
 8.4
 
 Liegenschaftsverwaltung
@@ -6260,11 +6537,14 @@ L
 Gerichtsbehörden nach Art. 1 L
 GOG [Gesetz über die
 
-L
+[Fassung
+vom 1. 7.
+2009]
 
-M
-
-L
+6.1.5
+[Eingefügt
+am 1. 7.
+2009]
 
 Organisation der
 Gerichtsbehörden in Zivil- und
@@ -6282,6 +6562,41 @@ L
 Staatsanwaltschaft
 
 L
+
+L
+
+M
+
+L
+
+L
+
+M
+
+M
+
+M
+
+M
+
+M
+
+L
+L
+
+L
+
+M
+
+L
+
+L
+
+M
+
+L
+
+M
 
 11.
 
@@ -6324,6 +6639,19 @@ M
 
 M
 
+11.1.3
+
+Steuerbehörden der Städte
+Bern, Biel und Thun
+
+L
+
+L
+
+M
+
+M
+
 11.2
 
 Burgergemeinden und
@@ -6331,12 +6659,31 @@ bürgerliche Korporationen
 
 L
 
-11.3
+11.2.1
+
+Burgergemeinden gemäss
+Artikel 14 Buchstabe c
+
+L
 
 Kirchgemeinden der
 Landeskirchen und
 Gemeinden öffentlichrechtlich anerkannter
 Religionsgemeinschaften
+
+L
+
+[Eingefügt
+am 1. 7.
+2009]
+
+[Eingefügt
+am 1. 7.
+2009]
+
+11.3
+
+M
 
 L
 
@@ -6394,10 +6741,13 @@ von Wohnungen des
 Amtes für Grundstücke
 und Gebäude (AGG)
 
+Zivilstand
+
 Anhang 5
 12.3.2008 V
 BAG 08–40, in Kraft am 1. 6. 2008
-
-Zivilstand
+Änderungen
+1.7.2009 V
+BAG 09–81, in Kraft am 1. 10. 2009
 
 AGG

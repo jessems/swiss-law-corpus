@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.051"
 title: "Verordnung über die Harmonisierung amtlicher Register"
 lang: "fr"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/131260/fr"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/131274/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23339"
 format: "pdf"
 ---
@@ -181,9 +181,10 @@ a
 
 tous les services qui utilisent BEWAN paient 1000 francs pour la mise en exploitation de l’accès.
 Pour les communes municipales et les communes bourgeoises visées à l’article 14, lettre c,
-l’accès à BEWAN est au surplus gratuit dans les limites du volume de prestations normal fixé par
-l’OIO. Tous les autres services qui utilisent BEWAN supportent l’ensemble des coûts de revient
-occasionnés au canton par cette utilisation;
+l’accès à BEWAN est au surplus gratuit via un raccordement et dans les limites du volume de
+prestations normal fixé par l’OIO. Tous les coûts de revient occasionnés au canton par des
+raccordements supplémentaires ou par l’utilisation de BEWAN par d’autres services doivent être
+remboursés; [Teneur du 1. 7. 2009]
 
 b
 
@@ -231,7 +232,6 @@ fournissent ces données.
 3 La décision précise les données à communiquer, le groupe de personnes concerné ainsi que la forme et
 
 la périodicité du transfert de données.
-
 4 Lorsqu’un service industriel ne fournit pas les données exigées, la commune peut, en plus d’autres
 
 mesures de contrainte administrative, percevoir auprès de celui-ci des émoluments dépendant du montant
@@ -294,11 +294,24 @@ d
 le Service des documents d’identité de la Direction de la police et des affaires militaires pour
 délivrer ces documents.
 
-2.4 Numérotation physique des logements
-Art. 15
-1 Les communes peuvent faire placer un numéro sur tous les logements se trouvant sur leur territoire ou
+2.4 Numéro de logement [Teneur du 1. 7. 2009]
+Art. 14a [Introduit le 1. 7. 2009]
+Numéro administratif de logement
+1 Les communes peuvent attribuer un numéro administratif de logement et le gérer dans le registre des
 
-seulement sur certains. Elles peuvent mandater des entités privées pour effectuer ce travail.
+habitants (contrôle des étrangers inclus).
+2 Elles transmettent ce numéro au service chargé de la tenue du RegBL en tant que «numéro de
+
+logement du canton ou de la commune», conformément à l’article 5, alinéa 2, lettre c de l’ordonnance du
+31 mai 2000 du Conseil fédéral sur le Registre fédéral des bâtiments et des logements [RS 431.841].
+3 Elles peuvent mandater des tiers pour attribuer les numéros et procéder à l’affectation de personnes aux
+
+logements qui est nécessaire pour la tenue des registres officiels.
+Art. 15
+Numérotation physique des logements [Teneur du 1. 7. 2009]
+1 Les communes peuvent faire placer le numéro administratif de logement sur tous les logements se
+
+trouvant sur leur territoire, ou sur certains seulement. [Teneur du 1. 7. 2009]
 2 Le schéma de numérotation ainsi que la conception et le placement des plaques numérotées obéissent
 
 aux recommandations de l’Office fédéral de la statistique.
@@ -313,7 +326,6 @@ numérotées.
 Art. 16
 La surveillance des communes dans le domaine de la législation sur l’harmonisation des registres officiels
 obéit à la législation sur les communes.
-
 3. Gestion centrale des personnes (GCP)
 Art. 17
 Gestion des numéros GCP
@@ -356,8 +368,7 @@ la GCP en procédure d’appel et annoncent les modifications de données person
 procédure d’annonce:
 a
 
-systèmes d’informations financières de l’administration cantonale et des établissements
-cantonaux de droit public,
+... [Abrogée le 1. 7. 2009]
 
 b
 
@@ -404,7 +415,12 @@ applications des offices des poursuites et faillites,
 
 g
 
-système d’information relatif aux documents d’identité du Service des documents d’identité.
+système d’information relatif aux documents d’identité du Service des documents d’identité,
+
+h
+
+systèmes d’informations financières de l’administration cantonale et des établissements
+cantonaux de droit public. [Introduite le 1. 7. 2009]
 
 3 Les services suivants peuvent se procurer des données de la GCP en procédure d’appel pour accomplir
 
@@ -507,7 +523,6 @@ Compétences générales
 L’OIO accomplit, si nécessaire en collaboration avec d’autres services de l’administration cantonale, les
 tâches du canton qui découlent de la LReg et de ses dispositions d’exécution lorsque ces textes législatifs
 ou d’autres n’en disposent pas autrement. Ses compétences consistent en particulier à
-
 a
 
 assurer, conformément à l’article 9 LHR, la coordination, l’application des mesures
@@ -588,6 +603,7 @@ contrats.
 5 Il veille à ce que les utilisateurs et utilisatrices de la plate-forme GERES et de la GCP bénéficient d’une
 
 formation appropriée.
+
 Art. 24
 Instructions spéciales
 1 L’OIO édicte les instructions spéciales qui sont nécessaires à l’harmonisation des registres cantonaux.
@@ -601,7 +617,6 @@ technique et aux normes en vigueur aux plans technique et professionnel.
 5 Il rend les instructions au sens du présent article accessibles sur internet.
 
 4.2 Certification des interfaces des logiciels de gestion de registre des communes
-
 Art. 25
 Principe
 1 L’OIO examine et certifie, sur requête écrite, des interfaces logicielles pour le transfert de données sur la
@@ -660,6 +675,7 @@ et de lui indiquer dans quelle mesure ces changements interviennent.
 2 L’OIO peut assortir la certification d’autres charges.
 
 Art. 29
+
 Retrait et expiration
 1 L’OIO peut à tout moment retirer la certification, notamment en cas de
 
@@ -678,7 +694,6 @@ GERES.
 Art. 30
 Coût
 1 La certification est en principe gratuite.
-
 2 Les requérants et requérantes assument leurs propres frais.
 3 L’OIO peut percevoir des émoluments fixés en fonction du temps selon l’article 8 de l’ordonnance du 22
 
@@ -736,7 +751,8 @@ des Suisses (OES) [RSB 122.161],
 b
 
 articles 14a et 14b de l’ordonnance du 19 juillet 1972 sur l’établissement et le séjour des
-étrangers [RSB 122.21].
+étrangers [Abrogée par O du 14. 10. 2009 portant introduction de la loi fédérale sur l’asile et de la loi
+fédérale sur les étrangers (OiLFAE); RSB 122.201].
 
 Art. 33
 Transfert d’ordinateurs
@@ -744,10 +760,12 @@ Le canton peut laisser aux communes, gratuitement ou contre rémunération, le m
 a mis à leur disposition avant l’entrée en vigueur de la présente ordonnance pour accomplir des tâches
 dans le domaine des impôts et des registres.
 Art. 34
-Autres dispositions transitoires
-1 L’OIO ferme, au plus tôt le 1er janvier 2009 et au plus tard le 1er mars 2009, les comptes utilisateur
 
-GERES et GCP qui existent déjà à la date d’entrée en vigueur de la présente ordonnance:
+Autres dispositions transitoires
+1 L’OIO ferme, au plus tôt le 1er janvier 2009 et au plus tard le 31 décembre 2009 [Teneur du 1. 7. 2009] ,
+
+les comptes utilisateur GERES et GCP qui existent déjà à la date d’entrée en vigueur de la présente
+ordonnance:
 a
 
 s’ils sont incompatibles avec les droits d’accès définis dans les annexes 1 à 3 ou
@@ -760,11 +778,16 @@ comptes concernés puissent se fonder.
 2 L’OIO et les services concernés mettent en place le 1er janvier 2011 au plus tard la gestion des numéros
 
 conformément à l’article 17 et l’échange des données conformément aux articles 14 et 18, alinéas 1 et 2.
-3 Les accords existants au sujet de l’utilisation de BEWAN par des services extérieurs à l’administration
+3 L’OIO commence à transmettre les données visées à l’article 13 le 31 mars 2010 au plus tard. [Teneur
 
-cantonale sont abrogés par la décision fixant les conditions d’accès (art. 10, al. 2).
+du 1. 7. 2009]
+4 Les accords existants au sujet de l’utilisation de BEWAN par des services extérieurs à l’administration
+
+cantonale sont abrogés par la décision fixant les conditions d’accès (art. 10, al. 2). [Ancien alinéa 3]
+5 L’identification prévue à l’article 21, alinéa 1, lettre a peut être également réalisée, jusqu‘au 31 janvier
+
+2014, en combinant prénom, nom et date de naissance. [Introduit le 1. 7. 2009]
 Art. 35
-
 Compte rendu des communes sur la mise en œuvre
 1 Les communes indiquent à l’OIO à l’intention de l’Office fédéral de la statistique tous les trois mois, et
 
@@ -792,8 +815,9 @@ Art. 36
 Modification d’actes législatifs
 Les actes législatifs suivants sont modifiés:
 1. Ordonnance du 18 juin 1986 sur l’établissement et le séjour des Suisses (OES): [RSB 122.161]
-2. Ordonnance du 19 juillet 1972 concernant l’établissement et le séjour des étrangers: [RSB
-122.21]
+2. Ordonnance du 19 juillet 1972 concernant l’établissement et le séjour des étrangers: [Abrogée
+par O du 14. 10. 2009 portant introduction de la loi fédérale sur l’asile et de la loi fédérale sur les
+étrangers (OiLFAE); RSB 122.201]
 
 3. Ordonnance du 10 décembre 1980 concernant le registre des électeurs (ORE): [RSB 141.113]
 4. Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la Direction des finances
@@ -807,6 +831,7 @@ financières (ordonnance sur l’harmonisation des données financières, OHDF; 
 abrogée.
 Art. 38
 Entrée en vigueur
+
 La présente ordonnance entre en vigueur le 1er juin 2008.
 Berne, le 12 mars 2008
 Au nom du Conseil-exécutif,
@@ -820,10 +845,6 @@ No
 
 Caractères
 
-Autorités
-habilitées
-1
-
 1.
 
 Données du droit de la famille
@@ -832,6 +853,14 @@ Données du droit de la famille
 
 Relation d’annonce du
 domicile principal
+
+1.1.1
+
+Numéro d’assuré au sens de la
+
+Autorités
+habilitées
+1
 
 2
 
@@ -843,24 +872,26 @@ domicile principal
 
 6
 
+M
+
+M
+
+L
+
+L
+
+L
+
+L
+
 7
 
-1.1.1
-
-Numéro d’assuré au sens de la
-LAVS
-
-M
-
-M
+8
 
 L
 
-L
-
-L
-
-L
+[Teneur du LAVS
+1. 7. 2009]
 
 1.1.2
 
@@ -892,7 +923,6 @@ L
 1.1.4
 
 Date de naissance
-(JJ.MM.AAAA)
 
 M
 
@@ -905,6 +935,15 @@ L
 L
 
 L
+
+L
+
+L
+
+L
+
+[Teneur du (JJ.MM.AAAA)
+1. 7. 2009]
 
 1.1.5
 
@@ -913,10 +952,6 @@ Année de naissance (AAAA)
 M
 
 M
-
-L
-
-L
 
 L
 
@@ -936,13 +971,15 @@ L
 
 L
 
-1.1.7
+L
 
 Nom officiel
 
 M
 
 M
+
+L
 
 L
 
@@ -1088,6 +1125,30 @@ M
 
 L
 
+[Teneur du
+1. 7. 2009]
+
+1.1.7
+[Teneur du
+1. 7. 2009]
+
+L
+L
+
+L
+
+L
+
+[Teneur du
+1. 7. 2009]
+
+[Teneur du
+1. 7. 2009]
+
+L
+
+L
+
 1.1.19
 
 Nationalité
@@ -1098,22 +1159,43 @@ M
 
 L
 
-1.1.20
+L
+
+L
+
+L
+
+L
 
 Date du changement de
-nationalité
 
 M
 
 M
 
-1.1.21
+L
+
+L
+
+L
+
+L
+
+L
 
 Date de décès
 
 M
 
 M
+
+L
+
+L
+
+L
+
+L
 
 L
 
@@ -1124,6 +1206,10 @@ Lieu de décès
 M
 
 M
+
+L
+
+L
 
 L
 
@@ -1233,18 +1319,49 @@ L
 
 L
 
+Numéro administratif de
+
+M
+
+M
+
+L
+
+L
+
+[Teneur du
+1. 7. 2009]
+
+1.1.20
+
+[Teneur du nationalité
+1. 7. 2009]
+
+1.1.21
+[Teneur du
+1. 7. 2009]
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+[Teneur du
+1. 7. 2009]
+
 1.2.2
 
-Numéro de logement du
-contrôle de l’habitant
-
-M
-
-M
-
-L
-
-L
+[Teneur du logement
+1. 7. 2009]
 
 1.2.3
 
@@ -1253,42 +1370,6 @@ Identificateur de bâtiment
 M
 
 M
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
 
 L
 
@@ -1420,11 +1501,14 @@ L
 
 L
 
+L
+
+[Teneur du
+1. 7. 2009]
+
 1.4.2
 
 Type d’activité (agriculteur/
-salarié/indépendant/sans
-emploi)
 
 M
 
@@ -1433,6 +1517,11 @@ M
 L
 
 L
+
+L
+
+[Teneur du salarié/indépendant/sans
+1. 7. 2009] emploi)
 
 1.4.3
 
@@ -1589,14 +1678,6 @@ L
 
 L
 
-L
-
-L
-
-L
-
-L
-
 1.6.3
 
 Numéro de référence communal M
@@ -1729,6 +1810,14 @@ L
 
 L
 
+L
+
+L
+
+L
+
+L
+
 1.6.13
 
 Lieux d’origine
@@ -1736,6 +1825,8 @@ Lieux d’origine
 M
 
 M
+
+L
 
 L
 
@@ -1792,7 +1883,7 @@ L
 1.6.17
 
 Blocage d’information (art. 13,
-al. 1 LCPD [RSB 152.04])
+al. 1 LCPD)
 
 M
 
@@ -1964,15 +2055,7 @@ LAVS du chef de famille
 
 M
 
-L
-
-L
-
-L
-
 M
-
-L
 
 L
 
@@ -1988,8 +2071,6 @@ contrôle de l’habitant du chef de
 famille
 
 M
-
-L
 
 1.6.31
 
@@ -2044,13 +2125,40 @@ Déménagement
 1.7.1.1
 
 Type d’adresse de
-déménagement (adresse
-d’établissement/ adresse de
+
+M
+
+M
+
+L
+
+L
+
+[Teneur du
+1. 7. 2009]
+
+[Teneur du déménagement (adresse
+1. 7. 2009] d’établissement/ adresse de
+
 séjour)
 
-M
+L
 
-M
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+L
+
+L
 
 L
 
@@ -2076,6 +2184,17 @@ L
 
 L
 
+L
+
+L
+
+L
+
+L
+
+[Teneur du
+1. 7. 2009]
+
 1.7.2
 
 Départ
@@ -2089,12 +2208,6 @@ M
 M
 
 L
-
-L
-
-L
-
-1.7.2.2
 
 Date de départ
 
@@ -2110,13 +2223,15 @@ L
 
 L
 
-1.7.2.3
+L
 
 Commune de destination
 
 M
 
 M
+
+L
 
 L
 
@@ -2154,8 +2269,6 @@ L
 L
 
 L
-
-1.7.2.6
 
 Etat de destination
 
@@ -2205,7 +2318,7 @@ L
 
 L
 
-1.7.3.2
+L
 
 Date d’arrivée
 
@@ -2221,7 +2334,7 @@ L
 
 L
 
-1.7.3.3
+L
 
 Commune de provenance
 
@@ -2237,7 +2350,7 @@ L
 
 L
 
-1.7.3.4
+L
 
 Canton d’arrivée
 
@@ -2253,13 +2366,15 @@ L
 
 L
 
-1.7.3.5
+L
 
 Etat de provenance
 
 M
 
 M
+
+L
 
 L
 
@@ -2330,20 +2445,6 @@ L
 
 L
 
-L
-
-L
-
-L
-L
-
-L
-
-L
-L
-
-L
-
 2.1.4
 
 Pays
@@ -2365,6 +2466,48 @@ M
 M
 
 L
+
+[Teneur du
+1. 7. 2009]
+
+1.7.2.2
+[Teneur du
+1. 7. 2009]
+
+1.7.2.3
+[Teneur du
+1. 7. 2009]
+
+L
+
+[Teneur du
+1. 7. 2009]
+
+1.7.2.6
+
+L
+
+[Teneur du
+1. 7. 2009]
+
+[Teneur du
+1. 7. 2009]
+
+1.7.3.2
+[Teneur du
+1. 7. 2009]
+
+1.7.3.3
+[Teneur du
+1. 7. 2009]
+
+1.7.3.4
+[Teneur du
+1. 7. 2009]
+
+1.7.3.5
+[Teneur du
+1. 7. 2009]
 
 2.1.6
 
@@ -2508,8 +2651,7 @@ L
 
 3.1.11
 
-Numéro de logement du
-contrôle de l’habitant
+Numéro administratif de
 
 M
 
@@ -2518,6 +2660,11 @@ M
 L
 
 L
+
+L
+
+[Teneur du logement
+1. 7. 2009]
 
 3.1.12
 
@@ -2691,8 +2838,6 @@ L
 
 L
 
-L
-
 3.2.8
 
 Prénom usuel
@@ -2737,8 +2882,7 @@ L
 
 3.2.11
 
-Numéro de logement du
-contrôle de l’habitant
+Numéro administratif de
 
 M
 
@@ -2749,10 +2893,13 @@ L
 L
 
 L
+
+[Teneur du logement
+1. 7. 2009]
 
 3.2.12
 
-Lieu à l'étranger
+Lieu à l’étranger
 
 M
 
@@ -2962,8 +3109,7 @@ L
 
 3.3.13
 
-Numéro de logement du
-contrôle de l’habitant
+Numéro administratif de
 
 M
 
@@ -2974,14 +3120,21 @@ L
 L
 
 L
+
+L
+
+[Teneur du logement
+1. 7. 2009]
 
 3.3.14
 
-Lieu à l'étranger
+Lieu à l’étranger
 
 M
 
 M
+
+L
 
 L
 
@@ -3103,9 +3256,6 @@ L
 
 L
 
-L
-
-L
 L
 
 L
@@ -3299,8 +3449,7 @@ L
 
 3.4.2.7
 
-Numéro de logement du
-contrôle de l’habitant
+Numéro administratif de
 
 M
 
@@ -3311,10 +3460,15 @@ L
 L
 
 L
+
+L
+
+[Teneur du logement
+1. 7. 2009]
 
 3.4.2.8
 
-Lieu à l'étranger
+Lieu à l’étranger
 
 M
 
@@ -3489,12 +3643,9 @@ L
 
 M
 
-L
-
 3.4.3.10
 
-Numéro de logement du
-contrôle de l’habitant
+Numéro administratif de
 
 M
 
@@ -3505,10 +3656,13 @@ L
 L
 
 L
+
+[Teneur du logement
+1. 7. 2009]
 
 3.4.3.11
 
-Lieu à l'étranger
+Lieu à l’étranger
 
 M
 
@@ -3657,7 +3811,7 @@ L
 
 3.5.1.8
 
-Lieu à l'étranger
+Lieu à l’étranger
 
 M
 
@@ -3683,8 +3837,8 @@ L
 
 Personne de contact,
 personne morale ou
-collectivités, communautés de
-personnes et raisons
+collectivités, communautés
+de personnes et raisons
 individuelles (représentation)
 
 3.5.2.1
@@ -3703,12 +3857,31 @@ L
 
 3.5.2.2
 
-Numéro matricule des registres M
-communaux et cantonaux
+Numéro d’assuré au sens de la
+
+M
 
 M
 
 L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+[Teneur du LAVS de la personne de contact
+1. 7. 2009]
 
 3.5.2.3
 
@@ -3814,8 +3987,7 @@ L
 
 3.5.2.11
 
-Numéro de logement du
-contrôle de l’habitant
+Numéro administratif de
 
 M
 
@@ -3826,14 +3998,19 @@ L
 L
 
 L
+
+M
+
+M
+
+L
+
+[Teneur du logement
+1. 7. 2009]
 
 3.5.2.12
 
-Lieu à l'étranger
-
-M
-
-M
+Lieu à l’étranger
 
 L
 
@@ -3849,21 +4026,6 @@ L
 
 L
 
-L
-L
-
-L
-
-L
-L
-
-L
-
-L
-L
-
-L
-
 4.
 
 Adresse postale
@@ -3872,6 +4034,8 @@ Adresse postale
 
 Type d’adresse (case postale/
 adresse postale)
+
+L
 
 M
 
@@ -4018,8 +4182,7 @@ L
 
 4.3.7
 
-Numéro de logement du
-contrôle de l’habitant
+Numéro administratif de
 
 M
 
@@ -4030,10 +4193,13 @@ L
 L
 
 L
+
+[Teneur du logement
+1. 7. 2009]
 
 4.3.8
 
-Lieu à l'étranger
+Lieu à l’étranger
 
 M
 
@@ -4123,9 +4289,10 @@ Autorités:
 5. Caisse de compensation du canton de Berne
 6. communes bourgeoises et corporations bourgeoises au sens de l’article 14, lettre c
 7. Service des documents d’identité de la Direction de la police et des affaires militaires
+
+8. Office de la sécurité civile, du sport et des affaires militaires (OSSM) [Introduit le 1. 7. 2009]
 Annexe 2
 aux articles 2, 3 et 34
-
 Profils GCP
 No
 
@@ -4461,6 +4628,12 @@ L
 
 M
 
+L
+
+L
+
+9
+
 1.2.15
 
 Indication si des
@@ -4480,12 +4653,6 @@ L
 L
 
 M
-
-L
-
-L
-
-9
 
 1.2.16
 
@@ -4536,11 +4703,7 @@ M
 
 1.2.19
 
-Période de validité
-L
-des données de droit
-des personnes et des
-données générales
+Numéro de l’ancien
 
 L
 
@@ -4551,6 +4714,31 @@ L
 L
 
 M
+
+L
+
+L
+
+L
+
+L
+
+M
+
+[Teneur du Registre central des
+1. 7. 2009] étrangers de la
+
+Confédération
+1.2.20
+[Ancien
+numéro
+1.2.19]
+
+Période de validité
+L
+des données de droit
+des personnes et des
+données générales
 
 1.3
 
@@ -4717,9 +4905,9 @@ L
 
 L
 
-L
-
 M
+
+L
 
 1.4
 
@@ -4931,7 +5119,8 @@ d’adresse, nom de la
 rue, numéro de
 maison, numéro
 postal
-d’acheminement, lieu)
+d’acheminement,
+lieu)
 
 L
 
@@ -4945,9 +5134,7 @@ M
 
 2.1.2
 
-Numéro de logement
-du contrôle de
-l’habitant
+Numéro administratif
 
 L
 
@@ -4956,6 +5143,11 @@ L
 L
 
 M
+
+[Teneur du de logement
+1. 7. 2009]
+
+L
 
 2.1.3
 
@@ -5013,8 +5205,8 @@ M
 
 Adresse du siège de
 personnes morales,
-de collectivités et de
-communautés de
+de collectivités et
+de communautés de
 personnes
 
 2.2.1
@@ -5031,8 +5223,6 @@ L
 L
 
 M
-
-L
 
 2.2.2
 
@@ -5068,9 +5258,7 @@ M
 
 2.2.4
 
-Numéro de logement
-du contrôle de
-l’habitant
+Numéro administratif
 
 L
 
@@ -5079,6 +5267,17 @@ L
 L
 
 M
+
+L
+
+L
+
+L
+
+M
+
+[Teneur du de logement
+1. 7. 2009]
 
 2.2.5
 
@@ -5088,14 +5287,6 @@ d’acheminement
 L
 
 L
-
-L
-
-L
-
-L
-
-M
 
 2.2.6
 
@@ -5222,9 +5413,7 @@ M
 
 2.3.2
 
-Numéro de logement
-du contrôle de
-l’habitant
+Numéro administratif
 
 L
 
@@ -5233,6 +5422,13 @@ L
 L
 
 M
+
+L
+
+M
+
+[Teneur du de logement
+1. 7. 2009]
 
 2.3.3
 
@@ -5263,9 +5459,9 @@ L
 
 L
 
-L
-
 M
+
+L
 
 2.3.5
 
@@ -5309,8 +5505,8 @@ Adresse postale de
 personnes
 physiques et de
 personnes morales,
-de collectivités et de
-communautés de
+de collectivités et
+de communautés de
 personnes
 
 2.4.1
@@ -5323,10 +5519,6 @@ L
 L
 
 L
-
-L
-
-M
 
 L
 
@@ -5366,9 +5558,7 @@ M
 
 2.4.4
 
-Numéro de logement
-du contrôle de
-l’habitant
+Numéro administratif
 
 L
 
@@ -5378,16 +5568,21 @@ L
 
 M
 
+L
+
+L
+
+L
+
+M
+
+[Teneur du de logement
+1. 7. 2009]
+
 2.4.5
 
 Numéro postal
 d’acheminement
-
-L
-
-L
-
-L
 
 L
 
@@ -5501,8 +5696,8 @@ Case postale de
 personnes
 physiques et de
 personnes morales,
-de collectivités et de
-communautés de
+de collectivités et
+de communautés de
 personnes
 
 2.5.1
@@ -5569,6 +5764,8 @@ L
 
 M
 
+M
+
 2.5.5
 
 Période de validité de L
@@ -5627,13 +5824,9 @@ Adresse
 personnes
 physiques et de
 personnes morales,
-de collectivités et de
-communautés de
+de collectivités et
+de communautés de
 personnes
-
-M
-
-M
 
 2.6.1
 
@@ -5684,8 +5877,8 @@ compte de
 personnes
 physiques et de
 personnes morales,
-de collectivités et de
-communautés de
+de collectivités et
+de communautés de
 personnes
 
 3.1
@@ -5728,11 +5921,7 @@ L
 
 3.1.3
 
-Période de validité
-des données du
-compte bancaire
-
-L
+International Bank
 
 L
 
@@ -5743,6 +5932,20 @@ L
 M
 
 L
+
+M
+
+[Teneur du Account Number
+1. 7. 2009] (IBAN)
+
+3.1.4
+[Ancien
+numéro
+3.1.3]
+
+Période de validité
+des données du
+compte bancaire
 
 3.2
 
@@ -5757,6 +5960,18 @@ numéro postal
 d’acheminement du
 service chargé de
 tenir le compte)
+
+L
+
+L
+
+L
+
+L
+
+M
+
+L
 
 L
 
@@ -5830,8 +6045,6 @@ caractères 1.1.2,
 L
 
 L
-
-M
 
 L
 
@@ -6047,23 +6260,55 @@ L
 développement
 régional (TouReg) *
 
+1
+
+2
+
+3
+
+4
+
+L
+
+L
+L
+
+5
+
+6
+
+7
+
+8
+
+9
+
 3.
 
 Direction de la
+L
 santé publique et
 de la prévoyance
 sociale (SAP)
 
-3.1
-
-Centres hospitaliers L
-régionaux
-
-3.2
-
-Hôpital de l’Ile
+3.1 [Teneur Centres
+du 1. 7.
+hospitaliers
+2009]
+régionaux *
 
 L
+
+L
+
+3.2 [Teneur Hôpital de l’Ile *
+
+L
+
+L
+
+du 1. 7.
+2009]
 
 4.
 
@@ -6083,32 +6328,7 @@ Office de gestion et L
 de surveillance
 (OGS) *
 
-1
-
-2
-
-3
-
-4
-
 L
-
-L
-L
-
-L
-
-L
-
-5
-
-6
-
-7
-
-8
-
-9
 
 4.2
 
@@ -6118,6 +6338,8 @@ sociales et de la
 surveillance des
 fondations
 (OASSF)*
+
+L
 
 L
 
@@ -6132,17 +6354,14 @@ L
 5.
 
 Direction de la
+L
 police et des
 affaires militaires
 (POM)
 
-L
-
 5.1
 
 Police cantonale*
-
-L
 
 5.2
 
@@ -6167,11 +6386,28 @@ L
 
 5.3
 
-Office de la sécurité L
-civile, du sport et
-des affaires
+Office de la
+L
+sécurité civile, du
+sport et des affaires
 militaires (OSSM)*
 
+L
+
+5.4
+
+Office de la
+
+L
+
+L
+
+L
+
+[Introduit le circulation routière
+1. 7. 2009] et de la navigation
+
+(OCRN) *
 6.
 
 Direction des
@@ -6179,14 +6415,25 @@ finances (FIN)
 
 L
 
-6.1
+L
 
-Intendance des
+L
+
+6.1 [Teneur Intendance des
+du 1. 7.
 impôts (ICI)
 
 L
 
 L
+
+L
+
+M
+
+M
+
+2009]
 
 6.1.1
 
@@ -6213,8 +6460,6 @@ M
 6.1.3
 
 Centrales
-d’encaissement (y
-compris villes)
 
 L
 
@@ -6223,16 +6468,37 @@ L
 M
 
 M
+
+L
+
+L
+
+M
+
+M
+
+L
+
+L
+
+[Teneur du d’encaissement
+1. 7. 2009]
 
 6.1.4
 
+Section Soutien à
+
+[Teneur du la taxation
+1. 7. 2009]
+
+6.1.5
+
 Prestataires de
-services sur une
-base contractuelle
 
-L
+M
 
-L
+[Introduit le services sur une
+1. 7. 2009] base contractuelle
 
 6.2
 
@@ -6264,39 +6530,6 @@ services sur une
 base contractuelle
 
 L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-M
-
-L
-
-L
-
-M
-
-M
-
-M
-
-M
-
-L
-L
-
-L
-
-M
-
-M
 
 7.
 
@@ -6348,6 +6581,31 @@ L
 
 L
 
+M
+
+L
+
+L
+
+M
+
+M
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+M
+
+M
+
 8.3
 
 Office des
@@ -6361,10 +6619,8 @@ L
 
 8.4
 
-Administration des
+Administration des L
 domaines (AD) *
-
-L
 
 L
 
@@ -6417,6 +6673,10 @@ selon l’art. 1 LOJ
 
 L
 
+M
+
+L
+
 [Loi du 14 mars
 1995 sur
 l’organisation des
@@ -6434,14 +6694,6 @@ L
 10.3
 
 Ministère public
-
-L
-
-L
-
-L
-
-M
 
 L
 
@@ -6488,6 +6740,21 @@ M
 
 M
 
+11.1.3
+
+Autorités fiscales
+
+L
+
+L
+
+M
+
+M
+
+[Introduit le des villes de Berne,
+1. 7. 2009] Bienne et Thoune
+
 11.2
 
 Communes
@@ -6496,6 +6763,21 @@ corporations
 bourgeoises
 
 L
+
+11.2.1
+
+Communes
+
+L
+
+[Introduit le bourgeoises visées
+1. 7. 2009] à l’article 14, lettre
+
+c
+
+L
+
+M
 
 11.3
 
@@ -6559,6 +6841,9 @@ et des constructions
 Appendice
 12.3.2008 O
 ROB 08–40; en vigueur dès le 1. 6. 2008
+Modification
+1.7.2009 O
+ROB 09–81; en vigueur dès le 1. 10. 2009
 
 Autorité
 
