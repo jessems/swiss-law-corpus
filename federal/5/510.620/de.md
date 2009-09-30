@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Verordnung vom 21. Mai 2008 über Geoinformation (Geoinformationsverordnung, GeoIV)"
 short: "GeoIV"
 lang: "de"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20090601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20090601-de-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20091001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20091001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.620
 
 (Geoinformationsverordnung, GeoIV)
-vom 21. Mai 2008 (Stand am 1. Juni 2009)
+vom 21. Mai 2008 (Stand am 1. Oktober 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 2, 5, 6, 9 Absatz 2, 12 Absatz 2, 13 Absätze 1–4,
@@ -1007,6 +1007,9 @@ von fünf Jahren ab dem Inkrafttreten dieser Verordnung gewährt. Verweist die
 Verordnung auf technische Normen und Vorgaben, die beim Inkrafttreten noch nicht
 bestehen, so gilt die Übergangsfrist ab dem Zeitpunkt, in dem diese den Kantonen
 mitgeteilt werden.
+1bis Für die Geobasisdaten, die öffentlich-rechtliche Eigentumsbeschränkungen
+abbilden, gelten die Artikel 25–30 der Verordnung vom 2. September 20096 über
+den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen.7
 2 Für den Wechsel des Lagebezugssystems und -rahmens von CH1903/LV03 zu
 
 CH1903+/LV95 werden folgende Übergangsfristen festgelegt:
@@ -1026,18 +1029,24 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 
+6
+7
+
 14
+
+SR 510.622.4
+Eingefügt durch Anhang Ziff. 2 der V vom 2. Sept. 2009 über den Kataster der öffentlichrechtlichen Eigentumsbeschränkungen, in Kraft seit 1. Okt. 2009 (SR 510.622.4).
 
 510.620
 
 Geoinformationsverordnung
 
-Anhang 16
+Anhang 18
 (Art. 1 Abs. 2)
 
 Katalog der Geobasisdaten des Bundesrechts
 
-6
+8
 
 Zugangsberechtigungsstufe
 
@@ -1086,10 +1095,6 @@ Eidg. Gebäude- und
 SR 431.01 Art. 10
 Wohnungsregister
 SR 431.841
-Art. 1 ff.
-Betriebs- und UnterSR 431.01 Art. 10
-nehmensregister
-SR 431.903
 Art. 1 ff.
 
 Zuständige
@@ -1156,18 +1161,6 @@ BFS
 
 B
 
-X
-
-9
-
-BFS
-
-B
-
-X
-
-10
-
 ÖREB Kataster
 
 Rechtsgrundlage
@@ -1176,8 +1169,12 @@ Georeferenzdaten
 
 Bezeichnung
 
-Bereinigt gemäss Ziff. II der V vom 6. Mai 2009, in Kraft seit 1. Juni 2009
-(AS 2009 1835).
+X
+
+9
+
+Bereinigt gemäss Ziff. II der V vom 6. Mai 2009 (AS 2009 1835) und Anhang Ziff. 2 der
+V vom 2. Sept. 2009 über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen, in Kraft seit 1. Okt. 2009 (SR 510.622.4).
 
 15
 
@@ -1194,8 +1191,11 @@ Download-Dienst
 
 Identifikator
 
-Eidg. Betriebszählungen
+Betriebs- und Unternehmensregister
 
+SR 431.01 Art. 10
+SR 431.903
+Art. 1 ff.
 SR 431.012.1
 Anhang
 SR 431.012.1
@@ -1204,6 +1204,14 @@ SR 431.012.1
 Anhang
 SR 431.012.1
 Anhang
+
+BFS
+
+B
+
+X
+
+10
 
 BFS
 
@@ -1303,15 +1311,7 @@ X
 
 22
 
-Kantone
-[BAFU]
-
-A
-
-X
-
-23
-
+Eidg. Betriebszählungen
 Arealstatistik der Schweiz
 Strassenverkehrszählung
 übergeordnetes Netz
@@ -1362,10 +1362,6 @@ SR 451 Art. 18a
 Amphibienlaichgebiete
 SR 451.34
 von nationaler Bedeutung Art. 1 ff.
-Biotope von regionaler
-SR 451 Art. 18b
-und lokaler Bedeutung
-SR 451.1 Art. 18
 
 16
 
@@ -1394,39 +1390,24 @@ Download-Dienst
 
 Identifikator
 
-Bundesinventar der Moorlandschaften von
-besonderer Schönheit und
-nationaler Bedeutung
-Bundesinventar der
-schützenswerten Ortsbilder
-der Schweiz (ISOS)
-Kantonales Inventar der
-Auengebiete von
-nationaler und regionaler
-Bedeutung
-Kantonales Inventar der
-Hoch- und Übergangsmoore von nationaler und
-regionaler Bedeutung
-Kantonales Inventar der
-Flachmoore von nationaler
-und regionaler Bedeutung
-Kantonales Inventar der
-Amphibienlaichgebiete
-von nationaler und
-regionaler Bedeutung
-Kantonales Inventar der
-Moorlandschaften von
-besonderer Schönheit und
-von nationaler Bedeutung
-Schweizerischer
-Nationalpark
-Sachplan Militär
+Biotope von regionaler
+und lokaler Bedeutung
 
+SR 451 Art. 18b
+SR 451.1 Art. 18
 SR 451 Art. 23b
 SR 451.35
 Art. 1 ff.
 
+Kantone
+[BAFU]
 BAFU
+
+A
+
+X
+
+23
 
 A
 
@@ -1529,6 +1510,34 @@ A
 X
 
 32
+
+Bundesinventar der Moorlandschaften von
+besonderer Schönheit und
+nationaler Bedeutung
+Bundesinventar der
+schützenswerten Ortsbilder
+der Schweiz (ISOS)
+Kantonales Inventar der
+Auengebiete von
+nationaler und regionaler
+Bedeutung
+Kantonales Inventar der
+Hoch- und Übergangsmoore von nationaler und
+regionaler Bedeutung
+Kantonales Inventar der
+Flachmoore von nationaler
+und regionaler Bedeutung
+Kantonales Inventar der
+Amphibienlaichgebiete
+von nationaler und
+regionaler Bedeutung
+Kantonales Inventar der
+Moorlandschaften von
+besonderer Schönheit und
+von nationaler Bedeutung
+Schweizerischer
+Nationalpark
+Sachplan Militär
 
 Geodätische
 Bezugssysteme
@@ -2238,16 +2247,77 @@ ASTRA
 
 A
 
+SR 700
+Art. 14, 26
+
 Kantone
 [ARE]
-Kantone
-[ARE]
+
+Landumlegungsperimeter
+
+SR 700 Art. 19
+SR 700.1
+Art. 31 f.
+SR 700 Art. 20
+
+Planungszonen
+
+SR 700 Art. 27
+
+Landwirtschaft (Grundlagendaten)
+Sachplan geologische
+Tiefenlager
+
+SR 700.1 Art. 14
+
+Fruchtfolgeflächen gemäss
+Sachplan FFF
+
+Richtpläne der Kantone
+
+Sachplan Verkehr Teil
+Gesamtverkehr
+Sachplan Verkehr Teil
+Schiene/ÖV
+
+Sachplan Verkehr Teil
+Strasse
+Nutzungsplanung (kantonal/kommunal)
+Stand der Erschliessung
+
+Fuss- und Wanderwegnetze
+
+SR 700.1
+Art. 14 ff.
+SR 732.11 Art. 5
+SR 704 Art. 4, 16
+
+ÖREB Kataster
+
+Rechtsgrundlage
+
+Georeferenzdaten
+
+Bezeichnung
+
+Zugangsberechtigungsstufe
+
+Geoinformationsverordnung
+
+X
+
+69
+
+72
 
 A
 
 X
 
 73
+
+Kantone
+[ARE]
 
 A
 
@@ -2295,64 +2365,6 @@ A
 X
 
 79
-
-Fruchtfolgeflächen gemäss
-Sachplan FFF
-
-Richtpläne der Kantone
-
-Sachplan Verkehr Teil
-Gesamtverkehr
-Sachplan Verkehr Teil
-Schiene/ÖV
-
-Sachplan Verkehr Teil
-Strasse
-Nutzungsplanung
-(kantonal / kommunal)
-Stand der Erschliessung
-
-Landumlegungsperimeter
-
-SR 700
-Art. 14, 26
-SR 700 Art. 19
-SR 700.1
-Art. 31 f.
-SR 700 Art. 20
-
-Planungszonen
-
-SR 700 Art. 27
-
-Landwirtschaft (Grundlagendaten)
-Sachplan geologische
-Tiefenlager
-
-SR 700.1 Art. 14
-
-Fuss- und Wanderwegnetze
-
-SR 700.1
-Art. 14 ff.
-SR 732.11 Art. 5
-SR 704 Art. 4, 16
-
-ÖREB Kataster
-
-Rechtsgrundlage
-
-Georeferenzdaten
-
-Bezeichnung
-
-Zugangsberechtigungsstufe
-
-Geoinformationsverordnung
-
-69
-
-72
 
 21
 
@@ -2406,15 +2418,6 @@ X
 
 82
 
-A
-
-X
-
-83
-
-SR 721.821 Art. 5
-SR 725.11 Art. 9
-
 Kantone
 [BFE]
 Kantone
@@ -2422,38 +2425,11 @@ Kantone
 BFE
 ASTRA
 
-SR 725.11 Art. 14
-
-ASTRA
-
 A
 
-87
+X
 
-SR 725.11 Art. 22
-SR 725.11 Art. 39
-
-ASTRA
-ASTRA
-
-A
-B
-
-88
-89
-
-SR 725.116.21
-Art. 16, Anhang 2
-SR 732.1
-Art. 1 ff.
-SR 734.0 Art. 3
-SR 734.31 Art. 62
-
-ASTRA
-
-A
-
-90
+83
 
 Hochwasserschutz und sicherheit (weitere
 Erhebungen)
@@ -2481,19 +2457,8 @@ Baulinien Eisenbahnanlagen
 
 22
 
-SR 734.0 Art. 3,
-16
-SR 734.25 Art. 14
-SR 734.0 Art. 16
-Abs. 5
-SR 700.1
-Art. 14 ff.
-SR 741.51
-Art. 128
-SR 742.101
-Art. 18n
-SR 742.101
-Art. 18q
+SR 721.821 Art. 5
+SR 725.11 Art. 9
 
 ÖREB Kataster
 
@@ -2513,23 +2478,82 @@ B
 
 X
 
-X
-
-A
-A
-
 84
-X
-X
 
+A
+A
+
+X
 X
 
 85
 86
 
+SR 725.11
+Art. 14
+SR 725.11
+Art. 22
+SR 725.11 Art. 39
+
+ASTRA
+
+X
+
+A
+
+X
+
+87
+
+ASTRA
+
+X
+
+A
+
+X
+
+88
+
+SR 725.116.21
+Art. 16, Anhang 2
+SR 732.1
+Art. 1 ff.
+SR 734.0 Art. 3
+SR 734.31 Art. 62
+
+ASTRA
+
+SR 734.0 Art. 3,
+16
+SR 734.25 Art. 14
+SR 734.0 Art. 16
+Abs. 5
+SR 700.1
+Art. 14 ff.
+SR 741.51
+Art. 128
+SR 742.101
+Art. 18n
+SR 742.101
+Art. 18q
+
+ASTRA
+X
+
+B
+
+89
+
+A
+
+90
+
 BFE
 
 B
+
+X
 
 Werksbetreiber
 [BFE]
@@ -2552,7 +2576,17 @@ ASTRA
 
 B
 
+X
+
+91
+
+94
+
+95
+
 BAV
+
+X
 
 A
 
@@ -2562,19 +2596,13 @@ X
 
 BAV
 
+X
+
 A
 
 X
 
 97
-
-X
-
-91
-
-94
-
-95
 
 510.620
 
@@ -2615,26 +2643,10 @@ SR 748.131.1
 Art. 3a
 SR 700.1
 Art. 14 ff.
-SR 748.0
+SR 748
 Art. 37n–p
-SR 748.0
+SR 748
 Art. 37q–s
-SR 748.131.1
-Art. 60, 61
-SR 748.131.1
-Art. 62
-SR 748.131.1
-Art. 62a
-SR 748.131.1
-Art. 71–73
-SR 784.10,
-Art. 13, 24 f.
-SR 784.10
-Art. 13a
-SR 784.102.1
-Art 13, 17
-SR 784.10
-Art. 24 f.
 
 BAV
 
@@ -2664,19 +2676,14 @@ BAZL
 
 A
 
-102
-
-BAZL
-
-A
-
-103
-
-BAZL
-
-A
-
-104
+SR 748.131.1
+Art. 60, 61
+SR 748.131.1
+Art. 62
+SR 748.131.1
+Art. 62a
+SR 748.131.1
+Art. 71–73
 
 BAZL
 
@@ -2696,11 +2703,88 @@ B
 
 107
 
+Schifffahrts-Gewässernetz
+Sachplan Wasserstrassen
+Sachplan Verkehr Teil
+Luftfahrt (Sachplan
+Infrastruktur der Luftfahrt)
+
+Projektierungszonen
+Flughafenanlagen
+Baulinien Flughafenanlagen
+Luftfahrthinderniskarte
+und -verzeichnis
+Hindernisbegrenzungsflächen-Kataster Luftfahrt
+VermessungsflächenKataster
+Sicherheitszonenplan
+bei Flughäfen
+Sendernetzpläne Radio
+und Fernsehen
+Standorte Funkanlagen
+(Betriebsdaten)
+
+Antennenkataster der
+Anlagen der öffentlichen
+Mobilfunknetze und der
+Rundfunkstationen
+Risikokataster
+(Datensammlung des
+Bundesamtes)
+Risikokataster
+(Erhebungen der Kantone)
+
+ÖREB Kataster
+
+Rechtsgrundlage
+
+Georeferenzdaten
+
+Bezeichnung
+
+Zugangsberechtigungsstufe
+
+Geoinformationsverordnung
+
+102
+
 BAZL
+
+X
 
 A
 
+X
+
+103
+
+BAZL
+
+X
+
+A
+
+X
+
+104
+
+BAZL
+
+X
+
+A
+
+X
+
 108
+
+SR 784.10,
+Art. 13, 24 f.
+SR 784.10
+Art. 13a
+SR 784.102.1
+Art 13, 17
+SR 784.10
+Art. 24 f.
 
 BAKOM
 
@@ -2720,6 +2804,13 @@ A
 
 111
 
+SR 814.01 Art. 10
+SR 814.012
+Art. 17
+SR 814.01 Art. 10
+SR 814.012
+Art. 16
+
 BAFU
 
 C
@@ -2732,55 +2823,6 @@ Kantone
 C
 
 113
-
-Schifffahrts-Gewässernetz
-Sachplan Wasserstrassen
-Sachplan Verkehr Teil
-Luftfahrt (Sachplan
-Infrastruktur der Luftfahrt)
-
-Projektierungszonen
-Flughafenanlagen
-Baulinien Flughafenanlagen
-Luftfahrthinderniskarte
-und -verzeichnis
-Hindernisbegrenzungsflächen-Kataster Luftfahrt
-VermessungsflächenKataster
-Sicherheitszonenplan bei
-Flughäfen
-Sendernetzpläne Radio
-und Fernsehen
-Standorte Funkanlagen
-(Betriebsdaten)
-
-Antennenkataster der
-Anlagen der öffentlichen
-Mobilfunknetze und der
-Rundfunkstationen
-Risikokataster
-(Datensammlung des
-Bundesamtes)
-Risikokataster
-(Erhebungen der Kantone)
-
-SR 814.01 Art. 10
-SR 814.012
-Art. 17
-SR 814.01 Art. 10
-SR 814.012
-Art. 16
-
-ÖREB Kataster
-
-Rechtsgrundlage
-
-Georeferenzdaten
-
-Bezeichnung
-
-Zugangsberechtigungsstufe
-
-Geoinformationsverordnung
 
 23
 
@@ -2807,16 +2849,20 @@ SR 814.600
 Art. 23
 SR 814.01
 Art. 32c
-SR 814.680 Art 5
+SR 814.680
+Art 5
 SR 814.01
 Art. 32c
-SR 814.680 Art. 5
+SR 814.680
+Art. 5
 SR 814.01
 Art. 32c
-SR 814.680 Art. 5
+SR 814.680
+Art. 5
 SR 814.01
 Art. 32c
-SR 814.680 Art. 5
+SR 814.680
+Art. 5
 SR 814.01 Art. 44
 
 Kantone
@@ -2836,42 +2882,6 @@ A
 X
 
 115
-
-Kantone
-[BAFU]
-
-A
-
-X
-
-116
-
-VBS
-[BAFU]
-
-A
-
-X
-
-117
-
-BAZL
-[BAFU]
-
-A
-
-X
-
-118
-
-BAV
-[BAFU]
-
-A
-
-X
-
-119
 
 BAFU
 
@@ -2929,31 +2939,19 @@ BAV
 
 A
 
-X
-
-126
-
-BAFU
-
-A
-
-X
-
-127
-
 Deponieverzeichnis
 
 Kataster der belasteten
 Standorte
 Kataster der belasteten
-Standorte im Bereich des
-Militärs
+Standorte im Bereich
+des Militärs
 Kataster der belasteten
-Standorte im Bereich der
-zivilen Flugplätze
+Standorte im Bereich
+der zivilen Flugplätze
 Kataster der belasteten
-Standorte im Bereich des
-öffentlichen Verkehrs
+Standorte im Bereich
+des öffentlichen Verkehrs
 Lärmbelastungskarten –
 nationale Übersicht
 Nationales Beobachtungsnetz für Luftfremdstoffe
@@ -2963,7 +2961,7 @@ Luftbelastung (Messnetze)
 Nationale Karten über die
 Luftbelastung
 Ergebnisse Nationale
-Beobachtung Bodenbelastung(NABO)
+Beobachtung Bodenbelastung (NABO)
 Ergebnisse Kantonale
 Überwachung Bodenbelastung (FABO)
 
@@ -2974,12 +2972,6 @@ Lärmbelastungskataster für SR 814.01 Art. 44
 Eisenbahnanlagen
 SR 814.41
 Art. 37, 45
-SR 814.01 Art. 46
-Register über die FreiAbs. 2
-setzung von Schadstoffen
-sowie den Transfer von
-SR 814.017 Art. 8
-Abfällen und von Schadstoffen in Abwasser
 
 24
 
@@ -2995,7 +2987,55 @@ Zugangsberechtigungsstufe
 
 Organisation und Verwaltung
 
+Kantone
+[BAFU]
+
+X
+
+A
+
+X
+
+116
+
+VBS
+[BAFU]
+
+X
+
+A
+
+X
+
+117
+
+BAZL
+[BAFU]
+
+X
+
+A
+
+X
+
+118
+
+BAV
+[BAFU]
+
+X
+
+A
+
+X
+
+119
+
 120
+
+X
+
+126
 
 510.620
 
@@ -3010,7 +3050,22 @@ Download-Dienst
 
 Identifikator
 
+Register über die Freisetzung von Schadstoffen
+sowie den Transfer von
+Abfällen und von Schadstoffen in Abwasser
 Regionale Entwässerungsplanung REP
+
+SR 814.01 Art. 46
+Abs. 2
+SR 814.017 Art. 8
+
+BAFU
+
+A
+
+X
+
+127
 
 SR 814.20 Art. 7
 SR 814.201 Art. 4
@@ -3020,13 +3075,16 @@ SR 814.20 Art. 19
 SR 814.201
 Art. 29, 30,
 Anhang 4
-SR 814.20 Art. 20
+SR 814.20
+Art. 20
 SR 814.201
-Art. 29, 30,
+Art. 29, 30
 Anhang 4
-SR 814.20 Art. 21
-SR 814.201 Art.
-29, 30, Anhang 4
+SR 814.20
+Art. 21
+SR 814.201
+Art. 29, 30
+Anhang 4
 SR 814.20 Art. 57
 
 Kantone
@@ -3056,8 +3114,60 @@ X
 
 130
 
+Kommunale Entwässerungsplanung GEP
+Gewässerschutzbereiche
+
+Grundwasserschutzzonen
+
+Grundwasserschutzareale
+
+Wasserqualität
+(Erhebungen von
+gesamtschweizerischem
+Interesse)
+Wasserqualität (weitere
+Erhebungen)
+Hydrologische Verhältnisse (Erhebungen von
+gesamtschweizerischem
+Interesse)
+Hydrologische Verhältnisse (weitere Erhebungen)
+
+SR 814.20 Art. 58
+SR 814.20 Art. 57
+SR 721.100
+Art. 13
+SR 814.20 Art. 58
+SR 721.100
+Art. 14
+SR 814.20 Art. 57
+
+Trinkwasserversorgung
+(Erhebungen von
+gesamtschweizerischem
+Interesse)
+Trinkwasserversorgung
+SR 814.20 Art. 58
+(weitere Erhebungen)
+SR 814.20 Art. 58
+Inventar über Grundwasservorkommen und
+Wasserversorgungsanlagen
+
+ÖREB Kataster
+
+Rechtsgrundlage
+
+Georeferenzdaten
+
+Bezeichnung
+
+Zugangsberechtigungsstufe
+
+Geoinformationsverordnung
+
 Kantone
 [BAFU]
+
+X
 
 A
 
@@ -3067,6 +3177,8 @@ X
 
 Kantone
 [BAFU]
+
+X
 
 A
 
@@ -3087,61 +3199,7 @@ Kantone
 BAFU
 
 B
-
-Kommunale Entwässerungsplanung GEP
-Gewässerschutzbereiche
-
-Grundwasserschutzzonen
-
-Grundwasserschutzareale
-
-Wasserqualität
-(Erhebungen von
-gesamtschweizerischem
-Interesse)
-Wasserqualität (weitere
-Erhebungen)
-Hydrologische Verhältnisse (Erhebungen von
-gesamtschweizerischem
-Interesse)
-Hydrologische Verhältnisse (weitere Erhebungen)
-Trinkwasserversorgung
-(Erhebungen von
-gesamtschweizerischem
-Interesse)
-Trinkwasserversorgung
-(weitere Erhebungen)
-Inventar über Grundwasservorkommen und
-Wasserversorgungsanlagen
-Inventar der bestehenden
-Wasserentnahmen
-Grundwasseraustritte,
--fassungen und
--anreicherungsanlagen
-
-SR 814.20 Art. 58
-SR 814.20 Art. 57
-SR 721.100
-Art. 13
-
-ÖREB Kataster
-
-Rechtsgrundlage
-
-Georeferenzdaten
-
-Bezeichnung
-
-Zugangsberechtigungsstufe
-
-Geoinformationsverordnung
-
 A
-
-SR 814.20 Art. 58
-SR 721.100
-Art. 14
-SR 814.20 Art. 57
 
 Kantone
 [BAFU]
@@ -3152,32 +3210,12 @@ BAFU
 
 A
 
-SR 814.20 Art. 58
-
 Kantone
 [BAFU]
 Kantone
 [BAFU]
 
 B
-
-SR 814.20 Art. 58
-SR 814.20 Art. 82
-SR 814.201
-Art. 36, 40
-SR 814.201
-Art. 30
-
-A
-
-Kantone
-[BAFU]
-
-A
-
-Kantone
-[BAFU]
-
 A
 
 134
@@ -3195,16 +3233,45 @@ X
 X
 
 139
-140
-
-X
-
-141
 
 25
 
 510.620
 
+SR 814.20 Art. 82
+SR 814.201
+Art. 36, 40
+SR 814.201
+Art. 30
+
+Kantone
+[BAFU]
+
+A
+
+Kantone
+[BAFU]
+
+A
+
+ASTRA
+[BAFU]
+
+A
+
+VBS
+[BAFU]
+
+A
+
+Kantone
+[BAFU]
+
+A
+
+Grundwasseraustritte,
+-fassungen und
+-anreicherungsanlagen
 Lärmbelastungskataster
 für Nationalstrassen
 
@@ -3218,8 +3285,9 @@ SR 814.01 Art. 44
 Lärmbelastungskataster für SR 814.41
 Haupt- und übrige Strassen Art. 37, 45
 SR 814.01 Art. 44
-SR 814.41 Art. 43
-Lärmempfindlichkeitsstufen (in Nutzungszonen)
+Lärmempfindlichkeitsstu- SR 814.41
+Art. 43
+fen (in Nutzungszonen)
 SR 814.710
 Standortdatenblätter für
 Basisstationen öffentlicher Art. 11
@@ -3228,10 +3296,10 @@ Mobilfunknetze
 Verzeichnis der bewilligSR 814.911
 ten Freisetzungsversuche
 Art. 35 Abs. 1
-Verzeichnis der direkt
 SR 814.911
-ausgebrachten genArt. 35 Abs. 2
-technisch veränderten
+Verzeichnis der direkt
+Art. 35 Abs. 2
+ausgebrachten gentechnisch veränderten
 Organismen, die zum
 Inverkehrbringen
 zugelassen sind
@@ -3257,20 +3325,20 @@ SR 910.13
 Kulturflächen
 Art. 40,
 Anhang 1.2
-Gebietsüberwachung
-SR 916.20
-Schadorganismen
-Art. 28, Anhang 2
-SR 916.401
-Meldepflichtige
-Art. 65
-Tierseuchen
 
 26
 
+Kantone
+[BAFU]
+
+X
+
+A
+
 Identifikator
 
-Download-Dienst
+Inventar der bestehenden
+Wasserentnahmen
 
 Zugangsberechtigungsstufe
 
@@ -3289,29 +3357,29 @@ Georeferenzdaten
 
 Bezeichnung
 
+Download-Dienst
+
 Organisation und Verwaltung
 
-ASTRA
-[BAFU]
+140
 
-A
+X
 
-VBS
-[BAFU]
+141
+142
 
-A
+X
+
+143
+
+144
+X
+
+145
 
 Kantone
 [BAFU]
 
-A
-
-Kantone
-[BAFU]
-Kantone
-[BAFU]
-
-A
 B
 
 146
@@ -3351,34 +3419,123 @@ Kantone
 [BLW]
 
 A
+A
+
+X
+
+X
+
+149
+
+152
+153
+
+SR 916.20
+Art. 28, Anhang 2
+SR 916.401
+Art. 65
+SR 921.0 Art. 10
+SR 921.01 Art. 12
+SR 921.0
+Art. 13
 
 Kantone
 [BLW]
 BVET
 
-142
+SR 921.0 Art. 14
+
+Kantone
+[BAFU]
+
+SR 921.0
+Art. 17
+SR 921.0 Art. 20
+Abs. 4
+SR 921.01 Art. 41
+SR 921.0 Art. 20
+SR 921.01 Art. 18
+Abs. 2
+SR 921.0
+Art. 33, 34
+
+Kantone
+[BAFU]
+Kantone
+[BAFU]
+
+Waldgrenzen (in Bauzonen)
+Waldgebiete mit eingeschränkter Zugänglichkeit
+(Schongebiete)
+Waldabstandslinien
+Waldreservate
+
+Forstliche Planung (Standortverhältnisse, Waldfunktionen)
+Kantonale Walderhebungen (Grundlagendaten)
+Schweizerisches Landesforstinventar
+(Grundlagen)
+Schweizerisches Landesforstinventar
+(Ergebnisbericht)
+Langfristige WaldÖkosystemforschung und
+Sanasilva-Inventur
+Gefahrenkarten
+
+SR 921.0
+Art. 33, 34
+SR 921.01
+Art. 37a
+SR 921.0
+Art. 33, 34
+SR 921.01
+Art. 37a
+SR 921.0
+Art. 33, 34
+SR 921.01
+Art. 37a
+SR 921.0 Art. 36
+SR 721.100 Art. 6
+SR 921.01
+Art. 15 ff.
+SR 721.100.1
+Art. 21, 27
+
+Kantone
+[BAFU]
+Kantone
+[BAFU]
 
 X
 
-143
+Download-Dienst
 
-144
+Gebietsüberwachung
+Schadorganismen
+Meldepflichtige
+Tierseuchen
+Waldfeststellungen
 
-X
+Zugangsberechtigungsstufe
 
-X
+Zuständige
+Stelle
+(SR 510.62
+Art. 8 Abs. 1)
+[Fachstelle des
+Bundes]
 
-X
+ÖREB Kataster
 
-145
+Rechtsgrundlage
 
-149
+Georeferenzdaten
 
-152
+Bezeichnung
 
-A
+Identifikator
 
-153
+510.620
+
+Geoinformationsverordnung
 
 C
 
@@ -3388,23 +3545,13 @@ A
 
 155
 
-510.620
-
-Geoinformationsverordnung
-
-Kantone
-[BAFU]
-
 A
 
 156
 
-Kantone
-[BAFU]
-Kantone
-[BAFU]
-
 A
+
+X
 
 157
 
@@ -3413,11 +3560,6 @@ A
 X
 
 158
-
-Kantone
-[BAFU]
-Kantone
-[BAFU]
 
 A
 
@@ -3442,12 +3584,13 @@ X
 
 Kantone
 [BAFU]
-WSL
-[BAFU]
 
 A
 
 162
+
+WSL
+[BAFU]
 
 B
 
@@ -3474,106 +3617,20 @@ A
 
 166
 
-Kantone
-[BAFU]
-
-A
-
-167
-
-Waldgrenzen
-(in Bauzonen)
-Waldgebiete mit eingeschränkter Zugänglichkeit
-(Schongebiete)
-Waldabstandslinien
-Waldreservate
-
-Forstliche Planung (Standortverhältnisse, Waldfunktionen)
-Kantonale Walderhebungen (Grundlagendaten)
-Schweizerisches Landesforstinventar
-(Grundlagen)
-Schweizerisches Landesforstinventar
-(Ergebnisbericht)
-Langfristige WaldÖkosystemforschung und
-Sanasilva-Inventur
-Gefahrenkarten
-
-Gefahrenkataster
-
-SR 921.0 Art. 14
-SR 921.0 Art. 17
-SR 921.0 Art. 20
-Abs. 4
-SR 921.01 Art. 41
-SR 921.0 Art. 20
-SR 921.01 Art. 18
-Abs. 2
-SR 921.0
-Art. 33, 34
-SR 921.0
-Art. 33, 34
-SR 921.01
-Art. 37a
-SR 921.0
-Art. 33, 34
-SR 921.01
-Art. 37a
-SR 921.0
-Art. 33, 34
-SR 921.01
-Art. 37a
-SR 921.0 Art. 36
-SR 721.100 Art. 6
-SR 921.01
-Art. 15 ff.
-SR 721.100.1
-Art. 21, 27
-SR 921.0 Art. 36
-SR 721.100 Art. 6
-SR 921.01
-Art. 15 ff.
-SR 721.100.1
-Art. 21, 27
-
-Identifikator
-
-SR 921.0 Art. 10
-SR 921.01 Art. 12
-SR 921.0 Art. 13
-
-Download-Dienst
-
-Waldfeststellungen
-
-Zugangsberechtigungsstufe
-
-Zuständige
-Stelle
-(SR 510.62
-Art. 8 Abs. 1)
-[Fachstelle des
-Bundes]
-
-ÖREB Kataster
-
-Rechtsgrundlage
-
-Georeferenzdaten
-
-Bezeichnung
+X
 
 27
 
 510.620
 
-28
+Gefahrenkataster
 
-Zugangsberechtigungsstufe
-
-Download-Dienst
-
-Identifikator
-
+SR 921.0 Art. 36
+SR 721.100 Art. 6
+SR 921.01
+Art. 15 ff.
+SR 721.100.1
+Art. 21, 27
 Jagd- und Jagdbanngebiete SR 922.0
 kantonal
 Art. 3, 11
@@ -3587,8 +3644,8 @@ SR 922.0 Art. 11
 Eidg. Jagdbanngebiete
 SR 922.31
 Art. 1 ff.
-Bundesinventar der
 SR 922.0 Art. 11
+Bundesinventar der
 Wasser- und ZugvogelSR 922.32
 reservate von interArt. 1 ff.
 nationaler und nationaler
@@ -3607,12 +3664,37 @@ SR 520.19,
 POLYCOM
 Art. 4
 
+28
+
+Identifikator
+
+Download-Dienst
+
+Zugangsberechtigungsstufe
+
 Zuständige
 Stelle
 (SR 510.62
 Art. 8 Abs. 1)
 [Fachstelle des
 Bundes]
+
+ÖREB Kataster
+
+Rechtsgrundlage
+
+Georeferenzdaten
+
+Bezeichnung
+
+Organisation und Verwaltung
+
+Kantone
+[BAFU]
+
+A
+
+167
 
 Kantone
 [BAFU]
@@ -3673,16 +3755,6 @@ X
 
 175
 
-ÖREB Kataster
-
-Rechtsgrundlage
-
-Georeferenzdaten
-
-Bezeichnung
-
-Organisation und Verwaltung
-
 A
 
 173
@@ -3696,30 +3768,30 @@ Anhang 2
 Änderungen bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Organisationsverordnung vom 7. März 20037 für das Eidgenössische
+1. Organisationsverordnung vom 7. März 20039 für das Eidgenössische
 Departement für Verteidigung, Bevölkerungsschutz und Sport
 Art. 13 Bst. c
 …
 
-2. Verordnung vom 16. Januar 19918 über den Natur- und
+2. Verordnung vom 16. Januar 199110 über den Natur- und
 Heimatschutz
 Art. 27b
 …
 
-3. Verordnung vom 26. November 19869 über Fuss- und Wanderwege
+3. Verordnung vom 26. November 198611 über Fuss- und Wanderwege
 Art. 10 Abs. 3
 …
 
-4. Wasserbauverordnung vom 2. November 199410
+4. Wasserbauverordnung vom 2. November 199412
 Art. 20a
 …
 Art. 27 Abs. 3
 …
 
-7
-8
 9
 10
+11
+12
 
 SR 172.214.1
 SR 451.1
@@ -3732,33 +3804,33 @@ SR 721.100.1
 
 Organisation und Verwaltung
 
-5. Störfallverordnung vom 27. Februar 199111
+5. Störfallverordnung vom 27. Februar 199113
 Art. 23 Abs. 3
 …
 
-6. Verordnung vom 1. Juli 199812 über die Belastungen des Bodens
+6. Verordnung vom 1. Juli 199814 über die Belastungen des Bodens
 Art. 13 Abs. 3
 …
 
-7. Gewässerschutzverordnung vom 28. Oktober 199813
+7. Gewässerschutzverordnung vom 28. Oktober 199815
 Art. 49a
 …
 
-8. Luftreinhalte-Verordnung vom 16. Dezember 198514
+8. Luftreinhalte-Verordnung vom 16. Dezember 198516
 Art. 39a
 …
 
-9. Lärmschutz-Verordnung vom 15. Dezember 198615
+9. Lärmschutz-Verordnung vom 15. Dezember 198617
 Art. 45 Sachüberschrift
 …
 Art. 46
 …
 
-11
-12
 13
 14
 15
+16
+17
 
 30
 
@@ -3772,22 +3844,22 @@ Geoinformationsverordnung
 
 510.620
 
-10. Technische Verordnung vom 10. Dezember 199016 über Abfälle
+10. Technische Verordnung vom 10. Dezember 199018 über Abfälle
 Art. 46 Sachüberschrift
 …
 Art. 46a
 …
 
-11. Altlasten-Verordnung vom 26. August 199817
+11. Altlasten-Verordnung vom 26. August 199819
 Art. 25a
 …
 
-12. Verordnung vom 23. Dezember 199918 über den
+12. Verordnung vom 23. Dezember 199920 über den
 Schutz vor nichtionisierender Strahlung
 Art. 19a
 …
 
-13. Waldverordnung vom 30. November 199219
+13. Waldverordnung vom 30. November 199221
 Art. 15 Abs. 4
 …
 Art. 16 Abs. 3
@@ -3795,10 +3867,10 @@ Art. 16 Abs. 3
 Gliederungstitel vor Art. 32
 …
 
-16
-17
 18
 19
+20
+21
 
 SR 814.600
 SR 814.680
@@ -3818,17 +3890,17 @@ Art. 37a
 Art. 66a
 …
 
-14. Jagdverordnung vom 29. Februar 198820
+14. Jagdverordnung vom 29. Februar 198822
 Art. 18 Abs. 3
 …
 
-15. Verordnung vom 24. November 199321 zum Bundesgesetz
+15. Verordnung vom 24. November 199323 zum Bundesgesetz
 über die Fischerei
 Art. 17a Abs. 6
 …
 
-20
-21
+22
+23
 
 32
 
