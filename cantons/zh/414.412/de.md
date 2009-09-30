@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.412"
 title: "Reglement über die Zulassung für das Studium an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/122168/de"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/122170/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22050"
 format: "pdf"
 ---
@@ -22,8 +22,8 @@ Die Schulleitung beschliesst:
 I. Allgemeine Bestimmungen
 § 1.6 Das Reglement regelt das Zulassungsverfahren an die Päda- Zweck
 gogische Hochschule Zürich (PHZH). Es stützt sich auf das Gesetz
-über die Pädagogische Hochschule Zürich (PHG vom 25. Oktober
-1999)3.
+über die Pädagogische Hochschule Zürich (PHG) vom 25. Oktober
+19993.
 § 2.9 Für Aufgaben im Zusammenhang mit dem Aufnahmeverfah- Aufnahmeren setzt die Hochschulleitung eine Aufnahmekommission ein. Die kommission
 Aufgaben und die Zusammensetzung der Kommission werden in einer
 Richtlinie festgehalten.
@@ -42,7 +42,7 @@ Konferenz der kantonalen Erziehungsdirektoren (EDK)*.
 der Vorschulstufe und der Primarstufe vom 10. Juni 1999; Reglement über die
 Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom
 26. August 1999
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 1
 
@@ -131,7 +131,7 @@ obligatorische Prüfung in einer Fremdsprache erlassen: Sprachdiplom
 Niveau B2 gemäss europäischem Sprachenportfolio (DELF B2, First
 Certificate of Cambridge, PLIDA B).
 
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 3
 
@@ -194,9 +194,11 @@ Zulassung für das Studium an der Pädagogischen Hochschule – R
 414.412
 
 § 14. 1 Das Prorektorat Ausbildung entscheidet auf Antrag der Bestehen
-Aufnahmekommmission über das Bestehen der Aufnahmeprüfung.
-Die Prüfung gilt als bestanden, wenn in den fachlichen Kompetenzen
-das ungerundete Mittel aller Noten mindestens 4 beträgt.
+Aufnahmekommission über das Bestehen der Aufnahmeprüfung. Die
+Prüfung gilt als bestanden, wenn in den fachlichen Kompetenzen das
+ungerundete Mittel aller Noten mindestens 4 und die Summe der
+Notenabweichungen von 4 nach unten nicht mehr als einen Punkt
+beträgt.10
 2 Das Assessment gilt als bestanden, wenn von der maximal möglichen Punktezahl 75% erreicht worden sind.
 § 15. 1 Die ganze Prüfung gilt als nicht bestanden, wenn die Kan- Nichterscheinen
 didatin / der Kandidat ohne rechtzeitige Angabe wichtiger Gründe an der Prüfung
@@ -205,12 +207,13 @@ einem Prüfungstermin fernbleibt.
 § 16. Werden unerlaubte Mittel verwendet, gelten alle Prüfungs- Unerlaubte
 Mittel
 teile als nicht bestanden.
-§ 17.6 1 Die Aufnahmeprüfung kann einmal wiederholt werden. Wiederholung
+§ 17.10 1 Die Aufnahmeprüfung kann einmal wiederholt werden. Wiederholung
 Die Wiederholung hat innert Jahresfrist zu erfolgen. Diese Frist kann
 durch die Ressortleitung Aufnahmeverfahren aus wichtigen Gründen
 um höchstens ein Jahr erstreckt werden. Die Wiederholung umfasst
-die Prüfungsteile, die mit einer Note unter 4 bewertet worden sind.
-Das ungerundete Mittel der wiederholten Prüfungsfächer muss mindestens Note 4 betragen.
+die Prüfungsteile, die mit einer Note unter 4 bewertet worden sind. Die
+Aufnahmeprüfung gilt als bestanden, wenn nach der Wiederholungsprüfung das ungerundete Mittel aller Prüfungsfächer mindestens 4
+beträgt.
 2 Das Assessment kann einmal wiederholt werden, frühestens zwei
 Jahre nach dem ersten Termin. Die Bestehensnorm entspricht § 14.
 3 Personen, welche die Wiederholungsprüfung nicht bestehen, werden definitiv vom Studium an der PHZH ausgeschlossen.
@@ -223,8 +226,7 @@ C. Besondere Voraussetzungen
 § 20. 1 Zur Zulassung zu Weiterbildungsveranstaltungen, die auf Weiterbildung
 einer Grundausbildung als Lehrkraft aufbauen, sind grundsätzlich und Lehrverandieselben Voraussetzungen zu erfüllen wie für die entsprechende staltungen
 Grundausbildung. Die Hochschulleitung kann hinsichtlich der allgemeinen Voraussetzungen Ausnahmen vorsehen.9
-
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 5
 
@@ -295,7 +297,7 @@ schule ist nicht gestattet.
 § 28.6 Die Studierenden sind verpflichtet, die Immatrikulation Immatrikulasemesterweise zu bestätigen und die Semestergebühr zu bezahlen, tionspflicht
 solange sie die Leistungen der PHZH beziehen.
 
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 7
 
@@ -384,7 +386,7 @@ OS 60, 299. Vom Schulrat der Pädagogischen Hochschule genehmigt am
 2006.
 5 Eingefügt durch B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September
 2007.
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 9
 
@@ -400,6 +402,8 @@ Fassung gemäss B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September
 8 Fassung gemäss B vom 7. Januar 2008 (OS 63, 70). In Kraft seit 18. Februar
 2008.
 9 Fassung gemäss B vom 1. Dezember 2008 (OS 64, 69). In Kraft seit 1. Januar
+2009.
+10 Fassung gemäss B vom 18. Mai 2009 (OS 64, 346). In Kraft seit 1. Oktober
 2009.
 
 10
