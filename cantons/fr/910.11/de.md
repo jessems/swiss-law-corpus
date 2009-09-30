@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "910.11"
 title: "Landwirtschaftsreglement"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/30033/de"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/30035/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6266"
 format: "pdf"
 ---
@@ -115,6 +115,7 @@ das Amt für Landwirtschaft;
 LIG
 das Landwirtschaftliche Institut des Kantons Freiburg in
 Grangeneuve;
+
 2
 
 Landwirtschaftsreglement
@@ -140,13 +141,15 @@ Rahmenbedingungen für Produktion und Absatz (Art. 7 ff. LwG)
 A. Allgemeine wirtschaftliche Bestimmungen (Art. 8 ff. LwG)
 Art. 4
 Qualitätssicherung (Art. 11 LwG und 12 MQV)
-1 Die Aufgaben im Zusammenhang mit der Qualitätssicherung werden
+Die Aufgaben im Zusammenhang mit der Qualitätssicherung werden
 grundsätzlich vom LIG wahrgenommen.
 2 Die Kontrollen der Hygienevorschriften und der Auflagen im Bereich
 Tierschutz in den Tierhaltungen müssen mit den übrigen Kontrollen auf
 dem Betrieb gemäss den Grundsätzen nach Artikel 42 koordiniert werden.
 3 Die kantonale Gesetzgebung über die Kontrolle der Lebensmittelhygiene
 bleibt vorbehalten.
+1
+
 Art. 5
 
 Kantonale Beteiligung an den Massnahmen zur
@@ -203,7 +206,6 @@ b) Bundesbeiträge für die öffentlichen Märkte im Berggebiet
 2 Sie leitet die Beitragsgesuche zusammen mit ihrem Antrag und einer
 Darlegung eventueller kantonaler Bedingungen und Auflagen an das BLW
 zum Entscheid weiter.
-
 C. Pflanzenbau (Art. 54 ff. LwG)
 Art. 9
 
@@ -224,44 +226,47 @@ Landwirtschaftsreglement
 
 910.11
 
-a) Sie legt jedes Jahr spätestens Ende Juli für jede Rebsorte die
-Mindestzuckergehalte der Traubenposten und Höchsterträge pro
-Flächeneinheit fest.
+a) Sie definiert und anerkennt die Bezeichnungen von Weinen.
 b) Sie beschliesst die allgemeinen Bedingungen für die Anerkennung und
-die Verwendung der Ursprungsbezeichnungen, der kontrollierten
-Ursprungsbezeichnungen und der Herkunftsbezeichnungen.
-c) Sie bewilligt die Pflanzung neuer Reben und legt die Einzelheiten für
+die Verwendung der kontrollierten Ursprungsbezeichnungen.
+c) Für die Weine mit Ursprungsbezeichnung legt sie jedes Jahr spätestens
+Ende Juli für jede Rebsorte die Mindestzuckergehalte der
+Traubenposten und Höchsterträge pro Flächeneinheit fest.
+d) Sie bewilligt die Pflanzung neuer Reben und legt die Einzelheiten für
 die Mitteilung der Erneuerungen fest.
-d) Sie verfügt die Beseitigung widerrechtlich angepflanzter Reben.
-e) Sie legt die Einzelheiten zur Führung, Verwaltung und Öffentlichkeit
+e) Sie verfügt die Beseitigung widerrechtlich angepflanzter Reben.
+f) Sie legt die Einzelheiten zur Führung, Verwaltung und Öffentlichkeit
 des Rebbaukatasters fest.
+g) Sie legt die Vorschriften für den Vollzug der Weinlesekontrollen fest.
 Art. 11
-b) Generalsekretariat
-Das Generalsekretariat der Direktion nimmt alle Tätigkeiten
-administrativer Natur im Zusammenhang mit dem Vollzug der der
-Direktion übertragenen Aufgaben und Befugnissen wahr.
-2 Es ist vor allem für die Führung und die Nachführung der verschiedenen
-Register, namentlich des Rebbaukatasters, sowie für die Organisation und
-die Beaufsichtigung der Weinlesekontrollen zuständig.
-1
 
+b) Amt
+
+1 Das Amt führt alle administrativen Tätigkeiten im Zusammenhang mit
+
+dem Vollzug der der Direktion übertragenen Aufgaben und Befugnissen
+aus.
+2 Es ist insbesondere verantwortlich für die Führung und die Nachführung
+der verschiedenen Register, namentlich des Rebbaukatasters, für die
+Ergreifung von eidgenössischen Hilfsmassnahmen zugunsten der
+Weinwirtschaft sowie für die Organisation und die Beaufsichtigung der
+Weinlesekontrollen.
+3 Es beschliesst die Deklassierung von Traubenposten gemäss Artikel 27
+der eidgenössischen Weinverordnung vom 14. November 2007.
 Art. 12
 c) Weinbaukommission
-1 Es wird eine Weinbaukommission mit 7 vom Staatsrat ernannten
+Es wird eine Weinbaukommission mit 7 vom Staatsrat ernannten
 Mitgliedern eingesetzt. Die Berufsorganisationen für Weinbau und
 Einkellerung der beiden Rebberge Vully und Cheyres/Font sind mit je 2
 Mitgliedern vertreten.
 2 Die Direktionsvorsteherin oder der Direktionsvorsteher führt den Vorsitz
-der Kommission. Das Generalsekretariat der Direktion besorgt das
-Sekretariat.
+der Kommission. Das Amt besorgt das Sekretariat.
 3 Die Weinbaukommissäre nehmen mit beratender Stimme an den
 Sitzungen der Kommission teil.
 4 In ihrer Funktion als beratendes Organ nimmt die Weinbaukommission
 zu allen Fragen allgemeiner Tragweite im Zusammenhang mit der
 Weinwirtschaft Stellung.
-5 Ausserdem gelten die Gesetzgebung über die Dauer der öffentlichen
-Nebenämter und das Reglement über die Organisation und die
-Arbeitsweise der Kommissionen des Staates.
+1
 
 5
 
@@ -269,6 +274,11 @@ Landwirtschaftsreglement
 
 910.11
 
+5
+
+Ausserdem gelten die Gesetzgebung über die Dauer der öffentlichen
+Nebenämter und das Reglement über die Organisation und die
+Arbeitsweise der Kommissionen des Staates.
 2. ABSCHNITT
 Direktzahlungen und Beiträge (Art. 56 ff. und 70 ff. LwG und 7
 LandwG)
@@ -305,13 +315,13 @@ administrativer Einheiten des Staates anfordern.
 oder mehrere Organisationen übertragen, die gemäss den Anforderungen
 des Bundes akkreditiert sind oder für eine sachgemässe und unabhängige
 Kontrolle Gewähr bieten.
-4 Artikel 42 bleibt vorbehalten.
-
 6
 
 Landwirtschaftsreglement
 
 910.11
+
+4 Artikel 42 bleibt vorbehalten.
 
 Art. 17
 b) Anfechtung der Kontrollen
@@ -327,7 +337,7 @@ Kontrollen, indem es namentlich in den kontrollierten Betrieben
 stichprobenweise Nachkontrollen durchführt.
 Art. 19
 Entscheid des Amts
-1 Das Amt entscheidet, ob die Gesuchstellerin oder der Gesuchsteller
+Das Amt entscheidet, ob die Gesuchstellerin oder der Gesuchsteller
 Anspruch auf eine Direktzahlung oder einen Beitrag hat, und legt
 gegebenenfalls den Betrag fest.
 2 Muss das Amt Verwaltungsmassnahmen oder eine anteilsmässige
@@ -340,6 +350,8 @@ besondere administrative Schritte erforderlich, namentlich weil das
 amtliche Formular ungenaue oder unvollständige Angaben enthält oder zu
 spät eingereicht wird, so kann das Amt eine Gebühr von bis zu 500
 Franken erheben.
+1
+
 3. ABSCHNITT
 Soziale Begleitmassnahmen (Art. 78 ff. LwG und 39 LandwG)
 Art. 20
@@ -351,7 +363,6 @@ Betriebshilfe ist die Direktion zuständig.
 2 Die Direktion kann die Befugnis, über Betriebshilfen zu entscheiden,
 dem Amt übertragen, wenn der Betrag nicht mehr als 50 000 Franken
 beträgt.
-
 7
 
 Landwirtschaftsreglement
@@ -424,12 +435,10 @@ wurde, ausser das Amt bewilligt dies ausdrücklich.
 Gewährung der Investitionskredite.
 Art. 26
 c) Garantien und Rang der Garantien
-Investitionskredite sind wenn möglich gegen Realsicherheiten zu
+1 Investitionskredite sind wenn möglich gegen Realsicherheiten zu
 gewähren.
 2 Das Amt kann akzeptieren, dass die Staatsgarantien im Rang hinter die
 der anderen Gläubiger zurücktreten.
-1
-
 Art. 27
 Mindestbetrag für Investitionskredite
 Für einzelbetriebliche Massnahmen werden keine Investitionskredite unter
@@ -511,8 +520,11 @@ a) Befugnisse
 Die Pflanzenschutzkommission (PSK) ist beratendes Organ im Bereich
 Pflanzenschutz.
 Art. 36
+
 b) Zusammensetzung und Organisation
+
 1 Die PSK setzt sich aus 9 Mitgliedern zusammen, und zwar aus einer
+
 Vertreterin oder einem Vertreter:
 a) des Amts für Landwirtschaft;
 b) des Amts für Umwelt;
@@ -593,7 +605,7 @@ Gemeinschaftsformen zuständig.
 nötigen Unterlagen und eine Begründung enthalten.
 Art. 40
 Überprüfung der Anerkennung
-1 Das Amt überprüft periodisch, ob die anerkannten Betriebe und
+Das Amt überprüft periodisch, ob die anerkannten Betriebe und
 Betriebsgemeinschaften die Voraussetzungen der Verordnung über
 landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen
 noch erfüllen.
@@ -605,6 +617,8 @@ stattgefunden hat, oder
 Produktionsstätten geändert hat, oder
 – die bei der Anerkennung bestehenden landwirtschaftlichen
 Pachtverträge geändert wurden.
+1
+
 Art. 41
 
 Entscheid des Amtes
@@ -652,8 +666,11 @@ Umsetzung der kantonalen Landwirtschaftspolitik
 1. ABSCHNITT
 Organisation (Art. 5 ff. LandwG)
 Art. 44
+
 Staatsrat (Art. 5 und 6 LandwG)
+
 1 Die allgemeinen Ziele der kantonalen Agrarpolitik werden aufgrund des
+
 Vierjahresprogramms der Agrarpolitik des Bundes festgelegt. Sie müssen
 innerhalb eines Jahres nach der Festlegung des 4-Jahres-Finanzrahmens
 durch die eidgenössischen Räte verabschiedet werden.
@@ -747,7 +764,6 @@ genannten Personen, die einen Landwirtschaftsbetrieb nebenberuflich
 bewirtschaften, ein Darlehen erhalten, wenn der erforderliche
 Arbeitsbedarf des Betriebs mindestens 0,75 Standardarbeitskräfte (SAK)
 beträgt.
-
 Art. 50
 b) Bedingungen für die Gewährung der Darlehen
 Die in Artikel 49 genannten Personen können ein Darlehen erhalten, sofern
@@ -778,21 +794,32 @@ eidgenössischer oder kantonaler Gesetzesbestimmungen gewährte Hilfe
 beantragen. Der Fonds kann nur beansprucht werden, wenn keine oder
 keine ausreichenden Hilfen gewährt werden.
 Art. 52
+
 Mindest- und Höchstbetrag des Darlehens
+
 1 Es werden keine Darlehen unter 20 000 Franken gewährt.
-2 Die Summe der Darlehen, einschliesslich des Restbetrags noch nicht
+2
+
+Die Summe der Darlehen, einschliesslich des Restbetrags noch nicht
 vollständig zurückbezahlter Darlehen, liegt bei höchstens 500 000
 Franken. Der Staatsrat kann Ausnahmen beschliessen.
 Art. 53
+
 Weitere Bedingungen (Art. 18 und 19 LandwG)
-1 Bei der Gewährung von Darlehen werden die Anforderungen des Naturund Landschaftsschutzes, des Umwelt- und Tierschutzes, der
+
+1 Bei der Gewährung von Darlehen werden die Anforderungen des Natur-
+
+und Landschaftsschutzes, des Umwelt- und Tierschutzes, der
 Raumplanung und der umweltschonenden Produktion berücksichtigt.
 2 Das Darlehen wird verweigert, wenn Verpflichtungen eingegangen oder
 Massnahmen ergriffen wurden, bevor ein formeller Entscheid gefällt wird.
 Art. 54
+
 Festlegung des Zinssatzes (Art. 16 und 19 Abs. 2 LandwG)
+
 1 Grundsätzlich werden die Darlehen zinslos gewährt.
 2 Ein reduzierter Zins wird jedoch erhoben für:
+
 a) den Kauf von zusätzlichem Boden,
 b) den Bau von Anlagen und Infrastrukturen oder
 
@@ -808,8 +835,11 @@ Erzeugnisse.
 3 Der Zinssatz beträgt mindestens 1 %. Er darf jedoch nicht mehr als 3 %
 betragen.
 Art. 55
+
 Garantien und Rang der Garantien (Art. 22 LandwG)
+
 1 Die Darlehen sind wenn möglich gegen Realsicherheiten zu gewähren.
+
 Darlehen können aufgrund anderer Garantien gewährt werden, namentlich
 aufgrund:
 a) einer Versicherungspolice,
@@ -818,13 +848,21 @@ c) einer solidarischen Verpflichtung.
 2 Das Amt kann akzeptieren, dass die Staatsgarantien im Rang hinter die
 der anderen Gläubiger zurücktreten.
 Art. 56
+
 Verfahren (Art. 22 LandwG)
+
 1 Die Darlehensgesuche müssen an das Amt gerichtet werden.
 2 Im Entscheid legt die zuständige Behörde insbesondere fest:
-a) die Höhe des Darlehens;
-b) die Art der Garantien;
-c) die Amortisationsmodalitäten;
-d) gegebenenfalls weitere Bedingungen und Auflagen, insbesondere eine
+
+a)
+b)
+c)
+d)
+
+die Höhe des Darlehens;
+die Art der Garantien;
+die Amortisationsmodalitäten;
+gegebenenfalls weitere Bedingungen und Auflagen, insbesondere eine
 allfällige vorzeitige Rückzahlung;
 e) die Einzelheiten der Auszahlung des Darlehens.
 3 Müssen Grundpfandverschreibungen errichtet werden, so gilt der
@@ -835,8 +873,11 @@ Freiburg.
 4 Wenn das Darlehen mit einem reduzierten Zins gewährt wird, so legt die
 zuständige Behörde ausserdem den Zinssatz fest.
 Art. 57
+
 Entscheid
+
 1 Der Staatsrat entscheidet unter Berücksichtigung von Artikel 3 über die
+
 Gewährung von Darlehen über 500 000 Franken.
 
 18
@@ -849,15 +890,17 @@ Landwirtschaftsreglement
 
 dem Amt die Befugnis übertragen, über Beträge bis 50 000 Franken zu
 entscheiden.
-
 Art. 58
 Kontrolle
 Das Amt kann Kontrollen auf dem Betrieb vornehmen, um die
 Verwendung der Darlehen zu überprüfen. Es koordiniert diese Tätigkeiten
 mit anderen Kontrollen gemäss den Grundsätzen nach Artikel 42.
 Art. 59
+
 Rückzahlung
+
 1 Die Rückzahlungsmodalitäten werden je nach Art der vorgeschlagenen
+
 Massnahme und unter Berücksichtigung der wirtschaftlichen Verhältnisse
 der Empfängerin oder des Empfängers festgelegt.
 2 Die Darlehen müssen innerhalb einer Frist von höchsten 15 Jahren
@@ -905,8 +948,11 @@ Erzeugnissen, die zur örtlichen Ernährungskultur gehören, ermöglichen,
 Bestandteil des überlieferten Kulturguts zu bleiben, das für das
 gastronomische und agro-touristische Image unabdingbar ist.
 Art. 62
+
 c) Unterstützungsbeiträge
+
 1 Die Unterstützungsbeiträge sollen ermöglichen, die lokale Dynamik und
+
 den Einbezug der Produzentinnen und Produzenten in das betreffende
 Vorgehen zu verstärken. Sie sollen ausserdem zur Imageförderung des
 Kantons im Bereich der landwirtschaftlichen Erzeugnisse beitragen. Sie
@@ -966,7 +1012,6 @@ eines Produktionszweiges zusammensetzen.
 2 Die Förderungsmassnahmen können ausnahmsweise Einzelpersonen
 gewährt werden, jedoch nur zur Unterstützung innovativer Produkte oder
 der Entwicklung von neuen landwirtschaftlichen Erzeugnissen.
-
 Art. 66
 
 b) Gegenseitige Ergänzung der Förderungsmassnahmen (Art.
@@ -983,14 +1028,21 @@ Ein vollständiges Dossier zur Begründung der beantragten
 Förderungsmassnahmen muss beigelegt werden.
 3 Grundsätzlich muss ein Gesuch für das folgende Jahr spätestens Ende
 Jahr eingereicht werden.
-
 Art. 68
+
 b) Gesuchsdossier
+
 1 Das Dossier enthält:
-a) die Ziele des Projekts;
-b) die Planung seiner Umsetzung;
-c) die Verwendung der beantragten Hilfen nach Aufgabenbereich;
-d) der Gesamtbetrag der beantragten Hilfe;
+
+a)
+b)
+c)
+d)
+
+die Ziele des Projekts;
+die Planung seiner Umsetzung;
+die Verwendung der beantragten Hilfen nach Aufgabenbereich;
+der Gesamtbetrag der beantragten Hilfe;
 21
 
 Landwirtschaftsreglement
@@ -1020,11 +1072,17 @@ c) die Produktionskapazitäten;
 d) das Absatzverfahren;
 e) die Finanzkraft der Gesuchstellerin oder des Gesuchstellers.
 Art. 70
+
 Festlegung der Finanzhilfe
+
 1 Die Finanzhilfe beträgt grundsätzlich nicht mehr als 40 % des gesamten
+
 für das Projekt budgetierten Betrages.
-2 Die Finanzhilfe kann grundsätzlich 50 000 Franken pro Projekt nicht
+Die Finanzhilfe kann grundsätzlich 50 000 Franken pro Projekt nicht
 überschreiten.
+
+2
+
 Art. 71
 Gewährung
 Im Rahmen des vom Staatsrat beschlossenen Vierjahresprogramms legt die
@@ -1094,16 +1152,24 @@ einzuholen.
 2 Das Amt kann gemäss dem für Direktzahlungen und Beiträge
 vorgesehenen Verfahren Kontrollen auf dem Betrieb durchführen.
 Art. 77
+
 Verfahren und Gewährung
+
 1 Das Gesuch wird im Rahmen des Verfahrens für die Direktzahlungen an
+
 das Amt gerichtet.
 2 Das Amt teilt den Entscheid über die Gewährung gleichzeitig mit dem
+
 Entscheid über die Direktzahlungen mit.
 B. Innovation (Art. 34 LandwG)
 Art. 78
+
 Organisation
+
 1 Die Direktion schreibt den Innovationspreis aus.
-2 Sie lässt die Ausschreibung im Amtsblatt und in anderen geeigneten
+2
+
+Sie lässt die Ausschreibung im Amtsblatt und in anderen geeigneten
 Medien veröffentlichen.
 3 Der Innovationspreis wird von einer Jury verliehen, die von der Direktion
 ernannt wird.
@@ -1141,8 +1207,11 @@ a) Grad der Innovation und Kreativität;
 b) Machbarkeit;
 c) technisches, wirtschaftliches und/oder ökologisches Interesse.
 Art. 81
+
 Preis
+
 1 Der Preis wird alle zwei Jahre für ein oder mehrere Projekte verliehen; er
+
 besteht aus einem Barbetrag von insgesamt 20 000 Franken und einem
 Diplom.
 2 Ist kein Projekt genügend interessant, so kann der Preis nicht verliehen
@@ -1157,8 +1226,11 @@ c) die Mulchsaat;
 d) das Anlegen und Belassen von Grasstreifen, solange sie nicht mit
 Direktzahlungen des Bundes abgegolten werden;
 Art. 83
+
 Bedingungen
+
 1 Beiträge können den Bewirtschafterinnen und Bewirtschaftern gewährt
+
 werden, die mit dem Amt einen Vertrag für mindestens 5 Jahre
 abgeschlossen haben.
 2 Als Bewirtschafterin oder Bewirtschafter gelten Personen, die der
@@ -1186,11 +1258,13 @@ und
 Bewirtschafter Anrecht auf Direktzahlungen haben.
 Art. 84
 Festlegung der Beträge
-1 Der Gesamtbetrag der Beiträge wird im Voranschlag im Rahmen der
+Der Gesamtbetrag der Beiträge wird im Voranschlag im Rahmen der
 agrarpolitischen Richtlinien festgelegt.
 2 Die Höhe der Beiträge wird aufgrund des Umfangs der betreffenden
 Flächen und der voraussichtlichen Auswirkungen der vereinbarten
 Anbaumethoden und Techniken festgelegt.
+1
+
 Art. 85
 Kontrollen und Gewährung
 Das Amt nimmt gemäss dem für Direktzahlungen und Beiträge
@@ -1282,7 +1356,7 @@ Unterstützungsbedarf besteht, einen Sanierungsplan und unterbreitet ihn der
 Direktion zur Genehmigung.
 Art. 90
 c) Umsetzung
-1 Der Sanierungsplan wird mit der Unterstützung aller betroffenen
+Der Sanierungsplan wird mit der Unterstützung aller betroffenen
 Verwaltungseinheiten umgesetzt.
 2 Die Verwaltungseinheiten, die gegenüber einem gemeldeten Betrieb einen
 vollstreckbaren Entscheid zu fällen beabsichtigen, unterrichten den Stab
@@ -1293,6 +1367,8 @@ Wenn nötig kontaktiert er namentlich die Kantonspolizei, das
 Friedensgericht, den Oberamtmann, das Betreibungsamt und/oder die
 Freiburgische Vereinigung für den landwirtschaftlichen Betriebshelferdienst
 (SECADA).
+1
+
 4. KAPITEL
 Schlussbestimmungen
 Art. 91
@@ -1442,6 +1518,7 @@ Grundpfandrechtssteuern (SGF 635.1.1):
 – …
 b) Ausführungsgesetz vom 14. Februar 1961 zum Bundesgesetz vom
 8. März 1960 über die Nationalstrassen (SGF 741.8):
+
 31
 
 Landwirtschaftsreglement
