@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Ordinanza del DFF del 6 dicembre 2001 concernente l'ordinanza sul personale federale (O-OPers)"
 short: "O-OPers"
 lang: "it"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20090201-it-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20091001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20091001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 del DFF concernente l’ordinanza sul personale federale
 (O-OPers)
-del 6 dicembre 2001 (Stato 1° febbraio 2009)
+del 6 dicembre 2001 (Stato 1° ottobre 2009)
 
 Il Dipartimento federale delle finanze
 visto l’articolo 116 capoverso 1 dell’ordinanza del 3 luglio 20011
@@ -113,10 +113,9 @@ Eliminazione delle divergenze
 
 1 Gli impiegati che non concordano con la valutazione del personale possono chie-
 
-dere per iscritto, entro quattordici giorni dalla firma del modulo di valutazione, un
-riesame da parte della persona alla quale il loro superiore è direttamente subordinato.
-Essa effettua un colloquio con le parti in conflitto e prende una decisione entro
-quattordici giorni.
+dere per iscritto, entro 14 giorni dalla firma del modulo di valutazione, un riesame
+da parte della persona alla quale il loro superiore è direttamente subordinato. Essa
+effettua un colloquio con le parti in conflitto e prende una decisione entro 14 giorni.
 2 Se non è raggiunto un accordo, gli Uffici federali prevedono un altro servizio
 
 interno all’ufficio al quale può essere richiesto per iscritto un ulteriore riesame colloquiale. Si applicano le medesime scadenze.
@@ -163,17 +162,18 @@ b.
 
 per gli impiegati di cui all’articolo 33 capoverso 1 lettera c OPers, l’ultimo
 giorno del semestre in cui compiono 61 anni, se hanno esercitato la funzione
-di ufficiale di professione per 10 anni;
+di ufficiale di professione per dieci anni;
 
 c.
 
 per gli impiegati di cui all’articolo 33 capoverso 2 lettera a OPers, l’ultimo
 giorno del semestre in cui compiono 62 anni, se hanno esercitato la funzione
-di ufficiale di professione per 10 anni;
+di ufficiale di professione per dieci anni;
 
 d.
 
-per gli impiegati di cui all’articolo 33 capoverso 2 lettere b e c OPers, l’ultimo giorno del mese in cui compiono 62 anni;
+per gli impiegati di cui all’articolo 33 capoverso 2 lettere b e c OPers,
+l’ultimo giorno del mese in cui compiono 62 anni;
 
 e.
 
@@ -401,8 +401,8 @@ Art. 21 e 229
 
 Abrogato dal n. I dell’O del DFF del 16 dic. 2008, con effetto dal 1° gen. 2009
 (RU 2008 6413).
-Abrogati dal n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del
-sistema salariale del personale federale, con effetto dal 1° feb. 2009 (RU 2009 351).
+Abrogati dal n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del sistema
+salariale del personale federale, con effetto dal 1° feb. 2009 (RU 2009 351).
 
 Personale federale. O del DFF
 
@@ -434,8 +434,10 @@ computo le rendite del coniuge e dei figli dell’impiegato.
 all’articolo 56 OPers, rimane all’impiegato fatte salve le compensazioni tra gli istituti di sicurezza sociale.
 3 Se l’impiegato soggiorna in uno stabilimento ospedaliero a spese dell’assicura-
 
-zione militare o dell’INSAI i diritti ai sensi dell’articolo 27 dell’ordinanza del 20 dicembre 198210 sull’assicurazione contro gli infortuni oppure quelli ai sensi dell’articolo 21 dell’ordinanza del 10 novembre 199311 sull’assicurazione militare sono
-ridotti.
+zione militare o dell’INSAI i diritti ai sensi dell’articolo 27 dell’ordinanza del
+20 dicembre 198210 sull’assicurazione contro gli infortuni oppure quelli ai sensi
+dell’articolo 21 dell’ordinanza del 10 novembre 199311 sull’assicurazione militare
+sono ridotti.
 Art. 25
 
 Assegni sociali
@@ -502,7 +504,7 @@ d.
 per gli orfani di padre e di madre 20 per cento del guadagno determinante ai
 sensi della lettera a.
 
-2 In caso di deroga al sistema di stipendio dell’Amministrazione federale il guadagno determinante è stabilito d’intesa con l’UPFER.
+2 In caso di deroga al sistema di stipendio dell’Amministrazione federale il guadagno determinante è stabilito d’intesa con l’UFPER.
 3 Le prestazioni in caso d’infortunio professionale o di menomazioni dovute a una
 
 malattia professionale equiparabile a un infortunio professionale sono versate soltanto nei limiti in cui l’impiegato interessato, il coniuge, il convivente e i figli possono far valere diritti alle prestazioni della Cassa pensioni della Confederazione.
@@ -825,7 +827,7 @@ attività in un’associazione professionale del personale della Confederazione:
 40 giorni lavorativi all’anno;
 2. per i membri della direzione o del Comitato centrale: il tempo necessario fino a un massimo di 20 giorni lavorativi all’anno;
 3. per gli altri impiegati: il tempo necessario per l’attività in organi
-dell’associazione fino a un massimo di 8 giorni lavorativi all’anno;
+dell’associazione fino a un massimo di otto giorni lavorativi all’anno;
 
 c.
 
@@ -835,13 +837,13 @@ esercizio di una funzione pubblica: il tempo necessario fino a un massimo di
 d.
 
 perfezionamento, specialmente di natura sindacale: il tempo necessario fino
-a un massimo di 6 giorni lavorativi in 2 anni;
+a un massimo di sei giorni lavorativi in due anni;
 
 e.
 
 operazioni all’estero in corpi volontari in caso di catastrofe nonché
 nell’ambito di azioni di preservazione della pace e di buoni uffici: il tempo
-necessario fino a un massimo di 6 mesi in 2 anni;
+necessario fino a un massimo di sei mesi in due anni;
 
 f.
 
@@ -852,10 +854,11 @@ massimo di 30 giorni lavorativi all’anno.
 
 a.
 
-matrimonio (compreso il matrimonio civile): 6 giorni lavorativi;
+matrimonio (compreso il matrimonio civile): sei giorni lavorativi;
 
-b.25 nascita di un figlio proprio (congedo paternità): 5 giorni lavorativi, da prendere di seguito o singolarmente, nei sei mesi successivi alla nascita di uno o
-più figli;
+b.25 nascita di un figlio proprio (congedo paternità): cinque giorni lavorativi, da
+prendere di seguito o singolarmente, nei sei mesi successivi alla nascita di
+uno o più figli;
 
 25
 
@@ -863,11 +866,11 @@ c.
 
 cura di un membro della famiglia colpito improvvisamente da una malattia
 grave o vittima di un infortunio: il tempo necessario fino a un massimo di
-2 giorni lavorativi per ogni evento;
+due giorni lavorativi per ogni evento;
 
 d.
 
-decesso del coniuge, del convivente, di un genitore o di un figlio: 3 giorni
+decesso del coniuge, del convivente, di un genitore o di un figlio: tre giorni
 lavorativi;
 
 e.
@@ -1230,9 +1233,9 @@ informano l’UFPER a intervalli adeguati in merito alla gestione delle idee;
 
 c.
 
-coordinano con l’UPFER le proposte di miglioramento a livello interdipartimentale.
+coordinano con l’UFPER le proposte di miglioramento a livello interdipartimentale.
 
-2 L’UPFER svolge i seguenti compiti:
+2 L’UFPER svolge i seguenti compiti:
 
 18
 
@@ -1331,6 +1334,9 @@ malattia o infortunio.
 
 medico al servizio competente. In caso di assenze ripetute per malattia tale termine
 può essere ridotto.
+2bis In caso di pandemie che costituiscono una minaccia per la salute pubblica, il
+termine di cui al capoverso 2 è prorogato a dieci giorni di lavoro. Il DFF stabilisce
+l’inizio e la fine della misura.31
 3 Se il ritorno da un viaggio all’estero è reso impossibile da una malattia o da un
 
 infortunio un medico deve certificare la durata dell’incapacità di viaggiare.
@@ -1349,11 +1355,26 @@ necessari per la determinazione e il versamento delle prestazioni del datore di 
 favore di terzi.
 2 Se ha sciolto il rapporto di lavoro e riceve prestazioni in virtù degli articoli 63 e 79
 
-capoverso 5 OPers, l’impiegato annuncia in modo veritiero alla sua unità organizzativa gli altri redditi da attività lucrativa e rendite.31
+capoverso 5 OPers, l’impiegato annuncia in modo veritiero alla sua unità organizzativa gli altri redditi da attività lucrativa e rendite.32
 3 Gli
 
 impiegati devono essere informati in maniera appropriata dell’obbligo di
 annuncio in virtù dei capoversi 1 e 2.
+
+31
+32
+
+20
+
+Introdotto dal n. I dell'O del DFF del 22 set. 2009, in vigore dal 1° ott. 2009
+(RU 2009 4771).
+Nuovo testo giusta il n. I1 dell’O del DFF del 16 giu. 2008 concernente modifiche del
+diritto federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal
+1° lug. 2008 (RU 2008 2739).
+
+Personale federale. O del DFF
+
+172.220.111.31
 
 Capitolo 6: Partecipazione e collaborazione con le parti sociali
 Art. 63
@@ -1363,18 +1384,6 @@ Comitato di seguito delle parti sociali
 
 Il comitato di seguito osserva la prassi delle remunerazioni, come pure le questioni
 riguardanti il tempo di lavoro e i congedi concernenti in particolare:
-31
-
-20
-
-Nuovo testo giusta il n. I1 dell’O del DFF del 16 giu. 2008 concernente modifiche del
-diritto federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal
-1° lug. 2008 (RU 2008 2739).
-
-Personale federale. O del DFF
-
-172.220.111.31
-
 a.
 
 la valutazione della funzione;
@@ -1405,17 +1414,16 @@ Diritto previgente: abrogazione
 I seguenti atti legislativi sono abrogati:
 1.
 
-Ordinanza del DFF del 5 dicembre 198632 sul computo del tempo di viaggio;
+Ordinanza del DFF del 5 dicembre 198633 sul computo del tempo di viaggio;
 
 2.
 
-Ordinanza del DFF del 18 dicembre 198733 sui giorni di riposo del personale
+Ordinanza del DFF del 18 dicembre 198734 sui giorni di riposo del personale
 dell’Amministrazione generale della Confederazione;
-Ordinanza del DFF del 30 giugno 198734 concernente il reddito determinante e l’obbligo di cessione nel campo di occupazioni accessorie;
+Ordinanza del DFF del 30 giugno 198735 concernente il reddito determinante e l’obbligo di cessione nel campo di occupazioni accessorie;
 
 3.
 
-32
 33
 34
 35
@@ -1423,34 +1431,24 @@ Ordinanza del DFF del 30 giugno 198734 concernente il reddito determinante e l�
 37
 38
 39
-40
 
 4.
 
-Ordinanza del DFF del 21 dicembre 197235 concernente l’indennità di residenza prevista nella legge sull’ordinamento del funzionari federali;
+Ordinanza del DFF del 21 dicembre 197236 concernente l’indennità di residenza prevista nella legge sull’ordinamento del funzionari federali;
 
 5.
 
-Ordinanza del DFF del 5 maggio 198936 concernente la Commissione peritale incaricata di valutare le funzioni nell’amministrazione generale della
+Ordinanza del DFF del 5 maggio 198937 concernente la Commissione peritale incaricata di valutare le funzioni nell’amministrazione generale della
 Confederazione (O Commissione I);
 
 6.
 
-Ordinanza del DFF del 1 settembre 198937 della Commissione peritale incaricata di valutare le funzioni superiori (O CFS II);
+Ordinanza del DFF del 1 settembre 198938 della Commissione peritale incaricata di valutare le funzioni superiori (O CFS II);
 
 7.
 
-Ordinanza del DFF del 18 dicembre 198738 sull’indennità per servizio
+Ordinanza del DFF del 18 dicembre 198739 sull’indennità per servizio
 domenicale nei giorni festivi;
-
-8.
-
-Ordinanza del DFF del 4 novembre 199139 concernente il servizio di picchetto nell’amministrazione generale della Confederazione
-
-9.
-
-Ordinanza del DFF del 30 giugno 198740 concernente la gratificazione per
-anzianità di servizio;
 
 [RU 1987 25, 1995 5128]
 [RU 1988 387, 1995 5129]
@@ -1460,8 +1458,6 @@ anzianità di servizio;
 [RU 1990 927]
 [RU 1989 2344]
 [RU 1988 399, 1995 5137]
-[RU 1992 7]
-[RU 1987 936, 1995 5138]
 
 21
 
@@ -1469,22 +1465,31 @@ anzianità di servizio;
 
 Personale federale
 
-10. Ordinanza del DFF del 18 dicembre 198741 concernente le vacanze del personale dell’amministrazione generale della Confederazione
-11. Regolamento del DFF del 3 febbraio 199742 dell’istanza paritetica di ricorso
+8.
+
+Ordinanza del DFF del 4 novembre 199140 concernente il servizio di picchetto nell’amministrazione generale della Confederazione
+
+9.
+
+Ordinanza del DFF del 30 giugno 198741 concernente la gratificazione per
+anzianità di servizio;
+
+10. Ordinanza del DFF del 18 dicembre 198742 concernente le vacanze del personale dell’amministrazione generale della Confederazione
+11. Regolamento del DFF del 3 febbraio 199743 dell’istanza paritetica di ricorso
 conformemente all’ordinamento dei funzionari;
-12. Ordinanza del DFF del 13 settembre 199343 sull’assunzione temporanea di
+12. Ordinanza del DFF del 13 settembre 199344 sull’assunzione temporanea di
 ex apprendisti;
-13. Ordinanza del DFF del 17 febbraio 196044 concernente il servizio medico
+13. Ordinanza del DFF del 17 febbraio 196045 concernente il servizio medico
 dell’amministrazione generale della Confederazione;
-14. Ordinanza del DFF del 14 novembre 198945 sul lavoro allo schermo visualizzatore;
-15. Ordinanza del DFF del 5 giugno 199146 sull’aumento del salario reale del
+14. Ordinanza del DFF del 14 novembre 198946 sul lavoro allo schermo visualizzatore;
+15. Ordinanza del DFF del 5 giugno 199147 sull’aumento del salario reale del
 personale federale nel 1991;
-16. Ordinanza del DFF del 20 dicembre 199547 concernenti differenti forme di
+16. Ordinanza del DFF del 20 dicembre 199548 concernenti differenti forme di
 durata del lavoro nell’Amministrazione generale della Confederazione
 (OFDL);
-17. Ordinanza del DFF del 18 aprile 199148 concernente le indennità per assenze
+17. Ordinanza del DFF del 18 aprile 199149 concernente le indennità per assenze
 di servizio;
-18. Ordinanza del DFF del 26 agosto 196849 concernente il guadagno determinante per il calcolo delle prestazioni assistenziali della Confederazione in
+18. Ordinanza del DFF del 26 agosto 196850 concernente il guadagno determinante per il calcolo delle prestazioni assistenziali della Confederazione in
 caso d’infortunio di servizio.
 Art. 65
 
@@ -1494,6 +1499,7 @@ Disposizioni transitorie per la valutazione delle funzioni
 La valutazione delle funzioni secondo l’articolo 52 capoverso 4 OPers si basa per
 analogia sui numeri tra 2001 e 5024 delle prescrizioni del 1° gennaio 1989 concernenti le promozioni del DFF, purché l’OPers e la presente ordinanza non stabiliscano diversamente.
 
+40
 41
 42
 43
@@ -1503,9 +1509,12 @@ analogia sui numeri tra 2001 e 5024 delle prescrizioni del 1° gennaio 1989 conc
 47
 48
 49
+50
 
 22
 
+[RU 1992 7]
+[RU 1987 936, 1995 5138]
 [RU 1988 401, 1995 5140, 1997 980]
 [RU 1997 768, 2001 123]
 [RU 1993 2937]
@@ -1520,7 +1529,7 @@ Personale federale. O del DFF
 
 172.220.111.31
 
-Art. 6650
+Art. 6651
 Art. 67
 
 Disposizioni transitorie per il versamento proporzionale
@@ -1539,7 +1548,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-50
+51
 
 Abrogato dal n. I1 dell’O del DFF del 16 giu. 2008 concernente modifiche del diritto
 federale in seguito al cambiamento di primato presso PUBLICA, con effetto dal
@@ -2076,8 +2085,8 @@ Baden
 8
 Bagnes
 2
-Bagnes/Médières
 4
+Bagnes/Médières
 Bagnes/Sarreyer
 4
 Bagnes/Verbier-Mondzeu 4
@@ -2086,8 +2095,8 @@ Balerna
 3
 Balgach
 0
-Ballaigues
 0
+Ballaigues
 Ballens
 0
 Ballwil
@@ -2116,8 +2125,8 @@ Bärschwil
 1
 Bas-Vully
 0
-Basadingen
 1
+Basadingen
 Basel
 13
 Bassecourt
@@ -3045,8 +3054,8 @@ Chamoson
 0
 Champagne
 0
-Champéry
 2
+Champéry
 Chancy
 4
 *
@@ -3081,8 +3090,8 @@ Chavannes-des-Bois
 Chavannes-les-Forts
 0
 Chavannes-près-Renens 13
-Chavornay
 2
+Chavornay
 Chêne-Bougeries
 13
 Chêne-Bourg
@@ -3159,8 +3168,8 @@ Chiasso
 5
 Chiggiogna
 0
-Chigny
 1
+Chigny
 Chippis
 1
 Chironico
@@ -3189,14 +3198,14 @@ Collombey-Muraz
 1
 Collonge-Bellerive
 9
-Collonges
 1
+Collonges
 Cologny
 10
 Colombier (NE)
 4
-Colombier (VD)
 0
+Colombier (VD)
 Comano
 3
 Combremont-le-Petit
@@ -3869,8 +3878,8 @@ Ersigen
 1
 Erstfeld
 0
-Eschenbach (LU)
 0
+Eschenbach (LU)
 Eschenbach (SG)
 1
 Eschenz
@@ -3892,8 +3901,8 @@ Etagnières
 0
 Etoy
 1
-Ettingen
 4
+Ettingen
 Ettiswil
 1
 Etzgen
@@ -3910,8 +3919,8 @@ A * Evolène/Arolla
 4
 B * Evolène/La Sage
 3
-Eysins
 3
+Eysins
 Fahrni
 Fahrwangen
 Fahy
@@ -4271,8 +4280,8 @@ Les Genevez (JU)
 0
 Genolier
 0
-Genthod
 8
+Genthod
 Gentilino
 3
 Gerlafingen
@@ -4543,8 +4552,8 @@ Grindel
 0
 Grindelwald
 6
-Grolley
 4
+Grolley
 Grône
 0
 Grono
@@ -4567,8 +4576,8 @@ Gruyères
 1
 Gryon
 4
-Gsteig
 3
+Gsteig
 Gsteigwiler
 3
 Guarda
@@ -5010,31 +5019,6 @@ Jussy
 4
 4
 
-0
-0
-2
-2
-0
-0
-7
-2
-2
-1
-4
-2
-1
-4
-0
-1
-0
-5
-0
-1
-0
-1
-0
-0
-
 4252
 4308
 4169
@@ -5166,6 +5150,31 @@ Isenthal
 Isérables
 L’Isle
 Isone
+
+0
+0
+2
+2
+0
+0
+7
+2
+2
+1
+4
+2
+1
+4
+0
+1
+0
+5
+0
+1
+0
+1
+0
+0
 
 37
 
@@ -5526,8 +5535,8 @@ Lens
 1
 Lentigny
 0
-Lenzburg
 2
+Lenzburg
 Leuggern
 1
 Leuk
@@ -5538,8 +5547,8 @@ Leutwil
 0
 Leuzigen
 0
-Leysin
 7
+Leysin
 Leytron
 0
 Lichtensteig
@@ -5561,8 +5570,8 @@ Lignières
 0
 Ligornetto
 1
-Limpach
 1
+Limpach
 Lindau
 0
 Linden
@@ -5926,14 +5935,14 @@ Mauensee
 0
 Maur
 4
-Medeglia
 0
+Medeglia
 Medel (Lucmagn)
 2
 A * Medel (Lucmagn) Platta 3
+3
 *
 Medels im Rheinwald
-3
 Meggen
 6
 Meierskappel
@@ -5944,8 +5953,8 @@ Meilen
 6
 Meinier
 9
-Meinisberg
 1
+Meinisberg
 Meiringen
 4
 Meisterschwanden
@@ -5968,8 +5977,8 @@ Menziken
 2
 Menzingen
 2
-Menznau
 0
+Menznau
 *
 Menzonio
 2
@@ -5992,8 +6001,8 @@ Metzerlen
 1
 Mex (VD)
 1
-Meyriez
 0
+Meyriez
 Meyrin
 13
 Mézières (FR)
@@ -6082,14 +6091,14 @@ Mon
 Mönchaltorf
 2
 Le Mont-sur-Lausanne 8
-Mont-sur-Rolle
 1
+Mont-sur-Rolle
 Montagnola
 2
 Montagny-la-Ville
 0
-Montagny-les-Monts
 0
+Montagny-les-Monts
 Montagny-près-Yverdon 1
 Montana
 2
@@ -6633,14 +6642,14 @@ Oberdorf (BL)
 1
 Oberdorf (NW)
 0
-Oberdorf (SO)
 1
+Oberdorf (SO)
 Oberegg
 1
 Oberehrendingen
 2
-Oberembrach
 1
+Oberembrach
 Oberems
 2
 Oberengstringen
@@ -6657,8 +6666,8 @@ Obergesteln
 2
 Oberglatt
 5
-Obergösgen
 3
+Obergösgen
 Oberhallau
 0
 Oberhelfenschwil
@@ -6873,6 +6882,9 @@ Luogo di lavoro
 11
 5529
 
+B
+C
+
 Ormont-Dessous/Forclaz 3
 Ormont-Dessous/Mosses 3
 Ormont-Dessus
@@ -6893,8 +6905,8 @@ Osogna
 1
 Ossingen
 0
-Ostermundigen
 13
+Ostermundigen
 Otelfingen
 1
 Othmarsingen
@@ -6928,14 +6940,12 @@ Oulens-sous-Echallens 0
 6412
 3294
 
-44
+*
 
-B
-C
+44
 
 A
 
-*
 *
 
 *
@@ -8439,8 +8449,8 @@ St-Prex
 3
 St-Saphorin (Lavaux)
 0
-St-Sulpice (NE)
 0
+St-Sulpice (NE)
 St-Sulpice (VD)
 6
 St-Ursanne
@@ -8463,15 +8473,15 @@ Staffelbach
 0
 Stalden (VS)
 1
-Staldenried
 0
+Staldenried
 Stallikon
 3
 *
 Stampa
 2
-A Stampa-Maloja
 4
+A Stampa-Maloja
 Stans
 2
 Stansstad
@@ -8488,8 +8498,8 @@ Steg
 0
 Stein (AG)
 1
-Stein (AR)
 0
+Stein (AR)
 Stein (Toggenburg)
 0
 Stein am Rhein
@@ -8507,8 +8517,8 @@ Steinhausen
 4
 Steinmaur
 1
-Sternenberg
 0
+Sternenberg
 Stetten (AG)
 0
 Stetten (SH)
@@ -9275,8 +9285,8 @@ Villeret
 1
 Villette (Lavaux)
 4
-Villigen
 3
+Villigen
 Villmergen
 2
 Villnachern
