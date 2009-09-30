@@ -4,8 +4,8 @@ sr: "784.401.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/673"
 title: "Ordinanza del DATEC del 5 ottobre 2007 sulla radiotelevisione"
 lang: "it"
-version: "2007-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20071101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20071101-it-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20091001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20091001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulla radiotelevisione
 
 784.401.11
 
-del 5 ottobre 2007 (Stato 1° novembre 2007)
+del 5 ottobre 2007 (Stato 1° ottobre 2009)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni (DATEC),
@@ -129,7 +129,7 @@ La revisione del conto annuale deve soddisfare i requisiti del Codice delle obbl
 
 RS 220
 
-Radiotelevisione – O del DATEC
+Radiotelevisione. O del DATEC
 
 784.401.11
 
@@ -252,7 +252,7 @@ ai sensi dell’articolo 59 capoverso 1 lettera b LRTV, all’interno della risp
 
 Unione Internazionale delle Telecomunicazioni (www.itu.int)
 
-Radiotelevisione – O del DATEC
+Radiotelevisione. O del DATEC
 
 784.401.11
 
@@ -261,7 +261,8 @@ Art. 10
 (art. 49 cpv. 2 ORTV)
 1 Ha diritto a un contributo secondo l’articolo 57 capoverso 1 LRTV l’emittente le
 
-cui spese d’esercizio annue per la diffusione del programma e il trasporto del segnale d’emissione superano 0,75 franchi per utente di 15 anni e più.
+cui spese d’esercizio annue per la diffusione del programma e il trasporto del
+segnale d’emissione superano 0.57 franchi per utente.5
 2 Queste spese d’esercizio comprendono i costi sostenuti dall’emittente per:
 
 a.
@@ -318,6 +319,11 @@ la pianificazione e la realizzazione di reti di diffusione.
 
 5
 
+Nuovo testo giusta il n. I dell’O del DATEC del 16 set. 2009, in vigore dal 1° ott. 2009
+(RU 2009 4737).
+
+5
+
 784.401.11
 Art. 13
 
@@ -356,7 +362,7 @@ determinato in base ai risultati della rilevazione della Fondazione per la ricer
 sull’utenza radiotelevisiva.
 5 Il
 
-periodo di 10 anni durante il quale può essere accordato il sostegno a
+periodo di dieci anni durante il quale può essere accordato il sostegno a
 un’emittente (art. 50 cpv. 4 ORTV) decorre dall’anno del primo ammortamento
 degli investimenti da parte dell’emittente o dal primo versamento di un indennizzo
 da parte dell’emittente a terzi. È determinante l’evento verificatosi per primo.
@@ -376,7 +382,7 @@ di diffusione, per l’intera Svizzera e per ognuna delle regioni delle tre ling
 
 6
 
-Radiotelevisione – O del DATEC
+Radiotelevisione. O del DATEC
 
 Art. 16
 
@@ -415,6 +421,18 @@ permanente del Consiglio d’Europa.
 Capitolo 6: Entrata in vigore
 Art. 18
 La presente ordinanza entra in vigore il 1° novembre 2007.
+
+Disposizione transitoria della modifica del 16 settembre 20096
+Ha diritto a un contributo secondo l’articolo 57 capoverso 1 LRTV l’emittente
+titolare di una concessione secondo l’articolo 10 capoversi 1 e 3 della legge federale
+del 21 giugno 19917 sulla radiotelevisione le cui spese d’esercizio annue per la
+diffusione del programma e il trasporto del segnale d’emissione superano
+0.75 franchi per utente di 15 anni e più.
+6
+7
+
+RU 1992 601
+RU 2009 4737
 
 7
 
@@ -502,7 +520,7 @@ Totale persone/sesso/età/
 
 784.401.11
 
-Radiotelevisione – O del DATEC
+Radiotelevisione. O del DATEC
 
 3. Radio (misura)
 Unità di misura
@@ -592,7 +610,7 @@ Finale della coppa svizzera di calcio
 –
 
 Finali dei tornei europei di calcio per squadre di club (Champions League,
-Coppa Uefa), in caso di partecipazione di una squadra svizzera
+Coppa Uefa8), in caso di partecipazione di una squadra svizzera
 
 3. Hockey su ghiaccio
 –
@@ -641,4 +659,8 @@ Tour de Suisse
 
 8. Festa federale di lotta svizzera e dei giochi alpestri
 
+8
+
 10
+
+Ora: Europa League
