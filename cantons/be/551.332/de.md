@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.332"
 title: "Verordnung über den Einsatz von Videoüberwachungsgeräten bei Massenveranstaltungen und an öffentlichen Orten"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/111545/de"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/111559/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20748"
 format: "pdf"
 ---
@@ -80,28 +80,10 @@ Anordnung und Einsatz
 
 der Kommandant, dessen oder deren Stellvertreterin oder Stellvertreter oder in dringlichen Fällen
 Korpsangehörige ab Kaderstufe 3 oder deren Stellvertreterinnen und Stellvertreter zuständig.
-2 Die Bild- und Tonaufzeichnungen sind durch uniformierte Korpsangehörige vorzunehmen. Die
+2 Unzulässig ist das Erstellen von Bild- und Tonaufzeichnungen aus unbemannten Flugkörpern, auf denen
 
-Verwendung von an Kundgebungsorten sowie in und vor Stadien fest installierten
-Bildaufzeichnungsgeräten ist zulässig. Bild- und Tonaufzeichnungen dürfen zudem aus öffentlichen und
-privaten Gebäuden und von als polizeiliche Einsatzmittel erkennbaren Fahrzeugen und Fluggeräten aus
-gemacht werden.
-3 Unzulässig ist
-
-a
-
-das Erstellen von Bild- und Tonaufzeichnungen aus unbemannten Flugkörpern, auf denen
-einzelne Personen identifiziert werden können,
-
-b
-
-das Anbringen von Bild- und Tonaufzeichnungsgeräten an Gegenständen, die von
-Teilnehmenden an der Massenveranstaltung mitgetragen werden,
-
-c
-
-das Verbreiten von Bild- und Tonaufzeichnungen ausserhalb der Einsatzleitung mit
-Massenkommunikationsmitteln.
+einzelne Personen identifiziert werden können. [Fassung vom 16. 9. 2009]
+3 ... [Aufgehoben am 16. 9. 2009]
 
 Art. 5
 Zweckbindung
@@ -149,7 +131,6 @@ Videoüberwachungen gemäss Artikel 51a sowie 51b Absätze 1 und 3 PolG anordnen
 2 Das Zustimmungsgesuch ist schriftlich bei der Kantonspolizei einzureichen. Es hat insbesondere zu
 
 enthalten:
-
 a
 
 Situationsplan,
@@ -309,7 +290,6 @@ eine Gebühr gemäss den Bestimmungen der Verordnung vom 22. Februar 1995 über 
 Kantonsverwaltung (Gebührenverordnung, GebV) [BSG 154.21].
 4. Schlussbestimmungen
 Art. 16
-
 Änderung eines Erlasses
 Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung,
 GebV) [BSG 154.21] wird wie folgt geändert:
@@ -317,12 +297,11 @@ Art. 17
 Aufhebung eines Erlasses
 Die Verordnung vom 20. Dezember 1989 über den Einsatz von Bild- und Tonaufzeichnungsgeräten durch
 die Kantonspolizei bei Massenveranstaltungen (Videoverordnung; BSG 551.332) wird aufgehoben.
-Art. 18
+Art. 18 [Fassung vom 16. 9. 2009]
 Inkrafttreten
-1 Diese Verordnung tritt am 1. Juli 2009 in Kraft.
-2 Artikel 4 Absätze 2 und 3 sowie Artikel 13 treten am 1. Oktober 2009 in Kraft. [Eingefügt am 3. Juni 2009;
 
-BAG-Publikation 09–59 erfolgt am 22. 7. 2009]
+1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Juli 2009 in Kraft.
+2 Artikel 13 tritt am 1. Oktober 2009 in Kraft.
 
 Bern, 29. April 2009
 Im Namen des Regierungsrates
@@ -334,3 +313,5 @@ BAG 09–49, in Kraft am 1. 7. 2009
 Änderungen
 3.6.2009 V
 BAG 09–59, in Kraft am 1. 7. 2009 bzw. 1. 10. 2009
+16.9.2009 V
+BAG 09–101, in Kraft am 1. 10. 2009
