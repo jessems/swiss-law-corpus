@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "910.100"
 title: "Verordnung über die Landwirtschaft und die Entwicklung des ländlichen Raumes"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/96982/fr"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/96988/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19090"
 format: "pdf"
 ---
@@ -13,15 +13,13 @@ format: "pdf"
 -1-
 
 Ordonnance
-sur l’agriculture et le développement rural
+sur l'agriculture et le développement rural
 (OcADR)
 du 20 juin 2007
-______________________________________________________________
-
-Le Conseil d’Etat du canton du Valais
-vu la loi sur l’agriculture et le développement rural du 8 février 2007
+Le Conseil d'Etat du canton du Valais
+vu la loi sur l'agriculture et le développement rural du 8 février 2007
 (LcADR);
-sur la proposition du Département de l’économie et du territoire,
+sur la proposition du Département de l'économie et du territoire,
 ordonne:
 
 Titre 1:
@@ -34,19 +32,23 @@ Art. 1
 Compétences
 1
 La Commission cantonale de recours en matière agricole et de remaniements
-parcellaires (ci-après: la Commission) tranche en instance de recours, conformément à l’article 104 LcADR.
+parcellaires (ci-après: la Commission) tranche en instance de recours,
+conformément à l'article 104 LcADR.
 2
-Dans les cas où aucune autre autorité n’est compétente pour rendre une décision, elle est saisie des litiges en première instance.
+Dans les cas où aucune autre autorité n'est compétente pour rendre une
+décision, elle est saisie des litiges en première instance.
 Art. 2
 Composition
 1
-La commission est composée de neuf membres, dont trois de langue allemande.
+La commission est composée de neuf membres, dont trois de langue
+allemande.
 2
 Elle est assistée de deux greffiers juristes, dont un de langue allemande, et de
 deux greffiers juristes suppléants, dont un de langue allemande.
 Art. 3
 Organisation
-1 Le Conseil d’Etat désigne le président et le vice-président pour une période
+1
+Le Conseil d'Etat désigne le président et le vice-président pour une période
 administrative. Les mandats sont renouvelables.
 2
 Chaque décision est prise par une cour de trois membres, dont un greffier
@@ -55,99 +57,119 @@ juriste de la langue de traitement du dossier.
 Le président décide de la composition de la cour appelée à rendre la décision.
 4
 Le greffier juriste instruit le dossier et rédige un rapport.
-
-910.100
--2Art. 4
+Art. 4
 Secrétariat
 1
-Les recours sont à adresser à la commission. Celle-ci informe le service, les
-offices concernés et transmet le recours au président de la commission.
+Les recours sont à adresser à la commission. Celle-ci en informe le service,
+les autres parties et les autorités concernées.1
 2
 La Commission instruit le dossier, assume son propre secrétariat et transmet
 copie des décisions rendues au service.
-Art. 5
+1
+
+Nouvelle teneur selon la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+
+910.100
+-2Art. 5
 Indemnisation
-Le Conseil d’Etat fixe par arrêté le mode d’indemnisation des membres de la
+Le Conseil d'Etat fixe par arrêté le mode d'indemnisation des membres de la
 commission.
 
 Chapitre 2: Commission de formation professionnelle agricole
 Art. 6
 Composition
 1
-La Commission cantonale de formation professionnelle agricole est composée de sept à neuf membres représentant les différents secteurs de
-l’agriculture, les régions de production et les régions linguistiques, ainsi que le
+La Commission cantonale de formation professionnelle agricole est
+composée de sept à neuf membres représentant les différents secteurs de
+l'agriculture, les régions de production et les régions linguistiques, ainsi que le
 Service de la formation professionnelle.
 2
-Le service fait partie d’office de la commission et en assure le secrétariat.
+Le service fait partie d'office de la commission et en assure le secrétariat.
 Art. 7
 Organisation et indemnisation
 1
-Le Conseil d’Etat désigne le président et le vice-président pour une période
+Le Conseil d'Etat désigne le président et le vice-président pour une période
 administrative. Le mandat est renouvelable.
 2
-L’indemnisation intervient conformément à la réglementation sur les indemnités de commissions.
+L'indemnisation intervient conformément à la réglementation sur les
+indemnités de commissions.
 
-Titre 2: Information, promotion et mise en valeur
+Titre 2:
+
+Information, promotion et mise en valeur
+
 Art. 8
 Définition
 Par information, promotion et mise en valeur des produits agricoles valaisans,
 on entend:
 a) la publicité générale, presse et autres médias;
 b) les opérations de relations publiques;
-c) les informations générales sur les techniques de production, la qualité intrinsèque des produits, leur utilisation, ainsi que la diffusion, la protection
-et la défense des signes de reconnaissance (AOP, IGP, marques collectives,
-etc.);
+c) les informations générales sur les techniques de production, la qualité
+intrinsèque des produits, leur utilisation, ainsi que la diffusion, la
+protection et la défense des signes de reconnaissance (AOP, IGP, marques
+collectives, etc.);
 d) les études de marché;
 e) l'élaboration et le contrôle de critères qualitatifs et quantitatifs visant une
 meilleure commercialisation des produits;
 f) les mesures générales et ponctuelles en faveur de l'écoulement des produits
-agricoles et de l’organisation des marchés en Suisse et à l'étranger;
+agricoles et de l'organisation des marchés en Suisse et à l'étranger;
 g) les activités de caractère général liées à la commercialisation des produits,
-telles que l'organisation de bourses, la fixation des prix, les enquêtes sur les
-prévisions de récolte, sur l'état des stocks, les actions d'assainissement du
-marché, l'orientation des productions ou autres prestations analogues.
-
-910.100
--3Art. 9
+telles que l'organisation de bourses, la fixation des prix, les enquêtes sur
+les prévisions de récolte, sur l'état des stocks, les actions d'assainissement
+du marché, l'orientation des productions ou autres prestations analogues.
+Art. 9
 Délégation
 1
 La taxation et la perception des redevances sont déléguées à la Chambre
 valaisanne d'agriculture (ci-après CVA).
 2
-Les activités d'information, de promotion et de mise en valeur des produits
-agricoles valaisans (ci-après: la promotion), sont déléguées à la CVA.
-3
-Par convention, la CVA peut confier certaines tâches à des organisations qui
+Les activités d'information et de mise en valeur des produits agricoles
+valaisans (ci-après: la promotion) sont déléguées à la CVA et aux
+interprofessions reconnues. Le canton peut également mener ses propres
+actions. Il remplit le rôle de coordinateur en la matière.2
+2
+
+Nouvelle teneur selon la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+
+910.100
+-3Par convention, la CVA peut confier certaines tâches à des organisations qui
 lui sont, en principe, rattachées.
+3
+
 Art. 10
 Organisation
 1
-Les activités de promotion se déroulent dans le cadre d'un règlement spécifique de la CVA soumis à approbation du département.
+Les activités de promotion se déroulent dans le cadre d'un règlement
+spécifique de la CVA soumis à approbation du département.
 2
 L'examen en vue de l'approbation porte notamment sur les points suivants:
 a) l'organisation, notamment les organes de décision et d'exécution. Il sera
 pourvu à une représentation équitable des divers secteurs de production de
 même que du commerce en tenant compte de leur contribution financière;
-b) l’assujettissement;
+b) l'assujettissement;
 c) les procédures et les bases de taxation, de perception et de paiements des
 redevances;
 d) les contrôles;
-e) la répartition et l'affectation des fonds et l'imputation des frais sous condition que l'activité promotionnelle soit proportionnelle à la contribution financière de chacun des secteurs.
+e) la répartition et l'affectation des fonds et l'imputation des frais sous
+condition que l'activité promotionnelle soit proportionnelle à la
+contribution financière de chacun des secteurs.
 Art. 11
 Base de taxation
 1
-Pour les producteurs, font foi les données cadastrales transmises par les responsables communaux et vérifiées par l'autorité de taxation qui procède à des
-contrôles périodiques.
+Pour les producteurs, font foi les données cadastrales transmises par les
+responsables communaux et vérifiées par l'autorité de taxation qui procède à
+des contrôles périodiques.
 2
 Lorsque le canton dispose déjà des données nécessaires, il les transmet à
 l'autorité de taxation.
 3
 Pour les encaveurs, font foi les données du contrôle de la vendange établies
-par le laboratoire cantonal.
+par le Service de la consommation et affaires vétérinaires.3
 4
-Pour les autres produits assujettis, les producteurs et les commerçants devront communiquer les données nécessaires à l'autorité de taxation jusqu'au 30
-avril au plus tard de l'année qui suit l'année de la production, sur les formules
-ad hoc qui leur seront adressées.
+Pour les autres produits assujettis, les producteurs et les commerçants
+devront communiquer les données nécessaires à l'autorité de taxation jusqu'au
+30 avril au plus tard de l'année qui suit l'année de la production, sur les
+formules ad hoc qui leur seront adressées.
 5
 Pour la production fromagère, la date de remise des données est fixée au 31
 octobre.
@@ -162,16 +184,19 @@ Les redevances non acquittées dans le délai légal portent l'intérêt de cinq
 pour cent.
 3
 Les frais de sommation et de poursuite sont à la charge de l'assujetti.
+Art. 13
+Exonération pour la consommation individuelle
+Les producteurs et commerçants de fromages valaisans au sens de l'article 15
+alinéa 1 lettre e LcADR sont exonérés de la redevance pour les fromages
+fabriqués dans l'exploitation ou dans l'exploitation d'estivage, à raison de 40
+kg de fromage par personne vivant en permanence dans leur exploitation, au
+titre de l'auto-approvisionnement.
+3
+
+Nouvelle teneur selon la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
 
 910.100
--4Art. 13
-
-Exonération pour la consommation individuelle
-
-Les producteurs et commerçants de fromages valaisans au sens de l’article 15
-alinéa 1 lettre e LcADR sont exonérés de la redevance pour les fromages fabriqués dans l’exploitation ou dans l’exploitation d’estivage, à raison de 40 kg
-de fromage par personne vivant en permanence dans leur exploitation, au titre
-de l’auto-approvisionnement.
+-4-
 
 Titre 3:
 
@@ -179,19 +204,18 @@ Améliorations des structures
 
 Chapitre 1: Dispositions générales
 Section 1:
-Art. 14
 
 Examen préalable
+
+Art. 14
 Demande préalable
-
-Toute demande tendant à l'exécution d'une amélioration structurelle individuelle ou collective doit être adressée préalablement à toute étude technique
-au Département qui donne les instructions quant à la suite de la procédure.
+Toute demande tendant à l'exécution d'une amélioration structurelle
+individuelle ou collective doit être adressée préalablement à toute étude
+technique au Département qui donne les instructions quant à la suite de la
+procédure.
 Art. 15
-
 Examen de la demande
-
 1
-
 Sur la base des documents exigés, le département évalue les demandes en
 prenant en compte les critères suivants:
 a) amélioration des conditions de vie et économiques du monde rural dans la
@@ -201,70 +225,86 @@ c) respect, par le requérant, des conditions d'entrée en matière;
 d) faisabilité technique et économique de l'ouvrage.
 2
 L'étude du projet ne peut débuter que si les conditions d'acceptation sont
-remplies. Le département fixe les bases d’étude et autorise le requérant à procéder aux études techniques.
+remplies. Le département fixe les bases d'étude et autorise le requérant à
+procéder aux études techniques.
 3
 Le département peut ordonner de procéder à une étude préliminaire et
-d’établir un avant-projet.
+d'établir un avant-projet.
 4
-A ce stade de la procédure, seule la décision du département rejetant la demande peut être contestée.
+A ce stade de la procédure, seule la décision du département rejetant la
+demande peut être contestée.
 Art. 16
-
-Mandat d’étude
-
-Lorsque le mandat d’étude doit être attribué selon les règles applicables aux
+Mandat d'étude
+Lorsque le mandat d'étude doit être attribué selon les règles applicables aux
 marchés publics, les réserves suivantes sont applicables:
-a) le mandat est en principe attribué en adoptant pour hypothèse que l’œuvre
+a) le mandat est en principe attribué en adoptant pour hypothèse que l'oeuvre
 complète sera effectuée;
 b) la description du mandat peut être scindée comme suit: avant-projet, projet
 et direction des travaux;
-c) le mandat peut être interrompu à l’issue de chaque phase, sans indemnité
+c) le mandat peut être interrompu à l'issue de chaque phase, sans indemnité
 autre que pour le travail accompli.
 
-910.100
--5-
+Section 2:
 
-Section 2: Approbation du projet
+Approbation du projet
+
 Art. 17
-Enquête publique et coordination des procédures
+Enquête publique et coordination des procédures4
 1
-Cette procédure comporte toutes les enquêtes nécessaires en vue de l'obtention des autorisations requises, notamment en vertu des législations sur les
-forêts, les eaux, les constructions, l'aménagement du territoire, la protection de
-l'environnement, la chasse et la pêche, la protection de la nature et du paysage
-et la protection des animaux.
+Le projet est mis en consultation publique, durant 30 jours, dans la ou les
+communes intéressées.
 2
-Pour les projets nécessitant des expropriations, les documents d’enquête
-comprendront, outre le rapport et les plans du projet, un plan et un tableau des
-emprises, une description des rectifications de limites projetées et le sort des
-excédants.
-3
-Sont exemptés d’enquête publique les projets de remise en état périodique et
-d’assainissement ne modifiant nullement l’aspect et la fonctionnalité d’un
-ouvrage ainsi que les projets de remise en état de terres et d’infrastructures
+Les documents en consultation englobent toutes les enquêtes nécessaires en
+vue de l'obtention des autorisations requises, notamment en vertu des
+législations sur les forêts, les eaux, les constructions, l'aménagement du
+territoire, la protection de l'environnement, la chasse et la pêche, la protection
+de la nature et du paysage et la protection des animaux.
+4
+
+Nouvelle teneur selon la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+
+910.100
+-5Pour les projets nécessitant des expropriations, les documents d'enquête
+comprennent, outre le rapport et les plans du projet, un tableau et une carte
+spécifique des emprises, une description des rectifications de limites
+envisagées et le sort des excédants.
+4
+Sont exemptés d'enquête publique les projets de remise en état périodique et
+d'assainissement ne modifiant nullement l'aspect et la fonctionnalité d'un
+ouvrage, ainsi que les projets de remise en état de terres et d'infrastructures
 suite à des événements naturels ou des accidents majeurs.
+3
+
 Art. 18
 Autorité compétente
 1
-L’autorité compétente est déterminée en fonction de la législation sur la gestion financière et administrative.
+L'autorité compétente est déterminée en fonction de la législation sur la
+gestion financière et administrative.
 2
-En cas d’octroi simultané d’un crédit d’investissement et de contributions, la
-compétence est définie par le montant le plus important.
+En cas d'octroi simultané d'un crédit d'investissement et de subventions
+cantonales à fonds perdus, la compétence est définie par le montant le plus
+important.5
 3
-La même autorité est compétente pour l’ensemble des décisions nécessaires,
-sous réserve des autorisations spéciales au sens de l’article 19 ci-dessous.
+La même autorité est compétente pour l'ensemble des décisions nécessaires,
+sous réserve des autorisations spéciales au sens de l'article 19 ci-dessous.
 4
-Les contributions fédérales n’entrent pas dans le calcul des valeurs décisives.
+Les subventions fédérales à fonds perdus n'entrent pas dans le calcul des
+valeurs décisives.6
 Art. 19
 Préavis et autorisations spéciales
 1
 Les autorités concernées par le projet sont consultées et délivrent des préavis
-dont l’autorité de décision ne peut s’écarter qu’en cas de motifs pertinents.
+dont l'autorité de décision ne peut s'écarter qu'en cas de motifs pertinents.
 2
 Les autorisations spéciales délivrées par les autorités compétentes sont
-transmises à l’autorité de décision qui les intègre dans sa décision globale. Il
-s’agit notamment des:
+transmises à l'autorité de décision qui les intègre dans sa décision globale. Il
+s'agit notamment des:
 a) autorisations de défricher et servitudes forestières;
 b) autorisations piscicoles;
-c) autorisations de prélèvement d’eau.
+c) autorisations de prélèvement d'eau.
+3
+Pour les projets de constructions rurales, un préavis de la Commission
+cantonale des constructions n'est pas nécessaire.7
 Art. 20
 Opposition
 1
@@ -273,80 +313,96 @@ a) les personnes qui se trouvent directement lésées dans leurs propres intér�
 dignes de protection par le projet;
 b) toute autre personne physique ou morale que la loi autorise à recourir.
 2
-L’opposition doit être motivée, à défaut de quoi elle est irrecevable, et les
+L'opposition doit être motivée, à défaut de quoi elle est irrecevable, et les
 motifs ne peuvent porter que sur la violation de dispositions de droit public.
 Art. 21
 Séance de conciliation
 1
-En cas d’opposition, l’autorité compétente peut inviter les parties à une
-séance de conciliation.
+En cas d'opposition, l'autorité compétente ou le maître d'ouvrage invite les
+parties à une séance de conciliation.8
+2
+Le résultat des pourparlers et l'indication des oppositions non liquidées seront
+consignés dans un procès-verbal.
+5
+
+Nouvelle teneur selon la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+Nouvelle teneur selon la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+Nouvelle teneur selon la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+8
+Nouvelle teneur selon la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+6
+7
 
 910.100
--62
-
-Le résultat des pourparlers et l’indication des oppositions non liquidées seront consignés dans un procès-verbal.
-Art. 22
+-6Art. 22
 Approbation du projet
 1
-L’autorité compétente statue sur les oppositions non liquidées et approuve
+L'autorité compétente statue sur les oppositions non liquidées et approuve
 partiellement ou en totalité le projet définitif.
 2
 Les modifications apportées au projet définitif doivent être soumises à la
 même procédure que celle appliquée pour l'approbation de celui-ci, à moins
-qu'il ne s'agisse de changements peu importants, lesquels peuvent être approuvés par le Service.
+qu'il ne s'agisse de changements peu importants, lesquels peuvent être
+approuvés par le Service.
 
-Section 3: Réalisation de l’oeuvre
+Section 3:
+
+Réalisation de l'oeuvre
+
 Art. 23
 Mise en chantier
 1
 Les travaux d'exécution et les acquisitions ne peuvent être entrepris qu'avec
-l'autorisation écrite de l’autorité compétente.
+l'autorisation écrite de l'autorité compétente.
 2
-Celle-ci statue uniquement lorsque les décisions d’approbation du projet et
-d’allocation des aides financières sont entrées en force.
+Celle-ci statue uniquement lorsque les décisions d'approbation du projet et
+d'allocation des aides financières sont entrées en force.
 3
-Elle peut accorder une autorisation anticipée sans préjuger de l’octroi ultérieur des aides à l’investissement lorsque l’urgence est démontrée ou qu’une
-coordination avec d’autres objets permet des économies substantielles pour le
-maître de l’ouvrage. Cette autorisation ne constitue pas un droit d’exiger des
-aides à l’investissement.
+Elle peut accorder une autorisation anticipée sans préjuger de l'octroi
+ultérieur des aides à l'investissement lorsque l'urgence est démontrée ou
+qu'une coordination avec d'autres objets permet des économies substantielles
+pour le maître de l'ouvrage. Cette autorisation ne constitue pas un droit
+d'exiger des aides à l'investissement.
 Art. 24
 Exécution
 1
-Le maître de l’ouvrage ainsi que le bureau technique mandaté sont responsables de la réalisation des projets selon les règles de l’art et dans le respect des
-charges et conditions ressortant de la décision globale.
+Le maître de l'ouvrage ainsi que le bureau technique mandaté sont
+responsables de la réalisation des projets selon les règles de l'art et dans le
+respect des charges et conditions ressortant de la décision globale.
 2
-Ils doivent assumer leur mandat en accord avec le Département, conformément aux bases légales fédérales et cantonales et aux règles professionnelles
-reconnues.
+Ils doivent assumer leur mandat en accord avec le Département,
+conformément aux bases légales fédérales et cantonales et aux règles
+professionnelles reconnues.
 Art. 25
 Reconnaissance des travaux
 1
-Les travaux exécutés nécessitent la reconnaissance du département qui vérifie que les mesures bénéficiant d’aides à l’investissement ont été réalisées et
-que les conditions ont été observées.
+Les travaux exécutés nécessitent la reconnaissance du département qui
+vérifie que les mesures bénéficiant d'aides à l'investissement ont été réalisées
+et que les conditions ont été observées.
 2
-En cas de défauts constatés, un délai est accordé au maître de l’ouvrage pour
+En cas de défauts constatés, un délai est accordé au maître de l'ouvrage pour
 procéder aux modifications nécessaires.
 Art. 26
-Délai d’exécution
+Délai d'exécution
 1
-Le canton fixe, d’entente avec la Confédération et le maître de l’ouvrage, le
-délai d’exécution des travaux et de présentation du décompte final.
+Le canton fixe, d'entente avec la Confédération et le maître de l'ouvrage, le
+délai d'exécution des travaux et de présentation du décompte final.
 2
 Si le délai ne peut être respecté, une demande de prolongation motivée doit
 être adressée au département deux mois au moins avant son expiration, sous
 peine de caducité du solde des contributions.
+3
+Si l'oeuvre n'est pas mise en chantier dans les douze mois suivant
+l'autorisation du département et qu'une sommation est restée sans suite, les
+décisions cessent de déployer leurs effets.
 
 910.100
--73
-
-Si l’œuvre n’est pas mise en chantier dans les douze mois suivant
-l’autorisation du département et qu’une sommation est restée sans suite, les
-décisions cessent de déployer leurs effets.
-Art. 27
+-7Art. 27
 Mise à contribution temporaire du sol
 La mise à contribution temporaire du sol à l'intérieur du périmètre ne donne en
 principe pas droit à un dédommagement, pour autant que cette utilisation soit
 nécessaire à l'exécution des travaux et que cette utilisation ne menace pas la
-viabilité d’exploitations agricoles.
+viabilité d'exploitations agricoles.
 Art. 28
 Contributions intercalaires
 En cours d'exécution de l'oeuvre, des contributions intercalaires peuvent être
@@ -354,143 +410,205 @@ réclamées sur la base des dépenses prévisibles.
 Art. 29
 Versement d'acomptes
 1
-Des acomptes peuvent être versés pour chaque projet, en fonction de l'avancement des travaux.
+Des acomptes peuvent être versés pour chaque projet, en fonction de
+l'avancement des travaux.
 2
 Le montant minimal par acompte est fixé à 20'000 francs.
 Art. 30
-Droits d’eau existants
-Dans le cadre de projets d’irrigation, l’autorité compétente peut ordonner une
-redistribution des droits d’eau existants lorsque cela est nécessaire à la réalisation de l’œuvre.
+Droits d'eau existants
+Dans le cadre de projets d'irrigation, l'autorité compétente peut ordonner une
+redistribution des droits d'eau existants lorsque cela est nécessaire à la
+réalisation de l'oeuvre.
+
+Section 4:
+
+Commission d'exécution9
+
+Art. 30bis Nomination de la commission
+1
+La commission d'exécution est composée d'un président, de deux membres
+assesseurs et d'un suppléant, non intéressés à l'oeuvre, choisis parmi les
+experts désignés par le Conseil d'Etat en début de chaque période
+administrative.
+2
+Elle est nommée par le Département.
+3
+Le président et son suppléant sont définis par le Département. Le deuxième
+membre est proposé par le conseil municipal et le troisième par le comité du
+syndicat ou par le préfet lorsque le maître de l'ouvrage n'est pas un syndicat.
+Art. 30ter Rôle de la commission
+1
+La commission d'exécution accomplit, en collaboration avec le bureau
+technique, notamment les tâches suivantes:
+a) taxation des immeubles lorsqu'une expropriation s'avère nécessaire;
+b) établissement du projet de répartition des frais;
+c) traitement de toutes les tâches spécifiques qui leur sont attribuées dans les
+cas de remaniements parcellaires.
+2
+La commission liquide les réclamations portant sur les documents
+mentionnés ci-dessus qui sont mis à l'enquête publique durant 30 jours par le
+maître de l'ouvrage.
 
 Chapitre 2: Mesures collectives exécutées par un syndicat
-d’améliorations foncières et projets de développement régional
+d'améliorations foncières et projets de
+développement régional
+9
+
+Introduit par la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+
+910.100
+-8-
+
 Section 1:
 
-Examen préalabl e
+Examen préalable
 
 Art. 31
 Demande préalable
 1
-Lorsqu'il est prévu qu’une amélioration structurelle soit exécutée par un syndicat d’améliorations foncières ou dans le cas d’un projet de développement
-régional, la demande est adressée au Département par un comité d'initiative ou
-par une ou des communes
+Lorsqu'il est prévu qu'une amélioration structurelle soit exécutée par un
+syndicat d'améliorations foncières ou dans le cas d'un projet de
+développement régional, la demande est adressée au Département par un
+comité d'initiative ou par une ou des communes
 2
-La demande doit être motivée et comprendre une esquisse de projet comprenant:
+La demande doit être motivée et comprendre une esquisse de projet
+comprenant:
 a) un plan du périmètre prévu;
 b) un catalogue des améliorations envisagées;
 c) les objectifs poursuivis.
 Art. 32
 Etude préliminaire
 1
-Lorsque le Département le juge utile, il ordonne l’élaboration d’une étude
+Lorsque le Département le juge utile, il ordonne l'élaboration d'une étude
 préliminaire et, dans les cas de projets régionaux, offre son appui pour
-l’encadrement professionnel du comité d’initiative.
-
-910.100
--82
-
-L’étude préliminaire peut notamment comprendre les éléments suivants:
+l'encadrement professionnel du comité d'initiative.
+2
+L'étude préliminaire peut notamment comprendre les éléments suivants:
 a) un plan du périmètre prévu, le cas échéant des sous-périmètres;
 b) un plan général des améliorations projetées et un rapport sur les avantages
-escomptés au niveau de l’économie agricole, du développement territorial
+escomptés au niveau de l'économie agricole, du développement territorial
 et vis-à-vis d'autres projets régionaux;
-c) un plan parcellaire du périmètre et un rapport donnant une description statistique de l’état de propriété;
-d) le cas échéant un plan de gestion de l’espace rural ou un plan
-d’exploitation d’alpage;
+c) un plan parcellaire du périmètre et un rapport donnant une description
+statistique de l'état de propriété;
+d) le cas échéant un plan de gestion de l'espace rural ou un plan d'exploitation
+d'alpage;
 e) un rapport circonstancié et un devis estimatif des investissements prévus;
 f) un projet de statuts du syndicat.
 3
-Pour les projets de développements régionaux, l’étude préliminaire comprendra en outre:
+Pour les projets de développements régionaux, l'étude préliminaire
+comprendra en outre:
 a) une analyse de marché et le potentiel de valeur ajoutée durable des actions
 prévues;
 b) une analyse des forces et faiblesses, respectivement des chances et risques;
 c) une analyse générale de la rentabilité et du financement;
-d) une analyse de la coordination avec d’autres projets régionaux en cours ou
+d) une analyse de la coordination avec d'autres projets régionaux en cours ou
 envisagés;
-e) une proposition d’organisation pour la conduite du projet.
+e) une proposition d'organisation pour la conduite du projet.
 4
-Le périmètre englobe tous les fonds qui sont susceptibles de retirer un avantage des améliorations envisagées.
+Le périmètre englobe tous les fonds qui sont susceptibles de retirer un
+avantage des améliorations envisagées.
 Art. 33
-Analyse de l’étude préliminaire
+Analyse de l'étude préliminaire
 1
-Le département consulte les services intéressés, procède à l’analyse des documents produits et coordonne les contacts avec les autorités fédérales compétentes.
+Le département consulte les services intéressés, procède à l'analyse des
+documents produits et coordonne les contacts avec les autorités fédérales
+compétentes.
 2
 Des modifications telles que extensions ou réductions du périmètre prévu ou
 révision des mesures envisagées peuvent être proposées aux initiateurs.
 3
-Pour les projets régionaux, le département décide, en accord avec la Confédération, de la poursuite de la procédure.
-4
-Le département fixe les éléments nécessaires à l’étude d’un avant-projet général et soutient les initiants dans les démarches administratives.
+Pour les projets régionaux, le département décide, en accord avec la
+Confédération, de la poursuite de la procédure.
+
+910.100
+-9Le département fixe les éléments nécessaires à l'étude d'un avant-projet
+général et soutient les initiants dans les démarches administratives.
 5
-Il définit dans un même temps la structure souhaitée de direction et opérationnelle du projet.
+Il définit dans un même temps la structure souhaitée de direction et
+opérationnelle du projet.
+4
+
 Art. 34
 Avant-projet
 1
-Le département ordonne l’élaboration de l’avant-projet.
+Le département ordonne l'élaboration de l'avant-projet.
 2
-Pour les projets régionaux, il autorise ou non les initiants à établir un avantprojet.
+Pour les projets régionaux, il autorise ou non les initiants à établir un
+avant-projet.
 Art. 35
 Consultation interne
 1
-Le département procède à l’analyse de l’avant-projet, consulte les services
+Le département procède à l'analyse de l'avant-projet, consulte les services
 intéressés et coordonne les contacts avec les autorités fédérales compétentes.
 2
-Des modifications de l’avant-projet peuvent être demandées.
-
-910.100
--9Art. 36
+Des modifications de l'avant-projet peuvent être demandées.
+Art. 36
 Consultation publique
 1
-L’avant-projet épuré est mis en consultation publique dans la ou les communes intéressées durant 30 jours.
+L'avant-projet épuré est mis en consultation publique dans la ou les
+communes intéressées durant 30 jours.
 2
-L’état de propriété est, si nécessaire, également mis en consultation publique.
+L'état de propriété est, si nécessaire, également mis en consultation publique.
 3
 Une séance d'orientation et d'information a lieu durant les 15 premiers jours
 de la consultation publique.
 4
 Les propositions et observations doivent être adressées au département dans
-les 30 jours dès l’avis de consultation publié au bulletin officiel.
+les 30 jours dès l'avis de consultation publié au bulletin officiel.
 5
-L’autorité compétente approuve partiellement ou en totalité l’avant-projet en
-l’assortissant au besoin de charges et de conditions. En l’approuvant, il décide
-sur le principe et le mode d’octroi des aides financières.
+L'autorité compétente approuve partiellement ou en totalité l'avant-projet en
+l'assortissant au besoin de charges et de conditions. En l'approuvant, il décide
+sur le principe et le mode d'octroi des aides financières.
 6
-L’approbation de l’autorité compétente dans les cas d’ouvrages devant être
-réalisés par un syndicat d’améliorations foncières, permet la convocation de
-l’assemblée constitutive.
+L'approbation de l'autorité compétente dans les cas d'ouvrages devant être
+réalisés par un syndicat d'améliorations foncières, permet la convocation de
+l'assemblée constitutive.
 
 Section 2:
 
-Décision de réalisation par un syndicat d’améliorations foncières
+Décision de réalisation par un syndicat
+d'améliorations foncières
 
 Art. 37
 Convocation
 1
-Le département convoque les propriétaires concernés à l'assemblée constitutive au moins 30 jours à l'avance.
+Le département convoque les propriétaires concernés à l'assemblée
+constitutive au moins 30 jours à l'avance.
 2
 La convocation est effectuée par lettre recommandée à chaque propriétaire et
 par voie de publication au bulletin officiel.
 3
-La convocation comprendra notamment l’ordre du jour ainsi que les
+La convocation comprendra notamment l'ordre du jour ainsi que les
 prescriptions relatives aux droits de vote des propriétaires. En particulier, les
-informations sont données sur les conséquences d’une absence lors de la votation.
+informations sont données sur les conséquences d'une absence lors de la
+votation.
 4
-Sur demande, un bulletin de vote permettant au propriétaire de donner sa
-position par correspondance lui est transmis.
-Art. 38
-Tenue de l’assemblée et décision
+Un bulletin de vote leur permettant de donner leur position par
+correspondance est transmis à tous les propriétaires.10
+10
+
+Nouvelle teneur selon la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+
+910.100
+- 10 Art. 38
+Tenue de l'assemblée et décision
 1
 L'assemblée est présidée par le préfet du district. Le juge de commune y
 participe et identifie au besoin les propriétaires.
 2
-Les propriétaires sont informés sur le contenu de l’avant-projet approuvé par
+Les propriétaires sont informés sur le contenu de l'avant-projet approuvé par
 le département.
 3
-L'assemblée décide simultanément de la création du syndicat et de la réalisation de l'oeuvre.
+L'assemblée décide simultanément de la création du syndicat et de la
+réalisation de l'oeuvre.
 4
 Le vote a lieu par écrit, sur la base de bulletins délivrés par état de propriété.
 5
-Si le syndicat se créée, la décision est publiée au bulletin officiel.
+Si le syndicat se crée, la décision est publiée au bulletin officiel.
+6
+Un recours peut être formé contre la validité du vote, dans les 30 jours dès la
+publication, auprès de la Commission cantonale de recours en matière agricole
+et de remaniements parcellaires.11
 Art. 39
 Etat des propriétés
 1
@@ -498,168 +616,218 @@ L'état des propriétés est attesté par le registre foncier ou, à défaut, pa
 documents cadastraux et les rôles d'impôt existants.
 2
 En cas de litige, les documents officiels font foi.
-
-910.100
-- 10 3
-
-Les communes fournissent gratuitement aux initiateurs tous les renseignements nécessaires.
+3
+Les communes fournissent gratuitement aux initiateurs tous les
+renseignements nécessaires.
 4
-Les frais de mise à jour de ces documents incombent également aux communes.
+Les frais de mise à jour de ces documents incombent également aux
+communes.
 5
 Le département fixe les exigences des informations devant figurer sur les
 états de propriété.
 Art. 40
 Décision
 1
-Les propriétaires disposent d’un droit de vote proportionnel à leurs surfaces,
+Les propriétaires disposent d'un droit de vote proportionnel à leurs surfaces,
 parts de copropriété comprises. En cas de propriété commune, un représentant
 doit être désigné.
 2
 Les propriétaires peuvent faire connaître leur vote par correspondance. Les
-bulletins sont adressés au Département au moins dix jours à l'avance ou déposés au bureau de vote lors de l'assemblée.
+bulletins sont adressés au Département au moins dix jours avant l'assemblée.12
 3
-La représentation à l’assemblée est possible moyennant procuration avec
+La représentation à l'assemblée est possible moyennant procuration avec
 signature légalisée.
 
-Section 3: Organes du syndicat
+Section 3:
+
+Organes du syndicat
+
 Art. 41
-Assemblée générale
+Assemblée générale13
 1
 L'assemblée générale se compose de tous les propriétaires des biens-fonds
-compris dans le périmètre. Elle est l’organe suprême du syndicat.
+compris dans le périmètre. Elle est l'organe suprême du syndicat.
 2
-Les propriétaires disposent d’un droit de vote proportionnel à leurs surfaces,
-parts de copropriété comprises. En cas de propriété commune, un représentant
-doit être désigné.
+Les décisions sont prises en conformité à l'article 72 alinéa 4 LcADR. En cas
+de propriété commune, un représentant doit être nommé.
 3
-La composition du comité et de la commission de vérification des comptes
-est faite de telle sorte que les intérêts de tous les sous-périmètres soient représentés. Un représentant au comité est désigné par la ou les communes de situation de l’ouvrage.
-4
-L’assemblée générale contrôle les activités financières et administratives du
-syndicat et dispose de toutes les compétences non attribuées à d’autres organes.
-Art. 42
-Comité
-1
-Le comité a pour tâche essentielle de diriger les activités du syndicat.
-2
-Il a notamment pour compétence de traiter les éléments suivants sans en référer au préalable à l’assemblée générale:
-a) d’entretenir les rapports nécessaires à l’exécution de l’œuvre avec les bureaux et entreprises mandatés, les autorités administratives communales et
-cantonales, ainsi qu’avec la commission d’exécution;
-b) de procéder aux attributions de mandats et d’adjudications de travaux;
-c) de décider de la perception de contributions intercalaires;
-d) de procéder à l’ouverture de comptes de construction pour la réalisation de
-l’oeuvre.
-3
-Il informe l’assemblée générale de ses décisions.
+L'assemblée générale contrôle les activités financières et administratives du
+syndicat et se prononce sur les programmes annuels d'exécution. Elle dispose
+de toutes les compétences non attribuées à d'autres organes.
+11
+12
+13
+
+Nouvelle teneur selon la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+Nouvelle teneur selon la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+Nouvelle teneur selon la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
 
 910.100
-- 11 Art. 43
-Commission d’exécution
+- 11 Art. 42
+Comité
 1
-La commission d’exécution est composée d’un président, de deux membres
-assesseurs et d’un suppléant, non intéressés à l'œuvre, choisis parmi les experts désignés par le Conseil d’Etat en début de chaque période administrative.
+Le comité a pour tâche de gérer les activités financières et administratives du
+syndicat.14
 2
-Le président et le suppléant sont choisis par le département.
+Il a notamment pour compétence de traiter les éléments suivants sans en
+référer au préalable à l'assemblée générale:
+a) d'entretenir les rapports nécessaires à l'exécution de l'oeuvre avec les
+bureaux et entreprises mandatés, les autorités administratives communales
+et cantonales, ainsi qu'avec la commission d'exécution;
+b) de procéder aux attributions de mandats et d'adjudications de travaux;
+c) de décider de la perception de contributions intercalaires;
+d) de procéder à l'ouverture de comptes de construction pour la réalisation de
+l'oeuvre.
 3
-Le deuxième membre est proposé par le conseil municipal et le troisième par
-le comité du syndicat ou par le préfet lorsque le maître de l'ouvrage n'est pas
-un syndicat.
+Il informe l'assemblée générale de ses décisions.
+Art. 42bis Composition du comité et de la commission de vérification des
+comptes15
+La composition du comité et de la commission de vérification des comptes est
+faite de telle sorte que les intérêts de tous les sous-périmètres soient
+représentés. Un représentant au comité est désigné par la ou les communes de
+situation de l'ouvrage.
+
+Art. 43
+Conditions pour la dissolution du syndicat17
+1
+La dissolution du syndicat ne peut avoir lieu que lorsque le but de l'entreprise
+est atteint, à savoir après:
+a) l'achèvement des travaux et leur reconnaissance officielle;
+b) l'inscription des droits réels acquis au registre foncier;
+c) la répartition et le paiement des frais;
+d) l'entretien et l'exploitation des ouvrages assurés;
+e) la liquidation des recours;
+f) la radiation des hypothèques légales.
+2
+L'approbation par le Conseil d'Etat est publiée au bulletin officiel.
 Art. 44
-Rôle de la commission
-1
-La commission d'exécution accomplit, en collaboration avec le bureau technique, notamment les tâches suivantes:
-a) estimation du sol et des diverses cultures;
-b) établissement des échelles de répartition des frais lorsque le maître
-d’œuvre est un syndicat;
-c) taxation des immeubles lorsqu’une expropriation s’avère nécessaire;
-d) collecte des voeux quant à la nouvelle répartition;
-e) élaboration du tableau des prétentions et fixation des critères d'élimination;
-f) élaboration du projet du nouvel état et du plan des servitudes maintenues,
-abolies, ou créées;
-g) estimation des valeurs passagères;
-h) élaboration du tableau des soultes;
-i) fixation des principes de répartition des frais;
-j) préparation des enquêtes publiques pour lesquelles elle est compétente
-pour la liquidation des réclamations;
-k) traitement des réclamations et recherche d’une solution consensuelle;
-l) mise à jour des plans et registres suite au règlement des réclamations et
-oppositions, et notifications aux propriétaires concernés.
-2
-Elle dispose en outre de toutes les compétences non expressément attribuées
-à un autre organe.
-3
-Le département donne les instructions utiles aux membres de la commission
-d’exécution pour faciliter l’exécution de leur mandat.
+Dissolution d'office du syndicat18
+Lorsque le syndicat est insolvable, que les organes nécessaires à son bon
+fonctionnement ne peuvent plus être constitués ou si ceux-ci négligent
+gravement leurs devoirs, le Conseil d'Etat peut ordonner les mesures utiles
+pour réaliser le but de l'entreprise ou procéder d'office à la dissolution du
+syndicat et à la répartition des frais.
 
 Section 4:
 
-Dispositions spécifiques concernant les remaniements parcellaires
+Dispositions spécifiques concernant les
+remaniements parcellaires
 
 Art. 45
 Remaniement parcellaire obligatoire
 1
-Un remaniement parcellaire obligatoire peut être entrepris notamment lorsque:
-a) la réalisation d'ouvrages importants perturbe profondément les conditions
-d'exploitation rationnelle du sol agricole ou rend inopérantes des installations d'améliorations foncières existantes;
-b) des événements naturels ou des accidents majeurs détruisent des infrastructures AF et que le rétablissement de l'état antérieur du parcellaire et des
-équipements s'avère trop onéreux;
+Un remaniement parcellaire obligatoire peut être entrepris notamment
+lorsque:
+14
+
+Nouvelle teneur selon la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+Introduit par la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+Introduit par la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+17
+Nouvelle teneur selon la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+18
+Nouvelle teneur selon la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+15
+16
 
 910.100
-- 12 c) lorsque des intérêts de l'agriculture, d'aménagement du territoire ou de
-protection de la nature et du paysage exigent la mise en oeuvre d'une gestion appropriée et judicieuse de l'aire agricole.
+- 12 a) la réalisation d'ouvrages importants perturbe profondément les conditions
+d'exploitation rationnelle du sol agricole ou rend inopérantes des
+installations d'améliorations foncières existantes;
+b) des événements naturels ou des accidents majeurs détruisent des
+infrastructures AF et que le rétablissement de l'état antérieur du parcellaire
+et des équipements s'avère trop onéreux;
+c) lorsque des intérêts de l'agriculture, d'aménagement du territoire ou de
+protection de la nature et du paysage exigent la mise en oeuvre d'une
+gestion appropriée et judicieuse de l'aire agricole.
 2
-Après consultation publique de l’avant-projet le Conseil d’Etat ordonne la
-réalisation du remaniement parcellaire, décide à qui il confie l’exécution de
-l’oeuvre et publie sa décision au bulletin officiel.
+Après consultation publique de l'avant-projet le Conseil d'Etat ordonne la
+réalisation du remaniement parcellaire, décide à qui il confie l'exécution de
+l'oeuvre et publie sa décision au bulletin officiel.
 3
 Le Conseil d'Etat peut constituer un syndicat et nommer les membres du
 comité.
 Art. 46
 Remaniement parcellaire de gré à gré
 1
-Les tâches d’exécution d’un remaniement parcellaire de gré à gré incombent
-à un expert désigné par les propriétaires, avec l’accord du département.
+Les tâches d'exécution d'un remaniement parcellaire de gré à gré incombent à
+un expert désigné par les propriétaires, avec l'accord du département.
 2
-La convention définitive et le plan de mutation, signés par tous les propriétaires et approuvés par le département, tiennent lieu de pièces justificatives
-pour la réquisition d'inscription au registre foncier.
+La convention définitive et le plan de mutation, signés par tous les
+propriétaires et approuvés par le département, tiennent lieu de pièces
+justificatives pour la réquisition d'inscription au registre foncier.
+Art. 46bis Tâches spécifiques de la Commission d'exécution19
+1
+La commission d'exécution accomplit, en collaboration avec le bureau
+technique, notamment les tâches suivantes:
+a) estimation du sol et des diverses cultures;
+b) taxation des immeubles lorsqu'une expropriation s'avère nécessaire;
+c) collecte des voeux quant à la nouvelle répartition;
+d) élaboration du tableau des prétentions et fixation des critères d'élimination;
+e) établissement du projet du nouvel état, du plan d'abornement et du plan des
+servitudes maintenues, abolies ou créées;
+f) taxation des valeurs passagères;
+g) établissement du projet de répartition des frais;
+h) préparation des enquêtes publiques pour lesquelles elle est compétente
+pour la liquidation des réclamations;
+i) traitement des réclamations et recherche d'une solution consensuelle;
+j) mise à jour des plans et registres suite au règlement des réclamations et
+notification aux propriétaires concernés.
+2
+Elle dispose en outre de toutes les compétences non expressément attribuées
+à un autre organe.
+3
+Le Département donne les instructions utiles aux membres de la commission
+d'exécution pour faciliter l'exécution de leur mandat.
 Art. 47
 Ancien état
 1
-Les opérations de l'ancien état s'effectuent sur la base des données cadastrales existantes et, si nécessaire, des données du registre foncier.
+Les opérations de l'ancien état s'effectuent sur la base des données
+cadastrales existantes et, si nécessaire, des données du registre foncier.
 2
-S'il n'existe pas de mensuration officielle, il y a lieu de vérifier l'état des documents cadastraux.
-3
-Les revendications relatives à l’état de propriétés ou aux limites des parcelles
+S'il n'existe pas de mensuration officielle, il y a lieu de vérifier l'état des
+documents cadastraux.
+19
+
+Introduit par la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+
+910.100
+- 13 Les revendications relatives à l'état de propriétés ou aux limites des parcelles
 sont à régler selon les procédures civiles ordinaires.
+3
+
 Art. 48
 Estimation du sol
 1
-L'estimation des sols est effectuée en tenant compte de la nature et de la valeur agricole des terres.
+L'estimation des sols est effectuée en tenant compte de la nature et de la
+valeur agricole des terres.
 2
 La valeur des parcelles en zone à bâtir est déterminée à la valeur vénale et en
 zone forestière conformément aux normes forestières.
 3
-Les bâtiments, arbres fruitiers ou d’ornement, sources et autres cultures sp éciales sont à estimer séparément.
+Les bâtiments, arbres fruitiers ou d'ornement, sources et autres cultures
+spéciales sont à estimer séparément.
 Art. 49
 Prétentions
 1
-L'ensemble des valeurs des immeubles d'un chapitre constitue la prétention
-brute du propriétaire à l’ancien état.
+L'ensemble des valeurs des immeubles à l'intérieur du périmètre constitue la
+prétention brute du propriétaire à l'ancien état.20
 2
 Une déduction pour les travaux collectifs est opérée sur les prétentions brutes
-de l’ancien état. Cette déduction s'opère soit sur les surfaces, soit sur les valeurs.
+de l'ancien état. Cette déduction s'opère soit sur les surfaces, soit sur les
+valeurs.
 3
-La valeur des immeubles d'un chapitre après déduction du pourcentage pour
-les travaux collectifs constitue la prétention nette du propriétaire à l’ancien
-état.
+La valeur des immeubles à l'intérieur du périmètre après déduction du
+pourcentage pour les travaux collectifs constitue la prétention nette du
+propriétaire à l'ancien état.21
 Art. 50
 Acquisition des terrains nécessaires à l'entreprise
 Les terrains nécessaires à la réalisation de l'entreprise peuvent être notamment
 acquis:
-
-910.100
-- 13 a) par voie d'élimination des prétentions;
-b) par déduction sans indemnisation sur les propriétés comprises dans l'entreprise, sous forme d'un pourcentage des prétentions brutes ou des surfaces;
+a) par voie d'élimination des prétentions;
+b) par déduction sans indemnisation sur les propriétés comprises dans
+l'entreprise, sous forme d'un pourcentage des prétentions brutes ou des
+surfaces;
 c) par acquisition de gré à gré par le syndicat;
 d) par déduction complémentaire ordonnée par la commune ou le Conseil
 d'Etat pour des oeuvres d'intérêt public ou de protection; cette déduction
@@ -668,8 +836,10 @@ Art. 51
 Cancellation du registre foncier
 1
 Le projet de la nouvelle répartition se base sur l'état de propriété une fois
-l'ancien état approuvé. A partir de cette approbation, la cancellation est introduite au registre foncier. Dès sa publication, aucune modification de droit et
-de fait ne peut être effectuée, sauf autorisation sp éciale délivrée par le Département, avec l’accord du comité du syndicat.
+l'ancien état approuvé. A partir de cette approbation, la cancellation est
+introduite au registre foncier. Dès sa publication, aucune modification de droit
+et de fait ne peut être effectuée, sauf autorisation spéciale délivrée par le
+Département, avec l'accord du comité du syndicat.
 2
 Le comité annonce 30 jours à l'avance par insertion au bulletin officiel le
 début de la cancellation du registre foncier. Cette mesure prend fin à la
@@ -679,86 +849,104 @@ Des transferts de propriété intervenus après cette date ne peuvent pas oblige
 la commission d'exécution à revoir les principes de répartition du nouvel état.
 4
 Le cas de réalisation forcée est réservé.
-Art. 52
+20
+21
+
+Nouvelle teneur selon la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+Nouvelle teneur selon la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+
+910.100
+- 14 Art. 52
 Elaboration du nouvel état
 1
 La commission d'exécution, en collaboration avec le bureau technique, tient
 compte dans la mesure du possible des principes suivants lors de l'élaboration
 du nouvel état:
-a) la possibilité doit être donnée au propriétaire d'émettre ses voeux quant à la
-nouvelle répartition;
+a) la possibilité doit être donnée au propriétaire d'émettre ses voeux quant à
+la nouvelle répartition;
 b) en considérant les conditions locales, le regroupement des parcelles doit
 être le plus intense possible;
 c) autant que possible, les nouvelles parcelles doivent présenter une forme
 régulière et disposer d'un accès;
 d) chaque propriétaire doit, autant que possible, recevoir en échange des
-fonds cédés, des terrains de même nature et de même valeur; à titre exceptionnel, si l'opération ne permet pas d'attribuer à un propriétaire l'équivalent des parcelles qu'il cède, les différences en plus ou en moins seront
-compensées en argent, à sa charge ou à son profit;
+fonds cédés, des terrains de même nature et de même valeur; à titre
+exceptionnel, si l'opération ne permet pas d'attribuer à un propriétaire
+l'équivalent des parcelles qu'il cède, les différences en plus ou en moins
+seront compensées en argent, à sa charge ou à son profit;
 e) les servitudes seront abolies ou adaptées à la nouvelle situation;
 f) il doit être tenu compte des besoins des collectivités publiques;
 g) toutes les prétentions n'atteignant pas le 20 pour cent de la prétention
 moyenne peuvent être éliminées, à l'exception des immeubles de nature
-jardins et vergers attenant aux maisons d'habitations ou consistant en terrains à bâtir;
+jardins et vergers attenant aux maisons d'habitations ou consistant en
+terrains à bâtir;
 h) les copropriétés et les propriétés en main communes doivent, dans toute la
 mesure du possible, être dissoutes par actes authentiques exonérés des
-droits de timbre et d’enregistrement. Les parts respectives sont reportées au
+droits de timbre et d'enregistrement. Les parts respectives sont reportées au
 chapitre des différents ayant droit.
-
-910.100
-- 14 2
-
-Les surfaces acquises par le syndicat et non utilisées pour les ouvrages collectifs constituent les masses. Elles comprennent notamment les terrains dont
-les propriétaires font acte de déréliction.
+2
+Les surfaces acquises par le syndicat et non utilisées pour les ouvrages
+collectifs constituent les masses. Elles comprennent notamment les terrains
+dont les propriétaires font acte de déréliction.
 Art. 53
 Approbation et prise de possession du nouvel état
 1
-Après piquetage des parcelles, le département propose au Conseil d'Etat l'approbation totale ou partielle ainsi que la prise de possession du nouvel état.
+Après piquetage des parcelles, le département propose au Conseil d'Etat
+l'approbation totale ou partielle ainsi que la prise de possession du nouvel état.
 2
 Le Conseil d'Etat approuve la nouvelle répartition en totalité ou en partie, s'il
 est possible de le faire sans préjudice pour les parties dont les recours sont
 encore pendants.
 3
-Le nouvel état entre en force par la décision d’approbation du Conseil d’Etat.
+Le nouvel état entre en force par la décision d'approbation du Conseil d'Etat.
 4
-L’approbation du nouvel état radie la cancellation du registre foncier.
+L'approbation du nouvel état radie la cancellation du registre foncier.
 Art. 54
 Modification de droits
-Avec l’approbation du nouvel état, les modifications de droit prévues par la
-loi entrent en force.
+Avec l'approbation du nouvel état, les modifications de droit prévues par la loi
+entrent en force.
 Art. 55
-Valeurs passagères
-Les valeurs passagères (arbres, pylônes, guérites, etc.) des parcelles ainsi que
-les infrastructures existantes récupérables qui, au nouvel état, sont attribuées à
-un nouveau propriétaire, font seules l'objet d'une taxation.
+...
+
+22
+
 Art. 56
-Soulte
-La soulte est constituée de:
-a) la différence entre la prétention nette ancien état et la prétention nouvel
-état;
-b) la différence entre valeurs passagères cédées à l'ancien état et reçues au
-nouvel état.
+Valeurs passagères23
+Les valeurs passagères sont compensées en argent. Elles sont constituées des
+différences entre:
+a) la prétention nette à l'ancien état et la prétention nette au nouvel état;
+22
+23
+
+Abrogé par la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+Nouvelle teneur selon la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+
+910.100
+- 15 b) les valeurs des parties intégrantes (arbres, pylônes, guérites, etc.) des
+parcelles, ainsi que les infrastructures existantes récupérables, cédées à
+l'ancien état et celles reçues au nouvel état.
 Art. 57
 Vente des masses
 1
 Les parcelles qui restent au syndicat après l'entrée en force du nouvel état
 sont vendues en première enchère interne aux membres du syndicat.
 2
-Les propriétaires des masses participent aux frais de l'entreprise.
+Les propriétaires respectifs des parcelles vendues aux enchères participent
+aux frais de l'entreprise.24
 Art. 58
-Abornement
+Mensuration officielle et registre foncier25
 Les opérations géométriques liées aux remaniements doivent être effectuées
 de manière à pouvoir être utilisées pour la mensuration cadastrale subséquente
 et pour l'établissement du registre foncier.
 Art. 59
-Tableau des soultes
+Décompte final et répartition des frais26
 1
-Après liquidation des recours à l'encontre du nouvel état, le tableau des soultes est établi.
+Après liquidation des recours à l'encontre du nouvel état, le décompte final et
+la répartition des frais sont établis.
 2
-Lors du transfert de propriété avant l'enquête publique des soultes, celles-ci
-seront à charge ou au bénéfice de l'ancien propriétaire.
-
-910.100
-- 15 Art. 60
+Le montant des frais est à la charge du propriétaire qui était inscrit comme tel
+au registre foncier au moment de la mise à l'enquête publique du décompte
+final.
+Art. 60
 Transfert de propriété
 1
 Après liquidation des recours à l'encontre du nouvel état, de l'abornement et
@@ -768,13 +956,14 @@ du nouvel état parcellaire et des servitudes.
 A cette fin, les documents suivants seront remis au registre foncier et aux
 administrations communales intéressées:
 a) les plans du nouvel état;
-b) le tableau corrélatif entre l’ancien et le nouvel état;
+b) le tableau corrélatif entre l'ancien et le nouvel état;
 c) les plans et registres des servitudes.
 3
 Ces documents servent de base aux modifications à apporter au cadastre et
 aux registres publics.
 4
-Les instances compétentes procèdent gratuitement aux modifications, inscriptions et notifications nécessaires.
+Les instances compétentes procèdent gratuitement aux modifications,
+inscriptions et notifications nécessaires.
 Art. 61
 Droits de gage immobilier
 Le transfert des hypothèques, le rachat facultatif des droits de gage par le
@@ -782,59 +971,147 @@ débiteur et le paiement d'indemnités ou de compensations pour les immeubles
 grevés de droits de gage ont lieu conformément aux dispositions des articles
 802 à 804 du code civil.
 Art. 62
-Enquêtes publiques
+Enquêtes publiques27
 1
 Au fur et à mesure de l'avancement des travaux, le comité met à l'enquête
 publique pendant 30 jours chaque phase du projet à réaliser et les documents y
 relatifs, notamment:
 a) l'ancien état;
-b) les projets d'exécution;
-c) les taxes des diverses parcelles et cultures;
-d) le tableau des prétentions ancien état ainsi que le tableau des éliminations
-éventuelles;
-e) les contributions intercalaires;
-f) le nouvel état, au plan des servitudes et au tableau des prétentions nouvel
-état;
-g) le tableau des soultes;
-h) l'abornement du nouvel état;
-i) le projet de répartition des frais;
-j) le décompte final et à la répartition des frais à charge des intéressés.
-2
-Le comité peut, avec l'accord du département, prévoir d'autres mises à l'enquête publique.
-3
-La commission d'exécution est l'autorité compétente pour liquider les réclamations déposées à l'encontre:
-a) de l'ancien état;
-b) des taxes des diverses parcelles et cultures;
-c) du tableau des prétentions ancien état ainsi que du tableau des éliminations
-éventuelles;
-d) du nouvel état, des servitudes et du tableau des prétentions nouvel état;
-e) du tableau des soultes;
+24
+
+Nouvelle teneur selon la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+Nouvelle teneur selon la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+Nouvelle teneur selon la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+27
+Nouvelle teneur selon la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+25
+26
 
 910.100
-- 16 f) de l'abornement du nouvel état;
+- 16 b) les projets d'exécution;
+c) les estimations des terres;
+d) le tableau des prétentions ancien état, ainsi que celui des éliminations
+éventuelles;
+e) les contributions intercalaires;
+f) le nouvel état, avec un plan des servitudes et un tableau des prétentions;
+g) les valeurs passagères;
+h) l'abornement du nouvel état;
+i) le projet de répartition des frais;
+j) le décompte final.
+2
+Le comité peut, avec l'accord du Département, prévoir d'autres mises à
+l'enquête publique.
+3
+La commission d'exécution est l'autorité compétente pour liquider les
+réclamations déposées à l'encontre:
+a) de l'ancien état;
+b) de l'estimation des terres;
+c) du tableau des prétentions ancien état, ainsi que celui des éliminations
+éventuelles;
+d) du nouvel état, du plan des servitudes et du tableau des prétentions;
+e) des valeurs passagères;
+f) de l'abornement du nouvel état;
 g) du projet de répartition des frais.
+4
+Le comité est l'autorité compétente pour liquider les réclamations déposées à
+l'encontre:
+a) des projets d'exécution;
+b) des contributions intercalaires;
+c) du décompte final.
+5
+Les réclamations doivent être adressées, avant le terme de l'enquête publique,
+à la commission d'exécution ou au comité qui statue à leur égard.
 
-Section 5: Restitution des subventions
+Art. 62a Définition
+Un remaniement parcellaire par fermage consiste à la mise en commun des
+parcelles affermées et à la redistribution légale des biens-fonds ainsi libérés
+dans un territoire délimité.
+Art. 62b Constitution
+1
+Un remaniement parcellaire par fermage se réalise à l'initiative des
+exploitants reconnus au sens de l'ordonnance fédérale sur la terminologie
+agricole du 7 décembre 1998, à l'intérieur d'un périmètre déterminé.
+2
+Le département convoque tous les exploitants et propriétaires du périmètre
+concerné à l'assemblée constitutive.
+3
+Les propriétaires votent l'acceptation de l'entreprise à la majorité des surfaces
+de terrain comprises dans le périmètre concerné. Ceux qui ne prennent pas
+part à la décision sont réputés y adhérer.
+4
+En cas de vote positif des propriétaires, les exploitants décident à la majorité
+simple la constitution de leur syndicat. Ceux qui ne prennent pas part à la
+28
+
+Introduit par la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+
+910.100
+- 17 décision sont réputés y adhérer.
+Art. 62c Procédure
+1
+A l'exception des dispositions expressément énoncées dans la présente
+section, la procédure est analogue à celle des remaniements parcellaires
+ordinaires.
+2
+Les dispositions détaillées pour la réalisation du remaniement parcellaire par
+fermage sont à définir dans l'avant-projet qui sert de base pour la votation.
+Art. 62d Rapports entre propriétaires et fermiers
+1
+Tout propriétaire compris dans le périmètre a l'obligation, dès l'adoption
+formelle du plan des lots et des valeurs de fermage, de tolérer l'exploitation de
+ses parcelles par le fermier auquel elles ont été attribuées pendant une durée
+de 18 ans.
+2
+Le plan des lots et les valeurs de fermage servent de pièces de réquisition au
+registre foncier (annotation des baux pour 18 ans).
+3
+Tout propriétaire a droit à un loyer convenable pendant la durée de
+l'entreprise et les 18 ans qui suivent. Les valeurs de taxation sont considérées
+comme valeurs licites de fermage.
+4
+Le syndicat d'exploitants prélève auprès de ses membres les cotisations
+annuelles pour le fermage et les verse aux propriétaires.
+Art. 62e Restitution des terrains
+1
+Après 18 ans, les propriétaires ont droit à la restitution de leurs terrains dans
+un état convenable au sens de la loi fédérale sur le bail à ferme agricole du 4
+octobre 1985.
+2
+Le syndicat peut continuer d'exister si la majorité des propriétaires et des
+exploitants en décident ainsi au cours d'une assemblée générale spécialement
+convoquée à cet effet.
+
+Section 5:
+
+Restitution des subventions
+
 Art. 63
 Débiteur de la créance en restitution
-Si, en cas d’aliénation d’un immeuble amélioré à l’aide de contributions publiques, l’acte de vente ne mentionne pas expressément le débiteur de la
-somme à rembourser et qu’il ne peut pas être clairement déterminé au regard
-des articles 87 à 92 LcADR, ce dernier est le propriétaire de l’immeuble au
+Si, en cas d'aliénation d'un immeuble amélioré à l'aide de contributions
+publiques, l'acte de vente ne mentionne pas expressément le débiteur de la
+somme à rembourser et qu'il ne peut pas être clairement déterminé au regard
+des articles 87 à 92 LcADR, ce dernier est le propriétaire de l'immeuble au
 moment où le remboursement est exigé.
 
 Titre 4:
+
 Bail à ferme agricole
+
 Chapitre 1: Droit de préaffermage des descendants du bailleur
 Art. 64
 Principes
 1
 Lorsqu'une entreprise agricole est affermée, les descendants du propriétaire
-qui entendent l'exploiter eux-mêmes et en sont capables ont un droit de préaffermage au sens de la loi fédérale.
-2
-Le droit de préaffermage devient caduc lorsque:
+qui entendent l'exploiter eux-mêmes et en sont capables ont un droit de
+préaffermage au sens de la loi fédérale.
+
+910.100
+- 18 Le droit de préaffermage devient caduc lorsque:
 a) l'affermage aux descendants est objectivement intolérable pour le bailleur;
 b) le bailleur afferme l'exploitation à un autre descendant;
 c) le bail à ferme est reconduit ou prolongé.
+2
+
 Art. 65
 Exercice
 1
@@ -864,34 +1141,41 @@ Si le juge constate qu'un descendant a un droit sur l'entreprise affermée, la
 tierce personne qui est entrée en jouissance de la chose affermée doit remettre
 l'entreprise à l'ayant droit au prochain terme de printemps ou d'automne, sous
 réserve du respect du délai de résiliation de six mois.
-
-910.100
-- 17 2
-
+2
 Le bailleur répond du dommage causé à la tierce personne par la reprise de
 l'entreprise par le descendant.
 
-Chapitre 2: Préaffermage d’alpages
+Chapitre 2: Préaffermage d'alpages
 Art. 68
 Principes
 1
-Il est institué un droit de préaffermage sur les pâturages d’alpage et les bâtiments d’alpage voisins en faveur des exploitations agricoles de ces régions.
+Il est institué un droit de préaffermage sur les pâturages d'alpage et les
+bâtiments d'alpage voisins en faveur des exploitations agricoles de ces
+régions.
 2
-Le droit de préaffermage est limité aux exploitations agricoles de ces régions:
-a) qui entendent placer sur le pâturage d’alpage leur propre bétail;
-b) qui gèrent une exploitation d'au moins 0,75 UMOS sise sur le territoire de
-la commune où se trouve le pâturage d‘alpage ou dans une commune voisine.
+Le droit de préaffermage est limité aux exploitations agricoles de ces
+régions:
+a) qui entendent placer sur le pâturage d'alpage leur propre bétail;
+b) qui gèrent une exploitation agricole d'au moins 1 UMOS sise sur le
+territoire de la commune où se trouve le pâturage d'alpage ou dans une
+commune voisine.29
 3
 Le droit de préaffermage ne peut pas être exercé lorsque:
 a) le bailleur afferme à un autre titulaire du droit de préaffermage;
-b) le bail porte sur un alpage en même temps que l'affermage d'une exploitation agricole;
+b) le bail porte sur un alpage en même temps que l'affermage d'une
+exploitation agricole;
 c) le bailleur afferme en tout moins de cinq droits de jouissance sur un même
 alpage;
-d) le bail à ferme est reconduit ou prolongé;
+29
+
+Nouvelle teneur selon la modification du 30 sept. 2009, en vigueur depuis le 1er oct. 2009 (BO No 44/2009)
+
+910.100
+- 19 d) le bail à ferme est reconduit ou prolongé;
 e) l'affermage est objectivement intolérable pour le bailleur.
 Art. 69
 Publication
-L'affermage des pâturages d’alpage et des bâtiments d’alpage doit faire l'objet
+L'affermage des pâturages d'alpage et des bâtiments d'alpage doit faire l'objet
 d'une publication aux frais du bailleur, au Bulletin officiel du canton du Valais
 et au pilier public de la commune de situation de l'alpage, avec indication des
 conditions d'affermage, jusqu'au 31 janvier de l'année d'entrée en jouissance.
@@ -901,7 +1185,9 @@ Exercice
 Quiconque entend exercer le droit de préaffermage en informe le bailleur par
 écrit dans les 30 jours qui suivent la publication de l'offre d'affermage.
 2
-Si plusieurs ayants droit au préaffermage se portent preneurs, le bailleur décide avec lequel d'entre eux il entend conclure le contrat de bail à ferme agricole.
+Si plusieurs ayants droit au préaffermage se portent preneurs, le bailleur
+décide avec lequel d'entre eux il entend conclure le contrat de bail à ferme
+agricole.
 Art. 71
 Communication
 Le bailleur communique par écrit aux ayants droit écartés, dans les dix jours
@@ -914,27 +1200,33 @@ droit et le bailleur ne parviennent pas à s'entendre sur les modalités du bail
 ferme, l'ayant droit au préaffermage peut intenter une action auprès du juge
 instructeur au domicile du bailleur afin que ce dernier constate son droit ou
 qu'il fixe les modalités du contrat de bail à ferme.
-
-910.100
-- 18 2
-
-Le droit qu'a l'ayant droit au préaffermage évincé d'intenter une action devient caduc à l'échéance d'un délai de 30 jours à compter de la communication
-écrite par le bailleur de la conclusion du contrat de bail à ferme.
+2
+Le droit qu'a l'ayant droit au préaffermage évincé d'intenter une action
+devient caduc à l'échéance d'un délai de 30 jours à compter de la
+communication écrite par le bailleur de la conclusion du contrat de bail à
+ferme.
 Art. 73
 Suites de droit
 1
 Si le juge constate qu'une personne évincée a un droit sur la chose affermée,
-la tierce personne qui est entrée en jouissance de la chose affermée doit remettre la jouissance à l'ayant droit au prochain terme de printemps ou d'automne,
-sous réserve du respect du délai de résiliation de six mois.
+la tierce personne qui est entrée en jouissance de la chose affermée doit
+remettre la jouissance à l'ayant droit au prochain terme de printemps ou
+d'automne, sous réserve du respect du délai de résiliation de six mois.
 2
-Le bailleur répond des dommages causés à la tierce personne par la conclusion du nouveau contrat de bail à ferme avec l'ayant droit au préaffermage.
+Le bailleur répond des dommages causés à la tierce personne par la
+conclusion du nouveau contrat de bail à ferme avec l'ayant droit au
+préaffermage.
 
 Chapitre 3: Contributions d'estivage et fermage licite des alpages
 Art. 74
 Part revenant au propriétaire
-Dans le cas des exploitations d'estivage qui ne sont pas gérées par les propriétaires eux-mêmes, mais se trouvent en fermage licite, une partie des contributions d'estivage est versée aux propriétaires, mais à concurrence de 25 pour
-cent au plus, s'ils prennent à leur charge les frais d'entretien du bien-fonds et
-procèdent aux améliorations nécessaires des alpages.
+Dans le cas des exploitations d'estivage qui ne sont pas gérées par les
+propriétaires eux-mêmes, mais se trouvent en fermage licite, une partie des
+contributions d'estivage est versée aux propriétaires, mais à concurrence de 25
+pour cent au plus, s'ils prennent à leur charge les frais d'entretien du
+
+910.100
+- 20 bien-fonds et procèdent aux améliorations nécessaires des alpages.
 
 Chapitre 4: Autorités compétentes
 Art. 75
@@ -942,50 +1234,57 @@ Autorité de décision
 Le Département est compétent pour:
 a) autoriser la distraction d'un immeuble ou de parties d'immeubles d'une
 entreprise agricole en vue de leur affermage;
-b) traiter les oppositions contre l'affermage complémentaire et contre l'affermage d'un immeuble très éloigné du centre de l'entreprise du fermier;
-c) approuver le fermage d'une entreprise et traiter les oppositions contre
-le fermage convenu pour un immeuble;
-d) prendre des décisions en constatation relatives à la réduction de la durée du
-bail, l'affermage par parcelles, l'affermage complémentaire ou au montant
-du fermage.
+b) traiter les oppositions contre l'affermage complémentaire et contre
+l'affermage d'un immeuble très éloigné du centre de l'entreprise du fermier;
+c) approuver le fermage d'une entreprise et traiter les oppositions contre le
+fermage convenu pour un immeuble;
+d) prendre des décisions en constatation relatives à la réduction de la durée
+du bail, l'affermage par parcelles, l'affermage complémentaire ou au
+montant du fermage.
 Art. 76
-Autorité d’opposition
+Autorité d'opposition
 La CVA a la faculté de former opposition au sens de la législation fédérale sur
 le bail à ferme agricole auprès du département contre:
 a) l'affermage complémentaire d'une entreprise agricole ou d'une parcelle, si
 les immeubles que le fermier exploite déjà offrent à une famille paysanne
 les moyens d'existence particulièrement bons;
-b) l'affermage d'un immeuble très éloigné du centre de l'entreprise des fermiers;
+b) l'affermage d'un immeuble très éloigné du centre de l'entreprise des
+fermiers;
 c) le montant du fermage.
 
-910.100
-- 19 -
+Titre 5:
 
-Titre 5: Dispositions finales
+Dispositions finales
+
 Art. 77
 Dispositions abrogatoires
 Sont abrogés:
-a) l’ordonnance sur les dispositions générales de la loi sur l’agriculture du 2
+a) l'ordonnance sur les dispositions générales de la loi sur l'agriculture du 2
 octobre 1996;
-b) l’ordonnance sur les structures agricoles du 2 octobre 1996;
-c) le règlement de base fixant le mode de calcul de la subvention différentielle du 3 mai 1978;
+b) l'ordonnance sur les structures agricoles du 2 octobre 1996;
+c) le règlement de base fixant le mode de calcul de la subvention
+différentielle du 3 mai 1978;
 d) le règlement fixant le mode de calcul de la subvention différentielle pour
-les travaux d’améliorations foncières 5 mars 1997;
-e) le règlement concernant l’examen de capacité dans la profession
-d’agriculteur pour les élèves ayant suivi l’ECA de Châteauneuf du 18 mai
+les travaux d'améliorations foncières 5 mars 1997;
+e) le règlement concernant l'examen de capacité dans la profession
+d'agriculteur pour les élèves ayant suivi l'ECA de Châteauneuf du 18 mai
 1983;
-f) le règlement concernant l’apprentissage et l’examen de fin d’apprentissage
-pour agriculteurs à l’école d’agriculture de Viège du 7 décembre 1994;
-g) le règlement concernant l’examen d’apprentissage en viticulture du 18 mai
+f) le règlement concernant l'apprentissage et l'examen de fin d'apprentissage
+pour agriculteurs à l'école d'agriculture de Viège du 7 décembre 1994;
+g) le règlement concernant l'examen d'apprentissage en viticulture du 18 mai
 1983;
-h) l’ordonnance sur la production agricole du 2 octobre 1996;
-i) le règlement relatif à l’organisation de la Centrale cantonale des blés 17
+h) l'ordonnance sur la production agricole du 2 octobre 1996;
+i) le règlement relatif à l'organisation de la Centrale cantonale des blés 17
 mars 1939;
-j) l’ordonnance concernant l’assurance contre les accidents professionnels et
-la prévention des accidents dans l’agriculture du 2 décembre 1955.
-Art. 78
+j) l'ordonnance concernant l'assurance contre les accidents professionnels et
+la prévention des accidents dans l'agriculture du 2 décembre 1955.
+
+910.100
+- 21 Art. 78
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er juillet 2007.
 Ainsi décidé en Conseil d'Etat à Sion, le 20 juin 2007.
-Le président du Conseil d’Etat: Jean-Jacques Rey-Bellet
-Le chancelier d’Etat: Henri v. Roten
+Le président du Conseil d'Etat: Jean-Jacques Rey-Bellet
+Le chancelier d'Etat: Henri v. Roten
+
+Powered by TCPDF (www.tcpdf.org)
