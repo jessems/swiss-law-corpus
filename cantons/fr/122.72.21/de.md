@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/20966/de"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/20968/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -614,7 +614,7 @@ Staatspersonal, Einreihung der Funktionen – B
 2 00
 2 10
 010
-030
+020
 
 122.72.21
 
@@ -635,8 +635,8 @@ Buchbindergehilfe/in
 Archivgehilfe/in
 Leihdienstangestellte/r
 Fachverantwortliche/r KUB
-Bibliothekar/in VSB
-Mediathekar/in VSB
+Bibliothekar/in
+Mediathekar/in
 Wissenschaftliche/r Bibliothekar/in
 Wissenschaftliche/r Mediathekar/in
 Sektorchef/in KUB
@@ -651,7 +651,7 @@ Berufs- und Eingliederungsberater/in
 Justiz – Polizei – Gefängnis
 Justiz
 Substitut/in beim Betreibungsamt
-Substitut/in beim Handelsregisteramt
+Weibel/in beim Betreibungsamt
 
 16–17
 14–16
@@ -685,13 +685,16 @@ a
 a
 
 16–20
-12–16
+14
 
 9
 
 Staatspersonal, Einreihung der Funktionen – B
 
+030
+040
 050
+060
 070
 090
 110
@@ -713,8 +716,6 @@ Staatspersonal, Einreihung der Funktionen – B
 210
 230
 290
-410
-430
 
 122.72.21
 
@@ -722,7 +723,10 @@ Funktionen :
 
 KL
 
+Substitut/in beim Handelsregisteramt
+Weibel/in-Sektorchef/in beim Betreibungsamt
 Gerichtsschreiber/in beim Friedensgericht
+Weibel/in beim Konkursamt
 Substitut/in beim Konkursamt
 Vorsteher/in des Betreibungsamtes
 Gerichtsschreiber-Adjunkt/in beim
@@ -751,11 +755,11 @@ Spezialisierter Polizei-Unteroffizier/
 Spezialisierte Polizei-Unteroffizierin
 Stellvertretender Sektionschef/
 Stellvertretende Sektionschefin
-Sektionschef/in
-Spezialisierter Polizei-Offizier/
-Spezialisierte Polizei-Offizierin
 
+12–16
+15
 16–18
+11
 20
 22–26
 21–22
@@ -776,25 +780,24 @@ b
 
 14–16
 16–18
-15–18
+
+a
+
+15–16
 16–18
 18–20
 
+a
+a
+
 19
-21–22
-
-a
-
-a
-
-a
-
-22–24
 
 10
 
 Staatspersonal, Einreihung der Funktionen – B
 
+410
+430
 450
 470
 490
@@ -812,13 +815,11 @@ Staatspersonal, Einreihung der Funktionen – B
 510
 2 35
 010
+020
 030
 070
 210
 230
-290
-410
-430
 
 122.72.21
 
@@ -826,6 +827,9 @@ Funktionen :
 
 KL
 
+Sektionschef/in
+Spezialisierter Polizei-Offizier/
+Spezialisierte Polizei-Offizierin
 Chef/in der Verkehrspolizei
 Chef/in Regionalzentrum
 Stellvertretender Korps-Chef/
@@ -849,17 +853,19 @@ Stellvertretende Korps-Chefin
 Korps-Chef/in
 Allgemeine Dienste
 Gefangenenbegleiter/in
+Chef/in Gefangenenbegleiter/in
 Polizeihostess
 Spezialisierter Polizeibeamter/
 Spezialisierte Polizeibeamtin
 Gruppenchef/in
 Spezialisierter Polizei-Unteroffizier/
 Spezialisierte Polizei-Unteroffizierin
-Stellvertretender Sektionschef/
-Stellvertretende Sektionschefin
-Sektionschef/in
-Spezialisierter Polizei-Offizier/
 
+21–22
+
+a
+
+22–24
 24–26
 24–26
 
@@ -881,20 +887,25 @@ a
 24–26
 27
 29–31
-06–10
-08–12
+10–12
+15
+10–12
+
+a
+a
+
 16–18
 16–18
 18–20
-19
-20–21
-22–24
 11
 
 Staatspersonal, Einreihung der Funktionen – B
 
 Funktionen :
 
+290
+410
+430
 470
 490
 510
@@ -914,16 +925,17 @@ Funktionen :
 070
 3 20
 050
+060
 070
 110
 3 30
 010
 030
-3 35
-050
-070
-090
 
+Stellvertretender Sektionschef/
+Stellvertretende Sektionschefin
+Sektionschef/in
+Spezialisierter Polizei-Offizier/
 Spezialisierte Polizei-Offizierin
 Sektorchef/in
 Stellvertretender Chef Allgemeine Dienste/
@@ -945,20 +957,19 @@ Primarlehrer/in
 Sonder- und Kleinklassenlehrer/in
 Orientierungsschulen (OS)
 Lehrer/in für besondere Fächer OS
+Sozialpädagogin/Sozialpädagoge
 Werkklassenlehrer/in OS
 Lehrer/in OS
 Beruflicher Unterricht (gemäss BBT)
 Lehrer/in an einer Berufsschule
 Berufsschullehrer/in
-Berufsschulen (GIBS, KBS, LW)
-Konstrukteur/in für Elektronik und Mechanik
-LW
-Abteilungsvorsteher/in BS
-Abteilungsvorsteher/in LW
 
 122.72.21
 KL
 
+19
+20–21
+22–24
 22–24
 25
 27–29
@@ -966,12 +977,14 @@ KL
 15
 17
 13–14
-14–19
-16–19
+17–19
+16
 
 a
+a
+a
 
-18
+14–18
 16
 18
 22
@@ -982,20 +995,18 @@ a
 b
 
 18–22
+18
 22
 22
 
 a
-b
 
 15–21
 22–25
 
-a
+b
 
-24
-26
-26
+a
 
 12
 
@@ -1003,6 +1014,10 @@ Staatspersonal, Einreihung der Funktionen – B
 
 Funktionen :
 
+3 35
+050
+070
+090
 3 40
 010
 030
@@ -1025,12 +1040,12 @@ Funktionen :
 020
 030
 050
-070
-090
-110
-130
-150
 
+Berufsschulen (GIBS, KBS, LW)
+Konstrukteur/in für Elektronik und Mechanik
+LW
+Abteilungsvorsteher/in BS
+Abteilungsvorsteher/in LW
 Fachhochschule Freiburg für Technik und
 Wirtschaft (FHF-TW)
 Technische Mitarbeiterin/Technischer
@@ -1056,14 +1071,13 @@ Pädagogischer Mitarbeiter
 Pädagogische Beraterin/Pädagogischer Berater
 …
 …
-Schul- und Berufsberater/in
-Schulverwalter/in
-Schulinspektor/in
-Orientierungsschuldirektor/in
-Berufsschuldirektor/in
 
 122.72.21
 KL
+
+24
+26
+26
 
 17–20
 22–24
@@ -1096,18 +1110,15 @@ a
 
 21
 
-22
-19–24
-21–28
-26–27
-25–28
-
-a
-
 13
 
 Staatspersonal, Einreihung der Funktionen – B
 
+070
+090
+110
+130
+150
 170
 3 70
 010
@@ -1133,11 +1144,6 @@ Staatspersonal, Einreihung der Funktionen – B
 070
 090
 4 15
-010
-030
-050
-4 20
-010
 
 122.72.21
 
@@ -1145,6 +1151,11 @@ Funktionen :
 
 KL
 
+Berufs-, Studien- und Laufbahnberater/in
+Schulverwalter/in
+Schulinspektor/in
+Orientierungsschuldirektor/in
+Berufsschuldirektor/in
 Mittelschuldirektor/in
 Konservatorium
 Instrumentallehrer/in, nicht diplomiert
@@ -1170,12 +1181,12 @@ Qualifizierte/r Handwerker/in
 Vorarbeiter/in
 Werkstattchef/in
 Magaziner
-Materialverwalter/in
-Magaziner/in
-Chefmagaziner/in
-Hauswirtschaftspersonal
-Hausangestellte/r
 
+22
+19–24
+21–28
+26–27
+25–28
 28–29
 11–16
 17–18
@@ -1204,15 +1215,15 @@ a
 
 b
 
-07–09
-07–09
-10–12
-DI–06
-
 14
 
 Staatspersonal, Einreihung der Funktionen – B
 
+010
+030
+050
+4 20
+010
 030
 050
 070
@@ -1238,10 +1249,6 @@ Staatspersonal, Einreihung der Funktionen – B
 020
 030
 050
-4 45
-010
-030
-050
 
 122.72.21
 
@@ -1249,6 +1256,11 @@ Funktionen :
 
 KL
 
+Materialverwalter/in
+Magaziner/in
+Chefmagaziner/in
+Hauswirtschaftspersonal
+Hausangestellte/r
 Lingerieangestellte/r
 Cafeteriaangestellte/r
 Gouvernante
@@ -1274,13 +1286,11 @@ Wildhüter/in-Fischereiaufseher/in
 Koordinator/in einer Aufsichtsregion
 Museumsaufseher/in
 Chef/in der Museumsaufsicht
-Forstwesen
-Forstarbeiter/in
-Qualifizierte Forstwartin/Qualifizierter
-Forstwart
-Spezialisierte Forstwartin/Spezialisierter
-Forstwart
 
+07–09
+07–09
+10–12
+DI–06
 DI–06
 04–07
 08–12
@@ -1296,13 +1306,12 @@ a
 
 a
 
-08–09
-08–09
-08–10
-10–12
+9
+9
+8–10
+12
 13–15
 
-a
 a
 a
 
@@ -1319,14 +1328,6 @@ a
 
 a
 
-05–08
-10
-
-a
-a
-
-11
-
 a
 
 15
@@ -1335,6 +1336,10 @@ Staatspersonal, Einreihung der Funktionen – B
 
 Funktionen :
 
+4 45
+010
+030
+050
 070
 090
 4 50
@@ -1342,10 +1347,6 @@ Funktionen :
 030
 050
 070
-4 55
-010
-030
-050
 4 60
 010
 030
@@ -1363,9 +1364,13 @@ Funktionen :
 130
 150
 170
-190
-210
 
+Forstwesen
+Forstarbeiter/in
+Qualifizierte Forstwartin/Qualifizierter
+Forstwart
+Spezialisierte Forstwartin/Spezialisierter
+Forstwart
 Equipenchef/in (Forstwart/in)
 Forstwart-Vorarbeiter/in
 Küchenpersonal
@@ -1373,10 +1378,6 @@ Küchenangestellte/r
 Koch/Köchin
 Koch/Köchin sous–chef
 Küchenchef/in
-Fahrzeugprüfung
-Fahrzeuginspektor/in ASS
-Fahrzeughauptinspektor/in ASS
-Fahrzeugchefinspektor/in ASS
 Zeughaus (ZGH)
 Betriebsangestellte/r ZGH
 Spezialisierte/r Betriebsangestellte/r ZGH
@@ -1395,11 +1396,19 @@ Technische/r Sachbearbeiter/in
 Höhere/r technische/r Sachbearbeiter/in
 Dipl. Bauführer/in
 Technische/r Chef/in
-Techniker/in
-Techniker/in TS
 
 122.72.21
 KL
+
+05–08
+10
+
+a
+a
+
+11
+
+a
 
 12
 14
@@ -1410,9 +1419,6 @@ DI–06
 08–12
 12–13
 13–16
-12–13
-14–15
-16–18
 04–05
 06–09
 08–12
@@ -1428,12 +1434,13 @@ DI–06
 16–18
 16–18
 16–18
-12–14
-16–18
+
 16
 
 Staatspersonal, Einreihung der Funktionen – B
 
+190
+210
 220
 230
 240
@@ -1442,6 +1449,10 @@ Staatspersonal, Einreihung der Funktionen – B
 290
 310
 330
+5 15
+010
+030
+050
 5 20
 010
 030
@@ -1455,12 +1466,6 @@ Staatspersonal, Einreihung der Funktionen – B
 5 30
 010
 030
-5 35
-010
-030
-050
-070
-090
 
 122.72.21
 
@@ -1468,6 +1473,8 @@ Funktionen :
 
 KL
 
+Techniker/in
+Techniker/in TS
 Arbeitsinspektor/in
 Dipl. technische/r Sachbearbeiter/in B
 Dipl. technische/r Sachbearbeiter/in A
@@ -1478,6 +1485,10 @@ Sektionschef/in HTL – Sektorchef/in HTL
 Wissenschaftliche/r Mitarbeiter/in ETH/HS
 Sektionschef/in ETH/HS – Sektorchef/in
 ETH/HS
+Fahrzeug- und Führerprüfungen
+Verkehrsexpertin/experte
+Verkehrshauptexpertin/hauptexperte
+Verkehrschefexpertin/chefexperte
 Museum – Denkmalpflege
 Redaktor/in des Inventars
 Inventarleiter/in – Redaktor/in
@@ -1494,13 +1505,9 @@ Sektorchef/in AAFR
 Forstwesen
 Förster/in
 Kreisforstingenieur/in
-Laboratorium
-Laborgehilfe/in
-Hilfslaborant/in
-Laborist/in
-Laborant/in
-Fachlaborant/in
 
+12–14
+16–18
 17–21
 16–18
 18–20
@@ -1513,6 +1520,13 @@ a
 20–24
 22–26
 24–28
+
+12–13
+14–15
+16–18
+
+b
+b
 
 20
 22–24
@@ -1534,15 +1548,18 @@ a
 
 a
 
-03–05
-06–08
-10–12
-10–12
-13
 17
 
 Staatspersonal, Einreihung der Funktionen – B
 
+Funktionen :
+
+5 35
+010
+030
+050
+070
+090
 110
 130
 140
@@ -1567,19 +1584,13 @@ Staatspersonal, Einreihung der Funktionen – B
 190
 210
 230
-250
-270
-290
-310
-330
-350
 
-122.72.21
-
-Funktionen :
-
-KL
-
+Laboratorium
+Laborgehilfe/in
+Hilfslaborant/in
+Laborist/in
+Laborant/in
+Fachlaborant/in
 Cheflaborant/in
 Lebensmittelkontrolleur/in
 Kantonale/r Lebensmittelinspektor/in
@@ -1604,13 +1615,15 @@ Systemprogrammierer/in
 Analytiker/in-Programmierer/in
 Chefprogrammierer/in
 Informatikinstruktor/in
-Systemingenieur/in
-Datenbankadministrator/in
-EDV–Systemleiter/in
-Leiter/in der Methodik
-Informatikberater/in
-...
 
+122.72.21
+KL
+
+03–05
+06–08
+10–12
+10–12
+13
 14–15
 16
 16–20
@@ -1633,11 +1646,6 @@ Informatikberater/in
 18–23
 20
 21–23
-23–25
-23–25
-23–25
-24
-24
 
 b
 
@@ -1645,8 +1653,12 @@ b
 
 Staatspersonal, Einreihung der Funktionen – B
 
-Funktionen :
-
+250
+270
+290
+310
+330
+350
 370
 390
 410
@@ -1669,12 +1681,19 @@ Funktionen :
 190
 210
 230
-250
-270
-290
-310
-5 55
 
+122.72.21
+
+Funktionen :
+
+KL
+
+Systemingenieur/in
+Datenbankadministrator/in
+EDV–Systemleiter/in
+Leiter/in der Methodik
+Informatikberater/in
+...
 ...
 Gruppenchef/in Analyse
 Leiter/in eines Rechenzentrums der Uni
@@ -1700,15 +1719,12 @@ Betriebsleiter/in LIG
 Techniker/in LIG
 Höhere/r technische/r Mitarbeiter/in LIG
 Ingenieur/in HTL, LIG
-Wissenschaftliche/r Mitarbeiter/in LIG,
-ETH/HS
-Adjunkt/in des Stationschefs LIG
-Stationschef/in LIG
-Stellvertretende/r Direktor/in LIG
-Kantonale Gebäudeversicherung (KGV)
 
-122.72.21
-KL
+23–25
+23–25
+23–25
+24
+24
 
 25
 25–27
@@ -1732,15 +1748,16 @@ a
 10–12
 15–18
 18–22
-25–26
-28
-29
-31
 
 19
 
 Staatspersonal, Einreihung der Funktionen – B
 
+250
+270
+290
+310
+5 55
 010
 030
 050
@@ -1766,11 +1783,6 @@ Staatspersonal, Einreihung der Funktionen – B
 210
 230
 250
-270
-290
-310
-6 20
-010
 
 122.72.21
 
@@ -1778,6 +1790,12 @@ Funktionen :
 
 KL
 
+Wissenschaftliche/r Mitarbeiter/in LIG,
+ETH/HS
+Adjunkt/in des Stationschefs LIG
+Stationschef/in LIG
+Stellvertretende/r Direktor/in LIG
+Kantonale Gebäudeversicherung (KGV)
 Inspektor/in EHI
 Kreis–Feuerinspektor/in
 Adjunkt/in des Kantonsinspektors KGV
@@ -1790,10 +1808,10 @@ Spitalexternes Personal
 Studentenheimbetreuer/in
 Fachfrau/Fachmann Betreuung
 Dipl. Krankenschwester/pfleger
-Kleinkindererzieher/in
+Kindererzieher/in
 Dipl. Krankenschwester/pfleger SRK
 Gesundheitsschwester/pfleger
-Berater/in für Familienplanung
+Schwangerschafts- und Sexualberater/in
 Sexualpädagogin/Sexualpädagoge
 Sozialarbeiter/in
 Dipl. Sozialarbeiter/in B
@@ -1803,12 +1821,11 @@ Logopäde/in
 Psychomotoriktherapeut/in
 Psychologe/in
 Fachpsychologe/in
-Arzt/Ärztin im Vollamt
-Stellvertretende/r Chefarzt/ärztin
-...
-Schulzahnpflege
-Dentalassistent/in
 
+25–26
+28
+29
+31
 17–20
 17–20
 20–22
@@ -1831,30 +1848,30 @@ Dentalassistent/in
 
 a
 a
-a
-a
-a
 
 20
 20
 21–22
 24
-27–31
-30–33
 
 b
 b
 a
 a
 
-09
-
+a
+a
 a
 
 20
 
 Staatspersonal, Einreihung der Funktionen – B
 
+270
+290
+310
+6 20
+010
 020
 030
 040
@@ -1879,10 +1896,6 @@ Staatspersonal, Einreihung der Funktionen – B
 110
 130
 150
-170
-210
-
-230
 
 122.72.21
 
@@ -1890,6 +1903,11 @@ Funktionen :
 
 KL
 
+Arzt/Ärztin im Vollamt
+Stellvertretende/r Chefarzt/ärztin
+...
+Schulzahnpflege
+Dentalassistent/in
 Schulzahnpflegeassistent/in
 Zahnarzt/ärztin
 Kieferorthopäde/in
@@ -1909,24 +1927,24 @@ Pflegehelfer/in
 Pflegeassistent/in
 Fachfrau/Fachmann Hauswirtschaft
 Nurse
-Fachangestellte/r Gesundheit
+Fachfrau/Fachmann Gesundheit
 Krankenpfleger/in FA SRK
 Krankenpfleger/in FA SRK mit
 Sonderausbildung
 Hebamme/Entbindungspfleger
 Dipl. Pflegefachfrau/fachmann I
 Pflegefachfrau/fachmann
-Pflegefachfrau/fachmann mit Fachausbildung
-Stellvertretende Oberschwester/
-Stellvertretender Oberpfleger einer
-Pflegeeinheit
-Oberschwester/pfleger einer Pflegeeinheit
 
+27–31
+30–33
+
+09
 09
 30
 31–33
 14
 
+a
 a
 
 27–31
@@ -1943,39 +1961,31 @@ a
 10–12
 10
 10
-
-a
-a
-
 17
 12–14
 17
-18
-17
 
 a
 a
-a
-a
-a
 
-19–20
-
+a
+a
 a
 
 21
 
 Staatspersonal, Einreihung der Funktionen – B
 
-Funktionen :
-
+170
+210
+230
 250
 260
 270
 290
 310
-
 330
+380
 390
 6 34
 010
@@ -1991,19 +2001,50 @@ Funktionen :
 180
 190
 210
-230
-250
-260
 
+122.72.21
+
+Funktionen :
+
+KL
+
+Pflegefachfrau/fachmann mit Fachausbildung
+Stellvertretende Stationsleiterin/
+Stellvertretender Stationsleiter
+Stationsleiter/in
 ...
 Lehrer/in für Krankenpflege
-Leiter/in des Krankenpflegeunterrichts
+Ausbildungsverantwortliche/r
 Leiter/in Spitalhygiene
-Stellvertretende Oberschwester/
-Stellvertretender Oberpfleger
+Stellvertretende Leiterin Pflege/Stellvertretender
+Leiter Pflege einer Klinik/Abteilung
+Leiterin Pflege/Leiter Pflege
 einer Klinik/Abteilung
-Oberschwester/pfleger einer Klinik/
-Abteilung
+Leiter/in Pflegedienst eines FSN-Standorts
+
+18–19
+19–21
+
+a
+a
+
+21–23
+
+a
+
+21
+22
+17–18
+21–22
+
+a
+a
+a
+
+23–25
+
+a
+
 Leiter/in des Pflegedienstes
 Medizinisch–technisches und therapeutisches
 Personal
@@ -2023,28 +2064,9 @@ Biomedizinische Analytikerin/
 Biomedizinischer Analytiker
 Masseur/euse
 Ernährungsberater/in
-Ergotherapeut/in
-Physiotherapeut/in
-Technische Operationsassistentin/
-Technischer Operationsassistent
 
-122.72.21
-KL
-
-19
-20
-17–18
-19–20
-
-a
-
-21–23
-
-a
-
-a
-
-25–27
+25–29
+27–29
 
 06–07
 06–07
@@ -2061,21 +2083,23 @@ a
 
 a
 
+a
+
 15–16
 12
 15
-17
-17
-15
 
-a
-a
 a
 
 22
 
 Staatspersonal, Einreihung der Funktionen – B
 
+Funktionen :
+
+230
+250
+260
 270
 330
 350
@@ -2089,16 +2113,15 @@ Staatspersonal, Einreihung der Funktionen – B
 110
 130
 
-122.72.21
-
-Funktionen :
-
-KL
-
+Ergotherapeut/in
+Physiotherapeut/in
+Technische Operationsfachfrau/
+Technischer Operationsfachmann
 Röntgentechniker/in
-Adjunkt/in der Chefin/des Chefs eines
-medizinisch-technischen Sektors
-Chef/in eines medizinisch–technischen Sektors
+Adjunkt/in der Leiterin/des Leiters
+einer medizinisch-technischen Abteilung
+Leiter/in einer medizinisch-technischen
+Abteilung
 …
 Betriebs– und Hauswirtschaftspersonal
 Verkäufer/in
@@ -2109,13 +2132,23 @@ Hausbeamtin
 Betriebsleiter/in
 Technische/r Vizedirektor/in
 
+122.72.21
+KL
+
 17
-17–18
+17
+15
 
 a
 a
 
-18–20
+17
+19–20
+
+a
+a
+
+20–22
 
 a
 
@@ -2128,3 +2161,9 @@ a
 27–29
 
 23
+
+Staatspersonal, Einreihung der Funktionen – B
+
+122.72.21
+
+24
