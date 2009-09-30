@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Verordnung des EFD vom 6. Dezember 2001 zur Bundespersonalverordnung (VBPV)"
 short: "VBPV"
 lang: "de"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20090201-de-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20091001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20091001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zur Bundespersonalverordnung
 172.220.111.31
 
 (VBPV)
-vom 6. Dezember 2001 (Stand am 1. Februar 2009)
+vom 6. Dezember 2001 (Stand am 1. Oktober 2009)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 116 Absatz 1 der Bundespersonalverordnung
@@ -147,9 +147,9 @@ Art. 7
 Stellenausschreibung
 (Art. 18 und 22 BPV)
 
-1 Das Eidgenössische Personalamt (EPA) schreibt die offenen Stellen im Stellenan-
+1 Das Eidgenössische Personalamt (EPA) schreibt die offenen Stellen im Stellen-
 
-zeiger des Bundes und im Internet aus. Es veröffentlicht einen Auszug des Stellenanzeigers in grösseren Tages- und Wochenzeitungen der Schweiz.
+anzeiger des Bundes und im Internet aus. Es veröffentlicht einen Auszug des Stellenanzeigers in grösseren Tages- und Wochenzeitungen der Schweiz.
 2 Die Kosten der Einzelinserate in der Tages- und Fachpresse gehen zu Lasten der
 
 von den Departementen bezeichneten Stelle.
@@ -182,8 +182,7 @@ für Angestellte nach Artikel 33 Absatz 2 Buchstaben b und c BPV am letzten Tag 
 e.
 
 für Angestellte nach Artikel 33 Absatz 3 BPV am letzten Tag des Monats, in
-dem sie das 62. Altersjahr vollenden und die Voraussetzungen nach Artikel
-88g Absatz 1 Buchstabe c BPV für den vorzeitigen Altersrücktritt erfüllen.
+dem sie das 62. Altersjahr vollenden und die Voraussetzungen nach Artikel 88g Absatz 1 Buchstabe c BPV für den vorzeitigen Altersrücktritt erfüllen.
 
 4. Kapitel: Leistungen des Arbeitgebers
 1. Abschnitt: Lohn
@@ -195,9 +194,7 @@ Lohnentwicklung
 1 Lohnerhöhungen, die gestützt auf die Personalbeurteilung erfolgen, werden auf den
 
 1. Januar des folgenden Jahres wirksam.
-2 Wenn das Arbeitsverhältnis während des Jahres beginnt, wird eine Lohnerhöhung
 
-für das Folgejahr in der Regel anteilsmässig berechnet.
 3
 
 Fassung gemäss Ziff. I 1 der V des EFD vom 16. Juni 2008 über Änderungen des
@@ -207,9 +204,13 @@ Bundesrechts infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008
 3
 
 172.220.111.31
-Art. 10
 
 Bundespersonal
+
+2 Wenn das Arbeitsverhältnis während des Jahres beginnt, wird eine Lohnerhöhung
+
+für das Folgejahr in der Regel anteilsmässig berechnet.
+Art. 10
 
 Auszahlung
 (Art. 41 BPV)
@@ -276,16 +277,15 @@ gütung in der Höhe von 33 Prozent des Stundenlohnes ausgerichtet.
 vergütungsberechtigte Feiertage gelten die in Artikel 66 Absatz 3 BPV
 genannten sowie vier weitere vom EPA bezeichnete Feiertage.
 
-3 Für jede angeordnete Stunde Nachtarbeit zwischen 20 und 6 Uhr beziehungsweise
-
-am Samstag ab 18 Uhr werden 6 Franken vergütet.
-
 4
 
 Verordnung des EFD zur Bundespersonalverordnung
 
 172.220.111.31
 
+3 Für jede angeordnete Stunde Nachtarbeit zwischen 20 und 6 Uhr beziehungsweise
+
+am Samstag ab 18 Uhr werden 6 Franken vergütet.
 4 Für
 
 die Angestellten der industriellen Betriebe richten sich die Vergütungen
@@ -391,15 +391,6 @@ nen, die departementsübergreifend vergleichbar sind, in die Lohnklassen 1–17.
 mit einer zusätzlichen Lohnklasse bewertet.
 Art. 21 und 229
 
-4. Abschnitt: Sozialleistungen
-Art. 23
-
-Lohnanspruch bei befristeten Arbeitsverhältnissen
-(Art. 56 Abs. 6 BPV)
-
-Die Lohnfortzahlung nach Artikel 56 Absätze 1 und 2 BPV endet spätestens mit
-dem Ende des befristeten Arbeitsverhältnisses.
-
 8
 9
 
@@ -412,9 +403,17 @@ Lohnsystem des Bundespersonals, mit Wirkung seit 1. Febr. 2009 (AS 2009 351).
 
 Verordnung des EFD zur Bundespersonalverordnung
 
-Art. 24
-
 172.220.111.31
+
+4. Abschnitt: Sozialleistungen
+Art. 23
+
+Lohnanspruch bei befristeten Arbeitsverhältnissen
+(Art. 56 Abs. 6 BPV)
+
+Die Lohnfortzahlung nach Artikel 56 Absätze 1 und 2 BPV endet spätestens mit
+dem Ende des befristeten Arbeitsverhältnisses.
+Art. 24
 
 Anrechnung von Leistungen der Sozialversicherung auf den Lohn
 (Art. 58 BPV)
@@ -453,22 +452,15 @@ a.
 10
 11
 12
-13
 
 für die durch Berufsunfall invalid gewordene angestellte Person:
 1. der letzte Lohn, den sie vor dem Unfall bezogen hat (einschliesslich
 Ortszuschlag, Betreuungszulage und Teuerungsausgleich),
 2.12 die nach den Artikeln 46 und 49 BPV im Jahr vor dem Unfall ausgerichteten Funktionszulagen und Leistungsprämien sowie die nach Artikel 45 Absatz 1 Buchstabe a und Artikel 70 Absatz 2 BPV bezogenen
 Vergütungen,
-3.13 die der Beurteilungsstufe 3 entsprechenden Lohnerhöhungen, die die
-angestellte Person in den drei nächsten Jahren erwarten durfte, höchstens jedoch der maximale Betrag der vertraglich vereinbarten Lohnklasse,
-4. die Arbeitsmarktzulage nach Artikel 50 BPV,
-5. Sonderzulagen nach Artikel 48 BPV;
 
 SR 832.202
 SR 833.11
-Fassung gemäss Ziff. I 1 der V des EFD vom 20. Jan. 2009 über Optimierungen im
-Lohnsystem des Bundespersonals, in Kraft seit 1. Febr. 2009 (AS 2009 351).
 Fassung gemäss Ziff. I 1 der V des EFD vom 20. Jan. 2009 über Optimierungen im
 Lohnsystem des Bundespersonals, in Kraft seit 1. Febr. 2009 (AS 2009 351).
 
@@ -478,6 +470,10 @@ Lohnsystem des Bundespersonals, in Kraft seit 1. Febr. 2009 (AS 2009 351).
 
 Bundespersonal
 
+3.13 die der Beurteilungsstufe 3 entsprechenden Lohnerhöhungen, die die
+angestellte Person in den drei nächsten Jahren erwarten durfte, höchstens jedoch der maximale Betrag der vertraglich vereinbarten Lohnklasse,
+4. die Arbeitsmarktzulage nach Artikel 50 BPV,
+5. Sonderzulagen nach Artikel 48 BPV;
 b.
 
 für überlebende Ehegattinnen, Ehegatten, Lebenspartner oder Lebenspartnerinnen:
@@ -520,6 +516,20 @@ bei Krankheit oder Unfall
 1 Die Leistungen des Bundes können vorübergehend oder dauernd gekürzt oder in
 
 schweren Fällen verweigert werden, wenn:
+
+13
+14
+
+8
+
+Fassung gemäss Ziff. I 1 der V des EFD vom 20. Jan. 2009 über Optimierungen im
+Lohnsystem des Bundespersonals, in Kraft seit 1. Febr. 2009 (AS 2009 351).
+SR 831.10
+
+Verordnung des EFD zur Bundespersonalverordnung
+
+172.220.111.31
+
 a.
 
 die angestellte Person das schädigende Ereignis absichtlich oder bei absichtlicher Ausübung eines Vergehens oder Verbrechens herbeigeführt oder verschlimmert hat; oder
@@ -532,18 +542,6 @@ einem Wagnis ausgesetzt hat.
 2 Bei Grobfahrlässigkeit sind die Grundsätze nach Artikel 37 des Unfallversiche-
 
 rungsgesetzes vom 20. März 198115 massgebend.
-
-14
-15
-
-8
-
-SR 831.10
-SR 832.20
-
-Verordnung des EFD zur Bundespersonalverordnung
-
-172.220.111.31
 
 5. Abschnitt: Arbeitszeit, Ferien und Urlaub
 Art. 28
@@ -589,25 +587,22 @@ stellten Person schriftlich vereinbart, sofern es betrieblich und finanziell mö
 
 der flexiblen Arbeitszeit gültig. Bei der Jahresarbeitszeit (Art. 32) ist die Regelung
 des Zeitsaldos nur am Ende des Kalenderjahres anwendbar.17
-4 …18
-
+15
 16
-17
-18
 
+SR 832.20
 Fassung gemäss Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6413).
-Fassung gemäss Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6413).
-Aufgehoben durch Ziff. I der V des EFD vom 16. Dez. 2008, mit Wirkung seit
-1. Jan. 2009 (AS 2008 6413).
 
 9
 
 172.220.111.31
-Art. 31
 
 Bundespersonal
+
+4 …18
+
+Art. 31
 
 Bandbreitenmodell
 (Art. 64 BPV)
@@ -653,7 +648,30 @@ die Verantwortung für die Gestaltung der Arbeitszeit mit oder ohne Auflagen an 
 Gruppe delegiert werden.
 2 Die Bestimmungen für die Jahresarbeitszeit gelten sinngemäss.
 
+17
+18
+19
+20
+21
+
+10
+
+Fassung gemäss Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6413).
+Aufgehoben durch Ziff. I der V des EFD vom 16. Dez. 2008, mit Wirkung seit
+1. Jan. 2009 (AS 2008 6413).
+Fassung gemäss Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6413).
+Fassung gemäss Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6413).
+Fassung gemäss Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6413).
+
+Verordnung des EFD zur Bundespersonalverordnung
+
 Art. 34
+
+172.220.111.31
 
 Sabbatical
 (Art. 64 BPV)
@@ -664,24 +682,8 @@ Sabbatical
 2 Ein Sabbatical können Angestellte ab der 24. Lohnklasse beziehen. In begründeten
 
 Fällen können tiefer eingereihte Angestellte ebenfalls eine Auszeit beziehen.
-19
-20
-21
-
-10
-
-Fassung gemäss Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6413).
-Fassung gemäss Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6413).
-Fassung gemäss Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6413).
-
-Verordnung des EFD zur Bundespersonalverordnung
-
-172.220.111.31
-
 3 Ein Sabbatical kann einmal innert fünf Jahren bezogen werden. Der Bezug weiterer
+
 Auszeiten kann mit der angestellten Person vereinbart werden.
 4 Die Zeitguthaben verfallen fünf Jahre nach ihrem Übertrag auf das Sabbatical-
 
@@ -728,7 +730,22 @@ Unterbrechung von Ferien
 
 Ferien werden durch Rückruf aus betrieblichen Gründen, durch Unfall oder durch
 Krankheit unterbrochen.
+
+22
+23
+24
+
+SR 822.11
+SR 822.111
+Eingefügt durch Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6413).
+
+11
+
+172.220.111.31
 Art. 38
+
+Bundespersonal
 
 Abgeltung von Ferien
 (Art. 67 BPV)
@@ -740,23 +757,10 @@ gen oder andere Vergünstigungen abgegolten werden.
 
 a.
 
-22
-23
-24
-
 sie vor der Auflösung des Arbeitsverhältnisses aus betrieblichen Gründen
 nicht bezogen werden können;
-SR 822.11
-SR 822.111
-Eingefügt durch Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6413).
 
-11
-
-172.220.111.31
 b.
-
-Bundespersonal
 
 das Arbeitsverhältnis direkt im Anschluss an eine längere Abwesenheit aufgelöst wird.
 
@@ -815,6 +819,10 @@ d.
 Weiterbildung, insbesondere gewerkschaftlicher Natur: die erforderliche
 Zeit, bis 6 Arbeitstage innerhalb von 2 Jahren;
 
+Verordnung des EFD zur Bundespersonalverordnung
+
+172.220.111.31
+
 e.
 
 Auslandeinsätze im Freiwilligenkorps für Katastrophenhilfe sowie im Rahmen friedenserhaltender Aktionen und Guter Dienste: die erforderliche Zeit,
@@ -825,21 +833,14 @@ f.
 Teilnahme an internationalen Sportwettkämpfen: die erforderliche Zeit, bis
 30 Arbeitstage pro Jahr.
 
-Verordnung des EFD zur Bundespersonalverordnung
-
-172.220.111.31
-
 3 Für die folgenden Ereignisse wird bezahlter Urlaub gewährt:
 
 a.
 
 bei eigener Hochzeit inkl. ziviler Trauung: 6 Arbeitstage;
 
-b.25
-
-bei Geburt eines eigenen Kindes (Vaterschaftsurlaub): fünf Arbeitstage; diese sind in den ersten sechs Monaten nach der Geburt eines oder mehrerer
+b.25 bei Geburt eines eigenen Kindes (Vaterschaftsurlaub): fünf Arbeitstage; diese sind in den ersten sechs Monaten nach der Geburt eines oder mehrerer
 Kinder einzeln oder zusammen zu beziehen;
-
 c.
 
 für die Pflege von unerwartet schwer erkrankten oder verunfallten Familienmitgliedern: die erforderliche Zeit, bis 2 Arbeitstage pro Ereignis;
@@ -875,6 +876,9 @@ net.
 
 ben, wird die beurlaubte Person über die Beibehaltung der Sozialversicherung
 informiert und es werden mit ihr vereinbart:
+
+25
+
 a.
 
 die Bedingungen der Wiederaufnahme der Arbeit;
@@ -888,6 +892,14 @@ c.
 ob und wie die berufliche Vorsorge sowie insbesondere die Beitragspflicht
 weitergeführt wird.
 
+Fassung gemäss Ziff. I der V des EFD vom 4. Dez. 2007 (AS 2007 6629).
+
+13
+
+172.220.111.31
+
+Bundespersonal
+
 6. Abschnitt: Weitere Leistungen des Arbeitgebers
 Art. 41
 
@@ -900,16 +912,7 @@ lichen Einsatzes ausserhalb des Arbeits- und Wohnortes entstehen, soweit nicht
 Dritte oder eine andere Abrechnungsstelle des Bundes dafür aufkommen.
 2 Teilzeitbeschäftigte erhalten die gleichen Vergütungen wie Vollzeitbeschäftigte.
 
-25
-
-Fassung gemäss Ziff. I der V des EFD vom 4. Dez. 2007 (AS 2007 6629).
-
-13
-
-172.220.111.31
 Art. 42
-
-Bundespersonal
 
 Dienstreisen
 (Art. 72 Bst. a und b BPV)
@@ -957,6 +960,18 @@ Vergütung von Bahnbilletten
 1 Die Einzelbillettkosten werden vergütet, wenn die Angestellten keine Tagesstre-
 
 ckenkarten SBB erhalten.
+
+26
+
+14
+
+Fassung gemäss Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6413).
+
+Verordnung des EFD zur Bundespersonalverordnung
+
+172.220.111.31
+
 2 Angestellte
 
 ab der 16. Lohnklasse können in öffentlichen Verkehrsmitteln die
@@ -969,22 +984,7 @@ Vergütung bei Benützung privater Motorfahrzeuge
 Bei bewilligter Benützung eines privaten Motorfahrzeuges auf Dienstreisen beträgt
 die Kilometerentschädigung für ein Auto 70 Rappen, für ein Motorrad oder einen
 Roller 30 Rappen.
-
-26
-27
-
-14
-
-Fassung gemäss Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6413).
-Fassung gemäss Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6413).
-
-Verordnung des EFD zur Bundespersonalverordnung
-
 Art. 47
-
-172.220.111.31
 
 Flugreisen
 (Art. 72 Abs. 2 Bst. a und b BPV)
@@ -1030,23 +1030,24 @@ und Teilnahme an internationalen Konferenzen
 1 Die Vergütung der Mahlzeiten und Übernachtungen richtet sich nach den vor Ort
 
 üblichen, vertretbaren Kosten.
-2 Vorbehalten bleiben die Kostenregelungen nach den Richtlinien des Bundesrates
-
-vom 24. November 199929 für die Entsendung von Delegationen an internationale
-Konferenzen sowie für deren Vorbereitung und Folgearbeiten.
-
+27
 28
-29
 
+Fassung gemäss Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6413).
 Fassung gemäss Ziff. I der V des EFD vom 8. Dez. 2005 (AS 2006 17).
-BBl 2000 222
 
 15
 
 172.220.111.31
-Art. 49
 
 Bundespersonal
+
+2 Vorbehalten bleiben die Kostenregelungen nach den Richtlinien des Bundesrates
+
+vom 24. November 199929 für die Entsendung von Delegationen an internationale
+Konferenzen sowie für deren Vorbereitung und Folgearbeiten.
+Art. 49
 
 Vergütung bei Umzug aus dienstlichen Gründen
 (Art. 72 Abs. 2 Bst. d BPV)
@@ -1094,6 +1095,11 @@ Vergütung anderer Auslagen
 (Art. 72 BPV)
 
 Die Departemente regeln in ihrem Bereich die Vergütung von Auslagen:
+
+29
+
+16
+
 a.
 
 externer Stellenbewerber und -bewerberinnen;
@@ -1106,20 +1112,19 @@ c.
 
 für die Wahrnehmung der Vertretung des Bundes.
 
+BBl 2000 222
+
+Verordnung des EFD zur Bundespersonalverordnung
+
 Art. 52
+
+172.220.111.31
 
 Treueprämie
 (Art. 73 BPV)
 
 1 Die Treueprämie wird nach Vollendung der erforderlichen Anstellungsjahre fällig.
 2 Der bezahlte Urlaub ist ab Fälligkeit innerhalb von fünf Jahren zu beziehen.
-
-16
-
-Verordnung des EFD zur Bundespersonalverordnung
-
-172.220.111.31
-
 3 Der Barbetrag richtet sich nach dem Jahreslohn, der am Tag der Fälligkeit von der
 
 angestellten Person unter Einschluss der versicherten Zulagen bezogen wird.
@@ -1163,7 +1168,13 @@ Angestellten und der Organisationseinheiten zu fördern und auszuschöpfen, das
 eigenverantwortliche und leistungsbereite Denken und Handeln zu begünstigen und
 damit zu einem zielorientierten und effizienten Wirken beizusteuern. Die Angestellten und Teams sollen sich aktiv an den Veränderungs- und Verbesserungsprozessen
 beteiligen. Die Vorgesetzten sind in den Innovationsprozess zu integrieren.
+
+17
+
+172.220.111.31
 Art. 56
+
+Bundespersonal
 
 Wert einer Idee
 (Art. 74 BPV)
@@ -1176,12 +1187,6 @@ bereich.
 Einsparungen, den damit verbundenen Vorteilen, der Anwendungsmöglichkeit, dem
 Neuigkeitsgrad, der Ausführungsreife, der Nachhaltigkeit und dem Aufwand für ihre
 Umsetzung.
-17
-
-172.220.111.31
-
-Bundespersonal
-
 3 Das Prämiensystem soll transparent und nachvollziehbar sein und im Verhältnis
 
 zum steigenden Wert der Idee degressiv ausgestaltet werden.
@@ -1218,6 +1223,8 @@ dem EPA.
 
 2 Das EPA hat folgende Aufgaben:
 
+18
+
 a.
 
 Es berät und unterstützt die Departemente und stellt das dazu notwendige
@@ -1240,6 +1247,10 @@ e.
 
 Es erlässt eine Wegleitung und Richtwerte für die Gewährung von Prämien.
 
+Verordnung des EFD zur Bundespersonalverordnung
+
+172.220.111.31
+
 5. Kapitel: Pflichten des Personals
 Art. 58
 
@@ -1252,12 +1263,6 @@ die Leistungen der Pensionskasse des Bundes nach Artikel 80
 Absatz 1 BPV zusammen mit dem Erwerbseinkommen, das eine Person nach dem
 Ausscheiden aus der Bundesverwaltung, aber vor Erreichen des 65. Altersjahres
 erzielt, den Lohn, den Ortszuschlag und die versicherten Zulagen einer vergleichbaren angestellten Person, so werden die Pensionskassenleistungen gekürzt.
-
-18
-
-Verordnung des EFD zur Bundespersonalverordnung
-
-172.220.111.31
 
 2 Das Erwerbseinkommen nach Absatz 1 wird um die Abzüge vermindert, die nach
 
@@ -1303,13 +1308,6 @@ Verhalten bei Krankheit oder Unfall
 1 Die Angestellten teilen der zuständigen Stelle mit, wenn sie infolge von Krankheit
 
 oder Unfall der Arbeit fernbleiben müssen.
-2 Bei Abwesenheiten, die länger als fünf Arbeitstage dauern, reichen sie der zustän-
-
-digen Stelle ein ärztliches Zeugnis ein. Bei wiederholten krankheitsbedingten Abwesenheiten kann diese Frist verkürzt werden.
-3 Verunmöglichen Krankheit oder Unfall im Ausland die Rückreise, so hat ein Arzt
-
-oder eine Ärztin zu bescheinigen, wie lange die Reiseunfähigkeit dauert.
-
 30
 
 SR 642.118.1
@@ -1320,6 +1318,15 @@ SR 642.118.1
 
 Bundespersonal
 
+2 Bei Abwesenheiten, die länger als fünf Arbeitstage dauern, reichen sie der zustän-
+
+digen Stelle ein ärztliches Zeugnis ein. Bei wiederholten krankheitsbedingten Abwesenheiten kann diese Frist verkürzt werden.
+2bis Bei Pandemien, die eine Bedrohung für die öffentliche Gesundheit darstellen,
+wird die Frist nach Absatz 2 auf zehn Arbeitstage verlängert. Das EFD legt Anfang
+und Ende der Massnahme fest.31
+3 Verunmöglichen Krankheit oder Unfall im Ausland die Rückreise, so hat ein Arzt
+
+oder eine Ärztin zu bescheinigen, wie lange die Reiseunfähigkeit dauert.
 4 Wird ein Kur- oder Erholungsaufenthalt verordnet, so reicht die angestellte Person
 
 bei der zuständigen Stelle ein schriftliches Gesuch ein. Sie legt dem Gesuch in
@@ -1335,7 +1342,7 @@ Festlegung und Ausrichtung von Leistungen des Arbeitgebers erforderlichen Angabe
 
 Leistungen nach den Artikeln 63 und 79 Absatz 5 BPV, so meldet sie anderweitige
 Renten oder Erwerbseinkommen wahrheitsgetreu der Organisationseinheit, bei der
-sie zuletzt angestellt war.31
+sie zuletzt angestellt war.32
 3 Die Angestellten sind in geeigneter Form auf die Meldepflichten nach Absatz 1
 
 und 2 aufmerksam zu machen.
@@ -1349,6 +1356,7 @@ Begleitausschuss der Sozialpartner
 Der Begleitausschuss begleitet die Praxis bei der Entlöhnung sowie bei Arbeitszeitund Urlaubsfragen insbesondere bezüglich:
 
 31
+32
 
 20
 
@@ -1364,6 +1372,15 @@ c.
 
 der Wahrung einer gewissen Einheitlichkeit des Lohngefüges im Vergleich
 unter den Bundesämtern und den ihnen gleichzustellenden Organisationseinheiten;
+Eingefügt durch Ziff. I der V des EFD vom 22. Sept. 2009, in Kraft seit 1. Okt. 2009
+(AS 2009 4771).
+Fassung gemäss Ziff. I 1 der V des EFD vom 16. Juni 2008 über Änderungen des
+Bundesrechts infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008
+(AS 2008 2739).
+
+Verordnung des EFD zur Bundespersonalverordnung
+
+172.220.111.31
 
 d.
 
@@ -1375,14 +1392,6 @@ e.
 der Anwendung des erweiterten Ermessensspielraums der Vorgesetzten bei
 der Gewährung von Urlaub.
 
-Fassung gemäss Ziff. I 1 der V des EFD vom 16. Juni 2008 über Änderungen des
-Bundesrechts infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008
-(AS 2008 2739).
-
-Verordnung des EFD zur Bundespersonalverordnung
-
-172.220.111.31
-
 7. Kapitel: Schlussbestimmungen
 Art. 64
 
@@ -1391,53 +1400,48 @@ Aufhebung bisherigen Rechts
 Die folgenden Erlasse werden aufgehoben:
 1.
 
-Verordnung des EFD vom 5. Dezember 198632 über die Anrechnung von
+Verordnung des EFD vom 5. Dezember 198633 über die Anrechnung von
 Reisezeiten;
 
 2.
 
-Verordnung des EFD vom 18. Dezember 198733 über Ruhetage für das Personal der allgemeinen Bundesverwaltung;
+Verordnung des EFD vom 18. Dezember 198734 über Ruhetage für das Personal der allgemeinen Bundesverwaltung;
 
 3.
 
-Verordnung des EFD vom 30. Juni 198734 über das anrechenbare Einkommen und die Ablieferung bei Nebenbeschäftigungen;
+Verordnung des EFD vom 30. Juni 198735 über das anrechenbare Einkommen und die Ablieferung bei Nebenbeschäftigungen;
 
 4.
 
-Verordnung des EFD vom 21. Dezember 197235 über den Ortszuschlag des
+Verordnung des EFD vom 21. Dezember 197236 über den Ortszuschlag des
 Beamtengesetzes;
 
 5.
 
-Verordnung des EFD vom 5. Mai 198936 für die begutachtende Kommission
+Verordnung des EFD vom 5. Mai 198937 für die begutachtende Kommission
 für Stellenbewertung in der allgemeinen Bundesverwaltung (V BeKo I);
 
 6.
 
-Verordnung des EFD vom 1. September 198937 der begutachtenden Kommission für die Bewertung höherer Stellen (V BeKo II);
+Verordnung des EFD vom 1. September 198938 der begutachtenden Kommission für die Bewertung höherer Stellen (V BeKo II);
 
 7.
 
-Verordnung des EFD vom 18. Dezember 198738 über die Vergütung von
+Verordnung des EFD vom 18. Dezember 198739 über die Vergütung von
 Sonntagsdienst an Feiertagen;
 
 8.
 
-Verordnung des EFD vom 4. November 199139 über den Pikettdienst in der
+Verordnung des EFD vom 4. November 199140 über den Pikettdienst in der
 allgemeinen Bundesverwaltung;
 
 9.
 
-Verordnung des EFD vom 30. Juni 198740 über das Dienstaltersgeschenk;
+Verordnung des EFD vom 30. Juni 198741 über das Dienstaltersgeschenk;
 
-10. Verordnung des EFD vom 18. Dezember 198741 über Ferien für das Personal der allgemeinen Bundesverwaltung;
-11. Geschäftsordnung des EFD vom 3. Februar 199742 der paritätischen
+10. Verordnung des EFD vom 18. Dezember 198742 über Ferien für das Personal der allgemeinen Bundesverwaltung;
+11. Geschäftsordnung des EFD vom 3. Februar 199743 der paritätischen
 Beschwerdeinstanz nach dem Beamtengesetz;
-12. Verordnung des EFD vom 13. September 199343 über die befristete Anstellung arbeitsloser Lehrabgänger und Lehrabgängerinnen;
-13. Verordnung des EFD vom 17. Februar 196044 über den ärztlichen Dienst der
-allgemeinen Bundesverwaltung;
-
-32
 33
 34
 35
@@ -1449,7 +1453,6 @@ allgemeinen Bundesverwaltung;
 41
 42
 43
-44
 
 [AS 1987 25, 1995 5128]
 [AS 1988 387, 1995 5129]
@@ -1462,8 +1465,6 @@ allgemeinen Bundesverwaltung;
 [AS 1987 996, 1995 5138]
 [AS 1988 401, 1995 5140, 1997 980]
 [AS 1997 768, 2001 123]
-[AS 1993 2937]
-[AS 1960 276, 1984 190, 1989 2178]
 
 21
 
@@ -1471,13 +1472,16 @@ allgemeinen Bundesverwaltung;
 
 Bundespersonal
 
-14. Verordnung des EFD vom 14. November 198945 über die Arbeit an Bildschirmgeräten;
-15. Verordnung des EFD vom 5. Juni 199146 über die Reallohnerhöhung 1991;
-16. Verordnung des EFD vom 20. Dezember 199547 über die flexible Arbeitszeit
+12. Verordnung des EFD vom 13. September 199344 über die befristete Anstellung arbeitsloser Lehrabgänger und Lehrabgängerinnen;
+13. Verordnung des EFD vom 17. Februar 196045 über den ärztlichen Dienst der
+allgemeinen Bundesverwaltung;
+14. Verordnung des EFD vom 14. November 198946 über die Arbeit an Bildschirmgeräten;
+15. Verordnung des EFD vom 5. Juni 199147 über die Reallohnerhöhung 1991;
+16. Verordnung des EFD vom 20. Dezember 199548 über die flexible Arbeitszeit
 in der allgemeinen Bundesverwaltung (FLAZV);
-17. Verordnung des EFD vom 18. April 199148 über die Spesenvergütung bei
+17. Verordnung des EFD vom 18. April 199149 über die Spesenvergütung bei
 dienstlicher Abwesenheit;
-18. Verfügung des EFD vom 26. August 196849 betreffend massgebender Verdienst für die Berechnung der Fürsorgeleistungen des Bundes bei Betriebsunfällen.
+18. Verfügung des EFD vom 26. August 196850 betreffend massgebender Verdienst für die Berechnung der Fürsorgeleistungen des Bundes bei Betriebsunfällen.
 Art. 65
 
 Übergangsbestimmung für die Funktionsbewertung
@@ -1486,7 +1490,7 @@ Art. 65
 Die Bewertung der Funktionen nach Artikel 52 Absatz 4 BPV richtet sich sinngemäss nach den Ziffern 2001-5024 der Beförderungsvorschriften des EFD vom
 1. Januar 1989, soweit die BPV und die vorliegende Verordnung nichts anderes
 regeln.
-Art. 6650
+Art. 6651
 Art. 67
 
 Übergangsbestimmung für die anteilsmässige Ausrichtung
@@ -1502,21 +1506,20 @@ Treueprämie anteilsmässig ausgerichtet.
 
 jeden ganzen Monat nach Vollendung des 15. Anstellungsjahres wird ein
 Sechzigstel der Treueprämie ausgerichtet.
-Art. 68
 
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2002 in Kraft.
-
+44
 45
 46
 47
 48
 49
 50
+51
 
 22
 
+[AS 1993 2937]
+[AS 1960 276, 1984 190, 1989 2178]
 [AS 1989 2444]
 [AS 1991 1378]
 [AS 1996 643]
@@ -1528,7 +1531,20 @@ Bundesrechts infolge des Primatwechsels bei PUBLICA, mit Wirkung seit 1. Juli 20
 
 Verordnung des EFD zur Bundespersonalverordnung
 
+Art. 68
+
 172.220.111.31
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2002 in Kraft.
+
+23
+
+172.220.111.31
+
+Bundespersonal
+
 Anhang 1
 (Art. 11)
 
@@ -1576,6 +1592,8 @@ Ort verlegt wurden.
 4. Auslandzulagen in den Gemeinden der ausländischen Grenzzone
 1.
 
+24
+
 Angestellte schweizerischer Nationalität mit Arbeitsort in der ausländischen
 Grenzzone erhalten eine Auslandzulage. Diese setzt sich zusammen aus:
 a. dem Ortszuschlag nach den in der Schweiz geltenden Grundsätzen. Die
@@ -1585,13 +1603,10 @@ b. einem Zuschlag für die mit dem Aufenthalt im Ausland verbundenen
 besonderen Auslagen in allen Gemeinden der ausländischen Grenzzone.
 Die Höhe des Zuschlags ist in Teil 3 aufgeführt.
 c. einem Zuschlag pro Kind vom Beginn bis zum Abschluss der obligatorischen Schulpflicht. Die Höhe des Zuschlags ist in Teil 3 aufgeführt.
-23
 
 172.220.111.31
 
-24
-
-Bundespersonal
+Verordnung des EFD zur Bundespersonalverordnung
 
 2.
 
@@ -1601,10 +1616,6 @@ Wohnsitz in der Schweiz, erhalten den Ortszuschlag nach Ziffer 1 Buchstabe a und
 3.
 
 Angestellte nichtschweizerischer Nationalität erhalten lediglich den Ortszuschlag nach Ziffer 1 Buchstabe a.
-
-172.220.111.31
-
-Verordnung des EFD zur Bundespersonalverordnung
 
 Teil 1
 Gemeinde
@@ -1657,11 +1668,6 @@ Stufe
 6102 *
 851
 402
-5851
-6771
-2802
-1401
-1361
 
 Aadorf
 Aarau
@@ -1697,11 +1703,6 @@ Albeuve
 Albinen
 Albligen
 Alchenstorf
-Allaman
-Alle
-Allschwil
-Alpnach
-Alpthal
 
 3
 5
@@ -1737,12 +1738,12 @@ Alpthal
 2
 1
 1
-0
-0
-13
-1
-1
 
+5851
+6771
+2802
+1401
+1361
 3351
 1122
 1201
@@ -1772,17 +1773,12 @@ Alpthal
 5031
 6261
 5001
-2881
-4401
-381
-2171
-3741
-6021
-2821
-4222
-2803
-5743
 
+Allaman
+Alle
+Allschwil
+Alpnach
+Alpthal
 Alt St.Johann
 Altbüron
 Altdorf (UR)
@@ -1812,17 +1808,12 @@ Apples
 Aquila
 Arbaz
 Arbedo-Castione
-Arboldswil
-Arbon
-Arch
-Arconciel
-Ardez
-Ardon
-Arisdorf
-Aristau
-Arlesheim
-Arnex-sur-Orbe
 
+0
+0
+13
+1
+1
 2
 0
 1
@@ -1852,16 +1843,6 @@ Arnex-sur-Orbe
 0
 0
 4
-0
-3
-1
-0
-2
-0
-0
-0
-9
-0
 
 25
 
@@ -1882,6 +1863,19 @@ Nr.
 
 Arbeitsort
 
+Stufe
+1989
+
+2881
+4401
+381
+2171
+3741
+6021
+2821
+4222
+2803
+5743
 4061
 602
 5144
@@ -1913,14 +1907,17 @@ Arbeitsort
 5302
 5451
 3681 *
-3681 A*
-2122
-2174
-6603
-6604
-6082
-6231 *
 
+Arboldswil
+Arbon
+Arch
+Arconciel
+Ardez
+Ardon
+Arisdorf
+Aristau
+Arlesheim
+Arnex-sur-Orbe
 Arni (AG)
 Arni (BE)
 Arogno
@@ -1952,14 +1949,17 @@ Auw
 Avegno
 Avenches
 Avers
-Avers-am Bach/Juf
-Avry-devant-Pont
-Avry-sur-Matran
-Avully
-Avusy
-Ayent
-Ayer
 
+0
+3
+1
+0
+2
+0
+0
+0
+9
+0
 2
 2
 0
@@ -1991,6 +1991,23 @@ Ayer
 1
 3
 5
+
+3681 A*
+2122
+2174
+6603
+6604
+6082
+6231 *
+
+Avers-am Bach/Juf
+Avry-devant-Pont
+Avry-sur-Matran
+Avully
+Avusy
+Ayent
+Ayer
+
 6
 0
 1
@@ -2001,21 +2018,14 @@ Ayer
 
 1701
 51
-
-Baar
-Bachenbülach
-
-4
-4
-
 81
 3291
 4021
 6031
-6031
-6031
-6031
-6031
+6031 A
+6031 B
+6031 C
+6031 D
 5242
 3232
 5744
@@ -2039,17 +2049,11 @@ Bachenbülach
 52
 5703
 533
-2471
-5745
-171
-5746
-6501
-571
-1501
-5148
-5149
-5063
 
+Baar
+4
+Bachenbülach
+4
 Bachs
 0
 Bad Ragaz
@@ -2058,8 +2062,8 @@ Baden
 8
 Bagnes
 2
-Bagnes/Médières
 4
+Bagnes/Médières
 Bagnes/Sarreyer
 4
 Bagnes/Verbier-Mondzeu 4
@@ -2068,8 +2072,8 @@ Balerna
 3
 Balgach
 0
-Ballaigues
 0
+Ballaigues
 Ballens
 0
 Ballwil
@@ -2098,8 +2102,8 @@ Bärschwil
 1
 Bas-Vully
 0
-Basadingen
 1
+Basadingen
 Basel
 13
 Bassecourt
@@ -2110,38 +2114,8 @@ Bassins
 1
 Bätterkinden
 3
-Bättwil
-2
-Baulmes
-1
-Bauma
-0
-Bavois
-0
-Les Bayards
-0
-Beatenberg
-5
-Beckenried
-0
-Bedano
-1
-Bedigliora
-0
-Bedretto
-3
 
 26
-
-A
-B
-C
-D
-
-*
-
-Stufe
-1989
 
 172.220.111.31
 
@@ -2163,6 +2137,16 @@ Arbeitsort
 Stufe
 1989
 
+2471
+5745
+171
+5746
+6501
+571
+1501
+5148
+5149
+5063 *
 2951
 5704
 2612
@@ -2194,17 +2178,17 @@ Stufe
 4801
 351
 3233
-6607
-1081
-212
-5243
-4226
-6171
-973
-2702
-2543
-4227
 
+Bättwil
+Baulmes
+Bauma
+Bavois
+Les Bayards
+Beatenberg
+Beckenried
+Bedano
+Bedigliora
+Bedretto
 Beggingen
 Begnins
 Beinwil (SO)
@@ -2236,17 +2220,17 @@ Beringen
 Berlingen
 Bern
 Berneck
-Bernex
-Beromünster
-Bertschikon
-Besazio
-Besenbüren
-Betten
-Bettenhausen
-Bettingen
-Bettlach
-Bettwil
 
+2
+1
+0
+0
+0
+5
+0
+1
+0
+3
 0
 2
 0
@@ -2278,17 +2262,17 @@ Bettwil
 0
 13
 0
-9
-3
-0
-0
-0
-2
-1
-5
-3
-0
 
+6607
+1081
+212
+5243
+4226
+6171
+973
+2702
+2543
+4227
 6402
 3781
 682
@@ -2299,13 +2283,13 @@ Bettwil
 4722
 5150
 371
-6053
+6053 *
 2805
 5425
 603
 2063
 1602
-6054
+6054 *
 2806
 5151
 242
@@ -2319,18 +2303,18 @@ Bettwil
 4471
 5154
 6173
-3531
-6192
-641
-324
-6055
-5881
-922
-2842
-5064
-6702
-5705
+3531 *
 
+Bernex
+Beromünster
+Bertschikon
+Besazio
+Besenbüren
+Betten
+Bettenhausen
+Bettingen
+Bettlach
+Bettwil
 Bevaix
 Bever
 Bévilard
@@ -2362,17 +2346,17 @@ Bischofszell
 Bissone
 Bitsch
 Bivio
-Blatten
-Blauen
-Bleienbach
-Blitzingen
-Blonay
-Blumenstein
-Böckten
-Bodio
-Boécourt
-Bogis-Bossey
 
+9
+3
+0
+0
+0
+2
+1
+5
+3
+0
 2
 5
 0
@@ -2404,25 +2388,6 @@ Bogis-Bossey
 0
 1
 2
-2
-1
-1
-2
-4
-1
-2
-0
-0
-2
-
-*
-
-*
-
-*
-*
-
-*
 
 27
 
@@ -2441,6 +2406,16 @@ Stufe
 Gemeinde
 Nr.
 
+6192
+641
+324
+6055
+5881
+922
+2842
+5064
+6702
+5705
 5155
 6742
 6403
@@ -2472,17 +2447,17 @@ Nr.
 6032
 6502
 6131
-605
-4094
-3803
-6103
-1603
-5158
-3981
-2613
-4063
-353
 
+Blatten
+Blauen
+Bleienbach
+Blitzingen
+Blonay
+Blumenstein
+Böckten
+Bodio
+Boécourt
+Bogis-Bossey
 Bogno
 Les Bois
 Bôle
@@ -2514,17 +2489,17 @@ Boudry
 Bourg-St-Pierre
 Boveresse
 Bovernier
-Bowil
-Bözen
-Braggio
-Bratsch
-Braunwald
-Breganzona
-Breil/Brigels
-Breitenbach
-Bremgarten (AG)
-Bremgarten bei Bern
 
+2
+1
+1
+2
+4
+1
+2
+0
+0
+2
 1
 2
 3
@@ -2556,17 +2531,17 @@ Bremgarten bei Bern
 2
 0
 0
-1
-0
-4
-0
-3
-8
-2
-0
-5
-10
 
+605
+4094
+3803
+6103
+1603
+5158
+3981
+2613
+4063
+353
 6431
 6431
 606
@@ -2598,16 +2573,6 @@ Bremgarten bei Bern
 213
 2823
 112
-24
-2933
-923
-5623
-1052
-4003
-1124
-3271
-83
-2843
 
 28
 
@@ -2616,12 +2581,25 @@ Bremgarten bei Bern
 *
 
 *
+
 *
 
+*
 *
 
 Arbeitsort
 
+Bowil
+Bözen
+*
+Braggio
+Bratsch
+Braunwald
+Breganzona
+Breil/Brigels
+Breitenbach
+Bremgarten (AG)
+Bremgarten bei Bern
 Les Brenets
 A * Les Brenets/Saut-Doubs
 Brenzikofen
@@ -2654,20 +2632,20 @@ Brüttelen
 Brütten
 Bubendorf
 Bubikon
-Buch am Irchel
-Buchberg
-Buchholterberg
-Buchillon
-Buchrain
-Buchs (AG)
-Buchs (LU)
-Buchs (SG)
-Buchs (ZH)
-Buckten
 
 Stufe
 1989
 
+1
+0
+4
+0
+3
+8
+2
+0
+5
+10
 1
 2
 1
@@ -2699,16 +2677,6 @@ Stufe
 1
 1
 1
-0
-0
-1
-0
-2
-5
-0
-3
-3
-0
 
 172.220.111.31
 
@@ -2725,6 +2693,21 @@ Stufe
 Gemeinde
 Nr.
 
+Arbeitsort
+
+Stufe
+1989
+
+24
+2933
+923
+5623
+1052
+4003
+1124
+3271
+83
+2843
 382
 734
 3021
@@ -2756,9 +2739,17 @@ Nr.
 6503
 4064
 1083
-4230
-2844
 
+Buch am Irchel
+Buchberg
+Buchholterberg
+Buchillon
+Buchrain
+Buchs (AG)
+Buchs (LU)
+Buchs (SG)
+Buchs (ZH)
+Buckten
 Büetigen
 Bühl
 Bühler
@@ -2790,9 +2781,17 @@ Bütschwil
 Buttes
 Büttikon
 Buttisholz
-Buttwil
-Buus
 
+0
+0
+1
+0
+2
+5
+0
+3
+3
+0
 1
 1
 0
@@ -2824,24 +2823,88 @@ Buus
 0
 0
 1
+
+4230
+2844
+
+Buttwil
+Buus
+
 0
 0
 
 5161
-5162
-5003
-5163
-5164
-3922 *
-5066 *
-
 Cademario
+5162
 Cadempino
+5003
 Cadenazzo
+5163
 Cadro
+5164
 Cagiallo
+3922 *
 Calfreisen
+5066 *
 Calpiogna
+3831
+Cama
+5165
+Camignolo
+5004
+Camorino
+5067 *
+Campello
+5032 *
+Campo (Blenio)
+5307 *
+Campo (Vallemaggia)
+5307 A * Campo/Cimalmotto
+5307 B * Campo/Niva
+5167
+Canobbio
+5247
+Capolago
+5168
+Carabbia
+5169
+Carabietta
+5170
+Carona
+6608
+Carouge (GE)
+5782
+Carrouge (VD)
+6609
+Cartigny
+5171
+Caslano
+3773 *
+Castasegna
+5249
+Castel San Pietro
+5249 A * Castel/Monte Generoso
+3923 *
+Castiel
+5308
+Cavergno
+5099
+Cavigliano
+3661
+Cazis
+3782
+Celerina/Schlarigna
+6610
+Céligny
+5309 *
+Cerentino
+6434
+Le Cerneux-Péquignot
+6434 A Le Cerneux/Douane
+2126
+Cerniat (FR)
+6472
+Cernier
 
 0
 2
@@ -2850,38 +2913,45 @@ Calpiogna
 1
 2
 1
+0
+0
+1
+3
+3
+4
+4
+2
+3
+1
+1
+1
+0
+13
+1
+4
+1
+1
+3
+4
+2
+0
+2
+0
+8
+4
+2
+0
+1
+0
+0
 
-3831
-5165
-5004
-5067
-5032
-5307
-5307
-5307
-5167
-5247
-5168
-5169
-5170
-6608
-5782
-6609
-5171
-3773
-5249
-5249
-3923
-5308
-5099
-3661
-3782
-6610
-5309
-6434
-6434
-2126
-6472
+29
+
+172.220.111.31
+
+Gemeinde
+Nr.
+
 6472
 5310
 2005
@@ -2892,108 +2962,39 @@ Calpiogna
 5553
 6151
 6611
+6233
+5882
+2127
+6779
+6132
+5841
+2325
+2067
+6704
+2068
+6421
+6435
+5707
+5708
+2069
+5627
+5749
+6612
+6613
+2177
+5872
+5872
+6234
+6234
+5909
+5582
+5709
+6780
+5601
+2010
+6473
 
-Arbeitsort
-
-Cama
-Camignolo
-Camorino
-*
-Campello
-*
-Campo (Blenio)
-*
-Campo (Vallemaggia)
-A * Campo/Cimalmotto
-B * Campo/Niva
-Canobbio
-Capolago
-Carabbia
-Carabietta
-Carona
-Carouge (GE)
-Carrouge (VD)
-Cartigny
-Caslano
-*
-Castasegna
-Castel San Pietro
-A * Castel/Monte Generoso
-*
-Castiel
-Cavergno
-Cavigliano
-Cazis
-Celerina/Schlarigna
-Céligny
-*
-Cerentino
-Le Cerneux-Péquignot
-A Le Cerneux/Douane
-Cerniat (FR)
-Cernier
-A * Cernier/Montagnes de
-Cevio
-Châbles
-Chalais
-Cham
-Chamblon
-Chamoson
-Champagne
-Champéry
-Chancy
-
-Stufe
-1989
-
-0
-0
-1
-3
-3
-4
-4
-2
-3
-1
-1
-1
-0
-13
-1
-4
-1
-1
-3
-4
-2
-0
-2
-0
-8
-4
-2
-0
-1
-0
-0
-1
-0
-0
-0
-4
-3
-0
-0
-2
-4
-
-29
-
-172.220.111.31
-
-Gemeinde
-Nr.
+30
 
 Arbeitsort
 
@@ -3002,125 +3003,85 @@ Bundespersonal
 Stufe
 1989
 
-6233 *
+A * Cernier/Montagnes de
+1
+Cevio
+0
+Châbles
+0
+Chalais
+0
+Cham
+4
+Chamblon
+3
+Chamoson
+0
+Champagne
+0
+2
+Champéry
+Chancy
+4
+*
 Chandolin
 3
-5882
 Chardonne
 4
-2127
 Charmey
 0
-6779
 Charmoille
 0
-6132
 Charrat
 0
-5841
 Château-d’Oex
 6
-2325
 Châtel-St-Denis
 3
-2067
 Le Châtelard
 1
-6704
 Châtillon (JU)
 0
-2068
 Châtonnaye
 2
-6421
 La Chaux-de-Fonds
 8
-6435
 La Chaux-du-Milieu
 0
-5707
 Chavannes-de-Bogis
 2
-5708
 Chavannes-des-Bois
 2
-2069
 Chavannes-les-Forts
 0
-5627
 Chavannes-près-Renens 13
-5749
-Chavornay
 2
-6612
+Chavornay
 Chêne-Bougeries
 13
-6613
 Chêne-Bourg
 13
-2177
 Chénens
 0
-5872
 Le Chenit
 2
-5872 A * Le Chenit/Le Brassus-D. 3
-6234
+A * Le Chenit/Le Brassus-D. 3
 Chermignon
 1
-6234 A Chermignon/Crans-Sierre 6
-5909
+A Chermignon/Crans-Sierre 6
 Cheseaux-Noréaz
 1
-5582
 Cheseaux-sur-Lausanne 4
-5709
 Chéserex
 0
-6780
 Chevenez
 0
-5601
 Chexbres
 4
-2010
 Cheyres
 0
-6473
 Chézard-St-Martin
 0
-5250
-Chiasso
-5
-5069
-Chiggiogna
-0
-5628
-Chigny
-1
-6235
-Chippis
-1
-5070
-Chironico
-0
-6614
-Choulex
-9
-3901
-Chur
-6
-3911
-Churwalden
-2
-5174 *
-Cimadera
-1
-5175
-Cimo
-1
-
-30
 
 Gemeinde
 Nr.
@@ -3130,6 +3091,16 @@ Arbeitsort
 Stufe
 1989
 
+5250
+5069
+5628
+6235
+5070
+6614
+3901
+3911
+5174 *
+5175
 5282
 6781
 6474
@@ -3161,17 +3132,27 @@ Stufe
 2183
 432
 6451
-6782
-2184
-5883
-6619
-5884
-6408
-433
-5034
-5477
-6504
 
+Chiasso
+5
+Chiggiogna
+0
+1
+Chigny
+Chippis
+1
+Chironico
+0
+Choulex
+9
+Chur
+6
+Churwalden
+2
+Cimadera
+1
+Cimo
+1
 Claro
 0
 Coeuve
@@ -3186,14 +3167,14 @@ Collombey-Muraz
 1
 Collonge-Bellerive
 9
-Collonges
 1
+Collonges
 Cologny
 10
 Colombier (NE)
 4
-Colombier (VD)
 0
+Colombier (VD)
 Comano
 3
 Combremont-le-Petit
@@ -3231,26 +3212,6 @@ Cormoret
 0
 Cornaux
 1
-Cornol
-0
-Corpataux
-0
-Corseaux
-3
-Corsier (GE)
-7
-Corsier-sur-Vevey
-7
-Cortaillod
-3
-Cortébert
-0
-Corzoneso
-0
-Cossonay
-2
-La Côte-aux-Fées
-0
 
 172.220.111.31
 
@@ -3261,12 +3222,26 @@ Nr.
 
 Arbeitsort
 
-Stufe
-1989
-
-Gemeinde
-Nr.
-
+6782
+Cornol
+2184
+Corpataux
+5883
+Corseaux
+6619
+Corsier (GE)
+5884
+Corsier-sur-Vevey
+6408
+Cortaillod
+433
+Cortébert
+5034
+Corzoneso
+5477
+Cossonay
+6504
+La Côte-aux-Fées
 2186
 Cottens (FR)
 6706
@@ -3328,17 +3303,28 @@ Cugnasco
 Cugy (FR)
 5516
 Cugy (VD)
-5786
-Les Cullayes
-5602
-Cully
-5179
-Cureggia
-5180
-Cureglia
-5181
-Curio
 
+Stufe
+1989
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
+Stufe
+1989
+
+0
+0
+3
+7
+7
+3
+0
+0
+2
+0
 0
 0
 1
@@ -3370,6 +3356,19 @@ Curio
 1
 0
 2
+
+5786
+5602
+5179
+5180
+5181
+
+Les Cullayes
+Cully
+Cureggia
+Cureglia
+Curio
+
 1
 4
 1
@@ -3380,74 +3379,128 @@ Curio
 214
 1125
 5480
-
-1
-0
-0
-1
-
 1503
-Dallenwil
 84
-Dällikon
 5071 *
-Dalpe
 2572
-Däniken
 85
-Dänikon
 6620
-Dardagny
 575
-Därligen
 761
-Därstetten
 215
-Dättlikon
 5182
-Davesco-Soragno
 3851
-Davos
 3401
-Degersheim
 2516
-Deitingen
 6711
-Delémont
 2012
-Delley
 5631
-Denens
 5632
-Denges
 4004
-Densbüren
 2517
-Derendingen
 6712
-Develier
 2884
-Diegten
 86
-Dielsdorf
 762
-Diemtigen
 2845
-Diepflingen
 3234
-Diepoldsau
 1053
-Dierikon
 385
-Diessbach bei Büren
 721
-Diesse
 4541
-Diessenhofen
 243
-Dietikon
 54
+
+Dachsen
+Dägerlen
+Dagmersellen
+Daillens
+Dallenwil
+Dällikon
+Dalpe
+Däniken
+Dänikon
+Dardagny
+Därligen
+Därstetten
+Dättlikon
+Davesco-Soragno
+Davos
+Degersheim
+Deitingen
+Delémont
+Delley
+Denens
+Denges
+Densbüren
+Derendingen
+Develier
+Diegten
+Dielsdorf
+Diemtigen
+Diepflingen
+Diepoldsau
+Dierikon
+Diessbach bei Büren
+Diesse
+Diessenhofen
+Dietikon
 Dietlikon
+
+1
+0
+0
+1
+0
+3
+2
+3
+2
+6
+1
+1
+0
+2
+9
+0
+2
+4
+0
+0
+6
+0
+3
+0
+2
+4
+2
+1
+0
+3
+2
+1
+2
+9
+7
+
+31
+
+172.220.111.31
+
+Gemeinde
+Nr.
+
+Stufe
+1989
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
+Stufe
+1989
+
 4231
 Dietwil
 216
@@ -3465,137 +3518,54 @@ Domat/Ems
 Dombresson
 6475 A * Dombresson/
 Joux-du-Plane
-
-Dachsen
-Dägerlen
-Dagmersellen
-Daillens
-
-Arbeitsort
-
-Stufe
-1989
-
-0
-3
-2
-3
-2
-6
-1
-1
-0
-2
-9
-0
-2
-4
-0
-0
-6
-0
-3
-0
-2
-4
-2
-1
-0
-3
-2
-1
-2
-9
-7
-0
-0
-0
-1
-3
-0
-2
-0
-1
-
-31
-
-172.220.111.31
-
-Bundespersonal
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
 2013
-2014
-5035
-1001
-6212
-26
-2915
-2473
-4065
-4304
-386
-4406
-191
-2293
-645
-5715
-2573
-113
-4134
-952
-
 Domdidier
+2014
 Dompierre (FR)
+5035
 Dongio
+1001
 Doppleschwand
+6212
 Dorénaz
+26
 Dorf
+2915
 Dörflingen
+2473
 Dornach
+4065
 Dottikon
+4304
 Döttingen
+386
 Dotzigen
+4406
 Dozwil
+191
 Dübendorf
+2293
 Düdingen
+645
 Duggingen
+5715
 Duillier
+2573
 Dulliken
+113
 Dürnten
+4134
 Dürrenäsch
+952
 Dürrenroth
 
-2
 0
 0
-0
-0
-0
-2
-7
 0
 1
-1
+3
 0
-12
-4
-0
-3
-3
-3
+2
 0
 1
 
@@ -3609,37 +3579,6 @@ Dürrenroth
 5482
 5787
 5635
-2188
-4096
-2401
-192
-4066
-6004
-3212
-901
-55
-4195
-
-Ebersecken
-Ebikon
-Ebnat-Kappel
-Echallens
-Echandens
-Echarlens
-Echichens
-Eclépens
-Ecoteaux
-Ecublens (VD)
-Ecuvillens
-Effingen
-Egerkingen
-Egg
-Eggenwil
-Eggerberg
-Eggersriet
-Eggiwil
-Eglisau
-Egliswil
 
 0
 6
@@ -3651,17 +3590,17 @@ Egliswil
 0
 1
 13
-0
-1
-1
-3
-0
-1
-0
-1
-2
-0
 
+2188
+4096
+2401
+192
+4066
+6004
+3212
+901
+55
+4195
 4411
 1127
 1084
@@ -3693,103 +3632,128 @@ Egliswil
 2574
 2885
 953
-924
-492
-4479
-151
-763
-4005
-4646
-1025
-6056
-3331
 
+Ecuvillens
+Effingen
+Egerkingen
+Egg
+Eggenwil
+Eggerberg
+Eggersriet
+Eggiwil
+Eglisau
+Egliswil
 Egnach
-0
 Egolzwil
-0
 Eich
-0
 Eichberg
-0
 Eiken
-0
 Einsiedeln
-3
 Eischoll
-2
 Elgg
-1
 Ellikon an der Thur
-0
 Elm
-1
 Elsau
-2
 Embd
-2
 Embrach
-5
 Emmen
-7
 Emmetten
-0
 Endingen
-2
 Engelberg
-4
 Engi
-0
 Englisberg
-0
 Ennenda
-0
 Ennetbaden
-8
 Ennetbürgen
-1
 Ennetmoos
-0
 Enney
-0
 Entlebuch
-2
 Epalinges
-8
 Ependes (FR)
-0
 Epesses
-0
 Eppenberg-Wöschnau
-1
 Eptingen
-0
 Eriswil
-1
-Eriz
-2
-Erlach
-1
-Erlen
+
 0
-Erlenbach (ZH)
-8
-Erlenbach im Simmental 2
-Erlinsbach
+1
+1
 3
-Ermatingen
 0
-Ermensee
-0
-Ernen
 1
-Ernetschwil
 0
+1
+2
+0
+0
+0
+0
+0
+0
+3
+2
+1
+0
+1
+2
+2
+5
+7
+0
+2
+4
+0
+0
+0
+8
+1
+0
+0
+2
+8
+0
+0
+1
+0
+1
 
 32
 
-Stufe
-1989
+Arbeitsort
+
+Bundespersonal
+
+Ebersecken
+Ebikon
+Ebnat-Kappel
+Echallens
+Echandens
+Echarlens
+Echichens
+Eclépens
+Ecoteaux
+Ecublens (VD)
+
+2
+0
+0
+0
+0
+0
+2
+7
+0
+1
+1
+0
+12
+4
+0
+3
+3
+3
+0
+1
 
 172.220.111.31
 
@@ -3803,91 +3767,128 @@ Arbeitsort
 Stufe
 1989
 
-Gemeinde
-Nr.
-
+924
+Eriz
+2
+492
+Erlach
+1
+4479
+Erlen
+0
+151
+Erlenbach (ZH)
+8
+763
+Erlenbach im Simmental 2
+4005
+Erlinsbach
+3
+4646
+Ermatingen
+0
+1025
+Ermensee
+0
+6056
+Ernen
+1
+3331
+Ernetschwil
+0
 6105 *
 Erschmatt
+2
 2615
 Erschwil
+0
 405
 Ersigen
+1
 1206
 Erstfeld
+0
+0
 1026
 Eschenbach (LU)
 3332
 Eschenbach (SG)
+1
 4806
 Eschenz
+0
 692
 Eschert
+0
 4762
 Eschlikon
+1
 1003
 Escholzmatt
+2
 5520
-Essertines sur Yverdon
+Essertines sur Yverdon 0
 5856
 Essertines-sur-Rolle
+0
 2133
 Estavannens
+0
 2015
 Estavayer-le-Lac
+2
 5521
 Etagnières
+0
 5636
 Etoy
+1
+4
 2809
 Ettingen
 1128
 Ettiswil
+1
 4162
 Etzgen
+0
 2518
 Etziken
+0
 372
 Evilard
+8
 6213
 Evionnaz
+0
 6083
 Evolène
+2
 6083 A * Evolène/Arolla
+4
 6083 B * Evolène/La Sage
+3
+3
 5716
 Eysins
-
-2
-0
-1
-0
-0
-1
-0
-0
-1
-2
-0
-0
-0
-2
-0
-1
-4
-1
-0
-0
-8
-0
-2
-4
-3
-3
-
 925
 4196
 6789
 5072
+
+Fahrni
+Fahrwangen
+Fahy
+Faido
+
+1
+0
+0
+2
+
+Gemeinde
+Nr.
+
 3572
 193
 3971
@@ -3898,22 +3899,6 @@ Eysins
 2616
 4561
 2544
-
-1
-0
-0
-2
-2
-4
-0
-0
-0
-0
-2
-0
-0
-1
-
 3632
 3731
 6477
@@ -3945,21 +3930,9 @@ Eysins
 6506
 3732
 1207
-1004
-2545
-3292
-29
-6478
-6479
-6479
-6790
-5604
-5717
 
-Fahrni
-Fahrwangen
-Fahy
-Faido
+Arbeitsort
+
 Falera
 Fällanden
 Fanas
@@ -3970,11 +3943,7 @@ Fehraltorf
 Fehren
 Felben
 Feldbrunnen-St.Niklaus
-
 *
-
-Arbeitsort
-
 Feldis/Veulden
 Felsberg
 Fenin-Vilars-Saules
@@ -4008,21 +3977,21 @@ Flerden
 Fleurier
 Flims
 Flüelen
-Flühli
-Flumenthal
-Flums
-Flurlingen
-Fontainemelon
-Fontaines (NE)
-A * Fontaines/Les Loges
-Fontenais
-Forel (Lavaux)
-Founex
 
 Stufe
 1989
 
 2
+4
+0
+0
+0
+0
+2
+0
+0
+1
+2
 1
 0
 2
@@ -4053,36 +4022,24 @@ Stufe
 0
 2
 0
-1
-0
-1
-3
-0
-0
-1
-1
-1
-3
 
 33
 
 172.220.111.31
 
-Bundespersonal
-
 Gemeinde
 Nr.
 
-Arbeitsort
-
-Stufe
-1989
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
+1004
+2545
+3292
+29
+6478
+6479
+6479
+6790
+5604
+5717
 5105
 4402
 538
@@ -4105,7 +4062,30 @@ Arbeitsort
 6133
 3862
 5312
+2901
+4571
+781
+3022
+3442
+1342
+2259
+494
 
+34
+
+Arbeitsort
+
+Flühli
+Flumenthal
+Flums
+Flurlingen
+Fontainemelon
+Fontaines (NE)
+A * Fontaines/Les Loges
+Fontenais
+Forel (Lavaux)
+Founex
+*
 Frasco
 Frasnacht
 Fraubrunnen
@@ -4121,14 +4101,45 @@ Frick
 Froideville
 Frutigen
 Ftan
+*
 Fuldera
 Fulenbach
 Full-Reuenthal
 Füllinsdorf
 Fully
+*
 Furna
+*
 Fusio
+Gächlingen
+Gachnang
+Gadmen
+Gais
+Gaiserwald
+Galgenen
+Galmiz
+Gals
 
+Bundespersonal
+
+Stufe
+1989
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
+1
+0
+1
+3
+0
+0
+1
+1
+1
+3
 1
 2
 2
@@ -4152,44 +4163,16 @@ Fusio
 2
 4
 
-Gächlingen
-Gachnang
-Gadmen
-Gais
-Gaiserwald
-Galgenen
-Galmiz
-Gals
-Gampel
-Gampelen
-Gams
-Gandria
-Gandria/Cantine
-Gansingen
-Ganterschwil
-Gebenstorf
-Gelfingen
-Gelterfingen
-
-0
-0
-2
-1
-5
-1
-0
-0
-0
-1
-0
-2
-2
-0
-0
-2
-0
-1
-
+6107
+495
+3272
+5184
+5184 A
+4164
+3403
+4029
+1027
+865
 2846
 2474
 5252
@@ -4221,17 +4204,27 @@ Gelterfingen
 5005
 2197
 5720
-5721
-1609
-58
-6714
-6060 *
-5006
-3213
-3333
-5484
-3334
 
+Gampel
+0
+Gampelen
+1
+Gams
+0
+Gandria
+2
+Gandria/Cantine
+2
+Gansingen
+0
+Ganterschwil
+0
+Gebenstorf
+2
+Gelfingen
+0
+Gelterfingen
+1
 Gelterkinden
 3
 Gempen
@@ -4245,8 +4238,8 @@ Les Genevez (JU)
 0
 Genolier
 0
-Genthod
 8
+Genthod
 Gentilino
 3
 Gerlafingen
@@ -4293,54 +4286,15 @@ Givisiez
 5
 Givrins
 0
-Gland
-6
-Glarus
-1
-Glattfelden
-1
-Glovelier
+
 0
-Gluringen
+0
 2
-Gnosca
 1
-Goldach
-3
-Goldingen
-0
-Gollion
+5
 1
-Gommiswald
 0
-
-*
-
-*
-
-*
-*
-
-2901
-4571
-781
-3022
-3442
-1342
-2259
-494
-6107
-495
-3272
-5184
-5184 A
-4164
-3403
-4029
-1027
-865
-
-34
+0
 
 Stufe
 1989
@@ -4362,6 +4316,16 @@ Nr.
 
 Arbeitsort
 
+5721
+1609
+58
+6714
+6060
+5006
+3213
+3333
+5484
+3334
 326
 3102
 4135
@@ -4393,17 +4357,17 @@ Arbeitsort
 4006
 5187
 6176
-194
-646
-2546
-6177
-1056
-5109
-2576
-6237
-6263
-2617
 
+Gland
+Glarus
+Glattfelden
+Glovelier
+Gluringen
+Gnosca
+Goldach
+Goldingen
+Gollion
+Gommiswald
 Gondiswil
 Gonten
 Gontenschwil
@@ -4435,17 +4399,17 @@ Granges-près-Marmand
 Gränichen
 Gravesano
 Greich
-Greifensee
-Grellingen
-Grenchen
-Grengiols
-Greppen
-Gresso
-Gretzenbach
-Grimentz
-Grimisuat
-Grindel
 
+6
+1
+1
+0
+2
+1
+3
+0
+1
+0
 1
 0
 0
@@ -4477,17 +4441,17 @@ Grindel
 4
 2
 2
-4
-1
-5
-0
-0
-1
-1
-3
-2
-0
 
+194
+646
+2546
+6177
+1056
+5109 *
+2576
+6237
+6263
+2617
 576
 2200
 6238
@@ -4520,10 +4484,30 @@ Grindel
 4656
 6624
 
+Greifensee
+4
+Grellingen
+1
+Grenchen
+5
+Grengiols
+0
+Greppen
+0
+Gresso
+1
+Gretzenbach
+1
+Grimentz
+3
+Grimisuat
+2
+Grindel
+0
 Grindelwald
 6
-Grolley
 4
+Grolley
 Grône
 0
 Grono
@@ -4546,8 +4530,8 @@ Gruyères
 1
 Gryon
 4
-Gsteig
 3
+Gsteig
 Gsteigwiler
 3
 Guarda
@@ -4590,6 +4574,18 @@ Gy
 
 *
 
+Stufe
+1989
+
+35
+
+172.220.111.31
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
 579
 Habkern
 220
@@ -4607,6 +4603,80 @@ Hallau
 2971 A * Hallau-Wunderklingen
 4197
 Hallwil
+2520
+Halten
+1028
+Hämikon
+2402
+Härkingen
+1005
+Hasle (LU)
+406
+Hasle bei Burgdorf
+1610
+Haslen
+783
+Hasliberg
+1611
+Hätzingen
+4487
+Hauptwil
+4
+Hausen am Albis
+4100
+Hausen bei Brugg
+2281
+Haut-Vully
+6454
+Hauterive
+2137
+Hauteville
+6481
+Les Hauts-Geneveys
+5
+Hedingen
+4416
+Hefenhofen
+3032
+Heiden
+927
+Heiligenschwendi
+928
+Heimberg
+977
+Heimenhausen
+407
+Heimiswil
+2296
+Heitenried
+4251
+Hellikon
+3372
+Hemberg
+2934
+Hemmental
+4198
+Hendschiken
+31
+Henggart
+2424
+Herbetswil
+610
+Herbligen
+4811
+Herdern
+
+36
+
+Bundespersonal
+
+Stufe
+1989
+
+Gemeinde
+Nr.
+
+Arbeitsort
 
 Stufe
 1989
@@ -4620,60 +4690,38 @@ Stufe
 1
 2
 0
-
-35
-
-172.220.111.31
-
-Bundespersonal
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
-2520
-1028
-2402
-1005
-406
-1610
-783
-1611
-4487
-4
-4100
-2281
-6454
-2137
-6481
+0
+0
+1
+1
+1
+0
+3
+0
+0
+1
+3
+0
 5
-4416
-3032
-927
-928
-977
-407
-2296
-4251
-3372
-2934
-4198
-31
-2424
-610
-4811
+0
+0
+1
+0
+2
+3
+5
+1
+0
+0
+0
+1
+0
+0
+2
+0
+1
+0
+
 6084
 6084 A
 1507
@@ -4684,91 +4732,6 @@ Stufe
 152
 4166
 979
-
-Halten
-Hämikon
-Härkingen
-Hasle (LU)
-Hasle bei Burgdorf
-Haslen
-Hasliberg
-Hätzingen
-Hauptwil
-Hausen am Albis
-Hausen bei Brugg
-Haut-Vully
-Hauterive
-Hauteville
-Les Hauts-Geneveys
-Hedingen
-Hefenhofen
-Heiden
-Heiligenschwendi
-Heimberg
-Heimenhausen
-Heimiswil
-Heitenried
-Hellikon
-Hemberg
-Hemmental
-Hendschiken
-Henggart
-Herbetswil
-Herbligen
-Herdern
-Hérémence
-Hérémence seulement
-Hergiswil (NW)
-Hergiswil bei Willisau
-Herisau
-Hermance
-Hermetschwil-Staffeln
-Herrliberg
-Herznach
-Herzogenbuchsee
-
-0
-0
-1
-1
-1
-0
-3
-0
-0
-1
-3
-0
-5
-0
-0
-1
-0
-2
-3
-5
-1
-0
-0
-0
-1
-0
-0
-2
-0
-1
-0
-0
-3
-2
-1
-3
-4
-0
-6
-0
-3
-
 221
 436
 1088
@@ -4800,17 +4763,17 @@ Herzogenbuchsee
 133
 60
 4421
-4167
-2523
-1058
-1210 *
-2548
-4937
-32
-3002
-1703
-61
 
+Hérémence
+Hérémence seulement
+Hergiswil (NW)
+Hergiswil bei Willisau
+Herisau
+Hermance
+Hermetschwil-Staffeln
+Herrliberg
+Herznach
+Herzogenbuchsee
 Hettlingen
 La Heutte
 Hildisrieden
@@ -4842,17 +4805,17 @@ Homburg
 Horgen
 Höri
 Horn
-Hornussen
-Horriwil
-Horw
-Hospental
-Hubersdorf
-Hugelshofen
-Humlikon
-Hundwil
-Hünenberg
-Hüntwangen
 
+0
+3
+2
+1
+3
+4
+0
+6
+0
+3
 1
 0
 0
@@ -4884,18 +4847,6 @@ Hüntwangen
 5
 3
 1
-0
-0
-7
-2
-0
-0
-0
-0
-3
-0
-
-36
 
 172.220.111.31
 
@@ -4917,6 +4868,16 @@ Arbeitsort
 Stufe
 1989
 
+4167
+2523
+1058
+1210 *
+2548
+4937
+32
+3002
+1703
+61
 4200
 134
 87
@@ -4924,6 +4885,16 @@ Stufe
 954
 4821
 
+Hornussen
+Horriwil
+Horw
+Hospental
+Hubersdorf
+Hugelshofen
+Humlikon
+Hundwil
+Hünenberg
+Hüntwangen
 Hunzenschwil
 Hütten
 Hüttikon
@@ -4933,23 +4904,63 @@ Hüttwilen
 
 0
 0
+7
+2
+0
+0
+0
+0
+3
+0
+0
+0
 0
 0
 1
 0
 
+2849
+362
+
+Itingen
+Ittigen
+
+3
+13
+
+2138
+540
+3863
+3952
+738
+3335
+4071
 5885
 3405
 2081
 5585
 6626
 
+Jaun
+Jegenstorf
+Jenaz
+Jenins
+Jens
+Jona
+Jonen
 Jongny
 Jonschwil
 La Joux (FR)
 Jouxtens-Mézery
 Jussy
 
+3
+3
+0
+0
+1
+5
+1
 3
 0
 1
@@ -4981,16 +4992,6 @@ Jussy
 4030
 6197
 412
-3392
-872
-873
-4275
-354
-33
-328
-2619
-4309
-3871
 
 Kaiseraugst
 Kaiserstuhl
@@ -5017,16 +5018,6 @@ Kilchberg (ZH)
 Killwangen
 Kippel
 Kirchberg (BE)
-Kirchberg (SG)
-Kirchdorf (BE)
-Kirchenthurnen
-Kirchleerau
-Kirchlindach
-Kleinandelfingen
-Kleindietwil
-Kleinlützel
-Klingnau
-Klosters-Serneus
 
 3
 0
@@ -5053,16 +5044,6 @@ Klosters-Serneus
 5
 2
 2
-2
-0
-1
-0
-7
-0
-1
-0
-1
-4
 
 6239
 3942
@@ -5088,15 +5069,6 @@ Klosters-Serneus
 6134
 5486
 5009
-2849
-362
-2138
-540
-3863
-3952
-738
-3335
-4071
 
 Icogne
 Igis
@@ -5124,15 +5096,6 @@ Isenthal
 Isérables
 L’Isle
 Isone
-Itingen
-Ittigen
-Jaun
-Jegenstorf
-Jenaz
-Jenins
-Jens
-Jona
-Jonen
 
 0
 0
@@ -5158,15 +5121,6 @@ Jonen
 1
 0
 0
-3
-13
-3
-3
-0
-0
-1
-5
-1
 
 37
 
@@ -5185,6 +5139,16 @@ Stufe
 Gemeinde
 Nr.
 
+3392
+872
+873
+4275
+354
+33
+328
+2619
+4309
+3871
 62
 7
 1089
@@ -5216,6 +5180,16 @@ Nr.
 4008
 2453
 
+Kirchberg (SG)
+Kirchdorf (BE)
+Kirchenthurnen
+Kirchleerau
+Kirchlindach
+Kleinandelfingen
+Kleindietwil
+Kleinlützel
+Klingnau
+Klosters-Serneus
 Kloten
 Knonau
 Knutwil
@@ -5247,6 +5221,16 @@ Küssnacht am Rigi
 Küttigen
 Kyburg-Buchegg
 
+2
+0
+1
+0
+7
+0
+1
+0
+1
+4
 10
 0
 1
@@ -5278,28 +5262,16 @@ Kyburg-Buchegg
 4
 0
 
-Laax
-Lachen
-Laconnex
-Ladir
-Lajoux (JU)
-Lalden
-Lamboing
-Lamone
-Lampenberg
-Lancy
-
-1
-1
-4
-2
-0
-0
-0
-2
-0
-13
-
+3575
+1344
+6627
+3576
+6750
+6286
+722
+5189
+2887
+6628
 6455
 613
 4687
@@ -5331,16 +5303,8 @@ Lancy
 5406
 5406
 5637
-3743
-6061
-4311
-4137
-330
-585
-4312
-387
-792
-6240
+
+38
 
 A
 B
@@ -5351,21 +5315,19 @@ F
 G
 H
 
-3575
-1344
-6627
-3576 *
-6750
-6286
-722
-5189
-2887
-6628
-
-38
-
 Arbeitsort
 
+Laax
+Lachen
+Laconnex
+*
+Ladir
+Lajoux (JU)
+Lalden
+Lamboing
+Lamone
+Lampenberg
+Lancy
 Le Landeron
 Landiswil
 Landschlacht
@@ -5398,21 +5360,20 @@ Lavertezzo
 Lavey-Morcles
 A * Lavey/Morcles seul
 Lavigny
-*
-Lavin
-Lax
-Leibstadt
-Leimbach (AG)
-Leimiswil
-Leissigen
-Lengnau (AG)
-Lengnau (BE)
-Lenk
-Lens
 
 Stufe
 1989
 
+1
+1
+4
+2
+0
+0
+0
+2
+0
+13
 1
 1
 2
@@ -5444,16 +5405,6 @@ Stufe
 3
 5
 0
-2
-1
-0
-0
-1
-1
-1
-4
-6
-1
 
 172.220.111.31
 
@@ -5462,6 +5413,16 @@ Verordnung des EFD zur Bundespersonalverordnung
 Gemeinde
 Nr.
 
+3743
+6061
+4311
+4137
+330
+585
+4312
+387
+792
+6240
 2202
 4201
 4313
@@ -5493,26 +5454,38 @@ Nr.
 3707
 2917
 2526
-2903
-4738
-2551
-5638
-5190
-5115
-3821
-2493
-331
-3842
+
+*
 
 Arbeitsort
 
 Stufe
 1989
 
+Lavin
+2
+Lax
+1
+Leibstadt
+0
+Leimbach (AG)
+0
+Leimiswil
+1
+Leissigen
+1
+Lengnau (AG)
+1
+Lengnau (BE)
+4
+Lenk
+6
+Lens
+1
 Lentigny
 0
-Lenzburg
 2
+Lenzburg
 Leuggern
 1
 Leuk
@@ -5523,8 +5496,8 @@ Leutwil
 0
 Leuzigen
 0
-Leysin
 7
+Leysin
 Leytron
 0
 Lichtensteig
@@ -5546,8 +5519,8 @@ Lignières
 0
 Ligornetto
 1
-Limpach
 1
+Limpach
 Lindau
 0
 Linden
@@ -5572,27 +5545,6 @@ Lohn (SH)
 0
 Lohn (SO)
 1
-Löhningen
-0
-Lommis
-0
-Lommiswil
-1
-Lonay
-4
-Lopagno
-1
-Losone
-5
-Lostallo
-0
-Lostorf
-3
-Lotzwil
-2
-*
-Lü
-4
 
 Gemeinde
 Nr.
@@ -5602,6 +5554,26 @@ Arbeitsort
 Stufe
 1989
 
+2903
+Löhningen
+4738
+Lommis
+2551
+Lommiswil
+5638
+Lonay
+5190
+Lopagno
+5115
+Losone
+3821
+Lostallo
+2493
+Lostorf
+331
+Lotzwil
+3842 *
+Lü
 5675
 Lucens
 1614
@@ -5660,6 +5632,16 @@ Lyss
 415
 Lyssach
 
+0
+0
+1
+4
+1
+5
+0
+3
+2
+4
 1
 1
 3
@@ -5691,6 +5673,23 @@ Lyssach
 6
 0
 
+39
+
+172.220.111.31
+
+Bundespersonal
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
+Stufe
+1989
+
+Gemeinde
+Nr.
+
 332
 3783
 5116
@@ -5701,36 +5700,6 @@ Lyssach
 3953
 2853
 3926
-
-1
-3
-1
-0
-0
-0
-1
-1
-0
-0
-
-Madiswil
-Madulain
-Magadino
-Magden
-Mägenwil
-Maggia
-Magliaso
-Maienfeld
-Maisprach
-Maladers
-
-39
-
-172.220.111.31
-
-Gemeinde
-Nr.
-
 3954
 3912
 697
@@ -5762,21 +5731,17 @@ Nr.
 2208
 1615
 587
-543
-2427
-4591
-1091
-195
-5011
-3983
-3983
-3692
-1063
 
-40
-
-Arbeitsort
-
+Madiswil
+Madulain
+Magadino
+Magden
+Mägenwil
+Maggia
+Magliaso
+Maienfeld
+Maisprach
+Maladers
 Malans
 Malix
 Malleray
@@ -5789,7 +5754,6 @@ Marbach (LU)
 Marbach (SG)
 Marin-Epagnier
 Marly
-*
 Marmorera
 Maroggia
 Marsens
@@ -5797,46 +5761,29 @@ Märstetten
 Marthalen
 Martigny
 Martigny-Combe
-*
 Martisberg
 Maschwanden
-*
 Mase
 Massagno
 Massongex
 Massonnens
 Mastrils
 Mathod
-*
 Mathon
 Matran
 Matt
 Matten bei Interlaken
-Mattstetten
-Matzendorf
-Matzingen
-Mauensee
-Maur
-Medeglia
-Medel (Lucmagn)
-A * Medel (Lucmagn) Platta
-*
-Medels im Rheinwald
-Meggen
 
-Bundespersonal
-
-Stufe
-1989
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
+1
+3
+1
+0
+0
+0
+1
+1
+0
+0
 0
 0
 1
@@ -5868,17 +5815,35 @@ Stufe
 2
 0
 4
+
+543
+Mattstetten
 3
+2427
+Matzendorf
 0
+4591
+Matzingen
 0
+1091
+Mauensee
 0
+195
+Maur
 4
 0
+5011
+Medeglia
+3983
+Medel (Lucmagn)
 2
+3983 A * Medel (Lucmagn) Platta 3
 3
-3
+3692 *
+Medels im Rheinwald
+1063
+Meggen
 6
-
 1064
 Meierskappel
 1
@@ -5891,9 +5856,9 @@ Meilen
 6629
 Meinier
 9
+1
 390
 Meinisberg
-1
 785
 Meiringen
 4
@@ -5927,9 +5892,9 @@ Menziken
 1704
 Menzingen
 2
+0
 1136
 Menznau
-0
 5318 *
 Menzonio
 2
@@ -5961,45 +5926,29 @@ Metzerlen
 5489
 Mex (VD)
 1
+0
 2271
 Meyriez
-0
 6630
 Meyrin
 13
 2087
 Mézières (FR)
 0
-5791
-Mézières (VD)
-1
-5199
-Mezzovico-Vira
-0
-2088
-Middes
-0
-6794
-Miécourt
-0
-6241
-Miège
-0
-5723
-Mies
-3
-5118
-Minusio
-8
-615
-Mirchel
-1
-2272
-Misery
-0
-1616
-Mitlödi
-0
+
+40
+
+*
+
+*
+*
+
+*
+
+Arbeitsort
+
+Stufe
+1989
 
 172.220.111.31
 
@@ -6010,11 +5959,24 @@ Nr.
 
 Arbeitsort
 
+Stufe
+1989
+
+5791
+5199
+2088
+6794
+6241
+5723
+5118
+615
+2272
+1616
 3406
 4254
 6242
 1617
-3502
+3502 *
 196
 5587
 5859
@@ -6023,8 +5985,8 @@ Arbeitsort
 2029
 5922
 6243
-6243
-6243
+6243 A
+6243 B
 5756
 5013
 5202
@@ -6041,17 +6003,27 @@ Arbeitsort
 544
 5257
 5258
-5203
-6179
-5642
-742
-4203
-3596
-2143
-5527
-1366
-3214
 
+Mézières (VD)
+1
+Mezzovico-Vira
+0
+Middes
+0
+Miécourt
+0
+Miège
+0
+Mies
+3
+Minusio
+8
+Mirchel
+1
+Misery
+0
+Mitlödi
+0
 Mogelsberg
 0
 Möhlin
@@ -6065,14 +6037,14 @@ Mon
 Mönchaltorf
 2
 Le Mont-sur-Lausanne 8
-Mont-sur-Rolle
 1
+Mont-sur-Rolle
 Montagnola
 2
 Montagny-la-Ville
 0
-Montagny-les-Monts
 0
+Montagny-les-Monts
 Montagny-près-Yverdon 1
 Montana
 2
@@ -6112,36 +6084,6 @@ Morbio Inferiore
 4
 Morbio Superiore
 1
-Morcote
-0
-Mörel
-1
-Morges
-7
-Mörigen
-2
-Möriken-Wildegg
-2
-Morissen
-2
-Morlon
-0
-Morrens (VD)
-2
-Morschach
-0
-Mörschwil
-2
-
-*
-
-A
-B
-
-*
-
-Stufe
-1989
 
 Gemeinde
 Nr.
@@ -6151,6 +6093,16 @@ Arbeitsort
 Stufe
 1989
 
+5203
+6179
+5642
+742
+4203
+3596 *
+2143
+5527
+1366
+3214
 3394
 6507
 5678
@@ -6171,6 +6123,16 @@ Stufe
 4255
 546 A
 
+Morcote
+Mörel
+Morges
+Mörigen
+Möriken-Wildegg
+Morissen
+Morlon
+Morrens (VD)
+Morschach
+Mörschwil
 Mosnang
 Môtiers (NE)
 Moudon
@@ -6202,17 +6164,17 @@ Münsingen
 Münster (VS)
 Muntelier
 Müntschemier
-Muolen
-Muotathal
-Muotathal/Bisistal
-Muralto
-Murgenthal
-Muri (AG)
-Muri bei Bern
-Muriaux
-Murist
-Murten
 
+0
+1
+7
+2
+2
+2
+0
+2
+0
+2
 1
 0
 3
@@ -6244,16 +6206,6 @@ Murten
 6063
 2274
 498
-3202
-1367
-1367 A
-5120
-4279
-4236
-356
-6753
-2034
-2275
 
 8
 12
@@ -6266,16 +6218,6 @@ Murten
 2
 1
 1
-0
-0
-1
-8
-2
-2
-10
-0
-0
-5
 
 41
 
@@ -6296,16 +6238,46 @@ Nr.
 
 Arbeitsort
 
+3202
+1367
+1367 A
+5120
+4279
+4236
+356
+6753
+2034
+2275
 3843 *
 3503 *
 2811
 5205
 
+Muolen
+Muotathal
+Muotathal/Bisistal
+Muralto
+Murgenthal
+Muri (AG)
+Muri bei Bern
+Muriaux
+Murist
+Murten
 Müstair
 Mutten
 Muttenz
 Muzzano
 
+0
+0
+1
+8
+2
+2
+10
+0
+0
+5
 4
 2
 12
@@ -6337,16 +6309,6 @@ Muzzano
 4498
 2904
 723
-2211
-743
-981
-2405
-3422
-2891
-2494
-6198
-89
-2495
 
 Näfels
 Naters
@@ -6374,16 +6336,6 @@ Neuheim
 Neukirch an der Thur
 Neunkirch
 La Neuveville
-Neyruz (FR)
-Nidau
-Niederbipp
-Niederbuchsiten
-Niederbüren
-Niederdorf
-Niedererlinsbach
-Niedergesteln
-Niederglatt
-Niedergösgen
 
 0
 4
@@ -6411,17 +6363,17 @@ Niedergösgen
 0
 0
 3
-2
-8
-2
-0
-0
-0
-2
-0
-4
-2
 
+2211
+743
+981
+2405
+3422
+2891
+2494
+6198
+89
+2495
 90
 3423
 617
@@ -6451,6 +6403,26 @@ Niedergösgen
 64
 5724
 
+Neyruz (FR)
+2
+Nidau
+8
+Niederbipp
+2
+Niederbuchsiten
+0
+Niederbüren
+0
+Niederdorf
+0
+Niedererlinsbach
+2
+Niedergesteln
+0
+Niederglatt
+4
+Niedergösgen
+2
 Niederhasli
 4
 Niederhelfenschwil
@@ -6509,45 +6481,15 @@ Nyon
 
 1706
 357
-983
-4108
-2406
-3424
-418
-619
-2892
-1508
-2553
-3111
 
 Oberägeri
 Oberbalm
-Oberbipp
-Oberbözberg
-Oberbuchsiten
-Oberbüren
-Oberburg
-Oberdiessbach
-Oberdorf (BL)
-Oberdorf (NW)
-Oberdorf (SO)
-Oberegg
 
 42
 
 Stufe
 1989
 
-1
-1
-1
-0
-1
-1
-3
-1
-1
-0
 1
 1
 
@@ -6563,6 +6505,16 @@ Arbeitsort
 Stufe
 1989
 
+983
+4108
+2406
+3424
+418
+619
+2892
+1508
+2553
+3111
 4036
 65
 6112 *
@@ -6594,17 +6546,27 @@ Stufe
 2298
 4038
 36
-334
-620
-1623
-3407
-6066 *
-93
-621
-4074
-2812
-391
 
+Oberbipp
+1
+Oberbözberg
+0
+Oberbuchsiten
+1
+Oberbüren
+1
+Oberburg
+3
+Oberdiessbach
+1
+Oberdorf (BL)
+1
+Oberdorf (NW)
+0
+1
+Oberdorf (SO)
+Oberegg
+1
 Oberehrendingen
 2
 Oberembrach
@@ -6625,8 +6587,8 @@ Obergesteln
 2
 Oberglatt
 5
-Obergösgen
 3
+Obergösgen
 Oberhallau
 0
 Oberhelfenschwil
@@ -6665,32 +6627,25 @@ Obersiggenthal
 5
 Oberstammheim
 0
-Obersteckholz
-1
-Oberthal
-1
-Oberurnen
-2
-Oberuzwil
-2
-Oberwald
-2
-Oberweningen
-1
-Oberwichtrach
-2
-Oberwil (AG)
-2
-Oberwil (BL)
-8
-Oberwil bei Büren
-1
 
 Gemeinde
 Nr.
 
 Arbeitsort
 
+Stufe
+1989
+
+334
+620
+1623
+3407
+6066 *
+93
+621
+4074
+2812
+391
 766
 10
 1624
@@ -6698,65 +6653,141 @@ Arbeitsort
 6798
 6798 A
 
-Oberwil im Simmental 1
+Obersteckholz
+Oberthal
+Oberurnen
+Oberuzwil
+Oberwald
+Oberweningen
+Oberwichtrach
+Oberwil (AG)
+Oberwil (BL)
+Oberwil bei Büren
+Oberwil im Simmental
 Obfelden
-0
 Obstalden
-0
 Ochlenberg
-1
 Ocourt
-0
 Ocourt/Montvoie/
-1
 La Motte
 Oekingen
-0
 Oensingen
-3
 Oeschgen
-0
 Oetwil am See
-2
 Oetwil an der Limmat
-5
 Oftringen
-3
 Olivone
-0
 Ollon
-2
 Ollon/Arveyes
-4
 Ollon/Chesières
-4
 Ollon/Villars
-4
 Olsberg
-0
 Olten
-5
 Oltingen
-0
 Onex
-13
 Onnens (FR)
-0
 Opfikon
-9
 Oppligen
-1
 Orbe
-3
 Origlio
-1
 Ormalingen
-2
 Ormont-Dessous
-2
 Ormont-Dessous/
-3
 Comballaz
+
+1
+1
+2
+2
+2
+1
+2
+2
+8
+1
+1
+0
+0
+1
+0
+1
+
+2529
+2407
+4175
+157
+246
+4280
+5043
+5409
+5409 A
+5409 B
+5409 C
+4257
+2581
+2855
+6631
+2215
+66
+622
+5757
+5208
+2856
+5410
+5410 A
+
+0
+3
+0
+2
+5
+3
+0
+2
+4
+4
+4
+0
+5
+0
+13
+0
+9
+1
+3
+1
+2
+2
+3
+
+43
+
+172.220.111.31
+
+Bundespersonal
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
+5410 B
+5410 C
+5411
+5793
+744
+5121
+6034
+6034 A
+438
+5286
+37
+363
+94
+4205
+11
+5529
+
 Ormont-Dessous/Forclaz 3
 Ormont-Dessous/Mosses 3
 Ormont-Dessus
@@ -6775,88 +6806,42 @@ Orvin
 0
 Osogna
 1
-
-2529
-2407
-4175
-157
-246
-4280
-5043
-5409
-5409
-5409
-5409
-4257
-2581
-2855
-6631
-2215
-66
-622
-5757
-5208
-2856
-5410
-5410
-
-A
-B
-C
-
-A
-
-5410 B
-5410 C
-5411
-5793
-744
-5121
-6034
-6034 A
-438
-5286
-
-Stufe
-1989
-
-43
-
-172.220.111.31
-
-Bundespersonal
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
-Gemeinde
-Nr.
-
-37
-363
-94
-4205
-11
-5529
-
 Ossingen
-Ostermundigen
-Otelfingen
-Othmarsingen
-Ottenbach
-Oulens-sous-Echallens
-
 0
 13
+Ostermundigen
+Otelfingen
 1
+Othmarsingen
 1
+Ottenbach
 1
-0
+Oulens-sous-Echallens 0
+
+3928 *
+5530
+5122 *
+5795
+5209
+5494
+2145
+5210
+3913 *
+3634
+5588
+5822
+5211
+5320 *
+3929 *
+5495
+5496
+6632
+701
+5860
+5076
+439
+6412
+3294
 
 Pagig
 Pailly
@@ -6882,16 +6867,11 @@ Personico
 Péry
 Peseux
 Pfäfers
-Pfäfers-Margrethenberg
-Pfäffikon
-Pfaffnau
-Pfeffikon
-Pfeffingen
-Pfungen
-Pfyn
-Pianezzo
-Pieterlen
-Pigniu/Panix
+
+44
+
+Stufe
+1989
 
 2
 1
@@ -6917,158 +6897,100 @@ Pigniu/Panix
 1
 4
 1
-4
-4
-1
-0
-3
-3
-0
-1
-3
-3
 
-2299
-6633
-2300
-6719
-6719
-5532
-5533
-5077
-5497
-5926
-2147
-5212
-5213
-2217
-3784
-3784
-6437
-6800
-745
-6154
-5214
-3561
-3561
-3561
-3561
-3561
-2219
-5725
-2220
-5078
-5321
-2831
-5215
-6634
-725
-5015
-6635
-5643
-2221
-5589
-5607
-
-3928
-5530
-5122
-5795
-5209
-5494
-2145
-5210
-3913
-3634
-5588
-5822
-5211
-5320
-3929
-5495
-5496
-6632
-701
-5860
-5076
-439
-6412
-3294
-3294
-177
-1139
-1096
-2813
-224
-4837
-5014
-392
-3613
-
-44
-
-*
-*
-
-*
-
-*
-*
-
-A
-
-*
-
-A
+Gemeinde
+Nr.
 
 Arbeitsort
 
-Plaffeien/Schwarzsee
+3294 A Pfäfers-Margrethenberg
+177
+Pfäffikon
+1139
+Pfaffnau
+1096
+Pfeffikon
+2813
+Pfeffingen
+224
+Pfungen
+4837
+Pfyn
+5014
+Pianezzo
+392
+Pieterlen
+3613 *
+Pigniu/Panix
+2299 A Plaffeien/Schwarzsee
+6633
 Plan-les-Ouates
+2300
 Plasselb
+6719
 Pleigne
-A * Pleigne/Lucelle
+6719 A * Pleigne/Lucelle
+5532
 Poliez-le-Grand
+5533
 Poliez-Pittet
+5077
 Pollegio
+5497
 Pompaples
+5926
 Pomy
+2147
 Pont-la-Ville
+5212
 Ponte Capriasca
+5213
 Ponte Tresa
+2217
 Ponthaux
+3784
 Pontresina
-A * Pontresina/Bernina-Suot
+3784 A * Pontresina/Bernina-Suot
+6437
 Les Ponts-de-Martel
+6800
 Porrentruy
+745
 Port
+6154
 Port-Valais
+5214
 Porza
+3561
 Poschiavo
-A * Poschiavo-la Motta
-B * Poschiavo-la Rösa
-C * Poschiavo-Osp. Bernina
-D * Poschiavo-Sfazu
+3561 A * Poschiavo-la Motta
+3561 B * Poschiavo-la Rösa
+3561 C * Poschiavo-Osp. Bernina
+3561 D * Poschiavo-Sfazu
+2219
 Posieux
+5725
 Prangins
+2220
 Praroman
+5078
 Prato (Leventina)
-*
+5321 *
 Prato-Sornico
-Pratteln
-Pregassona
-Pregny-Chambesy
-Prêles
-Preonzo
-Presinge
-Préverenges
-Prez-vers-Noréaz
-Prilly
-Puidoux
 
 Stufe
 1989
 
+4
+4
+1
+0
+3
+3
+0
+1
+3
+3
 2
 10
 0
@@ -7100,16 +7022,6 @@ Stufe
 0
 1
 2
-9
-8
-10
-0
-0
-4
-5
-0
-13
-3
 
 172.220.111.31
 
@@ -7126,151 +7038,131 @@ Stufe
 Gemeinde
 Nr.
 
-Arbeitsort
-
-Stufe
-1989
-
+2831
+5215
+6634
+725
+5015
+6635
+5643
+2221
+5589
+5607
 5590
 3785
 6636
 5216
 
+Pratteln
+Pregassona
+Pregny-Chambesy
+Prêles
+Preonzo
+Presinge
+Préverenges
+Prez-vers-Noréaz
+Prilly
+Puidoux
 Pully
 La Punt-Chamues-ch
 Puplinge
 Pura
 
-13
-3
 9
-1
-
-4141
-2814
-4281
-4315
-2333
-4039
-4110
-441
-5591
-3035
-767
-3723
-38
-3235
-4258
-2148
-1141
-138
-2857
-1097
-2582
-225
-4751
-6139
-6008
-2276
-3314
-1625
-2554
-2703
-3579 *
-1369 *
-4316
-12
-879
-590
-4111
-3536
-5726
-1707
-6068 *
-
-Reinach (AG)
-Reinach (BL)
-Reitnau
-Rekingen (AG)
-Remaufens
-Remetschwil
-Remigen
-Renan (BE)
-Renens (VD)
-Reute (AR)
-Reutigen
-Rhäzüns
-Rheinau
-Rheineck
-Rheinfelden
-Riaz
-Richenthal
-Richterswil
-Rickenbach (BL)
-Rickenbach (LU)
-Rickenbach (SO)
-Rickenbach (ZH)
-Rickenbach bei Wil
-Riddes
-Ried bei Brig
-Ried bei Kerzers
-Rieden
-Riedern
-Riedholz
-Riehen
-Riein
-Riemenstalden
-Rietheim
-Rifferswil
-Riggisberg
-Ringgenberg (BE)
-Riniken
-Riom-Parsonz
-La Rippe
-Risch
-Ritzingen
-
-2
-9
-0
-0
-0
-0
-0
-1
-13
-0
-1
-0
+8
+10
 0
 0
 4
+5
 0
-0
-6
-0
-0
-2
-2
+13
 3
-2
-1
-0
-0
-1
-0
-11
-2
-1
-0
-0
-2
+13
 3
-2
-2
-0
+9
 1
-2
+
+6801 A * Réclère/Les Grottes
+703
+Reconvilier
+95
+Regensberg
+96
+Regensdorf
+3034
+Rehetobel
+567
+Reichenbach im
+Kandertal
+1345
+Reichenburg
+1140
+Reiden
+2893
+Reigoldswil
+4141
+Reinach (AG)
+2814
+Reinach (BL)
+4281
+Reitnau
+4315
+Rekingen (AG)
+2333
+Remaufens
+4039
+Remetschwil
+4110
+Remigen
+441
+Renan (BE)
+5591
+Renens (VD)
+3035
+Reute (AR)
+767
+Reutigen
+3723
+Rhäzüns
+38
+Rheinau
+3235
+Rheineck
+4258
+Rheinfelden
+2148
+Riaz
+1141
+Richenthal
+138
+Richterswil
+2857
+Rickenbach (BL)
+1097
+Rickenbach (LU)
+2582
+Rickenbach (SO)
+225
+Rickenbach (ZH)
+4751
+Rickenbach bei Wil
+6139
+Riddes
+6008
+Ried bei Brig
+2276
+Ried bei Kerzers
+3314
+Rieden
+1625
+Riedern
+2554
+Riedholz
+2703
+Riehen
+3579 *
+Riein
 
 3295
 Quarten
@@ -7322,24 +7214,6 @@ Rechthalten
 Reckingen (VS)
 6801
 Réclère
-6801 A * Réclère/Les Grottes
-703
-Reconvilier
-95
-Regensberg
-96
-Regensdorf
-3034
-Rehetobel
-567
-Reichenbach im
-Kandertal
-1345
-Reichenburg
-1140
-Reiden
-2893
-Reigoldswil
 
 3
 1
@@ -7362,6 +7236,12 @@ Reigoldswil
 0
 2
 0
+
+Arbeitsort
+
+Stufe
+1989
+
 1
 1
 1
@@ -7371,6 +7251,37 @@ Reigoldswil
 0
 1
 0
+2
+9
+0
+0
+0
+0
+0
+1
+13
+0
+1
+0
+0
+0
+4
+0
+0
+6
+0
+0
+2
+2
+3
+2
+1
+0
+0
+1
+0
+11
+2
 
 45
 
@@ -7379,6 +7290,16 @@ Reigoldswil
 Gemeinde
 Nr.
 
+1369
+4316
+12
+879
+590
+4111
+3536
+5726
+1707
+6068
 5263
 5609
 5217
@@ -7410,15 +7331,24 @@ Nr.
 68
 3215
 3216
-650
-3808
-6721
-2222
-5842
-986
+
+46
+
+*
 
 Arbeitsort
 
+Riemenstalden
+Rietheim
+Rifferswil
+Riggisberg
+Ringgenberg (BE)
+Riniken
+Riom-Parsonz
+La Rippe
+Risch
+*
+Ritzingen
 Riva San Vitale
 Rivaz
 Rivera
@@ -7452,21 +7382,6 @@ Ropraz
 Rorbas
 Rorschach
 Rorschacherberg
-Röschenz
-*
-Rossa
-Rossemaison
-Rossens (FR)
-Rossinière
-Röthenbach
-bei Herzogenbuchsee
-904
-Röthenbach im
-Emmental
-3637
-Rothenbrunnen
-
-46
 
 Bundespersonal
 
@@ -7481,6 +7396,16 @@ Arbeitsort
 Stufe
 1989
 
+1
+0
+0
+2
+3
+2
+2
+0
+1
+2
 0
 0
 1
@@ -7512,52 +7437,24 @@ Stufe
 4
 3
 4
-1
-1
-0
-0
-2
-1
 
-1040
-2858
-1370
-4282
-4238
-5843
-3834
-5218
-5219
-623
-905
-2938
-4015
-420
-2097
-880
-956
-3614
-4112
-987
-97
-881
-2860
-4206
-853
-3580
-139
-178
-6637
-1098
-3103
-3256
-1626
-118
-393
-882
-340
-2555
+650
+3808 *
+6721
+2222
+5842
+986
 
+Röschenz
+Rossa
+Rossemaison
+Rossens (FR)
+Rossinière
+Röthenbach
+bei Herzogenbuchsee
+Röthenbach im
+Emmental
+Rothenbrunnen
 Rothenburg
 Rothenfluh
 Rothenthurm
@@ -7589,14 +7486,50 @@ Russikon
 Russin
 Ruswil
 Rüte
-Rüthi (Rheintal)
-Rüti (GL)
-Rüti (ZH)
-Rüti bei Büren
-Rüti bei Riggisberg
-Rütschelen
-Rüttenen
 
+1
+1
+0
+0
+2
+1
+
+904
+3637
+1040
+2858
+1370
+4282
+4238
+5843
+3834
+5218
+5219
+623
+905
+2938
+4015
+420
+2097
+880
+956
+3614
+4112
+987
+97
+881
+2860
+4206
+853
+3580
+139
+178
+6637
+1098
+3103
+
+1
+0
 4
 0
 1
@@ -7627,25 +7560,6 @@ Rüttenen
 0
 4
 2
-0
-0
-0
-3
-1
-1
-1
-1
-
-3788
-843
-
-S-Chanf
-Saanen
-
-4
-6
-
-1
 0
 
 172.220.111.31
@@ -7660,162 +7574,281 @@ Arbeitsort
 Stufe
 1989
 
-843 A * Saanen-Abländschen
-7
+Gemeinde
+Nr.
+
+Arbeitsort
+
+3256
+1626
+118
+393
+882
+340
+2555
+
+Rüthi (Rheintal)
+Rüti (GL)
+Rüti (ZH)
+Rüti bei Büren
+Rüti bei Riggisberg
+Rütschelen
+Rüttenen
+
+0
+0
+3
+1
+1
+1
+1
+
+3788
+843
+843
 3883
+6288
+6289
+6290
+6291
+1406
+4283
+3651
+746
+6423
+3581
+706
+6757
+6140
+5568
+5568
+5220
+4851
+2152
+6113
+6264
+4441
+5265
+3538
+6218
+3786
+3752
+5127
+3835
+5017
+
+S-Chanf
+4
+Saanen
+6
+A * Saanen-Abländschen
+7
 Saas
 0
-6288
 Saas Almagell
 4
-6289
 Saas Balen
 2
-6290
 Saas Fee
 5
-6291
 Saas Grund
 3
-1406
 Sachseln
 1
-4283
 Safenwil
 0
-3651
 Safien
 3
-746
 Safnern
 4
-6423
 La Sagne
 0
-3581
 Sagogn
 0
-706
 Saicourt
 1
-6757
 Saignelégier
 2
-6140
 Saillon
 0
-5568
 Sainte-Croix
 4
-5568 A * Sainte-Croix/L’Auberson 5
-5220
+A * Sainte-Croix/L’Auberson 5
 Sala Capriasca
 1
-4851
 Salenstein
 0
-2152
 Sâle (Gruyère)
 0
-6113
 Salgesch
 0
-6264
 Salins
 2
-4441
 Salmsach
 1
-5265
 Salorino
 0
-3538 *
+*
 Salouf
 2
-6218
 Salvan
 1
-3786
 Samedan
 8
-3752 *
+*
 Samnaun
 4
-5127
 San Nazzaro
 0
-3835
 San Vittore
 0
-5017
 Sant’Antonino
 1
+
 5018 A * Sant’Antonio/Carena
-1
 3296
 Sargans
-2
 4076
 Sarmenstorf
-0
 1407
 Sarnen
-1
 5498
 La Sarraz
-0
 6638
 Satigny
-6
 1371
 Sattel
-1
 6484
 Savagnier
-0
 6265
 Savièse
-2
 5611
 Savigny
+3539
+Savognin
+5221
+Savosa
+5221 A Savosa/Crocifisso
+6141
+Saxon
+2939
+Schaffhausen
+4207
+Schafisheim
+906
+Schangnau
+3315
+Schänis
+3638
+Scharans
+1213
+Schattdorf
+786
+Schattenhalb
+3639 *
+Scheid
+1099
+Schenkon
+4113
+Scherz
+4688
+Scherzingen
+747
+Scheuren
+3962
+Schiers
+3962 A * Schiers/Schuders
+4114
+Schinznach Bad
+4115
+Schinznach Dorf
+226
+Schlatt
+3104
+Schlatt-Haslen
+98
+Schleinikon
+2952
+Schleitheim
+1100
+Schlierbach
+247
+Schlieren
+4142
+Schlossrued
+624
+Schlosswil
+3582
+Schluein
+3338
+Schmerikon
+4143
+Schmiedrued
+
+Stufe
+1989
+
+1
+2
+0
+1
+0
+6
+1
+0
+2
 3
+2
+4
+7
+2
+7
+1
+2
+1
+0
+0
+1
+3
+4
+0
+1
+1
+0
+3
+2
+0
+0
+0
+0
+1
+0
+8
+0
+0
+0
+0
+0
+
+47
+
+172.220.111.31
+
+Bundespersonal
 
 Gemeinde
 Nr.
 
-3539
-5221
-5221
-6141
-2939
-4207
-906
-3315
-3638
-1213
-786
-3639
-1099
-4113
-4688
-747
-3962
-3962
-4114
-4115
-226
-3104
-98
-2952
-1100
-247
-4142
-624
-3582
-3338
-4143
+Arbeitsort
+
+Stufe
+1989
+
+Gemeinde
+Nr.
+
 2305
-3514
+3514 *
 4318
 2461
 99
@@ -7824,43 +7857,39 @@ Nr.
 2815
 3003
 2583
+1041
+4756
+1143
+1346
+4259
+311
+1008
+4176
+748
+1627
+592
+1066
+341
+3004
+3105
+197
+1372
+3762
+988
+312
+1214
+119
+709 *
+1215
+4208
+2480
+3972
+883
+6069 *
+2833
+2556
 
-Arbeitsort
-
-Savognin
-Savosa
-A Savosa/Crocifisso
-Saxon
-Schaffhausen
-Schafisheim
-Schangnau
-Schänis
-Scharans
-Schattdorf
-Schattenhalb
-*
-Scheid
-Schenkon
-Scherz
-Scherzingen
-Scheuren
-Schiers
-A * Schiers/Schuders
-Schinznach Bad
-Schinznach Dorf
-Schlatt
-Schlatt-Haslen
-Schleinikon
-Schleitheim
-Schlierbach
-Schlieren
-Schlossrued
-Schlosswil
-Schluein
-Schmerikon
-Schmiedrued
 Schmitten (FR)
-*
 Schmitten (GR)
 Schneisingen
 Schnottwil
@@ -7870,123 +7899,80 @@ Schönenberg (ZH)
 Schönenbuch
 Schönengrund
 Schönenwerd
-
-Stufe
-1989
-
-2
-4
-7
-2
-7
-1
-2
-1
-0
-0
-1
-3
-4
-0
-1
-1
-0
-3
-2
-0
-0
-0
-0
-1
-0
-8
-0
-0
-0
-0
-0
-2
-2
-0
-0
-1
-0
-1
-3
-0
-3
-
-47
-
-172.220.111.31
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-1041
 Schongau
-4756
 Schönholzerswilen
-1143
 Schötz
-1346
 Schübelbach
-4259
 Schupfart
-311
 Schüpfen
-1008
 Schüpfheim
-4176
 Schwaderloch
-748
 Schwadernau
-1627
 Schwanden (GL)
-592
 Schwanden bei Brienz
-1066
 Schwarzenberg
-341
 Schwarzhäusern
-3004
 Schwellbrunn
-3105
 Schwende
-197
 Schwerzenbach
-1372
 Schwyz
-3762
 Scuol
-988
 Seeberg
-312
 Seedorf (BE)
-1214
 Seedorf (UR)
-119
 Seegräben
-709 *
 Seehof
-1215
 Seelisberg
-4208
 Seengen
-2480
 Seewen
-3972
 Seewis im Prättigau
-883
 Seftigen
-6069 *
 Selkingen
-2833
 Seltisberg
-2556
 Selzach
+
+2
+2
+0
+0
+1
+0
+1
+3
+0
+3
+0
+0
+1
+1
+0
+2
+3
+0
+1
+1
+2
+1
+1
+0
+0
+4
+2
+6
+1
+2
+0
+1
+1
+0
+0
+0
+0
+1
+2
+1
+2
+
 6035
 Sembrancher
 5019
@@ -8006,90 +7992,124 @@ Seon
 Servion
 5222
 Sessa
+227
+Seuzach
+3275
+Sevelen
+3615 *
+Siat
+2953
+Siblingen
+6248
+Sierre
+4319
+Siglistorf
+907
+Signau
+5728
+Signy-Avenex
+938
+Sigriswil
+1216
+Silenen
+3640
+Sils im Domleschg
+3789 A * Sils im Engadin/Fex
+3789
+Sils im Engadin/Segl
+3790
+Silvaplana
+6009 *
+Simplon
+4239
+Sins
+6266
+Sion
+4764
+Sirnach
+499
+Siselen
+2861
+Sissach
+4177
+Sisseln
+2099
+Siviriez
+3823
+Soazza
+5081 *
+Sobrio
+3774 *
+Soglio
+2601
+Solothurn
+5322
+Someo
+4446
+Sommeri
+3985
+Somvix
+444
+Sonceboz-Sombeval
+5129 *
+Sonogno
 
 48
 
-Bundespersonal
+Arbeitsort
 
 Stufe
 1989
 
+0
+3
+2
+0
+0
+2
+3
+1
+0
+0
+5
+2
+2
+0
+4
+0
+1
+2
+4
+0
+0
+7
+6
+7
+4
+0
+6
+2
+1
+4
+0
+0
+0
+1
+2
+5
+0
+0
+1
+0
+1
+
+172.220.111.31
+
+Verordnung des EFD zur Bundespersonalverordnung
+
 Gemeinde
 Nr.
 
-0
-0
-1
-1
-0
-2
-3
-0
-1
-1
-2
-1
-1
-0
-0
-4
-2
-6
-1
-2
-0
-1
-1
-0
-0
-0
-0
-1
-2
-1
-2
-0
-3
-2
-0
-0
-2
-3
-1
-0
-0
-
-227
-3275
-3615
-2953
-6248
-4319
-907
-5728
-938
-1216
-3640
-3789
-3789
-3790
-6009
-4239
-6266
-4764
-499
-2861
-4177
-2099
-3823
-5081
-3774
-2601
-5322
-4446
-3985
-444
-5129
 5224
 445
 6639
@@ -8100,109 +8120,6 @@ Nr.
 768
 1218
 3694
-
-Arbeitsort
-
-Seuzach
-Sevelen
-*
-Siat
-Siblingen
-Sierre
-Siglistorf
-Signau
-Signy-Avenex
-Sigriswil
-Silenen
-Sils im Domleschg
-A * Sils im Engadin/Fex
-Sils im Engadin/Segl
-Silvaplana
-*
-Simplon
-Sins
-Sion
-Sirnach
-Siselen
-Sissach
-Sisseln
-Siviriez
-Soazza
-*
-Sobrio
-*
-Soglio
-Solothurn
-Someo
-Sommeri
-Somvix
-Sonceboz-Sombeval
-*
-Sonogno
-Sonvico
-Sonvilier
-Soral
-Sorengo
-Sorens
-Soyhières
-Speicher
-Spiez
-Spiringen
-*
-Splügen
-
-Stufe
-1989
-
-5
-2
-2
-0
-4
-0
-1
-2
-4
-0
-0
-7
-6
-7
-4
-0
-6
-2
-1
-4
-0
-0
-0
-1
-2
-5
-0
-0
-1
-0
-1
-1
-1
-4
-7
-0
-0
-2
-6
-0
-4
-
-172.220.111.31
-
-Verordnung des EFD zur Bundespersonalverordnung
-
-Gemeinde
-Nr.
-
 3694
 4040
 793
@@ -8234,18 +8151,20 @@ Nr.
 6246
 5435
 6247
-2335
-6087
-6217
-5646
-5610
-6509
-5648
-6804
-3844
 
 Arbeitsort
 
+Sonvico
+Sonvilier
+Soral
+Sorengo
+Sorens
+Soyhières
+Speicher
+Spiez
+Spiringen
+*
+Splügen
 A * Splügenberg
 Spreitenbach
 St. Stephan
@@ -8282,16 +8201,6 @@ St-Léonard
 St-Livres
 *
 St-Luc
-St-Martin (FR)
-St-Martin (VS)
-St-Maurice
-St-Prex
-St-Saphorin (Lavaux)
-St-Sulpice (NE)
-St-Sulpice (VD)
-St-Ursanne
-A * Sta. Maria
-im M./ Umbrail
 
 Stufe
 1989
@@ -8301,6 +8210,19 @@ Nr.
 
 Arbeitsort
 
+Stufe
+1989
+
+1
+1
+4
+7
+0
+0
+2
+6
+0
+4
 5
 8
 3
@@ -8332,154 +8254,125 @@ Arbeitsort
 2
 0
 2
+
+2335
+St-Martin (FR)
 1
+6087
+St-Martin (VS)
 2
+6217
+St-Maurice
 2
+5646
+St-Prex
 3
+5610
+St-Saphorin (Lavaux)
 0
 0
+6509
+St-Sulpice (NE)
+5648
+St-Sulpice (VD)
 6
+6804
+St-Ursanne
 0
+3844 A * Sta. Maria
 5
-
-3844
-3810
-5266
-100
-158
-4284
-6293
-6294
-13
-3775
-3775
-1509
-1510
-2584
-4210
-4864
-939
-6200
-4260
-3005
-3356
-2964
-3217
-1373
-1374
-6070
-1708
-101
-179
-4041
-2919
-4606
-358
-3504
-4116
-4285
-749
-2499
-2532
-3695
-4012
-
+im M./ Umbrail
+3844 *
 Sta. Maria im Münstertal 4
+3810 *
 Sta. Maria in Calanca
 1
+5266
 Stabio
 1
+100
 Stadel
 0
+158
 Stäfa
 5
+4284
 Staffelbach
 0
+6293
 Stalden (VS)
 1
-Staldenried
 0
+6294
+Staldenried
+13
 Stallikon
 3
+3775 *
 Stampa
 2
-Stampa-Maloja
 4
+3775 A Stampa-Maloja
+1509
 Stans
 2
+1510
 Stansstad
 2
+2584
 Starrkirch-Wil
 4
+4210
 Staufen
 0
+4864
 Steckborn
 2
+939
 Steffisburg
 7
+6200
 Steg
 0
+4260
 Stein (AG)
 1
-Stein (AR)
 0
+3005
+Stein (AR)
+3356
 Stein (Toggenburg)
 0
+2964
 Stein am Rhein
 2
+3217
 Steinach
 2
+1373
 Steinen
 2
+1374
 Steinerberg
 0
+6070 *
 Steinhaus
 2
+1708
 Steinhausen
 4
+101
 Steinmaur
 1
-Sternenberg
 0
+179
+Sternenberg
+4041
 Stetten (AG)
 0
+2919
 Stetten (SH)
 0
-Stettfurt
-0
-Stettlen
-7
-Stierva
-2
-Stilli
-0
-Strengelbach
-2
-Studen
-4
-Stüsslingen
-0
-Subingen
-0
-Sufers
-2
-Suhr
-5
-
-*
-*
-
-*
-A
-
-*
-
-*
-
-*
-
-Stufe
-1989
 
 49
 
@@ -8498,6 +8391,21 @@ Stufe
 Gemeinde
 Nr.
 
+Arbeitsort
+
+Stufe
+1989
+
+4606
+358
+3504 *
+4116
+4285
+749
+2499
+2532
+3695 *
+4012
 4510
 5501
 4178
@@ -8508,6 +8416,16 @@ Nr.
 3744 *
 750
 
+Stettfurt
+Stettlen
+Stierva
+Stilli
+Strengelbach
+Studen
+Stüsslingen
+Subingen
+Sufers
+Suhr
 Sulgen
 Sullens
 Sulz (AG)
@@ -8518,6 +8436,16 @@ Sursee
 Susch
 Sutz-Lattrigen
 
+0
+7
+2
+0
+2
+4
+0
+0
+2
+5
 2
 2
 0
@@ -8549,16 +8477,6 @@ Sutz-Lattrigen
 5226
 3024
 4145
-3237
-4117
-39
-141
-2920
-2816
-6460
-941
-5689
-6640
 
 Tafers
 Tägerig
@@ -8581,16 +8499,6 @@ Termen
 Tesserete
 Teufen (AR)
 Teufenthal (AG)
-Thal
-Thalheim (AG)
-Thalheim an der Thur
-Thalwil
-Thayngen
-Therwil
-Thielle-Wavre
-Thierachern
-Thierrens
-Thônex
 
 1
 1
@@ -8613,24 +8521,24 @@ Thônex
 1
 3
 0
-1
-0
-0
-7
-2
-6
-0
-3
-1
-13
 
+3237
+4117
+39
+141
+2920
+2816
+6460
+941
+5689
+6640
 989
 942
 4612
 342
 2864
 3668
-3541
+3541 *
 2894
 4773
 884
@@ -8641,7 +8549,7 @@ Thônex
 2154
 958
 446
-3641
+3641 *
 2973
 6510
 500
@@ -8649,34 +8557,29 @@ Thônex
 5267
 2226
 1104
-6142
+6142 *
 2500
 3945
 3734
 3025
 6641
-6156
-6156
-908
-909
-40
-3987
-41
-3669
-3915
-3845
 
-50
-
-Arbeitsort
-
+Thal
+Thalheim (AG)
+Thalheim an der Thur
+Thalwil
+Thayngen
+Therwil
+Thielle-Wavre
+Thierachern
+Thierrens
+Thônex
 Thörigen
 Thun
 Thundorf
 Thunstetten
 Thürnen
 Thusis
-*
 Tinizon
 Titterten
 Tobel
@@ -8688,7 +8591,6 @@ La Tour-de-Peilz
 La Tour-de-Trême
 Trachselwald
 Tramelan
-*
 Trans
 Trasadingen
 Travers
@@ -8697,30 +8599,23 @@ Trélex
 Tremona
 Treyvaux
 Triengen
-*
 Trient
 Trimbach
 Trimmis
 Trin
 Trogen
 Troinex
-Troistorrents
-A * Troistorrents/Morgins
-Trub
-Trubschachen
-Trüllikon
-Trun
-Truttikon
-*
-Tschappina
-*
-Tschiertschen
-*
-Tschierv
 
-Stufe
-1989
-
+1
+0
+0
+7
+2
+6
+0
+3
+1
+13
 1
 7
 0
@@ -8752,16 +8647,8 @@ Stufe
 0
 2
 11
-2
-4
-1
-0
-0
-0
-0
-2
-2
-4
+
+50
 
 172.220.111.31
 
@@ -8770,6 +8657,16 @@ Verordnung des EFD zur Bundespersonalverordnung
 Gemeinde
 Nr.
 
+6156
+6156
+908
+909
+40
+3987
+41
+3669
+3915
+3845
 3753
 3753
 501
@@ -8786,6 +8683,19 @@ Nr.
 
 Arbeitsort
 
+Troistorrents
+A * Troistorrents/Morgins
+Trub
+Trubschachen
+Trüllikon
+Trun
+Truttikon
+*
+Tschappina
+*
+Tschiertschen
+*
+Tschierv
 *
 Tschlin
 A * Tschlin-Martina/Strada
@@ -8818,16 +8728,6 @@ Twann
 4118
 1709
 6201
-4119
-3219
-4043
-249
-4013
-1375
-4146
-945
-4079
-1219
 
 Udligenswil
 Ueberstorf
@@ -8845,16 +8745,6 @@ Ulrichen
 Umiken
 Unterägeri
 Unterbäch
-Unterbözberg
-Untereggen
-Unterehrendingen
-Unterengstringen
-Unterentfelden
-Unteriberg
-Unterkulm
-Unterlangenegg
-Unterlunkhofen
-Unterschächen
 
 Stufe
 1989
@@ -8867,6 +8757,16 @@ Arbeitsort
 Stufe
 1989
 
+2
+4
+1
+0
+0
+0
+0
+2
+2
+4
 4
 3
 0
@@ -8876,6 +8776,16 @@ Stufe
 3
 3
 
+4119
+3219
+4043
+249
+4013
+1375
+4146
+945
+4079
+1219
 593
 4044
 42
@@ -8893,6 +8803,16 @@ Stufe
 3339
 3408
 
+Unterbözberg
+Untereggen
+Unterehrendingen
+Unterengstringen
+Unterentfelden
+Unteriberg
+Unterkulm
+Unterlangenegg
+Unterlunkhofen
+Unterschächen
 Unterseen
 Untersiggenthal
 Unterstammheim
@@ -8910,6 +8830,16 @@ Utzenstorf
 Uznach
 Uzwil
 
+0
+0
+2
+6
+5
+1
+0
+1
+0
+0
 4
 4
 0
@@ -8931,8 +8861,8 @@ Uzwil
 5228
 6157
 6485
-3846
-5229
+3846 *
+5229 *
 5933
 5763
 5764
@@ -8941,23 +8871,13 @@ Uzwil
 6116
 5731
 447
-5765
-2155
-3506
-3506
-3506
-359
-4120
-6806
-6249
-5132
 
 Vacallo
 4
 Vaglio
 1
-Val-d’Illiez
 2
+Val-d’Illiez
 Valangin
 0
 Valchava
@@ -8978,26 +8898,6 @@ Varen
 Le Vaud
 0
 Vauffelin
-1
-Vaulion
-0
-Vaulruz
-0
-Vaz/Obervaz
-2
-Vaz/Lenzerheide/Lai
-4
-Vaz/Valbella/Vaz
-4
-Vechigen
-6
-Veltheim (AG)
-0
-Vendlincourt
-0
-Venthône
-0
-Vergeletto
 1
 
 0
@@ -9021,24 +8921,6 @@ Vergeletto
 2
 2
 2
-0
-0
-2
-6
-5
-1
-0
-1
-0
-0
-
-*
-*
-
-A
-B
-
-*
 
 51
 
@@ -9047,9 +8929,98 @@ B
 Gemeinde
 Nr.
 
-Bundespersonal
+5765
+2155
+3506
+3506
+3506
+359
+4120
+6806
+6249
+5132
+6726
+6088
+5230
+6219
+6643
+6220
+6511
+5133
+6644
+6025
+5890
+6089
+6250
+6645
+6267
+5891
+5231
+5732
+3776
+3776
+6727
+5234
+3604
+3605
+5235
+2279
+2109
+5570
+5537
+5651
+2228
+
+52
 
 Arbeitsort
+
+Vaulion
+Vaulruz
+Vaz/Obervaz
+A Vaz/Lenzerheide/Lai
+B Vaz/Valbella/Vaz
+Vechigen
+Veltheim (AG)
+Vendlincourt
+Venthône
+*
+Vergeletto
+Vermes
+*
+Vernamiège
+Vernate
+Vernayaz
+Vernier
+Vérossaz
+Les Verrières
+Verscio
+Versoix
+Vétroz
+Vevey
+Vex
+Veyras
+Veyrier
+Veysonnaz
+Veytaux
+Vezia
+Vich
+Vicosoprano
+A * Vicosoprano-Casaccia
+Vicques
+Viganello
+*
+Vignogn
+Villa (GR)
+Villa Luganese
+Villarepos
+Villarimboud
+Villars-Burquin
+Villars-le-Terroir
+Villars-Ste-Croix
+Villars-sur-Glâne
+
+Bundespersonal
 
 Stufe
 1989
@@ -9059,88 +9030,19 @@ Nr.
 
 Arbeitsort
 
-6726
-Vermes
-6088 *
-Vernamiège
-5230
-Vernate
-6219
-Vernayaz
-6643
-Vernier
-6220
-Vérossaz
-6511
-Les Verrières
-5133
-Verscio
-6644
-Versoix
-6025
-Vétroz
-5890
-Vevey
-6089
-Vex
-6250
-Veyras
-6645
-Veyrier
-6267
-Veysonnaz
-5891
-Veytaux
-5231
-Vezia
-5732
-Vich
-3776
-Vicosoprano
-3776 A * Vicosoprano-Casaccia
-6727
-Vicques
-5234
-Viganello
-3604 *
-Vignogn
-3605
-Villa (GR)
-5235
-Villa Luganese
-2279
-Villarepos
-2109
-Villarimboud
-5570
-Villars-Burquin
-5537
-Villars-le-Terroir
-5651
-Villars-Ste-Croix
-2228
-Villars-sur-Glâne
-5538
-Villars-Tiercelin
-2111
-Villaz-St-Pierre
-5414
-Villeneuve (VD)
-448
-Villeret
-5612
-Villette (Lavaux)
-4121
-Villigen
-4080
-Villmergen
-4122
-Villnachern
-3297
-Vilters
-502
-Vinelz
+Stufe
+1989
 
+0
+0
+2
+4
+4
+6
+0
+0
+0
+1
 0
 2
 1
@@ -9172,17 +9074,17 @@ Vinelz
 1
 1
 5
-1
-0
-3
-1
-4
-3
-2
-0
-2
-0
 
+5538
+2111
+5414
+448
+5612
+4121
+4080
+4122
+3297
+502
 6158
 5134
 6297
@@ -9205,6 +9107,26 @@ Vinelz
 5803
 5654
 
+Villars-Tiercelin
+1
+Villaz-St-Pierre
+0
+Villeneuve (VD)
+3
+Villeret
+1
+Villette (Lavaux)
+4
+3
+Villigen
+Villmergen
+2
+Villnachern
+0
+Vilters
+2
+Vinelz
+0
 Vionnaz
 0
 Vira (Gambarogno)
@@ -9256,16 +9178,6 @@ Vullierens
 3036
 120
 2895
-4704
-3444
-3007
-3298
-626
-4261
-69
-991
-754
-44
 
 Wachseldorn
 Wädenswil
@@ -9276,21 +9188,6 @@ Walchwil
 Wald (AR)
 Wald (ZH)
 Waldenburg
-Wäldi
-Waldkirch
-Waldstatt
-Walenstadt
-Walkringen
-Wallbach
-Wallisellen
-Walliswil bei Wangen
-Walperswil
-Waltalingen
-
-52
-
-Stufe
-1989
 
 1
 6
@@ -9298,16 +9195,6 @@ Stufe
 1
 3
 2
-1
-1
-0
-0
-0
-0
-1
-1
-0
-9
 1
 1
 0
@@ -9332,6 +9219,16 @@ Arbeitsort
 Stufe
 1989
 
+4704
+3444
+3007
+3298
+626
+4261
+69
+991
+754
+44
 3616
 4240
 959
@@ -9363,17 +9260,17 @@ Stufe
 4045
 14
 121
-4081
-3238
-995
-3523 *
-229
-4954
-1147
-4180
-3425
-71
 
+Wäldi
+Waldkirch
+Waldstatt
+Walenstadt
+Walkringen
+Wallbach
+Wallisellen
+Walliswil bei Wangen
+Walperswil
+Waltalingen
 Waltensburg/Vuorz
 Waltenschwil
 Walterswil (BE)
@@ -9405,17 +9302,17 @@ Werthenstein
 Wettingen
 Wettswil am Albis
 Wetzikon (ZH)
-Widen
-Widnau
-Wiedlisbach
-Wiesen (GR)
-Wiesendangen
-Wigoltingen
-Wikon
-Wil (AG)
-Wil (SG)
-Wil (ZH)
 
+0
+0
+0
+1
+1
+0
+9
+1
+1
+0
 0
 0
 1
@@ -9447,17 +9344,17 @@ Wil (ZH)
 7
 3
 5
-3
-0
-1
-2
-3
-0
-1
-0
-5
-0
 
+4081
+3238
+995
+3523 *
+229
+4954
+1147
+4180
+3425
+71
 181
 2974
 182
@@ -9489,17 +9386,17 @@ Wil (ZH)
 4046
 1511
 3038
-4182
-2408
-1107
-1323
-627
-627 A
-755
-2309
-4791
-4047
 
+Widen
+Widnau
+Wiedlisbach
+Wiesen (GR)
+Wiesendangen
+Wigoltingen
+Wikon
+Wil (AG)
+Wil (SG)
+Wil (ZH)
 Wila
 Wilchingen
 Wildberg
@@ -9531,17 +9428,17 @@ Wohlen bei Bern
 Wohlenschwil
 Wolfenschiessen
 Wolfhalden
-Wölflinswil
-Wolfwil
-Wolhusen
-Wollerau
-Worb
-Worb-Rüfenacht
-Worben
-Wünnewil-Flamatt
-Wuppenau
-Würenlingen
 
+3
+0
+1
+2
+3
+0
+1
+0
+5
+0
 0
 1
 0
@@ -9573,16 +9470,6 @@ Würenlingen
 0
 0
 0
-0
-0
-2
-2
-6
-8
-2
-5
-0
-3
 
 53
 
@@ -9601,21 +9488,46 @@ Stufe
 Gemeinde
 Nr.
 
-Arbeitsort
-
-Stufe
-1989
-
+4182
+2408
+1107
+1323
+627
+627 A
+755
+2309
+4791
+4047
 4048
 345
 424
 960
 
+Wölflinswil
+Wolfwil
+Wolhusen
+Wollerau
+Worb
+Worb-Rüfenacht
+Worben
+Wünnewil-Flamatt
+Wuppenau
+Würenlingen
 Würenlos
 Wynau
 Wynigen
 Wyssachen
 
+0
+0
+2
+2
+6
+8
+2
+5
+0
+3
 5
 0
 1
@@ -9637,30 +9549,22 @@ Yvorne
 0
 
 628
-Zäziwil
 2868
-Zeglingen
 4183
-Zeihen
 4263
-Zeiningen
 1150
-Zell (LU)
 231
-Zell (ZH)
 6299 *
-Zeneggen
 6300
+
+Zäziwil
+Zeglingen
+Zeihen
+Zeiningen
+Zell (LU)
+Zell (ZH)
+Zeneggen
 Zermatt
-3746
-Zernez
-3746 A * Zernez-la Drossa
-4147
-Zetzwil
-2834
-Ziefen
-4518
-Zihlschlacht
 
 2
 0
@@ -9670,56 +9574,70 @@ Zihlschlacht
 2
 2
 6
+
+3746
+Zernez
+3746 A * Zernez-la Drossa
+4147
+Zetzwil
+2834
+Ziefen
+4518
+Zihlschlacht
+887
+Zimmerwald
+3947
+Zizers
+4289
+Zofingen
+361
+Zollikofen
+161
+Zollikon
+2534
+Zuchwil
+4083
+Zufikon
+1711
+Zug
+1711 A Zug-Oberwil
+2622
+Zullwil
+160
+Zumikon
+2869
+Zunzgen
+3791
+Zuoz
+253
+Zürich
+4323
+Zurzach
+4264
+Zuzgen
+557
+Zuzwil (BE)
+3426
+Zuzwil (SG)
+794
+Zweisimmen
+652
+Zwingen
+6011 *
+Zwischbergen
+
+54
+
+Arbeitsort
+
+Stufe
+1989
+
 4
 5
 0
 0
 0
-
-887
-3947
-4289
-361
-161
-2534
-4083
-1711
-1711 A
-2622
-160
-2869
-3791
-253
-4323
-4264
-557
-3426
-794
-652
-6011 *
-
-Zimmerwald
-Zizers
-Zofingen
-Zollikofen
-Zollikon
-Zuchwil
-Zufikon
-Zug
-Zug-Oberwil
-Zullwil
-Zumikon
-Zunzgen
-Zuoz
-Zürich
-Zurzach
-Zuzgen
-Zuzwil (BE)
-Zuzwil (SG)
-Zweisimmen
-Zwingen
-Zwischbergen
-
 1
 0
 3
@@ -9741,8 +9659,6 @@ Zwischbergen
 6
 1
 5
-
-54
 
 172.220.111.31
 
