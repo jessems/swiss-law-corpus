@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Ordonnance du DFF du 6 décembre 2001 concernant l'ordonnance sur le personnel de la Confédération (O-OPers)"
 short: "O-OPers"
 lang: "fr"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20090201-fr-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20091001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20091001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la Confédération
 172.220.111.31
 
 (O-OPers)
-du 6 décembre 2001 (Etat le 1er février 2009)
+du 6 décembre 2001 (Etat le 1er octobre 2009)
 
 Le Département fédéral des finances,
 vu l’art. 116, al. 1, de l’ordonnance du 3 juillet 2001 sur le personnel
@@ -144,7 +144,7 @@ d’élimination des divergences et lui permettre de consulter son dossier.
 Nouvelle teneur selon le ch. I 1 de l’O du DFF du 20 janv. 2009 sur l’optimisation du
 système salarial du personnel fédéral, en vigueur depuis le 1er fév. 2009 (RO 2009 351).
 
-Personnel de la Confédération - O du DFF
+Personnel de la Confédération – O du DFF
 
 Chapitre 3
 Art. 7
@@ -308,7 +308,7 @@ DFF.
 sur ordre entre 20 heures et 6 heures et, le samedi, à partir de 18 heures.
 4
 
-Personnel de la Confédération - O du DFF
+Personnel de la Confédération – O du DFF
 
 172.220.111.31
 
@@ -442,7 +442,7 @@ Abrogé par le ch. I de l’O du DFF du 16 déc. 2008, avec effet au 1er janv. 2
 Abrogés par le ch. I 1 de l’O du DFF du 20 janv. 2009 sur l’optimisation du système
 salarial du personnel fédéral, avec effet au 1er fév. 2009 (RO 2009 351).
 
-Personnel de la Confédération - O du DFF
+Personnel de la Confédération – O du DFF
 
 Art. 24
 
@@ -570,7 +570,7 @@ lancé dans une entreprise téméraire.
 RS 831.10
 RS 832.20
 
-Personnel de la Confédération - O du DFF
+Personnel de la Confédération – O du DFF
 
 Section 5
 Art. 28
@@ -703,7 +703,7 @@ Nouvelle teneur selon le ch. I de l’O du DFF du 16 déc. 2008, en vigueur depu
 Nouvelle teneur selon le ch. I de l’O du DFF du 16 déc. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6413).
 
-Personnel de la Confédération - O du DFF
+Personnel de la Confédération – O du DFF
 
 172.220.111.31
 
@@ -854,7 +854,7 @@ d.
 perfectionnement, en particulier de nature syndicale: le temps nécessaire,
 mais 6 jours de travail en deux ans au maximum;
 
-Personnel de la Confédération - O du DFF
+Personnel de la Confédération – O du DFF
 
 172.220.111.31
 
@@ -1003,7 +1003,7 @@ rembourser leurs dépenses effectives pour un hôtel de classe moyenne. Les dép
 Nouvelle teneur selon le ch. I de l’O du DFF du 16 déc. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6413).
 
-Personnel de la Confédération - O du DFF
+Personnel de la Confédération – O du DFF
 
 Art. 45
 
@@ -1145,7 +1145,7 @@ décompte.
 
 FF 2000 195
 
-Personnel de la Confédération - O du DFF
+Personnel de la Confédération – O du DFF
 
 Art. 51
 
@@ -1294,7 +1294,7 @@ c.
 
 il peut introduire des instruments ou des organes encourageant le management des connaissances et les échanges d’expériences;
 
-Personnel de la Confédération - O du DFF
+Personnel de la Confédération – O du DFF
 
 172.220.111.31
 
@@ -1370,10 +1370,11 @@ Comportement en cas de maladie ou d’accident
 1 L’employé informe l’autorité compétente de son absence pour cause de maladie ou
 
 d’accident.
-2 Lorsque son absence dure plus de cinq jours, il fournit un certificat médical à l’au-
+2 Lorsque son absence dure plus de cinq jours ouvrés, il fournit un certificat médical
 
-torité compétente. Celle-ci peut raccourcir ce délai en cas d’absences répétées pour
-cause de maladie.
+à l’autorité compétente.31 Celle-ci peut raccourcir ce délai en cas d’absences répétées pour cause de maladie.
+2bis Lors de pandémies représentant une menace pour la santé publique, le délai visé
+à l’al. 2 est étendu à 10 jours ouvrés. Le DFF fixe le début et la fin de la mesure.32
 3 Au cas où le retour d’un voyage à l’étranger est rendu impossible par une maladie
 
 ou par un accident, un médecin doit attester la durée de l’incapacité de voyager.
@@ -1392,7 +1393,7 @@ exerce éventuellement au profit de tiers.
 2 Si l’employé a résilié ses rapports de travail et qu’il perçoit des prestations en vertu
 
 des art. 63 et 79, al. 5, OPers, il communique à l’unité d’organisation dans laquelle il
-était engagé le montant, conforme à la vérité, d’autres rentes ou revenus.31
+était engagé le montant, conforme à la vérité, d’autres rentes ou revenus.33
 3 Les employés doivent être rendus attentifs à leur devoir visé aux al. 1 et 2.
 
 Chapitre 6
@@ -1407,6 +1408,8 @@ Comité de suivi des partenaires sociaux
 Le comité de suivi des partenaires sociaux assure l’accompagnement de la rémunération et des questions relatives aux horaires de travail et aux congés, particulièrement en ce qui concerne:
 
 31
+32
+33
 
 20
 
@@ -1418,6 +1421,18 @@ b.
 
 le salaire de départ (écart avec la moyenne) et l’évolution du salaire;
 
+Nouvelle teneur selon le ch. I de l'O du DFF du 22 sept. 2009, en vigueur depuis le
+1er oct. 2009 (RO 2009 4771).
+Introduit par le ch. I de l'O du DFF du 22 sept. 2009, en vigueur depuis le 1er oct. 2009
+(RO 2009 4771).
+Nouvelle teneur selon le ch. I 1 de l’O du DFF du 16 juin 2008 modifiant le droit fédéral
+à la suite du changement de régime de prévoyance de PUBLICA, en vigueur depuis le
+1er juillet 2008 (RO 2008 2739).
+
+Personnel de la Confédération – O du DFF
+
+172.220.111.31
+
 c.
 
 l’assurance d’une certaine uniformité de la grille des salaires entre les offices
@@ -1428,15 +1443,7 @@ d.
 le recours modéré à la primauté des intérêts du service en ce qui concerne
 l’horaire de travail mobile;
 
-Nouvelle teneur selon le ch. I 1 de l’O du DFF du 16 juin 2008 modifiant le droit fédéral
-à la suite du changement de régime de prévoyance de PUBLICA, en vigueur depuis le
-1er juillet 2008 (RO 2008 2739).
-
-Personnel de la Confédération - O du DFF
-
 e.
-
-172.220.111.31
 
 l’utilisation par le supérieur d’une plus large marge d’appréciation en
 matière d’octroi de congés.
@@ -1450,54 +1457,7 @@ Art. 64
 Abrogation du droit en vigueur
 
 Sont abrogés:
-1.
 
-l’ordonnance du DFF du 5 décembre 1986 réglant la mise en compte de la
-durée des déplacements32;
-
-2.
-
-l’ordonnance du DFF du 18 décembre 1987 régissant les jours de repos du
-personnel de l’administration générale de la Confédération33;
-
-3.
-
-l’ordonnance du DFF du 30 juin 1987 concernant le revenu déterminant tiré
-d’activités accessoires et l’obligation de verser ledit revenu34;
-
-4.
-
-l’ordonnance du DFF du 21 décembre 1972 concernant l’indemnité de résidence prévue par la loi sur le statut des fonctionnaires35;
-
-5.
-
-l’ordonnance du DFF du 5 mai 1989 concernant la Commission d’experts
-chargée d’estimer les exigences attachées aux fonctions dans
-l’administration générale de la Confédération36;
-
-6.
-
-l’ordonnance du DFF du 1er septembre 1989 concernant la Commission
-d’experts chargée d’estimer les exigences attachées aux fonctions supérieures37;
-
-7.
-
-l’ordonnance du DFF du 18 décembre 1987 réglant l’octroi de l’indemnité
-pour service du dimanche pendant les jours fériés38;
-
-8.
-
-l’ordonnance du DFF du 4 novembre 1991 concernant le service de permanence dans l’administration générale de la Confédération39;
-
-9.
-
-l’ordonnance du DFF du 30 juin 1987 concernant la gratification pour
-ancienneté de service40;
-
-10. l’ordonnance du DFF du 18 décembre 1987 régissant les vacances du personnel de l’administration générale de la Confédération41;
-11. le règlement du DFF du 3 février 1997 de l’instance de recours paritaire prévue dans le StF42;
-32
-33
 34
 35
 36
@@ -1508,6 +1468,50 @@ ancienneté de service40;
 41
 42
 
+1.
+
+l’ordonnance du DFF du 5 décembre 1986 réglant la mise en compte de la
+durée des déplacements34;
+
+2.
+
+l’ordonnance du DFF du 18 décembre 1987 régissant les jours de repos du
+personnel de l’administration générale de la Confédération35;
+
+3.
+
+l’ordonnance du DFF du 30 juin 1987 concernant le revenu déterminant tiré
+d’activités accessoires et l’obligation de verser ledit revenu36;
+
+4.
+
+l’ordonnance du DFF du 21 décembre 1972 concernant l’indemnité de résidence prévue par la loi sur le statut des fonctionnaires37;
+
+5.
+
+l’ordonnance du DFF du 5 mai 1989 concernant la Commission d’experts
+chargée d’estimer les exigences attachées aux fonctions dans
+l’administration générale de la Confédération38;
+
+6.
+
+l’ordonnance du DFF du 1er septembre 1989 concernant la Commission
+d’experts chargée d’estimer les exigences attachées aux fonctions supérieures39;
+
+7.
+
+l’ordonnance du DFF du 18 décembre 1987 réglant l’octroi de l’indemnité
+pour service du dimanche pendant les jours fériés40;
+
+8.
+
+l’ordonnance du DFF du 4 novembre 1991 concernant le service de permanence dans l’administration générale de la Confédération41;
+
+9.
+
+l’ordonnance du DFF du 30 juin 1987 concernant la gratification pour
+ancienneté de service42;
+
 [RO 1987 25, 1995 5128]
 [RO 1988 387, 1995 5129]
 [RO 1987 988, 1995 5130]
@@ -1517,8 +1521,6 @@ ancienneté de service40;
 [RO 1988 399, 1995 5137]
 [RO 1992 7]
 [RO 1987 996, 1995 5138]
-[RO 1988 401, 1995 5140, 1997 980]
-[RO 1997 768, 2001 123]
 
 21
 
@@ -1526,20 +1528,22 @@ ancienneté de service40;
 
 Personnel fédéral
 
+10. l’ordonnance du DFF du 18 décembre 1987 régissant les vacances du personnel de l’administration générale de la Confédération43;
+11. le règlement du DFF du 3 février 1997 de l’instance de recours paritaire prévue dans le StF44;
 12. l’ordonnance du DFF du 13 septembre 1993 sur l’engagement temporaire
-d’anciens apprentis inscrits comme chômeurs43;
+d’anciens apprentis inscrits comme chômeurs45;
 13. l’ordonnance du DFF du 17 février 1960 concernant le Service médical de
-l’administration générale de la Confédération44;
+l’administration générale de la Confédération46;
 14. l’ordonnance du DFF du 14 novembre 1989 concernant le travail à l’écran
-de visualisation45;
+de visualisation47;
 15. l’ordonnance du DFF du 5 juin 1991 sur l’augmentation du salaire réel du
-personnel de la Confédération en 199146;
+personnel de la Confédération en 199148;
 16. l’ordonnance du DFF du 20 décembre 1995 réglementant l’horaire à la carte
-dans l’administration générale de la Confédération (OHC)47;
+dans l’administration générale de la Confédération (OHC)49;
 17. l’ordonnance du DFF du 18 avril 1991 régissant l’indemnité pour frais de
-déplacement48;
+déplacement50;
 18. l’ordonnance du DFF du 26 août 1968 concernant le gain pris en considération pour calculer les prestations d’assistance de la Confédération en cas
-d’accident de service49.
+d’accident de service51.
 Art. 65
 
 Disposition transitoire pour l’évaluation des fonctions
@@ -1548,7 +1552,34 @@ Disposition transitoire pour l’évaluation des fonctions
 L’évaluation des fonctions selon l’art. 52, al. 4, OPers est régie par analogie conformément aux chiffres 2001 à 5024 des prescriptions du DFF du 1er janvier 1989
 concernant les promotions, sauf dispositions contraires de l’OPers et de la présente
 ordonnance.
-Art. 6650
+
+43
+44
+45
+46
+47
+48
+49
+50
+51
+
+22
+
+[RO 1988 401, 1995 5140, 1997 980]
+[RO 1997 768, 2001 123]
+[RO 1993 2937]
+[RO 1960 289, 1984 190, 1989 2178]
+[RO 1989 2444]
+[RO 1991 1378]
+[RO 1996 643]
+[RO 1991 1091, 1995 5136]
+[RO 1968 1127]
+
+Personnel de la Confédération – O du DFF
+
+172.220.111.31
+
+Art. 6652
 Art. 67
 
 Disposition transitoire pour le versement proportionnel
@@ -1560,33 +1591,6 @@ de la prime de fidélité
 moment de leur retraite avant le 1er janvier 2007 et qui n’auront pas reçu de prime de
 fidélité jusque-là recevront la prime de fidélité au pro rata en dérogation de l’art. 52,
 al. 1.
-
-43
-44
-45
-46
-47
-48
-49
-50
-
-22
-
-[RO 1993 2937]
-[RO 1960 289, 1984 190, 1989 2178]
-[RO 1989 2444]
-[RO 1991 1378]
-[RO 1996 643]
-[RO 1991 1091, 1995 5136]
-[RO 1968 1127]
-Abrogé par le ch. I 1 de l’O du DFF du 16 juin 2008 modifiant le droit fédéral
-à la suite du changement de régime de prévoyance de PUBLICA, avec effet au
-1er juillet 2008 (RO 2008 2739).
-
-Personnel de la Confédération - O du DFF
-
-172.220.111.31
-
 2 Un
 
 soixantième de la prime de fidélité sera versé par mois entier suivant la
@@ -1597,6 +1601,12 @@ Art. 68
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
+
+52
+
+Abrogé par le ch. I 1 de l’O du DFF du 16 juin 2008 modifiant le droit fédéral
+à la suite du changement de régime de prévoyance de PUBLICA, avec effet au
+1er juillet 2008 (RO 2008 2739).
 
 23
 
@@ -1666,11 +1676,11 @@ b. d’un supplément pour les frais particuliers liés au séjour à l’étran
 dans toutes les communes de la zone limitrophe étrangère. Le montant
 du supplément est mentionné dans la partie 3.
 
-Personnel de la Confédération - O du DFF
+172.220.111.31
+
+Personnel de la Confédération – O du DFF
 
 c.
-
-172.220.111.31
 
 d’un supplément par enfant du début à la fin de la scolarité obligatoire.
 Le montant du supplément est mentionné dans la partie 3.
@@ -1685,12 +1695,6 @@ let. b.
 
 Les employés qui ne sont pas de nationalité suisse ne reçoivent que
 l’indemnité de résidence visée au ch. 1, let. a.
-
-25
-
-172.220.111.31
-
-Personnel fédéral
 
 Partie 1
 Commune
@@ -1739,15 +1743,6 @@ Zone
 6601
 5061
 1121
-2121
-6102
-851
-402
-5851
-6771
-2802
-1401
-1361
 
 Aadorf
 Aarau
@@ -1779,15 +1774,6 @@ Aigle
 Aire-la-Ville
 Airolo
 Alberswil
-Albeuve
-Albinen
-Albligen
-Alchenstorf
-Allaman
-Alle
-Allschwil
-Alpnach
-Alpthal
 
 3
 5
@@ -1819,16 +1805,16 @@ Alpthal
 5
 3
 0
-0
-2
-1
-1
-0
-0
-13
-1
-1
 
+2121
+6102
+851
+402
+5851
+6771
+2802
+1401
+1361
 3351
 1122
 1201
@@ -1850,25 +1836,16 @@ Alpthal
 3701
 30
 1202
-3441
-6602
-2841
-3101
-5421
-5031
-6261
-5001
-2881
-4401
-381
-2171
-3741
-6021
-2821
-4222
-2803
-5743
 
+Albeuve
+Albinen
+Albligen
+Alchenstorf
+Allaman
+Alle
+Allschwil
+Alpnach
+Alpthal
 Alt St.Johann
 Altbüron
 Altdorf (UR)
@@ -1890,25 +1867,16 @@ Amsoldingen
 Andeer
 Andelfingen
 Andermatt
-Andwil (SG)
-Anières
-Anwil
-Appenzell
-Apples
-Aquila
-Arbaz
-Arbedo-Castione
-Arboldswil
-Arbon
-Arch
-Arconciel
-Ardez
-Ardon
-Arisdorf
-Aristau
-Arlesheim
-Arnex-sur-Orbe
 
+0
+2
+1
+1
+0
+0
+13
+1
+1
 2
 0
 1
@@ -1930,36 +1898,34 @@ Arnex-sur-Orbe
 0
 0
 5
-0
-5
-0
-1
-1
-0
-0
-4
-0
-3
-1
-0
-2
-0
-0
-0
-9
-0
-
-26
 
 *
 
-172.220.111.31
+25
 
-Personnel de la Confédération - O du DFF
+172.220.111.31
 
 Commune
 No
 
+3441
+6602
+2841
+3101
+5421
+5031
+6261
+5001
+2881
+4401
+381
+2171
+3741
+6021
+2821
+4222
+2803
+5743
 4061
 602
 5144
@@ -1983,26 +1949,29 @@ No
 2001
 6191
 6051
-3702
-322
-2173
-6401
-4223
-5302
-5451
-3681
-3681
-2122
-2174
-6603
-6604
-6082
-6231
-1701
-51
+
+26
 
 Lieu de travail
 
+Andwil (SG)
+Anières
+Anwil
+Appenzell
+Apples
+Aquila
+Arbaz
+Arbedo-Castione
+Arboldswil
+Arbon
+Arch
+Arconciel
+Ardez
+Ardon
+Arisdorf
+Aristau
+Arlesheim
+Arnex-sur-Orbe
 Arni (AG)
 Arni (BE)
 Arogno
@@ -2027,26 +1996,8 @@ Aumont
 Ausserberg
 *
 Ausserbinn
-*
-Ausserferrera
-Auswil
-Autigny
-Auvernier
-Auw
-Avegno
-Avenches
-*
-Avers
-A* Avers-am Bach/Juf
-Avry-devant-Pont
-Avry-sur-Matran
-Avully
-Avusy
-Ayent
-*
-Ayer
-Baar
-Bachenbülach
+
+Personnel fédéral
 
 Zone
 1989
@@ -2054,8 +2005,24 @@ Zone
 Commune
 No
 
-Lieu de travail
-
+0
+5
+0
+1
+1
+0
+0
+4
+0
+3
+1
+0
+2
+0
+0
+0
+9
+0
 2
 2
 0
@@ -2079,22 +2046,24 @@ Lieu de travail
 0
 1
 2
-2
-1
-1
-4
-0
-1
-3
-5
-6
-0
-1
-4
-4
-1
-3
 
+3702
+322
+2173
+6401
+4223
+5302
+5451
+3681
+3681
+2122
+2174
+6603
+6604
+6082
+6231
+1701
+51
 81
 3291
 4021
@@ -2118,25 +2087,57 @@ Lieu de travail
 302
 2931
 403
-2611
-2280
-4531
-2701
-6701
-52
-5703
-533
-2471
-5745
-171
-5746
-6501
-571
-1501
-5148
-5149
-5063
 
+*
+
+Lieu de travail
+
+Ausserferrera
+Auswil
+Autigny
+Auvernier
+Auw
+Avegno
+Avenches
+*
+Avers
+A* Avers-am Bach/Juf
+Avry-devant-Pont
+Avry-sur-Matran
+Avully
+Avusy
+Ayent
+*
+Ayer
+
+A
+B
+C
+D
+
+Zone
+1989
+
+2
+1
+1
+4
+0
+1
+3
+5
+6
+0
+1
+4
+4
+1
+3
+
+Baar
+4
+Bachenbülach
+4
 Bachs
 0
 Bad Ragaz
@@ -2145,8 +2146,8 @@ Baden
 8
 Bagnes
 2
-Bagnes/Médières
 4
+Bagnes/Médières
 Bagnes/Sarreyer
 4
 Bagnes/Verbier-Mondzeu 4
@@ -2155,8 +2156,8 @@ Balerna
 3
 Balgach
 0
-Ballaigues
 0
+Ballaigues
 Ballens
 0
 Ballwil
@@ -2181,61 +2182,10 @@ Bargen (SH)
 1
 Bäriswil
 3
-Bärschwil
-1
-Bas-Vully
-0
-Basadingen
-1
-Basel
-13
-Bassecourt
-1
-Bassersdorf
-7
-Bassins
-1
-Bätterkinden
-3
-Bättwil
-2
-Baulmes
-1
-Bauma
-0
-Bavois
-0
-Les Bayards
-0
-Beatenberg
-5
-Beckenried
-0
-Bedano
-1
-Bedigliora
-0
-Bedretto
-3
-
-4
-4
-
-A
-B
-C
-D
-
-*
-
-Zone
-1989
-
-27
 
 172.220.111.31
 
-Personnel fédéral
+Personnel de la Confédération – O du DFF
 
 Commune
 No
@@ -2253,6 +2203,24 @@ Lieu de travail
 Zone
 1989
 
+2611
+2280
+4531
+2701
+6701
+52
+5703
+533
+2471
+5745
+171
+5746
+6501
+571
+1501
+5148
+5149
+5063
 2951
 5704
 2612
@@ -2276,25 +2244,25 @@ Zone
 5512
 3211
 4892
-23
-4023
-3521
-4062
-2932
-4801
-351
-3233
-6607
-1081
-212
-5243
-4226
-6171
-973
-2702
-2543
-4227
 
+Bärschwil
+Bas-Vully
+Basadingen
+Basel
+Bassecourt
+Bassersdorf
+Bassins
+Bätterkinden
+Bättwil
+Baulmes
+Bauma
+Bavois
+Les Bayards
+Beatenberg
+Beckenried
+Bedano
+Bedigliora
+Bedretto
 Beggingen
 Begnins
 Beinwil (SO)
@@ -2318,25 +2286,25 @@ Benzenschwil
 Bercher
 Berg (SG)
 Berg (TG)
-Berg am Irchel
-Bergdietikon
-Bergün/Bravuogn
-Berikon
-Beringen
-Berlingen
-Bern
-Berneck
-Bernex
-Beromünster
-Bertschikon
-Besazio
-Besenbüren
-Betten
-Bettenhausen
-Bettingen
-Bettlach
-Bettwil
 
+1
+0
+1
+13
+1
+7
+1
+3
+2
+1
+0
+0
+0
+5
+0
+1
+0
+3
 0
 2
 0
@@ -2360,25 +2328,25 @@ Bettwil
 0
 0
 1
-0
-3
-3
-3
-3
-0
-13
-0
-9
-3
-0
-0
-0
-2
-1
-5
-3
-0
 
+23
+4023
+3521
+4062
+2932
+4801
+351
+3233
+6607
+1081
+212
+5243
+4226
+6171
+973
+2702
+2543
+4227
 6402
 3781
 682
@@ -2402,25 +2370,25 @@ Bettwil
 4024
 5153
 4092
-4093
-4132
-2807
-4902
-4471
-5154
-6173
-3531
-6192
-641
-324
-6055
-5881
-922
-2842
-5064
-6702
-5705
 
+Berg am Irchel
+Bergdietikon
+Bergün/Bravuogn
+Berikon
+Beringen
+Berlingen
+Bern
+Berneck
+Bernex
+Beromünster
+Bertschikon
+Besazio
+Besenbüren
+Betten
+Bettenhausen
+Bettingen
+Bettlach
+Bettwil
 Bevaix
 Bever
 Bévilard
@@ -2444,25 +2412,25 @@ Birmensdorf (ZH)
 Birmenstorf (AG)
 Bironico
 Birr
-Birrhard
-Birrwil
-Birsfelden
-Birwinken
-Bischofszell
-Bissone
-Bitsch
-Bivio
-Blatten
-Blauen
-Bleienbach
-Blitzingen
-Blonay
-Blumenstein
-Böckten
-Bodio
-Boécourt
-Bogis-Bossey
 
+0
+3
+3
+3
+3
+0
+13
+0
+9
+3
+0
+0
+0
+2
+1
+5
+3
+0
 2
 5
 0
@@ -2486,39 +2454,18 @@ Bogis-Bossey
 0
 0
 0
-0
-0
-12
-0
-1
-0
-1
-2
-2
-1
-1
-2
-4
-1
-2
-0
-0
-2
-
-28
 
 *
 
 *
 
 *
-*
 
-*
+27
 
 172.220.111.31
 
-Personnel de la Confédération - O du DFF
+Personnel fédéral
 
 Commune
 No
@@ -2531,6 +2478,24 @@ Zone
 Commune
 No
 
+4093
+4132
+2807
+4902
+4471
+5154
+6173
+3531
+6192
+641
+324
+6055
+5881
+922
+2842
+5064
+6702
+5705
 5155
 6742
 6403
@@ -2554,25 +2519,25 @@ No
 4228
 5514
 4273
-4686
-2808
-4303
-6471
-6404
-6032
-6502
-6131
-605
-4094
-3803
-6103
-1603
-5158
-3981
-2613
-4063
-353
 
+Birrhard
+Birrwil
+Birsfelden
+Birwinken
+Bischofszell
+Bissone
+Bitsch
+Bivio
+Blatten
+Blauen
+Bleienbach
+Blitzingen
+Blonay
+Blumenstein
+Böckten
+Bodio
+Boécourt
+Bogis-Bossey
 Bogno
 Les Bois
 Bôle
@@ -2596,25 +2561,25 @@ Bossonnens
 Boswil
 Bottens
 Bottenwil
-Bottighofen
-Bottmingen
-Böttstein
-Boudevilliers
-Boudry
-Bourg-St-Pierre
-Boveresse
-Bovernier
-Bowil
-Bözen
-Braggio
-Bratsch
-Braunwald
-Breganzona
-Breil/Brigels
-Breitenbach
-Bremgarten (AG)
-Bremgarten bei Bern
 
+0
+0
+12
+0
+1
+0
+1
+2
+2
+1
+1
+2
+4
+1
+2
+0
+0
+2
 1
 2
 3
@@ -2638,25 +2603,25 @@ Bremgarten bei Bern
 0
 0
 0
-1
-9
-2
-0
-3
-2
-0
-0
-1
-0
-4
-0
-3
-8
-2
-0
-5
-10
 
+4686
+2808
+4303
+6471
+6404
+6032
+6502
+6131
+605
+4094
+3803
+6103
+1603
+5158
+3981
+2613
+4063
+353
 6431
 6431
 606
@@ -2680,36 +2645,42 @@ Bremgarten bei Bern
 733
 4193
 2292
-3371
-5160
-3551
-3551
-491
-213
-2823
-112
-24
-2933
-923
-5623
-1052
-4003
-1124
-3271
-83
-2843
+
+28
+
+*
+*
 
 *
 
 *
 
 *
-*
 
+*
 *
 
 Lieu de travail
 
+Bottighofen
+Bottmingen
+Böttstein
+Boudevilliers
+Boudry
+Bourg-St-Pierre
+Boveresse
+Bovernier
+Bowil
+Bözen
+*
+Braggio
+Bratsch
+Braunwald
+Breganzona
+Breil/Brigels
+Breitenbach
+Bremgarten (AG)
+Bremgarten bei Bern
 Les Brenets
 A * Les Brenets/Saut-Doubs
 Brenzikofen
@@ -2734,28 +2705,28 @@ Brugg
 Brügg
 Brunegg
 Brünisried
-Brunnadern
-Brusino-Arsizio
-Brusio
-A * Brusio-Viano
-Brüttelen
-Brütten
-Bubendorf
-Bubikon
-Buch am Irchel
-Buchberg
-Buchholterberg
-Buchillon
-Buchrain
-Buchs (AG)
-Buchs (LU)
-Buchs (SG)
-Buchs (ZH)
-Buckten
 
 Zone
 1989
 
+1
+9
+2
+0
+3
+2
+0
+0
+1
+0
+4
+0
+3
+8
+2
+0
+5
+10
 1
 2
 1
@@ -2779,42 +2750,32 @@ Zone
 7
 0
 0
-0
-0
-0
-4
-1
-1
-1
-1
-0
-0
-1
-0
-2
-5
-0
-3
-3
-0
-
-29
 
 172.220.111.31
 
-Personnel fédéral
+Personnel de la Confédération – O du DFF
 
 Commune
 No
 
-Lieu de travail
-
-Zone
-1989
-
-Commune
-No
-
+3371
+5160
+3551
+3551
+491
+213
+2823
+112
+24
+2933
+923
+5623
+1052
+4003
+1124
+3271
+83
+2843
 382
 734
 3021
@@ -2838,17 +2799,27 @@ No
 5853
 5854
 2614
-5624
-4921
-4761
-384
-3391
-6503
-4064
-1083
-4230
-2844
 
+Lieu de travail
+
+Brunnadern
+Brusino-Arsizio
+Brusio
+A * Brusio-Viano
+Brüttelen
+Brütten
+Bubendorf
+Bubikon
+Buch am Irchel
+Buchberg
+Buchholterberg
+Buchillon
+Buchrain
+Buchs (AG)
+Buchs (LU)
+Buchs (SG)
+Buchs (ZH)
+Buckten
 Büetigen
 Bühl
 Bühler
@@ -2872,17 +2843,36 @@ Büron
 Bursins
 Burtigny
 Büsserach
-Bussigny-près-Lausanne
-Bussnang
-Busswil (TG)
-Busswil bei Büren
-Bütschwil
-Buttes
-Büttikon
-Buttisholz
-Buttwil
-Buus
 
+Zone
+1989
+
+Commune
+No
+
+Lieu de travail
+
+Zone
+1989
+
+0
+0
+0
+4
+1
+1
+1
+1
+0
+0
+1
+0
+2
+5
+0
+3
+3
+0
 1
 1
 0
@@ -2906,6 +2896,29 @@ Buus
 0
 0
 0
+
+5624
+4921
+4761
+384
+3391
+6503
+4064
+1083
+4230
+2844
+
+Bussigny-près-Lausanne
+Bussnang
+Busswil (TG)
+Busswil bei Büren
+Bütschwil
+Buttes
+Büttikon
+Buttisholz
+Buttwil
+Buus
+
 8
 0
 1
@@ -2924,23 +2937,6 @@ Buus
 5164
 3922
 5066
-
-Cademario
-Cadempino
-Cadenazzo
-Cadro
-Cagiallo
-Calfreisen
-Calpiogna
-
-0
-2
-1
-2
-1
-2
-1
-
 3831
 5165
 5004
@@ -2964,32 +2960,16 @@ Calpiogna
 3923
 5308
 5099
-3661
-3782
-6610
-5309
-6434
-6434
-2126
-6472
-6472
-5310
-2005
-6232
-1702
-5904
-6022
-5553
-6151
-6611
 
-30
-
+Cademario
+Cadempino
+Cadenazzo
+Cadro
+Cagiallo
 *
+Calfreisen
 *
-
-Lieu de travail
-
+Calpiogna
 Cama
 Camignolo
 Camorino
@@ -3018,29 +2998,14 @@ A * Castel/Monte Generoso
 Castiel
 Cavergno
 Cavigliano
-Cazis
-Celerina/Schlarigna
-Céligny
-*
-Cerentino
-Le Cerneux-Péquignot
-A Le Cerneux/Douane
-Cerniat (FR)
-Cernier
-A * Cernier/Montagnes de
-Cevio
-Châbles
-Chalais
-Cham
-Chamblon
-Chamoson
-Champagne
-Champéry
-Chancy
 
-Zone
-1989
-
+0
+2
+1
+2
+1
+2
+1
 0
 0
 1
@@ -3064,32 +3029,32 @@ Zone
 2
 0
 2
-0
-8
-4
-2
-0
-1
-0
-0
-1
-0
-0
-0
-4
-3
-0
-0
-2
-4
+
+29
 
 172.220.111.31
-
-Personnel de la Confédération - O du DFF
 
 Commune
 No
 
+3661
+3782
+6610
+5309
+6434
+6434
+2126
+6472
+6472
+5310
+2005
+6232
+1702
+5904
+6022
+5553
+6151
+6611
 6233
 5882
 2127
@@ -3113,32 +3078,54 @@ No
 5872
 5872
 6234
-6234
-5909
-5582
-5709
-6780
-5601
-2010
-6473
-5250
-5069
-5628
-6235
-5070
-6614
-3901
-3911
-5174
-5175
 
-*
+30
 
 Lieu de travail
+
+Personnel fédéral
 
 Zone
 1989
 
+Cazis
+0
+Celerina/Schlarigna
+8
+Céligny
+4
+*
+Cerentino
+2
+Le Cerneux-Péquignot
+0
+A Le Cerneux/Douane
+1
+Cerniat (FR)
+0
+0
+Cernier
+A * Cernier/Montagnes de
+1
+Cevio
+0
+Châbles
+0
+Chalais
+0
+Cham
+4
+Chamblon
+3
+Chamoson
+0
+Champagne
+0
+2
+Champéry
+Chancy
+4
+*
 Chandolin
 3
 Chardonne
@@ -3170,8 +3157,8 @@ Chavannes-des-Bois
 Chavannes-les-Forts
 0
 Chavannes-près-Renens 13
-Chavornay
 2
+Chavornay
 Chêne-Bougeries
 13
 Chêne-Bourg
@@ -3183,47 +3170,30 @@ Le Chenit
 A * Le Chenit/Le Brassus-D. 3
 Chermignon
 1
-A Chermignon/Crans-Sierre 6
-Cheseaux-Noréaz
-1
-Cheseaux-sur-Lausanne 4
-Chéserex
-0
-Chevenez
-0
-Chexbres
-4
-Cheyres
-0
-Chézard-St-Martin
-0
-Chiasso
-5
-Chiggiogna
-0
-Chigny
-1
-Chippis
-1
-Chironico
-0
-Choulex
-9
-Chur
-6
-Churwalden
-2
-*
-Cimadera
-1
-Cimo
-1
 
 Commune
 No
 
 Lieu de travail
 
+6234
+5909
+5582
+5709
+6780
+5601
+2010
+6473
+5250
+5069
+5628
+6235
+5070
+6614
+3901
+3911
+5174
+5175
 5282
 6781
 6474
@@ -3247,25 +3217,41 @@ Lieu de travail
 6705
 5404
 6407
-5785
-5816
-5751
-2247
-431
-2183
-432
-6451
-6782
-2184
-5883
-6619
-5884
-6408
-433
-5034
-5477
-6504
 
+Chermignon/Crans-Sierre 6
+Cheseaux-Noréaz
+1
+Cheseaux-sur-Lausanne 4
+Chéserex
+0
+Chevenez
+0
+Chexbres
+4
+Cheyres
+0
+0
+Chézard-St-Martin
+Chiasso
+5
+Chiggiogna
+0
+1
+Chigny
+Chippis
+1
+Chironico
+0
+Choulex
+9
+Chur
+6
+Churwalden
+2
+Cimadera
+1
+Cimo
+1
 Claro
 0
 Coeuve
@@ -3280,14 +3266,14 @@ Collombey-Muraz
 1
 Collonge-Bellerive
 9
-Collonges
 1
+Collonges
 Cologny
 10
 Colombier (NE)
 4
-Colombier (VD)
 0
+Colombier (VD)
 Comano
 3
 Combremont-le-Petit
@@ -3311,6 +3297,70 @@ Corban
 Corbeyrier
 1
 Corcelles-Cormondrèche 3
+
+A
+
+*
+
+*
+
+Zone
+1989
+
+172.220.111.31
+
+Personnel de la Confédération – O du DFF
+
+Commune
+No
+
+5785
+5816
+5751
+2247
+431
+2183
+432
+6451
+6782
+2184
+5883
+6619
+5884
+6408
+433
+5034
+5477
+6504
+2186
+6706
+6707
+6784
+2250
+6708
+6709
+690
+2253
+6785
+434
+6786
+2254
+6710
+6505
+6505
+5103
+5713
+5714
+691
+5283
+2257
+6452
+
+Lieu de travail
+
+Zone
+1989
+
 Corcelles-le-Jorat
 1
 Corcelles-près-Payerne 0
@@ -3335,8 +3385,8 @@ Corsier (GE)
 7
 Corsier-sur-Vevey
 7
-Cortaillod
 3
+Cortaillod
 Cortébert
 0
 Corzoneso
@@ -3345,29 +3395,108 @@ Cossonay
 2
 La Côte-aux-Fées
 0
-
+Cottens (FR)
+0
+0
+Courchapoix
+Courfaivre
+1
+Courgenay
+0
+0
+Courgevaux
+Courrendlin
+1
+Courroux
+2
+Court
+1
+Courtaman
+0
+Courtedoux
+0
+Courtelary
+1
+Courtemaîche
+0
+Courtepin
+0
+Courtételle
+1
+Couvet
+0
+A * Couvet/Les Ruillères
+1
 *
-
-Zone
-1989
-
-31
-
-172.220.111.31
+Crana
+1
+Crans-près-Céligny
+4
+Crassier
+0
+Crémines
+1
+Cresciano
+1
+Cressier (FR)
+0
+1
+Cressier (NE)
 
 Commune
 No
 
 Lieu de travail
 
-Personnel fédéral
-
 Zone
 1989
 
-Commune
-No
+2326
+5583
+5178
+5479
+5456
+5104
+2011
+5516
+5786
+5602
+5179
+5180
+5181
 
+Le Crêt
+Crissier
+Croglio
+Cuarnens
+Cudrefin
+Cugnasco
+Cugy (FR)
+Cugy (VD)
+Les Cullayes
+Cully
+Cureggia
+Cureglia
+Curio
+
+1
+9
+0
+1
+0
+1
+0
+2
+1
+4
+1
+1
+0
+
+25
+214
+1125
+5480
 1503
 84
 5071
@@ -3391,158 +3520,13 @@ No
 2884
 86
 762
-2845
-3234
-1053
-385
-721
-4541
-243
-54
-4231
-216
-4194
-3982
-3982
-644
-3722
-6475
-6475
-
-2186
-6706
-6707
-6784
-2250
-6708
-6709
-690
-2253
-6785
-434
-6786
-2254
-6710
-6505
-6505
-5103
-5713
-5714
-691
-5283
-2257
-6452
-2326
-5583
-5178
-5479
-5456
-5104
-2011
-5516
-5786
-5602
-5179
-5180
-5181
-
-Cottens (FR)
-Courchapoix
-Courfaivre
-Courgenay
-Courgevaux
-Courrendlin
-Courroux
-Court
-Courtaman
-Courtedoux
-Courtelary
-Courtemaîche
-Courtepin
-Courtételle
-Couvet
-A * Couvet/Les Ruillères
-*
-Crana
-Crans-près-Céligny
-Crassier
-Crémines
-Cresciano
-Cressier (FR)
-Cressier (NE)
-Le Crêt
-Crissier
-Croglio
-Cuarnens
-Cudrefin
-Cugnasco
-Cugy (FR)
-Cugy (VD)
-Les Cullayes
-Cully
-Cureggia
-Cureglia
-Curio
-
-0
-0
-1
-0
-0
-1
-2
-1
-0
-0
-1
-0
-0
-1
-0
-1
-1
-4
-0
-1
-1
-0
-1
-1
-9
-0
-1
-0
-1
-0
-2
-1
-4
-1
-1
-0
-
-25
-214
-1125
-5480
 
 Dachsen
 Dägerlen
 Dagmersellen
 Daillens
-
-1
-0
-0
-1
-
-32
-
-Lieu de travail
-
 Dallenwil
 Dällikon
-*
 Dalpe
 Däniken
 Dänikon
@@ -3564,28 +3548,11 @@ Develier
 Diegten
 Dielsdorf
 Diemtigen
-Diepflingen
-Diepoldsau
-Dierikon
-Diessbach bei Büren
-Diesse
-Diessenhofen
-Dietikon
-Dietlikon
-Dietwil
-Dinhard
-Dintikon
-Disentis/Muster
-A * Disentis/Mompe-Medel
-Dittingen
-Domat/Ems
-Dombresson
-A * Dombresson/
-Joux-du-Plane
 
-Zone
-1989
-
+1
+0
+0
+1
 0
 3
 2
@@ -3609,44 +3576,33 @@ Zone
 2
 4
 2
-1
-0
-3
-2
-1
-2
-9
-7
-0
-0
-0
-1
-3
-0
-2
-0
-1
+
+*
+
+31
 
 172.220.111.31
 
-Personnel de la Confédération - O du DFF
-
 Commune
 No
 
-Lieu de travail
-
-Zone
-1989
-
-Commune
-No
-
-Lieu de travail
-
-Zone
-1989
-
+2845
+3234
+1053
+385
+721
+4541
+243
+54
+4231
+216
+4194
+3982
+3982
+644
+3722
+6475
+6475
 2013
 2014
 5035
@@ -3667,7 +3623,31 @@ Zone
 113
 4134
 952
+1126
+1054
 
+32
+
+Lieu de travail
+
+Diepflingen
+Diepoldsau
+Dierikon
+Diessbach bei Büren
+Diesse
+Diessenhofen
+Dietikon
+Dietlikon
+Dietwil
+Dinhard
+Dintikon
+Disentis/Muster
+A * Disentis/Mompe-Medel
+Dittingen
+Domat/Ems
+Dombresson
+A * Dombresson/
+Joux-du-Plane
 Domdidier
 Dompierre (FR)
 Dongio
@@ -3688,30 +3668,40 @@ Dulliken
 Dürnten
 Dürrenäsch
 Dürrenroth
+Ebersecken
+Ebikon
 
+Personnel fédéral
+
+Zone
+1989
+
+Commune
+No
+
+Lieu de travail
+
+Zone
+1989
+
+1
+0
+3
 2
-0
-0
-0
-0
-0
+1
 2
+9
 7
 0
-1
-1
 0
-12
-4
 0
+1
 3
-3
-3
+0
+2
 0
 1
 
-1126
-1054
 3352
 5518
 5633
@@ -3730,49 +3720,6 @@ Dürrenroth
 901
 55
 4195
-
-Ebersecken
-Ebikon
-Ebnat-Kappel
-Echallens
-Echandens
-Echarlens
-Echichens
-Eclépens
-Ecoteaux
-Ecublens (VD)
-Ecuvillens
-Effingen
-Egerkingen
-Egg
-Eggenwil
-Eggerberg
-Eggersriet
-Eggiwil
-Eglisau
-Egliswil
-
-0
-6
-1
-2
-6
-0
-3
-0
-1
-13
-0
-1
-1
-3
-0
-1
-0
-1
-2
-0
-
 4411
 1127
 1084
@@ -3796,6 +3743,123 @@ Egliswil
 4026
 1505
 1506
+
+Ebnat-Kappel
+Echallens
+Echandens
+Echarlens
+Echichens
+Eclépens
+Ecoteaux
+Ecublens (VD)
+Ecuvillens
+Effingen
+Egerkingen
+Egg
+Eggenwil
+Eggerberg
+Eggersriet
+Eggiwil
+Eglisau
+Egliswil
+Egnach
+Egolzwil
+Eich
+Eichberg
+Eiken
+Einsiedeln
+Eischoll
+Elgg
+Ellikon an der Thur
+Elm
+Elsau
+Embd
+Embrach
+Emmen
+Emmetten
+Endingen
+Engelberg
+Engi
+Englisberg
+Ennenda
+Ennetbaden
+Ennetbürgen
+Ennetmoos
+
+1
+2
+6
+0
+3
+0
+1
+13
+0
+1
+1
+3
+0
+1
+0
+1
+2
+0
+0
+0
+0
+0
+0
+3
+2
+1
+0
+1
+2
+2
+5
+7
+0
+2
+4
+0
+0
+0
+8
+1
+0
+
+2
+0
+0
+0
+0
+0
+2
+7
+0
+1
+1
+0
+12
+4
+0
+3
+3
+3
+0
+1
+0
+6
+
+172.220.111.31
+
+Personnel de la Confédération – O du DFF
+
+Commune
+No
+
+Lieu de travail
+
 2132
 1002
 5584
@@ -3814,53 +3878,30 @@ Egliswil
 1025
 6056
 3331
+6105
+2615
+405
+1206
+1026
+3332
+4806
+692
+4762
+1003
+5520
+5856
+2133
+2015
+5521
+5636
+2809
+1128
+4162
+2518
+372
+6213
+6083
 
-Egnach
-0
-Egolzwil
-0
-Eich
-0
-Eichberg
-0
-Eiken
-0
-Einsiedeln
-3
-Eischoll
-2
-Elgg
-1
-Ellikon an der Thur
-0
-Elm
-1
-Elsau
-2
-Embd
-2
-Embrach
-5
-Emmen
-7
-Emmetten
-0
-Endingen
-2
-Engelberg
-4
-Engi
-0
-Englisberg
-0
-Ennenda
-0
-Ennetbaden
-8
-Ennetbürgen
-1
-Ennetmoos
-0
 Enney
 0
 Entlebuch
@@ -3869,8 +3910,8 @@ Epalinges
 8
 Ependes (FR)
 0
-Epesses
 0
+Epesses
 Eppenberg-Wöschnau
 1
 Eptingen
@@ -3896,10 +3937,56 @@ Ernen
 1
 Ernetschwil
 0
+Erschmatt
+2
+Erschwil
+0
+Ersigen
+1
+Erstfeld
+0
+0
+Eschenbach (LU)
+Eschenbach (SG)
+1
+Eschenz
+0
+Eschert
+0
+Eschlikon
+1
+Escholzmatt
+2
+Essertines sur Yverdon 0
+Essertines-sur-Rolle
+0
+Estavannens
+0
+Estavayer-le-Lac
+2
+Etagnières
+0
+Etoy
+1
+4
+Ettingen
+Ettiswil
+1
+Etzgen
+0
+Etziken
+0
+Evilard
+8
+Evionnaz
+0
+Evolène
+2
 
-33
+*
 
-172.220.111.31
+Zone
+1989
 
 Commune
 No
@@ -3909,9 +3996,32 @@ Lieu de travail
 Zone
 1989
 
-Commune
-No
+6083
+6083
+5716
 
+A * Evolène/Arolla
+B * Evolène/La Sage
+Eysins
+
+4
+3
+3
+
+925
+4196
+6789
+5072
+3572
+193
+3971
+5458
+2192
+5427
+172
+2616
+4561
+2544
 3632
 3731
 6477
@@ -3935,120 +4045,6 @@ No
 114
 4726
 4306
-4027
-28
-3951
-3402
-3662
-6506
-3732
-1207
-1004
-2545
-3292
-29
-6478
-6479
-6479
-6790
-5604
-5717
-
-6105
-2615
-405
-1206
-1026
-3332
-4806
-692
-4762
-1003
-5520
-5856
-2133
-2015
-5521
-5636
-2809
-1128
-4162
-2518
-372
-6213
-6083
-6083
-6083
-5716
-
-Erschmatt
-Erschwil
-Ersigen
-Erstfeld
-Eschenbach (LU)
-Eschenbach (SG)
-Eschenz
-Eschert
-Eschlikon
-Escholzmatt
-Essertines sur Yverdon
-Essertines-sur-Rolle
-Estavannens
-Estavayer-le-Lac
-Etagnières
-Etoy
-Ettingen
-Ettiswil
-Etzgen
-Etziken
-Evilard
-Evionnaz
-Evolène
-A * Evolène/Arolla
-B * Evolène/La Sage
-Eysins
-
-2
-0
-1
-0
-0
-1
-0
-0
-1
-2
-0
-0
-0
-2
-0
-1
-4
-1
-0
-0
-8
-0
-2
-4
-3
-3
-
-925
-4196
-6789
-5072
-3572
-193
-3971
-5458
-2192
-5427
-172
-2616
-4561
-2544
 
 Fahrni
 Fahrwangen
@@ -4064,32 +4060,7 @@ Fehraltorf
 Fehren
 Felben
 Feldbrunnen-St.Niklaus
-
-1
-0
-0
-2
-2
-4
-0
-0
-0
-0
-2
-0
-0
-1
-
-34
-
 *
-
-Personnel fédéral
-
-*
-
-Lieu de travail
-
 Feldis/Veulden
 Felsberg
 Fenin-Vilars-Saules
@@ -4114,88 +4085,70 @@ Fischbach-Göslikon
 Fischenthal
 Fischingen
 Fisibach
-Fislisbach
-Flaach
-Fläsch
-Flawil
-*
-Flerden
-Fleurier
-Flims
-Flüelen
-Flühli
-Flumenthal
-Flums
-Flurlingen
-Fontainemelon
-Fontaines (NE)
-A * Fontaines/Les Loges
-Fontenais
-Forel (Lavaux)
-Founex
 
-Zone
-1989
+1
+0
+0
+2
+2
+4
+0
+0
+0
+0
+2
+0
+0
+1
+2
+1
+0
+2
+2
+1
+2
+0
+4
+0
+0
+0
+1
+1
+3
+0
+4
+0
+0
+0
+0
+0
+0
 
-2
-1
-0
-2
-2
-1
-2
-0
-4
-0
-0
-0
-1
-1
-3
-0
-4
-0
-0
-0
-0
-0
-0
-4
-0
-0
-3
-2
-0
-2
-0
-1
-0
-1
-3
-0
-0
-1
-1
-1
-3
+33
 
 172.220.111.31
 
-Personnel de la Confédération - O du DFF
-
 Commune
 No
 
-Lieu de travail
-
-Zone
-1989
-
-Commune
-No
-
-Lieu de travail
-
+4027
+28
+3951
+3402
+3662
+6506
+3732
+1207
+1004
+2545
+3292
+29
+6478
+6479
+6479
+6790
+5604
+5717
 5105
 4402
 538
@@ -4219,6 +4172,30 @@ Lieu de travail
 3862
 5312
 
+34
+
+Lieu de travail
+
+Fislisbach
+Flaach
+Fläsch
+Flawil
+*
+Flerden
+Fleurier
+Flims
+Flüelen
+Flühli
+Flumenthal
+Flums
+Flurlingen
+Fontainemelon
+Fontaines (NE)
+A * Fontaines/Les Loges
+Fontenais
+Forel (Lavaux)
+Founex
+*
 Frasco
 Frasnacht
 Fraubrunnen
@@ -4234,14 +4211,45 @@ Frick
 Froideville
 Frutigen
 Ftan
+*
 Fuldera
 Fulenbach
 Full-Reuenthal
 Füllinsdorf
 Fully
+*
 Furna
+*
 Fusio
 
+Personnel fédéral
+
+Zone
+1989
+
+Commune
+No
+
+Lieu de travail
+
+4
+0
+0
+3
+2
+0
+2
+0
+1
+0
+1
+3
+0
+0
+1
+1
+1
+3
 1
 2
 2
@@ -4265,44 +4273,24 @@ Fusio
 2
 4
 
-Gächlingen
-Gachnang
-Gadmen
-Gais
-Gaiserwald
-Galgenen
-Galmiz
-Gals
-Gampel
-Gampelen
-Gams
-Gandria
-Gandria/Cantine
-Gansingen
-Ganterschwil
-Gebenstorf
-Gelfingen
-Gelterfingen
-
-0
-0
-2
-1
-5
-1
-0
-0
-0
-1
-0
-2
-2
-0
-0
-2
-0
-1
-
+2901
+4571
+781
+3022
+3442
+1342
+2259
+494
+6107
+495
+3272
+5184
+5184
+4164
+3403
+4029
+1027
+865
 2846
 2474
 5252
@@ -4326,25 +4314,43 @@ Gelterfingen
 2294
 5857
 5428
-5719
-5073
-4165
-1055
-1403
-5005
-2197
-5720
-5721
-1609
-58
-6714
-6060
-5006
-3213
-3333
-5484
-3334
 
+Gächlingen
+0
+Gachnang
+0
+Gadmen
+2
+Gais
+1
+Gaiserwald
+5
+Galgenen
+1
+Galmiz
+0
+Gals
+0
+Gampel
+0
+Gampelen
+1
+Gams
+0
+Gandria
+2
+Gandria/Cantine
+2
+Gansingen
+0
+Ganterschwil
+0
+Gebenstorf
+2
+Gelfingen
+0
+Gelterfingen
+1
 Gelterkinden
 3
 Gempen
@@ -4358,8 +4364,8 @@ Les Genevez (JU)
 0
 Genolier
 0
-Genthod
 8
+Genthod
 Gentilino
 3
 Gerlafingen
@@ -4390,68 +4396,6 @@ Gilly
 0
 Gimel
 1
-Gingins
-0
-Giornico
-0
-Gipf-Oberfrick
-0
-Gisikon
-1
-Giswil
-1
-Giubiasco
-4
-Givisiez
-5
-Givrins
-0
-Gland
-6
-Glarus
-1
-Glattfelden
-1
-Glovelier
-0
-Gluringen
-2
-Gnosca
-1
-Goldach
-3
-Goldingen
-0
-Gollion
-1
-Gommiswald
-0
-
-2901
-4571
-781
-3022
-3442
-1342
-2259
-494
-6107
-495
-3272
-5184
-5184
-4164
-3403
-4029
-1027
-865
-
-*
-
-*
-
-*
-*
 
 A
 
@@ -4459,16 +4403,12 @@ A
 
 *
 
-*
-
 Zone
 1989
-
-35
 
 172.220.111.31
 
-Personnel fédéral
+Personnel de la Confédération – O du DFF
 
 Commune
 No
@@ -4486,6 +4426,24 @@ Lieu de travail
 Zone
 1989
 
+5719
+5073
+4165
+1055
+1403
+5005
+2197
+5720
+5721
+1609
+58
+6714
+6060
+5006
+3213
+3333
+5484
+3334
 326
 3102
 4135
@@ -4509,25 +4467,25 @@ Zone
 6792
 5561
 694
-5605
-2134
-2328
-2198
-5818
-4006
-5187
-6176
-194
-646
-2546
-6177
-1056
-5109
-2576
-6237
-6263
-2617
 
+Gingins
+Giornico
+Gipf-Oberfrick
+Gisikon
+Giswil
+Giubiasco
+Givisiez
+Givrins
+Gland
+Glarus
+Glattfelden
+Glovelier
+Gluringen
+Gnosca
+Goldach
+Goldingen
+Gollion
+Gommiswald
 Gondiswil
 Gonten
 Gontenschwil
@@ -4551,25 +4509,25 @@ Grandcour
 Grandfontaine
 Grandson
 Grandval
-Grandvaux
-Grandvillard
-Granges (Veveyse)
-Granges-Paccot
-Granges-près-Marmand
-Gränichen
-Gravesano
-Greich
-Greifensee
-Grellingen
-Grenchen
-Grengiols
-Greppen
-Gresso
-Gretzenbach
-Grimentz
-Grimisuat
-Grindel
 
+0
+0
+0
+1
+1
+4
+5
+0
+6
+1
+1
+0
+2
+1
+3
+0
+1
+0
 1
 0
 0
@@ -4593,25 +4551,25 @@ Grindel
 0
 1
 1
-3
-0
-0
-5
-0
-4
-2
-2
-4
-1
-5
-0
-0
-1
-1
-3
-2
-0
 
+5605
+2134
+2328
+2198
+5818
+4006
+5187
+6176
+194
+646
+2546
+6177
+1056
+5109
+2576
+6237
+6263
+2617
 576
 2200
 6238
@@ -4635,39 +4593,24 @@ Grindel
 2547
 4554
 
-6
-4
-0
-0
-2
-0
-2
-1
-0
-1
-0
-1
-4
-3
-3
-2
-1
-1
-0
-1
-1
-3
-
-2578
-1087
-2262
-1209
-867
-782
-6108
-4656
-6624
-
+Grandvaux
+Grandvillard
+Granges (Veveyse)
+Granges-Paccot
+Granges-près-Marmand
+Gränichen
+Gravesano
+Greich
+Greifensee
+Grellingen
+Grenchen
+Grengiols
+Greppen
+Gresso
+Gretzenbach
+Grimentz
+Grimisuat
+Grindel
 Grindelwald
 Grolley
 Grône
@@ -4691,6 +4634,92 @@ Gündlischwand
 Günsberg
 Guntershausen
 bei Aadorf
+
+3
+0
+0
+5
+0
+4
+2
+2
+4
+1
+5
+0
+0
+1
+1
+3
+2
+0
+6
+4
+0
+0
+2
+0
+2
+1
+0
+1
+0
+1
+4
+3
+3
+2
+1
+1
+0
+1
+1
+3
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+
+35
+
+172.220.111.31
+
+Personnel fédéral
+
+Commune
+No
+
+Lieu de travail
+
+Zone
+1989
+
+Commune
+No
+
+Lieu de travail
+
+Zone
+1989
+
+2578
+1087
+2262
+1209
+867
+782
+6108
+4656
+6624
+
 Gunzgen
 Gunzwil
 Gurmels
@@ -4711,88 +4740,6 @@ Gy
 0
 4
 
-579
-220
-2579
-3201
-4068
-3941
-2971
-2971
-
-Habkern
-Hagenbuch
-Hägendorf
-Häggenschwil
-Hägglingen
-Haldenstein
-Hallau
-A * Hallau-Wunderklingen
-
-2
-0
-3
-0
-1
-1
-1
-2
-
-36
-
-*
-
-*
-
-*
-
-*
-
-*
-
-172.220.111.31
-
-Personnel de la Confédération - O du DFF
-
-Commune
-No
-
-Lieu de travail
-
-Zone
-1989
-
-Commune
-No
-
-Lieu de travail
-
-Zone
-1989
-
-4197
-2520
-1028
-2402
-1005
-406
-1610
-783
-1611
-4487
-4
-4100
-2281
-6454
-2137
-6481
-5
-4416
-3032
-927
-928
-977
-407
 2296
 4251
 3372
@@ -4811,91 +4758,6 @@ Zone
 4069
 152
 4166
-
-Hallwil
-Halten
-Hämikon
-Härkingen
-Hasle (LU)
-Hasle bei Burgdorf
-Haslen
-Hasliberg
-Hätzingen
-Hauptwil
-Hausen am Albis
-Hausen bei Brugg
-Haut-Vully
-Hauterive
-Hauteville
-Les Hauts-Geneveys
-Hedingen
-Hefenhofen
-Heiden
-Heiligenschwendi
-Heimberg
-Heimenhausen
-Heimiswil
-Heitenried
-Hellikon
-Hemberg
-Hemmental
-Hendschiken
-Henggart
-Herbetswil
-Herbligen
-Herdern
-Hérémence
-Hérémence seulement
-Hergiswil (NW)
-Hergiswil bei Willisau
-Herisau
-Hermance
-Hermetschwil-Staffeln
-Herrliberg
-Herznach
-
-0
-0
-0
-1
-1
-1
-0
-3
-0
-0
-1
-3
-0
-5
-0
-0
-1
-0
-2
-3
-5
-1
-0
-0
-0
-1
-0
-0
-2
-0
-1
-0
-0
-3
-2
-1
-3
-4
-0
-6
-0
-
 979
 221
 436
@@ -4919,25 +4781,25 @@ Herznach
 1032
 4492
 4199
-2425
-2886
-4136
-931
-153
-4816
-133
-60
-4421
-4167
-2523
-1058
-1210
-2548
-4937
-32
-3002
-1703
 
+Heitenried
+Hellikon
+Hemberg
+Hemmental
+Hendschiken
+Henggart
+Herbetswil
+Herbligen
+Herdern
+Hérémence
+Hérémence seulement
+Hergiswil (NW)
+Hergiswil bei Willisau
+Herisau
+Hermance
+Hermetschwil-Staffeln
+Herrliberg
+Herznach
 Herzogenbuchsee
 Hettlingen
 La Heutte
@@ -4961,25 +4823,25 @@ Hofstetten bei Brienz
 Hohenrain
 Hohentannen
 Holderbank (AG)
-Holderbank (SO)
-Hölstein
-Holziken
-Homberg
-Hombrechtikon
-Homburg
-Horgen
-Höri
-Horn
-Hornussen
-Horriwil
-Horw
-Hospental
-Hubersdorf
-Hugelshofen
-Humlikon
-Hundwil
-Hünenberg
 
+0
+0
+1
+0
+0
+2
+0
+1
+0
+0
+3
+2
+1
+3
+4
+0
+6
+0
 3
 1
 0
@@ -5003,6 +4865,176 @@ Hünenberg
 0
 0
 0
+
+579
+220
+2579
+3201
+4068
+3941
+2971
+2971
+4197
+2520
+1028
+2402
+1005
+406
+1610
+783
+1611
+4487
+4
+4100
+2281
+6454
+2137
+6481
+5
+4416
+3032
+927
+928
+977
+407
+
+36
+
+Habkern
+Hagenbuch
+Hägendorf
+Häggenschwil
+Hägglingen
+Haldenstein
+Hallau
+A * Hallau-Wunderklingen
+Hallwil
+Halten
+Hämikon
+Härkingen
+Hasle (LU)
+Hasle bei Burgdorf
+Haslen
+Hasliberg
+Hätzingen
+Hauptwil
+Hausen am Albis
+Hausen bei Brugg
+Haut-Vully
+Hauterive
+Hauteville
+Les Hauts-Geneveys
+Hedingen
+Hefenhofen
+Heiden
+Heiligenschwendi
+Heimberg
+Heimenhausen
+Heimiswil
+
+2
+0
+3
+0
+1
+1
+1
+2
+0
+0
+0
+1
+1
+1
+0
+3
+0
+0
+1
+3
+0
+5
+0
+0
+1
+0
+2
+3
+5
+1
+0
+
+A
+
+*
+
+172.220.111.31
+
+Personnel de la Confédération – O du DFF
+
+Commune
+No
+
+Lieu de travail
+
+Zone
+1989
+
+Commune
+No
+
+2425
+2886
+4136
+931
+153
+4816
+133
+60
+4421
+4167
+2523
+1058
+1210
+2548
+4937
+32
+3002
+1703
+61
+4200
+134
+87
+4583
+954
+4821
+
+Holderbank (SO)
+Hölstein
+Holziken
+Homberg
+Hombrechtikon
+Homburg
+Horgen
+Höri
+Horn
+Hornussen
+Horriwil
+Horw
+Hospental
+Hubersdorf
+Hugelshofen
+Humlikon
+Hundwil
+Hünenberg
+Hüntwangen
+Hunzenschwil
+Hütten
+Hüttikon
+Hüttlingen
+Huttwil
+Hüttwilen
+
 0
 0
 0
@@ -5021,12 +5053,200 @@ Hünenberg
 0
 0
 3
+0
+0
+0
+0
+0
+1
+0
+
+5111
+1033
+739
+5284
+582
+1211
+6134
+5486
+5009
+2849
+362
+
+A * Intragna/Rasa/Verdasio
+Inwil
+Ipsach
+Iragna
+Iseltwald
+Isenthal
+Isérables
+L’Isle
+Isone
+Itingen
+Ittigen
+
+1
+0
+5
+0
+1
+0
+1
+0
+0
+3
+13
+
+2138
+540
+3863
+3952
+738
+3335
+4071
+5885
+3405
+2081
+5585
+6626
+
+Jaun
+Jegenstorf
+Jenaz
+Jenins
+Jens
+Jona
+Jonen
+Jongny
+Jonschwil
+La Joux (FR)
+Jouxtens-Mézery
+Jussy
+
+3
+3
+0
+0
+1
+5
+1
+3
+0
+1
+4
+4
+
+Icogne
+Igis
+Igis/Landquart
+Ilanz
+Illgau
+Illighausen
+Illnau-Effretikon
+Indemini
+Ingenbohl
+Inkwil
+Innerferrera
+Innertkirchen
+Ins
+Interlaken
+Intragna
+
+0
+0
+2
+2
+0
+0
+7
+2
+2
+1
+4
+2
+1
+4
+0
+
+4252
+4308
+4169
+304
+3313
+4871
+564
+565
+2850
+2580
+6
+305
+869
+870
+411
+1404
+
+Kaiseraugst
+Kaiserstuhl
+Kaisten
+Kallnach
+Kaltbrunn
+Kaltenbach
+Kandergrund
+Kandersteg
+Känerkinden
+Kappel (SO)
+Kappel am Albis
+Kappelen
+Kaufdorf
+Kehrsatz
+Kernenried
+Kerns
+
+3
+0
+0
+0
+0
+1
+2
+5
+0
+3
+0
+1
+1
+9
+0
+1
+
+6239
+3942
+3942
+3574
+1363
+4661
+174
+5110
+1364
+980
+3706
+784
+496
+581
+5111
+
+*
 
 A
 
 *
 
 *
+
+Lieu de travail
+
+Zone
+1989
 
 37
 
@@ -5050,67 +5270,6 @@ Lieu de travail
 Zone
 1989
 
-61
-4200
-134
-87
-4583
-954
-4821
-
-Hüntwangen
-Hunzenschwil
-Hütten
-Hüttikon
-Hüttlingen
-Huttwil
-Hüttwilen
-
-0
-0
-0
-0
-0
-1
-0
-
-4071
-5885
-3405
-2081
-5585
-6626
-
-Jonen
-Jongny
-Jonschwil
-La Joux (FR)
-Jouxtens-Mézery
-Jussy
-
-1
-3
-0
-1
-4
-4
-
-4252
-4308
-4169
-304
-3313
-4871
-564
-565
-2850
-2580
-6
-305
-869
-870
-411
-1404
 2265
 4426
 2403
@@ -5129,195 +5288,6 @@ Jussy
 328
 2619
 4309
-
-Kaiseraugst
-Kaiserstuhl
-Kaisten
-Kallnach
-Kaltbrunn
-Kaltenbach
-Kandergrund
-Kandersteg
-Känerkinden
-Kappel (SO)
-Kappel am Albis
-Kappelen
-Kaufdorf
-Kehrsatz
-Kernenried
-Kerns
-Kerzers
-Kesswil
-Kestenholz
-Kienberg
-Kiesen
-Kilchberg (ZH)
-Killwangen
-Kippel
-Kirchberg (BE)
-Kirchberg (SG)
-Kirchdorf (BE)
-Kirchenthurnen
-Kirchleerau
-Kirchlindach
-Kleinandelfingen
-Kleindietwil
-Kleinlützel
-Klingnau
-
-3
-0
-0
-0
-0
-1
-2
-5
-0
-3
-0
-1
-1
-9
-0
-1
-4
-0
-0
-0
-1
-8
-5
-2
-2
-2
-0
-1
-0
-7
-0
-1
-0
-1
-
-6239
-3942
-3942
-3574
-1363
-4661
-174
-5110
-1364
-980
-3706
-784
-496
-581
-5111
-5111
-1033
-739
-5284
-582
-1211
-6134
-5486
-5009
-2849
-362
-2138
-540
-3863
-3952
-738
-3335
-
-38
-
-Icogne
-Igis
-A Igis/Landquart
-Ilanz
-Illgau
-Illighausen
-Illnau-Effretikon
-*
-Indemini
-Ingenbohl
-Inkwil
-*
-Innerferrera
-Innertkirchen
-Ins
-Interlaken
-Intragna
-A * Intragna/Rasa/Verdasio
-Inwil
-Ipsach
-Iragna
-Iseltwald
-Isenthal
-Isérables
-L’Isle
-Isone
-Itingen
-Ittigen
-Jaun
-Jegenstorf
-Jenaz
-Jenins
-Jens
-Jona
-
-0
-0
-2
-2
-0
-0
-7
-2
-2
-1
-4
-2
-1
-4
-0
-1
-0
-5
-0
-1
-0
-1
-0
-0
-3
-13
-3
-3
-0
-0
-1
-5
-
-172.220.111.31
-
-Personnel de la Confédération - O du DFF
-
-Commune
-No
-
-Lieu de travail
-
-Zone
-1989
-
-Commune
-No
-
 3871
 62
 7
@@ -5341,15 +5311,25 @@ No
 4671
 666
 2525
-1059
-3354
-3882
-4031
-154
-1331
-4008
-2453
 
+Kerzers
+Kesswil
+Kestenholz
+Kienberg
+Kiesen
+Kilchberg (ZH)
+Killwangen
+Kippel
+Kirchberg (BE)
+Kirchberg (SG)
+Kirchdorf (BE)
+Kirchenthurnen
+Kirchleerau
+Kirchlindach
+Kleinandelfingen
+Kleindietwil
+Kleinlützel
+Klingnau
 Klosters-Serneus
 Kloten
 Knonau
@@ -5373,15 +5353,25 @@ Krauchthal
 Kreuzlingen
 Kriechenwil
 Kriegstetten
-Kriens
-Krummenau
-Küblis
-Künten
-Küsnacht (ZH)
-Küssnacht am Rigi
-Küttigen
-Kyburg-Buchegg
 
+4
+0
+0
+0
+1
+8
+5
+2
+2
+2
+0
+1
+0
+7
+0
+1
+0
+1
 4
 10
 0
@@ -5405,6 +5395,25 @@ Kyburg-Buchegg
 5
 1
 0
+
+1059
+3354
+3882
+4031
+154
+1331
+4008
+2453
+
+Kriens
+Krummenau
+Küblis
+Künten
+Küsnacht (ZH)
+Küssnacht am Rigi
+Küttigen
+Kyburg-Buchegg
+
 8
 1
 0
@@ -5414,26 +5423,15 @@ Kyburg-Buchegg
 4
 0
 
-Laax
-Lachen
-Laconnex
-Ladir
-Lajoux (JU)
-Lalden
-Lamboing
-Lamone
-Lampenberg
-
-1
-1
-4
-2
-0
-0
-0
-2
-0
-
+3575
+1344
+6627
+3576
+6750
+6286
+722
+5189
+2887
 6628
 6455
 613
@@ -5457,48 +5455,17 @@ Lampenberg
 667
 2426
 903
-5586
-2828
-584
-584
-584
-5112
-5406
-5406
-5637
-3743
-6061
-4311
-4137
-330
-585
-4312
-387
-792
 
-3575
-1344
-6627
-3576
-6750
-6286
-722
-5189
-2887
-
-A
-B
-C
-D
-E
-F
-G
-H
-
+Laax
+Lachen
+Laconnex
 *
-
-Lieu de travail
-
+Ladir
+Lajoux (JU)
+Lalden
+Lamboing
+Lamone
+Lampenberg
 Lancy
 Le Landeron
 Landiswil
@@ -5523,29 +5490,16 @@ Laufenburg
 Laupen
 Laupersdorf
 Lauperswil
-Lausanne
-Lausen
-Lauterbrunnen
-A Lauterbrunnen-Mürren
-B Lauterbrunnen-Wengen
-Lavertezzo
-Lavey-Morcles
-A * Lavey/Morcles seul
-Lavigny
-*
-Lavin
-Lax
-Leibstadt
-Leimbach (AG)
-Leimiswil
-Leissigen
-Lengnau (AG)
-Lengnau (BE)
-Lenk
 
-Zone
-1989
-
+1
+1
+4
+2
+0
+0
+0
+2
+0
 13
 1
 1
@@ -5569,32 +5523,43 @@ Zone
 2
 0
 1
-13
-5
-3
-6
-6
-0
-3
-5
-0
-2
-1
-0
-0
-1
-1
-1
-4
-6
 
-39
+38
+
+A
+B
+C
+D
+E
+F
+G
+H
 
 172.220.111.31
+
+Personnel de la Confédération – O du DFF
 
 Commune
 No
 
+5586
+2828
+584
+584
+584
+5112
+5406
+5406
+5637
+3743
+6061
+4311
+4137
+330
+585
+4312
+387
+792
 6240
 2202
 4201
@@ -5617,29 +5582,28 @@ No
 5253
 542
 176
-614
-5315
-1613
-1060
-5113
-6436
-5285
-3707
-2917
-2526
-2903
-4738
-2551
-5638
-5190
-5115
-3821
-2493
-
-40
 
 Lieu de travail
 
+Lausanne
+Lausen
+Lauterbrunnen
+A Lauterbrunnen-Mürren
+B Lauterbrunnen-Wengen
+Lavertezzo
+Lavey-Morcles
+A * Lavey/Morcles seul
+Lavigny
+*
+Lavin
+Lax
+Leibstadt
+Leimbach (AG)
+Leimiswil
+Leissigen
+Lengnau (AG)
+Lengnau (BE)
+Lenk
 Lens
 Lentigny
 Lenzburg
@@ -5663,28 +5627,6 @@ Lignières
 Ligornetto
 Limpach
 Lindau
-Linden
-*
-Linescio
-Linthal
-A Littau/Reussbühl
-Locarno
-Le Locle
-Lodrino
-*
-Lohn (GR)
-Lohn (SH)
-Lohn (SO)
-Löhningen
-Lommis
-Lommiswil
-Lonay
-Lopagno
-Losone
-Lostallo
-Lostorf
-
-Personnel fédéral
 
 Zone
 1989
@@ -5692,6 +5634,24 @@ Zone
 Commune
 No
 
+13
+5
+3
+6
+6
+0
+3
+5
+0
+2
+1
+0
+0
+1
+1
+1
+4
+6
 1
 0
 2
@@ -5710,6 +5670,24 @@ No
 2
 2
 
+614
+5315
+1613
+1060
+5113
+6436
+5285
+3707
+2917
+2526
+2903
+4738
+2551
+5638
+5190
+5115
+3821
+2493
 331
 3842
 5675
@@ -5733,52 +5711,36 @@ No
 2527
 2455
 1135
-3393
-5606
-586
-955
-3033
-3891
-1061
-306
-415
 
 3
 0
 1
 1
 0
-1
-1
-1
-8
-8
-6
-2
-3
-0
-1
-0
-0
-1
-4
-1
-5
-0
-3
-
-332
-3783
-5116
-4253
-4032
-5317
-5193
-3953
 
 Lieu de travail
 
+Linden
+Linescio
+Linthal
+A Littau/Reussbühl
+Locarno
+Le Locle
+Lodrino
+*
+Lohn (GR)
+Lohn (SH)
+Lohn (SO)
+Löhningen
+Lommis
+Lommiswil
+Lonay
+Lopagno
+Losone
+Lostallo
+Lostorf
 Lotzwil
+*
 Lü
 Lucens
 Luchsingen
@@ -5801,29 +5763,29 @@ Lussy-sur-Morges
 Luterbach
 Lüterkofen-Ichertswil
 Luthern
-Lütisburg
-Lutry
-Lütschental
-Lützelflüh
-Lutzenberg
-Luzein
-Luzern
-Lyss
-Lyssach
 *
-
-Madiswil
-Madulain
-Magadino
-Magden
-Mägenwil
-Maggia
-Magliaso
-Maienfeld
 
 Zone
 1989
 
+1
+1
+1
+8
+8
+6
+2
+3
+0
+1
+0
+0
+1
+4
+1
+5
+0
+3
 2
 4
 1
@@ -5847,6 +5809,44 @@ Zone
 3
 0
 0
+
+39
+
+172.220.111.31
+
+Personnel fédéral
+
+Commune
+No
+
+Lieu de travail
+
+Zone
+1989
+
+Commune
+No
+
+3393
+5606
+586
+955
+3033
+3891
+1061
+306
+415
+
+Lütisburg
+Lutry
+Lütschental
+Lützelflüh
+Lutzenberg
+Luzein
+Luzern
+Lyss
+Lyssach
+
 0
 8
 1
@@ -5856,22 +5856,15 @@ Zone
 8
 6
 0
-1
-3
-1
-0
-0
-0
-1
-1
 
-172.220.111.31
-
-Personnel de la Confédération - O du DFF
-
-Commune
-No
-
+332
+3783
+5116
+4253
+4032
+5317
+5193
+3953
 2853
 3926
 3954
@@ -5895,6 +5888,71 @@ No
 6137
 6178
 8
+
+Madiswil
+Madulain
+Magadino
+Magden
+Mägenwil
+Maggia
+Magliaso
+Maienfeld
+Maisprach
+Maladers
+Malans
+Malix
+Malleray
+Malters
+Malvaglia
+Männedorf
+Mannens-Grandsivaz
+Manno
+Marbach (LU)
+Marbach (SG)
+Marin-Epagnier
+Marly
+Marmorera
+Maroggia
+Marsens
+Märstetten
+Marthalen
+Martigny
+Martigny-Combe
+Martisberg
+Maschwanden
+
+1
+3
+1
+0
+0
+0
+1
+1
+0
+0
+0
+0
+1
+2
+0
+5
+0
+2
+0
+0
+5
+5
+2
+0
+0
+0
+0
+3
+0
+2
+0
+
 6085
 5196
 6215
@@ -5913,103 +5971,6 @@ No
 5011
 3983
 3983
-
-Lieu de travail
-
-Maisprach
-Maladers
-Malans
-Malix
-Malleray
-Malters
-Malvaglia
-Männedorf
-Mannens-Grandsivaz
-Manno
-Marbach (LU)
-Marbach (SG)
-Marin-Epagnier
-Marly
-*
-Marmorera
-Maroggia
-Marsens
-Märstetten
-Marthalen
-Martigny
-Martigny-Combe
-*
-Martisberg
-Maschwanden
-*
-Mase
-Massagno
-Massongex
-Massonnens
-Mastrils
-Mathod
-*
-Mathon
-Matran
-Matt
-Matten bei Interlaken
-Mattstetten
-Matzendorf
-Matzingen
-Mauensee
-Maur
-Medeglia
-Medel (Lucmagn)
-A * Medel (Lucmagn) Platta
-
-Zone
-1989
-
-Commune
-No
-
-0
-0
-0
-0
-1
-2
-0
-5
-0
-2
-0
-0
-5
-5
-2
-0
-0
-0
-0
-3
-0
-2
-0
-2
-8
-1
-1
-0
-0
-2
-2
-0
-4
-3
-0
-0
-0
-4
-0
-2
-3
-
 3692
 1063
 1064
@@ -6033,6 +5994,114 @@ No
 4234
 2936
 6715
+
+40
+
+*
+
+*
+
+*
+
+Lieu de travail
+
+Mase
+Massagno
+Massongex
+Massonnens
+Mastrils
+Mathod
+*
+Mathon
+Matran
+Matt
+Matten bei Interlaken
+Mattstetten
+Matzendorf
+Matzingen
+Mauensee
+Maur
+Medeglia
+Medel (Lucmagn)
+A * Medel (Lucmagn) Platta
+*
+Medels im Rheinwald
+Meggen
+Meierskappel
+Meikirch
+Meilen
+Meinier
+Meinisberg
+Meiringen
+Meisterschwanden
+Melano
+Melchnau
+Melide
+Mellingen
+Mels
+Meltingen
+Mendrisio
+Menziken
+Menzingen
+Menznau
+*
+Menzonio
+Merenschwand
+Merishausen
+Mervelier
+
+Zone
+1989
+
+2
+8
+1
+1
+0
+0
+2
+2
+0
+4
+3
+0
+0
+0
+4
+0
+2
+3
+3
+6
+1
+6
+6
+9
+1
+4
+0
+0
+1
+2
+1
+1
+0
+4
+2
+2
+0
+2
+0
+0
+0
+
+172.220.111.31
+
+Personnel de la Confédération – O du DFF
+
+Commune
+No
+
 741
 3822
 3822
@@ -6051,108 +6120,6 @@ No
 5723
 5118
 615
-
-Lieu de travail
-
-Zone
-1989
-
-*
-
-Medels im Rheinwald
-3
-Meggen
-6
-Meierskappel
-1
-Meikirch
-6
-Meilen
-6
-Meinier
-9
-Meinisberg
-1
-Meiringen
-4
-Meisterschwanden
-0
-Melano
-0
-Melchnau
-1
-Melide
-2
-Mellingen
-1
-Mels
-1
-Meltingen
-0
-Mendrisio
-4
-Menziken
-2
-Menzingen
-2
-Menznau
-0
-*
-Menzonio
-2
-Merenschwand
-0
-Merishausen
-0
-Mervelier
-0
-Merzligen
-1
-Mesocco
-0
-A * Mesocco/San Bernardino 3
-Messen
-0
-Mettmenstetten
-1
-Metzerlen
-1
-Mex (VD)
-1
-Meyriez
-0
-Meyrin
-13
-Mézières (FR)
-0
-Mézières (VD)
-1
-Mezzovico-Vira
-0
-Middes
-0
-Miécourt
-0
-Miège
-0
-Mies
-3
-Minusio
-8
-Mirchel
-1
-
-41
-
-172.220.111.31
-
-Personnel fédéral
-
-Commune
-No
-
-Lieu de travail
-
 2272
 1616
 3406
@@ -6176,6 +6143,101 @@ Lieu de travail
 2032
 6751
 4106
+
+Lieu de travail
+
+Zone
+1989
+
+Merzligen
+1
+Mesocco
+0
+A * Mesocco/San Bernardino 3
+Messen
+0
+Mettmenstetten
+1
+Metzerlen
+1
+Mex (VD)
+1
+0
+Meyriez
+Meyrin
+13
+Mézières (FR)
+0
+1
+Mézières (VD)
+Mezzovico-Vira
+0
+Middes
+0
+Miécourt
+0
+Miège
+0
+Mies
+3
+Minusio
+8
+Mirchel
+1
+Misery
+0
+Mitlödi
+0
+Mogelsberg
+0
+Möhlin
+2
+Mollens (VS)
+0
+Mollis
+1
+*
+Mon
+2
+Mönchaltorf
+2
+Le Mont-sur-Lausanne 8
+Mont-sur-Rolle
+1
+2
+Montagnola
+Montagny-la-Ville
+0
+Montagny-les-Monts
+0
+Montagny-près-Yverdon 1
+Montana
+2
+A Montana-Station
+6
+B Montana-Village
+6
+Montcherand
+0
+Monte Carasso
+4
+Monteggio
+0
+Montet (Broye)
+0
+Montfaucon
+0
+Mönthal
+0
+
+Commune
+No
+
+Lieu de travail
+
+Zone
+1989
+
 6153
 6482
 5792
@@ -6194,108 +6256,6 @@ Lieu de travail
 3596
 2143
 5527
-
-Misery
-0
-Mitlödi
-0
-Mogelsberg
-0
-Möhlin
-2
-Mollens (VS)
-0
-Mollis
-1
-Mon
-2
-Mönchaltorf
-2
-Le Mont-sur-Lausanne 8
-Mont-sur-Rolle
-1
-Montagnola
-2
-Montagny-la-Ville
-0
-Montagny-les-Monts
-0
-Montagny-près-Yverdon 1
-Montana
-2
-Montana-Station
-6
-Montana-Village
-6
-Montcherand
-0
-Monte Carasso
-4
-Monteggio
-0
-Montet (Broye)
-0
-Montfaucon
-0
-Mönthal
-0
-Monthey
-3
-Montmollin
-0
-Montpreveyres
-1
-Montreux
-8
-Montricher
-0
-Montsevelier
-0
-Moosleerau
-0
-Moosseedorf
-7
-Morbio Inferiore
-4
-Morbio Superiore
-1
-Morcote
-0
-Mörel
-1
-Morges
-7
-Mörigen
-2
-Möriken-Wildegg
-2
-Morissen
-2
-Morlon
-0
-Morrens (VD)
-2
-
-42
-
-*
-
-A
-B
-
-*
-
-Zone
-1989
-
-Commune
-No
-
-Lieu de travail
-
-Zone
-1989
-
 1366
 3214
 3394
@@ -6318,6 +6278,24 @@ Zone
 4255
 546
 
+Monthey
+Montmollin
+Montpreveyres
+Montreux
+Montricher
+Montsevelier
+Moosleerau
+Moosseedorf
+Morbio Inferiore
+Morbio Superiore
+Morcote
+Mörel
+Morges
+Mörigen
+Möriken-Wildegg
+Morissen
+Morlon
+Morrens (VD)
 Morschach
 Mörschwil
 Mosnang
@@ -6341,25 +6319,25 @@ Mumpf
 Münchenbuchsee/
 Zollikofen Station
 Münchenbuchsee
-Münchenstein
-Münchenwiler
-Münchringen
-Münchwilen (AG)
-Münchwilen (TG)
-Mund
-Münsingen
-Münster (VS)
-Muntelier
-Müntschemier
-Muolen
-Muotathal
-Muotathal/Bisistal
-Muralto
-Murgenthal
-Muri (AG)
-Muri bei Bern
-Muriaux
 
+3
+0
+1
+8
+0
+0
+0
+7
+4
+1
+0
+1
+7
+2
+2
+2
+0
+2
 0
 2
 1
@@ -6383,6 +6361,38 @@ Muriaux
 12
 
 546
+
+*
+
+*
+
+*
+
+*
+
+A
+
+8
+
+41
+
+172.220.111.31
+
+Personnel fédéral
+
+Commune
+No
+
+Lieu de travail
+
+Zone
+1989
+
+Commune
+No
+
+Lieu de travail
+
 2810
 669
 547
@@ -6401,18 +6411,38 @@ Muriaux
 4236
 356
 6753
+2034
+2275
+3843
+3503
+2811
+5205
 
-*
+Münchenstein
+Münchenwiler
+Münchringen
+Münchwilen (AG)
+Münchwilen (TG)
+Mund
+Münsingen
+Münster (VS)
+Muntelier
+Müntschemier
+Muolen
+Muotathal
+Muotathal/Bisistal
+Muralto
+Murgenthal
+Muri (AG)
+Muri bei Bern
+Muriaux
+Murist
+Murten
+Müstair
+Mutten
+Muttenz
+Muzzano
 
-*
-
-*
-
-A
-
-A
-
-8
 12
 1
 0
@@ -6431,38 +6461,6 @@ A
 2
 10
 0
-
-172.220.111.31
-
-Personnel de la Confédération - O du DFF
-
-Commune
-No
-
-Lieu de travail
-
-Zone
-1989
-
-Commune
-No
-
-Lieu de travail
-
-2034
-2275
-3843
-3503
-2811
-5205
-
-Murist
-Murten
-Müstair
-Mutten
-Muttenz
-Muzzano
-
 0
 5
 4
@@ -6486,24 +6484,6 @@ Nesslau
 Netstal
 Neuchâtel
 Neudorf
-Neuendorf
-Neuenegg
-Neuenegg-Thörishaus
-Neuenhof
-Neuenkirch
-Neuhausen am Rheinfall
-Neuheim
-Neukirch an der Thur
-Neunkirch
-La Neuveville
-Neyruz (FR)
-Nidau
-Niederbipp
-Niederbuchsiten
-Niederbüren
-Niederdorf
-Niedererlinsbach
-Niedergesteln
 
 0
 4
@@ -6521,25 +6501,25 @@ Niedergesteln
 0
 7
 0
-0
-3
-5
-6
-0
-5
-3
-0
-0
-3
-2
-8
-2
-0
-0
-0
-2
-0
 
+2404
+670
+670
+4034
+1093
+2937
+1705
+4498
+2904
+723
+2211
+743
+981
+2405
+3422
+2891
+2494
+6198
 89
 2495
 90
@@ -6563,14 +6543,42 @@ Niedergesteln
 2213
 1094
 5207
-5260
-5408
-3693
-2478
-2621
-64
-5724
 
+Neuendorf
+0
+Neuenegg
+3
+Neuenegg-Thörishaus
+5
+Neuenhof
+6
+Neuenkirch
+0
+Neuhausen am Rheinfall 5
+Neuheim
+3
+Neukirch an der Thur
+0
+Neunkirch
+0
+La Neuveville
+3
+Neyruz (FR)
+2
+Nidau
+8
+Niederbipp
+2
+Niederbuchsiten
+0
+Niederbüren
+0
+Niederdorf
+0
+Niedererlinsbach
+2
+Niedergesteln
+0
 Niederglatt
 4
 Niedergösgen
@@ -6616,20 +6624,6 @@ Nottwil
 2
 Novaggio
 1
-Novazzano
-1
-Noville
-1
-Nufenen
-3
-Nuglar-St. Pantaleon
-0
-Nunningen
-1
-Nürensdorf
-4
-Nyon
-9
 
 1619
 6007
@@ -6647,24 +6641,10 @@ Nyon
 1620
 6458
 1092
-2404
-670
-670
-4034
-1093
-2937
-1705
-4498
-2904
-723
-2211
-743
-981
-2405
-3422
-2891
-2494
-6198
+
+42
+
+A
 
 *
 *
@@ -6674,80 +6654,52 @@ B
 
 A
 
-1706
-357
-983
-4108
-2406
-3424
-418
-619
-2892
-1508
-
 *
-
-*
-
-Oberägeri
-Oberbalm
-Oberbipp
-Oberbözberg
-Oberbuchsiten
-Oberbüren
-Oberburg
-Oberdiessbach
-Oberdorf (BL)
-Oberdorf (NW)
 
 Zone
 1989
 
-1
-1
-1
-0
-1
-1
-3
-1
-1
-0
-
-43
-
 172.220.111.31
 
-Personnel fédéral
+Personnel de la Confédération – O du DFF
 
 Commune
 No
 
 Lieu de travail
 
-2553
-3111
-4036
-65
-6112
-245
-4010
-2496
-4109
-2528
-6065
-92
-2497
-2972
-3375
-4173
-934
-1368
-1095
-4140
-935
-4073
-4256
+Zone
+1989
+
+Commune
+No
+
+Lieu de travail
+
+5260
+5408
+3693
+2478
+2621
+64
+5724
+
+Novazzano
+Noville
+Nufenen
+Nuglar-St. Pantaleon
+Nunningen
+Nürensdorf
+Nyon
+
+1
+1
+3
+0
+1
+4
+9
+
 984
 589
 137
@@ -6766,52 +6718,15 @@ Lieu de travail
 93
 621
 4074
+2812
+391
+766
+10
+1624
+985
+6798
+6798
 
-Oberdorf (SO)
-1
-Oberegg
-1
-Oberehrendingen
-2
-Oberembrach
-1
-Oberems
-2
-Oberengstringen
-7
-Oberentfelden
-4
-Obererlinsbach
-1
-Oberflachs
-0
-Obergerlafingen
-0
-Obergesteln
-2
-Oberglatt
-5
-Obergösgen
-3
-Oberhallau
-0
-Oberhelfenschwil
-0
-Oberhof
-0
-Oberhofen am Thunersee 5
-Oberiberg
-1
-Oberkirch
-1
-Oberkulm
-0
-Oberlangenegg
-1
-Oberlunkhofen
-0
-Obermumpf
-0
 Oberönz
 2
 Oberried am Brienzersee 1
@@ -6847,32 +6762,6 @@ Oberwichtrach
 2
 Oberwil (AG)
 2
-
-44
-
-*
-
-*
-
-*
-
-Zone
-1989
-
-Commune
-No
-
-Lieu de travail
-
-2812
-391
-766
-10
-1624
-985
-6798
-6798
-
 Oberwil (BL)
 8
 Oberwil bei Büren
@@ -6891,8 +6780,8 @@ Ocourt/Montvoie/
 La Motte
 Oekingen
 0
-Oensingen
 3
+Oensingen
 Oeschgen
 0
 Oetwil am See
@@ -6917,6 +6806,160 @@ Olten
 5
 Oltingen
 0
+
+1706
+357
+983
+4108
+2406
+3424
+418
+619
+2892
+1508
+2553
+3111
+4036
+65
+6112
+245
+4010
+2496
+4109
+2528
+6065
+92
+2497
+2972
+3375
+4173
+934
+1368
+1095
+4140
+935
+4073
+4256
+
+*
+
+*
+
+*
+
+Oberägeri
+1
+Oberbalm
+1
+Oberbipp
+1
+Oberbözberg
+0
+Oberbuchsiten
+1
+Oberbüren
+1
+Oberburg
+3
+Oberdiessbach
+1
+Oberdorf (BL)
+1
+Oberdorf (NW)
+0
+Oberdorf (SO)
+1
+1
+Oberegg
+Oberehrendingen
+2
+Oberembrach
+1
+Oberems
+2
+Oberengstringen
+7
+Oberentfelden
+4
+Obererlinsbach
+1
+Oberflachs
+0
+Obergerlafingen
+0
+2
+Obergesteln
+Oberglatt
+5
+Obergösgen
+3
+0
+Oberhallau
+Oberhelfenschwil
+0
+Oberhof
+0
+Oberhofen am Thunersee 5
+Oberiberg
+1
+Oberkirch
+1
+Oberkulm
+0
+Oberlangenegg
+1
+Oberlunkhofen
+0
+Obermumpf
+0
+
+2529
+2407
+4175
+157
+246
+4280
+5043
+5409
+5409
+5409
+5409
+4257
+2581
+2855
+
+*
+
+A
+
+A
+B
+C
+
+Zone
+1989
+
+43
+
+172.220.111.31
+
+Personnel fédéral
+
+Commune
+No
+
+Lieu de travail
+
+6631
+2215
+66
+622
+5757
+5208
+2856
+5410
+5410
+
 Onex
 13
 Onnens (FR)
@@ -6952,30 +6995,22 @@ Orsières/Champex
 4
 Orvin
 0
+Osogna
+1
+Ossingen
+0
+Ostermundigen
+13
+1
+Otelfingen
+Othmarsingen
+1
+Ottenbach
+1
+Oulens-sous-Echallens 0
 
-2529
-2407
-4175
-157
-246
-4280
-5043
-5409
-5409
-5409
-5409
-4257
-2581
-2855
-6631
-2215
-66
-622
-5757
-5208
-2856
-5410
-5410
+A
+
 5410
 5410
 5411
@@ -6985,37 +7020,6 @@ Orvin
 6034
 6034
 438
-
-A
-
-A
-B
-C
-
-A
-B
-C
-
-A
-
-Zone
-1989
-
-172.220.111.31
-
-Personnel de la Confédération - O du DFF
-
-Commune
-No
-
-Lieu de travail
-
-Zone
-1989
-
-Commune
-No
-
 5286
 37
 363
@@ -7024,21 +7028,35 @@ No
 11
 5529
 
-Osogna
-Ossingen
-Ostermundigen
-Otelfingen
-Othmarsingen
-Ottenbach
-Oulens-sous-Echallens
+B
+C
 
-1
-0
-13
-1
-1
-1
-0
+3928
+5530
+5122
+5795
+5209
+5494
+2145
+5210
+3913
+3634
+5588
+5822
+5211
+5320
+
+*
+
+44
+
+A
+
+*
+
+*
+
+*
 
 Pagig
 Pailly
@@ -7054,25 +7072,9 @@ Paudex
 Payerne
 Pazzallo
 Peccia
-Peist
-Penthalaz
-Penthaz
-Perly-Certoux
-Perrefitte
-Perroy
-Personico
-Péry
-Peseux
-Pfäfers
-Pfäfers-Margrethenberg
-Pfäffikon
-Pfaffnau
-Pfeffikon
-Pfeffingen
-Pfungen
-Pfyn
-Pianezzo
-Pieterlen
+
+Zone
+1989
 
 2
 1
@@ -7088,26 +7090,29 @@ Pieterlen
 5
 1
 2
-2
-2
-2
-9
-0
-0
-0
-1
-4
-1
-4
-4
-1
-0
-3
-3
-0
-1
-3
 
+Commune
+No
+
+3929
+5495
+5496
+6632
+701
+5860
+5076
+439
+6412
+3294
+3294
+177
+1139
+1096
+2813
+224
+4837
+5014
+392
 3613
 2299
 6633
@@ -7130,77 +7135,33 @@ Pieterlen
 745
 6154
 5214
-3561
-3561
-3561
-3561
-3561
-2219
-5725
-2220
-5078
-5321
-2831
-5215
-6634
-725
-5015
-6635
-5643
-2221
-5589
-
-3928
-5530
-5122
-5795
-5209
-5494
-2145
-5210
-3913
-3634
-5588
-5822
-5211
-5320
-3929
-5495
-5496
-6632
-701
-5860
-5076
-439
-6412
-3294
-3294
-177
-1139
-1096
-2813
-224
-4837
-5014
-392
 
 *
-*
-
-*
-
-*
-*
-
-A
-
-*
-A
 
 Lieu de travail
 
+Peist
+Penthalaz
+Penthaz
+Perly-Certoux
+Perrefitte
+Perroy
+Personico
+Péry
+Peseux
+Pfäfers
+A Pfäfers-Margrethenberg
+Pfäffikon
+Pfaffnau
+Pfeffikon
+Pfeffingen
+Pfungen
+Pfyn
+Pianezzo
+Pieterlen
+*
 Pigniu/Panix
-Plaffeien/Schwarzsee
+A Plaffeien/Schwarzsee
 Plan-les-Ouates
 Plasselb
 Pleigne
@@ -7221,30 +7182,29 @@ Porrentruy
 Port
 Port-Valais
 Porza
-Poschiavo
-A * Poschiavo-la Motta
-B * Poschiavo-la Rösa
-C * Poschiavo-Osp. Bernina
-D * Poschiavo-Sfazu
-Posieux
-Prangins
-Praroman
-Prato (Leventina)
-*
-Prato-Sornico
-Pratteln
-Pregassona
-Pregny-Chambesy
-Prêles
-Preonzo
-Presinge
-Préverenges
-Prez-vers-Noréaz
-Prilly
 
 Zone
 1989
 
+2
+2
+2
+9
+0
+0
+0
+1
+4
+1
+4
+4
+1
+0
+3
+3
+0
+1
+3
 3
 2
 10
@@ -7267,6 +7227,75 @@ Zone
 7
 2
 1
+
+172.220.111.31
+
+Personnel de la Confédération – O du DFF
+
+Commune
+No
+
+Lieu de travail
+
+Zone
+1989
+
+Commune
+No
+
+6244
+
+3561
+3561
+3561
+3561
+3561
+2219
+5725
+2220
+5078
+5321
+2831
+5215
+6634
+725
+5015
+6635
+5643
+2221
+5589
+5607
+5590
+3785
+6636
+5216
+
+Poschiavo
+A * Poschiavo-la Motta
+B * Poschiavo-la Rösa
+C * Poschiavo-Osp. Bernina
+D * Poschiavo-Sfazu
+Posieux
+Prangins
+Praroman
+Prato (Leventina)
+*
+Prato-Sornico
+Pratteln
+Pregassona
+Pregny-Chambesy
+Prêles
+Preonzo
+Presinge
+Préverenges
+Prez-vers-Noréaz
+Prilly
+Puidoux
+Pully
+La Punt-Chamues-ch
+Puplinge
+Pura
+
 1
 4
 3
@@ -7286,47 +7315,78 @@ Zone
 5
 0
 13
-
-45
-
-172.220.111.31
-
-Personnel fédéral
-
-Commune
-No
-
-Lieu de travail
-
-Zone
-1989
-
-Commune
-No
-
-Lieu de travail
-
-Zone
-1989
-
-5607
-5590
-3785
-6636
-5216
-
-Puidoux
-Pully
-La Punt-Chamues-ch
-Puplinge
-Pura
-
 3
 13
 3
 9
 1
 
+3295
+3295
+5079
+
+Quarten
+A * Quarten-Quinten
+Quinto
+
+2
+3
+2
+
+309
+67
+1037
+2832
+3751
+3751
+2963
+5262
+5760
+6287
+6244
+
+Radelfingen
+Rafz
+Rain
+Ramlinsburg
+Ramosch
+A * Ramosch/Vnà
+Ramsen
+Rancate
+Rances
+Randa
+Randogne
+
+3
+1
+0
+0
+2
+4
+1
+0
+0
+2
+1
+
+310
+3336
+6199
+1212
+3255
+2530
+2301
+6067
+6801
+6801
+703
+95
+96
+3034
+567
+1345
+1140
+2893
 4141
 2814
 4281
@@ -7348,27 +7408,32 @@ Pura
 2857
 1097
 2582
-225
-4751
-6139
-6008
-2276
-3314
-1625
-2554
-2703
-3579
-1369
-4316
-12
-879
-590
-4111
-3536
-5726
-1707
-6068
 
+A
+
+Lieu de travail
+
+Randogne/MontanaVermala
+Rapperswil (BE)
+Rapperswil (SG)
+Raron
+*
+Realp
+Rebstein
+Recherswil
+Rechthalten
+Reckingen (VS)
+Réclère
+A * Réclère/Les Grottes
+Reconvilier
+Regensberg
+Regensdorf
+Rehetobel
+Reichenbach im
+Kandertal
+Reichenburg
+Reiden
+Reigoldswil
 Reinach (AG)
 Reinach (BL)
 Reitnau
@@ -7390,27 +7455,29 @@ Richterswil
 Rickenbach (BL)
 Rickenbach (LU)
 Rickenbach (SO)
-Rickenbach (ZH)
-Rickenbach bei Wil
-Riddes
-Ried bei Brig
-Ried bei Kerzers
-Rieden
-Riedern
-Riedholz
-Riehen
-Riein
-Riemenstalden
-Rietheim
-Rifferswil
-Riggisberg
-Ringgenberg (BE)
-Riniken
-Riom-Parsonz
-La Rippe
-Risch
-Ritzingen
 
+Zone
+1989
+
+6
+0
+5
+0
+3
+0
+1
+0
+2
+0
+1
+1
+1
+8
+0
+3
+0
+1
+0
 2
 9
 0
@@ -7432,148 +7499,34 @@ Ritzingen
 0
 0
 2
-2
-3
-2
-1
-0
-0
-1
-0
-11
-2
-1
-0
-0
-2
-3
-2
-2
-0
-1
-2
 
-3295
-3295
-5079
-
-Quarten
-A * Quarten-Quinten
-Quinto
-
-309
-67
-1037
-2832
-3751
-3751
-2963
-5262
-5760
-6287
-6244
-6244
-
-Radelfingen
-3
-Rafz
-1
-Rain
-0
-Ramlinsburg
-0
-Ramosch
-2
-A * Ramosch/Vnà
-4
-Ramsen
-1
-Rancate
-0
-Rances
-0
-Randa
-2
-Randogne
-1
-A Randogne/Montana-Ver- 6
-mala
-Rapperswil (BE)
-0
-Rapperswil (SG)
-5
-Raron
-0
-*
-Realp
-3
-Rebstein
-0
-Recherswil
-1
-Rechthalten
-0
-Reckingen (VS)
-2
-Réclère
-0
-A * Réclère/Les Grottes
-1
-Reconvilier
-1
-Regensberg
-1
-Regensdorf
-8
-Rehetobel
-0
-Reichenbach im
-3
-Kandertal
-Reichenburg
-0
-Reiden
-1
-Reigoldswil
-0
-
-310
-3336
-6199
-1212
-3255
-2530
-2301
-6067
-6801
-6801
-703
-95
-96
-3034
-567
-1345
-1140
-2893
-
-46
-
-2
-3
-2
-
-*
-*
-
-*
+45
 
 172.220.111.31
-
-Personnel de la Confédération - O du DFF
 
 Commune
 No
 
+225
+4751
+6139
+6008
+2276
+3314
+1625
+2554
+2703
+3579
+1369
+4316
+12
+879
+590
+4111
+3536
+5726
+1707
+6068
 5263
 5609
 5217
@@ -7595,28 +7548,34 @@ No
 5592
 5645
 4436
-1039
-2096
-1007
-3537
-5125
-1065
-5798
-68
-3215
-3216
-650
-3808
-6721
-2222
-5842
-986
-904
-3637
-1040
+
+46
 
 Lieu de travail
 
+Rickenbach (ZH)
+Rickenbach bei Wil
+Riddes
+Ried bei Brig
+Ried bei Kerzers
+Rieden
+Riedern
+Riedholz
+Riehen
+*
+Riein
+*
+Riemenstalden
+Rietheim
+Rifferswil
+Riggisberg
+Ringgenberg (BE)
+Riniken
+Riom-Parsonz
+La Rippe
+Risch
+*
+Ritzingen
 Riva San Vitale
 Rivaz
 Rivera
@@ -7639,29 +7598,8 @@ Romainmôtier-Envy
 Romanel-sur-Lausanne
 Romanel-sur-Morges
 Romanshorn
-Römerswil
-Romont (FR)
-Romoos
-*
-Rona
-Ronco sopra Ascona
-Root
-Ropraz
-Rorbas
-Rorschach
-Rorschacherberg
-Röschenz
-*
-Rossa
-Rossemaison
-Rossens (FR)
-Rossinière
-Röthenbach
-bei Herzogenbuchsee
-Röthenbach im
-Emmental
-Rothenbrunnen
-Rothenburg
+
+Personnel fédéral
 
 Zone
 1989
@@ -7674,6 +7612,26 @@ Lieu de travail
 Zone
 1989
 
+2
+3
+2
+1
+0
+0
+1
+0
+11
+2
+1
+0
+0
+2
+3
+2
+2
+0
+1
+2
 0
 0
 1
@@ -7695,61 +7653,45 @@ Zone
 6
 0
 3
-0
-3
-0
-2
-0
-1
-0
-4
-3
-4
-1
-1
-0
-0
-2
-1
 
-2858
-1370
-4282
-4238
-5843
-3834
-5218
-5219
-623
-905
-2938
-4015
-420
-2097
-880
-956
-3614
-4112
-987
-97
-881
-2860
-4206
-853
-3580
-139
-178
-6637
-1098
-3103
-3256
-1626
-118
-393
-882
-340
-2555
+1039
+2096
+1007
+3537
+5125
+1065
+5798
+68
+3215
+3216
+650
+3808
+6721
+2222
+5842
+986
 
+Römerswil
+Romont (FR)
+Romoos
+Rona
+Ronco sopra Ascona
+Root
+Ropraz
+Rorbas
+Rorschach
+Rorschacherberg
+Röschenz
+Rossa
+Rossemaison
+Rossens (FR)
+Rossinière
+Röthenbach
+bei Herzogenbuchsee
+Röthenbach im
+Emmental
+Rothenbrunnen
+Rothenburg
 Rothenfluh
 Rothenthurm
 Rothrist
@@ -7771,23 +7713,56 @@ Rüfenach
 Rumisberg
 Rümlang
 Rümlingen
-Rünenberg
-Rupperswil
-Rüschegg
-Ruschein
-Rüschlikon
-Russikon
-Russin
-Ruswil
-Rüte
-Rüthi (Rheintal)
-Rüti (GL)
-Rüti (ZH)
-Rüti bei Büren
-Rüti bei Riggisberg
-Rütschelen
-Rüttenen
 
+0
+3
+0
+2
+0
+1
+0
+4
+3
+4
+1
+1
+0
+0
+2
+1
+
+904
+3637
+1040
+2858
+1370
+4282
+4238
+5843
+3834
+5218
+5219
+623
+905
+2938
+4015
+420
+2097
+880
+956
+3614
+4112
+987
+97
+881
+
+*
+
+*
+
+1
+0
+4
 0
 1
 3
@@ -7809,6 +7784,56 @@ Rüttenen
 1
 8
 1
+
+172.220.111.31
+
+Personnel de la Confédération – O du DFF
+
+Commune
+No
+
+Lieu de travail
+
+Zone
+1989
+
+Commune
+No
+
+2860
+4206
+853
+3580
+139
+178
+6637
+1098
+3103
+3256
+1626
+118
+393
+882
+340
+2555
+
+Rünenberg
+Rupperswil
+Rüschegg
+Ruschein
+Rüschlikon
+Russikon
+Russin
+Ruswil
+Rüte
+Rüthi (Rheintal)
+Rüti (GL)
+Rüti (ZH)
+Rüti bei Büren
+Rüti bei Riggisberg
+Rütschelen
+Rüttenen
+
 0
 0
 1
@@ -7826,30 +7851,9 @@ Rüttenen
 1
 1
 
-1
-
 3788
 843
 843
-
-S-Chanf
-Saanen
-A * Saanen-Abländschen
-
-4
-6
-7
-
-0
-4
-
-47
-
-172.220.111.31
-
-Commune
-No
-
 3883
 6288
 6289
@@ -7871,36 +7875,13 @@ No
 2152
 6113
 6264
-4441
-5265
-3538
-6218
-3786
-3752
-5127
-3835
-5017
-5018
-3296
-4076
-1407
-5498
-6638
-1371
-6484
-6265
-5611
-3539
 
-48
-
-Lieu de travail
-
-Personnel fédéral
-
-Zone
-1989
-
+S-Chanf
+4
+Saanen
+6
+A * Saanen-Abländschen
+7
 Saas
 0
 Saas Almagell
@@ -7942,52 +7923,27 @@ Salgesch
 0
 Salins
 2
-Salmsach
-1
-Salorino
-0
-*
-Salouf
-2
-Salvan
-1
-Samedan
-8
-*
-Samnaun
-4
-San Nazzaro
-0
-San Vittore
-0
-Sant’Antonino
-1
-A * Sant’Antonio/Carena
-1
-Sargans
-2
-Sarmenstorf
-0
-Sarnen
-1
-La Sarraz
-0
-Satigny
-6
-Sattel
-1
-Savagnier
-0
-Savièse
-2
-Savigny
-3
-Savognin
-2
 
-Commune
-No
-
+4441
+5265
+3538
+6218
+3786
+3752
+5127
+3835
+5017
+5018
+3296
+4076
+1407
+5498
+6638
+1371
+6484
+6265
+5611
+3539
 5221
 5221
 6141
@@ -8009,31 +7965,33 @@ No
 4115
 226
 3104
-98
-2952
-1100
-247
-4142
-624
-3582
-3338
-4143
-2305
-3514
-4318
-2461
-99
-4144
-140
-2815
-3003
-2583
-1041
 
 Lieu de travail
 
+Salmsach
+Salorino
+*
+Salouf
+Salvan
+Samedan
+*
+Samnaun
+San Nazzaro
+San Vittore
+Sant’Antonino
+A * Sant’Antonio/Carena
+Sargans
+Sarmenstorf
+Sarnen
+La Sarraz
+Satigny
+Sattel
+Savagnier
+Savièse
+Savigny
+Savognin
 Savosa
-Savosa/Crocifisso
+A Savosa/Crocifisso
 Saxon
 Schaffhausen
 Schafisheim
@@ -8054,82 +8012,89 @@ Schinznach Bad
 Schinznach Dorf
 Schlatt
 Schlatt-Haslen
-Schleinikon
-Schleitheim
-Schlierbach
-Schlieren
-Schlossrued
-Schlosswil
-Schluein
-Schmerikon
-Schmiedrued
-Schmitten (FR)
-*
-Schmitten (GR)
-Schneisingen
-Schnottwil
-Schöfflisdorf
-Schöftland
-Schönenberg (ZH)
-Schönenbuch
-Schönengrund
-Schönenwerd
-Schongau
-
-A
 
 Zone
 1989
 
-4
-7
-2
-7
 1
+0
 2
 1
-0
-0
-1
-3
-4
-0
-1
-1
-0
-3
-2
-0
-0
-0
-0
-1
-0
 8
-0
-0
-0
-0
-0
-2
-2
+4
 0
 0
 1
+1
+2
+0
+1
+0
+6
+1
+0
+2
+3
+2
+4
+7
+2
+7
+1
+2
+1
+0
 0
 1
 3
+4
+0
+1
+1
 0
 3
+2
 0
+0
+0
+
+47
 
 172.220.111.31
 
-Personnel de la Confédération - O du DFF
+Personnel fédéral
 
 Commune
 No
 
+Lieu de travail
+
+Zone
+1989
+
+Commune
+No
+
+98
+2952
+1100
+247
+4142
+624
+3582
+3338
+4143
+2305
+3514
+4318
+2461
+99
+4144
+140
+2815
+3003
+2583
+1041
 4756
 1143
 1346
@@ -8151,29 +8116,27 @@ No
 312
 1214
 119
-709
-1215
-4208
-2480
-3972
-883
-6069
-2833
-2556
-6035
-5019
-1102
-2336
-3274
-3763
-3763
-4209
-5799
-5222
-227
 
-Lieu de travail
-
+Schleinikon
+Schleitheim
+Schlierbach
+Schlieren
+Schlossrued
+Schlosswil
+Schluein
+Schmerikon
+Schmiedrued
+Schmitten (FR)
+Schmitten (GR)
+Schneisingen
+Schnottwil
+Schöfflisdorf
+Schöftland
+Schönenberg (ZH)
+Schönenbuch
+Schönengrund
+Schönenwerd
+Schongau
 Schönholzerswilen
 Schötz
 Schübelbach
@@ -8195,35 +8158,27 @@ Seeberg
 Seedorf (BE)
 Seedorf (UR)
 Seegräben
-*
-Seehof
-Seelisberg
-Seengen
-Seewen
-Seewis im Prättigau
-Seftigen
-*
-Selkingen
-Seltisberg
-Selzach
-Sembrancher
-Sementina
-Sempach
-Semsales
-Sennwald
-Sent
-A * Sent-Suren
-Seon
-Servion
-Sessa
-Seuzach
 
-Zone
-1989
-
-Commune
-No
-
+0
+1
+0
+8
+0
+0
+0
+0
+0
+2
+2
+0
+0
+1
+0
+1
+3
+0
+3
+0
 0
 1
 1
@@ -8245,27 +8200,27 @@ No
 2
 0
 1
-1
-0
-0
-0
-0
-1
-2
-1
-2
-0
-3
-2
-0
-0
-2
-3
-1
-0
-0
-5
 
+709
+1215
+4208
+2480
+3972
+883
+6069
+2833
+2556
+6035
+5019
+1102
+2336
+3274
+3763
+3763
+4209
+5799
+5222
+227
 3275
 3615
 2953
@@ -8287,30 +8242,38 @@ No
 2861
 4177
 2099
-3823
-5081
-3774
-2601
-5322
-4446
-3985
-444
-5129
-5224
-445
-6639
-5225
-2153
-6724
-3023
-768
-1218
-3694
-3694
+
+48
+
+*
+
+*
 
 Lieu de travail
 
+Seehof
+Seelisberg
+Seengen
+Seewen
+Seewis im Prättigau
+Seftigen
+*
+Selkingen
+Seltisberg
+Selzach
+Sembrancher
+Sementina
+Sempach
+Semsales
+Sennwald
+Sent
+A * Sent-Suren
+Seon
+Servion
+Sessa
+Seuzach
 Sevelen
+*
 Siat
 Siblingen
 Sierre
@@ -8332,84 +8295,79 @@ Siselen
 Sissach
 Sisseln
 Siviriez
-Soazza
-*
-Sobrio
-*
-Soglio
-Solothurn
-Someo
-Sommeri
-Somvix
-Sonceboz-Sombeval
-*
-Sonogno
-Sonvico
-Sonvilier
-Soral
-Sorengo
-Sorens
-Soyhières
-Speicher
-Spiez
-Spiringen
-*
-Splügen
-A * Splügenberg
-*
 
 Zone
 1989
 
-2
-2
-0
-4
-0
 1
-2
-4
 0
-0
-7
-6
-7
-4
-0
-6
-2
-1
-4
 0
 0
 0
 1
 2
+1
+2
+0
+3
+2
+0
+0
+2
+3
+1
+0
+0
 5
-0
-0
-1
-0
-1
-1
-1
-4
-7
-0
-0
 2
-6
+2
 0
 4
-5
-
-49
+0
+1
+2
+4
+0
+0
+7
+6
+7
+4
+0
+6
+2
+1
+4
+0
+0
 
 172.220.111.31
+
+Personnel de la Confédération – O du DFF
 
 Commune
 No
 
+3823
+5081
+3774
+2601
+5322
+4446
+3985
+444
+5129
+5224
+445
+6639
+5225
+2153
+6724
+3023
+768
+1218
+3694
+3694
 4040
 793
 2302
@@ -8431,6 +8389,107 @@ No
 5535
 5727
 5727
+
+Lieu de travail
+
+Soazza
+Sobrio
+Soglio
+Solothurn
+Someo
+Sommeri
+Somvix
+Sonceboz-Sombeval
+*
+Sonogno
+Sonvico
+Sonvilier
+Soral
+Sorengo
+Sorens
+Soyhières
+Speicher
+Spiez
+Spiringen
+*
+Splügen
+A * Splügenberg
+Spreitenbach
+St. Stephan
+St. Antoni
+*
+St. Antönien
+*
+St. Antönien/Ascharina
+St. Blaise
+St. Gallen
+St. Gallenkappel
+St. Margrethen
+St. Moritz
+A St. Moritz/Champfer
+St. Niklaus
+*
+St. Peter
+St. Peterzell
+St. Silvester
+St. Ursen
+St-Aubin (FR)
+St-Aubin-Sauges
+St-Barthélemy (VD)
+St-Cergue
+A St-Cergue/La Cure
+
+*
+*
+
+Zone
+1989
+
+Commune
+No
+
+0
+1
+2
+5
+0
+0
+1
+0
+1
+1
+1
+4
+7
+0
+0
+2
+6
+0
+4
+5
+8
+3
+0
+3
+3
+5
+8
+0
+1
+12
+8
+3
+2
+0
+0
+0
+0
+2
+0
+3
+3
+
 5685
 5434
 6155
@@ -8451,60 +8510,33 @@ No
 3844
 3844
 3810
-
-50
+5266
+100
+158
+4284
+6293
+6294
+13
+3775
+3775
+1509
+1510
+2584
+4210
+4864
+939
+6200
+4260
+3005
+3356
+2964
+3217
 
 Lieu de travail
-
-Personnel fédéral
 
 Zone
 1989
 
-Spreitenbach
-8
-St. Stephan
-3
-St. Antoni
-0
-*
-St. Antönien
-3
-*
-St. Antönien/Ascharina 3
-St. Blaise
-5
-St. Gallen
-8
-St. Gallenkappel
-0
-St. Margrethen
-1
-St. Moritz
-12
-A St. Moritz/Champfer
-8
-St. Niklaus
-3
-*
-St. Peter
-2
-St. Peterzell
-0
-St. Silvester
-0
-St. Ursen
-0
-St-Aubin (FR)
-0
-St-Aubin-Sauges
-2
-St-Barthélemy (VD)
-0
-St-Cergue
-3
-A St-Cergue/La Cure
-3
 St-Cierges
 1
 St-George
@@ -8527,8 +8559,8 @@ St-Luc
 2
 St-Martin (FR)
 1
-St-Martin (VS)
 2
+St-Martin (VS)
 St-Maurice
 2
 St-Prex
@@ -8547,6 +8579,55 @@ Sta. Maria im Münstertal 4
 *
 Sta. Maria in Calanca
 1
+Stabio
+1
+Stadel
+0
+Stäfa
+5
+Staffelbach
+0
+Stalden (VS)
+1
+0
+Staldenried
+Stallikon
+3
+*
+Stampa
+2
+4
+A Stampa-Maloja
+Stans
+2
+Stansstad
+2
+Starrkirch-Wil
+4
+Staufen
+0
+Steckborn
+2
+Steffisburg
+7
+Steg
+0
+Stein (AG)
+1
+0
+Stein (AR)
+Stein (Toggenburg)
+0
+Stein am Rhein
+2
+Steinach
+2
+
+49
+
+172.220.111.31
+
+Personnel fédéral
 
 Commune
 No
@@ -8556,27 +8637,14 @@ Lieu de travail
 Zone
 1989
 
-5266
-100
-158
-4284
-6293
-6294
-13
-3775
-3775
-1509
-1510
-2584
-4210
-4864
-939
-6200
-4260
-3005
-3356
-2964
-3217
+Commune
+No
+
+Lieu de travail
+
+Zone
+1989
+
 1373
 1374
 6070
@@ -8597,28 +8665,14 @@ Zone
 4012
 4510
 5501
+4178
+957
+3540
+3600
+1103
+3744
+750
 
-Stabio
-Stadel
-Stäfa
-Staffelbach
-Stalden (VS)
-Staldenried
-Stallikon
-Stampa
-Stampa-Maloja
-Stans
-Stansstad
-Starrkirch-Wil
-Staufen
-Steckborn
-Steffisburg
-Steg
-Stein (AG)
-Stein (AR)
-Stein (Toggenburg)
-Stein am Rhein
-Steinach
 Steinen
 Steinerberg
 Steinhaus
@@ -8639,81 +8693,6 @@ Sufers
 Suhr
 Sulgen
 Sullens
-
-1
-0
-5
-0
-1
-0
-3
-2
-4
-2
-2
-4
-0
-2
-7
-0
-1
-0
-0
-2
-2
-2
-0
-2
-4
-1
-0
-0
-0
-0
-7
-2
-0
-2
-4
-0
-0
-2
-5
-2
-2
-
-*
-A
-
-*
-
-*
-
-*
-
-172.220.111.31
-
-Personnel de la Confédération - O du DFF
-
-Commune
-No
-
-Lieu de travail
-
-Zone
-1989
-
-Commune
-No
-
-4178
-957
-3540
-3600
-1103
-3744
-750
-
 Sulz (AG)
 Sumiswald
 Sur
@@ -8722,6 +8701,26 @@ Sursee
 Susch
 Sutz-Lattrigen
 
+2
+0
+2
+4
+1
+0
+0
+0
+0
+7
+2
+0
+2
+4
+0
+0
+2
+5
+2
+2
 0
 2
 2
@@ -8743,26 +8742,6 @@ Tavannes
 Tecknau
 Tegerfelden
 Tegna
-Tenero-Contra
-Tenna
-Tenniken
-Tentlingen
-Termen
-Tesserete
-Teufen (AR)
-Teufenthal (AG)
-Thal
-Thalheim (AG)
-Thalheim an der Thur
-Thalwil
-Thayngen
-Therwil
-Thielle-Wavre
-Thierachern
-Thierrens
-Thônex
-Thörigen
-Thun
 
 1
 1
@@ -8777,27 +8756,27 @@ Thun
 1
 0
 1
-4
-3
-0
-0
-1
-1
-3
-0
-1
-0
-0
-7
-2
-6
-0
-3
-1
-13
-1
-7
 
+5131
+3652
+2863
+2307
+6010
+5226
+3024
+4145
+3237
+4117
+39
+141
+2920
+2816
+6460
+941
+5689
+6640
+989
+942
 4612
 342
 2864
@@ -8819,26 +8798,90 @@ Thun
 500
 5730
 5267
-2226
-1104
-6142
-2500
-3945
-3734
-3025
-6641
-6156
-6156
-908
-909
-40
-3987
-41
-3669
-3915
-3845
-3753
-3753
+
+Tenero-Contra
+Tenna
+Tenniken
+Tentlingen
+Termen
+Tesserete
+Teufen (AR)
+Teufenthal (AG)
+Thal
+Thalheim (AG)
+Thalheim an der Thur
+Thalwil
+Thayngen
+Therwil
+Thielle-Wavre
+Thierachern
+Thierrens
+Thônex
+Thörigen
+Thun
+Thundorf
+Thunstetten
+Thürnen
+Thusis
+Tinizon
+Titterten
+Tobel
+Toffen
+Tolochenaz
+Törbel
+Torricella-Taverne
+La Tour-de-Peilz
+La Tour-de-Trême
+Trachselwald
+Tramelan
+Trans
+Trasadingen
+Travers
+Treiten
+Trélex
+Tremona
+
+4
+3
+0
+0
+1
+1
+3
+0
+1
+0
+0
+7
+2
+6
+0
+3
+1
+13
+1
+7
+0
+2
+2
+2
+2
+0
+0
+4
+4
+2
+2
+7
+6
+2
+1
+3
+0
+0
+0
+0
+0
 
 2306
 4077
@@ -8853,26 +8896,14 @@ Thun
 2862
 4320
 5130
-5131
-3652
-2863
-2307
-6010
-5226
-3024
-4145
-3237
-4117
-39
-141
-2920
-2816
-6460
-941
-5689
-6640
-989
-942
+
+50
+
+*
+
+*
+
+*
 
 *
 *
@@ -8881,32 +8912,62 @@ Thun
 *
 
 *
+
+*
+
+*
+
+172.220.111.31
+
+Personnel de la Confédération – O du DFF
+
+Commune
+No
+
+Zone
+1989
+
+Commune
+No
 
 Lieu de travail
 
-Thundorf
-Thunstetten
-Thürnen
-Thusis
-*
-Tinizon
-Titterten
-Tobel
-Toffen
-Tolochenaz
-Törbel
-Torricella-Taverne
-La Tour-de-Peilz
-La Tour-de-Trême
-Trachselwald
-Tramelan
-*
-Trans
-Trasadingen
-Travers
-Treiten
-Trélex
-Tremona
+Zone
+1989
+
+0
+1
+4
+5
+1
+0
+2
+11
+2
+4
+1
+0
+0
+0
+0
+2
+2
+4
+4
+3
+0
+0
+0
+2
+3
+3
+
+228
+4042
+6114
+752
+753
+
 Treyvaux
 Triengen
 *
@@ -8932,83 +8993,6 @@ Tschierv
 *
 Tschlin
 A * Tschlin-Martina/Strada
-
-Zone
-1989
-
-0
-2
-2
-2
-2
-0
-0
-4
-4
-2
-2
-7
-6
-2
-1
-3
-0
-0
-0
-0
-0
-0
-1
-4
-5
-1
-0
-2
-11
-2
-4
-1
-0
-0
-0
-0
-2
-2
-4
-4
-3
-
-51
-
-172.220.111.31
-
-Commune
-No
-
-Zone
-1989
-
-Commune
-No
-
-Lieu de travail
-
-Zone
-1989
-
-0
-0
-0
-2
-3
-3
-
-228
-4042
-6114
-752
-753
-
 Tschugg
 Tübach
 Tuggen
@@ -9030,6 +9014,25 @@ Twann
 4617
 944
 159
+
+Udligenswil
+Ueberstorf
+Uebeschi
+Ueken
+Uerkheim
+Uesslingen
+Uetendorf
+Uetikon am See
+
+1
+0
+2
+0
+0
+0
+4
+5
+
 4078
 1144
 1145
@@ -9050,15 +9053,21 @@ Twann
 1219
 593
 4044
+42
+3946
+250
+3670
+3006
+344
+2102
+551
+198
+885
+4451
+552
+3339
+3408
 
-Udligenswil
-Ueberstorf
-Uebeschi
-Ueken
-Uerkheim
-Uesslingen
-Uetendorf
-Uetikon am See
 Uezwil
 Uffikon
 Ufhusen
@@ -9079,15 +9088,21 @@ Unterlunkhofen
 Unterschächen
 Unterseen
 Untersiggenthal
+Unterstammheim
+Untervaz
+Urdorf
+Urmein
+Urnäsch
+Ursenbach
+Ursy
+Urtenen
+Uster
+Uttigen
+Uttwil
+Utzenstorf
+Uznach
+Uzwil
 
-1
-0
-2
-0
-0
-0
-4
-5
 0
 0
 0
@@ -9108,37 +9123,6 @@ Untersiggenthal
 0
 4
 4
-
-42
-3946
-250
-3670
-3006
-344
-2102
-551
-198
-885
-4451
-552
-3339
-3408
-
-Unterstammheim
-Untervaz
-Urdorf
-Urmein
-Urnäsch
-Ursenbach
-Ursy
-Urtenen
-Uster
-Uttigen
-Uttwil
-Utzenstorf
-Uznach
-Uzwil
-
 0
 1
 8
@@ -9154,6 +9138,40 @@ Uzwil
 2
 2
 
+Vacallo
+Vaglio
+Val-d’Illiez
+Valangin
+Valchava
+Valcolla
+
+4
+1
+2
+0
+3
+1
+
+2226
+1104
+6142
+2500
+3945
+3734
+3025
+6641
+6156
+6156
+908
+909
+40
+3987
+41
+3669
+3915
+3845
+3753
+3753
 501
 3218
 1347
@@ -9161,13 +9179,7 @@ Uzwil
 3986
 3986
 
-52
-
-*
-
 Lieu de travail
-
-Personnel fédéral
 
 0
 4
@@ -9181,6 +9193,21 @@ Personnel fédéral
 6485
 3846
 5229
+
+*
+
+*
+
+*
+*
+
+51
+
+172.220.111.31
+
+Commune
+No
+
 5933
 5763
 5764
@@ -9201,77 +9228,6 @@ Personnel fédéral
 5132
 6726
 6088
-
-*
-
-*
-*
-
-A
-B
-
-*
-*
-
-Vacallo
-4
-Vaglio
-1
-Val-d’Illiez
-2
-Valangin
-0
-Valchava
-3
-Valcolla
-1
-Valeyres-sous-Montagny 0
-Valeyres-sous-Rances
-0
-Vallorbe
-2
-Vals
-2
-Vandoeuvres
-9
-Varen
-0
-Le Vaud
-0
-Vauffelin
-1
-Vaulion
-0
-Vaulruz
-0
-Vaz/Obervaz
-2
-Vaz/Lenzerheide/Lai
-4
-Vaz/Valbella/Vaz
-4
-Vechigen
-6
-Veltheim (AG)
-0
-Vendlincourt
-0
-Venthône
-0
-Vergeletto
-1
-Vermes
-0
-Vernamiège
-2
-
-172.220.111.31
-
-Personnel de la Confédération - O du DFF
-
-Commune
-No
-
 5230
 6219
 6643
@@ -9293,6 +9249,106 @@ No
 6727
 5234
 3604
+
+52
+
+Lieu de travail
+
+Personnel fédéral
+
+Zone
+1989
+
+Valeyres-sous-Montagny 0
+Valeyres-sous-Rances
+0
+Vallorbe
+2
+Vals
+2
+Vandoeuvres
+9
+Varen
+0
+Le Vaud
+0
+Vauffelin
+1
+Vaulion
+0
+Vaulruz
+0
+Vaz/Obervaz
+2
+A Vaz/Lenzerheide/Lai
+4
+B Vaz/Valbella/Vaz
+4
+Vechigen
+6
+Veltheim (AG)
+0
+Vendlincourt
+0
+Venthône
+0
+*
+Vergeletto
+1
+Vermes
+0
+*
+Vernamiège
+2
+Vernate
+1
+Vernayaz
+0
+13
+Vernier
+Vérossaz
+0
+Les Verrières
+1
+Verscio
+1
+Versoix
+9
+Vétroz
+0
+Vevey
+7
+Vex
+0
+Veyras
+0
+13
+Veyrier
+Veysonnaz
+2
+Veytaux
+3
+Vezia
+3
+Vich
+0
+Vicosoprano
+0
+3
+A * Vicosoprano-Casaccia
+Vicques
+0
+Viganello
+10
+2
+*
+Vignogn
+
+Commune
+No
+
+Lieu de travail
+
 3605
 5235
 2279
@@ -9313,102 +9369,6 @@ No
 502
 6158
 5134
-
-Lieu de travail
-
-Vernate
-Vernayaz
-Vernier
-Vérossaz
-Les Verrières
-Verscio
-Versoix
-Vétroz
-Vevey
-Vex
-Veyras
-Veyrier
-Veysonnaz
-Veytaux
-Vezia
-Vich
-Vicosoprano
-A * Vicosoprano-Casaccia
-Vicques
-Viganello
-*
-Vignogn
-Villa (GR)
-Villa Luganese
-Villarepos
-Villarimboud
-Villars-Burquin
-Villars-le-Terroir
-Villars-Ste-Croix
-Villars-sur-Glâne
-Villars-Tiercelin
-Villaz-St-Pierre
-Villeneuve (VD)
-Villeret
-Villette (Lavaux)
-Villigen
-Villmergen
-Villnachern
-Vilters
-Vinelz
-Vionnaz
-Vira (Gambarogno)
-
-Zone
-1989
-
-Commune
-No
-
-Lieu de travail
-
-1
-0
-13
-0
-1
-1
-9
-0
-7
-0
-0
-13
-2
-3
-3
-0
-0
-3
-0
-10
-2
-2
-1
-0
-0
-0
-1
-1
-5
-1
-0
-3
-1
-4
-3
-2
-0
-2
-0
-0
-1
-
 6297
 6298
 6251
@@ -9429,6 +9389,46 @@ Lieu de travail
 5803
 5654
 
+Villa (GR)
+2
+Villa Luganese
+1
+Villarepos
+0
+Villarimboud
+0
+0
+Villars-Burquin
+Villars-le-Terroir
+1
+Villars-Ste-Croix
+1
+Villars-sur-Glâne
+5
+Villars-Tiercelin
+1
+Villaz-St-Pierre
+0
+Villeneuve (VD)
+3
+Villeret
+1
+Villette (Lavaux)
+4
+3
+Villigen
+Villmergen
+2
+Villnachern
+0
+Vilters
+2
+Vinelz
+0
+Vionnaz
+0
+Vira (Gambarogno)
+1
 Visp
 3
 Visperterminen
@@ -9467,6 +9467,31 @@ Vulliens
 Vullierens
 0
 
+*
+
+Zone
+1989
+
+172.220.111.31
+
+Personnel de la Confédération – O du DFF
+
+Commune
+No
+
+Lieu de travail
+
+Zone
+1989
+
+Commune
+No
+
+Lieu de travail
+
+Zone
+1989
+
 946
 142
 4873
@@ -9488,8 +9513,26 @@ Vullierens
 44
 3616
 4240
-
-*
+959
+2585
+3037
+1349
+992
+2586
+200
+993
+4781
+3276
+1220
+70
+886
+3377
+1146
+3316
+4262
+1069
+102
+4946
 
 Wachseldorn
 Wädenswil
@@ -9512,9 +9555,26 @@ Walperswil
 Waltalingen
 Waltensburg/Vuorz
 Waltenschwil
-
-Zone
-1989
+Walterswil (BE)
+Walterswil (SO)
+Walzenhausen
+Wangen (SZ)
+Wangen an der Aare
+Wangen bei Olten
+Wangen-Brüttisellen
+Wangenried
+Wängi
+Wartau
+Wassen
+Wasterkingen
+Wattenwil
+Wattwil
+Wauwil
+Weesen
+Wegenstetten
+Weggis
+Weiach
+Weinfelden
 
 1
 6
@@ -9537,49 +9597,27 @@ Zone
 0
 0
 0
+1
+0
+0
+1
+3
+4
+6
+1
+0
+2
+0
+0
+1
+1
+0
+1
+0
+1
+0
+2
 
-53
-
-172.220.111.31
-
-Personnel fédéral
-
-Commune
-No
-
-Lieu de travail
-
-Zone
-1989
-
-Commune
-No
-
-Lieu de travail
-
-Zone
-1989
-
-959
-2585
-3037
-1349
-992
-2586
-200
-993
-4781
-3276
-1220
-70
-886
-3377
-1146
-3316
-4262
-1069
-102
-4946
 251
 180
 2429
@@ -9601,27 +9639,27 @@ Zone
 71
 181
 2974
+182
+594
+3357
+4752
+6202
+554
+1148
+1149
+769
+4123
+1106
+72
+2866
+230
+230
+230
+230
+230
+2501
+2502
 
-Walterswil (BE)
-Walterswil (SO)
-Walzenhausen
-Wangen (SZ)
-Wangen an der Aare
-Wangen bei Olten
-Wangen-Brüttisellen
-Wangenried
-Wängi
-Wartau
-Wassen
-Wasterkingen
-Wattenwil
-Wattwil
-Wauwil
-Weesen
-Wegenstetten
-Weggis
-Weiach
-Weinfelden
 Weiningen (ZH)
 Weisslingen
 Welschenrohr
@@ -9643,27 +9681,27 @@ Wil (SG)
 Wil (ZH)
 Wila
 Wilchingen
+Wildberg
+Wilderswil
+Wildhaus
+Wilen bei Wil
+Wiler (Lötschen)
+Wiler bei Utzenstorf
+Willisau Land
+Willisau Stadt
+Wimmis
+Windisch
+Winikon
+Winkel
+Wintersingen
+Winterthur
+Winterthur-Oberseen
+Winterthur-Reutlingen
+Winterthur-Sennhof
+Winterthur-Stadel
+Winznau
+Wisen (SO)
 
-1
-0
-0
-1
-3
-4
-6
-1
-0
-2
-0
-0
-1
-1
-0
-1
-0
-1
-0
-2
 5
 0
 0
@@ -9685,27 +9723,51 @@ Wilchingen
 0
 0
 1
+0
+2
+2
+3
+2
+0
+2
+2
+4
+4
+0
+4
+0
+8
+6
+6
+5
+6
+4
+0
 
-182
-594
-3357
-4752
-6202
-554
-1148
-1149
-769
-4123
-1106
-72
-2866
-230
-230
-230
-230
-230
-2501
-2502
+*
+
+A
+B
+C
+D
+
+53
+
+172.220.111.31
+
+Personnel fédéral
+
+Commune
+No
+
+Lieu de travail
+
+Zone
+1989
+
+Commune
+No
+
 4322
 3204
 2481
@@ -9727,27 +9789,9 @@ Wilchingen
 4047
 4048
 345
+424
+960
 
-Wildberg
-Wilderswil
-Wildhaus
-Wilen bei Wil
-Wiler (Lötschen)
-Wiler bei Utzenstorf
-Willisau Land
-Willisau Stadt
-Wimmis
-Windisch
-Winikon
-Winkel
-Wintersingen
-Winterthur
-Winterthur-Oberseen
-Winterthur-Reutlingen
-Winterthur-Sennhof
-Winterthur-Stadel
-Winznau
-Wisen (SO)
 Wislikofen
 Wittenbach
 Witterswil
@@ -9769,86 +9813,30 @@ Wuppenau
 Würenlingen
 Würenlos
 Wynau
-
-0
-2
-2
-3
-2
-0
-2
-2
-4
-4
-0
-4
-0
-8
-6
-6
-5
-6
-4
-0
-0
-5
-3
-0
-4
-8
-0
-0
-0
-0
-0
-2
-2
-6
-8
-2
-5
-0
-3
-5
-0
-
-54
-
-*
-
-A
-B
-C
-D
-
-A
-
-172.220.111.31
-
-Personnel de la Confédération - O du DFF
-
-Commune
-No
-
-Lieu de travail
-
-Zone
-1989
-
-Commune
-No
-
-Lieu de travail
-
-Zone
-1989
-
-424
-960
-
 Wynigen
 Wyssachen
 
+0
+5
+3
+0
+4
+8
+0
+0
+0
+0
+0
+2
+2
+6
+8
+2
+5
+0
+3
+5
+0
 1
 1
 
@@ -9870,6 +9858,15 @@ Yvorne
 628
 2868
 4183
+
+Zäziwil
+Zeglingen
+Zeihen
+
+2
+0
+0
+
 4263
 1150
 231
@@ -9880,36 +9877,6 @@ Yvorne
 4147
 2834
 4518
-
-Zäziwil
-Zeglingen
-Zeihen
-Zeiningen
-Zell (LU)
-Zell (ZH)
-*
-Zeneggen
-Zermatt
-Zernez
-A * Zernez-la Drossa
-Zetzwil
-Ziefen
-Zihlschlacht
-
-2
-0
-0
-0
-0
-2
-2
-6
-4
-5
-0
-0
-0
-
 887
 3947
 4289
@@ -9932,6 +9899,26 @@ Zihlschlacht
 652
 6011
 
+54
+
+A
+
+Lieu de travail
+
+Zone
+1989
+
+Zeiningen
+Zell (LU)
+Zell (ZH)
+*
+Zeneggen
+Zermatt
+Zernez
+A * Zernez-la Drossa
+Zetzwil
+Ziefen
+Zihlschlacht
 Zimmerwald
 Zizers
 Zofingen
@@ -9940,7 +9927,7 @@ Zollikon
 Zuchwil
 Zufikon
 Zug
-Zug-Oberwil
+A Zug-Oberwil
 Zullwil
 Zumikon
 Zunzgen
@@ -9952,8 +9939,19 @@ Zuzwil (BE)
 Zuzwil (SG)
 Zweisimmen
 Zwingen
+*
 Zwischbergen
 
+0
+0
+2
+2
+6
+4
+5
+0
+0
+0
 1
 0
 3
@@ -9976,15 +9974,9 @@ Zwischbergen
 1
 5
 
-A
-
-*
-
-55
-
 172.220.111.31
 
-Personnel fédéral
+Personnel de la Confédération – O du DFF
 
 Partie 2
 Exploitations ou parties d’exploitations transférées qui donnent droit
@@ -10026,11 +10018,11 @@ Zimmerwald, OFTRM
 
 13
 
-56
+55
 
 172.220.111.31
 
-Personnel de la Confédération - O du DFF
+Personnel fédéral
 
 Partie 3
 Indemnité de résidence en vertu du ch. 4, al. 1, let. a
@@ -10108,10 +10100,4 @@ Supplément en vertu du ch. 4, al. 1, let. c
 Le supplément s’élève à 1099 francs par année pour les enfants jusqu’à 12 ans. Pour
 les enfants de plus de 12 ans, ce montant s’élève à 1275 francs (état 2001)
 
-57
-
-172.220.111.31
-
-58
-
-Personnel fédéral
+56
