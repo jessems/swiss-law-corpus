@@ -4,15 +4,15 @@ sr: "817.026.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/624"
 title: "Ordinanza dell'UFSP del 17 settembre 2008 sulla gomma di guar originaria o proveniente dall'India"
 lang: "it"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/624/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-624-20081001-it-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/624/20091001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-624-20091001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 817.026.1
 Ordinanza dell’UFSP
 sulla gomma di guar originaria o proveniente dall’India
-del 17 settembre 2008 (Stato 1° ottobre 2008)
+del 17 settembre 2008 (Stato 1° ottobre 2009)
 
 L’Ufficio federale della sanità pubblica (UFSP),
 visto l’articolo 68 capoverso 1 dell’ordinanza del 23 novembre 2005 1
@@ -74,13 +74,13 @@ RS 632.10, All.
 3
 Il testo di questa norma può essere ordinato presso il Centro svizzero d’informazione
 sulle regole tecniche (switec), Bürglistrasse 29, 8400 Winthertur (tel.: 051 224 54 54,
-fax: 052 224 54 74, Internet: www.snv.ch, e-mail: verkauf@snv.ch).
+Internet: www.snv.ch).
 
 1
 
 817.026.1
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 5 I rapporti d’analisi emessi da uno dei laboratori elencati nell’allegato non necessi-
 
@@ -102,9 +102,10 @@ Art. 5
 
 Assenza del rapporto d’analisi
 
-1 In caso d’assenza del rapporto d’analisi, l’operatore del settore alimentare sottopo-
+1 In caso d’assenza del rapporto d’analisi, l’operatore del settore alimentare sotto-
 
-ne la partita a un’analisi effettuata da un laboratorio al fine di dimostrarne la conformità ai requisiti stabiliti agli articoli 2 e 3.
+pone la partita a un’analisi effettuata da un laboratorio al fine di dimostrarne la
+conformità ai requisiti stabiliti agli articoli 2 e 3.
 2 Il laboratorio deve soddisfare i requisiti di cui all’articolo 3 capoverso 2 ed esegui-
 
 re il campionamento e l’analisi secondo l’articolo 4.
@@ -138,11 +139,11 @@ Il testo di questa direttiva può essere consultato o ordinato dietro pagamento 
 l’Ufficio federale della sanità pubblica, 3003 Berna.
 http://www.crl-pesticides.eu/library/docs/srm/QuechersForGuarGum.pdf
 
+817.026.1
+
 Gomma di guar originaria o proveniente dall’India
 
 Art. 7
-
-817.026.1
 
 Frazionamento di una partita
 
@@ -157,13 +158,23 @@ Art. 8
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore il 1° ottobre 2008 e ha effetto sino al 30 settembre 2009.
+1 La presente ordinanza entra in vigore il 1° ottobre
+
+2008 e ha effetto sino al
+
+30 settembre 2009.
+2 La validità della presente ordinanza è prorogata fino al 30 settembre 2010.6
+
+6
+
+Introdotto dal n. I dell'O del UFSP del 15 set. 2009, in vigore del 1° ott. 2009
+(RU 2009 4753).
 
 3
 
 817.026.1
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Allegato
 (art. 3 cpv. 5)
@@ -300,7 +311,7 @@ E-Mail: specht@eurofins.de
 
 6
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Gomma di guar originaria o proveniente dall’India
 
@@ -355,7 +366,7 @@ E-Mail: leondi@rrp.demokritos.gr
 
 817.026.1
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 General Chemical State Laboraty (GCSL)
 Division of Environment-Laboratory
@@ -432,4 +443,4 @@ E-Mail: kozplab@ommi.hu
 
 10
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso

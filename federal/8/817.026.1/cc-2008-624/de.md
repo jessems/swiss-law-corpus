@@ -4,8 +4,8 @@ sr: "817.026.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/624"
 title: "Verordnung des BAG vom 17. September 2008 über Guarkernmehl mit Ursprung oder Herkunft Indien"
 lang: "de"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/624/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-624-20081001-de-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/624/20091001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-624-20091001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Indien
 
 817.026.1
 
-vom 17. September 2008 (Stand am 1. Oktober 2008)
+vom 17. September 2008 (Stand am 1. Oktober 2009)
 
 Das Bundesamt für Gesundheit (BAG),
 gestützt auf Artikel 68 Absatz 1 der Lebensmittelund Gebrauchsgegenständeverordnung vom 23. November 20051 (LGV),
@@ -68,10 +68,9 @@ SR 817.02
 2
 SR 632.10 Anhang
 3
-Der Text dieser Norm kann bezogen werden beim Schweizerischen Informationszentrum
-für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur;
-Tel.: 052 224 54 54, Fax: 052 224 54 74, Internetseite: http://www.snv.ch; E-Mail:
-verkauf@snv.ch.
+Der Text dieser Norm kann bezogen werden beim Schweiz. Informationszentrum für
+technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; Tel.: 052 224 54 54;
+www.snv.ch
 
 1
 
@@ -157,6 +156,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2008 in Kraft und gilt bis zum 30. September
 2009.
+2 Die Geltungsdauer dieser Verordnung wird bis zum 30. September 2010 verlän-
+
+gert.6
+
+6
+
+Eingefügt durch Ziff. I der V des BAG vom 15. Sept. 2009, in Kraft seit 1. Okt. 2009
+(AS 2009 4753).
 
 3
 

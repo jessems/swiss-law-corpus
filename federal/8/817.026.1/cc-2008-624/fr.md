@@ -4,15 +4,15 @@ sr: "817.026.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/624"
 title: "Ordonnance de l'OFSP du 17 septembre 2008 sur la gomme de guar originaire ou en provenance d'Inde"
 lang: "fr"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/624/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-624-20081001-fr-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/624/20091001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-624-20091001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 817.026.1
 Ordonnance de l’OFSP
 sur la gomme de guar originaire ou en provenance d’Inde
-du 17 septembre 2008 (Etat le 1er octobre 2008)
+du 17 septembre 2008 (Etat le 1er octobre 2009)
 
 L’Office fédéral de la santé publique (OFSP),
 vu l’art. 68, al. 1, de l’ordonnance du 23 novembre 2005 sur les denrées alimentaires
@@ -57,11 +57,6 @@ b.
 un laboratoire ayant engagé les procédures d’accréditation nécessaires et
 dont les systèmes de contrôle de qualité en vigueur sont adéquats.
 
-3 Le résultat d’analyse doit être rapporté avec l’incertitude de mesure élargie.
-4 L’autorité compétente du pays où est situé le laboratoire doit confirmer par écrit
-
-que le laboratoire répond aux conditions fixées à l’al. 2 (validation).
-
 RO 2008 4477
 1
 RS 817.02
@@ -69,15 +64,19 @@ RS 817.02
 RS 632.10 annexe
 3
 Le texte de cette norme peut être commandé auprès du Centre suisse d’information pour
-les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (tél.: 052 224 54 54,
-fax: 052 224 54 74, Internet: www.snv.ch, courriel: verkauf@snv.ch).
+les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (tél.: 052 224 54 54)
+www.snv.ch
 
 1
 
 817.026.1
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
+3 Le résultat d’analyse doit être rapporté avec l’incertitude de mesure élargie.
+4 L’autorité compétente du pays où est situé le laboratoire doit confirmer par écrit
+
+que le laboratoire répond aux conditions fixées à l’al. 2 (validation).
 5 Les rapports d’analyse établis par l’un des laboratoires figurant en annexe ne
 
 nécessitent aucune validation.
@@ -124,13 +123,6 @@ importés, l’autorité d’exécution compétente vérifie que cette exigence 
 2 Chaque lot est identifié au moyen d’un code correspondant au code figurant sur le
 
 rapport d’analyse. Chaque sac individuel du lot – ou toute autre forme de conditionnement – est identifié par ce code.
-Art. 7
-
-Fractionnement d’un lot
-
-1 Lors du fractionnement d'un lot, chaque partie du lot est accompagnée, jusqu’au
-
-stade de la vente en gros, d’une copie certifiée du rapport d’analyse.
 
 4
 
@@ -145,23 +137,39 @@ http://www.crl-pesticides.eu/library/docs/srm/QuechersForGuarGum.pdf
 
 Gomme de guar originaire ou en provenance d’Inde
 
+Art. 7
+
 817.026.1
 
-2 Des copies certifiées du rapport d’analyse sont délivrées par l’autorité d’exécution
-compétente si l’établissement du secteur alimentaire indique son intention de fractionner le lot concerné.
+Fractionnement d’un lot
 
+1 Lors du fractionnement d'un lot, chaque partie du lot est accompagnée, jusqu’au
+
+stade de la vente en gros, d’une copie certifiée du rapport d’analyse.
+2 Des copies certifiées du rapport d’analyse sont délivrées par l’autorité d’exécution
+
+compétente si l’établissement du secteur alimentaire indique son intention de fractionner le lot concerné.
 Art. 8
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1er octobre 2008 et a effet jusqu’au
+1 La présente ordonnance entre en vigueur le 1er octobre 2008 et a effet jusqu’au
+
 30 septembre 2009.
+2 La durée de validité de la présente ordonnance est prolongée jusqu’au 30 sep-
+
+tembre 2010.6
+
+6
+
+Introduit par le ch. I de l'O de l'OFSP du 15 sept. 2009, en vigueur depuis le 1er oct. 2009
+(RO 2009 4753).
 
 3
 
 817.026.1
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 Annexe
 (art. 3, al. 5)
@@ -256,7 +264,7 @@ E-Mail: specht@eurofins.de
 
 817.026.1
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 Sofia GmbH
 Rudower Chaussee 29
@@ -344,7 +352,7 @@ E-Mail: labo35@scl.finances.gouv.fr
 
 817.026.1
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 Grèce
 Mass Spectrometry and Dioxin Analysis Lab.
@@ -432,4 +440,4 @@ Tél.: +46 510 88 700
 
 10
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
