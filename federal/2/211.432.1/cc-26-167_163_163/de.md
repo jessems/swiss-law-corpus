@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/26/167_163_163"
 title: "Verordnung vom 22. Februar 1910 betreffend das Grundbuch (GBV)"
 short: "GBV"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/167_163_163/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-26-167_163_163-20080701-de-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/167_163_163/20091001/de/pdf-a/fedlex-data-admin-ch-eli-cc-26-167_163_163-20091001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ betreffend das Grundbuch
 211.432.1
 
 (GBV)1
-vom 22. Februar 1910 (Stand am 1. Juli 2008)
+vom 22. Februar 1910 (Stand am 1. Oktober 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 943, 945, 949, 949a, 953, 954, 956, 967, 970, 970a, 977 und
@@ -175,7 +175,7 @@ den Grundbuchämtern der übrigen Kreise durch Zustellung eines Auszuges Mitteil
 2 Die Liegenschaft ist daraufhin auch in den übrigen Kreisen in der Weise in das
 
 Grundbuch aufzunehmen, dass das Hauptbuchblatt mit der Aufschrift «Kopie von
-Nr. ... des Grundbuchkreises ...» versehen wird.
+Nr. … des Grundbuchkreises …» versehen wird.
 3 Auf dem Grundbuchblatt der Hauptaufnahme ist auf die Grundbuchblätter der
 
 Nebenaufnahmen und auf jedem der letztem auf die Hauptaufnahme und die übrigen
@@ -559,25 +559,18 @@ oder den rechtskräftigen Entscheid.
 3 Zur Erbringung des Ausweises genügt die Wiedergabe der für die Eigentumsüber-
 
 tragung notwendigen Angaben.44
-Art. 18a45
-1 Erfolgt der Eigentumserwerb auf Grund von Tatbeständen nach dem FusG, so wird
-
-der Ausweis für den Eigentumsübergang erbracht:
 
 40
 41
 42
 43
 44
-45
 
 Fassung gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
 SR 220
 Eingefügt durch Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
 Eingefügt durch Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
 Eingefügt durch Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
-Eingefügt durch Anhang Ziff. 2 der V vom 21. April 2004, in Kraft seit 1. Juli 2004
-(AS 2004 2669).
 
 9
 
@@ -585,6 +578,10 @@ Eingefügt durch Anhang Ziff. 2 der V vom 21. April 2004, in Kraft seit 1. Juli 
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
+Art. 18a45
+1 Erfolgt der Eigentumserwerb auf Grund von Tatbeständen nach dem FusG, so wird
+
+der Ausweis für den Eigentumsübergang erbracht:
 a.
 
 im Falle der Fusion, wenn der übernehmende Rechtsträger im Handelsregister eingetragen ist: durch einen beglaubigten Handelsregisterauszug des
@@ -632,11 +629,13 @@ Privatrechts, der Umwandlung solcher Institute in Rechtsträger des Privatrechts
 der Vermögensübertragung unter Beteiligung eines Instituts des öffentlichen Rechts
 wird der Rechtsgrundausweis erbracht durch einen beglaubigten Handelsregisterauszug des übernehmenden oder umgewandelten Rechtsträgers und einen beglaubigten
 Auszug aus dem die Grundstücke enthaltenden Teil des Inventars.
-
+45
 46
 
 10
 
+Eingefügt durch Anhang Ziff. 2 der V vom 21. April 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2669).
 Fassung gemäss Anhang 2 Ziff. 3 der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 2923).
 
@@ -853,8 +852,9 @@ ben, so muss dies ausdrücklich aus dem Hauptbuchblatt hervorgehen.62
 Art. 28
 1 Sämtliche Belege, auf deren Vorlegung hin eine Eintragung in das Hauptbuch vor-
 
-genommen wird, sind womöglich in gleichem Format einzureichen, mit der Ordnungsnummer und der Nummer des Hauptbuchblattes zu versehen und in dem für
-jedes Grundbuchblatt besonders anzulegenden Faszikel der Grundbuchakten (Belege) geordnet aufzubewahren.
+genommen wird, sind womöglich in gleichem Format einzureichen, mit der Ordnungsnummer und der Nummer des Hauptbuchblattes zu versehen und in dem für jedes
+Grundbuchblatt besonders anzulegenden Faszikel der Grundbuchakten (Belege)
+geordnet aufzubewahren.
 
 57
 58
@@ -938,22 +938,21 @@ für juristische Personen und für Kollektiv- und Kommanditgesellschaften:
 die Firma oder der Name, der Sitz und die Rechtsform, wenn diese nicht aus
 dem Namen oder der Firma hervorgeht;
 
-c.
-
-für einfache Gesellschaften und Gemeinschaften, in denen die beteiligten
-Personen durch Gesetzesvorschrift oder Vertrag verbunden und Gesamteigentümer sind: die Angaben über die daran beteiligten Personen nach
-
 Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
 Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
 
 15
 
 211.432.1
+c.
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
+für einfache Gesellschaften und Gemeinschaften, in denen die beteiligten
+Personen durch Gesetzesvorschrift oder Vertrag verbunden und Gesamteigentümer sind: die Angaben über die daran beteiligten Personen nach
 Buchstabe a oder b; für Erbengemeinschaften genügt die Bezeichnung der
 Erbengemeinschaft (Art. 33 Abs. 3).
+
 3 Weitere Personendaten dürfen im Hauptbuch nur angegeben werden, soweit sie zur
 
 Identifikation nötig sind.
@@ -985,17 +984,12 @@ dem Boden werden, soweit erforderlich, als Dienstbarkeiten eingetragen.
 3 Bei Gesamteigentum muss den Angaben nach Artikel 31 Absatz 2 Buchstabe c das
 
 die Gemeinschaft oder Gesellschaft begründende Rechtsverhältnis beigefügt werden.69
-Art. 33a70
-1 Stockwerkeigentum wird auf dem Hauptbuchblatt der Liegenschaft oder des Bau-
-
-rechtes in der Eigentumskolumne eingetragen.
 
 65
 66
 67
 68
 69
-70
 
 16
 
@@ -1005,13 +999,15 @@ Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
 Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
 Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
 Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
-Eingefügt durch Ziff. I des BRB vom 21. April 1964, in Kraft seit 1. Jan. 1965
-(AS 1964 413 1005).
 
 Grundbuch
 
 211.432.1
 
+Art. 33a70
+1 Stockwerkeigentum wird auf dem Hauptbuchblatt der Liegenschaft oder des Bau-
+
+rechtes in der Eigentumskolumne eingetragen.
 2 Die Eintragung umfasst:
 
 a.
@@ -1024,8 +1020,7 @@ den Bruchteil (Wertquote) eines jeden Stockwerkes, ausgedrückt in Hundertsteln 
 
 c.
 
-die Bezeichnung des Eigentumsverhältnisses als Stockwerkeigentum
-(StWE);
+die Bezeichnung des Eigentumsverhältnisses als Stockwerkeigentum (StWE);
 
 d.
 
@@ -1061,18 +1056,13 @@ verlangt werden, wenn mit der Anmeldung der Aufteilungsplan eingereicht wird.
 
 rechtes und auf den Blättern der Stockwerke die Anmerkung «Begründung des
 StWE vor der Erstellung des Gebäudes» ein.
-3 Die Fertigstellung des Gebäudes ist dem Grundbuchamt anzuzeigen, gegebenen-
 
-falls unter Einreichung des nach der Bauausführung berichtigten Aufteilungsplanes,
-der auf Verlangen des Grundbuchverwalters durch die amtliche Bestätigung gemäss
-Artikel 33b Absatz 2 zu ergänzen ist.
-4 Wird diese Bestätigung nicht beigebracht oder sonst wie festgestellt, dass die zu
-
-Sonderrecht ausgeschiedenen Räume nicht in sich abgeschlossene Wohnungen oder
-zu anderen Zwecken bestimmte Raumeinheiten mit eigenem Zugang sind, so ist das
+70
 71
 72
 
+Eingefügt durch Ziff. I des BRB vom 21. April 1964, in Kraft seit 1. Jan. 1965
+(AS 1964 413 1005).
 Eingefügt durch Ziff. I des BRB vom 21. April 1964, in Kraft seit 1. Jan. 1965
 (AS 1964 413 1005).
 Eingefügt durch Ziff. I des BRB vom 21. April 1964, in Kraft seit 1. Jan. 1965
@@ -1084,6 +1074,15 @@ Eingefügt durch Ziff. I des BRB vom 21. April 1964, in Kraft seit 1. Jan. 1965
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
+3 Die Fertigstellung des Gebäudes ist dem Grundbuchamt anzuzeigen, gegebenen-
+
+falls unter Einreichung des nach der Bauausführung berichtigten Aufteilungsplanes,
+der auf Verlangen des Grundbuchverwalters durch die amtliche Bestätigung gemäss
+Artikel 33b Absatz 2 zu ergänzen ist.
+4 Wird diese Bestätigung nicht beigebracht oder sonst wie festgestellt, dass die zu
+
+Sonderrecht ausgeschiedenen Räume nicht in sich abgeschlossene Wohnungen oder
+zu anderen Zwecken bestimmte Raumeinheiten mit eigenem Zugang sind, so ist das
 Stockwerkeigentum nach fruchtloser Fristansetzung in sinngemässer Anwendung
 von Artikel 976 des Zivilgesetzbuches zu löschen und damit in gewöhnliches Miteigentum zurückzuführen.
 5 …73
@@ -1134,26 +1133,23 @@ den Hinweis auf den Beleg.
 
 3 Das Stichwort wird vom Grundbuchverwalter festgelegt.
 
-Art. 3675
-Art. 37
-1 Bei Eintragung und Einschreibung einer Grundlast soll ausserdem ihr Gesamtwert
-
-gemäss Artikel 783 Absatz 2 des Zivilgesetzbuches angegeben werden.
-
 73
 74
-75
 
 18
 
 Aufgehoben durch Ziff. I der V vom 23. Nov. 1994 (AS 1995 14).
 Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
-Aufgehoben durch Ziff. I der V vom 23. Nov. 1994 (AS 1995 14).
 
 Grundbuch
 
 211.432.1
 
+Art. 3675
+Art. 37
+1 Bei Eintragung und Einschreibung einer Grundlast soll ausserdem ihr Gesamtwert
+
+gemäss Artikel 783 Absatz 2 des Zivilgesetzbuches angegeben werden.
 2 Bei
 
 Eintragung und Einschreibung von Dienstbarkeiten kann ebenfalls ein
@@ -1180,6 +1176,10 @@ Art. 40
 1 Die Grundpfandrechte werden in der gleichnamigen Abteilung des Hauptbuch-
 
 blatts eingetragen. Die Eintragung enthält:
+
+75
+76
+
 a.
 
 die Bezeichnung mit einer Ziffer oder Litera;
@@ -1202,6 +1202,12 @@ e.
 
 die Pfandstelle (Rang);
 
+Aufgehoben durch Ziff. I der V vom 23. Nov. 1994 (AS 1995 14).
+Aufgehoben durch Ziff. I der V vom 23. Nov. 1994 (AS 1995 14).
+
+19
+
+211.432.1
 f.
 
 das Datum der Eintragung;
@@ -1210,22 +1216,12 @@ g.
 
 den Hinweis auf den Beleg.77
 
+Ergänzungs- und Ausführungserlasse zum ZGB
+
 2 Haben die Parteien besondere Vereinbarungen über Rückzahlungen und Kündi-
 
 gungen oder über Amortisation der Pfandschuld getroffen, so soll in der Kolumne
 «Bemerkungen» auf das Bestehen solcher Vereinbarungen hingewiesen werden.
-76
-77
-
-Aufgehoben durch Ziff. I der V vom 23. Nov. 1994 (AS 1995 14).
-Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
-
-19
-
-211.432.1
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
 3 Vereinbarungen über das Nachrücken von Grundpfandgläubigern (Art. 814 Abs. 3
 
 ZGB) werden in der Kolumne «Vormerkungen» eingetragen.
@@ -1263,19 +1259,20 @@ Angabe der Nummern von sämtlichen Verpfändungen Mitteilung zu machen ist.
 
 sind, können die Kantone denjenigen Grundbuchverwalter, bei dem gemäss Absatz 2
 dieses Artikels die erste Anmeldung zu geschehen hat, verpflichten, von Amtes
-wegen die Eintragung der Grundpfandrechte in den übrigen Grundbuchkreisen zu
-veranlassen.
-
+77
 78
 
 20
 
+Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
 Eingefügt durch Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
 
 Grundbuch
 
 211.432.1
 
+wegen die Eintragung der Grundpfandrechte in den übrigen Grundbuchkreisen zu
+veranlassen.
 Art. 43
 Gehören in den Fällen des Artikels 42 Absatz 1 oder 2 mehrere Grundstücke innerhalb eines Grundbuchkreises verschiedenen Eigentümern, so ist die Anmeldung zur
 Eintragung für alle Grundstücke gleichzeitig anzubringen.
@@ -1306,17 +1303,6 @@ allen Fällen vorzunehmen hat, wo die Parteien hierüber nichts vereinbaren.
 2 Nimmt der Grundbuchverwalter diese Verteilung vor, so hat er den Beteiligten
 
 unverzüglich davon Kenntnis zu geben.
-Art. 4779
-1 Die Eintragung der Verpfändung von Miteigentumsanteilen soll, wenn für diese
-
-nicht besondere Blätter eröffnet sind, ausser den in Artikel 40 verlangten Angaben
-noch die Bezeichnung des verpfändeten Anteils in der Kolumne «Bemerkungen»,
-z. B. «am Anteil Litera … des NN» oder «am Anteil Ziffer … des NN», enthalten.
-
-79
-
-Fassung gemäss Ziff. I des BRB vom 21. April 1964, in Kraft seit 1. Jan. 1965
-(AS 1964 413 1005).
 
 21
 
@@ -1324,6 +1310,12 @@ Fassung gemäss Ziff. I des BRB vom 21. April 1964, in Kraft seit 1. Jan. 1965
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
+Art. 4779
+1 Die Eintragung der Verpfändung von Miteigentumsanteilen soll, wenn für diese
+
+nicht besondere Blätter eröffnet sind, ausser den in Artikel 40 verlangten Angaben
+noch die Bezeichnung des verpfändeten Anteils in der Kolumne «Bemerkungen»,
+z. B. «am Anteil Litera … des NN» oder «am Anteil Ziffer … des NN», enthalten.
 2 Bestehen Grundpfandrechte oder Grundlasten an Miteigentumsanteilen, so können
 
 solche Rechte nicht mehr zu Lasten des im Miteigentum stehenden Grundstückes
@@ -1362,19 +1354,14 @@ noch die Bezeichnung «Baupfandrecht» in der Kolumne «Bemerkungen» enthalten.
 2 Die entsprechende Bemerkung zum Eintrag des gesetzlichen Pfandrechtes für den
 
 Baurechtszins (Art. 779i und k ZGB) lautet: «Baurechtszins».
-3 Zum Eintrag des Pfandrechtes für die Heimfallsentschädigung (Art. 779d Abs. 2
-
-und 3 ZGB) lautet sie: «Heimfallsentschädigung».
-4 Die
-
-Bezeichnung «Heimfallsentschädigung» wird statt der Pfandstelle mit der
-Abkürzung «HfE» eingetragen und durch die Bemerkung ergänzt, dass das Pfandrecht den Rang des gelöschten Baurechtes hat.
-
+79
 80
 81
 
 22
 
+Fassung gemäss Ziff. I des BRB vom 21. April 1964, in Kraft seit 1. Jan. 1965
+(AS 1964 413 1005).
 Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
 (AS 1987 1600).
 Fassung gemäss Ziff. I des BRB vom 29. Juni 1965 (AS 1965 467).
@@ -1383,7 +1370,14 @@ Grundbuch
 
 211.432.1
 
+3 Zum Eintrag des Pfandrechtes für die Heimfallsentschädigung (Art. 779d Abs. 2
+und 3 ZGB) lautet sie: «Heimfallsentschädigung».
+4 Die
+
+Bezeichnung «Heimfallsentschädigung» wird statt der Pfandstelle mit der
+Abkürzung «HfE» eingetragen und durch die Bemerkung ergänzt, dass das Pfandrecht den Rang des gelöschten Baurechtes hat.
 Art. 51
+
 1 Die
 
 Angabe des Bevollmächtigten bei Schuldbrief oder Gült (Art. 860 ZGB)
@@ -1415,21 +1409,8 @@ mit Ziffern gekennzeichnet werden.
 
 «Vormerkungen», «Anmerkungen» und in der Grundstücksbeschreibung vorgenommen werden.
 
-IV. Ausstellung der Schuldbriefe und Gülten und der Urkunden
-über die Pfandverschreibungen
-Art. 53
-1 Soll ein Schuldbrief oder eine Gült errichtet werden, so stellt der Grundbuchver-
-
-walter sofort nach der Eintragung des Pfandrechts im Hauptbuch den Pfandtitel aus.
-2 Der Pfandtitel ist nach dem Muster des Amtes für Grundbuch- und Bodenrecht zu
-
-erstellen. Es ist darin mindestens aufzuführen:
-a.
-
 82
 
-die Bezeichnung als Schuldbrief oder Gült und die Angabe des Gläubigers,
-oder die Angabe, dass der Titel auf den Inhaber lautet;
 Eingefügt durch Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
 (AS 1987 1600).
 
@@ -1438,6 +1419,20 @@ Eingefügt durch Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
 211.432.1
 
 Ergänzungs- und Ausführungserlasse zum ZGB
+
+IV. Ausstellung der Schuldbriefe und Gülten und der Urkunden
+über die Pfandverschreibungen
+Art. 53
+1 Soll ein Schuldbrief oder eine Gült errichtet werden, so stellt der Grundbuchver-
+
+walter sofort nach der Eintragung des Pfandrechts im Hauptbuch den Pfandtitel aus.
+2 Der Pfandtitel ist nach dem Muster des Eidgenössischen Amtes für Grundbuch-
+
+und Bodenrecht zu erstellen. Es ist darin mindestens aufzuführen:
+a.
+
+die Bezeichnung als Schuldbrief oder Gült und die Angabe des Gläubigers,
+oder die Angabe, dass der Titel auf den Inhaber lautet;
 
 b.
 
@@ -1486,6 +1481,21 @@ Angaben nach Absatz 2 Buchstaben e–h aufgeführt werden.84
 aus dem Hauptbuch wiedergegeben werden. Der Titel darf auch Hinweise auf ein
 Drittpfandverhältnis sowie auf die Übertragung, Aufbewahrung, Kraftloserklärung
 des Titels und ähnliches enthalten.85
+83
+84
+85
+
+24
+
+Fassung gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
+Fassung gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
+Eingefügt durch Ziff. I des BRB vom 21. April 1964 (AS 1964 413). Fassung gemäss
+Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
+
+Grundbuch
+
+211.432.1
+
 5 Umfasst der Titel einschliesslich eines Auszugs aus dem Hauptbuch mehrere Sei-
 
 ten und bilden diese keine körperliche Einheit, so ist auf jeder beschrifteten Seite die
@@ -1495,24 +1505,6 @@ Titelnummer anzugeben; die Seiten sind durch gegenseitige Hinweise auf die Seite
 Auszugs nach Absatz 4 zu aufwendig oder würde der Titel dadurch unübersichtlich
 oder zu umfangreich, so dürfen die Angaben auf diejenigen über die vorgehenden
 und gleichrangigen Pfandrechte (mit Einschluss der leeren Pfandstellen und vorbehaltenen Vorgänge), Grundlasten, selbständigen und dauernden Rechte, Nutzniessungen und Wohnrechte beschränkt werden. In diesem Fall muss im Titel darauf
-
-83
-84
-85
-86
-
-24
-
-Fassung gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
-Fassung gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
-Eingefügt durch Ziff. I des BRB vom 21. April 1964 (AS 1964 413). Fassung gemäss
-Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
-Eingefügt durch Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
-
-Grundbuch
-
-211.432.1
-
 hingewiesen werden, dass allfällige andere vorgehende Belastungen aus dem Hauptbuch ersichtlich sind.87
 7 Wird
 
@@ -1542,23 +1534,16 @@ Soll ein Schuldbrief oder eine Gült auf mehrere, in verschiedenen Grundbuchkrei
 gelegene Grundstücke als Gesamtpfand errichtet werden (Art. 42 Abs. 2), so hat
 jeder Grundbuchverwalter die in seinem Kreis gelegenen Grundstücke in den Pfandtitel aufzunehmen. Der Pfandtitel ist vom Grundbuchverwalter jedes betroffenen
 Kreises zu unterschreiben.
-Art. 5790
-Art. 58
-1 Der Grundbuchverwalter darf die Pfandtitel dem Gläubiger oder seinem Beauftragten nur dann aushändigen, wenn der Schuldner und der Eigentümer des belasteten
-Grundstücks schriftlich ihre Zustimmung erklärt haben (Art. 857 Abs. 3 ZGB).
-2 Diese Einwilligung kann in die Anmeldung des Pfandrechts zur Eintragung in das
 
-Grundbuch aufgenommen werden.
-
+86
 87
 88
 89
-90
 
 Eingefügt durch Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
 Eingefügt durch Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
+Eingefügt durch Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
 Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
-Aufgehoben durch Ziff. I der V vom 23. Nov. 1994 (AS 1995 14).
 
 25
 
@@ -1566,6 +1551,13 @@ Aufgehoben durch Ziff. I der V vom 23. Nov. 1994 (AS 1995 14).
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
+Art. 5790
+Art. 58
+1 Der Grundbuchverwalter darf die Pfandtitel dem Gläubiger oder seinem Beauftragten nur dann aushändigen, wenn der Schuldner und der Eigentümer des belasteten
+Grundstücks schriftlich ihre Zustimmung erklärt haben (Art. 857 Abs. 3 ZGB).
+2 Diese Einwilligung kann in die Anmeldung des Pfandrechts zur Eintragung in das
+
+Grundbuch aufgenommen werden.
 Art. 59
 1 Die Ausstellung von Grundpfandverschreibungen und Schuldbriefen zur Sicher-
 
@@ -1593,27 +1585,15 @@ Behörde.
 die entsprechende Änderung gleichzeitig im Pfandtitel vorgenommen wird. Ist der
 Pfandtitel abhanden gekommen, so darf eine Änderung nur vorgenommen werden,
 wenn der Titel vom Richter kraftlos erklärt und an seiner Stelle ein Ersatztitel (Duplikat) ausgestellt worden ist.92
-4 Die besonderen Bestimmungen über die Voraussetzungen der Abänderung oder
 
-Löschung ungerechtfertigter oder bedeutungslos gewordener Einträge (Art. 975 und
-976 ZGB) bleiben vorbehalten.
-Art. 6293
-1 Eine Eintragung wird gelöscht, indem sie vollständig gestrichen und bei der betref-
-
-fenden Stelle die Bemerkung «... gelöscht» eingeschrieben wird. Datum und Beleg
-der Löschung müssen angegeben werden.
-2 Die Löschung erhält die gleiche Litera oder Ziffer, mit der die gelöschte Eintra-
-
-gung versehen war.
+90
 91
 92
-93
 
 26
 
+Aufgehoben durch Ziff. I der V vom 23. Nov. 1994 (AS 1995 14).
 Fassung gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
-Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
-(AS 1987 1600).
 Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
 (AS 1987 1600).
 
@@ -1621,6 +1601,18 @@ Grundbuch
 
 211.432.1
 
+4 Die besonderen Bestimmungen über die Voraussetzungen der Abänderung oder
+
+Löschung ungerechtfertigter oder bedeutungslos gewordener Einträge (Art. 975 und
+976 ZGB) bleiben vorbehalten.
+Art. 6293
+1 Eine Eintragung wird gelöscht, indem sie vollständig gestrichen und bei der betref-
+
+fenden Stelle die Bemerkung «… gelöscht» eingeschrieben wird. Datum und Beleg
+der Löschung müssen angegeben werden.
+2 Die Löschung erhält die gleiche Litera oder Ziffer, mit der die gelöschte Eintra-
+
+gung versehen war.
 Art. 63
 Wird ein vorgehendes Grundpfandrecht getilgt, ohne dass an dessen Stelle sofort
 und für die ganze ursprüngliche Pfandsumme ein neues errichtet wird, und ohne dass
@@ -1642,13 +1634,35 @@ durchgestrichen und mit einem Löschungsvermerk versehen wird. Der Löschungsver
 sich eine Neuausstellung als zweckmässiger als die Änderung, so stellt der Grundbuchverwalter unter Entkräftung des alten einen neuen Pfandtitel aus und vermerkt
 darauf die Neuausstellung. Wird ein Namentitel neu ausgestellt, so ist als Gläubiger
 diejenige Person anzugeben, an welche der Titel zuletzt übertragen wurde.95
-4 Der entkräftete Pfandtitel ist zusammen mit dem neu ausgestellten Titel der be-
+4 Der
 
-rechtigten Person auszuhändigen, wenn diese es verlangt. Das kantonale Recht kann
-eine andere Regelung vorsehen.96
+entkräftete Pfandtitel ist zusammen mit dem neu ausgestellten Titel der
+berechtigten Person auszuhändigen, wenn diese es verlangt. Das kantonale Recht
+kann eine andere Regelung vorsehen.96
+
 5 Wird das Grundpfandrecht im Grundbuch gelöscht, so ist der entkräftete Titel dem
 
 Grundeigentümer auf dessen Verlangen auszuhändigen.97
+
+93
+94
+95
+96
+97
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
+(AS 1987 1600).
+Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
+Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
+Fassung gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
+Eingefügt durch Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
+
+27
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
 Art. 6598
 1 Eine Eintragung wird abgeändert, indem entweder die ganze Eintragung oder bloss
 
@@ -1661,26 +1675,6 @@ Art. 66
 1 Der Übergang des Gläubigerrechts aus Grundpfandforderungen wird im Grund-
 
 buch nicht eingetragen.
-
-94
-95
-96
-97
-98
-
-Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
-Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
-Fassung gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
-Eingefügt durch Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
-Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
-(AS 1987 1600).
-
-27
-
-211.432.1
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
 2 In einem besonderen Register (Art. 108 Abs. 1 Bst. b) oder auf dem Hauptbuch-
 
 blatt in der Abteilung «Grundpfandrechte» ist dagegen die Person zu bezeichnen
@@ -1713,22 +1707,26 @@ unterzeichnet werden.
 anzumerken, die sich aus den Eintragungen und Löschungen in den anderen Abteilungen des Grundbuchblattes ergeben und die von Einfluss auf das Pfandrecht sind
 (Veräusserung des Grundstücks, Aufhebung von Dienstbarkeiten und Grundlasten,
 die dem verpfändeten Grundstücke zustanden).
+
+98
+99
+
+28
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
+(AS 1987 1600).
+Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
+
+Grundbuch
+
+211.432.1
+
 3 Bei der Ausgabe von Anleihenstiteln können hierüber spezielle Vorschriften auf-
 
 gestellt werden, auf die im Grundbuch in der Kolumne «Bemerkungen» zu verweisen ist.
 Art. 69
 Die Belege für die Abänderung oder Löschung eines Eintrages sind gemäss den
 Vorschriften der Artikel 28 und 29 aufzubewahren.
-
-99
-
-28
-
-Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
-
-Grundbuch
-
-211.432.1
 
 VI. Vormerkungen
 Art. 70
@@ -1757,6 +1755,20 @@ eigentümer, des Bauberechtigten und des Eigentümers des mit dem Baurecht
 belasteten Grundstückes sowie zur Vormerkung der Wegbedingung des Rechtes, die
 Aufhebung des Miteigentums zu verlangen, bedarf es einer Vereinbarung in der
 Form der öffentlichen Beurkundung.
+
+100
+
+Fassung gemäss Art. 7 Ziff. 1 der Verordnung vom 4. Oktober 1993 über das bäuerliche
+Bodenrecht, in Kraft seit 1. Jan. 1994 (SR 211.412.110).
+101 Eingefügt durch Ziff. I des BRB vom 21. April 1964, in Kraft seit 1. Jan. 1965
+(AS 1964 413 1005).
+
+29
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
 3 Ist die Vormerkung vereinbart, so ist jeder aus dieser Vereinbarung Berechtigte
 
 oder Verpflichtete zu ihrer Anmeldung befugt.
@@ -1765,21 +1777,6 @@ Art. 71b102
 
 Wiederherstellung des ursprünglichen Zustandes nach dem Untergang des Baurechtes (Art. 779e ZGB) müssen als Ausweis für die Vormerkung öffentlich beurkundet
 sein.
-
-100
-
-Fassung gemäss Art. 7 Ziff.1 der Verordnung vom 4. Oktober 1993 über das bäuerliche
-Bodenrecht, in Kraft seit 1. Jan. 1994 (SR 211.412.110).
-101 Eingefügt durch Ziff. I des BRB vom 21. April 1964, in Kraft seit 1. Jan. 1965
-(AS 1964 413 1005).
-102 Eingefügt durch Ziff. I des BRB vom 29. Juni 1965 (AS 1965 467).
-
-29
-
-211.432.1
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
 2 In schriftlicher Form bilden diese Vereinbarungen den Ausweis für die Vormer-
 
 kung, wenn das Baurecht nicht ein selbständiges und dauerndes Recht ist.
@@ -1823,26 +1820,24 @@ Art. 75
 1 Für die Vormerkung vorläufiger Eintragungen bedarf es der schriftlichen Einwilli-
 
 gung des Eigentümers und der übrigen Beteiligten oder der Anordnung des Richters.
-2 Vorläufige Eintragungen sind mit der Abkürzung «V.E.» zu versehen und sollen in
-
-Stichworten den wesentlichen Inhalt des Rechts, den Berechtigten, das Datum der
-Anmeldung und den Hinweis auf den Beleg enthalten.105
-
+102
 103
 104
-105
 
 30
 
+Eingefügt durch Ziff. I des BRB vom 29. Juni 1965 (AS 1965 467).
 Fassung gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
 Aufgehoben durch Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
-Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
-(AS 1987 1600).
 
 Grundbuch
 
 211.432.1
 
+2 Vorläufige Eintragungen sind mit der Abkürzung «V.E.» zu versehen und sollen in
+
+Stichworten den wesentlichen Inhalt des Rechts, den Berechtigten, das Datum der
+Anmeldung und den Hinweis auf den Beleg enthalten.105
 Art. 76
 1 Die Vormerkung einer vorläufigen Eintragung ist von Amtes wegen zu löschen,
 
@@ -1885,19 +1880,13 @@ VII. Anmerkungen
 Art. 78107
 Soweit die Artikel 79 und 80 nichts anderes bestimmen, gelten für die Anmerkungen
 sinngemäss die Vorschriften über die Eintragungen.
-Art. 79108
-1 Anmerkungen, die auf dem Privatrecht beruhen, sind auf dem Hauptbuchblatt oder
 
-in der Grundstücksbeschreibung mit einem Stichwort und dem Hinweis auf den
-Beleg einzuschreiben.
+105
 
-106
-107
-
-Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
 Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
 (AS 1987 1600).
-108 Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
+106 Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
+107 Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
 (AS 1987 1600).
 
 31
@@ -1906,6 +1895,11 @@ Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
+Art. 79108
+1 Anmerkungen, die auf dem Privatrecht beruhen, sind auf dem Hauptbuchblatt oder
+
+in der Grundstücksbeschreibung mit einem Stichwort und dem Hinweis auf den
+Beleg einzuschreiben.
 2 Zugehör (Art. 946 Abs. 2 ZGB) wird auf Anmeldung des Eigentümers angemerkt;
 
 können die einzelnen Zugehörstücke aus Platzgründen in der Abteilung «Anmerkungen» oder in der Grundstücksbeschreibung nicht angegeben werden, so ist das
@@ -1941,6 +1935,26 @@ belasteten Grundstücks mit einem Stichwort angemerkt. Das kantonale Recht kann
 vorsehen, dass die Anmerkung von Amtes wegen vorgenommen wird; es bezeichnet
 die hierfür nötigen Ausweise.112
 
+108
+109
+110
+111
+112
+
+32
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
+(AS 1987 1600).
+SR 221.213.2
+Aufgehoben durch Ziff. I der V vom 23. Nov. 1994 (AS 1995 14).
+Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
+(AS 1987 1600).
+Fassung gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
+
+Grundbuch
+
+211.432.1
+
 3 Der Beitritt zu einer Körperschaft zum Zwecke der Bodenverbesserung (Art. 703
 
 ZGB) wird auf Anmeldung des vom kantonalen Recht bezeichneten Organs angemerkt.
@@ -1948,23 +1962,6 @@ ZGB) wird auf Anmeldung des vom kantonalen Recht bezeichneten Organs angemerkt.
 
 schrieben ist (Art. 962 ZGB), werden auf Grund einer rechtskräftigen Verfügung der
 zuständigen Behörde oder auf Anmeldung des Eigentümers angemerkt.
-
-109
-110
-111
-
-SR 221.213.2
-Aufgehoben durch Ziff. I der V vom 23. Nov. 1994 (AS 1995 14).
-Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
-(AS 1987 1600).
-112 Fassung gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
-
-32
-
-Grundbuch
-
-211.432.1
-
 5 Beschränkungen auf Grund eines Bundesgesetzes, für die das Bundesrecht eine
 
 Anmerkung vorsieht, werden auf Grund einer rechtskräftigen Verfügung der zuständigen Behörde oder auf Anmeldung des Eigentümers angemerkt.
@@ -2002,8 +1999,8 @@ Konkurseröffnung (Art. 176 SchKG), die Nachlassstundung (Art. 296
 SchKG), der Nachlassvertrag mit Vermögensabtretung (Art. 319 SchKG) und die
 Notstundung (Art. 345 SchKG) werden auf Mitteilung des Richters angemerkt.119
 
-10 Die Veräusserungsbeschränkung zur Sicherung des Vorsorgezwecks bei Förderung von Wohneigentum (Art. 30e Abs. 2 des BG vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge, BVG120) wird mit Zustimmung des Eigentümers auf Anmeldung der Vorsorgeeinrichtung oder der
-Urkundsperson angemerkt.121
+10 Die Veräusserungsbeschränkung zur Sicherung des Vorsorgezwecks bei Förderung von Wohneigentum (Art. 30e Abs. 2 des BG vom 25. Juni 1982 über die
+berufliche Alters-, Hinterlassenen- und Invalidenvorsorge, BVG120) wird mit
 
 113
 114
@@ -2013,7 +2010,6 @@ Urkundsperson angemerkt.121
 118
 119
 120
-121
 
 Fassung gemäss Anhang 2 Ziff. 3 der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 2923).
@@ -2024,7 +2020,6 @@ Fassung gemäss Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
 Eingefügt durch Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
 Eingefügt durch Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
 SR 831.40
-Eingefügt durch Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
 
 33
 
@@ -2032,13 +2027,20 @@ Eingefügt durch Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
+Zustimmung des Eigentümers auf Anmeldung der Vorsorgeeinrichtung oder der
+Urkundsperson angemerkt.121
 Art. 80a122
+Bei öffentlich-rechtlichen Eigentumsbeschränkungen, die im Grundbuch angemerkt
+werden sollen und gleichzeitig Gegenstand des Katasters der öffentlich-rechtlichen
+Eigentumsbeschränkungen sind, besteht die Anmerkung im Grundbuch in einem
+Hinweis auf den Kataster.
+Art. 80b123
 1 Soll die Landesgrenze geändert werden, so teilt dies die kantonale Vermessungs-
 
-aufsicht nach Artikel 42 Absatz 1 der Verordnung vom 18. November 1992123 über
+aufsicht nach Artikel 42 Absatz 1 der Verordnung vom 18. November 1992124 über
 die amtliche Vermessung dem Grundbuchverwalter des Kreises mit und bezeichnet
 die Grundstücke, die davon betroffen sind oder sein können. Diese Mitteilung gilt
-als Anmeldung zur Anmerkung.124
+als Anmeldung zur Anmerkung.125
 2 Der Grundbuchverwalter merkt den Tatbestand auf den Blättern der betroffenen
 
 Grundstücke an und gibt den Beteiligten nach Artikel 969 des Zivilgesetzbuches
@@ -2046,10 +2048,37 @@ davon Kenntnis.
 3 Ist die Änderung der Landesgrenze vollzogen und das Grundbuch nachgeführt, so
 
 löscht der Grundbuchverwalter die Anmerkungen von Amtes wegen.
-Art. 81125
+Art. 81126
 Vorbehalten bleiben die weiteren Anmerkungen, die diese Verordnung vorsieht
-(Art. 24, 24a, 32, 33c, 47, 80a und 114)126.
-Art. 82127
+(Art. 24, 24a, 32, 33c, 47, 80a und 114)127.
+Art. 82128
+
+121
+122
+123
+124
+125
+126
+127
+128
+
+34
+
+Eingefügt durch Ziff. I der V vom 2. Dez. 1996 (AS 1996 3106).
+Eingefügt durch Anhang Ziff. 1 der V vom 2. Sept. 2009 über den Kataster der öffentlichrechtlichen Eigentumsbeschränkungen, in Kraft seit 1. Okt. 2009 (SR 510.622.4).
+Ursprünglich Art. 80a. Eingefügt durch Ziff. I der V vom 23. Nov. 1994, in Kraft seit
+1. Jan. 1995 (AS 1995 14).
+SR 211.432.2
+Fassung gemäss Anhang Ziff. 1 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2745).
+Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
+(AS 1987 1600).
+Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
+Aufgehoben durch Ziff. I der V vom 18. Nov. 1987 (AS 1987 1600).
+
+Grundbuch
+
+211.432.1
 
 VIII. Bemerkungen zu den Grundpfandeinträgen
 Art. 83
@@ -2066,32 +2095,12 @@ Art. 84
 1 Die Bemerkungen werden von Amtes wegen gestrichen, wenn der entsprechende
 
 Eintrag gelöscht wird oder wenn eine frühere Bemerkung infolge einer späteren hinfällig wird.
-
-122
-123
-124
-
-Eingefügt durch Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
-SR 211.432.2
-Fassung gemäss Anhang Ziff. 1 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2745).
-125 Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
-(AS 1987 1600).
-126 Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
-127 Aufgehoben durch Ziff. I der V vom 18. Nov. 1987 (AS 1987 1600).
-
-34
-
-Grundbuch
-
-211.432.1
-
 2 Mit der Bemerkung ist zugleich auch die Verweisung darauf beim Eintrag zu
 
 löschen bzw. entsprechend abzuändern.
 
 IX. Teilung, Vereinigung und Umschreibung
-Art. 85128
+Art. 85129
 1 Wird die Teilung eines Grundstücks angemeldet, so führt der Grundbuchverwalter
 
 das ursprüngliche Hauptbuchblatt für einen Teil weiter. In der Grundstücksbeschreibung des Blattes, das weitergeführt wird, ist die Verminderung der Fläche
@@ -2104,7 +2113,19 @@ Hauptbuchblatt eröffnen.
 
 buchblatt und die Einträge auf den neuen Hauptbuchblättern nach Abrede der Parteien vor. Haben die Parteien nichts verabredet, so geht der Grundbuchverwalter
 gemäss den Artikeln 86–89 vor.
-Art. 86129
+
+129
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
+(AS 1987 1600).
+
+35
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+Art. 86130
 Eintragungen über Dienstbarkeiten zugunsten oder zu Lasten des aufgeteilten
 Grundstücks sind auf dem Hauptbuchblatt, das weitergeführt wird, zu belassen und
 auf alle neuen Hauptbuchblätter zu übertragen, sofern sie nicht auf Grund des Verfahrens nach den Artikeln 743 und 744 des Zivilgesetzbuches gelöscht werden.
@@ -2113,27 +2134,12 @@ Art. 87
 
 belassen und auf die neuen Hauptbuchblätter zu übertragen. Gehören die Teile verschiedenen nicht solidarisch verpflichteten Eigentümern, so ist die Pfandsumme
 jedoch so zu verteilen, dass jeder der Teile seinem Schätzungswert entsprechend
-verhältnismässig belastet wird.130
+verhältnismässig belastet wird.131
 2 Der Grundbuchverwalter hat den Grundpfandgläubigern unverzüglich, unter Hin-
 
 weis auf die ihnen nach Artikel 833 des Zivilgesetzbuches zustehenden Rechte, von
 dieser Verteilung Kenntnis zu geben.
 3 Die Verteilung ist in den Pfandtiteln anzumerken.
-
-128
-
-Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
-(AS 1987 1600).
-129 Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
-(AS 1987 1600).
-130 Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
-(AS 1987 1600).
-
-35
-
-211.432.1
-
-Ergänzungs- und Ausführungserlasse zum ZGB
 
 Art. 88
 1 Die Vorschrift des Artikels 87 findet auch Anwendung bei Zerstückelung eines mit
@@ -2146,7 +2152,7 @@ erscheint.
 3 Der Grundbuchverwalter hat den aus der Grundlast Berechtigten unverzüglich von
 
 dieser Verteilung, unter Hinweis auf die ihnen nach Artikel 787 des Zivilgesetzbuches zustehenden Rechte, Kenntnis zu geben.
-Art. 89131
+Art. 89132
 1 Vormerkungen und Anmerkungen sind auf die Hauptbuchblätter aller Teile zu
 
 übertragen. Können sie sich nach ihrem Inhalt nur auf bestimmte Teile beziehen, so
@@ -2155,7 +2161,23 @@ zu löschen.
 2 Sind die Anmerkungen in den Grundstücksbeschreibungen aufgenommen, so ist
 
 für sie Absatz 1 sinngemäss anwendbar.
-Art. 90132
+
+130
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
+(AS 1987 1600).
+131 Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
+(AS 1987 1600).
+132 Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
+(AS 1987 1600).
+
+36
+
+Grundbuch
+
+211.432.1
+
+Art. 90133
 1 Wird
 
 ein Teil eines Grundstücks abgetrennt, ohne dass eine Übertragung von
@@ -2176,20 +2198,6 @@ werden müssen oder die Gläubiger dazu einwilligen.
 
 finden, wenn die Berechtigten dazu einwilligen oder nach der Art der Belastung
 dadurch in ihren Rechten nicht verletzt werden.
-
-131
-
-Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
-(AS 1987 1600).
-132 Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
-(AS 1987 1600).
-
-36
-
-Grundbuch
-
-211.432.1
-
 3 Sind Grunddienstbarkeiten zugunsten der Grundstücke eingetragen, so kann die
 
 Vereinigung nur stattfinden, wenn die Eigentümer der belasteten Grundstücke dazu
@@ -2214,23 +2222,6 @@ werden müssen.
 2 Bei einer solchen Vergrösserung ist deren Umfang und Datum unter «Flächen-
 
 inhalt» und, sofern Grundpfandeinträge oder Pfandtitel vorhanden sind, als Pfandvermehrung in den Pfandtiteln anzugeben.
-3 Über den Grund der Vergrösserung sind in der Liegenschaftsbeschreibung oder in
-
-einem Beleg, auf das zu verweisen ist, die näheren Angaben zu machen.
-Art. 94
-1 Die Vorschriften der Artikel 86-89 finden entsprechende Anwendung, wenn ein
-
-Grundstück von einem Kollektivblatt auf ein Einzelblatt umgeschrieben wird.
-2 Ebenso kommen die Bestimmungen der Artikel 91 und 92 zur Anwendung, wenn
-
-mehrere Grundstücke von Einzelblättern auf ein Kollektivblatt umgeschrieben werden.
-Art. 95133
-Nehmen die Eintragungen in einer Abteilung eines Hauptbuchblattes mit der Zeit
-den ganzen verfügbaren Raum ein oder ist das Blatt unübersichtlich geworden, so
-hat der Grundbuchverwalter das Blatt unter der bisherigen Nummer auf ein neues
-Hauptbuchblatt umzuschreiben. Dabei müssen die nicht gelöschten Eintragungen
-und die nicht gestrichenen Angaben sämtlicher Abteilungen auf das neue Blatt
-übertragen werden.
 
 133
 
@@ -2243,12 +2234,29 @@ Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
+3 Über den Grund der Vergrösserung sind in der Liegenschaftsbeschreibung oder in
+
+einem Beleg, auf das zu verweisen ist, die näheren Angaben zu machen.
+Art. 94
+1 Die Vorschriften der Artikel 86-89 finden entsprechende Anwendung, wenn ein
+
+Grundstück von einem Kollektivblatt auf ein Einzelblatt umgeschrieben wird.
+2 Ebenso kommen die Bestimmungen der Artikel 91 und 92 zur Anwendung, wenn
+
+mehrere Grundstücke von Einzelblättern auf ein Kollektivblatt umgeschrieben werden.
+Art. 95134
+Nehmen die Eintragungen in einer Abteilung eines Hauptbuchblattes mit der Zeit
+den ganzen verfügbaren Raum ein oder ist das Blatt unübersichtlich geworden, so
+hat der Grundbuchverwalter das Blatt unter der bisherigen Nummer auf ein neues
+Hauptbuchblatt umzuschreiben. Dabei müssen die nicht gelöschten Eintragungen
+und die nicht gestrichenen Angaben sämtlicher Abteilungen auf das neue Blatt
+übertragen werden.
 Art. 96
 1 Verliert ein Hauptbuchblatt infolge Teilung (Art. 85-90), Vereinigung (Art. 91-93)
 
 oder Umschreibung (Art. 95) seine Wirkung, so ist es mit einem entsprechenden
 Vermerk zu schliessen und diagonal zu streichen. Grund und Datum der Schliessung
-und gegebenenfalls der Beleg sind anzugeben.134
+und gegebenenfalls der Beleg sind anzugeben.135
 2 Scheidet ein Grundstück aus einem Kollektivblatt aus, so ist nur die betreffende
 
 Ordnungsziffer und die dazu gehörige Nummer zu streichen, unter Angabe des
@@ -2259,6 +2267,19 @@ angibt.
 nommenes Grundstück sich in ein solches verwandelt, das nicht aufzunehmen ist.
 Art. 97
 Für die Teilung und Vereinigung von Grundstücken im Grundbuch bleiben im übrigen die Vorschriften über die Vermessung vorbehalten.
+
+134
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
+(AS 1987 1600).
+135 Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
+(AS 1987 1600).
+
+38
+
+Grundbuch
+
+211.432.1
 
 X. Berichtigungen
 Art. 98
@@ -2280,70 +2301,87 @@ Art. 99
 Wird durch die Berichtigung der Inhalt des einzutragenden Rechtes nicht berührt, so
 darf der Grundbuchverwalter die Berichtigung jederzeit von sich aus vornehmen
 (Art. 977 Abs. 3 ZGB).
-
-134
-
-38
-
-Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
-(AS 1987 1600).
-
-211.432.1
-
-Grundbuch
-
 Art. 100
 1 Eine Eintragung wird berichtigt, indem die unrichtige Eintragung gestrichen und
 
-die richtige Eintragung vorgenommen wird.135
+die richtige Eintragung vorgenommen wird.136
 2 Die Berichtigung durch Rasuren, Korrekturen, Randbemerkungen oder Einschie-
 
 bungen irgendwelcher Art ist untersagt.
 3 In der berichtigten Eintragung ist auf die Einschreibung im Tagebuch (Art. 14)
 
-hinzuweisen.136
-Art. 101137
+hinzuweisen.137
+Art. 101138
 
-XI. Aufsicht, Beschwerden138
-Art. 102139
+136
 
-Grundbuchbeschwerde140
+Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
+(AS 1987 1600).
+137 Eingefügt durch Ziff. I der V vom 18. Nov. 1987 (AS 1987 1600). Fassung gemäss Ziff. I
+der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
+138 Aufgehoben durch Ziff. I der V vom 18. Nov. 1987 (AS 1987 1600).
+
+39
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+XI. Aufsicht, Beschwerden139
+Art. 102140
+
+Grundbuchbeschwerde141
 
 1 Gegen die Amtsführung des Grundbuchverwalters kann bei der kantonalen Auf-
 
 sichtsbehörde, in letzter Instanz beim Bundesgericht, Beschwerde geführt werden.
 2 Die letztinstanzlichen kantonalen Entscheide sind dem Bundesamt für Justiz zu
 
-eröffnen. Dieses kann gegen den Entscheid Beschwerde beim Bundesgericht führen.141 142
-Art. 103143
+eröffnen. Dieses kann gegen den Entscheid Beschwerde beim Bundesgericht führen.142 143
+Art. 103144
 
-Beschwerde gegen die Abweisung einer Anmeldung144
+Beschwerde gegen die Abweisung einer Anmeldung145
 
 1 Weist der Grundbuchverwalter die Anmeldung gemäss Artikel 24 ab, so können
 
 der Anmeldende sowie alle übrigen, die von der Abweisung berührt sind, innert
-30 Tagen bei der kantonalen Aufsichtsbehörde dagegen Beschwerde führen.145
-2 Die gleiche Frist gilt für den Weiterzug an eine andere kantonale Behörde.146
+30 Tagen bei der kantonalen Aufsichtsbehörde dagegen Beschwerde führen.146
+2 Die gleiche Frist gilt für den Weiterzug an eine andere kantonale Behörde.147
+3 Wird Beschwerde geführt, so hat die Aufsichtsbehörde in kürzester Frist darüber
 
-135
-136
-137
-138
+zu entscheiden, ob der beanstandeten Anmeldung vom Grundbuchverwalter durch
+Vornahme der Eintragung Folge zu geben sei.
+4 Letztinstanzliche kantonale Entscheide unterliegen der Beschwerde nach den
+allgemeinen Bestimmungen über die Bundesrechtspflege.148
+
+Art. 104149
+
+Beschwerde in anderen Fällen150
+
+1 Jeder, der durch eine Verfügung des Grundbuchverwalters berührt ist, die nicht die
+
+Abweisung einer Anmeldung zum Gegenstand hat, kann dagegen innert 30 Tagen
+bei der kantonalen Aufsichtsbehörde Beschwerde führen.
+2 Verweigert oder verzögert der Grundbuchverwalter eine Amtshandlung, so kann
+
+dagegen jederzeit Beschwerde geführt werden.
 139
 140
 141
-
 142
+
 143
 144
 145
 146
+147
+148
 
-Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
-(AS 1987 1600).
-Eingefügt durch Ziff. I der V vom 18. Nov. 1987 (AS 1987 1600). Fassung gemäss Ziff. I
-der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
-Aufgehoben durch Ziff. I der V vom 18. Nov. 1987 (AS 1987 1600).
+149
+150
+
+40
+
 Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
 Fassung gemäss Ziff. I des BRB vom 29. Juni 1965 (AS 1965 467).
 Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
@@ -2357,32 +2395,17 @@ Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
 (AS 1987 1600).
 Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
 (AS 1987 1600).
-
-39
+Fassung gemäss Ziff. II 19 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
+(AS 1987 1600).
+Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
 
 211.432.1
 
-Ergänzungs- und Ausführungserlasse zum ZGB
+Grundbuch
 
-3 Wird Beschwerde geführt, so hat die Aufsichtsbehörde in kürzester Frist darüber
-
-zu entscheiden, ob der beanstandeten Anmeldung vom Grundbuchverwalter durch
-Vornahme der Eintragung Folge zu geben sei.
-4 Letztinstanzliche kantonale Entscheide unterliegen der Beschwerde nach den
-allgemeinen Bestimmungen über die Bundesrechtspflege.147
-
-Art. 104148
-
-Beschwerde in anderen Fällen149
-
-1 Jeder, der durch eine Verfügung des Grundbuchverwalters berührt ist, die nicht die
-
-Abweisung einer Anmeldung zum Gegenstand hat, kann dagegen innert 30 Tagen
-bei der kantonalen Aufsichtsbehörde Beschwerde führen.
-2 Verweigert oder verzögert der Grundbuchverwalter eine Amtshandlung, so kann
-
-dagegen jederzeit Beschwerde geführt werden.
-Art. 104a150
+Art. 104a151
 
 Oberaufsicht des Bundes
 
@@ -2414,52 +2437,54 @@ e.
 
 Inspektionen der Grundbuchämter durchführen;
 
-f.151 für die Grundbuchführung mittels Informatik Weisungen erlassen und Empfehlungen erteilen, insbesondere hinsichtlich der Vernetzung mit Geodiensten im Sinne von Artikel 13 Absatz 2 GeoIG.
-
-147
-
-148
-149
-150
-151
-
-40
-
-Fassung gemäss Ziff. II 19 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
-Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
-(AS 1987 1600).
-Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-Eingefügt durch Ziff. I der V vom 23. Nov. 1994 (AS 1995 14). Fassung gemäss Ziff. I
-der V vom 11. März 2005 (AS 2005 1343).
-Fassung gemäss Anhang Ziff. 1 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2745).
-
-211.432.1
-
-Grundbuch
-
+f.152 für die Grundbuchführung mittels Informatik Weisungen erlassen und Empfehlungen erteilen, insbesondere hinsichtlich der Vernetzung mit Geodiensten im Sinne von Artikel 13 Absatz 2 GeoIG.
 3 Es
 
 erfüllt bei der Grundbuchführung mittels Informatik die ihm übertragenen
 besonderen Aufgaben; es prüft namentlich Projekte, Informatiksysteme und Konzepte, und bereitet insbesondere die Festlegung von Datenmodellen und einheitlichen Schnittstellen vor.
-Art. 104b152
+Art. 104b153
 
-Genehmigung kantonaler Vorschriften durch den Bund153
+Genehmigung kantonaler Vorschriften durch den Bund154
 
 Die kantonalen Vorschriften über Anlage, System und Führung des Grundbuchs
 sowie über die Zugriffsberechtigung bedürfen der Genehmigung des Bundes.
 
-XII. Auszüge und Auskünfte154
-Art. 105155
+XII. Auszüge und Auskünfte155
+Art. 105156
 
-Auszüge156
+Auszüge157
 
 1 Auszüge aus dem Tagebuch, dem Hauptbuch, den Belegen oder den Hilfsregistern
 
 werden erstellt, indem die entsprechenden Stellen abgeschrieben, kopiert oder, wenn
+
+151
+152
+153
+154
+155
+156
+157
+
+Eingefügt durch Ziff. I der V vom 23. Nov. 1994 (AS 1995 14). Fassung gemäss Ziff. I
+der V vom 11. März 2005 (AS 2005 1343).
+Fassung gemäss Anhang Ziff. 1 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2745).
+Eingefügt durch Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
+Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
+(AS 1987 1600).
+Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+
+41
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
 sie elektronisch gespeichert sind, ausgedruckt werden. Auszüge aus dem Hauptbuch
-müssen übersichtlich nach Abteilungen dargestellt werden.157
+müssen übersichtlich nach Abteilungen dargestellt werden.158
 2 In den Auszügen über Stockwerke, über selbständige und dauernde Rechte und,
 
 wenn für sie eigene Blätter angelegt worden sind, über Miteigentumsanteile sind die
@@ -2478,54 +2503,38 @@ nicht im Hauptbuch eingetragen sind;
 
 b.
 
-einen entsprechenden Hinweis, wenn es sich um eine kantonale Grundbucheinrichtung handelt.158
+einen entsprechenden Hinweis, wenn es sich um eine kantonale Grundbucheinrichtung handelt.159
 
 5 Ein Auszug aus dem Hauptbuch kann sich auf bestimmte Abteilungen oder auf die
 
-Aussage beschränken, dass eine bestimmte Eintragung im Hauptbuch nicht vorhanden ist.159
-
-152
-153
-154
-155
-156
-157
-158
-159
-
-Eingefügt durch Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
-Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
-(AS 1987 1600).
-Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
-Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
-
-41
-
-211.432.1
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
+Aussage beschränken, dass eine bestimmte Eintragung im Hauptbuch nicht vorhanden ist.160
 6 Auszüge müssen datiert sein und zur Bescheinigung der Richtigkeit die Unter-
 
 schrift des Grundbuchverwalters tragen. Die Richtigkeit wird nicht bescheinigt,
-wenn der Empfänger des Auszuges dies ausdrücklich wünscht oder wenn der Auszug elektronisch übermittelt wird.160
-Art. 106161
+wenn der Empfänger des Auszuges dies ausdrücklich wünscht oder wenn der Auszug elektronisch übermittelt wird.161
+Art. 106162
 
 Auszüge für Gerichte und Behörden
 
 Artikel 105 findet auch Anwendung auf Auszüge und Bescheinigungen, die für
 Gerichte und andere Behörden ausgestellt werden.
-Art. 106a162
+Art. 106a163
 
 Öffentlichkeit des Grundbuchs
 
 1 Jede Person kann vom Grundbuchamt ohne das Glaubhaftmachen eines Interesses
 
 Auskunft oder einen Auszug über die folgenden rechtsgültigen Daten des Hauptbuches verlangen:
+
+158
+159
+160
+161
+162
+163
+
+42
+
 a.
 
 die Bezeichnung des Grundstücks und die Grundstücksbeschreibung, den
@@ -2539,40 +2548,42 @@ die Dienstbarkeiten und Grundlasten;
 c.
 
 die Anmerkungen mit Ausnahme von:
-1. Grundbuchsperren nach Artikel 80 Absatz 6 und nach kantonalem
+
+Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
+Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
+Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
+Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+
+Grundbuch
+
+211.432.1
+
+1.
+
+Grundbuchsperren nach Artikel 80 Absatz 6 und nach kantonalem
 Recht,
-2. Veräusserungsbeschränkungen zur Sicherung des Vorsorgezwecks bei
-der Förderung von Wohneigentum nach Artikel 30e Absatz 2 BVG163,
-3. Eigentumsbeschränkungen zur Sicherung der Zweckerhaltung nach den
+Veräusserungsbeschränkungen zur Sicherung des Vorsorgezwecks bei
+der Förderung von Wohneigentum nach Artikel 30e Absatz 2 BVG164,
+Eigentumsbeschränkungen zur Sicherung der Zweckerhaltung nach den
 Vorschriften des Bundes und der Kantone zur Förderung des Wohnbaus
 und des Wohneigentums,
-4. auf kantonalem Recht beruhenden Eigentumsbeschränkungen mit
+auf kantonalem Recht beruhenden Eigentumsbeschränkungen mit
 Pfandrechtscharakter.
+
+2.
+3.
+4.
 
 2 Eine Auskunft oder ein Auszug darf nur hinsichtlich eines bestimmten Grund-
 
 stücks abgegeben werden.
 
-160
-161
-162
-163
+XIIa. Form des Hauptbuches, Belege und Hilfsregister165
+Art. 107166
 
-42
-
-Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-SR 831.40
-
-211.432.1
-
-Grundbuch
-
-XIIa. Form des Hauptbuches, Belege und Hilfsregister164
-Art. 107165
-
-Hauptbuchblatt166
+Hauptbuchblatt167
 
 1 Das Hauptbuchblatt muss die Abteilungen Eigentum, Dienstbarkeiten und Grund-
 
@@ -2582,56 +2593,36 @@ aufgeführt, so erübrigt sich eine entsprechende Abteilung auf dem Hauptbuchbla
 2 Das Hauptbuch kann in Buch- oder in Loseblattform geführt werden.
 3 Das Hauptbuchblatt in Buchform ist nach einheitlichem Formular einzurichten.
 
-Das vom Kanton vorgesehene Hauptbuchblatt in Loseblattform muss vom Amt für
-Grundbuch- und Bodenrecht genehmigt werden.167
+Das vom Kanton vorgesehene Hauptbuchblatt in Loseblattform muss vom Eidgenössischen Amt für Grundbuch- und Bodenrecht genehmigt werden.168
 4 Die Kantone haben alle erforderlichen Massnahmen anzuordnen, damit der Verlust
 
 eines Blattes sofort festgestellt und eine missbräuchliche Verwendung des Hauptbuchblattes verhindert werden kann.
-Art. 107a168 169
+Art. 107a169
 
 Anlage eines Ersatzblattes bei Verlust eines Hauptbuchblattes170
 
-1 Wird ein Hauptbuchblatt zerstört oder vermisst, so entscheidet die kantonale Auf-
-
-sichtsbehörde, ob auf Grund der vorhandenen Sicherheitsmittel (insbesondere Doppel, Mikroverfilmung oder Speicherung auf einem elektronischen Datenträger) für
+1 Wird ein Hauptbuchblatt zerstört oder vermisst, so entscheidet die kantonale Aufsichtsbehörde, ob auf Grund der vorhandenen Sicherheitsmittel (insbesondere Doppel, Mikroverfilmung oder Speicherung auf einem elektronischen Datenträger) für
 das zerstörte oder vermisste Blatt ein Ersatzblatt angelegt werden kann.
-2 Ist dies der Fall, so legt der Grundbuchverwalter auf Grund der vorhandenen
 
-Unterlagen und Sicherheitsmittel ein Ersatzblatt an. Dieses muss alle nicht gelöschten Einschreibungen enthalten.
-3 Das Ersatzblatt entfaltet Rechtswirkung, sobald die kantonale Aufsichtsbehörde
-
-seine Richtigkeit und Vollständigkeit bestätigt hat.
-Art. 107b171 172
-
-Öffentliche Bekanntmachung bei unvollständigem Ersatzblatt173
-
-1 Kann auf Grund der Belege und Sicherheitsmittel kein vollständiges Ersatzblatt
-
-angelegt werden, so erlässt der Grundbuchverwalter durch öffentliche Bekanntmachung eine Aufforderung, bestehende, allenfalls nicht berücksichtigte Rechte zur
-Eintragung anzumelden. Er verbindet damit die Androhung, dass das neue Blatt an
 164
 165
 166
 167
 168
 169
-170
-171
-172
-173
 
+170
+
+SR 831.40
 Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
 Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
 (AS 1987 1600).
 Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
 Fassung des zweiten Satzes gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit
 1. Jan. 1995 (AS 1995 14).
-Eingefügt durch Ziff. I des BRB vom 17. Dez. 1965 (AS 1965 1255). Fassung gemäss
-Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988 (AS 1987 1600).
-Ursprünglich Art. 107c
-Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-Eingefügt durch Ziff. I des BRB vom 17. Dez. 1965 (AS 1965 1255).
-Ursprünglich Art. 107e.
+Ursprünglich Art. 107c. Eingefügt durch Ziff. I des BRB vom 17. Dez. 1965
+(AS 1965 1255). Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit
+1. Jan. 1988 (AS 1987 1600).
 Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
 
 43
@@ -2640,20 +2631,34 @@ Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
+2 Ist dies der Fall, so legt der Grundbuchverwalter auf Grund der vorhandenen
+
+Unterlagen und Sicherheitsmittel ein Ersatzblatt an. Dieses muss alle nicht gelöschten Einschreibungen enthalten.
+3 Das Ersatzblatt entfaltet Rechtswirkung, sobald die kantonale Aufsichtsbehörde
+
+seine Richtigkeit und Vollständigkeit bestätigt hat.
+Art. 107b171
+
+Öffentliche Bekanntmachung bei unvollständigem Ersatzblatt172
+
+1 Kann auf Grund der Belege und Sicherheitsmittel kein vollständiges Ersatzblatt
+
+angelegt werden, so erlässt der Grundbuchverwalter durch öffentliche Bekanntmachung eine Aufforderung, bestehende, allenfalls nicht berücksichtigte Rechte zur
+Eintragung anzumelden. Er verbindet damit die Androhung, dass das neue Blatt an
 die Stelle des verschwundenen trete, wenn solche Rechte nicht innerhalb von
 30 Tagen nach der öffentlichen Bekanntgabe beim Grundbuchamt unter Hinweis auf
-die Belege und die frühere Eintragung angemeldet werden.174
+die Belege und die frühere Eintragung angemeldet werden.173
 2 Nach Ablauf der Frist tritt das allenfalls ergänzte Ersatzblatt an die Stelle des ver-
 
 schwundenen Blattes.
-Art. 107c175 176
+Art. 107c174
 
-Belege beim Ersatzblatt177
+Belege beim Ersatzblatt175
 
 Wird ein Ersatzblatt angelegt, so muss ein Beleg erstellt und darauf angegeben werden, aufgrund welcher Unterlagen und Sicherheitsmittel das Ersatzblatt erstellt worden ist. Auf dem Ersatzblatt ist auf den Beleg hinzuweisen.
-Art. 108178
+Art. 108176
 
-Hilfsregister179
+Hilfsregister177
 
 1 Es werden folgende Hilfsregister geführt:
 
@@ -2667,57 +2672,56 @@ ein Gläubigerregister (Art. 66);
 
 c.
 
-…180
+…178
 
 2 Die
 
 Kantone können die Anlage weiterer Register vorschreiben (insbesondere
 eines der Dienstbarkeiten, eines der Teilungen oder eines der Zusammenlegungen).
 
-3 Die Hilfsregister dürfen in Buchform, auf losen Karten oder computerunterstützt
-
-geführt werden. Die Einschreibung im entsprechenden Hilfsregister ist in der Regel
-auf dem Hauptbuchblatt anzugeben.181
-4 In den Hilfsregistern dürfen auch die Adressen der Personen, denen Rechte an
-
-Grundstücken zustehen, geführt werden. Die Adressen dürfen elektronisch aus den
-entsprechenden kantonalen oder kommunalen Informationssystemen bezogen werden. Weitere Daten dürfen nur soweit in die Hilfsregister aufgenommen werden, wie
-es das kantonale Recht vorsieht.182
-5 Die Kantone regeln, wie die elektronisch gespeicherten Daten der Hilfsregister zu
-unterhalten und zu sichern sind.183
-
+171
+172
+173
 174
+
 175
 176
 177
 178
-179
-180
-181
-182
-183
 
 44
 
+Ursprünglich Art. 107e. Eingefügt durch Ziff. I des BRB vom 17. Dez. 1965
+(AS 1965 1255).
+Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
 Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
 (AS 1987 1600).
-Eingefügt durch Ziff. I des BRB vom 17. Dez. 1965 (AS 1965 1255). Fassung gemäss
-Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
-Ursprünglich Art. 107f.
+Ursprünglich Art. 107f. Eingefügt durch Ziff. I des BRB vom 17. Dez. 1965
+(AS 1965 1255). Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit
+1. Jan. 1995 (AS 1995 14).
 Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
 Fassung gemäss Ziff. I der V vom 18. Nov. 1987, in Kraft seit 1. Jan. 1988
 (AS 1987 1600).
 Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
 Aufgehoben durch Ziff. I der V vom 23. Nov. 1994 (AS 1995 14).
-Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
-Eingefügt durch Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
-Eingefügt durch Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
 
 211.432.1
 
 Grundbuch
 
-Art. 109184
+3 Die Hilfsregister dürfen in Buchform, auf losen Karten oder computerunterstützt
+
+geführt werden. Die Einschreibung im entsprechenden Hilfsregister ist in der Regel
+auf dem Hauptbuchblatt anzugeben.179
+4 In den Hilfsregistern dürfen auch die Adressen der Personen, denen Rechte an
+
+Grundstücken zustehen, geführt werden. Die Adressen dürfen elektronisch aus den
+entsprechenden kantonalen oder kommunalen Informationssystemen bezogen werden. Weitere Daten dürfen nur soweit in die Hilfsregister aufgenommen werden, wie
+es das kantonale Recht vorsieht.180
+5 Die Kantone regeln, wie die elektronisch gespeicherten Daten der Hilfsregister zu
+unterhalten und zu sichern sind.181
+
+Art. 109182
 
 Eigentümerregister
 
@@ -2735,16 +2739,16 @@ in der amtlichen Vermessung auf die Namen und Adressen der Eigentümer zugreifen
 im Abrufverfahren Artikel 111m sinngemäss.
 Art. 110
 
-Aufbewahrung der Bücher, Register und Grundbuchakten185
+Aufbewahrung der Bücher, Register und Grundbuchakten183
 
 1 Die Bücher und Register sowie die ausgeschiedenen Hauptbuchblätter und Regis-
 
 terkarten sind sorgfältig und geordnet aufzubewahren und dürfen, wie auch die
-Grundbuchakten, nicht vernichtet werden.186
+Grundbuchakten, nicht vernichtet werden.184
 2 Der Grundbuchverwalter hat über sämtliche im Grundbuchamt vorhandenen Regis-
 
 ter ein Verzeichnis zu führen.
-Art. 110a187
+Art. 110a185
 
 Elektronisches Einlesen der Belege
 
@@ -2753,11 +2757,34 @@ Elektronisches Einlesen der Belege
 werden, wenn sie hinsichtlich eines Geschäfts vollständig elektronisch eingelesen
 und derart gespeichert und gesichert sind, dass die eingelesenen Daten nicht mehr
 verändert werden können.
+
+179
+180
+181
+182
+183
+184
+185
+
+Fassung gemäss Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
+Eingefügt durch Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
+Eingefügt durch Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1995 14).
+Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+Fassung gemäss Ziff. I des BRB vom 17. Dez. 1965 (AS 1965 1255).
+Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+
+45
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
 2 Die
 
 eingelesenen Daten haben nicht die Rechtswirkungen des informatisierten
 Grundbuchs.
-Art. 110b188
+Art. 110b186
 
 Herausgabe des Hauptbuches und von Belegen
 
@@ -2768,27 +2795,9 @@ gegeben werden. Eine vom Grundbuchamt beglaubigte Abschrift oder Kopie muss
 bei den Grundbuchakten bleiben. Nach Abschluss des gerichtlichen Verfahrens sind
 die Belege dem Grundbuchamt zurückzugeben.
 
-184
-185
-186
-187
-188
-
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-Fassung gemäss Ziff. I des BRB vom 17. Dez. 1965 (AS 1965 1255).
-Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-
-45
-
-211.432.1
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
 XIII. Besondere Bestimmungen zur Führung des Grundbuchs
-mittels Informatik (Art. 942 Abs. 3 und 4, Art. 949a ZGB)189
-Art. 111190
+mittels Informatik (Art. 942 Abs. 3 und 4, Art. 949a ZGB)187
+Art. 111188
 
 Grundsatz
 
@@ -2796,14 +2805,14 @@ In der Grundbuchführung mittels Informatik (informatisiertes Grundbuch) werden
 die Daten des Hauptbuches, des Tagebuchs, der Grundstücksbeschreibung und der
 Hilfsregister gemeinsam in einem System gehalten, verwaltet und zueinander in
 Beziehung gesetzt.
-Art. 111a191
+Art. 111a189
 
 Verhältnis zu den vorangehenden Abschnitten
 
 Soweit dieser Abschnitt keine besonderen Bestimmungen über die Führung des
 Grundbuchs mittels Informatik enthält, gelten die übrigen Bestimmungen dieser
 Verordnung.
-Art. 111b192
+Art. 111b190
 
 Hauptbuch
 
@@ -2823,11 +2832,29 @@ Aufnahme von Grundstücken
 
 1 Die Anteile an selbständigem Miteigentum müssen als Grundstücke im Grundbuch
 
-aufgenommen werden, wenn ein Anteil mit einem Grundpfandrecht belastet wird.193
+aufgenommen werden, wenn ein Anteil mit einem Grundpfandrecht belastet wird.191
+186
+187
+188
+189
+190
+
+46
+
+Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+
+211.432.1
+
+Grundbuch
+
 2 Die Kantone können für Grundstücke, die im Miteigentum von Ehegatten bzw.
 
 eingetragenen Partnerinnen oder Partnern stehen, sowie für Autoabstellplätze und
-dergleichen abweichende Vorschriften erlassen.194
+dergleichen abweichende Vorschriften erlassen.192
 Art. 111d
 
 Eintragungen
@@ -2838,27 +2865,6 @@ Mitglieder Gesamteigentümer sind, müssen als Einheit eindeutig bezeichnet und
 erfasst werden. Die Mitglieder solcher Gesellschaften und Gemeinschaften sind,
 soweit es sich nicht um Kollektiv- und Kommanditgesellschaften handelt, einzeln im
 System zu erfassen.
-189
-190
-191
-192
-193
-194
-
-46
-
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-Fassung gemäss Anhang 2 Ziff. 3 der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2923).
-
-211.432.1
-
-Grundbuch
-
 2 Die Dienstbarkeiten und die Grundlasten dürfen gesondert dargestellt werden.
 3 Anstelle einer Ziffer oder Litera dürfen die Eintragungen mit andern Zeichen ver-
 
@@ -2866,13 +2872,13 @@ sehen werden. Die Bezeichnung muss jedoch eindeutig sein.
 4 Bemerkungen zu den Eintragungen dürfen in allen Abteilungen eingeschrieben
 
 werden.
-Art. 111e195
+Art. 111e193
 
 Liste der Eigentümer
 
 Die Namen der Eigentümer müssen mindestens für einen ganzen Grundbuchkreis in
 alphabetischer Reihenfolge dargestellt werden können.
-Art. 111f196
+Art. 111f194
 
 Anmeldung und Tagebuch
 
@@ -2899,7 +2905,22 @@ System automatisch protokolliert werden.
 
 Tagebuchdaten müssen in chronologischer Reihenfolge abgerufen werden
 können.
+
+191
+192
+
+Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+Fassung gemäss Anhang 2 Ziff. 3 der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2923).
+193 Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+194 Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+
+47
+
+211.432.1
 Art. 111g
+
+Ergänzungs- und Ausführungserlasse zum ZGB
 
 Bearbeitungsverfahren
 
@@ -2913,21 +2934,7 @@ des Hauptbuchs in ihrem Bestand berührt werden.
 3 Ist eine Einschreibung im Tagebuch hängig, so ist in den Daten des Hauptbuches
 
 darauf hinzuweisen. Ein Hinweis, aus dem der Stand der Bearbeitung ersichtlich ist,
-gilt als Anmerkung (Art. 24 und 24a).197
-195
-196
-197
-
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-
-47
-
-211.432.1
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
+gilt als Anmerkung (Art. 24 und 24a).195
 4 Der Grundbuchverwalter schliesst das Bearbeitungsverfahren ab, indem er durch je
 
 einen besonderen Befehl:
@@ -2947,7 +2954,7 @@ d.
 
 eine versehentliche Einschreibung im Tagebuch für ungültig erklärt.
 
-Art. 111h198
+Art. 111h196
 
 Löschungen, Änderungen und Berichtigungen
 
@@ -2959,7 +2966,7 @@ denjenigen der nicht mehr rechtsgültigen Daten übergeführt werden.
 der rechtsgültigen Hauptbuchdaten aufgenommen und die geänderten oder berichtigten Daten in den Bestand der nicht mehr rechtsgültigen Daten übergeführt werden.
 3 Nicht mehr rechtsgültige Daten sind als solche kenntlich zu machen.
 
-Art. 111i199
+Art. 111i197
 
 Verfügbarkeit und Datensicherheit
 
@@ -2972,20 +2979,10 @@ können. Die Kantone sorgen dafür, dass die elektronisch gespeicherten Grundbuc
 2 Die Daten des informatisierten Grundbuchs sind so zu unterhalten und zu sichern,
 
 dass sie in Bestand und Qualität erhalten bleiben. Die Sicherung hat nach anerkannten Normen und entsprechend dem jeweiligen Stand der Technik gemäss kantonalem Konzept zu erfolgen.
-3 Die im informatisierten Grundbuch gehaltenen Daten müssen periodisch in geeig-
 
-neten Datenformaten ausgelagert und sicher aufbewahrt werden. Die archivierten
-Daten müssen auch ohne Informatikhilfsmittel lesbar und maschinell wieder einlesbar sein. Das Eidgenössische Amt für Grundbuch- und Bodenrecht erlässt Weisungen über die langfristige Sicherung, die Auslagerung, Aufbewahrung und Archivierung der Grundbuchdaten.
-Art. 111k200
-
-Veröffentlichung der Handänderungen
-
-Die Kantone dürfen die nach Artikel 970a ZGB zur Veröffentlichung bestimmten
-Daten in öffentlichen Datennetzen publizieren.
-
-198
-199
-200
+195
+196
+197
 
 48
 
@@ -2997,7 +2994,17 @@ Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
 
 Grundbuch
 
-Art. 111l201
+3 Die im informatisierten Grundbuch gehaltenen Daten müssen periodisch in geeig-
+
+neten Datenformaten ausgelagert und sicher aufbewahrt werden. Die archivierten
+Daten müssen auch ohne Informatikhilfsmittel lesbar und maschinell wieder einlesbar sein. Das Eidgenössische Amt für Grundbuch- und Bodenrecht erlässt Weisungen über die langfristige Sicherung, die Auslagerung, Aufbewahrung und Archivierung der Grundbuchdaten.
+Art. 111k198
+
+Veröffentlichung der Handänderungen
+
+Die Kantone dürfen die nach Artikel 970a ZGB zur Veröffentlichung bestimmten
+Daten in öffentlichen Datennetzen publizieren.
+Art. 111l199
 
 Elektronische Auskunft und Einsichtnahme
 
@@ -3010,35 +3017,53 @@ besonderen System halten.
 Abs. 2) abgerufen werden können, und dass die Auskunftssysteme vor Serienabfragen geschützt sind.
 3 Unter den gleichen Voraussetzungen kann der Zugang zu Geodiensten, insbeson-
 
-dere zum Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen nach Artikel 16 GeoIG, harmonisiert werden.202
+dere zum Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen nach Artikel 16 GeoIG, harmonisiert werden.200
 4 Das
 
 Eidgenössische Amt für Grundbuch- und Bodenrecht kann einen gesamtschweizerischen Grundstücksindex (E-GRIX) einrichten, der den Zugang zu den
 Daten des Hauptbuches, über die jede Person ohne Glaubhaftmachen eines Interesses Auskunft oder einen Auszug verlangen kann, mittels öffentlicher Datennetze
-ermöglicht.203
+ermöglicht.201
 
 5 Es kann diese Daten allein oder in Verbindung mit anderen Grundbuchdaten im
 
-Abrufverfahren nach Artikel 13 Absatz 4 GeoIG zugänglich machen.204
+Abrufverfahren nach Artikel 13 Absatz 4 GeoIG zugänglich machen.202
 6 Die Kantone stellen die Daten über die einheitliche Grundbuchschnittstelle nach
 
-Artikel 949a Absatz 3 ZGB zur Verfügung.205
+Artikel 949a Absatz 3 ZGB zur Verfügung.203
 7 Bund und Kantone können für den Zugang zu den Grundbuchdaten und für deren
 
-Nutzung Gebühren erheben.206
-Art. 111m207 Zugriff im Abrufverfahren
-1 Die Kantone können folgenden Personen und Behörden den Zugriff im Abrufver-
-
-fahren auf die folgenden nach Artikel 111i verfügbaren Daten gestatten:
-
+Nutzung Gebühren erheben.204
+198
+199
+200
 201
 202
 203
 204
-205
-206
-207
 
+Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+Eingefügt durch Anhang Ziff. 1 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2745).
+Eingefügt durch Anhang Ziff. 1 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2745).
+Eingefügt durch Anhang Ziff. 1 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2745).
+Eingefügt durch Anhang Ziff. 1 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2745).
+Eingefügt durch Anhang Ziff. 1 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2745).
+
+49
+
+211.432.1
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+Art. 111m205 Zugriff im Abrufverfahren
+1 Die Kantone können folgenden Personen und Behörden den Zugriff im Abrufver-
+
+fahren auf die folgenden nach Artikel 111i verfügbaren Daten gestatten:
 a.
 
 Urkundspersonen, Ingenieur-Geometerinnen und -Geometern, Steuerbehörden sowie anderen Behörden auf die Daten, die sie zur Erfüllung ihrer
@@ -3049,25 +3074,7 @@ b.
 Banken, Pensionskassen und Versicherungen auf die Daten, die sie zur
 Erfüllung ihrer Aufgaben im Hypothekargeschäft benötigen;
 
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-Eingefügt durch Anhang Ziff. 1 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2745).
-Eingefügt durch Anhang Ziff. 1 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2745).
-Eingefügt durch Anhang Ziff. 1 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2745).
-Eingefügt durch Anhang Ziff. 1 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2745).
-Eingefügt durch Anhang Ziff. 1 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2745).
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-
-49
-
-211.432.1
 c.
-
-Ergänzungs- und Ausführungserlasse zum ZGB
 
 bestimmten Personen auf die Daten der Grundstücke, die ihnen gehören oder
 auf die zur Ausübung ihrer Geschäftstätigkeit benötigten Daten der Grundstücke, an denen ihnen Rechte zustehen.
@@ -3090,7 +3097,7 @@ Vorprüfungsverfahren
 
 1 Will ein Kanton das Grundbuch mittels Informatik führen, so stellt er beim Eid-
 
-genössischen Amt für Grundbuch- und Bodenrecht ein Begehren um Vorprüfung.208
+genössischen Amt für Grundbuch- und Bodenrecht ein Begehren um Vorprüfung.206
 2 Dem Begehren sind beizulegen;
 
 a.
@@ -3101,8 +3108,14 @@ b.
 
 eine Beschreibung des Systems;
 
-c.209 ein Zeitplan für die Einführung des informatisierten Grundbuchs in den einzelnen Grundbuchämtern oder Grundbuchkreisen.
+c.207 ein Zeitplan für die Einführung des informatisierten Grundbuchs in den einzelnen Grundbuchämtern oder Grundbuchkreisen.
 3 Die Beschreibung enthält namentlich:
+
+205
+206
+207
+
+50
 
 a.
 
@@ -3117,6 +3130,14 @@ c.
 die Ausführungen über technische und organisatorische Massnahmen zur
 Gewährleistung der Datenintegrität (Konsistenzen, Plausibilitäten);
 
+Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+
+211.432.1
+
+Grundbuch
+
 d.
 
 das Betriebskonzept sowie die Konzepte über den Datenschutz und die
@@ -3126,12 +3147,7 @@ e.
 
 die Ergebnisse der angewandten funktionalen Prüfungen.
 
-4 Das Amt für Grundbuch- und Bodenrecht:
-
-208
-209
-
-50
+4 Das Eidgenössische Amt für Grundbuch- und Bodenrecht:
 
 a.
 
@@ -3145,13 +3161,6 @@ c.
 
 beurteilt das System theoretisch und nach den Ergebnissen im praxisbezogenen Betrieb;
 
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-
-211.432.1
-
-Grundbuch
-
 d.
 
 gibt dem Kanton innerhalb dreier Monate das Ergebnis der Vorprüfung
@@ -3163,7 +3172,7 @@ Ermächtigung
 
 1 Das Eidgenössische Justiz- und Polizeidepartement (Departement) ermächtigt den
 
-Kanton zur Führung des informatisierten Grundbuchs, wenn:210
+Kanton zur Führung des informatisierten Grundbuchs, wenn:208
 a.
 
 die kantonalen Ausführungsbestimmungen genehmigt sind oder ohne Vorbehalt genehmigt werden können; und
@@ -3178,46 +3187,46 @@ bestimmungen, wenn diese noch der Genehmigung bedürfen.
 3 Im
 
 Übrigen richtet sich das Verfahren nach der Verordnung vom 30. Januar
-1991211 über die Genehmigung kantonaler Erlasse durch den Bund.
+1991209 über die Genehmigung kantonaler Erlasse durch den Bund.
 
 4 Kann die Ermächtigung nicht erteilt werden, weil das System den gesetzlichen
 
 Anforderungen nicht entspricht oder weil die Ausführungsvorschriften nicht vollständig sind oder nur unter Vorbehalt genehmigt werden können, so weist das
 Departement die Gesuche an den Kanton zurück.
-Art. 111p212
+Art. 111p210
 
 Meldung von Systemänderungen
 
 Die Kantone oder in deren Auftrag die Systemhersteller bringen dem Eidgenössischen Amt für Grundbuch- und Bodenrecht wesentliche Änderungen des Systems,
 insbesondere Änderungen an den Konzepten nach Artikel 111n oder Weiterentwicklungen vor ihrer Einführung zur Kenntnis.
-Art. 111q213
+Art. 111q211
 
 Eidgenössische Grundstücksidentifikation
 
 1 Der Bund stellt den Kantonen eine landesweit eindeutige Grundstücksidentifika-
 
 tion (E-GRID) zur Verfügung.
-2 Die Kantone nehmen die Zuordnung zu den einzelnen Grundstücken vor.
-3 Das Departement regelt die Einzelheiten in einer Verordnung.
-
-Art. 112
-…
-
-210
-211
+208
+209
 
 Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
 [AS 1991 370. AS 2006 1269 Ziff. II]. Siehe heute Art. 61b des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 1997 (SR 172.010) und die Art. 27k-27n
-der V vom 25. Nov. 1998 (SR 172.010.1).
-212 Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
-213 Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+Verwaltungsorganisationsgesetzes vom 21. März 1997 (SR 172.010) und die
+Art. 27k–27n der V vom 25. Nov. 1998 (SR 172.010.1).
+210 Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1343).
+211 Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1343).
 
 51
 
 211.432.1
 
 Ergänzungs- und Ausführungserlasse zum ZGB
+
+2 Die Kantone nehmen die Zuordnung zu den einzelnen Grundstücken vor.
+3 Das Departement regelt die Einzelheiten in einer Verordnung.
+
+Art. 112
+…
 
 XIV. Schluss- und Übergangsbestimmungen
 Art. 113
@@ -3230,7 +3239,7 @@ werden (Art. 18 Abs. 1 SchlT ZGB).
 den Vorschriften des bisherigen kantonalen Rechts, bzw. der kantonalen Einführungsgesetze, oder dem neuen Recht entspricht (Art. 18 Abs. 2 SchlT ZGB).
 3 Im Übrigen gelten für den Ausweis zur Eintragung die Vorschriften dieser Verordnung.
 
-Art. 113a214
+Art. 113a212
 1 Das eidgenössische Grundbuch wird aufgrund einer provisorisch oder definitiv
 
 anerkannten amtlichen Vermessung angelegt.
@@ -3246,7 +3255,21 @@ begründet werden können (Art. 45 SchlT ZGB), sind im Grundbuch in der Kolumne
 
 ligten können vereinbaren, dass diese dinglichen Rechte in einer dem Grundbuchrecht entsprechenden Weise eingetragen werden, wie beispielsweise bei Eigentum
 an Bäumen auf fremdem Boden, als Eigentum an Grund und Boden für den einen
-Berechtigten und als übertragbare Dienstbarkeit im Sinne von Artikel 781 des Zivilgesetzbuches für den andern.215
+Berechtigten und als übertragbare Dienstbarkeit im Sinne von Artikel 781 des Zivilgesetzbuches für den andern.213
+
+212
+
+Eingefügt durch Ziff. I der V vom 23. Nov. 1994 (AS 1995 14). Fassung gemäss Ziff. I
+der V vom 2. Dez. 1996 (AS 1996 3106).
+213 Fassung gemäss Ziff. I des BRB vom 21. April 1964, in Kraft seit 1. Jan. 1965
+(AS 1964 413 1005).
+
+52
+
+Grundbuch
+
+211.432.1
+
 Art. 115
 1 Die
 
@@ -3256,26 +3279,13 @@ ordnen.
 
 2 Diese Vorschriften bedürfen zu ihrer Gültigkeit der Genehmigung des Bundes.
 
-214
-
-Eingefügt durch Ziff. I der V vom 23. Nov. 1994 (AS 1995 14). Fassung gemäss Ziff. I
-der V vom 2. Dez. 1996 (AS 1996 3106).
-215 Fassung gemäss Ziff. I des BRB vom 21. April 1964, in Kraft seit 1. Jan. 1965
-(AS 1964 413 1005).
-
-52
-
-Grundbuch
-
-211.432.1
-
-Art. 116216
+Art. 116214
 Art. 117
 Die gegenwärtige Verordnung tritt in Kraft auf den 1. Januar 1912 und, soweit es zur
 Ausführung von Bestimmungen des Zivilgesetzbuches, die früher in Kraft gesetzt
 werden, erforderlich ist, auf den gleichen Zeitpunkt wie diese Bestimmungen.
 
-Schlussbestimmungen der Änderung vom 23. November 1994217
+Schlussbestimmungen der Änderung vom 23. November 1994215
 1 Wenn die Darstellung einer Eintragung im Hauptbuch dem neuen Recht nicht ent-
 
 spricht, muss sie erst angepasst werden, wenn sie von einer Anmeldung betroffen
@@ -3295,8 +3305,8 @@ einzeln oder für bestimmte Abteilungen erfolgen.
 lungen übernommen werden. Gelöschte Eintragungen und die entsprechenden Hinweise auf die Belege müssen nicht erfasst werden. Für Daten, die nicht elektronisch
 erfasst werden, gelten weiterhin die Bestimmungen über die Führung des Grundbuchs auf Papier.
 
-216
-217
+214
+215
 
 Aufgehoben durch Ziff. I der V vom 23. Nov. 1994 (AS 1995 14).
 AS 1995 14
