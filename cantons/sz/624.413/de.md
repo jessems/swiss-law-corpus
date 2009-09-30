@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.413"
 title: "Reglement über die Abschlussprüfungen an den Fachmittelschulen"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/85171/de"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/85173/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17276"
 format: "pdf-layout"
 ---
@@ -13,9 +13,9 @@ format: "pdf-layout"
 
 (Vom 11. September 2008)
 
-Der Erziehungsrat des Kantons Schwyz,
+Der Erziehungsrat des Kantons Schwyz,[^2]
 
-gestützt auf § 29 der Verordnung über die Mittelschulen vom 9. Mai 1973[^2] und in Ausführung des Reglements der Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003,
+gestützt auf §§ 7 und 13 der Verordnung über die Mittelschulen vom 20. Mai 2009[^3] und in Ausführung des Reglements der Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003,
 
 beschliesst:
 
@@ -290,18 +290,19 @@ Die Fachmaturität wird erteilt, wenn alle der nachfolgenden Bedingungen erfüll
 
 ###### § 28 Rechtsmittel
 
-Streitigkeiten, die sich aus der Anwendung dieses Reglements ergeben, werden vom Regierungsrat nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege[^3] beurteilt.
+Streitigkeiten, die sich aus der Anwendung dieses Reglements ergeben, werden vom Regierungsrat nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege[^4] beurteilt.
 
 ###### § 29 Inkrafttreten
 
-<sup>1</sup> Das Reglement tritt auf den 1. Oktober 2008[^4] in Kraft und findet erstmals Anwendung auf die Abschlussprüfungen für die Fachmaturität im Januar 2009.
+<sup>1</sup> Das Reglement tritt auf den 1. Oktober 2008[^5] in Kraft und findet erstmals Anwendung auf die Abschlussprüfungen für die Fachmaturität im Januar 2009.
 
-<sup>2</sup> Mit dem Inkrafttreten wird das Reglement über die Abschlussprüfungen an den Fachmittelschulen vom 16. September 2004[^5] aufgehoben.
+<sup>2</sup> Mit dem Inkrafttreten wird das Reglement über die Abschlussprüfungen an den Fachmittelschulen vom 16. September 2004[^6] aufgehoben.
 
 <sup>3</sup> Das Reglement wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 22-32.
-[^2]: SRSZ 623.110.
-[^3]: SRSZ 234.110.
-[^4]: Abl 2008 2140.
-[^5]: GS 20-586.
+[^1]: GS 22-32 mit Änderung vom 11. September 2009 (Änderung erziehungsrätliche Weisungen, GS 22-75e).
+[^2]: Ingress in der Fassung vom 11. September 2009.
+[^3]: SRSZ 623.110.
+[^4]: SRSZ 234.110.
+[^5]: Abl 2008 2140. Inkrafttreten der Änderung vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200).
+[^6]: GS 20-586.
