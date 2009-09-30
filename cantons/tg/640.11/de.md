@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/86608/de"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/86609/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17607"
 format: "pdf"
 ---
@@ -45,8 +45,6 @@ Bemessungsgrundlagen
 1999.
 
 2) 640.1
-
-1/2009
 
 1
 
@@ -105,8 +103,6 @@ der Vollprogression gemäss § 10 Absatz 1 des Gesetzes.
 
 2
 
-1/2009
-
 Staats- und Gemeindesteuern - RRV
 
 640.11
@@ -162,8 +158,6 @@ von Liegenschaften
 
 2009.
 
-1/2009
-
 3
 
 640.11
@@ -218,8 +212,6 @@ werden;
 
 4
 
-1/2009
-
 Staats- und Gemeindesteuern - RRV
 
 640.11
@@ -271,8 +263,6 @@ Behinderungsbedingte Kosten
 3) Fassung gemäss RRV vom 7. Dezember 2004, in Kraft gesetzt auf den 1. Januar
 
 2005.
-
-1/2009
 
 5
 
@@ -339,8 +329,6 @@ gemäss RRV vom 11. November 2003, in Kraft gesetzt auf den
 
 6
 
-1/2009
-
 Staats- und Gemeindesteuern - RRV
 
 640.11
@@ -371,6 +359,13 @@ Vermögenssteuerveranlagung nur angepasst, sofern die Erbschaft mindestens Fr. 5
 Massgeblich für die Bemessung des steuerbaren Einkommens sind die in
 der Steuerperiode (Kalenderjahr) tatsächlich erzielten Einkünfte, auch
 wenn die Steuerpflicht nur während eines Teils der Steuerperiode bestanden hat.
+2
+Für die Satzbestimmung werden bei unterjähriger Steuerpflicht die
+regelmässig fliessenden Einkünfte auf zwölf Monate umgerechnet; die
+Umrechnung erfolgt nach der Dauer der Steuerpflicht. Nicht regelmässig
+fliessende Einkünfte werden auch für die Satzbestimmung in ihrem
+tatsächlichen Umfang herangezogen und mit dem auf zwölf Monate
+umgerechneten Einkommen zusammengezählt.
 1
 
 Steuerperiode
@@ -386,26 +381,16 @@ Einkommens
 
 1999.
 
-1/2009
-
 7
 
 640.11
-
-Staats- und Gemeindesteuern - RRV
-
-2
-Für die Satzbestimmung werden bei unterjähriger Steuerpflicht die
-regelmässig fliessenden Einkünfte auf zwölf Monate umgerechnet; die
-Umrechnung erfolgt nach der Dauer der Steuerpflicht. Nicht regelmässig
-fliessende Einkünfte werden auch für die Satzbestimmung in ihrem
-tatsächlichen Umfang herangezogen und mit dem auf zwölf Monate
-umgerechneten Einkommen zusammengezählt.
 
 Bemessung des
 Einkommens bei
 selbständiger
 Erwerbstätigkeit
+
+Staats- und Gemeindesteuern - RRV
 
 § 16 1)
 1
@@ -429,20 +414,11 @@ Die ordentlichen Gewinne eines Geschäftsjahres, das zwölf oder mehr
 Monate umfasst, werden für die Satzbestimmung auch bei unterjähriger
 Steuerpflicht nicht umgerechnet.
 
-1) Fassung gemäss RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar
-
-1999.
-
-8
-
-1/2009
-
-Staats- und Gemeindesteuern - RRV
-
-640.11
-
 III. Steuern der juristischen Personen
 § 17 1)
+
+Holdinggesellschaft
+
 § 18 1)
 1
 Anrechenbar sind nur massgebliche Beteiligungen von mindestens
@@ -450,23 +426,32 @@ Anrechenbar sind nur massgebliche Beteiligungen von mindestens
 einem Wert von mindestens Fr. 2 000 000.–.
 2
 Massgebend ist der Verkehrswert der Beteiligungen.
-§ 19 2)
+
+1) Fassung gemäss RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar
+
+1999.
+
+8
+
+Staats- und Gemeindesteuern - RRV
+
+§ 19 1)
 Die Besteuerung der Kapitalgewinne gemäss § 89 Absätze 1 und 2 des
-Gesetzes 3) entfällt, soweit es Kapitalgewinne auf Beteiligungen betrifft,
+Gesetzes 2) entfällt, soweit es Kapitalgewinne auf Beteiligungen betrifft,
 für die im Zeitpunkt des Aufschubes der Besteuerung eine Ermässigung
 der Gewinnsteuer möglich gewesen wäre.
 
-Holdinggesellschaft
+640.11
 
 Übergang
 zur Holdinggesellschaft
 
-§ 20 1)
+§ 20 3)
 § 21
 Steuerbar ist mindestens das einbezahlte Grund- oder Stammkapital.
 
-§ 21a 2)
-Die gemischten Gesellschaften nach § 88 Absatz 2 des Gesetzes 3) entrichten die Kapitalsteuer nach den Bestimmungen für Verwaltungsgesellschaften.
+§ 21a 1)
+Die gemischten Gesellschaften nach § 88 Absatz 2 des Gesetzes 2) entrichten die Kapitalsteuer nach den Bestimmungen für Verwaltungsgesellschaften.
 
 Kapitalsteuer
 für Kapitalgesellschaften und
@@ -476,33 +461,10 @@ Kapitalsteuer
 von gemischten
 Gesellschaften
 
-1) Fassung gemäss RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar
-
-1999.
-
-2) Fassung gemäss RRV vom 28. November 2000.
-3) 640.1
-
-1/2009
-
-9
-
-640.11
-
-Staats- und Gemeindesteuern - RRV
-
 IV. Quellensteuer für natürliche und juristische Personen
 A. Natürliche Personen mit steuerrechtlichem Wohnsitz oder
-Aufenthalt im Kanton 1)
-Steuerabzug,
-Rückforderung
-von
-Kirchensteuer
-und Feuerwehrersatzabgabe
-
-Tarifarten
-
-§ 22 2)
+Aufenthalt im Kanton 4)
+§ 22 5)
 1
 Der Steuerabzug umfasst die Staats- und Gemeindesteuern sowie die
 Feuerwehrersatzabgabe.
@@ -510,13 +472,44 @@ Feuerwehrersatzabgabe.
 Gesuche um Rückerstattung der Kirchensteuer oder der Feuerwehrersatzabgabe sind bis Ende März des auf die Fälligkeit der steuerbaren
 Leistung folgenden Kalenderjahres schriftlich beim Gemeindesteueramt
 einzureichen.
+
+Steuerabzug,
+Rückforderung
+von
+Kirchensteuer
+und Feuerwehrersatzabgabe
+
+1) Fassung gemäss RRV vom 28. November 2000.
+2) 640.1
+3) Fassung gemäss RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar
+
+1999.
+
+4) Eingefügt durch RRV vom 18. Oktober 1994, in Kraft gesetzt auf den 1. Januar
+
+1995.
+
+5) Fassung gemäss RRV vom 18. Oktober 1994, in Kraft gesetzt auf den 1. Januar
+
+1995.
+
+9
+
+640.11
+
+Tarifarten
+
+Weitere Abzüge
+
+Staats- und Gemeindesteuern - RRV
+
 § 22a 1)
 1
 Der Steuerabzug an der Quelle wird vorgenommen nach monatlichen
 Tarifen für:
 1. ledige, getrennt lebende, geschiedene oder verwitwete Steuerpflichtige;
 2. Steuerpflichtige in ungetrennter Ehe;
-3. 3) Steuerpflichtige in ungetrennter Ehe, die beide hauptberuflich erwerbstätig sind;
+3. 2) Steuerpflichtige in ungetrennter Ehe, die beide hauptberuflich erwerbstätig sind;
 4. Steuerpflichtige mit Nebenerwerbseinkünften oder Ersatzeinkünften,
 die von der Versicherungseinrichtung nicht nach Massgabe des
 versicherten Verdienstes ausgerichtet werden oder die neben ein
@@ -525,27 +518,7 @@ allfälliges Erwerbseinkommen treten können.
 Der Nebenerwerbstarif gemäss Absatz 1 Ziffer 4 wird angewendet, wenn
 die wöchentliche Arbeitszeit weniger als 15 Stunden und das monatliche
 Bruttoeinkommen weniger als Fr. 2 000.– betragen.
-
-1) Eingefügt durch RRV vom 18. Oktober 1994, in Kraft gesetzt auf den 1. Januar
-
-1995.
-
-2) Fassung gemäss RRV vom 18. Oktober 1994, in Kraft gesetzt auf den 1. Januar
-
-1995.
-
-3) Fassung gemäss RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar
-
-1999.
-
-10
-
-1/2009
-
-Staats- und Gemeindesteuern - RRV
-
-640.11
-
+3
 Das Gemeindesteueramt teilt dem Schuldner der steuerbaren Leistung
 den anwendbaren Tarif ohne Berücksichtigung der Kinderabzüge mit.
 Diese sind vom Schuldner der steuerbaren Leistung nach Massgabe der
@@ -554,14 +527,25 @@ ausgerichteten Kinder- und Ausbildungszulagen festzusetzen.
 Für den Steuerabzug massgebend sind die Verhältnisse im Zeitpunkt der
 Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren
 Leistung.
-3
-
 § 22b 1)
 An der Quelle besteuerte Arbeitskräfte können bis Ende März des auf die
 Fälligkeit der steuerbaren Leistung folgenden Kalenderjahres beim Gemeindesteueramt schriftlich ein Begehren um nachträgliche Gewährung
 von Abzügen einreichen, die nicht in den Tarifen berücksichtigt sind.
-§ 23 2)
-3)1 Übersteigen die der Besteuerung an der Quelle unterliegenden
+
+1) Eingefügt durch RRV vom 18. Oktober 1994, in Kraft gesetzt auf den 1. Januar
+
+1995.
+
+2) Fassung gemäss RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar
+
+1999.
+
+10
+
+Staats- und Gemeindesteuern - RRV
+
+§ 23 1)
+2)1 Übersteigen die der Besteuerung an der Quelle unterliegenden
 Bruttoeinkünfte in einem Kalenderjahr Fr. 120 000.–, so werden für dieses
 und die nachfolgenden Jahre bis zum Ende der Quellensteuerpflicht
 nachträgliche Veranlagungen im ordentlichen Verfahren für das gesamte
@@ -569,55 +553,16 @@ Einkommen und Vermögen durchgeführt.
 2
 Die ordentliche Veranlagung wird beibehalten, auch wenn der Grenzbetrag gemäss Absatz 1 vorübergehend oder dauernd wieder unterschritten
 wird.
-§ 23a 4)
+§ 23a 3)
+1
 Bei Erhalt der Niederlassungsbewilligung oder bei Heirat mit einer Person, die das Schweizer Bürgerrecht oder die Niederlassungsbewilligung
 besitzt, unterliegen bisher der Quellensteuer unterworfene ausländische
 Arbeitnehmer ab dem Folgemonat der ordentlichen Veranlagung.
-1
-
-Weitere Abzüge
-
-Nachträgliche
-ordentliche
-Veranlagung
-
-Wechsel
-zwischen
-Quellensteuer
-und ordentlicher
-Veranlagung
-
-1) Eingefügt durch RRV vom 18. Oktober 1994, in Kraft gesetzt auf den 1. Januar
-
-1995.
-
-2) Fassung gemäss RRV vom 18. Oktober 1994, in Kraft gesetzt auf den 1. Januar
-
-1995.
-
-3) Fassung gemäss RRV vom 7. Dezember 2004, in Kraft gesetzt auf den 1. Januar
-
-2005.
-
-4) Fassung gemäss RRV vom 28. November 2000.
-
-1/2009
-
-11
-
-640.11
-
-Staats- und Gemeindesteuern - RRV
-
 2
 Bei rechtlicher oder tatsächlicher Trennung oder Scheidung von einem
 Ehepartner, der das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, unterliegen ausländische Arbeitnehmer, welche die
 fremdenpolizeiliche Niederlassungsbewilligung nicht besitzen, ab dem
 Folgemonat wieder der Besteuerung an der Quelle.
-
-Steuererhebung
-im interkantonalen Verhältnis
-
 § 24 1)
 1
 Die Steuerverwaltung nimmt die interkantonale Quellensteuerabrechnung vor. Die Gemeindesteuerämter haben die Steuerbeträge für Personen, die nicht im Kanton steuerpflichtig sind, quartalsweise abzurechnen
@@ -632,38 +577,56 @@ Leistung wird die von diesem abgezogene und überwiesene Steuer
 angerechnet. Zuviel bezogene Steuern werden vom Gemeindesteueramt
 zinslos zurückerstattet; zuwenig bezogene Steuern werden zinslos nachgefordert.
 
-B. Natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz 2)
-Künstler,
-Artisten,
-Sportler,
-Referenten
+640.11
 
-§ 24a 3)
-1
-Der Pauschalabzug für Gewinnungskosten beträgt 20 Prozent der Bruttoeinkünfte.
-2
-Naturalleistungen werden in der Regel nach den für die eidgenössische
-Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
+Nachträgliche
+ordentliche
+Veranlagung
+
+Wechsel
+zwischen
+Quellensteuer
+und ordentlicher
+Veranlagung
+
+Steuererhebung
+im interkantonalen Verhältnis
 
 1) Fassung gemäss RRV vom 18. Oktober 1994, in Kraft gesetzt auf den 1. Januar
 
 1995.
 
-2) Eingefügt durch RRV vom 18. Oktober 1994, in Kraft gesetzt auf den 1. Januar
+2) Fassung gemäss RRV vom 7. Dezember 2004, in Kraft gesetzt auf den 1. Januar
 
-1995.
+2005.
 
-3) Fassung gemäss RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar
+3) Fassung gemäss RRV vom 28. November 2000.
 
-1999.
+11
 
-12
-
-1/2009
+640.11
 
 Staats- und Gemeindesteuern - RRV
 
-§ 25 1)
+B. Natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz 1)
+Künstler,
+Artisten,
+Sportler,
+Referenten
+
+Renten
+
+Kapitalabfindungen
+
+Rückerstattung
+
+§ 24a 2)
+1
+Der Pauschalabzug für Gewinnungskosten beträgt 20 Prozent der Bruttoeinkünfte.
+2
+Naturalleistungen werden in der Regel nach den für die eidgenössische
+Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
+§ 25 3)
 1
 Der Schuldner der steuerbaren Leistung darf bei Rentenzahlungen an im
 Ausland wohnhafte Personen auf die Erhebung der Quellensteuer nur mit
@@ -674,50 +637,41 @@ ausländischen Wohnsitz schriftlich bestätigen und periodisch überprüfen
 zu lassen.
 3
 Die Bewilligung erlischt bei einem Wohnsitzwechsel des Rentenempfängers.
-§ 25a 2)
+§ 25a 1)
 Kapitalleistungen aus Einrichtungen der beruflichen Vorsorge oder aus
 anerkannten Formen der gebundenen Selbstvorsorge sind auch dann um
 die Quellensteuer zu kürzen, wenn sie aufgrund eines Abkommens des
 Bundes zur Vermeidung der Doppelbesteuerung im Wohnsitzstaat steuerbar sind.
-§ 25b 2)
+§ 25b 1)
 Die Quellensteuer wird zinslos zurückerstattet, wenn der Empfänger der
 Rente oder Kapitalleistung:
 1. innerhalb von drei Jahren seit deren Fälligkeit einen entsprechenden
 Antrag stellt und
-2. dem Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Vertragsstaates beilegt, wonach diese Kenntnis
-von der Rente oder Kapitalleistung hat.
 
-640.11
-
-Renten
-
-Kapitalabfindungen
-
-Rückerstattung
-
-1) Fassung gemäss RRV vom 18. Oktober 1994, in Kraft gesetzt auf den 1. Januar
+1) Eingefügt durch RRV vom 18. Oktober 1994, in Kraft gesetzt auf den 1. Januar
 
 1995.
 
-2) Eingefügt durch RRV vom 18. Oktober 1994, in Kraft gesetzt auf den 1. Januar
+2) Fassung gemäss RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar
+
+1999.
+
+3) Fassung gemäss RRV vom 18. Oktober 1994, in Kraft gesetzt auf den 1. Januar
 
 1995.
 
-1/2009
-
-13
-
-640.11
+12
 
 Staats- und Gemeindesteuern - RRV
 
+2.
+
+640.11
+
+dem Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Vertragsstaates beilegt, wonach diese Kenntnis
+von der Rente oder Kapitalleistung hat.
+
 C. Allgemeine Bestimmungen 1)
-Abrechnungsperiode,
-Ablieferung
-
-Örtliche
-Zuständigkeit
-
 § 26 2)
 3)1 Der Schuldner der steuerbaren Leistung hat in der Regel monatlich mit
 der Bezugsbehörde abzurechnen. Auf Antrag kann die Bezugsbehörde
@@ -736,10 +690,12 @@ steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz mit dem
 Steueramt an seinem Wohnsitz, Sitz oder Ort seiner Betriebsstätte;
 3. bei im Ausland wohnhaften Künstlern, Artisten, Sportlern oder Referenten mit dem Steueramt am Ort, an dem die Tätigkeit ausgeübt
 wird;
-4. bei im Ausland wohnhaften Gläubigern oder Nutzniessern von
-Forderungen, für die ein Pfandrecht an Grundstücken im Kanton
-besteht, und bei im Ausland wohnhaften Grundstückvermittlern mit
-dem Steueramt am Ort des Grundstücks.
+
+Abrechnungsperiode,
+Ablieferung
+
+Örtliche
+Zuständigkeit
 
 1) Eingefügt durch RRV vom 18. Oktober 1994, in Kraft gesetzt auf den 1. Januar
 
@@ -758,11 +714,23 @@ dem Steueramt am Ort des Grundstücks.
 gemäss RRV vom 11. November 2003, in Kraft gesetzt auf den
 1. Januar 2004.
 
-14
+13
 
-1/2009
+640.11
 
 Staats- und Gemeindesteuern - RRV
+
+4.
+
+Mitwirkungsentschädigung
+
+Meldepflicht der
+Arbeitgeber
+
+bei im Ausland wohnhaften Gläubigern oder Nutzniessern von
+Forderungen, für die ein Pfandrecht an Grundstücken im Kanton
+besteht, und bei im Ausland wohnhaften Grundstückvermittlern mit
+dem Steueramt am Ort des Grundstücks.
 
 § 26b 1)
 1
@@ -782,24 +750,14 @@ oder 114 des Gesetzes quellensteuerpflichtig sind, der zuständigen
 Bezugsbehörde innert acht Tagen ab Stellenantritt auf dem hierfür
 vorgesehenen Formular zu melden.
 
-640.11
-
-Mitwirkungsentschädigung
-
-Meldepflicht der
-Arbeitgeber
-
 V. Steuern vom Grundeigentum
+Wirtschaftliche
+Handänderung
+
 § 27
 Als Rechtsgeschäfte, die hinsichtlich der Verfügungsgewalt über Grundstücke wirtschaftlich wie Veräusserungen wirken, sind insbesondere anzusehen:
 1. Veräusserung einer beherrschenden Beteiligung an einer Immobiliengesellschaft oder -genossenschaft;
 2. Abschluss eines Kaufvertrages mit Substitutionsklausel;
-3. entgeltliche Übertragung eines Kaufrechtes oder Rückkaufrechtes an
-einem Grundstück;
-4. Verzicht auf ein Kauf- oder Rückkaufrecht gegen Entgelt.
-
-Wirtschaftliche
-Handänderung
 
 1) Fassung
 
@@ -815,34 +773,22 @@ gemäss RRV vom 11. November 2003, in Kraft gesetzt auf den
 
 2009.
 
-1/2009
-
-15
-
-640.11
+14
 
 Staats- und Gemeindesteuern - RRV
 
-Kosten des
-Erwerbs und der
-Veräusserung
+3.
+4.
+
+640.11
+
+entgeltliche Übertragung eines Kaufrechtes oder Rückkaufrechtes an
+einem Grundstück;
+Verzicht auf ein Kauf- oder Rückkaufrecht gegen Entgelt.
 
 § 28
 Zu den mit dem Erwerb und der Veräusserung unmittelbar zusammenhängenden Kosten zählen die Grundbuchgebühren, die Handänderungsabgaben und die üblichen Auslagen für Inserate, Provisionen und
 Vermittlungsgebühren an Dritte.
-
-Wertvermehrende
-Aufwendungen
-
-Berechnung der
-Eigentumsdauer
-
-Härtefall
-
-Handänderungssteuer, Umstrukturierung von
-juristischen
-Personen
-
 § 29
 Nicht als wertvermehrende Aufwendungen gelten namentlich Unterhaltskosten sowie Investitionen, die den Unterhaltskosten gleichgestellt sind,
 Betriebsverluste, Zinsausfall auf dem Eigenkapital, Mietzinsausfälle,
@@ -860,21 +806,43 @@ kann.
 Handänderungen anlässlich von Umstrukturierungen nach § 79 Absätze 1
 und 3 des Gesetzes 2) sind von der Handänderungssteuer befreit; ausgenommen ist die Nachbesteuerung nach § 79 Absätze 2 und 4 des Gesetzes.
 
+Kosten des
+Erwerbs und der
+Veräusserung
+
+Wertvermehrende
+Aufwendungen
+
+Berechnung der
+Eigentumsdauer
+
+Härtefall
+
+Handänderungssteuer, Umstrukturierung von
+juristischen
+Personen
+
 1) Fassung gemäss RRV vom 7. Dezember 2004, in Kraft gesetzt auf den 1. Januar
 
 2005.
 
 2) 640.1
 
-16
-
-1/2009
-
-Staats- und Gemeindesteuern - RRV
+15
 
 640.11
 
+Staats- und Gemeindesteuern - RRV
+
 VI. Steuerbehörden
+Bezugsbehörde
+
+Kontrolle des
+Steuerbezugs,
+Revision
+
+Revisionstabelle
+
 § 32
 1)1 Die Einkommens- und Vermögenssteuer natürlicher Personen, die
 Gewinn- und Kapitalsteuer beziehungsweise die Minimalsteuer vom
@@ -905,14 +873,6 @@ Die eingeforderten Revisionsunterlagen sind der Steuerverwaltung
 zusammen mit der Steuerrevisionstabelle bis spätestens am 31. Januar des
 folgenden Jahres einzureichen.
 
-Bezugsbehörde
-
-Kontrolle des
-Steuerbezugs,
-Revision
-
-Revisionstabelle
-
 1) Fassung gemäss RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar
 
 1999.
@@ -921,35 +881,35 @@ Revisionstabelle
 
 2008.
 
-1/2009
-
-17
-
-640.11
+16
 
 Staats- und Gemeindesteuern - RRV
 
+640.11
+
 VII. Veranlagungsverfahren
-Öffnung der
-Steuerakten
-
-Akteneinsicht
-
-Weisungsrecht
-
-Vertretung der
-Ehegatten im
-Einspracheverfahren
-
-Nichterscheinen
-zur Einspracheverhandlung
-
-Quellensteuerentscheid
-
-§ 35
-Als wichtiger Grund gemäss § 147 des Gesetzes 1) gelten insbesondere die
-Einleitung eines Ermittlungsverfahrens oder die Eröffnung einer Strafuntersuchung sowie die Anordnung der Aktenöffnung durch den Richter
-im Zivil- oder Strafprozess.
+§ 35 1)
+1
+Ein wichtiger Grund gemäss § 147 Absatz 1 des Steuergesetzes 2) liegt
+vor, wenn ein überwiegendes öffentliches Interesse an der Auskunft über
+die Steuerdaten besteht.
+2
+Ein überwiegendes öffentliches Interesse liegt vor, wenn die Auskunft
+über die Steuerdaten für die Erfüllung der öffentlichen Aufgabe
+notwendig ist, nicht auf andere Weise beschafft werden kann und keinen
+unverhältnismässigen Eingriff in die Rechte des Steuerpflichtigen darstellt.
+3
+Auskünfte an ausserkantonale Behörden können erteilt werden, sofern
+diese Gegenrecht halten.
+§ 35a 1)
+1
+Gesuche um Auskunftserteilung oder Amtshilfe sind beim Departement
+für Finanzen und Soziales einzureichen. Sie sind zu begründen. Insbesondere sind Zweck und Umfang des Auskunftsbegehrens sowie seine
+Rechtsgrundlage anzugeben.
+2
+Liegt eine ausdrückliche gesetzliche Verpflichtung zur Auskunftserteilung, eine generelle Ermächtigung des Departementes für Finanzen und
+Soziales oder die Einwilligung der steuerpflichtigen Person vor, kann die
+Veranlagungs- oder Bezugsbehörde die Steuerauskunft direkt erteilen.
 § 36
 Die nicht vom Steuerpflichtigen eingereichten Akten stehen ihm zur
 Einsicht offen, sofern die Ermittlung des Sachverhaltes abgeschlossen ist
@@ -957,37 +917,54 @@ und soweit nicht öffentliche oder private Interessen entgegenstehen.
 § 37
 Die Steuerverwaltung kann allen an der Veranlagung beteiligten Behörden
 Weisungen erteilen.
+
+Öffnung der
+Steuerakten
+
+Verfahren
+
+Akteneinsicht
+
+Weisungsrecht
+
+1) Fassung gemäss RRV vom 22. September 2009.
+2) 640.1
+
+17
+
+640.11
+
+Staats- und Gemeindesteuern - RRV
+
+Vertretung der
+Ehegatten im
+Einspracheverfahren
+
 § 38
 Erscheint bei Steuerpflichtigen in ungetrennter Ehe nur ein Ehepartner zur
 Einspracheverhandlung, wird die vertragliche Vertretung unter Ehegatten
 vermutet.
+
+Nichterscheinen
+zur Einspracheverhandlung
+
+Quellensteuerentscheid
+
 § 39
 Eine neue Einspracheverhandlung wird nur dann angesetzt, wenn sich der
 Steuerpflichtige vorher entschuldigt hat oder wenn wichtige Gründe wie
 Landesabwesenheit, Krankheit oder Militärdienst ihn an einer rechtzeitigen Entschuldigung gehindert haben.
-§ 39a 2)
+§ 39a 1)
 Ist der Quellensteuerpflichtige mit dem Steuerabzug nicht einverstanden,
 kann er bis Ende März des auf die Fälligkeit der Leistung folgenden
 Kalenderjahres bei der Bezugsbehörde einen Entscheid über Bestand und
 Umfang der Steuerpflicht verlangen.
 
-1) 640.1
-2) Fassung
-
-gemäss RRV vom 11. November 2003, in Kraft gesetzt auf den
-1. Januar 2004.
-
-18
-
-1/2009
-
-Staats- und Gemeindesteuern - RRV
-
-640.11
-
 VIII. Bezug und Sicherung der Steuern
 A. Fälligkeit
-§ 40 1)
+Hauptsteuern
+
+§ 40 2)
 1
 Die Einkommens- und Vermögenssteuer sowie die Gewinn- und Kapitalsteuer beziehungsweise die Minimalsteuer vom Grundeigentum einer
 Steuerperiode werden in drei Raten bezogen.
@@ -998,58 +975,38 @@ am 31. August und die dritte am 31. Oktober des Steuerjahres fällig.
 Bei den juristischen Personen ist die erste Rate am Ende des fünften
 Monates, die zweite am Ende des achten Monates und die dritte am Ende
 des zehnten Monates seit Beginn der Steuerperiode fällig.
-2)4 In jedem Falle wird die Steuer im Umfang der bis zu den folgenden
+
+1) Fassung
+
+gemäss RRV vom 11. November 2003, in Kraft gesetzt auf den
+1. Januar 2004.
+2) Fassung gemäss RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar
+1999.
+
+18
+
+Staats- und Gemeindesteuern - RRV
+
+640.11
+
+1)4 In jedem Falle wird die Steuer im Umfang der bis zu den folgenden
 Zeitpunkten entstandenen Verpflichtung fällig:
 1. bei der Konkurseröffnung über den Steuerpflichtigen;
 2. beim Tod des Steuerpflichtigen.
-3)5 ...
-§ 40a 4)
+2)5 ...
+
+§ 40a 3)
 Verlegt ein Steuerpflichtiger während der Steuerperiode seinen Wohnsitz
 in einen anderen Postnumerandokanton, werden auf allen Zahlungen, die
 er aufgrund einer provisorischen Steuerrechnung für diese Steuerperiode
 geleistet hat, bis zur Schlussrechnung Ausgleichszinsen zu seinen Gunsten
 berechnet.
-§ 41 3)
-Als Verfalltag im Sinne von § 189 Ziffer 2 des Gesetzes 5) gilt für die
+§ 41 2)
+Als Verfalltag im Sinne von § 189 Ziffer 2 des Gesetzes 4) gilt für die
 Einkommens- und Vermögenssteuern:
 1. bei ganzjähriger Steuerpflicht oder bei Beginn der Steuerpflicht vor
 dem 1. Juni, der 31. August der Steuerperiode;
-
-1
-
-Hauptsteuern
-
-Ausgleichszinsen
-
-Periodische
-Steuern,
-Verfalltag für
-natürliche
-Personen
-
-1) Fassung gemäss RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar
-
-1999.
-
-2) Fassung gemäss RRV vom 14. Juni 2005, in Kraft gesetzt auf den 1. Juli 2005.
-3) Fassung gemäss RRV vom 28. November 2000.
-4) Fassung gemäss RRV vom 23. Oktober 2001, in Kraft gesetzt auf den 1. Januar
-
-2002.
-
-5) 640.1
-
-1/2009
-
-19
-
-640.11
-
-Staats- und Gemeindesteuern - RRV
-
-2.
-
-bei Beginn der Steuerpflicht nach dem 31. Mai, der 90. Tag nach
+2. bei Beginn der Steuerpflicht nach dem 31. Mai, der 90. Tag nach
 Beginn der Steuerpflicht, spätestens der 31. Dezember der Steuerperiode;
 3. bei Ende der Steuerpflicht vor dem 1. Juni, der 90. Tag nach Beendigung der Steuerpflicht.
 2
@@ -1059,6 +1016,21 @@ gilt der ordentliche Verfalltermin.
 Bei Tod eines Ehegatten wird der Verfalltag so bestimmt, wie wenn die
 Steuerpflicht beider Ehegatten am Todestag enden und der überlebende
 Ehegatte am folgenden Tag neu in die Steuerpflicht eintreten würde.
+1
+
+§ 41a 2)
+1
+Als Verfalltag für die Gewinn- und Kapitalsteuern und die an deren
+Stelle geschuldeten Minimalsteuern vom Grundeigentum gilt der 240. Tag
+nach Beginn des Geschäftsjahres.
+
+Ausgleichszinsen
+
+Periodische
+Steuern,
+Verfalltag für
+natürliche
+Personen
 
 Periodische
 Steuern,
@@ -1066,17 +1038,20 @@ Verfalltag
 für juristische
 Personen
 
-Nichtperiodische
-Steuern,
-Verfalltag
+1) Fassung gemäss RRV vom 14. Juni 2005, in Kraft gesetzt auf den 1. Juli 2005.
+2) Fassung gemäss RRV vom 28. November 2000.
+3) Fassung gemäss RRV vom 23. Oktober 2001, in Kraft gesetzt auf den 1. Januar
 
-Quellensteuer
+2002.
 
-§ 41a 1)
-1
-Als Verfalltag für die Gewinn- und Kapitalsteuern und die an deren
-Stelle geschuldeten Minimalsteuern vom Grundeigentum gilt der 240. Tag
-nach Beginn des Geschäftsjahres.
+4) 640.1
+
+19
+
+640.11
+
+Staats- und Gemeindesteuern - RRV
+
 2
 Ist der ordentliche Verfalltag nach Absatz 1 noch nicht eingetreten,
 bestimmt sich in folgenden Fällen der Verfalltag durch Zustellung der
@@ -1085,65 +1060,74 @@ Schlussrechnung:
 2. bei Konkurseröffnung über die steuerpflichtige juristische Person;
 3. bei erfolgter Anmeldung zur Löschung der juristischen Person im
 Handelsregister.
-§ 41b 2)
-Vorbehältlich der besonderen Bestimmungen für die Grundsteuern gilt bei
-nicht periodischen Steuern der 90. Tag nach Entstehen des Steueranspruches als Verfalltag.
-§ 42 3)
-1
-Die an der Quelle erhobene Steuer ist im Zeitpunkt der Auszahlung,
-Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung
-fällig.
-2
-Die Steuer ist ungeachtet allfälliger Einsprache- oder Rechtsmittelverfahren oder Lohnpfändungen zu erheben.
 
-1) Fassung gemäss RRV vom 28. November 2000.
-2) Fassung gemäss RRV vom 7. Dezember 2004, in Kraft gesetzt auf den 1. Januar
+Nichtperiodische
+Steuern,
+Verfalltag
 
-2005.
-
-3) Fassung gemäss RRV vom 18. Oktober 1994, in Kraft gesetzt auf den 1. Januar
-
-1995.
-
-20
-
-1/2009
-
-640.11
-
-Staats- und Gemeindesteuern - RRV
-
-§ 43
-1)1 Die Liegenschaftensteuer wird am 1. März fällig.
-2)2 Die Grundstückgewinnsteuer verfällt am 90. Tag nach der zivilrechtlichen oder wirtschaftlichen Handänderung.
-2)3 Die Handänderungssteuer wird mit der Anmeldung zum Grundbucheintrag oder mit der wirtschaftlichen Handänderung fällig.
-2)4 ...
-§ 44 1)
-Bussen werden mit der Rechtskraft der Verfügung fällig.
+Quellensteuer
 
 Steuern vom
 Grundeigentum
 
 Bussen
 
-§ 45 2)
+§ 41b 1)
+Vorbehältlich der besonderen Bestimmungen für die Grundsteuern gilt bei
+nicht periodischen Steuern der 90. Tag nach Entstehen des Steueranspruches als Verfalltag.
+§ 42 2)
+1
+Die an der Quelle erhobene Steuer ist im Zeitpunkt der Auszahlung,
+Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung
+fällig.
+2
+Die Steuer ist ungeachtet allfälliger Einsprache- oder Rechtsmittelverfahren oder Lohnpfändungen zu erheben.
+§ 43
+3)1 Die Liegenschaftensteuer wird am 1. März fällig.
+4)2 Die Grundstückgewinnsteuer verfällt am 90. Tag nach der zivilrechtlichen oder wirtschaftlichen Handänderung.
+4)3 Die Handänderungssteuer wird mit der Anmeldung zum Grundbucheintrag oder mit der wirtschaftlichen Handänderung fällig.
+4)4 ...
+§ 44 3)
+Bussen werden mit der Rechtskraft der Verfügung fällig.
+
+1) Fassung gemäss RRV vom 7. Dezember 2004, in Kraft gesetzt auf den 1. Januar
+
+2005.
+
+2) Fassung gemäss RRV vom 18. Oktober 1994, in Kraft gesetzt auf den 1. Januar
+
+1995.
+
+3) Fassung gemäss RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar
+
+1999.
+
+4) Fassung gemäss RRV vom 28. November 2000.
+
+20
+
+Staats- und Gemeindesteuern - RRV
+
+640.11
+
+§ 45 1)
 Nachsteuern sind ab dem Verfalltag der jeweiligen Steuerperiode zu
 verzinsen.
 
 Nachsteuern
 
-§ 46 3)
+§ 46 2)
 Für Beträge, die mit der Schluss- oder Quellensteuerrechnung in
 Rechnung gestellt werden, wird eine Zahlungsfrist von 30 Tagen gewährt.
 
 Zahlungsfrist
 
 B. Steuerbezug
-§ 47 2)
+§ 47 1)
 Hat ein Steuerpflichtiger aufgrund der Schlussrechnung zuviel Steuern
 bezahlt oder ist ein Revisionsbegehren gutgeheissen worden, ist ihm der
 zuviel bezahlte Steuerbetrag nebst Zins zurückzuerstatten.
-§ 48 1)
+§ 48 3)
 1
 Beläuft sich die einfache Steuer einer Steuerperiode bei den Hauptsteuern auf weniger als Fr. 50.–, werden sie nicht bezogen.
 2
@@ -1151,38 +1135,31 @@ Beträgt die Liegenschaftensteuer für einen Steuerpflichtigen weniger als
 Fr. 20.–, wird sie nicht bezogen.
 3
 Grundstückgewinnsteuerbeträge unter Fr. 50.– werden nicht erhoben.
+1)4 Steuerbeträge einschliesslich Ausgleichszinsen aufgrund einer Schlussrechnung sowie Verzugszinsen werden nicht bezogen und Rückerstattungszinsen werden nicht ausbezahlt, wenn sie nicht mehr als Fr. 30.–
+betragen.
+§ 49
+Die Steuerverwaltung kann allen am Steuerbezug beteiligten Behörden
+Weisungen erteilen.
 
 Rückerstattungszins
 
 Bezugslimiten
 
-1) Fassung gemäss RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar
+Weisungsrecht
 
-1999.
-
-2) Fassung gemäss RRV vom 28. November 2000.
-3) Fassung gemäss RRV vom 11. November 2003,
-
-1. Januar 2004.
-
-1/2009
+1) Fassung gemäss RRV vom 28. November 2000.
+2) Fassung gemäss RRV vom 11. November 2003,
 
 in Kraft gesetzt auf den
+1. Januar 2004.
+3) Fassung gemäss RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar
+1999.
 
 21
 
 640.11
 
 Staats- und Gemeindesteuern - RRV
-
-1)4 Steuerbeträge einschliesslich Ausgleichszinsen aufgrund einer Schlussrechnung sowie Verzugszinsen werden nicht bezogen und Rückerstattungszinsen werden nicht ausbezahlt, wenn sie nicht mehr als Fr. 30.–
-betragen.
-
-Weisungsrecht
-
-§ 49
-Die Steuerverwaltung kann allen am Steuerbezug beteiligten Behörden
-Weisungen erteilen.
 
 C. Stundung und Erlass
 Verfahren
@@ -1199,8 +1176,8 @@ Entscheide der Gemeinde sind der Steuerverwaltung mitzuteilen.
 3
 Die Bezugsbehörde leitet das Gesuch zusammen mit ihrer Stellungnahme der Steuerverwaltung weiter, sofern diese das Gesuch in erster
 Instanz zu beurteilen hat.
-2)4 Auf Stundungs- und Erlassgesuche, die nach Zustellung eines Zahlungsbefehls eingereicht werden, tritt die Bezugsbehörde nicht ein.
-§ 50a 3)
+1)4 Auf Stundungs- und Erlassgesuche, die nach Zustellung eines Zahlungsbefehls eingereicht werden, tritt die Bezugsbehörde nicht ein.
+§ 50a 2)
 1
 Der Erlass soll zu einer langfristigen und dauernden Sanierung der
 wirtschaftlichen Lage der steuerpflichtigen Person beitragen. Er hat dabei
@@ -1211,30 +1188,26 @@ Die Erlassbehörde berücksichtigt bei ihrem Entscheid die gesamten
 wirtschaftlichen Verhältnisse der steuerpflichtigen Person. Massgebend ist
 dabei in erster Linie die Situation im Zeitpunkt des Entscheides, daneben
 auch die Entwicklung seit der Veranlagung, auf die sich das Erlassbegehren bezieht, sowie die Aussichten für die Zukunft.
-
-1) Fassung gemäss RRV vom 28. November 2000.
-2) Fassung gemäss RRV vom 11. November 2003,
-
-in Kraft gesetzt auf den
-1. Januar 2004.
-3) Fassung gemäss RRV vom 23. Oktober 2001, in Kraft gesetzt auf den 1. Januar
-2002.
-
-22
-
-1/2009
-
-Staats- und Gemeindesteuern - RRV
-
-640.11
-
+3
 Die Behörde prüft, ob für die steuerpflichtige Person Einschränkungen
 in der Lebenshaltung geboten und zumutbar sind oder gewesen wären.
 Einschränkungen gelten grundsätzlich als zumutbar, wenn die Auslagen
 die sich nach den Ansätzen für die Berechnung des betreibungsrechtlichen
 Existenzminimums ergebenden Lebenshaltungskosten übersteigen.
 1)4 ...
-3
+
+1) Fassung
+
+gemäss RRV vom 11. November 2003, in Kraft gesetzt auf den
+1. Januar 2004.
+2) Fassung gemäss RRV vom 23. Oktober 2001, in Kraft gesetzt auf den 1. Januar
+2002.
+
+22
+
+Staats- und Gemeindesteuern - RRV
+
+640.11
 
 D. Steuersicherung
 § 51
@@ -1248,7 +1221,7 @@ Pfandrecht
 
 E. Ablieferung und Aufteilung
 § 52
-2)1 Die Entschädigung der Gemeinde für die selbständige Veranlagung
+1)1 Die Entschädigung der Gemeinde für die selbständige Veranlagung
 natürlicher Personen beträgt pro Steuerperiode:
 1. für die ersten 10 Prozent der Steuerpflichtigen
 Fr. 8.– je Fall;
@@ -1256,30 +1229,34 @@ Fr. 8.– je Fall;
 Fr. 13.– je Fall;
 3. für Anteile über 20 Prozent der Steuerpflichtigen
 Fr. 17.– je Fall.
-2)2 ...
+1)2 ...
 3
 Zusammen mit der allgemeinen Mitwirkungsentschädigung nach § 201
-Absatz 1 des Gesetzes 3) sind damit sämtliche Leistungen der Gemeinde
+Absatz 1 des Gesetzes 2) sind damit sämtliche Leistungen der Gemeinde
 im Zusammenhang mit der Veranlagung, dem Bezug und der Ablieferung
 der Steuern abgegolten.
 § 53
 Die im Laufe eines Monats eingegangenen Hauptsteuern sind bis zum
 Ende des folgenden Monats an den Kanton sowie die beteiligten
 Gemeinden abzuliefern.
+§ 54
+Das Departement für Finanzen und Soziales entscheidet über die Kürzung
+oder Verweigerung der Mitwirkungsentschädigung gemäss § 201 Absatz 3
+des Gesetzes 2).
 
 Mitwirkungsentschädigung
 
 Ablieferung
 
-1) Fassung
+Kürzung oder
+Verweigerung der
+Mitwirkungsentschädigung
 
-gemäss RRV vom 11. November 2003, in Kraft gesetzt auf den
-1. Januar 2004.
-2) Fassung gemäss RRV vom 13. Mai 2008, rückwirkend in Kraft gesetzt auf den
+1) Fassung gemäss RRV vom 13. Mai 2008, rückwirkend in Kraft gesetzt auf den
+
 1. Januar 2008.
-3) 640.1
 
-1/2009
+2) 640.1
 
 23
 
@@ -1287,19 +1264,10 @@ gemäss RRV vom 11. November 2003, in Kraft gesetzt auf den
 
 Staats- und Gemeindesteuern - RRV
 
-Kürzung oder
-Verweigerung der
-Mitwirkungsentschädigung
-
-§ 54
-Das Departement für Finanzen und Soziales entscheidet über die Kürzung
-oder Verweigerung der Mitwirkungsentschädigung gemäss § 201 Absatz 3
-des Gesetzes 1).
-
 Aufteilung
 der Zinsen
 
-§ 54a 2)
+§ 54a 1)
 Die von der Bezugsbehörde erhobenen Ausgleichs- und Verzugszinsen
 sowie ausgerichteten Rückerstattungszinsen sind im Verhältnis der Anteile
 an den Gesamtsteuern auf die beteiligten Körperschaften zu verteilen.
@@ -1316,10 +1284,10 @@ Ehegatten
 
 Austritt
 
-§ 54b 2)
+§ 54b 1)
 Für die Folgen des Beginns, der Änderung oder des Endes der Steuerpflicht aufgrund persönlicher und wirtschaftlicher Zugehörigkeit im
 interkommunalen Verhältnis gelten die interkantonalen Grundsätze sinngemäss.
-§ 55 3)
+§ 55 2)
 Natürliche Personen haben Kirchensteuern zu entrichten, wenn sie einer
 Landeskirche angehören. Massgebend sind die Verhältnisse am Ende der
 Steuerperiode oder der Steuerpflicht.
@@ -1334,15 +1302,13 @@ abzuliefern.
 § 57
 Der Austritt aus einer Landeskirche ist durch eine Bestätigung der
 zuständigen kirchlichen Behörde zu belegen.
-1) 640.1
-2) Fassung gemäss RRV vom 28. November 2000.
-3) Fassung gemäss RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar
+
+1) Fassung gemäss RRV vom 28. November 2000.
+2) Fassung gemäss RRV vom 18. August 1998, in Kraft gesetzt auf den 1. Januar
 
 1999.
 
 24
-
-1/2009
 
 Staats- und Gemeindesteuern - RRV
 
@@ -1394,8 +1360,6 @@ gemäss RRV vom 11. November 2003, in Kraft gesetzt auf den
 1999.
 4) Fassung gemäss RRV vom 28. November 2000.
 5) 640.1
-
-1/2009
 
 25
 
@@ -1457,8 +1421,6 @@ Gesetzes abzugsfähig, soweit sie nicht mit übrigem Einkommen verrechnet werden
 
 26
 
-1/2009
-
 Staats- und Gemeindesteuern - RRV
 
 640.11
@@ -1499,7 +1461,5 @@ nuar 2005. § wieder eingefügt durch RRV vom 29. November 2005, in Kraft
 gesetzt auf den 1. Januar 2005.
 3) 640.1
 4) Fassung vom 10. November 1992.
-
-1/2009
 
 27
