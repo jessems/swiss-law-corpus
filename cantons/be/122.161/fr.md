@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.161"
 title: "Verordnung über Niederlassung und Aufenthalt der Schweizer"
 lang: "fr"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/129472/fr"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/129475/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23044"
 format: "pdf"
 ---
@@ -38,9 +38,11 @@ registres, LHR) [RS 431.02]; [Teneur du 12. 3. 2008]
 
 b
 
-le numéro GCP de la Gestion centrale des personnes de l’administration cantonale, le numéro
-physique de logement, la langue de correspondance, la date de l’annonce, la nature des pièces
-d’identité déposées et de l’attestation délivrée; [Teneur du 12. 3. 2008]
+le numéro GCP de la Gestion centrale des personnes de l’administration cantonale, les numéros
+administratif et physique de logement conformément aux articles 14a et 15 de l'ordonnance du
+12 mars 2008 sur l'harmonisation des registres officiels (OReg) [RSB 152.051], la langue de
+correspondance, la date de l’annonce, la nature des pièces d’identité déposées et de l’attestation
+délivrée; [Teneur du 1. 7. 2009]
 
 c
 
@@ -62,20 +64,20 @@ Art. 2a
 ... [Abrogé le 12. 3. 2008]
 Art. 3
 Communications d'office
-1 Le contrôle des habitants communique à l’Office de l’information géographique de la Direction des
+1 La commune [Teneur du 1. 7. 2009] communique à l’Office de l’information géographique de la Direction
 
-travaux publics, des transports et de l’énergie les adresses qui lui ont été annoncées et qui ne se trouvent
-pas dans le registre des bâtiments et des logements. [Teneur du 12. 3. 2008]
-2 Dès qu'il a connaissance d'un cas de décès, le contrôle des habitants en donne communication
+des travaux publics, des transports et de l’énergie les adresses qui lui ont été annoncées et qui ne se
+trouvent pas dans le registre des bâtiments et des logements. [Teneur du 12. 3. 2008]
+2 Dès qu'il a connaissance d'un cas de décès, la commune [Teneur du 1. 7. 2009] en donne
 
-immédiate à l'organe responsable des scellés et lui transmet une copie de l'avis de décès de l'office de
-l'état civil qui a enregistré l'événement. [Teneur du 27. 10. 2004]
+communication immédiate à l'organe responsable des scellés et lui transmet une copie de l'avis de décès
+de l'office de l'état civil qui a enregistré l'événement. [Teneur du 27. 10. 2004]
 3 Le greffier communique au contrôle des habitants les interdictions de disposer des pièces d'identité
 
 ordonnées par le juge.
 Art. 3a
-... [Abrogé le 12. 3. 2008]
 
+... [Abrogé le 12. 3. 2008]
 Art. 4 [Teneur du 12. 3. 2008]
 Formules
 Les communes peuvent adopter, pour les formules des attestations, la présentation de leur choix ou se
@@ -133,8 +135,8 @@ Pensionnaires de foyers et d'établissements
 1 Les malades, convalescents et infirmes qui séjournent dans un sanatorium, une clinique, un
 
 établissement analogue ou un foyer, sont dispensés de l'obligation de s'annoncer quelle que soit la durée
-de leur séjour, conformément à l'article 2 LES [RSB 122.11].
 
+de leur séjour, conformément à l'article 2 LES [RSB 122.11].
 2 Celui qui entend faire du foyer ou de l'établissement où il séjourne, le centre de son existence et de ses
 
 intérêts, dépose son acte d'origine dans la commune où se trouve le foyer ou l'établissement.
@@ -209,8 +211,8 @@ Berne, 18 juin 1986
 Au nom du Conseil-exécutif,
 le président: Bärtschi
 le chancelier: Nuspliger
-Appendice
 
+Appendice
 18.6.1986 O
 BL 1986/233; en vigueur dès le 1. 7. 1986
 Modifications
@@ -225,3 +227,5 @@ ROB 99–93 (art. 4); Oi de la loi fédérale sur le recensement fédéral de la
 ROB 04–90 (art. 25); O sur le service de l'état civil (O sur l'état civil, OCEC); en vigueur dès le 1. 1. 2005
 12.3.2008 O
 ROB 08–40 (art. 36); O sur l'harmonisation des registres officiels (OReg); en vigueur dès le 1. 6. 2008
+1.7.2009 O
+ROB 09–81 (II.); O sur l'harmonisation des registres officiels (OReg); en vigueur dès le 1. 10. 2009

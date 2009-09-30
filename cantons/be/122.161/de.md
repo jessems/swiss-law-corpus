@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.161"
 title: "Verordnung über Niederlassung und Aufenthalt der Schweizer"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/129472/de"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/129475/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23044"
 format: "pdf"
 ---
@@ -38,9 +38,11 @@ RHG [SR 431.02]), [Fassung vom 12. 3. 2008]
 
 b
 
-die ZPV-Nummer der Zentralen Personenverwaltung der Kantonsverwaltung, die physische
-Wohnungsnummer, die Korrespondenzsprache, das Datum der Anmeldung, die Art der
-eingelegten Ausweisschrift und des ausgestellten Ausweises; [Fassung vom 12. 3. 2008]
+die ZPV-Nummer der Zentralen Personenverwaltung der Kantonsverwaltung, die administrative
+und die physische Wohnungsnummer gemäss Artikel 14a und 15 der Verordnung vom 12. März
+2008 über die Harmonisierung amtlicher Register (RegV [BSG 152.051]), die
+Korrespondenzsprache, das Datum der Anmeldung, die Art der eingelegten Ausweisschrift und
+des ausgestellten Ausweises; [Fassung vom 1. 7. 2009]
 
 c
 
@@ -64,18 +66,17 @@ Art. 2a
 ... [Aufgehoben am 12. 3. 2008]
 Art. 3
 Amtliche Meldungen
-1 Die Einwohnerkontrolle teilt ihr gemeldete Adressen, die nicht im Gebäude- und Wohnungsregister
+1 Die Gemeinde [Fassung vom 1. 7. 2009] teilt ihr gemeldete Adressen, die nicht im Gebäude- und
 
-eingetragen sind, dem Amt für Geoinformation der Bau-, Verkehrs- und Energiedirektion mit. [Fassung vom
-12. 3. 2008]
-2 Sobald die Einwohnerkontrolle Kenntnis von einem Todesfall erhält, erstattet sie dem Siegelungsorgan
+Wohnungsregister eingetragen sind, dem Amt für Geoinformation der Bau-, Verkehrs- und
+Energiedirektion mit. [Fassung vom 12. 3. 2008]
+2 Sobald die Gemeinde [Fassung vom 1. 7. 2009] Kenntnis von einem Todesfall erhält, erstattet sie dem
 
-unverzüglich davon Meldung und überlässt ihm eine Kopie der amtlichen Todesmitteilung des
-Zivilstandsamts, das den Todesfall beurkundet hat. [Fassung vom 27. 10. 2004]
+Siegelungsorgan unverzüglich davon Meldung und überlässt ihm eine Kopie der amtlichen
+Todesmitteilung des Zivilstandsamts, das den Todesfall beurkundet hat. [Fassung vom 27. 10. 2004]
 3 Der Gerichtsschreiber meldet den Einwohnerkontrollen gerichtlich angeordnete Schriftensperrungen.
 
 Art. 3a
-
 ... [Aufgehoben am 12. 3. 2008]
 Art. 4 [Fassung vom 12. 3. 2008]
 Formulare
@@ -133,6 +134,7 @@ Insassen von Heimen und Anstalten
 
 oder Heimen aufhalten, sind ungeachtet der Dauer ihres Aufenthaltes gemäss Artikel 2 GNA [BSG 122.11]
 von der Anmeldepflicht befreit.
+
 2 Wer beabsichtigt, das Heim oder die Anstalt, wohin er sich begibt, zu seinem Lebensmittelpunkt zu
 
 machen, legt dort den Heimatschein ein.
@@ -223,6 +225,7 @@ Bescheinigungen
 Art. 13
 Inkrafttreten, Übergangsbestimmungen
 1 Diese Verordnung tritt auf den 1. Juli 1986 in Kraft.
+
 2 Die Verordnung vom 21. Dezember 1977 über Niederlassung und Aufenthalt der Schweizer Bürger
 
 (Gebührentarif) wird aufgehoben.
@@ -247,3 +250,5 @@ zum BG über die eidgenössische Volkszählung, BAG 99–93 (Art. 4), in Kraft a
 über das Zivilstandswesen, BAG 04–90 (Art. 25), in Kraft am 1. 1. 2005
 12.3.2008 V
 über die Harmonisierung amtlicher Register, BAG 08–40 (Art. 36), in Kraft am 1. 6. 2008
+1.7.2009 V
+über die Harmonisierung amtlicher Register, BAG 09–81 (II.), in Kraft am 1. 10. 2009
