@@ -1,67 +1,240 @@
 ---
 jurisdiction: "NE"
 number: "901.02"
-title: "Loi sur le fonds cantonal de politique régionale"
+title: "Loi d'exécution de la loi fédérale sur la politique régionale"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/63496/fr"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/63498/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12104"
 format: "pdf"
 ---
 
 901.02
-6
-novembre
-2007
+23
+juin
+2009
 
 Loi
-sur le fonds cantonal de politique régionale
+d'exécution de la loi fédérale sur la politique régionale
+(LELPR)
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la politique régionale, du 6 octobre 20061), et ses
-dispositions d'application;
-sur la proposition du Conseil d'Etat, du 26 septembre 2007,
+vu la loi fédérale sur la politique régionale, du 6 octobre 20061);
+vu l'ordonnance sur la politique régionale (OPR), du 28 novembre 20072);
+vu la loi fédérale sur les aides financières et les indemnités (loi sur les
+subventions), du 5 octobre 19903);
+sur la proposition du Conseil d'Etat, du 16 février 2009,
 décrète:
 
-But
+CHAPITRE PREMIER
+Dispositions générales
+But et périmètre
 
-Article premier Afin de permettre la réalisation des buts définis par la loi
-fédérale sur la politique régionale, du 6 octobre 2006, il est créé un fonds
-cantonal de politique régionale.
-
-Ressources
-
-Art. 2 Le fonds est alimenté principalement par des annuités budgétaires et
-par le remboursement de prêts octroyés.
-
-Prestations
-
-Art. 3 Les aides financières versées et les prêts octroyés doivent s'inscrire
-dans la convention-programme pluriannuelle conclue entre le canton et la
-Confédération.
-
-Exécution
-
-Art. 4 Le Conseil d'Etat désigne le département chargé de l'application de la
-présente loi et édicte la réglementation d'application.
-
-Référendum
-
-Art. 5 La présente loi est soumise au référendum facultatif.
-
-Promulgation
-
-Art. 6 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
-l'exécution de la présente loi.
+Article premier 1Conformément aux dispositions de la loi fédérale sur la
+politique régionale, du 6 octobre 2006, la présente loi a pour but d'améliorer la
+compétitivité du canton et de ses régions limitrophes.
 2
+
+Le périmètre d'application comprend un volet cantonal, un volet intercantonal
+et un volet transfrontalier.
+
+Autorités
+compétentes
+
+Art. 2 1Le Conseil d'Etat est l'autorité compétente en matière de politique
+régionale.
+2
+
+Il détermine les conditions territoriales de l’application de la loi dans le canton.
+
+3
+
+Il conclut les conventions-programmes pluriannuelles avec la Confédération.
+
+4
+
+Il prend les mesures nécessaires à l’application de la loi, plus particulièrement
+établit les programmes pluriannuels de mise en œuvre, passe des accords de
+prestations avec les organismes de développement et conclut toute convention
+de collaboration intercantonale et transfrontalière.
+
+5
+
+Il octroie les aides financières et peut déléguer cette compétence.
+
+6
+
+Il désigne le département compétent pour exécuter la loi et arrêter notamment
+la procédure liée au dépôt, à l’examen et au financement des projets.
+
+o
+
+FO 2009 N 26
+1)
+RS 901.0
+2)
+RS 901.021
+3)
+RS 616.1
+
+1
+
+901.02
+Procédure
+
+Art. 3 1La procédure liée aux octrois d'allégements fiscaux est traitée
+conformément à la loi sur les contributions directes (LCDir), du 21 mars 20004),
+et à la loi sur la promotion de l'économie cantonale, du 10 octobre 19785), et
+son règlement d'application6).
+2
+
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
+19797), est applicable.
+
+CHAPITRE 2
+Organismes de développement régional
+Désignation et
+organisation
+
+Art. 4 1Pour le volet cantonal, l'Association RUN est l'organisme de
+développement régional.
+2
+
+Pour le volet intercantonal, le Conseil d’Etat prend les mesures nécessaires
+pour assurer la mise en œuvre de la loi.
+
+3
+
+Pour le volet transfrontalier, arcjurassien.ch, par sa commission Coordination
+régionale arc jurassien, est l'organisme de développement régional.
+4
+
+Les autorités compétentes peuvent collaborer avec d'autres organismes de
+développement régional.
+Accords et
+financement
+
+Art. 5 1Les missions, prestations, objectifs et financements font l’objet d’un
+accord avec les organismes concernés.
+2
+
+Les organismes de développement régional désignés bénéficient d'une
+subvention fixée par le Conseil d'Etat.
+3
+
+Elle revêt la forme d'une subvention globale.
+
+4
+
+Le montant alloué est fixé dans la convention-programme pluriannuelle
+conclue.
+5
+
+La part cantonale s'élève au maximum à 40% du budget de l'organisme de
+développement régional.
+
+CHAPITRE 3
+Projets
+Définition
+
+Art. 6 Les projets comprennent des études, des mesures organisationnelles,
+des manifestations et des infrastructures, qui contribuent à la sauvegarde
+d'emplois dans les régions désignées, à l'occupation décentralisée du territoire
+et à l'élimination des inégalités régionales.
+
+CHAPITRE 4
+Principes régissant l'octroi des aides financières
+Formes des aides
+financières
+
+Art. 7 1Les aides financières sont allouées sous forme d'aides à fonds perdus
+pour des études, mesures organisationnelles ou manifestations.
+
+4)
+5)
+6)
+7)
+
+2
+
+RSN 631.0
+RSN 900.1
+RSN 900.10
+RSN 152.130
+
+901.02
+2
+
+Elles sont allouées sous la forme de prêts, avec ou sans intérêts, pour l'achat,
+la réalisation, la rénovation et la transformation d'infrastructures, à l'exclusion
+de l'entretien courant.
+3
+
+Elles doivent s'inscrire dans la convention-programme pluriannuelle conclue
+entre le canton et la Confédération.
+Aides à fonds
+perdus
+
+Art. 8 1Pour l'application de la législation relative à la politique régionale, les
+autorités compétentes disposent notamment des ressources du fonds cantonal
+de politique régionale.
+2
+
+Ce fonds est alimenté par:
+
+a) des versements de l’Etat fixés par le Grand Conseil;
+b) la part fédérale versée conformément à la convention-programme
+pluriannuelle conclue entre le canton et la Confédération;
+c) les intérêts des prêts consentis.
+3
+
+Lorsque des accords désignent le canton de Neuchâtel comme responsable
+vis-à-vis de la Confédération, le fonds enregistre les versements effectués par
+la Confédération dans le cadre des volets intercantonal et transfrontalier.
+Prêts
+
+Art. 9 Les prêts sont comptabilisés au patrimoine administratif de l'Etat.
+
+CHAPITRE 5
+Rapport
+Rapport du
+Conseil d’Etat
+
+Art. 10 Une fois dans le courant de chaque législature, le Conseil d'Etat
+présente au Grand Conseil un rapport sur l'exécution de la loi fédérale sur la
+politique régionale et sur le programme qu'il se propose de mettre en oeuvre
+en vue de la promotion de la politique régionale.
+
+CHAPITRE 6
+Dispositions finales
+Abrogation
+
+Art. 11 La loi sur le fonds cantonal de politique régionale, du 6 novembre
+20078), est abrogée.
+
+Référendum,
+promulgation et
+exécution
+
+Art. 12
+
+1
+
+La présente loi est soumise au référendum facultatif.
+
+2
+
+Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution
+
+3
 
 Il fixe la date de son entrée en vigueur.
 
-Loi promulguée par le Conseil d'Etat le 19 décembre 2007.
-L'entrée en vigueur est fixée avec effet au 1er janvier 2008.
+Loi promulguée par le Conseil d'Etat le 22 septembre 2009.
+L'entrée en vigueur est fixée avec effet au 1er octobre 2009.
+
+8)
 
 FO 2007 No 86
-1)
-RS 901.0
 
-1
+3
