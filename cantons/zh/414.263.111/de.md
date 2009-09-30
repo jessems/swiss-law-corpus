@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.111"
 title: "Besondere Studienordnung für den Bachelor of Arts in Film der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2009-02-01"
-source: "https://zh.odat.ch/cc/414.263.111-064.html"
+version: "2009-10-01"
+source: "https://zh.odat.ch/cc/414.263.111-066.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23622"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -38,7 +38,8 @@ beschliesst:
 
 - a. Regie-Assistenz/Script,
 - b. Kamera-Assistenz,
-- c. Schnitt-Assistenz.
+- c. Schnitt-Assistenz,
+- d. [^3] Ton-Assistenz / Sound Design.
 
 # B. Zulassung zum Studium
 
@@ -108,13 +109,11 @@ Für die Bewertung sind insbesondere folgende Kriterien massgebend:
 
 <sup>2</sup> Das Modul- und Kursangebot für das aktuelle Semester wird in der Ausschreibung publiziert.
 
-###### § 8 Studiendauer und Studienumfang
+###### § 8[^4] Studiendauer und Studienumfang
 
-<sup>1</sup> Der Studiengang umfasst Studienleistungen im Umfang von 180 ECTS-Punkten. Bei einem Vollzeitstudium entspricht dies einer Regelstudienzeit von drei Jahren.
+<sup>1</sup> Der Studiengang umfasst Studienleistungen im Umfang von 180 ECTS-Punkten.
 
 <sup>2</sup> Das Studium ist in mindestens sechs, höchstens aber in zehn Semestern abzuschliessen.
-
-<sup>3</sup> In Ausnahmefällen kann das Studium auch als Teilzeitstudium absolviert werden. Ein individueller Studienplan wird von der Studiengangsleitung vorgängig zusammen mit dem oder der Teilzeitstudierenden festgelegt und kann mehr als zehn Semester betragen.
 
 ###### § 9 Semesterstrukturen
 
@@ -155,6 +154,16 @@ Die Studiengangsleitung erlässt Modul- und Kursbeschreibungen im Ausbildungskon
 - c. die zu erwerbenden Kompetenzen,
 - d. die Anzahl der ECTS-Punkte,
 - e. Art, Form und Umfang der Leistungsnachweise.
+
+###### § 12a[^5] Wahl und Anrechnung der Z-Modul-Lehrangebote
+
+<sup>1</sup> Die Studierenden müssen im Verlaufe des Studiums 9 ECTS-Punkte in den studiengangsübergreifenden Z-Modulen absolvieren. Die Z-Modul-Lehrveranstaltungen sind inter- und transdisziplinär ausgerichtete Wahlpflichtangebote und finden generell als einwöchige Lehrveranstaltung in der Zwischensemesterzeit statt.
+
+<sup>2</sup> Ein Z-Modul erbringt 3 ECTS-Punkte.
+
+<sup>3</sup> Die Z-Module können ab dem zweiten Semester besucht werden.
+
+<sup>4</sup> Auswahl und Belegungsrhythmus der drei Z-Module werden von der oder dem Studierenden bestimmt, gegebenenfalls in Abstimmung mit der Studiengangsleitung und in Übereinstimmung mit den Vorgaben des Studiengangs.
 
 ###### § 13 An- und Abmeldung
 
@@ -369,3 +378,6 @@ Diese BSO tritt nach der Genehmigung durch den Fachhochschulrat am 1. Februar 20
 
 [^1]: OS 64, 34. Vom Fachhochschulrat genehmigt am 16. Dezember 2008.
 [^2]: LS 414.262.
+[^3]: Eingefügt durch B vom 10. Juni 2009 (OS 64, 550). In Kraft seit 1. Oktober 2009.
+[^4]: Fassung gemäss B vom 1. April 2009 (OS 64, 548). In Kraft seit 1. Oktober 2009.
+[^5]: Eingefügt durch B vom 1. April 2009 (OS 64, 548). In Kraft seit 1. Oktober 2009.
