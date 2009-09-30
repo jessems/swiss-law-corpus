@@ -1,102 +1,62 @@
 ---
 jurisdiction: "VD"
 number: "730.115.7"
-title: "RÈGLEMENT sur l'indemnité communale liée à l'usage du sol pour la distribution et la fourniture en électricité"
+title: "RÈGLEMENT sur l'indemnité communale liée à l'usage du sol pour la distribution d'électricité"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/134880/fr"
+version: "2009-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/730.115.7?id=3cfc5c3b-1bd0-469e-b427-b8f8c3be0a7b"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24164"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 04.10.2006, entrée en vigueur le 01.01.2007 - Etat au 01.01.2007 (en vigueur)
-
 RÈGLEMENT
-730.115.7
-sur l'indemnité communale liée à l'usage du sol pour la distribution et la fourniture en
-électricité
-(Ri-DFEi)
-du 4 octobre 2006
+
+sur l'indemnité communale liée à l'usage du sol pour la distribution d'électricité
+
+(Ri-DFEl )
+
+du 23 septembre 2009
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-Vu l'article 23 alinéa 1 et l'article 25 du décret du 5 avril 2005 sur le secteur électrique A
-Vu le préavis du Département de la sécurité et de l'environnement
+vu l'article 20, alinéa 1 de la loi du 19 mai 2009 sur le secteur électrique[^1]
+
+vu le préavis du Département de la sécurité et de l'environnement
+
 arrête
 
-Art. 1
-Principes
-1
-Les communes, dont le sol est touché par la distribution et la fourniture en électricité, peuvent prélever une indemnité
-annuelle auprès des entreprises d'approvisionnement en électricité (EAE) concessionnaires.
-2
+###### Art. 1 Principes
 
-Cette indemnité se base sur la consommation d'électricité. Elle est calculée séparément et son montant inclus dans le total
-des taxes figurant sur les factures émises par les EAE concessionnaires. Les chiffres sont tenus à disposition des
-consommateurs concernés.
-Art. 2
-Définitions
-1
-Par consommation d'électricité, on entend l'électricité distribuée sur le territoire communal par l'EAE à ses différents
-clients finaux durant l'année précédant le prélèvement de l'indemnité.
-2
+<sup>1</sup> Les communes, dont le sol est touché par la distribution d'électricité, peuvent prélever une indemnité annuelle auprès des gestionnaires de réseaux de distribution (GRD) concessionnaires.
 
-Le rattachement à une commune est déterminé par le point de fourniture (point de comptage) du client final considéré.
+<sup>2</sup> Cette indemnité se base sur la consommation d'électricité. Elle est calculée séparément et son montant inclus dans le total des taxes figurant sur les factures émises par les GRD concessionnaires. Les chiffres sont tenus à disposition des consommateurs concernés.
 
-Art. 3
-Barème
-1
-L'indemnité communale pour usage du sol se monte à 0,7 ct/kWh.
-2
+<sup>3</sup> Le GRD au bénéfice d'une concession de distribution d'électricité est le débiteur de l'indemnité communale.
 
-La commune décide de prélever cette indemnité ou d'y renoncer. La perception d'une indemnité partielle n'est pas
-possible. La Commune informe l'EAE qui dessert son territoire de sa décision.
-Art. 4
-Perception
-1
-L'indemnité communale pour usage du sol est versée à la commune, justificatifs à l'appui, par l'EAE concessionnaire sur
-son territoire.
-2
+###### Art. 2 Définitions
 
-Le décompte final intervient dans les 12 mois suivant l'année civile servant de référence à la perception.
+<sup>1</sup> Par consommation d'électricité, on entend l'électricité acheminée sur le territoire communal par le GRD aux différents consommateurs finaux.
 
-Art. 5
-Disposition finale
-1
-Le Département de la sécurité et de l'environnement est chargé de l'exécution du présent règlement qui entre en vigueur
-le 1 erjanvier 2007.
+<sup>2</sup> Le rattachement à une commune est déterminé par le point de fourniture (point de comptage) du consommateur final considéré.
 
-730.115.7
+###### Art. 3 Barème
 
-Tableau des modifications ( Ri-DFEi )
+<sup>1</sup> L'indemnité communale pour usage du sol se monte à 0,7 ct/kWh.
 
-en vigueur
-Etat au 01.01.2007
+<sup>2</sup> La commune décide de prélever cette indemnité ou d'y renoncer. La perception d'une indemnité partielle n'est pas possible. La Commune informe le GRD qui dessert son territoire de sa décision.
 
-Règlement sur l'indemnité communale liée à l'usage du sol pour la
-distribution et la fourniture en électricité (Ri-DFEi)
-du 04.10.2006
+###### Art. 4 Perception
 
-(RA/FAO 27.10.2006)
+<sup>1</sup> L'indemnité communale pour usage du sol est versée à la commune, justificatifs à l'appui, par le GRD concessionnaire sur son territoire.
 
-ev le 01.01.2007
+<sup>2</sup> Le décompte final intervient dans les 12 mois suivant l'année civile servant de référence à la perception.
 
-(RA/FAO 27.10.2006)
+###### Art. 5 Modification du droit
 
-Ce règlement a fait l'objet d'une requête auprès de la Cour Constitutionnelle le 21.11.2006 (FAO 24.11.2006), rejetée le 21.05.2007 (FAO 25.05.2007)
+<sup>1</sup> Le règlement du 4 octobre 2006 sur l'indemnité communale liée à l'usage du sol pour la distribution et la fourniture en électricité est abrogé.
 
-Tableau des commentaires (Ri-DFEi)
+###### Art. 6 Exécution
 
-730.115.7
+<sup>1</sup> Le Département de la sécurité et de l'environnement est chargé de l'exécution du présent règlement qui entre en vigueur le 1er octobre 2009.
 
-en vigueur
-
-lien vers acte en vigueur
-
-Règlement sur l'indemnité communale liée à l'usage du sol pour la distribution
-et la fourniture en électricité (Ri-DFEi)
-du 04.10.2006
-Préambule
-Comm. A :
-
-Décret du 05.04.2005 sur le secteur électrique ( RSV 730.115)
+[^1]: Loi du 19.05.2009 sur le secteur électrique (BLV 730.11)
