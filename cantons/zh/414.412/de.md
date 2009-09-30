@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.412"
 title: "Reglement über die Zulassung für das Studium an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2009-01-01"
-source: "https://zh.odat.ch/cc/414.412-064.html"
+version: "2009-10-01"
+source: "https://zh.odat.ch/cc/414.412-066.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22050"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -20,7 +20,7 @@ Die Schulleitung beschliesst:
 
 ###### § 1[^2] Zweck
 
-Das Reglement regelt das Zulassungsverfahren an die Pädagogische Hochschule Zürich (PHZH). Es stützt sich auf das Gesetz über die Pädagogische Hochschule Zürich (PHG vom 25. Oktober 1999)[^3].
+Das Reglement regelt das Zulassungsverfahren an die Pädagogische Hochschule Zürich (PHZH). Es stützt sich auf das Gesetz über die Pädagogische Hochschule Zürich (PHG) vom 25. Oktober 1999[^3].
 
 ###### § 2[^4] Aufnahmekommission
 
@@ -144,7 +144,7 @@ Nach Anmeldetermin wird vom Ressort Aufnahmeverfahren festgelegt, ob in den ents
 
 ###### § 14 Bestehen
 
-<sup>1</sup> Das Prorektorat Ausbildung entscheidet auf Antrag der Aufnahmekommmission über das Bestehen der Aufnahmeprüfung. Die Prüfung gilt als bestanden, wenn in den fachlichen Kompetenzen das ungerundete Mittel aller Noten mindestens 4 beträgt.
+<sup>1</sup> Das Prorektorat Ausbildung entscheidet auf Antrag der Aufnahmekommission über das Bestehen der Aufnahmeprüfung. Die Prüfung gilt als bestanden, wenn in den fachlichen Kompetenzen das ungerundete Mittel aller Noten mindestens 4 und die Summe der Notenabweichungen von 4 nach unten nicht mehr als einen Punkt beträgt.[^9]
 
 <sup>2</sup> Das Assessment gilt als bestanden, wenn von der maximal möglichen Punktezahl 75% erreicht worden sind.
 
@@ -158,9 +158,9 @@ Nach Anmeldetermin wird vom Ressort Aufnahmeverfahren festgelegt, ob in den ents
 
 Werden unerlaubte Mittel verwendet, gelten alle Prüfungsteile als nicht bestanden.
 
-###### § 17[^2] Wiederholung
+###### § 17[^9] Wiederholung
 
-<sup>1</sup> Die Aufnahmeprüfung kann einmal wiederholt werden. Die Wiederholung hat innert Jahresfrist zu erfolgen. Diese Frist kann durch die Ressortleitung Aufnahmeverfahren aus wichtigen Gründen um höchstens ein Jahr erstreckt werden. Die Wiederholung umfasst die Prüfungsteile, die mit einer Note unter 4 bewertet worden sind. Das ungerundete Mittel der wiederholten Prüfungsfächer muss mindestens Note 4 betragen.
+<sup>1</sup> Die Aufnahmeprüfung kann einmal wiederholt werden. Die Wiederholung hat innert Jahresfrist zu erfolgen. Diese Frist kann durch die Ressortleitung Aufnahmeverfahren aus wichtigen Gründen um höchstens ein Jahr erstreckt werden. Die Wiederholung umfasst die Prüfungsteile, die mit einer Note unter 4 bewertet worden sind. Die Aufnahmeprüfung gilt als bestanden, wenn nach der Wiederholungsprüfung das ungerundete Mittel aller Prüfungsfächer mindestens 4 beträgt.
 
 <sup>2</sup> Das Assessment kann einmal wiederholt werden, frühestens zwei Jahre nach dem ersten Termin. Die Bestehensnorm entspricht § 14.
 
@@ -172,7 +172,7 @@ Die Aufnahmeprüfung gilt während zweier Jahre als Nachweis für das Erfüllen 
 
 ## C. Besondere Voraussetzungen
 
-###### § 19[^9]
+###### § 19[^10]
 
 ###### § 20 Weiterbildung und Lehrveranstaltungen
 
@@ -291,7 +291,7 @@ Die Streichung der Immatrikulation wird bewirkt durch:
 
 <sup>1</sup> Dieses Reglement tritt auf den 1. Januar 2005 in Kraft und ersetzt das Reglement vom 9. September 2002.
 
-<sup>2</sup> Es ist auf dem Intranet und Internet der PHZH zu publizieren. § 37.[^9]
+<sup>2</sup> Es ist auf dem Intranet und Internet der PHZH zu publizieren. § 37.[^10]
 
 [^1]: OS 60, 299. Vom Schulrat der Pädagogischen Hochschule genehmigt am 3. Februar 2005.
 [^2]: Fassung gemäss B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September 2007.
@@ -301,4 +301,5 @@ Die Streichung der Immatrikulation wird bewirkt durch:
 [^6]: Eingefügt durch B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September 2007.
 [^7]: LS 414.20.
 [^8]: Fassung gemäss B vom 7. Januar 2008 (OS 63, 70). In Kraft seit 18. Februar 2008.
-[^9]: Aufgehoben durch B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September 2007.
+[^9]: Fassung gemäss B vom 18. Mai 2009 (OS 64, 346). In Kraft seit 1. Oktober 2009.
+[^10]: Aufgehoben durch B vom 4. Juni 2007 (OS 62, 396). In Kraft seit 17. September 2007.
