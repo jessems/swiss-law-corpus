@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20090701-it-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20091001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20091001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 1° luglio 2009)
+del 27 gennaio 2005 (Stato 1° ottobre 2009)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -148,13 +148,19 @@ MMP
 VMP
 BUT
 
-233.80
+194.25
 291.80
 607.30
 
-255.45
-407.00
-858.95
+4
+5
+6
+
+2
+
+226.30
+409.45
+866.65
 
 (d )
 
@@ -175,28 +181,20 @@ la Svizzera e gli altri
 Paesi + aiuto interno
 (fr./100 kg)
 
-233.80
+194.25
 291.80
 607.30
 
-255.45
-407.00
-858.95
+226.30
+409.45
+866.65
 
 0.00
 0.00
 0.00
 
-3. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è inferiore a 1,04 si applicano le aliquote qui appresso:
-
-4
-5
-6
-
-2
-
-Aggiornato dal n. I dell' O del DFF del 26 feb. 2009 (RU 2009 861) e dal n. II dell’O del
-DFF del 1° lug. 2009, in vigore dal 1° lug. 2009 (RU 2009 3465).
+Aggiornato dal n. I dell’O del DFF del 26 feb. 2009 (RU 2009 861), del 29 set. 2009
+(RU 2009 5177) e del 14 ott. 2009, in vigore dal 1° ott. 2009 (RU 2009 5199).
 RS 632.10, all.
 Le differenze di prezzo tra la Svizzera e l’UE corrispondono alle differenze di prezzo
 per il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2 del
@@ -206,6 +204,7 @@ Contributi all’esportazione dei prodotti agricoli di base
 
 632.111.723.1
 
+3. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è inferiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
 
 Aliquota materie grasse del latte UE =
@@ -234,11 +233,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-469.60
+581.90
 
 =
 
-678.80
+562.00
 
 Altre esportazioni7
 
@@ -269,13 +268,13 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-855.60
+947.90
 
 =
 
-738.20
+652.00
 
-4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso.
+4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
 
 Aliquota materie grasse del latte UE =
@@ -307,11 +306,10 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 =
 
 402.10
-
-Altre esportazioni8
-
 Aliquota
 (fr./100 kg)
+
+Altre esportazioni8
 
 Aliquota materie grasse del latte mondo =
 
@@ -338,14 +336,14 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-1040.80
+1050.20
 
 =
 
-545.50
+545.60
 
-Fatto salvo l’articolo 2 numero 2 della presente ordinanza.
-Fatto salvo l’articolo 2 numero 2 della presente ordinanza.
+Fatto salvo l’art. 2 cpv. 2.
+Fatto salvo l’art. 2 cpv. 2.
 
 3
 
@@ -393,14 +391,16 @@ Voce della tariffa doganale
 9110/9190
 ex
 9910/9990
-1101. 0049
+1101. 0043
+0048
 1102. 1049
 1103. 1199
 ex
 1919
 ex 1104. 1919
+2913
 ex
-2919
+2918
 ex
 3089
 1701. 1200
@@ -417,8 +417,6 @@ ex
 4021
 4029
 6010
-6021
-6028
 ex
 
 4
@@ -440,9 +438,9 @@ verso altri Paesi
 65.25b
 65.25b
 65.25b
+65.25b
+65.25b
 28.80
-0
-0
 0
 0
 0
@@ -462,29 +460,29 @@ verso altri Paesi
 82.95a
 156.73
 43.23
-57.70
-57.70
-57.70
-57.70
-57.70
-57.70
+62.05
+62.05
+62.05
+62.05
+62.05
+62.05
+62.05
+62.05
 28.80
-17.17c
-17.09c
+6.06c
+6.03c
 14.65c, d
 18.89c
 0.00
-8.36c
+5.50c
 61.61c
-10.20c
-23.21c
-8.47c
+6.77c
+15.51c
+7.48c
 61.61c
 53.55c
-23.21c
+15.51c
 18.89c
-53.55c
-11.00c
 
 632.111.723.1
 
@@ -496,6 +494,8 @@ Aliquota (fr./100 kg)
 Per le esportazioni verso
 gli Stati membri dell’UE
 
+6021
+6028
 9019
 9022
 9023
@@ -523,17 +523,21 @@ gli Stati membri dell’UE
 0
 0
 0
+0
+0
 
 Per le esportazioni
 verso altri Paesi
 
-17.17c
-3.33c
-10.20c
+53.55c
+0.00
+6.06c
+0.00
+6.77c
 18.89c
 53.55c
-9.46c
-0.77c
+2.31c
+0.00
 11.00c
 11.00c
 53.55c
