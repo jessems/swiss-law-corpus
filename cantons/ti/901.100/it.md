@@ -1,277 +1,242 @@
 ---
 jurisdiction: "TI"
 number: "901.100"
-title: "Legge di applicazione e di complemento della legge federale sull’aiuto agli investimenti nelle regioni montane"
+title: "Legge d’applicazione della Legge federale sulla politica regionale del 6 ottobre 2006"
 lang: "it"
-version: "2009-01-27"
-source: "https://www.lexfind.ch/tolv/115612/it"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/115632/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21166"
 format: "pdf"
 ---
 
 11.3.1.1
 Legge
-di applicazione e di complemento della legge federale
-sull’aiuto agli investimenti nelle regioni montane
-(del 17 ottobre 1977)
+d’applicazione della Legge federale sulla politica regionale
+del 6 ottobre 2006
+(del 22 giugno 2009)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 visti:
-la Legge federale sull’aiuto agli investimenti nelle regioni montane del 21 marzo 1997[1]
-(LIM);
-l’Ordinanza sull’aiuto agli investimenti nelle regioni montane del 26 novembre 1997[2]
-(OIM);[3]
-d e c r e t a :
-Capo I
+la Legge federale sulla politica regionale del 6 ottobre 2006;
+l’Ordinanza sulla politica regionale del 22 marzo 2007;
+il messaggio 11 febbraio 2009 n. 6173 del Consiglio di Stato;
+il rapporto 12 maggio 2009 n. 6173R / 6174R della Commissione della gestione e delle
+finanze,
+decreta:
+Capitolo primo
+Disposizioni generali
 Scopo
-Scopo
-1La legge è volta a dare esecuzione alla LIM e alla OIM ed a valorizzare le
 Art. 1
-potenzialità delle regioni montane mediante aiuti cantonali.[4]
-2Il programma di sviluppo regionale deve essere coordinato con la pianificazione cantonale.[5]
-3L’aiuto e gli investimenti pubblici devono essere in concordanza con il programma di sviluppo
-regionale e con il programma di realizzazione pluriennale.[6]
-AUTORITÀ COMPETENTI
-Costituzione della Regione
+La presente legge ha lo scopo di promuovere lo sviluppo economico attraverso il
+coordinamento delle politiche settoriali e stimolando l’innovazione, la creazione di valore aggiunto
+e la competitività territoriale cantonale.
+Principi
 Art. 2
-I Comuni provvedono a costituire la Regione.
-Consiglio di Stato
+La politica regionale si fonda sui seguenti principi:
+a) lo sviluppo sostenibile;
+b) la sostenibilità economica a medio-lungo termine dei progetti;
+c) la partecipazione pubblica e privata al finanziamento dei progetti;
+d) il coordinamento delle politiche settoriali;
+e) la complementarietà e le sinergie tra centri urbani e periferie;
+f) la cooperazione transfrontaliera.
+Convenzione di programma
 Art. 3
-Il Consiglio di Stato:
-a)
-delimita la regione, ne designa i poli di crescita e propone alla Confederazione eventuali
-modifiche del campo di applicazione territoriale della LIM;[7]
-b) approva il programma regionale di sviluppo;[8]
-c) approva il programma di realizzazione pluriennale;[9]
-d) su proposta delle regioni, decide l’assegnazione dei prestiti federali ai richiedenti;[10]
-e) assume le garanzie nei confronti della Confederazione;
-f)
-coordina i programmi di sviluppo regionale con la pianificazione cantonale;[11]
-g) approva gli statuti della Regione.
-h) decide l’assegnazione degli aiuti federali ai segretariati regionali.[12]
-Dipartimento
+La Convenzione di programma definisce i contenuti, le priorità, le strategie e l’impegno
+finanziario del Cantone e della Confederazione in materia di politica regionale.
+Capitolo secondo
+Autorità competenti
+Autorità competenti
+a) Consiglio di Stato
+1L’applicazione della presente legge è di competenza del Consiglio di Stato.
 Art. 4
-Il Dipartimento competente:
-a)
-vigila sull’applicazione della legge, sull’esecuzione dei programmi e sulla corretta
-destinazione dell’aiuto;
-b) …[13]
-c) collabora con l’Autorità federale, le Regioni e i Comuni, all’attuazione della legge;
-d) stimola e appoggia le iniziative regionali.
-Capo II
-Aiuto cantonale
-Finanziamento[14]
-1Gli aiuti agli investimenti previsti dalla presente legge all’art. 6 lett. b), c), d),
-Art. 5[15]
-f), h), i) sono ﬁnanziati mediante un credito quadro quadriennale, da stanziare dal Gran
-Consiglio con decreto legislativo sottoposto a referendum facoltativo.
-2La ripartizione del credito quadro sui singoli anni viene stabilita dal Consiglio di Stato nel
-Piano finanziario degli investimenti.
-3Gli aiuti previsti dalla presente legge all’art. 6, lett. a), e), g) sono ﬁnanziati mediante crediti
-annuali a carico del conto di gestione corrente, da stanziare a Preventivo.
-
-Aiuti[16]
-Art. 6
-Lo Stato interviene:
-a) a sussidiare l’elaborazione dei programmi di sviluppo regionale, le loro revisioni e gli studi
-di temi particolari in relazione con la loro attuazione;[17]
-b)
-a sopperire, nella misura in cui ne è responsabile il Cantone, alle perdite derivanti dagli
-impegni assunti verso la Confederazione dai mutuatari;
-c) a sopperire alle perdite derivanti da fideiussioni accordate dal Cantone;
-d) ad accordare sussidi, prestiti senza interesse o con interesse moderato, contributi ai costi
-di interesse;[18]
-e)
-a sussidiare le spese di esercizio di impianti, di particolare importanza per lo sviluppo
-regionale, destinati al promovimento della cultura;
-f)
-a sussidiare, in casi eccezionali, le spese di risanamento di impianti di particolare
-importanza regionale;
-g)
-a sussidiare le spese per attività regionali di animazione e quelle per il segretario
-regionale;
-h)
-a favorire, tramite prestiti, sussidi, contributi ai costi di interesse e ﬁdeiussioni, iniziative
-intese a colmare lacune nel campo dei servizi, in quanto s’ inquadrino nel Programma di
-sviluppo regionale, o altre iniziative promosse o sostenute dalla Regione volte a
-valorizzare risorse locali[19].
+2Esso ha in particolare i seguenti compiti:
+a) elaborare, approvare e aggiornare il programma cantonale d’attuazione quadriennale, quale
+base per la stesura della Convenzione di programma, avvalendosi della collaborazione del
+gruppo strategico per la politica regionale;
+b) negoziare e stipulare la Convenzione di programma con la Confederazione sulla base del
+programma cantonale d’attuazione;
+c) garantire la conformità della Convenzione di programma con gli altri strumenti di
+pianificazione strategica cantonale e coordinare le varie politiche settoriali cantonali;
+d) sorvegliare e valutare il grado di raggiungimento degli obiettivi fissati nella Convenzione di
+programma;
+e) favorire le sinergie e assicurare la necessaria coerenza tra i progetti sostenuti;
+f) definire le zone a basso potenziale di sviluppo e le relative strategie;
+g) stipulare contratti di prestazione;
+h) fissare i termini e le modalità di presentazione dei progetti;
 i)
-ad assegnare alle regioni i mezzi necessari per il sussidiamento dei progetti ai sensi della
-lett. h) di dimensioni limitate.[20]
-Modi dell’aiuto
-1I modi dell’aiuto possono essere cumulati.
+indire bandi di concorso per progetti particolari;
+
+1
+
+assicurare la collaborazione fra tutte le autorità incaricate dell’esecuzione della presente
+legge;
+m) nominare il gruppo strategico per la politica regionale e la commissione consultiva.
+l)
+
+b) altre autorità
+Art. 5
+Collaborano nell’applicazione della presente legge:
+a) i Comuni tramite gli Enti regionali per lo sviluppo;
+b) le agenzie regionali per lo sviluppo;
+c) il gruppo strategico per la politica regionale;
+d) le piattaforme tematiche;
+e) la commissione consultiva.
+Enti regionali per lo sviluppo
+1Gli enti regionali per lo sviluppo (ERS) sono costituiti dai Comuni, eventualmente con
+Art. 6
+la partecipazione di altri enti pubblici o privati.
+2I Comuni determinano la forma giuridica pubblica o privata e l’organizzazione degli ERS,
+garantendo un’equa rappresentanza delle diverse componenti territoriali.
+3Il Consiglio di Stato riconosce gli ERS il cui comprensorio è coerente con le regioni funzionali
+individuate dal Piano Direttore attorno ai quattro agglomerati urbani.
+4Essi hanno in particolare il compito di:
+a) partecipare all’allestimento e all’aggiornamento del programma cantonale d’attuazione
+quadriennale;
+b) valorizzare il potenziale economico e territoriale della regione;
+c) diventare ambito regionale di confronto, coordinamento e ricerca del consenso per la
+realizzazione di progetti e servizi;
+d) collaborare con il Cantone nell’applicazione della presente legge, in sintonia con gli indirizzi
+delle politiche settoriali.
+Agenzie regionali per lo sviluppo
+1Le agenzie regionali per lo sviluppo sono costituite dagli ERS.
 Art. 7
-2Dev’essere tenuto conto dell’importanza dell’opera per lo sviluppo regionale, delle condizioni
-ﬁnanziarie del beneﬁciario e della proporzionalità del capitale impiegato dal beneﬁciario al
-costo complessivo.
-Limiti
-1L’aiuto cantonale è di carattere sussidiario.
+2Esse hanno in particolare il compito di:
+a) contribuire operativamente al raggiungimento degli obiettivi della Convenzione di programma;
+b) recepire, concepire, promuovere, coordinare e sostenere programmi e progetti;
+c) catalizzare gli impulsi dei centri e concretizzarli a beneficio della regione;
+d) svolgere funzione di sportello regionale per l’applicazione della presente legge.
+Gruppo strategico per la politica regionale
+1Il gruppo strategico per la politica regionale è composto da rappresentanti del
 Art. 8
-2Esso è dato in aggiunta a quello previsto da altre leggi federali e cantonali, di cui si deve
-tenere conto.
-3È dato solo se l’opera è in concordanza con il programma di sviluppo regionale e con il
-programma di realizzazione pluriennale.[21]
-Sussidio per studi
-1Gli studi regionali sono sussidiati dal Cantone ﬁno a un massimo del 50%, dopo
+Cantone, degli ERS e da esperti tematici, nominati dal Consiglio di Stato.
+2Esso ha in particolare il compito di:
+a) partecipare all’allestimento e all’aggiornamento del programma cantonale d’attuazione
+quadriennale;
+b) assicurare il coordinamento delle iniziative degli ERS;
+c) identificare le piattaforme tematiche;
+d) valutare annualmente il grado di raggiungimento degli obiettivi della Convenzione di
+programma;
+e) esaminare l’attuazione delle misure di politica regionale cantonale complementari alla politica
+regionale della Confederazione.
+Piattaforme tematiche
 Art. 9
-deduzione del sussidio federale.
-2La somma dei sussidi federali e cantonali non può superare il 90% del costo.
-Sussidio
-1Il sussidio può essere dato, se sia ottenibile l’aiuto federale, nella misura massima
+Le piattaforme tematiche, composte da esperti dei vari campi d’attività relativi alla
+Convenzione di programma, hanno il compito di individuare e attuare modalità operative
+specifiche volte a raggiungere i relativi obiettivi.
+Commissione consultiva
+1La commissione consultiva è composta da rappresentanti del gruppo strategico e delle
 Art. 10
-del 50%, quando, mediante altre leggi cantonali, le opere non siano sussidiate o lo siano in
-misura minore di detto limite.
-2Il Consiglio di Stato decide se sia da sussidiare il segretario regionale, valutando la sua
-adeguatezza alle necessità della regione.
-3Il sussidio può essere dato, nella misura massima del 25%, per le attività di cui all’art. 6 lett.
-e), f), g), h)[22].
-Prestito
-a) in generale
-1Il prestito può essere senza interesse o con interesse moderato.
+agenzie regionali per lo sviluppo, nominati dal Consiglio di Stato.
+2Essa ha il compito di esprimere un preavviso sulla concessione degli aiuti finanziari.
+Capitolo terzo
+Misure
+
+2
+
+Principio
+1I sussidi federali e cantonali possono essere concessi unicamente per progetti
 Art. 11
-2Esso non deve superare di regola un quarto dell’importo globale necessario alla realizzazione
-di un progetto.
-b) ammortamento e interesse
-1Le quote di ammortamento sono accreditate al conto degli investimenti, quelle
+conformi alla Convenzione di programma.
+2I sussidi cantonali devono essere almeno equivalenti agli aiuti federali.
+Contributi agli Enti regionali per lo sviluppo
 Art. 12
-degli interessi al conto di gestione corrente.[23]
-2È possibile, in casi speciali, la rinuncia all’ammortamento durante i primi 5 anni.
-Acconti
+Il Cantone concede, per il tramite di un contratto di prestazione, agli ERS riconosciuti
+un contributo a fondo perso per le spese dell’agenzia per lo sviluppo regionale relative allo
+svolgimento dei compiti attinenti alla presente legge.
+Contributi alle piattaforme tematiche
 Art. 13
-Concessi i sussidi o i mutui, possono essere pagati acconti sugli stessi, a giudizio
-del Dipartimento competente.
-
-Fideiussione
+Il Cantone può concedere alle piattaforme tematiche contributi in base ad un contratto
+di prestazione o a un mandato specifico.
+Sostegno a progetti
+1I sussidi possono essere concessi per preparare, eseguire e valutare progetti che:
 Art. 14
-La ﬁdeiussione semplice è accordata quando il beneﬁciario non possa dare altre
-garanzie oppure quando dette garanzie siano fondatamente ritenute insuﬃcienti dal
-mutuante.
-Regolamentazione contrattuale
+a) promuovono lo spirito e le attività imprenditoriali;
+b) consolidano la capacità di innovazione;
+c) sfruttano le potenzialità endogene e creano o migliorano sistemi per la produzione di valore
+aggiunto;
+d) promuovono la collaborazione tra istituzioni pubbliche e privati, tra regioni funzionali e con
+agglomerati urbani;
+e) promuovono la cooperazione intercantonale e transfrontaliera.
+2I sussidi previsti dalla presente legge si applicano a tutto il territorio cantonale con le seguenti
+limitazioni:
+a) nei centri urbani (Bellinzona, Locarno, Lugano e Mendrisio-Chiasso) sono sostenuti
+unicamente progetti che hanno un chiaro e comprovabile impatto nelle aree periferiche delle
+rispettive regioni funzionali o in tutto il Cantone;
+b) le zone a basso potenziale di sviluppo beneficiano di un programma specifico.
+Sussidi federali e cantonali
+1Il Consiglio di Stato può concedere, previo coordinamento con le altre politiche
 Art. 15
-I rapporti giuridici fra il richiedente o fra i terzi e il Cantone relativi ai mutui a alle
-fideiussioni semplici sono retti da contratti di diritto pubblico.
-Condizione dell’aiuto
-Art. 16[24]
-L’aiuto cantonale è dato quando sia ottenibile l’aiuto federale, riservate le
-eccezioni previste dalla presente legge.
-Beneficiari
+cantonali e federali ad impatto territoriale, i seguenti aiuti:
+a) mutui a tassi d’interesse agevolati o senza interesse;
+b) contributi a fondo perso.
+2Il sostegno ai progetti sottostà ai seguenti vincoli:
+a) i promotori di un progetto assicurano l’apporto di mezzi propri pari ad almeno il 25%
+dell’investimento complessivo;
+b) i mutui stanziati ad un singolo progetto attraverso le leggi cantonali e federali non possono
+superare il 30% dell’importo computabile;
+c) i contributi a fondo perso stanziati ad un singolo progetto attraverso le leggi cantonali e
+federali non possono superare il 50% dell’importo computabile;
+d) il cumulo dei mutui e dei contributi a fondo perso stanziati ad un singolo progetto attraverso le
+leggi cantonali e federali non può superare il 50% dell’importo computabile;
+e) fanno eccezione gli studi di base e di fattibilità, per i quali è possibile stanziare contributi a
+fondo perso fino al 90% dell’importo computabile.
+3Il Consiglio di Stato può concedere ad altri beneficiari contributi a fondo perso per il
+raggiungimento degli obiettivi stabiliti da specifici contratti o mandati di prestazione.
+Capitolo quarto
+Competenze finanziarie
+Credito quadro
+1I sussidi cantonali previsti dagli art. 12, 13, 14 e 15 sono finanziati mediante un credito
+Art. 16
+quadro quadriennale, deciso dal Gran Consiglio, sulla base della Convenzione di programma.
+2La ripartizione del credito quadro sui singoli anni viene stabilita dal Consiglio di Stato.
+3Il Consiglio di Stato informa annualmente il Gran Consiglio sul grado di raggiungimento degli
+obiettivi stabiliti nella Convenzione di programma.
+Autorità competente
+1I sussidi vengono concessi dal Consiglio di Stato che ne stabilisce la forma, le
 Art. 17
-L’aiuto cantonale è concesso ai Comuni, agli altri enti di diritto pubblico nonché a
-privati la cui attività serva agli scopi della presente legge.
-Rimborso
+condizioni, gli oneri, l’ammortamento e le eventuali garanzie richieste al beneficiario.
+
+3
+
+2Il Gran Consiglio decide gli aiuti finanziari cantonali e federali, previsti dagli art. 12, 13, 14 e 15,
+
+per importi superiori a 1'000’000.-- di franchi.
+Restituzione
+1Se l’oggetto del sussidio è destinato ad altro uso o è stato alienato, con o senza lucro,
 Art. 18
-Se un prestito viene impiegato impropriamente, o le sue condizioni ed oneri
-vengono disattesi, il Cantone ne esige la restituzione.
-Autorità competenti
-1Il Consiglio di Stato, sentito l’avviso del competente Dipartimento, stabilisce la
+il beneficiario deve notificarlo immediatamente all’autorità erogante. Il Consiglio di Stato può
+decretare la restituzione totale o parziale dell’aiuto dopo averne valutato il cambiamento di
+destinazione.
+2L’obbligo di restituzione si estingue dopo un periodo di 25 anni al massimo dalla data
+dell’assegnazione del sussidio.
+3A garanzia dell’obbligo di restituzione compete allo Stato un diritto di ipoteca legale ai sensi
+dell’art. 836 del Codice civile svizzero.
+Diritto suppletorio
 Art. 19
-forma dell’aiuto.
-2Il Gran Consiglio, nei limiti statuiti dagli art. 5 e 6 della presente Legge, decide:
-a) i sussidi, i prestiti, i contributi ai costi di interesse e le ﬁdeiussioni di importo superiore a
-fr. 500’000.-;
-b)
-gli aiuti cumulati secondo l’art. 7 cpv. 1 di importo complessivo superiore a fr. 500'000..[25]
-3Negli altri casi, l’ammontare dell’aiuto è stabilito dal Consiglio di Stato.
-Capo III
-Aiuto cantonale straordinario
-In generale
-Art. 20[26]
-L’aiuto cantonale nelle forme e nei limiti previsti dal capitolo II può essere
-accordato anche per opere in zone montane per le quali non è possibile costituire una regione
-giusta la LIM, purché la zona sia bisognosa di aiuto e idonea a svilupparsi, sia approntato un
-programma di sviluppo e i Comuni si associno.
-Autorità competenti
+Per il resto sono applicabili le disposizioni di cui al capitolo 3 della Legge sui sussidi
+cantonali del 22 giugno 1994.
+Capitolo quinto
+Rimedi giuridici
+Diritto di ricorso
+Art. 20
+Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale
+amministrativo entro 15 giorni dall’intimazione.
+Capitolo sesto
+Disposizioni finali e abrogative
+Norma abrogativa
 Art. 21
-Per le Autorità competenti valgono le norme di cui ai capi I, II e IV della presente
-legge.
-Sussidi per studi
+La legge di applicazione e di complemento della legge federale sull’aiuto agli
+investimenti nelle regioni montane del 17 ottobre 1977 è abrogata.
+Entrata in vigore
+1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 Art. 22
-Gli studi per lo sviluppo della zona sono sussidiati fino a un massimo del 90%.
-Sussidio
-Art. 22a[27] Il sussidio può essere dato nella misura massima del 50% per le attività di cui
-all’art. 6, let. G).
-Prestito
-Art. 22b[28] Il prestito non deve superare la metà dell’importo globale necessario alla
-realizzazione di un progetto.
-Finanziamento[29]
-Art. 23[30] Per l’aiuto cantonale straordinario si fa capo ai crediti di cui all’art. 5.
-Capo IV
-Obbligo di informare e sanzioni
-Obbligo di informare
-Art. 24
-Chiunque propone o domanda un aiuto cantonale giusta la legge deve dare
-all’Autorità di esecuzione ogni informazione relativa all’oggetto dell’aiuto e, su richiesta,
-conoscenza dei libri commerciali, dei conteggi e di ogni altro documento utile.
-
-Violazione dell’obbligo di informare
-1Se l’obbligo di informare è violato, il Consiglio di Stato può negare la promessa o il
-Art. 25
-pagamento dell’aiuto cantonale o esigere la restituzione delle prestazioni fatte.
-2L’articolo 292 del Codice penale rimane riservato.
-Induzione in errore
-1Allorché l’Autorità è indotta in errore da aﬀermazioni inesatte o dalla
-Art. 26
-dissimulazione di fatti oppure allorché vi è tentativo di indurla in errore, la promessa o il
-versamento dell’aiuto cantonale, sotto qualsiasi forma, è negato; le prestazioni già fatte sono
-ripetute.
-2I richiedenti o gli altri interessati, se colpevoli, possono essere esclusi dall’aiuto cantonale
-giusta la presente legge, nonché dall’assegnazione di lavori da parte del Cantone.
-3È riservata l’azione penale.
-RIMEDI GIURIDICI
-Ricorso
-1Le decisioni del Consiglio di Stato sono definitive.[31]
-Art. 27
-2Contro le decisioni dipartimentali è dato ricorso al Consiglio di Stato.
-3Il Tribunale cantonale amministrativo giudica quale istanza unica le vertenze derivanti dai
-contratti di diritto pubblico.
-DISPOSIZIONI FINALI
-Disposizione abrogativa
-Art. 28
-È abrogato il DL per la costituzione di un uﬃcio per il promovimento dello sviluppo
-economico delle regioni di montagna del 17 aprile 1973 e modificazione del 28 ottobre 1975.
-Disposizioni esecutive
-Art. 29
-Il Consiglio di Stato emana le disposizioni esecutive.
-Disposizioni finali
-Art. 30
-Trascorsi i termini per l’esercizio del diritto di referendum la presente legge sarà
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-Il Consiglio di Stato ne fissa la data dell’entrata in vigore.[32]
-Pubblicata nel BU 1977, 209.
+2Il Consiglio di Stato ne fissa la data d’entrata in vigore.1
 
-[1] RS 901.1
-[2] RS 901.11
-[3] Ingresso modificato dalla L 4.10.1999; in vigore dal 3.12.1999 - BU 1999, 283.
-[4] Cpv. modificato dalla L 4.10.1999; in vigore dal 3.12.1999 - BU 1999, 283.
-[5] Cpv. modificato dalla L 15.12.1986; in vigore dal 24.2.1987 - BU 1987, 29.
-[6] Cpv. modificato dalla L 4.10.1999; in vigore dal 3.12.1999 - BU 1999, 283.
-[7] Lett. modificata dalla L 4.10.1999; in vigore dal 3.12.1999 - BU 1999, 283.
-[8] Lett. modificata dalla L 4.10.1999; in vigore dal 3.12.1999 - BU 1999, 283.
-[9] Lett. modificata dalla L 4.10.1999; in vigore dal 3.12.1999 - BU 1999, 283.
-[10] Lett. modificata dalla L 4.10.1999; in vigore dal 3.12.1999 - BU 1999, 283.
-[11] Lett. modificata dalla L 15.12.1986; in vigore dal 24.2.1987 - BU 1987, 29.
-[12] Lett. introdotta dalla L 4.10.1999; in vigore dal 3.12.1999 - BU 1999, 283.
-[13] Lett. abrogata dalla L 4.10.1999; in vigore dal 3.12.1999 - BU 1999, 283.
-[14] Nota marginale modificata dalla L 8.11.1993; in vigore dal 1.1.1993 - BU 1993, 441.
-[15] Art. modiﬁcato dalla L 4.10.1999; in vigore dal 3.12.1999 - BU 1999, 283; precedenti
-modifiche: BU 1982, 103, BU 1987, 29; BU 1993, 441.
-[16] Nota marginale modificata dalla L 8.11.1993; in vigore dal 1.1.1993 - BU 1993, 441.
-[17] Lett. modificata dalla L 15.12.1986; in vigore dal 24.2.1987 - BU 1987, 29.
-[18] Lett. modificata dalla L 8.11.1993; in vigore dal 1.1.1993 - BU 1993, 441.
-[19] Lett. modiﬁcata dalla L 8.11.1993; in vigore dal 1.1.1993 - BU 1993, 441; introdotta dalla L
-15.12.1986 - BU 1987, 29.
-[20] Lett. introdotta dalla L 4.10.1999; in vigore dal 3.12.1999 - BU 1999, 283.
+Pubblicato nel BU 2009, 379.
 
-[21] Cpv. modificato dalla L 4.10.1999; in vigore dal 3.12.1999 - BU 1999, 283.
-[22] Cpv. modificato dalla L 15.12.1986; in vigore dal 24.2.1987 - BU 1987, 29.
-[23] Cpv. modificato dalla L 8.11.1993; in vigore dal 1.1.1993 - BU 1993, 441.
-[24] Art. modificato dalla L 4.10.1999; in vigore dal 3.12.1999 - BU 1999, 283.
-[25] Cpv. modiﬁcato dalla L 8.11.1993; in vigore dal 1.1.1993 - BU 1993, 441; precedente modiﬁca:
-BU 1987, 29.
-[26] Art. modificato dalla L 4.10.1999; in vigore dal 3.12.1999 - BU 1999, 283.
-[27] Art. introdotto dalla L 15.12.1986; in vigore dal 24.2.1987 - BU 1987, 29.
-[28] Art. introdotto dalla L 15.12.1986; in vigore dal 24.2.1987 - BU 1987, 29.
-[29] Nota marginale modificata dalla L 8.11.1993; in vigore dal 1.1.1993 - BU 1993, 441.
-[30] Art. modificato dalla L 8.11.1993; in vigore dal 1.1.1993 - BU 1993, 441.
-[31] Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 41.
-[32] Entrata in vigore: 1° dicembre 1977 - BU 1977, 209.
+1
+
+Entrata in vigore: 1° ottobre 2009.
+
+4
