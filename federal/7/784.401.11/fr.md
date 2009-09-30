@@ -4,8 +4,8 @@ sr: "784.401.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/673"
 title: "Ordonnance du DETEC du 5 octobre 2007 sur la radio et la télévision"
 lang: "fr"
-version: "2007-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20071101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20071101-fr-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20091001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20091001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur la radio et la télévision
 
 784.401.11
 
-du 5 octobre 2007 (Etat le 1er novembre 2007)
+du 5 octobre 2007 (Etat le 1er octobre 2009)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC),
@@ -281,8 +281,7 @@ Art. 10
 1 Un diffuseur a droit à une contribution visée à l’art. 57, al. 1, LRTV lorsque la
 
 diffusion du programme et le transport du signal vers l’émetteur engendrent des coûts
-d’exploitation annuels supérieurs à 0,75 franc par personne desservie, âgée de 15 ans
-au moins.
+d’exploitation annuels supérieurs à 0,57 franc par personne desservie.5
 2 Les coûts d’exploitation comprennent les coûts assumés par le diffuseur pour:
 
 a.
@@ -341,6 +340,11 @@ prestation.
 
 5
 
+Nouvelle teneur selon le ch. I de l’O du DETEC du 16 sept. 2009, en vigueur depuis le
+1er oct. 2009 (RO 2009 4737).
+
+5
+
 784.401.11
 Art. 13
 
@@ -374,11 +378,11 @@ la décision d’allocation a été atteinte.
 4 Le nombre de personnes disposant d’un appareil adéquat est déterminé sur la base
 
 des données collectées par la Fondation pour les études d’audience.
-5 La période de dix ans durant laquelle un soutien peut être accordé à un diffuseur (art.
+5 La période de dix ans durant laquelle un soutien peut être accordé à un diffuseur
 
-50, al. 4, ORTV) débute l’année du premier amortissement des investissements par le
-diffuseur ou au moment du premier versement d’une indemnité du diffuseur à des
-tiers. La date la plus précoce est déterminante.
+(art. 50, al. 4, ORTV) débute l’année du premier amortissement des investissements
+par le diffuseur ou au moment du premier versement d’une indemnité du diffuseur à
+des tiers. La date la plus précoce est déterminante.
 
 Chapitre 4
 
@@ -402,10 +406,12 @@ Art. 16
 Données relatives à l’utilisation des programmes
 (art. 74, al. 2, let. b, ORTV)
 
-1 La Fondation pour les études d’audience doit publier les données relatives à l’utili-
+1 La
 
-sation des programmes de radio et de télévision pour chacune des trois régions des
-langues officielles.
+Fondation pour les études d’audience doit publier les données relatives à
+l’utilisation des programmes de radio et de télévision pour chacune des trois régions
+des langues officielles.
+
 6
 
 Radio et télévision - O du DETEC
@@ -445,6 +451,19 @@ Entrée en vigueur
 
 Art. 18
 La présente ordonnance entre en vigueur le 1er novembre 2007.
+
+Disposition transitoire de la modification du 16 septembre 20096
+Un diffuseur titulaire d’une concession selon l’art. 10, al. 1 et 3, de la loi fédérale du
+21 juin 1991 sur la radio et la télévision7 a droit à une contribution visée à l’art. 57, al.
+1, LRTV lorsque la diffusion du programme et le transport du signal vers l’émetteur
+engendrent des coûts d’exploitation annuels supérieurs à 0,75 franc par personne
+desservie, âgée de 15 ans au moins.
+
+6
+7
+
+RO 2009 4737
+RO 1992 601
 
 7
 
@@ -514,8 +533,8 @@ en minutes
 
 8
 
-Jours de la seTotal personnes/sexe/âge (5 groupes)/
-maine: détail/
+Jours de la semai- Total personnes/sexe/âge (5 groupes)/
+ne: détail/
 formation terminée (4 groupes)/total
 lun–ven/sam–dim/ foyers
 lun–dim
@@ -546,8 +565,8 @@ privés suisses avec concession (détail par
 zone de desserte)
 
 Parts journalières Total radio/programmes SSR (détail et
-Pénétration quotipar quarts d’heure total)/suisses privés (commerciaux: détail,
-dienne en milliers
+Pénétration quotidienne en milliers
+par quarts d’heure total)/suisses privés (commerciaux: détail,
 total)/étrangers (les plus importants: détail,
 Pénétration quotiséparé en publics et privés, total)
 dienne en %
@@ -599,7 +618,7 @@ Finale de la Coupe suisse de football
 –
 
 Matchs de la finale des championnats européens des clubs (Champions
-League, Coupe UEFA) en cas de participation de clubs suisses
+League, Coupe UEFA)8 en cas de participation de clubs suisses
 
 3. Hockey sur glace
 –
@@ -648,5 +667,8 @@ Championnat du monde de ski alpin
 Tour de Suisse
 
 8. Fête fédérale de lutte et de jeux alpestres
+8
 
 10
+
+Actuellement «UEFA Europa League».

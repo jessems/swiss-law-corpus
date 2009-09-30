@@ -4,8 +4,8 @@ sr: "784.401.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/673"
 title: "Verordnung des UVEK vom 5. Oktober 2007 über Radio und Fernsehen"
 lang: "de"
-version: "2007-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20071101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20071101-de-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20091001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20091001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des UVEK
 
 784.401.11
 
-vom 5. Oktober 2007 (Stand am 1. November 2007)
+vom 5. Oktober 2007 (Stand am 1. Oktober 2009)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -268,8 +268,7 @@ Art. 10
 1 Ein Veranstalter hat Anrecht auf einen Beitrag nach Artikel 57 Absatz 1 RTVG,
 
 wenn sein jährlicher Betriebsaufwand für die Verbreitung des Programms und die
-Zuführung des Sendesignals mehr als 0.75 Franken je versorgte Person ab 15 Jahren
-beträgt.
+Zuführung des Sendesignals mehr als 0.57 Franken je versorgte Person beträgt.5
 2 Dieser Betriebsaufwand setzt sich zusammen aus den Kosten des Veranstalters für:
 
 a.
@@ -328,6 +327,11 @@ Verfahren
 (Art. 51 RTVV)
 
 1 Das BAKOM bestimmt jährlich einen Zeitpunkt, bis zu dem berechtigte Veranstalter ein Gesuch um Investitionsbeiträge einreichen können.
+
+5
+
+Fassung gemäss Ziff. I der V des UVEK vom 16. Sept. 2009, in Kraft seit 1. Okt. 2009
+(AS 2009 4737).
 
 5
 
@@ -421,6 +425,17 @@ Ständigen Ausschuss des Europarats.
 Art. 18
 Diese Verordnung tritt am 1. November 2007 in Kraft.
 
+Übergangsbestimmung der Änderung vom 16. September 20096
+Ein Veranstalter mit einer Konzession nach Artikel 10 Absatz 1 und 3 des Bundesgesetzes vom 21. Juni 19917 über Radio und Fernsehen hat Anrecht auf einen Beitrag nach Artikel 57 Absatz 1 RTVG, wenn sein jährlicher Betriebsaufwand für die
+Verbreitung des Programms und die Zuführung des Sendesignals mehr als
+0.75 Franken je versorgte Person ab 15 Jahren beträgt.
+
+6
+7
+
+AS 2009 4737
+AS 1992 601
+
 7
 
 784.401.11
@@ -456,8 +471,8 @@ Masseinheit
 Merkmal 1
 
 Tagesreichweite in Kalenderjahr
-Tausend
 (ab 1985)
+Tausend
 Tagesreichweite
 in %
 Nutzung in Minuten
@@ -479,10 +494,10 @@ Rating in %
 (stärkere einzeln, gruppiert nach öffentlichNutzung in Minuten
 rechtlich und privat, total)
 Marktanteile in %
-Tagesreichweite
 Wochentage
-in %
+Tagesreichweite
 einzeln/Mo–Fr/
+in %
 Nutzung in Minuten Sa–So/Mo–So
 
 8
@@ -553,13 +568,11 @@ Ereignisse von erheblicher gesellschaftlicher Bedeutung
 2. Fussball
 –
 
-WM (Halbfinal- und Finalspiele sowie alle Spiele der schweizerischen
-Nationalmannschaft)
+WM (Halbfinal- und Finalspiele sowie alle Spiele der schweizerischen Nationalmannschaft)
 
 –
 
-EM (Halbfinal- und Finalspiele sowie alle Spiele der schweizerischen
-Nationalmannschaft)
+EM (Halbfinal- und Finalspiele sowie alle Spiele der schweizerischen Nationalmannschaft)
 
 –
 
@@ -571,7 +584,7 @@ Final des schweizerischen Fussball-Cups
 
 –
 
-Finalspiele der Europäischen Fussball-Vereinsmeisterschaften (ChampionsLeague, UEFA-Cup) bei schweizerischer Beteiligung
+Finalspiele der Europäischen Fussball-Vereinsmeisterschaften (ChampionsLeague, UEFA-Cup8) bei schweizerischer Beteiligung
 
 3. Eishockey
 –
@@ -620,4 +633,8 @@ Tour de Suisse
 
 8. Eidgenössisches Schwing- und Älplerfest
 
+8
+
 10
+
+Heute: Europa League
