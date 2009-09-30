@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "811.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/110312/de"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/110315/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20628"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ Luftreinhalte-Verordnung vom 16. Dez. 1985 (SR 814.318.142.1; LRV); Verordnung �
 2)
 
 1
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 811.1
 §2
@@ -129,7 +129,7 @@ Art. 10 USG; Verordnung über den Schutz vor Störfällen vom 27. Febr. 1991 (SR
 3)
 
 3
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 811.1
 2
@@ -156,8 +156,6 @@ Immissionen
 1
 Der Regierungsrat erlässt einen Massnahmenplan, falls übermässige Immissionen, verursacht durch mehrere Anlagen, zu erwarten sind oder auftreten7). Er stellt dem Bundesrat Antrag, falls Massnahmen in die Zuständigkeit
 des Bundes fallen.
-2
-Als neue Massnahmen zum Immissionsschutz gelten insbesondere:8)
 Fassung gemäss § 28 Ziff. 12 PolOrgG vom 26. Nov. 2006 (GS 29, 33); in Kraft am 1. Jan. 2008.
 SR 814.318.142.1; LRV
 3)
@@ -171,26 +169,27 @@ Eidgenössische Berufsprüfung Feuerungskontrolle, anerkannt durch das BIGA und 
 Volkswirtschaftsdepartement.
 7)
 Art. 11 Abs. 3 USG; Art. 2 Abs. 5 und 31 LRV
-8)
-Fassung gemäss Änderung vom 27. Okt. 2005 (GS 28, 591); in Kraft am 7. Jan. 2006.
 1)
 2)
 
 4
 
 811.1
+Als neue Massnahmen zum Immissionsschutz gelten insbesondere:1)
 a) Der Regierungsrat kann in Zusammenarbeit mit den Gemeinden und in
 Berücksichtigung des Massnahmenplanes für speziell bezeichnete Gebiete und für Objekte mit erheblichem Verkehrsaufkommen Rahmenbedingungen für den ruhenden Verkehr erlassen.
 b) Als Massnahme zum Immissionsschutz kann die zuständige Behörde
 insbesondere eine vom Inhaber einer stationären Anlage oder einer Verkehrsanlage einzureichende Immissionsprognose verlangen, sofern die
 Anlagen neu errichtet oder saniert werden sollen und wenn aus deren
 Betrieb erhebliche Immissionen erwartet werden.
+2
+
 5. Abschnitt
-Lärmschutz 1)
+Lärmschutz 2)
 § 13
 Emissionsbegrenzung
 1
-Bei neuen und geänderten ortsfesten Anlagen ist die Baubewilligungsbehörde für die Anordnung von Emissionsbegrenzungen zuständig.2)
+Bei neuen und geänderten ortsfesten Anlagen ist die Baubewilligungsbehörde für die Anordnung von Emissionsbegrenzungen zuständig.3)
 2
 Bei Baustellen ist die Baubewilligungsbehörde für die Anordnung von
 Massnahmen zur Begrenzung des Baulärms zuständig.
@@ -201,48 +200,34 @@ a) ordnen die Empfindlichkeitsstufen in den Zonenplänen und Bauordnungen zu;
 b) haben einen Lärmbelastungskataster und Strassensanierungsprogramme
 für Gemeindestrassen zu erstellen und nachzuführen;
 c) vollziehen die Vorschriften über den Schallschutz an neuen Gebäuden und
-bei wesentlichen Änderungen bestehender Gebäude im Baubewilligungsverfahren. Sie müssen einen Lärmschutznachweis3) verlangen, wenn die
-Immissionsgrenzwerte überschritten sind. Sie holen die kantonale Zustimmung ein4); sie beantragen Erleichterungen;
-d) verpflichten die Eigentümer von bestehenden Gebäuden zu Schallschutzmassnahmen, wenn die Immissionen von gemeindlichen Anlagen nicht
-durch Emissionsbegrenzungen unter den Alarmwert herabgesetzt werden
-können5), und ordnen Sanierungen von privaten ortsfesten Anlagen zur
-Herabsetzung übermässiger Immissionen an.6)
+bei wesentlichen Änderungen bestehender Gebäude im Baubewilligungsverfahren. Sie müssen einen Lärmschutznachweis4) verlangen, wenn die
+Immissionsgrenzwerte überschritten sind. Sie holen die kantonale Zustimmung ein5); sie beantragen Erleichterungen;
+Fassung gemäss Änderung vom 27. Okt. 2005 (GS 28, 591); in Kraft am 7. Jan. 2006.
 SR 814.41; LSV
-Art. 7, 8, 9 LSV
 3)
-Art. 34 LSV
-
-Art. 31 Abs. 2 LSV
-Art. 20 USG; Art. 10 LSV
-6)
-Art. 13 LSV
-
-1)
-
+Art. 7, 8, 9 LSV
 4)
-
+Art. 34 LSV
+5)
+Art. 31 Abs. 2 LSV
+1)
 2)
 
-5)
-
 5
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 811.1
+d) verpflichten die Eigentümer von bestehenden Gebäuden zu Schallschutzmassnahmen, wenn die Immissionen von gemeindlichen Anlagen nicht
+durch Emissionsbegrenzungen unter den Alarmwert herabgesetzt werden
+können1), und ordnen Sanierungen von privaten ortsfesten Anlagen zur
+Herabsetzung übermässiger Immissionen an.2)
+
 6. Abschnitt
-Umweltgefährdende Stoffe1)
-§ 15
-Aufgaben des Amtes für Verbraucherschutz und
-des Amtes für Umweltschutz 2)
-1
-Das Amt für Verbraucherschutz2) überwacht den Markt und die Verwendung der umweltgefährdenden Stoffe. Es trifft die zum Vollzug der Stoffverordnung notwendigen Entscheide, soweit keine andere Behörde zuständig ist.
-2
-Das Amt für Umweltschutz überwacht den Düngereinsatz, soweit keine
-andere Behörde zuständig ist.
+Umweltgefährdende Stoffe3)
 
 7. Abschnitt
-Abfälle 3)
-1. Kapitel: Vermeidung, Verwertung und Entsorgung 4)
+Abfälle4)
+1. Kapitel: Vermeidung, Verwertung und Entsorgung 5)
 § 16
 Abfallplanung und Raumplanung
 1
@@ -260,11 +245,13 @@ Nach Anhörung der Betroffenen kann der Regierungsrat das Einzugsgebiet von Abfa
 3
 Sofern es die umweltgerechte Behandlung anderer Abfälle erfordert, ist
 im Einzelfall anzuordnen, welche Abfälle einer bestimmten Anlage zuzuführen sind. Einer Abfallanlage können auch Abfälle aus einem anderen Einzugsgebiet zugeordnet werden.
-SR 814.013; StoV
-Fassung gemäss Änderung vom 11. Nov. 2008 (GS 29, 959); in Kraft am 1. Jan. 2009.
+Art. 20 USG; Art. 10 LSV
+Art. 13 LSV
 3)
-SR 814.015; TVA
+Aufgehoben durch Änderung vom 2. Juli 2009 (GS 30, 255); in Kraft am 1. Okt. 2009.
 4)
+SR 814.015; TVA
+5)
 Art. 7 Abs. 6bis USG
 1)
 2)
@@ -310,7 +297,7 @@ Art. 41a USG
 2)
 
 7
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 811.1
 2. Kapitel: Durch Abfälle belastete Standorte
@@ -388,7 +375,7 @@ verantwortlich.
 Art. 28 Abs. 2 TVA
 
 9
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 811.1
 § 26
@@ -472,7 +459,7 @@ b) der Störfallnachsorge ab Deponieabschluss.
 Art. 28 Abs. 2 TVA
 
 11
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 811.1
 2
@@ -553,7 +540,7 @@ SR 814.12; VSBo
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 13
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
 
 811.1
 10. Abschnitt
@@ -628,4 +615,4 @@ Inkrafttreten am 1. Juli 1998 (GS 26, 61).
 2)
 
 15
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2010 – 9
