@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.115"
 title: "Besondere Studienordnung für den Master of Arts in Film der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2009-02-01"
-source: "https://www.lexfind.ch/tolv/132597/de"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/132601/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23620"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ a. Narration,
 b. Visualisierung,
 c. Produktion.
 
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 1
 
@@ -106,30 +106,24 @@ D. Struktur des Studiums
 bildungskonzept.
 2 Das Modul- und Kursangebot für das aktuelle Semester wird in
 der Ausschreibung publiziert.
-§ 8. 1 Der Studiengang umfasst Studienleistungen im Umfang von Studiendauer
-120 ECTS-Punkten. Bei einem Vollzeitstudium entspricht dies einer und Studienumfang
-Regelstudienzeit von zwei Jahren.
+§ 8.3 1 Der Studiengang umfasst Studienleistungen im Umfang Studiendauer
+und Studienvon 120 ECTS-Punkten.
+umfang
 2 Von den 120 ECTS-Punkten werden 30 ECTS-Punkte an den Partnerhochschulen von «Netzwerk Cinema CH» und insgesamt 10 ECTSPunkte in einer anderen Sprachregion erworben.
 3 Das Studium ist in mindestens vier, höchstens aber in sechs
 Semestern abzuschliessen.
-4 In Ausnahmefällen kann das Studium auch als Teilzeitstudium
-absolviert werden. Ein individueller Studienplan wird von der Studiengangsleitung vorgängig zusammen mit dem oder der Teilzeitstudierenden festgelegt.
 § 9. Die Semester- und die Feriendauer richten sich nach § 12 SemesterASO2. Ausnahmen können sich durch bestimmte Projekt- und Pro- strukturen
 duktionserfordernisse ergeben. Die Zahl der Ferienwochen wird eingehalten.
+§ 10. Die Tages- und Wochenstrukturen richten sich nach dem TagesSemester-Studienplan und den Lehrformen. Ausnahmen können sich und Wochenstrukturen
+durch bestimmte Projekt- und Produktionserfordernisse ergeben.
 
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 3
 
 414.263.115
 
 Besondere Studienordnung für den Master of Arts in Film
-
-Tagesund Wochenstrukturen
-
-§ 10. Die Tages- und Wochenstrukturen richten sich nach dem
-Semester-Studienplan und den Lehrformen. Ausnahmen können sich
-durch bestimmte Projekt- und Produktionserfordernisse ergeben.
 
 Modulare
 Struktur
@@ -166,27 +160,41 @@ für die Leistungsnachweise und verpflichtet dazu, diese zu erbringen.
 Modul nach Ablauf der Anmeldefrist.
 4 Wird eine Anmeldung zurückgezogen, gilt § 22 Abs. 1 und 2 sinngemäss.
 
+E. Studienleistungen und Bewertungen
+Leistungsnachweise
+
+§ 14. 1 Leistungsnachweise werden als Einzel- oder Gruppenarbeiten erbracht.
+
 4
 
 Besondere Studienordnung für den Master of Arts in Film
 
 414.263.115
 
-E. Studienleistungen und Bewertungen
-§ 14. 1 Leistungsnachweise werden als Einzel- oder Gruppen- Leistungsnachweise
-arbeiten erbracht.
-2 Als Leistungsnachweise gelten:
-a. Projektarbeiten,
-b. Referate,
-c. schriftliche, mündliche oder praktische Prüfungen,
-d. schriftliche Hausarbeiten,
-e. künstlerische Mitarbeiten,
-f. Praktika,
-g. Kolloquien,
-h. Schriftliche theoretisch-reflexive Diplomarbeit,
-i. Praktische künstlerische Diplomarbeit.
+2
+
+Als Leistungsnachweise gelten:
+Projektarbeiten,
+Referate,
+schriftliche, mündliche oder praktische Prüfungen,
+schriftliche Hausarbeiten,
+künstlerische Mitarbeiten,
+Praktika,
+Kolloquien,
+Schriftliche theoretisch-reflexive Diplomarbeit,
+Praktische künstlerische Diplomarbeit.
 3 Die Studienleistungen werden mit «bestanden» oder «nicht bestanden» bewertet. Ausgenommen sind die Diplomarbeiten und Diplomkolloquien.
 4 Die Organisation der Leistungsnachweise obliegt den Modulverantwortlichen. Ausgenommen sind die Diplomarbeiten und Diplomkolloquien.
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+h.
+i.
+
 § 15. 1 Folgende Leistungsnachweise sind für das Diplom mass- Theoretischreflexive und
 gebend:
 künstlerische
@@ -204,8 +212,11 @@ Durchschnitt von Erst- und Zweitbeurteilung der Diplomarbeiten
 mindestens E beträgt.
 4 Die Einzelheiten zu Art und Umfang, Zuständigkeit und Bewertung des Diplomabschlusses sind im Merkblatt für die Diplomarbeiten
 festgelegt.
+§ 16. 1 Die Organisation der Diplomarbeiten sowie die Zusam- Organisation
+mensetzung der Prüfungskommission für die Diplomkolloquien obliegt des Diplomabschlusses
+der Studiengangsleitung.
 
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 5
 
@@ -213,11 +224,6 @@ festgelegt.
 
 Besondere Studienordnung für den Master of Arts in Film
 
-Organisation
-des Diplomabschlusses
-
-§ 16. 1 Die Organisation der Diplomarbeiten sowie die Zusammensetzung der Prüfungskommission für die Diplomkolloquien obliegt
-der Studiengangsleitung.
 2 Die Zulassung zu den Diplomarbeiten erfolgt auf Antrag an die
 Studiengangsleitung. Für die Zulassung zur theoretisch-reflexiven
 Diplomarbeit werden 30 ECTS-Punkte, zur künstlerischen Diplomarbeit 45 ECTS-Punkte vorausgesetzt.
@@ -247,17 +253,16 @@ a. Konzept und Zielsetzung,
 b. Künstlerische Umsetzung,
 c. Umgang mit personellen, finanziellen und technischen Ressourcen,
 d. Zusammenarbeit bei der Filmproduktion.
+3 Folgende Kriterien sind für die Beurteilung der beiden Diplomkolloquien massgebend:
+a. Kritisches Reflexionsvermögen,
+b. Fachliche Qualität,
+c. Angemessenheit, Ausdrucks- und Dialogfähigkeit.
 
 6
 
 Besondere Studienordnung für den Master of Arts in Film
 
 414.263.115
-
-3 Folgende Kriterien sind für die Beurteilung der beiden Diplomkolloquien massgebend:
-a. Kritisches Reflexionsvermögen,
-b. Fachliche Qualität,
-c. Angemessenheit, Ausdrucks- und Dialogfähigkeit.
 
 § 18. 1 ECTS-Punkte werden erteilt, wenn mindestens 80% eines Erteilung von
 Kurses besucht und die Leistungsnachweise erfolgreich abgeschlossen ECTS-Punkten
@@ -285,8 +290,13 @@ werk Cinema CH» vereinbart und an den Partneruniversitäten und von andernorts
 Partnerfachhochschulen erworben werden, werden vollumfänglich erworbenen
 ECTS-Punkten
 angerechnet.
+2 Module aus anderen Studiengängen und Hochschulen können
+angerechnet werden, sofern Umfang, Inhalt und Lernziel jenem der
+Module des Studiengangs Film entsprechen.
+3 Sind die Module jenen des Studiengangs gleichwertig, so erfolgt
+eine vollständige Anrechnung.
 
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 7
 
@@ -294,11 +304,6 @@ angerechnet.
 
 Besondere Studienordnung für den Master of Arts in Film
 
-2 Module aus anderen Studiengängen und Hochschulen können
-angerechnet werden, sofern Umfang, Inhalt und Lernziel jenem der
-Module des Studiengangs Film entsprechen.
-3 Sind die Module jenen des Studiengangs gleichwertig, so erfolgt
-eine vollständige Anrechnung.
 4 Entsprechen die Module jenen des Studiengangs nur teilweise, so
 erfolgt eine teilweise Anrechnung im Rahmen der Gleichwertigkeit.
 5 Über die Anrechnung entscheidet die Studiengangsleitung endgültig.
@@ -334,6 +339,13 @@ Praktikums vor Praktikumsbeginn.
 2 Der Inhalt und die Anforderungen des Praktikums werden im
 Ausbildungskonzept geregelt.
 3 Als Praktikum gilt die Mitarbeit in Filmproduktionen und Forschungsarbeiten.
+4 Die Studierenden bemühen sich selber um einen Praktikumsplatz.
+5 Das Praktikum kann nur anerkannt werden, wenn die im Ausbildungskonzept geregelten inhaltlichen und organisatorischen Anforderungen erfüllt sind.
+
+Studiengangwechsel, Wechsel an die ZHdK
+
+§ 24. 1 Für Verfahren und Entscheid gelten die Bestimmungen
+von §§ 3–6 sinngemäss.
 
 8
 
@@ -341,11 +353,6 @@ Besondere Studienordnung für den Master of Arts in Film
 
 414.263.115
 
-4 Die Studierenden bemühen sich selber um einen Praktikumsplatz.
-5 Das Praktikum kann nur anerkannt werden, wenn die im Ausbildungskonzept geregelten inhaltlichen und organisatorischen Anforderungen erfüllt sind.
-
-§ 24. 1 Für Verfahren und Entscheid gelten die Bestimmungen Studiengangwechsel, Wechvon §§ 3–6 sinngemäss.
-sel an die ZHdK
 2 Für die Zulassung zur Eignungsabklärung sind folgende Unterlagen einzureichen:
 a. Studienabsicht: Beschreibung einer vertiefungsspezifischen Fragestellung und Projektidee für die künstlerische und/oder die theoretisch-reflexive Diplomarbeit,
 b. Portfolio mit Werkbeispielen,
@@ -359,31 +366,28 @@ Dieser besteht aus einem individuellen Aufnahmegespräch.
 Regel wird dieser auf das Ende des vorangehenden Semesters angesetzt.
 5 Über die Zulassung, die Anrechnung der ECTS-Punkte und weiterer quantitativer und qualitativer Studienleistungen entscheidet die
 Studiengangsleitung auf Antrag der Prüfungskommission.
+
 § 25. Das Mitwirkungsrecht der Studierenden kann in den beste- Mitwirkungsrechte
 henden Gremien beansprucht und wahrgenommen werden.
 § 26. 1 Die Studierenden haben neben der allgemeinen Studien- Studienberatung der ZHdK Anspruch auf eine Studienberatung in der Fach- beratung
 richtung Film.
 2 Für die Studienberatung ist die Studiengangsleitung verantwortlich. Sie kann diese Aufgabe auch delegieren.
-
-1. 4. 09 - 64
-
-9
-
-414.263.115
-
-Besondere Studienordnung für den Master of Arts in Film
-
-Kommunikation und
+§ 27. 1 Die ZHdK und die Fachrichtung Film liefern die für den KommuniStudienbetrieb notwendigen Informationen und stellen die für die kation und
 Information
-
-§ 27. 1 Die ZHdK und die Fachrichtung Film liefern die für den
-Studienbetrieb notwendigen Informationen und stellen die für die
 Kommunikation geeigneten Mittel bereit.
 2 Für Information und Beratung hinsichtlich der Module an den
 Partneruniversitäten ist die Geschäfts- und Koordinationsstelle von
 «Netzwerk Cinema CH» zuständig.
 3 Die Studierenden haben sich aktiv um Informationen aus der
 Fachrichtung Film und dem «Netzwerk Cinema CH» zu bemühen.
+
+1. 10. 09 - 66
+
+9
+
+414.263.115
+
+Besondere Studienordnung für den Master of Arts in Film
 
 Infrastruktur
 
@@ -415,6 +419,18 @@ Rechte
 § 31. 1 Produzentin der im Studiengang Master of Arts in Film
 hergestellten Werke ist die ZHdK. Sämtliche Verträge sind in ihrem
 Namen abzuschliessen.
+2 Die Studiengangsleitung vertritt die ZHdK in ihren Funktionen
+als Produzentin.
+3 Die ZHdK kann in einzelnen Fällen Koproduktionsverträge
+abschliessen.
+
+Produktion der
+Abschlussfilme
+
+§ 32. 1 Die im Rahmen der künstlerischen Diplomarbeit produzierten Filme müssen innerhalb des von der Studiengangsleitung
+genehmigten Budgetrahmens realisiert werden.
+2 Das Produktionsbudget muss vor dem offiziellen Drehbeginn
+finanziert sein. Die Finanzierung ist mit schriftlichen Finanzierungszusagen zu belegen.
 
 10
 
@@ -422,16 +438,6 @@ Besondere Studienordnung für den Master of Arts in Film
 
 414.263.115
 
-2 Die Studiengangsleitung vertritt die ZHdK in ihren Funktionen
-als Produzentin.
-3 Die ZHdK kann in einzelnen Fällen Koproduktionsverträge
-abschliessen.
-
-§ 32. 1 Die im Rahmen der künstlerischen Diplomarbeit pro- Produktion der
-duzierten Filme müssen innerhalb des von der Studiengangsleitung Abschlussfilme
-genehmigten Budgetrahmens realisiert werden.
-2 Das Produktionsbudget muss vor dem offiziellen Drehbeginn
-finanziert sein. Die Finanzierung ist mit schriftlichen Finanzierungszusagen zu belegen.
 3 Falls während der Herstellung wesentliche inhaltliche und produktionelle Änderungen am Projekt vorgenommen werden sollen,
 bedarf dies einer schriftlichen Genehmigung durch die Produktionsleitung. Der finanzierte Budgetrahmen darf dabei nicht überschritten
 werden.
@@ -443,11 +449,13 @@ I. Schlussbestimmungen
 hochschulrat am 1. Februar 2009 in Kraft.
 
 1
-2
 
 OS 64, 44. Vom Fachhochschulrat genehmigt am 16. Dezember 2008.
 LS 414.262.
+3 Fassung gemäss B vom 1. April 2009 (OS 64, 549). In Kraft seit 1. Oktober
+2009.
+2
 
-1. 4. 09 - 64
+1. 10. 09 - 66
 
 11
