@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)"
 short: "KLV"
 lang: "de"
-version: "2009-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20090801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20090801-de-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20091001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20091001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Krankenpflegeversicherung1
 832.112.31
 
 (Krankenpflege-Leistungsverordnung, KLV)
-vom 29. September 1995 (Stand am 1. August 2009)
+vom 29. September 1995 (Stand am 1. Oktober 2009)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf die Artikel 33, 36 Absatz 1, 54 Absätze 2–4, 59a, 62, 65 Absatz 3,
@@ -144,7 +144,8 @@ Fassung gemäss Ziff. I der V des EDI vom 5. Juni 2009, in Kraft seit 1. Juli 20
 Eingefügt durch Ziff. I der V des EDI vom 3. Juli 2006 (AS 2006 2957). Aufgehoben
 durch Ziff. I der V des EDI vom 5. Juni 2009, mit Wirkung seit 1. Juli 2009
 (AS 2009 2821).
-Eingefügt durch Ziff. I der V des EDI vom 3. Juli 2006 (AS 2006 2957). Fassung gemäss Ziff. I der V des EDI vom 5. Juni 2009, in Kraft seit 1. Juli 2009 (AS 2009 2821).
+Eingefügt durch Ziff. I der V des EDI vom 3. Juli 2006 (AS 2006 2957). Fassung
+gemäss Ziff. I der V des EDI vom 5. Juni 2009, in Kraft seit 1. Juli 2009 (AS 2009 2821).
 
 Krankenpflege-Leistungsverordnung
 
@@ -164,8 +165,9 @@ ob und für welche Dauer bis zum nächsten Bericht die Psychotherapie zu Lasten 
 Krankenversicherung fortgesetzt werden kann.
 4 Der Versicherer teilt der versicherten Person mit Kopie an den behandelnden Arzt
 
-oder die behandelnde Ärztin innerhalb von 15 Arbeitstagen nach Eingang des Berichts beim Vertrauensarzt oder der Vertrauensärztin mit, ob und für welche Dauer
-die Kosten für die Psychotherapie weiter übernommen werden.
+oder die behandelnde Ärztin innerhalb von 15 Arbeitstagen nach Eingang des
+Berichts beim Vertrauensarzt oder der Vertrauensärztin mit, ob und für welche
+Dauer die Kosten für die Psychotherapie weiter übernommen werden.
 Art. 3c und 3d10
 
 3. Abschnitt:
@@ -876,7 +878,8 @@ Risikogruppen (Art. 12d);
 
 e.
 
-Massnahmen zur frühzeitigen Erkennung von Krankheiten in der allgemeinen Bevölkerung, einschliesslich Massnahmen, die sich an alle Personen einer bestimmten Altersgruppe oder an alle Männer oder alle Frauen richten
+Massnahmen zur frühzeitigen Erkennung von Krankheiten in der allgemeinen Bevölkerung, einschliesslich Massnahmen, die sich an alle Personen
+einer bestimmten Altersgruppe oder an alle Männer oder alle Frauen richten
 (Art. 12e).
 
 Art. 12a60
@@ -2249,17 +2252,16 @@ gemäss Artikel 5 der Arzneimittelverordnung vom 17. Oktober 2001114 bewilligt,
 führt das BAG ein beschleunigtes Aufnahmeverfahren durch. Im beschleunigten
 Aufnahmeverfahren kann ein Gesuch bis spätestens 20 Tage vor der Sitzung der
 Kommission, an der es behandelt werden soll, eingereicht werden.
-5 Liegt die Zulassungsbescheinigung vor und beantragt die Kommission die Auf-
+5 …115
 
-nahme, verfügt das BAG diese in der Regel innert 30 Tagen.
-Art. 31a115
-Art. 32116
+Art. 31a116
+Art. 32117
 
 Wirksamkeit
 
 Das BAG stützt sich für die Beurteilung der Wirksamkeit auf die Unterlagen, die für
 die Registrierung durch die Swissmedic massgebend waren. Es kann weitere Unterlagen verlangen.
-Art. 33117
+Art. 33118
 
 Zweckmässigkeit
 
@@ -2272,18 +2274,23 @@ Verwendung beurteilt.
 2 Das BAG stützt sich für die Beurteilung der Zweckmässigkeit auf die Unterlagen,
 
 die für die Zulassung durch die Swissmedic massgebend waren. Es kann weitere
-Unterlagen verlangen.118
+Unterlagen verlangen.119
 Art. 34
 
 Wirtschaftlichkeit
 
-1 Ein Arzneimittel gilt als wirtschaftlich, wenn es die indizierte Heilwirkung mit
-
-möglichst geringem finanziellem Aufwand gewährleistet.
+1 …120
 2 Für die Beurteilung der Wirtschaftlichkeit eines Arzneimittels werden berücksichtigt:
 
 114
 115
+116
+117
+118
+119
+120
+
+36
 
 a.
 
@@ -2298,77 +2305,111 @@ c.
 dessen Kosten pro Tag oder Kur im Verhältnis zu den Kosten von Arzneimitteln gleicher Indikation oder ähnlicher Wirkungsweise
 
 SR 812.212.21
+Aufgehoben durch Ziff. I der V des EDI vom 1. Juli 2009, mit Wirkung seit 1. Okt. 2009
+(AS 2009 4251).
 Eingefügt durch Ziff. I der V vom 2. Juli 2002 (AS 2002 3013). Aufgehoben durch Ziff. I
 der V des EDI vom 26. April 2006 (AS 2006 1757).
-116 Fassung gemäss Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
-117 Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
+Fassung gemäss Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
+Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 3088).
-118 Fassung gemäss Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
+Fassung gemäss Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
+Aufgehoben durch Ziff. I der V des EDI vom 1. Juli 2009, mit Wirkung seit 1. Okt. 2009
+(AS 2009 4251).
 
-36
+832.112.31
 
 Krankenpflege-Leistungsverordnung
 
 d.
 
-832.112.31
-
 bei einem Arzneimittel im Sinne von Artikel 31 Absatz 2 Buchstaben a
 und b ein Innovationszuschlag für die Dauer von höchstens 15 Jahren; in
-diesem Zuschlag sind die Kosten für Forschung und Entwicklung angemessen zu berücksichtigen.119
+diesem Zuschlag sind die Kosten für Forschung und Entwicklung angemessen zu berücksichtigen.121
 
-3 Ein Generikum gilt bei der Aufnahme in die Spezialitätenliste als wirtschaftlich,
-wenn es die Voraussetzungen von Artikel 65 Absatz 5bis KVV erfüllt, wobei die
-gemäss Artikel 37 überprüften Fabrikabgabepreise der Originalpräparate massgebend sind.120
+3 …122
 
-Art. 35121
+Art. 35123
 
 Preisvergleich mit dem Ausland
 
 1 Der Fabrikabgabepreis eines Arzneimittels darf in der Regel den durchschnittlichen
+
 Fabrikabgabepreis, abzüglich der Mehrwertsteuer, dieses Arzneimittels in Ländern
 mit wirtschaftlich vergleichbaren Strukturen im Pharmabereich nicht überschreiten.
 Das BAG vergleicht mit Ländern, in denen der Fabrikabgabepreis aufgrund von
 Bestimmungen von Behörden oder Verbänden eindeutig bestimmt werden kann.
-2 Verglichen wird mit Deutschland, Dänemark, Grossbritannien und den Niederlan-
+2 Verglichen wird mit Deutschland, Dänemark, Grossbritannien, den Niederlanden,
 
-den. Subsidiär werden Frankreich, Österreich und Italien in den Vergleich einbezogen. Deren Preise können als generelle Indikatoren beigezogen werden. Es kann mit
-weiteren Ländern verglichen werden.
+Frankreich und Österreich. Es kann mit weiteren Ländern verglichen werden.124
 3 Der Fabrikabgabepreis in den erwähnten Ländern wird dem BAG vom Unterneh-
 
 men, welches das Arzneimittel vertreibt, mitgeteilt. Das Unternehmen ermittelt ihn
 aufgrund von Regelungen von Behörden oder Verbänden und lässt ihn von einer
 Behörde oder einem Verband bestätigen. Er wird gestützt auf einen vom BAG
 ermittelten durchschnittlichen Wechselkurs über sechs Monate in Schweizer Franken umgerechnet.
-Art. 35a122
+Art. 35a125
 
 Vertriebsanteil
 
-1 Der Vertriebsanteil für Arzneimittel, die aufgrund der Einteilung der Swissmedic
+1 Der preisbezogene Zuschlag für verschreibungspflichtige Arzneimittel beträgt bei
 
-verschreibungspflichtig sind, setzt sich zusammen aus einem im Verhältnis zur Höhe
-des Fabrikabgabepreises bemessenen Zuschlag (preisbezogener Zuschlag) und
-einem Zuschlag je Packung.123
-2 Der
+einem Fabrikabgabepreis:
+a.
 
-preisbezogene Zuschlag gemäss Absatz 1 berücksichtigt insbesondere die
-Kapitalkosten für Lagerhaltung und ausstehende Guthaben.
+bis Fr. 879.99:
 
-3 Der Zuschlag je Packung berücksichtigt insbesondere die Transport-, Infrastruktur-
+12 %
 
-und Personalkosten. Er kann nach der Höhe des Fabrikabgabepreises abgestuft werden.
+b.
 
-119
-120
+ab Fr. 880.– bis Fr. 2569.99:
+
+7%
+
+c.
+
+ab Fr. 2570.–:
+
+0%
+
+2 Der Zuschlag je Packung für verschreibungspflichtige Arzneimittel beträgt bei
+
+einem Fabrikabgabepreis:
+a.
+
+bis Fr. 4.99:
+
+Fr. 4.–
+
+b.
+
+ab Fr. 5.– bis Fr. 10.99:
+
+Fr. 8.–
+
+c.
+
+ab Fr. 11.– bis Fr. 14.99:
+
+Fr. 12.–
+
+d.
+
+ab Fr. 15.– bis Fr. 879.99:
+
+Fr. 16.–
+
 121
 122
 
 Fassung gemäss Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
-Eingefügt durch Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757).
-Fassung gemäss Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
-Eingefügt durch Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 3088).
+Eingefügt durch Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757). Aufgehoben durch Ziff. I der V des EDI vom 1. Juli 2009, mit Wirkung seit 1. Okt. 2009
+(AS 2009 4251).
 123 Fassung gemäss Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
+124 Fassung gemäss Ziff. I der V des EDI vom 1. Juli 2009, in Kraft seit 1. Okt. 2009
+(AS 2009 4251).
+125 Eingefügt durch Ziff. I der V des EDI vom 27. Nov. 2000 (AS 2000 3088). Fassung
+gemäss Ziff. I der V des EDI vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4251).
 
 37
 
@@ -2376,152 +2417,97 @@ Eingefügt durch Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 
 
 Krankenversicherung
 
-4 Der Vertriebsanteil für Arzneimittel, die aufgrund der Einteilung der Swissmedic
+e.
 
-nicht verschreibungspflichtig sind, besteht aus einem im Verhältnis zur Höhe des
-Fabrikabgabepreises bemessenen Zuschlag (preisbezogener Zuschlag). Dieser
-berücksichtigt alle Kosten, die mit dem Vertriebsanteil abgegolten werden.124
-5 Das
+ab Fr. 880.– bis Fr. 2569.99:
 
-BAG kann den Vertriebsanteil je nach Leistungserbringer und Abgabekategorie unterschiedlich bemessen. Zudem kann es besondere Vertriebsverhältnisse
-berücksichtigen. Es hört die vom Vertrieb betroffenen Verbände an, bevor es den
-Vertriebsanteil festsetzt.125
+Fr. 60.–
+
+f.
+
+ab Fr. 2570.–:
+
+Fr. 240.–
+
+3 Der
+
+preisbezogene Zuschlag für nicht verschreibungspflichtige Arzneimittel
+beträgt 80 Prozent des Fabrikabgabepreises.
+
+4 Der Vertriebsanteil wird für alle Leistungserbringer gleich bemessen. Das BAG
+kann besondere Vertriebsverhältnisse berücksichtigen.
 
 Art. 35b126
 
-Überprüfung innert 36 Monaten127
+Überprüfung der Aufnahmebedingungen alle drei Jahre
 
-1 Für die Überprüfung eines Originalpräparats nach Artikel 65a Absatz 1 KVV muss
+1 Für die Überprüfung nach Artikel 65d Absatz 1 KVV muss die Zulassungsinha-
 
-die Zulassungsinhaberin dem BAG spätestens 30 Monate nach der Aufnahme des
-Originalpräparats in die Spezialitätenliste folgende Unterlagen einreichen:128
+berin dem BAG bis zum 31. August des Überprüfungsjahres folgende Unterlagen
+einreichen:
 a.
 
-die Preise in allen Vergleichsländern nach Artikel 35 Absatz 2;
+die von einer zeichnungsberechtigten Person der zuständigen Auslandsvertretung der Zulassungsinhaberin bestätigten, am 1. Juli des Überprüfungsjahres geltenden Preise aller Vergleichsländer nach Artikel 35 Absatz 2;
 
 b.
 
-die Anzahl der seit der Aufnahme in die Spezialitätenliste verkauften
-Packungen des Originalpräparates in sämtlichen Handelsformen;
+die Anzahl der seit der vorausgegangenen Überprüfung verkauften Packungen des Arzneimittels in der Schweiz in sämtlichen Handelsformen zur
+Ermittlung der umsatzstärksten Packung;
 
 c.
 
-eine Bestätigung der Richtigkeit der Angaben gemäss Buchstabe b von der
-Revisionsstelle des Unternehmens, das Zulassungsinhaberin für das betroffene Originalpräparat ist.129
+aktualisierte Daten mit Angabe der gegenüber der vorausgegangenen Überprüfung veränderten Informationen zum Präparat.
 
-2 Bei der Beurteilung der Wirtschaftlichkeit werden für den Vergleich mit anderen
-
-Arzneimitteln in der Regel dieselben Arzneimittel beigezogen wie bei der Aufnahme.
-3 Ergibt die Überprüfung, dass der Preis zu hoch ist, verfügt das BAG eine Preissen-
-
-kung. Zudem prüft es, ob Mehreinnahmen nach Artikel 67 Absatz 2ter KVV erzielt
-wurden.
-4 Zur Ermittlung der für eine Rückerstattung massgebenden Limiten nach Artikel 67
-
-Absatz 2ter KVV werden sämtliche Handelsformen eines Arzneimittels herangezogen.
-5 Die Mehreinnahmen werden wie folgt berechnet:
-
-124
-125
-126
-127
-128
-129
-
-38
-
-a.
-
-zuerst wird die Preisdifferenz zwischen dem Fabrikabgabepreis bei der Aufnahme und demjenigen nach der Preissenkung ermittelt;
-
-b.
-
-danach wird diese Preisdifferenz multipliziert mit der Anzahl der seit der
-Aufnahme bis zur Preissenkung verkauften Packungen.
-
-Fassung gemäss Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
-Fassung gemäss Ziff. I der V des EDI vom 17. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5283).
-Eingefügt durch Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
-Fassung gemäss Ziff. I der V des EDI vom 28. Juni 2007, in Kraft seit 1. Aug. 2007
-(AS 2007 3581).
-Fassung gemäss Ziff. I der V des EDI vom 28. Juni 2007, in Kraft seit 1. Aug. 2007
-(AS 2007 3581).
-Fassung gemäss Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757).
-
-Krankenpflege-Leistungsverordnung
-
-832.112.31
-
-6 Das BAG verfügt die Höhe der Mehreinnahmen und die Frist, innert der sie der
-gemeinsamen Einrichtung gemäss KVG130 zu bezahlen sind.
+2 Eine Preissenkung gilt per 1. November des Überprüfungsjahres.
 
 Art. 36
 
-Wirtschaftlichkeitsbeurteilung während der ersten 15 Jahre131
+Wirtschaftlichkeitsbeurteilung während der ersten 15 Jahre127
 
 1 Arzneimittel, für die ein Preiserhöhungsgesuch gestellt wird, werden vom BAG
 
 daraufhin überprüft, ob sie die Voraussetzungen nach den Artikeln 32–35a noch
-erfüllen.132
+erfüllen.128
 2 Ergibt die Überprüfung, dass der ersuchte Preis zu hoch ist, lehnt das BAG das
 
 Gesuch ab.
 3 Die Kommission kann dem BAG beantragen, den Innovationszuschlag ganz oder
 
 teilweise zu streichen, wenn die Voraussetzungen dafür nicht mehr erfüllt sind.
-Art. 37133
+Art. 37129
 
-Überprüfung nach Patentablauf oder nach 15 Jahren
+Überprüfung der Aufnahmebedingungen nach Patentablauf
 
-1 Für die Überprüfung eines Originalpräparates nach Artikel 65b Absatz 1 KVV
+Für die Überprüfung eines Originalpräparates nach Artikel 65e KVV muss die
+Zulassungsinhaberin dem BAG spätestens sechs Monate vor Ablauf des Patentschutzes unaufgefordert die Preise in allen Vergleichsländern nach Artikel 35 Absatz
 
-muss die Zulassungsinhaberin dem BAG unaufgefordert die Preise in allen Vergleichsländern nach Artikel 35 Absatz 2 angeben:
-a.
+126
 
-spätestens sechs Monate vor Ablauf des Patentschutzes;
+Eingefügt durch Ziff. I der V vom 2. Juli 2002 (AS 2002 3013). Fassung gemäss
+Ziff. I der V des EDI vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4251).
+127 Fassung gemäss Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757).
+128 Fassung gemäss Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757).
+129 Fassung gemäss Ziff. I der V des EDI vom 1. Juli 2009, in Kraft seit 1. Okt. 2009
+(AS 2009 4251).
 
-b.
+38
 
-falls der Patentschutz später als 15 Jahre nach der Aufnahme des Originalpräparates in die Spezialitätenliste abläuft, spätestens sechs Monate vor
-Ablauf der 15 Jahre.
+Krankenpflege-Leistungsverordnung
 
-2 Ergibt die Überprüfung, dass der Preis zu hoch ist, so verfügt das BAG eine Preis-
+832.112.31
 
-senkung.
-Art. 37a134
-Art. 37b135
+2 und die Umsatzzahlen der letzten vier Jahre vor Patentablauf nach Artikel 65c
+Absätze 2–4 KVV angeben.
+Art. 37a130
+Art. 37b131
 
 Indikationserweiterung
 
 Für die Überprüfung eines Originalpräparates aufgrund einer Indikationserweiterung
-nach Artikel 66 KVV muss die Zulassungsinhaberin dem BAG spätestens sieben
-Jahre nach der Aufnahme des Originalpräparates in die Spezialitätenliste die entsprechende Zulassungsverfügung sowie die Unterlagen nach Artikel 30a Absatz 1
-Buchstaben b–f einreichen.
-
-130
-131
-132
-133
-134
-
-SR 832.10
-Fassung gemäss Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757).
-Fassung gemäss Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757).
-Fassung gemäss Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757).
-Eingefügt durch Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757). Aufgehoben
-durch Ziff. I der V des EDI vom 21. Nov. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 6839).
-135 Eingefügt durch Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757).
-
-39
-
-832.112.31
-
-Krankenversicherung
-
-Art. 37c136
-Art. 37d137
+nach Artikel 66 KVV muss die Zulassungsinhaberin dem BAG die entsprechende
+Zulassungsverfügung sowie die Unterlagen nach Artikel 30a Absatz 1 Buchstaben a–f und Absatz 2 einreichen.
+Art. 37c132
+Art. 37d133
 
 Umfang und Zeitpunkt der Überprüfungen
 
@@ -2539,105 +2525,107 @@ Gebühren
 1 Mit jedem Gesuch um Neuaufnahme eines Arzneimittels ist für jede galenische
 
 Form eine Gebühr von 2000 Franken zu entrichten. Betrifft das Gesuch ein Arzneimittel, das in einem beschleunigten Verfahren zugelassen wurde und soll das Gesuch
-auch vom BAG beschleunigt behandelt werden, beträgt die Gebühr 2400 Franken.138
+auch vom BAG beschleunigt behandelt werden, beträgt die Gebühr 2400 Franken.134
 2 Mit jedem Gesuch um Preiserhöhung, um Erweiterung der Limitierung, um Ände-
 
-rung der Wirkstoffdosierung oder der Packungsgrösse sowie bei Wiedererwägungsgesuchen ist für jede galenische Form eine Gebühr von 400 Franken zu entrichten.139
+rung der Wirkstoffdosierung oder der Packungsgrösse sowie bei Wiedererwägungsgesuchen ist für jede galenische Form eine Gebühr von 400 Franken zu entrichten.135
 3 Für alle übrigen Verfügungen des BAG wird nach Massgabe des Aufwandes eine
 
 Gebühr von 100–1600 Franken erhoben.
 4 Ausserordentliche Auslagen, namentlich für weitere Expertisen, können zusätzlich
 
 in Rechnung gestellt werden.
-5 Für jedes in die Spezialitätenliste aufgenommene Arzneimittel sowie für jede darin
+130
 
-aufgeführte Packung ist jährlich eine Gebühr von 20 Franken zu bezahlen.
-
-4. Abschnitt:140 Selbstbehalt bei Arzneimitteln
-Art. 38a141
-1 Der
-
-Selbstbehalt beträgt 20 Prozent der die Franchise übersteigenden Kosten
-
-bei:142
-
-136
-137
-138
-139
-140
-141
-142
-
-40
+131
+132
+133
+134
+135
 
 Eingefügt durch Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757). Aufgehoben
-durch Ziff. I der V des EDI vom 24. Sept. 2007 (AS 2007 4443 4633).
+durch Ziff. I der V des EDI vom 21. Nov. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 6839).
+Eingefügt durch Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757). Fassung
+gemäss Ziff. I der V des EDI vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4251).
+Eingefügt durch Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757).
+Aufgehoben durch Ziff. I der V des EDI vom 24. Sept. 2007 (AS 2007 4443 4633).
 Eingefügt durch Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757).
 Fassung gemäss Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
 Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 3088).
-Eingefügt durch Ziff. I der V des EDI vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2006 23).
-Siehe die SchlB Änd. 12.12.2005 am Ende dieses Textes.
-Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2005 (AS 2006 21).
 
-Krankenpflege-Leistungsverordnung
+39
 
 832.112.31
 
-a.143 Originalpräparaten, wenn in der Spezialitätenliste damit austauschbare
+Krankenversicherung
+
+5 Für jedes in die Spezialitätenliste aufgenommene Arzneimittel sowie für jede darin
+
+aufgeführte Packung ist jährlich eine Gebühr von 20 Franken zu bezahlen.
+
+4. Abschnitt:136 Selbstbehalt bei Arzneimitteln
+Art. 38a137
+1 Der
+
+Selbstbehalt beträgt 20 Prozent der die Franchise übersteigenden Kosten
+
+bei:138
+a.139 Originalpräparaten, wenn in der Spezialitätenliste damit austauschbare
 Generika aufgeführt sind, deren Höchstpreise (Art. 67 Abs. 1bis KVV) mindestens 20 Prozent tiefer sind als der Höchstpreis des entsprechenden Originalpräparates;
 b.
 
-Co-Marketing-Präparaten im Sinne von Artikel 2 Buchstabe c der Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001144 über
+Co-Marketing-Präparaten im Sinne von Artikel 2 Buchstabe c der Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001140 über
 die vereinfachte Zulassung und die Meldepflicht von Arzneimitteln
 (VAZV), die einem Originalpräparat gemäss Buchstabe a entsprechen.
 
 2 Verschreibt der Arzt oder die Ärztin beziehungsweise der Chiropraktor oder die
 
 Chiropraktorin aus medizinischen Gründen ausdrücklich ein Originalpräparat,
-kommt Absatz 1 nicht zur Anwendung.145
+kommt Absatz 1 nicht zur Anwendung.141
 3 Der Arzt oder die Ärztin beziehungsweise der Chiropraktor oder die Chiroprakto-
 
-rin informiert den Patienten oder die Patientin, wenn in der Spezialitätenliste mindestens ein mit dem Originalpräparat austauschbares Generikum aufgeführt ist.146
+rin informiert den Patienten oder die Patientin, wenn in der Spezialitätenliste mindestens ein mit dem Originalpräparat austauschbares Generikum aufgeführt ist.142
 
 2. Titel: Voraussetzungen der Leistungserbringung
-1. Kapitel:147 …
+1. Kapitel:143 …
 Art. 39
 
-2. Kapitel: Schulen für Chiropraktik
-Art. 40148
-Die nach Artikel 44 Absatz 1 Buchstabe a KVV anerkannten Schulen für Chiropraktik werden in Artikel 1 der Verordnung des EDI vom 20. August 2007149 über die
-anerkannten Studiengänge für Chiropraktik ausländischer universitärer Hochschulen
-bestimmt.
+136
+137
+138
+139
+140
 
+141
+142
 143
-144
 
-145
-146
-147
-148
-149
+40
 
+Eingefügt durch Ziff. I der V des EDI vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2006 23).
+Siehe die SchlB Änd. 12.12.2005 am Ende dieses Textes.
+Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2005 (AS 2006 21).
 Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2005 (AS 2006 21).
 [AS 2001 3469. AS 2006 3623 Art. 43]. Siehe heute: die V des Schweizerischen Heilmittelinstituts vom 22. Juni 2006 über die vereinfachte Zulassung von Arzneimitteln und
 die Zulassung von Arzneimitteln im Meldeverfahren (SR 812.212.23).
 Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2005 (AS 2006 21).
 Fassung gemäss Ziff. I der V des EDI vom 12. Dez. 2005 (AS 2006 21).
 Aufgehoben durch Ziff. I der V vom 2. Juli 2002 (AS 2002 3013).
-Fassung gemäss Art. 2 der V des EDI vom 20. Aug. 2007 über die anerkannten
-Studiengänge für Chiropraktik ausländischer universitärer Hochschulen (SR 811.115.4).
-SR 811.115.4
 
-41
+Krankenpflege-Leistungsverordnung
 
 832.112.31
 
-Krankenversicherung
+2. Kapitel: Schulen für Chiropraktik
+Art. 40144
+Die nach Artikel 44 Absatz 1 Buchstabe a KVV anerkannten Schulen für Chiropraktik werden in Artikel 1 der Verordnung des EDI vom 20. August 2007145 über die
+anerkannten Studiengänge für Chiropraktik ausländischer universitärer Hochschulen
+bestimmt.
 
-3. Kapitel:150 …
+3. Kapitel:146 …
 Art. 41
 
 4. Kapitel: Laboratorien
@@ -2658,10 +2646,29 @@ Diplom.
 vom Schweizerischen Verband der Leiter medizinisch-analytischer Laboratorien
 (FAMH) anerkannte Weiterbildung in Hämatologie, klinischer Chemie, klinischer
 Immunologie und medizinischer Mikrobiologie. Das Eidgenössische Departement
-des Innern entscheidet über die Gleichwertigkeit einer Weiterbildung, die den Regelungen der FAMH nicht entspricht.151
-4 …152
+des Innern entscheidet über die Gleichwertigkeit einer Weiterbildung, die den Regelungen der FAMH nicht entspricht.147
+4 …148
 
-Art. 43153
+144
+145
+146
+147
+148
+
+Fassung gemäss Art. 2 der V des EDI vom 20. Aug. 2007 über die anerkannten
+Studiengänge für Chiropraktik ausländischer universitärer Hochschulen (SR 811.115.4).
+SR 811.115.4
+Aufgehoben durch Ziff. I der V des EDI vom 29. Juni 1999 (AS 1999 2517).
+Fassung gemäss Ziff. I der V des EDI vom 17. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5283).
+Aufgehoben durch Ziff. I der V des EDI vom 4. April 2007 (AS 2007 1367).
+
+41
+
+832.112.31
+Art. 43149
+
+Krankenversicherung
 
 Weitergehende Anforderungen im Bereich der medizinischen
 Genetik
@@ -2669,10 +2676,6 @@ Genetik
 1 Analysen des Kapitels Genetik der Analysenliste dürfen nur in Laboratorien durch-
 
 geführt werden:
-
-150
-151
-
 a.
 
 deren Leiter oder Leiterin sich über eine für die Leitung eines Laboratoriums
@@ -2684,27 +2687,13 @@ Krankheit) ausweist;
 b.
 
 die für die entsprechenden Untersuchungen über eine Bewilligung des BAG
-zur Durchführung genetischer Untersuchungen beim Menschen verfügen.154
-
-Aufgehoben durch Ziff. I der V des EDI vom 29. Juni 1999 (AS 1999 2517).
-Fassung gemäss Ziff. I der V des EDI vom 17. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5283).
-152 Aufgehoben durch Ziff. I der V des EDI vom 4. April 2007 (AS 2007 1367).
-153 Fassung gemäss Ziff. I der V des EDI vom 17. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5283).
-154 Fassung gemäss Ziff. I der V des EDI vom 4. April 2007 (AS 2007 1367).
-
-42
-
-Krankenpflege-Leistungsverordnung
-
-832.112.31
+zur Durchführung genetischer Untersuchungen beim Menschen verfügen.150
 
 2 Einzelne Analysen des Kapitels Genetik der Analysenliste dürfen auch in Labo-
 
 ratorien durchgeführt werden, deren Leiter oder Leiterin sich über eine von der
 FAMH anerkannte oder vom Eidgenössischen Departement des Innern als gleichwertig anerkannte Weiterbildung ausweist, welche die medizinische Genetik einschliesst. Die Anforderungen an die Weiterbildung für die einzelnen Analysen sind
-in der Analysenliste festgelegt (Suffix).155
+in der Analysenliste festgelegt (Suffix).151
 
 3. Titel: Schlussbestimmungen
 Art. 44
@@ -2712,106 +2701,102 @@ Art. 44
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
+
+149
+150
+151
+152
+153
+154
+155
+
+42
+
 a.
 
-die Verordnung 2 des EDI vom 16. Februar 1965156 über die Krankenversicherung betreffend die Beiträge der Versicherungsträger an die Kosten der
+die Verordnung 2 des EDI vom 16. Februar 1965152 über die Krankenversicherung betreffend die Beiträge der Versicherungsträger an die Kosten der
 zur Erkennung und Behandlung der Tuberkulose notwendigen Massnahmen;
 
 b.
 
-die Verordnung 3 des EDI vom 5. Mai 1965157 über die Krankenversicherung betreffend die Geltendmachung der Bundesbeiträge an die Krankenpflege Invalider;
+die Verordnung 3 des EDI vom 5. Mai 1965153 über die Krankenversicherung betreffend die Geltendmachung der Bundesbeiträge an die Krankenpflege Invalider;
 
 c.
 
-die Verordnung 4 des EDI vom 30. Juli 1965158 über die Krankenversicherung betreffend die Anerkennung und Überwachung von Präventorien zur
+die Verordnung 4 des EDI vom 30. Juli 1965154 über die Krankenversicherung betreffend die Anerkennung und Überwachung von Präventorien zur
 Aufnahme Minderjähriger;
 
 d.
 
-die Verordnung 6 des EDI vom 10. Dezember 1965159 über die Krankenversicherung betreffend die Anerkennung chiropraktischer Ausbildungsinstitute;
+die Verordnung 6 des EDI vom 10. Dezember 1965155 über die Krankenversicherung betreffend die Anerkennung chiropraktischer Ausbildungsinstitute;
 
-e.
-
-die Verordnung 7 des EDI vom 13. Dezember 1965160 über die Krankenversicherung betreffend die von den anerkannten Krankenkassen zu übernehmenden wissenschaftlich anerkannten Heilanwendungen;
-
-f.
-
-die Verordnung 8 des EDI vom 20. Dezember 1985161 über die Krankenversicherung betreffend die von der anerkannten Krankenkassen zu übernehmenden psychotherapeutischen Behandlungen;
-
-g.
-
-die Verordnung 9 des EDI vom 18. Dezember 1990162 über die Krankenversicherung über die Leistungspflicht der Krankenkassen für bestimmte diagnostische und therapeutische Massnahmen;
-
-155
-156
-157
-158
-159
-160
-
+Fassung gemäss Ziff. I der V des EDI vom 17. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5283).
+Fassung gemäss Ziff. I der V des EDI vom 4. April 2007 (AS 2007 1367).
 Siehe die SchlB Änd. 4.4.2007 am Ende dieses Textes.
 [AS 1965 127, 1970 949, 1971 1714, 1986 1487 Ziff. II]
 [AS 1965 425, 1968 1012, 1974 688, 1986 891]
 [AS 1965 613, 1986 1487 Ziff. II]
 [AS 1965 1199, 1986 1487 Ziff. II, 1988 973]
-[AS 1965 1201, 1968 798, 1971 1262, 1986 1487 Ziff. II, 1988 2012, 1993 349,
-1995 890]
-161 [AS 1986 87]
-162 [AS 1991 519, 1995 891]
 
-43
+Krankenpflege-Leistungsverordnung
 
 832.112.31
 
-Krankenversicherung
+e.
+
+die Verordnung 7 des EDI vom 13. Dezember 1965156 über die Krankenversicherung betreffend die von den anerkannten Krankenkassen zu übernehmenden wissenschaftlich anerkannten Heilanwendungen;
+
+f.
+
+die Verordnung 8 des EDI vom 20. Dezember 1985157 über die Krankenversicherung betreffend die von der anerkannten Krankenkassen zu übernehmenden psychotherapeutischen Behandlungen;
+
+g.
+
+die Verordnung 9 des EDI vom 18. Dezember 1990158 über die Krankenversicherung über die Leistungspflicht der Krankenkassen für bestimmte diagnostische und therapeutische Massnahmen;
 
 h.
 
-die Verordnung 10 des EDI vom 19. November 1968163 über die Krankenversicherung betreffend die Aufnahme von Arzneimitteln in die Spezialitätenliste;
+die Verordnung 10 des EDI vom 19. November 1968159 über die Krankenversicherung betreffend die Aufnahme von Arzneimitteln in die Spezialitätenliste;
 
 i.
 
-die Verordnung des EDI vom 28. Dezember 1989164 über die von den anerkannten Krankenkassen als Pflichtleistungen zu übernehmenden Arzneimittel;
+die Verordnung des EDI vom 28. Dezember 1989160 über die von den anerkannten Krankenkassen als Pflichtleistungen zu übernehmenden Arzneimittel;
 
 k.
 
-die Verordnung des EDI vom 23. Dezember 1988165 über die von den anerkannten Krankenkassen als Pflichtleistungen zu übernehmenden Analysen.
+die Verordnung des EDI vom 23. Dezember 1988161 über die von den anerkannten Krankenkassen als Pflichtleistungen zu übernehmenden Analysen.
 
-Art. 45166
+Art. 45162
 Art. 46
 
-Inkrafttreten167
+Inkrafttreten163
 
 1 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
-2 …168
-3 …169
+2 …164
+3 …165
 
-Schlussbestimmung der Änderung vom 17. November 2003170
+Schlussbestimmung der Änderung vom 17. November 2003166
 Laboratorien, deren Leiter oder Leiterin sich über eine von der FAMH anerkannte
 Weiterbildung ohne Einschluss der medizinischen Genetik ausweist und die vor dem
 Inkrafttreten dieser Verordnungsänderung bereits Analysen nach Artikel 43 Absatz 2
 durchgeführt haben, können diese weiterhin durchführen, sofern der Leiter oder die
-Leiterin über eine Bestätigung der FAMH über Erfahrung in medizinischer Genetik
-nach Punkt 8.4 der Übergangsbestimmungen des Reglements und Weiterbildungsprogramms zum Spezialisten für labormedizinische Analytik FAMH in der Fassung
-vom 1. März 2001 (Zusatz «inkl. DNS/RNS-Diagnostik») verfügt171.
-
-Schlussbestimmung der Änderung vom 12. Dezember 2005172
-Die Versicherer setzen die in Artikel 38a vorgesehene Selbstbehaltsregelung bis
-spätestens zum 1. April 2006 um.
-
+156
+157
+158
+159
+160
+161
+162
 163
 164
 165
 166
-167
-168
-169
-170
-171
-172
 
-44
-
+[AS 1965 1201, 1968 798, 1971 1262, 1986 1487 Ziff. II, 1988 2012, 1993 349,
+1995 890]
+[AS 1986 87]
+[AS 1991 519, 1995 891]
 [AS 1968 1496, 1986 1487]
 [AS 1990 127, 1991 959, 1994 765]
 [AS 1989 374, 1995 750 3688]
@@ -2821,23 +2806,30 @@ Fassung gemäss Ziff. I der V des EDI vom 26. Febr. 1996, in Kraft seit 1. Juni 
 Aufgehoben durch Ziff. I der V des EDI vom 15. Jan. 1996 (AS 1996 909).
 Aufgehoben durch Ziff. I der V des EDI vom 26. Febr. 1996 (AS 1996 1232).
 AS 2003 5283
-In der AS nicht veröffentlicht. Das Reglement kann beim Bundesamt für Gesundheit
-eingesehen werden.
-AS 2006 21
 
-Krankenpflege-Leistungsverordnung
+43
 
 832.112.31
 
-Schlussbestimmungen der Änderung vom 3. Juli 2006173
+Krankenversicherung
+
+Leiterin über eine Bestätigung der FAMH über Erfahrung in medizinischer Genetik
+nach Punkt 8.4 der Übergangsbestimmungen des Reglements und Weiterbildungsprogramms zum Spezialisten für labormedizinische Analytik FAMH in der Fassung
+vom 1. März 2001 (Zusatz «inkl. DNS/RNS-Diagnostik») verfügt167.
+
+Schlussbestimmung der Änderung vom 12. Dezember 2005168
+Die Versicherer setzen die in Artikel 38a vorgesehene Selbstbehaltsregelung bis
+spätestens zum 1. April 2006 um.
+
+Schlussbestimmungen der Änderung vom 3. Juli 2006169
 1 Für die Zeit vom 1. Juli bis zum 30. September 2006 erfolgt die Kostenübernahme
 
 für die Positron-Emissions-Tomographie (PET) gemäss Anhang 1 Ziffer 9.2 der
-Fassung vom 9. November 2005174.175
-2 Für psychotherapeutische Behandlungen, die vor dem Inkrafttreten dieser Änderung176 begonnen wurden, werden die Artikel 2 und 3 der Fassung vom
-29. September 1995177 angewendet.
+Fassung vom 9. November 2005170.171
+2 Für psychotherapeutische Behandlungen, die vor dem Inkrafttreten dieser Änderung172 begonnen wurden, werden die Artikel 2 und 3 der Fassung vom
+29. September 1995173 angewendet.
 
-Schlussbestimmungen zur Änderung vom 4. April 2007178
+Schlussbestimmungen zur Änderung vom 4. April 2007174
 1 Laborleiter und Laborleiterinnen, die die Anforderungen nach Artikel 42 Absatz 3
 
 nicht erfüllen und bereits nach bisherigem Recht für die Durchführung von bestimmten Spezialanalysen zugelassen waren, bleiben nach Inkrafttreten der Änderung vom
@@ -2846,10 +2838,37 @@ nicht erfüllen und bereits nach bisherigem Recht für die Durchführung von bes
 
 Gesuche wird das bisherige Recht angewendet.
 
-Schlussbestimmungen zur Änderung vom 24. September 2007179
+Schlussbestimmungen zur Änderung vom 24. September 2007175
 1 Das BAG überprüft die Fabrikabgabepreise der Originalpräparate, die zwischen
 
 dem 1. Januar 1993 und dem 31. Dezember 2002 in die Spezialitätenliste aufgenommen wurden, und der entsprechenden Generika.
+167
+168
+169
+170
+171
+172
+173
+174
+175
+
+44
+
+In der AS nicht veröffentlicht. Das Reglement kann beim Bundesamt für Gesundheit
+eingesehen werden.
+AS 2006 21
+AS 2006 2957
+AS 2006 23
+In Kraft seit 1. Juli 2006.
+Diese Änd. tritt am 1. Jan. 2007 in Kraft.
+AS 1995 4964
+AS 2007 1367
+AS 2007 4443
+
+Krankenpflege-Leistungsverordnung
+
+832.112.31
+
 2 Das Unternehmen, das ein zu überprüfendes Originalpräparat vertreibt, ermittelt
 die Fabrikabgabepreise der in der Schweiz meistverkauften Packung in Deutschland,
 Dänemark, Grossbritannien und den Niederlanden aufgrund von Regelungen der
@@ -2862,29 +2881,6 @@ keinen Preisvergleich einreichen.
 1. Oktober 2007 gültigen Fabrikabgabepreise bis zum 30. November 2007 mitteilen.
 Das BAG ermittelt den durchschnittlichen Fabrikabgabepreis anhand der geltenden
 Preise in Deutschland, Dänemark, Grossbritannien und den Niederlanden sowie den
-
-173
-174
-175
-176
-177
-178
-179
-
-AS 2006 2957
-AS 2006 23
-In Kraft seit 1. Juli 2006.
-Diese Änd. tritt am 1. Jan. 2007 in Kraft.
-AS 1995 4964
-AS 2007 1367
-AS 2007 4443
-
-45
-
-832.112.31
-
-Krankenversicherung
-
 durchschnittlichen Wechselkurs der Monate April bis September 2007 und rechnet
 diesen Preis in Schweizer Franken um.
 4 Das BAG senkt den Fabrikabgabepreis eines Originalpräparates mit Wirkung ab
@@ -2911,12 +2907,13 @@ nach Absatz 4 Buchstabe b notwendige Preisniveau zu senken.
 fest, so passt es auch die Preise der entsprechenden Generika nach den geltenden
 Bestimmungen an.
 
-46
-
-Krankenpflege-Leistungsverordnung
+45
 
 832.112.31
-Anhang 1180
+
+Krankenversicherung
+
+Anhang 1176
 (Art. 1)
 
 Vergütungspflicht der obligatorischen
@@ -2925,7 +2922,9 @@ Einleitende Bemerkungen
 Dieser Anhang stützt sich auf Artikel 1 der Krankenpflege-Leistungsverordnung. Er
 enthält keine abschliessende Aufzählung der ärztlichen Pflicht- oder Nichtpflichtleistungen. Er enthält:
 
-180
+176
+
+46
 
 –
 
@@ -2950,7 +2949,7 @@ vom 21. Nov. 2007 (AS 2007 6839), vom 26. Juni 2008 (AS 2008 3553), vom
 10. Dez. 2008 (AS 2008 6493) und vom 5. Juni 2009, in Kraft seit 1. Juli 2009
 (AS 2009 2821).
 
-47
+Krankenpflege-Leistungsverordnung
 
 832.112.31
 
@@ -3049,17 +3048,15 @@ Rehabilitation
 
 Alphabetischer Index
 
-48
-
-Krankenversicherung
+47
 
 832.112.31
-
-Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
 1
+
+Krankenversicherung
 
 Leistungspflicht
 
@@ -3124,6 +3121,8 @@ Gastroplasty)
 Ja
 Ja
 
+48
+
 In Evaluation
 a. Nach Rücksprache mit dem Vertrauensarzt oder der Vertrauensärztin.
 b. Der Patient oder die Patientin darf nicht
@@ -3152,13 +3151,11 @@ Alter.
 1.1.2007/
 1.7.2009
 
-49
-
 832.112.31
 
-Massnahmen
+Krankenpflege-Leistungsverordnung
 
-Krankenversicherung
+Massnahmen
 
 Leistungspflicht
 
@@ -3192,9 +3189,9 @@ plantation
 Spender oder der Spenderin samt der
 Behandlung allfälliger Komplikationen
 sowie die Leistungen nach Artikel 14
-Absätze 1 und 2 des Transplantationsgesetzes vom 8. Oktober 2004181 und nach
+Absätze 1 und 2 des Transplantationsgesetzes vom 8. Oktober 2004177 und nach
 Artikel 12 der Transplantationsverordnung
-vom 16. März 2007182.
+vom 16. März 2007178.
 Ausgeschlossen ist eine Haftung des
 Versicherers des Empfängers oder der
 Empfängerin beim allfälligen Tod des
@@ -3217,13 +3214,8 @@ teilnehmen.
 Nein
 Herz-Lungentransplantation
 
-181
-182
-
-50
-
-SR 810.21
-SR 810.211
+177
+178
 
 1.7.2002
 1.1.2004
@@ -3239,9 +3231,14 @@ SR 810.211
 31.8.1989/
 1.4.1994
 
+SR 810.21
+SR 810.211
+
+49
+
 832.112.31
 
-Krankenpflege-Leistungsverordnung
+Krankenversicherung
 
 Massnahmen
 
@@ -3302,16 +3299,6 @@ Zürich, Hôpital cantonal universitaire de
 Genève, sofern sie am SwissTransplantRegister teilnehmen.
 In Evaluation
 
-Allotransplantation
-der Langerhansschen
-Inseln
-Autotransplantation
-der Langerhansschen
-Inseln
-Isolierte Dünndarmtransplantation
-Leber-Dünndarmund multiviszerale
-Transplantation
-
 Nein
 
 In Evaluation
@@ -3339,6 +3326,18 @@ In Evaluation
 
 1.7.2002
 
+Allotransplantation
+der Langerhansschen
+Inseln
+Autotransplantation
+der Langerhansschen
+Inseln
+Isolierte Dünndarmtransplantation
+Leber-Dünndarmund multiviszerale
+Transplantation
+
+50
+
 1.7.2002/
 1.1.2003/
 1.1.2005/
@@ -3348,11 +3347,9 @@ In Evaluation
 
 1.1.2003
 
-51
-
 832.112.31
 
-Krankenversicherung
+Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
@@ -3432,8 +3429,6 @@ Mischinjektion mit
 Jodoformöl zur
 Arthrosebehandlung
 
-52
-
 gültig ab
 
 16.1.1969
@@ -3444,9 +3439,11 @@ gültig ab
 
 1.1.1997
 
+51
+
 832.112.31
 
-Krankenpflege-Leistungsverordnung
+Krankenversicherung
 
 Massnahmen
 
@@ -3543,19 +3540,19 @@ Nein
 
 1.4
 Urologie und Proktologie
-Uroflowmetrie (Mes- Ja
 Bei Erwachsenen.
+Uroflowmetrie (Mes- Ja
 sung des Urinflusses
 mit kurvenmässiger
 Registrierung)
 
-3.12.1981
+52
 
-53
+3.12.1981
 
 832.112.31
 
-Krankenversicherung
+Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
@@ -3579,8 +3576,7 @@ c. bei Harnsteinen des Ureters,
 falls die konservative Behandlung jeweils
 erfolglos geblieben ist und wegen der
 Lage, der Form und der Grösse des
-Steines ein Spontanabgang als unwahrscheinlich
-beurteilt wird.
+Steines ein Spontanabgang als unwahrscheinlich beurteilt wird.
 Die mit der speziellen Lagerung des
 Patienten oder der Patientin verbundenen
 erhöhten Risiken bei der Narkose erfordern eine besonders kompetente fachliche
@@ -3615,8 +3611,6 @@ Prostatektomie
 Hochenergie Transurethrale Mikrowellentherapie
 (HE-TUMT)
 
-54
-
 Nein
 Nein
 Ja
@@ -3649,11 +3643,13 @@ Nein
 
 1.1.2004
 
+53
+
 832.112.31
 
-Krankenpflege-Leistungsverordnung
-
 Massnahmen
+
+Krankenversicherung
 
 Leistungspflicht
 
@@ -3689,10 +3685,6 @@ Prostatakarzinoms
 Nein
 
 2
-
-Ja
-
-Voraussetzungen
 
 gültig ab
 
@@ -3745,17 +3737,21 @@ Allgemein
 2.1
 Ozon-Injektionstherapie
 
+54
+
+Ja
+
+Voraussetzungen
+
 Nein
 
 13.5.1976
 
-55
-
 832.112.31
 
-Massnahmen
+Krankenpflege-Leistungsverordnung
 
-Krankenversicherung
+Massnahmen
 
 Leistungspflicht
 
@@ -3790,8 +3786,6 @@ Insulintherapie mit
 einer Infusionspumpe
 
 Nein
-
-56
 
 Voraussetzungen
 
@@ -3871,9 +3865,11 @@ Zentrum oder, nach Rücksprache mit
 dem Vertrauensarzt oder der Vertrauensärztin, durch einen frei praktizierenden Facharzt oder eine frei praktizierende Fachärztin mit
 entsprechender Erfahrung.
 
+55
+
 832.112.31
 
-Krankenpflege-Leistungsverordnung
+Krankenversicherung
 
 Massnahmen
 
@@ -3885,9 +3881,9 @@ Plasmapherese
 
 Ja
 
-Ja
-
 LDL-Apherese
+
+Ja
 
 Ja
 
@@ -3895,6 +3891,8 @@ Nein
 Nein
 Hämatopoïetische
 StammzellTransplantation
+
+56
 
 Voraussetzungen
 
@@ -3955,11 +3953,9 @@ Spenders oder der Spenderin.
 1.1.2007
 1.8.2008
 
-57
-
 832.112.31
 
-Krankenversicherung
+Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
@@ -4031,8 +4027,6 @@ Nein
 
 – allogen
 
-58
-
 Ja
 
 1.1.2002/
@@ -4050,11 +4044,13 @@ bis
 
 1.1.1997
 
+57
+
 832.112.31
 
-Krankenpflege-Leistungsverordnung
-
 Massnahmen
+
+Krankenversicherung
 
 Leistungspflicht
 
@@ -4122,6 +4118,8 @@ Ja
 
 Nein
 
+58
+
 1.1.2002/
 1.1.2008
 bis
@@ -4139,13 +4137,11 @@ bis
 
 1.1.1997
 
-59
-
 832.112.31
 
-Massnahmen
+Krankenpflege-Leistungsverordnung
 
-Krankenversicherung
+Massnahmen
 
 Leistungspflicht
 
@@ -4182,6 +4178,7 @@ Multiple-Sleep
 Latency-Test
 
 Nein
+Ja
 
 Maintenance-ofWakefulness-Test
 
@@ -4203,10 +4200,6 @@ Photodynamische
 Behandlung mit
 Methyl-Ester der
 Aminolaevulinsäure
-
-Ja
-
-60
 
 Ja
 
@@ -4248,11 +4241,13 @@ Patienten oder Patientinnen mit aktinischer Keratose, basozellularen Karzinomen,
 
 1.7.2002
 
+59
+
 832.112.31
 
-Krankenpflege-Leistungsverordnung
-
 Massnahmen
+
+Krankenversicherung
 
 Leistungspflicht
 
@@ -4270,8 +4265,6 @@ Ja
 Nein
 
 Voraussetzungen
-
-gültig ab
 
 1.1.2004
 
@@ -4328,6 +4321,10 @@ Nein
 In Evaluation
 LaserRevaskularisation
 
+60
+
+gültig ab
+
 1.1.2004/
 1.1.2006
 
@@ -4348,13 +4345,11 @@ LaserRevaskularisation
 
 1.1.2000
 
-61
-
 832.112.31
 
-Massnahmen
+Krankenpflege-Leistungsverordnung
 
-Krankenversicherung
+Massnahmen
 
 Leistungspflicht
 
@@ -4420,8 +4415,6 @@ perkutaner Elektrode stattgefunden hat.
 Der Wechsel des Pulsgenerators gehört
 zur Pflichtleistung.
 
-62
-
 1.1.2003
 1.1.2005
 
@@ -4432,9 +4425,11 @@ zur Pflichtleistung.
 21.4.1983/
 1.3.1995
 
+61
+
 832.112.31
 
-Krankenpflege-Leistungsverordnung
+Krankenversicherung
 
 Massnahmen
 
@@ -4468,8 +4463,7 @@ Neuroradiologie).
 Etablierte Diagnose eines nicht parkinsonschen Tremors, Progredienz der Symptome über mindestens 2 Jahre; ungenügende
 Symptomkontrolle durch medikamentöse
 Behandlung. Abklärung und Durchführung in spezialisierten Zentren, die über
-die
-nötigen Infrastrukturen verfügen
+die nötigen Infrastrukturen verfügen
 (funktionelle Neurochirurgie, Neurologie,
 neurologische Elektrophysiologie, Neuroradiologie).
 Wendet der Patient oder die Patientin
@@ -4487,8 +4481,7 @@ gegeben bei:
 – Schmerzen, die von einem Neurom
 ausgehen, wie z. B. durch Druck
 auslösbare lokalisierte Schmerzen
-im
-Bereiche von Amputationsstümpfen
+im Bereiche von Amputationsstümpfen
 
 1.3.1995
 
@@ -4511,9 +4504,10 @@ chronischen, therapieresistenten, nicht
 parkinsonschen
 Tremors
 Transkutane
+Ja
 elektrische Nervenstimulation (TENS)
 
-Ja
+62
 
 1.7.2000
 
@@ -4521,13 +4515,11 @@ Ja
 
 23.8.1984
 
-63
-
 832.112.31
 
-Massnahmen
+Krankenpflege-Leistungsverordnung
 
-Krankenversicherung
+Massnahmen
 
 Leistungspflicht
 
@@ -4548,8 +4540,6 @@ Resektive kurative
 der Epilepsie
 
 Ja
-
-64
 
 Voraussetzungen
 
@@ -4590,9 +4580,11 @@ Neuropsychologie sowie über die
 chirurgisch-therapeutische Erfahrung
 und adäquate Nachbehandlungsmöglichkeiten verfügt
 
+63
+
 832.112.31
 
-Krankenpflege-Leistungsverordnung
+Krankenversicherung
 
 Massnahmen
 
@@ -4653,6 +4645,8 @@ oder Knochentransplantat
 
 Nein
 
+64
+
 Nein
 
 Ja
@@ -4680,11 +4674,9 @@ Wirbelsäule
 1.7.2002/
 1.1.2004
 
-65
-
 832.112.31
 
-Krankenversicherung
+Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
@@ -4745,8 +4737,6 @@ Die Leistungserbringer führen ein nationales Register, das durch das Institut f
 evaluative Forschung in der orthopädischen Chirurgie der Universität Bern
 betreut wird.
 
-66
-
 1.1.2007/
 1.1.2008/
 1.1.2009/
@@ -4754,9 +4744,11 @@ betreut wird.
 bis
 31.12.2010
 
+65
+
 832.112.31
 
-Krankenpflege-Leistungsverordnung
+Krankenversicherung
 
 Massnahmen
 
@@ -4815,6 +4807,8 @@ Isolierte Extremitäten- Ja
 Perfusion in Hyperthermie mit TumorNecrosis-Factor
 (TNF)
 
+66
+
 25.3.1971
 
 12.5.1977
@@ -4839,9 +4833,9 @@ unter Vollnarkose und kontinuierlicher
 Überwachung mittels Swan-Ganz-Katheter
 durchgeführt werden.
 
-67
-
 832.112.31
+
+Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
@@ -4849,8 +4843,6 @@ Aktive spezifische
 Immuntherapie zur
 adjuvanten Behandlung des Kolonkarzinoms im Stadium II
 Low-dose-rateBrachytherapie
-
-Krankenversicherung
 
 Leistungspflicht
 
@@ -4907,8 +4899,6 @@ Sterilität
 In-Vitro-Fertilisation Nein
 und Embryotransfer
 
-68
-
 1.7.2002/
 1.1.2005/
 1.1.2009
@@ -4922,11 +4912,13 @@ bis
 28.8.1986/
 1.4.1994
 
+67
+
 832.112.31
 
-Krankenpflege-Leistungsverordnung
-
 Massnahmen
+
+Krankenversicherung
 
 Leistungspflicht
 
@@ -4985,6 +4977,8 @@ der Frau für die Kosten der Sterilisation
 des Ehemannes aufzukommen.
 1.1.1993
 
+68
+
 Ja
 
 Bei therapieresistenten funktionellen
@@ -5019,19 +5013,16 @@ Ja
 
 Gemäss den Richtlinien der
 Schweizerischen Gesellschaft für
-Senologie vom 2. November 2001.
+Senologie vom 2. April 2009.
 
 1.7.2002/
 1.1.2008/
-1.1.2009
-bis
-31.7.2009
-
-69
+1.1.2007/
+1.7.2009
 
 832.112.31
 
-Krankenversicherung
+Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
@@ -5093,20 +5084,20 @@ vom 13.4.2007;
 b. ärztlich geleitete Gruppenprogramme, zertifiziert durch die gemeinsame Kommission der SGP und
 des akj.
 
-70
-
 1.1.2008/
 1.7.2009
 bis
 31.12.2013
 
-832.112.31
+69
 
-Krankenpflege-Leistungsverordnung
+832.112.31
 
 Massnahmen
 
 Spiel- und Maltherapie bei Kindern
+
+Krankenversicherung
 
 Leistungspflicht
 
@@ -5151,6 +5142,8 @@ acuminata
 – Keloid
 Klimatherapie am
 Toten Meer
+
+70
 
 Ja
 
@@ -5215,13 +5208,11 @@ In Evaluation
 1.1.1997/
 1.1.2001
 
-71
-
 832.112.31
 
-Massnahmen
+Krankenpflege-Leistungsverordnung
 
-Krankenversicherung
+Massnahmen
 
 Leistungspflicht
 
@@ -5255,8 +5246,6 @@ Laser oder chirurgisch)
 
 Refraktive Korrektur
 mittels Intraokularlinse
-
-72
 
 Voraussetzungen
 
@@ -5316,9 +5305,11 @@ Vertrauensarztes oder der Vertrauensärztin.
 
 Ja
 
+71
+
 832.112.31
 
-Krankenpflege-Leistungsverordnung
+Krankenversicherung
 
 Massnahmen
 
@@ -5331,8 +5322,6 @@ Therapie der Makuladegeneration mit
 Verteporfin
 
 Ja
-
-Voraussetzungen
 
 gültig ab
 
@@ -5382,6 +5371,11 @@ Hornhaut bei Keratokonus
 Keratokonusbehandlung mittels intrastromaler Ringe
 
 Nein
+
+72
+
+Voraussetzungen
+
 Ja
 
 1.1.2003/
@@ -5416,13 +5410,11 @@ Ophthalmologie).
 
 1.8.2007
 
-73
-
 832.112.31
 
-Massnahmen
+Krankenpflege-Leistungsverordnung
 
-Krankenversicherung
+Massnahmen
 
 Leistungspflicht
 
@@ -5481,8 +5473,6 @@ Ohr
 Beschwerden, ungenügendem Halt oder
 ungenügender Funktion.
 
-74
-
 gültig ab
 
 23.3.1972
@@ -5500,9 +5490,11 @@ gültig ab
 
 1.1.1996
 
+73
+
 832.112.31
 
-Krankenpflege-Leistungsverordnung
+Krankenversicherung
 
 Massnahmen
 
@@ -5539,6 +5531,8 @@ Ja
 – stationär
 Substitutionsbehandlung bei
 Opiatabhängigkeit
+
+74
 
 Ja
 Ja
@@ -5584,17 +5578,17 @@ Swissmedic genehmigten therapeutischen Gruppe (IT) aufgeführt sein.
 3. Die Substitutionsbehandlung umfasst
 die folgenden Leistungen:
 
-75
-
 832.112.31
 
-Massnahmen
+Krankenpflege-Leistungsverordnung
 
-Krankenversicherung
+Massnahmen
 
 Leistungspflicht
 
 Voraussetzungen
+
+gültig ab
 
 a. ärztliche Leistungen:
 – Eintrittsuntersuchung inkl. Suchtanamnese, Psycho- und
@@ -5641,15 +5635,13 @@ Behörde
 – Berichterstattung an den verantwortlichen Arzt oder die verantwortliche Ärztin
 – Beratung
 
-76
-
-gültig ab
+75
 
 832.112.31
 
-Krankenpflege-Leistungsverordnung
-
 Massnahmen
+
+Krankenversicherung
 
 Leistungspflicht
 
@@ -5702,7 +5694,6 @@ Nein
 
 Nein
 
-1.1.2001
 In Evaluation
 
 Nein
@@ -5741,7 +5732,12 @@ Knochendensitometrie
 RöntgenAbsorptiometrie
 (DEXA)
 
-Keine Routineuntersuchungen (Screening).
+76
+
+1.1.2001
+
+Keine Routineuntersuchungen
+(Screening).
 
 15.11.1979
 
@@ -5760,9 +5756,9 @@ ulcerosa)
 
 1.1.1999
 
-77
-
 832.112.31
+
+Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
@@ -5779,8 +5775,6 @@ Methoden:
 – Knochenformationsmarker
 Mammographie
 
-Krankenversicherung
-
 Leistungspflicht
 
 Nein
@@ -5794,6 +5788,8 @@ nur in einer Körperregion übernommen.
 Spätere DEXA-Untersuchungen werden
 nur übernommen, wenn eine medikamentöse Behandlung erfolgt, und höchstens
 jedes zweite Jahr.
+
+1.3.1995
 
 1.3.1995
 
@@ -5847,10 +5843,6 @@ Koronaranatomie wie z.B. nach
 einer Revaskularisation, oder bei
 Verdacht auf Mikrozirkulationsstörung.
 
-78
-
-1.3.1995
-
 1.1.2003/
 1.8.2006
 1.1.2003/
@@ -5872,13 +5864,15 @@ Verdacht auf Mikrozirkulationsstörung.
 1.8.2006/
 1.1.2007
 
-832.112.31
+77
 
-Krankenpflege-Leistungsverordnung
+832.112.31
 
 Massnahmen
 
 MagnetEnzephalographie
+
+Krankenversicherung
 
 Leistungspflicht
 
@@ -5950,13 +5944,13 @@ Indikationen:
 Knife)
 oder Kraniopharyngeomen
 
-79
+78
 
 832.112.31
 
-Massnahmen
+Krankenpflege-Leistungsverordnung
 
-Krankenversicherung
+Massnahmen
 
 Leistungspflicht
 
@@ -5982,8 +5976,6 @@ und inoperabler
 Lebermetastasen
 
 Ja
-
-80
 
 – nicht radikal operable Hypophysenadenome oder Kraniopharyngeome
 – arterio-venöse Missbildungen
@@ -6055,9 +6047,11 @@ und Ärzte (FMH) anerkannt ist.
 1.1.2005/
 1.7.2005
 
+79
+
 832.112.31
 
-Krankenpflege-Leistungsverordnung
+Krankenversicherung
 
 Massnahmen
 
@@ -6091,8 +6085,6 @@ Patienten und Patientinnen mit HerzKreislauferkrankungen oder Diabetes
 Ja
 
 Voraussetzungen
-
-gültig ab
 
 1.7.1999/
 1.1.2005/
@@ -6132,7 +6124,13 @@ sonst guter Lebenserwartung
 Ventrikelfunktion
 – Patienten und Patientinnen mit symptomatischer peripherer arterieller Verschlusskrankheit (PAVK), ab Stadium
 IIa nach Fontaine
-– Patienten und Patientinnen mit Diabetes mellitus Typ II (Limitation: höchstens einmal in drei Jahren).
+– Patienten und Patientinnen mit
+Diabetes mellitus Typ II (Limitation:
+höchstens einmal in drei Jahren).
+
+80
+
+gültig ab
 
 1.1.2003
 
@@ -6143,18 +6141,14 @@ IIa nach Fontaine
 1.1.2009/
 1.7.2009
 
-81
-
 832.112.31
+
+Krankenpflege-Leistungsverordnung
 
 Massnahmen
 
 Pulmonale
 Rehabilitation
-
-82
-
-Krankenversicherung
 
 Leistungspflicht
 
@@ -6202,17 +6196,17 @@ Der Leiter oder die Leiterin des Programms muss durch die Schweizerische
 Gesellschaft für Pneumologie, Kommission für Pulmonale Rehabilitation und
 Patientenschulung, zertifiziert sein.
 
+81
+
 832.112.31
 
-Krankenpflege-Leistungsverordnung
-
 Massnahmen
+
+Krankenversicherung
 
 Leistungspflicht
 
 Voraussetzungen
-
-gültig ab
 
 Kostenübernahme maximal 1 mal pro
 Jahr.
@@ -6221,51 +6215,58 @@ besondere Gutsprache des Versicherers
 und mit ausdrücklicher Bewilligung des
 Vertrauensarztes oder der Vertrauensärztin.
 
+82
+
+gültig ab
+
+Krankenpflege-Leistungsverordnung
+
+832.112.31
+Anhang 2179
+(Art. 20)
+
+Mittel- und Gegenstände-Liste
+
+179
+
+In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 1. Juli 2009
+(siehe AS 2009 2821 Ziff. II Abs. 2).
+
 83
 
 832.112.31
 
 Krankenversicherung
 
-Anhang 2183
-(Art. 20)
-
-Mittel- und Gegenstände-Liste
-
-183
-
-84
-
-In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 1. Juli 2009
-(siehe AS 2009 2821 Ziff. II Abs. 2).
-
-Krankenpflege-Leistungsverordnung
-
-832.112.31
-Anhang 3184
+Anhang 3180
 (Art. 28)
 
 Analysenliste
 
-184
+180
+
+84
 
 In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 1. Juli 2009
 (siehe AS 2009 1669 3137).
+
+Krankenpflege-Leistungsverordnung
+
+832.112.31
+Anhang 4181
+(Art. 29)
+
+Arzneimittelliste mit Tarif
+
+181
+
+In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 1. Juli 2005
+(siehe AS 2005 2875 Ziff. II Abs. 2).
 
 85
 
 832.112.31
 
-Krankenversicherung
-
-Anhang 4185
-(Art. 29)
-
-Arzneimittelliste mit Tarif
-
-185
-
 86
 
-In der AS nicht veröffentlicht. Diese Liste gilt in der Fassung vom 1. Juli 2005
-(siehe AS 2005 2875 Ziff. II Abs. 2).
+Krankenversicherung
