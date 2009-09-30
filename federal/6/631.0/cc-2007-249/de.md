@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/249"
 title: "Zollgesetz vom 18. März 2005 (ZG)"
 short: "ZG"
 lang: "de"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20090201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20090201-de-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/249/20091001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-249-20091001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 
 Zollgesetz
 (ZG)
-vom 18. März 2005 (Stand am 1. Februar 2009)
+vom 18. März 2005 (Stand am 1. Oktober 2009)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 57 Absatz 2, 101, 121 Absatz 1 und 133 der
@@ -472,7 +472,8 @@ anwendbar ist, wenn:
 a.
 
 die Zollanmeldung eine ungenügende oder zweideutige Bezeichnung der
-Ware enthält und es nicht möglich ist, die Zollanmeldung berichtigen zu lassen; oder
+Ware enthält und es nicht möglich ist, die Zollanmeldung berichtigen zu
+lassen; oder
 
 b.
 
@@ -553,10 +554,12 @@ Art. 23
 
 Zollüberwachung und Zollprüfung
 
-1 Waren, die ins Zollgebiet verbracht werden, unterliegen vom Zeitpunkt des Ver-
+1 Waren,
 
-bringens an bis zur Wiederausfuhr oder zur Überführung in den zollrechtlich freien
-Verkehr der Zollüberwachung und der Zollprüfung.
+die ins Zollgebiet verbracht werden, unterliegen vom Zeitpunkt des
+Verbringens an bis zur Wiederausfuhr oder zur Überführung in den zollrechtlich
+freien Verkehr der Zollüberwachung und der Zollprüfung.
+
 2 Die Zollüberwachung umfasst allgemeine Massnahmen der Zollverwaltung, um die
 
 Einhaltung des Zollrechts und der nichtzollrechtlichen Erlasse des Bundes zu gewährleisten.
@@ -1532,6 +1535,7 @@ b.
 
 vorschreiben, dass bestimmte Risikogüter in besonderen Räumlichkeiten
 gelagert werden.
+
 21
 
 631.0
@@ -1838,7 +1842,8 @@ Rechte und Pflichten der Bürgin oder des Bürgen
 1 Bezahlt die Bürgin oder der Bürge die Zollforderung, so stellt die Zollverwaltung
 
 auf Verlangen ihr oder ihm eine Bescheinigung aus, die als Grundlage für den
-Rückgriff auf die Zollschuldnerin oder den Zollschuldner und als definitiver Rechtsöffnungstitel dient.
+Rückgriff auf die Zollschuldnerin oder den Zollschuldner und als definitiver
+Rechtsöffnungstitel dient.
 2 Die Waren, bezüglich deren die verbürgte Zollforderung entstanden ist und die sich
 im Gewahrsam der Zollverwaltung befinden, werden der Bürgin oder dem Bürgen
 gegen Bezahlung der Zollforderung ausgehändigt.
@@ -2131,12 +2136,40 @@ und die Zollstellen.
 
 Art. 92
 
-Einsätze im Rahmen internationaler Massnahmen
+Internationale Massnahmen13
 
 1 Die Zollverwaltung kann im Rahmen internationaler Massnahmen bei Einsätzen im
 
 Ausland mitwirken.
 2 Für das Personal der Zollverwaltung sind solche Einsätze freiwillig.
+3 Im Rahmen internationaler Massnahmen kann die Zollverwaltung ausländischen
+
+Staaten auch Material zur Überwachung der Zollgrenze zur Verfügung stellen.14
+4 Der Bundesrat kann völkerrechtliche Zusammenarbeitsverträge über den Einsatz
+von Personal der Zollverwaltung in der Europäischen Agentur für die operative
+Zusammenarbeit an den Aussengrenzen abschliessen.15
+
+13
+
+14
+
+15
+
+30
+
+Fassung gemäss Art. 3 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der Europäischen Gemeinschaft
+betreffend die Übernahme der Verordnung zur Errichtung von FRONTEX und der
+RABIT-Verordnung (AS 2009 4583 4585; BBl 2008 1455).
+Eingefügt durch Art. 3 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der Europäischen Gemeinschaft
+betreffend die Übernahme der Verordnung zur Errichtung von FRONTEX und der
+RABIT-Verordnung (AS 2009 4583 4585; BBl 2008 1455).
+Eingefügt durch Art. 3 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der Europäischen Gemeinschaft
+betreffend die Übernahme der Verordnung zur Errichtung von FRONTEX und der
+RABIT-Verordnung (AS 2009 4583 4585; BBl 2008 1455).
+
+631.0
+
+Zollgesetz
 
 Art. 93
 
@@ -2162,14 +2195,9 @@ Nichtzollrechtliche Aufgaben
 1 Die Zollverwaltung wirkt beim Vollzug nichtzollrechtlicher Erlasse des Bundes mit,
 
 soweit die betreffenden Erlasse dies vorsehen.
-30
-
-631.0
-
-Zollgesetz
-
 1bis Im Rahmen ihrer Aufgaben unterstützt sie die Bekämpfung der Geldwäscherei
-und der Terrorismusfinanzierung.13
+
+und der Terrorismusfinanzierung.16
 2 Sind Abgaben zweckgebunden, so zieht die Zollverwaltung ihre Erhebungskosten
 
 vom Rohertrag ab.
@@ -2197,6 +2225,18 @@ Kostenübernahme ab.
 3 Es kann den Abschluss von Vereinbarungen nach Absatz 2 der Zollverwaltung
 
 übertragen.
+
+16
+
+Eingefügt durch Ziff. I 5 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
+(AS 2009 361 367; BBl 2007 6269).
+
+31
+
+631.0
+
+Zollordnung im Allgemeinen
+
 Art. 98
 
 Aufgabenübertragung durch den Bundesrat
@@ -2219,19 +2259,6 @@ Allgemeine Befugnisse
 um den ordnungsgemässen Verkehr von Personen und Waren über die Zollgrenze zu
 gewährleisten und um zur inneren Sicherheit des Landes und zum Schutz der
 Bevölkerung beizutragen, namentlich befugt:
-
-13
-
-Eingefügt durch Ziff. I 5 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten
-Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009
-(AS 2009 361 367; BBl 2007 6269).
-
-31
-
-631.0
-
-Zollordnung im Allgemeinen
-
 a.
 
 den Verkehr von Personen zu kontrollieren, namentlich:
@@ -2257,11 +2284,11 @@ den Grenzraum zu überwachen.
 
 1bis Soweit das vorliegende Gesetz keine besonderen Bestimmungen enthält, ist das
 
-Zwangsanwendungsgesetz vom 20. März 200814 anwendbar.15
+Zwangsanwendungsgesetz vom 20. März 200817 anwendbar.18
 2 Die Zollverwaltung bezeichnet im Einzelnen das Personal, das polizeilichen Zwang
 
 und polizeiliche Massnahmen anwenden darf und dem die Befugnisse nach den
-Artikeln 101–105 im Einzelnen zustehen.16
+Artikeln 101–105 im Einzelnen zustehen.19
 Art. 101
 
 Anhalten und Abtasten
@@ -2271,6 +2298,22 @@ Anhalten und Abtasten
 Annahme rechtfertigen, dass sie sachdienliche Angaben für die Erfüllung einer der
 Zollverwaltung obliegenden Aufgabe machen kann.
 2 Eine Person darf abgetastet werden, wenn:
+
+17
+18
+19
+
+32
+
+SR 364
+Eingefügt durch Anhang Ziff. 5 des Zwangsanwendungsgesetzes vom 20. März 2008,
+in Kraft seit 1. Jan. 2009 (SR 364).
+Fassung gemäss Anhang Ziff. 5 des Zwangsanwendungsgesetzes vom 20. März 2008,
+in Kraft seit 1. Jan. 2009 (SR 364).
+
+631.0
+
+Zollgesetz
 
 a.
 
@@ -2305,22 +2348,6 @@ Aufschub duldet.
 3 Die körperliche Untersuchung darf nur von einer Ärztin oder einem Arzt vor-
 
 genommen werden.
-14
-15
-16
-
-32
-
-SR 364
-Eingefügt durch Anhang Ziff. 5 des Zwangsanwendungsgesetzes vom 20. März 2008,
-in Kraft seit 1. Jan. 2009 (SR 364).
-Fassung gemäss Anhang Ziff. 5 des Zwangsanwendungsgesetzes vom 20. März 2008,
-in Kraft seit 1. Jan. 2009 (SR 364).
-
-631.0
-
-Zollgesetz
-
 Art. 103
 
 Festhalten der Identität einer Person
@@ -2366,9 +2393,15 @@ Zollverwaltung darf eine Person, die begangener Widerhandlungen oder
 möglicherweise bevorstehender schwerer Widerhandlungen verdächtigt wird, zur
 Kontrolle abführen. Sie kann der zuständigen Behörde Anzeige erstatten.
 
+33
+
+631.0
+
+Zollordnung im Allgemeinen
+
 2 Bei Gefahr im Verzug oder im Falle von Widerstand darf die Zollverwaltung die
 
-abgeführte Person nach Artikel 19 VStrR17 vorläufig festnehmen.
+abgeführte Person nach Artikel 19 VStrR20 vorläufig festnehmen.
 3 Sie
 
 führt die vorläufig festgenommene Person unverzüglich der zuständigen
@@ -2379,7 +2412,7 @@ Waffentragen und Waffengebrauch
 
 1 Das Personal des Grenzwachtkorps darf Waffen nach Artikel 4 Absatz 1 des Waffen-
 
-gesetzes vom 20. Juni 199718 oder andere Selbstverteidigungs- und Zwangsmittel,
+gesetzes vom 20. Juni 199721 oder andere Selbstverteidigungs- und Zwangsmittel,
 deren es zur Erfüllung seines Auftrags bedarf, einsetzen:
 a.
 
@@ -2397,40 +2430,28 @@ Rechtsgüter dies rechtfertigen.
 2 Der Bundesrat regelt:
 
 a.
-
-17
-18
+b.
 
 inwieweit das übrige Personal der Zollverwaltung Waffen oder andere
 Selbstverteidigungs- und Zwangsmittel tragen und einsetzen darf;
-
-SR 313.0
-SR 514.54
-
-33
-
-631.0
-
-Zollordnung im Allgemeinen
-
-b.
-
 den Gebrauch der Waffe und der übrigen Selbstverteidigungs- und Zwangsmittel im Einzelnen.
 
 Art. 107
 
 Durchsuchen von Grundstücken, Einfriedungen und Bauten
 
-1 Das Personal der Zollverwaltung darf zu Kontrollzwecken im Grenzraum Grund-
+1 Das
 
-stücke durchsuchen.
+Personal der Zollverwaltung darf zu Kontrollzwecken im Grenzraum
+Grundstücke durchsuchen.
+
 2 Zu Kontrollzwecken darf es auch Einfriedungen und Bauten, die an das Ufer eines
 
 Grenzgewässers anstossen, mit Ausnahme von Wohnungen, durchsuchen.
 3 Für das Durchsuchen von Wohnungen und anderen Räumen sowie von unmittelbar
 
 zu einem Haus gehörenden umfriedeten Liegenschaften oder von Bauten gelten die
-Voraussetzungen nach Artikel 48 VStrR19.
+Voraussetzungen nach Artikel 48 VStrR22.
 Art. 108
 
 Einsatz von Bildaufnahme-, Bildaufzeichnungs- und anderen
@@ -2441,7 +2462,21 @@ Einsatz von Bildaufnahme-, Bildaufzeichnungs- und anderen
 Zollverwaltung kann automatische Bildaufnahme- und Bildaufzeichnungsgeräte sowie andere Überwachungsgeräte einsetzen:
 a.
 
+20
+21
+22
+
+34
+
 um unerlaubte Grenzübertritte oder Gefahren für die Sicherheit im grenzüberschreitenden Verkehr frühzeitig zu erkennen;
+
+SR 313.0
+SR 514.54
+SR 313.0
+
+631.0
+
+Zollgesetz
 
 b.
 
@@ -2471,16 +2506,6 @@ Informationssysteme der Zollverwaltung
 
 Personendaten und Persönlichkeitsprofile, bearbeiten, sofern dies für den Vollzug der
 von ihr anzuwendenden Erlasse notwendig ist.
-19
-
-34
-
-SR 313.0
-
-631.0
-
-Zollgesetz
-
 2 Sie darf Informationssysteme führen, namentlich betreffend:
 
 a.
@@ -2535,6 +2560,12 @@ d.
 
 die Berechtigung zum Bearbeiten der Daten;
 
+35
+
+631.0
+
+Zollordnung im Allgemeinen
+
 e.
 
 die Dauer des Aufbewahrens der Daten;
@@ -2566,13 +2597,6 @@ mit öffentlich-rechtlichen Aufgaben des Bundes betrauten Organisationen oder
 Personen des öffentlichen oder des privaten Rechts (inländische Behörden) Daten
 sowie Feststellungen, die das Zollpersonal bei der Ausübung seines Dienstes gemacht
 hat, bekannt geben, sofern dies für den Vollzug der von diesen Behörden anzuwendenden Erlasse notwendig ist.
-
-35
-
-631.0
-
-Zollordnung im Allgemeinen
-
 2 Es
 
 dürfen namentlich folgende Daten und Datenverbindungen, einschliesslich
@@ -2617,6 +2641,13 @@ Daten ausschliesslich im Sinne ihres Auftrags verwenden.
 
 im Abrufverfahren zugänglich machen, sofern die Daten für den Vollzug der von
 diesen Behörden anzuwendenden Erlasse notwendig sind:
+
+36
+
+631.0
+
+Zollgesetz
+
 a.
 
 Daten von Zollanmeldungen: den inländischen Behörden;
@@ -2637,7 +2668,7 @@ bekanntgabe.
 6 Die bekannt gegebenen Daten sind ausschliesslich zweckkonform zu verwenden.
 
 Sie dürfen ohne Zustimmung der Zollverwaltung nicht an Dritte weitergeleitet
-werden. Artikel 6 Absatz 1 des Bundesgesetzes vom 19. Juni 1992 20 über den
+werden. Artikel 6 Absatz 1 des Bundesgesetzes vom 19. Juni 1992 23 über den
 Datenschutz bleibt vorbehalten.
 Art. 113
 
@@ -2646,16 +2677,6 @@ Datenbekanntgabe an ausländische Behörden
 Die Zollverwaltung darf Behörden anderer Staaten sowie supranationaler und internationaler Organisationen (ausländische Behörden) Daten, einschliesslich besonders
 schützenswerter Personendaten und Persönlichkeitsprofile, im Einzelfall oder im
 Abrufverfahren nur bekannt geben, sofern ein völkerrechtlicher Vertrag dies vorsieht.
-
-20
-
-36
-
-SR 235.1
-
-631.0
-
-Zollgesetz
 
 2. Kapitel: Amtshilfe
 Art. 114
@@ -2687,6 +2708,17 @@ leisten, sofern ein völkerrechtlicher Vertrag dies vorsieht.
 kann sie Personen, auf die sich das Ersuchen bezieht, zur Mitwirkung verpflichten,
 namentlich zur Erteilung von Auskünften und zur Herausgabe von Daten und
 Dokumenten.
+
+23
+
+SR 235.1
+
+37
+
+631.0
+
+Zollordnung im Allgemeinen
+
 3 Personen, die zur Mitwirkung verpflichtet sind, können das Zeugnis verweigern,
 
 soweit ihnen ein gesetzliches Berufsgeheimnis zusteht.
@@ -2695,7 +2727,7 @@ soweit ihnen ein gesetzliches Berufsgeheimnis zusteht.
 tung eine Verfügung über die Mitwirkungs- und Editionspflicht.
 
 7. Titel: Rechtsschutz
-Art. 11621
+Art. 11624
 1 Gegen Verfügungen der Zollstellen kann bei den Zollkreisdirektionen Beschwerde
 
 geführt werden.
@@ -2711,16 +2743,6 @@ Ausstellen der Veranlagungsverfügung.
 4 Im Übrigen richtet sich das Beschwerdeverfahren nach den allgemeinen Bestim-
 
 mungen über die Bundesrechtspflege.
-
-21
-
-Fassung gemäss Art. 50 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005 (SR 173.32).
-
-37
-
-631.0
-
-Zollordnung im Allgemeinen
 
 8. Titel: Strafbestimmungen
 Art. 117
@@ -2755,6 +2777,11 @@ Zollhinterziehung
 1 Mit Busse bis zum Fünffachen des hinterzogenen Zollabgabenbetrags wird bestraft,
 
 wer vorsätzlich oder fahrlässig:
+
+24
+
+38
+
 a.
 
 die Zollabgaben durch Nichtanmelden, Verheimlichen oder unrichtige Zollanmeldung der Waren oder in irgendeiner anderen Weise ganz oder teilweise
@@ -2765,7 +2792,13 @@ b.
 sich oder einer anderen Person sonst wie einen unrechtmässigen Zollvorteil
 verschafft.
 
-2 Artikel 14 VStrR22 bleibt vorbehalten.
+Fassung gemäss Art. 50 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005 (SR 173.32).
+
+631.0
+
+Zollgesetz
+
+2 Artikel 14 VStrR25 bleibt vorbehalten.
 3 Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die
 
 Hälfte erhöht. Zugleich kann auf eine Freiheitsstrafe von bis zu einem Jahr erkannt
@@ -2789,17 +2822,6 @@ werden.
 3 Lässt sich der gefährdete Zollabgabenbetrag nicht genau ermitteln, so wird er im
 
 Rahmen des Verwaltungsverfahrens geschätzt.
-
-22
-
-38
-
-SR 313.0
-
-631.0
-
-Zollgesetz
-
 Art. 120
 
 Bannbruch
@@ -2833,6 +2855,17 @@ durch Sachverständige bestimmt.
 
 Ausfuhr erhoben würden. Sind die Waren zurückzuweisen oder zu vernichten, so
 wird keine Abgabe erhoben.
+
+25
+
+SR 313.0
+
+39
+
+631.0
+
+Zollordnung im Allgemeinen
+
 Art. 121
 
 Zollhehlerei
@@ -2865,13 +2898,6 @@ Art. 123
 Versuch
 
 Der Versuch einer Zollwiderhandlung ist strafbar.
-
-39
-
-631.0
-
-Zollordnung im Allgemeinen
-
 Art. 124
 
 Erschwerende Umstände
@@ -2889,18 +2915,31 @@ Art. 125
 
 Widerhandlungen in Geschäftsbetrieben
 
-Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR 23 strafbaren Personen Untersuchungsmassnahmen
+Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR 26 strafbaren Personen Untersuchungsmassnahmen
 bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann
 die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den
 Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.
 Art. 126
 
-Konkurrenz24
+Konkurrenz27
 
 1 Erfüllt
 
 eine Handlung gleichzeitig den Tatbestand einer Zollhinterziehung
 oder -gefährdung und eines Bannbruchs, so wird die für die schwerere Widerhandlung verwirkte Strafe verhängt; diese kann angemessen erhöht werden.
+
+26
+27
+
+40
+
+SR 313.0
+Fassung gemäss Art. 44 des Biersteuergesetzes vom 6. Okt. 2006, in Kraft seit 1. Juli 2007
+(SR 641.411).
+
+631.0
+
+Zollgesetz
 
 2 Erfüllt eine Handlung gleichzeitig den Tatbestand einer Zollwiderhandlung und
 anderer von der Zollverwaltung zu verfolgender Widerhandlungen, so wird die für die
@@ -2932,30 +2971,14 @@ mit Busse bis zu 2000 Franken bestraft. Für die Anordnung ist kein Hinweis auf 
 Strafdrohung dieses Artikels erforderlich.
 3 Vorbehalten bleibt die Überweisung an ein Strafgericht nach Artikel 285 oder 286
 
-des Strafgesetzbuchs25.
-
-23
-24
-25
-
-40
-
-SR 313.0
-Fassung gemäss Art. 44 des Biersteuergesetzes vom 6. Okt. 2006, in Kraft seit 1. Juli 2007
-(SR 641.411).
-SR 311.0
-
-631.0
-
-Zollgesetz
-
+des Strafgesetzbuchs28.
 Art. 128
 
 Strafverfolgung
 
 1 Widerhandlungen
 
-werden nach diesem Gesetz und dem VStrR 26 verfolgt und
+werden nach diesem Gesetz und dem VStrR 29 verfolgt und
 
 beurteilt.
 2 Verfolgende und urteilende Behörde ist die Zollverwaltung.
@@ -2964,7 +2987,7 @@ Art. 129
 
 Verfolgungsverjährung
 
-Die Verfolgungsverjährung nach Artikel 11 Absatz 2 VStrR 27 gilt für sämtliche
+Die Verfolgungsverjährung nach Artikel 11 Absatz 2 VStrR 30 gilt für sämtliche
 Zollwiderhandlungen.
 
 9. Titel: Schlussbestimmungen
@@ -2977,7 +3000,22 @@ Art. 131
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Das Zollgesetz vom 1. Oktober 192528 wird aufgehoben.
+1 Das Zollgesetz vom 1. Oktober 192531 wird aufgehoben.
+
+28
+29
+30
+
+SR 311.0
+SR 313.0
+SR 313.0
+
+41
+
+631.0
+
+Zollordnung im Allgemeinen
+
 2 Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 Art. 132
@@ -2993,7 +3031,7 @@ abgeschlossen.
 2 Bewilligungen und Vereinbarungen, die bei Inkrafttreten dieses Gesetzes bestehen,
 
 bleiben höchstens zwei Jahre lang gültig.
-3 Zolllager nach den Artikeln 42 und 46a des Zollgesetzes vom 1. Oktober 192529
+3 Zolllager nach den Artikeln 42 und 46a des Zollgesetzes vom 1. Oktober 192532
 
 dürfen ab Inkrafttreten des vorliegenden Gesetzes höchstens zwei Jahre lang nach
 bisherigem Recht weitergeführt werden.
@@ -3005,26 +3043,6 @@ gültig; es gilt das neue Recht.
 Gesetzes bei den Zollkreisdirektionen hängig sind, werden von der zuständigen
 Zollkreisdirektion entschieden; Beschwerden gegen diese Entscheide unterliegen der
 Beschwerde an die Zollrekurskommission nach Artikel 116.
-26
-27
-28
-
-29
-
-SR 313.0
-SR 313.0
-[BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff. 7,
-1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371
-Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002 248
-Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50]
-[BS 6 465; AS 1973 644, 1995 1816, 1996 3371 Anhang 2 Ziff. 2]
-
-41
-
-631.0
-
-Zollordnung im Allgemeinen
-
 6 Beschwerden
 
 gegen Beschwerdeentscheide der Zollkreisdirektionen, die bei
@@ -3042,12 +3060,20 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 200730
+Datum des Inkrafttretens: 1. Mai 200733
 
-30
+31
+
+32
+33
 
 42
 
+[BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff. 7,
+1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371
+Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002 248
+Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50]
+[BS 6 465; AS 1973 644, 1995 1816, 1996 3371 Anhang 2 Ziff. 2]
 BRB vom 4. April 2007 (AS 2007 1453)
 
 631.0
@@ -3060,30 +3086,30 @@ Anhang
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-1. Bundesgesetz vom 20. Dezember 196831
+1. Bundesgesetz vom 20. Dezember 196834
 über das Verwaltungsverfahren
 Art. 3 Bst. e
 …
-Art. 5032
+Art. 5035
 …
 
-2. Obligationenrecht33
+2. Obligationenrecht36
 Übergangsbestimmungen zum XX. Titel
 …
 
-3. Bundesgesetz vom 22. März 197434 über das Verwaltungsstrafrecht
+3. Bundesgesetz vom 22. März 197437 über das Verwaltungsstrafrecht
 Art. 65 Abs. 1
 …
 
-4. Militärgesetz vom 3. Februar 199535
+4. Militärgesetz vom 3. Februar 199538
 Art. 110 Abs. 4
 …
 
-31
-32
-33
 34
 35
+36
+37
+38
 
 SR 172.021. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 Die Änd. dieses Art. ist gegenstandslos (siehe Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005 - SR 173.32).
@@ -3097,14 +3123,14 @@ SR 510.10. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 
 Zollordnung im Allgemeinen
 
-5. Kriegsmaterialgesetz vom 13. Dezember 199636
+5. Kriegsmaterialgesetz vom 13. Dezember 199639
 Art. 17 Abs. 2
 …
 Art. 33 Abs. 1 Bst. c
 …
 
-6. Waffengesetz vom 20. Juni 199737
-Art. 22a Abs. 238
+6. Waffengesetz vom 20. Juni 199740
+Art. 22a Abs. 241
 …
 Art. 23 Sachüberschrift und Abs. 1
 …
@@ -3113,17 +3139,17 @@ Art. 34 Abs. 1 Bst. f
 Art. 36 Abs. 2
 …
 
-7. Mehrwertsteuergesetz vom 2. September 199939
+7. Mehrwertsteuergesetz vom 2. September 199942
 Art. 3 Abs. 1 Bst. a
 …
 Art. 19 Abs. 2 Ziff. 3 und 6
 …
 
-36
-37
-38
-
 39
+40
+41
+
+42
 
 44
 
@@ -3174,7 +3200,7 @@ Aufgehoben
 
 Zollordnung im Allgemeinen
 
-8. Bundesgesetz vom 21. März 196940 über die Tabakbesteuerung
+8. Bundesgesetz vom 21. März 196943 über die Tabakbesteuerung
 Einführen eines Kurztitels und einer Abkürzung:
 …
 Art. 4 Abs. 4
@@ -3199,7 +3225,7 @@ Art. 21 Abs. 1 erster Satz
 Art. 24 Abs. 1 Bst. a
 …
 
-40
+43
 
 46
 
@@ -3216,7 +3242,7 @@ Art. 43 Abs. 2
 Art. 47
 Aufgehoben
 
-9. Mineralölsteuergesetz vom 21. Juni 199641
+9. Mineralölsteuergesetz vom 21. Juni 199644
 Art. 19 Abs. 1
 …
 Art. 35 Abs. 1
@@ -3224,17 +3250,17 @@ Art. 35 Abs. 1
 Art. 43
 Aufgehoben
 
-10. CO2-Gesetz vom 8. Oktober 199942
+10. CO2-Gesetz vom 8. Oktober 199945
 Art. 8 Bst. a
 …
 
-11. Schwerverkehrsabgabegesetz vom 19. Dezember 199743
+11. Schwerverkehrsabgabegesetz vom 19. Dezember 199746
 Art. 14 Abs. 2
 …
 
-41
-42
-43
+44
+45
+46
 
 SR 641.61. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 SR 641.71. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
@@ -3246,15 +3272,15 @@ SR 641.81. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 
 Zollordnung im Allgemeinen
 
-12. Alkoholgesetz vom 21. Juni 193244
+12. Alkoholgesetz vom 21. Juni 193247
 Art. 49 Abs. 2 erster Satz
 …
 
-13. Kernenergiegesetz vom 21. März 200345
+13. Kernenergiegesetz vom 21. März 200348
 Art. 89 Abs. 1 Bst. c
 …
 
-14. Strassenverkehrsgesetz vom 19. Dezember 195846
+14. Strassenverkehrsgesetz vom 19. Dezember 195849
 Art. 25 Abs. 2 Bst. f
 …
 Art. 27 Abs. 2
@@ -3264,14 +3290,14 @@ Art. 99 Ziff. 5
 Art. 100 Ziff. 4
 …
 
-15. Eisenbahngesetz vom 20. Dezember 195747
+15. Eisenbahngesetz vom 20. Dezember 195750
 Art. 46
 Aufgehoben
 
-44
-45
-46
 47
+48
+49
+50
 
 48
 
@@ -3284,36 +3310,36 @@ SR 742.101
 
 Zollgesetz
 
-16. Betäubungsmittelgesetz vom 3. Oktober 195148
+16. Betäubungsmittelgesetz vom 3. Oktober 195151
 Art. 2 Abs. 2 Ziff. 2
 …
 
-17. Heilmittelgesetz vom 15. Dezember 200049
+17. Heilmittelgesetz vom 15. Dezember 200052
 Art. 18 Abs. 4
 …
 
-18. Jagdgesetz vom 20. Juni 198650
+18. Jagdgesetz vom 20. Juni 198653
 Art. 21 Abs 2 zweiter Satz
 …
 
-19. Edelmetallkontrollgesetz vom 20. Juni 193351
+19. Edelmetallkontrollgesetz vom 20. Juni 193354
 Art. 20 Abs. 4
 …
 Art. 22 Abs. 3
 …
 
-20. Bundesgesetz vom 25. Juni 198252 über aussenwirtschaftliche
+20. Bundesgesetz vom 25. Juni 198255 über aussenwirtschaftliche
 Massnahmen
 Art. 3
 …
 Art. 7 Abs. 5
 …
 
-48
-49
-50
 51
 52
+53
+54
+55
 
 SR 812.121. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 SR 812.21. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
@@ -3327,11 +3353,11 @@ SR 946.201. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 Zollordnung im Allgemeinen
 
-21. Güterkontrollgesetz vom 13. Dezember 199653
+21. Güterkontrollgesetz vom 13. Dezember 199656
 Art. 14 Abs. 1 Bst. d
 …
 
-53
+56
 
 50
 
