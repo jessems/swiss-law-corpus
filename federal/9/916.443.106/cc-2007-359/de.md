@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2009-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20090716/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20090716-de-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20091001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20091001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 16. Juli 2009)
+vom 16. Mai 2007 (Stand am 1. Oktober 2009)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -98,7 +98,8 @@ sind (Kap. I B Ziff. 6 des Abkommens);
 
 b.
 
-Tiere der Schweinegattung: Bescheinigung, dass die Tiere frei von der Aujeszky’schen Krankheit sind (Kap. I B Ziff. 7 des Abkommens); und
+Tiere der Schweinegattung: Bescheinigung, dass die Tiere frei von der
+Aujeszky’schen Krankheit sind (Kap. I B Ziff. 7 des Abkommens); und
 
 c.
 
@@ -237,8 +238,7 @@ Rückstandsüberwachungspläne
 2. lebende Rinder
 
 Entscheidung 2007/453/EG der Kommission vom
-29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
-BSE-Risiko
+29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem BSERisiko
 (ABl. L 172 vom 30.6.2007, S. 84)
 
 16
@@ -252,8 +252,9 @@ Bereinigt gemäss Ziff. I der V des EVD vom 5. Sept. 2007 (AS 2007 4385),
 vom 3. Okt. 2008 (AS 2008 4661), vom 21. Okt. 2008 (AS 2008 4795), vom
 13. Jan. 2009 (AS 2009 161), vom 23. Febr. 2009 (AS 2009 875), vom 6. März 2009
 (AS 2009 1031), vom 31. März 2009 (AS 2009 1279), vom 17. April 2009
-(AS 2009 1615), vom 26. Mai 2009 (AS 2009 2521) und vom 6. Juli 2009, in Kraft seit
-16. Juli 2009 (AS 2009 3533).
+(AS 2009 1615), vom 26. Mai 2009 (AS 2009 2521), vom 6. Juli 2009 (AS 2009 3533),
+vom 3. Sept. 2009 (AS 2009 4565) und vom 10. Sept. 2009, in Kraft seit 1. Okt. 2009
+(AS 2009 4767).
 
 916.443.106
 
@@ -263,9 +264,11 @@ Kategorie
 
 EU-Erlass
 
-zuletzt geändert durch Entscheidung 2008/829/EG der Kommission vom 30. Oktober 2008 zur Änderung des Anhangs der
-Entscheidung 2007/453/EG der Kommission zur Festlegung
-des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem BSE-Risiko
+zuletzt geändert durch Entscheidung 2008/829/EG der
+Kommission vom 30. Oktober 2008 zur Änderung des
+Anhangs der Entscheidung 2007/453/EG der Kommission zur
+Festlegung des BSE-Status von Mitgliedstaaten, Drittländern
+oder Gebieten davon nach ihrem BSE-Risiko
 (ABl. L 294 vom 1.11.2008, S. 14)
 3. Equiden
 
@@ -276,18 +279,16 @@ Einfuhr von lebenden Equiden sowie von Equidensperma,
 -eizellen und -embryonen zulassen, und zur Änderung der
 Entscheidungen 93/195/EWG und 94/63/EG
 (ABl. L 73 vom 11.3.2004, S. 1)
-zuletzt geändert durch Entscheidung 2008/804/EG der
-Kommission vom 17. Oktober 2008 zur Änderung der Entscheidung 2004/211/EG hinsichtlich der Einträge zu Brasilien,
-Montenegro und Serbien in der Liste von Drittländern und
-Teilen von Drittländern, aus denen die Einfuhr von lebenden
-Equiden sowie von Equidensperma, -eizellen und -embryonen
-in die Gemeinschaft zugelassen ist
-(ABl. L 277 vom 18.10.2008, S. 36)
+zuletzt geändert durch Entscheidung 2009/624/EG der
+Kommission vom 28.08.2009 zur Änderung der Entscheidung
+2004/211/EG hinsichtlich der Einträge zu Brasilien und
+Mauritius in der Liste von Drittländern und Teilen von Drittländern, aus denen die Einfuhr von lebenden Equiden sowie
+von Equidensperma, -eizellen und -embryonen in die Gemeinschaft zugelassen ist
+(ABl. L 227 vom 29.8.2009, S. 7)
 
 4. Geflügel; Eintagsküken;
-Bruteier; spezifiziert pathogenfreie Eier; Fleisch, Hackfleisch und Separatorenfleisch von Geflügel,
-einschliesslich Laufvögeln
-und Wildgeflügel; Eier und
+Bruteier; spezifiziert pathogenfreie Eier; Fleisch, Hackfleisch und Separatorenfleisch von Geflügel, einschliesslich Laufvögeln und
+Wildgeflügel; Eier und
 Eiprodukte
 
 Verordnung (EG) Nr. 798/2008 der Kommission vom
@@ -335,9 +336,10 @@ Rückstandsüberwachungspläne
 Entscheidung 2008/155/EG der Kommission vom
 14. Februar 2008 zur Festlegung einer Liste von EmbryoEntnahme- und Embryo-Erzeugungseinheiten, die in Drittländern für die Ausfuhr von Rinderembryonen in die Gemeinschaft zugelassen sind
 (ABl. L 50 vom 23.2.2008, S. 51)
-zuletzt geändert durch Entscheidung 2008/610/EG der Kommission vom 24. Juli 2008 zur Änderung der Entscheidung
-2008/155/EG hinsichtlich bestimmter Embryo-Entnahmeeinheiten und Embryo-Erzeugungseinheiten in Kanada und den
-Vereinigten Staaten
+zuletzt geändert durch Entscheidung 2008/610/EG der
+Kommission vom 24. Juli 2008 zur Änderung der
+Entscheidung 2008/155/EG hinsichtlich bestimmter EmbryoEntnahmeeinheiten und Embryo-Erzeugungseinheiten in
+Kanada und den Vereinigten Staaten
 (ABl. L 197 vom 25.7.2008, S. 57)
 Entscheidung 2006/168/EG der Kommission vom
 4. Januar 2006 zur Festlegung der Veterinärbedingungen und
@@ -434,9 +436,8 @@ vom 17. Dezember 2008 zur Änderung der Entscheidungen
 die Aviäre Influenza hinsichtlich ihrer Geltungsdauer
 (ABl. L 4 vom 8.1.2009, S. 15)
 
-10. Fleisch von Nutzkaninchen, wildlebenden
-Kaninchen und Hasen und
-wildlebenden Landsäugetieren (ohne Huftiere)
+10. Fleisch von Nutzkaninchen, wildlebenden Kaninchen und Hasen und wildlebenden Landsäugetieren
+(ohne Huftiere)
 
 Verordnung (EG) Nr. 119/2009 der Kommission vom
 9. Februar 2009 zur Erstellung einer Liste von Drittländern und
@@ -484,9 +485,10 @@ Entscheidung 2004/432/EG der Kommission vom
 29. April 2004 zur Genehmigung der von Drittländern gemäss
 der Richtlinie 96/23/EG des Rates vorgelegten Rückstandsüberwachungspläne
 (ABl. L 154 vom 30.4.2004, S. 43)
-zuletzt geändert durch Entscheidung 2008/772/EG der Kommission vom 1. Oktober 2008 zur Änderung der Entscheidung
-2004/432/EG zur Genehmigung der von Drittländern gemäss
-der Richtlinie 96/23/EG des Rates vorgelegten Rückstandsüberwachungspläne
+zuletzt geändert durch Entscheidung 2008/772/EG der
+Kommission vom 1. Oktober 2008 zur Änderung der
+Entscheidung 2004/432/EG zur Genehmigung der von Drittländern gemäss der Richtlinie 96/23/EG des Rates vorgelegten
+Rückstandsüberwachungspläne
 (ABl. L 263 vom 2.10.2008, S. 20)
 
 12. tierische Nebenprodukte
@@ -508,9 +510,10 @@ Kategorie
 EU-Erlass
 
 zuletzt geändert durch Verordnung (EG) Nr. 777/2008 der
-Kommission vom 4. August 2008 zur Änderung der Anhänge I, V und VII der Verordnung (EG) Nr. 1774/2002 des
-Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische
-Nebenprodukte
+Kommission vom 4. August 2008 zur Änderung der
+Anhänge I, V und VII der Verordnung (EG) Nr. 1774/2002 des
+Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte
+tierische Nebenprodukte
 (ABl. L 207 vom 5.8.2008, S. 9)
 13. Erzeugnisse tierischen
 Ursprungs
@@ -540,9 +543,10 @@ Entscheidung 2004/432/EG der Kommission vom
 29. April 2004 zur Genehmigung der von Drittländern gemäss
 der Richtlinie 96/23/EG des Rates vorgelegten Rückstandsüberwachungspläne
 (ABl. L 154 vom 30.4.2004, S. 43)
-zuletzt geändert durch Entscheidung 2008/772/EG der Kommission vom 1. Oktober 2008 zur Änderung der Entscheidung
-2004/432/EG zur Genehmigung der von Drittländern gemäss
-der Richtlinie 96/23/EG des Rates vorgelegten Rückstandsüberwachungspläne
+zuletzt geändert durch Entscheidung 2008/772/EG der
+Kommission vom 1. Oktober 2008 zur Änderung der
+Entscheidung 2004/432/EG zur Genehmigung der von Drittländern gemäss der Richtlinie 96/23/EG des Rates vorgelegten
+Rückstandsüberwachungspläne
 (ABl. L 263 vom 2.10.2008, S. 20)
 
 15a. Fische, Weichtiere und
@@ -569,6 +573,13 @@ Landwirtschaft
 
 EU-Erlass
 
+geändert durch Verordnung (EG) Nr. 719/2009 der
+Kommission vom 6. August 2009 zur Änderung der
+Verordnung (EG) Nr. 1251/2008 hinsichtlich der Liste von
+Drittländern und Gebieten, aus denen bestimmte Krebstiere
+und Zierwassertiere in die Gemeinschaft eingeführt werden
+dürfen
+(ABl. L 205 vom 7.8.2009, S. 10)
 Entscheidung 2008/946/EG der Kommission vom
 12. Dezember 2008 zur Durchführung der Richtlinie
 2006/88/EG des Rates in Bezug auf Quarantänevorschriften für
@@ -598,7 +609,8 @@ für die Durchführung der Verordnungen (EG) Nr. 853/2004,
 Parlaments und des Rates sowie zur Änderung der
 Verordnungen (EG) Nr. 853/2004 und (EG) Nr. 854/2004
 (ABl. L 338 vom 22.12.2005, S. 83)
-geändert durch Verordnung (EG) Nr. 1666/2006 der Kommission vom 6. November 2006 zur Änderung der
+geändert durch Verordnung (EG) Nr. 1666/2006 der
+Kommission vom 6. November 2006 zur Änderung der
 Verordnung (EG) Nr. 2076/2005 zur Festlegung von Übergangsregelungen für die Durchführung der Verordnungen (EG)
 Nr. 853/2004, (EG) Nr. 854/2004 und (EG) Nr. 882/2004 des
 Europäischen Parlaments und des Rates17
@@ -628,9 +640,10 @@ EU-Erlass
 Entscheidung 2008/155/EG der Kommission vom
 14. Februar 2008 zur Festlegung einer Liste von EmbryoEntnahme- und Embryo-Erzeugungseinheiten, die in Drittländern für die Ausfuhr von Rinderembryonen in die Gemeinschaft zugelassen sind
 (ABl. L 50 vom 23.2.2008, S. 51)
-zuletzt geändert durch Entscheidung 2008/610/EG der Kommission vom 24. Juli 2008 zur Änderung der Entscheidung
-2008/155/EG hinsichtlich bestimmter Embryo-Entnahmeeinheiten und Embryo-Erzeugungseinheiten in Kanada und den
-Vereinigten Staaten
+zuletzt geändert durch Entscheidung 2008/610/EG der
+Kommission vom 24. Juli 2008 zur Änderung der
+Entscheidung 2008/155/EG hinsichtlich bestimmter EmbryoEntnahmeeinheiten und Embryo-Erzeugungseinheiten in
+Kanada und den Vereinigten Staaten
 (ABl. L 197 vom 25.7.2008, S. 57)
 Entscheidung 2006/168/EG der Kommission vom
 4. Januar 2006 zur Festlegung der Veterinärbedingungen und
@@ -727,10 +740,6 @@ Entscheidung 97/4/EG der Kommission vom
 12. Dezember 1996 zur Aufstellung der vorläufigen
 Verzeichnisse der Drittlandsbetriebe, aus denen die Mitgliedstaaten die Einfuhr von frischem Geflügelfleisch zulassen
 (ABl. L 2 vom 4.1.1997, S. 6)
-zuletzt geändert durch Verordnung (EG) Nr. 1792/2006 der
-Kommission vom 23. Oktober 2006 zur Anpassung einiger
-Verordnungen, Beschlüsse und Entscheidungen in den
-Bereichen freier Warenverkehr, Freizügigkeit, Wettbewerbs-
 
 12
 
@@ -742,7 +751,10 @@ Kategorie
 
 EU-Erlass
 
-politik, Landwirtschaft (Veterinär- und Pflanzenschutzrecht),
+zuletzt geändert durch Verordnung (EG) Nr. 1792/2006 der
+Kommission vom 23. Oktober 2006 zur Anpassung einiger
+Verordnungen, Beschlüsse und Entscheidungen in den
+Bereichen freier Warenverkehr, Freizügigkeit, Wettbewerbspolitik, Landwirtschaft (Veterinär- und Pflanzenschutzrecht),
 Fischerei, Verkehrspolitik, Steuerwesen, Statistik, Sozialpolitik
 und Beschäftigung, Umwelt, Zollunion und Aussenbeziehungen anlässlich des Beitritts Bulgariens und Rumäniens
 (ABl. L 362 vom 20.12.2006, S. 1)
@@ -780,27 +792,30 @@ und Beschäftigung, Umwelt, Zollunion und Aussenbeziehungen anlässlich des Beit
 10. Hackfleisch,
 Fleischzubereitungen
 
-Entscheidung 1999/710/EG der Kommission vom 15. Oktober
-1999 zur Aufstellung der vorläufigen Listen der Drittlandsbetriebe, aus denen die Mitgliedstaaten die Einfuhr von Hackfleisch/Faschiertem und Fleischzubereitungen zulassen
+Entscheidung 1999/710/EG der Kommission vom
+15. Oktober 1999 zur Aufstellung der vorläufigen Listen der
+Drittlandsbetriebe, aus denen die Mitgliedstaaten die Einfuhr
+von Hackfleisch/Faschiertem und Fleischzubereitungen
+zulassen
 (ABl. L 281 vom 4.11.1999, S. 82)
 zuletzt geändert durch Verordnung (EG) Nr. 1792/2006 der
 Kommission vom 23. Oktober 2006 zur Anpassung einiger
 Verordnungen, Beschlüsse und Entscheidungen in den
 Bereichen freier Warenverkehr, Freizügigkeit, Wettbewerbspolitik, Landwirtschaft (Veterinär- und Pflanzenschutzrecht),
-Fischerei, Verkehrspolitik, Steuerwesen, Statistik, Sozialpolitik
-und Beschäftigung, Umwelt, Zollunion und Aussenbeziehungen anlässlich des Beitritts Bulgariens und Rumäniens
-(ABl. L 362 vom 20.12.2006, S. 1)
 
 13
 
 916.443.106
 
-Landwirtschaft
-
 Kategorie
+
+Landwirtschaft
 
 EU-Erlass
 
+Fischerei, Verkehrspolitik, Steuerwesen, Statistik, Sozialpolitik
+und Beschäftigung, Umwelt, Zollunion und Aussenbeziehungen anlässlich des Beitritts Bulgariens und Rumäniens
+(ABl. L 362 vom 20.12.2006, S. 1)
 11. Fleischerzeugnisse
 
 Entscheidung 97/569/EG der Kommission vom 16. Juli 1997
@@ -846,11 +861,6 @@ D der Richtlinie 88/407/EWG des Rates und der Entscheidung
 Entscheidung 2002/613/EG der Kommission vom 19. Juli 2002
 mit Einfuhrvorschriften für Schweinesperma
 (ABl. L 196 vom 25.7.2002, S. 45)
-zuletzt geändert durch Entscheidung 2008/856 /EG der Kommission vom 6. November 2008 zur Änderung der Entscheidung 2002/613/EG hinsichtlich der zugelassenen Besamungsstationen für Schweinesperma in Kanada und den Vereinigten
-Staaten von Amerika
-(ABl. L 302 vom 13.11.2008, S. 26)
-
-15. …
 
 14
 
@@ -862,6 +872,13 @@ Kategorie
 
 EU-Erlass
 
+zuletzt geändert durch Entscheidung 2008/856 /EG der
+Kommission vom 6. November 2008 zur Änderung der
+Entscheidung 2002/613/EG hinsichtlich der zugelassenen
+Besamungsstationen für Schweinesperma in Kanada und den
+Vereinigten Staaten von Amerika
+(ABl. L 302 vom 13.11.2008, S. 26)
+15. …
 16. Fischerei- und
 Aquakulturerzeugnisse
 
@@ -916,10 +933,6 @@ Entscheidung 79/542/EWG des Rates vom 21. Dezember 1976
 zur Aufstellung einer Liste der Drittländer, aus denen die
 Mitgliedstaaten die Einfuhr von Rindern und Schweinen und
 von frischem Fleisch zulassen
-(ABl. L 146 vom 14.6.1979, S. 15)
-zuletzt geändert durch Entscheidung 2009/317/EG der Kommission vom 6. April 2009 zur Änderung der Entscheidung
-79/542/EWG des Rates bezüglich der Beförderung von Tieren
-per Flugzeug, der Durchfuhr von Tieren durch bestimmte
 
 15
 
@@ -931,8 +944,13 @@ Landwirtschaft
 
 EU-Erlass
 
-Drittländer sowie der Veterinärbescheinigungen für bestimmtes Fleisch von Einhufern und für die Durchfuhr und Lagerung
-bestimmten frischen Fleisches
+(ABl. L 146 vom 14.6.1979, S. 15)
+zuletzt geändert durch Entscheidung 2009/317/EG der
+Kommission vom 6. April 2009 zur Änderung der Entscheidung 79/542/EWG des Rates bezüglich der Beförderung von
+Tieren per Flugzeug, der Durchfuhr von Tieren durch
+bestimmte Drittländer sowie der Veterinärbescheinigungen für
+bestimmtes Fleisch von Einhufern und für die Durchfuhr und
+Lagerung bestimmten frischen Fleisches
 (ABl. L 94 vom 8.4.2009, S. 100)
 Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments
 und des Rates vom 22. Mai 2001 mit Vorschriften zur
@@ -973,11 +991,6 @@ Entscheidung 92/260/EWG der Kommission vom
 10. April 1992 über die tierseuchenrechtlichen Bedingungen
 und die Beurkundung für die zeitweilige Zulassung registrierter Pferde
 (ABl. L 130 vom 15.5.1992, S. 67)
-zuletzt geändert durch Verordnung (EG) Nr. 1792/2006 der
-Kommission vom 23. Oktober 2006 zur Anpassung einiger
-Verordnungen, Beschlüsse und Entscheidungen in den
-Bereichen freier Warenverkehr, Freizügigkeit, Wettbewerbspolitik, Landwirtschaft (Veterinär- und Pflanzenschutzrecht),
-Fischerei, Verkehrspolitik, Steuerwesen, Statistik, Sozialpolitik
 
 16
 
@@ -989,6 +1002,11 @@ Kategorie
 
 EU-Erlass
 
+zuletzt geändert durch Verordnung (EG) Nr. 1792/2006 der
+Kommission vom 23. Oktober 2006 zur Anpassung einiger
+Verordnungen, Beschlüsse und Entscheidungen in den
+Bereichen freier Warenverkehr, Freizügigkeit, Wettbewerbspolitik, Landwirtschaft (Veterinär- und Pflanzenschutzrecht),
+Fischerei, Verkehrspolitik, Steuerwesen, Statistik, Sozialpolitik
 und Beschäftigung, Umwelt, Zollunion und Aussenbeziehungen anlässlich des Beitritts Bulgariens und Rumäniens
 (ABl. L 362 vom 20.12.2006, S. 1)
 Entscheidung 2008/698/EG der Kommission vom
@@ -1034,10 +1052,6 @@ Entscheidung 93/197/EWG der Kommission vom
 und die Beurkundung für die Einfuhr von registrierten Equiden
 sowie Zucht- und Nutzequiden
 (ABl. L 86 vom 6.4.1993, S. 16)
-zuletzt geändert durch Verordnung (EG) Nr. 1792/2006 der
-Kommission vom 23. Oktober 2006 zur Anpassung einiger
-Verordnungen, Beschlüsse und Entscheidungen in den
-Bereichen freier Warenverkehr, Freizügigkeit, Wettbewerbspolitik, Landwirtschaft (Veterinär- und Pflanzenschutzrecht),
 
 17
 
@@ -1049,14 +1063,17 @@ Landwirtschaft
 
 EU-Erlass
 
+zuletzt geändert durch Verordnung (EG) Nr. 1792/2006 der
+Kommission vom 23. Oktober 2006 zur Anpassung einiger
+Verordnungen, Beschlüsse und Entscheidungen in den
+Bereichen freier Warenverkehr, Freizügigkeit, Wettbewerbspolitik, Landwirtschaft (Veterinär- und Pflanzenschutzrecht),
 Fischerei, Verkehrspolitik, Steuerwesen, Statistik, Sozialpolitik
 und Beschäftigung, Umwelt, Zollunion und Aussenbeziehungen anlässlich des Beitritts Bulgariens und Rumäniens
 (ABl. L 362 vom 20.12.2006, S. 1)
 7. …
 8. Geflügel; Eintagsküken;
-Bruteier; spezifiziert pathogenfreie Eier; Fleisch, Hackfleisch und Separatorenfleisch von Geflügel,
-einschliesslich Laufvögeln
-und Wildgeflügel; Eier und
+Bruteier; spezifiziert pathogenfreie Eier; Fleisch, Hackfleisch und Separatorenfleisch von Geflügel, einschliesslich Laufvögeln und
+Wildgeflügel; Eier und
 Eiprodukte
 
 Verordnung (EG) Nr. 798/2008 der Kommission vom
@@ -1099,10 +1116,6 @@ zur Festlegung der Veterinärbedingungen und Veterinärbescheinigungen für die 
 Gemeinschaft und zur Aufhebung der Entscheidung
 2005/217/EG
 (ABl. L 57 vom 28.2.2006, S. 19)
-zuletzt geändert durch Entscheidung 2007/240/EG der
-Kommission vom 16. April 2007 zur Festlegung neuer
-Veterinärbescheinigungen für die Einfuhr von lebenden Tieren,
-Sperma, Embryonen, Eizellen und Erzeugnissen tierischen
 
 916.443.106
 
@@ -1112,13 +1125,16 @@ Kategorie
 
 EU-Erlass
 
-Ursprungs in die Gemeinschaft im Rahmen der Entscheidungen 79/542/EWG, 92/260/EWG, 93/195/EWG,
-93/196/EWG, 93/197/EWG, 95/328/EG, 96/333/EG,
-96/539/EG, 96/540/EG, 2000/572/EG, 2000/585/EG,
-2000/666/EG, 2002/613/EG, 2003/56/EG, 2003/779/EG,
-2003/804/EG, 2003/858/EG, 2003/863/EG, 2003/881/EG,
-2004/407/EG, 2004/438/EG, 2004/595/EG, 2004/639/EG und
-2006/168/EG
+zuletzt geändert durch Entscheidung 2007/240/EG der
+Kommission vom 16. April 2007 zur Festlegung neuer
+Veterinärbescheinigungen für die Einfuhr von lebenden Tieren,
+Sperma, Embryonen, Eizellen und Erzeugnissen tierischen
+Ursprungs in die Gemeinschaft im Rahmen der Entscheidungen 79/542/EWG, 92/260/EWG, 93/195/EWG, 93/196/EWG,
+93/197/EWG, 95/328/EG, 96/333/EG, 96/539/EG, 96/540/EG,
+2000/572/EG, 2000/585/EG, 2000/666/EG, 2002/613/EG,
+2003/56/EG, 2003/779/EG, 2003/804/EG, 2003/858/EG,
+2003/863/EG, 2003/881/EG, 2004/407/EG, 2004/438/EG,
+2004/595/EG, 2004/639/EG und 2006/168/EG
 (ABl. L 104 vom 21.4.2007, S. 37)
 14. Rindersperma
 
@@ -1133,11 +1149,14 @@ D der Richtlinie 88/407/EWG des Rates und der Entscheidung
 
 15. Schweinesperma
 
-Entscheidung 2002/613/EG der Kommission vom 19. Juli
-2002 mit Einfuhrvorschriften für Schweinesperma
+Entscheidung 2002/613/EG der Kommission vom
+19. Juli 2002 mit Einfuhrvorschriften für Schweinesperma
 (ABl. L 196 vom 25.7.2002, S. 45)
-zuletzt geändert durch Entscheidung 2008/856 /EG der Kommission vom 6. November 2008 zur Änderung der Entscheidung 2002/613/EG hinsichtlich der zugelassenen Besamungsstationen für Schweinesperma in Kanada und den Vereinigten
-Staaten von Amerika
+zuletzt geändert durch Entscheidung 2008/856 /EG der
+Kommission vom 6. November 2008 zur Änderung der
+Entscheidung 2002/613/EG hinsichtlich der zugelassenen
+Besamungsstationen für Schweinesperma in Kanada und den
+Vereinigten Staaten von Amerika
 (ABl. L 302 vom 13.11.2008, S. 26)
 
 16. Equidensperma
@@ -1151,13 +1170,12 @@ zuletzt geändert durch Entscheidung 2007/240/EG der
 Kommission vom 16. April 2007 zur Festlegung neuer
 Veterinärbescheinigungen für die Einfuhr von lebenden Tieren,
 Sperma, Embryonen, Eizellen und Erzeugnissen tierischen
-Ursprungs in die Gemeinschaft im Rahmen der Entscheidungen 79/542/EWG, 92/260/EWG, 93/195/EWG,
-93/196/EWG, 93/197/EWG, 95/328/EG, 96/333/EG,
-96/539/EG, 96/540/EG, 2000/572/EG, 2000/585/EG,
-2000/666/EG, 2002/613/EG, 2003/56/EG, 2003/779/EG,
-2003/804/EG, 2003/858/EG, 2003/863/EG, 2003/881/EG,
-2004/407/EG, 2004/438/EG, 2004/595/EG, 2004/639/EG und
-2006/168/EG
+Ursprungs in die Gemeinschaft im Rahmen der Entscheidungen 79/542/EWG, 92/260/EWG, 93/195/EWG, 93/196/EWG,
+93/197/EWG, 95/328/EG, 96/333/EG, 96/539/EG, 96/540/EG,
+2000/572/EG, 2000/585/EG, 2000/666/EG, 2002/613/EG,
+2003/56/EG, 2003/779/EG, 2003/804/EG, 2003/858/EG,
+2003/863/EG, 2003/881/EG, 2004/407/EG, 2004/438/EG,
+2004/595/EG, 2004/639/EG und 2006/168/EG
 (ABl. L 104 vom 21.4.2007, S. 37)
 
 19
@@ -1182,13 +1200,12 @@ zuletzt geändert durch Entscheidung 2007/240/EG der
 Kommission vom 16. April 2007 zur Festlegung neuer
 Veterinärbescheinigungen für die Einfuhr von lebenden Tieren,
 Sperma, Embryonen, Eizellen und Erzeugnissen tierischen
-Ursprungs in die Gemeinschaft im Rahmen der Entscheidungen 79/542/EWG, 92/260/EWG, 93/195/EWG,
-93/196/EWG, 93/197/EWG, 95/328/EG, 96/333/EG,
-96/539/EG, 96/540/EG, 2000/572/EG, 2000/585/EG,
-2000/666/EG, 2002/613/EG, 2003/56/EG, 2003/779/EG,
-2003/804/EG, 2003/858/EG, 2003/863/EG, 2003/881/EG,
-2004/407/EG, 2004/438/EG, 2004/595/EG, 2004/639/EG und
-2006/168/EG
+Ursprungs in die Gemeinschaft im Rahmen der Entscheidungen 79/542/EWG, 92/260/EWG, 93/195/EWG, 93/196/EWG,
+93/197/EWG, 95/328/EG, 96/333/EG, 96/539/EG, 96/540/EG,
+2000/572/EG, 2000/585/EG, 2000/666/EG, 2002/613/EG,
+2003/56/EG, 2003/779/EG, 2003/804/EG, 2003/858/EG,
+2003/863/EG, 2003/881/EG, 2004/407/EG, 2004/438/EG,
+2004/595/EG, 2004/639/EG und 2006/168/EG
 (ABl. L 104 vom 21.4.2007, S. 37)
 
 18. Handel mit Tieren,
@@ -1252,21 +1269,22 @@ die Aviäre Influenza hinsichtlich ihrer Geltungsdauer
 20. Hunde, Katzen und
 Frettchen
 
-Entscheidung 2005/64/EG der Kommission vom 26. Januar 2005 zur Umsetzung der Richtlinie 92/65/EWG des Rates
-hinsichtlich der Einfuhrbedingungen für Katzen, Hunde und
-Frettchen für zugelassene Einrichtungen, Institute oder Zentren
+Entscheidung 2005/64/EG der Kommission vom
+26. Januar 2005 zur Umsetzung der Richtlinie 92/65/EWG des
+Rates hinsichtlich der Einfuhrbedingungen für Katzen, Hunde
+und Frettchen für zugelassene Einrichtungen, Institute oder
+Zentren
 (ABl. L 27 vom 29.1.2005, S. 48)
 
 21. …
-22. Fleisch von Nutzkaninchen, wildlebenden
-Kaninchen und Hasen und
-wildlebenden Landsäugetieren (ohne Huftiere)
+22. Fleisch von Nutzkaninchen, wildlebenden Kaninchen und Hasen und wildlebenden Landsäugetieren
+(ohne Huftiere)
 
 Verordnung (EG) Nr. 119/2009 der Kommission vom
 9. Februar 2009 zur Erstellung einer Liste von Drittländern und
-Teilen von Drittländern für die Einfuhr von Fleisch von wildlebenden Hasenartigen, bestimmten wildlebenden Landsäugetieren und Nutzkaninchen in die Gemeinschaft und für die
-Durchfuhr derartigen Fleisches durch die Gemeinschaft sowie
-zur Festlegung der diesbezüglichen Veterinärbescheinigungen
+Teilen von Drittländern für die Einfuhr von Fleisch von wildlebenden Hasenartigen, bestimmten wildlebenden Landsäugetieren und Nutzkaninchen in die Gemeinschaft und für
+die Durchfuhr derartigen Fleisches durch die Gemeinschaft
+sowie zur Festlegung der diesbezüglichen Veterinärbescheinigungen
 (ABl. L 39 vom 10.2.2009, S. 12)
 
 23. Fleischerzeugnisse
@@ -1323,8 +1341,11 @@ Nr. 853/2004 und (EG) Nr. 854/2004
 (ABl. L 338 vom 22.12.2005, S. 27)
 zuletzt geändert durch Verordnung (EG) Nr. 1250/2008
 der Kommission vom 12. Dezember 2008 zur Änderung
-der Verordnung (EG) Nr. 2074/2005 hinsichtlich der Anforderungen an Bescheinigungen für die Einfuhr von Fischereierzeugnissen, lebenden Muscheln, Stachelhäutern, Manteltieren
-und Meeresschnecken, die zum menschlichen Verzehr bestimmt sind
+der Verordnung (EG) Nr. 2074/2005 hinsichtlich der
+Anforderungen an Bescheinigungen für die Einfuhr von
+Fischereierzeugnissen, lebenden Muscheln, Stachelhäutern,
+Manteltieren und Meeresschnecken, die zum menschlichen
+Verzehr bestimmt sind
 (ABl. L 337 vom 16.12.2008, S. 31)
 
 25. Milch
@@ -1348,12 +1369,6 @@ Entscheidung 2003/779/EG der Kommission vom
 und des Veterinärzeugnisses für die Einfuhr von Tierdärmen
 aus Drittländern
 (ABl. L 285 vom 1.11.2003, S. 38)
-zuletzt geändert durch 2004/414/EG Entscheidung der
-Kommission vom 28. April 2004 zur Änderung der
-Entscheidung 2003/779/EG der Kommission hinsichtlich der
-Veterinärbedingungen und -bescheinigungen bei der Durchfuhr
-oder der vorübergehenden Lagerung von Tierdärmen in der
-Gemeinschaft
 
 22
 
@@ -1365,6 +1380,12 @@ Kategorie
 
 EU-Erlass
 
+zuletzt geändert durch 2004/414/EG Entscheidung der
+Kommission vom 28. April 2004 zur Änderung der
+Entscheidung 2003/779/EG der Kommission hinsichtlich der
+Veterinärbedingungen und -bescheinigungen bei der Durchfuhr
+oder der vorübergehenden Lagerung von Tierdärmen in der
+Gemeinschaft
 (ABl. L 151 vom 30.4.2004, S. 65)
 27. tierische Nebenprodukte
 
@@ -1394,11 +1415,26 @@ Einfuhr in die Gemeinschaft von Tieren in Aquakultur und
 Aquakulturerzeugnissen sowie zur Festlegung einer Liste von
 Überträgerarten
 (ABl. L 337 vom 16.12.2008, S. 41)
+geändert durch Verordnung (EG) Nr. 719/2009 der Kommission vom 6. August 2009 zur Änderung der Verordnung (EG)
+Nr. 1251/2008 hinsichtlich der Liste von Drittländern und
+Gebieten, aus denen bestimmte Krebstiere und Zierwassertiere
+in die Gemeinschaft eingeführt werden dürfen
+(ABl. L 205 vom 7.8.2009, S. 10)
 Entscheidung 2008/946/EG der Kommission vom
 12. Dezember 2008 zur Durchführung der Richtlinie
 2006/88/EG des Rates in Bezug auf Quarantänevorschriften für
 Tiere in Aquakultur
-(ABl. L 337 vom 16.12.2008, S. 94)
+ABl. L 337 vom 16.12.2008, S. 94)
+
+23
+
+916.443.106
+
+Landwirtschaft
+
+Kategorie
+
+EU-Erlass
 
 30. Fischerei- und
 Aquakulturerzeugnisse,
@@ -1406,9 +1442,9 @@ Muscheln, Stachelhäuter,
 Manteltiere und Meeresschnecken zum menschlichen Verzehr
 
 Verordnung (EG) Nr. 2074/2005 der Kommission vom
-5. Dezember 2005 zur Festlegung von Durchführungsvorschriften für bestimmte unter die Verordnung (EG)
-Nr. 853/2004 des Europäischen Parlaments und des Rates
-fallende Erzeugnisse und für die in den Verordnungen (EG)
+5. Dezember 2005 zur Festlegung von Durchführungsvorschriften für bestimmte unter die Verordnung (EG) Nr.
+853/2004 des Europäischen Parlaments und des Rates fallende
+Erzeugnisse und für die in den Verordnungen (EG)
 Nr. 854/2004 des Europäischen Parlaments und des Rates und
 (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates
 vorgesehenen amtlichen Kontrollen, zur Abweichung von der
@@ -1426,20 +1462,10 @@ Verzehr bestimmt sind
 (ABl. L 337 vom 16.12.2008, S. 31)
 Entscheidung 2006/199/EG der Kommission vom
 22. Februar 2006 mit Sonderbedingungen für die Einfuhr von
-
-23
-
-916.443.106
-
-Kategorie
-
-Landwirtschaft
-
-EU-Erlass
-
 Fischereierzeugnissen aus den Vereinigten Staaten von
 Amerika
 (ABl. L 71 vom 10.3.2006, S. 17)
+
 31. Froschschenkel und
 Schnecken
 
@@ -1464,17 +1490,26 @@ lebenden Muscheln, Stachelhäutern, Manteltieren und Meeresschnecken, die zum me
 Embryonen von Schafen und
 Ziegen
 
-Entscheidung 2008/635/EG der Kommission vom 22. Juli
-2008 über die Einfuhr von Samen, Eizellen und Embryonen
-von Schafen und Ziegen in die Gemeinschaft im Hinblick auf
-die Listen von Drittländern, Besamungsstationen und EmbryoEntnahmeteams sowie die Bescheinigungsanforderungen
+Entscheidung 2008/635/EG der Kommission vom
+22. Juli 2008 über die Einfuhr von Samen, Eizellen und
+Embryonen von Schafen und Ziegen in die Gemeinschaft im
+Hinblick auf die Listen von Drittländern, Besamungsstationen
+und Embryo-Entnahmeteams sowie die Bescheinigungsanforderungen
 (ABl. L 206 vom 2.8.2008, S. 17)
+
+24
+
+916.443.106
+
+EDAV-Kontrollverordnung
+
+Kategorie
+
+EU-Erlass
 
 33. …
 34. Honig und andere
 Imkereierzeugnisse
-
-24
 
 Verordnung (EG) Nr. 2074/2005 der Kommission vom
 5. Dezember 2005 zur Festlegung von Durchführungsvorschriften für bestimmte unter die Verordnung (EG)
@@ -1489,14 +1524,12 @@ Nr. 853/2004 und (EG) Nr. 854/2004
 (ABl. L 338 vom 22.12.2005, S. 27)
 zuletzt geändert durch Verordnung (EG) Nr. 1250/2008 der
 Kommission vom 12. Dezember 2008 zur Änderung der
-Verordnung (EG) Nr. 2074/2005 hinsichtlich der Anforderungen an Bescheinigungen für die Einfuhr von Fischereierzeugnissen, lebenden Muscheln, Stachelhäutern, Manteltieren und
-Meeresschnecken, die zum menschlichen Verzehr bestimmt
-sind
+Verordnung (EG) Nr. 2074/2005 hinsichtlich der
+Anforderungen an Bescheinigungen für die Einfuhr von
+Fischereierzeugnissen, lebenden Muscheln, Stachelhäutern,
+Manteltieren und Meeresschnecken, die zum menschlichen
+Verzehr bestimmt sind
 (ABl. L 337 vom 16.12.2008, S. 31)
-
-916.443.106
-
-EDAV-Kontrollverordnung
 
 4. Schutzmassnahmen hinsichtlich Tiergesundheit und
 Lebensmittelsicherheit
@@ -1512,22 +1545,38 @@ Entscheidung 2002/994/EG der Kommission vom
 China eingeführte Erzeugnisse tierischen Ursprungs
 (ABl. L 348 vom 21.12.2002, S. 154)
 zuletzt geändert durch Entscheidung 2008/639/EG der
-Kommission vom 30. Juli 2008 zur Änderung der Entscheidung 2002/994/EG über Schutzmassnahmen betreffend aus
-China eingeführte Erzeugnisse tierischen Ursprungs
+Kommission vom 30. Juli 2008 zur Änderung der
+Entscheidung 2002/994/EG über Schutzmassnahmen
+betreffend aus China eingeführte Erzeugnisse tierischen
+Ursprungs
 (ABl. L 207 vom 5.8.2008, S. 30)
-Entscheidung 2006/241/EG der Kommission vom 24. März
-2006 über Schutzmassnahmen gegenüber bestimmten Erzeugnissen tierischen Ursprungs, ausgenommen Fischereierzeugnisse, mit Ursprung in Madagaskar
+Entscheidung 2006/241/EG der Kommission vom
+24. März 2006 über Schutzmassnahmen gegenüber bestimmten
+Erzeugnissen tierischen Ursprungs, ausgenommen Fischereierzeugnisse, mit Ursprung in Madagaskar
 (ABl. L 88 vom 25.3.2006, S. 63)
-zuletzt geändert durch Entscheidung 2008/825/EG der Kommission vom 23. Oktober 2008 zur Änderung der Entscheidung
-2006/241/EG hinsichtlich der Einfuhr bestimmter Schneckenarten zum menschlichen Verzehr aus Madagaskar
+zuletzt geändert durch Entscheidung 2008/825/EG der
+Kommission vom 23. Oktober 2008 zur Änderung der
+Entscheidung 2006/241/EG hinsichtlich der Einfuhr
+bestimmter Schneckenarten zum menschlichen Verzehr aus
+Madagaskar
 (ABl. L 290 vom 31.10.2008, S. 23)
+
+25
+
+916.443.106
+
+Landwirtschaft
+
+Kategorie
+
+EU-Erlass
 
 2. Frisches Fleisch von
 Geflügel, Laufvögeln,
 Zuchtwildvögeln und
-Wildvögeln; Fleischzubereitungen und Fleischerzeugnisse daraus; rohes Heimtierfutter und Futtermittelausgangserzeugnisse daraus;
-Konsumeier; Jagdtrophäen
-von Vögeln
+Wildvögeln; Fleischzubereitungen und Fleischerzeugnisse daraus; rohes
+Heimtierfutter und Futtermittelausgangserzeugnisse
+daraus; Konsumeier; Jagdtrophäen von Vögeln
 
 Entscheidung 2005/692/EG der Kommission vom
 6. Oktober 2005 über Massnahmen zum Schutz gegen die
@@ -1560,17 +1609,6 @@ Entscheidung 2002/249/EG der Kommission vom
 für den menschlichen Verzehr bestimmte Fischerei- und
 Aquakulturerzeugnisse aus Myanmar
 (ABl. L 84 vom 28.3.2002, S. 73)
-
-25
-
-916.443.106
-
-Kategorie
-
-Landwirtschaft
-
-EU-Erlass
-
 Entscheidung 2006/236/EG der Kommission vom
 21. März 2006 über Sondervorschriften für die Einfuhr von
 zum Verzehr bestimmten Fischereierzeugnissen aus Indonesien
@@ -1593,10 +1631,19 @@ Entscheidung 2008/630/EG der Kommission vom 24. Juli 2008
 über Sofortmassnahmen für die Einfuhr von zum Verzehr
 bestimmten Krustentieren aus Bangladesch
 (Abl. L 205 vom 1.8.2008, S. 49)
-5. lebende Fische und
-Aquakulturerzeugnisse
 
 26
+
+916.443.106
+
+EDAV-Kontrollverordnung
+
+Kategorie
+
+EU-Erlass
+
+5. lebende Fische und
+Aquakulturerzeugnisse
 
 Verordnung (EG) Nr. 1252/2008 der Kommission vom
 12. Dezember 2008 zur Abweichung von der Verordnung (EG)
@@ -1605,22 +1652,24 @@ Sendungen bestimmter Tiere in Aquakultur aus Malaysia in die
 Gemeinschaft
 (ABl. L 337 vom 16.12.2008, S. 76)
 
-EDAV-Kontrollverordnung
-
-916.443.106
-Anhang 218
-
-18
-
-Aufgehoben durch Ziff. II der V des EVD vom 31. Okt. 2008, mit Wirkung seit
-1. Jan. 2009 (AS 2008 5273).
-
 27
 
 916.443.106
 
 Landwirtschaft
 
+Anhang 218
+
+18
+
+28
+
+Aufgehoben durch Ziff. II der V des EVD vom 31. Okt. 2008, mit Wirkung seit
+1. Jan. 2009 (AS 2008 5273).
+
+EDAV-Kontrollverordnung
+
+916.443.106
 Anhang 319
 (Art. 5a)
 
@@ -1632,8 +1681,6 @@ erforderlich ist:
 19
 
 20
-
-28
 
 1.
 
@@ -1674,41 +1721,44 @@ Bescheinigung nach dem Muster in Anhang X Kapitel 14A der Verordnung
 (EG) Nr. 1774/2002 für die Einfuhr von nicht zum menschlichen Verzehr
 bestimmten Fettderivaten für technische Verwendungszwecke.
 
+Eingefügt gemäss Ziff. II der V des EVD vom 27. Aug. 2008 (AS 2008 4443). Bereinigt
+gemäss Ziff. I der V des EDA vom 13. Januar 2009, in Kraft seit 18. Jan. 2009
+(AS 2009 161).
+ABl. L 273 vom 10.10.2002, S. 1, geändert durch Verordnung (EG) Nr. 829/2007
+der Kommission vom 28. Juni 2007 zur Änderung der Anhänge I, II, VII, VIII, X und XI
+zur Verordnung (EG) Nr. 1774/2002 des Europäischen Parlaments und des Rates im
+Hinblick auf das Inverkehrbringen bestimmter tierischer Nebenprodukte, ABl. L 191
+vom 21.7.2007, S. 1.
+
+29
+
+916.443.106
+
+21
+
+30
+
+Landwirtschaft
+
 7.
 
 Bescheinigung nach dem Muster in Anhang X Kapitel 14B der Verordnung
 (EG) Nr. 1774/2002 für die Einfuhr von nicht zum menschlichen Verzehr
-
-Eingefügt gemäss Ziff. II der V des EVD vom 27. Aug. 2008 (AS 2008 4443).
-Bereinigt gemäss Ziff. I der V des EDA vom 13. Januar 2009, in Kraft seit 18. Jan. 2009
-(AS 2009 161).
-ABl. L 273 vom 10.10.2002, S. 1, geändert durch Verordnung (EG) Nr. 829/2007
-der Kommission vom 28. Juni 2007 zur Änderung der Anhänge I, II, VII, VIII, X und XI
-zur Verordnung (EG) Nr. 1774/2002 des Europäischen Parlaments und des Rates im Hinblick auf das Inverkehrbringen bestimmter tierischer Nebenprodukte, ABl. L 191
-vom 21.7.2007, S. 1.
-
-EDAV-Kontrollverordnung
-
-916.443.106
-
 bestimmten Fettderivaten zur Verwendung als Futtermittel oder für technische Verwendungszwecke.
-8.
 
-21
+8.
 
 Bescheinigung nach dem Muster in Anhang X Kapitel 4C der Verordnung
 (EG) Nr. 1774/2002 für die Einfuhr von Blutprodukten für technische Zwecke, ausgenommen Equidenseren und Zwischenerzeugnisse gemäss Artikel 1 der Verordnung (EG) Nr. 2007/2006 der Kommission21.
 
 Verordnung (EG) Nr. 2007/2006 der Kommission vom 22. Dez. 2006 zur Durchführung
 der Verordnung (EG) Nr. 1774/2002 des Europäischen Parlaments und des Rates hinsichtlich der Einfuhr und Durchfuhr bestimmter aus Material der Kategorie 3 gewonnener
-Zwischenerzeugnisse für technische Verwendungszwecke in Medizinprodukten, In-vitroDiagnostika und Laborreagenzien sowie zur Änderung der genannten Verordnung, ABl.
-L 379 vom 28.12.2006, S. 98.
-
-29
+Zwischenerzeugnisse für technische Verwendungszwecke in Medizinprodukten, In-vitroDiagnostika und Laborreagenzien sowie zur Änderung der genannten Verordnung,
+ABl. L 379 vom 28.12.2006, S. 98.
 
 916.443.106
 
-Landwirtschaft
+EDAV-Kontrollverordnung
 
 Anhang 422
 (Art. 5b)
@@ -1808,36 +1858,35 @@ ex 1905 90
 Eingefügt durch Ziff. II der V des EVD vom 8. April 2009, in Kraft seit 1. Mai 2009
 (AS 2009 1619).
 
-30
+Alle
+Alle
+Alle
+Alle
+Alle
+Alle
+Alle
 
-Malzextrakt sowie Lebensmittelzubereitungen aus Mehl, Grütze, Griess,
-Stärke oder Malzextrakt
+Alle
+Alle
+
+Malzextrakt sowie Lebensmittelzubereitun- Nur Fleisch-, Milch oder
+gen aus Mehl, Grütze, Griess, Stärke oder Molkereiprodukte enthalMalzextrakt
+tende Zubereitungen
+Nur Fleisch-, Milch oder
 Teigwaren, z.B. Spaghetti, Makkaroni,
 Nudeln, Lasagne, Gnocchi, Ravioli,
-Cannelloni oder Couscous
+Molkereiprodukte enthalCannelloni oder Couscous
+tende Zubereitungen
+Nur Fleisch-, Milch oder
 Brot, Kuchen, Biscuits und andere
-Backwaren
+Molkereiprodukte enthalBackwaren
+tende Zubereitungen
 
-Alle
-Alle
-Alle
-Alle
-Alle
-Alle
-Alle
-
-Alle
-Alle
-Nur Fleisch-, Milch oder
-Molkereiprodukte enthaltende Zubereitungen
-Nur Fleisch-, Milch oder
-Molkereiprodukte enthaltende Zubereitungen
-Nur Fleisch-, Milch oder
-Molkereiprodukte enthaltende Zubereitungen
+31
 
 916.443.106
 
-EDAV-Kontrollverordnung
+Landwirtschaft
 
 Zolltarifnummer
 
@@ -1950,13 +1999,14 @@ m. zusammengesetzte Erzeugnisse, die zu weniger als der Hälfte aus verarbeitete
 gar gekocht oder einer Hitzebehandlung unterzogen wurden, sodass
 keinerlei Roherzeugnis mehr enthalten ist,
 
-31
+32
 
 916.443.106
+
+EDAV-Kontrollverordnung
+
 2.
 3.
-
-Landwirtschaft
 
 eindeutig als für den menschlichen Verzehr bestimmt gekennzeichnet
 sind, und
@@ -1999,24 +2049,24 @@ Alle Drittstaaten
 ausser den Färöern
 und Island
 
-höchstens 20 kg pro Person
-oder ein ganzer, ausgenommener Fisch ohne Gewichtsbeschränkung pro Person
-höchstens 10 kg pro Person
-
 c. Lebensmittel, die nicht in Ziffer I,
 II oder III Buchstabe a und b
 aufgeführt sind, wie Eier und
 Honig.
+
+Kroatien, Färöer,
+Grönland, Island
+
+höchstens 20 kg pro Person
+oder ein ganzer, ausgenommener Fisch ohne Gewichtsbeschränkung pro Person
+höchstens 10 kg pro Person
+
 d. Lebensmittel, die in Ziffer I
 Buchstabe b aufgeführt sind,
 sowie tierische Nebenprodukte,
 die zur Verfütterung an Heimtiere
 bestimmt sind.
 
-32
-
-Kroatien, Färöer,
-Grönland, Island
 Andere
 Drittstaaten
 Kroatien, Färöer,
@@ -2024,3 +2074,11 @@ Grönland, Island
 
 höchstens 2 kg pro Person
 höchstens 10 kg pro Person
+
+33
+
+916.443.106
+
+34
+
+Landwirtschaft
