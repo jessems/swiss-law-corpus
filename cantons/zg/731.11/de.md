@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "731.11"
 title: "Verordnung zum Gesetz über die Gewässer"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/111201/de"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/111203/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20706"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Fassung gemäss Änderung vom 13. Jan. 2009 (GS 30, 53); in Kraft am 1. Jan. 200
 2)
 
 1
-2. A. – 1. 4. 2009 – 7
+2. A. – 1. 1. 2010 – 9
 
 731.11
 b) die Bewilligung einer geringfügigen Inanspruchnahme von Gewässern,
@@ -62,32 +62,36 @@ d) die Einleitung von erheblich verschmutztem, vorzubehandelndem Abwasser in die
 e) den planerischen Schutz des Grundwassers;
 f) die Erstellung und Änderung von Bauten und Anlagen in besonders gefährdeten Bereichen;
 g) den Schutz vor wassergefährdenden Flüssigkeiten;
-h) den Bau und die Änderung von Erdsonden.
+h) den Bau und die Änderung von Erdsonden;
+i) Abnahmeverträge über die Verwendung von Hofdünger1).2)
 
 2. Abschnitt
 Verfahren
 §2
 Allgemeine Verfahrensvorschriften
 1
-Sinngemäss gilt für die Verfahren nach dem Gesetz oder dieser Verordnung das Baubewilligungsverfahren1). Anstelle der öffentlichen Auflage kann
+Sinngemäss gilt für die Verfahren nach dem Gesetz oder dieser Verordnung das Baubewilligungsverfahren3). Anstelle der öffentlichen Auflage kann
 die direkte Benachrichtigung der Betroffenen treten.
 2
 Der Erlass von Gewässerlinienplänen entlang von öffentlichen und privaten Gewässern, von Baulinienplänen entlang von eingedolten Fliessgewässern sowie von Gewässerschutzbereichen richtet sich sinngemäss nach
-dem Planungs- und Baugesetz2).
-§3
-Grundwasserschutzzonen und -areale
-1
-Zusammen mit den Schutzzonenplänen und -reglementen kann ein
-Ausweis über die dingliche Sicherung der Schutzzonen und -areale verlangt
-werden.
+dem Planungs- und Baugesetz4).
+
+SR 814.20
+Fassung gemäss § 4 Ziff. 2 V ChemG vom 15. Sept. 2009 (GS 30, 237); in Kraft am 1. Okt. 2009.
+3)
 § 45 Planungs- und Baugesetz vom 26. Nov. 1998 (PBG; BGS 721.11); §§ 18 ff. Verordnung zum Planungsund Baugesetz vom 16. Nov. 1999 (V PBG; BGS 721.111).
-2)
+4)
 § 38 PBG
 1)
+2)
 
 2
 
 731.11
+§3
+Grundwasserschutzzonen und -areale
+1
+Zusammen mit den Schutzzonenplänen und -reglementen kann ein Ausweis über die dingliche Sicherung der Schutzzonen und -areale verlangt werden.
 2
 Die Behörde prüft die Pläne und Reglemente gestützt auf die gesetzlichen Grundlagen und die Richtlinien des Bundes1) auf ihre Zweckmässigkeit
 und Angemessenheit.
@@ -119,18 +123,18 @@ zulässig:
 a) Gartenbau, insbesondere Bau von Gartensitzplätzen und Errichtung von
 Feuerungsstellen;
 b) Kleintierhaltung.
-§5
-Nutzungen innerhalb des Gewässerraums
-1
-Innerhalb einer Breite von 3 m ab Oberkante der Böschung ist ausserhalb der Bauzonen entlang von Gewässern ein extensiv genutzter Grün- oder
 1)
 
 Wegleitung zur Ausscheidung von Gewässerschutzbereichen, Grundwasserschutzzonen und Grundwasserschutzarealen, Bundesamt für Umweltschutz; Bern 1977/1982 (Wegleitung).
 
 3
-2. A. – 1. 4. 2009 – 7
+2. A. – 1. 1. 2010 – 9
 
 731.11
+§5
+Nutzungen innerhalb des Gewässerraums
+1
+Innerhalb einer Breite von 3 m ab Oberkante der Böschung ist ausserhalb der Bauzonen entlang von Gewässern ein extensiv genutzter Grün- oder
 Streuestreifen anzulegen. Wo eine Uferbestockung fehlt, ist sie innerhalb dieses Streifens mindestens abschnittweise aufkommen zu lassen. Eine standortgemässe Beweidung ist erlaubt.
 2
 Es sind namentlich folgender Mitteleinsatz und folgende Nutzung untersagt:
