@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/59"
 title: "Ordinanza del DFI del 20 dicembre 2002 sulla promozione cinematografica (OPCin)"
 short: "OPCin"
 lang: "it"
-version: "2008-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/59/20081115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-59-20081115-it-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/59/20091001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-59-20091001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ del DFI sulla promozione cinematografica
 443.113
 
 (OPCin)
-del 20 dicembre 2002 (Stato 15 novembre 2008)
+del 20 dicembre 2002 (Stato 1° ottobre 2009)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 8, 11 capoverso 1 e 12 capoverso 3 della legge federale del
@@ -38,7 +38,8 @@ I principi di promozione del DFI (Dipartimento) descrivono gli obiettivi di prom
 finanziari per:
 a.
 
-la stesura di sceneggiature, lo sviluppo di progetti, la realizzazione e la distribuzione di film svizzeri e di coproduzioni;
+la stesura di sceneggiature, lo sviluppo di progetti, la realizzazione e la
+distribuzione di film svizzeri e di coproduzioni;
 
 abis.2 la commercializzazione di film svizzeri e di coproduzioni, in particolare per
 l’attività promozionale e la distribuzione;
@@ -52,11 +53,12 @@ la promozione della cultura cinematografica;
 
 d.
 
-la promozione della formazione e dell’aggiornamento professionale dei mestieri del cinema;
+la promozione della formazione e dell’aggiornamento professionale dei
+mestieri del cinema;
 
 e.
 
-... 3
+…3
 
 Art. 3
 
@@ -80,7 +82,8 @@ Abrogata dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 Lingue. Arti. Cultura
 
 2 Se i richiedenti richiedono un aiuto finanziario per la stesura di sceneggiature, lo
-sviluppo di progetti e la realizzazione di film e coproduzioni svizzere, debbono dimostrare la propria indipendenza.
+sviluppo di progetti e la realizzazione di film e coproduzioni svizzere, debbono
+dimostrare la propria indipendenza.
 3 Sono considerate indipendenti le aziende che:
 
 a.
@@ -166,7 +169,8 @@ Schema di ripartizione e importi massimi
 
 1 Ogni anno l’Ufficio federale della cultura (Ufficio) suddivide i mezzi disponibili
 
-tra i singoli settori e strumenti di promozione. Al riguardo l’Ufficio prepara un apposito schema.
+tra i singoli settori e strumenti di promozione. Al riguardo l’Ufficio prepara un
+apposito schema.
 2 L’Ufficio pubblica ogni anno gli importi massimi che possono essere concessi ai
 singoli settori e strumenti di promozione.
 3 In regola generale, un aiuto finanziario della promozione cinematografica selettiva
@@ -268,15 +272,12 @@ casi giustificati l’Ufficio può fare eccezioni a seguito di una richiesta scr
 4 Per i documentari non è richiesta un’autorizzazione anticipata ai sensi del capo-
 
 verso 3, se le riprese sono necessarie:
-a.
 
 7
 8
 9
 
 4
-
-per fissare eventi unici e irripetibili, che sono parte integrante del progetto;
 
 Introdotto dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 Introdotto dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
@@ -285,16 +286,20 @@ Introdotto dal n. I dell’O del DFI del 22 giu. 2006, in vigore dal 1° gen. 20
 
 Promozione cinematografica
 
-b.
-
 443.113
+
+a.
+
+per fissare eventi unici e irripetibili, che sono parte integrante del progetto;
+
+b.
 
 per ottenere testimonianze di protagonisti essenziali che non potrebbero
 essere procurate più tardi.10
 
 5 Nei casi di cui al capoverso 4 occorre presentare una richiesta di aiuto alla realiz-
 
-zazione entro 6 mesi dall’inizio anticipato delle riprese; questo deve figurare nella
+zazione entro sei mesi dall’inizio anticipato delle riprese; questo deve figurare nella
 documentazione inoltrata. Per le riprese principali il capoverso 3 vale per analogia.11
 Art. 12
 
@@ -316,7 +321,7 @@ il film possa essere realizzato nel rispetto dell’indipendenza artistica ed ec
 
 b.
 
-...12
+…12
 
 c.
 
@@ -362,15 +367,44 @@ Abrogata dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 5
 
 443.113
-Art. 1413
 
 Lingue. Arti. Cultura
+
+4 Le serie televisive (film di fiction e documentari) possono essere promosse se sono
+
+concepite e prodotte come insieme in modo da risultare valutabili in quanto tali sulla
+base dei criteri contemplati dall’articolo 4 e dai regimi di promozione allegati.13
+5 Una serie televisiva è promossa a condizione che:
+
+a.
+
+la serie sia sviluppata sotto la responsabilità della società di produzione
+richiedente e realizzata da quest’ultima nel rispetto dell’indipendenza artistica ed economica;
+
+b.
+
+la realizzazione della serie non pregiudichi l’indipendenza della società di
+produzione richiedente;
+
+c.
+
+l’emittente televisiva coproduttrice programmi e presenti la serie, come
+insieme e in singoli episodi, in modo attraente;
+
+d.
+
+la serie realizzata come insieme permetta la commercializzazione come tale
+oltre allo sfruttamento da parte dell’emittente televisiva coproduttrice, i
+diritti e le partecipazioni ad appannaggio della società di produzione consentano una commercializzazione indipendente e attiva della serie e si comprovi
+che una tale commercializzazione è prevista.14
+
+Art. 1415
 
 Promozione di film delle nuove leve
 
 Sono considerati film delle nuove leve i primi due lungometraggi di un regista.
-Art. 1514
-Art. 1615
+Art. 1516
+Art. 1617
 
 Promozione della distribuzione e diffusione di film
 
@@ -382,6 +416,24 @@ sfruttamento di un film nei cinema.
 
 costi delle misure pubblicitarie e promozionali nonché di altre misure volte allo
 sfruttamento di un film al di fuori dei cinema.
+
+13
+14
+15
+16
+17
+
+6
+
+Introdotto dal n. I dell’O del DFI dell’8 set. 2009, in vigore 1° ott. 2009 (RU 2009 4719).
+Introdotto dal n. I dell’O del DFI dell’8 set. 2009, in vigore 1° ott. 2009 (RU 2009 4719).
+Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
+Abrogato dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
+Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
+
+Promozione cinematografica
+
+443.113
 
 Capitolo 3: Procedura di esame
 Sezione 1: Richiesta ed esame formale
@@ -403,7 +455,7 @@ Lingua
 
 francese. Le richieste in romancio devono essere inoltrate con sufficiente anticipo
 per essere tradotte prima della riunione di valutazione.
-2 ...16
+2 …18
 
 Art. 19
 
@@ -417,23 +469,7 @@ progetto da promuovere.
 
 allegati è stata inoltrata all’Ufficio oppure consegnata alla Posta Svizzera o a una
 rappresentanza diplomatica o consolare svizzera per essere recapitata all’Ufficio.
-13
-14
-15
-16
-
-6
-
-Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
-Abrogato dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
-Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
-Abrogato dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
-
-Promozione cinematografica
-
 Art. 20
-
-443.113
 
 Verifica della completezza e dei requisiti formali
 
@@ -450,14 +486,27 @@ b.
 
 il richiedente soddisfa i requisiti formali per la promozione;
 
-c.17 la persona richiedente ha adempiuto gli impegni derivanti da precedenti procedure di cui agli articoli 33–35.
+c.19 la persona richiedente ha adempiuto gli impegni derivanti da precedenti procedure di cui agli articoli 33–35.
 3 L’Ufficio può esigere informazioni o documentazione aggiuntiva.
 4 Se l’Ufficio riscontra gravi lacune o se i requisiti di cui al capoverso 2 non sono
 
-adempiuti, può restituire la richiesta al richiedente senza entrare in materia. Il richiedente può esigere una decisione formale di non entrata in materia.
+adempiuti, può restituire la richiesta al richiedente senza entrare in materia. Il
+richiedente può esigere una decisione formale di non entrata in materia.
+
+18
+19
+
+Abrogato dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
+Introdotta dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
+
+7
+
+443.113
+
+Lingue. Arti. Cultura
 
 Sezione 2: Valutazione
-Art. 2118
+Art. 2120
 
 Commissioni di esperti, coinvolgimento di esperti
 
@@ -490,20 +539,7 @@ a un esperto per una valutazione scritta.
 
 richieste. Nel caso in cui gli mancasse la dovuta cognizione di causa la valutazione
 della richiesta è affidata a una persona ritenuta idonea quale esperta.
-
-17
-18
-
-Introdotta dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
-Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
-
-7
-
-443.113
-
-Lingue. Arti. Cultura
-
-Art. 2219
+Art. 2221
 Art. 23
 
 Modalità di lavoro
@@ -522,7 +558,20 @@ l’Ufficio possono chiedere ulteriori valutazioni scritte.
 all’Ufficio. Oltre all’approvazione e al rifiuto, le commissioni possono proporre di
 respingere il progetto affinché venga rielaborato. Le commissioni possono chiedere
 aiuti finanziari per questa rielaborazione.
-5 Di ogni riunione è steso un verbale.20
+
+20
+21
+
+8
+
+Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
+Abrogato dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
+
+Promozione cinematografica
+
+443.113
+
+5 Di ogni riunione è steso un verbale.22
 6 I membri delle commissioni sono tenuti alla riservatezza sulle delibere.
 
 Art. 24
@@ -537,7 +586,7 @@ ricusarsi per tutta la durata della riunione della commissione.
 cipazione alla valutazione ha un’importanza minima.
 3 Sono considerati prevenuti ai sensi dell’articolo 10 della legge federale del 20
 
-dicembre 196821 sulla procedura amministrativa (PA) gli esperti che:
+dicembre 196823 sulla procedura amministrativa (PA) gli esperti che:
 a.
 
 sono personalmente e direttamente interessati dalla decisione da adottare;
@@ -559,23 +608,7 @@ Decisione in base alla valutazione
 1 In regola generale l’Ufficio segue la proposta delle commissioni o della persona
 
 incaricata in qualità di esperta. Se la sua decisione è divergente, deve fornire una
-motivazione.22
-19
-20
-21
-22
-
-8
-
-Abrogato dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
-Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
-RS 172.021
-Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
-
-Promozione cinematografica
-
-443.113
-
+motivazione.24
 2 Qualora,
 
 dopo un’approvazione, la situazione effettiva dovesse modificarsi a
@@ -590,14 +623,32 @@ Dichiarazioni d’intenti
 emana una dichiarazione d’intenti, di durata limitata, che specifica tali requisiti.
 2 Contemporaneamente l’Ufficio comunica per iscritto ai richiedenti la raccomanda-
 
-zione della commissione. ...23
-3 L’Ufficio stabilisce definitivamente l’ammontare del contributo non appena il ri-
+zione della commissione. …25
+3 L’Ufficio
 
-chiedente dimostra che i requisiti sono soddisfatti.
+stabilisce definitivamente l’ammontare del contributo non appena il
+richiedente dimostra che i requisiti sono soddisfatti.
+
 4 Allo scadere del termine per l’adempimento dei requisiti, si estingue un eventuale
 
 diritto alla promozione. L’avente diritto può inoltrare, con sufficiente anticipo e per
 iscritto, una richiesta di proroga, motivandola. Oltre a descrivere l’avanzamento del
+22
+23
+24
+25
+
+Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
+RS 172.021
+Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
+Per. abrogato dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
+
+9
+
+443.113
+
+Lingue. Arti. Cultura
+
 progetto, la richiesta deve certificare che il progetto può essere ultimato in virtù
 della proroga.
 5 Se ciò appare improbabile o se i mezzi finanziari non possono rimanere vincolati
@@ -610,35 +661,19 @@ Approvazione della richiesta
 1 Un’approvazione è notificata sotto forma di decisione formale. Se l’approvazione
 
 della richiesta non è vincolata da condizioni e obblighi, si rinuncia alla motivazione
-e ai rimedi giuridici ai sensi dell’articolo 35 capoverso 3 PA24.
+e ai rimedi giuridici ai sensi dell’articolo 35 capoverso 3 PA26.
 Art. 28
 
 Rifiuto o approvazione parziale della richiesta
 
 1 Se l’Ufficio approva solo in parte o rifiuta la richiesta, il richiedente può esigere
 
-una decisione motivata e impugnabile entro trenta giorni dal ricevimento della comunicazione.
+una decisione motivata e impugnabile entro 30 giorni dal ricevimento della comunicazione.
 2 Oltre al rifiuto o all’approvazione parziale, l’Ufficio comunica alla persona richiedente la proposta e la motivazione della commissione o della persona incaricata in
-qualità di esperta.25
+qualità di esperta.27
 3 Se una richiesta è stata respinta, può essere presentata una seconda volta a con-
 
-dizione che il progetto e segnatamente i punti criticati siano stati rielaborati sostanzialmente. La richiesta deve essere inoltrata entro 12 mesi dalla notifica.26
-
-23
-24
-25
-26
-
-Per. abrogato dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
-RS 172.021
-Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
-Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
-
-9
-
-443.113
-
-Lingue. Arti. Cultura
+dizione che il progetto e segnatamente i punti criticati siano stati rielaborati sostanzialmente. La richiesta deve essere inoltrata entro dodici mesi dalla notifica.28
 
 Sezione 4: Contratti di prestazione
 Art. 29
@@ -646,6 +681,20 @@ Art. 29
 delle organizzazioni che beneficiano di una promozione, le loro attività, la loro collaborazione con altre organizzazioni, i mezzi, il contributo con riserva della competenza di budget delle Camere federali, l’obbligo di resoconto, i criteri di valutazione
 e l’obbligo di rendiconto.
 2 In regola generale, sono stipulati per un triennio.
+
+26
+27
+28
+
+10
+
+RS 172.021
+Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
+Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
+
+Promozione cinematografica
+
+443.113
 
 Capitolo 4: Erogazione del contributo
 Sezione 1: Versamento
@@ -664,7 +713,7 @@ Versamento dilazionato
 progetto.
 2 Il 10 per cento o 50 000 franchi al massimo del contributo assegnato viene tratte-
 
-nuto a garanzia della presentazione del rendiconto.27
+nuto a garanzia della presentazione del rendiconto.29
 3 La decisione deve fissare le rate e le condizioni del loro versamento.
 
 Art. 32
@@ -688,31 +737,34 @@ decisione.
 2 La decisione stabilisce che tipo di resoconto debba fornire il beneficiario dell’aiuto
 
 finanziario al termine del progetto, della manifestazione o dell’anno d’esercizio.
-27
-
-10
-
-Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
-
-Promozione cinematografica
-
-443.113
-
 3 In caso di inottemperanza all’obbligo di resoconto, malgrado sollecito scritto, è
 
 possibile annullare la decisione ed esigere il rimborso integrale o parziale dell’aiuto
 finanziario.
 Art. 34
 
-Citazione della promozione e copia d’obbligo28
+Citazione della promozione e copia d’obbligo30
 
 1 Il beneficiario è tenuto a citare in modo ben visibile l’aiuto finanziario dell’Ufficio.
 
 L’Ufficio regola le modalità.
 2 La persona beneficiaria è tenuta a consegnare all’Ufficio una copia d’obbligo del
 
-film promosso su DVD o video insieme al rendiconto di cui all’articolo 35.29
+film promosso su DVD o video insieme al rendiconto di cui all’articolo 35.31
+29
+30
+31
+
+Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
+Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
+Introdotto dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
+
+11
+
+443.113
 Art. 35
+
+Lingue. Arti. Cultura
 
 Obbligo di rendiconto
 
@@ -724,7 +776,7 @@ occorre presentare all’Ufficio un rendiconto completo.
 inesattezze, può fare effettuare la revisione totale del consuntivo. Se il consuntivo
 risulta errato, il beneficiario dell’aiuto finanziario deve assumersi i costi della revisione.
 2bis Se l’aiuto finanziario supera 100 000 franchi è necessario inoltrare un rendiconto
-esaminato da una società fiduciaria indipendente.30
+esaminato da una società fiduciaria indipendente.32
 3 Se il rendiconto non viene consegnato, o soltanto in maniera incompleta, è possi-
 
 bile revocare la decisione ed esigere il rimborso integrale o parziale dell’aiuto finanziario.
@@ -739,11 +791,6 @@ Film aventi diritto alla promozione
 1 Possono essere promossi in base al successo i seguenti film svizzeri e le seguenti
 
 coproduzioni:
-
-28
-29
-30
-
 a.
 
 i film di una durata di almeno 60 minuti;
@@ -758,16 +805,7 @@ c.
 i programmi di una durata di almeno 60 minuti, comprendenti diversi film e
 distribuiti come unità di programma;
 
-Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
-Introdotto dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
-Introdotto dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
-
-11
-
-443.113
 d.
-
-Lingue. Arti. Cultura
 
 i programmi di una durata di almeno 60 minuti, comprendenti un cortometraggio svizzero e uno o più cortometraggi stranieri e distribuiti come unità
 di programma.
@@ -775,13 +813,26 @@ di programma.
 2 Le unità di programma di cui al capoverso 1 lettere b–d sono autorizzate soltanto
 
 se distribuite e proiettate tali e quali nella rispettiva regione linguistica.
-Art. 36a31
+Art. 36a33
 
 Iscrizione dei film
 
 1 Le società di distribuzione iscrivono all’Ufficio i film aventi diritto alla promo-
 
 zione ai sensi dell’articolo 36 entro la fine dell’anno civile in cui sono usciti.
+
+32
+33
+
+12
+
+Introdotto dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
+Introdotto dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
+
+Promozione cinematografica
+
+443.113
+
 2 I produttori iscrivono all’Ufficio i film aventi diritto alla promozione e segnalano
 
 un’eventuale partecipazione a festival (art. 41 cpv. 3) per farli riconoscere come tali
@@ -819,41 +870,38 @@ la società di proiezione registrata.
 all’aperto. Rientrano nella categoria delle società di proiezione di diritto pubblico
 anche quelle rette dal diritto privato.
 
-...32
+…34
 Art. 38
 
-Iscrizione delle persone aventi diritto alla promozione33
+Iscrizione delle persone aventi diritto alla promozione35
 
 1 Le persone aventi diritto alla promozione ai sensi dell’articolo 37 capoverso 1 si
 
-annunciano all’Ufficio entro la fine dell’anno civile in cui il film è uscito. Le iscrizioni avvenute dopo questa scadenza non vengono prese in considerazione.34
-2 ...35
+annunciano all’Ufficio entro la fine dell’anno civile in cui il film è uscito. Le iscrizioni avvenute dopo questa scadenza non vengono prese in considerazione.36
+2 ...37
 3 Per ciascun avente diritto iscritto, l’Ufficio apre un conto individuale.
-
-31
-32
-33
-34
-35
-
-12
-
-Introdotto dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
-Abrogata dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
-Introdotta dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
-Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
-Abrogato dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
-
-Promozione cinematografica
-
-443.113
-
 4 Ciascun titolare del conto è tenuto a fornire all’Ufficio le informazioni necessarie
 
 per gli accrediti.
 5 In base a tali informazioni l’Ufficio versa i contributi sul conto individuale.
 
-Sezione 2: Entrate di riferimento e calcolo degli aiuti finanziari36
+34
+35
+36
+37
+
+Abrogata dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
+Introdotta dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
+Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
+Abrogato dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
+
+13
+
+443.113
+
+Lingue. Arti. Cultura
+
+Sezione 2: Entrate di riferimento e calcolo degli aiuti finanziari38
 Art. 39
 
 Entrate di riferimento
@@ -864,15 +912,15 @@ entrate di riferimento incassate dalla società di proiezione per un determinato
 2 Sono determinanti quali entrate di riferimento le entrate lorde conteggiate setti-
 
 manalmente dalla società di proiezione nei confronti del distributore per ciascuno
-schermo.37 Se l’importo medio per ciascuna entrata conteggiata è inferiore a
+schermo.39 Se l’importo medio per ciascuna entrata conteggiata è inferiore a
 8 franchi, il numero di entrate di riferimento si ottiene dividendo per otto
 l’ammontare dei ricavi delle entrate.
 3 Se la società di proiezione pattuisce un forfait con il distributore a titolo di com-
 
 penso per i diritti di proiezione, il numero di entrate di riferimento si ottiene dividendo per cinque l’importo forfetario.
-4 Per i contributi che spettano agli aventi diritto vengono aggiunte al calcolo le en-
+4 Per i contributi che spettano agli aventi diritto vengono aggiunte al calcolo le
 
-trate di riferimento e i forfait conteggiati dalle società di proiezione di diritto pubblico nei confronti del distributore. Non sono prese in considerazione le entrate in
+entrate di riferimento e i forfait conteggiati dalle società di proiezione di diritto pubblico nei confronti del distributore. Non sono prese in considerazione le entrate in
 occasione di festival.
 5 Per il calcolo delle entrate di riferimento in una regione linguistica sono prese in
 
@@ -891,26 +939,29 @@ di 70 000 per ciascuna regione linguistica.
 2 Superate queste soglie, il contributo concesso a una società di proiezione viene
 
 suddiviso proporzionalmente tra tutte le società che hanno proiettato il film in questione.
-
-36
-37
-
-Originaria Sez. 3. Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006
-(RU 2006 2643).
-Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
-
-13
-
-443.113
 Art. 41
-
-Lingue. Arti. Cultura
 
 Soglia minima di entrate di riferimento
 
 1 Non vengono accreditati contributi se un film di fiction non ha riscosso almeno
 
-10 000 entrate di riferimento e un film documentario almeno 5000 entrate di riferimento nell’arco di tempo sancito dall’articolo 39 capoverso 5.38
+10 000 entrate di riferimento e un film documentario almeno 5000 entrate di riferimento nell’arco di tempo sancito dall’articolo 39 capoverso 5.40
+
+38
+39
+40
+
+14
+
+Originaria Sez. 3. Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006
+(RU 2006 2643).
+Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
+Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
+
+Promozione cinematografica
+
+443.113
+
 2 Non occorre comprovare una soglia minima di entrate:
 
 a.
@@ -924,7 +975,7 @@ per importi bonificati a società di proiezione.
 3 Se un film svizzero o una coproduzione con regia svizzera e produzione delegata
 
 svizzera partecipa al concorso ufficiale di un importante festival estero, gli vengono
-accreditate 5000 entrate di riferimento al momento del suo lancio nei cinema svizzeri. L’Ufficio pubblica un elenco dei festival e delle sezioni ammesse.39
+accreditate 5000 entrate di riferimento al momento del suo lancio nei cinema svizzeri. L’Ufficio pubblica un elenco dei festival e delle sezioni ammesse.41
 Art. 42
 
 Calcolo dei contributi
@@ -946,17 +997,19 @@ maggioranza estera con produttore delegato estero;
 c.
 
 0,50 se il regista è straniero e se si tratta di una coproduzione a maggioranza
-estera.40
+estera.42
 
 2 Se si tratta di un documentario di una durata di almeno 60 minuti o di un programma documentario di durata identica, i coefficienti di cui al capoverso 1 lettere a
 e b sono moltiplicati per 1,5.
-3 ...41
+3 ...43
 4 Il coefficiente maggiorato di cui al capoverso 2 si applica solo fino a 15 000 entrate
 
-di riferimento per regione linguistica.42
-5 Il contributo per cortometraggi ai sensi dell’articolo 36 capoverso 2 lettera b am-
+di riferimento per regione linguistica.44
+5 Il
 
-monta a un decimo delle entrate di riferimento del film principale.
+contributo per cortometraggi ai sensi dell’articolo 36 capoverso 2 lettera b
+ammonta a un decimo delle entrate di riferimento del film principale.
+
 6 Il contributo per programmi ai sensi dell’articolo 36 capoverso 2 lettera c è calco-
 
 lato proporzionalmente alla durata dei singoli film.
@@ -964,32 +1017,30 @@ lato proporzionalmente alla durata dei singoli film.
 
 sce alla percentuale svizzera nell’unità di programma ed è calcolato proporzionalmente alla durata totale di tale unità di programma.
 
-38
-39
-40
 41
 42
+43
+44
 
-14
-
-Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 Introdotto dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 Abrogato dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 
-Promozione cinematografica
+15
 
 443.113
 
-Sezione 3: Contributi di promozione43
+Lingue. Arti. Cultura
+
+Sezione 3: Contributi di promozione45
 Art. 43
 
 Suddivisione dei contributi
 
 1 Per ciascuna entrata di riferimento ai sensi dell’articolo 39 sono accreditati per
 
-ogni film a titolo di incentivo:44
+ogni film a titolo di incentivo:46
 a.
 
 per la sceneggiatura 80 centesimi;
@@ -1003,7 +1054,7 @@ c.
 
 per la produzione 3 franchi;
 
-d.45 per la distribuzione 2 franchi;
+d.47 per la distribuzione 2 franchi;
 e.
 
 per la società di proiezione 3.50 franchi.
@@ -1017,17 +1068,17 @@ loro.
 i mezzi disponibili, gli accrediti sono decurtati proporzionalmente.
 4 I contributi inferiori a 500 franchi all’anno e per persona avente diritto non ven-
 
-gono accreditati.46
+gono accreditati.48
 Art. 44
 
 Importi massimi
 
 L’accredito massimo per film, società di proiezione e regione cinematografica
-ammonta a 7500 franchi.47 Le società di proiezione unite da legami economici sono
+ammonta a 7500 franchi.49 Le società di proiezione unite da legami economici sono
 trattate come un’azienda unica.
 
-Sezione 4: Utilizzazione dei contributi accreditati48
-Art. 4549
+Sezione 4: Utilizzazione dei contributi accreditati50
+Art. 4551
 
 Generalità
 
@@ -1035,14 +1086,18 @@ Generalità
 
 sviluppo di progetti, la realizzazione o la distribuzione e l’attività promozionale a
 favore di nuovi film svizzeri o di nuove coproduzioni.
+2 I contributi superiori a 50 000 franchi per persona accreditati per la sceneggiatura e
 
-43
-44
+la regia sono versati a un produttore scelto dallo sceneggiatore o dal regista. Il produttore risponde dell’utilizzazione conforme alle disposizioni.
 45
 46
 47
 48
 49
+50
+51
+
+16
 
 Originaria Sez. 4. Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006
 (RU 2006 2643).
@@ -1053,34 +1108,29 @@ Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 Introdotto dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 
-15
+Promozione cinematografica
 
 443.113
 
-Lingue. Arti. Cultura
-
-2 I contributi superiori a 50 000 franchi per persona accreditati per la sceneggiatura e
-
-la regia sono versati a un produttore scelto dallo sceneggiatore o dal regista. Il produttore risponde dell’utilizzazione conforme alle disposizioni.
 3 Alla richiesta devono essere allegati i contratti concernenti l’utilizzazione degli
 
 accrediti.
 4 Le partecipazioni della regia o della sceneggiatura sono ammesse solo se risulta
 
 coperto il rispettivo compenso.
-Art. 45a50
+Art. 45a52
 
 Accrediti alla sceneggiatura
 
 Gli accrediti possono essere utilizzati per la stesura di una nuova sceneggiatura. La
 quota di accrediti sul totale del compenso deve figurare distintamente nei contratti.
-Art. 45b51
+Art. 45b53
 
 Accrediti alla regia
 
 Gli accrediti possono essere utilizzati per la regia di un progetto successivo. La
 quota di accrediti sul totale del compenso deve figurare distintamente nei contratti.
-Art. 45c52
+Art. 45c54
 
 Sviluppo di progetti e realizzazione
 
@@ -1092,7 +1142,7 @@ di film svizzeri o di coproduzioni fatto salvo per il capoverso 2.
 in coproduzioni minoritarie.
 3 Gli accrediti possono essere utilizzati per la postproduzione.
 
-Art. 45d53
+Art. 45d55
 
 Distribuzione e attività promozionale
 
@@ -1105,30 +1155,30 @@ preliminari documentabili e le copie di film. Per garanzie minime è possibile u
 d’Europa possono essere utilizzati se il rispettivo budget di realizzazione è inferiore
 a 10 milioni di franchi e a condizione che non sia possibile rivendicare alcuna altra
 promozione. Il distributore deve presentare una richiesta motivata e non può utilizzare più del 25 per cento dell’accredito annuo che gli spetta.
-Art. 45e54
+Art. 45e56
 
 Sfruttamento commerciale nei cinema
 
 Gli accrediti per le società di proiezione sono erogati direttamente.
-50
-51
+
 52
 53
 54
+55
+56
 
-16
-
 Introdotto dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 Introdotto dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 Introdotto dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 Introdotto dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 Introdotto dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 
-Promozione cinematografica
-
-Art. 46
+17
 
 443.113
+Art. 46
+
+Lingue. Arti. Cultura
 
 Utilizzazione a favore di terzi
 
@@ -1136,26 +1186,26 @@ Gli aventi diritto possono cedere l’accredito spettante a un altro avente diri
 medesima categoria, che è tenuto a ritirare e utilizzare l’importo in conformità alla
 presente ordinanza. Il contratto di cessione deve essere presentato all’Ufficio.
 
-Sezione 5: Riscossione degli accrediti e scadenze55
+Sezione 5: Riscossione degli accrediti e scadenze57
 Art. 47
 
-Riscossione56
+Riscossione58
 
 1 Chi intende riscuotere un accredito è tenuto a presentare un’apposita richiesta
 
-all’Ufficio. Si applicano le disposizioni dei capitoli 3 e 4.57
+all’Ufficio. Si applicano le disposizioni dei capitoli 3 e 4.59
 2 È vietato cedere e costituire in pegno gli accrediti prima che sia stata approvata la
 
 richiesta in merito al loro stanziamento.
-3 Gli accrediti a favore delle società di proiezione sono versati entro sessanta giorni
+3 Gli accrediti a favore delle società di proiezione sono versati entro 60 giorni
 
 dall’avvenuta iscrizione a credito.
 4 In caso di mancato adempimento di precedenti obblighi di reinvestimento e di
 
 rendiconto è possibile trattenere gli accrediti maturati fino all’adempimento. Gli
 accrediti possono essere erogati anche a rate allo scopo di assicurare il rispetto di
-condizioni legate al progetto.58
-Art. 47a59
+condizioni legate al progetto.60
+Art. 47a61
 
 Scadenza
 
@@ -1166,8 +1216,8 @@ viene prima della decorrenza. L’articolo 19 capoverso 3 è applicabile per ana
 
 Capitolo 6:
 Promozione cinematografica selettiva e legata al successo di società
-di distribuzione e di proiezione di film d’art et d’essai60
-Sezione 1: Distribuzione61
+di distribuzione e di proiezione di film d’art et d’essai62
+Sezione 1:63 Distribuzione
 Art. 48
 
 Società di distribuzione per il cinema d’art et d’essai
@@ -1175,13 +1225,15 @@ Società di distribuzione per il cinema d’art et d’essai
 Possono beneficiare della promozione le società di distribuzione registrate:
 a.
 
-55
-56
 57
 58
 59
 60
 61
+62
+63
+
+18
 
 che noleggiano in via continuativa film d’art et d’essai con schemi di sfruttamento di alto livello qualitativo e professionale riconosciuto; e
 Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
@@ -1192,12 +1244,11 @@ Introdotto dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 Introdotto dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 
-17
+Promozione cinematografica
 
-443.113
 b.
 
-Lingue. Arti. Cultura
+443.113
 
 il cui programma di distribuzione (prima proiezione) consta prevalentemente
 di film di questo tipo.
@@ -1207,15 +1258,15 @@ Art. 49
 Film che beneficiano della promozione
 
 Possono beneficiare di contributi di promozione film di fiction e documentari esteri
-di prima diffusione:62
+di prima diffusione:64
 a.
 
 annunciati all’Ufficio al più tardi il giorno stesso del loro lancio nelle sale;
 
-b.63 con costi di realizzazione inferiori a 10 milioni di franchi e
-c.64 la cui distribuzione non sia già stata promossa dal Programma MEDIA
+b.65 con costi di realizzazione inferiori a 10 milioni di franchi e
+c.66 la cui distribuzione non sia già stata promossa dal Programma MEDIA
 (promozione selettiva o automatica).
-Art. 49a65
+Art. 49a67
 
 Iscrizione
 
@@ -1232,7 +1283,7 @@ così come il numero di sale e le date di proiezione. Le entrate sono conteggiat
 alla fine del secondo anno successivo a quello del lancio del film.
 2 Un film deve aggiudicarsi almeno 2000 entrate e può beneficiare dei contributi di
 
-promozione fino a un tetto massimo di 30 000 entrate.66
+promozione fino a un tetto massimo di 30 000 entrate.68
 3 Nei limiti dei mezzi disponibili, è versato un importo di almeno 80 centesimi per
 
 ciascuna entrata.
@@ -1248,16 +1299,14 @@ Versamento e utilizzazione
 2 Il contributo non deve superare la metà dei costi, comprovati, a carico dell’impresa
 
 di distribuzione.
-3 Deve essere utilizzato per l’intera attività promozionale.67
+3 Deve essere utilizzato per l’intera attività promozionale.69
 
-62
-63
 64
 65
 66
 67
-
-18
+68
+69
 
 Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
@@ -1266,16 +1315,18 @@ Introdotto dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 
-Promozione cinematografica
+19
 
 443.113
+
+Lingue. Arti. Cultura
 
 4 La società di distribuzione è tenuta a presentare il consuntivo annuo e un estratto
 
 conto dettagliato delle entrate vendute nonché un rapporto sull’utilizzazione dei
 contributi ottenuti.
 
-Sezione 2:68 Promozione delle sale cinematografiche
+Sezione 2:70 Promozione delle sale cinematografiche
 Art. 51a
 
 Società di proiezione
@@ -1332,25 +1383,25 @@ Art. 53
 
 Diritto previgente: abrogazione
 
-1 Il Regolamento del DFI del 13 dicembre 199669 relativo alla produzione cinemato-
+1 Il Regolamento del DFI del 13 dicembre 199671 relativo alla produzione cinemato-
 
 grafica selettiva è abrogato.
-68
-69
+70
+71
+
+20
 
 Introdotta dal n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 [RU 1997 1598]
 
-19
+Promozione cinematografica
 
 443.113
 
-Lingue. Arti. Cultura
-
-2 Il Regolamento del DFI del 13 dicembre 199670 relativo all’esecuzione della promozione cinematografica legata al successo è abrogato, con riserva dell’articolo 54
+2 Il Regolamento del DFI del 13 dicembre 199672 relativo all’esecuzione della promozione cinematografica legata al successo è abrogato, con riserva dell’articolo 54
 della presente ordinanza.
 
-Art. 5471
+Art. 5473
 
 Disposizioni transitorie relative alla modifica del 22 giugno 2006
 
@@ -1376,25 +1427,26 @@ Art. 55
 Entrata in vigore
 
 1 La presente ordinanza entra in vigore il 1° gennaio 2003.
-2 L’allegato vige fino al 31 dicembre 2010.72
-3 La durata di validità dell’allegato è prolungata fino al 30 giugno 2006.73
+2 L’allegato vige fino al 31 dicembre 2010.74
+3 La durata di validità dell’allegato è prolungata fino al 30 giugno 2006.75
 
-70
-71
 72
 73
-
-20
+74
+75
 
 [RU 1997 1598, 1628, 2002 2766]
 Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 Nuovo testo giusta il n. I dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 Introdotto dal n. I dell’O del DFI dell’8 dic. 2005 (RU 2005 5725).
 
-Promozione cinematografica
+21
 
 443.113
-Allegato74
+
+Lingue. Arti. Cultura
+
+Allegato76
 (art. 2)
 
 Regimi di promozione cinematografica per gli anni 2006–2010
@@ -1449,16 +1501,19 @@ Obiettivi
 a. Gli obiettivi di promozione sono i seguenti:
 1.
 
-74
+76
+
+22
 
 sostenere la stesura di sceneggiature di qualità nell’ambito dei film di fiction
 per il cinema;
 
 Nuovo testo giusta il n. II dell’O del DFI del 22 giu. 2006 (RU 2006 2643).
 
-21
+Promozione cinematografica
 
 443.113
+
 2.
 
 sostenere la preparazione di progetti di qualità nell’ambito dei film documentari per il cinema;
@@ -1503,10 +1558,6 @@ sviluppo del progetto.
 
 2.1.3
 
-22
-
-Lingue. Arti. Cultura
-
 Strumenti di promozione e criteri determinanti
 per i film documentari
 
@@ -1521,11 +1572,13 @@ documentari per il cinema considera soprattutto i seguenti criteri:
 1. qualità artistica del progetto;
 2. potenziale cinematografico in funzione dell’originalità e dell’individualità del soggetto, dei protagonisti e della drammaturgia.
 
-Promozione cinematografica
+23
+
+443.113
 
 2.1.4
 
-443.113
+Lingue. Arti. Cultura
 
 Strumenti di promozione e criteri determinanti
 per i film d’animazione
@@ -1575,6 +1628,8 @@ b. Un’attenzione particolare è riservata alle nuove leve.
 
 2.2.2
 
+24
+
 Strumenti di promozione e criteri determinanti
 
 a.
@@ -1588,9 +1643,8 @@ b.
 La promozione cinematografica selettiva della realizzazione di film per il
 cinema considera soprattutto i seguenti criteri:
 
-23
+Promozione cinematografica
 
-443.113
 1.
 2.
 3.
@@ -1600,7 +1654,7 @@ cinema considera soprattutto i seguenti criteri:
 2.3
 2.3.1
 
-Lingue. Arti. Cultura
+443.113
 
 potenziale cinematografico della sceneggiatura o del trattamento;
 qualità e coerenza artistiche e tecniche del dossier di produzione in funzione del progetto inoltrato;
@@ -1630,8 +1684,6 @@ incentivare le coproduzioni volte a stimolare la produzione nazionale.
 
 Strumenti di promozione e criteri determinanti
 
-24
-
 a.
 
 La Confederazione promuove la realizzazione di coproduzioni minoritarie
@@ -1649,12 +1701,14 @@ minoritarie tra la Svizzera e l’estero considera soprattutto i seguenti criter
 5. possibilità di realizzare coproduzioni con regia svizzera (equilibrio tra
 coproduzioni minoritarie e maggioritarie su un periodo di quattro anni).
 
-Promozione cinematografica
+25
+
+443.113
 
 2.4
 2.4.1
 
-443.113
+Lingue. Arti. Cultura
 
 Promozione della realizzazione di film per la televisione
 Obiettivi
@@ -1679,7 +1733,9 @@ Strumenti di promozione e criteri determinanti
 
 a.
 
-La Confederazione promuove la realizzazione di film per la televisione mediante la promozione cinematografica legata al successo e la promozione cinematografica selettiva.
+La Confederazione promuove la realizzazione di film per la televisione
+mediante la promozione cinematografica legata al successo e la promozione
+cinematografica selettiva.
 
 b.
 
@@ -1703,6 +1759,8 @@ nonché alla popolarità del genere.
 
 2.5.2
 
+26
+
 Strumenti di promozione e criteri determinanti
 
 a.
@@ -1715,9 +1773,8 @@ b.
 
 La promozione cinematografica selettiva della realizzazione di cortometraggi considera soprattutto i seguenti criteri:
 
-25
+Promozione cinematografica
 
-443.113
 1.
 2.
 3.
@@ -1728,7 +1785,7 @@ La promozione cinematografica selettiva della realizzazione di cortometraggi con
 3.1
 3.1.1
 
-Lingue. Arti. Cultura
+443.113
 
 potenziale cinematografico della sceneggiatura;
 qualità e coerenza artistiche e tecniche del dossier di produzione in funzione del progetto inoltrato;
@@ -1767,8 +1824,6 @@ incentivare l’attività promozionale a favore di film svizzeri e di coproduzio
 
 3.1.2
 
-26
-
 Strumenti di promozione e criteri determinanti
 
 a.
@@ -1790,13 +1845,13 @@ lungometraggi svizzeri e di coproduzioni con regia svizzera vengono considerati 
 1. numero di proiezioni ed entrate nelle sale cinematografiche;
 2. numero di copie e di altri supporti al momento del lancio del film, in
 particolare per regione linguistica;
+27
 
-Promozione cinematografica
-
+443.113
 3.
 4.
 
-443.113
+Lingue. Arti. Cultura
 
 sufficiente sfruttamento commerciale nelle sale cinematografiche
 all’interno di una singola regione linguistica;
@@ -1843,14 +1898,16 @@ grado di consolidare il successo del cinema svizzero all’estero.
 3.2.2
 a.
 
+28
+
 Strumenti di promozione e criteri determinanti
 La Confederazione promuove l’attività promozionale di film svizzeri
 all’estero mettendo a disposizione i mezzi necessari in collaborazione con le
-istituzioni competenti. A tale scopo stipula un contratto di prestazioni e con27
+istituzioni competenti. A tale scopo stipula un contratto di prestazioni e con-
+
+Promozione cinematografica
 
 443.113
-
-Lingue. Arti. Cultura
 
 corda una strategia promozionale soprattutto per festival e mercati cinematografici. Questa strategia è verificata annualmente.
 b.
@@ -1892,7 +1949,7 @@ Gli obiettivi di promozione sono i seguenti:
 1.
 
 nominare e premiare i migliori film e operatori svizzeri del settore dell’anno
-precedente conformemente all’ordinanza del DFI del 30 settembre 200475
+precedente conformemente all’ordinanza del DFI del 30 settembre 200477
 concernente il Premio del cinema svizzero. In regola generale ai film
 d’animazione è attribuito un premio a scadenze biennali;
 
@@ -1902,9 +1959,7 @@ sensibilizzare il pubblico nei confronti della creazione cinematografica svizzer
 
 3.3.2
 
-75
-
-28
+77
 
 Strumenti di promozione e criteri determinanti
 
@@ -1920,9 +1975,11 @@ nell’ordinanza concernente il Premio del cinema svizzero.
 
 RS 443.116
 
-Promozione cinematografica
+29
 
 443.113
+
+Lingue. Arti. Cultura
 
 c.
 
@@ -1955,6 +2012,8 @@ d’art e d’essai stranieri che contribuiscono in misura determinante alla plu
 
 4.2
 
+30
+
 Strumenti di promozione e criteri determinanti
 
 a.
@@ -1985,15 +2044,13 @@ d’essai provenienti dai Paesi più diversi, di cui al capitolo 6 OPCin, consid
 proiezione;
 2. qualità dei programmi delle società di proiezione.
 
-29
-
-443.113
+Promozione cinematografica
 
 5
 5.1
 5.1.1
 
-Lingue. Arti. Cultura
+443.113
 
 Promozione della cultura cinematografica
 Promozione dei festival
@@ -2037,8 +2094,6 @@ contribuiscono alla sensibilizzazione del pubblico svizzero nei confronti della 
 
 5.2.2
 
-30
-
 Strumenti di promozione e criteri determinanti
 
 a.
@@ -2050,8 +2105,9 @@ b.
 
 Nell’ambito della promozione di manifestazioni sporadiche di cultura cinematografica vengono considerati soprattutto i seguenti criteri:
 
-Promozione cinematografica
+31
 
+443.113
 1.
 2.
 3.
@@ -2059,7 +2115,7 @@ Promozione cinematografica
 5.3
 5.3.1
 
-443.113
+Lingue. Arti. Cultura
 
 qualità della manifestazione;
 originalità della manifestazione;
@@ -2107,13 +2163,13 @@ L’obiettivo consiste nel permettere alle riviste cinematografiche che informan
 modo approfondito e critico sull’attuale creazione cinematografica, in particolare
 quella svizzera, di dotarsi di strutture professionali in grado di consolidarne e svilupparne i principi editoriali.
 
-31
+32
 
-443.113
+Promozione cinematografica
 
 5.4.2
 
-Lingue. Arti. Cultura
+443.113
 
 Strumenti di promozione e criteri determinanti
 
@@ -2143,8 +2199,6 @@ archiviazione e di restauro.
 
 5.5.2
 
-32
-
 Strumenti di promozione e criteri determinanti
 
 a.
@@ -2164,11 +2218,13 @@ mondiale d’importanza culturale, storica e sociale preminente;
 3. facilità, per il pubblico, di accedere al patrimonio cinematografico conservato;
 4. facilità, per la ricerca, di accedere al patrimonio cinematografico conservato.
 
-Promozione cinematografica
+33
+
+443.113
 
 6
 
-443.113
+Lingue. Arti. Cultura
 
 Promozione della formazione professionale e
 della formazione permanente
@@ -2204,23 +2260,17 @@ soprattutto i seguenti criteri:
 istituzioni;
 3. qualità dei film di diploma.
 
-c.76 Gli aiuti finanziari per gli stagisti sono erogati nel quadro della promozione
+c.78 Gli aiuti finanziari per gli stagisti sono erogati nel quadro della promozione
 della realizzazione. Gli stages devono rappresentare un contributo coerente
 alla formazione professionale o alla formazione permanente degli stagisti;
 d.
 
-76
+78
+
+34
 
 La Confederazione promuove la formazione professionale e la formazione
 permanente di qualità per le persone occupate nel settore cinematografico
 nel quadro del Programma europeo MEDIA.
 
 La lett. c del n. 6.2 entra in vigore il 1° gen. 2007 (RU 2006 2643 n. III cpv. 2).
-
-33
-
-443.113
-
-34
-
-Lingue. Arti. Cultura

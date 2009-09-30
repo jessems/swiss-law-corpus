@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/59"
 title: "Ordonnance du DFI du 20 décembre 2002 sur l'encouragement du cinéma (OECin)"
 short: "OECin"
 lang: "fr"
-version: "2008-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/59/20081115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-59-20081115-fr-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/59/20091001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-59-20091001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’encouragement du cinéma
 443.113
 
 (OECin)
-du 20 décembre 2002 (Etat le 15 novembre 2008)
+du 20 décembre 2002 (Etat le 1er octobre 2009)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 8, 11, al. 1, et 12, al. 3, de la loi fédérale du 14 décembre 2001
@@ -31,7 +31,8 @@ Art. 1
 
 Objet
 
-La présente ordonnance règle les conditions et la procédure pour l’octroi d’aides financières destinées à l’encouragement sélectif du cinéma et à l’encouragement du
+La présente ordonnance règle les conditions et la procédure pour l’octroi d’aides
+financières destinées à l’encouragement sélectif du cinéma et à l’encouragement du
 cinéma lié au succès.
 Art. 2
 
@@ -59,7 +60,7 @@ du cinéma;
 
 e.
 
-... 3
+…3
 
 RO 2003 305
 1
@@ -133,7 +134,8 @@ l’impact économique sur la création cinématographique suisse indépendante;
 
 e.
 
-la contribution en faveur des objectifs de politique culturelle que sont la diversité, la continuité, l’échange et la collaboration.
+la contribution en faveur des objectifs de politique culturelle que sont la
+diversité, la continuité, l’échange et la collaboration.
 
 Art. 5
 
@@ -218,9 +220,9 @@ s’agissant des industries techniques: l’attribution des travaux essentiels d
 production et de postproduction.
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l'O du DFI du 28 oct. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 28 oct. 2008, en vigueur depuis le
 15 nov. 2008 (RO 2008 5071).
-Introduit par le ch. I de l'O du DFI du 28 oct. 2008, en vigueur depuis le
+Introduit par le ch. I de l’O du DFI du 28 oct. 2008, en vigueur depuis le
 15 nov. 2008 (RO 2008 5071).
 
 3
@@ -296,10 +298,11 @@ Encouragement du cinéma
 3 Le tournage d’un film pour lequel une demande d’aide financière a été déposée ne
 
 doit pas débuter avant que la décision relative à cette demande n’ait été prise. Le
-non-respect de cette prescription entraîne la suppression de la contribution d’encouragement. Si le cas le justifie, l’office peut autoriser des exceptions lorsqu’une demande à cet effet a été soumise par écrit avant le début du tournage du film.
-4 Une autorisation anticipée au sens de l’al. 3 n’est pas nécessaire pour les films do-
+non-respect de cette prescription entraîne la suppression de la contribution d’encouragement. Si le cas le justifie, l’office peut autoriser des exceptions lorsqu’une
+demande à cet effet a été soumise par écrit avant le début du tournage du film.
+4 Une autorisation anticipée au sens de l’al. 3 n’est pas nécessaire pour les films
+documentaires quand des travaux de tournage sont indispensables:
 
-cumentaires quand des travaux de tournage sont indispensables:
 a.
 
 afin de capter des événements uniques et exceptionnels, et qui sont une partie importante du projet;
@@ -333,7 +336,7 @@ que le film pourra être réalisé en toute indépendance aux points de vue arti
 
 b.
 
-... 12
+…12
 
 c.
 
@@ -351,7 +354,7 @@ une maison de production indépendante et une chaîne de télévision.
 2 Les films de télévision dont la durée est inférieure à 50 minutes sont considérés,
 
 dans le cadre de l’encouragement du cinéma, comme des courts métrages.
-3 Les chaînes de télévision coproductrices doivent garantir:
+
 10
 11
 12
@@ -365,6 +368,8 @@ Abrogée par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 443.113
 
 Langues. Arts. Culture
+
+3 Les chaînes de télévision coproductrices doivent garantir:
 
 a.
 
@@ -380,14 +385,61 @@ c.
 que les droits et les participations restant entre les mains du requérant permettent une exploitation active du film, à côté de l’utilisation de ce dernier
 par les chaînes de télévision coproductrices.
 
-Art. 1413
+4 Les séries télévisées (films de fiction et documentaires) peuvent bénéficier d’un
+
+encouragement si elles sont conçues et produites comme un tout et si elles peuvent
+par conséquent être évaluées comme tel selon les critères de l’art. 4 et des régimes
+d’encouragement annexés.13
+5 Une série télévisée ne peut bénéficier d’un encouragement que s’il est garanti que:
+
+a.
+
+la série est développée sous la responsabilité de la société productrice qui
+dépose la demande et réalisée par celle-ci en toute indépendance des points
+de vue artistique et économique;
+
+b.
+
+la réalisation de la série ne met pas en danger l’indépendance de la société
+productrice qui dépose la demande;
+
+c.
+
+la chaîne de télévision coproductrice programme et présente la série dans
+son ensemble ainsi que ses différents épisodes dans des conditions attrayantes;
+
+d.
+
+la série produite comme un tout peut également être exploitée dans son
+intégralité à côté de l’utilisation de la chaîne de télévision coproductrice, que
+les droits et les participations restant entre les mains de la société de production permettent une exploitation indépendante et active de la série, et que la
+preuve est faite qu’une telle exploitation est prévue.14
+
+Art. 1415
 
 Encouragement des films de la relève
 
 Les deux premiers longs métrages tournés par un réalisateur sont considérés comme
 des films de la relève.
-Art. 1514
-Art. 1615
+
+13
+14
+15
+
+6
+
+Introduit par le ch. I de l’O du DFI du 8 sept. 2009, en vigueur depuis le 1er oct. 2009
+(RO 2009 4719).
+Introduit par le ch. I de l’O du DFI du 8 sept. 2009, en vigueur depuis le 1er oct. 2009
+(RO 2009 4719).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+
+Encouragement du cinéma
+
+443.113
+
+Art. 1516
+Art. 1617
 
 Encouragement de la distribution et de la diffusion de films
 
@@ -424,22 +476,7 @@ Langue
 
 en français ou en italien. Les demandes formulées en romanche doivent être présentées suffisamment tôt pour qu’elles puissent être traduites pour la séance d’expertise
 appelée à en délibérer.
-
-13
-14
-15
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-Abrogé par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-
-Encouragement du cinéma
-
-443.113
-
-2 ... 16
+2 …18
 
 Art. 19
 
@@ -453,13 +490,29 @@ projet pour lequel une aide est sollicitée.
 
 complète et les pièces jointes sont parvenues à l’office ou ont été confiées, pour être
 transmises à l’office, à un bureau de poste suisse ou à une représentation diplomatique ou consulaire suisse.
+
+16
+17
+18
+
+Abrogé par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Abrogé par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+
+7
+
+443.113
 Art. 20
+
+Langues. Arts. Culture
 
 Vérification de la complétude et des conditions
 
-1 L’office vérifie si le dossier de demande est complet. En cas d’insuffisances mi-
+1 L’office
 
-neures, il offre au requérant la possibilité de compléter ou de rectifier son dossier.
+vérifie si le dossier de demande est complet. En cas d’insuffisances
+mineures, il offre au requérant la possibilité de compléter ou de rectifier son dossier.
+
 2 L’office vérifie en outre:
 
 a.
@@ -470,7 +523,7 @@ b.
 
 si le requérant satisfait aux conditions formelles requises;
 
-c.17 si le requérant a satisfait aux obligations découlant de procédures antérieures
+c.19 si le requérant a satisfait aux obligations découlant de procédures antérieures
 au sens des art. 33 à 35.
 3 L’office peut exiger des informations ou des justificatifs supplémentaires.
 4 Si l’office constate des insuffisances majeures ou le non-respect des conditions au
@@ -482,18 +535,13 @@ Section 2
 
 Expertise
 
-Art. 2118
+Art. 2120
 
 Commission d’experts et mandats d’expertise
 
 1 Une commission d’experts permanente examine les demandes. Elle est subdivisée
 
 de la manière suivante:
-
-16
-17
-18
-
 a.
 
 le sous-comité «fiction» pour les demandes d’aide sélective à l’écriture de
@@ -506,26 +554,31 @@ b.
 le sous-comité «documentaire» pour les demandes d’aide sélective au développement de projets et à la réalisation d’un long métrage documentaire de
 cinéma ou de télévision;
 
-Abrogé par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-Introduite par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-
-7
-
-443.113
 c.
 
-Langues. Arts. Culture
-
-le sous-comité «exploitation et diversité» pour le suivi spécialisé des mesures d’encouragement de l’exploitation dans et hors des salles de cinéma selon l’art. 16 ainsi que des mesures d’encouragement selon l’art. 4 LCin.
+le sous-comité «exploitation et diversité» pour le suivi spécialisé des mesures d’encouragement de l’exploitation dans et hors des salles de cinéma
+selon l’art. 16 ainsi que des mesures d’encouragement selon l’art. 4 LCin.
 
 2 Dans le domaine des courts métrages et des films de fiction de télévision, les de-
 
 mandes d’aide sélective au développement de projets ou à la réalisation sont soumises à un expert pour une expertise écrite.
-3 Dans les autres domaines, l’office procède lui-même à l’examen matériel des de-
+3 Dans les autres domaines, l’office procède lui-même à l’examen matériel des
+demandes. Au cas où les connaissances techniques lui font défaut, il mandate une
+personne compétente qui procèdera à l’expertise de la demande.
 
-mandes. Au cas où les connaissances techniques lui font défaut, il mandate une personne compétente qui procèdera à l’expertise de la demande.
-Art. 2219
+19
+20
+
+8
+
+Introduite par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+
+Encouragement du cinéma
+
+443.113
+
+Art. 2221
 Art. 23
 
 Procédure de travail
@@ -543,7 +596,7 @@ Après entente avec l’office, elles peuvent demander en outre des expertises �
 
 recommandation à l’office. Outre l’acceptation ou le rejet d’un projet, les commissions peuvent proposer son renvoi pour qu’il soit remanié. Les commissions peuvent
 octroyer des aides financières pour ce remaniement.
-5 Un procès-verbal est élaboré lors de chaque séance.20
+5 Un procès-verbal est élaboré lors de chaque séance.22
 6 Les membres des commissions sont tenus d’observer le secret sur les délibérations.
 
 Art. 24
@@ -558,24 +611,15 @@ mission s’abstient de participer à l’ensemble de la séance.
 aux délibérations portant sur le projet concerné.
 3 Sont considérés comme ayant un intérêt personnel ou une opinion préconçue au
 
-sens de l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)21 les experts:
+sens de l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)23 les experts:
+
+21
+22
+23
+
 a.
 
-19
-20
-21
-
-8
-
 qui sont directement et personnellement concernés par une décision à prendre,
-
-Abrogé par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-RS 172.021
-
-Encouragement du cinéma
-
-443.113
 
 b.
 
@@ -585,6 +629,16 @@ c.
 
 qui exercent, ont exercé ou vont exercer une fonction artistique, technique
 ou organisationnelle dans un projet.
+
+Abrogé par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+RS 172.021
+
+9
+
+443.113
+
+Langues. Arts. Culture
 
 Section 3
 
@@ -596,7 +650,7 @@ Décision sur la base de l’expertise
 
 1 En règle générale, l’office suit la proposition de la commission ou de la personne
 
-mandatée comme expert. Il est tenu de motiver une décision divergente.22
+mandatée comme expert. Il est tenu de motiver une décision divergente.24
 2 Lorsque la situation de fait relative à une demande approuvée se modifie ultérieu-
 
 rement, l’office décide en règle générale sans consulter à nouveau la commission.
@@ -610,7 +664,7 @@ octroi de l’aide, l’office fait une déclaration d’intention, à durée de
 spécifiant ces conditions.
 2 L’office communique au même moment au requérant la proposition de la commis-
 
-sion. ... 23
+sion. …25
 3 L’office détermine définitivement le montant de la contribution d’encouragement
 
 lorsque le requérant fournit la preuve que les conditions sont remplies.
@@ -629,22 +683,8 @@ Art. 27
 Approbation de la demande
 
 L’approbation est notifiée au moyen d’une décision formelle. Si l’approbation de la
-demande n’est subordonnée à aucune condition ou charge, il est renoncé à la motivation et à l’indication des voies de droit, conformément à l’art. 35, al. 3, PA24.
-
-22
-23
-24
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-Phrase abrogée par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-RS 172.021
-
-9
-
-443.113
+demande n’est subordonnée à aucune condition ou charge, il est renoncé à la motivation et à l’indication des voies de droit, conformément à l’art. 35, al. 3, PA26.
 Art. 28
-
-Langues. Arts. Culture
 
 Rejet ou approbation partielle de la demande
 
@@ -654,11 +694,28 @@ peut, dans un délai de trente jours à compter de la réception de la communica
 exiger la notification d’une décision motivée pouvant faire l’objet d’un recours.
 2 L’office communique au requérant avec le rejet ou l’approbation partielle, la pro-
 
-position et la motivation de la commission ou de la personne mandatée comme expert.25
+position et la motivation de la commission ou de la personne mandatée comme
+expert.27
+24
+25
+26
+27
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Phrase abrogée par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+RS 172.021
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+
+Encouragement du cinéma
+
+443.113
+
 3 Lorsqu’une demande a été rejetée, le projet peut être soumis une seconde fois s’il a
 
 subi un remaniement essentiel portant sur les points critiqués. La seconde demande
-se fait dans les 12 mois à compter de la communication.26
+se fait dans les 12 mois à compter de la communication.28
 
 Section 4
 
@@ -695,29 +752,27 @@ Echelonnement des paiements
 fonction de l’avancement du projet.
 2 10 % de l’aide attribuée ou 50 000 francs au maximum sont retenus afin de garantir
 
-l’obligation de présenter des comptes.27
+l’obligation de présenter des comptes.29
 3 La décision fixe les tranches et les conditions à remplir pour leur paiement.
 
-25
-26
-27
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-
-Encouragement du cinéma
-
 Art. 32
-
-443.113
 
 Prêts
 
 Lorsque l’aide financière est octroyée sous la forme d’un prêt, les conditions attachées à ce prêt, en particulier celles relatives au remboursement, sont spécifiées dans
 la décision.
+
+28
+29
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+
+11
+
+443.113
+
+Langues. Arts. Culture
 
 Section 2
 
@@ -738,14 +793,15 @@ tion du projet ou de la manifestation soutenue, ou encore à la fin de l’exerc
 être révoquée, et le remboursement total ou partiel de l’aide financière exigé.
 Art. 34
 
-Mention de l’encouragement et exemplaire de l’œuvre28
+Mention de l’encouragement et exemplaire de l’œuvre30
 
 1 Les bénéficiaires de l’aide financière doivent mentionner de façon bien visible
+
 l’aide financière octroyée par l’office. L’office règle les détails.
 2 Conjointement avec la remise du décompte selon l’art. 35, les bénéficiaires d’une
 
 aide financière mettent à la disposition de l’office un exemplaire du film soutenu,
-sur DVD ou vidéo.29
+sur DVD ou vidéo.31
 Art. 35
 
 Présentation des comptes
@@ -759,7 +815,7 @@ l’exercice.
 exiger que le décompte soit entièrement révisé. Si ces irrégularités se confirment, les
 coûts de la révision sont mis à la charge du bénéficiaire.
 2bis Quand l’aide financière est supérieure à 100 000 francs, un décompte vérifié par
-une société fiduciaire indépendante doit être présenté.30
+une société fiduciaire indépendante doit être présenté.32
 3 Lorsque, malgré un avertissement, le décompte n’a pas été présenté ou qu’il est
 
 incomplet, la décision peut être révoquée, et le remboursement total ou partiel de
@@ -767,19 +823,20 @@ cette dernière exigé.
 4 L’obligation de présenter un décompte ne s’applique pas aux prix et autres distinc-
 
 tions.
-28
-29
+
 30
+31
+32
+
+12
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 
-11
+Encouragement du cinéma
 
 443.113
-
-Langues. Arts. Culture
 
 Chapitre 5 Encouragement de films lié au succès
 Section 1
@@ -815,7 +872,7 @@ en tant qu’unité de programme.
 2 L’unité de programme au sens de l’al. 1, let. b à d, ne peut bénéficier de l’encou-
 
 ragement que si elle est distribuée et projetée sans modification dans la région linguistique concernée.
-Art. 36a31
+Art. 36a33
 
 Inscription de films
 
@@ -835,9 +892,7 @@ Personnes pouvant bénéficier de l’encouragement
 
 1 Les demandes pour l’encouragement lié au succès peuvent être déposées par:
 
-31
-
-12
+33
 
 a.
 
@@ -861,23 +916,27 @@ l’entreprise de projection enregistrée.
 
 Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 
-Encouragement du cinéma
+13
 
 443.113
 
+Langues. Arts. Culture
+
 2 Les entreprises de projection des collectivités publiques, les festivals, les open airs
 
-et les entreprises publiques ayant une forme juridique de droit privé ne peuvent bénéficier de l’encouragement.32
+et les entreprises publiques ayant une forme juridique de droit privé ne peuvent
+bénéficier de l’encouragement.34
 
-... 33
+…35
 Art. 38
 
-Inscription des personnes pouvant bénéficier de l’encouragement34
+Inscription des personnes pouvant bénéficier de l’encouragement36
 
 1 Les personnes pouvant bénéficier de l’encouragement au sens de l’art. 37, al. 1,
 
-sont tenues de s’inscrire auprès de l’office avant la fin de l’année civile durant laquelle le film a été lancé. Les inscriptions tardives ne sont pas recevables.35
-2 ... 36
+sont tenues de s’inscrire auprès de l’office avant la fin de l’année civile durant
+laquelle le film a été lancé. Les inscriptions tardives ne sont pas recevables.37
+2 … 38
 3 Pour chaque personne pouvant bénéficier de contributions d’encouragement ins-
 
 crite, l’office ouvre un compte.
@@ -888,7 +947,7 @@ l’octroi des bonifications.
 
 verser sur les comptes individuels.
 
-Section 237
+Section 239
 Entrées de référence et calcul du montant des aides financières
 Art. 39
 
@@ -900,7 +959,7 @@ sur la base du nombre de toutes les entrées encaissées par l’exploitant de s
 un film donné.
 2 Sont réputées entrées de référence les entrées payantes brutes par salle retenues
 
-dans le décompte hebdomadaire distributeur-exploitant.38 Si la somme comptabilisée
+dans le décompte hebdomadaire distributeur-exploitant.40 Si la somme comptabilisée
 par entrée est inférieure à 8 francs, le nombre des entrées de référence s’obtient en
 divisant par huit le montant, en francs, de la recette enregistrée pour ces entrées.
 3 Lorsque l’exploitant de salles convient avec le distributeur d’une rémunération for-
@@ -908,13 +967,15 @@ divisant par huit le montant, en francs, de la recette enregistrée pour ces ent
 faitaire pour les droits de projection, le nombre des entrées de référence s’obtient en
 divisant le montant du forfait par cinq.
 
-32
-33
 34
 35
 36
 37
 38
+39
+40
+
+14
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 Abrogé par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
@@ -924,11 +985,9 @@ Abrogé par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 Anciennement section 3.
 Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 
-13
+Encouragement du cinéma
 
 443.113
-
-Langues. Arts. Culture
 
 4 Le calcul des montants des aides financières revenant aux bénéficiaires prend en
 
@@ -961,7 +1020,7 @@ Nombre minimal d’entrées de référence
 1 Lorsque, dans le temps de programmation prévu à l’art. 39, al. 5, un film n’atteint
 
 pas un minimum de 10 000 entrées de référence, 5000 pour un documentaire, aucun
-montant n’est crédité.39
+montant n’est crédité.41
 2 Il n’y a pas de nombre minimal d’entrées à atteindre:
 
 a.
@@ -976,7 +1035,7 @@ pour les bonifications aux entreprises de projection.
 
 suisse délégué participe à un concours officiel d’un important festival étranger, lui
 seront accordées 5000 entrées de référence lors de sa sortie en salle. L’office publie
-la liste des festivals et des sections éligibles.40
+la liste des festivals et des sections éligibles.42
 Art. 42
 
 Calcul du montant des aides financières
@@ -986,10 +1045,8 @@ Calcul du montant des aides financières
 pondérées par les coefficients suivants:
 a.
 
-39
-40
-
-14
+41
+42
 
 1,00, lorsque la réalisation est suisse et qu’il s’agit d’une production suisse
 ou d’une coproduction avec la Suisse dans laquelle le producteur délégué est
@@ -998,9 +1055,11 @@ suisse ou domicilié en Suisse;
 Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 
-Encouragement du cinéma
+15
 
 443.113
+
+Langues. Arts. Culture
 
 b.
 
@@ -1009,15 +1068,15 @@ b.
 c.
 
 0,50, lorsque la réalisation est étrangère et qu’il s’agit d’une coproduction
-majoritairement étrangère.41
+majoritairement étrangère.43
 
 2 Lorsqu’il s’agit d’un film documentaire ou d’un programme documentaire d’une
 
 durée de 60 minutes au moins, les coefficients fixés à l’al. 1, let. a et b, sont multipliés par 1,5.
-3 ... 42
+3 …44
 4 Le coefficient majoré visé à l’al. 2 n’est valable que jusqu’à 15 000 entrées de réfé-
 
-rence par région linguistique.43
+rence par région linguistique.45
 5 Pour les courts métrages au sens de l’art. 36, al. 2, let. b, le montant de base s’élève
 
 à un dixième des entrées de référence pour le film principal.
@@ -1031,7 +1090,7 @@ l’unité de programme considérée.
 
 Section 3
 
-Répartition des aides financières44
+Répartition des aides financières46
 
 Art. 43
 
@@ -1052,7 +1111,7 @@ c.
 
 pour la production, 3 francs;
 
-d.45
+d.47
 
 pour la distribution, 2 francs;
 
@@ -1064,11 +1123,13 @@ pour l’exploitation en salle, 3 fr. 50.
 
 l’aide est réparti sur la base de la clé de répartition convenue entre eux.
 
-41
-42
 43
 44
 45
+46
+47
+
+16
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 Abrogé par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
@@ -1077,30 +1138,28 @@ Anciennement section 4. Nouvelle teneur selon le ch. I de l’O du DFI du 22 jui
 (RO 2006 2643).
 Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 
-15
+Encouragement du cinéma
 
 443.113
-
-Langues. Arts. Culture
 
 3 Lorsque les bonifications résultant du nombre d’entrées enregistré dépassent les
 
 montants de l’aide disponibles, les bonifications sont réduites en proportion.
 4 Les montants inférieurs à 500 francs par année et par bénéficiaire ne sont pas cré-
 
-dités.46
+dités.48
 Art. 44
 
 Montants maximaux
 
-Le montant maximal des bonifications est fixé à 7500 francs par film et par entreprise de projection et par région cinématographique.47 Les entreprises de projection
+Le montant maximal des bonifications est fixé à 7500 francs par film et par entreprise de projection et par région cinématographique.49 Les entreprises de projection
 liées économiquement sont traitées comme une seule entreprise.
 
 Section 4
 
-Utilisation des bonifications48
+Utilisation des bonifications50
 
-Art. 4549
+Art. 4551
 
 Utilisation
 
@@ -1112,32 +1171,31 @@ pement, à la réalisation ou à la distribution et à la promotion de nouveaux 
 par personne sont versées à une maison de production choisie par le bénéficiaire. La
 maison de production est tenue d’assurer une utilisation conforme à l’affectation
 fixée.
-3 Les contrats font état de l’affectation des bonifications et sont annexés à la demande.
+3 Les contrats font état de l’affectation des bonifications et sont annexés à la
+demande.
 4 Le réalisateur et le scénariste peuvent affecter leurs bonifications à la couverture
 
 du risque financier d’un projet uniquement si leurs honoraires sont garantis.
-Art. 45a50
+Art. 45a52
 
 Bonifications au scénario
 
 Les bonifications peuvent être affectées à l’écriture d’un nouveau scénario. La part
 des bonifications sur les honoraires doit être mentionnée séparément dans les
 contrats.
-Art. 45b51
+Art. 45b53
 
 Bonifications à la réalisation
 
 Les bonifications peuvent être affectées à un futur projet de réalisation. La part des
 bonifications sur les honoraires doit être mentionnée séparément dans les contrats.
 
-46
-47
 48
 49
 50
 51
-
-16
+52
+53
 
 Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
@@ -1146,11 +1204,12 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 
-Encouragement du cinéma
-
-Art. 45c52
+17
 
 443.113
+Art. 45c54
+
+Langues. Arts. Culture
 
 Développement de projets et production
 
@@ -1162,7 +1221,7 @@ ou à la production de films suisses ou de coproductions.
 être réinvesties dans des coproductions minoritaires.
 3 Les bonifications peuvent être affectées aux coûts de postproduction.
 
-Art. 45d53
+Art. 45d55
 
 Distribution et promotion
 
@@ -1177,7 +1236,7 @@ autre forme d’encouragement. Le distributeur doit déposer une demande fondée
 n’est pas autorisé à affecter à la distribution de films européens plus de 25 % de sa
 bonification annuelle.
 
-Art. 45e54
+Art. 45e56
 
 Exploitation dans les salles
 
@@ -1191,31 +1250,31 @@ même catégorie, qui pourra retirer le montant et devra l’utiliser conformém
 dispositions de la présente ordonnance. Le contrat de cession doit être présenté à
 l’office.
 
-52
-53
 54
+55
+56
+
+18
 
 Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 
-17
-
-443.113
-
-Langues. Arts. Culture
+Encouragement du cinéma
 
 Section 5
 
-Retrait des bonifications et délai d’expiration55
+Retrait des bonifications et délai d’expiration57
 
 Art. 47
 
-Retrait56
+Retrait58
+
+443.113
 
 1 Lorsqu’un bénéficiaire veut retirer une bonification, il doit adresser une demande à
 
-l’office. Les dispositions des chap. 3 et 4 sont applicables.57
+l’office. Les dispositions des chap. 3 et 4 sont applicables.59
 2 Les bonifications ne peuvent être ni cédées ni mises en gage avant que la requête
 
 demandant leur libération ait été approuvée.
@@ -1226,8 +1285,8 @@ demandant leur libération ait été approuvée.
 
 fications existantes peuvent être retenues jusqu’au moment où le bénéficiaire se sera
 acquitté de ses obligations. Les bonifications peuvent être versées par tranches afin
-d’assurer le respect des conditions liées au projet.58
-Art. 47a59
+d’assurer le respect des conditions liées au projet.60
+Art. 47a61
 
 Délai d’expiration
 
@@ -1239,24 +1298,22 @@ est applicable.
 
 Chapitre 6
 Encouragement sélectif et encouragement lié au succès des
-distributeurs et exploitants de films d’art et d’essai60
+distributeurs et exploitants de films d’art et d’essai62
 Section 1
-Distribution61
+Distribution63
 Art. 48
 
 Distributeurs de films d’art et d’essai
 
 Peuvent bénéficier de l’encouragement les distributeurs enregistrés:
 
-55
-56
 57
 58
 59
 60
 61
-
-18
+62
+63
 
 a.
 
@@ -1276,30 +1333,33 @@ Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 
-Encouragement du cinéma
-
-Art. 49
+19
 
 443.113
+Art. 49
+
+Langues. Arts. Culture
 
 Films pouvant bénéficier de contributions d’encouragement
 
-Peuvent bénéficier de contributions d’encouragement les films de fiction et les documentaires étrangers en première exploitation:
+Peuvent bénéficier de contributions d’encouragement les films de fiction et les
+documentaires étrangers en première exploitation:
 a.
 
 qui sont annoncés à l’office au plus tard le jour du lancement en salle;
 
-b.62
+b.64
 
 dont les coûts de production sont inférieurs à 10 millions de francs, et
 
-c.63 dont la distribution n’est pas déjà soutenue par des mesures du programme
+c.65 dont la distribution n’est pas déjà soutenue par des mesures du programme
 MEDIA (sélectif ou automatique).
-Art. 49a64
+Art. 49a66
 
 Inscription
 
-Pour pouvoir bénéficier d’une contribution d’encouragement, les entreprises de distribution doivent s’inscrire auprès de l’office au début de chaque nouvelle année civile.
+Pour pouvoir bénéficier d’une contribution d’encouragement, les entreprises de distribution doivent s’inscrire auprès de l’office au début de chaque nouvelle année
+civile.
 Art. 50
 
 Calcul du montant de la contribution d’encouragement
@@ -1309,7 +1369,7 @@ Calcul du montant de la contribution d’encouragement
 d’entrée des films concernés. Les recettes encaissées sont déclarées trimestriellement avec indication des salles et des dates de projection. Les entrées sont comptées
 jusqu’à la fin de la deuxième année suivant le lancement du film.
 2 Pour bénéficier d’une contribution d’encouragement, un film doit totaliser au
-moins 2000 entrées et peut en faire valoir un maximum de 30 000.65
+moins 2000 entrées et peut en faire valoir un maximum de 30 000.67
 3 Chaque entrée bénéficie d’une contribution d’au moins 80 centimes, dans le cadre
 
 des ressources disponibles.
@@ -1325,17 +1385,19 @@ Versement et utilisation
 2 Les contributions s’élèvent au plus à la moitié des dépenses attestées encourues par
 
 le distributeur.
-3 Elles doivent être utilisées pour l’ensemble des activités de promotion.66
+3 Elles doivent être utilisées pour l’ensemble des activités de promotion.68
 4 Le distributeur est tenu de présenter ses comptes annuels, le décompte intégral des
 
 entrées encaissées et un rapport sur l’utilisation des contributions d’encouragement
 reçues.
 
-62
-63
 64
 65
 66
+67
+68
+
+20
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
@@ -1343,19 +1405,17 @@ Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 
-19
+Encouragement du cinéma
 
-443.113
-
-Langues. Arts. Culture
-
-Section 267
+Section 269
 
 Encouragement des salles
 
 Art. 51a
 
 Entreprises de projection
+
+443.113
 
 Bénéficient d’un soutien les salles appartenant à des entreprises de projection enregistrées qui:
 a.
@@ -1415,26 +1475,25 @@ Abrogation du droit en vigueur
 
 1 Le règlement du Département fédéral de l’intérieur du 13 décembre 1996 concer-
 
-nant l’encouragement sélectif du cinéma68 est abrogé.
+nant l’encouragement sélectif du cinéma70 est abrogé.
 2 Le règlement du Département fédéral de l’intérieur du 13 décembre 1996 sur la
 
-mise en œuvre de l’aide au cinéma liée au succès69 est abrogé sous réserve de
+mise en œuvre de l’aide au cinéma liée au succès71 est abrogé sous réserve de
 l’art. 54 de la présente ordonnance.
-67
-68
 69
-
-20
+70
+71
 
 Introduite par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 [RO 1997 1598]
 [RO 1997 1598, 1999 1628, 2002 2766]
 
-Encouragement du cinéma
-
-Art. 5470
+21
 
 443.113
+Art. 5472
+
+Langues. Arts. Culture
 
 Dispositions transitoires de la modification du 22 juin 2006
 
@@ -1444,7 +1503,8 @@ Dispositions transitoires de la modification du 22 juin 2006
 jusqu’au 30 juin 2006.
 2 Les demandes déposées dans le cadre des art. 48 à 51 durant l’année 2006 sont
 
-soumises au seuil d’entrées minimum selon l’art. 50, al. 2, des dispositions en vigueur jusqu’au 30 juin 2006; les films européens dont la sortie est ultérieure au
+soumises au seuil d’entrées minimum selon l’art. 50, al. 2, des dispositions en
+vigueur jusqu’au 30 juin 2006; les films européens dont la sortie est ultérieure au
 1er janvier 2006 sont soumis aux nouvelles dispositions (art. 48 à 51 de la présente
 ordonnance);
 3 Les demandes déposées dans le cadre de l’aide au démarrage concernant des films,
@@ -1465,39 +1525,38 @@ Art. 55
 Entrée en vigueur
 
 1 La présente ordonnance entre en vigueur le 1er janvier 2003.
-2 L’annexe est valable jusqu’au 31 décembre 2010.71
-3 La durée de validité de l’annexe est prolongée jusqu’au 30 juin 2006.72
+2 L’annexe est valable jusqu’au 31 décembre 2010.73
+3 La durée de validité de l’annexe est prolongée jusqu’au 30 juin 2006.74
 
-70
-71
 72
+73
+74
+
+22
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 Introduit par le ch. I de l’O du DFI du 8 déc. 2005 (RO 2005 5725).
 
-21
+Encouragement du cinéma
 
 443.113
-
-Langues. Arts. Culture
-
-Annexe73
+Annexe75
 (art. 2)
 
 Régimes d’encouragement du cinéma pour
 les années 2006 à 2010
 1
 
-73
-
-22
+75
 
 Principes généraux
 a.
 
-Les régimes d’encouragement 2006–2010 définissent l’orientation de la politique cinématographique pour chaque domaine d’encouragement du cinéma. Ils se fondent sur le cadre financier qui résulte du budget 2006 et des
-plans financiers 2007 ss.
+Les régimes d’encouragement 2006–2010 définissent l’orientation de la
+politique cinématographique pour chaque domaine d’encouragement du
+cinéma. Ils se fondent sur le cadre financier qui résulte du budget 2006 et
+des plans financiers 2007 ss.
 
 b.
 
@@ -1508,16 +1567,18 @@ l’examen des demandes de soutien.
 
 c.
 
-Considérant que la Suisse est membre à part entière des programmes européens MEDIA, l’office renonce à un certain nombre de mesures
-d’encouragement au niveau européen couvertes par le programme. Les différentes mesures d’encouragement des programmes ne sont pas mentionnées
-dans cette annexe. Le MEDIA Desk Suisse renseigne, au nom de l’office et
-de l’Union européenne, les personnes intéressées par les programmes. La
+Considérant que la Suisse est membre à part entière des programmes européens MEDIA, l’office renonce à un certain nombre de mesures d’encouragement au niveau européen couvertes par le programme. Les différentes
+mesures d’encouragement des programmes ne sont pas mentionnées dans
+cette annexe. Le MEDIA Desk Suisse renseigne, au nom de l’office et de
+l’Union européenne, les personnes intéressées par les programmes. La
 Confédération poursuit sa participation à Eurimages, le programme d’aide
 au cinéma du Conseil de l’Europe.
 
 d.
 
-L’office rédige périodiquement un bref rapport sur la mise en œuvre des régimes d’encouragement. Il fait exécuter une évaluation finale complémentaire par des experts externes. Afin de garantir une documentation publique permanente, il fait notamment entretenir une base de données avec
+L’office rédige périodiquement un bref rapport sur la mise en œuvre des
+régimes d’encouragement. Il fait exécuter une évaluation finale complémentaire par des experts externes. Afin de garantir une documentation
+publique permanente, il fait notamment entretenir une base de données avec
 des informations détaillées sur la production cinématographique suisse.
 
 e.
@@ -1529,13 +1590,15 @@ Nouvelle teneur selon le ch. II de l’O du DFI du 22 juin 2006 (RO 2006 2643).
 Le ch. 6.2, let. c, de la présente annexe entre en vigueur le 1er janv. 2007
 (ch. III al. 2 de ladite modification).
 
-Encouragement du cinéma
+23
+
+443.113
 
 2
 2.1
 2.1.1
 
-443.113
+Langues. Arts. Culture
 
 Encouragement de la création cinématographique suisse
 dans les domaines du développement de projets et
@@ -1581,14 +1644,13 @@ traitement des personnages, de la structure dramaturgique et de l’universalit�
 c.
 
 Dans le cadre de l’encouragement de la réalisation, la Confédération encourage le développement de projets de longs métrages de fiction, avec réalisateur et producteur délégué suisses, par le biais de l’aide sélective. L’office
-peut octroyer jusqu’à 15 % maximum de la contribution envisagée sous
-forme d’aide financière non remboursable pour le développement du projet.
+peut octroyer jusqu’à 15 % maximum de la contribution envisagée sous forme d’aide financière non remboursable pour le développement du projet.
 
-23
+24
+
+Encouragement du cinéma
 
 443.113
-
-Langues. Arts. Culture
 
 2.1.3
 
@@ -1651,12 +1713,11 @@ ainsi que la popularité du cinéma suisse, en Suisse et à l’étranger.
 b.
 
 Une attention particulière sera portée à la relève.
-
-24
-
-Encouragement du cinéma
+25
 
 443.113
+
+Langues. Arts. Culture
 
 2.2.2
 
@@ -1674,7 +1735,8 @@ notamment prêté attention aux critères suivants:
 2. qualité et cohérence artistiques ainsi que techniques du dossier de production en fonction du projet proposé;
 3. contribution à la diversité de l’offre cinématographique suisse;
 4. solidité du budget et du plan de financement;
-5. qualité et cohérence de la stratégie promotionnelle en fonction du public cible visé en Suisse et, le cas échéant, à l’étranger.
+5. qualité et cohérence de la stratégie promotionnelle en fonction du
+public cible visé en Suisse et, le cas échéant, à l’étranger.
 
 2.3
 2.3.1
@@ -1705,7 +1767,8 @@ Instruments d’encouragement et critères déterminants
 a.
 
 La Confédération encourage la réalisation de coproductions minoritaires par
-le biais de l’aide liée au succès selon l’art. 45c, al. 2, OECin et de l’aide sélective.
+le biais de l’aide liée au succès selon l’art. 45c, al. 2, OECin et de l’aide
+sélective.
 
 b.
 
@@ -1715,18 +1778,21 @@ suivants:
 2. qualité et cohérence artistiques ainsi que techniques du dossier de production en fonction du projet proposé;
 3. solidité du budget et du plan de financement;
 4. potentiel d’exploitation cinématographique en Suisse;
-25
 
-443.113
+26
+
+Encouragement du cinéma
+
 5.
 
 2.4
 2.4.1
 
-Langues. Arts. Culture
+443.113
 
 possibilité de mettre sur pied des coproductions avec réalisation suisse
-(équilibre entre coproductions minoritaires et majoritaires sur une période de quatre ans).
+(équilibre entre coproductions minoritaires et majoritaires sur une
+période de quatre ans).
 
 Encouragement de la réalisation de films de télévision
 Objectifs
@@ -1776,11 +1842,11 @@ L’objectif de l’encouragement est de favoriser la production de courts métr
 contribuent sensiblement à la qualité, à l’originalité et à la diversité de l’offre et à la
 popularité du genre.
 
-26
-
-Encouragement du cinéma
+27
 
 443.113
+
+Langues. Arts. Culture
 
 2.5.2
 
@@ -1789,7 +1855,8 @@ Instruments d’encouragement et critères déterminants
 a.
 
 La Confédération encourage la réalisation de films de court métrage destinés
-à une exploitation en salle par le biais de l’aide liée au succès et de l’aide sélective.
+à une exploitation en salle par le biais de l’aide liée au succès et de l’aide
+sélective.
 
 b.
 
@@ -1799,7 +1866,8 @@ sera notamment prêté attention aux critères suivants:
 2. qualité, originalité et cohérence artistiques ainsi que techniques du dossier de production en fonction du projet proposé;
 3. développement des qualités propres au genre court métrage et distinction du moyen et long métrage;
 4. solidité du budget du plan de financement;
-5. qualité et cohérence de la stratégie promotionnelle en fonction du public cible visé en Suisse et à l’étranger.
+5. qualité et cohérence de la stratégie promotionnelle en fonction du
+public cible visé en Suisse et à l’étranger.
 
 3
 3.1
@@ -1845,14 +1913,15 @@ salle de films suisses et de coproductions par le biais de l’aide liée au suc
 
 b.
 
-La Confédération encourage la distribution et la promotion de longs métrages suisses et de coproductions avec réalisation suisse par une aide au démarrage. L’office détermine les montants de manière dégressive en fonction
-des décomptes fournis par les requérants à la fin de l’exploitation du film.
+La Confédération encourage la distribution et la promotion de longs métrages suisses et de coproductions avec réalisation suisse par une aide au
+démarrage. L’office détermine les montants de manière dégressive en fonction des décomptes fournis par les requérants à la fin de l’exploitation du
+film.
 
-27
+28
+
+Encouragement du cinéma
 
 443.113
-
-Langues. Arts. Culture
 
 c.
 
@@ -1868,8 +1937,8 @@ particulier par région linguistique;
 d.
 
 La Confédération encourage le développement de stratégies de promotion
-dans la phase de production de films suisses à l’aide d’une aide sélective.
-Elle conclut à cet effet une convention de prestations avec l’institution compétente et contribue aux frais de conseils occasionnés dans ce cadre. La sélection des projets s’opère sur la base des critères suivants:
+dans la phase de production de films suisses à l’aide d’une aide sélective. Elle conclut à cet effet une convention de prestations avec l’institution compétente et contribue aux frais de conseils occasionnés dans ce cadre. La
+sélection des projets s’opère sur la base des critères suivants:
 1. caractéristiques de l’entreprise de production;
 2. caractéristiques de la production;
 3. caractéristiques du film.
@@ -1890,8 +1959,10 @@ risque de l’entreprise de distribution;
 f.
 
 La Confédération, de manière exceptionnelle, peut encourager la promotion
-en salle de films prévus initialement pour la télévision et dont le potentiel cinématographique est avéré. La sortie en salle doit être antérieure à la sortie
-sur les écrans de télévision. Dans le cadre de l’encouragement de la promotion en salle de films prévus initialement pour la télévision, il sera prêté attention aux critères selon la let. e.
+en salle de films prévus initialement pour la télévision et dont le potentiel
+cinématographique est avéré. La sortie en salle doit être antérieure à la sortie
+sur les écrans de télévision. Dans le cadre de l’encouragement de la promotion en salle de films prévus initialement pour la télévision, il sera prêté
+attention aux critères selon la let. e.
 
 3.2
 3.2.1
@@ -1902,11 +1973,11 @@ Objectif
 L’objectif de l’encouragement est de favoriser les initiatives des cinéastes suisses à
 l’étranger afin de renforcer le succès du cinéma suisse à l’étranger.
 
-28
-
-Encouragement du cinéma
+29
 
 443.113
+
+Langues. Arts. Culture
 
 3.2.2
 
@@ -1956,11 +2027,14 @@ Objectifs
 
 Les objectifs de l’encouragement sont les suivants:
 
-74
+76
+
+30
 
 1.
 
-désigner selon l’ordonnance du DFI du 30 septembre 2004 sur le Prix du cinéma suisse74 les meilleurs films et cinéastes suisses de l’année écoulée et
+désigner selon l’ordonnance du DFI du 30 septembre 2004 sur le Prix du
+cinéma suisse76 les meilleurs films et cinéastes suisses de l’année écoulée et
 les récompenser; pour les films d’animation, le prix est en principe attribué
 tous les deux ans;
 
@@ -1970,11 +2044,9 @@ sensibiliser le public à la création cinématographique suisse.
 
 RS 443.116
 
-29
+Encouragement du cinéma
 
 443.113
-
-Langues. Arts. Culture
 
 3.3.2
 
@@ -1992,7 +2064,8 @@ dans l’ordonnance sur le Prix du cinéma suisse.
 
 c.
 
-La Confédération peut encourager d’autres mesures de sensibilisation du public à la création cinématographique suisse.
+La Confédération peut encourager d’autres mesures de sensibilisation du
+public à la création cinématographique suisse.
 
 d.
 
@@ -2021,8 +2094,6 @@ qualité de l’offre cinématographique.
 
 4.2
 
-30
-
 Instruments d’encouragement et critères déterminants
 
 a.
@@ -2044,9 +2115,11 @@ La Confédération soutient l’exploitation en salle de films d’art et d’es
 d’origines les plus diverses, qui n’ont pas accès aux programmes européens
 MEDIA.
 
-Encouragement du cinéma
+31
 
 443.113
+
+Langues. Arts. Culture
 
 d.
 
@@ -2101,11 +2174,11 @@ Objectif
 
 L’objectif de l’encouragement est de soutenir des événements ponctuels qui contribuent à sensibiliser le public suisse à la culture cinématographique suisse.
 
-31
+32
+
+Encouragement du cinéma
 
 443.113
-
-Langues. Arts. Culture
 
 5.2.2
 
@@ -2146,25 +2219,28 @@ Instruments d’encouragement et critères déterminants
 a.
 
 La Confédération encourage des institutions spécialisées et des projets dans
-le domaine de la promotion de la culture cinématographique auprès de la société. Des conventions de prestations sont en principe conclues avec les organisations encouragées (art. 10 LCin).
+le domaine de la promotion de la culture cinématographique auprès de la
+société. Des conventions de prestations sont en principe conclues avec les
+organisations encouragées (art. 10 LCin).
 
 b.
 
 Dans le cadre de la conclusion de conventions de prestations avec les institutions spécialisées dans le domaine de la promotion de la culture cinématographique auprès de la société, il sera notamment prêté attention aux critères
 suivants:
 1. démarche de sensibilisation des enfants et des jeunes au médium cinématographique qui réponde à des critères d’exigence élevés, qui soit
-adaptée à l’âge et qui repose sur un concept pédagogique axé sur la socialisation par les médias;
+adaptée à l’âge et qui repose sur un concept pédagogique axé sur la
+socialisation par les médias;
 2. activité exercée à l’échelle du pays ou au minimum d’une région linguistique;
 3. continuité et professionnalisme.
 
-32
+33
 
-Encouragement du cinéma
+443.113
 
 5.4
 5.4.1
 
-443.113
+Langues. Arts. Culture
 
 Revues
 Objectif
@@ -2179,7 +2255,8 @@ Instruments d’encouragement et critères déterminants
 
 a.
 
-La Confédération encourage les revues cinématographiques. Des conventions de prestations sont généralement conclues avec les organisations encouragées (art. 10 LCin).
+La Confédération encourage les revues cinématographiques. Des conventions de prestations sont généralement conclues avec les organisations
+encouragées (art. 10 LCin).
 
 b.
 
@@ -2215,15 +2292,16 @@ Dans le cadre de la conclusion d’une convention de prestations avec la fondati
 mise en valeur du patrimoine cinématographique suisse;
 2. critère secondaire et dans la mesure des moyens de la Fondation: conservation, restauration, mise en valeur du patrimoine cinématographique mondial d’importance culturelle, historique et sociale majeure;
 
-33
+34
 
-443.113
+Encouragement du cinéma
+
 3.
 4.
 
 6
 
-Langues. Arts. Culture
+443.113
 
 faciliter au public l’accès au patrimoine cinématographique;
 faciliter aux chercheurs l’accès au patrimoine cinématographique.
@@ -2237,7 +2315,8 @@ Objectifs
 Les objectifs de l’encouragement sont les suivants:
 1.
 
-rendre possible, dans les métiers créatifs et techniques du cinéma, une formation, y compris des stages, et une formation continue de qualité et cohérente;
+rendre possible, dans les métiers créatifs et techniques du cinéma, une formation, y compris des stages, et une formation continue de qualité et
+cohérente;
 
 2.
 
@@ -2262,17 +2341,23 @@ Dans le cadre de la conclusion de conventions de prestations avec les institutio
 cinématographique;
 3. la qualité des films de diplôme.
 
-c.75 Les aides financières en faveur des stagiaires sont allouées dans le cadre de
+c.77 Les aides financières en faveur des stagiaires sont allouées dans le cadre de
 l’encouragement de la réalisation. Les stages doivent contribuer de façon
 cohérente à la formation ou à la formation continue du stagiaire.
 d.
 
-75
-
-34
+77
 
 La Confédération encourage la formation et la formation continue de haute
 qualité pour les personnes travaillants dans la branche cinématographique
 dans le cadre du programme MEDIA.
 
 Le ch. 6.2 let. c entre en vigueur le 1er janv. 2007 (RO 2006 2643 ch. III al. 2).
+
+35
+
+443.113
+
+36
+
+Langues. Arts. Culture
