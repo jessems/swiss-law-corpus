@@ -3,194 +3,197 @@ jurisdiction: "NE"
 number: "822.31"
 title: "Règlement de la Caisse cantonale de compensation pour allocations familiales"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/54458/fr"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/54460/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10236"
 format: "pdf"
 ---
 
 822.31
-21
-décembre
-1988
+28
+septembre
+2009
 
 Règlement
-de la Caisse cantonale de compensation
-pour allocations familiales
-
-Etat au
-er
-1 mars 2008
+de la Caisse cantonale de compensation pour allocations
+familiales
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur les allocations familiales, du 25 juin 19861), et son règlement
-d'exécution, du 26 novembre 19862);
-sur la proposition du conseiller d'Etat, chef du département de l'Economie
-publique,
+vu la loi fédérale sur les allocations familiales (LAFam), du 24 mars 20061);
+vu l'ordonnance fédérale sur les allocations familiales (OAFam), du 31 octobre
+20072);
+vu la loi d'introduction de la loi fédérale sur les allocations familiales
+(LILAFam), du 3 septembre 20083);
+vu le règlement d'exécution de la loi d'introduction de la loi fédérale sur les
+allocations familiales (RELILAFam), du 15 décembre 20084);
+sur la proposition du conseiller d'Etat, chef du Département de l'économie,
 arrête:
 
-I. Dispositions générales
-Article premier3) 1La Caisse cantonale de compensation pour allocations
-familiales (ci-après: "la Caisse") instituée par la loi sur les allocations
-familiales, du 25 juin 1986, est une personne juridique de droit public, distinct
-de l'Etat, et jouissant de la capacité civile.
+Organisation
+
+Article premier 1La Caisse cantonale de compensation pour allocations
+familiales (ci-après: la caisse), au sens de l'article 20 LILAFam, est placée
+sous la surveillance du Conseil d'Etat, au nom duquel agit le Département de
+l'économie (ci-après: le département).
 2
 
-La Caisse a son siège à Neuchâtel.
+La gestion de la caisse est assurée par la Caisse cantonale neuchâteloise de
+compensation.
+
+Tâches
+
+Art. 2 1La caisse contrôle l'affiliation de tous les employeurs assujettis à la
+LAFam et tient le fichier des affiliés. Elle procède à l'affiliation d'office des
+employeurs qui ne sont affiliés à aucune caisse.
+2
+
+Elle perçoit les cotisations dues par les employeurs affiliés.
 
 3
 
-L'administration de la Caisse est séparée de celle de l'Etat.
+Elle assure le service régulier des allocations familiales aux salariés des
+employeurs affiliés et aux personnes sans activité lucrative soumises à la
+LILAFam.
 
-4
+Commission
+consultative
+a) composition
 
-La Caisse est placée sous la surveillance du Conseil d'Etat, au nom duquel
-agit le Département de l'économie (ci-après: le département).
-Art. 2 L'administration de la Caisse est assurée par la Caisse cantonale
-neuchâteloise de compensation.
-
-II. Organisation, administration et commission consultative
-Art. 3 1La Caisse contrôle l'affiliation de tous les employeurs assujettis à la loi
-et tient le fichier des affiliés (fichier général).
+Art. 3 1Le Conseil d'Etat désigne au début de chaque législature les membres
+d'une commission consultative de la caisse sur proposition du département.
 2
 
-Elle procède d'office à l'affiliation des assujettis qui ne sont membres
-d'aucune autre caisse.
-Art. 4 La Caisse perçoit les cotisations et contributions dues par ses
-membres; elle assure le service régulier des allocations familiales aux salariés
-bénéficiaires.
+La commission se compose de dix à douze membres représentant les
+principaux milieux intéressés. Elle est présidée par le chef du département.
+Pour le surplus, elle se constitue elle-même.
+3
 
-RLN XIV 59
+Le secrétariat de la commission est assuré par la caisse.
+
+o
+
+FO 2009 N 39
 1)
-RSN 822.10; actuellement L du 24 mars 1997
+RS 836.2
 2)
-Actuellement R du 10 décembre 1997 (RSN 822.101)
+RS 836.21
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+RSN 822.10
+4)
+RSN 822.101
 
 1
 
 822.31
-Art. 54) 1Le Conseil d'Etat désigne au début de chaque législature les
-membres d'une commission consultative de la Caisse cantonale de
-compensation pour allocations familiales.
+b) tâches
+
+Art. 4 1La commission traite des questions relatives à la gestion de la caisse;
+elle se prononce sur les propositions soumises à son appréciation par la
+direction de la caisse.
 2
 
-La commission se compose d'un président et de huit membres dont quatre
-sont choisis parmi les employeurs membres de la Caisse et quatre parmi les
-employés de ces derniers; elle est présidée par le chef du département.
-Art. 6 1La commission traite des questions relatives à la gestion de la Caisse
-et à l'application des dispositions légales; elle se prononce sur les propositions
-et sur les cas d'espèce soumis à son appréciation par le directeur de la
-Caisse.
+Elle donne son préavis, à l'intention du Conseil d'Etat, sur le taux de cotisation
+et sur toutes les modifications projetées du présent règlement.
+
+c) organisation
+
+Art. 5 1La commission se réunit, sur convocation du président, lorsque les
+affaires l'exigent, mais au moins une fois par année, ou lorsque trois membres
+au moins en font la demande.
 2
 
-La commission donne son préavis, à l'intention du Conseil d'Etat, sur les taux
-des cotisations et contributions et sur toutes modifications projetées du présent
-règlement.
-Art. 7 La commission se réunit une fois par année pour prendre
-connaissance des comptes de la Caisse et chaque fois que les circonstances
-l'exigent, soit sur convocation de son président, soit à la demande de deux de
-ses membres au moins.
+Les décisions sont prises à la majorité des membres présents; en cas
+d'égalité des voix, celle du président est prépondérante. Les décisions font
+l'objet d'un procès-verbal.
+Affiliation
+obligatoire
 
-III. Membres
-Art. 8 Sont obligatoirement membres de la Caisse:
-a) l'Etat de Neuchâtel et les services et établissements qui en dépendent;
-b) les communes du canton et les services et établissements qui en
-dépendent;
-c) les employeurs assujettis à la loi et qui ne sont membres d'aucune autre
-caisse.
-Art. 9 Les membres de la Caisse ont l'obligation de se conformer à ses
-instructions.
-Art. 10 1Les membres visés sous lettre c de l'article 8 du présent règlement
-ne peuvent sortir de la Caisse qu'en lui adressant leur démission par écrit
-jusqu'au 31 août pour la fin de l'année civile.
-2
+Art. 6 Sont obligatoirement affiliés à la caisse:
+a) l'Etat de Neuchâtel et les établissements de droit public qu'il a créés;
+b) les communes et les établissements de droit public qu'elles ont créés;
+c) les employeurs assujettis à la LAFam qui ne sont affiliés à aucune caisse.
 
-Les membres qui quittent la Caisse n'ont aucun droit sur sa fortune.
+Instructions
 
-IV. Cotisations et contributions et versement des allocations
+Art. 7 Les employeurs affiliés ont l'obligation de se conformer aux instructions
+de la caisse.
+
+Taux de cotisation
+
+Art. 8 Sur préavis de la commission consultative de la caisse, le Conseil
+d'Etat fixe le taux de cotisation.
+
+Versement des
+allocations
 familiales
-Art. 11 Sur préavis de la commission consultative de la Caisse, le Conseil
-d'Etat fixe les taux des cotisations et des contributions dues par les membres
-de la Caisse.
-Art. 12 Chaque mois, sauf autorisation spéciale, les membres de la Caisse
-versent les allocations familiales aux ayants droit.
 
-4)
-
+Art. 9 1Les employeurs affiliés versent mensuellement les allocations
+familiales aux ayants droit.
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-822.31
-Art. 13 1Les membres répondent envers la Caisse du versement des
-allocations familiales et des cotisations et contributions.
-2
-
-La Caisse ne répond pas des allocations versées à tort par ses membres.
-
-Art. 14 La Caisse peut se substituer à ses membres pour le versement des
-allocations, soit à leur demande justifiée, soit d'autorité lorsque les
-circonstances l'exigent.
-
-V. Contrôles et rapports
-Art. 15 Les comptes de la Caisse sont soumis une fois par an, après clôture
-de l'exercice, à l'organe de contrôle de la Caisse cantonale de compensation.
-Art. 16 Le rapport de cet organe de contrôle doit être adressé à la Caisse en
-deux exemplaires. La Caisse fait parvenir au président de la commission
-consultative, à l'intention de celle-ci, un exemplaire de chaque rapport de
-contrôle; elle y joint ses observations s'il y a lieu.
-Art. 17 1Les membres de la Caisse doivent se soumettre aux contrôles que la
-Caisse peut ordonner et doivent fournir aux contrôleurs toutes pièces et
-renseignements nécessaires.
-2
-
-Il en est de même des salariés bénéficiaires auprès desquels la Caisse peut
-aussi ordonner des contrôles.
-Art. 185) Pour chaque exercice, la Caisse établit un rapport de gestion. Après
-avoir été soumis à la commission consultative, ce rapport est remis au chef du
-département à l'intention du Conseil d'Etat.
-
-VI. Allocation de naissance
-Art. 19 L'allocation de naissance est versée directement par la Caisse au
-salarié bénéficiaire.
-
-VII. Dispositions finales
-Art. 206) 1Les décisions de la caisse peuvent faire l'objet d'un recours auprès
-du Tribunal administratif, conformément à la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19797).
-2
-
-En l'absence de recours dans le délai prescrit, toute décision de la Caisse est
-assimilée à un jugement exécutoire au sens de l'article 80, alinéa 2, de la loi
-fédérale sur la poursuite pour dettes et la faillite (LP)8).
-
-5)
-6)
-7)
-8)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 18 février 2008 (FO 2008 N° 14)
-RSN 152.130
-RS 281.1
+Ils répondent envers la caisse du versement des allocations familiales.
 
 3
 
-822.31
-Art. 21 Toute infraction au présent règlement et aux décisions de la Caisse
-est susceptible d'entraîner l'application des dispositions pénales fixées par la
-loi.
-Art. 22 Le présent règlement abroge celui du 11 juin 19719).
-Art. 2310) Le département est chargé de l'application du présent règlement qui
-sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-9)
-10)
+La caisse ne répond pas des allocations familiales versées à tort par les
+employeurs affiliés.
 
 4
 
-RLN IV 633
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans les limites de la législation, la caisse peut se substituer aux employeurs
+affiliés pour le versement des allocations familiales, soit à leur demande
+justifiée, soit d'office lorsque les circonstances l'exigent.
+
+Rapport de
+l'organe de
+révision
+
+Art. 10 1Les comptes de la caisse sont soumis une fois par an, après clôture
+de l'exercice, à l'organe de révision de la Caisse cantonale neuchâteloise de
+compensation.
+2
+
+Le rapport de cet organe de révision doit être adressé à la caisse en deux
+exemplaires. La caisse fait parvenir au président de la commission
+consultative, à l'intention de celle-ci, un exemplaire de chaque rapport de
+révision; elle y joint ses observations s'il y a lieu.
+
+Contrôle des
+employeurs
+
+Art. 11 Les employeurs affiliés doivent se soumettre aux contrôles que la
+caisse peut ordonner et doivent fournir aux réviseurs toutes pièces et
+renseignements nécessaires.
+
+Rapport de gestion Art. 12
+
+Pour chaque exercice, la caisse établit un rapport de gestion qui est
+remis à la commission consultative et au chef du département.
+
+2
+
+822.31
+Abrogation
+
+Art. 13 Le règlement de la Caisse cantonale de compensation pour
+allocations familiales, du 21 décembre 19885), est abrogé.
+
+Entrée en vigueur
+et publication
+
+Art. 14
+
+1
+
+Le présent règlement entre en vigueur le 1er octobre 2009.
+
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+5)
+
+RLN XIV 59
+
+3
