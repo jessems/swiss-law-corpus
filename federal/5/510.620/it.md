@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI)"
 short: "OGI"
 lang: "it"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20090601-it-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20091001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20091001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla geoinformazione
 510.620
 
 (OGI)
-del 21 maggio 2008 (Stato 1° giugno 2009)
+del 21 maggio 2008 (Stato 1° ottobre 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 2, 5, 6, 9 capoverso 2, 12 capoverso 2, 13
@@ -1013,6 +1013,7 @@ Disposizioni transitorie
 di cinque anni dall’entrata in vigore della presente ordinanza. Se la presente ordinanza rimanda a norme e ad altri criteri tecnici non ancora esistenti al momento
 della sua entrata in vigore, il termine transitorio è valevole a partire dal momento in
 cui dette norme e direttive sono comunicate ai Cantoni.
+1bis Per i geodati di base che rappresentano restrizioni di diritto pubblico della proprietà si applicano gli articoli 25–30 dell’ordinanza del 2 settembre 20096 sul Catasto delle restrizioni di diritto pubblico della proprietà.7
 2 Per
 
 il passaggio del sistema e del quadro di riferimento planimetrici da
@@ -1034,13 +1035,20 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2008.
 
+6
+7
+
 14
+
+RS 510.622.4
+Introdotto dal n. 2 dell’all. all’O del 2 set. 2009 sul Catasto delle restrizioni di diritto
+pubblico della proprietà, in vigore dal 1° ott. 2009 (RS 510.622.4).
 
 510.620
 
 Geoinformazione. O
 
-Allegato 16
+Allegato 18
 (art. 1 cpv. 2)
 
 Servizio
@@ -1151,7 +1159,7 @@ eGRISDM
 RS 211.432.1
 art. 6 segg.
 
-6
+8
 
 Catasto delle restrizioni di
 diritto pubblico della proprietà
@@ -1167,8 +1175,9 @@ all’accesso
 
 Catalogo dei geodati di base del diritto federale
 
-Aggiornato dal n. II dell'O del 6 mag. 2009, in vigore dal 1° giu. 2009
-(RU 2009 1835).
+Aggiornato dal n. II dell’O del 6 mag. 2009 (RU 2009 1835) e dal n. 2 dell’all. all’'O del
+2 set. 2009 sul Catasto delle restrizioni di diritto pubblico della proprietà, in vigore dal
+1° ott. 2009 (RS 510.622.4).
 
 15
 
@@ -2321,8 +2330,8 @@ USTRA
 
 A
 
-RS 700 art. 14,
-26
+RS 700
+art. 14, 26
 RS 700 art. 19
 RS 700.1
 art. 31 seg.
@@ -2332,6 +2341,58 @@ Cantoni
 [ARE]
 Cantoni
 [ARE]
+
+Piano settoriale dei
+trasporti, parte programmatica (traffico
+complessivo)
+Piano settoriale dei
+trasporti, parte Ferrovia
+/Trasporti pubblici
+Piano settoriale dei
+trasporti, parte Strade
+Piani di utilizzazione
+(cantonali/comunali)
+Stato dell’urbanizzazione
+
+Perimetri della ricomposizione particellare
+Zone di pianificazione
+Agricoltura (dati di base)
+Piano settoriale di
+depositi in strati geologici
+profondi
+Reti di percorsi pedonali e
+sentieri
+Protezione e sicurezza
+contro le piene (dati di
+base)
+Protezione e sicurezza
+contro le piene (ulteriori
+rilevamenti)
+Compendio degli impianti
+idroelettrici (WASTA)
+
+22
+
+RS 700 art. 27
+RS 700.1 art. 14
+RS 700.1
+art. 14 segg.
+RS 732.11 art. 5
+RS 704 art. 4, 16
+RS 721.100
+art. 13
+RS 721.100.1
+art. 26
+RS 721.100
+art. 14
+RS 721.100.1
+art. 27
+RS 721.80
+art. 29a
+
+69
+
+72
 
 A
 
@@ -2344,13 +2405,6 @@ A
 X
 
 74
-
-Cantoni
-[ARE]
-Cantoni
-[ARE]
-UFAG
-UFE
 
 A
 
@@ -2398,52 +2452,14 @@ UFE
 
 A
 
-Piano settoriale dei
-trasporti, parte programmatica (traffico complessivo)
-Piano settoriale dei
-trasporti, parte Ferrovia
-/Trasporti pubblici
-Piano settoriale dei
-trasporti, parte Strade
-Piani di utilizzazione
-(cantonali/comunali)
-Stato dell’urbanizzazione
+Cantoni
+[ARE]
+Cantoni
+[ARE]
+UFAG
+UFE
 
-Perimetri della ricomposizione particellare
-Zone di pianificazione
-Agricoltura (dati di base)
-Piano settoriale di
-depositi in strati geologici
-profondi
-Reti di percorsi pedonali e
-sentieri
-Protezione e sicurezza
-contro le piene (dati di
-base)
-Protezione e sicurezza
-contro le piene (ulteriori
-rilevamenti)
-Compendio degli impianti
-idroelettrici (WASTA)
-
-22
-
-RS 700 art. 27
-RS 700.1 art. 14
-RS 700.1
-art. 14 segg.
-RS 732.11 art. 5
-RS 704 art. 4, 16
-RS 721.100
-art. 13
-RS 721.100.1
-art. 26
-RS 721.100
-art. 14
-RS 721.100.1
-art. 27
-RS 721.80
-art. 29a
+X
 
 Identificatore
 
@@ -2478,10 +2494,6 @@ Base giuridica
 Geodati di riferimento
 
 Denominazione
-
-69
-
-72
 
 81
 
@@ -2616,17 +2628,28 @@ X
 
 USTRA
 
+X
+
 A
+
+X
 
 87
 
 USTRA
 
+X
+
 A
+
+X
 
 88
 
 USTRA
+USTRA
+
+X
 
 B
 
@@ -2635,10 +2658,6 @@ B
 A
 
 90
-
-USTRA
-
-X
 
 UFE
 
@@ -2671,7 +2690,17 @@ USTRA
 
 B
 
+X
+
+91
+
+94
+
+95
+
 UFT
+
+X
 
 A
 
@@ -2681,19 +2710,13 @@ X
 
 UFT
 
+X
+
 A
 
 X
 
 97
-
-X
-
-91
-
-94
-
-95
 
 23
 
@@ -2774,20 +2797,6 @@ UFAC
 
 A
 
-102
-
-UFAC
-
-A
-
-103
-
-UFAC
-
-A
-
-104
-
 UFAC
 
 A
@@ -2821,30 +2830,6 @@ UFAC
 B
 
 107
-
-UFAC
-
-A
-
-108
-
-UFCOM
-
-A
-
-109
-
-UFCOM
-
-B
-
-110
-
-UFCOM
-
-A
-
-111
 
 Rete della navigazione
 nelle acque e rete
@@ -2895,6 +2880,56 @@ Livello di autorizzazione
 all’accesso
 
 Organizzazione e amministrazione
+
+102
+
+UFAC
+
+X
+
+A
+
+X
+
+103
+
+UFAC
+
+X
+
+A
+
+X
+
+104
+
+UFAC
+
+X
+
+A
+
+X
+
+108
+
+UFCOM
+
+A
+
+109
+
+UFCOM
+
+B
+
+110
+
+UFCOM
+
+A
+
+111
 
 Catasto dei rischi (raccolta RS 814.01
 di dati dell’Ufficio
@@ -3018,6 +3053,8 @@ X
 Cantoni
 [UFAM]
 
+X
+
 A
 
 X
@@ -3026,6 +3063,8 @@ X
 
 DDPS
 [UFAM]
+
+X
 
 A
 
@@ -3036,6 +3075,8 @@ X
 UFAC
 [UFAM]
 
+X
+
 A
 
 X
@@ -3044,6 +3085,8 @@ X
 
 UFT
 [UFAM]
+
+X
 
 A
 
@@ -3223,14 +3266,14 @@ X
 
 130
 
-Cantoni
-[UFAM]
-
 A
 
 X
 
 131
+
+Cantoni
+[UFAM]
 
 Geodati di riferimento
 
@@ -3238,22 +3281,11 @@ Denominazione
 
 Organizzazione e amministrazione
 
+X
+
 510.620
 
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
-
-Servizio di telecaricamento
-
-Identificatore
-
-Aree di protezione delle
-acque sotterranee
+Geoinformazione. O
 
 RS 814.20
 art. 21
@@ -3265,6 +3297,39 @@ art. 57
 
 Cantoni
 [UFAM]
+
+Qualità delle acque
+(rilevamenti di interesse
+nazionale)
+Qualità delle acque
+(ulteriori rilevamenti)
+Condizioni idrologiche
+(rilevamenti di interesse
+nazionale)
+Condizioni idrologiche
+(ulteriori rilevamenti)
+
+Approvvigionamento in
+acqua potabile (rilevamenti di interesse
+nazionale)
+Approvvigionamento in
+acqua potabile (ulteriori
+rilevamenti)
+Inventario delle falde
+freatiche e degli impianti
+adibiti
+all’approvvigionamento
+idrico
+Inventario dei prelievi
+d’acqua esistenti
+
+Affioramenti, captazioni e
+impianti di ravvenamento
+della falda freatica
+Catasto dei rumori –
+strade nazionali
+
+X
 
 A
 
@@ -3299,50 +3364,32 @@ UFAM
 
 B
 
-Qualità delle acque
-(rilevamenti di interesse
-nazionale)
-Qualità delle acque
-(ulteriori rilevamenti)
-Condizioni idrologiche
-(rilevamenti di interesse
-nazionale)
-Condizioni idrologiche
-(ulteriori rilevamenti)
-
-Approvvigionamento in
-acqua potabile (rilevamenti di interesse
-nazionale)
-Approvvigionamento in
-acqua potabile (ulteriori
-rilevamenti)
-Inventario delle falde
-freatiche e degli impianti
-adibiti
-all’approvvigionamento
-idrico
-Inventario dei prelievi
-d’acqua esistenti
-
-Affioramenti, captazioni e
-impianti di ravvenamento
-della falda freatica
-Catasto dei rumori –
-strade nazionali
-
-Catasto delle restrizioni di
-diritto pubblico della proprietà
-
-Base giuridica
-
 Geodati di riferimento
 
-Denominazione
+Identificatore
+
+Aree di protezione delle
+acque sotterranee
+
+Servizio di telecaricamento
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
 
 Livello di autorizzazione
 all’accesso
 
-Geoinformazione. O
+Base giuridica
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Denominazione
 
 A
 
@@ -3465,11 +3512,6 @@ Cantoni
 
 A
 
-Cantoni
-[UFAM]
-
-A
-
 RS 814.710
 art. 11
 
@@ -3572,6 +3614,9 @@ Superfici agricole
 
 28
 
+Cantoni
+[UFAM]
+
 Catasto delle restrizioni di
 diritto pubblico della proprietà
 
@@ -3585,6 +3630,10 @@ Livello di autorizzazione
 all’accesso
 
 Organizzazione e amministrazione
+
+X
+
+A
 
 A
 
@@ -3626,74 +3675,6 @@ Cantoni
 A
 
 156
-
-Cantoni
-[UFAM]
-Cantoni
-[UFAM]
-
-A
-
-157
-
-A
-
-X
-
-158
-
-Cantoni
-[UFAM]
-Cantoni
-[UFAM]
-
-A
-
-X
-
-159
-
-A
-
-X
-
-160
-
-Cantoni
-[UFAM]
-
-A
-
-X
-
-161
-
-Cantoni
-[UFAM]
-FNP
-[UFAM]
-
-A
-
-162
-
-B
-
-163
-
-FNP
-[UFAM]
-
-A
-
-164
-
-FNP
-[UFAM]
-
-B
-
-165
 
 Epizoozie soggette
 all’obbligo di notifica
@@ -3743,6 +3724,20 @@ RS 921.01
 Sanasilva
 art. 37a
 
+Cantoni
+[UFAM]
+Cantoni
+[UFAM]
+
+X
+
+Cantoni
+[UFAM]
+Cantoni
+[UFAM]
+
+X
+
 Identificatore
 
 RS 916.20
@@ -3782,6 +3777,66 @@ Base giuridica
 Geodati di riferimento
 
 Denominazione
+
+A
+
+X
+
+157
+
+A
+
+X
+
+158
+
+A
+
+X
+
+159
+
+A
+
+X
+
+160
+
+Cantoni
+[UFAM]
+
+A
+
+X
+
+161
+
+Cantoni
+[UFAM]
+FNP
+[UFAM]
+
+A
+
+162
+
+B
+
+163
+
+FNP
+[UFAM]
+
+A
+
+164
+
+FNP
+[UFAM]
+
+B
+
+165
 
 29
 
@@ -3953,42 +4008,41 @@ X
 
 175
 
-510.620
-
 Geoinformazione. O
 
+510.620
 Allegato 2
 (art. 52)
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
 
-1. Ordinanza del 7 marzo 20037 sull’organizzazione
+1. Ordinanza del 7 marzo 20039 sull’organizzazione
 del Dipartimento federale della difesa, della protezione
 della popolazione e dello sport
 Art. 13 lett. c
 …
 
-2. Ordinanza del 16 gennaio 19918 sulla protezione della natura e
+2. Ordinanza del 16 gennaio 199110 sulla protezione della natura e
 del paesaggio
 Art. 27b
 …
 
-3. Ordinanza del 26 novembre 19869 sui percorsi pedonali ed i sentieri
+3. Ordinanza del 26 novembre 198611 sui percorsi pedonali ed i sentieri
 Art. 10 cpv. 3
 …
 
-4. Ordinanza del 2 novembre 199410 sulla sistemazione dei
+4. Ordinanza del 2 novembre 199412 sulla sistemazione dei
 corsi d’acqua
 Art. 20a
 …
 Art. 27 cpv. 3
 …
 
-7
-8
 9
 10
+11
+12
 
 RS 172.214.1. La modifica qui appresso é inserita nell’O menzionata.
 RS 451.1. La modifica qui appresso é inserita nell’O menzionata.
@@ -4001,34 +4055,34 @@ RS 721.100.1. Le modifiche qui appresso sono inserite nell’O menzionata.
 
 Organizzazione e amministrazione
 
-5. Ordinanza del 27 febbraio 199111 sulla protezione contro gli
+5. Ordinanza del 27 febbraio 199113 sulla protezione contro gli
 incidenti rilevanti
 Art. 23 cpv. 3
 …
 
-6. Ordinanza del 1° luglio 199812 contro il deterioramento del suolo
+6. Ordinanza del 1° luglio 199814 contro il deterioramento del suolo
 Art. 13 cpv. 3
 …
 
-7. Ordinanza del 28 ottobre 199813 sulla protezione delle acque
+7. Ordinanza del 28 ottobre 199815 sulla protezione delle acque
 Art. 49a
 …
 
-8. Ordinanza del 16 dicembre 198514 contro l’inquinamento atmosferico
+8. Ordinanza del 16 dicembre 198516 contro l’inquinamento atmosferico
 Art. 39a
 …
 
-9. Ordinanza del 15 dicembre 198615 contro l’inquinamento fonico
+9. Ordinanza del 15 dicembre 198617 contro l’inquinamento fonico
 Art. 45 rubrica
 …
 Art. 46
 …
 
-11
-12
 13
 14
 15
+16
+17
 
 32
 
@@ -4042,22 +4096,22 @@ Geoinformazione. O
 
 510.620
 
-10. Ordinanza tecnica del 10 dicembre 199016 sui rifiuti
+10. Ordinanza tecnica del 10 dicembre 199018 sui rifiuti
 Art. 46 rubrica
 …
 Art. 46a
 …
 
-11. Ordinanza del 26 agosto 199817 sul risanamento dei siti inquinati
+11. Ordinanza del 26 agosto 199819 sul risanamento dei siti inquinati
 Art. 25a
 …
 
-12. Ordinanza del 23 dicembre 199918 sulla protezione dalle
+12. Ordinanza del 23 dicembre 199920 sulla protezione dalle
 radiazioni non ionizzanti
 Art. 19a
 …
 
-13. Ordinanza del 30 novembre 199219 sulle foreste
+13. Ordinanza del 30 novembre 199221 sulle foreste
 Art. 15 cpv. 4
 …
 Art. 16 cpv. 3
@@ -4067,10 +4121,10 @@ Titolo prima dell’articolo 32
 Titolo prima dell’articolo 37a
 …
 
-16
-17
 18
 19
+20
+21
 
 RS 814.600. Le modifiche qui appresso sono inserite nell’O menzionata.
 RS 814.680. La modifica qui appresso é inserita nell’O menzionata.
@@ -4088,17 +4142,17 @@ Art. 37a
 Art. 66a
 …
 
-14. Ordinanza del 29 febbraio 198820 sulla caccia
+14. Ordinanza del 29 febbraio 198822 sulla caccia
 Art. 18 cpv. 3
 …
 
-15. Ordinanza del 24 novembre 199321 concernente la legge federale
+15. Ordinanza del 24 novembre 199323 concernente la legge federale
 sulla pesca
 Art. 17a cpv. 6
 …
 
-20
-21
+22
+23
 
 34
 
