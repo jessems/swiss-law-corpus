@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "811.121"
 title: "Verordnung des Regierungsrates über Berufe des Gesundheitswesens"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/90130/de"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/90134/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18164"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ der Nägel und des Unterhautzellgewebes;
 6. psychologische Beratung und psychotechnische Beurteilung gesunder Personen;
 7. Ernährungsberatung von Gesunden.
 
-1/2008
+1/2010
 
 Geltungsbereich
 
@@ -102,7 +102,7 @@ Räumlichkeiten und Einrichtungen.
 
 2
 
-1/2008
+1/2010
 
 Berufe des Gesundheitswesens - RRV
 
@@ -140,7 +140,7 @@ zur selbständigen Berufsausübung erteilt worden ist.
 Der Bewilligungsinhaber oder die Bewilligungsinhaberin hat dem zuständigen Departement jede Tatsache, die für die Berufsausübungsbewilligung von Belang ist, namentlich die Verlegung, Wiedereröffnung,
 Schliessung der Praxis oder des Betriebes, zu melden.
 
-1/2008
+1/2010
 
 811.121
 
@@ -209,7 +209,7 @@ oder Tierärztinnen mit besonderer Spezialisierung, die über eine Berufsausübu
 
 4
 
-1/2008
+1/2010
 
 Berufe des Gesundheitswesens - RRV
 
@@ -250,7 +250,7 @@ Berufsausübungsbestimmungen
 
 1) Fassung gemäss RRV vom 21. Juni 2005.
 
-1/2008
+1/2010
 
 5
 
@@ -299,7 +299,7 @@ Tätigkeitsbereich
 § 22
 Der Dentalhygieniker oder die Dentalhygienikerin betreibt dentalhygienische Diagnostik, berät Patienten und Patientinnen bezüglich Mundhygiene und Prophylaxe und weiterem Behandlungsbedarf.
 
-1/2008
+1/2010
 
 Berufe des Gesundheitswesens - RRV
 
@@ -337,7 +337,7 @@ eidgenössische Fachdiplom als Drogist oder Drogistin erbracht.
 § 27
 Das Drogistensortiment umfasst die Heilmittel der Kategorien D und E.
 
-1/2008
+1/2010
 
 Tätigkeitsbereich
 
@@ -388,7 +388,7 @@ Verordnung über Leistungen in der obligatorischen Krankenpflegeversicherung 1) 
 
 8
 
-1/2008
+1/2010
 
 Berufe des Gesundheitswesens - RRV
 
@@ -428,7 +428,7 @@ Fachkenntnisse
 
 1) SR 832.102
 
-1/2008
+1/2010
 
 9
 
@@ -477,7 +477,7 @@ Auskündigungen, die sich an das Publikum wenden, sind verboten.
 
 10
 
-1/2008
+1/2010
 
 Berufe des Gesundheitswesens - RRV
 
@@ -520,7 +520,7 @@ Fachkenntnisse
 
 1) SR 832.102
 
-1/2008
+1/2010
 
 11
 
@@ -568,7 +568,7 @@ bei der Schweizerischen Berufsorganisation für Traditionelle Chinesische Medizi
 
 12
 
-1/2008
+1/2010
 
 Berufe des Gesundheitswesens - RRV
 
@@ -612,7 +612,7 @@ Tätigkeitsbereich
 
 2008.
 
-1/2008
+1/2010
 
 13
 
@@ -666,7 +666,7 @@ nuar 2008.
 
 14
 
-1/2008
+1/2010
 
 Berufe des Gesundheitswesens - RRV
 
@@ -713,7 +713,7 @@ Gesundheitsstörungen, deren Ursachen ausschliesslich in der Psyche
 liegen und die sich nach anerkannter wissenschaftlicher Lehre mit
 psychologischen Methoden behandeln lassen.
 
-1/2008
+1/2010
 
 Tätigkeitsbereich
 
@@ -767,7 +767,7 @@ Spezialärztin für Psychiatrie und Psychotherapie sowie ein Psychotherapeut ode
 3
 Die Fachkommission nimmt zu Fragen der Berufsausübung der Psychotherapeuten und Psychotherapeutinnen Stellung.
 
-1/2008
+1/2010
 
 Berufe des Gesundheitswesens - RRV
 
@@ -787,11 +787,12 @@ Rettungssanitäter und Rettungssanitäterinnen dürfen nur unter Aufsicht
 und Verantwortung eines Arztes oder einer Ärztin Notfallpatienten und
 Notfallpatientinnen beurteilen und die präklinischen nichtärztlichen und
 ärztlich delegierten Rettungsmassnahmen durchführen.
-§ 64
-Rettungsorganisationen erhalten eine Bewilligung, wenn sie von einem
-Arzt oder einer Ärztin geleitet werden und über Rettungssanitäter oder
-Rettungssanitäterinnen mit Berufsausübungsbewilligung gemäss § 62
-dieser Verordnung verfügen.
+§ 64 1)
+1
+Rettungsdienste benötigen eine Bewilligung. Eine Bewilligung wird erteilt, wenn sie die Anerkennung des Interverbandes für Rettungswesen besitzen.
+2
+Ausserkantonale Rettungsdienste sind verpflichtet, geplante Einsätze
+vorgängig dem Kantonsärztlichen Dienst zu melden.
 
 Tätigkeitsbereich
 
@@ -799,33 +800,37 @@ Fachkenntnisse
 
 Besondere Berufsausübungsbestimmungen
 
-Rettungsorganisationen
+Rettungsdienste
 
 17. Zahntechniker, Zahntechnikerin
 § 65
 Der Zahntechniker oder die Zahntechnikerin fertigt künstlichen Zahnersatz an. Sie stellen Apparate zur Regulierung der Zahnstellung,
 Apparate für kieferorthopädische Zwecke sowie Kieferbruchschienen und
 Epithesen her.
-§ 66
-1
-Der Zahntechniker oder die Zahntechnikerin bedarf eines eidgenössischen Fähigkeitsausweises als Zahntechniker oder Zahntechnikerin.
-2
-Zusätzlich ist eine mindestens zweijährige praktische Tätigkeit als angestellter Zahntechniker oder als angestellte Zahntechnikerin erforderlich.
-
-1/2008
 
 Tätigkeitsbereich
 
-Fachkenntnisse
+1) Fassung gemäss RRV vom 15. September 2009, in Kraft gesetzt auf den 1. Ok-
+
+tober 2009.
+
+1/2010
 
 17
 
 811.121
 
+Fachkenntnisse
+
 Besondere Berufsausübungsbestimmungen
 
 Berufe des Gesundheitswesens - RRV
 
+§ 66
+1
+Der Zahntechniker oder die Zahntechnikerin bedarf eines eidgenössischen Fähigkeitsausweises als Zahntechniker oder Zahntechnikerin.
+2
+Zusätzlich ist eine mindestens zweijährige praktische Tätigkeit als angestellter Zahntechniker oder als angestellte Zahntechnikerin erforderlich.
 § 67
 1
 Zahntechnische Arbeiten mit Ausnahme der Reparatur gebrochener
@@ -858,8 +863,6 @@ Osteopathie Patientinnen und Patienten selbständig oder auf ärztliche
 Überweisung hin behandeln. Er oder sie ist befugt, osteopathische Diagnosen zu stellen.
 2
 Wenn der Zustand des Patienten oder der Patientin eine ärztliche Abklärung erfordert, ist ein Arzt oder eine Ärztin beizuziehen.
-3
-In allen Fällen, in denen Anzeichen einer anzeigepflichtigen übertragbaren Krankheit bestehen, ist unverzüglich der Kantonsarzt zu benachrichtigen.
 1
 
 1) Fassung gemäss RRV vom 30. Oktober 2007, in Kraft gesetzt auf den 1. Januar
@@ -868,15 +871,16 @@ In allen Fällen, in denen Anzeichen einer anzeigepflichtigen übertragbaren Kra
 
 18
 
-1/2008
+1/2010
 
 Berufe des Gesundheitswesens - RRV
 
 811.121
 
-Verboten sind chirurgische, radiologische oder geburtshilfliche Verrichtungen, Injektionen, Blutentnahmen, Manipulationen an der Wirbelsäule, Elektrotherapien sowie die Behandlung von Geschlechtskrankheiten und anderer übertragbarer Krankheiten.
-
+In allen Fällen, in denen Anzeichen einer anzeigepflichtigen übertragbaren Krankheit bestehen, ist unverzüglich der Kantonsarzt zu benachrichtigen.
 4
+Verboten sind chirurgische, radiologische oder geburtshilfliche Verrichtungen, Injektionen, Blutentnahmen, Manipulationen an der Wirbelsäule, Elektrotherapien sowie die Behandlung von Geschlechtskrankheiten und anderer übertragbarer Krankheiten.
+3
 
 III. Übergangs- und Schlussbestimmungen
 § 68
@@ -892,21 +896,41 @@ sechs Monaten nach Inkrafttreten dieser Verordnung anzubegehren ist.
 2
 Bestehende Organisationen, für die bisher keine Bewilligungspflicht bestand, können weiterhin tätig sein, wenn sie die Voraussetzung dieser Verordnung erfüllen. Sie haben innert sechs Monaten nach Inkrafttreten
 dieser Verordnung um eine Bewilligung nachzusuchen.
+§ 69a 1)
+Bestehende Rettungsdienste ohne Anerkennung des Interverbandes für
+Rettungswesen haben dem Departement die nachträglich eingeholte
+Anerkennung innert zwölf Monaten nach Inkrafttreten dieser Verordnung
+einzureichen.
 
 Bisherige Berufsausübungsbewilligungen
 
 Neu der Bewilligungspflicht unterstellte Berufe
 
+Übergangsbestimmung
+
+1) Fassung gemäss RRV vom 15. September 2009, in Kraft gesetzt auf den 1. Ok-
+
+tober 2009.
+
+1/2010
+
+19
+
+811.121
+
+Berufe des Gesundheitswesens - RRV
+
 § 70 1)
-§ 71
-Diese Verordnung tritt am 1. September 2004 in Kraft.
 
 Inkrafttreten
+
+§ 71
+Diese Verordnung tritt am 1. September 2004 in Kraft.
 
 1) Aufhebung bisherigen Rechtes, ABl. 2004, Seite 1972 und ABl. 2007, Seite
 
 2395.
 
-1/2008
+20
 
-19
+1/2010
