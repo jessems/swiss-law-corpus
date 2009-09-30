@@ -1,106 +1,85 @@
 ---
 jurisdiction: "ZG"
 number: "816.1"
-title: "Vollziehungsverordnung zum Bundesgesetz über den Verkehr mit Giften (Giftgesetz)"
+title: "Verordnung über den Vollzug der eidgenössischen Chemikaliengesetzgebung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/104659/de"
+version: "2009-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/816.1/versions/258/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20065"
-format: "pdf"
+format: "lexwork"
 ---
 
 816.1
 
-Vollziehungsverordnung zum Bundesgesetz
-über den Verkehr mit Giften (Giftgesetz)
-vom 14. November 19721)
+Verordnung<br>über den Vollzug der eidgenössischen Chemikaliengesetzgebung
+
+(V ChemG)
+
+Vom 15. September 2009 (Stand 1. Oktober 2009)
+
 Der Regierungsrat des Kantons Zug,
-zur Vollziehung des Bundesgesetzes über den Verkehr mit Giften (Giftgesetz)
-vom 21. März 19692), der Vollziehungsverordnung zum Bundesgesetz über
-den Verkehr mit Giften vom 23. Dezember 19713) und der Verordnung über
-verbotene giftige Stoffe vom 23. Dezember 19714),
+
+gestützt auf Art. 32 des Bundesgesetzes über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz, ChemG) vom 15. Dezember 2000[^1], § 64 des Gesetzes über das Gesundheitswesen im Kanton Zug (Gesundheitsgesetz, GesG) vom 30. Oktober 2008[^2] und Ziff. 116 des Kantonsratsbeschlusses über die Gebühren in Verwaltungs- und Zivilsachen vom 11. März 1974[^3],
+
 beschliesst:
-I. Zuständigkeit
-§1
-1
-Die Vollziehung des Giftgesetzes obliegt, soweit sie dem Kanton zusteht,
-dem Amt für Verbraucherschutz5) unter der Aufsicht der Gesundheitsdirektion6).
-2
-Insbesondere erteilt das Amt für Verbraucherschutz5) die allgemeinen
-Bewilligungen zum Verkehr mit Giften (Bewilligungen A–D) und die Sonderbewilligung zur Schädlingsbekämpfung mit hochgiftigen Gasen oder Nebeln.
-Es stellt die Giftbücher und die Giftscheine aus.
-§2
-Die Volkswirtschaftsdirektion vollzieht die von der Bundesgesetzgebung
-über den Verkehr mit Giften vorgeschriebenen Massnahmen zum Schutze der
-Arbeitnehmer in Betrieben, die dem eidgenössischen Arbeitsgesetz7) unterstehen.
-GS 20, 237. Vom Bundesrat genehmigt am 12. Dez. 1972 (GS 20, 238).
-SR 814.80
-SR 814.801
-4)
-SR 814.839
-5)
-Fassung gemäss Änderung vom 11. Nov. 2008 (GS 29, 961); in Kraft am 1. Jan. 2009.
-6)
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-7)
-SR 822.11
-1)
-2)
-3)
 
-1
-2. A. – 1. 1. 2009 – 6
+###### § 1 Zweck
 
-816.1
-II. Unschädlichmachung von Giften
-§3
-Das Amt für Verbraucherschutz1) ist die Annahmestelle für unschädlich
-zu machende Gifte.
-2
-Das Amt für Verbraucherschutz1) sorgt für die Unschädlichmachung von
-Giften, die der Besitzer nicht mehr aufbewahren will oder die er nicht mehr
-vorschriftsgemäss aufbewahren kann, soweit der Besitzer nicht selbst dazu
-imstande ist.
-1
+<sup>1</sup> Diese Verordnung regelt den Vollzug der eidgenössischen Chemikaliengesetzgebung durch die kantonalen Behörden.
 
-III. Gebühren
-§4
-Das Amt für Verbraucherschutz erhebt im Rahmen der Vorschriften des
-Bundes für seine Tätigkeit Gebühren.
-2
-Für die Unschädlichmachung von Giften sind kostendeckende Gebühren
-zu erheben.
-1
+###### § 2 Zuständigkeit
 
-1)
+<sup>1</sup> Der Vollzug obliegt dem Amt für Umweltschutz, dem Amt für Verbraucherschutz, dem Amt für Wirtschaft und Arbeit, dem Kantonsforstamt, dem Landwirtschaftsamt und dem Landwirtschaftlichen Bildungs- und Beratungszentrum.
 
-IV. Beschwerderecht
-§5
-Verfügungen des Amtes für Verbraucherschutz1) können innert 10 Tagen2)
-durch Beschwerde an den Regierungsrat weitergezogen werden.
-2
-Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in
-Verwaltungssachen (Verwaltungsrechtspflegegesetz)3).
-1
+<sup>2</sup> Die Ämter nehmen in ihrem jeweiligen fachlichen Zuständigkeitsbereich die dem Kanton aus der Chemikaliengesetzgebung erwachsenden Vollzugsaufgaben wahr. Soweit für den Vollzug nicht eine andere Behörde zuständig ist, ist das Amt für Verbraucherschutz zuständig.
 
-V. Schlussbestimmung
-§6
-Diese Verordnung tritt unter dem Vorbehalt der Genehmigung des
-Bundesrates am 1. Januar 1973 in Kraft. Sie ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
-2
-Auf den gleichen Zeitpunkt werden die Arzneimittelverordnung vom
-21. März 19364), soweit sie den Verkehr mit Giften betrifft, und die Verordnung über den Verkehr mit Pflanzenschutzmitteln vom 3. Mai 19445) aufgehoben.
-1
+<sup>3</sup> Das Amt für Verbraucherschutz ist kantonale Chemikalienfachstelle. Es ist Ansprechstelle für Behörden und Private, sorgt für die Koordination des Vollzugs zwischen den beteiligten Ämtern und führt eine Liste der Zuständigkeiten.
 
-Fassung gemäss Änderung vom 11. Nov. 2008 (GS 29, 961); in Kraft am 1. Jan. 2009.
-Heute innert 20 Tagen (§ 43 VRG)
-3)
-Fassung gemäss § 98 Abs. 1 VRG
-4)
-GS 13, 383
-5)
-GS 15, 175
-1)
-2)
+###### § 3 Gebühren
 
-2
+<sup>1</sup> Die Vollzugshandlungen der kantonalen Behörden sind gebührenpflichtig. Die Höhe der Gebühren richtet sich nach Ziffer 38 des Verwaltungsgebührentarifs[^4].
+
+<sup>2</sup> Nicht gebührenpflichtig sind:
+
+- a) Kontrollen und Untersuchungen, die zu keinen Beanstandungen führen;
+- b) Auskünfte und Beratungen, die unter den allgemeinen Informations- und Beratungsauftrag fallen, sofern sie nicht mit einem besonderen Aufwand verbunden sind.
+
+<sup>3</sup> Die Gebührenerhebung des Amtes für Wirtschaft und Arbeit richtet sich nach dem für den Vollzug anwendbaren Arbeitsgesetz (ArG)[^5] und dem Bundesgesetz über die Unfallversicherung (UVG)[^6].
+
+<sup>4</sup> Art. 29 Abs. 4 und 5 Dünger-Verordnung (DüV)[^7] bleiben vorbehalten.
+
+###### § 4 Änderung bisherigen Rechts[^8]
+
+###### § 5 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden alle widersprechenden Vorschriften aufgehoben, insbesondere die Vollziehungsverordnung vom 14. November 1972 zum Bundesgesetz über den Verkehr mit Giften (Giftgesetz)[^9].
+
+###### § 6 Inkrafttreten
+
+<sup>1</sup> Die Verordnung tritt zusammen mit der Änderung des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz (Aufhebung von § 15) am 1. Oktober 2009 in Kraft.
+
+<sup>2</sup> Sie ist dem Bundesamt für Gesundheit (BAG) mitzuteilen.
+
+GS 30, 257
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 15.09.2009 | 01.10.2009 | Erlass | Erstfassung | GS 30, 257 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.09.2009 | 01.10.2009 | Erstfassung | GS 30, 257 |
+
+[^1]: SR 813.1
+[^2]: BGS 821.1
+[^3]: BGS 641.1
+[^4]: BGS 641.1
+[^5]: SR 822.11
+[^6]: SR 832.20
+[^7]: SR 916.171
+[^8]: Die Änderungen sind in den entsprechenden Erlassen publiziert.
+[^9]: GS 20, 237 (BGS 816.1)
