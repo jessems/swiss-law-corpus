@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.326.2"
 title: "Gesetz betreffend die Handänderungssteuer"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/120882/fr"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/120888/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21875"
 format: "pdf"
 ---
@@ -13,8 +13,7 @@ format: "pdf"
 18 mars 1992
 
 Loi
-concernant les impôts sur les mutations et sur la constitution de
-gages (LIMG)
+concernant les impôts sur les mutations (LIMu) [Teneur du 9. 4. 2009]
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
 arrête:
@@ -29,7 +28,7 @@ Un impôt est dû
 a
 
 en cas de mutation, par l'acquéreur ou l'acquéreuse et, dans les cas prévus à l'article 5, 2e
-alinéa, lettres c et d, par le ou la cessionnaire des droits;
+alinéa, lettres c et d, par le cédant ou la cédante [Teneur du 9. 4. 2009] des droits;
 
 b
 
@@ -150,20 +149,17 @@ Propriété commune
 Art. 11
 Taux d'imposition
 1 L'impôt sur les mutations s'élève à 1,8 pour cent. [Teneur du 26. 1. 1999]
-2 L'impôt s'élève à 0,9 pour cent lorsqu'un immeuble est acquis en vertu d'un acte juridique par un
+2 ... [Abrogé le 9. 4. 2009]
+3 Il n’est pas perçu d’impôt inférieur à 100 francs. [Teneur du 9. 4. 2009]
 
-descendant ou une descendante, par le conjoint ou la conjointe ou par le ou la partenaire enregistrée.
-[Teneur du 8. 9. 2005]
-3 Il n'est pas perçu d'impôt inférieur à 50 francs.
-
-Art. 12
+Art. 12 [Teneur du 9. 4. 2009]
 Exemptions
 Aucun impôt n'est à acquitter
 a
 
-en cas d'acquisition par la Confédération, par le canton ou par une collectivité de droit public
+en cas d’acquisition par la Confédération, par le canton ou par une collectivité de droit public
 dotée de la personnalité juridique conformément à la loi du 16 mars 1998 sur les communes
-(LCo) [RSB 170.11]; [Teneur du 20. 11. 2002]
+(LCo) [RSB 170.11];
 
 b
 
@@ -171,98 +167,47 @@ lorsque le droit fédéral ou une loi cantonale exclut la perception;
 
 c
 
-lorsqu'une propriété commune est transformée en copropriété ou vice versa, sans que ni les
-personnes ni leurs parts respectives changent;
+lorsqu’une propriété commune est transformée en copropriété ou vice versa, sans que ni les
+personnes ni leurs parts respectives ne changent;
 
 d
 
-en cas de succession, de liquidation du régime matrimonial, de donation ainsi qu'en cas
-d'acquisition par le conjoint survivant, la conjointe survivante, le ou la partenaire enregistrée
-survivante lors d'un partage successoral; [Teneur du 8. 9. 2005]
+en cas d’acquisition par le conjoint, la conjointe, le partenaire enregistré, la partenaire
+enregistrée, les descendants, les enfants du conjoint ou de la conjointe et les enfants placés,
+pour autant que le placement ait duré au moins deux ans, la relation entre l’héritier ou l’héritière
+et le défunt ou la défunte étant déterminante en cas de partage successoral;
 
 e
 
-en cas de cession à titre d'avancement d'hoirie ou en cas de donation à un héritier légal ou à une
-héritière légale, lorsque la prestation du ou de la cessionnaire consiste exclusivement en la
-reprise d'une dette constituée par des gages immobiliers en faveur de tiers ainsi que lorsqu'il est
-convenu d'un entretien viager;
+en cas de succession, de liquidation du régime matrimonial ou de donation;
 
 f
 
-lors d'une mutation au profit d'une personne morale qui poursuit des buts de service public ou de
-pure utilité publique, pour autant que l'immeuble en question serve exclusivement et
-irrévocablement ces buts; [Teneur du 26. 1. 1999]
+en cas de donation mixte à un parent au sens des articles 457 ss CCS ou en cas de cession à
+titre d’avancement d’hoirie, lorsque la prestation du ou de la cessionnaire consiste exclusivement
+en la reprise d’une charge constituée de créances hypothécaires en faveur de tiers, en la
+constitution d’un entretien viager en faveur du cédant ou de la cédante ou en l’engagement de
+verser des compensations aux cohéritiers et cohéritières;
 
 g
 
-lorsque le canton contribue financièrement à l'acquisition d'un immeuble ou à la tâche à laquelle
-celui-ci est destiné; [Teneur du 26. 1. 1999]
+lors d’une mutation au profit d’une personne morale qui poursuit des buts de service public ou de
+pure utilité publique, pour autant que l’immeuble en question serve exclusivement et
+irrévocablement ces buts;
 
 h
 
-lors d’une mutation suite à des restructurations d’entreprises de personnes au sens de l’article 22
-de la loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11] et de personnes morales au sens de
-l’article 88 LI; [Teneur du 23. 11. 2004]
+lorsque le canton contribue financièrement à l’acquisition d’un immeuble ou à la tâche à laquelle
+celui-ci est destiné;
 
 i
 
-... [Abrogée le 23. 11. 2004]
-
-k
-
-... [Abrogée le 23. 11. 2004]
-
-l
-
-lors d’une mutation suite à des restructurations au sens de l’article 88 de la loi fédérale du 3
-octobre 2003 sur la fusion, la scission, la transformation et le transfert de patrimoine (loi sur la
-fusion, LFus) [RS 221.301] de fondations de prévoyance en faveur du personnel de la même
-entreprise ou du même groupe d’entreprises; [Rectifié le 25 février 2005 par la Commission de
-rédaction en application de l'article 25 de la loi sur les publications officielles; ROB 05–141]
-
-m lors de modifications apportées au registre foncier à la suite du remaniement parcellaire d'un
+lors de modifications apportées au registre foncier à la suite du remaniement parcellaire d’un
 terrain à bâtir.
-III. Impôt sur la constitution de gages
-Art. 13
-Cas d'assujettissement
-1 Un impôt est dû pour la constitution ou l'augmentation d'un gage immobilier.
-2 La transformation de gages immobiliers existants en gages immobiliers d'un autre type équivaut à la
 
-constitution de nouveaux gages immobiliers.
-Art. 14
-Exemptions
-
-1 Aucun impôt n'est à acquitter
-
-a
-
-lorsque le droit fédéral ou une loi cantonale exclut la perception;
-
-b
-
-lors de la constitution d'une hypothèque légale;
-
-c
-
-lorsqu'un gage immobilier garantit la contribution financière du canton à l'acquisition d'un
-immeuble ou à la tâche à laquelle celui-ci est destiné; [Teneur du 26. 1. 1999]
-
-d
-
-lorsqu'une dette ou une autre obligation garantie par un gage immobilier est destinée à acquérir
-un immeuble, à en conserver ou à en accroître la valeur, pour autant que l'immeuble en question
-soit affecté exclusivement et irrévocablement à un but d'utilité publique et qu'il aide ainsi le
-canton, les communes ou les Eglises nationales dans l'accomplissement des tâches qui leur sont
-prescrites, et pour autant qu'il soit l'objet du gage immobilier.
-
-2 L'extension du gage est exempte d'impôt. En cas d'échange de gages, l'exemption fiscale n'est
-
-maintenue que si l'objet du gage primitif reste grevé pour un montant supérieur à la moitié de sa valeur
-officielle.
-Art. 15
-Taux d'imposition
-L'impôt s'élève à 2,5 pour mille du montant de la somme garantie par le gage. Il n'est pas perçu d'impôt
-inférieur à 20 francs.
+III. ... [Abrogé le 9. 4. 2009]
+Art. 13 à 15
+... [Abrogés le 9. 4. 2009]
 IV. Procédure de taxation
 Art. 16 [Teneur du 26. 1. 1999]
 Autorité de taxation
@@ -296,7 +241,6 @@ Taxation complémentaire
 S'il s'avère, sur la base de faits ou de moyens de preuve restés inconnus du bureau du registre foncier
 malgré toute l'attention requise, qu'une taxation a été faite de manière incomplète, il sera procédé à une
 taxation complémentaire.
-
 V. Perception, remise et sursis
 Art. 20 [Teneur du 26. 1. 1999]
 Perception
@@ -312,7 +256,7 @@ réclamés avec un intérêt. [Teneur du 26. 1. 1999]
 2 Il sera versé un intérêt moratoire sur l'impôt payé après échéance.
 3 Le taux de l'intérêt moratoire et de la bonification d'intérêt correspond à celui fixé par le Conseil-exécutif
 
-pour l'impôt de l'Etat.
+pour l’impôt cantonal direct [Teneur du 9. 4. 2009] .
 Art. 22
 3. Sûreté
 1 Aucune inscription ne peut être faite au grand livre avant l'acquittement de l'impôt; l'article 25, 3e alinéa
@@ -321,39 +265,46 @@ est réservé.
 2 L'impôt est garanti par un gage immobilier légal primant toutes les charges de droit privé et pouvant être
 
 mentionné au registre foncier.
-Art. 23
+Art. 23 [Teneur du 9. 4. 2009]
 Remise et sursis
 1. Accordé par la Direction de la justice, des affaires communales et des affaires ecclésiastiques [Teneur
 du 10. 11. 1993]
+1 La Direction de la justice, des affaires communales et des affaires ecclésiastiques accorde, sur requête,
 
-La Direction de la justice, des affaires communales et des affaires ecclésiastiques [Teneur du 10. 11. 1993]
-accorde, sur requête, la remise ou le sursis de la totalité ou d'une partie de l'impôt lorsque le paiement
+la remise ou le sursis au paiement de la totalité ou d’une partie de l’impôt, lorsque le paiement de celui-ci
 implique une rigueur manifeste pour la personne concernée ou compromet son existence matérielle.
+2 Sur requête, elle accorde le sursis au paiement de l’impôt pour la durée de la procédure d’octroi de la
+
+remise.
 Art. 24 [Teneur du 10. 4. 2008]
+
 2. Accordé par le Conseil-exécutif
 Le Conseil-exécutif peut, sur requête, accorder la remise totale ou partielle de l’impôt lorsque des intérêts
 importants de l’économie bernoise, en particulier de la promotion économique, le justifient. Il statue en
 qualité de dernière instance cantonale.
+Art. 24a [Introduit le 9. 4. 2009]
+3. Accordé par la Direction de l’économie publique
+En cas de procédure d’octroi d’une remise au sens de l’article 24, la Direction de l’économie publique
+accorde sur demande le sursis au paiement de l’impôt pour la durée de la procédure.
 Art. 25
-3. Dispositions communes
-a Dépôt de la requête
-1 La requête de remise ou de sursis doit être déposée au bureau du registre foncier, à l'attention de
+4. Dispositions communes [Teneur du 9. 4. 2009]
+1 La requête de remise ou de sursis doit être déposée au bureau du registre foncier, à l’intention de
 
-l'autorité compétente, au plus tard 30 jours à compter de l'entrée en force de la taxation.
+l’autorité compétente en matière de remise ou d’octroi du sursis, au plus tard 30 jours à compter de
+l’entrée en force de la taxation fiscale. [Teneur du 9. 4. 2009]
 2 Il est possible de subordonner la remise ou le sursis à des conditions pouvant être mentionnées au
 
 registre foncier.
-3 Le bureau du registre foncier peut procéder à l'inscription au grand livre au vu de la décision de la
+3 Une fois le sursis accordé par la Direction de l’économie publique ou la Direction de la justice, des
 
-Direction de la justice, des affaires communales et des affaires ecclésiastiques [Teneur du 10. 11. 1993]
-accordant le sursis.
+affaires communales et des affaires ecclésiastiques, le bureau du registre foncier procède à l’inscription
+dans le grand livre. [Teneur du 9. 4. 2009]
 VI. Voies de droit
 Art. 26
 Procédure
 1 La procédure est régie par les dispositions de la loi sur la procédure et la juridiction administratives
 
 [RSB 155.21] à moins que la présente loi n'en dispose autrement.
-
 2 Devant les instances cantonales, la personne assujettie peut se faire représenter par un ou une notaire
 
 inscrite au registre des notaires du canton de Berne. [Teneur du 22. 11. 2005]
@@ -382,6 +333,7 @@ Art. 29
 Exécution
 Le Conseil-exécutif édicte les dispositions nécessaires à l'exécution de la présente loi.
 Art. 30
+
 Dispositions transitoires
 Les anciennes dispositions restent applicables aux cas d'assujettissement qui se sont réalisés avant
 l'entrée en vigueur de la présente loi. La procédure est régie dans tous les cas par les nouvelles
@@ -402,7 +354,6 @@ Art. 33
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 Berne, 18 mars 1992
-
 Au nom du Grand Conseil,
 le président: Suter
 le vice-chancelier: Krähenbühl
@@ -430,5 +381,8 @@ personnes du même sexe; en vigueur dès le 1. 1. 2007
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 29.10.2008 O
+
 ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
+9.4.2009 L
+ROB 09–99; en vigueur dès le 1. 10. 2009

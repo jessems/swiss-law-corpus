@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.326.2"
 title: "Gesetz betreffend die Handänderungssteuer"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/120882/de"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/120888/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21875"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 18. März 1992
 
 Gesetz
-betreffend die Handänderungs- und Pfandrechtssteuern (HPG)
+betreffend die Handänderungssteuer (HG) [Titel Fassung vom 9. 4. 2009]
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
 beschliesst:
@@ -149,20 +149,17 @@ Art. 11
 
 Steuersatz
 1 Die Handänderungssteuer beträgt 1,8 Prozent. [Fassung vom 26. 1. 1999]
-2 Sie beträgt 0,9 Prozent, wenn ein Grundstück von einem Nachkommen, vom andern Ehegatten, von der
+2 ... [Aufgehoben am 9. 4. 2009]
+3 Steuern unter 100 Franken werden nicht erhoben. [Fassung vom 9. 4. 2009]
 
-anderen eingetragenen Partnerin oder dem anderen eingetragenen Partner rechtsgeschäftlich erworben
-wird. [Fassung vom 8. 9. 2005]
-3 Steuern unter 50 Franken werden nicht erhoben.
-
-Art. 12
+Art. 12 [Fassung vom 9. 4. 2009]
 Ausnahmen von der Steuerpflicht
 Keine Handänderungssteuer ist zu entrichten
 a
 
 beim Erwerb durch die Eidgenossenschaft, den Kanton oder durch eine öffentlich-rechtliche
-Körperschaft mit eigener Rechtspersönlichkeit gemäss Gemeindegesetz [BSG 170.11] vom 16.
-März 1998; [Fassung vom 20. 11. 2002]
+Körperschaft mit eigener Rechtspersönlichkeit gemäss Gemeindegesetz vom 16. März 1998 (GG
+[BSG 170.11]);
 
 b
 
@@ -175,92 +172,41 @@ Personen und der Umfang ihrer Beteiligung ändern;
 
 d
 
-beim Erbgang, bei der güterrechtlichen Auseinandersetzung, bei der Schenkung sowie beim
-Erwerb durch die überlebende Ehegattin, den überlebenden Ehegatten, die überlebende
-eingetragene Partnerin oder den überlebenden eingetragenen Partner im Rahmen einer
-Erbteilung; [Fassung vom 8. 9. 2005]
+beim Erwerb durch den andern Ehegatten, die andere eingetragene Partnerin, den andern
+eingetragenen Partner, Nachkommen, Stiefkinder und Pflegekinder, sofern bei Pflegekindern das
+Pflegeverhältnis mindestens zwei Jahre gedauert hat; bei der Erbteilung ist das Verhältnis
+zwischen der Erwerberin oder dem Erwerber und der Erblasserin oder dem Erblasser
+massgebend;
 
 e
 
-bei der Abtretung auf Rechnung zukünftiger Erbschaft oder bei der Schenkung an eine
-gesetzliche Erbin oder einen gesetzlichen Erben, wenn die Leistung der übernehmenden Person
-ausschliesslich in der Übernahme von aufhaftenden Grundpfandschulden zugunsten Dritter
-besteht, sowie bei der Vereinbarung einer Verpfründung;
+beim Erbgang, bei der güterrechtlichen Auseinandersetzung und bei der Schenkung;
 
 f
 
-bei Handänderungen an juristische Personen, die öffentliche oder gemeinnützige Zwecke
-verfolgen, sofern das Grundstück ausschliesslich und unwiderruflich diesen Zwecken dient;
-[Fassung vom 26. 1. 1999]
+bei der gemischten Schenkung an Verwandte im Sinne von Artikel 457 ff. ZGB und beim
+Erbvorbezug, wenn die Leistung der übernehmenden Person ausschliesslich in der Übernahme
+von aufhaftenden Grundpfandforderungen zugunsten Dritter, in der Vereinbarung einer
+Verpfründung zugunsten der abtretenden Person oder in der Verpflichtung zu
+Ausgleichsleistungen an Miterbinnen und Miterben besteht;
 
 g
 
-bei Leistungen des Kantons an den Erwerb eines Grundstückes oder die damit zu erfüllende
-Aufgabe; [Fassung vom 26. 1. 1999]
+bei Handänderungen an juristische Personen, die öffentliche oder gemeinnützige Zwecke
+verfolgen, sofern das Grundstück ausschliesslich und unwiderruflich diesen Zwecken dient;
 
 h
 
-bei der Handänderung infolge Umstrukturierungen von Personenunternehmungen gemäss Artikel
-22 des Steuergesetzes vom 21. Mai 2000 (StG [BSG 661.11]) und von juristischen Personen
-gemäss Artikel 88 StG; [Fassung vom 23. 11. 2004]
+bei Leistungen des Kantons an den Erwerb eines Grundstücks oder die damit zu erfüllende
+Aufgabe;
 
 i
 
-... [Aufgehoben am 23. 11. 2004]
+bei Änderungen im Grundbuch, die durch eine Baulandumlegung bewirkt werden.
 
-k
-
-... [Aufgehoben am 23. 11. 2004]
-
-l
-
-bei der Handänderung infolge Umstrukturierungen gemäss Artikel 88 des Bundesgesetzes vom
-3. Oktober 2003 über Fusion, Spaltung, Umwandlung und Vermögensübertragung
-(Fusionsgesetz, FusG [SR 221.301]) von Personalvorsorgestiftungen des gleichen Unternehmens
-oder der gleichen Unternehmungsgruppe; [Durch die Redaktionskommission am 25. Februar 2005 in
-Anwendung von Artikel 25 des Publikationsgesetzes berichtigt; BAG 05–141]
-
-m bei Änderungen im Grundbuch, die durch eine Baulandumlegung bewirkt werden.
-III. Die Pfandrechtssteuer
-Art. 13
-Steuerfälle
-1 Die Steuer ist für die Errichtung und Erhöhung eines Grundpfandrechtes geschuldet.
-2 Die Umwandlung bestehender Grundpfandrechte in eine andere Grundpfandart gilt als
-
-Grundpfandrechtserrichtung.
-Art. 14
-Ausnahmen
-1 Keine Pfandrechtssteuer ist zu entrichten [Fassung vom 26. 1. 1999]
-
-a
-
-beim Ausschluss der Erhebung durch Bundesrecht oder ein kantonales Gesetz;
-
-b
-
-bei der Errichtung eines gesetzlichen Grundpfandrechtes in der Form der
-Grundpfandverschreibung;
-
-c
-
-bei der grundpfändlichen Sicherstellung von Leistungen des Kantons an den Erwerb eines
-Grundstückes oder die damit zu erfüllende Aufgabe; [Fassung vom 26. 1. 1999]
-
-d
-
-bei der grundpfändlichen Sicherstellung einer Schuld oder andern Verpflichtung, die zum Erwerb,
-zur Werterhaltung oder Wertvermehrung eines Grundstückes verwendet wird, das
-ausschliesslich und unwiderruflich einem gemeinnützigen Zweck dient und dadurch den Kanton,
-die Gemeinden oder die Landeskirchen in der Erfüllung ihrer Aufgaben unterstützt, sofern das
-Grundpfandrecht auf dem betreffenden Grundstück errichtet wird.
-
-2 Eine Pfandvermehrung ist steuerfrei. Liegt jedoch eine Pfandauswechslung vor, so besteht die
-
-Steuerfreiheit nur, wenn der ursprüngliche Pfandgegenstand mit mehr als der Hälfte seines amtlichen
-Wertes verpfändet bleibt.
-Art. 15
-Steuersatz
-Die Steuer beträgt 2,5 Promille der Pfandsumme. Steuern unter 20 Franken werden nicht erhoben.
+III. Die Pfandrechtssteuer... [Aufgehoben am 9. 4. 2009]
+Art. 13 bis 15
+... [Aufgehoben am 9. 4. 2009]
 IV. Veranlagung
 Art. 16 [Fassung vom 26. 1. 1999]
 Veranlagungsbehörde
@@ -295,7 +241,6 @@ Ergibt sich aus Tatsachen oder Beweismitteln, die dem Grundbuchamt vorher auch b
 Sorgfalt nicht bekannt sein konnten, dass eine Veranlagung unvollständig ist, so findet eine
 Nachveranlagung statt.
 V. Bezug, Erlass und Stundung
-
 Art. 20 [Fassung vom 26. 1. 1999]
 Bezug
 1. Grundsatz
@@ -310,7 +255,7 @@ nachgefordert. [Fassung vom 26. 1. 1999]
 2 Bei verspäteter Zahlung der Steuer ist ein Verzugszins zu entrichten.
 3 Für die Höhe des Verzugs- bzw. des Vergütungszinses gilt der Satz, welcher vom Regierungsrat für den
 
-Verzugs- und Vergütungszins bei der Staatssteuer festgesetzt wird.
+Verzugs- und Vergütungszins bei der direkten Kantonssteuer [Fassung vom 9. 4. 2009] festgesetzt wird.
 Art. 22
 3. Sicherung
 1 Vor der Bezahlung der Steuer darf kein Eintrag ins Hauptbuch erfolgen; Artikel 25 Absatz 3 bleibt
@@ -319,28 +264,35 @@ vorbehalten.
 2 Für die Steuer besteht ein gesetzliches Pfandrecht, das allen privatrechtlichen Belastungen vorgeht und
 
 im Grundbuch angemerkt werden kann.
-Art. 23
+Art. 23 [Fassung vom 9. 4. 2009]
 Erlass und Stundung
-1. Durch die Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 11. 1993]
-Die Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 11. 1993] erlässt oder stundet auf Gesuch
-hin die Steuer ganz oder teilweise, wenn deren Bezahlung für die betreffende Person eine offenbare Härte
-bedeutet oder sie in ihrer wirtschaftlichen Existenz gefährdet.
+1. Durch die Justiz-, Gemeinde- und Kirchendirektion
+1 Die Justiz-, Gemeinde- und Kirchendirektion erlässt oder stundet auf Gesuch hin die Steuer ganz oder
+
+teilweise, wenn deren Bezahlung für die betreffende Person eine offenbare Härte bedeutet oder sie in ihrer
+wirtschaftlichen Existenz gefährdet.
+2 Sie stundet auf Gesuch hin die Steuer für die Dauer des Erlassverfahrens.
+
 Art. 24
 2. Durch den Regierungsrat
 Der Regierungsrat kann auf Gesuch hin die Steuer ganz oder teilweise erlassen, wenn bedeutende
 Interessen der bernischen Volkswirtschaft, namentlich die Förderung der Wirtschaft, den Erlass
 rechtfertigen. Sein Beschluss ist kantonal letztinstanzlich. [Fassung vom 10. 4. 2008]
+
+Art. 24a [Eingefügt am 9. 4. 2009]
+3. Durch die Volkswirtschaftsdirektion
+Bei Erlassverfahren gemäss Artikel 24 stundet die Volkswirtschaftsdirektion auf Gesuch hin die Steuer für
+die Dauer des Verfahrens.
 Art. 25
-3. Gemeinsame Bestimmungen
-a Gesuchseinreichung
+4. Gemeinsame Bestimmungen [Fassung vom 9. 4. 2009]
 1 Das Erlass- oder Stundungsgesuch ist spätestens innert 30 Tagen seit Eintritt der Rechtskraft der
 
-Steuerveranlagung beim Grundbuchamt zuhanden der Erlassbehörde einzureichen.
+Steuerveranlagung beim Grundbuchamt zuhanden der Stundungs- beziehungsweise Erlassbehörde
+einzureichen. [Fassung vom 9. 4. 2009]
 2 An den Erlass oder die Stundung können Bedingungen geknüpft und im Grundbuch angemerkt werden.
-3 Aufgrund der Stundungsverfügung der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 11.
+3 Aufgrund der Stundungsverfügung der Volkwirtschaftsdirektion oder der Justiz-, Gemeinde- und
 
-1993] darf das Grundbuchamt den Eintrag im Hauptbuch vornehmen.
-
+Kirchendirektion nimmt das Grundbuchamt den Eintrag im Hauptbuch vor. [Fassung vom 9. 4. 2009]
 VI. Rechtspflege
 Art. 26
 Verfahren
@@ -351,7 +303,6 @@ Verfahren
 
 Bern eingetragene Notarinnen und Notare vertreten lassen. [Fassung vom 22. 11. 2005]
 Art. 27
-
 Rechtsweg
 1 Gegen die Veranlagung durch das Grundbuchamt kann Einsprache erhoben werden.
 2 Gegen die Einspracheverfügung kann bei der Justiz-, Gemeinde- und Kirchendirektion Beschwerde
@@ -381,6 +332,7 @@ Art. 30
 Für Steuertatbestände, die vor dem Zeitpunkt der Inkraftsetzung dieses Gesetzes verwirklicht wurden,
 gelten die bisherigen Vorschriften. Das Verfahren richtet sich in jedem Fall nach den neuen Vorschriften.
 Art. 31
+
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
 1. Dekret vom 12. Februar 1985 über die Umlegung von Baugebieten, die Grenzregulierung und die
@@ -402,7 +354,6 @@ Der Vizestaatsschreiber: Krähenbühl
 RRB Nr: 3404 vom 2. September 1992:
 Inkraftsetzung auf den 1. Oktober 1992
 Anhang
-
 18.3.1992 G
 GS 1992/67, in Kraft am 1. 10. 1992
 Änderungen
@@ -424,3 +375,5 @@ Notariatsgesetz, BAG 06–40 (Art. 63), in Kraft am 1. 7. 2006
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
+9.4.2009 G
+BAG 09–99, in Kraft am 1. 10. 2009
