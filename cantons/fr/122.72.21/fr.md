@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/20966/fr"
+version: "2009-10-01"
+source: "https://www.lexfind.ch/tolv/20968/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -611,8 +611,8 @@ Aide-relieur/euse
 Commis archiviste
 Employé/e au service du prêt
 Responsable de domaine BCU
-Bibliothécaire ABS
-Médiathécaire ABS
+Bibliothécaire
+Médiathécaire
 Bibliothécaire scientifique
 Médiathécaire scientifique
 Chef de secteur BCU
@@ -668,8 +668,11 @@ Personnel de l'Etat, classification des fonctions – A
 2 00
 2 10
 010
+020
 030
+040
 050
+060
 070
 090
 110
@@ -682,10 +685,6 @@ Personnel de l'Etat, classification des fonctions – A
 250
 270
 290
-310
-330
-2 20
-050
 
 Fonctions :
 
@@ -699,8 +698,12 @@ professionnelle
 Justice – police – prison
 Justice
 Substitut/e à l’Office des poursuites
+Huissier/ière à l'Office des poursuites
 Substitut au Registre du commerce
+Huissier/ière-chef/fe de secteur à l'Office
+des poursuites
 Greffier/ière à la justice de paix
+Huissier/ière à l'Office des faillites
 Substitut à l’Office des faillites
 Préposé/e à l’Office des poursuites
 Greffier/ière adjoint/e au Tribunal
@@ -719,26 +722,25 @@ Substitut du procureur général
 Juge d’instruction
 Président/e de la Chambre pénale des
 mineurs
-Président/e du Tribunal d’arrondissement
-...
-Gendarmerie
-Policier/ière
 
 10–12
 14
 16
 22
 
+m
+m
+m
+
 16–20
+14
 12–16
+15
 16–18
+11
 20
 22–26
 21–22
-
-m
-m
-m
 
 m
 c
@@ -752,11 +754,6 @@ c
 30
 33
 33
-33
-
-14–16
-
-m
 
 10
 
@@ -764,6 +761,12 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
+Fonctions :
+
+310
+330
+2 20
+050
 070
 090
 210
@@ -788,17 +791,13 @@ Personnel de l'Etat, classification des fonctions – A
 510
 2 35
 010
+020
 030
-070
-210
-230
-290
-410
 
-Fonctions :
-
-CL
-
+Président/e du Tribunal d’arrondissement
+...
+Gendarmerie
+Policier/ière
 Agent/e spécialisé/e
 Chef/fe de poste
 Chef/fe de groupe
@@ -823,15 +822,16 @@ Chef/fe de corps adjoint/e
 Chef/fe de corps
 Services généraux
 Convoyeur/euse
+Chef/fe convoyeur/euse
 Hôtesse de police
-Agent/e spécialisé/e
-Chef/fe de groupe
-Sous-officier/ière spécialisé/e
-Chef/fe de section adjoint/e
-Chef/fe de section
 
+CL
+
+33
+
+14–16
 16–18
-15–18
+15–16
 16–18
 18–20
 19
@@ -841,6 +841,9 @@ Chef/fe de section
 24–26
 27
 29–31
+
+m
+
 15–17
 16–18
 16–18
@@ -854,19 +857,20 @@ Chef/fe de section
 
 m
 
+10–12
+15
+10–12
+
+m
+
+m
 m
 
 m
 
 m
 
-06–10
-08–12
-16–18
-16–18
-18–20
-19
-20–21
+m
 
 11
 
@@ -874,6 +878,11 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
+070
+210
+230
+290
+410
 430
 470
 490
@@ -894,18 +903,20 @@ Personnel de l'Etat, classification des fonctions – A
 070
 3 20
 050
+060
 070
 110
 3 30
-010
-030
-3 35
-050
 
 Fonctions :
 
 CL
 
+Agent/e spécialisé/e
+Chef/fe de groupe
+Sous-officier/ière spécialisé/e
+Chef/fe de section adjoint/e
+Chef/fe de section
 Officier/ière spécialisé/e
 Chef/fe de secteur
 Chef/fe des services généraux adjoint/e
@@ -927,17 +938,17 @@ Enseignant/e de classe spéciale et de
 développement
 Ecoles du cycle d’orientation (CO)
 Enseignant/e de branches spéciales CO
+Educateur/trice spécialisé/e
 Enseignant/e de classe de développement
 CO
 Enseignant/e du CO
 Enseignement professionnel (selon OFFT)
-Enseignant/e professionnel/elle
-Maître/sse professionnel/elle
-Ecoles professionnelles (EPAI, EPAC,
-EM)
-Constructeur/trice en électronique et
-mécanique EM
 
+16–18
+16–18
+18–20
+19
+20–21
 22–24
 22–24
 25
@@ -946,12 +957,14 @@ mécanique EM
 15
 17
 13–14
-14–19
-16–19
+17–19
+16
 
 m
+m
+m
 
-18
+14–18
 16
 18
 22
@@ -962,21 +975,16 @@ m
 c
 
 18–22
+18
 22
 
 m
+
+22
+
+m
+
 c
-
-22
-
-m
-
-15–21
-22–25
-
-m
-
-24
 
 12
 
@@ -984,24 +992,55 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
-Fonctions :
-
-CL
-
+010
+030
+3 35
+050
 070
 090
 3 40
-
-Doyen/ne EP
-Doyen/ne EM
-Haute Ecole fribourgeoise de technique et
-de gestion (HEF-TG)
-
 010
 030
 070
 3 45
 040
+060
+
+080
+090
+3 47
+080
+120
+160
+3 50
+090
+110
+3 60
+010
+
+Fonctions :
+
+CL
+
+Enseignant/e professionnel/elle
+Maître/sse professionnel/elle
+Ecoles professionnelles (EPAI, EPAC,
+EM)
+Constructeur/trice en électronique et
+mécanique EM
+Doyen/ne EP
+Doyen/ne EM
+Haute Ecole fribourgeoise de technique et
+de gestion (HEF-TG)
+
+15–21
+22–25
+
+m
+
+24
+26
+26
 
 Collaborateur/trice technique EIA
 17–20
@@ -1038,41 +1077,18 @@ Consultants – inspecteurs scolaires –
 directeurs d’école
 Collaborateur/trice pédagogique
 19–25 m
-Conseiller/ère pédagogique
-21
-…
-…
-Conseiller/ère en orientation scolaire et
-22 m
-professionnelle
-
-060
-
-080
-090
-3 47
-080
-120
-160
-3 50
-090
-110
-3 60
-010
-020
-030
-050
-070
-
-26
-26
-
 13
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
+Fonctions :
+
+020
+030
+050
+070
 090
 110
 130
@@ -1096,15 +1112,12 @@ Personnel de l'Etat, classification des fonctions – A
 150
 4 00
 4 10
-010
-030
-050
-070
 
-Fonctions :
-
-CL
-
+Conseiller/ère pédagogique
+…
+…
+Conseiller/ère en orientation scolaire et
+professionnelle
 Administrateur/trice d’école
 Inspecteur/trice d’écoles
 Directeur/trice école du CO
@@ -1132,10 +1145,14 @@ Professeur/e extraordinaire
 Professeur/e ordinaire
 Manuel et exploitation
 Manuel
-Ouvrier/ière
-Ouvrier/ière spécialisé/e
-Ouvrier/ière qualifié/e
-Contremaître
+
+CL
+
+21
+
+22
+
+m
 
 19–24
 21–28
@@ -1162,19 +1179,16 @@ m
 35
 36
 
-04–06
-06–08
-08–12
-13–15
-
-c
-
 14
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
+010
+030
+050
+070
 090
 4 15
 010
@@ -1196,20 +1210,20 @@ Personnel de l'Etat, classification des fonctions – A
 030
 050
 070
-090
 110
 130
 4 35
 010
 030
-4 40
-010
-020
 
 Fonctions :
 
 CL
 
+Ouvrier/ière
+Ouvrier/ière spécialisé/e
+Ouvrier/ière qualifié/e
+Contremaître
 Chef d’atelier
 Magasiniers
 Responsable de matériel
@@ -1231,17 +1245,20 @@ Cantonnier/ière
 ...
 Chauffeur/e cantonnier/ière
 Chauffeur/e machiniste
-Sous-chef/fe d’équipe
 Chef d’équipe
 Chef d’exploitation
 Archéologie (SAEF)
 Fouilleur/euse
 Restaurateur/trice SAEF
-Surveillance
-Garde-faune
-Coordinateur/trice de région
 
+04–06
+06–08
+08–12
 13–15
+13–15
+
+c
+
 07–09
 07–09
 10–12
@@ -1261,10 +1278,9 @@ m
 
 m
 
-08–09
-08–09
-08–10
-10–12
+9
+9
+12
 13–15
 
 m
@@ -1277,17 +1293,17 @@ m
 m
 m
 
-12–14
-14–16
-
-m
-
 15
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
+Fonctions :
+
+4 40
+010
+020
 030
 050
 4 45
@@ -1301,10 +1317,6 @@ Personnel de l'Etat, classification des fonctions – A
 030
 050
 070
-4 55
-010
-030
-050
 4 60
 010
 030
@@ -1316,11 +1328,11 @@ Personnel de l'Etat, classification des fonctions – A
 010
 030
 050
+070
 
-Fonctions :
-
-CL
-
+Surveillance
+Garde-faune
+Coordinateur/trice de région
 Surveillant/e de musée
 Surveillant/e-chef de musée
 Forêts
@@ -1335,10 +1347,6 @@ Employé/e de cuisine
 Cuisinier/ière
 Sous-chef cuisinier/ière
 Chef cuisinier/ière
-Expertise de véhicules
-Inspecteur/trice OCN
-Inspecteur/trice principal/e OCN
-Chef inspecteur/trice OCN
 Arsenal (ARS)
 Employé/e d’exploitation ARS
 Employé/e d’exploitation spécialisé/e
@@ -1352,9 +1360,17 @@ Domaine général technique et scientifique
 Employé/e technique
 Employé/e technique qualifié/e
 Dessinateur/trice
+Préparateur/trice
 
+CL
+
+12–14
+14–16
 07–10
 12
+
+m
+
 05–08
 10
 11
@@ -1370,9 +1386,6 @@ DI–06
 08–12
 12–13
 13–16
-12–13
-14–15
-16–18
 04–05
 06–09
 08–12
@@ -1382,6 +1395,7 @@ DI–06
 06–08
 08–12
 08–12
+08–13
 
 16
 
@@ -1389,7 +1403,6 @@ DI–06
 
 Personnel de l'Etat, classification des fonctions – A
 
-070
 090
 110
 130
@@ -1405,6 +1418,10 @@ Personnel de l'Etat, classification des fonctions – A
 290
 310
 330
+5 15
+010
+030
+050
 5 20
 010
 030
@@ -1413,15 +1430,11 @@ Personnel de l'Etat, classification des fonctions – A
 5 25
 010
 020
-030
-050
-5 30
 
 Fonctions :
 
 CL
 
-Préparateur/trice
 Assistant/e technique
 Collaborateur/trice technique
 Collaborateur/trice technique supérieur/e
@@ -1440,6 +1453,11 @@ Collaborateur/trice scientifique
 EPF/universitaire
 Chef de section EPF/universitaire – Chef
 de secteur EPF/universitaire
+Expertise de véhicules et examen de
+conduite
+Expert/e de la circulation
+Expert/e principal/e de la circulation
+Chef/fe expert/e de la circulation
 Musée – monuments historiques
 Rédacteur/trice d’inventaire
 Rédacteur/trice responsable d’inventaire
@@ -1449,11 +1467,7 @@ spécialisé/e
 Archéologie (SAEF)
 Technicien/ne de fouille
 Technicien/ne de fouille spécialisé/e
-Assistant/e scientifique SAEF
-Chef de secteur SAEF
-Forêts
 
-08–13
 10–14
 10–14
 16–18
@@ -1474,6 +1488,13 @@ m
 22–26
 24–28
 
+12–13
+14–15
+16–18
+
+c
+c
+
 20
 22–24
 18–20
@@ -1481,10 +1502,7 @@ m
 
 13
 16
-18–20
-22–24
 
-m
 m
 
 17
@@ -1493,6 +1511,9 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
+030
+050
+5 30
 010
 030
 5 35
@@ -1520,14 +1541,14 @@ Personnel de l'Etat, classification des fonctions – A
 090
 110
 130
-150
-170
-190
 
 Fonctions :
 
 CL
 
+Assistant/e scientifique SAEF
+Chef de secteur SAEF
+Forêts
 Forestier/ière
 Ingénieur/e forestier/ière d’arrondissement
 Laboratoire
@@ -1556,9 +1577,11 @@ Moniteur/trice de bureautique
 Opérateur/trice
 Technicien/ienne infocentre
 Préparateur/trice-dispatcher
-Programmeur/euse
-Programmeur/euse système
-Analyste-programmeur/euse
+
+18–20
+22–24
+
+m
 
 15–16
 28
@@ -1587,17 +1610,15 @@ m
 14–16
 15–18
 18
-15–18
-18–20
-18–23
-
-c
 18
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
+150
+170
+190
 210
 230
 250
@@ -1625,14 +1646,14 @@ Personnel de l'Etat, classification des fonctions – A
 130
 150
 170
-190
-210
-230
 
 Fonctions :
 
 CL
 
+Programmeur/euse
+Programmeur/euse système
+Analyste-programmeur/euse
 Chef programmeur/euse
 Instructeur/trice informatique
 Ingénieur système
@@ -1660,11 +1681,10 @@ Chef d’atelier IAG
 Chef de la culture maraîchère IAG
 Sous-chef d’exploitation IAG
 Chef d’exploitation IAG
-Technicien/ienne IAG
-Collaborateur/trice technique supérieur/e
-IAG
-Ingénieur ETS, IAG
 
+15–18
+18–20
+18–23
 20
 21–23
 23–25
@@ -1672,6 +1692,8 @@ Ingénieur ETS, IAG
 23–25
 24
 24
+
+c
 
 25
 25–27
@@ -1690,15 +1712,16 @@ m
 20
 15–19
 17–21
-10–12
-15–18
-18–22
+
 19
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
+190
+210
+230
 250
 270
 290
@@ -1723,15 +1746,15 @@ Personnel de l'Etat, classification des fonctions – A
 110
 130
 150
-160
-170
-190
-210
 
 Fonctions :
 
 CL
 
+Technicien/ienne IAG
+Collaborateur/trice technique supérieur/e
+IAG
+Ingénieur ETS, IAG
 Collaborateur/trice scientifique IAG
 EPF/universitaire
 Adjoint/e du chef de station IAG
@@ -1751,18 +1774,18 @@ Personnel extrahospitalier
 Animateur/trice d’un centre d’étudiants
 Assistant/e socio-éducatif/ive
 Infirmier/ière diplômé/e
-Educateur/trice de la petite enfance
+Educateur/trice de l’enfance
 Infirmier/ière diplômé/e CRS
 Infirmier/ière de santé publique
-Conseiller/ère en planning familial
+Conseiller/ère en santé sexuelle
+et reproductive
 Formateur/trice en santé sexuelle
 Collaborateur/trice social/e
 Assistant/e social/e diplômé/e B
-Assistant/e social/e diplômé/e A
-...
-Logopédiste
-Psychomotricien/ne
 
+10–12
+15–18
+18–22
 25–26
 28
 29
@@ -1786,24 +1809,21 @@ Psychomotricien/ne
 18
 13
 16–18
-18–20
-20
-20
 
 m
 m
 m
 m
-m
-c
-c
-
 20
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
+160
+170
+190
+210
 230
 250
 270
@@ -1830,14 +1850,15 @@ Personnel de l'Etat, classification des fonctions – A
 040
 050
 060
-070
-090
-110
 
 Fonctions :
 
 CL
 
+Assistant/e social/e diplômé/e A
+...
+Logopédiste
+Thérapeute en psychomotricité
 Psychologue
 Psychologue spécialisé/e
 Médecin permanent
@@ -1869,16 +1890,20 @@ soins
 et
 santé
 communautaire
-Infirmier/ière assistant/e CC CRS
-Infirmier/ière assistant/e CC CRS
-spécialisé/e
-Homme sage-femme/sage-femme
 
+18–20
+
+m
+
+20
+20
 21–22
 24
 27–31
 30–33
 
+c
+c
 m
 m
 
@@ -1905,21 +1930,17 @@ m
 
 m
 
-10
-10
-
-m
-
-17
-
-m
-
 21
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
+Fonctions :
+
+070
+090
+110
 130
 150
 170
@@ -1931,6 +1952,7 @@ Personnel de l'Etat, classification des fonctions – A
 290
 310
 330
+380
 390
 6 34
 010
@@ -1941,21 +1963,16 @@ Personnel de l'Etat, classification des fonctions – A
 110
 130
 150
-160
-170
-180
-190
-210
 
-Fonctions :
-
-CL
-
+Infirmier/ière assistant/e CC CRS
+Infirmier/ière assistant/e CC CRS
+spécialisé/e
+Homme sage-femme/sage-femme
 Infirmier/ière diplômé/e I
 Infirmier/ière
 Infirmier/ière spécialisé/e
-Infirmier/ière-chef/fe adjoint/e d’unité de
-soins
+Infirmier/ière-chef/fe adjoint/e d'unité
+de soins/secteur
 Infirmier/ière-chef/fe d’unité de soins/
 secteur
 ...
@@ -1967,6 +1984,7 @@ hospitalière
 Infirmier/ière-chef/fe adjoint/e
 de clinique/service
 Infirmier/ière-chef/fe de clinique/service
+Infirmier/ière-chef/fe de site
 Infirmier/ière-chef général/e
 Personnel médico-technique et
 thérapeutique
@@ -1978,38 +1996,47 @@ Moniteur/trice d’atelier
 Moniteur/trice socioprofessionnel/elle
 Animateur/trice
 Employé/e de laboratoire
-Assistant/e médical/e
-Laborantin/e médical/e
-Technicien/ne en analyses biomédicales
-Masseur/euse
-Diététicien/ne
 
+CL
+
+10
+10
+
+m
+
+17
 12–14
 17
-18
-17
+18–19
+19–21
 
 m
 m
 m
 m
-
-19–20
-
-m
-
-19
-20
-
-m
-
-17–18
-19–20
-
 m
 
 21–23
-25–27
+
+m
+
+21
+22
+
+m
+m
+
+17–18
+21–22
+
+m
+
+23–25
+25–29
+
+m
+
+27–29
 
 m
 
@@ -2021,15 +2048,6 @@ m
 10–12
 10–12
 06–08
-11–12
-13–14
-15–16
-12
-15
-
-m
-
-m
 
 m
 
@@ -2039,6 +2057,11 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
+160
+170
+180
+190
+210
 230
 250
 260
@@ -2059,6 +2082,11 @@ Fonctions :
 
 CL
 
+Assistant/e médical/e
+Laborantin/e médical/e
+Technicien/ne en analyses biomédicales
+Masseur/euse
+Diététicien/ne
 Ergothérapeute
 Physiothérapeute
 Technicien/ne en salle d’opération
@@ -2076,19 +2104,24 @@ Intendante
 Chef d’exploitation
 Sous-directeur/trice technique
 
+11–12
+13–14
+15–16
+12
+15
 17
 17
 15
 17
-17–18
-
-m
-m
-
-18–20
+19–20
+20–22
 
 m
 
+m
+m
+m
+m
 m
 m
 
@@ -2101,3 +2134,9 @@ m
 27–29
 
 23
+
+Personnel de l'Etat, classification des fonctions – A
+
+122.72.21
+
+24
