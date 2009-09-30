@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordonnance du DFF du 27 janvier 2005 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20090701-fr-pdf-a.pdf"
+version: "2009-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20091001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20091001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 27 janvier 2005 (Etat le 1er juillet 2009)
+du 27 janvier 2005 (Etat le 1er octobre 2009)
 
 Le Département fédéral des finances,
 vu l’art. 4, al. 1 et 6, al. 1 et 2, de l’ordonnance du 22 décembre 2004
@@ -154,19 +154,13 @@ MMP
 VMP
 BUT
 
-233,80
+194,25
 291,80
 607,30
 
-255,45
-407,00
-858,95
-
-4
-5
-6
-
-2
+226,30
+409,45
+866,65
 
 0,00
 0,00
@@ -174,7 +168,7 @@ BUT
 
 (eUE = cUE + d )
 
-233,80
+194,25
 291,80
 607,30
 
@@ -185,23 +179,30 @@ Suisse – autres pays et
 aide intérieure
 fr./100 kg
 
-255,45
-407,00
-858,95
+226,30
+409,45
+866,65
 
-Mise à jour selon le ch. I de l'O du DFF du 26 fév. 2009 (RO 2009 861) et le ch. II de l’O
-du DFF du 1er juillet 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 3465).
+3. Les taux suivants sont applicables aux produits de base dont le rapport de la
+graisse du lait en relation avec la protéine du lait est inférieur à 1,04:
+
+4
+5
+6
+
+2
+
+Mise à jour selon le ch. I des O du DFF du 26 fév. 2009 (RO 2009 861), du 29 sept. 2009
+(RO 2009 5177) et du 14 oct. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 5199).
 RS 632.10 annexe
 Les différences de prix Suisse – UE correspondent aux différences de prix pour la poudre
-de lait écrémé, la poudre de lait entier et le beurre reprises dans le prot. no 2 du
+de lait écrémé, la poudre de lait entier et le beurre reprises dans le protocole no 2 du
 22 juillet 1972 concernant certains produits agricoles transformés (RS 0.632.401.2).
 
 632.111.723.1
 
 Taux des contributions à l'exportation de produits agricoles de base
 
-3. Les taux suivants sont applicables aux produits de base dont le rapport de la
-graisse du lait en relation avec la protéine du lait est inférieur à 1,04:
 Exportations vers les Etats membres de l’UE
 
 Taux graisse du lait UE =
@@ -231,11 +232,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-469,60
+581,90
 
 =
 
-678,80
+562,00
 
 Autres exportations7
 
@@ -266,11 +267,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-855,60
+947,90
 
 =
 
-738,20
+652,00
 
 4. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est égal ou supérieur à 1,04:
@@ -335,11 +336,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-1040,80
+1050,20
 
 =
 
-545,50
+545,60
 
 Sous réserve de l’art. 2, al. 2.
 Sous réserve de l’art. 2, al. 2.
@@ -418,6 +419,7 @@ ex
 3048
 4019
 4021
+4029
 ex
 
 4
@@ -447,32 +449,34 @@ ex
 0
 0
 0
+0
 
 215.15
 82.95a
 156.73
 43.23
-58.55
-58.55
-58.55
-58.55
-58.55
-58.55
-58.55
-58.55
+62.05
+62.05
+62.05
+62.05
+62.05
+62.05
+62.05
+62.05
 28.80
-17.17c
-17.09c
+6.06c
+6.03c
 14.65c, d
 18.89c
 0.00
-8.36c
+5.50c
 61.61c
-10.20c
-23.21c
-8.47c
+6.77c
+15.51c
+7.48c
 61.61c
 53.55c
+15.51c
 
 632.111.723.1
 
@@ -485,7 +489,6 @@ Pour les exportations vers les Pour les exportations
 Etats membres de l’UE
 vers les autres pays
 
-4029
 6010
 6021
 6028
@@ -519,19 +522,17 @@ vers les autres pays
 0
 0
 0
-0
 
-23.21c
 18.89c
 53.55c
-0.00c
-17.17c
-3.33c
-10.20c
+0.00
+6.06c
+0.00
+6.77c
 18.89c
 53.55c
-9.46c
-0.77c
+2.31c
+0.00
 11.00c
 11.00c
 53.55c
