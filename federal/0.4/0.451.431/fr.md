@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protocole de Cartagena du 29 janvier 2000 sur la prévention des risques biotechnologiques relatif à la Convention sur la diversité biologique (avec annexes)"
 lang: "fr"
-version: "2008-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20080623/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20080623-fr-pdf-a.pdf"
+version: "2009-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20091002/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20091002-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvé par l’Assemblée fédérale le 4 mars 20021
 Instrument de ratification déposé par la Suisse le 26 mars 2003
 Entré en vigueur pour la Suisse le 11 septembre 2003
 
-(Etat le 25 juin 2008)
+(Etat le 2
+
+octobre 2009)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention du 5 juin 1992 sur la diversité biologique2, ci-après dénommée «la Convention»,
@@ -1252,9 +1254,7 @@ l’identification de toutes nouvelles caractéristiques génotypiques et phéno
 
 b.
 
-l’évaluation de la probabilité que ces effets défavorables surviennent,
-compte tenu du degré et du type d’exposition du milieu récepteur potentiel
-probable de l’organisme vivant modifié
+l’évaluation de la probabilité que ces effets défavorables surviennent, compte tenu du degré et du type d’exposition du milieu récepteur potentiel probable de l’organisme vivant modifié
 
 c.
 
@@ -1288,8 +1288,7 @@ description de l’habitat où les organismes peuvent persister ou proliférer;
 
 b.
 
-l’organisme ou les organismes donneurs: Taxonomie et nom commun,
-source et caractéristiques biologiques pertinentes des organismes donneurs;
+l’organisme ou les organismes donneurs: Taxonomie et nom commun, source et caractéristiques biologiques pertinentes des organismes donneurs;
 
 c.
 
@@ -1314,8 +1313,6 @@ détection et d’identification proposées et leur particularité, précision e
 
 0.451.431
 
-26
-
 Protection de la nature et du paysage
 
 g.
@@ -1329,11 +1326,7 @@ h.
 le milieu récepteur: Information sur l’emplacement et les caractéristiques
 géographiques, climatiques et écologiques du milieu récepteur potentiel probable, y compris information pertinente sur la diversité biologique et les centres d’origine qui s’y trouvent.
 
-0.451.431
-
-Prévention des risques biotechnologiques - Prot.
-
-Champ d’application le 25 juin 20083
+Champ d’application le 2 octobre 20093
 Etats parties
 
 Ratification
@@ -1359,28 +1352,18 @@ Belize
 Bénin
 Bhoutan
 Bolivie
+Bosnie et Herzégovine
 Botswana
 Brésil
 Bulgarie
 Burkina Faso
+Burundi
 Cambodge
 Cameroun
 Cap-Vert
 Chinea
 Chypre
 Colombie
-Communauté européenne
-(CE/UE/CEE)*
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Nord)
-Corée (Sud)
-Costa Rica
-Croatie
-Cuba
-Danemarkb
-Djibouti
-Dominique
 
 14 août
 2003 A
@@ -1415,6 +1398,8 @@ Dominique
 2002 A
 22 avril
 2002
+1 octobre
+2009 A
 11 juin
 2002
 24 novembre 2003 A
@@ -1422,6 +1407,8 @@ Dominique
 2000
 4 août
 2003
+2 octobre
+2008 A
 17 septembre 2003 A
 20 février
 2003
@@ -1450,10 +1437,12 @@ Dominique
 31 mai
 11 septembre
 11 septembre
+30 décembre
 11 septembre
 22 février
 11 septembre
 2 novembre
+31 décembre
 16 décembre
 11 septembre
 30 janvier
@@ -1461,99 +1450,63 @@ Dominique
 4 mars
 11 septembre
 
-2003
-2005
-2004
-2004
-2003
-2007
-2004
-2003
-2005
-2004
-2004
-2003
-2003
-2004
-2004
-2005
-2003
-2003
-2003
-2004
-2003
-2003
-2003
-2003
-2006
-2005
-2004
-2003
-
-27 août
-13 juillet
-23 mars
-29 juillet
-3 octobre
-6 février
-29 août
-17 septembre
-27 août
-8 avril
-13 juillet
-
-11 septembre
-11 octobre
-21 juin
-27 octobre
-1er janvier
-7 mai
-11 septembre
-11 septembre
-11 septembre
-11 septembre
-11 octobre
-
-2003
-2006
-2005
-2003
-2008
-2007
-2003
-2003
-2003
-2003
-2004
-
 3
 
-2002
-2006
-2005 A
+26
+
+2003
+2005
+2004
+2004
 2003
 2007
-2007
-2002
-2002
-2002
-2002 A
-2004 A
+2004
+2003
+2005
+2004
+2004
+2003
+2003
+2004
+2004
+2005
+2003
+2003
+2009
+2003
+2004
+2003
+2003
+2008
+2003
+2003
+2006
+2005
+2004
+2003
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
-27
-
 0.451.431
 
-Protection de la nature et du paysage
+Prévention des risques biotechnologiques - Prot.
 
 Etats parties
 
-Ratification
-Adhésion (A)
-
+Communauté européenne
+(CE/UE/CEE)*
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Nord)
+Corée (Sud)
+Costa Rica
+Croatie
+Cuba
+Danemarkb
+Djibouti
+Dominique
 Egypte
 El Salvador
 Equateur
@@ -1566,12 +1519,14 @@ Finlande
 France
 Gabon
 Gambie
+Géorgie
 Ghana
 Grèce
 Grenade
 Guatemala
 Guinée
 Guyana
+Honduras
 Hongrie
 Iles Marshall
 Inde
@@ -1581,8 +1536,205 @@ Irlande
 Italie
 Japon
 Jordanie
+Kazakhstan
 Kenya
 Kirghizistan
+
+Ratification
+Adhésion (A)
+
+27 août
+25 mars
+13 juillet
+23 mars
+29 juillet
+3 octobre
+6 février
+29 août
+17 septembre
+27 août
+8 avril
+13 juillet
+23 décembre
+26 septembre
+30 janvier
+10 mars
+16 janvier
+24 mars
+9 octobre
+5 juin
+9 juillet
+7 avril
+2 mai
+9 juin
+4 novembre
+30 mai
+21 mai
+5 février
+28 octobre
+11 décembre
+18 mars
+18 novembre
+13 janvier
+27 janvier
+17 janvier
+3 décembre
+20 novembre
+14 novembre
+24 mars
+21 novembre
+11 novembre
+8 septembre
+24 janvier
+5 octobre
+
+Entrée en vigueur
+
+2002
+2009 A
+2006
+2005 A
+2003
+2007
+2007
+2002
+2002
+2002
+2002 A
+2004 A
+2003
+2003
+2003
+2005 A
+2002
+2004
+2003
+2001
+2004
+2003
+2007 A
+2004
+2008 A
+2003 A
+2004
+2004
+2004 A
+2007
+2008 A
+2008
+2004
+2003 A
+2003
+2004
+2003
+2003
+2004
+2003 A
+2003
+2008 A
+2002
+2005 A
+
+11 septembre
+23 juin
+11 octobre
+21 juin
+27 octobre
+1er janvier
+7 mai
+11 septembre
+11 septembre
+11 septembre
+11 septembre
+11 octobre
+22 mars
+25 décembre
+11 septembre
+8 juin
+11 septembre
+22 juin
+7 janvier
+11 septembre
+7 octobre
+11 septembre
+31 juillet
+7 septembre
+2 février
+11 septembre
+19 août
+5 mai
+26 janvier
+10 mars
+16 juin
+16 février
+12 avril
+11 septembre
+11 septembre
+3 mars
+18 février
+12 février
+22 juin
+19 février
+9 février
+7 décembre
+11 septembre
+3 janvier
+
+2003
+2009
+2006
+2005
+2003
+2008
+2007
+2003
+2003
+2003
+2003
+2004
+2004
+2003
+2003
+2005
+2003
+2004
+2004
+2003
+2004
+2003
+2007
+2004
+2009
+2003
+2004
+2004
+2005
+2008
+2008
+2009
+2004
+2003
+2003
+2005
+2004
+2004
+2004
+2004
+2004
+2008
+2003
+2006
+27
+
+0.451.431
+
+Protection de la nature et du paysage
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
 Kiribati
 Laos
 Lesotho
@@ -1599,36 +1751,36 @@ Mali
 Malte
 Maurice
 Mauritanie
+Mexique
+Moldova
+Mongolie
+Monténégro
+Mozambique
+Myanmar
+Namibie
+Nauru
+Nicaragua
+Niger
+Nigéria
+Nioué
+Norvège
+Nouvelle-Zélandec
+Oman
+Ouganda
+Pakistan
+Palaos
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas
+Pérou
+Philippines
+Pologne
+Portugal
+Qatar
+République centrafricaine
+République dominicaine
 
-23 décembre
-26 septembre
-30 janvier
-10 mars
-16 janvier
-24 mars
-9 octobre
-5 juin
-9 juillet
-7 avril
-2 mai
-9 juin
-30 mai
-21 mai
-5 février
-28 octobre
-11 décembre
-18 mars
-13 janvier
-27 janvier
-17 janvier
-3 décembre
-20 novembre
-14 novembre
-24 mars
-21 novembre
-11 novembre
-24 janvier
-5 octobre
 20 avril
 3 août
 20 septembre
@@ -1639,46 +1791,46 @@ Mauritanie
 28 août
 14 juin
 24 novembre
-9 septembre
+3 septembre
 3 septembre
 28 août
 5 janvier
 11 avril
 22 juillet
+27 août
+4 mars
+22 juillet
+23 octobre
+21 octobre
+13 février
+10 février
+12 novembre
+28 août
+30 septembre
+15 juillet
+8 juillet
+10 mai
+24 février
+11 avril
+30 novembre
+2 mars
+13 juin
+1er mai
+14 octobre
+10 mars
+8 janvier
+14 avril
+5 octobre
+10 décembre
+30 septembre
+14 mars
+18 novembre
+20 juin
 
 28
 
 Entrée en vigueur
 
-2003
-2003
-2003
-2005 A
-2002
-2004
-2003
-2001
-2004
-2003
-2007 A
-2004
-2003 A
-2004
-2004
-2004 A
-2007
-2008 A
-2004
-2003 A
-2003
-2004
-2003
-2003
-2004
-2003 A
-2003
-2002
-2005 A
 2004
 2004 A
 2001 A
@@ -1695,55 +1847,36 @@ Entrée en vigueur
 2007 A
 2002 A
 2005 A
-
-22 mars
-2004
-25 décembre 2003
-11 septembre 2003
-8 juin
-2005
-11 septembre 2003
-22 juin
-2004
-7 janvier
-2004
-11 septembre 2003
-7 octobre
-2004
-11 septembre 2003
-31 juillet
-2007
-7 septembre 2004
-11 septembre 2003
-19 août
-2004
-5 mai
-2004
-26 janvier
-2005
-10 mars
+2002
+2003
+2003 A
+2006 S
+2002
 2008
-16 juin
-2008
-12 avril
-2004
-11 septembre 2003
-11 septembre 2003
-3 mars
 2005
-18 février
+2001 A
+2002
 2004
-12 février
+2003
+2002 A
+2001
+2005
+2003 A
+2001
+2009
+2003
+2002
+2005 A
 2004
-22 juin
+2002
 2004
-19 février
-2004
-9 février
-2004
-11 septembre 2003
-3 janvier
 2006
+2003
+2004
+2007 A
+2008
+2006 A
+
 19 juillet
 2004
 1er novembre 2004
@@ -1766,6 +1899,49 @@ Entrée en vigueur
 11 septembre 2003
 20 octobre
 2005
+11 septembre 2003
+11 septembre 2003
+20 octobre
+2003
+3 juin
+2006
+11 septembre 2003
+13 mai
+2008
+11 mai
+2005
+11 septembre 2003
+11 septembre 2003
+29 décembre 2004
+13 octobre
+2003
+11 septembre 2003
+11 septembre 2003
+25 mai
+2005
+11 septembre 2003
+11 septembre 2003
+31 mai
+2009
+11 septembre 2003
+11 septembre 2003
+12 janvier
+2006
+8 juin
+2004
+11 septembre 2003
+13 juillet
+2004
+3 janvier
+2007
+9 mars
+2004
+29 décembre 2004
+12 juin
+2007
+16 février
+2009
+18 septembre 2006
 
 0.451.431
 
@@ -1776,33 +1952,6 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Mexique
-Moldova
-Mongolie
-Monténégro
-Mozambique
-Myanmar
-Namibie
-Nauru
-Nicaragua
-Niger
-Nigéria
-Nioué
-Norvège
-Nouvelle-Zélandec
-Oman
-Ouganda
-Palaos
-Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
-Pays-Bas
-Pérou
-Philippines
-Pologne
-Portugal
-Qatar
-République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
@@ -1821,34 +1970,26 @@ Soudan
 Sri Lanka
 Suède
 Suisse
+Suriname
+Swaziland
+Syrie
+Tadjikistan
+Tanzanie
+Tchad
+Thaïlande
+Togo
+Tonga
+Trinité-et-Tobago
+Tunisie
+Turkménistan
+Turquie
+Ukraine
+Venezuela
+Vietnam
+Yémen
+Zambie
+Zimbabwe
 
-27 août
-4 mars
-22 juillet
-23 octobre
-21 octobre
-13 février
-10 février
-12 novembre
-28 août
-30 septembre
-15 juillet
-8 juillet
-10 mai
-24 février
-11 avril
-30 novembre
-13 juin
-1er mai
-14 octobre
-10 mars
-8 janvier
-14 avril
-5 octobre
-10 décembre
-30 septembre
-14 mars
-20 juin
 8 octobre
 30 juin
 19 novembre
@@ -1867,36 +2008,28 @@ Suisse
 28 avril
 8 août
 26 mars
+27 mars
+13 janvier
+1er avril
+12 février
+24 avril
+1er novembre
+10 novembre
+2 juillet
+18 septembre
+5 octobre
+22 janvier
+21 août
+24 octobre
+6 décembre
+13 mai
+21 janvier
+1er décembre
+27 avril
+25 février
 
 Entrée en vigueur
 
-2002
-2003
-2003 A
-2006 S
-2002
-2008
-2005
-2001 A
-2002
-2004
-2003
-2002 A
-2001
-2005
-2003 A
-2001
-2003
-2002
-2005 A
-2004
-2002
-2004
-2006
-2003
-2004
-2007 A
-2006 A
 2001
 2003
 2003
@@ -1915,34 +2048,26 @@ Entrée en vigueur
 2004
 2002
 2002
+2008 A
+2006 A
+2004 A
+2004 A
+2003 A
+2006
+2005 A
+2004
+2003 A
+2000 A
+2003
+2008 A
+2003
+2002 A
+2002
+2004 A
+2005 A
+2004 A
+2005
 
-11 septembre
-11 septembre
-20 octobre
-3 juin
-11 septembre
-13 mai
-11 mai
-11 septembre
-11 septembre
-29 décembre
-13 octobre
-11 septembre
-11 septembre
-25 mai
-11 septembre
-11 septembre
-11 septembre
-11 septembre
-12 janvier
-8 juin
-11 septembre
-13 juillet
-3 janvier
-9 mars
-29 décembre
-12 juin
-18 septembre
 11 septembre
 28 septembre
 17 février
@@ -1961,122 +2086,6 @@ Entrée en vigueur
 26 juillet
 11 septembre
 11 septembre
-
-2003
-2003
-2003
-2006
-2003
-2008
-2005
-2003
-2003
-2004
-2003
-2003
-2003
-2005
-2003
-2003
-2003
-2003
-2006
-2004
-2003
-2004
-2007
-2004
-2004
-2007
-2006
-2003
-2003
-2004
-2004
-2005
-2003
-2003
-2004
-2003
-2004
-2006
-2004
-2004
-2003
-2005
-2004
-2003
-2003
-29
-
-0.451.431
-
-Protection de la nature et du paysage
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Suriname
-Swaziland
-Syrie*
-Tadjikistan
-Tanzanie
-Tchad
-Thaïlande
-Togo
-Tonga
-Trinité-et-Tobago
-Tunisie
-Turquie
-Ukraine
-Venezuela
-Vietnam
-Yémen
-Zambie
-Zimbabwe
-
-27 mars
-13 janvier
-1er avril
-12 février
-24 avril
-1er novembre
-10 novembre
-2 juillet
-18 septembre
-5 octobre
-22 janvier
-24 octobre
-6 décembre
-13 mai
-21 janvier
-1er décembre
-27 avril
-25 février
-
-Entrée en vigueur
-
-2008 A
-2006 A
-2004 A
-2004 A
-2003 A
-2006
-2005 A
-2004
-2003 A
-2000 A
-2003
-2003
-2002 A
-2002
-2004 A
-2005 A
-2004 A
-2005
-
 25 juin
 13 avril
 30 juin
@@ -2088,6 +2097,7 @@ Entrée en vigueur
 17 décembre
 11 septembre
 11 septembre
+19 novembre
 24 janvier
 11 septembre
 11 septembre
@@ -2096,6 +2106,24 @@ Entrée en vigueur
 25 juillet
 26 mai
 
+2003
+2003
+2004
+2004
+2005
+2003
+2003
+2004
+2003
+2004
+2006
+2004
+2004
+2003
+2005
+2004
+2003
+2003
 2008
 2006
 2004
@@ -2107,6 +2135,7 @@ Entrée en vigueur
 2003
 2003
 2003
+2008
 2004
 2003
 2003
@@ -2125,4 +2154,17 @@ administratives spéciales de Hong Kong et Macao.
 b Exclusion territoriale à l’égard des îles Féroés et Groenland
 c Le Protocole ne s’applique pas aux Tokélaou.
 
+29
+
+0.451.431
+
+Etats parties
+
 30
+
+Protection de la nature et du paysage
+
+Ratification
+Adhésion (A)
+
+Entrée en vigueur

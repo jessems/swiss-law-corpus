@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protokoll von Cartagena vom 29. Januar 2000 über die biologische Sicherheit zum Übereinkommen über die biologische Vielfalt (mit Anlagen)"
 lang: "de"
-version: "2008-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20080623/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20080623-de-pdf-a.pdf"
+version: "2009-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20091002/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20091002-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. März 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 26. März 2003
 In Kraft getreten für die Schweiz am 11. September 2003
 
-(Stand am 25. Juni 2008)
+(Stand am 2. Oktober 2009)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Übereinkommens vom 5. Juni 19923 über die biologische
@@ -77,9 +77,10 @@ Ziel
 Im Einklang mit dem Vorsorgeprinzip in Grundsatz 15 der Erklärung von Rio über
 Umwelt und Entwicklung zielt dieses Protokoll darauf ab, zur Sicherstellung eines
 angemessenen Schutzniveaus bei der sicheren Weitergabe, Handhabung und Verwendung der durch moderne Biotechnologie hervorgebrachten lebenden veränderten
-Organismen, die nachteilige Auswirkungen auf die Erhaltung und nachhaltige Nutzung der biologischen Vielfalt haben können, beizutragen, wobei auch Risiken für
-die menschliche Gesundheit zu berücksichtigen sind und ein Schwerpunkt auf der
-grenzüberschreitenden Verbringung liegt.
+Organismen, die nachteilige Auswirkungen auf die Erhaltung und nachhaltige
+Nutzung der biologischen Vielfalt haben können, beizutragen, wobei auch Risiken
+für die menschliche Gesundheit zu berücksichtigen sind und ein Schwerpunkt auf
+der grenzüberschreitenden Verbringung liegt.
 Art. 2
 
 Allgemeine Bestimmungen
@@ -90,17 +91,21 @@ Protokoll zu erfüllen.
 Verwendung, Weitergabe und Freisetzung von lebenden veränderten Organismen in
 einer Weise erfolgen, dass Risiken für die biologische Vielfalt vermieden oder verringert werden, wobei auch Risiken für die menschliche Gesundheit zu berücksichtigen sind.
 3. Dieses Protokoll berührt weder die Souveränität der Staaten über ihr nach dem
-Völkerrecht festgelegtes Küstenmeer, die souveränen Rechte und die Hoheitsbefugnisse, welche die Staaten nach dem Völkerrecht in ihrer ausschliesslichen Wirtschaftszone und auf ihrem Festlandsockel haben, noch die Wahrnehmung der im
-Völkerrecht vorgesehenen und in einschlägigen internationalen Übereinkünften
+Völkerrecht festgelegtes Küstenmeer, die souveränen Rechte und die Hoheitsbefugnisse, welche die Staaten nach dem Völkerrecht in ihrer ausschliesslichen
+Wirtschaftszone und auf ihrem Festlandsockel haben, noch die Wahrnehmung der
+im Völkerrecht vorgesehenen und in einschlägigen internationalen Übereinkünften
 niedergelegten Rechte und Freiheiten der Schiff- und der Luftfahrt durch Schiffe
 und durch Luftfahrzeuge aller Staaten.
-4. Dieses Protokoll ist nicht so auszulegen, als beschränke es das Recht einer Vertragspartei, Massnahmen zu ergreifen, welche die Erhaltung und nachhaltige Nutzung der biologischen Vielfalt stärker als in diesem Protokoll vorgeschrieben schützen, sofern solche Massnahmen mit dem Ziel und den Bestimmungen dieses Proto2
+4. Dieses Protokoll ist nicht so auszulegen, als beschränke es das Recht einer Vertragspartei, Massnahmen zu ergreifen, welche die Erhaltung und nachhaltige
+Nutzung der biologischen Vielfalt stärker als in diesem Protokoll vorgeschrieben
+schützen, sofern solche Massnahmen mit dem Ziel und den Bestimmungen dieses
+2
 
-Biologische Sicherheit - Prot.
+Biologische Sicherheit. Prot.
 
 0.451.431
 
-kolls vereinbar sind und im Einklang mit den anderen völkerrechtlichen Verpflichtungen dieser Vertragspartei stehen.
+Protokolls vereinbar sind und im Einklang mit den anderen völkerrechtlichen Verpflichtungen dieser Vertragspartei stehen.
 5. Die Vertragsparteien werden ermutigt, gegebenenfalls verfügbare Fachkenntnisse, Mittel und Arbeiten internationaler Fachgremien auf dem Gebiet der Risiken
 für die menschliche Gesundheit zu berücksichtigen.
 Art. 3
@@ -114,8 +119,8 @@ bedeutet «Konferenz der Vertragsparteien» die Konferenz der Vertragsparteien d
 
 b)
 
-bedeutet «Anwendung in geschlossenen Systemen» jede in einer Einrichtung, Anlage oder anderen Baulichkeit vorgenommene Handlung, an der lebende veränderte Organismen beteiligt sind, die durch besondere Massnahmen überwacht werden, die den Kontakt dieser Organismen mit der äusseren
-Umwelt und ihre Auswirkungen auf sie wirksam begrenzen;
+bedeutet «Anwendung in geschlossenen Systemen» jede in einer Einrichtung, Anlage oder anderen Baulichkeit vorgenommene Handlung, an der
+lebende veränderte Organismen beteiligt sind, die durch besondere Massnahmen überwacht werden, die den Kontakt dieser Organismen mit der äusseren Umwelt und ihre Auswirkungen auf sie wirksam begrenzen;
 
 c)
 
@@ -124,7 +129,9 @@ dem Gebiet einer Vertragspartei in dasjenige einer anderen Vertragspartei;
 
 d)
 
-bedeutet «Exporteur» jede juristische oder natürliche Person unter der Hoheitsgewalt der ausführenden Vertragspartei, welche die Ausfuhr eines lebenden veränderten Organismus veranlasst;
+bedeutet «Exporteur» jede juristische oder natürliche Person unter der
+Hoheitsgewalt der ausführenden Vertragspartei, welche die Ausfuhr eines
+lebenden veränderten Organismus veranlasst;
 
 e)
 
@@ -133,7 +140,8 @@ das Gebiet einer Vertragspartei aus demjenigen einer anderen Vertragspartei;
 
 f)
 
-bedeutet «Importeur» jede juristische oder natürliche Person unter der Hoheitsgewalt der einführenden Vertragspartei, welche die Einfuhr eines lebenden veränderten Organismus veranlasst;
+bedeutet «Importeur» jede juristische oder natürliche Person unter der
+Hoheitsgewalt der einführenden Vertragspartei, welche die Einfuhr eines lebenden veränderten Organismus veranlasst;
 
 g)
 
@@ -207,7 +215,7 @@ die zur Anwendung in geschlossenen Systemen bestimmt sind, welche nach den
 Normen der einführenden Vertragspartei erfolgt.
 4
 
-Biologische Sicherheit - Prot.
+Biologische Sicherheit. Prot.
 
 Art. 7
 
@@ -272,7 +280,8 @@ Entscheidungsverfahren
 1. Entscheidungen der einführenden Vertragspartei sind im Einklang mit Artikel 15
 zu treffen.
 2. Die einführende Vertragspartei teilt dem Anmelder innerhalb des in Artikel 9
-genannten Zeitraums schriftlich mit, ob die absichtliche grenzüberschreitende Verbringung
+genannten Zeitraums schriftlich mit, ob die absichtliche grenzüberschreitende
+Verbringung
 a)
 
 erst nach schriftlicher Zustimmung der einführenden Vertragspartei oder
@@ -296,7 +305,10 @@ Verbot der Einfuhr;
 
 c)
 
-Anforderung zusätzlicher einschlägiger Angaben im Einklang mit ihrem innerstaatlichen Recht oder Anlage I; bei der Berechnung des Zeitraums, innerhalb dessen die einführende Vertragspartei antworten muss, wird die Anzahl der Tage, die sie auf zusätzliche einschlägige Angaben warten muss,
+Anforderung zusätzlicher einschlägiger Angaben im Einklang mit ihrem
+innerstaatlichen Recht oder Anlage I; bei der Berechnung des Zeitraums,
+innerhalb dessen die einführende Vertragspartei antworten muss, wird die
+Anzahl der Tage, die sie auf zusätzliche einschlägige Angaben warten muss,
 nicht berücksichtigt, oder
 
 d)
@@ -318,7 +330,7 @@ hindert dies diese Vertragspartei nicht daran, hinsichtlich der Einfuhr des betr
 
 6
 
-Biologische Sicherheit - Prot.
+Biologische Sicherheit. Prot.
 
 0.451.431
 
@@ -412,7 +424,7 @@ b)
 zusätzliche einschlägige wissenschaftliche oder technische Informationen
 verfügbar geworden sind.
 
-Biologische Sicherheit - Prot.
+Biologische Sicherheit. Prot.
 
 0.451.431
 
@@ -465,11 +477,11 @@ Natur- und Heimatschutz
 
 Risikobeurteilung
 
-1. Risikobeurteilungen nach diesem Protokoll sind streng wissenschaftlich, im
-Einklang mit Anlage III und unter Berücksichtigung anerkannter Risikobeurteilungsverfahren durchzuführen. Solche Risikobeurteilungen sind mindestens auf die
-nach Artikel 8 gemachten Angaben und andere verfügbare wissenschaftliche Erkenntnisse zu stützen, um die möglichen nachteiligen Auswirkungen lebender veränderter Organismen auf die Erhaltung und nachhaltige Nutzung der biologischen
-Vielfalt, wobei auch Risiken für die menschliche Gesundheit zu berücksichtigen
-sind, festzustellen und zu beurteilen.
+1. Risikobeurteilungen nach diesem Protokoll sind streng wissenschaftlich, im Einklang mit Anlage III und unter Berücksichtigung anerkannter Risikobeurteilungsverfahren durchzuführen. Solche Risikobeurteilungen sind mindestens auf die nach
+Artikel 8 gemachten Angaben und andere verfügbare wissenschaftliche Erkenntnisse
+zu stützen, um die möglichen nachteiligen Auswirkungen lebender veränderter
+Organismen auf die Erhaltung und nachhaltige Nutzung der biologischen Vielfalt,
+wobei auch Risiken für die menschliche Gesundheit zu berücksichtigen sind, festzustellen und zu beurteilen.
 2. Die einführende Vertragspartei stellt sicher, dass für Entscheidungen nach Artikel 10 Risikobeurteilungen durchgeführt werden. Sie kann den Exporteur verpflichten, die Risikobeurteilung durchzuführen.
 3. Die Kosten der Risikobeurteilung sind vom Anmelder zu tragen, wenn die einführende Vertragspartei dies verlangt.
 Art. 16
@@ -485,8 +497,9 @@ und Strategien bei.
 2. Auf eine Risikobeurteilung gestützte Massnahmen sind im Gebiet der einführenden Vertragspartei in dem Masse aufzuerlegen, wie dies erforderlich ist, um nachteilige Auswirkungen des lebenden veränderten Organismus auf die Erhaltung und
 nachhaltige Nutzung der biologischen Vielfalt zu verhindern, wobei auch Risiken
 für die menschliche Gesundheit zu berücksichtigen sind.
-3. Jede Vertragspartei ergreift geeignete Massnahmen, um die unabsichtliche grenzüberschreitende Verbringung lebender veränderter Organismen zu verhindern; dazu
-gehören auch Massnahmen, die vor der ersten Freisetzung eines lebenden veränderten Organismus eine Risikobeurteilung erforderlich machen.
+3. Jede Vertragspartei ergreift geeignete Massnahmen, um die unabsichtliche
+grenzüberschreitende Verbringung lebender veränderter Organismen zu verhindern;
+dazu gehören auch Massnahmen, die vor der ersten Freisetzung eines lebenden veränderten Organismus eine Risikobeurteilung erforderlich machen.
 4. Unbeschadet des Absatzes 2 bemüht sich jede Vertragspartei, sicherzustellen,
 dass jeder eingeführte oder im Land selbst entwickelte lebende veränderte Organismus erst nach einem angemessenen Beobachtungszeitraum, der seinem Lebenszyklus oder seiner Generationsdauer entspricht, seiner bestimmungsgemässen Verwendung zugeführt wird.
 5. Die Vertragsparteien arbeiten zusammen, um
@@ -499,7 +512,7 @@ Erhaltung und nachhaltige Nutzung der biologischen Vielfalt haben können,
 wobei auch Risiken für die menschliche Gesundheit zu berücksichtigen sind,
 und
 
-Biologische Sicherheit - Prot.
+Biologische Sicherheit. Prot.
 
 b)
 
@@ -597,8 +610,9 @@ Protokolls muss aus den Unterlagen deutlich hervorgehen, dass es sich um
 lebende veränderte Organismen handelt; weiter sind darin die Identität und
 wichtige Merkmale und/oder Eigenschaften, die Erfordernisse für die sichere
 Handhabung, Lagerung, Beförderung und Verwendung, die Kontaktstelle
-für weitere Informationen sowie gegebenenfalls Name und Adresse des Importeurs und des Exporteurs zu nennen; ferner ist eine Erklärung beizufügen,
-der zufolge die Verbringung im Einklang mit den für den Exporteur geltenden Vorschriften dieses Protokolls steht.
+für weitere Informationen sowie gegebenenfalls Name und Adresse des
+Importeurs und des Exporteurs zu nennen; ferner ist eine Erklärung beizufügen, der zufolge die Verbringung im Einklang mit den für den Exporteur
+geltenden Vorschriften dieses Protokolls steht.
 
 3. Die Konferenz der Vertragsparteien, die als Tagung der Vertragsparteien dieses
 Protokolls dient, prüft in Abstimmung mit anderen einschlägigen internationalen
@@ -606,7 +620,7 @@ Gremien die Notwendigkeit und die näheren Einzelheiten der Entwicklung von Norm
 
 12
 
-Biologische Sicherheit - Prot.
+Biologische Sicherheit. Prot.
 
 Art. 19
 
@@ -675,8 +689,9 @@ alle bilateralen, regionalen und multilateralen Übereinkünfte und Abmachungen;
 
 c)
 
-Zusammenfassungen ihrer Risikobeurteilungen oder ihrer unter Umweltgesichtspunkten vorgenommenen Überprüfungen lebender veränderter Organismen, die im Rahmen ihres Regelungsverfahrens vorgenommen und im
-Einklang mit Artikel 15 durchgeführt wurden; dabei sind gegebenenfalls
+Zusammenfassungen ihrer Risikobeurteilungen oder ihrer unter Umweltgesichtspunkten vorgenommenen Überprüfungen lebender veränderter
+Organismen, die im Rahmen ihres Regelungsverfahrens vorgenommen und
+im Einklang mit Artikel 15 durchgeführt wurden; dabei sind gegebenenfalls
 wichtige Angaben über Verarbeitungserzeugnisse zu machen, die aus lebenden veränderten Organismen hergestellt wurden und nachweisbare neuartige
 Kombinationen vermehrungsfähigen genetischen Materials enthalten, die
 durch die Nutzung der modernen Biotechnologie erzielt wurden;
@@ -692,8 +707,10 @@ die von ihr nach Artikel 33 übermittelten Berichte einschliesslich derjenigen
 über die Durchführung des Verfahrens der vorherigen Zustimmung in
 Kenntnis der Sachlage.
 
-4. Die näheren Einzelheiten der Arbeit der Informationsstelle für biologische Sicherheit einschliesslich ihrer Tätigkeitsberichte werden von der Konferenz der Vertragsparteien, die als Tagung der Vertragsparteien dieses Protokolls dient, auf ihrer
-ersten Tagung erörtert und beschlossen und danach fortlaufend überprüft.
+4. Die näheren Einzelheiten der Arbeit der Informationsstelle für biologische
+Sicherheit einschliesslich ihrer Tätigkeitsberichte werden von der Konferenz der
+Vertragsparteien, die als Tagung der Vertragsparteien dieses Protokolls dient, auf
+ihrer ersten Tagung erörtert und beschlossen und danach fortlaufend überprüft.
 Art. 21
 
 Vertrauliche Informationen
@@ -708,7 +725,7 @@ sie ihm die Möglichkeit der Konsultation und einer internen Überprüfung der E
 in Kenntnis der Sachlage entgegengenommen wurden. Jede Vertragspartei stellt
 14
 
-Biologische Sicherheit - Prot.
+Biologische Sicherheit. Prot.
 
 0.451.431
 
@@ -810,7 +827,7 @@ die unter Verletzung ihrer innerstaatlichen Vorschriften zur Durchführung diese
 
 16
 
-Biologische Sicherheit - Prot.
+Biologische Sicherheit. Prot.
 
 0.451.431
 
@@ -901,7 +918,7 @@ b)
 
 setzt die zur Durchführung dieses Protokolls für notwendig erachteten Nebenorgane ein;
 
-Biologische Sicherheit - Prot.
+Biologische Sicherheit. Prot.
 
 0.451.431
 
@@ -925,7 +942,8 @@ f)
 
 nimmt sonstige Aufgaben wahr, die zur Durchführung dieses Protokolls erforderlich sein können.
 
-5. Die Geschäftsordnung der Konferenz der Vertragsparteien und die Finanzordnung des Übereinkommens finden im Rahmen dieses Protokolls entsprechend Anwendung, sofern die Konferenz der Vertragsparteien, die als Tagung der Vertragsparteien dieses Protokolls dient, nicht durch Konsens etwas anderes beschliesst.
+5. Die Geschäftsordnung der Konferenz der Vertragsparteien und die Finanzordnung des Übereinkommens finden im Rahmen dieses Protokolls entsprechend
+Anwendung, sofern die Konferenz der Vertragsparteien, die als Tagung der Vertragsparteien dieses Protokolls dient, nicht durch Konsens etwas anderes beschliesst.
 6. Die erste Tagung der Konferenz der Vertragsparteien, die als Tagung der Vertragsparteien dieses Protokolls dient, wird vom Sekretariat zusammen mit der ersten
 nach dem Inkrafttreten dieses Protokolls anberaumten Tagung der Konferenz der
 Vertragsparteien einberufen. Nachfolgende ordentliche Tagungen der Konferenz der
@@ -1001,7 +1019,7 @@ Einhaltung
 Die Konferenz der Vertragsparteien, die als Tagung der Vertragsparteien dieses Protokolls dient, prüft und genehmigt auf ihrer ersten Tagung Verfahren der Zusammenarbeit und institutionelle Mechanismen, um die Einhaltung dieses Protokolls zu
 20
 
-Biologische Sicherheit - Prot.
+Biologische Sicherheit. Prot.
 
 0.451.431
 
@@ -1020,8 +1038,10 @@ Art. 36
 
 Unterzeichnung
 
-Dieses Protokoll liegt für Staaten sowie für Organisationen der regionalen Wirtschaftsintegration vom 15. bis 26. Mai 2000 im Büro der Vereinten Nationen in Nairobi und vom 5. Juni 2000 bis 4. Juni 2001 am Sitz der Vereinten Nationen in New
-York zur Unterzeichnung auf.
+Dieses Protokoll liegt für Staaten sowie für Organisationen der regionalen
+Wirtschaftsintegration vom 15. bis 26. Mai 2000 im Büro der Vereinten Nationen in
+Nairobi und vom 5. Juni 2000 bis 4. Juni 2001 am Sitz der Vereinten Nationen in
+New York zur Unterzeichnung auf.
 Art. 37
 
 Inkrafttreten
@@ -1069,7 +1089,7 @@ Geschehen zu Montreal am 29. Januar 2000.
 
 22
 
-Biologische Sicherheit - Prot.
+Biologische Sicherheit. Prot.
 
 0.451.431
 Anlage I
@@ -1124,8 +1144,7 @@ Menge oder Volumen des zu verbringenden lebenden veränderten Organismus;
 
 k)
 
-früherer und vorhandener Risikobeurteilungsbericht im Einklang mit Anlage
-III;
+früherer und vorhandener Risikobeurteilungsbericht im Einklang mit Anlage III;
 
 l)
 
@@ -1152,7 +1171,7 @@ o)
 
 Erklärung, dass die genannten Angaben den Tatsachen entsprechen.
 
-Biologische Sicherheit - Prot.
+Biologische Sicherheit. Prot.
 
 0.451.431
 Anlage II
@@ -1231,9 +1250,9 @@ Allgemeine Grundsätze
 durchgeführt werden; in die Beurteilung können fachkundiger Rat und Leitlinien
 einschlägiger internationaler Organisationen einfliessen.
 4. Liegen unzureichende wissenschaftliche Kenntnisse vor oder besteht kein wissenschaftlicher Konsens, so ist dies nicht zwangsläufig als besonderes, nicht vorhandenes oder annehmbares Risiko auszulegen.
-5. Risiken in Verbindung mit lebenden veränderten Organismen oder deren Verarbeitungserzeugnissen, die nachweisbare neuartige Kombinationen vermehrungsfähigen genetischen Materials enthalten, die durch die Nutzung der modernen Biotechnologie erzielt wurden, sollen im Zusammenhang mit den Risiken der unveränderten
-Empfänger- oder Ausgangsorganismen in der voraussichtlichen aufnehmenden
-Umwelt bewertet werden.
+5. Risiken in Verbindung mit lebenden veränderten Organismen oder deren Verarbeitungserzeugnissen, die nachweisbare neuartige Kombinationen vermehrungsfähigen genetischen Materials enthalten, die durch die Nutzung der modernen Biotechnologie erzielt wurden, sollen im Zusammenhang mit den Risiken der
+unveränderten Empfänger- oder Ausgangsorganismen in der voraussichtlichen
+aufnehmenden Umwelt bewertet werden.
 6. Die Risikobeurteilung soll für jeden Einzelfall durchgeführt werden. Die erforderlichen Angaben können nach Art und Umfang von Fall zu Fall unterschiedlich
 sein; dies hängt von dem betroffenen lebenden veränderten Organismus, seiner
 beabsichtigten Verwendung und der voraussichtlichen aufnehmenden Umwelt ab.
@@ -1244,18 +1263,19 @@ Beurteilungsvorgangs benannt und angefordert werden können, und zum anderen
 Informationen über andere Gegenstände in manchen Fällen jedoch ohne Belang sein
 können.
 8. Um ihren Zweck zu erfüllen, umfassen Risikobeurteilungen gegebenenfalls folgende Schritte:
-a)
 
 26
 
-Identifizierung neuer genotypischer oder phänotypischer Merkmale in Verbindung mit dem lebenden veränderten Organismus, die nachteilige Auswirkungen auf die biologische Vielfalt in der voraussichtlichen aufnehmenden
-
-Biologische Sicherheit - Prot.
+Biologische Sicherheit. Prot.
 
 0.451.431
 
+a)
+
+Identifizierung neuer genotypischer oder phänotypischer Merkmale in Verbindung mit dem lebenden veränderten Organismus, die nachteilige Auswirkungen auf die biologische Vielfalt in der voraussichtlichen aufnehmenden
 Umwelt haben können, wobei auch Risiken für die menschliche Gesundheit
 zu berücksichtigen sind;
+
 b)
 
 Beurteilung der Wahrscheinlichkeit, dass es zu diesen nachteiligen Auswirkungen auch tatsächlich kommt, wobei zu berücksichtigen ist, wie und in
@@ -1305,11 +1325,6 @@ d)
 Insert oder Inserts und/oder Merkmale der Veränderung: Genetische Merkmale der eingefügten Nukleinsäure und der Funktion, die sie spezifiziert,
 und/oder Merkmale der eingeführten Veränderung;
 
-e)
-
-lebender veränderter Organismus: Identität des lebenden veränderten Organismus sowie Unterschiede zwischen seinen biologischen Merkmalen und
-denjenigen des Empfängerorganismus oder der Ausgangsorganismen;
-
 27
 
 0.451.431
@@ -1317,6 +1332,11 @@ denjenigen des Empfängerorganismus oder der Ausgangsorganismen;
 28
 
 Natur- und Heimatschutz
+
+e)
+
+lebender veränderter Organismus: Identität des lebenden veränderten Organismus sowie Unterschiede zwischen seinen biologischen Merkmalen und
+denjenigen des Empfängerorganismus oder der Ausgangsorganismen;
 
 f)
 
@@ -1337,15 +1357,14 @@ klimatischen und ökologischen Merkmale, einschliesslich einschlägiger Angaben 
 
 0.451.431
 
-Biologische Sicherheit - Prot.
+Biologische Sicherheit. Prot.
 
-Geltungsbereich am 25. Juni 20084
+Geltungsbereich am 2. Oktober 20094
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -1365,10 +1384,12 @@ Belize
 Benin
 Bhutan
 Bolivien
+Bosnien und Herzegowina
 Botsuana
 Brasilien
 Bulgarien
 Burkina Faso
+Burundi
 Chinaa
 Costa Rica
 Dänemarkb
@@ -1385,8 +1406,6 @@ Europäische Gemeinschaft
 Fidschi
 Finnland
 Frankreich
-Gabun
-Gambia
 
 23. Dezember 2003
 8. Februar
@@ -1417,6 +1436,8 @@ Gambia
 2002 B
 22. April
 2002
+1. Oktober
+2009 B
 11. Juni
 2002
 24. November 2003 B
@@ -1424,6 +1445,8 @@ Gambia
 2000
 4. August
 2003
+2. Oktober
+2008 B
 8. Juni
 2005
 6. Februar
@@ -1471,11 +1494,13 @@ Gambia
 2005
 11. September 2003
 11. September 2003
+30. Dezember 2009
 11. September 2003
 22. Februar
 2004
 11. September 2003
 2. November 2003
+31. Dezember 2008
 6. September 2005
 7. Mai
 2007
@@ -1497,17 +1522,12 @@ Gambia
 5. Juni
 9. Juli
 7. April
-2. Mai
-9. Juni
 
 11. September 2003
 11. September 2003
 7. Oktober
 2004
 11. September 2003
-31. Juli
-2007
-7. September 2004
 
 4
 
@@ -1515,8 +1535,6 @@ Gambia
 2001
 2004
 2003
-2007 B
-2004
 
 Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
 (http://www.eda.admin.ch/vertraege).
@@ -1531,17 +1549,20 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Gabun
+Gambia
+Georgien
 Ghana
 Grenada
 Griechenland
 Guatemala
 Guinea
 Guyana
+Honduras
 Indien
 Indonesien
 Iran
@@ -1553,11 +1574,13 @@ Jordanien
 Kambodscha
 Kamerun
 Kap Verde
+Kasachstan
 Katar
 Kenia
 Kirgisistan
 Kiribati
 Kolumbien
+Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
@@ -1573,13 +1596,12 @@ Litauen
 Luxemburg
 Madagaskar
 Malaysia
-Malediven
-Mali
-Malta
-Marshallinseln
-Mauretanien
-Mauritius
 
+2. Mai
+2007 B
+9. Juni
+2004
+4. November 2008 B
 30. Mai
 2003 B
 5. Februar
@@ -1591,6 +1613,7 @@ Mauritius
 11. Dezember 2007
 18. März
 2008 B
+18. November 2008
 17. Januar
 2003
 3. Dezember 2004
@@ -1605,6 +1628,7 @@ Mauritius
 20. Februar
 2003
 1. November 2005 B
+8. September 2008 B
 14. März
 2007 B
 24. Januar
@@ -1615,6 +1639,8 @@ Mauritius
 2004
 20. Mai
 2003
+25. März
+2009 B
 13. Juli
 2006
 23. März
@@ -1639,19 +1665,13 @@ Mauritius
 28. August
 2002
 24. November 2003
-9. September 2003
-3. September 2002 B
-28. August
-2002
-5. Januar
-2007 B
-27. Januar
-2003 B
-22. Juli
-2005 B
-11. April
-2002 B
+3. September 2003
 
+31. Juli
+2007
+7. September 2004
+2. Februar
+2009
 11. September 2003
 5. Mai
 2004
@@ -1663,6 +1683,8 @@ Mauritius
 2008
 16. Juni
 2008
+16. Februar
+2009
 11. September 2003
 3. März
 2005
@@ -1682,6 +1704,7 @@ Mauritius
 11. September 2003
 30. Januar
 2006
+7. Dezember 2008
 12. Juni
 2007
 11. September 2003
@@ -1690,6 +1713,8 @@ Mauritius
 19. Juli
 2004
 11. September 2003
+23. Juni
+2009
 11. Oktober
 2006
 21. Juni
@@ -1712,30 +1737,27 @@ Mauritius
 22. Februar
 2004
 2. Dezember 2003
-11. September 2003
-11. September 2003
-5. April
-2007
-11. September 2003
-20. Oktober
-2005
-11. September 2003
 
 30
 
 0.451.431
 
-Biologische Sicherheit - Prot.
+Biologische Sicherheit. Prot.
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Malediven
+Mali
+Malta
+Marshallinseln
+Mauretanien
+Mauritius
 Mazedonien
 Mexiko
 Moldau
@@ -1754,6 +1776,7 @@ Niue
 Norwegen
 Oman
 Österreich
+Pakistan
 Palau
 Panama
 Papua-Neuguinea
@@ -1772,14 +1795,18 @@ Schweden
 Schweiz
 Senegal
 Serbien
-Seychellen
-Simbabwe
-Slowakei
-Slowenien
-Spanien
-Sri Lanka
-St. Kitts und Nevis
 
+3. September 2002 B
+28. August
+2002
+5. Januar
+2007 B
+27. Januar
+2003 B
+22. Juli
+2005 B
+11. April
+2002 B
 14. Juni
 2005
 27. August
@@ -1814,6 +1841,8 @@ St. Kitts und Nevis
 2003 B
 27. August
 2002
+2. März
+2009
 13. Juni
 2003
 1. Mai
@@ -1848,19 +1877,15 @@ St. Kitts und Nevis
 2003
 8. Februar
 2006 B
-13. Mai
-2004
-25. Februar
-2005
-24. November 2003
-20. November 2002
-16. Januar
-2002
-28. April
-2004
-23. Mai
-2001 B
 
+11. September 2003
+11. September 2003
+5. April
+2007
+11. September 2003
+20. Oktober
+2005
+11. September 2003
 12. September 2005
 11. September 2003
 11. September 2003
@@ -1885,6 +1910,8 @@ St. Kitts und Nevis
 11. September 2003
 11. September 2003
 11. September 2003
+31. Mai
+2009
 11. September 2003
 11. September 2003
 12. Januar
@@ -1913,17 +1940,6 @@ St. Kitts und Nevis
 2004
 9. Mai
 2006
-11. August
-2004
-26. Mai
-2005
-22. Februar
-2004
-11. September 2003
-11. September 2003
-26. Juli
-2004
-11. September 2003
 
 31
 
@@ -1935,11 +1951,17 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Seychellen
+Simbabwe
+Slowakei
+Slowenien
+Spanien
+Sri Lanka
+St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
 Sudan
@@ -1956,6 +1978,7 @@ Trinidad und Tobago
 Tschad
 Tschechische Republik
 Tunesien
+Turkmenistan
 Türkei
 Uganda
 Ukraine
@@ -1963,8 +1986,21 @@ Ungarn
 Venezuela
 Vereinigtes Königreich
 Vietnam
+Zentralafrikanische Republik
 Zypern
 
+13. Mai
+2004
+25. Februar
+2005
+24. November 2003
+20. November 2002
+16. Januar
+2002
+28. April
+2004
+23. Mai
+2001 B
 16. Juni
 2005 B
 27. August
@@ -1994,6 +2030,8 @@ Zypern
 2001
 22. Januar
 2003
+21. August
+2008 B
 24. Oktober
 2003
 30. November 2001
@@ -2005,8 +2043,20 @@ Zypern
 19. November 2003
 21. Januar
 2004 B
+18. November 2008
 5. Dezember 2003 B
 
+11. August
+2004
+26. Mai
+2005
+22. Februar
+2004
+11. September 2003
+11. September 2003
+26. Juli
+2004
+11. September 2003
 14. September 2005
 25. November 2003
 11. September 2005
@@ -2029,6 +2079,7 @@ Zypern
 2007
 11. September 2003
 11. September 2003
+19. November 2008
 24. Januar
 2004
 11. September 2003
@@ -2040,6 +2091,8 @@ Zypern
 2004
 20. April
 2004
+16. Februar
+2009
 4. März
 2004
 
