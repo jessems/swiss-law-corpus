@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2009-08-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20090822/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20090822-de-pdf-a.pdf"
+version: "2009-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20091002/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20091002-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 22. August 2009)
+vom 2. Oktober 2000 (Stand am 2. Oktober 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -289,8 +289,9 @@ http://www.un.org/sc/committees/1267/removed.shtml
 
 6
 
-Fassung gemäss Ziff. I der V des EVD vom 27. Juli 2009 (AS 2009 3755). Siehe auch die
-Änd. vom 21. Aug. 2009, in Kraft seit 22. Aug. 2009 (AS 2009 4271).
+Fassung gemäss Ziff. I der V des EVD vom 27. Juli 2009 (AS 2009 3755). Siehe auch
+die Änd. vom 21. Aug. 2009 (AS 2009 4271) und vom 29. Sept. 2009, in Kraft seit
+2. Okt. 2009 (AS 2009 5039).
 Der aktualisierte Anhang 2 wird alle sechs Monate in der AS veröffentlicht. Der vollständige Text des Anhangs 2 in der letzten aktualisierten Fassung sowie nachfolgende
 Änderungen sind beim Staatssekretariat für Wirtschaft (SECO), Task Force Sanktionen,
 Effingerstrasse 27, 3003 Bern erhältlich. Anhang 2 und seine Änderungen sind auch
@@ -1046,8 +1047,6 @@ National identification no.: na Address: na Listed on: 23 Feb. 2001 (amended on
 3 Sep. 2003, 18 Jul. 2007, 21 Sep. 2007, 27 Sep. 2007) Other information: From
 Laghman Province, Afghanistan.
 
-TI.A.34.01. Name: 1: ABDUL JALIL 2: HAQQANI 3: na 4: na
-Title: a) Maulavi b) Mullah Designation: Deputy Minister of Foreign Affairs of the
 20
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -1055,6 +1054,8 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+TI.A.34.01. Name: 1: ABDUL JALIL 2: HAQQANI 3: na 4: na
+Title: a) Maulavi b) Mullah Designation: Deputy Minister of Foreign Affairs of the
 Taliban regime DOB: Approximately 1963 POB: Arghandaab district, Kandahar
 province, Afghanistan Good quality a.k.a.: na Low quality a.k.a.: Nazar Jan
 Nationality: Afghan Passport no.: na National identification no.: na Address: na
@@ -1096,14 +1097,14 @@ a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na National
 identification no.: na Address: na Listed on: 31 Jan. 2001 (amended on 3 Sep.
 2003, 18 Jul. 2007, 21 Sep. 2007) Other information: From Laghman province
 
-TI.H.6.01. Name: 1: SAYYED MOHAMMED 2: HAQQANI 3: na 4: na
-Title: Mullah Designation: a) Director of Administrative Affairs of the Taliban
 21
 
 946.203
 
 Aussenhandel
 
+TI.H.6.01. Name: 1: SAYYED MOHAMMED 2: HAQQANI 3: na 4: na
+Title: Mullah Designation: a) Director of Administrative Affairs of the Taliban
 regime b) Head of Information and Culture in Kandahar province during the Taliban
 regime DOB: Approximately 1965 POB: Kandahar Province, Afghanistan Good
 quality a.k.a.: Sayyed Mohammad Haqqani Low quality a.k.a.: na Nationality:
@@ -1138,9 +1139,7 @@ Title: Maulavi Designation: Deputy (Cultural) Minister of Information and Cultur
 of the Taliban regime DOB: Approximately 1957 POB: Ghazni province, Afghanistan Good quality a.k.a.: Hottak Sahib Low quality a.k.a.: na Nationality: Afghan
 Passport no.: na National identification no.: na Address: na Listed on: 25 Jan.
 2001 (amended on 3 Sep. 2003, 9 Jul. 2007, 21 Sep. 2007) Other information: na
-TI.H.71.01. Name: 1: NAJIBULLAH 2: HAQQANI 3: HYDAYETULLAH 4: na
-Title: Maulavi Designation: Deputy Minister of Finance of the Taliban regime
-DOB: Approximately 1964 POB: na Good quality a.k.a.: Najibullah Haqani Low
+
 22
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -1148,6 +1147,9 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+TI.H.71.01. Name: 1: NAJIBULLAH 2: HAQQANI 3: HYDAYETULLAH 4: na
+Title: Maulavi Designation: Deputy Minister of Finance of the Taliban regime
+DOB: Approximately 1964 POB: na Good quality a.k.a.: Najibullah Haqani Low
 quality a.k.a.: na Nationality: Afghan Passport no.: na National identification
 no.: na Address: na Listed on: 23 Feb. 2001 (amended on 3 Sep. 2003, 18 Jul.
 2007, 21 Sep. 2007, 27 Sep. 2007) Other information: From Eastern Afghanistan.
@@ -1184,15 +1186,15 @@ na Nationality: Afghan Passport no.: na National identification no.: na Address:
 na Listed on: 25 Jan. 2001 (amended on 3 Sep. 2003, 21 Sep. 2007, 3 Oct. 2008)
 Other information: na
 
-TI.K.54.01. Name: 1: ABDUL SAMAD 2: KHAKSAR 3: na 4: na
-Title: a) Mullah b) Maulavi Designation: Deputy (Security) Minister of Interior
-Affairs of the Taliban regime DOB: Between 1958 and 1963 POB: Kandahar,
 23
 
 946.203
 
 Aussenhandel
 
+TI.K.54.01. Name: 1: ABDUL SAMAD 2: KHAKSAR 3: na 4: na
+Title: a) Mullah b) Maulavi Designation: Deputy (Security) Minister of Interior
+Affairs of the Taliban regime DOB: Between 1958 and 1963 POB: Kandahar,
 Afghanistan Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan
 Passport no.: na National identification no.: na Address: Kandahar province,
 Afghanistan Listed on: 25 Jan. 2001 (amended on 3 Sep. 2003, 18 Jul. 2007,
@@ -1230,9 +1232,6 @@ Passport no.: na National identification no.: na Address: na Listed on: 31 Jan.
 2001 (amended on 3 Sep. 2003, 18 Jul. 2007, 21 Sep. 2007) Other information:
 Member of Taliban «Miram Shah Council», as of May 2007.
 
-TI.M.68.01. Name: 1: MOHAMMADULLAH 2: MATI 3: na 4: na
-Title: Maulavi Designation: Minister of Public Works of the Taliban regime DOB:
-na POB: Arghandab district, Kandahar province, Afghanistan Good quality a.k.a.:
 24
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -1240,6 +1239,9 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+TI.M.68.01. Name: 1: MOHAMMADULLAH 2: MATI 3: na 4: na
+Title: Maulavi Designation: Minister of Public Works of the Taliban regime DOB:
+na POB: Arghandab district, Kandahar province, Afghanistan Good quality a.k.a.:
 na Low quality a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na Address: na Listed on: 25 Jan. 2001 (amended on 3 Sep. 2003, 21
 Sep. 2007, 3 Oct. 2008) Other information: na
 TI.M.20.01. Name: 1: MATIULLAH 2: na 3: na 4: na
@@ -1268,15 +1270,15 @@ Title: na Designation: Deput Minister for Martyrs and Repatriation of the Taliba
 regime DOB: 1957 POB: Kotakhel village, Zormat district, Paktia province, Afghanistan Good quality a.k.a.: Ramatullah Wahidyar Low quality a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: 110675 Address: Dehbori district Ward, Kabul, Afghanistan Listed on: 31 Jan. 2001 (amended on 3 Sep.
 2003, 18 Jul. 2007, 21 Sep. 2007) Other information: na
 
-TI.M.86.01. Name: 1: MOHAMMAD HOMAYOON 2: na 3: na 4: na
-Title: Eng. Designation: Deputy Minister of Water and Electricity of the Taliban
-regime DOB: na POB: na Good quality a.k.a.: na Low quality a.k.a.: na Nationa25
+25
 
 946.203
 
 Aussenhandel
 
-lity: Afghan Passport no.: na National identification no.: na Address: na Listed
+TI.M.86.01. Name: 1: MOHAMMAD HOMAYOON 2: na 3: na 4: na
+Title: Eng. Designation: Deputy Minister of Water and Electricity of the Taliban
+regime DOB: na POB: na Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na Address: na Listed
 on: 23 Feb. 2001 (amended on 3 Sep. 2003, 21 Sep. 2007) Other information: na
 TI.M.99.01. Name: 1: MOHAMMAD SHAFIQ 2: MOHAMMADI 3: na 4: na
 Title: Maulavi Designation: Governor of Khost Province under the Taliban regime
@@ -1311,10 +1313,6 @@ province, Afghanistan Good quality a.k.a.: na Low quality a.k.a.: na Nationality
 Afghan Passport no.: na National identification no.: na Address: na Listed on:
 31 Jan. 2001 (amended on 3 Sep. 2003, 21 Sep. 2007) Other information: na
 
-TI.M.52.01. Name: 1: MOHAMMAD YAQOUB 2: na 3: na 4: na
-Title: Maulavi Designation: Head of BIA under the Taliban regime DOB: na POB:
-na Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport
-
 26
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -1322,6 +1320,9 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+TI.M.52.01. Name: 1: MOHAMMAD YAQOUB 2: na 3: na 4: na
+Title: Maulavi Designation: Head of BIA under the Taliban regime DOB: na POB:
+na Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport
 no.: na National identification no.: na Address: na Listed on: 23 Feb. 2001
 (amended on 3 Sep. 2003, 21 Sep. 2007) Other information: na
 TI.M.26.01. Name: 1: AMIR KHAN 2: MOTAQI 3: na 4: na
@@ -1352,15 +1353,15 @@ a.k.a.: Najib Ullah Nationality: Afghan Passport no.: Afghan passport number
 on: 25 Jan. 2001 (amended on 3 Sep. 2003, 25 Jul. 2006, 23 Apr. 2007, 21 Sep.
 2007) Other information: na
 
-TI.M.115.01. Name: 1: MOHAMMAD 2: HUSAYN 3: MUSTAS’ID 4: na
-Title: Mullah Designation: Head of Academy of Sciences under the Taliban regime
-DOB: Approximately 1964 POB: na Good quality a.k.a.: a) Mohammad Hassan
 27
 
 946.203
 
 Aussenhandel
 
+TI.M.115.01. Name: 1: MOHAMMAD 2: HUSAYN 3: MUSTAS’ID 4: na
+Title: Mullah Designation: Head of Academy of Sciences under the Taliban regime
+DOB: Approximately 1964 POB: na Good quality a.k.a.: a) Mohammad Hassan
 Mastasaeed b) Mstasaeed c) Mostas’eed d) Mohammad Husayn Mastasaeed Low
 quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na
 Address: na Listed on: 23 Feb. 2001 (amended on 3 Sep. 2003, 18 Jul. 2007,
@@ -1396,10 +1397,6 @@ DOB: na POB: na Good quality a.k.a.: na Low quality a.k.a.: na Nationality:
 Afghan Passport no.: na National identification no.: na Address: na Listed on:
 25 Jan. 2001 (amended on 3 Sep. 2003, 21 Sep. 2007) Other information: na
 
-TI.N.89.01. Name: 1: NURULLAH 2: NURI 3: na 4: na
-Title: Maulavi Designation: a) Governor of Balkh Province under the Taliban
-Regime b) Head of Northern Zone under the Taliban regime DOB: Approximately
-1958 POB: Shahjoe district, Zabul province, Afghanistan Good quality a.k.a.: na
 28
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -1407,6 +1404,10 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+TI.N.89.01. Name: 1: NURULLAH 2: NURI 3: na 4: na
+Title: Maulavi Designation: a) Governor of Balkh Province under the Taliban
+Regime b) Head of Northern Zone under the Taliban regime DOB: Approximately
+1958 POB: Shahjoe district, Zabul province, Afghanistan Good quality a.k.a.: na
 Low quality a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na Address: na Listed on: 25 Jan. 2001 (amended on 3 Sep. 2003, 21 Sep.
 2007) Other information: na
 TI.N.97.01. Name: 1: ABDUL MANAN 2: NYAZI 3: na 4: na
@@ -1441,16 +1442,16 @@ a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na
 Address: Charkh District, Logar Province, Afghanistan Listed on: 23 Feb. 2001
 (amended on 3 Sep. 2003, 18 Jul. 2007, 21 Sep. 2007) Other information: Apprehended in 2005 and repatriated to Afghanistan.
 
-TI.F.18.01. Name: 1: FAZL MOHAMMAD 2: FAIZAN 3: QAMARUDDIN 4: na
-Title: Maulavi Designation: Deputy Minister of Commerce of the Taliban regime
-DOB: 1969 POB: Khair Kot district, Paktika province, Afghanistan Good quality
-a.k.a.: Faiz Mohammad Faizan Low quality a.k.a.: na Nationality: Afghan Pass29
+29
 
 946.203
 
 Aussenhandel
 
-port no.: na National identification no.: na Address: Khair Kot district, Paktika
+TI.F.18.01. Name: 1: FAZL MOHAMMAD 2: FAIZAN 3: QAMARUDDIN 4: na
+Title: Maulavi Designation: Deputy Minister of Commerce of the Taliban regime
+DOB: 1969 POB: Khair Kot district, Paktika province, Afghanistan Good quality
+a.k.a.: Faiz Mohammad Faizan Low quality a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na Address: Khair Kot district, Paktika
 province Listed on: 25 Jan. 2001 (amended on 3 Sep. 2003, 18 Jul. 2007, 21 Sep.
 2007) Other information: Election registration card number is 07503858.
 TI.H.27.01. Name: 1: ABDUL SALAM 2: HANAFI 3: ALI MARDAN 4: QUL
@@ -1484,10 +1485,6 @@ Afghanistan Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan
 Passport no.: na National identification no.: na Address: na Listed on: 23 Feb.
 2001 (amended on 3 Sep. 2003, 21 Sep. 2007) Other information: na
 
-TI.R.84.01. Name: 1: HABIBULLAH 2: RESHAD 3: na 4: na
-Title: Mullah Designation: Head of Investigation Department under the Taliban
-regime DOB: Between 1968 and 1973 POB: Ghazni province, Afghanistan Good
-quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na
 30
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -1495,6 +1492,10 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+TI.R.84.01. Name: 1: HABIBULLAH 2: RESHAD 3: na 4: na
+Title: Mullah Designation: Head of Investigation Department under the Taliban
+regime DOB: Between 1968 and 1973 POB: Ghazni province, Afghanistan Good
+quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na
 National identification no.: na Address: na Listed on: 23 Feb. 2001 (amended on
 3 Sep. 2003, 21 Sep. 2007) Other information: na
 TI.S.108.01. Name: 1: ABDULHAI 2: SALEK 3: na 4: na
@@ -1525,16 +1526,16 @@ Title: Maulavi Designation: Deputy Minister of Security (Intelligence) of the
 Taliban regime DOB: Approximately 1963 POB: Qarabagh district, Ghazni province, Afghanistan Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na Address: na Listed on: 23
 Feb. 2001 (amended on 3 Sep. 2003, 21 Sep. 2007) Other information: na
 
-TI.S.87.01. Name: 1: SADUDDIN 2: SAYYED 3: na 4: na
-Title: a) Maulavi b) Alhaj c) Mullah Designation: a) Vice-Minister of Work and
-Social Affairs of the Taliban regime b) Mayor of Kabul City under the Taliban
-regime DOB: Approximately 1968 POB: Chaman district, Pakistan Good quality
 31
 
 946.203
 
 Aussenhandel
 
+TI.S.87.01. Name: 1: SADUDDIN 2: SAYYED 3: na 4: na
+Title: a) Maulavi b) Alhaj c) Mullah Designation: a) Vice-Minister of Work and
+Social Affairs of the Taliban regime b) Mayor of Kabul City under the Taliban
+regime DOB: Approximately 1968 POB: Chaman district, Pakistan Good quality
 a.k.a.: a) Sadudin Sayed b) Sadruddin Low quality a.k.a.: na Nationality: na
 Passport no.: na National identification no.: na Address: na Listed on: 25 Jan.
 2001 (amended on 3 Sep. 2003, 21 Sep. 2007, 3 Oct. 2008) Other information: na
@@ -1571,10 +1572,6 @@ Other information: Repatriated to Afghanistan in September 2006. Member of
 Taliban leadership. Involved in drug trafficking. Active in the provinces of Khost,
 Paktia and Paktika, Afghanistan as of May 2007. Taliban «Governor» of Kandahar
 as of May 2007.
-TI.S.103.01. Name: 1: SHAMSUDIN 2: na 3: na 4: na
-Title: Maulavi Designation: Governor of Wardak (Maidan) Province under the
-Taliban regime DOB: Approximately 1968 POB: Keshim district, Badakhshan
-province, Afghanistan Good quality a.k.a.: na Low quality a.k.a.: na Nationality:
 
 32
 
@@ -1583,6 +1580,10 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+TI.S.103.01. Name: 1: SHAMSUDIN 2: na 3: na 4: na
+Title: Maulavi Designation: Governor of Wardak (Maidan) Province under the
+Taliban regime DOB: Approximately 1968 POB: Keshim district, Badakhshan
+province, Afghanistan Good quality a.k.a.: na Low quality a.k.a.: na Nationality:
 Afghan Passport no.: na National identification no.: na Address: na Listed on:
 23 Feb. 2001 (amended on 3 Sep. 2003, 21 Sep. 2007) Other information: na
 TI.S.55.01. Name: 1: MOHAMMAD 2: SHARIF 3: na 4: na
@@ -1620,9 +1621,6 @@ DOB: Approximately 1963 POB: Ningarhar province, Afghanistan Good quality
 a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na National
 identification no.: na Address: na Listed on: 23 Feb. 2001 (amended on 3 Sep.
 2003, 21 Sep. 2007, 3 Oct. 2008) Other information: na
-TI.T.12.01. Name: 1: TAHIS 2: na 3: na 4: na
-Title: Hadji Designation: Deputy Minister of Civil Aviation of the Taliban regime
-DOB: na POB: na Good quality a.k.a.: na Low quality a.k.a.: na Nationality:
 
 33
 
@@ -1630,6 +1628,9 @@ DOB: na POB: na Good quality a.k.a.: na Low quality a.k.a.: na Nationality:
 
 Aussenhandel
 
+TI.T.12.01. Name: 1: TAHIS 2: na 3: na 4: na
+Title: Hadji Designation: Deputy Minister of Civil Aviation of the Taliban regime
+DOB: na POB: na Good quality a.k.a.: na Low quality a.k.a.: na Nationality:
 Afghan Passport no.: na National identification no.: na Address: na Listed on:
 31 Jan. 2001 (amended on 3 Sep. 2003, 21 Sep. 2007) Other information: na
 TI.T.75.01. Name: 1: ABDUL RAQIB 2: TAKHARI 3: na 4: na
@@ -1667,8 +1668,6 @@ on: 31 Jan. 2001 (amended on 3 Sep. 2003, 21 Sep. 2007, 3 Oct. 2008) Other
 information: na
 TI.W.39.01. Name: 1: MOHAMMAD JAWAD 2: WAZIRI 3: na 4: na
 Title: na Designation: UN Department, Ministry of Foreign Affairs of the Taliban
-regime DOB: na POB: na Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na Address: na Listed
-on: 23 Feb. 2001 (amended on 3 Sep. 2003, 21 Sep. 2007) Other information: na
 34
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -1676,6 +1675,8 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+regime DOB: na POB: na Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na Address: na Listed
+on: 23 Feb. 2001 (amended on 3 Sep. 2003, 21 Sep. 2007) Other information: na
 TI.Z.62.01. Name: 1: ABDUL SALAM 2: ZAEEF 3: na 4: na
 Title: Mullah Designation: a) Deputy Minister of Mines and Industries of the
 Taliban regime b) Ambassador Extraordinary and Plenipotentiary,Taliban «Embassy», Islamabad, Pakistan DOB: 1968 POB: Kandahar, Afghanistan Good quality
@@ -1702,19 +1703,18 @@ Culture of the Taliban regime DOB: Between 1953 and 1958 POB: Zurmat district,
 Paktia province, Afghanistan Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na Address: na
 Listed on: 23 Feb. 2001 (amended on 3 Sep. 2003, 21 Sep. 2007) Other information: na
 
-B. Liste der Organisationen, die mit den Taliban in Verbindung
-gebracht werden (kein Name)
-
-C. Liste der natürlichen Personen, die mit der «Al-Qaïda»
-in Verbindung gebracht werden (260 Namen)
-QI.A.163.04. Name: 1: MOUSTAFA 2: ABBES 3: na 4: na
-Title: na Designation: na DOB: 5 Feb. 1962 POB: Osniers, Algeria Good quality
 35
 
 946.203
 
 Aussenhandel
 
+B. Liste der Organisationen, die mit den Taliban in Verbindung
+gebracht werden (kein Name)
+C. Liste der natürlichen Personen, die mit der «Al-Qaïda»
+in Verbindung gebracht werden (260 Namen)
+QI.A.163.04. Name: 1: MOUSTAFA 2: ABBES 3: na 4: na
+Title: na Designation: na DOB: 5 Feb. 1962 POB: Osniers, Algeria Good quality
 a.k.a.: Mostafa Abbes Low quality a.k.a.: na Nationality: Algerian Passport no.:
 na National identification no.: na Address: a) Algeria, (as at Nov. 2008) b) Via
 Padova, 82- Milan, Italy, (previous address as at Mar. 2004) Listed on: 17 Mar.
@@ -1748,14 +1748,6 @@ Khaled Low quality a.k.a.: na Nationality: na Passport no.: Bahraini passport
 number 1632207 National identification no.: na Address: na Listed on: 10 Oct.
 2008 Other information: Has acted on behalf of and provided financial, material
 and logistical support to Al-Qaida (listed under permanent reference number
-QE.A.4.02) and the Libyan Islamic Fighting Group (LIFG, listed under permanent
-reference number QE.L.11.01.), including provision of electrical parts used in explosives, computers, GPS devices and military equipment. Trained by Al-Qaida in
-small arms and explosives in South Asia and fought with Al-Qaida in Afghanistan.
-Arrested in the United Arab Emirates (UAE) in Jan. 2007 on charges of being a
-member of Al-Qaida and the LIFG. Following his conviction in the UAE in late
-2007, he was transferred to Bahrain in early 2008 to serve out the remainder of his
-sentence.
-
 36
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -1763,6 +1755,13 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+QE.A.4.02) and the Libyan Islamic Fighting Group (LIFG, listed under permanent
+reference number QE.L.11.01.), including provision of electrical parts used in explosives, computers, GPS devices and military equipment. Trained by Al-Qaida in
+small arms and explosives in South Asia and fought with Al-Qaida in Afghanistan.
+Arrested in the United Arab Emirates (UAE) in Jan. 2007 on charges of being a
+member of Al-Qaida and the LIFG. Following his conviction in the UAE in late
+2007, he was transferred to Bahrain in early 2008 to serve out the remainder of his
+sentence.
 QI.A.18.01. Name: 1: SAIYID 2: ABD AL-MAN 3: na 4: na
 Title: na Designation: na DOB: na POB: na Good quality a.k.a.: Abdul Manan
 Low quality a.k.a.: a) Agha Haji b) Am Nationality: na Passport no.: na National
@@ -1798,18 +1797,18 @@ Fiscal Code: BDL MMD 65M10 Z352S. Sentenced on 3 Dec. 2004 by Milan’s first
 instance Court to 4 years and 8 months imprisonment. On 29 Sept. 2005, Milan’s
 Appeal Court reduced his term to 3 years and 4 months. The decision was confirmed
 by the Court of Cassation on 10 Nov. 2006. He was in prison or under alternative
-measures from 24 June 2003 to 6 May 2005. He is subject to a decree of expulsion
-from Italian territory.
-QI.A.192.05. Name: 1: ABD ALLAH 2: MOHAMED 3: RAGAB 4: ABDEL
-RAHMAN
-Title: na Designation: na DOB: 3 Nov. 1957 POB: Kafr Al-Shaykh, Egypt Good
-quality a.k.a.: a) Abu Al-Khayr b) Ahmad Hasan c) Abu Jihad Low quality a.k.a.:
 37
 
 946.203
 
 Aussenhandel
 
+measures from 24 June 2003 to 6 May 2005. He is subject to a decree of expulsion
+from Italian territory.
+QI.A.192.05. Name: 1: ABD ALLAH 2: MOHAMED 3: RAGAB 4: ABDEL
+RAHMAN
+Title: na Designation: na DOB: 3 Nov. 1957 POB: Kafr Al-Shaykh, Egypt Good
+quality a.k.a.: a) Abu Al-Khayr b) Ahmad Hasan c) Abu Jihad Low quality a.k.a.:
 na Nationality: Egyptian Passport no.: na National identification no.: na
 Address: May be living in Pakistan, Afghanistan or Iran Listed on: 29 Sep. 2005
 Other information: na
@@ -1845,18 +1844,18 @@ Fadil Abdul Rahim b) Abdelbasit Abdelrahim c) Abdullah Mansour d) Abdallah
 Mansour e) Adbulrahim Abdulbasit Fadil Mahoud f) Abdul Bohlega g) Abdulbasit
 Mahmoud h) Abdul Mahmoud i) Abdulbasit Fadil Abdulrahim Mahmoud j) Abdul
 Basit Mahmoud k) Abdulbasit Mahmood l) Abdul Basit Fadil Abdul Rahim
-m) Abdulbasit Abdulrahim Mahmoud Low quality a.k.a.: na Nationality: a) British b) Jordanian Passport no.: British passport number 800220972 National identification no.: a) British National Insurance Number PX053496A b) British National Insurance Number SJ855878C Address: a) London, United Kingdom
-b) Birmingham, United Kingdom Listed on: 21 Oct. 2008 (amended on 30 Jan.
-2009) Other information: Involved in fundraising on behalf of the Libyan Islamic
-Fighting Group (LIFG, listed under permanent reference number QE.L.11.01). Held
-senior positions within the LIFG in the United Kingdom. Associated with the Directors of the SANABEL Relief Agency (listed under permanent reference number
-38
+m) Abdulbasit Abdulrahim Mahmoud Low quality a.k.a.: na Nationality: a) British b) Jordanian Passport no.: British passport number 800220972 National identification no.: a) British National Insurance Number PX053496A b) British Natio38
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
 Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+nal Insurance Number SJ855878C Address: a) London, United Kingdom
+b) Birmingham, United Kingdom Listed on: 21 Oct. 2008 (amended on 30 Jan.
+2009) Other information: Involved in fundraising on behalf of the Libyan Islamic
+Fighting Group (LIFG, listed under permanent reference number QE.L.11.01). Held
+senior positions within the LIFG in the United Kingdom. Associated with the Directors of the SANABEL Relief Agency (listed under permanent reference number
 QE.S.124.06), Ghuma Abd’rabbah (listed under permanent reference number
 QI.A.211.06), Taher Nasuf (listed under permanent reference number QI.N.215.06)
 and Abdulbaqi Mohammed Khaled (listed under permanent reference number
@@ -1894,18 +1893,18 @@ Saleh Hassan b) Name of mother: Mariam Hassan, neé Chalabia c) Distinguishing
 features: stiffening/deformation of the left index finger d) Associated with Ismail
 Abdallah Sbaitan Shalabi (listed under permanent reference number QI.S.128.03),
 Djamel Moustfa (QI.M.129.03) and Aschraf Al-Dagma (QI.A.132.03). Tried in
-Düsseldorf, Germany, from 10 Feb. 2004 to 26 Oct. 2005, and convicted on the
-charge of membership in a terrorist organization (the German cell of the
-«Al-Tawhid» movement, listed as Jama’at Al-Tawhid wa’al-Jihad under permanent
-reference number QE.J.115.04) in coincidence with preparation for counterfeiting
-official identity papers. Sentenced to 8 years of imprisonment. Presumably, he will
-have completed his full sentence on 3 May 2010.
 39
 
 946.203
 
 Aussenhandel
 
+Düsseldorf, Germany, from 10 Feb. 2004 to 26 Oct. 2005, and convicted on the
+charge of membership in a terrorist organization (the German cell of the
+«Al-Tawhid» movement, listed as Jama’at Al-Tawhid wa’al-Jihad under permanent
+reference number QE.J.115.04) in coincidence with preparation for counterfeiting
+official identity papers. Sentenced to 8 years of imprisonment. Presumably, he will
+have completed his full sentence on 3 May 2010.
 QI.A.224.06. Name: 1: ISMAIL 2: MOHAMED 3: ISMAIL 4: ABU SHAWEESH
 Title: na Designation: na DOB: 10 Mar. 1977 POB: Benghazi, Libyan Arab Jamahiriya Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Stateless Palestinian Passport no.: a) Egyptian travel document, passport number 0003684
 b) Egyptian passport number 981354 National identification no.: na Address:
@@ -1938,11 +1937,6 @@ Kuwaiti Passport no.: a) 101423404 b) Kuwaiti passport number 2541451 , valid
 until 16 Feb. 2017 National identification no.: na Address: na Listed on: 16 Jan.
 2008 (amended on 1 Jul. 2008, 23 Jul. 2008) Other information: na
 
-QI.A.14.01. Name: 1: TARIQ 2: ANWAR 3: EL SAYED 4: AHMED
-Title: na Designation: na DOB: 15 Mar. 1963 POB: Alexandria, Egypt Good
-quality a.k.a.: a) Hamdi Ahmad Farag b) Amr Al-Fatih Fathi Low quality a.k.a.:
-na Nationality: na Passport no.: na National identification no.: na Address: na
-Listed on: 6 Oct. 2001 (amended on 26 Nov. 2004, 18 Jul. 2007) Other information: Reportedly deceased in October 2001.
 40
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -1950,6 +1944,11 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+QI.A.14.01. Name: 1: TARIQ 2: ANWAR 3: EL SAYED 4: AHMED
+Title: na Designation: na DOB: 15 Mar. 1963 POB: Alexandria, Egypt Good
+quality a.k.a.: a) Hamdi Ahmad Farag b) Amr Al-Fatih Fathi Low quality a.k.a.:
+na Nationality: na Passport no.: na National identification no.: na Address: na
+Listed on: 6 Oct. 2001 (amended on 26 Nov. 2004, 18 Jul. 2007) Other information: Reportedly deceased in October 2001.
 QI.A.193.05. Name: 1: ZAKI 2: EZAT 3: ZAKI 4: AHMED
 Title: na Designation: na DOB: 21 Apr. 1960 POB: Sharqiyah, Egypt Good quality a.k.a.: a) Rif’at Salim b) Abu Usama Low quality a.k.a.: na Nationality: Egyptian Passport no.: na National identification no.: na Address: May be on the
 Pakistani-Afghan border Listed on: 29 Sep. 2005 Other information: na
@@ -1985,18 +1984,18 @@ permanent reference number QE.A.4.01) in Yemen. Accused of involvement in the
 attack on the USS Cole in 2000. Arrested in Yemen in Nov. 2003. Sentenced to three
 years and one month of imprisonment by the specialized criminal court of first instance
 in Yemen. Released on 25 Dec. 2006 after the completion of his sentence.
-QI.A.236.08. Name: 1: HAMID 2: ABDALLAH 3: AHMAD 4: AL-ALI
-Title: na Designation: na DOB: 20 Jan. 1960 POB: Kuwait Good quality a.k.a.:
-a) Dr. Hamed Abdullah Al-Ali b) Hamed Al-’Ali c) Hamed bin ’Abdallah Al-’Ali
-d) Hamid ’Abdallah Al-’Ali e) Hamid ’Abdallah Ahmad Al-’Ali f) Hamid bin
-Abdallah Ahmed Al-Ali g) Hamid Abdallah Ahmed Al-Ali Low quality a.k.a.: Abu
-Salim Nationality: Kuwaiti Passport no.: Kuwaiti passport number 1739010 issued
 41
 
 946.203
 
 Aussenhandel
 
+QI.A.236.08. Name: 1: HAMID 2: ABDALLAH 3: AHMAD 4: AL-ALI
+Title: na Designation: na DOB: 20 Jan. 1960 POB: Kuwait Good quality a.k.a.:
+a) Dr. Hamed Abdullah Al-Ali b) Hamed Al-’Ali c) Hamed bin ’Abdallah Al-’Ali
+d) Hamid ’Abdallah Al-’Ali e) Hamid ’Abdallah Ahmad Al-’Ali f) Hamid bin
+Abdallah Ahmed Al-Ali g) Hamid Abdallah Ahmed Al-Ali Low quality a.k.a.: Abu
+Salim Nationality: Kuwaiti Passport no.: Kuwaiti passport number 1739010 issued
 in Kuwait, issued on 26 May 2003 and expired on 25 May 2008 National identification no.: na Address: na Listed on: 16 Jan. 2008 (amended on 1 Jul. 2008,
 23 Jul. 2008) Other information: na
 QI.A.92.03. Name: 1: MEHREZ 2: BEN MAHMOUD 3: BEN SASSI 4:
@@ -2033,13 +2032,7 @@ quality a.k.a.: na Nationality: Saudi Arabian Passport no.: a) Passport number C
 1415363 – 16/2/1421H [21 May 2000] b) Passport number E 839024, issued on
 3 Jan. 2004 , expiring on 8 Nov. 2008 National identification no.: na Address: na
 Listed on: 6 Jul. 2004 (amended on 23 Apr. 2007) Other information: na
-QI.A.25.01. Name: 1: SHAFIQ 2: BEN MOHAMED 3: BEN MOHAMED
-4: AL-AYADI
-Title: na Designation: na DOB: a) 21 Mar. 1963 b) 21 Jan. 1963 POB: Sfax,
-Tunisia Good quality a.k.a.: a) Bin Muhammad, Ayadi Chafiq b) Ayadi Chafik,
-Ben Muhammad c) Aiadi, Ben Muhammad d) Aiady, Ben Muhammad e) Ayadi
-Shafig Ben Mohamed f) Ben Mohamed, Ayadi Chafig g) Chafiq Ayadi h) Chafik
-Ayadi i) Ayadi Chafiq j) Ayadi Chafik k) Ajadi Chafik Low quality a.k.a.: Abou
+
 42
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -2047,6 +2040,13 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+QI.A.25.01. Name: 1: SHAFIQ 2: BEN MOHAMED 3: BEN MOHAMED
+4: AL-AYADI
+Title: na Designation: na DOB: a) 21 Mar. 1963 b) 21 Jan. 1963 POB: Sfax,
+Tunisia Good quality a.k.a.: a) Bin Muhammad, Ayadi Chafiq b) Ayadi Chafik,
+Ben Muhammad c) Aiadi, Ben Muhammad d) Aiady, Ben Muhammad e) Ayadi
+Shafig Ben Mohamed f) Ben Mohamed, Ayadi Chafig g) Chafiq Ayadi h) Chafik
+Ayadi i) Ayadi Chafiq j) Ayadi Chafik k) Ajadi Chafik Low quality a.k.a.: Abou
 El Baraa Nationality: a) Tunisian b) Bosnia and Herzegovina citizenship withdrawn
 in Jul. 2006 Passport no.: a) Tunisian passport number E 423362 issued in Islamabad, issued on 15 May 1988 , expired on 14 May 1993 b) Bosnia and Herzegovina
 passport number 0841438, issued on 30 Dec. 1998 , expired on 30 Dec. 2003
@@ -2079,19 +2079,18 @@ Tunisian passport number K602878, issued on 5 Nov. 1993, expired on 9 June 2001
 National identification no.: na Address: Via di Saliceto n.51/9, Bologna, Italy
 Listed on: 25 Jun. 2003 (amended on 20 Dec. 2005, 17 Oct. 2007) Other information: In January 2003 sentenced in Italy to 2 years 6 months imprisonment.
 
-QI.A.179.04. Name: 1: SULIMAN 2: HAMD 3: SULEIMAN 4: AL-BUTHE
-Title: na Designation: na DOB: 8 Dec. 1961 POB: Cairo, Egypt Good quality
-a.k.a.: Soliman H.S. Al Buthi Low quality a.k.a.: na Nationality: Saudi Arabian
-Passport no.: a) Passport number B049614 b) Passport number C 536660, issued
-on 5 May 2001 , expired on 11 Mar. 2006 National identification no.: na Address:
-na Listed on: 28 Sep. 2004 (amended on 23 Apr. 2007) Other information: na
-
 43
 
 946.203
 
 Aussenhandel
 
+QI.A.179.04. Name: 1: SULIMAN 2: HAMD 3: SULEIMAN 4: AL-BUTHE
+Title: na Designation: na DOB: 8 Dec. 1961 POB: Cairo, Egypt Good quality
+a.k.a.: Soliman H.S. Al Buthi Low quality a.k.a.: na Nationality: Saudi Arabian
+Passport no.: a) Passport number B049614 b) Passport number C 536660, issued
+on 5 May 2001 , expired on 11 Mar. 2006 National identification no.: na Address:
+na Listed on: 28 Sep. 2004 (amended on 23 Apr. 2007) Other information: na
 QI.A.61.02. Name: 1: TAREK 2: BEN AL-BECHIR 3: BEN AMARA
 4: AL-CHARAABI
 Title: na Designation: na DOB: 31 Mar. 1970 POB: Tunis, Tunisia Good quality
@@ -2125,17 +2124,17 @@ Strip, Palestinian Territories c) Aschraf Al Dagma, born 28 Apr. 1969 in Palesti
 Territories d) Aschraf Al Dagma, born 28 Apr. 1969 in Abasan, Gaza Strip Low
 quality a.k.a.: na Nationality: Unresolved/Palestinian origin Passport no.: Refugee travel document issued by Landratsamt Altenburger Land (Altenburg County
 Administration Office),Germany, dated 30 Apr. 2000 National identification no.:
-na Address: In prison in Germany as at Oct. 2008 Listed on: 23 Sep. 2003 (amended on 23 Dec. 2008) Other information: Associated with Ismail Abdallah Sbaitan
-Shalabi (listed under permanent reference number QI.S.128.03), Djamel Moustfa
-(QI.M.129.03) and Mohamed Abu Dhess (QI.A.130.03). Tried in Düsseldorf, Germany, from 10 Feb. 2004 to 26 Oct. 2005, and convicted on the charge of membership in a terrorist organization (the German cell of the «Al-Tawhid» movement, listed
-as Jama’at Al-Tawhid wa’al-Jihad under permanent reference number QE.J.115.04)
-44
+na Address: In prison in Germany as at Oct. 2008 Listed on: 23 Sep. 2003 (amen44
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
 Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+ded on 23 Dec. 2008) Other information: Associated with Ismail Abdallah Sbaitan
+Shalabi (listed under permanent reference number QI.S.128.03), Djamel Moustfa
+(QI.M.129.03) and Mohamed Abu Dhess (QI.A.130.03). Tried in Düsseldorf, Germany, from 10 Feb. 2004 to 26 Oct. 2005, and convicted on the charge of membership in a terrorist organization (the German cell of the «Al-Tawhid» movement, listed
+as Jama’at Al-Tawhid wa’al-Jihad under permanent reference number QE.J.115.04)
 in coincidence with, inter alia, the procurement of counterfeited official identity
 papers. Sentenced to 7 years and 6 months of imprisonment. Presumably, he will
 have completed his full sentence on 27 Dec. 2009.
@@ -2171,18 +2170,17 @@ London, United Kingdom Listed on: 23 Dec. 2004 (amended on 23 Apr. 2007)
 Other information: na
 QI.A.59.02. Name: 1: KHALID 2: ABD AL-RAHMAN 3: HAMD 4: AL-FAWAZ
 Title: na Designation: na DOB: a) 25 Aug. 1962 b) 24 Aug. 1962 POB: Kuwait
-Good quality a.k.a.: a) Al-Fauwaz, Khaled b) Al-Fauwaz, Khaled A.
-c) Al-Fawwaz, Khalid d) Al Fawwaz, Khalik e) Al-Fawwaz, Khaled f) Al Fawwaz,
-Khaled g) Khalid Abdulrahman H. Al Fawaz Low quality a.k.a.: na Nationality:
-Saudi Arabian Passport no.: Passport number 456682, issued on 6 Nov. 1990,
-expired on 13 Sep. 1995 National identification no.: na Address: 55 Hawarden
-
 45
 
 946.203
 
 Aussenhandel
 
+Good quality a.k.a.: a) Al-Fauwaz, Khaled b) Al-Fauwaz, Khaled A.
+c) Al-Fawwaz, Khalid d) Al Fawwaz, Khalik e) Al-Fawwaz, Khaled f) Al Fawwaz,
+Khaled g) Khalid Abdulrahman H. Al Fawaz Low quality a.k.a.: na Nationality:
+Saudi Arabian Passport no.: Passport number 456682, issued on 6 Nov. 1990,
+expired on 13 Sep. 1995 National identification no.: na Address: 55 Hawarden
 Hill, Brooke Road, London NW2 7BR, UK Listed on: 24 Apr. 2002 (amended on
 26 Nov. 2004, 23 Apr. 2007) Other information: Resides in London.
 QI.A.228.06. Name: 1: MOHAMMED 2: AL GHABRA 3: na 4: na
@@ -2217,11 +2215,7 @@ passport number Z106861, issued on 18 Feb. 2004, expires on 17 Feb. 2009 Nationa
 identification no.: na Address: Via de’ Carracci n.15, Casalecchio di Reno (Bologna)
 Italy Listed on: 25 Jun. 2003 (amended on 20 Dec. 2005, 31 Jul. 2006, 17 Oct. 2007)
 Other information: In January 2003 sentenced in Italy to 3 years imprisonment.
-QI.A.140.03. Name: 1: KAMAL 2: BEN MAOELDI 3: BEN HASSAN
-4: AL-HAMRAOUI
-Title: na Designation: na DOB: 21 Oct. 1977 POB: Beja, Tunisia Good quality
-a.k.a.: na Low quality a.k.a.: a) Kamel b) Kimo Nationality: Tunisian Passport
-no.: Tunisian passport number P229856, issued on 1 Nov. 2002 , expires on 31 Oct.
+
 46
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -2229,6 +2223,11 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+QI.A.140.03. Name: 1: KAMAL 2: BEN MAOELDI 3: BEN HASSAN
+4: AL-HAMRAOUI
+Title: na Designation: na DOB: 21 Oct. 1977 POB: Beja, Tunisia Good quality
+a.k.a.: na Low quality a.k.a.: a) Kamel b) Kimo Nationality: Tunisian Passport
+no.: Tunisian passport number P229856, issued on 1 Nov. 2002 , expires on 31 Oct.
 2007 National identification no.: na Address: a) Via Bertesi 27, Cermona, Italy
 b) Via Plebiscito 3, Cremona, Italy Listed on: 12 Nov. 2003 (amended on 20 Dec.
 2005, 31 Jul. 2006, 21 Dec. 2007) Other information: Sentenced to three years and
@@ -2264,17 +2263,16 @@ na Low quality a.k.a.: Abo Ghaith Nationality: Kuwaiti citizenship withdrawn in
 2002 Passport no.: Kuwaiti passport number 849594 issued in Kuwait, issued on 27
 Nov. 1998 and expired on 24 Jun. 2003 National identification no.: na Address: na
 Listed on: 16 Jan. 2004 (amended on 23 Jul. 2008) Other information: na
-QI.A.194.05. Name: 1: MOHAMMED 2: AHMED 3: SHAWKI 4: AL
-ISLAMBOLLY
-Title: na Designation: na DOB: 21 Jan. 1952 POB: El-Minya, Egypt Good quality
-a.k.a.: a) Abu Khalid b) Abu Ja’far Low quality a.k.a.: na Nationality: Egyptian
-
 47
 
 946.203
 
 Aussenhandel
 
+QI.A.194.05. Name: 1: MOHAMMED 2: AHMED 3: SHAWKI 4: AL
+ISLAMBOLLY
+Title: na Designation: na DOB: 21 Jan. 1952 POB: El-Minya, Egypt Good quality
+a.k.a.: a) Abu Khalid b) Abu Ja’far Low quality a.k.a.: na Nationality: Egyptian
 Passport no.: na National identification no.: na Address: May be living in Pakistan, Afghanistan or Iran Listed on: 29 Sep. 2005 Other information: na
 QI.A.176.04. Name: 1: IMAD 2: BEN BECHIR 3: BEN HAMDA
 4: AL-JAMMALI
@@ -2313,17 +2311,17 @@ Al-Zarqaa, Jordan b) Al Zarqa c) Al Zarquaa Good quality a.k.a.: a) Abu Musab
 Al-Zarqawi b) Muhannad c) Al-Muhajer d) Garib e) Abou Musaab El Zarquawi
 f) Ahmed Fad Al Nazzar Khalaylah Said g) Al Zarqawi Abu Musa’ab h) Al Zarqawi
 Abu Musab i) Al Zarqawi Ahmed Fad Al Nazzar Khalaylah Said Abu Musab
-j) Alkhalayleh Ahmed k) Azzarkaoui Abou Moussab l) El Zarquawi Abu Musaab
-m) Zarkaoui Abou Moussaab Low quality a.k.a.: a) Abu Ahmad b) Abu Ibrahim
-Nationality: na Passport no.: Jordanian passport number Z 264958 issued in Al
-Zarqaa, Jordan, issued on 4 Apr. 1999 National identification no.: Jordanian identi48
+48
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
 Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
-ty card number 1433038, issued in Al Zarqaa, Jordan, issued on 4 Apr. 1999
+j) Alkhalayleh Ahmed k) Azzarkaoui Abou Moussab l) El Zarquawi Abu Musaab
+m) Zarkaoui Abou Moussaab Low quality a.k.a.: a) Abu Ahmad b) Abu Ibrahim
+Nationality: na Passport no.: Jordanian passport number Z 264958 issued in Al
+Zarqaa, Jordan, issued on 4 Apr. 1999 National identification no.: Jordanian identity card number 1433038, issued in Al Zarqaa, Jordan, issued on 4 Apr. 1999
 Address: na Listed on: 23 Sep. 2003 (amended on 2 Jul. 2007, 18 Jul. 2007,
 13 Aug. 2007) Other information: Reportedly deceased in June 2006.
 QI.A.233.07. Name: 1: FAHD 2: MUHAMMAD 3: ’ABD AL-’AZIZ
@@ -2355,16 +2353,16 @@ Castronno, Varese, Italy Listed on: 23 Jun. 2004 (amended on 20 Dec. 2005,
 1 month. He was in prison from 24 Jun. 2003 to 17 Nov. 2006. He was expelled
 from Italian territory to Tunis (Tunisia) on 30 of Aug. 2006.
 
-QI.A.74.02. Name: 1: TAREK 2: BEN HABIB 3: BEN AL-TOUMI
-4: AL-MAAROUFI
-Title: na Designation: na DOB: 23 Nov. 1965 POB: Ghardimaou, Tunisia Good
-quality a.k.a.: a) Abu Ismail b) Abou Ismail el Jendoubi c) Abou Ismail Al Djoun49
+49
 
 946.203
 
 Aussenhandel
 
-doubi Low quality a.k.a.: na Nationality: a) Tunisian b) Belgian national since
+QI.A.74.02. Name: 1: TAREK 2: BEN HABIB 3: BEN AL-TOUMI
+4: AL-MAAROUFI
+Title: na Designation: na DOB: 23 Nov. 1965 POB: Ghardimaou, Tunisia Good
+quality a.k.a.: a) Abu Ismail b) Abou Ismail el Jendoubi c) Abou Ismail Al Djoundoubi Low quality a.k.a.: na Nationality: a) Tunisian b) Belgian national since
 8 Nov. 1993 Passport no.: Tunisian passport number E590976, issued on 19 Jun.
 1987 expired on 18 Jun. 1992 National identification no.: na Address: Gaucheret
 193, 1030 Schaerbeek, Brussels, Belgium Listed on: 3 Sep. 2002 (amended on
@@ -2398,17 +2396,17 @@ Al-Peshawari Low quality a.k.a.: na Nationality: na Passport no.: na National
 identification no.: na Address: Ganj District, Peshawar, Pakistan Listed on:
 29 Jun. 2009 Other information: Associated with Al-Qaida (QE.A.4.01.). In detention as at June 2009.
 
-QI.A.145.03. Name: 1: LOTFI 2: BEN ABDUL HAMID 3: BEN ALI
-4: AL-RIHANI
-Title: na Designation: na DOB: 1 Jul. 1977 POB: Tunis, Tunisia Good quality
-a.k.a.: Lofti Ben Abdul Hamid Ben Ali Al-Rihani Low quality a.k.a.: Abderrah50
+50
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
 Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
-mane Nationality: Tunisian Passport no.: Tunisian passport number L886177,
+QI.A.145.03. Name: 1: LOTFI 2: BEN ABDUL HAMID 3: BEN ALI
+4: AL-RIHANI
+Title: na Designation: na DOB: 1 Jul. 1977 POB: Tunis, Tunisia Good quality
+a.k.a.: Lofti Ben Abdul Hamid Ben Ali Al-Rihani Low quality a.k.a.: Abderrahmane Nationality: Tunisian Passport no.: Tunisian passport number L886177,
 issued on 14 Dec. 1998 , expired on 13 Dec. 2003 National identification no.: na
 Address: Via Bolgeri 4, Barni (Como), Italy (previous address as at mid-2002)
 Listed on: 12 Nov. 2003 (amended on 9 Sep. 2005, 20 Dec. 2005, 31 Jul. 2006, 30
@@ -2444,15 +2442,15 @@ Youssef Low quality a.k.a.: na Nationality: Egyptian Passport no.: na National
 identification no.: na Address: London, United Kingdom Listed on: 29 Sep. 2005
 (amended on 6 Oct. 2005, 18 Aug. 2006) Other information: na
 
-QI.A.5.01. Name: 1: SA’D 2: ABDULLAH 3: HUSSEIN 4: AL-SHARIF
-Title: na Designation: na DOB: a) 1963 b) 1969 c) 11 Feb. 1964 POB:
-Al-Medinah, Saudi Arabia Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Saudi Arabian Passport no.: a) Passport number B 960789 b) Passport number
 51
 
 946.203
 
 Aussenhandel
 
+QI.A.5.01. Name: 1: SA’D 2: ABDULLAH 3: HUSSEIN 4: AL-SHARIF
+Title: na Designation: na DOB: a) 1963 b) 1969 c) 11 Feb. 1964 POB:
+Al-Medinah, Saudi Arabia Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Saudi Arabian Passport no.: a) Passport number B 960789 b) Passport number
 G 649385, issued on 8 Sep. 2006 , expiring on 17 Jul. 2011 National identification
 no.: na Address: na Listed on: 25 Jan. 2001 (amended on 23 Apr. 2007) Other
 information: Brother-in-law and close associate of UBL. Said to be head of UBL’s
@@ -2491,10 +2489,7 @@ on 20 Dec. 2005, 31 Jul. 2006, 7 Jun. 2007, 28 Jul. 2008) Other information:
 Italian Fiscal Code: TLLLHR69C26Z352G. Convicted in France on 14 Oct. 2002.
 Extradited to Italy on 6 Sep. 2006. Detained in Italy until Jul. 2007. Sentenced in
 absentia in Tunisia to twenty years of imprisonment.
-QI.A.178.04. Name: 1: CHABAANE 2: BEN MOHAMED 3: BEN MOHAMED
-4: AL-TRABELSI
-Title: na Designation: na DOB: 1 May 1966 POB: Rainneen, Tunisia Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Tunisian Passport no.: Tunisian
-passport number L945660, issued on 4 Dec. 1998 , expired on 3 Dec. 2001 National
+
 52
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -2502,6 +2497,10 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+QI.A.178.04. Name: 1: CHABAANE 2: BEN MOHAMED 3: BEN MOHAMED
+4: AL-TRABELSI
+Title: na Designation: na DOB: 1 May 1966 POB: Rainneen, Tunisia Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Tunisian Passport no.: Tunisian
+passport number L945660, issued on 4 Dec. 1998 , expired on 3 Dec. 2001 National
 identification no.: na Address: via Cuasso, n. 2, Porto Ceresio, Varese, Italy Listed
 on: 23 Jun. 2004 (amended on 20 Dec. 2005, 17 Oct. 2007) Other information:
 Fiscal Code: TRB CBN 66E01 Z352O. Acquitted on 3 Dec. 2004 by Milan’s first
@@ -2534,17 +2533,17 @@ Hafs the Mauritanian b) Khalid Al-Shanqiti c) Mafouz Walad Al-Walid Low quality 
 Address: na Listed on: 6 Oct. 2001 (amended on 1 Jun. 2007) Other information:
 na
 
-QI.A.104.03. Name: 1: NAJIB 2: BEN MOHAMED 3: BEN SALEM 4: AL-WAZ
-Title: na Designation: na DOB: 12 Apr. 1960 POB: Hekaima Al-Mehdiya, Tunisia
-Good quality a.k.a.: Ouaz Najib Low quality a.k.a.: na Nationality: Tunisian
-Passport no.: Tunisian passport number K815205, issued on 17 Sep. 1994 , expired
-on 16 Sep. 1999 National identification no.: na Address: Vicolo dei Prati n.2/2,
 53
 
 946.203
 
 Aussenhandel
 
+QI.A.104.03. Name: 1: NAJIB 2: BEN MOHAMED 3: BEN SALEM 4: AL-WAZ
+Title: na Designation: na DOB: 12 Apr. 1960 POB: Hekaima Al-Mehdiya, Tunisia
+Good quality a.k.a.: Ouaz Najib Low quality a.k.a.: na Nationality: Tunisian
+Passport no.: Tunisian passport number K815205, issued on 17 Sep. 1994 , expired
+on 16 Sep. 1999 National identification no.: na Address: Vicolo dei Prati n.2/2,
 Bologna, Italy Listed on: 25 Jun. 2003 (amended on 20 Dec. 2005, 17 Oct. 2007,
 16 Sep. 2008) Other information: In January 2003 sentenced in Italy to 6 months
 imprisonment. Associated with Al-Haramain Islamic Foundation (listed under
@@ -2580,11 +2579,6 @@ Algeria Good quality a.k.a.: a) El Para (combat name) b) Abderrezak Le Para
 c) Abou Haidara d) El Ourassi e) Abderrezak Zaimeche f) Abdul Rasak ammane
 Abu Haidra g) Abdalarak Low quality a.k.a.: na Nationality: Algerian Passport
 no.: na National identification no.: na Address: na Listed on: 4 Dec. 2003 (amended on 7 Apr. 2008) Other information: In detention in Algeria since Oct. 2004.
-QI.A.216.06. Name: 1: ABDULLAH 2: ANSHORI 3: na 4: na
-Title: na Designation: na DOB: 1958 POB: Pacitan, East Java, Indonesia Good
-quality a.k.a.: a) Abu Fatih b) Thoyib, Ibnu c) Toyib, Ibnu d) Abu Fathi Low
-quality a.k.a.: na Nationality: Indonesian Passport no.: na National identification
-no.: na Address: na Listed on: 21 Apr. 2006 Other information: na
 
 54
 
@@ -2593,6 +2587,11 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+QI.A.216.06. Name: 1: ABDULLAH 2: ANSHORI 3: na 4: na
+Title: na Designation: na DOB: 1958 POB: Pacitan, East Java, Indonesia Good
+quality a.k.a.: a) Abu Fatih b) Thoyib, Ibnu c) Toyib, Ibnu d) Abu Fathi Low
+quality a.k.a.: na Nationality: Indonesian Passport no.: na National identification
+no.: na Address: na Listed on: 21 Apr. 2006 Other information: na
 QI.A.184.05. Name: 1: MUHSIN 2: FADHIL 3: AYED 4: ASHOUR AL-FADHLI
 Title: na Designation: na DOB: 24 Apr. 1981 POB: Kuwait Good quality a.k.a.:
 a) Muhsin Fadhil ’Ayyid al Fadhli b) Muhsin Fadil Ayid Ashur al Fadhli c) Abu
@@ -2628,16 +2627,16 @@ c) Isaac Jay Galang Perez d) Abdul Mujib Nationality: Filipino Passport no.: na
 National identification no.: na Address: a) Barangay Mangayao, Tagkawayan,
 Quezon, Philippines b) Barangay Tigib, Ayungon, Negros Oriental, Philippines
 c) Bindoy, Negros Oriental, Philippines, (previous address) d) 24 Paraiso Street,
-Barangay Poblacion, Mandaluyong City, Philippines, (previous address) e) Msu
-Compound, Marawi City, Philippines, (previous address) Listed on: 4 Jun. 2008
-Other information: Member of the Rajah Solaiman Movement (listed under permanent reference number QE.R.128.08.). Arrested by the Philippine authorities on
-29 Jul. 2007. Detained in the Philippines as of Jun. 2008.
 55
 
 946.203
 
 Aussenhandel
 
+Barangay Poblacion, Mandaluyong City, Philippines, (previous address) e) Msu
+Compound, Marawi City, Philippines, (previous address) Listed on: 4 Jun. 2008
+Other information: Member of the Rajah Solaiman Movement (listed under permanent reference number QE.R.128.08.). Arrested by the Philippine authorities on
+29 Jul. 2007. Detained in the Philippines as of Jun. 2008.
 QI.B.217.06. Name: 1: ABU BAKAR 2: BA’ASYIR 3: na 4: na
 Title: na Designation: na DOB: 17 Aug. 1938 POB: Jombang, East Java, Indonesia
 Good quality a.k.a.: a) Baasyir, Abu Bakar b) Bashir, Abu Bakar c) Abdus Samad
@@ -2675,11 +2674,6 @@ District, Chechnya Republic, Russia Good quality a.k.a.: a) Abdullakh Shamil
 Abu-Idris b) Shamil Basaev c) Basaev Chamil d) Basaev Shamil Shikhanovic Low
 quality a.k.a.: na Nationality: Russian Passport no.: As of January 2002, Russian
 passport number was 623334 National identification no.: IY-OZH No 623334,
-issued on 9 Jun. 1989 by the Vedensk district Address: na Listed on: 12 Aug. 2003
-(amended on 25 Jul. 2006, 2 Jul. 2007) Other information: International arrest
-warrant issued by the Russian Government
-QI.B.55.01. Name: 1: MAHMOOD 2: SULTAN 3: BASHIR-UD-DIN 4: na
-Title: na Designation: na DOB: a) 1937 b) 1938 c) 1939 d) 1940 e) 1941 f) 1942
 56
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -2687,6 +2681,11 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+issued on 9 Jun. 1989 by the Vedensk district Address: na Listed on: 12 Aug. 2003
+(amended on 25 Jul. 2006, 2 Jul. 2007) Other information: International arrest
+warrant issued by the Russian Government
+QI.B.55.01. Name: 1: MAHMOOD 2: SULTAN 3: BASHIR-UD-DIN 4: na
+Title: na Designation: na DOB: a) 1937 b) 1938 c) 1939 d) 1940 e) 1941 f) 1942
 g) 1943 h) 1944 i) 1945 POB: na Good quality a.k.a.: a) Mahmood, Sultan Bashiruddin b) Mehmood, Dr. Bashir Uddin c) Mekmud, Sultan Baishiruddin Low quality a.k.a.: na Nationality: Pakistani Passport no.: na National identification no.:
 na Address: Street 13, Wazir Akbar Khan, Kabul, Afghanistan Listed on: 24 Dec.
 2001 Other information: na
@@ -2721,11 +2720,6 @@ Balsamo (MI), Italy, (previous address as at Mar. 2004) Listed on: 17 Mar. 2004
 (amended on 26 Nov. 2004, 21 Dec. 2007, 7 Apr. 2008, 2 Dec. 2008) Other information: Sentenced to eight years of imprisonment by the Court of Appeal of Naples
 on 16 Mar. 2004. Detained in Italy as at Sep. 2007. Returned to Algeria where he
 resides as at Nov. 2008.
-QI.B.213.06. Name: 1: MOHAMMED 2: BENHAMMEDI 3: na 4: na
-Title: na Designation: na DOB: 22 Sep. 1966 POB: Libyan Arab Jamahiriya Good
-quality a.k.a.: a) Mohamed Hannadi b) Mohamed Ben Hammedi c) Muhammad
-Muhammad Bin Hammidi d) Ben Hammedi e) Panhammedi f) Abu Hajir g) Abu
-Hajir Al Libi h) Abu Al Qassam Low quality a.k.a.: na Nationality: Libyan Pass-
 
 57
 
@@ -2733,7 +2727,11 @@ Hajir Al Libi h) Abu Al Qassam Low quality a.k.a.: na Nationality: Libyan Pass-
 
 Aussenhandel
 
-port no.: na National identification no.: na Address: Midlands, United Kingdom
+QI.B.213.06. Name: 1: MOHAMMED 2: BENHAMMEDI 3: na 4: na
+Title: na Designation: na DOB: 22 Sep. 1966 POB: Libyan Arab Jamahiriya Good
+quality a.k.a.: a) Mohamed Hannadi b) Mohamed Ben Hammedi c) Muhammad
+Muhammad Bin Hammidi d) Ben Hammedi e) Panhammedi f) Abu Hajir g) Abu
+Hajir Al Libi h) Abu Al Qassam Low quality a.k.a.: na Nationality: Libyan Passport no.: na National identification no.: na Address: Midlands, United Kingdom
 Listed on: 7 Feb. 2006 (amended on 22 Feb. 2006) Other information: na
 QI.B.62.02. Name: 1: AL AS’AD 2: BEN HANI 3: na 4: na
 Title: na Designation: na DOB: 5 Feb. 1969 POB: Tripoli, Libyan Arab Jamahiriya
@@ -2771,11 +2769,7 @@ issued on 17 Nov. 1997 National identification no.: na Address: na Listed on: 30
 Sep. 2002 (amended on 26 Nov. 2004, 25 Jul. 2006, 2 Jul. 2007, 27 Jul. 2007)
 Other information: Arrested in Karachi, Pakistan, 30 Sep. 2002. In custody of the
 United States of America, as of July 2007.
-QI.B.8.01. Name: 1: USAMA 2: MUHAMMED 3: AWAD 4: BIN LADEN
-Title: a) Shaykh b) Hajj Designation: na DOB: a) 30 Jul. 1957 b) 28 Jul. 1957
-c) 10 Mar. 1957 d) 1 Jan. 1957 e) 1956 f) 1957 POB: a) Jeddah, Saudi Arabia
-b) Yemen Good quality a.k.a.: a) Usama Bin Laden b) Usama Bin Muhammed Bin
-Awad, Osama Bin Laden c) Ben Laden Osama d) Ben Laden Ossama e) Ben Laden
+
 58
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -2783,6 +2777,11 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+QI.B.8.01. Name: 1: USAMA 2: MUHAMMED 3: AWAD 4: BIN LADEN
+Title: a) Shaykh b) Hajj Designation: na DOB: a) 30 Jul. 1957 b) 28 Jul. 1957
+c) 10 Mar. 1957 d) 1 Jan. 1957 e) 1956 f) 1957 POB: a) Jeddah, Saudi Arabia
+b) Yemen Good quality a.k.a.: a) Usama Bin Laden b) Usama Bin Muhammed Bin
+Awad, Osama Bin Laden c) Ben Laden Osama d) Ben Laden Ossama e) Ben Laden
 Usama f) Bin Laden Osama Mohamed Awdh g) Bin Laden Usamah Bin Muhammad
 h) Shaykh Usama Bin Ladin i) Usamah Bin Muhammad Bin Ladin Low quality
 a.k.a.: a) Abu Abdallah Abd Al-Hakim b) Al Qaqa Nationality: Saudi citizenship
@@ -2815,16 +2814,16 @@ Italy Listed on: 29 Jul. 2005 (amended on 7 Jun. 2007) Other information: Fiscal
 code: BGHFCL66R28Z352G. Sentenced to 8 years imprisonment in Italy on 15 July
 2006. Currently detained in Italy.
 
-QI.B.143.03. Name: 1: HAMADI 2: BEN ABDUL AZIZ 3: BEN ALI
-4: BOUYEHIA
-Title: na Designation: na DOB: 29 May 1966 POB: Tunisia Good quality a.k.a.:
-Gamel Mohmed, born 25 May 1966 in Morocco Low quality a.k.a.: na Nationality: Tunisian Passport no.: Tunisian passport number L723315, issued on 5 May
 59
 
 946.203
 
 Aussenhandel
 
+QI.B.143.03. Name: 1: HAMADI 2: BEN ABDUL AZIZ 3: BEN ALI
+4: BOUYEHIA
+Title: na Designation: na DOB: 29 May 1966 POB: Tunisia Good quality a.k.a.:
+Gamel Mohmed, born 25 May 1966 in Morocco Low quality a.k.a.: na Nationality: Tunisian Passport no.: Tunisian passport number L723315, issued on 5 May
 1998, expired on 4 May 2003 National identification no.: na Address: Corso XXII
 Marzo 39, Milan, Italy Listed on: 12 Nov. 2003 (amended on 20 Dec. 2005, 31 Jul.
 2006, 30 Jan. 2009) Other information: Sentenced to six years of imprisonment for
@@ -2856,10 +2855,6 @@ a.k.a.: na Low quality a.k.a.: na Nationality: na Passport no.: na National iden
 Other information: Served a 4 year prison term in Italy. Released from prison on
 2 February 2004. Deported to Morocco on 26 February 2004.
 
-QI.C.141.03. Name: 1: MAXAMED 2: CABDULLAAH 3: CIISE 4: na
-Title: na Designation: na DOB: 8 Oct. 1974 POB: Kismaayo, Somalia Good
-quality a.k.a.: a) Maxamed Cabdullaahi Ciise b) Maxammed Cabdullaahi c) Cabdullah Mayamed Ciise Low quality a.k.a.: na Nationality: Somali Passport no.:
-na National identification no.: United Kingdom identification number PX910063D
 60
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -2867,6 +2862,10 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+QI.C.141.03. Name: 1: MAXAMED 2: CABDULLAAH 3: CIISE 4: na
+Title: na Designation: na DOB: 8 Oct. 1974 POB: Kismaayo, Somalia Good
+quality a.k.a.: a) Maxamed Cabdullaahi Ciise b) Maxammed Cabdullaahi c) Cabdullah Mayamed Ciise Low quality a.k.a.: na Nationality: Somali Passport no.:
+na National identification no.: United Kingdom identification number PX910063D
 Address: a) London, United Kingdom, (previous address) b) Mosque in Via Quaranta, Milan, Italy (previous address) Listed on: 12 Nov. 2003 (amended on 9 Sep.
 2005, 30 Jan. 2009, 20 Apr. 2009) Other information: Sentenced to five years and
 six months of imprisonment for criminal association for terrorist purposes by the
@@ -2902,17 +2901,17 @@ Title: na Designation: na DOB: 17 Jan. 1967 POB: Anser, Wilaya (province) of
 Jijel, Algeria Good quality a.k.a.: Abd El Illah Low quality a.k.a.: na Nationality:
 Algerian Passport no.: na National identification no.: na Address: na Listed on:
 3 Jul. 2008 (amended on 24 Mar. 2009) Other information: Belongs to the leadership and is the finance chief of the Organization of Al-Qaida in the Islamic Maghreb
-(listed under permanent reference number QE.T.14.01.). Mother’s name: Zakia
-Chebira. Father’s name: Lakhdar.
-QI.D.246.08. Name: 1: REDENDO 2: CAIN 3: DELLOSA 4: na
-Title: na Designation: na DOB: 15 May 1972 POB: Punta, Santa Ana, Manila,
-Philippines Good quality a.k.a.: a) Abu Ilonggo b) Brandon Berusa c) Abu Muadz
 61
 
 946.203
 
 Aussenhandel
 
+(listed under permanent reference number QE.T.14.01.). Mother’s name: Zakia
+Chebira. Father’s name: Lakhdar.
+QI.D.246.08. Name: 1: REDENDO 2: CAIN 3: DELLOSA 4: na
+Title: na Designation: na DOB: 15 May 1972 POB: Punta, Santa Ana, Manila,
+Philippines Good quality a.k.a.: a) Abu Ilonggo b) Brandon Berusa c) Abu Muadz
 d) Arnulfo Alvarado e) Habil Ahmad Dellosa Low quality a.k.a.: a) Uthman
 b) Dodong c) Troy Nationality: Filipino Passport no.: na National identification
 no.: na Address: a) 3111, Ma. Bautista, Punta, Santa Ana, Manila, Philippines
@@ -2947,11 +2946,6 @@ resided as at Nov. 2008.
 QI.D.245.08. Name: 1: PIO 2: ABOGNE 3: DE VERA 4: na
 Title: na Designation: na DOB: 19 Dec. 1969 POB: Bagac, Bagamanok, Catanduanes, Philippines Good quality a.k.a.: Ismael De Vera Low quality a.k.a.: a)
 Khalid b) Ismael c) Ismail d) Manex e) Tito Art f) Dave g) Leo Nationality: Filipino Passport no.: na National identification no.: na Address: Concepcion, Zaragosa, Nueva Ecija, Philippines Listed on: 4 Jun. 2008 (amended on 3 Jun. 2009)
-Other information: Member of the Rajah Solaiman Movement (QE.R.128.08.),
-Abu Sayyaf Group (QE.A.1.01.) and Jemaah Islamiyah (QE.J.92.02.). Arrested by
-the Philippine authorities on 15 Dec. 2005. Remained detained in the Philippines as
-at Jun. 2008. Father’s name is Honorio Devera. Mother’s name is Fausta Abogne.
-
 62
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -2959,6 +2953,10 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+Other information: Member of the Rajah Solaiman Movement (QE.R.128.08.),
+Abu Sayyaf Group (QE.A.1.01.) and Jemaah Islamiyah (QE.J.92.02.). Arrested by
+the Philippine authorities on 15 Dec. 2005. Remained detained in the Philippines as
+at Jun. 2008. Father’s name is Honorio Devera. Mother’s name is Fausta Abogne.
 QI.D.167.04. Name: 1: KAMEL 2: DJERMANE 3: na 4: na
 Title: na Designation: na DOB: 12 Oct. 1965 POB: Oum el Bouaghi, Algeria
 Good quality a.k.a.: a) Bilal b) Adel c) Fodhil d) Abou Abdeljalil Low quality
@@ -2997,16 +2995,16 @@ Herzegovina Listed on: 25 Jun. 2003 (amended on 22 Nov. 2004, 26 Nov. 2004,
 2 Jul. 2007, 17 Oct. 2007, 24 Mar. 2009) Other information: International arrest
 warrant issued for him by Interpol. Arrested in Germany on 13 Dec. 2003, extradited
 to France on 18 May 2004. As of October 2004 he is in detention. In January 2003
-sentenced in Italy to 5 years imprisonment. On 17 May 2004 the Appeal Court of
-Bologna remanded for a new separate trial because in May 2004 he was already
-detained in France. Sentenced to 30 years imprisonment in Bosnia and Herzegovina
-for criminal activity. Married to a citizen of Bosnia and Herzegovina.
 63
 
 946.203
 
 Aussenhandel
 
+sentenced in Italy to 5 years imprisonment. On 17 May 2004 the Appeal Court of
+Bologna remanded for a new separate trial because in May 2004 he was already
+detained in France. Sentenced to 30 years imprisonment in Bosnia and Herzegovina
+for criminal activity. Married to a citizen of Bosnia and Herzegovina.
 QI.D.153.03. Name: 1: SAFET 2: EKREM 3: DURGUTI 4: na
 Title: na Designation: na DOB: 10 May 1967 POB: Orahovac, Kosovo Good
 quality a.k.a.: na Low quality a.k.a.: na Nationality: Bosnia and Herzegovina
@@ -3043,11 +3041,6 @@ National identification no.: na Address: na Listed on: 3 May 2004 (amended on
 12 Apr. 2006, 7 Apr. 2008) Other information: Reportedly killed in Chad on
 8 Mar. 2004.
 
-QI.E.19.01. Name: 1: ABDULLAH 2: AHMED 3: ABDULLAH 4: EL ALFI
-Title: na Designation: na DOB: 6 Jun. 1963 POB: Gharbia, Egypt Good quality
-a.k.a.: na Low quality a.k.a.: a) Abu Mariam b) Al-Masri, Abu Mohamed c) Saleh
-Nationality: Egyptian Passport no.: na National identification no.: na Address:
-na Listed on: 17 Oct. 2001 (amended on 26 Nov. 2004) Other information: Afghanistan.
 64
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -3055,6 +3048,11 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+QI.E.19.01. Name: 1: ABDULLAH 2: AHMED 3: ABDULLAH 4: EL ALFI
+Title: na Designation: na DOB: 6 Jun. 1963 POB: Gharbia, Egypt Good quality
+a.k.a.: na Low quality a.k.a.: a) Abu Mariam b) Al-Masri, Abu Mohamed c) Saleh
+Nationality: Egyptian Passport no.: na National identification no.: na Address:
+na Listed on: 17 Oct. 2001 (amended on 26 Nov. 2004) Other information: Afghanistan.
 QI.E.142.03. Name: 1: RADI 2: ABD EL SAMIE 3: ABOU EL YAZID 4: EL
 AYASHI
 Title: na Designation: na DOB: 2 Jan. 1972 POB: El Gharbia, Egypt Good quality
@@ -3085,18 +3083,18 @@ Address: lltisstrasse 58, 24143 Kiel, Germany (previous address) Listed on:
 12 Nov. 2008 (amended on 30 Jan. 2009, 24 Mar. 2009) Other information: Arrested in Germany on 6 Jul. 2006. Sentenced to five years and nine months of imprisonment by the Higher Regional Court of Schleswig-Holstein in Germany on 24
 Jan. 2008. Currently in prison in Germany.
 
-QI.E.159.04. Name: 1: ALI 2: EL HEIT 3: na 4: na
-Title: na Designation: na DOB: 20 Mar. 1970 POB: Rouiba, Algeria Good quality
-a.k.a.: a) Kamel Mohamed, born 30 Jan. 1971 b) Alì Di Roma Low quality a.k.a.:
-na Nationality: na Passport no.: na National identification no.: na Address:
-a) Via D. Fringuello, 20 – Rome, Italy b) Milan (Domicile) Listed on: 17 Mar. 2004
-(amended on 26 Nov. 2004, 12 Apr. 2006, 21 Dec. 2007) Other information:
 65
 
 946.203
 
 Aussenhandel
 
+QI.E.159.04. Name: 1: ALI 2: EL HEIT 3: na 4: na
+Title: na Designation: na DOB: 20 Mar. 1970 POB: Rouiba, Algeria Good quality
+a.k.a.: a) Kamel Mohamed, born 30 Jan. 1971 b) Alì Di Roma Low quality a.k.a.:
+na Nationality: na Passport no.: na National identification no.: na Address:
+a) Via D. Fringuello, 20 – Rome, Italy b) Milan (Domicile) Listed on: 17 Mar. 2004
+(amended on 26 Nov. 2004, 12 Apr. 2006, 21 Dec. 2007) Other information:
 Sentenced to five years of imprisonment by the Tribunal of Naples on 19 May 2005.
 Released on 5 Oct. 2006. Arrested again on 11 Aug. 2006 for terrorist offences.
 Detained in Italy as of Sep. 2007.
@@ -3134,11 +3132,6 @@ London, United Kingdom Listed on: 21 Oct. 2008 Other information: Involved in
 fundraising and financial facilitation on behalf of the Libyan Islamic Fighting Group
 (LIFG, listed under permanent reference number QE.L.11.01.). Associated with
 members of the LIFG in the United Kingdom, including Mohammed Benhammedi
-(listed under permanent reference number QI.B.213.06), Taher Nasuf (listed under
-permanent reference number QI.N.215.06), and Ismail Kamoka, a senior member of
-the LIFG in the United Kingdom who has been convicted and sentenced in the
-United Kingdom in Jun. 2007 based on charges of terrorist funding.
-
 66
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -3146,6 +3139,10 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+(listed under permanent reference number QI.B.213.06), Taher Nasuf (listed under
+permanent reference number QI.N.215.06), and Ismail Kamoka, a senior member of
+the LIFG in the United Kingdom who has been convicted and sentenced in the
+United Kingdom in Jun. 2007 based on charges of terrorist funding.
 QI.E.65.02. Name: 1: ABD EL KADER 2: MAHMOUD 3: MOHAMED 4: EL
 SAYED
 Title: na Designation: na DOB: 26 Dec. 1962 POB: Egypt Good quality a.k.a.: Es
@@ -3179,17 +3176,17 @@ identification no.: na Address: Last registered resident at Dortmunder Strasse 3
 22419 Hamburg/Germany Listed on: 30 Sep. 2002 (amended on 26 Nov. 2004)
 Other information: E 189935
 
-QI.F.27.01. Name: 1: MUSTAFA 2: MOHAMED 3: FADHIL 4: na
-Title: na Designation: na DOB: a) 23 Jun. 1976 b) 1 Jan. 1976 POB: Cairo, Egypt
-Good quality a.k.a.: a) Al Masri, Abd Al Wakil b) Ali, Hassan c) Anis, Abu;
-d) Elbishy, Moustafa Ali e) Fadil, Mustafa Muhamad f) Fazul, Mustafa
-g) Mohammed, Mustafa h) Mustafa Ali Elbishy Low quality a.k.a.: a) Al-Nubi,
 67
 
 946.203
 
 Aussenhandel
 
+QI.F.27.01. Name: 1: MUSTAFA 2: MOHAMED 3: FADHIL 4: na
+Title: na Designation: na DOB: a) 23 Jun. 1976 b) 1 Jan. 1976 POB: Cairo, Egypt
+Good quality a.k.a.: a) Al Masri, Abd Al Wakil b) Ali, Hassan c) Anis, Abu;
+d) Elbishy, Moustafa Ali e) Fadil, Mustafa Muhamad f) Fazul, Mustafa
+g) Mohammed, Mustafa h) Mustafa Ali Elbishy Low quality a.k.a.: a) Al-Nubi,
 Abu b) Hussein c) Jihad, Abu d) Khalid e) Man, Nu f) Yussrr, Abu Nationality:
 a) Egyptian b) Kenyan Passport no.: na National identification no.: Kenyan ID
 number 12773667 ; Serial number 201735161 Address: na Listed on: 17 Oct. 2001
@@ -3223,11 +3220,6 @@ under permanent reference number QE.I.119.05.) since at least the beginning of
 4 Sep. 2007 in Medebach, Germany, and in detention in Germany since 5 Sep. 2007
 (as of Oct. 2008).
 
-QI.G.28.01. Name: 1: AHMED 2: KHALFAN 3: GHAILANI 4: na
-Title: na Designation: na DOB: a) 14 Mar. 1974 b) 13 Apr. 1974 c) 14 Apr. 1974
-d) 1 Aug. 1970 POB: Zanzibar, Tanzania Good quality a.k.a.: a) Ahmad, Abu
-Bakr b) Ahmed, Abubakar c) Ahmed, Abubakar K. d) Ahmed, Abubakar Khalfan
-e) Ahmed, Abubakary K. f) Ahmed, Ahmed Khalfan g) Ali, Ahmed Khalfan
 68
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -3235,6 +3227,11 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+QI.G.28.01. Name: 1: AHMED 2: KHALFAN 3: GHAILANI 4: na
+Title: na Designation: na DOB: a) 14 Mar. 1974 b) 13 Apr. 1974 c) 14 Apr. 1974
+d) 1 Aug. 1970 POB: Zanzibar, Tanzania Good quality a.k.a.: a) Ahmad, Abu
+Bakr b) Ahmed, Abubakar c) Ahmed, Abubakar K. d) Ahmed, Abubakar Khalfan
+e) Ahmed, Abubakary K. f) Ahmed, Ahmed Khalfan g) Ali, Ahmed Khalfan
 h) Ghailani, Abubakary Khalfan Ahmed i) Ghailani, Ahmed j) Ghilani, Ahmad
 Khalafan k) Hussein, Mahafudh Abubakar Ahmed Abdallah l) Khalfan, Ahmed
 m) Mohammed, Shariff Omar n) Haythem al-Kini Low quality a.k.a.: a) Ahmed
@@ -3270,10 +3267,6 @@ na National identification no.: na Address: Via della Martinella 132, Parma, Ita
 Listed on: 12 Nov. 2003 (amended on 9 Sep. 2005, 21 Dec. 2007) Other information: Sentenced to one year and 11 months of imprisonment by the Italian judicial
 authority on 19 Apr. 2004. Released on 15 Oct. 2004. A deportation order was
 issued on 18 Oct. 2004. Fugitive as of Sep. 2007.
-QI.H.204.05. Name: 1: ISNILON 2: TOTONI 3: HAPILON 4: na
-Title: na Designation: na DOB: a) 18 Mar. 1966 b) 10 Mar. 1967 POB: Bulanza,
-Lantawan, Basilan, the Philippines Good quality a.k.a.: a) Isnilon Hapilun
-b) Isnilun Hapilun c) Abu Musab d) Salahudin e) Tuan Isnilon Low quality a.k.a.:
 
 69
 
@@ -3281,6 +3274,10 @@ b) Isnilun Hapilun c) Abu Musab d) Salahudin e) Tuan Isnilon Low quality a.k.a.:
 
 Aussenhandel
 
+QI.H.204.05. Name: 1: ISNILON 2: TOTONI 3: HAPILON 4: na
+Title: na Designation: na DOB: a) 18 Mar. 1966 b) 10 Mar. 1967 POB: Bulanza,
+Lantawan, Basilan, the Philippines Good quality a.k.a.: a) Isnilon Hapilun
+b) Isnilun Hapilun c) Abu Musab d) Salahudin e) Tuan Isnilon Low quality a.k.a.:
 na Nationality: Filipino Passport no.: na National identification no.: na Address:
 na Listed on: 6 Dec. 2005 Other information: na
 QI.H.268.09. Name: 1: ABDUL 2: HAQ 3: na 4: na
@@ -3310,18 +3307,18 @@ Good quality a.k.a.: a) Gulabudin Hekmatyar b) Golboddin Hikmetyar c) Gulbuddin 
 Hekmetyar Low quality a.k.a.: na Nationality: na Passport no.: na National
 identification no.: na Address: na Listed on: 20 Feb. 2003 Other information: na
 
-QI.H.29.01. Name: 1: RI’AD (RAED) 2: MUHAMMAD HASAN
-3: MUHAMMAD 4: HIJAZI
-Title: na Designation: na DOB: 30 Dec. 1968 POB: California, United States of
-America Good quality a.k.a.: a) Hijazi, Raed M. b) Al-Hawen, Abu-Ahmad
-c) Al-Shahid, Abu-Ahmad Low quality a.k.a.: a) Al-Maghribi, Rashid (The Mo70
+70
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
 Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
-roccan) b) Al-Amriki, Abu-Ahmad (The American) Nationality: Jordanian Passport no.: na National identification no.: a) SSN: 548-91-5411 b) National number
+QI.H.29.01. Name: 1: RI’AD (RAED) 2: MUHAMMAD HASAN
+3: MUHAMMAD 4: HIJAZI
+Title: na Designation: na DOB: 30 Dec. 1968 POB: California, United States of
+America Good quality a.k.a.: a) Hijazi, Raed M. b) Al-Hawen, Abu-Ahmad
+c) Al-Shahid, Abu-Ahmad Low quality a.k.a.: a) Al-Maghribi, Rashid (The Moroccan) b) Al-Amriki, Abu-Ahmad (The American) Nationality: Jordanian Passport no.: na National identification no.: a) SSN: 548-91-5411 b) National number
 9681029476 Address: na Listed on: 17 Oct. 2001 (amended on 10 Apr. 2003)
 Other information: Jordan. Originally from Ramlah; place of residence while in
 Jordan – al-Shumaysani (Sheisani) (area of Amman), behind the trade unions
@@ -3355,17 +3352,18 @@ no.: na Address: na Listed on: 25 Jan. 2001 (amended on 10 Apr. 2003, 25 Jul.
 of Usama Bin Laden (listed under permanent reference number QI.B.8.01) and
 facilitator of terrorist travel. In custody of the United States of America as of Jul.
 2007.
-QI.H.195.05. Name: 1: AL SAYYID 2: AHMED 3: FATHI 4: HUSSEIN
-ELIWAH
-Title: na Designation: na DOB: a) 30 Jul. 1964 b) 30 Jan. 1964 POB: a) Suez
-b) Alexandria, Egypt Good quality a.k.a.: a) Al Sayyid Ahmed Fathi Hussein
-Eliwa b) Al Sayyid Ahmed Fathi Hussein Alaiwah c) Al Sayyid Ahmed Fathi Hus71
+
+71
 
 946.203
 
 Aussenhandel
 
-sein Elaiwa d) Al Sayyid Ahmed Fathi Hussein Ilewah e) Al Sayyid Ahmed Fathi
+QI.H.195.05. Name: 1: AL SAYYID 2: AHMED 3: FATHI 4: HUSSEIN
+ELIWAH
+Title: na Designation: na DOB: a) 30 Jul. 1964 b) 30 Jan. 1964 POB: a) Suez
+b) Alexandria, Egypt Good quality a.k.a.: a) Al Sayyid Ahmed Fathi Hussein
+Eliwa b) Al Sayyid Ahmed Fathi Hussein Alaiwah c) Al Sayyid Ahmed Fathi Hussein Elaiwa d) Al Sayyid Ahmed Fathi Hussein Ilewah e) Al Sayyid Ahmed Fathi
 Hussein Alaywah f) El Sayed Ahmad Fathi Hussein Elaiwa g) Hatim h) Hisham
 i) Abu Umar Low quality a.k.a.: na Nationality: Egyptian Passport no.: United
 Kingdom passport number RP0185179 issued on 11 Sep. 2001, expires on 11 Sep.
@@ -3400,12 +3398,7 @@ of Uzbekistan: Articles 154 (Mercenary), 155 (Terrorism), 156 (Incitement of Eth
 Racial or Religious Hatred), 159 (Attempts to Constitutional Order of Uzbekistan),
 242 (Organization of Criminal Community) and 244 (Failure to Report about Crime
 or Concealment thereof). An order for his arrest has been issued.
-QI.J.180.04. Name: 1: KHADAFI 2: ABUBAKAR 3: JANJALANI 4: na
-Title: na Designation: na DOB: 3 Mar. 1975 POB: Isabela, Basilan, Philippines
-Good quality a.k.a.: a) Khadafy Janjalani b) Khaddafy Abubakar Janjalani c) Abu
-Muktar Low quality a.k.a.: na Nationality: Filipino Passport no.: na National
-identification no.: na Address: na Listed on: 22 Dec. 2004 (amended on 23 Feb.
-2009) Other information: Reportedly deceased in 2006.
+
 72
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -3413,6 +3406,12 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+QI.J.180.04. Name: 1: KHADAFI 2: ABUBAKAR 3: JANJALANI 4: na
+Title: na Designation: na DOB: 3 Mar. 1975 POB: Isabela, Basilan, Philippines
+Good quality a.k.a.: a) Khadafy Janjalani b) Khaddafy Abubakar Janjalani c) Abu
+Muktar Low quality a.k.a.: na Nationality: Filipino Passport no.: na National
+identification no.: na Address: na Listed on: 22 Dec. 2004 (amended on 23 Feb.
+2009) Other information: Reportedly deceased in 2006.
 QI.J.99.03. Name: 1: KHALIL 2: BEN AHMED 3: BEN MOHAMED
 4: JARRAYA
 Title: na Designation: na DOB: 8 Feb. 1969 POB: Sfax, Tunisia Good quality
@@ -3444,17 +3443,17 @@ Via Ariosto n.8, Casalecchio di Reno (Bologna), Italy Listed on: 25 Jun. 2003
 sentenced in Italy to 2 years 6 months imprisonment. On 10 May 2004 sentenced in
 Italy by the Appeal Court to 3 years and 6 months of imprisonment.
 
-QI.J.41.01. Name: 1: ALI 2: AHMED 3: NUR 4: JIM’ALE
-Title: Sheikh Designation: na DOB: 1954 POB: Eilbur, Somalia Good quality
-a.k.a.: a) Ahmed Ali Jimale b) Ahmad Nur Ali Jim’ale c) Ahmed Nur Jumale
-d) Ahmed Ali Jumali e) Ahmed Ali Jumale f) Sheikh Ahmed Jimale Low quality
-a.k.a.: na Nationality: a) Somali b) Djibouti resident Passport no.: Somali Democratic Republic passport number A0181988, issued 1 Oct. 2001 in Dubai, United
 73
 
 946.203
 
 Aussenhandel
 
+QI.J.41.01. Name: 1: ALI 2: AHMED 3: NUR 4: JIM’ALE
+Title: Sheikh Designation: na DOB: 1954 POB: Eilbur, Somalia Good quality
+a.k.a.: a) Ahmed Ali Jimale b) Ahmad Nur Ali Jim’ale c) Ahmed Nur Jumale
+d) Ahmed Ali Jumali e) Ahmed Ali Jumale f) Sheikh Ahmed Jimale Low quality
+a.k.a.: na Nationality: a) Somali b) Djibouti resident Passport no.: Somali Democratic Republic passport number A0181988, issued 1 Oct. 2001 in Dubai, United
 Arab Emirates, and renewed 24 Jan. 2008 in Djibouti, expires 23 Jan. 2011 National
 identification no.: na Address: a) P.O. Box 3312, Dubai, United Arab Emirates
 b) P.O. Box 3313, Dubai, United Arab Emirates, (previous address) c) Djibouti,
@@ -3492,11 +3491,6 @@ passport number M307707, issued on 12 Apr. 2000, expired on 11 Apr. 2005 Nationa
 Code: KMMMHD68D03Z352N. Sentenced to 5 years and 10 months imprisonment
 in Italy on 17 May 2002. On 23 April 2003 the Milan Appeal Court reduced his
 detention term to 3 years and 6 months. Deported to Tunisia on 22 July 2005.
-QI.K.135.03. Name: 1: DAWOOD 2: IBRAHIM 3: KASKAR 4: na
-Title: Sheikh Designation: na DOB: 26 Dec. 1955 POB: a) Bombai b) Ratnagiri,
-India Good quality a.k.a.: a) Dawood Ebrahim b) Sheikh Dawood Hassan c) Abdul
-Hamid Abdul Aziz d) Anis Ibrahim e) Aziz Dilip f) Daud Hasan Shaikh Ibrahim
-Kaskar g) Daud Ibrahim Memon Kaskar h) Dawood Hasan Ibrahim Kaskar
 74
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -3504,6 +3498,11 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
+QI.K.135.03. Name: 1: DAWOOD 2: IBRAHIM 3: KASKAR 4: na
+Title: Sheikh Designation: na DOB: 26 Dec. 1955 POB: a) Bombai b) Ratnagiri,
+India Good quality a.k.a.: a) Dawood Ebrahim b) Sheikh Dawood Hassan c) Abdul
+Hamid Abdul Aziz d) Anis Ibrahim e) Aziz Dilip f) Daud Hasan Shaikh Ibrahim
+Kaskar g) Daud Ibrahim Memon Kaskar h) Dawood Hasan Ibrahim Kaskar
 i) Dawood Ibrahim Memon j) Dawood Sabri k) Kaskar Dawood Hasan l) Shaikh
 Mohd Ismail Abdul Rehman m) Dowood Hassan Shaikh Ibrahim Low quality
 a.k.a.: a) Ibrahim Shaikh Mohd Anis b) Shaikh Ismail Abdul c) Hizrat Nationality:
@@ -3536,16 +3535,16 @@ Canadian Passport no.: na National identification no.: na Address: na Listed on:
 25 Jan. 2001 (amended on 10 Apr. 2003, 26 Nov. 2004, 18 Jul. 2007) Other information: Reportedly deceased in Oct. 2003.
 QI.K.158.04. Name: 1: ABDERRAHMANE 2: KIFANE 3: na 4: na
 Title: na Designation: na DOB: 7 Mar. 1963 POB: Casablanca, Morocco Good
-quality a.k.a.: na Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: Via S. Biagio, 32 or 35 – Sant’ Anastasia (NA),
-Italy Listed on: 17 Mar. 2004 (amended on 26 Nov. 2004, 9 Sep. 2005, 21 Dec.
-2007) Other information: Sentenced for a 20 months prison term in Italy on 22 Jul.
-1995 for providing support to the Armed Islamic Group (GIA) (listed under permanent reference number QE.A.6.01.). Sentenced to three years and six months of
-75
+quality a.k.a.: na Low quality a.k.a.: na Nationality: na Passport no.: na Natio75
 
 946.203
 
 Aussenhandel
 
+nal identification no.: na Address: Via S. Biagio, 32 or 35 – Sant’ Anastasia (NA),
+Italy Listed on: 17 Mar. 2004 (amended on 26 Nov. 2004, 9 Sep. 2005, 21 Dec.
+2007) Other information: Sentenced for a 20 months prison term in Italy on 22 Jul.
+1995 for providing support to the Armed Islamic Group (GIA) (listed under permanent reference number QE.A.6.01.). Sentenced to three years and six months of
 imprisonment by the Court of Appeal of Naples on 16 Mar. 2004. A new trial will
 be held by decision of the Supreme Court.
 QI.K.73.02. Name: 1: SAMIR 2: ABD EL LATIF 3: EL SAYED 4: KISHK
@@ -3570,7 +3569,6 @@ Zakir Rehman e) Abu Waheed Irshad Ahmad Arshad Low quality a.k.a.: Chachajee Nat
 national identification number 61101-9618232-1 Address: a) Barahkoh, P.O. DO,
 Tehsil and District Islamabad, Pakistan, (location as at May 2008) b) Chak No.
 18/IL, Rinala Khurd, Tehsil Rinala Khurd, District Okara, Pakistan, (previous location) Listed on: 10 Dec. 2008 Other information: Chief of operations of Lashkare-Tayyiba (listed under permanent reference number QE.L.118.05.).
-
 QI.L.247.08. Name: 1: RUBEN 2: PESTANO 3: LAVILLA, JR 4: na
 Title: Sheik Designation: na DOB: 4 Oct. 1972 POB: Sitio Banga Maiti, Barangay
 Tranghawan, Lambunao, Iloilo, Philippines Good quality a.k.a.: a) Reuben Lavilla b)
@@ -3864,6 +3862,7 @@ na Address: House Number 136, KDA Scheme No. 1, Tipu Sultan Road, Karachi,
 Pakistan Listed on: 29 Jun. 2009 Other information: Associated with Lashkar-eTayyiba (QE.L.118.05.) and Al-Qaida (QE.A.4.01.). In detention as at June 2009.
 QI.R.103.03. Name: 1: AHMED 2: HOSNI 3: RARRBO 4: na
 Title: na Designation: na DOB: 12 Sep. 1974 POB: Bologhine, Algeria Good
+quality a.k.a.: a) Rarrbo Abdallah b) Rarrbo Abdullah Low quality a.k.a.: na
 82
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -3871,7 +3870,6 @@ Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
 
 946.203
 
-quality a.k.a.: a) Rarrbo Abdallah b) Rarrbo Abdullah Low quality a.k.a.: na
 Nationality: Algerian Passport no.: na National identification no.: na Address:
 Algeria Listed on: 25 Jun. 2003 (amended on 17 Oct. 2007, 7 Apr. 2008) Other
 information: In January 2003 sentenced in Italy to 2 years 4 months imprisonment.
@@ -3899,7 +3897,6 @@ f) Amy Erja g) Ammy Erza h) Ammy Izza i) Ami Kusoman j) Abu Obaida k) Abu
 Obaidah l) Abu Obeida m) Abu Ubaidah n) Obaidah o) Abu Obayda p) Izza Kusoman q) Yacub, Eric Low quality a.k.a.: na Nationality: Indonesian Passport no.:
 na National identification no.: na Address: na Listed on: 21 Apr. 2006 Other
 information: na
-
 QI.R.150.03. Name: 1: AL-AZHAR 2: BEN KHALIFA 3: BEN AHMED
 4: ROUINE
 Title: na Designation: na DOB: 20 Nov. 1975 POB: Sfax, Tunisia Good quality
@@ -3908,14 +3905,14 @@ a.k.a.: na Low quality a.k.a.: a) Salmane b) Lazhar Nationality: Tunisian Passpo
 Italy (Domicile) Listed on: 12 Nov. 2003 (amended on 20 Dec. 2005, 21 Dec. 2007,
 30 Jan. 2009) Other information: Sentenced to six years and ten months of imprisonment for membership of a terrorist association by the Appeal Court of Milan,
 Italy, on 7 Feb. 2008. At large as at Jul. 2008.
-83
+QI.R.186.05. Name: 1: ABU 2: RUSDAN 3: na 4: na
+Title: na Designation: na DOB: 16 Aug. 1960 POB: Kudus, Central Java, Indonesia Good quality a.k.a.: a) Abu Thoriq b) Rusdjan c) Rusjan d) Rusydan e) Thoriquddin f) Thoriquiddin g) Thoriquidin h) Toriquddin Low quality a.k.a.: na Natio83
 
 946.203
 
 Aussenhandel
 
-QI.R.186.05. Name: 1: ABU 2: RUSDAN 3: na 4: na
-Title: na Designation: na DOB: 16 Aug. 1960 POB: Kudus, Central Java, Indonesia Good quality a.k.a.: a) Abu Thoriq b) Rusdjan c) Rusjan d) Rusydan e) Thoriquddin f) Thoriquiddin g) Thoriquidin h) Toriquddin Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: na Listed on:
+nality: na Passport no.: na National identification no.: na Address: na Listed on:
 16 May 2005 Other information: na
 QI.A.2.01. Name: 1: AMIN 2: MUHAMMAD 3: UL HAQ 4: SAAM KHAN
 Title: na Designation: na DOB: 1960 POB: Nangarhar Province, Afghanistan
@@ -3940,7 +3937,6 @@ Patikul, Jolo Island, the Philippines Good quality a.k.a.: a) Radullan Sahiron
 b) Radulan Sahirun c) Radulan Sajirun d) Commander Putol Low quality a.k.a.: na
 Nationality: Filipino Passport no.: na National identification no.: na Address: na
 Listed on: 6 Dec. 2005 Other information: na
-
 QI.S.222.06. Name: 1: NESSIM 2: BEN ROMDHANE 3: SAHRAOUI 4: na
 Title: na Designation: na DOB: 3 Aug. 1973 POB: Bizerta, Tunisia Good quality
 a.k.a.: Dass Low quality a.k.a.: na Nationality: na Passport no.: na National
@@ -3952,13 +3948,6 @@ Title: Dr. Designation: na DOB: 5 Mar. 1957 POB: Baghdad, Iraq Good quality
 a.k.a.: a) Abdul Latif A.A. Saleh b) Abdyl Latif Saleh c) Dr. Abd al-Latif Saleh
 d) Abdul Latif A.A. Saleh Abu Hussein e) Abd al-Latif Salih f) Abu Amir Low
 quality a.k.a.: na Nationality: a) Jordanian b) Albanian since 1992 Passport no.:
-84
-
-Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
-Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
-
-946.203
-
 a) Jordanian passport number D366 871 b) Albanian passport number 314772,
 issued on 8 Mar. 1993 c) Albanian passport number 0334695, issued on 1 Dec. 1995
 National identification no.: na Address: Last known residence: United Arab
@@ -3966,6 +3955,13 @@ Emirates Listed on: 16 Sep. 2005 (amended on 26 Apr. 2007) Other information:
 Expelled from Albania in 1999.
 QI.S.105.03. Name: 1: NEDAL 2: MAHMOUD 3: SALEH 4: na
 Title: na Designation: na DOB: a) 1 Mar. 1970 b) 26 Mar. 1972 POB: Taiz, Yemen Good quality a.k.a.: a) Nedal Mahmoud N. Saleh b) Salah Nedal Low quality
+84
+
+Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
+Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
+
+946.203
+
 a.k.a.: a) Hitem b) Hasim Nationality: a) Yemeni b) Bosnia and Herzegovina
 citizenship withdrawn in Jul. 2006 Passport no.: Bosnia and Herzegovina passport
 number 3545686 issued in Travnik, Bosnia and Herzegovina, issued on 26 Jul. 2001
@@ -3998,12 +3994,6 @@ QI.S.121.03. Name: 1: IMAM 2: SAMUDRA 3: na 4: na
 Title: na Designation: na DOB: 14 Jan. 1970 POB: Serang, Banten, Indonesia
 Good quality a.k.a.: a) Abdul Azis b) Abdul Aziz ben Sihabudin c) Faiz Yunshar
 Low quality a.k.a.: a) Kudama b) Hendri c) Heri d) Fatih e) Abu Omar Nationality: na Passport no.: na National identification no.: na Address: na Listed on:
-85
-
-946.203
-
-Aussenhandel
-
 9 Sep. 2003 (amended on 23 Dec. 2008) Other information: Reportedly deceased
 in Nov. 2008.
 QI.S.244.08. Name: 1: HILARION 2: DEL ROSARIO 3: SANTOS III 4: na
@@ -4012,6 +4002,12 @@ Sangandaan, Caloocan City, Philippines Good quality a.k.a.: a) Akmad Santos
 b) Ahmed Islam c) Ahmad Islam Santos d) Abu Hamsa e) Hilarion Santos III f) Abu
 Abdullah Santos g) Faisal Santos Low quality a.k.a.: a) Lakay b) Aki c) Aqi Nationality: Filipino Passport no.: Filipino passport number AA780554 National
 identification no.: na Address: a) 50, Purdue Street, Cubao, Quezon City, Philippines b) 17 Camarilla Street, Murphy, Cubao, Quezon City, Philippines (previous
+85
+
+946.203
+
+Aussenhandel
+
 address) c) Barangay Mal-Ong, Anda Pangasinan, Philippines (previous address)
 Listed on: 4 Jun. 2008 Other information: Founder and leader of the Rajah Solaiman Movement (listed under permanent reference number QE.R.128.08.) and linked
 to the Abu Sayyaf Group (listed under permanent reference number QE.A.1.01.).
@@ -4042,13 +4038,6 @@ and Adem Yilmaz (QI.Y.261.08.). Arrested on 4 Sep. 2007 in Medebach, Germany,
 and in detention in Germany since 5 Sep. 2007 (as of Oct. 2008).
 QI.S.270.09 Name: 1: ATILLA 2: SELEK 3: na 4: na
 Title: na Designation: na DOB: 28 Feb. 1985 POB: Ulm, Germany Good quality
-86
-
-Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
-Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
-
-946.203
-
 a.k.a.: na Low quality a.k.a.: Muaz Nationality: German Passport no.: German
 passport number 7020142921 issued in Ulm, Germany , valid until 3 Dec. 2011
 National identification no.: German national identity card number (Bundespersonalausweis Nr.) 702092811, issued in Ulm, Germany, valid until 6 Apr. 2010
@@ -4058,6 +4047,13 @@ of the Islamic Jihad Union (IJU), also known as the Islamic Jihad Group
 (QE.I.119.05.).
 QI.S.128.03. Name: 1: ISMAIL 2: ABDALLAH 3: SBAITAN 4: SHALABI
 Title: na Designation: na DOB: 30 Apr. 1973 POB: Beckum, Germany Good
+86
+
+Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
+Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
+
+946.203
+
 quality a.k.a.: a) Ismain Shalabe, born 30 Apr. 1973 in Beckum b) Ismail Abdallah
 Sbaitan Shalabi, born 30 Apr. 1973 in Beckum Low quality a.k.a.: na Nationality:
 Jordanian of Palestinian origin Passport no.: a) Passport of the Hashemite Kingdom
@@ -4078,7 +4074,6 @@ a.k.a.: na Low quality a.k.a.: a) Joe b) Abu Zufar Nationality: Malaysian Passpo
 Taman Bukit Ampang, Selangor, Malaysia Listed on: 9 Sep. 2003 (amended on
 3 May 2004, 1 Feb. 2008) Other information: In custody since December 2001, as
 of June 2007.
-
 QI.S.235.07. Name: 1: MUHAMMAD 2: ’ABDALLAH 3: SALIH 4: SUGHAYR
 Title: na Designation: na DOB: a) 20 Aug. 1972 b) 10 Aug. 1972 POB:
 Al-Karawiya, Oneiza, Saudi Arabia Good quality a.k.a.: a) Muhammad’ Abdallah
@@ -4090,12 +4085,6 @@ Low quality a.k.a.: a) Abu Bakr b) Abu Abdullah Nationality: Saudi Arabian
 Passport no.: E864131, issued on 30 Dec. 2001 , expired on 6 Nov. 2006 National
 identification no.: na Address: na Listed on: 9 Oct. 2007 (amended on 20 Feb.
 2008) Other information: Involved in the financing of, arms supply to, recruitment
-87
-
-946.203
-
-Aussenhandel
-
 for and otherwise provided assistance to Abu Sayyaf Group (listed under permanent
 reference no. QE.A.1.01.).
 QI.S.35.01. Name: 1: SHEIKH 2: AHMED 3: SALIM 4: SWEDAN
@@ -4108,6 +4097,12 @@ Kenyan passport number A163012 National identification no.: Kenyan identity
 card number 8534714, issued on 14 Nov. 1996 Address: na Listed on: 17 Oct.
 2001 (amended on 2 Jul. 2007, 21 Dec. 2007, 13 Feb. 2009) Other information:
 Believed to have been involved in the attacks on the United States embassies in
+87
+
+946.203
+
+Aussenhandel
+
 Nairobi and Dar es Salaam in Aug. 1998. Reportedly deceased in Pakistan in Jan.
 2009.
 QI.S.123.03. Name: 1: YASSIN 2: SYWAL 3: na 4: na
@@ -4121,7 +4116,6 @@ Good quality a.k.a.: a) Abd al-Muhsin b) Ibrahim Ali Muhammad Abu Bakr
 c) Abdul Rahman d) Abu Anas e) Ibrahim Abubaker Tantouche f) Ibrahim Abubaker Tantoush g) ’Abd al-Muhsi h) ’Abd al-Rahman Low quality a.k.a.: Al-Libi
 Nationality: Libyan Passport no.: Libyan passport number 203037 issued in Tripoli National identification no.: na Address: Ganzour Sayad Mehala Al Far district
 Listed on: 11 Jan. 2002 (amended on 31 Jul. 2006, 4 Oct. 2006) Other information: Affiliated with Afghan Support Committee (ASC) and Revival of Islamic Heritage Society (RIHS).Civil status: divorced (Algerian ex-wife Manuba Bukifa).
-
 QI.T.36.01. Name: 1: YULDASHEV 2: TOHIR 3: na 4: na
 Title: na Designation: na DOB: na POB: na Good quality a.k.a.: Yuldashev,
 Takhir Low quality a.k.a.: na Nationality: na Passport no.: na National identification no.: na Address: na Listed on: 17 Oct. 2001 Other information: Uzbekistan.
@@ -4131,13 +4125,6 @@ Philippines Good quality a.k.a.: a) Calib Trinidad b) Kalib Trinidad Low quality
 a.k.a.: a) Abdul Khalil b) Abdukahlil c) Abu Khalil d) Anis Nationality: Filipino
 Passport no.: na National identification no.: na Address: 3111 Ma. Bautista,
 Punta, Santa Ana, Manila, Philippines Listed on: 4 Jun. 2008 Other information:
-88
-
-Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
-Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
-
-946.203
-
 Distinguishing marks include scars on both legs. Member of the Rajah Solaiman
 Movement (listed under permanent reference number QE.R.128.08.), and associated
 with the Abu Sayyaf Group (listed under permanent reference number QE.A.1.01.)
@@ -4150,6 +4137,14 @@ QI.T.56.01. Name: 1: MOHAMMED 2: TUFAIL 3: na 4: na
 Title: na Designation: na DOB: na POB: na Good quality a.k.a.: a) Tufail, S.M.
 b) Tuffail, Sheik Mohammed Low quality a.k.a.: na Nationality: Pakistani Passport no.: na National identification no.: na Address: na Listed on: 24 Dec. 2001
 Other information: na
+
+88
+
+Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
+Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
+
+946.203
+
 QI.U.48.01. Name: 1: AWEYS 2: DAHIR 3: UBEIDULLAHI 4: na
 Title: na Designation: na DOB: na POB: na Good quality a.k.a.: na Low quality
 a.k.a.: na Nationality: na Passport no.: na National identification no.: na
@@ -4177,12 +4172,6 @@ QI.Y.106.03. Name: 1: ZELIMKHAN 2: AHMEDOVICH 3: YANDARBIEV 4: na
 Title: na Designation: na DOB: 12 Sep. 1952 POB: Village of Vydrikh, Shemonaikhinsk (Verkhubinsk) district Soviet Socialist Republic of Khazakhistan Good
 quality a.k.a.: na Low quality a.k.a.: a) Abdul-Muslimovich b) Hussin Mohamed
 Dli Tamimi Nationality: Russian Passport no.: a) Russian passport 43 No.
-89
-
-946.203
-
-Aussenhandel
-
 1600453 b) Russian Foreign passport number 535884942 c) Russian Foreign passport number 35388849 National identification no.: na Address: formerly Russian
 Federation, Chechen Republic, Grozny, Derzhavina str., 281-59 Listed on: 25 Jun.
 2003 (amended on 25 Jul. 2006) Other information: Killed on 19 Feb. 2004
@@ -4197,6 +4186,12 @@ SSN 156-92-9858 (United States of America) Address: na Listed on: 17 Oct. 2001
 QI.Y.261.08. Name: 1: ADEM 2: YILMAZ 3: na 4: na
 Title: na Designation: na DOB: 4 Nov. 1978 POB: Bayburt, Turkey Good quality
 a.k.a.: na Low quality a.k.a.: Talha Nationality: Turkish Passport no.: Turkish
+89
+
+946.203
+
+Aussenhandel
+
 passport number TR-P 614 166 , issued by the Turkish Consulate General in Frankfurt/M. on 22 Mar. 2006, valid until 15 Sep. 2009. National identification no.: na
 Address: a) In prison in Germany (since Sep. 2007). b) Südliche Ringstrasse 133,
 63225 Langen, Germany (previous address) Listed on: 27 Oct. 2008 Other information: Associated with the Islamic Jihad Union (IJU), also known as the Islamic
@@ -4221,13 +4216,6 @@ Title: na Designation: na DOB: 15 Jul. 1963 POB: Chréa, Algeria Good quality
 a.k.a.: a) Abdullah b) Abdalla c) Smail d) Abu Khaoula e) Abu Cholder f) Nuhr
 Low quality a.k.a.: na Nationality: Algerian Passport no.: na National identification no.: na Address: na Listed on: 3 May 2004 (amended on 12 Apr. 2006, 7 Apr.
 2008) Other information: Member of Le Groupe Salafiste pour La Prédication et le
-90
-
-Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
-Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
-
-946.203
-
 Combat (GSPC), now known as The Organization of Al-Qaida in the Islamic Maghreb (listed under permanent reference number QE.T.14.01.). Reportedly killed in
 northern Mali in 2006.
 QI.Z.223.06. Name: 1: MERAI 2: ZOGHBAI 3: na 4: na
@@ -4240,7 +4228,14 @@ Libyan Arab Jamahiriya f) Muhammed El Besir Low quality a.k.a.: a) F’raji di
 Singapore b) F’raji il Libico c) Farag d) Fredj, born 13 Nov. 1960 in Libyan Arab
 Jamahiriya Nationality: na Passport no.: na National identification no.: na
 Address: a) via Bordighera n. 34, Milan, Italy, (last known address) b) Senis, Oristano, Sardinia, Italy Listed on: 2 Aug. 2006 (amended on 3 Jun. 2009) Other information: He is subject to Tribunale di Milano Custody Order n. 36601/2001
-R.G.N.R. of 17 May 2005 – 7464/2001 R.G.GIP. Sentenced to 6 years of imprisonment for his involvement with an Al-Qaida-associated cell that forged documents,
+R.G.N.R. of 17 May 2005 – 7464/2001 R.G.GIP. Sentenced to 6 years of imprison90
+
+Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
+Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
+
+946.203
+
+ment for his involvement with an Al-Qaida-associated cell that forged documents,
 recruited and sent fighters to Iraq. Fugitive as at Apr. 2009.
 QI.Z.187.05. Name: 1: ZULKARNAEN 2: na 3: na 4: na
 Title: na Designation: na DOB: 1963 POB: Gebang village, Masaran, Sragen,
@@ -4256,12 +4251,6 @@ QE.A.69.02. Name: AFGHAN SUPPORT COMMITTEE (ASC)
 A.k.a.: a) Lajnat ul Masa Eidatul Afghaniab b) Jamiat Ayat-ur-Rhas al Islamiac
 c) Jamiat Ihya ul Turath al Islamia d) Ahya ul Turas F.k.a.: na Address: a) Headquarters – G.T. Road (probably Grand Trunk Road), near Pushtoon Garhi Pabbi,
 Peshawar, Pakistan b) Cheprahar Hadda, Mia Omar Sabaqah School, Jalabad, Afghanistan Listed on: 11 Jan. 2002 Other information: na
-91
-
-946.203
-
-Aussenhandel
-
 QE.A.121.05. Name: AL-AKHTAR TRUST INTERNATIONAL
 A.k.a.: a) Al Akhtar Trust b) Al-Akhtar Medical Centre c) Akhtarabad Medical
 Camp d) Pakistan Relief Foundation e) Pakistani Relief Foundation f) Azmat-ePakistan Trust g) Azmat Pakistan Trust F.k.a.: na Address: a) ST-1/A, Gulsahn-eIqbal, Block 2, Karachi, 25300, Pakistan b) Gulistan-e-Jauhar, Block 12, Karachi,
@@ -4278,6 +4267,12 @@ QE.A.26.01. Name: AL-BARAKAAT WIRING SERVICE
 A.k.a.: na F.k.a.: na Address: 2940 Pillsbury Avenue, Suite 4, Minneapolis, Minnesota 55408 Listed on: 9 Nov. 2001 Other information: na
 QE.A.23.01. Name: AL BARAKA EXCHANGE L.L.C.
 A.k.a.: na F.k.a.: na Address: a) P.O. BOX 3313 Deira Dubai, United Arab Emirates b) P.O. Box 20066, Dubai, United Arab Emirates Listed on: 9 Nov. 2001
+91
+
+946.203
+
+Aussenhandel
+
 (amended on 23 Mar. 2009) Other information: Reported to be owned or controlled by Ali Ahmed Nur Jim’Ale (QI.J.41.01).
 QE.A.27.01. Name: AL-BARAKAT BANK OF SOMALIA (BSS)
 A.k.a.: Barakat Bank Of Somalia F.k.a.: na Address: a) Mogadishu, Somalia
@@ -4285,7 +4280,6 @@ b) Bossaso, Somalia Listed on: 9 Nov. 2001 Other information: na
 QE.A.28.01. Name: AL-BARAKAT FINANCE GROUP
 A.k.a.: na F.k.a.: na Address: a) Dubai, United Arab Emirates b) Mogadishu,
 Somalia Listed on: 9 Nov. 2001 Other information: na
-
 QE.A.29.01. Name: AL-BARAKAT FINANCIAL HOLDING CO.
 A.k.a.: na F.k.a.: na Address: a) Dubai, United Arab Emirates b) Mogadishu,
 Somalia Listed on: 9 Nov. 2001 Other information: na
@@ -4297,14 +4291,6 @@ Other information: na
 QE.A.31.01. Name: AL-BARAKAT GROUP OF COMPANIES SOMALIA
 LIMITED
 A.k.a.: Al-Barakat Financial Company F.k.a.: na Address: a) P.O. Box 3313,
-
-92
-
-Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
-Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
-
-946.203
-
 Dubai, United Arab Emirates b) Mogadishu, Somalia Listed on: 9 Nov. 2001
 (amended on 25 Jul. 2006) Other information: na
 QE.A.32.01. Name: AL-BARAKAT INTERNATIONAL
@@ -4329,6 +4315,13 @@ the name of «Citizens’ Association for Support and Prevention of lies – Fur
 26 Sep. 1997. Al Furqan ceased its work by decision of the Ministry of Justice of the
 Bosnia and Herzegovina Federation (decision number 03-054-286/97 dated 8 Nov.
 2002). Al Furqan was no longer in existence as at Dec. 2008.
+92
+
+Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
+Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
+
+946.203
+
 QE.A.16.01. Name: AL-HAMATI SWEETS BAKERIES
 A.k.a.: na F.k.a.: na Address: Al-Mukallah, Hadhramawt Governorate, Yemen
 Listed on: 17 Oct. 2001 Other information: na
@@ -4343,12 +4336,6 @@ A.k.a.: a) Al Haramain Al Masjed Al Aqsa b) Al Haramayn Al Masjid Al Aqsa
 c) Al-Haramayn and Al Masjid Al Aqsa Charitable Foundation d) Al Harammein Al
 Masjed Al-Aqsa Charity Foundation F.k.a.: na Address: a) Branch Address: 2A
 Hasiba Brankovica, Sarajevo, Bosnia and Herzegovina b) 14 Bihacka Street, Sarajevo, Bosnia and Herzegovina c) 64 Potur mahala Street, Travnik, Bosnia and Herzegovina d) Zenica, Bosnia and Herzegovina Listed on: 28 Jun. 2004 (amended on
-93
-
-946.203
-
-Aussenhandel
-
 26 Nov. 2004, 16 Sep. 2008, 24 Mar. 2009) Other information: Used to be officially registered in Bosnia and Herzegovina under registry number 24. Al-Haramain
 & Al Masjed Al-Aqsa Charity Foundation ceased its work by decision of the Ministry of Justice of the Bosnia and Herzegovina Federation (decision on cessation of
 operation number 03-05-2-203/04). It was no longer in existence as at Dec. 2008. Its
@@ -4371,6 +4358,13 @@ QE.A.116.04. Name: AL-HARAMAIN FOUNDATION (UNION OF THE
 COMOROS)
 A.k.a.: na F.k.a.: na Address: B/P: 1652 Moroni, Union of the Comoros Listed on:
 28 Sep. 2004 Other information: na
+
+93
+
+946.203
+
+Aussenhandel
+
 QE.A.117.04. Name: AL-HARAMAIN FOUNDATION (UNITED STATES OF
 AMERICA)
 A.k.a.: na F.k.a.: na Address: a) 1257 Siskiyou Blvd., Ashland, OR 97520, United
@@ -4387,13 +4381,6 @@ under permanent reference number QI.A.104.03.) and Safet Durguti (listed under
 permanent reference number QI.D.153.03.).
 QE.A.72.02. Name: AL-HARAMAIN ISLAMIC FOUNDATION
 A.k.a.: na F.k.a.: na Address: Somalia Listed on: 13 Mar. 2002 Other information: na
-94
-
-Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
-Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
-
-946.203
-
 QE.A.114.04. Name: AL-HARAMAIN: THE NETHERLANDS BRANCH
 A.k.a.: Stichting Al Haramain Humanitarian Aid F.k.a.: na Address: Jan Hanzenstraat 114, 1053SV, Amsterdam, The Netherlands Listed on: 6 Jul. 2004 Other
 information: na
@@ -4420,6 +4407,12 @@ Holy Places f) The World Islamic Front for Jihad Against Jews and Crusaders
 g) Usama Bin Laden Network h) Usama Bin Laden Organization i) Al Qa’ida j)
 Islamic Army F.k.a.: na Address: na Listed on: 6 Oct. 2001 (amended on 5 Mar.
 2009) Other information: na
+94
+
+Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
+Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
+
+946.203
 
 QE.J.115.04. Name: AL-QAIDA IN IRAQ
 A.k.a.: a) AQI b) al-Tawhid c) the Monotheism and Jihad Group d) Qaida of the
@@ -4431,13 +4424,7 @@ Qa’idat al Jihad/Bilad al Raafidaini k) Jama’at Al-Tawhid Wa’al-Jihad l) J
 m) Islamic State of Iraq n) ISI o) al-Zarqawi network F.k.a.: na Address: na Listed
 on: 18 Oct. 2004 (amended on 2 Dec. 2004, 5 Mar. 2009) Other information: na
 QE.A.5.01. Name: AL RASHID TRUST
-A.k.a.: a) Al-Rasheed Trust b) Al Rasheed Trust c) Al-Rashid Trust d) Aid Organi95
-
-946.203
-
-Aussenhandel
-
-zation of the Ulema, Pakistan e) Al Amin Welfare Trust f) Al Amin Trust g) Al
+A.k.a.: a) Al-Rasheed Trust b) Al Rasheed Trust c) Al-Rashid Trust d) Aid Organization of the Ulema, Pakistan e) Al Amin Welfare Trust f) Al Amin Trust g) Al
 Ameen Trust h) Al-Ameen Trust i) Al Madina Trust j) Al-Madina Trust F.k.a.: na
 Address: a) Kitas Ghar, Nazimabad 4, Dahgel-Iftah, Karachi, Pakistan b) Jamia
 Maajid, Sulalman Park, Melgium Pura, Lahore, Pakistan c) Office Dha’rbi-M’unin,
@@ -4468,6 +4455,13 @@ A.k.a.: na F.k.a.: na Address: a) P.O. Box 8089, Al-Hasabah, Sanaa, Yemen b) By
 The Shrine Next To The Gas Station, Jamal Street, Ta’iz, Yemen c) Al- Arudh
 Square, Khur Maksar, Aden, Yemen d) Al-Nasr Street, Doha, Qatar Listed on:
 17 Oct. 2001 Other information: na
+
+95
+
+946.203
+
+Aussenhandel
+
 QE.A.98.03. Name: ANSAR AL-ISLAM
 A.k.a.: a) Devotees of Islam b) Jund al-Islam c) Soldiers of Islam d) Kurdistan
 Supporters of Islam e) Supporters of Islam in Kurdistan f) Followers of Islam in
@@ -4477,14 +4471,6 @@ Ansar al-Sunna k) Ansar al-Sunna F.k.a.: na Address: na Listed on: 24 Feb. 2003
 Northern Iraq.
 QE.A.6.01. Name: ARMED ISLAMIC GROUP
 A.k.a.: a) Al Jamm’ah Al-Islamiah Al- Musallah b) GIA c) Groupement Islamique
-
-96
-
-Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
-Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
-
-946.203
-
 Armé F.k.a.: na Address: Algeria Listed on: 6 Oct. 2001 (amended on 7 Apr.
 2008) Other information: na
 QE.A.63.01. Name: ASAT TRUST REG.
@@ -4515,6 +4501,14 @@ b) Mogadishu, Somalia Listed on: 9 Nov. 2001 Other information: na
 QE.B.38.01. Name: BARAKAAT INTERNATIONAL
 A.k.a.: na F.k.a.: na Address: Hallbybacken 15, 70 Spanga, Sweden Listed on:
 9 Nov. 2001 Other information: na
+
+96
+
+Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
+Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
+
+946.203
+
 QE.B.39.01. Name: BARAKAAT INTERNATIONAL FOUNDATION
 A.k.a.: na F.k.a.: na Address: a) Box 4036, Spanga, Stockholm, Sweden b) Rinkebytorget 1, 04 Spanga, Sweden Listed on: 9 Nov. 2001 Other information: na
 QE.B.40.01. Name: BARAKAAT INTERNATIONAL, INC.
@@ -4522,15 +4516,7 @@ A.k.a.: na F.k.a.: na Address: 1929 South 5th Street, Suite 205, Minneapolis,
 Minnesota, United States of America Listed on: 9 Nov. 2001 Other information:
 na
 QE.B.41.01. Name: BARAKAAT NORTH AMERICA, INC.
-A.k.a.: na F.k.a.: na Address: a) 925 Washington Street, Dorchester, Massachu-
-
-97
-
-946.203
-
-Aussenhandel
-
-setts, United States of America b) 2019 Bank Street, Ottawa, Ontario, Canada
+A.k.a.: na F.k.a.: na Address: a) 925 Washington Street, Dorchester, Massachusetts, United States of America b) 2019 Bank Street, Ottawa, Ontario, Canada
 Listed on: 9 Nov. 2001 Other information: na
 QE.B.42.01. Name: BARAKAAT RED SEA TELECOMMUNICATIONS
 A.k.a.: na F.k.a.: na Address: a) Bossaso, Somalia b) Nakhiil, Somalia c) Huruuse,
@@ -4562,6 +4548,12 @@ QE.B.51.01. Name: BARAKAT POST EXPRESS (BPE)
 A.k.a.: na F.k.a.: na Address: Mogadishu, Somalia Listed on: 9 Nov. 2001 Other
 information: na
 
+97
+
+946.203
+
+Aussenhandel
+
 QE.B.52.01. Name: BARAKAT REFRESHMENT COMPANY
 A.k.a.: na F.k.a.: na Address: a) Mogadishu, Somalia b) Dubai, United Arab
 Emirates Listed on: 9 Nov. 2001 Other information: na
@@ -4570,14 +4562,6 @@ LIMITED
 A.k.a.: BTELCO F.k.a.: na Address: a) Bakara Market, Dar Salaam Building,
 Mogadishu, Somalia b) Last known address The Netherlands Listed on: 9 Nov.
 2001 Other information: na
-
-98
-
-Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
-Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
-
-946.203
-
 QE.B.56.01. Name: BARAKO TRADING COMPANY, LLC
 A.k.a.: Baraka Trading Company F.k.a.: na Address: P.O. Box 3313, Dubai, United Arab Emirates Listed on: 9 Nov. 2001 (amended on 23 Mar. 2009) Other
 information: Until 23 Mar. 2009 this entity was also listed as Baraka Trading
@@ -4608,6 +4592,14 @@ Oktyabr’skaya, dom. 89, Moscow, Russia 127521 z) P.O. Box 1937, Khartoum,
 Sudan aa) P.O. Box 7600, Jeddah, 21472, Saudi Arabia ab) P.O. Box 10845, Riyadh, 11442 ac) Dushanbe, Tajikistan ad) United Kingdom ae) Afghanistan
 af) Bangladesh ag) Gaza Strip ah) Bosnia and Herzegovina ai) Yemen Listed on:
 21 Nov. 2002 (amended on 24 Jan. 2003) Other information: Employer Identification Number (United States of America): 36-3823186.
+
+98
+
+Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
+Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
+
+946.203
+
 QE.B.94.02. Name: BENEVOLENCE INTERNATIONAL FUND
 A.k.a.: Benevolent International Fund F.k.a.: na Address: a) (Last known address)
 2465 Cawthra Rd., Unit 203, Mississauga, Ontario, L5A 3P2 Canada b) (Last
@@ -4615,13 +4607,6 @@ known address) P.O. Box 1508, Station B, Mississauga, Ontario, L4Y 4G2 Canada
 c) (Last known address) P.O. Box 40015, 75 King Street South, Waterloo, Ontario,
 N2J 4V1 Canada d) (Last known address) 92 King Street, 201, Waterloo, Ontario,
 N2J 1P5 Canada Listed on: 21 Nov. 2002 Other information: na
-
-99
-
-946.203
-
-Aussenhandel
-
 QE.B.95.02. Name: BOSANSKA IDEALNA FUTURA
 A.k.a.: a) BIF-Bosnia b) Bosnian Ideal Future F.k.a.: na Address: a) 16 Hakije
 Mazica Street, 72000 Zenica, Bosnia and Herzegovina b) Sehidska Street, Breza,
@@ -4655,20 +4640,19 @@ Secours Mondial – Kosova h) Fondation Secours Mondial «World Relief» F.k.a.:
 na Address: a) 9935 South 76th Avenue, Unit 1, Bridgeview, Illinois, 60455, United States of America b) P.O. Box 1406, Bridgeview, Illinois, 60455, United States
 of America c) 49 rue du Lazaret, 67100 Strasbourg, France d) Vaatjesstraat, 29,
 2580 Putte, Belgium e) Rue des Bataves 69, 1040 Etterbeek, Brussels, Belgium f)
+99
+
+946.203
+
+Aussenhandel
+
 P.O. Box 6, 1040 Etterbeek 2, Brussels, Belgium g) Mula Mustafe Baseskije Street
 No. 72, Sarajevo, Bosnia and Herzegovina h) Put Mladih Muslimana Street 30/A,
 Sarajevo, Bosnia and Herzegovina i) 64 Potur Mahala Street, Travnik, Bosnia and
 Herzegovina j) Rr. Skenderbeu 76, Lagjja Sefa, Gjakova, Kosovo k) Ylli Morina
 Road, Djakovica, Kosovo l) Rruga e Kavajes, Building No. 3, Apartment No. 61,
 P.O. Box 2892, Tirana, Albania m) House 267 Street No. 54, Sector F – 11/4, Islamabad, Pakistan Listed on: 22 Oct. 2002 (amended on 26 Nov. 2004, 20 Dec. 2005,
-25 Jul. 2006, 24 Mar. 2009) Other information: Other Foreign Locations: Afgha100
-
-Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
-Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
-
-946.203
-
-nistan, Azerbaijan, Bangladesh, Chechnya (Russia), China, Eritrea, Ethiopia, Georgia, India, Ingushetia (Russia), Iraq, Jordan, Lebanon, West Bank and Gaza, Sierra
+25 Jul. 2006, 24 Mar. 2009) Other information: Other Foreign Locations: Afghanistan, Azerbaijan, Bangladesh, Chechnya (Russia), China, Eritrea, Ethiopia, Georgia, India, Ingushetia (Russia), Iraq, Jordan, Lebanon, West Bank and Gaza, Sierra
 Leone, Somalia and Syria. Federal Employer Identification Number (United States
 of America): 36-3804626. V.A.T. Number: BE 454,419,759. Belgian addresses
 incorrect: these are the addresses of Putte et Bruxelles de l’association sans but
@@ -4702,18 +4686,20 @@ Heart Tower Building; 108 Valero Street; Salcedo Village, Makati City; Manila,
 Philippines b) Zamboanga City, Philippines c) Tawi Tawi, Philippines d) Marawi
 City, Philippines e) Basilan, Philippines f) Cotabato City, Philippines Listed on:
 4 Aug. 2006 Other information: na
+
+100
+
+Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
+Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
+
+946.203
+
 QE.I.9.01. Name: ISLAMIC ARMY OF ADEN
 A.k.a.: na F.k.a.: na Address: na Listed on: 6 Oct. 2001 Other information: na
 QE.I.99.03. Name: ISLAMIC INTERNATIONAL BRIGADE (IIB)
 A.k.a.: a) The Islamic Peacekeeping Brigade b) The Islamic Peacekeeping Army c)
 The International Brigade d) Islamic Peacekeeping Battalion e) International Battalion f) Islamic Peacekeeping International Brigade F.k.a.: na Address: na Listed
 on: 4 Mar. 2003 Other information: na
-101
-
-946.203
-
-Aussenhandel
-
 QE.I.119.05. Name: ISLAMIC JIHAD GROUP
 A.k.a.: a) Jama’at al-Jihad b) Libyan Society c) Kazakh Jama’at d) Jamaat Mojahedin e) Jamiyat f) Jamiat al-Jihad al-Islami g) Dzhamaat Modzhakhedov h) Islamic
 Jihad Group of Uzbekistan i) al-Djihad al-Islami j) Zamaat Modzhakhedov
@@ -4747,6 +4733,13 @@ Address: na Listed on: 2 May 2005 (amended on 3 Nov. 2005, 10 Dec. 2008)
 Other information: na
 QE.L.96.03. Name: LASHKAR I JHANGVI (LJ)
 A.k.a.: na F.k.a.: na Address: na Listed on: 3 Feb. 2003 Other information: na
+
+101
+
+946.203
+
+Aussenhandel
+
 QE.L.11.01. Name: LIBYAN ISLAMIC FIGHTING GROUP
 A.k.a.: LIFG F.k.a.: na Address: na Listed on: 6 Oct. 2001 (amended on 5 Mar.
 2009) Other information: na
@@ -4754,13 +4747,6 @@ QE.M.12.01. Name: MAKHTAB AL-KHIDAMAT
 A.k.a.: a) MAK b) Al Kifah F.k.a.: na Address: na Listed on: 6 Oct. 2001 (amended on 5 Mar. 2009) Other information: na
 QE.M.13.01. Name: MAMOUN DARKAZANLI IMPORT-EXPORT COMPANY
 A.k.a.: a) Darkazanli Company b) Darkazanli Export-Import Sonderposten F.k.a.:
-102
-
-Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
-Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
-
-946.203
-
 na Address: Uhlenhorsterweg 34 11 Hamburg, Germany Listed on: 6 Oct. 2001
 Other information: na
 QE.M.122.06. Name: MEADOWBROOK INVESTMENTS LIMITED
@@ -4791,6 +4777,14 @@ Kingdom Listed on: 7 Feb. 2006 Other information: Registration number:
 QE.P.59.01. Name: PARKA TRADING COMPANY
 A.k.a.: na F.k.a.: na Address: P.O. Box 3313, Deira, Dubai, United Arab Emirates
 Listed on: 9 Nov. 2001 Other information: na
+
+102
+
+Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
+Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
+
+946.203
+
 QE.R.21.01. Name: RABITA TRUST
 A.k.a.: na F.k.a.: na Address: a) Room 9a, 2nd Floor, Wahdat Road, Education
 Town, Lahore, Pakistan b) Wares Colony, Lahore, Pakistan Listed on: 17 Oct. 2001
@@ -4798,12 +4792,6 @@ Other information: na
 QE.R.128.08. Name: RAJAH SOLAIMAN MOVEMENT
 A.k.a.: a) Rajah Solaiman Islamic Movement b) Rajah Solaiman Revolutionary Movement F.k.a.: na Address: a) Barangay Mal-Ong, Anda, Pangasinan Province,
 Philippines b) Sitio Dueg, Barangay Maasin, San Clemente, Tarlac Province, Philippines c) Number 50, Purdue Street, Cubao, Quezon City, Philippines Listed on: 4 Jun.
-103
-
-946.203
-
-Aussenhandel
-
 2008 Other information: Had its office at the Fi-Sabilillah Da’awa and Media Foundation Incorporated at number 50, Purdue Street, Cubao, Quezon City, which is also
 the residence of the entity’s founder, Hilarion Del Rosario Santos III (listed under
 permanent reference number QI.S.244.08.). Associated with the Abu Sayyaf Group
@@ -4835,6 +4823,12 @@ Sparkbrook, Birmingham B 111 EX, United Kingdom b) 1011 Stockport Rd, Levenshulm
 Anson Road, London, NW2 6AD, United Kingdom Listed on: 7 Feb. 2006 Other
 information: Website: http://www.sanabel.org.uk. E-mail: info@sanabel.org.uk.
 Charity number: 1083469. Registration number: 3713110
+103
+
+946.203
+
+Aussenhandel
+
 QE.S.125.06. Name: SARA PROPERTIES LIMITED
 A.k.a.: Sara Properties F.k.a.: na Address: a) 104 Smithdown Road, Liverpool,
 Merseyside L7 4JQ, United Kingdom b) 2a Hartington Road, Liverpool L8 OSG,
@@ -4844,13 +4838,6 @@ QE.S.61.01. Name: SOMALI INTERNATIONAL RELIEF ORGANIZATION
 A.k.a.: na F.k.a.: na Address: 1806 Riverside Avenue, 2nd Floor, Minneapolis,
 Minnesota, United States of America Listed on: 9 Nov. 2001 Other information:
 na
-104
-
-Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
-Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
-
-946.203
-
 QE.S.62.01. Name: SOMALI INTERNET COMPANY
 A.k.a.: na F.k.a.: na Address: Mogadishu, Somalia Listed on: 9 Nov. 2001 Other
 information: na
@@ -4880,6 +4867,13 @@ information: Estimated in Nov. 2007 to comprise approx. 700 members regrouped
 in cells in Algeria and northern Mali. Its Emir is Abdelmalek Droukdel (listed under
 permanent reference number QI.D.232.07.).
 
+104
+
+Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
+Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
+
+946.203
+
 QE.T.90.02. Name: TUNISIAN COMBATANT GROUP
 A.k.a.: a) Groupe Combattant Tunisien b) Groupe Islamiste Combattant Tunisien
 c) GICT F.k.a.: na Address: na Listed on: 10 Oct. 2002 (amended on 26 Nov.
@@ -4889,12 +4883,6 @@ A.k.a.: na F.k.a.: na Address: a) Street 13, Wazir Akbar Khan, Kabul, Afghanista
 b) Pakistan Listed on: 24 Dec. 2001 Other information: na
 QE.W.15.01. Name: WAFA HUMANITARIAN ORGANIZATION
 A.k.a.: a) Al Wafa b) Al Wafa Organization c) Wafa Al-Igatha Al-Islamia F.k.a.:
-105
-
-946.203
-
-Aussenhandel
-
 na Address: a) Jordan House No. 125, Street 54, Phase II Hayatabad, Peshawar,
 Pakistan b) Saudi Arabia c) Kuwait d) United Arab Emirates Listed on: 6 Oct. 2001
 Other information: na
@@ -4911,24 +4899,17 @@ QE.Y.67.01. Name: YOUSSEF M. NADA & CO. GESELLSCHAFT M.B.H.
 A.k.a.: na F.k.a.: na Address: Kaertner Ring 2/2/5/22, 1010 Vienna, Austria Listed
 on: 9 Nov. 2001 (amended on 26 Nov. 2004) Other information: Company dissolved in October 2002, deleted from Company Registry as of November 2002. Premises vacated November 2002.
 
-106
-
-Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
-Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
+105
 
 946.203
+
+Aussenhandel
 
 Anhang 329
 
 29
 
+106
+
 Eingefügt durch Ziff. II Abs. 2 der V vom 11. April 2001 (AS 2001 1353). Aufgehoben
 durch Ziff. III Abs. 1 der V vom 1. Mai 2002 (AS 2002 1646).
-
-107
-
-946.203
-
-108
-
-Aussenhandel
