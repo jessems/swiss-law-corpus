@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protocollo di Cartagena del 29 gennaio 2000 sulla biosicurezza relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2008-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20080623/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20080623-it-pdf-a.pdf"
+version: "2009-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20091002/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20091002-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 4 marzo 20022
 Ratificato tramite strumenti depositati dalla Svizzera il 26 marzo 2003
 Entrato in vigore per la Svizzera l’11 settembre 2003
 
-(Stato 25 giugno 2008)
+(Stato 2 ottobre 2009)
 
 Le Parti al presente Protocollo,
 essendo Parti alla Convenzione del 5 giugno 19923 sulla diversità biologica, qui di
@@ -1368,7 +1368,7 @@ all’interno dell’ambiente stesso.
 
 Protezione della natura e del paesaggio
 
-Campo d’applicazione il 25 giugno 20084
+Campo d’applicazione il 2 ottobre 20094
 Stati partecipanti
 
 Ratifica
@@ -1390,18 +1390,22 @@ Belize
 Benin
 Bhutan
 Bolivia
+Bosnia ed Erzegovina
 Botswana
 Brasile
 Bulgaria
 Burkina Faso
+Burundi
 Cambogia
 Camerun
 Capo Verde
 Ceca, Repubblica
+Centrafricana, Repubblica
 Ciad
 Cinaa
 Cipro
 Colombia
+Comore
 Comunità europea
 (CE/UE/CEE)*
 Congo (Brazzaville)
@@ -1410,10 +1414,6 @@ Corea (Nord)
 Corea (Sud)
 Costa Rica
 Croazia
-Cuba
-Danimarcab
-Dominica
-Dominicana, Repubblica
 
 8 febbraio
 5 agosto
@@ -1431,18 +1431,22 @@ Dominicana, Repubblica
 2 marzo
 26 agosto
 22 aprile
+1° ottobre
 11 giugno
 24 novembre
 13 ottobre
 4 agosto
+2 ottobre
 17 settembre
 20 febbraio
 1° novembre
 8 ottobre
+18 novembre
 1° novembre
 8 giugno
 5 dicembre
 20 maggio
+25 marzo
 27 agosto
 
 2005 A
@@ -1461,18 +1465,22 @@ Dominicana, Repubblica
 2005
 2002 A
 2002
+2009 A
 2002
 2003 A
 2000
 2003
+2008 A
 2003 A
 2003
 2005 A
 2001
+2008
 2006
 2005
 2003 A
 2003
+2009 A
 2002
 
 9 maggio
@@ -1491,18 +1499,22 @@ Dominicana, Repubblica
 31 maggio
 11 settembre
 11 settembre
+30 dicembre
 11 settembre
 22 febbraio
 11 settembre
 2 novembre
+31 dicembre
 16 dicembre
 11 settembre
 30 gennaio
 11 settembre
+16 febbraio
 30 gennaio
 6 settembre
 4 marzo
 11 settembre
+23 giugno
 11 settembre
 
 2005
@@ -1521,10 +1533,12 @@ Dominicana, Repubblica
 2005
 2003
 2003
+2009
 2003
 2004
 2003
 2003
+2008
 2003
 2003
 2006
@@ -1535,10 +1549,6 @@ Dominicana, Repubblica
 3 ottobre
 6 febbraio
 29 agosto
-17 settembre
-27 agosto
-13 luglio
-20 giugno
 
 2006
 2005 A
@@ -1546,10 +1556,6 @@ Dominicana, Repubblica
 2007
 2007
 2002
-2002
-2002
-2004 A
-2006 A
 
 11 ottobre
 21 giugno
@@ -1557,10 +1563,6 @@ Dominicana, Repubblica
 1° gennaio
 7 maggio
 11 settembre
-11 settembre
-11 settembre
-11 ottobre
-18 settembre
 
 2006
 2005
@@ -1568,10 +1570,6 @@ Dominicana, Repubblica
 2008
 2007
 2003
-2003
-2003
-2004
-2006
 
 4
 
@@ -1579,13 +1577,15 @@ Dominicana, Repubblica
 
 Entrata in vigore
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
+2009
 2007
 2005
 2004
 2003
+2009
 2003
 
 0.451.431
@@ -1597,6 +1597,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Cuba
+Danimarcab
+Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -1609,6 +1613,7 @@ Finlandia
 Francia
 Gabon
 Gambia
+Georgia
 Germania
 Ghana
 Giappone
@@ -1619,12 +1624,14 @@ Grenada
 Guatemala
 Guinea
 Guyana
+Honduras
 India
 Indonesia
 Iran
 Irlanda
 Isole Marshall
 Italia
+Kazakistan
 Kenya
 Kirghizistan
 Kiribati
@@ -1635,14 +1642,11 @@ Liberia
 Libia
 Lituania
 Lussemburgo
-Macedonia
-Madagascar
-Malaysia
-Maldive
-Mali
-Malta
-Mauritania
 
+17 settembre
+27 agosto
+13 luglio
+20 giugno
 30 gennaio
 23 dicembre
 26 settembre
@@ -1655,6 +1659,7 @@ Mauritania
 7 aprile
 2 maggio
 9 giugno
+4 novembre
 20 novembre
 30 maggio
 21 novembre
@@ -1665,12 +1670,14 @@ Mauritania
 28 ottobre
 11 dicembre
 18 marzo
+18 novembre
 17 gennaio
 3 dicembre
 20 novembre
 14 novembre
 27 gennaio
 24 marzo
+8 settembre
 24 gennaio
 5 ottobre
 20 aprile
@@ -1681,16 +1688,13 @@ Mauritania
 14 giugno
 7 novembre
 28 agosto
-14 giugno
-24 novembre
-9 settembre
-3 settembre
-28 agosto
-5 gennaio
-22 luglio
 
 Entrata in vigore
 
+2002
+2002
+2004 A
+2006 A
 2003
 2003
 2003
@@ -1703,6 +1707,7 @@ Entrata in vigore
 2003
 2007 A
 2004
+2008 A
 2003
 2003 A
 2003 A
@@ -1713,12 +1718,14 @@ Entrata in vigore
 2004 A
 2007
 2008 A
+2008
 2003
 2004
 2003
 2003
 2003 A
 2004
+2008 A
 2002
 2005 A
 2004
@@ -1729,14 +1736,11 @@ Entrata in vigore
 2005 A
 2003
 2002
-2005
-2003
-2003
-2002 A
-2002
-2007 A
-2005 A
 
+11 settembre
+11 settembre
+11 ottobre
+18 settembre
 11 settembre
 22 marzo
 25 dicembre
@@ -1749,6 +1753,7 @@ Entrata in vigore
 11 settembre
 31 luglio
 7 settembre
+2 febbraio
 18 febbraio
 11 settembre
 19 febbraio
@@ -1759,12 +1764,14 @@ Entrata in vigore
 26 gennaio
 10 marzo
 16 giugno
+16 febbraio
 11 settembre
 3 marzo
 18 febbraio
 12 febbraio
 11 settembre
 22 giugno
+7 dicembre
 11 settembre
 3 gennaio
 19 luglio
@@ -1775,15 +1782,12 @@ Entrata in vigore
 12 settembre
 5 febbraio
 11 settembre
-12 settembre
-22 febbraio
-2 dicembre
-11 settembre
-11 settembre
-5 aprile
-20 ottobre
 
 2003
+2003
+2004
+2006
+2003
 2004
 2003
 2005
@@ -1795,6 +1799,7 @@ Entrata in vigore
 2003
 2007
 2004
+2009
 2004
 2003
 2004
@@ -1805,12 +1810,14 @@ Entrata in vigore
 2005
 2008
 2008
+2009
 2003
 2005
 2004
 2004
 2003
 2004
+2008
 2003
 2006
 2004
@@ -1821,13 +1828,6 @@ Entrata in vigore
 2005
 2004
 2003
-2005
-2004
-2003
-2003
-2003
-2007
-2005
 27
 
 0.451.431
@@ -1839,6 +1839,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Macedonia
+Madagascar
+Malaysia
+Maldive
+Mali
+Malta
+Mauritania
 Maurizio
 Messico
 Moldova
@@ -1856,6 +1863,7 @@ Norvegia
 Nuova Zelandac
 Oman
 Paesi Bassi
+Pakistan
 Palau
 Panama
 Papua Nuova Guinea
@@ -1875,16 +1883,15 @@ Samoa
 Seicelle
 Senegal
 Serbia
-Siria*
-Slovacchia
-Slovenia
-Spagna
-Sri Lanka
-Sudafrica
-Sudan
-Suriname
-Svezia
+Siria
 
+14 giugno
+24 novembre
+3 settembre
+3 settembre
+28 agosto
+5 gennaio
+22 luglio
 11 aprile
 27 agosto
 4 marzo
@@ -1902,6 +1909,7 @@ Svezia
 24 febbraio
 11 aprile
 8 gennaio
+2 marzo
 13 giugno
 1° maggio
 14 ottobre
@@ -1922,19 +1930,18 @@ Svezia
 8 ottobre
 8 febbraio
 1° aprile
-24 novembre
-20 novembre
-16 gennaio
-28 aprile
-14 agosto
-13 giugno
-27 marzo
-8 agosto
 
 28
 
 Entrata in vigore
 
+2005
+2003
+2003
+2002 A
+2002
+2007 A
+2005 A
 2002 A
 2002
 2003
@@ -1952,6 +1959,7 @@ Entrata in vigore
 2005
 2003 A
 2002
+2009
 2003
 2002
 2005 A
@@ -1972,15 +1980,14 @@ Entrata in vigore
 2003
 2006 A
 2004 A
-2003
-2002
-2002
-2004
-2003 A
-2005 A
-2008 A
-2002
 
+12 settembre
+22 febbraio
+2 dicembre
+11 settembre
+11 settembre
+5 aprile
+20 ottobre
 11 settembre
 11 settembre
 11 settembre
@@ -1998,6 +2005,7 @@ Entrata in vigore
 25 maggio
 11 settembre
 11 settembre
+31 maggio
 11 settembre
 11 settembre
 12 gennaio
@@ -2018,15 +2026,14 @@ Entrata in vigore
 6 gennaio
 9 maggio
 30 giugno
-22 febbraio
-11 settembre
-11 settembre
-26 luglio
-12 novembre
-11 settembre
-25 giugno
-11 settembre
 
+2005
+2004
+2003
+2003
+2003
+2007
+2005
 2003
 2003
 2003
@@ -2044,6 +2051,7 @@ Entrata in vigore
 2005
 2003
 2003
+2009
 2003
 2003
 2006
@@ -2064,14 +2072,6 @@ Entrata in vigore
 2004
 2006
 2004
-2004
-2003
-2003
-2004
-2003
-2005
-2008
-2003
 
 0.451.431
 
@@ -2082,6 +2082,14 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Slovacchia
+Slovenia
+Spagna
+Sri Lanka
+Sudafrica
+Sudan
+Suriname
+Svezia
 Svizzera
 Swaziland
 Tagikistan
@@ -2092,6 +2100,7 @@ Tonga
 Trinidad e Tobago
 Tunisia
 Turchia
+Turkmenistan
 Ucraina
 Uganda
 Ungheria
@@ -2101,6 +2110,14 @@ Yemen
 Zambia
 Zimbabwe
 
+24 novembre
+20 novembre
+16 gennaio
+28 aprile
+14 agosto
+13 giugno
+27 marzo
+8 agosto
 26 marzo
 13 gennaio
 12 febbraio
@@ -2111,6 +2128,7 @@ Zimbabwe
 5 ottobre
 22 gennaio
 24 ottobre
+21 agosto
 6 dicembre
 30 novembre
 13 gennaio
@@ -2122,6 +2140,14 @@ Zimbabwe
 
 Entrata in vigore
 
+2003
+2002
+2002
+2004
+2003 A
+2005 A
+2008 A
+2002
 2002
 2006 A
 2004 A
@@ -2132,6 +2158,7 @@ Entrata in vigore
 2000 A
 2003
 2003
+2008 A
 2002 A
 2001
 2004
@@ -2141,6 +2168,14 @@ Entrata in vigore
 2004 A
 2005
 
+22 febbraio
+11 settembre
+11 settembre
+26 luglio
+12 novembre
+11 settembre
+25 giugno
+11 settembre
 11 settembre
 13 aprile
 12 maggio
@@ -2151,6 +2186,7 @@ Entrata in vigore
 11 settembre
 11 settembre
 24 gennaio
+19 novembre
 11 settembre
 11 settembre
 12 aprile
@@ -2160,6 +2196,14 @@ Entrata in vigore
 25 luglio
 26 maggio
 
+2004
+2003
+2003
+2004
+2003
+2005
+2008
+2003
 2003
 2006
 2004
@@ -2170,6 +2214,7 @@ Entrata in vigore
 2003
 2003
 2004
+2008
 2003
 2003
 2004
