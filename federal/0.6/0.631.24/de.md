@@ -4,8 +4,8 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Übereinkommen vom 26. Juni 1990 über die vorübergehende Verwendung (mit Anlagen)"
 lang: "de"
-version: "2007-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20070205/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20070205-de-pdf-a.pdf"
+version: "2009-10-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20091003/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20091003-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 21. September 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Mai 1995
 In Kraft getreten für die Schweiz am 11. August 1995
 
-(Stand am 5. Februar 2007)
+(Stand am 3. Oktober 2009)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens, das im Rahmen des Rates für die
@@ -41,10 +41,7 @@ beträchtliche Vorteile bringen und eine weitgehende Vereinfachung und Harmonisi
 des Rates für die Zusammenarbeit auf dem Gebiete des Zollwesens führen würde,
 entschlossen, die vorübergehende Verwendung durch Vereinfachung und Harmonisierung der Verfahren im Interesse wirtschaftlicher, humanitärer, kultureller, sozialer
 und touristischer Belange zu erleichtern,
-in der Erwägung, dass die Einführung standardisierter Muster der Papiere für die
-vorübergehende Verwendung als internationale Zollpapiere mit internationaler
-Sicherheit zur Erleichterung der Verfahren der vorübergehenden Verwendung in den
-Fällen beiträgt, in denen ein Zollpapier und Sicherheitsleistung erforderlich sind,
+
 AS 1995 4685; BBl 1994 II 1
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
@@ -58,6 +55,10 @@ AS 1995 4683
 
 Zollordnung im Allgemeinen
 
+in der Erwägung, dass die Einführung standardisierter Muster der Papiere für die
+vorübergehende Verwendung als internationale Zollpapiere mit internationaler
+Sicherheit zur Erleichterung der Verfahren der vorübergehenden Verwendung in den
+Fällen beiträgt, in denen ein Zollpapier und Sicherheitsleistung erforderlich sind,
 sind wie folgt übereingekommen:
 
 Kapitel I
@@ -71,8 +72,11 @@ Im Sinne dieses Übereinkommens bedeutet:
 a)
 
 «vorübergehende Verwendung»
-das Zollverfahren, nach dem bestimmte Waren (einschliesslich Beförderungsmittel) unter Aussetzung der Eingangsabgaben und frei von Einfuhrverboten und Einfuhrbeschränkungen wirtschaftlicher Art für einen bestimmten Zweck in ein Zollgebiet verbracht werden dürfen, um innerhalb
-einer bestimmten Frist und, von der normalen Wertminderung der Ware infolge ihrer Verwendung abgesehen, in unverändertem Zustand wieder ausgeführt zu werden;
+das Zollverfahren, nach dem bestimmte Waren (einschliesslich Beförderungsmittel) unter Aussetzung der Eingangsabgaben und frei von Einfuhrverboten
+und Einfuhrbeschränkungen wirtschaftlicher Art für einen bestimmten
+Zweck in ein Zollgebiet verbracht werden dürfen, um innerhalb einer bestimmten Frist und, von der normalen Wertminderung der Ware infolge ihrer
+Verwendung abgesehen, in unverändertem Zustand wieder ausgeführt zu
+werden;
 
 b)
 
@@ -104,14 +108,14 @@ Mitglieder verbindlichen Rechtsvorschriften in Bezug auf die in diesem
 Übereinkommen geregelten Angelegenheiten zu erlassen und gemäss ihren
 internen Verfahrensvorschriften über die Unterzeichnung und die Ratifikation des Übereinkommens oder den Beitritt zu entscheiden;
 
+Vorübergehende Verwendung
+
+0.631.24
+
 f)
 
 «Personen»
 sowohl natürliche als auch juristische Personen, soweit sich aus dem Zusammenhang nichts anderes ergibt;
-
-Vorübergehende Verwendung
-
-0.631.24
 
 g)
 
@@ -134,6 +138,9 @@ Art. 2
 Aufbau der Anlagen
 Art. 3
 Jede Anlage zu diesem Übereinkommen besteht grundsätzlich aus
+
+3
+
 a)
 
 Definitionen der wichtigsten Zollbegriffe, die in dieser Anlage verwendet
@@ -143,15 +150,6 @@ b)
 
 besonderen Bestimmungen für die in der Anlage genannten Waren (einschliesslich Beförderungsmittel).
 
-Kapitel III
-Besondere Bestimmungen
-Dokumente und Sicherheit
-Art. 4
-(1) Wird in einer Anlage nichts anderes bestimmt, so ist jede Vertragspartei berechtigt, für die vorübergehende Verwendung von Waren (einschliesslich Beförderungsmittel) die Vorlage eines Zollpapiers und die Leistung einer Sicherheit zu
-verlangen.
-
-3
-
 SR 0.631.121.2
 
 3
@@ -160,6 +158,12 @@ SR 0.631.121.2
 
 Zollordnung im Allgemeinen
 
+Kapitel III
+Besondere Bestimmungen
+Dokumente und Sicherheit
+Art. 4
+(1) Wird in einer Anlage nichts anderes bestimmt, so ist jede Vertragspartei berechtigt, für die vorübergehende Verwendung von Waren (einschliesslich Beförderungsmittel) die Vorlage eines Zollpapiers und die Leistung einer Sicherheit zu
+verlangen.
 (2) Wird eine Sicherheitsleistung nach Absatz 1 verlangt, so kann Personen, die das
 Verfahren der vorübergehenden Verwendung regelmässig in Anspruch nehmen,
 bewilligt werden, eine globale Sicherheit zu leisten.
@@ -181,6 +185,12 @@ Nämlichkeitssicherung
 Art. 6
 Jede Vertragspartei kann bei der vorübergehenden Verwendung von Waren (einschliesslich Beförderungsmittel) verlangen, dass sich deren Nämlichkeit bei Beendigung der vorübergehenden Verwendung feststellen lässt.
 
+4
+
+Vorübergehende Verwendung
+
+0.631.24
+
 Frist für die Wiederausfuhr
 Art. 7
 (1) In die vorübergehende Verwendung übergeführte Waren (einschliesslich Beförderungsmittel) sind innerhalb einer bestimmten Frist, die für den Zweck der vorübergehenden Verwendung als ausreichend gilt, wiederauszuführen. Diese Frist wird
@@ -188,12 +198,6 @@ in jeder Anlage gesondert bestimmt.
 (2) Die Zollbehörden können entweder eine längere Frist gewähren, als in der
 jeweiligen Anlage vorgesehen ist, oder die ursprüngliche Frist verlängern.
 (3) Können in die vorübergehende Verwendung übergeführte Waren (einschliesslich Beförderungsmittel) wegen einer Beschlagnahme nicht wiederausgeführt werden und ist diese Beschlagnahme nicht von einer Privatperson veranlasst worden, so
-4
-
-Vorübergehende Verwendung
-
-0.631.24
-
 wird der Fristablauf für die Wiederausfuhr für die Dauer der Beschlagnahme gehemmt.
 
 Übertragung der vorübergehenden Verwendung
@@ -219,6 +223,12 @@ Art. 11
 Vorübergehend verwendete Waren (einschliesslich Beförderungsmittel) können über
 eine andere als die Einfuhrzollstelle wiederausgeführt werden.
 
+5
+
+0.631.24
+
+Zollordnung im Allgemeinen
+
 Andere Möglichkeiten der Beendigung
 Art. 12
 Die vorübergehende Verwendung kann mit Zustimmung der zuständigen Behörden
@@ -226,13 +236,6 @@ dadurch beendet werden, dass die Waren (einschliesslich Beförderungsmittel) im
 Hinblick auf ihre spätere Ausfuhr oder sonstige zulässige Bestimmung in Freihäfen
 oder Freizonen verbracht, in Zolllager eingelagert oder in ein Transitverfahren
 übergeführt werden.
-
-5
-
-0.631.24
-
-Zollordnung im Allgemeinen
-
 Art. 13
 Die vorübergehende Verwendung kann durch Überführung der Waren in den freien
 Verkehr beendet werden, falls die Umstände es rechtfertigen und die nationalen
@@ -263,6 +266,12 @@ des Beteiligten die Waren (einschliesslich Beförderungsmittel) je nach der Ents
 (3) Die vorübergehende Verwendung kann ferner auf Antrag des Beteiligten beendet werden, wenn dieser den Zollbehörden nachweist, dass die Waren (einschliesslich Beförderungsmittel) infolge Unfalls oder höherer Gewalt vernichtet oder zerstört oder untergegangen sind. In diesem Fall wird der Begünstigte der
 vorübergehenden Verwendung von der Entrichtung der Eingangsabgaben befreit.
 
+6
+
+Vorübergehende Verwendung
+
+0.631.24
+
 Kapitel IV
 Verschiedene Bestimmungen
 Verringerung der Formalitäten
@@ -271,12 +280,6 @@ Jede Vertragspartei beschränkt die Zollförmlichkeiten, die im Zusammenhang mit
 den in diesem Übereinkommen vorgesehenen Erleichterungen zu erfüllen sind, auf
 ein Mindestmass; sie veröffentlicht so rasch wie möglich alle die Formalitäten
 betreffenden Vorschriften.
-
-6
-
-Vorübergehende Verwendung
-
-0.631.24
 
 Vorherige Bewilligung
 Art. 16
@@ -295,17 +298,17 @@ werden.
 (2) Dieses Übereinkommen hindert die eine Zoll- oder Wirtschaftsunion bildenden
 Vertragsparteien nicht, besondere Bestimmungen für Vorgänge der vorübergehenden Verwendung auf dem Gebiet dieser Union zu erlassen, soweit diese Bestimmungen die Erleichterungen dieses Übereinkommens nicht einschränken.
 
-Verbote und Beschränkungen
-Art. 19
-Dieses Übereinkommen hindert nicht die Anwendung von Verboten und Beschränkungen, die nach nationalen Gesetzen und sonstigen Vorschriften aus anderen als
-wirtschaftlichen Gründen wie zum Beispiel Gründen der öffentlichen Moral oder
-Ordnung, öffentlichen Sicherheit, öffentlichen Hygiene oder Gesundheit, aus veterinärpolizeilichen oder pflanzenschutzrechtlichen Gründen oder zum Schutz gefährdeter Arten frei lebender Tiere und Pflanzen oder von Urheberrechten oder gewerblichem Eigentum auferlegt wurden.
-
 7
 
 0.631.24
 
 Zollordnung im Allgemeinen
+
+Verbote und Beschränkungen
+Art. 19
+Dieses Übereinkommen hindert nicht die Anwendung von Verboten und Beschränkungen, die nach nationalen Gesetzen und sonstigen Vorschriften aus anderen als
+wirtschaftlichen Gründen wie zum Beispiel Gründen der öffentlichen Moral oder
+Ordnung, öffentlichen Sicherheit, öffentlichen Hygiene oder Gesundheit, aus veterinärpolizeilichen oder pflanzenschutzrechtlichen Gründen oder zum Schutz gefährdeter Arten frei lebender Tiere und Pflanzen oder von Urheberrechten oder gewerblichem Eigentum auferlegt wurden.
 
 Zuwiderhandlungen
 Art. 20
@@ -325,6 +328,13 @@ Verwaltungsausschuss
 Art. 22
 (1) Um die Durchführung dieses Übereinkommens, die zu seiner einheitlichen
 Auslegung und Anwendung geeigneten Massnahmen und etwaige Änderungsvorschläge zu prüfen, wird ein Verwaltungsausschuss eingesetzt. Der Verwaltungsausschuss beschliesst über die Einbeziehung neuer Anlagen in dieses Übereinkommen.
+
+8
+
+Vorübergehende Verwendung
+
+0.631.24
+
 (2) Die Vertragsparteien sind Mitglieder des Verwaltungsausschusses. Der Ausschuss kann beschliessen, die zuständigen Verwaltungen der in Artikel 24 bezeichneten Mitglieder, Staaten oder Zollgebiete, die keine Vertragsparteien sind, oder die
 Vertreter internationaler Organisationen an seinen Tagungen als Beobachter teilnehmen zu lassen, wenn Fragen behandelt werden, die sie interessieren.
 (3) Der Rat übernimmt für den Ausschuss die Sekretariatsaufgaben.
@@ -333,13 +343,6 @@ Vertreter internationaler Organisationen an seinen Tagungen als Beobachter teiln
 Vorschläge zur Änderung des Übereinkommens unter Angabe der Gründe sowie
 ihre Wünsche wegen der Aufnahme von Fragen in die Tagesordnung der Ausschusstagungen. Der Rat unterrichtet davon die zuständigen Verwaltungen der Vertragsparteien und der in Artikel 24 bezeichneten Mitglieder, Staaten oder Zollgebiete, die
 keine Vertragsparteien sind.
-
-8
-
-Vorübergehende Verwendung
-
-0.631.24
-
 (6) Der Rat beruft den Ausschuss zu einem vom Ausschuss festgelegten Zeitpunkt
 und auch auf Antrag der zuständigen Verwaltungen von mindestens zwei Vertragsparteien ein. Er übermittelt den zuständigen Verwaltungen der Vertragsparteien und
 der in Artikel 24 bezeichneten Mitglieder, Staaten oder Zollgebiete, die keine Vertragsparteien sind, den Entwurf der Tagesordnung mindestens sechs Wochen vor der
@@ -362,6 +365,12 @@ zustehen, die Vertragsparteien dieses Übereinkommens sind.
 (11) Soweit dieser Artikel keine einschlägigen Bestimmungen enthält, gilt die
 Geschäftsordnung des Rates, es sei denn, dass der Ausschuss etwas anderes beschliesst.
 
+9
+
+0.631.24
+
+Zollordnung im Allgemeinen
+
 Beilegung von Streitigkeiten
 Art. 23
 (1) Streitigkeiten zwischen zwei oder mehreren Vertragsparteien über die Auslegung oder Anwendung dieses Übereinkommens werden nach Möglichkeit durch
@@ -370,12 +379,6 @@ unmittelbare Verhandlungen zwischen diesen Parteien beigelegt.
 werden von den an den Streitigkeiten beteiligten Parteien dem Verwaltungsausschuss vorgelegt, der sie prüft und Empfehlungen für ihre Beilegung erteilt.
 (3) Die streitenden Parteien können im Voraus vereinbaren, die Empfehlungen des
 Verwaltungsausschusses als verbindlich anzunehmen.
-
-9
-
-0.631.24
-
-Zollordnung im Allgemeinen
 
 Unterzeichnung, Ratifikation und Beitritt
 Art. 24
@@ -403,16 +406,6 @@ nennen im Zeitpunkt der Unterzeichnung dieses Übereinkommens ohne Vorbehalt
 der Ratifikation, der Ratifikation oder des Beitritts zu dem Übereinkommen die von
 ihnen angenommenen Anlagen, wobei in jedem Fall die Anlage A und mindestens
 eine weitere Anlage anzunehmen sind. Dem Depositar kann anschliessend die Annahme einer weiteren Anlage oder mehrerer solcher Anlagen notifiziert werden.
-(5) Vertragsparteien, die alle neuen Anlagen annehmen, die der Verwaltungsausschuss in dieses Übereinkommen einzubeziehen beschliesst, notifizieren dies dem
-Depositar nach Absatz 4.
-(6) Die Vertragsparteien notifizieren dem Depositar die Bedingungen für die Anwendung der folgenden Bestimmungen und die aufgrund dieser Bestimmungen
-erforderlichen Auskünfte: Artikel 8 und Artikel 24 Absatz 7 sowie Anlage A Artikel
-2 Absätze 2 und 3 und Anlage E Artikel 4. Sie notifizieren auch jede Änderung bei
-der Anwendung dieser Bestimmungen.
-(7) Nach den Absätzen 1, 2 und 4 kann jede Zoll- oder Wirtschaftsunion Vertragspartei dieses Übereinkommens werden. Die Zoll- oder Wirtschaftsunion unterrichtet
-den Verwahrer über ihre Zuständigkeiten in Bezug auf die durch dieses Übereinkommen erfassten Bereiche. Die Zoll- oder Wirtschaftsunion, die Vertragspartei
-dieses Übereinkommens ist, übt die Rechte in den in ihre Zuständigkeit fallenden
-Bereichen im eigenen Namen aus und erfüllt die Verpflichtungen, die das Übereinkommen ihren Mitgliedern überträgt, die Vertragsparteien dieses Übereinkommens
 
 10
 
@@ -420,6 +413,15 @@ Vorübergehende Verwendung
 
 0.631.24
 
+(5) Vertragsparteien, die alle neuen Anlagen annehmen, die der Verwaltungsausschuss in dieses Übereinkommen einzubeziehen beschliesst, notifizieren dies dem
+Depositar nach Absatz 4.
+(6) Die Vertragsparteien notifizieren dem Depositar die Bedingungen für die Anwendung der folgenden Bestimmungen und die aufgrund dieser Bestimmungen
+erforderlichen Auskünfte: Artikel 8 und Artikel 24 Absatz 7 sowie Anlage A Artikel 2 Absätze 2 und 3 und Anlage E Artikel 4. Sie notifizieren auch jede Änderung
+bei der Anwendung dieser Bestimmungen.
+(7) Nach den Absätzen 1, 2 und 4 kann jede Zoll- oder Wirtschaftsunion Vertragspartei dieses Übereinkommens werden. Die Zoll- oder Wirtschaftsunion unterrichtet
+den Verwahrer über ihre Zuständigkeiten in Bezug auf die durch dieses Übereinkommen erfassten Bereiche. Die Zoll- oder Wirtschaftsunion, die Vertragspartei
+dieses Übereinkommens ist, übt die Rechte in den in ihre Zuständigkeit fallenden
+Bereichen im eigenen Namen aus und erfüllt die Verpflichtungen, die das Übereinkommen ihren Mitgliedern überträgt, die Vertragsparteien dieses Übereinkommens
 sind. In diesen Fällen sind die Mitglieder nicht berechtigt, diese Rechte einschliesslich des Stimmrechts individuell auszuüben.
 
 Depositar
@@ -451,22 +453,30 @@ e)
 notifiziert den Vertragsparteien dieses Übereinkommens, den anderen Unterzeichnern, den Mitgliedern des Rates, die keine Vertragsparteien sind sowie dem Generalsekretär der Vereinten Nationen:
 – die Unterzeichnungen, Ratifikationen, Beitritte und die Annahme von
 Anlagen nach Artikel 24;
-– die neuen Anlagen, die der Verwaltungsausschuss in dieses Übereinkommen einzubeziehen beschliesst;
-– den Tag, an dem dieses Übereinkommen und seine einzelnen Anlagen
-nach Artikel 26 in Kraft treten;
-– den Eingang der Notifikationen nach den Artikeln 24, 29, 30 und 32;
-– den Eingang der Kündigungen nach Artikel 31;
-– die nach Artikel 32 als angenommen geltenden Änderungen und den
-Tag ihres Inkrafttretens.
-
-(3) Bei Meinungsverschiedenheiten zwischen einer Vertragspartei und dem Verwahrer über die Ausübung seiner Tätigkeit wird die Angelegenheit vom Depositar
-oder dieser Partei den anderen Vertragsparteien und den Unterzeichnern oder gegebenenfalls dem Rat zur Kenntnis gebracht.
 
 11
 
 0.631.24
 
 Zollordnung im Allgemeinen
+
+–
+
+die neuen Anlagen, die der Verwaltungsausschuss in dieses Übereinkommen einzubeziehen beschliesst;
+den Tag, an dem dieses Übereinkommen und seine einzelnen Anlagen
+nach Artikel 26 in Kraft treten;
+den Eingang der Notifikationen nach den Artikeln 24, 29, 30 und 32;
+den Eingang der Kündigungen nach Artikel 31;
+die nach Artikel 32 als angenommen geltenden Änderungen und den
+Tag ihres Inkrafttretens.
+
+–
+–
+–
+–
+
+(3) Bei Meinungsverschiedenheiten zwischen einer Vertragspartei und dem Verwahrer über die Ausübung seiner Tätigkeit wird die Angelegenheit vom Depositar
+oder dieser Partei den anderen Vertragsparteien und den Unterzeichnern oder gegebenenfalls dem Rat zur Kenntnis gebracht.
 
 Inkrafttreten
 Art. 26
@@ -486,7 +496,13 @@ Eine Anlage tritt für eine Vertragspartei jedoch erst dann in Kraft, wenn das �
 Ausserkraftsetzung
 Art. 27
 Eine Anlage dieses Übereinkommens, die eine Ausserkraftsetzungsklausel enthält,
-setzt mit ihrem Inkrafttreten die Übereinkommen oder die Bestimmungen der Übereinkommen, die Gegenstand der Ausserkraftsetzungsklausel sind, in den Beziehungen zwischen den Vertragsparteien, die die Anlage angenommen haben und Vertragsparteien der betreffenden Übereinkommen sind, ausser Kraft und tritt an deren
+setzt mit ihrem Inkrafttreten die Übereinkommen oder die Bestimmungen der Übereinkommen, die Gegenstand der Ausserkraftsetzungsklausel sind, in den Beziehun12
+
+Vorübergehende Verwendung
+
+0.631.24
+
+gen zwischen den Vertragsparteien, die die Anlage angenommen haben und Vertragsparteien der betreffenden Übereinkommen sind, ausser Kraft und tritt an deren
 Stelle.
 
 Übereinkommen und Anlagen
@@ -495,11 +511,6 @@ Art. 28
 bedeutet daher jede Bezugnahme auf dieses Übereinkommen auch eine Bezugnahme
 auf diese Anlagen.
 (2) Für die Abstimmung im Verwaltungsausschuss gilt jede Anlage als ein Übereinkommen für sich.
-12
-
-Vorübergehende Verwendung
-
-0.631.24
 
 Vorbehalte
 Art. 29
@@ -523,6 +534,13 @@ Vorbehalt der Ratifikation oder bei Hinterlegung ihrer Ratifikations- oder Beitr
 erklären, dass dieses Übereinkommen auch für alle oder für einzelne Gebiete gilt,
 deren internationale Beziehungen sie wahrnimmt. Diese Notifikation wird drei
 Monate nach ihrem Eingang beim Depositar wirksam. Das Übereinkommen findet
+
+13
+
+0.631.24
+
+Zollordnung im Allgemeinen
+
 jedoch auf die in der Notifikation genannten Gebiete erst dann Anwendung, wenn es
 für die betreffende Vertragspartei in Kraft getreten ist.
 (2) Jede Vertragspartei, die dieses Übereinkommen durch Notifikation nach Absatz
@@ -534,20 +552,12 @@ Art. 31
 (1) Dieses Übereinkommen wird auf unbegrenzte Zeit abgeschlossen. Jede Vertragspartei kann jedoch das Übereinkommen jederzeit nach dem Tag, an dem es
 gemäss Artikel 26 in Kraft getreten ist, kündigen.
 (2) Die Kündigung wird durch Hinterlegung einer Urkunde beim Depositar notifiziert.
-
-13
-
-0.631.24
-
-Zollordnung im Allgemeinen
-
 (3) Die Kündigung wird sechs Monate nach Eingang der Kündigungsurkunde beim
 Depositar wirksam.
 (4) Die Absätze 2 und 3 gelten auch für die Anlagen zu diesem Übereinkommen,
-wobei jede Vertragspartei jederzeit nach dem Tag, an dem die Anlagen nach Artikel
-26 in Kraft getreten sind, die Annahme einer Anlage oder mehrerer Anlagen zurückziehen kann. Zieht eine Vertragspartei die Annahme aller Anlagen zurück, so gilt
-dies als Kündigung des Übereinkommens. Zieht eine Vertragspartei die Annahme
-der Anlage A zurück, so gilt dies ebenfalls als Kündigung des Übereinkommens,
+wobei jede Vertragspartei jederzeit nach dem Tag, an dem die Anlagen nach Artikel 26 in Kraft getreten sind, die Annahme einer Anlage oder mehrerer Anlagen
+zurückziehen kann. Zieht eine Vertragspartei die Annahme aller Anlagen zurück, so
+gilt dies als Kündigung des Übereinkommens. Zieht eine Vertragspartei die Annahme der Anlage A zurück, so gilt dies ebenfalls als Kündigung des Übereinkommens,
 auch wenn sie die anderen Anlagen beibehält.
 
 Verfahren zur Änderung dieses Übereinkommens
@@ -562,6 +572,13 @@ dieses Übereinkommens sind, den Wortlaut jeder auf diese Weise empfohlenen
 Mitteilung der Änderungsempfehlung in Kraft, wenn nicht während dieser Frist eine
 Vertragspartei dem Depositar einen Einwand gegen die Änderungsempfehlung
 notifiziert hat.
+
+14
+
+Vorübergehende Verwendung
+
+0.631.24
+
 (4) Ist dem Depositar ein Einwand gegen die Änderungsempfehlung vor Ablauf der
 in Absatz 3 bezeichneten Frist von zwölf Monaten notifiziert worden, so gilt die
 Änderung als nicht angenommen und bleibt ohne jede Wirkung.
@@ -575,12 +592,6 @@ Beitrittsurkunde in Kraft sind, als von ihr angenommen.
 (2) Nimmt eine Vertragspartei eine Anlage an und legt sie keine Vorbehalte nach
 Artikel 29 ein, so gelten die Änderungen dieser Anlage, die im Zeitpunkt der Notifikation dieser Annahme an den Depositar in Kraft sind, als von dieser Vertragspartei
 angenommen.
-
-14
-
-Vorübergehende Verwendung
-
-0.631.24
 
 Registrierung und verbindlicher Wortlaut
 Art. 34
@@ -718,14 +729,15 @@ Kapitel IV
 Bürgschaft
 Art. 8
 (1) Jeder bürgende Verband verpflichtet sich gegenüber den Zollbehörden der
-Vertragspartei, in deren Gebiet er seinen Sitz hat, zur Entrichtung der Eingangsabgaben und der sonstigen Beträge mit Ausnahme der in Artikel 4 Absatz 4 des Übereinkommens genannten Beträge, die bei Nichterfüllung der für die vorübergehende
-18
+Vertragspartei, in deren Gebiet er seinen Sitz hat, zur Entrichtung der Eingangsabgaben und der sonstigen Beträge mit Ausnahme der in Artikel 4 Absatz 4 des
+Übereinkommens genannten Beträge, die bei Nichterfüllung der für die vorüber18
 
 Vorübergehende Verwendung
 
 0.631.24
 
-Verwendung oder das Transitverfahren geltenden Bedingungen für Waren (einschliesslich Beförderungsmittel) zu zahlen sind, die mit einem vom zuständigen
+gehende Verwendung oder das Transitverfahren geltenden Bedingungen für Waren
+(einschliesslich Beförderungsmittel) zu zahlen sind, die mit einem vom zuständigen
 ausgebenden Verband ausgestellten Zollpapier für die vorübergehende Verwendung
 in dieses Gebiet verbracht werden. Er haftet mit den Personen, die die vorgenannten
 Beträge schulden, solidarisch für die Entrichtung dieser Beträge.
@@ -779,7 +791,8 @@ noch den Nachweis nach Buchstabe a) erbringen, um die Erstattung der hinterlegte
 
 c)
 
-Bei Vertragsparteien, deren Gesetze und sonstige Vorschriften die Hinterlegung oder vorläufige Entrichtung von Eingangsabgaben nicht vorsehen, gelten die nach Buchstabe b) entrichteten Beträge als endgültig vereinnahmt;
+Bei Vertragsparteien, deren Gesetze und sonstige Vorschriften die Hinterlegung oder vorläufige Entrichtung von Eingangsabgaben nicht vorsehen,
+gelten die nach Buchstabe b) entrichteten Beträge als endgültig vereinnahmt;
 sie werden jedoch zurückgezahlt, wenn der Nachweis nach Buchstabe a) innerhalb von drei Monaten vom Tag der Entrichtung an erbracht wird.
 
 (2) Carnet CPD
@@ -802,15 +815,16 @@ einer Frist von höchstens drei Monaten zu hinterlegen oder vorläufig zu entric
 endgültig vereinnahmt. Während dieses Zeitraums kann der bürgende Verband noch den Nachweis nach Buchstabe a) erbringen, um die Erstattung der
 hinterlegten oder entrichteten Beträge zu erwirken.
 
-c)
-
-Bei Vertragsparteien, deren Gesetze und sonstige Vorschriften die Hinterlegung oder vorläufige Entrichtung von Eingangsabgaben nicht vorsehen, gelten die nach Buchstabe b) entrichteten Beträge als endgültig vereinnahmt;
-
 Vorübergehende Verwendung
+
+c)
 
 0.631.24
 
+Bei Vertragsparteien, deren Gesetze und sonstige Vorschriften die Hinterlegung oder vorläufige Entrichtung von Eingangsabgaben nicht vorsehen,
+gelten die nach Buchstabe b) entrichteten Beträge als endgültig vereinnahmt;
 sie werden jedoch zurückgezahlt, wenn der Nachweis nach Buchstabe a) innerhalb eines Jahres vom Tag der Entrichtung an erbracht wird.
+
 Art. 10
 (1) Die Wiederausfuhr der mit einem Zollpapier für die vorübergehende Verwendung eingeführten Waren (einschliesslich Beförderungsmittel) ist durch das ordnungsgemäss ausgefüllte und mit dem Stempel der Zollbehörden des Gebiets der
 vorübergehenden Verwendung versehene Wiederausfuhrblatt (Stammabschnitt)
@@ -837,18 +851,17 @@ Beförderungsmittel) ordnungsgemäss erledigt worden ist.
 Art. 11
 In den Fällen des Artikels 10 Absatz 2 dieser Anlage sind die Zollbehörden berechtigt, für die Erledigung eine Gebühr zu erheben.
 
-Kapitel Vl
-Verschiedene Bestimmungen
-Art. 12
-Die am Amtsplatz der Zollstellen während der Öffnungszeiten erteilten Bescheinigungen in den nach dieser Anlage verwendeten Zollpapieren für die vorübergehende
-Verwendung sind gebührenfrei.
-
 21
 
 0.631.24
 
 Zollordnung im Allgemeinen
 
+Kapitel VI
+Verschiedene Bestimmungen
+Art. 12
+Die am Amtsplatz der Zollstellen während der Öffnungszeiten erteilten Bescheinigungen in den nach dieser Anlage verwendeten Zollpapieren für die vorübergehende
+Verwendung sind gebührenfrei.
 Art. 13
 Bei Vernichtung oder Zerstörung, Verlust oder Diebstahl eines Zollpapiers für die
 vorübergehende Verwendung von Waren (einschliesslich Beförderungsmittel), die
@@ -872,12 +885,6 @@ deren Eingangsabgaben dieser Verband haftet; sie teilen ihm ausserdem die beabsi
 Art. 16
 Im Fall eines Zollvergehens, einer anderen Zuwiderhandlung oder eines Missbrauchs sind die Vertragsparteien ungeachtet der Bestimmungen dieser Anlage
 berechtigt, gegen die Benutzer eines Zollpapiers für die vorübergehende Verwendung die erforderlichen Massnahmen zur Erhebung der zu entrichtenden Eingangsabgaben und sonstigen Beträge und zur Verhängung von Strafen oder Bussen zu
-treffen, die diese Personen verwirkt haben. In diesen Fällen haben die Verbände den
-Zollbehörden ihre Unterstützung zu gewähren.
-Art. 17
-Zollpapiere für die vorübergehende Verwendung oder Teile davon, die in dem
-Gebiet, in das sie eingeführt werden, ausgegeben wurden oder zur Ausgabe in diesem Gebiet bestimmt sind und die einem ausgebenden Verband von einem bürgenden Verband, von einer internationalen Organisation oder von den Zollbehörden
-einer Vertragspartei zugesandt werden, sind von Eingangsabgaben sowie von Ein-
 
 22
 
@@ -885,7 +892,12 @@ Vorübergehende Verwendung
 
 0.631.24
 
-fuhrverboten und Einfuhrbeschränkungen befreit. Entsprechende Erleichterungen
+treffen, die diese Personen verwirkt haben. In diesen Fällen haben die Verbände den
+Zollbehörden ihre Unterstützung zu gewähren.
+Art. 17
+Zollpapiere für die vorübergehende Verwendung oder Teile davon, die in dem
+Gebiet, in das sie eingeführt werden, ausgegeben wurden oder zur Ausgabe in diesem Gebiet bestimmt sind und die einem ausgebenden Verband von einem bürgenden Verband, von einer internationalen Organisation oder von den Zollbehörden
+einer Vertragspartei zugesandt werden, sind von Eingangsabgaben sowie von Einfuhrverboten und Einfuhrbeschränkungen befreit. Entsprechende Erleichterungen
 gelten auch für die Ausfuhr.
 Art. 18
 (1) Die Vertragsparteien können einen Vorbehalt nach Artikel 29 des Übereinkommens in Bezug auf die Anerkennung von Carnets ATA für den Postverkehr einlegen.
@@ -915,14 +927,14 @@ Appendix I to Annex A
 Vordruck des Carnets ATA
 Das Carnet ATA wird in englischer oder französischer Sprache und im Bedarfsfall
 in einer zweiten Sprache gedruckt.
-Die Masse des Carnets ATA sind 396 × 210 mm und die der Trennabschnitte
-297 × 210 mm.
+Die Masse des Carnets ATA sind 396  210 mm und die der Trennabschnitte
+297  210 mm.
 
 Model of ATA carnet
 The ATA carnet shall be printed in English or French and may also be printed in a
 second language.
-The size of the ATA carnet shall be 396 × 210 mm and that of the vouchers
-297 × 210 mm.
+The size of the ATA carnet shall be 396  210 mm and that of the vouchers
+297  210 mm.
 
 24
 
@@ -1056,14 +1068,15 @@ Art. 4
 (1) Die Wiederausfuhrfrist für Waren, die eingeführt werden, um auf Ausstellungen,
 Messen, Kongressen oder ähnlichen Veranstaltungen ausgestellt oder verwendet zu
 werden, beträgt mindestens sechs Monate ab dem Tag der Überführung in die vorübergehende Verwendung.
-(2) Unbeschadet von Absatz 1 lassen die Zollbehörden zu, dass Waren, die auf einer
-späteren Veranstaltung ausgestellt oder verwendet werden sollen, im Gebiet der
+
 27
 
 0.631.24
 
 Zollordnung im Allgemeinen
 
+(2) Unbeschadet von Absatz 1 lassen die Zollbehörden zu, dass Waren, die auf einer
+späteren Veranstaltung ausgestellt oder verwendet werden sollen, im Gebiet der
 vorübergehenden Verwendung verbleiben dürfen, sofern die in den Gesetzen und
 sonstigen Vorschriften dieses Gebietes vorgesehenen Voraussetzungen erfüllt und
 die Waren innerhalb eines Jahres nach dem Tag der Überführung in die vorübergehende Verwendung wiederausgeführt werden.
@@ -1108,15 +1121,17 @@ d
 Drucksachen, Kataloge, Prospekte, Preislisten, Werbeplakate, Kalender
 (auch mit Bildern) und ungerahmte Lichtbilder, die offensichtlich zur Werbung für die ausgestellten ausländischen Waren verwendet werden sollen,
 wenn
-(i) diese Waren unentgeltlich aus dem Ausland geliefert und nur auf der
-Veranstaltung an die Besucher unentgeltlich verteilt werden, und
 
 Vorübergehende Verwendung
 
 0.631.24
 
-(ii) Gesamtwert und Gesamtmenge dieser Waren nach Ansicht der Zollbehörden des Landes der vorübergehenden Verwendung der Art der Veranstaltung, der Zahl ihrer Besucher und dem Ausmass der Beteiligung
-des Ausstellers angemessen sind;
+(i)
+
+diese Waren unentgeltlich aus dem Ausland geliefert und nur auf der
+Veranstaltung an die Besucher unentgeltlich verteilt werden, und
+(ii) Gesamtwert und Gesamtmenge dieser Waren nach Ansicht der Zollbehörden des Landes der vorübergehenden Verwendung der Art der
+Veranstaltung, der Zahl ihrer Besucher und dem Ausmass der Beteiligung des Ausstellers angemessen sind;
 e)
 
 Akten, schriftliche Aufzeichnungen, Formblätter und sonstige Schriftstücke,
@@ -1154,7 +1169,7 @@ SR 0.631.244.56
 
 Zollordnung im Allgemeinen
 
-Anlage B.2.
+Anlage B.2.8
 
 Anlage über Berufsausrüstung
 Kapitel I
@@ -1189,6 +1204,8 @@ Art. 2
 Zur vorübergehenden Verwendung werden nach Artikel 2 des Übereinkommens
 zugelassen:
 
+8
+
 30
 
 a)
@@ -1199,6 +1216,9 @@ b)
 
 Ersatzteile, die zur Instandsetzung von Berufsausrüstung eingeführt werden,
 die bereits nach Buchstabe a) in die vorübergehende Verwendung übergeführt worden ist.
+
+Bereinigt gemäss der vom EFD am 20. Mai 2009 angenommenen Änd., in Kraft getreten
+für die Schweiz am 3. Okt. 2009 (AS 2010 2141).
 
 Vorübergehende Verwendung
 
@@ -1261,11 +1281,11 @@ Die Anhänge dieser Anlage sind Bestandteil dieser Anlage.
 Art. 8
 Diese Anlage setzt mit ihrem Inkrafttreten gemäss Artikel 27 des Übereinkommens
 das Zollabkommen über die vorübergehende Einfuhr von Berufsausrüstung, Brüssel,
-8. Juni 19618, in den Beziehungen zwischen den Vertragsparteien, die diese Anlage
+8. Juni 19619, in den Beziehungen zwischen den Vertragsparteien, die diese Anlage
 angenommen haben und die Vertragsparteien des genannten Zollabkommens sind,
 ausser Kraft und tritt an dessen Stelle.
 
-8
+9
 
 32
 
@@ -1560,6 +1580,8 @@ I. Geräte, die bei Fotoreisen benötigt werden (Aufnahmeapparate aller Art, Kas
 Mannequins usw.).
 J. Für die vorstehenden Zwecke gebaute oder besonders hergerichtete Fahrzeuge,
 wie bewegliche Prüfeinheiten, fahrbare Werkstätten und fahrbare Laboratorien.
+K. Ausrüstungen für das Schaustellergewerbe, vorausgesetzt ihr Betrieb oder ihre
+Wartung erfordert besondere Techniken sowie Fähigkeiten oder Kenntnisse.
 
 37
 
@@ -1658,18 +1680,17 @@ a)
 Umschliessungen mit Inhalt, die leer oder mit Inhalt wiederausgeführt oder
 die leer eingeführt werden, um mit Inhalt wiederausgeführt zu werden;
 
-b)
-
-beladene und unbeladene Behälter sowie Behälterzubehör und Behälterausrüstung, die zusammen mit einem Behälter vorübergehend verwendet werden, um gesondert oder zusammen mit einem anderen Behälter wiederausge-
-
 39
 
 0.631.24
 
 Zollordnung im Allgemeinen
 
-führt zu werden, oder die gesondert vorübergehend eingeführt werden, um
+b)
+
+beladene und unbeladene Behälter sowie Behälterzubehör und Behälterausrüstung, die zusammen mit einem Behälter vorübergehend verwendet werden, um gesondert oder zusammen mit einem anderen Behälter wiederausgeführt zu werden, oder die gesondert vorübergehend eingeführt werden, um
 zusammen mit einem Behälter wiederausgeführt zu werden;
+
 c)
 
 Ersatzteile, die zur Instandsetzung der in die vorübergehende Verwendung
@@ -1722,14 +1743,14 @@ d)
 müssen Muster und Werbefilme einer Person mit Wohnsitz oder Sitz ausserhalb des Gebietes der vorübergehenden Verwendung gehören und dürfen nur
 eingeführt werden, um Ausstellungs- oder Vorführzwecken im Gebiet der
 vorübergehenden Verwendung zu dienen mit dem Ziel, Aufträge für Waren
-einzuholen, die in dieses Gebiet eingeführt werden sollen. Sie dürfen, solange sie sich im Gebiet der vorübergehenden Verwendung befinden, weder
-verkauft noch ihrem normalen Gebrauch – ausser zu Vorführzwecken – zu-
+einzuholen, die in dieses Gebiet eingeführt werden sollen. Sie dürfen, solan-
 
 Vorübergehende Verwendung
 
 0.631.24
 
-geführt noch vermietet oder sonst in irgendeiner Weise entgeltlich verwendet
+ge sie sich im Gebiet der vorübergehenden Verwendung befinden, weder
+verkauft noch ihrem normalen Gebrauch – ausser zu Vorführzwecken – zugeführt noch vermietet oder sonst in irgendeiner Weise entgeltlich verwendet
 werden;
 e)
 
@@ -1783,30 +1804,30 @@ die folgenden Abkommen und Bestimmungen in den Beziehungen zwischen den
 Vertragsparteien, die diese Anlage angenommen haben und Vertragsparteien der
 genannten Abkommen sind, ausser Kraft und tritt an deren Stelle:
 
-9
 10
 11
 12
+13
 
 42
 
 –
 
-Europäisches Abkommen über die Zollbehandlung von Paletten, die im internationalen Verkehr verwendet werden, Genf, 9. Dezember 19609;
+Europäisches Abkommen über die Zollbehandlung von Paletten, die im internationalen Verkehr verwendet werden, Genf, 9. Dezember 196010;
 
 –
 
 Zollabkommen über die vorübergehende Einfuhr von Umschliessungen,
-Brüssel, 6. Oktober 196010;
+Brüssel, 6. Oktober 196011;
 
 –
 
 Artikel 2 bis 11 und Anlagen 1 (Absätze 1 und 2) bis 3 des Zollabkommens
-über Behälter, Genf, 2. Dezember 197211;
+über Behälter, Genf, 2. Dezember 197212;
 
 –
 
-Artikel 3, 5 und 6 (1.b und 2) des Internationalen Abkommens zur Erleichterung der Einfuhr von Handelsmustern und Werbematerial, Genf, 7. November 195212.
+Artikel 3, 5 und 6 (1.b und 2) des Internationalen Abkommens zur Erleichterung der Einfuhr von Handelsmustern und Werbematerial, Genf, 7. November 195213.
 
 SR 0.631.250.12
 SR 0.631.244.53
@@ -1894,6 +1915,8 @@ Art. 1
 Im Sinne dieser Anlage bedeutet
 1.
 
+2.
+
 «Waren, die für ein Herstellungsverfahren eingeführt werden»
 a
 Matrizen, Klischees, Platten, Formen, Zeichnungen, Pläne, Modelle und
@@ -1901,9 +1924,6 @@ Matrizen, Klischees, Platten, Formen, Zeichnungen, Pläne, Modelle und
 b) Geräte zum Messen, Überprüfen oder Überwachen und ähnliche Gegenstände,
 c) Spezialwerkzeuge und Spezialinstrumente,
 die zur Verwendung in einem Herstellungsverfahren eingeführt werden, und
-
-2.
-
 «Austauschproduktionsmittel»
 Instrumente, Apparate und Maschinen, die einem Kunden vom Lieferanten
 oder Instandsetzenden bis zur Lieferung oder Instandsetzung ähnlicher Waren zur Verfügung gestellt werden.
@@ -1920,7 +1940,8 @@ Um die in dieser Anlage genannten Erleichterungen in Anspruch nehmen zu können,
 a)
 
 müssen die für ein Herstellungsverfahren eingeführten Waren im Eigentum
-einer Person stehen, die ihren Sitz ausserhalb des Gebietes der vorübergehenden Verwendung hat, und müssen für eine Person mit Sitz in diesem Gebiet bestimmt sein;
+einer Person stehen, die ihren Sitz ausserhalb des Gebietes der vorübergehenden Verwendung hat, und müssen für eine Person mit Sitz in diesem
+Gebiet bestimmt sein;
 
 45
 
@@ -2038,15 +2059,15 @@ Art. 7
 Die Anhänge dieser Anlage sind Bestandteil dieser Anlage.
 Art. 8
 Diese Anlage setzt mit ihrem Inkrafttreten gemäss Artikel 27 des Übereinkommens
-das Zollabkommen über Betreuungsgut für Seeleute, Brüssel, 1. Dezember 196413,
+das Zollabkommen über Betreuungsgut für Seeleute, Brüssel, 1. Dezember 196414,
 das Zollübereinkommen über die vorübergehende Einfuhr von wissenschaftlichem
-Gerät, Brüssel, 11. Juni 196814, und das Zollübereinkommen über die vorübergehende Einfuhr von pädagogischem Material, Brüssel, 8. Juni 197015, in den Beziehungen zwischen den Vertragsparteien, die diese Anlage angenommen haben und
+Gerät, Brüssel, 11. Juni 196815, und das Zollübereinkommen über die vorübergehende Einfuhr von pädagogischem Material, Brüssel, 8. Juni 197016, in den Beziehungen zwischen den Vertragsparteien, die diese Anlage angenommen haben und
 Vertragsparteien der genannten Zollabkommen sind, ausser Kraft und tritt an deren
 Stelle.
 
-13
 14
 15
+16
 
 SR 0.631.145.273
 SR 0.631.242.011
@@ -2199,14 +2220,7 @@ Studienzwecken usw. vorübergehend aufsucht;
 b)
 
 «persönliche Gebrauchsgegenstände»
-alle neuen oder gebrauchten Gegenstände, die ein Reisender unter Berücksichtigung aller Umstände seiner Reise in angemessenem Umfang zum persönlichen Gebrauch benötigt, jedoch ohne die zu Handelszwecken eingeführten
-Waren.
-Eine
-erläuternde
-Liste
-der
-persönlichen
-Gebrauchsgegenstände ist im Anhang I dieser Anlage enthalten;
+alle neuen oder gebrauchten Gegenstände, die ein Reisender unter Berücksichtigung aller Umstände seiner Reise in angemessenem Umfang zum persönlichen Gebrauch benötigt, jedoch ohne die zu Handelszwecken eingeführten Waren. Eine erläuternde Liste der persönlichen Gebrauchsgegenstände ist im Anhang I dieser Anlage enthalten;
 
 c)
 
@@ -2260,11 +2274,11 @@ Die Anhänge dieser Anlage sind Bestandteil dieser Anlage.
 Art. 7
 Diese Anlage setzt mit ihrem Inkrafttreten nach Artikel 27 des Übereinkommens die
 Artikel 2 und 5 des Abkommens über die Zollerleichterungen im Reiseverkehr, New
-York, 4. Juni 195416, in den Beziehungen zwischen den Vertragsparteien, die diese
+York, 4. Juni 195417, in den Beziehungen zwischen den Vertragsparteien, die diese
 Anlage angenommen haben und Vertragsparteien des genannten Abkommens sind,
 ausser Kraft und tritt an deren Stelle.
 
-16
+17
 
 54
 
@@ -2515,11 +2529,11 @@ Der Anhang dieser Anlage ist Bestandteil dieser Anlage.
 Art. 7
 Diese Anlage setzt mit ihrem Inkrafttreten gemäss Artikel 27 des Übereinkommens
 das Zusatzprotokoll zum Abkommen über die Zollerleichterungen im Reiseverkehr,
-betreffend die Einfuhr von Werbeschriften und Werbematerial für den Fremdenverkehr, New York, 4. Juni 195417, in den Beziehungen zwischen den Vertragsparteien,
+betreffend die Einfuhr von Werbeschriften und Werbematerial für den Fremdenverkehr, New York, 4. Juni 195418, in den Beziehungen zwischen den Vertragsparteien,
 die diese Anlage angenommen haben und Vertragsparteien des genannten Protokolls
 sind, ausser Kraft und tritt an dessen Stelle.
 
-17
+18
 
 SR 0.631.250.211
 
@@ -2723,7 +2737,8 @@ die Beförderung von Personen gegen Entgelt oder die gewerbliche Beförderung vo
 c)
 
 «eigener Gebrauch»
-die Beförderung durch den Beteiligten ausschliesslich zum persönlichen Gebrauch mit Ausnahme der gewerblichen Verwendung;
+die Beförderung durch den Beteiligten ausschliesslich zum persönlichen
+Gebrauch mit Ausnahme der gewerblichen Verwendung;
 
 d)
 
@@ -2757,7 +2772,8 @@ Zur vorübergehenden Verwendung werden nach Artikel 2 des Übereinkommens
 zugelassen:
 a)
 
-Beförderungsmittel zur gewerblichen Verwendung oder zum eigenen Gebrauch;
+Beförderungsmittel zur gewerblichen Verwendung oder zum eigenen
+Gebrauch;
 
 b)
 
@@ -2867,14 +2883,14 @@ einlegen.
 Art. 11
 Diese Anlage setzt mit ihrem Inkrafttreten gemäss Artikel 27 des Übereinkommens
 das Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge,
-New York, 4. Juni 195418, das Zollabkommen über die vorübergehende Einfuhr
-gewerblicher Strassenfahrzeuge, Genf, 18. Mai 195619 und das Zollabkommen über
-die vorübergehende Einfuhr von Wasserfahrzeugen und Luftfahrzeugen zum eigenen Gebrauch, Genf, 18. Mai 195620, in den Beziehungen zwischen den Vertragsparteien, die diese Anlage angenommen haben und Vertragsparteien der genannten
+New York, 4. Juni 195419, das Zollabkommen über die vorübergehende Einfuhr
+gewerblicher Strassenfahrzeuge, Genf, 18. Mai 195620 und das Zollabkommen über
+die vorübergehende Einfuhr von Wasserfahrzeugen und Luftfahrzeugen zum eigenen Gebrauch, Genf, 18. Mai 195621, in den Beziehungen zwischen den Vertragsparteien, die diese Anlage angenommen haben und Vertragsparteien der genannten
 Zollabkommen sind, ausser Kraft und tritt an deren Stelle.
 
-18
 19
 20
+21
 
 68
 
@@ -2939,8 +2955,9 @@ müssen Zugtiere, die zur Nutzung von Grundstücken in der Grenzzone der
 vorübergehenden Verwendung eingesetzt werden, von Bewohnern der gegenüberliegenden Grenzzone eingeführt werden.
 
 Art. 4
-(1) Für die vorübergehende Verwendung der in Artikel 3 Buchstabe b) dieser Anlage genannten Zugtiere und der als Wanderherde oder zum Weiden auf Grundstücken
-in der Grenzzone eingeführten Tiere wird weder die Vorlage eines Zollpapiers noch
+Für die vorübergehende Verwendung der in Artikel 3 Buchstabe b) dieser Anlage
+genannten Zugtiere und der als Wanderherde oder zum Weiden auf Grundstücken in
+der Grenzzone eingeführten Tiere wird weder die Vorlage eines Zollpapiers noch
 eine Sicherheitsleistung verlangt. (2) Jede Vertragspartei kann die vorübergehende
 Verwendung der in Absatz 1 genannten Tiere von der Hinterlegung eines Verzeichnisses und einer schriftlichen Wiederausfuhrverpflichtung abhängig machen.
 Art. 5
@@ -3062,11 +3079,13 @@ Artikel 2 dieser Anlage in Bezug auf die teilweise Befreiung von den Eingangsabg
 
 Zollordnung im Allgemeinen
 
-Geltungsbereich am 5. Februar 200721
+Geltungsbereich am 5. Februar 200722
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+
+Inkrafttreten
 
 Algerien*
 Andorra*
@@ -3110,177 +3129,145 @@ Schweden*
 Schweiz*
 
 8. Mai
-2. September
-9. Januar
-7. Mai
-18. Juni
-11. März
-3. März
-27. August
-18. Juni
-18. Juni
-17. Januar
-
 1998
-1998 B
+2. September 1998 B
+9. Januar
 1992 B
+7. Mai
 1998 B
+18. Juni
 1997
+11. März
 2003 B
+3. März
 2004 B
+27. August
 1993 B
+18. Juni
 1997
+18. Juni
 1997
+17. Januar
 1996 B
 
 8. August
-2. Dezember
-27. November
+1998
+2. Dezember 1998
+27. November 1993
 7. August
-18. September
+1998
+18. September 1997
 11. Juni
+2003
 3. Juni
-27. November
-18. September
-18. September
+2004
+27. November 1993
+18. September 1997
+18. September 1997
 17. April
-
-1998
-1998
-1993
-1998
-1997
-2003
-2004
-1993
-1997
-1997
 1996
 
 18. Juni
+1997
 18. Juni
+1997 B
 18. Juni
+1997
 18. Juni
+1997 B
 15. Februar
+1995 B
 18. Juni
+1997
 18. Juni
+1997
 24. Juni
-1. März
-16. Juli
-11. Mai
-26. Februar
-18. Juni
-8. Oktober
-8. Januar
-7. Juni
-21. April
-5. Juni
-18. Juni
-10. Juni
-29. September
-18. Mai
-12. September
-18. Juni
-26. November
-18. April
-18. Juni
-11. Mai
-
-1997
-1997 B
-1997
-1997 B
-1995 B
-1997
-1997
 1992 B
+1. März
 1999 B
+16. Juli
 1999 B
+11. Mai
 1995
-1998 B
-1997
-2004 B
-2001 B
-1995 B
-2006 B
-2003 B
-1997
-1993
-1994 B
-2004
-1995 B
-1997
-2002 B
-1996 B
-1997 B
-1995
-
-18. September
-18. September
-18. September
-18. September
-15. Mai
-18. September
-18. September
-27. November
-1. Juni
-16. Oktober
-11. August
-26. Mai
-18. September
-8. Januar
-8. April
-7. September
-21. Juli
-5. September
-18. September
-27. November
-29. Dezember
-18. August
-12. Dezember
-18. September
 26. Februar
-18. Juli
-18. September
-11. August
-
+1998 B
+18. Juni
 1997
+8. Oktober
+2004 B
+8. Januar
+2001 B
+7. Juni
+1995 B
+21. April
+2006 B
+5. Juni
+2003 B
+18. Juni
 1997
-1997
-1997
-1995
-1997
-1997
+10. Juni
 1993
-1999
-1999
-1995
-1998
-1997
-2005
-2001
-1995
-2006
-2003
-1997
-1993
-1994
+29. September 1994 B
+18. Mai
 2004
-1995
+12. September 1995 B
+18. Juni
 1997
-2003
-1996
-1997
+26. November 2002 B
+18. April
+1996 B
+18. Juni
+1997 B
+11. Mai
 1995
 
-21
+18. September 1997
+18. September 1997
+18. September 1997
+18. September 1997
+15. Mai
+1995
+18. September 1997
+18. September 1997
+27. November 1993
+1. Juni
+1999
+16. Oktober
+1999
+11. August
+1995
+26. Mai
+1998
+18. September 1997
+8. Januar
+2005
+8. April
+2001
+7. September 1995
+21. Juli
+2006
+5. September 2003
+18. September 1997
+27. November 1993
+29. Dezember 1994
+18. August
+2004
+12. Dezember 1995
+18. September 1997
+26. Februar
+2003
+18. Juli
+1996
+18. September 1997
+11. August
+1995
+
+22
 
 74
 
-Inkrafttreten
-
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.631.24
 
@@ -3290,6 +3277,8 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+
+Inkrafttreten
 
 Simbabwe*
 Slowakei*
@@ -3304,61 +3293,47 @@ Ungarn*
 Vereinigtes Königreich*
 Zypern*
 
-17. November
-22. September
+17. November 1992
+22. September 2000 B
 23. Oktober
+2000 B
 18. Juni
+1997
 18. Mai
+2004 B
 27. August
-24. November
-15. Dezember
+1997 B
+24. November 1999
+15. Dezember 2004
 22. Juni
+2004 B
 31. Januar
+2005
 18. Juni
+1997
 25. Oktober
+2004 B
+
+27. November 1993
+22. Dezember 2000
+23. Januar
+2001
+18. September 1997
+18. August
+2004
+27. November 1997
+24. Februar
+2000
+15. März
+2005
+22. September 2004
+30. April
+2005
+18. September 1997
+25. Januar
+2005
 
 *
-
-Inkrafttreten
-
-1992
-2000 B
-2000 B
-1997
-2004 B
-1997 B
-1999
-2004
-2004 B
-2005
-1997
-2004 B
-
-27. November
-22. Dezember
-23. Januar
-18. September
-18. August
-27. November
-24. Februar
-15. März
-22. September
-30. April
-18. September
-25. Januar
-
-1993
-2000
-2001
-1997
-2004
-1997
-2000
-2005
-2004
-2005
-1997
-2005
 
 Vorbehalte und Erklärungen.
 Der Wortlaut der Vorbehalte gegenüber einzelnen Bestimmungen in den Anlagen kann
@@ -3366,7 +3341,7 @@ bei der Oberzolldirektion, Sektion für internationale Angelegenheiten, 3003 Ber
 eingesehen werden.
 
 Vorbehalte und Erklärungen
-Schweiz22
+Schweiz23
 Die Schweiz hat folgende Anlagen mit Vorbehalten angenommen:
 Anlage A
 Anlage B.1
@@ -3379,7 +3354,7 @@ Anlage B.8
 Anlage B.9
 Anlage C
 Anlage D
-22
+23
 
 über Zollpapiere für die vorübergehende Verwendung (Carnets
 ATA, Carnets CPD).
@@ -3408,18 +3383,17 @@ Art. 1 Abs. 1 Bst. b des BB vom 21. Sept. 1994 (AS 1995 4683).
 Zollordnung im Allgemeinen
 
 Das Übereinkommen gilt für das Fürstentum Liechtenstein, solange dieses durch
-einen Zollanschlussvertrag23 an die Schweizerische Eidgenossenschaft gebunden ist.
+einen Zollanschlussvertrag24 an die Schweizerische Eidgenossenschaft gebunden ist.
 
-Geltungsbereich der Anlagen am 10. April 200624
+Geltungsbereich der Anlagen am 10. April 200625
 
-23
 24
+25
 
 76
 
 SR 0.631.112.514
 Der Geltungsbereich der Anlagen wird in der AS nicht veröffentlicht. Er kann auf der
 Internet Seite der Weltzollorganisation (World Customs Organization)
-http://www.wcoomd.org/ie/fr/Conventions/conventions.html eingesehen oder bei der
-Oberzolldirektion, Sektion für internationale Angelegenheiten, 3003 Bern, bezogen
-werden.
+http://wcoomdpublications.org/ eingesehen oder bei der Oberzolldirektion, Sektion für
+internationale Angelegenheiten, 3003 Bern, bezogen werden.
