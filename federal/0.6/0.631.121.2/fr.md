@@ -4,8 +4,8 @@ sr: "0.631.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1953/42_42_42"
 title: "Convention du 15 décembre 1950 portant création d'un conseil de coopération douanière (avec annexe et protocole)"
 lang: "fr"
-version: "2007-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20070209/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20070209-fr-pdf-a.pdf"
+version: "2009-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20091005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20091005-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 18 juin 19521
 Instrument d’adhésion déposé par la Suisse le 19 décembre 1952
 Entrée en vigueur pour la Suisse le 19 décembre 1952
 
-(Etat le 9 février 2007)
+(Etat le 5
+
+octobre 2009)
 
 Les Gouvernements signataires de la présente Convention,
 Considérant qu’il convient d’assurer à leurs régimes douaniers le plus haut degré
@@ -37,9 +39,8 @@ a. –
 
 Sont Membres du Conseil:
 (i) les Parties Contractantes à la présente Convention;
-(ii) le Gouvernement de tout territoire douanier autonome en ce qui
-concerne ses relations commerciales extérieures qui est proposé par la
-Partie Contractante ayant la responsabilité officielle des relations
+(ii) le Gouvernement de tout territoire douanier autonome en ce qui concerne ses relations commerciales extérieures qui est proposé par la Partie
+Contractante ayant la responsabilité officielle des relations
 diplomatiques dudit territoire et dont l’admission en tant que membre
 distinct est agréée par le Conseil.
 
@@ -572,10 +573,12 @@ que celles qui sont accordées aux Membres de missions diplomatiques d’un
 rang comparable.
 
 Section 13
-En vue d’assurer aux représentants des membres du Conseil aux réunions du Conseil, du Comité technique permanent et des Comités du Conseil une complète liberté
-de parole et une complète indépendance dans l’accomplissement de leurs fonctions,
-l’immunité de juridiction en ce qui concerne les paroles, les écrits ou les actes émanant d’eux dans l’accomplissement de leurs fonctions continuera à leur être accordée
-même après que le mandat de ces personnes aura pris fin.
+En vue d’assurer aux représentants des membres du Conseil aux réunions du
+Conseil, du Comité technique permanent et des Comités du Conseil une complète
+liberté de parole et une complète indépendance dans l’accomplissement de leurs
+fonctions, l’immunité de juridiction en ce qui concerne les paroles, les écrits ou les
+actes émanant d’eux dans l’accomplissement de leurs fonctions continuera à leur
+être accordée même après que le mandat de ces personnes aura pris fin.
 Section 14
 Les privilèges et immunités sont accordés aux représentants des Membres, non pour
 leur bénéfice personnel, mais dans le but d’assurer en toute indépendance l’exercice
@@ -802,7 +805,7 @@ les Gouvernements signataires et à tous les Gouvernements qui signeront la Conv
 
 Régime général
 
-Champ d’application le 9 février 20076
+Champ d’application le 5 octobre 20096
 Etats parties
 
 Ratification
@@ -827,10 +830,12 @@ Bangladesh
 Barbade
 Bélarus
 Belgique
+Belize
 Bénin
 Bermudesa
 Bhoutan
 Bolivie
+Bosnie et Herzégovine
 Botswana
 Brésil
 Brunéi
@@ -846,7 +851,6 @@ Chine
 Hong Konga b
 Macaoa c
 Chypre
-Colombie
 
 10 août
 24 mars
@@ -867,10 +871,12 @@ Colombie
 7 janvier
 16 décembre
 11 décembre
+22 avril
 9 novembre
 13 juillet
 12 février
 14 août
+4 juillet
 25 août
 19 janvier
 1er juillet
@@ -886,7 +892,6 @@ Colombie
 1er juillet
 7 juillet
 31 août
-1er juillet
 
 6
 
@@ -913,10 +918,12 @@ Entrée en vigueur
 1999 A
 1993 A
 1952
+2008 A
 1998 A
 1990
 2002 A
 1997 A
+2008 A
 1978 A
 1981 A
 1996 A
@@ -932,7 +939,6 @@ Entrée en vigueur
 1987
 1993
 1967 A
-1993 A
 
 10 août
 24 mars
@@ -953,10 +959,12 @@ Entrée en vigueur
 7 janvier
 16 décembre
 11 décembre
+22 avril
 9 novembre
 13 juillet
 12 février
 14 août
+4 juillet
 25 août
 19 janvier
 1er juillet
@@ -972,7 +980,6 @@ Entrée en vigueur
 1er juillet
 7 juillet
 31 août
-1er juillet
 
 2004
 1964
@@ -993,10 +1000,12 @@ Entrée en vigueur
 1999
 1993
 1952
+2008
 1998
 1990
 2002
 1997
+2008
 1978
 1981
 1996
@@ -1012,10 +1021,9 @@ Entrée en vigueur
 1987
 1993
 1967
-1993
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 0.631.121.2
 
@@ -1026,6 +1034,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Colombie
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
@@ -1035,6 +1044,7 @@ Côte d’Ivoire
 Croatie
 Cuba
 Danemark
+Djibouti
 Egypte
 El Salvador
 Emirats arabes unis
@@ -1069,8 +1079,8 @@ Italie
 Jamaïque
 Japon
 Jordanie
-Kazakhstan
 
+1er juillet
 1er juillet
 2 septembre
 26 juillet
@@ -1080,6 +1090,7 @@ Kazakhstan
 1er juillet
 11 juillet
 19 octobre
+19 mars
 26 octobre
 7 juillet
 7 février
@@ -1114,10 +1125,10 @@ Kazakhstan
 29 mars
 15 juin
 1er janvier
-30 juin
 
 Entrée en vigueur
 
+1993 A
 1993 A
 1975 A
 1972 A
@@ -1127,6 +1138,7 @@ Entrée en vigueur
 1993 A
 1988 A
 1951
+2008 A
 1956 A
 2005 A
 1979 A
@@ -1161,8 +1173,8 @@ Entrée en vigueur
 1963 A
 1964 A
 1964 A
-1992 A
 
+1er juillet
 1er juillet
 2 septembre
 26 juillet
@@ -1172,6 +1184,7 @@ Entrée en vigueur
 1er juillet
 11 juillet
 4 novembre
+19 mars
 26 octobre
 7 juillet
 7 février
@@ -1206,8 +1219,8 @@ Entrée en vigueur
 29 mars
 15 juin
 1er janvier
-30 juin
 
+1993
 1993
 1975
 1972
@@ -1217,6 +1230,7 @@ Entrée en vigueur
 1993
 1988
 1952
+2008
 1956
 2005
 1979
@@ -1251,8 +1265,6 @@ Entrée en vigueur
 1963
 1964
 1964
-1992
-
 17
 
 0.631.121.2
@@ -1264,6 +1276,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Kazakhstan
 Kenya
 Kirghizistan
 Koweït
@@ -1309,6 +1322,7 @@ Pays-Bas
 Antilles néerlandaises
 Pérou
 
+30 juin
 24 mai
 10 février
 4 octobre
@@ -1358,10 +1372,11 @@ Pérou
 
 Entrée en vigueur
 
+1992 A
 1965 A
 2000 A
 1993 A
-2007
+2007 A
 1978 A
 1992 A
 1960 A
@@ -1403,6 +1418,7 @@ Entrée en vigueur
 2001
 1970 A
 
+30 juin
 24 mai
 10 février
 4 octobre
@@ -1448,6 +1464,7 @@ Entrée en vigueur
 1er juillet
 27 janvier
 
+1992
 1965
 2000
 1993
@@ -1515,6 +1532,7 @@ Russie
 Rwanda
 Sainte-Lucie
 Samoa
+Sao Tomé-et-Principe
 Sénégal
 Serbie
 Seychelles
@@ -1558,6 +1576,7 @@ Yémen
 3 mars
 12 mai
 1er octobre
+23 septembre
 10 mars
 27 mars
 25 juillet
@@ -1603,6 +1622,7 @@ Entrée en vigueur
 1964 A
 2005 A
 2001 A
+2009 A
 1976 A
 2001 A
 2000 A
@@ -1646,6 +1666,7 @@ Entrée en vigueur
 3 mars
 12 mai
 1er octobre
+23 septembre
 10 mars
 27 mars
 25 juillet
@@ -1689,6 +1710,7 @@ Entrée en vigueur
 1964
 2005
 2001
+2009
 1976
 2001
 2000

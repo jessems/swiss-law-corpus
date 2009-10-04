@@ -4,8 +4,8 @@ sr: "0.631.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1953/42_42_42"
 title: "Konvention vom 15. Dezember 1950 betreffend die Gründung eines Rates für die Zusammenarbeit auf dem Gebiete des Zollwesens (mit Anhang und Prot.)"
 lang: "de"
-version: "2007-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20070209/de/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20070209-de-pdf-a.pdf"
+version: "2009-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20091005/de/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20091005-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. Juni 19522
 Schweizerische Beitrittsurkunde hinterlegt am 19. Dezember 1952
 In Kraft getreten für die Schweiz am 19. Dezember 1952
 
-(Stand am 9. Februar 2007)
+(Stand am 5. Oktober 2009)
 
 Die Signatarstaaten vorliegender Konvention,
 in Erwägung, dass es zweckmässig sei, in ihren Zollsystemen eine höchstmögliche
@@ -47,8 +47,7 @@ b. –
 
 Die Regierung eines Zollgebietes, die gemäss Paragraph a (ii) selbständiges
 Mitglied des Zollrates ist, verliert ihre Mitgliedschaft im Zollrat, wenn ihr
-der Rücktritt durch die Vertragspartei mitgeteilt wird, welche für dieses
-Gebiet hinsichtlich seiner diplomatischen Beziehungen verantwortlich ist.
+der Rücktritt durch die Vertragspartei mitgeteilt wird, welche für dieses Gebiet hinsichtlich seiner diplomatischen Beziehungen verantwortlich ist.
 
 AS 1953 42; BBl 1952 I 525
 1
@@ -65,8 +64,7 @@ Zollordnung im allgemeinen
 
 c. –
 
-Jedes Mitglied des Zollrates ernennt einen Delegierten und einen oder mehrere Suppleanten, die seine Vertretung im Zollrat übernehmen. Diesem
-Delegierten können Berater beigegeben werden.
+Jedes Mitglied des Zollrates ernennt einen Delegierten und einen oder mehrere Suppleanten, die seine Vertretung im Zollrat übernehmen. Diesem Delegierten können Berater beigegeben werden.
 
 d. –
 
@@ -79,7 +77,7 @@ a. –
 
 alle Fragen der Zusammenarbeit auf dem Gebiete des Zollwesens zu untersuchen, die die Vertragsparteien gemäss den allgemeinen Zielen vorliegender Konvention zu fördern übereingekommen sind;
 
-b.–
+b. –
 
 die technischen Belange der Zollsysteme, sowie die sich darauf beziehenden wirtschaftlichen Fragen zu prüfen, mit dem Zwecke, den Mitgliedern
 praktische Vorschläge zu machen und so die höchstmögliche Übereinstimmung und Einheitlichkeit zu erreichen;
@@ -174,7 +172,7 @@ a. –
 
 Als Sitz des Zollrates wird Brüssel bestimmt;
 
-b.–
+b. –
 
 der Zollrat, das Ständige Technische Komitee und die durch den Zollrat
 bestellten Komitees können auch an einem andern Orte als dem Sitz des
@@ -211,8 +209,7 @@ auch nicht über Zusatzanträge, welche diese Konventionen betreffen;
 b. –
 
 unter Vorbehalt von Artikel VI b werden die Beschlüsse des Zollrates mit
-dem Zweidrittelsmehr der anwesenden stimmberechtigten Mitglieder
-gefasst. Der Zollrat kann rechtsgültig eine Frage nur entscheiden, wenn mehr
+dem Zweidrittelsmehr der anwesenden stimmberechtigten Mitglieder gefasst. Der Zollrat kann rechtsgültig eine Frage nur entscheiden, wenn mehr
 als die Hälfte der Mitglieder vertreten sind, die in dieser Frage das Stimmrecht besitzen.
 
 Art. IX
@@ -223,16 +220,14 @@ Der Zollrat stellt mit den Vereinten Nationen, mit ihren Haupt- und Hilfsorganen
 b. –
 
 der Zollrat kann Abkommen abschliessen, die geeignet sind, die Beratungen
-und die Zusammenarbeit mit jenen nichtstaatlichen Organisationen zu
-erleichtern, die an Fragen, welche in seine Zuständigkeit fallen, interessiert
+und die Zusammenarbeit mit jenen nichtstaatlichen Organisationen zu erleichtern, die an Fragen, welche in seine Zuständigkeit fallen, interessiert
 sind.
 
 Art. X
 a. –
 
 Das Ständige Technische Komitee besteht aus Vertretern der Mitgliedstaaten
-des Rates. Jeder Mitgliedstaat des Zollrates kann einen Delegierten und
-einen oder mehrere Suppleanten zu seiner Vertretung im Zollrat ernennen.
+des Rates. Jeder Mitgliedstaat des Zollrates kann einen Delegierten und einen oder mehrere Suppleanten zu seiner Vertretung im Zollrat ernennen.
 Die Vertreter sollen in zolltechnischen Fragen spezialisierte Beamte sein. Sie
 können durch Experten assistiert sein;
 
@@ -363,11 +358,6 @@ jede Vertragspartei, die einer Änderung zustimmt, wird deren Annahme
 schriftlich dem Belgischen Ministerium für auswärtige Angelegenheiten mitteilen; dieses wird den Empfang dieser Annahmeanzeige allen Signatar- und
 Beitrittsstaaten sowie dem Generalsekretär zur Kenntnis bringen;
 
-c. –
-
-eine Änderung tritt drei Monate nach Eingang der Zustimmungserklärungen
-aller Vertragsparteien beim Belgischen Ministerium für auswärtige Angelegenheiten in Kraft. Sobald alle Vertragsparteien einer Änderung zugestimmt
-
 6
 
 Gründung eines Rates für die Zusammenarbeit
@@ -375,9 +365,14 @@ auf dem Gebiet des Zollwesens
 
 0.631.121.2
 
+c. –
+
+eine Änderung tritt drei Monate nach Eingang der Zustimmungserklärungen
+aller Vertragsparteien beim Belgischen Ministerium für auswärtige Angelegenheiten in Kraft. Sobald alle Vertragsparteien einer Änderung zugestimmt
 haben, wird das Belgische Ministerium für auswärtige Angelegenheiten alle
 Signatar- und Beitrittsstaaten sowie den Generalsekretär hiervon in Kenntnis
 setzen, indem es ihnen gleichzeitig das Datum des Inkrafttretens der Änderung bekannt gibt;
+
 d. –
 
 nach Inkrafttreten einer Änderung kann keine Regierung die vorliegende
@@ -406,7 +401,8 @@ Abschnitt 1
 Betreffend Anwendung dieses Anhanges:
 (i)
 
-Dem Sinn des Artikels III entsprechend beziehen sich die Ausdrücke «Vermögen und Guthaben» auch auf die Vermögenswerte, die der Zollrat in Ausübung seiner rechtmässigen Befugnisse verwaltet;
+Dem Sinn des Artikels III entsprechend beziehen sich die Ausdrücke «Vermögen und Guthaben» auch auf die Vermögenswerte, die der Zollrat in
+Ausübung seiner rechtmässigen Befugnisse verwaltet;
 
 (ii) dem Sinn des Artikels V entsprechend sollen unter dem Ausdruck «Vertreter
 der Mitgliedstaaten» alle Vertreter, Suppleanten, Berater, technischen Experten und Delegationssekretäre verstanden werden.
@@ -486,8 +482,7 @@ b.
 von allen Zöllen und von allen Ein- und Ausfuhrverboten und
 -beschränkungen hinsichtlich der Gegenstände, die der Zollrat für seinen
 amtlichen Gebrauch ein- und ausführt, befreit. Die gestützt auf diese Befreiung eingeführten Artikel dürfen im Gebiete des Landes, in das sie eingeführt
-wurden, nicht verkauft werden, es sei denn zu Bedingungen, die von der
-Regierung dieses Landes anerkannt wurden;
+wurden, nicht verkauft werden, es sei denn zu Bedingungen, die von der Regierung dieses Landes anerkannt wurden;
 
 c.
 
@@ -697,12 +692,10 @@ diesem Land akkreditierten diplomatischen Vertreter angewandt wird.
 
 ii.
 
-Falls für einen Beamten der Abschnitt 18 keine Anwendung findet, darf
-ohne Genehmigung durch das Ministerium für auswärtige Angelegenheiten
-des betreffenden Landes kein Ausweisungsbeschluss gefasst werden; und
-falls ein Ausweisungsverfahren gegen einen Beamten eingeleitet ist, hat der
-Generalsekretär das Recht, in das Verfahren zugunsten der Person, gegen die
-es angestrengt wurde, einzugreifen.
+Falls für einen Beamten der Abschnitt 18 keine Anwendung findet, darf ohne Genehmigung durch das Ministerium für auswärtige Angelegenheiten des
+betreffenden Landes kein Ausweisungsbeschluss gefasst werden; und falls
+ein Ausweisungsverfahren gegen einen Beamten eingeleitet ist, hat der Generalsekretär das Recht, in das Verfahren zugunsten der Person, gegen die es
+angestrengt wurde, einzugreifen.
 
 Abschnitt 23
 Der Generalsekretär wird jederzeit mit den zuständigen Dienststellen der Mitgliedstaaten des Zollrates zusammenarbeiten, um eine einwandfreie Rechtspflege zu
@@ -726,9 +719,7 @@ Streitfälle in Vertragsangelegenheiten und anderen privatrechtlichen Streitigke
 
 b.
 
-Streitigkeiten, in welche ein Beamter des Zollrates verwickelt wäre, der
-gestützt auf seine offizielle Stellung die Immunität geniesst, sofern diese
-Immunität gemäss den Bestimmungen der Abschnitte 19 und 21 nicht aufgehoben wurde.
+Streitigkeiten, in welche ein Beamter des Zollrates verwickelt wäre, der gestützt auf seine offizielle Stellung die Immunität geniesst, sofern diese Immunität gemäss den Bestimmungen der Abschnitte 19 und 21 nicht aufgehoben wurde.
 
 Art. X
 
@@ -755,8 +746,7 @@ Folge Studiengruppe genannt – wie sie in der Erklärung festgelegt ist, die am
 Wirtschaftszusammenarbeit abgegeben wurde,
 Im Wunsche, die Belgische Regierung von den mit der Studiengruppe zusammenhängenden Ausgaben zu entlasten,
 Unter Berücksichtigung der Konvention über die Gründung eines Rates für die
-Zusammenarbeit auf dem Gebiete des Zollwesens – in der Folge Konvention
-genannt –, die ab heutigem Datum in Brüssel zur Unterzeichnung aufliegt,
+Zusammenarbeit auf dem Gebiete des Zollwesens – in der Folge Konvention genannt –, die ab heutigem Datum in Brüssel zur Unterzeichnung aufliegt,
 haben beschlossen:
 1. Unter Vorbehalt der im nachstehenden Paragraphen 2 festgelegten Bestimmungen werden die Ausgaben der Studiengruppe ab 1. Januar 1951 in das Budget des
 auf Grund der Konvention errichteten Zollrates übertragen.
@@ -797,7 +787,7 @@ wird, welche davon beglaubigte Abschriften an alle Signatar- und Beitrittsstaate
 Gründung eines Rates für die Zusammenarbeit
 auf dem Gebiet des Zollwesens
 
-Geltungsbereich am 9. Februar 20077
+Geltungsbereich am 5. Oktober 20097
 Vertragsstaaten
 
 Ratifikation
@@ -822,10 +812,12 @@ Bangladesch
 Barbados
 Belarus
 Belgien
+Belize
 Benin
 Bermudaa
 Bhutan
 Bolivien
+Bosnien und Herzegowina
 Botsuana
 Brasilien
 Brunei
@@ -841,9 +833,7 @@ Côte d’Ivoire
 Dänemark
 Deutschland
 Dominikanische Republik
-Ecuador
-El Salvador
-Eritrea
+Dschibuti
 
 10. August
 2004 B
@@ -874,6 +864,8 @@ Eritrea
 1999 B
 16. Dezember 1993 B
 11. Dezember 1952
+22. April
+2008 B
 9. November 1998 B
 13. Juli
 1990
@@ -881,6 +873,8 @@ Eritrea
 2002 B
 14. August
 1997 B
+4. Juli
+2008 B
 25. August
 1978 B
 19. Januar
@@ -908,11 +902,8 @@ Eritrea
 4. November 1952
 28. Juli
 2004 B
-16. Dezember 1997 B
-7. Juli
-2005 B
-8. August
-1995 B
+19. März
+2008 B
 
 10. August
 2004
@@ -943,6 +934,8 @@ Eritrea
 1999
 16. Dezember 1993
 11. Dezember 1952
+22. April
+2008
 9. November 1998
 13. Juli
 1990
@@ -950,6 +943,8 @@ Eritrea
 2002
 14. August
 1997
+4. Juli
+2008
 25. August
 1978
 19. Januar
@@ -976,16 +971,13 @@ Eritrea
 4. November 1952
 28. Juli
 2004
-16. Dezember 1997
-7. Juli
-2005
-8. August
-1995
+19. März
+2008
 
 7
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 17
 
@@ -1000,6 +992,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Ecuador
+El Salvador
+Eritrea
 Estland
 Fidschi
 Finnland
@@ -1042,10 +1037,12 @@ Korea (Süd-)
 Kroatien
 Kuba
 Kuwait
-Laos
-Lesotho
-Lettland
 
+16. Dezember 1997 B
+7. Juli
+2005 B
+8. August
+1995 B
 18. Juni
 1992 B
 1. Juli
@@ -1125,13 +1122,12 @@ Lettland
 1988 B
 4. Oktober
 1993 B
-16. Januar
-2007 B
-2. August
-1978 B
-22. Juni
-1992 B
 
+16. Dezember 1997
+7. Juli
+2005
+8. August
+1995
 18. Juni
 1992
 1. Juli
@@ -1210,12 +1206,6 @@ Lettland
 1988
 4. Oktober
 1993
-16. Januar
-2007
-2. August
-1978
-22. Juni
-1992
 
 18
 
@@ -1231,6 +1221,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Laos
+Lesotho
+Lettland
 Libanon
 Liberia
 Libyen
@@ -1271,11 +1264,13 @@ Peru
 Philippinen
 Portugal
 Polen
-Ruanda
-Rumänien
-Russland
-St. Lucia
 
+16. Januar
+2007 B
+2. August
+1978 B
+22. Juni
+1992 B
 20. Mai
 1960 B
 7. Januar
@@ -1351,15 +1346,13 @@ St. Lucia
 1953
 17. Juli
 1974 B
-3. März
-1964 B
-15. Januar
-1969 B
-8. Juli
-1991 B
-12. Mai
-2005 B
 
+16. Januar
+2007
+2. August
+1978
+22. Juni
+1992
 20. Mai
 1960
 7. Januar
@@ -1434,14 +1427,7 @@ St. Lucia
 1953
 17. Juli
 1974
-3. März
-1964
-15. Januar
-1969
-8. Juli
-1991
-12. Mai
-2005
+
 19
 
 0.631.121.2
@@ -1455,8 +1441,13 @@ Beitritt (B)
 
 Inkrafttreten
 
+Ruanda
+Rumänien
+Russland
+St. Lucia
 Sambia
 Samoa
+São Tomé und Príncipe
 Saudi-Arabien
 Schweden
 Schweiz
@@ -1495,11 +1486,19 @@ Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staaten*
 Vereinigtes Königreich
-Vietnam
 
+3. März
+1964 B
+15. Januar
+1969 B
+8. Juli
+1991 B
+12. Mai
+2005 B
 27. September 1978 B
 1. Oktober
 2001 B
+23. September 2009 B
 8. Mai
 1973 B
 17. Oktober
@@ -1565,12 +1564,19 @@ Vietnam
 1979 B
 5. November 1970 B
 12. September 1952
-1. Juli
-1993 B
 
+3. März
+1964
+15. Januar
+1969
+8. Juli
+1991
+12. Mai
+2005
 27. September 1978
 1. Oktober
 2001
+23. September 2009
 8. Mai
 1973
 4. November 1952
@@ -1633,8 +1639,6 @@ Vietnam
 1979
 5. November 1970
 4. November 1952
-1. Juli
-1993
 
 20
 
@@ -1648,9 +1652,11 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Vietnam
 Zentralafrikanische Republik
 Zypern
 
+1. Juli
 28. Juli
 31. August
 
@@ -1658,12 +1664,15 @@ Zypern
 
 Inkrafttreten
 
+1993 B
 1986 B
 1967 B
 
+1. Juli
 28. Juli
 31. August
 
+1993
 1986
 1967
 
@@ -1691,8 +1700,7 @@ bezüglich Artikel VI Abschnitt 17b der Anlage zu der Konvention ist die
 Regierung des Commonwealth von Australien in Übereinstimmung mit ihrer
 Praxis nicht in der Lage, die Beamten des Rates, die Aufenthalter (residents)
 Australiens im Sinne der australischen Einkommensteuergesetzgebung sind,
-von den australischen Steuern auf Gehältern und sonstigen Bezügen, die
-ihnen vom Rat ausbezahlt werden, zu befreien;
+von den australischen Steuern auf Gehältern und sonstigen Bezügen, die ihnen vom Rat ausbezahlt werden, zu befreien;
 
 b.
 

@@ -4,8 +4,8 @@ sr: "0.631.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1953/42_42_42"
 title: "Convenzione del 15 dicembre 1950 che istituisce un consiglio di cooperazione doganale (con All. e Protocollo)"
 lang: "it"
-version: "2007-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20070209/it/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20070209-it-pdf-a.pdf"
+version: "2009-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20091005/it/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20091005-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 18 giugno 19522
 Istrumento d’adesione depositato dalla Svizzera il 19 dicembre 1952
 Entrata in vigore per la Svizzera il 19 dicembre 1952
 
-(Stato 9 febbraio 2007)
+(Stato 5 ottobre 2009)
 
 I Governi firmatari della presente Convenzione,
 considerando l’opportunità di assicurare ai loro regimi doganali la massima concordanza e uniformità e, sopra tutto di studiare i problemi inerenti allo sviluppo e al
@@ -112,7 +112,8 @@ tecnica doganale;
 g. –
 
 di fornire ai Governi interessati, d’ufficio o a loro domanda, informazioni e
-pareri sulle questioni doganali che si riferiscono agli scopi generali della presente Convenzione e di fare raccomandazioni in proposito;
+pareri sulle questioni doganali che si riferiscono agli scopi generali della
+presente Convenzione e di fare raccomandazioni in proposito;
 
 h. –
 
@@ -766,7 +767,7 @@ Governi firmatari e a tutti i Governi che firmeranno la Convenzione oppure vi ad
 
 Consiglio di cooperazione doganale
 
-Campo d'applicazione il 9 febbraio 20077
+Campo di applicazione il 5 ottobre 20097
 Stati partecipanti
 
 Ratifica
@@ -789,10 +790,12 @@ Bangladesh
 Barbados
 Belarus
 Belgio
+Belize
 Benin
 Bermudaa
 Bhutan
 Bolivia
+Bosnia e Erzegovina
 Botswana
 Brasile
 Brunei
@@ -827,10 +830,12 @@ Macaoa c
 7 gennaio
 16 dicembre
 11 dicembre
+22 aprile
 9 novembre
 13 luglio
 12 febbraio
 14 agosto
+4 luglio
 25 agosto
 19 gennaio
 1° luglio
@@ -869,10 +874,12 @@ Entrata in vigore
 1999 A
 1993 A
 1952
+2008 A
 1998 A
 1990
 2002 A
 1997 A
+2008 A
 1978 A
 1981 A
 1996 A
@@ -907,10 +914,12 @@ Entrata in vigore
 7 gennaio
 16 dicembre
 11 dicembre
+22 aprile
 9 novembre
 13 luglio
 12 febbraio
 14 agosto
+4 luglio
 25 agosto
 19 gennaio
 1° luglio
@@ -945,10 +954,12 @@ Entrata in vigore
 1999
 1993
 1952
+2008
 1998
 1990
 2002
 1997
+2008
 1978
 1981
 1996
@@ -966,8 +977,8 @@ Entrata in vigore
 1987
 1993
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 15
 
@@ -1010,6 +1021,7 @@ Germania
 Ghana
 Giamaica
 Giappone
+Gibuti
 Giordania
 Grecia
 Guatemala
@@ -1022,7 +1034,6 @@ Indonesia
 Iran
 Iraq
 Irlanda
-Islanda
 
 31 agosto
 1° luglio
@@ -1054,6 +1065,7 @@ Islanda
 1° agosto
 29 marzo
 15 giugno
+19 marzo
 1° gennaio
 10 dicembre
 22 febbraio
@@ -1066,7 +1078,6 @@ Islanda
 16 ottobre
 6 giugno
 23 settembre
-15 febbraio
 
 16
 
@@ -1102,6 +1113,7 @@ Entrata in vigore
 1968 A
 1963 A
 1964 A
+2008 A
 1964 A
 1951
 1985 A
@@ -1114,7 +1126,6 @@ Entrata in vigore
 1959 A
 1990 A
 1952 A
-1971
 
 31 agosto
 1° luglio
@@ -1146,6 +1157,7 @@ Entrata in vigore
 1° agosto
 29 marzo
 15 giugno
+19 marzo
 1° gennaio
 4 novembre
 22 febbraio
@@ -1158,7 +1170,6 @@ Entrata in vigore
 16 ottobre
 6 giugno
 4 novembre
-15 febbraio
 
 1967
 1993
@@ -1190,6 +1201,7 @@ Entrata in vigore
 1968
 1963
 1964
+2008
 1964
 1952
 1985
@@ -1202,7 +1214,6 @@ Entrata in vigore
 1959
 1990
 1952
-1971
 
 0.631.121.2
 
@@ -1213,6 +1224,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Islanda
 Israele
 Italia
 Kazakstan
@@ -1256,6 +1268,7 @@ Antille olandesi
 Pakistan
 Panama
 
+15 febbraio
 23 maggio
 20 novembre
 30 giugno
@@ -1301,6 +1314,7 @@ Panama
 
 Entrata in vigore
 
+1971
 1958 A
 1952
 1992 A
@@ -1344,6 +1358,7 @@ Entrata in vigore
 1955 A
 1996 A
 
+15 febbraio
 23 maggio
 20 novembre
 30 giugno
@@ -1387,6 +1402,7 @@ Entrata in vigore
 16 novembre
 8 marzo
 
+1971
 1958
 1952
 1992
@@ -1454,6 +1470,7 @@ Ruanda
 Russia
 Saint Lucia
 Samoa
+São Tomé e Príncipe
 Seicelle
 Senegal
 Serbia
@@ -1497,6 +1514,7 @@ Ungheria
 8 luglio
 12 maggio
 1° ottobre
+23 settembre
 25 luglio
 10 marzo
 27 marzo
@@ -1544,6 +1562,7 @@ Entrata in vigore
 1991 A
 2005 A
 2001 A
+2009 A
 2000 A
 1976 A
 2001 A
@@ -1587,6 +1606,7 @@ Entrata in vigore
 8 luglio
 12 maggio
 1° ottobre
+23 settembre
 25 luglio
 10 marzo
 27 marzo
@@ -1630,6 +1650,7 @@ Entrata in vigore
 1991
 2005
 2001
+2009
 2000
 1976
 2001
