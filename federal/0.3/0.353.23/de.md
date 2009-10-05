@@ -4,8 +4,8 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Internationales Übereinkommen vom 13. April 2005 zur Bekämpfung nuklearterroristischer Handlungen"
 lang: "de"
-version: "2008-11-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20081114/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20081114-de-pdf-a.pdf"
+version: "2009-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20091006/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20091006-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 20083
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008
 In Kraft getreten für die Schweiz am 14. November 2008
 
-(Stand am 14. November 2008)
+(Stand am 6. Oktober 2009)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk der Ziele und Grundsätze der Charta4 der Vereinten Nationen5 betreffend
@@ -738,7 +738,7 @@ A, D: hier und im ganzen Artikel «Verwahrer».
 
 Auslieferung
 
-Geltungsbereich am 21. Oktober 200821
+Geltungsbereich am 6. Oktober 200921
 Vertragsstaaten
 
 Ratifikation
@@ -746,14 +746,18 @@ Beitritt (B)
 
 Inkrafttreten
 
+Aserbaidschan*
 Bangladesch*
 Belarus
+Belgien*
+Brasilien
 Burundi
 Dänemarka
 Deutschland*
 Dominikanische Republik
 El Salvador*
 Fidschi
+Finnland
 Gabun
 Guinea-Bissau
 Indien*
@@ -764,33 +768,33 @@ Kirgisistan
 Kiribati
 Komoren
 Kroatien
+Kuba*
 Lettland
 Libanon
 Litauen
 Luxemburg
+Libyen
+Liechtenstein
+Malawi
 Mauretanien
 Mazedonien
 Mexiko
 Moldau*
 Mongolei
+Nicaragua
 Niger
 Österreich
 Panama
-Rumänien
-Russland*
-Saudi-Arabien*
-Schweiz
-Serbien
-Slowakei
-Spanien
-Sri Lanka
-Südafrika
-Tschechische Republik
 
+28. Januar
+2009
 7. Juni
 2007 B
 13. März
 2007
+2. Oktober
+2009
+25. September 2009
 24. September 2008
 20. März
 2007
@@ -801,6 +805,8 @@ Tschechische Republik
 27. November 2006
 15. Mai
 2008 B
+13. Januar
+2009
 1. Oktober
 2007
 6. August
@@ -819,6 +825,8 @@ Tschechische Republik
 2007 B
 30. Mai
 2007
+17. Juni
+2009 B
 25. Juli
 2006
 13. November 2006
@@ -826,6 +834,10 @@ Tschechische Republik
 2007
 2. Oktober
 2008
+22. Dezember 2008
+25. September 2009
+7. Oktober
+2009 B
 28. April
 2008 B
 19. März
@@ -836,33 +848,23 @@ Tschechische Republik
 2008
 6. Oktober
 2006
+25. Februar
+2009
 2. Juli
 2008 B
 14. September 2006
 21. Juni
 2007
-24. Januar
-2007
-29. Januar
-2007
-7. Dezember 2007
-15. Oktober
-2008
-26. September 2006
-23. März
-2006
-22. Februar
-2007
-27. September 2007
-9. Mai
-2007
-25. Juli
-2006
 
+27. Februar
+2009
 7. Juli
 2007
 7. Juli
 2007
+1. November 2009
+25. Oktober
+2009
 24. Oktober
 2008
 7. Juli
@@ -875,6 +877,8 @@ Tschechische Republik
 2007
 14. Juni
 2008
+12. Februar
+2009
 31. Oktober
 2007
 5. September 2008
@@ -892,6 +896,8 @@ Tschechische Republik
 2007
 7. Juli
 2007
+17. Juli
+2009
 7. Juli
 2007
 7. Juli
@@ -899,6 +905,11 @@ Tschechische Republik
 18. August
 2007
 1. November 2008
+21. Januar
+2009
+25. Oktober
+2009
+6. November 2009
 28. Mai
 2008
 7. Juli
@@ -909,16 +920,102 @@ Tschechische Republik
 2008
 7. Juli
 2007
+27. März
+2009
 1. August
 2008
 7. Juli
 2007
 21. Juli
 2007
+
+21
+
+16
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
+Bekämpfung nuklearterroristischer Handlungen. Internationales Übereink.
+
+0.353.23
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Paraguay
+Peru
+Rumänien
+Russland*
+Salomoninseln
+Saudi-Arabien*
+Schweiz
+Serbien
+Slowakei
+Spanien
+Sri Lanka
+Südafrika
+Tschechische Republik
+Turkmenistan
+Ukraine
+Ungarn
+Usbekistan*
+Vereinigte Arabische Emirate*
+Vereinigtes Königreich
+Zentralafrikanische Republik
+Zypern
+
+29. Januar
+2009
+29. Mai
+2009
+24. Januar
+2007
+29. Januar
+2007
+24. September 2009 B
+7. Dezember 2007
+15. Oktober
+2008
+26. September 2006
+23. März
+2006
+22. Februar
+2007
+27. September 2007
+9. Mai
+2007
+25. Juli
+2006
+28. März
+2008 B
+25. September 2007
+12. April
+2007
+29. April
+2008 B
+10. Januar
+2008 B
+24. September 2009
+19. Februar
+2008 B
+28. Januar
+2008
+
+28. Februar
+2009
+28. Juni
+2009
 7. Juli
 2007
 7. Juli
 2007
+24. Oktober
+2009
 6. Januar
 2008
 14. November 2008
@@ -934,66 +1031,26 @@ Tschechische Republik
 2007
 7. Juli
 2007
-
-21
-
-16
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
-
-Bekämpfung nuklearterroristischer Handlungen. Internationales Übereink.
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
-Turkmenistan
-Ukraine
-Ungarn
-Usbekistan*
-Vereinigte Arabische Emirate*
-Zentralafrikanische Republik
-Zypern
-
-28. März
-2008 B
-25. September 2007
-12. April
-2007
-29. April
-2008 B
-10. Januar
-2008 B
-19. Februar
-2008 B
-28. Januar
-2008
-
 27. April
+2008
 25. Oktober
+2007
 7. Juli
+2007
 29. Mai
+2008
 9. Februar
+2008
+24. Oktober
+2009
 20. März
+2008
 27. Februar
+2008
 
 *
 
 a
-
-0.353.23
-
-2008
-2007
-2007
-2008
-2008
-2008
-2008
 
 Vorbehalte und Erklärungen
 (Die * im oben erwähnten Geltungsbereich umfassen nicht die Erklärungen aller
@@ -1005,7 +1062,7 @@ Vertragsparteien (siehe Artikel 9 Absatz 3), die in Übereinstimmung mit Artikel
 Absatz 2 zur Begründung der Gerichtsbarkeit eines Staates nach innerstaatlichem Recht
 abgegeben wurden.)
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereinkommen ist nicht auf die Färöer Inseln und auf Grönland anwendbar.
@@ -1016,6 +1073,13 @@ nuklearterroristischer Handlungen erklärt die Schweiz, dass für die Übermittl
 und den Empfang der in Artikel 7 genannten Informationen die Einsatzzentrale des
 Bundesamts für Polizei, Nussbaumstrasse 29, CH-3003 Bern, Tel. +41 31 322 44 50,
 Fax +41 31 322 53 04, zuständig ist.
+
+17
+
+0.353.23
+
+Auslieferung
+
 Gemäss Artikel 9 Absatz 3 des Internationalen Übereinkommens zur Bekämpfung
 nuklearterroristischer Handlungen erklärt die Schweiz, dass sie ihre Gerichtsbarkeit
 über die in Artikel 2 genannten Straftaten für Fälle gemäss Artikel 9 Absatz 2 Buchstabe a, b, d und e begründet. Bei Fällen gemäss Artikel 9 Absatz 2 Buchstabe c des
@@ -1023,10 +1087,4 @@ nuklearterroristischer Handlungen erklärt die Schweiz, dass sie ihre Gerichtsba
 Schweiz befindet oder an die Schweiz ausgeliefert wird.
 Diese Erklärungen wurden am 15. Oktober 2008 abgegeben.
 
-17
-
-0.353.23
-
 18
-
-Auslieferung

@@ -4,8 +4,8 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Convenzione internazionale del 13 aprile 2005 per la repressione degli atti di terrorismo nucleare"
 lang: "it"
-version: "2008-11-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20081114/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20081114-it-pdf-a.pdf"
+version: "2009-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20091006/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20091006-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 giugno 20083
 Strumenti di ratificazione depositati dalla Svizzera il 15 ottobre 2008
 Entrata in vigore per la Svizzera il 14 novembre 2008
 
-(Stato 14 novembre 2008)
+(Stato 6 ottobre 2009)
 
 Gli Stati Parte alla presente Convenzione,
 avendo presenti gli obiettivi e i principi dello Statuto delle Nazioni Unite4 relativi al
@@ -669,7 +669,7 @@ la sede dell’Organizzazione delle Nazioni Unite a New York, il 14 settembre 20
 
 Repressione degli atti di terrorismo nucleare. Conv. internazionale
 
-Campo d'applicazione il 21 ottobre 2008
+Campo d'applicazione il 6 ottobre 20095
 Stati partecipanti
 
 Ratifica
@@ -677,15 +677,20 @@ Adesione (A)
 
 Arabia Saudita*
 Austria
+Azerbaigian*
 Bangladesh*
 Belarus
+Belgio*
+Brasile
 Burundi
 Cipro
 Comores
 Croazia
+Cuba*
 Danimarcaa
 El Salvador*
 Emirati arabi uniti*
+Finlandia
 Gabon
 Germania*
 Giappone
@@ -699,37 +704,33 @@ Kiribati
 Ungheria
 Lettonia
 Libano
+Libia
+Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
+Malawi
 Mauritania
 Messico
 Moldova*
 Mongolia
-Niger
-Uzbekistan*
-Panama
-Repubblica ceca
-Repubblica centrafricana
-Repubblica dominicana
-Romania
-Russia*
-Serbia
-Slovacchia
-Spagna
-Sri Lanka
 
 7 dicembre
 14 settembre
+28 gennaio
 7 giugno
 13 marzo
+2 ottobre
+25 settembre
 24 settembre
 28 gennaio
 12 marzo
 30 maggio
+17 giugno
 20 marzo
 27 novembre
 10 gennaio
+13 gennaio
 1° ottobre
 8 febbraio
 3 agosto
@@ -743,39 +744,37 @@ Sri Lanka
 12 aprile
 25 luglio
 13 novembre
+22 dicembre
+25 settembre
 19 luglio
 2 ottobre
 19 marzo
+7 ottobre
 28 aprile
 27 giugno
 18 aprile
 6 ottobre
-2 luglio
-29 aprile
-21 giugno
-25 luglio
-19 febbraio
-11 giugno
-24 gennaio
-29 gennaio
-26 settembre
-23 marzo
-22 febbraio
-27 settembre
+
+5
 
 Entrata in vigore
 
 2007
 2006
+2009
 2007 A
 2007
+2009
+2009
 2008
 2008
 2007 A
 2007
+2009 A
 2007
 2006
 2008 A
+2009
 2007
 2008
 2007
@@ -789,37 +788,33 @@ Entrata in vigore
 2007
 2006
 2006
+2008
+2009
 2007
 2008
 2007
+2009 A
 2008 A
 2006
 2008
 2006
-2008 A
-2008 A
-2007
-2006
-2008 A
-2008 A
-2007
-2007
-2006
-2006
-2007
-2007
 
 6 gennaio
 7 luglio
+27 febbraio
 7 luglio
 7 luglio
+1° novembre
+25 ottobre
 24 ottobre
 27 febbraio
 7 luglio
 7 luglio
+17 luglio
 7 luglio
 7 luglio
 9 febbraio
+12 febbraio
 31 ottobre
 9 marzo
 2 settembre
@@ -833,52 +828,33 @@ Entrata in vigore
 7 luglio
 7 luglio
 7 luglio
+21 gennaio
+25 ottobre
 18 agosto
 1° novembre
 7 luglio
+6 novembre
 28 maggio
 7 luglio
 18 maggio
 7 luglio
-1° agosto
-29 maggio
-21 luglio
-7 luglio
-20 marzo
-11 luglio
-7 luglio
-7 luglio
-7 luglio
-7 luglio
-7 luglio
-27 ottobre
 
 2008
 2007
+2009
 2007
 2007
+2009
+2009
 2008
 2008
 2007
 2007
+2009
 2007
 2007
 2008
-2007
-2008
-2007
-2008
-2007
-2008
-2008
-2007
-2007
-2008
-2007
-2007
-2007
-2007
-2008
+2009
 2007
 2008
 2007
@@ -889,13 +865,23 @@ Entrata in vigore
 2007
 2007
 2008
+2007
+2007
+2007
+2009
+2009
+2007
 2008
 2007
+2009
+2008
 2007
+2008
 2007
-2007
-2007
-2007
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
+
 15
 
 0.353.23
@@ -907,11 +893,45 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Nicaragua
+Niger
+Uzbekistan*
+Panama
+Paraguay
+Perù
+Regno Unito
+Repubblica ceca
+Repubblica centrafricana
+Repubblica dominicana
+Romania
+Russia*
+Salomone, Isole
+Serbia
+Slovacchia
+Spagna
+Sri Lanka
 Sudafrica
 Svizzera
 Turkmenistan
 Ukraina
 
+25 febbraio
+2 luglio
+29 aprile
+21 giugno
+29 gennaio
+29 maggio
+24 settembre
+25 luglio
+19 febbraio
+11 giugno
+24 gennaio
+29 gennaio
+24 settembre
+26 settembre
+23 marzo
+22 febbraio
+27 settembre
 9 maggio
 15 ottobre
 28 marzo
@@ -923,16 +943,67 @@ a
 
 Entrata in vigore
 
+2009
+2008 A
+2008 A
+2007
+2009
+2009
+2009
+2006
+2008 A
+2008 A
+2007
+2007
+2009 A
+2006
+2006
+2007
+2007
 2007
 2008
 2008 A
 2007
 
+27 marzo
+1° agosto
+29 maggio
+21 luglio
+28 febbraio
+28 giugno
+24 ottobre
+7 luglio
+20 marzo
+11 luglio
+7 luglio
+7 luglio
+24 ottobre
+7 luglio
+7 luglio
+7 luglio
+27 ottobre
 7 luglio
 14 novembre
 27 aprile
 25 ottobre
 
+2009
+2008
+2008
+2007
+2009
+2009
+2009
+2007
+2008
+2008
+2007
+2007
+2009
+2007
+2007
+2007
+2007
 2007
 2008
 2008
@@ -958,9 +1029,21 @@ all’articolo 7 è la Centrale operativa dell’Ufficio federale di polizia, Nu
 Conformemente all’articolo 9 paragrafo 3 della Convenzione internazionale per la
 repressione degli atti di terrorismo nucleare, la Svizzera dichiara che stabilisce la
 propria competenza in ambito penale in merito ai reati di cui all’articolo 2 della
+16
+
+Repressione degli atti di terrorismo nucleare. Conv. internazionale
+
+0.353.23
+
 Convenzione, nei casi previsti alle lettere a, b, d ed e dell’articolo 9 paragrafo 2. Nel
 caso della lettera c dell’articolo 9 paragrafo 2, la competenza è stabilita se l’autore si
 trova in Svizzera o vi è estradato.
 Le presenti dichiarazioni sono state effettuate il 15 ottobre 2008.
 
-16
+17
+
+0.353.23
+
+18
+
+Estradizione
