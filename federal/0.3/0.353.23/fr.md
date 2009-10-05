@@ -4,8 +4,8 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Convention internationale du 13 avril 2005 pour la répression des actes de terrorisme nucléaire"
 lang: "fr"
-version: "2008-11-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20081114/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20081114-fr-pdf-a.pdf"
+version: "2009-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20091006/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20091006-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 juin 20082
 Instrument de ratification déposé par la Suisse le 15 octobre 2008
 Entrée en vigueur pour la Suisse le 14 novembre 2008
 
-(Etat le 14 novembre 2008)
+(Etat le 6 octobre 2009)
 
 Les Etats parties à la présente Convention,
 ayant présents à l’esprit les buts et principes de la Charte des Nations Unies3 concernant le maintien de la paix et de la sécurité internationales et le développement des
@@ -701,7 +701,7 @@ Répression des actes de terrorisme nucléaire. Conv. internationale
 
 0.353.23
 
-Champ d’application le 21 octobre 2008
+Champ d’application le 6 octobre 20094
 Etats parties
 
 Ratification
@@ -711,20 +711,26 @@ Afrique du Sud
 Allemagne*
 Arabie Saoudite*
 Autriche
+Azerbaïdjan*
 Bangladesh*
 Bélarus
+Belgique*
+Brésil
 Burundi
 Chypre
 Comores
 Croatie
+Cuba*
 Danemarka
 El Salvador*
 Emirats arabes unis*
 Espagne
 Fidji
+Finlande
 Gabon
 Guinée-Bissau
 Hongrie
+Iles Salomon
 Inde*
 Japon
 Kazakhstan
@@ -733,42 +739,39 @@ Kirghizistan
 Kiribati
 Lettonie
 Liban
+Libye
+Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
+Malawi
 Mauritanie
 Mexique
-Moldova*
-Mongolie
-Niger
-Ouzbékistan*
-Panama
-République centrafricaine
-République dominicaine
-République tchèque
-Roumanie
-Russie*
-Serbie
-Slovaquie
 
 9 mai
 8 février
 7 décembre
 14 septembre
+28 janvier
 7 juin
 13 mars
+2 octobre
+25 septembre
 24 septembre
 28 janvier
 12 mars
 30 mai
+17 juin
 20 mars
 27 novembre
 10 janvier
 22 février
 15 mai
+13 janvier
 1er octobre
 6 août
 12 avril
+24 septembre
 1er décembre
 3 août
 31 juillet
@@ -777,23 +780,16 @@ Slovaquie
 26 septembre
 25 juillet
 13 novembre
+22 décembre
+25 septembre
 19 juillet
 2 octobre
 19 mars
+7 octobre
 28 avril
 27 juin
-18 avril
-6 octobre
-2 juillet
-29 avril
-21 juin
-19 février
-11 juin
-25 juillet
-24 janvier
-29 janvier
-26 septembre
-23 mars
+
+4
 
 Entrée en vigueur
 
@@ -801,20 +797,26 @@ Entrée en vigueur
 2008
 2007
 2006
+2009
 2007 A
 2007
+2009
+2009
 2008
 2008
 2007 A
 2007
+2009 A
 2007
 2006
 2008 A
 2007
 2008 A
+2009
 2007
 2008 A
 2007
+2009 A
 2006
 2007
 2008
@@ -823,42 +825,39 @@ Entrée en vigueur
 2008
 2006
 2006
+2008
+2009
 2007
 2008
 2007
+2009 A
 2008 A
-2006
-2008
-2006
-2008 A
-2008 A
-2007
-2008 A
-2008 A
-2006
-2007
-2007
-2006
 2006
 
 7 juillet
 9 mars
 6 janvier
 7 juillet
+27 février
 7 juillet
 7 juillet
+1er novembre
+25 octobre
 24 octobre
 27 février
 7 juillet
 7 juillet
+17 juillet
 7 juillet
 7 juillet
 9 février
 7 juillet
 14 juin
+12 février
 31 octobre
 5 septembre
 7 juillet
+24 octobre
 7 juillet
 2 septembre
 30 août
@@ -867,67 +866,59 @@ Entrée en vigueur
 26 octobre
 7 juillet
 7 juillet
+21 janvier
+25 octobre
 18 août
 1er novembre
 7 juillet
+6 novembre
 28 mai
-7 juillet
-18 mai
-7 juillet
-1er août
-29 mai
-21 juillet
-20 mars
-11 juillet
-7 juillet
-7 juillet
-7 juillet
-7 juillet
 7 juillet
 
 2007
 2008
 2008
 2007
+2009
 2007
 2007
+2009
+2009
 2008
 2008
 2007
 2007
-2007
-2007
-2008
-2007
-2008
-2007
-2008
-2007
-2007
-2007
-2008
-2007
-2007
-2008
-2007
+2009
 2007
 2007
 2008
 2007
 2008
+2009
 2007
 2008
 2007
+2009
+2007
+2007
 2008
+2007
+2007
 2008
 2007
+2007
+2009
+2009
+2007
 2008
+2007
+2009
 2008
 2007
-2007
-2007
-2007
-2007
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
 15
 
 0.353.23
@@ -939,11 +930,43 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Moldova*
+Mongolie
+Nicaragua
+Niger
+Ouzbékistan*
+Panama
+Paraguay
+Pérou
+République centrafricaine
+République dominicaine
+République tchèque
+Roumanie
+Royaume-Uni
+Russie*
+Serbie
+Slovaquie
 Sri Lanka
 Suisse
 Turkménistan
 Ukraine
 
+18 avril
+6 octobre
+25 février
+2 juillet
+29 avril
+21 juin
+29 janvier
+29 mai
+19 février
+11 juin
+25 juillet
+24 janvier
+24 septembre
+29 janvier
+26 septembre
+23 mars
 27 septembre
 15 octobre
 28 mars
@@ -953,18 +976,68 @@ Ukraine
 
 a
 
+16
+
 Entrée en vigueur
 
+2008
+2006
+2009
+2008 A
+2008 A
+2007
+2009
+2009
+2008 A
+2008 A
+2006
+2007
+2009
+2007
+2006
+2006
 2007
 2008
 2008 A
 2007
 
+18 mai
+7 juillet
+27 mars
+1er août
+29 mai
+21 juillet
+28 février
+28 juin
+20 mars
+11 juillet
+7 juillet
+7 juillet
+24 octobre
+7 juillet
+7 juillet
+7 juillet
 27 octobre
 14 novembre
 27 avril
 25 octobre
 
+2008
+2007
+2009
+2008
+2008
+2007
+2009
+2009
+2008
+2008
+2007
+2007
+2009
+2007
+2007
+2007
 2007
 2008
 2008
@@ -983,6 +1056,10 @@ des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit i
 public (DDIP), Section des traités internationaux, 3003 Berne.
 La Convention ne s’applique pas aux îles Féroé et au Groenland.
 
+Répression des actes de terrorisme nucléaire. Conv. internationale
+
+0.353.23
+
 Déclarations de la Suisse
 Conformément à l’art. 7, par. 4, de la Convention internationale pour la répression
 des actes de terrorisme nucléaire, la Suisse déclare que l’autorité compétente
@@ -995,4 +1072,10 @@ pénale sur les infractions visées à l’art. 2 de la Convention dans les cas 
 al. a, b, d et e de l’art. 9, par. 2. S’agissant de l’alinéa c de l’art. 9, par. 2, la compétence est donnée si l’auteur se trouve en Suisse ou est extradé en Suisse.
 L’action susmentionnée a été effectuée le 15 octobre 2008.
 
-16
+17
+
+0.353.23
+
+18
+
+Extradition
