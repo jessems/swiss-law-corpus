@@ -4,8 +4,8 @@ sr: "0.814.322"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/867_867_867"
 title: "Protokoll vom 28. September 1984 zum Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung betreffend die langfristige Finanzierung des Programms über die Zusammenarbeit bei der Messung und Bewertung der weiträumigen Übertragung von luftverunreinigenden Stoffen in Europa (EMEP) (mit Anhang)"
 lang: "de"
-version: "2006-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20060118/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20060118-de-pdf-a.pdf"
+version: "2009-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20091007/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20091007-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,11 +22,11 @@ Abgeschlossen in Genf am 28. September 1984
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Juli 1985
 In Kraft getreten für die Schweiz am 28. Januar 1988
 
-(Stand am 14. März 2006)
+(Stand am 7. Oktober 2009)
 
 Die Vertragsparteien
-unter Hinweis darauf, dass das Übereinkommen2 über weiträumige grenzüberschreitende Luftverunreinigung (im folgenden als «Übereinkommen» bezeichnet) am 16.
-März 1983 in Kraft getreten ist,
+unter Hinweis darauf, dass das Übereinkommen2 über weiträumige grenzüberschreitende Luftverunreinigung (im folgenden als «Übereinkommen» bezeichnet) am
+16. März 1983 in Kraft getreten ist,
 im Bewusstsein der Bedeutung des in den Artikeln 9 und 10 des Übereinkommens
 bezeichneten «Programms über die Zusammenarbeit bei der Messung und Bewertung der weiträumigen Übertragung von luftverunreinigenden Stoffen in Europa»
 (im folgenden als «EMEP» bezeichnet),
@@ -120,13 +120,15 @@ geleistet.
 2. Das Exekutivorgan prüft die Notwendigkeit einer Änderung des Anhangs:
 a)
 
-wenn sich der Jahreshaushalt des EMEP gegenüber dem für das Jahr des Inkrafttretens dieses Protokolls bzw. für das Jahr der letzten Änderung des
+wenn sich der Jahreshaushalt des EMEP gegenüber dem für das Jahr des
+Inkrafttretens dieses Protokolls bzw. für das Jahr der letzten Änderung des
 Anhangs, sofern diese später erfolgt, angenommenen Jahreshaushalt um das
 Zweieinhalbfache erhöht;
 
 b)
 
-wenn das Exekutivorgan auf Empfehlung des Lenkungsorgans ein neues internationales Zentrum bestimmt;
+wenn das Exekutivorgan auf Empfehlung des Lenkungsorgans ein neues
+internationales Zentrum bestimmt;
 
 c)
 
@@ -217,8 +219,8 @@ hinterlegt haben und
 
 b)
 
-die UNO-Beitragsanteile dieser Staaten und Organisationen insgesamt 40
-Prozent übersteigen.
+die UNO-Beitragsanteile dieser Staaten und Organisationen insgesamt
+40 Prozent übersteigen.
 
 2. Für alle in Artikel 8 Absatz 1 bezeichneten Staaten und Organisationen, die
 dieses Protokoll ratifizieren, annehmen oder genehmigen oder ihm beitreten, nachdem die Voraussetzungen für sein Inkrafttreten nach Absatz 1 erfüllt sind, tritt das
@@ -250,11 +252,8 @@ Geschehen zu Genf am 28. September 1984.
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang nach Artikel 4 des Protokolls zum Übereinkommen von 1979
-über weiträumige grenzüberschreitende Luftverunreinigung betreffend
-die langfristige Finanzierung des Programms über die Zusammenarbeit
-bei der Messung und Bewertung der weiträumigen Übertragung
-von luftverunreinigenden Stoffen in Europa (EMEP)
+Anhang
+(Art. 4)
 Die Pflichtbeiträge im Rahmen der Aufteilung der Ausgaben zur Finanzierung des
 Programms über die Zusammenarbeit bei der Messung und Bewertung der weiträumigen Übertragung von luftverunreinigenden Stoffen in Europa (EMEP) werden
 nach folgendem Schlüssel berechnet:
@@ -319,6 +318,7 @@ Niederlande
 Vereinigtes Königreich
 Europäische Wirtschaftsgemeinschaft
 Insgesamt
+
 6
 
 2,36
@@ -349,7 +349,7 @@ Bestandteil des Protokolls über die Finanzierung des EMEP.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 18. Januar 20064
+Geltungsbereich am 7. Oktober 20094
 Vertragsstaaten
 
 Ratifikation
@@ -381,6 +381,7 @@ Litauen
 Luxemburg
 Malta
 Monaco
+Montenegro
 Niederlande
 Norwegen
 Österreich
@@ -390,14 +391,13 @@ Rumänien
 Russland
 Schweden
 Schweiz
-Serbien und Montenegro
+Serbien
 Slowakei
 Slowenien
 Spanien
 Tschechische Republik
 Türkei
 Ukraine
-Ungarn
 
 4. Oktober
 1985
@@ -444,6 +444,8 @@ Ungarn
 1997 B
 27. August
 1999 B
+23. Oktober
+2006 N
 22. Oktober
 1985
 12. März
@@ -473,8 +475,6 @@ Ungarn
 20. Dezember 1985
 30. August
 1985
-8. Mai
-1985
 
 28. Januar
 1988
@@ -502,6 +502,8 @@ Ungarn
 12. Juni
 1997
 25. November 1999
+3. Juni
+2006
 28. Januar
 1988
 28. Januar
@@ -533,8 +535,6 @@ Ungarn
 1988
 28. Januar
 1988
-28. Januar
-1988
 
 4
 
@@ -548,8 +548,8 @@ Ungarn
 1988
 2002
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 Weiträumige grenzüberschreitende Luftverunreinigung – Prot. von 1984
 
@@ -564,10 +564,13 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Ungarn
 Vereinigte Staaten
 Vereinigtes Königreich
 Zypern
 
+8. Mai
+1985
 29. Oktober
 1984
 12. August
@@ -576,11 +579,17 @@ Zypern
 
 28. Januar
 28. Januar
+28. Januar
 18. Februar
+
+a
 
 1988
 1988
+1988
 1992
+
+Für das Königreich in Europa.
 
 9
 
