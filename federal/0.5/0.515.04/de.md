@@ -4,8 +4,8 @@ sr: "0.515.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1430_1431_1431"
 title: "Vertrag vom 11. Februar 1971 über das Verbot der Anbringung von Kernwaffen und anderen Massenvernichtungswaffen auf dem Meeresboden und im Meeresgrund"
 lang: "de"
-version: "2004-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1430_1431_1431/20041222/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1430_1431_1431-20041222-de-pdf-a.pdf"
+version: "2009-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1430_1431_1431/20091007/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1430_1431_1431-20091007-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 26. Juni 19732
 Schweizerische Ratifikationsurkunde hinterlegt am 4. Mai 1976
 In Kraft getreten für die Schweiz am 4. Mai 1976
 
-(Stand am 8. März 2005)
+(Stand am 7. Oktober 2009)
 
 Die Staaten, die Vertragsparteien sind,
 in Anerkennung des gemeinsamen Interesses der Menschheit an den Fortschritten
@@ -189,12 +189,14 @@ Februar neunzehnhunderteinundsiebzig.
 
 Kriegsverhütung
 
-Geltungsbereich des Vertrages am 22. Dezember 2004
+Geltungsbereich des Vertrages am 7. Oktober 20096
 Vertragsstaaten
 
 Ratifikationa
 Beitritt (B)
 Nachfolgeerklärung (N)
+
+Inkrafttreten
 
 Afghanistan
 Antigua und Barbuda
@@ -210,21 +212,21 @@ Botsuana
 Brasilien*
 Bulgarien
 China*
-China (Taiwan)
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
-Deutschland**
+Deutschland* **
 Dominikanische Republik
 Finnland
 Ghana
 Griechenland
+Guatemala
 Guinea-Bissau
 Indien*
 Irak
 Iran
 Irland
 Island
-Italien*
+Italien
 Jamaika
 Japan
 Jemen
@@ -235,185 +237,156 @@ Katar
 Kongo (Brazzaville)
 Korea (Süd-)
 Kroatien
-Laos
-Lesotho
-Lettland
 
 22. April
-16. November
+1971
+16. November 1988 N
 21. März
+1983
 12. Juli
+1977
 23. Januar
+1973
 7. Juni
-14. September
-20. November
+1989 B
+14. September 1971
+20. November 1972
 19. Juni
+1986
 15. August
-10. November
+1994 N
+10. November 1972
 10. Mai
+1988
 16. April
+1971
 28. Februar
-22. Februar
+1991 B
 14. Januar
+1972 B
 15. Juni
-18. November
+1971
+18. November 1975
 11. Februar
+1972
 8. Juni
+1971
 9. August
+1972
 28. Mai
+1985
+1. April
+1996
 20. August
+1976 B
 20. Juli
-13. September
+1973 B
+13. September 1972
 26. August
+1971
 19. August
+1971
 30. Mai
-3. September
+1972
+3. September 1974
 30. Juli
+1986
 21. Juni
+1971
 1. Juni
+1979
 17. August
+1971
 17. Mai
+1972
 24. Oktober
-12. November
+1979 B
+12. November 1974 B
 23. Oktober
+1978 B
 25. Juni
+1987
 12. Juni
-19. Oktober
-3. April
-24. Juni
+1993 N
+
+18. Mai
+1972
+1. November 1981
+21. März
+1983
+12. Juli
+1977
+23. Januar
+1973
+7. Juni
+1989
+18. Mai
+1972
+20. November 1972
+19. Juni
+1986
+6. März
+1992
+10. November 1972
+10. Mai
+1988
+18. Mai
+1972
+28. Februar
+1991
+18. Mai
+1972
+18. Mai
+1972
+18. November 1975
+18. Mai
+1972
+18. Mai
+1972
+9. August
+1972
+28. Mai
+1985
+1. April
+1996
+20. August
+1976
+20. Juli
+1973
+13. September 1972
+18. Mai
+1972
+18. Mai
+1972
+30. Mai
+1972
+3. September 1974
+30. Juli
+1986
+18. Mai
+1972
+1. Juni
+1979
+18. Mai
+1972
+18. Mai
+1972
+24. Oktober
+1979
+12. November 1974
+23. Oktober
+1978
+25. Juni
+1987
+8. Oktober
+1991
 
 6
 
-In-Kraft-Treten
+6
 
-1971
-1988 N
-1983
-1977
-1973
-1989 B
-1971
-1972
-1986
-1994 N
-1972
-1988
-1971
-1991 B
-1972
-1972 B
-1971
-1975
-1972
-1971
-1972
-1985
-1976 B
-1973 B
-1972
-1971
-1971
-1972
-1974
-1986
-1971
-1979
-1971
-1972
-1979 B
-1974 B
-1978 B
-1987
-1993 N
-1971
-1973
-1992 B
-
-18. Mai
-1. November
-21. März
-12. Juli
-23. Januar
-7. Juni
-18. Mai
-20. November
-19. Juni
-6. März
-10. November
-10. Mai
-18. Mai
-28. Februar
-18. Mai
-18. Mai
-18. Mai
-18. November
-18. Mai
-18. Mai
-9. August
-28. Mai
-20. August
-20. Juli
-13. September
-18. Mai
-18. Mai
-30. Mai
-3. September
-30. Juli
-18. Mai
-1. Juni
-18. Mai
-18. Mai
-24. Oktober
-12. November
-23. Oktober
-25. Juni
-8. Oktober
-18. Mai
-3. April
-24. Juni
-
-1972
-1981
-1983
-1977
-1973
-1989
-1972
-1972
-1986
-1992
-1972
-1988
-1972
-1991
-1972
-1972
-1972
-1975
-1972
-1972
-1972
-1985
-1976
-1973
-1972
-1972
-1972
-1972
-1974
-1986
-1972
-1979
-1972
-1972
-1979
-1974
-1978
-1987
-1991
-1972
-1973
-1992
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.515.04
 
@@ -425,303 +398,290 @@ Ratifikationa
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Laos
+Lesotho
+Lettland
 Libyen
-6. Juli
 Liechtenstein
-30. Mai
 Luxemburg
-11. November
 Malaysia
-21. Juni
 Malta
-4. Mai
 Marokko
-26. Juli
 Mauritius
-23. April
 Mexiko*
-23. März
 Mongolei
-8. Oktober
+Montenegro
 Nepal
-6. Juli
 Neuseeland
-24. Februar
 Nicaragua
-7. Februar
-Niederlande*
-14. Januar
+Niederlande
 Aruba
-20. Dezember
 Niederländische Antillen
-14. Januar
 Niger
-9. August
 Norwegen
-28. Juni
 Österreich
-10. August
 Panama
-20. März
 Philippinen
-5. November
 Polen
-15. November
 Portugal
-24. Juni
 Ruanda
-20. Mai
 Rumänien
-10. Juli
 Russland
-18. Mai
 Salomoninseln
-17. Juni
 Sambia
-9. Oktober
 São Tomé und Príncipe
-24. August
 Saudi-Arabien
-23. Juni
 Schweden
-28. April
 Schweiz
-4. Mai
-Serbien und Montenegro*
-25. Oktober
+Serbien
 Seychellen
-12. März
 Singapur
-10. September
 Slowakei
-17. Mai
 Slowenien
-7. April
 Spanien
-15. Juli
-St. Vincent und die Grenadinen 13. Mai
+St. Vincent und die Grenadinen
 Südafrika
-14. November
 Swasiland
-9. August
-Togo
-28. Juni
-Tschechische Republik
-24. März
-Tunesien
-22. Oktober
-Türkei
+
 19. Oktober
-
-In-Kraft-Treten
-
-1990 B
-1991 B
-1982
-1972
 1971
-1971
-1971
-1984 B
-1971
-1971
-1972
+3. April
 1973
-1976
-1985
-1976
-1971
-1971
-1972
-1974
-1993 B
-1971
-1975 B
-1975
-1972
-1972
-1981 N
-1972 B
-1979 B
-1972
-1972
-1976
-1973
-1985 B
-1976
-1993 N
-1992 N
-1987 B
-1999 N
-1973
-1971
-1971
-1993 N
-1971
-1972
-
-6. Juli
-30. Mai
-11. November
-21. Juni
-18. Mai
-18. Mai
-18. Mai
-23. März
-18. Mai
-18. Mai
-18. Mai
-7. Februar
-14. Januar
-1. Januar
-14. Januar
-18. Mai
-18. Mai
-10. August
-20. März
-5. November
-18. Mai
 24. Juni
-20. Mai
-10. Juli
-18. Mai
-7. Juli
-9. Oktober
-24. August
-23. Juni
-18. Mai
+1992 B
+6. Juli
+1990 B
+30. Mai
+1991 B
+11. November 1982
+21. Juni
+1972
 4. Mai
-25. Oktober
-12. März
-10. September
-1. Januar
-25. Juni
-15. Juli
-27. Oktober
-14. November
-18. Mai
-18. Mai
-1. Januar
-18. Mai
-19. Oktober
-
-1990
-1991
-1982
+1971
+26. Juli
+1971
+23. April
+1971
+23. März
+1984 B
+8. Oktober
+1971
+9. Januar
+2007 N
+6. Juli
+1971
+24. Februar
 1972
-1972
-1972
-1972
-1984
-1972
-1972
-1972
+7. Februar
 1973
+14. Januar
 1976
-1986
+20. Dezember 1985
+14. Januar
 1976
+9. August
+1971
+28. Juni
+1971
+10. August
 1972
-1972
-1972
+20. März
 1974
-1993
-1972
+5. November 1993 B
+15. November 1971
+24. Juni
+1975 B
+20. Mai
 1975
-1975
+10. Juli
 1972
+18. Mai
 1972
-1978
+17. Juni
+1981 N
+9. Oktober
+1972 B
+24. August
+1979 B
+23. Juni
 1972
-1979
+28. April
 1972
-1972
+4. Mai
 1976
+25. Oktober
 1973
-1985
-1976
-1993
+12. März
+1985 B
+10. September 1976
+17. Mai
+1993 N
+7. April
+1992 N
+15. Juli
+1987 B
+13. Mai
+1999 N
+14. November 1973
+9. August
+1971
+
+18. Mai
+1972
+3. April
+1973
+24. Juni
+1992
+6. Juli
+1990
+30. Mai
 1991
-1987
-1979
+11. November 1982
+21. Juni
+1972
+18. Mai
+1972
+18. Mai
+1972
+18. Mai
+1972
+23. März
+1984
+18. Mai
+1972
+3. Juni
+2006
+18. Mai
+1972
+18. Mai
+1972
+7. Februar
 1973
+14. Januar
+1976
+1. Januar
+1986
+14. Januar
+1976
+18. Mai
 1972
+18. Mai
 1972
+10. August
+1972
+20. März
+1974
+5. November 1993
+18. Mai
+1972
+24. Juni
+1975
+20. Mai
+1975
+10. Juli
+1972
+18. Mai
+1972
+7. Juli
+1978
+9. Oktober
+1972
+24. August
+1979
+23. Juni
+1972
+18. Mai
+1972
+4. Mai
+1976
+25. Oktober
+1973
+12. März
+1985
+10. September 1976
+1. Januar
 1993
-1972
+25. Juni
+1991
+15. Juli
+1987
+27. Oktober
+1979
+14. November 1973
+18. Mai
 1972
 7
 
 0.515.04
 
-Vertragsstaaten
-
 Kriegsverhütung
+
+Vertragsstaaten
 
 Ratifikationa
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Togo
+Tschechische Republik
+Tunesien
+Türkei
 Ukraine
-3. September
 Ungarn
-13. August
-Vereinigte Staaten
-18. Mai
+Vereinigte Staaten**
 Vereinigtes Königreich*
-18. Mai
-Anguilla
-18. Mai
-Brunei
-18. Mai
 Gebiete unter territorialer
-Souveränität des Vereinig18. Mai
-ten Königreichs
-St. Christoph und Nevis
-(St. Kitts und Nevis)
-18. Mai
+Souveränität des Vereinigten
+Königreichs
 Vietnam
-20. Juni
 Zentralafrikanische Republik
-9. Juli
 Zypern
-17. November
-*
-**
-a
 
-In-Kraft-Treten
-
+28. Juni
 1971
+24. März
+1993 N
+22. Oktober
 1971
+19. Oktober
+1972
+3. September 1971
+13. August
+1971
+18. Mai
+1972
+18. Mai
+1972
+
+18. Mai
+1. Januar
+18. Mai
+19. Oktober
+18. Mai
+18. Mai
+18. Mai
+18. Mai
+
+1972
+1993
 1972
 1972
+1972
+1972
+1972
+1972
+
+18. Mai
 1972 B
-1972 B
-
-18. Mai
-18. Mai
-18. Mai
-18. Mai
-18. Mai
-18. Mai
-
-1972
-1972
-1972
-1972
-1972
-1972
-
-1972 B
-
-18. Mai
-
-1972
-
-1972 B
+20. Juni
 1980 B
+9. Juli
 1981
-1971
+17. November 1971
 
 18. Mai
 20. Juni
@@ -733,153 +693,14 @@ In-Kraft-Treten
 1981
 1972
 
-Vorbehalte und Erklärungen siehe hiernach.
-Einwendungen siehe hiernach.
-Die Ratifikations- oder Beitrittsurkunden oder die Nachfolgeerklärungen werden bei den
-Regierungen der Vereinigten Staaten, des Vereinigten Königreichs und der Russischen
-Föderation, sei es gleichzeitig oder zu verschiedenen Zeitpunkten oder nur bei einer oder
-mehreren dieser Regierungen. Die in der Liste enthaltenen Daten betreffen die zuerst
-stattgefundene Hinterlegung.
-
-Vorbehalte und Erklärungen
-Argentinien
-Bei der Hinterlegung der Ratifikationsurkunde hat Argentinien erklärt:
-Aufgrund der Bestimmungen des Artikels IV, dessen Wortlaut und Sinn wir strikte
-befolgen, ist es unser Wunsch, ausdrücklich unsere Ansicht festzuhalten, dass nach
-unserer Auslegung die Hinweise auf die Freiheiten der Hohen See in keiner Weise
-ein Urteil über die verschiedenen Standpunkte zu den Fragen des internationalen
-Seerechts vorwegnehmen. Im selben Zusammenhang verstehen wir die Erwähnung
-der Erforschungs- und Ausbeutungsrechte der Küstenstaaten an ihren Festlandsockeln als nur deshalb erfolgt, weil diese Rechte am ehesten von einem Nachprüfungsverfahren betroffen sein könnten. Mit anderen Worten schliessen wir hinfort
-jede Möglichkeit aus, mittels dieses Vertrags bestimmte Standpunkte hinsichtlich
-der Festlandsockel zu festigen, die anderen, gestützt auf unterschiedliche Begriffsbestimmungen, Schaden zufügen können.
+*
+**
 
 8
 
-Verbot der Anbringung von Kernwaffen auf dem Meeresboden
-
-0.515.04
-
-Brasilien
-Die brasilianische Regierung wünscht zu erklären, dass nichts im vorliegenden
-Vertrag im Sinne einer Beeinträchtigung der souveränen Rechte Brasiliens, gemäss
-dem Seerechtsübereinkommen der Vereinten Nationen, über die der brasilianischen
-Küste vorgelagerte Meereszone, den Meeresboden und seinen Untergrund ausgelegt
-werden darf. Im Sinne der brasilianischen Regierung bezieht sich das Wort «Beobachtung» in Artikel III Absatz I des Vertrages gemäss Völkerrecht nur auf die
-gelegentliche Beobachtung im Rahmen der normalen Schiffahrt.
-China
-Die chinesische Regierung bekräftigt, dass der Vertrag nicht so auszulegen ist, als
-beeinträchtige er in irgendeiner Weise die souveränen Rechte und die anderen Rechte der Volksrepublik China in bezug auf ihr Küstenmeer sowie das Meeresgebiet,
-den Meeresboden und den Meeresuntergrund, die an ihr Küstenmeer angrenzen.
-Indien
-Indien vertritt den Standpunkt, dass andere Staaten seinen Festlandsockel nicht für
-militärische Zwecke benützen dürfen. Infolgedessen gibt es keine Einschränkung
-oder Begrenzung der Hoheitsrechte Indiens, als Küstenstaat, die auf oder unter
-seinem Festlandsockel eingebaute oder angebrachte Waffen, Bauten, Anlagen,
-Hilfen oder Anordnungen zu überprüfen, besichtigen, wegzuschaffen, zu zerstören
-oder Massnahmen zu ergreifen, die für seine Sicherheit als notwendig erachtet
-werden.
-Kanada
-Bei der Hinterlegung der Ratifikationsurkunde hat Kanada erklärt:
-i.
-
-Die kanadische Regierung ist der Ansicht, dass die Bestimmungen von Artikel I Absatz 1 nicht in dem Sinne ausgelegt werden können, dass ein Staat
-das Recht hat, Waffen, die nach Artikel I Absatz 1 nicht verboten sind, auf
-dem Meeresboden und im Meeresuntergrund ausserhalb der Zone der nationalen Gerichtshoheit einzubauen oder anzubringen, oder dass sie als eine
-Einschränkung des Grundsatzes aufgefasst werden, wonach dieser Meeresboden oder Meeresuntergrund ausschliesslich friedlichen Zwecken vorbehalten bleibt.
-
-ii.
-
-Die kanadische Regierung ist der Ansicht, dass die Bestimmungen der Artikel I, II und III nicht dahin ausgelegt werden können, dass irgendein Staat
-ausser dem Küstenstaat das Recht hat, Waffen, die nach Artikel I Absatz 1
-nicht verboten sind, auf dem Küstenstaat zugehörenden Festlandsockel oder
-Meeresuntergrund jenseits der äusseren Begrenzung der Zone des Meeresbodens, wie sie in Artikel I erwähnt und in Artikel II definiert ist, einzubauen oder anzubringen.
-
-iii. Die kanadische Regierung ist der Ansicht, dass die Bestimmungen von Artikel III nicht als eine Einschränkung oder Begrenzung der Rechte des Küstenstaates auf den Festlandsockel aufzufassen sind, welche ihm auf Grund
-seiner ausschliesslichen Hoheitsrechte erlauben, auf dem Küstenstaat zuge9
-
-0.515.04
-
-Kriegsverhütung
-
-hörenden Festlandsockel oder Meeresuntergrund jenseits der äusseren Begrenzung der Zone des Meeresbodens, wie sie in Artikel I erwähnt und in
-Artikel II definiert ist, eingebaute oder angebrachte Waffen, Bauten, Anlagen, Hilfen oder Anordnungen zu überprüfen, zu besichtigen oder wegzuschaffen.
-Mexiko
-1. Die mexikanische Regierung ist der Ansicht, dass keine Bestimmung des Vertrags, einschliesslich des Artikels 1, so ausgelegt werden kann, dass ein Staat das
-Recht hätte, Atom- oder andere Massenvernichtungswaffen oder jegliche Arten von
-Waffen oder militärische Einrichtungen auf dem Festlandsockel von Mexiko anzubringen.
-2. Als Folge davon behält sich die mexikanische Regierung das Recht vor, alle
-Waffen, militärischen Anlagen, Bauten, Einrichtungen oder Ausrüstungen auf dem
-Festlandsockel nachzuprüfen, zu inspizieren, zu entfernen oder zu zerstören, Atomoder andere Massenvernichtungswaffen inbegriffen.
-3. Die allseits bekannte Haltung der mexikanischen Regierung in allen internationalen Gremien, wo Abrüstungsverhandlungen stattgefunden haben, zielt auf eine
-allgemeine und völlige Abrüstung in möglichst allen Gebieten der Erde ab. In diesem Sinne tritt die mexikanische Regierung, obwohl sie einen Vertrag vorgezogen
-hätte, der unmissverständlich die Stationierung von Atom- oder anderen Massenvernichtungswaffen auf jeglichem Boden verbietet, dem vorliegenden Vertrag bei, der
-das genannte Verbot auf den Boden und den Untergrund des Meeres beschränkt, in
-der Erwägung, dass derselbe einen Schritt auf das Ziel des erwähnten, weltweiten
-Verbots durch Einrichtung von atomwaffenfreien Zonen auf der ganzen Erde darstellt.
-4. Nach Ansicht der mexikanischen Regierung, die das Seerechtsübereinkommen
-von 1982 unterzeichnet und ratifiziert hat, sind diejenigen Bestimmungen dieses
-Übereinkommens, welche mit den Vorschriften des Vertrags in einem Zusammenhang stehen, vollständig auf jenen anwendbar.
-
-Einwendungen
-Australien
-Die australische Regierung ist der Ansicht, dass die Erklärung Mexikos insoweit mit
-dem Völkerrecht unvereinbar ist, als es Ansprüche auf Rechte über den Festlandsockel geltend macht, die ein Küstenstaat nach dem Vertrag selbst oder nach dem
-Völkerrecht, wie es im Seerechtsübereinkommen von 1982 zum Ausdruck kommt,
-nicht auszuüben berechtigt ist.
-Deutschland
-Nach Ansicht der Regierung der Bundesrepublik Deutschland bezieht sich die Erklärung Mexikos vor allem auf Angelegenheiten, die der Vertrag, auf den sie sich
-bezieht, nicht behandelt. Die Erklärung ist für die Regierung der Bundesrepublik
-
-10
-
-Verbot der Anbringung von Kernwaffen auf dem Meeresboden
-
-0.515.04
-
-Deutschland insoweit nicht annehmbar, als sie Anspruch auf Rechte erhebt, die
-einem Küstenstaat nach allgemeinem Völkerrecht nicht zustehen.
-Vereinigte Staaten
-Zu den von Mexiko angebrachten Vorbehalten und Erklärungen:
-Nach Auffassung der Regierung der Vereinigten Staaten von Amerika bezieht sich
-der Meeresbodenvertrag nur auf Kernwaffen und sonstige Arten von Massenvernichtungswaffen sowie Einrichtungen für den Abschuss, die Lagerung, Erprobung
-oder Verwendung derartiger Waffen. Hinsichtlich dieser Waffen pflichten die Vereinigten Staaten Ihnen bei, dass kein Vertragsstaat derartige Waffen auf dem Festlandsockel von Mexiko anbringen darf.
-Was die in der genannten Erklärung der Regierung von Mexiko erwähnte Anbringung «jeglicher Arten von Waffen oder militärischen Einrichtungen» anbetrifft, sind
-die Vereinigten Staaten der Auffassung, dass der Vertrag keine anderen als die
-aufgeführten Arten von Waffen oder militärischem Gerät behandelt.
-Ausserdem vertreten die Vereinigten Staaten den Standpunkt, dass die in jenem Teil
-der genannten Erklärung zum Ausdruck gebrachte Ansicht sich nicht auf
-allgemeine Grundsätze des Völkerrechts stützen kann. Die einzigen Rechte, die ein
-Küstenstaat in bezug auf den Festlandsockel ausüben darf, gleichviel, ob dieser sich
-in der ausschliesslichen Wirtschaftszone oder ausserhalb davon befindet, sind diejenigen, die völkerrechtlich anerkannt sind und im Seerechtsübereinkommen von 1982
-ihren Niederschlag gefunden haben. Diese sorgfältig begrenzten Rechte
-beziehen sich auf wirtschaftliche Tätigkeiten, wissenschaftliche Meeresforschung,
-Bewirtschaftung der Naturschätze, Überwachung der Meeresverschmutzung und
-ähnliche Bereiche und weniger auf Angelegenheiten der von der Regierung von
-Mexiko in ihrer Erklärung bezeichneten Art. Nicht erwähnte Freiheiten der Hohen
-See stehen weiterhin der Völkergemeinschaft zu und unterliegen keiner küstenstaatlichen Kontrolle.
-Die Regierung der Vereinigten Staaten von Amerika weist die Regierung von Mexiko auf die Bestimmungen des Artikels III des Meeresbodenvertrags hin, die sich mit
-Nachprüfungs- und Inspektionsrechten befassen. Die Vereinigten Staaten gehen
-davon aus, dass Mexiko diese Rechte in einer Weise ausüben wird, die mit dem
-Meeresbodenvertrag vereinbar ist. Artikel III bestimmt, dass alle Vertragsstaaten
-«durch Beobachtung die Tätigkeiten anderer Vertragsstaaten» ausserhalb der
-Zwölfmeilenzone des Meeresbodens «nachprüfen» dürfen. Jener Artikel sieht auch
-vor, dass die Inspektion einer fragwürdigen Tätigkeit auf dem Meeresboden erst
-nach Konsultationen mit dem für die Tätigkeit verantwortlichen Vertragsstaat –
-wenn bekannt – vorgenommen wird. Ist der für die Tätigkeit verantwortliche
-Vertragsstaat unbekannt, «so kann der untersuchende Staat» eine Inspektion vornehmen; «er hat die in der Region der Tätigkeiten liegenden Vertragsparteien, einschliesslich aller Küstenstaaten, und jede andere Partei, die mitzuwirken wünscht,
-zur Teilnahme einzuladen».
-
-11
-
-0.515.04
-
-Kriegsverhütung
-
-Hinsichtlich der Beseitigung oder Zerstörung von auf dem Meeresboden befindlichen Gegenständen vertritt die Regierung der Vereinigten Staaten von Amerika den
-Standpunkt, dass der Meeresbodenvertrag sich nicht mit der Beseitigung oder Zerstörung von auf dem Meeresboden aufgefundenen Kernwaffen oder sonstigen Massenvernichtungswaffen oder dazugehörigem Gerät befasst.6
-
-6
-
-12
-
-AS 1989 1118
+Vorbehalte und Erklärungen.
+Einwendungen.
+Die Vorbehalte und Erklärungen werden mit Ausnahme derjenigen der Schweiz in der AS
+nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite
+der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
