@@ -4,8 +4,8 @@ sr: "0.515.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/472_472_472"
 title: "Trattato del 1<sup>o</sup> luglio 1968 di non proliferazione nucleare"
 lang: "it"
-version: "2003-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/472_472_472/20030710/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-472_472_472-20030710-it-pdf-a.pdf"
+version: "2009-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/472_472_472/20091007/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-472_472_472-20091007-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,14 +20,13 @@ Approvato dall’Assemblea federale il 14 dicembre 19762
 Istrumento di ratificazione depositato dalla Svizzera il 9 marzo 1977
 Entrato in vigore per la Svizzera il 9 marzo 1977
 
-(Stato 28 ottobre 2003)
+(Stato 7 ottobre 2009)
 
 Gli Stati firmatari di questo Trattato, d’ora in poi chiamati «Parti» del Trattato,
 considerando la catastrofe che investirebbe tutta l’umanità nel caso di un conflitto
 nucleare e la conseguente necessità di compiere ogni sforzo per stornarne il pericolo
 e di prendere le misure atte a garantire la sicurezza dei popoli;
-ritenendo che la proliferazione delle armi nucleari accrescerebbe seriamente il
-pericolo di conflitto nucleare;
+ritenendo che la proliferazione delle armi nucleari accrescerebbe seriamente il pericolo di conflitto nucleare;
 attenendosi alle risoluzioni dell’Assemblea generale delle Nazioni Unite che auspicano la conclusione di un accordo per prevenire l’ulteriore disseminazione delle
 armi nucleari;
 impegnandosi a collaborare nel facilitare l’applicazione delle garanzie dell’Agenzia
@@ -36,10 +35,9 @@ nucleare a scopi pacifici;
 esprimendo il loro appoggio alla ricerca, allo sviluppo e agli altri sforzi per promuovere l’applicazione, nel quadro del sistema di garanzie dell’Agenzia internazionale
 dell’energia atomica, del principio di un efficace controllo del flusso delle materie
 prime e dei materiali fissili speciali mediante l’impiego di strumenti e di altre tecniche in determinati punti strategici;
-affermando il principio secondo cui i benefici dell’applicazione pacifica della
-tecnologia nucleare, compresi i derivati di ogni genere, che le Potenze nucleari
-possono ricavare dallo sviluppo di congegni nucleari esplosivi, devono essere resi
-accessibili per scopi pacifici a tutte le Parti, siano esse o meno militarmente nucleari;
+affermando il principio secondo cui i benefici dell’applicazione pacifica della tecnologia nucleare, compresi i derivati di ogni genere, che le Potenze nucleari possono
+ricavare dallo sviluppo di congegni nucleari esplosivi, devono essere resi accessibili
+per scopi pacifici a tutte le Parti, siano esse o meno militarmente nucleari;
 convinti che, nell’applicare questo principio, tutte le Parti hanno il diritto di partecipare allo scambio quanto possibile ampio di informazioni scientifiche e di contribuire, sia unilateralmente sia in cooperazione con altri Stati, all’ulteriore sviluppo
 delle applicazioni pacifiche dell’energia nucleare;
 dichiarando la loro intenzione di porre termine, il più presto possibile, alla corsa agli
@@ -68,14 +66,13 @@ desiderando promuovere la distensione internazionale ed il rafforzamento della f
 liquidazione di tutte le riserve esistenti e l’eliminazione delle armi nucleari, coi loro
 vettori, dagli arsenali nazionali mediante un trattato sul disarmo generale e completo
 sotto stretto ed efficace controllo internazionale;
-richiamando che, in conformità alla Carta delle Nazioni Unite, gli Stati devono astenersi, nelle loro relazioni internazionali, dal ricorrere alla minaccia o all’uso della
-forza, sia volgendola contro l’integrità territoriale o contro l’indipendenza politica di
-ognuno, sia in ogni altra forma incompatibile con gli scopi delle Nazioni Unite, e
-che è necessario promuovere l’instaurazione ed il mantenimento della pace e della
-sicurezza internazionali destinando agli armamenti la minore quantità possibile delle
-risorse umane ed economiche mondiali,
+richiamando che, in conformità alla Carta delle Nazioni Unite4, gli Stati devono
+astenersi, nelle loro relazioni internazionali, dal ricorrere alla minaccia o all’uso
+della forza, sia volgendola contro l’integrità territoriale o contro l’indipendenza
+politica di ognuno, sia in ogni altra forma incompatibile con gli scopi delle Nazioni
+Unite, e che è necessario promuovere l’instaurazione ed il mantenimento della pace
+e della sicurezza internazionali destinando agli armamenti la minore quantità possibile delle risorse umane ed economiche mondiali,
 hanno concordato quanto segue:
-
 Art. I
 Ciascuno degli Stati militarmente nucleari, che sia Parte del Trattato, si impegna a
 non trasferire a chicchessia armi nucleari o altri congegni nucleari esplosivi, ovvero
@@ -92,17 +89,19 @@ altri congegni nucleari esplosivi.
 Art. III
 1. Ciascuno degli Stati militarmente non nucleari, che sia Parte del Trattato, si
 impegna ad accettare le garanzie fissate in un accordo da negoziare e concludere con
-l’Agenzia internazionale per l’energia atomica, conformemente allo Statuto4 della
+l’Agenzia internazionale per l’energia atomica, conformemente allo Statuto5 della
 medesima ed al suo sistema di garanzie, al solo scopo di accertare l’adempimento
 3
 4
+5
 
 2
 
 RS 0.515.01
+RS 0.120
 RS 0.732.011
 
-Non proliferazione nucleare – Trattato
+Non proliferazione nucleare. Trattato
 
 0.515.03
 
@@ -119,8 +118,7 @@ giurisdizione, o intraprese, sotto il suo controllo, in qualsiasi luogo.
 b) strumenti o materiali appositamente progettati o preparati per la lavorazione,
 l’impiego o la produzione di materiali fissili speciali, a qualsiasi Stato militarmente
 non nucleare che intenda servirsene per scopi pacifici, qualora tali materie prime o
-materiali fissili speciali non siano soggetti alle garanzie richieste dal presente
-articolo.
+materiali fissili speciali non siano soggetti alle garanzie richieste dal presente articolo.
 3. Le garanzie contemplate nel presente articolo vanno applicate in modo conforme
 all’articolo IV del presente Trattato e non devono ostacolare lo sviluppo economico
 e tecnologico delle Parti o la cooperazione internazionale nel campo delle attività
@@ -129,21 +127,13 @@ attrezzature per la lavorazione, l’impiego o la produzione di materiale nuclea
 scopi pacifici, giusta le disposizioni del presente articolo e il principio di garanzia
 enunciato nel Preambolo.
 4. Gli Stati militarmente non nucleari, che siano Parti del Trattato, concluderanno,
-in ottemperanza alle esigenze del presente articolo, sia individualmente sia
-congiuntamente con altri Stati, accordi con l’Agenzia internazionale per l’energia
-atomica in conformità con lo Statuto della medesima. I negoziati per tali accordi
-avranno inizio entro 180 giorni dall’entrata in vigore del presente Trattato. Per gli
-Stati che depositeranno i loro strumenti di ratificazione o d’adesione dopo detto
-periodo, i negoziati avranno inizio appena essi depositeranno detti strumenti di ratificazione o di adesione. Tali accordi dovranno entrare in vigore non più tardi di 18
-mesi dall’avvio dei negoziati.
+in ottemperanza alle esigenze del presente articolo, sia individualmente sia congiuntamente con altri Stati, accordi con l’Agenzia internazionale per l’energia atomica in conformità con lo Statuto della medesima. I negoziati per tali accordi avranno inizio entro 180 giorni dall’entrata in vigore del presente Trattato. Per gli Stati
+che depositeranno i loro strumenti di ratificazione o d’adesione dopo detto periodo, i
+negoziati avranno inizio appena essi depositeranno detti strumenti di ratificazione o
+di adesione. Tali accordi dovranno entrare in vigore non più tardi di 18 mesi dall’avvio dei negoziati.
 Art. IV
-1. Nessuna disposizione del presente Trattato deve essere considerata come
-pregiudizievole per il diritto inalienabile delle Parti di promuovere la ricerca, la
-produzione e l’utilizzazione pacifica dell’energia nucleare, senza discriminazione e
-conformemente alle disposizioni degli articoli I e II qui innanzi.
-2. Tutte le Parti si impegnano a facilitare lo scambio più intenso possibile di attrezzature, materiali ed informazioni scientifiche e tecnologiche, per l’uso pacifico
-dell’energia nucleare, ed hanno diritto a partecipare a tale scambio. Le Parti, in
-condizioni di farlo, debbono anche collaborare contribuendo, sia individualmente sia
+1. Nessuna disposizione del presente Trattato deve essere considerata come pregiudizievole per il diritto inalienabile delle Parti di promuovere la ricerca, la produzione e l’utilizzazione pacifica dell’energia nucleare, senza discriminazione e conformemente alle disposizioni degli articoli I e II qui innanzi.
+2. Tutte le Parti si impegnano a facilitare lo scambio più intenso possibile di attrezzature, materiali ed informazioni scientifiche e tecnologiche, per l’uso pacifico dell’energia nucleare, ed hanno diritto a partecipare a tale scambio. Le Parti, in condizioni di farlo, debbono anche collaborare contribuendo, sia individualmente sia
 assieme ad altri Stati od organizzazioni internazionali, all’ulteriore sviluppo delle
 applicazioni pacifiche dell’energia nucleare soprattutto nei territori degli Stati non
 nucleari, che siano Parti del Trattato, tenendo debitamente conto delle necessità delle
@@ -156,14 +146,12 @@ Prevenzione della guerra
 
 Art. V
 Ciascuna Parte si impegna ad adottare misure atte ad assicurare che, conformemente
-al presente Trattato, sotto adeguato controllo internazionale e mediante idonee
-procedure internazionali, i vantaggi potenziali derivanti da qualsiasi impiego pacifico delle esplosioni nucleari siano resi accessibili alle Parti militarmente non nucleari,
-su base non discriminatoria, e che i costi addebitati a queste Parti per i congegni
-esplosivi impiegati vengano tenuti quanto possibile bassi e siano escluse le spese per
-la ricerca e la messa a punto. Le Parti militarmente non nucleari potranno ottenere
-tali vantaggi in base ad uno o più accordi internazionali particolari, oppure tramite
-un idoneo organismo internazionale, con adeguata rappresentanza degli Stati non
-nucleari. Negoziati in tal senso avranno inizio il più presto possibile dopo l’entrata in
+al presente Trattato, sotto adeguato controllo internazionale e mediante idonee procedure internazionali, i vantaggi potenziali derivanti da qualsiasi impiego pacifico
+delle esplosioni nucleari siano resi accessibili alle Parti militarmente non nucleari, su
+base non discriminatoria, e che i costi addebitati a queste Parti per i congegni esplosivi impiegati vengano tenuti quanto possibile bassi e siano escluse le spese per la
+ricerca e la messa a punto. Le Parti militarmente non nucleari potranno ottenere tali
+vantaggi in base ad uno o più accordi internazionali particolari, oppure tramite un
+idoneo organismo internazionale, con adeguata rappresentanza degli Stati non nucleari. Negoziati in tal senso avranno inizio il più presto possibile dopo l’entrata in
 vigore del Trattato. Le Parti militarmente non nucleari potranno anche, se lo desiderano, ottenere tali vantaggi mediante accordi bilaterali.
 Art. VI
 Ciascuna Parte si impegna a concludere in buona fede trattative su misure efficaci
@@ -190,7 +178,7 @@ in vigore all’atto del deposito dello strumento di ratificazione dell’emenda
 
 4
 
-Non proliferazione nucleare – Trattato
+Non proliferazione nucleare. Trattato
 
 0.515.03
 
@@ -203,20 +191,16 @@ Art. IX
 1. Il presente Trattato è aperto alla firma di tutti gli Stati. Qualsiasi Stato che non
 abbia sottoscritto il presente Trattato prima della sua entrata in vigore, conformemente al paragrafo 3 del presente articolo, potrà accedervi in ogni momento.
 2. Il presente Trattato sarà sottoposto alla ratificazione degli Stati firmatari. Gli
-strumenti di ratificazione e di adesione saranno depositati presso i governi
-dell’Unione delle Repubbliche socialiste sovietiche, del Regno Unito di Gran Bretagna e Irlanda del Nord e degli Stati Uniti d’America, che sono qui designati come
-governi depositari.
+strumenti di ratificazione e di adesione saranno depositati presso i governi dell’Unione delle Repubbliche socialiste sovietiche, del Regno Unito di Gran Bretagna
+e Irlanda del Nord e degli Stati Uniti d’America, che sono qui designati come governi depositari.
 3. Il presente Trattato entrerà in vigore non appena sarà stato ratificato dagli Stati i
-cui governi sono designati come depositari e da quaranta altri Stati firmatari del
-presente Trattato e dopo il deposito dei loro strumenti di ratificazione. In questo
-Trattato viene definito «militarmente nucleare» uno Stato che ha fabbricato e fatto
+cui governi sono designati come depositari e da quaranta altri Stati firmatari del presente Trattato e dopo il deposito dei loro strumenti di ratificazione. In questo Trattato viene definito «militarmente nucleare» uno Stato che ha fabbricato e fatto
 esplodere un’arma nucleare o un altro congegno esplosivo innanzi il 1° gennaio
 1967.
 4. Per quegli Stati che depositeranno i loro strumenti di ratificazione o d’adesione
 dopo l’entrata in vigore del presente Trattato, questo entrerà in vigore alla data in cui
 verranno depositati gli strumenti di ratificazione o d’adesione.
-5. I governi depositari informeranno prontamente tutti gli Stati, che avranno sottoscritto il presente Trattato o vi avranno aderito, sulla data di ciascuna firma, di
-ciascun deposito di strumento di ratificazione o d’adesione, sulla data dell’entrata in
+5. I governi depositari informeranno prontamente tutti gli Stati, che avranno sottoscritto il presente Trattato o vi avranno aderito, sulla data di ciascuna firma, di ciascun deposito di strumento di ratificazione o d’adesione, sulla data dell’entrata in
 vigore del presente Trattato, nonché sulla data di ricevimento di ogni richiesta di
 convocazione di una conferenza o di ogni altra comunicazione.
 6. Il presente Trattato sarà registrato da parte dei governi depositari conformemente
@@ -241,9 +225,8 @@ oppure se potrà essere rinnovato per uno o più periodi di tempo di durata stab
 Questa decisione sarà adottata alla maggioranza delle Parti.
 Art. XI
 Il presente Trattato, i cui testi in inglese, russo, francese, spagnolo e cinese fanno
-ugualmente fede, sarà depositato negli archivi dei governi depositari. Copie
-conformi debitamente autenticate del presente Trattato saranno consegnate dai
-governi depositari ai governi degli altri Stati firmatari e aderenti.
+ugualmente fede, sarà depositato negli archivi dei governi depositari. Copie conformi debitamente autenticate del presente Trattato saranno consegnate dai governi
+depositari ai governi degli altri Stati firmatari e aderenti.
 In fede di che, i sottoscritti, debitamente autorizzati all’uopo, hanno firmato il presente Trattato.
 Fatto, in tre esemplari, a Londra, Mosca e Washington, il 1° luglio 1968.
 (Seguono le firme)
@@ -252,27 +235,27 @@ Fatto, in tre esemplari, a Londra, Mosca e Washington, il 1° luglio 1968.
 
 0.515.03
 
-Non proliferazione nucleare – Trattato
+Non proliferazione nucleare. Trattato
 
-Campo di applicazione del trattato il 10 luglio 2003
+Campo di applicazione il 7 ottobre 20096
 Stati partecipanti
 
-Ratificaa
+Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
-Afganistan
+Afghanistan
 Albania
 Algeria
 Andorra
 Angola
 Antigua e Barbuda
 Arabia Saudita
-Argentina
+Argentina*
 Armenia
 Australia
-Austria
+Austria**
 Azerbaigian
 Bahamas
 Bahrein
@@ -295,14 +278,12 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina
 Hong Kong
 Cipro
-Città del Vaticano
-Colombia
-Comore
 
 4 febbraio
 12 settembre
@@ -337,14 +318,14 @@ Comore
 8 gennaio
 8 gennaio
 24 ottobre
+24 marzo
 10 marzo
 25 maggio
 9 marzo
 1° luglio
 10 febbraio
-25 febbraio
-8 aprile
-4 ottobre
+
+6
 
 Entrata in vigore
 
@@ -381,98 +362,88 @@ Entrata in vigore
 1969
 1969
 1979 A
+1993 S
 1971
 1995 A
 1992 A
 1997
 1970
-1971 A
-1986
-1995 A
 
 5 marzo
-12 settembre
+1970
+12 settembre 1990
 12 gennaio
+1995
 7 giugno
+1996
 14 ottobre
-1° novembre
+1996
+1° novembre 1981
 3 ottobre
+1988
 10 febbraio
+1995
 21 giugno
+1993
 23 gennaio
+1973
 5 marzo
-22 settembre
+1970
+22 settembre 1992
 10 luglio
-3 novembre
+1973
+3 novembre 1988
 31 agosto
+1979
 21 febbraio
-22 luglio
-2 maggio
-21 settembre
-31 ottobre
-23 maggio
-26 maggio
-6 marzo
-5 marzo
-18 settembre
-26 marzo
-5 marzo
-5 marzo
-19 marzo
-2 giugno
-5 marzo
-5 marzo
-24 ottobre
-10 marzo
-25 maggio
-9 marzo
-1° luglio
-5 marzo
-25 febbraio
-8 aprile
-4 ottobre
-
-1970
-1990
-1995
-1996
-1996
-1981
-1988
-1995
-1993
-1973
-1970
-1992
-1973
-1988
-1979
 1980
+22 luglio
 1993
+2 maggio
 1975
-1981
+21 settembre 1981
+31 ottobre
 1972
+23 maggio
 1985
+26 maggio
 1970
+6 marzo
 1992
+5 marzo
 1970
-1998
+18 settembre 1998
+26 marzo
 1985
+5 marzo
 1970
+5 marzo
 1970
+19 marzo
 1971
+2 giugno
 1972
+5 marzo
 1970
+5 marzo
 1970
+24 ottobre
 1979
+1° gennaio 1993
+10 marzo
 1971
+25 maggio
 1995
+9 marzo
 1992
+1° luglio
 1997
+5 marzo
 1970
-1971
-1986
-1995
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 7
 
 0.515.03
@@ -481,21 +452,27 @@ Prevenzione della guerra
 
 Stati partecipanti
 
-Ratificaa
+Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Città del Vaticano
+Colombia
+Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)*
 Costa Rica
+Côte d'Ivoire
 Croazia*
 Cuba
-Côte d'Ivoire
 Danimarca
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto*
 El Salvador
@@ -525,207 +502,192 @@ Guinea-Bissau
 Guyana
 Haiti
 Honduras
-Indonesia
-Iran
-Iraq
-Irlanda
-Islanda
+Indonesia*
 
+25 febbraio
+1971 A
+8 aprile
+1986
+4 ottobre
+1995 A
 23 ottobre
+1978 A
 4 agosto
-12 dicembre
+1970
+12 dicembre 1985 A
 23 aprile
+1975
 3 marzo
-29 giugno
-4 novembre
+1970
 6 marzo
+1973
+29 giugno
+1992 S
+4 novembre 2002 A
 3 gennaio
+1969
 10 agosto
+1984 S
+24 luglio
+1971
 7 marzo
+1969
 26 febbraio
+1981
 11 luglio
-26 settembre
+1972
+26 settembre 1995 A
 16 marzo
+1995 A
 7 gennaio
+1992 A
 5 febbraio
+1970
 18 luglio
+1972
 5 ottobre
+1972
 5 febbraio
+1969
 3 agosto
+1992 A
 19 febbraio
+1974 A
 12 maggio
+1975
 7 marzo
+1994 A
 2 maggio
+1975
 4 maggio
+1970
 5 marzo
+1970
 8 giugno
+1976
 16 ottobre
+1996
 11 febbraio
+1970
 11 marzo
-2 settembre
-22 settembre
+1970
+2 settembre 1975
+22 settembre 1970
 29 aprile
-1° novembre
+1985 A
+1° novembre 1984 A
 20 agosto
+1976 A
 19 ottobre
+1993 A
 2 giugno
+1970
 16 maggio
+1973
 12 luglio
-2 febbraio
-29 ottobre
-1° luglio
-18 luglio
+1979
+
+25 febbraio
+1971
+8 aprile
+1986
+4 ottobre
+1995
+23 ottobre
+1978
+4 agosto
+1970
+12 dicembre 1985
+23 aprile
+1975
+5 marzo
+1970
+6 marzo
+1973
+8 ottobre
+1991
+4 novembre 2002
+5 marzo
+1970
+3 novembre 1978
+24 luglio
+1971
+5 marzo
+1970
+26 febbraio
+1981
+11 luglio
+1972
+26 settembre 1995
+16 marzo
+1995
+7 gennaio
+1992
+5 marzo
+1970
+10 ottobre
+1970
+5 ottobre
+1972
+5 marzo
+1970
+3 agosto
+1992
+19 febbraio
+1974
+12 maggio
+1975
+7 marzo
+1994
+2 maggio
+1975
+4 maggio
+1970
+5 marzo
+1970
+8 giugno
+1976
+16 ottobre
+1996
+5 marzo
+1970
+11 marzo
+1970
+7 febbraio
+1974
+22 settembre 1970
+29 aprile
+1985
+1° novembre 1984
+20 agosto
+1976
+19 ottobre
+1993
+2 giugno
+1970
+16 maggio
+1973
+12 luglio
+1979
 
 8
 
-Entrata in vigore
-
-1978 A
-1970
-1985 A
-1975
-1970
-1992 S
-2002 A
-1973
-1969
-1984 S
-1969
-1981
-1972
-1995 A
-1995 A
-1992 A
-1970
-1972
-1972
-1969
-1992 A
-1974 A
-1975
-1994 A
-1975
-1970
-1970
-1976
-1996
-1970
-1970
-1975
-1970
-1985 A
-1984 A
-1976 A
-1993 A
-1970
-1973
-1979
-1970
-1969
-1968
-1969
-
-23 ottobre
-4 agosto
-12 dicembre
-23 aprile
-5 marzo
-8 ottobre
-4 novembre
-6 marzo
-5 marzo
-3 novembre
-5 marzo
-26 febbraio
-11 luglio
-26 settembre
-16 marzo
-7 gennaio
-5 marzo
-10 ottobre
-5 ottobre
-5 marzo
-3 agosto
-19 febbraio
-12 maggio
-7 marzo
-2 maggio
-4 maggio
-5 marzo
-8 giugno
-16 ottobre
-5 marzo
-11 marzo
-7 febbraio
-22 settembre
-29 aprile
-1° novembre
-20 agosto
-19 ottobre
-2 giugno
-16 maggio
-12 luglio
-5 marzo
-5 marzo
-5 marzo
-5 marzo
-
-1978
-1970
-1985
-1975
-1970
-1991
-2002
-1973
-1970
-1978
-1970
-1981
-1972
-1995
-1995
-1992
-1970
-1970
-1972
-1970
-1992
-1974
-1975
-1994
-1975
-1970
-1970
-1976
-1996
-1970
-1970
-1974
-1970
-1985
-1984
-1976
-1993
-1970
-1973
-1979
-1970
-1970
-1970
-1970
-
 0.515.03
 
-Non proliferazione nucleare – Trattato
+Non proliferazione nucleare. Trattato
 
 Stati partecipanti
 
-Ratificaa
+Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Iran
+Iraq
+Irlanda
+Islanda
+Isole Marshall
 Italia*
 Kazakstan
 Kenya
@@ -749,7 +711,6 @@ Maldive
 Mali
 Malta
 Marocco
-Marshall, Isole
 Mauritania
 Maurizio
 Messico
@@ -757,6 +718,7 @@ Micronesia
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
@@ -765,12 +727,12 @@ Nepal
 Nicaragua
 Niger
 Nigeria
-Norvegia
-Nuova Zelanda
-Oman
-Paesi Bassi*
-Palau
 
+2 febbraio
+29 ottobre
+1° luglio
+18 luglio
+30 gennaio
 2 maggio
 14 febbraio
 11 giugno
@@ -794,7 +756,6 @@ Palau
 10 febbraio
 6 febbraio
 27 novembre
-30 gennaio
 26 ottobre
 8 aprile
 21 gennaio
@@ -802,6 +763,7 @@ Palau
 11 ottobre
 13 marzo
 14 maggio
+9 gennaio
 4 settembre
 2 dicembre
 2 ottobre
@@ -810,14 +772,14 @@ Palau
 6 marzo
 9 ottobre
 27 settembre
-5 febbraio
-10 settembre
-23 gennaio
-2 maggio
-14 aprile
 
 Entrata in vigore
 
+1970
+1969
+1968
+1969
+1995 A
 1975
 1994 A
 1970
@@ -841,7 +803,6 @@ Entrata in vigore
 1970
 1970
 1970
-1995 A
 1993 A
 1969
 1969
@@ -849,6 +810,7 @@ Entrata in vigore
 1994 A
 1995 A
 1969
+2007 S
 1990 A
 1992 A
 1992 A
@@ -857,12 +819,12 @@ Entrata in vigore
 1973
 1992 A
 1968
-1969
-1969
-1997 A
-1975
-1995 A
 
+5 marzo
+5 marzo
+5 marzo
+5 marzo
+30 gennaio
 2 maggio
 14 febbraio
 11 giugno
@@ -886,7 +848,6 @@ Entrata in vigore
 5 marzo
 5 marzo
 27 novembre
-30 gennaio
 26 ottobre
 5 marzo
 5 marzo
@@ -894,6 +855,7 @@ Entrata in vigore
 11 ottobre
 13 marzo
 5 marzo
+3 giugno
 4 settembre
 2 dicembre
 2 ottobre
@@ -902,12 +864,12 @@ Entrata in vigore
 6 marzo
 9 ottobre
 5 marzo
-5 marzo
-5 marzo
-23 gennaio
-2 maggio
-14 aprile
 
+1970
+1970
+1970
+1970
+1995
 1975
 1994
 1970
@@ -931,7 +893,6 @@ Entrata in vigore
 1970
 1970
 1970
-1995
 1993
 1970
 1970
@@ -939,6 +900,7 @@ Entrata in vigore
 1994
 1995
 1970
+2006
 1990
 1992
 1992
@@ -947,11 +909,6 @@ Entrata in vigore
 1973
 1992
 1970
-1970
-1970
-1997
-1975
-1995
 9
 
 0.515.03
@@ -960,11 +917,18 @@ Prevenzione della guerra
 
 Stati partecipanti
 
-Ratificaa
+Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Norvegia
+Nuova Zelanda
+Oman
+Paesi Bassi*
+Antille olandesi
+Aruba
+Palau
 Panama
 Papua Nuova Guinea
 Paraguay
@@ -974,9 +938,9 @@ Portogallo
 Qatar
 Regno Unito
 Anguilla
+Territori sotto la sovranità
+territoriale del Regno Unito
 Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
 Romania
 Ruanda
 Russia
@@ -985,10 +949,11 @@ Saint Lucia
 Saint Vincent e Grenadine
 Salomone, Isole
 Samoa
-San Marino*
+San Marino
+São Tomé e Príncipe
 Seicelle
 Senegal
-Serbia e Montenegro*
+Serbia*
 Sierra Leone
 Singapore
 Siria
@@ -998,18 +963,17 @@ Somalia
 Spagna
 Sri Lanka
 Stati Uniti
-Sud-Africa
+Sudafrica
 Sudan
 Suriname
-Svezia
-Svizzera*
-Swaziland
-São Tomé e Príncipe
-Tanzania
-Thailandia
-Togo
-Tonga
 
+5 febbraio
+10 settembre
+23 gennaio
+2 maggio
+2 maggio
+20 dicembre
+14 aprile
 13 gennaio
 13 gennaio
 4 febbraio
@@ -1019,9 +983,63 @@ Tonga
 3 aprile
 27 novembre
 27 novembre
+27 novembre
+
+1969
+1969
+1997 A
+1975
+1975
+1985
+1995 A
+1977
+1982 A
+1970
+1970
+1969
+1977 A
+1989 A
+1968
+1968
+1968
+
+5 marzo
+5 marzo
+23 gennaio
+2 maggio
+2 maggio
+1° gennaio
+14 aprile
+13 gennaio
+13 gennaio
+5 marzo
+5 marzo
+5 marzo
+15 dicembre
+3 aprile
+5 marzo
+5 marzo
+5 marzo
+
+1970
+1970
+1997
+1975
+1975
+1986
+1995
+1977
+1982
+1970
+1970
+1970
+1977
+1989
+1970
+1970
+1970
+
 25 ottobre
-24 marzo
-24 luglio
 4 febbraio
 20 maggio
 5 marzo
@@ -1031,6 +1049,7 @@ Tonga
 17 giugno
 17 marzo
 10 agosto
+20 luglio
 12 marzo
 17 dicembre
 29 agosto
@@ -1046,31 +1065,8 @@ Tonga
 10 luglio
 31 ottobre
 30 giugno
-9 gennaio
-9 marzo
-11 dicembre
-20 luglio
-31 maggio
-7 dicembre
-26 febbraio
-7 luglio
 
-10
-
-Entrata in vigore
-
-1977
-1982 A
-1970
-1970
-1969
-1977 A
-1989 A
-1968
-1968
 1970 A
-1993 S
-1971
 1970
 1975 A
 1970
@@ -1080,6 +1076,7 @@ Entrata in vigore
 1981 S
 1975 A
 1970
+1983 A
 1985 A
 1970
 2001 S
@@ -1095,27 +1092,8 @@ Entrata in vigore
 1991 A
 1973
 1976 S
-1970
-1977
-1969
-1983 A
-1991 A
-1972 A
-1970
-1971
 
-13 gennaio
-13 gennaio
-5 marzo
-5 marzo
-5 marzo
-15 dicembre
-3 aprile
-5 marzo
-5 marzo
 25 ottobre
-1° gennaio
-24 luglio
 5 marzo
 20 maggio
 5 marzo
@@ -1125,6 +1103,7 @@ Entrata in vigore
 7 luglio
 17 marzo
 10 agosto
+20 luglio
 12 marzo
 17 dicembre
 27 aprile
@@ -1140,27 +1119,8 @@ Entrata in vigore
 10 luglio
 31 ottobre
 25 novembre
-5 marzo
-9 marzo
-5 marzo
-20 luglio
-31 maggio
-7 dicembre
-5 marzo
-4 giugno
 
-1977
-1982
 1970
-1970
-1970
-1977
-1989
-1970
-1970
-1970
-1993
-1971
 1970
 1975
 1970
@@ -1170,6 +1130,7 @@ Entrata in vigore
 1978
 1975
 1970
+1983
 1985
 1970
 1992
@@ -1185,26 +1146,29 @@ Entrata in vigore
 1991
 1973
 1975
-1970
-1977
-1970
-1983
-1991
-1972
-1970
-1970
+
+10
+
+Entrata in vigore
 
 0.515.03
 
-Non proliferazione nucleare – Trattato
+Non proliferazione nucleare. Trattato
 
 Stati partecipanti
 
-Ratificaa
+Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Svezia
+Svizzera*
+Swaziland
+Tanzania
+Thailandia
+Togo
+Tonga
 Trinidad e Tobago
 Tunisia
 Turchia*
@@ -1222,6 +1186,13 @@ Yemen
 Zambia
 Zimbabwe
 
+9 gennaio
+9 marzo
+11 dicembre
+31 maggio
+7 dicembre
+26 febbraio
+7 luglio
 30 ottobre
 26 febbraio
 17 aprile
@@ -1241,6 +1212,13 @@ Zimbabwe
 
 Entrata in vigore
 
+1970
+1977
+1969
+1991 A
+1972 A
+1970
+1971
 1986
 1970
 1980
@@ -1258,6 +1236,13 @@ Entrata in vigore
 1991 A
 1991 A
 
+5 marzo
+9 marzo
+5 marzo
+31 maggio
+7 dicembre
+5 marzo
+4 giugno
 30 ottobre
 5 marzo
 17 aprile
@@ -1275,6 +1260,13 @@ Entrata in vigore
 15 maggio
 26 settembre
 
+1970
+1977
+1970
+1991
+1972
+1970
+1970
 1986
 1970
 1980
@@ -1292,511 +1284,13 @@ Entrata in vigore
 1991
 1991
 
-a Gli strumenti di ratifica o d’adesione sono stati depositati presso i Governi degli Stati Uniti,
-del Regno Unito e della Russia, sia simultaneamente, sia in date diverse, sia presso uno o
-più dei citati Governi. Le date elencate si riferiscono alla prima ratifica, rispettivamente
-adesione.
-* Dichiarazioni, vedi qui appresso
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, ad eccezione di quelle della Svizzera, non sono
+pubblicate nella RU. I testi originali si possono consultare sotto: www.untreaty.un.org/ od
+ottenere presso il DDIP/DFAE, Sezione trattati internazionali, 3003 Berna.
 
 Dichiarazioni
-Bosnia e Erzegovina
-Il Governo jugoslavo tiene a riaffermare la propria convinzione che il trattato contribuirà alla cessazione della corsa agli armamenti nucleari, faciliterà l’avvio di un
-processo di disarmo nucleare e incoraggerà la tendenza al disarmo generale e completo.
-Il Governo jugoslavo conferisce grande importanza al fatto che tutti i Paesi raddoppino gli sforzi per impostare un sistema universale di sicurezza internazionale, atto
-ad assicurare una pace durevole ed a riunire le condizioni favorevoli per lo sviluppo
-accelerato di tutti i Paesi del mondo. Ancorché l’attuazione di tale finalità richieda
-necessariamente una modifica profonda delle pratiche attuali nelle relazioni internazionali, così profondamente segnate dall’inuguaglianza, dall’ingerenza negli affari
-interni degli altri e dalla politica di potenza, il Governo jugoslavo considera che il
-trattato di non proliferazione, e le analoghe misure collaterali, possono contribuire
-assai alla ricerca della pace e della sicurezza internazionali.
-In questa occasione, il Governo jugoslavo tiene a richiamare che, prima di firmare il
-trattato di non proliferazione, la Repubblica federativa socialista di Jugoslavia si era
-
-11
-
-0.515.03
-
-Prevenzione della guerra
-
-sforzata, assieme ad altri Paesi, di eliminare alcuni difetti del testo, onde renderlo più
-accettabile per gli Stati militarmente non nucleari. Gli sforzi in parola hanno avuto
-risultati evidenti. Un gran numero di questi sono esposti nella memoria del Governo
-jugoslavo alla Commissione delle Nazioni Unite per il disarmo, datata del 3 maggio
-1965, nonché nel comunicato dell’11 aprile 1968 pubblicato dal Governo jugoslavo
-in tema di non proliferazione delle armi nucleari.
-Il Governo jugoslavo, giudicando il trattato dall’angolatura della ricerca della pace,
-del disarmo generale e completo, della sicurezza e dello sviluppo internazionali:
-
-12
-
-1.
-
-Considera che il divieto di approntare, fabbricare e impiegare armi nucleari
-e che la distruzione di tutte le riserve di armi nucleari sono indispensabili al
-mantenimento della pace e della sicurezza internazionali e conta sul fatto che
-le Potenze militarmente nucleari dimostreranno, tenendo presente tale alta
-finalità, di essere disposte a conchiudere una convenzione sulla rinuncia
-generale alla minaccia e all’impiego dell’arma nucleare.
-
-2.
-
-Ritiene che la principale responsabilità, per quanto concerne i progressi nel
-senso indicato, incombe alle Potenze militarmente nucleari e conta sul fatto
-che queste daranno, quanto possibile, prova di buona volontà e di determinatezza per battere tale via, imposta loro anche dal fatto che gli Stati
-militarmente non nucleari, partecipi del trattato, hanno volontariamente
-rinunciato a fabbricare o ad acquistare in qualunque altro modo armi nucleari
-o altri dispositivi nucleari esplosivi.
-
-3.
-
-Conta sul fatto che i negoziati, già avviati tra le Superpotenze in tema di
-limitazione poi di cessazione della corsa alla preparazione e alla produzione
-di armi nucleari strategiche, saranno estesi così da concernere anche le armi
-nucleari tattiche, e che approderanno al divieto di installare tali armi nelle
-regioni sinora esenti, nonché al rimpatrio di quelle installate in territori stranieri ed infine, al divieto di continuare l’istruzione degli eserciti degli Stati
-militarmente non nucleari all’impiego d’armi nucleari, così da creare le
-condizioni favorevoli all’adozione di provvedimenti di disarmo nucleare
-d’una portata ancora maggiore.
-
-4.
-
-Dà il proprio appoggio ad ogni nazione volta a creare zone denuclearizzate e
-zone ad armamento ridotto, in quanto rappresentano provvedimenti importanti per la diminuzione delle tensioni e il rafforzamento della sicurezza
-internazionale.
-
-5.
-
-Nota che il proseguimento degli esperimenti con armi nucleari è incompatibile con lo spirito e la lettera del trattato di non proliferazione, e ritiene indispensabile che le potenze militarmente nucleari intavolino rapidamente dei
-negoziati onde perfezionare l’accordo di Mosca.
-
-6.
-
-Attribuisce particolare importanza alla ricerca di una soddisfacente soluzione
-del problema della garanzia della sicurezza degli Stati militarmente non
-nucleari e spera, da un lato, che le Potenze militarmente nucleari si
-obbligheranno sia a non utilizzare l’arma nucleare contro le Nazioni che vi
-hanno rinunciato o comunque contro i Paesi privi d’armi nucleari, sia ad
-astenersi dall’agitare la minaccia di tale uso e, d’altro lato, che, qualora una
-
-Non proliferazione nucleare – Trattato
-
-0.515.03
-
-tale minaccia fosse agitata, l’ONU agirà in modo da garantire efficacemente
-la protezione di detti Stati militarmente non nucleari.
-7.
-
-Considera che il trattato di non proliferazione dà agli Stati partecipanti il
-diritto di impiegare pienamente e senza ostacoli, su base non discriminatoria,
-tutti i risultati delle attività nucleari pacifiche, comprese le esplorazioni
-nucleari stesse, nel quadro di adeguate procedure internazionali che occorre
-sancire.
-
-8.
-
-È convinto che tutti i Paesi saranno trattati nello stesso modo, per quanto
-attiene al contenuto e alle modalità del controllo dell’utilizzazione
-dell’energia nucleare a scopi pacifici, e che le spese cagionate dal sistema di
-controllo saranno ripartite in modo da non costituire un onere per gli Stati
-militarmente non nucleari, segnatamente per i Paesi in sviluppo.
-
-9.
-
-Invita gli Stati militarmente nucleari, partecipi del trattato di non proliferazione, a dare l’assistenza necessaria agli Stati militarmente non nucleari per
-l’applicazione dell’energia nucleare a scopi pacifici, tenendo conto che
-l’Agenzia internazionale dell’energia atomica farà in modo da rispondere più
-pienamente ai bisogni attuali della comunità internazionale, segnatamente ai
-bisogni dei Paesi in sviluppo.
-
-Il Governo jugoslavo ribadisce, una volta ancora, la grande importanza da esso attribuita all’universalità degli sforzi per l’applicazione del trattato di non proliferazione,
-essendo convinto che tutti gli Stati partecipanti faranno il possibile affinché lo spirito
-e la lettera del trattato di non proliferazione siano pienamente rispettati in modo
-costruttivo, segnatamente nella prospettiva di facilitare l’adesione di tutti i Paesi al
-trattato.
-Corea (Sud)
-Il Governo della Repubblica di Corea intende riaffermare che approva pienamente le
-intenzioni e i principi ispiratori del trattato, volto a favorire la pace universale
-vietando la proliferazione delle armi nucleari, nonché a promuovere l’impiego dell’energia nucleare a scopi pacifici.
-Il Governo della Repubblica di Corea dichiara che la propria ratificazione del trattato
-documenta la sua ferma intenzione di contribuire alla pace mondiale in genere e,
-segnatamente, alla distensione nella regione. Il Governo della Repubblica di Corea
-ritiene che un’ampia adesione al trattato accelererà la pace e la sicurezza internazionali.
-Il Governo della Repubblica di Corea prende atto che ognuno dei Governi depositari
-delle tre Potenze militarmente nucleari ha dichiarato, nel giugno del 1968, di voler
-adottare misure immediate ed effettive per assicurare la protezione d’ogni Stato,
-militarmente non nucleare, che rimanesse vittima di un atto, o di una minaccia, di
-aggressione nucleare. Il Governo della Repubblica di Corea richiama parimente la
-risoluzione 19 giugno 1968, presa in tal preciso contesto dal Consiglio di sicurezza
-delle Nazioni Unite.
-Il Governo della Repubblica di Corea spera che la propria ratificazione del trattato
-contribuirà a sviluppare la cooperazione internazionale nel settore dell’applicazione
-
-13
-
-0.515.03
-
-Prevenzione della guerra
-
-pacifica dell’energia e della tecnologia nucleari, tenendo conto segnatamente dei
-bisogni particolari dei Paesi Emergenti.
-Croazia
-Medesima dichiarazione della Bosnia.
-Egitto
-L’Egitto ha firmato e poscia ratificato il Trattato di non proliferazione nucleare e
-l’ha fatto mosso dal convincimento che la proliferazione delle armi nucleari minaccia la sicurezza dell’umanità e occorre quindi frenarla. L’Egitto che era stato tra i
-primi a chiedere che questo Trattato venisse conchiuso rapidamente, ha partecipato
-fattivamente ai relativi negoziati. Il Trattato costituisce lo sbocco logico degli sforzi
-che, già prima, erano stati coronati dal Trattato del 19635 che vieta gli esperimenti
-con armi nucleari nell’atmosfera, nello spazio cosmico o sott’acqua.
-L’obbligo assunto dall’Egitto, giusta i disposti del Trattato di non proliferazione
-nucleare, di non acquistare né fabbricare in nessun modo armi nucleari, non deve
-ledere il suo inalienabile diritto di volgere e di utilizzare l’energia nucleare a fini
-pacifici, giusta l’articolo IV del Trattato stesso il quale afferma il diritto inalienabile
-di tutti i Partecipanti a sviluppare la ricerca, la produzione e l’impiego dell’energia
-nucleare a fini pacifici senza discriminazione. La circostanza che tal diritto sia enunciato nel Trattato stesso rappresenta, in realtà, la codificazione d’un diritto fondamentale cui nessuno può rinunciare o derogare.
-Ne consegue che l’Egitto assegna particolare importanza all’articolo IV del Trattato
-che chiede a tutti i Partecipanti in grado di farlo di cooperare contribuendo allo
-sviluppo dinamico delle applicazioni dell’energia nucleare a scopi pacifici, segnatamente nei territori degli Stati militarmente nucleari partecipanti al Trattato stesso,
-considerando debitamente i bisogni delle aree in sviluppo.
-L’Egitto, nel momento in cui la costruzione di reattori nucleari di potenza la cui
-produzione elettrica gli consente di far fronte ai propri crescenti bisogni energetici e
-di provvedere alla prosperità e al benessere del proprio popolo, ritiene dunque
-d’avere il diritto di ricevere dai Paesi industrializzati fruenti di un’industria nucleare
-sviluppata, assistenza ed appoggio. L’Egitto tiene a far osservare che questo aiuto
-sarebbe conforme alla lettera e allo spirito del succitato articolo IV, dato segnatamente che il Paese, applicando l’articolo III del Trattato, accetta che le attività
-nucleari sul proprio territorio, volte a fini pacifici, vengano sottoposte alle garanzie
-dell’Agenzia internazionale dell’energia atomica.
-Sul piano dei diritti previsti nel Trattato per tutti i Firmatari per quanto attiene
-all’utilizzazione dell’energia nucleare a scopi pacifici, l’Egitto desidera riferirsi ai
-disposti dell’articolo V stipulanti che i vantaggi dell’impiego, per qualunque fine
-pacifico, delle esplosioni nucleari devono essere accessibili agli Stati militarmente
-non nucleari partecipi del Trattato. Ancorché dette applicazioni suscitino attualmente
-talune difficoltà, segnatamente rispetto al loro nefasto impatto sull’ambiente,
-l’Egitto ritiene che gli Stati militarmente nucleari partecipi del Trattato non dovreb5
-
-14
-
-RS 0.515.01
-
-Non proliferazione nucleare – Trattato
-
-0.515.03
-
-bero essere liberati dalla loro responsabilità di promuovere lo studio e la messa a
-punto di queste applicazioni onde superare le difficoltà che attualmente le accompagnano.
-L’Egitto deplora vivamente che gli Stati militarmente nucleari, segnatamente le due
-superpotenze, non abbiano preso efficaci provvedimenti per por fine alla corsa
-all’armamento nucleare e per avviare un disarmo nucleare. Pur accogliendo con
-soddisfazione i negoziati sulla limitazione delle armi strategiche del 1972 e del
-1979, note con la denominazione di SALT I e SALT II, il Paese deve sottolineare il
-fatto che questi negoziati non soltanto non sono sbocciati su una effettiva interruzione della corsa agli armamenti nucleari, sia dal profilo quantitativo che da quello
-qualitativo, ma di fatto hanno consentito la preparazione di una nuova generazione
-di armi di distruzione di massa.
-Inoltre, dopo ben 17 anni dalla conclusione del Trattato del 1963 vietante la sperimentazione d’armi nucleari nell’atmosfera, nello spazio cosmico e sott’acqua, gli
-Stati militarmente nucleari vanno affermando che diverse difficoltà ostacolano
-ancora la conclusione di un accordo che vieti per sempre tutti gli esperimenti di armi
-nucleari; l’Egitto constata che ciò che manca è la volontà politica.
-Conseguentemente, depositando i propri strumenti di ratifica del Trattato di non
-proliferazione delle armi nucleari, l’Egitto rivolge un appello agli Stati militarmente
-nucleari partecipi del Trattato affinché compiano i loro obblighi volti a por termine
-alla corsa agli armamenti nucleari e realizzino il disarmo nucleare.
-L’Egitto chiede del pari a tutti gli Stati militarmente nucleari di non risparmiare
-sforzo alcuno per vietare permanentemente e rapidamente tutte le sperimentazioni
-d’armi nucleari, il che consentirebbe di por termine alla messa in punto della fabbricazione di nuovi tipi d’armi di distruzione di massa, mentre la cessazione della
-fornitura di materie fissili a scopi militari frenerebbe l’accrescimento quantitativo
-delle armi nucleari.
-Per quanto concerne la sicurezza degli Stati privi di armi nucleari, l’Egitto ritiene
-che la risoluzione 255 del Consiglio di sicurezza del 19 giugno 1968 non offre ad
-essi sufficienti garanzie contro il ricorso o la minaccia delle armi nucleari da parte
-degli Stati che ne sono dotati. Quindi l’Egitto chiede a questi ultimi di sforzarsi di
-conchiudere un accordo vietante una volta per sempre il ricorso o la minaccia di
-ricorrere alle armi nucleari.
-Ciò facendo essi ottempererebbero alla lettera e allo spirito dei principi fondamentali
-formulati dall’Assemblea generale delle Nazioni Unite all’atto della conclusione del
-Trattato di non proliferazione delle armi nucleari, e segnatamente al principio
-dell’equilibrio di responsabilità e obblighi tra le potenze nucleari e quelle non
-nucleari, nonché all’auspicio che il Trattato divenga una tappa verso il disarmo
-generale e completo segnatamente verso il disarmo nucleare.
-L’Egitto, fermamente convinto che la creazione di zone denuclearizzate in diverse
-parti del mondo si pone come fattore essenziale dell’applicazione del Trattato di non
-proliferazione, ha svolto grandi sforzi per creare zone denuclearizzate in Medio
-Oriente e in Africa.
-
-15
-
-0.515.03
-
-Prevenzione della guerra
-
-A questo proposito il Paese accoglie con soddisfazione la risoluzione 35/147 adottata per consenso dall’Assemblea generale delle Nazioni Unite nella 35a sessione: in
-questo testo, l’Assemblea invita i paesi del Medio Oriente, in attesa dell’istituzione
-d’una zona denuclearizzata nella regione, a dichiararsi solennemente favorevoli
-all’istituzione di tale zona, ad astenersi, su base di reciprocità, dal fabbricare, acquistare o possedere in qualunque altro modo armi nucleari, nonché a deporre queste
-dichiarazioni presso il Consiglio di sicurezza dell’Organizzazione delle Nazioni
-Unite.
-Concludendo, l’Egitto desidera segnalare che ratificando il Trattato di non proliferazione, resta fermamente convinto d’agire conformemente ai propri interessi vitali
-nella misura in cui il Trattato stesso riuscirà a ridurre la proliferazione delle armi
-nucleari nel mondo, segnatamente nel Medio Oriente, regione che deve rimanere
-totalmente esente da armi nucleari se si vuole che il Trattato contribuisca efficacemente alla pace, alla sicurezza e alla prosperità della regione e del mondo.
-Germania
-Il Governo della Repubblica federale di Germania
-1.
-
-riafferma la speranza che il trattato sarà una pietra miliare sulla via del
-disarmo, della distensione internazionale e della pace e che, in particolare, le
-Potenze nucleari raddoppieranno gli sforzi, giusta gli obblighi derivanti dal
-suo articolo VI e dalle finalità ivi indicate;
-
-2.
-
-intende che la sicurezza della Repubblica federale di Germania resti garantita dall’OTAN; dal canto suo, la Repubblica federale di Germania rimane
-sottoposta agli obblighi di sicurezza collettiva dell’OTAN;
-
-3.
-
-dichiara che nessun disposto del trattato può essere interpretato come freno
-dello sviluppo futuro dell’unificazione europea, in particolare dell’istituzione
-di un’Unione europea dotata di competenze proprie;
-
-4.
-
-intende che la ricerca, lo sviluppo e l’impiego dell’energia nucleare a scopi
-pacifici, nonché la cooperazione internazionale e multinazionale in questo
-settore, non siano ostacolati dal trattato;
-
-5.
-
-intende che l’applicazione del trattato, compresa l’attuazione dei provvedimenti di controllo, non condurrà a discriminare l’industria nucleare della
-Repubblica federale di Germania sui mercati internazionali;
-
-6.
-
-sottolinea a nuovo, in questo contesto, l’importanza vitale da esso accordata
-alle assicurazioni, fornite dai Governi degli Stati Uniti d’America e del
-Regno Unito di Gran Bretagna ed Irlanda del Nord, di sottoporre i loro impianti nucleari pacifici a misure di controllo, e spera che altri Stati militarmente nucleari assumeranno obblighi analoghi.
-
-Il trattato è parimente valido per Berlino (Ovest) a contare dal momento in cui entra
-in vigore per la Repubblica federale di Germania, ma ciò non toccherà affatto i diritti
-e le responsabilità degli Alleati, inclusi quelli attenenti alla smilitarizzazione.
-
-16
-
-Non proliferazione nucleare – Trattato
-
-0.515.03
-
-Giappone
-Il Giappone, unico Stato ad aver subìto un bombardamento nucleare, ha seguito
-costantemente una politica fondamentale di rinuncia all’arma nucleare ed ha fermamente adottato la politica estera di uno Stato tenuto alla pace in virtù della sua pacifica costituzione. Il Governo giapponese è fermamente convinto che l’adesione del
-Paese al presente trattato contribuirà a stabilizzare le relazioni internazionali e,
-segnatamente, la pace e la stabilità in Asia.
-In quanto partecipe del trattato, il Giappone è deciso ad intensificare i propri sforzi
-per impedire la proliferazione delle armi nucleari e per contribuire alla cooperazione
-internazionale nell’uso pacifico dell’energia nucleare.
-Il trattato autorizza unicamente gli Stati già militarmente nucleari a possedere tali
-armi, e conferisce ai medesimi dunque uno statuto speciale. Il Governo giapponese
-ritiene che gli Stati militarmente nucleari dovranno por fine a tale discriminazione,
-sopprimendo totalmente il loro armamento nucleare. Il Governo giapponese, dal
-canto suo, è deciso a fare sforzi particolari onde favorire il disarmo nucleare.
-Al lume di queste fondamentali considerazioni, il Governo giapponese ribadisce
-specialmente i punti seguenti:
-1.
-
-Il Governo giapponese spera che il maggior numero possibile di Stati parteciperà al trattato, siano essi forniti di capacità nucleare o no, onde rendere il
-nuovo testo veramente efficace. Esso spera fermamente, in particolare, che la
-Repubblica francese e la Repubblica popolare di Cina, che già posseggono
-armi nucleari ma non sono partecipi del trattato, abbiano ad aderire al medesimo.
-
-2.
-
-Il Governo giapponese insiste affinché gli Stati militarmente nucleari, carichi
-di responsabilità particolari per il disarmo nucleare, prendano in merito
-provvedimenti concreti, quali la riduzione delle armi nucleari e la definizione di un divieto amplissimo degli esperimenti nucleari, giusta l’articolo
-VI del trattato. Esso raccomanda agli Stati militarmente nucleari, impartecipi
-del trattato, di prendere anch’essi provvedimenti volti al disarmo nucleare.
-
-3.
-
-Il Governo giapponese prende atto, in particolare, delle dichiarazioni fatte,
-nel giugno 1968, dal Regno Unito, dall’Unione Sovietica e dagli Stati Uniti
-circa la sicurezza degli Stati militarmente non nucleari, nonché della risoluzione 255 (1968) del Consiglio di sicurezza, e spera che gli Stati militarmente nucleari faranno ulteriori sforzi per consentire l’adozione di provvedimenti efficaci, volti a garantire la sicurezza degli Stati militarmente non
-nucleari. Esso chiede poi che tutti gli Stati, dotati o sprovvisti d’armi
-nucleari, si astengano, conformemente alla Carta delle Nazioni Unite,
-d’agitare la minaccia o di fare uso delle armi nucleari o non nucleari nelle
-loro relazioni internazionali.
-
-4.
-
-Il Governo giapponese è convinto che la cooperazione internazionale, nel
-l’utilizzazione pacifica dell’energia nucleare e nell’attuazione pacifica di
-esplosioni nucleari, dovrebbe, per il bene dell’umanità intera, essere vigorosamente promossa giusta i disposti del trattato. Il Governo considera che le
-attività nucleari pacifiche, negli Stati militarmente non nucleari partecipi del
-17
-
-0.515.03
-
-Prevenzione della guerra
-
-trattato, non dovrebbero essere ostacolate in nessun modo dal trattato stesso,
-e considera altresì che il Giappone non dovrebbe essere svantaggiato, in tali
-attività, rispetto ad altri Stati partecipi del trattato.
-5.
-
-Il Governo giapponese apprezza il fatto che il Regno Unito e gli Stati Uniti,
-ambedue militarmente nucleari, hanno dichiarato di voler sottoporre le loro
-attività nucleari pacifiche alle misure di controllo dell’Agenzia internazionale dell’energia atomica. Esso chiede agli altri Stati militarmente nucleari di
-seguire la stessa linea.
-
-6.
-
-Il Governo giapponese spera che delle conferenze di revisione, quali previste
-nel trattato, avranno luogo ad intervalli regolari, onde garantire che il trattato
-stesso produca gli effetti sperati.
-
-Italia6
-Il Governo italiano desidera rinnovare le dichiarazioni da esso fatte, in merito al
-Trattato, in varie sedi internazionali. Sulla base di tali dichiarazioni il Governo
-italiano:
-
-6
-
-18
-
-1.
-
-Riafferma la sua profonda convinzione che il Trattato – per il quale il
-Governo italiano ha da anni esercitato ogni possibile sforzo in vista di una
-sua sollecita conclusione – costituisce una pietra miliare sulla via del disarmo, della distensione internazionale e della pace e rappresenta un contributo
-fondamentale per l’instaurazione di una nuova società internazionale basata
-sulla sicurezza dei popoli e sul progresso della umanità;
-
-2.
-
-Ritiene di dover sottolineare il proprio convincimento che i principi enunciati dalle clausole del preambolo del Trattato circa l’impiego dei firmatari,
-conformemente allo Statuto delle Nazioni Unite, ad astenersi nei loro
-rapporti internazionali dalla minaccia o dall’uso della forza contro l’integrità
-territoriale o l’indipendenza politica di ogni Stato, sono un presupposto
-inderogabile del Trattato stesso e che il loro scrupoloso e generale rispetto
-costituisce un supremo interesse per tutti;
-
-3.
-
-Considera il Trattato non come un punto di arrivo, ma solo come un punto di
-partenza verso quei negoziati in attesa di disarmo, di usi pacifici dell’energia
-nucleare e di benefici derivanti dalle applicazioni pacifiche dell’energia
-nucleare che il Trattato stesso contempla per il suo naturale completamento e
-per la sua efficace esecuzione;
-
-4.
-
-Firma il Trattato nella convinzione che nulla in esso faccia ostacolo alle
-aspirazioni all’unificazione dei Paesi dell’Europa Occidentale e alle giustificate aspettative che i popoli di tale regione ripongono negli sviluppi e nei
-progressi del processo unitario in vista della formazione di un’entità
-europea;
-
-5.
-
-Esprime la convinzione che gli scopi del Trattato di Non Proliferazione
-siano compatibili con le norme del Trattato di Roma sull’Euratom;
-
-Testo originale
-
-Non proliferazione nucleare – Trattato
-
-0.515.03
-
-6.
-
-Prende atto della piena compatibilità del Trattato con gli impegni di sicurezza esistenti;
-
-7.
-
-Prende atto che le inderogabili necessità di libertà delle ricerche scientifiche
-e tecnologiche non possono in alcun modo essere ostacolate dal Trattato;
-
-8.
-
-Prende atto che i divieti degli articoli I e II del Trattato – anche nello spirito
-generale del medesimo – si riferiscono solo ai congegni nucleari esplosivi
-che non si differenziano dalle armi nucleari, e che pertanto il giorno in cui il
-progresso tecnologico consentirà lo sviluppo di congegni esplosivi pacifici
-differenziati dalle armi nucleari, verrà meno l’applicazione del divieto sulla
-loro fabbricazione e impiego;
-
-9.
-
-In relazione alle disposizioni di cui all’articolo III paragrafo 4 del Trattato,
-auspica che gli accordi ivi previsti, in materia di controlli, siano conclusi tra
-l’AIEA e l’Euratom sulla base del concetto di verifica. In attesa della conclusione dell’Accordo fra l’Euratom e l’AIEA, le intese intercorse, in materia di forniture, tra l’Euratom e i Governi firmatari del Trattato, continueranno ad essere in vigore;
-
-10. Prende atto che nella lettera e nello spirito del Trattato i controlli di cui
-all’articolo III del Trattato stesso sono destinati ad applicarsi soltanto al
-materiale fonte ed al materiale fissile speciale. Ritiene che le parole «materiale fonte» e «materiale fissile speciale», impiegate nel Trattato, vadano
-intese – salvo modifiche esplicitamente accettate dall’Italia – nel significato
-definito dall’attuale testo dell’articolo XX dello Statuto dell’AIEA7;
-11. Interpreta le disposizioni dell’articolo IX paragrafo 3 del Trattato, relative
-alla definizione di Stato militarmente nucleare, nel senso che essa si riferisce
-esclusivamente ai cinque Paesi che hanno fabbricato e esploso un’arma nucleare o un altro congegno nucleare esplosivo prima del 1° gennaio 1967.
-Nessuna pretesa all’appartenenza a tale categoria, ed a alcun titolo, verrà riconosciuta dal Governo italiano ad altri Stati, firmatari o non firmatari del
-Trattato;
-12. Dichiara sin d’ora, per l’eventualità in cui i Governi di Stati attualmente
-membri di Unioni di Stati firmassero e ratificassero il Trattato in aggiunta al
-Governo dell’Unione stessa, di non poter riconoscere a tale firma e ratifica
-effetti giuridici, essendo esse già coperte dalla firma e dalla ratifica del
-Governo dell’Unione.
-Liechtenstein
-Visto che il trattato è volto ad impedire gli Stati militarmente non nucleari di fabbricare simili armi e altri dispositivi esplosivi nucleari, come anche di acquistarne, il
-Liechtenstein aderisce al trattato nell’idea che le disposizioni del medesimo mirano
-di fatto esclusivamente a tale scopo e non avranno l’effetto di limitare l’impiego
-dell’energia nucleare per altri fini.
-
-7
-
-RS 0.732.011
-
-19
-
-0.515.03
-
-Prevenzione della guerra
-
-Cogliendo l’occasione del deposito del suo strumento d’adesione, il Liechtenstein fa
-la seguente dichiarazione:
-1.
-
-Il Liechtenstein constata che, giusta l’articolo IV, la ricerca, la produzione e
-l’utilizzazione pacifica dell’energia nucleare non rientrano nei divieti
-pronunciati negli articoli I e II. Tali attività includono segnatamente
-l’insieme del settore della produzione energetica e le operazioni connesse, la
-ricerca e la tecnologia per le generazioni future di reattori nucleari a fissione
-o a fusione nonché, infine, la produzione di isotopi.
-
-2.
-
-Il Liechtenstein definisce la locuzione «materie prime o materiali fissili speciali», impiegata nell’articolo III, conformemente all’articolo XX attuale
-dello Statuto dell’AIEA. Una modificazione di tale interpretazione richiederebbe l’accordo formale del Liechtenstein.
-Inoltre, circa la locuzione «strumenti o materiali appositamente progettati o
-preparati per la lavorazione, l’impiego o la produzione di materiali fissili
-speciali», menzionata all’articolo III capoverso 2, esso accetterà unicamente
-le interpretazioni e le definizioni che avrà espressamente approvato.
-
-3.
-Il Liechtenstein intende che l’applicazione del trattato, e segnatamente dei
-provvedimenti di controllo, non condurrà a discriminare l’industria liechtensteinese
-nella competizione internazionale.
-Paesi Bassi
-Il trattato è valido per il regno in Europa e per le Antille olandesi.
-Regno Unito
-Il Governo del Regno Unito dichiara che il trattato non si applica alla Rodesia del
-Sud fintanto che il Governo del Regno Unito non abbia comunicato, agli altri
-Governi depositari, che gli obblighi assunti aderendo al trattato possono essere
-pienamente soddisfatti per quanto concerne il detto territorio.
-La ratificazione del trattato, da parte del Regno Unito, vale parimente per gli Stati
-associati
-(Antigua, Dominica, Santa Lucia, San Cristoforo-Nevis, Anguilla), i territori sotto
-sovranità del Regno Unito, Brunei, le Isole Salomone britanniche.
-Serbia e Montenegro
-Medesima dichiarazione della Bosnia.
 Svizzera
 Costatando che il Trattato mira ad impedire agli Stati militarmente non nucleari di
 divenirlo, la Svizzera ratifica il testo, interpretando però i pertinenti divieti come
@@ -1804,67 +1298,30 @@ esclusivamente concernenti i fini militari ma non come comportanti limitazione
 alcuna nell’impiego dell’energia nucleare per altri fini.
 In occasione del deposito degli strumenti di ratificazione, la Svizzera fa la seguente
 dichiarazione:
-
-20
-
-Non proliferazione nucleare – Trattato
-
-0.515.03
-
 1.
 
 La Svizzera costata che, giusta l’articolo IV, la ricerca, la produzione e
 l’impiego per scopi pacifici, attuati nel settore nucleare, non sono sussumibili sotto i divieti pronunciati negli articolo I e II. Tali attività includono
-segnatamente tutto il campo della produzione energetica, con le connesse
-operazione, la ricerca e la tecnologia volte alle future generazioni di reattori
-nucleari a fissione o a fusione, nonché la produzione d’isotopi.
-
-2.
-
-La Svizzera definisce la locuzione «materie prime e materiali fissili
-speciali», ricorrente nell’articolo III, conformemente all’attuale articolo XX
-dello Statuto dell’AIEA. Ogni modificazione di questa interpretazione
-richiede un formale assenso elvetico.
-La Svizzera, inoltre, in merito alla locuzione dell’articolo III capoverso 2
-«strumenti o materiali appositamente progettati o preparati per la lavorazione, l’impiego o la produzione di materiali fissili speciali», accetterà esclusivamente le interpretazioni e definizioni da essa espressamente approvate.
-
-3.
-
-La Svizzera s’aspetta che l’applicazione del Trattato, segnatamente dei
-provvedimenti di controllo, non porti a discriminare l’industria elvetica nella
-competizione internazionale.
-
-Turchia
-Il governo della Repubblica di Turchia ha deciso di depositare oggi stesso lo
-strumento di ratificazione del Trattato di non proliferazione delle armi nucleari.
-Votando in favore del Trattato, il 12 giugno 1968 nella 22a sessione dell’Assemblea
-generale delle Nazioni Unite, nonché firmandolo il 28 gennaio 1969, il governo
-turco aveva comunicato la sua intenzione di poi ratificarlo.
-Il governo turco resta convinto che il Trattato è il maggior accordo multilaterale in
-tema di armamenti conchiuso a tutt’oggi. Riducendo il pericolo di una guerra
-nucleare, esso contribuisce possentemente alla distensione, alla sicurezza internazionale ed al disarmo.
-La Turchia ritiene che la propria adesione tornerà utile al carattere d’universalità del
-testo e rafforzerà il sistema internazionale di non proliferazione nucleare. È tuttavia
-evidente che non si potrà por fine alla corsa agli armamenti e impedire che le tecniche belliche raggiungano un livello pericoloso per tutta l’umanità se non stipulando
-un trattato di disarmo generale e completo sotto controllo internazionale rigoroso ed
-efficace. Inoltre, la Turchia tiene a sottolineare gli obblighi di non proliferazione
-degli Stati militarmente nucleari, previsti nei pertinenti paragrafi del preambolo e
-nell’articolo VI del Trattato. Occorre por termine ad ogni genere di proliferazione e
-prendere provvedimenti per assicurare in modo sufficiente la sicurezza degli Stati
-militarmente non nucleari. La carenza di tali assicurazioni potrebbe comportare la
-vanificazione degli obiettivi e dei disposti del Trattato.
-Avendo incluso l’energia nucleare nel suo piano di sviluppo in quanto fonte di
-produzione d’elettricità, il Paese è pronto, come è stipulato nell’articolo IV del
-Trattato, a cooperare con gli Stati tecnicamente progrediti, su base non discriminatoria, nel settore della ricerca e dello sviluppo della tecnologia nucleare, segnatamente
-in tema di produzione energetica. I provvedimenti conditi o condendi il diritto
-nazionale o internazionale volti a impedire la proliferazione delle armi nucleari non
-21
+11
 
 0.515.03
 
 Prevenzione della guerra
 
-dovrebbero mai impedire agli Stati militarmente non nucleari di perseguire
-l’applicazione dell’energia nucleare a scopi pacifici.
+segnatamente tutto il campo della produzione energetica, con le connesse
+operazione, la ricerca e la tecnologia volte alle future generazioni di reattori
+nucleari a fissione o a fusione, nonché la produzione d’isotopi.
+2.
 
-22
+La Svizzera definisce la locuzione «materie prime e materiali fissili speciali», ricorrente nell’articolo III, conformemente all’attuale articolo XX dello Statuto dell’AIEA. Ogni modificazione di questa interpretazione richiede
+un formale assenso elvetico.
+La Svizzera, inoltre, in merito alla locuzione dell’articolo III capoverso 2
+«strumenti o materiali appositamente progettati o preparati per la lavorazione, l’impiego o la produzione di materiali fissili speciali», accetterà esclusivamente le interpretazioni e definizioni da essa espressamente approvate.
+
+3.
+
+12
+
+La Svizzera s’aspetta che l’applicazione del Trattato, segnatamente dei
+provvedimenti di controllo, non porti a discriminare l’industria elvetica nella
+competizione internazionale.
