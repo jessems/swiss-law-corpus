@@ -4,8 +4,8 @@ sr: "0.814.322"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/867_867_867"
 title: "Protocollo del 28 settembre 1984 alla Convenzione del 1979 sull'inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo al finanziamento a lungo termine del Programma concertato di sorveglianza continua e valutazione del trasporto a lunga distanza di inquinanti atmosferici in Europa (EMEP) (con All.)"
 lang: "it"
-version: "2006-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20060118/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20060118-it-pdf-a.pdf"
+version: "2009-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20091007/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20091007-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Concluso a Ginevra il 28 settembre 1984
 Ratificato dalla Svizzera con strumento depositato il 26 luglio 1985
 Entrato in vigore per la Svizzera il 28 gennaio 1988
 
-(Stato 14 marzo 2006)
+(Stato 7 ottobre 2009)
 
 Le Parti contraenti,
 richiamata la Convenzione2 sull’inquinamento atmosferico attraverso le frontiere a
@@ -42,7 +42,6 @@ dei Paesi membri della CEE nella decisione B (XXXVIII), nella quale si chiede lo
 vivamente di fornire, secondo le modalità che saranno convenute nella prima riunione dell’Organo esecutivo della Convenzione (detto qui di seguito «Organo esecutivo»), i fondi di cui questo abbisogna per svolgere le sue attività, in particolare quelle
 inerenti ai lavori dell’EMEP,
 osservato che la Convenzione non contiene alcuna disposizione relativa al finanziamento dell’EMEP, donde la necessità di prendere disposizioni appropriate in merito,
-tenuto conto degli elementi che occorre prendere in considerazione per l’elaborazione di uno strumento ufficiale inteso a completare la Convenzione, elementi enun-
 
 RU 1988 867
 1
@@ -57,7 +56,7 @@ RS 0.814.32
 
 Protezione dell’equilibrio ecologico
 
-ciati nelle raccomandazioni adottate dall’Organo esecutivo nella sua prima sessione
+tenuto conto degli elementi che occorre prendere in considerazione per l’elaborazione di uno strumento ufficiale inteso a completare la Convenzione, elementi enunciati nelle raccomandazioni adottate dall’Organo esecutivo nella sua prima sessione
 (7–10 giugno 1983),
 hanno convenuto quanto segue:
 Art. 1
@@ -65,8 +64,7 @@ Art. 1
 Definizioni
 
 Ai fini del presente Protocollo:
-1. Per «quota ONU» s’intende la quota di una Parte contraente per l’esercizio finanziario considerato, secondo la chiave stabilita per la ripartizione delle spese
-dell’Organizzazione delle Nazioni Unite.
+1. Per «quota ONU» s’intende la quota di una Parte contraente per l’esercizio finanziario considerato, secondo la chiave stabilita per la ripartizione delle spese dell’Organizzazione delle Nazioni Unite.
 2. Per «esercizio finanziario» s’intende l’esercizio finanziario dell’Organizzazione
 delle Nazioni Unite; le espressioni «base annua» e «spese annue» vanno interpretate
 conseguentemente.
@@ -90,15 +88,13 @@ Contributi
 contributi obbligatori, integrati con contributi volontari. I contributi possono essere
 versati in moneta convertibile, in moneta non convertibile o in natura.
 2. I contributi obbligatori sono versati su una base annua da tutte le Parti contraenti
-del presente Protocollo che si trovano nella zona geografica delle attività
-dell’EMEP.
+del presente Protocollo che si trovano nella zona geografica delle attività dell’EMEP.
 3. Contributi volontari possono essere versati dalle Parti contraenti del presente
 Protocollo e dai Firmatari anche se il loro territorio si trova fuori della zona geografica delle attività dell’EMEP, nonché, su raccomandazione dell’Organo direttivo
 dell’EMEP e fatta salva l’approvazione dell’Organo esecutivo, da qualsiasi altro
 Paese, organizzazione o privato che intenda versare contributi al programma di
 lavoro.
-4. Le spese annue connesse al programma di lavoro sono coperte con i contributi
-obbligatori. I contributi in contanti e in natura, quali i contributi dei Paesi ospitanti i
+
 3
 
 2
@@ -106,11 +102,13 @@ obbligatori. I contributi in contanti e in natura, quali i contributi dei Paesi 
 Presentemente: Centro di coordinamento per le questioni chimiche, Centro di sintesi
 meteorologica-Est e Centro di sintesi meteorologica-Ovest.
 
-Inquinamento atmosferico attraverso le frontiere a lunga distanza –
+Inquinamento atmosferico attraverso le frontiere a lunga distanza.
 Prot. del 1984
 
 0.814.322
 
+4. Le spese annue connesse al programma di lavoro sono coperte con i contributi
+obbligatori. I contributi in contanti e in natura, quali i contributi dei Paesi ospitanti i
 centri internazionali, sono specificati nel programma di lavoro. Su raccomandazione
 dell’Organo direttivo e fatta salva l’approvazione dell’Organo esecutivo, i contributi
 volontari possono essere utilizzati per ridurre i contributi obbligatori o per finanziare
@@ -128,8 +126,7 @@ a)
 
 il preventivo annuo dell’EMEP aumenta di due volte e mezzo rispetto a
 quello dell’anno d’entrata in vigore del presente Protocollo o, se questo anno
-è posteriore, rispetto a quello dell’anno dell’ultimo emendamento
-dell’allegato;
+è posteriore, rispetto a quello dell’anno dell’ultimo emendamento dell’allegato;
 
 b)
 
@@ -163,14 +160,14 @@ della Commissione economica per l’Europa, almeno novanta giorni prima.
 adottati per consenso dai rappresentanti delle Parti contraenti del presente Protocollo
 e entra in vigore, per le Parti contraenti che l’hanno accettato, il novantesimo giorno
 a contare dalla data in cui i due terzi di queste Parti contraenti hanno depositato il
-loro strumento di accettazione presso il depositario. Per ogni altra Parte contraente,
-l’emendamento entra in vigore il novantesimo giorno a contare dalla data in cui detta
 3
 
 0.814.322
 
 Protezione dell’equilibrio ecologico
 
+loro strumento di accettazione presso il depositario. Per ogni altra Parte contraente,
+l’emendamento entra in vigore il novantesimo giorno a contare dalla data in cui detta
 Parte contraente ha depositato il proprio strumento di accettazione dell’emendamento medesimo.
 Art. 7
 
@@ -178,8 +175,7 @@ Composizione delle controversie
 
 In caso di controversia fra due o più Parti contraenti del presente Protocollo quanto
 all’interpretazione o all’applicazione del Protocollo medesimo, le Parti in causa
-cercano una soluzione per mezzo di negoziati o con qualsiasi altro metodo di
-composizione che ritengano accettabile.
+cercano una soluzione per mezzo di negoziati o con qualsiasi altro metodo di composizione che ritengano accettabile.
 Art. 8
 
 Firma
@@ -191,8 +187,8 @@ d’integrazione economica regionale costituite da Stati sovrani membri della Co
 applicare accordi internazionali nelle materie coperte dal presente Protocollo, a
 condizione che tali Stati e organizzazioni siano Parti della Convenzione, presso
 l’Ufficio delle Nazioni Unite a Ginevra dal 28 settembre al 5 ottobre 1984 inclusi,
-poi presso la Sede dell’Organizzazione delle Nazioni Unite a Nuova York sino al 4
-aprile 1985.
+poi presso la Sede dell’Organizzazione delle Nazioni Unite a Nuova York sino al
+4 aprile 1985.
 2. Se si tratta di questioni di loro competenza, le organizzazioni d’integrazione
 economica regionale menzionate qui sopra possono, in loro nome, esercitare i diritti
 e assumere le responsabilità che il presente Protocollo conferisce ai loro Stati membri. In tal caso, gli Stati membri di queste organizzazioni non hanno facoltà di esercitare questi diritti individualmente.
@@ -220,7 +216,7 @@ gli strumenti di ratifica, accettazione, approvazione o adesione sono stati
 depositati da almeno diciannove Stati e organizzazioni di cui all’articolo 8
 paragrafo 1, situati nella zona geografica delle attività dell’EMEP, e
 
-Inquinamento atmosferico attraverso le frontiere a lunga distanza –
+Inquinamento atmosferico attraverso le frontiere a lunga distanza.
 Prot. del 1984
 
 b)
@@ -231,9 +227,9 @@ il totale delle quote ONU di questi Stati e di queste organizzazioni ha superato
 
 2. Riguardo ad ogni Stato e organizzazione di cui all’articolo 8 paragrafo 1 che
 ratifichi, accetti o approvi il presente Protocollo o vi aderisca quando le condizioni
-d’entrata in vigore enunciate nel paragrafo 1 a) qui sopra sono state adempite, il
-Protocollo entra in vigore il novantesimo giorno dopo la data del deposito, da parte
-di detto Stato o di detta organizzazione, del proprio strumento di ratifica, accettazione, approvazione o adesione.
+d’entrata in vigore enunciate nel paragrafo 1 a) qui sopra sono state adempite, il Protocollo entra in vigore il novantesimo giorno dopo la data del deposito, da parte di
+detto Stato o di detta organizzazione, del proprio strumento di ratifica, accettazione,
+approvazione o adesione.
 Art. 11
 
 Denunzia
@@ -259,12 +255,8 @@ Fatto a Ginevra, il ventotto settembre millenovecentottantaquattro.
 
 Protezione dell’equilibrio ecologico
 
-Allegato menzionato nell’articolo 4 del Protocollo alla
-Convenzione del 1979 sull’inquinamento atmosferico
-attraverso le frontiere a lunga distanza, relativo al finanziamento
-a lungo termine del Programma concertato di sorveglianza
-continua e valutazione del trasporto a lunga distanza di inquinanti
-atmosferici in Europa (EMEP)
+Allegato
+(art. 4)
 I contributi obbligatori per la ripartizione delle spese del Programma concertato di
 sorveglianza continua e valutazione del trasporto a lunga distanza di inquinanti
 atmosferici in Europa (EMEP) sono calcolati secondo la chiave seguente:
@@ -324,6 +316,9 @@ Germania, Repubblica federale di
 Grecia
 Irlanda
 Italia
+Lussemburgo
+Paesi Bassi
+
 6
 
 2,36
@@ -333,23 +328,20 @@ Italia
 1,00
 0,50
 6,89
+0,10
+3,28
 
 0.814.322
 
-Inquinamento atmosferico attraverso le frontiere a lunga distanza –
+Inquinamento atmosferico attraverso le frontiere a lunga distanza.
 Prot. del 1984
 
-Lussemburgo
-
-0,10
 In %
 
-Paesi Bassi
 Regno Unito
 Comunità economica europea
 Totale
 
-3,28
 8,61
 3,33
 100,00
@@ -365,7 +357,7 @@ finanziamento dell’EMEP.
 
 Protezione dell’equilibrio ecologico
 
-Campo di applicazione il 18 gennaio 20064
+Campo di applicazione il 7 ottobre 20094
 Stati partecipanti
 
 Ratifica
@@ -379,6 +371,7 @@ Belgio
 Bosnia e Erzegovina
 Bulgaria
 Canada
+Ceca, Repubblica
 Cipro
 Comunità europea (CE/UE/CEE)
 Croazia
@@ -396,20 +389,21 @@ Lituania
 Lussemburgo
 Malta
 Monaco
+Montenegro
 Norvegia
-Paesi Bassi
+Paesi Bassia
 Polonia
 Portogallo
 Regno Unito
-Repubblica Ceca
 Romania
 Russia
-Serbia e Montenegro
+Serbia
 Slovacchia
 Slovenia
 Spagna
 Stati Uniti
 Svezia
+Svizzera
 
 4 giugno
 4 ottobre
@@ -417,6 +411,7 @@ Svezia
 1° settembre
 26 settembre
 4 dicembre
+30 settembre
 20 novembre
 17 luglio
 21 settembre
@@ -434,12 +429,12 @@ Svezia
 24 agosto
 14 marzo
 27 agosto
+23 ottobre
 12 marzo
 22 ottobre
 14 settembre
 19 gennaio
 12 agosto
-30 settembre
 28 aprile
 21 agosto
 12 marzo
@@ -448,6 +443,7 @@ Svezia
 11 agosto
 29 ottobre
 12 agosto
+26 luglio
 
 4
 
@@ -461,6 +457,7 @@ Entrata in vigore
 1993 S
 1986
 1985
+1993 S
 1991 A
 1986
 1992 S
@@ -478,12 +475,12 @@ Entrata in vigore
 1987
 1997 A
 1999 A
+2006 S
 1985
 1985
 1988 A
 1989 A
 1985
-1993 S
 2003 A
 1985
 2001 S
@@ -492,6 +489,7 @@ Entrata in vigore
 1987 A
 1984
 1985
+1985
 
 28 gennaio
 28 gennaio
@@ -499,6 +497,7 @@ Entrata in vigore
 6 marzo
 28 gennaio
 28 gennaio
+1° gennaio
 18 febbraio
 28 gennaio
 8 ottobre
@@ -516,12 +515,12 @@ Entrata in vigore
 28 gennaio
 12 giugno
 25 novembre
+3 giugno
 28 gennaio
 28 gennaio
 13 dicembre
 19 aprile
 28 gennaio
-1° gennaio
 27 luglio
 28 gennaio
 27 aprile
@@ -530,6 +529,10 @@ Entrata in vigore
 28 gennaio
 28 gennaio
 28 gennaio
+28 gennaio
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 1988
 1988
@@ -537,6 +540,7 @@ Entrata in vigore
 1992
 1988
 1988
+1993
 1992
 1988
 1991
@@ -554,12 +558,12 @@ Entrata in vigore
 1988
 1997
 1999
+2006
 1988
 1988
 1988
 1989
 1988
-1993
 2003
 1988
 1992
@@ -568,13 +572,11 @@ Entrata in vigore
 1988
 1988
 1988
-
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+1988
 
 0.814.322
 
-Inquinamento atmosferico attraverso le frontiere a lunga distanza –
+Inquinamento atmosferico attraverso le frontiere a lunga distanza.
 Prot. del 1984
 
 Stati partecipanti
@@ -584,12 +586,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Svizzera
 Turchia
 Ucraina
 Ungheria
 
-26 luglio
 20 dicembre
 30 agosto
 8 maggio
@@ -599,9 +599,7 @@ Entrata in vigore
 1985
 1985
 1985
-1985
 
-28 gennaio
 28 gennaio
 28 gennaio
 28 gennaio
@@ -609,7 +607,8 @@ Entrata in vigore
 1988
 1988
 1988
-1988
+
+a Al Regno in Europa.
 
 9
 

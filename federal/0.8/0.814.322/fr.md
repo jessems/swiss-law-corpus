@@ -4,8 +4,8 @@ sr: "0.814.322"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/867_867_867"
 title: "Protocole du 28 septembre 1984 à la convention de 1979 sur la pollution atmosphérique transfrontière à longue distance, relatif au financement à long terme du programme concerté de surveillance continue et d'évaluation du transport à longue distance des polluants atmosphériques en Europe (EMEP) (avec annexe)"
 lang: "fr"
-version: "2006-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20060118/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20060118-fr-pdf-a.pdf"
+version: "2009-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/867_867_867/20091007/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-867_867_867-20091007-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Conclu à Genève le 28 septembre 1984
 Instrument de ratification déposé par la Suisse le 26 juillet 1985
 Entré en vigueur pour la Suisse le 28 janvier 1988
 
-(Etat le 14 mars 2006)
+(Etat le 7 octobre 2009)
 
 Les Parties contractantes,
 rappelant que la Convention1 sur la pollution atmosphérique transfrontière à longue
@@ -37,14 +37,17 @@ reconnaissant que la mise en œuvre de l’EMEP a jusqu’à présent été rend
 grâce aux moyens financiers fournis par le Programme des Nations Unies pour
 l’environnement (PNUE) et grâce aux contributions volontaires des gouvernements,
 ayant présent à l’esprit que la contribution du PNUE ne continuera à être versée que
-jusqu’à la fin de 1984, que la somme de cette contribution et des contributions volontaires des gouvernements ne couvre pas intégralement le coût de l’application du
-plan de travail de l’EMEP et qu’il sera par conséquent nécessaire de prendre des dispositions pour assurer le financement à long terme après 1984,
+jusqu’à la fin de 1984, que la somme de cette contribution et des contributions
+volontaires des gouvernements ne couvre pas intégralement le coût de l’application
+du plan de travail de l’EMEP et qu’il sera par conséquent nécessaire de prendre des
+dispositions pour assurer le financement à long terme après 1984,
 considérant l’appel lancé par la Commission économique pour l’Europe aux gouvernements des pays membres de la CEE dans sa décision B (XXXVIII), par laquelle
 elle leur demande instamment de fournir, selon des modalités à convenir à la première réunion de l’Organe exécutif de la Convention (ci-après dénommé «l’Organe
 exécutif»), les fonds dont celui-ci aura besoin pour mener à bien ses activités, en
 particulier celles qui ont trait aux travaux de l’EMEP,
 notant que la Convention ne contient aucune disposition relative au financement de
-l’EMEP et qu’il est donc nécessaire de prendre des dispositions appropriées à ce sujet,
+l’EMEP et qu’il est donc nécessaire de prendre des dispositions appropriées à ce
+sujet,
 
 RO 1988 867
 1
@@ -107,9 +110,9 @@ Pollution atmosphérique transfrontière à longue distance – Prot. du 1984
 cutif, par tout autre pays, organisation ou particulier qui souhaite verser des contributions au programme de travail.
 4. Les dépenses annuelles liées au programme de travail sont couvertes par les
 contributions obligatoires. Les contributions en espèces et en nature, telles que celles
-des pays hôtes des centres internationaux, sont spécifiées dans le programme de travail. Les contributions volontaires peuvent, sur la recommandation de l’organe directeur et sous réserve de l’approbation de l’Organe exécutif, être utilisées soit pour
-réduire les contributions obligatoires, soit pour financer des activités particulières
-entrant dans le cadre de l’EMEP.
+des pays hôtes des centres internationaux, sont spécifiées dans le programme de travail. Les contributions volontaires peuvent, sur la recommandation de l’organe
+directeur et sous réserve de l’approbation de l’Organe exécutif, être utilisées soit
+pour réduire les contributions obligatoires, soit pour financer des activités particulières entrant dans le cadre de l’EMEP.
 5. Les contributions en espèces – obligatoires ou volontaires – sont versées au
 Fonds général d’affectation spéciale.
 Art. 4
@@ -162,7 +165,8 @@ Protection de l’équilibre écologique
 3. Un amendement au présent Protocole autre qu’un amendement à l’annexe doit
 être adopté par consensus par les représentants des Parties contractantes au Protocole, et il entrera en vigueur pour les Parties contractantes au Protocole qui l’auront
 accepté le quatre-vingt-dixième jour à compter de la date à laquelle les deux tiers de
-ces Parties contractantes auront déposé leur instrument d’acceptation auprès du dépositaire. L’amendement entrera en vigueur pour toute autre Partie contractante le
+ces Parties contractantes auront déposé leur instrument d’acceptation auprès du
+dépositaire. L’amendement entrera en vigueur pour toute autre Partie contractante le
 quatre-vingt-dixième jour à compter de la date à laquelle ladite Partie contractante
 aura déposé son instrument d’acceptation de l’amendement.
 Art. 7
@@ -178,11 +182,15 @@ Art. 8
 Signature
 
 1. Le présent Protocole sera ouvert à la signature des Etats membres de la Commission économique pour l’Europe, des Etats dotés du statut consultatif auprès de la
-Commission économique pour l’Europe en vertu du paragraphe 8 de la résolution 36
-(IV) adoptée par le Conseil économique et social le 28 mars 1947 et des organisations d’intégration économique régionale constituées par des Etats souverains membres de la Commission économique pour l’Europe et ayant compétence pour négocier, conclure et appliquer des accords internationaux dans les matières couvertes par
-le présent Protocole, à condition que les Etats et organisations concernés soient Parties à la Convention, à l’Office des Nations Unies à Genève, du 28 septembre au 5
-octobre 1984 inclus, puis au Siège de l’Organisation des Nations Unies à New York
-jusqu’au 4 avril 1985.
+Commission économique pour l’Europe en vertu du par. 8 de la résolution 36 (IV)
+adoptée par le Conseil économique et social le 28 mars 1947 et des organisations
+d’intégration économique régionale constituées par des Etats souverains membres de
+la Commission économique pour l’Europe et ayant compétence pour négocier,
+conclure et appliquer des accords internationaux dans les matières couvertes par le
+présent Protocole, à condition que les Etats et organisations concernés soient Parties
+à la Convention, à l’Office des Nations Unies à Genève, du 28 septembre au
+5 octobre 1984 inclus, puis au Siège de l’Organisation des Nations Unies à New
+York jusqu’au 4 avril 1985.
 2. S’agissant de questions qui relèvent de leur compétence, les organisations
 d’intégration économique régionale mentionnées ci-dessus peuvent, en leur nom
 propre, exercer les droits et s’acquitter des responsabilités que le présent Protocole
@@ -195,7 +203,7 @@ Ratification, acceptation, approbation et adhésion
 1. Le présent Protocole est soumis à ratification, acceptation ou approbation par les
 Signataires.
 2. Le présent Protocole sera ouvert à l’adhésion des Etats et organisations visés au
-paragraphe 1 de l’article 8 à compter du 5 octobre 1984.
+par. 1 de l’art. 8 à compter du 5 octobre 1984.
 3. Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion seront
 déposés auprès du Secrétaire général de l’Organisation des Nations Unies qui remplira les fonctions de dépositaire.
 
@@ -214,17 +222,20 @@ la date à laquelle:
 a)
 
 les instruments de ratification, d’acceptation, d’approbation ou d’adhésion
-auront été déposés par au moins dix-neuf Etats et organisations visés au paragraphe 1 de l’article 8, qui se trouvent dans la zone géographique des activités de l’EMEP, et
+auront été déposés par au moins dix-neuf Etats et organisations visés au
+par. 1 de l’art. 8, qui se trouvent dans la zone géographique des activités de
+l’EMEP, et
 
 b)
 
 le total des quotes-parts ONU de ces Etats et organisations dépassera quarante pour cent.
 
-2. A l’égard de chaque Etat et organisation visés au paragraphe 1 de l’article 8 qui
-ratifie, accepte ou approuve le présent Protocole ou y adhère lorsque les conditions
-d’entrée en vigueur énoncées au paragraphe 1 a) ci-dessus ont été remplies, le Protocole entrera en vigueur le quatre-vingt-dixième jour à compter de la date du dépôt,
-par ledit Etat ou ladite organisation, de son instrument de ratification, d’acceptation,
-d’approbation ou d’adhésion.
+2. A l’égard de chaque Etat et organisation visés au par. 1 de l’art. 8 qui ratifie,
+accepte ou approuve le présent Protocole ou y adhère lorsque les conditions d’entrée
+en vigueur énoncées au par. 1 a) ci-dessus ont été remplies, le Protocole entrera en
+vigueur le quatre-vingt-dixième jour à compter de la date du dépôt, par ledit Etat ou
+ladite organisation, de son instrument de ratification, d’acceptation, d’approbation
+ou d’adhésion.
 Art. 11
 
 Dénonciation
@@ -251,12 +262,10 @@ Fait à Genève, le vingt-huit septembre mil neuf cent quatre-vingt-quatre.
 
 Protection de l’équilibre écologique
 
-Annexe mentionnée à l’article 4 du Protocole à la Convention de 1979
-sur la pollution atmosphérique transfrontière à longue distance, relatif
-au financement à long terme du Programme concerté de surveillance
-continue et d’évaluation du transport à longue distance des polluants
-atmosphériques en Europe (EMEP)
-Les contributions obligatoires pour la répartition des dépenses du Programme concerté de surveillance continue et d’évaluation du transport à longue distance des
+Annexe
+(art. 4)
+Les contributions obligatoires pour la répartition des dépenses du Programme
+concerté de surveillance continue et d’évaluation du transport à longue distance des
 polluants atmosphériques en Europe (EMEP) sont calculées selon le barème
 ci-après:
 En %
@@ -353,7 +362,7 @@ Protocole sur le financement de l’EMEP.
 
 Protection de l’équilibre écologique
 
-Champ d’application le 18 janvier 20063
+Champ d’application le 7 octobre 20093
 Etats parties
 
 Ratification
@@ -388,15 +397,16 @@ Lituanie
 Luxembourg
 Malte
 Monaco
+Monténégro
 Norvège
 Pays-Bas
 Pologne
 Portugal
+République tchèque
 Roumanie
 Royaume-Uni
 Russie
-République tchèque
-Serbie-et-Monténégro
+Serbie
 Slovaquie
 Slovénie
 
@@ -454,14 +464,15 @@ Slovénie
 24 août
 14 mars
 27 août
+23 octobre
 12 mars
 22 octobre
 14 septembre
 19 janvier
+30 septembre
 28 avril
 12 août
 21 août
-30 septembre
 12 mars
 28 mai
 6 juillet
@@ -484,14 +495,15 @@ Slovénie
 1987
 1997 A
 1999 A
+2006 S
 1985
 1985
 1988 A
 1989 A
+1993 S
 2003 A
 1985
 1985
-1993 S
 2001 S
 1993 S
 1992 S
@@ -514,14 +526,15 @@ Slovénie
 28 janvier
 12 juin
 25 novembre
+3 juin
 28 janvier
 28 janvier
 13 décembre
 19 avril
+1er janvier
 27 juillet
 28 janvier
 28 janvier
-1er janvier
 27 avril
 1er janvier
 25 juin
@@ -544,14 +557,15 @@ Slovénie
 1988
 1997
 1999
+2006
 1988
 1988
 1988
 1989
+1993
 2003
 1988
 1988
-1993
 1992
 1993
 1991
@@ -562,8 +576,8 @@ Slovénie
 
 Entrée en vigueur
 
-Une version du champ d’application mise à jour est publiée sur le site web
-du DFAE (http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html.)
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 Pollution atmosphérique transfrontière à longue distance – Prot. du 1984
 
@@ -584,6 +598,8 @@ Ukraine
 20 décembre
 30 août
 
+a
+
 0.814.322
 
 Entrée en vigueur
@@ -602,6 +618,8 @@ Entrée en vigueur
 1988
 1988
 1988
+
+Pour le Royaume en Europe.
 
 9
 
