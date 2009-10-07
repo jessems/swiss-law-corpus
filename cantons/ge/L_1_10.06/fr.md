@@ -1,165 +1,193 @@
 ---
 jurisdiction: "GE"
 number: "L 1 10.06"
-title: "Règlement sur la désignation des artères et la numérotation des bâtiments"
+title: "Règlement sur les noms géographiques et la numérotation des bâtiments"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/169970/fr"
+version: "2009-10-08"
+source: "https://www.lexfind.ch/tolv/169971/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30896"
 format: "pdf"
 ---
 
-Règlement sur la désignation des artères et la
+Règlement sur les noms géographiques et la
 numérotation des bâtiments
-(RANB)
+(RNGNB)
 
 L 1 10.06
 
 Tableau historique
-du 19 février 1975
-(Entrée en vigueur : 1 er mars 1975)
+du 30 septembre 2009
+(Entrée en vigueur : 8 octobre 2009)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
-vu l’article 16 de la loi sur les routes, du 28 avril 1967 (ci-après : loi),
+vu l'ordonnance sur les noms géographiques, du 21 mai 2008 (ci-après : l’ordonnance);
+vu la loi fédérale sur les chemins de fer, du 20 décembre 1957;
+vu la loi fédérale sur les entreprises de trolleybus, du 29 mars 1950;
+vu la loi sur les routes, du 28 avril 1967 (ci-après : la loi sur les routes);
+vu la loi concernant les membres des commissions officielles, du 24 septembre 1965;
+vu le règlement fixant le tarif des émoluments du service de la mensuration officielle, du 13 décembre 2006;
+vu le règlement concernant la classification des voies publiques, du 27 octobre 1999,
 arrête :
 
-Chapitre I Dénomination des artères
-Art. 1 Compétences
-Le Conseil d’Etat arrête la dénomination de toutes les voies publiques et privées du canton sur proposition de la commune intéressée et préavis de la commission cantonale de
-nomenclature.
-Art. 1A (9) Commission de nomenclature
-1 Il est constitué une commission cantonale de nomenclature dont les membres sont nommés par le département du territoire (10) (ci-après : département).
-Attribution
+Chapitre I Dispositions générales
+Art. 1 But
+Les noms géographiques doivent être utilisés uniformément dans les relations officielles, ainsi que dans tous les supports d’information officiels.
+Art. 2 Objet
+Le présent règlement fixe les compétences et les procédures en matière de relevé, de détermination, de mise à jour et de gestion des noms géographiques.
+Art. 3 Définitions
+Dans le présent règlement, on entend par :
+a) noms géographiques : noms des communes, des localités, des rues (artères), des stations et des objets topographiques;
+b) noms géographiques de la mensuration officielle : noms des objets topographiques utilisés dans les couches d’information de la nomenclature (noms locaux, noms de lieux et
+lieux-dits), de la couverture du sol et des objets divers;
+c) communes : entités politiques les plus petites assumant les tâches qui leur sont dévolues par la législation cantonale et définies sans équivoque par un territoire et un nom;
+d) localités :zones urbanisées, habitées et géographiquement délimitables, pourvues d’un nom et d’un code postal qui leur sont propres;
+e) rues (artères) : espaces dénommés servant pour des adresses, notamment rues, routes, chemins, ruelles, places, boulevards, avenues, rampes;
+f) stations : gares, stations, y compris les stations amont, aval et intermédiaires, de même que les arrêts de toutes les courses régulières servant au transport des voyageurs
+visées à l’article 1, alinéa 2, de l’ordonnance sur les horaires, du 25 novembre 1998;
+g) objets topographiques : cours d’eau et plans d’eau (par ex. : fleuves et rivières, ruisseaux, lacs, étangs, cascades, sources), agglomérations (par ex. : villes, villages, quartiers,
+hameaux), terrains (par ex. : coteaux et collines), paysages (par ex. : sites, vallées, champs, forêts), objets culturels (par ex. : châteaux), constructions publiques (par ex. :
+écoles, hôpitaux), objets particuliers des voies de communication et ouvrages d'art (par ex. : ponts, tranchées, tunnels, aérodromes).
+Art. 4 Principes
+1 Les noms géographiques doivent être faciles à lire et à écrire et bénéficier d’une large acceptation.
+2 Les noms géographiques et leur orthographe ne peuvent être modifiés que si l’intérêt public l’exige.
 
-2 Les membres de cette commission sont chargés de donner un préavis en matière de désignation de toutes les voies publiques et privées du canton.
-3 Ce préavis se fonde sur la proposition de la commune concernée.
-Art. 1B (9) Composition
-1 La commission comprend 7 membres, dont l’un assure la présidence.
-2 Elle est composée de :
-a) 3 représentants du département, soit deux du service de la mensuration officielle (11) et un de la direction générale de l'aménagement du territoire (11);
-b) 1 représentant des Archives d'Etat(10);
-c) 1 représentant de l’Association des communes genevoises;
-d) 1 représentant de la Ville de Genève;
-e) 1 historien.
-3 La commune intéressée est associée aux travaux de la commission, à titre consultatif.
-4 La commission peut faire appel à des experts, à titre temporaire.
-5 Les membres de la commission sont nommés pour la durée de la législature.
-6 Le secrétariat de la commission est assuré par le service de la mensuration officielle (11).
-Art. 2 Motifs de refus
-1 Les noms de personnes décédées depuis moins de 5 ans ne peuvent être proposés.
-2 Sur le territoire du canton, deux artères ne doivent pas, en principe et sauf circonstances particulières, recevoir une dénomination identique ou de même consonance. (9)
-Art. 3 (2) Modèle de plaque
-1 Les plaques de dénomination doivent être conformes au modèle agréé par le Conseil d’Etat.
-2 Ce modèle est en fonte d’aluminium, fond bleu ultramarin, dimension 170 × 500 mm pour une ligne, 240 × 500 mm pour deux lignes, lettres aluminium naturel, caractère antique gras
-allongé (en relief), épaisseur des lettres 5 mm; hauteur, minuscule 60 mm, majuscule 90 mm. Cependant, la longueur et la hauteur de la plaque de dénomination peuvent, à titre
-exceptionnel, être adaptées en fonction du texte.(5)
+Chapitre II Organes cantonaux
+Art. 5 Conseil d'Etat et département du territoire
+Le Conseil d'Etat est l'autorité compétente au sens de l'ordonnance. Il peut déléguer cette compétence au département du territoire (ci-après : département).
+Art. 6 Service de la mensuration officielle
+Les noms géographiques sont relevés, mis à jour et gérés par le service de la mensuration officielle (ci-après : service).
+Art. 7 Commission cantonale de nomenclature
+1 Il est constitué une commission cantonale de nomenclature (ci-après : la commission). Elle constitue l’organe spécialisé du canton pour les noms géographiques au sens de l'article 9
+de l’ordonnance.
+2 Elle est chargée de donner un préavis consultatif au Conseil d'Etat en matière de désignation de toutes les rues (artères) et des objets topographiques du canton.
+3 Elle vérifie la conformité linguistique de ces noms lors de leur relevé et de leur mise à jour, s’assure du respect des règles d’exécution visées à l’article 9 du présent règlement et
+transmet ses conclusions et ses recommandations au service compétent pour la détermination des noms.
+Art. 8 Composition
+1 La commission comprend 7 membres, soit :
+a) le géomètre cantonal, directeur du service, qui la préside;
+b) 1 autre représentant du service;
+c) 1 représentant de la direction générale de l'aménagement du territoire;
+d) 1 représentant des Archives d'Etat;
+e) 1 représentant de l'Association des communes genevoises;
+f) 1 représentant de la Ville de Genève;
+g) 1 historien.
+2 Les membres de la commission sont nommés pour la durée de la législature par le Conseil d'Etat, sur proposition du département.
+3 Le secrétariat de la commission est assuré par le service.
+4 La commission peut procéder à des auditions dans le cadre de l'instruction des dossiers qui lui sont soumis. Elle peut, notamment, entendre la commune directement intéressée par
+l'objet soumis et des experts.
+Art. 9 Règles d’exécution
+Le département, soit pour lui le service, fixe par voie de directive les règles applicables à la détermination des noms et de l'orthographe des rues (artères) et des objets topographiques
+du canton, après consultation de la commission. Il s'inspire des règles applicables et des recommandations édictées par l'Office fédéral de topographie.
+Art. 10 Obligation de communication
+1 Le département, soit pour lui le service, peut dès l'adoption d'un plan localisé de quartier ou de tout autre plan définissant de nouvelles rues (artères), de nouveaux espaces publics
+ou privés ouverts au public et de manière générale tout objet topographique, ainsi que lors de la densification du bâti d'un périmètre dans lequel se trouve une rue (artère) ou un espace
+non encore dénommé, engager les procédures en vue de leur dénomination dans un délai de 6 mois.
+2 Toute désignation de lieux et objets, au sens de l’article 3, figurant sur des documents, plans, supports informatiques ou autres, et destinés à l’usage public doit être approuvée par le
+service sur préavis consultatif de la commission.
+3 Les services compétents doivent transmettre les documents mentionnés à l'alinéa 1 au service afin que ce dernier puisse élaborer un dossier de dénomination si besoin est.
+
+Chapitre III Dénomination des communes et des localités
+Art. 11 Communes
+Le Conseil d'Etat est l'autorité compétente pour soumettre à l’Office fédéral de topographie les modifications du nom des communes au sens de l'ordonnance.
+Art. 12 Localités
+1 Le Conseil d'Etat est l'autorité compétente pour fixer les modifications des localités (la délimitation, le nom et son orthographe) au sens de l'ordonnance. Il peut déléguer cette
+compétence au département.
+2 Le service coordonne les modifications du périmètre des localités avec les communes concernées et la Poste et les communique à l’Office fédéral de topographie.
+Chapitre IV Dénomination des rues (artères) et objets topographiques
+Art. 13 Principes
+1 Les rues (artères) des localités et autres agglomérations habitées doivent être dénommées. Les rues (artères) non habitées peuvent être dénommées si un intérêt prépondérant
+
+l'exige.
+2 L’orthographe des noms de rues (artères) et des objets topographiques a force obligatoire pour les autorités.
+3 Les dénominations courtes se référant à la toponymie locale sont privilégiées.
+4 Les noms de personnes décédées depuis moins de 10 ans ne peuvent être proposés.
+5 Sur le territoire du canton, deux rues (artères) et des objets topographiques ne doivent pas recevoir une dénomination identique ou de même consonance.
+6 Les noms de rues (artères) fixés sont communiqués à l’Office fédéral de la statistique, ainsi qu’aux fournisseurs de services universels au sens des articles 2 à 4 de la loi fédérale sur
+la poste, du 30 avril 1997.
+Art. 14 Compétences
+1 Le Conseil d'Etat arrête la dénomination de toutes les rues (artères) et des objets topographiques du canton. Il peut déléguer cette compétence au département.
+2 Le Conseil d'Etat tient compte des propositions émanant de la commune intéressée, ainsi que du préavis de la commission, sauf cas exceptionnels.
+Art. 15 Propositions
+1 Les communes peuvent proposer la dénomination d'une rue (artère) et des objets topographiques sur leur territoire.
+2 L'exécutif communal informe de façon appropriée ses administrés de sa proposition et s'assure d'une large acceptation de celle-ci.
+3 A défaut de proposition de la commune, le Conseil d'Etat arrête d'office la dénomination.
+4 Le département, soit pour lui le service, fixe par voie de directive les éléments du dossier de proposition.
+Art. 16 Procédure
+1 Dès la connaissance de la nécessité de dénommer une rue (artère) ou un objet topographique, le service en informe la commune de situation.
+2 Elle dispose d'un délai de 3 mois à compter de la notification par le service, pour informer les riverains de la procédure et traiter cas échéant de leurs remarques et pour présenter un
+dossier de proposition de dénomination à la commission pour préavis.
+3 L'arrêté de dénomination est publié dans la Feuille d'avis officielle.
+4 L'arrêté de dénomination n'est pas sujet à recours.
+Art. 17 Plaque de dénomination des rues (artères)
+1 Le Conseil d'Etat arrête le modèle de plaque de dénomination. Il peut déléguer cette tâche au département.
 Dérogation
 
-3 Toutefois, en ce qui concerne la ville de Genève, le modèle actuel en tôle bombée, émaillée bleu ultramarin, dimension 200 × 500 mm, lettre blanche, caractère égyptien gras en
-négatif est accepté à titre transitoire. Tout autre modèle doit faire l’objet d’une demande de dérogation au Conseil d’Etat.
-Règles orthographiques
-
-4 La composition des noms d’artères doit respecter les règles suivantes :
-a) les mots d’un nom composé sont obligatoirement liés par un trait d’union,
-Ex. : chemin de la Vieille-Bâtie,
-rue de l’Hôtel-de-Ville;
-b) la première lettre de chaque mot, à l’exception des articles, s’écrit en majuscule; les autres lettres s’écrivent en minuscule,
-Ex. : route du Pont-de-la-Fin.
-Toutefois, les noms de familles s’écrivent entièrement en majuscule ainsi que la première lettre d’une particule nobiliaire,
-Ex : place Pierre-GAUTIER,
-avenue De-GALLATIN;
-c) les abréviations suivantes sont autorisées :
-Avenue = Av.
-Boulevard = Bd
-Chemin = Ch.
-Place = Pl.
-Route = Rte
-Impasse = Imp.
-Art. 4 Procédure
-L’achat et la pose des plaques de dénomination sont à la charge :
-a) du département pour les voies publiques cantonales au sens de l’article 2 de la loi;
-b) des communes pour les voies publiques communales au sens de l’article 2 de la loi, ainsi que pour les chemins vicinaux et privés au sens des articles 35 à 54 de la loi.
-Art. 5 Obligation des propriétaires
-Les propriétaires privés ne peuvent s’opposer à la pose de plaques de dénomination sur leur immeuble, mais doivent être préalablement entendus sur l’emplacement de celles-ci.
-Art. 6 Pose des plaques
+2 Tout autre modèle doit faire l'objet d'une dérogation accordée par le Conseil d'Etat, après instruction du service.
+Art. 18 Frais d'achat, pose et entretien
+L'achat, la pose et l'entretien des plaques de dénomination sont à la charge :
+a) du département compétent pour les voies publiques cantonales au sens de l'article 4 de la loi sur les routes et du règlement concernant la classification des voies publiques,
+du 27 octobre 1999;
+b) des communes pour les voies publiques communales au sens de l'article 4 de la loi sur les routes et du règlement concernant la classification des voies publiques, du 27
+octobre 1999, ainsi que pour les chemins vicinaux et privés au sens des articles 35 à 54 de la loi sur les routes.
+Art. 19 Obligation des propriétaires
+Les propriétaires ne peuvent s'opposer à la pose de plaques de dénomination sur leur immeuble. Ils sont préalablement consultés sur l'emplacement de celles-ci par les autorités
+prévues à l'article 18.
+Art. 20 Pose des plaques
 1 Les plaques de dénomination sont posées :
-a) aux 2 extrémités d’une artère;
-b) au croisement de 2 artères.
+a) aux 2 extrémités d'une rue (artère);
+b) au croisement de 2 rues (artères);
+c) aux extrémités des ponts et tunnels dans les deux sens de circulation;
+d) pour les espaces publics en fonction de leurs accès.
 2 En outre, dans les agglomérations urbaines, elles sont répétées tous les 100 mètres environ.
 3 En règle générale, les plaques de dénomination sont posées entre 2 m et 2,50 m au-dessus du niveau du sol.
-Art. 7 Entretien
-Les plaques de dénomination doivent, en tout temps, être maintenues en bon état d’entretien et être facilement lisibles. En cas de travaux, elles sont, si nécessaire, posées sur les
+Art. 21 Obligation d'entretien
+Les plaques de dénomination doivent, en tout temps, être maintenues en bon état d'entretien et être facilement lisibles. En cas de travaux, elles sont, si nécessaire, posées sur les
 palissades de protection de chantier, ou sur un support provisoire.
 
-Chapitre II Numérotation des bâtiments
-Art. 8 Compétence
-Dans tout le canton, le département arrête la numérotation des bâtiments après avoir consulté la commune intéressée.
-Art. 9 (2) Modèle de plaque
-1 Les plaques de numérotation doivent être conformes au modèle agréé par le département.
-2 Ce modèle est en fonte d’aluminium, fond bleu ultramarin, dimensions 120 × 180 mm pour un ou deux chiffres, 120 × 250 mm pour trois chiffres, chiffres aluminium naturel, caractère
-antique bâton (en relief), épaisseur des chiffres 5 mm, hauteur 80 mm.
-
-3 Dans le cas de plaques de numérotation non conformes au modèle agréé par le département, ce dernier peut, 30 jours après en avoir averti les propriétaires par lettre recommandée,
-ordonner la modification d’office aux frais du propriétaire, sous réserve des sanctions prévues aux articles 85 et 91 de la loi.(4)
+Chapitre V Numérotation des bâtiments
+Art. 22 Compétence
+Le service fixe la numérotation des bâtiments.
+Art. 23 Modification de la numérotation
+1 Toute modification de numérotation de bâtiments est publiée dans la Feuille d'avis officielle, au minimum 3 mois avant l'introduction de la modification.
+2 En cas de modification importante de la numérotation des bâtiments d'une rue (artère), le service examine s'il y a lieu de modifier la dénomination de celle-ci et applique la procédure
+prévue au chapitre IV.
+Art. 24 Modèle de plaque de numérotation
+1 Le Conseil d'Etat arrête le modèle de plaque de numérotation. Il peut déléguer cette tâche au département.
+2 Dans le cas de plaques de numérotation non conformes au modèle agréé par le Conseil d'Etat, le service peut, 30 jours après en avoir averti les propriétaires par lettre recommandée,
+ordonner la modification d'office aux frais du propriétaire, sous réserve des sanctions prévues aux articles 85 et 91 de la loi sur les routes.
 Dérogation
 
-4 Toutefois, en ce qui concerne la ville de Genève, le modèle actuel en tôle bombée, émaillée bleu ultramarin, dimension 140 × 200 mm, chiffre blanc, caractère égyptien gras en
-négatif, est accepté à titre transitoire. Tout autre modèle doit faire l’objet d’une demande de dérogation au département.(4)
-Art. 10 Procédure
-1 L’achat et la pose des plaques de numérotation sont à la charge des propriétaires privés.
-2 En cas de défaillance des propriétaires, le département peut, 30 jours après les avoir avertis par lettre recommandée, ordonner la pose d’office, à leurs frais, des plaques de
-numérotation sous réserve des sanctions prévues aux articles 85 et 91 de la loi.(4)
-Art. 11 Pose des plaques
-1 Les plaques de numérotation doivent être posées de façon visible au-dessus ou à droite de la porte d’entrée des bâtiments. Elles doivent être maintenues en bon état d’entretien.
-2 Lorsque les bâtiments sont en retrait de la voie publique, les plaques sont placées en limite de celle-ci sur la clôture ou sur un potelet à proximité du portail d’entrée.
+3 Tout autre modèle doit faire l'objet d'une demande de dérogation accordée par le Conseil d'Etat, après instruction du service.
+Art. 25 Procédure
+1 L'achat, la pose et l'entretien des plaques de numérotation sont à la charge des propriétaires privés.
+2 En cas de défaillance des propriétaires, le département peut, 30 jours après les avoir avertis par lettre recommandée, ordonner la pose d'office, à leurs frais, des plaques de
+numérotation sous réserve des sanctions prévues aux articles 85 et 91 de la loi sur les routes.
+Art. 26 Pose des plaques
+1 Les plaques de numérotation doivent être posées de façon visible au-dessus ou à droite de la porte d'entrée des bâtiments. Elles doivent être maintenues en bon état d'entretien.
+2 Lorsque les bâtiments sont en retrait de la voie publique, les plaques sont placées en limite de celle-ci sur la clôture ou sur un potelet à proximité du portail d'entrée.
+Art. 27 Ensemble des bâtiments
+Lorsqu'il existe un ensemble important de constructions, le service peut exiger des propriétaires la pose, aux entrées de l'ensemble, de panneaux indiquant l'implantation des
+immeubles, la dénomination des rues (artères) et la numérotation des bâtiments.
 
-Chapitre III Dispositions communes
-Art. 12 Ensemble des bâtiments
-Lorsqu’il existe un ensemble important de constructions, le département peut exiger des propriétaires la pose, aux entrées de l’ensemble, de panneaux indiquant l’implantation des
-immeubles, la dénomination des rues et la numérotation des bâtiments.
-Art. 13 Renseignements
-Les demandes de renseignements doivent être adressées par écrit au département; un extrait de plan cadastral peut être exigé, selon les cas.
-Art. 14(5) Modification de la dénomination et de la numérotation
-1 Tous projets de modification de noms d’artères ou de numérotation de bâtiments doivent être portés, par la commune, à la connaissance des propriétaires et locataires concernés, qui
-peuvent lui transmettre par écrit leurs observations.
-2 Toutes modifications de noms d’artères ou de numérotation de bâtiments sont publiées dans la Feuille d’avis officielle, au minimum 3 mois avant l’introduction de la modification.
-3 Sur demande écrite, les services publics et les personnes privées intéressées peuvent obtenir les documents relatifs à ces modifications selon le tarif prévu à l’article 15.
-4 Photocopie de la publication 2 F
+Chapitre VI Dénomination des stations
+Art. 28 Compétence
+1 Le Conseil d'Etat fixe les noms des stations de bus, ainsi que des nouveaux arrêts des lignes de trolleybus et de tramways, dans le cadre de l'approbation du rapport d'étape annuel
+des Transports publics genevois, en application de la concession de zone délivrée par l'Office fédéral des transports aux Transports publics genevois.
+2 La dénomination des nouvelles stations de trolleybus et de tramways est approuvée par le Conseil d'Etat dans le cadre de la procédure en approbation des plans prévus aux articles
+17 et suivants de la loi fédérale sur les chemins de fer, du 20 décembre 1957, et 11 de la loi fédérale sur les entreprises de trolleybus, du 29 mars 1950.
+3 Les dossiers comportant des noms de stations doivent être soumis à la commission qui rend un préavis consultatif destiné au Conseil d'Etat.
 
-Art. 15(5) Extraits de plan de dénomination et de numérotation
-Des extraits de plan de dénomination et de numérotation peuvent être retirés auprès du service de la mensuration officielle (11), au tarif suivant :
-Format
-a) sur papier
-copies suivantes
-b) sur calque
+Chapitre VII Dispositions finales et transitoires
+Art. 29 Mesures et sanctions administratives
 
-A4
-
-A3
-
-B3
-
-B2
-
-B1
-
-10 F 20 F 20 F 30 F
-
-50 F
-
-5 F 8 F 8 F 10 F
-
-15 F
-
-20 F 40 F 40 F 60 F 100 F
-
-Chapitre IV Dispositions pénales et finales
-Art. 16 Mesures et sanctions
-Le département peut ordonner les mesures et sanctions administratives prévues par les articles 77 à 92 de la loi.
-Art. 17 Clause abrogatoire
-Le règlement sur la désignation des artères et la numérotation des bâtiments, du 2 avril 1968, est abrogé.
-Art. 18 Entrée en vigueur
-Le présent règlement entre en vigueur le 1 er mars 1975.
+Le département, soit pour lui le service, peut ordonner les mesures et sanctions administratives prévues par les articles 77 à 93 de la loi sur les routes.
+Art. 30 Clause abrogatoire
+Le règlement sur la désignation des artères et la numérotation des bâtiments, du 19 février 1975, est abrogé.
+Art. 31 Entrée en vigueur
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+Art. 32 Dispositions transitoires
+1 Dans un délai de 5 ans dès l’entrée en vigueur du présent règlement, le service assure la mise en conformité aux dispositions de l'ordonnance.
+2 La commission conserve sa composition actuelle jusqu'à la fin de la législature en cours.
 
 RSG
 
@@ -167,49 +195,12 @@ Intitulé
 
 L 1 10.06
 
-R sur la désignation des artères et la numérotation des bâtiments
+R sur les noms géographiques et la numérotation des bâtiments
+
+Modification : néant
 
 Date d'adoption
+30.09.2009
 
 Entrée en vigueur
-
-19.02.1975
-
-01.03.1975
-
-29.06.1976
-02.02.1977
-21.04.1982
-04.02.1985
-18.11.1987
-20.12.1989
-24.02.1993
-22.12.1993
-07.01.1998
-30.05.2006
-11.11.2008
-
-08.07.1976
-10.02.1977
-01.05.1982
-12.02.1985
-26.11.1987
-30.12.1989
-25.05.1993
-01.01.1994
-01.03.1998
-30.05.2006
-11.11.2008
-
-Modifications :
-1. n.t. : 1/2
-2. n.t. : 3, 9
-3. n.t. : 14-15
-4. n. : (d. : 9/3 >> 9/4) 9/3, 10/2
-5. n.t. : 3/2, 14-15
-6. n.t. : dénomination du département (1/2)
-7. n.t. : 1/2
-8. n.t. : dénomination du département (1/2)
-9. n. : 1A-1B; n.t. : 2/2; a. : 1/2
-10. n.t. : rectification selon 7C/1, B 2 05 (1A, 1B)
-11. n.t. : rectification selon 7C/1, B 2 05 (1B/2a, 1B/6, 15)
+08.10.2009
