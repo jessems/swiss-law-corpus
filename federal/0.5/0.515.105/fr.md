@@ -4,8 +4,8 @@ sr: "0.515.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/375_387_405"
 title: "Protocole du 17 juin 1925 concernant la prohibition d'emploi à la guerre de gaz asphyxiants, toxiques ou similaires et de moyens bactériologiques"
 lang: "fr"
-version: "2004-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/375_387_405/20040910/fr/pdf-a/fedlex-data-admin-ch-eli-cc-48-375_387_405-20040910-fr-pdf-a.pdf"
+version: "2009-10-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/375_387_405/20091009/fr/pdf-a/fedlex-data-admin-ch-eli-cc-48-375_387_405-20091009-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 17 mars 19321
 Instrument de ratification déposé par la Suisse le 12 juillet 1932
 Entré en vigueur pour la Suisse le 12 juillet 1932
 
-(Etat le 8 mars 2005)
+(Etat le 9 octobre 2009)
 
 Les plénipotentiaires soussignés, au nom de leurs Gouvernements respectifs:
 Considérant que l’emploi à la guerre de gaz asphyxiants, toxiques ou similaires,
@@ -48,7 +48,7 @@ adhérentes.
 Les instruments de ratification ou d’adhésion resteront déposés dans les archives du
 Gouvernement de la République française.
 
-RS 11 407; FF 1931 II 795
+RO 11 407; FF 1931 II 795
 1
 RO 48 385
 
@@ -56,7 +56,7 @@ RO 48 385
 
 0.515.105
 
-Lois et coutumes de la guerre
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Le présent Protocole entrera en vigueur pour chaque Puissance signataire à dater du
 dépôt de sa ratification et, dès ce moment, cette Puissance sera liée vis-à-vis des
@@ -71,7 +71,7 @@ Fait à Genève, en un seul exemplaire, le dix-sept juin mil neuf cent vingt-cin
 
 Prohibition de gaz toxiques et de moyens bactériologiques
 
-Champ d’application du protocole le 10 septembre 2004
+Champ d’application le 9 octobre 20092
 Etats parties
 
 Ratification
@@ -82,13 +82,13 @@ succession (S)
 Afghanistan
 Afrique du Sud
 Albanie
-Algérie
+Algérie*
 Allemagne
 Angola*
 Antigua-et-Barbuda
 Arabie Saoudite
 Argentine
-Australie
+Australie*
 Autriche
 Bahreïn
 Bangladesh*
@@ -112,14 +112,12 @@ Chypre
 Cité du Vatican
 Corée (Nord)*
 Corée (Sud)*
+Costa Rica
 Côte d’Ivoire
+Croatie
 Cuba
 Danemark
 Egypte
-Equateur
-Espagne
-Estonie
-Etats-Unis*
 
 2 septembre
 22 janvier
@@ -154,14 +152,14 @@ Etats-Unis*
 12 octobre
 22 décembre
 29 décembre
+17 juin
 21 juillet
+18 décembre
 24 mai
 5 mai
 6 décembre
-10 septembre
-22 août
-28 août
-10 avril
+
+2
 
 Entrée en vigueur
 
@@ -194,18 +192,16 @@ Entrée en vigueur
 1929 A
 1997
 1999
-1966
+1966 S
 1966 A
 1988 A
 1988 A
+2009 A
 1970 A
+2006 A
 1966 A
 1930
 1928
-1970 A
-1929
-1931
-1975
 
 9 décembre
 24 mai
@@ -240,14 +236,12 @@ Entrée en vigueur
 18 octobre
 4 janvier
 4 janvier
+17 juin
 27 juillet
+18 décembre
 24 juin
 5 mai
 6 décembre
-16 septembre
-22 août
-28 août
-10 avril
 
 1986
 1930
@@ -282,19 +276,21 @@ Entrée en vigueur
 1966
 1989
 1989
+2009
 1970
+2006
 1966
 1930
 1928
-1970
-1929
-1931
-1975
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
 3
 
 0.515.105
 
-Lois et coutumes de la guerre
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Etats parties
 
@@ -303,8 +299,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Equateur
+Espagne
+Estonie
+Etats-Unis*
 Ethiopie
-Fidji*
+Fidji
 Finlande
 France
 Gambie
@@ -319,7 +319,7 @@ Inde*
 Indonésie
 Iran
 Iraq*
-Irlande
+Irlande*
 Islande
 Israël*
 Italie
@@ -343,11 +343,11 @@ Malawi
 Maldives
 Malte
 Maroc
-Maurice
-Mexique
-Monaco
-Mongolie
 
+10 septembre
+22 août
+28 août
+10 avril
 20 septembre
 21 mars
 26 juin
@@ -388,20 +388,20 @@ Mongolie
 27 décembre
 9 octobre
 7 octobre
-23 décembre
-15 mars
-15 décembre
-26 novembre
 
 4
 
 Entrée en vigueur
 
+1970 A
+1929
+1931
+1975
 1935
-1973
+1973 S
 1929
 1926
-1966
+1966 S
 1967 A
 1931
 1989 S
@@ -410,20 +410,20 @@ Entrée en vigueur
 1989 A
 1952 A
 1930
-1971
+1971 S
 1929 A
 1931 A
 1930 A
 1966 A
 1969 A
 1928
-1970
+1970 S
 1970
 1977 A
 1970 A
 1971 A
 1989 A
-1972
+1972 S
 1931
 1969 A
 1927 A
@@ -435,13 +435,13 @@ Entrée en vigueur
 1970 A
 1970 A
 1966 A
-1970
+1970 S
 1970 A
-1970
-1932 A
-1966 A
-1968 A
 
+16 septembre
+22 août
+28 août
+10 avril
 20 septembre
 10 octobre
 26 juin
@@ -482,11 +482,11 @@ Entrée en vigueur
 6 janvier
 21 septembre
 13 octobre
-12 mars
-15 mars
-6 janvier
-6 décembre
 
+1970
+1929
+1931
+1975
 1935
 1970
 1929
@@ -527,10 +527,6 @@ Entrée en vigueur
 1967
 1964
 1970
-1968
-1932
-1967
-1968
 
 0.515.105
 
@@ -543,104 +539,110 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Maurice
+Mexique
+Monaco
+Mongolie*
 Népal
-7 mai
 Nicaragua
-5 octobre
 Niger
-5 avril
 Nigéria*
-9 octobre
 Norvège
-27 juillet
-Nouvelle-Zélande
-22 janvier
+Nouvelle-Zélande*
 Ouganda
-14 avril
 Pakistan
-13 avril
 Panama
-26 novembre
 Papouasie-Nouvelle-Guinée*
-2 septembre
 Paraguay
-22 octobre
 Pays-Bas
-31 octobre
 Antilles néerlandaises
-31 octobre
 Aruba
-31 octobre
 Pérou
-5 juin
 Philippines
-29 mai
 Pologne
-4 février
 Portugal*
-1er juillet
 Qatar
-16 septembre
 République centrafricaine
-30 juillet
 République dominicaine
-4 décembre
 République tchèque
-17 septembre
 Roumanie
-23 août
 Royaume-Uni*
-9 avril
 Russie
-5 avril
 Rwanda
-21 mars
 Sainte-Lucie
-5 décembre
 Saint-Kitts-et-Nevis
-26 octobre
-Saint-Vincent-et-les Grenadines23 avril
+Saint-Vincent-et-les Grenadines
 Salomon, Iles
-1er juin
 Sénégal
-15 juin
-Serbie et Monténégro
-12 avril
+Serbie
 Sierra Leone
-20 février
 Slovaquie
-30 juin
+Slovénie
 Soudan
-17 décembre
 Sri Lanka
-18 décembre
 Suède
-25 avril
 Suisse
-12 juillet
 Swaziland
+
+23 décembre
+15 mars
+15 décembre
+26 novembre
+7 mai
+5 octobre
+5 avril
+9 octobre
+27 juillet
+22 janvier
+14 avril
+13 avril
+26 novembre
+2 septembre
+22 octobre
+31 octobre
+31 octobre
+31 octobre
+5 juin
+29 mai
+4 février
+1er juillet
+16 septembre
+30 juillet
+4 décembre
+17 septembre
+23 août
+9 avril
+5 avril
+21 mars
+5 décembre
+26 octobre
+23 avril
+1er juin
+15 juin
+12 avril
+20 février
+30 juin
+8 avril
+17 décembre
+18 décembre
+25 avril
+12 juillet
 23 juillet
-Syrie*
-29 novembre
-Tanzanie
-26 mars
-Thaïlande
-6 juin
-Togo
-18 novembre
-Tonga
-19 juillet
 
 Entrée en vigueur
 
+1970 S
+1932 A
+1966 A
+1968 A
 1969 A
 1990
-1967
+1967 S
 1968 A
 1932
 1930 A
 1965 A
-1960
+1960 S
 1970 A
 1980 S
 1933 A
@@ -658,7 +660,7 @@ Entrée en vigueur
 1929
 1930
 1928 A
-1964
+1964 S
 1988 S
 1989 A
 1999 S
@@ -667,17 +669,17 @@ Entrée en vigueur
 1929
 1967 A
 1997 S
+2008 A
 1980 A
 1953 A
 1930
 1932
 1991 A
-1968 A
-1963 A
-1931
-1970 A
-1971
 
+12 mars
+15 mars
+6 janvier
+6 décembre
 9 mai
 5 octobre
 3 août
@@ -712,17 +714,17 @@ Entrée en vigueur
 12 avril
 20 mars
 1er janvier
+8 avril
 17 décembre
 3 février
 25 avril
 12 juillet
 23 juillet
-17 décembre
-22 avril
-6 juin
-5 avril
-4 juin
 
+1968
+1932
+1967
+1968
 1969
 1990
 1960
@@ -757,21 +759,17 @@ Entrée en vigueur
 1929
 1967
 1993
+2008
 1980
 1954
 1930
 1932
 1991
-1968
-1963
-1931
-1971
-1970
 5
 
 0.515.105
 
-Lois et coutumes de la guerre
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Etats parties
 
@@ -780,17 +778,29 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Syrie*
+Tanzanie
+Thaïlande
+Togo
+Tonga
 Trinité-et-Tobago
 Tunisie
 Turquie
+Ukraine
 Uruguay
 Venezuela
 Vietnam*
 Yémen
 
+29 novembre
+26 mars
+6 juin
+18 novembre
+19 juillet
 24 novembre
 15 mai
 5 octobre
+7 août
 12 avril
 8 février
 23 septembre
@@ -799,31 +809,50 @@ Yémen
 *
 
 a
+
 b
 
 6
 
 Entrée en vigueur
 
-1970
+1968 A
+1963 A
+1931
+1970 A
+1971 S
+1970 S
 1967 A
 1929
+2003
 1977
 1928
 1980 A
 1971 A
 
+17 décembre
+22 avril
+6 juin
+5 avril
+4 juin
 31 août
 12 juillet
 5 octobre
+7 août
 22 avril
 8 février
 23 septembre
 17 mars
 
+1968
+1963
+1931
+1971
+1970
 1962
 1967
 1929
+2003
 1977
 1928
 1980

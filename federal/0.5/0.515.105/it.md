@@ -4,8 +4,8 @@ sr: "0.515.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/375_387_405"
 title: "Protocollo del 17 giugno 1925 concernente la proibizione di usare in guerra gas asfissianti, tossici o simili e mezzi batteriologici"
 lang: "it"
-version: "2004-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/375_387_405/20040910/it/pdf-a/fedlex-data-admin-ch-eli-cc-48-375_387_405-20040910-it-pdf-a.pdf"
+version: "2009-10-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/375_387_405/20091009/it/pdf-a/fedlex-data-admin-ch-eli-cc-48-375_387_405-20091009-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 17 marzo 19322
 Istrumento di ratificazione depositato dalla Svizzera il 12 luglio 1932
 Entrato in vigore per la Svizzera il 12 luglio 1932
 
-(Stato 8 marzo 2005)
+(Stato 9 ottobre 2009)
 
 I plenipotenziari sottoscritti a nome dei loro rispettivi Governi:
 considerando che l’uso in guerra dei gas asfissianti, tossici o simili, nonché di tutti i
@@ -72,7 +72,7 @@ Fatto a Ginevra, in un solo esemplare, il diciassette giugno mille novecento ven
 
 Proibizione di gas tossici e di mezzi batteriologici
 
-Campo d'applicazione del protocollo il 10 settembre 2004
+Campo di applicazione il 9 ottobre 20093
 Stati partecipanti
 
 Ratifica
@@ -92,35 +92,33 @@ Austria
 Bahrein
 Bangladesh*
 Barbados
-Belgioa
+Belgio
 Benin
 Bhutan
 Bolivia
 Brasile
-Bulgariaa
+Bulgaria
 Burkina Faso
 Cambogia
 Camerun
-Canadaa
+Canada
 Capo Verde
-Cecoslovacchia*
-Cilea
+Ceca, Repubblica
+Cile
 Cina
-Hong Kongb
-Macaoc
+Hong Konga
+Macaob
 Cipro
 Città del Vaticano
 Corea (Nord)*
 Corea (Sud)*
-Cuba
+Costa Rica
 Côte d'Ivoire
+Croazia
+Cuba
 Danimarca
+Dominicana, Repubblica
 Ecuador
-Egitto
-Estonia
-Etiopia
-Figi
-Filippine
 
 2 settembre
 12 dicembre
@@ -145,7 +143,7 @@ Filippine
 21 aprile
 6 maggio
 15 ottobre
-16 agosto
+17 settembre
 2 luglio
 7 agosto
 30 luglio
@@ -154,15 +152,15 @@ Filippine
 12 ottobre
 22 dicembre
 29 dicembre
-24 maggio
+17 giugno
 21 luglio
+18 dicembre
+24 maggio
 5 maggio
+4 dicembre
 10 settembre
-6 dicembre
-28 agosto
-20 settembre
-21 marzo
-29 maggio
+
+3
 
 Entrata in vigore
 
@@ -189,108 +187,92 @@ Entrata in vigore
 1989 A
 1930
 1991 A
-1938
+1993
 1935
 1929 A
 1997
 1999
-1966
+1966 S
 1966 A
 1988 A
 1988 A
-1966 A
+2009 A
 1970 A
+2006 A
+1966 A
 1930
 1970 A
-1928
-1931
-1935
-1973
-1973 A
+1970 A
 
-9 dicembre
-20 dicembre
+9 dicembre 1986
+20 dicembre 1989
 17 gennaio
-8 novembre
-1° novembre
-27 gennaio
-12 maggio
-24 maggio
-9 maggio
-9 dicembre
-20 maggio
-30 novembre
-4 dicembre
-9 dicembre
-19 febbraio
-13 agosto
-28 agosto
-7 marzo
-3 marzo
-15 marzo
-20 luglio
-6 maggio
-15 ottobre
-16 agosto
-2 luglio
-9 agosto
-1° luglio
-20 dicembre
-16 agosto
-18 ottobre
-4 gennaio
-4 gennaio
-24 giugno
-27 luglio
-5 maggio
-16 settembre
-6 dicembre
-28 agosto
-20 settembre
-10 ottobre
-8 giugno
-
-1986
-1989
 1992
-1990
-1981
+8 novembre 1990
+1° novembre 1981
+27 gennaio
 1971
+12 maggio
 1969
+24 maggio
 1930
+9 maggio
 1928
-1988
+9 dicembre 1988
+20 maggio
 1989
-1966
-1928
-1986
+30 novembre 1966
+4 dicembre 1928
+9 dicembre 1986
+19 febbraio
 1979
+13 agosto
 1985
+28 agosto
 1970
+7 marzo
 1934
+3 marzo
 1971
+15 marzo
 1983
+20 luglio
 1989
+6 maggio
 1930
+15 ottobre
 1991
-1938
+1° gennaio 1993
+2 luglio
 1935
+9 agosto
 1929
+1° luglio
 1997
-1999
+20 dicembre 1999
+16 agosto
 1960
+18 ottobre
 1966
+4 gennaio
 1989
+4 gennaio
 1989
-1966
+17 giugno
+2009
+27 luglio
 1970
+18 dicembre 2006
+24 giugno
+1966
+5 maggio
 1930
-1970
-1928
-1931
-1935
-1970
-1973
+8 dicembre 1970
+16 settembre 1970
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
+
 3
 
 0.515.105
@@ -304,8 +286,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Egitto
+Estonia
+Etiopia
+Figi
+Filippine
 Finlandia
-Franciaa
+Francia
 Gambia
 Germania
 Ghana
@@ -343,12 +330,12 @@ Maldive
 Malta
 Marocco
 Maurizio
-Messico
-Monaco
-Mongolia*
-Nepal
-Nicaragua
 
+6 dicembre
+28 agosto
+20 settembre
+21 marzo
+29 maggio
 26 giugno
 9 maggio
 5 novembre
@@ -388,22 +375,22 @@ Nicaragua
 9 ottobre
 7 ottobre
 23 dicembre
-15 marzo
-15 dicembre
-26 novembre
-7 maggio
-5 ottobre
 
 4
 
 Entrata in vigore
 
+1928
+1931
+1935
+1973 S
+1973 A
 1929
 1926
-1966
+1966 S
 1929
 1967 A
-1970
+1970 S
 1970
 1977 A
 1931
@@ -412,7 +399,7 @@ Entrata in vigore
 1989 A
 1989 A
 1930
-1971
+1971 S
 1929 A
 1931 A
 1930 A
@@ -422,7 +409,7 @@ Entrata in vigore
 1970 A
 1971 A
 1989 A
-1972
+1972 S
 1931
 1969 A
 1927 A
@@ -434,15 +421,15 @@ Entrata in vigore
 1970 A
 1970 A
 1966 A
-1970
+1970 S
 1970 A
-1970
-1932 A
-1966 A
-1968 A
-1969 A
-1990
+1970 S
 
+6 dicembre
+28 agosto
+20 settembre
+10 ottobre
+8 giugno
 26 giugno
 9 maggio
 18 febbraio
@@ -482,12 +469,12 @@ Entrata in vigore
 21 settembre
 13 ottobre
 12 marzo
-15 marzo
-6 gennaio
-6 dicembre
-9 maggio
-5 ottobre
 
+1928
+1931
+1935
+1970
+1973
 1929
 1926
 1965
@@ -527,11 +514,6 @@ Entrata in vigore
 1964
 1970
 1968
-1932
-1967
-1968
-1969
-1990
 
 0.515.105
 
@@ -544,11 +526,16 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Messico
+Monaco
+Mongolia*
+Nepal
+Nicaragua
 Niger
 Nigeria*
 Norvegia
 Nuova Zelanda*
-Paesi Bassia
+Paesi Bassi
 Antille olandesi
 Aruba
 Pakistan
@@ -559,36 +546,36 @@ Perù
 Polonia
 Portogallo*
 Qatar
-Regno Unito
+Regno Unito*
 Rep. Centrafricana
-Repubblica Dominicana
-Romaniaa
+Romania
 Ruanda
-Russiaa
+Russia
 Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
 Salomone, Isole
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Siria*
 Slovacchia
-Spagnaa
+Slovenia
+Spagna
 Sri Lanka
 Stati Uniti*
-Sudafricaa
+Sudafrica
 Sudan
 Svezia
 Svizzera
 Swaziland
 Tanzania
-Thailandia
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia
 
+15 marzo
+15 dicembre
+26 novembre
+7 maggio
+5 ottobre
 5 aprile
 9 ottobre
 27 luglio
@@ -606,7 +593,6 @@ Tunisia
 16 settembre
 9 aprile
 30 luglio
-4 dicembre
 23 agosto
 21 marzo
 5 aprile
@@ -619,6 +605,7 @@ Tunisia
 20 febbraio
 29 novembre
 30 giugno
+8 aprile
 22 agosto
 18 dicembre
 10 aprile
@@ -628,22 +615,22 @@ Tunisia
 12 luglio
 23 luglio
 26 marzo
-6 giugno
-18 novembre
-19 luglio
-24 novembre
-15 maggio
 
 Entrata in vigore
 
-1967
+1932 A
+1966 A
+1968 A
+1969 A
+1990
+1967 S
 1968 A
 1932
 1930 A
 1930
 1930
 1930
-1960
+1960 S
 1970 A
 1980 S
 1933 A
@@ -653,9 +640,8 @@ Entrata in vigore
 1976 A
 1930
 1970 A
-1970 A
 1929
-1964
+1964 S
 1928 A
 1989 A
 1988 S
@@ -666,6 +652,7 @@ Entrata in vigore
 1967 A
 1968 A
 1997 S
+2008 A
 1929
 1953 A
 1975
@@ -675,12 +662,12 @@ Entrata in vigore
 1932
 1991 A
 1963 A
-1931
-1970 A
-1971
-1970
-1967 A
 
+15 marzo
+6 gennaio
+6 dicembre
+9 maggio
+5 ottobre
 3 agosto
 15 ottobre
 27 luglio
@@ -698,7 +685,6 @@ Entrata in vigore
 18 ottobre
 9 aprile
 31 luglio
-8 dicembre
 23 agosto
 1° luglio
 15 aprile
@@ -711,6 +697,7 @@ Entrata in vigore
 20 marzo
 17 dicembre
 1° gennaio
+8 aprile
 22 agosto
 3 febbraio
 10 aprile
@@ -720,12 +707,12 @@ Entrata in vigore
 12 luglio
 23 luglio
 22 aprile
-6 giugno
-5 aprile
-4 giugno
-31 agosto
-12 luglio
 
+1932
+1967
+1968
+1969
+1990
 1960
 1968
 1932
@@ -743,7 +730,6 @@ Entrata in vigore
 1976
 1930
 1970
-1970
 1929
 1962
 1928
@@ -756,6 +742,7 @@ Entrata in vigore
 1967
 1968
 1993
+2008
 1929
 1954
 1975
@@ -765,11 +752,6 @@ Entrata in vigore
 1932
 1991
 1963
-1931
-1971
-1970
-1962
-1967
 5
 
 0.515.105
@@ -783,7 +765,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Thailandia
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia
 Turchia
+Ucraina
 Uganda
 Ungheria
 Uruguay
@@ -791,7 +779,13 @@ Venezuela
 Vietnam*
 Yemen
 
+6 giugno
+18 novembre
+19 luglio
+24 novembre
+15 maggio
 5 ottobre
+7 agosto
 14 aprile
 27 agosto
 12 aprile
@@ -803,13 +797,18 @@ Yemen
 
 a
 b
-c
 
 6
 
 Entrata in vigore
 
+1931
+1970 A
+1971 S
+1970 S
+1967 A
 1929
+2003
 1965 A
 1952 A
 1977
@@ -817,7 +816,13 @@ Entrata in vigore
 1980 A
 1971 A
 
+6 giugno
+5 aprile
+4 giugno
+31 agosto
+12 luglio
 5 ottobre
+7 agosto
 24 maggio
 11 ottobre
 22 aprile
@@ -825,7 +830,13 @@ Entrata in vigore
 23 settembre
 17 marzo
 
+1931
+1971
+1970
+1962
+1967
 1929
+2003
 1965
 1952
 1977
@@ -835,10 +846,9 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
-consultare sul Sito Internet del Comitato internazionale della Croce Rossa: www.icrc.org/ od
-ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
+consultare sul Sito Internet del Comitato internazionale della Croce Rossa: www.icrc.org/
+od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
 internazionali, 3003 Berna.
-Pubblicazione in seguito al ritiro totale delle riserve di questo Stato.
 In base a una dichiarazione della Repubblica Popolare Cinese del 20 giu. 1997, la Conv. è
 applicabile dal 1° lug. 1997 alla Regione amministrativa speciale (RAS) di Hong Kong.
 In base a una dichiarazione della Repubblica Popolare Cinese del 13 dic. 19994, la Conv. è
