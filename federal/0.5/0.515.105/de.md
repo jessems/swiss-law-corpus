@@ -4,8 +4,8 @@ sr: "0.515.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/375_387_405"
 title: "Protokoll vom 17. Juni 1925 über das Verbot der Verwendung von erstickenden, giftigen oder ähnlichen Gasen sowie von bakteriologischen Mitteln im Kriege"
 lang: "de"
-version: "2004-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/375_387_405/20040910/de/pdf-a/fedlex-data-admin-ch-eli-cc-48-375_387_405-20040910-de-pdf-a.pdf"
+version: "2009-10-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/375_387_405/20091009/de/pdf-a/fedlex-data-admin-ch-eli-cc-48-375_387_405-20091009-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 17. März 19322
 Schweizerische Ratifikationsurkunde hinterlegt am 12. Juli 1932
 In Kraft getreten für die Schweiz am 12. Juli 1932
 
-(Stand am 8. März 2005)
+(Stand am 9. Oktober 2009)
 
 In der Erwägung, dass der Gebrauch von erstickenden, giftigen oder ähnlichen
 Gasen sowie von allen derartigen Flüssigkeiten, Stoffen oder Verfahrensarten im
@@ -78,12 +78,14 @@ Geschehen zu Genf, in einer einzigen Ausfertigung, am siebzehnten Juni eintausen
 Verbot der Verwendung von erstickenden und giftigen Gasen
 sowie von bakteriologischen Mitteln
 
-Geltungsbereich des Protokolls am 10. September 2004
+Geltungsbereich am 9. Oktober 20093
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
+
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -103,13 +105,14 @@ Benin
 Bhutan
 Bolivien
 Brasilien
-Bulgariena
+Bulgarien
 Burkina Faso
 Chile
 China
 Hongkonga
 Macaub
-Côte d'Ivoire
+Costa Rica
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominikanische Republik
@@ -122,180 +125,140 @@ Gambia
 Ghana
 Grenada
 Griechenland
-Guatemala
-Guinea-Bissau
-Heiliger Stuhl
-Indien*
 
-2. September
-6. Dezember
-12. Dezember
+2. September 1986 B
+6. Dezember 1928
+12. Dezember 1989 B
 27. Januar
-8. November
-26. Dezember
-20. Mai
-8. Mai
-20. September
-22. Januar
-9. November
-20. Mai
-16. Juli
-4. Dezember
-4. Dezember
-12. Juni
-14. Januar
-28. August
-7. März
-1. März
-2. Juli
-7. August
-30. Juli
-13. Dezember
-21. Juli
-5. Mai
-25. April
-4. Dezember
-10. September
-28. August
-21. März
-26. Juni
-9. Mai
-5. November
-2. Mai
-20. Mai
-30. Mai
-3. Mai
-20. Mai
-12. Oktober
-9. April
-
-In-Kraft-Treten
-
-1986 B
-1928
-1989 B
 1992 B
-1990 B
-1988 N
+8. November 1990 B
+26. Dezember 1988 N
+20. Mai
 1989 B
+8. Mai
 1969 B
-1935
+20. September 1935
+22. Januar
 1930 B
-1988 B
+9. November 1988 B
+20. Mai
 1989 B
+16. Juli
 1976 N
-1928
-1986 B
+4. Dezember 1928
+4. Dezember 1986 B
+12. Juni
 1978 B
+14. Januar
 1985 B
-1970
-1934
-1971 B
-1935
-1929 B
-1997
-1999
-1970 B
-1930
-1929
-1970 B
-1970 B
-1931
-1973
-1929
-1926
-1966
-1967 B
-1989 N
-1931
-1983 B
-1989 B
-1966 B
-1930
-
-9. Dezember
-6. Dezember
-20. Dezember
-17. Januar
-8. November
-1. November
-20. Mai
-12. Mai
-20. September
-24. Mai
-9. Dezember
-20. Mai
-30. November
-4. Dezember
-9. Dezember
-19. Februar
-13. August
 28. August
+1970
 7. März
-3. März
-2. Juli
-9. August
-1. Juli
-20. Dezember
-27. Juli
-5. Mai
-25. April
-8. Dezember
-16. September
-28. August
-10. Oktober
-26. Juni
-9. Mai
-18. Februar
-3. Mai
-20. Mai
-30. Mai
-3. Mai
-20. Mai
-18. Oktober
-9. April
-
-1986
-1928
-1989
-1992
-1990
-1981
-1989
-1969
-1935
-1930
-1988
-1989
-1966
-1928
-1986
-1979
-1985
-1970
 1934
-1971
+1. März
+1971 B
+2. Juli
 1935
-1929
+7. August
+1929 B
+30. Juli
 1997
-1999
-1970
+13. Dezember 1999
+17. Juni
+2009 B
+21. Juli
+1970 B
+5. Mai
 1930
+25. April
 1929
-1970
-1970
+4. Dezember 1970 B
+10. September 1970 B
+28. August
 1931
-1970
+21. März
+1973 N
+26. Juni
 1929
+9. Mai
 1926
-1965
-1967
-1989
+5. November 1966 N
+2. Mai
+1967 B
+20. Mai
+1989 N
+30. Mai
 1931
-1983
+
+9. Dezember 1986
+6. Dezember 1928
+20. Dezember 1989
+17. Januar
+1992
+8. November 1990
+1. November 1981
+20. Mai
 1989
-1966
+12. Mai
+1969
+20. September 1935
+24. Mai
 1930
+9. Dezember 1988
+20. Mai
+1989
+30. November 1966
+4. Dezember 1928
+9. Dezember 1986
+19. Februar
+1979
+13. August
+1985
+28. August
+1970
+7. März
+1934
+3. März
+1971
+2. Juli
+1935
+9. August
+1929
+1. Juli
+1997
+20. Dezember 1999
+17. Juni
+2009
+27. Juli
+1970
+5. Mai
+1930
+25. April
+1929
+8. Dezember 1970
+16. September 1970
+28. August
+1931
+10. Oktober
+1970
+26. Juni
+1929
+9. Mai
+1926
+18. Februar
+1965
+3. Mai
+1967
+20. Mai
+1989
+30. Mai
+1931
+
+3
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
 3
 
 0.515.105
@@ -308,6 +271,11 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Guatemala
+Guinea-Bissau
+Indien*
 Indonesien
 Irak*
 Iran
@@ -327,6 +295,7 @@ Katar
 Kenia
 Korea (Nord-)*
 Korea (Süd-)*
+Kroatien
 Kuba
 Kuwait*
 Laos
@@ -348,189 +317,158 @@ Mauritius
 Mexiko
 Monaco
 Mongolei*
-Nepal
-Neuseeland*
-Nicaragua
 
-21. Januar
-7. April
-4. Juli
-18. August
-19. Dezember
-10. Februar
-3. April
-28. Juli
-21. Mai
-11. März
-20. Januar
-15. März
-21. April
-6. Mai
-15. Oktober
-16. September
-17. Juni
-22. Dezember
-29. Dezember
-24. Mai
-13. Dezember
+3. Mai
+1983 B
 20. Mai
-10. März
-3. Juni
-15. April
-2. April
-21. Dezember
-6. September
-15. Juni
-1. September
-1. Juni
-4. September
-7. Dezember
-27. Dezember
-9. Oktober
-7. Oktober
-23. Dezember
+1989 B
+9. April
+1930
+21. Januar
+1971 N
+7. April
+1931 B
+4. Juli
+1929 B
+18. August
+1930 B
+19. Dezember 1966 B
+10. Februar
+1969 B
+3. April
+1928
+28. Juli
+1970 N
+21. Mai
+1970
+11. März
+1971 B
+20. Januar
+1977 B
 15. März
-15. Dezember
-26. November
-7. Mai
-22. Januar
-5. Oktober
+1983 B
+21. April
+1989 B
+6. Mai
+1930
+15. Oktober
+1991 B
+16. September 1976 B
+17. Juni
+1970 B
+22. Dezember 1988 B
+29. Dezember 1988 B
+18. Dezember 2006 B
+24. Mai
+1966 B
+13. Dezember 1971 B
+20. Mai
+1989 B
+10. März
+1972 N
+3. Juni
+1931
+15. April
+1969 B
+2. April
+1927 B
+21. Dezember 1971 B
+6. September 1991 B
+15. Juni
+1933
+1. September 1936
+1. Juni
+1967 B
+4. September 1970 B
+7. Dezember 1970 B
+27. Dezember 1966 B
+9. Oktober
+1970 N
+7. Oktober
+1970 B
+23. Dezember 1970 N
+15. März
+1932 B
+15. Dezember 1966 B
+26. November 1968 B
+
+3. Mai
+1983
+20. Mai
+1989
+9. April
+1930
+27. Dezember 1949
+8. September 1931
+5. November 1929
+18. August
+1930
+2. November 1967
+20. Februar
+1969
+3. April
+1928
+6. August
+1962
+21. Mai
+1970
+17. März
+1971
+17. März
+1977
+15. März
+1983
+20. Juli
+1989
+6. Mai
+1930
+15. Oktober
+1991
+18. Oktober
+1976
+6. Juli
+1970
+4. Januar
+1989
+4. Januar
+1989
+18. Dezember 2006
+24. Juni
+1966
+15. Dezember 1971
+20. Mai
+1989
+4. Oktober
+1966
+3. Juni
+1931
+17. April
+1969
+17. Juni
+1927
+29. Dezember 1971
+6. September 1991
+15. Juni
+1933
+1. September 1936
+2. August
+1967
+14. September 1970
+10. Dezember 1970
+6. Januar
+1967
+21. September 1964
+13. Oktober
+1970
+12. März
+1968
+15. März
+1932
+6. Januar
+1967
+6. Dezember 1968
 
 4
-
-In-Kraft-Treten
-
-1971
-1931 B
-1929 B
-1930 B
-1966 B
-1969 B
-1928
-1970
-1970
-1971 B
-1977 B
-1983 B
-1989 B
-1930
-1991 B
-1976 B
-1970 B
-1988 B
-1988 B
-1966 B
-1971 B
-1989 B
-1972
-1931
-1969 B
-1927 B
-1971 B
-1991 B
-1933
-1936
-1967 B
-1970 B
-1970 B
-1966 B
-1970
-1970 B
-1970
-1932 B
-1966 B
-1968 B
-1969 B
-1930 B
-1990
-
-27. Dezember
-8. September
-5. November
-18. August
-2. November
-20. Februar
-3. April
-6. August
-21. Mai
-17. März
-17. März
-15. März
-20. Juli
-6. Mai
-15. Oktober
-18. Oktober
-6. Juli
-4. Januar
-4. Januar
-24. Juni
-15. Dezember
-20. Mai
-4. Oktober
-3. Juni
-17. April
-17. Juni
-29. Dezember
-6. September
-15. Juni
-1. September
-2. August
-14. September
-10. Dezember
-6. Januar
-21. September
-13. Oktober
-12. März
-15. März
-6. Januar
-6. Dezember
-9. Mai
-24. Mai
-5. Oktober
-
-1949
-1931
-1929
-1930
-1967
-1969
-1928
-1962
-1970
-1971
-1977
-1983
-1989
-1930
-1991
-1976
-1970
-1989
-1989
-1966
-1971
-1989
-1966
-1931
-1969
-1927
-1971
-1991
-1933
-1936
-1967
-1970
-1970
-1967
-1964
-1970
-1968
-1932
-1967
-1968
-1969
-1930
-1990
 
 0.515.105
 
@@ -543,8 +481,11 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Nepal
+Neuseeland*
+Nicaragua
 Niederlande
 Niederländische Antillen
 Aruba
@@ -572,9 +513,10 @@ Saudi-Arabien
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Sierra Leone
 Slowakei
+Slowenien
 Spanien
 Sri Lanka
 Südafrika
@@ -584,186 +526,166 @@ Syrien*
 Tansania
 Thailand
 Togo
-Tonga
-Trinidad und Tobago
-Tschechische Republik*
-Tunesien
 
+7. Mai
+1969 B
+22. Januar
+1930 B
+5. Oktober
+1990
 31. Oktober
+1930
 31. Oktober
+1930
 31. Oktober
+1930
 5. April
+1967 N
 9. Oktober
-27. Juli
-9. Mai
-13. April
-26. November
-2. September
-22. Oktober
-5. Juni
-29. Mai
-4. Februar
-1. Juli
-21. März
-23. August
-5. April
-1. Juni
-26. Oktober
-5. Dezember
-
-1930
-1930
-1930
-1967
 1968 B
-1932
-1928
-1960
-1970 B
-1980 N
-1933 B
-1985 B
-1973 B
-1929
-1930
-1964
-1929
-1928 B
-1981 N
-1989 B
-1988 N
-
-31. Oktober
-31. Oktober
-31. Oktober
-3. August
-15. Oktober
 27. Juli
-9. Mai
-15. August
-4. Dezember
-16. September
-22. Oktober
-13. August
-8. Juni
-4. Februar
-1. Juli
-1. Juli
-23. August
-15. April
-7. Juli
-15. November
-22. Februar
-
-1930
-1930
-1930
-1960
-1968
 1932
+9. Mai
 1928
-1947
-1970
-1975
-1933
-1985
-1973
+13. April
+1960 N
+26. November 1970 B
+2. September 1980 N
+22. Oktober
+1933 B
+5. Juni
+1985 B
+29. Mai
+1973 B
+4. Februar
 1929
+1. Juli
 1930
-1962
+21. März
+1964 N
+23. August
 1929
+5. April
+1928 B
+1. Juni
+1981 N
+26. Oktober
+1989 B
+5. Dezember 1988 N
+
+9. Mai
+1969
+24. Mai
+1930
+5. Oktober
+1990
+31. Oktober
+1930
+31. Oktober
+1930
+31. Oktober
+1930
+3. August
+1960
+15. Oktober
+1968
+27. Juli
+1932
+9. Mai
 1928
+15. August
+1947
+4. Dezember 1970
+16. September 1975
+22. Oktober
+1933
+13. August
+1985
+8. Juni
+1973
+4. Februar
+1929
+1. Juli
+1930
+1. Juli
+1962
+23. August
+1929
+15. April
+1928
+7. Juli
 1978
-1989
+15. November 1989
+22. Februar
 1979
 
 23. April
-25. Januar
-25. April
-12. Juli
-15. Juni
-12. April
-20. Februar
-30. Juni
-22. August
-18. Dezember
-22. Januar
-17. Dezember
-23. Juli
-29. November
-26. März
-6. Juni
-18. November
-19. Juli
-24. November
-17. September
-15. Mai
-
 1999 N
+25. Januar
 1971 B
+25. April
 1930
+12. Juli
 1932
+15. Juni
 1977 B
+12. April
 1929
+20. Februar
 1967 B
+30. Juni
 1997 N
+8. April
+2008 B
+22. August
 1929
-1953 B
+18. Dezember 1953 B
+22. Januar
 1930 B
-1980 B
+17. Dezember 1980 B
+23. Juli
 1991 B
-1968 B
+29. November 1968 B
+26. März
 1963 B
+6. Juni
 1931
-1970 B
-1971
-1970
-1993 N
-1967 B
+18. November 1970 B
 
 8. Mai
-27. Januar
-25. April
-12. Juli
-20. Juli
-12. April
-20. März
-1. Januar
-22. August
-3. Februar
-24. Mai
-17. Dezember
-23. Juli
-17. Dezember
-22. April
-6. Juni
-5. April
-4. Juni
-31. August
-16. August
-12. Juli
-
 1999
+27. Januar
 1971
+25. April
 1930
+12. Juli
 1932
+20. Juli
 1977
+12. April
 1929
+20. März
 1967
+1. Januar
 1993
+8. April
+2008
+22. August
 1929
+3. Februar
 1954
+24. Mai
 1930
-1980
+17. Dezember 1980
+23. Juli
 1991
-1968
+17. Dezember 1968
+22. April
 1963
+6. Juni
 1931
+5. April
 1971
-1970
-1962
-1938
-1967
 5
 
 0.515.105
@@ -776,10 +698,18 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Tonga
+Trinidad und Tobago
+Tschechische Republik
+Tunesien
 Türkei
 Uganda
+Ukraine
 Ungarn
 Uruguay
+Vatikanstadt
 Venezuela
 Vereinigte Staaten*
 Vereinigtes Königreich*
@@ -787,16 +717,66 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+19. Juli
+1971 N
+24. November 1970 N
+17. September 1993 N
+15. Mai
+1967 B
 5. Oktober
+1929
 14. April
+1965 B
+7. August
+2003
 27. August
+1952 B
 12. April
+1977
+12. Oktober
+1966 B
 8. Februar
+1928
 10. April
+1975
 9. April
-23. September
+1930
+23. September 1980 B
 30. Juli
-29. November
+1970 B
+29. November 1966 N
+
+4. Juni
+1970
+31. August
+1962
+16. August
+1938
+12. Juli
+1967
+5. Oktober
+1929
+24. Mai
+1965
+7. August
+2003
+11. Oktober
+1952
+22. April
+1977
+18. Oktober
+1966
+8. Februar
+1928
+10. April
+1975
+9. April
+1930
+23. September 1980
+31. Juli
+1970
+16. August
+1960
 
 *
 
@@ -805,44 +785,9 @@ b
 
 6
 
-In-Kraft-Treten
-
-1929
-1965 B
-1952 B
-1977
-1928
-1975
-1930
-1980 B
-1970 B
-1966
-
-5. Oktober
-24. Mai
-11. Oktober
-22. April
-8. Februar
-10. April
-9. April
-23. September
-31. Juli
-16. August
-
-1929
-1965
-1952
-1977
-1928
-1975
-1930
-1980
-1970
-1960
-
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite des Internationalen Komitees vom
+und englischen Texte können auf der Internetseite des Internationalen Komitees vom
 Roten Kreuz: www.icrc.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
 Staatsverträge, 3003 Bern, bezogen werden.
 Auf Grund einer Erklärung der Volksrepublik China vom 20. Juni 1997 ist das Protokoll
