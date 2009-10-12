@@ -1,50 +1,68 @@
 ---
 jurisdiction: "GL"
 number: "VIII E/25/3"
-title: "Reglement über den Fonds zur Unterstützung armer Kinder"
+title: "Reglement über den Fonds zur ergänzenden Unterstützung von Familien"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/35835/de"
+version: "2009-10-13"
+source: "https://www.lexfind.ch/tolv/35841/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7182"
 format: "pdf"
 ---
 
 VIII E/25/3
-Reglement über den Fonds zur Unterstützung
-armer Kinder
-(Erlassen vom Regierungsrat am 5. November 1991)
+Reglement über den Fonds zur ergänzenden
+Unterstützung von Familien
+Vom 13. Oktober 2009 (Stand 13. Oktober 2009)
 
+(Erlassen vom Regierungsrat am 13. Oktober 2009)
 Art. 1
+
 Grundlage
-Unter der Bezeichnung «Fonds zur Unterstützung armer Kinder» besteht beim
-Departement für Volkswirtschaft und Inneres (Departement) ein Fonds, der
-auf ein Vermächtnis von Joachim Dürst, Niederurnen, zurückgeht.
-Art. 2
-Zweck
-Der Fonds dient der Unterstützung bedürftiger Kinder und Jugendlicher.
-Art. 3
-Verfügbare Mittel
+
 1
 
-Es kann der gesamte jährliche Zinsertrag verwendet werden.
-Das Kapital darf nicht angegriffen werden.
+Unter der Bezeichnung «Fonds zur ergänzenden Unterstützung von Familien» besteht ein Fonds, der auf ein Vermächtnis von Joachim Dürst, Niederurnen, zurückgeht.
+2
+In den Fonds fliessen Gelder aus Erbschaften, sofern Erblasser keine erbberechtigte Personen hinterlassen (Art. 103 EG ZGB).
+Art. 2
+
+Zweck
+
+1
+
+Aus diesem Fonds können Beiträge für soziale Zwecke zur einmaligen Entlastung von Familienbudgets (z. B. Ferienlager für Kinder, Urlaubs-, Erholungs- und Entlastungsaufenthalte) und für Aktivitäten für oder mit Personengruppen (Selbsthilfegruppen) gewährt werden.
+2
+Beiträge werden nur Kantonseinwohnern gewährt.
 3
-Allfällige Zuwendungen sind je nach Bedürfnis zum Kapital oder zu den
-verfügbaren Mitteln zu schlagen.
+Dieser Fonds dient nicht der Entlastung der öffentlichen Sozialhilfe für Einzelpersonen oder einzelne Unterstützungssysteme und als Entlastung der
+laufenden Staatsrechnung.
+Art. 3
+
+Zuständigkeit und Umfang
+
+1
+
+Das Kantonale Sozialamt entscheidet über Beitragsgesuche.
+Es steht das ganze Kapital zur Verfügung.
+3
+Die Verwaltung der Fondsgelder obliegt der Staatskasse.
 2
 
 Art. 4
-Verfügung und Verwaltung
-1 Das Departement verfügt über die Verwendung der Fondsmittel.
-2
 
-Die Verwaltung obliegt der Staatskasse.
+Kontrolle
 
+1
+
+Die Berichterstattung und Rechnungslegung erfolgt im Rahmen des Amtsberichts.
 Art. 5
-Inkrafttreten
-Dieses Reglement tritt sofort in Kraft.
-Änderung des Reglements:
-Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
-(GS II A/3/2): Art. 1, 4 Abs. 1 in Kraft ab LG 2006
 
-7. 5. 2006 – 30/31
+Inkrafttreten
+
+1
+
+Dieses Reglement tritt sofort in Kraft. Es ersetzt das Reglement vom 5. November 1991 über den Fonds zur Unterstützung armer Kinder.
+
+SBE XI/4 272
+
+1
