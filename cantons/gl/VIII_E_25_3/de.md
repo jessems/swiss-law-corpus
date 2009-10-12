@@ -1,50 +1,62 @@
 ---
 jurisdiction: "GL"
 number: "VIII E/25/3"
-title: "Reglement über den Fonds zur Unterstützung armer Kinder"
+title: "Reglement über den Fonds zur ergänzenden Unterstützung von Familien"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/35835/de"
+version: "2009-10-13"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/25/3/versions/1085/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7182"
-format: "pdf"
+format: "lexwork"
 ---
 
 VIII E/25/3
-Reglement über den Fonds zur Unterstützung
-armer Kinder
-(Erlassen vom Regierungsrat am 5. November 1991)
 
-Art. 1
-Grundlage
-Unter der Bezeichnung «Fonds zur Unterstützung armer Kinder» besteht beim
-Departement für Volkswirtschaft und Inneres (Departement) ein Fonds, der
-auf ein Vermächtnis von Joachim Dürst, Niederurnen, zurückgeht.
-Art. 2
-Zweck
-Der Fonds dient der Unterstützung bedürftiger Kinder und Jugendlicher.
-Art. 3
-Verfügbare Mittel
-1
+Reglement über den Fonds zur ergänzenden Unterstützung von Familien
 
-Es kann der gesamte jährliche Zinsertrag verwendet werden.
-Das Kapital darf nicht angegriffen werden.
-3
-Allfällige Zuwendungen sind je nach Bedürfnis zum Kapital oder zu den
-verfügbaren Mitteln zu schlagen.
-2
+Vom 13.10.2009 (Stand 13.10.2009)
 
-Art. 4
-Verfügung und Verwaltung
-1 Das Departement verfügt über die Verwendung der Fondsmittel.
-2
+(Erlassen vom Regierungsrat am 13. Oktober 2009)
 
-Die Verwaltung obliegt der Staatskasse.
+###### Art. 1 Grundlage
 
-Art. 5
-Inkrafttreten
-Dieses Reglement tritt sofort in Kraft.
-Änderung des Reglements:
-Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
-(GS II A/3/2): Art. 1, 4 Abs. 1 in Kraft ab LG 2006
+<sup>1</sup> Unter der Bezeichnung «Fonds zur ergänzenden Unterstützung von Familien» besteht ein Fonds, der auf ein Vermächtnis von Joachim Dürst, Niederurnen, zurückgeht.
 
-7. 5. 2006 – 30/31
+<sup>2</sup> In den Fonds fliessen Gelder aus Erbschaften, sofern Erblasser keine erbberechtigte Personen hinterlassen (Art. 103 EG ZGB).
+
+###### Art. 2 Zweck
+
+<sup>1</sup> Aus diesem Fonds können Beiträge für soziale Zwecke zur einmaligen Entlastung von Familienbudgets (z. B. Ferienlager für Kinder, Urlaubs-, Erholungs- und Entlastungsaufenthalte) und für Aktivitäten für oder mit Personengruppen (Selbsthilfegruppen) gewährt werden.
+
+<sup>2</sup> Beiträge werden nur Kantonseinwohnern gewährt.
+
+<sup>3</sup> Dieser Fonds dient nicht der Entlastung der öffentlichen Sozialhilfe für Einzelpersonen oder einzelne Unterstützungssysteme und als Entlastung der laufenden Staatsrechnung.
+
+###### Art. 3 Zuständigkeit und Umfang
+
+<sup>1</sup> Das Kantonale Sozialamt entscheidet über Beitragsgesuche.
+
+<sup>2</sup> Es steht das ganze Kapital zur Verfügung.
+
+<sup>3</sup> Die Verwaltung der Fondsgelder obliegt der Staatskasse.
+
+###### Art. 4 Kontrolle
+
+<sup>1</sup> Die Berichterstattung und Rechnungslegung erfolgt im Rahmen des Amtsberichts.
+
+###### Art. 5 Inkrafttreten
+
+<sup>1</sup> Dieses Reglement tritt sofort in Kraft. Es ersetzt das Reglement vom 5. November 1991 über den Fonds zur Unterstützung armer Kinder.
+
+SBE XI/4 272
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 13.10.2009 | 13.10.2009 | Erlass | Erstfassung | SBE XI/4 272 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 13.10.2009 | 13.10.2009 | Erstfassung | SBE XI/4 272 |
