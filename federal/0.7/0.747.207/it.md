@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/938"
 title: "Accordo europeo del 19 gennaio 1996 sulle grandi idrovie d'importanza internazionale (AGN) (con allegati)"
 short: "AGN"
 lang: "it"
-version: "1999-07-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/19990726/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-938-19990726-it-pdf-a.pdf"
+version: "2009-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20091015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-938-20091015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Adottato a Ginevra il 19 gennaio 1996
 Ratificazione depositata dalla Svizzera il 21 agosto 1997
 Entrato in vigore per la Svizzera il 26 luglio 1999
 
-(Stato 29 agosto 2002)
+(Stato 15 ottobre 2009)
 
 Le Parti contraenti,
 consce della necessità di facilitare e sviluppare il trasporto internazionale mediante
@@ -118,7 +118,7 @@ Acc. modificato in occasione della 50a seduta del Gruppo di lavoro per il traspo
 idrovia della Commissione economica per l’Europa delle Nazioni Unite a Ginevra,
 dall’11 al 13 ott. 2006, con effetto per le Parti dal 31 gen. 2008.
 
-Grandi idrovie d’importanza nazionale – Acc. europeo
+Grandi idrovie d’importanza nazionale. Acc. europeo
 
 Art. 7
 
@@ -162,6 +162,8 @@ una qualsiasi delle Parti contraenti in causa ed è, conseguentemente, sottopost
 uno o più arbitri scelti di comune intesa dalle Parti in causa. Se, nei tre mesi a contare dalla domanda d’arbitrato, le Parti in causa non giungono a un’intesa sulla scelta
 di un arbitro o degli arbitri, una qualsiasi di loro può chiedere al Segretario generale
 dell’Organizzazione delle Nazioni Unite di designare un arbitro unico cui la controversia è deferita per decisione.
+2. La sentenza dell’arbitro o degli arbitri designati conformemente al paragrafo 1
+vincola le Parti contraenti in causa.
 5
 
 RS 0.120
@@ -169,12 +171,9 @@ RS 0.120
 3
 
 0.747.207
+Art. 11
 
 Navigazione
-
-2. La sentenza dell’arbitro o degli arbitri designati conformemente al paragrafo 1
-vincola le Parti contraenti in causa.
-Art. 11
 
 Riserve
 
@@ -215,16 +214,16 @@ del presente articolo, una Parte contraente è considerata direttamente interess
 in caso d’inclusione di una nuova idrovia o di un porto d’importanza nazionale o in
 caso di modifica di tali impianti, il suo territorio è attraversato da questa idrovia o il
 porto di cui si tratta è situato su tale territorio.
-
-4
-
-Grandi idrovie d’importanza nazionale – Acc. europeo
-
-0.747.207
-
 4. Qualsiasi proposta di emendamento comunicata conformemente alle disposizioni
 dei paragrafi 2 e 3 del presente articolo è considerata accettata se, nei sei mesi dopo
 la data della sua comunicazione da parte del depositario, nessuna Parte contraente
+
+4
+
+Grandi idrovie d’importanza nazionale. Acc. europeo
+
+0.747.207
+
 direttamente interessata ha notificato la propria obiezione contro tale proposta di
 emendamento al Segretario generale dell’Organizzazione delle Nazioni Unite.
 5. Qualsiasi emendamento così accettato è comunicato dal Segretario generale
@@ -263,7 +262,6 @@ l’emendamento è considerato respinto e privo d’effetto.
 5
 
 0.747.207
-
 Art. 15
 
 Navigazione
@@ -305,7 +303,7 @@ Fatto a Ginevra, il diciannove gennaio millenovecentonovantasei.
 
 RS 0.111
 
-Grandi idrovie d’importanza nazionale – Acc. europeo
+Grandi idrovie d’importanza nazionale. Acc. europeo
 
 0.747.207
 Allegato I7
@@ -316,8 +314,8 @@ Numerazione delle idrovie d’importanza internazionale
 lettera «E» seguita da un numero di due, quattro o sei cifre.
 2. I principali elementi della rete delle idrovie E recano numeri di due cifre mentre i
 loro rami primari e secondari recano rispettivamente numeri di quattro e sei cifre.
-3. Le idrovie principali sensibilmente orientate nord-sud, che servono porti marittimi e collegano tra loro bacini marittimi, recano i numeri 10, 20, 30, 40 e 50 in ordine
-crescente da ovest ad est.
+3. Le idrovie principali sensibilmente orientate nord-sud, che servono porti marittimi e collegano tra loro bacini marittimi, recano i numeri 10, 20, 30, 40 e 50 in
+ordine crescente da ovest ad est.
 4. Le idrovie principali sensibilmente orientate ovest-est che intersecano almeno tre
 idrovie principali, quali menzionate nel paragrafo 3 qui sopra, recano i numeri 60,
 70, 80 e 90 nell’ordine crescente da nord a sud.
@@ -332,6 +330,9 @@ tabella qui appresso. I numeri pari sono utilizzati per i rami situati sul lato 
 numeri dispari per quelli situati sul lato sinistro.
 Lista delle idrovie d’importanza internazionale
 Numero di idrovie E
+
+Descrizione del percorso*
+
 Idrovie
 principali
 
@@ -341,17 +342,12 @@ Rami
 
 2
 
-E 01
+3
+
 E 01-02
 E 01-04
 E 01-04-01
 E 01-01
-
-7
-
-Descrizione del percorso*
-
-3
 
 Dunkerque-Douai-Valenciennes-Condé-Pommerœul-MonsCharleroi-Namur-Liegi-Maastricht, Moerdijk fino a Rotterdam/
 Europoort attraverso la Meuse, la Kil, la Noord e la Nieuwe Maas
@@ -360,10 +356,18 @@ Canale Liegi-Visé
 Canale di Monsin
 Kwaadmechelen-Dessel-Bocholt-Nederweert-Wessem-canale
 della Meuse
+Canale di St. Andries
+Zuid-Willemsvaart dalla Meuse fino a ’s-Hertogenbosch
 
-Acc. modificato in occasione della 49a seduta del Gruppo di lavoro per il trasporto
-per idrovia della Commissione economica per l’Europa delle Nazioni Unite a Ginevra,
-dal 18 al 20 ott. 2005, con effetto per le Parti dal 29 nov. 2006.
+E 01
+
+E 01-06
+E 01-03
+7
+
+Acc. modificato in occasione della 52a sessione del Gruppo di lavoro per il trasporto per
+idrovia della Commissione economica per l’Europa delle Nazioni Unite, tenutasi a
+Ginevra dal 13 al 15 ott. 2008, con effetto per le Parti dal 15 ott. 2009 (RU 2009 7109).
 
 7
 
@@ -386,18 +390,12 @@ Rami
 
 3
 
-E 01-06
-E 01-03
-
-Canale di St. Andries
-Zuid-Willemsvaart dalla Meuse fino a ’s-Hertogenbosch
-
 E 02-02
-E 02-02-01
+E-02-02-01
 E 02-04
 
 Zeebrugge-Brugge-Deinze-Kortrijk-Lille-Bauvin
-Canale Brugge-Ostenda
+Canale Brugge-Ostende
 Canale Plassendale-Nieupoort
 Canale Leie-Roeselare
 
@@ -411,19 +409,18 @@ e il canale circolare di Gent
 
 E 04
 
-Vlissingen-Antwerpen-Rupel-Bruxelles-Seneffe attraverso Westerschelde, Boven-Zeeschelde, Rupel, il canale Bruxelles-Rupel e
-il canale Charleroi-Bruxelles
+Vlissingen-Antwerpen-Rupel-Bruxelles-Seneffe attraverso
+Westerschelde, Boven-Zeeschelde, Rupel, il canale BruxellesRupel e il canale Charleroi-Bruxelles
 
 E 05
 
-(Compiègne-Escaut)-Valenciennes-Condé-Turnai-GentDendermonde-Antwerpen-Hasselt-Genk-Liegi attraverso l’Oise, il
+[Compiègne-Escaut]-Valenciennes-Condé-Turnai-GentDendermonde-Antwerpen-Hasselt-Genk-Liegi attraverso l’Oise, il
 collegamento Senna-Nord, l’Haut Escaut, Bovenschelde, il canale
 circolare di Gent, Boven-Zeeschelde e il canale Albert
 Peronnes-Pommerœul attraverso il canale Nimy-Blaton-Peronnes
 Canale Bossuit-Kortrijk
-Dendre fino ad Aalst
-Viersel-Duffel-foce della Rupel attraverso Netekanaal,
-Beneden-Nete e Rupel
+Dendre fino a Aalst
+Viersel-Duffel-foce della Rupel attraverso Netekanaal, BenedenNete e Rupel
 
 E 05-02
 E 05-01
@@ -431,26 +428,14 @@ E 05-04
 E 05-06
 E 06
 
-Antwerpen-collegamento Escaut-Reno
+Antwerpen-collegamento Escaut- Reno
 
 E 07
 
-Il canale circolare di Gent- Merendree-Eeklo attraverso il canale
-Gent-Ostende-(Maldegem-Zeebrugge)
+Il canale circolare di Gent-Merendree-Eeklo attraverso il canale
+Gent-Ostende-[Maldegem-Zeebrugge]
 
 E 10
-
-Rotterdam/Europoort-Lobith attraverso l’Oude Maas, il Merwede
-e il Waal, il Reno (Niffer, Mulhouse, Besançon-St. Symphorien)Lione-Marsiglia-Fos
-Canale di Wesel-Datteln, canale di Datteln-Hamm
-Canale Reno-Herne
-Ruhr
-Neckar a valle di Plochingen
-Reno da Niffer a Rheinfelden
-(Saône-Moselle)
-Collegamento Rodano-Sète
-Rodano e canale St. Louis: Barcarain-Fos
-
 E 10-01
 E 10-03
 E 10-05
@@ -460,9 +445,30 @@ E 10-02
 E 10-04
 E 10-06
 
+Rotterdam/Europoort-Lobith attraverso l’Oude Maas, il Merwede
+e il Waal, il Reno [Niffer, Mulhouse, Besançon-St. Symphorien]Lione-Marsiglia-Fos
+Canale di Wesel-Datteln, canale di Datteln-Hamm
+Canale Reno-Herne
+Ruhr
+Neckar a valle di Plochingen
+Reno da Niffer a Rheinfelden
+[Saône-Moselle]
+Collegamento Rodano-Sète
+Rodano e canale St. Louis: Barcarain-Fos
+
+E 11-01
+E 11-02
+
+IJmuiden-Tiel attraverso il canale del mare del Nord e
+il canale Amsterdam- Reno
+Zaan
+Lekkanaal
+
+E 11
+
 8
 
-Grandi idrovie d’importanza nazionale – Acc. europeo
+Grandi idrovie d’importanza nazionale. Acc. europeo
 
 Numero di idrovie E
 
@@ -481,24 +487,14 @@ Rami
 
 3
 
-E 11-01
-E 11-02
-
-IJmuiden-Tiel attraverso il canale del mare del Nord e il canale
-Amsterdam-Reno
-Zaan
-Lekkanal
-
 E 12-02
 E 12-04
 
 Heumen-Nijmegen-Arnhem-Zwolle-il mare dei Wadden
-attraverso il canale Meuse-Waal, il Waal, il Nederrijn, l’IJssel
-e l’IJsselmeer
+attraverso il canale Meuse-Waal, il Waal, il Nederrijn, l’IJssel e
+l’IJsselmeer
 Zwolle-Meppel attraverso Zwarte Water e Meppeldiep
 Ketelmeer-Zwartsluis attraverso Ramsdiep
-
-E 11
 
 E 12
 
@@ -509,15 +505,15 @@ Dortmund-Ems
 
 E 14
 
-Weser dal mare del Nord a Minden attraverso Bremerhaven e
+Weser dal Mare del Nord a Minden attraverso Bremerhaven e
 Brema
 
 E 15
 
 E 15-01
 
-Amsterdam-Lemmer-Groningen-Delfzijl-Emden-DörpenOldenburg-Elsfleth attraverso l’IJsselmoer, il Prinses Margariet
-Kanaal, il Van Starkenhorgh Kanaal, l’Eemskanaal, Ems, il canale
+Amsterdam-Lemmer-Groningen-Delfzijl-Emden-DörpenOldenburg-Elsfleth attraverso l’IJsselmeer, il Prinses Margariet
+Kanaal, il Van Starkenborgh Kanaal, l’Eemskanaal, Ems, il canale
 Dortmund-Ems, il Küstenkanal e Hunte
 Canale van Harinxma da Fonejacht a Harlingen
 
@@ -525,10 +521,11 @@ E 20-02
 E 20-04
 E 20-06
 
-L’Elba dal mare del Nord attraverso Amburgo, Magdeburgo, Ustinad-Labem, Melnik e Pardubice-(collegamento Elba-Danubio)
+L’Elba dal Mare del Nord attraverso Amburgo, Magdeburgo,
+Ústí-nad-Labem, Mělník e Pardubice-[collegamento ElbaDanubio]
 Canale laterale dell’Elba
-Saale fino a Lipsia
-Vltava: Melnik-Praga-Slapy
+Saale fino a Bad Duerrenberg
+Vltava: Mělník-Praha-Slapy
 
 E 20
 
@@ -539,19 +536,19 @@ Trave dal mar Baltico all’Elba attraverso il canale Elba-Lubecca
 E 30
 
 Swinoujscie-Szczecin-Oder da Szczecin a Kozle attraverso
-Wroclaw (collegamento Oder-Danubio)
+Wroclaw [collegamento Oder-Danubio]
 Canale di Gliwice
 
-E 30-31
+E 30-01
 E 31
 
 Szczecin-Westoder-Hohensaaten-idrovia di Friedrichsthaler
 
 E 40
 
-(Vistola da Gdansk a Warszawa-Brest) -Pinsk-Dnipro fino a
+[Vistole da Gdansk a Warszawa-Brest]-Pinsk-Dnipro fino a
 Kherson attraverso Kyiv
-Desna dalla foce a Chernihiv
+Desna della foce a Chernihiv
 Pivdenny Bouh fino a Mykolaïv
 
 E 40-01
@@ -562,8 +559,16 @@ Klaipeda-baia di Kurshskiy-Nemunas-Kaunas
 
 E 50
 
-San Pietroburgo, attraverso l’idrovia Volga-Baltico fino a Vytegra-Rybinsk-Volga da Rybinsk a Astrakhan attraverso Nijni
+San-Pietroburgo, attraverso l’idrovia Volga-Baltico fino a
+Vytegra-Rybinsk-Volga da Rybinsk a Astrakhan attraverso Nijni
 Novgorod, Kazan e Volgograd
+Rybinsk-Mosca
+Volga da Dubna a Tver
+Kama dalla sua foce a Solikamsk
+
+E 50-02
+E 50-02-02
+E 50-01
 
 9
 
@@ -572,9 +577,6 @@ Novgorod, Kazan e Volgograd
 Navigazione
 
 Numero di idrovie E
-
-Descrizione del percorso*
-
 Idrovie
 principali
 
@@ -584,16 +586,6 @@ Rami
 
 2
 
-3
-
-E 50-01
-E 50-02
-E 50-02-02
-
-Kama dalla sua foce a Solikamsk
-Rybinsk-Mosca
-Volga da Dubna a Tver
-
 E 60
 
 E 60-02
@@ -601,15 +593,34 @@ E 60-04
 E 60-06
 E 60-08
 E 60-01
+E 60-01-01
+E 60-01-03
+E 60-01-05
+E 60-01-07
+E 60-01-09
+E 60-01-11
+E 60-01-13
+E 60-01-15
+E 60-01-17
+E 60-01-19
+E 60-01-21
 E 60-03
+E 60-03-02
+E 60-03-04
+E 60-03-06
+E 60-03-08
 E 60-10
 E 60-12
 E 60-05
 E 60-07
 E 60-09
 E 60-14
-E 60-11
-E 60-11-02
+
+10
+
+Descrizione del percorso*
+
+3
 
 Percorso costiero da Gibilterra verso nord seguendo il litorale del
 Portogallo, della Spagna, della Francia, del Belgio, dei Paesi Bassi
@@ -621,12 +632,27 @@ Arkhangelsk, nonché le idrovie accessibili unicamente tramite
 questo itinerario
 Guadalquivir fino a Siviglia
 Douro fino al confine tra il Portogallo e la Spagna
-Gironda e la Garonne fino a Castets-en-Dorthe
-Loira fino a Nantes
+Gironde e Garonne fino a Castets-en-Dorthe
+Loire fino a Nantes
 Percorso costiero seguendo il litorale occidentale del Regno Unito
 fino a Liverpool compreso il canale Manchester-Liverpool
+Fiume Medway/Swale fino a Ridham
+Fiume Medway fino a Rochester
+Fiume Thames fino a Hammersmith Bridge
+Fiume Colne fino a Rowhedge
+Fiume Stour (Suffolk) fino a Mistley
+Fiume Orwell fino a Ipswich
+Fiume Great Ouse fino a Kings Lyn
+Fiume Nene fino a Bevis Hill (nr Wisbech)
+Fiume Welland fino a Fossdyke Bridge
+Fiume Witham fino a Boston (the Haven)
+Fiume Trent jusqu’à Gainsborough
 Percorso costiero seguendo il litorale orientale del Regno Unito,
 compreso lo Humber
+Fiume Tay fino a Perth
+Fiume Forth fino a Grangemouth
+Fiume Tyne fino a Newcastle
+Fiume Tees fino a Middlesbrough
 Dal percorso costiero al mare dei Wadden fino a Harlingen
 Dal percorso costiero fino a Ems-Dollard
 Percorso costiero seguendo il litorale occidentale della Danimarca
@@ -636,33 +662,8 @@ al fiume Göta
 Percorso costiero seguendo il litorale orientale della Svezia
 compreso il lago Mälaren
 Stralsund-Peenemünde-Wolgast-Szczecin
-Percorso costiero fino alla Finlandia, poi fino a Savonlinna-Iisalmi
-attraverso il canale di Saimaa
-Dal ramo E 60-11 fino a Joensuu-Nurmes
 
-E 61
-
-Peena a valle di Anklam
-
-E 70
-
-Da Europoort/Rotterdam a Arnhem attraverso il Lek e Benedenrijn-Zutphen-Enschede (canale Twente-Mittelland)-Bergeshövede-Minden-Magdeburg-Berlin-Hohensaaten-KostrzynBydgoszcz-Elblag-Zalew Wislany-Kaliningrad-Pregola, Dayma,
-baia di Kurshskiy-Klaipeda
-Ijssel olandese da Krimpen a Gouda
-Zijkanaal fino a Almelo
-Ramo del Mittellandkanal fino a Osnabrück
-Ramo del Mittellandkanal fino a Hanovre-Linden
-Ramo del Mittellandkanal fino a Hildesheim
-
-E 70-01
-E 70-03
-E 70-02
-E 70-04
-E 70-06
-
-10
-
-Grandi idrovie d’importanza nazionale – Acc. europeo
+Grandi idrovie d’importanza nazionale. Acc. europeo
 
 Numero di idrovie E
 
@@ -681,11 +682,36 @@ Rami
 
 3
 
+E 60-11
+
+Percorso costiero fino alla Finlandia, poi fino a Savonlinna-Iisalmi
+attraverso il canale di Saimaa
+Dal ramo E 60-11 fino a Joensuu-Nurmes
+
+E 60-11-02
+E 61
+
+Peena a valle di Anklam
+
+E 70
+
+E 70-01
+E 70-03
+E 70-02
+E 70-04
+E 70-06
 E 70-08
 E 70-05
 E 70-10
 E 70-12
 
+Da Europoort/Rotterdam a Arnhem attraverso il Lek e Benedenrijn-Zutphen-Enschede [canale Twente-Mittelland]-BergeshövedeMinden-Magdeburg-Berlin-Hohensaaten-Kostrzyn-BydgoszczElblag-Zalew Wislany-Kaliningrad-Pregola, Dayma, baia di
+Kurshskiy-Klaipeda
+Ijssel olandese da Krimpen a Gouda
+Zijkanaal fino a Almelo
+Ramo del Mittellandkanal fino a Osnabrück
+Ramo del Mittellandkanal fino a Hanovre-Linden
+Ramo del Mittellandkanal fino a Hildesheim
 Ramo del Mittellandkanal fino a Salzgitter
 Canale della Havel
 Spree
@@ -695,8 +721,7 @@ E 71-02
 E 71-04
 E 71-06
 
-Canale di Teltow, canale di collegamento Britzer e idrovia
-Oder-Spree
+Canale di Teltow, canale di collegamento Britzer e idrovia OderSpree
 Potsdamer Havel
 Canale di Teltow, sezione orientale
 Idrovia Dahme a valle di Königs Wusterhausen
@@ -713,55 +738,27 @@ E 80-03
 E 80-05
 E 80-14
 E 80-14-01
-E 80-07
-E 80-09
-E 80-16
 
 Le Havre-Conflans attraverso il canale di Havre a Tancarville,
-Senna e Oise(Compiègne-Toul), Mosella fino a Coblenza, Reno
+Senna e Oise[Compiègne-Toul], Mosella fino a Coblenza, Reno
 fino a Mainz, Meno fino a Bamberg, canale Meno-Danubio,
 Danubio da Kelheim a Sulina
 Senna da Tancarville fino all’estuario
 Senna da Conflans a Nogent
 Sarre fino a Saarbrücken
 Drava fino a Osijek
-(Canale Danubio-Sava da Vucovar a Samac)
+[Canale Danubio-Sava da Vucovar a Samac]
 Tisza fino a Szeged
 Bega fino a Timisoara
 Sava fino a Sisak
 Olt fino a Slatina
-Canale Danubio-Bucarest
+Canale Danubio-Bucurest
 Canale Danubio-mar Nero
 Canale Poarta Alba-Navodari
-Prut fino a Ungheni
-Braccio Danubio-Kilia
-Braccio Danubio-Saint-Georges
 
 E 71
 
 E 80
-
-E 81
-
-Vah dalla sua foce fino a Zilina e (collegamento Vah-Oder)
-
-E 90
-
-Percorso costiero da Gibilterra verso sud seguendo il litorale della
-Spagna, della Francia, dell’Italia, della Grecia, della Turchia, della
-Bulgaria, della Romania e dell’Ucraina, seguendo il litorale
-meridionale della Crimea fino al mar d’Azov, attraverso il Don
-fino a Rostov-Kalach-Volgograd-Astrakhan, nonché le idrovie
-accessibili unicamente tramite questo itinerario
-Percorso costiero nell’Adriatico fino a Trieste
-Percorso costiero nel mar Nero
-Dnestr da Belgorod Dnestrovskiy a Bender
-Percorso costiero nel mar Caspio
-
-E 90-01
-E 90-02
-E 90-03
-E 90-05
 
 11
 
@@ -784,42 +781,70 @@ Rami
 
 3
 
-E 91-02
-E 91-04
-E 91-06
-E 91-01
+E 80-07
+E 80-09
+E 80-16
 
-(Canale Milano-Po), Po da Cremona a Volta Grimana, il canale
-Po-Brondolo e l’idrovia laterale da Veneta fino a Monfalcone-Trieste
-Po da Conca di Cremona a Casale Monferrato
-Idrovia da Ferrara a Porto Garibaldi
-Po Grande da Volta Grimana alla sua foce
-Mantova-Volta Grimana attraverso l’idrovia Fissero-Tartaro-Canalbianco
-Po di Levante dal Canale Po-Brondolo fino al mare Adriatico
-(Canale Padova-Venezia)
+Prut fino a Ungheni
+Braccio Danubio-Kilia
+Braccio Danubio-Saint-Georges
 
+E 81
+
+Vah dalla sua foce fino a Zilina e [collegamento Váh-Oder]
+
+E 90
+
+Percorso costiero da Gibilterra verso sud seguendo il litorale della
+Spagna, della Francia, dell’Italia, della Grecia, della Turchia, della
+Bulgaria, della Romania e dell’Ucraina, seguendo il litorale
+meridionale della Crimea fino al mar d’Azov, attraverso il Don
+fino a Rostov-Kalach-Volgograd-Astrakhan, nonché le idrovie
+accessibili unicamente tramite questo itinerario
+Percorso costiero nell’Adriatico fino a Trieste
+Percorso costiero nel mar Nero
+Dnestr da Belgorod Dnestrovskiy a Bender
+Percorso costiero nel mar Caspio
+
+E 90-01
+E 90-02
+E 90-03
+E 90-05
 E 91
-
-E 91-08
-E 91-03
+91-02
+91-04
+91-06
+91-01
+91-08
+91-03
 *
 
 12
 
+[Canale Milano-Po], Po da Cremona a Volta Grimana, il canale
+Po-Brondolo e l’idrovia laterale da Veneta fino a MonfalconeTrieste
+Po da Conca di Cremona a Casale Monferrato
+Idrovia da Ferrara a Porto Garibaldi
+Po Grande da Volta Grimana alla sua foce
+Mantova-Volta Grimana attraverso l’idrovia Fissero-TartaroCanalbianco
+Po di Levante dal Canale Po-Brondolo fino al mare Adriatico
+[Canale Padova-Venezia]
+
 I tratti di idrovie E che non esistono attualmente, ma che figurano in appropriati piani di
-sviluppo delle infrastrutture sono indicati fra parentesi (…).
+sviluppo delle infrastrutture sono indicati fra parentesi […].
 
 0.747.207
 
-Grandi idrovie d’importanza nazionale – Acc. europeo
+Grandi idrovie d’importanza nazionale. Acc. europeo
 
 Allegato II8
 
 Porti di navigazione interna d’importanza internazionale
 Numerazione dei porti di navigazione interna d’importanza internazionale
 Ad ogni porto di navigazione interna d’importanza internazionale (porto E) è attribuito un numero composto dal numero dell’idrovia sulla quale si trova, seguito da
-un trattino e da un numero di due cifre che indica il porto su tale idrovia e che aumenta da ovest ad est e da nord a sud; il numero è preceduto dalla lettera «P».
-I porti privati appartenenti a aziende sono indicati con un asterisco (*).
+un trattino e da un numero di due cifre che indica il porto su tale idrovia e che
+aumenta da ovest ad est e da nord a sud; il numero è preceduto dalla lettera «P». I
+porti privati appartenenti a aziende sono indicati con un asterisco (*).
 Lista dei porti di navigazione interna d’importanza internazionale
 P 01-01
 P 01-02
@@ -848,9 +873,10 @@ P 03-02
 P 03-03
 P 03-04
 P 04-01
+P 04-02
 8
 
-Dunkerque (canale Dunkerque-Valencienne, 20,5 km)
+Dunkerque (canale Dunkerque-Valenciennes, 20,5 km)
 Charleroi (Sambre, 38,8 km)
 Namur (Meuse, 46,3 km)
 Liegi (Meuse, 113,7 km)
@@ -867,9 +893,9 @@ Maassluis (Nieuwe Waterweg, 1018,7 km)
 Overpelt (Kanaal Bocholt-Herentals, 14,8 km)
 ’s-Hertogenbosch (Zuid-Willemsvaart, 4,0 km)
 Zeebrugge (mare del Nord)
-Aalter (Kanal Oostende-Brugge-Gent, 22,5 km)
+Aalter (Kanal Ostende-Brugge-Gent, 22,5 km)
 Lille (Deûle, 42,0 km)
-Ostenda (mare del Nord)
+Ostende (mare del Nord)
 Roeselare (canale Leie-Roeselare, 0,5 km)
 Izegem (canale Leie-Roeselare, 6,4 km)
 Moerdijk (Hollands Diep)
@@ -877,16 +903,16 @@ Terneuzen (canale Terneuzen-Gent, 32,5 km)
 Zelzate (canale Terneuzen-Gent, 19,6 km)
 Gent (canale Terneuzen-Gent, 4,6 km)
 Vlissingen (Westerschelde)
+Beveren (Beneden Zeeschelde, 22,9 km)
 
-Acc. modificato in occasione della 49a seduta del Gruppo di lavoro per il trasporto
-per idrovia della Commissione economica per l’Europa delle Nazioni Unite a Ginevra,
-dal 18 al 20 ott. 2005, con effetto per le Parti dal 29 nov. 2006.
+Acc. modificato in occasione della 52a sessione del Gruppo di lavoro per il trasporto per
+idrovia della Commissione economica per l’Europa delle Nazioni Unite, tenutasi a
+Ginevra dal 13 al 15 ott. 2008, con effetto per le Parti dal 15 ott. 2009 (RU 2009 7109).
 
 13
 
 0.747.207
 
-P 04-02
 P 04-03
 P 04-03bis
 P 04-04
@@ -898,7 +924,7 @@ P 05-04
 P 05-05
 P 05-06
 P 05-07
-E 05-04-01
+P 05-04-01
 P 06-01
 P 06-02
 P 10-01
@@ -929,12 +955,12 @@ P 10-25
 P 10-26
 P 10-27
 P 10-28
+P 10-29
 
 14
 
 Navigazione
 
-Beveren (Beneden Zeeschelde, 22,9 km)
 Ruisbroek (canale Charleroi-Bruxelles, 58,8 km)
 Willebroek (canale Bruxelles-Schelde, 61,3 km)*
 Grimbergen (canale Bruxelles-Rupel, 12,2 km)
@@ -977,10 +1003,10 @@ Bingen (Reno, 527,0 km)
 Wiesbaden (Reno, 500,0 km)
 Gernsheim (Reno, 462,0 km)
 Worms (Reno, 444,0 km)
+Mannheim (Reno, 424,0 km)
 
-Grandi idrovie d’importanza nazionale – Acc. europeo
+Grandi idrovie d’importanza nazionale. Acc. europeo
 
-P 10-29
 P 10-30
 P 10-31
 P 10-32
@@ -1022,10 +1048,10 @@ P 11-02
 P 11-03
 P 11-04
 P 11-01-01
+P 12-01
 
 0.747.207
 
-Mannheim (Reno, 424,0 km)
 Ludwigshafen (Reno, 420,0 km)
 Speyer (Reno, 400,0 km)
 Germersheim (Reno, 385,0 km)
@@ -1035,14 +1061,14 @@ Kehl (Reno, 297,0 km)
 Strasburgo (Reno, 296,0 km)
 Breisach (Reno, 226,0 km)
 Colmar-Neuf Brisach (Reno, 225,8 km)
-Mulhouse-Ottmareheim (Grand Canal d’Alsace, 21,0 km)
+Mulhouse-Ottmarsheim (Grand Canal d’Alsace, 21,0 km)
 Fort Louis Stattmatten (Grand Canal d’Alsace, 322,0 km)
 Ile Napoléon (canale Rodano-Reno, 37,6 km)
-Mulhouse (canale Rodano-Reno, 31,0 km)
-Aproport (Chalon, Mâcon, Villefranche-sur-Saône) (Saône, 230,0 km,
-296,0 km e 335,0 km, rispettivamente)
-Lyon (Saône, 375,0 km)
-Marseille-Fos (canale Marsiglia-Rodano, 0,0 km)
+Aproport (Chalon, Mâcon, Villefranche-sur-Saône)
+(Saône, 230,0 km, 296,0 km e 335,0 km, rispettivamente)
+Pagny (Saône)
+Lione (Saône, 375,0 km)
+Marsiglia-Fos (canale Marsiglia-Rodano, 0,0 km)
 Reno-Lippe-Hafen* (Wesel-Datteln-Kanal, 1,0 km)
 Marl Hüls-AG* (Wesel-Datteln-Kanal, 38,0 km)
 August Victoria* (Wesel-Datteln-Kanal, 39,0 km)
@@ -1058,22 +1084,23 @@ Wanne-Eickel (Rhein-Herne-Kanal, 32,0 km)
 Mülheim (Ruhr, 8,0 km)
 Heilbronn (Neckar, 110,0 km)
 Stoccarda (Neckar, 186,0 km)
-Plochingen (Neckar; 200,0 km)
+Plochingen (Neckar, 200,0 km)
 Huningue (Reno, 168,4 km)
-Rheinhäfen beider Basel (Reno, 159,38–169,95 km)
+Porti Renani Svizzeri (Schweizerische Rheinhäfen)
+(Reno, 159,38–169,95 km)
 Sète (canale Rodano-Sète, 96,0 km)
 Fos (Baia di Fos, parte marittima)
-IJmond (Noordzeekanaal, 4,7 km)
+Ijmond (Noordzeekanaal, 4,7 km)
 Zaanstad (Zaan, 1,4 km)
 Amsterdam (Noordzeekanaal, 20,6 km)
 Utrecht (Amsterdam-Rijnkanaal, 35,0 km)
 Zaandam (Zaan, 2,0 km)
+Nijmegen (Waal, 884,6 km)
 
 15
 
 0.747.207
 
-P 12-01
 P 12-02
 P 12-03
 P 12-02-01
@@ -1116,14 +1143,14 @@ P 30-02
 P 30-03
 P 30-04
 P 30-05
+P 30-01-01
 
 16
 
 Navigazione
 
-Nijmegen (Waal, 884,6 km)
 Arnhem (Nederrijn, 885,8 km)
-Zwolle (IJssel, 980,7 km)
+Zwolle (Ijssel, 980,7 km)
 Meppel (Meppelerdiep, 10,5 km)
 Emslet* (Dortmund-Ems-Kanal, 151,0 km)
 Münster (Dortmund-Ems-Kanal, 68,0 km)
@@ -1132,7 +1159,7 @@ Bremerhaven (Weser, 66,0–68,0 km)
 Nordenham (Weser, 54,0–64,0 km)
 Brake (Weser, 41,0 km)
 Brema (Weser, 4,0–8,0 km)
-Lelystad (IJsselmeer)
+Lelystad (Ijsselmeer)
 Lemmer (Prinses Margarietkanaal, 90,5 km)
 Groningen (Starkenborghkanaal, 7,0 km)
 Emden (Ems, 41,0 km)
@@ -1140,40 +1167,39 @@ Leer (Ems, 14,0 km)
 Oldenburg* (Hunte, 0,0–5,0 km)
 Leenwarden (Haringsmakanaal, 23,7 km)
 Cuxhaven (Elba, 724,0 km)
-Brunsbüttel (Elbehafen, 693,0 km)1)
-Bützfleet* (Elba, 668,0 km)1)
-Amburgo (Elba, 618,0–639,0 km)1)
-Lauenburg (Elba, 568,0 km)1)
-Tangermünde (Elba, 388,0 km)1)
-Kieswerk Rogätz* (Elba, 354,0 km)1)
-Magdeburger Häfen (Elba, 330,0 et 333,0 km)1)
-Schönebeck (Elba, 315,0 km)1)
-Aken (Elba, 277,0 km)1)
-Torgau (Elba, 154,0 km)1)
-Kieswerk Mühlberg* (Elba, 125,0 km)1)
-Riesa (Elba, 109,0 km)1)
-Dresda (Elba, 57 et 61 km)1)
-Décin (Elba, 98,2 et 94,2 km)1)
-Usti nad Labem (Elba, 75,3 et 72,5 km)1)
-Mélnik (Elba, 3,0 km)1)
+Brunsbüttel (Elbehafen, 693,0 km)1
+Bützfleet* (Elba, 668,0 km)1
+Amburgo (Elba, 618,0–639,0 km)1
+Lauenburg (Elba, 568,0 km)1
+Tangermünde (Elba, 388,0 km)1
+Kieswerk Rogätz* (Elba, 354,0 km)1
+Magdeburger Häfen (Elba, 330,0 e 333,0 km)1
+Schönebeck (Elba, 315,0 km)1
+Aken (Elba, 277,0 km)1
+Torgau (Elba, 154,0 km)1
+Kieswerk Mühlberg* (Elba, 125,0 km)1
+Riesa (Elba, 109,0 km)1
+Dresden (Elba, 57 e 61 km)1
+Děčín (Elba, 98,2 e 94,2 km)1
+Ústí nad Labem (Elba, 75,3 e 72,5 km)1
+Mělník (Elba, 3,0 km)1
 Halle-Trotha (Saale, 86,0 km)
-Praha (Vltava, 46,5 et 55,5 km)
+Praha (Vltava, 46,5 e 55,5 km)
 Lübeck (Trave, 2,0–8,0 km)
 Swinoujscie (mare Baltico-foce dell’Oder)
 Szczecin (Oder, 741,0 km)
 Kostrzyn (Oder, 617,0 km)
 Wroclaw (Oder, 255,0 km)
 Kozle (Oder, 96,0 km)
+Gliwice (canale Gliwicki, 41,0 km)
 
-Grandi idrovie d’importanza nazionale – Acc. europeo
+Grandi idrovie d’importanza nazionale. Acc. europeo
 
-P 30-01-01
 P 40-01
 P 40-02
 P 40-03
 P 40-04
 P 40-04bis
-P 40-04ter
 P 40-05
 P 40-06
 P 40-07
@@ -1187,7 +1213,7 @@ P 40-12
 P 40-01-01
 P 40-02-01
 P 40-02-02
-P 40-02-03
+P-40-02-03
 P 41-01
 P 41-02
 P 41-03
@@ -1209,59 +1235,61 @@ P 50-02-02
 P 50-02-03
 P 50-02-02-01
 P 50-01-01
+P 60-01
+P 60-02
 
 0.747.207
 
-Gliwice (canale Gliwicki, 41,0 km)
-Gdansk (mar Baltico, foce della Vistola)
+Gdansk (mare Baltico-foce della Vistola)
 Bydgoszcz (Vistola, 772,3 km e Brda, 2,0 km)
-Warszawa (Vistola, 520,0 km e canale Zeran, 2,0 km)
 Brest (Mukhovets, 1,5 km)
 Pinsk (Pina, 12,0 km)
 Mozyr (Pripyat, 185,0 km)
 Kyiv (Dnipro, 856,0 km)
 Tcherkassy (Dnipro, 653,0 km)
 Krementchouk (Dnipro, 541,0 km)
-Impresa di estrazione e di trattamento di minerali di Poltava (Dnipro,
-521,0 km)
+Impresa di estrazione e di trattamento di minerali di Poltava
+(Dnipro, 521,0 km)
 Dniprodzerjynsk (Dnipro, 429,0 km)
 Terminale di carico (Dnipro, 422,0 km)
-Dniproperovsk (Dnipro, 393,0 km)
+Dnipropetrovsk (Dnipro, 393,0 km)
 Zaporijia (Dnipro, 308,0 km)
 Nova Kakhovka (Dnipro, 96,0 km)
 Kherson (Dnipro, 28,0 km)
 Chernihiv (Desna, 194,5 km)
-Mykolaev, porto fluviale (Pivdenny Buh, 40,0 km)
-Mykolaev, porto marittimo (Pivdenny Buh, 35,0 km)
-Dnipro-Buhskiy (Pivdenny Buh, 16,0 km)
-Klaipeda, porto fluviale (baia di Kurshskiy)
-Neringa (baia di Kurshskiy)
-Jurbarkas (Nemunas, 126,0 km)
+Porto fluviale di Mykolaïv (Pivdenny Bouh, 40,0 km)
+Porto marittimo di Mykolaïv (Pivdenny Bouh, 35,0 km)
+Dnipro-Buhskiy (Pivdenny Bouh, 16,0 km)
+Klaipeda, porto marittimo (baia di Kurshskiy)
+Nida (baia di Kurshskiy, 42,7 km)2
+Uostadvaris (Nemunas, 61,3 km)2
 Kaunas (Nemunas, 219,0 km)
-San Pietroburgo, porto marittimo (Neva, 1397,0 km)2)
-San Pietroburgo, porto fluviale (Neva, 1385,0 km)2)
-Podporozhie (idrovia Volga-Baltico, 1045,0 km)2)
-Cherepovets (idrovia Volga-Baltico, 540,0 km)2)
-Yaroslavl (Volga, 520,0 km)2)
-Nizhniy Novgorod (Volga, 907,0 km)2)
-Kazan (Volga, 1313 km)2)
-Ulianovsk (Volga, 1541,0 km)2)
-Samara (Volga, 1746,0 km)2)
-Saratov (Volga, 2175,0 km)2)
-Volgograd (Volga, 2560,0 km)2)
-Astrakhan (Volga, 3051,0 km)2)
-Porto Nord di Mosca, (Kanal imeni Moskvy, 42,0 km)2)
-Porto Ouest di Mosca, (Kanal imeni Moskvy, 32,0 km)2)
-Porto Sud de Mosca, (Kanal imeni Moskvy, 0,0 km)2)
-Tver (Volga, 279,0 km)2)
-Perm (Kama, 2269,0 km)2)
+San Pietroburgo, porto marittimo (Neva, 1397,0 km)3
+San Pietroburgo, porto fluviale (Neva, 1385,0 km)3
+Podporozhie (Idrovia Volga-Baltico, 1045,0 km)3
+Cherepovets (Idrovia Volga-Baltico, 540,0 km)3
+Yaroslavl (Volga, 520,0 km)3
+Nizhniy Novgorod (Volga, 907,0 km)3
+Kazan (Volga, 1313 km)3
+Ulianovsk (Volga, 1541,0 km)3
+Samara (Volga, 1746,0 km)3
+Saratov (Volga, 2175,0 km)3
+Volgograd (Volga, 2560,0 km)3
+Astrakhan (Volga, 3051,0 km)3
+Porto Nord di Mosca, (Kanal imeni Moskvy, 42,0 km)3
+Porto Ovest di Mosca, (Kanal imeni Moskvy, 32,0 km)3
+Porto Sud di Mosca, (Kanal imeni Moskvy, 0,0 km)3
+Tver (Volga, 279,0 km)3
+Perm (Kama, 2269,0 km)3
+Scheveningen (mare del Nord)
+Den Helder (mare del Nord)
 
 17
 
 0.747.207
 
-P 60-01
-P 60-02
+Navigazione
+
 P 60-03
 P 60-04
 P 60-05
@@ -1290,6 +1318,51 @@ P 60-11-04
 P 60-11-05
 P 60-11-06
 P 60-11-07
+
+Brunsbüttel (canale di Kiel, 2,0–5,0 km)
+Rendsburg (canale di Kiel, 62,0 km)
+Kiel (canale di Kiel, 96,0 km)
+Flensburg
+Wismar
+Rostock
+Stralsund
+Greifswald
+Sventoji (mare Baltico)
+Vyborg (baia di Vyborg)
+Petrozavodsk (lago Onega, 1009,0 km)3
+Arkhangelsk, porto marittimo (foce della Severnaja Dvina)
+Arkhangelsk, porto fluviale (foce della Severnaja Dvina)
+Siviglia (Guadalquivir, 80,0 km)
+Douro (Douro, 5,0 km)
+Sardoura (Douro, 49,0 km)
+Régua-Lamego (Douro, 101,0 km)
+Bordeaux (Gironde e Garonne, 359,0 km)
+Nantes (Loire, 645,0 km)
+Harlingen (mare di Wadden)
+Delfzijl (mare di Wadden)
+Mustola (39,0 km dalla foce del canale di Saimaa)
+Kaukas* (52,0 km dalla foce del canale di Saimaa)
+Rapasaari* (52,0 km dalla foce del canale di Saimaa)
+Joutseno* (67,0 km dalla foce del canale di Saimaa)
+Vuoksi* (85,0 km dalla foce del canale di Saimaa)
+Varkaus (Porto di Taipale, 270,0 km dalla foce del canale di Saimaa)
+Varkaus (Porto di Kosulanniemi*, 270,0 km dalla foce del canale di
+Saimaa)
+Varkaus (Porto dd’Akonniemi, 270,0 km dalla foce del canale di Saimaa)
+Kuopio (352,0 km dalla foce del canale di Saimaa)
+Puhos* (311,0 km dalla foce del canale di Saimaa)
+Joensuu (346,0 km dalla foce del canale di Saimaa)
+Anklam (Peene, 95,0 km)
+Wageningen (Neder-Rijn, 903,2 km)
+Enschede (Twentekanaal, 49,8 km)
+Ibbenbüren (Mittellandkanal, 5,0 km)
+Minden (Mittellandkanal, 100,0–104,0 km)
+Hannover (Mittellandkanal, 155,0–159,0 km)
+Mehrum* (Mittellandkanal, 194,0 km)
+Braunschweig (Mittellandkanal, 220,0 km)
+Braunschweig/Thune* (Mittellandkanal, 223,0 km)
+Haldensleben (Mittellandkanal, 301,0 km)
+
 P 60-11-08
 P 60-11-09
 P 60-11-02-01
@@ -1302,59 +1375,13 @@ P 70-04
 P 70-05
 P 70-06
 P 70-07
+P 70-08
+P 70-09
 
 18
 
-Navigazione
+Grandi idrovie d’importanza nazionale. Acc. europeo
 
-Scheveningen (mare del Nord)
-Den Helder (mare del Nord)
-Brunsbüttel (canale di Kiel, 2,0–5,0 km)
-Rendsburg (canale di Kiel, 62,0 km)
-Kiel (canale di Kiel, 96,0 km)
-Flensburg
-Wismar
-Rostock
-Stralsund
-Greifswald
-Sventoji (mar Baltico)
-Vyborg (baia di Vyborg)
-Petrozavodsk (lago Onega, 1009,0 km)2)
-Arkhangelsk, porto marittimo (foce della Severnaja Dvina)
-Arkhangelsk, porto fluviale (foce della Severnaja Dvina)
-Siviglia (Guadalquivir, 80,0 km)
-Douro (Douro, 5,0 km)
-Sardoura (Douro, 49,0 km)
-Réqua-Lamego (Douro, 101,0 km)
-Bordeaux (Gironde e Garonne, 359,0 km)
-Nantes (Loire, 645,0 km)
-Harlingen (mare di Wadden)
-Delizijl (mare di Wadden)
-Mustola (39,0 km dalla foce del canale di Saimaa)
-Kaukas* (52,0 km dalla foce del canale di Saimaa)
-Rapasaari* (52,0 km dalla foce del canale di Saimaa)
-Joutseno* (67,0 km dalla foce del canale di Saimaa)
-Vuoksi* (85,0 km dalla foce del canale di Saimaa)
-Varkaus (Porto di Taipale, 270,0 km dalla foce del canale di Saimaa)
-Varkaus (Porto di Kosulanniemi*, 270,0 km dalla foce del canale di
-Saimaa)
-Varkaus (Porto d’Akonniemi, 270,0 km dalla foce del canale di Saimaa)
-Kuopio (352,0 km dalla foce del canale di Saimaa)
-Puhos* (311,0 km dalla foce del canale di Saimaa)
-Joensuu (346,0 km dalla foce del canale di Saimaa)
-Anklam (Peene, 95,0 km)
-Wageningen (Neder-Rijn, 903,2 km)
-Enschede (Twentekanaal, 49,8 km)
-Ibbenbüren (Mittellandkanal, 5,0 km)
-Minden (Mittellandkanal, 100,0–104,0 km)
-Hannover (Mittellandkanal, 155,0–159,0 km)
-Mehrum* (Mittellandkanal, 194,0 km)
-Braunschweig (Mittellandkanal, 220,0 km)
-
-Grandi idrovie d’importanza nazionale – Acc. europeo
-
-P 70-08
-P 70-09
 P 70-10
 P 70-11
 P 70-12
@@ -1395,39 +1422,39 @@ P 80-07
 P 80-08
 P 80-09
 P 80-10
+P 80-11
+P 80-12
+P 80-13
 
 0.747.207
 
-Braunschweig/Thune* (Mittellandkanal, 223,0 km)
-Haldensleben (Mittellandkanal, 301,0 km)
 Niegripp* (Elba-Havel-Kanal, 330,0 km)
-Brandeburgo* (Idrovia Untere Havel, 60,0 km)
-Brandeburgo (Idrovia Untere Havel, 57,0 km)
+Brandenburgo* (Idrovia Untere Havel, 60,0 km)
+Brandenburgo (Idrovia Untere Havel, 57,0 km)
 Deponie Deetz* (Idrovia Untere Havel, 40,0 km)
-Spandau, porto sud (Idrovia Untere Havel, 2,0 km)
-Elblag (Zalew Wislany)
+Spandau, porto Sud (Idrovia Untere Havel, 2,0 km)
+Elblag (Zalew Wiślany)
 Kaliningrad, porto marittimo (Pregola, 8,0 km)
 Kaliningrad, porto fluviale (Pregola, 9,0 km)
-Gouda (Hollandsche IJssel, 1,4 km)
+Gouda (Hollandsche Ijssel, 1,4 km)
 Hengelo (Twentekanaal, 45,1 km)
 Almelo (Zijkanaal, 17,6 km)
 Osnabrück (Stichkanal, 13,0 km)
 Hannover-Linden (Stichkanal, 11,0 km)
 Hildesheim (Stichkanal, 15,0 km)
 Salzgitter (Stichkanal, 15,0 km)
-Terminale merci* (ramo della Spree a 0,0 km)
+Terminale merci* (ramo della Spree à 0,0 km)
 Nonnendamm (Spree, 2,0 km)
 Centrale elettrica di Reuter* (Spree, 3,0 km)
 Centrale elettrica di Charlottenburg* (Spree, 8,0 km)
 Porto ovest di Berlino (Westhafenkanal, 3,0 km)
 Porto est di Berlino (Spree, 21,0 km)
 Centrale termica di Klingenberg (Spree, 25,0 km)
-Centrale elettrica di Moabit* (Berlino-Spandauer Schiffahrtskanal,
-9,0 km)
+Centrale elettrica di Moabit* (Berlin-Spandauer Schifffahrtskanal, 9,0 km)
 Terminale merci del Teltowkanal* (Teltowkanal, 31,0–34,0 km)
 Terminale merci d’Oberschöneweide (Idrovia Spree-Oder, 28,0–29,0 km)
 Eisenhüttenstadt EKO* (Idrovia Spree-Oder, 122,0 km)
-EisenhüLtenstadt (Idrovia Spree-Oder, 124,0 km)
+Eisenhüttenstadt (Idrovia Spree-Oder, 124,0 km)
 Potsdam (Potsdamer Havel, 3,0 km)
 Niederlehme* (Idrovia Dahme, 8,0 km)
 Königs Wusterhausen (Idrovia Dahme, 8,0 km)
@@ -1441,14 +1468,14 @@ Thionville-Illange (Mosella, 271,9–270,1 km)
 Mertert (Mosella, 208,0 km)
 Trier (Mosella, 184,0 km)
 Bingen (Reno, 527,0 km)
+Wiesbaden (Reno, 500,0 km)
+Mainz (Reno, 500,0 km)
+Flörsheim* (Meno, 9,0 km)
 
 19
 
 0.747.207
 
-P 80-11
-P 80-12
-P 80-13
 P 80-14
 P 80-15
 P 80-16
@@ -1485,22 +1512,22 @@ P 80-46
 P 80-46bis
 P 80-47
 P 80-47bis
-P80-47ter
+P 80-47ter
 P 80-48
 P 80-48bis
 P 80-49
+P 80-50
+P 80-51
+P 80-52
 
 20
 
 Navigazione
 
-Wiesbaden (Reno, 500,0 km)
-Mainz (Reno, 500,0 km)
-Flörsheim* (Meno, 9,0 km)
 Raunheim* (Meno, 14,0 km)
 Hattersheim* (Meno, 17,0 km)
 Kelsterbach* (Meno, 19,0 km)
-Francoforte* (Meno, 22,0–29,0 km)
+Francoforte * (Meno, 22,0–29,0 km)
 Francoforte (Meno, 31,0–37,0 km)
 Offenbach (Meno, 40,0 km)
 Hanau (Meno, 56,0–60,0 km)
@@ -1524,7 +1551,7 @@ Vienna (Danubio, 1916,8–1920,2 km)
 Bratislava (Danubio, 1867,0 km)
 Györ-Gönyu (Danubio, 1807,0 km)
 Komarno (Danubio, 1767,1 km)
-Šturovo (Danubio, 1722,0 km)
+Štúrovo (Danubio, 1722,0 km)
 Budapest (Danubio, 1640,0 km)
 Szàzhalombatta (Danubio, 1618,7 km)
 Dunaujvaros (Danubio, 1579,0 km)
@@ -1537,12 +1564,12 @@ Novi Sad (Danubio, 1253,5 km)
 Beograd (Danubio, 1170,0 km)
 Pančevo (Danubio, 1152,8 km)
 Smederevo (Danubio, 1116,3 km)
+Orsova (Danubio, 954,0 km)
+Turnu Severin (Danubio, 931,0 km)
+Prahovo (Danubio, 861,0 km)
 
-Grandi idrovie d’importanza nazionale – Acc. europeo
+Grandi idrovie d’importanza nazionale. Acc. europeo
 
-P 80-50
-P 80-51
-P 80-52
 P 80-53
 P 80-54
 P 80-55
@@ -1550,20 +1577,20 @@ P 80-56
 P 80-57
 P 80-58
 P 80-59
+P 80-59bis
 P 80-60
 P 80-61
 P 80-62
 P 80-63
 P 80-64
+P 80-01-02
 P 80-04-01
 
 P 80-06-01
 P 80-08-01
 P 80-01-01
-P 80-01-02
 P 80-14-01
 P 80-14-02
-P 80-14-03
 P 80-09-01
 P 80-09-02
 P 80-09-03
@@ -1577,12 +1604,12 @@ P 81-07
 P 81-08
 P 81-09
 P 81-10
+P 81-11
+P 81-12
+P 90-01
 
 0.747.207
 
-Orsova (Danubio, 954,0 km)
-Turnu Severin (Danubio, 931,0 km)
-Prahovo (Danubio, 861,0 km)
 Lom (Danubio, 743,0 km)
 Turnu Magurele (Danubio, 597,0 km)
 Svistov (Danubio, 554,0 km)
@@ -1590,11 +1617,13 @@ Roussé (Danubio, 495,0 km)
 Giurgiu (Danubio, 493,0 km)
 Oltenitza (Danubio, 430,0 km)
 Calarasi (Danubio, 370,5 km)
-Braila (Danubio, 172,0–168,5 km)
-Galati (Danubio, 157,0–145,4 km)
-Giurgiulesti (Danubio, 133,0 km)3)
+Cernavoda (canale Danubio-mar Nero, 0,0 km)
+Braila (Danubio, 168,5–172,0 km)
+Galati (Danubio, 76,0 Mm–160,0 Mm)
+Giurgiulesti (Danubio, 133,0 km)4
 Réni (Danubio, 128,0 km)
-Tulcea (Danubio, 73,5–70,0 km)
+Tulcea (Danubio, 34,0 Mm–42,0 Mm)
+Senta (Tisza, 122,0 km)
 Porto autonomo di Parigi:
 Gennevilliers (Senna, 194,7 km);
 Bonneuil-Vigneux (Senna, 169,7 km);
@@ -1609,23 +1638,24 @@ Lagny (Marne, 149,8 km).
 Dillingen (Sarre, 59,0 km)
 Osijek (Drava, 14,0 km)
 Szeged (Tisza, 170,0 km)
-Senta (Tisza, 122,0 km)
-Cernavoda (canale Danubio-mar Nero, 00,0 km)
 Medgidia (canale Danubio-mar Nero, 27,5 km)
 Constanta (canale Danubio-mar Nero, 64,0 km)
 Ismaïl (braccio Danubio-Kilia, 93,0 km)
 Kilia (braccio Danubio-Kilia, 47,0 km)
 Oust-Dunaïsk (braccio Danubio-Kilia, 1,0 km)
-Komarno (Vah, 0,0 km)
-Sala (Vah, 54,4–54,8 km)
-Sered (Vah, 73,8–74,3 km)
-Hlohovec (Vah, 124,4–124,7 km)
-Piestany (Vah, 124,4–127,7 km)
-Nove mesto nad Vahom (Vah, 137,4–137,7 km)
-Trencin (Vah, 158,5–159,0 km)
-Dubnica (Vah, 168,1–168,5 km)
-Puchov (Vah, 192,9–193,4 km)
-Povazska Bystrica (Vah, 210,8–211,2 km)
+Komárno (Váh, 0,0 km)
+Šaľa (Váh, 54,4–54,8 km)
+Sereď (Váh, 73,8–74,3 km)
+Hlohovec (Váh, 124,4–124,7 km)
+Piešťany (Váh, 124,4–127,7 km)
+Nové mesto nad Váhom (Váh, 137,4–137,7 km)
+Trenčín (Váh, 158,5–159,0 km)
+Dubnica (Váh, 168,1–168,5 km)
+Púchov (Váh, 192,9–193,4 km)
+Považská Bystrica (Váh, 210,8–211,2 km)
+Žilina (Váh, 242,0–243,0 km)
+Čadca (collegamento Váh – Oder, … km)4
+Taganrog (baia di Taganrog)
 
 21
 
@@ -1633,9 +1663,6 @@ Povazska Bystrica (Vah, 210,8–211,2 km)
 
 Navigazione
 
-P 81-11
-P 81-12
-P 90-01
 P 90-02
 P 90-03
 P 90-04
@@ -1665,54 +1692,53 @@ P 91-01-03
 P 91-01-04
 P 91-01-05
 
-Zilina (Vah, 242,0–243,0 km)
-Cadca (collegamento Vah – Oder, … km)3)
-Taganrog (baia di Taganrog)
 Eysk (baia di Taganrog)
-Azov (Don, 3168,0 km)2)
-Rostov (Don, 3134,0 km)2)
-Oust-Donetsk (Don, 2997,0 km)2)
+Azov (Don, 3168,0 km)3
+Rostov (Don, 3134,0 km)3
+Oust-Donetsk (Don, 2997,0 km)3
 Belgorod Dnestrovskiy (foce del Dnestr)
 Bender (Nistru, 228,0 km)
-Terminale di Milano (canale Milano-Po, 0,0 km)
-Lodi (canale Milano-Po, 20,0 km dal Terminale di Milano)4)
-Pizzighettone (canale Milano-Po, 40,0 km dal Terminale di Milano)
-Cremona (Po, 55,0 km dal Terminale di Milano)
-Emilia Centrale (Po, 145,0 km dal Terminale di Milano)4)
-Ferrara (Po, 200,0 km dal Terminale di Milano)
-Adria (via laterale di Veneta, 265,0 km dal Terminale di Milano)
-Chioggia (via laterale di Veneta, 285,0 km dal Terminale di Milano)
-Marghera (via laterale di Veneta, 300,0 km du Terminale di Milano)
-Nogaro (via laterale di Veneta, 355,0 km dal Terminale di Milano)
-Monfalcone (via laterale di Veneta, 410,0 km du Terminale di Milano)
+Terminale di Milano (canale Milano-Po, 0,0 km)5
+Lodi (canale Milano-Po, 20,0 km del Terminale di Milano)5
+Pizzighettone (canale Milano-Po, 40,0 km del Terminale di Milano)
+Cremona (Po, 55,0 km del Terminale di Milano)
+Emilia Centrale (Po, 145,0 km del Terminale di Milano)5
+Ferrara (Po, 200,0 km del Terminale di Milano)
+Adria (via laterale di Veneta, 265,0 km del Terminale di Milano)
+Chioggia (via laterale di Veneta, 285,0 km del Terminale di Milano)
+Marghera (via laterale di Veneta, 300,0 km del Terminale di Milano)
+Nogaro (via laterale di Veneta, 355,0 km del Terminale di Milano)
+Monfalcone (via laterale di Veneta, 410,0 km del Terminale di Milano)
 Trieste (mare Adriatico)
 Piacenza (Po, 35,0 km da Conca di Cremona)
 Pavia (Ticino, 98,0 km da Conca di Cremona)
 Casale Monferrato (Po, 183,0 km da Conca di Cremona)
-Garibaldi (idrovia di Ferrara, 80,0 km da Ferrara)
-Porto Tolle (Po Grande, 260,0 km dal Terminale di Milano)
-Mantova (idrovia Fissero-Tartaro-Canalbianco, 0,0 km)
-Ostiglia (idrovia Fissero-Tartaro-Canalbianco, 30,0 km)4)
-Legnago (idrovia Fissero-Tartaro-Canalbianco, 65,0 km)4)
-Rovigo (idrovia Fissero-Tartaro-Canalblanco, 140,0 km)4)
-Conca di Volta Grimana (idrovia Fissero-Tartaro-Canalbianco, 170,0 km)
+Garibaldi (Idrovia di Ferrara, 80,0 km da Ferrara)
+Porto Tolle (Po Grande, 260,0 km del Terminale di Milano)
+Mantova (Idrovia Fissero-Tartaro-Canalbianco, 0,0 km)
+Ostiglia (Idrovia Fissero-Tartaro-Canalbianco, 30,0 km)5
+Legnago (Idrovia Fissero-Tartaro-Canalbianco, 65,0 km)5
+Rovigo (Idrovia Fissero-Tartaro-Canalbianco, 140,0 km)5
+Conca di Volta Grimana (Idrovia Fissero-Tartaro-Canalbianco, 170,0 km)
 
-1)
+1
 
-2)
-3)
-4)
+2
+3
+4
+5
 
 22
 
 Le distanze relative ai porti situati sull’Elba sono misurate come segue: in Germania,
 dalla frontiera germano-ceca; nella Repubblica ceca, dalla congiunzione dell’Elba e della
-Vltava, a Melnik.
-Distanza dal porto sud di Mosca
-Costruzione prevista
-In costruzione o in previsione
+Vltava, a Mělník.
+La distanza dai porti lituani è misurata a partire dal porto marittimo di Klaipeda.
+Distanza dal porto sud di Mosca.
+Costruzione prevista.
+In costruzione o in previsione.
 
-Grandi idrovie d’importanza nazionale – Acc. europeo
+Grandi idrovie d’importanza nazionale. Acc. europeo
 
 0.747.207
 Allegato III9
@@ -1806,15 +1832,15 @@ dovrebbero poter trasportare contenitori su due livelli.
 Tuttavia, per i tratti a monte dei corsi d’acqua naturali caratterizzati da livelli d’acqua
 variabili, direttamente e strettamente dipendenti dalle condizioni climatiche, si raccomanda di prendere come riferimento un periodo medio di almeno 300 giorni l’anno.
 
-25
-
-12
-
 1
 
 Tipo
 di
 idrovia
+
+25
+
+12
 
 15,0
 
@@ -1930,8 +1956,6 @@ IV
 
 4
 
-3
-
 d (m)
 
 L (m)
@@ -1944,7 +1968,7 @@ Lunghezza Larghezza
 massima
 massima
 
-Tipo di battello: caratteristiche generali
+3
 
 Denominazione
 
@@ -1952,6 +1976,8 @@ Convogli spinti
 Tipo di convoglio: caratteristiche generali
 
 Semoventi e chiatte
+
+Tipo di battello: caratteristiche generali
 
 2
 
@@ -1961,7 +1987,7 @@ idrovie
 
 Classifica delle idrovie interne d’importanza internazionale12
 
-Idrovie d’importanza nazionale – Acc. europeo
+Idrovie d’importanza nazionale. Acc. europeo
 
 d’importanza
 internazionale
@@ -2045,6 +2071,8 @@ Navigazione
 
 3
 
+Denominazione
+
 4
 
 5
@@ -2073,6 +2101,9 @@ T (t)
 
 8
 
+33,0–
+34,21)
+
 2,50–
 4,50
 
@@ -2084,8 +2115,7 @@ T (t)
 
 195–
 2001)
-33,0–
-34,21)
+275–285
 
 2,50–
 4,50
@@ -2095,19 +2125,17 @@ T (t)
 270–
 2801)
 
-275–285
-
-11
-
 d (m)
 
 Pescaggio6)
 
-10
+11
 
 B (m)
 
 Larghezza
+
+10
 
 9
 
@@ -2115,14 +2143,12 @@ L (m)
 
 Lunghezza
 
-Tipo di battello: caratteristiche generali
-
-Denominazione
-
 Convogli spinti
 Tipo di convoglio: caratteristiche generali
 
 Semoventi e chiatte
+
+Tipo di battello: caratteristiche generali
 
 14 500–
 27 000
@@ -2184,7 +2210,7 @@ Il valore del tirante d’acqua per un’idrovia particolare dev’essere determ
 A volte, convogli composti di un numero maggiore di chiatte possono essere utilizzati su certe sezioni delle idrovie della classe VII. In tal caso, le dimensioni
 orizzontali possono superare i valori indicati nella tabella.
 
-Idrovie d’importanza nazionale – Acc. europeo
+Idrovie d’importanza nazionale. Acc. europeo
 
 0.747.207
 
@@ -2243,7 +2269,7 @@ ii)
 deve poter accogliere battelli o convogli spinti utilizzati su questa idrovia
 conformemente alla classe di quest’ultima;
 
-Idrovie d’importanza nazionale – Acc. europeo
+Idrovie d’importanza nazionale. Acc. europeo
 
 0.747.207
 

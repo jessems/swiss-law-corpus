@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/938"
 title: "Accord européen du 19 janvier 1996 sur les grandes voies navigables d'importance internationale (AGN) (avec annexes)"
 short: "AGN"
 lang: "fr"
-version: "1999-07-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/19990726/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-938-19990726-fr-pdf-a.pdf"
+version: "2009-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20091015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-938-20091015-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Conclu à Genève le 19 janvier 1996
 Instrument de ratification déposé par la Suisse le 21 août 1997
 Entré en vigueur pour la Suisse le 26 juillet 1999
 
-(Etat le 29 août 2002)
+(Etat le 15 octobre 2009)
 
 Les Parties contractantes,
 conscientes de la nécessité de faciliter et de développer le transport international par
@@ -143,9 +143,10 @@ réseau de voies navigables d’importance internationale relient de façon inin
 2. Si cette condition n’est pas remplie, l’Accord entrera en vigueur 90 jours après la
 date du dépôt de l’instrument de ratification, d’acceptation, d’approbation ou
 d’adhésion qui aura permis de satisfaire à ladite condition.
-3. Pour chaque Etat qui déposera un instrument de ratification, d’acceptation, d’approbation ou d’adhésion après la date à partir de laquelle court le délai de 90 jours
-spécifié aux par. 1 et 2 du présent article, l’Accord entrera en vigueur 90 jours après
-la date dudit dépôt.
+3. Pour chaque Etat qui déposera un instrument de ratification, d’acceptation,
+d’approbation ou d’adhésion après la date à partir de laquelle court le délai de
+90 jours spécifié aux par. 1 et 2 du présent article, l’Accord entrera en vigueur
+90 jours après la date dudit dépôt.
 Art. 9
 
 Limites à l’application de l’accord
@@ -361,12 +362,13 @@ Europoort par la Meuse, la Kil, la Noord et la Nieuwe Maas
 Meuse de Namur à Givet
 Canal Liège-Visé
 Canal de Monsin
-Kwaadmechelen-Dessel-Bocholt-Nederweert-Wessem-canal de la
-Meuse
+Kwaadmechelen-Dessel-Bocholt-Nederweert-Wessem-canal
+de la Meuse
 
-Amendée à la 49ème session du Groupe de travail des transports par voie navigable de la
-Commission économique pour l’Europe des Nations Unies, tenue à Genève du 18 au
-20 octobre 2005, avec effet pour les Parties contractantes au 29 novembre 2006.
+Amendée lors de la 52e session du Groupe de travail des transports par voie navigable de
+la Commission économique pour l’Europe des Nations Unies, tenue à Genève du 13 au 15
+oct. 2008. Les amendements sont entrés en vigueur pour les Parties contractantes le 15
+oct. 2009 (RO 2009 7109).
 
 7
 
@@ -393,7 +395,7 @@ Canal de St. Andries
 Zuid-Willemsvaart de la Meuse jusqu’à ’s-Hertogenbosch
 
 E 02-02
-E 02-02-01
+E-02-02-01
 E 02-04
 
 Zeebrugge-Brugge-Deinze-Kortrijk-Lille-Bauvin
@@ -411,13 +413,14 @@ de Gent
 
 E 04
 
-Vlissingen-Antwerpen-Rupel-Bruxelles-Seneffe par Westerschelde, Boven-Zeeschelde, Rupel, le canal Bruxelles-Rupel et le
-canal Charleroi-Bruxelles
+Vlissingen-Antwerpen-Rupel-Bruxelles-Seneffe par Westerschelde, Boven-Zeeschelde, Rupel, le canal Bruxelles-Rupel et
+le canal Charleroi-Bruxelles
 
 E 05
 
-(Compiègne-Escaut)-Valenciennes-Condé-Turnai-GentDendermonde-Antwerpen-Hasselt-Genk-Liège par l’Oise, la
-liaison Seine-Nord, le Haut Escaut, Bovenschelde, le canal circulaire de Gent, Boven-Zeeschelde et le canal Albert
+[Compiègne-Escaut]-Valenciennes-Condé-TurnaiGent-Dendermonde-Antwerpen-Hasselt-Genk-Liège par l’Oise,
+la liaison Seine-Nord, le Haut Escaut, Bovenschelde, le canal
+circulaire de Gent, Boven-Zeeschelde et le canal Albert
 Peronnes-Pommerœul par le canal Nimy-Blaton-Peronnes
 Canal Bossuit-Kortrijk
 Dendre jusqu’à Aalst
@@ -433,7 +436,7 @@ Antwerpen-Liaison Escaut-Rhin
 
 E 07
 
-Le canal circulaire de Gent-Merendree-Eeklo par le canal GentOstende-(Maldegem-Zeebrugge)
+Le canal circulaire de Gent-Merendree-Eeklo par le canal GentOstende-[Maldegem-Zeebrugge]
 
 E 10
 E 10-01
@@ -446,19 +449,20 @@ E 10-04
 E 10-06
 
 Rotterdam/Europoort-Lobith par l’Oude Maas, le Merwede et le
-Waal, le Rhin (Niffer, Mulhouse, Besançon-St. Symphorien)Lyon-Marseille-Fos
+Waal, le Rhin [Niffer, Mulhouse, Besançon-St. Symphorien]Lyon-Marseille-Fos
 Canal de Wesel-Datteln, canal de Datteln-Hamm
 Canal Rhin-Herne
 Ruhr
 Neckar en aval de Plochingen
 Rhin de Niffer à Rheinfelden
-(Saône-Moselle)
+[Saône-Moselle]
 Liaison Rhône-Sète
-Rhône et canal St. Louis : Barcarain-Fos
+Rhône et canal St. Louis: Barcarain-Fos
 
 E 11-01
 
-IJmuiden-Tiel par le canal de la mer du Nord et le canal Amsterdam-Rhin
+Ijmuiden-Tiel par le canal de la mer du Nord et le canal
+Amsterdam-Rhin
 Zaan
 
 E 11
@@ -489,7 +493,7 @@ E 12-02
 E 12-04
 
 Heumen-Nijmegen-Arnhem-Zwolle-la mer des Wadden par le
-canal Meuse-Waal, le Waal, le Nederrijn, l’IJssel et l’IJsselmeer
+canal Meuse-Waal, le Waal, le Nederrijn, l’Ijssel et l’Ijsselmeer
 Zwolle-Meppel par Zwarte Water et Meppeldiep
 Ketelmeer-Zwartsluis par Ramsdiep
 
@@ -497,7 +501,8 @@ E 12
 
 E 13
 
-Mer du Nord-Emden-Dortmund par Ems et le canal DortmundEms
+Mer du Nord-Emden-Dortmund par Ems et le canal
+Dortmund-Ems
 
 E 14
 
@@ -507,7 +512,7 @@ E 15
 
 E 15-01
 
-Amsterdam-Lemmer-Groningen-Delfzijl-Emden-DörpenOldenburg-Elsfleth par l’IJsselmeer, le Prinses Margariet Kanaal,
+Amsterdam-Lemmer-Groningen-Delfzijl-Emden-DörpenOldenburg-Elsfleth par l’Ijsselmeer, le Prinses Margariet Kanaal,
 le Van Starkenborgh Kanaal, l’Eemskanaal, Ems, le canal Dortmund-Ems, le Küstenkanal et Hunte
 Canal van Harinxma de Fonejacht à Harlingen
 
@@ -515,11 +520,10 @@ E 20-02
 E 20-04
 E 20-06
 
-L’Elbe de la mer du Nord par Hamburg, Magdeburg,
-Usti-nad-Labem, Melnik et Pardubice-(liaison Elbe-Danube)
+L’Elbe de la mer du Nord par Hamburg, Magdeburg, Ústí-nad-Labem, Mělník et Pardubice-[liaison Elbe-Danube]
 Canal latéral de l’Elbe
-Saale jusqu’à Leipzig
-Vltava: Melnik-Praha-Slapy
+Saale jusqu’à Bad Duerrenberg
+Vltava: Mělník-Praha-Slapy
 
 E 20
 
@@ -530,7 +534,7 @@ Trave de la mer Baltique à l’Elbe par le canal Elbe-Lübeck
 E 30
 
 Swinoujscie-Szczecin-Oder de Szczecin à Kozle par Wroclaw
-(liaison Oder-Danube)
+[liaison Oder-Danube]
 Canal de Gliwice
 
 E 30-01
@@ -541,7 +545,7 @@ Friedrichsthaler
 
 E 40
 
-(Vistule de Gdansk à Warszawa-Brest)-Pinsk-Dnipro jusqu’à
+[Vistule de Gdansk à Warszawa-Brest]-Pinsk-Dnipro jusqu’à
 Kherson par Kyiv
 Desna de l’embouchure à Chernihiv
 Pivdenny Bouh jusqu’à Mykolaïv
@@ -554,15 +558,15 @@ Klaipeda-baie de Kurshskiy-Nemunas-Kaunas
 
 E 50
 
-Sankt-Peterburg, par la voie navigable Volga-Baltique jusqu’à
+Saint-Pétersbourg, par la voie navigable Volga-Baltique jusqu’à
 Vytegra-Rybinsk-Volga de Rybinsk à Astrakhan par Nijni Novgorod, Kazan et Volgograd
-Kama de son embouchure à Solikamsk
 Rybinsk-Moscou
 Volga de Dubna à Tver
+Kama de son embouchure à Solikamsk
 
-E 50-01
 E 50-02
 E 50-02-02
+E 50-01
 
 9
 
@@ -587,22 +591,37 @@ E 60-04
 E 60-06
 E 60-08
 E 60-01
+E 60-01-01
+E 60-01-03
+E 60-01-05
+E 60-01-07
+E 60-01-09
+E 60-01-11
+E 60-01-13
+E 60-01-15
+E 60-01-17
+E 60-01-19
+E 60-01-21
 E 60-03
+E 60-03-02
+E 60-03-04
+E 60-03-06
+E 60-03-08
 E 60-10
 E 60-12
 E 60-05
 E 60-07
 E 60-09
 E 60-14
-E 60-11
-E 60-11-02
+
+10
 
 3
 
 Parcours côtier à partir de Gibraltar vers le nord suivant le littoral
 du Portugal, de l’Espagne, de la France, de la Belgique, des PaysBas et de l’Allemagne, par le canal de Kiel, suivant le littoral de
 l’Allemagne, de la Pologne, de la Lituanie, de l’Estonie et de la
-Russie jusqu’à Sankt-Peterburg-voie navigable Volga-Baltique,
+Russie jusqu’à Saint-Pétersbourg-voie navigable Volga-Baltique,
 canal mer Blanche-mer Baltique, suivant le littoral de la mer
 Blanche jusqu’à Arkhangelsk, ainsi que les voies navigables
 accessibles uniquement par cet itinéraire
@@ -612,49 +631,32 @@ Gironde et la Garonne jusqu’à Castets-en-Dorthe
 Loire jusqu’à Nantes
 Parcours côtier suivant le littoral occidental du Royaume-Uni
 jusqu’à Liverpool y compris le canal Manchester-Liverpool
-Parcours côtier suivant le littoral oriental du Royaume-Uni, y
-compris le Humber
+Fleuve Medway/Swale jusqu’à Ridham
+Fleuve Medway jusqu’à Rochester
+Fleuve Thames jusqu’à Hammersmith Bridge
+Fleuve Colne jusqu’à Rowhedge
+Fleuve Stour (Suffolk) jusqu’à Mistley
+Fleuve Orwell jusqu’à Ipswich
+Fleuve Great Ouse jusqu’à Kings Lyn
+Fleuve Nene jusqu’à Bevis Hill (nr Wisbech)
+Fleuve Welland jusqu’à Fossdyke Bridge
+Fleuve Witham jusqu’à Boston (the Haven)
+Fleuve Trent jusqu’à Gainsborough
+Parcours côtier suivant le littoral oriental du Royaume-Uni,
+y compris le Humber
+Fleuve Tay jusqu’à Perth
+Fleuve Forth jusqu’à Grangemouth
+Fleuve Tyne jusqu’à Newcastle
+Fleuve Tees jusqu’à Middlesbrough
 Du parcours côtier à la mer des Wadden jusqu’à Harlingen
 Du parcours côtier jusqu’à Ems-Dollard
-Parcours côtier suivant le littoral occidental du Danemark et de la
-Norvège
+Parcours côtier suivant le littoral occidental du Danemark et
+de la Norvège
 Parcours côtier suivant le littoral occidental de la Suède jusqu’au
 fleuve Göta
-Parcours côtier suivant le littoral oriental de la Suède y compris le
-lac Mälaren
+Parcours côtier suivant le littoral oriental de la Suède y compris
+le lac Mälaren
 Stralsund-Peenemünde-Wolgast-Szczecin
-Parcours côtier jusqu’à la Finlande, puis jusqu’à SavonlinnaIisalmi par le canal de Saimaa
-De la branche E 60-11 jusqu’à Joensuu-Nurmes
-
-E 61
-
-Peena en aval de Anklam
-
-E 70
-
-D’Europoort/Rotterdam à Arnhem par le Lek et BenedenrijnZutphen-Enschede-(canal Twente-Mittelland)-BergeshövedeMinden-Magdeburg-Berlin-Hohensaaten-Kostrzyn-BydgoszczElblag-Zalew Wislany-Kaliningrad-Pregola, Dayma, baie de
-Kurshskiy-Klaipeda
-Ijssel hollandaise de Krimpen à Gouda
-Zijkanaal jusqu’à Almelo
-Branche du Mittellandkanal jusqu’à Osnabrück
-Branche du Mittellandkanal jusqu’à Hanovre-Linden
-Branche du Mittellandkanal jusqu’à Hildesheim
-Branche du Mittellandkanal jusqu’à Salzgitter
-Canal de la Havel
-Spree
-Canal Berlin-Spandau
-
-E 70-01
-E 70-03
-E 70-02
-E 70-04
-E 70-06
-E 70-08
-E 70-05
-E 70-10
-E 70-12
-
-10
 
 Grandes voies navigables d'importance internationale - Ac. européen
 
@@ -672,11 +674,46 @@ bles principales
 
 3
 
+E 60-11
+
+Parcours côtier jusqu’à la Finlande, puis jusqu’à SavonlinnaIisalmi par le canal de Saimaa
+De la branche E 60-11 jusqu’à Joensuu-Nurmes
+
+E 60-11-02
+E 61
+
+Peena en aval de Anklam
+
+E 70
+
+E 70-01
+E 70-03
+E 70-02
+E 70-04
+E 70-06
+E 70-08
+E 70-05
+E 70-10
+E 70-12
+
+D’Europoort/Rotterdam à Arnhem par le Lek et BenedenrijnZutphen-Enschede-[canal Twente-Mittelland]-BergeshövedeMinden-Magdeburg-Berlin-Hohensaaten-Kostrzyn-BydgoszczElblag-Zalew Wiślany -Kaliningrad-Pregola, Dayma, baie de
+Kurshskiy-Klaipeda
+Ijssel hollandaise de Krimpen à Gouda
+Zijkanaal jusqu’à Almelo
+Branche du Mittellandkanal jusqu’à Osnabrück
+Branche du Mittellandkanal jusqu’à Hanovre-Linden
+Branche du Mittellandkanal jusqu’à Hildesheim
+Branche du Mittellandkanal jusqu’à Salzgitter
+Canal de la Havel
+Spree
+Canal Berlin-Spandau
+
 E 71-02
 E 71-04
 E 71-06
 
-Canal de Teltow, canal de liaison Britzer et voie navigable OderSpree
+Canal de Teltow, canal de liaison Britzer et voie navigable
+Oder-Spree
 Potsdamer Havel
 Canal de Teltow, section orientale
 Voie navigable Dahme en aval de Königs Wusterhausen
@@ -693,19 +730,16 @@ E 80-03
 E 80-05
 E 80-14
 E 80-14-01
-E 80-07
-E 80-09
-E 80-16
 
 Le Havre-Conflans par le Canal du Havre à Tancarville, Seine et
-Oise-(Compiègne-Toul), Moselle jusqu’à Coblence, Rhin jusqu’à
+Oise-[Compiègne-Toul], Moselle jusqu’à Coblence, Rhin jusqu’à
 Mainz, Main jusqu’à Bamberg, canal Main-Danube, Danube de
 Kelheim à Sulina
 Seine de Tancarville jusqu’à l’estuaire
 Seine de Conflans à Nogent
 Sarre jusqu’à Saarbrücken
 Drava jusqu’à Osijek
-(Canal Danube-Sava de Vucovar à Samac)
+[Canal Danube-Sava de Vucovar à Samac]
 Tisza jusqu’à Szeged
 Bega jusqu’à Timisoara
 Sava jusqu’à Sisak
@@ -713,34 +747,10 @@ Olt jusqu’à Slatina
 Canal Danube-Bucuresti
 Canal Danube-mer Noire
 Canal Poarta Alba-Navodari
-Prut jusqu’à Ungheni
-Bras Danube-Kilia
-Bras Danube-Saint-Georges
 
 E 71
 
 E 80
-
-E 81
-
-Vah de son embouchure jusqu’à Zilina et (liaison Vah-Oder)
-
-E 90
-
-Parcours côtier à partir de Gibraltar vers le sud suivant le littoral
-de l’Espagne, de la France, de l’Italie, de la Grèce, de la Turquie,
-de la Bulgarie, de la Roumanie et de l’Ukraine, suivant le littoral
-méridional de la Crimée jusqu’à la mer d’Azov, par le Don jusqu’à Rostov-Kalach-Volgograd-Astrakhan, ainsi que les voies
-navigables accessibles uniquement par cet itinéraire
-Parcours côtier dans l’Adriatique jusqu’à Trieste
-Parcours côtier dans la mer Noire
-Dnestr de Belgorod Dnestrovskiy à Bender
-Parcours côtier dans la mer Caspienne
-
-E 90-01
-E 90-02
-E 90-03
-E 90-05
 
 11
 
@@ -758,30 +768,59 @@ bles principales
 
 2
 
+3
+
+E 80-07
+E 80-09
+E 80-16
+
+Prut jusqu’à Ungheni
+Bras Danube-Kilia
+Bras Danube-Saint-Georges
+
+E 81
+
+Váh de son embouchure jusqu’à Žilina et [liaison Váh-Oder]
+
+E 90
+
+Parcours côtier à partir de Gibraltar vers le sud suivant le littoral
+de l’Espagne, de la France, de l’Italie, de la Grèce, de la Turquie,
+de la Bulgarie, de la Roumanie et de l’Ukraine, suivant le littoral
+méridional de la Crimée jusqu’à la mer d’Azov, par le Don jusqu’à Rostov-Kalach-Volgograd-Astrakhan, ainsi que les voies
+navigables accessibles uniquement par cet itinéraire
+Parcours côtier dans l’Adriatique jusqu’à Trieste
+Parcours côtier dans la mer Noire
+Dnestr de Belgorod Dnestrovskiy à Bender
+Parcours côtier dans la mer Caspienne
+
+E 90-01
+E 90-02
+E 90-03
+E 90-05
 E 91
-E 91-02
-E 91-04
-E 91-06
-E 91-01
-E 91-08
-E 91-03
+91-02
+91-04
+91-06
+91-01
+91-08
+91-03
 *
 
 12
 
-3
-
-(Canal Milano-Pô), Pô de Cremona à Volta Grimana, le canal PôBrondolo et la voie latérale de Veneta jusqu’à Monfalcone-Trieste
+[Canal Milano-Pô], Pô de Cremona à Volta Grimana, le canal
+Pô-Brondolo et la voie latérale de Veneta jusqu’à MonfalconeTrieste
 Pô de Conca di Cremona à Casale Monferrato
 Voie navigable de Ferrara à Porto Garibaldi
 Pô Grande de Volta Grimana à son embouchure
 Mantova-Volta Grimana par la voie navigable Fissero-TartaroCanalbianco
 Pô di Levante du Canal Pô-Brondolo jusqu’à la mer Adriatique
-(Canal Padova-Venezia)
+[Canal Padova-Venezia]
 
 Les portions de voies navigables E qui n’existent pas actuellement mais qui figurent dans
 des plans appropriés de développement des infrastructures sont indiquées entre crochets
-(…).
+[…].
 
 Grandes voies navigables d'importance internationale - Ac. européen
 
@@ -792,8 +831,9 @@ Ports de navigation intérieure d’importance internationale
 Numérotation des ports de navigation intérieure d’importance internationale
 A chaque port de navigation intérieure d’importance internationale (port E) est
 attribué un numéro composé du numéro de la voie navigable sur laquelle il se situe,
-suivi d’un tiret et d’un numéro à deux chiffres désignant le port sur cette voie navigable et allant en augmentant d’ouest en est et du nord au sud, l’ensemble du numéro étant précédé de la lettre «P». Les ports privés appartenant à des entreprises sont
-indiqués par un astérisque (*).
+suivi d’un tiret et d’un numéro à deux chiffres désignant le port sur cette voie navigable et allant en augmentant d’ouest en est et du nord au sud, l’ensemble du
+numéro étant précédé de la lettre «P». Les ports privés appartenant à des entreprises
+sont indiqués par un astérisque (*).
 Liste des ports de navigation intérieure d’importance internationale
 P 01-01
 P 01-02
@@ -824,7 +864,7 @@ P 03-04
 P 04-01
 7
 
-Dunkerque (canal Dunkerque-Valencienne, 20,5 km)
+Dunkerque (canal Dunkerque-Valenciennes, 20,5 km)
 Charleroi (Sambre, 38,8 km)
 Namur (Meuse, 46,3 km)
 Liège (Meuse, 113,7 km)
@@ -852,9 +892,10 @@ Zelzate (canal Terneuzen-Gent, 19,6 km)
 Gent (canal Terneuzen-Gent, 4,6 km)
 Vlissingen (Westerschelde)
 
-Amendée à la 49ème session du Groupe de travail des transports par voie navigable de la
-Commission économique pour l’Europe des Nations Unies, tenue à Genève du 18 au
-20 octobre 2005, avec effet pour les Parties contractantes au 29 novembre 2006.
+Amendée lors de la 52e session du Groupe de travail des transports par voie navigable de
+la Commission économique pour l’Europe des Nations Unies, tenue à Genève du 13 au 15
+oct. 2008. Les amendements sont entrés en vigueur pour les Parties contractantes le 15
+oct. 2009 (RO 2009 7109).
 
 13
 
@@ -910,7 +951,7 @@ Navigation
 
 Beveren (Beneden Zeeschelde, 22,9 km)
 Ruisbroek (canal Charleroi-Bruxelles, 58,8 km)
-Willebroek (Canal Bruxelles-Schelde, 61,3 km)*
+Willebroek (canal Bruxelles-Schelde, 61,3 km)*
 Grimbergen (canal Bruxelles-Rupel, 12,2 km)
 Bruxelles (canal Bruxelles-Rupel, 62,0 km)
 Avelgem (Bovenschelde, 35,7 km)
@@ -1012,9 +1053,9 @@ Colmar-Neuf Brisach (Rhin, 225,8 km)
 Mulhouse-Ottmarsheim (Grand Canal d’Alsace, 21,0 km)
 Fort Louis Stattmatten (Grand Canal d’Alsace, 322,0 km)
 Ile Napoléon (canal Rhône-Rhin, 37,6 km)
-Mulhouse (canal Rhône-Rhin, 31,0 km)
-Aproport (Chalon, Mâcon, Villefranche-sur-Saône) (Saône, 230,0 km,
-296,0 km et 335,0 km, respectivement)
+Aproport (Chalon, Mâcon, Villefranche-sur-Saône)
+(Saône, 230,0 km, 296,0 km et 335,0 km, respectivement)
+Pagny (Saône)
 Lyon (Saône, 375,0 km)
 Marseille-Fos (canal Marseille-Rhône, 0,0 km)
 Rhein-Lippe-Hafen* (Wesel-Datteln-Kanal, 1,0 km)
@@ -1034,10 +1075,11 @@ Heilbronn (Neckar, 110,0 km)
 Stuttgart (Neckar, 186,0 km)
 Plochingen (Neckar, 200,0 km)
 Huningue (Rhin, 168,4 km)
-Rheinhäfen beider Basel (Rhin, 159,38–169,95 km)
+Ports Rhénans Suisses (Schweizerische Rheinhäfen)
+(Rhin, 159,38–169,95 km)
 Sète (canal Rhône-Sète, 96,0 km)
 Fos (Baie de Fos, partie maritime)
-IJmond (Noordzeekanaal, 4,7 km)
+Ijmond (Noordzeekanaal, 4,7 km)
 Zaanstad (Zaan, 1,4 km)
 Amsterdam (Noordzeekanaal, 20,6 km)
 Utrecht (Amsterdam-Rijnkanaal, 35,0 km)
@@ -1097,7 +1139,7 @@ Navigation
 
 Nijmegen (Waal, 884,6 km)
 Arnhem (Nederrijn, 885,8 km)
-Zwolle (IJssel, 980,7 km)
+Zwolle (Ijssel, 980,7 km)
 Meppel (Meppelerdiep, 10,5 km)
 Emslet* (Dortmund-Ems-Kanal, 151,0 km)
 Münster (Dortmund-Ems-Kanal, 68,0 km)
@@ -1106,7 +1148,7 @@ Bremerhaven (Weser, 66,0–68,0 km)
 Nordenham (Weser, 54,0–64,0 km)
 Brake (Weser, 41,0 km)
 Bremen (Weser, 4,0–8,0 km)
-Lelystad (IJsselmeer)
+Lelystad (Ijsselmeer)
 Lemmer (Prinses Margarietkanaal, 90,5 km)
 Groningen (Starkenborghkanaal, 7,0 km)
 Emden (Ems, 41,0 km)
@@ -1114,26 +1156,26 @@ Leer (Ems, 14,0 km)
 Oldenburg* (Hunte, 0,0–5,0 km)
 Leenwarden (Haringsmakanaal, 23,7 km)
 Cuxhaven (Elbe, 724,0 km)
-Brunsbüttel (Elbehafen, 693,0 km)1)
-Bützfleet* (Elbe, 668,0 km)1)
-Hamburg (Elbe, 618,0–639,0 km)1)
-Lauenburg (Elbe, 568,0 km)1)
-Tangermünde (Elbe, 388,0 km)1)
-Kieswerk Rogätz* (Elbe, 354,0 km)1)
-Magdeburger Häfen (Elbe, 330,0 et 333,0 km)1)
-Schönebeck (Elbe, 315,0 km)1)
-Aken (Elbe, 277,0 km)1)
-Torgau (Elbe, 154,0 km)1)
-Kieswerk Mühlberg* (Elbe, 125,0 km)1)
-Riesa (Elbe, 109,0 km)1)
-Dresden (Elbe, 57 et 61 km)1)
-Decín (Elbe, 98,2 et 94,2 km)1)
-Ústí nad Labem (Elbe, 75,3 et 72,5 km)1)
-Melník (Elbe, 3,0 km)1)
+Brunsbüttel (Elbehafen, 693,0 km)1
+Bützfleet* (Elbe, 668,0 km)1
+Hamburg (Elbe, 618,0–639,0 km)1
+Lauenburg (Elbe, 568,0 km)1
+Tangermünde (Elbe, 388,0 km)1
+Kieswerk Rogätz* (Elbe, 354,0 km)1
+Magdeburger Häfen (Elbe, 330,0 et 333,0 km)1
+Schönebeck (Elbe, 315,0 km)1
+Aken (Elbe, 277,0 km)1
+Torgau (Elbe, 154,0 km)1
+Kieswerk Mühlberg* (Elbe, 125,0 km)1
+Riesa (Elbe, 109,0 km)1
+Dresden (Elbe, 57 et 61 km)1
+Děčín (Elbe, 98,2 et 94,2 km)1
+Ústí nad Labem (Elbe, 75,3 et 72,5 km)1
+Mělník (Elbe, 3,0 km)1
 Halle-Trotha (Saale, 86,0 km)
 Praha (Vltava, 46,5 et 55,5 km)
 Lübeck (Trave, 2,0–8,0 km)
-Swinoujscie (mer Baltique-embouchure de l’Oder)
+Swinoujscie (mer Baltique embouchure de l’Oder)
 Szczecin (Oder, 741,0 km)
 Kostrzyn (Oder, 617,0 km)
 Wroclaw (Oder, 255,0 km)
@@ -1147,7 +1189,6 @@ P 40-02
 P 40-03
 P 40-04
 P 40-04bis
-P 40-04ter
 P 40-05
 P 40-06
 P 40-07
@@ -1161,7 +1202,7 @@ P 40-12
 P 40-01-01
 P 40-02-01
 P 40-02-02
-P 40-02-03
+P-40-02-03
 P 41-01
 P 41-02
 P 41-03
@@ -1183,13 +1224,13 @@ P 50-02-02
 P 50-02-03
 P 50-02-02-01
 P 50-01-01
+P 60-01
 
 0.747.207
 
 Gliwice (canal Gliwicki, 41,0 km)
 Gdansk (mer Baltique, embouchure de la Vistule)
 Bydgoszcz (Vistule, 772,3 km et Brda, 2,0 km)
-Warszawa (Vistule, 520,0 km et canal Zeran, 2,0 km)
 Brest (Mukhovets, 1,5 km)
 Pinsk (Pina, 12,0 km)
 Mozyr (Pripyat, 185,0 km)
@@ -1205,30 +1246,31 @@ Zaporijia (Dnipro, 308,0 km)
 Nova Kakhovka (Dnipro, 96,0 km)
 Kherson (Dnipro, 28,0 km)
 Chernihiv (Desna, 194,5 km)
-Port fluvial du Mykolaev (Pivdenny Buh, 40,0 km)
-Port maritime de Mykolaev (Pivdenny Buh, 35,0 km)
-Dnipro-Buhskiy (Pivdenny Buh, 16,0 km)
-Klaipeda, port fluvial (baie de Kurshskiy)
-Neringa (baie de Kurshskiy)
-Jurbarkas (Nemunas, 126,0 km)
+Port fluvial du Mykolaïv (Pivdenny Bouh, 40,0 km)
+Port maritime de Mykolaïv (Pivdenny Bouh, 35,0 km)
+Dnipro-Buhskiy (Pivdenny Bouh, 16,0 km)
+Klaipeda, port maritime (baie de Kurshskiy)
+Nida (baie de Kurshskiy, 42,7 km)2
+Uostadvaris (Nemunas, 61,3 km)2
 Kaunas (Nemunas, 219,0 km)
-Saint-Pétersbourg, port maritime (Neva, 1397,0 km)2)
-Saint-Pétersbourg, port fluvial (Neva, 1385,0 km)2)
-Podporozhie (voie navigable Volga-Baltique, 1045,0 km)2)
-Cherepovets (voie navigable Volga-Baltique, 540,0 km)2)
-Yaroslavl (Volga, 520,0 km)2)
-Nizhniy Novgorod (Volga, 907,0 km)2)
-Kazan (Volga, 1313 km)2)
-Ulianovsk (Volga, 1541,0 km)2)
-Samara (Volga, 1746,0 km)2)
-Saratov (Volga, 2175,0 km)2)
-Volgograd (Volga, 2560,0 km)2)
-Astrakhan (Volga, 3051,0 km)2)
-Port Nord de Moskva, (Kanal imeni Moskvy, 42,0 km)2)
-Port Ouest de Moskva, (Kanal imeni Moskvy, 32,0 km)2)
-Port Sud de Moskva, (Kanal imeni Moskvy, 0,0 km)2)
-Tver (Volga, 279,0 km)2)
-Perm (Kama, 2269,0 km)2)
+Saint-Pétersbourg, port maritime (Neva, 1397,0 km)3
+Saint-Pétersbourg, port fluvial (Neva, 1385,0 km)3
+Podporozhie (voie navigable Volga-Baltique, 1045,0 km)3
+Cherepovets (voie navigable Volga-Baltique, 540,0 km)3
+Yaroslavl (Volga, 520,0 km)3
+Nizhniy Novgorod (Volga, 907,0 km)3
+Kazan (Volga, 1313 km)3
+Ulianovsk (Volga, 1541,0 km)3
+Samara (Volga, 1746,0 km)3
+Saratov (Volga, 2175,0 km)3
+Volgograd (Volga, 2560,0 km)3
+Astrakhan (Volga, 3051,0 km)3
+Port Nord de Moskva, (Kanal imeni Moskvy, 42,0 km)3
+Port Ouest de Moskva, (Kanal imeni Moskvy, 32,0 km)3
+Port Sud de Moskva, (Kanal imeni Moskvy, 0,0 km)3
+Tver (Volga, 279,0 km)3
+Perm (Kama, 2269,0 km)3
+Scheveningen (mer du Nord)
 
 17
 
@@ -1236,7 +1278,6 @@ Perm (Kama, 2269,0 km)2)
 
 Navigation
 
-P 60-01
 P 60-02
 P 60-03
 P 60-04
@@ -1267,7 +1308,6 @@ P 60-11-05
 P 60-11-06
 P 60-11-07
 
-Scheveningen (mer du Nord)
 Den Helder (mer du Nord)
 Brunsbüttel (canal de Kiel, 2,0–5,0 km)
 Rendsburg (canal de Kiel, 62,0 km)
@@ -1279,7 +1319,7 @@ Stralsund
 Greifswald
 Sventoji (mer Baltique)
 Vyborg (baie de Vyborg)
-Petrozavodsk (lac Onega, 1009,0 km) 2/
+Petrozavodsk (lac Onega, 1009,0 km)3
 Arkhangelsk, port maritime (embouchure de la Severnaja Dvina)
 Arkhangelsk, port fluvial (embouchure de la Severnaja Dvina)
 Sevilla (Guadalquivir, 80,0 km)
@@ -1311,6 +1351,7 @@ Minden (Mittellandkanal, 100,0–104,0 km)
 Hannover (Mittellandkanal, 155,0–159,0 km)
 Mehrum* (Mittellandkanal, 194,0 km)
 Braunschweig (Mittellandkanal, 220,0 km)
+Braunschweig/Thune* (Mittellandkanal, 223,0 km)
 
 P 60-11-08
 P 60-11-09
@@ -1324,12 +1365,12 @@ P 70-04
 P 70-05
 P 70-06
 P 70-07
+P 70-08
 
 18
 
 Grandes voies navigables d'importance internationale - Ac. européen
 
-P 70-08
 P 70-09
 P 70-10
 P 70-11
@@ -1371,20 +1412,20 @@ P 80-07
 P 80-08
 P 80-09
 P 80-10
+P 80-11
 
 0.747.207
 
-Braunschweig/Thune* (Mittellandkanal, 223,0 km)
 Haldensleben (Mittellandkanal, 301,0 km)
 Niegripp* (Elbe-Havel-Kanal, 330,0 km)
 Brandenburg* (Voie navigable Untere Havel, 60,0 km)
 Brandenburg (Voie navigable Untere Havel, 57,0 km)
 Deponie Deetz* (Voie navigable Untere Havel, 40,0 km)
 Spandau, port Sud (Voie navigable Untere Havel, 2,0 km)
-Elblag (Zalew Wislany)
+Elblag (Zalew Wiślany)
 Kaliningrad, port maritime (Pregola, 8,0 km)
 Kaliningrad, port fluvial (Pregola, 9,0 km)
-Gouda (Hollandsche IJssel, 1,4 km)
+Gouda (Hollandsche Ijssel, 1,4 km)
 Hengelo (Twentekanaal, 45,1 km)
 Almelo (Zijkanaal, 17,6 km)
 Osnabrück (Stichkanal, 13,0 km)
@@ -1398,7 +1439,7 @@ Centrale électrique de Charlottenburg* (Spree, 8,0 km)
 Port Ouest de Berlin (Westhafenkanal, 3,0 km)
 Port Est de Berlin (Spree, 21,0 km)
 Centrale thermique de Klingenberg (Spree, 25,0 km)
-Centrale électrique de Moabit* (Berlin-Spandauer Schiffahrtskanal,
+Centrale électrique de Moabit* (Berlin-Spandauer Schifffahrtskanal,
 9,0 km)
 Terminal marchandises du Teltowkanal* (Teltowkanal, 31,0–34,0 km)
 Terminal marchandises d’Oberschöneweide (Voie navigable Spree-Oder,
@@ -1418,12 +1459,12 @@ Thionville-Illange (Moselle, 271,9–270,1 km)
 Mertert (Moselle, 208,0 km)
 Trier (Moselle, 184,0 km)
 Bingen (Rhin, 527,0 km)
+Wiesbaden (Rhin, 500,0 km)
 
 19
 
 0.747.207
 
-P 80-11
 P 80-12
 P 80-13
 P 80-14
@@ -1466,12 +1507,12 @@ P 80-47ter
 P 80-48
 P 80-48bis
 P 80-49
+P 80-50
 
 20
 
 Navigation
 
-Wiesbaden (Rhin, 500,0 km)
 Mainz (Rhin, 500,0 km)
 Flörsheim* (Main, 9,0 km)
 Raunheim* (Main, 14,0 km)
@@ -1486,7 +1527,7 @@ Stockstadt (Main, 82,0 km)
 Aschaffenburg (Main, 83,0 km)
 Triefenstein* (Main, 173,0 km)
 Karlstadt* (Main, 227,0 km)
-Würzburg (Main, 246,0-251,0 km)
+Würzburg (Main, 246,0–251,0 km)
 Schweinfurt (Main, 330,0 km)
 Bamberg (Main-Donau-Kanal, 3,0 km)
 Erlangen (Main-Donau-Kanal, 46,0 km)
@@ -1501,7 +1542,7 @@ Wien (Danube, 1916,8–1920,2 km)
 Bratislava (Danube, 1867,0 km)
 Györ-Gönyu (Danube, 1807,0 km)
 Komarno (Danube, 1767,1 km)
-Šturovo (Danube, 1722,0 km)
+Štúrovo (Danube, 1722,0 km)
 Budapest (Danube, 1640,0 km)
 Szàzhalombatta (Danube, 1618,7 km)
 Dunaujvaros (Danube, 1579,0 km)
@@ -1514,10 +1555,10 @@ Novi Sad (Danube, 1253,5 km)
 Beograd (Danube, 1170,0 km)
 Pančevo (Danube, 1152,8 km)
 Smederevo (Danube, 1116,3 km)
+Orsova (Danube, 954,0 km)
 
 Grandes voies navigables d'importance internationale - Ac. européen
 
-P 80-50
 P 80-51
 P 80-52
 P 80-53
@@ -1527,20 +1568,20 @@ P 80-56
 P 80-57
 P 80-58
 P 80-59
+P 80-59bis
 P 80-60
 P 80-61
 P 80-62
 P 80-63
 P 80-64
+P 80-01-02
 P 80-04-01
 
 P 80-06-01
 P 80-08-01
 P 80-01-01
-P 80-01-02
 P 80-14-01
 P 80-14-02
-P 80-14-03
 P 80-09-01
 P 80-09-02
 P 80-09-03
@@ -1554,10 +1595,10 @@ P 81-07
 P 81-08
 P 81-09
 P 81-10
+P 81-11
 
 0.747.207
 
-Orsova (Danube, 954,0 km)
 Turnu Severin (Danube, 931,0 km)
 Prahovo (Danube, 861,0 km)
 Lom (Danube, 743,0 km)
@@ -1567,48 +1608,48 @@ Roussé (Danube, 495,0 km)
 Giurgiu (Danube, 493,0 km)
 Oltenitza (Danube, 430,0 km)
 Calarasi (Danube, 370,5 km)
-Braila (Danube, 172,0–168,5 km)
-Galati (Danube, 157,0–145,4 km)
-Giurgiulesti (Danube, 133,0 km)
+Cernavoda (canal Danube mer Noire, 0,0 km)
+Braila (Danube, 168,5–172,0 km)
+Galati (Danube, 76,0 Mm–160,0 Mm)
+Giurgiulesti (Danube, 133,0 km)4
 Réni (Danube, 128,0 km)
-Tulcea (Danube, 73,5–70,0 km)
+Tulcea (Danube, 34,0 Mm–42,0 Mm)
+Senta (Tisza, 122,0 km)
 Port autonome de Paris:
 Gennevilliers (Seine, 194,7 km);
 Bonneuil-Vigneux (Seine, 169,7 km);
 Evry (Seine, 137,8 km);
 Melun (Seine, 110,0 km);
 Limay-Porcheville (Seine,109,0 km);
-Montereau (Seine, 67,4 km)
+Montereau (Seine, 67,4 km);
 Nanterre (Seine, 39,4 km);
 Bruyères-sur-Oise (Oise, 96,9 km);
 St. Ouen-l’Aumône (Oise, 119,2 km);
-Lagny (Marne, 149,8 km).
+Lagny (Marne, 149,8 km)
 Dillingen (Sarre, 59,0 km)
 Osijek (Drava, 14,0 km)
 Szeged (Tisza, 170,0 km)
-Senta (Tisza, 122,0 km)
-Cernavoda (canal Danube-mer Noire, 00,0 km)
 Medgidia (canal Danube-mer Noire, 27,5 km)
 Constanta (canal Danube-mer Noire, 64,0 km)
 Ismaïl (bras Danube-Kilia, 93,0 km)
 Kilia (bras Danube-Kilia, 47,0 km)
 Oust-Dunaïsk (bras Danube-Kilia, 1,0 km)
-Komarno (Vah, 0,0 km)
-Sala (Vah, 54,4–54,8 km)
-Sered (Vah, 73,8–74,3 km)
-Hlohovec (Vah, 124,4–124,7 km)
-Piestany (Vah, 124,4–127,7 km)
-Nove mesto nad Vahom (Vah, 137,4–137,7 km)
-Trencin (Vah, 158,5–159,0 km)
-Dubnica (Vah, 168,1–168,5 km)
-Puchov (Vah, 192,9–193,4 km)
-Povazska Bystrica (Vah, 210,8–211,2 km)
+Komárno (Váh, 0,0 km)
+Šaľa (Váh, 54,4–54,8 km)
+Sereď (Váh, 73,8–74,3 km)
+Hlohovec (Váh, 124,4–124,7 km)
+Piešťany (Váh, 124,4–127,7 km)
+Nové mesto nad Váhom (Váh, 137,4–137,7 km)
+Trenčín (Váh, 158,5–159,0 km)
+Dubnica (Váh, 168,1–168,5 km)
+Púchov (Váh, 192,9–193,4 km)
+Považská Bystrica (Váh, 210,8–211,2 km)
+Žilina (Váh, 242,0–243,0 km)
 
 21
 
 0.747.207
 
-P 81-11
 P 81-12
 P 90-01
 P 90-02
@@ -1639,30 +1680,30 @@ P 91-01-02
 P 91-01-03
 P 91-01-04
 P 91-01-05
-1)
+1
 
-2)
-3)
-4)
+2
+3
+4
+5
 
 22
 
 Navigation
 
-Zilina (Vah, 242,0–243,0 km)
-Cadca (liaison Vah – Oder, … km)3)
+Čadca (liaison Váh – Oder, … km)4
 Taganrog (baie de Taganrog)
 Eysk (baie de Taganrog)
-Azov (Don, 3168,0 km)2)
-Rostov (Don, 3134,0 km)2)
-Oust-Donetsk (Don, 2997,0 km)2)
+Azov (Don, 3168,0 km)3
+Rostov (Don, 3134,0 km)3
+Oust-Donetsk (Don, 2997,0 km)3
 Belgorod Dnestrovskiy (embouchure du Dnestr)
 Bender (Nistru, 228,0 km)
-Terminal de Milano (canal Milano-Pô, 0,0 km)
-Lodi (canal Milano-Pô, 20,0 km du Terminal de Milano)4)
+Terminal de Milano (canal Milano-Pô, 0,0 km)5
+Lodi (canal Milano-Pô, 20,0 km du Terminal de Milano)5
 Pizzighettone (canal Milano-Pô, 40,0 km du Terminal de Milano)
 Cremona (Pô, 55,0 km du Terminal de Milano)
-Emilia Centrale (Pô, 145,0 km du Terminal de Milano)4)
+Emilia Centrale (Pô, 145,0 km du Terminal de Milano)5
 Ferrara (Pô, 200,0 km du Terminal de Milano)
 Adria (voie latérale de Veneta, 265,0 km du Terminal de Milano)
 Chioggia (voie latérale de Veneta, 285,0 km du Terminal de Milano)
@@ -1676,17 +1717,19 @@ Casale Monferrato (Pô, 183,0 km de Conca di Cremona)
 Garibaldi (voie navigable de Ferrara, 80,0 km de Ferrara)
 Porto Tolle (Pô Grande, 260,0 km du Terminal de Milano)
 Mantova (voie navigable Fissero-Tartaro-Canalbianco, 0,0 km)
-Ostiglia (voie navigable Fissero-Tartaro-Canalbianco, 30,0 km)4)
-Legnago (voie navigable Fissero-Tartaro-Canalbianco, 65,0 km)4)
-Rovigo (voie navigable Fissero-Tartaro-Canalbianco, 140,0 km)4)
+Ostiglia (voie navigable Fissero-Tartaro-Canalbianco, 30,0 km)5
+Legnago (voie navigable Fissero-Tartaro-Canalbianco, 65,0 km)5
+Rovigo (voie navigable Fissero-Tartaro-Canalbianco, 140,0 km)5
 Conca di Volta Grimana (voie navigable Fissero-Tartaro-Canalbianco,
 170,0 km)
 
 Les distances relatives aux ports situés sur l’Elbe sont mesurées de la manière suivante:
-en Allemagne, à partir de la frontière germano-tchèque; en République tchèque, à partir
-de la jonction de l’Elbe et de la Vltava, à Melnik.
+en Allemagne, à partir de la frontière germano tchèque; en République tchèque, à partir
+de la jonction de l’Elbe et de la Vltava, à Mělník.
+La distance à laquelle se situent les ports lituaniens est calculée à partir du port maritime
+de Klaipeda.
 Distance à partir du port Sud de Moskva.
-Construction prévue.
+Construction prevue.
 En construction ou en prévision.
 
 Grandes voies navigables d'importance internationale - Ac. européen
@@ -1801,26 +1844,15 @@ Type de
 voie
 navigable
 
-2,50–
-2,80
-2,50–
-4,50
-2,50–
-4,50
-
-11,4
-
-85
-
-95–1101)
-
-3)
-
 140
 
 15,0
 
 3,90
+
+11,4
+
+95–1101)
 
 185–
 1951)
@@ -1829,7 +1861,20 @@ Les classes I à III, ayant seulement une importance régionale, ne figurent pas
 
 Vlb
 
+3)
+
+2,50–
+2,80
+
+85
+
 22,8
+
+2,50–
+4,50
+
+2,50–
+4,50
 
 2,50–
 4,50
@@ -2052,6 +2097,8 @@ Tonnage
 
 8
 
+275–285
+
 33,0–
 34,21)
 
@@ -2061,7 +2108,11 @@ Tonnage
 195–
 2001)
 
-275–285
+2,50–
+4,50
+
+2,50–
+4,50
 
 2,50–
 4,50
@@ -2071,24 +2122,18 @@ Tonnage
 270–
 2801)
 
-2,50–
-4,50
-
-2,50–
-4,50
-
-11
-
 d (m)
 
 Tirant
 d’eau6)
 
-10
+11
 
 B (m)
 
 Largeur
+
+10
 
 9
 
@@ -2226,8 +2271,7 @@ ii)
 il doit pouvoir recevoir des bateaux ou des convois poussés utilisés sur cette
 voie navigable conformément à la classe de celle-ci;
 
-iii) il doit être desservi par des routes ou lignes ferroviaires de grande importance (de préférence faisant partie du réseau de routes internationales et de
-lignes internationales de chemin de fer établi par l’Accord européen sur les
+iii) il doit être desservi par des routes ou lignes ferroviaires de grande importance (de préférence faisant partie du réseau de routes internationales et de lignes internationales de chemin de fer établi par l’Accord européen sur les
 grandes routes de trafic international [AGR]12, l’Accord européen sur les
 grandes lignes internationales de chemin de fer [AGC]13 et l’Accord européen sur les grandes lignes de transport international combiné et les installations connexes [AGTC]14);
 iv) il doit pouvoir traiter un volume de marchandises d’au moins 0,5 million de

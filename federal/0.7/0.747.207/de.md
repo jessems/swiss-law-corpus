@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/938"
 title: "Europäisches Übereinkommen vom 19. Januar 1996 über die grossen Wasserstrassen von internationaler Bedeutung (AGN) (mit Anhängen)"
 short: "AGN"
 lang: "de"
-version: "1999-07-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/19990726/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-938-19990726-de-pdf-a.pdf"
+version: "2009-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20091015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-938-20091015-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen in Genf am 19. Januar 1996
 Ratifikationsurkunde von der Schweiz hinterlegt am 21. August 1997
 In Kraft getreten für die Schweiz am 26. Juli 1999
 
-(Stand am 29. August 2002)
+(Stand am 15. Oktober 2009)
 
 Die Vertragsparteien,
 im Bewusstsein der Notwendigkeit der Förderung und Entwicklung des internationalen Transportes auf den europäischen Wasserstrassen,
@@ -43,7 +43,7 @@ Bezeichnung des Netzes
 1. Die Vertragsparteien nehmen die Bestimmungen des vorliegenden Übereinkommens in der Form eines abgestimmten Entwicklungs-, und Bauplans eines Wasserstrassennetzes, nachstehend «Wasserstrassennetz von internationaler Bedeutung»
 oder «Wasserstrassennetz E» genannt, an in der Absicht, diese im Rahmen ihrer
 diesbezüglichen Programme auszuführen.
-Das Wasserstrassennetz E im Sinne dieses Übereinkommens besteht aus den Wasserstrassen und Küstenstrecken, die von Küstenmotorschiffen befahren werden,
+
 AS 2007 7147
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
@@ -57,8 +57,8 @@ Okt. 2005, mit Wirkung für die Vertragsparteien am 1. Juni 2007.
 
 Schifffahrt
 
-sowie den Häfen von internationaler Bedeutung, die in den Anhängen I und II des
-vorliegenden Übereinkommens erwähnt sind3.
+Das Wasserstrassennetz E im Sinne dieses Übereinkommens besteht aus den Wasserstrassen und Küstenstrecken, die von Küstenmotorschiffen befahren werden, sowie
+den Häfen von internationaler Bedeutung, die in den Anhängen I und II des vorliegenden Übereinkommens erwähnt sind3.
 2. Die Vertragsparteien treffen die erforderlichen Freihaltemassnahmen zum Schutz
 der Strecke, die für diejenigen Teile des Wasserstrassennetzes E geplant ist, die bis
 zum heutigen Zeitpunkt noch nicht existieren, jedoch Teil der Infrastrukturausbauprogramme sind, dies unter gebührender Berücksichtigung ihrer künftigen Parameter
@@ -292,11 +292,10 @@ Grosse Wasserstrassen von internationaler Bedeutung - Europäisches Übereink.
 0.747.207
 Anhang I7
 
-Liste der Wasserstrassen von internationaler Bedeutung
+Wasserstrassen von internationaler Bedeutung
 Nummerierung der Wasserstrassen von internationaler Bedeutung
-1. Alle Wasserstrassen von internationaler Bedeutung (Wasserstrassennetz E)
-werden mit dem Buchstaben «E», gefolgt von einer Nummer bestehend aus zwei,
-vier oder sechs Ziffern, bezeichnet.
+1. Alle Wasserstrassen von internationaler Bedeutung (Wasserstrassennetz E) werden mit dem Buchstaben «E», gefolgt von einer Nummer bestehend aus zwei, vier
+oder sechs Ziffern, bezeichnet.
 2. Die Hauptelemente des Wasserstrassennetzes E weisen Nummern bestehend aus
 zwei Ziffern auf, während deren Nebenelemente Nummern bestehend aus vier und
 sechs Ziffern tragen.
@@ -316,7 +315,11 @@ die zwei oder vier ersten Ziffern der Wasserstrasse höherer Ordnung des Wassers
 Nummern ab Beginn bis zum Ende der Wasserstrasse höherer Ordnung entsprechend
 der folgenden Tabelle zunehmen. Die geraden Zahlen bezeichnen die Wasserstrassen
 auf der linken, die ungeraden Zahlen diejenigen auf der rechten Seite.
+Liste der Wasserstrassen von internationaler Bedeutung
 Wasserstrassennummer E
+
+Beschreibung des Verkehrsweges*
+
 Hauptwasserstrassen
 
 Zweige
@@ -325,29 +328,25 @@ Zweige
 
 2
 
-E 01
+3
+
 E 01-02
 E 01-04
 E 01-04-01
-E 01-01
 
-7
-
-Beschreibung des Verkehrsweges*
-
-3
-
-Dünkirchen-Douai-Valenciennes-Condé-Pommeroeul-MonsCharleroi-Namur-Lüttich-Maastricht-Moerdijk bis Rotterdam/
-Europoort über die Maas, die Kil, die Noord und die Niuewe Maas
+Dünkirchen-Douai-Valenciennes-Condé-Pommerœul-MonsCharleroi-Namur-Lüttich-Maastricht, Moerdijk bis Rotterdam/
+Europoort über die Maas, die Kil, die Noord und die Nieuwe Maas
 Maas von Namur bis Givet
 Lüttich-Visé Kanal
 Monsin Kanal
-Kwaadmechelen-Dessel-Bocholt-Nederweert-Wessem-Maas
-Kanal
 
-Geändert anlässlich der 49. Sitzung der Arbeitsgruppe für Wasserstrassentransport der
-Wirtschaftskommission für Europa der Vereinten Nationen in Genf, vom 18.–20. Okt.
-2005, mit Wirkung für die Vertragsparteien am 29. Nov. 2006.
+E 01
+
+7
+
+Geändert anlässlich der 52. Sitzung der Arbeitsgruppe für Wasserstrassentransport der
+Wirtschaftskommission für Europa der Vereinten Nationen in Genf, vom 13.‒15. Okt.
+2008, mit Wirkung für die Vertragsparteien am 15. Okt. 2009 (AS 2009 7109).
 
 7
 
@@ -369,14 +368,17 @@ Zweige
 
 3
 
+E 01-01
 E 01-06
 E 01-03
 
+Kwaadmechelen-Dessel-Bocholt-Nederweert-Wessem-Maas
+Kanal
 St. Andries Kanal
 Zuid-Willemsvaart von der Maas bis ’s-Hertogenbosch
 
 E 02-02
-E 02-02-01
+E-02-02-01
 E 02-04
 
 Zeebrugge-Brügge-Deinze-Kortrijk-Lille-Bauvin
@@ -394,19 +396,19 @@ den Kreiskanal von Gent
 
 E 04
 
-Vlissingen-Antwerpen-Rupel-Brüssel-Seneffe- über Westerschelde, Boven-Zeeschelde, Rupel, den Brüssel-Rupel Kanal
+Vlissingen-Antwerpen-Rupel-Brüssel-Seneffe über Westerschelde, Boven-Zeeschelde, Rupel, den Brüssel-Rupel Kanal
 und den Charleroi-Brüssel Kanal
 
 E 05
 
-(Compiègne-Escaut)-Valenciennes-Condé-Turnai-GentDendermonde-Antwerpen-Hasselt-Genk-Lüttich-über die Oïse,
-die Verbindung Seine Nord, den Haut Escaut, Bovenscheldem,
-den Kreis Kanal von Gent, Boven-Zeeschelde und den Albert
-Kanal
-Peronnes-Pommeraul über den Nimy-Blaton-Peronnes Kanal
+[Compiègne-Escaut]-Valenciennes-Condé-Turnai-GentDendermonde-Antwerpen-Hasselt-Genk-Lüttich über die Oise,
+die Verbindung Seine-Nord, den Haut Escaut, Bovenschelde, den
+Kreiskanal von Gent, Boven-Zeeschelde und den Albert Kanal
+Peronnes-Pommerœul über den Nimy-Blaton-Peronnes Kanal
 Bossuit-Kortrijk Kanal
-Dender bis Aalst
-Viersel-Duffel-Rupelmündung über den Nete Kanal, BenedenNete und Rupel
+Dendre bis Aalst
+Viersel-Duffel-Rupelmündung über den Netekanal, Beneden-Nete
+und Rupel
 
 E 05-02
 E 05-01
@@ -414,24 +416,25 @@ E 05-04
 E 05-06
 E 06
 
-Antwerpen-Escaut-Rhein Verbindung
+Antwerpen- Escaut-Rhein Verbindung
 
 E 07
 
 Kreiskanal von Gent-Merendree-Eeklo über den Gent-Ostende
-Kanal (Maldegem-Zeebrugge)
+Kanal [Maldegem-Zeebrugge]
 
 E 10
 
-Rotterdam/Europoort-Lobith über die Oude Maas, MerwedeWaal-Rhein (Niffer-Mulhouse-Besançon-St.Symphorien)-LyonMarseille-Fos
-Wesel-Datteln Kanal, Dattel-Hamm Kanal
+Rotterdam/Europoort-Lobith über die Oude Maas, Merwede und
+Waal, den Rhein [Niffer, Mulhouse, Besançon-St. Symphorien]Lyon-Marseille-Fos
+Wesel-Datteln Kanal, Datteln-Hamm Kanal
 Rhein-Herne Kanal
 Ruhr
 Neckar stromabwärts von Plochingen
 Rhein von Niffer nach Rheinfelden
-(Saône-Mosel)
+[Saône-Mosel]
 Rhone-Sète Verbindung
-Rhone und St.Louis Kanal: Barcarain-Fos
+Rhone und St. Louis Kanal: Barcarain-Fos
 
 E 10-01
 E 10-03
@@ -441,21 +444,12 @@ E 10-09
 E 10-02
 E 10-04
 E 10-06
-E 11
 
 8
-
-Ijmuiden-Tiel über den Nordsee Kanal und den Amsterdam-Rhein
-Kanal
 
 Grosse Wasserstrassen von internationaler Bedeutung - Europäisches Übereink.
 
 Wasserstrassennummer E
-
-0.747.207
-
-Beschreibung des Verkehrsweges*
-
 Hauptwasserstrassen
 
 Zweige
@@ -464,22 +458,28 @@ Zweige
 
 2
 
-3
+E 11
+
+E 12
 
 E 11-01
 E 11-02
-
-Zaan
-Lek-Kanal
-
 E 12-02
 E 12-04
 
-Heumen-Nijmegen-Arnhem-Zwolle-Waddenmeer über den MaasWaal Kanal, Waal, Niederrhein, die Ijssel und das Ijsselmeer
+0.747.207
+
+Beschreibung des Verkehrsweges*
+
+3
+
+Ijmuiden-Tiel den Nordsee Kanal und den Amsterdam-Rhein
+Kanal
+Zaan
+Lek Kanal
+Heumen-Nijmegen-Arnhem-Zwolle-Waddenmeer über den MaasWaal Kanal, Waal, Niederhein, die Ijssel und das Ijsselmeer
 Zwolle-Meppel über Zwarte Water und Meppeldiep
 Ketelmeer-Zwartsluis über Ramsdiep
-
-E 12
 
 E 13
 
@@ -487,26 +487,27 @@ Nordsee-Emden-Dortmund über Ems und Dortmund-Ems Kanal
 
 E 14
 
-Weser von der Nordsee bei Minden über Bremerhaven und
+Weser von der Nordsee bis Minden über Bremerhaven und
 Bremen
 
 E 15
 
 E 15-01
 
-Amsterdam-Lemmer-Groningen-Delfzijl-Emden-DörpenOldenburg-Elsfleth über das Ijsselmeer, Prinses Margariet Kanal,
-Van Starkenborgh Kanal, Eemskanal, Ems, Dortmund-Ems Kanal,
+Amsterdam-Lemmer-Groningen-Delfzijl-Emden-Dörpen-Oldenburg-Elsfleth über das Ijsselmeer, Prinses Margariet Kanal, Van
+Starkenborgh Kanal, Eemskanal, Ems, Dortmund-Ems Kanal,
 Küstenkanal und Hunte
-Van Harinxma Kanal von Fonjacht bis Harlingen
+Van Harinxma Kanal von Fonejacht bis Harlingen
 
 E 20-02
 E 20-04
 E 20-06
 
-Elbe von der Nordsee über Hamburg, Magdeburg, Usti-nadLabem, Melnik und Pardubice (Elbe-Donau Verbindung)
+Elbe von der Nordsee über Hamburg, Magdeburg, Ústí-nad-Labem,
+Mělník und Pardubice-[Elbe-Donau Verbindung]
 Seitenkanal der Elbe
-Sale bis Leipzig
-Vltava: Melnik-Prag-Slapy
+Saale bis Bad Duerrenberg
+Vltava: Mělník-Prag-Slapy
 
 E 20
 
@@ -518,20 +519,19 @@ Kanal
 E 30
 
 Swinoujscie-Szczecin-Oder von Szczecin nach Kozle über
-Wroclaw (Oder-Donau Verbindung)
+Wroclaw [Oder-Donau Verbindung]
 Gliwice Kanal
 
-E 30-31
+E 30-01
 E 31
 
-Szczecin-Westoder-Hohensaaten-Friedrichsthaler
-Wasserstrasse
+Szczecin-Westoder-Hohensaaten-Friedrichsthaler Wasserstrasse
 
 E 40
 
-(Vistule von Gdansk nach Warschau-Brest)-Pinsk-Dnipro bis
+[Vistule von Gdansk nach Warschau-Brest]-Pinsk-Dnipro bis
 Kherson über Kiev
-Desna von der Mündung bis nach Tschernihiw
+Desna von der Mündung bis nach Chernihiv
 Pivdenny Bouh bis Mykolaïv
 
 E 40-01
@@ -545,10 +545,8 @@ E 50
 St. Petersburg, über die Wasserstrasse baltische Volga bis
 Vytegra-Rybinsk-Volga von Rybinsk nach Astrakhan über Nijni
 Novgorod, Kazan und Volgograd
-Kamamündung bis Solikamsk
 Rybinsk-Moskau
 
-E 50-01
 E 50-02
 
 9
@@ -572,8 +570,10 @@ Zweige
 3
 
 E 50-02-02
+E 50-01
 
 Volga von Dubna nach Tver
+Kamamündung bis Solikamsk
 
 E 60
 
@@ -582,71 +582,67 @@ E 60-04
 E 60-06
 E 60-08
 E 60-01
+E 60-01-01
+E 60-01-03
+E 60-01-05
+E 60-01-07
+E 60-01-09
+E 60-01-11
+E 60-01-13
+E 60-01-15
+E 60-01-17
+E 60-01-19
+E 60-01-21
 E 60-03
+E 60-03-02
+E 60-03-04
+E 60-03-06
+E 60-03-08
 E 60-10
 E 60-12
 E 60-05
 E 60-07
 E 60-09
 E 60-14
-E 60-11
-E 60-11-02
+
+10
 
 Küstenstrecke von Gibraltar nach Norden der Küste Portugals,
-Spaniens, Frankreichs, Belgiens, der Niederlande und Deutschlands entlang, durch den Kieler Kanal, der Küste Deutschlands ,
-Polens, Littauens, Estlands und Russlands entlang bis
-St. Petersburg-baltische Wasserstrasse, Weisses Meer, Ostsee
-Kanal, der Küste des Weissen Meeres entlang bis Arkhangelsk
-sowie die nur auf diesem Wege zugänglichen Wasserstrassen
+Spaniens, Frankreichs, Belgiens, der Niederlande und Deutschlands entlang durch den Kieler Kanal, der Küste Deutschlands,
+Polens, Litauens, Estlands und Russlands entlang bis St. Petersburg-Wasserstrasse baltische Volga, Weisses Meer, Ostseekanal,
+der Küste des Weissen Meeres entlang bis Arkhangelsk, sowie die
+nur auf diesem Wege zugänglichen Wasserstrassen
 Guadalquivir bis nach Sevilla
 Douro bis zur portugiesisch-spanischen Grenze
 Gironde und Garonne bis Castets-en-Dorthe
 Loire bis Nantes
-Küstenstrecke der Westküste Grossbritanniens entlang, bis nach
+Küstenstrecke der Westküste Grossbritanniens entlang bis nach
 Liverpool, den Manchester-Liverpool Kanal inbegriffen
+Medway/Swale bis Ridham
+Medway bis Rochester
+Themse bis Hammersmith Bridge
+Colne bis Rowhedge
+Stour (Suffolk) bis Mistley
+Orwell bis Ipswich
+Great Ouse bis Kings Lyn
+Nene bis Bevis Hill (nr Wisbech)
+Welland bis Fossdyke Bridge
+Witham bis Boston (the Haven)
+Trent bis Gainsborough
 Küstenstrecke der Ostküste Grossbritanniens entlang,
 Humber inbegriffen
+Tay bis Perth
+Forth bis Grangemouth
+Tyne bis Newcastle
+Tees bis Middlesbrough
 Küstenstrecke beim Waddenmeer bis Harlingen
 Küstenstrecke bis Ems-Dollard
 Küstenstrecke der dänischen und norwegischen Westküste entlang
-Küstenstrecke der schwedischen Westküste entlang bis zum Fluss
-Göta
-Küstenstrecke der schwedischen Ostküste entlang, Mälerensee
-inbegriffen
+Küstenstrecke der schwedischen Westküste entlang bis zum
+Fluss Göta
+Küstenstrecke der schwedischen Ostküste entlang,
+Mälerensee inbegriffen
 Stralsund-Peenemünde-Wolgast-Szczecin
-Küstenstrecke bis nach Finnland und nach Savonlinna-Iissalmi
-durch den Saima Kanal
-Von dem Zweig E 60-11 bis nach Joensuu-Nurmes
-
-E 61
-
-Peena stromabwärts von Anklam
-
-E 70
-
-Von Europoort/Rotterdam nach Arnhem durch den Lek und
-Benedenrijn-Zutphen-Enschede (Twente-Mittelland Kanal)Bergeshövede-Minden-Magdeburg-Berlin-Hohensaaten-KostrzynBydgoszcz-Elblag-Zalew Wislany-Kaliningrad-Pregola-DaymaKurshskiy Bucht-Klaipeda
-holländische Jissel von Krimpen bis Gouda
-Zijkanal bis Almelo
-Zweig des Mittellandkanals bis Osnabrück
-Zweig des Mittellandkanals bis Hannover-Linden
-Zweig des Mittellandkanals bis Hildesheim
-Zweig des Mittellandkanals bis Salzgitter
-Havel Kanal
-Spree
-Berlin-Spandau Kanal
-
-E 70-01
-E 70-03
-E 70-02
-E 70-04
-E 70-06
-E 70-08
-E 70-05
-E 70-10
-E 70-12
-
-10
 
 Grosse Wasserstrassen von internationaler Bedeutung - Europäisches Übereink.
 
@@ -666,11 +662,47 @@ Zweige
 
 3
 
+E 60-11
+
+Küstenstrecke bis nach Finnland und nach Savonlinna-Iissalmi
+durch den Saima Kanal
+Von dem Zweig E 60-11 bis nach Joensuu-Nurmes
+
+E 60-11-02
+E 61
+
+Peena stromabwärts von Anklam
+
+E 70
+
+E 70-01
+E 70-03
+E 70-02
+E 70-04
+E 70-06
+E 70-08
+E 70-05
+E 70-10
+E 70-12
+
+Von Europoort/Rotterdam nach Arnhem durch den Lek und
+Benedenrijn-Zutphen-Enschede [Twente-Mittelland Kanal]Bergeshövede-Minden-Magdeburg-Berlin-Hohensaaten-KostrzynBydgoszcz-Elblag-Zalew Wislany-Kaliningrad-Pregola-DaymaKurshskiy Bucht-Klaipeda
+Holländische Jissel von Krimpen bis Gouda
+Zijkanal bis Almelo
+Zweig des Mittellandkanals bis Osnabrück
+Zweig des Mittellandkanals bis Hannover-Linden
+Zweig des Mittellandkanals bis Hildesheim
+Zweig des Mittellandkanals bis Salzgitter
+Havel Kanal
+Spree
+Berlin-Spandau Kanal
+
 E 71-02
 E 71-04
 E 71-06
 
-Teltow Kanal, Britzer Verbindungskanal und Oder-Spree Wasserstrasse
+Teltow Kanal, Britzer Verbindungskanal und Oder-Spree
+Wasserstrasse
 Potsdamer Havel
 Teltow Kanal West
 Dahme Wasserstrasse stromabwärts von Königs Wusterhausen
@@ -687,18 +719,15 @@ E 80-03
 E 80-05
 E 80-14
 E 80-14-01
-E 80-07
-E 80-09
-E 80-16
 
-Le Havre-Conflans über den Kanal von Le Havre nach Tancarville, Seine und Oise (Compiègne-Toul), Mosel bis nach Koblenz,
+Le Havre-Conflans über den Kanal von Le Havre nach Tancarville, Seine und Oise [Compiègne-Toul], Mosel bis nach Koblenz,
 Rhein bis nach Mainz, Main bis nach Bamberg, Main-Donau
 Kanal, Donau von Kelheim nach Sulina
 Seine von Tancarville bis zur Mündung
 Seine von Conflans nach Nogent
-Sarre bis nach Saarbrücken
+Saar bis nach Saarbrücken
 Drava bis nach Osijek
-(Donau-Sava Kanal von Vucovar nach Samac)
+[Donau-Sava Kanal von Vucovar nach Samac]
 Tisza bis Szeged
 Bega bis Timisoara
 Sava bis Sisak
@@ -706,43 +735,10 @@ Olt bis Slatina
 Donau-Bukarest Kanal
 Donau-Schwarzes Meer Kanal
 Poarta Alba-Navodari Kanal
-Prut bis Ungheni
-Donau-Kilia Flussarm
-Donau-St. Georg Flussarm
 
 E 71
 
 E 80
-
-E 81
-
-Vah von seiner Mündung bis Zilina und Vah-Oder
-Verbindung
-
-E 90
-
-E 90-01
-E 90-02
-E 90-03
-E 90-05
-
-Küstenstrecke von Gibraltar nach Süden den Küsten Spaniens,
-Frankreichs, Italiens, Griechenlands, der Türkei, Bulgariens,
-Rumäniens und der Ukraine entlang, der Südküste der Krim entlag
-bis zum Azov Meer, durch den Don bis Rostov-KalachVolgograd-Astrakhan sowie die einzig auf diesem Wege zugänglichen Wasserstrassen
-Küstenstrecke der Adria bis Triest
-Küstenstrecke Schwarzes Meer
-Dnestr von Belgorod Dnestrovskiy bis Bender
-Küstenstrecke im Kaspischen Meer
-
-E 91-02
-
-(Mailand-Po Kanal), Po von Cremona bis Volta Grimana,
-Po-Brondolo Kanal und Seitenkanal von Veneta bis
-Monfalcone-Triest
-Po von Conca die Cremona nach Casale Monferrato
-
-E 91
 
 11
 
@@ -764,24 +760,55 @@ Zweige
 
 3
 
+E 80-07
+E 80-09
+E 80-16
+
+Prut bis Ungheni
+Donau-Kilia Flussarm
+Donau-St. George Flussarm
+
+E 81
+
+Váh von seiner Mündung bis Žilina und [Verbindung Váh-Oder]
+
+E 90
+
+Küstenstrecke von Gibraltar nach Süden den Küsten Spaniens,
+Frankreichs, Italiens, Griechenlands, der Türkei, Bulgariens,
+Rumäniens und der Ukraine entlang, der Südküste der Krim
+entlang bis zum Azov Meer, durch den Don bis Rostov-KalachVolgograd-Astrakhan sowie die einzig auf diesem Wege zugänglichen Wasserstrassen
+Küstenstrecke der Adria bis Triest
+Küstenstrecke Schwarzes Meer
+Dnestr von Belgorod Dnestrovskiy bis Bender
+Küstenstrecke Kaspisches Meer
+
+E 90-01
+E 90-02
+E 90-03
+E 90-05
+E 91
+E 91-02
 E 91-04
 E 91-06
 E 91-01
-
-Wasserstrasse von Ferrara nach Porto Garibaldi
-Po Grande von Volta Grimana bis zu seiner Mündung
-Mantova-Volta Grimana über die Wasserstrasse Fissero-TartaroCanalbianco
-Po di Levante von Po-Brondolo Kanal bis zur Adria
-(Padua-Venedig Kanal)
-
 E 91-08
 E 91-03
 *
 
 12
 
+[Mailand-Po Kanal], Po von Cremona bis Volta Grimana,
+Po-Brondolo Kanal und Seitenkanal von Veneta bis MonfalconeTriest
+Po von Conca di Cremona nach Casale Monferrato
+Wasserstrasse von Ferrara nach Porto Garibaldi
+Po Grande von Volta Grimana bis zu seiner Mündung
+Mantova-Volta Grimana über die Wasserstrasse Fissero-TartaroCanalbianco
+Po di Levante vom Po-Brondolo Kanal bis zur Adria
+[Padua-Venedig Kanal]
+
 Noch inexistente Wasserstrassen E, die jedoch in die entsprechenden Pläne für den
-Ausbau der Infrastrukturen miteinbezogen wurden sind in Klammern (…)
+Ausbau der Infrastrukturen miteinbezogen wurden, sind in Klammern […].
 
 Grosse Wasserstrassen von internationaler Bedeutung - Europäisches Übereink.
 
@@ -829,7 +856,7 @@ Dünkirchen (Dünkirchen-Valenciennes Kanal, 20,5 km)
 Charleroi (Sambre, 38,8 km)
 Namur (Maas, 46,3 km)
 Lüttich (Maas, 113,7 km)
-Maastricht (Maas 4,5 km)
+Maastricht (Maas, 4,5 km)
 Stein (Maas, 21,9 km)
 Born (Maas, 29,7 km)
 Maasbracht (Maas, 41,8 km)
@@ -837,10 +864,10 @@ Roermond (Maas, 74,3 km)
 Oss (Maas, 159,1 km)
 Dordrecht (Mervede, 974,4 km)
 Zwijndrecht (Oude Maas, 980,6 km)
-Vlaardingen (Nieuwe Waterweg 1010,5 km)
+Vlaardingen (Nieuwe Waterweg, 1010,5 km)
 Maassluis (Nieuwe Waterweg, 1018,7 km)
 Overpelt (Bocholt-Herentals Kanal, 14,8 km)
-’s Hertogenbosch (Zuid-Willemsvaart, 4,0 km)
+’s-Hertogenbosch (Zuid-Willemsvaart, 4,0 km)
 Zeebrugge (Nordsee)
 Aalter (Ostende-Brügge-Gent Kanal, 22,5 km)
 Lille (Deûle, 42,0 km)
@@ -853,9 +880,9 @@ Zelzate (Terneuzen-Gent Kanal, 19,6 km)
 Gent (Terneuzen-Gent Kanal, 4,6 km)
 Vlissingen (Westerschelde)
 
-Geändert anlässlich der 49. Sitzung der Arbeitsgruppe für Wasserstrassentransport der
-Wirtschaftskommission für Europa der Vereinten Nationen in Genf, vom 18.–20. Okt.
-2005, mit Wirkung für die Vertragsparteien am 29. Nov. 2006.
+Geändert anlässlich der 52. Sitzung der Arbeitsgruppe für Wasserstrassentransport der
+Wirtschaftskommission für Europa der Vereinten Nationen in Genf, vom 13.‒15. Okt.
+2008, mit Wirkung für die Vertragsparteien am 15. Okt. 2009 (AS 2009 7109).
 
 13
 
@@ -909,9 +936,9 @@ P 10-28
 
 Schifffahrt
 
-Beveren (Beneden, Zeeschelde, 22,9 km)
+Beveren (Beneden Zeeschelde, 22,9 km)
 Ruisbroek (Charleroi-Brüssel Kanal, 58,8 km)
-Willebroek (Brüssel-Schelde-Kanal, 61,3 km)*
+Willebroek (Brüssel-Schelde Kanal, 61,3 km)*
 Grimbergen (Brüssel-Rupel Kanal, 12,2 km)
 Brüssel (Brüssel-Rupel Kanal, 62,0 km)
 Avelgem (Bovenschelde, 35,7 km)
@@ -923,8 +950,8 @@ Genk (Albert Kanal, 42,9 km)
 Zentrum und West (Schelde, 22,0 km)
 Aalst (Dender, 53,7 km)
 Antwerpen (Schelde, 102,9 km)
-Bergen op Zoom (Schelde-Rhein Verbindung 1031,8 km)
-Rotterdam (Nieuwe Maas, 1002, 5 km)
+Bergen op Zoom (Schelde-Rhein Verbindung, 1031,8 km)
+Rotterdam (Nieuwe Maas, 1002,5 km)
 Albasserdam (Noord, 981,1 km)
 Tiel (Waal, 914,6 km)
 Emmerich (Rhein, 852,0 km)
@@ -932,7 +959,7 @@ Wesel (Rhein, 814,0 km)
 Rheinberg-Ossenberg* (Rhein, 806,0 km)
 Orsoy (Rhein, 794,0 km)
 Walsum-Nordhafen* (Rhein, 793,0 km)
-Walsum-Süd* (Rhein, 791,0 km)
+Walsum-Sud* (Rhein, 791,0 km)
 Schwelgern* (Rhein, 790,0 km)
 Homberg, Sachtleben* (Rhein, 774,0 km)
 Duisburg-Ruhrort Häfen (Rhein, 774,0 km)
@@ -940,7 +967,7 @@ Krefeld (Rhein, 762,0 km)
 Düsseldorf (Rhein, 743,0 km)
 Neuss (Rhein, 740,0 km)
 Stürzelberg* (Rhein, 726,0 km)
-Leverkusen * (Rhein 699,0 km)
+Leverkusen* (Rhein, 699,0 km)
 Köln (Rhein, 688,0 km)
 Wesseling-Godorf* (Rhein, 672,0 km)
 Bonn (Rhein, 658,0 km)
@@ -1000,48 +1027,48 @@ P 11-01-01
 
 0.747.207
 
-Mannheim (Rhein 424,0 km)
-Ludwigshafen (Rhein 420,0 km)
+Mannheim (Rhein, 424,0 km)
+Ludwigshafen (Rhein, 420,0 km)
 Speyer (Rhein, 400,0 km)
 Germersheim (Rhein, 385,0 km)
 Wörth (Rhein, 366,0 km)
-Karlsruhe (Rhein 360,0 km)
+Karlsruhe (Rhein, 360,0 km)
 Kehl (Rhein, 297,0 km)
 Strassburg (Rhein, 296,0 km)
 Breisach (Rhein, 226,0 km)
 Colmar-Neuf Brisach (Rhein, 225,8 km)
-Mülhausen-Ottmarsheim (Grosser Elsässer Kanal, 21,0 km)
-Fort Louis-Stattmatten (Grosser Elsässer Kanal, 322,0 km)
-Ile Napoléon (Rhone-Rhein Kanal, 37,6 km)
-Mülhausen (Rhone-Rhein Kanal, 31,0 km)
-Aproport (Chalon, Mâcon, Villefranche-sur-Saône (Saône, je 230 km,
+Mülhausen-Ottmarsheim (Grosser Elsässischer Kanal, 21,0 km)
+Fort Louis Stattmatten (Grosser Elsässischer Kanal, 322,0 km)
+Ile Napoléon (Rhein-Rhone Kanal, 37,6 km)
+Aproport (Chalon, Mâcon, Villefranche-sur-Saône) (Saône, je 230,0 km,
 296,0 km und 335,0 km)
+Pagny (Saône)
 Lyon (Saône, 375,0 km)
 Marseille-Fos (Marseille-Rhone Kanal, 0,0 km)
-Rhein-Lippe Hafen* (Wesel-Datteln Kanal, 1,0 km)
-Marl Hüls AG * (Wesel-Datteln Kanal, 38,0 km)
-August Victoria * (Wesel-Datteln Kanal, 39,0 km)
-Lünen (Datteln-Hamm Kanal, 11,0 km)
-Berkamen * (Datteln-Hamm Kanal, 22,0 km)
-Hamm (Datteln-Hamm Kanal, 34,0 km)
-Schmehausen * (Datteln-Hamm Kanal, 47,0 km)
-Essen (Rhein-Herne Kanal, 16,0 km)
-Coelln-Neuessen* (Rhein-Herne Kanal, 17,0 km)
-Ruhr-Oel* (Rhein-Herne Kanal, 22,0 km)
-Gelsenkirchen (Rhein-Herne Kanal, 24,0 km)
-Wanne-Eickel (Rhein-Herne Kanal, 32,0 km)
+Rhein-Lippe-Hafen* (Wesel-Datteln-Kanal, 1,0 km)
+Marl Hüls-AG* (Wesel-Datteln-Kanal, 38,0 km)
+August Victoria* (Wesel-Datteln-Kanal, 39,0 km)
+Lünen (Datteln-Hamm-Kanal, 11,0 km)
+Berkamen* (Datteln-Hamm-Kanal, 22,0 km)
+Hamm (Datteln-Hamm-Kanal, 34,0 km)
+Schmehausen* (Datteln-Hamm-Kanal, 47,0 km)
+Essen (Rhein-Herne-Kanal, 16,0 km)
+Coelln-Neuessen* (Rhein-Herne-Kanal, 17,0 km)
+Ruhr-Oel* (Rhein-Herne-Kanal, 22,0 km)
+Gelsenkirchen (Rhein-Herne-Kanal, 24,0 km)
+Wanne-Eickel (Rhein-Herne-Kanal, 32,0 km)
 Mülheim (Ruhr, 8,0 km)
 Heilbronn (Neckar, 110,0 km)
 Stuttgart (Neckar, 186,0 km)
 Plochingen (Neckar, 200,0 km)
 Huningue (Rhein, 168,4 km)
-Rheinhäfen beider Basel (Rhein, 159,38–169,95 km)
-Sète (Rhone-Sète Kanal, 96 km)
+Schweizerische Rheinhäfen (Rhein, 159,38–169,95 km)
+Sète (Rhone-Sète Kanal, 96,0 km)
 Fos (Bucht von Fos, Meerseite)
-Ijmond (Nordsee Kanal, 4,7 km)
+Ijmond (Noordsee Kanal, 4,7 km)
 Zaanstad (Zaan, 1,4 km)
-Amsterdam (Nordsee Kanal, 20,6 km)
-Utrecht (Amsterdam-Rhein Kanal, 35,0 km)
+Amsterdam (Noordsee Kanal, 20,6 km)
+Utrecht (Amsterdam-Rheinkanal, 35,0 km)
 Zaandam (Zaan, 2,0 km)
 
 15
@@ -1100,9 +1127,9 @@ Nijmegen (Waal, 884,6 km)
 Arnhem (Niederrhein, 885,8 km)
 Zwolle (Ijssel, 980,7 km)
 Meppel (Meppelerdiep, 10,5 km)
-Emslet* (Dortmund-Ems Kanal, 151,0 km)
-Münster (Dortmund-Ems Kanal, 68,0 km)
-Dortmund (Dortmund-Ems Kanal, 1,0 km)
+Emslet* (Dortmund-Ems-Kanal, 151,0 km)
+Münster (Dortmund-Ems-Kanal, 68,0 km)
+Dortmund (Dortmund-Ems-Kanal, 1,0 km)
 Bremerhaven (Weser, 66,0–68,0 km)
 Nordenham (Weser, 54,0–64,0 km)
 Brake (Weser, 41,0 km)
@@ -1114,23 +1141,23 @@ Emden (Ems, 41,0 km)
 Leer (Ems, 14,0 km)
 Oldenburg* (Hunte, 0,0–5,0 km)
 Leenwarden (Haringsma Kanal, 23,7 km)
-Cuxhaven (Elbe, 724,0 km)1)
-Brunsbüttel (Elbehafen, 693,0 km)1)
-Bützfleet* (Elbe, 668,0 km)1)
-Hamburg (Elbe, 618,0–639,0 km)1)
-Lauenburg (Elbe, 568,0 km)1)
-Tangermünde (Elbe, 388,0 km)1)
-Kieswerk Rogätz* (Elbe, 354,0 km)1)
-Magdeburger Häfen (Elbe, 330,0 und 333,0 km)1)
-Schönebeck (Elbe, 315,0 km)1)
-Aken (Elbe, 277,0 km)1)
-Torgau (Elbe, 154,0 km)1)
-Kieswerk Mühlberg * (Elbe, 125,0 km)1)
-Riesa (Elbe, 109,0 km)1)
-Dresden (Elbe, 57 und 61 km)1)
-Decin (Elbe, 98,2 und 94,2 km)1)
-Usti nad Labem (Elbe, 75,3 und 72,5 km)1)
-Melnik (Elbe, 3,0 km)1)
+Cuxhaven (Elbe, 724,0 km)
+Brunsbüttel (Elbehafen, 693,0 km)1
+Bützfleet* (Elbe, 668,0 km)1
+Hamburg (Elbe, 618,0–639,0 km)1
+Lauenburg (Elbe, 568,0 km)1
+Tangermünde (Elbe, 388,0 km)1
+Kieswerk Rogätz* (Elbe, 354,0 km)1
+Magdeburger Häfen (Elbe, 330,0 und 333,0 km)1
+Schönebeck (Elbe, 315,0 km)1
+Aken (Elbe, 277,0 km)1
+Torgau (Elbe, 154,0 km)1
+Kieswerk Mühlberg* (Elbe, 125,0 km)1
+Riesa (Elbe, 109,0 km)1
+Dresden (Elbe, 57 und 61 km)1
+Děčín (Elbe, 98,2 und 94,2 km)1
+Ústí nad Labem (Elbe, 75,3 und 72,5 km)1
+Mělník (Elbe, 3,0 km)1
 Halle-Trotha (Saale, 86,0 km)
 Prag (Vltava, 46,5 und 55,5 km)
 Lübeck (Trave, 2,0–8,0 km)
@@ -1148,7 +1175,6 @@ P 40-02
 P 40-03
 P 40-04
 P 40-04bis
-P 40-04ter
 P 40-05
 P 40-06
 P 40-07
@@ -1162,7 +1188,7 @@ P 40-12
 P 40-01-01
 P 40-02-01
 P 40-02-02
-P 40-02-03
+P-40-02-03
 P 41-01
 P 41-02
 P 41-03
@@ -1181,56 +1207,57 @@ P 50-11
 P 50-12
 P 50-02-01
 P 50-02-02
-P 50 02-03
+P 50-02-03
 P 50-02-02-01
 P 50-01-01
 P 60-01
+P 60-02
 
 0.747.207
 
-Gliwice (Gliwickikanal 41,0 km)
+Gliwice (Gliwicki Kanal, 41,0 km)
 Gdansk (Ostsee, Vistule-Mündung)
 Bydgoszcz (Vistule, 772,3 km und Brda, 2,0 km)
-Warschau (Vistule, 520,0 km und Zeran Kanal, 2,0 km)
 Brest (Mukhovets, 1,5 km)
 Pinsk (Pina, 12,0 km)
 Mozyr (Pripyat, 185,0 km)
 Kiev (Dnipro, 856,0 km)
 Tcherkassy (Dnipro, 653,0 km)
 Krementchouk (Dnipro, 541,0 km)
-Erzabbau- und verarbeitungsberieb von Poltava (Dnipro, 521,0 km)
+Erzabbau- und verarbeitungsbetrieb von Poltava (Dnipro, 521,0 km)
 Dniprodzerjynsk (Dnipro, 429,0 km)
 Verladeterminal (Dnipro, 422,0 km)
 Dnipropetrovsk (Dnipro, 393,0 km)
 Zaporijia (Dnipro, 308,0 km)
 Nova Kakhovka (Dnipro, 96,0 km)
 Kherson (Dnipro, 28,0 km)
-Tschernihiw (Desna, 194,5 km)
+Chernihiv (Desna, 194,5 km)
 Binnenhafen Mykolaïv (Pivdenny Buh, 40,0 km)
 Seehafen Mykolaïv (Pivdenny Buh, 35,0 km)
 Dnipro-Buhskiy (Pivdenny Buh, 16,0 km)
-Klaipeda, Binnenhafen (Bucht von Kurshskiy)
-Neringa (Bucht von Kurshskiy)
-Jurbarkas (Nemunas, 126,0 km)
+Klaipeda, Seehafen (Bucht von Kurshskiy)
+Nida (Bucht von Kurshskiy, 42,7 km)2
+Uostadvaris (Nemunas, 61,3 km)2
 Kaunas (Nemunas, 219,0 km)
-Sankt-Petersburg, Seehafen (Neva 1397,0 km)2)
-Sankt-Petersburg, Binnenhafen (Neva, 1385,0 km)2)
-Podporozhie (Volga-Ostsee Wasserstrasse, 1045,0 km)2)
-Cherepovets (Volga-Ostsee Wasserstrasse, 540,0 km)2)
-Yaroslavl (Volga, 520,0 km)2)
-Nizhniy Novgorod (Volga, 907,0 km)2)
-Kazan (Volga, 1313 km)2)
-Ulianovsk (Volga, 1541,0 km)2)
-Samara (Volga, 1746,0 km)2)
-Saratov (Volga, 2175,0 km)2)
-Volgograd (Volga, 2560,0 km)2)
-Astrakhan (Volga, 3051,0 km)2)
-Nordhafen Moskaus (Imeni Moskvy Kanal, 42,0 km)2)
-Westhafen Moskaus (Imeni Moskvy Kanal, 32,0 km)2)
-Südhafen Moskaus (Imeni Moskvy Kanal, 0,0 km)2)
-Tver (Volga, 279,0 km)2)
-Perm (Kama, 2269,0 km)2)
+Sankt-Petersburg, Seehafen (Neva, 1397,0 km)3
+Sankt-Petersburg, Binnenhafen (Neva, 1385,0 km)3
+Podporozhie (Volga-Ostsee Wasserstrasse, 1045,0 km)3
+Cherepovets (Volga-Ostsee Wasserstrasse, 540,0 km)3
+Yaroslavl (Volga, 520,0 km)3
+Nizhniy Novgorod (Volga, 907,0 km)3
+Kazan (Volga, 1313 km)3
+Ulianovsk (Volga, 1541,0 km)3
+Samara (Volga, 1746,0 km)3
+Saratov (Volga, 2175,0 km)3
+Volgograd (Volga, 2560,0 km)3
+Astrakhan (Volga, 3051,0 km)3
+Nordhafen Moskaus, (Imeni Moskvy Kanal, 42,0 km)3
+Westhafen Moskaus, (Imeni Moskvy Kanal, 32,0 km)3
+Südhafen Moskaus, (Imeni Moskvy Kanal, 0,0 km)3
+Tver (Volga, 279,0 km)3
+Perm (Kama, 2269,0 km)3
 Scheveningen (Nordsee)
+Den Helder (Nordsee)
 
 17
 
@@ -1238,7 +1265,6 @@ Scheveningen (Nordsee)
 
 Schifffahrt
 
-P 60-02
 P 60-03
 P 60-04
 P 60-05
@@ -1267,7 +1293,6 @@ P 60-11-04
 P 60-11-05
 P 60-11-06
 
-Den Helder (Nordsee)
 Brunsbüttel (Kieler Kanal, 2,0–5,0 km)
 Rendsburg (Kieler Kanal, 62,0 km)
 Kiel (Kieler Kanal, 96,0 km)
@@ -1278,14 +1303,14 @@ Stralsund
 Greifswald
 Sventoji (Ostsee)
 Vyborg (Vyborger Bucht)
-Petrozavodsk (Onegasee, 1009,0 km)2)
+Petrozavodsk (Onegasee, 1009,0 km)3
 Arkhangelsk, Seehafen (Severnaja Dvina Mündung)
-Arkhangelsk, Binnenhafen, (Severnaja Dvina Mündung)
+Arkhangelsk, Binnenhafen (Severnaja Dvina Mündung)
 Sevilla (Guadalquivir, 80,0 km)
 Douro (Douro, 5,0 km)
 Sardoura (Douro, 49,0 km)
 Régua-Lamego (Douro, 101,0 km)
-Bordeaux (Gironde et Garonne, 359,0 km)
+Bordeaux (Gironde und Garonne, 359,0 km)
 Nantes (Loire, 645,0 km)
 Harlingen (Waddenmeer)
 Delfzijl (Waddenmeer)
@@ -1306,11 +1331,12 @@ Joensuu (346,0 km von der Mündung des Saimaa Kanals)
 Anklam (Peene, 95,0 km)
 Wageningen (Niederrhein, 903,2 km)
 Enschede (Twente Kanal, 49,8 km)
-Ibbenbüren (Mittelland Kanal, 5,0 km)
-Minden (Mittelland Kanal, 100,0–104,0 km)
-Hannover (Mittelland Kanal, 155,0–159,0 km)
-Mehrum* (Mittelland Kanal, 194,0 km)
-Braunschweig (Mittelland Kanal, 220,0 km)
+Ibbenbüren (Mittellandkanal, 5,0 km)
+Minden (Mittellandkanal, 100,0–104,0 km)
+Hannover (Mittellandkanal, 155,0–159,0 km)
+Mehrum* (Mittellandkanal, 194,0 km)
+Braunschweig (Mittellandkanal, 220,0 km)
+Braunschweig/Thune* (Mittellandkanal, 223,0 km)
 
 P 60-11-07
 P 60-11-08
@@ -1325,12 +1351,12 @@ P 70-04
 P 70-05
 P 70-06
 P 70-07
+P 70-08
 
 18
 
 Grosse Wasserstrassen von internationaler Bedeutung - Europäisches Übereink.
 
-P 70-08
 P 70-09
 P 70-10
 P 70-11
@@ -1372,31 +1398,31 @@ P 80-07
 P 80-08
 P 80-09
 P 80-10
+P 80-11
 
 0.747.207
 
-Braunschweig/Thune* (Mittelland Kanal, 223,0 km)
-Haldensleben (Mittelland Kanal, 301,0 km)
-Niegripp* (Elbe-Havel Kanal, 330,0 km)
+Haldensleben (Mittellandkanal, 301,0 km)
+Niegripp* (Elbe-Havel-Kanal, 330,0 km)
 Brandenburg* (Untere Havel Wasserstrasse, 60,0 km)
 Brandenburg (Untere Havel Wasserstrasse, 57,0 km)
 Deponie Deetz* (Untere Havel Wasserstrasse, 40,0 km)
 Spandau, Südhafen (Untere Havel Wasserstrasse, 2,0 km)
-Elblag (Zalew Wislany)
+Elblag (Zalew Wiślany)
 Kaliningrad, Seehafen (Pregola, 8,0 km)
-Kaliningrad, Binnenhafen, (Pregola, 9,0 km)
+Kaliningrad, Binnenhafen (Pregola, 9,0 km)
 Gouda (Hollandsche Ijssel, 1,4 km)
 Hengelo (Twente Kanal, 45,1 km)
 Almelo (Zij Kanal, 17,6 km)
-Osnabrück (Stich Kanal, 13,0 km)
-Hannover-Linden (Stich Kanal, 11,0 km)
-Hildesheim (Stich Kanal, 15,0 km)
-Salzgitter (Stich Kanal, 15,0 km)
+Osnabrück (Stichkanal, 13,0 km)
+Hannover-Linden (Stichkanal, 11,0 km)
+Hildesheim (Stichkanal, 15,0 km)
+Salzgitter (Stichkanal, 15,0 km)
 Warenterminal* (Spreeabzweigung bei 0,0 km)
 Nonnendamm (Spree, 2,0 km)
-Reuter Elektrizitätswerk* (Spree 3,0 km)
+Reuter Elektrizitätswerk* (Spree, 3,0 km)
 Charlottenburg Elektrizitätswerk* (Spree, 8,0 km)
-Berliner Westhafen (Westhafen Kanal, 3,0 km)
+Berliner Westhafen (Westhafenkanal, 3,0 km)
 Berliner Osthafen (Spree, 21,0 km)
 Klingenberg Wärmekraftwerk (Spree, 25,0 km)
 Elektrizitätswerk Moabit* (Berlin-Spandauer Schifffahrtskanal, 9,0 km)
@@ -1418,12 +1444,12 @@ Thionville-Illange (Mosel, 271,9–270,1 km)
 Mertert (Mosel, 208,0 km)
 Trier (Mosel, 184,0 km)
 Bingen (Rhein, 527,0 km)
+Wiesbaden (Rhein, 500,0 km)
 
 19
 
 0.747.207
 
-P 80-11
 P 80-12
 P 80-13
 P 80-14
@@ -1466,12 +1492,12 @@ P 80-47ter
 P 80-48
 P 80-48bis
 P 80-49
+P 80-50
 
 20
 
 Schifffahrt
 
-Wiesbaden (Rhein, 500,0 km)
 Mainz (Rhein, 500,0 km)
 Flörsheim* (Main, 9,0 km)
 Raunheim* (Main, 14,0 km)
@@ -1484,13 +1510,13 @@ Hanau (Main, 56,0–60,0 km)
 Grosskrotzenburg* (Main, 62,0 km)
 Stockstadt (Main, 82,0 km)
 Aschaffenburg (Main, 83,0 km)
-Triefenstein* (Main 173,0 km)
+Triefenstein* (Main, 173,0 km)
 Karlstadt* (Main, 227,0 km)
 Würzburg (Main, 246,0–251,0 km)
 Schweinfurt (Main, 330,0 km)
-Bamberg (Main-Donau Kanal, 3,0 km)
-Erlangen (Main-Donau Kanal, 46,0 km)
-Nürnberg (Main-Donau Kanal, 72,0 km)
+Bamberg (Main-Donau-Kanal, 3,0 km)
+Erlangen (Main-Donau-Kanal, 46,0 km)
+Nürnberg (Main-Donau-Kanal, 72,0 km)
 Regensburg (Donau, 2370,0–2378,0 km)
 Deggendorf* (Donau, 2281,0–2284,0 km)
 Linz (Donau, 2128,2–2130,6 km)
@@ -1501,23 +1527,23 @@ Wien (Donau, 1916,8–1920,2 km)
 Bratislava (Donau, 1867,0 km)
 Györ-Gönyu (Donau, 1807,0 km)
 Komarno (Donau, 1767,1 km)
-Sturovo (Donau, 1722,0 km)
+Štúrovo (Donau, 1722,0 km)
 Budapest (Donau, 1640,0 km)
-Szazhalombatta (Donau, 1618,7 km)
+Szàzhalombatta (Donau, 1618,7 km)
 Dunaujvaros (Donau, 1579,0 km)
-Dunaföldvar (Donau, 1563,0 km)
+Dunaföldvàr (Donau, 1563,0 km)
 Baja (Donau, 1480,0 km)
 Apatin (Donau, 1401,5 km)
 Vukovar (Donau, 1333,1 km)
 Bačka Palanka (Donau, 1295,0 km)
 Novi Sad (Donau, 1253,5 km)
-Belgrad (Donau, 1170,0 km)
+Beograd (Donau, 1170,0 km)
 Pančevo (Donau, 1152,8 km)
 Smederevo (Donau, 1116,3 km)
+Orsova (Donau, 954,0 km)
 
 Grosse Wasserstrassen von internationaler Bedeutung - Europäisches Übereink.
 
-P 80-50
 P 80-51
 P 80-52
 P 80-53
@@ -1527,20 +1553,20 @@ P 80-56
 P 80-57
 P 80-58
 P 80-59
+P 80-59bis
 P 80-60
 P 80-61
 P 80-62
 P 80-63
 P 80-64
+P 80-01-02
 P 80-04-01
 
 P 80-06-01
 P 80-08-01
 P 80-01-01
-P 80-01-02
 P 80-14-01
 P 80-14-02
-P 80-14-03
 P 80-09-01
 P 80-09-02
 P 80-09-03
@@ -1554,10 +1580,10 @@ P 81-07
 P 81-08
 P 81-09
 P 81-10
+P 81-11
 
 0.747.207
 
-Orsova (Donau, 954,0 km)
 Turnu Severin (Donau, 931,0 km)
 Prahovo (Donau, 861,0 km)
 Lom (Donau, 743,0 km)
@@ -1567,42 +1593,43 @@ Roussé (Donau, 495,0 km)
 Giurgiu (Donau, 493,0 km)
 Oltenitza (Donau, 430,0 km)
 Calarasi (Donau, 370,5 km)
-Braila (Donau, 172,0–168,5 km)
-Galati (Donau, 157,0–145,4 km)
-Giurgiulesti (Donau, 133,0 km)3)
+Cernavoda (Donau-Schwarzes Meer Kanal, 0,0 km)
+Braila (Donau, 168,5–172,0 km)
+Galati (Donau, 76,0 Mm–160,0 Mm)
+Giurgiulesti (Donau, 133,0 km)4
 Réni (Donau, 128,0 km)
-Tulcea (Donau, 73,5–70,0 km)
+Tulcea (Donau, 34,0 Mm–42,0 Mm)
+Senta (Tisza, 122,0 km)
 Autonome Häfen von Paris:
-Gennevilliers (Seine, 194,7 km)
-Bonneuil-Vigneux (Seine, 169,7 km)
-Evry (Seine, 137,8 km)
-Melun (Seine, 110,0 km)
-Limay-Porcheville (Seine, 109,0 km)
-Montereau (Seine, 67,4 km)
-Nanterre (Seine, 39,4 km)
-Bruyères-sur-Oise (Oise, 96,9 km)
-St. Ouen-l’Aumône (Oise, 119,2 km)
+Gennevilliers (Seine, 194,7 km);
+Bonneuil-Vigneux (Seine, 169,7 km);
+Evry (Seine, 137,8 km);
+Melun (Seine, 110,0 km);
+Limay-Porcheville (Seine,109,0 km);
+Montereau (Seine, 67,4 km);
+Nanterre (Seine, 39,4 km);
+Bruyères-sur-Oise (Oise, 96,9 km);
+St. Ouen-l’Aumône (Oise, 119,2 km);
 Lagny (Marne, 149,8 km)
-Dillingen (Sarre, 59,0 km)
+Dillingen (Saar, 59,0 km)
 Osijek (Drava, 14,0 km)
 Szeged (Tisza, 170,0 km)
-Senta (Tisza, 122,0 km)
-Cernavoda (Donau-Schwarzes Meer Kanal, 0,0 km)
 Medgidia (Donau-Schwarzes Meer Kanal, 27,5 km)
 Constanta (Donau-Schwarzes Meer Kanal, 64,0 km)
 Ismaïl (Kilia-Donau Arm, 93,0 km)
 Kilia (Kilia-Donau Arm, 47,0 km)
 Oust-Dunaïsk (Kilia-Donau Arm, 1,0 km)
-Komarno (Vah, 0,0 km)
-Sala (Vah, 54,4–54,8 km)
-Sered (Vah, 73,8–74,3 km)
-Hlohovec (Vah, 124,4–124,7 km)
-Piestany (Vah, 124,4–127,7 km)
-Nove mesto nad Vahom (Vah, 137,4–137,7 km)
-Trencin (Vah, 158,5–159,0 km)
-Dubnica (Vah, 168,1–168,5 km)
-Puchov (Vah, 192,9–193,4 km)
-Povazska Bystrica (Vah, 210,8–211,2 km)
+Komárno (Váh, 0,0 km)
+Šaľa (Váh, 54,4–54,8 km)
+Sereď (Váh, 73,8–74,3 km)
+Hlohovec (Váh, 124,4–124,7 km)
+Piešťany (Váh, 124,4–127,7 km)
+Nové mesto nad Váhom (Váh, 137,4–137,7 km)
+Trenčín (Váh, 158,5–159,0 km)
+Dubnica (Váh, 168,1–168,5 km)
+Púchov (Váh, 192,9–193,4 km)
+Považská Bystrica (Váh, 210,8–211,2 km)
+Žilina (Váh, 242,0–243,0 km)
 
 21
 
@@ -1610,7 +1637,6 @@ Povazska Bystrica (Vah, 210,8–211,2 km)
 
 Schifffahrt
 
-P 81-11
 P 81-12
 P 90-01
 P 90-02
@@ -1631,20 +1657,19 @@ P 91-09
 P 91-10
 P 91-11
 
-Zilina (Vah, 242,0–243,0 km)
-Cadca (Vah – Oder Verbindung, … km)3)
+Čadca (Váh – Oder Verbindung, … km)4
 Taganrog (Taganrog Bucht)
 Eysk (Taganrog Bucht)
-Azov (Don, 3168,0 km)2)
-Rostov (Don, 3134,0 km)2)
-Oust-Donetsk (Don, 2997,0 km)2)
+Azov (Don, 3168,0 km)3
+Rostov (Don, 3134,0 km)3
+Oust-Donetsk (Don, 2997,0 km)3
 Belgorod Dnestrovskiy (Dnestr-Mündung)
 Bender (Nistru, 228,0 km)
-Mailänder Terminal (Mailand-Po Kanal, 0,0 km)4)
-Lodi (Mailand-Po Kanal, 20,0 km vom Mailänder Terminal)4)
+Mailänder Terminal (Mailand-Po Kanal, 0,0 km)5
+Lodi (Mailand-Po Kanal, 20,0 km vom Mailänder Terminal)5
 Pizzighettone (Mailand-Po Kanal, 40,0 km vom Mailänder Terminal)
 Cremona (Po, 55,0 km vom Mailänder Terminal)
-Emilia Centrale (Po, 145,0 km vom Mailänder Terminal)4)
+Emilia Centrale (Po, 145,0 km vom Mailänder Terminal)5
 Ferrara (Po, 200,0 km vom Mailänder Terminal)
 Adria (Seitenstrasse des Veneta, 265,0 km vom Mailänder Terminal)
 Chioggia (Seitenstrasse des Veneta, 285,0 km vom Mailänder Terminal)
@@ -1653,15 +1678,15 @@ Nogaro (Seitenstrasse des Veneta, 355,0 km vom Mailänder Terminal)
 Monfalcone (Seitenstrasse des Veneta, 410,0 km vom Mailänder
 Terminal)
 Triest (Adria)
-Piacenza (Po, 35,0 km des Conca di Cremona)
-Pavia (Ticino, 98,0 km des Conca di Cremona)
-Casale Monferrato (Po, 183,0 km des Conca di Cremona)
+Piacenza (Po, 35,0 km der Conca di Cremona)
+Pavia (Ticino, 98,0 km der Conca di Cremona)
+Casale Monferrato (Po, 183,0 km der Conca di Cremona)
 Garibaldi (Ferrara Wasserstrasse, 80,0 km von Ferrara)
 Porto Tolle (Po Grande, 260,0 km vom Mailänder Terminal)
 Mantova (Fissero-Tartaro-Canalbianco Wasserstrasse, 0,0 km)
-Ostiglia (Fissero-Tartaro-Canalbianco Wasserstrasse, 30,0 km)4)
-Legnago (Fissero-Tartaro-Canalbianco Wasserstrasse, 65,0 km)4)
-Rovigo (Fissero-Tartaro-Canalbianco Wasserstrasse, 140,0 km)
+Ostiglia (Fissero-Tartaro-Canalbianco Wasserstrasse, 30,0 km)5
+Legnago (Fissero-Tartaro-Canalbianco Wasserstrasse, 65,0 km)5
+Rovigo (Fissero-Tartaro-Canalbianco Wasserstrasse, 140,0 km)5
 Conca di Volta Grimana (Fissero-Tartaro-Canalbianco Wasserstrasse,
 170,0 km)
 
@@ -1676,17 +1701,20 @@ P 91-01-02
 P 91-01-03
 P 91-01-04
 P 91-01-05
-1)
+1
 
-2)
-3)
-4)
+2
+3
+4
+5
 
 22
 
 Die Entfernungen, die Häfen an der Elbe betreffen wurden wie folgt gemessen:
 in Deutschland, ab der tschechisch-deutschen Grenze; in der Tschechischen Republik,
 ab dem Elbe-Vltava Verbindungskanal in Melnik.
+Die Entfernungen, die litauische Häfen betreffen werden ab dem Seehafen Klaipeda
+gemessen.
 Entfernung ab Moskauer Südhafen.
 In Planung.
 Im Bau oder in Planung.
@@ -1910,13 +1938,13 @@ Länge
 
 Typ des Verbandes: allgemeine Merkmale
 
-Schiffstyp: allgemeine Merkmale
-
 Bezeichnung
 
 Schubverbände
 
 Selbstfahrer und Schleppverbände
+
+Schiffstyp: allgemeine Merkmale
 
 Vb
 
@@ -2046,6 +2074,9 @@ T (t)
 
 8
 
+33,0–
+34,21)
+
 2,50–
 4,50
 
@@ -2057,8 +2088,7 @@ T (t)
 
 195–
 2001)
-33,0–
-34,21)
+275–285
 
 2,50–
 4,50
@@ -2068,19 +2098,17 @@ T (t)
 270–
 2801)
 
-275–285
-
-11
-
 d (m)
 
 Tiefgang6)
 
-10
+11
 
 B (m)
 
 Breite
+
+10
 
 9
 
@@ -2090,13 +2118,13 @@ Länge
 
 Typ des Verbandes: allgemeine Merkmale
 
-Schiffstyp: allgemeine Merkmale
-
 Bezeichnung
 
 Schubverbände
 
 Selbstfahrer und Schleppverbände
+
+Schiffstyp: allgemeine Merkmale
 
 14 500–
 27 000
