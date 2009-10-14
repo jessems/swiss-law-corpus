@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 05.01"
 title: "Règlement d’application de la loi sur la promotion de l’agriculture"
 lang: "fr"
-version: "2009-01-29"
-source: "https://www.lexfind.ch/tolv/178240/fr"
+version: "2009-10-15"
+source: "https://www.lexfind.ch/tolv/178241/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31686"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 6 décembre 2004
 (Entrée en vigueur : 1 er janvier 2005)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
-vu la loi sur la promotion de l'agriculture, du 21 octobre 2004 (ci-après : loi),
+vu la loi sur la promotion de l'agriculture, du 21 octobre 2004 (ci-après : la loi),
 arrête :
 
 Chapitre I Dispositions générales
@@ -32,7 +32,7 @@ Missions
 1 La commission d'attribution du fonds de promotion agricole (ci-après : la commission de promotion) est chargée de l'affectation du fonds de promotion agricole, destiné à financer les
 mesures prévues par le chapitre III de la loi.
 2 A ce titre, elle est notamment chargée :
-a) de prendre connaissance du rapport annuel de l'office de promotion des produits agricoles de Genève (ci-après : OPAGE) et de discuter de son contenu;
+a) de prendre connaissance du rapport annuel de l'office de promotion des produits agricoles de Genève (ci-après : l’OPAGE) et de discuter de son contenu;
 b) d’examiner, avant son échéance, le contrat de prestations conclu entre l'Etat de Genève et l'OPAGE et de formuler toute proposition utile concernant son renouvellement;
 c) d’examiner et de discuter des propositions d'actions de promotion menées par l'administration;
 d) d’agir en tant qu'organe de conseil de la marque de garantie « Genève Région – Terre Avenir »;
@@ -75,15 +75,15 @@ g) 1 représentant de l'horticulture.
 2 La commission de compensation se réunit en fonction des besoins.
 3 Sous réserve des compétences de l'office fédéral de l'agriculture et de la direction générale (3), elle est chargée, après étude, de statuer sur les demandes de prêts qui lui sont
 soumises.
-4 Elle élabore une directive fixant les principes de subventionnement en matière d'améliorations structurelles. La direction générale (3) est chargée d'appliquer cette directive.
+4 Elle élabore des directives fixant les principes d'octroi de prêts et subventions en matière d'améliorations structurelles. La direction générale est chargée d'appliquer ces directives. (5)
 5 Elle tient un procès-verbal de ses séances et son secrétariat est assuré par la direction générale (3).
 
 Chapitre II Production
 Art. 4 Soutien du canton
 1 Durant la phase de mise en œuvre de modes de production particulièrement respectueux de l'environnement et des espèces animales, dont l'agriculture biologique, la direction
-générale(3) apporte un soutien approprié, notamment en fonction des unités de main d'œuvre standard (ci-après : UMOS) de l'exploitation.
+générale apporte un soutien approprié, notamment en fonction des unités de main d'œuvre standard (ci-après : UMOS) ou réelle de l'exploitation. (5)
 2 L'aide n'est versée que si l'exploitation exige le travail d'au moins 0,25 UMOS.
-3 Elle est octroyée durant les deux années suivant le début de la mise en œuvre de ces modes de production.
+3 Sous réserve d'une reconversion sectorielle ou parcellaire, elle est octroyée durant les 2 années suivant le début de la mise en œuvre de ces modes de production. (5)
 4 La direction générale (3) peut faire appel à des experts, afin de déterminer si les modes de production concernés sont particulièrement respectueux de l'environnement et des espèces
 animales.
 
@@ -93,14 +93,19 @@ Art. 5 Principe
 demande des consommateurs, ainsi qu'avec les principes de la souveraineté alimentaire.
 2 Il soutient notamment des projets permettant de créer des plus-values et des emplois devant correspondre aux exigences de l'article 45, alinéa 1 du présent règlement.
 3 Lorsque le requérant est une exploitation, cette dernière doit exiger le travail d'au moins 0,25 UMOS.
+Art. 5A (5) Projets novateurs
+1 La direction générale peut soutenir financièrement les projets ayant pour objectif le développement de productions, produits ou projets agricoles novateurs dans le canton de Genève.
+2 Les demandes de soutien financier doivent être déposées auprès de la direction générale.
+3 La décision d'octroi peut être assortie de conditions et charges.
+4 Les modalités de traitement des dossiers et d'octroi des subventions sont réglées par voie de directive.
 Art. 6 Sensibilisation et éducation à l'agriculture et à l'alimentation
+
 1 La direction générale (3) collabore avec le département de l'instruction publique, en vue de la prise en compte des rôles et fonctions de l'agriculture dans les programmes d'étude des
 disciplines scolaires concernées, de la promotion d'une alimentation saine et équilibrée et du développement du goût.
 2 Elle encourage les activités éducatives touchant à l'agriculture, en particulier celles liées à la découverte des tâches agricoles, aux méthodes de production et de distribution des
 produits agricoles et au métier d'agriculteur, notamment par le biais de visites d'exploitations agricoles.
 Art. 7 Liens entre la ville et la campagne
 1 La direction générale (3) entreprend et favorise les mesures renforçant le lien de confiance entre producteurs et consommateurs, notamment en vue de mieux informer ces derniers
-
 sur les implications de leurs actes d'achats.
 2 Elle soutient, en particulier, la vente directe, dans la mesure où les produits proposés proviennent essentiellement de l'agriculture genevoise; la provenance des produits doit être
 clairement identifiée.
@@ -110,10 +115,13 @@ Art. 8 Observatoires du marché
 de l'évolution des ventes, en volume et en valeur.
 3 La direction générale (3) s'assure que les informations recueillies dans ce cadre et qui lui auront été communiquées, soient diffusées à tous les partenaires intéressés.
 Art. 9 Marques de garantie et appellations
-1 La direction générale (3) peut initier et soutenir le développement des marques de garantie et d'appellation d'origine, notamment en favorisant la mise en place de groupements ou de
+La direction générale (3) peut initier et soutenir le développement des marques de garantie et d'appellation d'origine, notamment en favorisant la mise en place de groupements ou de
 filières qui mettent en œuvre ces démarches.
-2 La marque de garantie « Genève Région – Terre Avenir » est administrée par la direction générale (3), qui, en collaboration avec les partenaires de la marque, prend toutes mesures
+Art. 9A (5) Marque de garantie « Genève Région – Terre Avenir »
+1 La marque de garantie « Genève Région – Terre Avenir » est instituée en application de l'article 12 de la loi.
+2 Elle est administrée par la direction générale, qui, assistée dans sa tâche par divers groupes de travail et en collaboration avec les partenaires de la marque, prend toutes mesures
 utiles afin d'assurer la pérennité et le développement de cette dernière.
+3 La promotion et la communication de la marque de garantie sont assurées par l'OPAGE.
 Art. 10 Commercialisation
 1 La direction générale (3) entretient des relations avec les grands distributeurs, afin, notamment, que la marque « Genève Région – Terre Avenir » soit présente dans leurs surfaces.
 2 Elle soutient les projets dont le but consiste à développer une agriculture basée sur des contrats entre la production, la distribution et la consommation, et en particulier ceux
@@ -128,10 +136,10 @@ dans le respect des principes énoncés par la loi.
 Chapitre IV Crédits d'investissements et désendettement
 Section 1 Dispositions générales
 Art. 11 Principe
-1 Les prêts ressortant du présent chapitre sont octroyés conformément aux prescriptions de l'ordonnance sur les améliorations structurelles dans l'agriculture, du 7 décembre 1998
-(OAS), de l'ordonnance sur les mesures d'accompagnement social dans l'agriculture, du 26 novembre 2003 (OMAS), et de l'ordonnance de l'office fédéral de l’agriculture sur les aides
+1 Les prêts ressortant du présent chapitre sont octroyés conformément aux prescriptions de l'ordonnance sur les améliorations structurelles dans l’agriculture, du 7 décembre 1998
+(OAS), de l'ordonnance sur les mesures d'accompagnement social dans l'agriculture, du 26 novembre 2003 (OMAS), et de l'ordonnance de l'Office fédéral de l'agriculture sur les aides
 à l'investissement et les mesures d'accompagnement social dans l'agriculture, du 26 novembre 2003 (OIMAS), à moins que, s'agissant des mesures exclusivement financées par le
-canton, le présent règlement n'en dispose autrement.
+canton, le présent règlement ou les directives édictées par la commission de compensation n'en disposent autrement.(5)
 2 Ces prêts sont versés soit pour des mesures propres à la Confédération, soit en complément des aides fédérales, sous forme d'une majoration des forfaits prévus par la
 Confédération, soit pour des mesures propres au canton.
 Art. 12 Ayants droit
@@ -167,35 +175,48 @@ Les prêts peuvent être révoqués par la direction générale (3), conforméme
 et, notamment, en cas de cessation d'exploitation, d'aliénation partielle ou totale de cette dernière, ou de non-respect des conditions et charges stipulées.
 Art. 18 Remboursement des prêts
 La direction générale (3) peut fixer un remboursement annuel inférieur au montant prévu par la Confédération.
+Art. 18A(5) Interdiction de concurrencer les entreprises existantes
+Publication
+
+1 Les demandes concernant les mesures visées à l'article 13, alinéa 1, de l’ordonnance sur les améliorations structurelles dans l’agriculture, du 7 décembre 1998, sont publiées dans la
+Feuille d'avis officielle.
+Observations
+
+2 Pendant un délai de 10 jours à compter de la publication, les entreprises concernées visées à l'article 13, alinéa 1, de l’ordonnance sur les améliorations structurelles dans
+l’agriculture, du 7 décembre 1998, peuvent adresser leurs observations à la direction générale, qui les transmet à la commission de compensation.
 
 Section 2 Crédits d'investissements
-Art. 19 Types de prêts
-Les différents types de prêts pouvant être octroyés par le canton sont les suivants :
-a) une aide initiale pour les exploitations exigeant au moins 1 UMOS et dont l'âge de l'exploitant ne dépasse pas 40 ans révolus.
-Cette aide s'élève à 90 000 F pour une exploitation exigeant de 1 à 1,19 UMOS et, au-delà, correspond au forfait prévu par la Confédération dans l'ordonnance de l'office fédéral
-de l’agriculture sur les aides à l'investissement et les mesures d'accompagnement social dans l'agriculture, du 26 novembre 2003 (OIMAS);
-b) une aide pour des mesures s'inscrivant dans le cadre de l'article 46, alinéa 7, de l'ordonnance sur les améliorations structurelles dans l'agriculture, du 7 décembre 1998 (OAS),
-ainsi que pour des maisons d'habitation, des bâtiments d'exploitation destinés, soit aux animaux consommant des fourrages grossiers, soit aux porcs et à la volaille,
-conformément à l'annexe 4 de l'OIMAS.
-Cette aide correspond au montant prévu par la Confédération lorsque l'exploitation exige moins de 1,2 UMOS et, à partir de ce coefficient, les montants sont majorés de 20% au
+Art. 19(5) Mesures individuelles – types de prêts
+Les différents types de prêts pouvant être octroyés par le canton pour des mesures individuelles sont les suivants :
+a) une aide initiale pour les exploitations exigeant au moins 1 UMOS et dont l'âge de l'exploitant ne dépasse pas 40 ans révolus, s'élevant à 100 000 F.
+A partir de 1,25 UMOS, cette aide correspond aux forfaits prévus par la Confédération dans l'ordonnance de l'Office fédéral de l'agriculture sur les aides à l'investissement et les
+mesures d'accompagnement social dans l'agriculture, du 26 novembre 2003;
+b) une aide pour des mesures individuelles s'inscrivant dans le cadre de l'article 46, alinéa 7, de l'ordonnance sur les améliorations structurelles dans l’agriculture, du 7 décembre
+1998, ainsi que pour des maisons d'habitation, des bâtiments d'exploitation destinés, soit aux animaux consommant des fourrages grossiers, soit aux porcs et à la volaille,
+conformément à l'annexe 4 de l'ordonnance de l'Office fédéral de l'agriculture sur les aides à l'investissement et les mesures d'accompagnement social dans l'agriculture, du 26
+novembre 2003.
+Cette aide correspond au montant prévu par la Confédération lorsque l'exploitation exige moins de 1,25 UMOS et, à partir de ce coefficient, les montants sont majorés de 20% au
 plus, à l'exception de ceux relatifs aux hangars et remises, qui sont majorés de 50% au maximum;
 c) une aide pour l'acquisition d'une entreprise agricole de tiers, même si le bénéficiaire n'a pas exploité cette dernière pendant 6 ans au moins, en dérogation de l'article 44, alinéa
-3, lettre b, de l'OAS.
-Cette aide s'élève au montant prévu par la Confédération lorsque l'exploitation exige moins de 1,2 UMOS, et, à partir de ce coefficient, les montants sont majorés de 20% au
-plus;
+2, lettre b, de l'ordonnance sur les améliorations structurelles dans l’agriculture, du 7 décembre 1998. Cette aide s'élève au montant prévu par la Confédération lorsque
+l'exploitation exige moins de 1,25 UMOS et, à partir de ce coefficient, les montants sont majorés de 20% au plus;
 d) une aide pour l'acquisition de machines destinées à la transformation, au conditionnement et au stockage de produits provenant majoritairement de l'exploitation.
-Cette aide s'élève au maximum à 40% du coût de l'investissement;
-
+Cette aide s'élève au maximum à 50% du coût de l'investissement;
 e) une aide pour l'acquisition de machines et véhicules d'exploitation.
-Cette aide s'élève à :
-1° 30% au maximum du coût de l'investissement, lorsqu'une seule exploitation est concernée,
-2° 40% au maximum pour 2 exploitations,
-3° 50% au maximum pour 3 exploitations et plus;
-f) une aide pour les infrastructures destinées à la vente directe de produits provenant principalement de l'exploitation et pour la création de chambres d'hôtes.
 Cette aide s'élève au maximum à 40% du coût de l'investissement;
+f) une aide pour les infrastructures destinées à la vente directe de produits provenant principalement de l'exploitation et pour la création de chambres d'hôtes.
+Cette aide s'élève au maximum à 50% du coût de l'investissement;
 g) une aide pour tout projet considéré, par la commission de compensation, comme judicieux pour l'exploitation.
+Art. 19A(5) Mesures collectives – types de prêts
+Les différents types de prêts pouvant être octroyés par le canton pour des mesures collectives sont les suivants :
+a) une aide pour les mesures visées aux articles 49 et 49a de l'ordonnance sur les améliorations structurelles dans l’agriculture, du 7 décembre 1998.
+Cette aide correspond aux forfaits prévus par la Confédération, lesquels peuvent être majorés de 20% au plus;
+b) une aide pour des projets particulièrement innovateurs.
+Cette aide s'élève au maximum à 65% du coût de l'investissement;
+c) une aide pour tout projet considéré, par la commission de compensation, comme judicieux pour les exploitations.
 Art. 20 Subvention assortie aux crédits d'investissement
-Les prêts versés au titre de crédit d'investissement peuvent être assortis d'une subvention, fixée au cas par cas, mais qui ne peut excéder 25% du montant des prêts.
+1 Les prêts versés au titre de crédit d'investissement peuvent être assortis d'une subvention, fixée au cas par cas, mais qui ne peut excéder 25% du montant des prêts.
+2 En sus, une subvention peut également couvrir tout ou partie des frais de constitution de garantie. (5)
 
 Section 3 Désendettement
 Art. 21 Limite d'intervention
@@ -206,29 +227,27 @@ Art. 22 Subvention assortie au désendettement
 que cette dernière soit supérieure.
 2 Le montant de cette subvention peut être revu si un changement est intervenu depuis son octroi, en particulier en raison d'une modification des taux hypothécaires.
 3 Le montant du remboursement annuel des prêts est déduit de la subvention.
+4 En sus, une subvention peut également couvrir tout ou partie des frais de constitution de garantie. (5)
 
 Chapitre V Subventions au titre des améliorations structurelles
 Section 1 Prime pour l'arrachage de vignes
 Art. 23 Principe
-1 La direction générale (3) octroie, au titre de subvention, une prime à l'arrachage volontaire de vignes sises dans le cadastre viticole à destination vinicole commerciale, mais peu
-propices à la culture de la vigne, moyennant une interdiction de plantation pendant 10 ans.
-2 La direction générale (3) peut également accorder une prime poursuivant le même objectif pour les vignes visées à l'article 69, alinéa 2, du règlement sur les vins genevois, du 28 juin
-2000.
+La direction générale (3) octroie, au titre de subvention, une prime à l'arrachage volontaire de vignes sises dans le cadastre viticole à destination vinicole commerciale, mais peu propices
+à la culture de la vigne, moyennant une interdiction de plantation pendant 10 ans.
 Art. 24 Ayants droit
 Peuvent bénéficier d'une prime à l'arrachage, les propriétaires ou exploitants de vignes.
 Art. 25 Surfaces
 Les requêtes portant sur des surfaces viticoles inférieures à 500 m 2 ne sont pas prises en considération.
 Art. 26 Caractéristiques des vignes prises en considération
-1 Les vignes concernées par les primes à l'arrachage sont définies à l'article 1 de l'ordonnance fédérale sur la viticulture et l'importation de vin, du 7 décembre 1998 (ci-après :
-ordonnance sur le vin), et à l'article 7, alinéa 1, de la loi sur la viticulture, du 17 mars 2000 (ci-après : loi sur la viticulture).
+1 Les vignes concernées par les primes à l'arrachage sont définies à l'article 1 de l'ordonnance fédérale sur la viticulture et l'importation de vin, du 14 novembre 2007 (ci-après :
+l’ordonnance sur le vin), et à l'article 7, alinéa 1, de la loi sur la viticulture, du 17 mars 2000 (ci-après : la loi sur la viticulture). (5)
 2 Ces vignes doivent être situées sur le territoire du canton de Genève, être incluses dans le cadastre viticole à destination vinicole commerciale et être situées en dehors d’une zone à
 bâtir.
-3 Elles doivent être peu propices à la culture de la vigne, soit ne pas répondre aux critères énoncés aux articles 2, alinéa 2, de l'ordonnance sur le vin, et 10 du règlement d'application
-de la loi sur la viticulture, du 25 juillet 2001. Peuvent également être prises en considération, à titre exceptionnel, les vignes qui, même si elles répondent aux dits critères, ne font pas
-partie d'une entité viticole significative, en regard du cadastre viticole.
+3 Elles doivent être peu propices à la culture de la vigne, soit ne pas répondre aux critères énoncés à l'article 2, alinéa 2, de l'ordonnance sur le vin. Peuvent également être prises en
+considération, à titre exceptionnel, les vignes qui, même si elles répondent aux dits critères, ne font pas partie d'une entité viticole significative, en regard du cadastre viticole.(5)
 4 Elles doivent être plantées depuis au moins 3 ans et être entretenues.
-Art. 27 Cépages
-Peuvent être arrachés tous les cépages autorisés, au sens de l'article 15, alinéa 1, du règlement d'application de la loi sur la viticulture, du 25 juillet 2001.
+Art. 27(5) Cépages
+Peuvent bénéficier d’une prime à l’arrachage tous les cépages autorisés à la plantation sur le territoire du canton.
 Art. 28 Montant des primes
 Le montant des primes est fixé à 50 000 F par hectare.
 Art. 29 Requêtes
@@ -246,6 +265,7 @@ Art. 30 Arrachage
 2 Après l'arrachage, les droits de production ne sont plus octroyés pour les surfaces concernées.
 Art. 31 Conditions
 1 Les surfaces au bénéfice de la mesure volontaire d'arrachage ne peuvent être reconstituées en vigne et sont exclues du cadastre viticole.
+
 2 La direction générale (3) peut fixer des conditions supplémentaires.
 Art. 32 Convention
 Une convention peut être conclue avec la direction générale (3), de manière à apporter des précisions, en cas de nécessité, sur les conditions et charges particulières incombant au
@@ -254,8 +274,9 @@ Art. 33 Non-respect des conditions et charges
 En cas de non-respect, par le bénéficiaire, des conditions et charges liées à l'octroi des primes, la direction générale (3) peut exiger la restitution totale ou partielle de ces dernières.
 
 Section 2 Projets définis par la commission de compensation
-Art. 34 Autres subventions
-La direction générale (3) peut accorder des subventions pour soutenir des projets s'inscrivant dans le cadre de la directive édictée par la commission de compensation.
+Art. 34(5) Autres subventions
+1 La direction générale peut accorder des subventions pour soutenir des projets s'inscrivant dans le cadre des directives édictées par la commission de compensation.
+2 Une subvention destinée à couvrir tout ou partie des frais de fonctionnement des entités actives en matière d'améliorations structurelles peut également être accordée.
 
 Chapitre VI Préservation de l'espace rural et des ressources naturelles
 Section 1 Mesures d'aménagement
@@ -265,7 +286,6 @@ fait l’objet d’une compensation financière.
 2 Cette compensation est due soit par la Confédération, le canton ou les communes concernées et alimente le fonds de compensation agricole.
 Elle s’élève, en principe, à :
 a) 8 F/m2 en cas de perte définitive de la surface agricole utile;
-
 b) 3 F/m2 dans tous les autres cas.
 3 Toutefois, tant qu’un régime de compensation n’est pas instauré en vertu de l’article 5 de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, la compensation du canton
 est fixée forfaitairement et figure au budget de l’Etat des entités concernées.
@@ -274,13 +294,20 @@ est fixée forfaitairement et figure au budget de l’Etat des entités concern�
 communiquées par le département des constructions et des technologies de l’information. (1) Les entités du canton qui doivent s’acquitter d’une compensation financière la versent
 spontanément à la direction générale(3) dès qu’elle est exigible.
 
-Section 2 Protection des végétaux
+Section 2 Mesures de protection (5)
+Art. 35A(5) Protection des ressources naturelles
+1 La direction générale peut soutenir financièrement les projets et activités agricoles visant à préserver ou améliorer les ressources naturelles et le paysage, telles que notamment les
+modifications apportées aux systèmes d'évacuation des eaux des exploitants en vue de protéger le milieu naturel récepteur.
+2 Les demandes de soutien financier doivent être déposées auprès de la direction générale, qui collabore avec les services spécialisés en particulier pour l'examen et l'instruction des
+dossiers.
+3 La décision d'octroi peut être assortie de conditions et charges.
+4 Les modalités de traitement des dossiers et d'octroi des subventions sont réglées par voie de directive.
 Art. 36 Protection des cultures
 1 Les cultures agricoles et horticoles productrices sont protégées conformément aux prescriptions de l'ordonnance sur la protection des végétaux, du 28 février 2001 (OPV), de
-l'ordonnance du département fédéral de l'économie sur les végétaux interdits, du 15 avril 2002, et de l'ordonnance du département fédéral de l'économie sur les contributions fédérales
+l'ordonnance du Département fédéral de l'économie sur les végétaux interdits, du 15 avril 2002, et de l'ordonnance du Département fédéral de l'économie sur les contributions fédérales
 aux indemnités versées à la suite de l'application de mesures phytosanitaires officielles à l'intérieur du pays, du 22 janvier 2001.
 2 Le canton peut également prendre des mesures phytosanitaires face à des organismes nuisibles.
-3 La direction générale (3) organise et gère la station phytosanitaire cantonale (ci-après : station).
+3 La direction générale (3) organise et gère la station phytosanitaire cantonale (ci-après : la station).
 Art. 37 Tâches de la direction générale (3)
 Les tâches de la direction générale (3) sont les suivantes :
 a) exécuter les mesures prévues par la législation fédérale, en matière de lutte contre les organismes nuisibles particulièrement dangereux, dits de quarantaine, et d'autres
@@ -319,6 +346,7 @@ b) des pertes financières résultant d'une interdiction de vente de plantes-hô
 Chapitre VII Vulgarisation agricole et recherche appliquée
 Art. 43 Moyens
 1 La direction générale (3) soutient la vulgarisation agricole et la recherche appliquée en relation avec les différents modes de production respectueux de l'environnement et des
+
 espèces animales et présentant un intérêt pour l'agriculture genevoise.
 2 A cette fin, elle peut conclure des mandats de prestations avec les organisations agricoles reconnues.
 3 En ce qui concerne les essais et études agricoles, elle peut développer des actions, en collaborant avec des organisations agricoles et des instituts de recherche reconnus.
@@ -345,54 +373,51 @@ contribution annuelle au fonds viti-vinicole et au fonds de promotion agricole.
 
 Chapitre IX Dispositions finales et transitoires
 Art. 46 Emoluments
-1 Les émoluments, pour les demandes formulées en vertu des chapitres II, III, et V de la loi sont perçus en fonction du montant de la subvention accordée, selon le barème suivant :
-a) jusqu'à 5 000 F :
-
-50 F
-
-b) au-delà de 5 000 et jusqu'à 20 000 F :
+1 Les demandes formulées en vertu du présent règlement font l'objet d'un émolument perçu en fonction du barème suivant :
+a) pour les subventions :
+1° jusqu'à 20 000 F
 
 100 F
 
-c) au-delà de 20 000 et jusqu'à 50 000 F :
-d) au-delà de 50 000 et jusqu'à 100 000 F :
-e) au-delà de 100 000 F :
+2° au-delà de 20 000 et jusqu'à 50 000 F
 
 300 F
+
+3° au-delà de 50 000 et jusqu'à 100 000 F
+
 600 F
+
+4° au-delà de 100 000 F
+
 1 000 F
 
-2 Si le droit fédéral le permet, les émoluments, pour les demandes formulées en vertu du chapitre IV de la loi sont perçus en fonction du montant du prêt accordé, selon le barème
-suivant :
-a) jusqu'à 25 000 F :
-
-50 F
-
-b) au-delà de 25 000 et jusqu'à 100 000 F :
+b) pour les prêts :
+1° jusqu'à 100 000 F
 
 100 F
 
-c) au-delà de 100 000 et jusqu'à 300 000 F :
+2° au-delà de 100 000 et jusqu'à 300 000 F
 
 250 F
 
-d) au-delà de 300 000 et jusqu'à 500 000 F :
+3° au-delà de 300 000 et jusqu'à 500 000 F
 
 400 F
 
-e) au-delà de 500 000 F :
+4° au-delà de 500 000 F
 
-500 F
+500 F (5)
 
-3 Lorsque le traitement d'une demande de contributions ou de prêts nécessite des démarches administratives complémentaires, du fait notamment d'indications incomplètes ou
+2 Lorsque le traitement d'une demande de contributions ou de prêts nécessite des démarches administratives complémentaires, du fait notamment d'indications incomplètes ou
 inexactes, de retard dans le dépôt de la requête ou de modifications par rapport au projet initial déposé, la direction générale (3) peut percevoir un émolument de 50 F à 500 F au
-maximum destiné à couvrir les frais administratifs supplémentaires. Il en va de même en cas de non respect de l'article 44, alinéa 6, du présent règlement.(4)
+maximum destiné à couvrir les frais administratifs supplémentaires. Il en va de même en cas de non respect de l'article 44, alinéa 6, du présent règlement.(5)
 Art. 47 Clause abrogatoire
 Sont abrogés :
 a) le règlement concernant les avances aux caisses locales de crédit agricole (système Raffeisen), du 15 avril 1930;
 b) le règlement relatif aux crédits d'investissement dans l'agriculture et à l'aide aux exploitations paysannes, du 8 août 1963;
 c) le règlement permettant d'octroyer des prêts aux entreprises maraîchères et horticoles sinistrées, du 10 juillet 1985;
-d) le règlement concernant la station phytosanitaire cantonale, du 3 décembre 1963.
+d) le règlement concernant la station phytosanitaire cantonale, du 3 décembre 1963;
+e) le règlement concernant le service d'inspection et de consultation en matière d'économie laitière, du 3 juillet 1996. (5)
 Art. 48 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 2005.
 
@@ -419,3 +444,7 @@ Modifications :
 34, 35/5, 36/3, 37 (note), 37, 38/1, 38/2, 39/1, 39/2, 39/3, 40/1, 42/1, 43/1, 46/3)
 4. n. : 44/6, 46/3 phr. 2; n.t. : 1, 2
 21.01.2009 29.01.2009
+5. n. : 5A, 9A, 18A, 19A, 20/2, 22/4, 35A, 47/e;
+07.10.2009 15.10.2009
+n.t. : 3/4, 4/1, 4/3, 11/1, 19, 26/1, 26/3, 27, 34, section 2 du chap. VI, 46/1;
+a. : 9/2, 23/2, 46/2 (d. : 46/3 >> 46/2)
