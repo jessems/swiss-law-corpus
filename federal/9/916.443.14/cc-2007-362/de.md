@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/362"
 title: "Verordnung vom 18. April 2007 über die Einfuhr von Heimtieren (EHtV)"
 short: "EHtV"
 lang: "de"
-version: "2009-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20090401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20090401-de-pdf-a.pdf"
+version: "2009-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20091019/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20091019-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.443.14
 
 (EHtV)
-vom 18. April 2007 (Stand am 1. April 2009)
+vom 18. April 2007 (Stand am 19. Oktober 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 25 Absatz 1 des Tierseuchengesetzes vom 1. Juli 19661,
@@ -368,8 +368,7 @@ SR 916.401
 
 Landwirtschaft
 
-dem Aufenthalt ohne Veterinärbescheinigung aus einem Staat nach Artikel 1
-Absatz 1 Buchstabe c eingeführt oder wiedereingeführt werden.15
+dem Aufenthalt ohne Veterinärbescheinigung aus einem Staat nach Artikel 1 Absatz 1 Buchstabe c eingeführt oder wiedereingeführt werden.15
 Art. 16
 
 Hunde, Katzen und Frettchen aus Staaten, in denen urbane Tollwut
@@ -570,11 +569,11 @@ Jamaika
 Japan
 Kaimaninseln
 Kanada
-
 22
 
-Fassung gemäss Ziff. I der V des EVD vom 23. Febr. 2009, in Kraft seit 1. April 2009
-(AS 2009 1037).
+Fassung gemäss Ziff. I der V des EVD vom 23. Febr. 2009 (AS 2009 1037). Bereinigt
+gemäss Ziff. I der V des EVD vom 2. Okt. 2009, in Kraft seit 19. Okt. 2009
+(AS 2009 5275).
 
 9
 
@@ -591,6 +590,7 @@ Russland
 Singapur
 St. Helena
 St. Kitts und Nevis
+St. Lucia
 St. Pierre und Miquelon
 St. Vincent und die Grenadinen
 Taiwan

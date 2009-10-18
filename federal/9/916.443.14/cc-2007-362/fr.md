@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/362"
 title: "Ordonnance du 18 avril 2007 concernant l'importation d'animaux de compagnie (OIAC)"
 short: "OIAC"
 lang: "fr"
-version: "2009-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20090401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20090401-fr-pdf-a.pdf"
+version: "2009-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20091019/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20091019-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 concernant l’importation d’animaux de compagnie
 (OIAC)
-du 18 avril 2007 (Etat le 1er avril 2009)
+du 18 avril 2007 (Etat le 19 octobre 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 25, al. 1, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -203,7 +203,6 @@ l’emblème de l’Union européenne et les indications concernant l’Union eu
 doivent être remplacés par ceux de l’Etat en question.
 2 Seul un vétérinaire habilité par l’autorité compétente peut apposer des inscriptions
 dans le passeport.
-
 9
 10
 
@@ -219,7 +218,8 @@ tél.: 052 224 54 54, fax: 052 224 54 74; courriel: verkauf@snv.ch.
 Le texte de cette norme peut être commandé auprès du Centre suisse d’information
 pour les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch);
 tél.: 052 224 54 54, fax: 052 224 54 74; courriel: verkauf@snv.ch.
-Décision 2003/803/CE du 26 nov. 2003 établissant un passeport type pour les mouvements intracommunautaires de chiens, de chats et de furets, JO L 312 du 27.11.2003, p. 1.
+Décision 2003/803/CE du 26 nov. 2003 établissant un passeport type pour les mouvements intracommunautaires de chiens, de chats et de furets, JO L 312 du 27.11.2003,
+p. 1.
 
 3
 
@@ -583,25 +583,26 @@ Bahreïn
 Barbade
 Bélarus
 Bermudes
-Bosnie et Herzégovine
+Bosnie-Herzégovine
 Canada
 Chili
 Emirats arabes unis
 Etats-Unis (y compris Guam)
 Hong-Kong
 Ile de l’Ascension
-Iles Cayman
+Iles Caïmans
 Iles Fidji
 Iles Malouines
-Iles Vierges britanniques
 22
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 23 fév. 2009, en vigueur depuis le
-1er avril 2009 (RO 2009 1037).
+Nouvelle teneur selon le ch. I de l’O du DFE du 23 fév. 2009 (RO 2009 1037).
+Mise à jour selon le ch. I de l'O de DFE du 2 oct. 2009, en vigueur depuis le 19 oct. 2009
+(RO 2009 5275).
 
 9
 
 916.443.14
+Iles Vierges britanniques
 Iles Wallis-et-Futuna
 Jamaïque
 Japon
@@ -616,6 +617,7 @@ Polynésie française
 Russie
 Saint-Kitts-et-Nevis
 Sainte-Hélène
+Sainte-Lucie
 Saint-Pierre-et-Miquelon
 Saint-Vincent-et-les-Grenadines
 Singapour
