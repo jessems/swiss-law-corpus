@@ -3,24 +3,26 @@ jurisdiction: "AI"
 number: "935.310"
 title: "Verordnung über das Gastgewerbe und den Handel mit alkoholischen Getränken"
 lang: "de"
-version: "2005-10-31"
-source: "https://www.lexfind.ch/tolv/187840/de"
+version: "2009-10-19"
+source: "https://www.lexfind.ch/tolv/3449/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1040"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Oktober 2009
 1
 
-1017
+935.310
 
 Verordnung
 über das Gastgewerbe und den Handel mit alkoholischen
 Getränken (Gastgewerbeverordnung, GaV)
 vom 20. Juni 19941
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf Art. 59 des Gesetzes über das Gastgewerbe und den Handel mit alkoholischen Getränken vom 24. April 1994 (GAG),2
 beschliesst:
+
 l. Patent- und Bewilligungsgesuche
 Art. 13
 1
@@ -36,45 +38,42 @@ b) Auszug aus dem Zentralstrafregister;
 c) Arztzeugnis;
 d) Ausweis über eine abgeschlossene Haftpflichtversicherung.
 
-Gesuche
-zur
-Führung
-eines
+Gesuche zur
+Führung eines
 Gastgewerbebetriebes
 
+Bewerber* um ein Patent im Sinne von Art. 10 GaG haben zusätzlich einen Fähigkeitsausweis über eine erfolgreich bestandene Fachprüfung für den Wirteberuf beizulegen.
 3
 
-Bewerber um ein Patent im Sinne von Art. 10 GAG haben zusätzlich einen Fähigkeitsausweis über eine erfolgreich bestandene Fachprüfung für den Wirteberuf beizulegen.
 Art. 24
 Gesuche um Erteilung eines Patentes für den Handel mit alkoholischen Getränken
 sind schriftlich dem Bezirksrat einzureichen.
 
-1 Mit Revisionen vom 14. September 1998 und 31. Oktober 2005.
+1 Mit Revisionen vom 14. September 1998, 31. Oktober 2005 und 19. Oktober 2009.
 2 Titel und Ingress abgeändert durch GrRB vom 31. Oktober 2005.
 3 Abgeändert (Abs. 3) durch GrRB vom 31. Oktober 2005.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 4 Bisherige Absatzzahl 1 und Abs. 2 aufgehoben durch GrRB vom 31. Oktober 2005.
 
 Gesuche für den
-Handel mit alkoholischen
-Getränken
+Handel mit alkoholischen Getränken
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Oktober 2009
 
-1017
+935.310
 
 2
 
 Art. 3
 Prüfung der Gesuche
 
-Der Bezirksrat prüft, ob die Voraussetzungen für die Erteilung des Patentes oder der
-Bewilligung vorliegen. Zu diesem Zweck können notfalls weitere Informationen eingeholt werden.
+Der Bezirksrat prüft, ob die Voraussetzungen für die Erteilung des Patentes oder
+der Bewilligung vorliegen. Zu diesem Zweck können notfalls weitere Informationen
+eingeholt werden.
 Art. 4
 
-Erteilung
-der
-Patente
-bzw.
+Erteilung der
+Patente bzw.
 Bewilligungen
 
 1
@@ -89,17 +88,18 @@ Art. 51
 
 Betriebsbewilligung
 
-Die Bewilligung zur Eröffnung eines neuen Betriebes und zur Erweiterung eines bestehenden Betriebes wird vom Bezirksrat nur erteilt, wenn
+Die Bewilligung zur Eröffnung eines neuen Betriebes und zur Erweiterung eines
+bestehenden Betriebes wird vom Bezirksrat nur erteilt, wenn
 a) die für den Betrieb vorgesehenen Räumlichkeiten den Vorschriften der Bau-,
 Feuer- und Gesundheitspolizei genügen und sich für die vorgesehene Verwendung eignen;
 b) die erforderlichen Betriebseinrichtungen vorhanden sind;
-c) sanitarisch genügend Einrichtungen zur Verfügung stehen und diese den Anforderungen der Hygiene entsprechen.
+c) sanitarisch genügend Einrichtungen zur Verfügung stehen und diese den Anforderungen der Hygiene entsprechen;
+d) eine allfällig notwendige baupolizeiliche und raumplanerische Bewilligung vorliegt.
 II. Bauliche und hygienische Anforderungen
 an Gastgewerberäumlichkeiten
 Art. 6
 
-Neu- und Umbauten
-sowie
+Neu- und Umbauten sowie
 Neueröffnungen
 
 1
@@ -115,12 +115,12 @@ Die sich daraus ergebenden Bauauflagen sind unter Beizug des kantonalen Lebensmi
 Abweichungen von den baulichen Richtlinien der Gesellschaft Schweizerischer
 Lebensmittelinspektoren bedürfen der Genehmigung der Standeskommission.
 
-1 Abgeändert durch GrRB vom 31. Oktober 2005.
+1 Abgeändert durch GrRB vom 31. Oktober 2005. Angefügt (lit. d) durch GrRB vom 19. Oktober 2009.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – Oktober 2009
 3
 
-1017
+935.310
 
 Art. 7
 1
@@ -139,11 +139,11 @@ III. Jugendschutz
 Art. 81
 1
 
-Das Verbot gemäss Art. 39 Abs. 1 GAG gilt bei Jugendveranstaltungen nicht. Es ist
+Das Verbot gemäss Art. 39 Abs. 1 GaG gilt bei Jugendveranstaltungen nicht. Es ist
 nach Weisung des Bezirksrates eine angemessene Aufsicht sicherzustellen.
 2
 
-Das Verbot gemäss Art. 39 Abs. 2 GAG ist in allen Dancingbetrieben gut sichtbar
+Das Verbot gemäss Art. 39 Abs. 2 GaG ist in allen Dancingbetrieben gut sichtbar
 anzuschlagen.
 
 Aufenthalt in
@@ -167,45 +167,46 @@ Art. 10
 
 1
 
-Patent- oder Bewilligungsinhaber, die eine Dekoration anbringen wollen, haben dies
-dem Bezirksrat zu melden. Der Bezirksrat hat die Dekoration zu kontrollieren und
-dafür zu sorgen, dass diese den Anforderungen dieser Verordnung genügen. Für die
-Kontrolle und Bewilligung kann er eine Gebühr erheben.
-2
-
-Dekorationen, die gegen die guten Sitten verstossen, oder den feuer- und gesundheitspolizeilichen Anforderungen nicht genügen, dürfen nicht bewilligt werden und
-sind unverzüglich zu entfernen.
-
-1 Abgeändert durch GrRB vom 31. Oktober 2005.
+Patent- oder Bewilligungsinhaber, die eine Dekoration anbringen wollen, haben
+dies dem Bezirksrat zu melden. Der Bezirksrat hat die Dekoration zu kontrollieren
+und dafür zu sorgen, dass diese den Anforderungen dieser Verordnung genügen.
+Für die Kontrolle und Bewilligung kann er eine Gebühr erheben.
 
 Anforderungen
 und Aufsicht
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+2
 
-1017
-
-4
-
+Dekorationen, die gegen die guten Sitten verstossen, oder den feuer- und gesundheitspolizeilichen Anforderungen nicht genügen, dürfen nicht bewilligt werden und
+sind unverzüglich zu entfernen.
 V. Ausnahme von der Polizeistunde
 Art. 11
-Keine
-stunde
-
-Polizei-
-
 1
 
 Die Polizeistunde entfällt an folgenden Tagen:
 a) am Schmutzigen Donnerstag, am Fasnachtssamstag und -montag;
 b) am Landsgemeindesonntag;
-c) an der Bundesfeier;
-d) an der Grossviehschau in Appenzell und in Oberegg;
-e) am Silvesterabend.
+1 Abgeändert durch GrRB vom 31. Oktober 2005.
+
+Keine Polizeistunde
+
+Gesetzessammlung Appenzell I. Rh. – Oktober 2009
+
+935.310
+
+c)
+d)
+e)
+
+4
+
+an der Bundesfeier;
+an der Grossviehschau in Appenzell und in Oberegg;
+am Silvesterabend.
+
 2
 
-Der Bezirksrat kann geschlossenen Gesellschaften diese Ausnahme ebenfalls
-gestatten.
+Der Bezirksrat kann geschlossenen Gesellschaften diese Ausnahme ebenfalls gestatten.
 3
 
 Über weitere Ausnahmen entscheidet die Standeskommission.
@@ -219,10 +220,10 @@ Am Aschermittwoch, Ostersonntag, Pfingstsonntag, Fronleichnam, Eidgenössischem 
 Karsamstag) und bei einer durch die Standeskommission oder durch den Bezirksrat
 angeordneten Trauer dürfen nur gemäss Abs. 2 dieses Artikels Ausnahmen von der
 Polizeistunde bewilligt werden. Die ordentliche Polizeistunde (24.00 Uhr) gilt an diesen Tagen für alle Gastgewerbebetriebe gemäss Art. 10 Abs. 1 und Art. 14 Abs. 1
-GAG. An diesen Tagen entfällt die Karenzzeit von ein bzw. zwei Stunden.
+GaG. An diesen Tagen entfällt die Karenzzeit von ein bzw. zwei Stunden.
 2
 
-Der Bezirksrat kann geschlossenen Gesellschaften Ausnahmen gestatten.
+Der Bezirksrat kann Ausnahmen gestatten.
 Art. 13
 
 Verfahren
@@ -230,28 +231,23 @@ Verfahren
 Gesuche um Verlängerung der Polizeistunde sind mindestens zwei Tage vorher
 beim Hauptmannamt bzw. vier Wochen vorher bei der Standeskommission einzureichen. Gesuche bei der Standeskommission haben in schriftlicher Form zu erfolgen.
 VI. Tanzen und Musizieren
-Art. 14
 
 Tanzanlässe
 
 1
 
+Art. 14
 Tanzanlässe dürfen nur in Räumen abgehalten werden, die für diesen Zweck in
 gesundheits- wie feuerpolizeilicher Hinsicht geeignet sind.
 2
 
 Nach der Polizeistunde darf nicht mehr musiziert werden.
-
-1 Abgeändert (Abs. 1) durch GrRB vom 31. Oktober 2005.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-
-1017
-
-5
-
 VII. Gebühren
-Art. 151
+Art. 152
+
+Patentpflichtige
+Gastgewerbebetriebe
+
 Die jährliche Grundgebühr beträgt für:
 a) Beherbergungsbetriebe
 b) Wirtschaften
@@ -261,15 +257,23 @@ bis
 bis
 bis
 
-Patentpflichtige
-Gastgewerbebetriebe
-
 Fr. 1000.—
 Fr.
 500.—
 Fr. 10000.—
 
-Art. 162
+1 Abgeändert (Abs. 1) durch GrRB vom 31. Oktober 2005. Abgeändert (Abs. 2) durch GrRB vom
+19. Oktober 2009.
+2 Abs. 2 aufgehoben durch GrRB vom 14. September 1998 (Inkrafttreten: 1. Januar 2000). Absatzzahl
+1 und zweiter Satz des bisherigen Abs. 1 aufgehoben durch GrRB vom 31. Oktober 2005.
+
+Gesetzessammlung Appenzell I. Rh. – Oktober 2009
+
+935.310
+
+5
+
+Art. 161
 1
 
 Die jährliche Bewilligungstaxe beträgt für:
@@ -277,16 +281,22 @@ a) Vereinswirtschaften
 
 Fr. 100.—
 
-bis
+b)
 
-Fr. 1000.—
-
-b) Pensionen mit sechs und mehr Gästen
+Pensionen mit sechs und mehr Gästen
 bis zehn Betten keine Gebühr
 
 pro Bett Fr. 3.—
 
 c)
+
+Kioskwirtschaften
+
+d)
+
+bis
+
+Fr. 1000.—
 
 Fr. 50.—
 
@@ -294,7 +304,7 @@ bis
 
 Fr. 1000.—
 
-d) Alp- bzw. Berghütten mit einfachen Übernachtungsmöglichkeiten und Massenlager
+Alp- bzw. Berghütten mit einfachen Übernachtungsmöglichkeiten und Massenlager
 
 Fr. 50.—
 
@@ -302,7 +312,9 @@ bis
 
 Fr. 500.—
 
-e) Campingplätze
+e)
+
+Campingplätze
 
 Fr. 100.—
 
@@ -312,15 +324,13 @@ Fr. 5000.—
 
 f)
 
+für jeden Getränke- und Speiseautomaten
+
 Fr. 50.—
 
 bis
 
 Fr. 500.—
-
-Kioskwirtschaften
-
-für jeden Getränke- und Speiseautomaten
 
 Bewilligungspflichtige Gastgewerbebetriebe
 
@@ -341,43 +351,41 @@ Verlängerung
 Polizeistunde
 
 Art. 18
-Werden patent- oder bewilligungspflichtige Betriebe während des Jahres eröffnet, ist
-die Gebühr pro rata zu bezahlen.
+Werden patent- oder bewilligungspflichtige Betriebe während des Jahres eröffnet,
+ist die Gebühr pro rata zu bezahlen.
 
-Reduktion
+Reduktion der
 Gebühren
-
-der
 
 Art. 19
 1
 
 Die zuständigen Organe sind befugt, für ihre Bemühungen bei der Erteilung bzw.
 Erneuerung eines Patentes oder einer Bewilligung eine Kanzleigebühr zu erheben.
-2
-
-Barauslagen, namentlich die Kosten von Expertisen, können zusätzlich in Rechnung gestellt werden.
-1 Abs. 2 aufgehoben durch GrRB vom 14. September 1998 (Inkrafttreten: 1. Januar 2000). Absatzzahl
-1 und zweiter Satz des bisherigen Abs. 1 aufgehoben durch GrRB vom 31. Oktober 2005.
-2 Abgeändert (Abs. 1 lit. b) durch GrRB vom 31. Oktober 2005.
 
 Kanzleigebühren
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+2
 
-1017
+Barauslagen, namentlich die Kosten von Expertisen, können zusätzlich in Rechnung gestellt werden.
+Art. 20
+Der Einzug der Taxen ist Sache der Bezirke.
+
+1 Abgeändert (Abs. 1 lit. b) durch GrRB vom 31. Oktober 2005.
+
+Einzug der Gebühren
+
+Gesetzessammlung Appenzell I. Rh. – Oktober 2009
+
+935.310
 
 6
 
-Art. 20
-Einzug der Gebühren
-
-Der Einzug der Taxen ist Sache der Bezirke.
 VIII. Übergangsbestimmung
 Art. 211
+
 IX. Inkrafttreten
 Art. 222
-
 Inkrafttreten
 
 Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
