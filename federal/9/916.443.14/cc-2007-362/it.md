@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/362"
 title: "Ordinanza del 18 aprile 2007 concernente l'importazione di animali da compagnia (OIAC)"
 short: "OIAC"
 lang: "it"
-version: "2009-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20090401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20090401-it-pdf-a.pdf"
+version: "2009-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20091019/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20091019-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 concernente l’importazione di animali da compagnia
 (OIAC)
-del 18 aprile 2007 (Stato 1° aprile 2009)
+del 18 aprile 2007 (Stato 19 ottobre 2009)
 
 Il Consiglio federale svizzero,
 visto l’articolo 25 capoverso 1 della legge del 1° luglio 19661 sulle epizoozie,
@@ -543,7 +543,7 @@ Islanda
 Monaco
 Norvegia
 San Marino
-c. Altri Stati con situazione epizooziologica favorevole riguardo alla rabbia
+c. Altri Stati con una situazione epizooziologica favorevole riguardo alla rabbia
 Antigua e Barbuda
 Antille Olandesi
 Argentina
@@ -567,21 +567,22 @@ Isole Figi
 Isole Vergini britanniche
 22
 
-Nuovo testo giusta il I dell’O del DFE del 23 feb. 2009, in vigore dal 1° apr. 2009
-(RU 2009 1037).
+Nuovo testo giusta il I dell’O del DFE del 23 feb. 2009 (RU 2009 1037). Aggiornato
+dal n. I dell’O del DFE del 2 ott. 2009, in vigore dal 19 ott. 2009 (RU 2009 5275).
 
 9
 
 916.443.14
-Polinesia Francese
 Malaysia
-Mauritius
+Maurizio
 Mayotte
 Messico
 Montserrat
 Nuova Caledonia
 Nuova Zelanda
+Polinesia Francese
 Russia
+Santa Lucia
 Sant’Elena
 Saint Kitts e Nevis
 Saint Pierre e Miquelon
