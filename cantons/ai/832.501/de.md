@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "832.501"
 title: "Standeskommissionsbeschluss über die Prämienverbilligung in der Krankenversicherung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/5263/de"
+version: "2009-10-20"
+source: "https://www.lexfind.ch/tolv/5265/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1412"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 1
 
 832.501
@@ -36,14 +36,14 @@ Der Vollzug der Prämienverbilligung obliegt dem Gesundheits- und Sozialdepartem
 
 1Mit Revisionen vom 18. Februar 1997, 26. August 1997, 18. November 1997, 15. Dezember 1998, 28.
 Mai 2002, 3. Dezember 2002, 16. Dezember 2003, 6. Dezember 2004, 30. August 2005, 10. Januar
-2006, 7. März 2006, 14. August 2006, 12. September 2006, 19. Dezember 2006 und 6. November
-2007, 18. November 2008 und 3. Februar 2009.
+2006, 7. März 2006, 14. August 2006, 12. September 2006, 19. Dezember 2006, 6. November 2007,
+18. November 2008, 3. Februar 2009, 20. Oktober 2009.
 2Ingress abgeändert durch StKB vom 30. August 2005.
 3Abgeändert durch StKB vom 30. August 2005.
 
 Organe
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
 832.501
 
@@ -86,6 +86,14 @@ sind die für das entsprechende Kalenderjahr festgelegten Richtprämien.
 
 Die Standeskommission legt die Richtprämien jährlich fest. Dabei orientiert sie sich
 an den Prämien für die obligatorische Krankenpflegeversicherung.
+Art. 54
+Berechnung des
+Anspruchs im
+allgemeinen
+
+1
+
+Die anrechenbaren Prämien werden verbilligt, soweit sie den von der Standeskommission im Anhang dieses Beschlusses jährlich festzulegenden Prozentsatz der
 
 1Ergänzt (Abs. 4) durch StKB vom 28. Mai 2002 (Inkrafttreten: 1. Juni 2002). Abgeändert (Abs. 2)
 durch StKB vom 6. Dezember 2004 (Inkrafttreten: 1. Januar 2005). Aufgehoben (Abs. 4) durch StKB
@@ -94,22 +102,17 @@ vom 30. August 2005. Aufgehoben (Abs. 3 erster Satz) durch StKB vom 7. März 200
 2009).
 2Eingefügt durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007).
 3Abgeändert (Abs. 2) durch StKB vom 30. August 2005.
+4Angefügt (Abs. 3 und 4) durch StKB vom 6. Dezember 2004 (Inkrafttreten: 1. Januar 2005). Abgeändert (Abs. 1 und 2) durch StKB vom 30. August 2005. Abgeändert (Abs. 1 - 3) durch StKB vom
+7. März 2006 (Inkrafttreten: 1. Januar 2006). Angefügt (Abs. 5) durch StKB vom 12. September 2006
+(Inkrafttreten: 1. Januar 2007). Angefügt (Abs. 3 lit. g) durch StKB vom 20. Oktober 2009.
+*Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 3
 
 832.501
 
-Art. 51
-1
-
-Die anrechenbaren Prämien werden verbilligt, soweit sie den von der Standeskommission im Anhang dieses Beschlusses jährlich festzulegenden Prozentsatz der
 Summe übersteigen, welche sich aus dem massgebenden Gesamteinkommen ergibt.
-
-Berechnung des
-Anspruchs im
-allgemeinen
-
 2
 
 Für die Ermittlung des massgebenden Gesamteinkommens wird die definitive
@@ -122,7 +125,8 @@ b) 10 % des steuerpflichtigen Gesamtvermögens;
 c) Unterhalts- und Verwaltungskosten für Grundstücke des Privatvermögens, soweit sie den Pauschalabzug von 20 % der entsprechenden Erträge übersteigen;
 d) Beiträge an anerkannte Formen der gebundenen Selbstvorsorge (Säule 3a);
 e) Einkaufsbeiträge an Einrichtungen der beruflichen Vorsorge;
-f) Einelternabzug bei Konkubinatspaaren.
+f) Einelternabzug bei Konkubinatspaaren;
+g) sämtliche Einkommen, die über das Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit vom 17. Juni 2005 (BGSH) abgerechnet werden.
 4
 
 Für die Berechnung des Anspruchs von Konkubinatspaaren mit Kindern ist auf die
@@ -133,7 +137,7 @@ wird beiden Konkubinatspartnern je zur Hälfte vergütet.
 Sofern das massgebende Gesamteinkommen gemäss Abs. 3 dieses Artikels Fr.
 80'000.-- nicht überschreitet, wird die Verbilligung für die Kinder und jungen Erwachsenen in Ausbildung im selben Haushalt auf die Hälfte der Richtprämien angehoben, soweit der Gesamtanspruch des Haushaltes auf Prämienverbilligung gemäss Art. 3 Abs. 2 dieses Standeskommissionsbeschlusses unterhalb der
 entsprechenden Summe liegt.
-Art. 62
+Art. 61
 1
 
 Für die Berechnung des Anspruchs von Personen, die an der Quelle besteuert
@@ -144,27 +148,24 @@ Einkommen massgebend.
 Bezüger von Ergänzungsleistungen (EL) zur AHV/IV erhalten ohne Berücksichtigung ihres steuerbaren Einkommens und Vermögens die volle Durchschnittsprämie
 zurückerstattet. Die Ausgleichskasse meldet der zuständigen Amtsstelle jährlich die
 Bezüger von Ergänzungsleistungen.
+3
 
-1Angefügt (Abs. 3 und 4) durch StKB vom 6. Dezember 2004 (Inkrafttreten: 1. Januar 2005). Abgeändert (Abs. 1 und 2) durch StKB vom 30. August 2005. Abgeändert (Abs. 1 - 3) durch StKB vom
-7. März 2006 (Inkrafttreten: 1. Januar 2006). Angefügt (Abs. 5) durch StKB vom 12. September 2006
-(Inkrafttreten: 1. Januar 2007).
-*Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-2Ergänzt (Abs. 4) durch StKB vom 18. Februar 1997. Abgeändert (Abs. 4) durch StKB vom 28. Mai
+Neuzuzüger aus dem Ausland, die nicht während des ganzen Kalenderjahres, für
+das die Prämienverbilligung bestimmt ist, der Versicherungspflicht für die Krankenpflegeversicherung unterliegen, haben Anrecht auf den Pro-Rata-Anteil des Prämienverbilligungsbeitrages.
+
+1Ergänzt (Abs. 4) durch StKB vom 18. Februar 1997. Abgeändert (Abs. 4) durch StKB vom 28. Mai
 2002 (Inkrafttreten: 1. Juni 2002). Abgeändert (Abs. 3 und 4) durch StKB vom 30. August 2005. Abgeändert durch StKB vom 14. August 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert (Abs. 2) durch
-StKB vom 6. November 2007 (Inkrafttreten: 1. Januar 2008).
+StKB vom 6. November 2007 (Inkrafttreten: 1. Januar 2008). Angefügt (Abs. 3 lit. g) durch StKB vom
+20. Oktober 2009.
 
 Sonderfälle
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
 832.501
 
 4
 
-3
-
-Neuzuzüger aus dem Ausland, die nicht während des ganzen Kalenderjahres, für
-das die Prämienverbilligung bestimmt ist, der Versicherungspflicht für die Krankenpflegeversicherung unterliegen, haben Anrecht auf den Pro-Rata-Anteil des Prämienverbilligungsbeitrages.
 4
 
 Ausländer mit einer Aufenthaltsbewilligung, die weniger als 12 Monate gültig ist,
@@ -193,13 +194,13 @@ Art. 7
 Information
 
 Die zuständige Amtsstelle sorgt zusammen mit den Versicherern für eine angemessene Information der Bevölkerung über die Möglichkeit der Prämienverbilligung.
-Art. 8
 
 Auskunfts- und
 Bescheinigungspflicht
 
 1
 
+Art. 8
 Personen, die Anspruch auf Prämienverbilligung erheben, ihre gesetzlichen oder
 bevollmächtigten Vertreter sowie die Versicherer haben den zuständigen Organen
 die nötigen Auskünfte wahrheitsgetreu zu erteilen, nötigenfalls zu belegen und eingetretene Änderungen umgehend mitzuteilen. Soweit erforderlich, haben sie Behörden und Institutionen zur Auskunftserteilung zu ermächtigen.
@@ -213,24 +214,23 @@ zu erteilen und die nötigen Unterlagen einzureichen.
 Die Versicherer haben ihren Versicherten im Kanton Appenzell I. Rh. die für die
 Prämienverbilligung erforderlichen Ausweise über die Prämien der gesetzlichen
 Krankenpflege-Grundversicherung kostenlos zuzustellen.
+Art. 92
+Schweigepflicht
 
-1Eingefügt durch StKB vom 28. Mai 2002 (Inkrafttreten: 1. Juni 2002). Ergänzt (Abs. 4) durch StKB
-vom 3. Dezember 2002. Abgeändert (Abs. 1 und 4, Marginalie) durch StKB vom 30. August 2005.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-5
-
-832.501
-
-Art. 91
 Alle Personen, die mit dem Vollzug dieses Beschlusses betraut sind, haben über
 ihre Wahrnehmungen Verschwiegenheit zu bewahren. Art. 33 des Bundesgesetzes
 über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000
 (ATSG) ist sinngemäss anwendbar.
+1Eingefügt durch StKB vom 28. Mai 2002 (Inkrafttreten: 1. Juni 2002). Ergänzt (Abs. 4) durch StKB
+vom 3. Dezember 2002. Abgeändert (Abs. 1 und 4, Marginalie) durch StKB vom 30. August 2005.
+2Abgeändert durch StKB vom 30. August 2005.
 
-Schweigepflicht
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
+5
 
-Art. 102
+832.501
+
+Art. 101
 1
 
 Personen, welche aufgrund des massgebenden Gesamteinkommens Anspruch auf
@@ -249,7 +249,7 @@ gesetzten Beschwerdefrist ohne Begründung schriftlich mitteilen.
 
 Versicherte, die keine Verfügung erhalten haben und Anspruch auf Prämienverbilligung erheben, können den Erlass einer solchen bei der zuständigen Amtsstelle
 verlangen. Entsprechende Anträge sind schriftlich einzureichen und zu begründen.
-Art. 113
+Art. 112
 1
 
 Die rechtskräftig zugesprochenen Prämienverbilligungsbeiträge werden den Berechtigten zur Verrechnung mit den im Kanton geschuldeten Steuern gutgeschrieben. Übersteigt die Prämienverbilligung die zu entrichtende Steuerschuld, wird die
@@ -269,30 +269,31 @@ Für Leistungen nach diesem Beschluss sind weder Vergütungs- noch Verzugszinsen
 Art. 12
 Leistungen nach diesem Beschluss sind nicht steuerpflichtig.
 
-1Abgeändert durch StKB vom 30. August 2005.
-2Abgeändert durch StKB vom 14. August 2006 (Inkrafttreten: 1. Januar 2007).
-3Abgeändert (Abs. 2) durch StKB vom 28. Mai 2002 (Inkrafttreten: 1. Juni 2002) und 10. Januar 2006
-(Inkrafttreten: 1. Januar 2006).
-
 Steuerbefreiung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-
-832.501
-
-6
-
-Art. 12a1
-Uneinbringliche
-Prämien
-
+Art. 12a3
 1
 
 Die zuständige Amtsstelle nimmt von den Versicherern Meldungen über Leistungsaufschübe und Verlustscheine für die uneinbringlichen Prämien und Kostenbeteiligungen entgegen.
 2
 
 Sie ersetzt den Versicherern ausstehende Prämien, Kostenbeteiligungen, Verzugszinse und Betreibungskosten im Umfang des Leistungsobligatoriums aus den Mitteln der Prämienverbilligung, sofern dafür ein Verlustschein vorliegt. Für diese Zahlungen steht der zuständigen Amtsstelle das Rückgriffsrecht auf die Pflichtigen zu.
-Art. 132
+
+1Abgeändert durch StKB vom 14. August 2006 (Inkrafttreten: 1. Januar 2007).
+2Abgeändert (Abs. 2) durch StKB vom 28. Mai 2002 (Inkrafttreten: 1. Juni 2002) und 10. Januar 2006
+(Inkrafttreten: 1. Januar 2006).
+3Eingefügt durch StKB vom 10. Januar 2006 (Inkrafttreten: 1. Januar 2006).
+
+Uneinbringliche
+Prämien
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
+
+832.501
+
+6
+
+Art. 131
 Rückerstattung
 
 1
@@ -303,56 +304,55 @@ Zu Unrecht ausgerichtete Prämienverbilligungsbeiträge sind zurückzuerstatten.
 
 Die Bestimmungen von Art. 25 ATSG betreffend die Rückerstattung unrechtmässig
 bezogener Leistungen sind sinngemäss anwendbar.
-Art. 143
+Art. 142
 Ergänzendes
 Recht
 
 Soweit dieser Beschluss keine Regelung enthält, finden die Bestimmungen des
 ATSG als ergänzendes Recht sinngemäss Anwendung.
 IV. Rechtspflege
-Art. 154
+Art. 153
 
 V. Schlussbestimmung
-Art. 165
+Art. 164
 Inkrafttreten
 
 Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
 
-1Eingefügt durch StKB vom 10. Januar 2006 (Inkrafttreten: 1. Januar 2006).
-2Abgeändert (Abs. 2) durch StKB vom 30. August 2005.
-3Abgeändert durch StKB vom 30. August 2005.
-4Abgeändert durch StKB vom 26. August 1997. Aufgehoben durch StKB vom 30. August 2005.
-5Abgeändert durch StKB vom 30. August 2005.
+1Abgeändert (Abs. 2) durch StKB vom 30. August 2005.
+2Abgeändert durch StKB vom 30. August 2005.
+3Abgeändert durch StKB vom 26. August 1997. Aufgehoben durch StKB vom 30. August 2005.
+4Abgeändert durch StKB vom 30. August 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2010
 7
 
 832.501
 
 Anhang1
-Die Ermittlung des Prämienverbilligungsanspruchs im Jahre 2009 erfolgt gemäss
+Die Ermittlung des Prämienverbilligungsanspruchs im Jahre 2010 erfolgt gemäss
 den nachfolgenden Bemessungsgrundlagen:
 1.
 
 Bezüglich der familiären Verhältnisse und des Wohnsitzes gilt als Stichtag der
-1. Januar 2009.
+1. Januar 2010.
 
 2.
 
 Das massgebende Gesamteinkommen ergibt sich aus der Steuerveranlagung
-2007. Sofern am 31. März 2009 diese Veranlagung nicht vorhanden ist, wird auf
+2008. Sofern am 31. März 2010 diese Veranlagung nicht vorhanden ist, wird auf
 die letzte rechtskräftige Steuerveranlagung abgestellt.
 
 3.
 
-Die Richtprämien betragen für das Jahr 2009:
-- für Kinder (Jahrgang 1991 und jünger) Fr. 500.-- für junge Erwachsene (Jahrgang 1984 bis 1990) Fr. 1'930.-- für Erwachsene (Jahrgang 1983 und älter) Fr. 2'270.--.
+Die Richtprämien betragen für das Jahr 2010:
+- für Kinder (Jahrgang 1992 und jünger) Fr. 528.-- für junge Erwachsene (Jahrgang 1985 bis 1991) Fr. 2'138.-- für Erwachsene (Jahrgang 1984 und älter) Fr. 2'640.--.
 
 4.
 
-Der eigene Prämienanteil der Versicherten (Selbstbehalt) wird auf 6.5%
+Der eigene Prämienanteil der Versicherten (Selbstbehalt) wird auf 7.5%
 festgelegt.
 
 1Abgeändert durch StKB vom 18. Februar 1997, 18. November 1997, 15. Dezember 1998, 3. Dezember 1999, 21. November 2000, 4. Dezember 2001, 3. Dezember 2002, 16. Dezember 2003,
 6. Dezember 2004, 30. August 2005 (Einleitungssatz), 7. März 2006 und 19. Dezember 2006,
-6. November 2007 und 18. November 2008.
+6. November 2007, 18. November 2008 und 17. November 2009.
