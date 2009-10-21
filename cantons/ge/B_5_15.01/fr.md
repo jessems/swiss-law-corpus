@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.01"
 title: "Règlement d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers"
 lang: "fr"
-version: "2009-08-25"
-source: "https://www.lexfind.ch/tolv/171014/fr"
+version: "2009-10-22"
+source: "https://www.lexfind.ch/tolv/171015/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31000"
 format: "pdf"
 ---
@@ -396,6 +396,7 @@ Directeur systèmes d'information – DF
 4.18
 4.19
 4.20
+4.21
 5.
 
 OPE – Secteur santé du personnel de l'Etat
@@ -414,10 +415,14 @@ Direction générale des finances de l’Etat
 
 Directeur général DGFE
 
-27
+DGFE – Centrale commune d'achats
+
+Directeur centrale commune d'achats
+
 27
 32
 32
+27(27)
 
 Département de l'instruction publique
 5.1
@@ -539,22 +544,6 @@ Département des institutions
 6.4
 6.5
 6.6
-6.7
-6.8
-6.9
-
-6.10
-6.11
-6.12
-6.13
-6.14
-6.15
-6.16
-6.17
-6.18
-6.19
-6.20
-7.
 
 Secrétariat général – DI
 
@@ -636,6 +625,25 @@ Direction départementale des finances
 
 Directrice départementale des finances
 
+6.7
+
+6.8
+6.9
+6.10
+6.11
+6.12
+6.13
+6.14
+6.15
+6.16
+6.17
+6.18
+6.19
+6.20
+7.
+
+27
+
 32
 33
 27
@@ -643,6 +651,9 @@ Directrice départementale des finances
 29
 28
 28
+
+Département des constructions et des technologies de l'information
+
 28
 27(26)
 29
@@ -657,19 +668,8 @@ Directrice départementale des finances
 29
 27(26)
 
-Département des constructions et des technologies de l'information
 7.1
 7.2
-
-Secrétariat général – DCTI
-
-Secrétaire général de département
-
-Direction générale du projet quartier Praille-Acacias-Vernet (PAV) Chargée de mission – PAV
-
-32
-30
-
 7.3
 7.4
 7.5
@@ -684,6 +684,11 @@ Direction générale du projet quartier Praille-Acacias-Vernet (PAV) Chargée de
 7.14
 7.15
 
+Secrétariat général – DCTI
+
+Secrétaire général de département
+
+Direction générale du projet quartier Praille-Acacias-Vernet (PAV) Chargée de mission – PAV
 Office des autorisations de construire
 
 Directeur des autorisations de construire
@@ -736,6 +741,8 @@ Office de la sécurité civile
 
 Direction sécurité civile et insp. cant. feu + SC
 
+32
+30
 28
 28
 28
@@ -903,8 +910,6 @@ Département de la solidarité et de l’emploi
 9.5
 9.6
 9.7
-9.8
-9.9
 
 Secrétariat général – DSE
 
@@ -934,6 +939,21 @@ Service financier
 
 Directeur financier
 
+32
+27
+28(26)
+27
+28(26)
+27
+28
+
+9.8
+9.9
+9.10
+10.
+10.1
+10.2
+
 Office cantonal de l'emploi
 
 Directeur général office cantonal de l'emploi
@@ -942,22 +962,10 @@ Direction générale de l'action sociale
 
 Directeur de l’action sociale
 
-32
-27
-28(26)
-27
-28(26)
-27
-28
-30
-31
+OCIRT
 
-9.10
-10.
-10.1
-10.2
-10.3
-10.4
+Directeur de l’OCIRT
+
 10.5
 10.6
 10.7
@@ -967,11 +975,13 @@ Directeur de l’action sociale
 10.11
 10.12
 10.13
-
-OCIRT
-
+10.14
+11.
 11.1
 11.2
+11.3
+11.4
+11.5
 12.
 12.1
 12.2
@@ -997,8 +1007,11 @@ OCIRT
 16.2
 16.3
 17.
-17.1
 
+31
+27
+
+Département de l'économie et de la santé
 Secrétariat général – DES
 
 Secrétaire générale de département
@@ -1007,7 +1020,10 @@ Direction générale de la santé
 
 Directeur de la santé – DES
 
-Service de la consommation et des affaires vétérinaires
+10.3 Service de la consommation et des affaires vétérinaires
+10.4
+
+30
 
 Chimiste cantonal
 
@@ -1052,11 +1068,10 @@ Vétérinaire cantonal
 Service de la promotion économique
 
 Directeur du service de la promotion économique
-Chimiste cantonal adjoint
 
-17.4
-17.5
-17.6
+Service de la consommation et des affaires vétérinaires
+
+Chimiste cantonal adjoint
 
 32
 31
@@ -1074,6 +1089,8 @@ Chimiste cantonal adjoint
 27(26)
 
 Université
+27
+
 Université
 
 Secrétaire général
@@ -1082,7 +1099,24 @@ Université
 
 Directeur technologies info et communication
 
-27
+Université
+
+Directeur ressources humaines UNI
+
+28(27)
+
+Université
+
+Directeur financier Université
+
+28(27)
+
+Université
+
+Directeur de la promotion et de la communication de l'université
+
+27(27)
+
 27
 
 HES
@@ -1102,7 +1136,7 @@ Haute école d’art et de design
 
 Directeur d'école HES
 
-Ecole d’ingénieurs – HES
+Haute école du paysage, d'ingénierie et d'architecture
 
 Directeur d'école HES
 
@@ -1118,7 +1152,7 @@ Directeur d'école HEM
 28
 28
 28
-28
+28(27)
 28
 28
 
@@ -1186,11 +1220,59 @@ OCAI
 
 Directeur général adjoint
 
+Hôpitaux universitaires de Genève
+
 29
 28
 27
 
-Hôpitaux universitaires de Genève
+17.1
+17.2
+17.3
+17.4
+17.5
+17.6
+17.7
+17.8
+17.9
+17.10
+17.11
+17.12
+17.13
+17.14
+17.15
+17.16
+17.17
+17.18
+17.19
+17.20
+17.21
+17.22
+17.23
+17.24
+17.25
+17.26
+17.27
+17.28
+17.29
+17.30
+17.31
+17.32
+17.33
+17.34
+17.35
+17.36
+17.37
+17.38
+17.39
+17.40
+17.41
+17.42
+17.43
+17.44
+17.45
+17.46
+
 DG – Direction générale
 
 Directeur général adjoint
@@ -1214,29 +1296,6 @@ Médecin – chef de service – directeur médical
 SG – Secrétariat général
 
 Secrétaire général
-
-17.2
-
-17.3
-
-27
-
-Département de l'économie et de la santé
-
-10.14 Service de la consommation et des affaires vétérinaires
-11.
-
-Directeur de l’OCIRT
-
-32
-28
-
-27
-28
-28
-31
-
-17.7
 
 DS – Direction des soins
 
@@ -1378,54 +1437,9 @@ AP - Psychopharmacologie clinique
 
 Médecin adjoint agrégé
 
-17.42 AP – Unité d'anesthésie chir. ambulatoire
+AP – Unité d'anesthésie chir. ambulatoire
 
 Médecin adjoint agrégé
-
-17.8
-17.9
-17.10
-17.11
-17.12
-17.13
-17.14
-17.15
-17.16
-17.17
-17.18
-17.19
-17.20
-17.21
-17.22
-17.23
-17.24
-17.25
-17.26
-17.27
-17.28
-17.29
-17.30
-17.31
-17.32
-17.33
-17.34
-17.35
-17.36
-17.37
-17.38
-17.39
-17.40
-17.41
-
-17.43
-17.44
-17.45
-17.46
-17.47
-17.48
-17.49
-17.50
-17.51
 
 AP – un anest pédiatrie
 
@@ -1443,26 +1457,12 @@ AP – Secteur chirurgie digestive et urologie
 
 Médecin adjoint agrégé
 
-AP – Secteur chirurgie digestive et urologie
-
-Médecin adjoint agrégé
-
-AP – Secteur chirurgie orthopédique
-
-Médecin adjoint agrégé
-
-CH – Clinique de chirurgie cardio-vasculaire n-c
-
-Médecin chef de service
-
-CH – Policlinique des services de chirurgie n-c
-
-Médecin chef de service
-
-CH – Clinique de chirurgie viscérale n-c
-
-Médecin chef de service
-
+32
+28
+27
+28
+28
+31
 30
 30
 30
@@ -1503,12 +1503,12 @@ Médecin chef de service
 28
 27
 27
-27
-27
-28
-28
-28
 
+17.47
+17.48
+17.49
+17.50
+17.51
 17.52
 17.53
 17.54
@@ -1550,11 +1550,26 @@ Médecin chef de service
 17.90
 17.91
 17.92
-17.93
-17.94
-17.95
-17.96
-17.97
+
+AP – Secteur chirurgie digestive et urologie
+
+Médecin adjoint agrégé
+
+AP – Secteur chirurgie orthopédique
+
+Médecin adjoint agrégé
+
+CH – Clinique de chirurgie cardio-vasculaire n-c
+
+Médecin chef de service
+
+CH – Policlinique des services de chirurgie n-c
+
+Médecin chef de service
+
+CH – Clinique de chirurgie viscérale n-c
+
+Médecin chef de service
 
 CH – Clinique d'urologie n-c
 
@@ -1720,26 +1735,11 @@ PE – Div. de néonatologie et S.I. de pédiatrie
 
 Médecin chef de service
 
-PE – UM/Unité de néphrologie pédiatrique
-
-Médecin adjoint agrégé resp. d’unité
-
-PE – Service d'accueil et d'urgences pédiatriques
-
-Médecin chef de service
-
-PE – Service du développement et de la croissance
-
-Médecin chef de service
-
-PE – UM/Unité d'onco-hématologie pédiatrique
-
-Médecin adjoint agrégé resp. d’unité
-
-PE – UM/Unité d'orthopédie pédiatrique
-
-Médecin chef de service
-
+27
+27
+28
+28
+28
 28
 28
 28
@@ -1780,13 +1780,13 @@ Médecin chef de service
 27
 27
 27
-28
-28
-28
-28
-28
 28
 
+17.93
+17.94
+17.95
+17.96
+17.97
 17.98
 17.99
 17.100
@@ -1802,7 +1802,6 @@ Médecin chef de service
 17.110
 17.111
 17.112
-
 17.113
 17.114
 17.115
@@ -1829,11 +1828,26 @@ Médecin chef de service
 17.136
 17.137
 17.138
-17.139
-17.140
-17.141
-17.142
-17.143
+
+PE – UM/Unité de néphrologie pédiatrique
+
+Médecin adjoint agrégé resp. d’unité
+
+PE – Service d'accueil et d'urgences pédiatriques
+
+Médecin chef de service
+
+PE – Service du développement et de la croissance
+
+Médecin chef de service
+
+PE – UM/Unité d'onco-hématologie pédiatrique
+
+Médecin adjoint agrégé resp. d’unité
+
+PE – UM/Unité d'orthopédie pédiatrique
+
+Médecin chef de service
 
 PE – Unité de soins intensifs
 
@@ -1999,26 +2013,11 @@ ME – service de gastro-entérologie et d'hépatologie
 
 Médecin chef de service
 
-ME – Unité SIDA
-
-Médecin adjoint agrégé resp. d’unité
-
-ME – Service des maladies infectieuses
-
-Médecin chef de service
-
-ME – Cardiologie
-
-Médecin chef de service
-
-ME – Néphrologie
-
-Médecin chef de service
-
-ME – Hématologie
-
-Médecin chef de service
-
+28
+28
+28
+28
+28
 28
 28
 28
@@ -2034,7 +2033,6 @@ Médecin chef de service
 28
 28
 28
-
 28
 27
 27
@@ -2058,27 +2056,18 @@ Médecin chef de service
 27
 27
 27
-28
-28
-28
-28
-28
 28
 28
 28
 
+17.139
+17.140
+17.141
+17.142
+17.143
 17.144
 17.145
-
-ME – Service de médecine interne générale
-
-Médecin chef de service
-
-ME – Endocrinologie
-
-Médecin chef de service
-
-17.146 ME – Unité de nutrition
+17.146
 17.147
 17.148
 17.149
@@ -2117,11 +2106,36 @@ Médecin chef de service
 17.182
 17.183
 17.184
-17.185
-17.186
-17.187
-17.188
-17.189
+
+ME – Unité SIDA
+
+Médecin adjoint agrégé resp. d’unité
+
+ME – Service des maladies infectieuses
+
+Médecin chef de service
+
+ME – Cardiologie
+
+Médecin chef de service
+
+ME – Néphrologie
+
+Médecin chef de service
+
+ME – Hématologie
+
+Médecin chef de service
+
+ME – Service de médecine interne générale
+
+Médecin chef de service
+
+ME – Endocrinologie
+
+Médecin chef de service
+
+ME – Unité de nutrition
 
 Médecin adjoint agrégé resp. d’unité
 
@@ -2277,6 +2291,94 @@ NS – Unité de neuropsychologie
 
 Médecin adjoint agrégé resp. d’unité
 
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+
+17.185
+17.186
+17.187
+17.188
+17.189
+17.190
+17.191
+17.192
+17.193
+17.194
+17.195
+17.196
+17.197
+17.198
+17.199
+17.200
+17.201
+17.202
+17.203
+17.204
+17.205
+17.206
+17.207
+17.208
+17.209
+18.
+18.1
+19.
+19.1
+20.
+20.1
+20.2
+20.3
+20.4
+20.5
+20.6
+21.
+21.1
+
+27
+
 NS – Ophtalmologie – « INV »
 
 Médecin adjoint agrégé
@@ -2296,82 +2398,6 @@ Médecin adjoint agrégé
 PS – Unité de psychopathologie morphologique
 
 Médecin chef de service
-
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-28
-
-17.190
-17.191
-17.192
-17.193
-17.194
-17.195
-17.196
-17.197
-17.198
-17.199
-17.200
-17.201
-17.202
-17.203
-17.204
-18.
-18.1
-19.
-19.1
-20.
-20.1
-20.2
-20.3
-20.4
-20.5
-20.6
-21.
-21.1
 
 PS – Gestion psychiatrie de liaison
 
@@ -2433,6 +2459,40 @@ PS – Unité de psychopathologie morphologique
 
 Médecin adjoint agrégé
 
+APSI – Service des soins intensifs
+
+Médecin adjoint agrégé
+
+27(27)
+
+NEUCLI – ORL
+
+Médecin adjoint agrégé
+
+27(27)
+
+DRG – Service de médecine palliative
+
+Médecin adjoint agrégé
+
+27(27)
+
+DMPCR – UAUP-Service des urgences
+
+Médecin adjoint responsable d'unité
+
+27(27)
+
+RA – Radiologie générale et oncologique
+
+Médecin adjoint responsable d'unité
+
+27(27)
+
+27
+27
+27
+28
 28
 28
 28
@@ -2581,6 +2641,10 @@ vigueur
 25.08.2009
 21.05.2009
 
+14.10.2009
+
+22.10.2009
+
 Modifications et commentaires:
 1. n. : 13A-13F, 14/2;
 n.t. : 3/1 tableau annexe, 6/1a, 6/1b;
@@ -2614,3 +2678,5 @@ a. : 2/2, 5/3, 5A/2, 6, tableaux
 25. n.t. : 13E/2
 26. n. : annexe (6.20, 7.16, 7.17, 7.18, 7.19, 10.14);
 n.t. : annexe (5.16, 6.9, 6.16, 8.15, 9.3, 9.5)
+27. n. : annexe (4.21, 11.3, 11.4, 11.5, 17.205, 17.206, 17.207, 17.208, 17.209);
+n.t. : annexe (12.5)
