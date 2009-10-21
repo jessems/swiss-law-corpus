@@ -4,8 +4,8 @@ sr: "0.748.132.62"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/529_551_550"
 title: "Accord du 25 septembre 1956 sur le financement collectif de certains services de navigation aérienne du Groenland (avec annexes)"
 lang: "fr"
-version: "1989-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/529_551_550/19891117/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-529_551_550-19891117-fr-pdf-a.pdf"
+version: "2009-10-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/529_551_550/20091022/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-529_551_550-20091022-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,20 +15,22 @@ Texte original
 
 Accord
 sur le financement collectif de certains services
-de navigation aérienne du Groenland 1
+de navigation aérienne du Groenland1
 Conclu à Genève, le 25 septembre 1956
 Approuvé par l’Assemblée fédérale le 20 mars 19582
 Entré en vigueur pour la Suisse le 6 juin 1958
 
-(Etat le 10 mai 2005)
+(Etat le 22 octobre 2009)
 
 Les Gouvernements de la Belgique, du Canada, du Danemark, des Etats-Unis
-d’Amérique, de la France, de l’Islande, d’Israël, de l’Italie, de la Norvège, des
-Pays-Bas, d’Allemagne, du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord,
-de la Suède et de la Suisse, membres de l’Organisation de l’Aviation civile internationale,
-désireux de conclure, conformément aux dispositions du Chapitre XV de la Convention relative à l’Aviation civile internationale3 un accord sur le financement collectif
-de certains services de navigation aérienne qui seront assurés par le Gouvernement
-du Danemark,
+d’Amérique, de la France, de l’Islande, d’Israël, de l’Italie, de la Norvège,
+des Pays-Bas, d’Allemagne, du Royaume-Uni de Grande-Bretagne et d’Irlande
+du Nord, de la Suède et de la Suisse, membres de l’Organisation de l’Aviation civile
+internationale,
+désireux de conclure, conformément aux dispositions du Chap. XV de la Convention
+relative à l’Aviation civile internationale3 un accord sur le financement collectif de
+certains services de navigation aérienne qui seront assurés par le Gouvernement du
+Danemark,
 sont convenus de ce qui suit:
 Art. I
 Aux fins du présent Accord
@@ -51,7 +53,8 @@ services supplémentaires qui peuvent être mis en œuvre ultérieurement
 conformément au présent Accord.
 
 Art. II
-Le Gouvernement du Danemark établit, exploite et entretient les Services et, en raison des avantages spéciaux qu’il en retire, prend à sa charge cinq pour cent des dépenses réelles approuvées au titre de ces Services.
+Le Gouvernement du Danemark établit, exploite et entretient les Services et, en raison des avantages spéciaux qu’il en retire, prend à sa charge cinq pour cent des
+dépenses réelles approuvées au titre de ces Services.
 
 RO 1958 551; FF 1958 I 37
 1
@@ -87,10 +90,9 @@ utilisé par eux.
 dans la mesure du possible, les rapports sur l’exploitation des Services que le Secrétaire général juge utiles.
 3. Le Secrétaire général fournit au Gouvernement du Danemark, sur sa demande,
 dans la mesure du possible, les avis dont ledit Gouvernement peut avoir normalement besoin pour s’acquitter de ses obligations en vertu du présent Accord.
-4. Si le Gouvernement du Danemark ne s’acquitte pas efficacement de l’exploitation
-et de l’entretien de l’un quelconque des Services, une consultation a lieu entre ledit
-Gouvernement et le Secrétaire général afin de décider des moyens permettant d’y
-remédier.
+4. Si le Gouvernement du Danemark ne s’acquitte pas efficacement de l’exploitation et de l’entretien de l’un quelconque des Services, une consultation a lieu entre
+ledit Gouvernement et le Secrétaire général afin de décider des moyens permettant
+d’y remédier.
 Art. V4
 Le coût total des services, calculé conformément aux Annexes II et III au présent
 Accord, ne peut dépasser 4 663 463 dollars des Etats-Unis par année civile. Le
@@ -107,16 +109,18 @@ FF 1984 III 951).
 Financement collectif de certains services de navigation aérienne du Groenland 0.748.132.62
 
 Art. VI
-1. Aux seules fins d’instaurer, exploiter et entretenir les services qui ne sont pas assurés par ailleurs en application du présent Accord, la limite fixée à l’art. V peut être
-relevée d’un montant déterminé, avec le consentement de Gouvernements contractants dont le total des contributions est au moins égal à quatre-vingt-dix pour cent du
-montant global des contributions fixées pour la dernière année civile, conformément
-aux dispositions de l’art. VII, par. 3, 4, 5 et 65.
+1. Aux seules fins d’instaurer, exploiter et entretenir les services qui ne sont pas
+assurés par ailleurs en application du présent Accord, la limite fixée à l’art. V peut
+être relevée d’un montant déterminé, avec le consentement de Gouvernements
+contractants dont le total des contributions est au moins égal à quatre-vingt-dix pour
+cent du montant global des contributions fixées pour la dernière année civile,
+conformément aux dispositions de l’art. VII, par. 3, 4, 5 et 65.
 2. Sous réserve des dispositions de l’art. II, toute dépense imputable aux services
 visés au par. 1 du présent article, ou toute dépense autorisée en vertu des dispositions
 de l’art. XIII, par. 2, al. a, par suite de l’inclusion desdits services dans le présent
 Accord, est supportée exclusivement par les Gouvernements contractants qui y
 consentent, proportionnellement à leur part dans le montant global pour l’année en
-cause. Aucune partie du fonds de réserve mentionné à l’ art. X, qui n’est pas imputable à ces services, ne peut être utilisée à des fins auxquelles seuls ces Gouvernements ont consenti.
+cause. Aucune partie du fonds de réserve mentionné à l’art. X, qui n’est pas imputable à ces services, ne peut être utilisée à des fins auxquelles seuls ces Gouvernements ont consenti.
 Art. VII6
 1. Sous réserve des dispositions de l’art. V et du par. 2 de l’art. VI, les Gouvernements contractants s’engagent à partager quatre-vingt-quinze pour cent des dépenses
 réelles approuvées des services, déterminées conformément aux dispositions de
@@ -132,18 +136,18 @@ du parallèle 45° nord entre les méridiens 15° ouest et 50° ouest. De plus:
 
 a.
 
-Un vol uniquement entre le Groenland et le Canada, le Groenland et les
+un vol uniquement entre le Groenland et le Canada, le Groenland et les
 Etats-Unis d’Amérique, le Groenland et l’Islande ou l’Islande et l’Europe
 compte pour un tiers de traversée;
 
 b.
 
-Un vol uniquement entre le Groenland et l’Europe, l’Islande et le Canada, ou
+un vol uniquement entre le Groenland et l’Europe, l’Islande et le Canada, ou
 l’Islande et les Etats-Unis d’Amérique compte pour deux tiers de traversée;
 
 c.
 
-Un vol à destination ou en provenance d’Europe ou d’Islande qui ne franchit
+un vol à destination ou en provenance d’Europe ou d’Islande qui ne franchit
 pas la côte de l’Amérique du Nord mais franchit le méridien 30° ouest au
 nord du parallèle 45° nord compte pour un tiers de traversée.
 
@@ -163,12 +167,12 @@ Aviation
 2. Aux fins du par. 1 du présent article:
 a.
 
-Une traversée est comptée même si le décollage ou l’atterrissage a eu lieu en
+une traversée est comptée même si le décollage ou l’atterrissage a eu lieu en
 un point situé ailleurs que sur les territoires dont fait mention ce paragraphe;
 
 b.
 
-L’«Europe» ne comprend pas l’Islande ni les Açores.
+l’«Europe» ne comprend pas l’Islande ni les Açores.
 
 3. Au plus tard le 20 novembre de chaque année, le Conseil détermine les contributions des Gouvernements contractants, afin de fournir des avances pour contributions seront établies d’après le nombre de traversées effectuées en 1981 et d’après
 quatre-vingt-quinze pour cent des dépenses estimatives de 1983. La contribution de
@@ -191,7 +195,8 @@ de date qui s’imposent.
 chaque Gouvernement contractant paie à l’Organisation, par versements semestriels,
 la contribution qui lui a été imputée au titre des avances pour l’année civile en cours,
 ajustée et diminuée conformément aux dispositions des par. 3 à 6 du présent article.
-8. En cas d’abrogation du présent Accord, le Conseil procède aux ajustements destinés à atteindre les objectifs du présent article et portant sur toute période pour laquelle, à la date de l’abrogation dudit Accord, les paiements n’ont pas été ajustés
+8. En cas d’abrogation du présent Accord, le Conseil procède aux ajustements destinés à atteindre les objectifs du présent article et portant sur toute période pour
+laquelle, à la date de l’abrogation dudit Accord, les paiements n’ont pas été ajustés
 conformément aux par. 3 à 6 du présent article.
 9. Chaque Gouvernement contractant fournit au Secrétaire général, le 1er mai de
 chaque année au plus tard, dans la forme prescrite par le Secrétaire général, des renseignements complets sur les traversées effectuées au cours de l’année civile précédente auxquelles cet article s’applique.
@@ -212,12 +217,11 @@ Accord. 7
 qui suivent la fin de chaque année civile, un état des dépenses réelles afférentes aux
 Services pour l’année en question. Le Secrétaire général soumet cet état à toute vérification ou à tout autre examen qu’il juge nécessaire et adresse au Gouvernement du
 Danemark un rapport sur cette vérification.
-3. Le Gouvernement du Danemark fournit au Secrétaire général tous renseignements
-complémentaires dont le Secrétaire général peut avoir besoin au sujet des prévisions
-de dépenses ou des états de dépenses réelles, ainsi que tous renseignements dont il
-dispose sur le degré d’utilisation des Services par les aéronefs de toute nationalité.
+3. Le Gouvernement du Danemark fournit au Secrétaire général tous renseignements complémentaires dont le Secrétaire général peut avoir besoin au sujet des
+prévisions de dépenses ou des états de dépenses réelles, ainsi que tous renseignements dont il dispose sur le degré d’utilisation des Services par les aéronefs de toute
+nationalité.
 4. L’état des dépenses réelles pour chaque année est soumis à l’approbation du
-Conseil. 8
+Conseil.8
 5. L’état des dépenses réelles approuvées par le Conseil conformément aux dispositions du par. 4 du présent article, est communiqué aux Gouvernements contractants.
 Art. IX
 1. Quatre-vingt-quinze pour cent des dépenses réelles approuvées par le Conseil et
@@ -250,20 +254,22 @@ Aviation
 
 l’art. XIV et qui lui sont remises chaque année civile, comme constituant une partie
 des avances pour l’année en question. 9
-3. Après approbation par le Conseil de l’état des dépenses réelles des années successives ... 10, le Secrétaire général ajuste les versements trimestriels suivants au
-Gouvernement du Danemark de manière à compenser toute différence entre les versements effectués pour une année aux termes du par. 2 du présent article et les dépenses réelles approuvées pour cette même année.
+3. Après approbation par le Conseil de l’état des dépenses réelles des années successives ... 10, le Secrétaire général ajuste les versements trimestriels suivants au Gouvernement du Danemark de manière à compenser toute différence entre les versements effectués pour une année aux termes du par. 2 du présent article et les
+dépenses réelles approuvées pour cette même année.
 4. Les Gouvernements contractants qui ne sont pas représentés au Conseil sont invités à participer à l’examen, par le Conseil ou l’un quelconque de ses organes, des
 prévisions de dépenses présentées par le Gouvernement du Danemark conformément
 aux dispositions du par. 1 de l’art. VIII.
-5. Les prévisions de dépenses approuvées par le Conseil, conformément aux dispositions du par. 2 du présent article, sont communiquées aux Gouvernements
-contractants.
+5. Les prévisions de dépenses approuvées par le Conseil, conformément aux dispositions du par. 2 du présent article, sont communiquées aux Gouvernements contractants.
 Art. X
-1. Les sommes payées par les Gouvernements contractants à l’Organisation conformément aux dispositions de l’art. VII, constituent, dans la mesure où il n’est pas nécessaire de les utiliser pour effectuer périodiquement les versements au Gouvernement du Danemark aux termes du présent Accord, un Fonds de réserve que
+1. Les sommes payées par les Gouvernements contractants à l’Organisation conformément aux dispositions de l’art. VII, constituent, dans la mesure où il n’est pas
+nécessaire de les utiliser pour effectuer périodiquement les versements au Gouvernement du Danemark aux termes du présent Accord, un Fonds de réserve que
 l’Organisation utilise aux fins du présent Accord.
 2. Le Secrétaire général peut faire placer à court terme des sommes provenant du
 Fonds de réserve. Les intérêts provenant de tels placements sont utilisés pour couvrir
 les dépenses extraordinaires résultant du présent Accord et engagées par
-l’Organisation. Si ces intérêts ne suffisent pas à couvrir lesdites dépenses extraordinaires, la différence est considérée comme une partie additionnelle des dépenses réelles afférentes aux Services et remboursées à l’Organisation sur les paiements effectués par les Gouvernements contractants.
+l’Organisation. Si ces intérêts ne suffisent pas à couvrir lesdites dépenses extraordinaires, la différence est considérée comme une partie additionnelle des dépenses
+réelles afférentes aux Services et remboursées à l’Organisation sur les paiements
+effectués par les Gouvernements contractants.
 Art. XI
 1. Les contributions annuelles des Gouvernements contractants sont exprimées en
 couronnes danoises.
@@ -288,21 +294,21 @@ Financement collectif de certains services de navigation aérienne du Groenland 
 le paiement en dollars des Etats-Unis sera déterminée par le Conseil en consultation
 avec les Gouvernements concernés. 11
 3. A condition que l’Organisation soit remboursée en dollars des Etats-Unis de ses
-dépenses extraordinaires, le Secrétaire général verse les sommes dues au Gouvernement du Danemark conformément aux art. IX et XII dans les monnaies dans lesquelles les Gouvernements contractants ont effectué leurs versements à
-l’Organisation, dans la mesure des disponibilités.
+dépenses extraordinaires, le Secrétaire général verse les sommes dues au Gouvernement du Danemark conformément aux art. IX et XII dans les monnaies dans lesquelles les Gouvernements contractants ont effectué leurs versements à l’Organisation, dans la mesure des disponibilités.
 4. ... 12
 Art. XII
 1. L’obligation pour le Secrétaire général d’effectuer des versements au Gouvernement du Danemark en vertu du présent Accord est limitée aux sommes effectivement reçues par l’Organisation et disponibles conformément aux termes du présent
 Accord.
-2. Le Secrétaire général peut néanmoins, avant la réception des versements des Gouvernements contractants et conformément au Règlement financier de l’Organisation,
-avancer les sommes dues au Gouvernement du Danemark s’il juge de telles avances
-nécessaires pour la mise en œuvre d’un Service ou la continuité de fonctionnement
-des Services.
+2. Le Secrétaire général peut néanmoins, avant la réception des versements des
+Gouvernements contractants et conformément au Règlement financier de l’Organisation, avancer les sommes dues au Gouvernement du Danemark s’il juge de telles
+avances nécessaires pour la mise en œuvre d’un Service ou la continuité de fonctionnement des Services.
 3. Aucun Gouvernement contractant n’a de droit de recours contre l’Organisation en
 cas de défaut de paiement d’un autre Gouvernement au titre du présent Accord.
 Art. XIII
 1. Sous réserve des dispositions de l’art. V et du par. 2 de l’art. VI, le Conseil peut,
-d’accord avec le Gouvernement du Danemark, inclure dans le cadre du présent Accord de nouvelles dépenses en capital nécessaires au bon fonctionnement des Services.
+d’accord avec le Gouvernement du Danemark, inclure dans le cadre du présent
+Accord de nouvelles dépenses en capital nécessaires au bon fonctionnement des
+Services.
 2. Sous réserve des dispositions des art. V et VI, le Conseil peut, d’accord avec le
 Gouvernement du Danemark, inclure dans le cadre du présent Accord des services
 s’ajoutant à ceux qui sont spécifiés à l’annexe I ci-jointe, ainsi que des nouvelles
@@ -314,12 +320,12 @@ dépenses en capital afférentes à ces services, pourvu que l’une des conditi
 
 a.
 
-Le montant global de ces dépenses est limité chaque année à 3,5 pour cent
-du coût approuvé à l’art. V; ou
+le montant global de ces dépenses est limité chaque année à 3,5 % du coût
+approuvé à l’art. V; ou
 
 b.
 
-Ces services sont ceux auxquels ont consenti tous les Gouvernements
+ces services sont ceux auxquels ont consenti tous les Gouvernements
 contractants; ou
 
 Nouvelle teneur selon l’art. 7 let. a du prot. du 3 nov. 1982, approuvé par l’Ass. féd. le
@@ -335,18 +341,16 @@ c.
 
 Aviation
 
-Ces services sont ceux auxquels ont consenti des Gouvernements contractants dont le total des contributions est au moins égal à quatre-vingt-dix pour
-cent du montant global des contributions fixées conformément aux dispositions de l’art. VII, par. 3 à 6 et auxquels s’appliquent les dispositions de l’art.
-VI. 13
+ces services sont ceux auxquels ont consenti des Gouvernements contractants dont le total des contributions est au moins égal à quatre-vingt-dix pour
+cent du montant global des contributions fixées conformément aux dispositions de l’art. VII, par. 3 à 6 et auxquels s’appliquent les dispositions de
+l’art. VI. 13
 
 3. Aux fins des par. 1 et 2 du présent article, le renouvellement des bâtiments et du
 matériel par prélèvement sur les contributions versées au titre de l’amortissement
 n’est pas considéré comme nouvelle dépense en capital.
-4. Si de nouvelles dépenses en capital ou des services supplémentaires sont proposés
-par le Gouvernement du Danemark ou par le Conseil, ledit Gouvernement fournit au
-Secrétaire général les prévisions de dépenses y afférentes, ainsi que toutes spécifications, tous plans et autres renseignements qui peuvent être nécessaires à ce sujet, et
-consulte le Secrétaire général sur le mode d’approvisionnement, de conception ou de
-construction à adopter.
+4. Si de nouvelles dépenses en capital ou des services supplémentaires sont proposés par le Gouvernement du Danemark ou par le Conseil, ledit Gouvernement fournit au Secrétaire général les prévisions de dépenses y afférentes, ainsi que toutes
+spécifications, tous plans et autres renseignements qui peuvent être nécessaires à ce
+sujet, et consulte le Secrétaire général sur le mode d’approvisionnement, de conception ou de construction à adopter.
 5. Le Conseil peut, d’accord avec le Gouvernement du Danemark, exclure de
 l’Accord une partie quelconque des Services.
 6. Après que des mesures ont été prises en application des dispositions des par. 1, 2
@@ -392,18 +396,18 @@ Art. XVII
 Le Conseil convoque une réunion générale des Gouvernements intéressés:
 a.
 
-Soit à la demande de deux ou plusieurs Gouvernements contractants, soit à
-la demande du Gouvernement du Danemark, soit à la demande de l’un quelconque des Gouvernements contractants s’il n’y a pas eu de réunion au cours
+soit à la demande de deux ou plusieurs Gouvernements contractants, soit à la
+demande du Gouvernement du Danemark, soit à la demande de l’un quelconque des Gouvernements contractants s’il n’y a pas eu de réunion au cours
 des cinq années précédentes;
 
 b.
 
-Si le défaut de paiement des contributions de certains Gouvernements
+si le défaut de paiement des contributions de certains Gouvernements
 contractants au titre du présent Accord nécessite une revision des contributions qui ne peut être effectuée de façon satisfaisante par un autre moyen;
 
 c.
 
-Si, pour toute autre raison, le Conseil estime qu’une telle réunion est nécessaire.
+si, pour toute autre raison, le Conseil estime qu’une telle réunion est nécessaire.
 
 Art. XVIII
 Tout litige sur l’interprétation ou l’application du présent Accord ou de ses Annexes
@@ -412,8 +416,9 @@ Art. XIX
 1. Le présent Accord reste ouvert jusqu’au 1er décembre 1956 à la signature des
 Gouvernements mentionnés dans son préambule.
 2. Le présent Accord est subordonné à l’acceptation des Gouvernements signataires.
-Les instruments d’acceptation doivent être déposés dès que possible auprès du Secrétaire général, qui informera tous les Gouvernements signataires ou adhérents de la
-date du dépôt de chacun de ces instruments.
+Les instruments d’acceptation doivent être déposés dès que possible auprès du
+Secrétaire général, qui informera tous les Gouvernements signataires ou adhérents
+de la date du dépôt de chacun de ces instruments.
 Art. XX
 1. Le présent Accord est ouvert à l’adhésion du Gouvernement de tout Etat membre
 de l’Organisation des Nations Unies ou d’une institution spécialisée reliée à ladite
@@ -444,13 +449,16 @@ d’adhésion est déposé après l’entrée en vigueur du présent Accord, l�
 vigueur à la date du dépôt. Dans ce cas, le Gouvernement en cause accepte le système de contributions, de versements et d’ajustements prévu au présent Accord, au
 moins à partir du début de l’année civile au cours de laquelle l’instrument
 d’acceptation ou d’adhésion est déposé. Ledit Gouvernement peut accepter qu’il lui
-soit imputé une contribution correspondant à sa quote-part des dépenses réelles approuvées de Services auxquels s’appliquent les dispositions de l’art. VI et à l’égard
-desquels le consentement de tous les Gouvernements contractants n’a pas été recueilli à la date de l’adhésion dudit Gouvernement.
+soit imputé une contribution correspondant à sa quote-part des dépenses réelles
+approuvées de Services auxquels s’appliquent les dispositions de l’art. VI et à
+l’égard desquels le consentement de tous les Gouvernements contractants n’a pas été
+recueilli à la date de l’adhésion dudit Gouvernement.
 Art. XXII
 1. a.
 
-Le Gouvernement du Danemark peut mettre fin au présent Accord à dater
-du 31 décembre d’une année quelconque, sur préavis écrit adressé au Secrétaire général au plus tard le 1er janvier de l’année en question.
+Le Gouvernement du Danemark peut mettre fin au présent Accord à dater du
+31 décembre d’une année quelconque, sur préavis écrit adressé au Secrétaire
+général au plus tard le 1er janvier de l’année en question.
 
 b.
 
@@ -485,7 +493,8 @@ Art. XXIII
 1. Nonobstant les dispositions de l’art. XXII, tout Gouvernement contractant autre
 que le Gouvernement du Danemark dont les contributions pour l’année en cours sont
 inférieures à dix pour cent de la somme limite visée à l’art. V, peut cesser d’être
-partie au présent Accord à compter du 31 décembre d’une année quelconque, en notifiant par écrit au Secrétaire général, au plus tard le 1er janvier de l’année en question, son intention de cesser d’être partie à l’Accord. Aux fins de l’art. XXII, par. 1,
+partie au présent Accord à compter du 31 décembre d’une année quelconque, en
+notifiant par écrit au Secrétaire général, au plus tard le 1er janvier de l’année en question, son intention de cesser d’être partie à l’Accord. Aux fins de l’art. XXII, par. 1,
 al. c, un tel préavis est réputé constituer également une notification du désir de mettre fin au présent Accord.
 2. Dès réception du préavis de cessation de participation d’un Gouvernement
 contractant, le Secrétaire général en avise les autres Gouvernements contractants.
@@ -498,11 +507,10 @@ immeubles partiellement ou intégralement remboursés à ce Gouvernement en vert
 des dispositions du présent Accord.
 2. Dans le cas où des Gouvernements contractants autres que le Gouvernement du
 Danemark mettent fin au présent Accord, il est versé au Gouvernement du Danemark, soit par prélèvement sur le Fonds de réserve, soit, si ce fonds est insuffisant,
-par tous les Gouvernements contractants, à la diligence de l’Organisation, une
-somme équitable à titre de compensation des dépenses en capital engagées par le
-Gouvernement du Danemark et non intégralement remboursées en exécution du présent Accord. Le montant des versements exigés des Gouvernements contractants à
-cette fin est déterminé sur la base du pourcentage des contributions les plus récentes,
-les versements venant à échéance à la date à laquelle il a été mis fin à l’Accord.
+par tous les Gouvernements contractants, à la diligence de l’Organisation, une somme équitable à titre de compensation des dépenses en capital engagées par le Gouvernement du Danemark et non intégralement remboursées en exécution du présent
+Accord. Le montant des versements exigés des Gouvernements contractants à cette
+fin est déterminé sur la base du pourcentage des contributions les plus récentes, les
+versements venant à échéance à la date à laquelle il a été mis fin à l’Accord.
 L’Organisation a le droit de prendre possession de tous biens meubles pour lesquels
 une compensation a été versée en exécution du présent paragraphe. La renonciation
 à ce droit entrerait en ligne de compte dans la détermination de la compensation.
@@ -519,7 +527,9 @@ est déterminé par accord entre le Conseil et le Gouvernement du Danemark.
 Aviation
 
 Art. XXV
-1. Sous réserve des dispositions du par. 2 de l’art. X, tout reliquat du Fonds de réserve et des intérêts provenant de ce fonds détenu par l’Organisation à la date à laquelle le présent Accord cesse d’être en vigueur est remboursé, par répartition, à
+1. Sous réserve des dispositions du par. 2 de l’art. X, tout reliquat du Fonds de
+réserve et des intérêts provenant de ce fonds détenu par l’Organisation à la date à
+laquelle le présent Accord cesse d’être en vigueur est remboursé, par répartition, à
 ceux des Gouvernements qui sont encore parties au présent Accord immédiatement
 avant ladite date, sur la base du pourcentage de leur contribution annuelle la plus
 récente.
@@ -576,29 +586,9 @@ Néant
 Services météorologiques
 
 Des messages d’observations synoptiques en surface et en altitude et des messages
-d’observations horaires doivent être établis chaque jour à partir des observations effectuées aux stations météorologiques ci-après, conformément au tableau suivant:
-Stations
-et coordonnées
-
-1. Danmarkshavn
-7646N. 1846W
-2. Kap Tobin
-7025N. 2158W
-3. Aputiteq
-6748N. 3216W
-4. Angmagssalik
-6536N. 3734W
-5. Tingmiarmiut
-6232N. 4208W
-6. Prins Christians
-Sund
-6003N. 4312W
-7. Godthaab
-6410N. 5145W
-8. Egedesminde
-6842N. 5252W
-9. Upernavik
-7247N. 5610W
+d’observations horaires doivent être établis chaque jour à partir des observations
+effectuées aux stations météorologiques ci-après, conformément au tableau suivant:
+Stations et coordonnées
 
 Observations synoptiques
 trihoraires en surface
@@ -610,47 +600,66 @@ horaires
 
 Observations en altitude
 Ballon
-RadioRadiopilote
-sonde
-vent
+pilote
+
+Radiosonde
+
+Radiovent
+
 (03 et 15 GMT)
 
+1. Danmarkshavn
+7646N. 1846W
 8
-
-2
-
-2
-
+2. Kap Tobin
+7025N. 2158W
 8
-
-2
-
-2
-
-2
-
-2
-
-2
-
-2
-
+3. Aputiteq
+6748N. 3216W
 8
+4. Angmagssalik
+6536N. 3734W
 8
+5. Tingmiarmiut
+6232N. 4208W
 8
+6. Prins Christians Sund
+6003N. 4312W
 8
+7. Godthaab
+6410N. 5145W
 8
+8. Egedesminde
+6842N. 5252W
+8
+9. Upernavik
+7247N. 5610W
+8
+*
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
 
 2
 24*
 2
 
-8
-8
-
 2
 
-* La partie essentielle des observations horaires de cette station est le QNH.
+La partie essentielle des observations horaires de cette station est le QNH.
 
 13
 
@@ -670,7 +679,7 @@ horaire fixe;
 4. Transmission de tous les messages météorologiques du Groenland à Prins Christians Sund.
 B. Prins Christians Sund
 1.16 Service fixe aéronautique jusqu’à Gander-radiotélétype duplex en fonctionnement en duplex en direction de Gander seulement pour retransmission des renseignements météorologiques du Groenland;
-2. 17 Service fixe aéronautique jusqu’à Reykjavik-radio-télétype duplex;
+2.17 Service fixe aéronautique jusqu’à Reykjavik-radio-télétype duplex;
 3. Service mobile aéronautique – liaison air-sol comprenant des stations HF, VHF et
 stations HF par ondes de sol;
 4.18 Un circuit manuel entre Prins Christians Sund et Reykjavik pour acheminer les
@@ -681,8 +690,7 @@ C. Godhavn
 Angmagssalik;
 3.19 Un circuit manuel direct entre Godhavn et l’Amérique du Nord pour la transmission des renseignements météorologiques du Groenland.
 D. Dundas
-1. Centralisation et transmission à Godhavn de messages météorologiques provenant
-de certaines stations qui ne font pas l’objet d’un financement collectif.
+1. Centralisation et transmission à Godhavn de messages météorologiques provenant de certaines stations qui ne font pas l’objet d’un financement collectif.
 
 16
 17
@@ -743,49 +751,53 @@ Annexe II
 
 Inventaire
 Station: Danmarkshavn (en couronnes danoises)
-Amortissement
-et assurances
-reçus au 31 décembre 1956
-moins les réinvestissements pour
-Equipement
-remplacements
+Postes
 
 Valeur initiale convenue
 aux fins d’amortissement
-
-Postes
-
-Bâtiments
-et annexes
-(1)
-
-(2)
-
-1. Bâtiments
-et annexes
-
-(3)
-
-673 274.04
-
-(4)
-
-Valeur résiduelle
-convenue
-au 1er janvier
-1957
-
-(5)
 
 Date de
 départ de
 l’amortissement
 
+Bâtiments
+et annexes
+
+Equipement
+
+Amortissement
+Valeur
+et assurances
+résiduelle
+reçus au 31 déconvenue
+cembre 1956
+au 1er janvier
+moins les réinves- 1957
+tissements pour
+remplacements
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+(5)
+
 (6)
+
+1. Bâtiments et
+annexes
+
+673 274.04
 
 199 786.03
 
-473 488.01 1er janv.
+473 488.01
+
+1er janv.
 1957
 
 2. Mâts d’antennes
@@ -795,15 +807,18 @@ et contrepoids
 
 89 811.08
 
-3. Machines
-et outillage
+39 704.73
 
-39 704.73 1er janv.
+3. Machines et outillage
+
+1er janv.
 1957
 
 108 082.07
 
 16 212.31
+
+91 869.76
 
 4. Réservoirs
 
@@ -811,17 +826,21 @@ et outillage
 
 18 003.84
 
+36 121.36
+
 5. Equipement de
 télécommunications
 
-91 869.76 1er janv.
+1er janv.
 1957
-36 121.36 1er janv.
+1er janv.
 1957
 
 102 995.26
 
 70 833.58
+
+32 161.68
 
 6. Câbles blindés
 
@@ -829,11 +848,15 @@ télécommunications
 
 4 151.34
 
+7 709.71
+
 Câbles ordinaires
 
 9 256.36
 
 6 479.48
+
+2 776.88
 
 7. Equipement
 météorologique
@@ -842,14 +865,14 @@ météorologique
 
 41 603.08
 
+133 914.99
+
 8. Véhicules
 
 39 978.32
 
 39 978.32
 
-133 914.99 1er janv.
-1957
 0
 
 9. Embarcations
@@ -867,12 +890,12 @@ et d’habitation
 
 575.34
 
+1 068.54
+
 641 395.69
 
 495 854.07
 
-1 068.54 1er janv.
-1957
 818 815.66
 
 Total
@@ -881,47 +904,56 @@ Total
 
 673 274.04
 
-32 161.68 1er janv.
+1er janv.
 1957
-7 709.71 1er janv.
+1er janv.
 1957
-2 776.88 1er janv.
+1er janv.
+1957
+1er janv.
+1957
+1er janv.
+1957
+1er janv.
+1957
+1er janv.
 1957
 
 Financement collectif de certains services de navigation aérienne du Groenland 0.748.132.62
 
 Station: Kap Tobin (en couronnes danoises)
-Amortissement
-et assurances
-reçus au 31 décembre 1956
-moins les réinvestissements pour
-Equipement
-remplacements
+Postes
 
 Valeur initiale convenue
 aux fins d’amortissement
-
-Postes
-
 Bâtiments
 et annexes
+
+Equipement
+
+Amortissement
+Valeur
+et assurances
+résiduelle
+reçus au 31 déconvenue
+cembre 1956
+au 1er janvier
+moins les réinves- 1957
+tissements pour
+remplacements
+
 (1)
 
 (2)
 
-1. Bâtiments
-et annexes
-
 (3)
-
-1 330 711.37
 
 (4)
 
-Valeur résiduelle
-convenue
-au 1er janvier
-1957
+1. Bâtiments et
+annexes
+
+1 330 711.37
 
 (5)
 
@@ -943,8 +975,7 @@ et contrepoids
 
 55 515.28
 
-3. Machines
-et outillage
+3. Machines et outillage
 
 24 335.11 1er janv.
 1957
@@ -996,41 +1027,40 @@ météorologique
 
 48 406.56
 
-54 101.03 1er janv.
-1957
-0
-
 9. Embarcations
 
 33 054.07
 
 33 054.07
 
-0
-
 10. Matériel de bureau
 et d’habitation
 
 2 500.00
 
-1 625.00 1er janv.
-1957
-956 346.23 1 165 883.27
+875.00
+
+1 330 711.37 791 518.13
+
+956 346.23
 
 Total
 
-1 330 711.37
-
-791 518.13
-
-37.000.00 1er janv.
+37 000.00 1er janv.
 1957
 21 014.84 1er janv.
 1957
 3 122.95 1er janv.
 1957
-
-875.00
+54 101.03 1er janv.
+1957
+0 1er janv.
+1957
+0 1er janv.
+1957
+1 625.00 1er janv.
+1957
+1 165 883.27
 
 17
 
@@ -1039,49 +1069,53 @@ Total
 Aviation
 
 Station: Aputiteq (en couronnes danoises)
-Amortissement
-et assurances
-reçus au 31 décembre 1956
-moins les réinvestissements pour
-Equipement
-remplacements
+Postes
 
 Valeur initiale convenue
 aux fins d’amortissement
-
-Postes
-
-Bâtiments
-et annexes
-(1)
-
-(2)
-
-1. Bâtiments
-et annexes
-
-(3)
-
-919 294.57
-
-(4)
-
-Valeur résiduelle
-convenue
-au 1er janvier
-1957
-
-(5)
 
 Date de
 départ de
 l’amortissement
 
+Bâtiments
+et annexes
+
+Equipement
+
+Amortissement
+Valeur
+et assurances
+résiduelle
+reçus au 31 déconvenue
+cembre 1956
+au 1er janvier
+moins les réinves- 1957
+tissements pour
+remplacements
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+(5)
+
 (6)
+
+1. Bâtiments et
+annexes
+
+919 294.57
 
 386 103.72
 
-533 190.85 1er janv.
+533 190.85
+
+1er janv.
 1957
 
 2. Mâts d’antennes
@@ -1091,15 +1125,18 @@ et contrepoids
 
 73 941.24
 
-3. Machines
-et outillage
+49 294.15
 
-49 294.15 1er janv.
+3. Machines et outillage
+
+1er janv.
 1957
 
 83 354.95
 
 50 013.00
+
+33 341.95
 
 4. Réservoirs
 
@@ -1107,17 +1144,21 @@ et outillage
 
 989.16
 
+2 308.09
+
 5. Equipement de
 télécommunications
 
-33 341.95 1er janv.
+1er janv.
 1957
-2 308.09 1er janv.
+1er janv.
 1957
 
 112 371.68
 
 67 423.02
+
+44 948.66
 
 6. Câbles blindés
 
@@ -1125,23 +1166,31 @@ télécommunications
 
 3 657.78
 
+8 534.88
+
 Câbles ordinaires
 
 1 325.15
 
 795.12
 
+530.03
+
 7. Equipement
 météorologique
-8. Véhicules
 
 18 392.70
-44 381.28
 
 9 610.98
-44 381.28
 
 8 781.72
+
+8. Véhicules
+
+44 381.28
+
+44 381.28
+
 0
 
 9. Embarcations
@@ -1150,8 +1199,7 @@ météorologique
 
 4 126.80
 
-31 882.84 1er janv.
-1957
+31 882.84
 
 850.00
 
@@ -1173,45 +1221,56 @@ Total
 
 919 294.57
 
-44 948.66 1er janv.
+1er janv.
 1957
-8 534.88 1er janv.
+1er janv.
 1957
-530.03 1er janv.
+1er janv.
+1957
+1er janv.
+1957
+1er janv.
+1957
+1er janv.
+1957
+1er janv.
 1957
 
 Financement collectif de certains services de navigation aérienne du Groenland 0.748.132.62
 
 Station: Angmagssalik (en couronnes danoises)
-Amortissement
-et assurances
-reçus au 31 décembre 1956
-moins les réinvestissements pour
-Equipement
-remplacements
+Postes
 
 Valeur initiale convenue
 aux fins d’amortissement
-
-Postes
-
 Bâtiments
 et annexes
+
+Equipement
+
+Amortissement
+Valeur
+et assurances
+résiduelle
+reçus au 31 déconvenue
+cembre 1956
+au 1er janvier
+moins les réinves- 1957
+tissements pour
+remplacements
+
 (1)
 
 (2)
-
-1. Bâtiments
-et annexes
 
 (3)
 
 (4)
 
-Valeur résiduelle
-convenue
-au 1er janvier
-1957
+1. Bâtiments et
+annexes
+
+2 100 288.48
 
 (5)
 
@@ -1221,10 +1280,10 @@ l’amortissement
 
 (6)
 
-579 220.22 1 521 068.26 1er janv.
-1957
+579 220.22
 
-2 100 288.48
+1 521 068.26 1er janv.
+1957
 
 2. Mâts d’antennes
 et contrepoids
@@ -1233,8 +1292,7 @@ et contrepoids
 
 117 887.68
 
-3. Machines
-et outillage
+3. Machines et outillage
 
 50 523.30 1er janv.
 1957
@@ -1286,26 +1344,22 @@ météorologique
 
 20 590.85
 
-24 623.19 1er janv.
-1957
-30 000.00
-
 9. Embarcations
 
 4 400.19
 
 4 400.19
 
-0
-
 10. Matériel de bureau
 et d’habitation
 
 3 454.00
 
+1 208.88
+
 Total
 
-2 100 288.48 1 160 013.47
+2 100 288.48 1 160 013.47 1 183 843.19
 
 242 357.53 1er janv.
 1957
@@ -1313,11 +1367,15 @@ Total
 1957
 5 241.66 1er janv.
 1957
-
+24 623.19 1er janv.
+1957
+30 000.00 1er janv.
+1957
+0 1er janv.
+1957
 2 245.12 1er janv.
 1957
-1 183 843.19 2 076 458.76
-1 208.88
+2 076 458.76
 
 19
 
@@ -1326,49 +1384,53 @@ Total
 Aviation
 
 Station: Tingmiarmiut (en couronnes danoises)
-Amortissement
-et assurances
-reçus au 31 décembre 1956
-moins les réinvestissements pour
-Equipement
-remplacements
+Postes
 
 Valeur initiale convenue
 aux fins d’amortissement
-
-Postes
-
-Bâtiments
-et annexes
-(1)
-
-(2)
-
-1. Bâtiments
-et annexes
-
-(3)
-
-549 708.02
-
-(4)
-
-Valeur résiduelle
-convenue
-au 1er janvier
-1957
-
-(5)
 
 Date de
 départ de
 l’amortissement
 
+Bâtiments
+et annexes
+
+Equipement
+
+Amortissement
+Valeur
+et assurances
+résiduelle
+reçus au 31 déconvenue
+cembre 1956
+au 1er janvier
+moins les réinves- 1957
+tissements pour
+remplacements
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+(5)
+
 (6)
+
+1. Bâtiments et
+annexes
+
+549 708.02
 
 267 683.96
 
-282 024.06 1er janv.
+282 024.06
+
+1er janv.
 1957
 
 2. Mâts d’antennes
@@ -1378,15 +1440,18 @@ et contrepoids
 
 82 342.66
 
-3. Machines
-et outillage
+36 075.48
 
-36 075.48 1er janv.
+3. Machines et outillage
+
+1er janv.
 1957
 
 74 897.01
 
 52 427.92
+
+22 469.09
 
 4. Réservoirs
 
@@ -1394,17 +1459,21 @@ et outillage
 
 21 056.26
 
+46 018.74
+
 5. Equipement de
 télécommunications
 
-22 469.09 1er janv.
+1er janv.
 1957
-46 018.74 1er janv.
+1er janv.
 1957
 
 99 829.21
 
 66 600.44
+
+33 228.77
 
 6. Câbles blindés
 
@@ -1412,11 +1481,15 @@ télécommunications
 
 1 965.72
 
+3 650.59
+
 Câbles ordinaires
 
 794.19
 
 555.92
+
+238.27
 
 7. Equipement
 météorologique
@@ -1425,14 +1498,14 @@ météorologique
 
 8 088.58
 
+10 144.51
+
 8. Véhicules
 
 32 687.88
 
 32 687.88
 
-10 144.51 1er janv.
-1957
 0
 
 9. Embarcations
@@ -1447,12 +1520,12 @@ météorologique
 
 286.38
 
+531.74
+
 438 228.95
 
 553 555.72
 
-531.74 1er janv.
-1957
 434 381.25
 
 10. Matériel de bureau
@@ -1463,47 +1536,56 @@ Total
 
 549 708.02
 
-33 228.77 1er janv.
+1er janv.
 1957
-3 650.59 1er janv.
+1er janv.
 1957
-238.27 1er janv.
+1er janv.
+1957
+1er janv.
+1957
+1er janv.
+1957
+1er janv.
+1957
+1er janv.
 1957
 
 Financement collectif de certains services de navigation aérienne du Groenland 0.748.132.62
 
 Station: Prins Christians Sund (en couronnes danoises)
-Amortissement
-et assurances
-reçus au 31 décembre 1956
-moins les réinvestissements pour
-Equipement
-remplacements
+Postes
 
 Valeur initiale convenue
 aux fins d’amortissement
-
-Postes
-
 Bâtiments
 et annexes
+
+Equipement
+
+Amortissement
+Valeur
+et assurances
+résiduelle
+reçus au 31 déconvenue
+cembre 1956
+au 1er janvier
+moins les réinves- 1957
+tissements pour
+remplacements
+
 (1)
 
 (2)
 
-1. Bâtiments
-et annexes
-
 (3)
-
-1 134 643.82
 
 (4)
 
-Valeur résiduelle
-convenue
-au 1er janvier
-1957
+1. Bâtiments et
+annexes
+
+1 134 643.82
 
 (5)
 
@@ -1525,13 +1607,12 @@ et contrepoids
 
 103 972.00
 
-3. Machines
-et outillage
+3. Machines et outillage
 
 706 958.02 1er janv.
 1957
 
-513 297.61
+513 207.61
 
 111 283.04
 
@@ -1546,20 +1627,13 @@ et outillage
 117 857.76 1er janv.
 1957
 
-5. Equipement de
-télécommunications
-6. Câbles blindés
-
 2 691 518.89
+
+228 378.28
+
 171 500.13
 
-Câbles ordinaires
-
-228 378.28 2 463 140.61 1er janv.
-1957
 25 300.04
-146 200.09 1er janv.
-1957
 
 7. Equipement
 météorologique
@@ -1585,9 +1659,21 @@ et d’habitation
 
 7 721.01
 
+1 544.20
+
+5. Equipement de
+télécommunications
+6. Câbles blindés
+Câbles ordinaires
+
 Total
 
-1 134 643.82 4 441 061.71
+1 134 643.82 4 441 061.71 1 022 776.43
+
+2 463 140.61 1er janv.
+1957
+146 200.09 1er janv.
+1957
 
 3 231.99 1er janv.
 1957
@@ -1595,11 +1681,9 @@ Total
 1957
 17 758.31 1er janv.
 1957
-
 6 176.81 1er janv.
 1957
-1 022 776.43 4 552 929.10
-1 544.20
+4 552 929.10
 
 21
 
@@ -1608,54 +1692,62 @@ Total
 Aviation
 
 Station: Godthaab (en couronnes danoises)
-Amortissement
-et assurances
-reçus au 31 décembre 1956
-moins les réinvestissements pour
-Equipement
-remplacements
+Postes
 
 Valeur initiale convenue
 aux fins d’amortissement
-
-Postes
-
-Bâtiments
-et annexes
-(1)
-
-(2)
-
-1. Bâtiments
-et annexes
-
-(3)
-
-(4)
-
-Valeur résiduelle
-convenue
-au 1er janvier
-1957
-
-(5)
 
 Date de
 départ de
 l’amortissement
 
+Bâtiments
+et annexes
+
+Equipement
+
+Amortissement
+Valeur
+et assurances
+résiduelle
+reçus au 31 déconvenue
+cembre 1956
+au 1er janvier
+moins les réinves- 1957
+tissements pour
+remplacements
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+(5)
+
 (6)
+
+1. Bâtiments et
+annexes
+
+167 132.71
 
 53 871.48
 
-113 261.23 1er janv.
+113 261.23
+
+1er janv.
 1957
 
 12 528.08
 
 7 079.80
 
-54 101.03 1er janv.
+5 448.28
+
+1er janv.
 1957
 
 12 528.08
@@ -1664,12 +1756,9 @@ l’amortissement
 
 118 709.51
 
-167 132.71
-
 2. Mâts d’antennes
 et contrepoids
-3. Machines
-et outillage
+3. Machines et outillage
 4. Réservoirs
 5. Equipement de
 télécommunications
@@ -1690,26 +1779,34 @@ Total
 Financement collectif de certains services de navigation aérienne du Groenland 0.748.132.62
 
 Station: Egedesminde (en couronnes danoises)
-Amortissement
-et assurances
-reçus au 31 décembre 1956
-moins les réinvestissements pour
-Equipement
-remplacements
+Postes
 
 Valeur initiale convenue
 aux fins d’amortissement
 
-Postes
+Date de
+départ de
+l’amortissement
 
 Bâtiments
 et annexes
+
+Equipement
+
+Amortissement
+Valeur
+et assurances
+résiduelle
+reçus au 31 déconvenue
+cembre 1956
+au 1er janvier
+moins les réinves- 1957
+tissements pour
+remplacements
+
 (1)
 
 (2)
-
-1. Bâtiments
-et annexes
 
 (3)
 
@@ -1717,17 +1814,18 @@ et annexes
 
 (5)
 
-Date de
-départ de
-l’amortissement
-
 (6)
+
+1. Bâtiments et
+annexes
 
 480 000.00
 
 165 000.00
 
-315 000.00 1er janv.
+315 000.00
+
+1er janv.
 1957
 
 50 000.00
@@ -1736,18 +1834,16 @@ l’amortissement
 
 0
 
-8 000.00
-
-2 400.00
-
-5 600.00 1er janv.
+1er janv.
 1957
 
 71 690.00
 
 43 014.00
 
-28 676.00 1er janv.
+28 676.00
+
+1er janv.
 1957
 
 79 690.00
@@ -1758,14 +1854,7 @@ l’amortissement
 
 2. Mâts d’antennes
 et contrepoids
-3. Machines
-et outillage
-
-Valeur résiduelle
-convenue
-au 1er janvier
-1957
-
+3. Machines et outillage
 4. Réservoirs
 5. Equipement de
 télécommunications
@@ -1788,49 +1877,53 @@ Total
 Aviation
 
 Station: Upernavik (en couronnes danoises)
-Amortissement
-et assurances
-reçus au 31 décembre 1956
-moins les réinvestissements pour
-Equipement
-remplacements
+Postes
 
 Valeur initiale convenue
 aux fins d’amortissement
-
-Postes
-
-Bâtiments
-et annexes
-(1)
-
-(2)
-
-1. Bâtiments
-et annexes
-
-(3)
-
-582 201.13
-
-(4)
-
-Valeur résiduelle
-convenue
-au 1er janvier
-1957
-
-(5)
 
 Date de
 départ de
 l’amortissement
 
+Bâtiments
+et annexes
+
+Equipement
+
+Amortissement
+Valeur
+et assurances
+résiduelle
+reçus au 31 déconvenue
+cembre 1956
+au 1er janvier
+moins les réinves- 1957
+tissements pour
+remplacements
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+(5)
+
 (6)
+
+1. Bâtiments et
+annexes
+
+582 201.13
 
 174 088.64
 
-408 112.49 1er janv.
+408 112.49
+
+1er janv.
 1957
 
 2. Mâts d’antennes
@@ -1840,26 +1933,33 @@ et contrepoids
 
 68 914.12
 
-3. Machines
-et outillage
+30 177.47
 
-30 177.47 1er janv.
+3. Machines et outillage
+
+1er janv.
 1957
 
 68 406.19
 
 47 884.32
 
-20 521.87 1er janv.
+20 521.87
+
+1er janv.
 1957
 
 116 829.67
 
 81 780.78
 
+35 048.89
+
 6 231.42
 
 2 105.98
+
+4 125.44
 
 Câbles ordinaires
 
@@ -1867,25 +1967,29 @@ Câbles ordinaires
 
 1 160.82
 
-7. Equipements
+7. Equipement
 météorologique
 
-35 048.89 1er janv.
+1er janv.
 1957
-4 125.44 1er janv.
+1er janv.
 1957
-497.46 1er janv.
+1er janv.
 1957
 
 10 045.33
 
 4 989.94
 
+5 055.39
+
 8. Véhicules
 
 39 353.60
 
 39 353.60
+
+0
 
 1 433.37
 
@@ -1904,9 +2008,10 @@ météorologique
 télécommunications
 6. Câbles blindés
 
-5 055.39 1er janv.
+497.46
+
+1er janv.
 1957
-0
 
 9. Embarcations
 10. Matériel de bureau
@@ -1917,40 +2022,44 @@ Total
 
 582 201.13
 
+1er janv.
+1957
+
 Financement collectif de certains services de navigation aérienne du Groenland 0.748.132.62
 
 Station: Godhavn (en couronnes danoises)
-Amortissement
-et assurances
-reçus au 31 décembre 1956
-moins les réinvestissements pour
-Equipement
-remplacements
+Postes
 
 Valeur initiale convenue
 aux fins d’amortissement
-
-Postes
-
 Bâtiments
 et annexes
+
+Equipement
+
+Amortissement
+Valeur
+et assurances
+résiduelle
+reçus au 31 déconvenue
+cembre 1956
+au 1er janvier
+moins les réinves- 1957
+tissements pour
+remplacements
+
 (1)
 
 (2)
 
-1. Bâtiments
-et annexes
-
 (3)
-
-1 096 667.34
 
 (4)
 
-Valeur résiduelle
-convenue
-au 1er janvier
-1957
+1. Bâtiments et
+annexes
+
+1 096 667.34
 
 (5)
 
@@ -1972,8 +2081,7 @@ et contrepoids
 
 68 880.42
 
-3. Machines
-et outillage
+3. Machines et outillage
 
 30 305.87 1er janv.
 1957
@@ -2014,16 +2122,28 @@ télécommunications
 
 37 794.24
 
+0 1er janv.
+1957
+
 3 942.81
+
+1 380.00
 
 2 562.81 1er janv.
 1957
-795 661.32 1 083 854.65
+
+1 096 667.34 782 848.63
+
+795 661.32
 
 Câbles ordinaires
 7. Equipement
 météorologique
 8. Véhicules
+9. Embarcations
+10. Matériel de bureau
+et d’habitation
+Total
 
 177 490.14 1er janv.
 1957
@@ -2032,18 +2152,7 @@ météorologique
 3 211.84 1er janv.
 1957
 
-0
-
-9. Embarcations
-10. Matériel de bureau
-et d’habitation
-Total
-
-1 096 667.34
-
-782 848.63
-
-1 380.00
+1 083 854.65
 
 25
 
@@ -2052,49 +2161,53 @@ Total
 Aviation
 
 Station: Dundas (en couronnes danoises)
-Amortissement
-et assurances
-reçus au 31 décembre 1956
-moins les réinvestissements pour
-Equipement
-remplacements
+Postes
 
 Valeur initiale convenue
 aux fins d’amortissement
-
-Postes
-
-Bâtiments
-et annexes
-(1)
-
-(2)
-
-1. Bâtiments
-et annexes
-
-(3)
-
-(4)
-
-667 609.78
-
-Valeur résiduelle
-convenue
-au 1er janvier
-1957
-
-(5)
 
 Date de
 départ de
 l’amortissement
 
+Bâtiments
+et annexes
+
+Equipement
+
+Amortissement
+Valeur
+et assurances
+résiduelle
+reçus au 31 déconvenue
+cembre 1956
+au 1er janvier
+moins les réinves- 1957
+tissements pour
+remplacements
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+(5)
+
 (6)
+
+1. Bâtiments et
+annexes
+
+667 609.78
 
 224 768.53
 
-442 841.25 1er janv.
+442 841.25
+
+1er janv.
 1957
 
 2. Mâts d’antennes
@@ -2104,15 +2217,18 @@ et contrepoids
 
 72 611.58
 
-3. Machines
-et outillage
+31 762.14
 
-31 762.14 1er janv.
+3. Machines et outillage
+
+1er janv.
 1957
 
 103 015.03
 
 72 110.52
+
+30 904.51
 
 4. Réservoirs
 
@@ -2120,17 +2236,21 @@ et outillage
 
 15 000.00
 
+35 000.00
+
 5. Equipement de
 télécommunications
 
-30 904.51 1er janv.
+1er janv.
 1957
-35 000.00 1er janv.
+1er janv.
 1957
 
 95 035.24
 
 66 524.64
+
+28 510.60
 
 6. Câbles blindés
 
@@ -2138,20 +2258,13 @@ télécommunications
 
 895.16
 
-Câbles ordinaires
+1 662.20
 
 6 185.92
 
 4 330.14
 
-7. Equipement
-météorologique
-
-0
-
-0
-
-0
+1 855.78
 
 8. Véhicules
 
@@ -2176,110 +2289,129 @@ et d’habitation
 
 1 537.20
 
+2 854.77
+
 415 102.31
 
 507 320.84
 
-2 854.77 1er janv.
-1957
 575 391.25
+
+Câbles ordinaires
+7. Equipement
+météorologique
 
 Total
 
 26
 
-667 609.75
+667 609.78
 
-28 510.60 1er janv.
+1er janv.
 1957
-1 662.20 1er janv.
+1er janv.
 1957
-1 855.78 1er janv.
+1er janv.
+1957
+
+1er janv.
+1957
+1er janv.
+1957
+1er janv.
 1957
 
 Financement collectif de certains services de navigation aérienne du Groenland 0.748.132.62
 
 Station: Skuvanes (en couronnes danoises)
-Amortissement
-et assurances
-reçus au 31 décembre 1956
-moins les réinvestissements pour
-Equipement
-remplacements
+Postes
 
 Valeur initiale convenue
 aux fins d’amortissement
 
-Postes
+Date de
+départ de
+l’amortissement
 
 Bâtiments
 et annexes
+
+Equipement
+
+Amortissement
+Valeur
+et assurances
+résiduelle
+reçus au 31 déconvenue
+cembre 1956
+au 1er janvier
+moins les réinves- 1957
+tissements pour
+remplacements
+
 (1)
 
 (2)
-
-1. Bâtiments
-et annexes
 
 (3)
 
 (4)
 
+(5)
+
 (6)
 
-232 380.29 1er janv.
+1. Bâtiments et
+annexes
+
+454 117.90
+
+221 737.61
+
+232 380.29
+
+1er janv.
 1957
 
 70 000.00
 
 54 250.00
 
-15 750.00 1er janv.
+15 750.00
+
+1er janv.
 1957
 
 437 000.00
 
-271.166.67
+271 166.67
 
-165 833.33 1er janv.
+165 833.33
+
+1er janv.
 1957
 
 20 000.00
 
 5 666.67
 
-14 333.33 1er janv.
+14 333.33
+
+1er janv.
 1957
 
 527 000.00
 
 552 820.95
 
+428 296.95
+
 2. Mâts d’antennes
 et contrepoids
-
+3. Machines et outillage
 4. Réservoirs
 5. Equipement de
 télécommunications
-
-(5)
-
-Date de
-départ de
-l’amortissement
-
-221 737.61
-
-454 117.90
-
-3. Machines
-et outillage
-
-Valeur résiduelle
-convenue
-au 1er janvier
-1957
-
 6. Câbles blindés
 Câbles ordinaires
 7. Equipement
@@ -2292,8 +2424,6 @@ Total
 
 454 117.90
 
-428 296.95
-
 27
 
 0.748.132.62
@@ -2301,62 +2431,69 @@ Total
 Aviation
 
 Station: Frederiksdal (en couronnes danoises)
-Amortissement
-et assurances
-reçus au 31 décembre 1956
-moins les réinvestissements pour
-Equipement
-remplacements
+Postes
 
 Valeur initiale convenue
 aux fins d’amortissement
-
-Postes
-
-Bâtiments
-et annexes
-(1)
-
-(2)
-
-1. Bâtiments
-et annexes
-
-(3)
-
-103 000.00
-
-(4)
-
-Valeur résiduelle
-convenue
-au 1er janvier
-1957
-
-(5)
 
 Date de
 départ de
 l’amortissement
 
+Bâtiments
+et annexes
+
+Equipement
+
+Amortissement
+Valeur
+et assurances
+résiduelle
+reçus au 31 déconvenue
+cembre 1956
+au 1er janvier
+moins les réinves- 1957
+tissements pour
+remplacements
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+(5)
+
 (6)
+
+1. Bâtiments et
+annexes
+
+103 000.00
 
 9 185.00
 
-93 815.00 1er janv.
+93 815.00
+
+1er janv.
+1957
+
+1er janv.
+1957
+1er janv.
 1957
 
 2. Mâts d’antennes
 et contrepoids
-3. Machines
-et outillage
+3. Machines et outillage
 
 280 000.00
 
 11 666.67
 
-268 333.33 1er janv.
-1957
+268 333.33
 
 4. Réservoirs
 
@@ -2364,19 +2501,19 @@ et outillage
 
 24 250.00
 
-50 750.00 1er janv.
-1957
+50 750.00
 
 20 500.00
 
 13 666.67
 
-6 833.33 1er janv.
-1957
+6 833.33
 
 375 500.00
 
 58 768.34
+
+419 731.66
 
 5. Equipement de
 télécommunications
@@ -2394,7 +2531,8 @@ Total
 
 103 000.00
 
-419 731.66
+1er janv.
+1957
 
 Financement collectif de certains services de navigation aérienne du Groenland 0.748.132.62
 
@@ -2409,16 +2547,17 @@ présentation et la ventilation des prévisions et des comptes seront fixées pa
 entre le Secrétaire général et le Gouvernement du Danemark. Le Gouvernement du
 Danemark devra également présenter, sous la forme adoptée en accord avec le
 Secrétaire général, un état de compte annuel des immobilisations effectuées par le
-Gouvernement du Danemark en ce qui concerne les Services, y compris le
-remplacement des bâtiments ou de l’équipement effectué au moyen des fonds prévus
-pour l’amortissement.
+Gouvernement du Danemark en ce qui concerne les Services, y compris le remplacement des bâtiments ou de l’équipement effectué au moyen des fonds prévus pour
+l’amortissement.
 2. Le Gouvernement du Danemark ne comptera pas dans le coût des Services les
 droits de douane ou autres droits perçus sur l’équipement et les fournitures importés
 au Danemark pour être directement et exclusivement utilisés aux fins de l’accord.
 3. Si, au cours de l’année 1957 ou de toute autre année ultérieure, l’utilisation des
 services à des fins commerciales par le Gouvernement du Danemark est modifiée,
 cette modification devra apparaître dans les comptes.
-4. Le personnel ordinaire porté sur le compte des Services ne dépassera pas les effectifs ci-après:
+4. Le personnel ordinaire porté sur le compte des Services ne dépassera pas les
+effectifs ci-après:
+
 I.
 
 Services de contrôle
@@ -2427,23 +2566,21 @@ de la circulation aérienne
 II.
 
 Service météorologiques:
-1. Danmarkshavn ...............................
-2. Kap Tobin .......................................
-3. Aputiteq .........................................
-4. Angmagssalik ................................
-5. Tingmiarmiut ..................................
-6. Prins Christians Sund .....................
-7. Godthaab ........................................
-8. Egedesminde ..................................
-9. Upernavik ......................................
+1. Danmarkshavn
+2. Kap Tobin
+3. Aputiteq
+4. Angmagssalik
+5. Tingmiarmiut
+6. Prins Christians Sund
+7. Godthaab
+8. Egedesminde
+9. Upernavik
 
 20
 
 Techniciens
 
 Autres
-
-Total
 
 0
 
@@ -2481,6 +2618,8 @@ Total
 6
 4
 
+Total
+
 Mise à jour selon l’art. 11 du prot. du 3 nov. 1982, approuvé par l’Ass. féd. le
 4 juin 1985 et en vigueur pour la Suisse depuis le 17 nov. 1989 (RO 2005 2065 2063;
 FF 1984 III 951).
@@ -2495,14 +2634,12 @@ Techniciens
 
 Autres
 
-Total
-
 III. Service de télécommunications
 aéronautiques et météorologiques
-1. Angmagssalik .................................
-2. Prins Christians Sund .....................
-3. Godhavn .........................................
-4. Dundas ...........................................
+1. Angmagssalik
+2. Prins Christians Sund
+3. Godhavn
+4. Dundas
 
 Personnel inclus en II-4 ci-dessus
 Personnel inclus en II-6 ci-dessus
@@ -2514,9 +2651,9 @@ Personnel inclus en II-6 ci-dessus
 6
 
 IV. Aides radio à la navigation
-1. Skuvanes (Iles Féroé) .....................
-2. Frederiksdal ...................................
-3. Prins Christians Sund .....................
+1. Skuvanes (Iles Féroé)
+2. Frederiksdal
+3. Prins Christians Sund
 
 15
 2
@@ -2525,6 +2662,8 @@ IV. Aides radio à la navigation
 2
 13
 Personnel inclus en II-6 ci-dessus
+
+Total
 
 Section II
 Les dépenses directes d’exploitation et d’entretien que le Gouvernement du Danemark peut porter au compte du financement collectif sont énumérées par catégorie
@@ -2535,7 +2674,8 @@ Partie A
 Dépenses d’exploitation
 
 1. Traitement du personnel ordinaire d’exploitation
-Traitements de base établis de temps à autre par le Gouvernement danois, plus indemnités ou autres versements applicables, par exemple: indemnités de cherté de
+Traitements de base établis de temps à autre par le Gouvernement danois, plus
+indemnités ou autres versements applicables, par exemple: indemnités de cherté de
 vie, de subsistance et de travail de nuit, heures supplémentaires, assurances, maladies, congés, etc.
 2. Matières consommables
 Comprenant, le cas échéant: carburants, vivres, radiosondes, ballons, hydrogène, etc.
@@ -2575,9 +2715,9 @@ Partie C
 Dépenses indirectes
 
 1. Frais généraux divers, y compris frais d’administration
-Pour l’administration des services énumérées à l’annexe I, 10 pour cent des dépenses
-totales directes sur les rubriques énumérées aux Parties A et B de la section II de la
-présente Annexe.
+Pour l’administration des services énumérées à l’annexe I, 10 % des dépenses totales
+directes sur les rubriques énumérées aux Parties A et B de la section II de la présente
+Annexe.
 2. Amortissement
 L’amortissement imputé au financement collectif sera calculé aux taux suivants, à
 condition qu’il ne porte pas sur les bâtiments et l’équipement entièrement amortis,
@@ -2594,60 +2734,59 @@ Aviation
 Taux annuel
 
 2.1 Bâtiments et annexes
-Kap Tobin .......................................................................
-
-Aputiteq ..........................................................................
-
-Tingmiarmiut ..................................................................
-
-Prins Christians Sund .....................................................
-
-Danmarkshavn ................................................................
-
-Angmagssalik .................................................................
-
-Godthaab ........................................................................
-
-Egedesminde ................................................................... 
-Upernavik .......................................................................
-
-Godhavn .........................................................................
-
-Dundas ............................................................................
-
-Skuvanes et Vaag ...........................................................
-
-Frederiksdal ....................................................................
-
+Kap Tobin
+
+Aputiteq
+
+Tingmiarmiut
+
+Prins Christians Sund
+
+Danmarkshavn
+
+Angmagssalik
+
+Godthaab
+
+Egedesminde
+
+Upernavik
+
+Godhavn
+
+Dundas
+
+Skuvanes et Vaag
+
+Frederiksdal
+
 sur la valeur indiquée comme base d’amortissement à l’annexe II.
 
-10%
+10 %
 
-6,6%
+6,6 %
 
-2.2 Equipement, au taux annuel de 10% sur la valeur spécifiée comme base
-d’amortissement à l’annexe II, à l’exception de l’équipement ci-après,
-pour lequel le taux indiqué est applicable:
+2.2 Equipement, au taux annuel de 10 % sur la valeur spécifiée comme
+base d’amortissement à l’annexe II, à l’exception de l’équipement ciaprès, pour lequel le taux indiqué est applicable:
 Taux annuel
 
-Réservoirs .......................................................................
-Câbles blindés ................................................................
-Matériel de bureau et d’habitation .................................
-Canots .............................................................................
-Véhicules ........................................................................
+Réservoirs
+Câbles blindés
+Matériel de bureau et d’habitation
+Canots
+Véhicules
 
-
-
-
+
+
+
 
 5%
-15%
-20%
+15 %
+20 %
 
 3. Intérêts
-L’intérêt sur le capital investi dans les bâtiments et l’équipement ne doit pas dépasser 41/2 pour cent par an sur la valeur spécifiée pour l’amortissement à l’annexe II,
-déduction faite de la dépréciation annuelle et compte tenu du remplacement des bâtiments et de l’équipement effectué au moyen des fonds prévus pour
-l’amortissement.
+L’intérêt sur le capital investi dans les bâtiments et l’équipement ne doit pas dépasser 41/2 % par an sur la valeur spécifiée pour l’amortissement à l’annexe II, déduction faite de la dépréciation annuelle et compte tenu du remplacement des bâtiments
+et de l’équipement effectué au moyen des fonds prévus pour l’amortissement.
 4. Assurance
 Le Gouvernement du Danemark assurera les bâtiments et l’équipement à la valeur
 comptable indiquée à l’annexe II. Le montant des primes imputé au financement
@@ -2671,7 +2810,8 @@ des par. 3 à 5 ci-dessous), par le nombre total de traversées effectuées en 1
 montant étant arrondi à la couronne danoise la plus proche.
 2. Les dispositions du par. 1 ci-dessus, une fois que les dates qui y figurent auront
 été modifiées comme il convient, régissent le calcul de la redevance d’usage perçue
-pour chaque traversée d’aéronef civil effectuée durant l’année civile 1984 et les années suivantes.
+pour chaque traversée d’aéronef civil effectuée durant l’année civile 1984 et les
+années suivantes.
 3. L’excédent ou le déficit de recouvrement dont fait mention le par. 1 ci-dessus
 correspond à la différence entre le montant qui peut être perçu pour une année quelconque (par. 4 ci-dessous) et le total des montants facturés aux usagers pour cette
 même année (par. 5 ci-dessous).
@@ -2685,14 +2825,9 @@ cent des dépenses approuvées imputables à l’aviation civile pour l’année
 déficit de recouvrement) sont calculés en multipliant la partie de la redevance
 d’usage perçue en 1981 au titre du présent Accord, exprimée en livres sterling, par le
 nombre de traversées effectuées en 1981 et en convertissant ensuite le produit ainsi
-obtenu en couronnes danoises aux taux de change convenus pour 1981. Pour les années suivantes, les montants facturés aux usagers seront calculés de la même manière, avec les changements de date qui s’impose.
-
-33
-
-0.748.132.62
-
-Aviation
-
+obtenu en couronnes danoises aux taux de change convenus pour 1981. Pour les
+années suivantes, les montants facturés aux usagers seront calculés de la même
+manière, avec les changements de date qui s’impose.
 6. Aux fins de calcul des redevances d’usage, les pourcentages ci-après des coûts
 financés collectivement (c’est-à-dire quatre-vingt-quinze pour cent du total des
 coûts) sont imputables à l’aviation civile internationale:
@@ -2700,6 +2835,12 @@ a.
 
 30 % des coûts des services météorologiques (observations synoptiques en
 surface et en altitude) et des services de télécommunications météorologiques correspondants;
+
+33
+
+0.748.132.62
+
+Aviation
 
 b.
 
@@ -2710,8 +2851,7 @@ c.
 90 % des coûts du radiophare non directionnel (NDB) de Prins Christian
 Sund.
 
-Champ d’application de l’accord amendé par le protocole
-le 5 avril 2005
+Champ d’application le 22 octobre 200921
 Etats parties
 
 Ratification
@@ -2720,16 +2860,16 @@ Déclaration
 de succession (S)
 
 Allemagnea
-Australiea
 Belgiquea
 Canadaa
 Cubaa
 Danemarka
 Egypte
+Espagne
 Etats-Unisa
 Finlandea
 Francea
-Grèce
+Grècea
 Irlandea
 Islandea
 Italiea
@@ -2740,17 +2880,16 @@ Pays-Basa
 Royaume-Unia
 Russie
 Singapour
-Slovaquie
 Suèdea
 Suissea
 
 15 octobre
-5 mars
 15 avril
 18 janvier
 1er octobre
 18 décembre
 6 avril
+14 mars
 8 février
 28 décembre
 20 novembre
@@ -2765,23 +2904,18 @@ Suissea
 18 octobre
 31 août
 27 mai
-20 mars
 10 mai
 16 mai
-
-a
-
-34
 
 Entrée en vigueur
 
 1957
-1959 A
 1970
 1957
 1970 A
 1957
 1994 A
+1985 A
 1957
 1972 A
 1962
@@ -2796,17 +2930,16 @@ Entrée en vigueur
 1957
 1988 A
 2004 A
-1995 S
 1957
 1958
 
 6 juin
-5 mars
 15 avril
 6 juin
 1er octobre
 6 juin
 1er janvier
+17 novembre
 6 juin
 28 décembre
 20 novembre
@@ -2821,20 +2954,16 @@ Entrée en vigueur
 6 juin
 17 novembre
 1er janvier
-1er janvier
 6 juin
 6 juin
-
-L’accord amendé par ce protocole est entré en vigueur pour cet Etat partie le
-17 nov. 1989.
 
 1958
-1959
 1970
 1958
 1970
 1958
 1995
+1989
 1958
 1972
 1962
@@ -2849,6 +2978,17 @@ L’accord amendé par ce protocole est entré en vigueur pour cet Etat partie l
 1958
 1989
 2005
-1993
 1958
 1958
+
+a
+
+L’accord amendé par le protocole est entré en vigueur pour cet Etat partie le
+17 nov. 1989.
+
+21
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+34

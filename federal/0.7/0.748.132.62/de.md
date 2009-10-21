@@ -4,8 +4,8 @@ sr: "0.748.132.62"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/529_551_550"
 title: "Abkommen vom 25. September 1956 über die gemeinsame Finanzierung gewisser Dienste der Flugsicherung in Grönland (mit Anhängen)"
 lang: "de"
-version: "1989-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/529_551_550/19891117/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-529_551_550-19891117-de-pdf-a.pdf"
+version: "2009-10-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/529_551_550/20091022/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-529_551_550-20091022-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,14 +19,14 @@ Abgeschlossen in Genf am 25. September 1956
 Von der Bundesversammlung genehmigt am 20. März 19583
 In Kraft getreten für die Schweiz am 6. Juni 1958
 
-(Stand am 10. Mai 2005)
+(Stand am 22. Oktober 2009)
 
 Die Regierungen Belgiens, der Bundesrepublik Deutschland, Dänemarks, Frankreichs, des Vereinigten Königreichs von Grossbritannien und Nordirland, Islands,
 Israels, Italiens, Kanadas, der Niederlande, Norwegens, Schwedens, der Schweiz
 und der Vereinigten Staaten von Nordamerika, alle Mitglieder der Internationalen
 Zivilluftfahrtorganisation, mit dem Wunsche, gemäss den Bestimmungen des Kapitels XV des Abkommens über die internationale Zivilluftfahrt4 ein Abkommen über
-die gemeinsame Finanzierung gewisser Dienste der Flugsicherung, welche durch die
-Regierung von Dänemark versehen werden, abzuschliessen,
+die gemeinsame Finanzierung gewisser Dienste der Flugsicherung, welche durch
+die Regierung von Dänemark versehen werden, abzuschliessen,
 haben folgendes vereinbart:
 Art. I
 Für die Zwecke dieses Abkommens bezeichnet
@@ -58,8 +58,8 @@ Der Originaltext findet sich unter der gleichen Nummer in der französischen Aus
 dieser Sammlung.
 2
 Fassung gemäss Art. 1 des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2065
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2065 2063; BBl 1984 III 939).
 3
 AS 1958 527
 4
@@ -72,8 +72,8 @@ SR 0.748.0
 Luftfahrt
 
 Art. III
-1. Die Regierung Dänemarks betreibt und unterhält die Dienste ohne Unterbruch und
-zu den wirtschaftlichsten Bedingungen, welche mit der Wirksamkeit der Dienste
+1. Die Regierung Dänemarks betreibt und unterhält die Dienste ohne Unterbruch
+und zu den wirtschaftlichsten Bedingungen, welche mit der Wirksamkeit der Dienste
 vereinbar sind und, soweit als möglich, in Übereinstimmung mit den Normen, Empfehlungen, Verfahren und besonderen Bestimmungen, die von der Organisation in
 Kraft gesetzt worden sind.
 2. Unter Vorbehalt der Bestimmungen des Anhanges I dieses Abkommens muss die
@@ -103,8 +103,8 @@ Anwendung der Bestimmungen des Artikels VI erhöhen.
 2
 
 Fassung gemäss Art. 2 des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2065
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2065 2063; BBl 1984 III 939).
 
 Gemeinsame Finanzierung gewisser Dienste der Flugsicherung
 in Grönland
@@ -140,8 +140,7 @@ zum Teil nördlich des 45. nördlichen Breitengrades zwischen dem 15. und dem
 a)
 
 Ein Flug ausschliesslich zwischen Grönland und Kanada, Grönland und den
-Vereinigten Staaten von Amerika, Grönland und Island oder Island und
-Europa entspricht einer Drittelsüberquerung;
+Vereinigten Staaten von Amerika, Grönland und Island oder Island und Europa entspricht einer Drittelsüberquerung;
 
 b)
 
@@ -154,11 +153,11 @@ Ein Flug, der in Europa oder Island beginnt oder endet, welcher die Küste
 Nordamerikas nicht überfliegt, jedoch den 30. westlichen Längengrad nördlich des 45. nördlichen Breitengrades überfliegt, entspricht einer Drittelsüberquerung.
 
 Neuer Verweis gemäss Art. 3 des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2065
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2065 2063; BBl 1984 III 939).
 Fassung gemäss Art. 4 des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2065
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2065 2063; BBl 1984 III 939).
 
 3
 
@@ -215,8 +214,7 @@ in Grönland
 
 0.748.132.62
 
-10. Die vertragsschliessenden Regierungen können vereinbaren, dass die im
-Absatz 9 dieses Artikels erwähnten Angaben dem Generalsekretär in ihrem Namen
+10. Die vertragsschliessenden Regierungen können vereinbaren, dass die im Absatz 9 dieses Artikels erwähnten Angaben dem Generalsekretär in ihrem Namen
 durch eine andere Regierung übergeben werden.
 Art. VIII
 1. Die Regierung Dänemarks unterbreitet dem Generalsekretär spätestens bis zum
@@ -228,8 +226,9 @@ Monaten, welche dem Ende jedes Kalenderjahres folgen, eine Aufstellung der tats�
 unterwirft diese Aufstellung einer Rechnungsprüfung oder anderen Nachprüfung,
 welche er als notwendig erachtet und erstattet der Regierung Dänemarks über diese
 Nachprüfung Bericht.
-3. Die Regierung Dänemarks liefert dem Generalsekretär alle ergänzenden Auskünfte, deren der Generalsekretär über die Schätzung der Kosten oder über die Aufstellung der tatsächlichen Kosten bedarf, sowie alle Auskünfte, welche sie über die
-Benützung der Dienste durch die Luftfahrzeuge jedwelcher Staatszugehörigkeit
+3. Die Regierung Dänemarks liefert dem Generalsekretär alle ergänzenden Auskünfte, deren der Generalsekretär über die Schätzung der Kosten oder über die
+Aufstellung der tatsächlichen Kosten bedarf, sowie alle Auskünfte, welche sie über
+die Benützung der Dienste durch die Luftfahrzeuge jedwelcher Staatszugehörigkeit
 geben kann.
 4. Die Aufstellung der tatsächlichen Kosten für jedes Jahr werden dem Rat zur
 Genehmigung unterbreitet.9
@@ -252,11 +251,11 @@ unter dem Vorbehalt der in Absatz 3 dieses Artikels vorgesehenen Berichtigungen
 9
 
 Fassung gemäss Art. 5 Bst. a des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2065
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2065 2063; BBl 1984 III 939).
 Fassung gemäss Art. 5 Bst. b des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2065
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2065 2063; BBl 1984 III 939).
 
 5
 
@@ -268,7 +267,7 @@ geleistet werden. Der Gesamtbetrag dieser Zahlungen darf in keinem Jahr die nach
 Artikel V festgesetzte Grenze überschreiten. Vom 1. Januar 1983 an betrachtet die
 den Haltern ziviler Luftfahrzeuge im Rahmen des durch den Artikel XIV eingeführten Systems erhobenen Benutzungsgebühren, welche dieser in jedem .Kalenderjahr
 überwiesen werden, als Teil der Vorschüsse für das betreffende Jahr.10
-3. Nachdem der Rat die Aufstellung der tatsächlichen Kosten ... 11 genehmigt hat,
+3. Nachdem der Rat die Aufstellung der tatsächlichen Kosten …11 genehmigt hat,
 berichtigt der Generalsekretär die nun folgenden vierteljährlichen Zahlungen an die
 Regierung Dänemarks in der Weise, dass er den Unterschied zwischen den gemäss
 dem Wortlaut des Absatzes 2 dieses Artikels für ein Jahr getätigten Zahlungen und
@@ -299,8 +298,8 @@ geleistet werden, sofern die gesetzlichen Vorschriften der sie leistenden Regier
 6
 
 Fassung gemäss Art. 6 Bst. a des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2065
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2065 2063; BBl 1984 III 939).
 Worte aufgehoben gemäss Art. 6 Bst. b des Prot. vom 3. Nov. 1982, von der BVers
 genehmigt am 4. Juni 1985 und mit Wirkung für die Schweiz seit 17. Nov. 1989
 (AS 2005 2065 2063; BBl 1984 III 939).
@@ -315,24 +314,22 @@ das Verfahren, nach dem der Wechselkurs für die Zahlungen in US-Dollars festgel
 3. Unter der Bedingung, dass der Organisation ihre ausserordentlichen Auslagen in
 US-Dollars zurückvergütet werden, entrichtet der Generalsekretär die der Regierung
 Dänemarks nach Artikel IX und XII geschuldeten Beträge in den gleichen Währungen, in denen die vertragsschliessenden Regierungen ihre Zahlungen an die Organisation geleistet haben, soweit solche Währungen verfügbar sind.
-4. ...13
+4. …13
 Art. XII
 1. Die Verpflichtung des Generalsekretärs, der Regierung Dänemarks auf Grund
 dieses Abkommens Zahlungen zu entrichten, beschränkt sich auf die Beträge, welche die Organisation tatsächlich erhalten hat und welche nach dem Wortlaut dieses
 Abkommens verfügbar sind.
-2. Der Generalsekretär kann aber schon vor dem Empfang von Zahlungen der vertragsschliessenden Regierungen und in Übereinstimmung mit dem Finanzreglement
-der Organisation, die der Regierung Dänemarks geschuldeten Beträge vorstrecken,
-wenn er solche Vorauszahlungen für die Ingangsetzung eines Dienstes oder die
-Aufrechterhaltung des Betriebes desselben als notwendig erachtet.
+2. Der Generalsekretär kann aber schon vor dem Empfang von Zahlungen der
+vertragsschliessenden Regierungen und in Übereinstimmung mit dem Finanzreglement der Organisation, die der Regierung Dänemarks geschuldeten Beträge vorstrecken, wenn er solche Vorauszahlungen für die Ingangsetzung eines Dienstes oder
+die Aufrechterhaltung des Betriebes desselben als notwendig erachtet.
 3. Zahlt eine andere Regierung nicht, so hat keine vertragsschliessende Regierung
 gestützt auf dieses Abkommen ein Beschwerderecht gegen die Organisation.
 Art. XIII
 1. Unter Vorbehalt der Artikel V und VI Absatz 2 kann der Rat, im Einvernehmen
 mit der Regierung Dänemarks, für den reibungslosen Betrieb der Dienste im Rahmen dieses Abkommens neue Kapitalaufwendungen vorsehen.
 2. Unter Vorbehalt der Artikel V und VI kann der Rat im Einvernehmen mit der
-Regierung Dänemarks im Rahmen dieses Abkommens den im nachfolgenden
-Anhang I aufgeführten Diensten neue hinzufügen sowie neue Kapitalaufwendungen
-für diese Dienste vorsehen, wenn eine der folgenden Bestimmungen erfüllt ist:
+Regierung Dänemarks im Rahmen dieses Abkommens den im nachfolgenden Anhang I aufgeführten Diensten neue hinzufügen sowie neue Kapitalaufwendungen für
+diese Dienste vorsehen, wenn eine der folgenden Bestimmungen erfüllt ist:
 
 12
 
@@ -348,8 +345,8 @@ Alle vertragsschliessenden Regierungen haben diesen Diensten zugestimmt,
 oder
 
 Fassung gemäss Art. 7 Bst. a des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2065
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2065 2063; BBl 1984 III 939).
 Aufgehoben durch Art. 7 Bst. b des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
 4. Juni 1985 und mit Wirkung für die Schweiz seit 17. Nov. 1989 (AS 2005 2065 2063;
 BBl 1984 III 939).
@@ -397,11 +394,11 @@ Vertretern die Privilegien und Immunitäten, welche ihnen nach dem Wortlaut des
 8
 
 Fassung gemäss Art. 8 des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2065
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2065 2063; BBl 1984 III 939).
 Fassung gemäss Art. 9 des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2065
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2065 2063; BBl 1984 III 939).
 
 Gemeinsame Finanzierung gewisser Dienste der Flugsicherung
 in Grönland
@@ -438,8 +435,10 @@ zum 1. Dezember 1956 zur Unterzeichnung offen.
 2. Dieses Abkommen unterliegt der Annahme durch die unterzeichneten Regierungen. Die Annahmeurkunden müssen sobald als möglich beim Generalsekretär hinterlegt werden, welcher alle unterzeichneten oder beigetretenen Regierungen über den
 Zeitpunkt der Hinterlegung jeder dieser Urkunden unterrichtet.
 Art. XX
-1. Dieses Abkommen steht den Regierungen aller Staaten, welche Mitglieder
-der Organisation der Vereinten Nationen oder einer besonderen mit dieser verbundenen Organisation sind, zum Beitritt offen. Die Beitritte erfolgen durch Hinterlegung einer amtlichen Urkunde beim Generalsekretär.
+1. Dieses Abkommen steht den Regierungen aller Staaten, welche Mitglieder der
+Organisation der Vereinten Nationen oder einer besonderen mit dieser verbundenen
+Organisation sind, zum Beitritt offen. Die Beitritte erfolgen durch Hinterlegung
+einer amtlichen Urkunde beim Generalsekretär.
 2. Der Rat kann mit jeder Regierung, welche an diesem Abkommen nicht teilnimmt,
 und deren zivile Luftfahrzeuge aus den Diensten Vorteile ziehen, Beratungen aufnehmen, um sie zu veranlassen, dem Abkommen beizutreten.
 
@@ -460,10 +459,9 @@ genannten höchsten Kostenbetrages erreicht. Die Hinterlegung einer Annahme oder
 Beitrittsurkunde durch diese Regierungen wird als Zustimmung zu der durch dieses
 Abkommen für die Zeit vom 1. Januar 1957 bis zum Inkrafttreten des Abkommens
 vorgesehenen Regelung der Beiträge, der Zahlungen und Berichtigungen betrachtet.
-2. Für jede Regierung, deren Annahme- oder Beitrittsurkunde nach dem Inkrafttreten
-dieses Abkommens hinterlegt worden ist, tritt das Abkommen mit dem Zeitpunkt der
-Hinterlegung in Kraft. In diesem Falle anerkennt die betreffende Regierung die in
-diesem Abkommen vorgesehene Regelung der Beiträge, der Zahlungen und Berichtigungen vom Anfang des Kalenderjahres an, in dem die Annahme- oder Beitrittsurkunde hinterlegt worden ist. Diese Regierung kann sich damit einverstanden erklären, dass ihr ein Beitrag, entsprechend ihrem Anteil an den tatsächlichen
+2. Für jede Regierung, deren Annahme- oder Beitrittsurkunde nach dem Inkrafttreten dieses Abkommens hinterlegt worden ist, tritt das Abkommen mit dem Zeitpunkt der Hinterlegung in Kraft. In diesem Falle anerkennt die betreffende Regierung die in diesem Abkommen vorgesehene Regelung der Beiträge, der Zahlungen
+und Berichtigungen vom Anfang des Kalenderjahres an, in dem die Annahme- oder
+Beitrittsurkunde hinterlegt worden ist. Diese Regierung kann sich damit einverstanden erklären, dass ihr ein Beitrag, entsprechend ihrem Anteil an den tatsächlichen
 genehmigten Kosten für die Dienste auferlegt wird, auf welche sich Artikel VI
 bezieht und wofür die Zustimmung aller vertragsschliessenden Regierungen im
 Zeitpunkt des Beitritts der genannten Regierung noch nicht vorliegt.
@@ -501,8 +499,8 @@ in Grönland
 0.748.132.62
 
 Jahres dem Generalsekretär zugestellt wird, wenn die Gesamtheit ihrer Beiträge für das laufende Jahr mindestens zehn Prozent der in Artikel V festgelegten Grenze beträgt.
-2. Nach Erhalt einer oder mehrerer Anzeigen über die Absicht, dieses Abkommen in
-Übereinstimmung mit Absatz 1 dieses Artikels zu kündigen, benachrichtigt der
+2. Nach Erhalt einer oder mehrerer Anzeigen über die Absicht, dieses Abkommen
+in Übereinstimmung mit Absatz 1 dieses Artikels zu kündigen, benachrichtigt der
 Generalsekretär die vertragsschliessenden Regierungen.
 Art. XXIII
 1. Ohne Rücksicht auf Artikel XXII kann ausser der Regierung Dänemarks jede
@@ -573,8 +571,8 @@ Regierungen auf den l. Januar des Jahres in Kraft, welches dem Jahr folgt, in we
 12
 
 Fassung gemäss Art. 10 des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2065
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2065 2063; BBl 1984 III 939).
 
 Gemeinsame Finanzierung gewisser Dienste der Flugsicherung
 in Grönland
@@ -610,49 +608,55 @@ Meteorologische Dienste
 Synoptische Boden- und Höhenwettermeldungen und stündliche Wettermeldungen
 sind täglich auszuführen, auf Grund der von den nachstehenden Wetterstationen
 durchgeführten Beobachtungen, gemäss folgender Tabelle:
+Stationen und Koordinaten
+
 Dreistündliche synoptische
 Bodenwetter-Beobachtungen
 (00, 03, 06, 09, 12, 15, 18,
 21 GMT)
 
-Stationen und Koordinaten
-
 stündliche
 Beobachtungen
 
 Höhenwetter-Beobachtungen
-PilotRadio- RadioBallon
-sonde
-wind
+PilotBallon
+
+Radiosonde
+
+Radiowind
+
 (03 und 15 GMT)
 
 1. Danmarkshavn
 7646N. 1846W
+8
 2. Kap Tobin
 7025N. 2158W
+8
 3. Aputiteq
 6748N. 3216W
+8
 4. Angmagssalik
 6536N. 3734W
+8
 5. Tingmiarmiut
 6232N. 4208W
-6. Prins Christians
-Sund
+8
+6. Prins Christians Sund
 6003N. 4312W
+8
 7. Godthaab
 6410N. 5145W
+8
 8. Egedesminde
 6842N. 5252W
+8
 9. Upernavik
 7247N. 5610W
-
 8
+*
 
-2
-
-8
-
-2
+14
 
 2
 
@@ -664,27 +668,20 @@ Sund
 
 2
 
-8
-8
-8
-8
-8
+2
+
+2
+
+2
 
 2
 24*
 2
 
-8
-8
-
 2
 
-* Der wesentliche Teil der stündlichen Beobachtungen dieser Station
-besteht in der Ermittlung des QNH.
-
-14
-
-2
+Der wesentliche Teil der stündlichen Beobachtungen dieser Station besteht
+in der Ermittlung des QNH.
 
 Gemeinsame Finanzierung gewisser Dienste der Flugsicherung
 in Grönland
@@ -707,8 +704,7 @@ Empfang der Meldungen der Westküste von Godhavn;
 
 3.
 
-Ausstrahlung der Wettermeldungen von Grönland nach Europa, gemäss
-festem Zeitplan;
+Ausstrahlung der Wettermeldungen von Grönland nach Europa, gemäss festem Zeitplan;
 
 4.
 
@@ -807,52 +803,55 @@ Anhang II
 
 Inventar
 Station: Danmarkshavn (in dänischen Kronen)
-Bis zum
-31. Dez. 1956
-empfangene
-Tilgung und
-Versicherung
-abzüglich
-Ausrüstung
-Wiederanlagen
-für Erneuerungen
+Inventarposten
 
 Zum Zwecke der Tilgung
 vereinbarter Anfangswert
-
-Inventarposten
-
 Gebäude
 und Zugehör
+
+Ausrüstung
+
+Bis zum
+Vereinbarter
+31. Dez. 1956
+Restwert am
+empfangene
+1. Januar 1957
+Tilgung und
+Versicherung
+abzüglich
+Wiederanlagen für
+Erneuerungen
+
+Datum
+des
+Beginns
+der
+Tilgung
 
 (1)
 
 (2)
 
-1. Gebäude
-und Zugehör
-
 (3)
 
-673 274.04
-
 (4)
-
-Datum
-Vereinbarter
-des
-Restwert am Beginns
-1. Januar 1957
-der
-Tilgung
 
 (5)
 
 (6)
 
+1. Gebäude
+und Zugehör
+
+673 274.04
+
 199 786.03
 
-473 488.01 1. Jan.
+473 488.01
+
+1. Jan.
 1957
 
 2. Antennenmaste
@@ -862,15 +861,19 @@ und Gegengewichte
 
 89 811.08
 
+39 704.73
+
 3. Maschinen
 und Werkzeuge
 
-39 704.73 1. Jan.
+1. Jan.
 1957
 
 108 082.07
 
 16 212.31
+
+91 869.76
 
 4. Reservoirs
 
@@ -878,16 +881,20 @@ und Werkzeuge
 
 18 003.84
 
+36 121.36
+
 5. Nachrichtenübermittlungsausrüstung
 
-91 869.76 1. Jan.
+1. Jan.
 1957
-36 121.36 1. Jan.
+1. Jan.
 1957
 
 102 995.26
 
 70 833.58
+
+32 161.68
 
 6. Gepanzerte Kabel
 
@@ -895,9 +902,13 @@ und Werkzeuge
 
 4 151.34
 
+7 709.71
+
 9 256.36
 
 6 479.48
+
+2 776.88
 
 7. Meteorologische
 Ausrüstung
@@ -906,17 +917,23 @@ Ausrüstung
 
 41 603.08
 
+133 914.99
+
 8. Fahrzeuge
 
 39 978.32
 
 39 978.32
 
+0
+
 9. Boote
 
 8 419.67
 
 8 419.67
+
+0
 
 10. Büro- und
 Wohnmaterial
@@ -925,9 +942,13 @@ Wohnmaterial
 
 575.34
 
+1 068.54
+
 641 395.69
 
 495 854.07
+
+818 815.66
 
 Gewöhnliche Kabel
 
@@ -935,21 +956,20 @@ Total
 
 673 274.04
 
-32 161.68 1. Jan.
+1. Jan.
 1957
-7 709.71 1. Jan.
+1. Jan.
 1957
-2 776.88 1. Jan.
+1. Jan.
 1957
-133 914.99 1. Jan.
+1. Jan.
 1957
-0 1. Jan.
+1. Jan.
 1957
-0 1. Jan.
+1. Jan.
 1957
-1 068.54 1. Jan.
+1. Jan.
 1957
-818 815.66
 
 17
 
@@ -958,46 +978,47 @@ Total
 Luftfahrt
 
 Station: Kap Tobin (in dänischen Kronen)
-Bis zum
-31. Dez. 1956
-empfangene
-Tilgung und
-Versicherung
-abzüglich
-Ausrüstung
-Wiederanlagen
-für Erneuerungen
+Inventarposten
 
 Zum Zwecke der Tilgung
 vereinbarter Anfangswert
-
-Inventarposten
-
 Gebäude
 und Zugehör
+
+Ausrüstung
+
+Bis zum
+Vereinbarter
+31. Dez. 1956
+Restwert am
+empfangene
+1. Januar 1957
+Tilgung und
+Versicherung
+abzüglich
+Wiederanlagen für
+Erneuerungen
 
 (1)
 
 (2)
 
-1. Gebäude
-und Zugehör
-
 (3)
-
-1 330 711.37
 
 (4)
 
-Datum
-Vereinbarter
-des
-Restwert am Beginns
-1. Januar 1957
-der
-Tilgung
+1. Gebäude
+und Zugehör
+
+1 330 711.37
 
 (5)
+
+Datum
+des
+Beginns
+der
+Tilgung
 
 (6)
 
@@ -1076,17 +1097,17 @@ Wohnmaterial
 
 875.00
 
+1 330 711.37 791 518.13
+
+956 346.23
+
 Gewöhnliche Kabel
 
 Total
 
 18
 
-1 330 711.37
-
-791 518.13
-
-37.000.00 1. Jan.
+37 000.00 1. Jan.
 1957
 21 014.84 1. Jan.
 1957
@@ -1098,10 +1119,9 @@ Total
 1957
 0 1. Jan.
 1957
-
 1 625.00 1. Jan.
 1957
-956 346.23 1 165 883.27
+1 165 883.27
 
 0.748.132.62
 
@@ -1109,52 +1129,55 @@ Gemeinsame Finanzierung gewisser Dienste der Flugsicherung
 in Grönland
 
 Station: Aputiteq (in dänischen Kronen)
-Bis zum
-31. Dez. 1956
-empfangene
-Tilgung und
-Versicherung
-abzüglich
-Ausrüstung
-Wiederanlagen
-für Erneuerungen
+Inventarposten
 
 Zum Zwecke der Tilgung
 vereinbarter Anfangswert
-
-Inventarposten
-
 Gebäude
 und Zugehör
+
+Ausrüstung
+
+Bis zum
+Vereinbarter
+31. Dez. 1956
+Restwert am
+empfangene
+1. Januar 1957
+Tilgung und
+Versicherung
+abzüglich
+Wiederanlagen für
+Erneuerungen
+
+Datum
+des
+Beginns
+der
+Tilgung
 
 (1)
 
 (2)
 
-1. Gebäude
-und Zugehör
-
 (3)
 
-919 294.57
-
 (4)
-
-Datum
-Vereinbarter
-des
-Restwert am Beginns
-1. Januar 1957
-der
-Tilgung
 
 (5)
 
 (6)
 
+1. Gebäude
+und Zugehör
+
+919 294.57
+
 386 103.72
 
-533 190.85 1. Jan.
+533 190.85
+
+1. Jan.
 1957
 
 2. Antennenmaste
@@ -1164,15 +1187,19 @@ und Gegengewichte
 
 73 941.24
 
+49 294.15
+
 3. Maschinen
 und Werkzeuge
 
-49 294.15 1. Jan.
+1. Jan.
 1957
 
 83 354.95
 
 50 013.00
+
+33 341.95
 
 4. Reservoirs
 
@@ -1180,16 +1207,20 @@ und Werkzeuge
 
 989.16
 
+2 308.09
+
 5. Nachrichtenübermittlungsausrüstung
 
-33 341.95 1. Jan.
+1. Jan.
 1957
-2 308.09 1. Jan.
+1. Jan.
 1957
 
 112 371.68
 
 67 423.02
+
+44 948.66
 
 6. Gepanzerte Kabel
 
@@ -1197,9 +1228,13 @@ und Werkzeuge
 
 3 657.78
 
+8 534.88
+
 1 325.15
 
 795.12
+
+530.03
 
 7. Meteorologische
 Ausrüstung
@@ -1208,11 +1243,15 @@ Ausrüstung
 
 9 610.98
 
+8 781.72
+
 8. Fahrzeuge
 
 44 381.28
 
 44 381.28
+
+0
 
 9. Boote
 
@@ -1220,13 +1259,19 @@ Ausrüstung
 
 4 126.80
 
+31 882.84
+
 850.00
 
 255.00
 
+595.00
+
 435 410.70
 
 641 297.10
+
+713 408.17
 
 Gewöhnliche Kabel
 
@@ -1236,21 +1281,20 @@ Total
 
 919 294.57
 
-44 948.66 1. Jan.
+1. Jan.
 1957
-8 534.88 1. Jan.
+1. Jan.
 1957
-530.03 1. Jan.
+1. Jan.
 1957
-8 781.72 1. Jan.
+1. Jan.
 1957
-0 1. Jan.
+1. Jan.
 1957
-31 882.84 1. Jan.
+1. Jan.
 1957
-595.00 1. Jan.
+1. Jan.
 1957
-713 408.17
 
 19
 
@@ -1259,49 +1303,53 @@ Total
 Luftfahrt
 
 Station: Angmagssalik (in dänischen Kronen)
-Bis zum
-31. Dez. 1956
-empfangene
-Tilgung und
-Versicherung
-abzüglich
-Ausrüstung
-Wiederanlagen
-für Erneuerungen
+Inventarposten
 
 Zum Zwecke der Tilgung
 vereinbarter Anfangswert
-
-Inventarposten
-
 Gebäude
 und Zugehör
+
+Ausrüstung
+
+Bis zum
+Vereinbarter
+31. Dez. 1956
+Restwert am
+empfangene
+1. Januar 1957
+Tilgung und
+Versicherung
+abzüglich
+Wiederanlagen für
+Erneuerungen
+
 (1)
 
 (2)
 
-1. Gebäude
-und Zugehör
-
 (3)
-
-2 100 288.48
 
 (4)
 
-Datum
-Vereinbarter
-des
-Restwert am Beginns
-1. Januar 1957
-der
-Tilgung
+1. Gebäude
+und Zugehör
+
+2 100 288.48
 
 (5)
 
+Datum
+des
+Beginns
+der
+Tilgung
+
 (6)
 
-579 220.22 1 521 068.26 1. Jan.
+579 220.22
+
+1 521 068.26 1. Jan.
 1957
 
 2. Antennenmaste
@@ -1380,7 +1428,7 @@ Total
 
 20
 
-2 100 288.48 1 160 013.47
+2 100 288.48 1 160 013.47 1 183 843.19
 
 242 357.53 1. Jan.
 1957
@@ -1394,10 +1442,9 @@ Total
 1957
 0 1. Jan.
 1957
-
 2 245.12 1. Jan.
 1957
-1 183 843.19 2 076 458.76
+2 076 458.76
 
 0.748.132.62
 
@@ -1405,51 +1452,55 @@ Gemeinsame Finanzierung gewisser Dienste der Flugsicherung
 in Grönland
 
 Station: Tingmiarmiut (in dänischen Kronen)
-Bis zum
-31. Dez. 1956
-empfangene
-Tilgung und
-Versicherung
-abzüglich
-Ausrüstung
-Wiederanlagen
-für Erneuerungen
+Inventarposten
 
 Zum Zwecke der Tilgung
 vereinbarter Anfangswert
-
-Inventarposten
-
 Gebäude
 und Zugehör
+
+Ausrüstung
+
+Bis zum
+Vereinbarter
+31. Dez. 1956
+Restwert am
+empfangene
+1. Januar 1957
+Tilgung und
+Versicherung
+abzüglich
+Wiederanlagen für
+Erneuerungen
+
+Datum
+des
+Beginns
+der
+Tilgung
+
 (1)
 
 (2)
 
-1. Gebäude
-und Zugehör
-
 (3)
 
-549 708.02
-
 (4)
-
-Datum
-Vereinbarter
-des
-Restwert am Beginns
-1. Januar 1957
-der
-Tilgung
 
 (5)
 
 (6)
 
+1. Gebäude
+und Zugehör
+
+549 708.02
+
 267 683.96
 
-282 024.06 1. Jan.
+282 024.06
+
+1. Jan.
 1957
 
 2. Antennenmaste
@@ -1459,15 +1510,19 @@ und Gegengewichte
 
 82 342.66
 
+36 075.48
+
 3. Maschinen
 und Werkzeuge
 
-36 075.48 1. Jan.
+1. Jan.
 1957
 
 74 897.01
 
 52 427.92
+
+22 469.09
 
 4. Reservoirs
 
@@ -1475,16 +1530,20 @@ und Werkzeuge
 
 21 056.26
 
+46 018.74
+
 5. Nachrichtenübermittlungsausrüstung
 
-22 469.09 1. Jan.
+1. Jan.
 1957
-46 018.74 1. Jan.
+1. Jan.
 1957
 
 99 829.21
 
 66 600.44
+
+33 228.77
 
 6. Gepanzerte Kabel
 
@@ -1492,9 +1551,13 @@ und Werkzeuge
 
 1 965.72
 
+3 650.59
+
 794.19
 
 555.92
+
+238.27
 
 7. Meteorologische
 Ausrüstung
@@ -1503,11 +1566,15 @@ Ausrüstung
 
 8 088.58
 
+10 144.51
+
 8. Fahrzeuge
 
 32 687.88
 
 32 687.88
+
+0
 
 9. Boote
 
@@ -1515,13 +1582,19 @@ Ausrüstung
 
 19 860.00
 
+0
+
 818.12
 
 286.38
 
+531.74
+
 438 228.95
 
 553 555.72
+
+434 381.25
 
 Gewöhnliche Kabel
 
@@ -1531,21 +1604,20 @@ Total
 
 549 708.02
 
-33 228.77 1. Jan.
+1. Jan.
 1957
-3 650.59 1. Jan.
+1. Jan.
 1957
-238.27 1. Jan.
+1. Jan.
 1957
-10 144.51 1. Jan.
+1. Jan.
 1957
-0 1. Jan.
+1. Jan.
 1957
-0 1. Jan.
+1. Jan.
 1957
-531.74 1. Jan.
+1. Jan.
 1957
-434 381.25
 
 21
 
@@ -1554,45 +1626,47 @@ Total
 Luftfahrt
 
 Station: Prins Christians Sund (in dänischen Kronen)
-Bis zum
-31. Dez. 1956
-empfangene
-Tilgung und
-Versicherung
-abzüglich
-Ausrüstung
-Wiederanlagen
-für Erneuerungen
+Inventarposten
 
 Zum Zwecke der Tilgung
 vereinbarter Anfangswert
-
-Inventarposten
-
 Gebäude
 und Zugehör
+
+Ausrüstung
+
+Bis zum
+Vereinbarter
+31. Dez. 1956
+Restwert am
+empfangene
+1. Januar 1957
+Tilgung und
+Versicherung
+abzüglich
+Wiederanlagen für
+Erneuerungen
+
 (1)
 
 (2)
 
-1. Gebäude
-und Zugehör
-
 (3)
-
-1 134 643.82
 
 (4)
 
-Datum
-Vereinbarter
-des
-Restwert am Beginns
-1. Januar 1957
-der
-Tilgung
+1. Gebäude
+und Zugehör
+
+1 134 643.82
 
 (5)
+
+Datum
+des
+Beginns
+der
+Tilgung
 
 (6)
 
@@ -1624,24 +1698,22 @@ und Werkzeuge
 
 29 464.44
 
+5. Nachrichtenübermittlungsausrüstung
+
 401 924.57 1. Jan.
 1957
 117 857.76 1. Jan.
 1957
 
-5. Nachrichtenübermittlungsausrüstung
+2 691 518.89
+
+228 378.28
+
 6. Gepanzerte Kabel
 
-2 691 518.89
 171 500.13
 
-Gewöhnliche Kabel
-
-228 378.28 2 463 140.61 1. Jan.
-1957
 25 300.04
-146 200.09 1. Jan.
-1957
 
 7. Meteorologische
 Ausrüstung
@@ -1669,11 +1741,18 @@ Wohnmaterial
 
 1 544.20
 
+Gewöhnliche Kabel
+
 Total
 
 22
 
-1 134 643.82 4 441 061.71
+1 134 643.82 4 441 061.71 1 022 776.43
+
+2 463 140.61 1. Jan.
+1957
+146 200.09 1. Jan.
+1957
 
 3 231.99 1. Jan.
 1957
@@ -1681,10 +1760,9 @@ Total
 1957
 17 758.31 1. Jan.
 1957
-
 6 176.81 1. Jan.
 1957
-1 022 776.43 4 552 929.10
+4 552 929.10
 
 0.748.132.62
 
@@ -1692,66 +1770,75 @@ Gemeinsame Finanzierung gewisser Dienste der Flugsicherung
 in Grönland
 
 Station: Godthaab (in dänischen Kronen)
-Bis zum
-31. Dez. 1956
-empfangene
-Tilgung und
-Versicherung
-abzüglich
-Ausrüstung
-Wiederanlagen
-für Erneuerungen
+Inventarposten
 
 Zum Zwecke der Tilgung
 vereinbarter Anfangswert
-
-Inventarposten
-
 Gebäude
 und Zugehör
+
+Ausrüstung
+
+Bis zum
+Vereinbarter
+31. Dez. 1956
+Restwert am
+empfangene
+1. Januar 1957
+Tilgung und
+Versicherung
+abzüglich
+Wiederanlagen für
+Erneuerungen
+
 (1)
 
 (2)
 
-1. Gebäude
-und Zugehör
-
 (3)
 
-167 132.71
-
 (4)
-
-Datum
-Vereinbarter
-des
-Restwert am Beginns
-1. Januar 1957
-der
-Tilgung
 
 (5)
 
 (6)
 
+1. Gebäude
+und Zugehör
+
+167 132.71
+
 53 871.48
 
-113 261.23 1. Jan.
+113 261.23
+
+1. Jan.
 1957
 
 12 528.08
 
 7 079.80
 
-5 448.28 1. Jan.
+5 448.28
+
+1. Jan.
 1957
 
 12 528.08
 
 60 951.28
 
+118 709.51
+
 2. Antennenmaste
 und Gegengewichte
+
+Datum
+des
+Beginns
+der
+Tilgung
+
 3. Maschinen
 und Werkzeuge
 4. Reservoirs
@@ -1768,8 +1855,6 @@ Total
 
 167 132.71
 
-118 709.51
-
 23
 
 0.748.132.62
@@ -1777,29 +1862,30 @@ Total
 Luftfahrt
 
 Station: Egedesminde (in dänischen Kronen)
-Bis zum
-31. Dez. 1956
-empfangene
-Tilgung und
-Versicherung
-abzüglich
-Ausrüstung
-Wiederanlagen
-für Erneuerungen
+Inventarposten
 
 Zum Zwecke der Tilgung
 vereinbarter Anfangswert
-
-Inventarposten
-
 Gebäude
 und Zugehör
+
+Ausrüstung
+
+Bis zum
+Vereinbarter
+31. Dez. 1956
+Restwert am
+empfangene
+1. Januar 1957
+Tilgung und
+Versicherung
+abzüglich
+Wiederanlagen für
+Erneuerungen
+
 (1)
 
 (2)
-
-1. Gebäude
-und Zugehör
 
 (3)
 
@@ -1809,11 +1895,16 @@ und Zugehör
 
 (6)
 
+1. Gebäude
+und Zugehör
+
 480 000.00
 
 165 000.00
 
-315 000.00 1. Jan.
+315 000.00
+
+1. Jan.
 1957
 
 50 000.00
@@ -1822,18 +1913,16 @@ und Zugehör
 
 0
 
-8 000.00
-
-2 400.00
-
-5 600.00 1. Jan.
+1. Jan.
 1957
 
 71 690.00
 
 43 014.00
 
-28 676.00 1. Jan.
+28 676.00
+
+1. Jan.
 1957
 
 79 690.00
@@ -1846,16 +1935,14 @@ und Zugehör
 und Gegengewichte
 3. Maschinen
 und Werkzeuge
+4. Reservoirs
 
 Datum
-Vereinbarter
 des
-Restwert am Beginns
-1. Januar 1957
+Beginns
 der
 Tilgung
 
-4. Reservoirs
 5. Nachrichtenübermittlungsausrüstung
 6. Gepanzerte Kabel
 Gewöhnliche Kabel
@@ -1877,51 +1964,55 @@ Gemeinsame Finanzierung gewisser Dienste der Flugsicherung
 in Grönland
 
 Station: Upernavik (in dänischen Kronen)
-Bis zum
-31. Dez. 1956
-empfangene
-Tilgung und
-Versicherung
-abzüglich
-Ausrüstung
-Wiederanlagen
-für Erneuerungen
+Inventarposten
 
 Zum Zwecke der Tilgung
 vereinbarter Anfangswert
-
-Inventarposten
-
 Gebäude
 und Zugehör
+
+Ausrüstung
+
+Bis zum
+Vereinbarter
+31. Dez. 1956
+Restwert am
+empfangene
+1. Januar 1957
+Tilgung und
+Versicherung
+abzüglich
+Wiederanlagen für
+Erneuerungen
+
+Datum
+des
+Beginns
+der
+Tilgung
+
 (1)
 
 (2)
 
-1. Gebäude
-und Zugehör
-
 (3)
 
-582 201.13
-
 (4)
-
-Datum
-Vereinbarter
-des
-Restwert am Beginns
-1. Januar 1957
-der
-Tilgung
 
 (5)
 
 (6)
 
+1. Gebäude
+und Zugehör
+
+582 201.13
+
 174 088.64
 
-408 112.49 1. Jan.
+408 112.49
+
+1. Jan.
 1957
 
 2. Antennenmaste
@@ -1931,17 +2022,21 @@ und Gegengewichte
 
 68 914.12
 
+30 177.47
+
 3. Maschinen
 und Werkzeuge
 
-30 177.47 1. Jan.
+1. Jan.
 1957
 
 68 406.19
 
 47 884.32
 
-20 521.87 1. Jan.
+20 521.87
+
+1. Jan.
 1957
 
 5. Nachrichtenübermittlungsausrüstung
@@ -1950,11 +2045,15 @@ und Werkzeuge
 
 81 780.78
 
+35 048.89
+
 6. Gepanzerte Kabel
 
 6 231.42
 
 2 105.98
+
+4 125.44
 
 1 658.28
 
@@ -1963,16 +2062,18 @@ und Werkzeuge
 7. Meteorologische
 Ausrüstung
 
-35 048.89 1. Jan.
+1. Jan.
 1957
-4 125.44 1. Jan.
+1. Jan.
 1957
-497.46 1. Jan.
+1. Jan.
 1957
 
 10 045.33
 
 4 989.94
+
+5 055.39
 
 8. Fahrzeuge
 
@@ -1980,21 +2081,28 @@ Ausrüstung
 
 39 353.60
 
+0
+
 1 433.37
 
 501.70
+
+931.67
 
 343 049.45
 
 420 779.90
 
+504 470.68
+
 4. Reservoirs
 
 Gewöhnliche Kabel
 
-5 055.39 1. Jan.
+497.46
+
+1. Jan.
 1957
-0
 
 9. Boote
 10. Büro- und
@@ -2003,9 +2111,8 @@ Total
 
 582 201.13
 
-931.67 1. Jan.
+1. Jan.
 1957
-504 470.68
 
 25
 
@@ -2014,45 +2121,47 @@ Total
 Luftfahrt
 
 Station: Godhavn (in dänischen Kronen)
-Bis zum
-31. Dez. 1956
-empfangene
-Tilgung und
-Versicherung
-abzüglich
-Ausrüstung
-Wiederanlagen
-für Erneuerungen
+Inventarposten
 
 Zum Zwecke der Tilgung
 vereinbarter Anfangswert
-
-Inventarposten
-
 Gebäude
 und Zugehör
+
+Ausrüstung
+
+Bis zum
+Vereinbarter
+31. Dez. 1956
+Restwert am
+empfangene
+1. Januar 1957
+Tilgung und
+Versicherung
+abzüglich
+Wiederanlagen für
+Erneuerungen
+
 (1)
 
 (2)
 
-1. Gebäude
-und Zugehör
-
 (3)
-
-1 096 667.34
 
 (4)
 
-Datum
-Vereinbarter
-des
-Restwert am Beginns
-1. Januar 1957
-der
-Tilgung
+1. Gebäude
+und Zugehör
+
+1 096 667.34
 
 (5)
+
+Datum
+des
+Beginns
+der
+Tilgung
 
 (6)
 
@@ -2109,9 +2218,19 @@ und Werkzeuge
 
 37 794.24
 
+0 1. Jan.
+1957
+
 3 942.81
 
 1 380.00
+
+2 562.81 1. Jan.
+1957
+
+1 096 667.34 782 848.63
+
+795 661.32
 
 Gewöhnliche Kabel
 7. Meteorologische
@@ -2124,10 +2243,6 @@ Total
 
 26
 
-1 096 667.34
-
-782 848.63
-
 177 490.14 1. Jan.
 1957
 33 093.60 1. Jan.
@@ -2135,12 +2250,7 @@ Total
 3 211.84 1. Jan.
 1957
 
-0 1. Jan.
-1957
-
-2 562.81 1. Jan.
-1957
-795 661.32 1 083 854.65
+1 083 854.65
 
 0.748.132.62
 
@@ -2148,51 +2258,55 @@ Gemeinsame Finanzierung gewisser Dienste der Flugsicherung
 in Grönland
 
 Station: Dundas (in dänischen Kronen)
-Bis zum
-31. Dez. 1956
-empfangene
-Tilgung und
-Versicherung
-abzüglich
-Ausrüstung
-Wiederanlagen
-für Erneuerungen
+Inventarposten
 
 Zum Zwecke der Tilgung
 vereinbarter Anfangswert
-
-Inventarposten
-
 Gebäude
 und Zugehör
+
+Ausrüstung
+
+Bis zum
+Vereinbarter
+31. Dez. 1956
+Restwert am
+empfangene
+1. Januar 1957
+Tilgung und
+Versicherung
+abzüglich
+Wiederanlagen für
+Erneuerungen
+
+Datum
+des
+Beginns
+der
+Tilgung
+
 (1)
 
 (2)
-
-1. Gebäude
-und Zugehör
 
 (3)
 
 (4)
 
-667 609.78
-
-Datum
-Vereinbarter
-des
-Restwert am Beginns
-1. Januar 1957
-der
-Tilgung
-
 (5)
 
 (6)
 
+1. Gebäude
+und Zugehör
+
+667 609.78
+
 224 768.53
 
-442 841.25 1. Jan.
+442 841.25
+
+1. Jan.
 1957
 
 2. Antennenmaste
@@ -2202,15 +2316,19 @@ und Gegengewichte
 
 72 611.58
 
+31 762.14
+
 3. Maschinen
 und Werkzeuge
 
-31 762.14 1. Jan.
+1. Jan.
 1957
 
 103 015.03
 
 72 110.52
+
+30 904.51
 
 4. Reservoirs
 
@@ -2218,16 +2336,20 @@ und Werkzeuge
 
 15 000.00
 
+35 000.00
+
 5. Nachrichtenübermittlungsausrüstung
 
-30 904.51 1. Jan.
+1. Jan.
 1957
-35 000.00 1. Jan.
+1. Jan.
 1957
 
 95 035.24
 
 66 524.64
+
+28 510.60
 
 6. Gepanzerte Kabel
 
@@ -2235,15 +2357,13 @@ und Werkzeuge
 
 895.16
 
+1 662.20
+
 6 185.92
 
 4 330.14
 
-0
-
-0
-
-0
+1 855.78
 
 8. Fahrzeuge
 
@@ -2268,12 +2388,12 @@ Wohnmaterial
 
 1 537.20
 
+2 854.77
+
 415 102.31
 
 507 320.84
 
-2 854.77 1. Jan.
-1957
 575 391.25
 
 Gewöhnliche Kabel
@@ -2284,11 +2404,18 @@ Total
 
 667 609.78
 
-28 510.60 1. Jan.
+1. Jan.
 1957
-1 662.20 1. Jan.
+1. Jan.
 1957
-1 855.78 1. Jan.
+1. Jan.
+1957
+
+1. Jan.
+1957
+1. Jan.
+1957
+1. Jan.
 1957
 
 27
@@ -2298,88 +2425,98 @@ Total
 Luftfahrt
 
 Station: Skuvanes (in dänischen Kronen)
-Zum Zwecke der Tilgung
-vereinbarter Anfangswert
-
 Inventarposten
 
+Zum Zwecke der Tilgung
+vereinbarter Anfangswert
 Gebäude
 und Zugehör
+
+Ausrüstung
+
+Bis zum
+Vereinbarter
+31. Dez. 1956
+Restwert am
+empfangene
+1. Januar 1957
+Tilgung und
+Versicherung
+abzüglich
+Wiederanlagen für
+Erneuerungen
 
 (1)
 
 (2)
 
-1. Gebäude
-und Zugehör
-
-Ausrüstung
-
 (3)
 
-454 117.90
-
-Bis zum
-31. Dez. 1956
-empfangene
-Tilgung und
-Versicherung
-abzüglich
-Wiederanlagen
-für Erweiterungen
 (4)
+
+(5)
 
 (6)
 
-232 380.29 1. Jan.
+1. Gebäude
+und Zugehör
+
+454 117.90
+
+221 737.61
+
+232 380.29
+
+1. Jan.
 1957
 
 70 000.00
 
 54 250.00
 
-15 750.00 1. Jan.
+15 750.00
+
+1. Jan.
 1957
 
 437 000.00
 
 271 166.67
 
-165 833.33 1. Jan.
+165 833.33
+
+1. Jan.
 1957
 
 20 000.00
 
 5 666.67
 
-14 333.33 1. Jan.
+14 333.33
+
+1. Jan.
 1957
 
 527 000.00
 
 552 820.95
 
-4. Reservoirs
-5. Nachrichtenübermittlungsausrüstung
-
-(5)
-
-221 737.61
+428 296.95
 
 2. Antennenmaste
 und Gegengewichte
 3. Maschinen
 und Werkzeuge
+4. Reservoirs
+5. Nachrichtenübermittlungsausrüstung
+6. Gepanzerte Kabel
 
 Datum
-Vereinbarter
 des
-Restwert am Beginns
-1. Januar 1957
+Beginns
 der
 Tilgung
 
-6. Gepanzerte Kabel
 Gewöhnliche Kabel
 7. Meteorologische
 Ausrüstung
@@ -2393,63 +2530,66 @@ Total
 
 454 117.90
 
-428 296.95
-
 0.748.132.62
 
 Gemeinsame Finanzierung gewisser Dienste der Flugsicherung
 in Grönland
 
 Station: Frederiksdal (in dänischen Kronen)
-Bis zum
-31. Dez. 1956
-empfangene
-Tilgung und
-Versicherung
-abzüglich
-Ausrüstung
-Wiederanlagen
-für Erneuerungen
+Inventarposten
 
 Zum Zwecke der Tilgung
 vereinbarter Anfangswert
-
-Inventarposten
-
 Gebäude
 und Zugehör
+
+Ausrüstung
+
+Bis zum
+Vereinbarter
+31. Dez. 1956
+Restwert am
+empfangene
+1. Januar 1957
+Tilgung und
+Versicherung
+abzüglich
+Wiederanlagen für
+Erneuerungen
+
 (1)
 
 (2)
 
-1. Gebäude
-und Zugehör
-
 (3)
 
-103 000.00
-
 (4)
-
-Datum
-Vereinbarter
-des
-Restwert am Beginns
-1. Januar 1957
-der
-Tilgung
 
 (5)
 
 (6)
 
+1. Gebäude
+und Zugehör
+
+103 000.00
+
 9 185.00
 
-93 815.00 1. Jan.
+93 815.00
+
+1. Jan.
 1957
 
 2. Antennenmaste
 und Gegengewichte
+
+Datum
+des
+Beginns
+der
+Tilgung
+
 3. Maschinen
 und Werkzeuge
 
@@ -2457,27 +2597,35 @@ und Werkzeuge
 
 11 666.67
 
+268 333.33
+
 4. Reservoirs
 
 75 000.00
 
 24 250.00
 
-268 333.33 1. Jan.
+50 750.00
+
+1. Jan.
 1957
-50 750.00 1. Jan.
+1. Jan.
 1957
 
 20 500.00
 
 13 666.67
 
-6 833.33 1. Jan.
+6 833.33
+
+1. Jan.
 1957
 
 375 500.00
 
 58 768.34
+
+419 731.66
 
 5. Nachrichtenübermittlungsausrüstung
 6. Gepanzerte Kabel
@@ -2491,8 +2639,6 @@ Wohnmaterial
 Total
 
 103 000.00
-
-419 731.66
 
 29
 
@@ -2511,11 +2657,14 @@ Rechnungen wird durch Übereinkunft zwischen dem Generalsekretär und der Regier
 Jahresrechnung über die von ihr gemachten Kapitalaufwendungen für die Dienste,
 einschliesslich des Ersatzes von Gebäuden oder der Ausrüstung, welcher mit Hilfe
 von für die Tilgung vorgesehenen Mitteln vorgenommen wurde, unterbreiten.
-2. Die Regierung von Dänemark wird die Zölle oder andern Gebühren auf der Ausrüstung und anderen in Dänemark eingeführten Materialien, welche direkt und
+2. Die Regierung von Dänemark wird die Zölle oder andern Gebühren auf der
+Ausrüstung und anderen in Dänemark eingeführten Materialien, welche direkt und
 ausschliesslich für die Zwecke des Abkommens verwendet werden, den Kosten der
 Dienste nicht zuzählen.
-3. Wenn im Laufe des Jahres 1957 oder irgendeines nachfolgenden Jahres die Verwendung der Dienste durch die Regierung von Dänemark für kommerzielle Zwecke
-eine Veränderung erfährt, hat diese Veränderung in den Rechnungen zu erscheinen.
+3. Wenn im Laufe des Jahres 1957 oder irgendeines nachfolgenden Jahres die
+Verwendung der Dienste durch die Regierung von Dänemark für kommerzielle
+Zwecke eine Veränderung erfährt, hat diese Veränderung in den Rechnungen zu
+erscheinen.
 4. Das in der Rechnung der Dienste aufgeführte reguläre Personal wird die nachstehenden Bestände nicht übertreffen:
 Techniker
 
@@ -2536,15 +2685,15 @@ Luftverkehrskontrolldienste
 II.
 
 Meteorologische Dienste
-1. Danmarkshavn ...................................
-2. Kap Tobin ...........................................
-3. Aputiteq .............................................
-4. Angmagssalik .....................................
-5. Tingmiarmiut ......................................
-6. Prins Christians Sund .........................
-7. Godthaab ............................................
-8. Egedesminde ......................................
-9. Upernavik ...........................................
+1. Danmarkshavn
+2. Kap Tobin
+3. Aputiteq
+4. Angmagssalik
+5. Tingmiarmiut
+6. Prins Christians Sund
+7. Godthaab
+8. Egedesminde
+9. Upernavik
 
 8
 9
@@ -2581,8 +2730,8 @@ Meteorologische Dienste
 30
 
 Bereinigt gemäss Art. 11 des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2065
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2065 2063; BBl 1984 III 939).
 
 0.748.132.62
 
@@ -2597,26 +2746,32 @@ Total
 
 III. Flugsicherungs- und meteorologische
 Übermittlungsdienste
-1. Angmagssalik .................................... Personal inbegriffen unter II-4
-2. Prins Christians Sund ......................... Personal inbegriffen unter II-6
-3. Godhavn .............................................
+1. Angmagssalik
+2. Prins Christians Sund
+3. Godhavn
+4. Dundas
+
+Personal inbegriffen unter II-4
+Personal inbegriffen unter II-6
 8
 0
 8
-4. Dundas ...............................................
 6
 0
 6
+
 IV. Radionavigationshilfen
-1. Skuvanes (Färöer Inseln) ...................
+1. Skuvanes (Färöer Inseln)
+2. Frederiksdal
+3. Prins Christians Sund
+
 15
 2
 17
-2. Frederiksdal .......................................
 11
 2
 13
-3. Prins Christians Sund ......................... Personal inbegriffen unter II-6
+Personal inbegriffen unter II-6
 
 Abschnitt II
 Die direkten Betriebs- und Unterhaltskosten, welche die Regierung Dänemarks der
@@ -2676,47 +2831,44 @@ ausser wenn der Ersatz dieser Gebäude und Ausrüstungen aus Mitteln der für di
 Tilgung vorgesehenen Fonds durchgeführt wurde – in diesem Fall wäre die Tilgung
 anzurechnen, bis die ersetzten Gebäude oder Ausrüstungen gleicherweise amortisiert
 wären – nach folgenden Tilgungsquoten berechnet:
-Jährliche Tilgungsquote
 
-2.1 Gebäude und Zugehör
-Kap Tobin .......................................................................
-Aputiteq ..........................................................................
-Tingmiarmiut ..................................................................
-Prins Christians Sund ......................................................
-Danmarkshavn ................................................................
-Angmagssalik ..................................................................
-Godthaab .........................................................................
-Egedesminde ....................................................................
-Upernavik ........................................................................
 32
-
-
-
-
-
-
-
-
-
-
-
-10%
-
-6,6%
 
 0.748.132.62
 
 Gemeinsame Finanzierung gewisser Dienste der Flugsicherung
 in Grönland
 
-Godhavn ..........................................................................
-
-Dundas ............................................................................
-
-Skuvanes und Vaag .........................................................
-
-Frederiksdal ....................................................................
-
+Jährliche Tilgungsquote
+
+2.1 Gebäude und Zugehör
+Kap Tobin
+
+Aputiteq
+ 10 %
+Tingmiarmiut
+
+Prins Christians Sund
+
+Danmarkshavn
+
+Angmagssalik
+
+Godthaab
+
+Egedesminde
+
+Upernavik
+6,6 %
+
+Godhavn
+
+Dundas
+
+Skuvanes und Vaag
+
+Frederiksdal
+
 von dem im Anhang II als Tilgungsgrundlage angegebenen Wert.
 2.2 Die Ausrüstung zur jährlichen Tilgungsquote von 10 Prozent vom Wert,
 wie er im Anhang II als Tilgungsgrundlage bezeichnet wird, mit Ausnahme der nachstehenden Ausrüstung, für welche die folgenden Quoten
@@ -2729,13 +2881,13 @@ Büro- und Wohnmaterial
 Boote
 Fahrzeuge
 
-
-
-
+
+
+
 
 5%
-15%
-20%
+15 %
+20 %
 
 3. Verzinsung
 Der Zins auf dem in den Gebäuden und der Ausrüstung investierten Kapital darf
@@ -2749,6 +2901,12 @@ Anhang II bezeichneten Buchwert versichern. Der Betrag der der gemeinsamen
 Finanzierung angerechneten Prämien darf die zur Deckung vergleichbarer Risiken in
 Kraft befindlichen handelsüblichen Sätze nicht übersteigen.
 
+33
+
+0.748.132.62
+
+Luftfahrt
+
 Abschnitt III
 Benutzungsgebühren
 1. Nach Artikel XIV dieses Abkommens setzt der Rat bezüglich der gemeinsam
@@ -2761,13 +2919,6 @@ vermehrt um die Deckungsdefizite oder vermindert um die Deckungsüberschüsse
 des Jahres 1981 (berechnet nach den Abs. 3–5 hiernach), durch die Gesamtzahl der
 im Jahre 1981 durchgeführten Überquerungen geteilt werden; dieser Betrag wird auf
 die nächste dänische Krone gerundet.
-
-33
-
-0.748.132.62
-
-Luftfahrt
-
 2. Die Regeln des oben erwähnten Absatzes 1 bestimmen nach entsprechender
 Anpassung der darin erwähnten Daten die Berechnung der für jede Überquerung
 durch ein Zivilluftfahrzeug im Kalenderjahr 1984 und den folgenden Jahren erhobenen Benutzungsgebühr.
@@ -2777,11 +2928,10 @@ kann (Abs. 4 hiernach) und dem gesamten, den Benutzern in Rechnung gestellten
 Betrag für dasselbe Jahr (Abs. 5 hiernach).
 4. Der Betrag, der im Jahr 1981 erhoben werden kann (für die Berechnung der
 Benutzungsgebühr des Jahres 1983), entspricht 80 Prozent von 95 Prozent der der
-Zivilluftfahrt 1981 anzulastenden genehmigten Ausgaben, vermindert um den
-Deckungsüberschuss des Jahres 1979. Im Jahr 1982 entspricht er 95 Prozent der der
-Zivilluftfahrt 1982 anzulastenden genehmigten Ausgaben, vermindert um den
-Deckungsüberschuss des Jahres 1980. Für 1983 und die nachfolgenden Jahre entspricht der zu erhebende Betrag 95 Prozent der genehmigten und der Zivilluftfahrt
-angelasteten Ausgaben für das betreffende Jahr, vermindert um den Deckungsüberschuss oder vermehrt um das Deckungsdefizit, die zwei Jahre früher entstanden sind.
+Zivilluftfahrt 1981 anzulastenden genehmigten Ausgaben, vermindert um den Deckungsüberschuss des Jahres 1979. Im Jahr 1982 entspricht er 95 Prozent der der
+Zivilluftfahrt 1982 anzulastenden genehmigten Ausgaben, vermindert um den Deckungsüberschuss des Jahres 1980. Für 1983 und die nachfolgenden Jahre entspricht
+der zu erhebende Betrag 95 Prozent der genehmigten und der Zivilluftfahrt angelasteten Ausgaben für das betreffende Jahr, vermindert um den Deckungsüberschuss
+oder vermehrt um das Deckungsdefizit, die zwei Jahre früher entstanden sind.
 5. Für die Berechnung der Benutzungsgebühr für das Jahr 1983 sind die den Benutzern 1981 in Rechnung gestellten Beträge (notwendig zur Feststellung, ob 1981 ein
 Deckungsüberschuss oder ein Deckungsdefizit entstanden ist) durch die Multiplikation des Teils der 1981 aufgrund dieses Abkommens erhobenen und auf Pfund
 Sterling lautenden Benutzungsgebühr mit der Zahl der 1981 durchgeführten Überquerungen unter nachheriger Umrechnung des Ergebnisses in dänische Kronen zu
@@ -2790,6 +2940,11 @@ werden die den Benutzern in Rechnung gestellten Beträge auf dieselbe Weise bere
 6. Bei der Berechnung der Benutzungsgebühren sind die nachstehenden Prozentsätze der gemeinsam finanzierten Kosten (d.h. 95 % der Gesamtkosten) der Internationalen Zivilluftfahrt anzulasten:
 
 34
+
+Gemeinsame Finanzierung gewisser Dienste der Flugsicherung
+in Grönland
+
+0.748.132.62
 
 a.
 
@@ -2803,22 +2958,21 @@ c.
 
 90 Prozent der Kosten des ungerichteten Funkfeuers (NDB) von Prins Christian Sund.
 
+35
+
 0.748.132.62
 
-Gemeinsame Finanzierung gewisser Dienste der Flugsicherung
-in Grönland
+Luftfahrt
 
-Geltungsbereich des durch das Protokoll geänderten
-Abkommens am 5. April 2005
+Geltungsbereich am 23. Oktober 200922
 Vertragsstaaten
 
-Annahme
+Ratifikation
 Beitritt (B)
 
 Inkrafttreten
 
 Ägypten
-Australiena
 Belgiena
 Dänemarka
 Deutschlanda
@@ -2838,14 +2992,12 @@ Russland
 Schwedena
 Schweiza
 Singapur
-Slowakei
+Spanien
 Vereinigte Staatena
 Vereinigtes Königreicha
 
 6. April
 1994 B
-5. März
-1959 B
 15. April
 1970
 18. Dezember 1957
@@ -2881,8 +3033,8 @@ Vereinigtes Königreicha
 1958
 27. Mai
 2004 B
-20. März
-1995 N
+14. März
+1985 B
 8. Februar
 1957
 18. Oktober
@@ -2890,8 +3042,6 @@ Vereinigtes Königreicha
 
 1. Januar
 1995
-5. März
-1959
 15. April
 1970
 6. Juni
@@ -2926,8 +3076,7 @@ Vereinigtes Königreicha
 1958
 1. Januar
 2005
-1. Januar
-1993
+17. November 1989
 6. Juni
 1958
 6. Juni
@@ -2938,10 +3087,9 @@ a
 Das durch das Prot. geänderte Abk. ist am 17. Nov. 1989 für diesen Vertragsstaat in Kraft
 getreten.
 
-35
+22
 
-0.748.132.62
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 36
-
-Luftfahrt
