@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "D 3 05.16"
-title: "Règlement concernant l'adaptation de certaines contributions au coût de la vie"
+title: "Règlement concernant l’adaptation de certaines contributions au coût de la vie"
 lang: "fr"
-version: "2006-10-19"
-source: "https://www.lexfind.ch/tolv/176588/fr"
+version: "2009-10-22"
+source: "https://www.lexfind.ch/tolv/176589/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31525"
 format: "pdf"
 ---
 
-Règlement concernant l'adaptation de certaines
+Règlement concernant l’adaptation de certaines
 contributions au coût de la vie
 (RACV)
 
@@ -19,214 +19,250 @@ Tableau historique
 du 13 octobre 1993
 (Entrée en vigueur : 21 octobre 1993)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu l'article 458 de la loi générale sur les contributions publiques, du 9 novembre 1887;
-vu l'article 37 du règlement d'application de diverses dispositions de la loi générale sur les contributions publiques, du 30 décembre 1958 (ci-après : règlement), (3)
+Le CONSEIL D’ETAT de la République et canton de Genève,
+vu l’article 458 de la loi générale sur les contributions publiques, du 9 novembre 1887;
+vu l’article 37 du règlement d’application de diverses dispositions de la loi générale sur les contributions publiques, du 30 décembre 1958 (ci-après : règlement), (3)
 arrête :
-Art. 1 (3) Indice
-Le montant dès l'année 2007 des contributions nominales prévues dans la quatrième partie de la loi générale sur les contributions publiques (ci-après : loi), du 9 novembre 1887, est
-adapté en tout ou partie selon le quotient de l'indice genevois des prix à la consommation du mois d'août 2006 (165,3) par l'indice du mois de janvier 1991 (129,7), respectivement par
-l'indice du mois de janvier 2002 (157,0) pour les barèmes adaptés en janvier 2002 (indiqués en gras et italique ci-dessous), base décembre 1982 égale 100.
+Art. 1 (4) Indice
+Dès l'année 2010, le montant des contributions nominales prévues dans la quatrième partie de la loi générale sur les contributions publiques (ci-après: loi), du 9 novembre 1887, est
+adapté en tout ou partie selon le quotient de l'indice genevois des prix à la consommation du mois d'août 2009 (169,2) par l'indice du mois de janvier 1991 (129,7), respectivement par
+l'indice du mois de janvier 2002 (157,0) pour les barèmes adaptés en janvier 2002 (indiqués en gras et italique ci-après), ou par l'indice du mois de janvier 2008 (168,1) pour les
+barèmes adaptés en janvier 2008 (indiqués en italique ci-après), base décembre 1982 égale 100.
 Art. 2 (1) Barèmes
-Les barèmes ainsi rectifiés s'établissent comme suit :
-impôt sur les chiens (art. 391 à 397 de la loi)
-montant de base montant adapté indice atteint
-33 F
-
-36,50 F
-
-143,4
-
-b) impôt sur les cyclomoteurs (art. 400 à 409 de la loi)
-montant de base montant adapté indice atteint
+Les barèmes ainsi rectifiés s’établissent comme suit :
+a)(4)
+b) impôt sur les cyclomoteurs (art. 400 à 409 de la loi) (4)
+Montant de base Montant adapté Indice atteint
+dès 2010
 10 F
 
-11 F
+13 F
 
-142,6
+168,6
 
-c) impôt sur les véhicules à moteur et sur leurs remorques (art. 411 à 431 de la loi) (3)
+c) impôt sur les véhicules à moteur et sur leurs remorques (art. 411 à 431 de la loi) (4)
 Voitures de tourisme (art. 415 de la loi)
-montant de base montant adapté dès 2007 indice atteint
+Montant de base Montant adapté Indice atteint
+dès 2010
 Jusqu'à 31 kW
 
 165 F
 
-173,50 F
+177,50 F
 
-165,1
+168,9
 
 En sus, par tranche ou fraction de tranche de 5 kW, jusqu'à 76 kW
 
 5F
 
-5,20 F
+5,30 F
 
-163,3
+166,4
 
 En sus, par tranche ou fraction de tranche de 5 kW, jusqu'à 106 kW
 
 20 F
 
-21 F
+21,50 F
 
-164,9
+168,8
 
 En sus, par tranche ou fraction de tranche de 5 kW, jusqu'à 141 kW
 
 30 F
 
-31,50 F
+32 F
 
-164,9
+167,5
 
 En sus, par tranche ou fraction de tranche de 5 kW
 
 40 F
 
-42 F
+43 F
 
-164,9
+168,8
 
 Camions, voitures de livraison, chariots à moteur (art. 416 de la loi)
-montant de base montant adapté dès 2007 indice atteint
-Jusqu'à 200 kg
+Montant de base Montant adapté Indice atteint
+dès 2010
+Jusqu'à 600 kg
 
-102 F
+180 F
 
-126 F
+181 F
 
-160,2
+169,0
 
-De 201 à 600 kg
+De 601 à 1 500 kg
 
-153 F
+220 F
 
-190 F
+221 F
 
-161,1
+168,9
 
-De 601 à 1 000 kg
+De 1 501 à 2 000 kg
 
-204 F
+260 F
 
-253 F
+261,50 F
 
-160,9
+169,1
+
+De 2 001 à 2 500 kg
+
+300 F
+
+301,50 F
+
+168,9
+
+De 2 501 à 3 000 kg
+
+320 F
+
+322 F
+
+169,2
+
+De 3 001 à 3 500 kg
+
+340 F
+
+342 F
+
+169,1
+
+De 3 501 à 4 000 kg
+
+631 F
+
+635 F
+
+169,2
 
 En sus, par tranche ou fraction de tranche de 500 kg
 
-51 F
+63 F
 
 63 F
 
-160,2
-
-1 400 F
+168,1
 
 1 780 F
 
-164,9
+1 791,50 F
+
+169,2
 
 L'impôt ne peut excéder
 
 Autocars (art. 417 de la loi)
-montant de base montant adapté dès 2007 indice atteint
+Montant de base Montant adapté Indice atteint
+dès 2010
 La place
 
 28 F
 
-35 F
+36 F
 
-162,1
+166,8
 
 Motocyclettes, tricycles, quadricycles (art. 418 de la loi)
-montant de base montant adapté dès 2007 indice atteint
+Montant de base Montant adapté Indice atteint
+dès 2010
 Jusqu'à 2 kW
 
 25 F
 
-26 F
+26,50 F
 
-163,3
+166,4
 
 En sus, par tranche ou fraction de tranche de 1 kW, jusqu'à 20 kW
 
 4F
 
-4,20 F
+4,30 F
 
-164,9
+168,8
 
 En sus, par tranche ou fraction de tranche de 5 kW
 
 4F
 
-4,20 F
+4,30 F
 
-164,9
+168,8
 
 Tracteurs (art. 419 de la loi)
-montant de base montant adapté dès 2007 indice atteint
+
+Montant de base Montant adapté Indice atteint
+dès 2010
 Tracteurs et véhicules automobiles agricoles
 
 96 F
 
-101 F
+103 F
 
-165,2
+168,4
 
 Tracteurs industriels et tracteurs à sellette d'un poids total jusqu'à 3 500 kg
 
 300 F
 
-315 F
+323 F
 
-164,9
+169,0
 
 Tracteurs industriels et tracteurs à sellette d'un poids total de plus de 3 500 kg
 
 750 F
 
-788 F
+808 F
 
-165,0
+169,1
 
 Chariots et machines de travail (art. 420 de la loi)
-montant de base montant adapté dès 2007 indice atteint
+Montant de base Montant adapté Indice atteint
+dès 2010
 Jusqu'à 3 500 kg
 
 77 F
 
-95 F
+100 F
 
-160,0
+168,4
 
 Plus de 3 500 kg
 
 153 F
 
-190 F
+199 F
 
-161,1
+168,7
 
 Taxis, ambulances (art. 421 de la loi)
-montant de base montant adapté dès 2007 indice atteint
+Montant de base Montant adapté Indice atteint
+dès 2010
 128 F
 
-163 F
+166,50 F
 
-165,2
+168,7
 
 Remorques (art. 422 de la loi)
-montant de base montant adapté dès 2007 indice atteint
+Montant de base Montant adapté Indice atteint
+dès 2010
 Remorques et semi-remorques destinées au transport de choses, par tranche ou fraction de tranche de 500 kg
 
 35 F
 
-36,50 F
+37,50 F
 
-163,7
+168,2
 
 Remorques et semi-remorques de travail et remorques agricoles par tranche ou fraction de tranche de 500 kg
 
@@ -234,240 +270,189 @@ Remorques et semi-remorques de travail et remorques agricoles par tranche ou fra
 
 10,50 F
 
-163,7
+164,9
 
 L'impôt frappant une remorque ne peut excéder
 
 640 F
 
-673 F
+689,50 F
 
-165,1
+169,1
 
 L'impôt frappant une semi-remorque ne peut excéder
 
 960 F
 
-1 010 F
+1 034,50 F
 
-165,2
+169,2
 
 Remorques et semi-remorques destinées au transport de personnes, la place
 
 20 F
 
-25 F
+26 F
 
-162,1
+168,6
 
 Caravanes et semi-remorques caravanes n'excédant pas 600 kg
 
 40 F
 
-42 F
+43 F
 
-164,9
+168,8
 
 Caravanes et semi-remorques caravanes excédant 600 kg
 
 71 F
 
-74,50 F
+76,50 F
 
-164,7
+169,2
 
 Remorques attelées à un motocycle
 
 15 F
 
-15,50 F
+16 F
 
-162,2
-
-Divisibilité de l'impôt à raison de ½ par semestre (art. 425 de la loi)
-montant de base montant adapté dès 2007 indice atteint
-Impôt dont le montant annuel est inférieur à
-
-18 F
-
-22 F
-
-158,5
+167,5
 
 Plaques professionnelles (art. 431 de la loi et 37 du règlement)
-montant de base montant adapté dès 2007 indice atteint
+Montant de base Montant adapté Indice atteint
+dès 2010
 Motocycles
 
 100 F
 
-105 F
+107,50 F
 
-164,9
+168,8
 
 Motocycles légers seulement
 
 50 F
 
-52,50 F
+53,50 F
 
-164,9
+168,0
 
 Tracteurs agricoles et véhicules agricoles
 
 100 F
 
-105 F
+107,50 F
 
-164,9
+168,8
 
 Autres véhicules à moteur
 
 430 F
 
-452 F
+463 F
 
-165,0
+169,0
 
 Remorques et semi-remorques
 
 130 F
 
-136,50 F
+140 F
 
-164,9
+169,1
 
-Plaques d'essai (art. 431 de la loi et 37 du règlement)
-montant de base montant adapté dès 2007 indice atteint
-Motocycles
-
-50 F
-
-52,50F
-
-164,9
-
-Motocycles légers seulement
-
-25 F
-
-26 F
-
-163,3
-
-Tracteurs agricoles et véhicules agricoles
-
-50 F
-
-52,50 F
-
-164,9
-
-Autres véhicules à moteur
-
-200 F
-
-210 F
-
-164,9
-
-Remorques et semi-remorques
-
-50 F
-
-52,50 F
-
-164,9
-
-d) impôt sur les bateaux (art. 432 à 437 de la loi) (3)
-montant de base montant adapté dès 2007 indice atteint
+d) impôt sur les bateaux (art. 432 à 437C de la loi) (4)
+Montant de base Montant adapté Indice atteint
+dès 2010
 Bateaux à rames et embarcations assimilées
 
 20 F
 
-21 F
+21,50 F
 
-164,9
+168,8
 
 Bateaux à moteur jusqu'à 6 kW
 
 35 F
 
-36,50 F
+37,50 F
 
-163,7
+168,2
 
 Bateaux à moteur, en sus par kW ou fraction de kW
 
 6F
 
-6,30 F
+6,40 F
 
-164,9
+167,5
 
 Bateaux à voile jusqu'à 15 m 2 de surface vélique
 
 35 F
 
-36,50 F
+37,50 F
 
-163,7
+168,2
 
 Bateaux à voile de plus de 15 m 2 , jusqu'à 5 m de longueur
 
 50 F
 
-52,50 F
+53,50 F
 
-164,9
+168,0
 
 Bateaux à voile de plus de 15 m 2 , plus de 5 m et jusqu'à 8,5 m
 
 85 F
 
-89 F
+91,50 F
 
-164,4
+169,0
 
 Bateaux à voile de plus de 15 m 2 , plus de 8,5 m et jusqu'à 10,5 m
 
 125 F
 
-131 F
+134,50 F
 
-164,5
+168,9
 
 Bateaux à voile de plus de 15 m 2 et plus de 10,5 m, en sus par m ou fraction de m
 
 35 F
 
-36,50 F
+37,50 F
 
-163,7
+168,2
 
 Chalands, barques à marchandises, engins de travail et assimilés, jusqu'à 10 tonnes
 
 95 F
 
-100 F
+102 F
 
-165,3
+168,6
 
 Chalands, barques à marchandises, engins de travail et assimilés, en sus par tonne ou fraction de tonne
 
 5F
 
-5F
+5,30 F
 
-157,0
+166,4
 
-montant de base montant adapté dès 2007 indice atteint
 Plaque professionnelle
 
 150 F
 
-157,50
+161,50 F
 
-164,9
+169,0
 
 RSG
 
@@ -488,12 +473,15 @@ Entrée en vigueur
 09.10.1996
 27.10.1999
 11.10.2006
+14.10.2009
 
 17.10.1996
 04.11.1999
 19.10.2006
+22.10.2009
 
 Modifications :
 1. n.t. : 1-2
 2. n.t. : 1, 2/c-d
 3. n. : 2°cons., n.t. : 1, 2/c-d
+4. n.t. : 1, 2/b, 2/c, 2/d; a. : 2/a
