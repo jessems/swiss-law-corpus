@@ -4,8 +4,8 @@ sr: "0.748.132.63"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/560_584_584"
 title: "Accordo del 25 settembre 1956 sul finanziamento collettivo di taluni servizi di navigazione aerea in Islanda (con all.)"
 lang: "it"
-version: "1989-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/560_584_584/19891117/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-560_584_584-19891117-it-pdf-a.pdf"
+version: "2009-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/560_584_584/20091023/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-560_584_584-20091023-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conchiuso a Ginevra, il 25 settembre 1956
 Approvato dall’Assemblea federale il 20 marzo 19582
 Entrato in vigore per la Svizzera il 6 giugno 1958
 
-(Stato 10 maggio 2005)
+(Stato 23 ottobre 2009)
 
 I Governi del Belgio, del Canada, della Danimarca, degli Stati Uniti d’America,
 della Francia, dell’Islanda, d’Israele, dell’Italia, della Norvegia, dei Paesi Bassi,
@@ -31,6 +31,7 @@ animati dal desiderio di conchiudere, conformemente alle disposizioni del capo X
 della convenzione del 7 dicembre 19443 relativa alla navigazione aerea civile internazionale, un accordo sul finanziamento collettivo di taluni servizi di navigazione
 aerea che saranno assicurati dal Governo dell’Islanda,
 hanno convenuto quanto segue:
+
 Art. I
 Ai fini del presente accordo:
 a.
@@ -81,9 +82,8 @@ osservazioni meteorologiche e di redigere e diffondere i messaggi di osservazion
 meteorologiche deve essere conforme alle Procedure e alle Disposizioni applicabili
 prescritte dall’Organizzazione meteorologica mondiale.
 3. Il Governo dell’Islanda notifica senza indugio al Segretario generale tutti i casi
-d’urgenza che richiedono uno modificazione o una riduzione temporanea dei
-Servizi; il suddetto Governo e il Segretario generale si consultano allora sulle misure
-da prendere per alleviare gli inconvenienti di questa modificazione o di questa riduzione.
+d’urgenza che richiedono uno modificazione o una riduzione temporanea dei Servizi; il suddetto Governo e il Segretario generale si consultano allora sulle misure da
+prendere per alleviare gli inconvenienti di questa modificazione o di questa riduzione.
 Art. IV
 1. Il Segretario generale controlla l’insieme dell’esercizio dei Servizi e può, in
 qualsiasi momento, ordinare l’ispezione dei Servizi e di tutto il materiale usato da
@@ -103,8 +103,7 @@ in applicazione alle disposizioni dell’articolo VI.
 Art. VI
 1. Ai soli fini d’istituire, esercitare e mantenere in buono stato i servizi che non sono
 assicurati altrove in applicazione al presente accordo, il limite stabilito all’articolo V
-può essere aumentato di una somma determinata, con il consenso dei Governi
-contraenti, per i quali il totale dei contributi è almeno pari al novanta per cento della
+può essere aumentato di una somma determinata, con il consenso dei Governi contraenti, per i quali il totale dei contributi è almeno pari al novanta per cento della
 
 4
 
@@ -113,8 +112,7 @@ contraenti, per i quali il totale dei contributi è almeno pari al novanta per c
 Nuovo testo giusta l’art. 1 del prot. del 3 nov. 1982, approvato dall’AF il 4 giu. 1985 e in
 vigore per la Svizzera il 17 nov. 1989 (RU 2005 2075 2063; FF 1984 III 929).
 
-Finanziamento collettivo di taluni servizi di navigazione aerea
-in Islanda
+Finanziamento collettivo di taluni servizi di navigazione aerea in Islanda
 
 0.748.132.63
 
@@ -127,12 +125,10 @@ detti servizi nel presente accordo, è sopportata esclusivamente dai Governi con
 complessiva per l’anno di cui si tratta. Nessuna parte del fondo di riserva, menzionato nell’articolo X, che non sia imputabile a questi servizi, può essere usata per scopi,
 ai quali solo detti Governi hanno consentito.
 Art. VII6
-1. Riservate le disposizioni dell’articolo V e del paragrafo 2 dell’articolo VI, i
-Governi contraenti si impegnano a ripartire il novantacinque per cento delle spese
-reali approvate dei servizi, determinate conformemente alle disposizioni dell’articolo
-VIII, in proporzione ai vantaggi aeronautici che ciascun Governo contraente trae dai
-servizi. Questa proporzione è determinata, per ciascun Governo contraente e per
-ogni anno civile, secondo il numero delle traversate complete effettuate durante
+1. Riservate le disposizioni dell’articolo V e del paragrafo 2 dell’articolo VI, i Governi contraenti si impegnano a ripartire il novantacinque per cento delle spese reali
+approvate dei servizi, determinate conformemente alle disposizioni dell’articolo VIII, in proporzione ai vantaggi aeronautici che ciascun Governo contraente
+trae dai servizi. Questa proporzione è determinata, per ciascun Governo contraente e
+per ogni anno civile, secondo il numero delle traversate complete effettuate durante
 detto anno dagli aeromobili civili di questo Governo sulle rotte che collegano
 l’Europa e l’America del Nord ed una qualsiasi parte delle quali passi a nord del
 parallelo 45° nord tra i meridiani 15° ovest e 50° ovest. Inoltre:
@@ -167,10 +163,12 @@ Governi contraenti, allo scopo di fornire le anticipazioni per l’anno successi
 1983 i contributi sono stabiliti secondo il numero delle traversate effettuate nel 1981,
 e secondo il novantacinque per cento delle spese preventivate per il 1983. Il contributo di ciascun Governo contraente è rettificato in funzione di qualsiasi differenza
 5
+
 6
 
-Nuovo riferimento giusta l’art. 2 del prot. del 3 nov. 1982, approvato dall’AF il 4 giu.
-1985 e in vigore per la Svizzera il 17 nov. 1989 (RU 2005 2075 2063; FF 1984 III 929).
+Nuovo riferimento giusta l’art. 2 del prot. del 3 nov. 1982, approvato dall’AF il
+4 giu. 1985 e in vigore per la Svizzera il 17 nov. 1989 (RU 2005 2075 2063;
+FF 1984 III 929).
 Nuovo testo giusta l’art. 3 del prot. del 3 nov. 1982, approvato dall’AF il 4 giu. 1985 e in
 vigore per la Svizzera il 17 nov. 1989 (RU 2005 2075 2063; FF 1984 III 929).
 
@@ -206,29 +204,22 @@ destinate a conseguire gli scopi del presente articolo e concernenti qualsiasi t
 per il quale, alla data dell’abrogazione del presente Accordo, i pagamenti non sono
 stati rettificati conformemente ai paragrafi 3–6 del presente articolo.
 9. Ciascun Governo contraente fornisce al Segretario generale, il 1° maggio di ogni
-anno al più tardi, nella forma prescritta dal Segretario generale, informazioni
-complete sulle traversate effettuate durante l’anno civile precedente, alle quali si
-applica il presente articolo.
+anno al più tardi, nella forma prescritta dal Segretario generale, informazioni complete sulle traversate effettuate durante l’anno civile precedente, alle quali si applica
+il presente articolo.
 10. I Governi contraenti possono convenire che le informazioni di cui al paragrafo 9
 del presente articolo siano fornite in loro nome al Segretario generale da un altro
 Governo.
 Art. VIII
 1. Il Governo dell’Islanda sottopone al Segretario generale, il 15 settembre di ogni
-anno al più tardi, le previsioni delle spese attenenti ai servizi per l’anno civile
-successivo, espresse in dollari degli Stati Uniti. Le previsioni sono stabilite conformemente alle disposizioni dell’articolo III ed agli Allegati II e III del presente
-Accordo.7
-7
+anno al più tardi, le previsioni delle spese attenenti ai servizi per l’anno civile successivo, espresse in dollari degli Stati Uniti. Le previsioni sono stabilite conforme-
 
 4
 
-Nuovo testo giusta l’art. 4 lett. a del prot. del 3 nov. 1982, approvato dall’AF il 4 giu.
-1985 e in vigore per la Svizzera il 17 nov. 1989 (RU 2005 2075 2063; FF 1984 III 929).
-
-Finanziamento collettivo di taluni servizi di navigazione aerea
-in Islanda
+Finanziamento collettivo di taluni servizi di navigazione aerea in Islanda
 
 0.748.132.63
 
+mente alle disposizioni dell’articolo III ed agli Allegati II e III del presente Accordo.7
 2. Il Governo dell’Islanda fornisce al Segretario generale, nei sei mesi seguenti la
 fine di ciascun anno civile, uno stato delle spese reali attenenti ai Servizi per l’anno
 di cui si tratta. Il Segretario generale sottopone questo stato a qualsiasi verificazione
@@ -255,22 +246,22 @@ conformemente alle disposizioni dell’articolo V. A partire dal 1° gennaio 198
 Governo dell’Islanda tratta, in quanto parte delle anticipazioni per l’anno in questione, tutte le entrate nette provenienti dalle tasse per l’uso riscosse presso tutti gli
 esercenti di aeromobili civili nell’ambito del sistema instaurato dall’articolo XIV, e
 consegnategli ciascun anno civile.9
-3. Dopo che il Consiglio ha approvato lo stato delle spese reali degli anni successivi
-... 10, il Segretario generale rettifica gli ulteriori pagamenti trimestrali al Governo
-dell’Islanda in modo di compensare qualsiasi differenza fra i pagamenti effettuati
-per un anno conformemente al paragrafo 2 del presente articolo e le spese reali
-approvate per questo stesso anno.
+
+7
 
 8
-9
-10
 
-Nuovo testo giusta l’art. 4 lett. b del prot. del 3 nov. 1982, approvato dall’AF il 4 giu.
-1985 e in vigore per la Svizzera il 17 nov. 1989 (RU 2005 2075 2063; FF 1984 III 929).
-Nuovo testo giusta l’art. 5 lett. a del prot. del 3 nov. 1982, approvato dall’AF il 4 giu.
-1985 e in vigore per la Svizzera il 17 nov. 1989 (RU 2005 2075 2063; FF 1984 III 929).
-Parole soppresse dall’art. 5 lett. b del prot. del 3 nov. 1982, approvato dall’AF il 4 giu.
-1985, con effetto per la Svizzera dal 17 nov. 1989 (RU 2005 2075 2063; FF 1984 III 929).
+9
+
+Nuovo testo giusta l’art. 4 lett. a del prot. del 3 nov. 1982, approvato dall’AF il
+4 giu. 1985 e in vigore per la Svizzera il 17 nov. 1989 (RU 2005 2075 2063;
+FF 1984 III 929).
+Nuovo testo giusta l’art. 4 lett. b del prot. del 3 nov. 1982, approvato dall’AF il
+4 giu. 1985 e in vigore per la Svizzera il 17 nov. 1989 (RU 2005 2075 2063;
+FF 1984 III 929).
+Nuovo testo giusta l’art. 5 lett. a del prot. del 3 nov. 1982, approvato dall’AF il
+4 giu. 1985 e in vigore per la Svizzera il 17 nov. 1989 (RU 2005 2075 2063;
+FF 1984 III 929).
 
 5
 
@@ -278,6 +269,9 @@ Parole soppresse dall’art. 5 lett. b del prot. del 3 nov. 1982, approvato dall
 
 Aviazione
 
+3. Dopo che il Consiglio ha approvato lo stato delle spese reali degli anni successivi ... 10, il Segretario generale rettifica gli ulteriori pagamenti trimestrali al Governo dell’Islanda in modo di compensare qualsiasi differenza fra i pagamenti effettuati
+per un anno conformemente al paragrafo 2 del presente articolo e le spese reali
+approvate per questo stesso anno.
 4. I Governi contraenti che non sono rappresentati al Consiglio sono invitati a
 partecipare all’esame, da parte del Consiglio o di uno qualsiasi dei suoi organi, delle
 previsioni delle spese presentate dal Governo della Islanda conformemente alle
@@ -286,9 +280,7 @@ disposizioni del paragrafo 1 dell’articolo VIII.
 Art. X
 1. Le somme pagate dai Governi contraenti all’Organizzazione, conformemente alle
 disposizioni dell’articolo VII, costituiscono, nella misura in cui non è necessario
-usarle per effettuare i pagamenti periodici al Governo dell’Islanda previsti nel
-presente accordo, un fondo di riserva di cui l’Organizzazione dispone a fine del
-presente accordo.
+usarle per effettuare i pagamenti periodici al Governo dell’Islanda previsti nel presente accordo, un fondo di riserva di cui l’Organizzazione dispone a fine del presente accordo.
 2. Il Segretario generale può investire a breve scadenza somme provenienti dal
 fondo di riserva. Gli interessi maturati da tali investimenti sono usati per sopperire
 alle spese straordinarie effettuate dall’Organizzazione in applicazione al presente
@@ -302,36 +294,36 @@ Art. XI
 all’articolo VII in dollari degli Stati Uniti, in lire sterline, o, col consenso del Governo dell’Islanda, in corone islandesi. La procedura per determinare il corso del cambio applicabile per il pagamento in lire sterline o in corone islandesi è determinata
 dal Consiglio in consultazione con i Governi interessati.12
 3. A condizione che l’Organizzazione sia rimborsata in dollari degli Stati Uniti delle
-sue spese straordinarie, il Segretario generale, per quanto sia consentito dalle disponibilità, paga al Governo dell’Islanda le somme, dovute conformemente agli articoli
-IX e XII, nelle monete con le quali i Governi contraenti hanno effettuato i loro
-pagamenti all’Organizzazione.
-4. ... 13
+sue spese straordinarie, il Segretario generale, per quanto sia consentito dalle dispo10
 
 11
+
 12
-13
 
 6
 
-Nuovo testo giusta l’art. 6 lett. a del prot. del 3 nov. 1982, approvato dall’AF il 4 giu.
-1985 e in vigore per la Svizzera il 17 nov. 1989 (RU 2005 2075 2063; FF 1984 III 929).
-Nuovo testo giusta l’art. 6 lett. b del prot. del 3 nov. 1982, approvato dall’AF il 4 giu.
-1985 e in vigore per la Svizzera il 17 nov. 1989 (RU 2005 2075 2063; FF 1984 III 929).
-Abrogato dall’art. 6 lett. c del prot. del 3 nov. 1982, approvato dall’AF il 4 giu. 1985, con
-effetto per la Svizzera dal 17 nov. 1989 (RU 2005 2075 2063; FF 1984 III 929).
+Parole soppresse dall’art. 5 lett. b del prot. del 3 nov. 1982, approvato dall’AF il
+4 giu. 1985, con effetto per la Svizzera dal 17 nov. 1989 (RU 2005 2075 2063;
+FF 1984 III 929).
+Nuovo testo giusta l’art. 6 lett. a del prot. del 3 nov. 1982, approvato dall’AF il
+4 giu. 1985 e in vigore per la Svizzera il 17 nov. 1989 (RU 2005 2075 2063;
+FF 1984 III 929).
+Nuovo testo giusta l’art. 6 lett. b del prot. del 3 nov. 1982, approvato dall’AF il
+4 giu. 1985 e in vigore per la Svizzera il 17 nov. 1989 (RU 2005 2075 2063;
+FF 1984 III 929).
 
-Finanziamento collettivo di taluni servizi di navigazione aerea
-in Islanda
+Finanziamento collettivo di taluni servizi di navigazione aerea in Islanda
 
 0.748.132.63
 
+nibilità, paga al Governo dell’Islanda le somme, dovute conformemente agli articoli IX e XII, nelle monete con le quali i Governi contraenti hanno effettuato i loro
+pagamenti all’Organizzazione.
+4. …13
 Art. XII
 1. L’obbligo del Segretario generale di effettuare pagamenti al Governo dell’Islanda
 in virtù del presente accordo è limitato alle somme effettivamente ricevute dall’Organizzazione e disponibili conformemente al presente accordo.
-2. Tuttavia, prima di ricevere i pagamenti effettuati dai Governi contraenti e
-conformemente al regolamento finanziario dell’Organizzazione, il Segretario generale può anticipare le somme dovute al Governo della Islanda, se ritiene che tali
-anticipazioni siano necessarie per la messa in opera di un Servizio o la continuità di
-finanziamento dei Servizi.
+2. Tuttavia, prima di ricevere i pagamenti effettuati dai Governi contraenti e conformemente al regolamento finanziario dell’Organizzazione, il Segretario generale
+può anticipare le somme dovute al Governo della Islanda, se ritiene che tali anticipazioni siano necessarie per la messa in opera di un Servizio o la continuità di finanziamento dei Servizi.
 3. Nessun Governo contraente ha il diritto di ricorso contro l’Organizzazione in
 caso di mancato pagamento da parte di un altro Governo a titolo del presente accordo.
 Art. XIII
@@ -342,6 +334,10 @@ Servizi.
 dell’Islanda può includere nell’ambito del presente Accordo dei servizi che si
 aggiungano a quelli specificati nell’allegato I, come pure nuove spese in capitale
 attenenti a questi servizi, purché sia adempiuta una delle seguenti condizioni:
+
+13
+14
+
 a)
 
 la somma totale di queste spese è limitata ciascun anno al 3,5 per cento del
@@ -357,19 +353,9 @@ i servizi sono stati approvati dai Governi contraenti per i quali il totale dei
 contributi è almeno pari al novanta per cento della somma complessiva dei
 contributi stabiliti conformemente alle disposizioni dell’articolo VII paragrafi 3–6, a cui sono applicabili le disposizioni dell’articolo VI.14
 
-Art. XIV15
-II Governo dell’Islanda attua un sistema di tasse per l’uso dei servizi forniti a tutti
-gli aeromobili civili che effettuino traversate secondo l’articolo VII. Queste tasse per
-l’uso sono calcolate secondo quanto disposto nell’allegato III al presente Accordo. I
-redditi netti provenienti da queste tasse sono dedotti dai pagamenti dovuti al Governo dell’Islanda conformemente alle disposizioni del presente Accordo. A meno che
-il Consiglio non lo consenta, il Governo dell’Islanda non riscuote alcuna tassa
-
-14
-15
-
+Abrogato dall’art. 6 lett. c del prot. del 3 nov. 1982, approvato dall’AF il 4 giu. 1985,
+con effetto per la Svizzera dal 17 nov. 1989 (RU 2005 2075 2063; FF 1984 III 929).
 Nuovo testo giusta l’art. 7 del prot. del 3 nov. 1982, approvato dall’AF il 4 giu. 1985 e in
-vigore per la Svizzera il 17 nov. 1989 (RU 2005 2075 2063; FF 1984 III 929).
-Nuovo testo giusta l’art. 8 del prot. del 3 nov. 1982, approvato dall’AF il 4 giu. 1985 e in
 vigore per la Svizzera il 17 nov. 1989 (RU 2005 2075 2063; FF 1984 III 929).
 
 7
@@ -378,12 +364,15 @@ vigore per la Svizzera il 17 nov. 1989 (RU 2005 2075 2063; FF 1984 III 929).
 
 Aviazione
 
-supplementare per l’uso di un qualunque servizio da parte di utenti che non siano
-cittadini islandesi
+Art. XIV15
+II Governo dell’Islanda attua un sistema di tasse per l’uso dei servizi forniti a tutti
+gli aeromobili civili che effettuino traversate secondo l’articolo VII. Queste tasse per
+l’uso sono calcolate secondo quanto disposto nell’allegato III al presente Accordo. I
+redditi netti provenienti da queste tasse sono dedotti dai pagamenti dovuti al Governo dell’Islanda conformemente alle disposizioni del presente Accordo. A meno che
+il Consiglio non lo consenta, il Governo dell’Islanda non riscuote alcuna tassa supplementare per l’uso di un qualunque servizio da parte di utenti che non siano cittadini islandesi
 Art. XV
 Senza l’approvazione del Consiglio, il Governo dell’Islanda non può conchiudere
-alcun accordo internazionale per l’istituzione, l’esercizio, la manutenzione, lo
-sviluppo o il funzionamento di uno qualsiasi dei Servizi.
+alcun accordo internazionale per l’istituzione, l’esercizio, la manutenzione, lo sviluppo o il funzionamento di uno qualsiasi dei Servizi.
 Art. XVI
 Il Governo dell’Islanda coopera il più attivamente possibile con i rappresentanti
 dell’Organizzazione per quanto concerne il perseguimento degli scopi del presente
@@ -413,6 +402,18 @@ Qualsiasi controversia circa l’interpretazione o l’applicazione del presente
 dei suoi allegati, che non sia risolta mediante negoziati, è sottoposta al Consiglio, a
 domanda di uno dei Governi contraenti parti nella controversia, affinché elabori
 delle raccomandazioni.
+
+15
+
+8
+
+Nuovo testo giusta l’art. 8 del prot. del 3 nov. 1982, approvato dall’AF il 4 giu. 1985 e in
+vigore per la Svizzera il 17 nov. 1989 (RU 2005 2075 2063; FF 1984 III 929).
+
+Finanziamento collettivo di taluni servizi di navigazione aerea in Islanda
+
+0.748.132.63
+
 Art. XIX
 1. Il presente accordo rimane aperto sino il 1o dicembre 1956 alla firma dei Governi
 elencati nel preambolo.
@@ -420,18 +421,9 @@ elencati nel preambolo.
 strumenti di accettazione devono essere depositati, il più presto possibile, presso il
 Segretario generale, che informerà tutti i Governi firmatari o aderenti della data di
 deposito di ciascuno strumento.
-
-8
-
-Finanziamento collettivo di taluni servizi di navigazione aerea
-in Islanda
-
-0.748.132.63
-
 Art. XX
 1. Il presente accordo è aperto all’adesione del Governo di ciascuno Stato membro
-dell’Organizzazione delle Nazioni Uniti o di un’istituzione collegata a detta Organizzazione. Le adesioni sono effettuate mediante il deposito di uno strumento
-ufficiale presso il Segretario generale.
+dell’Organizzazione delle Nazioni Uniti o di un’istituzione collegata a detta Organizzazione. Le adesioni sono effettuate mediante il deposito di uno strumento ufficiale presso il Segretario generale.
 2. Il Consiglio può intavolare negoziati con qualsiasi Governo che non è parte del
 presente accordo e i cui aereomobili civili beneficiano dei Servizi, allo scopo di
 ottenere la sua adesione all’accordo.
@@ -454,6 +446,13 @@ dall’inizio dell’anno civile durante il quale lo strumento di accettazione o
 contributo corrispondente alla sua quota di partecipazione alle spese reali approvate
 di Servizi ai quali le disposizioni dell’articolo VI sono applicabili e rispetto ai quali
 l’approvazione di tutti i Governi contraenti non è stata ottenuta alla data dell’adesione di detto Governo.
+
+9
+
+0.748.132.63
+
+Aviazione
+
 Art. XXII
 1. a.
 
@@ -467,24 +466,18 @@ Il Governo dell’Islanda, se, a un momento qualsiasi, non può assicurare i
 Servizi attenendosi alla somma massima delle spese specificata nell’articolo
 V, avverte, senza indugio, per iscritto il Segretario generale e gli trasmette le
 previsioni particolareggiate sulle somme suppletive necessarie. Il Segretario
-generale esamina le previsioni, non appena le ha ricevute, e, dopo aver
-consultato, ove occorra, il Governo dell’Islanda, determina la somma necessaria oltre il limite sopra indicato. Il Segretario generale si rivolge allora ai
-9
-
-0.748.132.63
-
-Aviazione
-
+generale esamina le previsioni, non appena le ha ricevute, e, dopo aver consultato, ove occorra, il Governo dell’Islanda, determina la somma necessaria
+oltre il limite sopra indicato. Il Segretario generale si rivolge allora ai
 Governi contraenti allo scopo di ottenere il loro consenso, come stipulato
 nell’articolo V. Se, tre mesi dopo aver determinato la somma suppletiva
 necessaria, il Segretario generale non ha avvertito il Governo dell’Islanda
 che i Governi contraenti hanno dato il loro consenso, il suddetto Governo
 può porre fine al presente accordo, mediante un preavviso di tre mesi
 comunicato per iscritto al Segretario generale.
+
 c.
 
-I Governi contraenti altri che quello dell’Islanda possono porre fine al
-presente accordo con effetto dal 31 dicembre di qualsiasi anno, mediante un
+I Governi contraenti altri che quello dell’Islanda possono porre fine al presente accordo con effetto dal 31 dicembre di qualsiasi anno, mediante un
 preavviso scritto comunicato al Segretario generale al più tardi il 1° gennaio
 dell’anno di cui si tratta, se il totale dei loro contributi per l’anno corrente è
 almeno pari al 10 per cento del limite stabilito conformemente alle disposizioni dell’articolo V.
@@ -506,22 +499,20 @@ contraente, il Segretario generale ne avverte gli altre Governi contraenti.
 Art. XXIV
 1. Il Governo dell’Islanda, qualora ponga fine al presente accordo in virtù delle
 disposizioni del paragrafo 1 dell’articolo XXII, paga alla Organizzazione, o l’Organizzazione può trattenere sui pagamenti dovuti a questo Governo in conformità di
-detto accordo, una somma che rappresenti l’equa compensazione dei benefici conseguiti dal suddetto Governo mediante l’acquisto, ai suoi fini, dei beni mobili o immobili parzialmente o integralmente rimborsati a esso conformemente alle disposizioni
+detto accordo, una somma che rappresenti l’equa compensazione dei benefici conse10
+
+Finanziamento collettivo di taluni servizi di navigazione aerea in Islanda
+
+0.748.132.63
+
+guiti dal suddetto Governo mediante l’acquisto, ai suoi fini, dei beni mobili o immobili parzialmente o integralmente rimborsati a esso conformemente alle disposizioni
 del presente accordo.
 2. Qualora dei Governi contraenti altri che quello dall’Islanda ponessero fine al
 presente accordo, è pagato al Governo dell’Islanda, sia mediante prelevamento dal
 fondo di riserva, sia, se tale fondo fosse insufficiente, da parte di tutti i Governi
 contraenti, per cura dell’Organizzazione, una somma equa a titolo di compensazione
-delle spese in capitale contratte dal Governo dell’Islanda e non integralmente
-rimborsate in esecuzione al presente accordo. La somma dei pagamenti richiesti, a
+delle spese in capitale contratte dal Governo dell’Islanda e non integralmente rimborsate in esecuzione al presente accordo. La somma dei pagamenti richiesti, a
 questo scopo, ai Governi contraenti è determinata secondo la percentuale dei contributi più recenti, i pagamenti scadendo alla data alla quale è stato posto fine
-10
-
-Finanziamento collettivo di taluni servizi di navigazione aerea
-in Islanda
-
-0.748.132.63
-
 all’accordo. L’Organizzazione ha il diritto di prendere possesso di tutti i beni mobili,
 per i quali una compensazione sia stata concessa in esecuzione al presente paragrafo.
 La rinuncia a tale diritto entrerebbe in considerazione nella determinazione della
@@ -553,6 +544,12 @@ Governo dell’Islanda e che non sono state integralmente rimborsate in esecuzio
 secondo la percentuale del contributo più recente imputato al Governo che
 ritira la sua partecipazione. Il pagamento scade alla data del ritiro.
 
+11
+
+0.748.132.63
+
+Aviazione
+
 Art. XXVI16
 1. I Governi contraenti o il Consiglio possono fare qualsiasi proposta di emendamento al presente Accordo. La proposta è comunicata per scritto al Segretario generale, che la trasmette a tutti i Governi contraenti, chiedendo loro che lo informino
 formalmente se la accettano o no.
@@ -560,17 +557,6 @@ formalmente se la accettano o no.
 novanta per cento.
 3. L’emendamento così adottato entra in vigore per tutti i Governi contraenti il
 1° gennaio dell’anno successivo a quello durante il quale il Segretario generale ha
-16
-
-Nuovo testo giusta l’art. 9 del prot. del 3 nov. 1982, approvato dall’AF il 4 giu. 1985 e in
-vigore per la Svizzera il 17 nov. 1989 (RU 2005 2075 2063; FF 1984 III 929).
-
-11
-
-0.748.132.63
-
-Aviazione
-
 ricevuto l’accettazione ufficiale dell’emendamento, comunicata per scritto, dei
 Governi contraenti responsabili per almeno il novantotto per cento dei contributi per
 l’anno in corso.
@@ -581,12 +567,16 @@ entrata in vigore di ogni emendamento.
 Consiglio può modificare gli allegati al presente accordo, riservati i termini e le
 condizioni del presente accordo e il consenso del Governo dell’Islanda.
 
+16
+
 12
+
+Nuovo testo giusta l’art. 9 del prot. del 3 nov. 1982, approvato dall’AF il 4 giu. 1985 e in
+vigore per la Svizzera il 17 nov. 1989 (RU 2005 2075 2063; FF 1984 III 929).
 
 0.748.132.63
 
-Finanziamento collettivo di taluni servizi di navigazione aerea
-in Islanda
+Finanziamento collettivo di taluni servizi di navigazione aerea in Islanda
 
 Allegato I
 
@@ -652,6 +642,11 @@ triorarie in superficie
 
 8
 
+9. Vestemannaeyjar
+6324N. 2017O
+
+8
+
 Osservazioni
 orarie e
 osservazioni
@@ -671,42 +666,16 @@ radiovento
 
 2
 
+* L’Amministrazione islandese può spostare le stazioni in un raggio di 25 km dalla
+posizione indicata, per quanto lo spostamento non cagioni un aumento degli investimenti
+e delle spese d’esercizio previsti nel presente accordo. Nel caso d’aumento, qualsiasi
+disegno di spostamento è subordinato all’approvazione del Consiglio.
+
 13
 
 0.748.132.63
 
 Aviazione
-
-Stazioni e coordinate*
-
-9. Vestemannaeyjar
-6324N. 2017O
-*
-
-Osservazioni sinottiche
-triorarie in superficie
-(00, 03, 06, 09, 12, 15,
-18, 21 GMT)
-
-Osservazioni
-orarie e
-osservazioni
-speciali
-
-Osservazioni in altitudine
-radiosonda
-
-radiovento
-
-(03 e 15 GMT)
-
-8
-
-L’Amministrazione islandese può spostare le stazioni in un raggio di 25 km dalla
-posizione indicata, per quanto lo spostamento non cagioni un aumento degli
-investimenti e delle spese d’esercizio previsti nel presente accordo. Nel caso
-d’aumento, qualsiasi disegno di spostamento è subordinato all’approvazione del
-Consiglio.
 
 B. Un centro meteorologico principale e Keflavik (6359 N. 2237 O).
 3a parte
@@ -759,14 +728,6 @@ Gander);
 
 14
 
-Messa in esercizio subordinata alla decisione del Consiglio.
-L’esecuzione di taluni miglioramenti è subordinata alla decisione del Consiglio.
-
-Finanziamento collettivo di taluni servizi di navigazione aerea
-in Islanda
-
-0.748.132.63
-
 3.
 
 circuito radiotelegrafico manuale verso Stavanger;
@@ -786,9 +747,20 @@ servizi di telescrivente per filo:
 a. Gufunes–ATC Reykjavik (servizio velivolo suolo);
 b. Gufunes–ATC Reykjavik (servizio da punto a punto);
 c. Gufunes duplex–esercizio e MET Keflavik;
-d. Gufunes–MET Keflavik, MET Reykjavik, ATC Reykjavik, centrale
+
+Messa in esercizio subordinata alla decisione del Consiglio.
+L’esecuzione di taluni miglioramenti è subordinata alla decisione del Consiglio.
+
+Finanziamento collettivo di taluni servizi di navigazione aerea in Islanda
+
+d.
+e.
+
+0.748.132.63
+
+Gufunes–MET Keflavik, MET Reykjavik, ATC Reykjavik, centrale
 telegrafica (circuito di raccolta);
-e. Gufunes–COM Keflavik (in attesa della messa in esercizio del circuito
+Gufunes–COM Keflavik (in attesa della messa in esercizio del circuito
 radiotelescrivente verso Prins Christians Sund);
 
 7.
@@ -827,591 +799,471 @@ usando il valore IL5; essa deve essere attrezzata e mantenuta in modo di
 garantire questo servizio con il minimo di interruzioni dovute alla mancata
 efficienza di uno dei suoi elementi;
 
-15
-
-0.748.132.63
 ii)
-
-16
-
-Aviazione
 
 tutti gli impianti e servizi di telecomunicazione necessari all’esercizio della
 stazione, in particolare le radiocomunicazioni del servizio fisso con la stazione pilota di Skuvanes.
 
-17
+15
 
-8.
-9.
-10.
+0.748.132.63
 
-7.
+Aviazione
 
-6.
+Allegato II
 
-3.
-4.
-5.
+Inventario
+Servizi di controllo della circolazione aerea a Reykjavik (in corone islandesi)
+Voce
+
+Valore iniziale convenuto a fine d’ammortamento
+
+(1)
 
 1.
 2.
 
-(1)
-
-Voce
-
-Totale
-
 Edifici e annessi
 Alberi d’antenne
 e contrappesi
-Macchine e attrezzi
-Serbatoi
-Attrezzatura per
+3. Macchine e attrezzi
+4. Serbatoi
+5. Attrezzatura per
 telecomunicazioni
-Cavi blindati
-Cavi ordinari
-Attrezzatura
-meteorologica
-Veicoli
-Imbarcazioni
-Materiale d’ufficio
+6. Cavi blindati Cavi ordinari
+7. Attrezzatura meteorologica
+8. Veicoli
+9. Imbarcazioni
+10. Materiale d’ufficio
 e d’abitazione
+Totale
 
-(2)
+16
 
-Edifici e annessi
+Ammortamenti e assicurazioni ricevuti al 31 dic. 1956,
+dedotti i reinvestimenti per
+rinnovamenti
+
+Valore residuo convenuto
+al 1o gen. 1957
+
+Data d’inizio
+dell’ammortamento
+
+(3)
+
+(4)
+
+(5)
+
+(6)
+
+14 653.06
+
+14 653.06
+
+17 874.67
+
+17 874.67
+
+327 060.83
+
+69 060.83
+
+258 000.00
+
+1er janv. 1957
+
+18 341.79
+
+18 341.79
 
 377 930.35
 
 119 930.35
 
-18 341.79
-
-69 060.83
-
-327 060.83
-
-18 341.79
-
-17 874.67
-
-14 653.06
-
-(4)
-
-Ammortamenti e
-assicurazioni ricevuti al
-31 dic. 1956, dedotti i
-reinve-stimenti per
-rinnovamenti
-
-17 874.67
-
-14 653.06
-
-(3)
+Edifici e annessi
 
 Attrezzature
 
-Valore iniziale convenuto a fine d’ammortamento
+(2)
 
-Servizi di controllo della circolazione aerea a Reykjavik (in corone islandesi)
+258 000.00
 
-Inventario
-
+0.748.132.63
 Finanziamento collettivo di taluni servizi di navigazione aerea in Islanda
 
-258 000.00
+Servizi meteorologici a Keflavik (in corone islandesi)
+Voce
 
-258 000.00
+Valore iniziale convenuto a fine d’ammortamento
 
-(5)
+(1)
+
+Edifici e annessi
+Alberi d’antenne
+e contrappesi
+3. Macchine e attrezzi
+4. Serbatoi
+5. Attrezzatura per
+telecomunicazioni
+6. Cavi blindati Cavi ordinari
+7. Attrezzatura meteorologica
+8. Veicoli
+9. Imbarcazioni
+10. Materiale d’ufficio
+e d’abitazione
+
+Ammortamenti e assicurazioni ricevuti al 31 dic. 1956,
+dedotti i reinvestimenti per
+rinnovamenti
 
 Valore residuo convenuto
 al 1o gen. 1957
 
-1er janv. 1957
+Data d’inizio
+dell’ammortamento
+
+(4)
+
+(5)
 
 (6)
 
-Data d’inizio
-dell’am mortamento
+25 000.00
 
-Allegato II
+25 000.00
+
+1° gen. 1957
+
+25 000.00
+
+25 000.00
+
+Edifici e annessi
+
+Attrezzature
+
+(2)
+
+(3)
+
+1.
+2.
+
+Totale
+
+17
 
 0.748.132.63
+
+Aviazione
+
+Servizi meteorologici a Reykjavik (in corone islandesi)
+Voce
+
+Valore iniziale convenuto a fine d’ammortamento
+
+(1)
+
+Edifici e annessi
+Alberi d’antenne
+e contrappesi
+3. Macchine e attrezzi
+4. Serbatoi
+5. Attrezzatura per
+telecomunicazioni
+6. Cavi blindati Cavi ordinari
+7. Attrezzatura meteorologica
+8. Veicoli
+9. Imbarcazioni
+10. Materiale d’ufficio
+e d’abitazione
+
+Ammortamenti e assicurazioni ricevuti al 31 dic. 1956,
+dedotti i reinvestimenti per
+rinnovamenti
+
+Valore residuo convenuto
+al 1o gen. 1957
+
+Data d’inizio
+dell’ammortamento
+
+(4)
+
+(5)
+
+(6)
+
+30 000.00
+
+30 000.00
+
+1° gen. 1957
+
+30 000.00
+
+30 000.00
+
+Edifici e annessi
+
+Attrezzature
+
+(2)
+
+(3)
+
+1.
+2.
+
+Totale
 
 18
 
-8.
-9.
-10.
+0.748.132.63
+Finanziamento collettivo di taluni servizi di navigazione aerea in Islanda
 
-7.
+Servizi di telecomunicazioni – Centrale di ricezione a Gufunes (in corone islandesi)
+Voce
 
-6.
+Valore iniziale convenuto a fine d’ammortamento
+Edifici e annessi
 
-3.
-4.
-5.
+Attrezzature
+
+(1)
+
+(2)
+
+(3)
 
 1.
 2.
 
-(1)
-
-Voce
-
-Totale
+400 000.00
 
 Edifici e annessi
 Alberi d’antenne
 e contrappesi
-Macchine e attrezzi
-Serbatoi
-Attrezzatura per
+3. Macchine e attrezzi
+4. Serbatoi
+5. Attrezzatura per
 telecomunicazioni
-Cavi blindati
-Cavi ordinari
-Attrezzatura
-meteorologica
-Veicoli
-Imbarcazioni
-Materiale d’ufficio
+6. Cavi blindati Cavi ordinari
+7. Attrezzatura meteorologica
+8. Veicoli
+9. Imbarcazioni
+10. Materiale d’ufficio
 e d’abitazione
-
-(2)
-
-Edifici e annessi
-
-25 000.00
-
-25 000.00
-
-(3)
-
-Attrezzature
-
-Valore iniziale convenuto a fine d’ammortamento
-
-Servizi meteorologici a Keflavik (in corone islandesi)
-
-Aviazione
-
-(4)
-
-Ammortamenti e
-assicurazioni ricevuti al
-31 dic. 1956, dedotti i
-reinve-stimenti per
-rinnovamenti
-
-25 000.00
-
-25 000.00
-
-(5)
-
-Valore residuo convenuto
-al 1o gen. 1957
-
-1° gen. 1957
-
-(6)
-
-Data d’inizio
-dell’am mortamento
-
-0.748.132.63
+Totale
 
 19
 
-8.
-9.
-10.
-
-7.
-
-6.
-
-3.
-4.
-5.
-
-1.
-2.
-
-(1)
-
-Voce
-
-Totale
-
-Edifici e annessi
-Alberi d’antenne
-e contrappesi
-Macchine e attrezzi
-Serbatoi
-Attrezzatura per
-telecomunicazioni
-Cavi blindati
-Cavi ordinari
-Attrezzatura
-meteorologica
-Veicoli
-Imbarcazioni
-Materiale d’ufficio
-e d’abitazione
-
-(2)
-
-Edifici e annessi
-
-30 000.00
-
-30 000.00
-
-(3)
-
-Attrezzature
-
-Valore iniziale convenuto a fine d’ammortamento
-
-Servizi meteorologici a Reykjavik (in corone islandesi)
-
-Finanziamento collettivo di taluni servizi di navigazione aerea in Islanda
-
-(4)
-
-Ammortamenti e
-assicurazioni ricevuti al
-31 dic. 1956, dedotti i
-reinve-stimenti per
+Ammortamenti e assicurazioni ricevuti al 31 dic. 1956,
+dedotti i reinvestimenti per
 rinnovamenti
-
-30 000.00
-
-30 000.00
-
-(5)
 
 Valore residuo convenuto
 al 1o gen. 1957
 
-1° gen. 1957
-
-(6)
-
 Data d’inizio
-dell’am mortamento
-
-0.748.132.63
-
-20
-
-8.
-9.
-10.
-
-7.
-
-6.
-
-3.
-4.
-5.
-
-Totale
-
-400 000.00
-
-400 000.00
-
-1.
-2.
-
-Edifici e annessi
-Alberi d’antenne
-e contrappesi
-Macchine e attrezzi
-Serbatoi
-Attrezzatura per
-telecomunicazioni
-Cavi blindati
-Cavi ordinari
-Attrezzatura
-meteorologica
-Veicoli
-Imbarcazioni
-Materiale d’ufficio
-e d’abitazione
-
-(2)
-
-Edifici e annessi
-
-1 079 500.00
-
-749 500.00
-
-330 000.00
-
-(3)
-
-Attrezzature
-
-Valore iniziale convenuto a fine d’ammortamento
-
-(1)
-
-Voce
-
-368 470.00
-
-296 470.00
-
-72 000.00
+dell’ammortamento
 
 (4)
 
-Ammortamenti e
-assicurazioni ricevuti al
-31 dic. 1956, dedotti i
-reinve-stimenti per
-rinnovamenti
+(5)
 
-Servizi di telecomunicazioni – Centrale di ricezione a Gufunes (in corone islandesi)
+(6)
 
-Aviazione
-
-1 111 030.00
-
-453 030.00
+72 000.00
 
 328 000.00
 330 000.00
 
-(5)
+749 500.00
+
+296 470.00
+
+453 030.00
+
+1 079 500.00
+
+368 470.00
+
+1 111 030.00
+
+330 000.00
+
+400 000.00
+
+1° gen. 1957
+
+0.748.132.63
+
+Aviazione
+
+Servizi di telecomunicazioni – Centrale di emissione a Rjupnahaed (compreso Grindavik) (in corone islandesi)
+Voce
+
+Valore iniziale convenuto a fine d’ammortamento
+Edifici e annessi
+
+Attrezzature
+
+(1)
+
+(2)
+
+(3)
+
+1.
+2.
+
+4 392 341.00
+
+Edifici e annessi
+Alberi d’antenne
+e contrappesi
+3. Macchine e attrezzi
+4. Serbatoi
+5. Attrezzatura per
+telecomunicazioni
+6. Cavi blindati Cavi ordinari
+7. Attrezzatura meteorologica
+8. Veicoli
+9. Imbarcazioni
+10. Materiale d’ufficio
+e d’abitazione
+Totale
+
+Ammortamenti e assicurazioni ricevuti al 31 dic. 1956,
+dedotti i reinvestimenti per
+rinnovamenti
 
 Valore residuo convenuto
 al 1o gen. 1957
 
-1° gen. 1957
-
-(6)
-
 Data d’inizio
-dell’am mortamento
-
-0.748.132.63
-
-Totale
-
-4 392 341.00
-
-4 503 600.00
-
-3 933 600.00
-
-570 000.00
-
-(3)
-
-Attrezzature
-
-2 536 399.00
-
-1 640 340.00
-
-896 059.00
+dell’ammortamento
 
 (4)
 
-Ammortamenti e
-assicurazioni ricevuti al
-31 dic. 1956, dedotti i
-reinve-stimenti per
-rinnovamenti
+(5)
 
-21
+(6)
+
+896 059.00
+
+3 496 282.00
+570 000.00
+
+1° gen. 1957
+1° gen. 1957
+
+3 933 600.00
+
+1 640 340.00
+
+2 293 260.00
+
+1° gen. 1957
+
+4 503 600.00
+
+2 536 399.00
+
+6 359 542.00
+
+570 000.00
+
+4 392 341.00
 
 Nota
 (a) Quota speciali d’ammortamento e d’interesse, v. allegato III, sezione II, parti C 2, 1 e C 3.
 
-8.
-9.
-10.
+20
 
-7.
+0.748.132.63
+Finanziamento collettivo di taluni servizi di navigazione aerea in Islanda
 
-6.
+Aiuti radio alla navigazione – Servizio Loran a Vik (in corone islandesi)
+Voce
 
-3.
-4.
-5.
+Valore iniziale convenuto a fine d’ammortamento
+Edifici e annessi
 
-4 392 341.00
+Attrezzature
+
+(1)
+
+(2)
+
+(3)
 
 1.
 2.
 
+475 000.00
+
 Edifici e annessi
 Alberi d’antenne
 e contrappesi
-Macchine e attrezzi
-Serbatoi
-Attrezzatura per
+3. Macchine e attrezzi
+4. Serbatoi
+5. Attrezzatura per
 telecomunicazioni
-Cavi blindati
-Cavi ordinari
-Attrezzatura
-meteorologica
-Veicoli
-Imbarcazioni
-Materiale d’ufficio
+6. Cavi blindati Cavi ordinari
+7. Attrezzatura meteorologica
+8. Veicoli
+9. Imbarcazioni
+10. Materiale d’ufficio
 e d’abitazione
+Totale
 
-(2)
+21
 
-Edifici e annessi
+4 392 341.00
 
-Valore iniziale convenuto a fine d’ammortamento
-
-(1)
-
-Voce
-
-6 359 542.00
-
-2 293 260.00
-
-570 000.00
-
-3 496 282.00
-
-(5)
+Ammortamenti e assicurazioni ricevuti al 31 dic. 1956,
+dedotti i reinvestimenti per
+rinnovamenti
 
 Valore residuo convenuto
 al 1o gen. 1957
 
-Servizi di telecomunicazioni – Centrale di emissione a Rjupnahaed (compreso Grindavik) (in corone islandesi)
+Data d’inizio
+dell’ammortamento
 
-Finanziamento collettivo di taluni servizi di navigazione aerea in Islanda
+(4)
 
-1° gen. 1957
-
-1° gen. 1957
-1° gen. 1957
+(5)
 
 (6)
 
-Data d’inizio
-dell’am mortamento
-
-0.748.132.63
-
-22
-
-8.
-9.
-10.
-
-7.
-
-6.
-
-3.
-4.
-5.
-
-Totale
-
-4 392 341.00
-
 475 000.00
 
-1.
-2.
+72 000.00
 
-Edifici e annessi
-Alberi d’antenne
-e contrappesi
-Macchine e attrezzi
-Serbatoi
-Attrezzatura per
-telecomunicazioni
-Cavi blindati
-Cavi ordinari
-Attrezzatura
-meteorologica
-Veicoli
-Imbarcazioni
-Materiale d’ufficio
-e d’abitazione
+72 000.00
 
-(2)
+16 000.00
 
-Edifici e annessi
+16 000.00
+
+100 000.00
+
+100 000.00
 
 475 000.00
 
 188 000.00
 
-100 000.00
-
-16 000.00
-
-16 000.00
-
-100 000.00
-
-72 000.00
-
-475 000.00
-
-(4)
-
-Ammortamenti e
-assicurazioni ricevuti al
-31 dic. 1956, dedotti i
-reinve-stimenti per
-rinnovamenti
-
-72 000.00
-
-(3)
-
-Attrezzature
-
-Valore iniziale convenuto a fine d’ammortamento
-
-(1)
-
-Voce
-
-Aiuti radio alla navigazione – Servizio Loran a Vik (in corone islandesi)
-
-Aviazione
-
 663 000.00
 
-(5)
-
-Valore residuo convenuto
-al 1o gen. 1957
-
-(6)
-
-Data d’inizio
-dell’am mortamento
-
 0.748.132.63
 
-0.748.132.63
-
-Finanziamento collettivo di taluni servizi di navigazione aerea
-in Islanda
+Aviazione
 
 Allegato III19
 
@@ -1431,16 +1283,27 @@ anno successivo, dovesse subire l’uso dei Servizi per scopi commerciali da par
 Governo dell’Islanda.
 4. Il personale ordinario iscritto a conto dei Servizi non deve superare i seguenti
 effettivi:
+I.
+
+II.
+
+III.
+
+IV.
+
+19
+20
+
+22
+
 tecnici
 
 altri
 
 totale
 
-I.
-
-Servizi di controllo della circolazione
-aerea
+Servizi di controllo della
+circolazione aerea
 Reykjavik
 
 15
@@ -1448,8 +1311,6 @@ Reykjavik
 0
 
 15
-
-II.
 
 Servizi meteorologici
 Keflavik
@@ -1464,7 +1325,7 @@ Reykjavik
 23
 16
 
-III. Servizi di telecomunicazioni
+Servizi di telecomunicazioni
 aeronautiche e meteorologiche
 Reykjavik
 Gufunes
@@ -1478,13 +1339,10 @@ personale incluso in I-I e I-II, qui sopra
 0
 13
 
-IV. Aiuti radio alla navigazione
+Aiuti radio alla navigazione
 Vik
 
 10
-
-19
-20
 
 0
 
@@ -1495,11 +1353,9 @@ vigore per la Svizzera il 17 nov. 1989 (RU 2005 2075 2063; FF 1984 III 929).
 Più gli osservatori temporanei necessari alle stazioni d’osservazioni sinottiche altre che
 Reykjavik e Keflavik.
 
-23
+Finanziamento collettivo di taluni servizi di navigazione aerea in Islanda
 
 0.748.132.63
-
-Aviazione
 
 5. Per quanto concerne talune spese indicate qui sotto che non possono essere
 direttamente distinte dal costo dei servizi propri del Governo dell’Islanda, questo
@@ -1538,16 +1394,16 @@ Comprendente, ove occorra: carburanti, viveri, radiosonde, palloni, idrogeno, ec
 Comprendenti, ove occorra: energia elettrica, tasse per comunicazioni commerciali,
 riscaldamento, illuminazione, pulizia, materiale di cancelleria e forniture diverse,
 pigioni, ecc.
-4. Trasporti
-Comprendenti, ove occorra: trasporto del personale e di merci, spese d’esercizio dei
-veicoli usati per questo trasporto, ecc.
-24
 
-Finanziamento collettivo di taluni servizi di navigazione aerea
-in Islanda
+23
 
 0.748.132.63
 
+Aviazione
+
+4. Trasporti
+Comprendenti, ove occorra: trasporto del personale e di merci, spese d’esercizio dei
+veicoli usati per questo trasporto, ecc.
 5. Altre spese diverse d’esercizio necessarie
 Parte B
 
@@ -1583,38 +1439,48 @@ salvo che il rinnovamento di questi edifici o di queste attrezzature sia effettu
 mediante fondi previsti per l’ammortamento; in tal caso, l’ammortamento può essere
 computato fino a quando gli edifici o le attrezzature rinnovati siano parimente
 ammortati:
+
+24
+
+Finanziamento collettivo di taluni servizi di navigazione aerea in Islanda
+
 2.1 edifici e annessi a Rjupnahaed:
-
-£6 943 nel 1957,
-£7 714 (1958, 1959 e 1960,
-£8 486 (1961),
-£8 871 (1962),
-£9 257 (1963),
-£10 029 (1964 e 1965);
-
-25
 
 0.748.132.63
 
-Aviazione
+£ 6 943 nel 1957,
+£ 7 714 (1958, 1959 e 1960,
+£ 8 486 (1961),
+£ 8 871 (1962),
+£ 9 257 (1963),
+£10 029 (1964 e 1965);
 
 2.2 edifici e annessi a
+
 quota
+
 Gufunes
+
 2%
+
 Vik
+
 2%
-l’anno del valore indicato come base dell’ammortamento nell’allegato
-II;
-2.3 attrezzature, secondo la quota annua del 10 per cento del valore specificato come base d’ammortamento nell’allegato II, eccettuate le attrezzature seguenti per le quali vale la quota indicata in corrispondenza:
+
+l’anno del valore indicato come base dell’ammortamento nell’allegato II;
+2.3 attrezzature, secondo la quota annua del 10 per cento del valore specificato
+come base d’ammortamento nell’allegato II, eccettuate le attrezzature seguenti per le quali vale la quota indicata in corrispondenza:
+quota
 materiale d’ufficio e d’abitazione
+
+5%
+
 cavi blindati
+
+5%
+
 veicoli
 
-quota
-
-5%
-5%
 20 %
 
 3. L’interesse sul capitale investito negli edifici e annessi a Rjupnahaed sarà di
@@ -1639,21 +1505,18 @@ traversate effettuate nel 1981 il novantacinque per cento dei costi preventivati
 approvati, espressi in dollari degli Stati Uniti, imputabili all’aviazione civile nel
 1983 (definiti nel paragrafo 6 qui di seguito), maggiorati di una rettificazione a titolo
 dei disavanzi di copertura o diminuiti di una rettificazione a titolo delle eccedenze di
+25
+
+0.748.132.63
+
+Aviazione
+
 copertura nel 1981 (calcolati conformemente alle disposizioni dei paragrafi 3–5 qui
 di seguito); la somma è arrotondata al più vicino dollaro degli Stati Uniti.
 2. Allorché le date di cui sopra sono state modificate come si conviene, le disposizioni del paragrafo 1 qui sopra regolano il calcolo della tassa per l’uso riscossa per
 ogni traversata di aeromobile civile effettuata durante l’anno civile 1984 e gli anni
 seguenti.
-3. L’eccedenza o il disavanzo di copertura di cui al paragrafo 1 qui sopra corrisponde alla differenza tra la somma che può essere riscossa per un anno qualsiasi (para-
-
-26
-
-Finanziamento collettivo di taluni servizi di navigazione aerea
-in Islanda
-
-0.748.132.63
-
-grafo 4 qui di seguito) ed il totale delle somme fatturate agli utenti per questo stesso
+3. L’eccedenza o il disavanzo di copertura di cui al paragrafo 1 qui sopra corrisponde alla differenza tra la somma che può essere riscossa per un anno qualsiasi (paragrafo 4 qui di seguito) ed il totale delle somme fatturate agli utenti per questo stesso
 anno (paragrafo 5 qui di seguito).
 4. La somma che può essere riscossa nel 1981 (per il calcolo della tassa per l’uso
 del 1983) equivale all’ottanta per cento del novantacinque per cento delle spese
@@ -1672,6 +1535,9 @@ degli Stati Uniti ai corsi di cambio convenuti per il 1981. Per gli anni success
 somme fatturate agli utenti sono calcolate nello stesso modo, con i cambiamenti di
 data che si impongono.
 6. Per il calcolo delle tasse per l’uso, sono imputabili all’aviazione civile internazionale le seguenti percentuali dei costi finanziati collettivamente (ossia il novantacinque per cento del totale dei costi):
+
+26
+
 a)
 
 100 per cento dei costi dei servizi della circolazione aerea;
@@ -1691,6 +1557,10 @@ d)
 100 per cento dei costi dei servizi di telecomunicazioni aeronautiche e via
 cavo (MET/COM escluse).»
 
+Finanziamento collettivo di taluni servizi di navigazione aerea in Islanda
+
+0.748.132.63
+
 Sezione IV
 Rapporti sulle spese reali
 Lo stato delle spese reali attenenti ai servizi di cui al paragrafo 2 dell’articolo VIII
@@ -1700,24 +1570,17 @@ medio del mercato fornito dalla Banca centrale islandese il primo giorno del mes
 considerato. Tali conversioni figurano nella verificazione di cui al paragrafo 2
 dell’articolo VIII.
 
-27
-
-0.748.132.63
-
-Aviazione
-
-Campo d’applicazione dell’accordo emendato dal protocollo
-il 5 aprile 2005
+Campo d’applicazione il 23 ottobre 200921
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Australiaa
 Belgioa
 Canadaa
 Cubaa
 Danimarcaa
+Egitto
 Finlandiaa
 Franciaa
 Germaniaa
@@ -1729,19 +1592,20 @@ Italiaa
 Kuwait
 Norvegiaa
 Paesi Bassia
+Pakistan
 Regno Unitoa
 Russia
 Singapore
-Slovacchia
+Spagna
 Stati Unitia
 Sveziaa
 Svizzeraa
 
-5 marzo
 15 aprile
 18 gennaio
 1° ottobre
 18 dicembre
+6 aprile
 28 dicembre
 20 novembre
 15 ottobre
@@ -1753,25 +1617,26 @@ Svizzeraa
 7 aprile
 10 maggio
 6 giugno
+2 agosto
 18 ottobre
 31 agosto
 27 maggio
-20 marzo
+14 marzo
 8 febbraio
 10 maggio
 16 maggio
 
 a
 
-28
+21
 
 Entrata in vigore
 
-1959 A
 1970
 1957
 1970 A
 1957
+1994 A
 1972 A
 1962
 1957
@@ -1783,19 +1648,20 @@ Entrata in vigore
 1987 A
 1957
 1958
+2005 A
 1957
 1988 A
 2004 A
-1995 S
+1985 A
 1957
 1957
 1958
 
-5 marzo
 15 aprile
 6 giugno
 1° ottobre
 6 giugno
+1° gennaio
 28 dicembre
 20 novembre
 6 giugno
@@ -1807,19 +1673,20 @@ Entrata in vigore
 17 novembre
 6 giugno
 6 giugno
+2 agosto
 6 giugno
 17 novembre
 1° gennaio
-1° gennaio
+17 novembre
 6 giugno
 6 giugno
 6 giugno
 
-1959
 1970
 1958
 1970
 1958
+1995
 1972
 1962
 1958
@@ -1831,13 +1698,25 @@ Entrata in vigore
 1989
 1958
 1958
+2005
 1958
 1989
 2005
-1993
+1989
 1958
 1958
 1958
 
-L’acc. emendato da questo protocollo è entrato in vigore per questo Stato partecipante il
-17 nov. 1989.
+L’Acc. emendato da questo Prot. è entrato in vigore per questo Stato partecipante
+il 17 nov. 1989.
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+27
+
+0.748.132.63
+
+28
+
+Aviazione
