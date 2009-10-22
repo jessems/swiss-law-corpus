@@ -4,8 +4,8 @@ sr: "0.748.132.63"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/560_584_584"
 title: "Abkommen vom 25. September 1956 über die gemeinsame Finanzierung gewisser Dienste der Flugsicherung in Island (mit Anhängen)"
 lang: "de"
-version: "1989-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/560_584_584/19891117/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-560_584_584-19891117-de-pdf-a.pdf"
+version: "2009-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/560_584_584/20091023/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-560_584_584-20091023-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,14 +20,14 @@ Abgeschlossen in Genf am 25. September 1956
 Von der Bundesversammlung genehmigt am 20. März 19582
 In Kraft getreten für die Schweiz am 6. Juni 1958
 
-(Stand am 10. Mai 2005)
+(Stand am 23. Oktober 2009)
 
 Die Regierungen Belgiens, der Bundesrepublik Deutschland, Dänemarks, Frankreichs, des Vereinigten Königreichs von Grossbritannien und Nordirland, Islands,
 Israels, Italiens, Kanadas, der Niederlande, Norwegens, Schwedens, der Schweiz
 und der Vereinigten Staaten von Nordamerika, alle Mitglieder der Internationalen
 Zivilluftfahrtorganisation, mit dem Wunsche, gemäss den Bestimmungen des Kapitels XV des Abkommens über die internationale Zivilluftfahrt3 ein Abkommen über
-die gemeinsame Finanzierung gewisser Dienste der Flugsicherung, welche durch die
-Regierung von Island versehen werden, abzuschliessen,
+die gemeinsame Finanzierung gewisser Dienste der Flugsicherung, welche durch
+die Regierung von Island versehen werden, abzuschliessen,
 haben folgendes vereinbart:
 Art. I
 Für die Zwecke dieses Abkommens bezeichnet
@@ -99,8 +99,8 @@ oder in Anwendung der Bestimmungen des Artikels VI erhöhen.
 2
 
 Fassung gemäss Art. 1 des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2075
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2075 2063; BBl 1984 III 939).
 
 Gemeinsame Finanzierung gewisser Dienste der Flugsicherung
 in Island
@@ -126,8 +126,8 @@ Art. VII6
 Dienste, welche nach Artikel VIII festgesetzt sind, im Verhältnis der für die Luftfahrt erwachsenden Vorteile, die jede vertragsschliessende Regierung aus den Diensten zieht, aufzuteilen. Dieses Verhältnis wird für jede vertragsschliessende Regierung und für jedes Kalenderjahr nach der ’Anzahl der vollständigen Überquerungen
 bestimmt, welche im Laufe des betreffenden Jahres durch ihre Zivilluftfahrzeuge auf
 den Flugwegen ausgeführt werden, die Europa und Nordamerika verbinden und die
-zum Teil nördlich des 45. nördlichen Breitengrades zwischen dem 15. und dem 50.
-westlichen Längengrad verlaufen. Hinzu kommt:
+zum Teil nördlich des 45. nördlichen Breitengrades zwischen dem 15. und dem
+50. westlichen Längengrad verlaufen. Hinzu kommt:
 
 5
 
@@ -136,8 +136,7 @@ westlichen Längengrad verlaufen. Hinzu kommt:
 a)
 
 Ein Flug ausschliesslich zwischen Grönland und Kanada, Grönland und den
-Vereinigten Staaten von Amerika, Grönland und Island oder Island und
-Europa entspricht einer Drittelsüberquerung;
+Vereinigten Staaten von Amerika, Grönland und Island oder Island und Europa entspricht einer Drittelsüberquerung;
 
 b)
 
@@ -150,11 +149,11 @@ Ein Flug, der in Europa und Island beginnt oder endet, welcher die Küste
 Nordamerikas nicht überfliegt, jedoch den 30. westlichen Längengrad nördlich des 45. nördlichen Breitengrades überfliegt, entspricht einer Drittelsüberquerung.
 
 Verweis gemäss Art. 2 des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2075
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2075 2063; BBl 1984 III 939).
 Fassung gemäss Art. 3 des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2075
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2075 2063; BBl 1984 III 939).
 
 3
 
@@ -200,8 +199,6 @@ Absätze 3–6 dieses Artikels.
 Ziele dieses Artikels zu erreichen und zwar für jede Zeitspanne, für welche bei der
 Aufhebung des genannten Abkommens die Zahlungen nicht in Übereinstimmung
 mit den Absätzen 3–6 berichtigt worden sind.
-9. Spätestens am 1. Mai jedes Jahres übergibt jede vertragsschliessende Regierung
-dem Generalsekretär in der von ihm vorgeschriebenen Form vollständige Angaben
 
 4
 
@@ -210,25 +207,24 @@ in Island
 
 0.748.132.63
 
+9. Spätestens am 1. Mai jedes Jahres übergibt jede vertragsschliessende Regierung
+dem Generalsekretär in der von ihm vorgeschriebenen Form vollständige Angaben
 über die im Laufe des vorangegangenen Kalenderjahres durchgeführten Überquerungen, auf welche dieser Artikel angewendet wird.
-10. Die vertragsschliessenden Regierungen können vereinbaren, dass die im
-Absatz 9 dieses Artikels erwähnten Angaben dem Generalsekretär in ihrem Namen
+10. Die vertragsschliessenden Regierungen können vereinbaren, dass die im Absatz 9 dieses Artikels erwähnten Angaben dem Generalsekretär in ihrem Namen
 durch eine andere Regierung übergeben werden.
 Art. VIII
 1. Die Regierung Islands unterbreitet dem Generalsekretär spätestens bis zum
 15. September jedes Jahres Schätzungen der Kosten für die Dienste im folgenden
 Kalenderjahr, ausgedrückt in US-Dollars. Die Schätzungen erfolgen nach Artikel III
 und den Anhängen II und III dieses Abkommens.7
-2. Die Regierung Islands übergibt dem Generalsekretär innerhalb von sechs Monaten, welche dem Ende jedes Kalenderjahres folgen, eine Aufstellung der tatsächlichen Kosten der Dienste für das in Frage stehende Jahr. Der Generalsekretär
-unterwirft diese Aufstellung einer Rechnungsprüfung oder anderen Nachprüfung,
+2. Die Regierung Islands übergibt dem Generalsekretär innerhalb von sechs Monaten, welche dem Ende jedes Kalenderjahres folgen, eine Aufstellung der tatsächlichen Kosten der Dienste für das in Frage stehende Jahr. Der Generalsekretär unterwirft diese Aufstellung einer Rechnungsprüfung oder anderen Nachprüfung,
 welche er als notwendig erachtet und erstattet der Regierung Islands über diese
 Nachprüfung Bericht.
 3. Die Regierung Islands liefert dem Generalsekretär alle ergänzenden Auskünfte,
 deren der Generalsekretär über die Schätzung der Kosten oder über die Aufstellung
 der tatsächlichen Kosten bedarf, sowie alle Auskünfte, welche sie über die Benützung der Dienste durch die Luftfahrzeuge jedwelcher Staatszugehörigkeit geben
 kann.
-4. Die Aufstellung der tatsächlichen Kosten für jedes Jahr wird dem Rat zur
-Genehmigung unterbreitet.8
+4. Die Aufstellung der tatsächlichen Kosten für jedes Jahr wird dem Rat zur Genehmigung unterbreitet.8
 5. Die Aufstellung der tatsächlichen Kosten, welche durch den Rat gemäss den
 Bestimmungen des Absatzes 4 dieses Artikels genehmigt worden ist, wird den
 vertragsschliessenden Regierungen mitgeteilt.
@@ -236,20 +232,17 @@ Art. IX
 1. Fünfundneunzig Prozent der durch den Rat genehmigten tatsächlichen Kosten für
 die Ingangsetzung, den Betrieb und den Unterhalt der Dienste werden der Regierung
 Islands zurückerstattet.
-2. Nachdem sich der Rat vergewissert hat, dass die durch die Regierung Islands
-nach Artikel VIII Absatz 1 unterbreiteten Schätzungen m Übereinstimmung mit
-Artikel III und den Anhängen II und III dieses Abkommens erfolgt sind, ermächtigt
-er den Generalsekretär, der genannten Regierung für jedes Vierteljahr, spätestens am
+
 7
 
 8
 
 Fassung gemäss Art. 4 Bst. a des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2075
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2075 2063; BBl 1984 III 939).
 Fassung gemäss Art. 4 Bst. b des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2075
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2075 2063; BBl 1984 III 939).
 
 5
 
@@ -257,14 +250,19 @@ Fassung gemäss Art. 4 Bst. b des Prot. vom 3. Nov. 1982, von der BVers genehmig
 
 Luftfahrt
 
+2. Nachdem sich der Rat vergewissert hat, dass die durch die Regierung Islands
+nach Artikel VIII Absatz 1 unterbreiteten Schätzungen m Übereinstimmung mit
+Artikel III und den Anhängen II und III dieses Abkommens erfolgt sind, ermächtigt
+er den Generalsekretär, der genannten Regierung für jedes Vierteljahr, spätestens am
 ersten Tag des zweiten Monats eines Vierteljahres Zahlungen zu leisten. Diese
 Zahlungen beruhen auf den obgenannten Schätzungen und sind Vorschüsse, die
 unter dem Vorbehalt der in Absatz 3 dieses Artikels vorgesehenen Berichtigungen
 geleistet werden. Der Gesamtbetrag dieser Zahlungen darf in keinem Jahr die nach
 Artikel V festgesetzte Grenze überschreiten. Vom 1. Januar 1983 an betrachtet die
-Regierung Islands alle Reineinnahmen aus den von den Haltern ziviler Luftfahrzeuge im Rahmen des durch den Artikel XIV eingeführten Systems erhobenen Benutzungsgebühren, welche dieser in jedem Kalenderjahr überwiesen werden, als Teil
-der Vorschüsse für das betreffende Jahr.9
-3. Nachdem der Rat die Aufstellung der tatsächlichen Kosten ...10 genehmigt hat,
+Regierung Islands alle Reineinnahmen aus den von den Haltern ziviler Luftfahrzeuge im Rahmen des durch den Artikel XIV eingeführten Systems erhobenen
+Benutzungsgebühren, welche dieser in jedem Kalenderjahr überwiesen werden, als
+Teil der Vorschüsse für das betreffende Jahr.9
+3. Nachdem der Rat die Aufstellung der tatsächlichen Kosten …10 genehmigt hat,
 berichtigt der Generalsekretär die nun folgenden vierteljährlichen Zahlungen an die
 Regierung Islands in der Weise, dass er den Unterschied zwischen den gemäss dem
 Wortlaut des Absatzes 2 dieses Artikels für ein Jahr getätigten Zahlungen und den
@@ -284,7 +282,6 @@ zur Deckung der ausserordentlichen Auslagen der Organisation, welche aus diesem
 Abkommen herrühren, verwendet. Genügen diese Zinsen zur Deckung der genannten ausserordentlichen Auslagen nicht, dann wird der Unterschied als ein weiterer
 Teil der tatsächlichen Kosten für die Dienste betrachtet und mit den Zahlungen der
 vertragsschliessenden Regierungen an die Organisation zurückvergütet.
-
 9
 
 10
@@ -292,8 +289,8 @@ vertragsschliessenden Regierungen an die Organisation zurückvergütet.
 6
 
 Fassung gemäss Art. 5 Bst. a des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2075
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2075 2063; BBl 1984 III 939).
 Worte aufgehoben durch Art. 5 Bst. b des Prot. vom 3. Nov. 1982, von der BVers
 genehmigt am 4. Juni 1985 und mit Wirkung für die Schweiz seit 17. Nov. 1989
 (AS 2005 2075 2063; BBl 1984 III 939).
@@ -316,12 +313,11 @@ US-Dollars zurückvergütet werden, entrichtet der Generalsekretär die der Regi
 Islands nach Artikel IX und XII geschuldeten Beträge in den gleichen Währungen,
 in denen die vertragsschliessenden Regierungen ihre Zahlungen an die Organisation
 geleistet haben, soweit solche Währungen verfügbar sind.
-4. ...13
+4. …13
 Art. XII
 1. Die Verpflichtung des Generalsekretärs, der Regierung Islands auf Grund dieses
 Abkommens Zahlungen zu entrichten, beschränkt sich auf die Beträge, welche die
-Organisation tatsächlich erhalten hat und welche nach dem Wortlaut dieses
-Abkommens verfügbar sind.
+Organisation tatsächlich erhalten hat und welche nach dem Wortlaut dieses Abkommens verfügbar sind.
 2. Der Generalsekretär kann aber schon vor dem Empfang von Zahlungen der
 vertragsschliessenden Regierungen und in Übereinstimmung mit dem Finanzreglement der Organisation, die der Regierung Islands geschuldeten Beträge vorstrecken,
 wenn er solche Vorauszahlungen für die Ingangsetzung eines Dienstes oder die
@@ -332,8 +328,7 @@ Art. XIII
 1. Unter Vorbehalt der Artikel V und VI Absatz 2, kann der Rat, im Einvernehmen
 mit der Regierung Islands, für den reibungslosen Betrieb der Dienste im Rahmen
 dieses Abkommens neue Kapitalaufwendungen vorsehen.
-2. Unter Vorbehalt der Artikel V und VI kann der Rat im Einvernehmen mit der
-Regierung Islands im Rahmen dieses Abkommens den im nachfolgenden Anhang I
+
 11
 
 12
@@ -341,14 +336,14 @@ Regierung Islands im Rahmen dieses Abkommens den im nachfolgenden Anhang I
 13
 
 Fassung gemäss Art. 6 Bst. a des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2075
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2075 2063; BBl 1984 III 939).
 Fassung gemäss Art. 6 Bst. b des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2075
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2075 2063; BBl 1984 III 939).
 Aufgehoben durch Art. 6 Bst. c des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und mit Wirkung für die Schweiz seit 17. Nov. 1989 (AS 2005 2075 2063;
-BBl 1984 III 939).
+4. Juni 1985 und mit Wirkung für die Schweiz seit 17. Nov. 1989
+(AS 2005 2075 2063; BBl 1984 III 939).
 
 7
 
@@ -356,6 +351,8 @@ BBl 1984 III 939).
 
 Luftfahrt
 
+2. Unter Vorbehalt der Artikel V und VI kann der Rat im Einvernehmen mit der
+Regierung Islands im Rahmen dieses Abkommens den im nachfolgenden Anhang I
 aufgeführten Diensten neue hinzufügen sowie neue Kapitalaufwendungen für diese
 Dienste vorsehen, wenn eine der folgenden Bestimmungen erfüllt ist:
 a)
@@ -400,11 +397,11 @@ die Benutzung eines Dienstes durch nichtisländische Staatsangehörige.
 8
 
 Fassung gemäss Art. 7 des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2075
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2075 2063; BBl 1984 III 939).
 Fassung gemäss Art. 8 des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2075
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2075 2063; BBl 1984 III 939).
 
 Gemeinsame Finanzierung gewisser Dienste der Flugsicherung
 in Island
@@ -426,10 +423,7 @@ Artikel XVII
 Der Rat ruft eine allgemeine Versammlung der beteiligten Regierungen ein:
 a.
 
-entweder auf Verlangen von zwei oder mehreren vertragsschliessenden
-Regierungen, oder auf das Verlangen der Regierung von Island, oder auf
-Verlangen irgendeiner der vertragsschliessenden Regierungen, wenn im Verlaufe der vorausgegangenen fünf Jahre keine Versammlung stattgefunden
-hat;
+entweder auf Verlangen von zwei oder mehreren vertragsschliessenden Regierungen, oder auf das Verlangen der Regierung von Island, oder auf Verlangen irgendeiner der vertragsschliessenden Regierungen, wenn im Verlaufe der vorausgegangenen fünf Jahre keine Versammlung stattgefunden hat;
 
 b.
 
@@ -439,18 +433,18 @@ vorgenommen werden kann;
 
 c.
 
-wenn der Rat dafür hält, dass eine solche Versammlung aus irgendeinem
-andern Grund notwendig ist.
+wenn der Rat dafür hält, dass eine solche Versammlung aus irgendeinem andern Grund notwendig ist.
 
 Art. XVIII
-Jede Meinungsverschiedenheit über die Auslegung oder Anwendung dieses
-Abkommens oder seiner Anhänge, welche nicht auf dem Verhandlungswege beigelegt werden kann, wird auf Verlangen einer der vertragsschliessenden, an der Meinungsverschiedenheit beteiligten Regierungen, zur Ausarbeitung von Empfehlungen
-dem Rate unterbreitet.
+Jede Meinungsverschiedenheit über die Auslegung oder Anwendung dieses Abkommens oder seiner Anhänge, welche nicht auf dem Verhandlungswege beigelegt
+werden kann, wird auf Verlangen einer der vertragsschliessenden, an der Meinungsverschiedenheit beteiligten Regierungen, zur Ausarbeitung von Empfehlungen dem
+Rate unterbreitet.
 Art. XIX
 1. Dieses Abkommen bleibt für die in seiner Präambel genannten Regierungen bis
 zum 1. Dezember 1956 zur Unterzeichnung offen.
 2. Dieses Abkommen unterliegt der Annahme durch die unterzeichneten Regierungen. Die Annahmeurkunden müssen sobald als möglich beim Generalsekretär hinterlegt werden, welcher alle unterzeichneten oder beigetretenen Regierungen über den
 Zeitpunkt der Hinterlegung jeder dieser Urkunden unterrichtet.
+
 9
 
 0.748.132.63
@@ -496,8 +490,7 @@ Wenn die Regierung Islands zu irgendeinem Zeitpunkt die Dienste innerhalb
 der in Artikel V genannten Gesamtkosten nicht versehen kann, so zeigt sie
 dies dem Generalsekretär unverzüglich schriftlich an und übergibt ihm über
 die zusätzlich notwendigen Beträge eine ausführliche Schätzung. Der Generalsekretär prüft diese Schätzung, sobald sie ihm vorliegt, und setzt den über
-die genannte Grenze hinausgehenden Betrag fest, nachdem er sich, wenn
-nötig, mit der Regierung Islands beraten hat. Hierauf ersucht der Generalsekretär die vertragsschliessenden Regierungen gemäss Artikel V um ihre
+die genannte Grenze hinausgehenden Betrag fest, nachdem er sich, wenn nötig, mit der Regierung Islands beraten hat. Hierauf ersucht der Generalsekretär die vertragsschliessenden Regierungen gemäss Artikel V um ihre
 
 10
 
@@ -535,9 +528,7 @@ Art. XXIV
 Absatz 1, so überweist sie der Organisation einen Betrag, oder die Organisation kann
 auf den dieser Regierung nach dem Wortlaut dieses Abkommens geschuldeten
 Zahlungen einen Betrag zurückbehalten, welcher den angemessenen Ausgleich für
-die durch diese Regierung für ihre eigenen Zwecke erzielten Vorteile aus dem
-Erwerb von beweglichen und unbeweglichen Gütern darstellt, die auf Grund der
-Bestimmungen des vorliegenden Abkommens dieser Regierung teilweise oder ganz
+die durch diese Regierung für ihre eigenen Zwecke erzielten Vorteile aus dem Erwerb von beweglichen und unbeweglichen Gütern darstellt, die auf Grund der Bestimmungen des vorliegenden Abkommens dieser Regierung teilweise oder ganz
 vergütet worden sind.
 2. Kündigen andere vertragsschliessende Regierungen als die Regierung Islands
 dieses Abkommen, so wird der Regierung Islands ein angemessener Beitrag entrichtet, entweder durch Entnahme aus dem Reservefonds oder, wenn dieser Fonds nicht
@@ -555,8 +546,7 @@ die Zahlungen auf den Zeitpunkt der Kündigung des Abkommens fällig werden. Die
 Organisation ist berechtigt, alles bewegliche Eigentum, für welches in Ausführung
 dieses Absatzes ein Ausgleich entrichtet worden ist, zu übernehmen. Der Verzicht
 auf dieses Recht ist bei der Festsetzung des Ausgleiches in Rechnung zu stellen.
-3. Die Bestimmungen des Absatzes 2 dieses Artikels finden gleicherweise Anwendung auf jeden Teil der Dienste, welcher gemäss Artikel XIII Absatz 5 vom
-Abkommen ausgenommen ist.
+3. Die Bestimmungen des Absatzes 2 dieses Artikels finden gleicherweise Anwendung auf jeden Teil der Dienste, welcher gemäss Artikel XIII Absatz 5 vom Abkommen ausgenommen ist.
 4. Der Betrag der auf Grund der Bestimmungen dieses Artikels vorzunehmenden
 Zahlungen wird im Einvernehmen zwischen dem Rat und der Regierung Islands
 festgesetzt.
@@ -568,12 +558,8 @@ diesem Abkommen unmittelbar vor dem genannten Zeitpunkt noch beteiligt sind,
 auf Grund des Prozentsatzes ihres letzten Jahresbeitrages zurückerstattet.
 2. a.
 
-Jede Regierung, welche ihre Mitgliedschaft an diesem Abkommen in
-Anwendung von Artikel XXIII aufgelöst hat, zahlt der Organisation oder
-erhält von dieser jede Differenz zwischen dem Betrag, welchen sie der
-Organisation in Ausführung von Artikel VII bezahlt hat und dem Anteil an
-den tatsächlichen genehmigten Kosten, welcher ihr während der Beteiligung
-angerechnet wurde.
+Jede Regierung, welche ihre Mitgliedschaft an diesem Abkommen in Anwendung von Artikel XXIII aufgelöst hat, zahlt der Organisation oder erhält
+von dieser jede Differenz zwischen dem Betrag, welchen sie der Organisation in Ausführung von Artikel VII bezahlt hat und dem Anteil an den tatsächlichen genehmigten Kosten, welcher ihr während der Beteiligung angerechnet wurde.
 
 b.
 
@@ -591,8 +577,8 @@ nicht.
 12
 
 Fassung gemäss Art. 9 des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2075
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2075 2063; BBl 1984 III 939).
 
 Gemeinsame Finanzierung gewisser Dienste der Flugsicherung
 in Island
@@ -692,13 +678,15 @@ Beobachtungen
 und besondere
 Beobachtungen
 
+Höhenwetter-Beobachtungen
+
 24
+
+2
 
 Radiowind
 
 (03 und 15 GMT)
-
-2
 
 2
 
@@ -710,7 +698,6 @@ Verlegungsvorhaben der Genehmigung des Rates.
 B. Eine Hauptwetterstelle in Keflavik (6359 N. 2237 W).
 14
 
-Höhenwetter-Beobachtungen
 Radiosonde
 
 Gemeinsame Finanzierung gewisser Dienste der Flugsicherung
@@ -813,8 +800,7 @@ Ultrakurzwellenverbindungen zwischen Gufunes, der Luftverkehrskontrollstelle Rey
 Verbindungsdienste für den Fall einer Unterbrechung der Drahtverbindungen.
 
 C. Rjupnahaed
-Sendestation (einschliesslich die Ultrakurzwellen- und Kurzwellensender mit
-Bodenwellenausstrahlung in Grindavik).
+Sendestation (einschliesslich die Ultrakurzwellen- und Kurzwellensender mit Bodenwellenausstrahlung in Grindavik).
 4. Teil
 
 Radionavigationshilfen
@@ -826,60 +812,108 @@ Eine Loran-Station in Vik, bestehend aus:
 
 i)
 
-einem standardisierten Loran-Hilfssender mit Kontrollanlagen in Vik. In
-Zusammenarbeit mit einem Leitsender in Doppelausführung in Skuvanes
-(Färöer Inseln) und einem Hilfssender in Mangerstar (Hebriden) versieht
-diese Station unter Verwendung des Wertes IL5 einen durchgehenden
-Radionavigationsdienst im nordöstlichen Teil des Atlantiks. Diese Station
-muss derart ausgerüstet und unterhalten werden, dass dieser Dienst mit
-einem Minimum an Unterbrüchen, verursacht durch einen Ausfall eines seiner Elemente, durchgeführt werden kann;
+einem standardisierten Loran-Hilfssender mit Kontrollanlagen in Vik. In Zusammenarbeit mit einem Leitsender in Doppelausführung in Skuvanes (Färöer Inseln) und einem Hilfssender in Mangerstar (Hebriden) versieht diese
+Station unter Verwendung des Wertes IL5 einen durchgehenden Radionavigationsdienst im nordöstlichen Teil des Atlantiks. Diese Station muss
+derart ausgerüstet und unterhalten werden, dass dieser Dienst mit einem Minimum an Unterbrüchen, verursacht durch einen Ausfall eines seiner Elemente, durchgeführt werden kann;
 
 ii)
 
 allen Einrichtungen und für den Betrieb der Station notwendigen Verbindungen, namentlich den Funkverbindungen des festen Dienstes mit dem Leitsender in Skuvanes.
 
-18 341.79
+0.748.132.63
 
-18 341.79
-377 930.35
+Gemeinsame Finanzierung gewisser Dienste der Flugsicherung
+in Island
 
+Anhang II
+
+Inventar
+Luftverkehrskontrolldienst in Reykjavik (in isländischen Kronen)
+Inventarposten
+
+Zum Zwecke der Tilgung vereinbarter Anfangswert
+Gebäude und Zugehör
+
+(1)
+
+(2)
+
+1. Gebäude und Zugehör
+2. Antennenmaste und
+Gegengewichte
+3. Maschinen und Werkzeuge
+4. Reservoirs
+5. Nachrichtenübermittlung
+6. Gepanzerte Kabel
+Gewöhnliche Kabel
+7. Meteorologische
+Ausrüstung
+8. Fahrzeuge
+9. Büro- und Wohnmaterial
 Total
 
 17
 
-69 060.83
+Ausrüstung
+
+(3)
+
+Bis zum 31. Dez. 1956
+empfangene Tilgung und
+Versicherung abzüglich
+Wiederanlagen für
+Erneuerungen
+(4)
+
+14 653.06
+
+14 653.06
+
+17 874.67
+
+17 874.67
 
 327 060.83
 
+69 060.83
+
+18 341.79
+
+18 341.79
+
+377 930.35
+
 119 930.35
 
-17 874.67
+Vereinbarter Restwert am
+1. Januar 1957
 
-(4)
+(5)
 
-17 874.67
+258 000.00
 
-(3)
+258 000.00
 
-14 653.06
+Datum des Beginns
+der Tilgung
 
-(2)
+(6)
 
-Ausrüstung
+1. Jan. 1957
 
-Bis zum 31. Dez. 1956
-empfangene Tilgung und
-Versicherung abzüglich
-Wiederanlagen für
-Erneuerungen
+0.748.132.63
 
-14 653.06
+Luftfahrt
+
+Meteorologische Dienste in Keflavik (in isländischen Kronen)
+Inventarposten
+
+Zum Zwecke der Tilgung vereinbarter Anfangswert
+Gebäude und Zugehör
 
 (1)
 
-Gebäude und Zugehör
-
-Zum Zwecke der Tilgung vereinbarter Anfangswert
+(2)
 
 1. Gebäude und Zugehör
 2. Antennenmaste und
@@ -893,76 +927,13 @@ Gewöhnliche Kabel
 Ausrüstung
 8. Fahrzeuge
 9. Büro- und Wohnmaterial
-
-Inventarposten
-
-Luftverkehrskontrolldienst in Reykjavik (in isländischen Kronen)
-
-Inventar
-
-Gemeinsame Finanzierung gewisser Dienste der Flugsicherung
-in Island
-
-258 000.00
-
-258 000.00
-
-(5)
-
-Vereinbarter Restwert am
-1. Januar 1957
-
-1. Jan. 1957
-
-(6)
-
-Datum des Beginns
-der Tilgung
-
-Anhang II
-
-0.748.132.63
-
-(1)
+Total
 
 18
 
-Total
-
-1. Gebäude und Zugehör
-2. Antennenmaste und
-Gegengewichte
-3. Maschinen und Werkzeuge
-4. Reservoirs
-5. Nachrichtenübermittlung
-6. Gepanzerte Kabel
-Gewöhnliche Kabel
-7. Meteorologische
-Ausrüstung
-8. Fahrzeuge
-9. Büro- und Wohnmaterial
-
-Inventarposten
-
-(2)
-
-Gebäude und Zugehör
-
-25 000.00
-
-25 000.00
-
 Ausrüstung
 
 (3)
-
-Zum Zwecke der Tilgung vereinbarter Anfangswert
-
-Meteorologische Dienste in Keflavik (in isländischen Kronen)
-
-Luftfahrt
-
-(4)
 
 Bis zum 31. Dez. 1956
 empfangene Tilgung und
@@ -970,65 +941,62 @@ Versicherung abzüglich
 Wiederanlagen für
 Erneuerungen
 
-25 000.00
-
-25 000.00
-
-(5)
-
 Vereinbarter Restwert am
 1. Januar 1957
 
-1. Jan. 1957
+(4)
 
-(6)
+(5)
+
+25 000.00
+
+25 000.00
+
+25 000.00
+
+25 000.00
 
 Datum des Beginns
 der Tilgung
 
+(6)
+
+1. Jan. 1957
+
 0.748.132.63
-
-(1)
-
-19
-
-Total
-
-1. Gebäude und Zugehör
-2. Antennenmaste und
-Gegengewichte
-3. Maschinen und Werkzeuge
-4. Reservoirs
-5. Nachrichtenübermittlung
-6. Gepanzerte Kabel
-Gewöhnliche Kabel
-7. Meteorologische
-Ausrüstung
-8. Fahrzeuge
-9. Büro- und Wohnmaterial
-
-Inventarposten
-
-(2)
-
-Gebäude und Zugehör
-
-30 000.00
-
-30 000.00
-
-Ausrüstung
-
-(3)
-
-Zum Zwecke der Tilgung vereinbarter Anfangswert
-
-Meteorologische Dienste in Reykjavik (in isländischen Kronen)
 
 Gemeinsame Finanzierung gewisser Dienste der Flugsicherung
 in Island
 
-(4)
+Meteorologische Dienste in Reykjavik (in isländischen Kronen)
+Inventarposten
+
+Zum Zwecke der Tilgung vereinbarter Anfangswert
+Gebäude und Zugehör
+
+(1)
+
+(2)
+
+1. Gebäude und Zugehör
+2. Antennenmaste und
+Gegengewichte
+3. Maschinen und Werkzeuge
+4. Reservoirs
+5. Nachrichtenübermittlung
+6. Gepanzerte Kabel
+Gewöhnliche Kabel
+7. Meteorologische
+Ausrüstung
+8. Fahrzeuge
+9. Büro- und Wohnmaterial
+Total
+
+19
+
+Ausrüstung
+
+(3)
 
 Bis zum 31. Dez. 1956
 empfangene Tilgung und
@@ -1036,49 +1004,41 @@ Versicherung abzüglich
 Wiederanlagen für
 Erneuerungen
 
-30 000.00
-
-30 000.00
-
-(5)
-
 Vereinbarter Restwert am
 1. Januar 1957
 
-1. Jan. 1957
+(4)
 
-(6)
+(5)
+
+30 000.00
+
+30 000.00
+
+30 000.00
+
+30 000.00
 
 Datum des Beginns
 der Tilgung
 
+(6)
+
+1. Jan. 1957
+
 0.748.132.63
 
-20
+Luftfahrt
 
-1 079 500.00
+Fernmeldedienste – Empfangszentrale in Gufunes (in isländischen Kronen)
+Inventarposten
 
-400 000.00
-
-Total
-
-330 000.00
-
-(3)
-
-749 500.00
-
-(2)
-
-Ausrüstung
-
-400 000.00
+Zum Zwecke der Tilgung vereinbarter Anfangswert
+Gebäude und Zugehör
 
 (1)
 
-Gebäude und Zugehör
-
-Zum Zwecke der Tilgung vereinbarter Anfangswert
+(2)
 
 1. Gebäude und Zugehör
 2. Antennenmaste und
@@ -1093,102 +1053,70 @@ Ausrüstung
 8. Fahrzeuge
 9. Büro- und Wohnmaterial
 
-Inventarposten
+400 000.00
 
-Fernmeldedienste – Empfangszentrale in Gufunes (in isländischen Kronen)
+Total
 
-Luftfahrt
+400 000.00
 
-368 470.00
+20
 
-296 470.00
+Ausrüstung
 
-72 000.00
-
-(4)
+(3)
 
 Bis zum 31. Dez. 1956
 empfangene Tilgung und
 Versicherung abzüglich
 Wiederanlagen für
 Erneuerungen
+(4)
 
-1 111 030.00
+Vereinbarter Restwert am
+1. Januar 1957
 
-453 030.00
+Datum des Beginns
+der Tilgung
+
+(5)
+
+(6)
+
+72 000.00
 
 328 000.00
 330 000.00
 
-(5)
-
-Vereinbarter Restwert am
-1. Januar 1957
-
 1. Jan. 1957
 
-(6)
+749 500.00
 
-Datum des Beginns
-der Tilgung
+296 470.00
+
+453 030.00
+
+1 079 500.00
+
+368 470.00
+
+1 111 030.00
+
+330 000.00
 
 0.748.132.63
 
-21
+Gemeinsame Finanzierung gewisser Dienste der Flugsicherung
+in Island
 
-Anmerkung
-(a) Besondere Tilgungs- und Verzinsungssätze, Anhang III, Abschnitt II, Teile C 2.1 und C 3.
+Fernmeldedienste – Zentrale in Rjupnahead (einschliesslich Grindavik) (in isländischen Kronen)
+Inventarposten
 
-2 536 399.00
-
-6 359 542.00
-
-4 503 600.00
-
-4 392 341.00
-
-Total
-
-3 496 282.00
-
-(5)
-
-2 293 260.00
-
-1 640 340.00
-
-896 059.00
-
-(4)
-
-Vereinbarter Restwert am
-1. Januar 1957
-
-3 933 600.00
-
-(3)
-
-Bis zum 31. Dez. 1956
-empfangene Tilgung und
-Versicherung abzüglich
-Wiederanlagen für
-Erneuerungen
-
-570 000.00
-
-4 392 341.00
-
-(2)
-
-Ausrüstung
-
-570 000.00
+Zum Zwecke der Tilgung vereinbarter Anfangswert
+Gebäude und Zugehör
 
 (1)
 
-Gebäude und Zugehör
-
-Zum Zwecke der Tilgung vereinbarter Anfangswert
+(2)
 
 1. Gebäude und Zugehör (a)
 2. Antennenmaste und
@@ -1203,57 +1131,13 @@ Ausrüstung
 8. Fahrzeuge
 9. Büro- und Wohnmaterial
 
-Inventarposten
-
-Fernmeldedienste – Zentrale in Rjupnahead (einschliesslich Grindavik) (in isländischen Kronen)
-
-Gemeinsame Finanzierung gewisser Dienste der Flugsicherung
-in Island
-
-1. Jan. 1957
-
-1. Jan. 1957
-1. Jan. 1957
-
-(6)
-
-Datum des Beginns
-der Tilgung
-
-0.748.132.63
-
-22
-
-475 000.00
+4 392 341.00
 
 Total
 
-(2)
+4 392 341.00
 
-475 000.00
-
-(1)
-
-Gebäude und Zugehör
-
-663 000.00
-
-100 000.00
-
-100 000.00
-188 000.00
-
-16 000.00
-
-16 000.00
-
-475 000.00
-
-(4)
-
-72 000.00
-
-(3)
+Ausrüstung
 
 Bis zum 31. Dez. 1956
 empfangene Tilgung und
@@ -1261,11 +1145,63 @@ Versicherung abzüglich
 Wiederanlagen für
 Erneuerungen
 
-72 000.00
+(3)
 
-Ausrüstung
+Datum des Beginns
+der Tilgung
+
+(4)
+
+(5)
+
+(6)
+
+896 059.00
+
+3 496 282.00
+
+1. Jan. 1957
+1. Jan. 1957
+
+570 000.00
+
+570 000.00
+
+3 933 600.00
+
+1 640 340.00
+
+2 293 260.00
+
+4 503 600.00
+
+2 536 399.00
+
+6 359 542.00
+
+Anmerkung
+(a) Besondere Tilgungs- und Verzinsungssätze, Anhang III, Abschnitt II, Teile C 2.1 und C 3.
+
+21
+
+Vereinbarter Restwert am
+1. Januar 1957
+
+1. Jan. 1957
+
+0.748.132.63
+
+Luftfahrt
+
+Radionavigationshilfen – Lorandienste in Vik (in isländischen Kronen)
+Inventarposten
 
 Zum Zwecke der Tilgung vereinbarter Anfangswert
+Gebäude und Zugehör
+
+(1)
+
+(2)
 
 1. Gebäude und Zugehör
 2. Antennenmaste und
@@ -1280,23 +1216,52 @@ Ausrüstung
 8. Fahrzeuge
 9. Büro- und Wohnmaterial
 
-Inventarposten
+475 000.00
 
-Radionavigationshilfen – Lorandienste in Vik (in isländischen Kronen)
+Total
 
-Luftfahrt
+475 000.00
 
-(5)
+22
+
+Ausrüstung
+
+(3)
+
+Bis zum 31. Dez. 1956
+empfangene Tilgung und
+Versicherung abzüglich
+Wiederanlagen für
+Erneuerungen
+(4)
+
+475 000.00
+
+72 000.00
+
+72 000.00
+
+16 000.00
+
+16 000.00
+
+100 000.00
+
+100 000.00
+
+188 000.00
+
+663 000.00
 
 Vereinbarter Restwert am
 1. Januar 1957
 
-(6)
+(5)
 
 Datum des Beginns
 der Tilgung
 
-0.748.132.63
+(6)
 
 0.748.132.63
 
@@ -1371,8 +1336,8 @@ Personal inbegriffen unter I-I und II
 13
 
 Bereinigt durch Art. 10 des Prot. vom 3. Nov. 1982, von der BVers genehmigt am
-4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989 (AS 2005 2075
-2063; BBl 1984 III 939).
+4. Juni 1985 und für die Schweiz in Kraft getreten am 17. Nov. 1989
+(AS 2005 2075 2063; BBl 1984 III 939).
 Zuzüglich die zeitweise notwendigen Beobachter auf anderen synoptischen
 Beobachtungsstationen als Reykjavik und Keflavik.
 
@@ -1400,13 +1365,12 @@ welche nicht direkt von den Kosten der eigenen Dienste der Regierung Islands
 getrennt werden können, nur die nachfolgenden Prozentsätze der Gesamtkosten
 anrechnen:
 5.1. Luftverkehrsdienste in Reykjavik
-100 Prozent der ATC-Gehälter, 70 Prozent der direkten Kosten sowie
-Abschreibungen auf 70 Prozent der Kapitalaufwendungen für die Luftverkehrsdienste.
+100 Prozent der ATC-Gehälter, 70 Prozent der direkten Kosten sowie Abschreibungen auf 70 Prozent der Kapitalaufwendungen für die Luftverkehrsdienste.
 5.2. Meteorologische Dienste in Rykjavik
-100 Prozent eines MET-Gehaltes, 88 Prozent der durch die isländischen
-synoptischen Wettermeldungen verursachten direkten Kosten und 60 Prozent der durch den Empfang der MET-Meldungen verursachten direkten
-Kosten (d. h. Gehälter bis 15 Funkbedienungsleute sowie Tilgung von
-60 Prozent der für den MET-Empfang aufgewendeten Mittel).
+100 Prozent eines MET-Gehaltes, 88 Prozent der durch die isländischen synoptischen Wettermeldungen verursachten direkten Kosten und 60 Prozent
+der durch den Empfang der MET-Meldungen verursachten direkten Kosten
+(d. h. Gehälter bis 15 Funkbedienungsleute sowie Tilgung von 60 Prozent
+der für den MET-Empfang aufgewendeten Mittel).
 5.3. Fernmeldedienste in Gufunes
 60 Prozent der für den Empfang der MET-Meldungen aufgewendeten direkten Kosten.
 
@@ -1467,8 +1431,7 @@ Für die Verwaltung der im Anhang I aufgezählten Dienste zehn Prozent der gesam
 aufgezählten Posten.
 2. Tilgung
 Die der gemeinsamen Finanzierung zuzurechnende Tilgung wird unter der Voraussetzung, dass sie völlig abgeschriebene Gebäude und Ausrüstungen nicht betrifft,
-ausser wenn der Ersatz dieser Gebäude und Ausrüstungen aus Mitteln der für
-Abschreibungen vorgesehenen Fonds durchgeführt wurde – in diesem Fall wäre die
+ausser wenn der Ersatz dieser Gebäude und Ausrüstungen aus Mitteln der für Abschreibungen vorgesehenen Fonds durchgeführt wurde – in diesem Fall wäre die
 Tilgung anzurechnen, bis die ersetzten Gebäude oder Ausrüstungen gleicherweise
 amortisiert wären – nach folgenden Tilgungsquoten berechnet:
 25
@@ -1545,11 +1508,10 @@ kann (Abs. 4 hiernach) und dem gesamten, den Benutzern in Rechnung gestellten
 Betrag für dasselbe Jahr (Abs. 5 hiernach).
 4. Der Betrag, der im Jahr 1981 erhoben werden kann (für die Berechnung der
 Benutzungsgebühr des Jahres 1983), entspricht 80 Prozent von 95 Prozent der der
-Zivilluftfahrt 1981 anzulastenden genehmigten Ausgaben, vermindert um den
-Deckungsüberschuss des Jahres 1979. Im Jahr 1982 entspricht er 95 Prozent der der
-Zivilluftfahrt 1982 anzulastenden genehmigten Ausgaben, vermindert um den
-Deckungsüberschuss des Jahres 1980. Für 1983 und die nachfolgenden Jahre entspricht der zu erhebende Betrag 95 Prozent der genehmigten und der Zivilluftfahrt
-angelasteten Ausgaben für das betreffende Jahr, vermindert um den Deckungsüberschuss oder vermehrt um das Deckungsdefizit, die zwei Jahre früher entstanden sind.
+Zivilluftfahrt 1981 anzulastenden genehmigten Ausgaben, vermindert um den Deckungsüberschuss des Jahres 1979. Im Jahr 1982 entspricht er 95 Prozent der der
+Zivilluftfahrt 1982 anzulastenden genehmigten Ausgaben, vermindert um den Deckungsüberschuss des Jahres 1980. Für 1983 und die nachfolgenden Jahre entspricht
+der zu erhebende Betrag 95 Prozent der genehmigten und der Zivilluftfahrt angelasteten Ausgaben für das betreffende Jahr, vermindert um den Deckungsüberschuss
+oder vermehrt um das Deckungsdefizit, die zwei Jahre früher entstanden sind.
 5. Für die Berechnung der Benutzungsgebühr für das Jahr 1983 sind die den Benutzern 1981 in Rechnung gestellten Beträge (notwendig zur Feststellung, ob 1981 ein
 Deckungsüberschuss oder ein Deckungsdefizit entstanden ist) durch die Multiplikation des Teils der 1981 aufgrund dieses Abkommens erhobenen und auf Pfund
 Sterling lautenden Benutzungsgebühr mit der Zahl der 1981 durchgeführten Überquerungen unter nachheriger Umrechnung des Ergebnisses in US-Dollars zu dem für
@@ -1590,20 +1552,20 @@ Absatz 2 des Artikels VIII erwähnten Rechnungsprüfung.»
 
 28
 
-0.748.132.63
-
 Gemeinsame Finanzierung gewisser Dienste der Flugsicherung
 in Island
 
-Geltungsbereich des durch das Protokoll geänderten
-Abkommens am 5. April 2005
+0.748.132.63
+
+Geltungsbereich am 23. Oktober 200921
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
 
-Australiena
+Inkrafttreten
+
+Ägypten
 Belgiena
 Dänemarka
 Deutschlanda
@@ -1619,116 +1581,114 @@ Kubaa
 Kuwait
 Niederlandea
 Norwegena
+Pakistan
 Russland
 Schwedena
 Schweiza
 Singapur
-Slowakei
+Spanien
 Vereinigte Staatena
 Vereinigtes Königreicha
 
-5. März
+6. April
+1994 B
 15. April
-18. Dezember
+1970
+18. Dezember 1957
 15. Oktober
-28. Dezember
-20. November
+1957
+28. Dezember 1972 B
+20. November 1962
 26. Mai
+1972 B
 3. Juni
+1960 B
 18. Februar
+1957
 7. Februar
+1958
 28. März
+1963 B
 18. Januar
+1957
 1. Oktober
+1970 B
 7. April
+1987 B
 6. Juni
+1958
 10. Mai
+1957
+2. August
+2005 B
 31. August
+1988 B
 10. Mai
+1957
 16. Mai
+1958
 27. Mai
-20. März
+2004 B
+14. März
+1985 B
 8. Februar
+1957
 18. Oktober
+1957
+
+1. Januar
+1995
+15. April
+1970
+6. Juni
+1958
+6. Juni
+1958
+28. Dezember 1972
+20. November 1962
+26. Mai
+1972
+3. Juni
+1960
+6. Juni
+1958
+6. Juni
+1958
+28. März
+1963
+6. Juni
+1958
+1. Oktober
+1970
+17. November 1989
+6. Juni
+1958
+6. Juni
+1958
+2. August
+2005
+17. November 1989
+6. Juni
+1958
+6. Juni
+1958
+1. Januar
+2005
+17. November 1989
+6. Juni
+1958
+6. Juni
+1958
 
 a
 
-In-Kraft-Treten
-
-1959 B
-1970
-1957
-1957
-1972 B
-1962
-1972 B
-1960 B
-1957
-1958
-1963 B
-1957
-1970 B
-1987 B
-1958
-1957
-1988 B
-1957
-1958
-2004 B
-1995 N
-1957
-1957
-
-5. März
-15. April
-6. Juni
-6. Juni
-28. Dezember
-20. November
-26. Mai
-3. Juni
-6. Juni
-6. Juni
-28. März
-6. Juni
-1. Oktober
-17. November
-6. Juni
-6. Juni
-17. November
-6. Juni
-6. Juni
-1. Januar
-1. Januar
-6. Juni
-6. Juni
-
-1959
-1970
-1958
-1958
-1972
-1962
-1972
-1960
-1958
-1958
-1963
-1958
-1970
-1989
-1958
-1958
-1989
-1958
-1958
-2005
-1993
-1958
-1958
-
 Das durch das Prot. geänderte Abk. ist am 17. Nov. 1989 für diesen Vertragsstaat in Kraft
 getreten.
+
+21
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 29
 
