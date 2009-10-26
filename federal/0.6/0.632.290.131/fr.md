@@ -4,8 +4,8 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Accord complémentaire du 20 juillet 1972 à l'«Accord concernant les produits horlogers entre la Confédération suisse et la CEE ainsi que les États membres»"
 lang: "fr"
-version: "2009-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20090804/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20090804-fr-pdf-a.pdf"
+version: "2009-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20091027/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20091027-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,27 +21,25 @@ Approuvé par l’Assemblée fédérale le 27 septembre 19721
 Instrument de ratification déposé par la Suisse le 21 décembre 1972
 Entré en vigueur pour la Suisse le 1er janvier 1973
 
-(Etat le 4
-
-août 2009)
+(Etat le 27 octobre 2009)
 
 Le Conseil fédéral suisse,
 d’une part,
 Le Conseil des communautés européennes
 d’autre part,
-Considérant qu’un Accord concernant les produits horlogers entre la Confédération
+considérant qu’un Accord concernant les produits horlogers entre la Confédération
 suisse et la Communauté économique européenne ainsi que ses Etats membres a été
 signé à Genève le 30 juin 19672,
-Considérant qu’il importe pour le bon fonctionnement de cet Accord de prendre des
+considérant qu’il importe pour le bon fonctionnement de cet Accord de prendre des
 dispositions complémentaires,
-Considérant l’Ordonnance du Conseil fédéral suisse du 23 décembre 19713 réglant
+considérant l’Ordonnance du Conseil fédéral suisse du 23 décembre 19713 réglant
 l’utilisation du nom «Suisse» pour les montres,
-Considérant l’étroite coopération industrielle dans le domaine horloger entre la
+considérant l’étroite coopération industrielle dans le domaine horloger entre la
 Suisse et la Communauté économique européenne,
-Prenant acte de la suppression, en même temps que l’entrée en vigueur du présent
+prenant acte de la suppression, en même temps que l’entrée en vigueur du présent
 Accord, des primes de rationalisation accordées par Ebauches S.A. et l’ASUAG et
 de l’abolition simultanée du contingent visé au point B 3 b de l’Accord précité,
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
 Art. 1
 Les réductions tarifaires prévues aux art. 1er et 5 de l’Accord du 30 juin 19674 entrent en vigueur en même temps que le présent Accord.
 
@@ -230,7 +228,7 @@ France ébauches
 51/2–63/4 FE 5130
 51/2–63/4 FE 5180
 51/2–63/4 FE 5184
-
+51/2–63/4 FE 6820
 7
 
 Ancre, sans seconde, 21 600 A/h
@@ -258,21 +256,18 @@ Quartz analogique, seconde au centre
 Quartz analogique, sans seconde, mise à l’heure électrique
 Quartz analogique, sans seconde, heure sur 24 h mise à l’heure
 électrique
+Quartz analogique, sans seconde
 
 Nouvelle teneur selon le ch. I 1 de la D de la Commission mixte horlogère du 4 mai 1994
-(RO 1994 3149). Mise à jour selon la modification de 1996 (RO 1996 2866),
-la modification de 1999 (RO 1999 1405), la modification du 1er juillet 1999
-(RO 2000 82), les modifications de 2002 (RO 2002 81 454), les modifications du
-30 août 2005 (RO 2005 4391) du 4 oct. 2005 (RO 2005 4683), la modification entrée en
-vigueur le 11 oct. 2005 (RO 2005 4701), la modification entrée en vigueur le
-30 août 2007 (RO 2007 4123), la modification entrée en vigueur le 15 janvier 2008
-(RO 2008 93), la modification entrée en vigueur le 25 nov. 2008 (RO 2008 5397 6259) et
-la modification entrée en vigueur le 4 août 2009 (RO 2009 3881).
+(RO 1994 3149). Mise à jour selon la modification de 1996 (RO 1996 2866), la modification de 1999 (RO 1999 1405), la modification du 1er juillet 1999 (RO 2000 82), les modifications de 2002 (RO 2002 81 454), les modifications du 30 août 2005 (RO 2005 4391),
+du 4 oct. 2005 (RO 2005 4683), les modifications entrées en vigueur le 11 oct. 2005
+(RO 2005 4701), le 30 août 2007 (RO 2007 4123), le 15 janv. 2008 (RO 2008 93), le
+25 nov. 2008 (RO 2008 5397 6259), le 4 août 2009 (RO 2009 3881) et le 27 oct. 2009
+(RO 2009 5289).
 
 5
 
 0.632.290.131
-51/2–63/4 FE 6820
 63/4–8 FE 6120
 63/4–8 FE 6130
 63/4–8 FE 6220
@@ -329,12 +324,12 @@ la modification entrée en vigueur le 4 août 2009 (RO 2009 3881).
 111/2 FE 11032
 111/2 FE 11522
 111/2 FE 11536
+111/2 FE 11539
 
 6
 
 Tarifs douaniers
 
-Quartz analogique, sans seconde
 Quartz analogique, sans seconde
 Quartz analogique, seconde au centre
 Quartz analogique, sans seconde
@@ -393,10 +388,10 @@ Quartz analogique, seconde au centre, date
 Quartz analogique, seconde au centre, jour et date
 Quartz analogique, seconde au centre, jour et date
 Quartz analogique, seconde au centre, jour, date et mois
+Quartz analogique, seconde au centre, jour, date et phases de lune
 
 Produits horlogers – Ac. complémentaire avec la CEE
 
-111/2 FE 11539
 111/2 FE 11549
 111/2 FE 11599
 13 FE 7321
@@ -409,7 +404,6 @@ FE 3 DA
 
 0.632.290.131
 
-Quartz analogique, seconde au centre, jour, date et phases de lune
 Quartz analogique, seconde au centre, jour, date, mois et phases de
 lune
 Quartz analogique, seconde au centre, phases de lune, heure marée
@@ -459,6 +453,7 @@ ISA 127–73/4
 J326/101–63/4 8
 J326/130–63/4 8
 J328/103–83/4
+J320/103–101/2
 
 Quartz analogique avec seconde au centre et date Hauteur 1,95 mm sur pont.
 Quartz analogique, 2 aiguilles, électroset par poussoir latéral
@@ -503,11 +498,11 @@ Quartz analogique, 2 aiguilles
 Quartz analogique, 3 aiguilles
 Quartz analogique, 2 aiguilles
 Quartz analogique, 3 aiguilles date
+Quartz analogique, 3 aiguilles date
 
 7
 
 0.632.290.131
-J320/103–101/2
 J321/103–111/2
 638–63/4 8
 2320/103–101/2
@@ -622,7 +617,6 @@ K83-104
 
 Tarifs douaniers
 
-Quartz analogique, 3 aiguilles date
 Quartz analogique, 3 aiguilles date
 Quartz analogique, 3 aiguilles
 Quartz analogique, 3 aiguilles date
