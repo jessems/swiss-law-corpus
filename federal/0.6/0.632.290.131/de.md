@@ -4,8 +4,8 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Ergänzendes Abkommen vom 20. Juli 1972 zum «Abkommen betreffend die Erzeugnisse der Uhrenindustrie zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft und ihren Mitgliedstaaten» (mit Beilage)"
 lang: "de"
-version: "2009-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20090804/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20090804-de-pdf-a.pdf"
+version: "2009-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20091027/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20091027-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 21. Dezember 1972
 In Kraft getreten für die Schweiz am 1. Januar 1973
 Abgeschlossen am 20. Juli 1972
 
-(Stand am 4. August 2009)
+(Stand am 27. Oktober 2009)
 
 Der Schweizerische Bundesrat
 einerseits,
@@ -267,8 +267,8 @@ Fassung gemäss Ziff. I 1 des Ergänzenden Abkommens vom 4. Mai 1994 (AS 1994
 30. Aug. 2005 in Kraft getretenen Änd. (AS 2005 4391), der am 4. Okt. 2005 in Kraft
 getretenen Änd. (AS 2005 4683), der am 11. Okt. 2005 in Kraft getretenen Änd.
 (AS 2005 4701), der am 30. Aug. 2007 in Kraft getretenen Änd. (AS 2007 4123), der am
-15. Jan. 2008 in Kraft getretenen Änd. (AS 2008 93), der am 25. Nov. 2008 in Kraft getretenen Änd. (AS 2008 5397 6259), sowie der am 4. Aug. 2009 in Kraft getretenen Änd.
-(AS 2009 3881).
+15. Jan. 2008 in Kraft getretenen Änd. (AS 2008 93), der am 25. Nov. 2008 in Kraft getretenen Änd. (AS 2008 5397 6259), der am 4. Aug. 2009 in Kraft getretenen Änd. (AS
+2009 3881) sowie der am 27. Okt. 2009 in Kraft getretenen Änd. (AS 2009 5289).
 
 5
 
