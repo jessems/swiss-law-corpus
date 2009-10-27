@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.17"
 title: "Grossratsbeschluss über den Beitritt des Kantons Bern zur Interkantonalen Fachschulvereinbarung (FSV) vom 27. August 1998"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/112864/fr"
+version: "2009-10-28"
+source: "https://www.lexfind.ch/tolv/112874/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20896"
 format: "pdf"
 ---
@@ -14,7 +14,9 @@ format: "pdf"
 
 Arrêté du Grand Conseil
 concernant l'adhésion du canton de Berne à l'Accord intercantonal du
-27 août 1998 sur les écoles professionnelles supérieures (AEPS)
+27 août 1998 sur les écoles supérieures spécialisées (AESS) [Teneur du
+28. 10. 2009]
+
 Le Grand Conseil du canton de Berne,
 vu les articles 62, premier alinéa, lettre b et 74, 2e alinéa, lettre b de la Constitution du canton de Berne du
 6 juin 1993 [RSB 101.1],
@@ -283,6 +285,22 @@ La procédure d'adhésion est en cours (état: septembre
 Appendice
 20.1.1999 AGC
 ROB 99–66; en vigueur dès le 1. 9. 2000
-Modification
+Modifications
 28.10.2009 ACE
 ROB 09–135; en vigueur dès le 1. 8. 2009
+La modification du 30 avril 2009 de l'annexe de l'AEPS est publiée dans le Recueil officiel des lois
+bernoises sous la forme d'un renvoi.
+Elle peut être obtenue à l'adresse suivante:
+Direction de l'instruction publique du canton de Berne
+Sulgeneckstrasse 70
+3005 Berne
+Elle est également disponible sur Internet: www.cdip.ch
+9.3.2011 ACE
+ROB 11–30; en vigueur dès le 1. 8. 2010
+La modification du 31 mars 2010 de l'annexe de l'AESS est publiée uniquement sous la forme d'un renvoi.
+Elle peut être obtenue à l'adresse suivante:
+Direction de l'instruction publique du canton de Berne
+Sulgeneckstrasse 70
+3005 Berne
+Elle est également disponible sur Internet à l'adresse:
+www.cdip.ch

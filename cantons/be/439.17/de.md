@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.17"
 title: "Grossratsbeschluss über den Beitritt des Kantons Bern zur Interkantonalen Fachschulvereinbarung (FSV) vom 27. August 1998"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/112864/de"
+version: "2009-10-28"
+source: "https://www.lexfind.ch/tolv/112874/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20896"
 format: "pdf"
 ---
@@ -273,6 +273,15 @@ BAG 99–66, in Kraft am 1. 9. 2000
 28.10.2009 RRB
 BAG 09–135, in Kraft am 1. 8. 2009
 Die Änderung vom 30. April 2009 des Anhangs der FSV wird nur in der Form eines Verweises publiziert.
+Sie kann bei folgender Stelle bezogen werden:
+Erziehungsdirektion des Kantons Bern
+Sulgeneckstrasse 70
+3005 Bern
+Sie ist auch auf Internet verfügbar unter:
+www.edk.ch
+9.3.2011 RRB
+BAG 11–30, in Kraft am 1. 8. 2010
+Die Änderung vom 31. Märzl 2010 des Anhangs der FSV wird nur in der Form eines Verweises publiziert.
 Sie kann bei folgender Stelle bezogen werden:
 Erziehungsdirektion des Kantons Bern
 Sulgeneckstrasse 70
