@@ -4,8 +4,8 @@ sr: "0.812.122.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/95"
 title: "Internationales Übereinkommen vom 19. Oktober 2005 gegen Doping im Sport (mit Anhängen und Anlagen)"
 lang: "de"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20081201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20081201-de-pdf-a.pdf"
+version: "2009-10-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20091028/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20091028-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 23. Oktober 2008
 In Kraft getreten für die Schweiz am 1. Dezember 2008
 
-(Stand am 1. Dezember 2008)
+(Stand am 28. Oktober 2009)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen für Erziehung,
 Wissenschaft und Kultur, im Folgenden als «UNESCO» bezeichnet, die vom
@@ -184,8 +184,7 @@ bedeutet «Doping im Sport» das Vorliegen eines Verstosses gegen die AntiDoping
 11. bedeutet Kontrolle «während des Wettkampfs» – zur Unterscheidung zwischen Kontrollen während und Kontrollen ausserhalb des Wettkampfs – eine
 Kontrolle, für die ein Athlet im Rahmen eines bestimmten Wettkampfs ausgewählt wird; dies gilt, sofern nicht in den Regeln eines internationalen
 Sportfachverbands oder einer anderen zuständigen Anti-Doping-Organisation etwas anderes vorgesehen ist;
-12. bedeutet «Internationaler Standard für Labors» den Standard, der als
-Anhang 2 diesem Übereinkommen beigefügt ist;
+12. bedeutet «Internationaler Standard für Labors» den Standard, der als Anhang 2 diesem Übereinkommen beigefügt ist;
 13. bedeutet «Internationaler Standard für Kontrollen» den Standard, der als
 Anhang 3 diesem Übereinkommen beigefügt ist;
 14. bedeutet «unangekündigte Kontrolle» eine Dopingkontrolle, die ohne Vorankündigung des Athleten durchgeführt wird und bei welcher der Athlet
@@ -584,7 +583,8 @@ Annahme zu prüfen;
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 (g) nach Artikel 34 des Übereinkommens die von der Welt-Anti-Doping-Agentur beschlossenen Änderungen der Verbotsliste und der Standards für die
-Erteilung von Ausnahmebewilligungen zu therapeutischen Zwecken im Hinblick auf deren Genehmigung zu prüfen;
+Erteilung von Ausnahmebewilligungen zu therapeutischen Zwecken im
+Hinblick auf deren Genehmigung zu prüfen;
 (h) die Zusammenarbeit zwischen den Vertragsstaaten und der Welt-AntiDoping-Agentur im Rahmen dieses Übereinkommens näher zu bestimmen
 und durchzuführen;
 (i)
@@ -1666,7 +1666,7 @@ Bezug auf alle medizinischen Informationen.
 
 Doping im Sport. Internationales Übereink.
 
-Geltungsbereich am 17. November 20089
+Geltungsbereich am 28. Oktober 20099
 Vertragsstaaten
 
 Ratifikation
@@ -1674,21 +1674,28 @@ Beitritt (B)
 
 Inkrafttreten
 
+Andorra
 Ägypten
 Albanien
 Algerien
+Angola
 Argentinien*
 Aserbaidschan
 Äthiopien
 Australien
 Bahamas
+Bahrain
 Bangladesch
 Barbados
+Belarus
 Belgien
 Bolivien
+Bosnien und Herzegowina
+Botsuana
 Brasilien
 Brunei
 Bulgarien
+Burkina Faso
 Burundi
 China
 Cook-Inseln
@@ -1703,22 +1710,19 @@ Finnland
 Frankreich
 Gabun
 Ghana
+Grenada
 Griechenland
 Guatemala
-Indien
-Indonesien
-Irland
-Island
-Italien
-Jamaika
-Japan
-Kambodscha
-Kamerun
+Guinea
 
+27. Januar
+2009 B
 23. Mai
 2007
 31. Dezember 2006 B
 29. Dezember 2006
+29. Juni
+2009 B
 29. Dezember 2006
 23. Juli
 2007 B
@@ -1728,17 +1732,25 @@ Kamerun
 2006
 12. Oktober
 2006
+15. Dezember 2008
 22. Oktober
 2007
 21. Dezember 2006
+18. Februar
+2009 B
 19. Juni
 2008
 15. November 2006
+22. April
+2009
+6. August
+2009 B
 18. Dezember 2007
 31. März
 2008
 12. Januar
 2007
+12. November 2008
 5. September 2007
 9. Oktober
 2006 B
@@ -1761,32 +1773,24 @@ Kamerun
 2007
 27. November 2007
 31. Dezember 2006
+12. Januar
+2009 B
 31. Dezember 2006
 17. März
 2008
-7. November 2007
-30. Januar
-2008
-18. Juli
-2008
-10. Februar
-2006 B
-27. Februar
-2008
-2. August
-2006
-26. Dezember 2006
-9. April
-2008 B
-15. Oktober
-2007 B
+6. Juli
+2009
 
+1. März
+2009
 1. Juli
 2007
 1. Februar
 2007
 1. Februar
 2007
+1. August
+2009
 1. Februar
 2007
 1. September 2007
@@ -1795,19 +1799,29 @@ Kamerun
 2007
 1. Februar
 2007
+1. Februar
+2009
 1. Dezember 2007
 1. Februar
 2007
+1. April
+2009
 1. August
 2008
 1. Februar
 2007
+1. Juni
+2009
+1. Oktober
+2009
 1. Februar
 2008
 1. Mai
 2008
 1. März
 2007
+1. Januar
+2009
 1. November 2007
 1. Februar
 2007
@@ -1833,26 +1847,13 @@ Kamerun
 2008
 1. Februar
 2007
+1. März
+2009
 1. Februar
 2007
 1. Mai
 2008
-1. Januar
-2008
-1. März
-2008
-1. September 2008
-1. Februar
-2007
-1. April
-2008
-1. Februar
-2007
-1. Februar
-2007
-1. Juni
-2008
-1. Dezember 2007
+1. September 2009
 
 9
 
@@ -1872,9 +1873,22 @@ Beitritt (B)
 
 Inkrafttreten
 
+Haiti
+Indien
+Indonesien
+Irland
+Island
+Italien
+Jamaika
+Japan
+Jordanien
+Kambodscha
+Kamerun
 Kanada
 Kap Verde
 Katar
+Kenia
+Kolumbien
 Korea (Süd-)
 Kroatien
 Kuba
@@ -1883,46 +1897,56 @@ Lettland
 Libyen
 Litauen
 Luxemburg
+Malawi
 Malaysia
 Mali
+Marokko
 Mauritius
 Mazedonien
 Mexiko
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Namibia
 Nauru
 Neuseelandb
 Niederlande
 Aruba
+Niederländische Antillen
 Niger
 Nigeria
 Norwegen
-Oman
-Österreich
-Pakistan
-Palau
-Panama
-Paraguay
-Peru
-Polen
-Portugal
-Rumänien
-Russland
-Samoa
-Saudi-Arabien
-Schweden
-Schweiz
-Senegal
-Seychellen
 
+17. September 2009
+7. November 2007
+30. Januar
+2008
+18. Juli
+2008
+10. Februar
+2006 B
+27. Februar
+2008
+2. August
+2006
+26. Dezember 2006
+20. Januar
+2009
+9. April
+2008 B
+15. Oktober
+2007 B
 29. November 2005
 5. Juni
 2008
 24. August
 2007
+25. August
+2009
+31. August
+2009
 5. Februar
 2007
 3. Oktober
@@ -1938,9 +1962,13 @@ Seychellen
 2. August
 2006
 11. Dezember 2006
+19. März
+2009
 20. Dezember 2006
 30. Mai
 2007
+15. April
+2009
 6. Juli
 2006
 9. Oktober
@@ -1953,6 +1981,8 @@ Seychellen
 2006
 15. Oktober
 2007 B
+22. Juni
+2009 B
 23. Oktober
 2006
 29. November 2006
@@ -1961,12 +1991,154 @@ Seychellen
 23. Dezember 2005
 17. November 2006
 17. November 2006
+12. Mai
+2009
 26. Oktober
 2006
 24. Februar
 2006
 13. Januar
 2006
+
+1. November 2009
+1. Januar
+2008
+1. März
+2008
+1. September 2008
+1. Februar
+2007
+1. April
+2008
+1. Februar
+2007
+1. Februar
+2007
+1. März
+2009
+1. Juni
+2008
+1. Dezember 2007
+1. Februar
+2007
+1. August
+2008
+1. Oktober
+2007
+1. Oktober
+2009
+1. Oktober
+2009
+1. April
+2007
+1. Dezember 2007
+1. September 2008
+1. September 2007
+1. Februar
+2007
+1. Juli
+2007
+1. Februar
+2007
+1. Februar
+2007
+1. Mai
+2009
+1. Februar
+2007
+1. Juli
+2007
+1. Juni
+2009
+1. Februar
+2007
+1. Dezember 2008
+1. Juni
+2007
+1. April
+2008
+1. Februar
+2007
+1. Dezember 2007
+1. August
+2009
+1. Februar
+2007
+1. Februar
+2007
+1. Februar
+2007
+1. Februar
+2007
+1. Februar
+2007
+1. Februar
+2007
+12. Mai
+2009
+1. Februar
+2007
+1. Februar
+2007
+1. Februar
+2007
+
+36
+
+0.812.122.2
+
+Doping im Sport. Internationales Übereink.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Oman
+Österreich
+Pakistan
+Palau
+Panama
+Paraguay
+Peru
+Polen
+Portugal
+Rumänien
+Russland
+Sambia
+Samoa
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Serbien
+Seychellen
+Singapur
+Slowakei
+Slowenien
+Somalia
+Spanien
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika
+Suriname
+Thailand
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien
+Türkei
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigte Staaten*
+
 9. Juli
 2007
 19. Juli
@@ -1986,6 +2158,7 @@ Seychellen
 23. Oktober
 2006
 29. Dezember 2006
+2. Dezember 2008 B
 8. August
 2007
 22. Mai
@@ -1995,137 +2168,26 @@ Seychellen
 2008 B
 29. April
 2008
+19. Juni
+2009
 5. Juli
 2006
-
-1. Februar
-2007
-1. August
-2008
-1. Oktober
-2007
-1. April
-2007
-1. Dezember 2007
-1. September 2008
-1. September 2007
-1. Februar
-2007
-1. Juli
-2007
-1. Februar
-2007
-1. Februar
-2007
-1. Februar
-2007
-1. Juli
-2007
-1. Februar
-2007
-1. Dezember 2008
-1. Juni
-2007
-1. April
-2008
-1. Februar
-2007
-1. Dezember 2007
-1. Februar
-2007
-1. Februar
-2007
-1. Februar
-2007
-1. Februar
-2007
-1. Februar
-2007
-1. Februar
-2007
-1. Februar
-2007
-1. Februar
-2007
-1. Februar
-2007
-1. September 2007
-1. September 2007
-1. April
-2008
-1. November 2008
-1. Januar
-2008
-1. Dezember 2008
-1. Februar
-2007
-1. März
-2007
-1. Juni
-2007
-1. Februar
-2007
-1. Februar
-2007
-1. Oktober
-2007
-1. Juli
-2008
-1. Februar
-2007
-1. Dezember 2008
-1. Juni
-2008
-1. Februar
-2007
-
-36
-
-0.812.122.2
-
-Doping im Sport. Internationales Übereink.
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
-Singapur
-Slowakei
-Slowenien
-Spanien
-St. Kitts und Nevis
-St. Lucia
-Südafrika
-Thailand
-Trinidad und Tobago
-Tschad
-Tschechische Republik
-Tunesien
-Ukraine
-Ungarn
-Uruguay
-Vereinigte Staaten*
-Vereinigtes Königreich
-Bermudas
-Falklandinseln
-Guernsey
-Insel Man
-Jersey
-Kaimaninseln
-
 5. November 2007 B
 26. Januar
 2007
 18. September 2008 B
+14. Oktober
+2009
 25. Oktober
 2006
 14. April
 2008
 7. Dezember 2007
+25. August
+2009 B
 30. November 2006
+20. Juli
+2009 B
 15. Januar
 2007
 9. März
@@ -2135,41 +2197,72 @@ Kaimaninseln
 30. April
 2007
 26. Dezember 2006
+9. Juni
+2009
+27. Oktober
+2008 B
 8. November 2006
 29. August
 2007
 28. April
 2008
+13. August
+2009
+4. August
+2009 B
 25. August
 2008
-25. April
-2006
-25. April
-2006
-25. April
-2006
-25. April
-2006
-25. April
-2006
-25. April
-2006
-25. April
-2006
 
+1. September 2007
+1. September 2007
+1. April
+2008
+1. November 2008
+1. Januar
+2008
+1. Dezember 2008
+1. Februar
+2007
+1. März
+2007
+1. Juni
+2007
+1. Februar
+2007
+1. Februar
+2007
+1. Februar
+2009
+1. Oktober
+2007
+1. Juli
+2008
+1. Februar
+2007
+1. Dezember 2008
+1. Juni
+2008
+1. August
+2009
+1. Februar
+2007
 1. Januar
 2008
 1. März
 2007
 1. November 2008
+1. Dezember 2009
 1. Februar
 2007
 1. Juni
 2008
 1. Februar
 2008
+1. Oktober
+2009
 1. Februar
 2007
+1. September 2009
 1. März
 2007
 1. Mai
@@ -2179,6 +2272,9 @@ Kaimaninseln
 2007
 1. Februar
 2007
+1. August
+2009
+1. Dezember 2008
 1. Februar
 2007
 1. Oktober
@@ -2186,40 +2282,82 @@ Kaimaninseln
 1. Juni
 2008
 1. Oktober
+2009
+1. Oktober
+2009
+1. Oktober
 2008
-1. Februar
-2007
-1. Februar
-2007
-1. Februar
-2007
-1. Februar
-2007
-1. Februar
-2007
-1. Februar
-2007
-1. Februar
-2007
+
+37
+
+0.812.122.2
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Vereinigtes Königreich
+Bermudas
+Falklandinseln
+Guernsey
+Insel Man
+Jersey
+Kaimaninseln
+Vietnam
+Zypern
+
+25. April
+25. April
+25. April
+25. April
+25. April
+25. April
+25. April
+2. Oktober
+8. September
 
 *
 
 a
 b
 
-Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Organisation der Vereinten
-Nationen für Bildung, Wissenschaft und Kultur (UNESCO): http://portal.unesco.org
-(siehe «Textes normatifs») eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
-Das Übereinkommen gilt nicht für Grönland und die Färöer Inseln.
-Das Übereinkommen gilt nicht für Tokelau.
-
-37
-
-0.812.122.2
-
 38
 
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+Inkrafttreten
+
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2009 B
+2009
+
+1. Februar
+2007
+1. Februar
+2007
+1. Februar
+2007
+1. Februar
+2007
+1. Februar
+2007
+1. Februar
+2007
+1. Februar
+2007
+1. Dezember 2009
+1. November 2009
+
+Vorbehalte und Erklärungen
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): http://portal.unesco.org (siehe
+«Textes normatifs») eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Das Übereinkommen gilt nicht für Grönland und die Färöer Inseln.
+Das Übereinkommen gilt nicht für Tokelau.
