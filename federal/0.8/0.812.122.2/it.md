@@ -4,8 +4,8 @@ sr: "0.812.122.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/95"
 title: "Convenzione internazionale del 19 ottobre 2005 contro il doping nello sport (con allegato e appendici)"
 lang: "it"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20081201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20081201-it-pdf-a.pdf"
+version: "2009-10-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20091028/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20091028-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 giugno 20082
 Ratificata dalla Svizzera con strumenti depositati il 23 ottobre 2008
 Entrata in vigore per la Svizzera il 1° dicembre 2008
 
-(Stato 1° dicembre 2008)
+(Stato 28 ottobre 2009)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’Educazione,
 la Scienza e la Cultura (qui di seguito denominata «UNESCO»), riunita a Parigi dal
@@ -849,7 +849,8 @@ calusterone
 fluossimesterone
 formebolone
 nandrolone
-furazabolo (17β-idrossi-17α-metil-5α19-norandrostenedione (estr-4-ene-3,175
+
+5
 
 18
 
@@ -860,7 +861,7 @@ prodotta naturalmente dall’organismo umano.
 
 Doping nello sport. Conv. internazionale
 
-androstan[2,3-c]-furazan)
+furazabolo (17β-idrossi-17α-metil-5αandrostan[2,3-c]-furazan)
 gestrinone
 4-idrossitestosterone (4,17βdiidrossiandrost-4-ene3-one)
 mestanolone
@@ -876,7 +877,7 @@ metiltrienolone (17β-idrossi-17αmetilestra-4,9,11-triene-3-one)
 metiltestosterone
 mibolerone
 
-dione)
+19-norandrostenedione (estr-4-ene-3,17dione)
 norboletone
 norclostebolo
 noretandrolone
@@ -907,7 +908,6 @@ e i seguenti metaboliti o isomeri:
 5α-androstan-3β,17α-diolo
 5α-androstan-3β,17β-diolo
 androst-4-ene-3α,17α-diolo
-androst-4-ene-3α,17β-diolo
 6
 
 androst-5-ene-3β,17α-diolo
@@ -915,7 +915,6 @@ androst-5-ene-3β,17α-diolo
 5-androstenedione (androst-5-ene-3,17dione)
 epi-diidrotestosterone
 3α-idrossi-5α-androstan-17-one
-3β-idrossi-5α-androstan-17-one
 
 Ai fini del presente documento: è considerata «endogena» una sostanza che può essere
 prodotta naturalmente dall’organismo umano.
@@ -924,12 +923,14 @@ prodotta naturalmente dall’organismo umano.
 
 0.812.122.2
 
+androst-4-ene-3α,17β-diolo
 androst-4-ene-3β,17α-diolo
 androst-5-ene-3α,17α-diolo
 androst-5-ene-3α,17β-diolo
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
+3β-idrossi-5α-androstan-17-one
 19-norandrosterone
 19-noretiocolanolone.
 
@@ -969,13 +970,13 @@ si scosta dai normali limiti fisiologici, il laboratorio rende un riscontro anal
 positività.
 In casi estremamente rari, è possibile riscontrare nelle urine boldenone di origine
 endogena nelle concentrazioni costanti e molto esigue di qualche nanogrammmo per
-millilitro (ng/ml). Quando un laboratorio riscontra una tale bassa concentrazione di
 20
 
 Doping nello sport. Conv. internazionale
 
 0.812.122.2
 
+millilitro (ng/ml). Quando un laboratorio riscontra una tale bassa concentrazione di
 boldenone e un metodo analitico affidabile (per esempio IRMS) non è riuscito ad
 accertare l’origine esogena della sostanza, si possono eseguire ulteriori indagini,
 compreso il riesame di tutti i controlli precedenti e/o successivi. Se non è stato
@@ -1028,7 +1029,6 @@ biologico/i, di (un) marcatore(i) diagnostico(i) o di fattori di rilascio di uno
 summenzionati ormoni, oppure ogni altro risultato che confermi l’origine esogena
 della sostanza riscontrata è considerato un’indicazione dell’uso di una sostanza
 vietata ed è reso un riscontro analitico di positività.
-
 21
 
 0.812.122.2
@@ -1604,7 +1604,7 @@ all’AMA le domande mediche presentate da sportivi di livello internazionale co
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
-Campo d’applicazione il 17 novembre 2008
+Campo di applicazione il 28 ottobre 20099
 Stati partecipanti
 
 Ratifica
@@ -1612,71 +1612,77 @@ Adesione (A)
 
 Albania
 Algeria
+Andorra
+Angola
 Arabia Saudita
 Argentina*
 Australia
 Austria
 Azerbaigian
 Bahamas
+Bahrein
 Bangladesh
 Barbados
+Belarus
 Belgio
 Bolivia
+Bosnia e Erzegovina
+Botswana
 Brasile
 Brunei
 Bulgaria
+Burkina Faso
 Burundi
 Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cina
-Cook, Isole
-Corea del Sud
-Costa d’Avorio
+Cipro
+Colombia
+Corea (Sud)
+Côte d'Ivoire
 Croazia
 Cuba
 Danimarcaa
 Ecuador
 Egitto
 El Salvador
-Eritrea
-Estonia
-Etiopia
-Finlandia
-Francia
-Gabon
-Germania
-Ghana
-Giamaica
-Giappone
-Grecia
-Guatemala
 
 31 dicembre
 29 dicembre
+27 gennaio
+29 giugno
 22 maggio
 29 dicembre
 17 gennaio
 19 luglio
 23 luglio
 12 ottobre
+15 dicembre
 22 ottobre
 21 dicembre
+18 febbraio
 19 giugno
 15 novembre
+22 aprile
+6 agosto
 18 dicembre
 31 marzo
 12 gennaio
+12 novembre
 5 settembre
 9 aprile
 15 ottobre
 29 novembre
 5 giugno
+30 aprile
 10 ottobre
 9 ottobre
-15 febbraio
+8 settembre
+31 agosto
 5 febbraio
 29 luglio
 3 ottobre
@@ -1685,18 +1691,8 @@ Guatemala
 22 marzo
 23 maggio
 5 settembre
-19 agosto
-17 agosto
-30 luglio
-22 dicembre
-5 febbraio
-27 novembre
-31 maggio
-31 dicembre
-2 agosto
-26 dicembre
-31 dicembre
-17 marzo
+
+9
 
 32
 
@@ -1704,27 +1700,36 @@ Entrata in vigore
 
 2006 A
 2006
+2009 A
+2009 A
 2008 A
 2006
 2006
 2007
 2007 A
 2006
-2007
-2006
-2008
-2006
-2007
 2008
 2007
+2006
+2009 A
+2008
+2006
+2009
+2009 A
+2007
+2008
+2007
+2008
 2007
 2008 A
 2007 A
 2005
 2008
+2007
 2008
 2006 A
-2006 A
+2009
+2009
 2007
 2008
 2007
@@ -1733,106 +1738,66 @@ Entrata in vigore
 2007 A
 2007
 2008 A
-2008
-2007
-2008
-2006
-2007
-2007
-2007
-2006
-2006
-2006
-2006
-2008
 
-1° febbraio
-1° febbraio
-1° luglio
-1° febbraio
-1° febbraio
-1° settembre
-1° settembre
-1° febbraio
-1° dicembre
-1° febbraio
-1° agosto
-1° febbraio
-1° febbraio
-1° maggio
+1° febbraio 2007
+1° febbraio 2007
 1° marzo
-1° novembre
-1° giugno
-1° dicembre
-1° febbraio
+2009
 1° agosto
-1° dicembre
-1° febbraio
-1° febbraio
-1° aprile
-1° settembre
-1° dicembre
-1° settembre
-1° febbraio
-1° maggio
+2009
 1° luglio
-1° novembre
-1° ottobre
-1° ottobre
-1° settembre
-1° febbraio
+2008
+1° febbraio 2007
+1° febbraio 2007
+1° settembre 2007
+1° settembre 2007
+1° febbraio 2007
+1° febbraio 2009
+1° dicembre 2007
+1° febbraio 2007
 1° aprile
-1° gennaio
-1° luglio
-1° febbraio
-1° febbraio
-1° febbraio
-1° febbraio
+2009
+1° agosto
+2008
+1° febbraio 2007
+1° giugno
+2009
+1° ottobre
+2009
+1° febbraio 2008
 1° maggio
+2008
+1° marzo
+2007
+1° gennaio 2009
+1° novembre 2007
+1° giugno
+2008
+1° dicembre 2007
+1° febbraio 2007
+1° agosto
+2008
+1° giugno
+2007
+1° dicembre 2008
+1° febbraio 2007
+1° novembre 2009
+1° ottobre
+2009
+1° aprile
+2007
+1° settembre 2008
+1° dicembre 2007
+1° settembre 2008
+1° febbraio 2007
+1° maggio
+2007
+1° luglio
+2007
+1° novembre 2008
 
-2007
-2007
-2008
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2008
-2007
-2008
-2008
-2007
-2007
-2008
-2007
-2007
-2008
-2008
-2007
-2007
-2007
-2008
-2007
-2008
-2007
-2007
-2007
-2008
-2008
-2007
-2008
-2007
-2007
-2008
-2007
-2007
-2007
-2007
-2007
-2008
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 0.812.122.2
 
@@ -1843,33 +1808,225 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Emirati Arabi Uniti
+Eritrea
+Estonia
+Etiopia
+Finlandia
+Francia
+Gabon
+Germania
+Ghana
+Giamaica
+Giappone
+Giordania
+Grecia
+Grenada
+Guatemala
+Guinea
+Haiti
 India
 Indonesia
 Irlanda
 Islanda
+Isole Cook
 Italia
+Kenya
 Kuwait
 Lettonia
 Libia
 Lituania
 Lussemburgo
 Macedonia
+Malawi
 Malaysia
 Mali
+Marocco
 Maurizio
 Messico
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Namibia
 Nauru
 Niger
 Nigeria
+
+4 agosto
+19 agosto
+17 agosto
+30 luglio
+22 dicembre
+5 febbraio
+27 novembre
+31 maggio
+31 dicembre
+2 agosto
+26 dicembre
+20 gennaio
+31 dicembre
+12 gennaio
+17 marzo
+6 luglio
+17 settembre
+7 novembre
+30 gennaio
+18 luglio
+10 febbraio
+15 febbraio
+27 febbraio
+25 agosto
+13 agosto
+10 aprile
+30 maggio
+2 agosto
+11 dicembre
+9 ottobre
+19 marzo
+20 dicembre
+30 maggio
+15 aprile
+6 luglio
+11 aprile
+19 febbraio
+30 gennaio
+15 ottobre
+22 giugno
+23 ottobre
+29 novembre
+4 maggio
+26 ottobre
+24 febbraio
+
+Entrata in vigore
+
+2009 A
+2008
+2007
+2008
+2006
+2007
+2007
+2007
+2006
+2006
+2006
+2009
+2006
+2009 A
+2008
+2009
+2009
+2007
+2008
+2008
+2006 A
+2006 A
+2008
+2009
+2007 A
+2006 A
+2007
+2006
+2006
+2008
+2009
+2006
+2007
+2009
+2006
+2007
+2008
+2006
+2007 A
+2009 A
+2006
+2006
+2006
+2006
+2006
+
+1° ottobre
+2009
+1° ottobre
+2008
+1° ottobre
+2007
+1° settembre 2008
+1° febbraio 2007
+1° aprile
+2007
+1° gennaio 2008
+1° luglio
+2007
+1° febbraio 2007
+1° febbraio 2007
+1° febbraio 2007
+1° marzo
+2009
+1° febbraio 2007
+1° marzo
+2009
+1° maggio
+2008
+1° settembre 2009
+1° novembre 2009
+1° gennaio 2008
+1° marzo
+2008
+1° settembre 2008
+1° febbraio 2007
+1° febbraio 2007
+1° aprile
+2008
+1° ottobre
+2009
+1° settembre 2007
+1° febbraio 2007
+1° luglio
+2007
+1° febbraio 2007
+1° febbraio 2007
+1° dicembre 2008
+1° maggio
+2009
+1° febbraio 2007
+1° luglio
+2007
+1° giugno
+2009
+1° febbraio 2007
+1° giugno
+2007
+1° aprile
+2008
+1° febbraio 2007
+1° dicembre 2007
+1° agosto
+2009
+1° febbraio 2007
+1° febbraio 2007
+1° febbraio 2007
+1° febbraio 2007
+1° febbraio 2007
+33
+
+0.812.122.2
+
+Sostanze terapeutiche. Materiale medico e di laboratorio
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
 Norvegia
 Nuova Zelandab
 Oman
 Paesi Bassi
+Antille olandesi
 Aruba
 Pakistan
 Palau
@@ -1881,41 +2038,41 @@ Portogallo
 Qatar
 Regno Unito
 Bermuda
-Cayman, Isole
-Falkland, Isole
 Guernesey
+Isola di Man
+Isole Caimane
+Isole Falkland
 Jersey
-Man, Isola di
-Repubblica Ceca
 Romania
+Russia
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Samoa
+Seicelle
+Senegal
+Serbia
+Singapore
+Slovacchia
+Slovenia
+Somalia
+Spagna
+Stati Uniti*
+Sudafrica
+Suriname
+Svezia
+Svizzera
+Thailandia
+Trinidad e Tobago
+Tunisia
+Turchia
+Ucraina
 
-7 novembre
-30 gennaio
-18 luglio
-10 febbraio
-27 febbraio
-13 agosto
-10 aprile
-30 maggio
-2 agosto
-11 dicembre
-9 ottobre
-20 dicembre
-30 maggio
-6 luglio
-11 aprile
-19 febbraio
-30 gennaio
-15 ottobre
-23 ottobre
-29 novembre
-4 maggio
-26 ottobre
-24 febbraio
 13 gennaio
 23 dicembre
 9 luglio
-17 novembre
+1° gennaio
+12 maggio
 17 novembre
 4 febbraio
 23 settembre
@@ -1932,272 +2089,192 @@ Romania
 25 aprile
 25 aprile
 25 aprile
-30 aprile
 23 ottobre
-
-Entrata in vigore
-
-2007
-2008
-2008
-2006 A
-2008
-2007 A
-2006 A
-2007
-2006
-2006
-2008
-2006
-2007
-2006
-2007
-2008
-2006
-2007 A
-2006
-2006
-2006
-2006
-2006
-2006
-2005
-2007
-2006
-2006
-2008
-2008 A
-2007
-2008
-2006
-2007 A
-2007
-2007
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2007
-2006
-
-1° gennaio
-1° marzo
-1° settembre
-1° febbraio
-1° aprile
-1° settembre
-1° febbraio
-1° luglio
-1° febbraio
-1° febbraio
-1° dicembre
-1° febbraio
-1° luglio
-1° febbraio
-1° giugno
-1°aprile
-1°febbraio
-1° dicembre
-1° febbraio
-1° febbraio
-1° febbraio
-1° febbraio
-1° febbraio
-1° febbraio
-1° febbraio
-1° settembre
-1° febbraio
-1° febbraio
-1° aprile
-1° novembre
-1° gennaio
-1° dicembre
-1° febbraio
-1° marzo
-1° giugno
-1° ottobre
-1° febbraio
-1° febbraio
-1° febbraio
-1° febbraio
-1° febbraio
-1° febbraio
-1° febbraio
-1° giugno
-1° febbraio
-
-2008
-2008
-2008
-2007
-2008
-2007
-2007
-2007
-2007
-2007
-2008
-2007
-2007
-2007
-2007
-2008
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2008
-2008
-2008
-2008
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-33
-
-0.812.122.2
-
-Sostanze terapeutiche. Materiale medico e di laboratorio
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
-Russia
-Saint Kitts e Nevis
-Samoa
-Santa Lucia
-Seicelle
-Senegal
-Singapore
-Slovacchia
-Slovenia
-Spagna
-Stati Uniti d’America*
-Sudafrica
-Svezia
-Svizzera
-Thailandia
-Trinidad e Tobago
-Tunisia
-Ucraina
-Ungheria
-Uruguay
-
 29 dicembre
 14 aprile
-8 agosto
 7 dicembre
+25 agosto
+8 agosto
 5 luglio
 29 aprile
+19 giugno
 5 novembre
 26 gennaio
 18 settembre
+14 ottobre
 25 ottobre
 25 agosto
 30 novembre
+20 luglio
 9 novembre
 23 ottobre
 15 gennaio
 9 marzo
 26 dicembre
+9 giugno
 8 novembre
-29 agosto
-28 aprile
-
-*
-
-a
-b
 
 34
 
 Entrata in vigore
 
 2006
+2005
+2007
+1000
+2009
+2006
 2008
+2008 A
+2007
+2008
+2006
+2007 A
 2007
 2007
 2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
+2006
 2008
+2007
+2009 A
+2007
+2006
+2008
+2009
 2007 A
 2007
 2008 A
+2009
 2006
 2008
 2006
+2009 A
 2005
 2008 A
 2007
 2007 A
 2006
+2009
 2006
-2007
-2008
 
-1° febbraio
-1° giugno
-1° ottobre
-1° febbraio
-1° febbraio
-1° giugno
-1° gennaio
+1° febbraio 2007
+1° febbraio 2007
+1° settembre 2007
+1° gennaio 1000
+12 maggio
+2009
+1° febbraio 2007
+1° aprile
+2008
+1° novembre 2008
+1° gennaio 2008
+1° dicembre 2008
+1° febbraio 2007
 1° marzo
-1° novembre
-1° febbraio
+2007
+1° giugno
+2007
 1° ottobre
-1° febbraio
-1° febbraio
-1° dicembre
+2007
+1° febbraio 2007
+1° febbraio 2007
+1° febbraio 2007
+1° febbraio 2007
+1° febbraio 2007
+1° febbraio 2007
+1° febbraio 2007
+1° febbraio 2007
+1° febbraio 2007
+1° giugno
+2008
+1° febbraio 2008
+1° ottobre
+2009
+1° ottobre
+2007
+1° febbraio 2007
+1° giugno
+2008
+1° agosto
+2009
+1° gennaio 2008
 1° marzo
+2007
+1° novembre 2008
+1° dicembre 2009
+1° febbraio 2007
+1° ottobre
+2008
+1° febbraio 2007
+1° settembre 2009
+1° febbraio 2007
+1° dicembre 2008
+1° marzo
+2007
 1° maggio
-1° febbraio
-1° febbraio
+2007
+1° febbraio 2007
+1° agosto
+2009
+1° febbraio 2007
+
+0.812.122.2
+
+Doping nello sport. Conv. internazionale
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Uganda
+Ungheria
+Uruguay
+Venezuela
+Vietnam
+Zambia
+
+27 ottobre
+29 agosto
+28 aprile
+13 agosto
+2 ottobre
+2 dicembre
+
+*
+
+a
+b
+
+Entrata in vigore
+
+2008 A
+2007
+2008
+2009
+2009 A
+2008 A
+
+1° dicembre
 1° ottobre
 1° giugno
+1° ottobre
+1° dicembre
+1° febbraio
 
-2007
 2008
 2007
 2008
-2007
-2008
-2008
-2007
-2008
-2007
-2008
-2007
-2007
-2008
-2007
-2007
-2007
-2007
-2007
-2008
+2009
+2009
+2009
 
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
@@ -2206,3 +2283,11 @@ l’educazione, la scienza e la cultura (UNESCO): http://portal.unesco.org («Le
 Sezione Trattati internazionali, 3003 Berna.
 La Conv. non si applica alla Groenlandia e alle Isole Faeröer.
 La Conv. non si applica a Tokelau.
+
+35
+
+0.812.122.2
+
+36
+
+Sostanze terapeutiche. Materiale medico e di laboratorio
