@@ -4,8 +4,8 @@ sr: "0.732.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/505_527_527"
 title: "Statuto dell'Agenzia internazionale dell'energia nucleare, del 26 ottobre 1956 (con All.)"
 lang: "it"
-version: "2005-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/505_527_527/20050210/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-505_527_527-20050210-it-pdf-a.pdf"
+version: "2009-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/505_527_527/20091030/it/pdf-a/fedlex-data-admin-ch-eli-cc-1958-505_527_527-20091030-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 18 marzo 19572
 Istrumento di ratificazione depositato per la Svizzera il 5 aprile 1957
 Entrato in vigore per la Svizzera il 29 luglio 1957
 
-(Stato 29 marzo 2005)
+(Stato 30 ottobre 2009)
 
 Art. I
 
@@ -45,8 +45,8 @@ A. L’Agenzia ha i compiti seguenti:
 1.
 
 promuovere e agevolare, nel mondo intero, lo sviluppo e l’uso pratico
-dell’energia nucleare a scopi di pace e l’indagine in tale campo; operare come intermediaria, ove sia richiesta, per ottenere tra i suoi membri la prestazione di servigi e la fornitura di materiali, attrezzature o impianti: compiere
-ogni opera, o prestare tutti i servigi, intesi a contribuire allo sviluppo e
+dell’energia nucleare a scopi di pace e l’indagine in tale campo; operare
+come intermediaria, ove sia richiesta, per ottenere tra i suoi membri la prestazione di servigi e la fornitura di materiali, attrezzature o impianti: compiere ogni opera, o prestare tutti i servigi, intesi a contribuire allo sviluppo e
 all’uso pratico dell’energia nucleare a scopi di pace, come anche all’indagine
 in tale campo;
 
@@ -63,11 +63,11 @@ secondare lo scambio di informazioni scientifiche e tecniche sull’uso
 dell’energia nucleare a scopi di pace;
 
 RU 1958 527; FF 1957 1829 ediz. ted. 853 ediz. franc.
+1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
 RU 1958 525
-1
 
 1
 
@@ -91,14 +91,18 @@ il suo controllo, non siano usati in maniera da servire a fini militari; estende
 elaborare e stabilire, di concerto e, ove sia il caso, in collaborazione con gli
 organi competenti delle Nazioni Unite e le istituzioni tecniche interessate,
 norme di sicurezza intese a tutelare la sanità e a restringere al minimo i pericoli ai quali sono esposti le persone e i beni (comprese norme analoghe
-quanto alle condizioni di lavoro); disporre affinché tali norme siano applicate nelle sue operazioni o in quelle attenenti all’uso di materiali, servigi, attrezzature e informazioni forniti dall’Agenzia, oppure a sua domanda o sotto
-la sua direzione o il suo controllo; disporre affinché tali norme siano, a domanda delle parti, applicate alle operazioni fatte in virtù d’un accordo bilaterale o collettivo, oppure, a domanda di uno Stato, a una o a un’altra attività
-del medesimo, nel campo dell’energia nucleare;
+quanto alle condizioni di lavoro); disporre affinché tali norme siano applicate nelle sue operazioni o in quelle attenenti all’uso di materiali, servigi,
+attrezzature e informazioni forniti dall’Agenzia, oppure a sua domanda o
+sotto la sua direzione o il suo controllo; disporre affinché tali norme siano, a
+domanda delle parti, applicate alle operazioni fatte in virtù d’un accordo
+bilaterale o collettivo, oppure, a domanda di uno Stato, a una o a un’altra
+attività del medesimo, nel campo dell’energia nucleare;
 
 7.
 
 acquistare o stabilire gli arredamenti, gli impianti e le attrezzature necessari
-all’esercizio dei suoi compiti, allorché quelli dei quali potrebbe per altro disporre nella regione di cui si tratta non fossero disponibili se non a condizioni che essa stima insoddisfacenti.
+all’esercizio dei suoi compiti, allorché quelli dei quali potrebbe per altro
+disporre nella regione di cui si tratta non fossero disponibili se non a condizioni che essa stima insoddisfacenti.
 
 B. Nell’esercizio dei suoi compiti, l’Agenzia:
 
@@ -107,7 +111,8 @@ B. Nell’esercizio dei suoi compiti, l’Agenzia:
 1.
 
 opera in conformità degli scopi, e delle norme, stabiliti dalle Nazioni Unite
-ai fini di promuovere la pace e la cooperazione internazionali, conformemente alla politica, seguita dalle medesime, intesa a conseguire un fermo disarmo universale, e secondo che disponga qualsiasi accordo internazionale,
+ai fini di promuovere la pace e la cooperazione internazionali, conformemente alla politica, seguita dalle medesime, intesa a conseguire un fermo
+disarmo universale, e secondo che disponga qualsiasi accordo internazionale,
 conchiuso in applicazione di tale politica;
 
 2.
@@ -124,7 +129,9 @@ bisogni delle aree depresse;
 
 presenta rapporti annuali sui suoi lavori all’Assemblea generale delle Nazioni Unite e, ove occorra, al Consiglio di sicurezza. Se, nell’ambito dei suoi
 lavori, sorgessero problemi attenenti alla competenza di quest’ultimo, essa
-ne deferirà la decisione al medesimo, al quale spetta la principale responsabilità del mantenimento della pace e della sicurezza internazionali; essa parimente può prendere i provvedimenti permessi nel presente Statuto, in particolare quelli previsti nella lettera C dell’articolo XII;
+ne deferirà la decisione al medesimo, al quale spetta la principale responsabilità del mantenimento della pace e della sicurezza internazionali; essa
+parimente può prendere i provvedimenti permessi nel presente Statuto, in
+particolare quelli previsti nella lettera C dell’articolo XII;
 
 5.
 
@@ -196,30 +203,55 @@ D. La Conferenza generale può discutere qualsiasi faccenda o questione attenent
 presente Statuto o concernente i poteri e i compiti di qualunque organo in esso
 previsto e fare raccomandazioni sulle medesime ai membri dell’Agenzia, al Consiglio direttivo5 oppure così a questo come a quelli.
 E. La Conferenza generale:
-1. elegge i membri del Consiglio direttivo6 conformemente all’articolo VI;
-2. approva l’ammissione di nuovi membri conformemente all’articolo IV;
-3. sospende i privilegi e i diritti di membro conformemente all’articolo XIX;
-4. esamina il rapporto annuale del Consiglio direttivo7;
-5. approva, conformemente all’articolo XIV, il bilancio di previsione
-dell’Agenzia, raccomandato dal Consiglio direttivo8 o lo rimanda a quest’ultimo con le sue raccomandazioni su l’insieme o una parte di esso, affinché le
+1.
+
+elegge i membri del Consiglio direttivo6 conformemente all’articolo VI;
+
+2.
+
+approva l’ammissione di nuovi membri conformemente all’articolo IV;
+
+3.
+
+sospende i privilegi e i diritti di membro conformemente all’articolo XIX;
+
+4.
+
+esamina il rapporto annuale del Consiglio direttivo7;
+
+5.
+
+approva, conformemente all’articolo XIV, il bilancio di previsione dell’Agenzia, raccomandato dal Consiglio direttivo8 o lo rimanda a quest’ultimo con le sue raccomandazioni su l’insieme o una parte di esso, affinché le
 trasmetta nuovi disegni;
-6. approva i rapporti da presentare alle Nazioni Unite, secondo che prescrive
+
+6.
+
+approva i rapporti da presentare alle Nazioni Unite, secondo che prescrive
 l’accordo che stabilisce le relazioni tra l’Agenzia e le Nazioni Unite, eccetto
 i rapporti menzionati nella lettera C dell’articolo XII, oppure li rimanda al
 Consiglio esecutivo con le sue raccomandazioni;
-7. approva tutti gli accordi, previsti nell’articolo XVI, tra l’Agenzia e le Nazioni Unite o altre organizzazioni, oppure li rimanda al Consiglio esecutivo con
+
+7.
+
+approva tutti gli accordi, previsti nell’articolo XVI, tra l’Agenzia e le Nazioni Unite o altre organizzazioni, oppure li rimanda al Consiglio esecutivo con
 le sue raccomandazioni, affinché le trasmetta nuovi disegni;
-8. approva le norme e le restrizioni secondo le quali il Consiglio esecutivo può
+
+8.
+
+approva le norme e le restrizioni secondo le quali il Consiglio esecutivo può
 contrarre mutui, conformemente alla lettera G dell’articolo XIV; approva le
 norme secondo le quali l’Agenzia può accettare contributi volontari; approva, conformemente alla lettera F dell’articolo XIV, l’uso che può essere fatto
 del fondo generale menzionato in tale lettera;
-9. approva gli emendamenti al presente Statuto, conformemente alla lettera C
+
+9.
+
+approva gli emendamenti al presente Statuto, conformemente alla lettera C
 dell’articolo XVIII;
+
 10. approva la nomina del Direttore generale, conformemente alla lettera A
 dell’articolo VII.
 F. La Conferenza generale può:
-1. deliberare su ogni faccenda ad essa deferita dal Consiglio direttivo9 a tale
-scopo;
+1.
 5
 6
 7
@@ -227,6 +259,9 @@ scopo;
 9
 
 4
+
+deliberare su ogni faccenda ad essa deferita dal Consiglio direttivo9 a tale
+scopo;
 
 Ora: Consiglio dei governatori.
 Ora: Consiglio dei governatori.
@@ -236,11 +271,13 @@ Ora: Consiglio dei governatori.
 
 Agenzia internazionale dell'energia nucleare. Statuto
 
-0.732.011
+2.
 
-2. sottoporre argomenti all’esame del Consiglio direttivo10 e invitarlo a presentare rapporti su qualsiasi faccenda attenente ai compiti dell’Agenzia.
 Art. VI
 
+0.732.011
+
+sottoporre argomenti all’esame del Consiglio direttivo10 e invitarlo a presentare rapporti su qualsiasi faccenda attenente ai compiti dell’Agenzia.
 Consiglio dei Governatori11
 
 A.12 Il Consiglio dei governatori è composto come segue:
@@ -253,9 +290,9 @@ A.12 Il Consiglio dei governatori è composto come segue:
 1.
 
 Il Consiglio dei governatori uscente nomina come membri del Consiglio i
-dieci Membri dell’Agenzia più progrediti nel settore della tecnologia
-dell’energia nucleare, compresa la produzione di materie grezze, e il Membro più progredito nel settore della tecnologia dell’energia nucleare, compresa la produzione di materie grezze, di ciascuna delle seguenti regioni, non
-includenti alcuno dei 10 Membri di cui sopra:
+dieci Membri dell’Agenzia più progrediti nel settore della tecnologia dell’energia nucleare, compresa la produzione di materie grezze, e il Membro
+più progredito nel settore della tecnologia dell’energia nucleare, compresa la
+produzione di materie grezze, di ciascuna delle seguenti regioni, non includenti alcuno dei 10 Membri di cui sopra:
 1. America del Nord
 2. America latina
 3. Europa occidentale
@@ -270,10 +307,11 @@ includenti alcuno dei 10 Membri di cui sopra:
 La Conferenza generale elegge nel Consiglio dei governatori:
 a) venti Membri dell’Agenzia, tenendo debitamente conto di un’equa rappresentanza in Consiglio dei Membri delle regioni elencate in A-1 del
 presente articolo, in modo che il Consiglio comprenda in ogni momento
-in questa categoria cinque rappresentanti della regione «America latina», quattro rappresentanti della regione «Europa occidentale», tre rappresentanti della regione «Europa orientale», quattro rappresentanti
-della regione «Africa», due rappresentanti della regione «Medio Oriente» e «Asia del Sud», un rappresentante della regione «Asia del Sud-Est
-e Pacifico» e un rappresentante della regione «Estremo Oriente». Nessun membro di questa categoria può, spirato il mandato, essere rieletto
-nella categoria per un nuovo mandato
+in questa categoria cinque rappresentanti della regione «America latina», quattro rappresentanti della regione «Europa occidentale», tre rappresentanti della regione «Europa orientale», quattro rappresentanti della regione «Africa», due rappresentanti della regione «Medio Oriente» e
+«Asia del Sud», un rappresentante della regione «Asia del Sud-Est e
+Pacifico» e un rappresentante della regione «Estremo Oriente». Nessun
+membro di questa categoria può, spirato il mandato, essere rieletto nella
+categoria per un nuovo mandato
 b) un altro membro tra i Membri delle regioni seguenti:
 Medio Oriente e Asia del Sud
 Asia del Sud-Est e Pacifico
@@ -299,10 +337,10 @@ Africa
 Medio Oriente e Asia del Sud
 Asia del Sud-Est e Pacifico
 
-B.13 Le nomine previste al capoverso Al del presente articolo avvengono entro i 60
-giorni precedenti la sessione annua ordinaria della Conferenza generale. Le elezioni
-previste al capoverso A2 del presente articolo avvengono durante le sessioni annuali
-ordinarie della Conferenza generale.
+B.13 Le nomine previste al capoverso Al del presente articolo avvengono entro i
+60 giorni precedenti la sessione annua ordinaria della Conferenza generale. Le
+elezioni previste al capoverso A2 del presente articolo avvengono durante le sessioni
+annuali ordinarie della Conferenza generale.
 C.14 I Membri rappresentati nel Consiglio dei governatori, in virtù del capoverso Al
 del presente articolo, esercitano la loro funzione dalla fine della sessione annua
 ordinaria della Conferenza generale successiva alla loro nomina fino alla fine della
@@ -314,7 +352,8 @@ fine della seconda sessione annua ordinaria successivamente tenuta dalla Confere
 generale.
 E. Ogni membro del Consiglio direttivo16 ha diritto a un voto. Le deliberazioni
 concernenti l’ammontare del bilancio di previsione dell’Agenzia sono prese a maggioranza dei due terzi dei membri presenti e votanti, secondo che dispone la lettera
-H dell’articolo XIV Le deliberazioni sulle altre faccende, compresa la determinazione di nuove faccende o di categorie di faccende per le quali è richiesta una maggioranza di due terzi sono prese a maggioranza dei membri presenti e votanti. Il Consiglio direttivo17 è in numero, quando in esso sono rappresentati i due terzi dei
+H dell’articolo XIV Le deliberazioni sulle altre faccende, compresa la determinazione di nuove faccende o di categorie di faccende per le quali è richiesta una maggioranza di due terzi sono prese a maggioranza dei membri presenti e votanti. Il
+Consiglio direttivo17 è in numero, quando in esso sono rappresentati i due terzi dei
 membri.
 F. Il Consiglio direttivo18 può adempiere i compiti dell’Agenzia in conformità dei
 presente Statuto, riservate le sue responsabilità rispetto alla Conferenza generale in
@@ -372,8 +411,7 @@ nominato dal Consiglio direttivo23 con l’approvazione della Conferenza general
 per un periodo di quattro anni. Esso è il funzionario più alto dell’Agenzia.
 B. Il direttore generale è responsabile dell’assunzione, dell’organizzazione e della
 direzione del personale; esso è sottoposto all’autorità e alla vigilanza del Consiglio
-direttivo24. Esso adempie il suo ufficio conformemente ai regolamenti dati dal
-Consiglio direttivo25.
+direttivo24. Esso adempie il suo ufficio conformemente ai regolamenti dati dal Consiglio direttivo25.
 C. Il personale è composto di periti scientifici e tecnici e di qualunque altro agente
 che abbia le qualità richieste, necessari all’attuazione degli scopi e all’adempimento
 dei compiti dell’Agenzia. L’Agenzia si attiene al criterio secondo il quale il numero
@@ -384,8 +422,7 @@ tenuto conto dei contributi dei membri all’Agenzia e dell’importanza di una 
 fatta rispetto a un fondamento geografico quanto più esteso.
 E. Le condizioni d’assunzione, rimunerazione e licenziamento del personale sono
 conformi al regolamenti stabiliti dal Consiglio direttivo26 con riserva delle disposizioni del presente Statuto e delle norme generali raccomandate dal Consiglio direttivo27 e approvate dalla Conferenza generale.
-F. Nell’adempimento dei loro doveri, il direttore generale e il personale non
-domandano né accettano istruzioni fuori dell’Agenzia. Essi si astengono da ogni atto
+
 20
 21
 22
@@ -410,6 +447,8 @@ Ora: Consiglio dei governatori.
 
 Energia
 
+F. Nell’adempimento dei loro doveri, il direttore generale e il personale non
+domandano né accettano istruzioni fuori dell’Agenzia. Essi si astengono da ogni atto
 che non sia comportabile con il loro stato di funzionari dell’Agenzia; con riserva
 delle loro responsabilità verso la medesima, essi non devono rivelare alcun segreto
 di fabbricazione o altra notizia riservata di cui avessero avuto conoscenza nelle
@@ -438,7 +477,8 @@ membro che li fornisce, essere immagazzinati dal medesimo oppure, con il consens
 di esso, depositati nei magazzini dell’Agenzia.
 B. I membri possono parimente mettere a disposizione dell’Agenzia materiali
 grezzi, quali sono definiti nell’articolo XX, e altri materiali. Il Consiglio direttivo28
-determina le quantità di siffatti materiali che l’Agenzia accetterà in virtù degli accordi previsti nell’articolo XIII.
+determina le quantità di siffatti materiali che l’Agenzia accetterà in virtù degli
+accordi previsti nell’articolo XIII.
 C. Ogni membro notifica all’Agenzia le quantità, la forma e la composizione di
 materiali fissili speciali, dei materiali grezzi e altri che esso è pronto, secondo le sue
 leggi, a mettere a disposizione della medesima, immediatamente o nello spazio di
@@ -446,7 +486,6 @@ tempo previsto dal Consiglio direttivo29.
 D. A domanda dell’Agenzia, ogni membro è tenuto a fornire senza indugio a un
 altro membro, o gruppo di membri, le quantità di materiali da essa stabilite, tolti da
 quelli che il membro ha messo a disposizione della medesima, come anche a fornire
-senza indugio all’Agenzia stessa i materiali di cui realmente abbisogna per l’esercizio dei suoi impianti e proseguire in essi le ricerche scientifiche.
 28
 29
 
@@ -459,7 +498,10 @@ Agenzia internazionale dell'energia nucleare. Statuto
 
 0.732.011
 
-E. Le quantità, la forma e la composizione dei materiali forniti da un membro possono da questo essere mutate, in ogni tempo, con l’approvazione del Consiglio direttivo30.
+senza indugio all’Agenzia stessa i materiali di cui realmente abbisogna per l’esercizio dei suoi impianti e proseguire in essi le ricerche scientifiche.
+E. Le quantità, la forma e la composizione dei materiali forniti da un membro
+possono da questo essere mutate, in ogni tempo, con l’approvazione del Consiglio
+direttivo30.
 F. Una prima notificazione giusta la lettera C del presente articolo dev’essere fatta
 nei tre mesi che seguono l’entrata in vigore del presente Statuto rispetto al membro
 interessato. In quanto il Consiglio direttivo31 non risolva altrimenti, i primi materiali
@@ -498,12 +540,12 @@ le misure sanitarie e di sicurezza adeguate;
 
 5.
 
-le abitazioni e gli edifici amministrativi per il personale necessario a tali bisogni.
+le abitazioni e gli edifici amministrativi per il personale necessario a tali
+bisogni.
 
 J. I materiali forniti in virtù del presente articolo sono usati nella maniera stabilita
-dal Consiglio direttivo33 in conformità delle disposizioni del presente Statuto.
-Nessun membro può esigere che i materiali da esso forniti all’Agenzia siano tenuti
-in serbo, oppure siano adoperati secondo un suo disegno particolare.
+dal Consiglio direttivo33 in conformità delle disposizioni del presente Statuto. Nessun membro può esigere che i materiali da esso forniti all’Agenzia siano tenuti in
+serbo, oppure siano adoperati secondo un suo disegno particolare.
 
 30
 31
@@ -674,7 +716,8 @@ Energia
 approvare i metodi di trattamento chimico dei materiali irradiati, unicamente
 allo scopo di assicurare che esso non si presterà alla distrazione di materiale
 a fini militari e sarà conforme alle norme sanitarie e di sicurezza applicabili;
-esigere che i materiali fissili speciali, ricuperati o ricavati come prodotti secondari, siano adoperati a scopi di pace, osservate le misure di sicurezza
+esigere che i materiali fissili speciali, ricuperati o ricavati come prodotti
+secondari, siano adoperati a scopi di pace, osservate le misure di sicurezza
 spettanti all’Agenzia, per lavori d’indagine, oppure nei reattori già costrutti o
 da costruire, i quali saranno indicati dal membro o dai membri interessati;
 esigere che i materiali fissili speciali ricuperati o ricavati come prodotti
@@ -694,13 +737,15 @@ di ogni materiale fissile, e all’accertamento che non siano stati violati
 l’obbligo di non adoperarli a fini militari, previsto nel numero 4 della lettera
 F dell’articolo XI, le norme sanitarie o di sicurezza previste nel numero 2
 della lettera A del presente articolo, né qualsiasi altra disposizione
-dell’accordo conchiuso tra l’Agenzia e lo Stato o gli Stati interessati. A domanda dello Stato interessato, gli ispettori designati dall’Agenzia sono accompagnati da rappresentanti delle autorità del medesimo, con riserva che
+dell’accordo conchiuso tra l’Agenzia e lo Stato o gli Stati interessati. A
+domanda dello Stato interessato, gli ispettori designati dall’Agenzia sono
+accompagnati da rappresentanti delle autorità del medesimo, con riserva che
 non siano ritardati o altrimenti incomodati nell’esercizio del loro ufficio;
 
 7.
 
-sospendere l’aiuto o desistere dal medesimo e riprendere i materiali e gli impianti che essa o un membro ha fornito per l’esecuzione del progetto, qualora lo Stato o gli Stati beneficiari, i quali non avessero adempiuto o avessero
-violato le condizioni, non prendano, entro un congruo spazio di tempo, i
+sospendere l’aiuto o desistere dal medesimo e riprendere i materiali e gli
+impianti che essa o un membro ha fornito per l’esecuzione del progetto, qualora lo Stato o gli Stati beneficiari, i quali non avessero adempiuto o avessero violato le condizioni, non prendano, entro un congruo spazio di tempo, i
 provvedimenti correttivi domandati.
 
 B. L’Agenzia istituisce, se è necessario, un corpo dì ispettori. Essi sono incaricati di
@@ -744,8 +789,7 @@ Disposizioni finanziarie
 
 A. Il Consiglio direttivo40 presenta ogni anno alla Conferenza generale un disegno
 di bilancio di previsione delle spese dell’Agenzia. Per agevolare al Consiglio un tale
-compito, il disegno è allestito dal direttore generale. L’Assemblea generale
-l’approva oppure lo rinvia al Consiglio con le sue raccomandazioni. In tale caso, il
+compito, il disegno è allestito dal direttore generale. L’Assemblea generale l’approva oppure lo rinvia al Consiglio con le sue raccomandazioni. In tale caso, il
 Consiglio presenta alla Conferenza generale un nuovo disegno di bilancio.
 B. Le spese dell’Agenzia sono divise nelle classi seguenti:
 1.
@@ -782,9 +826,10 @@ Ora: Consiglio dei governatori.
 
 Energia
 
-le spese per i materiali, gli impianti, gli arredamenti e le attrezzature, acquistati o stabiliti dall’Agenzia nell’esercizio dei suoi compiti come anche il costo dei materiali, dei servizi, delle attrezzature e degli impianti da essa forniti
-in virtù di accordi con uno o più membri, eccetto quelle indicate nel numero
-1 della presente lettera.
+le spese per i materiali, gli impianti, gli arredamenti e le attrezzature, acquistati o stabiliti dall’Agenzia nell’esercizio dei suoi compiti come anche il
+costo dei materiali, dei servizi, delle attrezzature e degli impianti da essa
+forniti in virtù di accordi con uno o più membri, eccetto quelle indicate nel
+numero 1 della presente lettera.
 
 C. Nel determinare l’ammontare delle spese indicate nel numero 1b, lettera B, del
 presente articolo, il Consiglio direttivo41 detrae le somme rifuse in virtù di accordi
@@ -860,7 +905,8 @@ B. L’accordo o gli accordi intesi a stabilire le relazioni dell’Agenzia con 
 Unite prevedono che:
 1.
 
-l’Agenzia presenta alle Nazioni Unite i rapporti indicati nei numeri 4 e 5 della lettera B dell’articolo III;
+l’Agenzia presenta alle Nazioni Unite i rapporti indicati nei numeri 4 e 5
+della lettera B dell’articolo III;
 
 2.
 
@@ -879,8 +925,7 @@ sono sottoposte alla Corte Internazionale di Giustizia conformemente allo Statut
 della medesima50, eccetto che le parti non convengano di comporle altrimenti.
 B. Tanto la Conferenza generale come il Consiglio direttivo51 hanno la facoltà,
 sempreché ne siano autorizzati dall’Assemblea generale delle Nazioni Unite, di
-domandare, su ogni questione giuridica circa l’attività dell’Agenzia, il parere
-consultivo della Corte Internazionale di Giustizia.
+domandare, su ogni questione giuridica circa l’attività dell’Agenzia, il parere consultivo della Corte Internazionale di Giustizia.
 
 47
 48
@@ -917,9 +962,7 @@ secondo la medesima procedura.
 C. Gli emendamenti entrano in vigore rispetto a tutti i membri: quando:
 (i)
 
-siano stati approvati dalla Conferenza generale alla maggioranza dei due
-terzi dei membri presenti e votanti, esaminato che abbia le osservazioni a
-ciascun emendamento proposto, presentate dal Consiglio direttivo52;
+siano stati approvati dalla Conferenza generale alla maggioranza dei due terzi dei membri presenti e votanti, esaminato che abbia le osservazioni a ciascun emendamento proposto, presentate dal Consiglio direttivo52;
 
 (ii) siano stati accettati dai due terzi dei membri secondo che dispongono le
 norme costituzionali in vigore presso i medesimi. L’accettazione avviene
@@ -1021,10 +1064,10 @@ Energia
 
 d’accettazione depositati successivamente avranno effetto come prima saranno stati
 comunicati.
-F. Il Governo depositario informerà senza indugio tutti gli Stati firmatari dei presente Statuto, della data del deposito di ciascun strumento di ratificazione e della data
-dell’entrata in vigore dello Statuto. Il Governo depositario informerà senza indugio
-tutti i firmatari e i membri, delle date alle quali gli altri Stati divengono parte dello
-Statuto.
+F. Il Governo depositario informerà senza indugio tutti gli Stati firmatari dei presente Statuto, della data del deposito di ciascun strumento di ratificazione e della
+data dell’entrata in vigore dello Statuto. Il Governo depositario informerà senza
+indugio tutti i firmatari e i membri, delle date alle quali gli altri Stati divengono parte
+dello Statuto.
 G. L’allegato al presente Statuto entrerà in vigore il giorno nel quale lo Statuto sarà
 aperto alla firma.
 Art. XXII
@@ -1069,9 +1112,8 @@ del Belgio, del Brasile, del Canada, della Cecoslovacchia, della Francia, dell�
 del Portogallo, del Regno Unito di Gran Bretagna e Irlanda del Nord, degli Stati
 Uniti d’America, dell’Unione delle Repubbliche Socialiste dei Sovieti, dell’Unione
 Sudafricana e di un rappresentante di ciascuno di sei altri Stati che saranno designati
-dalla Conferenza internazionale sullo Statuto dell’Agenzia internazionale
-dell’energia nucleare. La Commissione preparatoria rimarrà in carica sino all’entrata
-in vigore del presente Statuto e, successivamente, fin tanto che non sia adunata la
+dalla Conferenza internazionale sullo Statuto dell’Agenzia internazionale dell’energia nucleare. La Commissione preparatoria rimarrà in carica sino all’entrata in
+vigore del presente Statuto e, successivamente, fin tanto che non sia adunata la
 Conferenza generale né sia stato costituito il Consiglio direttivo58 secondo che
 dispone l’articolo VI.
 B. Per sopperire alle spese, la Commissione preparatoria potrà chiedere
@@ -1099,8 +1141,9 @@ stabilisce le competenze e i compiti;
 
 3.
 
-prende ogni disposizione utile per la prima sessione della Conferenza generale e, segnatamente, allestisce l’elenco provvisorio delle trattande, come anche un disegno di regolamento interno, essendo inteso che tale sessione sarà
-aperta come prima il presente Statuto sarà entrato in vigore;
+prende ogni disposizione utile per la prima sessione della Conferenza generale e, segnatamente, allestisce l’elenco provvisorio delle trattande, come
+anche un disegno di regolamento interno, essendo inteso che tale sessione
+sarà aperta come prima il presente Statuto sarà entrato in vigore;
 
 4.
 
@@ -1111,7 +1154,6 @@ lettere A, numero 1 e 2, e B dell’articolo VI;
 
 compila per la prima sessione della Conferenza generale e per la prima adunanza del Consiglio direttivo60 studi, rapporti e raccomandazioni sulle questioni alle quali l’Agenzia s’interessa e che esigono un esame immediato, in
 particolare circa:
-a. il finanziamento dell’Agenzia;
 
 Ora: Consiglio dei governatori.
 Ora: Consiglio dei governatori.
@@ -1123,8 +1165,10 @@ Ora: Consiglio dei governatori.
 
 Energia
 
+a.
 b.
 
+il finanziamento dell’Agenzia;
 i programmi e il bilancio di previsione per il primo anno d’attività
 dell’Agenzia;
 i problemi tecnici concernenti il programma delle operazioni future
@@ -1135,13 +1179,6 @@ il luogo della sede permanente dell’Agenzia;
 c.
 d.
 e.
-
-61
-62
-63
-
-20
-
 6.
 
 prepara per la prima adunanza del Consiglio direttivo61 raccomandazioni
@@ -1154,12 +1191,19 @@ a.
 
 b.
 
-fa raccomandazioni alla Conferenza generale, nella prima sessione di essa, e
-al Consiglio direttivo63 nella prima sessione di esso, circa le dipendenze contemplate nell’articolo XVI del presente Statuto, tra l’Agenzia e altre organizzazioni internazionali.
+61
+62
+63
+
+20
 
 intraprende con le Nazioni Unite negoziati intesi a elaborare, conformemente all’articolo XVI del presente Statuto, un disegno d’accordo da
 sottoporre alla prima sessione della Conferenza generale e alla prima
 sessione del Consiglio direttivo62;
+fa raccomandazioni alla Conferenza generale, nella prima sessione di
+essa, e al Consiglio direttivo63 nella prima sessione di esso, circa le
+dipendenze contemplate nell’articolo XVI del presente Statuto, tra
+l’Agenzia e altre organizzazioni internazionali.
 
 Ora: Consiglio dei governatori.
 Ora: Consiglio dei governatori.
@@ -1169,7 +1213,7 @@ Ora: Consiglio dei governatori.
 
 Agenzia internazionale dell'energia nucleare. Statuto
 
-Campo d'applicazione il 10 febbraio 2005
+Campo di applicazione il 30 ottobre 200964
 Stati partecipanti
 
 Ratifica
@@ -1187,9 +1231,11 @@ Armenia
 Australia
 Austria
 Azerbaigian
+Bahrein
 Bangladesh
-Belarus*
+Belarus
 Belgio
+Belize
 Benin
 Bolivia
 Bosnia e Erzegovina
@@ -1197,27 +1243,23 @@ Botswana
 Brasile
 Bulgaria
 Burkina Faso
+Burundi
 Camerun
 Canada
+Ceca, Repubblica
+Ciad
 Cile
 Cina
 Cipro
 Colombia
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
+Côte d'Ivoire
 Croazia
 Cuba
-Côte d'Ivoire
 Danimarca
-Ecuador
-Egitto
-El Salvador
-Emirati Arabi Uniti
-Eritrea
-Estonia
-Etiopia
-Filippine
 
 31 maggio
 23 agosto
@@ -1229,9 +1271,11 @@ Filippine
 29 luglio
 10 maggio
 30 maggio
+23 giugno
 27 settembre
 8 aprile
 29 aprile
+31 marzo
 26 maggio
 15 marzo
 18 ottobre
@@ -1239,27 +1283,25 @@ Filippine
 29 luglio
 17 agosto
 14 settembre
+24 giugno
 13 luglio
 29 luglio
+27 settembre
+2 novembre
 19 settembre
 1° gennaio
 7 giugno
 30 settembre
+15 luglio
 10 ottobre
 8 agosto
 25 marzo
+19 novembre
 12 febbraio
 1° ottobre
-19 novembre
 16 luglio
-3 marzo
-4 settembre
-22 novembre
-15 gennaio
-20 dicembre
-31 gennaio
-30 settembre
-2 settembre
+
+64
 
 Entrata in vigore
 
@@ -1273,9 +1315,11 @@ Entrata in vigore
 1957
 1957
 2001 A
+2009 A
 1972 A
 1957
 1958
+2006 A
 1999 A
 1963
 1995 A
@@ -1283,27 +1327,23 @@ Entrata in vigore
 1957
 1957
 1998 A
+2009 A
 1964 A
 1957
+1993 A
+2005 A
 1960
 1984
 1965 A
 1960
+2009 A
 1961 A
 1957
 1965
+1963 A
 1993 A
 1957
-1963 A
 1957
-1958
-1957
-1957
-1976 A
-2002 A
-1992 A
-1957
-1958
 
 29 luglio
 23 agosto
@@ -1315,9 +1355,11 @@ Entrata in vigore
 29 luglio
 29 luglio
 30 maggio
+23 giugno
 27 settembre
 29 luglio
 29 aprile
+31 marzo
 26 maggio
 15 marzo
 18 ottobre
@@ -1325,27 +1367,23 @@ Entrata in vigore
 29 luglio
 17 agosto
 14 settembre
+24 giugno
 13 luglio
 29 luglio
+27 settembre
+2 novembre
 19 settembre
 1° gennaio
 7 giugno
 30 settembre
+15 luglio
 10 ottobre
 8 agosto
 25 marzo
+19 novembre
 12 febbraio
 1° ottobre
-19 novembre
 29 luglio
-3 marzo
-4 settembre
-22 novembre
-15 gennaio
-20 dicembre
-31 gennaio
-30 settembre
-2 settembre
 
 1957
 1957
@@ -1357,37 +1395,38 @@ Entrata in vigore
 1957
 1957
 2001
+2009
 1972
 1957
 1958
+2006
 1999
 1963
 1995
 2002
 1957
 1957
-1998
+2009
 1964
 1957
+1993
+2005
 1960
 1984
 1965
 1960
+2009
 1961
 1957
 1965
+1963
 1993
 1957
-1963
 1957
-1958
-1957
-1957
-1976
-2002
-1992
-1957
-1958
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 21
 
 0.732.011
@@ -1401,6 +1440,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Dominicana, Repubblica
+Ecuador
+Egitto
+El Salvador
+Emirati Arabi Uniti
+Eritrea
+Estonia
+Etiopia
+Filippine
 Finlandia
 Francia
 Gabon
@@ -1425,7 +1473,9 @@ Israele
 Italia
 Kazakstan
 Kenya
+Kirghizistan
 Kuwait
+Lesotho
 Lettonia
 Libano
 Liberia
@@ -1434,18 +1484,16 @@ Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
-Madagascar
-Malaysia
-Mali
-Malta
-Marocco
-Maurizio
-Messico
-Moldova
-Monaco
-Mongolia
-Myanmar
 
+11 luglio
+3 marzo
+4 settembre
+22 novembre
+15 gennaio
+20 dicembre
+31 gennaio
+30 settembre
+2 settembre
 7 gennaio
 29 luglio
 21 gennaio
@@ -1470,7 +1518,9 @@ Myanmar
 30 settembre
 14 febbraio
 12 luglio
+10 settembre
 1° dicembre
+13 luglio
 10 aprile
 29 giugno
 5 ottobre
@@ -1479,22 +1529,20 @@ Myanmar
 18 novembre
 29 gennaio
 24 febbraio
-22 marzo
-15 gennaio
-10 agosto
-29 settembre
-17 settembre
-31 dicembre
-7 aprile
-24 settembre
-19 settembre
-20 settembre
-18 ottobre
 
 22
 
 Entrata in vigore
 
+1957
+1958
+1957
+1957
+1976 A
+2002 A
+1992 A
+1957
+1958
 1958 A
 1957
 1964 A
@@ -1519,7 +1567,9 @@ Entrata in vigore
 1957
 1994 A
 1965 A
+2003 A
 1964 A
+2009 A
 1997 A
 1961
 1962
@@ -1528,18 +1578,16 @@ Entrata in vigore
 1993 A
 1958
 1994 A
-1965 A
-1969 A
-1961 A
-1997 A
-1957
-1974 A
-1958
-1997 A
-1957
-1973 A
-1957
 
+29 luglio
+3 marzo
+4 settembre
+22 novembre
+15 gennaio
+20 dicembre
+31 gennaio
+30 settembre
+2 settembre
 7 gennaio
 29 luglio
 21 gennaio
@@ -1564,7 +1612,9 @@ Entrata in vigore
 30 settembre
 14 febbraio
 12 luglio
+10 settembre
 1° dicembre
+13 luglio
 10 aprile
 29 giugno
 5 ottobre
@@ -1573,18 +1623,16 @@ Entrata in vigore
 18 novembre
 29 gennaio
 24 febbraio
-22 marzo
-15 gennaio
-10 agosto
-29 settembre
-17 settembre
-31 dicembre
-7 aprile
-24 settembre
-19 settembre
-20 settembre
-18 ottobre
 
+1957
+1958
+1957
+1957
+1976
+2002
+1992
+1957
+1958
 1958
 1957
 1964
@@ -1609,7 +1657,9 @@ Entrata in vigore
 1957
 1994
 1965
+2003
 1964
+2009
 1997
 1961
 1962
@@ -1618,21 +1668,10 @@ Entrata in vigore
 1993
 1958
 1994
-1965
-1969
-1961
-1997
-1957
-1974
-1958
-1997
-1957
-1973
-1957
-
-0.732.011
 
 Agenzia internazionale dell'energia nucleare. Statuto
+
+0.732.011
 
 Stati partecipanti
 
@@ -1641,16 +1680,36 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Madagascar
+Malawi
+Malaysia
+Mali
+Malta
+Marocco
+Mauritania
+Maurizio
+Messico
+Moldova
+Monaco
+Mongolia
+Montenegro
+Mozambico
+Myanmar
 Namibia
+Nepal
 Nicaragua
 Niger
 Nigeria
 Norvegia
 Nuova Zelanda
+Oman
 Paesi Bassi
 Antille olandesi
 Aruba
 Pakistan
+Palau
 Panama
 Paraguay
 Perù
@@ -1659,16 +1718,179 @@ Portogallo
 Qatar
 Regno Unito*
 Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
 Romania
-Russia*
+Russia
 Santa Sede
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Singapore
+
+22 marzo
+1965 A
+2 ottobre
+2006 A
+15 gennaio
+1969 A
+10 agosto
+1961 A
+29 settembre 1997 A
+17 settembre 1957
+23 novembre 2003 A
+31 dicembre 1974 A
+7 aprile
+1958
+24 settembre 1997 A
+19 settembre 1957
+20 settembre 1973 A
+30 ottobre
+2006 A
+18 settembre 2006 A
+18 ottobre
+1957
+17 febbraio
+1983 A
+8 luglio
+2008 A
+25 marzo
+1977 A
+27 marzo
+1969 A
+25 marzo
+1964 A
+10 giugno
+1957
+13 settembre 1957
+5 febbraio
+2009 A
+30 luglio
+1957
+30 luglio
+1957
+1° gennaio 1986
+2 maggio
+1957
+2 marzo
+2007 A
+2 marzo
+1966
+30 settembre 1957
+30 settembre 1957
+31 luglio
+1957
+12 luglio
+1957
+27 febbraio
+1976 A
+29 luglio
+1957
+5 gennaio
+2001 A
+12 aprile
+1957
+8 aprile
+1957
+20 agosto
+1957
+22 aprile
+2003 A
+1° novembre 1960 A
+31 ottobre
+2001 A
+4 giugno
+1967 A
+5 gennaio
+1967 A
+
+22 marzo
+1965
+2 ottobre
+2006
+15 gennaio
+1969
+10 agosto
+1961
+29 settembre 1997
+17 settembre 1957
+23 novembre 2003
+31 dicembre 1974
+7 aprile
+1958
+24 settembre 1997
+19 settembre 1957
+20 settembre 1973
+30 ottobre
+2006
+18 settembre 2006
+18 ottobre
+1957
+17 febbraio
+1983
+8 luglio
+2008
+25 marzo
+1977
+27 marzo
+1969
+25 marzo
+1964
+29 luglio
+1957
+13 settembre 1957
+5 febbraio
+2009
+30 luglio
+1957
+30 luglio
+1957
+1° gennaio 1986
+29 luglio
+1957
+2 marzo
+2007
+2 marzo
+1966
+30 settembre 1957
+30 settembre 1957
+31 luglio
+1957
+29 luglio
+1957
+27 febbraio
+1976
+29 luglio
+1957
+5 gennaio
+2001
+29 luglio
+1957
+29 luglio
+1957
+20 agosto
+1957
+22 aprile
+2003
+1° novembre 1960
+31 ottobre
+2001
+4 giugno
+1967
+5 gennaio
+1967
+23
+
+0.732.011
+
+Energia
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
 Siria
 Slovacchia
 Slovenia
@@ -1685,35 +1907,16 @@ Thailandia
 Tunisia
 Turchia
 Ucraina*
+Uganda
+Ungheria
+Uruguay
+Uzbekistan
+Venezuela*
+Vietnam
+Yemen
+Zambia
+Zimbabwe
 
-17 febbraio
-25 marzo
-27 marzo
-25 marzo
-10 giugno
-13 settembre
-30 luglio
-30 luglio
-1° gennaio
-2 maggio
-2 marzo
-30 settembre
-30 settembre
-31 luglio
-12 luglio
-27 febbraio
-29 luglio
-5 gennaio
-27 settembre
-11 luglio
-12 aprile
-8 aprile
-20 agosto
-22 aprile
-1° novembre
-31 ottobre
-4 giugno
-5 gennaio
 6 giugno
 27 settembre
 21 settembre
@@ -1730,37 +1933,22 @@ Ucraina*
 14 ottobre
 19 luglio
 31 luglio
+30 agosto
+8 agosto
+22 gennaio
+26 gennaio
+19 agosto
+20 luglio
+14 ottobre
+8 gennaio
+1° agosto
+
+*
+
+24
 
 Entrata in vigore
 
-1983
-1977 A
-1969 A
-1964 A
-1957
-1957
-1957
-1957
-1986
-1957
-1966
-1957
-1957
-1957
-1957
-1976 A
-1957
-2001 A
-1993 A
-1957
-1957
-1957
-1957
-2003 A
-1960 A
-2001 A
-1967 A
-1967 A
 1963
 1993 A
 1992 A
@@ -1777,35 +1965,16 @@ Entrata in vigore
 1957
 1957
 1957
+1967 A
+1957
+1963
+1994 A
+1957
+1976 S
+1994 A
+1969 A
+1986
 
-17 febbraio
-25 marzo
-27 marzo
-25 marzo
-29 luglio
-13 settembre
-30 luglio
-30 luglio
-1° gennaio
-29 luglio
-2 marzo
-30 settembre
-30 settembre
-31 luglio
-29 luglio
-27 febbraio
-29 luglio
-5 gennaio
-27 settembre
-29 luglio
-29 luglio
-29 luglio
-20 agosto
-22 aprile
-1° novembre
-31 ottobre
-4 giugno
-5 gennaio
 6 giugno
 27 settembre
 21 settembre
@@ -1822,35 +1991,16 @@ Entrata in vigore
 14 ottobre
 29 luglio
 31 luglio
+30 agosto
+8 agosto
+22 gennaio
+26 gennaio
+19 agosto
+2 luglio
+14 ottobre
+8 gennaio
+1° agosto
 
-1983
-1977
-1969
-1964
-1957
-1957
-1957
-1957
-1986
-1957
-1966
-1957
-1957
-1957
-1957
-1976
-1957
-2001
-1993
-1957
-1957
-1957
-1957
-2003
-1960
-2001
-1967
-1967
 1963
 1993
 1992
@@ -1867,61 +2017,6 @@ Entrata in vigore
 1957
 1957
 1957
-23
-
-0.732.011
-
-Energia
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
-Uganda
-Ungheria
-Uruguay
-Uzbekistan
-Venezuela*
-Vietnam
-Yemen
-Zambia
-Zimbabwe
-
-30 agosto
-8 agosto
-22 gennaio
-26 gennaio
-19 agosto
-20 luglio
-14 ottobre
-8 gennaio
-1° agosto
-
-Entrata in vigore
-
-1967 A
-1957
-1963
-1994 A
-1957
-1976 S
-1994 A
-1969 A
-1986
-
-30 agosto
-8 agosto
-22 gennaio
-26 gennaio
-19 agosto
-2 luglio
-14 ottobre
-8 gennaio
-1° agosto
-
 1967
 1957
 1963
@@ -1932,57 +2027,26 @@ Entrata in vigore
 1969
 1986
 
-Riserve e dichiarazioni, vedi qui appresso.
-
-*
-
-Riserve e dichiarazioni
-Argentina
-Quanto all’articolo XVII, il Governo argentino si riserva il diritto di tralasciare la
-procedura ivi prescritta per le vertenze circa la sovranità sul suoi territori.
-Belarus
-La Repubblica socialista sovietica di Bielorussia non riconosce la legalità della firma
-e della ratifica dello Statuto fatte dai membri del Kuomintang, quest’ultimi non
-essendo dei rappresentanti della Cina.
-India
-Il Governo indiano non riconosce la firma e la ratificazione dello statuto sedicentemente fatte in nome della Cina.
-Regno Unito
-Il Governo del Regno Unito riconosce il Governo popolare centrale come Governo
-della Cina. Conseguentemente esso riserva la propria posizione quanto alla validità
-della firma dello statuto fatta in nome della Cina.
-Russia
-(dichiarazione sostanzialmente uguale a quella del Belarus)
-Stati Uniti
-1. Ogni emendamento dello statuto sarà sottoposto al Senato per avviso ed approvazione, come nel caso dello statuto stesso.
-
-24
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni, non sono pubblicate nella RU. Il testo, in inglese, può essere
+consultato sul sito Internet dell’Agenzia internazionale dell’energia atomica (AIEA):
+www.iaea.org oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Agenzia internazionale dell'energia nucleare. Statuto
 
 0.732.011
 
-2. Gli Stati Uniti cesseranno d’essere membri dell’Agenzia qualora, dopo
-l’adozione d’un emendamento dello Statuto, il Senato rifiutasse, con voto formale, di
-dare il proprio avviso e la propria approvazione.
-Svizzera64
+Riserve e dichiarazioni
+Svizzera65
 In occasione del deposito del proprio strumento dì ratificazione dello statuto, la
 Svizzera fa la riserva, di portata generale, che la propria collaborazione all’Agenzia,
 specie quanto alle relazioni’dell’ente con l’ONU, non può travalicare l’ambito
 assegnatole dalla sua posizione di Stato perpetuamente neutro. In connessione con
 tale riserva generale, la Svizzera formula una riserva particolare sia rispetto al disposto dell’articolo III lettera B numero 4 dello statuto, sia rispetto ad ogni analoga
 clausola sostitutiva o completiva del medesimo nello statuto o in altro accordo.
-Ucraina
-(dichiarazione sostanzialmente uguale e quella del Belarus)
-Venezuela
-1. Per quanto attiene all’articolo XVII, la firma o la ratifica del presente strumento
-da parte del Venezuela non implica ch’esso accetti la giurisdizione della Corte
-internazionale di giustizia senza consentirvi caso per caso.
-2. Gli emendamenti al presente strumento, cui si accenna nel paragrafo C
-dell’articolo XVIII non potranno essere ritenuti vigenti, da parte del Venezuela, se
-non osservate che siano le proprie disposizioni costituzionali in merito alla ratifica
-ed al deposito dei trattati.
 
-64
+65
 
 DF del 18 mar. 1957 (RU 1958 527).
 
