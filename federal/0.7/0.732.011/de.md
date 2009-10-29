@@ -4,8 +4,8 @@ sr: "0.732.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/505_527_527"
 title: "Statut der Internationalen Atomenergie-Agentur vom 26. Oktober 1956 (mit Anhang)"
 lang: "de"
-version: "2005-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/505_527_527/20050210/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-505_527_527-20050210-de-pdf-a.pdf"
+version: "2009-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/505_527_527/20091030/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-505_527_527-20091030-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 18. März 19572
 Schweizerische Ratifikationsurkunde hinterlegt am 5. April 1957
 In Kraft getreten für die Schweiz am 29. Juli 1957
 
-(Stand am 29. März 2005)
+(Stand am 30. Oktober 2009)
 
 Art. I
 
@@ -38,26 +38,31 @@ Die Agentur sorgt nach Möglichkeit dafür, dass die von ihr oder auf ihr Ersuch
 oder unter ihrer Überwachung oder Kontrolle geleistete Hilfe nicht zur Förderung
 militärischer Zwecke benutzt wird.
 Art. III
-A.
 
 Aufgaben
 
-Die Befugnisse der Agentur sind:
-1. die Erforschung, Entwicklung und praktische Anwendung der Atomenergie für friedliche Zwecke in der ganzen Welt zu fördern und zu unterstützen; auf Antrag hin zwischen ihren Mitgliedern die Erbringung
-von Dienstleistungen und die Lieferung von Material, Ausrüstungen
-und Einrichtungen zu vermitteln; und alle Tätigkeiten auszuüben sowie
-alle Dienste zu leisten, die bei der Erforschung, Entwicklung oder praktischen Anwendung der Atomenergie für friedliche Zwecke von Nutzen
-sind;
-2. gemäss diesem Statut für Material, Dienstleistungen, Ausrüstungen und
-Einrichtungen zu sorgen, um den Bedürfnissen der Erforschung, Entwicklung und praktischen Anwendung der Atomenergie zu friedlichen
-Zwecken einschliesslich der Erzeugung von elektrischer Energie nachzukommen, und zwar unter gebührender Berücksichtigung der Bedürfnisse der unterentwickelten Gebiete der Welt;
+A. Die Befugnisse der Agentur sind:
+1.
 
-AS 1958 505; BBl 1957 1829
+die Erforschung, Entwicklung und praktische Anwendung der Atomenergie
+für friedliche Zwecke in der ganzen Welt zu fördern und zu unterstützen; auf
+Antrag hin zwischen ihren Mitgliedern die Erbringung von Dienstleistungen
+und die Lieferung von Material, Ausrüstungen und Einrichtungen zu vermitteln; und alle Tätigkeiten auszuüben sowie alle Dienste zu leisten, die bei der
+Erforschung, Entwicklung oder praktischen Anwendung der Atomenergie
+für friedliche Zwecke von Nutzen sind;
+
+2.
+
+gemäss diesem Statut für Material, Dienstleistungen, Ausrüstungen und Einrichtungen zu sorgen, um den Bedürfnissen der Erforschung, Entwicklung
+und praktischen Anwendung der Atomenergie zu friedlichen Zwecken einschliesslich der Erzeugung von elektrischer Energie nachzukommen, und
+zwar unter gebührender Berücksichtigung der Bedürfnisse der unterentwickelten Gebiete der Welt;
+
+AS 1958 505; BBl 1957 I 829
+1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
 entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1958 503
-1
 
 1
 
@@ -67,108 +72,101 @@ Energie
 
 3.
 
-den Austausch wissenschaftlicher und technischer Informationen über
-die Verwendung der Atomenergie zu friedlichen Zwecken zu fördern;
-den Austausch und die Ausbildung von Wissenschaftern und Sachverständigen auf dem Gebiet der friedlichen Verwendung der Atomenergie
-zu fördern;
-diejenigen Sicherheitsmassregeln zu beschliessen und zu handhaben,
-welche Gewähr bieten, dass besonderes spaltbares und sonstiges Material, Dienstleistungen, Ausrüstungen, Einrichtungen und Informationen,
-die von der Agentur oder auf ihr Ersuchen oder unter ihrer Überwachung oder Kontrolle zur Verfügung gestellt werden, nicht zur Förderung militärischer Zwecke benutzt werden; und Sicherheitsmassnahmen
-auf Antrag der Parteien auf jedwelches bilaterale oder multilaterale
-Übereinkommen oder, auf Antrag eines Staates, auf dessen gesamte Tätigkeit auf dem Gebiet der Atomenergie anzuwenden;
-nach Rücksprache und gegebenenfalls in Zusammenarbeit mit den zuständigen Organen der Vereinten Nationen und den interessierten Spezialorganisationen Sicherheitsnormen (auch in bezug auf Arbeitsbedingungen) zum Schutz der Gesundheit und zur Herabsetzung der Gefahr
-für Leben und Eigentum auf ein Mindestmass aufzustellen und zu beschliessen und für die Anwendung dieser Normen bei ihrer eigenen Tätigkeit sowie bei Tätigkeiten zu sorgen, bei denen Material, Dienstleistungen, Ausrüstungen, Einrichtungen und Informationen verwendet
-werden, die von der Agentur oder auf ihr Ersuchen oder unter ihrer
-Kontrolle oder Überwachung zur Verfügung gestellt wurden; auf Antrag der Parteien für die Anwendung dieser Normen auf Tätigkeiten im
-Rahmen bilateraler oder multilateraler Vereinbarungen oder, auf Antrag
-eines Staates, für die Anwendung dieser Normen auf die Tätigkeit dieses Staates auf dem Gebiet der Atomenergie zu sorgen;
-Einrichtungen, Anlagen und Ausrüstungen, die zur Durchführung der
-ihr übertragenen Aufgaben dienen, zu erwerben oder zu erstellen, wenn
-die ihr anderweitig im betreffenden Gebiet zur Verfügung stehenden
-Einrichtungen, Anlagen und Ausrüstungen unzulänglich oder nur zu ihr
-unbefriedigend erscheinenden Bedingungen verfügbar sind.
+den Austausch wissenschaftlicher und technischer Informationen über die
+Verwendung der Atomenergie zu friedlichen Zwecken zu fördern;
 
 4.
+
+den Austausch und die Ausbildung von Wissenschaftern und Sachverständigen auf dem Gebiet der friedlichen Verwendung der Atomenergie zu fördern;
+
 5.
+
+diejenigen Sicherheitsmassregeln zu beschliessen und zu handhaben, welche
+Gewähr bieten, dass besonderes spaltbares und sonstiges Material, Dienstleistungen, Ausrüstungen, Einrichtungen und Informationen, die von der
+Agentur oder auf ihr Ersuchen oder unter ihrer Überwachung oder Kontrolle
+zur Verfügung gestellt werden, nicht zur Förderung militärischer Zwecke
+benutzt werden; und Sicherheitsmassnahmen auf Antrag der Parteien auf
+jedwelches bilaterale oder multilaterale Übereinkommen oder, auf Antrag
+eines Staates, auf dessen gesamte Tätigkeit auf dem Gebiet der Atomenergie
+anzuwenden;
 
 6.
 
+nach Rücksprache und gegebenenfalls in Zusammenarbeit mit den zuständigen Organen der Vereinten Nationen und den interessierten Spezialorganisationen Sicherheitsnormen (auch in bezug auf Arbeitsbedingungen) zum
+Schutz der Gesundheit und zur Herabsetzung der Gefahr für Leben und Eigentum auf ein Mindestmass aufzustellen und zu beschliessen und für die
+Anwendung dieser Normen bei ihrer eigenen Tätigkeit sowie bei Tätigkeiten
+zu sorgen, bei denen Material, Dienstleistungen, Ausrüstungen, Einrichtungen und Informationen verwendet werden, die von der Agentur oder auf ihr
+Ersuchen oder unter ihrer Kontrolle oder Überwachung zur Verfügung gestellt wurden; auf Antrag der Parteien für die Anwendung dieser Normen auf
+Tätigkeiten im Rahmen bilateraler oder multilateraler Vereinbarungen oder,
+auf Antrag eines Staates, für die Anwendung dieser Normen auf die Tätigkeit dieses Staates auf dem Gebiet der Atomenergie zu sorgen;
+
 7.
 
-B.
+Einrichtungen, Anlagen und Ausrüstungen, die zur Durchführung der ihr
+übertragenen Aufgaben dienen, zu erwerben oder zu erstellen, wenn die ihr
+anderweitig im betreffenden Gebiet zur Verfügung stehenden Einrichtungen,
+Anlagen und Ausrüstungen unzulänglich oder nur zu ihr unbefriedigend erscheinenden Bedingungen verfügbar sind.
+
+B. Bei der Durchführung ihrer Aufgaben
 
 2
 
-Bei der Durchführung ihrer Aufgaben
-1. übt die Agentur ihre Tätigkeit im Einklang mit den dem Frieden und
-der internationalen Zusammenarbeit dienenden Zielen und Grundsätzen
-der Vereinten Nationen und in Übereinstimmung mit deren Bestrebungen zur Förderung einer gesicherten Abrüstung in der ganzen Welt sowie in Übereinstimmung mit allen im Hinblick auf diese Bestrebungen
-geschlossenen internationalen Vereinbarungen aus;
-2. richtet die Agentur eine Kontrolle über die Verwendung des ihr übergebenen besonderen spaltbaren Materials ein, um zu gewährleisten, dass
-dieses Material nur für friedliche Zwecke verwendet wird;
-3. teilt die Agentur ihre Hilfsmittel so zu, dass eine wirksame Verwendung und ein möglichst grosser allgemeiner Nutzen in allen Gebieten
+1.
 
-Internationale Atomenergie-Agentur – Statut
+übt die Agentur ihre Tätigkeit im Einklang mit den dem Frieden und der internationalen Zusammenarbeit dienenden Zielen und Grundsätzen der Vereinten Nationen und in Übereinstimmung mit deren Bestrebungen zur Förderung einer gesicherten Abrüstung in der ganzen Welt sowie in Übereinstimmung mit allen im Hinblick auf diese Bestrebungen geschlossenen
+internationalen Vereinbarungen aus;
 
-4.
+2.
 
-5.
+richtet die Agentur eine Kontrolle über die Verwendung des ihr übergebenen
+besonderen spaltbaren Materials ein, um zu gewährleisten, dass dieses Material nur für friedliche Zwecke verwendet wird;
 
-der Welt sichergestellt werden, wobei die besonderen Bedürfnisse der
-unterentwickelten Gebiete der Welt zu beachten sind;
-unterbreitet die Agentur alljährlich der Vollversammlung der Vereinten
-Nationen und, wenn Anlass hierzu besteht, dem Sicherheitsrat Berichte
-über ihre Tätigkeit; sollten sich im Zusammenhang mit ihrer Tätigkeit
-Fragen ergeben, die in den Zuständigkeitsbereich des Sicherheitsrates
-fallen, so notifiziert dies die Agentur dem Sicherheitsrat als dem Organ,
-das die Hauptverantwortung für die Erhaltung des Weltfriedens und der
-internationalen Sicherheit trägt; die Agentur kann ihrerseits die im
-Rahmen dieser Satzung statthaften Massnahmen, einschliesslich der in
-Artikel XII Buchstabe C, vorgesehen, treffen;
-unterbreitet die Agentur dem Wirtschafts- und Sozialrat und anderen
-Organen der Vereinten Nationen Berichte über Angelegenheiten, die in
-den Zuständigkeitsbereich dieser Organe fallen.
-
-C.
-
-Bei der Durchführung ihrer Aufgaben darf die Agentur ihre Hilfe gegenüber
-den Mitgliedern nicht von politischen, wirtschaftlichen, militärischen oder
-sonstigen Bedingungen abhängig machen, die mit den Bestimmungen dieses
-Statuts unvereinbar sind.
-
-D.
-
-Unter Vorbehalt der Bestimmungen dieses Statuts und der zwischen einem
-Staat oder einer Staatengruppe und der Agentur getroffenen Vereinbarungen,
-die in Einklang mit den Bestimmungen des Statuts stehen müssen, übt die
-Agentur ihre Tätigkeit unter gebührender Beachtung der Souveränitätsrechte
-der Staaten aus.
-
-Art. IV
-
-3
-4
+Internationale Atomenergie-Agentur. Statut
 
 0.732.011
 
+3.
+
+teilt die Agentur ihre Hilfsmittel so zu, dass eine wirksame Verwendung und
+ein möglichst grosser allgemeiner Nutzen in allen Gebieten der Welt sichergestellt werden, wobei die besonderen Bedürfnisse der unterentwickelten
+Gebiete der Welt zu beachten sind;
+
+4.
+
+unterbreitet die Agentur alljährlich der Vollversammlung der Vereinten
+Nationen und, wenn Anlass hierzu besteht, dem Sicherheitsrat Berichte über
+ihre Tätigkeit; sollten sich im Zusammenhang mit ihrer Tätigkeit Fragen ergeben, die in den Zuständigkeitsbereich des Sicherheitsrates fallen, so notifiziert dies die Agentur dem Sicherheitsrat als dem Organ, das die Hauptverantwortung für die Erhaltung des Weltfriedens und der internationalen
+Sicherheit trägt; die Agentur kann ihrerseits die im Rahmen dieser Satzung
+statthaften Massnahmen, einschliesslich der in Artikel XII Buchstabe C,
+vorgesehen, treffen;
+
+5.
+
+unterbreitet die Agentur dem Wirtschafts- und Sozialrat und anderen Organen der Vereinten Nationen Berichte über Angelegenheiten, die in den Zuständigkeitsbereich dieser Organe fallen.
+
+C. Bei der Durchführung ihrer Aufgaben darf die Agentur ihre Hilfe gegenüber den
+Mitgliedern nicht von politischen, wirtschaftlichen, militärischen oder sonstigen
+Bedingungen abhängig machen, die mit den Bestimmungen dieses Statuts unvereinbar sind.
+D. Unter Vorbehalt der Bestimmungen dieses Statuts und der zwischen einem Staat
+oder einer Staatengruppe und der Agentur getroffenen Vereinbarungen, die in Einklang mit den Bestimmungen des Statuts stehen müssen, übt die Agentur ihre Tätigkeit unter gebührender Beachtung der Souveränitätsrechte der Staaten aus.
+Art. IV
+
 Mitgliedschaft
 
-A.
+A. Gründungsmitglieder der Agentur sind diejenigen Mitgliedstaaten der Vereinten
+Nationen oder einer ihrer Spezialorganisationen, die dieses Statut innerhalb von
+neunzig Tagen, nachdem es zur Unterzeichnung aufgelegt worden ist, unterzeichnet
+und in der Folge eine Ratifikationsurkunde hinterlegt haben.
+B. Sonstige Mitglieder der Agentur sind diejenigen Staaten, gleichgültig ob Mitglieder der Vereinten Nationen und ihrer Spezialorganisationen oder nicht, die eine
+Beitrittserklärung zu diesem Statut hinterlegt haben, nachdem ihre Mitgliedschaft
+von der Generalkonferenz auf Empfehlung des Direktionskomitees3 genehmigt
+worden ist. Bei der Empfehlung und Genehmigung der Mitgliedschaft eines Staates
+ist durch das Direktionskomitee und die Generalkonferenz festzustellen, dass der
+betreffende Staat befähigt und bereit ist, den mit der Mitgliedschaft bei der Agentur
+verbundenen Verpflichtungen nachzukommen, wobei seine Fähigkeit und Bereitschaft, im Einklang mit den Zielen und Grundsätzen der Charta der Vereinten Nationen4 zu handeln, gebührend in Betracht gezogen wird.
 
-Gründungsmitglieder der Agentur sind diejenigen Mitgliedstaaten der Vereinten Nationen oder einer ihrer Spezialorganisationen, die dieses Statut innerhalb von neunzig Tagen, nachdem es zur Unterzeichnung aufgelegt worden ist, unterzeichnet und in der Folge eine Ratifikationsurkunde hinterlegt
-haben.
-
-B.
-
-Sonstige Mitglieder der Agentur sind diejenigen Staaten, gleichgültig ob
-Mitglieder der Vereinten Nationen und ihrer Spezialorganisationen oder
-nicht, die eine Beitrittserklärung zu diesem Statut hinterlegt haben, nachdem
-ihre Mitgliedschaft von der Generalkonferenz auf Empfehlung des Direktionskomitees3 genehmigt worden ist. Bei der Empfehlung und Genehmigung
-der Mitgliedschaft eines Staates ist durch das Direktionskomitee und die Generalkonferenz festzustellen, dass der betreffende Staat befähigt und bereit
-ist, den mit der Mitgliedschaft bei der Agentur verbundenen Verpflichtungen
-nachzukommen, wobei seine Fähigkeit und Bereitschaft, im Einklang mit
-den Zielen und Grundsätzen der Charta der Vereinten Nationen4 zu handeln,
-gebührend in Betracht gezogen wird.
+3
+4
 
 Heute: Gouverneursrat.
 SR 0.120
@@ -176,9 +174,38 @@ SR 0.120
 3
 
 0.732.011
-C.
 
+Energie
+
+C. Die Agentur beruht auf dem Grundsatz der souveränen Gleichheit aller ihrer
+Mitglieder; jedes Mitglied hat in gutem Glauben den Verpflichtungen nachzukommen, die es gemäss dem Statut übernommen hat, um allen Mitgliedern die aus der
+Mitgliedschaft erwachsenden Rechte und Vorteile zu sichern.
 Art. V
+
+Die Generalkonferenz
+
+A. Eine aus Vertretern aller Mitglieder bestehende Generalkonferenz tritt zu einer
+alljährlich stattfindenden ordentlichen Tagung sowie zu Sondertagungen zusammen,
+die der Generaldirektor auf Ersuchen des Direktionskomitees5 oder einer Mehrheit
+der Mitglieder einberufen soll. Falls die Generalkonferenz nicht anders entscheidet,
+finden die Tagungen am Sitz der Agentur statt.
+B. Auf diesen Tagungen ist jedes Mitglied durch einen Delegierten vertreten, der
+von Stellvertretern und Beratern begleitet sein darf. Die Teilnahmekosten jeder
+Delegation werden vom betreffenden Mitglied getragen.
+C. Die Generalkonferenz wählt zu Beginn jeder Tagung einen Präsidenten und die
+sonstigen Mitglieder ihres Büros. Diese bleiben für die Dauer der Tagung im Amt.
+Die Generalkonferenz beschliesst im Rahmen dieses Statuts ihre eigene Geschäftsordnung. Jedes Mitglied hat eine Stimme. Beschlüsse gemäss Artikel XIV Buchstabe H, Artikel XVIII Buchstabe C und Artikel XIX Buchstabe B werden mit
+Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder gefasst. Beschlüsse über sonstige Fragen, einschliesslich der Festlegung zusätzlicher Fragen
+oder Fragenkomplexe, über die eine Beschlussfassung mit Zweidrittelmehrheit
+erfolgen muss, werden mit einfacher Mehrheit der anwesenden und abstimmenden
+Mitglieder gefasst. Die Generalkonferenz ist beschlussfähig, wenn die Mehrheit der
+Mitglieder vertreten ist.
+D. Die Generalkonferenz kann alle Fragen oder Angelegenheiten erörtern, die in
+den Bereich dieses Statuts fallen oder sich auf die Befugnisse und Aufgaben eines in
+diesem Statut vorgesehenen Organs beziehen, sie kann der Gesamtheit der Mitglieder der Agentur oder dem Direktionskomitee6 oder beiden zusammen Empfehlungen
+über alle derartigen Fragen oder Angelegenheiten unterbreiten.
+E. Die Generalkonferenz
+1.
 
 5
 6
@@ -187,76 +214,77 @@ Art. V
 
 4
 
-Energie
+wählt gemäss Artikel VI die Mitglieder des Direktionskomitees7;
 
-Die Agentur beruht auf dem Grundsatz der souveränen Gleichheit aller ihrer
-Mitglieder; jedes Mitglied hat in gutem Glauben den Verpflichtungen nachzukommen, die es gemäss dem Statut übernommen hat, um allen Mitgliedern die aus der Mitgliedschaft erwachsenden Rechte und Vorteile zu sichern.
-Die Generalkonferenz
+2.
 
-A.
+genehmigt gemäss Artikel IV die Mitgliedschaft von Staaten;
 
-Eine aus Vertretern aller Mitglieder bestehende Generalkonferenz tritt zu einer alljährlich stattfindenden ordentlichen Tagung sowie zu Sondertagungen
-zusammen, die der Generaldirektor auf Ersuchen des Direktionskomitees5
-oder einer Mehrheit der Mitglieder einberufen soll. Falls die Generalkonferenz nicht anders entscheidet, finden die Tagungen am Sitz der Agentur statt.
+3.
 
-B.
+suspendiert gemäss Artikel XIX die Rechte und Vorrechte eines Mitglieds
+aus seiner Mitgliedschaft;
 
-Auf diesen Tagungen ist jedes Mitglied durch einen Delegierten vertreten,
-der von Stellvertretern und Beratern begleitet sein darf. Die Teilnahmekosten jeder Delegation werden vom betreffenden Mitglied getragen.
+4.
 
-C.
-
-Die Generalkonferenz wählt zu Beginn jeder Tagung einen Präsidenten und
-die sonstigen Mitglieder ihres Büros. Diese bleiben für die Dauer der Tagung im Amt. Die Generalkonferenz beschliesst im Rahmen dieses Statuts
-ihre eigene Geschäftsordnung. Jedes Mitglied hat eine Stimme. Beschlüsse
-gemäss Artikel XIV Buchstabe H, Artikel XVIII Buchstabe C und Artikel
-XIX Buchstabe B werden mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder gefasst. Beschlüsse über sonstige Fragen, einschliesslich der Festlegung zusätzlicher Fragen oder Fragenkomplexe, über
-die eine Beschlussfassung mit Zweidrittelmehrheit erfolgen muss, werden
-mit einfacher Mehrheit der anwesenden und abstimmenden Mitglieder gefasst. Die Generalkonferenz ist beschlussfähig, wenn die Mehrheit der Mitglieder vertreten ist.
-
-D.
-
-Die Generalkonferenz kann alle Fragen oder Angelegenheiten erörtern, die
-in den Bereich dieses Statuts fallen oder sich auf die Befugnisse und Aufgaben eines in diesem Statut vorgesehenen Organs beziehen, sie kann der Gesamtheit der Mitglieder der Agentur oder dem Direktionskomitee6 oder beiden zusammen Empfehlungen über alle derartigen Fragen oder
-Angelegenheiten unterbreiten.
-
-E.
-
-Die Generalkonferenz
-1. wählt gemäss Artikel VI die Mitglieder des Direktionskomitees7;
-2. genehmigt gemäss Artikel IV die Mitgliedschaft von Staaten;
-3. suspendiert gemäss Artikel XIX die Rechte und Vorrechte eines Mitglieds aus seiner Mitgliedschaft;
-4. prüft den Jahresbericht des Direktionskomitees8;
+prüft den Jahresbericht des Direktionskomitees8;
 
 Heute: Gouverneursrat.
 Heute: Gouverneursrat.
 Heute: Gouverneursrat.
 Heute: Gouverneursrat.
 
-Internationale Atomenergie-Agentur – Statut
+Internationale Atomenergie-Agentur. Statut
 
 0.732.011
 
-genehmigt gemäss Artikel XIV das vom Direktionskomitee9 empfohlene Budget der Agentur oder weist es zusammen mit Empfehlungen, die
-sich auf das gesamte Budget oder Teile desselben beziehen können,
-zwecks Wiedervorlage bei der Generalkonferenz an das Direktionskomitee10 zurück;
-6. genehmigt – mit Ausnahme der in Artikel XII Buchstabe C genannten
-Berichte – die Berichte, welche den Vereinten Nationen auf Grund der
-Vereinbarung über die Beziehungen zwischen der Agentur und den
-Vereinten Nationen vorzulegen sind, oder weist sie mit ihren Empfehlungen an das Direktionskomitee11 zurück;
-7. genehmigt gemäss Artikel XVI alle Vereinbarungen zwischen der
-Agentur und den Vereinten Nationen und anderen Organisationen oder
-weist solche Vereinbarungen zusammen mit ihren Empfehlungen
-zwecks Wiedervorlage bei der Generalkonferenz an das Direktionskomitee12 zurück;
-8. genehmigt gemäss Artikel XIV Buchstabe G Vorschriften und Beschränkungen hinsichtlich der Ausübung der Befugnisse für die Aufnahme von Anleihen durch das Direktionskomitee13; genehmigt Vorschriften bezüglich der Entgegennahme freiwilliger Beiträge für die
-Agentur; erteilt gemäss Artikel XIV Buchstabe F ihre Genehmigung
-darüber, wie der im genannten Absatz erwähnte allgemeine Fonds verwendet werden darf;
-9. genehmigt gemäss Artikel XVIII Buchstabe C Änderungen dieses Statuts;
-10. genehmigt gemäss Artikel VII Buchstabe A die Ernennung des Generaldirektors.
-
 5.
 
-F.
+genehmigt gemäss Artikel XIV das vom Direktionskomitee9 empfohlene
+Budget der Agentur oder weist es zusammen mit Empfehlungen, die sich auf
+das gesamte Budget oder Teile desselben beziehen können, zwecks Wiedervorlage bei der Generalkonferenz an das Direktionskomitee10 zurück;
+
+6.
+
+genehmigt – mit Ausnahme der in Artikel XII Buchstabe C genannten Berichte – die Berichte, welche den Vereinten Nationen auf Grund der Vereinbarung über die Beziehungen zwischen der Agentur und den Vereinten Nationen vorzulegen sind, oder weist sie mit ihren Empfehlungen an das
+Direktionskomitee11 zurück;
+
+7.
+
+genehmigt gemäss Artikel XVI alle Vereinbarungen zwischen der Agentur
+und den Vereinten Nationen und anderen Organisationen oder weist solche
+Vereinbarungen zusammen mit ihren Empfehlungen zwecks Wiedervorlage
+bei der Generalkonferenz an das Direktionskomitee12 zurück;
+
+8.
+
+genehmigt gemäss Artikel XIV Buchstabe G Vorschriften und Beschränkungen hinsichtlich der Ausübung der Befugnisse für die Aufnahme von Anleihen durch das Direktionskomitee13; genehmigt Vorschriften bezüglich der
+Entgegennahme freiwilliger Beiträge für die Agentur; erteilt gemäss Artikel
+XIV Buchstabe F ihre Genehmigung darüber, wie der im genannten Absatz
+erwähnte allgemeine Fonds verwendet werden darf;
+
+9.
+
+genehmigt gemäss Artikel XVIII Buchstabe C Änderungen dieses Statuts;
+
+10. genehmigt gemäss Artikel VII Buchstabe A die Ernennung des Generaldirektors.
+F. Die Generalkonferenz ist befugt,
+1.
+
+Beschlüsse über alle Angelegenheiten zu fassen, die zu diesem Zweck vom
+Direktionskomitee14 ausdrücklich der Generalkonferenz vorgelegt werden;
+
+2.
+
+dem Direktionskomitee15 die Behandlung bestimmter Angelegenheiten vorzuschlagen und es um Berichte über alle zum Aufgabenbereich der Agentur
+gehörenden Angelegenheiten zu ersuchen.
+
+Art. VI
+
+Gouverneursrat
+
+A.16 Der Gouverneursrat setzt sich wie folgt zusammen:
+1.
 
 9
 10
@@ -265,14 +293,10 @@ F.
 13
 14
 15
+16
 
-Die Generalkonferenz ist befugt,
-1. Beschlüsse über alle Angelegenheiten zu fassen, die zu diesem Zweck
-vom Direktionskomitee14 ausdrücklich der Generalkonferenz vorgelegt
-werden;
-2. dem Direktionskomitee15 die Behandlung bestimmter Angelegenheiten
-vorzuschlagen und es um Berichte über alle zum Aufgabenbereich der
-Agentur gehörenden Angelegenheiten zu ersuchen.
+Der ausscheidende Gouverneursrat bezeichnet als Mitglieder des Gouverneursrates die zehn Mitglieder der Agentur, die in der Technologie der
+Atomenergie, einschliesslich der Erzeugung von Ausgangsmaterial, am wei-
 
 Heute: Gouverneursrat.
 Heute: Gouverneursrat.
@@ -281,22 +305,19 @@ Heute: Gouverneursrat.
 Heute: Gouverneursrat.
 Heute: Gouverneursrat.
 Heute: Gouverneursrat.
+Fassung gemäss der von der Generalkonferenz der Agentur am 27. Sept. 1984
+genehmigten Änderung, von der BVers genehmigt am 19. Juni 1986, in Kraft getreten
+für die Schweiz am 28. Dez. 1989 (AS 1990 566 565; BBl 1985 II 157).
 
 5
 
 0.732.011
-Art. VI
 
 Energie
 
-Gouverneursrat
-
-A.16 Der Gouverneursrat setzt sich wie folgt zusammen:
-1. Der ausscheidende Gouverneursrat bezeichnet als Mitglieder des Gouverneursrates die zehn Mitglieder der Agentur, die in der Technologie
-der Atomenergie, einschliesslich der Erzeugung von Ausgangsmaterial,
-am weitesten fortgeschritten sind, sowie das in der Technologie der
-Atomenergie, einschliesslich der Erzeugung von Ausgangsmaterial, am
-weitesten fortgeschrittene Mitglied aus jedem der folgenden geographischen Räume, sofern ihnen nicht eines der vorgenannten zehn Mitglieder zugehört:
+testen fortgeschritten sind, sowie das in der Technologie der Atomenergie,
+einschliesslich der Erzeugung von Ausgangsmaterial, am weitesten fortgeschrittene Mitglied aus jedem der folgenden geographischen Räume, sofern
+ihnen nicht eines der vorgenannten zehn Mitglieder zugehört:
 1) Nordamerika
 2) Lateinamerika
 3) Westeuropa
@@ -305,50 +326,64 @@ weitesten fortgeschrittene Mitglied aus jedem der folgenden geographischen Räum
 6) Mittlerer Osten und Südasien
 7) Südostasien und Pazifik
 8) Ferner Osten
-2. Die Generalkonferenz wählt in den Gouverneursrat:
-a) Zwanzig Mitglieder der Agentur, wobei sie gebührend darauf achtet, dass im Gesamtgouverneursrat die Mitglieder aus den unter
-Buchstabe A Ziffer 1 dieses Artikels aufgeführten geographischen
-Räumen angemessen vertreten sind, in der Weise, dass dem Rat in
-dieser Kategorie stets fünf Vertreter des geographischen Raumes
-«Lateinamerika», vier Vertreter des Raumes «Westeuropa», drei
-Vertreter des Raumes «Osteuropa», vier Vertreter des Raumes
-«Afrika», zwei Vertreter des Raumes «Mittlerer Osten und Südasien», ein Vertreter des Raumes «Südostasien und Pazifik» und
-ein Vertreter des Raumes «Ferner Osten» angehören. Kein Mitglied dieser Kategorie kann nach Ablauf seiner Amtsperiode in
-derselben Kategorie für die folgende Amtsperiode wieder gewählt
-werden;
-b) ein weiteres Mitglied aus den Reihen der Agenturmitglieder folgender geographischer Räume:
+2.
+
+Die Generalkonferenz wählt in den Gouverneursrat:
+a) Zwanzig Mitglieder der Agentur, wobei sie gebührend darauf achtet,
+dass im Gesamtgouverneursrat die Mitglieder aus den unter Buchstabe
+A Ziffer 1 dieses Artikels aufgeführten geographischen Räumen angemessen vertreten sind, in der Weise, dass dem Rat in dieser Kategorie
+stets fünf Vertreter des geographischen Raumes «Lateinamerika», vier
+Vertreter des Raumes «Westeuropa», drei Vertreter des Raumes «Osteuropa», vier Vertreter des Raumes «Afrika», zwei Vertreter des Raumes «Mittlerer Osten und Südasien», ein Vertreter des Raumes «Südostasien und Pazifik» und ein Vertreter des Raumes «Ferner Osten»
+angehören. Kein Mitglied dieser Kategorie kann nach Ablauf seiner
+Amtsperiode in derselben Kategorie für die folgende Amtsperiode wieder gewählt werden;
+b) ein weiteres Mitglied aus den Reihen der Agenturmitglieder folgender
+geographischer Räume:
 Mittlerer Osten und Südasien,
 Südostasien und Pazifik,
 Ferner Osten;
-c) ein weiteres Mitglied aus den Reihen der Agenturmitglieder folgender geographischer Räume:
+c) ein weiteres Mitglied aus den Reihen der Agenturmitglieder folgender
+geographischer Räume:
 Afrika,
 Mittlerer Osten und Südasien,
 Südostasien und Pazifik.
 
-16
+B.17 Die unter Buchstabe A Ziffer 1 vorgesehenen Bezeichnungen werden spätestens sechzig Tage vor jeder ordentlichen Jahrestagung der Generalkonferenz vorgenommen. Die unter Buchstabe A Ziffer 2 vorgesehenen Wahlen finden an der
+ordentlichen Jahrestagung der Generalkonferenz statt.
+17
 
 6
 
-Fassung gemäss der von der Generalkonferenz der Agentur am 27. Sept. 1984
-genehmigten Änderung, von der BVers genehmigt am 19. Juni 1986, in Kraft getreten
-für die Schweiz am 28. Dez. 1989 (AS 1990 566 565; BBl 1985 II 157).
+Fassung gemäss der von der Generalkonferenz der Agentur am 28. Sept. 1970
+genehmigten Änderung, von der BVers genehmigt am 5. Juni 1973, in Kraft getreten
+für die Schweiz am 1. Juni 1973 (AS 1973 1194 1193, BBl 1972 II 1369).
 
-Internationale Atomenergie-Agentur – Statut
+Internationale Atomenergie-Agentur. Statut
 
 0.732.011
 
-B.17 Die unter Buchstabe A Ziffer 1 vorgesehenen Bezeichnungen werden spätestens sechzig Tage vor jeder ordentlichen Jahrestagung der Generalkonferenz
-vorgenommen. Die unter Buchstabe A Ziffer 2 vorgesehenen Wahlen finden
-an der ordentlichen Jahrestagung der Generalkonferenz statt.
 C.18 Die gemäss Buchstabe A Ziffer 1 im Gouverneursrat vertretenen Mitglieder
-üben ihr Amt vom Ende der ersten auf ihre Bezeichnung folgenden ordentlichen Jahrestagung der Generalkonferenz bis zum Ende der nächsten ordentlichen Jahrestagung der Generalkonferenz aus.
+üben ihr Amt vom Ende der ersten auf ihre Bezeichnung folgenden ordentlichen
+Jahrestagung der Generalkonferenz bis zum Ende der nächsten ordentlichen Jahrestagung der Generalkonferenz aus.
 D.19 Die gemäss Buchstabe A Ziffer 2 im Gouverneursrat vertretenen Mitglieder
-üben ihr Amt vom Ende der ordentlichen Jahrestagung der Generalkonferenz, an der sie gewählt werden, bis zum Ende der zweiten darauf folgenden
-ordentlichen Jahrestagung der Generalkonferenz aus.
-
-17
-
-18
+üben ihr Amt vom Ende der ordentlichen Jahrestagung der Generalkonferenz, an der
+sie gewählt werden, bis zum Ende der zweiten darauf folgenden ordentlichen Jahrestagung der Generalkonferenz aus.
+E. Jedes Mitglied des Direktionskomitees20 hat eine Stimme. Beschlüsse über die
+Höhe des Budgets der Agentur werden, wie in Artikel XIV Buchstabe H vorgesehen,
+mit Zweidrittelmehrheit der Anwesenden und Abstimmenden gefasst. Beschlüsse
+über sonstige Fragen, einschliesslich der Festlegung zusätzlicher Fragen oder Fragenkomplexe, über die mit Zweidrittelmehrheit entschieden werden muss, werden
+mit einfacher Mehrheit der Anwesenden und Abstimmenden gefasst. Das Direktionskomitee21 ist beschlussfähig, wenn zwei Drittel seiner Mitglieder vertreten sind.
+F. Das Direktionskomitee22 ist befugt, nach Massgabe dieses Statuts und vorbehältlich seiner hierin vorgesehenen Verantwortung gegenüber der Generalkonferenz die
+Aufgaben der Agentur wahrzunehmen.
+G. Das Direktionskomitee23 tritt an von ihm selbst zu bestimmenden Zeitpunkten
+zusammen. Die Tagungen finden, soweit das Direktionskomitee24 nicht anders
+entscheidet, am Sitz der Agentur statt.
+H. Das Direktionskomitee25 wählt aus dem Kreis seiner Mitglieder einen Vorsitzenden und die sonstigen Mitglieder seines Büros; es beschliesst im Rahmen dieses
+Statuts seine eigene Geschäftsordnung.
+I. Das Direktionskomitee26 kann, soweit es dies für ratsam hält, Ausschüsse einsetzen. Es kann Personen ernennen, die es in seinen Beziehungen zu andern Organisationen vertreten.
+J. Das Direktionskomitee27 verfasst zuhanden der Generalkonferenz einen Jahresbericht über die Geschäfte der Agentur und alle von ihr gebilligten Projekte. Es
+verfasst ferner zwecks Vorlage bei der Generalkonferenz die Berichte, welche die
+Agentur den Vereinten Nationen oder anderen Organisationen, deren Tätigkeit mit
+derjenigen der Agentur in Verbindung steht, zu erstatten hat oder zu erstatten aufge18
 
 19
 
@@ -358,33 +393,9 @@ ordentlichen Jahrestagung der Generalkonferenz aus.
 23
 24
 25
+26
+27
 
-E.
-
-Jedes Mitglied des Direktionskomitees20 hat eine Stimme. Beschlüsse über
-die Höhe des Budgets der Agentur werden, wie in Artikel XIV Buchstabe H
-vorgesehen, mit Zweidrittelmehrheit der Anwesenden und Abstimmenden
-gefasst. Beschlüsse über sonstige Fragen, einschliesslich der Festlegung zusätzlicher Fragen oder Fragenkomplexe, über die mit Zweidrittelmehrheit
-entschieden werden muss, werden mit einfacher Mehrheit der Anwesenden
-und Abstimmenden gefasst. Das Direktionskomitee21 ist beschlussfähig,
-wenn zwei Drittel seiner Mitglieder vertreten sind.
-
-F.
-
-Das Direktionskomitee22 ist befugt, nach Massgabe dieses Statuts und vorbehältlich seiner hierin vorgesehenen Verantwortung gegenüber der Generalkonferenz die Aufgaben der Agentur wahrzunehmen.
-
-G.
-
-Das Direktionskomitee23 tritt an von ihm selbst zu bestimmenden Zeitpunkten zusammen. Die Tagungen finden, soweit das Direktionskomitee24 nicht
-anders entscheidet, am Sitz der Agentur statt.
-
-H.
-
-Das Direktionskomitee25 wählt aus dem Kreis seiner Mitglieder einen Vorsitzenden und die sonstigen Mitglieder seines Büros; es beschliesst im Rahmen dieses Statuts seine eigene Geschäftsordnung.
-
-Fassung gemäss der von der Generalkonferenz der Agentur am 28. Sept. 1970
-genehmigten Änderung, von der BVers genehmigt am 5. Juni 1973, in Kraft getreten
-für die Schweiz am 1. Juni 1973 (AS 1973 1194 1193, BBl 1972 II 1369).
 Fassung gemäss der von der Generalkonferenz der Agentur am 28. Sept. 1970
 genehmigten Änderung, von der BVers genehmigt am 5. Juni 1973, in Kraft getreten
 für die Schweiz am 1. Juni 1973 (AS 1973 1194 1193, BBl 1972 II 1369).
@@ -397,143 +408,112 @@ Heute: Gouverneursrat.
 Heute: Gouverneursrat.
 Heute: Gouverneursrat.
 Heute: Gouverneursrat.
+Heute: Gouverneursrat.
+Heute: Gouverneursrat.
 
 7
 
 0.732.011
-I.
 
-Das Direktionskomitee26 kann, soweit es dies für ratsam hält, Ausschüsse
-einsetzen. Es kann Personen ernennen, die es in seinen Beziehungen zu andern Organisationen vertreten.
+Energie
 
-J.
-
-Das Direktionskomitee27 verfasst zuhanden der Generalkonferenz einen Jahresbericht über die Geschäfte der Agentur und alle von ihr gebilligten Projekte. Es verfasst ferner zwecks Vorlage bei der Generalkonferenz die Berichte, welche die Agentur den Vereinten Nationen oder anderen
-Organisationen, deren Tätigkeit mit derjenigen der Agentur in Verbindung
-steht, zu erstatten hat oder zu erstatten aufgefordert werden kann. Diese Berichte werden zusammen mit dem Jahresbericht spätestens einen Monat vor
-der ordentlichen Jahrestagung der Generalkonferenz den Mitgliedern der
-Agentur vorgelegt.
-
+fordert werden kann. Diese Berichte werden zusammen mit dem Jahresbericht
+spätestens einen Monat vor der ordentlichen Jahrestagung der Generalkonferenz den
+Mitgliedern der Agentur vorgelegt.
 Art. VII
 
-26
-27
+Das Personal
+
+A. An der Spitze des Personals der Agentur steht ein Generaldirektor. Er wird vom
+Direktionskomitee28 mit Genehmigung der Generalkonferenz für eine Amtszeit von
+vier Jahren ernannt. Er ist der höchste Verwaltungsbeamte der Agentur.
+B. Der Generaldirektor ist für die Anstellung, Organisation und Leitung des Personals verantwortlich; er untersteht den Weisungen und der Kontrolle des Direktionskomitees29. Er übt seine Pflichten gemäss den vom Direktionskomitee30 aufgestellten Vorschriften aus.
+C. Das Personal umfasst die für die Verwirklichung der Ziele und die Durchführung
+der Aufgaben der Agentur erforderlichen wissenschaftlichen, technischen und sonstigen Fachkräfte. Die Agentur lässt sich von dem Grundsatz leiten, dass ihr ständiges
+Personal zahlenmässig möglichst gering zu halten ist.
+D. Oberster Gesichtspunkt für die Auswahl und Anstellung des Personals sowie die
+Regelung des Dienstverhältnisses ist die Gewinnung von Kräften, die den höchsten
+Anforderungen in bezug auf Tüchtigkeit, technisches Können und Integrität entsprechen. Unter Vorbehalt dieses Gesichtspunktes ist die Beitragsleistung der Mitglieder
+an die Agentur sowie die Wichtigkeit einer Auswahl des Personals auf möglichst
+weiter geographischer Grundlage angemessen zu berücksichtigen.
+E. Die Bestimmungen und Bedingungen für die Anstellung, die Besoldung und die
+Entlassung des Personals haben den vom Direktionskomitee31 erlassenen Vorschriften zu entsprechen, vorbehältlich der Bestimmungen dieses Statuts und einer von der
+Generalkonferenz auf Empfehlung des Direktionskomitees32 genehmigten allgemeinen Regelung.
+F. Bei der Wahrnehmung ihrer Pflichten dürfen der Generaldirektor und das Personal keine Weisungen von Stellen ausserhalb der Agentur anfordern oder entgegennehmen. Sie haben sich jeder Handlung zu enthalten, die ihrer Stellung als Funktionäre der Agentur abträglich sein könnte; vorbehältlich ihrer Pflichten gegenüber der
+Agentur dürfen sie weder Fabrikationsgeheimnisse noch sonstige vertrauliche Informationen preisgeben, die ihnen auf Grund ihrer amtlichen Aufgaben im Dienste
+der Agentur bekannt werden. Jedes Mitglied verpflichtet sich, den internationalen
+Charakter der Verantwortlichkeiten des Generaldirektors und des Personals zu
+achten und nicht zu versuchen, sie bei der Erfüllung ihrer Pflichten zu beeinflussen.
+G. In diesem Artikel schliesst der Ausdruck «Personal» auch die Wachen ein.
+
 28
 29
 30
 31
+32
 
 8
 
-Energie
-
-Das Personal
-
-A.
-
-An der Spitze des Personals der Agentur steht ein Generaldirektor. Er wird
-vom Direktionskomitee28 mit Genehmigung der Generalkonferenz für eine
-Amtszeit von vier Jahren ernannt. Er ist der höchste Verwaltungsbeamte der
-Agentur.
-
-B.
-
-Der Generaldirektor ist für die Anstellung, Organisation und Leitung des
-Personals verantwortlich; er untersteht den Weisungen und der Kontrolle des
-Direktionskomitees29. Er übt seine Pflichten gemäss den vom Direktionskomitee30 aufgestellten Vorschriften aus.
-
-C.
-
-Das Personal umfasst die für die Verwirklichung der Ziele und die Durchführung der Aufgaben der Agentur erforderlichen wissenschaftlichen, technischen und sonstigen Fachkräfte. Die Agentur lässt sich von dem Grundsatz
-leiten, dass ihr ständiges Personal zahlenmässig möglichst gering zu halten
-ist.
-
-D.
-
-Oberster Gesichtspunkt für die Auswahl und Anstellung des Personals sowie
-die Regelung des Dienstverhältnisses ist die Gewinnung von Kräften, die
-den höchsten Anforderungen in bezug auf Tüchtigkeit, technisches Können
-und Integrität entsprechen. Unter Vorbehalt dieses Gesichtspunktes ist die
-Beitragsleistung der Mitglieder an die Agentur sowie die Wichtigkeit einer
-Auswahl des Personals auf möglichst weiter geographischer Grundlage angemessen zu berücksichtigen.
-
-E.
-
-Die Bestimmungen und Bedingungen für die Anstellung, die Besoldung und
-die Entlassung des Personals haben den vom Direktionskomitee31 erlassenen
-Vorschriften zu entsprechen, vorbehältlich der Bestimmungen dieses Statuts
-
-Heute: Gouverneursrat.
 Heute: Gouverneursrat.
 Heute: Gouverneursrat.
 Heute: Gouverneursrat.
 Heute: Gouverneursrat.
 Heute: Gouverneursrat.
 
-Internationale Atomenergie-Agentur – Statut
-
-0.732.011
-
-und einer von der Generalkonferenz auf Empfehlung des Direktionskomitees32 genehmigten allgemeinen Regelung.
-F.
-
-Bei der Wahrnehmung ihrer Pflichten dürfen der Generaldirektor und das
-Personal keine Weisungen von Stellen ausserhalb der Agentur anfordern
-oder entgegennehmen. Sie haben sich jeder Handlung zu enthalten, die ihrer
-Stellung als Funktionäre der Agentur abträglich sein könnte; vorbehältlich
-ihrer Pflichten gegenüber der Agentur dürfen sie weder Fabrikationsgeheimnisse noch sonstige vertrauliche Informationen preisgeben, die ihnen auf
-Grund ihrer amtlichen Aufgaben im Dienste der Agentur bekannt werden.
-Jedes Mitglied verpflichtet sich, den internationalen Charakter der Verantwortlichkeiten des Generaldirektors und des Personals zu achten und nicht
-zu versuchen, sie bei der Erfüllung ihrer Pflichten zu beeinflussen.
-
-G.
-
-In diesem Artikel schliesst der Ausdruck «Personal» auch die Wachen ein.
+Internationale Atomenergie-Agentur. Statut
 
 Art. VIII
 
-Jedem Mitglied wird empfohlen, alle Informationen zur Verfügung zu stellen, die seiner Ansicht nach für die Agentur von Nutzen sind.
-
-B.
-
-Jedes Mitglied stellt der Agentur alle wissenschaftlichen Informationen zur
-Verfügung, die als Ergebnis der von der Agentur gemäss Artikel XI gewährten Hilfe gewonnen werden.
-
-C.
-
-Die Agentur sammelt die ihr auf Grund der Buchstaben A und B dieses Artikels überlassenen Informationen und stellt sie in zugänglicher Form zur
-Verfügung. Sie ergreift wirksame Massnahmen, um zwischen ihren Mitgliedern den Austausch von Informationen über das Wesen der Atomenergie
-und ihre friedliche Verwendung zu fördern, und dient ihren Mitgliedern zu
-diesem Zweck als Vermittlungsinstanz.
-
-Art. IX
-
-32
+0.732.011
 
 Informationsaustausch
 
-A.
+A. Jedem Mitglied wird empfohlen, alle Informationen zur Verfügung zu stellen,
+die seiner Ansicht nach für die Agentur von Nutzen sind.
+B. Jedes Mitglied stellt der Agentur alle wissenschaftlichen Informationen zur
+Verfügung, die als Ergebnis der von der Agentur gemäss Artikel XI gewährten Hilfe
+gewonnen werden.
+C. Die Agentur sammelt die ihr auf Grund der Buchstaben A und B dieses Artikels
+überlassenen Informationen und stellt sie in zugänglicher Form zur Verfügung. Sie
+ergreift wirksame Massnahmen, um zwischen ihren Mitgliedern den Austausch von
+Informationen über das Wesen der Atomenergie und ihre friedliche Verwendung zu
+fördern, und dient ihren Mitgliedern zu diesem Zweck als Vermittlungsinstanz.
+Art. IX
 
 Lieferung von Material
 
-A.
+A. Die Mitglieder können der Agentur die von ihnen als zweckdienlich erachteten
+Mengen an besonderem spaltbarem Material zu Bedingungen zur Verfügung stellen,
+die mit der Agentur zu vereinbaren sind. Dieses der Agentur zur Verfügung gestellte
+Material kann nach Ermessen des Mitglieds, das es zur Verfügung stellt, entweder
+von diesem selbst oder im Einvernehmen mit der Agentur in deren Lagern aufbewahrt werden.
+B. Die Mitglieder können ferner der Agentur Ausgangsmaterial im Sinne von
+Artikel XX sowie anderes Material zur Verfügung stellen. Das Direktionskomitee
+bestimmt die Mengen derartigen Materials, welche die Agentur im Rahmen der in
+Artikel XIII vorgesehenen Vereinbarungen entgegennimmt.
+C. Jedes Mitglied notifiziert der Agentur die Menge, Form und Zusammensetzung
+des besonderen spaltbaren Materials, Ausgangsmaterials und anderen Materials, das
+es in Übereinstimmung mit seiner eigenen Gesetzgebung sofort oder während eines
+vom Direktionskomitee33 festgesetzten Zeitraumes zur Verfügung zu stellen bereit
+ist.
+D. Auf Ersuchen der Agentur liefert jedes Mitglied aus dem von ihm zur Verfügung
+gestellten Material unverzüglich die von der Agentur festgesetzten Mengen solchen
+Materials an ein anderes Mitglied oder eine Gruppe von Mitgliedern; ebenso liefert
+es der Agentur selbst unverzüglich diejenigen Mengen solchen Materials, die für den
+Betrieb und die wissenschaftliche Forschung in den Einrichtungen der Agentur
+unbedingt erforderlich sind.
+E. Die Menge, Form und Zusammensetzung des von einem Mitglied zur Verfügung
+gestellten Materials kann von diesem Mitglied jederzeit mit Genehmigung des
+Direktionskomitees34 geändert werden.
+F. Eine erste Notifizierung gemäss Buchstabe C dieses Artikels hat binnen drei
+Monaten, nachdem dieses Statut für das betreffende Mitglied in Kraft getreten ist, zu
+erfolgen. Sofern das Direktionskomitee35 nicht anders entscheidet, ist das erstmals
+33
+34
+35
 
-Die Mitglieder können der Agentur die von ihnen als zweckdienlich erachteten Mengen an besonderem spaltbarem Material zu Bedingungen zur Verfügung stellen, die mit der Agentur zu vereinbaren sind. Dieses der Agentur
-zur Verfügung gestellte Material kann nach Ermessen des Mitglieds, das es
-zur Verfügung stellt, entweder von diesem selbst oder im Einvernehmen mit
-der Agentur in deren Lagern aufbewahrt werden.
-
-B.
-
-Die Mitglieder können ferner der Agentur Ausgangsmaterial im Sinne von
-Artikel XX sowie anderes Material zur Verfügung stellen. Das Direktionskomitee bestimmt die Mengen derartigen Materials, welche die Agentur im
-Rahmen der in Artikel XIII vorgesehenen Vereinbarungen entgegennimmt.
-
-C.
-
-Jedes Mitglied notifiziert der Agentur die Menge, Form und Zusammensetzung des besonderen spaltbaren Materials, Ausgangsmaterials und anderen
-Materials, das es in Übereinstimmung mit seiner eigenen Gesetzgebung
-
+Heute: Gouverneursrat.
+Heute: Gouverneursrat.
 Heute: Gouverneursrat.
 
 9
@@ -542,280 +522,289 @@ Heute: Gouverneursrat.
 
 Energie
 
-sofort oder während eines vom Direktionskomitee33 festgesetzten Zeitraumes zur Verfügung zu stellen bereit ist.
+zur Verfügung gestellte Material für die Zeit des Kalenderjahres bestimmt, das auf
+das Jahr folgt, in dem dieses Statut für das betreffende Mitglied in Kraft getreten ist.
+Spätere Notifizierungen beziehen sich, sofern das Direktionskomitee36 nicht anders
+entscheidet, ebenfalls auf den Zeitraum des auf die Notifizierung folgenden Kalenderjahres; sie haben spätestens am 1. November jedes Jahres zu erfolgen.
+G. Wenn die Agentur ein Mitglied ersucht, ihr aus den Beständen, welche dieses
+Mitglied der Agentur zur Verfügung zu stellen sich bereit erklärt hat, Material zu
+liefern, so bezeichnet die Agentur den Ort und die Methode der Ablieferung sowie
+gegebenenfalls die Form und die Zusammensetzung des Materials. Die Agentur
+prüft auch die Mengen gelieferten Materials und meldet diese Mengen den Mitgliedern in regelmässigen Zeitabständen.
+H. Die Agentur ist für die Lagerung und den Schutz des in ihrem Besitz befindlichen Materials verantwortlich. Die Agentur sorgt dafür, dass dieses Material gesichert ist gegen 1. Witterungseinflüsse, 2. Fortschaffung oder Zweckentfremdung
+durch Unbefugte, 3. Beschädigung oder Zerstörung einschliesslich Sabotage, und
+4. gewaltsame Wegnahme. Bei der Lagerung des besonderen spaltbaren Materials,
+das sich in ihrem Besitz befindet, sorgt die Agentur für dessen geographische Verteilung, um die Konzentrierung grosser Mengen solchen Materials in einem einzigen
+Land oder Gebiet der Welt zu verhindern.
+I. Sobald durchführbar, trifft die Agentur nach Bedarf folgende Massnahmen:
+1.
 
-33
-34
-35
-36
-
-10
-
-D.
-
-Auf Ersuchen der Agentur liefert jedes Mitglied aus dem von ihm zur Verfügung gestellten Material unverzüglich die von der Agentur festgesetzten
-Mengen solchen Materials an ein anderes Mitglied oder eine Gruppe von
-Mitgliedern; ebenso liefert es der Agentur selbst unverzüglich diejenigen
-Mengen solchen Materials, die für den Betrieb und die wissenschaftliche
-Forschung in den Einrichtungen der Agentur unbedingt erforderlich sind.
-
-E.
-
-Die Menge, Form und Zusammensetzung des von einem Mitglied zur Verfügung gestellten Materials kann von diesem Mitglied jederzeit mit Genehmigung des Direktionskomitees34 geändert werden.
-
-F.
-
-Eine erste Notifizierung gemäss Buchstabe C dieses Artikels hat binnen drei
-Monaten, nachdem dieses Statut für das betreffende Mitglied in Kraft getreten ist, zu erfolgen. Sofern das Direktionskomitee35 nicht anders entscheidet,
-ist das erstmals zur Verfügung gestellte Material für die Zeit des Kalenderjahres bestimmt, das auf das Jahr folgt, in dem dieses Statut für das betreffende Mitglied in Kraft getreten ist. Spätere Notifizierungen beziehen sich,
-sofern das Direktionskomitee36 nicht anders entscheidet, ebenfalls auf den
-Zeitraum des auf die Notifizierung folgenden Kalenderjahres; sie haben spätestens am 1. November jedes Jahres zu erfolgen.
-
-G.
-
-Wenn die Agentur ein Mitglied ersucht, ihr aus den Beständen, welche dieses Mitglied der Agentur zur Verfügung zu stellen sich bereit erklärt hat,
-Material zu liefern, so bezeichnet die Agentur den Ort und die Methode der
-Ablieferung sowie gegebenenfalls die Form und die Zusammensetzung des
-Materials. Die Agentur prüft auch die Mengen gelieferten Materials und
-meldet diese Mengen den Mitgliedern in regelmässigen Zeitabständen.
-
-H.
-
-Die Agentur ist für die Lagerung und den Schutz des in ihrem Besitz befindlichen Materials verantwortlich. Die Agentur sorgt dafür, dass dieses Material gesichert ist gegen 1. Witterungseinflüsse, 2. Fortschaffung oder Zweckentfremdung durch Unbefugte, 3. Beschädigung oder Zerstörung
-einschliesslich Sabotage, und 4. gewaltsame Wegnahme. Bei der Lagerung
-des besonderen spaltbaren Materials, das sich in ihrem Besitz befindet, sorgt
-die Agentur für dessen geographische Verteilung, um die Konzentrierung
-grosser Mengen solchen Materials in einem einzigen Land oder Gebiet der
-Welt zu verhindern.
-
-I.
-
-Sobald durchführbar, trifft die Agentur nach Bedarf folgende Massnahmen:
-1. sie errichtet oder erwirbt Anlagen, Ausrüstungen und Einrichtungen für
-die Übernahme, Lagerung und Ausgabe von Material;
-
-Heute: Gouverneursrat.
-Heute: Gouverneursrat.
-Heute: Gouverneursrat.
-Heute: Gouverneursrat.
-
-Internationale Atomenergie-Agentur – Statut
+sie errichtet oder erwirbt Anlagen, Ausrüstungen und Einrichtungen für die
+Übernahme, Lagerung und Ausgabe von Material;
 
 2.
-3.
-4.
-5.
-
-J.
-
-0.732.011
 
 sie trifft die erforderlichen materiellen Sicherungsvorkehren;
-sie trifft ausreichende Massnahmen für den Schutz von Gesundheit und
-Sicherheit des Personals;
-sie errichtet oder erwirbt die erforderlichen Kontroll-Laboratorien für
-die Analyse und Prüfung des übernommenen Materials;
-sie errichtet oder erwirbt Räumlichkeiten für die Unterkunft und die
-Verwaltungstätigkeit des auf Grund dieses Absatzes benötigten Personals.
 
-Das gemäss diesem Artikel zur Verfügung gestellte Material wird so verwendet, wie es das Direktionskomitee37 im Einklang mit diesem Statut bestimmt. Kein Mitglied ist berechtigt, von der Agentur die gesonderte Aufbewahrung des der Agentur von ihm zur Verfügung gestellten Materials zu
-verlangen oder ein besonderes Projekt zu bezeichnen, für welches dieses
-Material zu verwenden ist.
+3.
 
+sie trifft ausreichende Massnahmen für den Schutz von Gesundheit und Sicherheit des Personals;
+
+4.
+
+sie errichtet oder erwirbt die erforderlichen Kontroll-Laboratorien für die
+Analyse und Prüfung des übernommenen Materials;
+
+5.
+
+sie errichtet oder erwirbt Räumlichkeiten für die Unterkunft und die Verwaltungstätigkeit des auf Grund dieses Absatzes benötigten Personals.
+
+J. Das gemäss diesem Artikel zur Verfügung gestellte Material wird so verwendet,
+wie es das Direktionskomitee37 im Einklang mit diesem Statut bestimmt. Kein
+Mitglied ist berechtigt, von der Agentur die gesonderte Aufbewahrung des der
+Agentur von ihm zur Verfügung gestellten Materials zu verlangen oder ein besonderes Projekt zu bezeichnen, für welches dieses Material zu verwenden ist.
 Art. X
 
 Dienstleistungen, Ausrüstungen und Einrichtungen
 
 Die Mitglieder können der Agentur Dienstleistungen, Ausrüstungen und Einrichtungen zur Verfügung stellen, die für die Verwirklichung der Ziele und die Durchführung der Aufgaben der Agentur von Nutzen sein können.
+
+36
+37
+
+10
+
+Heute: Gouverneursrat.
+Heute: Gouverneursrat.
+
+Internationale Atomenergie-Agentur. Statut
+
 Art. XI
 
-37
-38
+0.732.011
 
 Agenturprojekte
 
-A.
+A. Mitglieder der Agentur, die einzeln oder als Gruppe ein Projekt für die Erforschung oder Entwicklung oder praktische Anwendung der Atomenergie zu friedlichen Zwecken aufstellen wollen, können die Hilfe der Agentur bei der Beschaffung
+der dafür erforderlichen besonderen spaltbaren und sonstigen Materialien, Dienstleistungen, Ausrüstungen und Einrichtungen beantragen. Jeder derartige Antrag,
+dem eine Erläuterung des Zwecks und Umfangs des Projekts beizufügen ist, wird
+vom Direktionskomitee38 geprüft.
+B. Auf Antrag kann die Agentur auch einem Mitglied oder einer Gruppe von Mitgliedern beim Abschluss von Abmachungen für die Beschaffung der erforderlichen
+Mittel zur Finanzierung derartiger Projekte aus auswärtigen Quellen behilflich sein.
+Bei der Gewährung solcher Hilfe braucht die Agentur weder Garantien noch irgendeine finanzielle Verantwortung für das Projekt zu übernehmen.
+C. Unter Berücksichtigung der Wünsche des antragstellenden Mitglieds oder der
+antragstellenden Mitglieder kann die Agentur die Besorgung aller für das Projekt
+erforderlichen Materialien, Dienstleistungen, Ausrüstungen und Einrichtungen durch
+ein oder mehrere Mitglieder veranlassen oder diese Lieferung ganz oder teilweise
+selbst übernehmen.
+D. Für die Prüfung des Antrags kann die Agentur eine oder mehrere zur Untersuchung des Projekts befähigte Personen in das Territorium des antragstellenden
+Mitglieds oder der betreffenden Mitgliedergruppe entsenden. Hierfür kann die
+Agentur mit Genehmigung des antragstellenden Mitglieds oder der betreffenden
+Mitgliedergruppe Angehörige ihres eigenen Personals einsetzen oder entsprechend
+befähigte Staatsangehörige jedes Mitglieds verwenden.
+E. Bevor das Direktionskomitee ein Projekt im Rahmen dieses Artikels genehmigt,
+zieht es folgende Punkte gebührend in Betracht:
 
-Mitglieder der Agentur, die einzeln oder als Gruppe ein Projekt für die Erforschung oder Entwicklung oder praktische Anwendung der Atomenergie
-zu friedlichen Zwecken aufstellen wollen, können die Hilfe der Agentur bei
-der Beschaffung der dafür erforderlichen besonderen spaltbaren und sonstigen Materialien, Dienstleistungen, Ausrüstungen und Einrichtungen beantragen. Jeder derartige Antrag, dem eine Erläuterung des Zwecks und Umfangs des Projekts beizufügen ist, wird vom Direktionskomitee38 geprüft.
+38
 
-B.
+1.
 
-Auf Antrag kann die Agentur auch einem Mitglied oder einer Gruppe von
-Mitgliedern beim Abschluss von Abmachungen für die Beschaffung der erforderlichen Mittel zur Finanzierung derartiger Projekte aus auswärtigen
-Quellen behilflich sein. Bei der Gewährung solcher Hilfe braucht die Agentur weder Garantien noch irgendeine finanzielle Verantwortung für das Projekt zu übernehmen.
+die Nützlichkeit des Projekts, einschliesslich der wissenschaftlichen und
+technischen Durchführbarkeit;
 
-C.
+2.
 
-Unter Berücksichtigung der Wünsche des antragstellenden Mitglieds oder
-der antragstellenden Mitglieder kann die Agentur die Besorgung aller für das
-Projekt erforderlichen Materialien, Dienstleistungen, Ausrüstungen und Einrichtungen durch ein oder mehrere Mitglieder veranlassen oder diese Lieferung ganz oder teilweise selbst übernehmen.
+die Angemessenheit der Pläne, der Geldmittel und des technischen Personals, um eine wirksame Durchführung des Projekts zu gewährleisten;
 
-Heute: Gouverneursrat.
+3.
+
+die Angemessenheit der für die Handhabung und Lagerung des Materials
+sowie für die betrieblichen Einrichtungen vorgesehenen Gesundheits- und
+Sicherheitsnormen;
+
+4.
+
+die Unfähigkeit des antragstellenden Mitglieds oder der betreffenden Mitgliedergruppe, die notwendigen finanziellen Mittel, Materialien, Einrichtungen, Ausrüstungen und Dienstleistungen zu beschaffen;
+
+5.
+
+die gerechte Verteilung der der Agentur zur Verfügung stehenden Materialien und sonstigen Hilfsquellen;
+
+6.
+
+die besonderen Bedürfnisse der unterentwickelten Gebiete der Welt; und
+
+7.
+
+alle sonstigen einschlägigen Fragen.
+
 Heute: Gouverneursrat.
 
 11
 
 0.732.011
 
-12
-
 Energie
 
-D.
+F. Bei Genehmigung eines Projekts trifft die Agentur mit dem das Projekt unterbreitenden Mitglied oder der betreffenden Mitgliedergruppe eine Vereinbarung; diese
+Vereinbarung:
+1.
 
-Für die Prüfung des Antrags kann die Agentur eine oder mehrere zur Untersuchung des Projekts befähigte Personen in das Territorium des antragstellenden Mitglieds oder der betreffenden Mitgliedergruppe entsenden. Hierfür
-kann die Agentur mit Genehmigung des antragstellenden Mitglieds oder der
-betreffenden Mitgliedergruppe Angehörige ihres eigenen Personals einsetzen
-oder entsprechend befähigte Staatsangehörige jedes Mitglieds verwenden.
+trifft Vorsorge für die Zuteilung allen erforderlichen besonderen spaltbaren
+oder sonstigen Materials für das Projekt;
 
-E.
+2.
 
-Bevor das Direktionskomitee ein Projekt im Rahmen dieses Artikels genehmigt, zieht es folgende Punkte gebührend in Betracht:
-1. die Nützlichkeit des Projekts, einschliesslich der wissenschaftlichen
-und technischen Durchführbarkeit;
-2. die Angemessenheit der Pläne, der Geldmittel und des technischen Personals, um eine wirksame Durchführung des Projekts zu gewährleisten;
-3. die Angemessenheit der für die Handhabung und Lagerung des Materials sowie für die betrieblichen Einrichtungen vorgesehenen Gesundheits- und Sicherheitsnormen;
-4. die Unfähigkeit des antragstellenden Mitglieds oder der betreffenden
-Mitgliedergruppe, die notwendigen finanziellen Mittel, Materialien,
-Einrichtungen, Ausrüstungen und Dienstleistungen zu beschaffen;
-5. die gerechte Verteilung der der Agentur zur Verfügung stehenden Materialien und sonstigen Hilfsquellen;
-6. die besonderen Bedürfnisse der unterentwickelten Gebiete der Welt;
-und
-7. alle sonstigen einschlägigen Fragen.
+trifft Vorsorge für die Überführung des besonderen spaltbaren Materials –
+gleichgültig, ob es sich im Gewahrsam der Agentur oder im Gewahrsam eines Mitglieds befindet, das es für Agenturprojekte zur Verfügung stellte –
+von seinem derzeitigen Aufbewahrungsort an das Mitglied oder die Mitgliedergruppe, die das Projekt unterbreitet hat, und zwar zu Bedingungen, welche die Sicherheit der erforderlichen Sendungen gewährleisten und den anzuwendenden Gesundheits- und Sicherheitsnormen entsprechen;
 
-F.
+3.
 
-Bei Genehmigung eines Projekts trifft die Agentur mit dem das Projekt unterbreitenden Mitglied oder der betreffenden Mitgliedergruppe eine Vereinbarung; diese Vereinbarung:
-1. trifft Vorsorge für die Zuteilung allen erforderlichen besonderen spaltbaren oder sonstigen Materials für das Projekt;
-2. trifft Vorsorge für die Überführung des besonderen spaltbaren Materials
-– gleichgültig, ob es sich im Gewahrsam der Agentur oder im Gewahrsam eines Mitglieds befindet, das es für Agenturprojekte zur Verfügung
-stellte – von seinem derzeitigen Aufbewahrungsort an das Mitglied oder
-die Mitgliedergruppe, die das Projekt unterbreitet hat, und zwar zu Bedingungen, welche die Sicherheit der erforderlichen Sendungen gewährleisten und den anzuwendenden Gesundheits- und Sicherheitsnormen entsprechen;
-3. setzt die Bestimmungen und Bedingungen, einschliesslich der Kosten
-fest, zu denen Materialien, Dienstleistungen, Ausrüstungen und Einrichtungen von der Agentur selbst geliefert werden, ebenso wie die Bestimmungen und Bedingungen, die, sofern die fraglichen Materialien,
-Dienstleistungen, Ausrüstungen und Einrichtungen durch ein Mitglied
-besorgt werden, zwischen diesem Mitglied und dem das Projekt unterbreitenden Mitglied oder der betreffenden Mitgliedergruppe vereinbart
-werden;
-
-Internationale Atomenergie-Agentur – Statut
+setzt die Bestimmungen und Bedingungen, einschliesslich der Kosten fest,
+zu denen Materialien, Dienstleistungen, Ausrüstungen und Einrichtungen
+von der Agentur selbst geliefert werden, ebenso wie die Bestimmungen und
+Bedingungen, die, sofern die fraglichen Materialien, Dienstleistungen, Ausrüstungen und Einrichtungen durch ein Mitglied besorgt werden, zwischen
+diesem Mitglied und dem das Projekt unterbreitenden Mitglied oder der
+betreffenden Mitgliedergruppe vereinbart werden;
 
 4.
 
+umfasst die Verpflichtung des das Projekt unterzeichnenden Mitglieds oder
+der betreffenden Mitgliedergruppe,
+a) dass die geleistete Hilfe nicht zur Förderung militärischer Zwecke verwendet wird und
+b) dass die in Artikel XII vorgesehenen Sicherheitsmassregeln auf das
+Projekt Anwendung finden, wobei die einschlägigen Sicherheitsmassregeln in der Vereinbarung aufzuführen sind;
+
 5.
 
-6.
-7.
-G.
+enthält eine angemessene Regelung betreffend die Rechte und Interessen der
+Agentur und des oder der beteiligten Mitglieder an allen aus dem Projekt
+erwachsenden Erfindungen der Entdeckungen, einschliesslich der bezüglichen Patente;
 
-umfasst die Verpflichtung des das Projekt unterzeichnenden Mitglieds
-oder der betreffenden Mitgliedergruppe,
-a) dass die geleistete Hilfe nicht zur Förderung militärischer Zwecke
-verwendet wird und
-b) dass die in Artikel XII vorgesehenen Sicherheitsmassregeln auf
-das Projekt Anwendung finden, wobei die einschlägigen Sicherheitsmassregeln in der Vereinbarung aufzuführen sind;
-enthält eine angemessene Regelung betreffend die Rechte und Interessen der Agentur und des oder der beteiligten Mitglieder an allen aus
-dem Projekt erwachsenden Erfindungen der Entdeckungen, einschliesslich der bezüglichen Patente;
+6.
+
 enthält eine angemessene Regelung zur Beilegung von Streitigkeiten;
+
+7.
+
 umfasst alle sonstigen einschlägigen Fragen.
 
-Die Bestimmungen dieses Artikels gelten entsprechend auch für Anträge auf
-Lieferung von Material, Dienstleistungen, Einrichtungen oder Ausrüstungen
-in Verbindung mit bereits bestehenden Projekten.
-
+G. Die Bestimmungen dieses Artikels gelten entsprechend auch für Anträge auf
+Lieferung von Material, Dienstleistungen, Einrichtungen oder Ausrüstungen in
+Verbindung mit bereits bestehenden Projekten.
 Art. XII
-A.
-
-0.732.011
 
 Sicherheitsmassregeln der Agentur
 
-Bei allen Projekten der Agentur und sonstigen Abmachungen, auf Grund derer die Agentur von den betreffenden Parteien um die Anwendung von Sicherheitsmassregeln ersucht wird, ist die Agentur in dem für das Projekt
-oder die Abmachung in Frage kommenden Ausmass berechtigt und verpflichtet,
-1. die Pläne aller Spezialausrüstungen und -einrichtungen, einschliesslich
-von Kernreaktoren, zu prüfen und zu genehmigen, dies jedoch nur, um
-sicherzustellen, dass der betreffende Plan keinem militärischen Zweck
-dient, dass er den anwendbaren Gesundheits- und Sicherheitsnormen
-entspricht und dass er die wirksame Anwendung der in diesem Artikel
-vorgesehenen Sicherheitsmassregeln ermöglicht;
-2. die Einhaltung aller von der Agentur vorgeschriebenen Massnahmen
-für Gesundheitsschutz und Sicherheit zu fordern;
-3. die Führung und Vorlage von Betriebsaufzeichnungen zu verlangen, um
-die Buchführung über das Ausgangsmaterial und das besondere spaltbare Material, das bei dem Projekt oder der Abmachung benutzt oder erzeugt wird, gewährleisten zu helfen;
-4. Berichte über den Fortgang der Arbeiten anzufordern und zu erhalten;
-5. die für die chemische Behandlung von bestrahltem Material anzuwendenden Verfahren zu genehmigen, dies jedoch nur, um sicherzustellen,
-dass diese chemische Behandlung nicht für die Abzweigung von Material zu militärischen Zwecken missbraucht werden kann und den einschlägigen Gesundheits- und Sicherheitsnormen entspricht; zu verlangen, dass besonderes spaltbares Material, das wiedergewonnen wird
-oder als Nebenprodukt anfällt, unter fortdauernder Beachtung der Sicherheitsmassregeln der Agentur entweder in der Forschung oder aber
+A. Bei allen Projekten der Agentur und sonstigen Abmachungen, auf Grund derer
+die Agentur von den betreffenden Parteien um die Anwendung von Sicherheitsmassregeln ersucht wird, ist die Agentur in dem für das Projekt oder die Abmachung in
+Frage kommenden Ausmass berechtigt und verpflichtet,
+
+12
+
+Internationale Atomenergie-Agentur. Statut
+
+0.732.011
+
+1.
+
+die Pläne aller Spezialausrüstungen und -einrichtungen, einschliesslich von
+Kernreaktoren, zu prüfen und zu genehmigen, dies jedoch nur, um sicherzustellen, dass der betreffende Plan keinem militärischen Zweck dient, dass er
+den anwendbaren Gesundheits- und Sicherheitsnormen entspricht und dass
+er die wirksame Anwendung der in diesem Artikel vorgesehenen Sicherheitsmassregeln ermöglicht;
+
+2.
+
+die Einhaltung aller von der Agentur vorgeschriebenen Massnahmen für Gesundheitsschutz und Sicherheit zu fordern;
+
+3.
+
+die Führung und Vorlage von Betriebsaufzeichnungen zu verlangen, um die
+Buchführung über das Ausgangsmaterial und das besondere spaltbare Material, das bei dem Projekt oder der Abmachung benutzt oder erzeugt wird,
+gewährleisten zu helfen;
+
+4.
+
+Berichte über den Fortgang der Arbeiten anzufordern und zu erhalten;
+
+5.
+
+die für die chemische Behandlung von bestrahltem Material anzuwendenden
+Verfahren zu genehmigen, dies jedoch nur, um sicherzustellen, dass diese
+chemische Behandlung nicht für die Abzweigung von Material zu militärischen Zwecken missbraucht werden kann und den einschlägigen Gesundheits- und Sicherheitsnormen entspricht; zu verlangen, dass besonderes
+spaltbares Material, das wiedergewonnen wird oder als Nebenprodukt anfällt, unter fortdauernder Beachtung der Sicherheitsmassregeln der Agentur
+entweder in der Forschung oder aber in vorhandenen oder im Bau befindlichen Reaktoren, die vom betreffenden Mitglied oder den betreffenden Mitgliedern näher zu bezeichnen sind, für friedliche Zwecke verwendet wird; zu
+verlangen, dass alles wiedergewonnene oder als Nebenprodukt anfallende
+besondere spaltbare Material, soweit es die für die genannten Verwendungszwecke benötigten Mengen übersteigt, bei der Agentur hinterlegt wird, um
+eine Anhäufung dieses Materials zu verhindern, jedoch mit der Massgabe,
+dass späterhin dieses bei der Agentur hinterlegte besondere spaltbare Material dem betreffenden Mitglied oder den betreffenden Mitgliedern auf Antrag
+dieses Mitglieds oder dieser Mitglieder unverzüglich für Verwendung gemäss den oben genannten Bestimmungen zurückzugeben ist;
+
+6.
+
+in das Territorium des Empfangsstaates oder der Empfangsstaaten Inspektoren zu entsenden, die von der Agentur nach Konsultierung mit dem betreffenden Staat oder den betreffenden Staaten bezeichnet werden; diesen Inspektoren ist jederzeit zu allen Orten und Unterlagen sowie zu jeder Person
+Zugang zu gewähren, die auf Grund ihrer Beschäftigung mit Material, Ausrüstung oder Anlagen zu tun hat, auf die nach diesem Statut Sicherheitsmassregeln Anwendung finden, und zwar soweit dies für die Buchführung
+über das gelieferte Ausgangsmaterial, besondere spaltbare Material und die
+spaltbaren Produkte sowie zur Feststellung erforderlich ist, dass weder eine
+Nichteinhaltung der in Artikel XI Buchstabe F Ziffer 4 genannten Verpflichtung, jede Verwendung zur Förderung militärischer Zwecke zu unterlassen,
+noch eine Nichteinhaltung der in Buchstabe A Ziffer 2 dieses Artikels erwähnten Massnahmen zum Schutz von Gesundheit und Sicherheit, noch eine
+Nichteinhaltung aller sonstigen in der Vereinbarung zwischen der Agentur
+
 13
 
 0.732.011
 
-6.
+Energie
 
+und dem betreffenden Staat oder den betreffenden Staaten vorgeschriebenen
+Bedingungen vorliegt. Die von der Agentur bezeichneten Inspektoren werden von Vertretern der Behörden des betreffenden Staates begleitet, wenn
+dieser Staat es verlangt, jedoch mit der Massgabe, dass die Inspektoren hierdurch nicht aufgehalten oder auf andere Weise bei der Durchführung ihrer
+Aufgaben behindert werden;
 7.
 
-B.
+die Hilfe auszusetzen oder einzustellen und alle von der Agentur oder einem
+Mitglied für die Förderung des Projektes zur Verfügung gestellten Materialien und Ausrüstungen zurückzuziehen, sofern der Empfangsstaat die Bedingungen nicht einhält oder es versäumt, innerhalb angemessener Frist die zur
+Korrektur verlangten Schritte zu unternehmen.
+
+B. Die Agentur stellt, soweit notwendig, einen Stab von Inspektoren auf. Dem
+Inspektorenstab obliegt es, alle von der Agentur selbst ausgeübten Tätigkeiten zu
+prüfen, um festzustellen, ob die Agentur die Massnahmen zum Schutz von Gesundheit und Sicherheit einhält, deren Anwendung sie bei den Projekten vorschreibt, die
+ihrer Genehmigung, Aufsicht oder Kontrolle unterliegen, und ob die Agentur ausreichende Massnahmen trifft, um zu verhindern, dass das in ihrem Gewahrsam befindliche oder bei ihrer eigenen Tätigkeit verwendete oder erzeugte Ausgangsmaterial
+und besondere spaltbare Material zur Förderung militärischer Zwecke verwendet
+wird. Die Agentur hat die erforderlichen Schritte zu unternehmen, um jeder Nichtbefolgung oder Versäumnis, ausreichende Massnahmen zu treffen, unverzüglich ein
+Ende zu setzen.
+C. Dem Inspektorenstab obliegt es ferner, sich die unter Buchstabe A Ziffer 6 dieses
+Artikels genannte Buchführung zu beschaffen und sie nachzuprüfen sowie festzustellen, ob die in Artikel XI Buchstabe F Ziffer 4 genannte Verpflichtung, die unter
+Buchstabe A Ziffer 2 dieses Artikels erwähnten Massnahmen sowie alle sonstigen in
+der Vereinbarung zwischen der Agentur und dem betreffenden Staat oder den betreffenden Staaten vorgeschriebenen Bedingungen eingehalten werden. Die Inspektoren
+erstatten dem Generaldirektor über alle Fälle von Nichteinhaltung Bericht; dieser
+übermittelt den Bericht hierauf dem Direktionskomitee39. Das Direktionskomitee40
+fordert den Empfangsstaat oder die Empfangsstaaten auf, jede derartige von ihm
+festgestellte Nichteinhaltung sofort einzustellen. Das Direktionskomitee41 meldet die
+Nichteinhaltung allen Mitgliedern sowie dem Sicherheitsrat und der Vollversammlung der Vereinten Nationen. Versäumt es ein Empfangsstaat, innerhalb einer angemessenen Frist der Nichteinhaltung ein Ende zu setzen, so kann das Direktionskomitee42 eine der beiden folgenden Massnahmen oder beide zusammen treffen: direkte
+Kürzung oder Aussetzung der von der Agentur oder einem Mitglied gewährten
+Hilfe; Forderung auf Rückgabe der dem empfangenden Mitglied oder der betreffenden Mitgliedergruppe zur Verfügung gestellten Materialien und Ausrüstungen.
+Gemäss Artikel XIX kann die Agentur ferner jedes zuwiderhandelnde Mitglied in
+der Ausübung seiner aus der Mitgliedschaft fliessenden Privilegien und Rechte
+suspendieren.
+39
+40
+41
+42
 
 14
 
-Energie
+Heute: Gouverneursrat.
+Heute: Gouverneursrat.
+Heute: Gouverneursrat.
+Heute: Gouverneursrat.
 
-in vorhandenen oder im Bau befindlichen Reaktoren, die vom betreffenden Mitglied oder den betreffenden Mitgliedern näher zu bezeichnen
-sind, für friedliche Zwecke verwendet wird; zu verlangen, dass alles
-wiedergewonnene oder als Nebenprodukt anfallende besondere spaltbare Material, soweit es die für die genannten Verwendungszwecke benötigten Mengen übersteigt, bei der Agentur hinterlegt wird, um eine Anhäufung dieses Materials zu verhindern, jedoch mit der Massgabe, dass
-späterhin dieses bei der Agentur hinterlegte besondere spaltbare Material dem betreffenden Mitglied oder den betreffenden Mitgliedern auf
-Antrag dieses Mitglieds oder dieser Mitglieder unverzüglich für Verwendung gemäss den oben genannten Bestimmungen zurückzugeben
-ist;
-in das Territorium des Empfangsstaates oder der Empfangsstaaten Inspektoren zu entsenden, die von der Agentur nach Konsultierung mit
-dem betreffenden Staat oder den betreffenden Staaten bezeichnet werden; diesen Inspektoren ist jederzeit zu allen Orten und Unterlagen sowie zu jeder Person Zugang zu gewähren, die auf Grund ihrer Beschäftigung mit Material, Ausrüstung oder Anlagen zu tun hat, auf die nach
-diesem Statut Sicherheitsmassregeln Anwendung finden, und zwar soweit dies für die Buchführung über das gelieferte Ausgangsmaterial,
-besondere spaltbare Material und die spaltbaren Produkte sowie zur
-Feststellung erforderlich ist, dass weder eine Nichteinhaltung der in Artikel XI Buchstabe F Ziffer 4 genannten Verpflichtung, jede Verwendung zur Förderung militärischer Zwecke zu unterlassen, noch eine
-Nichteinhaltung der in Buchstabe A Ziffer 2 dieses Artikels erwähnten
-Massnahmen zum Schutz von Gesundheit und Sicherheit, noch eine
-Nichteinhaltung aller sonstigen in der Vereinbarung zwischen der
-Agentur und dem betreffenden Staat oder den betreffenden Staaten vorgeschriebenen Bedingungen vorliegt. Die von der Agentur bezeichneten
-Inspektoren werden von Vertretern der Behörden des betreffenden Staates begleitet, wenn dieser Staat es verlangt, jedoch mit der Massgabe,
-dass die Inspektoren hierdurch nicht aufgehalten oder auf andere Weise
-bei der Durchführung ihrer Aufgaben behindert werden;
-die Hilfe auszusetzen oder einzustellen und alle von der Agentur oder
-einem Mitglied für die Förderung des Projektes zur Verfügung gestellten Materialien und Ausrüstungen zurückzuziehen, sofern der Empfangsstaat die Bedingungen nicht einhält oder es versäumt, innerhalb
-angemessener Frist die zur Korrektur verlangten Schritte zu unternehmen.
-
-Die Agentur stellt, soweit notwendig, einen Stab von Inspektoren auf. Dem
-Inspektorenstab obliegt es, alle von der Agentur selbst ausgeübten Tätigkeiten zu prüfen, um festzustellen, ob die Agentur die Massnahmen zum Schutz
-von Gesundheit und Sicherheit einhält, deren Anwendung sie bei den Projekten vorschreibt, die ihrer Genehmigung, Aufsicht oder Kontrolle unterliegen, und ob die Agentur ausreichende Massnahmen trifft, um zu verhindern,
-dass das in ihrem Gewahrsam befindliche oder bei ihrer eigenen Tätigkeit
-verwendete oder erzeugte Ausgangsmaterial und besondere spaltbare
-
-Internationale Atomenergie-Agentur – Statut
-
-0.732.011
-
-Material zur Förderung militärischer Zwecke verwendet wird. Die Agentur
-hat die erforderlichen Schritte zu unternehmen, um jeder Nichtbefolgung
-oder Versäumnis, ausreichende Massnahmen zu treffen, unverzüglich ein
-Ende zu setzen.
-C.
-
-Dem Inspektorenstab obliegt es ferner, sich die unter Buchstabe A Ziffer 6
-dieses Artikels genannte Buchführung zu beschaffen und sie nachzuprüfen
-sowie festzustellen, ob die in Artikel XI Buchstabe F Ziffer 4 genannte Verpflichtung, die unter Buchstabe A Ziffer 2 dieses Artikels erwähnten Massnahmen sowie alle sonstigen in der Vereinbarung zwischen der Agentur und
-dem betreffenden Staat oder den betreffenden Staaten vorgeschriebenen Bedingungen eingehalten werden. Die Inspektoren erstatten dem Generaldirektor über alle Fälle von Nichteinhaltung Bericht; dieser übermittelt den Bericht hierauf dem Direktionskomitee39. Das Direktionskomitee40 fordert den
-Empfangsstaat oder die Empfangsstaaten auf, jede derartige von ihm festgestellte Nichteinhaltung sofort einzustellen. Das Direktionskomitee41 meldet
-die Nichteinhaltung allen Mitgliedern sowie dem Sicherheitsrat und der
-Vollversammlung der Vereinten Nationen. Versäumt es ein Empfangsstaat,
-innerhalb einer angemessenen Frist der Nichteinhaltung ein Ende zu setzen,
-so kann das Direktionskomitee42 eine der beiden folgenden Massnahmen
-oder beide zusammen treffen: direkte Kürzung oder Aussetzung der von der
-Agentur oder einem Mitglied gewährten Hilfe; Forderung auf Rückgabe der
-dem empfangenden Mitglied oder der betreffenden Mitgliedergruppe zur
-Verfügung gestellten Materialien und Ausrüstungen. Gemäss Artikel XIX
-kann die Agentur ferner jedes zuwiderhandelnde Mitglied in der Ausübung
-seiner aus der Mitgliedschaft fliessenden Privilegien und Rechte suspendieren.
+Internationale Atomenergie-Agentur. Statut
 
 Art. XIII
+
+0.732.011
 
 Vergütung an Mitglieder
 
@@ -823,24 +812,38 @@ Soweit zwischen dem Direktionskomitee43 und dem Mitglied, das der Agentur
 Material, Dienstleistungen, Ausrüstungen oder Einrichtungen liefert, nicht etwas
 anderes vereinbart wird, trifft das Direktionskomitee44 mit dem betreffenden Mitglied eine Vereinbarung über die Vergütung solcher Lieferungen.
 Art. XIV
-A.
-
-39
-40
-41
-42
-43
-44
-45
-46
 
 Finanzen
 
-Das Direktionskomitee45 unterbreitet der Generalkonferenz jährlich einen
-Budgetentwurf über die Ausgaben der Agentur. Um die Arbeit des Direktionskomitees46 in dieser Hinsicht zu erleichtern, wird der Budgetentwurf vom
-Generaldirektor aufgestellt. Genehmigt die Generalkonferenz den Budget-
+A. Das Direktionskomitee45 unterbreitet der Generalkonferenz jährlich einen
+Budgetentwurf über die Ausgaben der Agentur. Um die Arbeit des Direktionskomitees46 in dieser Hinsicht zu erleichtern, wird der Budgetentwurf
+vom Generaldirektor aufgestellt. Genehmigt die Generalkonferenz den Budgetentwurf nicht, so weist sie ihn mit ihren Empfehlungen an das Direktionskomitee47 zurück. Das Direktionskomitee48 unterbreitet sodann der Generalkonferenz einen neuen Budgetentwurf zur Genehmigung.
+B. Die Ausgaben der Agentur werden in folgende Kategorien eingeteilt:
+1.
 
-Heute: Gouverneursrat.
+Verwaltungsausgaben: Diese umfassen
+a) die Kosten für das Personal der Agentur, soweit es nicht im Zusammenhang mit den unter der nachfolgenden Ziffer 2 erwähnten Materialien, Dienstleistungen, Ausrüstungen und Einrichtungen beschäftigt ist;
+Tagungskosten; Ausgaben für die Vorbereitung von Agenturprojekten
+und für die Verteilung von Informationen;
+b) die Kosten für die Durchführung der Sicherheitsmassregeln gemäss Artikel XII im Zusammenhang mit Agenturprojekten sowie gemäss Artikel III Buchstabe A Ziffer 5 im Zusammenhang mit bilateralen oder
+multilateralen Übereinkünften sowie ferner die Kosten für die Handhabung und Lagerung besonderen spaltbaren Materials durch die Agentur, mit Ausnahme der unter Buchstabe E dieses Artikels bezeichneten
+Lagerungs- und Handhabungsgebühren;
+
+2.
+
+die nicht bereits unter Ziffer 1 dieses Buchstabens bezeichneten Ausgaben
+im Zusammenhang mit allen Materialien, Einrichtungen, Anlagen und Ausrüstungen, welche die Agentur zur Durchführung der ihr übertragenen Aufgaben erwirbt oder erstellt, sowie die Kosten für Materialien, Dienstleistungen, Ausrüstungen und Einrichtungen, welche die Agentur auf Grund von
+Vereinbarungen mit einem oder mehreren Mitgliedern zur Verfügung stellt.
+
+C. Bei Festsetzung der Ausgaben gemäss Buchstabe B Ziffer 1 Buchstabe b) werden vom Direktionskomitee49 diejenigen Beträge abgezogen, die der Agentur auf
+Grund von Vereinbarungen über die Anwendung von Sicherheitsmassregeln zwi43
+44
+45
+46
+47
+48
+49
+
 Heute: Gouverneursrat.
 Heute: Gouverneursrat.
 Heute: Gouverneursrat.
@@ -855,243 +858,164 @@ Heute: Gouverneursrat.
 
 Energie
 
-entwurf nicht, so weist sie ihn mit ihren Empfehlungen an das Direktionskomitee47 zurück. Das Direktionskomitee48 unterbreitet sodann der Generalkonferenz einen neuen Budgetentwurf zur Genehmigung.
-
-47
-48
-49
-50
-51
-
-16
-
-B.
-
-Die Ausgaben der Agentur werden in folgende Kategorien eingeteilt:
-1. Verwaltungsausgaben: Diese umfassen
-a) die Kosten für das Personal der Agentur, soweit es nicht im Zusammenhang mit den unter der nachfolgenden Ziffer 2 erwähnten
-Materialien, Dienstleistungen, Ausrüstungen und Einrichtungen
-beschäftigt ist; Tagungskosten; Ausgaben für die Vorbereitung von
-Agenturprojekten und für die Verteilung von Informationen;
-b) die Kosten für die Durchführung der Sicherheitsmassregeln gemäss Artikel XII im Zusammenhang mit Agenturprojekten sowie
-gemäss Artikel III Buchstabe A Ziffer 5 im Zusammenhang mit bilateralen oder multilateralen Übereinkünften sowie ferner die Kosten für die Handhabung und Lagerung besonderen spaltbaren Materials durch die Agentur, mit Ausnahme der unter Buchstabe E
-dieses Artikels bezeichneten Lagerungs- und Handhabungsgebühren;
-2. die nicht bereits unter Ziffer 1 dieses Buchstabens bezeichneten Ausgaben im Zusammenhang mit allen Materialien, Einrichtungen, Anlagen
-und Ausrüstungen, welche die Agentur zur Durchführung der ihr übertragenen Aufgaben erwirbt oder erstellt, sowie die Kosten für Materialien, Dienstleistungen, Ausrüstungen und Einrichtungen, welche die
-Agentur auf Grund von Vereinbarungen mit einem oder mehreren Mitgliedern zur Verfügung stellt.
-
-C.
-
-Bei Festsetzung der Ausgaben gemäss Buchstabe B Ziffer 1 Buchstabe b)
-werden vom Direktionskomitee49 diejenigen Beträge abgezogen, die der
-Agentur auf Grund von Vereinbarungen über die Anwendung von Sicherheitsmassregeln zwischen der Agentur und den Parteien bilateraler oder multilateraler Übereinkünfte zurückerstattet werden.
-
-D.
-
-Das Direktionskomitee50 belastet die Mitglieder mit den unter Buchstabe B
-Ziffer 1 dieses Artikels bezeichneten Ausgaben nach einem von der Generalkonferenz aufzustellenden Verteilungsschlüssel. Bei der Festlegung des
-Schlüssels lässt sich die Generalkonferenz von den Grundsätzen leiten, die
-von den Vereinten Nationen für die Bestimmung der Beiträge der Mitgliedstaaten zum ordentlichen Budget der Vereinten Nationen angenommen wurden.
-
-E.
-
-Das Direktionskomitee51 stellt in regelmässigen Zeitabständen einen Spesentarif für die Materialien, Dienstleistungen, Ausrüstungen und Einrichtungen
-auf, die die Agentur den Mitgliedern zur Verfügung stellt, einschliesslich
-
-Heute: Gouverneursrat.
-Heute: Gouverneursrat.
-Heute: Gouverneursrat.
-Heute: Gouverneursrat.
-Heute: Gouverneursrat.
-
-Internationale Atomenergie-Agentur – Statut
-
-0.732.011
-
-angemessener einheitlicher Lagerungs- und Handhabungsspesen. Dieser
-Spesentarif wird so angelegt, dass die Agentur ausreichende Einnahmen erzielt, um die unter Buchstabe B Ziffer 2 dieses Artikels bezeichneten Ausgaben und Kosten zu decken, abzüglich aller freiwilligen Beiträge, welche das
-Direktionskomitee52 gemäss Buchstabe F diesem Zweck zuführen kann. Die
-Einnahmen aus diesen Gebühren fliessen in einen speziellen Fonds, der dazu
-dient, alle von den Mitgliedern gestellten Materialien, Dienstleistungen,
-Ausrüstungen oder Einrichtungen zu bezahlen sowie die sonstigen unter
-Buchstabe B Ziffer 2 bezeichneten Ausgaben zu bestreiten, die der Agentur
+schen der Agentur und den Parteien bilateraler oder multilateraler Übereinkünfte
+zurückerstattet werden.
+D. Das Direktionskomitee50 belastet die Mitglieder mit den unter Buchstabe B Ziffer 1 dieses Artikels bezeichneten Ausgaben nach einem von der Generalkonferenz
+aufzustellenden Verteilungsschlüssel. Bei der Festlegung des Schlüssels lässt sich
+die Generalkonferenz von den Grundsätzen leiten, die von den Vereinten Nationen
+für die Bestimmung der Beiträge der Mitgliedstaaten zum ordentlichen Budget der
+Vereinten Nationen angenommen wurden.
+E. Das Direktionskomitee51 stellt in regelmässigen Zeitabständen einen Spesentarif
+für die Materialien, Dienstleistungen, Ausrüstungen und Einrichtungen auf, die die
+Agentur den Mitgliedern zur Verfügung stellt, einschliesslich angemessener einheitlicher Lagerungs- und Handhabungsspesen. Dieser Spesentarif wird so angelegt,
+dass die Agentur ausreichende Einnahmen erzielt, um die unter Buchstabe B Ziffer 2
+dieses Artikels bezeichneten Ausgaben und Kosten zu decken, abzüglich aller freiwilligen Beiträge, welche das Direktionskomitee52 gemäss Buchstabe F diesem
+Zweck zuführen kann. Die Einnahmen aus diesen Gebühren fliessen in einen speziellen Fonds, der dazu dient, alle von den Mitgliedern gestellten Materialien,
+Dienstleistungen, Ausrüstungen oder Einrichtungen zu bezahlen sowie die sonstigen
+unter Buchstabe B Ziffer 2 bezeichneten Ausgaben zu bestreiten, die der Agentur
 erwachsen könnten.
-F.
-
-Jeder Überschuss der unter Buchstabe E bezeichneten Einnahmen über die
-dort bezeichneten Ausgaben und Kosten sowie alle freiwilligen Beiträge an
-die Agentur fliessen einem allgemeinen Fonds zu, über dessen Verwendung
-das Direktionskomitee53 mit Genehmigung der Generalkonferenz entscheidet.
-
-G.
-
-Unter Vorbehalt der von der Generalkonferenz genehmigten Vorschriften
-und Beschränkungen ist das Direktionskomitee54 befugt, im Namen der
-Agentur Anleihen aufzunehmen, ohne jedoch Mitgliedern der Agentur eine
-Verpflichtung bezüglich der entsprechend dieser Befugnis aufgenommenen
-Anleihen aufzuerlegen; es ist ferner befugt, freiwillige Beiträge, die der
-Agentur zugehen, anzunehmen.
-
-H.
-
-Beschlüsse der Generalkonferenz über Finanzfragen und des Direktionskomitees55 über die Höhe des Budgets der Agentur bedürfen einer Zweidrittelmehrheit der Anwesenden und Abstimmenden.
-
+F. Jeder Überschuss der unter Buchstabe E bezeichneten Einnahmen über die dort
+bezeichneten Ausgaben und Kosten sowie alle freiwilligen Beiträge an die Agentur
+fliessen einem allgemeinen Fonds zu, über dessen Verwendung das Direktionskomitee53 mit Genehmigung der Generalkonferenz entscheidet.
+G. Unter Vorbehalt der von der Generalkonferenz genehmigten Vorschriften und
+Beschränkungen ist das Direktionskomitee54 befugt, im Namen der Agentur Anleihen aufzunehmen, ohne jedoch Mitgliedern der Agentur eine Verpflichtung bezüglich der entsprechend dieser Befugnis aufgenommenen Anleihen aufzuerlegen; es ist
+ferner befugt, freiwillige Beiträge, die der Agentur zugehen, anzunehmen.
+H. Beschlüsse der Generalkonferenz über Finanzfragen und des Direktionskomitees55 über die Höhe des Budgets der Agentur bedürfen einer Zweidrittelmehrheit
+der Anwesenden und Abstimmenden.
 Art. XV
 
+Privilegien und Immunitäten
+
+A. Die Agentur geniesst auf dem Territorium jedes Mitglieds die Rechtsfähigkeit,
+Privilegien und Immunitäten, die zur Durchführung ihrer Aufgaben erforderlich
+sind.
+
+50
+51
 52
 53
 54
 55
+
+16
+
+Heute: Gouverneursrat.
+Heute: Gouverneursrat.
+Heute: Gouverneursrat.
+Heute: Gouverneursrat.
+Heute: Gouverneursrat.
+Heute: Gouverneursrat.
+
+Internationale Atomenergie-Agentur. Statut
+
+0.732.011
+
+B. Die Delegierten der Mitglieder sowie ihre Stellvertreter und Berater, die Mitglieder des Direktionskomitees56 sowie ihre Stellvertreter und Berater, der Generaldirektor und das Personal der Agentur geniessen alle Privilegien und Immunitäten, die zur
+unabhängigen Durchführung der ihnen im Zusammenhang mit der Agentur obliegenden Aufgaben erforderlich sind.
+C. Die in diesem Artikel erwähnte Rechtsfähigkeit und die Privilegien und Immunitäten werden gesondert in einer oder mehreren Vereinbarungen zwischen der Agentur, die zu diesem Zwecke von dem nach den Weisungen des Direktionskomitees57
+handelnden Generaldirektor vertreten wird, und den Mitgliedern festgelegt.
+Art. XVI
+
+Beziehungen zu anderen Organisationen
+
+A. Das Direktionskomitee58 ist ermächtigt, mit Genehmigung der Generalkonferenz
+eine oder mehrere Vereinbarungen über die Herstellung zweckdienlicher Beziehungen zwischen der Agentur und den Vereinten Nationen und allen anderen Organisationen, deren Arbeit mit derjenigen der Agentur in Verbindung steht, abzuschliessen.
+B. In der Vereinbarung oder den Vereinbarungen über die Herstellung von Beziehungen zwischen der Agentur und den Vereinten Nationen ist vorzusehen,
+1.
+
+dass die Agentur die in Artikel III Buchstabe B Ziffern 4 und 5 vorgeschriebenen Berichte vorlegt;
+
+2.
+
+dass die Agentur die sie betreffenden Resolutionen der Vollversammlung
+oder eines Rates der Vereinten Nationen prüft und auf Ersuchen dem zuständigen Organ der Vereinten Nationen Berichte über die Massnahmen vorlegt, die von ihr oder ihren Mitgliedern als Ergebnis einer solchen Prüfung
+im Einklang mit diesem Statut getroffen worden sind.
+
+Art. XVII
+
+Beilegung von Streitigkeiten
+
+A. Jede Frage oder Streitigkeit hinsichtlich der Auslegung oder Anwendung dieses
+Statuts, die nicht auf dem Verhandlungswege geregelt wird, ist dem Internationalen
+Gerichtshof in Übereinstimmung mit dessen Statut59 vorzulegen, falls die betreffenden Parteien sich nicht über eine andere Art der Regelung einigen.
+B. Unter Vorbehalt der Ermächtigung durch die Vollversammlung der Vereinten
+Nationen sind die Generalkonferenz und das Direktionskomitee60 unabhängig voneinander befugt, den Internationalen Gerichtshof um Abgabe eines Gutachtens über
+jede Rechtsfrage zu ersuchen, die sich innerhalb des Tätigkeitsbereichs der Agentur
+erhebt.
+
 56
 57
-
-Privilegien und Immunitäten
-
-A.
-
-Die Agentur geniesst auf dem Territorium jedes Mitglieds die Rechtsfähigkeit, Privilegien und Immunitäten, die zur Durchführung ihrer Aufgaben erforderlich sind.
-
-B.
-
-Die Delegierten der Mitglieder sowie ihre Stellvertreter und Berater, die
-Mitglieder des Direktionskomitees56 sowie ihre Stellvertreter und Berater,
-der Generaldirektor und das Personal der Agentur geniessen alle Privilegien
-und Immunitäten, die zur unabhängigen Durchführung der ihnen im Zusammenhang mit der Agentur obliegenden Aufgaben erforderlich sind.
-
-C.
-
-Die in diesem Artikel erwähnte Rechtsfähigkeit und die Privilegien und Immunitäten werden gesondert in einer oder mehreren Vereinbarungen zwischen der Agentur, die zu diesem Zwecke von dem nach den Weisungen des
-Direktionskomitees57 handelnden Generaldirektor vertreten wird, und den
-Mitgliedern festgelegt.
+58
+59
+60
 
 Heute: Gouverneursrat.
 Heute: Gouverneursrat.
 Heute: Gouverneursrat.
-Heute: Gouverneursrat.
-Heute: Gouverneursrat.
+SR 0.193.501
 Heute: Gouverneursrat.
 
 17
 
 0.732.011
-Art. XVI
-
-Das Direktionskomitee58 ist ermächtigt, mit Genehmigung der Generalkonferenz eine oder mehrere Vereinbarungen über die Herstellung zweckdienlicher Beziehungen zwischen der Agentur und den Vereinten Nationen und allen anderen Organisationen, deren Arbeit mit derjenigen der Agentur in
-Verbindung steht, abzuschliessen.
-
-B.
-
-In der Vereinbarung oder den Vereinbarungen über die Herstellung von Beziehungen zwischen der Agentur und den Vereinten Nationen ist vorzusehen,
-1. dass die Agentur die in Artikel III Buchstabe B Ziffern 4 und 5 vorgeschriebenen Berichte vorlegt;
-2. dass die Agentur die sie betreffenden Resolutionen der Vollversammlung oder eines Rates der Vereinten Nationen prüft und auf Ersuchen
-dem zuständigen Organ der Vereinten Nationen Berichte über die
-Massnahmen vorlegt, die von ihr oder ihren Mitgliedern als Ergebnis
-einer solchen Prüfung im Einklang mit diesem Statut getroffen worden
-sind.
-Beilegung von Streitigkeiten
-
-A.
-
-Jede Frage oder Streitigkeit hinsichtlich der Auslegung oder Anwendung
-dieses Statuts, die nicht auf dem Verhandlungswege geregelt wird, ist dem
-Internationalen Gerichtshof in Übereinstimmung mit dessen Statut59 vorzulegen, falls die betreffenden Parteien sich nicht über eine andere Art der Regelung einigen.
-
-B.
-
-Unter Vorbehalt der Ermächtigung durch die Vollversammlung der Vereinten Nationen sind die Generalkonferenz und das Direktionskomitee60 unabhängig voneinander befugt, den Internationalen Gerichtshof um Abgabe eines Gutachtens über jede Rechtsfrage zu ersuchen, die sich innerhalb des
-Tätigkeitsbereichs der Agentur erhebt.
-
 Art. XVIII
-
-18
-
-Beziehungen zu anderen Organisationen
-
-A.
-
-Art. XVII
-
-58
-59
-60
 
 Energie
 
 Änderungen des Statuts; Austritt
 
-A.
+A. Änderungen dieses Statuts können von jedem Mitglied vorgeschlagen werden.
+Beglaubigte Abschriften des Wortlauts jedes Änderungsvorschlages werden vom
+Generaldirektor ausgefertigt und von ihm allen Mitgliedern spätestens neunzig Tage
+vor der Behandlung des Vorschlags auf der Generalkonferenz übermittelt.
+B. Die Frage einer allgemeinen Revision der Bestimmungen dieses Statuts wird auf
+die Tagesordnung der fünften nach Inkrafttreten dieses Statuts stattfindenden Jahrestagung der Generalkonferenz gesetzt. Bei Zustimmung einer Mehrheit der anwesenden und abstimmenden Mitglieder erfolgt die Revision auf der folgenden Generalkonferenz. Später können der Generalkonferenz Vorschläge bezüglich einer
+allgemeinen Revision dieses Statuts nach dem gleichen Verfahren zum Entscheid
+vorgelegt werden.
+C. Änderungen treten für alle Mitglieder in Kraft, sobald sie
+i)
 
-Änderungen dieses Statuts können von jedem Mitglied vorgeschlagen werden. Beglaubigte Abschriften des Wortlauts jedes Änderungsvorschlages
-werden vom Generaldirektor ausgefertigt und von ihm allen Mitgliedern
-spätestens neunzig Tage vor der Behandlung des Vorschlags auf der Generalkonferenz übermittelt.
+von der Generalkonferenz mit Zweidrittelmehrheit der Anwesenden und Abstimmenden nach Prüfung der vom Direktionskomitee zu jeder vorgeschlagenen Änderung unterbreiteten Bemerkungen genehmigt und
 
-B.
+ii)
 
-Die Frage einer allgemeinen Revision der Bestimmungen dieses Statuts wird
-auf die Tagesordnung der fünften nach Inkrafttreten dieses Statuts stattfindenden Jahrestagung der Generalkonferenz gesetzt. Bei Zustimmung einer
-Mehrheit der anwesenden und abstimmenden Mitglieder erfolgt die Revision
+von zwei Dritteln aller Mitglieder nach deren verfassungsmässigen Verfahrensregeln angenommen sind. Die Annahme durch ein Mitglied erfolgt
+durch Hinterlegung einer Annahmeurkunde bei der in Artikel XXI Buchstabe C genannten aufbewahrenden Regierung.
 
-Heute: Gouverneursrat.
-SR 0.193.501
-Heute: Gouverneursrat.
-
-Internationale Atomenergie-Agentur – Statut
-
-0.732.011
-
-auf der folgenden Generalkonferenz. Später können der Generalkonferenz
-Vorschläge bezüglich einer allgemeinen Revision dieses Statuts nach dem
-gleichen Verfahren zum Entscheid vorgelegt werden.
-C.
-
-Änderungen treten für alle Mitglieder in Kraft, sobald sie
-i) von der Generalkonferenz mit Zweidrittelmehrheit der Anwesenden
-und Abstimmenden nach Prüfung der vom Direktionskomitee zu jeder
-vorgeschlagenen Änderung unterbreiteten Bemerkungen genehmigt und
-ii) von zwei Dritteln aller Mitglieder nach deren verfassungsmässigen Verfahrensregeln angenommen sind. Die Annahme durch ein Mitglied erfolgt durch Hinterlegung einer Annahmeurkunde bei der in Artikel XXI
-Buchstabe C genannten aufbewahrenden Regierung.
-
-D.
-
-Ein Mitglied kann jederzeit nach Ablauf von fünf Jahren, nachdem dieses
-Statut gemäss Artikel XXI Buchstabe E in Kraft getreten ist, sowie jederzeit,
-wenn es eine Änderung dieses Statuts nicht annehmen will, aus der Agentur
-austreten, indem es eine entsprechende schriftliche Mitteilung an die in Artikel XXI Buchstabe C genannte aufbewahrende Regierung richtet; diese benachrichtigt unverzüglich das Direktionskomitee61 und sämtliche Mitglieder.
-
-E.
-
-Der Austritt eines Mitglieds aus der Agentur berührt weder seine vertraglichen Verpflichtungen aus Artikel XI noch seine budgetmässigen Verpflichtungen für das Jahr seines Austritts.
-
+D. Ein Mitglied kann jederzeit nach Ablauf von fünf Jahren, nachdem dieses Statut
+gemäss Artikel XXI Buchstabe E in Kraft getreten ist, sowie jederzeit, wenn es eine
+Änderung dieses Statuts nicht annehmen will, aus der Agentur austreten, indem es
+eine entsprechende schriftliche Mitteilung an die in Artikel XXI Buchstabe C genannte aufbewahrende Regierung richtet; diese benachrichtigt unverzüglich das
+Direktionskomitee61 und sämtliche Mitglieder.
+E. Der Austritt eines Mitglieds aus der Agentur berührt weder seine vertraglichen
+Verpflichtungen aus Artikel XI noch seine budgetmässigen Verpflichtungen für das
+Jahr seines Austritts.
 Art. XIX
-
-61
 
 Suspendierung von Privilegien
 
-A.
+A. Ein Mitglied der Agentur, das mit der Zahlung seiner finanziellen Beiträge an die
+Agentur im Rückstand ist, hat kein Stimmrecht in der Agentur, wenn sein Rückstand
+den Betrag der von ihm für die vorhergegangenen zwei Jahre geschuldeten Beiträge
+erreicht oder übersteigt. Die Generalkonferenz kann diesem Mitglied trotzdem
+gestatten, sein Stimmrecht auszuüben, wenn sie sich davon überzeugt hat, dass das
+Zahlungsversäumnis auf Umstände zurückzuführen ist, auf die das betreffende
+Mitglied keinen Einfluss hat.
+B. Ein Mitglied, das dauernd gegen dieses Statut oder gegen eine von ihm auf
+Grund dieses Statuts getroffene Vereinbarung verstösst, kann durch einen auf Empfehlung des Direktionskomitees von der Generalkonferenz mit einer Zweidrittel61
 
-Ein Mitglied der Agentur, das mit der Zahlung seiner finanziellen Beiträge
-an die Agentur im Rückstand ist, hat kein Stimmrecht in der Agentur, wenn
-sein Rückstand den Betrag der von ihm für die vorhergegangenen zwei Jahre
-geschuldeten Beiträge erreicht oder übersteigt. Die Generalkonferenz kann
-diesem Mitglied trotzdem gestatten, sein Stimmrecht auszuüben, wenn sie
-sich davon überzeugt hat, dass die Zahlungsversäumnis auf Umstände zurückzuführen ist, auf die das betreffende Mitglied keinen Einfluss hat.
-
-B.
-
-Ein Mitglied, das dauernd gegen dieses Statut oder gegen eine von ihm auf
-Grund dieses Statuts getroffene Vereinbarung verstösst, kann durch einen
-auf Empfehlung des Direktionskomitees von der Generalkonferenz mit einer
-Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder gefassten Beschluss in der Ausübung seiner sich aus der Mitgliedschaft ergebenden Privilegien und Rechte suspendiert werden.
+18
 
 Heute: Gouverneursrat.
 
-19
+Internationale Atomenergie-Agentur. Statut
 
 0.732.011
-Art. XX
 
-Energie
+mehrheit der anwesenden und abstimmenden Mitglieder gefassten Beschluss in der
+Ausübung seiner sich aus der Mitgliedschaft ergebenden Privilegien und Rechte
+suspendiert werden.
+Art. XX
 
 Definitionen
 
@@ -1099,9 +1023,8 @@ Im Sinne dieses Statuts
 1.
 
 bedeutet der Ausdruck «besonderes spaltbares Material» Plutonium 239;
-Uran 233; mit den Isotopen 235 oder 233 angereichertes Uran; jedes Material, das einen oder mehrere der vorerwähnten Stoffe enthält, und alles
-sonstige, jeweils vom Direktionskomitee62 bezeichnete spaltbare Material;
-der Ausdruck «besonderes spaltbares Material» schliesst jedoch Ausgangsmaterial nicht ein;
+Uran 233; mit den Isotopen 235 oder 233 angereichertes Uran; jedes Material, das einen oder mehrere der vorerwähnten Stoffe enthält, und alles sonstige, jeweils vom Direktionskomitee62 bezeichnete spaltbare Material; der
+Ausdruck «besonderes spaltbares Material» schliesst jedoch Ausgangsmaterial nicht ein;
 
 2.
 
@@ -1120,81 +1043,57 @@ sonstige jeweils vom Direktionskomitee64 bezeichnete Material.
 
 Art. XXI
 
+Unterzeichnung, Annahme und Inkrafttreten
+
+A. Dieses Statut wird für alle Mitgliedstaaten der Vereinten Nationen oder einer
+ihrer Spezialorganisationen am 26. Oktober 1956 zur Unterzeichnung aufgelegt; es
+liegt sodann neunzig Tage lang zur Unterzeichnung durch diese Staaten auf.
+B. Die Unterzeichnerstaaten werden durch Hinterlegung einer Ratifikationsurkunde
+Vertragsparteien dieses Statuts.
+C. Die Ratifikationsurkunden der Unterzeichnerstaaten und die Beitrittserklärungen
+der Staaten, deren Mitgliedschaft gemäss Artikel IV Buchstabe B des Statuts genehmigt worden ist, werden bei der Regierung der Vereinigten Staaten von Amerika
+hinterlegt, die hiermit als aufbewahrende Regierung bezeichnet wird.
+D. Die Ratifizierung dieses Statuts oder der Beitritt zu demselben erfolgt in jedem
+Staat nach Massgabe seiner Verfassungsvorschriften.
+
 62
 63
 64
 
-20
-
-Unterzeichnung, Annahme und Inkrafttreten
-
-A.
-
-Dieses Statut wird für alle Mitgliedstaaten der Vereinten Nationen oder einer
-ihrer Spezialorganisationen am 26. Oktober 1956 zur Unterzeichnung aufgelegt; es liegt sodann neunzig Tage lang zur Unterzeichnung durch diese
-Staaten auf.
-
-B.
-
-Die Unterzeichnerstaaten werden durch Hinterlegung einer Ratifikationsurkunde Vertragsparteien dieses Statuts.
-
-C.
-
-Die Ratifikationsurkunden der Unterzeichnerstaaten und die Beitrittserklärungen der Staaten, deren Mitgliedschaft gemäss Artikel IV Buchstabe B des
-Statuts genehmigt worden ist, werden bei der Regierung der Vereinigten
-Staaten von Amerika hinterlegt, die hiermit als aufbewahrende Regierung
-bezeichnet wird.
-
-D.
-
-Die Ratifizierung dieses Statuts oder der Beitritt zu demselben erfolgt in jedem Staat nach Massgabe seiner Verfassungsvorschriften.
-
-E.
-
-Dieses Statut, der Anhang ausgenommen, tritt in Kraft, sobald achtzehn
-Staaten Ratifikationsurkunden gemäss dem Buchstaben B dieses Artikels
-hinterlegt haben, sofern sich unter diesen achtzehn Staaten mindestens drei
-der folgenden Staaten befinden: Frankreich, Kanada, die Union der Sozialistischen Sowjetrepubliken, das Vereinigte Königreich von Grossbritannien
-
 Heute: Gouverneursrat.
 Heute: Gouverneursrat.
 Heute: Gouverneursrat.
 
-Internationale Atomenergie-Agentur – Statut
+19
 
 0.732.011
 
-und Nordirland und die Vereinigten Staaten von Amerika. Die in der Folge
-hinterlegten Ratifikationsurkunden und Beitrittserklärungen werden mit dem
-Zeitpunkt ihres Eingangs wirksam.
-F.
+Energie
 
-Die aufbewahrende Regierung teilt allen Unterzeichnerstaaten dieses Statuts
-den Zeitpunkt jeder Hinterlegung einer Ratifikationsurkunde sowie den
-Zeitpunkt des Inkrafttretens des Statuts unverzüglich mit. Die aufbewahrende Regierung teilt allen Unterzeichnerstaaten und Mitgliedern unverzüglich
-den Zeitpunkt mit, zu dem einzelne Staaten in der Folge Vertragsparteien
-werden.
-
-G.
-
-Der Anhang zu diesem Statut tritt mit dem ersten Tage in Kraft, an dem dieses Statut zur Unterschrift aufgelegt wird.
-
+E. Dieses Statut, der Anhang ausgenommen, tritt in Kraft, sobald achtzehn Staaten
+Ratifikationsurkunden gemäss dem Buchstaben B dieses Artikels hinterlegt haben,
+sofern sich unter diesen achtzehn Staaten mindestens drei der folgenden Staaten
+befinden: Frankreich, Kanada, die Union der Sozialistischen Sowjetrepubliken, das
+Vereinigte Königreich von Grossbritannien und Nordirland und die Vereinigten
+Staaten von Amerika. Die in der Folge hinterlegten Ratifikationsurkunden und
+Beitrittserklärungen werden mit dem Zeitpunkt ihres Eingangs wirksam.
+F. Die aufbewahrende Regierung teilt allen Unterzeichnerstaaten dieses Statuts den
+Zeitpunkt jeder Hinterlegung einer Ratifikationsurkunde sowie den Zeitpunkt des
+Inkrafttretens des Statuts unverzüglich mit. Die aufbewahrende Regierung teilt allen
+Unterzeichnerstaaten und Mitgliedern unverzüglich den Zeitpunkt mit, zu dem
+einzelne Staaten in der Folge Vertragsparteien werden.
+G. Der Anhang zu diesem Statut tritt mit dem ersten Tage in Kraft, an dem dieses
+Statut zur Unterschrift aufgelegt wird.
 Art. XXII
 
 Registrierung bei den Vereinten Nationen
 
-A.
-
-Dieses Statut wird von der aufbewahrenden Regierung gemäss Artikel 102
-der Charta der Vereinten Nationen registriert.
-
-B.
-
-Vereinbarungen zwischen der Agentur und einem oder mehreren Mitgliedern, Vereinbarungen zwischen der Agentur und einer oder mehreren anderen Organisationen sowie Vereinbarungen zwischen einzelnen Mitgliedern,
-die der Genehmigung durch die Agentur bedürfen, werden bei der Agentur
-registriert. Ist ihre Registrierung nach Artikel 102 der Charta der Vereinten
-Nationen erforderlich, so werden sie von der Agentur bei den Vereinten Nationen registriert.
-
+A. Dieses Statut wird von der aufbewahrenden Regierung gemäss Artikel 102 der
+Charta der Vereinten Nationen registriert.
+B. Vereinbarungen zwischen der Agentur und einem oder mehreren Mitgliedern,
+Vereinbarungen zwischen der Agentur und einer oder mehreren anderen Organisationen sowie Vereinbarungen zwischen einzelnen Mitgliedern, die der Genehmigung
+durch die Agentur bedürfen, werden bei der Agentur registriert. Ist ihre Registrierung nach Artikel 102 der Charta der Vereinten Nationen erforderlich, so werden sie
+von der Agentur bei den Vereinten Nationen registriert.
 Art. XXIII
 
 Authentische Texte und beglaubigte Abschriften
@@ -1207,92 +1106,104 @@ Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Statu
 unterzeichnet.
 Geschehen am Sitz der Vereinten Nationen am sechsundzwanzigsten Tag des Monats Oktober eintausendneunhundertsechsundfünfzig.
 
+20
+
+Internationale Atomenergie-Agentur. Statut
+
+0.732.011
+Anhang I
+
+Vorbereitende Kommission
+A. Am ersten Tag, an dem dieses Statut zur Unterzeichnung aufgelegt wird, wird
+eine Vorbereitende Kommission gebildet. Sie besteht aus je einem Vertreter Australiens, Belgiens, Brasiliens, Frankreichs, Indiens, Kanadas, Portugals, der Südafrikanischen Union, der Tschechoslowakei, der Union der Sozialistischen Sowjetrepubliken, des Vereinigten Königreichs von Grossbritannien und Nordirland und der
+Vereinigten Staaten von Amerika sowie aus je einem Vertreter von sechs anderen
+Staaten, die von der Internationalen Konferenz für das Statut der Internationalen
+Atomenergie-Agentur zu wählen sind. Die Vorbereitende Kommission bleibt bestehen, bis dieses Statut in Kraft tritt, und danach, bis die Generalkonferenz zusammengetreten und gemäss Artikel VI ein Direktionskomitee gewählt worden ist.
+B. Die Ausgaben der Vorbereitenden Kommission können durch eine von den
+Vereinten Nationen gewährte Anleihe gedeckt werden; zu diesem Zwecke trifft die
+Vorbereitende Kommission die erforderlichen Abmachungen mit den zuständigen
+Stellen der Vereinten Nationen, einschliesslich Abmachungen über die Tilgung der
+Anleihe durch die Agentur. Sollten diese Mittel nicht ausreichen, so kann die Vorbereitende Kommission Vorschüsse von Regierungen entgegennehmen. Derartige
+Vorschüsse können mit den Beiträgen der betreffenden Regierungen an die Agentur
+verrechnet werden.
+C. Die Vorbereitende Kommission
+1.
+
+wählt ihre Vorstandsmitglieder selbst, beschliesst ihre eigene Geschäftsordnung, tritt nach Bedarf zusammen, bestimmt ihren eigenen Tagungsort und
+setzt die Unterausschüsse ein, die sie für notwendig erachtet;
+
+2.
+
+ernennt einen Exekutivsekretär und das erforderliche Personal zur Ausübung
+der Befugnisse und zur Wahrnehmung der Aufgaben, die die Kommission
+bestimmt;
+
+3.
+
+trifft Vorkehrungen für die erste Tagung der Generalkonferenz, einschliesslich der Aufstellung einer vorläufigen Tagesordnung und der Ausarbeitung
+des Entwurfs einer Geschäftsordnung; diese Tagung soll möglichst bald
+nach Inkrafttreten dieses Statuts stattfinden;
+
+4.
+
+bezeichnet gemäss Artikel VI Buchstabe A Ziffern 1 und 2 und Buchstabe B
+die Mitglieder für das Direktionskomitee;
+
+5.
+
+arbeitet Untersuchungen, Berichte und Empfehlungen für die erste Tagung
+der Generalkonferenz sowie für die erste Sitzung des Direktionskomitees
+über Gegenstände aus, die für die Agentur von Interesse sind und sofortige
+Beachtung erfordern, einschliesslich folgender Punkte:
+a) Finanzierung der Agentur;
+b) Arbeitsprogramm und Budget für das erste Jahr der Agentur;
+
 21
 
 0.732.011
 
 Energie
 
-Anhang I
+c)
+d)
+e)
 
-Vorbereitende Kommission
-
-22
-
-A.
-
-Am ersten Tag, an dem dieses Statut zur Unterzeichnung aufgelegt wird,
-wird eine Vorbereitende Kommission gebildet. Sie besteht aus je einem Vertreter Australiens, Belgiens, Brasiliens, Frankreichs, Indiens, Kanadas, Portugals, der Südafrikanischen Union, der Tschechoslowakei, der Union der
-Sozialistischen Sowjetrepubliken, des Vereinigten Königreichs von Grossbritannien und Nordirland und der Vereinigten Staaten von Amerika sowie
-aus je einem Vertreter von sechs anderen Staaten, die von der Internationalen Konferenz für das Statut der Internationalen Atomenergie-Agentur zu
-wählen sind. Die Vorbereitende Kommission bleibt bestehen, bis dieses Statut in Kraft tritt, und danach, bis die Generalkonferenz zusammengetreten
-und gemäss Artikel VI ein Direktionskomitee gewählt worden ist.
-
-B.
-
-Die Ausgaben der Vorbereitenden Kommission können durch eine von den
-Vereinten Nationen gewährte Anleihe gedeckt werden; zu diesem Zwecke
-trifft die Vorbereitende Kommission die erforderlichen Abmachungen mit
-den zuständigen Stellen der Vereinten Nationen, einschliesslich Abmachungen über die Tilgung der Anleihe durch die Agentur. Sollten diese Mittel
-nicht ausreichen, so kann die Vorbereitende Kommission Vorschüsse von
-Regierungen entgegennehmen. Derartige Vorschüsse können mit den Beiträgen der betreffenden Regierungen an die Agentur verrechnet werden.
-
-C.
-
-Die Vorbereitende Kommission
-1. wählt ihre Vorstandsmitglieder selbst, beschliesst ihre eigene Geschäftsordnung, tritt nach Bedarf zusammen, bestimmt ihren eigenen
-Tagungsort und setzt die Unterausschüsse ein, die sie für notwendig erachtet;
-2. ernennt einen Exekutivsekretär und das erforderliche Personal zur Ausübung der Befugnisse und zur Wahrnehmung der Aufgaben, die die
-Kommission bestimmt;
-3. trifft Vorkehrungen für die erste Tagung der Generalkonferenz, einschliesslich der Aufstellung einer vorläufigen Tagesordnung und der
-Ausarbeitung des Entwurfs einer Geschäftsordnung; diese Tagung soll
-möglichst bald nach Inkrafttreten dieses Statuts stattfinden;
-4. bezeichnet gemäss Artikel VI Buchstabe A Ziffern 1 und 2 und Buchstabe B die Mitglieder für das Direktionskomitee;
-5. arbeitet Untersuchungen, Berichte und Empfehlungen für die erste Tagung der Generalkonferenz sowie für die erste Sitzung des Direktionskomitees über Gegenstände aus, die für die Agentur von Interesse sind
-und sofortige Beachtung erfordern, einschliesslich folgender Punkte:
-a) Finanzierung der Agentur;
-b) Arbeitsprogramm und Budget für das erste Jahr der Agentur;
-c) technische Probleme für die Vorausplanung von Arbeiten der
-Agentur;
-
-Internationale Atomenergie-Agentur – Statut
+technische Probleme für die Vorausplanung von Arbeiten der Agentur;
+Schaffung eines ständigen Personalstabes der Agentur;
+Ort des ständigen Sitzes der Agentur;
 
 6.
 
+bereitet für die erste Sitzung des Direktionskomitees Empfehlungen betreffend die Bestimmungen einer Vereinbarung über den Sitz der Agentur vor,
+worin die Rechtsstellung der Agentur sowie die Rechte und Pflichten, die in
+den gegenseitigen Beziehungen zwischen der Agentur und der Regierung
+des Gastlandes gelten sollen, umschrieben werden;
+
 7.
 
-0.732.011
+a)
 
-d) Schaffung eines ständigen Personalstabes der Agentur;
-e) Ort des ständigen Sitzes der Agentur;
-bereitet für die erste Sitzung des Direktionskomitees Empfehlungen
-betreffend die Bestimmungen einer Vereinbarung über den Sitz der
-Agentur vor, worin die Rechtsstellung der Agentur sowie die Rechte
-und Pflichten, die in den gegenseitigen Beziehungen zwischen der
-Agentur und der Regierung des Gastlandes gelten sollen, umschrieben
-werden;
-a) nimmt Verhandlungen mit den Vereinten Nationen zwecks Ausarbeitung des Entwurfs einer Vereinbarung gemäss Artikel XVI dieses Statuts auf; dieser Entwurf ist der Generalkonferenz bei ihrer
-ersten Tagung und dem Direktionskomitee bei einer ersten Sitzung
-vorzulegen; und
-b) unterbreitet der ersten Tagung der Generalkonferenz und der ersten
-Sitzung des Direktionskomitees Empfehlungen über die in Artikel
-XVI dieses Statuts vorgesehenen Beziehungen der Agentur zu anderen internationalen Organisationen.
+b)
 
-23
+22
+
+nimmt Verhandlungen mit den Vereinten Nationen zwecks Ausarbeitung des Entwurfs einer Vereinbarung gemäss Artikel XVI dieses Statuts auf; dieser Entwurf ist der Generalkonferenz bei ihrer ersten Tagung und dem Direktionskomitee bei einer ersten Sitzung vorzulegen;
+und
+unterbreitet der ersten Tagung der Generalkonferenz und der ersten Sitzung des Direktionskomitees Empfehlungen über die in Artikel XVI
+dieses Statuts vorgesehenen Beziehungen der Agentur zu anderen internationalen Organisationen.
 
 0.732.011
 
-Energie
+Internationale Atomenergie-Agentur. Statut
 
-Geltungsbereich am 10. Februar 2005
+Geltungsbereich am 30. Oktober 200965
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -1304,9 +1215,11 @@ Armenien
 Aserbaidschan
 Äthiopien
 Australien
+Bahrain
 Bangladesch
 Belarus
 Belgien
+Belize
 Benin
 Bolivien
 Bosnien und Herzegowina
@@ -1314,6 +1227,7 @@ Botsuana
 Brasilien
 Bulgarien
 Burkina Faso
+Burundi
 Chile
 China
 Costa Rica
@@ -1330,12 +1244,6 @@ Frankreich
 Gabun
 Georgien
 Ghana
-Griechenland
-Guatemala
-Haiti
-Heiliger Stuhl
-Honduras
-Indien*
 
 31. Mai
 1957
@@ -1344,23 +1252,29 @@ Indien*
 1957
 24. Dezember 1963 B
 9. November 1999 B
-3. Oktober 1957
+3. Oktober
+1957
 27. September 1993 B
 30. Mai
 2001 B
 30. September 1957
 29. Juli
 1957
+23. Juni
+2009 B
 27. September 1972 B
 8. April
 1957
 29. April
 1958
+31. März
+2006 B
 26. Mai
 1999 B
 15. März
 1963
-18. Oktober 1995 B
+18. Oktober
+1995 B
 20. März
 2002 B
 29. Juli
@@ -1368,6 +1282,8 @@ Indien*
 17. August
 1957
 14. September 1998 B
+24. Juni
+2009 B
 19. September 1960
 1. Januar
 1984
@@ -1376,7 +1292,8 @@ Indien*
 19. November 1963 B
 16. Juli
 1957
-1. Oktober 1957
+1. Oktober
+1957
 11. Juli
 1957
 3. März
@@ -1394,16 +1311,6 @@ Indien*
 23. Februar
 1996 B
 28. September 1960 B
-30. September 1957
-29. März
-1957
-7. Oktober 1957
-20. August
-1957
-24. Februar
-2003 B
-16. Juli
-1957
 
 29. Juli
 1957
@@ -1412,23 +1319,29 @@ Indien*
 1957
 24. Dezember 1963
 9. November 1999
-3. Oktober 1957
+3. Oktober
+1957
 27. September 1993
 30. Mai
 2001
 30. September 1957
 29. Juli
 1957
+23. Juni
+2009
 27. September 1972
 29. Juli
 1957
 29. April
 1958
+31. März
+2006
 26. Mai
 1999
 15. März
 1963
-18. Oktober 1995
+18. Oktober
+1995
 20. März
 2002
 29. Juli
@@ -1436,6 +1349,8 @@ Indien*
 17. August
 1957
 14. September 1998
+24. Juni
+2009
 19. September 1960
 1. Januar
 1984
@@ -1444,7 +1359,8 @@ Indien*
 19. November 1963
 29. Juli
 1957
-1. Oktober 1957
+1. Oktober
+1957
 29. Juli
 1957
 3. März
@@ -1462,32 +1378,32 @@ Indien*
 23. Februar
 1996
 28. September 1960
-30. September 1957
-29. Juli
-1957
-7. Oktober 1957
-20. August
-1957
-24. Februar
-2003
-29. Juli
-1957
 
-24
+65
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
+23
 
 0.732.011
 
-Internationale Atomenergie-Agentur – Statut
+Energie
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Griechenland
+Guatemala
+Haiti
+Heiliger Stuhl
+Honduras
+Indien*
 Indonesien
 Irak
 Iran
@@ -1504,12 +1420,15 @@ Kanada
 Kasachstan
 Katar
 Kenia
+Kirgisistan
 Kolumbien
+Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
 Kuba
 Kuwait
+Lesotho
 Lettland
 Libanon
 Liberia
@@ -1518,21 +1437,23 @@ Liechtenstein
 Litauen
 Luxemburg
 Madagaskar
+Malawi
 Malaysia
 Mali
 Malta
 Marokko
-Marshallinseln
-Mauritius
-Mazedonien
-Mexiko
-Moldau
-Monaco
-Mongolei
-Myanmar
-Namibia
-Neuseeland
 
+30. September 1957
+29. März
+1957
+7. Oktober
+1957
+20. August
+1957
+24. Februar
+2003 B
+16. Juli
+1957
 7. August
 1957
 4. März
@@ -1548,7 +1469,8 @@ Neuseeland
 29. Dezember 1965 B
 16. Juli
 1957
-14. Oktober 1994 B
+14. Oktober
+1994 B
 18. April
 1966 B
 13. Juli
@@ -1561,19 +1483,27 @@ Neuseeland
 1976 B
 12. Juli
 1965 B
+10. September 2003 B
 30. September 1960
-10. Oktober 1961 B
+15. Juli
+2009 B
+10. Oktober
+1961 B
 8. August
 1957
 12. Februar
 1993 B
-1. Oktober 1957
+1. Oktober
+1957
 1. Dezember 1964 B
+13. Juli
+2009 B
 10. April
 1997 B
 29. Juni
 1961
-5. Oktober 1962
+5. Oktober
+1962
 9. September 1963
 13. Dezember 1968 B
 18. November 1993 B
@@ -1581,27 +1511,26 @@ Neuseeland
 1958
 22. März
 1965 B
+2. Oktober
+2006 B
 15. Januar
 1969 B
 10. August
 1961 B
 29. September 1997 B
 17. September 1957
-26. Januar
-1994 B
-31. Dezember 1974 B
-24. Februar
-1994 B
-7. April
-1958
-24. September 1997 B
-19. September 1957
-20. September 1973 B
-18. Oktober 1957
-17. Februar
-1983
-13. September 1957
 
+30. September 1957
+29. Juli
+1957
+7. Oktober
+1957
+20. August
+1957
+24. Februar
+2003
+29. Juli
+1957
 7. August
 1957
 4. März
@@ -1617,7 +1546,8 @@ Neuseeland
 29. Dezember 1965
 29. Juli
 1957
-14. Oktober 1994
+14. Oktober
+1994
 18. April
 1966
 13. Juli
@@ -1630,19 +1560,27 @@ Neuseeland
 1976
 12. Juli
 1965
+10. September 2003
 30. September 1960
-10. Oktober 1961
+15. Juli
+2009
+10. Oktober
+1961
 8. August
 1957
 12. Februar
 1993
-1. Oktober 1957
+1. Oktober
+1957
 1. Dezember 1964
+13. Juli
+2009
 10. April
 1997
 29. Juni
 1961
-5. Oktober 1962
+5. Oktober
+1962
 9. September 1963
 13. Dezember 1968
 18. November 1993
@@ -1650,41 +1588,43 @@ Neuseeland
 1958
 22. März
 1965
+2. Oktober
+2006
 15. Januar
 1969
 10. August
 1961
 29. September 1997
 17. September 1957
-26. Januar
-1994
-31. Dezember 1974
-24. Februar
-1994
-7. April
-1958
-24. September 1997
-19. September 1957
-20. September 1973
-18. Oktober 1957
-17. Februar
-1983
-13. September 1957
-25
+
+24
 
 0.732.011
 
-Energie
+Internationale Atomenergie-Agentur. Statut
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Marshallinseln
+Mauretanien
+Mauritius
+Mazedonien
+Mexiko
+Moldau
+Monaco
+Mongolei
+Montenegro
+Mosambik
+Myanmar
+Namibia
+Nepal
+Neuseeland
 Nicaragua
 Niederlande
 Aruba
@@ -1692,8 +1632,10 @@ Niederländische Antillen
 Niger
 Nigeria
 Norwegen
+Oman
 Österreich
 Pakistan
+Palau
 Panama
 Paraguay
 Peru
@@ -1701,35 +1643,40 @@ Philippinen
 Polen
 Portugal
 Rumänien
-Russland*
+Russland
 Sambia
 Saudi-Arabien
 Schweden
 Schweiz*
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
+Simbabwe
 Singapur
 Slowakei
-Slowenien
-Spanien
-Sri Lanka
-Südafrika
-Sudan
-Syrien
-Tadschikistan
-Tansania
-Thailand
-Tschechische Republik
-Tunesien
-Türkei
-Uganda
-Ukraine*
-Ungarn
-Uruguay
-Usbekistan
 
+26. Januar
+1994 B
+23. November 2004 B
+31. Dezember 1974 B
+24. Februar
+1994 B
+7. April
+1958
+24. September 1997 B
+19. September 1957
+20. September 1973 B
+30. Oktober
+2006 B
+18. September 2006 B
+18. Oktober
+1957
+17. Februar
+1983 B
+8. Juli
+2008 B
+13. September 1957
 25. März
 1977 B
 30. Juli
@@ -1744,10 +1691,14 @@ Usbekistan
 1964 B
 10. Juni
 1957
+5. Februar
+2009 B
 10. Mai
 1957
 2. Mai
 1957
+2. März
+2007 B
 2. März
 1966
 30. September 1957
@@ -1769,44 +1720,39 @@ Usbekistan
 5. April
 1957
 1. November 1960 B
-31. Oktober 2001 B
+31. Oktober
+2001 B
 22. April
 2003 B
 4. Juni
 1967 B
+1. August
+1986
 5. Januar
 1967 B
 27. September 1993 B
-21. September 1992 B
-26. August
-1957
-22. August
-1957
-6. Juni
-1957
-17. Juli
-1958
-6. Juni
-1963
-10. September 2001 B
-6. Januar
-1976 B
-15. Oktober 1957
-27. September 1993 B
-14. Oktober 1957
-19. Juli
-1957
-30. August
-1967 B
-31. Juli
-1957
-8. August
-1957
-22. Januar
-1963
-26. Januar
-1994 B
 
+26. Januar
+1994
+23. November 2004
+31. Dezember 1974
+24. Februar
+1994
+7. April
+1958
+24. September 1997
+19. September 1957
+20. September 1973
+30. Oktober
+2006
+18. September 2006
+18. Oktober
+1957
+17. Februar
+1983
+8. Juli
+2008
+13. September 1957
 25. März
 1977
 30. Juli
@@ -1821,10 +1767,14 @@ Usbekistan
 1964
 29. Juli
 1957
+5. Februar
+2009
 29. Juli
 1957
 29. Juli
 1957
+2. März
+2007
 2. März
 1966
 30. September 1957
@@ -1846,14 +1796,104 @@ Usbekistan
 29. Juli
 1957
 1. November 1960
-31. Oktober 2001
+31. Oktober
+2001
 22. April
 2003
 4. Juni
 1967
+1. August
+1986
 5. Januar
 1967
 27. September 1993
+25
+
+0.732.011
+
+Energie
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Slowenien
+Spanien
+Sri Lanka
+Südafrika
+Sudan
+Syrien
+Tadschikistan
+Tansania
+Thailand
+Tschad
+Tschechische Republik
+Tunesien
+Türkei
+Uganda
+Ukraine*
+Ungarn
+Uruguay
+Usbekistan
+Venezuela*
+Vereinigte Arabische Emirate
+Vereinigte Staaten*
+Vereinigtes Königreich*
+Vietnam
+Zentralafrikanische Republik
+Zypern
+
+21. September 1992 B
+26. August
+1957
+22. August
+1957
+6. Juni
+1957
+17. Juli
+1958
+6. Juni
+1963
+10. September 2001 B
+6. Januar
+1976 B
+15. Oktober
+1957
+2. November 2005 B
+27. September 1993 B
+14. Oktober
+1957
+19. Juli
+1957
+30. August
+1967 B
+31. Juli
+1957
+8. August
+1957
+22. Januar
+1963
+26. Januar
+1994 B
+19. August
+1957
+15. Januar
+1976 B
+29. Juli
+1957
+29. Juli
+1957
+20. Juli
+1976 N
+5. Januar
+2001 B
+7. Juni
+1965 B
+
 21. September 1992
 26. August
 1957
@@ -1868,9 +1908,12 @@ Usbekistan
 10. September 2001
 6. Januar
 1976
-15. Oktober 1957
+15. Oktober
+1957
+2. November 2005
 27. September 1993
-14. Oktober 1957
+14. Oktober
+1957
 29. Juli
 1957
 30. August
@@ -1883,121 +1926,54 @@ Usbekistan
 1963
 26. Januar
 1994
-
-26
-
-0.732.011
-
-Internationale Atomenergie-Agentur – Statut
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-Venezuela*
-Vereinigte Arabische Emirate
-Vereinigte Staaten*
-Vereinigtes Königreich*
-Vietnam
-Zentralafrikanische Republik
-Zimbabwe
-Zypern
-
 19. August
+1957
 15. Januar
+1976
 29. Juli
+1957
 29. Juli
-20. Juli
+1957
+2. Juli
+1976
 5. Januar
-1. August
+2001
 7. Juni
+1965
 
 *
 
-In-Kraft-Treten
-
-1957
-1976 B
-1957
-1957
-1976 N
-2001 B
-1986
-1965 B
-
-19. August
-15. Januar
-29. Juli
-29. Juli
-2. Juli
-5. Januar
-1. August
-7. Juni
-
-1957
-1976
-1957
-1957
-1976
-2001
-1986
-1965
-
-Vorbehalte und Erklärungen siehe hiernach.
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden mit Ausnahme derjenigen der Schweiz in der AS
+nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite
+der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Vorbehalte und Erklärungen
-Argentinien
-Hinsichtlich Artikel XVII behält sich die argentinische Regierung das Recht vor,
-Streitigkeiten über die Souveränität ihrer Territorien dem in diesem Artikel vorgesehenen Verfahren nicht zu unterstellen.
-Vereinigtes Königreich
-Die Regierung des Vereinigten Königreiches anerkennt die zentrale Volksregierung
-als Regierung Chinas. Sie behält sich daher ihre Stellung hinsichtlich der Gültigkeit
-der Unterzeichnung des Statuts vor, die Anspruch darauf erhebt, im Namen Chinas
-vorgenommen worden zu sein.
-Indien
-Die indische Regierung anerkennt die angeblich im Namen Chinas vorgenommene
-Unterzeichnung und Ratifikation des Statuts nicht.
-Schweiz65
+Schweiz66
 Bei Anlass der Hinterlegung ihrer Ratifikationsurkunde betreffend das Statut der
 Internationalen Atomenergie-Agentur bringt die Schweiz den Vorbehalt von allgemeiner Tragweite an, dass ihre Mitarbeit an der Internationalen AtomenergieAgentur, insbesondere was die Beziehungen dieser Organisation zur Organisation
 der Vereinten Nationen betrifft, nicht über den Rahmen hinausgehen kann, der durch
+66
+
+26
+
+BB vom 18. März 1957 (AS 1958 503)
+
+Internationale Atomenergie-Agentur. Statut
+
+0.732.011
+
 ihre Stellung als immerwährend neutraler Staat vorgezeichnet ist. Im Sinne dieses
-allgemeinen Vorbehalts bringt sie im besonderen ihren Vorbehalt sowohl gegenüber
+allgemeinen Vorbehalts bringt sie im Besonderen ihren Vorbehalt sowohl gegenüber
 dem Wortlaut des Artikels III Buchstabe B Ziffer 4 des Statuts zum Ausdruck als
 auch gegenüber jeder ähnlichen Bestimmung, welche die erwähnten Bestimmungen
 in diesem Statut oder in einer anderen Vereinbarung ersetzen oder ergänzen könnte.
-65
-
-BB vom 18. März 1957 (AS 1958 503)
 
 27
 
 0.732.011
 
-Energie
-
-Russland
-Russland anerkennt die Legalität der Unterzeichnung und Ratifikation des Statuts
-durch die Mitglieder des Kuomintangs nicht, da letztere nicht die Vertreter Chinas
-sind.
-Ukraine
-Materiell gleiche Erklärung wie Russland.
-Venezuela
-1. Die Unterzeichnung und Ratifikation des vorliegenden Statuts durch Venezuela
-bedeutet im Bezug auf Artikel XVII nicht, dass dieses Land die Gerichtsbarkeit des
-Internationalen Gerichtshofes annimmt, ohne im Einzelfall zugestimmt zu haben.
-2. Änderungen zum vorliegenden Statut, gemäss Buchstabe C von Artikel XVIII,
-können von Venezuela nur als rechtskräftig betrachtet werden, wenn die Bestimmungen seiner Verfassung hinsichtlich Ratifikation der Verträge und Hinterlegung
-eingehalten worden sind.
-Vereinigte Staaten
-1. Jede Änderung des Statuts ist, wie dies bei dem Statut selbst der Fall war, dem
-Senat zur Stellungnahme und Zustimmung vorzulegen;
-2. wird eine Änderung des Statuts beschlossen, welcher der Senat in förmlicher
-Abstimmung seine Stellungnahme und Zustimmung versagt, so endet die Mitgliedschaft der Vereinigten Staaten in der Agentur.
-Belarus
-Materiell gleiche Erklärung wie Russland.
-
 28
+
+Energie
