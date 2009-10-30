@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 30.01"
 title: "Règlement d’exécution de la loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles)"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/171833/fr"
+version: "2009-10-31"
+source: "https://www.lexfind.ch/tolv/171835/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31077"
 format: "pdf"
 ---
@@ -438,7 +438,7 @@ Art. 45 Comportement
 2 Les chauffeurs sont particulièrement courtois et prévenants avec leurs clients. Ils descendent en principe de leur véhicule pour leur ouvrir la portière; ils veillent, autant que cela leur
 est possible, à ce que leurs clients sortent du côté opposé à la circulation.
 3 Les chauffeurs sont proprement et correctement vêtus. Le service peut émettre des directives. (4)
-4 Les chauffeurs ne fument pas en charge. Ils peuvent apposer dans leur véhicule un macaron recommandant de ne pas fumer ou interdisant aux clients de fumer.
+4 Les chauffeurs ne fument pas en charge. Ils doivent apposer dans leur véhicule un macaron interdisant aux clients de fumer. (6)
 5 Les chauffeurs ne se font pas accompagner d’une tierce personne ou d’un animal lorsqu’ils conduisent leur véhicule professionnellement.
 Art. 46 Informations aux passagers des taxis
 1 Les chauffeurs de taxis sont responsables du maintien en tout temps et en bon état de lisibilité de l’affichage des informations aux passagers, prescrites par l’article 34, alinéa 3, de la
@@ -1031,3 +1031,5 @@ a. : 26-27, 79/1 (d.: 79/3 >> 79/1), 79/3 15°
 a. : 34
 5. n.t. : rectification selon 7C/1, B 2 05 (60/5, 61/8, 62/7, 74/1)
 11.11.2008 11.11.2008
+6. n.t. : 45/4
+07.10.2008 31.10.2009
