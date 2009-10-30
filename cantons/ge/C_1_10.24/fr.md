@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.24"
 title: "Règlement de l’enseignement secondaire"
 lang: "fr"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/172713/fr"
+version: "2009-10-31"
+source: "https://www.lexfind.ch/tolv/172714/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31169"
 format: "pdf"
 ---
@@ -189,8 +189,8 @@ Réserves
 2 Demeurent réservées les dispositions concernant :
 a) les apprentis au bénéfice d’un contrat d’apprentissage dans une entreprise qui ont l’obligation de fréquenter l’enseignement professionnel obligatoire;
 b) les conventions entre la République et canton de Genève et les autres cantons suisses relatives à l’admission dans leurs écoles publiques respectives d’élèves domiciliés sur
-
 le territoire de l’autre canton;(8)
+
 c) les élèves dont l’un des répondants au moins jouit du statut de frontalier, assujetti à Genève à l’impôt sur le revenu de l’activité rémunérée qu’il exerce de manière permanente
 dans le canton;
 d) les personnes qui remplissent les conditions particulières d’admission dans une filière professionnelle ou spécifique pour adultes.
@@ -275,8 +275,8 @@ services compétents.
 2 L'année scolaire de l'élève qui a quitté l'école avant le 31 janvier n'est pas prise en considération dans l'application de l'article 22. (9)
 
 Section 4 Obtention du certificat ou diplôme final
-
 Art. 25 Candidat ou candidate aux examens finals
+
 1 Sont admis aux examens finals les élèves qui ont suivi régulièrement les cours pendant toute la dernière année.
 2 Les élèves qui ne sont pas admis aux examens finals sont astreints à refaire l’année terminale avec toutes ses exigences. (6)
 Art. 26 Certificat ou diplôme final
@@ -362,9 +362,9 @@ Art. 34 Dégâts aux locaux et au matériel
 2 En cas de dégâts volontaires au bâtiment, au mobilier ou au matériel de l’école, les élèves fautifs sont punis et sont tenus de supporter les frais de réparation ou de remplacement, le
 cas échéant, leurs parents ou leur répondant.
 3 En outre, les auteurs de dégâts volontaires sont passibles d’amendes proportionnées à l’importance de la faute commise.
-4 En principe, il est interdit de fumer dans les bâtiments scolaires.
 
 Titre IV Gratuité des études, taxes et fournitures scolaires, fonds spéciaux, prix et concours
+
 Art. 35 Enseignement secondaire, gratuité des études, taxes
 1 Bénéficient de la gratuité de la formation :
 a) les élèves du cycle d’orientation domiciliés dans le canton de Genève;
@@ -448,9 +448,9 @@ a) maturité gymnasiale;
 b) maturité professionnelle, sous réserve de l’alinéa 2 du présent article;
 c) maturité technique;
 d) culture générale menant au diplôme de culture générale;
-
 e) études commerciales menant au diplôme de commerce.
 2 Pour les formations d’horticulteur complet et de fleuriste, dispensées par le centre de Lullier, qui mènent chacune à un diplôme professionnel équivalant à un certificat fédéral de
+
 capacité, ces précisions figurent dans un règlement d’études soumis pour approbation préalable à la conseillère ou au conseiller d’Etat chargé du département et à l’autorité fédérale
 compétente. Il en va de même du règlement d’admission et d’obtention du certificat fédéral de maturité technico-agricole du centre de Lullier.
 Art. 49 Formations subséquentes, règlements d’études
@@ -508,9 +508,11 @@ Entrée en vigueur
 
 18.04.2007
 17.03.2008
+07.10.2009
 
 26.04.2007
 01.04.2008
+31.10.2009
 
 Modifications :
 1. n.t. : 29-30, 33/6-7
@@ -525,3 +527,4 @@ n.t. : 13, 15/2b, 19/3, 21/2-3, 22, 23/1, 24/2;
 a. :16/5-6
 9. n.t. : 24/2; a. : 23A/4
 10. n.t. : 46/3
+11 a. : 34/4
