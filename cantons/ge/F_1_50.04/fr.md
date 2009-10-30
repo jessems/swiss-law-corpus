@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.04"
 title: "Règlement sur le régime intérieur de la prison et le statut des personnes incarcérées"
 lang: "fr"
-version: "2005-08-06"
-source: "https://www.lexfind.ch/tolv/170190/fr"
+version: "2009-10-31"
+source: "https://www.lexfind.ch/tolv/170191/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30920"
 format: "pdf"
 ---
@@ -204,8 +204,7 @@ Art. 41 Marchandises
 Chapitre X Discipline et sanctions
 Art. 42(3) Devoir général
 Les détenus doivent observer les dispositions du présent règlement, les instructions du directeur de l'office pénitentiaire, les ordres du directeur et des fonctionnaires de la prison.
-Art. 43 Permission de fumer
-Les détenus ont la permission de fumer, sauf dans les lieux ou locaux désignés par la direction.
+Art. 43(6)
 Art. 44 Attitude des détenus
 En toute circonstance, les détenus doivent observer une attitude correcte à l’égard du personnel de la prison, des autres personnes incarcérées et des tiers.
 Art. 45 Actes prohibés
@@ -244,8 +243,8 @@ Art. 49 Régime normal
 Après avoir été entendu par le juge d’instruction et sauf ordre contraire de celui-ci, le prévenu est soumis au régime normal de la détention.
 Art. 50(1) Sécurité renforcée
 1 Le procureur général, le juge d'instruction, le directeur de l'office pénitentiaire et le directeur de la prison sont compétents pour interdire la détention en commun si elle présente des
-
 inconvénients ou des risques, notamment pour ce qui concerne la sauvegarde de la sécurité collective.(3)
+
 2 La décision de placement en régime de sécurité renforcée peut être ordonnée pour une durée de 6 mois au maximum; elle peut être renouvelée aux mêmes conditions.
 Art. 51 Travail et rémunération
 1 Sauf ordre contraire de l’autorité compétente, le prévenu peut, sur demande, être affecté à un travail dans les ateliers ou les services généraux de l’établissement ou en cellule, sous
@@ -335,11 +334,13 @@ Entrée en vigueur
 30.04.2002
 20.10.2004
 29.07.2005
+07.10.2009
 
 27.04.2000
 09.05.2002
 28.10.2004
 06.08.2005
+31.10.2009
 
 Modifications :
 1. n.t. : 8/1, 10/1, 12/1, 26/4, 28, 30/2, 50, 52;
@@ -348,3 +349,4 @@ a. : 27/2
 3. n.t. : 6/1, 14/1, 27-28, 29/1, 31, 37/2, 40/3, 42, 47/5, 50/1, 52/2, 59-60, 63
 4. n.t. : 47/4
 5. n. : 51A
+6. a. : 43
