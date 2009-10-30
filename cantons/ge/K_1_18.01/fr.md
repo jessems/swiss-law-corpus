@@ -1,65 +1,76 @@
 ---
 jurisdiction: "GE"
 number: "K 1 18.01"
-title: "Règlement d'exécution relatif à l'interdiction de fumer dans les lieux publics"
+title: "Règlement d'application relatif à la loi sur l'interdiction de fumer dans les lieux publics"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/179290/fr"
+version: "2009-10-31"
+source: "https://www.lexfind.ch/tolv/179294/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31795"
 format: "pdf"
 ---
 
-Règlement d'exécution relatif à l'interdiction de
-fumer dans les lieux publics
+Règlement d'application relatif à la loi sur
+l'interdiction de fumer dans les lieux publics
 (RIF)
 
 K 1 18.01
 
 Tableau historique
-du 3 mars 2008
-(Entrée en vigueur : 1 er juillet 2008)
+du 7 octobre 2009
+(Entrée en vigueur : 31 octobre 2009)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu l'article 178B de la constitution de la République et canton de Genève, du 24 mai 1847 (ci-après : la constitution);
-vu la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu l'article 178B de la constitution de la République et canton de Genève, du 24 mai 1847;
+vu la loi sur l'interdiction de fumer dans les lieux publics, du 22 janvier 2009, (ci-après : la loi),
 arrête :
+Art. 1 Autorités compétentes
+1 Le département chargé de la santé, soit pour lui la direction générale de la santé (ci-après : la direction générale), est chargé de l'application de la loi et du présent règlement.
+2 Afin de procéder aux inspections et contrôles nécessaires, la direction générale peut requérir la collaboration de la police et des agents de la police municipale, ainsi que des agents
+publics du service de la consommation et des affaires vétérinaires, du service du commerce et du service de protection de l'air.
+3 Les autorités compétentes collaborent entre elles et se concertent pour assurer une bonne exécution de la loi.
+Art. 2 Approbation des modalités d'application des exceptions à l'interdiction de fumer
+1 L'exploitant ou le responsable des lieux décrits à l'article 4, alinéa 1, de la loi soumet au préalable et par écrit à la direction générale la demande d'approbation des modalités
+d'aménagement du lieu à caractère privatif fumeur prévue par l'article 4, alinéa 2, de la loi.
+2 Cette demande doit être accompagnée des plans d'aménagement, du descriptif du système de ventilation et de toutes les pièces permettant le contrôle du respect des prescriptions
+de la loi et du présent règlement.
+3 La direction générale statue sur l'approbation de ces modalités d'aménagement.
+4 Les dispositions en matière de construction et de protection des travailleurs prévues par d'autres lois et règlements sont réservées. Leur application ressortit aux départements
+compétents.
+Art. 3 Conception des locaux fumeurs
+1 Les locaux fumeurs au sein de lieux publics au sens des articles 4, alinéas 1, lettre a, 4 et 5 de la loi doivent :
+a) être dotés de portes à fermeture automatique, être séparés hermétiquement des pièces contiguës et ne pas constituer un lieu de passage;
+b) disposer d'un système de ventilation mécanique séparé de celui du reste du bâtiment; ce dernier doit permettre un renouvellement d'air minimal conformément à la norme SIA
+382/1 et être entretenu régulièrement et conformément à l'état de la technique;
+c) être maintenus en dépression continue d'au moins 5 pascals par rapport aux pièces communicantes, pendant les heures d'ouverture de l'établissement.
+2 Dès la mise en service, leur exploitant doit être en mesure de produire sur toute réquisition de l'autorité compétente une attestation émanant d'un spécialiste en dispositifs de
+ventilation, certifiant que l'installation est conforme aux dispositions du présent article.
+3 Les locaux fumeurs doivent être signalés, de manière visible, notamment à leur entrée .
+Art. 4 Voies de droit
+Les décisions administratives prises dans le cadre de la loi et du présent règlement peuvent faire l'objet d'un recours au Tribunal administratif conformément aux articles 56A et suivants
+de la loi sur l'organisation judiciaire, du 22 novembre 1941, et de la loi sur la procédure administrative, du 12 septembre 1985, dans un délai de 30 jours dès leur notification.
+Art. 5 Entrée en vigueur
+Le présent règlement entre en vigueur simultanément à la loi sur l'interdiction de fumer dans les lieux publics, du 22 janvier 2009, soit le 31 octobre 2009.
+Art. 6 Dispositions transitoires
+Annonce préalable
 
-Chapitre I Dispositions générales
-Art. 1 But
-Le présent règlement a pour but de définir les modalités de l'interdiction de fumer dans les lieux publics prévue à l'article 178B de la constitution et d'en assurer le respect.
-Art. 2 Définition
-1 Il faut entendre par lieux publics tous les lieux publics ou privés libres d'accès au public.
-2 Ne sont pas considérés comme lieux publics :
-a) les locaux à caractère exclusivement ou essentiellement privatif qui sont situés dans les bâtiments et établissements visés par l'article 178B, alinéa 3, de la constitution,
-notamment les chambres individuelles des hôpitaux, cliniques et autres lieux de soins, les chambres d'hôtels et autres lieux d'hébergement professionnel, ainsi que les cellules
-des lieux de détention et d'internement;
-b) les établissements à caractère privé tels que définis par le règlement d'exécution de la loi sur la restauration, le débit de boissons et l'hébergement, du 31 août 1988.
-Art. 3 Champ d'application
-1 L'interdiction de fumer s'applique à tous les lieux publics qui sont intérieurs ou fermés, tels qu'énumérés à l'article 178B, alinéa 3, de la constitution.
-2 Cette interdiction ne s'étend pas aux lieux de vente spécialisés dans le domaine du tabac, disposant d'un local de dégustation réservé aux clients consommateurs de tabac.
-3 En respect des prescriptions internationales, l’Aéroport international de Genève est autorisé à exploiter un fumoir isolé pour les passagers en transit, à la condition expresse que le
-local soit ventilé et qu’aucun collaborateur n’y travaille.
-Art. 4 Produits interdits
-Tous les produits issus du tabac ainsi que ceux qui se fument mais ne contiennent pas à proprement parler du tabac sont interdits.
-Art. 5 Contrôle
-1 Le département de l'économie et de la santé, soit pour lui la direction générale de la santé, est chargé de l'application du présent règlement.
-2 Elle peut inspecter ou faire inspecter tous les lieux visés par l'interdiction de fumer, en s'assurant la collaboration des agents publics chargés d'appliquer les prescriptions de police
-relevant de la sécurité, la propreté, la salubrité publiques, ainsi que de l'exploitation à titre onéreux des établissements publics au sens de la loi sur la restauration, le débit de boissons
-et l'hébergement, du 17 décembre 1987.
-3 L'exploitant ou le responsable des lieux doit en tout temps laisser libre accès pour l'inspection aux lieux visés par l'interdiction. Il prend toute mesure utile à cet effet.
-Art. 6 Voie d'affichage
-L'interdiction de fumer est portée à la connaissance du public par voie d'affichage et tout autre moyen adéquat.
+1 Durant la période transitoire de 12 mois prévue à l'article 11 de la loi, l'exploitant ou le responsable qui souhaite aménager un lieu à caractère privatif fumeur, au sens de l'article 4,
+alinéa 1, de la loi doit s'annoncer au préalable auprès de la direction générale.
+Exploitation provisoire des fumoirs
 
-Chapitre II Sanctions
-Art. 7 Sanctions
-1 Est passible d'une amende de 100 à 1 000 F celui qui contrevient à l'interdiction de fumer.
-2 Est passible d'une amende de 100 à 10 000 F l’exploitant ou le responsable des lieux qui ne fait pas respecter l’interdiction de fumer.
+2 Dès l'annonce préalable prévue à l'alinéa 1, les locaux fumeurs au sens de l'article 4, alinéa 1, lettre a, de la loi peuvent être exploités à titre provisoire, dans l'attente de leur
+approbation définitive, pour autant, cumulativement :
+a) qu'ils respectent les conditions prévues par cette disposition légale et par l'article 3, lettre a, du présent règlement;
+b) qu'ils soient rendus pleinement conformes aux exigences techniques fixées par l'article 3, alinéa 1, lettres b et c, du présent règlement, dans le délai de 12 mois prévu à l'article
+11 de la loi;
+c) que l'attestation d'un spécialiste en dispositifs de ventilation prévue à l'article 3, alinéa 2, du présent règlement, soit remise à la direction générale dans le même délai.
+Exploitation provisoire des lieux privatifs
 
-Chapitre III Dispositions finales et transitoires
-Art. 8 Entrée en vigueur
-Le présent règlement entre en vigueur simultanément à la disposition constitutionnelle sur la protection de l'hygiène publique et de la santé, du 24 février 2008, soit le 1 er juillet 2008.
-Art. 9 Durée de validité
-Le présent règlement a effet jusqu'à l'entrée en vigueur de la loi d'exécution de l'article 178B de la constitution.
+3 Dès l'annonce préalable prévue à l'alinéa 1, l'exploitant ou le responsable d'un lieu à caractère privatif au sens de l'article 4, alinéa 1, lettres b, c et d, de la loi peut y autoriser de
+fumer à titre provisoire, pour autant que les modalités d'application garantissant le respect des conditions d'aménagement prévues par la loi soient soumises pour approbation définitive
+à la direction générale, en fournissant toutes les pièces nécessaires, dans le délai de 12 mois prévu à l'article 11 de la loi.
+Fin de l'exploitation provisoire
+
+4 A défaut du respect des conditions posées aux alinéas 2 et 3, ou en cas de refus de l'approbation définitive, la tolérance quant à une exploitation provisoire s'éteint de plein droit.
 
 RSG
 
@@ -67,12 +78,12 @@ Intitulé
 
 K 1 18.01
 
-R d’exécution relatif à l’interdiction de fumer dans les lieux publics
+R d'application relatif à la loi sur l'interdiction de fumer dans les lieux publics
 
 Modification : néant
 
 Date d'adoption
-03.03.2008
+07.10.2009
 
 Entrée en vigueur
-01.07.2008
+31.10.2009
