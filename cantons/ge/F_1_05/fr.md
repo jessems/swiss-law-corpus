@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2009-04-28"
-source: "https://www.lexfind.ch/tolv/171174/fr"
+version: "2009-10-31"
+source: "https://www.lexfind.ch/tolv/171175/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -72,15 +72,16 @@ Compétence matérielle
 
 6 Le Conseil d’Etat fixe, en accord avec chaque commune concernée :
 a) les prescriptions cantonales de police que les agents de sécurité municipaux sont habilités à faire appliquer, par délégation de pouvoir de l’Etat, relevant de :
-1° la tranquillité publique et l’exercice des libertés publiques;
-2° l’affichage public;
-3° la circulation routière;
-4° l’exercice des professions permanentes, ambulantes et temporaires;
-5° la propreté, la salubrité et la sécurité publiques;
-6° les enseignes et les réclames;
-7° la police rurale;
-8° les mesures à prendre pour combattre les épizooties;
-9° la surveillance des chiens;
+1° la tranquillité publique et l’exercice des libertés publiques,
+2° l’affichage public,
+3° la circulation routière,
+4° l’exercice des professions permanentes, ambulantes et temporaires,
+5° la propreté, la salubrité et la sécurité publiques,
+6° l'interdiction de fumer dans les lieux publics, (50)
+7° les enseignes et les réclames, (50)
+8° la police rurale,(50)
+9° les mesures à prendre pour combattre les épizooties, (50)
+10° la surveillance des chiens; (50)
 b) les prescriptions fédérales sur la circulation routière que les agents de sécurité municipaux sont habilités à faire appliquer;
 c) les prescriptions fédérales sur la circulation routière régissant les véhicules en stationnement que les agents municipaux sont habilités à faire appliquer.
 Contestation
@@ -106,10 +107,10 @@ Chapitre II Organisation du corps de police
 Art. 6 (39) Services de police
 1 Le corps de police comprend :
 a) le chef de la police;
+
 b) le chef de la police adjoint, officier de police, remplaçant du chef de la police, nommé avec l'accord de ce dernier;
 c) le chef d'état-major, officier de police;
 d) 10 officiers de police au maximum, dont 8 choisis dans les rangs de la gendarmerie et de la police judiciaire. A titre exceptionnel, notamment en cas d'absence prolongée du
-
 titulaire, le Conseil d'Etat peut désigner pour une durée déterminée des officiers de police intérimaires, sans pouvoir dépasser toutefois le nombre de 2;
 e) au maximum 10 officiers spécialisés;
 f) la police judiciaire, dont l'effectif est au maximum de 350 personnes, toutes en civil, à savoir :
@@ -189,23 +190,23 @@ a) sont arrêtées ou mises à disposition d’un officier de police en vue de l
 b) sont soupçonnées d’avoir commis un crime ou un délit et de détenir le produit de leur infraction ou les instruments de sa commission;
 c) sont soupçonnées de porter des armes;
 d) sont inconscientes, en état de détresse ou décédées, si la fouille est nécessaire pour établir leur identité.
+
 2 Ils peuvent fouiller, si des raisons de sécurité le justifient, les personnes retenues aux fins de vérification d’identité, dans le cadre de l’article 17.
 3 Lorsqu’elle s’avère nécessaire, la fouille doit être adaptée aux circonstances et être aussi prévenante et décente que possible. (30)
-
 4 Sauf si la sécurité immédiate l’exige, les personnes fouillées ne doivent l’être que par des fonctionnaires de police du même sexe.
 Art. 21(28) Personne dangereuse pour elle-même ou pour autrui ou perturbant l’ordre public
 Lorsqu’une personne ivre ou droguée cause du scandale sur la voie publique, elle peut être placée dans les locaux de la police sur ordre d’un officier, pour la durée la plus brève
 possible. Lorsqu’elle présente un danger, pour elle-même ou pour autrui, elle est examinée sans délai par un médecin.
 Art. 22(47)
 
-Chapitre IVA(50) Mesures d’éloignement
-Art. 22A(50) Motifs
+Chapitre IVA(51) Mesures d’éloignement
+Art. 22A(51) Motifs
 La police peut éloigner une personne d’un lieu ou d’un périmètre déterminé, si :
 a) elle-même ou un rassemblement de personnes auquel elle participe menace l'ordre ou la sécurité publics;
 b) elle-même ou un rassemblement de personnes auquel elle participe importune sérieusement des tiers ou empêche sans motif l’usage normal du domaine public;
 c) elle se livre à la mendicité;
 d) elle participe à des transactions portant sur des biens dont le commerce est prohibé, notamment des stupéfiants.
-Art. 22B(50) Décision
+Art. 22B(51) Décision
 1 La police peut signifier verbalement une mesure d’éloignement valable 24 heures et conduire la personne hors du lieu ou du périmètre concerné.
 2 Lorsque les circonstances le justifient, notamment parce que la personne a violé une mesure d’éloignement signifiée verbalement, la police peut la conduire dans un poste ou un
 bureau de police pour lui notifier une décision écrite.
@@ -216,7 +217,7 @@ c) une description sommaire du comportement justifiant la décision;
 d) le fait que la décision est signifiée sous la menace des peines de l’article 292 du code pénal;
 e) l’indication selon laquelle la décision peut, dans les 30 jours, faire l’objet d’un recours au Tribunal administratif;
 f) l’indication selon laquelle la décision est toutefois exécutoire nonobstant recours.
-Art. 22C(50) Effet suspensif
+Art. 22C(51) Effet suspensif
 La décision écrite est immédiatement exécutoire nonobstant recours. L’article 66, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985, est réservé.
 
 Chapitre V(28) Rétention policière
@@ -268,8 +269,8 @@ Art. 26C(44) Domicile
 1 Le Conseil d’Etat peut exiger des membres du personnel de la police l’obligation de résidence dans le canton de Genève si l'intérêt public le commande, notamment quand
 l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service.
 2 Le Conseil d’Etat peut déléguer cette compétence au département agissant d’entente avec l’office du personnel de l’Etat.
-Art. 27(39) Promotions
 
+Art. 27(39) Promotions
 1 Les gendarmes qui possèdent les aptitudes et obtiennent les qualifications requises sont promus :
 – dès la 6 e année : appointé;
 – dès la 12e année : sous-brigadier.
@@ -346,9 +347,9 @@ exigences du poste, lorsque leur continuation n'est pas compatible avec le bon f
 4 Les articles 12, alinéa 3, 18, 19 et 21, alinéa 3, de la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4 décembre 1997,
 s'appliquent par analogie.
 5 L'article 42 de la présente loi demeure réservé.
+
 Art. 36(39) Peines disciplinaires
 1 Les peines disciplinaires qui peuvent être infligées aux fonctionnaires mentionnés à l'article 6, alinéa 1, lettres a à j, sont, suivant la gravité du cas :
-
 a) le blâme;
 b) les services hors tour;
 c) la réduction de traitement pour une durée déterminée;
@@ -429,9 +430,9 @@ Art. 43C(39) Traitements et autres prestations
 1 Sous réserve des alinéas 2 et 3, les agents de la police de la sécurité internationale sont soumis à la loi concernant le traitement et les diverses prestations allouées aux membres du
 personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973.
 2 Les articles 49 à 53 de la présente loi s'appliquent par analogie aux agents de la police de la sécurité internationale.
+
 3 Les agents de la police de la sécurité internationale reçoivent une indemnité pour inconvénients de service dont le montant représente le 15% du traitement initial d'un agent, à
 l’exclusion du 13e salaire.(49)
-
 Art. 43D(39) Affiliation à la Caisse de pension
 1 Les agents de la police de la sécurité internationale sont affiliés à la Caisse de prévoyance du personnel enseignant de l'instruction publique et des fonctionnaires de l'administration
 du canton de Genève (CIA).
@@ -636,7 +637,8 @@ n.t. : 36/1, 36/2, 36/3, 37/1, 37/2 phr. 1, 37/5, 40/1, 40/2, 40/5, 42/1
 47. a. : 22
 48. n.t. : 25A/6, 27/4, 40, 40A
 49. n.t. : 43C/3, 47
-50. n. : chap. IVA, 22A, 22B, 22C
+50. n. : (d. : 4/6a 6°-9° >> 4/6a 7°-10°) 4/6a 6°
+51. n. : chap. IVA, 22A, 22B, 22C
 
 Modifications et commentaires :
 
@@ -718,6 +720,7 @@ Modifications et commentaires :
 26.06.2008
 18.09.2008
 13.11.2008
+22.01.2009
 19.02.2009
 
 01.07.2008
@@ -725,4 +728,5 @@ Modifications et commentaires :
 01.11.2008
 01.01.2009
 01.01.2009
+31.10.2009
 28.04.2009
