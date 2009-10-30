@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 05"
 title: "Loi sur les spectacles et les divertissements"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/175861/fr"
+version: "2009-10-31"
+source: "https://www.lexfind.ch/tolv/175862/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31460"
 format: "pdf"
 ---
@@ -44,9 +44,8 @@ Art. 5 Eclairage et sonorisation
 3 Les prescriptions tant fédérales que cantonales en la matière sont expressément réservées.
 Art. 6 Interdiction de fumer
 1 Il est interdit de fumer dans les salles de spectacles et de divertissements.
-2 Cette interdiction est portée à la connaissance du public par voie d'affichage et tout autre moyen adéquat.
-3 Le Conseil d'Etat est habilité à déroger à l'alinéa 1, pour autant que la construction et les matériaux utilisés présentent toute garantie, et notamment pour les spectacles ou
-divertissements en plein air.
+2 Le Conseil d'Etat est habilité à déroger à l'alinéa 1 pour les spectacles ou divertissements en plein air, pour autant que la construction et les matériaux utilisés présentent toute
+garantie.(5)
 Art. 7 Publicité en faveur de l'alcool et du tabac
 1 La projection de tout film ou diapositive publicitaire en faveur de l'alcool et du tabac est interdite dans les salles de spectacles et de divertissements accessibles aux mineurs de moins
 de 16 ans.
@@ -266,8 +265,10 @@ Entrée en vigueur
 23.08.2003
 
 30.05.2006
+22.01.2009
 
 30.05.2006
+31.10.2009
 
 Modifications :
 1. n.t. : dénomination du département (8/1, 19/1-2)
@@ -276,3 +277,4 @@ Modifications :
 n.t. : 9/a, 17, 22/1, 33/1, 38, 41;
 a. : chap. III du titre II, 16, 32
 4. n.t. : rectification selon 7C/1, B 2 05 (8, 19)
+5. n.t. : 6/2; a. : 6/2 (d. : 6/3 >> 6/2)
