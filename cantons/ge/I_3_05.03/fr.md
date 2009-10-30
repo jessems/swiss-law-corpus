@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 05.03"
 title: "Règlement concernant les spectacles et divertissements"
 lang: "fr"
-version: "2009-07-30"
-source: "https://www.lexfind.ch/tolv/172698/fr"
+version: "2009-10-31"
+source: "https://www.lexfind.ch/tolv/172699/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31168"
 format: "pdf"
 ---
@@ -91,11 +91,9 @@ Art. 11(8)
 
 Chapitre IV Interdiction, limitation et retrait(12)
 Art. 12 Interdiction de fumer
-1 L'interdiction de fumer (art. 6 de la loi) doit être portée à la connaissance du public par des affiches ou tout autre moyen adéquat aux différentes entrées des salles de spectacles et de
-
+L'interdiction de fumer (art. 6 de la loi) doit être portée à la connaissance du public par des affiches ou tout autre moyen adéquat aux différentes entrées des salles de spectacles et de
 divertissements.(8)
-2 L’interdiction de fumer ne vise pas les foyers, corridors ou buvettes des salles de spectacles ou de divertissements.
-3 Les dérogations à l’alinéa 1 ne sont accordées que sur préavis du service de l’inspection du feu. (15)
+
 Art. 13(12) Ordre public
 1 Lorsqu'un spectacle, un divertissement ou une grande manifestation est susceptible d'entraîner des troubles de l'ordre public (art. 18, al. 1, et 22, al. 3, de la loi), l'exploitant ou
 l'organisateur doit immédiatement en informer le service ou, en cas d'urgence, les services de police.
@@ -177,9 +175,9 @@ Art. 28(12) Clause abrogatoire
 Sont abrogés :
 a) le règlement concernant les spectacles et les divertissements, ainsi que la perception du droit des pauvres, du 11 septembre 1953;
 b) le règlement concernant les salles de spectacle ou de réunion et, d’une manière générale, tous les grands établissements publics, du 23 novembre 1945;
-
 c) le règlement d’application des dispositions fédérales sur le cinéma, du 25 janvier 1963.
 Art. 29(12) Entrée en vigueur
+
 Le présent règlement entre en vigueur le 1 er septembre 1993.
 
 RSG
@@ -229,10 +227,12 @@ R concernant les spectacles et divertissements
 10.12.2007
 11.11.2008
 22.07.2009
+07.10.2009
 
 18.12.2007
 11.11.2008
 30.07.2009
+31.10.2009
 
 Modifications :
 1. n.t. : 16/2-3
@@ -253,3 +253,4 @@ a. : 3° cons., titre I, 1/2-1/3 ( d. : 1/4 >> 1/2), titre II, chap. I du titre 
 13. n.t. : 27/d; a. : 26/c (d. : 26/d-e >> 26/c-d)
 14. n.t. : rectification selon 7C/1, B 2 05 (1/2, 8/1, 8/2, 15/3, 16/4, 19/2)
 15. n.t. : 12/3
+16. a. : 12/2, 12/3
