@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 3 15"
 title: "Loi instituant la commission de conciliation en matière de baux et loyers"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/172851/fr"
+version: "2009-10-31"
+source: "https://www.lexfind.ch/tolv/172852/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31181"
 format: "pdf"
 ---
@@ -61,27 +61,39 @@ reconvoquer les parties, si elle estime qu’une telle mesure est de nature à f
 4 La commission est libre de convoquer une tierce personne.
 5 Lorsque le demandeur ou les parties ne comparaissent pas, la commission peut les reconvoquer ou déclarer l'affaire non conciliée, sauf dans les cas où elle doit rendre une
 décision.(5)
+6 S'agissant des demandes en évacuation consécutives à la résiliation prévue par l'article 257d du code des obligations (retard du locataire), ou en contestation de cette résiliation, la
+commission peut, à la première audience, reconvoquer les parties en prévoyant, à leur requête, par procès-verbal, d'une part, un délai d'épreuve de plusieurs mois pour le locataire en
+demeure qui a déjà rattrapé son retard et, d'autre part, le retrait du congé à l'issue de ce délai en cas de succès. Lorsque ces accords ne sont pas respectés, sur recharge du bailleur, le
+président, après avoir interpellé le locataire, peut délivrer l'autorisation de citer sans reconvoquer les parties.(9)
+7 En cas de situation financière très difficile du locataire au sens de l'article 8, alinéa 1, la section des conciliations peut aussi favoriser des accords de rattrapage de l'arriéré et appliquer
+l'article 8, alinéa 3 in fine, par analogie.(9)
 Art. 6 Pénalités
-1 Celui qui sans motif valable ne répond pas à une convocation de la commission, celui qui ne s’y fait pas représenter, celui enfin qui se conduit de manière inconvenante pendant
-l’audience, peut être frappé d’une amende pouvant s’élever jusqu’à 100 F.
+1 Celui qui, sans motif valable, ne répond pas à une convocation de la commission, celui qui ne s'y fait pas représenter, celui enfin qui se conduit de façon inconvenante pendant
+l'audience, peut être frappé d'une amende pouvant s'élever jusqu'à 500 F. (9)
 2 Sur opposition formée par écrit dans le délai de 30 jours dès réception de l’amende, la commission peut lever ou réduire celle-ci.
 Art. 7 Conciliation
 1 La commission s’efforce d’amener les parties à une transaction.
-2 Si une transaction intervient, le président de la commission en dresse le procès-verbal qui est signé par les membres de la commission et par les parties ou leurs représentants.
-3 Les procès-verbaux de la commission sont exécutoires comme les jugements.
+2 Les parties reconvoquées en vue de parvenir à un accord et qui sont parvenues à un tel accord hors audience peuvent solliciter l'homologation de celui-ci. Le président et les
+membres de la commission peuvent procéder à cette homologation et renoncer à l'audience prévue. En cas d'échec de la négociation, l'autorisation de citer peut être délivrée sur
+requête commune des parties et il peut être renoncé à l'audience prévue.(9)
+3 Si une transaction intervient, le président de la commission en dresse le procès-verbal qui est signé par les membres de la commission et par les parties ou leurs représentants. (9)
+4 Les procès-verbaux de la commission sont exécutoires comme les jugements. (9)
 Art. 8 (6) Section des affaires sociales
 1 S’il s’avère, en particulier dans le cadre de l’opposition à une majoration de loyer ou d’une demande en évacuation, que notamment la situation financière très difficile du locataire fait
 obstacle à une transaction, la commission reconvoque les parties à bref délai afin d’examiner quelles institutions pourraient accorder des prestations au locataire. Elle tente de trouver
 avec les parties une solution acceptable pour chacune d’entre elles.
 2 Dans ce cas, la commission siège avec le concours d’un représentant de l’office du logement, d’un représentant de l’Hospice général, et de deux assesseurs choisis obligatoirement
 dans les groupements représentatifs des locataires et des milieux immobiliers ou dans d’autres organisations défendant des intérêts semblables. Les cinq membres peuvent se faire
-suppléer.3 Dans les cas visés à l’alinéa premier, la commission peut entreprendre toute démarche utile, notamment ordonner la comparution personnelle des parties ou l’audition de
-tierces personnes, et demander la production de toute pièce utile. Elle propose aux parties, notamment, des accords de rattrapage de l’arriéré afin de favoriser d’une part le
-remboursement intégral du loyer et, d’autre part, le retrait du congé. Lorsque ces accords ne sont pas respectés, le président, après avoir interpellé le locataire, peut délivrer
-l’autorisation de citer sans reconvoquer les parties. 4 La section des affaires sociales peut être saisie directement par le locataire suite à une perte d’emploi, une atteinte à la santé, une
-rupture familiale ou toute situation analogue ou par le bailleur. Elle peut l’être également par les deux autres sections, celle des conciliations et celle des décisions.
+suppléer.
+3 Dans les cas visés à l’alinéa premier, la commission peut entreprendre toute démarche utile, notamment ordonner la comparution personnelle des parties ou l’audition de tierces
+personnes, et demander la production de toute pièce utile. Elle propose aux parties, notamment, des accords de rattrapage de l’arriéré afin de favoriser d’une part le remboursement
+intégral du loyer et, d’autre part, le retrait du congé. Lorsque ces accords ne sont pas respectés, le président, après avoir interpellé le locataire, peut, sur recharge du bailleur, délivrer
+l'autorisation de citer sans reconvoquer les parties.(9)
+4 La section des affaires sociales peut être saisie directement par le locataire suite à une perte d’emploi, une atteinte à la santé, une rupture familiale ou toute situation analogue ou par
+le bailleur. Elle peut l’être également par les deux autres sections, celle des conciliations et celle des décisions.
 Art. 9 (4) Gratuité
 La procédure devant la commission est gratuite dans les limites prévues à l’article 274 d, alinéa 2, du code des obligations.
+
 Art. 10(4) Décision
 1 Si aucune transaction n’intervient, la commission rend une décision dans les cas prévus aux articles 259 i (consignation du loyer) et 273 (contestation du congé et prolongation du
 bail), du code des obligations.
@@ -92,7 +104,6 @@ commission.
 4 En règle générale, la décision est rendue et signifiée séance tenante.
 5 Il n’y a pas de procédure d’opposition pour défaut.
 6 Dans le cas visé à l’alinéa 1, aucune des parties ne peut se prévaloir, dans la suite du procès, de ce qui a été déclaré à l’audience de conciliation, soit par les parties, soit par le
-
 magistrat ou les assesseurs. A cet effet, les causes sont attribuées à d’autres magistrats et assesseurs que ceux qui en ont connu en conciliation.(6)
 Art. 10A(4) Action devant le Tribunal des baux et loyers
 1 En cas d’échec de la tentative de conciliation dans les cas prévus à l’article 56A de la loi sur l’organisation judiciaire, du 22 novembre 1941, toute partie peut porter le litige, dans les
@@ -135,11 +146,13 @@ Entrée en vigueur
 27.08.2004
 28.10.2004
 24.01.2008
+27.09.2009
 
 11.11.2004
 11.11.2004
 01.01.2005
 01.07.2008
+31.10.2009
 
 Modifications :
 1. n.t. : référence de la loi (anc. I 5 11)
@@ -152,3 +165,5 @@ a. : 12
 6. n. : 10/6; n.t. : 8
 7. n. : 3/3
 8. n.t. : 4/1, 5/2
+9. n. : 5/6, 5/7, ( d. : 7/2-3 >> 7/3-4) 7/2;
+n.t. : 6/1, 8/3 phr. 3
