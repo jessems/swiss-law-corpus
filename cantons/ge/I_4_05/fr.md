@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2009-01-13"
-source: "https://www.lexfind.ch/tolv/173196/fr"
+version: "2009-10-31"
+source: "https://www.lexfind.ch/tolv/173197/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31217"
 format: "pdf"
 ---
@@ -39,11 +39,31 @@ construits avec l’aide de l’Etat au sens de l’alinéa 2, lettre b, sont so
 ceux visés à l’article 2 de la loi du 21 juin 1991 au bénéfice d’un capital de dotation fourni par l’Etat sont soumis à un contrôle permanent des loyers tant qu’ils sont propriété de l’Etat, de
 corporations de droit public ou d’un organisme visé à l’article 2 de la loi du 21 juin 1991. (16)
 
-Chapitre II Acquisition de terrains
+Chapitre II Acquisition de terrains et de biens-fonds immobiliers(37)
 Section 1 En général
-Art. 2 Politique d’acquisition
-L’Etat et les communes, dans le cadre de leur politique générale d’acquisition de terrains, disposent, outre la possibilité d’achat de gré à gré, du droit de préemption légal et
-d’expropriation qui leur est conféré par la présente loi aux fins de construction de logements d’utilité publique.
+Art. 2 (37) Politique d’acquisition
+L'Etat et les communes, dans le cadre de leur politique générale d'acquisition de terrains et de biens-fonds immobiliers qui peuvent être affectés à la construction de logements,
+disposent, outre la possibilité d'achat de gré à gré, du droit de préemption légal et d'expropriation qui leur est conféré par la présente loi aux fins de construction de logements d'utilité
+publique.
+Art. 2A (37) Fonds propre affecté pour la construction de logements d'utilité publique
+1 Un montant de 35 000 000 F est attribué chaque année à un Fonds propre affecté pour la construction de logements d'utilité publique (ci-après : Fonds), institué par la présente loi et
+par la loi pour la construction de logements d'utilité publique, du 24 mai 2007. Le droit de préemption ne peut s’exercer qu’aux fins de construction de logements au sens de la présente
+loi.
+2 Cette attribution est financée en premier lieu par la part cantonale au bénéfice de la Banque nationale suisse. Dans l'hypothèse où cette part cantonale serait insuffisante, le solde du
+financement sera assuré par un autre financement.
+3 Le montant annuel de 35 000 000 F est attribué, chaque année, au Fonds, jusqu'à ce que la part des logements d'utilité publique atteigne 20% du parc locatif du canton.
+4 Les ressources financières du Fonds sont utilisées par l'Etat ou, au moyen de dotations, par des fondations immobilières de droit public et des communes pour acquérir des terrains,
+construire et acquérir des logements d'utilité publique et pour financer toute opération destinée à concourir à la réalisation du parc de logements d'utilité publique.
+5 L'attribution des ressources financières du Fonds est décidée par le département après consultation d'une commission d'attribution composée d'un représentant de l'office du
+logement, qui la préside, d'un représentant d'une fondation immobilière de droit public, d'un représentant de la Fondation pour la promotion du logement bon marché et de l'habitat
+coopératif, d'un représentant des associations professionnelles représentatives de l'immobilier et de la construction, d'un représentant des milieux de défense des locataires et d'un
+représentant désigné par l'association des communes genevoises. La composition de la commission d'attribution fait l'objet d'un arrêté du département.
+6 Les ressources financières du Fonds sont affectées à concurrence de 70% au moins à l'acquisition de terrains constructibles et la réalisation de logements d'utilité publique neufs.
+7 Le solde des ressources financières du Fonds peut être affecté à l'acquisition d'immeubles de logements existants.
+8 En cas de situation particulière :
+– le Conseil d'Etat peut temporairement s'écarter de cette proportion;
+– le Fonds peut bénéficier d'attributions financières supplémentaires au montant annuel de 35 000 000 F, pour autant qu'il soit compensé sur une durée de 5 ans. Le montant annuel
+inscrit au budget d'investissements ne peut toutefois dépasser deux fois le montant annuel prévu.
 
 Section 2 Droit de préemption
 Art. 3 Définitions et titulaires
@@ -76,6 +96,7 @@ tour, de manière séparée, aux parties liées par l’acte :
 a) soit sa décision de renoncer à l’exercice du droit de préemption;
 b) soit sa décision d’acquérir le bien-fonds aux prix et conditions fixés dans l’acte;
 c) soit son offre d’acquérir le bien-fonds aux prix et conditions fixés par elle; (25)
+
 d) à défaut d’acceptation de l’offre visée sous lettre c, sa décision de recourir, si elle maintient sa volonté d’acquérir le bien-fonds et si les conditions légales sont réunies, à la
 procédure d’expropriation conformément à l’article 6.(25)
 3 Dans les communes de moins de 3000 habitants, la procédure ci-dessus est suivie par l’autorité communale en vertu de l’article 3, alinéa 3.
@@ -98,7 +119,6 @@ d’ensembles de logements d’utilité publique.
 Art. 8 Conditions
 Dans le cas d’expropriation prévu à l’article 7, l’Etat et les communes ne peuvent recourir à l’expropriation que s’ils ne disposent pas eux-mêmes des terrains adéquats nécessaires à la
 réalisation du projet conformément au plan d’aménagement localisé applicable et si le propriétaire ne construit pas lui-même des logements d’utilité publique dans un délai de 5 ans à
-
 partir de l’adoption de ce plan.
 
 Section 4 Utilisation des terrains
@@ -163,6 +183,7 @@ c) 5 ans avant l’échéance du droit, les parties doivent s’avertir de leurs
 de superficie pour une nouvelle période de trente ans au maximum. La même procédure et les mêmes délais s’appliquent en cas de renouvellements ultérieurs.
 Art. 13B(26) Coopératives bénéficiaires
 La Fondation ne peut conclure des contrats de droit de superficie, au sens des articles 779 et suivants du code civil, avec des coopératives d’habitation que si celles-ci répondent aux
+
 conditions suivantes :
 a) elles poursuivent des activités sans but lucratif;
 b) elles réservent la location de leurs appartements à leurs coopérateurs;
@@ -183,7 +204,6 @@ qui ont pour but principal la construction, l’acquisition et l’exploitation 
 2 La Fondation René et Kate Block, créée par la loi concernant la Fondation René et Kate Block, du 9 octobre 1969, est assimilée aux fondations immobilières figurant à l'alinéa 1 du
 présent article.(31)
 3 Chaque fondation présente un rapport d’activités annuel au Conseil d’Etat.
-
 Art. 14B(28) Fortune
 1 La fortune des fondations immobilières est constituée par des dotations de l’Etat ou des communes. (34)
 2 La dotation peut consister dans l’octroi de crédits ou dans la donation d’immeubles.
@@ -255,6 +275,7 @@ Art. 14G(28) Dissolution de neuf fondations immobilières de droit public
 7. Fondation Cité-Jardin Nouvel Aïre;
 8. Fondation Genevoise de Construction immobilière;
 9. Fondation des Habitations à Bon Marché.
+
 2 Les actifs et les passifs des neuf fondations immobilières dissoutes sont intégralement transférés aux quatre fondations de droit public HBM créées conformément à l’article 14A
 selon une répartition fixée par le Conseil d’Etat.
 3 Le Conseil d’Etat édictera les mesures et modalités nécessaires à la liquidation des fondations dissoutes et au transfert dans les meilleurs délais, des actifs et des passifs, ainsi que le
@@ -273,7 +294,6 @@ plusieurs autres, en tenant compte notamment de la catégorie de logements consi
 3 Les aides de l’Etat, telles que définies à l’article 1, alinéa 2, lettre b, sont destinées en priorité à des logements d’utilité publique construits par des collectivités publiques, des
 corporations de droit public, des coopératives d’habitations et des organismes à but non lucratif.(25)
 Art. 16(21) Catégories d’immeubles
-
 1 Les catégories d’immeubles admises au bénéfice de la présente loi sont les suivantes :
 a) catégorie 1, immeubles d’habitation bon marché (HBM);
 b) catégorie 2, immeubles d’habitation à loyers modérés (HLM);
@@ -338,6 +358,7 @@ Exceptions
 lucratif pour le logement des étudiants, apprentis ou jeunes travailleurs et des personnes âgées ou handicapées.
 3 La suppression ou la réduction de la dégressivité des subventions peut être appliquée pendant une durée maximum de 20 ans; (c) le Conseil d’Etat peut ensuite, avec l’accord du
 propriétaire, prolonger l’aide de l’Etat par périodes renouvelables de 5 ans au maximum, dans la mesure où les circonstances l’exigent.
+
 Art. 23B(25) Catégories d’immeubles
 1 Le Conseil d’Etat autorise, pour les immeubles de la catégorie 4, une subvention personnalisée au logement aux locataires respectant les conditions fixées à l’article 30 , pour une
 durée ne pouvant excéder 25 ans, à compter de la mise en exploitation de l’immeuble.
@@ -356,7 +377,6 @@ taxation relatifs aux immeubles soumis à la loi. La réduction de la charge fis
 a) 90% pour les opérations financées par des fonds propres ne dépassant pas 25% du prix de revient des immeubles;
 b) 70% lorsque les fonds propres représentent de 26 à 50% du prix de revient des immeubles;
 c) 50% lorsque les fonds propres représentent de 51 à 75% du prix de revient des immeubles;
-
 d) 30% lorsque les fonds propres représentent plus de 75% du prix de revient des immeubles.
 2 Le pourcentage de réduction accordé initialement est fixe pendant les 10 premières années; il est ensuite réduit de moitié pendant les 10 années suivantes pour disparaître totalement
 dès la 21e année. Dans les cas d’application de l’article 17, alinéa 3, lettre a, et lorsque le financement par des fonds propres ne dépasse pas 5% du prix de revient des immeubles, le
@@ -437,6 +457,7 @@ un certain pourcentage du barème d’entrée fixé par le règlement et situé 
 Barème de sortie
 
 5 Le barème de sortie correspond au barème d’entrée multiplié par 1,75. (18)
+
 Art. 30A(21) Subvention personnalisée au logement pour les immeubles HM
 1 La subvention personnalisée au logement est accordée aux locataires proportionnellement à leur revenu, afin de ramener leur taux d’effort au niveau de ceux fixés à l’article 30. (25)
 2 L’article 31 n’est pas applicable pour les immeubles de la catégorie 4.
@@ -458,7 +479,6 @@ Avis au locataire
 6 Le locataire dont le revenu dépasse le barème de sortie est avisé par le service compétent de ce dépassement et des conséquences qui en découlent.
 Art. 31A(21) Exceptions
 1 Les locataires d’un logement de la catégorie 4 ne bénéficiant pas d’une subvention personnalisée ne sont pas soumis aux limites de revenus fixés aux articles 30 et suivants; en
-
 revanche, les loyers de ces logements restent placés sous le contrôle de l’autorité compétente.
 2 Le Conseil d’Etat peut autoriser le propriétaire d’un immeuble de la catégorie 1 ou 2 à renoncer, pour un certain nombre de logements, aux prestations de l’Etat. Les locataires de ces
 logements ne sont également pas soumis aux limites de revenus fixées à l’article 30; en revanche, les loyers de ces logements restent placés sous le contrôle de l’autorité
@@ -545,7 +565,6 @@ a) les pertes sur les cautionnements accordés en application des articles 17 et
 b) les subventions prévues aux articles 12, 23, et 51, alinéa 5;
 c) la charge découlant pour l’Etat de l’octroi de prêts à taux réduit ou sans intérêts alloués en vertu de l’article 21; (25)
 d) les allocations de logement versées en vertu des articles 39A à 39C; (18)
-
 e) les prestations versées en application d’une des lois visées à l’article 51, alinéa 2.
 2 Les produits provenant de l’application de la présente loi, tels que restitutions de subventions, d’exonérations fiscales, amendes, notamment, entrent dans les revenus généraux de
 l’Etat.(18)
@@ -626,7 +645,6 @@ prévus par la loi.(13)
 la modification du loyer, le droit à obtenir une allocation de logement aux conditions fixées par la loi en s’adressant à l’autorité compétente, ainsi que la voie et le délai de réclamation
 prévus par la loi. Une copie conforme de la décision relative au nouveau loyer doit y être jointe.(15)
 8 La formule avise en outre le locataire qu’il est autorisé à consulter, auprès du service compétent, les pièces du dossier sur la base desquelles le loyer a été fixé. (6)
-
 Art. 43(13) Réclamation du propriétaire
 1 Le propriétaire peut, dans le délai de 30 jours, déposer une réclamation auprès du service compétent, contre les décisions visées à l’article 42.
 2 La réclamation est motivée par écrit et comporte, s’il y a lieu, toutes les pièces justificatives. Le service compétent informe les locataires du dépôt de la réclamation et leur impartit un
@@ -641,8 +659,8 @@ de 10 jours pour intervenir à la procédure et faire ses observations écrites 
 ou non intervenu.
 3 Le délai de 30 jours pour déposer une réclamation ne commence à courir que dès réception de la décision ou de la notification faite par le propriétaire en vertu de l’article 42, alinéa 7.
 4 Le service compétent statue sur la réclamation et notifie sa décision motivée aux parties à la procédure avec indication de la voie et du délai de recours.
-5 Si le bail porte sur des locaux commerciaux, les voies de recours sont régies par le titre huitième du code des obligations (bail à loyer) et les articles 56A à 56D de la loi genevoise sur
-l’organisation judiciaire.(25)
+5 Si le bail porte sur des locaux commerciaux, les voies de recours sont régies par le titre huitième du code des obligations (bail à loyer) et les articles 56M à 56P de la loi sur
+l’organisation judiciaire, du 22 novembre 1941.(25)
 
 Section 2 Autres domaines de protection
 Art. 45(25) Application de la législation fédérale
@@ -695,6 +713,7 @@ Aide de l’Etat
 5 Toutefois, si l’aide de l’Etat consiste notamment dans l’octroi de subventions ou d’une exonération fiscale, le Conseil d’Etat peut, avec l’accord du propriétaire, soit :
 a) introduire avant les échéances prévues, une dégressivité de cette aide dans le sens des articles 23 et 24 de la présente loi;
 b) prolonger l’aide de l’Etat conformément aux articles 23, alinéa 2, et 24, alinéa 2. (9)
+
 6 Le présent article est abrogé d’office dès que le département compétent constate qu’il n’est plus applicable à aucun immeuble à caractère social.
 
 RSG
@@ -709,56 +728,55 @@ I 4 05
 
 L générale sur le logement et la protection des locataires
 
-04.12.1977
+04.12.1977 01.01.1978
 
-01.01.1978
-
+Modifications et commentaires:
 1. n.t. : 48
-19.05.1978
+19.05.1978 01.07.1978
 2. n.t. : 25-26
-18.01.1979
+18.01.1979 03.03.1979
 a. ad 41/1 : ne saurait viser les immeubles propriété privée de l’Etat (ATF 106 Ia 389)
-14.03.1980
+14.03.1980 14.03.1980
 3. n. : 41/2b 4°
-08.05.1980
+08.05.1980 28.06.1980
 4. n.t. : 51
-19.06.1980
+19.06.1980 01.09.1980
 5. n.t. : 35/2
-07.05.1981
+07.05.1981 01.01.1982
 6. n. : 31A-31C, (d. : 42/2-7 >> 42/3-8) 42/2;
-25.06.1981
+25.06.1981 01.08.1981
 n.t. : 16/2, 30, 31
 7. n.t. : 37
-19.03.1982
+19.03.1982 15.05.1982
 8. n.t. : 29/1, 31/1, 39
-24.06.1982
+24.06.1982 01.01.1983
 9. n. : 42/1 phr. 2;
-24.03.1983
+24.03.1983 28.05.1983
 n.t. : 23/2, 24/1c, 24/2, 51/5b;
 a. : 24/3, 51/5c
 b. ad 41/1 : est fondé sur l’art. 80A Cst. pour les immeubles propriété privée de l’Etat (cf. a)
-10.03.1985
+10.03.1985 30.03.1985
 10. n. : 26/d, 32A, 37A; n.t. : 27
-19.04.1985
+19.04.1985 01.06.1985
 11. n.t. : 23/1a
-20.03.1986
+20.03.1986 24.05.1986
 12. n. : 23A
-27.11.1986
+27.11.1986 24.01.1987
 c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vigueur de l’article 23A, soumis à la présente loi ou à l’une des lois visées à l’article 51, alinéa 2, le
-Conseil d’Etat peut, sur demande du propriétaire, accorder le bénéfice des nouvelles dispositions, si les circonstances l’exigent. La durée maximum de 20 ans visée à
-l’article 23A, alinéa 3, se calcule dès la mise de l’immeuble au bénéfice de la loi.
+Conseil d’Etat peut, sur demande du propriétaire, accorder le bénéfice des nouvelles dispositions, si les circonstances l’exigent. La durée maximum de 20 ans visée à l’article
+23A, alinéa 3, se calcule dès la mise de l’immeuble au bénéfice de la loi.
 13. n.t. : 42/3-7, 43-44
-05.06.1987
+05.06.1987 01.08.1987
 14. n.t. : 23
-23.02.1989
+23.02.1989 22.04.1989
 15. n.t. : 42/7
-17.01.1991
+17.01.1991 01.07.1991
 16. n.t. : 1/3
-21.06.1991
+21.06.1991 17.08.1991
 17. n.t. : 23A
-13.09.1991
+13.09.1991 09.11.1991
 18. n. : 31C/1d-e, 39/3, chap. IIIA,
-18.06.1992
+18.06.1992 01.10.1992
 section 1 du chap. IIIA, 39A,
 section 2 du chap. IIIA, 39B-39C;
 n.t. : 24/1a-b, 30/1, 30/3, 30/5, 31/1, 31/4,
@@ -766,34 +784,26 @@ n.t. : 24/1a-b, 30/1, 30/3, 30/5, 31/1, 31/4,
 39/2, 45, 50;
 a. : 30/4, 31/5, 32
 19. n.t. : 13
-15.10.1992
+15.10.1992 01.01.1994
 20. n.t. : 3/1-2, 4/1-2, 5
-11.02.1993
+11.02.1993 17.04.1993
 21. n. : 23B, 24/1d, 30A;
-13.10.1995
+13.10.1995 09.12.1995
 n.t. : 16, 25/a, 26/d, 30/1, 31A
 22. n.t. : 13
-20.02.1998
+20.02.1998 25.04.1998
 23. n. : 15/2, 39A/3;
-11.06.1999
+11.06.1999 01.01.2000
 n.t. : 5/1d phr. 1, 5/2d;
 a. : 5/6, 43/4, 44/5
 24. n.t. : 31C/1a
-22.09.2000
+22.09.2000 01.01.2001
 25. n. : 1/2e, 9/3, 15/3, 24A, 25/d, 26/e, 30/4, 31B/2-3, 31C/1f-g, 35/3;
-17.11.2000
-n.t. : 1/1, 1/2b-d, 1/3 phr. 1, 5/1c-d, 5/2c-d, 9/1, 15/2, 17/1, 17/3a, 19/2, 21, 23B, paragraphe 2 de la section 2 du chap. III, 24, 25/a, 26/c, 27, 30/1, 30/3, 30A/1, 31/4, 31A/23, 31C/1a, 31C/1e, 34/1, 35/2,
+17.11.2000 11.01.2001
+n.t. : 1/1, 1/2b-d, 1/3 phr. 1, 5/1c-d, 5/2c-d, 9/1, 15/2, 17/1, 17/3a, 19/2, 21, 23B, paragraphe 2 de la section 2 du chap. III, 24, 25/a, 26/c, 27, 30/1, 30/3, 30A/1, 31/4, 31A/2-3,
+31C/1a, 31C/1e, 34/1, 35/2,
 37/2-3, 39/1c, 39A/1, 44/1, 44/5, 45;
 a. : 9/2, 16/1c, 20, 23/1c, 26/d, 29, 31/3, 32A, 37A, 38, chap. IV, 40,
-
-01.07.1978
-03.03.1979
-14.03.1980
-28.06.1980
-01.09.1980
-01.01.1982
-01.08.1981
-
 26. n. : chap. IIA, section 1 du chap. IIA, 11A, 13A-13B;
 n.t. : 10-11, 12-13, 14;
 a. : section 5 du chap. II
@@ -808,45 +818,18 @@ n.t. : 14F/1
 34. n.t. : 14B/1, 27
 35. n.t. : 36
 36. a. : 51/2h, 51/3
+37. n. : 2A; n.t. : chap. II, 2
 
-27.10.2001
-
-Modifications et commentaires:
-
-30.08.2001
-
-15.05.1982
-01.01.1983
-28.05.1983
-
-30.03.1985
-01.06.1985
-24.05.1986
-24.01.1987
-
-01.08.1987
-22.04.1989
-01.07.1991
-17.08.1991
-09.11.1991
-01.10.1992
-
-01.01.1994
-17.04.1993
-09.12.1995
-25.04.1998
-01.01.2000
-
-01.01.2001
-11.01.2001
+30.08.2001 27.10.2001
 
 30.08.2001 27.10.2001
 05.10.2001 01.12.2001
-23.01.200444 20.03.2004
-07.10.200551 10.12.2005
-17.02.200652 29.04.2006
-20.05.200757 19.06.2007
-16.12.200759 29.01.2008
-14.03.200864 13.01.2009
-26.06.200864 01.01.2009
-10.10.200864 13.12.2008
+23.01.2004 20.03.2004
+07.10.2005 10.12.2005
+17.02.2006 29.04.2006
+20.05.2007 19.06.2007
+16.12.2007 29.01.2008
+14.03.2008 13.01.2009
+26.06.2008 01.01.2009
+10.10.2008 13.12.2008
+14.05.2009 31.10.2009
