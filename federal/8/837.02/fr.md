@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI)"
 short: "OACI"
 lang: "fr"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20090901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20090901-fr-pdf-a.pdf"
+version: "2009-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20091101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20091101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et l’indemnité en cas d’insolvabilité
 837.02
 
 (Ordonnance sur l’assurance-chômage, OACI)
-du 31 août 1983 (Etat le 1er septembre 2009)
+du 31 août 1983 (Etat le 1er novembre 2009)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -1562,9 +1562,9 @@ Art. 36122
 Assurance obligatoire des accidents non professionnels
 (art. 22a, al. 4, LACI)123
 
-1 Les modalités et la procédure sont régies par l’ordonnance du 24 janvier 1996124
+1 Les modalités et la procédure sont régies par l’ordonnance du 24 janvier 1996 sur
 
-sur l’assurance-accidents des personnes au chômage.
+l’assurance-accidents des personnes au chômage124.
 2 La contribution du Fonds de l’assurance-chômage s’élève à un tiers de la prime de
 
 l’assurance-accidents non professionnels obligatoire.125
@@ -3817,7 +3817,7 @@ Attestation de l’organisateur de la mesure d’emploi260
 L’organisateur de la mesure d’emploi fournit à l’assuré, au plus tard le troisième jour
 ouvrable du mois suivant, une attestation à l’intention de la caisse de chômage qui
 mentionne le nombre de jours pendant lesquels l’assuré a effectivement été occupé
-ainsi que ses absences éventuelles. 262
+ainsi que ses absences éventuelles.262
 2 et 3 …263
 
 Art. 96a264
@@ -5311,23 +5311,35 @@ Région
 
 Classe d’âge
 
-Canton de Neuchâtel 30 ans et plus
-régions MS 103 et
-MS 104
-
-363
-
 Augmentation
+
+Durée de validité
+
+Canton du Jura
+
+30 ans et plus
 
 120
 
-Durée de validité
+1er novembre 2009–
+30 avril 2010
+
+Canton de Neuchâtel
+régions MS 103 et
+MS 104
+
+30 ans et plus
+
+120
 
 1er septembre 2009–
 28 février 2010
 
+363
+
 Introduite par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Nouvelle teneur selon
-le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er sept. 2009 (RO 2009 4237).
+le ch. I de l’O du 19 août 2009 (RO 2009 4237). Mise à jour selon le ch. I de l’O du
+14 oct. 2009, en vigueur depuis le 1er nov. 2009 (RO 2009 5267).
 
 79
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI)"
 short: "OADI"
 lang: "it"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20090901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20090901-it-pdf-a.pdf"
+version: "2009-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20091101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20091101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ la disoccupazione e l’indennità per insolvenza
 837.02
 
 (Ordinanza sull’assicurazione contro la disoccupazione, OADI1)
-del 31 agosto 1983 (Stato 1° settembre 2009)
+del 31 agosto 1983 (Stato 1° novembre 2009)
 
 II Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
@@ -5066,6 +5066,15 @@ Aumento
 
 Durata di validità
 
+Cantone Giura
+
+30 anni e oltre
+
+120
+
+1° novembre 2009–
+30 aprile 2010
+
 Cantone di
 Neuchâtel, regioni
 MS 103 e MS 104
@@ -5080,7 +5089,8 @@ MS 103 e MS 104
 357
 
 Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Nuovo testo giusta il n. I
-dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4237).
+dell’O del 19 ago. 2009 (RU 2009 4237). Aggiornato dal n. I dell’O del 14 ott. 2009,
+in vigore dal 1° nov. 2009 (RU 2009 5267).
 
 75
 
