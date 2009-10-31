@@ -1,480 +1,212 @@
 ---
 jurisdiction: "TI"
 number: "143.110"
-title: "Regolamento della legge di applicazione alla legislazione federale in materia di persone straniere dell’8 giugno 1998 concernente i cittadini CE-AELS e i cittadini di stati terzi beneficiari dell’accordo sulla libera circolazione delle persone"
+title: "Regolamento della legge di applicazione alla legislazione federale in materia di persone straniere dell'8 giugno 1998 concernente i cittadini stranieri"
 lang: "it"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/101535/it"
+version: "2009-11-01"
+source: "https://www.lexfind.ch/tolv/101544/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19777"
 format: "pdf"
 ---
 
 1.2.2.1.1
 Regolamento
-della legge di applicazione alla legislazione federale in materia
-di persone straniere dell’8 giugno 1998 concernente i cittadini
-CE-AELS e i cittadini di stati terzi beneficiari dell’accordo
-sulla libera circolazione delle persone (RLaLPS-CE/AELS)[1]
-(del 2 luglio 2002)
+della legge di applicazione alla legislazione federale
+in materia di persone straniere dell'8 giugno 1998
+concernente i cittadini stranieri
+(del 23 giugno 2009)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamata la legge di applicazione alla legislazione federale in materia di persone straniere
-dell’8 giugno 1998,
+richiamata la Legge di applicazione alla legislazione federale in materia di persone straniere
+dell'8 giugno 1998,
 d e c r e t a :
 TITOLO I
 Autorità competenti
-Sezione dei permessi
-e dell’immigrazione[2]
-Art. 1[3]
-Il Dipartimento delle istituzioni, Sezione dei permessi e dell’immigrazione, è
-incaricato dell’esecuzione della legislazione federale e cantonale in materia di persone
-straniere cittadini CE-AELS.
-Ufficio degli stranieri (art. 2)
-1La Sezione dei permessi e dell’immigrazione, Uﬃcio degli stranieri, è
-Art. 2[4]
-competente per:
-a) il rilascio, il rinnovo, la modiﬁca, il riﬁuto o la revoca dei permessi e delle autorizzazioni e
-delle assicurazioni (nulla osta) per persone straniere;
-b) le autorizzazioni ed i prolunghi di visti;
-c) richiedere le cauzioni fino a 20’000.-- franchi;
-d) collaborare con l’Uﬃcio federale per il corretto funzionamento del Registro centrale degli
-stranieri (RCS) ed emanare le relative disposizioni di applicazione;
-e) le contravvenzioni;
+Sezione della popolazione
+(art. 2)[1]
+Art. 1[2]
+Il Dipartimento delle istituzioni, Sezione della popolazione, è incaricato
+dell'esecuzione della legislazione federale e cantonale in materia di cittadini stranieri.
+Ufficio della migrazione
+(art. 2, 3, 5 e 6)[3]
+1La Sezione della popolazione, Uﬃcio della migrazione (in seguito: Uﬃcio), è
+Art. 2
+competente a:
+a)
+rilasciare, rinnovare, modiﬁcare, riﬁutare o revocare i permessi, le autorizzazioni e le
+assicurazioni (nulla osta);
+b) rilasciare e prolungare i visti;
+c) pronunciare l'ammonimento;
+d) ordinare l'allontanamento senza formalità;
+e) rilasciare le autorizzazioni di corta durata (ACD);
 f)
-le decisioni di ammonimento, rimpatrio e espulsione;
-g) le comunicazioni di allontanamento immediato.
-2Per gli accertamenti del caso, l’Uﬃcio degli stranieri si avvale in particolare della
-collaborazione degli Uffici regionali, della Polizia cantonale e dei Comuni.
+formulare i preavvisi relativi alle decisioni federali riguardanti i divieti di entrata;
+g) fissare e prorogare i termini di partenza;
+h) emettere le cartoline di avviso di uscita;
+i)
+emanare le necessarie direttive per le segnalazioni d'ufficio alle autorità;
+l)
+collaborare con l'Uﬃcio federale per il corretto funzionamento del sistema di migrazione
+centrale (SIMIC) ed emanare le relative disposizioni di applicazione;
+m)
+esercitare le competenze di cui all'Accordo sulla libera circolazione delle persone, al
+Protocollo I sulla libera circolazione delle persone del 26 ottobre 2004, al Protocollo II sulla
+libera circolazione delle persone del 5 maggio 2009, alla Convenzione AELS del 4 giugno
+1960, alla legislazione federale e cantonale in materia di cittadini stranieri;
+n) richiedere l'erogazione delle garanzie come previsto dall'Ordinanza concernente l'entrata
+e il rilascio del visto (OEV);
+o) preavvisare le osservazioni sui ricorsi inerenti la Legge federale sugli stranieri (LStr);
+p) assumere il segretariato della Commissione consultiva del mercato del lavoro;
+q) emanare le necessarie direttive per le segnalazioni d'ufficio alle autorità.[4]
+2Per gli accertamenti del caso, l'Uﬃcio si avvale in particolare della collaborazione della Polizia
+cantonale e dei Comuni.
+Polizia cantonale (art. 2)
 Art. 3
-Art. 4
-
-...[5]
-…[6]
-
-Comuni (art. 5)
-1I Comuni eﬀettuano le notiﬁche di loro competenza all’Uﬃcio regionale degli
-Art. 5
-stranieri secondo il Regolamento concernente il controllo degli abitanti e la banca dati
-movimento della popolazione.
-2Essi sono pure tenuti a comunicare all’Uﬃcio regionale degli stranieri competente i
-nominativi dei lavoratori frontalieri che pernottano durante la settimana.
-Autorizzazione di altre autorità
-Art. 6
-Il permesso per svolgere un’attività lucrativa non esenta dall’obbligo di ottenere le
-autorizzazioni richieste da leggi specifiche.
+La Polizia cantonale è competente per:
+a)
+svolgere le perquisizioni personali e degli alloggi ai sensi della legislazione federale in
+materia di persone straniere;
+b)
+eseguire l'incasso delle tasse inerenti i permessi concernenti le persone che si dedicano
+alla prostituzione UE-AELS;
+c)
+accompagnare in modo forzato lo straniero, su ordine dell'Uﬃcio, in caso di mancata
+collaborazione senza sufficiente giustificazione;
+d) confiscare e mettere al sicuro i documenti di viaggio ai sensi dell'art. 121 LStr.
 TITOLO II
 Organi consultivi
-Art. 7
-Art. 8
-Art. 9
 
-…[7]
-…[8]
-…[9]
+Commissione consultiva del mercato del lavoro
+(art. 4)
+1La Commissione consultiva del mercato del lavoro è competente per preavvisare il
+Art. 4
+rilascio, il rinnovo, la modiﬁca, il riﬁuto di permessi di lavoro inoltrati da cittadini provenienti
+da Estonia, Lettonia, Lituania, Polonia, Repubblica Ceca, Slovacchia, Slovenia, Ungheria (UE-8),
+Romania e Bulgaria (UE-2), come pure da cittadini extra UE/AELS.
+2Essa è composta da un massimo di 8 membri e rispettivi supplenti di cui 2 in rappresentanza
+dello Stato, 3 dei rappresentanti padronali e 3 dei sindacati.
 TITOLO III
 Informazioni
-
-Richieste dell’Ufficio
-degli stranieri[10]
-1Al ﬁne di determinare il soggiorno e le sue condizioni, l’Uﬃcio degli stranieri può
-Art. 10
-sentire la Polizia cantonale, altri uffici amministrativi e i Municipi.[11]
-2In particolare gli Uﬃci possono, nell’ambito di procedure, richiedere agli organi di polizia
-controlli o supplementi di inchiesta.
-Accompagnamento forzato (art. 5)
-Art. 11[12]
-Se la persona straniera omette senza suﬃciente giustiﬁcazione di collaborare
-nell’ambito di procedure che la riguardano, l’Uﬃcio degli stranieri può ordinarne
-l’accompagnamento per mezzo della polizia.
-Richieste della Sezione dei permessi
-e dell’immigrazione[13]
-Art. 12[14]
-La Sezione dei permessi e dell’immigrazione, può chiedere il parere degli uﬃci
-regionali di collocamento o di altri uﬃci, delle organizzazioni professionali e delle commissioni
-paritetiche di categoria sulle condizioni economiche, salariali e di lavoro, o su altre questioni
-inerenti ai permessi di lavoro assoggettati ad una sua decisione.
-Direttive per la segnalazione d’ufficio
-(art. 3, 5 e 6)
-Art. 13
-La Sezione dei permessi e dell’immigrazione emana le necessarie direttive per le
-segnalazioni d’ufficio alle autorità.
+Richieste d'informazioni (art. 5)
+Art. 5
+L'Uﬃcio può chiedere il parere degli uﬃci regionali di collocamento o di altri uﬃci,
+delle organizzazioni professionali e delle commissioni paritetiche di categoria sulle condizioni
+economiche, salariali e di lavoro, o su altre questioni inerenti ai permessi di lavoro
+assoggettati ad una sua decisione.
 TITOLO IV
-Persone straniere che esercitano un’attività lucrativa
-Capitolo I
-Definizioni
-Permesso di domicilio
-Art. 14
-È considerato domiciliato CE-AELS ogni cittadino che è titolare di un permesso di
-domicilio (C-CE-AELS) ai sensi della legge federale concernente la dimora e il domicilio degli
-stranieri.
-Permesso di dimora
-Art. 15
-È considerato dimorante CE-AELS ogni cittadino titolare di un permesso di dimora
-(B-CE-AELS) o di dimora temporanea (L-CE-AELS).
-Permesso per prestazioni transfrontaliere
-di servizio[15]
-Art. 16[16] 1È considerato prestatore transfrontaliere di servizio soggetto all’ottenimento di
-un permesso per stranieri ogni cittadino che eﬀettua una prestazione per un periodo superiore
-a 3 mesi o 90 giorni lavorativi nel corso di un anno civile.
-2…
-3…
-Permesso per prestazioni transfrontaliere
-di servizio per cittadini dei nuovi
-Stati membri della CE[17]
-Art. 16a[18] I prestatori di servizio indipendenti ed i lavoratori dipendenti distaccati da
-un’impresa con sede in uno dei nuovi Stati della CE, che svolgono un’attività in uno dei
-seguenti settori: edilizia, compresi genio civile e rami accessori dell’edilizia, servizi connessi
-alla produzione agricola e orticola, servizi di pulizia e disinfestazione e servizi di vigilanza,
-necessitano di un permesso dal primo giorno di lavoro.
-Permesso per frontaliere
-Art. 17[19]
-È considerata frontaliere (G-CE-AELS) la persona che risiede in un Paese della
-Comunità europea, che svolge un’attività lavorativa in Svizzera e che rientra al proprio
-domicilio all’estero almeno una volta alla settimana.
-Permesso per frontaliere cittadino dei
-nuovi Stati membri della CE
-Art. 17a[20] È considerata frontaliere cittadino dei nuovi Stati membri della CE (G-CE-AELS)
-la persona, che risiede nella zona di frontiera attorno alla Svizzera, che svolge un’attività
-
-lavorativa nella zona di frontiera cantonale e che rientra al proprio domicilio all’estero almeno
-una volta alla settimana.
-Capitolo II
+Persone straniere che esercitano un'attività lucrativa
+Capitolo primo
 Procedure
+Autorizzazione di corta durata (ACD)
+1È autorizzato ad esercitare un'attività temporanea della durata massima di un
+Art. 6
+mese, ogni cittadino titolare di un'ACD.
+2È autorizzato ad iniziare la propria attività lucrativa in attesa della decisione dell'Uﬃcio o di
+un'autorità di ricorso, ogni cittadino titolare di un'ACD della validità massima di 3 mesi.
 Istanze di massima
-1Le istanze di massima (senza indicazione del nome della persona straniera e/o del
-Art. 18
-datore di lavoro) presentate a favore di cittadini dei nuovi Stati membri della CE, intese ad
-ottenere nuovi permessi per esercitare attività lucrativa dipendente, sono presentate alla
-Sezione dei permessi e dell’immigrazione, Ufficio stranieri, per esame e decisione.[21]
-2L’accoglimento dell’istanza di massima non comporta garanzie per l’ottenimento del
-permesso (riservazione unità di contingente).
+1Istanze di massima (senza indicazione del nome della persona straniera o del
+Art. 7
+datore di lavoro) intese ad ottenere nuovi permessi per esercitare un'attività lucrativa
+dipendente, sono presentate all'Ufficio.
+2L'accoglimento dell'istanza comporta garanzie per l'ottenimento del permesso limitatamente
+per motivi legati al mercato del lavoro.
 Domande nominative
-1Le domande nominative concernenti le persone straniere che intendono
-Art. 19[22]
-esercitare un’attività lucrativa superiore a 3 mesi o 90 giorni lavorativi per anno civile sono
-presentate su moduli ufficiali al competente Ufficio regionale degli stranieri.
-2È autorizzato ad iniziare la propria attività in attesa dell’esame e della decisione della
-domanda di rilascio del permesso per stranieri ogni cittadino CE-AELS che chiede di esercitare
-un’attività lucrativa dipendente (assunzione di impiego presso un datore di lavoro svizzero) o
-indipendente.[23]
-Domande nominative assunzione
-d’impiego per i cittadini dei
-nuovi Stati membri della CE
-[24]
-Art. 19a[25] I cittadini dei nuovi Stati membri della CE, che intendono esercitare un’attività
-lucrativa dipendente (assunzione di impiego presso un datore di lavoro svizzero) necessitano
-di un permesso dal primo giorno di lavoro.
-L’inizio dell’attività è subordinato all’ottenimento del permesso per stranieri.
-Capitolo III
-Dimoranti
-Art. 20
-
-…[26]
-Capitolo IV
+1Le domande nominative concernenti le persone straniere che intendono esercitare
+Art. 8
+un'attività lucrativa sono presentate su moduli uﬃciali al competente Servizio regionale degli
+stranieri.[5]
+2È autorizzato ad iniziare la propria attività in attesa della decisione da parte dell'Uﬃcio ogni
+cittadino UE-AELS che chiede di esercitare un'attività lucrativa dipendente con assunzione di
+impiego in Svizzera o indipendente.
+Domande nominative di assunzione
+d'impiego in Svizzera per cittadini UE-8
+1I cittadini UE-8 e UE-2 che intendono esercitare un'attività lucrativa dipendente
+Art. 9
+necessitano di un permesso dal primo giorno di lavoro.
+2L'inizio dell'attività è subordinato all'intimazione della decisione inerente l'ottenimento del
+permesso di lavoro o subordinatamente all'inizio previsto dal contratto di lavoro.
+Istanze preventive
+Art. 10
+Istanze preventive di cambiamento di posto o di Cantone di persone straniere,
+durante la validità del permesso, sono presentate all'Ufficio.
+Capitolo secondo
 Frontalieri
-
-Zona di frontiera per cittadini
-dei nuovi Stati membri della CE[27]
-Art. 21[28]
-L’elenco dei Comuni della zona di frontiera con il Ticino è pubblicato sul Foglio
+Zona di frontiera
+Art. 11
+L'elenco dei Comuni della zona di frontiera con il Ticino è pubblicato sul Foglio
 ufficiale della Repubblica e Cantone Ticino e su altri siti ufficiali (es. Internet).
-Rinnovi e cambiamenti
-Art. 22
-L’interruzione dell’attività per un periodo superiore ai 6 mesi comporta il
-decadimento del permesso.
-Capitolo V
+Capitolo terzo
 Norme comuni
-Art. 23
 
-…[29]
+Obblighi fiscali e contributivi
+1L'Uﬃcio può respingere le domande di nuovi permessi, cambiamenti di posto e di
+Art. 12
+professione, di proroga presentate da datori di lavoro che non rispettano gli obblighi ﬁscali e
+contributivi (AVS/AI/IPG, assicurazione infortuni, previdenza professionale) relativi ai propri
+dipendenti.
+2L'Ufficio può richiedere i corrispondenti documenti giustificativi.
 TITOLO V
-Notificazione
-
-Persona straniera
-a) Modifiche dei dati personali (art. 6)
-Art. 24[30] Il cambiamento d’indirizzo, di nazionalità, la modiﬁca del cognome e del nome,
-il trasferimento in un altro Comune o Cantone, la partenza per l’estero, ogni e qualsiasi
-modiﬁca dello stato civile o composizione familiare (segnatamente matrimonio, unione
-domestica registrata, nascita, adozione, divorzio, scioglimento dell’unione domestica
-registrata, ricongiungimento familiare), devono essere notiﬁcati entro 30 giorni all’Uﬃcio degli
-stranieri competente.
-
-b) Notifiche (art.6)
-Art. 25[31] 1La partenza per l’estero, per i titolari di permessi “C”-CE-AELS, deve essere da
-questi notificata entro 30 giorni solo se l’assenza supera i 6 mesi.
-2La partenza per l’estero, per i titolari dei permessi “B”-CE-AELS, deve essere da questi
-notificata entro 30 giorni solo se, durante la validità del permesso, l’assenza supera i 6 mesi.
-3La partenza per l’estero, per i titolari di permessi “L”-CE-AELS, deve essere da questi
-notiﬁcata entro 30 giorni solo se, durante la validità del permesso, l’assenza supera i 6 mesi.
-La modiﬁca dello scopo del soggiorno per i titolari di detto permesso deve essere eﬀettuata
-sempre dai medesimi entro 8 giorni.
-4Nell’ambito della prestazione transfrontaliera di servizio il cambiamento del genere di
-prestazione deve essere notificato prima dell’inizio della nuova attività.[32]
-5La notiﬁca della cessazione dell’attività per i titolari dei permessi “G”-CE-AELS deve essere
-eﬀettuata da questi entro 30 giorni. In ogni caso la menzionata notiﬁca della cessazione
-dell’attività deve avvenire prima del termine di 30 giorni se il titolare del permesso “G”-CEAELS cambia posto di lavoro. Il cambiamento di posto di lavoro dev’essere notiﬁcato sempre
-dagli stessi entro 8 giorni dall’avvenuto cambiamento producendo il contratto di lavoro.
-6Le notifiche non esentano dall’obbligo di annuncio presso altre autorità.
-c) rinnovo e proroga dei permessi (art. 6)
-1Il rinnovo del termine di controllo dei permessi di domicilio “C”-CE-AELS deve
-Art. 26[33]
-essere chiesto almeno 15 giorni prima della scadenza.
-2Il rinnovo dei permessi di dimora “B”-CE-AELS deve essere chiesto almeno 15 giorni prima
-della scadenza con annesso il contratto di lavoro o la conferma di impiego da parte del datore
-di lavoro.
-3…
-4Il rinnovo dei permessi per frontalieri “G”-CE-AELS deve essere chiesto congiuntamente dal
-datore di lavoro e dallo straniero almeno 15 giorni prima della scadenza. A tale richiesta deve
-essere annesso il contratto di lavoro solo se il lavoratore è frontaliere da meno di 1 anno.
-5Il rinnovo o la proroga del permesso di dimora temporanea “L”-CE-AELS dev’essere chiesto
-almeno 15 giorni prima della scadenza.
-Datore di lavoro (art. 6)
-1Il datore di lavoro di un frontaliere CE-AELS notiﬁca, entro 30 giorni al competente
-Art. 27
-Uﬃcio regionale degli stranieri, la modiﬁca della ragione sociale, della sede o dell’indirizzo
-della ditta.
-2Lo stesso è pure tenuto a notiﬁcare l’assunzione di una persona straniera all’Uﬃcio imposte
-alla fonte entro 8 giorni.
-Ufficio di vigilanza sullo Stato civile (art. 5)
-Art. 28
-La Sezione degli enti locali, Uﬃcio di vigilanza sullo stato civile, notiﬁca
-regolarmente alla Sezione dei permessi e dell’immigrazione i casi di adozione, le
-naturalizzazioni ordinarie nonché i cambiamenti del nome in conformità all’art. 30 CC
-concernenti le persone straniere.
+Notifiche
 Comuni (art. 3 e 5)
-1Gli uﬃci del controllo abitanti sono tenuti a notiﬁcare, entro 30 giorni, agli Uﬃci
-Art. 29
+Art. 13[6]
+Gli uﬃci del controllo abitanti sono tenuti a notiﬁcare, entro 30 giorni, ai Servizi
 regionali degli stranieri:
-a) gli arrivi e le partenze, compresi quelli dei frontalieri che pernottano durante la settimana;
-b) i cambiamenti e le rettiﬁche di identità, in particolare dei nomi, della data di nascita, del
+a) i cambiamenti e le rettiﬁche di identità, in particolare dei nomi, della data di nascita, del
 sesso, dello stato civile e della cittadinanza;
-c) i casi di decesso;
-d) i figli di persone straniere nate in Svizzera, se necessitano di un permesso.
-2La Sezione dei permessi e dell’immigrazione emana, d’intesa con la Sezione degli enti locali,
-le disposizioni relative a tali notificazioni.
-TITOLO VI
-Tasse
-Capitolo I
-Tasse della Sezione dei permessi e dell’immigrazione
-Art. 30[34] Per le operazioni eﬀettuate dalla Sezione dei permessi e dell’immigrazione sono
-percepite le seguenti tasse:
-
-a)
-
-b)
-
-il rilascio, il rinnovo, la proroga, il consenso, la modifica delle
-generalità e dell’indirizzo all’infuori del comune di residenza,
-l’autorizzazione al rilascio di un visto, la modifica dello scopo
-del permesso, duplicato del libretto per stranieri, la
-concessione dell’assicurazione del rilascio di un permesso di
-dimora "nulla osta", (al cittadino che è entrato in Svizzera
-sulla scorta del citato documento, il permesso verrà
-rilasciato gratuitamente)
-ragazzi minori di 18 anni non coniugati
-modifica dell’indirizzo all’interno del comune di residenza e
-modifica dell’indirizzo all’estero per i frontalieri
-modifica ragione sociale, indirizzo e sede datore di lavoro
-(solo per frontalieri)
-ragazzi minori di 18 anni non coniugati
-
-fr. 65.-fr. 30.--
-
-fr. 25.-fr. 12.50
-
-c) …[35]
-d) …[36]
-e) …[37]
-f)
-
-documento attestante il mantenimento della validità del
-permesso di domicilio a seguito di un soggiorno all’estero
-superiore a 6 mesi consecutivi
-ragazzi minori di 18 anni non coniugati
-
-fr. 65.-fr. 30.--
-
-Art. 31[38] 1La tassa di rilascio, rinnovo, proroga ecc. (fr. 65.-- per gli adulti e fr. 30.-- per i
-ragazzi minori di 18 anni non coniugati) comprende anche eventuali modifiche.
-2…
-3Non sono applicabili tasse di famiglia.
-4Per le prestazioni sollecitate in comune da più di dodici persone si preleva una tassa di
-gruppo unitaria. Essa ammonta al massimo a dodici tasse singole.
-Altre tasse
-Art. 32[39]
-a)
-
-Le altre tasse di decisione sono stabilite come segue:
-
-c)
-
-per il rilascio, la proroga o la modiﬁca di un
-visto
-minori di 18 anni non coniugati
-per la proroga tardiva di un visto
-minori di 18 anni non coniugati
-per una decisione negativa
-
+b) i casi di decesso;
+c) i figli di persone straniere nate in Svizzera, se necessitano di un permesso;
 d)
-
-per una decisione di non entrata in merito
-
-e)
-f)
-g)
-h)
-
-per una decisione di ammonimento
-per una decisione di rimpatrio o di espulsione
-per una revoca o sospensione di espulsione
-per la richiesta di un estratto del casellario
-minori di 18 anni non coniugati
-
-b)
-
-fr. 45.-fr. 22.50
-fr. 145.-fr. 122.50
-da fr. 50.-- a fr. 100.da fr. 50.-- a fr. 100.fr. 150.-fr. 150.-fr. 150.-fr. 25.–
-fr. 12.50
-
-Capitolo II
-Tasse del mercato del lavoro
-Istanza di massima
-Art. 33[40] Le tasse di decisione per le istanze di massima concernenti i permessi di lavoro
-di cittadini dei nuovi Stati membri della CE sono stabilite come segue:
-a) permesso di dimora annuale contingentato
-1 permesso
-fr. 250.-2 o più permessi
-fr. 500.-b) permesso di dimora temporaneo contingentato
-1 permesso
-fr. 150.-2 o più permessi
-fr. 300.-c) permesso di dimora temporaneo non contingentato
-1 permesso
-fr. 100.-2 o più permessi
-fr. 200.-d) permesso per frontalieri
-1 permesso
-fr. 70.-2 o più permessi
-fr. 140.--.
-Domande nominative
-Art. 34[41]
-Le tasse di decisione per l’esercizio di un’attività lucrativa concernenti i
-
-permessi di lavoro di cittadini dei nuovi Stati membri della CE sono stabilite come segue:
-a) permesso di dimora annuale contingentato
-fr. 250.--;
-b) permesso di dimora temporaneo contingentato
-fr. 150.--;
-c) permesso di dimora temporaneo non contingentato
-fr. 100.--;
-d) permesso per frontalieri
-fr. 70.--;
-e) permesso per artisti e musicisti
-fr. 70.--.
-Capitolo III
+le notiﬁche previste dal Regolamento di applicazione della legge federale
+sull'armonizzazione dei registri e concernenti la banca dati movimento della popolazione;
+e) i nominativi dei lavoratori frontalieri che pernottano durante la settimana.
+TITOLO VI
+Persone straniere che esercitano un'attività lucrativa
+Capitolo primo
+Procedure
+Tasse (art. 7)
+Art. 14
+L'Uﬃcio percepisce per la propria attività i rispettivi emolumenti massimi sanciti
+dall'Ordinanza (OEmol-LStr).
+Capitolo secondo
 Norme comuni
-Anticipo (art. 7 e 8)
-Art. 35
-L’autorità preposta può esigere il versamento di un anticipo pari al presumibile
-importo delle spese.
-Spese di cancelleria (art. 8)
-Art. 36
-Per le spese ed i lavori di cancelleria (dichiarazioni, attestazioni, informazioni,
-telefono, telefax, telegrammi, fotocopie, spese postali, ecc.) può essere domandato un
-contributo da fr. 1.-- a fr. 500.-- a seconda a del lavoro richiesto all’autorità.
+Tassa di cancelleria (art. 8)
+Art. 15
+Per le spese ed i lavori di cancelleria (decisione di proroga di un termine di
+partenza, assicurazioni del rilascio del permesso di dimora, dichiarazioni, attestazioni,
+informazioni, telefono, telefax, fotocopie, spese postali, autorizzazioni di corta durata, ecc.)
+l'Ufficio preleva una tassa fino a fr. 500.-- a copertura dei costi.
 Cumulo (art. 7 e 8)
-Art. 37
-Le tasse non sono tra loro cumulabili.
+Art. 16
+Le tasse sono tra loro cumulabili.
 TITOLO VII
 Sanzioni
-Contravvenzioni
-dell’Ufficio degli stranieri[42]
-Art. 38[43]
-L’Uﬃcio degli stranieri, per quanto non diversamente disposto, emette, giusta
-l’art. 120 della Legge federale sugli stranieri (LStr), le contravvenzioni relative alle infrazioni al
-presente regolamento e alle disposizioni in materia di persone straniere.
-Art. 39
-
-…[44]
-
-Cauzione (art. 12 e 13)
-Art. 40
-Al contravventore può essere chiesto un deposito cauzionale proporzionato alla
-gravità dei fatti oppure un’altra garanzia adeguata.
-Art. 41
-
-…[45]
+Sanzioni (art. 12)
+Art. 17
+L'Uﬃcio emette le sanzioni relative alle infrazioni di cui agli art. 120 e 122 della
+LStr.
 TITOLO VIII
-Disposizioni finali
-
-Abrogazione
-Art. 42
-Il Regolamento della Legge di applicazione alla Legge federale in materia di
-persone straniere del 9 febbraio 1999 è abrogato.
+Disposizioni finali ed abrogative
+Norma abrogativa
+Art. 18
+Il presente regolamento abroga:
+il Regolamento della legge di applicazione alla legislazione federale in materia di persone
+straniere dell'8 giugno 1998 concernente i cittadini CE-AELS e i cittadini di stati terzi
+beneﬁciari dell'accordo sulla libera circolazione delle persone (RLaLPS-CE/AELS) del 2
+luglio 2002;
+il Regolamento della legge di applicazione alla legislazione federale in materia di persone
+straniere dell'8 giugno 1998 concernente i cittadini extra CE/AELS (RLaLPS-extra CE/AELS)
+del 2 luglio 2002.
 Entrata in vigore
-Art. 43
+Art. 19
 Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti
-esecutivi ed entra immediatamente in vigore.[46]
-Pubblicato nel BU 2002, 180.
 
-[1] Titolo modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 77.
-[2] Nota marginale modificata dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672.
-[3] Art. modificato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672.
-[4] Art. modiﬁcato dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 198; precedente modiﬁca: BU
-2008, 672.
-[5] Art. abrogato dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 198.
-[6] Art. abrogato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672; precedenti modiﬁche:
-BU 2004, 240; BU 2006, 129.
-[7] Art. abrogato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672; precedente modiﬁca:
+esecutivi ed entra immediatamente in vigore.[7]
+Pubblicato nel BU 2009, 288.
 
-BU 2007, 508.
-[8] Art. abrogato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672; precedenti modiﬁche:
-BU 2004, 240; BU 2007, 508.
-[9] Art. abrogato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672; precedenti modiﬁche:
-BU 2004, 240; BU 2006, 129; BU 2007, 508.
-[10] Nota marginale modificata dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 198.
-[11] Cpv. modificato dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 198.
-[12] Art. modificato dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 198.
-[13] Nota marginale modificata dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672.
-[14] Art. modificato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672.
-[15] Nota marginale modificata dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
-[16] Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedenti modiﬁche:
-BU 2004, 240; BU 2006, 129.
-[17] Nota marginale modificata dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
-[18] Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedente modiﬁca:
-BU 2006, 129.
-[19] Art. modificato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
-[20] Art. introdotto dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
-[21] Cpv. modiﬁcato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672; precedente
-modifica: BU 2007, 508.
-[22] Art. modificato dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
-[23] Cpv. introdotto dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
-[24] Nota marginale modificata dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
-[25] Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedente modiﬁca:
-BU 2006, 129.
-[26] Art. abrogato dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
-[27] Nota marginale modificata dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
-[28] Art. modificato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
-[29] Art. abrogato dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
-[30] Art. modificato dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 698.
-[31] Art. modiﬁcato dal R 29.3.2006; in vigore dal 1.4.2006 - BU 2006, 129; precedente modiﬁca:
-BU 2004, 240.
-[32] Cpv. modificato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508.
-[33] Art. modiﬁcato dal R 29.3.2006; in vigore dal 1.4.2006 - BU 2006, 129; precedente modiﬁca:
-BU 2004, 240.
-[34] Art. modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 77.
-[35] Lett. abrogata dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
-[36] Lett. abrogata dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
-[37] Lett. abrogata dal R 1.6.2004; in vigore dal 1.6.2004 - BU 2004, 240.
-[38] Art. modificato dal R 18.2.2003; in vigore dal 21.2.2003 - BU 2003, 77.
-[39] Art. modiﬁcato dal R 3.2.2004; in vigore dal 6.2.2004 - BU 2004, 53; precedente modiﬁca: BU
-2003, 77.
-[40] Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedenti modiﬁche:
-BU 2004, 240; BU 2006, 129.
-[41] Art. modiﬁcato dal R 26.6.2007; in vigore dal 1.6.2007 - BU 2007, 508; precedenti modiﬁche:
-BU 2003, 77; BU 2004, 240; BU 2006, 129.
-[42] Nota marginale modificata dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 198.
-[43] Art. modificato dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 198.
-[44] Art. abrogato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672; precedente modiﬁca:
-BU 2004, 240.
-[45] Art. abrogato dal R 25.11.2008; in vigore dal 28.11.2008 - BU 2008, 672.
-[46] Entrata in vigore: 5 luglio 2002 - BU 2002, 187.
+[1] Nota marginale modificata dal R 20.10.2009; in vigore dal 1.11.2009 - BU 2009, 461.
+[2] Art. modificato dal R 20.10.2009; in vigore dal 1.11.2009 - BU 2009, 461.
+[3] Nota marginale modificata dal R 20.10.2009; in vigore dal 1.11.2009 - BU 2009, 461.
+[4] Cpv. modificato dal R 20.10.2009; in vigore dal 1.11.2009 - BU 2009, 461.
+[5] Cpv. modificato dal R 20.10.2009; in vigore dal 1.11.2009 - BU 2009, 461.
+[6] Art. modificato dal R 20.10.2009; in vigore dal 1.11.2009 - BU 2009, 461.
+[7] Entrata in vigore: 26 giugno 2009 - BU 2009, 288.
