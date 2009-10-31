@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 5 10"
 title: "Loi sur la procédure administrative"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/174036/fr"
+version: "2009-11-01"
+source: "https://www.lexfind.ch/tolv/174038/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31296"
 format: "pdf"
 ---
@@ -397,12 +397,13 @@ b) les mesures d’exécution des décisions;
 c) les décisions qui peuvent faire l’objet d’une réclamation préalable;
 d) les décisions que la loi déclare définitives ou non sujettes à recours. (5)
 Art. 60 Qualité pour recourir
-Ont qualité pour recourir :
+1 Ont qualité pour recourir :
 a) les parties à la procédure qui a abouti à la décision attaquée;
 b) toute personne qui est touchée directement par une décision et a un intérêt personnel digne de protection à ce qu’elle soit annulée ou modifiée;
 c) le Conseil d’Etat, s’agissant de décisions émanant des organes des communes, établissements et corporations de droit public, en tant qu’il allègue un conflit de compétence;
 d) les organes compétents des communes, établissements et corporations de droit public lorsqu’ils allèguent une violation de l’autonomie que leur garantit la loi et la constitution;
 e) les autorités, personnes et organisations auxquelles la loi reconnaît le droit de recourir.
+2 Lorsque la loi prévoit plus d'une instance cantonale de recours, l'autorité administrative a qualité pour recourir devant la juridiction administrative supérieure. (16)
 Art. 61 Motifs du recours
 1 Le recours peut être formé :
 a) pour violation du droit y compris l’excès et l’abus du pouvoir d’appréciation;
@@ -419,8 +420,8 @@ c) 6 jours en matière de votations et d’élections.
 2 Si la décision indique, par erreur, un délai supérieur au délai légal, le recours peut être formé jusqu’à l’expiration du délai indiqué.
 3 Le délai court dès le lendemain de la notification de la décision. (15)
 4 La décision qui n'est remise que contre la signature du destinataire ou d'un tiers habilité est réputée reçue au plus tard 7 jours après la première tentative infructueuse de
-distribution.(15)
 
+distribution.(15)
 5 Lorsqu’une personne à qui une décision devait être notifiée ne l’a pas reçue, sans sa faute, le délai de recours court du jour où cette personne a eu connaissance de la décision. (15)
 6 Une partie peut recourir en tout temps pour déni de justice ou retard non justifié si l’autorité concernée ne donne pas suite rapidement à la mise en demeure prévue à l’article 4, alinéa
 4.(10)
@@ -500,9 +501,9 @@ Il y a lieu à révision lorsque, dans une affaire réglée par une décision d�
 a) qu’un crime ou un délit, établi par une procédure pénale ou d’une autre manière, a influencé la décision;
 b) que des faits ou des moyens de preuve nouveaux et importants existent, que le recourant ne pouvait connaître ou invoquer dans la procédure précédente;
 c) que, par inadvertance, la décision ne tient pas compte de faits invoqués et établis par pièce;
+
 d) que la juridiction n’a pas statué sur certaines conclusions des parties de manière à commettre un déni de justice formel;
 e) que la juridiction qui a statué n’était pas composée comme la loi l’ordonne ou que les dispositions sur la récusation ont été violées.
-
 Art. 81 Demande
 1 La demande de révision doit être adressée par écrit à la juridiction qui a rendu la décision dans les 3 mois dès la découverte du motif de révision.
 2 La demande de révision doit être toutefois présentée au plus tard dans les 10 ans à compter de la notification de la décision. Le cas de révision de l’article 80, lettre a, est réservé.
@@ -578,9 +579,9 @@ vieillesse, survivants et invalidité, du 25 juin 1982, ainsi que de la loi féd
 2 Dans les causes relevant de la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité, du 25 juin 1982, les jugements sont communiqués au Secrétariat
 d'Etat à l'économie.
 Art. 89H(9) Frais et indemnité de procédure
+
 1 Sous réserve de l'alinéa 4, la procédure est gratuite. (12) Toutefois, les débours et un émolument peuvent être mis à la charge de la partie qui agit de manière téméraire ou témoigne
 de légèreté. Le Tribunal cantonal des assurances sociales statue dans les limites établies par règlement du Conseil d'Etat.
-
 2 Les débours sont avancés par le greffe. Toutefois, l'avance des frais d'expertise peut être requise de la part de l'assureur lorsque l'état de son dossier rend une telle mesure
 indispensable.
 3 Une indemnité est allouée au recourant qui obtient gain de cause.
@@ -656,6 +657,10 @@ Entrée en vigueur
 
 01.01.2009
 
+26.06.2009
+
+01.11.2009
+
 Modifications :
 1. a. : 62 (ATF non publié)
 2. a. : 33
@@ -676,3 +681,4 @@ n.t. : 9/1, 15/2b
 15. n. : 4A;
 n.t. : 7, 15/2b, 57/c, 63/3, 63/4, 63/5, 86, 89C/c;
 a. : 58
+16. n. : 60/2
