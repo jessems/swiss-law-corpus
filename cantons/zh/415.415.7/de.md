@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.415.7"
 title: "Rahmenverordnung für die Double Degree Master-Studiengänge der Rechtswissenschaftlichen Fakultät der Universität Zürich und der ausländischen Partnerfakultäten"
 lang: "de"
-version: "2009-08-01"
-source: "https://zh.odat.ch/cc/415.415.7-065.html"
+version: "2009-11-01"
+source: "https://zh.odat.ch/cc/415.415.7-067.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23667"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -249,6 +249,27 @@ Vereinbarung über die Zusammenarbeit zwischen der Rechtswissenschaftlichen Faku
 
 Für den Double Degree Master-Studiengang bestehen keine besonderen Regelungen gestützt auf § 4 Abs. 2 dieser Rahmenverordnung.
 
+## Anhang 4[^4]
+
+(§ 1; § 4 Abs. 1 und 2)
+
+## Faculté de Droit de l’Université de Strasbourg (France)
+
+## 1. Partnerfakultät der Rechtswissenschaftlichen Fakultät der Universität Zürich
+
+Die Faculté de Droit de l’Université de Strasbourg führt als Partnerfakultät gemäss § 1 dieser Rahmenverordnung einen Double Degree Master-Studiengang mit der Rechtswissenschaftlichen Fakultät der Universität Zürich durch.
+
+## 2. Vereinbarung
+
+Die Rechtswissenschaftliche Fakultät der Universität Zürich hat mit der Partnerfakultät Faculté de Droit de l’Université de Strasbourg folgende Vereinbarung gemäss § 4 Abs. 1 dieser Rahmenverordnung über die Zusammenarbeit geschlossen:
+
+Vereinbarung über die Zusammenarbeit zwischen der Rechtswissenschaftlichen Fakultät der Universität Zürich und der Faculté de Droit de l’Université vom 23. Februar 2009.
+
+## 3. Besondere Regelungen mit der Partnerfakultät
+
+Für den Double Degree Master-Studiengang bestehen keine besonderen Regelungen gestützt auf § 4 Abs. 2 dieser Rahmenverordnung.
+
 [^1]: OS 64, 258.
 [^2]: LS 415.31.
 [^3]: LS 415.415.1.
+[^4]: Eingefügt durch URB vom 21. September 2009 (OS 64, 625). In Kraft seit 1. November 2009.
