@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "212.150"
 title: "Regolamento sullo stato civile"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/104588/it"
+version: "2009-11-01"
+source: "https://www.lexfind.ch/tolv/104599/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20057"
 format: "pdf"
 ---
@@ -30,16 +30,19 @@ Art. 1
 3Le sedi sono poste presso il capoluogo distrettuale; per il distretto di Riviera la sede è situata
 a Biasca.
 Oneri del circondario sede
-Art. 2[1]
+[1]
+Art. 2
 Ogni sede di circondario mette a disposizione gratuitamente uno o più locali
 idonei alla celebrazione delle nozze ed alla registrazione delle unioni domestiche, nonché
 l’infrastruttura necessaria alla conduzione delle operazioni di stato civile, all’archiviazione dei
 registri, dei documenti e dei supporti di dati dello stato civile, in particolare con un’adeguata
 protezione dal furto, dal fuoco e dall’acqua.
 Celebrazione dei matrimoni e registrazione
-delle unioni domestiche presso i comuni[2]
+[2]
+delle unioni domestiche presso i comuni
+[3]
 1L’uﬃcio circondariale dello stato civile (in seguito: Uﬃcio circondariale) può
-Art. 3[3]
+Art. 3
 permettere la celebrazione dei matrimoni e la registrazione delle unioni domestiche presso i
 comuni del circondario che mettono a disposizione locali idonei.
 2I comuni che intendono mettere a disposizione locali idonei per la celebrazione dei matrimoni
@@ -66,8 +69,8 @@ Art. 5
 L’autorità di vigilanza in materia di stato civile è la Divisione degli interni, Sezione
 degli enti locali; essa esercita tale funzione tramite l’Ufficio di vigilanza sullo stato civile.
 Capitolo II
-Ufficiali dello stato civile
 
+Ufficiali dello stato civile
 Nomina e funzione
 1La composizione dell’Uﬃcio dello stato civile è stabilita dall’art. 31b della Legge
 Art. 6
@@ -101,7 +104,8 @@ e si attiene alle direttive emanate dall’Ufficio di vigilanza e dall’Ufficio
 Ufficio centrale
 1L’Uﬃcio centrale dello stato civile dirige, amministra e coordina la gestione degli
 Art. 9
-uffici circondariali: esso svolge centralmente i compiti affidatigli all'art. 2, cpv. 2 OSC.[4]
+[4]
+uffici circondariali: esso svolge centralmente i compiti affidatigli all'art. 2, cpv. 2 OSC.
 2Esso inoltre:
 a)
 esercita le funzioni di primo livello di supporto nell’ambito delle funzionalità del registro
@@ -116,7 +120,8 @@ d) si occupa della conservazione e dell’aggiornamento dei duplicati dei regist
 e dei registri particolari;
 e)
 esamina e preavvisa in forma interna agli uﬃci circondariali le procedure matrimoniali e
-le unioni domestiche registrate con componenti straniere;[5]
+[5]
+le unioni domestiche registrate con componenti straniere;
 f)
 esamina e preavvisa in forma interna, unitamente all’Uﬃcio di vigilanza, i documenti del
 riconoscimento quando l’autore o il figlio non sono cittadini svizzeri;
@@ -137,13 +142,14 @@ riconoscimento nei registri dello stato civile gestiti dalle autorità di stato 
 b) autorizza la celebrazione di matrimoni di stranieri non domiciliati o che non ottemperano i
 presupposti materiali stabiliti dal diritto svizzero (art. 43 cpv. 2 e 44 cpv. 2 LDIP; art. 73 e
 74 OSC);
-c) esamina e ordina le rettiﬁche, i complementi e le cancellazioni nei registri particolari, nei
-registri delle famiglie ed in Infostar;
 
+c)
 d)
 e)
 f)
 
+esamina e ordina le rettiﬁche, i complementi e le cancellazioni nei registri particolari, nei
+registri delle famiglie ed in Infostar;
 esamina, unitamente all’Uﬃcio centrale, i documenti del riconoscimento quando l’autore
 o il figlio non sono cittadini svizzeri;
 esamina, unitamente all’Uﬃcio centrale, i casi nei quali il diritto estero è o potrebbe
@@ -158,23 +164,30 @@ ispezioni periodiche o straordinarie degli uﬃci dello stato civile secondo le 
 e stende i relativi rapporti.
 2Una copia del rapporto è pure notificata all’ufficio interessato.
 Capitolo IV
-Cambiamento di nome e adozione[6]
+Cambiamento di nome e adozione
+
+[6]
+
 Cambiamento del nome
 1Le decisioni in materia di cambiamento di nome sono di competenza dell’Uﬃcio di
 Art. 12
-vigilanza.[7]
+[7]
+vigilanza.
 2La domanda, con ﬁrma autenticata, dev’essere presentata dall’interessato, dal suo
 rappresentante legale o da un suo procuratore.
 3Essa dev’essere corredata dai seguenti documenti:
 a)
 atto di famiglia, certiﬁcato di famiglia, certiﬁcato dell'unione domestica, certiﬁcato dei
-legami di famiglia registrati o atti sostitutivi a dipendenza dei casi;[8]
-b) libretto di famiglia, certificato di famiglia o certificato dell'unione domestica;[9]
+[8]
+legami di famiglia registrati o atti sostitutivi a dipendenza dei casi;
+[9]
+b) libretto di famiglia, certificato di famiglia o certificato dell'unione domestica;
 c) consenso dei genitori o del rappresentante legale per i minorenni o gli interdetti incapaci
 di discernimento.
 4È riservata ogni altra richiesta di prova.
 Adozione
-1Le decisioni in materia di adozioni competono all’Ufficio di vigilanza.[10]
+[10]
+1Le decisioni in materia di adozioni competono all’Ufficio di vigilanza.
 Art. 13
 2La domanda, con ﬁrma autenticata, dev'essere presentata dall'interessato, dal suo
 rappresentante legale o da un suo procuratore.
@@ -187,7 +200,8 @@ c) atto di nascita dell’adottando straniero non ancora iscritto in Infostar;
 d)
 atto di famiglia, certiﬁcato di famiglia, certiﬁcato dell'unione domestica, certiﬁcato dei
 legami di famiglia registrati o documenti sostitutivi dell’adottando iscritto in Infostar a
-dipendenza del caso;[11]
+[11]
+dipendenza del caso;
 e) estratto del casellario giudiziale dei genitori adottivi;
 f)
 consenso del padre e della madre dell’adottando (estratto del verbale della delegazione
@@ -208,13 +222,15 @@ Tenuta dei registri
 Art. 16
 matrimoni in forma cartacea sono tenuti, sino alla gestione dei dati mediante Infostar, in due
 esemplari.
-2L’originale è tenuto e conservato dall’Uﬃcio circondariale; il duplicato è depositato e
+2
+
+2L’originale
+
+è tenuto e conservato dall’Uﬃcio circondariale; il duplicato è depositato e
 conservato dall’Ufficio centrale dello stato civile.
 3Il registro dei riconoscimenti e quello delle legittimazioni sono tenuti e conservati in un solo
 esemplare presso l’Ufficio circondariale.
 Documenti giustificativi dei registri
-1
-
 1I documenti giustiﬁcativi del registro delle famiglie e dei registri particolari tenuti
 Art. 17
 in forma cartacea sono conservati presso il circondario interessato.
@@ -230,10 +246,10 @@ crescente secondo i numeri star.
 4I documenti giustiﬁcativi inerenti le transazioni elaborate sono conservati dall’Uﬃcio che si è
 occupato delle stesse, separatamente dai giustiﬁcativi inerenti l’inserimento delle persone ed
 archiviati secondo l’anno di trattazione della transazione, successivamente per tipo di
-transazione e quindi secondo il numero crescente delle medesime.[12]
+[12]
+transazione e quindi secondo il numero crescente delle medesime.
 5I documenti giustiﬁcativi sono conservati a tempo indeterminato; è riservata la conservazione
 mediante microfilm o supporto elettronico dei dati.
-
 Estratti
 1Gli estratti sono rilasciati dall’uﬃciale dello stato civile circondariale o centrale,
 Art. 18
@@ -256,7 +272,8 @@ ritrovamento.
 art. 34 e seguenti dell’OSC.
 3Egli, oltre che all’ufficiale dello stato civile, notifica il ritrovamento:
 a) all’autorità tutoria del luogo di ritrovamento;
-b) alla Sezione degli enti locali per l’accertamento dell’attinenza.[13]
+[13]
+b) alla Sezione degli enti locali per l’accertamento dell’attinenza.
 Nati morti
 Art. 21
 La notiﬁca di ogni bambino nato morto dev’essere accompagnata dal certiﬁcato
@@ -275,6 +292,7 @@ dell’Amministrazione comunale.
 Persona nota o ignota
 Art. 23
 La Polizia cantonale notiﬁca la morte o il ritrovamento di un cadavere di una
+
 persona nota o ignota all’uﬃciale dello stato civile del circondario della morte o del
 ritrovamento e all’Ufficio di vigilanza.
 Persona morta e non ritrovata
@@ -282,12 +300,10 @@ Persona morta e non ritrovata
 Art. 24
 scomparsa debba ritenersi certa, benché nessuno ne abbia visto il cadavere, è tenuta a farne
 notifica all’Ufficio di vigilanza.
-2
-
 2Quest’ultimo è legittimato a promuovere l’azione innanzi all’autorità giudiziaria.
-
 Modulo
-Art. 25[14]
+[14]
+Art. 25
 
 Le notifiche della Polizia cantonale sono trasmesse con l'apposito modulo.
 
@@ -309,24 +325,29 @@ Comunicazioni di diritto cantonale
 Art. 29
 dall’Uﬃcio di vigilanza alla Polizia cantonale ed al Servizio di coordinamento cantonale in
 materia di casellario giudiziale; se del caso le stesse sono pure notiﬁcate alla Sezione della
-circolazione ed alla Sezione dei permessi e dell’immigrazione.[15]
+[15]
+circolazione ed alla Sezione della popolazione.
 2Le decisioni di adozione emanate nel Canton Ticino sono notiﬁcate alla Commissione tutoria
-regionale, al tutore, all’assistente sociale e se del caso alla Sezione dei permessi e
-dell’immigrazione.
+[16]
+regionale, al tutore, all’assistente sociale e se del caso alla Sezione della popolazione.
 3Le decisioni di cambiamento del nome e di adozione di cui ai capoversi precedenti sono pure
 notificate nei casi previsti dall’art. 2 cpv. 2 dell’OSC.
 4Le comunicazioni sono eﬀettuate mediante una copia completa o un estratto della decisione,
 a seconda delle necessità.
 Celebrazione dei matrimoni e registrazione
-delle unioni domestiche[16]
+[17]
+delle unioni domestiche
+[18]
 1Le celebrazioni dei matrimoni e le registrazioni delle unioni domestiche
-Art. 30[17]
+Art. 30
 avvengono durante gli orari di apertura dell’Ufficio dello stato civile, non oltre le ore 19.00.
 2Esse non possono aver luogo le domeniche e i giorni festivi cantonali riconosciuti.
 3È riservata la procedura d’urgenza di cui agli art. 100 cpv. 2 CCS, 68 cpv. 2 e 75a cpv. 3 OSC.
 Locali per i matrimoni e per la registrazione
-delle unioni domestiche[18]
-Art. 31[19]
+[19]
+delle unioni domestiche
+[20]
+Art. 31
 I matrimoni e le registrazioni delle unioni domestiche avvengono nei locali
 appositamente designati dai circondari, direttamente presso la sede dell’uﬃcio o nelle
 apposite sale messe a disposizione dai comuni, come previsto dall’art. 3 del presente
@@ -341,7 +362,10 @@ capitolo.
 Rilascio dell’atto di origine
 1L’Ufficio dello stato civile rilascia l’atto d’origine sulla base di Infostar.
 Art. 33
+2
+
 2L’atto d’origine è trasmesso al titolare del documento, al suo rappresentante legale o, su sua
+
 indicazione, accordo o informazione, all’autorità o alla persona dallo stesso designata; per i
 minorenni occorre il consenso del rappresentante legale.
 3Il controllo degli atti d’origine rilasciati è eﬀettuato sulla base di Infostar o, per gli atti
@@ -351,7 +375,6 @@ civile comunali.
 Deposito dell’atto di origine
 1L’atto d’origine è depositato presso il Comune di domicilio svizzero; esso può
 Art. 34
-
 anche essere consegnato all’interessato in vista della sua immatricolazione presso la
 rappresentanza svizzera all’estero.
 2Nel caso di cambiamento di domicilio in Svizzera, l’atto d’origine è trasmesso al Comune del
@@ -399,10 +422,14 @@ copertina per documenti di famiglia: da fr. 10.-- a fr. 20.--.
 certiﬁcazioni ed attestazioni mancanti richiesti dall’Uﬃcio di vigilanza, dall’Uﬃcio centrale o
 dagli uﬃci circondariali sono a carico delle persone interessate all’iscrizione o alla procedura,
 unitamente ai relativi disborsi.
-Ufficio di vigilanza[20]
-Art. 39[21] L’Ufficio di vigilanza applica le seguenti tasse:
+[21]
+Ufficio di vigilanza
+[22]
+Art. 39
+L’Ufficio di vigilanza applica le seguenti tasse:
 a) autorizzazione al cambiamento del nome (art. 30 CCS) fino a un massimo di fr. 500.--;
 b) pronuncia dell’adozione (art. 264 e segg. CCS) fino a un massimo di fr. 1000.--.
+
 Capitolo VIII
 Penalità
 Sanzioni
@@ -414,7 +441,6 @@ Norme finali
 
 Norma transitoria - condizioni di nomina
 dei funzionari di stato civile già in carica
-
 Art. 41
 L’Uﬃcio di vigilanza sullo stato civile determina l’obbligatorietà al conseguimento
 dell’attestato professionale federale di uﬃciale dello stato civile delle persone attive nel
@@ -425,32 +451,65 @@ Norma abrogativa
 Art. 42
 È abrogato il Regolamento sullo stato civile del 7 aprile 1993.
 Entrata in vigore
+[23]
 Art. 43
-Il presente regolamento, ottenuta l’approvazione del Consiglio federale[22], è
+Il presente regolamento, ottenuta l’approvazione del Consiglio federale
+, è
 pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed entra immediatamente in
-vigore.[23]
+[24]
+vigore.
 Pubblicato nel BU 2006, 71 e 123.
 
-[1] Art. modificato dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
-[2] Nota marginale modificata dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
-[3] Art. modificato dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
-[4] Cpv. modificato dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
-[5] Lett. modificata dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
-[6] Titolo modificato dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 413.
-[7] Cpv. modificato dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 413.
-[8] Lett. modificata dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
-[9] Lett. modificata dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
-[10] Cpv. modificato dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 413.
-[11] Lett. modificata dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
-[12] Cpv. modificato dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
-[13] Lett. modificata dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
-[14] Art. modificato dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
-[15] Cpv. modificato dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 413.
-[16] Nota marginale modificata dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
-[17] Art. modificato dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
-[18] Nota marginale modificata dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
-[19] Art. modificato dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
-[20] Nota marginale modificata dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 413.
-[21] Art. modificato dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 413.
-[22] Approvazione federale: 8 marzo 2006 - BU 2006, 123.
-[23] Entrata in vigore: 14 marzo 2006 - BU 2006, 123.
+[1]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+
+Art. modificato dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
+Nota marginale modificata dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
+Art. modificato dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
+Cpv. modificato dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
+Lett. modificata dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
+Titolo modificato dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 413.
+Cpv. modificato dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 413.
+Lett. modificata dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
+
+Lett. modificata dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
+[10]
+Cpv. modificato dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 413.
+[11]
+Lett. modificata dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
+[12]
+Cpv. modificato dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
+[13]
+Lett. modificata dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
+[14]
+Art. modificato dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
+[15]
+Cpv. modiﬁcato dal R 20.10.2009; in vigore dal 1.11.2009 - BU 2009, 463; precedente
+modifica: BU 2006, 413.
+[16]
+Cpv. modificato dal R 20.10.2009; in vigore dal 1.11.2009 - BU 2009, 463.
+[17]
+Nota marginale modificata dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
+[18]
+Art. modificato dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
+[19]
+Nota marginale modificata dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
+
+[20]
+[21]
+[22]
+[23]
+[24]
+
+Art. modificato dal R 21.11.2006; in vigore dal 1.1.2007 - BU 2007, 24.
+Nota marginale modificata dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 413.
+Art. modificato dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 413.
+Approvazione federale: 8 marzo 2006 - BU 2006, 123.
+Entrata in vigore: 14 marzo 2006 - BU 2006, 123.
