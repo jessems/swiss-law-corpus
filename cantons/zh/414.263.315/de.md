@@ -1,0 +1,329 @@
+---
+jurisdiction: "ZH"
+number: "414.263.315"
+title: "Besondere Studienordnung für den Master of Arts in Art Education der Zürcher Hochschule der Künste"
+lang: "de"
+version: "2009-11-01"
+source: "https://zh.odat.ch/cc/414.263.315-067.html"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23691"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
+---
+
+Besondere Studienordnung für den Master of Arts in Art Education der Zürcher Hochschule der Künste
+
+(vom 26. August 2009)[^1]
+
+Die Hochschulleitung,
+
+gestützt auf § 2 Abs. 2 der Allgemeinen Studienordnung der Zürcher Hochschule der Künste (ZHdK) vom 18. Dezember 2007 (ASO)[^2],
+
+beschliesst:
+
+# A. Allgemeines
+
+###### § 1 Gegenstand und Geltungsbereich
+
+<sup>1</sup> Die Besondere Studienordnung (BSO) regelt die Grundsätze der Zulassung zum Studium und der Organisation des Studiums im Master of Arts in Art Education im Departement Kulturanalysen und -Vermittlung. Sie gilt für die Vertiefungen:
+
+- a. Bilden und Vermitteln (Lehrende für Bildnerisches Gestalten an Maturitätsschulen),
+- b. Ausstellen und Vermitteln (Ausstellungsmacher und Kulturvermittler),
+- c. Publizieren und Vermitteln (Expertinnen und Experten der fachnahen öffentlich-medialen Kommunikation).
+
+<sup>2</sup> Soweit die BSO keine Regelung enthält, gelten die Bestimmungen der ASO.
+
+<sup>3</sup> Das Ausbildungskonzept regelt die inhaltlichen Ziele und Grundlagen.
+
+###### § 2 Ziele des Studiums
+
+<sup>1</sup> Das Studium schafft als praxisorientiertes Bildungsangebot die Voraussetzung für eine anspruchsvolle berufliche Tätigkeit in der professionellen, erfolgreichen und zeitgemässen Vermittlung von Kultur, Kunst und Design.
+
+<sup>2</sup> Die Absolventinnen und Absolventen sind befähigt, Praktiken, Produkte, Prozesse und Diskurse in diesen Bereichen umfassend zu reflektieren und in unterschiedlichen Kontexten und Medien sowie für verschiedene Zielgruppen zu vermitteln.
+
+<sup>3</sup> Nebst einem gemeinsamen Basisprogramm führen die Vertiefungen zu drei unterschiedlichen Abschlüssen. Die Kombination von Modulen aus den Vertiefungen «Bilden und Vermitteln» und «Ausstellen und Vermitteln» ermöglicht einen Abschluss mit dem Schwerpunkt Erwachsenenbildung.
+
+# B. Zulassung zum Studium
+
+###### § 3 Allgemeine Voraussetzungen
+
+<sup>1</sup> Zum Studium auf Masterstufe wird zugelassen, wer:
+
+- a. die Zulassungsvoraussetzungen gemäss den Bestimmungen der Fachhochschulgesetzgebung erfüllt,
+- b. einen positiven Entscheid der Eignungsabklärung vorweist,
+- c. nachweist, dass sie oder er über genügend Deutschkenntnisse und, soweit erforderlich, über genügend Englischkenntnisse verfügt, um dem Unterricht folgen zu können.
+
+<sup>2</sup> Die Zahl der Studienplätze ist beschränkt.
+
+<sup>3</sup> Die verfügbaren Studienplätze werden im Rahmen des Aufnahmeverfahrens aufgrund einer Bestenliste vergeben.
+
+<sup>4</sup> Die Aufnahme sur dossier ist für die Vertiefungen «Ausstellen und Vermitteln» und «Publizieren und Vermitteln» sowie den Schwerpunkt Erwachsenenbildung möglich.
+
+<sup>5</sup> Die Zulassung zum Studium gilt unter der Bedingung, dass der Masterstudiengang durchgeführt wird.
+
+###### § 4 Besondere Voraussetzungen für die Vertiefung «Bilden und Vermitteln»
+
+<sup>1</sup> Folgende besondere Regelungen gelten für die Vertiefung «Bilden und Vermitteln»:
+
+- a. Die Zulassung zum Studium setzt eine gymnasiale Maturität oder einen gleichwertigen Abschluss (Universitätszulassung, Primarlehrdiplom) voraus.
+- b. Eine Aufnahme sur dossier ist nicht möglich.
+
+<sup>2</sup> Die Zulassung zum Studium mit einem abgeschlossenen Bachelorstudium vergleichbarer oder anderer Ausrichtung erfolgt unter der Voraussetzung, dass ein grosser Teil der erforderlichen Kompetenzen und Kenntnisse im Bereich der gestalterisch-künstlerischen Praxis und Theorie und im pädagogisch-didaktischen Bereich vorhanden sind und allfällig nicht vorhandene Studienleistungen zusätzlich erbracht werden. Der Umfang allfälliger Nachleistungen wird vor Beginn des Studiums von der Studiengangsleitung festgelegt.
+
+# C. Verfahren
+
+###### § 5 Zulassungsverfahren
+
+Das gestufte Zulassungsverfahren besteht aus:
+
+- a. der Klärung der Zulassungsvoraussetzungen,
+- b. der Zulassung zur Eignungsabklärung,
+- c. der Eignungsabklärung,
+- d. dem Entscheid über die Zulassung zum Studium.
+
+###### § 6 Zulassung zur Eignungsabklärung
+
+<sup>1</sup> Zur Eignungsabklärung wird zugelassen, wer die Voraussetzungen gemäss § 3 und gegebenenfalls § 4 erfüllt und folgende Unterlagen eingereicht hat:
+
+- a. Anmeldeformular,
+- b. Lebenslauf,
+- c. Bachelordiplom einer Hochschule oder gleichwertiges Diplom auf Tertiärstufe,
+- d. Arbeitsproben mit Bezug zu den für das Studium der Vertiefungsrichtung relevanten Feldern,
+- e. begründetes Motivationsschreiben mit Angaben zum Berufsziel.
+
+<sup>2</sup> Bewerberinnen und Bewerber für die Vertiefung «Bilden und Vermitteln» haben zusätzlich einen gymnasialen Maturitätsausweis oder den Nachweis eines gleichwertigen Abschlusses (Universitätszulassung, Primarlehrdiplom) einzureichen.
+
+###### § 7 Eignungsabklärung
+
+<sup>1</sup> Die Eignungsabklärung findet in einem zweistufigen Verfahren statt.
+
+<sup>2</sup> Der erste Teil der Eignungsabklärung besteht aus der Begutachtung der eingereichten Unterlagen und Arbeitsproben. Die positive Beurteilung dieser Unterlagen ist die Voraussetzung für die Einladung zum zweiten Teil der Eignungsabklärung.
+
+<sup>3</sup> Der zweite Teil der Eignungsabklärung beinhaltet ein individuelles Aufnahmegespräch oder eine Prüfung.
+
+###### § 8 Beurteilungskriterien
+
+Für die Eignungsabklärung sind insbesondere folgende Kriterien massgebend:
+
+- a. gestalterisch-künstlerische, kulturwissenschaftliche oder pädagogische Kompetenz in Bezug auf eigene Fragestellungen im gewählten Ausbildungsfeld,
+- b. herausragende Fach- und Methodenkompetenz in der Herkunftsdisziplin,
+- c. differenzierte ästhetische Wahrnehmungskompetenz und sprachliche Ausdrucksfähigkeit,
+- d. ausgeprägtes Interesse an aktuellen Entwicklungen, Diskursen und Positionen in den Bereichen Kunst und Design, Kultur und Gesellschaft sowie Kunst- und Kulturvermittlung,
+- e. überdurchschnittliche Eigenmotivation und Fähigkeit zur Selbstreflexion,
+- f. Eignung und Entwicklungspotenzial für das Berufsfeld sowie Motivation und Engagement für das Studieren auf Masterstufe.
+
+###### § 9 Zuständigkeiten und Termine
+
+<sup>1</sup> Für die Eignungsabklärung ist die Studiengangsleitung zuständig.
+
+<sup>2</sup> Sie bestimmt für jede Vertiefungsrichtung eine Prüfungskommission, bestehend aus mindestens zwei Dozierenden des Studiengangs.
+
+<sup>3</sup> Über die definitive Zulassung entscheidet die Departementsleitung auf Antrag der Studiengangsleitung. Die Studiengangsleitung stützt ihre Anträge auf die Ergebnisse der Prüfungskommission.
+
+<sup>4</sup> Die Studiengangsleitung bestimmt den Termin der Eignungsabklärung.
+
+<sup>5</sup> Die Zulassung gilt für das Studienjahr, für das die Eignungsabklärung vorgesehen war.
+
+<sup>6</sup> In begründeten Ausnahmefällen kann nach positivem Aufnahmeentscheid der Studienbeginn für das dem Aufnahmeverfahren folgende Jahr vereinbart werden.
+
+# D. Struktur des Studiums
+
+###### § 10 Studienaufbau und Studienangebot
+
+<sup>1</sup> Das Studienangebot richtet sich nach dem Ausbildungskonzept.
+
+<sup>2</sup> Der Studiengang ist modular aufgebaut. Ein Modul besteht aus einem oder mehreren Kursen.
+
+<sup>3</sup> Bei ungenügender Teilnehmerzahl, infolge höherer Gewalt oder bei längerem Ausfall einer oder eines Dozierenden durch Unfall oder Krankheit kann eine angekündigte Lehrveranstaltung abgesagt werden. Es besteht kein Anspruch auf Ersatz.
+
+###### § 11 Studiendauer und Studienumfang
+
+<sup>1</sup> Die für alle Vertiefungen gemeinsamen Module des Basisprogramms entsprechen 20 ECTS-Punkten.
+
+<sup>2</sup> Das Studium der Vertiefungen «Ausstellen und Vermitteln» und «Publizieren und Vermitteln» umfasst 90 ECTS-Punkte und ist in mindestens drei und höchstens sechs Semestern zu absolvieren.
+
+<sup>3</sup> Das Studium in der Vertiefung «Bilden und Vermitteln» umfasst 120 ECTS-Punkte und ist in mindestens vier und höchstens acht Semestern zu absolvieren. Es schliesst in der Regel konsekutiv an den Bachelorstudiengang in Vermittlung von Kunst und Design, Vertiefung Bildnerisches Gestalten an Maturitätsschulen, an.
+
+<sup>4</sup> Der Schwerpunkt Erwachsenenbildung umfasst 90 ECTS-Punkte und ist in mindestens drei und höchstens sechs Semestern zu absolvieren. Er besteht aus der Kombination von Modulen der Vertiefungen «Bilden und Vermitteln» und «Ausstellen und Vermitteln».
+
+###### § 12 Semesterstrukturen
+
+<sup>1</sup> Das Semester umfasst zwei siebenwöchige Sequenzen sowie zwei Wochen für Blockunterricht oder Selbststudium.
+
+<sup>2</sup> Praktika oder Mentorate können im Zwischensemester stattfinden.
+
+# E. Studienleistungen und Bewertungen
+
+###### § 13 Studienleistungen
+
+<sup>1</sup> Leistungsnachweise können in Einzel- oder in Gruppenarbeit erbracht werden.
+
+<sup>2</sup> Die Bedingungen der Durchführung, insbesondere Zeitpunkt, Form und Umfang der Studienleistungen, werden in der Ausschreibung vor Semesterbeginn veröffentlicht.
+
+<sup>3</sup> Module anderer Studiengänge oder Studienleistungen wie Campus-Punkte können anstelle eines oder mehrerer Pflicht-Module angerechnet werden, wenn sie in Inhalt und Lernzielen vergleichbar sind und wenn ein vertiefendes oder erweiterndes Studieren innerhalb des regulären Programms nicht möglich ist. Zuständig für diesen Entscheid ist die Studiengangsleitung.
+
+###### § 14 Leistungsnachweise
+
+Als Leistungsnachweise gelten insbesondere:
+
+- a. schriftliche oder mündliche Prüfungen,
+- b. schriftliche Arbeiten, Übungen und Berichte,
+- c. Projektarbeiten,
+- d. Referate,
+- e. Absolvierung von Kursen oder Modulen,
+- f. Praktika,
+- g. Standortgespräche,
+- h. Kolloquien,
+- i. Diplomarbeit.
+
+###### § 15 Bewertungen
+
+<sup>1</sup> Die Studienleistungen der einzelnen Lehrveranstaltungen werden mit «bestanden» oder «nicht bestanden» oder mit den Buchstaben A bis F bewertet.
+
+<sup>2</sup> Im Falle von Team-Teaching werden die Studienleistungen von den Dozierenden gemeinsam bewertet. In strittigen Fällen entscheidet die Studiengangsleitung nach Rücksprache mit den Dozierenden.
+
+<sup>3</sup> Bei Gruppenarbeiten wird das gemeinsam erzielte Arbeitsprodukt allen Gruppenmitgliedern gleichmässig zugerechnet. Einzelleistungen werden soweit als möglich getrennt beurteilt.
+
+<sup>4</sup> Zuständig für die Leistungsnachweise sind die Modulverantwortlichen. In Zweifelsfällen entscheidet die Studiengangsleitung.
+
+###### § 16 Diplomprüfungen und Diplomarbeit
+
+<sup>1</sup> Das Studium wird mit einer Diplomarbeit abgeschlossen. Diese kann aus einem praktischen und theoretischen Teil oder nur aus einem theoretischen Teil bestehen. Folgende Leistungsnachweise sind dafür massgebend:
+
+- a. praktische Arbeit (in vermittelnder, künstlerischer oder gestalterischer Ausrichtung),
+- b. theoretische Arbeit (diskursiver, schriftlicher Teil),
+- c. Präsentation der Diplomarbeit vor einer Jury.
+
+<sup>2</sup> Alle für das Diplom massgeblichen Leistungsnachweise werden gesamthaft als «bestanden» oder «nicht bestanden» oder mit den Buchstaben A bis F bewertet.
+
+<sup>3</sup> Jeder einzelne Leistungsnachweis muss als bestanden oder mindestens mit dem Buchstaben E bewertet werden, damit der Mastertitel vergeben werden kann.
+
+<sup>4</sup> Einzelne, als «nicht bestanden» bewertete Leistungsnachweise müssen innerhalb von zwei Semestern wiederholt werden.
+
+<sup>5</sup> Die Studiengangsleitung bestimmt für die Durchführung und Bewertung der Diplomprüfung und Diplomarbeit pro Vertiefung eine Prüfungskommission.
+
+###### § 17 Erteilung von ECTS-Punkten
+
+<sup>1</sup> Die Zahl der für die einzelnen Kategorien von Studienleistungen zu vergebenden ECTS-Punkte wird im Ausbildungskonzept festgelegt.
+
+<sup>2</sup> ECTS-Punkte werden in den Kursen und Modulen erteilt, wenn mindestens 80% eines Studienangebotes besucht wurden und wenn die Leistung mindestens mit dem Buchstaben E oder als «bestanden» bewertet wird.
+
+<sup>3</sup> ECTS-Punkte zu einem Modul werden entweder vollständig oder gar nicht vergeben.
+
+<sup>4</sup> Wer ungenügende Leistungen erbringt, hat nicht bestanden. Dasselbe gilt bei Fernbleiben oder Abbruch, falls keine Gründe gemäss § 20 nachgewiesen werden.
+
+###### § 18 Anrechnung andernorts erworbener ECTS-Punkte
+
+<sup>1</sup> Studienleistungen aus anderen Modulen oder Campus-Punkte gemäss § 14 Abs. 6 ASO können anstelle eines oder mehrerer Pflicht- oder Wahlpflicht-Module angerechnet werden, wenn sie in Inhalt und Lernzielen vergleichbar und von der Studiengangsleitung vorgängig anerkannt worden sind.
+
+<sup>2</sup> Beim Nachweis gleichwertiger Studienleistungen, die innerhalb vorangegangener abgeschlossener Ausbildungen erbracht wurden, kann der Erlass von Teilen der Ausbildung beantragt werden. Zuständig für den Entscheid ist die Departementsleitung auf Antrag der Studiengangsleitung.
+
+###### § 19 Unbegründet versäumte Leistungsnachweise
+
+<sup>1</sup> Ein unbegründet versäumter Leistungsnachweis gilt als nicht bestanden.
+
+<sup>2</sup> Ist der Leistungsnachweis zu benoten, wird er mit dem Buchstaben F bewertet.
+
+<sup>3</sup> Ist der Leistungsnachweis nicht zu benoten, wird er als «nicht bestanden» bewertet.
+
+###### § 20 Begründet versäumte Leistungsnachweise
+
+<sup>1</sup> Wer einen Leistungsnachweis begründet versäumt, muss diesen nachholen. Als Gründe gelten insbesondere höhere Gewalt, Krankheit, Militärdienst, Unfall, Todesfall oder Betreuungsnotfall in der Familie.
+
+<sup>2</sup> Der Hinderungsgrund muss der Studiengangsleitung unverzüglich mitgeteilt und belegt werden.
+
+<sup>3</sup> Wer einen Leistungsnachweis erbracht hat, kann sich nicht nachträglich auf bekannte oder erkennbare Probleme, welche die Leistung beeinträchtigten, berufen.
+
+###### § 21 Nachbesserung, Wiederholung und Ersatz
+
+<sup>1</sup> Bestandene Module und Leistungsnachweise können nicht wiederholt werden.
+
+<sup>2</sup> Nicht bestandene Module sind in der Regel am nächstmöglichen regulären Termin zu wiederholen.
+
+<sup>3</sup> Nicht bestandene Module und Leistungsnachweise, für die keine Prüfungen durchgeführt werden, können durch gleichwertige Leistungsnachweise ersetzt werden. Über die Gleichwertigkeit von Ersatzleistungsnachweisen entscheidet die Studiengangsleitung.
+
+<sup>4</sup> Die Modulverantwortlichen legen fest, ob und unter welchen Bedingungen nicht erfüllte Leistungsnachweise innerhalb einer festgelegten Frist einmalig nachgebessert werden können.
+
+# F. Organisation des Studiums
+
+###### § 22 Praktikum
+
+<sup>1</sup> Die Studiengangsleitung genehmigt Art und Dauer des Praktikums vor Praktikumsbeginn.
+
+<sup>2</sup> Der Inhalt und die Anforderungen des Praktikums werden im Ausbildungskonzept geregelt.
+
+<sup>3</sup> In der Vertiefung «Ausstellen und Vermitteln» ist das Praktikum in den Studienverlauf integriert. Diese Studienleistung ist mehrheitlich im Zwischensemester zu erbringen.
+
+<sup>4</sup> In der Vertiefung «Bilden und Vermitteln» und im Schwerpunkt Erwachsenenbildung sind die Praktika in den Studienverlauf integriert. Als Praktika gelten Hospitationen, Übungen sowie längere selbst verantwortete Lehr- und Vermittlungstätigkeiten und Lehrproben.
+
+<sup>5</sup> In der Vertiefung «Publizieren und Vermitteln» werden Praktika entsprechend den individuellen Ausbildungszielen (Berufsfeld, Interessengebiet) mit der Vertiefungsleitung vorbesprochen und eingegrenzt. Es ist möglich, anstelle eines Praktikums oder ergänzend zu einem solchen ein Mentorat zu absolvieren.
+
+<sup>6</sup> Die Studierenden bemühen sich selber um die Praktikumsplätze.
+
+<sup>7</sup> Die Studiengangsleitung anerkennt das Praktikum, wenn die im Ausbildungskonzept geregelten inhaltlichen und organisatorischen Anforderungen erfüllt werden.
+
+###### § 23 Studiengangwechsel und Wechsel an die ZHdK
+
+<sup>1</sup> Für Verfahren und Entscheid gelten die Bestimmungen von §§ 7 und 8 sinngemäss.
+
+<sup>2</sup> Allfällige Wechsel erfolgen zu Semesterbeginn. Die Studiengangsleitung bestimmt den Termin zur Eignungsabklärung. In der Regel wird dieser auf das Ende des vorangehenden Semesters angesetzt.
+
+<sup>3</sup> Für die Zulassung zur Eignungsabklärung sind folgende Unterlagen einzureichen:
+
+- a. Lebenslauf,
+- b. Studienabsicht und Masterprojektidee,
+- c. Motivationsschreiben für den Wechsel,
+- d. bisherige Studienleistungen in ECTS-Punkten,
+- e. Bewerberinnen und Bewerber für die Vertiefung «Bilden und Vermitteln» haben zusätzlich die unter § 6 für diese Vertiefung geforderten Nachweise zu erbringen.
+
+<sup>4</sup> Die positive Beurteilung dieser Unterlagen ist Voraussetzung für ein individuelles Aufnahmegespräch.
+
+###### § 24 Gast- und Austauschsemester
+
+<sup>1</sup> Gast- und Austauschsemester können an anderen Hochschulen im In- und Ausland absolviert werden, wenn die Studienangebote dem Ausbildungsziel entsprechen.
+
+<sup>2</sup> Gast- und Austauschsemester an anderen Hochschulen sind in der Regel im Umfang von einem Semester möglich.
+
+<sup>3</sup> Die Studiengangsleitung entscheidet vorgängig über die Bewilligung von Gast- und Austauschsemestern und die Anerkennung von Studienangeboten.
+
+###### § 25 Studienberatung
+
+<sup>1</sup> Die Studierenden haben neben der allgemeinen Studienberatung der ZHdK Anspruch auf eine Studienberatung im Departement Kulturanalysen und -Vermittlung.
+
+<sup>2</sup> Für die Studienberatung ist die Studiengangsleitung verantwortlich.
+
+###### § 26 Kommunikation und Information
+
+<sup>1</sup> Die ZHdK, das Departement und der Studiengang liefern die für den Studienbetrieb notwendigen Informationen und stellen die für die Kommunikation geeigneten Mittel bereit.
+
+<sup>2</sup> Die Studierenden bemühen sich aktiv um Informationen.
+
+###### § 27 Infrastruktur
+
+<sup>1</sup> Die Studierenden kommen für ihre persönlichen Arbeitsinstrumente wie Computer, Kamera usw. grundsätzlich selber auf.
+
+<sup>2</sup> Die Studierenden haben Anspruch auf Benutzung der Infrastruktur der ZHdK wie Bibliothek, Präsentations- und Mehrzweckräume, Netzwerkintegration und Peripherie, soweit sie mit dem Studium in Zusammenhang steht.
+
+# G. Diplom
+
+###### § 28 Diplom
+
+<sup>1</sup> Für die Zulassung zum Abschlusssemester müssen die gemäss Ausbildungskonzept und Lehrplan erforderlichen Studienleistungen im Umfang von mindestens 60 bzw. 90 ECTS-Punkten geleistet werden.
+
+<sup>2</sup> Das Diplom wird verliehen, wenn 90 bzw. 120 ECTS-Punkte erreicht wurden sowie alle Leistungsnachweise bestanden sind.
+
+<sup>3</sup> Zum Diplom werden der Diplomzusatz und ein Notenblatt mit den Bewertungen der erbrachten Studienleistungen ausgestellt.
+
+<sup>4</sup> Die Diplomurkunde und die Zusätze werden am Ende des Abschlusssemesters ausgehändigt.
+
+# H. Schlussbestimmungen
+
+###### § 29 Akkreditierung
+
+Der Studiengang ist im Zeitpunkt des Erlasses der Studienordnung von den zuständigen Behörden versuchsweise und befristet genehmigt und befindet sich im Prozess der Akkreditierung. Die Akkreditierung hängt vom Entscheid des EVD ab.
+
+###### § 30 Inkrafttreten
+
+Die BSO tritt nach der Genehmigung durch den Fachhochschulrat am 1. November 2009 in Kraft.
+
+[^1]: OS 64, 605. Vom Fachhochschulrat genehmigt am 29. September 2009.
+[^2]: LS 414.262.
