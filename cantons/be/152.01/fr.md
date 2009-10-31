@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/128374/fr"
+version: "2009-11-01"
+source: "https://www.lexfind.ch/tolv/128383/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -209,20 +209,30 @@ atteint l'âge de 65 ans.
 2 A l'issue de leur élection ou de leur réélection, les membres du Conseil-exécutif prêtent serment ou font
 
 la promesse devant le Grand Conseil.
-Art. 17
+Art. 17 [Teneur du 7. 4. 2009]
 Activités annexes
 
-1 Aussi longtemps qu'ils sont membres du Conseil-exécutif, les conseillers et conseillères d'Etat ne
+1 Les membres du Conseil-exécutif ne peuvent, sous réserve des dispositions qui suivent, exercer aucune
 
-peuvent exercer aucune autre charge publique cantonale ou communale ni aucune autre activité
-professionnelle.
-2 Ils ne peuvent siéger dans les organes administratifs d'entreprises ou d'organisations économiques ou
+autre charge publique cantonale ou communale ni aucune autre activité professionnelle.
+2 Avec l’approbation du Conseil-exécutif, ils peuvent siéger dans les organes administratifs d’entreprises
 
-d'utilité publique que si l'intérêt du canton le requiert. Le Conseil-exécutif rend compte de ces activités
-dans le rapport de gestion.
-3 La rémunération obtenue dans l'exercice de tels mandats est versée au canton, à l'exception des jetons
+et d’organisations économiques ou d’utilité publique si l’intérêt du canton le requiert. Le Conseil-exécutif
+rend compte de ces activités dans le rapport de gestion.
+3 Dans les six derniers mois de leur mandat, les membres du Conseil-exécutif peuvent, avec l’approbation
+
+du Conseil-exécutif, exercer une autre activité annexe pour autant qu’aucun intérêt public prépondérant ne
+s’y oppose. Le Conseil-exécutif communique les activités annexes approuvées à la Commission de haute
+surveillance, les publie dans la Feuille officielle cantonale et en rend compte dans le rapport de gestion.
+4 La rémunération obtenue dans l'exercice de tels mandats est versée au canton, à l'exception des jetons
 
 de présence et des remboursements de frais.
+5 Le Conseil-exécutif arrête la décision d’approbation en qualité de dernière instance cantonale.
+
+Art. 17a [Introduit le 7. 4. 2009]
+Election à l’Assemblée fédérale
+Les membres du Conseil-exécutif qui sont élus à l’Assemblée fédérale quittent leurs fonctions
+gouvernementales au plus tard six mois après avoir pris leur mandat parlementaire.
 Art. 18
 Immunité
 L'ouverture d'une poursuite pénale contre un membre du Conseil-exécutif pour un crime ou un délit
@@ -273,6 +283,7 @@ Répartition des tâches
 1 Le Conseil-exécutif définit par voie d'ordonnance, dans les limites de la présente loi, les tâches des
 
 Directions et de la Chancellerie d'Etat ainsi que des offices et des autres unités administratives qui leur
+
 sont assimilées.
 2 Il peut confier le détail de l'attribution des tâches au sein des offices et des unités administratives qui
 
@@ -283,7 +294,6 @@ Conclusion de conventions-programmes avec la Confédération
 2 Le Conseil-exécutif procède à l'audition des communes ou de leurs groupements d'intérêts avant de
 
 conclure une convention-programme, si celle-ci touche les intérêts communaux.
-
 Art. 22 [Teneur du 26. 3. 2002]
 Contrats de prestations
 1 Les Directions et la Chancellerie d’Etat pilotent en principe les offices qui leur sont subordonnés et les
@@ -347,15 +357,14 @@ e
 
 veillent à éviter les charges administratives inutiles.
 
-3 Le Conseil-exécutif met sur pied une antenne qu'il charge d'être à l'écoute des préoccupations du
+3 ... [Abrogé le 7. 4. 2009]
 
-personnel de l'administration à propos de l'utilisation des instruments de pilotage de même qu'à propos
-des tâches, des compétences, des responsabilités et des charges administratives.
 2. Administration centrale
 2.1. Généralités
 Art. 25
 Structure
 1 L'administration centrale se compose de sept Directions et de la Chancellerie d'Etat.
+
 2 Les Directions et la Chancellerie d'Etat se composent d'offices et d'unités administratives assimilées. Le
 
 Conseil-exécutif désigne par voie d'ordonnance les offices et les unités administratives qui leur sont
@@ -365,7 +374,6 @@ assimilées.
 
 leur sont assimilées au membre compétent du Conseil-exécutif (directeur, directrice).
 Art. 26
-
 Secrétaire général ou secrétaire générale
 1 Le secrétaire général ou la secrétaire générale participe à la conduite de la Direction en qualité de chef
 
@@ -409,6 +417,7 @@ Direction de l'instruction publique
 La Direction de l'instruction publique accomplit les tâches qui lui sont attribuées dans les domaines de la
 formation et de la culture.
 Art. 33 [Teneur du 19. 4. 2004]
+
 Direction des travaux publics, des transports et de l'énergie
 La Direction des travaux publics, des transports et de l'énergie accomplit les tâches qui lui sont attribuées
 dans les domaines des constructions, de l'administration des domaines, de la mensuration officielle, de la
@@ -417,7 +426,6 @@ protection des eaux, de l'énergie, des déchets et d'autres secteurs relevant d
 l'environnement; elle coordonne les activités déployées dans le domaine de la protection de
 l'environnement.
 Art. 34
-
 Chancellerie d'Etat
 1 La Chancellerie d'Etat remplit les fonctions d'état-major qui sont les siennes et accomplit les tâches qui
 
@@ -470,6 +478,7 @@ Berthoud, Bienne, Büren, Cerlier, Courtelary, Fraubrunnen, Frutigen, Gessenay, 
 Interlaken, Konolfingen, Laupen, Moutier, La Neuveville, Nidau, Oberhasli, Schwarzenburg, Seftigen,
 Signau, Thoune, Trachselwald, Wangen.
 3 L'appartenance des communes à un district est définie en annexe à la présente loi.
+
 4 Le Grand Conseil modifie l'annexe lorsqu'il crée une commune ou en supprime une par voie d'arrêté.
 5 Le Conseil-exécutif modifie l'annexe lorsqu'il donne son approbation au changement de nom d'une
 
@@ -477,7 +486,6 @@ commune.
 Art. 39
 Tâches de l'administration de district
 Les tâches de l'administration de district sont définies dans la législation spéciale.
-
 4. Administration cantonale décentralisée [Introduit le 28. 3. 2006]
 Art. 39a [Introduit le 28. 3. 2006]
 Régions administratives et arrondissements administratifs
@@ -547,6 +555,7 @@ Le Contrôle des finances est un office indépendant conformément à la législ
 des finances.
 III. Dispositions diverses
 1. Procédure de consultation et élaboration d'actes législatifs
+
 Art. 41
 Procédure de consultation
 1 Le Conseil-exécutif décide de l'ouverture d'une procédure de consultation. L'organisation en incombe à
@@ -556,7 +565,6 @@ la Direction compétente ou à la Chancellerie d'Etat.
 
 procédure de consultation. Les Directions et la Chancellerie d'Etat désignent dans leur domaine spécialisé
 celles qui doivent en outre être entendues.
-
 3 Les autorités, organisations et particuliers qui ne comptent pas parmi les destinataires reçoivent sur
 
 demande le projet en consultation.
@@ -640,6 +648,7 @@ fait parvenir les documents correspondants.
 5 Le Grand Conseil peut, sur proposition du Conseil-exécutif, prolonger une seule fois la validité d’une
 
 ordonnance exploratoire de trois ans au maximum.
+
 2. Incompatibilités, liens de parenté et d'alliance
 Art. 45
 Incompatibilités
@@ -717,7 +726,6 @@ Pour garantir la qualité et pour évaluer les prestations, les Directions et le
 faire réaliser par des tiers des sondages auprès de la population, des bénéficiaires des prestations
 cantonales ou du personnel.
 Art. 48c [Introduit le 26. 3. 2002]
-
 Benchmarking
 Pour évaluer les prestations et la qualité des prestations de l’administration, les Directions et les offices
 peuvent effectuer des comparaisons des prestations à la fois au sein de l’administration cantonale et avec
@@ -791,7 +799,6 @@ et des prestations (LFP); RSB 620.0]
 4. loi du 19 février 1986 sur la protection des données [RSB 152.04]
 Art. 53
 Abrogation d'actes législatifs
-
 Les actes législatifs suivants sont abrogés:
 1. loi du 5 décembre 1977 sur les droits de coopération du Laufonnais,
 2. loi du 19 novembre 1975 fixant les modalités d'engagement et d'application de la procédure de
@@ -1250,7 +1257,6 @@ Commune municipale de Kaufdorf,
 25a Commune municipale de Wald (BE), [Introduit le 26. 11. 2003]
 26. Commune municipale de Wattenwil,
 27. ... [Abrogé le 26. 11. 2003]
-
 23. District germanophone de Signau, ayant pour chef-lieu Langnau:
 1. Commune municipale d'Eggiwil,
 2. Commune municipale de Langnau im Emmental,
@@ -1330,6 +1336,7 @@ Il comprend en outre les eaux du lac de Thoune touchant aux communes riveraines.
 24. ... [Abrogé le 29. 4. 2008]
 25. Commune municipale de Wiedlisbach,
 26. Commune mixte de Wolfisberg.
+
 Annexe 2 [Introduite le 28. 3. 2006]
 à l'article 39a
 Les régions administratives et les arrondissements administratifs énumérés à l'article 39a se composent
@@ -1386,8 +1393,8 @@ du Jura bernois
 47. Commune municipale de Tramelan,
 48. Commune municipale de Vauffelin,
 49. Commune municipale de Villeret.
-
 2. Région administrative bilingue du Seeland
+
 a) Arrondissement administratif de Biel/Bienne
 1. Commune municipale d’Aegerten,
 2. Commune municipale de Bellmund,
@@ -1429,8 +1436,8 @@ b) Arrondissement administratif du Seeland
 17. Commune municipale de Grossaffoltern,
 18. Commune municipale de Hagneck,
 19. Commune municipale de Hermrigen,
-
 20. Commune municipale de Jens,
+
 21. Commune municipale d’Ins,
 22. Commune municipale de Kallnach,
 23. Commune municipale de Kappelen,
@@ -1472,8 +1479,8 @@ a) Arrondissement administratif de la Haute-Argovie
 10. Commune municipale d’Eriswil,
 11. Commune municipale de Farnern,
 12. Commune municipale de Gondiswil,
-
 13. Commune municipale de Graben,
+
 14. ... [Abrogé le 5. 8. 2008]
 15. Commune municipale de Heimenhausen,
 16. Commune municipale de Hermiswil,
@@ -1515,8 +1522,8 @@ a) Arrondissement administratif de la Haute-Argovie
 52. Commune municipale de Wiedlisbach,
 53. Commune mixte de Wolfisberg,
 54. Commune municipale de Wynau,
-
 55. Commune municipale de Wyssachen.
+
 b) Arrondissement administratif de l’Emmental
 1. Commune municipale d’Aefligen,
 2. Commune municipale d’Affoltern im Emmental,
@@ -1878,3 +1885,5 @@ Riggisberg en une commune municipale du nom de Riggisberg; en vigueur dès le 1.
 5.5.2009 AGC
 ROB 09–43 (ch. 2); AGC concernant la transformation de la commune mixte de Boltigen en une commune
 municipale; en vigueur dès le 1. 7. 2009
+7.4.2009 L
+ROB 09–98; en vigueur dès le 1. 11. 2009

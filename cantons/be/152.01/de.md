@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/128374/de"
+version: "2009-11-01"
+source: "https://www.lexfind.ch/tolv/128383/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -210,19 +210,32 @@ zulässig.
 2 Die Mitglieder des Regierungsrates haben nach der Neu- oder Wiederwahl den Eid oder das Gelübde
 
 vor dem Grossen Rat abzulegen.
-Art. 17
+Art. 17 [Fassung vom 7. 4. 2009]
 Nebenbeschäftigung
 
-1 Die Mitglieder des Regierungsrates dürfen weder ein anderes Amt des Kantons oder einer Gemeinde
+1 Die Mitglieder des Regierungsrates dürfen unter Vorbehalt der folgenden Bestimmungen weder ein
 
-bekleiden noch einen anderen Beruf oder ein Gewerbe ausüben.
-2 Sie dürfen den Verwaltungsorganen wirtschaftlicher oder gemeinnütziger Unternehmungen und
+anderes Amt des Kantons oder einer Gemeinde bekleiden noch einen anderen Beruf oder ein Gewerbe
+ausüben.
+2 Sie dürfen mit Genehmigung des Regierungsrates Verwaltungsorganen wirtschaftlicher oder
 
-Organisationen nur angehören, wenn es im Interesse des Kantons nötig ist. Der Regierungsrat informiert
-über die Tätigkeiten im Verwaltungsbericht.
-3 Entschädigungen aus solcher Tätigkeit gehen an den Kanton. Ausgenommen sind Sitzungsgelder und
+gemeinnütziger Unternehmungen und Organisationen angehören, wenn es im Interesse des Kantons nötig
+ist. Der Regierungsrat informiert über die Tätigkeiten im Geschäftsbericht.
+3 In den letzten sechs Monaten vor dem Ausscheiden aus dem Amt dürfen Mitglieder des
+
+Regierungsrates mit Genehmigung des Regierungsrates eine andere Nebenbeschäftigung ausüben,
+sofern keine überwiegenden öffentlichen Interessen entgegenstehen. Die genehmigten
+Nebenbeschäftigungen werden der Oberaufsichtskommission mitgeteilt, im Amtsblatt publiziert und im
+Geschäftsbericht ausgewiesen.
+4 Entschädigungen aus solcher Tätigkeit gehen an den Kanton. Ausgenommen sind Sitzungsgelder und
 
 Spesenvergütungen.
+5 Der Entscheid des Regierungsrates über die Genehmigung ist kantonal letztinstanzlich.
+
+Art. 17a [Eingefügt am 7. 4. 2009]
+Wahl in die Bundesversammlung
+Mitglieder des Regierungsrates, die in die Bundesversammlung gewählt werden, scheiden spätestens
+sechs Monate nach Antritt ihres parlamentarischen Mandats aus dem Regierungsamt aus.
 Art. 18
 Verfolgungsprivileg
 Die strafrechtliche Verfolgung eines Mitglieds des Regierungsrates wegen Verbrechen oder Vergehen im
@@ -281,7 +294,6 @@ Abschluss von Programmvereinbarungen mit dem Bund
 
 Interessenverbände an, wenn kommunale Interessen berührt werden.
 Art. 22 [Fassung vom 26. 3. 2002]
-
 Leistungsvereinbarungen
 1 Die Direktionen und die Staatskanzlei führen die ihnen unterstellten Ämter und gleichgestellte
 
@@ -341,10 +353,8 @@ e
 
 sorgen für die Vermeidung von unnötigem Verwaltungsaufwand.
 
-3 Der Regierungsrat stellt durch eine Anlaufstelle sicher, dass verwaltungsinterne Anliegen hinsichtlich
+3 ... [Aufgehoben am 7. 4. 2009]
 
-des Einsatzes der Führungsinstrumente, hinsichtlich Aufgaben, Kompetenzen und Verantwortung sowie
-hinsichtlich Verwaltungsaufwand gehört werden.
 2. Zentralverwaltung
 2.1 Allgemeines
 Art. 25
@@ -353,6 +363,7 @@ Gliederung
 2 Die Direktionen und die Staatskanzlei gliedern sich in Ämter und ihnen gleichgestellte
 
 Organisationseinheiten. Der Regierungsrat bezeichnet die Ämter und ihnen gleichgestellte
+
 Organisationseinheiten durch Verordnung.
 3 Jede Direktion verfügt über ein Generalsekretariat.
 4 Der Regierungsrat kann die nähere Organisation der Ämter und der ihnen gleichgestellten
@@ -363,7 +374,6 @@ Generalsekretärin oder Generalsekretär
 1 Die Generalsekretärin oder der Generalsekretär wirkt als Stabschefin oder Stabschef bei der Führung
 
 der Direktion mit.
-
 2 Die Direktorin oder der Direktor kann sich in Kommissionen des Grossen Rats mit deren Einverständnis
 
 durch die Generalsekretärin, den Generalsekretär oder durch eine andere direktunterstellte Person
@@ -405,6 +415,7 @@ Die Erziehungsdirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet de
 
 Art. 33 [Fassung vom 19. 4. 2004]
 Bau-, Verkehrs- und Energiedirektion
+
 Die Bau-, Verkehrs- und Energiedirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet des Bauund Liegenschaftswesens, der amtlichen Vermessung, des Strassen- und Wasserbaus, der
 Wassernutzung, des öffentlichen Verkehrs, der Energie, des Gewässerschutzes, des Abfalls, weiterer
 Umweltbereiche und der Umweltschutzkoordination.
@@ -414,7 +425,6 @@ Staatskanzlei
 
 politischen Planung, der politischen Rechte, der amtlichen Veröffentlichung von Erlassen, der Information
 der Öffentlichkeit, der Sprachen, der Betreuung des Berner Jura, der Gleichstellung von Frau und Mann
-
 und der Archivierung.
 2 Innerhalb der kantonalen Verwaltung hat die Staatskanzlei die gleiche Stellung wie eine Direktion.
 
@@ -467,6 +477,7 @@ umschrieben.
 4 Der Grosse Rat passt den Anhang an, wenn durch seinen Beschluss eine Gemeinde neu gebildet oder
 
 aufgehoben wird.
+
 5 Der Regierungsrat passt den Anhang an, wenn er die Änderung eines Gemeindenamens genehmigt.
 
 Art. 39
@@ -474,7 +485,6 @@ Aufgaben der Bezirksverwaltung
 Die Aufgaben der Bezirksverwaltung bezeichnet die besondere Gesetzgebung.
 4. Dezentrale kantonale Verwaltung [ [Titel eingefügt am 28. 3. 2006]]
 Art. 39a [Eingefügt am 28. 3. 2006]
-
 Verwaltungsregionen und Verwaltungskreise
 1 Die Verwaltungsregionen und die Verwaltungskreise sind die ordentlichen dezentralen
 
@@ -545,6 +555,7 @@ III. Verschiedene Bestimmungen
 1. Vernehmlassungsverfahren und Rechtsetzung
 Art. 41
 Vernehmlassungsverfahren
+
 1 Der Regierungsrat beschliesst über die Einleitung eines Vernehmlassungsverfahrens. Die Durchführung
 
 ist Sache der zuständigen Direktion oder der Staatskanzlei.
@@ -558,7 +569,6 @@ Ersuchen mit den Vernehmlassungsunterlagen bedient.
 4 Die Eingaben können bei der zuständigen Stelle der Direktion oder der Staatskanzlei eingesehen
 
 werden.
-
 Art. 42
 Wahrung der Gemeindeautonomie
 Der Regierungsrat prüft bei allen Rechtsetzungsgeschäften, die er dem Grossen Rat unterbreitet, und bei
@@ -638,6 +648,7 @@ Versuchsverordnungen.
 
 drei Jahre verlängern.
 2. Unvereinbarkeiten, Verwandtschaft und Schwägerschaft
+
 Art. 45
 Unvereinbarkeiten
 Eine Person darf nicht gleichzeitig zwei Funktionen bekleiden, welche
@@ -652,7 +663,6 @@ Unterordnung stehen.
 
 Art. 46
 Verwandtschaft und Schwägerschaft
-
 1 Im Regierungsrat dürfen nicht gleichzeitig Einsitz nehmen
 
 a
@@ -709,6 +719,7 @@ Organisationseinheiten oder Abläufe durch anerkannte Institutionen zertifiziere
 
 Art. 48b [Eingefügt am 26. 3. 2002]
 Befragungen
+
 Die Direktionen und Ämter können zur Qualitätssicherung und zur Leistungsbeurteilung Befragungen der
 Bevölkerung, der Empfängerinnen und Empfänger staatlicher Leistungen sowie des Personals
 durchführen oder durch Dritte durchführen lassen.
@@ -719,7 +730,6 @@ Verwaltung Leistungsvergleiche innerhalb der Kantonsverwaltung und mit Amtsstell
 Verwaltungen durchführen oder sich an Leistungsvergleichen, die durch Dritte durchgeführt werden,
 beteiligen.
 IV. Schlussbestimmungen
-
 Art. 49
 Dekret des Grossen Rats
 Der Grosse Rat regelt durch Dekret das Gehalt und die Zulagen der Mitglieder des Regierungsrates und
@@ -783,6 +793,7 @@ Personalgesetz vom 16. 9. 2004; BSG 153.01] (Personalgesetz)
 
 3. Gesetz vom 10. November 1987 über den Finanzhaushalt [Aufgehoben durch G vom 26. 3. 2002
 über die Steuerung von Finanzen und Leistungen, BSG 620.0] (Finanzhaushaltgesetz, FHG)
+
 4. Datenschutzgesetz vom 19. Februar 1986 [BSG 152.04]
 Art. 53
 Aufhebung von Erlassen
@@ -792,7 +803,6 @@ Folgende Erlasse werden aufgehoben:
 des Amtsbezirks Laufen an einen benachbarten Kanton
 3. Gesetz vom 13. Mai 1992 über die Anpassung der Gesetzgebung an die neuen Bezeichnungen
 der Direktionen des Regierungsrates (Anpassungsgesetzgebung)
-
 4. Dekret vom 16. November 1939 über die Einteilung des Kantons Bern in 27 Amtsbezirke
 5. Dekret vom 1. Februar 1971 über die Organisation des Regierungsrates
 6. Dekret vom 14. März 1853 über Aufhebung der Öffentlichkeit der Sitzungen des Regierungsrates
@@ -820,6 +830,7 @@ Inkraftsetzung auf den 1. Januar 1996. Artikel 53 Ziffer 15 OrG tritt erst auf d
 Anhang 1
 zu Artikel 38 Organisationsgesetz
 Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgende Gemeinden:
+
 1. Deutschsprachiger Amtsbezirk Aarberg mit Hauptort Aarberg:
 1. Einwohnergemeinde Aarberg,
 2. Einwohnergemeinde Bargen (BE),
@@ -860,6 +871,7 @@ Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgend
 23. Einwohnergemeinde Untersteckholz,
 24. Einwohnergemeinde Ursenbach,
 25. Einwohnergemeinde Wynau.
+
 3. Deutschsprachiger Amtsbezirk Bern mit Hauptort Bern:
 1. Einwohnergemeinde Bern,
 2. Einwohnergemeinde Bolligen,
@@ -874,7 +886,6 @@ Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgend
 11. Einwohnergemeinde Vechigen,
 12. Einwohnergemeinde Wohlen bei Bern,
 13. Einwohnergemeinde Zollikofen.
-
 4. Zweisprachiger Amtsbezirk Biel mit Hauptort Biel/Bienne: [Fassung vom 15. 12. 2004]
 1. Einwohnergemeinde Biel/Bienne [Fassung vom 15. 12. 2004] ,
 2. Einwohnergemeinde Leubringen.
@@ -939,6 +950,7 @@ Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgend
 16. Einwohnergemeinde Tramelan,
 17. Einwohnergemeinde Vauffelin,
 18. Einwohnergemeinde Villeret.
+
 8. Deutschsprachiger Amtsbezirk Erlach mit Hauptort Erlach:
 1. Einwohnergemeinde Brüttelen,
 2. Einwohnergemeinde Erlach,
@@ -1242,7 +1254,6 @@ Einwohnergemeinde Kaufdorf,
 25a. Einwohnergemeinde Wald (BE), [Eingefügt am 26. 11. 2003]
 26. Einwohnergemeinde Wattenwil,
 27. ... [Aufgehoben am 26. 11. 2003]
-
 23. Deutschsprachiger Amtsbezirk Signau mit Hauptort Langnau:
 1. Einwohnergemeinde Eggiwil,
 2. Einwohnergemeinde Langnau im Emmental,
@@ -1284,7 +1295,6 @@ Einwohnergemeinde Kaufdorf,
 27. Einwohnergemeinde Zwieselberg.
 Dazu kommt das Gebiet des Thunersees zwischen den Grenzen der anliegenden
 Gemeinden.
-
 25. Deutschsprachiger Amtsbezirk Trachselwald mit Hauptort Trachselwald:
 1. Einwohnergemeinde Affoltern im Emmental,
 2. Einwohnergemeinde Dürrenroth,
@@ -1852,3 +1862,5 @@ BAG 08–59, in Kraft am 1. 1. 2009
 BAG 08–105, in Kraft am 1. 1. 2009
 5.5.2009 GRB
 BAG 09–43, in Kraft am 1. 7. 2009
+7.4.2009 G
+BAG 09–98, in Kraft am 1. 11. 2009
