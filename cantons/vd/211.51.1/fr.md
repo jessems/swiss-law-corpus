@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "211.51.1"
 title: "RÈGLEMENT d'exécution de la loi d'application de la loi fédérale sur l'acquisition d'immeubles par des personnes à l'étranger"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/133140/fr"
+version: "2009-11-01"
+source: "https://www.lexfind.ch/tolv/133145/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23718"
 format: "pdf"
 ---
 
-Adopté le 17.02.1987, entrée en vigueur le 01.07.1987 - Etat au 01.01.2006 (en vigueur)
+Adopté le 17.02.1987, entrée en vigueur le 01.07.1987 - Etat au 01.11.2009 (en vigueur)
 
 RÈGLEMENT
 211.51.1
@@ -22,7 +22,7 @@ LE CONSEIL D'ETAT DU CANTON DE VAUD
 
 vu la loi du 19 novembre 1986 d'application de la loi fédérale du 16 décembre 1983 sur l'acquisition d'immeubles par des
 personnes à l'étranger (LVAIE) A
-vu le préavis du Département de l'agriculture, de l'industrie et du commerce B(ci-après: le département)
+vu le préavis du Département de l'agriculture, de l'industrie et du commerce B(ci-après : le département)
 arrête
 
 Art. 1
@@ -69,7 +69,7 @@ Art. 8
 
 Le Département de l'agriculture, de l'industrie et du commerce est chargé de l'exécution du présent règlement qui entre en
 vigueur le 1er juillet 1987.
-Approbation du Conseil fédéral: 23.04.1987.
+Approbation du Conseil fédéral : 23.04.1987.
 
 Liste annexe (art. 1)
 Avenches
@@ -106,7 +106,7 @@ Tableau des modifications ( RLVLFAIE )
 211.51.1
 
 en vigueur
-Etat au 01.01.2006
+Etat au 01.11.2009
 
 Règlement d'exécution de la loi d'application de la loi fédérale sur
 l'acquisition d'immeubles par des personnes à
