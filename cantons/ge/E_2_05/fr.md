@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2009-03-31"
-source: "https://www.lexfind.ch/tolv/171570/fr"
+version: "2009-11-01"
+source: "https://www.lexfind.ch/tolv/171571/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -393,8 +393,8 @@ procédure administrative, du 12 septembre 1985, sauf exception prévue par la l
 Art. 56B(108) Exclusion du recours
 1 Le recours au Tribunal administratif n’est pas recevable contre les décisions pour lesquelles le droit fédéral ou une loi cantonale prévoit une autre voie de recours.
 2 Il n'est pas recevable contre les décisions du Tribunal cantonal des assurances sociales, ainsi que contre les décisions de la Cour d'appel de la magistrature. (145)
-3 Il n'est pas non plus recevable contre les décisions du Conseil d'Etat portant sur la levée ou le refus de levée du secret de fonction d'un de ses membres ou anciens membres, en
-raison de leur caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral.(145)
+3 Il n'est pas non plus recevable contre les décisions du Conseil d'Etat et du Grand Conseil portant sur la levée du secret de fonction d'un de leurs membres ou anciens membres, en
+raison de leur caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral.(148)
 Art. 56C(119)
 Art. 56D(146) Protection civile
 Le Tribunal administratif connaît en instance unique des contestations prévues à l'article 67, alinéa 1, de la loi fédérale sur la protection de la population et sur la protection civile, du 4
@@ -673,47 +673,58 @@ Sans préjudice des règles relatives à l’organisation intérieure et au fonc
 magistrature, le Conseil d’Etat veille à ce que les tribunaux remplissent leurs fonctions avec exactitude. Les magistrats du pouvoir(45) judiciaire sont soumis pendant la durée de leur
 charge à la surveillance d’un Conseil supérieur de la magistrature dont la composition et les compétences disciplinaires sont déterminées par la loi.
 
-Titre III Organisation intérieure et fonctionnement du pouvoir judiciaire(111)
-Art. 75A(111)
-1 L’organisation et la gestion des moyens administratifs dévolus au fonctionnement du pouvoir judiciaire sont assurées par une commission de gestion.
-2 La commission de gestion choisit le personnel des services centraux et des greffes. Ce personnel lui est rattaché hiérarchiquement, soit par délégation au secrétaire général du
-Pouvoir judiciaire. Il est géré administrativement par l’office du personnel de l’Etat sur délégation de la commission de gestion. Il lui est appliqué le statut de la fonction publique selon la
-loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du 4 décembre 1997, et la loi concernant le traitement et les diverses
-prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973. La commission de gestion exerce les compétences conférées au
-chef du département en matière disciplinaire par la loi générale précitée. L’acte formel d’engagement et de nomination du personnel, le retour d’un fonctionnaire au statut d’employé en
-période probatoire pour une durée maximale de 3 ans et la résiliation des rapports de service sont effectués par le Conseil d’Etat, sur préavis de la commission de gestion.
-3 Les moyens financiers nécessaires au fonctionnement du pouvoir judiciaire font l’objet d’une inscription annuelle au budget de l’Etat, votée par le Grand Conseil, dans le cadre et
-selon la procédure de l’approbation du budget de l’Etat et conformément à la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993. La proposition de la
-commission de gestion est soumise à l’approbation du Conseil d’Etat. Elle est intégrée au projet de budget général de l’Etat sous un chapitre séparé du projet de budget du département
-des institutions.(131) Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
-4 La commission de gestion assume en outre toutes les tâches qui lui sont dévolues par la loi, notamment :
-a) coordonner l’usage des moyens administratifs et financiers accordés au pouvoir judiciaire;
-b) surveiller le fonctionnement des services centraux et des greffes;
-c) établir le compte rendu annuel de l’administration et des finances du pouvoir judiciaire;
-d) veiller à ce que les magistrats du pouvoir judiciaire puissent compléter leur formation professionnelle, en obtenant si nécessaire des décharges nécessaires à cet effet; (143)
-e) donner au Conseil supérieur de la magistrature un préavis sur les demandes de modification de leur taux d’activité présentées par les magistrats;
-f) valider les élections des présidents et vice-président des juridictions;
-g) lever le secret de fonction du personnel des services centraux et des greffes.
-Art. 75B(97)
-1 La commission de gestion est composée du procureur général, qui la préside, des présidents de la Cour de justice, du Tribunal administratif, de la Cour de cassation, du Tribunal de
-première instance, du collège des juges d'instruction, du Tribunal tutélaire et de la Justice de paix, du Tribunal de la jeunesse, du Tribunal cantonal des assurances sociales, de la
-commission de surveillance des offices des poursuites et des faillites et de l'un des présidents de la Chambre d'appel des prud'hommes, désigné par la Cour de justice, ainsi que de
-deux fonctionnaires ayant le droit de vote au sens de l'alinéa 5.(119)
-2 En cas d’empêchement, le procureur général est remplacé par un procureur, les présidents par leur vice-président ou par un autre membre de la même juridiction, désigné par eux, le
-fonctionnaire élu par le candidat suivant de sa liste ou à défaut, par un fonctionnaire éligible désigné par la majorité absolue des signataires de sa liste. En cas d’empêchement du
-procureur général, la commission est présidée par le président de la Cour de justice. (111)
-3 Le secrétaire général assiste aux séances de la commission, avec voix consultative. (111)
-4 Les deux fonctionnaires du pouvoir judiciaire sont élus pour 2 ans au bulletin secret selon le système de la représentation proportionnelle appliqué aux élections fédérales pour le
-Conseil national, à l’exception de la disposition concernant le cumul. Ils perdent leur qualité s’ils cessent leur activité au service du pouvoir judiciaire.
-5 Ont le droit de vote pour élire ces 2 fonctionnaires les membres du personnel du pouvoir judiciaire nommés ou qui ont, au 31 décembre de l’année qui précède l’élection, accompli
-sans discontinuer leur période probatoire et qui doivent au moins la moitié de leur temps à leur fonction.
+Titre III Organisation administrative et fonctionnement du pouvoir judiciaire(148)
+Art. 75A(148)
+1 L'organisation et la gestion administratives du pouvoir judiciaire sont assurées par une commission de gestion composée :
+a) du procureur général, qui la préside;
+b) d'un magistrat d'une juridiction civile;
+c) d'un magistrat d'une juridiction pénale;
+d) d'un magistrat d'une juridiction administrative;
+e) d'un membre du personnel du pouvoir judiciaire.
+2 Les magistrats mentionnés à l'alinéa 1, lettres b, c et d, sont élus par la conférence des présidents de juridiction, pour 3 ans, selon le système majoritaire prévu pour la désignation
+des présidents de juridiction. Ils peuvent être reconduits une fois. Ils sont choisis parmi les magistrats exerçant une charge à plein temps.
+3 Le membre du personnel du pouvoir judiciaire est élu pour 3 ans à bulletins secrets selon le système majoritaire prévu par la législation genevoise sur les droits politiques et est
+rééligible une fois. Il est choisi parmi les membres du personnel du pouvoir judiciaire exerçant une activité à plein temps. Peuvent participer au vote les membres du personnel qui, au
+31 décembre de l'année précédant l'élection, sont au service du pouvoir judiciaire depuis 2 ans et exercent leur activité à mi-temps au moins.
+4 La commission de gestion édicte son règlement de fonctionnement.
+Art. 75B(148)
+1 Les moyens financiers nécessaires au fonctionnement du pouvoir judiciaire font l'objet d'une inscription annuelle au budget de l'Etat, votée par le Grand Conseil, dans le cadre et
+selon la procédure de l'approbation du budget de l'Etat et conformément à la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993. La proposition de la
+commission de gestion est soumise à l'approbation du Conseil d'Etat. Elle est intégrée au projet de budget général de l'Etat sous un chapitre séparé du projet de budget du département
+des institutions. Si le Conseil d'Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
+2 La commission de gestion coordonne de manière rationnelle et efficace l'usage des moyens administratifs et financiers accordés au pouvoir judiciaire.
+3 Elle organise le contrôle de gestion et l'audit internes .
 Art. 75C(111)
 La commission de gestion peut déléguer partie de ses tâches à un bureau de trois membres, choisis en son sein, assistés du secrétaire général.
-Art. 75D(111)
-Le secrétaire général assure l’exécution des décisions de la commission de gestion.
+Art. 75D(148)
+La commission de gestion assume en outre toutes les tâches qui lui sont dévolues par la loi ou qui ne relèvent pas de la compétence du conseil supérieur de la magistrature ou de la
+conférence des présidents de juridiction.
+Art. 75E (148)
+1 La commission de gestion est assistée par le secrétaire général du pouvoir judiciaire .
+2 Le secrétaire général du pouvoir judiciaire est choisi par la commission de gestion sur préavis de la conférence des présidents de juridiction.
+3 Il est chargé :
+a) de diriger le personnel du pouvoir judiciaire;
+b) de la préparation des projets de budget de fonctionnement, de comptes et de rapport de gestion du pouvoir judicaire;
+c) d'assurer l'exécution des décisions de la commission de gestion;
+d) d'assurer le secrétariat et l'exécution des décisions de la conférence des présidents de juridiction;
+e) de toute autre tâche déléguée par la commission de gestion et la conférence des présidents de juridiction.
+4 Il assiste, avec voix consultative, aux séances de la commission de gestion et de la conférence des présidents de juridiction.
+Art. 75F(148)
+1 La conférence des présidents de juridiction est composée du procureur général, et des présidents de la Cour de cassation, de la Cour de justice, du Tribunal administratif, du Tribunal
+cantonal des assurances sociales, du Tribunal de première instance, du collège des juges d'instruction, du Tribunal tutélaire et de la Justice de paix, du Tribunal de la jeunesse et de la
+
+commission de surveillance des offices des poursuites et des faillites.
+2 En cas d'empêchement, le procureur général est remplacé par un procureur et les présidents de juridiction par leur vice-président.
+3 La conférence des présidents de juridiction est chargée :
+a) d'élire les magistrats siégeant à la commission de gestion;
+b) de préaviser le choix du secrétaire général du pouvoir judiciaire;
+c) de veiller à la formation continue des magistrats du pouvoir judiciaire, en leur accordant si nécessaire des décharges à cet effet;
+d) de mettre en place un système d'évaluation de l'activité des juridictions.
+4 La conférence des présidents de juridiction édicte son règlement de fonctionnement. Elle élit son président parmi ses membres.
+Art. 75G(148)
+Le secret de fonction couvre les délibérations et les votes intervenant à l'occasion des séances de la commission de gestion et de la conférence des présidents de juridiction.
 Art. 76(106)
 Les présidents sont chargés d’exercer les tâches qui leur sont confiées par la loi, notamment de convoquer les tribunaux, de les tenir en activité et de veiller à ce que tous les membres
-
 remplissent leurs fonctions avec exactitude et avec la dignité qui convient à leur caractère.
 Art. 77(94)
 Le procureur général exerce sur les procureurs et les substituts, le président du Collège des juges d’instruction sur ses collègues, la même surveillance que celle prévue à l’article 76.
@@ -782,6 +793,7 @@ e) s’il a manifesté son avis avant le temps d’émettre son opinion pour le 
 f) si, depuis l’instance, il a accepté un repas chez l’une des parties ou à leurs frais;
 g) s’il a reçu de l’une des parties des présents ou des promesses de présents ou de services;
 h) s’il a fait relativement à la cause quelque promesse ou quelque menace à l’une des parties;
+
 i) s’il a, de toute autre manière, témoigné haine ou faveur pour l’une des parties.
 Art. 92
 La loi laisse aux tribunaux le pouvoir de décider si d’autres causes, qui peuvent être proposées, sont assez graves pour motiver la récusation.
@@ -793,7 +805,6 @@ Art. 95
 En matière civile, sauf lorsqu’il s’agit de question d’état, un juge récusable peut demeurer juge si toutes les parties en cause sont capables de contracter par elles-mêmes et si, avant le
 jugement rendu sur la récusation, elles le requièrent en personne ou par un fondé de pouvoir spécial. Le jugement fait mention expresse de la réquisition des parties.
 Art. 96
-
 1 Si les faits, sur lesquels est fondée la récusation, sont antérieurs à l’instance, les parties doivent la proposer d’entrée de cause et avant de prendre les conclusions.
 2 Si les faits n’ont eu lieu que depuis l’instance, les parties doivent proposer la récusation dès qu’elles en ont acquis la connaissance.
 Art. 97
@@ -811,7 +822,7 @@ demandée. Il ne peut être fait aucun autre acte de procédure.
 2 Si la récusation est dirigée contre le procureur général, la décision est prise par la Cour de cassation. (99)
 3 Si la récusation est dirigée contre un juge du Tribunal des baux et loyers, la décision est prise par une chambre de ce tribunal désignée par le président du Tribunal de première
 instance et composée de juges n’ayant pas connu de la cause.(99)
-4 Les décisions sont rendues à huis clos. Elles ne sont pas susceptibles de recours. (99)
+4 Les décisions sont rendues à huis clos. Elles ne sont pas susceptibles de recours, sauf en matière de droit public. (148)
 Art. 100
 Le juge récusé ne peut être présent à la délibération sur la récusation. Si la récusation est jugée valable, il est tenu de se retirer. Il ne peut, sous quelque prétexte que ce soit, être
 présent en la chambre de délibération pendant qu’on y traite l’affaire qui a donné lieu à la récusation.
@@ -844,8 +855,8 @@ Les expéditions des jugements sont revêtues du sceau du tribunal qui les a ren
 Art. 108 (97)
 1 Chaque année, au plus tard à mi-février, les tribunaux établissent un rapport de leurs activités pour l’année écoulée, comportant l’indication du nombre de leurs opérations et les
 informations utiles à en expliquer la marche.
-2 Les rapports sont soumis à la commission de gestion, qui les complète par ses propres observations et ses remarques et par un rapport sur la marche des services centraux du
-pouvoir judiciaire. Le rapport général est ensuite transmis au Conseil d’Etat.
+2 Les rapports sont remis à la commission de gestion, qui les complète par ses propres observations et ses remarques et par un rapport sur le fonctionnement des services centraux et
+des greffes du pouvoir judiciaire. Le rapport général, constituant le compte rendu de l'activité des tribunaux, est transmis au Conseil d’Etat et au Grand Conseil.(148)
 Art. 109
 1 Le rapport contient notamment, pour les affaires civiles : (97)
 a) le nombre des causes portées sur le rôle du tribunal;
@@ -860,9 +871,7 @@ Art. 110 (97)
 Le rapport des juges de paix contient notamment l’indication :
 a) du nombre et de la nature des actes de juridiction volontaire;
 b) du nombre des conciliations opérées par eux.
-Art. 111 (19)
-Le Conseil d’Etat donne connaissance au Grand Conseil des tableaux et des rapports qui lui ont été adressés par les tribunaux et les juges de paix, en même temps qu’il lui présente le
-compte rendu visé à l’alinéa 2 de l’article 117 de la constitution de la République et canton de Genève, du 24 mai 1847.
+Art. 111 (148)
 
 Titre IV Greffiers
 Art. 112 (57)
@@ -872,7 +881,6 @@ de surveillance des offices des poursuites et des faillites ont chacun leur gref
 2 Les greffiers ont sous leurs ordres et sous leur direction les commis assermentés et les autres employés du greffe.
 Art. 113 (111)
 Art. 114
-
 Avant d’entrer en fonctions, chaque greffier prête devant la commission de gestion le serment suivant : (97)
 « Je jure ou je promets solennellement : (16)
 d’être fidèle à la République et canton de Genève et d’obéir au tribunal auquel je suis attaché;
@@ -941,6 +949,7 @@ Avant d’entrer en fonction, les huissiers prêtent devant le Conseil d’Etat 
 « Je jure ou je promets solennellement :
 d’être fidèle à la République et canton de Genève;
 d’obéir aux tribunaux et d’exécuter scrupuleusement, avec promptitude, sans user de surprise ni de vexation, les ordres qui me seront donnés;
+
 d’observer une stricte impartialité dans l’exécution des mandats qui me seront confiés;
 de me conformer exactement aux lois et aux règlements dans l’exercice de mes fonctions. »
 Art. 147 (25) Attributions
@@ -950,7 +959,6 @@ retirée, par les intéressés ou leurs ayants droit, que 3 ans après que l’a
 3 Les huissiers sont en outre chargés de tous les actes que la loi leur confie, en particulier des ventes aux enchères volontaires ou par autorité de justice.
 4 Ils peuvent être appelés à suppléer les huissiers du Parquet ou ceux de l’office des poursuites et de l’office des faillites.
 Art. 148 (25) Obligation de procéder personnellement
-
 1 Les huissiers judiciaires sont tenus de procéder personnellement aux divers actes de leur ministère.
 Exceptions
 
@@ -1021,6 +1029,7 @@ susceptibles de constituer une infraction pénale.(134)
 a) être âgé de trente ans au moins;
 b) être au bénéfice d’un diplôme universitaire ou d’une formation jugée adéquate;
 c) disposer d’une bonne expérience professionnelle;
+
 d) avoir des connaissances suffisantes en droit pénal et en procédure pénale;
 e) disposer de qualifications et d’aptitudes particulières en matière de médiation;
 f) n’être l’objet d’aucune inscription au casier judiciaire pour une infraction intentionnelle portant atteinte à la probité et à l’honneur.
@@ -1031,7 +1040,6 @@ Art. 158 (113) Serment
 Avant d’entrer en fonction, le médiateur pénal prête devant le Conseil d’Etat le serment suivant :
 « Je jure ou je promets solennellement :
 d’exercer ma mission dans le respect des lois, avec honneur, compétence et humanité,
-
 de sauvegarder l’indépendance inhérente à ma mission,
 de n’exercer aucune pression sur les personnes en litige afin d’obtenir leur adhésion à une entente qui ne serait pas librement négociée,
 de veiller à ce que les personnes en litige concluent une entente libre et réfléchie,
@@ -1106,6 +1114,7 @@ c) une éventuelle sanction disciplinaire.
 5 Si nécessaire, elle entend le médiateur ou un membre du comité de l'institution de médiation.
 6 La récusation des membres de la commission est régie par les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, relatives à la récusation des membres
 des autorités administratives.
+
 7 La commission s'organise elle-même, sous réserve des dispositions du règlement visé à l'article 161K.
 Art. 161H(128) Sanctions disciplinaires
 1 En cas de manquement aux dispositions du présent titre ou aux règles de déontologie qui leur sont applicables, les médiateurs peuvent faire l'objet d'une sanction disciplinaire
@@ -1116,7 +1125,6 @@ b) le blâme;
 c) l'amende jusqu'à 10 000 F;
 d) la radiation provisoire pour un an au plus;
 e) la radiation définitive.
-
 Art. 161I(128) Radiation
 Outre les radiations disciplinaires prévues par l'article 161H, alinéa 2, lettres d ou e, sont également radiés du tableau les médiateurs et les institutions de médiation qui ne remplissent
 plus les condition requises par les articles 156, 158 à 160, 161A et 161C à 161E.
@@ -1744,13 +1752,18 @@ a. : 2/1, 2/2, 2/3
 24.06.2008
 01.01.2009
 
+09.10.2008
+23.01.2009
+26.06.2009
+
+13.12.2008
+31.03.2009
+01.11.2009
+
 n.t. : 14/1, 56B/2, 56B/3, 56F, 56G (note), 56G/1, 85/1b, 85/2, 89/a, 90/a;
 a. : 56B/4, 149D/4
 146. n.t. : 56D
 147. n. : 65A
-
-09.10.2008
-23.01.2009
-
-13.12.2008
-31.03.2009
+148. n. : 75E, 75F, 75G;
+n.t. : 56B/3, titre III de la 2e partie, 75A, 75B, 75D, 99/4, 108/2;
+a. : 111
