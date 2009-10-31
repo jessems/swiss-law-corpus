@@ -4,8 +4,8 @@ sr: "641.711.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/521"
 title: "Verordnung vom 22. Juni 2005 über die Anrechnung der im Ausland erzielten Emissionsverminderungen (CO<sub>2</sub>-Anrechnungsverordnung)"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/521/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-521-20070701-de-pdf-a.pdf"
+version: "2009-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/521/20091101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-521-20091101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ erzielten Emissionsverminderungen
 641.711.1
 
 (CO2-Anrechnungsverordnung)
-vom 22. Juni 2005 (Stand am 1. Juli 2007)
+vom 22. Juni 2005 (Stand am 1. November 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 7 und 15 Absatz 1 des CO2-Gesetzes
@@ -106,19 +106,22 @@ Umfang der anrechenbaren Emissionsverminderung
 1 Bei der Emissionsberechnung nach dem Gesetz dürfen im Ausland erzielte Emis-
 
 sionsverminderungen gesamthaft im Durchschnitt der Jahre 2008–2012 bis im
-Umfang von höchstens 1,6 Mio. tCO2eq pro Jahr auf das Reduktionsziel angerechnet werden.
+Umfang von höchstens 2,0 Mio. tCO2eq pro Jahr auf das Reduktionsziel angerechnet werden.4
 2 Unternehmen,
 
 die sich nach Artikel 9 des Gesetzes gegenüber dem Bund zur
 Emissionsbegrenzung verpflichten, dürfen höchstens 8 Prozent ihres Begrenzungsziels (CO2-Frachtziel) mit im Ausland erzielten Emissionsverminderungen erfüllen.
-Für Unternehmen nach Artikel 9 der CO2-Verordnung vom 8. Juni 20074 beträgt
-dieser Anteil höchstens 30 Prozent.5
+Für Unternehmen nach Artikel 9 der CO2-Verordnung vom 8. Juni 20075 beträgt
+dieser Anteil höchstens 30 Prozent.6
 
 4
 5
+6
 
 2
 
+Fassung gemäss Ziff. I der V vom 26. Aug. 2009, in Kraft seit 1. Nov. 2009
+(AS 2009 4781).
 SR 641.712
 Fassung des letzten Satzes gemäss Art. 33 der CO2-Verordnung vom 8. Juni 2007
 (SR 641.712).
