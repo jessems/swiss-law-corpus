@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20091001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20091001-it-pdf-a.pdf"
+version: "2009-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20091101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20091101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 1° ottobre 2009)
+del 27 gennaio 2005 (Stato 1° novembre 2009)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -148,19 +148,13 @@ MMP
 VMP
 BUT
 
-194.25
+187.95
 291.80
 607.30
 
-4
-5
-6
-
-2
-
-226.30
-409.45
-866.65
+209.30
+365.60
+822.55
 
 (d )
 
@@ -181,30 +175,37 @@ la Svizzera e gli altri
 Paesi + aiuto interno
 (fr./100 kg)
 
-194.25
+187.95
 291.80
 607.30
 
-226.30
-409.45
-866.65
+209.30
+365.60
+822.55
 
 0.00
 0.00
 0.00
 
-Aggiornato dal n. I dell’O del DFF del 26 feb. 2009 (RU 2009 861), del 29 set. 2009
-(RU 2009 5177) e del 14 ott. 2009, in vigore dal 1° ott. 2009 (RU 2009 5199).
+3. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è inferiore a 1,04 si applicano le aliquote qui appresso:
+
+4
+5
+6
+
+2
+
+Aggiornato dai n. I delle O del DFF del 26 feb. 2009 (RU 2009 861), del 14 ott. 2009
+(RU 2009 5199) e del 5 nov. 2009, in vigore dal 1° nov. 2009 (RU 2009 5693).
 RS 632.10, all.
-Le differenze di prezzo tra la Svizzera e l’UE corrispondono alle differenze di prezzo
-per il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2 del
+Le differenze di prezzo tra la Svizzera e l’UE corrispondono alle differenze di prezzo per
+il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2 del
 22 lug. 1972 riguardante taluni prodotti agricoli trasformati (RS 0.632.401.2).
 
 Contributi all’esportazione dei prodotti agricoli di base
 
 632.111.723.1
 
-3. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è inferiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
 
 Aliquota materie grasse del latte UE =
@@ -233,11 +234,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-581.90
+599.80
 
 =
 
-562.00
+543.40
 
 Altre esportazioni7
 
@@ -268,11 +269,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-947.90
+825.80
 
 =
 
-652.00
+603.50
 
 4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
@@ -336,11 +337,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-1050.20
+997.90
 
 =
 
-545.60
+424.60
 
 Fatto salvo l’art. 2 cpv. 2.
 Fatto salvo l’art. 2 cpv. 2.
@@ -460,28 +461,28 @@ verso altri Paesi
 82.95a
 156.73
 43.23
-62.05
-62.05
-62.05
-62.05
-62.05
-62.05
-62.05
-62.05
+67.00
+67.00
+67.00
+67.00
+67.00
+67.00
+67.00
+67.00
 28.80
-6.06c
-6.03c
+2.02c
+2.01c
 14.65c, d
 18.89c
 0.00
-5.50c
+4.51c
 61.61c
-6.77c
-15.51c
-7.48c
+5.56c
+12.65c
+7.15c
 61.61c
 53.55c
-15.51c
+12.65c
 18.89c
 
 632.111.723.1
@@ -531,12 +532,12 @@ verso altri Paesi
 
 53.55c
 0.00
-6.06c
+2.02c
 0.00
-6.77c
+5.56c
 18.89c
 53.55c
-2.31c
+0.00
 0.00
 11.00c
 11.00c
@@ -554,9 +555,9 @@ d
 
 Per la fabbricazione di prodotti della voce di tariffa 2103.9000 1.05
 L’aliquota dei contributi all’esportazione corrisponde alla
-differenza di prezzi Svizzera – UE per farina di grano tenero
-giusta il Prot. n. 2 del 22 lug. 1972 riguardante taluni prodotti
-agricoli trasformati (RS 0.632.401.2).
+differenza di prezzo tra la Svizzera e l’UE per la farina di grano
+tenero giusta il Prot. n. 2 del 22 lug. 1972 riguardante taluni
+prodotti agricoli trasformati (RS 0.632.401.2).
 Per le merci importate a un’aliquota di dazio ridotta fa stato
 tale aliquota.
 Allo stato di sciroppo
