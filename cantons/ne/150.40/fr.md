@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "150.40"
 title: "Loi sur le guichet sécurisé unique"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/55365/fr"
+version: "2009-11-01"
+source: "https://www.lexfind.ch/tolv/55367/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10423"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ septembre
 
 Loi
 sur le guichet sécurisé unique (LGSU)
+
+Etat au
+er
+1 novembre 2009
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 11 août 2004,
@@ -54,6 +58,7 @@ h) les groupements d'autorités.
 
 Le Conseil d'Etat peut autoriser l'ouverture du GSU à d'autres entités que
 celles mentionnées à l'alinéa 2.
+
 Définitions
 
 Art. 3 On entend par:
@@ -61,7 +66,9 @@ a) guichet sécurisé unique, l'infrastructure sécurisée de communication entr
 les autorités cantonales et communales et les utilisateurs pour toutes les
 prestations s'appuyant sur les technologies de l'information et de la
 communication;
-FO 2004 No 80
+o
+
+FO 2004 N 80
 
 1
 
@@ -129,29 +136,30 @@ c) tient à jour le registre des utilisateurs du GSU;
 d) tient à jour et contrôle le registre des procurations du GSU;
 e) coordonne les relations entre la Confédération, les cantons et les autorités
 cantonales et communales en matière de gouvernement électronique.
-Département
-compétent
 
 2
 
-Art. 6 Le département compétent:
-
 150.40
+Département
+compétent
+
+Art. 6 Le département compétent:
 a) définit les conditions-cadres d’adhésion au GSU par les autorités
 cantonales et communales;
 b) règle les conditions d’accès et d’utilisation du GSU par les utilisateurs;
 c) définit les normes de sécurité du GSU;
 d) contrôle l’exploitant du GSU.
-Exploitant du GSU
 
-Art. 7 L'exploitant du GSU:
+Exploitant du GSU Art. 7
+
+L'exploitant du GSU:
+
 a) gère l'infrastructure technique du GSU;
 b) propose au département l’adaptation des normes de sécurité du GSU en
 fonction des évolutions technologiques;
 c) assure la surveillance du GSU;
 d) met en place, en étroite collaboration avec les partenaires, les prestations
 du GSU.
-
 Commission du
 GSU
 
@@ -170,12 +178,32 @@ président;
 Elle se prononce sur toutes les questions importantes ressortissant au GSU, à
 savoir:
 a) propose au Conseil d'Etat les choix stratégiques du GSU;
+
 b) se détermine sur les prestations du GSU avant toute mise en exploitation;
 c) se détermine sur les investissements et leurs conséquences sur les coûts
 d’exploitation;
 d) favorise le développement du GSU auprès des partenaires, de l'exploitant
 et des utilisateurs.
+Groupe d’usagers
 
+Art. 8a1) La commission du GSU constitue, à titre consultatif, un groupe
+d’usagers, constitué de quinze membres au maximum, présidé par le
+chancelier ou la chancelière et composé de représentants de la société civile,
+du service informatique de l'entité neuchâteloise, du Centre électronique de
+gestion, de l'Association des communes neuchâteloises et de l'office
+d'organisation pour contribuer à:
+a) la définition des besoins et des attentes des utilisateurs du Guichet unique;
+b) l’évaluation des prestations délivrées sur le Guichet unique et leur
+adéquation avec ces besoins;
+c) l’élaboration et l’appréciation d’enquêtes de satisfaction.
+
+1)
+
+Introduit par L du 2 septembre 2009 (FO 2009 N° 36 )
+
+3
+
+150.40
 CHAPITRE 3
 Guichet sécurisé unique
 Architecture
@@ -197,14 +225,12 @@ Art. 10
 
 Chaque utilisateur reçoit des droits d'accès personnels et secrets.
 
-3
-
-150.40
 2
 
 Pour identifier l'utilisateur, l'exploitant a l'autorisation d'utiliser les données
 existantes dans les bases de données cantonales relatives aux personnes et
 aux entreprises.
+
 3
 
 Les droits d'accès au GSU sont construits sur deux types d'informations:
@@ -245,20 +271,27 @@ des transactions.
 
 Le Conseil d’Etat règle la procédure de destruction des historiques
 temporaires des transactions.
+
 4
 
 Aucun historique temporaire des transactions ne sera établi lors de l'utilisation
 du GSU pour le vote électronique.
+
 Sécurité
 1. Concept
+
+4
 
 Art. 13 1Le concept de sécurité du GSU détermine les règles relatives à
 l'infrastructure sécurisée, aux personnes autorisées, à l'intervention et à
 l'environnement.
+
+150.40
 2
 
 Il fait régulièrement l'objet d'un audit dont les modalités sont définies par le
 Conseil d'Etat.
+
 2. Infrastructure
 sécurisée
 
@@ -281,10 +314,6 @@ a) être surveillée par des systèmes ad hoc;
 b) posséder un système d'authentification forte d'accès aux serveurs du GSU
 par les personnes autorisées;
 c) être mise à niveau régulièrement.
-
-4
-
-150.40
 3. Personnes
 autorisées
 
@@ -316,20 +345,10 @@ Le Conseil d'Etat fixe les conditions d'intervention sur ces serveurs.
 
 5. Environnement
 
-Art. 17 1L'infrastructure
+Art. 17 1L'infrastructure sécurisée est située dans
 approprié.
 
-sécurisée
-
-est
-
-située
-
-dans
-
-un
-
-environnement
+un environnement
 
 2
 
@@ -345,16 +364,22 @@ Neuchâtel.
 
 Le contrat d'utilisation détermine les rôles spécifiques auxquels chaque
 utilisateur peut prétendre.
+
 3
 
 Les droits de chaque utilisateur sont déterminés par son statut et les pouvoirs
 de représentation dont il dispose.
+
+5
+
+150.40
 Délivrance des
 contrats
 
-Art. 19 1Les signatures des utilisateurs sur les contrats doivent être légalisées
-ou apposées par ceux-ci devant des personnes de la chancellerie d'Etat ou
-des administrations communales habilitées à cet effet.
+Art. 192) 1Les signatures des utilisateurs sur les contrats doivent être
+légalisées ou apposées par ceux-ci devant des personnes de la chancellerie
+d’Etat ou autorisées par elle ou des administrations communales habilitées à
+cet effet.
 2
 
 Les contrats sont transmis à la chancellerie d'Etat pour y être traités.
@@ -378,9 +403,6 @@ Art. 20
 
 Les prestations du GSU sont celles qui notamment permettent:
 
-5
-
-150.40
 a) d'offrir aux utilisateurs un accès simplifié aux services des autorités
 cantonales et communales;
 b) de faciliter, pour les utilisateurs, la gestion des procédures administratives;
@@ -405,6 +427,7 @@ informations relatives aux personnes qu'ils représentent.
 
 Ils doivent justifier de leur pouvoir de représentation légale auprès de la
 chancellerie d'Etat.
+
 Mandataire
 
 Art. 22 1Toute personne peut se faire représenter par un mandataire, sauf
@@ -423,14 +446,23 @@ fournir à la chancellerie d'Etat une procuration dont la signature est légalis
 La révocation d'une procuration permettant l'accès sans restriction à tout ou
 partie des prestations offertes par le GSU intervient par une demande écrite à
 la chancellerie d'Etat.
+
 5
 
 Le registre des procurations peut être consulté en tout temps par les
 partenaires du GSU.
+
 6
 
 Au surplus, le Conseil d'Etat règle les modalités d'utilisation des procurations.
 
+2)
+
+6
+
+Teneur selon L du 2 septembre 2009 (FO 2009 N° 36)
+
+150.40
 CHAPITRE 7
 Protection des données
 Traitement de
@@ -446,23 +478,21 @@ proportionnalité et bonne foi, d’exactitude ainsi que de sécurité.
 Le maître du fichier de données personnelles traitées dans le cadre du GSU
 demeure responsable de la protection des données; il doit être reconnaissable
 pour les utilisateurs du GSU.
+
 Droits des
 personnes
 concernées
-
-6
 
 Art. 24 1Les personnes dont les données personnelles sont traitées dans le
 cadre du GSU disposent des droits garantis par la législation cantonale en
 matière de protection des données, notamment le droit d’accès, de rectification
 et de destruction.
-
-150.40
 2
 
 Lorsque des données personnelles sont demandées à l'utilisateur, le but du
 traitement ainsi que le caractère obligatoire ou facultatif de sa réponse doivent
 lui être indiqués.
+
 Obligation de
 l'exploitant
 
@@ -489,6 +519,7 @@ accéder ou de les utiliser.
 Les renseignements sont fournis d'après les registres des partenaires, sans
 garantie, et leur inexactitude éventuelle n'entraîne aucune responsabilité de la
 part de l'Etat.
+
 Responsabilité des Art. 27 Les partenaires sont seuls responsables des données fournies sur le
 partenaires
 GSU et des dommages qu'ils pourraient créer aux utilisateurs.
@@ -511,6 +542,9 @@ L'utilisateur est seul responsable de son système informatique.
 Il supporte également tous les risques résultant de l'utilisation par un tiers de
 ses droits d'accès.
 
+7
+
+150.40
 CHAPITRE 9
 Recours
 Recours
@@ -524,15 +558,8 @@ département, celles du département auprès du Tribunal administratif.
 3
 
 La procédure de recours est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19791).
+administratives (LPJA), du 27 juin 19793).
 
-1)
-
-RSN 152.130
-
-7
-
-150.40
 CHAPITRE 10
 Emoluments
 Emoluments
@@ -564,4 +591,8 @@ Loi approuvée par la Chancellerie fédérale le 3 décembre 2004.
 Loi promulguée par le Conseil d'Etat le 22 décembre 2004.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2005.
 
+3)
+
 8
+
+RSN 152.130
