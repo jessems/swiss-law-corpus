@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.421"
 title: "Organisationsreglement der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/123925/de"
+version: "2009-11-01"
+source: "https://www.lexfind.ch/tolv/123931/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22282"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ versitätsleitung auf:4
 3. Erteilung und Entzug der venia legendi,
 4. Verleihung des Professorentitels an Privatdozentinnen und -dozenten,
 
-1. 10. 07 - 58
+1. 1. 10 - 67
 
 1
 
@@ -64,8 +64,7 @@ Lehrbereiches,
 nach Massgabe der Prüfungs- und Promotionsordnungen,
 5. Ausstellung besonderer Prüfungsausweise, insbesondere für die
 Nachdiplom- und Weiterbildungsstudien,
-6. Verleihung von Auszeichnungen und Preisen unter Vorbehalt
-universitärer Regelungen,
+6. Verleihung von Auszeichnungen und Preisen unter Vorbehalt universitärer Regelungen,
 7. Bewilligung von Gastprofessuren,
 8. Genehmigung von Richtlinien und Reglementen,
 9. Ausrichtung der Lehre,
@@ -87,7 +86,6 @@ zuhanden der Fakultätsversammlung in folgenden Bereichen:4
 1. Schaffung, Umwandlung, Aufhebung und Umbenennung von Lehrstühlen, Instituten und weiteren Organisationseinheiten,
 2. Entlassung von Professorinnen und Professoren,
 3. Erlass von Richtlinien und Reglementen.
-
 2
 
 Wirtschaftswissenschaftliche Fakultät, Organisationsreglement
@@ -127,12 +125,12 @@ Prodekaninnen und Prodekane vertreten lassen.
 3 Der Fakultätsvorstand beantragt bei der Universitätsleitung die
 Zusammensetzung der Berufungskommissionen.3
 4 Er ist in dringenden Fällen im Einverständnis mit der Universitätsleitung zuständig für die Einleitung von Direktberufungsverfahren.3
-§ 6. 1 Die Dekanin oder der Dekan wird durch die Fakultäts- Wahl, Amtsversammlung auf eine Amtsdauer von zwei Jahren gewählt. Eine ein- dauer und
+§ 6.5 1 Die Dekanin oder der Dekan wird durch die Fakultäts- Wahl, Amtsversammlung auf eine Amtsdauer von zwei Jahren gewählt. Wieder- dauer und
 Amtsantritt
-malige Wiederwahl ist zulässig.
-des Fakultätsvorstandes
+wahl ist zulässig.
+des Fakultätsvorstands
 
-1. 10. 07 - 58
+1. 1. 10 - 67
 
 3
 
@@ -140,9 +138,8 @@ des Fakultätsvorstandes
 
 Wirtschaftswissenschaftliche Fakultät, Organisationsreglement
 
-2 Die Prodekaninnen und Prodekane werden unter Berücksichtigung einer angemessenen Vertretung der verschiedenen Fachrichtungen auf Antrag der Dekanin oder des Dekans durch die Fakultätsversammlung auf eine Amtszeit von zwei Jahren gewählt. Eine
-zweimalige Wiederwahl ist zulässig. Jedes stimmberechtigte Mitglied
-der Fakultät ist vorschlagsberechtigt.
+2 Die Prodekaninnen und Prodekane werden unter Berücksichtigung einer angemessenen Vertretung der verschiedenen Fachrichtungen auf Antrag der Dekanin oder des Dekans durch die Fakultätsversammlung auf eine Amtszeit von zwei Jahren gewählt. Wiederwahl
+ist zulässig. Jedes stimmberechtigte Mitglied der Fakultät ist vorschlagsberechtigt.
 3 Die Dekanin oder der Dekan sowie die Prodekaninnen und Prodekane treten das Amt jeweils am 1. August an.4
 
 Ablösung der
@@ -196,8 +193,7 @@ einer Vertreterin oder einem Vertreter der nicht durch die Prodekaninnen und Pro
 oder einem Delegierten der Privatdozentinnen und -dozenten, der
 Assistierenden und der Studierenden.
 § 12.4 1 Zuhanden der Fakultätsversammlung obliegt dem Fakul- Zuständigkeiten
-tätsausschuss die Vorbereitung und Antragstellung in folgenden
-Bereichen:
+tätsausschuss die Vorbereitung und Antragstellung in folgenden Bereichen:
 1. Erteilung der Diplome,
 2. Promotionen,
 3. Verleihung von Auszeichnungen und Preisen,
@@ -208,22 +204,21 @@ Bereichen:
 1. Lehrangebote (Stundenpläne) und Lehraufträge,
 2. Validierung von Teil- und Gesamtprüfungen,
 3. Stellungnahme zu Rekursen,
-4. Wahl der Delegierten der Fakultät in gesamtuniversitäre und
-ausseruniversitäre Gremien,
+4. Wahl der Delegierten der Fakultät in gesamtuniversitäre und ausseruniversitäre Gremien,
 5. Stellungnahme zuhanden der Universitätsleitung in Bezug auf die
 Anträge der Berufungs- und Beförderungskommissionen an die
 Universitätsleitung.
 3 Die Fakultätsversammlung kann dem Fakultätsausschuss weitere
 Aufgaben übertragen.
-§ 13.4 Die Vertreterinnen oder Vertreter der Studienrichtungen Wahl, Amtswerden durch die Fakultätsversammlung auf eine Amtsdauer von zwei dauer und
+§ 13.5 Die Vertreterinnen oder Vertreter der Studienrichtungen Wahl, Amtswerden durch die Fakultätsversammlung auf eine Amtsdauer von zwei dauer und
 der
-Jahren gewählt. Eine einmalige Wiederwahl ist zulässig. Der Amts- Amtsantritt
+Jahren gewählt. Wiederwahl ist zulässig. Der Amtsantritt ist jeweils der Amtsantritt
 Vertreterinnen
-antritt ist jeweils der 1. August.
+1. August.
 und Vertreter
 der Studienrichtungen
 
-1. 10. 07 - 58
+1. 1. 10 - 67
 
 5
 
@@ -310,7 +305,7 @@ tätsversammlung und im Fakultätsausschuss sind der Dekanin oder
 dem Dekan und in den Lehrbereichsversammlungen der Vorsteherin
 oder dem Vorsteher bis spätestens vierzehn Tage vor Sitzungsbeginn
 schriftlich einzureichen.
-1. 10. 07 - 58
+1. 1. 10 - 67
 
 7
 
@@ -351,8 +346,8 @@ und der Privatdozentinnen und -dozenten mit, bei der Beschlussfassung nur dann, 
 3 Die Vorsitzende oder der Vorsitzende stimmt mit, bei Stimmengleichheit zählt ihre oder seine Stimme doppelt.
 4 Abstimmungen erfolgen durch Handerheben, wenn nicht ein
 Drittel der anwesenden Mitglieder eine geheime Abstimmung verlangt.
-5 Abstimmungen über die Vorschläge von Berufungskommissionen, über Anträge zu Beförderungen, zu Habilitationen sowie zu
-Ehrenpromotionen erfolgen geheim.
+5 Abstimmungen über die Vorschläge von Berufungskommissionen,
+über Anträge zu Beförderungen, zu Habilitationen sowie zu Ehrenpromotionen erfolgen geheim.
 
 8
 
@@ -385,16 +380,15 @@ Professoren,
 3. individuelle Leistungen beim Doktorat und bei Prüfungen,
 4. Stellungnahmen und Abstimmungsverhalten anderer Mitglieder,
 5. Geschäfte, die von der Dekanin oder vom Dekan oder von dem in
-der Sache zuständigen Fakultätsgremium der Schweigepflicht
-unterstellt werden.
+der Sache zuständigen Fakultätsgremium der Schweigepflicht unterstellt werden.
 2 Eine namentliche Nennung ist überdies auch im Zusammenhang
 mit anderen Geschäften zu unterlassen, wenn sie geeignet wäre, das
 Ansehen der Betroffenen herabzusetzen.
 3 Die Bindung an die Schweigepflicht besteht auch nach dem Ausscheiden aus dem Amt.
-§ 28. 1 Die Dekanin oder der Dekan darf, wo es geboten Informationserscheint, die Mitglieder der Fakultätsversammlung und Dritte über recht
-Geschäfte informieren, die der Schweigepflicht nach § 27 unterliegen.
+§ 28. 1 Die Dekanin oder der Dekan darf, wo es geboten erscheint, Informationsdie Mitglieder der Fakultätsversammlung und Dritte über Geschäfte recht
+informieren, die der Schweigepflicht nach § 27 unterliegen.
 
-1. 10. 07 - 58
+1. 1. 10 - 67
 
 9
 
@@ -427,6 +421,8 @@ In Kraft seit 26. Januar 2000.
 323). In Kraft seit 1. September 2007 (OS 62, 326).
 4 Fassung gemäss B der Fakultätsversammlung vom 20. Februar 2006 (OS 62,
 323). In Kraft seit 1. September 2007 (OS 62, 326).
+5 Fassung gemäss B der Fakultätsversammlung vom 10. Dezember 2008 (OS 64,
+628). In Kraft seit 1. November 2009.
 2
 
 10
@@ -471,6 +467,6 @@ Sozial- und Wirtschaftsgeschichte
 and Sustainability (CCRS)
 – weitere
 
-1. 10. 07 - 58
+1. 1. 10 - 67
 
 11
