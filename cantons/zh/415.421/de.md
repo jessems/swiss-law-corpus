@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.421"
 title: "Organisationsreglement der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2007-09-01"
-source: "https://zh.odat.ch/cc/415.421-058.html"
+version: "2009-11-01"
+source: "https://zh.odat.ch/cc/415.421-067.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22282"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -110,11 +110,11 @@ Die Wirtschaftswissenschaftliche Fakultät gliedert sich in Fachrichtungen und L
 
 <sup>4</sup> Er ist in dringenden Fällen im Einverständnis mit der Universitätsleitung zuständig für die Einleitung von Direktberufungsverfahren.[^3]
 
-###### § 6 Wahl, Amtsdauer und Amtsantritt des Fakultätsvorstandes
+###### § 6[^4] Wahl, Amtsdauer und Amtsantritt des Fakultätsvorstands
 
-<sup>1</sup> Die Dekanin oder der Dekan wird durch die Fakultätsversammlung auf eine Amtsdauer von zwei Jahren gewählt. Eine einmalige Wiederwahl ist zulässig.
+<sup>1</sup> Die Dekanin oder der Dekan wird durch die Fakultätsversammlung auf eine Amtsdauer von zwei Jahren gewählt. Wiederwahl ist zulässig.
 
-<sup>2</sup> Die Prodekaninnen und Prodekane werden unter Berücksichtigung einer angemessenen Vertretung der verschiedenen Fachrichtungen auf Antrag der Dekanin oder des Dekans durch die Fakultätsversammlung auf eine Amtszeit von zwei Jahren gewählt. Eine zweimalige Wiederwahl ist zulässig. Jedes stimmberechtigte Mitglied der Fakultät ist vorschlagsberechtigt.
+<sup>2</sup> Die Prodekaninnen und Prodekane werden unter Berücksichtigung einer angemessenen Vertretung der verschiedenen Fachrichtungen auf Antrag der Dekanin oder des Dekans durch die Fakultätsversammlung auf eine Amtszeit von zwei Jahren gewählt. Wiederwahl ist zulässig. Jedes stimmberechtigte Mitglied der Fakultät ist vorschlagsberechtigt.
 
 <sup>3</sup> Die Dekanin oder der Dekan sowie die Prodekaninnen und Prodekane treten das Amt jeweils am 1. August an.[^2]
 
@@ -171,9 +171,9 @@ Der Fakultätsausschuss setzt sich zusammen aus der Dekanin oder dem Dekan, den 
 
 <sup>3</sup> Die Fakultätsversammlung kann dem Fakultätsausschuss weitere Aufgaben übertragen.
 
-###### § 13[^2] Wahl, Amtsdauer und Amtsantritt der Vertreterinnen und Vertreter der Studienrichtungen
+###### § 13[^4] Wahl, Amtsdauer und Amtsantritt der Vertreterinnen und Vertreter der Studienrichtungen
 
-Die Vertreterinnen oder Vertreter der Studienrichtungen werden durch die Fakultätsversammlung auf eine Amtsdauer von zwei Jahren gewählt. Eine einmalige Wiederwahl ist zulässig. Der Amtsantritt ist jeweils der 1. August.
+Die Vertreterinnen oder Vertreter der Studienrichtungen werden durch die Fakultätsversammlung auf eine Amtsdauer von zwei Jahren gewählt. Wiederwahl ist zulässig. Der Amtsantritt ist jeweils der 1. August.
 
 ## 5. Abschnitt: Lehrbereiche (Abteilungen)
 
@@ -317,7 +317,7 @@ Das Dekanat bewahrt die Sitzungsakten der Fakultätsgremien, die Dossiers über 
 
 ###### § 30 Inkrafttreten
 
-Dieses Reglement tritt am Tag nach der Genehmigung durch die Erweiterte Universitätsleitung in Kraft[^4].
+Dieses Reglement tritt am Tag nach der Genehmigung durch die Erweiterte Universitätsleitung in Kraft[^5].
 
 # Anhang zum Organisationsreglement der Wirtschaftswissenschaftlichen Fakultät[^2]
 
@@ -329,4 +329,5 @@ Dieses Reglement tritt am Tag nach der Genehmigung durch die Erweiterte Universi
 [^1]: OS 56, 257.
 [^2]: Fassung gemäss B der Fakultätsversammlung vom 20. Februar 2006 (OS 62, 323). In Kraft seit 1. September 2007 (OS 62, 326).
 [^3]: Eingefügt durch B der Fakultätsversammlung vom 20. Februar 2006 (OS 62, 323). In Kraft seit 1. September 2007 (OS 62, 326).
-[^4]: In Kraft seit 26. Januar 2000.
+[^4]: Fassung gemäss B der Fakultätsversammlung vom 10. Dezember 2008 (OS 64, 628). In Kraft seit 1. November 2009.
+[^5]: In Kraft seit 26. Januar 2000.
