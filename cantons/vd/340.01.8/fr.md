@@ -1,382 +1,233 @@
 ---
 jurisdiction: "VD"
 number: "340.01.8"
-title: "RÈGLEMENT sur le patronage"
+title: "RÈGLEMENT sur les tâches et compétences de l'autorité de probation"
 lang: "fr"
-version: "1993-11-26"
-source: "https://www.lexfind.ch/tolv/91557/fr"
+version: "2009-11-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/30014da3-9201-44fd-92c8-dc2d7b5a4423/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18386"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 14.01.1981, entrée en vigueur le 14.01.1981 - Etat au 01.04.2004 (en vigueur)
-
 RÈGLEMENT
-sur le patronage
-(RPatr)
 
-340.01.8
+sur les tâches et compétences de l'autorité de probation
 
-du 14 janvier 1981
+(RProb)
+
+du 28 octobre 2009
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu les articles 47 et 379 du Code pénal (CP) A
-vu les articles 50 à 52 de la loi du 18 septembre 1973 sur l'exécution des condamnations pénales et de la détention
-préventive (LEP) B
-vu le préavis du Département de la justice, de la police et des affaires militaires C
+vu le Code pénal suisse du 21 décembre 1937 (CP)
+
+vu la loi du 4 juillet 2006 sur l'exécution des condamnations pénales (LEP)[^1]
+
+vu la loi du 7 novembre 2006 sur l'exécution de la détention avant jugement (LEDJ)[^2]
+
+vu la loi du 31 octobre 2006 sur la juridiction pénale des mineurs (LJPM)[^3]
+
+vu la loi du 2 décembre 2003 sur l'action sociale vaudoise (LASV)[^4]
+
+vu le préavis du Département de l'intérieur
+
 arrête
 
-Art. 1
-1
-
-Le patronage ordonné par l'autorité judiciaire ou administrative ou par l'autorité de grâce est confié à la Société vaudoise
-de patronage A.
-Art. 2
-1
-
-Le patronage s'exerce en faveur:
-a. des détenus et internés libérés conditionnellement, soumis au patronage par décision de l'autorité compétente en
-matière de libération conditionnelle;
-b. des condamnés avec sursis, lorsque le patronage est une condition du sursis;
-c. des condamnés graciés conditionnellement, lorsque le patronage est une condition de la grâce conditionnelle.
-
-2
+# Chapitre I Dispositions générales
 
-Le patronage peut aussi s'exercer, sur demande de l'intéressé, en faveur:
-a. de détenus et internés libérés conditionnellement auxquels l'obligation de se soumettre au patronage n'a pas été
-imposée par l'autorité compétente;
-b. de détenus et internés libérés définitivement;
-c. de condamnés avec sursis auxquels le juge n'a pas imposé, comme condition du sursis, l'obligation de se
-soumettre au patronage;
-d. de condamnés graciés auxquels l'autorité de grâce n'a pas imposé, comme condition de celle-ci, la soumission
-au patronage;
-e. de prévenus qui ne sont pas incarcérés.
+###### Art. 1 Assistance de probation
 
-Art. 3
-1
+<sup>1</sup> L'assistance de probation ordonnée par l'autorité judiciaire, administrative ou par l'autorité de grâce est confiée à la Fondation vaudoise de probation (ci-après : la FVP).
 
-Le patronage s'exerce sous la surveillance du Département de la justice, de la police et des affaires militaires A(ci-après :
-"le département"), par les soins du comité de la Société vaudoise de patronage B, conformément à l'article 47 CP C, aux
-dispositions du chapitre VI de la LEP Det aux statuts de la société.
-Art. 4
-1
+<sup>2</sup> Elle apporte aux personnes détenues et condamnées l'aide, les conseils et le suivi nécessaires afin de les préserver de la commission de nouvelles infractions et de faciliter leur insertion sociale.
 
-La Société vaudoise de patronage Aassure le service social des prisons d'arrondissement, de district et de cercle, ainsi que
-des Etablissements de la plaine de l'Orbe.
-Art. 5
-1
+<sup>3</sup> Elle accomplit les autres tâches qui lui sont assignées par des dispositions légales ou réglementaires.
 
-Lorsque le directeur de la Société vaudoise de patronage est désigné par l'autorité compétente en qualité de tuteur de
-détenus, d'internés et de libérés conditionnels (art. 371 CCS) A, il peut confier cette tutelle, sous sa responsabilité, à ses
-collaborateurs.
-2
+<sup>4</sup> Elle agit directement ou en collaboration avec d'autres services spécialisés.
 
-Il est soumis, dans l'exercice de cette charge, à la surveillance des autorités tutélaires.
+###### Art. 2 Bénéficiaires[^5]
 
-Art. 6
-1
+<sup>1</sup> L'assistance de probation s'exerce sur mandat des autorités citées à l'article 1, alinéa 1 en faveur :
 
-Le département peut demander à la Société vaudoise de patronage Ade collaborer avec lui à l'organisation des contrôles et
-traitements psychiatriques ambulatoires ordonnés par l'autorité judiciaire ou l'autorité compétente en matière de libération
-conditionnelle.
-Art. 7
-1
+- a. des personnes condamnées mises au bénéfice d'une assistance de probation par l'autorité judiciaire ou en cas de grâce, par le Grand Conseil ;
+- b. des personnes condamnées libérées conditionnellement sur décision du Juge d'application des peines ;
+- c. des personnes condamnées par le Tribunal des mineurs qui ont atteint leur majorité, libérées conditionnellement et soumises à un mandat d'accompagnement.
 
-Les statuts de la Société vaudoise de patronage Adoivent être approuvés par le Conseil d'Etat.
+<sup>2</sup> Les personnes suivantes peuvent faire appel à la FVP :
 
-340.01.8
+- a. les personnes libérées avant jugement ;
+- b. les personnes condamnées libérées définitivement faisant appel à la FVP ;
+- c. les personnes soumises à une mesure de contrainte sous surveillance électronique libérées avant jugement.
 
-R. patronage
+###### Art. 3 Surveillance[^6]
 
-2
+<sup>1</sup> L'assistance de probation s'exerce sous la surveillance du département en charge du Service pénitentiaire, (ci-après : le département), par les soins du Conseil de Fondation de la FVP.
 
-Le choix du directeur et du personnel de la Société vaudoise de patronage est soumis à l'agrément préalable du
-département.
-Art. 8
-1
+# Chapitre II Organisation
 
-La Société vaudoise de patronage Areçoit un subside annuel de l'Etat.
+###### Art. 4 Statuts[^7]
 
-2
+<sup>1</sup> Les statuts de la FVP ainsi que leurs modifications sont approuvés par le Conseil d'Etat.
 
-Le Conseil d'Etat en fixe le montant et détermine les conditions de son affectation dans le cadre du budget établi
-annuellement par la Société vaudoise de patronage.
-Art. 9 1, 2
-1
+###### Art. 5 Directeur de la FVP[^8]
 
-Font de droit partie du comité de la Société vaudoise de patronage A:
-– le chef du Service pénitentiaire;
-– le chef du Service de prévoyance et d'aide sociales;
-– le directeur des Etablissements de la plaine de l'Orbe;
-– le directeur de la prison du Bois-Mermet;
-– le directeur de la prison de La Tuilière;
-– deux aumôniers des établissements pénitentiaires du Canton de Vaud.
+<sup>1</sup> Le choix du directeur de la FVP est soumis à l'agrément préalable du département.
 
-Art. 10
-1
+###### Art. 6 Conventions[^9]
 
-L'un des contrôleurs des comptes de la Société vaudoise de patronage Aest un contrôleur fiduciaire de l'Etat.
+<sup>1</sup> Les prestations fournies par la FVP ainsi que leur mode de financement sont définis par les conventions la liant au Conseil d'Etat conformément à la législation en vigueur.
 
-Art. 11
-1
+<sup>2</sup> Celles-ci sont rédigées sous la forme écrite.
 
-Les comptes de la Société vaudoise de patronage Aet le rapport des contrôleurs doivent être soumis chaque année au
-département, au moins dix jours avant l'assemblée générale ordinaire de la société et, au plus tard, le 15 juin. Le
-département peut, en tout temps, requérir la production de pièces justificatives et procéder aux opérations de contrôle qu'il
-juge utiles.
-Art. 12
-1
+###### Art. 7 Financement[^10]
 
-Le département saisit le directeur de la Société vaudoise de patronage Ade tous les cas dans lesquels un patronage a été
-ordonné, en lui communiquant tous les renseignements utiles.
-2
+<sup>1</sup> La FVP reçoit des subventions annuelles de l'Etat, conformément aux conventions prévues à l'article 6 du présent règlement et à la législation en vigueur.
 
-Les magistrats judiciaires peuvent faire directement appel au directeur de la Société vaudoise de patronage pour demander
-son intervention immédiate notamment en faveur de condamnés avec sursis soumis au patronage.
-Art. 13
-1
+###### Art. 8 Budget et comptes[^11]
 
-Le comité de la Société vaudoise de patronage Aadresse au département un rapport annuel sur l'activité de la société.
+<sup>1</sup> La FVP remet chaque année aux services partenaires son budget pour l'année suivante.
 
-2
+<sup>2</sup> Les comptes de la FVP doivent être examinés chaque année par un organe de révision certifié au sens de la loi sur les subventions[^12] .
 
-Le directeur du patronage adresse chaque année au département:
-– un rapport sur la conduite des libérés conditionnels soumis au patronage;
-– un rapport sur la conduite des condamnés avec sursis soumis au patronage.
+###### Art. 9 Conseil de fondation[^13]
 
-3
+<sup>1</sup> Font de droit partie du Conseil de la FVP :
 
-Il signale en outre au département tout fait qui pourrait motiver une intervention rapide des pouvoirs publics à l'égard des
-patronnés, notamment un avertissement, une réintégration ou une révocation de sursis.
-4
+- a. un juge cantonal ;
+- b. le chef du Service pénitentiaire ;
+- c. le juge d'instruction cantonal ;
+- d. le procureur général ;
+- e. le premier juge d'application des peines ;
+- f. un président de tribunal ;
+- g. le chef du Service de prévoyance et d'aide sociales ;
+- h. les directeurs des établissements pénitentiaires vaudois.
 
-Il répond aux demandes de renseignements formulées par le département au sujet de la situation ou du comportement d'un
-patronné.
-Art. 14
-1
+<sup>2</sup> Le rôle du Conseil de fondation est précisé par les statuts.
 
-Sous réserve de la dérogation prévue ci-après, le directeur de la Société vaudoise de patronage Aet ses collaborateurs
-doivent observer les lois et règlements qui régissent les établissements de détention dans lesquels ils se rendent.
-2
+###### Art. 10 Surveillance[^14]
 
-Ils reçoivent du département une carte de légitimation.
+<sup>1</sup> La FVP est soumise à la loi sur les subventions.
 
-3
+<sup>2</sup> Elle est assujettie au contrôle de l'Autorité de surveillance des fondations.
 
-Ils peuvent visiter les détenus en préventive hors de la présence du surveillant. Le juge peut apporter des restrictions à
-cette règle.
-4
+# Chapitre III Compétences
 
-Ils ne peuvent visiter les détenus mis au secret qu'avec l'accord préalable écrit du juge (art. 80, al. 2 CPP) B.
+###### Art. 11 Procédure[^15]
 
-Art. 15
-1
+<sup>1</sup> Le président du Tribunal des mineurs saisit la FVP pour les personnes qui ont atteint leur majorité et qui sont soumises à un mandat d'accompagnement.
 
-Le directeur de la Société vaudoise de patronage Apeut être secondé par des personnes qui, avec son agrément, suivent à
-titre bénévole des patronnés placés dans leur entourage.
-2
+<sup>2</sup> L'Office d'exécution des peines saisit la FVP de tous les cas dans lesquels une assistance de probation a été ordonnée, en lui communiquant tous renseignements utiles.
 
-Les bénévoles ne sont pas des membres du personnel ou des collaborateurs de la Société vaudoise de patronage au sens du
-présent règlement. L'article 7, alinéa 2, leur est néanmoins applicable par analogie.
-3
+<sup>3</sup> Le juge peut faire appel à la FVP pour qu'elle agisse en faveur de personnes détenues avant jugement et de personnes condamnées.
 
-Les bénévoles ne peuvent remplir les tâches prévues par l'article 4.
+###### Art. 12 Règles de conduite[^16]
 
-Exécution des peines et des mesures
+<sup>1</sup> Le Juge d'application des peines, l'Office d'exécution des peines ou le magistrat instructeur confient à la FVP l'organisation du contrôle des règles de conduite.
 
-340.01.8
+<sup>2</sup> La FVP met en œuvre les moyens nécessaires au contrôle des règles de conduite imposées aux personnes prises en charge.
 
-4
+###### Art. 13 Transferts de mandats[^17]
 
-L'autorisation du juge est nécessaire pour qu'un bénévole puisse suivre une personne détenue préventivement. Le juge
-peut en tout temps retirer cette autorisation.
-Art. 16
-1
+<sup>1</sup> Lorsqu'une personne condamnée est domiciliée dans un autre canton, la FVP peut transférer le mandat à l'autorité de probation de ce canton.
 
-Les préfets, les municipalités, les ecclésiastiques, les directeurs d'établissements de détention et leur personnel doivent,
-dans la mesure du possible, faciliter la tâche du directeur du patronage et de ses collaborateurs.
-Art. 17
-1
+<sup>2</sup> Elle exécute les mandats qui lui sont confiés par l'autorité de probation des autres cantons.
 
-L'arrêté du 15 mai 1959 sur le patronage est abrogé.
+###### Art. 14 Service social des établissements pénitentiaires[^18]
 
-Art. 18
-1
+<sup>1</sup> La FVP assure le service social des établissements de détention tels que définis dans sa convention avec le département.
 
-Le Département de la justice, de la police et des affaires militaires A est chargé de l'exécution du présent règlement qui
-entre immédiatement en vigueur.
+<sup>2</sup> Elle collabore avec les directions des établissements et les équipes pluridisciplinaires.
 
-Tableau des modifications ( RPatr )
+<sup>3</sup> Dans le cadre du protocole sur les visites d'enfants, l'autorité compétente peut mandater la FVP pour procéder à une enquête quant à l'organisation et le suivi des visites d'enfants à leur(s) parent(s) incarcéré(s) en détention avant jugement, conformément à la procédure en vigueur.
 
-340.01.8
+###### Art. 15 Exécution des peines en milieu ouvert[^19]
 
-en vigueur
-Etat au 01.04.2004
+<sup>1</sup> Sur délégation de l'Office d'exécution des peines, la FVP assure l'exécution et la gestion de l'exécution des peines en milieu ouvert.
 
-Règlement sur le patronage (RPatr)
+<sup>2</sup> Les règlements d'exécution et les directives précisent les modalités et les procédures d'exécution.
 
-340.01.8-01
+###### Art. 16 Prestations personnelles pour mineurs[^20]
 
-du 14.01.1981
+<sup>1</sup> La FVP assure l'exécution de prestations personnelles pour mineurs sur délégation du président du Tribunal des mineurs, conformément à l'article 99, alinéa 1 de la loi vaudoise sur la juridiction pénale des mineurs.
 
-(RA/FAO 1981 9)
+###### Art. 17 Assistance sociale
 
-ev le 14.01.1981
+<sup>1</sup> La FVP assure l'assistance sociale cantonale prévue à l'article 96 CP et conformément aux articles 8 et 9 de la loi sur l'action sociale vaudoise[^4] .
 
-(RA/FAO 1981 9)
+# Chapitre IV Modalités de collaboration
 
-modif. en
+###### Art. 18 Rapports sociaux[^21]
 
-(RA/FAO 1985 189)
+<sup>1</sup> La FVP peut être appelée à fournir au magistrat instructeur ou au juge un rapport social qui a pour but de l'orienter sur la situation personnelle de la personne détenue avant jugement ou de la personne condamnée.
 
-ev le 01.05.1985
+###### Art. 19 Devoir d'information[^22]
 
-(RA/FAO 1985 189)
+<sup>1</sup> La FVP adresse à l'Office d'exécution des peines un rapport final sur le suivi des personnes condamnées soumises à l'assistance de probation ou en exécution de peine placées sous sa responsabilité.
 
-bloc le 01.05.1985
-Art.
-9
+<sup>2</sup> Elle adresse au Tribunal des mineurs un rapport final sur le suivi des personnes condamnées soumises à un mandat d'accompagnement.
 
-Alinéa(s)
+<sup>3</sup> Elle répond aux demandes de renseignements des autorités compétentes, notamment la direction de l'établissement, l'Office d'exécution des peines et le Juge d'application des peines, au sujet de la situation ou du comportement des personnes prises en charge.
 
-340.01.8-02
+###### Art. 20 Dénonciation[^23]
 
-En vigueur le
+<sup>1</sup> La FVP dénonce à l'Office d'exécution des peines tout fait qui pourrait motiver une intervention rapide des pouvoirs publics à l'égard des personnes soumises à une assistance de probation, notamment un avertissement, une modification des règles de conduite, une prolongation du délai d'épreuve, une réintégration ou une révocation.
 
-modif. en
+###### Art. 21 Cadre d'intervention[^24]
 
-Etat
-Modification
+<sup>1</sup> Les collaborateurs de la FVP doivent observer les lois et règlements qui régissent les établissements de détention dans lesquels ils se rendent.
 
-(RA/FAO 1993 460)
+<sup>2</sup> Les entretiens avec les personnes détenues se déroulent, sauf motif de sécurité, hors de la présence du surveillant. En détention avant jugement, le juge peut apporter des restrictions à cette règle.
 
-historique
+<sup>3</sup> Les collaborateurs de la FVP ne peuvent visiter les personnes détenues mises au secret qu'avec l'accord préalable écrit du juge conformément aux articles 80 al. 2 du code de procédure pénale et 55 du règlement sur le statut des détenus avant jugement et des condamnés placés dans un établissement de détention avant jugement et les régimes applicables.
 
-ev le 26.11.1993
+<sup>4</sup> Les collaborateurs de la FVP habilités détiennent une carte de légitimation délivrée par l'Etat de Vaud.
 
-(RA/FAO 1993 460)
+# Chapitre V Groupe des visiteurs bénévoles de prisons
 
-bloc le 26.11.1993
-Art.
-9
+###### Art. 22 Visiteurs bénévoles de prisons
 
-Alinéa(s)
+<sup>1</sup> La FVP organise et gère le Groupe des visiteurs de prisons. Avec son agrément, les membres du groupe visitent des personnes condamnées à titre bénévole.
 
-En vigueur le
+<sup>2</sup> Les visiteurs bénévoles de prisons ne sont pas des collaborateurs de la FVP au sens du présent règlement.
 
-Etat
-Modification
+<sup>3</sup> Ils s'engagent à respecter la charte éthique du visiteur de prison.
 
-historique
+# Chapitre VI Dispositions finales
 
-340.01.8
+###### Art. 23 Abrogations
 
-Tableau des commentaires (RPatr)
+<sup>1</sup> Le règlement du 14 janvier 1981 sur le patronage est abrogé.
 
-en vigueur
+###### Art. 24 Entrée en vigueur
 
-lien vers acte en vigueur
+<sup>1</sup> Le Département de l'intérieur est chargé de l'exécution du présent règlement qui entre en vigueur le 1er novembre 2009.
 
-Règlement sur le patronage (RPatr)
-du 14.01.1981
-Préambule
-Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
-Comm. B : Loi du 18.09.1973 sur l'exécution des condamnations pénales et de la détention préventive (
-RSV 340.01)
-Comm. C : Actuellement Département de l'intérieur
-
-Art. 1
-
-lien vers article
-
-Comm. A : Actuellement Fondation Vaudoise de probation
-
-Art. 3
-
-lien vers article
-
-Comm. A : Actuellement Département de l'intérieur
-Comm. B : Actuellement Fondation Vaudoise de probation
-Comm. C : Code pénal suisse du 21.12.1937 (RS 311.0)
-Comm. D : Loi du 18.09.1973 sur l'exécution des condamnations pénales et de la détention préventive (
-RSV 340.01)
-
-Art. 4
-
-lien vers article
-
-Comm. A : Actuellement Fondation Vaudoise de probation
-
-Art. 5
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
-Art. 6
-
-lien vers article
-
-Comm. A : Actuellement Fondation Vaudoise de probation
-
-Art. 7
-
-lien vers article
-
-Comm. A : Actuellement Fondation Vaudoise de probation
-
-Art. 8
-
-lien vers article
-
-Comm. A : Actuellement Fondation Vaudoise de probation
-
-Art. 9
-
-lien vers article
-
-Comm. A : Actuellement Fondation Vaudoise de probation
-
-Art. 10
-
-lien vers article
-
-Comm. A : Actuellement Fondation Vaudoise de probation
-
-Art. 11
-
-lien vers article
-
-Comm. A : Actuellement Fondation Vaudoise de probation
-
-Art. 12
-
-lien vers article
-
-Comm. A : Actuellement Fondation Vaudoise de probation
-
-Art. 13
-
-lien vers article
-
-Comm. A : Actuellement Fondation Vaudoise de probation
-
-Art. 14
-
-lien vers article
-
-Comm. A : Actuellement Fondation Vaudoise de probation
-Comm. B : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
-
-Art. 15
-
-lien vers article
-
-Comm. A : Actuellement Fondation Vaudoise de probation
-
-Art. 18
-
-lien vers article
-
-Comm. A : Actuellement Département de l'intérieur
+[^1]: Loi du 04.07.2006 sur l'exécution des condamnations pénales (BLV 340.01)
+[^2]: Loi du 07.11.2006 sur l'exécution de la détention avant jugement ( BLV 312.07)
+[^3]: Loi du 02.02.2010 d'introduction de la loi fédérale du 20.03.2009 sur la procédure applicable aux mineurs (BLV 312.05)
+[^4]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+[^5]: Historique: Modif. 1 du 09.05.2012 (Modification Al. 1b,2a-b; entrée en vigueur au 01.05.2012; Introduction Al. 1d; entrée en vigueur au 01.05.2012; Abrogation Al. 2c; entrée en vigueur au 01.05.2012; Introduction Art. 8, Al. 3; entrée en vigueur au 01.05.2012; Introduction Art. 9, Al. 1i; entrée en vigueur au 01.05.2012; Introduction Art. 11, Al. 2bis,2ter; entrée en vigueur au 01.05.2012; Introduction Art. 20, Al. 2-3; entrée en vigueur au 01.05.2012)
+[^6]: Historique: Modif. 1 du 09.05.2012 (Introduction Art. 2, Al. 1d; entrée en vigueur au 01.05.2012; Modification Al. 1; entrée en vigueur au 01.05.2012; Introduction Art. 8, Al. 3; entrée en vigueur au 01.05.2012; Introduction Art. 9, Al. 1i; entrée en vigueur au 01.05.2012; Introduction Art. 11, Al. 2bis,2ter; entrée en vigueur au 01.05.2012; Introduction Art. 20, Al. 2-3; entrée en vigueur au 01.05.2012)
+[^7]: Historique: Modif. 1 du 09.05.2012 (Introduction Art. 2, Al. 1d; entrée en vigueur au 01.05.2012; Modification Al. 1; entrée en vigueur au 01.05.2012; Introduction Art. 8, Al. 3; entrée en vigueur au 01.05.2012; Introduction Art. 9, Al. 1i; entrée en vigueur au 01.05.2012; Introduction Art. 11, Al. 2bis,2ter; entrée en vigueur au 01.05.2012; Introduction Art. 20, Al. 2-3; entrée en vigueur au 01.05.2012)
+[^8]: Historique: Modif. 1 du 09.05.2012 (Introduction Art. 2, Al. 1d; entrée en vigueur au 01.05.2012; Modification Al. 1; entrée en vigueur au 01.05.2012; Introduction Art. 8, Al. 3; entrée en vigueur au 01.05.2012; Introduction Art. 9, Al. 1i; entrée en vigueur au 01.05.2012; Introduction Art. 11, Al. 2bis,2ter; entrée en vigueur au 01.05.2012; Introduction Art. 20, Al. 2-3; entrée en vigueur au 01.05.2012)
+[^9]: Historique: Modif. 1 du 09.05.2012 (Introduction Art. 2, Al. 1d; entrée en vigueur au 01.05.2012; Abrogation Al. 2; entrée en vigueur au 01.05.2012; Introduction Art. 8, Al. 3; entrée en vigueur au 01.05.2012; Introduction Art. 9, Al. 1i; entrée en vigueur au 01.05.2012; Introduction Art. 11, Al. 2bis,2ter; entrée en vigueur au 01.05.2012; Introduction Art. 20, Al. 2-3; entrée en vigueur au 01.05.2012)
+[^10]: Historique: Modif. 1 du 09.05.2012 (Introduction Art. 2, Al. 1d; entrée en vigueur au 01.05.2012; Modification Al. 1; entrée en vigueur au 01.05.2012; Introduction Art. 8, Al. 3; entrée en vigueur au 01.05.2012; Introduction Art. 9, Al. 1i; entrée en vigueur au 01.05.2012; Introduction Art. 11, Al. 2bis,2ter; entrée en vigueur au 01.05.2012; Introduction Art. 20, Al. 2-3; entrée en vigueur au 01.05.2012)
+[^11]: Historique: Modif. 1 du 09.05.2012 (Introduction Art. 2, Al. 1d; entrée en vigueur au 01.05.2012; Modification Al. 1,2; entrée en vigueur au 01.05.2012; Introduction Al. 3; entrée en vigueur au 01.05.2012; Introduction Art. 9, Al. 1i; entrée en vigueur au 01.05.2012; Introduction Art. 11, Al. 2bis,2ter; entrée en vigueur au 01.05.2012; Introduction Art. 20, Al. 2-3; entrée en vigueur au 01.05.2012)
+[^12]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^13]: Historique: Modif. 1 du 09.05.2012 (Introduction Art. 2, Al. 1d; entrée en vigueur au 01.05.2012; Introduction Art. 8, Al. 3; entrée en vigueur au 01.05.2012; Modification Al. 1e,h; entrée en vigueur au 01.05.2012; Introduction Al. 1i; entrée en vigueur au 01.05.2012; Abrogation Al. 1c,f; entrée en vigueur au 01.05.2012; Introduction Art. 11, Al. 2bis,2ter; entrée en vigueur au 01.05.2012; Introduction Art. 20, Al. 2-3; entrée en vigueur au 01.05.2012)
+[^14]: Historique: Modif. 1 du 09.05.2012 (Introduction Art. 2, Al. 1d; entrée en vigueur au 01.05.2012; Introduction Art. 8, Al. 3; entrée en vigueur au 01.05.2012; Introduction Art. 9, Al. 1i; entrée en vigueur au 01.05.2012; Modification Al. 1; entrée en vigueur au 01.05.2012; Abrogation Al. 2; entrée en vigueur au 01.05.2012; Introduction Art. 11, Al. 2bis,2ter; entrée en vigueur au 01.05.2012; Introduction Art. 20, Al. 2-3; entrée en vigueur au 01.05.2012)
+[^15]: Historique: Modif. 1 du 09.05.2012 (Introduction Art. 2, Al. 1d; entrée en vigueur au 01.05.2012; Introduction Art. 8, Al. 3; entrée en vigueur au 01.05.2012; Introduction Art. 9, Al. 1i; entrée en vigueur au 01.05.2012; Modification Al. 1,3; entrée en vigueur au 01.05.2012; Introduction Al. 2bis,2ter; entrée en vigueur au 01.05.2012; Introduction Art. 20, Al. 2-3; entrée en vigueur au 01.05.2012)
+[^16]: Historique: Modif. 1 du 09.05.2012 (Introduction Art. 2, Al. 1d; entrée en vigueur au 01.05.2012; Introduction Art. 8, Al. 3; entrée en vigueur au 01.05.2012; Introduction Art. 9, Al. 1i; entrée en vigueur au 01.05.2012; Introduction Art. 11, Al. 2bis,2ter; entrée en vigueur au 01.05.2012; Abrogation Art. 12; entrée en vigueur au 01.05.2012; Introduction Art. 20, Al. 2-3; entrée en vigueur au 01.05.2012)
+[^17]: Historique: Modif. 1 du 09.05.2012 (Introduction Art. 2, Al. 1d; entrée en vigueur au 01.05.2012; Introduction Art. 8, Al. 3; entrée en vigueur au 01.05.2012; Introduction Art. 9, Al. 1i; entrée en vigueur au 01.05.2012; Introduction Art. 11, Al. 2bis,2ter; entrée en vigueur au 01.05.2012; Modification Al. t,2; entrée en vigueur au 01.05.2012; Introduction Art. 20, Al. 2-3; entrée en vigueur au 01.05.2012)
+[^18]: Historique: Modif. 1 du 09.05.2012 (Introduction Art. 2, Al. 1d; entrée en vigueur au 01.05.2012; Introduction Art. 8, Al. 3; entrée en vigueur au 01.05.2012; Introduction Art. 9, Al. 1i; entrée en vigueur au 01.05.2012; Introduction Art. 11, Al. 2bis,2ter; entrée en vigueur au 01.05.2012; Modification Al. 1,3; entrée en vigueur au 01.05.2012; Introduction Art. 20, Al. 2-3; entrée en vigueur au 01.05.2012)
+[^19]: Historique: Modif. 1 du 09.05.2012 (Introduction Art. 2, Al. 1d; entrée en vigueur au 01.05.2012; Introduction Art. 8, Al. 3; entrée en vigueur au 01.05.2012; Introduction Art. 9, Al. 1i; entrée en vigueur au 01.05.2012; Introduction Art. 11, Al. 2bis,2ter; entrée en vigueur au 01.05.2012; Modification Al. 1,2; entrée en vigueur au 01.05.2012; Introduction Art. 20, Al. 2-3; entrée en vigueur au 01.05.2012)
+[^20]: Historique: Modif. 1 du 09.05.2012 (Introduction Art. 2, Al. 1d; entrée en vigueur au 01.05.2012; Introduction Art. 8, Al. 3; entrée en vigueur au 01.05.2012; Introduction Art. 9, Al. 1i; entrée en vigueur au 01.05.2012; Introduction Art. 11, Al. 2bis,2ter; entrée en vigueur au 01.05.2012; Abrogation Art. 16; entrée en vigueur au 01.05.2012; Introduction Art. 20, Al. 2-3; entrée en vigueur au 01.05.2012)
+[^21]: Historique: Modif. 1 du 09.05.2012 (Introduction Art. 2, Al. 1d; entrée en vigueur au 01.05.2012; Introduction Art. 8, Al. 3; entrée en vigueur au 01.05.2012; Introduction Art. 9, Al. 1i; entrée en vigueur au 01.05.2012; Introduction Art. 11, Al. 2bis,2ter; entrée en vigueur au 01.05.2012; Modification Art. 18; entrée en vigueur au 01.05.2012; Introduction Art. 20, Al. 2-3; entrée en vigueur au 01.05.2012)
+[^22]: Historique: Modif. 1 du 09.05.2012 (Introduction Art. 2, Al. 1d; entrée en vigueur au 01.05.2012; Introduction Art. 8, Al. 3; entrée en vigueur au 01.05.2012; Introduction Art. 9, Al. 1i; entrée en vigueur au 01.05.2012; Introduction Art. 11, Al. 2bis,2ter; entrée en vigueur au 01.05.2012; Modification Al. t; entrée en vigueur au 01.05.2012; Abrogation Al. 3; entrée en vigueur au 01.05.2012; Introduction Art. 20, Al. 2-3; entrée en vigueur au 01.05.2012)
+[^23]: Historique: Modif. 1 du 09.05.2012 (Introduction Art. 2, Al. 1d; entrée en vigueur au 01.05.2012; Introduction Art. 8, Al. 3; entrée en vigueur au 01.05.2012; Introduction Art. 9, Al. 1i; entrée en vigueur au 01.05.2012; Introduction Art. 11, Al. 2bis,2ter; entrée en vigueur au 01.05.2012; Modification Al. 1; entrée en vigueur au 01.05.2012; Introduction Al. 2-3; entrée en vigueur au 01.05.2012)
+[^24]: Historique: Modif. 1 du 09.05.2012 (Introduction Art. 2, Al. 1d; entrée en vigueur au 01.05.2012; Introduction Art. 8, Al. 3; entrée en vigueur au 01.05.2012; Introduction Art. 9, Al. 1i; entrée en vigueur au 01.05.2012; Introduction Art. 11, Al. 2bis,2ter; entrée en vigueur au 01.05.2012; Introduction Art. 20, Al. 2-3; entrée en vigueur au 01.05.2012; Modification Al. 2,3; entrée en vigueur au 01.05.2012)
+[^25]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
+[^26]: Code pénal suisse du 21.12.1937, RS 311.0
+[^27]: Concordat du 23.02.2011 sur la création et l’exploitation de l’Autorité de surveillance LPP et des fondations de Suisse occidentale (BLV 831.95)
+[^28]: Règlement du 16.01.2008 sur le statut des détenus avant jugement et des condamnés placés dans un établissement de détention avant jugement et les régimes de détention applicables ( BLV 340.02.5)
+[^29]: Voir l'organigramme de l'Etat de Vaud
