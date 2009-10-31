@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "261.10"
 title: "Arrêté concernant l'organisation de l'office des poursuites et de l'office des faillites"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/62286/fr"
+version: "2009-11-01"
+source: "https://www.lexfind.ch/tolv/62288/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11770"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant l'organisation de l'office des poursuites
 et de l'office des faillites1)
 
 Etat au
-1er janvier 2009
+er
+1 novembre 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 18892);
@@ -40,47 +41,12 @@ Il dispose d’antennes à Val-de-Travers (Fleurier), au Locle et à Cernier.
 
 L'office des faillites a son siège à Cernier.
 
-Art. 25) 1Il existe un centre cantonal de compétences en matière de
-réalisations mobilières et immobilières géré administrativement par l'office des
-faillites.
-2
-
-Il peut traiter des poursuites en réalisation de gages immobiliers, sur
-délégation du préposé responsable.
-3
-
-Il peut traiter des réalisations mobilières dans le cadre des poursuites et des
-faillites sur délégation de chacun des préposés responsables.
-4
-
-Il peut traiter des réalisations immobilières dans le cadre de faillites sur
-délégation du préposé responsable.
+Art. 25)
 
 CHAPITRE 2
 Missions du service
 Art. 36) 1Le service des poursuites et faillites appuie l’autorité cantonale
 inférieure de surveillance notamment en inspectant au moins une fois l’an
-
-1)
-
-Teneur selon A du 28 janvier 2008 (FO 2008 N° 9)
-o
-FO 2005 N 85
-2)
-RS 281.1
-3)
-RSN 261.1
-4)
-Teneur selon A du 24 octobre 2007 (FO 2007 N° 81) avec effet rétroactif au 8 octobre 2007,
-A du 28 janvier 2008 (FO 2008 N° 9) et A du 22 décembre 2008 (FO 2008 N° 58)
-5)
-Teneur selon A du 28 janvier 2008 (FO 2008 N° 9)
-6)
-Teneur selon A du 28 janvier 2008 (FO 2008 N° 9)
-
-1
-
-261.10
 l’office des poursuites, l’office des faillites, le ou les centres de compétences et
 les administrations spéciales.
 2
@@ -92,10 +58,33 @@ des administrations spéciales.
 
 Il gère le budget et le personnel des offices en veillant à une équitable
 répartition.
+
+1)
+
+Teneur selon A du 28 janvier 2008 (FO 2008 N° 9)
+o
+FO 2005 N 85
+2)
+RS 281.1
+3)
+RSN 261.1
+4)
+Teneur selon A du 24 octobre 2007 (FO 2007 N° 81) a vec effet rétroactif au 8 octobre 2007,
+A du 28 janvier 2008 (FO 2008 N° 9) et A du 22 décemb re 2008 (FO 2008 N° 58)
+5)
+Abrogé par A du 28 septembre 2009 (FO 2009 N° 39)
+6)
+Teneur selon A du 28 janvier 2008 (FO 2008 N° 9) et A du 28 septembre 2009 (FO 2009 N°
+39)
+
+1
+
+261.10
 4
 
 Il définit et assure une formation spécifique du personnel correspondant aux
 besoins de l'office des poursuites et de l'office des faillites.
+
 5
 
 Il définit les missions de l'agence, des antennes et organise leur
@@ -103,6 +92,10 @@ fonctionnement.
 6
 
 Il émet les règlements et les directives nécessaires.
+
+7
+
+Il participe à la prévention du surendettement.
 
 CHAPITRE 3
 Absence, empêchement et récusation
@@ -114,6 +107,7 @@ de l’office des faillites.
 En cas d’absence, empêchement ou récusation du préposé et du substitut de
 l’office des faillites, le remplacement est assuré par le préposé de l’office des
 poursuites.
+
 3
 
 Si les dispositions ne peuvent pas être appliquées, le service désigne le
