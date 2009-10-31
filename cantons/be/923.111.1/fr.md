@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "923.111.1"
 title: "Direktionsverordnung über die Fischerei"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/100126/fr"
+version: "2009-11-01"
+source: "https://www.lexfind.ch/tolv/100130/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19550"
 format: "pdf"
 ---
@@ -38,3 +38,5 @@ ROB 05–70; en vigueur dès le 1. 1. 2006
 ROB 06–112; en vigueur dès le 1. 1. 2007
 14.10.2008 OD
 ROB 08–113; en vigueur dès le 1. 1. 2009
+27.8.2009 OD
+ROB 09–94; en vigueur dès le 1. 11. 2009
