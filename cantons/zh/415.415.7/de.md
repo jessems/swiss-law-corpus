@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.415.7"
 title: "Rahmenverordnung für die Double Degree Master-Studiengänge der Rechtswissenschaftlichen Fakultät der Universität Zürich und der ausländischen Partnerfakultäten"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/132852/de"
+version: "2009-11-01"
+source: "https://www.lexfind.ch/tolv/132855/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23667"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ jeweiligen Partnerfakultät gemäss Anhang.
 in einem Anhang geregelt.
 3 Beim Abschluss neuer Vereinbarungen trägt die Rechtswissenschaftliche Fakultät der Rahmenverordnung Rechnung.
 
-1. 7. 09 - 65
+1. 1. 10 - 67
 
 1
 
@@ -128,7 +128,7 @@ werden, wenn vorgängig das Bachelordiplom erworben wurde.
 3 Am Bewerbungsverfahren kann auch teilnehmen, wer im Zeitpunkt der Bewerbung noch nicht im Besitz des Bachelordiploms ist. Es
 müssen Leistungsnachweise im Umfang von mindestens 120 Kreditpunkten vorliegen. Die Zulassung erfolgt provisorisch, bis das Bachelordiplom erworben wird. Das Masterdiplom kann nur verliehen werden, wenn vorgängig das Bachelordiplom erworben wurde.
 
-1. 7. 09 - 65
+1. 1. 10 - 67
 
 3
 
@@ -220,7 +220,7 @@ Master-StudienLeistungen werden unter Berücksichtigung von §§ 18 und 19 an de
 Studienabschluss des Master-Studiengangs der Rechtswissenschaftlichen Fakultät im Rahmen des Double Degree Master-Studiengangs
 angerechnet.
 
-1. 7. 09 - 65
+1. 1. 10 - 67
 
 5
 
@@ -279,9 +279,11 @@ G. Schlussbestimmung
 OS 64, 258.
 LS 415.31.
 3 LS 415.415.1.
+4 Eingefügt durch URB vom 21. September 2009 (OS 64, 625). In Kraft seit
+1. November 2009.
 2
 
-1. 7. 09 - 65
+1. 1. 10 - 67
 
 7
 
@@ -332,7 +334,7 @@ vom 12. Oktober 2007.
 3. Besondere Regelungen
 Für den Double Degree Master-Studiengang bestehen keine besonderen Regelungen gestützt auf § 4 Abs. 2 dieser Rahmenverordnung.
 
-1. 7. 09 - 65
+1. 1. 10 - 67
 
 9
 
@@ -360,3 +362,30 @@ Faculty of Law of the University of Hong Kong vom 3. November 2008.
 Für den Double Degree Master-Studiengang bestehen keine besonderen Regelungen gestützt auf § 4 Abs. 2 dieser Rahmenverordnung.
 
 10
+
+Double Degree Master-Studiengänge – Rahmenverordnung
+
+415.415.7
+
+Anhang 44
+(§ 1; § 4 Abs. 1 und 2)
+
+Faculté de Droit de l’Université de Strasbourg (France)
+1. Partnerfakultät der Rechtswissenschaftlichen Fakultät
+der Universität Zürich
+Die Faculté de Droit de l’Université de Strasbourg führt als Partnerfakultät gemäss § 1 dieser Rahmenverordnung einen Double Degree
+Master-Studiengang mit der Rechtswissenschaftlichen Fakultät der
+Universität Zürich durch.
+2. Vereinbarung
+Die Rechtswissenschaftliche Fakultät der Universität Zürich hat
+mit der Partnerfakultät Faculté de Droit de l’Université de Strasbourg
+folgende Vereinbarung gemäss § 4 Abs. 1 dieser Rahmenverordnung
+über die Zusammenarbeit geschlossen:
+Vereinbarung über die Zusammenarbeit zwischen der Rechtswissenschaftlichen Fakultät der Universität Zürich und der
+Faculté de Droit de l’Université vom 23. Februar 2009.
+3. Besondere Regelungen mit der Partnerfakultät
+Für den Double Degree Master-Studiengang bestehen keine besonderen Regelungen gestützt auf § 4 Abs. 2 dieser Rahmenverordnung.
+
+1. 1. 10 - 67
+
+11
