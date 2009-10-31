@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2008-04-15"
-source: "https://www.lexfind.ch/tolv/55296/fr"
+version: "2009-11-01"
+source: "https://www.lexfind.ch/tolv/55299/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10413"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ d'application de la loi sur le statut
 de la fonction publique (RSt)
 
 Etat au
-15 avril 2008
+er
+1 novembre 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -33,10 +34,8 @@ Disposition générale
 Champ
 d'application
 
-Article premier2) 1Sous
-réserve
-d'autres
-dispositions
+Article premier2) 1Sous réserve
+d'autres dispositions
 légales
 ou
 réglementaires, le présent règlement est applicable aux fonctionnaires de
@@ -76,7 +75,9 @@ Le service des ressources humaines est informé des engagements conclus.
 b) enseignement
 
 Art. 44)
-FO 2005 No 20
+o
+
+FO 2005 N 20
 1)
 RSN 152.510
 2)
@@ -134,21 +135,36 @@ Offre publique
 d'emploi
 1. Supports
 
-Art. 77) 1L'offre publique d'emploi doit être publiée au moins une fois dans la
-Feuille officielle et dans les principaux quotidiens du canton.
+Art. 77) 1Le descriptif complet de l’offre publique d’emploi est diffusé sur les
+sites Intranet et Internet de l’Etat.
 2
 
-Elle est en outre diffusée sur le site internet de l'Etat.
-
+Les caractéristiques principales de l’offre publique d’emploi sont en outre
+publiées au moins une fois dans la Feuille officielle et dans les principaux
+quotidiens du canton.
 3
 
-La publication ou la diffusion peut être accompagnée ou remplacée par une
-information adéquate aux milieux intéressés.
+La publication peut s’étendre à des médias hors canton, notamment lors de la
+mise au concours de postes exigeant des qualifications particulières ou pour
+assurer une meilleure visibilité de l’offre publique d’emploi.
 4
 
 Le service des ressources humaines est seul compétent pour ordonner la
-publication ou la diffusion de l'offre publique d'emploi sous réserve de
+diffusion ou la publication de l’offre publique d’emploi, sous réserve de
 dispositions légales contraires.
+
+5)
+6)
+7)
+
+2
+
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+Introduit par A du 19 décembre 2007 (FO 2007 N° 97)
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100) et A du 28 septembre 2009 (FO
+2009 N° 39)
+
+152.511
 2. Contenu
 
 Art. 88)
@@ -157,29 +173,14 @@ Art. 88)
 
 La publication ou la diffusion doivent:
 
-a) indiquer le poste vacant ou à repourvoir, sa nature, les activités qu'il
-implique, la date d'entrée en fonction, la formation professionnelle exigée et
-les autres conditions particulières éventuellement requises;
+a) Indiquer le libellé du poste vacant, le service concerné par la publication, le
+délai de postulation et mentionner les moyens d’accéder au descriptif
+complet du poste;
 b) décliner systématiquement au masculin et au féminin et en toutes lettres la
 fonction;
-
-5)
-6)
-7)
-8)
-
-2
-
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
-Introduit par A du 19 décembre 2007 (FO 2007 N° 97)
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
-
-152.511
 c) indiquer, pour les postes à responsabilités, que les candidatures féminines
 sont vivement encouragées;
-d) accorder aux candidat-e-s un délai de 14 jours au moins dès la date de la
-première publication pour s'annoncer.
+d) Abrogée.
 2
 
 Lorsque le poste sera vraisemblablement pourvu par voie d'appel, l'offre
@@ -233,6 +234,18 @@ certificat médical à leur supérieur-e direct-e.
 
 En cas d'absence prolongée, ils ou elles doivent présenter chaque mois un
 nouveau certificat médical. L'avis du médecin cantonal ou d'un médecinconseil peut en tout temps être requis par le service des ressources humaines.
+
+8)
+
+9)
+
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) et A du 28 septembre 2009 (FO 2009
+N° 39)
+RSN 152.100.10
+
+3
+
+152.511
 4
 
 Le médecin cantonal et le médecin-conseil peuvent être récusés
@@ -247,15 +260,6 @@ charge publique
 
 Art. 14 1Le ou la titulaire de fonction publique qui désire exercer une charge
 publique doit en informer son ou sa chef-fe de service, le cas échéant son ou
-9)
-10)
-
-RSN 152.100.10
-RSN 152.130
-
-3
-
-152.511
 sa chef-fe de département, en lui indiquant notamment l'organisme concerné,
 la charge visée et le temps approximatif nécessaire à l'exercice de cette
 dernière.
@@ -312,6 +316,18 @@ d'activité déployée auprès de ceux-ci.
 
 Si les éléments déterminants ayant entraîné l'octroi d'une allocation
 complémentaire se modifient en cours d'année, les titulaires de fonctions
+
+10)
+
+RSN 152.130
+RS 210
+12)
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+11)
+
+4
+
+152.511
 publiques sont tenu-e-s d'informer le service compétent de tout élément de
 nature à modifier la décision d'octroi.
 4
@@ -325,16 +341,6 @@ Art. 19 1Lorsque deux titulaires de fonctions publiques peuvent prétendre
 pour le même enfant au versement de tout ou partie de l'allocation
 complémentaire, celle-ci est versée à celui ou celle qui reçoit l'allocation
 familiale.
-
-11)
-12)
-
-4
-
-RS 210
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-
-152.511
 2
 
 Lorsqu'un ou une titulaire de fonction publique exerce une activité partielle
@@ -387,13 +393,6 @@ Art. 2214) 1Pour autant que la marche du service ne s'y oppose pas, un
 supplément de vacances payées de 20 jours peut être accordé en lieu et place
 de la prime de fidélité aux titulaires qui en font la demande avant l'échéance de
 la prime.
-2
-
-Une transformation partielle de la prime de fidélité en jours de vacances peut
-également être accordée. Le cas échéant, le fractionnement doit correspondre
-au quart, à la moitié ou aux trois quarts de la prime. Si la prime dépasse le
-treizième du traitement annuel, la réduction ne s'opère que sur ce dernier
-montant.
 
 13)
 14)
@@ -404,6 +403,14 @@ Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
 5
 
 152.511
+2
+
+Une transformation partielle de la prime de fidélité en jours de vacances peut
+également être accordée. Le cas échéant, le fractionnement doit correspondre
+au quart, à la moitié ou aux trois quarts de la prime. Si la prime dépasse le
+treizième du traitement annuel, la réduction ne s'opère que sur ce dernier
+montant.
+
 CHAPITRE 6
 Déplacements
 Principe
@@ -482,11 +489,6 @@ congés payés ou non payés d'un à cinq jours dans des cas justifiés.
 Un congé payé est notamment accordé dans les cas suivants;
 
 a) en cas de mariage d'un titulaire de fonction publique: 3 jours;
-b) en cas de décès du conjoint, d'un partenaire enregistré, d'un parent ou allié
-du premier degré: 3 jours;
-c) en cas de décès d'un parent ou allié du deuxième degré: 1 à 3 jours;
-d) en cas de naissance d’un enfant, pour le père: 5 jours;
-e) en cas de déménagement: 1 jour;
 
 15)
 
@@ -495,6 +497,11 @@ e) en cas de déménagement: 1 jour;
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
 
 152.511
+b) en cas de décès du conjoint, d'un partenaire enregistré, d'un parent ou allié
+du premier degré: 3 jours;
+c) en cas de décès d'un parent ou allié du deuxième degré: 1 à 3 jours;
+d) en cas de naissance d’un enfant, pour le père: 5 jours;
+e) en cas de déménagement: 1 jour;
 f) en cas de garde d’un enfant malade: 1 à 3 jours.
 b) accordés par le
 ou la chef-fe du
@@ -554,9 +561,6 @@ Il est ininterrompu et ne peut en principe être échelonné.
 
 Communication
 
-Art. 34 Le service des ressources humaines reçoit communication des
-congés accordés.
-
 16)
 
 Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
@@ -570,6 +574,9 @@ Teneur selon A du 9 avril 2008 (FO 2008 N° 16)
 7
 
 152.511
+Art. 34 Le service des ressources humaines reçoit communication des
+congés accordés.
+
 CHAPITRE 8
 Autres dispositions
 Logement de
