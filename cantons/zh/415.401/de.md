@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.401"
 title: "Organisationsreglement der Theologischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/125348/de"
+version: "2009-11-01"
+source: "https://www.lexfind.ch/tolv/125351/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22462"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ auf:
 2. Erteilung, Verlängerung und Entzug der venia legendi,
 3. Verleihung des Titels einer Professorin oder eines Professors an
 Privatdozentinnen und -dozenten,
-1. 7. 08 - 61
+1. 1. 10 - 67
 
 1
 
@@ -120,7 +120,7 @@ andere universitäre Erlasse übertragenen Kompetenzen wahr und ist
 für alle Angelegenheiten der Fakultät zuständig, die keinem anderen
 Organ übertragen sind.
 
-1. 7. 08 - 61
+1. 1. 10 - 67
 
 3
 
@@ -205,14 +205,9 @@ Kommissionen
 2 Die Studienkommissionen für die Studiengänge in Theologie und
 Religionswissenschaft zählen als ständige Kommissionen.
 3 Zur Erfüllung befristeter besonderer Aufträge können nichtständige Kommissionen eingesetzt werden.
-§ 13. 1 Für Berufungsverfahren können Berufungskommissionen Berufungskommissionen
-als nichtständige Kommissionen eingesetzt werden.
-2 Sie setzen sich in der Regel aus sieben Mitgliedern zusammen.
-Ein Mitglied gehört dem Fakultätsvorstand an. Mindestens ein Mitglied gehört nicht dem Stand der Professorinnen und Professoren an.
-In der Regel soll auch eine Professorin Einsitz nehmen können.
-3 Die Berufungskommissionen werden in ihrer Arbeit durch das
-Dekanat unterstützt.
-4 Dem Kirchenrat des Kantons Zürich wird Gelegenheit gegeben,
+§ 13.3 1 Zur Durchführung von Berufungsverfahren bildet die BerufungsFakultätsversammlung unter Beizug mindestens zweier Expertinnen kommissionen
+oder Experten die Berufungskommission.
+2 Dem Kirchenrat des Kantons Zürich wird Gelegenheit gegeben,
 zu Berufungsanträgen Stellung zu nehmen.
 
 2. Teil: Verfahrensvorschriften
@@ -220,25 +215,19 @@ zu Berufungsanträgen Stellung zu nehmen.
 § 14. Die Fakultätsversammlung tritt in der Regel viermal im Ordentliche
 Sitzungen
 Semester zusammen.
+§ 15. Eine ausserordentliche Sitzung der Fakultätsversammlung Ausserordentfindet auf Verlangen der Dekanin oder des Dekans oder auf Begehren liche Sitzungen
+von mindestens einem Drittel der stimmberechtigten Mitglieder der
+Fakultätsversammlung statt.
+§ 16. Einladungen und Traktandenliste für die Fakultätsversamm- Einberufung
+lung sind spätestens sechs Tage vor dem Sitzungsdatum zu versenden.
 
-1. 7. 08 - 61
+1. 1. 10 - 67
 
 5
 
 415.401
 
 Organisationsreglement der Theologischen Fakultät
-
-Ausserordentliche Sitzungen
-
-§ 15. Eine ausserordentliche Sitzung der Fakultätsversammlung
-findet auf Verlangen der Dekanin oder des Dekans oder auf Begehren
-von mindestens einem Drittel der stimmberechtigten Mitglieder der
-Fakultätsversammlung statt.
-
-Einberufung
-
-§ 16. Einladungen und Traktandenliste für die Fakultätsversammlung sind spätestens sechs Tage vor dem Sitzungsdatum zu versenden.
 
 Traktanden
 
@@ -271,24 +260,26 @@ und der Privatdozentinnen und -dozenten mit, bei der Beschlussfassung nur dann, 
 3 Die Vorsitzende oder der Vorsitzende stimmt mit; bei Stimmengleichheit hat sie oder er den Stichentscheid.
 4 Abstimmungen erfolgen durch Handerheben, wenn nicht ein
 Drittel der anwesenden Mitglieder eine geheime Abstimmung verlangt.
+5 Abstimmungen über Berufungen, Promotionen, Habilitationen
+und Ehrenpromotionen sind geheim.
 
+Wahlen
+
+§ 21. 1 Eine Wahl bedarf des absoluten Mehrs der abgegebenen
+Stimmen.
+2 Wird im zweiten Wahlgang das absolute Mehr nicht erreicht, so
+genügt im dritten Wahlgang das relative Mehr der abgegebenen Stimmen.
 6
 
 Organisationsreglement der Theologischen Fakultät
 
 415.401
 
-5 Abstimmungen über Berufungen, Promotionen, Habilitationen
-und Ehrenpromotionen sind geheim.
-
-§ 21. 1 Eine Wahl bedarf des absoluten Mehrs der abgegebenen Wahlen
-Stimmen.
-2 Wird im zweiten Wahlgang das absolute Mehr nicht erreicht, so
-genügt im dritten Wahlgang das relative Mehr der abgegebenen Stimmen.
 3 Wahlen erfolgen durch Handerheben, wenn nicht ein Drittel der
 anwesenden Mitglieder eine geheime Wahl verlangt.
 4 Die Wahl der Dekanin oder des Dekans und der Prodekaninnen
 oder Prodekane ist geheim.
+
 § 22. Die Teilnahme an der Fakultätsversammlung ist für die Mit- Anwesenheitsund Stimmglieder Amtspflicht.
 pflicht
 
@@ -310,19 +301,18 @@ Ansehen des Betroffenen herabzusetzen.
 § 24. 1 Die Dekanin oder der Dekan darf, wo es geboten erscheint, Informationsdie Mitglieder der Fakultätsversammlung und Dritte über Geschäfte recht
 informieren, die der Schweigepflicht nach § 23 unterliegen.
 2 Unter den gleichen Voraussetzungen darf sie oder er andere Personen ermächtigen, Informationen weiterzugeben.
+§ 25. Das Dekanat bewahrt die Sitzungsakten der Fakultätsgre- Archivierung
+mien, die Dossiers über Dozierende und Studierende sowie wichtige
+Korrespondenz während zehn Jahren auf. Anschliessend übergibt es
+die Akten dem Universitätsarchiv.
 
-1. 7. 08 - 61
+1. 1. 10 - 67
 
 7
 
 415.401
-Archivierung
 
 Organisationsreglement der Theologischen Fakultät
-
-§ 25. Das Dekanat bewahrt die Sitzungsakten der Fakultätsgremien, die Dossiers über Dozierende und Studierende sowie wichtige
-Korrespondenz während zehn Jahren auf. Anschliessend übergibt es
-die Akten dem Universitätsarchiv.
 
 3. Teil: Schlussbestimmungen
 Inkrafttreten
@@ -331,9 +321,11 @@ Inkrafttreten
 der Universität Zürich vom 11. April 2000 aufgehoben.
 
 1
-2
-
-8
 
 OS 63, 183.
 Von der Erweiterten Universitätsleitung genehmigt am 6. November 2007.
+3 Fassung gemäss B der Fakultätsversammlung vom 12. Dezember 2008 (OS 64,
+627). In Kraft seit 1. November 2009.
+2
+
+8
