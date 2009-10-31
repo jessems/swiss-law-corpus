@@ -4,8 +4,8 @@ sr: "641.711.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/521"
 title: "Ordonnance du 22 juin 2005 régissant l'imputation des réductions d'émissions opérées à l'étranger (Ordonnance sur l'imputation du CO<sub>2</sub>)"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/521/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-521-20070701-fr-pdf-a.pdf"
+version: "2009-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/521/20091101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-521-20091101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ opérées à l’étranger
 641.711.1
 
 (Ordonnance sur l’imputation du CO2)
-du 22 juin 2005 (Etat le 1er juillet 2007)
+du 22 juin 2005 (Etat le 1er novembre 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 7, et 15, al. 1, de la loi du 8 octobre 1999 sur le CO21 (loi),
-vu le Protocole de Kyoto du 11 décembre 1997 à la Convention-cadre des Nations
-Unies sur les changements climatiques (Protocole de Kyoto)2,
+vu le Protocole de Kyoto du 11 décembre 1997 à la Convention-cadre
+des Nations Unies sur les changements climatiques (Protocole de Kyoto)2,
 arrête:
 
 Section 1
@@ -112,20 +112,23 @@ Volume des réductions d’émissions imputables
 
 1 Lors du calcul des émissions selon la loi, les réductions d’émissions opérées à
 
-l’étranger peuvent être imputées aux objectifs à hauteur de 1,6 million de t eqCO2
-par an au plus pour la moyenne des années 2008 à 2012.
+l’étranger peuvent être imputées aux objectifs à hauteur de 2,0 millions de t eqCO2
+par an au plus pour la moyenne des années 2008 à 2012.4
 2 Les entreprises qui s’engagent formellement envers la Confédération à limiter leurs
 
 émissions conformément à l’art. 9 de la loi peuvent imputer des réductions
 d’émissions opérées à l’étranger à concurrence de 8 % de leur objectif de limitation
 (objectif d’émission de CO2). Pour les entreprises au sens de l’art. 9 de l’ordonnance
-du 8 juin 2007 sur le CO24, cette proportion est de 30 % au plus.5
+du 8 juin 2007 sur le CO25, cette proportion est de 30 % au plus.6
 
 4
 5
+6
 
 2
 
+Nouvelle teneur selon le ch. I de l’O du 26 août 2009, en vigueur depuis le 1er nov. 2009
+(RO 2009 4781).
 RS 641.712
 Nouvelle teneur de la phrase selon l’art. 33 de l’O du 8 juin 2007 sur le CO2
 (RS 641.712).
