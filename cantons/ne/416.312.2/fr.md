@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "416.312.2"
-title: "Règlement d'études et d'examens de la Maîtrise spécialisée en logopédie"
+title: "Règlement d'études et d'examens de la Maîtrise universitaire en logopédie"
 lang: "fr"
-version: "2008-01-16"
-source: "https://www.lexfind.ch/tolv/63356/fr"
+version: "2009-11-02"
+source: "https://www.lexfind.ch/tolv/63358/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12075"
 format: "pdf"
 ---
@@ -16,11 +16,14 @@ décembre
 
 Règlement
 d'études et d'examens de la
-Maîtrise spécialisée en logopédie
+Maîtrise universitaire en logopédie1)
+
+Etat au
+2 novembre 2009
 
 Le Conseil de faculté des lettres et sciences humaines,
 vu les articles 36, alinéa 2, et 70, alinéa 2, de la loi sur l'Université (LU), du
-5 novembre 20021);
+5 novembre 20022);
 arrête:
 
 CHAPITRE PREMIER
@@ -28,14 +31,14 @@ Dispositions générales
 Champs
 d'application
 
-Article premier Le présent règlement s'applique aux étudiants2 qui
+Article premier Le présent règlement s'applique aux étudiants3 qui
 s'inscrivent à la maîtrise universitaire spécialisée en logopédie de la faculté
 des lettres et sciences humaines.
 
 Objet
 
-Art. 2 Le présent règlement fixe les conditions d’admission et la procédure
-d'acquisition de la maîtrise spécialisée en logopédie.
+Art. 24) Le présent règlement fixe les conditions d’admission et la procédure
+d'acquisition de la Maîtrise universitaire spécialisée en logopédie.
 
 Organes
 
@@ -46,7 +49,7 @@ l'enseignement, des stages et des examens.
 Conditions
 d'admission
 
-Art. 4 1L'admission est possible pour les candidats qui remplissent les
+Art. 45) 1L'admission est possible pour les candidats qui remplissent les
 conditions d'immatriculation de l'Université de Neuchâtel et qui possèdent un
 Bachelor en lettres et sciences humaines de l'Université de Neuchâtel avec les
 piliers logopédie, psychologie-éducation et sciences du langage.
@@ -55,79 +58,128 @@ piliers logopédie, psychologie-éducation et sciences du langage.
 Tout étudiant titulaire d’un autre Bachelor ou d’un autre titre universitaire jugé
 équivalent est admissible, si les contenus de cours suivis sont jugés
 équivalents par le doyen. Si tel n’est pas le cas, des compléments d’études
-sont demandés. Ceux-ci doivent être faits avant l’entrée à la Maîtrise. Une fois
-ces compléments acquis, l’admission est possible au même titre que pour les
-étudiants remplissant les conditions de l’article 4, alinéa 1.
+sont demandés. Ceux-ci doivent être faits avant l’entrée à la Maîtrise
+universitaire spécialisée. Une fois ces compléments acquis, l’admission est
+possible au même titre que pour les étudiants remplissant les conditions de
+l’article 4, alinéa 1.
+
 3
 
-La Maîtrise en logopédie est une maîtrise spécialisée à laquelle aucun
-Bachelor universitaire ne donne automatiquement l'accès. L’admission se fait
-sur la base d’un dossier et d’une procédure d’admission destinée à déterminer
-si le candidat dispose des prédispositions professionnelles (compétences
-communicationnelles, orales et écrites) suffisantes. Cette procédure a lieu
-chaque année au semestre de printemps. Elle est définie dans une directive
-ratifiée par le rectorat.
-
-FO 2008 No 8
+La Maîtrise universitaire en logopédie est une maîtrise universitaire
+spécialisée à laquelle aucun Bachelor universitaire ne donne automatiquement
+l'accès. L’admission se fait sur la base d’un dossier et d’une procédure
+d’admission décrite à l’article 5. Cette procédure a lieu chaque année au
 1)
+
+Teneur selon A du 30 septembre 2009 (FO 2009 N° 47)
+o
+FO 2008 N 8
+2)
 RSN 416.10
-2
+3)
 Les dénominations masculines s’appliquent indifféremment aux femmes et aux hommes
+4)
+Teneur selon A du 30 septembre 2009 (FO 2009 N° 47)
+5)
+Teneur selon A du 30 septembre 2009 (FO 2009 N° 47)
 
 1
 
 416.312.2
+semestre de printemps, selon les délais prescrits par le décanat de la Faculté,
+sur proposition du responsable de la Maîtrise universitaire spécialisée.
 4
 
-Est admis à la Maîtrise, l’étudiant qui remplit les conditions de l’article 4,
-alinéa 1 ou 2, et qui a démontré lors de la procédure d’admission disposer des
-prédispositions professionnelles suffisantes. Cette admission est valable
-uniquement pour la rentrée universitaire qui suit la procédure d’admission lors
-de laquelle l’étudiant a été admis.
+Est admis à la Maîtrise universitaire spécialisée l’étudiant qui remplit les
+conditions de l’article 4, alinéa 1 ou 2 et qui a subi avec succès la procédure
+d’admission. L’admission n’est valable que pour la rentrée universitaire qui suit
+la procédure d’admission subie avec succès et pour autant que le candidat ait
+obtenu son Bachelor entre-temps.
+
+Limitation des
+admissions
+
+Art. 4bis6) 1La Maîtrise universitaire spécialisée en logopédie est une
+formation professionnalisante au sens du décret du Grand Conseil concernant
+l’admission des candidats à des formations professionnalisantes à l’Université
+de Neuchâtel, du 27 mai 20087).
+2
+
+Le nombre de candidats admis chaque année est ratifié par le rectorat sur
+proposition de la Faculté.
+
 Procédure
 d'admission
 
-Art. 5 1Un comité d’admission, composé du responsable de la Maîtrise ou de
-son suppléant, et de trois autres personnes dont une externe à l’Université, est
-nommé chaque année par le décanat sur proposition du responsable de la
-Maîtrise, en tenant compte de la directive régissant la procédure d’admission.
+Art. 58)
+
+1
+
+La procédure d’admission a pour but:
+
+– d’évaluer la motivation des candidats à se former à l’étude scientifique et
+clinique du langage, de la parole, de la communication et de leurs troubles;
+– d’évaluer les prédispositions professionnelles des candidats à exercer la
+logopédie (compétences de communication orales et écrites conformément
+aux règles émises par la CDIP concernant la reconnaissance des diplômes
+de hautes écoles de logopédie et de hautes écoles de psychomotricité);
+– de sélectionner les candidats en raison du nombre limité de places de
+stages.
 2
 
-La procédure d’admission permet au comité d’admission d’«évaluer les
-prédispositions professionnelles» des candidats à exercer la logopédie et de
-sélectionner les candidats en raison du nombre limité de places de stage.
+Un comité d’admission, composé du responsable de la Maîtrise universitaire
+spécialisée ou de son suppléant, et de trois autres personnes dont une externe
+à l’Université, est nommé chaque année par le décanat, sur proposition du
+responsable de la Maîtrise universitaire spécialisée.
 3
 
-Dans le délai d'inscription à la maîtrise universitaire spécialisée en logopédie,
-le candidat dépose un dossier dont le contenu exact est spécifié dans la
-directive régissant la procédure d’admission.
+Le comité d’admission a pour tâche d’évaluer le candidat sur la base:
+
+a) d’un dossier de candidature remis dans les formes et délais prescrits par le
+décanat de la Faculté;
+b) d’une épreuve écrite de 2h;
+c) d’un entretien individuel d’au max. 20 minutes en relation avec le dossier de
+candidature et l’épreuve écrite.
 4
 
-La procédure d’admission se fait sur la base du dossier, d’une épreuve écrite
-et d’un entretien. La directive régissant la procédure d’admission est édictée et
-précise son contenu et son déroulement. La directive ainsi que les exigences
-sont publiées sur le site de la logopédie au moins deux mois avant la fin du
-délai d’inscription à la Maîtrise spécialisée.
+Au terme de la procédure d’admission, le comité d’admission propose la liste
+des candidats retenus au décanat qui en fait ratifier le nombre par le rectorat,
+conformément à l’article 4 bis alinéa 2. Le service des immatriculations
+prononce l’admission sur la base du préavis du décanat.
+
 5
 
-Le comité d’admission propose au décanat la liste des candidats retenus. Ce
-dernier se prononce sur l'admission à la Maîtrise spécialisée et transmet sa
-décision au service académique.
+Le décanat de la Faculté, sur proposition du responsable de la Maîtrise
+universitaire spécialisée, est compétent pour fixer en fin d’année civile les
+délais péremptoires à respecter par les candidats à la procédure d’admission
+pour l’année universitaire suivante. Il fixe également les exigences de forme
+requises pour le dossier de candidature.
 
+6)
+7)
+8)
+
+2
+
+Introduit par A du 30 septembre 2009 (FO 2009 N°47)
+RSN 416.101.6
+Teneur selon A du 30 septembre 2009 (FO 2009 N° 47)
+
+416.312.2
 CHAPITRE 2
 Dispositions particulières
 Programme et
 durée d'études
 
-Art. 6 1La Maîtrise spécialisée en logopédie comporte 120 crédits ECTS
-répartis entre des cours et des séminaires, des stages et un mémoire de
-Maîtrise.
+Art. 69) 1La Maîtrise universitaire spécialisée en logopédie comporte 120
+crédits ECTS répartis entre des cours et des séminaires, des stages et un
+mémoire de Maîtrise.
 2
 
 Il se déroule en principe sur quatre semestres. La durée maximale des études
 est de 6 semestres. Un dépassement entraîne l'échec définitif. Sur requête
 motivée et pour de justes motifs, le doyen peut prolonger ce délai, sur préavis
-du responsable de la Maîtrise spécialisée.
+du responsable de la Maîtrise universitaire spécialisée.
 Inscription aux
 enseignements et
 aux évaluations
@@ -135,7 +187,7 @@ aux évaluations
 Art. 7 Les étudiants sont soumis aux dispositions de l’article 15 en ce qui
 concerne l’inscription aux enseignements, et des articles 16 à 30 en ce qui
 concerne les modes d’évaluation du règlement d’études et d’examens de la
-Maîtrise universitaire en lettres et sciences humaines, du 25 janvier 20063).
+Maîtrise universitaire en lettres et sciences humaines, du 25 janvier 200610).
 
 Stages
 
@@ -154,21 +206,22 @@ publique ou privée.
 Le stage clinique consiste en un stage pratique en institution publique ou
 privée. Il ne peut être effectué qu'après avoir obtenu tous les crédits
 correspondant aux enseignements des deux premiers semestres.
-3)
 
-2
-
-RSN 416.310.2
-
-416.312.2
 4
 
 Un seul échec en stage clinique est admis. Une prolongation est alors
 proposée.
+
 5
 
 Les autres modalités des stages et de leur évaluation sont définies dans le
 plan d'études et dans la directive régissant les stages.
+Place de stage
+
+Art. 8bis11) L’étudiant a la responsabilité de trouver une place pour son stage
+clinique, lequel doit être validé par le responsable de la Maîtrise universitaire
+spécialisée.
+
 Echec définitif
 
 Art. 9 Subit un échec définitif le candidat:
@@ -180,26 +233,38 @@ correspondant;
 – qui n’a pas obtenu les 120 crédits ECTS du programme dans la durée
 d’études maximum.
 
+9)
+
+Teneur selon A du 30 septembre 2009 (FO 2009 N° 47)
+RSN 416.310.2
+11)
+Introduit par A du 30 septembre 2009 (FO 2009 N° 47 )
+10)
+
+3
+
+416.312.2
 Conditions
 générales
 d'obtention de la
 Maîtrise
+universitaire
+spécialisée
 
-Art. 10 La Maîtrise spécialisée en logopédie est attribuée à l'étudiant qui
-remplit les conditions suivantes:
+Art. 1012) La Maîtrise universitaire spécialisée en logopédie est attribuée à
+l'étudiant qui remplit les conditions suivantes:
 a) être immatriculé à l'Université de Neuchâtel et inscrit à la faculté des lettres
 et sciences humaines;
 b) avoir été immatriculé au moins 3 semestres à l'Université de Neuchâtel;
 c) avoir acquis les 120 crédits ECTS prévus par le plan d'études.
 
 Acquisition de la
-maîtrise
-spécialisée pour
-les titulaires d'un
-diplôme
+Maîtrise universitaire spécialisée
+pour les titulaires
+d'un diplôme
 d'orthophonie logopédie
 
-Art. 11 Pour les titulaires du diplôme d’orthophonie – logopédie en 4 ans,
+Art. 1113) Pour les titulaires du diplôme d’orthophonie – logopédie en 4 ans,
 l‘article 42 du règlement d’études et d’examens de la Maîtrise universitaire en
 lettres et sciences humaines, du 25 janvier 2006, s'applique.
 
@@ -220,4 +285,10 @@ rectorat.
 
 Règlement ratifié par le rectorat le 16 janvier 2008.
 
-3
+12)
+13)
+
+4
+
+Teneur selon A du 30 septembre 2009 (FO 2009 N° 47)
+Teneur selon A du 30 septembre 2009 (FO 2009 N° 47)
