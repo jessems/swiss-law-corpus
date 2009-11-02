@@ -4,8 +4,8 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Accord complémentaire du 20 juillet 1972 à l'«Accord concernant les produits horlogers entre la Confédération suisse et la CEE ainsi que les États membres»"
 lang: "fr"
-version: "2009-10-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20091027/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20091027-fr-pdf-a.pdf"
+version: "2009-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20091103/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20091103-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 27 septembre 19721
 Instrument de ratification déposé par la Suisse le 21 décembre 1972
 Entré en vigueur pour la Suisse le 1er janvier 1973
 
-(Etat le 27 octobre 2009)
+(Etat le 3 novembre 2009)
 
 Le Conseil fédéral suisse,
 d’une part,
@@ -262,8 +262,8 @@ Nouvelle teneur selon le ch. I 1 de la D de la Commission mixte horlogère du 4 
 (RO 1994 3149). Mise à jour selon la modification de 1996 (RO 1996 2866), la modification de 1999 (RO 1999 1405), la modification du 1er juillet 1999 (RO 2000 82), les modifications de 2002 (RO 2002 81 454), les modifications du 30 août 2005 (RO 2005 4391),
 du 4 oct. 2005 (RO 2005 4683), les modifications entrées en vigueur le 11 oct. 2005
 (RO 2005 4701), le 30 août 2007 (RO 2007 4123), le 15 janv. 2008 (RO 2008 93), le
-25 nov. 2008 (RO 2008 5397 6259), le 4 août 2009 (RO 2009 3881) et le 27 oct. 2009
-(RO 2009 5289).
+25 nov. 2008 (RO 2008 5397 6259), le 4 août 2009 (RO 2009 3881), le 27 oct. 2009
+(RO 2009 5289) et le 3 nov. 2009 (RO 2009 5381).
 
 5
 
@@ -438,10 +438,14 @@ ISA 317/80, 111/2
 ISA 8162–111/2’’’
 ISA 125–73/4 51/2
 ISA 127–73/4
+120/1331–101/2
 122/133–73/4
+125/1301/6000
+125/1301/6001
+127/1301/6000
+127/1301/6001
 128/1331–83/4
 138/101–83/4
-120/1331–101/2
 130/103–101/2
 8153–111/2
 8155–111/2
@@ -450,10 +454,6 @@ ISA 127–73/4
 8161/202–111/2
 8161/204–111/2
 257/130–51/2
-J326/101–63/4 8
-J326/130–63/4 8
-J328/103–83/4
-J320/103–101/2
 
 Quartz analogique avec seconde au centre et date Hauteur 1,95 mm sur pont.
 Quartz analogique, 2 aiguilles, électroset par poussoir latéral
@@ -481,8 +481,12 @@ Quartz analogique, 2 aiguilles
 Quartz analogique, 2 aiguilles
 Quartz analogique, 2 aiguilles date
 Quartz analogique, 2 aiguilles date
-Quartz analogique, 3 aiguilles
+51/2 x 73/4
+51/2 x 73/4
+73/4
+73/4
 Quartz analogique, 2 aiguilles date
+Quartz analogique, 3 aiguilles
 Quartz analogique, 3 aiguilles date
 GMT alarme date réserve de marche quartz analogique
 Alarme date réserve de marche quartz analogique
@@ -495,14 +499,14 @@ Chronographe quartz analogique avec compteur 1/5 de seconde et
 Chronographe quartz analogique avec compteur 1/5 de seconde et
 30 minutes date et indicateur de phase de lune
 Quartz analogique, 2 aiguilles
-Quartz analogique, 3 aiguilles
-Quartz analogique, 2 aiguilles
-Quartz analogique, 3 aiguilles date
-Quartz analogique, 3 aiguilles date
 
 7
 
 0.632.290.131
+J326/101–63/4 8
+J326/130–63/4 8
+J328/103–83/4
+J320/103–101/2
 J321/103–111/2
 638–63/4 8
 2320/103–101/2
@@ -552,7 +556,9 @@ K83-104
 1198-101
 1198-103
 1198-104
+1198-105
 2331-103
+2334/1035
 8171-201
 8171-202
 8171-204
@@ -580,7 +586,9 @@ K83-104
 11 ½
 11 ½
 11 ½
+13
 11 ½
+143/4
 11 ½
 11 ½
 11 ½
@@ -589,34 +597,30 @@ K83-104
 
 8174-201
 8174-220
+8174/1880
+
+11 ½
+11 ½
+111/2
+
 8175
-8270
-8271
-8272
-1198-105
-9001-1300
-9001-7300
-9002-1300
+8176/1990
 
 11 ½
-11 ½
-11 ½
-11 ½
-11 ½
-11 ½
-13
-14
-14
-14
+111/2
 
-9002-7300
+8176/2050
 
-14
+111/2
 
 8
 
 Tarifs douaniers
 
+Quartz analogique, 3 aiguilles
+Quartz analogique, 2 aiguilles
+Quartz analogique, 3 aiguilles date
+Quartz analogique, 3 aiguilles date
 Quartz analogique, 3 aiguilles date
 Quartz analogique, 3 aiguilles
 Quartz analogique, 3 aiguilles date
@@ -655,7 +659,9 @@ Quartz analogique, 2 aiguilles, cœur métallique, date
 Quartz analogique, 3 aiguilles.
 Quartz analogique, 3 aiguilles, date.
 Quartz analogique, 3 aiguilles, date, jour.
+Quartz analogique, 3 aiguilles, date, jour.
 Quartz analogique, 3 aiguilles, date
+Quartz analogique, grande date
 Chronographe quartz analogique, date
 Chronographe quartz analogique, date à aiguille
 Chronographe quartz analogique, date, phase de lune
@@ -664,19 +670,36 @@ Chronographe quartz analogique, 4 aiguilles, date, jour à aiguille,
 alarme
 Chronographe quartz analogique, date, alarme
 Chronographe quartz analogique, jour, date, alarme
+Chronographe quartz analogique, 4 aiguilles, petite seconde, date,
+alarme
 Chronographe quartz analogique, 3 aiguilles, date, alarme sport.
-Chronographe quartz analogique, régate, date, alarme.
-Chronographe quartz analogique football, date.
-Chronographe quartz analogique marée, date.
-Quartz analogique, 3 aiguilles, date, jour.
-Quartz anadigit multifonctions, 2 aiguilles, chrono, alarme, LCD
-Quartz anadigit multifonctions, 2 aiguilles, chrono, alarme, LCD
-Quartz anadigit multifonctions, 2 aiguilles, mode boussole, chrono,
-alarme, LCD
-Quartz anadigit multifonctions, 2 aiguilles, mode boussole, chrono,
-alarme, LCD
+Chronographe quartz analogique, 5 aiguilles, petite seconde, date,
+alarme
+Chronographe quartz analogique, 4 aiguilles, petite seconde, date
 
 Produits horlogers – Ac. complémentaire avec la CEE
+
+8272/1190
+
+111/2
+
+8270
+8271
+8272
+9001-1300
+9001-7300
+9002-1300
+
+11 ½
+11 ½
+11 ½
+14
+14
+14
+
+9002-7300
+
+14
 
 9003-1300
 
@@ -702,12 +725,51 @@ Produits horlogers – Ac. complémentaire avec la CEE
 
 14
 
+9009/7300
+
+14
+
+9009/1300
+
+14
+
 9101-7300
 
 14
 
+9003/7301
+
+14
+
+9003/1301
+
+14
+
+9006/7310
+
+14
+
+9006/1310
+
+14
+
+8176/2050
+
+111/2
+
 0.632.290.131
 
+Chronographe quartz analogique, 4 aiguilles, petite seconde,
+marée, date
+Chronographe quartz analogique, régate, date, alarme.
+Chronographe quartz analogique football, date.
+Chronographe quartz analogique marée, date.
+Quartz anadigit multifonctions, 2 aiguilles, chrono, alarme, LCD
+Quartz anadigit multifonctions, 2 aiguilles, chrono, alarme, LCD
+Quartz anadigit multifonctions, 2 aiguilles, mode boussole, chrono,
+alarme, LCD
+Quartz anadigit multifonctions, 2 aiguilles, mode boussole, chrono,
+alarme, LCD
 Quartz anadigit multifonctions, 2 aiguilles, heure universelle, date,
 alarme LCD
 Quartz anadigit multifonctions, 2 aiguilles, heure universelle, date,
@@ -720,8 +782,21 @@ Quartz anadigit multifonctions, 2 aiguilles indépendantes, date,
 alarme, LCD
 Quartz anadigit multifonctions, 2 aiguilles indépendantes, date,
 alarme, LCD
+Quartz, anadigit, multifonctions, 2 aiguilles indépendantes, date,
+alarme, LCD
+Quartz, anadigit, multifonctions, 2 aiguilles indépendantes, date,
+alarme, LCD
 Quartz anadigit multifonctions, 2 aiguilles indépendantes, date,
 alarme, LCD
+Quartz, anadigit, multifonctions, 2 aiguilles indépendantes, date,
+alarme, LCD
+Quartz, anadigit, multifonctions, 2 aiguilles indépendantes, date,
+alarme, LCD
+Quartz, anadigit, multifonctions, 2 aiguilles indépendantes, date,
+alarme, LCD
+Quartz, anadigit, multifonctions, 2 aiguilles indépendantes, date,
+alarme, LCD
+Chronographe quartz analogique, 4 aiguilles, petite seconde, date
 
 Société Parrenin
 51/2–63/4 HP 6553
@@ -743,7 +818,6 @@ Société Parrenin
 12 HP 2640 D
 12 HP 2641 D
 131/2 HP 3640 D
-131/2 HP 3641 D
 
 Quartz analogique, 3 aiguilles, épaisseur 2,85 mm
 Quartz analogique, sans seconde
@@ -764,6 +838,15 @@ Echappement à chevilles, trotteuse centrale, calendrier, 18 000 A/h
 Echappement à chevilles, trotteuse centrale, 18 000 A/h
 Echappement à chevilles, trotteuse centrale, calendrier, 18 000 A/h
 Echappement à chevilles, trotteuse centrale, 18 000 A/h
+
+9
+
+0.632.290.131
+
+Tarifs douaniers
+
+131/2 HP 3641 D
+
 Echappement à chevilles, trotteuse centrale, calendrier, 18 000 A/h
 
 Hanhart GmbH
@@ -798,12 +881,6 @@ Compteur d’addition capacité, 15/30 min., Echap. à goupilles
 Compteur d’addition capacité, 30/60 min., Echap. ancre
 Compteur avec rattrapante capacité, 15/30 min., Echap. ancre
 Compteur avec rattrapante capacité, 15/30 min., Echap. ancre
-
-9
-
-0.632.290.131
-
-Tarifs douaniers
 
 PUW
 33/4×6 PUW 211
@@ -870,7 +947,8 @@ Société Comexhor Feba
 83/4" 2831
 83/4" 2821
 101/2" 2021
-111/2" 2121
+
+10
 
 quartz analogique avec seconde au centre entraînée
 à 120 pas/min. avec couple renforcé
@@ -880,6 +958,13 @@ quartz analogique sans seconde et avec date
 quartz analogique avec seconde et avec date
 quartz analogique sans seconde et avec date
 quartz analogique sans seconde et avec date
+
+Produits horlogers – Ac. complémentaire avec la CEE
+
+111/2" 2121
+
+0.632.290.131
+
 quartz analogique sans seconde et avec date
 
 Société TECHNOTIME
@@ -896,8 +981,13 @@ TT 7539–111/2
 TT 7549–111/2
 TT 7591–111/2
 TT 7599–111/2
-
-10
+TT 7334–13
+TT 7331–13
+TT 73310–13
+TT 7335–13
+TT 73350–13
+TT 731–131/4
+TT 741–131/4
 
 Quartz analogique, sans seconde
 Quartz analogique, seconde au centre, date, deuxième fuseau par
@@ -915,13 +1005,6 @@ Quartz analogique, seconde au centre, jour, date, mois, phase de lune
 Quartz analogique, seconde au centre, date, marée
 Quartz analogique, seconde au centre, marée, coefficient des marées,
 phase de lune, date
-
-Produits horlogers – Ac. complémentaire avec la CEE
-
-TT 7334–13
-
-0.632.290.131
-
 Quartz analogique, seconde au centre, deuxième fuseau et
 convertisseur
 Quartz analogique, seconde au centre, grande date à 12h
@@ -933,13 +1016,6 @@ Mouvement à ancre mécanique, double barillet, remontage
 automatique monodirectionnel
 Mouvement chronographe à ancre mécanique, roue à colonnes,
 remontage automatique monodirectionnel
-
-TT 7331–13
-TT 73310–13
-TT 7335–13
-TT 73350–13
-TT 731–131/4
-TT 741–131/4
 
 Société FRALSEN
 131/2
@@ -964,6 +1040,10 @@ M.365
 
 M.366
 
+141/4
+
+M322-00
+
 Quartz 3 aiguilles, date, calendrier perpétuel
 Quartz 3 aiguilles, date et jour, calendrier
 Quartz 4 aiguilles, date et boussole
@@ -981,6 +1061,44 @@ automatique de la déclinaison et 2e fuseau horaire
 Quartz 6 aiguilles, avec affichage des heures, minutes,
 secondes dans 24 villes du monde, date à guichet et
 heure d’été avec réglage des saisons
+Quartz 6 aiguilles avec affichage heure, minute,
+seconde, date à guichet, chronographe avec retour «à
+la volée» et
+2e fuseau horaire.
+
+11
+
+0.632.290.131
+
+Tarifs douaniers
+
+141/4
+
+M322-01
+
+141/4
+
+M323-00
+
+141/4
+
+M323-01
+
+141/4
+
+M324-00
+
+Quartz 6 aiguilles avec affichage heure, minute,
+seconde, date à guichet, chronographe multi cadrans
+avec indicateur linéaire et 2e fuseau horaire.
+Quartz 4 aiguilles, calendrier perpétuel avec affichage
+heure, minute, seconde, jour et date indiqué en format
+hebdomadaire.
+Quartz 6 aiguilles, calendrier perpétuel avec affichage
+heure, minute, seconde, date, mois et jour.
+Quartz 6 aiguilles avec affichage heure, minute,
+seconde dans 24 villes du monde, date à guichet et
+heure d’été avec réglage des saisons.
 
 Société Berthet Horlogerie
 FW98RM
@@ -997,8 +1115,10 @@ FW97SQ
 
 FW98AUTO 16 1/2
 FW98 RETRO 16 1/2
-FW98 REGUL16 1/2
+FW98 REGUL 16 1/2
 FW98WT
+
+12
 
 16 1/2
 
@@ -1015,11 +1135,3 @@ heure centrale, minute rétrograde à 12 h, petite seconde à 6 h
 Mouvement mécanique 17 rubis, 37.20 mm, H. 5.50 mm,
 compteur d’heure à 12 h, minute centrale, petite seconde à 6 h
 Mouvement mécanique 17 rubis, 37.20 mm, H. 5.50, heure centrale, compteur de minute à 12 h, petite seconde à 6 h
-
-11
-
-0.632.290.131
-
-12
-
-Tarifs douaniers
