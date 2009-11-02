@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 40"
 title: "Loi sur la statistique publique cantonale"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/175964/fr"
+version: "2009-11-03"
+source: "https://www.lexfind.ch/tolv/175965/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31467"
 format: "pdf"
 ---
@@ -83,9 +83,10 @@ représentants, si la représentativité et la comparabilité des résultats ou 
 
 Chapitre III Organisation de la statistique cantonale
 Art. 7 Autorité cantonale compétente
-1 Le Conseil d’Etat désigne comme autorité cantonale compétente (ci-après : autorité compétente) un office cantonal qui est l’organe central spécialisé en matière statistique. Elle est
-notamment chargée d’assurer la coordination de la statistique cantonale et d’entretenir les relations nécessaires aux niveaux fédéral et régional, de réaliser les principales enquêtes
-statistiques dans le canton, de gérer, stocker et documenter les informations statistiques cantonales et d’en assurer la diffusion.
+1 1 Le Conseil d​Etat désigne comme autorité cantonale compétente (ci-après : autorité compétente) un office cantonal qui est l​organe central spécialisé en matière statistique. Elle est
+notamment chargée d​assurer la coordination de la statistique cantonale et d​entretenir les relations nécessaires aux niveaux fédéral et régional, de réaliser les principales enquêtes
+statistiques dans le canton, de gérer, stocker et documenter les informations statistiques cantonales et d​en assurer la diffusion. L'autorité compétente est habilitée à utiliser le numéro
+d'assuré au sens de l'article 50c de la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, dans l'accomplissement de ses tâches légales.(5)
 2 Le règlement d’exécution précise les fonctions attribuées à l’autorité compétente.
 3 L’autorité compétente peut effectuer pour des tiers des travaux de durée limitée, tels que conseils, analyses, recherches, liés à la statistique cantonale, si ces derniers prennent en
 charge les frais occasionnés ou fournissent le personnel nécessaire.
@@ -196,9 +197,11 @@ Entrée en vigueur
 
 29.06.2001
 18.09.2008
+03.04.2009
 
 16.08.2001
 01.01.2009
+03.11.2009
 
 Modifications :
 1. n.t. : 18/3
@@ -207,3 +210,4 @@ n.t. : 15/4, chap. VI;
 a. : 17
 3. n.t. : 18/3 phr. 1
 4. n.t. : 15/4; a. : 5/2
+5. n. : 7/1 phr. 3
