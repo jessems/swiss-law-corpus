@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 05"
 title: "Loi sur le séjour et l’établissement des Confédérés"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/170060/fr"
+version: "2009-11-03"
+source: "https://www.lexfind.ch/tolv/170061/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30906"
 format: "pdf"
 ---
@@ -25,15 +25,13 @@ Art. 1 Obligation de s'annoncer
 Principe
 
 1 Tout citoyen suisse a le droit de s'établir en un lieu quelconque du pays.
-2 Tout Confédéré, non domicilié dans le canton, qui entend s'y établir, y séjourner ou y exercer une activité lucrative doit s'annoncer auprès de l'autorité communale compétente de son
-lieu de résidence (ci-après : la commune) ou de l'office cantonal de la population (ci-après : l’office) dans les 15 jours qui suivent son arrivée.
+2 Tout Confédéré non domicilié dans le canton qui entend s'y établir, y séjourner ou y exercer une activité lucrative doit s'annoncer auprès de l'autorité communale compétente de son
+lieu de résidence (ci-après : la commune) ou de l'office cantonal de la population (ci-après : l'office) dans les 14 jours qui suivent son arrivée.(1)
 3 De même, celui qui entend s'établir hors du canton, mettre fin à son séjour ou cesser son activité lucrative doit l'annoncer à la commune ou à l'office avant son départ.
-Art. 2 Exceptions
+Art. 2 (1) Exceptions
 Sont dispensés de l'obligation de s'annoncer :
-a) les personnes qui séjournent dans le canton pour une durée n'excédant pas 3 mois;
-b) celles qui séjournent dans un établissement hospitalier pour y être soignées;
-c) celles qui sont internées dans une maison d'éducation au travail ou un pénitencier;
-d) les salariés domiciliés dans un autre canton ou à l'étranger.
+a) les personnes qui séjournent dans le canton pour une durée n'excédant pas 3 mois au cours de la même année civile;
+b) les salariés domiciliés dans un autre canton ou à l'étranger.
 Art. 3 Tâches des communes
 1 Les communes sont chargées de l'application de la loi.
 2 Elles ont notamment pour tâches :
@@ -62,7 +60,8 @@ Domicile
 2 Une personne est réputée avoir son domicile dans le canton lorsqu’elle y réside avec l’intention de s’y établir durablement et d’y avoir le centre de ses intérêts.
 Séjour
 
-3 Sont considérées comme séjournant dans le canton les personnes qui y résident dans un but particulier et pour une durée limitée.
+3 Sont considérées comme séjournant dans le canton les personnes qui y résident dans un but particulier et pour une durée d'au moins 3 mois consécutifs ou répartis sur une même
+année civile.(1)
 But particulier
 
 4 Par but particulier assigné au séjour, il faut notamment entendre les études, les stages de formation, l'apprentissage ou le placement au pair dans une famille.
@@ -91,7 +90,7 @@ Art. 11 Avis obligatoire
 1 Les titulaires d'un certificat doivent communiquer aux communes ou à l'office tout changement survenant dans leur état personnel, tel que mariage, divorce, veuvage, naissance,
 changement de nom.
 2 En outre, les communes ou l'office doivent être avisés de tout changement d'adresse.
-3 Les communications doivent parvenir aux communes ou à l'office dans le mois qui suit la modification intervenue.
+3 Les communications doivent parvenir aux communes ou à l'office dans les 14 jours qui suivent la modification intervenue. (1)
 Art. 12 Dispositions pénales
 1 Est passible d'une amende de 1 000 F au plus :
 a) celui qui séjourne dans le canton sans s'être annoncé alors qu'il avait l'obligation de le faire;
@@ -120,10 +119,17 @@ F 2 05
 
 L sur le séjour et l’établissement des Confédérés
 
-Modification : néant
-
 Date d'adoption
-28.08.2008
 
 Entrée en vigueur
+
+28.08.2008
+
 01.09.2009
+
+03.04.2009
+
+03.11.2009
+
+Modifications :
+1. n.t. : 1/2, 2 6/3, 11/3
