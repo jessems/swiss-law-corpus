@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 13.01"
 title: "Règlement d’application de la loi sur l’imposition des personnes physiques – Impôt sur la fortune"
 lang: "fr"
-version: "2008-11-20"
-source: "https://www.lexfind.ch/tolv/175855/fr"
+version: "2009-11-05"
+source: "https://www.lexfind.ch/tolv/175856/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31459"
 format: "pdf"
 ---
@@ -67,12 +67,12 @@ Art. 3 Principes
 sur le marché immobilier entre le 1er janvier de l’année précédant l’année fiscale et le 30 juin de l’année fiscale.
 2 Demeure réservée la catégorie des immeubles HBM, HLM, HCM et HM, soumis au régime institué par la loi générale sur le logement et la protection des locataires, du 4 décembre
 1977, pour lesquels le taux de capitalisation est fondé sur le taux de rendement moyen admis, durant l’année fiscale, par l’office financier du logement.
-Art. 4 (7) Taux de capitalisation
-Pour l’année fiscale 2008, les taux de capitalisation des immeubles locatifs sont les suivants :
+Art. 4 (8) Taux de capitalisation
+Pour l’année fiscale 2009, les taux de capitalisation des immeubles locatifs sont les suivants :
 a) 4,96% pour les immeubles de logements dont l’âge est inférieur à 20 ans au 31 décembre ou à la fin de l’assujettissement;
-b) 6,75% pour les immeubles de logements dont l’âge est égal ou supérieur à 20 ans au 31 décembre ou à la fin de l’assujettissement;
+b) 6,37% pour les immeubles de logements dont l’âge est égal ou supérieur à 20 ans au 31 décembre ou à la fin de l’assujettissement;
 c) 7,00% pour les immeubles HBM, HLM, HCM, et HM;
-d) 5,56% pour les immeubles commerciaux et autres immeubles locatifs.
+d) 5,46% pour les immeubles commerciaux et autres immeubles locatifs.
 
 Chapitre IV Dispositions finales et transitoires
 Art. 5 Entrée en vigueur
@@ -102,6 +102,7 @@ Entrée en vigueur
 06.12.2006
 07.11.2007
 12.11.2008
+28.10.2009
 
 31.12.2002
 04.12.2003
@@ -110,6 +111,7 @@ Entrée en vigueur
 14.12.2006
 15.11.2007
 20.11.2008
+05.11.2009
 
 Modifications :
 1. n.t. : 4
@@ -119,3 +121,4 @@ Modifications :
 5. n.t. : 4
 6. n.t. : 4
 7. n.t. : 4
+8. n.t. : 4
