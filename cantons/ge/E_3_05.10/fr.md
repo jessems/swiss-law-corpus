@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 3 05.10"
 title: "Règlement fixant le tarif des greffes en matière civile"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/170075/fr"
+version: "2009-11-05"
+source: "https://www.lexfind.ch/tolv/170076/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30907"
 format: "pdf"
 ---
@@ -137,12 +137,13 @@ plus par tranche ou fraction de tranche de 1 000 000 F
 réservés.
 Art. 12 Cause de nature non pécuniaire
 La mise au rôle d’une cause de nature non pécuniaire donne lieu à l’émolument suivant :
-a) mesures protectrices de l’union conjugale ou du partenariat enregistré
+a) mesures protectrices de l’union conjugale ou du partenariat enregistré, mesures
+fondées sur l'article 28b du code civil
 en première instance
 en appel
 
 150 F
-300 F (3)
+300 F (4)
 
 b) séparation de biens
 
@@ -154,10 +155,12 @@ dissolution judiciaire du partenariat enregistré, modification des effets acces
 600 F (3)
 
 d) mesures provisoires, en appel
+
+400 F (2)
+
 e) causes dont la Cour de justice connaît en instance unique
 f) autres demandes
 
-400 F (2)
 4 000 F(2)
 800 F (2)
 
@@ -174,8 +177,9 @@ Art. 17(2) Révision
 Une demande en révision fondée sur les articles 156 à 159 de la loi de procédure civile, du 10 avril 1987, donne lieu à un émolument de mise au rôle de 800 F.
 Art. 18(2) Appel sur les dépens
 Un appel portant uniquement sur la répartition des dépens donne lieu à un émolument de mise au rôle de 400 F.
-Art. 19(2) Mesures provisionnelles
-En matière de mesures provisionnelles, une requête ou un recours donne lieu à un émolument de mise au rôle de 800 F.
+Art. 19(4) Mesures provisionnelles
+1 En matière de mesures provisioinnelles, une requête ou un recours donne lieu à un émolument de mise au rôle de 800 F.
+2 En matière de mesures provisionnelles fondées sur l'article 28c du code civil, une requête ou un recours donne lieu à un émolument de mise au rôle de 300 F.
 Art. 20(2) Procédure sommaire
 Une requête soumise à la procédure sommaire, sous réserve de l’article 19, donne lieu à un émolument de mise au rôle de 400 F.
 Art. 21(2) Droit de la famille et du partenariat enregistré (3)
@@ -212,9 +216,9 @@ un émolument de décision de 200 F à 1 000 F.
 Art. 28(2) Récusation
 Le rejet ou l’irrecevabilité d’une demande de récusation donne lieu à un émolument de décision de 200 F à 2 000 F.
 Art. 29(2) Commission rogatoire
+
 L’exécution d’une commission rogatoire émanant d’une autorité étrangère ou d’une juridiction arbitrale donne lieu à un émolument de 500 F à 100 000 F.
 Art. 30 Sentence arbitrale
-
 1 Le dépôt d’une sentence arbitrale ou la délivrance d’un certificat de force exécutoire donne lieu à l’émolument suivant pour une valeur litigieuse :
 a) inférieure à 10 000 F
 
@@ -319,6 +323,7 @@ Un appel taxé conformément à l'article 42 peut, en fin de procédure, donner 
 Section 2 Emoluments de greffe
 Art. 43(2) Recours au Tribunal fédéral
 Le dépôt d’un recours au Tribunal fédéral dans une cause dont la valeur litigieuse est supérieure à 30 000 F donne lieu, frais de copie inclus, à un émolument de 100 F.
+
 Art. 44 Reproduction d’actes
 La reproduction d’un acte ou d’un document donne lieu, par page, à un émolument de 1 F.
 
@@ -401,9 +406,9 @@ b) codicille
 100 F
 
 2 L’émolument peut être réduit ou supprimé si la succession est insolvable ou si le testament est caduc, révoqué ou sans objet.
+
 3 Un avis à un exécuteur testamentaire ou une communication de dispositions testamentaires, en vertu des articles 517 et 558 du code civil suisse, donne lieu à un émolument de 50
 F.(2)
-
 Art. 62(2) Certificat d’héritier
 La délivrance d’un certificat d’héritier donne lieu à un émolument de 200 F à 350 F.
 Art. 63 Bénéfice d’inventaire
@@ -480,3 +485,5 @@ n.t. : 2/1, 3, 4/2-3, 5/1e, 10, 11/1, 12/a-b, 12/d-f, 15, 16/1, 17-22, 26/1, 27-
 du titre II), 36/1-2, 37, 38-40, 41/3a, sections 1 du chap. III du titre II, 42, 43, 46-49, 50/3a, 51-53, 54/3a, 55/2, 56/1, 58/1, 59-60, 61/3, 62, 63/a-b, 63/d, 64/a-b, 65, 69
 3. n.t. : 12/a, 12/c, 21 (note), 21/5
 01.11.2006 01.01.2007
+4. n.t. : 12/a, 19
+28.10.2009 05.11.2009
