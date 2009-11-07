@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/52"
 title: "Verordnung vom 31. Oktober 2007 über die Familienzulagen (Familienzulagenverordnung; FamZV)"
 short: "FamZV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-52-20090101-de-pdf-a.pdf"
+version: "2009-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20091108/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-52-20091108-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,8 +15,8 @@ Verordnung
 
 836.21
 
-(Familienzulagenverordnung; FamZV)
-vom 31. Oktober 2007 (Stand am 1. Januar 2009)
+(Familienzulagenverordnung, FamZV)
+vom 31. Oktober 2007 (Stand am 8. November 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 Absatz 3, 13 Absatz 4 und 27 Absatz 1
@@ -69,8 +69,7 @@ ein Anspruch auf Familienzulagen nach dem FamZG besteht; und
 b.
 
 die Mutter während der neun Monate unmittelbar vor der Geburt des Kindes
-Wohnsitz oder gewöhnlichen Aufenthalt nach Artikel 13 des Bundesgesetzes vom 6. Oktober 20003 über den Allgemeinen Teil des Sozialversicherungsrechts in der Schweiz hat; erfolgt die Geburt vorzeitig, so wird die
-erforderliche Dauer des Wohnsitzes oder des gewöhnlichen Aufenthaltes in
+Wohnsitz oder gewöhnlichen Aufenthalt nach Artikel 13 des Bundesgesetzes vom 6. Oktober 20003 über den Allgemeinen Teil des Sozialversicherungsrechts in der Schweiz hat; erfolgt die Geburt vorzeitig, so wird die erforderliche Dauer des Wohnsitzes oder des gewöhnlichen Aufenthaltes in
 der Schweiz gemäss Artikel 27 der Verordnung vom 24. November 20044
 zum Erwerbsersatzgesetz herabgesetzt.
 
@@ -158,8 +157,7 @@ des Kindes bezahlte Betrag die maximale volle Waisenrente der AHV nicht
 
 b.
 
-sie an den Unterhalt des Kindes, das nicht in ihrem Haushalt lebt, einen
-Betrag von mindestens der maximalen vollen Waisenrente der AHV zahlt.
+sie an den Unterhalt des Kindes, das nicht in ihrem Haushalt lebt, einen Betrag von mindestens der maximalen vollen Waisenrente der AHV zahlt.
 
 Art. 7
 
@@ -261,10 +259,9 @@ Dauer des Anspruchs nach Erlöschen des Lohnanspruchs;
 Koordination
 (Art. 13 Abs. 1, 2 und 4 FamZG)
 
-1 Ist
+1 Ist der Arbeitnehmer oder die Arbeitnehmerin aus einem der in Artikel 324a Ab-
 
-der Arbeitnehmer oder die Arbeitnehmerin aus einem der in Artikel 324a
-Absätze 1 und 3 des Obligationenrechts (OR)10 genannten Gründe an der Arbeitsleistung verhindert, so werden die Familienzulagen nach Eintritt der Arbeitsverhinderung noch während des laufenden Monats und der drei darauf folgenden Monate
+sätze 1 und 3 des Obligationenrechts (OR)10 genannten Gründe an der Arbeitsleistung verhindert, so werden die Familienzulagen nach Eintritt der Arbeitsverhinderung noch während des laufenden Monats und der drei darauf folgenden Monate
 ausgerichtet, auch wenn der gesetzliche Lohnanspruch erloschen ist.
 10
 
@@ -399,13 +396,16 @@ SR 831.10
 
 Verordnung
 
+d.13 Asylsuchende, vorläufig Aufgenommene, Schutzbedürftige ohne Aufenthaltsbewilligung und weggewiesene Personen mit Anspruch auf Nothilfe
+nach Artikel 82 des Asylgesetzes vom 26. Juni 199814, deren Beiträge nach
+Artikel 14 Absatz 2bis des AHVG noch nicht festgesetzt sind.
 Art. 17
 
 Bemessung des Einkommens der Nichterwerbstätigen
 (Art. 19 Abs. 2 FamZG)
 
 Für die Bemessung des Einkommens der Nichterwerbstätigen ist das steuerbare
-Einkommen nach dem Bundesgesetz vom 14. Dezember 199013 über die direkte
+Einkommen nach dem Bundesgesetz vom 14. Dezember 199015 über die direkte
 Bundessteuer massgebend.
 Art. 18
 
@@ -433,6 +433,10 @@ Arbeitnehmer, an Nichterwerbstätige und, soweit die Kantone solche Regelungen
 kennen, an Selbstständigerwerbende.
 2 Die Statistik enthält insbesondere Angaben über:
 
+13
+14
+15
+
 a.
 
 die Familienausgleichskassen, die ihnen angeschlossenen Arbeitgeber und
@@ -441,6 +445,17 @@ die der Beitragspflicht unterstellten Einkommen;
 b.
 
 die Finanzierung der Familienzulagen und der Verwaltungskosten;
+
+Eingefügt durch Ziff. I der V vom 28. Okt. 2009, in Kraft seit 8. Nov. 2009
+(AS 2009 5367).
+SR 142.31
+SR 642.11
+
+7
+
+836.21
+
+Familienzulagen
 
 c.
 
@@ -454,16 +469,6 @@ die anspruchsberechtigten Personen und die Kinder.
 
 für Sozialversicherungen erlässt Weisungen über die Erhebung der Daten und deren
 Zusammenstellung und Aufbereitung nach Kantonen.
-
-13
-
-SR 642.11
-
-7
-
-836.21
-
-Familienzulagen
 
 7. Abschnitt: Schlussbestimmungen
 Art. 21
@@ -506,11 +511,11 @@ Anhang
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Rahmenverordnung BPG vom 20. Dezember 200014
+1. Rahmenverordnung BPG vom 20. Dezember 200016
 Art. 10
 …
 
-2. Bundespersonalverordnung vom 3. Juli 200115
+2. Bundespersonalverordnung vom 3. Juli 200117
 Art. 38 Abs. 1
 …
 Art. 44 Abs. 2 Bst. h und i
@@ -526,8 +531,8 @@ Art. 62 Abs. 2
 Art. 83 Abs. 2 und 3
 …
 
-14
-15
+16
+17
 
 SR 172.220.11. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 172.220.111.3. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
@@ -541,7 +546,7 @@ Familienzulagen
 Art. 86 Abs. 1
 …
 
-3. Verordnung vom 11. November 195216 über die Familienzulagen
+3. Verordnung vom 11. November 195218 über die Familienzulagen
 in der Landwirtschaft
 Art. 1 Abs. 3
 Aufgehoben
@@ -552,7 +557,7 @@ Art. 2a
 Art. 3b
 …
 
-16
+18
 
 10
 
