@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/52"
 title: "Ordinanza del 31 ottobre 2007 sugli assegni familiari (OAFami)"
 short: "OAFami"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-52-20090101-it-pdf-a.pdf"
+version: "2009-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20091108/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-52-20091108-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli assegni familiari
 836.21
 
 (OAFami)
-del 31 ottobre 2007 (Stato 1° gennaio 2009)
+del 31 ottobre 2007 (Stato 8 novembre 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 capoverso 3, 13 capoverso 4 e 27 capoverso 1 della legge
@@ -377,7 +377,7 @@ Art. 16
 Persone prive di attività lucrativa
 (art. 19 cpv. 1 LAFam)
 
-Non sono considerate persone prive di attività lucrativa ai sensi della LAFam:
+Non sono considerati persone prive di attività lucrativa ai sensi della LAFam:12
 a.
 
 le persone che percepiscono una rendita di vecchiaia AVS dopo aver raggiunto l’età ordinaria di pensionamento;
@@ -389,34 +389,46 @@ le persone non separate il cui coniuge esercita un’attività lucrativa indipen
 c.
 
 le persone i cui contributi all’AVS sono ritenuti pagati conformemente
-all’articolo 3 capoverso 3 LAVS12.
+all’articolo 3 capoverso 3 LAVS13;
+
+d.14 i richiedenti l’asilo, gli stranieri ammessi a titolo provvisorio, le persone
+bisognose di protezione non titolari di un permesso di dimora e le persone
+colpite da una decisione di allontanamento che hanno diritto al soccorso
+d’emergenza conformemente all’articolo 82 della legge del 26 giugno
+199815 sull’asilo i cui contributi secondo l’articolo 14 capoverso 2bis LAVS
+non sono ancora stati fissati.
+
+11
+12
+13
+14
+15
+
+6
+
+RS 611.0
+Nuovo testo giusta il n. I dell'O del 28 ott. 2009, in vigore dall'8 nov. 2009
+(RU 2009 5367).
+RS 831.10
+Introdotta dal n. I dell'O del 28 ott. 2009, in vigore dall'8 nov. 2009 (RU 2009 5367).
+RS 142.31
+
+836.21
+
+Ordinanza
 
 Art. 17
 
 Determinazione del reddito delle persone prive di attività lucrativa
 (art. 19 cpv. 2 LAFam)
 
-Per la determinazione del reddito delle persone prive di attività lucrativa è determinante il reddito imponibile secondo la legge federale del 14 dicembre 199013
+Per la determinazione del reddito delle persone prive di attività lucrativa è determinante il reddito imponibile secondo la legge federale del 14 dicembre 199016
 sull’imposta federale diretta.
 Art. 18
 
 Regolamentazioni cantonali più favorevoli
 
 I Cantoni possono stabilire regolamentazioni più favorevoli per gli aventi diritto.
-
-11
-12
-13
-
-6
-
-RS 611.0
-RS 831.10
-RS 642.11
-
-836.21
-
-Ordinanza
 
 Sezione 5: Diritto di ricorso delle autorità
 Art. 19
@@ -458,6 +470,16 @@ gli aventi diritto e i figli.
 
 L’Ufficio federale delle assicurazioni sociali emana direttive concernenti la rilevazione, il trattamento e la classificazione dei dati per Cantone.
 
+16
+
+RS 642.11
+
+7
+
+836.21
+
+Assegni familiari
+
 Sezione 7: Disposizioni finali
 Art. 21
 
@@ -471,12 +493,7 @@ Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’Allegato.
 
-7
-
-836.21
 Art. 23
-
-Assegni familiari
 
 Disposizioni transitorie
 
@@ -505,11 +522,11 @@ Allegato
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
 
-1. Ordinanza quadro LPers del 20 dicembre 200014
+1. Ordinanza quadro LPers del 20 dicembre 200017
 Art. 10
 …
 
-2. Ordinanza del 3 luglio 200115 sul personale federale
+2. Ordinanza del 3 luglio 200118 sul personale federale
 Art. 38 cpv. 1
 …
 Art. 44 cpv. 2 lett. h e i
@@ -525,8 +542,8 @@ Art. 62 cpv. 2
 Art. 83 cpv. 2 e 3
 …
 
-14
-15
+17
+18
 
 RS 172.220.11. La modifica qui appresso é inserita nell’O menzionata.
 RS 172.220.111.3. Le modifiche qui appresso sono inserite nell’O menzionata.
@@ -540,7 +557,7 @@ Assegni familiari
 Art. 86 cpv. 1
 …
 
-3. Ordinanza dell’11 novembre 195216 sugli assegni familiari
+3. Ordinanza dell’11 novembre 195219 sugli assegni familiari
 nell’agricoltura
 
 Art. 1 cpv. 3
@@ -552,7 +569,7 @@ Art. 2a
 Art. 3b
 …
 
-16
+19
 
 10
 
