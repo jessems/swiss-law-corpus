@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/52"
 title: "Ordonnance du 31 octobre 2007 sur les allocations familiales (OAFam)"
 short: "OAFam"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-52-20090101-fr-pdf-a.pdf"
+version: "2009-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20091108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-52-20091108-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,9 @@ sur les allocations familiales
 836.21
 
 (OAFam)
-du 31 octobre 2007 (Etat le 1er janvier 2009)
+du 31 octobre 2007 (Etat le 8
+
+novembre 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 3, 13, al. 4, et 27, al. 1, de la loi du 24 mars 2006 sur les
@@ -76,11 +78,11 @@ Allocations familiales
 
 ou de la résidence habituelle en Suisse est réduite conformément à l’art. 27
 du règlement du 24 novembre 2004 sur les allocations pour perte de gain4.
-4 Lorsque plusieurs personnes peuvent faire valoir un droit à l’allocation de nais-
+4 Lorsque plusieurs personnes peuvent faire valoir un droit à l’allocation de naissan-
 
-sance pour le même enfant, le droit à cette prestation appartient à la personne qui a
-droit aux allocations familiales pour cet enfant. Si l’allocation de naissance du
-second ayant droit est plus élevée, ce dernier a droit au versement de la différence.
+ce pour le même enfant, le droit à cette prestation appartient à la personne qui a droit
+aux allocations familiales pour cet enfant. Si l’allocation de naissance du second
+ayant droit est plus élevée, ce dernier a droit au versement de la différence.
 Art. 3
 
 Allocation d’adoption
@@ -394,8 +396,7 @@ LAFam:
 
 a.
 
-les personnes qui ont atteint l’âge ordinaire de la retraite et touchent une
-rente de vieillesse de l’AVS;
+les personnes qui ont atteint l’âge ordinaire de la retraite et touchent une rente de vieillesse de l’AVS;
 
 b.
 
@@ -405,7 +406,7 @@ au sens de l’AVS ou touche une rente de vieillesse de l’AVS;
 c.
 
 les personnes dont les cotisations à l’AVS sont considérées comme payées
-au sens de l’art. 3, al. 3, LAVS12.
+au sens de l’art. 3, al. 3, LAVS12;
 
 RS 611.0
 RS 831.10
@@ -414,13 +415,16 @@ RS 831.10
 
 Ordonnance
 
+d.13 les requérants d’asile, les personnes admises à titre provisoire, les personnes
+à protéger qui ne sont pas titulaires d’une autorisation de séjour et les personnes frappées d’une décision de renvoi qui, en vertu de l’art. 82 de la loi
+du 26 juin 1998 sur l’asile14, ont droit à l’aide d’urgence tant que leurs cotisations n’ont pas été fixées conformément à l’art. 14, al. 2bis LAVS.
 Art. 17
 
 Calcul du revenu des personnes sans activité lucrative
 (art. 19, al. 2, LAFam)
 
 Pour le calcul du revenu des personnes sans activité lucrative, le revenu imposable
-selon la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct13 est déterminant.
+selon la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct15 est déterminant.
 Art. 18
 
 Réserve en faveur du droit cantonal
@@ -455,8 +459,22 @@ cantons prévoient un tel régime, aux personnes de condition indépendante.
 
 a.
 
+13
+14
+15
+
 les caisses de compensation pour allocations familiales, les employeurs qui
 leur sont affiliés et les revenus soumis à cotisations;
+Introduite par le ch. I de l'O du 28 oct. 2009, en vigueur depuis le 8 nov. 2009
+(RO 2009 5367).
+RS 142.31
+RS 642.11
+
+7
+
+836.21
+
+Allocations familiales
 
 b.
 
@@ -474,16 +492,6 @@ les ayants droit et les enfants.
 
 tions familiales. L’office édicte des directives sur la collecte des données et leur
 présentation et traitement par canton.
-
-13
-
-RS 642.11
-
-7
-
-836.21
-
-Allocations familiales
 
 Section 7
 
@@ -530,12 +538,12 @@ Annexe
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-1. Ordonnance-cadre LPers du 20 décembre 200014
+1. Ordonnance-cadre LPers du 20 décembre 200016
 Art. 10
 …
 
 2. Ordonnance du 3 juillet 2001
-sur le personnel de la Confédération (OPers)15
+sur le personnel de la Confédération (OPers)17
 Art. 38, al. 1
 …
 Art. 44, al. 2, let. h et i
@@ -549,8 +557,8 @@ Art. 51b
 Art. 62, al. 2
 …
 
-14
-15
+16
+17
 
 RS 172.220.11. La modification mentionnée ci-dessous est insérée dans ladite
 ordonnance.
@@ -569,7 +577,7 @@ Art. 86, al. 1
 …
 
 3. Règlement du 11 novembre 1952 sur les allocations familiales
-dans l’agriculture16
+dans l’agriculture18
 Art. 1, al. 3
 Abrogé
 Art. 2
@@ -579,7 +587,7 @@ Art. 2a
 Art. 3b
 …
 
-16
+18
 
 10
 
