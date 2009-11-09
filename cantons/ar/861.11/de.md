@@ -1,0 +1,216 @@
+---
+jurisdiction: "AR"
+number: "861.11"
+title: "Feuerwehrkonzept"
+lang: "de"
+version: "2009-11-10"
+source: "https://ar.clex.ch/api/de/texts_of_law/861.11/versions/451/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/2611"
+format: "lexwork"
+---
+
+861.11
+
+Feuerwehrkonzept
+
+vom 10.11.2009 (Stand 10.11.2009)
+
+Der Regierungsrat von Appenzell Ausserrhoden,
+
+gestützt auf Art. 18 Abs. 1 der Verordnung vom 23. Oktober 1995 über den Feuerschutz[^1],
+
+erlässt:
+
+# (1.) 1. Abschnitt: Konzeptgrundlage
+
+###### Art. 1
+
+<sup>1</sup> Dieses Konzept stützt sich auf das Feuerwehrkonzept 2000 plus[^2] ab.
+
+# (2.) 2. Abschnitt: Organisation und Einsatz
+
+## (2.1.) I. Einteilungskriterien
+
+###### Art. 2 Organisationseinheit
+
+<sup>1</sup> Eine Feuerwehr-Organisationseinheit umfasst in der Regel eine Bevölkerungszahl von mindestens 2500 Einwohnern.
+
+<sup>2</sup> Art und Umfang der Zusammenlegung oder Fusion von Gemeindefeuerwehren liegen im Ermessen der Gemeinden.
+
+<sup>3</sup> In den drei Regionen Hinterland, Mittelland und Vorderland ist je eine Stützpunktfeuerwehr zu betreiben.
+
+<sup>4</sup> Die restlichen Organisationseinheiten sind als Ortsfeuerwehr eingeordnet.
+
+<sup>5</sup> Zusammenschlüsse über die Kantonsgrenzen sind unter Berücksichtigung der Interkantonalen Vereinbarung über die Zusammenarbeit im Feuerwehrwesen[^3] möglich.
+
+###### Art. 3 Einordnung
+
+<sup>1</sup> Die Einordnung der Feuerwehren erfolgt in Anlehnung an die Richtlinien des Schweizerischen Feuerwehrverbandes für die Organisation der Feuerwehren[^4].
+
+###### Art. 4 Sollbestand
+
+<sup>1</sup> Die Berechnung des Sollbestandes für eine Organisationseinheit erfolgt aufgrund der Vorgaben im Feuerwehrkonzept 2000 plus nach folgenden Kriterien:
+
+- a) Anzahl Einwohner;
+- b) Gebäudeversicherungswert;
+- c) Elementarrisiko;
+- d) technische Risiken (Störfallverordnung);
+- e) speziell gefährdete Objekte;
+- f) Topografie und Verkehrswege;
+- g) Erschliessungsgrad des bewohnten Gebietes mit Löschwasser (Hydrantennetz, Sämmler).
+
+<sup>2</sup> In gewissen Fällen können weitere Kriterien miteinbezogen werden wie: Stützpunktfunktion, grosse Anzahl Heime, Hotels oder Spitäler, Standort Rettungsgerät, Anfahrtszeit der Nachbarhilfe, Hauptverkehrsachsen, spezielle Risiken (Chemie) usw.
+
+<sup>3</sup> Die Berechnung des Sollbestandes für die Alarmsamariter stützt sich auf den Sollbestand der Feuerwehrorganisation.
+
+<sup>4</sup> Die Sollbestände werden durch den Verwaltungsrat der Assekuranz von Appenzell Ausserrhoden (Assekuranz) genehmigt.
+
+###### Art. 5 Dienstgrade
+
+<sup>1</sup> Der kantonale Feuerwehrinspektor oder die kantonale Feuerwehrinspektorin führt in der Regel den Grad des Oberstleutnants.
+
+<sup>2</sup> Für die Verleihung von Dienstgraden bei den Feuerwehren gilt in der Regel:
+
+| Funktion | Grad | Grad Stellvertreter |
+|---|---|---|
+| Kommando Stützpunktfeuerwehr | Major | Hauptmann |
+| Kommando Ortsfeuerwehr/Feuerwehrverbund | Hauptmann | Oberleutnant |
+| Zugs- oder Abteilungschef bzw. -chefin | Leutnant | Wachtmeister |
+
+Die restlichen Dienstgrade richten sich nach der örtlichen Organisationsstruktur.
+
+<sup>3</sup> Die Dienstgrade in der Betriebsfeuerwehr sind im kommunalen Feuerschutzreglement zu bestimmen.
+
+## (2.2.) II. Einsatz
+
+###### Art. 6 Alarmierung
+
+<sup>1</sup> Alle Angehörigen der Feuerwehr und die in der Feuerwehr eingeteilten Samariter (Alarmsamariter) sind in die kantonale Alarmierungsinfrastruktur einzubinden.
+
+###### Art. 7 Alarmaufgebot
+
+<sup>1</sup> Die Alarmierung erfolgt über die Alarmierungsinfrastruktur. Bei Brandalarm sind grundsätzlich die örtliche und die nächstgelegene Feuerwehrorganisation innerhalb des Kantons (Nachbarhilfe) gleichzeitig aufzubieten. Gleichzeitige Aufgebote von Feuerwehrorganisationen ausserhalb des Kantons bedingen eine schriftliche Vereinbarung.
+
+<sup>2</sup> Stützpunktfeuerwehren oder Verbünde von drei und mehr Feuerwehren entscheiden fallweise über die Alarmierung der Nachbarhilfe.
+
+<sup>3</sup> Gemeinden in Randregionen können Vereinbarungen mit ausserkantonalen Gemeinden treffen. Diese bedürfen der Genehmigung durch das Departement Sicherheit und Justiz.
+
+# (3.) 3. Abschnitt: Alarmierungsinfrastruktur
+
+## (3.1.) I. Alarmierungsmittel für Einsatzkräfte
+
+###### Art. 8 Infrastruktur
+
+<sup>1</sup> Die Assekuranz organisiert, finanziert und betreibt eine redundante Alarmierungsinfrastruktur. Beim Ausfall eines Systems muss das zweite System unabhängig funktionieren.
+
+<sup>2</sup> Die Assekuranz schliesst entsprechende Vereinbarungen und Verträge mit Kommunikationsunternehmen und Partnerorganisationen ab. Die Feuerwehr wird zur Evaluation beigezogen.
+
+###### Art. 9 Notrufzentrale
+
+<sup>1</sup> Die Notrufzentrale nimmt die Feuerwehrnotrufe 118 und 112 entgegen.
+
+<sup>2</sup> Die Alarmierungsinfrastruktur wird durch eine dauernd besetzte Notrufzentrale betrieben.
+
+<sup>3</sup> Die Ausfallsicherheit muss durch eine örtlich getrennte, zweite Bedienungsstation gewährleistet sein.
+
+<sup>4</sup> Die Assekuranz schliesst entsprechende Vereinbarungen mit der Kantonalen Notrufzentrale ab.
+
+###### Art. 10 Betriebskosten
+
+<sup>1</sup> Die anfallenden Betriebskosten werden den Ausserrhoder Feuerwehrorganisationen nach Abzug der Subvention aufgrund der Teilnehmeranschlüsse belastet.
+
+<sup>2</sup> Die ausserkantonalen Feuerwehrorganisationen und übrigen Rettungsorganisationen, die an der Alarminfrastruktur angeschlossen sind, wie Polizei, Sanität, Zivilschutz, Führungsstäbe, Alpine Rettung usw., übernehmen die vollen Anteile der anfallenden Betriebskosten.
+
+## (3.2.) II. Kommunikation
+
+###### Art. 11 Funknetz
+
+<sup>1</sup> Der Funkverkehr erfolgt auf den zugeteilten Funkkanälen im Direktmodus und dient primär der Kommunikation innerhalb des Einsatzgebietes bei Übungen und Ernstfällen.
+
+<sup>2</sup> Allfällige regional erforderliche Funknetze werden durch das Feuerwehrinspektorat koordiniert.
+
+###### Art. 12 Konzessionsbewilligung
+
+<sup>1</sup> Die Funkkonzessionsbewilligung, Frequenzzuteilung, Kanalbelegung und Sendeleistung richtet sich nach den Weisungen des Feuerwehrinspektorates, die auf den Grundlagen des Bundesamtes für Kommunikation basieren.
+
+## (3.3.) III. Ausrüstung und technische Anforderungen
+
+###### Art. 13 Mindestausrüstung
+
+<sup>1</sup> Die Mindestausrüstung richtet sich im Grundsatz nach den Richtlinien des Schweizerischen Feuerwehrverbandes für die Organisation der Feuerwehren vom Januar 2003.
+
+<sup>2</sup> Der Verwaltungsrat der Assekuranz erlässt die Minimalanforderungen.
+
+###### Art. 14 Technische Anforderungen
+
+<sup>1</sup> Die Anforderungen an die Ausrüstung der Feuerwehren und Geräte richtet sich nach den EU-Prüfnormen. In speziellen Fällen oder beim Fehlen entsprechender europäischer Normen gelten die Richtlinien der Feuerwehr Koordination Schweiz bzw. des Feuerwehrinspektorates.
+
+## (3.4.) IV. Feuerwehrgebäude
+
+###### Art. 15
+
+<sup>1</sup> Die Feuerwehrfahrzeuge und das Ersteinsatzmaterial sind in der Regel pro Gemeinde in einem Gebäude zusammenzufassen. Der Standort des Feuerwehrgebäudes soll zentral gelegen sein.
+
+<sup>2</sup> Bei einem Verbund sind die Gebäudestandorte nach einsatztechnisch relevanten Gesichtspunkten zu wählen. Diese richten sich nach den Vorgaben des Feuerwehrinspektorates.
+
+<sup>3</sup> Der Verwaltungsrat der Assekuranz legt das Raumprogramm und die Flächenbedürfnisse für die einzelnen Feuerwehrkategorien fest.
+
+# (4.) 4. Abschnitt: Kantonale Organisation und Ausbildungsinfrastruktur
+
+###### Art. 16 Kantonales Feuerwehrinspektorat
+
+<sup>1</sup> Das Feuerwehrinspektorat vollzieht alle Aufgaben, welche im Bereiche des Kantons liegen. Insbesondere sind dies:
+
+- a) Aufsicht, Koordination, Beratung und Kontrolle der Feuerwehren;
+- b) Aus- und Weiterbildung der kantonalen Feuerwehrinstruktorinnen und Feuerwehrinstruktoren;
+- c) Erarbeitung von Ausbildungsprogrammen für Kader und Spezialisten der Feuerwehren;
+- d) Periodische Inspektion der Feuerwehren;
+- e) Koordination mit den Partnerorganisationen des Bevölkerungsschutzes und der Armee;
+- f) Beratung der zuständigen Fachpersonen und politischen Organe im Bereich der Feuerwehr und der Löschwasserversorgung;
+- g) Bearbeitung und Beurteilung der Beitragsgesuche im Bereich der Feuerwehr und der Löschwasserversorgung;
+- h) Erarbeitung kantonaler Konzepte, Erlasse und Ausführungsbestimmungen;
+- i) Mitarbeit in Fachgremien auf kommunaler, kantonaler und nationaler Ebene;
+- j) Zusammenarbeit mit dem Appenzellischen Feuerwehrverband in Ausbildungsbelangen.
+
+###### Art. 17 Kantonale Ausbildungsanlagen
+
+<sup>1</sup> Die Assekuranz sorgt insbesondere für die Bereitstellung der erforderlichen Ausbildungsanlagen und -gerätschaften für die Feuerwehr.
+
+<sup>2</sup> Sie achtet auf die Koordination und Zusammenarbeit mit den umliegenden Kantonen und den Partnern des Bevölkerungsschutzes und der Armee.
+
+# (5.) 5. Abschnitt: Ausbildung
+
+###### Art. 18 Generelles Ausbildungskonzept
+
+<sup>1</sup> Die Feuerwehrausbildung richtet sich nach dem Generellen Ausbildungskonzept der Feuerwehrkoordination Schweiz.
+
+###### Art. 19 Ausbildungsunterlagen
+
+<sup>1</sup> Das Feuerwehrinspektorat erlässt, verwaltet und verteilt die Ausbildungsunterlagen. Es werden die Ausbildungsunterlagen der Feuerwehrkoordination Schweiz verwendet. Weitergehende Unterlagen erarbeitet das Feuerwehrinspektorat in Zusammenarbeit mit dem Appenzellischen Feuerwehrverband.
+
+<sup>2</sup> Das Feuerwehrinspektorat achtet auf eine enge Koordination mit den Partnern des Bevölkerungsschutzes.
+
+# (6.) 6. Abschnitt: Inkrafttreten
+
+###### Art. 20
+
+<sup>1</sup> Dieses Konzept tritt am 10. November 2009 in Kraft.
+
+Lf. Nr. / Abl. 1121
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 10.11.2009 | 10.11.2009 | Erlass | Erstfassung | 1121 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 10.11.2009 | 10.11.2009 | Erstfassung | 1121 |
+
+[^1]: Feuerschutzverordnung (bGS 861.1)
+[^2]: Von der Regierungskonferenz für die Koordination des Feuerwehrwesens verabschiedet am 12. Februar 1999
+[^3]: Verabschiedet von den Regierungen der Kantone Appenzell Ausserrhoden, St. Gallen und Appenzell Innerrhoden am 23. Oktober 2001
+[^4]: Verabschiedet vom Schweizerischen Feuerwehrverband im Januar 2003
