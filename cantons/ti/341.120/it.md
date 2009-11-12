@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "341.120"
 title: "Regolamento sull’esecuzione della pena nella forma degli arresti domiciliari"
 lang: "it"
-version: "2006-03-31"
-source: "https://www.lexfind.ch/tolv/99901/it"
+version: "2009-11-13"
+source: "https://www.lexfind.ch/tolv/99908/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19518"
 format: "pdf"
 ---
+
+4.2.1.1.7: R sull'esecuzione della pena nella forma degli arresti domiciliari - 13 luglio 2004
 
 4.2.1.1.7
 Regolamento
@@ -31,7 +33,8 @@ di pene privative di libertà di breve durata (da 20 giorni a 12 mesi; in seguit
 durata»);
 b)
 di altre pene, durante il periodo di semilibertà, per la durata compresa fra un mese e un anno (in
-seguito «regime di fine pena»).1)
+[1]
+seguito «regime di fine pena»).
 Autorizzazione agli arresti domiciliari
 1
 Art. 2
@@ -72,8 +75,8 @@ Modifica della decisione
 Art. 7
 La decisione della Sezione può essere modiﬁcata nel corso dell’esecuzione della pena in
 presenza di un grave motivo.
-Capitolo III
 
+Capitolo III
 Responsabilità, assicurazione contro gli infortuni, spese
 Responsabilità civile
 Art. 8
@@ -114,10 +117,11 @@ non direttamente imputabili al condannato.
 5
 L’interruzione può essere decisa, in casi gravi, senza preavviso.
 Esecuzione del saldo di pena
+[2]
 1
-Art. 142)
-Se il condannato rinuncia all’esecuzione della pena nella forma degli arresti domiciliari, la pena
-residua viene eseguita, a breve termine, secondo un regime definito dalla Sezione.
+Art. 14
+Se il condannato rinuncia all’esecuzione della pena nella forma degli arresti domiciliari, la
+pena residua viene eseguita, a breve termine, secondo un regime definito dalla Sezione.
 2
 In caso di interruzione degli arresti domiciliari, la pena residua viene eseguita in regime ordinario o di ﬁne
 pena.
@@ -148,23 +152,19 @@ dal II al IV mese
 16 ore alla domenica;
 dal V al XII mese
 da sabato ore 08.00
-a domenica ore 20.00. 3)
+[3]
+a domenica ore 20.00.
 2
 Gli orari sono ﬁssati all’inizio del programma con l’incaricato della sorveglianza e possono essere
 modificati con il suo accordo.
 3
 I giorni festivi riconosciuti vengono considerati come domeniche.
-Ricorso
+
 Art. 16
-2
 
-1
+...
 
-Contro le decisioni della Sezione è dato ricorso al Dipartimento delle istituzioni entro 5 giorni.
-
-2
-
-Le decisioni del Dipartimento delle istituzioni sono definitive.
+[4]
 Capitolo VI
 Disposizioni transitorie e finali
 
@@ -182,23 +182,19 @@ Il regolamento sull’esecuzione di pene di breve durata nella forma degli arres
 1999 è abrogato.
 3
 Il presente Regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed entra in
-vigore immediatamente.4)
+[5]
+vigore immediatamente.
 
 Pubblicato nel BU 2004, 289.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
+[5]
 
 Lett. modificata dal R 28.3.2006; in vigore dal 31.3.2006 - BU 2006, 127.
-
-2)
-
 Art. modificato dal R 28.3.2006; in vigore dal 31.3.2006 - BU 2006, 127.
-
-3)
-
 Lett. modificata dal R 28.3.2006; in vigore dal 31.3.2006 - BU 2006, 127.
-
-4)
-
+Art. abrogato dal R 10.11.2009; in vigore dal 13.11.2009 - BU 2009, 491.
 Entrata in vigore: 16 luglio 2004 - BU 2004, 289.
