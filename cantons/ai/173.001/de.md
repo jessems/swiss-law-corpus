@@ -3,87 +3,74 @@ jurisdiction: "AI"
 number: "173.001"
 title: "Reglement über die Gerichtsberichterstattung"
 lang: "de"
-version: "2006-12-05"
-source: "https://www.lexfind.ch/tolv/5615/de"
+version: "2009-11-13"
+source: "https://ai.clex.ch/api/de/texts_of_law/173.001/versions/1124/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1485"
-format: "pdf"
+format: "lexwork"
 ---
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-1
 
 173.001
 
 Reglement über die Gerichtsberichterstattung
-vom 5. Dezember 2006
+
+vom 05.12.2006 (Stand 13.11.2009)
 
 Der Kantonsgerichtspräsident,
-gestützt auf Art. 18 des Gesetzes über die Gerichtsorganisation vom 25. April 1999
-(GOG),
+
+gestützt auf Art. 18 des Gesetzes über die Gerichtsorganisation vom 25. April 1999 (GOG),
+
 beschliesst:
 
-Art. 1
-Journalisten * , die regelmässig für Medien tätig sind, können als Gerichtsberichterstatter zugelassen werden.
-1
+###### Art. 1 Zulassung
 
-Zulassung
+<sup>1</sup> Journalisten[^1], die regelmässig für Medien tätig sind, können als Gerichtsberichterstatter zugelassen werden.
 
-2
+<sup>2</sup> Der Kantonsgerichtspräsident bewilligt die Zulassung für vier Jahre.
 
-Der Kantonsgerichtspräsident bewilligt die Zulassung für vier Jahre.
+<sup>3</sup> Gesuchsteller haben eine Bestätigung des hauptsächlichen Arbeitgebers, einen Lebenslauf mit Angabe der bisherigen journalistischen Tätigkeit und einen höchstens drei Monate alten Strafregisterauszug einzureichen.
 
-3
+###### Art. 2 Rechte
 
-Gesuchsteller haben eine Bestätigung des hauptsächlichen Arbeitgebers, einen
-Lebenslauf mit Angabe der bisherigen journalistischen Tätigkeit und einen höchstens drei Monate alten Strafregisterauszug einzureichen.
-Art. 2
-1
+<sup>1</sup> Der Gerichtsberichterstatter kann Urteile einsehen sowie
 
-Der Gerichtsberichterstatter kann Urteile einsehen sowie
-a) in Strafsachen: Überweisungsverfügungen und Rechtsschriften;
-b) in Zivilsachen: Rechtsschriften und Akten mit schriftlicher Zustimmung der Parteien, welche durch den Gerichtsberichterstatter einzuholen ist;
-c) in öffentlich-rechtlichen Streitsachen: Rechtsschriften und Akten mit schriftlicher
-Zustimmung der Parteien, welche durch den Gerichtsberichterstatter einzuholen
-ist.
+- a) in Strafsachen: Anklageschrift und Rechtsschriften;
+- b) in Zivilsachen: Rechtsschriften und Akten mit schriftlicher Zustimmung der Parteien, welche durch den Gerichtsberichterstatter einzuholen ist;
+- c) in öffentlich-rechtlichen Streitsachen: Rechtsschriften und Akten mit schriftlicher Zustimmung der Parteien, welche durch den Gerichtsberichterstatter einzuholen ist.
 
-Rechte
+<sup>2</sup> Sofern in Zivilsachen oder in öffentlich-rechtlichen Streitsachen nur eine Partei die schriftliche Zustimmung erteilt, wird die Einsicht ganz verweigert.
 
-2
+<sup>3</sup> Vorbehalten bleiben der Ausschluss der Öffentlichkeit oder schützenswerte Interessen Dritter.
 
-Sofern in Zivilsachen oder in öffentlich-rechtlichen Streitsachen nur eine Partei die
-schriftliche Zustimmung erteilt, wird die Einsicht ganz verweigert.
-3
+###### Art. 3 Pflichten
 
-Vorbehalten bleiben der Ausschluss der Öffentlichkeit oder schützenswerte Interessen Dritter.
-Art. 3
-1
+<sup>1</sup> Der Gerichtsberichterstatter
 
-Der Gerichtsberichterstatter
-a) wahrt die Persönlichkeitsrechte der Beteiligten;
-b) verwertet seine Aktenkenntnisse nicht vor Abschluss der Parteiverhandlung;
-c) berichtet nicht aktenwidrig.
-2
+- a) wahrt die Persönlichkeitsrechte der Beteiligten;
+- b) verwertet seine Aktenkenntnisse nicht vor Abschluss der Parteiverhandlung;
+- c) berichtet nicht aktenwidrig.
 
-Im Übrigen ist er in der Berichterstattung frei.
+<sup>2</sup> Im Übrigen ist er in der Berichterstattung frei.
 
-* Der Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+###### Art. 4 Entzug der Zulassung
 
-Pflichten
+<sup>1</sup> Die Zulassung wird entzogen, wenn der Gerichtsberichterstatter seine Pflichten grob oder wiederholt verletzt.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+###### Art. 5 \* …
 
-173.001
+cGS -
 
-2
+# Änderungstabelle – Nach Beschluss
 
-Art. 4
-Entzug der Zulassung
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 05.12.2006 | 05.12.2006 | Erlass | Erstfassung | - |
+| 13.11.2009 | 13.11.2009 | Art. 5 | aufgehoben | - |
 
-Die Zulassung wird entzogen, wenn der Gerichtsberichterstatter seine Pflichten grob
-oder wiederholt verletzt.
-Art. 5
+# Änderungstabelle – Nach Artikel
 
-Gebühr
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 05.12.2006 | 05.12.2006 | Erstfassung | - |
+| Art. 5 | 13.11.2009 | 13.11.2009 | aufgehoben | - |
 
-Für die Behandlung des Gesuchs wird eine Bearbeitungsgebühr gestützt auf die
-Verordnung über die Gebühren der Gerichte erhoben.
+[^1]: Der Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
