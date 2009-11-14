@@ -1,21 +1,21 @@
 ---
 jurisdiction: "FR"
 number: "431.63"
-title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2009/10"
+title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2010/11"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/30310/fr"
+version: "2009-11-15"
+source: "https://www.lexfind.ch/tolv/30312/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6308"
 format: "pdf"
 ---
 
 431.63
 Ordonnance
-du 11 novembre 2008
+du 9 novembre 2009
 
 concernant l’admission des candidats et candidates
 étrangers aux études de médecine à l’Université de
-Fribourg pour l’année académique 2009/10
+Fribourg pour l’année académique 2010/11
 
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 19 novembre 1997 sur l’Université ;
@@ -36,7 +36,7 @@ l’admission des candidats et candidates étrangers aux études de médecine.
 Demeurent réservées les conditions d’admission générales de l’Université
 de Fribourg.
 La présente ordonnance a été préavisée favorablement par le Rectorat de
-l’Université de Fribourg, en sa séance du 21 octobre 2008.
+l’Université de Fribourg, en sa séance du 3 novembre 2009.
 Sur la proposition de la Direction de l’instruction publique, de la culture et
 du sport,
 
@@ -51,7 +51,7 @@ Université, admission des étrangers aux études de médecine – O
 Art. 1
 Champ d’application et but
 1 La présente ordonnance s’applique aux études de médecine humaine et
-dentaire à l’Université de Fribourg pour l’année académique 2009/10.
+dentaire à l’Université de Fribourg pour l’année académique 2010/11.
 2 Elle règle la limitation de l’admission aux études de médecine humaine et
 dentaire des candidats et candidates étrangers.
 Art. 2
@@ -104,12 +104,12 @@ b) les réfugié-e-s mentionnés à l’alinéa 1 let. e doivent avoir déposé 
 demande d’asile en Suisse au plus tard le jour de l’échéance du délai
 d’inscription aux études de médecine fixé par la CUS et avoir obtenu
 l’asile au plus tard le jour du début des cours du semestre d’automne
-2009.
+2010.
 3 Demeurent réservées les conditions d’admission générales de l’Université
 de Fribourg ainsi qu’une éventuelle limitation fondée sur un test
 d’aptitudes.
 Art. 3
 Entrée en vigueur
-Cette ordonnance entre en vigueur immédiatement.
+Cette ordonnance entre en vigueur le 15 novembre 2009.
 
 3
