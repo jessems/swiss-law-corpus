@@ -1,21 +1,21 @@
 ---
 jurisdiction: "FR"
 number: "431.63"
-title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2009/10"
+title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2010/11"
 lang: "de"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/30310/de"
+version: "2009-11-15"
+source: "https://www.lexfind.ch/tolv/30312/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6308"
 format: "pdf"
 ---
 
 431.63
 Verordnung
-vom 11. November 2008
+vom 9. November 2009
 
 über die Zulassung ausländischer Kandidatinnen und
 Kandidaten zum Medizinstudium an der Universität
-Freiburg im akademischen Jahr 2009/10
+Freiburg im akademischen Jahr 2010/11
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 19. November 1997 über die Universität;
@@ -36,8 +36,8 @@ Universitätskantonen empfohlen, die Zulassungsbeschränkung für
 ausländische Kandidatinnen und Kandidaten zum Medizinstudium in der
 Kantonsgesetzgebung zu verankern. Vorbehalten bleiben die allgemeinen
 Zulassungsbedingungen der Universität Freiburg.
-Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 21.
-Oktober 2008 zu dieser Verordnung zustimmend Stellung genommen.
+Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 3.
+November 2009 zu dieser Verordnung zustimmend Stellung genommen.
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
@@ -51,7 +51,7 @@ Universität, Zulassung der Ausländer zum Medizinstudium – V
 Art. 1
 Geltungsbereich und Zweck
 1 Diese Verordnung gilt für das Studium der Human- und Zahnmedizin an
-der Universität Freiburg im akademischen Jahr 2009/10.
+der Universität Freiburg im akademischen Jahr 2010/11.
 2 Sie regelt die Zulassungsbeschränkung zum Studium der Human- und
 Zahnmedizin für ausländische Kandidatinnen und Kandidaten.
 Art. 2
@@ -79,28 +79,26 @@ des
 Freizügigkeitsabkommens mit der EU, Art. 3, §6);
 – die mit einer Schweizerin oder einem Schweizer verheiratet sind
 oder deren Ehegatten entweder seit mindestens fünf Jahren in der
-Schweiz niedergelassen oder seit mindestens fünf Jahren im
-Besitze einer schweizerischen Arbeitsbewilligung sind;
+Schweiz niedergelassen oder seit mindestens fünf Jahren im Besitz
+einer schweizerischen Arbeitsbewilligung sind;
 – die seit mindestens fünf Jahren im Besitz einer schweizerischen
 Arbeitsbewilligung sind oder deren Eltern seit mindestens fünf
 Jahren im Besitz einer schweizerischen Arbeitsbewilligung sind;
-– die über einen schweizerischen Maturitätsausweis (gemäss
-Verordnung vom 15. Februar 1995 über die Anerkennung von
-gymnasialen Maturitätsausweisen und Reglement der EDK vom 16.
-Januar 1995 über die Anerkennung von gymnasialen
-Maturitätsausweisen) oder schweizerisch anerkannten kantonalen
-Maturitätsausweis
-oder
-einen
-schweizerischen
-Berufsmaturitätsausweis
-mit
-dem
-Ausweis
+– die über einen schweizerischen oder schweizerisch anerkannten
+kantonalen Maturitätsausweis (nach der Verordnung vom 15.
+Februar 1995 über die Anerkennung von gymnasialen
+Maturitätsausweisen und dem Reglement der EDK vom 16. Januar
+1995 über die Anerkennung von gymnasialen Maturitätsausweisen)
+oder über einen schweizerischen Berufsmaturitätsausweis mit dem
+Ausweis über Ergänzungsprüfungen (nach der Verordnung vom 19.
+Dezember
+2003
 über
-Ergänzungsprüfungen (gemäss Verordnung vom 19. Dezember
-2003 über die Anerkennung von Berufsmaturitätsausweisen für die
-Zulassung zu den universitären Hochschulen) verfügen;
+die
+Anerkennung
+von
+Berufsmaturitätsausweisen für die Zulassung zu den universitären
+Hochschulen) verfügen;
 d) Ausländerinnen und Ausländer, deren Eltern in der Schweiz
 Diplomatenstatus geniessen;
 
@@ -121,12 +119,12 @@ vorgelegt werden.
 b) Flüchtlinge gemäss Absatz 1 Bst. e müssen spätestens am Tag der
 Anmeldefrist für das Medizinstudium, die die SUK festlegt, in der
 Schweiz ein Asylgesuch eingereicht und spätestens am Tag des
-Vorlesungsbeginns des Herbstsemesters 2009 Asyl erhalten haben.
+Vorlesungsbeginns des Herbstsemesters 2010 Asyl erhalten haben.
 3 Die allgemeinen Zulassungsbedingungen der Universität Freiburg sowie
 eine allfällige Beschränkung aufgrund eines Eignungstests bleiben
 vorbehalten.
 Art. 3
 Inkrafttreten
-Diese Verordnung tritt sofort in Kraft.
+Diese Verordnung tritt am 15. November 2009 in Kraft.
 
 3
