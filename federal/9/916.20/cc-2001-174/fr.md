@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/174"
 title: "Ordonnance du 28 février 2001 sur la protection des végétaux (OPV)"
 short: "OPV"
 lang: "fr"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20090701-fr-pdf-a.pdf"
+version: "2009-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20091115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20091115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des végétaux
 916.20
 
 (OPV)
-du 28 février 2001 (Etat le 1er juillet 2009)
+du 28 février 2001 (Etat le 15 novembre 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 149, al. 2, 152, 153, 168, 177 et 180, al. 3, de la loi du 29 avril 1998
@@ -2626,8 +2626,8 @@ de pays non européens
 Mise à jour selon le ch. I des O du DFE du 15 avril 2002 (RO 2002 945), du
 13 mars 2003 (RO 2003 548), le ch. II de l’O du 16 juin 2003 (RO 2003 1858), le ch. I
 al. 1 de l’O du DFE du 20 avril 2004 (RO 2004 2201), le ch. I de l’O du DFE du
-14 fév. 2005 (RO 2005 1103), du 4 oct. 2007 (RO 2007 4723) et le ch. I al. 1 de l’O du
-DFE du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5865).
+14 fév. 2005 (RO 2005 1103), du 4 oct. 2007 (RO 2007 4723), le ch. I al. 1 de l’O du
+DFE du 12 nov. 2008 (RO 2008 5865) et le ch. I de l'O du DFE du 4 nov. 2009, en vigueur depuis le 15 nov. 2009 (RO 2009 5435).
 
 916.20
 
@@ -3174,11 +3174,8 @@ Eriobotrya Lindl., Malus Mill.,
 Mespilus L., Pyracantha Roem., Pyrus
 L.et Sorbus L.
 
-Cantons de VD
-et du VS ainsi
-que les communes du district
-de la Broye du
-Canton de FR
+Canton du
+Valais
 
 …
 
@@ -3274,17 +3271,18 @@ endobioticum (Schilbersky) Percival
 qui ont été établis en application des
 mesures phytosanitaires pertinentes
 conformes aux normes internationales
-et reconnues comme telles par l’OFAG
 
 Mise à jour selon le ch. I des O du DFE du 15 avril 2002 (RO 2002 945),
 du 13 mars 2003 (RO 2003 548), le ch. II de l’O du 16 juin 2003 (RO 2003 1858),
 le ch. I al. 1 de l’O du DFE du 20 avril 2004 (RO 2004 2201), le ch. I de l’O du DFE du
-14 fév. 2005 (RO 2005 1103), du 4 oct. 2007 (RO 2007 4723) et le ch. I al. 1 de l’O du
-DFE du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5865).
+14 fév. 2005 (RO 2005 1103), du 4 oct. 2007 (RO 2007 4723), le ch. I al. 1 de l’O du
+DFE du 12 nov. 2008 (RO 2008 5865) et le ch. I de l'O du DFE du 4 nov. 2009, en vigueur depuis le 15 nov. 2009 (RO 2009 5435).
 
 43
 
 916.20
+
+Description
 
 11.
 
@@ -3296,10 +3294,6 @@ DFE du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5865).
 
 15.
 
-Description
-
-Pays d’origine
-
 Végétaux des espèces de Solanum L. à tubercules ou à stolons, ou leurs hybrides, destinés
 à la plantation, à l’exception des tubercules de
 Solanum tuberosum L. visés au point 10 de la
@@ -3307,10 +3301,6 @@ partie A de l’annexe 3
 Tubercules d’espèces de Solanum L. et leurs
 hybrides, à l’exception de ceux visés aux
 points 10 et 11 de la partie A de l’annexe 3
-
-Pays autres que les pays membres de
-l’Union européenne, à l’exception de la
-Lituanie
 
 Végétaux de Solanaceae destinés à la plantation, à l’exception des semences des marchandises visées aux points 10, 11 ou 12 de la
 partie A de l’annexe 3
@@ -3341,6 +3331,12 @@ Honda, Hystrix, Molinia, Phalaris L., Shibataea, Spartina Schreb., Stipa L. et U
 
 Agriculture
 
+Pays d’origine
+
+et reconnues comme telles par l’OFAG
+Pays autres que les pays membres de
+l’Union européenne, à l’exception de la
+Lituanie
 Sans préjudice des exigences particulières applicables aux tubercules de
 pommes de terre visés à la partie A,
 chap. I, de l’annexe 4, pays autres que
@@ -3420,9 +3416,7 @@ Erwinia amylovora (Burr.) Winsl. et al.
 des pays membres de la Communauté
 européenne.
 
-Cantons de VD et du VS ainsi que les
-communes du district de la Broye du
-Canton de FR
+Canton du Valais
 
 45
 
@@ -3476,7 +3470,6 @@ Japon, de la République de Corée, du
 Mexique, de Taiwan et des Etats-Unis
 d’Amérique, pays dans lesquels la
 présence de Bursaphelenchus
-xylophilus (Steiner et Bührer) Nickle
 
 Constatation officielle que le bois a subi:
 a) un traitement thermique approprié afin de
@@ -3511,8 +3504,9 @@ Mise à jour selon le ch. I des O du DFE du 15 avril 2002 (RO 2002 945), du
 al. 1 de l’O du 16 juin 2003 (RO 2004 1435), le ch. I al. 1 de l’O du DFE du 20 avril 2004
 (RO 2004 2201), le ch. I des O du DFE du 14 fév. 2005 (RO 2005 1103), et du
 16 mai 2007 (RO 2007 2369), du 4 oct. 2007 (RO 2007 4723), le ch. I al. 1 et 2 de l’O du
-DFE du 12 nov. 2008 (RO 2008 5865) et le ch. II de l’O du 6 mai 2009, en vigueur depuis
-le 1er juillet 2009 (RO 2009 2593). Voir aussi les disp. fin. mod. 20.4.2004, ci-devant.
+DFE du 12 nov. 2008 (RO 2008 5865), le ch. II de l’O du 6 mai 2009 (RO 2009 2593) et
+le ch. I de l'O du DFE du 4 nov. 2009, en vigueur depuis le 15 nov. 2009 (RO 2009 5435).
+Voir aussi les disp. fin. mod. 20.4.2004, ci-devant.
 
 46
 
@@ -3526,6 +3520,7 @@ Marchandises
 
 1.3
 
+xylophilus (Steiner et Bührer) Nickle
 et al. est attestée
 Qu’ils figurent ou non parmi les codes
 SH énumérés à l’annexe 5, partie B,
@@ -7513,12 +7508,8 @@ Exigences particulières
 Zone(s)
 protégée(s)
 
-Cantons de VD
-et du VS ainsi
-que les communes du
-district de la
-Broye du
-Canton de FR
+Canton du
+Valais
 
 Sans préjudice de l’interdiction applicable,
 le cas échéant, aux végétaux visés à
@@ -7717,12 +7708,8 @@ ou
 Zone(s)
 protégée(s)
 
-Cantons de VD
-et du VS ainsi
-que les communes du
-district de la
-Broye du
-Canton de FR
+Canton du
+Valais
 
 Tous les
 cantons à

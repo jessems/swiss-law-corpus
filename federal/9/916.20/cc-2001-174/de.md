@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/174"
 title: "Verordnung vom 28. Februar 2001 über Pflanzenschutz (Pflanzenschutzverordnung, PSV)"
 short: "PSV"
 lang: "de"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20090701-de-pdf-a.pdf"
+version: "2009-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20091115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20091115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.20
 
 (Pflanzenschutzverordnung, PSV)
-vom 28. Februar 2001 (Stand am 1. Juli 2009)
+vom 28. Februar 2001 (Stand am 15. November 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 149 Absatz 2, 152, 153, 168, 177 und 180 Absatz 3
@@ -2317,12 +2317,6 @@ Tilletia indica Mitra
 
 Trechispora brinkmannii (Bresad.) Rogers
 
-32
-
-Pflanzenschutzverordnung
-
-916.20
-
 d. Viren und virusähnliche Krankheitserreger
 1.
 
@@ -2332,13 +2326,26 @@ Elm phloem necrosis mycoplasm
 
 Viren und virusähnliche Krankheitserreger der Kartoffel wie
 (a) Andean potato latent virus
-(b) Andean potato mottle virus
-(c) Arracacha virus B, oca strain
-(d) Potato black ringspot virus
-(e) Potato spindle tuber viroid
+
+32
+
+Pflanzenschutzverordnung
+
+(b)
+(c)
+(d)
+(e)
 (f)
+(g)
+
+916.20
+
+Andean potato mottle virus
+Arracacha virus B, oca strain
+Potato black ringspot virus
+Potato spindle tuber viroid
 Potato virus T
-(g) aussereuropäische Isolate der Kartoffelviren A, M, S, V, X und Y
+aussereuropäische Isolate der Kartoffelviren A, M, S, V, X und Y
 (einschliesslich Yo, Yn und Yc) und Potato leaf roll virus
 
 3.
@@ -2564,11 +2571,12 @@ aussereuropäischen Ländern
 
 103
 
-Bereinigt durch Ziff. I der V des EVD vom 15. April 2002 (AS 2002 945),
-vom 13. März 2003 (AS 2003 548), Ziff. II der V vom 16. Juni 2003 (AS 2003 1858),
-Ziff. I Abs. 1 der V des EVD vom 20. April 2004 (AS 2004 2201), Ziff. I der V des EVD
-vom 14. Febr. 2005 (AS 2005 1103), vom 4. Okt. 2007 (AS 2007 4723) und I Abs. 1 der
-V des EVD vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5865).
+Bereinigt durch Ziff. I der V des EVD vom 15. April 2002 (AS 2002 945), vom
+13. März 2003 (AS 2003 548), Ziff. II der V vom 16. Juni 2003 (AS 2003 1858), Ziff. I
+Abs. 1 der V des EVD vom 20. April 2004 (AS 2004 2201), Ziff. I der V des EVD vom
+14. Febr. 2005 (AS 2005 1103), vom 4. Okt. 2007 (AS 2007 4723), I Abs. 1 der V des
+EVD vom 12. Nov. 2008 (AS 2008 5865) und Ziff. I der V des EVD vom 4. Nov. 2009,
+in Kraft seit 15. Nov. 2009 (AS 2009 5435).
 
 35
 
@@ -2854,16 +2862,16 @@ Gladiolus ramosus hort., Gladiolus tubergenii hort.,
 Hyacinthus L., Iris L., Tigridia Juss., Tulipa L., zum
 Anpflanzen bestimmt und Kartoffelknollen (Solanum tuberosum L.), zum Anpflanzen bestimmt
 Samen und Zwiebeln von Allium ascalonicum L,.
-Allium cepa L. und Allium schoenoprasum L.,
-zum Anpflanzen bestimmt, und Pflanzen von Allium
+Allium cepa L. und Allium schoenoprasum L., zum
+Anpflanzen bestimmt, und Pflanzen von Allium
 porrum L., zum Anpflanzen bestimmt, Zwiebeln und
 Kormi von Camassia Lindl., Chionodoxa Boiss.,
 Crocus flavus Weston «Golden Yellow», Galanthus
 L., Galtonia candicans (Baker) Decne, Hyacinthus
 L., Ismene Herbert, Muscari Miller, Narcissus L.,
 Ornithogalum L., Puschkinia Adams, Scilla L.,
-Tulipa L., zum Anpflanzen bestimmt,
-und Samen von Medicago sativa L.
+Tulipa L., zum Anpflanzen bestimmt, und Samen
+von Medicago sativa L.
 Schnittblumen, Blattgemüse von Apium graveolens
 L. und Pflanzen von krautigen Arten, zum
 Anpflanzen bestimmt, ausser
@@ -3146,11 +3154,7 @@ Cydonia Mill., Eriobotrya Lindl., Malus
 Mill., Mespilus L., Pyracantha Roem.,
 Pyrus L. und Sorbus L.
 
-Kantone VD
-und VS sowie
-die Gemeinden
-des BroyeBezirks des
-Kantons FR
+Kanton VS
 
 …
 
@@ -3238,18 +3242,19 @@ Demokratische Volksrepublik Korea
 Alle Länder
 Alle Länder, ausgenommen Mitgliedstaaten der europäischen Gemeinschaft,
 ausser Litauen und Anbaugebiete oder
--orte Polens, die nicht infolge der
-Anwendung von Pflanzenschutzmassnahmen gegen Synchytrium endobioticum (Schilbersky) Percival, die vom
-BLW anerkannt sind und den einschlägigen internationalen Normen für
-Pflanzenschutzmassnahmen entsprechen, als frei von Synchytrium
-endobioticum (Schilbersky) Percival
-gelten
+-orte Polens, die nicht infolge der Anwendung von Pflanzenschutzmassnahmen gegen Synchytrium endobioticum
+(Schilbersky) Percival, die vom BLW
+anerkannt sind und den einschlägigen
+internationalen Normen für Pflanzenschutzmassnahmen entsprechen, als
+frei von Synchytrium endobioticum
+(Schilbersky) Percival gelten
 
 Bereinigt durch Ziff. I der V des EVD vom 15. April 2002 (AS 2002 945), vom
 13. März 2003 (AS 2003 548), Ziff. II der V vom 16. Juni 2003 (AS 2003 1858), Ziff. I
 Abs. 1 der V des EVD vom 20. April 2004 (AS 2004 2201) , Ziff. I der V des EVD vom
-14. Febr. 2005 (AS 2005 1103), vom 4. Okt. 2007 (AS 2007 4723) und I Abs. 1 der V des
-EVD vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5865).
+14. Febr. 2005 (AS 2005 1103), vom 4. Okt. 2007 (AS 2007 4723), I Abs. 1 der V des
+EVD vom 12. Nov. 2008 (AS 2008 5865) und Ziff. I der V des EVD vom 4. Nov. 2009,
+in Kraft seit 15. Nov. 2009 (AS 2009 5435).
 
 916.20
 
@@ -3385,9 +3390,7 @@ welcher die betreffenden Pflanzen zur Einfuhr in Schutzgebiete in Bezug auf Erwi
 amylovora (Burr.) Winsl. et al. der Mitgliedstaaten der Europäischen Gemeinschaft
 zugelassen sind.
 
-Kantone VD und VS sowie die
-Gemeinden des Broye-Bezirks des
-Kantons FR
+Kanton VS
 
 916.20
 
@@ -3425,11 +3428,10 @@ von Gegenständen aller Art eingesetzt wird,
 Abstützen der nicht aus Holz bestehenden Ladung verwendet wird,
 – Holz von Libocedrus decurrens
 Torr., wenn nachgewiesen werden
-kann, dass das Holz unter
-Anwendung einer Erhitzung auf
-eine Mindesttemperatur von 82 ºC
-für einen Zeitraum von 7 bis
-8 Tagen bearbeitet oder zu Bleistiften verarbeitet worden ist,
+kann, dass das Holz unter Anwendung einer Erhitzung auf eine
+Mindesttemperatur von 82 ºC für
+einen Zeitraum von 7 bis 8 Tagen
+bearbeitet oder zu Bleistiften verarbeitet worden ist,
 auch ohne natürliche Oberflächenrundung des Holzes, mit Ursprung in
 Kanada, China, Japan, der Republik
 
@@ -3465,9 +3467,9 @@ Bereinigt durch Ziff. I der V des EVD vom 15. April 2002 (AS 2002 945), vom
 Abs. 1 der V vom 16. Juni 2003 (AS 2004 1435), Ziff. I Abs. 1 der V des EVD vom
 20. April 2004 (AS 2004 2201), Ziff. I der V des EVD vom 14. Febr. 2005
 (AS 2005 1103), vom 16. Mai 2007 (AS 2007 2369), vom 4. Okt. 2007 (AS 2007 4723)
-und I Abs. 1 und 2 der V des EVD vom 12. Nov. 2008 (AS 2008 5865) und Ziff. II der V
-vom 6. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2593). Siehe auch die SchlB Änd.
-20. 4. 2004 hievor.
+und I Abs. 1 und 2 der V des EVD vom 12. Nov. 2008 (AS 2008 5865), Ziff. II der V
+vom 6. Mai 2009 (AS 2009 2593) und Ziff. I der V des EVD vom 4. Nov. 2009, in Kraft
+seit 15. Nov. 2009 (AS 2009 5435). Siehe auch die SchlB Änd. 20.04.2004 hievor.
 
 45
 
@@ -4951,24 +4953,16 @@ a) sind die Pflanzen frei von Blattläusen
 einschliesslich ihrer Eier
 b) amtliche Feststellung, dass
 aa) die Pflanzen
-– entweder im Rahmen eines Zertifizierungssystems amtlich anerkannt
-wurden, das voraussetzt, dass sie in
-direkter Linie von Material stammen,
-das unter geeigneten Bedingungen
-erhalten wurde und mit geeigneten
-Indikatorpflanzen oder gleichwertigen
-Verfahren amtlichen Tests, zumindest
-auf die betreffenden besonders gefährlichen Schadorganismen, unterzogen
+– entweder im Rahmen eines Zertifizierungssystems amtlich anerkannt wurden, das voraussetzt, dass sie in direkter Linie von Material stammen, das
+unter geeigneten Bedingungen erhalten wurde und mit geeigneten Indikatorpflanzen oder gleichwertigen Verfahren amtlichen Tests, zumindest auf
+die betreffenden besonders gefährlichen Schadorganismen, unterzogen
 wurde und sich dabei als frei von diesen besonders gefährlichen Schadorganismen erwiesen hat
 oder
-– in direkter Linie von Material
-stammen, das unter geeigneten
-Bedingungen erhalten wurde und
-während der letzten drei abgeschlossenen Vegetationsperioden mit geeigneten Indikatorpflanzen oder gleichwertigen Verfahren amtlichen Tests,
-zumindest auf die betreffenden besonders gefährlichen Schadorganismen,
-unterzogen wurde und sich dabei als
-frei von diesen besonders gefährlichen
-Schadorganismen erwiesen hat;
+– in direkter Linie von Material stammen, das unter geeigneten Bedingungen erhalten wurde und während der
+letzten drei abgeschlossenen Vegetationsperioden mit geeigneten Indikatorpflanzen oder gleichwertigen Verfahren amtlichen Tests, zumindest auf die
+betreffenden besonders gefährlichen
+Schadorganismen, unterzogen wurde
+und sich dabei als frei von diesen besonders gefährlichen Schadorganismen erwiesen hat;
 bb) an Pflanzen auf der Anbaufläche oder an
 anfälligen Pflanzen in der unmittelbaren
 Umgebung seit Beginn der letzten drei
@@ -4979,11 +4973,8 @@ gemäss Anhang 3 Teil A Nummern 10, 11 und
 12 gelten, amtliche Feststellung, dass
 a) die Knollen ihren Ursprung in Gebieten
 haben, die als frei von Synchytrium endobioticum (Schilbersky) Percival (alle Rassen
-ausser Rasse 1, der gewöhnlichen europäischen Rasse) bekannt sind, und seit
-Beginn eines angemessenen Zeitraums
-weder auf der Anbaufläche noch in deren
-unmittelbarer Umgebung Anzeichen von
-Synchytrium endobioticum (Schilbersky)
+ausser Rasse 1, der gewöhnlichen europäischen Rasse) bekannt sind, und seit Beginn eines angemessenen Zeitraums weder
+auf der Anbaufläche noch in deren unmittelbarer Umgebung Anzeichen von Synchytrium endobioticum (Schilbersky) Percival
 
 916.20
 
@@ -5003,7 +4994,7 @@ zum Anpflanzen bestimmt
 
 Besondere Anforderungen
 
-Percival festgestellt wurden
+festgestellt wurden
 oder
 b) im Ursprungsland Vorschriften eingehalten
 wurden, die zur Bekämpfung von Synchytrium endobioticum (Schilbersky) Percival,
@@ -5106,8 +5097,7 @@ von Meloidogyne chitwoodi Golden et al.
 fallax Karssen festgestellt wurden.
 Unbeschadet der Bestimmungen, die für die
 Knollen gemäss Anhang 3 Teil A Nummern
-10, 11, 12 und 13 und Anhang 4 Teil A
-Abschnitt I Nummern 25.1, 25.2, 25.3 und 25.4
+10, 11, 12 und 13 und Anhang 4 Teil A Abschnitt I Nummern 25.1, 25.2, 25.3 und 25.4
 gelten, amtliche Feststellung, dass an den
 Pflanzen auf der Anbaufläche seit Beginn der
 letzten abgeschlossenen Vegetationsperiode
@@ -5118,9 +5108,7 @@ Pflanzen gemäss Anhang 3 Teil A Nummern
 11 und 13 und Anhang 4 Teil A Abschnitt I
 Nummer 25.5 gelten, gegebenenfalls amtliche
 Feststellung, dass an den Pflanzen auf der
-Anbaufläche seit Beginn der letzten abgeschlossenen Vegetationsperiode keine
-Anzeichen von Potato spindle tuber viroid
-festgestellt wurden.
+Anbaufläche seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von Potato spindle tuber viroid festgestellt wurden.
 
 916.20
 
@@ -7427,11 +7415,7 @@ Pflanzen gemäss Anhang 3 Teil B Nummer 1 gegebenenfalls gilt, amtliche Feststel
 
 Schutzgebiete
 
-Kantone VD
-und VS sowie
-die Gemeinden
-des BroyeBezirks des
-Kantons FR
+Kanton VS
 
 916.20
 
@@ -7613,14 +7597,7 @@ Standards als frei von Grapevine
 flavescence dorée MLO erklärt wurde,
 oder
 
-Kantone VD
-und VS sowie
-die Gemeinden
-des BroyeBezirks des
-Kantons FR,
-BE (ausgenommen die
-Bezirke Signau
-und Trachselwald) und GR
+Kanton VS
 
 Alle Kantone
 ausser TI und
