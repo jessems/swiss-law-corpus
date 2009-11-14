@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/174"
 title: "Ordinanza del 28 febbraio 2001 sulla protezione dei vegetali (OPV)"
 short: "OPV"
 lang: "it"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20090701-it-pdf-a.pdf"
+version: "2009-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/174/20091115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-174-20091115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione dei vegetali
 916.20
 
 (OPV)
-del 28 febbraio 2001 (Stato 1° luglio 2009)
+del 28 febbraio 2001 (Stato 15 novembre 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 149 capoverso 2, 152, 153, 168, 177 e 180 capoverso 3 della legge
@@ -2572,8 +2572,9 @@ Nuova Zelanda e Uruguay
 Aggiornato dal n. I dell’O del DFE del 15 apr. 2002 (RU 2002 945), dal n. I cpv. 1 dell’O
 del DFE del 13 mar. 2003 (RU 2003 548), dal n. II dell’O del 16 giu. 2003 (RU 2003
 1858), dal n. I dell’O del DFE del 20 apr. 2004 (RU 2004 2201), dal n. I dell’O del DFE
-del 14 feb. 2004 (RU 2005 1103), del 4 ott. 2007 (RU 2007 4723) e dal n. I cpv. 1 dell’O
-del DFE del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5865).
+del 14 feb. 2004 (RU 2005 1103), del 4 ott. 2007 (RU 2007 4723), dal n. I cpv. 1 dell’O
+del DFE del 12 nov. 2008 (RU 2008 5865) e dal n. I dell'O del DFE del 4 nov. 2009, in
+vigore dal 15 nov. 2009 (RU 2009 5435).
 
 35
 
@@ -3157,11 +3158,7 @@ Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus Mill.,
 Mespilus L., Pyracantha Roem., Pyrus L.
 e Sorbus L.
 
-Cantoni di VD e
-VS e i Comuni
-del distretto di
-Broye del
-Cantone di FR
+Cantone del VS
 
 …
 
@@ -3253,8 +3250,9 @@ Tutti i Paesi
 Aggiornato dal n. I delle O del DFE del 15 apr. 2002 (RU 2002 945), del
 13 mar. 2003 (RU 2003 548), dal n. II dell’O del 16 giu. 2003 (RU 2003 1858), dal n. I
 cpv. 1 dell’O del DFE del 20 apr. 2004 (RU 2004 2201), dal n. I dell’O del DFE del
-14 feb. 2004 (RU 2005 1103), del 4 ott. 2007 (RU 2007 4723) e dal n. I cpv. 1 dell’O del
-DFE del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5865).
+14 feb. 2004 (RU 2005 1103), del 4 ott. 2007 (RU 2007 4723), dal n. I cpv. 1 dell’O del
+DFE del 12 nov. 2008 (RU 2008 5865) e dal n. I dell'O del DFE del 4 nov. 2009, in
+vigore dal 15 nov. 2009 (RU 2009 5435).
 
 916.20
 
@@ -3384,8 +3382,7 @@ Descrizione
 
 Zone protette
 
-Fermi restando i divieti applicabili, a seconda Cantoni di VD e VS e i Comuni del
-distretto di Broye del Cantone di FR
+Fermi restando i divieti applicabili, a seconda Cantone del VS
 dei casi, ai vegetali di cui all’allegato 3,
 parte A, punti 9, 9.1, 9.2 e 18, vegetali e
 polline vivo per l’impollinazione di Amelanchier Med., Chaenomeles Lindl., Crataegus
@@ -3497,9 +3494,9 @@ Aggiornato dai n. I delle O del DFE del 15 apr. 2002 (RU 2002 945), del
 16 giu. 2003 (RU 2004 1435), dal n. I cpv. 1 dell’O del DFE del 20 apr. 2004
 (RU 2004 2201), dal n. I dell’O del DFE del 14 feb. 2004 (RU 2005 1103), dal n. I dell’O
 del DFE del 16 mag. 2007 (RU 2007 2369), del 4 ott. 2007 (RU 2007 4723), dal n. I cpv.
-1, 2 dell'O del DFE del 12 nov. 2008 (RU 2008 5865) e dal n. II dell’O del 6 mag. 2009,
-in vigore dal 1° lug. 2009 (RU 2009 2593). Vedi anche le disp. fin. della modifica del
-20 apr. 2004 qui avanti.
+1, 2 dell'O del DFE del 12 nov. 2008 (RU 2008 5865), dal n. II dell’O del 6 mag. 2009
+(RU 2009 2593) e dal n. I dell'O del DFE del 4 nov. 2009, in vigore dal 15 nov. 2009 (RU
+2009 5435). Vedi anche le disp. fin. della modifica del 20 apr. 2004 qui avanti.
 
 45
 
@@ -7254,11 +7251,7 @@ Esigenze particolari
 
 Zona(e) protetta(e)
 
-Cantoni di VD
-e VS e i Comuni del
-distretto di
-Broye del
-Cantone di FR
+Cantone del VS
 
 Fermi restando i divieti applicabili, a
 seconda dei casi, ai vegetali di cui al
@@ -7413,12 +7406,9 @@ oppure
 94
 
 Cantoni di VD
-e VS e i
-Comuni del
-distretto di
-Broye del
-Cantone di FR,
-BE (ad eccezione dei
+e Cantone del
+VS, BE (ad
+eccezione dei
 Distretti di
 Signau e
 Trachselwald)
