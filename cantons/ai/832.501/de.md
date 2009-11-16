@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "832.501"
 title: "Standeskommissionsbeschluss über die Prämienverbilligung in der Krankenversicherung"
 lang: "de"
-version: "2009-10-20"
-source: "https://www.lexfind.ch/tolv/5265/de"
+version: "2009-11-17"
+source: "https://www.lexfind.ch/tolv/5267/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1412"
 format: "pdf"
 ---
@@ -346,7 +346,7 @@ die letzte rechtskräftige Steuerveranlagung abgestellt.
 3.
 
 Die Richtprämien betragen für das Jahr 2010:
-- für Kinder (Jahrgang 1992 und jünger) Fr. 528.-- für junge Erwachsene (Jahrgang 1985 bis 1991) Fr. 2'138.-- für Erwachsene (Jahrgang 1984 und älter) Fr. 2'640.--.
+- für Kinder (Jahrgang 1992 und jünger) Fr. 594.-- für junge Erwachsene (Jahrgang 1985 bis 1991) Fr. 2'296.-- für Erwachsene (Jahrgang 1984 und älter) Fr. 2'700.--.
 
 4.
 
