@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.18"
 title: "Règlement relatif aux dispenses d'âge"
 lang: "fr"
-version: "2005-08-22"
-source: "https://www.lexfind.ch/tolv/172193/fr"
+version: "2009-11-19"
+source: "https://www.lexfind.ch/tolv/172194/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31120"
 format: "pdf"
 ---
@@ -27,28 +27,31 @@ b) l'âge de 5 ans révolus au 30 juin peuvent être admis dans la 2 e classe fa
 c) l'âge de 4 ans révolus au 30 juin peuvent être admis dans la 1 re classe facultative de la division enfantine.
 Art. 2 Dispenses d'âge
 En dérogation au principe énoncé à l'article 1, les dispenses d'âge prévues aux articles 3 et 4 peuvent être accordées aux élèves de l'enseignement public.
-Art. 3 Dispenses simples
-Au moment de l'inscription à l'école, et sauf demande contraire des parents, une dispense d'âge simple est accordée spontanément aux enfants nés en juillet, août, septembre et
-octobre pour leur permettre de fréquenter le même degré que leurs camarades nés avant le 1er juillet.
+Art. 3 (3) Dispenses simples – modalités transitoires
+1 Au moment de l'inscription à l'école, et sauf demande contraire des parents, une dispense d'âge simple est accordée spontanément selon les modalités suivantes :
+a) à la rentrée 2010, la dispense d'âge simple pour les élèves entrant en 1 re classe enfantine est accordée aux enfants nés jusqu'au 30 septembre 2006;
+b) à la rentrée 2011, la dispense d'âge simple pour les élèves entrant en 1 re classe enfantine est accordée aux enfants nés jusqu'au 31 août 2007.
+2 Dès la rentrée 2012, tous les enfants âgés de 4 ans révolus au 31 juillet doivent être scolarisés en 1 re classe enfantine.
 Art. 4 (1) Dispense d'une année ou plus
 1 Les dispenses d'âge d'une année peuvent être accordées à des enfants en âge de fréquenter la 2 e enfantine qui, du point de vue psychopédagogique et médical, sont jugés aptes à
 suivre sans difficulté une classe de 1 re primaire.
 2 Des dispenses d'âge d'une année ou plus peuvent être accordées à des enfants en âge de scolarité obligatoire qui, du point de vue scolaire, psychologique et médical, sont jugés
 aptes à fréquenter sans difficulté une classe destinée normalement à des enfants plus âgés.
-Art. 5 Procédure
-Une demande écrite et motivée doit être présentée par les parents ou répondants au département de l'instruction publique.
-Art. 6 Octroi
-1 La dispense est accordée par le département lorsque :
+Art. 5 (3) Procédure
+Une demande écrite et motivée doit être présentée par les parents ou répondants légaux à la direction de l'établissement fréquenté par l'élève, qui la transmet à la direction générale de
+l'enseignement concernée avec son préavis.
+Art. 6 (3) Octroi
+1 La dispense est accordée par la direction générale de l'enseignement primaire lorsque :
 a) les parents ont fourni un certificat établi par un médecin ou par le service de santé de la jeunesse attestant que l'enfant est apte à supporter, sans inconvénients pour sa santé,
 l'effort qui lui est demandé;
 b) l'enfant a réussi un examen psychopédagogique portant sur ses aptitudes intellectuelles et sur les connaissances scolaires exigées pour la promotion.
 2 Un enfant ne peut pas être admis dans le degré auquel la dispense lui donnerait accès avant l'obtention de celle-ci.
-Art. 7 (1) Refus
-1 Le refus d'une dispense peut faire l'objet d'une réclamation écrite au chef du département, dans un délai de 30 jours.
-2 Cette réclamation n'est recevable que s'il y a violation d'une prescription légale ou réglementaire.
-Art. 8 (2) Perte de la dispense
-L'enfant au bénéfice d'une dispense d'âge d'une année ou plus est réinscrit dans sa classe d'âge s'il n'atteint pas la note 4 en français communication, français structuration et
-mathématiques.
+Art. 7 (3) Refus
+1 Le refus d'une dispense peut faire l'objet d'un recours au Tribunal administratif, dans un délai de 30 jours dès sa communication.
+2 Ce recours n'est recevable que s'il y a violation d'une prescription légale ou réglementaire.
+Art. 8 (3) Perte de la dispense
+L'enfant au bénéfice d'une dispense d'âge d'une année ou plus est réinscrit dans sa classe d'âge s'il n'atteint pas la note 4 en français I (communication), français II (grammaire,
+conjugaison, vocabulaire et orthographe) et mathématiques.
 Art. 9 Clause abrogatoire
 Le règlement relatif aux dispenses d'âge, du 6 juin 1961, est abrogé.
 Art. 10 Entrée en vigueur
@@ -72,10 +75,13 @@ Entrée en vigueur
 
 06.06.1988
 17.08.2005
+11.11.2009
 
 14.06.1988
 22.08.2005
+19.11.2009
 
 Modifications :
 1. n.t. : 4, 7
 2. n.t. : 8
+3. n.t. : 3, 5, 6, 7, 8
