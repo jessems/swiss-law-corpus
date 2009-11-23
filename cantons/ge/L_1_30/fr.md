@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2009-06-09"
-source: "https://www.lexfind.ch/tolv/172421/fr"
+version: "2009-11-24"
+source: "https://www.lexfind.ch/tolv/172422/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -269,7 +269,9 @@ Art. 15(12) Compétence du Grand Conseil
 1 Toute modification des limites des zones définies à l’article 12 est soumise à l’approbation du Grand Conseil conformément aux dispositions des articles 15A et 16.
 Compétence du Conseil d’Etat
 
-2 Toutefois, le Conseil d’Etat est compétent pour délimiter des zones de gravières au sens de l’article 20, alinéa 4, ou des plans localisés agricoles au sens de l'article 20, alinéa 5. (37)
+2 Toutefois, le Conseil d'Etat est compétent pour délimiter des zones de gravières au sens de l'article 20, alinéa 4, ou des plans localisés agricoles au sens de l'article 20, alinéa 5, ou
+des zones portant sur des surfaces de peu d’importance, mais au maximum de 1 000 m 2 . Dans cette dernière hypothèse, la procédure prévue pour l’adoption des plans localisés de
+quartier par l’article 6 de la loi générale sur les zones de développement, du 29 juin 1957, est applicable par analogie.(49)
 Art. 15A(12) Proposition du Conseil d’Etat
 1 A cet effet, un avant-projet de loi est élaboré par le département de sa propre initiative ou sur demande du Conseil d’Etat, du Grand Conseil ou d’une commune. La demande du
 Grand Conseil est exprimée sous la forme d’une motion traitée conformément à l’alinéa 5 ci-après.(30)
@@ -394,9 +396,9 @@ département est tenu d’élaborer, dans les meilleurs délais suivant la réce
 constructions et installations, en dérogeant au besoin aux normes de la 5e zone.(37)
 8 L’adoption d’un plan localisé agricole suit la procédure prévue par les articles 1 et 5 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités,
 du 9 mars 1929, pour l’adoption des plans localisés de quartier. Toutefois, le préavis communal relève de la compétence du maire ou du conseil administratif de la commune
+
 concernée. La commune doit communiquer son préavis dans un délai de 30 jours à compter de la réception des observations qui lui sont transmises par le département dès l’issue de
 l’enquête publique. Le silence de la commune vaut approbation sans réserve.(37)
-
 Art. 21(1) Constructions
 1 Les bâtiments d’habitation et les bâtiments d’exploitation doivent, en principe, être groupés.
 2 Sont considérés comme bâtiments d’habitation ceux nécessaires à l’exploitant, à sa proche famille ainsi qu’à ses employés.
@@ -482,9 +484,9 @@ zone.
 Art. 27D(36) Exceptions de droit cantonal hors zone à bâtir
 1 Le département des constructions et des technologies de l'information (43) délivre les autorisations visant le maintien de l’habitation sans rapport avec l’agriculture ou le changement
 complet d’affectation de constructions ou installations dignes d’être protégées au sens et aux conditions fixées à l’article 24d de la loi fédérale.
+
 2 Constituent des mesures de protection au sens de l’article 24d, alinéa 2, lettre a, de la loi fédérale, celles qui sont prévues par la loi sur la protection des monuments, de la nature et
 des sites, du 4 juin 1976, à savoir :
-
 a) le classement;
 b) la mise à l'inventaire, dans les limites fixées par le règlement d'application de la présente loi;
 c) le maintien par un plan de site.
@@ -577,9 +579,9 @@ Les restrictions au droit de propriété instituées par l’article 19, alinéa
 département des constructions et des technologies de l'information(43) dès l’approbation des plans d’affectation par le Grand Conseil.
 
 Titre V(3) Dispositions finales et voies de recours
+
 Art. 32(3) Plans de zones
 1 Les plans de zones de construction au sens de l’article 10 de la loi originale sur les constructions et les installations diverses, du 25 mars 1961, ayant force de loi au moment de
-
 l’entrée en vigueur de la présente loi constituent les plans de zones annexés(a) à celle-ci au sens de l’article 12.
 2 A la 5 e zone résidentielle (5 e zone A) et à la 5 e zone agricole (5 e zone B) telles que définies par la loi originale sur les constructions et les installations diverses, du 25 mars 1961,
 correspondent dorénavant les périmètres désignés respectivement sous les vocables de 5e zone (art. 19, al. 3) et la zone agricole (art. 20).
@@ -783,9 +785,14 @@ a. : 26A
 48. n.t. : 3, 4/1, 5, 6, 7, 8, 10/8 phr. 2,
 11/1 phr. 2;
 a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
+49. n.t. : 15/2
 
 03.04.2009
 
 09.06.2009
+
+18.09.2009
+
+24.11.2009
 
 Modifications et commentaire :
