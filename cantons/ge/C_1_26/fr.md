@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 26"
 title: "Loi cantonale sur les Hautes écoles spécialisées"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/171389/fr"
+version: "2009-11-24"
+source: "https://www.lexfind.ch/tolv/171390/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31032"
 format: "pdf"
 ---
@@ -97,8 +97,8 @@ b) dans leurs organes légaux et statutaires.
 
 Chapitre II Adhésion au Concordat HES-SO
 Art. 7 Autorisation
-
 1 Le Conseil d’Etat est autorisé à adhérer, au nom de la République et canton de Genève, au Concordat intercantonal créant une HES-SO, du 9 janvier 1997 (ci-après : concordat).
+
 2 Le Conseil d'Etat est autorisé à approuver l'adhésion du canton de Berne au Concordat créant une HES-SO, du 9 janvier 1997, formulée par avenant, du 29 novembre 2002, dont le
 texte est joint à la présente loi.(3)
 Art. 8 (2) Ecoles participant à la HES-SO
@@ -184,8 +184,8 @@ a) la directrice générale ou le directeur général qui le préside;
 b) la directrice générale adjointe ou le directeur général adjoint;
 c) la directrice ou le directeur de l’école d’ingénieurs de Genève;
 d) la directrice ou le directeur de l’école d’ingénieurs de Lullier;
-
 e) la directrice ou le directeur de la Haute école de gestion et d'information documentaire de Genève;
+
 f) la directrice ou le directeur de la Haute école d'art et de design; (6)
 g) (6)
 h) la directrice ou le directeur de la Haute école de travail social;
@@ -262,15 +262,12 @@ Art. 17 But de la fondation
 3 La fondation reprend l’ensemble des activités :
 a) de l’Association pour une Haute école de gestion – Genève qui poursuivait le même but jusqu’à la constitution par le Grand Conseil d’une fondation de droit public entraînant
 sa dissolution;
-b) de l’école supérieure d’information documentaire précédemment rattachée à la Fondation de l’institut d’études sociales;
-c) de l’école supérieure d’informatique de gestion précédemment rattachée à l’école supérieure de commerce.
+b) de l’école supérieure d’information documentaire précédemment rattachée à la Fondation de l’institut d’études sociales.
 Art. 18 Reprise d’actifs et de passifs
 La fondation s’engage à reprendre à sa charge l’ensemble des biens actifs et passifs, l’ensemble des droits et avoirs matériels, ainsi que la totalité des engagements contractés par
 l’Association pour une Haute école de gestion – Genève.
 Art. 19 Financement
-1 La Haute école de gestion et d’information documentaire est financée conformément à l’article 41 du concordat.
-2 L’Etat porte chaque année à son budget une subvention destinée à l’école supérieure d’informatique de gestion.
-
+La Haute école de gestion et d’information documentaire est financée conformément à l’article 41 du concordat.
 Art. 20 Approbation des statuts
 Les statuts de la fondation, tels qu’ils sont annexés à la présente loi, sont approuvés.
 
@@ -349,9 +346,9 @@ concernées. La commission comprend en principe au moins une personne appartenan
 Art. 23A(2) Sanctions disciplinaires et fin des rapports de services du corps professoral nommé
 Pour le corps professoral nommé, les articles 127 à 132 de la loi sur l’instruction publique, du 6 novembre 1940, relatifs à la fin des rapports de services et aux sanctions disciplinaires
 s’appliquent par analogie.
-
 Art. 23B(5) Sanctions disciplinaires du corps professoral en période probatoire et du corps intermédiaire
 Pour le corps professoral en période probatoire et le corps intermédiaire, le blâme peut être infligé selon les articles 130, 130A, alinéa 1, et 131, alinéa 5, de la loi sur l'instruction
+
 publique, du 6 novembre 1940.
 Art. 24(2) Propriété intellectuelle et droit d’usage
 1 Sous réserve des dispositions émises par les autorités intercantonales HES compétentes, les manuels, le matériel didactique, les œuvres, les créations et les inventions (ci-après les
@@ -425,10 +422,10 @@ c) établir le classement des fonctions des directrices et directeurs et du pers
 d) désigner les membres du conseil de la Haute école de Genève;
 e) approuver en vue de l’inscrire au projet de budget de l’Etat le montant des contributions financières du canton de Genève au budget de la HES-SO et de la HES-S2;
 f) adresser chaque année au Grand Conseil un rapport portant sur la participation du canton de Genève à la HES-SO et à la HES-S2 et sur l’évaluation de leurs résultats.
-
 Art. 36(2)
 
 Chapitre XI Compétences du Grand Conseil
+
 Art. 37(2) Contrôle parlementaire
 1 Le Grand Conseil participe aux commissions interparlementaires prévues par l’article 2 de la convention relative au contrôle parlementaire sur la HES-SO, du 13 septembre 2002, et
 par l’article 57 de la convention intercantonale créant la HES-S2, du 6 juillet 2001.
@@ -516,6 +513,10 @@ L cantonale sur les Hautes écoles spécialisées
 
 01.01.2009
 
+18.09.2009
+
+24.11.2009
+
 Modifications :
 1. n.t. : 32; a. : 33
 2. n. : 1A, chap. IIA, 9A-9C, chap. IIB, 9D, 12A-12B, 22A-22B, 23A-23B, 25A, 28A, 42;
@@ -532,3 +533,4 @@ a. : 12/1g, 27
 n.t. : 10/2, 11/2 phr. 1, 11/2e, 11/2h
 8. n.t. : 28A/1;
 a. : 28A/2 (d. : 28A/3 >> 28A/2)
+9. a. : 17/3c, 19/2
