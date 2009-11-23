@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend den Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie"
 lang: "de"
-version: "2008-10-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20081020/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20081020-de-pdf-a.pdf"
+version: "2009-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20091124/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20091124-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 24. März 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 19. September 2006
 In Kraft getreten für die Schweiz am 19. Oktober 2006
 
-(Stand am 20. Oktober 2008)
+(Stand am 24. November 2009)
 
 Die Vertragsstaaten dieses Protokolls,
 in der Erwägung, dass es zur weiteren Verwirklichung der Ziele des Übereinkommens
@@ -140,7 +140,8 @@ welches Mittel, zum Zwecke:
 a. der sexuellen Ausbeutung des Kindes,
 b. der Übertragung von Organen des Kindes zur Erzielung von Gewinn,
 c. der Heranziehung des Kindes zur Zwangsarbeit,
-(ii) als Vermittler, das unstatthafte Herbeiführen der Zustimmung zur Adoption eines Kindes unter Verstoss gegen die anwendbaren internationalen Übereinkünfte betreffend die Adoption;
+(ii) als Vermittler, das unstatthafte Herbeiführen der Zustimmung zur
+Adoption eines Kindes unter Verstoss gegen die anwendbaren internationalen Übereinkünfte betreffend die Adoption;
 
 b)
 
@@ -338,8 +339,9 @@ Art. 10
 1. Die Vertragsstaaten unternehmen alle notwendigen Schritte zur Stärkung der
 internationalen Zusammenarbeit, indem sie mehrseitige, regionale und zweiseitige
 Vereinbarungen schliessen, um den Verkauf von Kindern, die Kinderprostitution, die
-Kinderpornografie und den Kindersextourismus zu verhüten und die für diese Handlungen Verantwortlichen aufzuspüren, gegen sie zu ermitteln, sie strafrechtlich zu
-verfolgen und zu bestrafen. Die Vertragsstaaten fördern ferner die internationale
+Kinderpornografie und den Kindersextourismus zu verhüten und die für diese
+Handlungen Verantwortlichen aufzuspüren, gegen sie zu ermitteln, sie strafrechtlich
+zu verfolgen und zu bestrafen. Die Vertragsstaaten fördern ferner die internationale
 Zusammenarbeit und Koordinierung zwischen ihren Behörden, den nationalen und
 internationalen nichtstaatlichen Organisationen sowie den internationalen Organisationen.
 2. Die Vertragsstaaten fördern die internationale Zusammenarbeit zur Unterstützung
@@ -435,7 +437,7 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 20. Oktober 20089
+Geltungsbereich am 24. November 20099
 Vertragsstaaten
 
 Ratifikation
@@ -458,9 +460,10 @@ Australien
 Bahrain
 Bangladesch
 Belarus
-Belgien*
+Belgiena *
 Belize
 Benin
+Bhutan
 Bolivien
 Bosnien und Herzegowina
 Botsuana
@@ -470,19 +473,17 @@ Bulgarien
 Burkina Faso
 Burundi
 Chile
-Chinaa
+Chinab
 Macau
 Costa Rica
-Dänemark* b
+Dänemark* c
+Deutschland**
 Dominica
 Dominikanische Republik
 Ecuador
 El Salvador*
 Eritrea
 Estland
-Frankreich**
-Gabun
-Georgien
 
 19. September 2002 B
 5. Februar
@@ -514,6 +515,8 @@ Georgien
 1. Dezember 2003
 31. Januar
 2005
+26. Oktober
+2009
 3. Juni
 2003
 4. September 2002
@@ -534,6 +537,8 @@ Georgien
 2002
 24. Juli
 2003
+15. Juli
+2009
 20. September 2002 B
 6. Dezember 2006 B
 30. Januar
@@ -544,12 +549,6 @@ Georgien
 2005 B
 3. August
 2004
-5. Februar
-2003
-1. Oktober
-2007
-28. Juni
-2005 B
 
 19. Oktober
 2002
@@ -587,6 +586,7 @@ Georgien
 2004
 28. Februar
 2005
+26. November 2009
 3. Juli
 2003
 4. Oktober
@@ -611,6 +611,8 @@ Georgien
 2002
 24. August
 2003
+15. August
+2009
 20. Oktober
 2002
 6. Januar
@@ -622,11 +624,6 @@ Georgien
 16. März
 2005
 3. September 2004
-5. März
-2003
-1. November 2007
-28. Juli
-2005
 
 9
 
@@ -646,6 +643,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Frankreich**
+Gabun
+Georgien
 Griechenland
 Guatemala
 Heiliger Stuhl
@@ -667,6 +667,7 @@ Katar
 Kirgisistan
 Kolumbien*
 Komoren
+Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)*
 Kroatien
@@ -679,6 +680,7 @@ Libanon
 Libyen
 Litauen
 Madagaskar
+Malawi
 Malediven
 Mali
 Marokko
@@ -686,11 +688,13 @@ Mauretanien
 Mazedonien
 Mexiko
 Moldau*
-Monaco
-Mongolei
-Montenegro
-Mosambik
 
+5. Februar
+2003
+1. Oktober
+2007
+28. Juni
+2005 B
 22. Februar
 2008
 9. Mai
@@ -727,6 +731,8 @@ Mosambik
 11. November 2003
 23. Februar
 2007 B
+27. Oktober
+2009 B
 11. November 2001 B
 24. September 2004
 13. Mai
@@ -744,6 +750,8 @@ Mosambik
 5. August
 2004 B
 22. September 2004
+7. Oktober
+2009
 10. Mai
 2002
 16. Mai
@@ -758,14 +766,12 @@ Mosambik
 2002
 12. April
 2007
-24. September 2008
-27. Juni
-2003
-23. Oktober
-2006 N
-6. März
-2003 B
 
+5. März
+2003
+1. November 2007
+28. Juli
+2005
 22. März
 2008
 9. Juni
@@ -806,6 +812,7 @@ Mosambik
 11. Dezember 2003
 23. März
 2007
+27. November 2009
 18. Januar
 2002
 24. Oktober
@@ -827,6 +834,7 @@ Mosambik
 5. September 2004
 22. Oktober
 2004
+7. November 2009
 10. Juni
 2002
 16. Juni
@@ -840,15 +848,6 @@ Mosambik
 2002
 12. Mai
 2007
-24. Oktober
-2008
-27. Juli
-2003
-3. Juni
-2006
-6. April
-2003
-
 11
 
 0.107.2
@@ -862,10 +861,14 @@ Beitritt (B)
 
 Inkrafttreten
 
+Monaco
+Mongolei
+Montenegro
+Mosambik
 Namibia
 Nepal
 Nicaragua
-Niederlandec
+Niederlanded
 Aruba
 Niger
 Norwegen**
@@ -903,10 +906,14 @@ Türkei*
 Turkmenistan
 Uganda
 Ukraine
-Uruguay
-Vanuatu
-Venezuela
 
+24. September 2008
+27. Juni
+2003
+23. Oktober
+2006 N
+6. März
+2003 B
 16. April
 2002
 20. Januar
@@ -977,13 +984,15 @@ Venezuela
 30. November 2001 B
 3. Juli
 2003
-3. Juli
-2003
-17. Mai
-2007
-8. Mai
-2002
 
+24. Oktober
+2008
+27. Juli
+2003
+3. Juni
+2006
+6. April
+2003
 16. Mai
 2002
 20. Februar
@@ -1057,12 +1066,6 @@ Venezuela
 2002
 3. August
 2003
-3. August
-2003
-17. Juni
-2007
-8. Juni
-2002
 
 12
 
@@ -1077,16 +1080,35 @@ Beitritt (B)
 
 Inkrafttreten
 
+Uruguay
+Usbekistan
+Vanuatu
+Venezuela
 Vereinigte Staaten*
-Vietnam*
+Vereinigtes Königreich
+Vietnam
 Zypern**
 
+3. Juli
+2003
+23. Dezember 2008 B
+17. Mai
+2007
+8. Mai
+2002
 23. Dezember 2002
+20. Februar
+2009
 20. Dezember 2001
 6. April
 2006
 
+3. August
 23. Januar
+17. Juni
+8. Juni
+23. Januar
+20. März
 18. Januar
 6. Mai
 
@@ -1096,17 +1118,24 @@ Zypern**
 a
 b
 c
+d
 
 2003
+2009
+2007
+2002
+2003
+2009
 2002
 2006
 
 Vorbehalte und Erklärungen
 Einwendungen
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
+Die französischen und englischen Texte können auf der Internetseite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Für das Königreich Belgien.
 Das Protokoll gilt nicht für die Besondere Verwaltungsregion (SAR) Hongkong.
 Das Protokoll gilt nicht für die Färöer und Grönland.
 Für das Königreich in Europa.

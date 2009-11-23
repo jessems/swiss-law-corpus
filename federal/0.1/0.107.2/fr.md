@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant la vente d'enfants, la prostitution des enfants et la pornographie mettant en scène des enfants"
 lang: "fr"
-version: "2008-10-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20081020/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20081020-fr-pdf-a.pdf"
+version: "2009-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20091124/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20091124-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,9 @@ Approuvé par l’Assemblée fédérale le 24 mars 20061
 Instrument de ratification déposé par la Suisse le 19 septembre 2006
 Entré en vigueur pour la Suisse le 19 octobre 2006
 
-(Etat le 20 octobre 2008)
+(Etat le 24
+
+novembre 2009)
 
 Les Etats Parties au présent Protocole,
 considérant que, pour aller de l’avant dans la réalisation des buts de la Convention
@@ -60,7 +62,7 @@ RS 0.107
 
 0.107.2
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 la criminalisation dans le monde entier de la production, la distribution, l’exportation, l’importation, la transmission, la possession intentionnelle et la publicité de
 matériels pornographiques impliquant des enfants, et soulignant l’importance d’une
@@ -68,10 +70,10 @@ coopération et d’un partenariat plus étroits entre les pouvoirs publics et l
 convaincus que l’élimination de la vente d’enfants, de la prostitution des enfants et
 de la pornographie mettant en scène des enfants sera facilitée par l’adoption d’une
 approche globale tenant compte des facteurs qui contribuent à ces phénomènes,
-notamment le sous-développement, la pauvreté, les disparités économiques, l’inéquité des structures socioéconomiques, les dysfonctionnements familiaux, le manque
-d’éducation, l’exode rural, la discrimination fondée sur le sexe, le comportement
-sexuel irresponsable des adultes, les pratiques traditionnelles préjudiciables, les
-conflits armés et la traite des enfants,
+notamment le sous-développement, la pauvreté, les disparités économiques,
+l’inéquité des structures socioéconomiques, les dysfonctionnements familiaux, le
+manque d’éducation, l’exode rural, la discrimination fondée sur le sexe, le comportement sexuel irresponsable des adultes, les pratiques traditionnelles préjudiciables,
+les conflits armés et la traite des enfants,
 estimant qu’une action de sensibilisation du public est nécessaire pour réduire la
 demande qui est à l’origine de la vente d’enfants, de la prostitution des enfants et de
 la pornographie pédophile, et qu’il importe de renforcer le partenariat mondial entre
@@ -111,7 +113,7 @@ RS 0.211.230.02
 Non publiée au RO.
 RS 0.822.728.2
 
-Vente d'enfants, prostitution des enfants et pornographie
+Vente d’enfants, prostitution des enfants et pornographie
 mettant en scène des enfants. Prot. facultatif
 
 0.107.2
@@ -170,7 +172,7 @@ sa commission ou de participation à celle-ci.
 
 0.107.2
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 4. Sous réserve des dispositions de son droit interne, tout Etat Partie prend, s’il y a
 lieu, les mesures qui s’imposent, afin d’établir la responsabilité des personnes morales pour les infractions visées au par. 1 du présent article. Selon les principes juridiques de l’Etat Partie, cette responsabilité peut être pénale, civile ou administrative.
@@ -213,7 +215,7 @@ reconnaissent lesdites infractions comme cas d’extradition entre eux dans les 
 
 4
 
-Vente d'enfants, prostitution des enfants et pornographie
+Vente d’enfants, prostitution des enfants et pornographie
 mettant en scène des enfants. Prot. facultatif
 
 0.107.2
@@ -268,7 +270,7 @@ en tant que témoins;
 
 0.107.2
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 b)
 
@@ -323,7 +325,7 @@ des enfants particulièrement exposés à de telles pratiques.
 néfastes de ces dernières. Pour s’acquitter de leurs obligations en vertu du présent
 6
 
-Vente d'enfants, prostitution des enfants et pornographie
+Vente d’enfants, prostitution des enfants et pornographie
 mettant en scène des enfants. Prot. facultatif
 
 0.107.2
@@ -367,7 +369,7 @@ Dans le droit international en vigueur pour cet Etat.
 
 0.107.2
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 Art. 12
 1. Chaque Etat Partie présente, dans les deux ans à compter de l’entrée en vigueur
@@ -406,7 +408,7 @@ déjà saisi avant cette date.
 
 8
 
-Vente d'enfants, prostitution des enfants et pornographie
+Vente d’enfants, prostitution des enfants et pornographie
 mettant en scène des enfants. Prot. facultatif
 
 0.107.2
@@ -439,9 +441,9 @@ tous les Etats qui l’ont signée.
 
 0.107.2
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
-Champ d’application le 20 octobre 20087
+Champ d’application le 24 novembre 20097
 Etats parties
 
 Ratification
@@ -451,6 +453,7 @@ Afghanistan
 Afrique du Sud
 Albanie
 Algérie
+Allemagne**
 Andorre
 Angola
 Antigua-et-Barbuda
@@ -462,9 +465,10 @@ Azerbaïdjan
 Bahreïn
 Bangladesh
 Bélarus
-Belgique*
+Belgique* a
 Belize
 Bénin
+Bhoutan
 Bolivie
 Bosnie et Herzégovine
 Botswana
@@ -477,21 +481,20 @@ Cambodge
 Canada
 Cap-Vert
 Chili
-Chine a
+Chine b
 Macao
 Chypre**
 Colombie*
 Comores
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)*
-Costa Rica
-Croatie
-Cuba
 
 19 septembre
 30 juin
 5 février
 27 décembre
+15 juillet
 30 avril
 24 mars
 30 avril
@@ -506,6 +509,7 @@ Cuba
 17 mars
 1er décembre
 31 janvier
+26 octobre
 3 juin
 4 septembre
 24 septembre
@@ -523,11 +527,9 @@ Cuba
 6 avril
 11 novembre
 23 février
+27 octobre
 11 novembre
 24 septembre
-9 avril
-13 mai
-25 septembre
 
 7
 
@@ -539,6 +541,7 @@ Entrée en vigueur
 2003 A
 2008 A
 2006 A
+2009
 2001
 2005 A
 2002
@@ -553,6 +556,7 @@ Entrée en vigueur
 2006
 2003
 2005
+2009
 2003
 2002
 2003 A
@@ -570,16 +574,15 @@ Entrée en vigueur
 2006
 2003
 2007 A
+2009 A
 2001 A
 2004
-2002
-2002
-2001
 
 19 octobre
 30 juillet
 5 mars
 27 janvier
+15 août
 18 janvier
 24 avril
 30 mai
@@ -594,6 +597,7 @@ Entrée en vigueur
 17 avril
 1er janvier
 28 février
+26 novembre
 3 juillet
 4 octobre
 24 octobre
@@ -611,16 +615,15 @@ Entrée en vigueur
 6 mai
 11 décembre
 23 mars
+27 novembre
 18 janvier
 24 octobre
-9 mai
-13 juin
-18 janvier
 
 2002
 2003
 2008
 2007
+2009
 2002
 2005
 2002
@@ -635,6 +638,7 @@ Entrée en vigueur
 2006
 2004
 2005
+2009
 2003
 2002
 2003
@@ -652,18 +656,16 @@ Entrée en vigueur
 2006
 2003
 2007
+2009
 2002
 2004
-2002
-2002
-2002
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
 0.107.2
 
-Vente d'enfants, prostitution des enfants et pornographie
+Vente d’enfants, prostitution des enfants et pornographie
 mettant en scène des enfants. Prot. facultatif
 
 Etats parties
@@ -671,7 +673,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Danemark* b
+Costa Rica
+Croatie
+Cuba
+Danemark* c
 Dominique
 Egypte
 El Salvador*
@@ -706,16 +711,16 @@ Libye
 Lituanie
 Macédoine
 Madagascar
+Malawi
 Maldives
 Mali
 Maroc
 Mauritanie
 Mexique
-Moldova*
-Monaco
-Mongolie
-Monténégro
 
+9 avril
+13 mai
+25 septembre
 24 juillet
 20 septembre
 12 juillet
@@ -751,18 +756,18 @@ Monténégro
 5 août
 17 octobre
 22 septembre
+7 octobre
 10 mai
 16 mai
 2 octobre
 23 avril
 15 mars
-12 avril
-24 septembre
-27 juin
-23 octobre
 
 Entrée en vigueur
 
+2002
+2002
+2001
 2003
 2002 A
 2002 A
@@ -798,16 +803,16 @@ Entrée en vigueur
 2004 A
 2003
 2004
+2009
 2002
 2002 A
 2001
 2007 A
 2002
-2007
-2008
-2003
-2006 S
 
+9 mai
+13 juin
+18 janvier
 24 août
 20 octobre
 12 août
@@ -843,16 +848,16 @@ Entrée en vigueur
 5 septembre
 17 novembre
 22 octobre
+7 novembre
 10 juin
 16 juin
 18 janvier
 23 mai
 15 avril
-12 mai
-24 octobre
-27 juillet
-3 juin
 
+2002
+2002
+2002
 2003
 2002
 2002
@@ -888,26 +893,27 @@ Entrée en vigueur
 2004
 2003
 2004
+2009
 2002
 2002
 2002
 2007
 2002
-2007
-2008
-2003
-2006
 11
 
 0.107.2
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Moldova*
+Monaco
+Mongolie
+Monténégro
 Mozambique
 Namibie
 Népal
@@ -916,9 +922,10 @@ Niger
 Norvège**
 Oman*
 Ouganda
+Ouzbékistan
 Panama
 Paraguay
-Pays-Bas c
+Pays-Bas d
 Aruba
 Pérou
 Philippines
@@ -927,6 +934,7 @@ Portugal
 Qatar
 République dominicaine
 Roumanie
+Royaume-Uni
 Rwanda
 Saint-Siège
 Saint-Vincent-et-les Grenadines
@@ -947,13 +955,11 @@ Thaïlande
 Timor-Leste
 Togo
 Tunisie
-Turkménistan
-Turquie*
-Ukraine
-Uruguay
-Vanuatu
-Venezuela
 
+12 avril
+24 septembre
+27 juin
+23 octobre
 6 mars
 16 avril
 20 janvier
@@ -962,6 +968,7 @@ Venezuela
 2 octobre
 17 septembre
 30 novembre
+23 décembre
 9 février
 18 août
 23 août
@@ -973,6 +980,7 @@ Venezuela
 14 décembre
 6 décembre
 18 octobre
+20 février
 14 mars
 24 octobre
 15 septembre
@@ -993,17 +1001,15 @@ Venezuela
 16 avril
 2 juillet
 13 septembre
-28 mars
-19 août
-3 juillet
-3 juillet
-17 mai
-8 mai
 
 12
 
 Entrée en vigueur
 
+2007
+2008
+2003
+2006 S
 2003 A
 2002
 2006
@@ -1012,6 +1018,7 @@ Entrée en vigueur
 2001
 2004 A
 2001 A
+2008 A
 2001
 2003
 2005
@@ -1023,6 +1030,7 @@ Entrée en vigueur
 2001 A
 2006 A
 2001
+2009
 2002 A
 2001
 2005 A
@@ -1042,14 +1050,12 @@ Entrée en vigueur
 2006 A
 2003 A
 2004
-2002
-2005 A
-2002
-2003
-2003
-2007
 2002
 
+12 mai
+24 octobre
+27 juillet
+3 juin
 6 avril
 16 mai
 20 février
@@ -1058,6 +1064,7 @@ Entrée en vigueur
 18 janvier
 17 octobre
 18 janvier
+23 janvier
 18 janvier
 18 septembre
 23 septembre
@@ -1069,6 +1076,7 @@ Entrée en vigueur
 18 janvier
 6 janvier
 18 janvier
+20 mars
 14 avril
 18 janvier
 15 octobre
@@ -1089,13 +1097,11 @@ Entrée en vigueur
 16 mai
 2 août
 13 octobre
-28 avril
-19 septembre
-3 août
-3 août
-17 juin
-8 juin
 
+2007
+2008
+2003
+2006
 2003
 2002
 2006
@@ -1104,6 +1110,7 @@ Entrée en vigueur
 2002
 2004
 2002
+2009
 2002
 2003
 2005
@@ -1115,6 +1122,7 @@ Entrée en vigueur
 2002
 2007
 2002
+2009
 2002
 2002
 2005
@@ -1134,17 +1142,11 @@ Entrée en vigueur
 2006
 2003
 2004
-2002
-2005
-2002
-2003
-2003
-2007
 2002
 
 0.107.2
 
-Vente d'enfants, prostitution des enfants et pornographie
+Vente d’enfants, prostitution des enfants et pornographie
 mettant en scène des enfants. Prot. facultatif
 
 Etats parties
@@ -1152,9 +1154,21 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Vietnam*
+Turkménistan
+Turquie*
+Ukraine
+Uruguay
+Vanuatu
+Venezuela
+Vietnam
 Yémen
 
+28 mars
+19 août
+3 juillet
+3 juillet
+17 mai
+8 mai
 20 décembre
 15 décembre
 
@@ -1164,24 +1178,44 @@ Yémen
 a
 b
 c
+d
 
 Entrée en vigueur
 
+2005 A
+2002
+2003
+2003
+2007
+2002
 2001
 2004 A
 
+28 avril
+19 septembre
+3 août
+3 août
+17 juin
+8 juin
 18 janvier
 15 janvier
 
+2005
+2002
+2003
+2003
+2007
+2002
 2002
 2005
 
 Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies :
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
+Pour le Royaume de Belgique.
 Le Protocole ne s’applique pas à la Région administrative spéciale (RAS) de Hong Kong.
 Le Protocole ne s’applique pas aux îles Féroé et au Groenland.
 Pour le Royaume en Europe.
@@ -1192,4 +1226,4 @@ Pour le Royaume en Europe.
 
 14
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
