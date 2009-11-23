@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/175736/fr"
+version: "2009-11-24"
+source: "https://www.lexfind.ch/tolv/175737/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -100,7 +100,8 @@ l'assurance-invalidité, du 14 octobre 1965; de la loi sur les prestations canto
 de laloi relative à l'office cantonal des assurances sociales, du 20 septembre 2002; de la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses ordonnances
 d'exécution; de la loi sur l'énergie, du 18 septembre 1986; de la loi sur l'avance et le recouvrement des pensions alimentaires, du 22 avril 1977; du règlement sur l'assistance juridique,
 du 18 mars 1996; de la loi sur l'aide à domicile, du 16 février 1992; de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005; de la loi fédérale
-concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006, respectivement :(9)
+concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006; de la loi fédérale sur l'harmonisation des
+registres des habitants et d'autres registres officiels de personnes, du 23 juin 2006, respectivement :(13)
 a) au personnel du service des allocations d’études et d’apprentissage du département de l’instruction publique;
 b) au personnel du service de l’assurance-maladie;
 c) à la commission des allocations spéciales, au Tribunal cantonal des assurances sociales et au Tribunal administratif pour l'instruction des cas dont ils sont saisis; (1)
@@ -121,13 +122,14 @@ p) à l’office cantonal de l’inspection et des relations du travail (5);
 q) au personnel de l’autorité compétente chargée de l’application de la loi sur l’énergie, du 18 septembre 1986;
 r) au personnel des offices et services chargés de l’application de la loi sur le revenu déterminant le droit aux prestations sociales cantonales du 19 mai 2005; (1)
 s) au personnel des offices et services chargés de l'application de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005 et son
-ordonnance d'application, du 6 septembre 2006.(8)
+ordonnance d'application, du 6 septembre 2006;(8)
+u) au personnel de l’office cantonal de la population. (13)
 2 Le Conseil d’Etat édicte les dispositions d’exécution nécessaires de l’alinéa 1 du présent article.
 En cas de poursuite pénale
 
 3 Le département fournit au Ministère public et aux juges d’instruction tous les renseignements utiles à la constatation d’infractions et à la recherche de leurs auteurs dans le cadre
 d’une poursuite pénale.
-4 Les demandes de renseignements sont adressées par écrit au chef du département. Elles précisent la nature des renseignements demandés.
+4 Les demandes de renseignements sont adressées par écrit au département. (13) Elles précisent la nature des renseignements demandés.
 5 Tout document qui s’avère inutile est restitué immédiatement au département.
 En faveur de tiers
 
@@ -181,8 +183,8 @@ Art. 18 Droit d’être entendu et offre de preuves
 1 Tout contribuable qui a fait une déclaration peut demander à être entendu par le département et à justifier du contenu de sa déclaration par la production de ses livres et de sa
 comptabilité ou par tous autres moyens. Il doit être fait droit à sa demande.
 2 Les offres de preuve du contribuable doivent être acceptées, à condition qu’elles soient propres à établir des faits pertinents pour la taxation
-Art. 19 Notification
 
+Art. 19 Notification
 1 Les décisions de taxation sont notifiées au contribuable par écrit et indiquent les voies de droit. Les autres décisions et prononcés doivent, en outre, être motivés.
 2 Toutes les communications à faire au contribuable lui sont adressées sous pli fermé. Elles sont recommandées lorsque la loi l’exige.
 3 Le département peut exiger que le contribuable qui a son domicile ou son siège à l’étranger désigne un représentant en Suisse.
@@ -262,8 +264,8 @@ extraits de comptes signés (bilan, compte de résultats et, le cas échéant, a
 un état des actifs et des passifs, un relevé des recettes et des dépenses ainsi que des prélèvements et apports privés.
 Art. 29A(3) Déclaration sur un autre support ou par des moyens électroniques
 1 Le contribuable peut également déposer sa déclaration par des moyens de transmission électronique des données ou sur un autre support que la formule officielle.
-2 Le Conseil d'Etat arrête les conditions que le contribuable doit respecter.
 
+2 Le Conseil d'Etat arrête les conditions que le contribuable doit respecter.
 Art. 30 Obligations propres aux propriétaires d’immeubles
 1 Le contribuable propriétaire d’un immeuble est tenu de communiquer au département l’état des revenus bruts de chacun des immeubles qu’il possède ou exploite, ainsi que tous
 autres renseignements jugés nécessaires pour déterminer la situation et la valeur exacte de chaque immeuble et de son revenu.
@@ -347,9 +349,9 @@ férié officiel, le délai expire le premier jour ouvrable qui suit.
 2 La réclamation adressée à une autorité incompétente doit être transmise sans retard au département. Le délai de réclamation est considéré comme respecté lorsque la réclamation a
 été remise à une autorité incompétente ou à un office de poste suisse le dernier jour ouvrable du délai au plus tard.
 3 Passé le délai de trente jours, une réclamation tardive n’est recevable que si le contribuable établit que, par suite de service militaire, de service civil, de maladie, d’absence du pays
+
 ou pour d’autres motifs sérieux, il a été empêché de présenter sa réclamation en temps utile et qu’il l’a déposée dans les 30 jours après la fin de l’empêchement.
 Art. 42 Compétence du département
-
 1 Le département jouit des mêmes compétences dans la procédure de réclamation que dans celle de taxation.
 2 Aucune suite n’est donnée au retrait de la réclamation s’il apparaît, au vu des circonstances, que la taxation était inexacte.
 Art. 43 Décision
@@ -424,6 +426,7 @@ Chapitre II Correction d’erreurs de calcul et de transcription
 Art. 58 Principe et délai
 1 Les erreurs de calcul et de transcription figurant dans une décision ou un prononcé entré en force peuvent, sur demande ou d’office, être corrigées dans les cinq ans qui suivent la
 notification par l’autorité qui les a commises.
+
 2 La correction de l’erreur ou le refus d’y procéder peuvent être attaqués par les mêmes voies de droit que la décision ou le prononcé.
 
 Chapitre III Rappel d’impôt
@@ -507,7 +510,6 @@ au moment de son décès.
 4 Le Conseil d’Etat arrête les dispositions d’exécution du présent titre.
 
 3e partie Dispositions pénales
-
 Titre I Violation des obligations de procédure et soustraction d’impôt
 Chapitre I Violation des obligations de procédure
 Art. 68
@@ -587,9 +589,9 @@ des personnes morales, du 26 juin 2008.
 Titre II Délits
 Art. 79 Usage de faux
 1 Celui qui, dans le but de commettre une soustraction d’impôt au sens des articles 69 à 71, fait usage de titres faux, falsifiés ou inexacts quant à leur contenu, tels que des livres
+
 comptables, des bilans, des comptes de résultats, des annexes ou des certificats de salaire et autres attestations de tiers, dans le dessein de tromper le département, sera puni d'une
 peine privative de liberté de trois ans au plus ou d'une peine pécuniaire.(4)
-
 2 La répression de la soustraction d’impôt demeure réservée.
 Art. 80(4) Procédure
 1 Le département dénonce le délit fiscal au procureur général.
@@ -655,8 +657,10 @@ Entrée en vigueur
 01.01.2009
 
 11.11.2008
+18.09.2009
 
 11.11.2008
+24.11.2009
 
 Modifications :
 1. n. : 12/1r; n.t. : 12/1, 12/1c
@@ -672,3 +676,4 @@ Modifications :
 11. n.t. : 7, 12/1h, 39/3, chap. I du titre V, 44, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, 53, 54;
 a. : 45, 46, 47, 48, 52/4
 12. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1n)
+13. n.: 12/1u; n.t. : 12/1 phr. 1, 12/4 phr. 1
