@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 45"
 title: "Loi générale sur les zones de développement industriel"
 lang: "fr"
-version: "2007-01-27"
-source: "https://www.lexfind.ch/tolv/178122/fr"
+version: "2009-11-24"
+source: "https://www.lexfind.ch/tolv/178123/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31675"
 format: "pdf"
 ---
@@ -57,6 +57,14 @@ Constructions et installations de peu d’importance
 
 2 Si la demande porte sur une construction ou une installation de peu d’importance ou provisoire, le département des constructions et des technologies de l'information (7) (ci-après : le
 département) peut délivrer d’emblée l’autorisation de construire après en avoir, si nécessaire, fixé les conditions particulières.(6)
+3 En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan et règlement
+directeur ou d’un plan localisé de quartier au sens de l’alinéa 1, lettre a :
+a) dans les secteurs de développement déjà fortement bâtis;
+b) pour des projets de constructions ou installations conformes à des plans directeurs de quartier indiquant l’aménagement souhaité;
+c) pour des projets de constructions ou installations conformes au 1 er prix d’un concours d’urbanisme et d’architecture réalisé en application de la norme SIA applicable, sur la
+base d’un cahier des charges accepté par le département en charge de l’aménagement.(9)
+4 Les conditions fixées par les autorisations de construire délivrées en application de l’alinéa précédent peuvent notamment fixer les emprises qui doivent être cédées gratuitement au
+domaine public.(9)
 Art. 5 (1) Elaboration et approbation des plans et règlements
 1 Le département du territoire (7) établit ou fait établir les projets de plan et règlement directeurs, ou les plans localisés de quartier.
 2 L’adoption, la modification et l’abrogation des plans et règlement visés à l’alinéa 1 sont soumises à la procédure définie à l’article 6 de la loi générale sur les zones de développement,
@@ -90,6 +98,7 @@ Section 2 Droit de préemption
 Art. 10(3) Principe
 L’Etat de Genève bénéficie d’un droit de préemption sur tout bien-fonds compris dans les zones de développement industriel qui fait l’objet d’une aliénation à un tiers. Mention de ce
 droit est faite au registre foncier.
+
 Art. 11(3) But
 Ce droit de préemption a pour but de favoriser la mise en valeur des zones de développement industriel et d’éviter que des biens-fonds ne fassent l’objet d’aliénation à des prix
 excessifs.
@@ -98,7 +107,6 @@ Avis
 
 1 Le propriétaire qui aliène ou promet d’aliéner avec octroi d’un droit d’emption un bien-fonds soumis au droit de préemption doit en aviser immédiatement le Conseil d’Etat, au plus tard
 dès le dépôt de l’acte au registre foncier. Il lui communique simultanément une copie certifiée conforme de cet acte.
-
 Dépôt
 
 2 L’avis institué en vertu de l’alinéa 1 ouvre le droit de préemption de l’Etat de Genève qui doit être exercé selon les règles prévues à l’alinéa 3.
@@ -181,6 +189,7 @@ Entrée en vigueur
 06.04.2001
 30.05.2006
 17.11.2006
+18.09.2009
 
 16.04.1988
 11.06.1988
@@ -190,6 +199,7 @@ Entrée en vigueur
 02.06.2001
 30.05.2006
 27.01.2007
+24.11.2009
 
 Modifications :
 1. n.t. : 2, 4-5, 8/a
@@ -200,3 +210,4 @@ Modifications :
 6. n. : 4/2
 7. n.t. : rectification selon 7C/1, B 2 05 (4, 5, 17)
 8. n.t. : 15
+9. n. : 4/3, 4/4
