@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 25.04"
 title: "Règlement concernant le protocole"
 lang: "fr"
-version: "2008-10-14"
-source: "https://www.lexfind.ch/tolv/172275/fr"
+version: "2009-11-26"
+source: "https://www.lexfind.ch/tolv/172276/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31128"
 format: "pdf"
 ---
@@ -308,10 +308,9 @@ Représentants permanents auprès de ces organisations internationales (5)
 
 4.
 
-Vice-président
-du Conseil d’Etat
-et conseillers
-d’Etat
+Vice-président du
+Conseil d’Etat et
+conseillers d’Etat
 
 5.
 
@@ -321,8 +320,7 @@ nationaux
 6.
 
 Députés au
-Conseil des
-Etats
+Conseil des Etats
 
 7.
 
@@ -340,8 +338,7 @@ b) consuls
 
 Présidents des
 juridictions :
-a) cour de
-justice,
+a) cour de justice,
 b) cour de
 cassation,
 c) tribunal des
@@ -369,39 +366,48 @@ jeunesse,(1)
 h) justice de paix
 et tribunal
 tutélaire(4)
-10. Anciens
-conseillers
-d’Etat.
+10.
+
+Anciens
+conseillers d’Etat.
 Anciens
 présidents du
 Grand Conseil.
 Anciens
 procureurs
 généraux
-11. Maire de la Ville
+
+11.
+
+Maire de la Ville
 de Genève
 
-Divisionnaires(2)
+12.
 
-12. Chancelier d’Etat
-13. Députés au
+Chancelier d’Etat
+
+13.
+
+Députés au
 Grand Conseil
 
-Recteur de l’université
+14.
 
-14. Juges :
-a) cour de
-justice,
+Juges :
+a) cour de justice,
 b) cour de
 cassation,
 c) tribunal des
 conflits,
 d) tribunal
 administratif,
+e) tribunal de 1 re
 
+Divisionnaires(2)
+
+Recteur de l’université
 Brigadiers(2)
 
-e) tribunal de 1 re
 instance et de
 police,
 f) juges
@@ -416,62 +422,76 @@ procureur
 général,
 j) suppléants et
 assesseurs
-15. Chef du
-protocole
+15.
 
-Gérants intérimaires d’un poste consulaire
+Magistrats de la
+Cour des
+comptes(8)
 
-16. Vice-président
-du Conseil
-administratif de
-la Ville de
-Genève.
+16.
+
+Chef du protocole Gérants intérimaires d’un poste consulaire (8)
+
+17.
+
+Vice-président du
+Conseil
+administratif de la
+Ville de Genève.
 Conseillers
 administratifs de
 la Ville de
 Genève.
 Maires des
 communes
-17. Président du
-Conseil
-municipal de la
-Ville de Genève
 
 Président du Consistoire. Président du Conseil
 exécutif de l’Eglise nationale protestante.
 Modérateur. Vicaire épiscopal.(1) Prélats.
+
+Président du
+Fonctionnaires consulaires
+Conseil municipal
+de la Ville de
+Genève
+
+Membres du rectorat et doyens des facultés (8)
+
+18.
+
 Président du synode catholique chrétien. Grand
 Rabbin
 
-Fonctionnaires consulaires
+Colonels(8)
 
-Membres du rectorat et doyens des facultés
+19.
 
-Colonels
+Conseillers
+administratifs des
+communes et
+adjoints aux
+maires(8)
 
-18. Conseillers
-administratifs
-des communes
-et adjoints aux
-maires
-19. Présidents des
+20.
+
+Présidents des
 conseils
 municipaux des
 communes.
 Membres du
 bureau du
-Conseil
-municipal de la
-Ville de Genève
+Conseil municipal
+de la Ville de
+Genève
 
-Lieutenantscolonels
+21.
 
-20. Conseillers
+Conseillers
 municipaux
 
-Professeurs à l’université
+22.
 
-21. Directeurs des
+Directeurs des
 administrations
 fédérales à
 Genève.
@@ -482,19 +502,26 @@ Genève.
 Président des
 Transports
 publics
-genevois(1)
-22. Secrétaires
+genevois(8)
+
+23.
+
+Secrétaires
 généraux et
 fonctionnaires de
 rang assimilé
 
-Majors
+Lieutenantscolonels (8)
+
+Professeurs à l’université (8)
+
+Majors(8)
 
 N.B. Lorsqu’un conseiller fédéral, ou le président du Conseil national, ou le président du Conseil des Etats, ou le président du Tribunal fédéral, ou le président du Tribunal fédéral des
-assurances, ou le président du Tribunal militaire de cassation,(2) est présent, on peut, à la rigueur, adopter l’ordre protocolaire fédéral. Mais, dans tous les cas, il faut lui donner la
+assurances, ou le président du Tribunal militaire de cassation (2), est présent, on peut, à la rigueur, adopter l’ordre protocolaire fédéral. Mais, dans tous les cas, il faut lui donner la
 préséance.
 
-Annexe II Cortèges
+Annexe II(8) Cortèges
 En principe, l’ordre du cortège, en ce qui concerne les autorités, est le suivant :
 Sautier avec la masse
 
@@ -512,6 +539,7 @@ Pouvoir judiciaire
 
 avec huissier
 
+Cour des comptes
 Conseil administratif de la Ville de Genève
 
 avec huissier
@@ -553,6 +581,7 @@ R concernant le protocole
 11.03.1996
 28.02.2006
 08.10.2008
+18.11.2009
 
 03.06.1982
 01.01.1994
@@ -560,6 +589,7 @@ R concernant le protocole
 21.03.1996
 28.02.2006
 14.10.2008
+26.11.2009
 
 Modifications :
 1. n. : 19/5;
@@ -571,3 +601,5 @@ a. : 23
 5. n.t. : annexe I : ch. 3
 6. n.t. : rectification selon 7C/1, B 2 05 (18)
 7. n.t. : section 2 du chap. II, 3
+8. n. : (d. : annexe I (ch. 15-22) >> annexe I (ch. 16-23)) annexe I (ch. 15);
+n.t. : annexe II
