@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.10"
 title: "Règlement relatif aux places de stationnement sur fonds privés"
 lang: "fr"
-version: "2008-07-31"
-source: "https://www.lexfind.ch/tolv/179274/fr"
+version: "2009-11-26"
+source: "https://www.lexfind.ch/tolv/179278/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31793"
 format: "pdf"
 ---
@@ -61,7 +61,7 @@ Art. 3 Autorités compétentes
 2 Les modalités régissant l'aménagement de places de stationnement sur fonds privés sont fixées dans les plans d’affectation du sol spéciaux visés à l’article 13, alinéa 1, lettres a, b et
 c, de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, et dans les autorisations de construire.
 3 Le département des constructions et des technologies de l’information, en matière d’aménagement de places de stationnement sur fonds privés, ne peut délivrer une autorisation de
-construire qu'après consultation du département en charge de la mobilité.
+construire qu'après consultation du département chargé de la mobilité.
 
 Chapitre II Dimensionnement des parcs de stationnement sur fonds privés
 Section 1 Ratios de stationnement
@@ -120,7 +120,7 @@ Secteur VII et reste du canton
 
 2 Concernant les logements d'utilité publique au sens de la loi pour les constructions de logements d'utilité publique, du 24 mai 2007, ou de la loi générale sur le logement et la
 protection des locataires, du 4 décembre 1977, les ratios indiqués à l'alinéa 1 peuvent en principe être diminués de 20% sous réserve que des analyses de mobilités soient effectuées,
-si le département en charge de la mobilité le juge nécessaire, pour justifier objectivement de la réduction du nombre de places de stationnement et s'assurer que les occupants futurs
+si le département chargé de la mobilité le juge nécessaire, pour justifier objectivement de la réduction du nombre de places de stationnement et s'assurer que les occupants futurs
 auront la possibilité d'avoir un taux de motorisation plus faible.
 3 Dans les secteurs III, IV et V, sous réserve des dispositions de l'alinéa 2, le nombre de places est au minimum de 1 place par logement, à l'exception des logements étudiants. Si le
 secteur en cause est régi par un plan localisé de quartier, le nombre de places de parc prévu par les autorisations de construire découlant de ce plan peut être adapté dans les limites
@@ -147,7 +147,10 @@ Cases employés
 
 Cases visiteurs ou clients
 
-Nombre de places maximum pour 100 m 2 de SBP Nombre de places maximum pour 100 m 2 de SBP
+Nombre de places maximum pour 100 m 2 de SBP
+
+Nombre de places maximum pour 100 m 2 de SBP
+
 Secteur I
 
 0,4
@@ -300,20 +303,26 @@ incendie engendrant un surcoût constructif avéré, soit 5% du prix plafond adm
 d) sur des engagements ou conventions particulières lorsque ceux-ci comportent des clauses permettant de justifier objectivement la réduction du nombre de places de
 stationnement et qui lient les usagers futurs et figurent au registre foncier;
 e) sur des améliorations notables en matière d’offre en transports publics en lien avec des plans directeurs de quartier ou des plans localisés de quartier importants;
-f) dans le cadre de l'exploitation de l'entreprise, sur des besoins nouveaux justifiés par un plan de mobilité d'entreprise et sur préavis des départements en charge de l'économie,
-de la mobilité et de l'environnement.
+f) dans le cadre de l'exploitation de l'entreprise, sur des besoins nouveaux justifiés par un plan de mobilité d'entreprise et sur préavis des départements chargés de l'économie, de
+la mobilité et de l'environnement;
+
+g) dans le cas de la création d’un ou de plusieurs appartements par le biais d’aménagement de combles ou de surélévation d’immeubles situés dans les secteurs I, II et III
+délimités selon la carte figurant en annexe au présent règlement. (1)
 
 Chapitre III Dispositions finales et transitoires
 Art. 9 Dispositions transitoires
 1 Les dispositions du présent règlement s’appliquent aux avant-projets de plans d’affectation du sol visés à l’article 7, lettre a, du présent règlement et aux demandes d'autorisation de
 construire qui, au moment de l’entrée en vigueur du présent règlement, n’ont pas encore fait l’objet d’une procédure d’observations ou d’une enquête publique, parue dans la Feuille
-d’avis officielle.
+d’avis officielle
 2 Dans le cadre de l’application de l’article 3, alinéa 4, de la loi générale sur les zones de développement, du 29 juin 1957, le nombre de places de parc fixé par les autorisations de
 construire découlant d’un plan localisé de quartier visé à l'alinéa précédent ou adopté avant l’entrée en vigueur du présent règlement ne doit toutefois pas excéder le seuil à compter
 duquel une étude d’impact sur l’environnement est nécessaire.
+Modification du 18 novembre 2009
+
+3 L'article 8, alinéa 2, lettre g, s'applique aux demandes d'autorisation pendantes devant le département au jour de son entrée en vigueur, ainsi qu'à celles qui, à ce même jour, font
+l'objet de procédures pendantes devant la commission cantonale de recours en matière administrative ou le Tribunal administratif.(1)
 Art. 10 Entrée en vigueur
-Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
-ANNEXE
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle. ANNEXE
 Carte en couleur [pdf]
 Carte en noir et blanc:
 Carte des secteurs
@@ -326,13 +335,20 @@ L 5 05.10
 
 R relatif aux places de stationnement sur fonds privés
 
-Modification : néant
-
 Date d'adoption
-23.07.2008
 
 Entrée en vigueur
+
+23.07.2008
+
 31.07.2008
+
+18.11.2009
+
+26.11.2009
+
+Modifications :
+1. n. : 8/2g, 9/3
 
 République et canton de Genève
 Département du Territoire
@@ -371,3 +387,41 @@ logements (cases habitants) : 1,6
 
 2 km
 DGM/GW - 23.7.08
+
+RSG
+
+Intitulé
+
+L 5 05.08
+
+R concernant les ascenseurs et monte-charges
+
+Date d'adoption
+
+Entrée en vigueur
+
+30.04.2003
+
+08.05.2003
+
+28.02.2006
+13.12.2006
+13.11.2007
+11.11.2008
+31.08.2010
+29.06.2011
+
+28.02.2006
+01.01.2007
+13.11.2007
+11.11.2008
+31.08.2010
+07.07.2011
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (4)
+2. n.t. : 7
+3. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 2 (note), 2/2a, 9/1, 14, 15/1)
+4. n.t. : rectification selon 7C/1, B 2 05 (7)
+5. n.t. : rectification selon 7C/1, B 2 05 (7)
+6. n.t. : cons., 4, 11
