@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.100"
 title: "Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt"
 lang: "de"
-version: "2009-05-17"
-source: "https://www.lexfind.ch/tolv/11964/de"
+version: "2009-11-29"
+source: "https://www.lexfind.ch/tolv/11965/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3050"
 format: "pdf"
 ---
@@ -108,7 +108,7 @@ Kommissionen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 11
 
 1
-1. 7. 2009 82
+1. 1. 2010 83
 
 153.100
 
@@ -127,18 +127,20 @@ Förderung der interdepartementalen Koordination durch den Regierungspräsidente
 Vierter Abschnitt: Verfügung und Rekurs
 A. Verfügungen allgemein
 Verfügungsbefugnis und Verfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Verfügung über Realakte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Form und Inhalt von Verfügungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Vollstreckbarkeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 12
 12
 12
+13
 
 B. Anfechtung von Verfügungen
 Grundsatz der Anfechtbarkeit, Rekursinstanzen . . . . . . . . . . . . . . . . . . . . .
 Überweisung an das Verwaltungsgericht . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-12
+13
 13
 
 C. Verwaltungsinternes Rekursverfahren
@@ -151,12 +153,12 @@ Verfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 Rekursentscheid . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 13
-13
-13
 14
 14
 14
 14
+14
+15
 
 D. Verschiedene Bestimmungen
 Rekurs wegen Rechtsverweigerung oder Rechtsverzögerung . . . . . . . . . . .
@@ -179,10 +181,10 @@ Inkrafttreten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 
 2
 
-15
-15
 16
 16
+16
+17
 17
 17
 
@@ -233,7 +235,7 @@ In Kraft seit 1. 7. 1977.
 2)
 
 3
-1. 7. 2009 82
+1. 1. 2010 83
 
 153.100
 
@@ -321,7 +323,7 @@ der Wahrnehmung seiner Leitungsaufgabe tatkräftig zu unterstützen.
 1. 1. 2009, Ratschlag Nr. 08.1209.01).
 
 5
-1. 7. 2009 82
+1. 1. 2010 83
 
 153.100
 
@@ -415,7 +417,7 @@ seit 1. 1. 2009, Ratschlag Nr. 08.1209.01).
 § 20 Abs. 2: Siehe Fussnote 7.
 
 7
-1. 7. 2009 82
+1. 1. 2010 83
 
 153.100
 
@@ -496,7 +498,7 @@ Ratschlag Nr. 08.1209.01).
 11)
 
 9
-1. 7. 2009 82
+1. 1. 2010 83
 
 153.100
 
@@ -593,7 +595,7 @@ Ausrichtung von Sitzungsgeldern vom 5. 2. 2002 (SG 153.115).
 16)
 
 11
-1. 7. 2009 82
+1. 1. 2010 83
 
 153.100
 
@@ -616,9 +618,31 @@ Das Verfahren, das dem Erlass einer Verfügung vorausgeht, hat in
 jedem Falle den grundlegenden rechtsstaatlichen Prinzipien für das
 Verwaltungsverfahren zu genügen, insbesondere die Grundsätze der
 Akteneinsicht und des rechtlichen Gehörs zu gewährleisten.
+Verfügung über Realakte18)
+§ 38a.18) Wer ein schutzwürdiges Interesse hat, kann von der Behörde,
+die für Handlungen zuständig ist, welche sich auf öffentliches Recht des
+Kantons stützen und Rechte und Pflichten berühren, verlangen, dass
+sie:
+a) widerrechtliche Handlungen unterlässt, einstellt oder widerruft;
+b) die Folgen widerrechtlicher Handlungen beseitigt;
+c) die Widerrechtlichkeit von Handlungen feststellt.
+2
+Die Behörde entscheidet durch Verfügung.
 Form und Inhalt von Verfügungen
 § 39. Verfügungen sind in der Regel schriftlich zu erlassen, ausdrücklich als solche zu bezeichnen und mit einer Rechtsmittelbelehrung zu
 versehen, die das zulässige ordentliche Rechtsmittel, die Rechtsmittelinstanz und die Rechtsmittelfrist nennt.
+
+18)
+
+12
+
+§ 38a eingefügt durch Abschn. II Ziff. 1 des GRB vom 14. 10. 2009 (wirksam
+seit 29. 11. 2009; Ratschlag Nr. 08.2094.01).
+
+Organisationsgesetz
+
+153.100
+
 Vollstreckbarkeit
 § 40. Verfügungen sind vollstreckbar, wenn sie nicht mehr durch ein
 ordentliches Rechtsmittel angefochten werden können oder wenn ein
@@ -637,18 +661,11 @@ Vorbehältlich abweichender Vorschriften können Verfügungen von
 Verwaltungseinheiten bei der nächsthöheren Behörde, Verfügungen
 des Regierungsrates und der vom Grossen Rat oder vom Regierungsrat gewählten Kommissionen beim Verwaltungsgericht angefochten
 werden.
-12
-
-Organisationsgesetz
-
-153.100
-
 3
-
 Ist das Verwaltungsgericht sachlich unzuständig, so beurteilt der Regierungsrat, vorbehältlich abweichender besonderer Vorschriften,
 auch Rekurse gegen Verfügungen der vom Grossen Rat oder vom Regierungsrat gewählten Kommissionen.
 Überweisung an das Verwaltungsgericht
-§ 42.18) Ist der Regierungsrat Rekursinstanz, so können er oder das
+§ 42.19) Ist der Regierungsrat Rekursinstanz, so können er oder das
 von ihm mit der Behandlung des Rekurses beauftragte Departement
 den Rekurs innert 30 Tagen seit Eingang der Rekursbegründung, unter
 Mitteilung an den Rekurrenten, dem Verwaltungsgericht zum Entscheid überweisen, falls dieses sachlich zuständig ist.
@@ -656,7 +673,23 @@ Mitteilung an den Rekurrenten, dem Verwaltungsgericht zum Entscheid überweisen,
 c. verwaltungsinternes rekursverfahren
 Vorbehalt des Gesetzes über die Verwaltungsrechtspflege
 § 43. Die nachstehenden Bestimmungen regeln das verwaltungsinterne Rekursverfahren; für Rekurse an das Verwaltungsgericht gilt das
-Gesetz über die Verwaltungsrechtspflege19).
+Gesetz über die Verwaltungsrechtspflege20).
+
+19)
+
+§ 42 in der Fassung von Abschn. II des GRB vom 20. 11. 1996 (Änderung des
+Verwaltungsrechtspflegegesetzes, wirksam seit 1. 2. 1997).
+20)
+§ 43: Jetziger Titel: Gesetz über die Verfassungs- und Verwaltungsrechtspflege
+(VRPG).
+
+13
+1. 1. 2010 83
+
+153.100
+
+Regierung und Verwaltung
+
 Legitimation
 § 44. Zum Rekurs ist berechtigt, wer durch die angefochtene Verfügung berührt ist und ein schutzwürdiges Interesse an deren Aufhebung
 oder Änderung hat, ferner wer durch besondere Vorschriften zum Rekurs ermächtigt wird.
@@ -670,22 +703,6 @@ des Ermessens;
 b) unrichtige oder unvollständige Feststellung des rechtserheblichen
 Sachverhaltes;
 c) Unangemessenheit.
-
-18)
-
-§ 42 in der Fassung von Abschn. II des GRB vom 20. 11. 1996 (Änderung des
-Verwaltungsrechtspflegegesetzes, wirksam seit 1. 2. 1997).
-19)
-§ 43: Jetziger Titel: Gesetz über die Verfassungs- und Verwaltungsrechtspflege
-(VRPG).
-
-13
-1. 7. 2009 82
-
-153.100
-
-Regierung und Verwaltung
-
 Frist und Inhalt des Rekurses
 § 46. Der Rekurs ist innert 10 Tagen seit Eröffnung der Verfügung bei
 der Rekursinstanz anzumelden.
@@ -711,6 +728,13 @@ Sie ordnet über die einzureichenden Rechtsschriften und Beweismittel das Nötig
 oder anhören lassen.
 3
 Weitergehende Befugnisse können einer Rekursinstanz durch gesetzliche Vorschrift zuerkannt werden.
+
+14
+
+Organisationsgesetz
+
+153.100
+
 Rekursentscheid
 § 49. Die Rekursinstanz entscheidet selber in der Sache oder lässt
 diese mit verbindlichen Weisungen an die Vorinstanz zurückgehen.
@@ -719,12 +743,6 @@ Wegen Unangemessenheit darf die angefochtene Verfügung zuungunsten einer Partei
 3
 Der Rekursentscheid ist schriftlich zu erlassen, ausdrücklich als solcher zu bezeichnen, mit einer Rechtsmittelbelehrung gemäss § 39 zu
 versehen und den Parteien und der Vorinstanz zu eröffnen.
-
-14
-
-Organisationsgesetz
-
-153.100
 
 d. verschiedene bestimmungen
 Rekurs wegen Rechtsverweigerung oder Rechtsverzögerung
@@ -741,28 +759,23 @@ Fristwahrung bei Eingaben an kantonale Verwaltungsbehörden
 § 52. Eine Frist gilt als eingehalten, wenn eine Eingabe zwar fristgemäss einer unzuständigen kantonalen Verwaltungsbehörde eingereicht, von dieser jedoch nicht mehr innert der Frist an die zuständige
 kantonale Verwaltungsbehörde weitergeleitet wurde.
 
-Fünfter Abschnitt:
-Abänderung anderer Gesetze, Übergangs- und Schlussbestimmungen
-§ 53. Änderung anderer Gesetze20)
-Anpassung weiterer Gesetzesvorschriften
-§ 54. Zu diesem Gesetz in Widerspruch stehende weitere Gesetzesbestimmungen werden aufgehoben bzw. sinngemäss angepasst.
-2
-Der Regierungsrat ist ermächtigt, entsprechende Änderungen auf
-dem Verordnungswege festzusetzen.
-
-20)
-
-Die einzelnen Gesetzesänderungen werden hier nicht abgedruckt.
-
 15
-1. 7. 2009 82
+1. 1. 2010 83
 
 153.100
 
 Regierung und Verwaltung
 
+Fünfter Abschnitt:
+Abänderung anderer Gesetze, Übergangs- und Schlussbestimmungen
+§ 53. Änderung anderer Gesetze21)
+Anpassung weiterer Gesetzesvorschriften
+§ 54. Zu diesem Gesetz in Widerspruch stehende weitere Gesetzesbestimmungen werden aufgehoben bzw. sinngemäss angepasst.
+2
+Der Regierungsrat ist ermächtigt, entsprechende Änderungen auf
+dem Verordnungswege festzusetzen.
 Aufhebung des bisherigen Rechts
-§ 55. Durch dieses Gesetz werden folgende Gesetze und Grossratsbeschlüsse aufgehoben:21)
+§ 55. Durch dieses Gesetz werden folgende Gesetze und Grossratsbeschlüsse aufgehoben:22)
 1. Gesetz betreffend Organisation und Geschäftsordnung des Regierungsrates des Kantons Basel-Stadt vom 9. April 1908,
 2. Gesetz betreffend die Organisation des Polizeidepartementes vom
 8. Januar 1920,
@@ -783,6 +796,20 @@ des Kantons Basel-Stadt vom 8. Juni 1916,
 12. Grossratsbeschluss betreffend die Stelle eines 3. Adjunkten des
 Steuerverwalters vom 25. Mai 1899,
 13. Grossratsbeschluss betreffend Anstellung von weiteren zwei Beamten für die Steuerkontrolle vom 13. Februar 1919.
+
+21)
+22)
+
+16
+
+Die einzelnen Gesetzesänderungen werden hier nicht abgedruckt.
+§ 55: Die nachfolgend aufgeführten Erlasse sind auf Gesetzesstufe aufgehoben; vgl. dazu aber § 2 der V betreffend Organisation und Kompetenzen der
+Departemente und der übrigen Verwaltungseinheiten vom 28. 6. 1977.
+
+Organisationsgesetz
+
+153.100
+
 Organisationsrechtliche Befugnisse des Regierungsrates
 und bestehende Gesetze
 § 56. Der Regierungsrat ist, ohne hiebei an abweichende Vorschriften bestehender Gesetze gebunden zu sein, befugt:
@@ -794,19 +821,7 @@ einzelnen Departemente einzugliedern, zu vereinigen, aufzuteilen
 oder aufzulösen;
 d) vom Regierungsrat oder von einem Departementsvorsteher zu
 wählende Kommissionen mit beratender Funktion unter Zusammenlegung der gesetzlichen Aufgaben zu vereinigen und die Gesamtzahl der Mitglieder gegebenenfalls herabzusetzen.
-21)
-
-16
-
-§ 55: Die nachfolgend aufgeführten Erlasse sind auf Gesetzesstufe aufgehoben; vgl. dazu aber § 2 der V betreffend Organisation und Kompetenzen der
-Departemente und der übrigen Verwaltungseinheiten vom 28. 6. 1977.
-
-Organisationsgesetz
-
-153.100
-
 2
-
 Macht der Regierungsrat von diesen Befugnissen Gebrauch, so hat er
 entgegenstehende Gesetzesbestimmungen durch Verordnung anzupassen.
 3
@@ -817,13 +832,13 @@ Hängige Verwaltungs- und Rekursverfahren
 des Inkrafttretens der einschlägigen Bestimmungen dieses Gesetzes
 bereits anhängig gemacht sind, nach den bisher geltenden Vorschriften.
 Inkrafttreten
-§ 58. Der Regierungsrat bestimmt den Zeitpunkt, auf den dieses Gesetz oder Teile davon in Kraft treten.22)
+§ 58. Der Regierungsrat bestimmt den Zeitpunkt, auf den dieses Gesetz oder Teile davon in Kraft treten.23)
 Dieses Gesetz ist zu publizieren und unterliegt dem Referendum.
 
-22)
+23)
 
 Der RR hat mit Beschluss vom 28. 6. 1977 das Organisationsgesetz auf den 1. 7.
 1977 in Kraft gesetzt.
 
 17
-1. 7. 2009 82
+1. 1. 2010 83
