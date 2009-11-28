@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "258.200"
 title: "Gesetz über den Vollzug der Strafurteile"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/20274/de"
+version: "2009-11-29"
+source: "https://www.lexfind.ch/tolv/20276/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4664"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ e) die weiteren für den Vollzug erforderlichen Aufgaben ausübt.
 SR 311.0.
 
 1
-1. 5. 2008 79
+1. 1. 2010 83
 
 258.200
 
@@ -108,13 +108,8 @@ StrafvollzugsG
 
 258.200
 
-Rekursrecht
-§ 8. Die verurteilte Person kann eine Verfügung der Vollzugsbehörde
-gemäss den Bestimmungen der §§ 41 ff. des Organisationsgesetzes mit
-Rekurs bei der nächst höheren Behörde anfechten.
-2
-Verfügungen des Gerichts aufgrund von § 2 Abs. 2a. und g. können
-gemäss den Bestimmungen der §§ 16ff. des Gesetzes über die Verwaltungsrechtspflege direkt beim Verwaltungsgericht angefochten werden.
+Rekursrecht2)
+§ 8.2) Die verurteilte Person kann eine Verfügung der Vollzugsbehörde nach den allgemeinen Bestimmungen mit Rekurs beim zuständigen Departement anfechten.
 4. Zusammenarbeit mit anderen Kantonen
 Konkordate
 § 9. Der Regierungsrat kann mit anderen Kantonen Vereinbarungen
@@ -141,8 +136,13 @@ Anspruch genommen werden (Art. 96 StGB).
 3
 Der Regierungsrat kann zur Erfüllung der Aufgaben der Bewährungshilfe private Organisationen beiziehen.
 
+2)
+
+§ 8 samt Titel in der Fassung von Abschn. II. Ziff. 3 des GRB vom 14. 10. 2009
+(wirksam seit 29. 11. 2009; Ratschlag Nr. 08.2094.01).
+
 3
-1. 5. 2008 79
+1. 1. 2010 83
 
 258.200
 
@@ -155,17 +155,17 @@ Abs. 2 StGB vorgesehenen Kommission unabhängiger Sachverständiger.
 Er kann diese Aufgabe zusammen mit anderen Kantonen erfüllen.
 7. Schlussbestimmungen
 Änderung bisherigen Rechts
-§ 12. Das Gesetz über Strafvollzug und Begnadigung vom 30. Oktober 19412) wird wie folgt geändert:3)
+§ 12. Das Gesetz über Strafvollzug und Begnadigung vom 30. Oktober 19413) wird wie folgt geändert:4)
 Publikation, Rechtskraft und Wirksamkeit
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum.
-Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.4)
+Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.5)
 
-2)
+3)
 
 SG 258.100.
 Die Änderungen werden hier nicht abgedruckt.
-4)
+5)
 Wirksam seit 1. 3. 2008.
-3)
+4)
 
 4
