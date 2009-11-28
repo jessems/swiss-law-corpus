@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.100"
 title: "Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/14296/de"
+version: "2009-11-29"
+source: "https://www.lexfind.ch/tolv/14298/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3434"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Das Nähere wird durch den Regierungsrat in einer Verordnung festgelegt.
 Titel: Abkürzung redaktionell ergänzt.
 
 1
-1. 7. 2009 82
+1. 1. 2010 83
 
 510.100
 
@@ -131,7 +131,7 @@ Amts- und Rechtshilfe
 richten sich nach der Bundesgesetzgebung sowie den Prozessordnungen.
 
 3
-1. 7. 2009 82
+1. 1. 2010 83
 
 510.100
 
@@ -214,7 +214,7 @@ Teilbereich aus (z. B. Verkehrsdienst). Sie legen ein Gelübde ab.
 Zivilpersonal kann überall dort eingesetzt werden, wo keine polizeiliche Ausbildung notwendig ist bzw. keine polizeilichen Vollzugsmassnahmen anzuordnen oder auszuführen sind.
 
 5
-1. 7. 2009 82
+1. 1. 2010 83
 
 510.100
 
@@ -288,7 +288,7 @@ bewaffnet.
 Die Polizeidienstangestellten leisten den Dienst uniformiert und unbewaffnet.
 
 7
-1. 7. 2009 82
+1. 1. 2010 83
 
 510.100
 
@@ -356,7 +356,7 @@ Der in Gewahrsam genommenen Person ist der Grund des Gewahrsams anzugeben. Nach 
 oder der erforderlichen Obhut zuzuführen.
 
 9
-1. 7. 2009 82
+1. 1. 2010 83
 
 510.100
 
@@ -385,8 +385,8 @@ Polizei Meldung an die zuständige Behörde.
 
 2)
 
-§§ 37a, 37b, 37c, 37d und 37e beigefügt durch GRB vom 21. 3. 2007 (wirksam
-seit 1. 7. 2007; Ratschlag Nr. 06.1574.01/01.6809.04, Kommissionsbericht
+§§ 37a, 37b, 37c und 37d beigefügt durch GRB vom 21. 3. 2007 (wirksam seit
+1. 7. 2007; Ratschlag Nr. 06.1574.01/01.6809.04, Kommissionsbericht
 Nr. 06.1574.02/01.6809.05).
 3)
 § 37b: Siehe Fussnote 2.
@@ -417,7 +417,7 @@ Die Beschwerde hat keine aufschiebende Wirkung.
 Die Überprüfung der Wegweisungs- und Rückkehrverbotsverfügung erfolgt im summarischen Verfahren. Die Anhörung der Parteien
 kann schriftlich oder mündlich erfolgen. Das Verfahren ist kostenpflichtig.
 4
-Das Einzelgericht des Zivilgerichts entscheidet innert drei Arbeitstagen seit Eingang der Beschwerde. Der Entscheid ist endgültig.
+Das Einzelgericht des Zivilgerichts entscheidet innert drei Arbeitstagen seit Eingang der Beschwerde. Der Entscheid unterliegt dem Rekurs an das Verwaltungsgericht.
 5
 Bei Aufhebung der Wegweisungs- und Rückkehrverbotsverfügung
 fällt eine bereits gewährte Verlängerung der Wegweisung im Sinn von
@@ -434,13 +434,15 @@ oder dem Inhaber der elterlichen Sorge7) oder der zuständigen Behörde zuzufüh
 5)
 
 § 37d: Siehe Fussnote 2.
-§ 37e: Siehe Fussnote 2.
+§ 37e eingefügt durch GRB vom 21. 3. 2007 (wirksam seit 1. 7. 2007; Ratschlag
+Nr. 06.1574.01/01.6809.04, Kommissionsbericht Nr. 06.1574.02/01.6809.05);
+Abs. 4 in der Fassung von Abschn. II. Ziff. 7 des GRB vom 14. 10. 2009 (wirksam seit 29. 11. 2009; Ratschlag Nr. 08.2094.01).
 7)
 § 38 Abs. 2: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
 6)
 
 11
-1. 7. 2009 82
+1. 1. 2010 83
 
 510.100
 
@@ -516,7 +518,7 @@ Die Polizei informiert die weggewiesene Person über adäquate Beratungsstellen.
 Nr. 08.0568.01, Kommissionsbericht Nr. 08.0568.02).
 
 13
-1. 7. 2009 82
+1. 1. 2010 83
 
 510.100
 
@@ -604,7 +606,7 @@ Hilfeleistung
 es nötig ist und die Umstände es zulassen, unverzüglich Beistand zu leisten und ärztliche Hilfe zu verschaffen.
 
 15
-1. 7. 2009 82
+1. 1. 2010 83
 
 510.100
 
@@ -690,7 +692,7 @@ Die Herausgabe der Sache oder des Erlöses kann von der Zahlung
 der Kosten abhängig gemacht werden. Wird die Bezahlung nach erfolgloser Ansetzung einer angemessenen Frist verweigert, kann eine Verwertung erfolgen.
 
 17
-1. 7. 2009 82
+1. 1. 2010 83
 
 510.100
 
@@ -779,7 +781,7 @@ Die Bewilligung setzt den Nachweis einer Haftpflichtversicherung
 voraus. Der Regierungsrat bestimmt deren Mindestanforderungen.
 
 19
-1. 7. 2009 82
+1. 1. 2010 83
 
 510.100
 
@@ -863,7 +865,7 @@ der Verursacherin oder dem Verursacher in Rechnung zu stellen.
 Der Regierungsrat regelt in einer Verordnung das Nähere.
 
 21
-1. 7. 2009 82
+1. 1. 2010 83
 
 510.100
 
