@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "270.100"
 title: "Gesetz über die Verfassungs- und Verwaltungsrechtspflege"
 lang: "de"
-version: "2008-02-03"
-source: "https://www.lexfind.ch/tolv/10194/de"
+version: "2009-11-29"
+source: "https://www.lexfind.ch/tolv/10195/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2785"
 format: "pdf"
 ---
@@ -111,7 +111,7 @@ Einführungsbestimmungen
 19
 
 1
-1. 10. 2008 80
+1. 1. 2010 83
 
 leere Seite
 
@@ -154,7 +154,7 @@ Kantons Basel-Stadt vom 23. 3. 2005, §§ 77f. (SG 111.100).
 2)
 
 3
-1. 10. 2008 80
+1. 1. 2010 83
 
 270.100
 
@@ -232,20 +232,13 @@ nicht aus den in § 8 Abs. 3 bestimmten Gründen anficht.
 § 8: Siehe Fussnote 2.
 
 5
-1. 10. 2008 80
+1. 1. 2010 83
 
 270.100
 
 Verwaltungsgerichtsbarkeit
 
-§ 10.6) Der Beurteilung des Verwaltungsgerichts unterliegen, vorbehältlich abweichender Vorschriften, die Verfügungen des Regierungsrates und der vom Grossen Rat oder vom Regierungsrat gewählten
-Kommissionen sowie der öffentlichrechtlich anerkannten Kirchen und
-Religionsgemeinschaften. Abweichende Vorschriften gelten nicht bei
-Streitigkeiten über zivilrechtliche Ansprüche und Verpflichtungen
-oder bei strafrechtlichen Anklagen im Sinne von Art. 6 Abs. 1 der
-(europäischen) Konvention zum Schutze der Menschenrechte und
-Grundfreiheiten vom 4. November 1950 (EMRK) oder bei Streitigkeiten, für die Art. 98a des Bundesgesetzes über die Organisation der Bundesrechtspflege vor der Verwaltungsgerichtsbeschwerde an das Bundesgericht eine Beurteilung durch eine richterliche Behörde als letzte
-kantonale Instanz vorschreibt.
+§ 10.6) Der Beurteilung des Verwaltungsgerichts unterliegen, vorbehältlich abweichender Vorschriften, die Verfügungen des Regierungsrates und der vom Grossen Rat oder Regierungsrat gewählten Kommissionen.
 2
 Zwischenverfügungen unterliegen nur dann selbständig der Beurteilung durch das Verwaltungsgericht, wenn sie einen nicht wieder gutzumachenden Nachteil bewirken können.
 3
@@ -264,11 +257,10 @@ Verfügungen der vom Grossen Rat oder vom Regierungsrat gewählten Kommissionen 
 
 6)
 
-§ 10: Abs. 1 in der Fassung von Abschn. II, Ziff. 1 des GRB vom 17. 10. 2007
-(wirksam seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommissionsbericht
-Nr. 07.0135.02); Abs. 2 und 3 sowie § 13 in der Fassung von § 53 Ziff. 1 des
-Organisationsgesetzes vom 22. 4. 1976; § 10 Abs. 1 in der Fassung des GRB vom
-20. 11. 1996 (wirksam seit 1. 2. 1997).
+§ 10: Abs. 1 in der Fassung des GRB vom 14. 10. 2009 (wirksam seit 29. 11. 2009;
+Ratschlag Nr. 08.2094.01); Abs. 2 und 3 sowie § 13 in der Fassung von § 53 Ziff. 1
+des Organisationsgesetzes vom 22. 4. 1976; § 10 Abs. 1 in der Fassung des GRB
+vom 20. 11. 1996 (wirksam seit 1. 2. 1997).
 7)
 § 11 aufgehoben durch GRB vom 20. 1. 2005 (wirksam seit 10. 3. 2005; Ratschlag Nr. 9347, Kommissionsbericht Nr. 9421).
 8)
@@ -327,7 +319,7 @@ Die besondern Vorschriften über Rekursfrist und Rekursbegründung in Versorgung
 22. 4. 1976 bzw. der V vom 11. 9. 1979 (gestützt auf § 54 des Organisationsgesetzes).
 
 7
-1. 10. 2008 80
+1. 1. 2010 83
 
 270.100
 
@@ -407,7 +399,7 @@ die Anzeige gilt in diesen Fällen als Beiladung. Er ordnet allfällige weitere 
 10. 3. 2005; Ratschlag Nr. 9347, Kommissionsbericht Nr. 9421).
 
 9
-1. 10. 2008 80
+1. 1. 2010 83
 
 270.100
 
@@ -506,7 +498,7 @@ GRB vom 17. 10. 2007 (wirksam seit 3. 2. 2008; Ratschlag Nr. 07.0135.01, Kommiss
 und E. zu Abschnitten E. und F.
 
 11
-1. 10. 2008 80
+1. 1. 2010 83
 
 270.100
 
@@ -589,7 +581,7 @@ der Publikation der Genehmigung im Kantonsblatt einzureichen. Gemäss § 30b gel
 26)
 
 13
-1. 10. 2008 80
+1. 1. 2010 83
 
 270.100
 
@@ -680,7 +672,7 @@ Diese Fristen sind nicht erstreckbar.
 32)
 
 15
-1. 10. 2008 80
+1. 1. 2010 83
 
 270.100
 
@@ -775,7 +767,7 @@ seit 1. 5. 1997).
 40)
 
 17
-1. 10. 2008 80
+1. 1. 2010 83
 
 270.100
 
@@ -834,4 +826,4 @@ frühern Gesetzes erledigt.
 2
 
 19
-1. 10. 2008 80
+1. 1. 2010 83
