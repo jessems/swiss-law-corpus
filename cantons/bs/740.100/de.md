@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "740.100"
 title: "Gesetz über Enteignung und Impropriation"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/15281/de"
+version: "2009-11-29"
+source: "https://www.lexfind.ch/tolv/15283/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3607"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ In Wirksamkeit erklärt mit RRB vom 2. 4. 1975.
 (wirksam seit 1. 1. 2001, SG 730.100).
 
 1
-1. 1. 2009 81
+1. 1. 2010 83
 
 740.100
 
@@ -152,7 +152,7 @@ Für selbstverschuldete Nachteile gibt es keinen Ersatz.
 und 3).
 
 3
-1. 1. 2009 81
+1. 1. 2010 83
 
 740.100
 
@@ -243,7 +243,7 @@ seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 § 20 Abs. 1 und 2: Siehe Fussnote 5.
 
 5
-1. 1. 2009 81
+1. 1. 2010 83
 
 740.100
 
@@ -318,7 +318,8 @@ Departement den Abtretungspflichtigen eine Frist von 30 Tagen zur
 Eingabe der noch nicht beurteilten Begehren. Innert der gleichen Frist
 sind Begehren um Durchführung des vollständigen Planauflageverfahrens einzureichen; sie können lediglich mit einer Veränderung der Verhältnisse begründet werden.10)
 IV. Enteignungsbann
-§ 26. Vom Beginn der Eingabefrist an dürfen die Abtretungspflichtigen ohne Zustimmung des Enteigners nichts mehr tun, was die Enteignung verteuert. Bei Streitigkeiten entscheidet der Präsident der Expropriationskommission endgültig.
+§ 26. Vom Beginn der Eingabefrist an dürfen die Abtretungspflichtigen ohne Zustimmung des Enteigners nichts mehr tun, was die Enteignung verteuert. Bei Streitigkeiten entscheidet der Präsident der Expropriationskommission. Der Entscheid unterliegt dem Rekurs an das
+Verwaltungsgericht.10a)
 2
 Der Enteigner kann den Enteignungsbann im Grundbuch anmerken
 lassen. Der Regierungsrat legt das Verfahren in einer Verordnung fest.
@@ -334,9 +335,12 @@ Schadens in einem besonderen Verfahren verlangen.
 §§ 25 Abs. 2, 27 Abs. 1, 28 Abs. 1, 29 Abs. 1 und 2 sowie 30 in der Fassung von
 Abschn. II. 21. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag
 Nr. 08.1209.01).
+10a)
+§ 26 Abs. 1 in der Fassung von Abschn. II. Ziff. 10. des GRB vom 14. 10. 2009
+(wirksam seit 29. 11. 2009; Ratschlag Nr. 08.2094.01).
 
 7
-1. 1. 2009 81
+1. 1. 2010 83
 
 740.100
 
@@ -438,7 +442,7 @@ angesetzt werden. Bleiben Enteignete aus, so steht eine zweite Verhandlung im Er
 vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
 
 9
-1. 1. 2009 81
+1. 1. 2010 83
 
 740.100
 
@@ -523,7 +527,7 @@ so hat die Zahlung einer vorläufig näherungsweise festgesetzten
 Summe die gleichen Rechtswirkungen.
 
 11
-1. 1. 2009 81
+1. 1. 2010 83
 
 740.100
 
@@ -602,7 +606,7 @@ zurück. Verwendungen kann er wegnehmen, soweit dies ohne Beschädigung der Sach
 Der Rückfordernde gibt die empfangene Verkehrswertentschädigung und, soweit es sich rechtfertigt, die Entschädigung für weitere
 Nachteile zurück. Er schuldet keinen Zins.
 13
-1. 1. 2009 81
+1. 1. 2010 83
 
 740.100
 
@@ -694,7 +698,7 @@ Nr. 08.1209.01).
 17)
 
 15
-1. 1. 2009 81
+1. 1. 2010 83
 
 740.100
 
@@ -782,4 +786,4 @@ es rechtskräftig geworden ist.24)
 Mit RRB vom 2. 4. 1975 in Wirksamkeit erklärt.
 
 17
-1. 1. 2009 81
+1. 1. 2010 83
