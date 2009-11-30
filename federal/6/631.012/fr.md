@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2009-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20091101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20091101-fr-pdf-a.pdf"
+version: "2009-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20091201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20091201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er novembre 2009)
+du 4 avril 2007 (Etat le 1er décembre 2009)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -793,8 +793,8 @@ du 30 sept. 2008 (RO 2008 4693), du 29 oct. 2008 (RO 2008 5161), du 26 nov. 2008
 du 25 mars 2009 (RO 2009 1507), du 29 avril 2009 (RO 2009 1837), du 27 mai 2009
 (RO 2009 2619), du 28 juin 2009 (RO 2009 3549), le ch. II de l'O du DFF du 17 juillet
 2009 (RO 2009 3731), le ch. I des O de la DGD du 29 juillet 2009 (RO 2009 3945), du
-28 août 2009 (RO 2009 4551), du 30 sept. 2009 (RO 2009 5175) et du 29 oct. 2009, en
-vigueur depuis le 1er nov. 2009 (RO 2009 5691).
+28 août 2009 (RO 2009 4551), du 30 sept. 2009 (RO 2009 5175), du 29 oct. 2009
+(RO 2009 5691) et du 25 nov. 2009, en vigueur depuis le 1er déc. 2009 (RO 2009 6509).
 RS 632.10 annexe
 
 11
@@ -1266,7 +1266,7 @@ techniques
 
 8.50
 
-8.—
+7.50
 
 20.—
 20.—
@@ -1525,7 +1525,7 @@ dextrine et de glucose
 pour autres usages
 
 10.—
-15.60
+14.40
 
 10.—
 10.—
