@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Verordnung vom 30. Oktober 2002 über die Ausdehnung der Selbsthilfemassnahmen von Branchen- und Produzentenorganisationen (Verordnung über die Branchen- und Produzentenorganisationen, VBPO)"
 short: "VBPO"
 lang: "de"
-version: "2009-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20090315/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20090315-de-pdf-a.pdf"
+version: "2009-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20091201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20091201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 von Branchen- und Produzentenorganisationen
 (Verordnung über die Branchen- und
 Produzentenorganisationen, VBPO1)
-vom 30. Oktober 2002 (Stand am 15. März 2009)
+vom 30. Oktober 2002 (Stand am 1. Dezember 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 9 und 177 Absatz 1 des Landwirtschaftsgesetzes vom
@@ -63,6 +63,11 @@ a.
 
 auf eine absatzgerechte Produktionsplanung und -koordination;
 
+b.
+
+auf Qualitätsförderungsprogramme, die unmittelbar zu einer Begrenzung des
+Produktionsvolumens oder der Produktionskapazitäten führen;
+
 AS 2002 4327
 1
 Abkürzung eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
@@ -73,15 +78,9 @@ SR 910.1
 1
 
 919.117.72
+c.
 
 Landwirtschaft
-
-b.
-
-auf Qualitätsförderungsprogramme, die unmittelbar zu einer Begrenzung des
-Produktionsvolumens oder der Produktionskapazitäten führen;
-
-c.
 
 auf Marktentlastungsmassnahmen.3
 
@@ -134,17 +133,17 @@ b.
 der Produzentenorganisation bzw. den Produzentenorganisationen mindestens 60 Prozent derjenigen Bewirtschafterinnen bzw. Bewirtschafter angeschlossen sind, die von der Selbsthilfemassnahme betroffen sind, für die ein
 Ausdehnungsbegehren gestellt wird;
 
+c.
+
+die Regionen, in denen das Produkt oder die Produktegruppe produziert oder
+verarbeitet wird, in der Organisation angemessen vertreten sind;
+
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6465).
 
 Branchen- und Produzentenorganisationen
 
 919.117.72
-
-c.
-
-die Regionen, in denen das Produkt oder die Produktegruppe produziert oder
-verarbeitet wird, in der Organisation angemessen vertreten sind;
 
 d.
 
@@ -209,16 +208,15 @@ Entscheidverfahren
 genehmigt eine Selbsthilfemassnahme und stellt dem Bundesrat das Begehren um
 deren Ausdehnung.
 2 Produzentenorganisationen müssen ihre Beschlüsse mit Zweidrittelmehrheit fällen.
+3 Branchenorganisationen fällen ihre Beschlüsse mit Zweidrittelmehrheit der Stim-
 
+men auf den Stufen Produktion, Verarbeitung und gegebenenfalls Handel.
 3
 
 919.117.72
 
 Landwirtschaft
 
-3 Branchenorganisationen fällen ihre Beschlüsse mit Zweidrittelmehrheit der Stim-
-
-men auf den Stufen Produktion, Verarbeitung und gegebenenfalls Handel.
 4 Vereinigt ein Betrieb zwei Drittel oder mehr der Stimmberechtigten seiner Stufe
 
 auf sich, werden die Stimmen der übrigen Stimmenden derselben Stufe ebenfalls
@@ -240,13 +238,8 @@ Beschreibung der Selbsthilfemassnahme, für welche die Ausdehnung beantragt wird
 
 b.4 eine ausführliche Begründung der Notwendigkeit der Ausdehnung und das
 öffentliche Interesse an der Massnahme. Betreffen die Begehren die Anpassung der Produktion und des Angebots an die Erfordernisse des Marktes,
-müssen sie nachweisen, dass die Marktentwicklung durch eine ausserordentliche Situation bedingt ist, die nicht durch strukturelle Probleme bedingt ist,
-oder die Grundlagen angeben, aufgrund derer die Organisation zu entscheiden beabsichtigt, ob eine derartige Situation vorliegt;
-
-4
-
-4
-
+müssen sie nachweisen, dass die Marktentwicklung durch eine ausserordentliche Situation bedingt ist, die nicht durch strukturelle Probleme bedingt
+ist, oder die Grundlagen angeben, aufgrund derer die Organisation zu entscheiden beabsichtigt, ob eine derartige Situation vorliegt;
 c.
 
 Nachweis, dass die Voraussetzungen nach den Artikeln 4–6 erfüllt sind; dabei sind insbesondere die Organisationsstatuten und die notwendigen statistischen Daten zu liefern sowie Name, Funktion und Wohnsitz der Vertreter
@@ -267,6 +260,15 @@ f.
 Budget und genaue Beschreibung der Mittelzuteilung, wenn die Ausdehnung
 die Finanzierung einer Selbsthilfemassnahme nach Artikel 1 Absatz 1 Buchstabe f zum Gegenstand hat.
 
+3 Begehren um Ausdehnung von Massnahmen zur Förderung der Qualität oder des
+
+Absatzes können sich auf einen Zeitraum von höchstens vier Jahren beziehen. Begehren, die Massnahmen zur Anpassung der Produktion und des Angebots an die
+Erfordernisse des Marktes betreffen, können sich auf einen Zeitraum von höchstens
+zwei Jahren beziehen. Die Branchen- und Produzentenorganisationen können beim
+4
+
+4
+
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6465).
 
@@ -274,11 +276,6 @@ Branchen- und Produzentenorganisationen
 
 919.117.72
 
-3 Begehren um Ausdehnung von Massnahmen zur Förderung der Qualität oder des
-
-Absatzes können sich auf einen Zeitraum von höchstens vier Jahren beziehen. Begehren, die Massnahmen zur Anpassung der Produktion und des Angebots an die
-Erfordernisse des Marktes betreffen, können sich auf einen Zeitraum von höchstens
-zwei Jahren beziehen. Die Branchen- und Produzentenorganisationen können beim
 Bundesrat eine Weiterführung der Ausdehnung nach einer erneuten Prüfung beantragen.5
 Art. 9
 
@@ -301,9 +298,7 @@ und Anpassung der Produktion und des Angebots
 In Anhang 1 sind festgelegt:
 a.
 
-die Massnahmen zur Förderung der Qualität und des Absatzes sowie zur
-Anpassung der Produktion und des Angebotes an die Erfordernisse des
-Marktes;
+die Massnahmen zur Förderung der Qualität und des Absatzes sowie zur Anpassung der Produktion und des Angebotes an die Erfordernisse des Marktes;
 
 b.
 
@@ -319,10 +314,6 @@ Produzentenorganisationen
 a.6 die Beiträge, welche die von den Massnahmen betroffenen Nichtmitglieder
 den verschiedenen Branchen- und Produzentenorganisationen zu entrichten
 haben;
-
-5
-6
-
 b.
 
 die Dauer der Beitragspflicht von Nichtmitgliedern;
@@ -331,8 +322,19 @@ c.
 
 die Verwendung der Finanzmittel.
 
+2 Wenn eine Branchen- oder Produzentenorganisation innerhalb der Geltungsdauer
+
+der Beitragspflicht von Nichtmitgliedern die Höhe der Mitgliederbeiträge senkt, so
+reduziert sich der Beitrag der Nichtmitglieder entsprechend. Die Organisation informiert das Eidgenössische Volkswirtschaftsdepartement über die Beitragsänderungen. Das Eidgenössische Volkswirtschaftsdepartement passt den Anhang entsprechend an.7
+
+5
+6
+7
+
 Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6465).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5581).
 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5581).
 
@@ -342,10 +344,6 @@ Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 
 Landwirtschaft
 
-2 Wenn eine Branchen- oder Produzentenorganisation innerhalb der Geltungsdauer
-
-der Beitragspflicht von Nichtmitgliedern die Höhe der Mitgliederbeiträge senkt, so
-reduziert sich der Beitrag der Nichtmitglieder entsprechend. Die Organisation informiert das Eidgenössische Volkswirtschaftsdepartement über die Beitragsänderungen. Das Eidgenössische Volkswirtschaftsdepartement passt den Anhang entsprechend an.7
 3 Sie dürfen in keinem Fall für die Finanzierung von Massnahmen verwendet wer-
 
 den, deren Ertrag den Mitgliedern der Branchen- und Produzentenorganisationen
@@ -387,17 +385,6 @@ Produzentenorganisationen auf Anfrage die für den Vollzug der Massnahmen erford
 
 wendet werden.
 
-7
-
-6
-
-Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5581).
-
-Branchen- und Produzentenorganisationen
-
-919.117.72
-
 5. Abschnitt: Schlussbestimmungen
 Art. 15
 
@@ -410,15 +397,21 @@ Art. 16
 
 Gesuche, die zum Zeitpunkt des Inkrafttretens dieser Verordnung hängig sind,
 werden nach dem neuen Recht behandelt.
+8
+
+6
+
+[AS 1999 459, 2000 2239, 2001 3574]
+
+Branchen- und Produzentenorganisationen
+
 Art. 17
+
+919.117.72
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
-
-8
-
-[AS 1999 459, 2000 2239, 2001 3574]
 
 7
 
@@ -548,8 +541,7 @@ Intervention bei Veredelungsverkehrsbegehren;
 
 b.
 
-Intervention zur Förderung des Absatzes von Butter zur Verwendung in
-Gewerbe und Industrie im Inland;
+Intervention zur Förderung des Absatzes von Butter zur Verwendung in Gewerbe und Industrie im Inland;
 
 c.
 
@@ -576,10 +568,10 @@ zuhanden der Verwaltung mitzuteilen.
 
 10
 
-Fassung gemäss Ziff. II Abs. 2 der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5581). Bereinigt gemäss Ziff. I der V vom 12. Sept. 2007 (AS 2007 4665),
-Ziff. II der V vom 14. Nov. 2007 (AS 2007 6465) und Ziff. I der V vom 25. Febr. 2009,
-in Kraft seit 1. März 2009 (AS 2009 883).
+Fassung gemäss Ziff. II Abs. 2 der V vom 23. Nov. 2005 (AS 2005 5581).
+Bereinigt gemäss Ziff. I der V vom 12. Sept. 2007 (AS 2007 4665), Ziff. II der V vom
+14. Nov. 2007 (AS 2007 6465), Ziff. I der V vom 25. Febr. 2009 (AS 2009 883) und vom
+18. Nov. 2009, in Kraft seit 1. Dez. 2009 (AS 2009 5883).
 
 Branchen- und Produzentenorganisationen
 
@@ -712,10 +704,10 @@ Branchen- und Produzentenorganisationen
 
 D. Branchenorganisation Emmentaler Switzerland
 1. Höhe der Beiträge
-1.1. Käsehersteller, die Nichtmitglieder sind, müssen einen Beitrag von 17 Rappen
+1.1. Käsehersteller, die Nichtmitglieder sind, müssen einen Beitrag von 55 Rappen
 je Kilogramm produzierten Emmentalers an die «Emmentaler Switzerland» (ES) als
 Branchenorganisation nach Artikel 2 Absatz 1 leisten.
-1.2. Wird der Beitrag auf Grund der zu Emmentaler verarbeiteten Milchmenge
+1.2. Wird der Beitrag aufgrund der zu Emmentaler verarbeiteten Milchmenge
 berechnet, so ist ein Ausbeutefaktor von 8,15 anzuwenden.
 2. Verwendung der Beiträge
 Der gemäss Ziffer 1 geleistete Beitrag muss für folgende Massnahmen eingesetzt
