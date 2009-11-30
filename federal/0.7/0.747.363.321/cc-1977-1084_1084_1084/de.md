@@ -4,8 +4,8 @@ sr: "0.747.363.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084"
 title: "Übereinkommen vom 20. Oktober 1972 über die internationalen Regeln zur Verhütung von Zusammenstössen auf See von 1972 (mit Seestrassenordnung und Anhängen)"
 lang: "de"
-version: "2008-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20080528/de/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20080528-de-xml.xml"
+version: "2009-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20091201/de/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20091201-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS**1977** 1084; BBl**1975** I 929
 
 Abgeschlossen in London am 20. Oktober 1972 <br>Von der Bundesversammlung genehmigt am 24. September 1975[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 30. Dezember 1975 <br>In Kraft getreten für die Schweiz am 15. Juli 1977
 
-(Stand am 28. Mai 2008)
+(Stand am 1. Dezember 2009)
 
 Die vertragsschliessenden Parteien dieses Übereinkommens
 
@@ -978,27 +978,30 @@ Anhang IV
 
 1. Die folgenden Signale, die zusammen oder einzeln verwendet oder gezeigt werden, bedeuten Not und die Notwendigkeit zur Hilfe:
 
-- a) Kanonenschüsse oder andere Knallsignale in Zwischenräumen von ungefähr 1 Minute;
+- a) Kanonenschüsse oder andere Knallsignale in Zwischenräumen von ungefähr einer Minute;
 - b) anhaltendes Ertönen eines Nebelsignalgeräts;
 - c) Raketen oder Leuchtkugeln mit roten Sternen einzeln in kurzen Zwischenräumen;
-- d) das durch Telegrafiefunk oder eine andere Signalart gegebene Morsesignal …---… (SOS);
+- d) das durch eine beliebige Signalart gegebene Morsesignal **.** **.** **.** **<sup>_</sup>** **<sup>_</sup>** **<sup>_</sup>** **.** **.** **.** (SOS);
 - e) das Sprechfunksignal aus dem gesprochenen Wort «Mayday»;
-- f) das Notzeichen NC des Internationalen Signalbuches;
+- f) das Notzeichen NC des Internationalen Signalbuchs;
 - g) ein Signal aus einer viereckigen Flagge, darüber oder darunter ein Ball oder etwas, das einem Ball ähnlich sieht;
-- h) Flammensignale auf dem Fahrzeug, z. B. Teertonnen, Öltonnen oder dergl.;
+- h) Flammensignale auf dem Fahrzeug (z. B. brennende Teertonnen, Öltonnen oder dergleichen);
 - i) eine rote Fallschirm-Leuchtrakete oder eine rote Handfackel;
 - j) ein Rauchsignal mit orangefarbenem Rauch;
 - k) langsames und wiederholtes Heben und Senken der nach beiden Seiten ausgestreckten Arme;
-- l) das Telegrafiefunk-Alarmsignal;
-- m) das Sprechfunk-Alarmsignal;
+- l)
+  ein Notalarm über das Digitale Selektivrufsystem (DSC), der ausgesandt wird auf:
+  - i) UKW-Kanal 70, oder
+  - ii) den GW-/KW-Frequenzen 2187,5 kHz, 8414,5 kHz, 4207,5 kHz, 6312 kHz, 12577 kHz oder 16804,5 kHz;
+- m) ein Notalarm Schiff-Land, der über die Inmarsat-Anlage des Schiffs oder eine Schiffs-Erdfunkstelle eines anderen mobilen Satellitendienstanbieters übermittelt wird;
 - n) von einer Seenotfunkboje ausgestrahlte Funksignale;
 - o) zugelassene Signale, die über Funksysteme einschliesslich Radartransponder auf Überlebensfahrzeugen übermittelt werden.
 
-2. Die o. g. Signale dürfen nur gegeben oder gezeigt werden, wenn Not und die Notwendigkeit zur Hilfe besteht; der Gebrauch von Signalen, die mit diesen Signalen verwechselt werden könnten, ist verboten.
+2. Die oben genannten Signale dürfen nur gegeben oder gezeigt werden, wenn Not und die Notwendigkeit zur Hilfe besteht; der Gebrauch von Signalen, die mit diesen Signalen verwechselt werden können, ist verboten.
 
-3. Auf die betreffenden Abschnitte des Internationalen Signalbuches, des Handbuches für Suche und Rettung und die folgenden Signale wird hingewiesen:
+3. Auf die betreffenden Abschnitte des Internationalen Signalbuchs, des Internationalen Handbuchs für die luftgestützte und maritime Suche und Rettung (Band III) und auf folgende Signale wird hingewiesen:
 
-- a) ein Stück orangefarbenes Segeltuch mit einem schwarzen Quadrat oder einem Kreis oder einem anderen entsprechenden Zeichen (zur Erkennung aus der Luft);
+- a) ein Stück orangefarbenes Segeltuch mit einem schwarzen Quadrat oder Kreis oder mit einem anderen entsprechenden Zeichen (zur Erkennung aus der Luft);
 - b) ein Seewasserfärber.
 
 Geltungsbereich am 28. Mai 2008
