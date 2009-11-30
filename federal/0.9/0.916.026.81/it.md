@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli (con allegati e atto finale)"
 lang: "it"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20090601-it-pdf-a.pdf"
+version: "2009-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20091201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20091201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale l’8 ottobre 19991
 Ratificato con strumenti depositati il 16 ottobre 2000
 Entrato in vigore il 1° giugno 2002
 
-(Stato 1° giugno 2009)
+(Stato 1° dicembre 2009)
 
 La Confederazione Svizzera,
 di seguito denominata « la Svizzera», da un lato, e
@@ -231,7 +231,7 @@ preferenziale e vantaggiosa per entrambe.
 
 Nuovo testo giusta l'art. 1 n. 1 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
 e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal 1° giu.
-2009 (RS 0.916.026.814).
+2009 (RU 2009 4925).
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -1717,28 +1717,14 @@ Codice NC
 
 Designazione della merce
 
-Dazio doganale Quantitativo annuo
-applicabile
-in peso netto
-(euro/100 kg
-(tonnellate)
-peso netto)
-
 ex 2009 19
 
+esente
 Polveri di succhi d’arancia, con o senza
 aggiunta di zuccheri o di altri dolcificanti
 Polveri di succhi di pompelmo, con o senza
+esente
 aggiunta di zuccheri o di altri dolcificanti
-
-esente
-
-illimitato
-
-esente
-
-illimitato
-
 Polveri di succhi di altri agrumi, con o senza esente
 aggiunta di zuccheri o di altri dolcificanti
 esente
@@ -1752,8 +1738,6 @@ Polveri di succhi di altre frutta od ortaggi o
 esente
 legumi, con o senza aggiunta di zuccheri o di
 altri dolcificanti
-
-illimitato
 
 ex 2009 21
 ex 2009 29
@@ -1772,6 +1756,16 @@ ex 2009 80
 (3)
 (4)
 
+Dazio doganale Quantitativo annuo
+applicabile
+in peso netto
+(euro/100 kg
+(tonnellate)
+peso netto)
+
+illimitato
+illimitato
+illimitato
 illimitato
 illimitato
 illimitato
@@ -2771,11 +2765,11 @@ dei vegetali, prodotti vegetali o altri oggetti.
 32
 
 Introdotto dall'art. 1 n. 2 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera e la
-CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal 1° giu.
-2009 (RS 0.916.026.814).
+CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
+1° giu. 2009 (RU 2009 4925).
 Nuovo testo giusta l'art. 1 n. 3 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
-e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal 1° giu.
-2009 (RS 0.916.026.814).
+e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
+1° giu. 2009 (RU 2009 4925).
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -3820,9 +3814,9 @@ Messeweg 11/12 D-38104 Braunschweig
 28
 
 Introdotta dall’art. 1 della Dec. n. 1/2004 del Comitato misto per l’agricoltura
-dell’8 mar. 2004 (RU 2004 2227). Nuovo testo giusta l’art. 1 n. 4 dell'Acc. del 14 mag.
-2009 tra la Confederazione Svizzera e la CE recante modifica all'Acc. sul commercio di
-prodotti agricoli, in vigore dal 1° giu. 2009 (RS 0.916.026.814).
+dell’8 mar. 2004 (RU 2004 2227). Nuovo testo giusta l’art. 1 n. 4 dell'Acc. del 1
+4 mag. 2009 tra la Confederazione Svizzera e la CE recante modifica all'Acc. sul
+commercio di prodotti agricoli, in vigore dal 1° giu. 2009 (RU 2009 4925).
 GU L 169 del 10.7.2000, pag. 1. Modificata da ultimo dalla direttiva 2007/41/CE
 (GU L 169 del 29.6.2007, pag. 51).
 
@@ -4141,7 +4135,7 @@ i programmi di controllo intesi ad accertare la conformità dei prodotti alle
 rispettive disposizioni legislative in materia di alimentazione animale.
 Introdotto dall'art. 1 n. 5 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
 e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
-1° giu. 2009 (RS 0.916.026.814).
+1° giu. 2009 (RU 2009 4925).
 
 57
 
@@ -4484,8 +4478,8 @@ elaborazione.
 35
 
 Nuovo testo giusta l'art. 1 n. 6 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
-e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal 1° giu.
-2009 (RS 0.916.026.814).
+e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
+1° giu. 2009 (RU 2009 4925).
 
 65
 
@@ -4534,8 +4528,8 @@ casi analoghi.
 66
 
 Nuovo testo giusta l'art. 1 n. 6 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
-e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal 1° giu.
-2009 (RS 0.916.026.814).
+e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
+1° giu. 2009 (RU 2009 4925).
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -5521,8 +5515,8 @@ e)
 scortano il trasporto di un prodotto vitivinicolo di cui all’articolo 2, sui
 
 Nuovo testo giusta l'art. 1 n. 7 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
-e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal 1° giu.
-2009 (RS 0.916.026.814).
+e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
+1° giu. 2009 (RU 2009 4925).
 RS 0.632.20, All. 1.C
 
 85
@@ -5575,8 +5569,8 @@ per la designazione e la presentazione dei prodotti vitivinicoli di cui all’ar
 86
 
 Nuovo testo giusta l'art. 1 n. 8 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
-e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal 1° giu.
-2009 (RS 0.916.026.814).
+e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
+1° giu. 2009 (RU 2009 4925).
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -5682,11 +5676,11 @@ dell’articolo 2, che contiene o che consiste in un’indicazione geografica o 
 88
 
 Nuovo testo giusta l'art. 1 n. 8 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
-e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal 1° giu.
-2009 (RS 0.916.026.814).
+e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
+1° giu. 2009 (RU 2009 4925).
 Nuovo testo giusta l'art. 1 n. 8 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
-e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal 1° giu.
-2009 (RS 0.916.026.814).
+e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
+1° giu. 2009 (RU 2009 4925).
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -5981,7 +5975,7 @@ l’autorità di contatto della Parte in questione.
 
 Introdotto dall'art. 1 n. 9 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
 e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
-1° giu. 2009 (RS 0.916.026.814).
+1° giu. 2009 (RU 2009 4925).
 
 93
 
@@ -6259,8 +6253,8 @@ direttiva 2006/52/CE del Parlamento europeo e del Consiglio del 5 luglio
 17.3.2007, pag. 32.
 
 Nuovo testo giusta l'art. 1 n. 10 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
-e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal 1° giu.
-2009 (RS 0.916.026.814).
+e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
+1° giu. 2009 (RU 2009 4925).
 Per la legislazione comunitaria: situazione al 5 set. 2006; per la legislazione svizzera:
 situazione al 31 dic. 2006.
 
@@ -6520,7 +6514,7 @@ del 20.12.2006, pag. 1):
 
 Aggiornato dall'art. 1 n. 11, 12, 13 dell'Acc. del 14 mag. 2009 tra la Confederazione
 Svizzera e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore
-dal 1° giu. 2009 (RS 0.916.026.814).
+dal 1° giu. 2009 (RU 2009 4925).
 
 105
 
@@ -19123,8 +19117,8 @@ f)
 che costituiscono l’approvvigionamento dei mezzi di trasporto internazionali.
 
 Nuovo testo giusta l'art. 1 n. 14 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
-e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal 1° giu.
-2009 (RS 0.916.026.814).
+e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
+1° giu. 2009 (RU 2009 4925).
 
 243
 
@@ -19153,8 +19147,8 @@ svizzera 2009.60 e 2204.
 244
 
 Introdotta dall'art. 1 n. 15 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
-e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal 1° giu.
-2009 (RS 0.916.026.814).
+e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
+1° giu. 2009 (RU 2009 4925).
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -19214,8 +19208,8 @@ f)
 ogni genere, cartoni e casse, utilizzati per il trasporto di uno o più recipienti.
 
 Nuovo testo giusta l'art. 1 n. 16 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
-e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal 1° giu.
-2009 (RS 0.916.026.814).
+e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
+1° giu. 2009 (RU 2009 4925).
 
 245
 
@@ -19284,8 +19278,8 @@ bevande aromatizzate non originarie del luogo indicato dalla suddetta denominazi
 246
 
 Nuovo testo giusta l'art. 1 n. 17 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
-e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal 1° giu.
-2009 (RS 0.916.026.814).
+e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
+1° giu. 2009 (RU 2009 4925).
 RS 0.632.20
 
 Commercio di prodotti agricoli. Acc. con la CE
@@ -19325,8 +19319,8 @@ presente Accordo si estende alle persone fisiche e giuridiche nonché alle feder
 68
 
 Nuovo testo giusta l'art. 1 n. 18 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
-e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal 1° giu.
-2009 (RS 0.916.026.814).
+e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
+1° giu. 2009 (RU 2009 4925).
 
 247
 
@@ -19495,8 +19489,8 @@ Cognac
 69
 
 Nuovo testo giusta l'art. 1 n. 19 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
-e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal 1° giu.
-2009 (RS 0.916.026.814).
+e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
+1° giu. 2009 (RU 2009 4925).
 
 251
 
@@ -19844,8 +19838,8 @@ Gravenstein du Valais
 258
 
 Nuovo testo giusta l'art. 1 n. 20 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
-e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal 1° giu.
-2009 (RS 0.916.026.814).
+e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
+1° giu. 2009 (RU 2009 4925).
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -19979,8 +19973,8 @@ dell’interno (DFI) del 23 novembre 2005 sulle bevande alcoliche, modificata da
 71
 
 Introdotta dall'art. 1 n. 21 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
-e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal 1° giu.
-2009 (RS 0.916.026.814).
+e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
+1° giu. 2009 (RU 2009 4925).
 
 263
 
@@ -20034,8 +20028,8 @@ di ispezione.
 264
 
 Introdotto dall'art. 1 n. 22 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
-e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal 1° giu.
-2009 (RS 0.916.026.814).
+e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
+1° giu. 2009 (RU 2009 4925).
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -20401,7 +20395,6 @@ embrioni relativi, nonché i movimenti a carattere non commerciale di animali da
 compagnia si effettueranno conformemente alle legislazioni di cui all’appendice 2.
 L’applicazione di queste legislazioni è soggetta alle modalità particolari previste
 nella stessa appendice.
-
 75
 
 76
@@ -20410,14 +20403,16 @@ nella stessa appendice.
 
 274
 
-Trattino introdotto dall'art. 1 n. 1 dell'Acc. del 23 dic. 2008 tra la Confederazione Svizzera e la CE recante modifica dell’all. 11 dell’Acc. sul commercio di prodotti agricoli, in
-vigore dal 1° gen. 2009 (RS 0.916.026.813).
+Trattino introdotto dall'art. 1 n. 1 dell'Acc. del 23 dic. 2008 tra la Confederazione
+Svizzera e la CE recante modifica dell’all. 11 dell’Acc. sul commercio di prodotti
+agricoli, applicato provvisoriamente dal 1° gen. 2009 e in vigore dal 1° dic. 2009
+(RU 2009 4919, 2010 65).
 Nuovo testo giusta l'art. 1 n. 2 dell'Acc. del 23 dic. 2008 tra la Confederazione Svizzera e
-la CE recante modifica dell’all. 11 dell’Acc. sul commercio di prodotti agricoli, in vigore
-dal 1° gen. 2009 (RS 0.916.026.813).
+la CE recante modifica dell’all. 11 dell’Acc. sul commercio di prodotti agricoli, applicato
+provvisoriamente dal 1° gen. 2009 e in vigore dal 1° dic. 2009 (RU 2009 4919, 2010 65).
 Nuovo testo giusta l'art. 1 n. 3 dell'Acc. del 23 dic. 2008 tra la Confederazione Svizzera e
-la CE recante modifica dell’All. 11 dell’Acc. sul commercio di prodotti agricoli, in vigore
-dal 1° gen. 2009 (RS 0.916.026.813).
+la CE recante modifica dell’All. 11 dell’Acc. sul commercio di prodotti agricoli, applicato
+provvisoriamente dal 1° gen. 2009 e in vigore dal 1° dic. 2009 (RU 2009 4919, 2010 65).
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -20591,8 +20586,8 @@ vengono effettuati conformemente alle disposizioni di cui all’appendice 10.
 79
 
 Nuovo testo giusta l'art. 1 n. 4 dell'Acc. del 23 dic. 2008 tra la Confederazione Svizzera e
-la CE recante modifica dell’all. 11 dell’Acc. sul commercio di prodotti agricoli, in vigore
-dal 1° gen. 2009 (RS 0.916.026.813).
+la CE recante modifica dell’all. 11 dell’Acc. sul commercio di prodotti agricoli, applicato
+provvisoriamente dal 1° gen. 2009 e in vigore dal 1° dic. 2009 (RU 2009 4919, 2010 65).
 
 277
 
@@ -21889,14 +21884,14 @@ B. Modalità d’applicazione particolari
 l’Ufficio federale di veterinaria procederà al riconoscimento dei centri di raccolta
 definiti all’articolo 2 della direttiva 64/432/CEE. Ai fini dell’applicazione del presente allegato, in conformità con le disposizioni degli articoli 11, 12 e 13 della
 direttiva 64/432/CEE, la Svizzera istituisce l’elenco dei centri di raccolta riconosciuti, dei trasportatori e dei commercianti.
-
 81
 
 302
 
-Nuovo testo giusta l’art. 1 della Dec. n. 1/2006 del Comitato misto veterinario del 1° dic.
-2006 (RU 2007 4221). Aggiornato dall’art. 1 della Dec. n. 1/2008 del Comitato misto
-veterinario del 23 dic. 2008, in vigore dal 1° gen. 2009 (RU 2009 4875).
+Nuovo testo giusta l’art. 1 della Dec. n. 1/2006 del Comitato misto veterinario del
+1° dic. 2006 (RU 2007 4221). Aggiornato dall’art. 1 della Dec. n. 1/2008 del Comitato
+misto veterinario del 23 dic. 2008, applicato provvisoriamente dal 1° gen. 2009 e in
+vigore dal 1° dic. 2009 (RU 2009 4875, 2010 65).
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -22770,8 +22765,9 @@ lotta contro tali malattie (GU L 328 del 24.11.2006, pag. 14).
 
 318
 
-Nuovo testo giusta l’art. 2 della Dec. n. 1/2008 del Comitato misto veterinario
-del 23 dic. 2008, in vigore dal 1° gen. 2009 (RU 2009 4875).
+Nuovo testo giusta l’art. 2 della Dec. n. 1/2008 del Comitato misto veterinario del
+23 dic. 2008, applicato provvisoriamente dal 1° gen. 2009 e in vigore dal 1° dic. 2009
+(RU 2009 4875, 2010 65).
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -22905,8 +22901,9 @@ riproduttori di razza pura (GU L 71 del
 17.3.1990, pag. 34)
 85
 
-Nuovo testo giusta l’art. 2 della Dec. n. 1/2008 del Comitato misto veterinario
-del 23 dic. 2008, in vigore dal 1° gen. 2009 (RU 2009 4875).
+Nuovo testo giusta l’art. 2 della Dec. n. 1/2008 del Comitato misto veterinario del
+23 dic. 2008, applicato provvisoriamente dal 1° gen. 2009 e in vigore dal 1° dic. 2009
+(RU 2009 4875, 2010 65).
 
 321
 
@@ -23016,8 +23013,9 @@ compagnia (OIAC) (RS 916.443.14)
 
 324
 
-Nuovo testo giusta l’art. 2 della Dec. n. 1/2008 del Comitato misto veterinario
-del 23 dic. 2008, in vigore dal 1° gen. 2009 (RU 2009 4875).
+Nuovo testo giusta l’art. 2 della Dec. n. 1/2008 del Comitato misto veterinario del
+23 dic. 2008, applicato provvisoriamente dal 1° gen. 2009 e in vigore dal 1° dic. 2009
+(RU 2009 4875, 2010 65).
 
 0.916.026.81
 
@@ -23877,7 +23875,7 @@ Appendice 687
 0.916.026.81
 
 Nuovo testo giusta l’art. 1 della Dec. n. 1/2006 del Comitato misto veterinario del 1° dic. 2006 (RU 2007 4221). Aggiornato dall'art. 2 della Dec. n. 1/2008
-del Comitato misto veterinario del 23 dic. 2008, in vigore dal 1° gen. 2009 (RU 2009 4875).
+del Comitato misto veterinario del 23 dic. 2008, applicato provvisoriamente dal 1° gen. 2009 e in vigore dal 1° dic. 2009 (RU 2009 4875, 2010 65).
 
 Regolamento (CE) n. 999/ 20011
 
@@ -24960,12 +24958,12 @@ B. Modalità d’applicazione
 1. La Commissione, in collaborazione con l’Ufficio federale di veterinaria, integra
 la Svizzera al sistema informatico TRACES, conformemente alla decisione
 2004/292/CE della Commissione.
-2. La Commissione, in collaborazione con l’Ufficio federale di veterinaria e
-l’Ufficio federale della sanità pubblica, integra la Svizzera al sistema di allarme
+
 88
 
-Nuovo testo giusta l’art. 2 della Dec. n. 1/2008 del Comitato misto veterinario
-del 23 dic. 2008, in vigore dal 1° gen. 2009 (RU 2009 4875).
+Nuovo testo giusta l’art. 2 della Dec. n. 1/2008 del Comitato misto veterinario del
+23 dic. 2008, applicato provvisoriamente dal 1° gen. 2009 e in vigore dal 1° dic. 2009
+(RU 2009 4875, 2010 65).
 
 359
 
@@ -24973,6 +24971,8 @@ del 23 dic. 2008, in vigore dal 1° gen. 2009 (RU 2009 4875).
 
 Agricoltura
 
+2. La Commissione, in collaborazione con l’Ufficio federale di veterinaria e
+l’Ufficio federale della sanità pubblica, integra la Svizzera al sistema di allarme
 rapido previsto all’articolo 50 del regolamento (CE) n. 178/2002 per quanto riguarda
 le disposizioni connesse ai respingimenti alle frontiere dei prodotti di origine
 animale.
@@ -25015,8 +25015,7 @@ del 2.12.1989, pag. 34)
 
 2. Direttiva 89/662/CEE del Consiglio,
 dell’ 11 dicembre 1989, relativa ai
-controlli veterinari applicabili negli
-scambi intracomunitari, nella pro360
+360
 
 2. Ordinanza del 18 aprile 2007 concernente l’importazione, il transito e
 l’esportazione di animali e prodotti
@@ -25025,8 +25024,6 @@ animali (OITE) (RS 916.443.10)
 per via aerea di prodotti animali provenienti da Paesi terzi (OITPA)
 [RU 2007 2755]
 4. Ordinanza del DFE del 16 maggio
-2007 sul controllo dell’importazione
-del transito di animali e prodotti
 
 0.916.026.81
 
@@ -25034,7 +25031,8 @@ Commercio di prodotti agricoli. Acc. con la CE
 
 Comunità
 
-spettiva della realizzazione del mercato interno (GU L 395 del
+controlli veterinari applicabili negli
+scambi intracomunitari, nella prospettiva della realizzazione del mercato interno (GU L 395 del
 30.12.1989, pag. 13)
 3. Direttiva 2002/99/CE del Consiglio,
 del 16 dicembre 2002, che stabilisce
@@ -25044,6 +25042,8 @@ di origine animale destinati al consumo umano (GU L 18 del
 
 Svizzera
 
+2007 sul controllo dell’importazione
+del transito di animali e prodotti
 animali (ordinanza sui controlli
 OITE) (RS 916.443.106)
 5. Ordinanza del 18 aprile 2007 concernente l’importazione di animali da
@@ -25078,35 +25078,25 @@ Svizzera
 Commissione, del 22 gennaio 2004,
 che fissa le modalità dei controlli
 veterinari da effettuare ai posti
-d’ispezione frontalieri della Comunità sui prodotti importati dai paesi terzi (GU L 21 del 28.1.2004, pag. 11)
+d’ispezione frontalieri della Comunità sui prodotti importati dai paesi ter-
 
 1. Legge sulle epizoozie (LFE) del
 1° luglio 1966, (RS 916.40), e in particolare l’articolo 57
 2. Ordinanza del 18 aprile 2007 concernente l’importazione, il transito e
-l’esportazione di animali e prodotti
-animali (OITE) (RS 916.443.10)
 
 361
 
 0.916.026.81
 
-Agricoltura
-
 Comunità
 
-Svizzera
-
+zi (GU L 21 del 28.1.2004, pag. 11)
 2 Regolamento (CE) n. 745/2004 della
 Commissione, del 16 aprile 2004,
 recante misure per le importazioni di
 prodotti di origine animale per il
 consumo personale (GU L 122 del
 26.4.2004, pag. 1)
-
-3. Ordinanza del 18 aprile 2007 concernente l’importazione e il transito
-per via aerea di prodotti animali provenienti da Paesi terzi (OITPA)
-[RU 2007 2755]
-
 3. Regolamento (CE) n. 854/2004 del
 Parlamento europeo e del Consiglio,
 del 29 aprile 2004, che stabilisce
@@ -25115,6 +25105,15 @@ l’organizzazione dei controlli ufficiali sui prodotti di origine animale
 destinati al consumo umano
 (GU L 139 del 30.4.2004, pag. 206)
 
+Agricoltura
+
+Svizzera
+
+l’esportazione di animali e prodotti
+animali (OITE) (RS 916.443.10)
+3. Ordinanza del 18 aprile 2007 concernente l’importazione e il transito
+per via aerea di prodotti animali provenienti da Paesi terzi (OITPA)
+[RU 2007 2755]
 4. Ordinanza del DFE del 16 maggio
 2007 sul controllo dell’importazione
 e del transito di animali e prodotti
@@ -25123,21 +25122,21 @@ OITE) (RS 916.443.106)
 5. Ordinanza del 18 aprile 2007 concernente l’importazione di animali da
 compagnia (OIAC) (RS 916.443.14)
 
-6. Ordinanza del 30 ottobre 1985 sulle
 4. Regolamento (CE) n. 882/2004 del
-tasse dell’Ufficio federale di veteriParlamento europeo e del Consiglio,
-naria (OT-UFV) (RS 916.472)
-del 29 aprile 2004, relativo ai con7.
-Legge
-del 9 ottobre 1992 sulle derratrolli ufficiali intesi a verificare la
+6. Ordinanza del 30 ottobre 1985 sulle
+Parlamento europeo e del Consiglio,
+tasse dell’Ufficio federale di veteridel 29 aprile 2004, relativo ai connaria (OT-UFV) (RS 916.472)
+trolli ufficiali intesi a verificare la
+7.
+Legge del 9 ottobre 1992 sulle derraconformità alla normativa in materia
 te alimentari (LDerr) (RS 817.0)
-conformità alla normativa in materia
-di mangimi e di alimenti e alle norme 8. Ordinanza del 23 novembre 2005
+di mangimi e di alimenti e alle norme
 sulla salute e sul benessere degli
-sulle derrate alimentari e gli oggetti
+8. Ordinanza del 23 novembre 2005
 animali (GU L 165 del 30.4.2004,
-d’uso (ODerr) (RS 817.02)
+sulle derrate alimentari e gli oggetti
 pag. 1)
+d’uso (ODerr) (RS 817.02)
 9. Ordinanza del 23 novembre 2005
 concernente l’esecuzione della legislazione sulle derrate alimentari
 (RS 817.025.21)
@@ -25154,7 +25153,6 @@ del 2.12.1989, pag. 34)
 d’utilizzazione di talune sostanze ad
 azione ormonica, tireostatica e delle
 sostanze beta-agoniste nelle produzioni animali e che abroga le direttive 81/602/CEE, 88/146/CEE e
-88/299/CEE (GU L 125 del
 362
 
 10. Ordinanza del DFI del 26 giugno
@@ -25170,6 +25168,7 @@ Comunità
 
 Svizzera
 
+88/299/CEE (GU L 125 del
 23.5.1996, pag. 3)
 7. Direttiva 96/23/CE del Consiglio, del
 29 aprile 1996, concernente le misure di controllo su talune sostanze e
@@ -25605,8 +25604,6 @@ del 9 dic. 2004 (RU 2006 675).
 
 Agricoltura
 
-Testo originale
-
 Atto finale
 
 I plenipotenziari
@@ -25749,6 +25746,156 @@ ai prodotti vegetali, le Parti si impegnano a svolgere consultazioni tecniche.
 
 Agricoltura
 
+Atto finale della modifica del 23 dicembre 200890
+
+I plenipotenziari
+della Comunità europea
+da un lato
+e
+della Confederazione Svizzera
+dall’altro,
+riuniti a Parigi il 23 di dicembre duemilaotto per la firma dell’Accordo tra la Comunità europea e la Confederazione Svizzera recante modifica dell’Allegato 11
+dell’Accordo tra la Comunità europea e la Confederazione Svizzera sul commercio
+di prodotti agricoli hanno adottato la seguente dichiarazione della Svizzera che è
+acclusa al presente Atto finale:
+–
+
+Dichiarazione della Svizzera relativa all’importazione di carni che sono state
+oggetto dell’utilizzo di ormoni quali stimolatori delle prestazioni degli animali.
+
+Fatto a Parigi, addì 23 di dicembre duemilaotto
+
+Per la
+Confederazione Svizzera:
+
+Per la
+Comunità europea:
+
+Hans Wyss
+
+Paul Van Geldorp
+
+90
+
+376
+
+Introdotto dall'Acc. del 23 dic. 2008 tra la Confederazione Svizzera e la CE recante
+modifica dell’all. 11 dell’Acc. sul commercio di prodotti agricoli, applicato provvisoriamente dal 1° gen. 2009 e in vigore dal 1° dic. 2009 (RU 2009 4919, 2010 65).
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+0.916.026.81
+
+Dichiarazione della Svizzera
+relativa all’importazione di carni che sono state oggetto dell’utilizzo
+di ormoni quali stimolatori delle prestazioni degli animali
+La Svizzera dichiara che terrà in debito conto la decisione definitiva che sarà resa
+dall’Organizzazione mondiale del commercio (OMC) circa la possibilità di vietare
+l’importazione di carni prodotte utilizzando gli ormoni quali stimolatori delle prestazioni degli animali e che riesaminerà di conseguenza le proprie norme relative
+all’importazione di carni provenienti da paesi che non vietano l’utilizzo di ormoni
+quali stimolatori delle prestazioni degli animali, allineandosi se del caso alle norme
+comunitarie in materia.
+
+377
+
+0.916.026.81
+
+Agricoltura
+
+Atto finale della modifica del 14 maggio 200991
+
+I rappresentanti
+della Confederazione Svizzera
+da una parte,
+e
+della Comunità europea
+dall’altra
+riuniti a Bruxelles il quattordicesimo giorno di maggio dell’anno duemilanove per la
+firma dell’Accordo tra la Confederazione Svizzera e la Comunità europea recante
+modifica dell’Accordo tra la Confederazione Svizzera e la Comunità europea sul
+commercio di prodotti agricoli,
+hanno preso atto delle dichiarazioni elencate in appresso e accluse al presente Atto
+finale:
+1.
+
+Dichiarazione comune sull’aggiornamento degli allegati 7 e 8 dell’Accordo
+tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli;
+
+2.
+
+Dichiarazione della Comunità sui metodi di gestione da parte della Svizzera
+dei propri contingenti tariffari
+
+Per la
+Confederazione Svizzera:
+
+Per la
+Comunità europea:
+
+Jacques de Watteville
+
+Milena Vicenová
+
+91
+
+378
+
+Introdotto dall'Acc. del 14 mag. 2009 tra la Confederazione Svizzera e la CE recante
+modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal 1° giu. 2009
+(RU 2009 4925).
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+0.916.026.81
+
+Dichiarazione comune
+sull’aggiornamento degli allegati 7 e 8 dell’Accordo tra la
+Confederazione Svizzera e la Comunità europea sul commercio
+di prodotti agricoli
+Tenuto conto dell’evoluzione della legislazione delle Parti dalla preparazione e
+dall’adozione dell’Accordo tra la Confederazione Svizzera e la Comunità europea
+recante modifica dell’Accordo tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli, le Parti si impegnano, secondo le procedure
+previste dall’Accordo, a proseguire rapidamente con l’aggiornamento dell’allegato
+7, relativo al commercio dei prodotti vitivinicoli, e dell’allegato 8 concernente il
+riconoscimento reciproco e la protezione delle denominazioni nel settore delle
+bevande spiritose e delle bevande aromatizzate a base di vino; ciò per tener conto
+dell’evoluzione dell’acquis comunitario a seguito dell’adozione, da parte del Parlamento europeo e del Consiglio, del regolamento (CE) n. 479/2008 del 29 aprile 2008
+relativo all’organizzazione comune del mercato vitivinicolo (GU L 148, del 6.6.2008,
+pag. 1) e del regolamento (CE) n. 110/2008 del 15 gennaio 2008 relativo alla definizione, alla designazione, alla presentazione, all’’etichettatura e alla protezione delle
+indicazioni geografiche delle bevande spiritose (GU L 39 del 13.2.2008, pag. 16)
+
+379
+
+0.916.026.81
+
+Agricoltura
+
+Dichiarazione della Comunità
+sui metodi di gestione da parte della Svizzera dei propri contingenti
+tariffari
+L’Accordo tra la Confederazione Svizzera e la Comunità europea sul commercio di
+prodotti agricoli (in appresso denominato «l’Accordo»), entrato in vigore il
+1° giugno 2002, apre, tra l’altro, contingenti tariffari per facilitare gli scambi commerciali di prodotti agricoli tra le Parti. Nella «dichiarazione comune relativa alle
+modalità di gestione da parte della Svizzera dei propri contingenti nel settore delle
+carni», allegata all’Accordo, le Parti dichiaravano che intendevano riesaminare
+congiuntamente il metodo di gestione da parte della Svizzera dei propri contingenti
+nel settore delle carni, al fine di definire un metodo di gestione che frapponesse
+minori ostacoli al commercio. Dal 2002 tale riesame non ha tuttavia avuto luogo.
+La questione del metodo di gestione tramite gara d’appalto utilizzato dalla Svizzera
+è stata regolarmente sollevata nei comitati misti sull’agricoltura previsti dall’Accordo. In tale contesto la Comunità si è lamentata a più riprese del fatto che il ricorso a
+gare d’appalto comporta una riduzione della preferenza tariffaria bilaterale accordata, traducendosi in un ostacolo agli scambi.
+La Comunità si compiace dell’apertura di negoziati bilaterali in vista della totale
+liberalizzazione degli scambi bilaterali nel settore agroalimentare che, a termine,
+risolverà la questione. Tuttavia, tenuto conto della prevedibile durata di tali negoziati
+e della relativa attuazione, la Comunità chiede che nel frattempo i metodi di gestione
+dei contingenti tariffari della Svizzera possano essere adattati in modo da limitare gli
+ostacoli agli scambi.
+
+380
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+0.916.026.81
 Appendice A
 
 Vegetali, prodotti vegetali e altri oggetti per i quali le Parti
@@ -25766,7 +25913,7 @@ Vegetali destinati all’impianto, escluse le sementi
 
 Beta vulgaris L.
 Humulus lupulus L.
-Prunus L.90
+Prunus L.92
 1.2
 
 Parti di vegetali diverse dai frutti e dalle sementi, contenenti polline
@@ -25794,15 +25941,15 @@ Vegetali, esclusi frutti e sementi
 
 Vitis L.
 
-90
-
-376
+92
 
 Fatte salve le disposizioni speciali progettate per la lotta contro il virus della Sharka.
 
-Commercio di prodotti agricoli. Acc. con la CE
+381
 
 0.916.026.81
+
+Agricoltura
 
 2
 
@@ -25860,11 +26007,11 @@ Araceae
 Marantaceae
 Musaceae
 
-377
+382
+
+Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
-
-Agricoltura
 
 Persea Mill.
 Strelitziaceae
@@ -25921,11 +26068,11 @@ Murraya Koenig ex L.
 Palmae
 Poncirus Raf.
 
-378
-
-Commercio di prodotti agricoli. Acc. con la CE
+383
 
 0.916.026.81
+
+Agricoltura
 
 4
 
@@ -25988,11 +26135,11 @@ Annona L.
 Cydonia Mill.
 Diospyros L.
 Malus Mill.
-379
+384
+
+Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
-
-Agricoltura
 
 Mangifera L.
 Passiflora L.
@@ -26051,9 +26198,9 @@ Legno grezzo, anche scortecciato, privato dell’alburno o squadrato:
 conservazione
 – di Quercus L.
 
-380
+385
 
-Commercio di prodotti agricoli. Acc. con la CE
+0.916.026.81
 
 Codice NC
 
@@ -26072,7 +26219,7 @@ ex 4415 10
 ex 4415 20
 ex 4416 00
 
-0.916.026.81
+Agricoltura
 
 Designazione delle merci
 
@@ -26124,12 +26271,11 @@ in parte delle materie di cui alla lettera a), oppure costituito in tutto o in p
 di torba o di qualsiasi altro materiale inorganico solido destinato a mantenere
 in vita i vegetali.
 
-381
+386
+
+Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
-
-Agricoltura
-
 Appendice B
 
 Legislazioni
@@ -26194,11 +26340,11 @@ Decisione 93/359/CEE della Commissione, del 28 maggio 1993, che autorizza gli St
 del Consiglio per quanto riguarda il legname di Thuja L. originario degli
 Stati Uniti d’America
 
-382
-
-Commercio di prodotti agricoli. Acc. con la CE
+387
 
 0.916.026.81
+
+Agricoltura
 
 –
 
@@ -26260,11 +26406,12 @@ modificata da ultimo dalla decisione 96/724/CE della Commissione del
 
 Direttiva 93/85/CEE del Consiglio, del 4 ottobre 1993, concernente la lotta
 contro il marciume anulare della patata
-383
+
+388
+
+Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
-
-Agricoltura
 
 –
 
@@ -26310,11 +26457,12 @@ destinate alla piantagione, tranne le sementi, originarie dell’Argentina
 Direttiva 98/22/CE della Commissione, del 15 aprile 1998, che fissa le condizioni minime per l’esecuzione di controlli fitosanitari nella Comunità,
 presso posti d’ispezione diversi da quelli del luogo di destinazione, per vegetali, prodotti vegetali ed altre voci in provenienza da paesi terzi
 
-384
-
-Commercio di prodotti agricoli. Acc. con la CE
+389
 
 0.916.026.81
+
+Agricoltura
+
 Appendice C
 
 Organismi ufficiali incaricati di rilasciare il passaporto fitosanitario
@@ -26359,9 +26507,12 @@ FIN - 00501 Helsinki
 Tél.: +358-0-134-211
 Fax: +358-0-13421499
 
-385
+390
+
+Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
+
 Ministère de l’Agriculture, de la Pêche et de l’Alimentation
 Direction générale de l’Alimentation
 Sous-direction de la Protection des végétaux
@@ -26404,14 +26555,9 @@ L - 1019 Luxembourg
 Tél.: +352-457172-218
 Fax: +352-457172-340
 
-386
-
-Agricoltura
-
-Commercio di prodotti agricoli. Acc. con la CE
+391
 
 0.916.026.81
-
 Department of Agriculture, Food and Forestry
 Plant Protection Service
 Agriculture House (7 West), Kildare street
@@ -26426,12 +26572,13 @@ UK - York YO1 2PX
 Tél.: +44-1904-455161
 Fax: +44-1904-455163
 
-387
-
-0.916.026.81
+392
 
 Agricoltura
 
+Commercio di prodotti agricoli. Acc. con la CE
+
+0.916.026.81
 Appendice D
 
 Zone di cui all’articolo 4 e relative esigenze particolari
@@ -26494,11 +26641,11 @@ alcuni allegati della direttiva 77/93/CEE del Consiglio concernenti le misure
 di protezione contro l’introduzione nella Comunità di organismi nocivi ai
 vegetali o ai prodotti vegetali e contro la loro diffusione nella Comunità
 
-388
-
-Commercio di prodotti agricoli. Acc. con la CE
+393
 
 0.916.026.81
+
+Agricoltura
 
 –
 
@@ -26553,11 +26700,11 @@ relative alla definizione, designazione e presentazione delle bevande spiritose 
 bevande aromatizzate a base di vino.
 Non appena la Svizzera avrà adottato disposizioni legislative giudicate da entrambe
 le Parti equivalenti alla normativa comunitaria, la Comunità europea e la Svizzera
-389
+394
+
+Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
-
-Agricoltura
 
 avvieranno le procedure relative all’inserimento nell’accordo agricolo di un allegato
 concernente il reciproco riconoscimento delle rispettive legislazioni in materia di
@@ -26595,11 +26742,11 @@ La Comunità europea e la Confederazione Svizzera dichiarano che intendono avvia
 l’aggiornamento del protocollo n. 2 dell’accordo di libero scambio del 1972 e la
 partecipazione svizzera a determinati programmi comunitari per la formazione, la
 
-390
-
-Commercio di prodotti agricoli. Acc. con la CE
+395
 
 0.916.026.81
+
+Agricoltura
 
 gioventù, i media, le statistiche e l’ambiente. I negoziati dovranno essere preparati
 rapidamente una volta conclusi i negoziati bilaterali attualmente in corso.
@@ -26631,11 +26778,11 @@ ingannevoli che inducano in errore il consumatore riguardo alla natura dei prodo
 al metodo di allevamento e alla denominazione del pollame immesso sul mercato
 svizzero.
 
-391
+396
+
+Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
-
-Agricoltura
 
 Dichiarazione relativa alla partecipazione della Svizzera ai comitati
 Il Consiglio accetta che i rappresentanti della Svizzera partecipino in veste di osservatori, per i punti che li riguardano, alle riunioni dei seguenti comitati e gruppi di
@@ -26662,10 +26809,16 @@ I rappresentanti della Svizzera non presenziano alle votazioni dei comitati.
 Per quanto riguarda gli altri comitati che si occupano dei settori contemplati dei
 presenti Accordi, per i quali la Svizzera ha ripreso l’«acquis comunitario» o lo
 applica per equivalenza, la Commissione consulterà gli esperti della Svizzera in
-conformità dell’articolo 100 dell’Accordo SEE91.
+conformità dell’articolo 100 dell’Accordo SEE93.
 
-91
-
-392
+93
 
 FF 1992 IV 481
+
+397
+
+0.916.026.81
+
+398
+
+Agricoltura
