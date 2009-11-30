@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordonnance du 30 octobre 2002 sur l'extension des mesures d'entraide des interprofessions et des organisations de producteurs (Ordonnance sur les interprofessions et les organisations de producteurs, OIOP)"
 short: "OIOP"
 lang: "fr"
-version: "2009-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20090315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20090315-fr-pdf-a.pdf"
+version: "2009-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20091201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20091201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,7 @@ sur l’extension des mesures d’entraide
 des interprofessions et des organisations de producteurs
 (Ordonnance sur les interprofessions
 et les organisations de producteurs, OIOP)
-du 30 octobre 2002 (Etat le 15
-
-mars 2009)
+du 30 octobre 2002 (Etat le 1er décembre 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 9 et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -591,8 +589,7 @@ l’administration, dans le rapport annuel visé à l’art. 13.
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 23 nov. 2005 (RO 2005 5581). Mise à jour
 selon le ch. I de l'O du 12 sept. 2007 (RO 2007 4665), le ch. II de l'O du 14 nov. 2007
-(RO 2007 6465) et le ch. I de l'O du 25 fév. 2009, en vigueur depuis le 15 mars 2009
-(RO 2009 883).
+(RO 2007 6465), le ch. I des O du 25 fév. 2009 (RO 2009 883) et du 18 nov. 2009, en vigueur depuis le 1er déc. 2009 (RO 2009 5883).
 
 9
 
@@ -738,8 +735,8 @@ L’obligation des non-membres de payer des contributions s’applique jusqu’a
 
 D. Interprofession Emmentaler Switzerland
 1. Montant des contributions
-1.1. Les fabricants non-membres (fromagers) doivent verser à l’Emmentaler Switzerland (ES), en tant qu’interprofession au sens de l’art. 2, al. 1, une contribution de
-17 centimes/kg d’Emmentaler fabriqué.
+1.1. Les fabricants non-membres (fromagers) doivent verser à l’Emmentaler
+Switzerland (ES), en tant qu’interprofession au sens de l’art. 2, al. 1, une contribution de 55 centimes/kg d’Emmentaler fabriqué.
 1.2. Lorsque la contribution est calculée sur la base de la quantité de lait transformée en Emmentaler, le facteur de conversion entre le poids mûr et le lait utilisé doit
 être de 8,15.
 2. Utilisation des contributions
@@ -864,7 +861,7 @@ L’obligation des non-membres de payer des contributions s’applique jusqu’a
 
 Agriculture
 
-F. ...
+F. …
 G. Organisation de producteurs Producteurs suisses de bétail bovin
 PSBB
 1. Montant des contributions
