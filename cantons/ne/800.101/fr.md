@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.101"
 title: "Loi portant constitution d’un établissement de droit public pour le maintien à domicile (NOMAD – Neuchâtel organise le maintien à domicile)"
 lang: "fr"
-version: "2006-10-30"
-source: "https://www.lexfind.ch/tolv/63029/fr"
+version: "2009-12-01"
+source: "https://www.lexfind.ch/tolv/63032/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11987"
 format: "pdf"
 ---
@@ -18,6 +18,10 @@ Loi
 portant constitution d’un établissement de droit public
 pour le maintien à domicile
 (NOMAD – Neuchâtel organise le maintien à domicile)
+
+Etat au
+er
+1 décembre 2009
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 5, alinéa 1, lettre e, de la Constitution de la République et Canton de
@@ -64,7 +68,10 @@ domicile à des conditions sociales et économiques adéquates.
 Garantie de l'Etat
 
 Art. 4 L'Etat peut garantir les engagements financiers de NOMAD.
-FO 2006 No 69
+
+o
+
+FO 2006 N 69
 1)
 RSN 101
 2)
@@ -122,22 +129,36 @@ Art. 11 Les autorités supérieures de NOMAD sont:
 
 2. Grand Conseil
 
-Art. 12 1Le Grand Conseil adopte le budget et les comptes de NOMAD par le
-budget et les comptes de l'Etat.
+Art. 124)
 
 a) le Grand Conseil;
 b) le Conseil d'Etat.
+1
 
+Le Grand Conseil:
+
+a) adopte le budget et les comptes de NOMAD par le budget et les comptes
+de l'Etat;
+b) approuve les options stratégiques s'inscrivant dans le cadre de la
+planification sanitaire prises par NOMAD.
 2
 
-Il est informé de la politique de maintien à domicile suivie par NOMAD dans le
-cadre des mandats de prestations qui lui ont été assignés ainsi que de la
-réalisation de ses objectifs par un rapport quadriennal établi par le Conseil
-d'Etat, conformément à l'article 83, alinéa 3, LS.
+Il est informé de la réalisation des objectifs de NOMAD par un rapport
+quadriennal établi par le Conseil d'Etat, conformément à l'article 83, alinéa 3,
+LS.
 3
 
 Il garantit si nécessaire les engagements de NOMAD.
 
+3)
+4)
+
+2
+
+RSN 150.10
+Teneur selon L du 29 septembre 2009 (FO 2009 N° 41)
+
+800.101
 3. Conseil d'Etat
 
 Art. 13
@@ -147,13 +168,6 @@ Art. 13
 Le Conseil d'Etat:
 
 a) exerce la haute surveillance sur NOMAD;
-3)
-
-2
-
-RSN 150.10
-
-800.101
 b) nomme les membres du Conseil d'administration de NOMAD;
 c) définit les champs d'activité couverts par NOMAD;
 d) veille à ce que les prestations de NOMAD soient livrées de manière égale
@@ -221,7 +235,9 @@ Le Conseil d'administration est le pouvoir supérieur de NOMAD.
 2
 
 Il en assume la surveillance et répond de sa bonne gestion.
+3
 
+800.101
 3
 
 Le Conseil d'administration a tous les pouvoirs que la loi ne réserve pas
@@ -229,9 +245,7 @@ expressément à une autorité supérieure ou à un autre organe de NOMAD.
 4
 
 Il édicte les règlements relatifs à l'organisation et à la gestion de NOMAD.
-3
 
-800.101
 2. Compétences
 stratégiques
 
@@ -289,9 +303,12 @@ deux membres du Conseil d'administration ou du directeur ou de la directrice
 général-e.
 Quorum
 
+4
+
 Art. 25 Le Conseil d'administration délibère valablement en présence de trois
 de ses membres au moins.
 
+800.101
 Décisions
 
 Art. 26 1Les décisions du Conseil d'administration sont prises à la majorité
@@ -300,9 +317,6 @@ simple des membres présents.
 
 En cas d'égalité de voix, celle du ou de la président-e est prépondérante.
 
-4
-
-800.101
 Procès-verbaux
 
 Art. 27 Le Conseil d'administration tient un procès-verbal de ses délibérations
@@ -361,14 +375,14 @@ Constitution
 Art. 33 1La direction générale peut constituer une ou plusieurs commissions
 permanentes ayant un rôle consultatif pour l'assister dans l'accomplissement
 de ses missions et celles des unités fonctionnelles.
+5
+
+800.101
 2
 
 Le fonctionnement et les missions de ces commissions permanentes font
 l'objet d'un règlement élaboré par la direction générale.
 
-5
-
-800.101
 CHAPITRE 5
 Groupe d'appui
 Statut
@@ -444,15 +458,14 @@ droit des sociétés.
 
 Il doit être indépendant de NOMAD et de l'Etat.
 
+6
+
+800.101
 Missions
 
 Art. 43 L'organe de révision doit:
 a) vérifier si la comptabilité, les comptes annuels et les opérations de gestion
 sont conformes à la loi;
-
-6
-
-800.101
 b) établir à l'intention du Conseil d'Etat un rapport sur les résultats de la
 révision;
 c) recommander au Conseil d'Etat l'approbation des comptes annuels avec ou
@@ -461,6 +474,7 @@ d) attester dans son rapport annuel qu'il remplit les exigences de qualification
 et d'indépendance;
 e) établir à l'intention du Conseil d'administration un rapport dans lequel il
 commente l'exécution et le résultat de sa vérification.
+
 Missions
 complémentaires
 
@@ -514,13 +528,14 @@ Art. 50 Les principes généraux suivants doivent prévaloir dans le cadre des
 négociations, à savoir:
 a) le personnel des institutions est repris par NOMAD sur la base de la
 convention collective de travail CCT Santé 21 de droit public;
+
+7
+
+800.101
 b) le personnel des institutions repris doit être affilié à une caisse de pensions;
 le transfert est défini et géré par l'Etat;
 c) seuls les biens mobiliers et immobiliers afférents au secteur maintien à
 domicile des institutions sont vendus en toute propriété à NOMAD;
-7
-
-800.101
 d) les valeurs des biens vendus à NOMAD ne doivent pas excéder leur valeur
 au bilan reconnue par le département compétent au 31 décembre 2006;
 e) les institutions gardent la propriété de l'ensemble de leur patrimoine non
@@ -550,7 +565,6 @@ aboutissement des institutions, celles-ci conservent leur statut et leur mode de
 négociations
 
 actuels jusqu'au 31 décembre 2007.
-
 2
 
 Un accord de partenariat ou de collaboration, au sens de l'article 20, lettre c,
@@ -592,19 +606,21 @@ Promulgation et
 entrée en vigueur
 
 Art. 58
+2
 
 1
 
 Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
 
-2
-
 Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
+8
+
+800.101
 Loi promulguée par le Conseil d’Etat le 30 octobre 2006.
 L’entrée en vigueur est immédiate.
 
-8
+9
 
 800.101
 Annexe
@@ -613,26 +629,24 @@ Loi portant constitution d'un établissement de droit public
 pour le maintien à domicile
 (NOMAD – Neuchâtel organise le maintien à domicile)
 Modification du droit en vigueur (art. 56)
-1. Loi de santé (LS), du 6 février 19954)
-Art. 9, al. 2, let. h (nouvelle)5)
-Art. 16, al. 36)
-Art. 53, al. 2, let. a7)
-Art. 778)
-Art. 78, let. b9)
-Art. 83, al. 310)
-Titre précédant l'art. 8711)
-Art. 87, al. 2 et 312)
-Art. 8813)
-Titre précédant l'art. 90a14)
-Art. 90a15)
-2. Loi sur l'aide aux institutions de santé (LAIS), du 25 mars 199616)
-Article premier17)
+1. Loi de santé (LS), du 6 février 19955)
+Art. 9, al. 2, let. h (nouvelle)6)
+Art. 16, al. 37)
+Art. 53, al. 2, let. a8)
+Art. 779)
+Art. 78, let. b10)
+Art. 83, al. 311)
+Titre précédant l'art. 8712)
+Art. 87, al. 2 et 313)
+Art. 8814)
+Titre précédant l'art. 90a15)
+Art. 90a16)
+2. Loi sur l'aide aux institutions de santé (LAIS), du 25 mars 199617)
+Article premier18)
 
-4)
+5)
 
 RSN 800.1
-Texte inséré dans ladite L
-6)
 Texte inséré dans ladite L
 7)
 Texte inséré dans ladite L
@@ -647,15 +661,17 @@ Texte inséré dans ladite L
 12)
 Texte inséré dans ladite L
 13)
-Abrogé
-14)
 Texte inséré dans ladite L
+14)
+Abrogé
 15)
 Texte inséré dans ladite L
 16)
-RSN 802.10
-17)
 Texte inséré dans ladite L
-5)
+17)
+RSN 802.10
+18)
+Texte inséré dans ladite L
+6)
 
-9
+10
