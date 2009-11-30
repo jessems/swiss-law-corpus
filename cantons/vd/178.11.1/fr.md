@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "178.11.1"
 title: "RÈGLEMENT d'application de la loi du 29 juin 2004 sur le notariat"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/98885/fr"
+version: "2009-12-01"
+source: "https://www.lexfind.ch/tolv/98888/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19355"
 format: "pdf"
 ---
 
-Adopté le 16.12.2004, entrée en vigueur le 01.01.2005 - Etat au 01.07.2008 (en vigueur)
+Adopté le 16.12.2004, entrée en vigueur le 01.01.2005 - Etat au 01.12.2009 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi du 29 juin 2004 sur le notariat
@@ -655,7 +655,7 @@ TITRE X
 DISPOSITIONS TRANSITOIRES ET FINALES
 
 Art. 51
-Dispositions transitoires 2
+Dispositions transitoires 2, 3
 1
 Les notaires qui sont au bénéfice d'une autorisation d'avoir un bureau de consultation au sens de l'article 33 de la loi du 10
 décembre 1956 sur le notariat Apeuvent en poursuivre l'usage et en demander la transformation en étude secondaire aux
@@ -674,9 +674,8 @@ Le candidat au stage peut se prévaloir d'une activité juridique agréée au se
 partiellement avant l'entrée en vigueur du présent règlement.
 5
 
-La modification de l'article 6 du 21 mai 2008 est applicable aux candidats à l'entrée en stage dès le 1er janvier 2011. Le
-candidat titulaire d'une maîtrise en droit suisse ou d'une licence en droit suisse délivrée avant la modifaction de
-l'article 6 du 21 mai 2008 doit démontrer qu'il satisfait aux exigences posées par cet article.
+La modification de l'article 6 du 21 mai 2008 n'est pas applicable aux personnes qui ont obtenu leur maîtrise en droit avant
+le 1er juillet 2010 et qui ont commencé leur stage de notaire avant le 1er juillet 2013.
 6
 
 Les notaires disposent d'un délai d'un an pour se conformer à l'article 29. Pendant ce délai, ils peuvent utiliser le papier
@@ -854,7 +853,7 @@ Tableau des modifications ( RLNo )
 178.11.1
 
 en vigueur
-Etat au 01.07.2008
+Etat au 01.12.2009
 
 Règlement d'application de la loi du 29 juin 2004 sur le
 notariat (RLNo)
@@ -926,7 +925,11 @@ Alinéa(s)
 2
 5
 
+178.11.1-03
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
@@ -935,10 +938,31 @@ Introduction
 Modification
 Modification
 
+(RA/FAO 01.12.2009)
+
 historique
 historique
 historique
 historique
+historique
+
+ev le 01.12.2009
+
+(RA/FAO 01.12.2009)
+
+bloc le 25.11.2009
+Actes liés
+Art.
+51
+
+Alinéa(s)
+5
+
+En vigueur le
+
+Etat
+Modification
+
 historique
 
 178.11.1
@@ -952,49 +976,49 @@ lien vers acte en vigueur
 Règlement d'application de la loi du 29 juin 2004 sur le notariat (RLNo)
 du 16.12.2004
 Préambule
-Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
+Comm. A : Loi du 29.06.2004 sur le notariat (RSV 178.11)
 
 Art. 1
 
 lien vers article
 
-Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
+Comm. A : Loi du 29.06.2004 sur le notariat (RSV 178.11)
 
 Art. 3
 
 lien vers article
 
-Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
+Comm. A : Loi du 29.06.2004 sur le notariat (RSV 178.11)
 
 Art. 4
 
 lien vers article
 
-Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
+Comm. A : Loi du 29.06.2004 sur le notariat (RSV 178.11)
 
 Art. 5
 
 lien vers article
 
-Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
+Comm. A : Loi du 29.06.2004 sur le notariat (RSV 178.11)
 
 Art. 10
 
 lien vers article
 
-Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
+Comm. A : Loi du 29.06.2004 sur le notariat (RSV 178.11)
 
 Art. 14
 
 lien vers article
 
-Comm. A : Arrêté du 19.10.1977 sur les commissions ( RSV 172.115.5)
+Comm. A : Arrêté du 19.10.1977 sur les commissions (RSV 172.115.5)
 
 Art. 16
 
 lien vers article
 
-Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
+Comm. A : Loi du 29.06.2004 sur le notariat (RSV 178.11)
 
 Art. 17
 
@@ -1007,50 +1031,50 @@ Art. 19
 
 lien vers article
 
-Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
+Comm. A : Loi du 29.06.2004 sur le notariat (RSV 178.11)
 
 Art. 21
 
 lien vers article
 
-Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
+Comm. A : Loi du 29.06.2004 sur le notariat (RSV 178.11)
 
 Art. 29a
 
 lien vers article
 
-Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
+Comm. A : Loi du 29.06.2004 sur le notariat (RSV 178.11)
 
 Art. 32
 
 lien vers article
 
-Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
+Comm. A : Loi du 29.06.2004 sur le notariat (RSV 178.11)
 
 Art. 34
 
 lien vers article
 
-Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
+Comm. A : Loi du 29.06.2004 sur le notariat (RSV 178.11)
 
 Art. 38
 
 lien vers article
 
-Comm. A : Arrêté du 19.10.1977 sur les commissions ( RSV 172.115.5)
+Comm. A : Arrêté du 19.10.1977 sur les commissions (RSV 172.115.5)
 
 Art. 44
 
 lien vers article
 
-Comm. A : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
+Comm. A : Loi du 29.06.2004 sur le notariat (RSV 178.11)
 
 Art. 49
 
 lien vers article
 
 Comm. A : Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la
-poursuite pour dettes et la faillite ( RSV 280.05)
+poursuite pour dettes et la faillite (RSV 280.05)
 
 Art. 51
 
@@ -1059,6 +1083,5 @@ lien vers article
 Comm. A : Cet article dispose "Le notaire qui désire donner des consultations dans une localité autre que
 celle de son étude, sans y avoir de bureau ni d'employé permanents, en demande l'autorisation
 au département"
-Comm. B : Loi du 29.06.2004 sur le notariat ( RSV 178.11)
-Comm. C : Règlement du 28.12.1979 d'application de la loi du 10.12.1956 sur le notariat ( RSV
-178.11.1.0)
+Comm. B : Loi du 29.06.2004 sur le notariat (RSV 178.11)
+Comm. C : Règlement du 28.12.1979 d'application de la loi du 10.12.1956 sur le notariat ( RSV 178.11.1.0)
