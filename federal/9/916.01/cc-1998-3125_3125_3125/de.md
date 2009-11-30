@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2009-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20091101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20091101-de-pdf-a.pdf"
+version: "2009-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20091201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20091201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 1. November 2009)
+vom 7. Dezember 1998 (Stand am 1. Dezember 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -1087,8 +1087,8 @@ V vom 8. Nov. 2006 (AS 2006 4845), Ziff. II Abs. 1 der V vom 16. Mai 2007
 (AS 2007 2327), Ziff. III Abs. 1 der V vom 14. Nov. 2007 (AS 2007 6225), Ziff. IV
 Abs. 1 der V vom 25. Juni 2008 (AS 2008 3559), Ziff. I der V vom 6. Mai 2009
 (AS 2009 2585), Ziff. I der V des EVD vom 18. Juni 2009 (AS 2009 3141), vom
-21. Okt. 2009 (AS 2009 5269) sowie Ziff. I der V des BLW vom 26. Okt. 2009, in Kraft
-seit 1. Nov. 2009 (AS 2009 5369).
+21. Okt. 2009 (AS 2009 5269) sowie Ziff. I der V des BLW vom 20. Nov. 2009, in Kraft
+seit 1. Dez. 2009 (AS 2009 6355).
 
 17
 
@@ -2394,9 +2394,9 @@ Tarif-Nr. Zollansatz
 0.15
 0.95
 28.35
-16.00
+15.00 *
 20.00
-7.00 *
+7.00
 
 Tarif-Nr. Zollansatz
 [1]
@@ -2455,23 +2455,23 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 5.00
-16.00
-16.00
+15.00 *
+15.00 *
 15.00
-9.00
-18.00
+8.00 *
+16.00 *
 0.70
 43.00
-19.00
+16.00 *
 0.95
 3.35
 0.40
 0.95
 8.00
 17.00
-0.50
+0.45 *
 18.00
-21.00
+20.00 *
 
 Tarif-Nr. Zollansatz
 [1]
@@ -2513,7 +2513,7 @@ Tarif-Nr. Zollansatz
 1103.1111
 
 0.00
-19.00
+16.00 *
 1.25
 0.90
 8.00
@@ -2530,22 +2530,22 @@ Tarif-Nr. Zollansatz
 2.00
 5.00
 0.00
-1.60
-1.60
+1.50 *
+1.50 *
 1.50
-0.55
-2.70
+0.50 *
+2.40 *
 45.90
 0.85
-1.90
+1.60 *
 0.00
-4.00 *
+4.00
 0.95
 0.00
 0.25
 1.70
-21.00
-21.00
+20.00 *
+18.00 *
 4.85
 
 Tarif-Nr. Zollansatz
@@ -2588,7 +2588,7 @@ Tarif-Nr. Zollansatz
 1103.1112
 
 5.00
-19.00
+16.00 *
 9.00
 0.35
 0.80
@@ -2608,10 +2608,10 @@ Tarif-Nr. Zollansatz
 40.00
 55.00
 51.50
-4.15
+3.70 *
 42.00
 4.00
-4.75
+4.00 *
 0.95
 3.35
 0.95
@@ -2619,9 +2619,9 @@ Tarif-Nr. Zollansatz
 0.00
 57.00
 0.95
-18.00
+17.00 *
 20.00
-21.00
+20.00 *
 
 916.01
 
@@ -2697,7 +2697,7 @@ Tarif-Nr. Zollansatz
 10.35
 10.35
 10.35
-19.85 *
+19.85
 10.35
 12.00
 3.00
@@ -2804,18 +2804,18 @@ Tarif-Nr. Zollansatz
 1502.0011
 1504.1091
 
+20.00 *
 21.00
-21.00
-8.00 *
-21.00
-23.00
-21.00
-27.00
-24.00
+8.00
+20.00 *
+22.00 *
+20.00 *
+26.00 *
+21.00 *
 2.00
-26.00
-85.40 *
-6.00 *
+25.00 *
+85.40
+6.00
 20.00
 0.00
 0.00
@@ -2930,8 +2930,8 @@ Tarif-Nr. Zollansatz
 10.35
 37.00
 10.35
-71.45 *
-6.00 *
+71.45
+6.00
 10.00
 11.00
 4.00
@@ -3038,17 +3038,17 @@ Tarif-Nr. Zollansatz
 1502.0019
 1504.3010
 
-24.00
+21.00 *
 17.00
-23.00
+22.00 *
 21.00
 20.00
-26.00
+24.00 *
 20.00
-20.00
-26.00
-64.50 *
-6.00 *
+19.00 *
+24.00 *
+64.50
+6.00
 12.00
 0.00
 0.00
@@ -3148,7 +3148,7 @@ Tarif-Nr. Zollansatz
 3.00
 0.00
 0.00
-10.00
+7.00 *
 0.00
 2.00
 3.00
@@ -3204,14 +3204,14 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 10.00
-10.00
-10.00
+7.00 *
+7.00 *
 13.00
 1.00
 3.00
 2.00
 8.00
-165.45
+165.50 *
 13.00
 0.00
 
@@ -3260,14 +3260,14 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 17.00
-10.00
+7.00 *
 0.00
-2.00
+0.00 *
 0.00
 0.00
 4.00
 4.00
-10.55 *
+11.80 *
 19.00
 
 [1] Neu festgelegte Zollansätze sind mit einem «*» gekennzeichnet
@@ -3319,14 +3319,14 @@ Tarif-Nr. Zollansatz
 3.00
 0.00
 19.00
-14.00
-13.00 *
+11.00 *
+13.00
 0.00
 0.00
 9.00
 0.00
-10.55 *
-10.55 *
+11.80 *
+11.80 *
 0.00
 
 916.01
@@ -5781,9 +5781,10 @@ Ziff. II Abs. 1 der V vom 16. Mai 2007 (AS 2007 2327), Ziff. I der V des BLW vom
 14. Juni 2007 (AS 2007 2949), 23. Aug. 2007 (AS 2007 4131), Ziff. III 2 der V vom
 27. Juni 2007 (AS 2007 3417), Ziff. I der V des EVD vom 17. Okt. 2007 (AS 2007 4971),
 Ziff. III Abs. 1 der V vom 14. Nov. 2007 (AS 2007 6225), Ziff. IV Abs. 1 der V vom
-25. Juni 2008 (AS 2008 3559), Ziff. I der V vom 12. Nov. 2008 (AS 2008 5269), Ziff. I
-der V vom 1. Mai 2009 (AS 2009 1767) und Ziff. I der V des EVD vom 28. Mai 2009,
-in Kraft seit 2. Juni 2009 (AS 2009 2583).
+25. Juni 2008 (AS 2008 3559), Ziff. I der V vom 1. Mai 2009 (AS 2009 1767), Ziff. I der
+V des EVD vom 28. Mai 2009 (AS 2009 2583) und Ziff. II Abs. 1 der V vom 18. Nov.
+2009, in Kraft seit 1. Dez. 2009
+(AS 2009 5871).
 
 49
 
@@ -6464,14 +6465,15 @@ Erzeugnis
 
 Tarifnummer(n)
 
+Umfang des
+Zollkontingentes
+(Tonnen)
+
 [1]
 
 ex
 ex
 
-Umfang des
-Zollkontingentes
-(Tonnen)
 [1]
 
 4010
@@ -6522,22 +6524,25 @@ Zollkontingentes
 
 09
 09.1
-09.2
+09.1.1
 
 Vogeleier in der Schale, davon
 0407. 0010
 Konsumeier
 0407. 0010
-Verarbeitungseier für die Nahrungs0407. 0010
-mittelindustrie
-Verarbeitungseier für die Nahrungs0407. 0010
-mittelindustrie für 200871
+Vorübergehende Erhöhung
+0407. 0010
+des Zollkontingentes für 200971
+0407. 0010
+Verarbeitungseier für die Nahrungsmittelindustrie
+Vorübergehende Erhöhung
+0407. 0010
+des Zollkontingentes für 200972
 Es dürfen ausschliesslich Eier importiert
 werden, die von Haushühnern stammen,
 die nach den Anforderungen gemäss
-Anhang 1 Tabelle 9 der Tierschutzverordnung vom 23. April 200872 gehalten
-werden.
 
+09.2
 09.2.1
 
 71
@@ -6545,13 +6550,14 @@ werden.
 
 56
 
-Gültig ab 1. Dezember 2008.
-SR 455.1
+gültig ab 1. Dez. 2009
+gültig ab 1. Dez. 2009
 
 33 735
 16 428
+1 000
 17 307
-2 000
+1 000
 
 916.01
 
@@ -6562,11 +6568,11 @@ Zollkontingentes
 
 Erzeugnis
 
-Tarif- Umfang des Nummer des
-num- Zollkontin- Zollkontingentes
-mer(n) gentes
-(Tonnen
-brutto)
+Tarifnummer(n)
+
+Umfang des
+Zollkontingentes
+(Tonnen brutto)
 
 [1]
 
@@ -6574,6 +6580,10 @@ brutto)
 
 [1]
 
+[1]
+
+Anhang 1 Tabelle 9 der Tierschutzverordnung vom 23. April 200873 gehalten
+werden.
 10
 
 Eiprodukte getrocknet
@@ -6581,8 +6591,6 @@ Eiprodukte getrocknet
 0408. 1110
 9110
 3502. 1110
-
-[1]
 
 977
 
@@ -6651,32 +6659,24 @@ Kartoffeln, inklusive Saatkartoffeln
 
 14.1
 14.1.1
-14.1.2
 
 73
 74
 
 Vorübergehende Erhöhung des
-Zollkontingentes für 200973
-Vorübergehende Erhöhung des
 Zollkontingentes für 200974
-
-[1]
 
 0701. 1010
 9010
 0701. 9010
 
+[1]
+
 18 250
-
-0701. 9010
-
-4 200
-
 9 000
 
+SR 455.1
 gültig ab 3. Februar 2009
-gültig ab 7. Mai 2009
 
 57
 
@@ -6699,11 +6699,17 @@ Zollkontingentes
 
 [1]
 
-14.1.3
+14.1.2
 
 Vorübergehende Erhöhung des
 Zollkontingentes für 200975
+Vorübergehende Erhöhung des
+Zollkontingentes für 200976
 Kartoffelprodukte
+
+0701. 9010
+
+4 200
 
 0701. 9010
 
@@ -6730,6 +6736,7 @@ Kartoffelprodukte
 
 4 000
 
+14.1.3
 14.2
 
 [1]
@@ -6747,7 +6754,9 @@ Erzeugnis
 Gemüse
 
 75
+76
 
+gültig ab 7. Mai 2009
 gültig ab 2. Juni 2009
 
 58
@@ -6776,10 +6785,6 @@ Zollkontingentes
 1021
 1030
 1031
-1040
-1041
-1050
-1051
 
 166 076
 [2]
@@ -6803,6 +6808,10 @@ Zollkontingentes
 
 [1]
 
+1040
+1041
+1050
+1051
 1060
 1061
 1070
@@ -6853,10 +6862,6 @@ Zollkontingentes
 1940
 1941
 1950
-1951
-1990
-1991
-2110
 
 59
 
@@ -6879,6 +6884,10 @@ Zollkontingentes
 
 [1]
 
+1951
+1990
+1991
+2110
 2111
 2910
 2911
@@ -6930,10 +6939,6 @@ ex
 2010
 2021
 2028
-2031
-2038
-2041
-2048
 
 60
 
@@ -6956,6 +6961,10 @@ Zollkontingentes
 
 [1]
 
+2031
+2038
+2041
+2048
 2091
 2098
 9080
@@ -7118,6 +7127,21 @@ ex
 
 Agrareinfuhrverordnung
 
+Nummer des
+Zollkontingentes
+
+Erzeugnis
+
+Tarifnummer(n)
+
+Umfang des
+Zollkontingentes
+(Tonnen)
+
+[1]
+
+[1]
+
 11. Marktordnung Mostobst und Obstprodukte
 Nummer des
 Zollkontingentes
@@ -7204,20 +7228,39 @@ autonomes Zollkontingent
 9081
 2202. 9021
 9051
-9071
-2206. 0011
 
 3100
 
 ex
-
-[1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 
 63
 
 916.01
 
 Landwirtschaft
+
+Nummer des
+Zollkontingentes
+
+Erzeugnis
+
+Tarifnummer(n)
+
+Umfang des
+Zollkontingentes
+(Tonnen)
+
+[1]
+
+[1]
+
+[1]
+
+[1]
+
+9071
+2206. 0011
+[1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 
 12. Marktordnungen Hartweizen, Brot- und Grobgetreide
 Nummer des
@@ -7230,7 +7273,6 @@ Tarifnummer(n)
 Umfang des
 Zollkontingentes
 (Tonnen)
-[1]
 
 26
 
@@ -7250,6 +7292,8 @@ Brotgetreide
 
 Vorübergehende Erhöhung des Zollkontingentes für 2007
 Vorübergehende Erhöhung des Zollkontingentes für 2008
+
+[1]
 
 27.2
 28
@@ -7291,6 +7335,8 @@ Zollkontingentes (hl)
 
 22
 
+64
+
 Traubensaft
 
 0806. 1021
@@ -7301,6 +7347,21 @@ Traubensaft
 9041
 
 [2]
+
+916.01
+
+Agrareinfuhrverordnung
+
+Nummer des
+Zollkontingentes
+
+Erzeugnis
+
+Tarifnummer(n)
+
+Umfang des
+Zollkontingentes (hl)
+[1]
 
 23, 24 und 25
 (ab 1.1.2001)
@@ -7319,12 +7380,6 @@ Wein
 
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
-
-64
-
-916.01
-
-Agrareinfuhrverordnung
 
 14. Zubereitungen der für die Tierfütterung verwendeten Art
 Nummer des
@@ -7388,7 +7443,7 @@ Kasein
 
 Landwirtschaft
 
-Anhang 4a76
+Anhang 4a77
 (Art. 22a und 22b–22g)
 
 Marktordnungsspezifische Vorschriften: Unterstellte Produkte
@@ -7449,7 +7504,7 @@ Warenbezeichnung
 
 9110
 
-76
+77
 
 66
 
@@ -9342,7 +9397,7 @@ Technische einbasische Fettsäuren; saure Öle aus der Raffination:
 
 Landwirtschaft
 
-Anhang 4b77
+Anhang 4b78
 (Art. 22e)
 
 Freigabe des Zollkontingents Brotgetreide
@@ -9360,7 +9415,7 @@ Periode für die Einfuhr zum Kontingentszollansatz
 1. Juli – 31. Dezember
 1. Oktober – 31. Dezember
 
-77
+78
 
 86
 
@@ -9371,7 +9426,7 @@ gemäss Ziff. I der V des BLW vom 19. Dez. 2008, in Kraft seit 1. Jan. 2009
 Agrareinfuhrverordnung
 
 916.01
-Anhang 578
+Anhang 579
 (Art. 26)
 
 Ausnahmen von der Generaleinfuhrbewilligungspflicht
@@ -9409,7 +9464,7 @@ Weintrauben zur Kelterung
 Traubensaft, auch mit Wasser verdünnt oder mit Kohlensäure versetzt
 Roter und weisser Naturwein
 
-78
+79
 
 Maximalmenge
 
@@ -9444,7 +9499,7 @@ Fassung gemäss Ziff. III Abs. 2 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan.
 
 Landwirtschaft
 
-Anhang 679
+Anhang 680
 (Art. 26)
 
 Einfuhren im Reiseverkehr, die dem Zollkontingent
@@ -9476,7 +9531,7 @@ Birnenwein
 Roter und weisser Naturwein, eingeführt von Personen im Mindestalter
 von 17 Jahren
 
-79
+80
 
 88
 
@@ -9502,7 +9557,7 @@ Fassung gemäss Ziff. II Abs. 2 der V vom 16. Mai 2007 (AS 2007 2327).
 Agrareinfuhrverordnung
 
 916.01
-Anhang 780
+Anhang 781
 (Art. 29)
 
 Verzeichnis der anwendbaren Gebührensätze im
@@ -9519,7 +9574,7 @@ f.
 g.
 h.
 
-80
+81
 
 Gebühr pro
 veranlagte Warenpartie in Franken
@@ -9552,7 +9607,7 @@ Fassung gemäss Ziff. III Abs. 2 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan.
 
 Landwirtschaft
 
-Anhang 881
+Anhang 882
 (Art. 1 Abs. 1)
 
 Weitere der Generaleinfuhrbewilligungspflicht
@@ -9577,7 +9632,7 @@ Tarifnummer
 
 1517. 9062
 
-81
+82
 
 90
 
