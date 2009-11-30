@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35.01"
 title: "Règlement d’application de la loi générale sur les zones de développement"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/171883/fr"
+version: "2009-12-01"
+source: "https://www.lexfind.ch/tolv/171884/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31082"
 format: "pdf"
 ---
@@ -119,6 +119,39 @@ Art. 12 Principe
 parcellaire.
 2 Dans ce cas, le Conseil d’Etat fixe le périmètre et les modalités du remaniement parcellaire.
 
+Chapitre IVA(8) Proportions de logements à réaliser
+Art. 12A(8) Définition
+Par celui qui réalise au sens de l’article 4A, alinéa 2, de la loi, il faut entendre celui qui a déposé une demande en autorisation de construire auprès du service compétent.
+Art. 12B(8) Dérogation aux proportions mentionnées à l’article 4A, alinéa 5, de la loi
+Circonstances justifiant l’octroi d’une dérogation
+
+1 Une dérogation au sens de l’article 4A, alinéa 5, de la loi peut notamment être octroyée dans les cas suivants :
+a) si les particularités, notamment morphologiques, du projet réalisable en application des normes de la zone de développement l’exigent;
+b) si le projet ne comporte qu’un seul bâtiment au sens statistique et en principe moins de 1 500 m 2 de surface brute de plancher.
+Equivalence des compensations
+
+2 La compensation au sens de l’article 4A, alinéa 5, de la loi doit être équivalente en termes de surface brute de plancher. Elle ne doit entraîner ni avantages ni inconvénients financiers
+pour le requérant.
+3 La compensation doit être prévue pour un projet dont la réalisation est rendue vraisemblable dans un délai raisonnable, les éventuelles conséquences financières devant être portées
+dans le plan financier.
+4 Si les logements servant de compensation sont réalisés ultérieurement au projet bénéficiant de la dérogation, le requérant doit fournir des garanties. La garantie peut notamment
+revêtir la forme d’une garantie bancaire, d’une hypothèque ou d’un droit d’emption.
+Localisation de la compensation
+
+5 Les régions considérées se répartissent en 3 groupes :
+a) centre-ville;
+b) couronne suburbaine;
+c) reste du canton.
+6 Lors de l’évaluation de la localisation de la compensation, il sera tenu compte du nombre de logements LGL et de logements LUP préexistants dans la commune faisant partie de la
+région de compensation considérée, de façon à garantir les objectifs de mixité territoriale.
+Cas de peu d’importance
+
+7 Dans la règle, constituent un cas de peu d’importance ne nécessitant pas de compensation les surélévations d’immeubles ainsi que les projets d’immeubles de logements dont la
+surface brute de plancher est inférieure à 500 m2 .
+Compensation financière
+
+8 Dans les cas de rigueur, le département peut accepter à titre exceptionnel une compensation de nature financière.
+
 Chapitre V Limitation des loyers et des prix
 Art. 13 Pièces à fournir
 1 Le requérant doit fournir, avec la demande d’autorisation de construire :
@@ -149,6 +182,7 @@ Art. 18 Taxes d’équipement et frais des mesures d’office
 1 Les taxes d’équipement et les frais résultant des mesures exécutées d’office sont mis à la charge des intéressés par la notification d’un bordereau par le département. Ce bordereau
 peut être frappé d’un recours, conformément aux dispositions de l’article 7 de la loi et de l’article 23 du présent règlement.
 2 Lorsque plusieurs personnes sont propriétaires d’un immeuble, elles sont solidairement obligées envers l’Etat au paiement de ces frais.
+
 3 La créance de l’Etat est productive d’intérêts au taux de 5% l’an dès la notification du bordereau.
 Art. 19 Poursuites
 1 Les décisions définitives infligeant une amende, ainsi que les bordereaux définitifs relatifs aux paiements des taxes d’équipement et aux frais des mesures exécutées d’office, sont
@@ -221,6 +255,7 @@ Entrée en vigueur
 30.05.2006
 17.12.2007
 11.11.2008
+23.11.2009
 
 30.06.1988
 01.10.1992
@@ -229,6 +264,7 @@ Entrée en vigueur
 30.05.2006
 29.12.2007
 11.11.2008
+01.12.2009
 
 Modifications :
 1. n.t. : 15-16
@@ -238,3 +274,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (1, 2, 4, 6, 7, 11B)
 6. n. : 25/3; n.t. : 1, 2, 3/2
 7. n.t. : rectification selon 7C/1, B 2 05 (2/4)
+8. n. : chap. IVA, 12A, 12B
