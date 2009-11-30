@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.111"
 title: "Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/65664/de"
+version: "2009-12-01"
+source: "https://www.lexfind.ch/tolv/65666/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12718"
 format: "pdf"
 ---
@@ -67,7 +67,8 @@ Ratsleitung sowie in Verbindung mit der Staatskanzlei und den
 Departementen Koordination der Kommissionssitzungen,
 2. Protokollführung und Sekretariat für Kantonsrat und Ratsleitung,
 
-AB über die Aufgaben und Gliederung der Departemente
+Ausführungsbestimmungen über die Aufgaben und
+Gliederung der Departemente
 
 133.111
 
@@ -129,7 +130,8 @@ e. Gesundheitsamt:13
 6. Pflege- und Betagtenheime,
 7. Schwangerschaftsberatung und Prävention/Sexualpädagogik,
 
-AB über die Aufgaben und Gliederung der Departemente
+Ausführungsbestimmungen über die Aufgaben und
+Gliederung der Departemente
 
 133.111
 
@@ -192,7 +194,8 @@ Aufsicht), ohne Wuhrgenossenschaften,23
 13. Schuldbetreibung und Konkurs (unter Vorbehalt der Aufsicht durch
 die Obergerichtskommission),
 
-AB über die Aufgaben und Gliederung der Departemente
+Ausführungsbestimmungen über die Aufgaben und
+Gliederung der Departemente
 
 133.111
 
@@ -254,7 +257,8 @@ Volkswirtschaftsdepartement
 Dem Volkswirtschaftsdepartement (VD) sind folgende Aufgabenbereiche
 zugeteilt:
 
-AB über die Aufgaben und Gliederung der Departemente
+Ausführungsbestimmungen über die Aufgaben und
+Gliederung der Departemente
 
 133.111
 
@@ -309,7 +313,8 @@ d. Amt für Landwirtschaft und Umwelt:
 – Bodenschutz in der Landwirtschaft,
 – Hauswirtschaft (Beratung im ländlichen Raum),
 
-AB über die Aufgaben und Gliederung der Departemente
+Ausführungsbestimmungen über die Aufgaben und
+Gliederung der Departemente
 
 133.111
 
@@ -374,7 +379,8 @@ d. Amt für Volks- und Mittelschulen:
 5. Schulpsychologischer Dienst, Psychomotoriktherapie,
 6. Logopädischer Dienst,
 
-AB über die Aufgaben und Gliederung der Departemente
+Ausführungsbestimmungen über die Aufgaben und
+Gliederung der Departemente
 
 133.111
 
@@ -393,7 +399,7 @@ Dem Bau- und Raumentwicklungsdepartement (BRD) sind folgende
 Aufgabenbereiche zugeteilt:
 a. Departementssekretariat:49
 1. departementaler Rechtsdienst,
-2. Baukoordination;50
+2. ...50
 b. Hoch und Tiefbauamt:
 1. Liegenschaftsverwaltung mit:
 – Miete, Pacht, Erwerb und Verkauf von Liegenschaften,
@@ -411,7 +417,7 @@ Ausstattung),
 – Landerwerb,
 6. Strassenbeiträge (aus Treibstoffzollanteilen und Verkehrsabgaben),
 7. Radwege, Fuss- und Wanderwege;
-c. Amt für Wald und Raumentwicklung:
+c. Amt für Wald und Landschaft51:
 1. Waldentwicklung,
 2. Waldnutzung und Waldpflege,
 3. Strukturverbesserungen,
@@ -429,23 +435,31 @@ Lawinenverbau),
 10. Wasserbau (mit Wuhrgenossenschaften) und Gewässeraufsicht
 (eingeschlossen Aufsicht über Stauanlagen, Gewässerraum und
 Gewässerrevitalisierung);
-11. Forstpolizei, Walderhaltung,
-12. Bau- und Planungsrecht (eingeschlossen Genehmigung von Bau- und
-Erschliessungsreglementen),
-13. Richtplanung, Nutzungs-, Quartier- und Spezialplanungen,
+11. Forstpolizei, Walderhaltung.
+12. ...52
+13. ...53
+14. ...54
 
-AB über die Aufgaben und Gliederung der Departemente
+Ausführungsbestimmungen über die Aufgaben und
+Gliederung der Departemente
 
 133.111
 
-14. ...51
-15. Verkehrsplanung mit:
+15. ...55
+16. ...56
+17. ...57
+d. Amt für Raumentwicklung und Verkehr:58
+1. Bau- und Planungsrecht (eingeschlossen Genehmigung von Bau- und
+Erschliessungsreglementen),
+2. Richtplanung, Nutzungs-, Quartier- und Spezialplanungen,
+3. Verkehrsplanung mit:
 – Leistungsangebot im öffentlichen und privaten Verkehr (Schiene
 und Strasse),
 – Konzessionen,
-16. Transportanlagen (Seilbahnen und Skilifte), Leitungen, Luftfahrt
+4. Transportanlagen (Seilbahnen und Skilifte), Leitungen, Luftfahrt
 (Flugeinrichtungen und -hindernisse, Aussenlandungen im Gebirge),
-17. Telekommunikationsanlagen.
+5. Telekommunikationsanlagen,
+6. Baukoordination.
 
 2. Gliederung
 Art. 7
@@ -462,7 +476,7 @@ Art. 8
 Aufhebung bisherigen Rechts
 
 Die Ausführungsbestimmungen über die Aufgaben und Gliederung der
-Departemente vom 15. September 199852 werden aufgehoben.
+Departemente vom 15. September 199859 werden aufgehoben.
 Art. 9
 
 Inkrafttreten
@@ -482,17 +496,6 @@ Diese Ausführungsbestimmungen treten auf den 1. Juli 2002 in Kraft.
 10
 11
 12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
 
 ABl 2002, 859; geändert durch Nachtrag vom 16. Juni 2003, in Kraft rückwirkend seit
 1. Juni 2003 (ABl 2003, 719), Nachtrag vom 16. Dezember 2003, in Kraft seit 1. Januar
@@ -505,8 +508,8 @@ Feuerwehrgesetz vom 2. Dezember 2008, in Kraft seit 1. Januar 2009 (ABl 2008,
 2004/Anhang 2013), die Ausführungsbestimmungen zum Bundesgesetz über
 internationale Kindesentführung und die Haager Übereinkommen zum Schutz von
 Kindern und Erwachsenen vom 1. Juli 2009, in Kraft seit 1. Juli 2009 (ABl 2009, 1080),
-und Nachtrag vom 11. August 2009, in Kraft rückwirkend seit 1. Juli 2009 (ABl 2009,
-1379)
+Nachtrag vom 11. August 2009, in Kraft rückwirkend seit 1. Juli 2009 (ABl 2009, 1379),
+und Nachtrag vom 20. Oktober 2009, in Kraft seit 1. Dezember 2009 (ABl 2009, 1814)
 GDB 133.11
 Geändert durch Nachtrag vom 10. Juni 2008
 Geändert durch Nachtrag vom 10. Juni 2008
@@ -518,20 +521,21 @@ Eingefügt durch Nachtrag vom 10. Juni 2008
 Geändert durch Nachtrag vom 10. Juni 2008
 Eingefügt durch Nachtrag vom 21. September 2004
 Geändert durch Nachtrag vom 10. Juni 2008
-Bst. e eingefügt durch Nachtrag vom 10. Juni 2008
-Fassung von Abs. 2 gemäss Nachtrag vom 10. Juni 2008
-Geändert durch Nachtrag vom 10. Juni 2008
-Geändert durch Nachtrag vom 10. Juni 2008
-Aufgehoben durch Nachtrag vom 11. August 2009
-Geändert durch Nachtrag vom 10. Juni 2008
-Geändert durch Nachtrag vom 12. August 2008
-Geändert durch Nachtrag vom 10. Juni 2008
-Geändert durch Nachtrag vom 21. September 2004
-Geändert durch Nachtrag vom 10. Juni 2008
-Geändert durch Nachtrag vom 21. September 2004
 
-AB über die Aufgaben und Gliederung der Departemente
+Ausführungsbestimmungen über die Aufgaben und
+Gliederung der Departemente
 
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
 24
 25
 26
@@ -561,9 +565,27 @@ AB über die Aufgaben und Gliederung der Departemente
 50
 51
 52
+53
+54
+55
+56
+57
+58
+59
 
 133.111
 
+Bst. e eingefügt durch Nachtrag vom 10. Juni 2008
+Fassung von Abs. 2 gemäss Nachtrag vom 10. Juni 2008
+Geändert durch Nachtrag vom 10. Juni 2008
+Geändert durch Nachtrag vom 10. Juni 2008
+Aufgehoben durch Nachtrag vom 11. August 2009
+Geändert durch Nachtrag vom 10. Juni 2008
+Geändert durch Nachtrag vom 12. August 2008
+Geändert durch Nachtrag vom 10. Juni 2008
+Geändert durch Nachtrag vom 21. September 2004
+Geändert durch Nachtrag vom 10. Juni 2008
+Geändert durch Nachtrag vom 21. September 2004
 Fassung von Ziff. 2 gemäss Nachtrag vom 10. Juni 2008
 Geändert durch AB zum Feuerwehrgesetz (Anhang, Ziff. 1)
 Aufgehoben durch Nachtrag vom 16. Juni 2003
@@ -591,6 +613,13 @@ Aufgehoben durch Nachtrag vom 10. Juni 2008
 Geändert durch Nachtrag vom 10. Juni 2008
 Fassung gemäss Nachtrag vom 21. September 2004
 Fassung von Bst. a gemäss Nachtrag vom 18. Oktober 2005
-Eingefügt durch Nachtrag vom 10. Juni 2008
+Aufgehoben durch Nachtrag vom 20. Oktober 2009
+Geändert durch Nachtrag vom 20. Oktober 2009
+Aufgehoben durch Nachtrag vom 20. Oktober 2009
+Aufgehoben durch Nachtrag vom 20. Oktober 2009
 Aufgehoben durch Nachtrag vom 10. Juni 2008
+Aufgehoben durch Nachtrag vom 20. Oktober 2009
+Aufgehoben durch Nachtrag vom 20. Oktober 2009
+Aufgehoben durch Nachtrag vom 20. Oktober 2009
+Bst. d eingefügt durch Nachtrag vom 20. Oktober 2009
 LB XXV, 113
