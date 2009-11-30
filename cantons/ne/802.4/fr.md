@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.4"
 title: "Loi sur l'Etablissement hospitalier multisite cantonal"
 lang: "fr"
-version: "2006-04-24"
-source: "https://www.lexfind.ch/tolv/56190/fr"
+version: "2009-12-01"
+source: "https://www.lexfind.ch/tolv/56191/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10580"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur l'Etablissement hospitalier multisite cantonal (LEHM)
 
 Etat au
-24 avril 2006
+er
+1 décembre 2009
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 5, alinéa 1, lettre e, de la Constitution de la République et Canton de
@@ -55,6 +56,7 @@ sites suivants:
 5. l'Hôpital du Locle, au Locle;
 6. l'Hôpital de la Béroche, à Saint-Aubin-Sauges;
 7. l'Hôpital La Chrysalide, à La Chaux-de-Fonds.
+
 Buts
 
 Art. 3 L'EHM a pour buts de:
@@ -68,7 +70,9 @@ d) mettre en œuvre la planification sanitaire définie par le Conseil d'Etat;
 e) promouvoir l'intégration en son sein des structures indépendantes dont les
 activités sont nécessaires au bon fonctionnement des hôpitaux.
 
-FO 2004 No 96
+o
+
+FO 2004 N 96
 1)
 RSN 101
 2)
@@ -132,26 +136,41 @@ b) le Conseil d'Etat.
 
 Grand Conseil
 
-Art. 12 1Le Grand Conseil adopte le budget et les comptes de l'EHM par le
-budget et les comptes de l'Etat.
-2
+Art. 125)
 
-Il est informé des options stratégiques prises par l'EHM ainsi que de la
-réalisation des objectifs par un rapport quadriennal établi par le Conseil d'Etat
-conformément à l'article 83 LS.
+1
+
+Le Grand Conseil:
+
+a) adopte le budget et les comptes de l'EHM par le budget et les comptes de
+l'Etat;
+b) approuve les options stratégiques s'inscrivant dans le cadre de la
+planification sanitaire prises par l'EHM.
 
 3)
 4)
+5)
 
 2
 
 RSN 150.10
 Teneur selon L du 21 février 2006 (FO 2006 N° 18)
+Teneur selon L du 29 septembre 2009 (FO 2009 N° 41 )
 
 802.4
+2
+
+Il est informé de la réalisation des objectifs de l'EHM par un rapport
+quadriennal établi par le Conseil d'Etat, conformément à l'article 83, alinéa 3,
+LS.
+
+3
+
+Il garantit si nécessaire les engagements de l'EHM.
+
 Conseil d'Etat
 
-Art. 13
+Art. 136)
 
 1
 
@@ -167,11 +186,11 @@ planification sanitaire;
 f) fixe avec l'EHM le mode de financement de ses prestations;
 g) fixe avec l'EHM son budget annuel global et, dans ce cadre, la participation
 de l'Etat, sous forme d'indemnité;
-h) garantit si nécessaire les engagements de l'EHM;
+h) abrogée;
 i) autorise les investissements exceptionnels de l'EHM, en particulier ceux
 nécessaires à la rénovation complète d'un hôpital de site ou à la
 construction d'un nouvel hôpital de site;
-j) approuve la rémunération des membres du Conseil d'administration.
+j) fixe la rémunération des membres du conseil d'administration.
 2
 
 Il désigne le département compétent pour l'exécution de ces tâches, lequel
@@ -194,26 +213,31 @@ administrateurs nommés par le Conseil d'Etat.
 
 Le Conseil d'Etat désigne parmi eux ou elles le ou la président-e et le ou la
 vice-président-e du Conseil d'administration.
+
 3
 
 Le ou la président-e du Conseil d'administration assure le lien avec le Conseil
 d'Etat ou le département compétent.
+
 Incompatibilités
 
 Art. 16 Ne peuvent être nommées au Conseil d'administration les personnes
 suivantes:
 a) l'ensemble du personnel des hôpitaux, y compris les médecins;
-b) les personnes se trouvant en situation de conflit d'intérêt, notamment les
-représentants des fournisseurs.
+6)
+
+Teneur selon L du 29 septembre 2009 (FO 2009 N° 41 )
 
 3
 
 802.4
+b) les personnes se trouvant en situation de conflit d'intérêt, notamment les
+représentants des fournisseurs.
 Récusation
 
 Art. 17 Les membres du Conseil d'administration de l'EHM doivent se récuser
 d'office lors de discussion ou de vote dans les cas prévus à l'article 11 de la loi
-sur la procédure et la juridiction administratives (LPJA), du 27 juin 19795).
+sur la procédure et la juridiction administratives (LPJA), du 27 juin 19797).
 
 Durée
 
@@ -248,6 +272,7 @@ assume la surveillance.
 
 Le Conseil d'administration a tous les pouvoirs que la loi ne réserve pas
 expressément à une autorité supérieure ou à un autre organe de l'EHM.
+
 3
 
 Le Conseil d'administration, notamment:
@@ -275,15 +300,14 @@ Il édicte les règlements relatifs à l'organisation et à la gestion de l'EHM.
 Il nomme et révoque:
 
 a) les membres de la direction générale;
-b) l'organe de révision.
-
-5)
+7)
 
 4
 
 RSN 152.130
 
 802.4
+b) l'organe de révision.
 6
 
 Le Conseil d'administration:
@@ -306,6 +330,7 @@ président-e ou du ou de la vice-président-e.
 Il se réunit également sur demande écrite et motivée d'au moins deux
 membres du Conseil d'administration ou du directeur ou de la directrice
 générale.
+
 Quorum
 
 Art. 24 Le Conseil d'administration délibère valablement en présence de
@@ -395,6 +420,7 @@ L'organe de révision doit être inscrit au registre du commerce.
 
 Il doit présenter des qualifications professionnelles particulières au sens du
 droit des sociétés.
+
 3
 
 Il doit être indépendant de l'EHM et de l'Etat.
@@ -548,7 +574,7 @@ Chaque convention d'intégration doit être approuvée par le Conseil d'Etat.
 Cadre des
 négociations
 
-Art. 506) Les principes généraux suivants doivent prévaloir dans le cadre des
+Art. 508) Les principes généraux suivants doivent prévaloir dans le cadre des
 négociations, à savoir:
 a) le personnel des institutions est repris par l'EHM sur la base de la
 convention collective de travail CCT Santé 21 de droit public;
@@ -568,7 +594,7 @@ conciliation
 Art. 51
 2005.
 
-6)
+8)
 
 8
 
@@ -584,6 +610,7 @@ Teneur selon L du 21 février 2006 (FO 2006 N° 18)
 En cas de divergences, les parties aux négociations ou l'une d'entre elles
 seulement peuvent faire appel en tout temps au Conseil d'Etat pour tenter la
 conciliation ou pour procéder à un arbitrage.
+
 3
 
 Le Conseil d'Etat détermine de cas en cas les modalités de son intervention.
@@ -594,16 +621,15 @@ Les transferts immobiliers résultant de l'intégration des hôpitaux de
 site à l'EHM sont exonérés des lods et des émoluments du registre foncier.
 
 NonArt. 53 1Si les négociations n'aboutissent pas avec l'une ou l'autre des
-aboutissement des
-institutions, les hôpitaux qu'elles exploitent conservent leur statut et leur mode
+aboutissement des institutions, les hôpitaux qu'elles exploitent conservent leur statut et leur mode
 négociations
 
 de financement actuels jusqu'au 31 décembre 2006.
-
 2
 
 Un accord de partenariat ou de collaboration, au sens de l'article 21, alinéa 3,
 lettre k, peut être négocié avec l'EHM.
+
 3
 
 Dès le 1er janvier 2007, et faute d'avoir été reconnus d'utilité publique, ces
@@ -638,29 +664,29 @@ Les dispositions de l'article 53, alinéas 2 et 3, sont au surplus applicables.
 Section 4: Modification du droit antérieur
 Loi de santé
 
-Art. 57 La loi de santé (LS), du 6 février 19957), est modifiée comme suit:
-Art. 9, al. 2, let. g (nouvelle)8)
+Art. 57 La loi de santé (LS), du 6 février 19959), est modifiée comme suit:
+Art. 9, al. 2, let. g (nouvelle)10)
 Art. 16, al. 3, let. c - Abrogée
-Art. 17a (nouveau)9)
+Art. 17a (nouveau)11)
 Titre précédant l'article 97
-Section 4: Hôpitaux et cliniques10)
-Art. 9811)
-7)
+Section 4: Hôpitaux et cliniques12)
+Art. 9813)
+9)
 
 RSN 800.1
 Texte inséré dans ladite L
-9)
-Texte inséré dans ladite L
-10)
-Texte inséré dans ladite L
 11)
 Texte inséré dans ladite L
-8)
+12)
+Texte inséré dans ladite L
+13)
+Texte inséré dans ladite L
+10)
 
 9
 
 802.4
-Art. 9912)
+Art. 9914)
 Art. 101 - Abrogé
 Art. 101a - Abrogé
 
@@ -688,7 +714,7 @@ non.
 Loi promulguée par arrêté du Conseil d'Etat du 24 août 2005. L'entrée en
 vigueur est immédiate.
 
-12)
+14)
 
 10
 
@@ -701,193 +727,159 @@ TABLE DES MATIERES
 Articles
 CHAPITRE 1
 
+Dispositions générales
+Raison sociale et statut ................................................................
+1
+Siège et sites ................................................................
+2
+Buts ................................................................................................
+3
+Garantie de l'Etat ................................................................4
+Patrimoine ................................................................
+5
+Exonération fiscale ................................................................
+6
+Droit des patients et des patientes ................................
+7
+Responsabilité ................................................................ 8
+Rapports de travail ................................................................
+9
+Formation du personnel ................................................................
+10
+
 CHAPITRE 2
 
+Autorités supérieures
+Autorités supérieures ................................................................
+11
+Grand Conseil ................................................................ 12
+Conseil d'Etat ................................................................ 13
+
 CHAPITRE 3
+
+Organisation
+Organes ...........................................................................................
+14
+
 Section 1
+
+Le Conseil d'administration
+Composition ................................................................ 15
+Incompatibilités ................................................................ 16
+Récusation ................................................................
+17
+Durée ..............................................................................................
+18
+Limite d'âge ................................................................
+19
+Rémunération ................................................................ 20
+Compétence ................................................................ 21
+Séances ..........................................................................................
+22
+Convocation ................................................................ 23
+Quorum ...........................................................................................
+24
+Décisions ................................................................
+25
+Procès-verbaux ................................................................26
+Participation de tiers aux séances du Conseil
+d'administration ................................................................27
 
 Section 2
 
+La direction générale
+Composition ................................................................ 28
+Nomination ................................................................
+29
+Compétences ................................................................ 30
+Règlement interne ................................................................
+31
+
 CHAPITRE 4
+
+Organe de révision
+Nomination et durée du mandat ................................
+32
+Qualité de l'organe de révision ................................
+33
+Missions ..........................................................................................
+34
+Missions complémentaires ...............................................................
+35
 
 CHAPITRE 5
 
-Dispositions générales
-Raison sociale et statut ..........................................
-Siège et sites ..........................................................
-Buts ........................................................................
-Garantie de l'Etat ....................................................
-Patrimoine ..............................................................
-Exonération fiscale .................................................
-Droit des patients et des patientes .........................
-Responsabilité ........................................................
-Rapports de travail .................................................
-Formation du personnel .........................................
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-
-Autorités supérieures
-Autorités supérieures .............................................
-Grand Conseil ........................................................
-Conseil d'Etat .........................................................
-
-11
-12
-13
-
-Organisation
-Organes ..................................................................
-
-14
-
-Le Conseil d'administration
-Composition ...........................................................
-Incompatibilités .......................................................
-Récusation .............................................................
-Durée ......................................................................
-Limite d'âge ............................................................
-Rémunération .........................................................
-Compétence ...........................................................
-Séances .................................................................
-Convocation ...........................................................
-Quorum ..................................................................
-Décisions ................................................................
-Procès-verbaux ......................................................
-Participation de tiers aux séances du Conseil
-d'administration ......................................................
-
-27
-
-La direction générale
-Composition ...........................................................
-Nomination .............................................................
-Compétences .........................................................
-Règlement interne ..................................................
-
-28
-29
-30
-31
-
-Organe de révision
-Nomination et durée du mandat .............................
-Qualité de l'organe de révision ...............................
-Missions .................................................................
-Missions complémentaires .....................................
-
-32
-33
-34
-35
-
 Conseil des hôpitaux
-Statuts ....................................................................
-
+Statuts .............................................................................................
 36
-
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-
 11
 
 802.4
-
+Nomination ................................................................
+37
+Composition ................................................................ 38
+Participant-e-s avec voix consultative ................................39
+Organisation ................................................................ 40
+Missions ..........................................................................................
+41
+Préavis ............................................................................................
+42
+Indemnités ................................................................
+43
 CHAPITRE 6
+
+Dispositions financières
+Principe ...........................................................................................
+44
+Versement des subventions .............................................................
+45
+Part cantonale des hospitalisations hors canton ..............................
+46
+Relations avec les cliniques privées ................................ 47
+Paiement des indemnités ................................................................
+48
 
 CHAPITRE 7
 Section 1
 
+Dispositions transitoires et finales
+Intégration des hôpitaux de site
+Principe ...........................................................................................
+49
+Cadre des négociations ................................................................
+50
+Durée des négociations et conciliation ................................
+51
+Exonération fiscale ................................................................
+52
+Non-aboutissement des négociations ................................53
+
 Section 2
 
+Phase de transition en matière financière
+Couverture des déficits ................................................................
+54
+Phase de transition ................................................................
+55
+
 Section 3
+
+Autres hôpitaux
+Statut transitoire ................................................................56
+
 Section 4
+
+Modification du droit antérieur
+Loi de santé ................................................................
+
 Section 5
 
 12
-
-Nomination .............................................................
-Composition ...........................................................
-Participant-e-s avec voix consultative ....................
-Organisation ...........................................................
-Missions .................................................................
-Préavis ...................................................................
-Indemnités ..............................................................
-
-37
-38
-39
-40
-41
-42
-43
-
-Dispositions financières
-Principe ..................................................................
-Versement des subventions ...................................
-Part cantonale des hospitalisations hors canton ....
-Relations avec les cliniques privées .......................
-Paiement des indemnités .......................................
-
-44
-45
-46
-47
-48
-
-Dispositions transitoires et finales
-Intégration des hôpitaux de site
-Principe ..................................................................
-Cadre des négociations ..........................................
-Durée des négociations et conciliation ...................
-Exonération fiscale .................................................
-Non-aboutissement des négociations ....................
-
-49
-50
-51
-52
-53
-
-Phase de transition en matière financière
-Couverture des déficits ...........................................
-Phase de transition .................................................
-
-54
-55
-
-Autres hôpitaux
-Statut transitoire .....................................................
-
-56
-
-Modification du droit antérieur
-Loi de santé ............................................................
 
 57
 
 Référendum facultatif, promulgation et entrée en
 vigueur
-Référendum facultatif .............................................
-Promulgation et entrée en vigueur .........................
-
+Référendum facultatif ................................................................
 58
-59
+Promulgation et entrée en vigueur ................................ 59
