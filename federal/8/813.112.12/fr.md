@@ -4,8 +4,8 @@ sr: "813.112.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/494"
 title: "Ordonnance du DFI du 28 juin 2005 sur la classification et l'étiquetage officiels des substances"
 lang: "fr"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/494/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-494-20090201-fr-pdf-a.pdf"
+version: "2009-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/494/20091201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-494-20091201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des substances
 
 813.112.12
 
-du 28 juin 2005 (Etat le 1er février 2009)
+du 28 juin 2005 (Etat le 1er décembre 2009)
 
 Le Département fédéral de l’intérieur (DFI),
 d’entente avec le Département fédéral de l’économie et avec le Département fédéral
@@ -32,15 +32,15 @@ Art. 22
 
 Classifications et étiquetages européens
 
-1 La classification et l’étiquetage des substances inscrites à l’annexe VI, partie 3,
+1 La classification et l’étiquetage des substances inscrites à l’annexe VI, partie 3, du
 
-du Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances
-et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et
-modifiant le règlement (CE) no 1907/2006 (Règlement SGH)3 sont repris tels quels.
-2 En cas de modification du Règlement SGH, l’Office fédéral de la santé publique
+Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre
+2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des
+mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement (CE) no 1907/2006 (Règlement (CE) no 1272/2008)3 sont repris
+tels quels.
+2 En cas de modification de l’annexe VI, partie 3, du Règlement (CE) no 1272/2008,
+l’Office fédéral de la santé publique fixe, d’entente avec l’Office fédéral de l’environnement et avec le Secrétariat d’Etat à l’économie, les versions qui font foi.
 
-fixe, d’entente avec l’Office fédéral de l’environnement et avec le Secrétariat d’Etat
-à l’économie, les versions qui font foi.
 Art. 3
 
 Classifications et étiquetages suisses
@@ -51,14 +51,15 @@ RO 2005 3397
 1
 RS 813.11
 2
-Nouvelle teneur selon le ch. I de l'O du DFI du 9 déc. 2008, en vigueur depuis le
-1er fév. 2009 (RO 2009 443).
+Nouvelle teneur selon le ch. I de l'O du DFI du 17 nov. 2009, en vigueur depuis le
+1er déc. 2009 (RO 2009 5857).
 3
-JO no L 353 du 31.12.2008, p. 1. Les actes communautaires mentionnés dans la présente
-ordonnance peuvent être commandés contre facture ou consultés gratuitement auprès de
-l’organe de réception des notifications pour les produits chimiques, 3003 Berne;
-ils peuvent également être consultés à l’adresse suivante:
-www.cheminfo.ch ou http://eur-lex.europa.eu/
+JO no L 353 du 31.12.2008, p. 1, modifié en dernier lieu par le Règlement (CE)
+no 790/2009 de la Commission du 10 août 2009, JO no L 235 du 5.9.2009, p. 1. Les actes
+communautaires mentionnés dans la présente ordonnance peuvent être commandés contre
+facture ou consultés gratuitement auprès de l’organe de réception des notifications pour
+les produits chimiques, 3003 Berne; ils peuvent également être consultés à l’adresse
+Internet suivante: www.cheminfo.ch ou http://eur-lex.europa.eu/
 
 1
 
