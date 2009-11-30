@@ -1,23 +1,23 @@
 ---
 jurisdiction: "NW"
 number: "133.211"
-title: "Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2009"
+title: "Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2010"
 lang: "de"
-version: "2009-03-24"
-source: "https://www.lexfind.ch/tolv/181308/de"
+version: "2009-12-01"
+source: "https://www.lexfind.ch/tolv/181309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32139"
 format: "pdf"
 ---
 
 133.211 Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das
-Jahr 2009
-vom 24. März 2009 1
+Jahr 2010
+vom 1. Dezember 2009 1
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 75 Abs. 2 und Art. 77 Abs. 1 der Kantonsverfassung und in Ausführung von Art. 21 des Gesetzes vom
 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz) 2 ,
 stellt fest:
 1.
-In den Gemeinden sind im Jahre 2009 für das Begehren um Einberufung einer ausserordentlichen
+In den Gemeinden sind im Jahre 2010 für das Begehren um Einberufung einer ausserordentlichen
 Gemeindeversammlung, für das Begehren um Anordnung einer Urnenabstimmung sowie für das Referendum die
 nachstehende Anzahl Unterschriften von in Gemeindeangelegenheiten Stimmberechtigten erforderlich:
 Politische Gemeinden und Schulgemeinden
@@ -27,162 +27,167 @@ Quorum 1/20
 
 Stans
 
-5‘666
+5‘684
 
-283
+284
 
 Ennetmoos
 
-1‘486
+1‘490
 
-74
+75
 
 Dallenwil
 
-1‘254
+1‘278
 
-63
+64
 
 Stansstad
 
-3‘388
+3‘375
 
 169
 
 Oberdorf
 
-2‘292
+2‘284
 
-115
+114
 
 Buochs
 
-3‘726
+3‘748
 
-186
+187
 
 Ennetbürgen
 
-3‘199
+3‘216
 
-160
+161
 
 Wolfenschiessen
 
-1'380
+1'388
 
 69
 
 Beckenried
 
-2‘361
+2‘368
 
 118
 
 Hergiswil
 
-3‘969
+3‘897
 
-199
+195
 
 Emmetten
 
-889
+897
 
 45
 
 Stans-Oberdorf
 
-5‘682
+5‘681
 
 284
 
 Dallenwil
 
-1’067
+1’079
 
-53
+54
 
 Buochs
 
-2‘908
+2‘895
 
 145
 
 Ennetbürgen
 
-2‘359
+2‘375
 
-118
+119
 
 Wolfenschiessen
 
-1‘071
+1‘061
 
-54
+53
 
 Beckenried
 
-1‘888
+1‘892
 
-94
+95
 
 Hergiswil
 
-2‘734
+2‘675
 
-137
+134
 
 Emmetten
 
-647
+653
 
-32
+33
 
 Stansstad
 
-1‘771
+1‘759
 
-89
+88
 
 Obbürgen
 
-395
+375
 
-20
+19
+
+Kirchgemeinden
+a)
+
+römisch-katholische Kirch- und
+Kapellgemeinden
 
 Ennetmoos
 
-1‘150
+1‘128
 
-58
-
-Kirchgemeinden
-a) römisch-katholische Kirch- und Kapellgemeinden
+56
 
 Kehrsiten
 
-136
+138
 
 7
 
 Büren / Niederrickenbach
 
-611
+616
 
 31
 
 Oberrickenbach
 
-140
+142
 
 7
 
-b) evangelisch-reformierte Kirchgemeinden
+b)
 
-3‘373
+3‘380
 
 169
+
+evangelisch-reformierte Kirchgemeinden
 
 2.
 Massgebend ist das zum Zeitpunkt der Einreichung des Begehrens geltende Quorum.
@@ -191,7 +196,7 @@ Dieser Beschluss tritt sofort in Kraft.
 Endnoten
 1
 
-A 2009, 493
+A 2009, 2193
 
 2
 
