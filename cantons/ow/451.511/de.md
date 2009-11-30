@@ -1,182 +1,350 @@
 ---
 jurisdiction: "OW"
 number: "451.511"
-title: "Ausführungsbestimmungenüber die Benützung der Kantonsbibliothek"
+title: "Ausführungsbestimmungen über die Kantonsbibliothek"
 lang: "de"
-version: "2004-05-01"
-source: "https://www.lexfind.ch/tolv/68960/de"
+version: "2009-12-01"
+source: "https://www.lexfind.ch/tolv/68964/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13475"
 format: "pdf"
 ---
 
 451.511
 Ausführungsbestimmungen
-über die Benützung der Kantonsbibliothek
-vom 9. Juli 19961
-
+über die Kantonsbibliothek
+vom 27. Oktober 2009 (Stand 1. Dezember 2009)
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 4 Absatz 2 Buchstabe b der Verordnung über die
-Kantonsbibliothek vom 7. September 19782,
+in Ausführung von Artikel 46 Absatz 2 des Bildungsgesetzes vom 16.
+März 20061),
+gestützt auf Artikel 121 Absatz 7 Buchstabe b sowie Artikel 132 Absatz 3
+Buchstabe e des Bildungsgesetzes vom 16. März 2006 2),
 beschliesst:
+1. Aufgaben und Aufbau der Kantonsbibliothek
 Art. 1
 
-Zweck
+Aufgaben
 
-Diese Ausführungsbestimmungen regeln die Benützung der Kantonsbibliothek und die von ihr erhobenen Gebühren.
+1
+
+Die Kantonsbibliothek hat folgende Aufgaben:
+a.
+sie ist eine der Öffentlichkeit zugängliche Studien- und
+Bildungsbibliothek;
+b.
+sie dokumentiert das Obwaldner Schrifttum;
+c.
+sie ist die Schul- und Gemeindebibliothek der Gemeinde Sarnen.
 Art. 2
+1
+
+Sammelgebiete
+
+Die Kantonsbibliothek enthält und sammelt:
+a.
+Dokumente und Medien, die den Kanton Obwalden thematisieren
+und die von Obwaldnerinnen und Obwaldnern verfasst wurden;
+b.
+Publiziertes
+aus
+den
+Gebieten
+der
+Staatsund
+Gemeindeverwaltung.
+
+1
+2
+
+GDB 410.1
+GDB 410.1
+
+OGS 2009, 49
+
+451.511
+Art. 3
+
+Tätigkeitsbereich
+
+1
+
+Die Kantonsbibliothek erfüllt ihren Zweck durch:
+a.
+Ausleihe ihrer Bestände im Rahmen der Benutzungsbestimmungen;
+b.
+Vermittlung von Büchern im inländischen interbibliothekarischen
+Leihverkehr;
+c.
+Führung eines entsprechenden Kataloges;
+d.
+Informationsdienste;
+e.
+Zusammenarbeit mit den Gemeinde- und Schulbibliotheken,
+namentlich deren Unterstützung bei bibliothekarischen und
+bibliothekstechnischen Belangen sowie im Rahmen von
+Weiterbildungsanlässen.
+Art. 4
+
+Kantonsbibliothekarin oder Kantonsbibliothekar
+
+1
+
+Die
+Kantonsbibliothekarin
+oder
+der
+Kantonsbibliothekar
+hat
+insbesondere folgende Aufgaben:
+a.
+sie oder er ist zuständig für die Entwicklung der Strategie zuhanden
+des
+Departementsvorstehers
+und
+die
+operative
+und
+kundenorientierte Führung der Kantonsbibliothek;
+b.
+sie oder er sogt für die richtige Handhabung der
+Benutzungsbestimmungen;
+c.
+sie oder er ist verantwortlich für den Bestand;
+d.
+sie oder er verfasst alljährlich zuhanden des Bildungs- und
+Kulturdepartements einen Tätigkeitsbericht.
+2. Benützung der Kantonsbibliothek und Gebühren
+Art. 5
 
 Bibliotheksausweis
 
 1
 
-Für die Ausleihe aus der Kantonsbibliothek ist ein von der Kantonsbibliothek ausgestellter Bibliotheksausweis erforderlich. Dieser ist persönlich
-und nicht übertragbar.
-
+Für die Ausleihe aus der Kantonsbibliothek ist ein von der
+Kantonsbibliothek ausgestellter Bibliotheksausweis erforderlich. Dieser ist
+persönlich und nicht übertragbar.
 2
 
 Der Bibliotheksausweis muss bei jedem Ausleihvorgang vorgewiesen
 werden.
-
 3
 
 Änderungen der Personalien sowie der Verlust des Ausweises sind der
 Bibliothek sofort zu melden.
-Art. 3
+
+2
+
+451.511
+Art. 6
 
 Ausleihe
 
 1
 
-Die Ausleihfrist beträgt einen Monat. Sie kann vor Ablauf dieser Frist auf
-Gesuch hin unter Angabe der Ausweisnummer verlängert werden, sofern
-keine Reservation für das entsprechende Medium vorliegt.
-
+Die Ausleihfrist wird von der Kantonsbibliothek festgelegt. Sie kann unter
+Angabe der Ausweisnummer verlängert werden, sofern keine Reservation
+für das entsprechende Medium vorliegt.
 2
 
 Bereits ausgeliehene Medien können reserviert werden.
 
 3
 
-Die Anzahl gleichzeitig ausgeliehener Medien ist auf 15 Titel pro Person
-beschränkt. Für Lehrpersonen und Mitarbeiterinnen und Mitarbeiter der
-kantonalen Verwaltung ist die Anzahl auf 25 Titel beschränkt.
-Art. 4
+Die Anzahl gleichzeitig ausgeliehener Medien pro Person wird von der
+Kantonsbibliothek festgelegt.
+Art. 7
 
 Ausleihbeschränkungen
 
 1
 
-Für wertvolle Medien sowie für Bücher und Zeitschriften mit Druckjahr vor
-1900 können von der Kantonsbibliothek Ausleihbeschränkungen festgelegt
-werden. Medien, die den Ausleihbeschränkungen unterliegen, können im
-Lesesaal eingesehen werden.
-
+Für wertvolle Medien sowie für Bücher und Zeitschriften können von der
+Kantonsbibliothek Ausleihbeschränkungen festgelegt werden. Medien, die
+den Ausleihbeschränkungen unterliegen, können im Lesesaal eingesehen
+werden.
 2
 
-Belletristik und Kassetten aus dem Erwachsenenbereich dürfen nur an
-Personen ab 14 Jahren ausgeliehen werden.
-Art. 5
+Bücher mit Druckjahr vor 1950 werden nicht ausgeliehen und können im
+Lesesaal eingesehen werden.
+3
+
+Der Erwachsenenbestand darf nur an Personen ab 12 Jahren (Bücher)
+beziehungsweise 14 Jahren (DVD’s) ausgeliehen werden.
+Art. 8
 
 Interbibliothekarischer Leihverkehr
 
+1
+
 Fachbücher und Zeitschriftenartikel, die in der Kantonsbibliothek nicht
-vorhanden sind, können gegen Gebühr über den interbibliothekarischen
-Leihverkehr bestellt werden.
-Art. 6
+vorhanden sind, können im Inland gegen Gebühr über den
+interbibliothekarischen Leihverkehr bestellt werden.
+Art. 9
 
 Ausschluss
 
-Wer die Ausleihbestimmungen schwerwiegend oder wiederholt verletzt,
-kann von der Kantonsbibliothek befristet oder ganz von der
+1
+
+Wer die Benutzungsbestimmungen schwerwiegend oder wiederholt
+verletzt, kann von der Kantonsbibliothek befristet oder ganz von der
 Bibliotheksbenützung ausgeschlossen werden.
-
-AB über die Benützung der Kantonsbibliothek
-
-Art. 7
-
-451.511
+Art. 10
 
 Führungen
 
-Die Kantonsbibliothek kann interessierte Gruppen und Schulen auf
-Voranmeldung durch die Bibliothek führen und über die verschiedenen
-Möglichkeiten der Bibliotheksbenützung informieren.
-Art. 83
+1
+
+Das Personal der Kantonsbibliothek führt interessierte Gruppen und
+Schulklassen auf Voranmeldung durch die Bibliothek und informiert über
+die verschiedenen Möglichkeiten der Bibliotheksbenützung.
+
+3
+
+451.511
+Art. 11
 
 Öffnungszeiten
 
-Das zuständige Departement legt die Öffnungszeiten der Kantonsbibliothek
-fest.
-Art. 9
+1
+
+Das Bildungs- und Kulturdepartement legt die Öffnungszeiten der
+Kantonsbibliothek in Absprache mit der Kantonsbibliothekarin oder dem
+Kantonsbibliothekar fest.
+Art. 12
 
 Gebühren
 
 1
 
-Die Benützung der Medien innerhalb der Bibliothek sowie die Ausleihe für
-den amtlichen Gebrauch in der kantonalen Verwaltung ist unentgeltlich.
-
+Die Benützung der Medien innerhalb der Bibliothek sowie die Ausleihe
+für den amtlichen Gebrauch in der kantonalen Verwaltung ist
+unentgeltlich.
 2
 
-Die Kantonsbibliothek erhebt für die Ausleihe folgende Gebühren:4
-a. für den Bibliotheksausweis:
-Fr. 5.– für Kinder und Jugendliche bis zum erfüllten 18. Altersjahr,
-Fr. 5.– für Erwachsene ab erfülltem 18. Altersjahr,
-Fr. 10.– für den Ersatz des Benutzungsausweises bei Verlust;
-b. für die Bibliotheksbenützung:
-Fr. 20.– pro Jahr für Erwachsene ab dem erfüllten 18. Altersjahr;
-c. für die Ausleihe von DVD, Videos, pro Film:
-Fr. 1.– für Kinder und Jugendliche bis zum erfüllten 18. Altersjahr,
-Fr. 2.– für Erwachsene ab erfülltem 18. Altersjahr;
-d. für die Mahnung von Medien, welche die Ausleihfrist überschritten
+Die Kantonsbibliothek erhebt folgende Gebühren:
+a.
+Fr. 5.– für den Bibliotheksausweis und Fr. 10.– für den Ersatz eines
+verlorenen Benutzungsausweises;
+b.
+Fr. 20.– für die Bibliotheksbenützung pro Jahr für Erwachsene;
+c.
+für die Ausleihe von DVD, Videos, pro Film: Fr. 1.– für Kinder- und
+Jugendfilme und Fr. 2.– für Erwachsenenfilme;
+d.
+für die Mahnung von Medien, welche die Ausleihfrist überschritten
 haben:
+1.
 erste Mahnung (zwei Tage nach Ablauf der Leihfrist) Fr. 5.–,
-zweite Mahnung (14 Tage nach Ablauf der Leihfrist) Fr. 15.–,
-dritte Mahnung (25 Tage nach Ablauf der Leihfrist) Fr. 30.–;
-e. für nicht zurückgebrachte oder beschädigte Medien eine Bearbeitungsgebühr von Fr. 10.– sowie die Ersatzkosten des Mediums;
-f. für die Reservation bereits ausgeliehener Medien (eingeschlossen die
+2.
+zweite Mahnung (14 Tage nach Ablauf der Leihfrist) Fr. 10.–,
+3.
+dritte Mahnung (25 Tage nach Ablauf der Leihfrist) Fr. 15.–;
+e.
+für nicht zurückgebrachte oder beschädigte Medien eine
+Bearbeitungsgebühr von Fr. 10.– sowie die Ersatzkosten des
+Mediums;
+f.
+für die Reservation ausgeliehener Medien (eingeschlossen die
 schriftliche Mitteilung) Fr. 1.50;
-g. für den interbibliothekarischen Leihverkehr Fr. 10.– pro Dokument
+g.
+für den interbibliothekarischen Leihverkehr Fr. 10.– pro Dokument
 (eingeschlossen die schriftliche Mitteilung) sowie weitere allfällige
-Gebühren der ausleihenden Bibliothek. Für den Leihverkehr in Europa
-mindestens Fr. 20.– pro Dokument. Für Kopien von Zeitschriftenartikeln
-bis 20 Seiten Fr. 8.–;
-h. für Fotokopien pro Kopie A4 Fr. –.20 sowie pro Kopie A3 Fr. –.40 bei
+Gebühren der ausleihenden Bibliothek. Für Kopien von
+Zeitschriftenartikeln bis 20 Seiten Fr. 8.–;
+h.
+für Fotokopien pro Kopie A4 Fr. –.20 sowie pro Kopie A3 Fr. –.40 bei
 Selbstbedienung. Für Kopieraufträge eine Bearbeitungsgebühr von
 Fr. 10.– und Fr. –.50 pro Kopie.
-Art. 10
+3
 
-Verlust oder Beschädigung
+In Härtefällen kann von einer Gebühr für den Bibliotheksausweis und die
+Bibliotheksbenützung abgesehen werden.
 
-Verlorene oder beschädigte Medien sind der Kantonsbibliothek zum
-Neuwert zu ersetzen.
-Art. 11
-
-Übergangsbestimmung
-
-Bis 31. Dezember 1996 beträgt die Gebühr für den Bibliotheksausweis
-gemäss Art. 9 Abs. 2 Bst. a dieser Ausführungsbestimmungen Fr. 3.–.
-
-AB über die Benützung der Kantonsbibliothek
-
-Art. 12
+4
 
 451.511
+3. Schlussbestimmungen
+Art. 13
 
-Inkrafttreten
-
-Diese Ausführungsbestimmungen treten ab 15. September 1996 in Kraft.
+Ablösung und Aufhebung bisherigen Rechts
 
 1
 
+Durch diese Ausführungsbestimmungen wird im Sinne von Art. 132 Abs.
+3 Bst. e des Bildungsgesetzes 3) die Verordnung über die
+Kantonsbibliothek und die Schulbibliotheken (Bibliothekenverordnung)
+vom 7. September 19784) abgelöst und ausser Kraft gesetzt.
 2
+
+Die
+Ausführungsbestimmungen
+über
+die
+Benützung
+Kantonsbibliothek vom 9. Juli 19965) werden aufgehoben.
+Art. 14
+1
+
 3
 4
+5
 
-LB XXIV, 58; geändert durch Nachtrag vom 18. Mai 1998, in Kraft seit 1. Juni 1998
-(LB XXV, 86), Nachtrag vom 24. April 2001, in Kraft seit 1. Juni 2001 (ABl 2001, 562),
-Nachtrag vom 28. Januar 2003, in Kraft seit 1. Februar 2003 (ABl 2003, 91), und
-Nachtrag vom 9. März 2004, in Kraft seit 1. Mai 2004 (ABl 2004, 279)
-GDB 451.51
-Fassung gemäss Nachtrag vom 28. Januar 2003
-Fassung von Abs. 2 gemäss Nachtrag vom 9. März 2004
+der
+
+Inkrafttreten
+
+Diese Ausführungsbestimmungen treten am 1. Dezember 2009 in Kraft.
+
+GDB 410.1
+OGS 1978, 45, OGS 1997, 32, OGS 2001, 83, OGS 2007, 13
+OGS 1997, 22, OGS 1999, 28, OGS 2001, 39, OGS 2003, 5, OGS 2004, 25
+5
+
+451.511
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+27.10.2009
+
+01.12.2009
+
+Erlass
+
+Erstfassung
+
+OGS 2009, 49
+
+6
+
+451.511
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+27.10.2009
+
+01.12.2009
+
+Erstfassung
+
+OGS 2009, 49
+
+7
