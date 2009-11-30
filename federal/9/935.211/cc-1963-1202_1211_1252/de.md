@@ -4,8 +4,8 @@ sr: "935.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/1202_1211_1252"
 title: "Verordnung vom 22. November 1963 über Schweiz Tourismus"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/1202_1211_1252/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-1202_1211_1252-20080101-de-pdf-a.pdf"
+version: "2009-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/1202_1211_1252/20091201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-1202_1211_1252-20091201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ Verordnung
 
 935.211
 
-vom 22. November 1963 (Stand am 1. Januar 2008)
+vom 22. November 1963 (Stand am 1. Dezember 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 4 Absatz 2 des Bundesgesetzes vom 21. Dezember 19552
-über die Schweizerische Verkehrszentrale,3
+über Schweiz Tourismus,3
 verordnet:
 
 I. Rechtsgrundlage, Sitz und Zweck
@@ -38,7 +38,7 @@ Art. 27
 Schweiz Tourismus untersteht der Oberaufsicht des Bundesrates, ausgeübt durch das
 Eidgenössische Volkswirtschaftsdepartement.
 
-AS 1963 1202
+AS 2001 1191
 1
 Ausdruck gemäss Ziff. IV 78 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477). Die Anpassung wurde im ganzen
@@ -46,9 +46,10 @@ Text vorgenommen.
 2
 SR 935.21
 3
-Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
+Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. Dez. 2009
+(AS 2009 5437).
 4
-SR 935.21
+Heute: Bundesgesetz
 5
 Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
 6
@@ -68,8 +69,7 @@ a.
 
 den Präsidenten;
 
-b.9 sechs Mitglieder des Vorstandes, und zwar einen Vertreter der allgemeinen
-Bundesverwaltung und fünf weitere, nicht der Bundesverwaltung angehörende Mitglieder;
+b.9 sechs Mitglieder des Vorstandes;
 c.
 
 aus der Mitte des Vorstandes den Vizepräsidenten;
@@ -80,11 +80,7 @@ den Obmann der Revisionsstelle.
 
 Art. 4
 Der Genehmigung durch den Bundesrat bedürfen:
-a.
-
-das Geschäftsreglement mit den Zuständigkeitsordnungen und den Regeln
-über die Stellvertretung in den Organen;
-
+a.10 das Geschäftsreglement;
 b.
 
 die Dienst- und Besoldungsordnung;
@@ -95,33 +91,47 @@ die Wahl des Direktors.
 
 III. Mitgliedschaft und Beiträge
 Art. 5
-1 Der Schweizerischen Verkehrszentrale können beitreten: öffentlich-rechtliche Kör-
+1 Schweiz Tourismus können beitreten:
 
-perschaften, Anstalten des Bundes und der Kantone, in der Schweiz ansässige juristische Personen, Personengesellschaften und natürliche Personen.
+a.
+
+öffentlich-rechtliche Körperschaften;
+
+b.
+
+Anstalten des Bundes und der Kantone;
+
+c.
+
+in der Schweiz ansässige juristische Personen, Personengesellschaften und
+natürliche Personen.11
+
 2 Über die Aufnahme entscheidet der Vorstand; das Rekursrecht an die Mitglieder-
 
-versammlung bleibt vorbehalten.10
-Art. 611
+versammlung bleibt vorbehalten.12
+Art. 613
 1 Der Jahresbeitrag beträgt mindestens 1400 Franken. Der Vorstand passt den Bei-
 
 trag periodisch der Teuerung an. Er kann mit den einzelnen Mitgliedern Vereinbarungen über zusätzliche finanzielle Leistungen abschliessen.
 2 Direkt anrechenbare Dienstleistungen werden in Absprache mit den Partnern fest-
 
 gelegt und in Rechnung gestellt.
-3 Die Mitglieder erhalten Vergünstigungen im Bereich der Angebotsberatung und der
-
-ausgeschriebenen Gemeinschaftsaktionen.
-
 8
 9
 10
 11
+12
+13
 
 2
 
 Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
-Fassung gemäss Ziff. IV 78 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
+Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. Dez. 2009
+(AS 2009 5437).
+Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. Dez. 2009
+(AS 2009 5437).
+Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. Dez. 2009
+(AS 2009 5437).
 Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
 Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
 
@@ -129,9 +139,13 @@ Schweiz Tourismus
 
 935.211
 
+3 Die Mitglieder erhalten Vergünstigungen im Bereich der Angebotsberatung und der
+
+ausgeschriebenen Gemeinschaftsaktionen.
+
 IV. Organisation
-Art. 712
-Die Organe der Schweizerischen Verkehrszentrale sind:
+Art. 714
+Die Organe von Schweiz Tourismus sind:15
 a.
 
 die Mitgliederversammlung;
@@ -149,7 +163,7 @@ d.
 die Revisionsstelle.
 
 1. Die Mitgliederversammlung
-Art. 813
+Art. 816
 1 Die ordentliche Mitgliederversammlung wird einmal im Jahr vom Vorstand unter
 
 Bekanntgabe der Traktanden einberufen. Sie wird vom Präsidenten geleitet.
@@ -162,19 +176,19 @@ schriftlich einzuberufen.
 Art. 10
 1 Jedes Mitglied hat eine Stimme. Es erhält für finanzielle Leistungen, die über den
 
-Jahresbeitrag hinausgehen, für je 1400 Franken eine weitere Stimme.14
+Jahresbeitrag hinausgehen, für je 1400 Franken eine weitere Stimme.17
 2 Kein Mitglied darf mehr als den fünften Teil aller in der Mitgliederversammlung
 
 vertretenen Stimmrechte auf sich vereinigen.
-Art. 11
-Die Mitgliederversammlung ist ohne Rücksicht auf die Zahl der vertretenen Stimmrechte beschlussfähig. Sie beschliesst und wählt mit der absoluten Mehrheit der
-abgegebenen gültigen Stimmen.
 
-12
-13
 14
+15
+16
+17
 
 Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
+Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. Dez. 2009
+(AS 2009 5437).
 Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
 Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
 
@@ -184,7 +198,10 @@ Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
 
 Dienstleistungsgewerbe
 
-Art. 1215
+Art. 11
+Die Mitgliederversammlung ist ohne Rücksicht auf die Zahl der vertretenen Stimmrechte beschlussfähig. Sie beschliesst und wählt mit der absoluten Mehrheit der
+abgegebenen gültigen Stimmen.
+Art. 1218
 Die Mitgliederversammlung:
 a.
 
@@ -208,21 +225,29 @@ e.
 wählt zwei Mitglieder und zwei Ersatzmitglieder der Revisionsstelle.
 
 2. Der Vorstand
-Art. 1316
+Art. 1319
 1 Der Vorstand besteht aus dem Präsidenten und zwölf Mitgliedern.
 2 Bei der Wahl der Mitglieder des Vorstandes ist auf eine angemessene Vertretung
 
 der touristischen Gebiete und Leistungsträger zu achten.
-Art. 1417
+Art. 1420
 1 Der Vorstand:
+
+18
+19
+20
+21
+
+4
 
 a.
 
 schlägt dem Bundesrat den Präsidenten zur Wahl vor;
 
-b.
+b.21
 
-erlässt das Geschäftsreglement mit den Zuständigkeitsordnungen;
+erlässt das Geschäftsreglement mit den Zuständigkeitsordnungen und den
+Regeln über die Stellvertretung in den Organen;
 
 c.
 
@@ -236,78 +261,80 @@ e.
 
 genehmigt den Marketingplan und den Voranschlag.
 
-2 Der Vorstand lädt die Mitglieder einmal jährlich zu einer konsultativen Konferenz
-
-ein («Schweizer Tourismustag»). An der Konferenz wird die Marketingstrategie
-begutachtet und auf die übrigen Kommunikations- und Marketinganstrengungen
-abgestimmt.
-3 Der Vorstand fördert die Zusammenarbeit mit den freiwilligen Beitragszahlern
-
-(«Schweizer Tourismusrat»).
-
-15
-16
-17
-
-4
-
 Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
 Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
 Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
+Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. Dez. 2009
+(AS 2009 5437).
 
 Schweiz Tourismus
 
 935.211
 
-3. ...
-Art. 15–1718
+2 Der Vorstand lädt die Mitglieder von Schweiz Tourismus einmal jährlich zu einer
 
-4. Die Geschäftsstelle und die Vertretungen19
-Art. 1820
+konsultativen Konferenz ein. An der Konferenz wird die Marketingstrategie begutachtet und auf die übrigen Kommunikations- und Marketinganstrengungen abgestimmt.22
+3 Der Vorstand fördert die Zusammenarbeit mit den freiwilligen Beitragszahlern
+
+(«Schweizer Tourismusrat»).
+
+3. …
+Art. 15–1723
+
+4. Die Geschäftsstelle und die Vertretungen24
+Art. 1825
 1 Die Geschäftsstelle unterhält Vertretungen im Ausland und eine Vertretung für die
 Schweiz im Inland.
 2 Die Vertretungen tragen den Namen «Schweiz Tourismus» in der jeweiligen Lan-
 
 dessprache.
-Art. 19
-Der Geschäftsstelle steht ein Direktor vor, der nach Statuten und Reglementen die
-Geschäfte der Schweizerischen Verkehrszentrale leitet.
+Art. 1926
+Der Geschäftsstelle steht ein Direktor oder eine Direktorin vor, der oder die nach
+Statuten und Reglementen die Geschäfte von Schweiz Tourismus leitet.
 
-5. Die Revisionsstelle21
-Art. 2022
+5. Die Revisionsstelle27
+Art. 2028
 1 Die Revisionsstelle prüft die Jahresrechnung und die Bilanz und berichtet schriftlich dem Vorstand zuhanden der ordentlichen Mitgliederversammlung.
 2 Die Revisionsstelle besteht aus dem vom Bundesrat ernannten Obmann, zwei Mit-
 
 gliedern und zwei Ersatzmitgliedern, die von der Mitgliederversammlung für die Zeit
 der Amtsdauer des Vorstandes gewählt werden. Wiederwahl ist zulässig.
-3 Die Rechte und Pflichten der Revisionsstelle richten sich im Übrigen nach dem
-
-Obligationenrecht23 (Art. 728–730).
-
-6. Finanzielles und Rechnungsführung
-Art. 21
-1 Die Einnahmen der Schweizerischen Verkehrszentrale setzen sich zusammen aus:
-
-a.
-18
-19
-20
-21
 22
 23
+24
+25
+26
+27
+28
 
-Beiträgen des Bundes;
-
+Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. Dez. 2009
+(AS 2009 5437).
 Aufgehoben durch Ziff. I der V vom 26. April 1995 (AS 1995 1385).
 Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
 Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
+Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. Dez. 2009
+(AS 2009 5437).
 Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
 Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
-SR 220
 
 5
 
 935.211
+
+Dienstleistungsgewerbe
+
+3 Die Rechte und Pflichten der Revisionsstelle richten sich im Übrigen nach dem
+
+Obligationenrecht29 (Art. 728–730).
+
+6. Finanzielles und Rechnungsführung
+Art. 21
+1 Die Einnahmen von Schweiz Tourismus setzen sich zusammen aus:30
+
+a.
+
+Beiträgen des Bundes;
+
 b.
 
 den Jahresbeiträgen;
@@ -326,18 +353,16 @@ Abgeltungen für direkt anrechenbare Dienstleistungen;
 
 f.
 
-Schenkungen.24
-
-Dienstleistungsgewerbe
+Schenkungen.31
 
 2 Die Ausgaben sollen sich im Rahmen der Einnahmen und des Voranschlages hal-
 
 ten.
 3 Für die Verbindlichkeiten haftet Schweiz Tourismus allein mit seinem Vermögen.
 
-Art. 22
+Art. 2232
 Geschäftsjahr ist das Kalenderjahr. Für die Buchführung und die Bilanzierung sind
-die Artikel 957–964 sowie die Artikel 665–669 des Obligationenrechts25 entsprechend anwendbar.26
+die Artikel 957–963 sowie 662–674 des Obligationenrechts33 entsprechend anwendbar.
 Art. 23
 Wird Schweiz Tourismus aufgehoben oder aufgelöst, so verfügt der Bundesrat über
 das Vermögen und regelt das Liquidationsverfahren.
@@ -346,27 +371,47 @@ V. Schlussbestimmung
 Art. 24
 1 Diese Verordnung tritt am 1. Dezember 1963 in Kraft. Sie ersetzt das Organisati-
 
-onsstatut vom 8. Juni 196027.
+onsstatut vom 8. Juni 196034.
+29
+30
+31
+32
+33
+34
+
+6
+
+SR 220
+Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. Dez. 2009
+(AS 2009 5437).
+Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
+Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. Dez. 2009
+(AS 2009 5437).
+SR 220
+In der AS nicht veröffentlicht.
+
+Schweiz Tourismus
+
+935.211
+
 2 Die Zusammensetzung des Vorstandes und des Ausschusses ist auf Beginn der
 
 nächsten Amtsdauer (1. Januar 1965) diesen Vorschriften anzupassen.
 
-Schlussbestimmungen der Änderung vom 26. April 199528
+Schlussbestimmungen der Änderung vom 26. April 199535
 1 Der bisherige Vorstand wird aufgelöst.
 2 Die Mitglieder des bisherigen Ausschusses werden zu Mitgliedern des neuen Vor-
 
 standes. Ihre Amtsdauer endet am 31. Dezember 1996.
 
-24
-25
-26
-27
-28
+35
 
-6
-
-Fassung gemäss Ziff. I der V vom 26. April 1995 (AS 1995 1385).
-SR 220
-Fassung des zweiten Satzes gemäss Ziff. der V vom 26. April 1995 (AS 1995 1385).
-In der AS nicht veröffentlicht.
 AS 1995 1385
+
+7
+
+935.211
+
+8
+
+Dienstleistungsgewerbe
