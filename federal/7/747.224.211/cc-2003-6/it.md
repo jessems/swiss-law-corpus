@@ -4,8 +4,8 @@ sr: "747.224.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/6"
 title: "Ordinanza del DATEC del 26 settembre 2002 sull'applicazione delle prescrizioni di polizia per la navigazione sulla sezione del Reno tra Basilea e Rheinfelden"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/6/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-6-20080101-it-pdf-a.pdf"
+version: "2009-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/6/20091201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-6-20091201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,15 +13,15 @@ format: "pdf"
 Ordinanza del DATEC
 sulla messa in vigore del regolamento di polizia
 per la navigazione sul Reno tra Basilea e Rheinfelden
-del 26 settembre 2002 (Stato 1° gennaio 2008)
+del 26 settembre 2002 (Stato 1° dicembre 2009)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni,
-visto l’articolo 28 capoverso 1 della legge federale del 3 ottobre 19751 sulla
-navigazione interna;
-visti gli articoli 2 e 7 della Convenzione del 10 maggio 18792 tra la Svizzera e il
-Granducato di Baden relativamente alla navigazione sul Reno da Neuhausen fin
-sotto a Basilea,
+visto l’articolo 28 capoverso 1 della legge federale del 3 ottobre 19751
+sulla navigazione interna;
+visti gli articoli 2 e 7 della Convenzione del 10 maggio 18792 tra la Svizzera e
+il Granducato di Baden relativamente alla navigazione sul Reno da Neuhausen
+fin sotto a Basilea,
 ordina:
 Art. 1
 
@@ -53,10 +53,11 @@ d.
 
 il regolamento del 4 marzo 19996 concernente il rilascio delle patenti radar;
 
-e.
+e.–g …7
+h.
 
-le prescrizioni del 31 maggio 19907 concernenti il colore e l’intensità luminosa dei fuochi di bordo come anche l’ammissione di fanali di segnalazione
-per la navigazione sul Reno;
+le prescrizioni temporanee emanate in base ai regolamenti menzionati alle
+lettere a–c;
 
 RU 2003 26
 1
@@ -72,7 +73,8 @@ RS 747.224.141
 6
 RS 747.224.123
 7
-RS 747.224.112
+Abrogate dal n. II dell’O del DATEC del 9 feb. 2009, con effetto dal 1° dic. 2009
+(RU 2009 1271).
 
 1
 
@@ -80,28 +82,15 @@ RS 747.224.112
 
 Navigazione sul Reno
 
-f.
-
-le prescrizioni del 19 maggio 19898 concernenti i requisiti minimi e le
-modalità di prova degli impianti radar per la navigazione sul Reno;
-
-g.
-
-le prescrizioni del 19 maggio 19899 concernenti i requisiti minimi e le modalità di prova degli indicatori di velocità di virata per la navigazione sul
-Reno;
-
-h.
-
-le prescrizioni temporanee emanate in base ai regolamenti menzionati alle
-lettere a–c;
-
 i.
 
-l’ordinanza del 28 novembre 198510 concernente l’attribuzione del timbro o
-della menzione trilingui ai barcaioli renani;
+…8
 
-j.11 il regolamento del 25 novembre 200412 concernente il personale addetto alla
+j.9
+
+il regolamento del 25 novembre 200410 concernente il personale addetto alla
 sicurezza nella navigazione per passeggeri.
+
 2 Le prescrizioni dell’allegato alla presente ordinanza che divergono dalle regole
 
 contenute nei regolamenti e nelle prescrizioni citati al capoverso 1 prevalgono su
@@ -117,10 +106,10 @@ presente ordinanza.
 2 Per navigazione con imbarcazioni minute si intende la navigazione con le imbarca-
 
 zioni di cui al paragrafo 1.01 lettera m del regolamento di polizia per la navigazione
-sul Reno del 1° dicembre 199313.
+sul Reno del 1° dicembre 199311.
 3 Le prescrizioni della presente ordinanza che divergono da quelle dell’ordinanza
 
-dell’8 novembre 197814 sulla navigazione interna prevalgono su quest’ultima.
+dell’8 novembre 197812 sulla navigazione interna prevalgono su quest’ultima.
 Art. 4
 
 Traghetti
@@ -137,19 +126,29 @@ Navi delle autorità
 Le navi delle autorità non soggiacciono alle disposizioni degli atti menzionati
 all’articolo 2 né a quelle dell’allegato alla presente ordinanza, nella misura in cui ciò
 sia necessario all’espletamento di compiti amministrativi.
+Art. 6
+
+Riconoscimento di autorizzazioni
+
+1 Se non è disposto altrimenti, sono riconosciuti ai sensi della presente ordinanza
+
+anche i seguenti documenti rilasciati dalle autorità competenti:
+1.
+
 8
 9
 10
 11
 12
-13
-14
 
 2
 
-RS 747.224.114.1
-RS 747.224.114.2
-[RU 1986 855, 1992 283, 1994 1770. RU 2003 3489 art. 1 lett. a]
+i certificati d’ispezione, i permessi, gli attestati e le altre autorizzazioni che
+sono stati rilasciati per il Reno a valle del ponte «Mittlere Rheinbrücke» a
+Basilea in conformità delle prescrizioni enunciate all’articolo 2, nonché,
+
+Abrogata dal n. II dell’O del DATEC del 9 feb. 2009, con effetto dal 1° dic. 2009
+(RU 2009 1271).
 Nuovo testo giusta il n. I dell’O del DATEC del 9 giu. 2005, in vigore dal 1° gen. 2006
 (RU 2005 4921).
 RS 747.224.132
@@ -159,26 +158,13 @@ RS 747.201.1
 Messa in vigore del regolamento di polizia
 per la navigazione sul Reno tra Basilea e Rheinfelden
 
-Art. 6
+2.
 
 747.224.211
 
-Riconoscimento di autorizzazioni
-
-1 Se non è disposto altrimenti, sono riconosciuti ai sensi della presente ordinanza
-
-anche i seguenti documenti rilasciati dalle autorità competenti:
-1.
-
-i certificati d’ispezione, i permessi, gli attestati e le altre autorizzazioni che
-sono stati rilasciati per il Reno a valle del ponte «Mittlere Rheinbrücke» a
-Basilea in conformità delle prescrizioni enunciate all’articolo 2, nonché
-
-2.
-
-le licenze di navigazione di cui all’articolo 13 della legge federale del 3 ottobre 197515 sulla navigazione interna e le ammissioni di cui all’articolo 14.01
+le licenze di navigazione di cui all’articolo 13 della legge federale del 3 ottobre 197513 sulla navigazione interna e le ammissioni di cui all’articolo 14.01
 dell’ordinanza della Commissione internazionale della navigazione del
-13 gennaio 197616 per la navigazione sul lago di Costanza.
+13 gennaio 197614 per la navigazione sul lago di Costanza.
 
 2 Il capoverso 1 non è applicabile alle autorizzazioni per viaggi unici.
 
@@ -192,35 +178,40 @@ per il proprio territorio, dell’esecuzione della presente ordinanza, fatta ris
 disposizioni che seguono. Essi designano le autorità competenti.
 2 Per l’esecuzione del regolamento di polizia per la navigazione sul Reno del 1° di-
 
-cembre 199317 è prescritto in particolare:
+cembre 199315 è prescritto in particolare:
 a.
 
 le prescrizioni di portata generale emanate dalle autorità cantonali nell’ambito dell’articolo 1.22 numeri 1 e 2 del regolamento di polizia per la navigazione sul Reno del 1° dicembre 1993 devono essere pubblicate e comunicate
-all’Ufficio federale dei trasporti18;
+all’Ufficio federale dei trasporti16;
 
 b.
 
 è salva la facoltà dell’Ufficio federale dei trasporti di emanare prescrizioni
 temporanee adottate in conformità dell’articolo 1.22 numero 3 del regolamento di polizia per la navigazione sul Reno del 1° dicembre 1993.
 
-3 Per l’esecuzione del regolamento del 18 maggio 199419 per l’ispezione dei battelli
+3 Per l’esecuzione del regolamento del 18 maggio 199417 per l’ispezione dei battelli
 del Reno è prescritto in particolare che:
 
-a.20 l’autorità competente di cui all’articolo 2.01 del regolamento del 18 maggio
+a.18 l’autorità competente di cui all’articolo 2.01 del regolamento del 18 maggio
 1994 per l’ispezione dei battelli del Reno sono i Porti Renani Svizzeri;
 b.
 
+è salva la facoltà dell’Ufficio federale dei trasporti di emanare prescrizioni
+temporanee adottate in conformità dell’articolo 1.06 del regolamento del
+18 maggio 1994 per l’ispezione dei battelli del Reno.19
+
+4 Per l’esecuzione dell’ADNR20 è prescritto in particolare che:
+
+13
+14
 15
 16
+
 17
 18
 
 19
 20
-
-è salva la facoltà dell’Ufficio federale dei trasporti di emanare prescrizioni
-temporanee adottate in conformità dell’articolo 1.06 del regolamento del 18
-maggio 1994 per l’ispezione dei battelli del Reno.21
 
 RS 747.201
 RS 747.223.1
@@ -232,6 +223,9 @@ RS 747.224.131
 Nuovo testo giusta il n. I 9 dell’O del DATEC del 22 nov. 2007 concernente gli
 adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
 (RU 2007 7069).
+Nuovo testo giusta il n. I dell’O del DATEC del 9 giu. 2005, in vigore dal
+1° gen. 2006 (RU 2005 4921).
+RS 747.224.141
 
 3
 
@@ -239,13 +233,12 @@ adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 
 
 Navigazione sul Reno
 
-4 Per l’esecuzione dell’ADNR22 è prescritto in particolare che:
-
-a.23 i Porti Renani Svizzeri sono incaricati dell’esecuzione dell’ADNR, fatte salve le prescrizioni della lettera b;
+a.21 i Porti Renani Svizzeri sono incaricati dell’esecuzione dell’ADNR, fatte
+salve le prescrizioni della lettera b;
 b.
 
 le autorità competenti ai sensi dei seguenti numeri dell’ADNR sono:
-1.24 l’Ufficio federale dei trasporti per i numeri:
+1.22 l’Ufficio federale dei trasporti per i numeri:
 1.5.1.1.1
 
 2.
@@ -255,8 +248,8 @@ le autorità competenti ai sensi dei seguenti numeri dell’ADNR sono:
 
 1.5.1.1.2
 
-1.8.4
 1.8.1.6
+1.8.4
 (in collaborazione
 con i Porti Renani
 Svizzeri)
@@ -299,33 +292,31 @@ l’Ispettorato federale delle merci pericolose per i numeri:
 9.3.3.12.7
 9.3.3.23.5
 
-c.25 i risultati degli esami effettuati dalle autorità competenti sono comunicati ai
+c.23 i risultati degli esami effettuati dalle autorità competenti sono comunicati ai
 Porti Renani Svizzeri;
 d.
 
-alle attività delle autorità competenti sono applicate le relative tariffe.26
+alle attività delle autorità competenti sono applicate le relative tariffe.24
 
-5 Per l’esecuzione del regolamento del 25 novembre 200427 concernente il personale
+5 Per l’esecuzione del regolamento del 25 novembre 200425 concernente il personale
 
 addetto alla sicurezza nella navigazione per passeggeri è prescritto in particolare
 che:
+è salva la facoltà dell’Ufficio federale dei trasporti di emanare prescrizioni temporanee adottate in conformità dell’articolo 1.04 del regolamento del 25 novembre 2004
+concernente il personale addetto alla sicurezza nella navigazione per passeggeri.26
 
 21
+
 22
+
 23
 
 24
-
 25
-
 26
-27
 
 4
 
-Nuovo testo giusta il n. I dell’O del DATEC del 9 giu. 2005, in vigore dal
-1° gen. 2006 (RU 2005 4921).
-RS 747.224.141
 Nuovo testo giusta il n. I 9 dell’O del DATEC del 22 nov. 2007 concernente gli
 adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 1° gen. 2008
 (RU 2007 7069).
@@ -338,15 +329,15 @@ adeguamenti connessi all’istituzione dei Porti Renani Svizzeri, in vigore dal 
 Nuovo testo giusta il n. I dell’O del DATEC del 9 giu. 2005, in vigore dal 1° gen. 2006
 (RU 2005 4921).
 RS 747.224.132
+Nuovo testo giusta il n. I dell’O del DATEC del 9 giu. 2005, in vigore dal 1° gen. 2006
+(RU 2005 4921).
 
 Messa in vigore del regolamento di polizia
 per la navigazione sul Reno tra Basilea e Rheinfelden
 
-747.224.211
-
-è salva la facoltà dell’Ufficio federale dei trasporti di emanare prescrizioni temporanee adottate in conformità dell’articolo 1.04 del regolamento del 25 novembre 2004
-concernente il personale addetto alla sicurezza nella navigazione per passeggeri.28
 Art. 8
+
+747.224.211
 
 Ostacoli alla navigazione
 
@@ -357,7 +348,7 @@ Art. 9
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 2 aprile 199829 sulla messa in vigore del regolamento di polizia per
+L’ordinanza del 2 aprile 199827 sulla messa in vigore del regolamento di polizia per
 la navigazione sul Reno tra Basilea e Rheinfelden è abrogata.
 Art. 10
 
@@ -365,11 +356,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2003.
 
-28
-29
+27
 
-Nuovo testo giusta il n. I dell’O del DATEC del 9 giu. 2005, in vigore dal 1° gen. 2006
-(RU 2005 4921).
 [RU 1998 1650, 1999 1570, 2000 3008]
 
 5
@@ -378,7 +366,7 @@ Nuovo testo giusta il n. I dell’O del DATEC del 9 giu. 2005, in vigore dal 1°
 
 Navigazione sul Reno
 
-Allegato30
+Allegato28
 
 Sezione 1:
 Prescrizioni particolari per la sezione del Reno compresa fra il ponte
@@ -405,7 +393,7 @@ Risucchio e urto d’onda
 1 Sulla sezione del Reno compresa tra il ponte «Mittlere Rheinbrücke» a Basilea e il
 
 ponte-strada di Rheinfelden le navi, ad eccezione delle imbarcazioni minute sprovviste di mezzi di propulsione meccanica devono, senza pregiudizio dell’articolo 6.20
-del regolamento di polizia per la navigazione sul Reno del 1° dicembre 199331,
+del regolamento di polizia per la navigazione sul Reno del 1° dicembre 199329,
 navigare il più possibile al centro della corrente per non danneggiare le rive e per
 evitare gli effetti nocivi dei risucchi e delle onde.
 2 Le imbarcazioni minute con mezzi propri di propulsione meccanica devono adat-
@@ -423,11 +411,11 @@ conca di Birsfelden quando il livello dell’acqua raggiunge o supera i 7,90 m a
 limnimetro di Basilea-Rheinhalle.
 2 La navigazione delle imbarcazioni minute è vietata sulla sezione del Reno compre-
 
-sa tra l’avamporto a monte della conca di Birsfelden e il ponte stradale di Rheinfelden quando il livello dell’acqua raggiunge o supera i 7,90 m al limnimetro di Basi-
+sa tra l’avamporto a monte della conca di Birsfelden e il ponte stradale di Rheinfelden quando il livello dell’acqua raggiunge o supera i 7,90 m al limnimetro di Basile-
 
-30
+28
 
-31
+29
 
 6
 
@@ -442,7 +430,7 @@ per la navigazione sul Reno tra Basilea e Rheinfelden
 
 747.224.211
 
-lea-Rheinhalle; la navigazione delle grandi imbarcazioni è vietata quando il livello
+a-Rheinhalle; la navigazione delle grandi imbarcazioni è vietata quando il livello
 dell’acqua raggiunge o supera gli 8,20 m al limnimetro di Basilea-Rheinhalle.
 3 L’autorità competente può concedere deroghe per l’area portuale e i luoghi di tra-
 
@@ -461,7 +449,7 @@ senza persone a bordo.
 
 nautico su sezioni appositamente segnalate e alla velocità massima di 40 km/h. La
 segnalazione avviene mediante le tavole E 17 di cui all’allegato 7 del regolamento di
-polizia per la navigazione sul Reno del 1° dicembre 199332.
+polizia per la navigazione sul Reno del 1° dicembre 199330.
 3 La pratica dello sci nautico sulle sezioni di cui al capoverso 2 è autorizzata solo:
 
 1.
@@ -498,7 +486,7 @@ rimorchiatore nel passare davanti ad altre imbarcazioni, galleggianti o bagnanti
 bordo del natante si trova un persona idonea incaricata di sorvegliare lo sciatore
 nautico. Questa persona assiste il conduttore e sorveglia lo sciatore nautico e il percorso che egli deve seguire.
 
-32
+30
 
 RS 747.224.111
 
@@ -526,7 +514,7 @@ Navi rimorchianti
 1 Per poter effettuare operazioni di rimorchio, le navi munite di un mezzo di propul-
 
 sione meccanica devono corrispondere alle esigenze fissate agli articoli 16.05 e
-16.07 del regolamento del 18 maggio 199433 per l’ispezione dei battelli del Reno.
+16.07 del regolamento del 18 maggio 199431 per l’ispezione dei battelli del Reno.
 2 Per rimorchiare in direzione discendente possono essere impiegati soltanto i rimor-
 
 chiatori e i rimorchiatori a spinta autorizzati; è ammessa una sola unità rimorchiata.
@@ -555,10 +543,10 @@ Art. 9
 
 Velocità minima
 
-Per le navi munite di un mezzo di propulsione meccanica e per i convogli rimorchiati o spinti, la velocità minima è di 4 km/h rispetto alla riva in direzione ascendente, senza pregiudizio dell’articolo 6.20 del regolamento di polizia per la navigazione sul Reno del 1° dicembre 199334.
+Per le navi munite di un mezzo di propulsione meccanica e per i convogli rimorchiati o spinti, la velocità minima è di 4 km/h rispetto alla riva in direzione ascendente, senza pregiudizio dell’articolo 6.20 del regolamento di polizia per la navigazione sul Reno del 1° dicembre 199332.
 
-33
-34
+31
+32
 
 8
 
@@ -577,11 +565,11 @@ Rheinbrücke» e «Eisenbahnbrücke» a Basilea
 
 1 Le navi ascendenti, che devono essere munite d’una segnaletica supplementare in
 
-conformità dell’articolo 3.14 numeri 1 a 3 del regolamento di polizia per la navigazione sul Reno del 1° dicembre 199335, possono navigare sulla sezione del Reno
+conformità dell’articolo 3.14 numeri 1 a 3 del regolamento di polizia per la navigazione sul Reno del 1° dicembre 199333, possono navigare sulla sezione del Reno
 compresa tra i ponti «Mittlere Rheinbrücke» e «Eisenbahnbrücke» a Basilea solo
 con un rimorchio di rinforzo. Sono dispensate da quest’obbligo le navi che non sono
 cariche e le navi a doppio scafo conformemente ai numeri 9.1.0.80 a 9.1.0.99 e 9.3.2
-a 9.3.2.99 del regolamento del 29 novembre 200136 per il trasporto di materie pericolose sul Reno (ADNR).
+a 9.3.2.99 del regolamento del 29 novembre 200134 per il trasporto di materie pericolose sul Reno (ADNR).
 2 Se
 
 il livello d’acqua raggiunge o supera i 7,00 m al limnimetro di BasileaRheinhalle, le navi e i convogli spinti da un solo motore devono munirsi d’un rimorchio di rinforzo per poter navigare sulla sezione del Reno compresa tra i ponti «Mittlere Rheinbrücke» e «Eisenbahnbrücke» a Basilea. Le navi utilizzate come rimorchio di rinforzo devono essere spinte da più motori.
@@ -596,10 +584,10 @@ Art. 10bis
 Prescrizioni supplementari sulla sezione compresa tra i ponti
 «Mittlere Rheinbrücke» e «Eisenbahnbrücke» a Basilea
 
-1 Nel caso in cui il capitolo 23 del regolamento del 18 maggio 199437 per l’ispezione
+1 Nel caso in cui il capitolo 23 del regolamento del 18 maggio 199435 per l’ispezione
 dei battelli del Reno esige un equipaggio minimo di due persone per le navi che
 devono essere munite d’una segnaletica supplementare in conformità dell’articolo 3.14 numeri 1 a 3 del regolamento di polizia per la navigazione sul Reno del
-1° dicembre 199338, la seconda persona deve trovarsi nella timoneria in caso di
+1° dicembre 199336, la seconda persona deve trovarsi nella timoneria in caso di
 navigazione ascendente o discendente sulla sezione del Reno compresa tra i ponti
 «Mittlere Rheinbrücke» e «Eisenbahnbrücke» a Basilea.
 2 Nel caso in cui il capitolo 23 del regolamento del 18 maggio 1994 per l’ispezione
@@ -609,10 +597,10 @@ che devono essere munite d’una segnaletica supplementare in conformità dell�
 posto di ormeggio in caso di navigazione ascendente sulla sezione del Reno compresa tra i ponti «Mittlere Rheinbrücke» e «Eisenbahnbrücke» a Basilea. In caso di
 navigazione discendente, una seconda persona deve trovarsi nella timoneria.
 
+33
+34
 35
 36
-37
-38
 
 RS 747.224.111
 RS 747.224.141
@@ -625,9 +613,9 @@ RS 747.224.111
 
 Navigazione sul Reno
 
-3 In questo contesto, i titolari d’una patente del Reno superiore, che sono riconosciu-
+3 In questo contesto, i titolari d’una patente del Reno superiore, che sono ricono-
 
-ti come piloti dalle competenti autorità, non sono considerati membri dell’equipaggio minimo.
+sciuti come piloti dalle competenti autorità, non sono considerati membri dell’equipaggio minimo.
 Art. 11
 
 Restrizioni alla navigazione
@@ -668,24 +656,24 @@ navi nell’avamporto a monte della conca di Birsfelden.
 4 Se una luce rossa è accesa in direzione ascendente al km 155,00 presso l’impianto
 
 di segnalamento situato sulla riva sinistra a monte dell’imbocco dell’Ergolz, è vietata l’entrata a tutte le navi nell’avamporto a monte della conca di Augst.
-Art. 13
-
-Rotta da seguire a monte della conca di Birsfelden
-
-1 Dopo l’uscita dalla conca di Birsfelden fino al km 162,00, le navi ascendenti
-
-devono tenere la riva destra dell’idrovia.
 
 10
 
 Messa in vigore del regolamento di polizia
 per la navigazione sul Reno tra Basilea e Rheinfelden
 
+Art. 13
+
 747.224.211
 
+Rotta da seguire a monte della conca di Birsfelden
+
+1 Dopo l’uscita dalla conca di Birsfelden fino al km 162,00, le navi ascendenti
+
+devono tenere la riva destra dell’idrovia.
 2 L’inizio della sezione in cui è prescritta la rotta da seguire è indicata presso la testa
 
-a monte della conca di Birsfelden mediante la segnaletica dell’idrovia B. 3 a (allegato 7) del regolamento di polizia per la navigazione sul Reno del 1° dicembre 199339.
+a monte della conca di Birsfelden mediante la segnaletica dell’idrovia B. 3 a (allegato 7) del regolamento di polizia per la navigazione sul Reno del 1° dicembre 199337.
 3 La fine della sezione in cui è prescritta la rotta da seguire è indicata sulla riva
 
 destra del Reno al km 162,00 mediante la segnaletica dell’idrovia E. 11 (allegato 7)
@@ -708,7 +696,7 @@ augst), le navi ascendenti devono tenere la riva destra dell’idrovia.
 2 L’inizio della sezione in cui è prescritta la rotta da seguire è indicata presso la testa
 
 a monte della conca di Augst mediante la segnaletica dell’idrovia B. 3 a (allegato 7)
-del regolamento di polizia per la navigazione sul Reno del 1° dicembre 199340.
+del regolamento di polizia per la navigazione sul Reno del 1° dicembre 199338.
 3 La fine della sezione in cui è prescritta la rotta da seguire è indicata sulla riva
 
 destra del Reno al km 154,42 (pontile traghetti) mediante la segnaletica dell’idrovia
@@ -728,17 +716,9 @@ che hanno intenzione di passare la conca rispettando il loro ordine di concata.
 4 Le navi ascendenti e discendenti devono annunciare al capo della conca il loro
 
 orario di arrivo approssimativo.
-Art. 16
 
-Concata al di fuori delle ore di esercizio delle conche
-
-1 Le navi che devono passare la conca al di fuori delle ore regolamentari devono
-
-essere annunciate al capo della conca entro le ore 19 al più tardi.
-2 L’annuncio non è più valido se l’ora indicata è superata di più di mezz’ora.
-
-39
-40
+37
+38
 
 RS 747.224.111
 RS 747.224.111
@@ -746,9 +726,16 @@ RS 747.224.111
 11
 
 747.224.211
+Art. 16
 
 Navigazione sul Reno
 
+Concata al di fuori delle ore di esercizio delle conche
+
+1 Le navi che devono passare la conca al di fuori delle ore regolamentari devono
+
+essere annunciate al capo della conca entro le ore 19 al più tardi.
+2 L’annuncio non è più valido se l’ora indicata è superata di più di mezz’ora.
 3 Se il viaggio in vista della concata annunciata non ha luogo o è interrotto, l’annun-
 
 cio deve essere immediatamente annullato.
@@ -800,10 +787,10 @@ Area comune di stazionamento alla rada Birsfelden/Au
 
 La seguente area di stazionamento è assegnata alle navi che non sono tenute ad
 issare un segnale conformemente all’articolo 3.14 del regolamento di polizia per la
-navigazione sul Reno del 1° dicembre 199341:
+navigazione sul Reno del 1° dicembre 199339:
 Area di stazionamento «Kantine», sulla riva sinistra, dal km 160,71 al km 161,09.
 
-41
+39
 
 12
 
@@ -821,7 +808,7 @@ infiammabili
 
 La seguente area di stazionamento è assegnata alle navi che sono tenute ad issare un
 segnale conformemente all’articolo 3.14 numero 1 del regolamento di polizia per la
-navigazione sul Reno del 1° dicembre 199342:
+navigazione sul Reno del 1° dicembre 199340:
 Area di stazionamento «Waldhaus», sulla riva sinistra, dal km 161,17 al km 161,32.
 Art. 22
 
@@ -858,7 +845,7 @@ felden, le navi possono stazionare soltanto ad una larghezza.
 
 monte.
 
-42
+40
 
 RS 747.224.111
 
