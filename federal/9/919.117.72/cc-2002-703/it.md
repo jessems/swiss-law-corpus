@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordinanza del 30 ottobre 2002 concernente l'estensione delle misure di solidarietà delle organizzazioni di categoria e delle organizzazioni di produttori (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni di produttori, OOCOP)"
 short: "OOCOP"
 lang: "it"
-version: "2009-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20090315/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20090315-it-pdf-a.pdf"
+version: "2009-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20091201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20091201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle organizzazioni di categoria e delle organizzazioni
 di produttori
 (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
 di produttori, OOCOP)
-del 30 ottobre 2002 (Stato 15 marzo 2009)
+del 30 ottobre 2002 (Stato 1° dicembre 2009)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9 e 177 capoverso 1 della legge del 29 aprile 19981 sull’agricoltura
@@ -576,7 +576,8 @@ dell’Amministrazione i mezzi impiegati per ogni singola azienda.
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del 23 nov. 2005 (RU 2005 5581). Aggiornato dal
 n. I dell’O del 12 set. 2007 (RU 2007 4665), dal n. II dell’O del 14 nov. 2007 (RU 2007
-6465) e dal n. I O dell'O del 25 feb. 2009, in vigore dal 15 mar. 2009 (RU 2009 883).
+6465), dal n. I delle O del 25 feb. 2009 (RU 2009 883) e del 18 nov. 2009, in vigore dal
+1° dic. 2009 (RU 2009 5883).
 
 9
 
@@ -720,10 +721,11 @@ L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2011.
 
 D. Organizzazione di categoria Emmentaler Switzerland
 1. Importo dei contributi
-1. I produttori non membri devono versare a Emmentaler Switzerland (ES), quale
+1.1. I produttori non membri devono versare a Emmentaler Switzerland (ES), quale
 organizzazione di categoria ai sensi dell’articolo 2 capoverso 1, un contributo di
-17 centesimi per chilogrammo di Emmentaler fabbricato.
-1. Se il contributo è calcolato in base al quantitativo di latte trasformato in Emmentaler, è considerato un coefficiente di rendimento pari a 8,15.
+55 centesimi per chilogrammo di Emmentaler fabbricato.
+1.2. Se il contributo è calcolato in base al quantitativo di latte trasformato in
+Emmentaler, si considera un coefficiente di rendimento pari a 8,15.
 2. Utilizzazione dei contributi
 Il contributo versato conformemente al numero 1 deve essere impiegato per le
 misure seguenti:
@@ -837,7 +839,7 @@ le cui forme hanno un peso compreso fra 5 e 12 chilogrammi.
 4. Validità
 L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2011.
 
-F. ...
+F. …
 
 13
 
