@@ -4,8 +4,8 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Ordonnance du DEFR du 7 décembre 1998 sur les régimes douaniers préférentiels, les valeurs de rendement et les recettes standard"
 lang: "fr"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20090701-fr-pdf-a.pdf"
+version: "2009-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20091201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20091201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance du DFE
 sur les régimes douaniers préférentiels,
 les valeurs de rendement et les recettes standard1
-du 7 décembre 1998 (Etat le 1er juillet 2009)
+du 7 décembre 1998 (Etat le 1er décembre 2009)
 
 Le Département fédéral de l’économie,
 vu l’art. 20, al. 6, de la loi du 29 avril 1998 sur l’agriculture2,
@@ -1354,10 +1354,9 @@ Aliment pour animaux
 Numéro du tarif
 
 Pourcentage
-conformément
-à la recette standard
-pour la taxation
-douanière
+conformément à la
+recette standard pour la
+taxation douanière
 %
 
 Pois protéagineux
@@ -1369,12 +1368,11 @@ Riz en brisures
 Autres aliments pour animaux
 Graisse
 Mélasses
-Farine de poisson
 Son
-Protéine de pommes de terre
 Gluten de maïs
 Tourteaux de soja
-Tourteaux (pression et extraction) de colza
+Tourteaux (pression et extraction)
+de colza
 Prémélanges
 Amidons et fécules
 
@@ -1387,32 +1385,30 @@ Amidons et fécules
 1107.1013
 1502.0012
 1703.9091
-2301.2010
 2302.3020
-2303.1011
 2303.1018
 2304.0010
 2306.4110
+
+2.00
+24.00
+21.00
+1.00
+22.50
+2.00
+1.50
+0.50
+2.50
+1.50
+2.50
+13.50
+3.00
+
 2309.9082
 3505.1010
 
 2.00
-16.50
-18.00
-2.50
-16.00
-2.50
-4.50
-2.00
-3.00
 0.50
-4.50
-1.00
-3.00
-15.00
-3.00
-3.50
-2.50
 
 Total
 
@@ -1420,9 +1416,11 @@ Total
 
 12
 
-Introduite par le ch. II de l’O du DFE du 9 juin 2006 (RO 2006 2523).
-
 100.00
+
+Introduite par le ch. II de l’O du DFE du 9 juin 2006 (RO 2006 2523). Mise à jour
+selon le ch. I de l'O du DFE du 16 nov. 2009, en vigueur depuis le 1er déc. 2009
+(RO 2009 5881).
 
 Régime douanier préférentiel accordé aux aliments pour animaux
 et aux oléagineux
