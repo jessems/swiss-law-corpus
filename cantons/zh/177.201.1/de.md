@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.201.1"
 title: "Gesetz über die Verselbstständigung der Versicherungskasse für das Staatspersonal"
 lang: "de"
-version: "2007-05-01"
-source: "https://zh.odat.ch/cc/177.201.1-057.html"
+version: "2009-12-01"
+source: "https://zh.odat.ch/cc/177.201.1-101.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23444"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -37,7 +37,7 @@ Dieses Gesetz regelt:
 
 # II. Gründung der Vorsorgeeinrichtung
 
-###### § 3 Stiftungsurkunde
+###### § 3[^3] Stiftungsurkunde
 
 Der Regierungsrat erlässt die Stiftungsurkunde. Sie unterliegt der Genehmigung durch den Kantonsrat.
 
@@ -51,13 +51,11 @@ Der Regierungsrat gründet die Stiftung nach der Genehmigung der Stiftungsurkund
 
 # III. Beitritt zur Vorsorgeeinrichtung
 
-###### § 6 Kreis der Versicherten
+###### § 6[^4] Kreis der Versicherten
 
-<sup>1</sup> Der Staat versichert sein Personal in der Vorsorgeeinrichtung.
+<sup>1</sup> Der Staat versichert sein Personal sowie die Mitglieder des Regierungsrates, die Mitglieder der obersten kantonalen Gerichte und die Ombudsperson in der Vorsorgeeinrichtung.
 
-<sup>2</sup> Die Verordnung regelt die berufliche Vorsorge der Mitglieder des Regierungsrates. Sie unterliegt der Genehmigung durch den Kantonsrat.
-
-<sup>3</sup> Die Vorsorgeeinrichtung kann mit folgenden Organisationen Anschlussvereinbarungen abschliessen und deren Angestellte dadurch in die Vorsorgeeinrichtung aufnehmen:
+<sup>2</sup> Die Vorsorgeeinrichtung kann mit folgenden Organisationen Anschlussvereinbarungen abschliessen und deren Angestellte dadurch in die Vorsorgeeinrichtung aufnehmen:
 
 - a. Zürcherische Gemeinden, andere öffentlichrechtliche Körperschaften und gemeinnützige Institutionen mit Sitz im Kanton sowie mit diesen wirtschaftlich oder finanziell eng verbundene Institutionen und Unternehmungen,
 - b. Institutionen und Unternehmungen, die mit dem Staat wirtschaftlich oder finanziell eng verbunden sind.
@@ -105,8 +103,8 @@ Die Vorsorgeeinrichtung übernimmt auf den Zeitpunkt der Übertragung der Aktive
 
 ###### § 13 Änderung bisherigen Rechts
 
-- a. Die Begriffe «Versicherungskasse für das Staatspersonal» und «Beamtenversicherungskasse» werden in folgenden Bestimmungen durch «Vorsorgeeinrichtung für das Staatspersonal» ersetzt: . . .[^3]
-- b. Das Personalgesetz vom 27. September 1998 wird wie folgt geändert: . . .[^3]
+- a. Die Begriffe «Versicherungskasse für das Staatspersonal» und «Beamtenversicherungskasse» werden in folgenden Bestimmungen durch «Vorsorgeeinrichtung für das Staatspersonal» ersetzt: . . .[^5]
+- b. Das Personalgesetz vom 27. September 1998 wird wie folgt geändert: . . .[^5]
 
 ###### § 14 Vollzug und Aufhebung bisherigen Rechts
 
@@ -116,4 +114,6 @@ Die Vorsorgeeinrichtung übernimmt auf den Zeitpunkt der Übertragung der Aktive
 
 [^1]: OS 58, 102. Inkrafttreten: 1. Mai 2007 (OS 62, 152).
 [^2]: ABl 2002, 822.
-[^3]: Text siehe OS 58, 102.
+[^3]: OS 62, 464. Mit Beschluss des Stiftungsrates der «BVK Personalvorsorge des Kantons Zürich» vom 27. September 2017 aufgehoben (OS 73, 167).
+[^4]: Fassung gemäss G über die Abgangsleistungen für die Mitglieder des Regierungsrates und der obersten kantonalen Gerichte vom 9. März 2009 (OS 64, 631; ABl 2009, 71). In Kraft seit 1. Dezember 2009.
+[^5]: Text siehe OS 58, 102.
