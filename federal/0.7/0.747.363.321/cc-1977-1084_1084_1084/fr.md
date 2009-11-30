@@ -4,8 +4,8 @@ sr: "0.747.363.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084"
 title: "Convention du 20 octobre 1972 sur le règlement international de 1972 pour prévenir les abordages en mer (avec règlement et annexes)"
 lang: "fr"
-version: "2008-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20080528/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20080528-fr-xml.xml"
+version: "2009-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20091201/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20091201-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>sur le règlement international de 1972<br>pour prévenir les abor
 
 Conclue à Londres le 20 octobre 1972<br>Approuvée par l’Assemblée fédérale le 24 septembre 1975[^1]<br>Instrument de ratification déposé par la Suisse le 30 décembre 1975<br>Entrée en vigueur pour la Suisse le 15 juillet 1977
 
-(État le 28 mai 2008)
+(État le 1<sup>er</sup> décembre 2009)
 
 Les parties à la présente Convention,
 
@@ -978,27 +978,30 @@ Annexe IV
 
 # Signaux de détresse
 
-1. Les signaux suivants, utilisés ou montrés ensemble ou séparément, traduisent la détresse et le besoin de secours:
+1. Les signaux suivants, utilisés ou montrés ensemble ou séparément, indiquent la détresse et le besoin d’assistance:
 
 - a) coup de canon ou autres signaux explosifs tirés à des intervalles d’une minute environ;
 - b) son continu produit par un appareil quelconque pour signaux de brume;
 - c) fusées ou bombes projetant des étoiles rouges lancées une à une à de courts intervalles;
-- d) signal émis par radiotélégraphie ou par tout autre système de signalisation, se composant du groupe **- - - — — — - - -** (S.O.S.) du code Morse;
-- e) signal radiotéléphonique consistant dans le mot «Mayday»;
-- f) signal de détresse N. C. du Code international de signaux;
+- d) signal émis par tout système de signalisation, constitué par le groupe **.** **.** **.** **<sup>_</sup>** **<sup>_</sup>** **<sup>_</sup>** **.** **.** **.** (SOS) du code Morse;
+- e) signal radiotéléphonique constitué par le mot «MAYDAY»;
+- f) signal de détresse NC du Code international de signaux;
 - g) signal consistant en un pavillon carré ayant, au-dessus ou en dessous, une boule ou un objet analogue;
 - h) flammes sur le navire (telles qu’on peut en produire en brûlant un baril de goudron, un baril d’huile, etc.);
 - i) fusée à parachute ou feu à main produisant une lumière rouge;
 - j) signal fumigène produisant une fumée de couleur orange;
 - k) mouvements lents et répétés de haut en bas des bras étendus de chaque côté;
-- l) signal d’alarme radiotélégraphique;
-- m) signal d’alarme radiotéléphonique;
-- n) signaux transmis par les radiobalises de localisation des sinistres;
-- o) signaux approuvés transmis par des systèmes de radiocommunication, y compris les répondeurs radar des embarcations ou radeaux de sauvetage.
+- l)
+  alerte de détresse émise par appel sélectif numérique (ASN) sur:
+  - i) la voie VHF 70, ou
+  - ii) les fréquences 2187,5 kHz, 8414,5 kHz, 4207,5 kHz, 6312 kHz, 12577 kHz ou 16804,5 kHz en MF/HF;
+- m) alerte de détresse dans le sens navire-côtière émise par la station terrienne de navire Inmarsat ou d’un autre prestataire de services mobiles par satellite;
+- n) signaux émis par les radiobalises de localisation des sinistres;
+- o) signaux approuvés émis par des systèmes de radiocommunications, y compris les répondeurs radar pour embarcations et radeaux de sauvetage.
 
-2. Est interdit l’usage de l’un quelconque des signaux ci-dessus, sauf dans le but d’indiquer un cas de détresse ou un besoin de secours, ainsi que l’usage d’autres signaux susceptibles d’être confondus avec l’un des signaux ci-dessus.
+2. Est interdit l’usage de l’un quelconque des signaux ci-dessus, sauf dans le but d’indiquer un cas de détresse ou un besoin d’assistance, ainsi que l’usage d’autres signaux susceptibles d’être confondus avec l’un des signaux ci-dessus.
 
-3. Il convient de prêter attention aux chapitres pertinents du Code international de signaux, au Manuel de recherche et de sauvetage à l’usage des navires de commerce et aux signaux suivants:
+3. Il convient de prêter attention aux chapitres pertinents du Code international de signaux, au Manuel international de recherche et de sauvetage aéronautiques et maritimes (volume III) et aux signaux suivants:
 
 - a) morceau de toile de couleur orange soit avec un carré et un cercle de couleur noire soit avec un autre symbole approprié (pour repérage aérien);
 - b) colorant.
