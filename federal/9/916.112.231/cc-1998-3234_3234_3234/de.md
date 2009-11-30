@@ -4,8 +4,8 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Verordnung des WBF vom 7. Dezember 1998 über Zollbegünstigungen, Ausbeuteziffern und Standardrezepturen"
 lang: "de"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20090701-de-pdf-a.pdf"
+version: "2009-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20091201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20091201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ausbeuteziffern und Standardrezepturen1
 
 916.112.231
 
-vom 7. Dezember 1998 (Stand am 1. Juli 2009)
+vom 7. Dezember 1998 (Stand am 1. Dezember 2009)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf Artikel 20 Absatz 6 des Landwirtschaftsgesetzes vom 29. April 19982
@@ -122,9 +122,8 @@ Die nach Artikel 2a berechneten Zollansätze werden vom 1. Juli 2009 bis zum
 
 2
 
-Eingefügt durch Ziff. I der V des EVD vom 9. Juni 2006 (AS 2006 2523). Fassung
-ge-mäss Ziff. I der V des EVD vom 25. Juni 2008, in Kraft seit 1. Juli 2009
-(AS 2008 3827). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+Eingefügt durch Ziff. I der V des EVD vom 9. Juni 2006 (AS 2006 2523). Fassung gemäss Ziff. I der V des EVD vom 25. Juni 2008, in Kraft seit 1. Juli 2009 (AS 2008 3827).
+Siehe auch die UeB dieser Änd. am Schluss des Textes.
 SR 632.10 Anhang
 Fassung gemäss Ziff. I der V des EVD vom 18. Dez. 2002 (AS 2003 131).
 AS 2008 3827
@@ -1353,9 +1352,7 @@ Bruchreis
 Übrige Futtermittel
 Fett
 Melasse
-Fischmehl
 Kleie
-Kartoffelprotein
 Maisgluten
 Sojaschrot
 Rapsschrot oder -kuchen
@@ -1371,9 +1368,7 @@ Stärke
 1107.1013
 1502.0012
 1703.9091
-2301.2010
 2302.3020
-2303.1011
 2303.1018
 2304.0010
 2306.4110
@@ -1381,22 +1376,20 @@ Stärke
 3505.1010
 
 2.00
-16.50
-18.00
-2.50
-16.00
-2.50
-4.50
-2.00
-3.00
-0.50
-4.50
+24.00
+21.00
 1.00
-3.00
-15.00
-3.00
-3.50
+22.50
+2.00
+1.50
+0.50
 2.50
+1.50
+2.50
+13.50
+3.00
+2.00
+0.50
 
 Total
 
@@ -1407,6 +1400,8 @@ Total
 100.00
 
 Eingefügt durch Ziff. II der V des EVD vom 9. Juni 2006 (AS 2006 2523).
+Bereinigt gemäss Ziff. I der V des EVD vom 16. Nov. 2009, in Kraft seit 1. Dez. 2009
+(AS 2009 5881).
 
 916.112.231
 
