@@ -1,46 +1,53 @@
 ---
 jurisdiction: "FR"
 number: "900.11"
-title: "Ausführungsreglement zum Gesetz über die Wirtschaftsförderung"
+title: "Ausführungsreglement über die Wirtschaftsförderung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/27968/de"
+version: "2009-12-01"
+source: "https://www.lexfind.ch/tolv/27969/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5977"
 format: "pdf"
 ---
 
 900.11
 Ausführungsreglement
-vom 8. Februar 1999
+vom 1. Dezember 2009
 
-zum Gesetz über die Wirtschaftsförderung (WFR)
+über die Wirtschaftsförderung (WFR)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Gesetz vom 3. Oktober 1996 über
+gestützt auf das Gesetz vom 3.
 Wirtschaftsförderung (WFG);
-auf Antrag der Volkswirtschafts-, Verkehrs- und Energiedirektion,
+auf Antrag der Volkswirtschaftsdirektion,
+
+Oktober
+
+1996
+
+über
 
 die
 
 beschliesst:
-1. Finanzierungsmassnahmen
+1. Zweck und Geltungsbereich
 Art. 1
-Art der Beiträge an Unternehmen
-Der Staat kann gemäss Artikel 7 des Gesetzes vom 3. Oktober 1996 über
-die Wirtschaftsförderung (das Gesetz) folgende finanzielle Beiträge
-gewähren:
+Dieses Reglement enthält die Ausführungsbestimmungen zum Gesetz über
+die Wirtschaftsförderung (das Gesetz) und regelt insbesondere die
+kantonalen Fördermassnahmen und das Verfahren für die Gewährung
+dieser Massnahmen.
+2. Finanzielle Massnahmen
+Art. 2
+
+Gründung, Ansiedlung und Erweiterung von Unternehmen
+a) Beitragsarten
+Der Staat kann folgende Beiträge gewähren:
 a) Zinskostenbeiträge;
 b) direkte finanzielle Beiträge.
-Art. 2
-Dauer der Unterstützung
-1 Die Dauer der finanziellen Unterstützung ist auf fünf Jahre beschränkt.
-2 Ausnahmsweise kann die Dauer der finanziellen Unterstützung vom
-Staatsrat verlängert werden.
+c) Bürgschaften.
 Art. 3
-Innovation
-Die Innovationsförderung gemäss Artikel 11 und 12 des Gesetzes muss
-den Unternehmen die Anpassung ihres Angebots an die Entwicklung und
-an neue Bedürfnisse des Marktes ermöglichen.
+b) Bedingungen und Modalitäten
+1 Die Zinskostenbeiträge und Bürgschaften werden nur für mittel- und
+langfristige Investitionskredite zur Durchführung eines Projekts vergeben.
 
 1
 
@@ -48,119 +55,310 @@ Wirtschaftsförderung – R
 
 900.11
 
+In Betracht fallen namentlich Kredite für den Kauf von Maschinen,
+Anlagen, Werkzeugen, Patenten, Lizenzen und Immobilien.
+2 Die Dauer der finanziellen Beiträge ist auf fünf Jahre beschränkt.
+3 Der Staatsrat kann die Dauer der finanziellen Beiträge ausnahmsweise
+verlängern; die Dauer der Bürgschaften ist jedoch gemäss Artikel 9 Abs. 2
+des Gesetzes beschränkt.
+4 Die Zinskostenbeiträge werden höchstens auf einem Drittel der
+anerkannten Investitionen gewährt.
+5 Die Bürgschaften beschränken sich auf höchstens ein Drittel der
+Investitionen und decken höchstens die Hälfte der gewährten Bankkredite.
 Art. 4
 
-Regionale Attraktivität:
-a) Investitionen allgemein
-1 Die Investitionshilfe gemäss Artikel 14 Abs. 1 des Gesetzes darf nur für
-Projekte gewährt werden, die, insbesondere durch die Schaffung von
-Arbeitsplätzen, einen wesentlichen Beitrag an die regionale wirtschaftliche
-Entwicklung leisten.
-2
-Es ist Sache des Staatsrats oder der Kommission für
-Wirtschaftsförderungsmassnahmen (die Kommission) zu bestimmen,
-welche Formen der Investition für Beiträge in Frage kommen.
-3 Die Unterstützung wird in Form von Darlehen gewährt; der Betrag der
-Darlehen darf höchstens 20 % der Kosten entsprechen, die gemäss
-geltender Praxis im Vollzug des Bundesgesetzes über Investitionshilfe für
-Berggebiete (IHG) angerechnet werden.
-4 Bei der Festlegung der Höhe und der Dauer der Beiträge werden die
-finanzielle Lage des Gesuchstellers, das Verhältnis zwischen der
-Investition und dem gesamten Investitionsvoranschlag der betroffenen
-Gemeinden sowie die Bedeutung des Projekts für die Region
-berücksichtigt.
+Innovationsförderung
+a) Arten von Beiträgen für Unternehmen
+1 Innovationsförderung wird in Form von direkten finanziellen Beiträgen
+geleistet.
+2 Sie richtet sich nach den Artikeln 11–13 des Gesetzes.
 Art. 5
-b) Erwerb und Erschliessung von Grundstücken
-1 Zinskostenbeiträge für den Erwerb und die Erschliessung von
-Grundstücken werden nur gewährt an Körperschaften oder Unternehmen,
-die eine Investition ohne kurzfristigen finanziellen Ertrag tätigen.
-2 Es werden nur anerkannte Arbeitszonen gemäss Sachplan der
-Arbeitszonen von kantonaler Bedeutung berücksichtigt. Eine Abweichung
-von diesem Grundsatz ist ausnahmsweise und in Abhängigkeit von der
-wirtschaftlichen Bedeutung eines Projekts für den Kanton möglich.
-3 Unter Erschliessung versteht man alle Arbeiten zur Geländegestaltung
-und zur Erstellung der grundlegenden Infrastruktur.
-4 Die Hilfe wird gewährt für Darlehen in der Höhe von höchstens zwei
-Dritteln der anrechenbaren Kosten gemäss geltender Praxis im IHGVollzug.
-5 Der Artikel 4 Abs. 4 dieses Reglements gilt für die Festlegung der Höhe
-und der Dauer der Beiträge.
+b) Bedingungen und Modalitäten
+Projekte für eine Innovation, eine Diversifizierung oder eine
+Umgestaltung der Prozesse müssen es den betreffenden Unternehmen
+erlauben, ihr Angebot an die Entwicklung und an neue Bedürfnisse des
+Markts anzupassen.
+2 Ausnahmsweise und je nach der finanziellen Lage der betreffenden
+Unternehmen und ihrer Bedeutung für die Region können die finanziellen
+Beiträge die Hälfte der anrechenbaren Projektkosten überschreiten.
+1
+
 Art. 6
-Gesuche
-1 Alle Gesuche um finanzielle Beiträge und alle notwendigen Unterlagen
-müssen
-der
-Wirtschaftsförderung
-Kanton
-Freiburg
-(die
-Wirtschaftsförderung) vor Ausführungsbeginn der entsprechenden
+
+Grundstücke und Gebäude für wirtschaftliche Tätigkeiten
+a) Beitragsarten
+Der Staat kann gestützt auf Artikel 15 des Gesetzes und auf die
+Bestimmungen der Bundesgesetzgebung über die Regionalpolitik folgende
+finanzielle Beiträge gewähren:
+a) direkte finanzielle Beiträge;
+b) Darlehen;
+c) Mietgarantien.
+
 2
 
 Wirtschaftsförderung – R
 
 900.11
 
-Projekte bzw. vor Erwerb der Grundstücke oder vor Beginn der
-Erschliessungsarbeiten eingereicht werden.
-2 Gesuchen um Beiträge zur Verbesserung der regionalen Attraktivität
-muss zudem eine Stellungnahme des regionalen Entwicklungsverbands
-beigelegt werden.
-2. Verfahren
 Art. 7
-Zahlungen
-Zinskostenbeiträge werden dem Kreditgeber ausbezahlt; der Artikel 11
-dieses Reglements ist anwendbar.
+b) Bedingungen und Modalitäten
+1 Es werden nur strategische Gebiete und die als von kantonaler Bedeutung
+anerkannten Gebiete gemäss Sachplan der Arbeitszonen von kantonaler
+Bedeutung berücksichtigt.
+2 Ein direkter finanzieller Beitrag kann in den strategischen Gebieten auch
+für Planungsstudien gewährt werden; höchstens zwei Drittel der Kosten
+sind anrechenbar.
+3 Die Erschliessung umfasst die Arbeiten zur Geländegestaltung und zur
+Erstellung der grundlegenden Infrastruktur sowie die dazugehörigen
+Studien.
+4 In Ausnahmefällen können an Private zur Förderung des Baus von
+Gebäuden Mietgarantien von höchstens der Hälfte der Jahresmieten (ohne
+Nebenkosten) für höchstens fünf Jahre vergeben werden.
 Art. 8
-Organisation der Kommission
-1 Die Kommission trifft sich auf Einladung des Präsidenten.
-2 Sie ist nur beratungsfähig, wenn die Mehrheit der Mitglieder anwesend
-ist.
-3 Sie trifft ihre Entscheide mit absoluter Mehrheit der abgegebenen
-Stimmen; Enthaltungen werden nicht berücksichtigt.
-4 Das Sekretariat der Kommission wird von der Wirtschaftsförderung
-geführt.
-3. Auskunftspflicht und Sanktionen
-Art. 9
-Verpflichtungen der Empfänger
-1 Unternehmen, die Beiträge erhalten, müssen der Wirtschaftsförderung
-während der ganzen Dauer der Beitragsleistung jeweils innerhalb von
-sechs Monaten nach Abschluss des Geschäftsjahres die Jahresrechnung
-unterbreiten.
-2 Wer Zinskostenbeiträge erhält, muss den Kreditgeber beauftragen, der
-Wirtschaftsförderung alle sechs Monate, und zwar bis zum 15. des Monats
-nach Fälligkeit, eine Zinsabrechnung zuzustellen. Die Belege werden
-mitsamt einem Kontoauszug der Abrechnung beigelegt.
-3 Wer Beiträge erhält, muss die Wirtschaftsförderung jährlich über den
-Personalbestand und dessen Entwicklung informieren.
-Art. 10
-Überprüfung des Entscheids
-Vom dritten Jahr nach Gewährung der Beiträge an besteht die Möglichkeit,
-den Entscheid und seine Auflagen und Bedingungen unter anderem
+
+c) Modalitäten der Darlehen zugunsten von Gemeinden oder
+Gemeindeverbänden
+1 In den strategischen Gebieten betragen die Darlehen höchstens zwei
+Drittel der Investitionskosten (Erwerb und Erschliessung von
+Grundstücken) und in den Arbeitszonen von kantonaler Bedeutung
+betragen sie höchstens ein Drittel der Investitionskosten (Erwerb und
+Erschliessung von Grundstücken).
+2 Ein günstiger Zins wird unter Berücksichtigung der Lage auf dem
+Kapitalmarkt bestimmt. Seine Höhe wird so festgelegt, dass er gegenüber
+den Marktzinsen attraktiv bleibt.
+3 Der Zinssatz kann über eine Verordnung periodisch an die Entwicklung
+des Kapitalmarkts angepasst werden. Für die laufende Periode wird er auf
+0 % festgelegt.
+4 Die Darlehensempfängerinnen und -empfänger liefern ausreichend
+Sicherheiten für die Rückzahlung.
+5 Das Darlehen ist ab Auszahlung des Gesamtbetrags in Jahresraten
+zurückzuzahlen, die sich maximal auf fünfzehn Jahre erstrecken können
+und im Verhältnis zu den realisierten Verkäufen stehen.
+6 Bis zu vier Fünftel des Darlehens werden im Verhältnis zu den
+Zahlungen der Empfängerin oder des Empfängers ausgezahlt; der Rest
+wird nach der Genehmigung der Schlussabrechnung des Baus ausgezahlt.
+
 3
 
 Wirtschaftsförderung – R
 
 900.11
 
-aufgrund der Entwicklung der Finanzlage und des Personalbestands zu
-überprüfen.
+Art. 9
+
+Regionale Innovationspolitik
+a) Beitragsarten
+Der Staat kann gestützt auf die Artikel 19b und 19c des Gesetzes und auf
+die Bestimmungen der Bundesgesetzgebung über die Regionalpolitik
+folgende finanzielle Beiträge gewähren:
+a) direkte finanzielle Beiträge;
+b) Darlehen.
+Art. 10
+b) Eigenkapital
+1 Mindestens ein Fünftel der anrechenbaren Kosten muss über Eigenkapital
+finanziert werden. Diese Eigenkapitalbeteiligung wird abhängig von der
+Finanzkraft der Empfängerin oder des Empfängers festgelegt.
+2 Die Entscheidbehörden können in konkreten Fällen Ausnahmen von
+dieser Mindestbeteiligung gewähren.
+3 Für Projekte, die bereits im Genuss anderer erheblicher Finanzhilfen des
+Staats stehen, werden keine finanziellen Beiträge geleistet.
 Art. 11
-Einstellung der Beitragszahlung und Rückforderung
-Werden die gewährten finanziellen Beiträge zweckentfremdet oder die
-Auflagen und Bedingungen nicht beachtet oder verschlechtert sich die
-finanzielle Lage des Empfängers deutlich, so kann der Staatsrat oder die
-Kommission die Beitragszahlung einstellen und die Rückzahlung der
-bereits geleisteten Zahlungen verlangen.
-4. Schlussbestimmungen
-Art. 12
-Aufhebung bisherigen Rechts
-Das Ausführungsreglement vom 23. März 1993 zum Gesetz über die
-regionale Wirtschaftsförderung (ARGRWF, SGF 902.11) wird
-aufgehoben.
-Art. 13
-Inkrafttreten und Veröffentlichung
-1 Dieses Reglement tritt am 1. März 1999 in Kraft.
-2 Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
-aufgenommen und im Sonderdruck herausgegeben.
+
+c) Modalitäten der Darlehen im Bereich der regionalen
+Innovationspolitik
+1 Ein günstiger Zins wird unter Berücksichtigung der Lage auf dem
+Kapitalmarkt bestimmt. Seine Höhe wird so festgelegt, dass er gegenüber
+den Marktzinsen attraktiv bleibt.
+2 Der Zinssatz kann über eine Verordnung periodisch an die Entwicklung
+des Kapitalmarkts angepasst werden. Für die laufende Periode wird er auf
+1 % festgelegt.
+3 Die Darlehensempfängerinnen und -empfänger liefern ausreichend
+Sicherheiten
+für
+die
+Rückzahlung,
+wie
+Grundpfandtitel,
+Versicherungspolicen, Bürgschaften oder Solidarverbindlichkeiten.
+4 Der Mindestbetrag für ein Darlehen liegt bei 100 000 Franken (Anteile
+des Bundes und des Kantons zusammengerechnet); die Laufzeit des
+Darlehens wird nach der Art des Projekts festgelegt. In der Regel beträgt
+die Laufzeit des Darlehens zehn Jahre. Sie kann höchstens bis zwanzig
+Jahre verlängert werden.
+5 Das Darlehen beläuft sich höchstens auf die Hälfte der anerkannten
+Infrastrukturkosten von privaten Projekten und höchstens auf zwei Drittel
+der anerkannten Infrastrukturkosten von öffentlichen Projekten oder von
+Projekten, die im Rahmen einer öffentlich–privaten Partnerschaft
+durchgeführt werden.
 
 4
+
+Wirtschaftsförderung – R
+
+900.11
+
+6
+
+Sobald der Gesamtbetrag ausgezahlt ist, muss das Darlehen in
+Jahresraten zurückgezahlt werden. Wird die finanzierte Infrastruktur
+veräussert, so muss das Darlehen jedoch vorzeitig zurückgezahlt werden.
+7 Bis zu vier Fünftel des Darlehens werden im Verhältnis zu den
+Zahlungen der Empfängerin oder des Empfängers ausgezahlt; der Rest
+wird nach der Genehmigung der Schlussabrechnung des Baus ausgezahlt.
+3. Verfahren
+Art. 12
+Gesuche
+Alle Gesuche um finanzielle Beiträge müssen zusammen mit allen
+notwendigen Unterlagen (insbesondere einem Geschäftsplan) der
+Wirtschaftsförderung Kanton Freiburg (die Wirtschaftsförderung)
+eingereicht werden, bevor mit der Ausführung der entsprechenden Projekte
+begonnen wird, die Grundstücke erworben werden oder mit den
+Erschliessungs- oder Bauarbeiten begonnen wird, andernfalls kann nicht
+auf sie eingetreten werden.
+Art. 13
+
+Organisation der Kommission für
+Wirtschaftsförderungsmassnahmen
+1 Das Sekretariat der Kommission für Wirtschaftsförderungsmassnahmen
+(die Kommission) wird von der Wirtschaftsförderung geführt.
+2 Im Übrigen gilt das Reglement über die Organisation und die
+Arbeitsweise der Kommissionen des Staates.
+4. Auskunftspflicht und Sanktionen
+Art. 14
+Pflichten der Beitragsempfängerinnen und -empfänger
+1 Unternehmen, die Beiträge nach den Artikeln 7, 9 und 11 des Gesetzes
+erhalten, müssen der Wirtschaftsförderung während der Dauer der
+Beitragsleistung jeweils innerhalb von sechs Monaten nach Abschluss des
+Geschäftsjahres ihre Jahresrechnungen sowie die Entwicklung ihres
+Personalbestands vorlegen.
+2 Empfängerinnen und Empfänger von Beiträgen nach den Artikeln 15 und
+19b des Gesetzes müssen während der Dauer der Beitragsleistung jährlich
+einen Zwischenbericht über den Fortschritt ihres Projekts vorlegen und
+nach Abschluss der Beitragsleistung einen Schlussbericht unterbreiten, der
+eine Schlussabrechnung des Projekts enthält.
+
+5
+
+Wirtschaftsförderung – R
+
+900.11
+
+Art. 15
+Einstellung der Beitragszahlung und Rückforderung
+Werden die gewährten finanziellen Beiträge zweckentfremdet oder die
+Auflagen und Bedingungen nicht beachtet, so kann der Staatsrat oder die
+Kommission die Beitragszahlung einstellen und die Rückzahlung der
+bereits geleisteten Zahlungen verlangen.
+5. Schlussbestimmungen
+Art. 16
+Aufhebung bisherigen Rechts
+Es werden aufgehoben:
+a) das Ausführungsreglement vom 8. Februar 1999 zum Gesetz über die
+Wirtschaftsförderung (WFR) (SGF 900.11);
+b) das Reglement vom 31. Oktober 2000 über Investitionshilfe für
+Berggebiete (IHGR) (SGF 901.11).
+Art. 17
+Inkrafttreten
+Dieses Reglement tritt am 1. Dezember 2009 in Kraft.
+
+6
+
+900.11
+
+Wirtschaftsförderung – R
+
+ANHÄNGE
+Massnahmen und Modalitäten gemäss Gesetz und Reglement über die Wirtschaftsförderung (WFG und WFR)
+
+Modalitäten
+Massnahmen
+
+1. Gründung, Ansiedlung und Erweiterung
+von Unternehmen
+
+Direkte A-FondsPerdu-Beiträge
+
+– abhängig von der Art des Projekts
+
+Zinskostenbeiträge
+
+– maximale Dauer: 5 Jahre (Ausnahmen möglich)
+
+2. Innovationsförderung
+– grundsätzlich höchstens für die Hälfte der Kosten
+– ausnahmsweise bis höchstens 4/5 der Kosten je
+nach der finanziellen Lage der Empfängerin oder
+des Empfängers und der Bedeutung des Projekts für
+die Region
+
+– höchstens für 1/3 der anerkannten Investitionen
+Bürgschaften
+
+– nur ausnahmsweise und subsidiär
+– maximale Dauer: 5 Jahre, ausnahmsweise 8 Jahre
+– höchstens für 1/3 der anerkannten Investitionen
+– höchstens für die Hälfte der gewährten Bankkredite
+
+7
+
+900.11
+
+Wirtschaftsförderung – R
+
+Modalitäten
+Massnahmen
+
+3. Grundstücke und Gebäude für wirtschaftliche
+Tätigkeiten
+
+Direkte A-FondsPerdu-Beiträge
+
+– Planungsstudien, nur in strategischen Gebieten, höchstens
+2/3 der Kosten
+
+Bürgschaften
+
+– Mietgarantien: nur ausnahmsweise für Privatpersonen zur
+Förderung der Bereitstellung von Gebäuden
+
+4. Regionale Innovationspolitik
+– Eigenkapitalbeteiligung: in der Regel mindestens
+1/5 der anrechenbaren Kosten je nach Finanzkraft
+der Empfängerin oder des Empfängers
+
+– höchstens für die Hälfte der Jahresmiete (ohne
+Nebenkosten)
+– Maximale Dauer: 5 Jahre
+Darlehen
+
+– zu Gunsten von Gemeinden oder Gemeindeverbänden für
+den Erwerb und die Erschliessung von Grundstücken und
+Immobilien (damit verbundene Studien und Arbeiten)
+
+– für touristische Infrastrukturprojekte
+
+– Zinssatz von 0 %, auf die Entwicklung des Kapitalmarkts
+anpassbar
+
+– ausreichend Sicherheiten erforderlich
+
+– höchstens 2/3 der Investitionskosten in strategischen
+Gebieten und höchstens 1/3 der Investitionskosten in
+Gebieten von kantonaler Bedeutung
+– Rückzahlung in Form von Jahresraten ab Auszahlung des
+gesamten Darlehens innerhalb einer Frist von höchstens
+15 Jahren und vorzeitige Rückerstattung im Verhältnis zu
+den Verkäufen
+
+– Zinssatz von 1 %, auf die Entwicklung des
+Kapitalmarkts anpassbar
+– übliche Dauer: 10 Jahre, höchstens 20 Jahre,
+abhängig von der Art des Projekts
+– Höhe des Darlehens: höchstens die Hälfte der
+Kosten von privaten Projekten und höchstens 2/3
+der Kosten für öffentliche Projekte oder für Projekte
+einer öffentlich-privaten Partnerschaft (PPP)
+– Rückzahlung in Form von Jahresraten ab
+Auszahlung des gesamten Darlehens
+
+8
