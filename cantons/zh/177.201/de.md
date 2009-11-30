@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.201"
 title: "Gesetz über die Versicherungskasse für das Staatspersonal"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/122524/de"
+version: "2009-12-01"
+source: "https://www.lexfind.ch/tolv/122528/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22102"
 format: "pdf"
 ---
@@ -16,17 +16,17 @@ Gesetz über die Versicherungskasse für das Staatspersonal
 Gesetz
 über die Versicherungskasse für das Staatspersonal
 (vom 6. Juni 1993)1
-§ 1. 1 Der Staat führt nach versicherungstechnischen Grundsätzen Geltungsbereich
-eine Versicherungskasse für das gesamte in seinem Dienst stehende
-Personal.
+§ 1. 1 Der Staat führt nach versicherungstechnischen Grund- Geltungsbereich
+sätzen eine Versicherungskasse für das gesamte in seinem Dienst
+stehende Personal sowie für die Mitglieder des Regierungsrates, die
+Mitglieder der obersten kantonalen Gerichte und die Ombudsperson.6
 2 Durch Vertrag mit zürcherischen Gemeinden, anderen öffentlichen und gemischtwirtschaftlichen Körperschaften und Anstalten,
 gemeinnützigen Institutionen, die ihren Sitz im Kanton haben, sowie
 Aktiengesellschaften, an denen der Staat massgeblich beteiligt ist,
 kann auch deren Personal in die Versicherungskasse aufgenommen
 werden.4
 § 2. Die Versicherungskasse ist eine im Register für berufliche Rechtsform
-Vorsorge eingetragene unselbstständige Anstalt des kantonalen
-öffentlichen Rechts.
+Vorsorge eingetragene unselbstständige Anstalt des kantonalen öffentlichen Rechts.
 § 3. Die Versicherungskasse bezweckt, die Versicherten und ihre Zweck
 Hinterbliebenen gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod zu versichern.
 § 4. Die Finanzdirektion kann mit anderen Vorsorgeeinrichtun- Freizügigkeitsgen Freizügigkeitsverträge bezüglich des Übertritts von Versicherten verträge
@@ -41,11 +41,9 @@ der Versicherungskasse fest.
 3 Die Statuten können an Stelle einer Freizügigkeitsleistung Rentenleistungen vorsehen, wenn Versicherte nach dem 50. Altersjahr
 unverschuldet nicht wieder gewählt oder entlassen werden und sie
 keine zumutbare Arbeit finden.
-§ 6. Die Versicherungsleistungen für die Mitglieder des Regie- Mitglieder des
-rungsrates werden durch eine Verordnung des Regierungsrates fest- Regierungsrates
-gelegt, welche der Genehmigung durch den Kantonsrat bedarf.
+§ 6.7
 
-1. 10. 08 - 62
+1. 1. 10 - 67
 
 1
 
@@ -142,8 +140,13 @@ In Kraft seit 1. Januar 1994, § 14 in Kraft seit 1. Januar 1993; (OS 52, 464).
 In Kraft seit 1. März 2000 (OS 56, 55).
 5 Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63,
 317).
+6 Fassung gemäss G über die Abgangsleistungen für die Mitglieder des Regierungsrates und der obersten kantonalen Gerichte vom 9. März 2009 (OS 64,
+631; ABl 2009, 71). In Kraft seit 1. Dezember 2009.
+7 Aufgehoben durch G über die Abgangsleistungen für die Mitglieder des
+Regierungsrates und der obersten kantonalen Gerichte vom 9. März 2009
+(OS 64, 631; ABl 2009, 71). In Kraft seit 1. Dezember 2009.
 2
 
-1. 10. 08 - 62
+1. 1. 10 - 67
 
 3
