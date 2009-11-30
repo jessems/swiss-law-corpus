@@ -4,8 +4,8 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Ordinanza del DEFR del 7 dicembre 1998 concernente le agevolazioni doganali, i valori di resa e le ricette standard"
 lang: "it"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20090701-it-pdf-a.pdf"
+version: "2009-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20091201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20091201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFE
 concernente le agevolazioni doganali, i valori di resa e le
 ricette standard1
-del 7 dicembre 1998 (Stato 1° luglio 2009)
+del 7 dicembre 1998 (Stato 1° dicembre 2009)
 
 Il Dipartimento federale dell’economia,
 visto l’articolo 20 capoverso 6 della legge del 29 aprile 19982 sull’agricoltura;
@@ -73,7 +73,9 @@ Ricette standard degli alimenti preparati per animali
 
 porzionalmente calcolata in funzione della ricetta standard degli alimenti preparati
 per animali menzionata nell’allegato 3.
-2 Per le merci della voce di tariffa 2309.9081 l’aliquota di dazio è proporzionalmente calcolata in funzione della ricetta standard degli alimenti preparati per animali
+2 Per le merci della voce di tariffa 2309.9081 l’aliquota di dazio è proporzionalmente
+
+calcolata in funzione della ricetta standard degli alimenti preparati per animali
 menzionata nell’allegato 3.
 Art. 3
 
@@ -122,7 +124,7 @@ quintale dal 1° luglio 2009 fino al 30 giugno 2011.
 Introdotto dal n. I dell’O del DFE del 9 giu. 2006 (RU 2006 2523). Nuovo testo giusta il
 n. I dell’O del DFE del 25 giu. 2008, in vigore dal 1° lug. 2009 (RU 2008 3827). Vedi
 anche la disp. trans. della modifica del 25 giu. 2008 alla fine del presente testo.
-RS 632.10, All.
+RS 632.10 allegato
 Nuovo testo giusta il n. I dell’O del DFE del 18 dic. 2002 (RU 2003 131).
 RU 2008 3827
 
@@ -1372,9 +1374,7 @@ Rotture di riso
 Altri alimenti per animali
 Grassi
 Melassa
-Farina di pesce
 Crusche
-Proteine di patate
 Glutine di granturco
 Residui solidi di soia
 Residui solidi o panelli di soia
@@ -1390,9 +1390,7 @@ Amidi e fecole
 1107.1013
 1502.0012
 1703.9091
-2301.2010
 2302.3020
-2303.1011
 2303.1018
 2304.0010
 2306.4110
@@ -1400,22 +1398,20 @@ Amidi e fecole
 3505.1010
 
 2.00
-16.50
-18.00
-2.50
-16.00
-2.50
-4.50
-2.00
-3.00
-0.50
-4.50
+24.00
+21.00
 1.00
-3.00
-15.00
-3.00
-3.50
+22.50
+2.00
+1.50
+0.50
 2.50
+1.50
+2.50
+13.50
+3.00
+2.00
+0.50
 
 Totale
 
@@ -1423,9 +1419,10 @@ Totale
 
 12
 
-Introdotto dal n. II dell’O del DFE del 9 giu. 2006 (RU 2006 2523).
-
 100.00
+
+Introdotto dal n. II dell’O del DFE del 9 giu. 2006 (RU 2006 2523). Aggiornato dal n. I
+dell'O del DFE del 16 nov. 2009, in vigore dal 1° dic. 2009 (RU 2009 5881).
 
 916.112.231
 
