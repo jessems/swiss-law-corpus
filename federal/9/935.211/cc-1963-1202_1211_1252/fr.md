@@ -4,8 +4,8 @@ sr: "935.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/1202_1211_1252"
 title: "Ordonnance du 22 novembre 1963 concernant Suisse Tourisme"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/1202_1211_1252/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-1202_1211_1252-20080101-fr-pdf-a.pdf"
+version: "2009-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/1202_1211_1252/20091201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1963-1202_1211_1252-20091201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ concernant Suisse tourisme1
 
 935.211
 
-du 22 novembre 1963 (Etat le 1er janvier 2008)
+du 22 novembre 1963 (Etat le 1er décembre 2009)
 
 Le Conseil fédéral suisse,
-vu l’art. 4, al. 2, de la loi fédérale du 21 décembre 19552
-concernant l’Office national suisse du tourisme,3
+vu l’art. 4, al. 2, de la loi fédérale du 21 décembre 1955 concernant Suisse
+Tourisme2,3
 arrête:
 
 I. Fondement juridique, siège et but
@@ -48,9 +48,10 @@ compte de cette modification dans tout le présent texte.
 2
 RS 935.21
 3
-Nouvelle teneur selon le ch. I de l’O du 26 avril 1995 (RO 1995 1385).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er déc. 2009
+(RO 2009 5437).
 4
-RS 935.21
+Actuellement "loi fédérale".
 5
 Nouvelle teneur selon le ch. I de l’O du 26 avril 1995 (RO 1995 1385).
 6
@@ -70,44 +71,49 @@ Art. 39
 Le Conseil fédéral nomme:
 a.
 
-Le président;
+le président;
 
-b.10 six membres du comité, à savoir un représentant de l’administration générale
-de la Confédération et cinq autres membres ne faisant pas partie de
-l’administration fédérale;
+b.10 six membres du comité;
 c.
 
-Le vice-président, choisi au sein du comité;
+le vice-président, choisi au sein du comité;
 
 d.
 
-Le chef de l’organe de révision.
+le chef de l’organe de révision.
 
 Art. 4
 Sont soumis à l’approbation du Conseil fédéral:
-a.
-
-Le règlement administratif, les règlements organiques et les règles applicables aux suppléants dans les organes;
-
+a.11 le règlement administratif;
 b.
 
-Le règlement de service et l’échelle des traitements applicable au personnel;
+le règlement de service et l’échelle des traitements applicable au personnel;
 
 c.
 
-La nomination du directeur.
+la nomination du directeur.
 
 III. Sociétaires et cotisations
 Art. 5
-1 Peuvent faire partie de Suisse Tourisme en qualité de sociétaires: les collectivités
+1 Peuvent faire partie de Suisse Tourisme:
 
-de droit public, les établissements de la Confédération et des cantons, de même que
-les personnes physiques et morales et les sociétés de personnes domiciliées en
-Suisse.
+a.
+
+les collectivités de droit public;
+
+b.
+
+les établissements de la Confédération et des cantons;
+
+c.
+
+les personnes physiques ou morales et les sociétés de personnes domiciliées
+en Suisse. 12
+
 2 Le comité se prononce sur leur admission, le droit de recours à l’assemblée géné-
 
-rale demeurant réservé.11
-Art. 612
+rale demeurant réservé.13
+Art. 614
 1 La cotisation annuelle s’élève au minimum à 1400 francs. Le comité adapte pério-
 
 diquement ce montant au renchérissement et conclut des accords portant sur des
@@ -115,20 +121,22 @@ prestations financières supplémentaires avec les différents membres.
 2 Les prestations de services directement imputables sont négociées avec les parte-
 
 naires et facturées.
-3 Les
-
-membres bénéficient d’avantages dans le domaine du conseil en matière
-d’offre et dans celui des campagnes communes faisant l’objet d’un appel d’offres.
-
 9
 10
 11
 12
+13
+14
 
 2
 
 Nouvelle teneur selon le ch. I de l’O du 26 avril 1995 (RO 1995 1385).
-Nouvelle teneur selon le ch. IV 78 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er déc. 2009
+(RO 2009 5437).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er déc. 2009
+(RO 2009 5437).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er déc. 2009
+(RO 2009 5437).
 Nouvelle teneur selon le ch. I de l’O du 26 avril 1995 (RO 1995 1385).
 Nouvelle teneur selon le ch. I de l’O du 26 avril 1995 (RO 1995 1385).
 
@@ -136,27 +144,32 @@ Suisse tourisme
 
 935.211
 
+3 Les
+
+membres bénéficient d’avantages dans le domaine du conseil en matière
+d’offre et dans celui des campagnes communes faisant l’objet d’un appel d’offres.
+
 IV. Organisation
-Art. 713
+Art. 715
 Les organes de Suisse Tourisme sont:
 a.
 
-L’assemblée générale;
+l’assemblée générale;
 
 b.
 
-Le comité;
+le comité;
 
 c.
 
-La direction;
+la direction;
 
 d.
 
-L’organe de révision.
+l’organe de révision.
 
 1. L’assemblée générale
-Art. 814
+Art. 816
 1 L’assemblée générale ordinaire siège une fois l’an sur convocation du comité, qui
 communique l’ordre du jour. Elle est dirigée par le président.
 2 Les assemblées générales extraordinaires sont convoquées sur proposition du Con-
@@ -168,7 +181,7 @@ réunion.
 Art. 10
 1 Chaque membre dispose d’une voix. Il lui est attribué une voix supplémentaire
 
-pour chaque tranche de 1400 francs qui dépasse la cotisation annuelle.15
+pour chaque tranche de 1400 francs qui dépasse la cotisation annuelle.17
 2 Un sociétaire ne peut réunir dans sa personne plus du cinquième des voix représen-
 
 tées à l’assemblée générale.
@@ -176,9 +189,9 @@ Art. 11
 L’assemblée générale délibère valablement quel que soit le nombre de voix représentées; elle prend ses décisions et procède aux élections à la majorité absolue des
 suffrages valablement exprimés.
 
-13
-14
 15
+16
+17
 
 Nouvelle teneur selon le ch. I de l’O du 26 avril 1995 (RO 1995 1385).
 Nouvelle teneur selon le ch. I de l’O du 26 avril 1995 (RO 1995 1385).
@@ -190,98 +203,100 @@ Nouvelle teneur selon le ch. I de l’O du 26 avril 1995 (RO 1995 1385).
 
 Services
 
-Art. 1216
+Art. 1218
 L’assemblée générale:
 a.
 
-Approuve le rapport de gestion et les comptes annuels;
+approuve le rapport de gestion et les comptes annuels;
 
 b.
 
-Statue sur les propositions présentées par écrit – au moins quatorze jours
+statue sur les propositions présentées par écrit – au moins quatorze jours
 avant l’assemblée générale – par des membres;
 
 c.
 
-Traite des affaires qui lui sont soumises par le comité;
+traite des affaires qui lui sont soumises par le comité;
 
 d.
 
-Elit six membres du comité;
+élit six membres du comité;
 
 e.
 
-Elit deux membres et deux suppléants de l’organe de révision.
+élit deux membres et deux suppléants de l’organe de révision.
 
 2. Le comité
-Art. 1317
+Art. 1319
 1 Le comité est composé du président et de douze membres.
 2 Lors de l’élection des membres du comité, il importe de veiller à ce que les régions
 touristiques du pays et les prestataires de service soient équitablement représentés.
 
-Art. 1418
+Art. 1420
 1 Le comité:
 
 a.
 
-Propose au Conseil fédéral l’élection du président et du vice-président;
+propose au Conseil fédéral l’élection du président et du vice-président;
 
-b.
-
-Edicte le règlement administratif et le régime des compétences;
-
+b.21 édicte le règlement administratif, lequel inclut les règlements organiques et
+les règles applicables aux suppléants dans les organes;
 c.
 
-Elit le directeur;
+élit le directeur;
 
 d.
 
-Edicte le règlement de service et établit l’échelle des traitements du personnel;
+édicte le règlement de service et établit l’échelle des traitements du personnel;
 
 e.
 
-Approuve le plan de marketing et le budget.
+approuve le plan de marketing et le budget.
 
-2 Le comité invite les membres à prendre part à une conférence consultative annuelle
+2 Le comité invite les membres de Suisse Tourisme à prendre part à une conférence
 
-(«Journée suisse du tourisme»). Lors de cette conférence, la stratégie commerciale
-est examinée et harmonisée avec les autres efforts en matière de communication et
-de marketing.
+consultative annuelle. Lors de cette conférence, la stratégie commerciale est examinée et harmonisée avec les autres efforts en matière de communication et de marketing. 22
 3 Le comité encourage la collaboration avec les cotisants volontaires («Conseil suisse
 
 du tourisme»).
 
-16
-17
 18
+19
+20
+21
+22
 
 4
 
 Nouvelle teneur selon le ch. I de l’O du 26 avril 1995 (RO 1995 1385).
 Nouvelle teneur selon le ch. I de l’O du 26 avril 1995 (RO 1995 1385).
 Nouvelle teneur selon le ch. I de l’O du 26 avril 1995 (RO 1995 1385).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er déc. 2009
+(RO 2009 5437).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er déc. 2009
+(RO 2009 5437).
 
 Suisse tourisme
 
 935.211
 
-3. ...
-Art. 15 à 1719
+3. …
+Art. 15 à 1723
 
-4. La direction et les représentations20
-Art. 1821
+4. La direction et les représentations24
+Art. 1825
 1 La direction entretient des représentations à l’étranger et une représentation en
 
 Suisse.
 2 Elles portent le nom de «Suisse tourisme» dans la langue du pays où elles sont
 
 établies.
-Art. 19
-A la tête de l’office se trouve un directeur qui gère les affaires de Suisse Tourisme
-dans le cadre des dispositions statutaires et réglementaires.
+Art. 1926
+La direction est dirigée par un directeur qui gère les affaires de Suisse Tourisme dans
+le cadre des dispositions statutaires et réglementaires.
 
-5. L’organe de révision22
-Art. 2023
+5. L’organe de révision27
+Art. 2028
 1 L’organe de révision vérifie les comptes annuels et le bilan et adresse un rapport
 
 écrit sur ses constatations à l’assemblée générale ordinaire, par l’entremise du comité.
@@ -291,18 +306,21 @@ suppléants nommés par l’assemblée générale pour la durée du mandat du co
 Tous sont rééligibles.
 3 Les droits et obligations de l’organe de révision sont par ailleurs régis par le code
 
-des obligations24 (art. 728 à 730).
+des obligations29 (art. 728 à 730).
 
-19
-20
-21
-22
 23
 24
+25
+26
+27
+28
+29
 
 Abrogés par le ch. I de l’O du 26 avril 1995 (RO 1995 1385).
 Nouvelle teneur selon le ch. I de l’O du 26 avril 1995 (RO 1995 1385).
 Nouvelle teneur selon le ch. I de l’O du 26 avril 1995 (RO 1995 1385).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er déc. 2009
+(RO 2009 5437).
 Nouvelle teneur selon le ch. I de l’O du 26 avril 1995 (RO 1995 1385).
 Nouvelle teneur selon le ch. I de l’O du 26 avril 1995 (RO 1995 1385).
 RS 220
@@ -319,34 +337,34 @@ Art. 21
 
 a.
 
-Des contributions de la Confédération;
+des contributions de la Confédération;
 
 b.
 
-Des cotisations annuelles;
+des cotisations annuelles;
 
 c.
 
-Du produit de l’activité commerciale de Suisse Tourisme;
+du produit de l’activité commerciale de Suisse Tourisme;
 
 d.
 
-Des cotisations volontaires;
+des cotisations volontaires;
 
 e.
 
-Des indemnités pour les prestations de service directement imputables;
+des indemnités pour les prestations de service directement imputables;
 
 f.
 
-Des dons.25
+des dons.30
 
 2 Les dépenses se maintiendront dans les limites des recettes et du budget.
 3 L’actif de la corporation répond seul des dettes de Suisse Tourisme.
 
-Art. 22
-L’exercice social coïncide avec l’année civile. Les art. 957 à 964 et 665 à 669 du
-code des obligations26 s’appliquent à la comptabilité et à l’établissement du bilan.27
+Art. 2231
+L’exercice comptable coïncide avec l’année civile. Les art. 957 à 963 et 662 à 674 du
+code des obligations32 s’appliquent à la comptabilité et à l’établissement du bilan.
 Art. 23
 En cas de suppression ou de dissolution de Suisse Tourisme, le Conseil fédéral prend
 les mesures nécessaires pour l’emploi de l’actif ou sa liquidation et arrête la procédure à suivre.
@@ -355,34 +373,35 @@ V. Dispositions finales
 Art. 24
 1 La présente ordonnance entre en vigueur le 1er décembre 1963. Elle remplace les
 
-statuts du 8 juin 196028.
+statuts du 8 juin 196033.
 2 La composition du comité et du bureau devra être adaptée aux nouvelles prescrip-
 
 tions pour le début de la prochaine période administrative (1er janvier 1965).
 
-25
-26
-27
-28
+30
+31
+32
+33
 
 6
 
 Nouvelle teneur selon le ch. I de l’O du 26 avril 1995 (RO 1995 1385).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er déc. 2009
+(RO 2009 5437).
 RS 220
-Nouvelle teneur de la phrase selon le ch. I de l’O du 26 avril 1995 (RO 1995 1385).
 Non publiés au RO.
 
 Suisse tourisme
 
 935.211
 
-Dispositions finales de la modification du 26 avril 199529
+Dispositions finales de la modification du 26 avril 199534
 1 Le comité actuel est dissous.
 2 Les membres du bureau actuel deviennent membres du nouveau comité. La durée
 
 de leur mandat expire le 31 décembre 1996.
 
-29
+34
 
 RO 1995 1385
 
