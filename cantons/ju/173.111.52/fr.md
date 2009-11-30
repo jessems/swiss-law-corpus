@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.111.52"
 title: "Directives relatives au soutien en matière de formation et de perfectionnement professionnels du personnel de l'Etat"
 lang: "fr"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/50720/fr"
+version: "2009-12-01"
+source: "https://www.lexfind.ch/tolv/50722/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9585"
 format: "pdf"
 ---
@@ -112,25 +112,28 @@ IV.
 
 MODALITES DE SOUTIEN
 
-a) Du point de vue du temps :
-- Le personnel peut bénéficier, en fonction du type et du lieu de
-formation, d’un total maximal de 10 jours payés, par année, destinés à
-sa formation. Au-delà des 10 jours par an, l’employé peut demander au
-Gouvernement, avec un préavis du chef de service, respectivement du
-chef de département, et du Service du personnel, des congés payés ou
-non payés ou encore une réduction de son temps de travail.
+a)3) Du point de vue du temps :
+- Avec l'accord de son supérieur hiérarchique et du Service du
+personnel, le personnel peut bénéficier, en fonction du type et du lieu
+de formation, d’un total maximal de 10 jours payés, par année,
+destinés à sa formation. Au-delà des 10 jours par an, l’employé peut
+demander au Gouvernement, avec un préavis du chef de service,
+respectivement du chef de département, et du Service du personnel,
+des congés payés ou non payés ou encore une réduction de son
+temps de travail.
 Tout octroi de congés payés par le Gouvernement fait l’objet d’un
 arrêté réglant les conditions de remboursement en cas de départ
 anticipé ou d’arrêt de la formation.
 - Une journée de formation, indépendamment du taux d’occupation, est
-comptabilisée à raison de 8h36, quel que soit le lieu de la formation.
-Une demi-journée est comptabilisée à raison de 4h18.
+comptabilisée à raison de 8h12, quel que soit le lieu de la formation.
+Une demi-journée est comptabilisée à raison de 4h06.
 b) Du point de vue des finances de cours :
-Le financement éventuel des cours est du ressort du service auquel est
-rattaché le collaborateur en recourant au budget de formation continue
-dudit service. Tout financement au-delà de 3 000 francs fait l’objet d’une
-convention réglant les conditions de remboursement en cas de départ
-anticipé ou d’arrêt de la formation.
+L'éventuelle prise en charge du financement des cours n'a lieu qu'avec
+l'accord du Service du personnel et du service auquel est rattaché le
+collaborateur en recourant au budget de formation continue dudit service.
+Tout financement au-delà de 3 000 francs (dépenses prises en charge au
+sens de la lettre d) fait l’objet d’un arrêté réglant les conditions de
+remboursement en cas de départ anticipé ou d’arrêt de la formation.3)
 Les taxes d’examen peuvent être prises en charge selon les mêmes
 modalités que les finances de cours.
 Les frais de déplacement, de repas et/ou d’hôtel sont indemnisés de la
@@ -141,20 +144,21 @@ Répartition entre l’employeur et l’employé :
 Les cours indispensables à l’exercice de la fonction sont pris en charge
 intégralement par l'employeur.
 Les cours présentant un intérêt tant pour l’employeur que pour l’employé
-sont soutenus au minimum à 50 % par l’employeur (50 % des frais de
-formation et 50 % du temps mis à disposition). En cas d’intérêt manifeste
-et prépondérant de l’Etat en fonction de la mission de la personne et du
-type de formation, le Gouvernement peut, sur préavis du chef de service,
-respectivement du chef de département, de la personne demanderesse
-et du Service du personnel, décider la prise en charge jusqu’à 75 %
-(75 % des frais de formation et 75 % du temps mis à disposition).
+sont soutenus au minimum à 50 % par l’employeur. En cas d’intérêt
+manifeste et prépondérant de l’Etat en fonction de la mission de la
+personne et du type de formation, le Gouvernement peut, sur préavis du
+chef de service, respectivement du chef de département, de la personne
+demanderesse et du Service du personnel, décider la prise en charge
+jusqu’à 75 %. En principe, le pourcentage de prise en charge s'applique
+tant aux frais de formation qu'au temps mis à disposition.3)
+
+3
+
+173.111.52
 Les cours ne présentant pas d’intérêt pour l’employeur ne font l’objet
 d’aucune prise en charge par celui-ci, ni financière, ni par bonification de
 temps de travail. L'employeur peut cependant accorder des congés non
 payés dans la mesure où l'organisation du service le permet.
-3
-
-173.111.52
 d) Dépenses prises en charge :
 Les dépenses qui peuvent être prises en charge par l'Etat sont : les frais
 de cours, les taxes d'examen, les frais de déplacement et/ou
@@ -203,15 +207,14 @@ b) En cas de départ anticipé, l’employé rembourse les frais engagés par
 l’employeur proportionnellement à la durée obligatoire d’emploi postformation non effectuée.
 c) L’employé qui interrompt sa formation sans juste motif est tenu au
 remboursement de la somme investie par l’employeur.
-d) L’Etat renonce totalement ou partiellement au remboursement, lorsque la
-formation ou l’activité professionnelle doit être interrompue pour des
-raisons de force majeure (changement fondamental dans l’organisation
-familiale, maladie, accident, invalidité, …).
 
 4
 
 173.111.52
-
+d) L’Etat renonce totalement ou partiellement au remboursement, lorsque la
+formation ou l’activité professionnelle doit être interrompue pour des
+raisons de force majeure (changement fondamental dans l’organisation
+familiale, maladie, accident, invalidité, …).
 VI.
 
 ARBITRAGE ET SITUATIONS DE DESACCORD
@@ -235,8 +238,14 @@ Le chancelier : Sigismond Jacquod
 
 1)
 2)
+3)
 
 RSJU 173.11
 RSJU 173.111
+Nouvelle teneur selon le ch. I des directives du 1er décembre 2009
 
 5
+
+173.111.52
+
+6
