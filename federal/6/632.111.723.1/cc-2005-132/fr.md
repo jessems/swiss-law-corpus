@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordonnance du DFF du 27 janvier 2005 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2009-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20091101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20091101-fr-pdf-a.pdf"
+version: "2009-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20091201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20091201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 27 janvier 2005 (Etat le 1er novembre 2009)
+du 27 janvier 2005 (Etat le 1er décembre 2009)
 
 Le Département fédéral des finances,
 vu l’art. 4, al. 1 et 6, al. 1 et 2, de l’ordonnance du 22 décembre 2004
@@ -154,13 +154,13 @@ MMP
 VMP
 BUT
 
-187,95
-291,80
+152,20
+281,60
 607,30
 
-209,30
-365,60
-822,55
+176,45
+328,95
+786,60
 
 0,00
 0,00
@@ -168,8 +168,8 @@ BUT
 
 (eUE = cUE + d )
 
-187,95
-291,80
+152,20
+281,60
 607,30
 
 (e monde = c monde + d )
@@ -179,9 +179,9 @@ Suisse – autres pays et
 aide intérieure
 fr./100 kg
 
-209,30
-365,60
-822,55
+176,45
+328,95
+786,60
 
 3. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est inférieur à 1,04:
@@ -192,8 +192,8 @@ graisse du lait en relation avec la protéine du lait est inférieur à 1,04:
 
 2
 
-Mise à jour selon le ch. I des O du DFF du 26 fév. 2009 (RO 2009 861), du 14 oct. 2009
-(RO 2009 5199) et du 5 nov. 2009, en vigueur depuis le 1er nov. 2009 (RO 2009 5693).
+Mise à jour selon le ch. I des O du DFF du 26 fév. 2009 (RO 2009 861) et du 7 déc. 2009,
+en vigueur depuis le 1er déc. 2009 (RO 2009 6737).
 RS 632.10 annexe
 Les différences de prix Suisse – UE correspondent aux différences de prix pour la poudre
 de lait écrémé, la poudre de lait entier et le beurre reprises dans le prot. no 2 du
@@ -232,11 +232,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-599,80
+661,70
 
 =
 
-543,40
+438,30
 
 Autres exportations7
 
@@ -267,11 +267,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-825,80
+776,70
 
 =
 
-603,50
+508,00
 
 4. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est égal ou supérieur à 1,04:
@@ -302,11 +302,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-735,70
+736,20
 
 =
 
-402,10
+360,70
 
 Autres exportations8
 
@@ -336,11 +336,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-997,90
+955,30
 
 =
 
-424,60
+322,20
 
 Sous réserve de l’art. 2, al. 2.
 Sous réserve de l’art. 2, al. 2.
@@ -385,6 +385,11 @@ de base autres que celles du lait
 Les taux des contributions à l’exportation pour les produits agricoles de base suivants s’élèvent à:
 Numéro du tarif des douanes
 
+Taux en fr. par 100 kg
+Pour les exportations vers les Pour les exportations
+Etats membres de l’UE
+vers les autres pays
+
 0408. 1110/1190
 1910/1990
 9110/9190
@@ -419,13 +424,6 @@ ex
 
 4
 
-Taux en fr. par 100 kg
-Pour les exportations vers
-les Etats membres de l’UE
-
-Pour les exportations
-vers les autres pays
-
 215.15
 82.95
 156.73
@@ -457,14 +455,14 @@ vers les autres pays
 82.95a
 156.73
 43.23
-67.00
-67.00
-67.00
-67.00
-67.00
-67.00
-67.00
-67.00
+62.55
+62.55
+62.55
+62.55
+62.55
+62.55
+62.55
+62.55
 28.80
 2.02c
 2.01c
@@ -487,8 +485,9 @@ Taux des contributions à l'exportation de produits agricoles de base
 Numéro du tarif des douanes
 
 Taux en fr. par 100 kg
-Pour les exportations vers
-les Etats membres de l’UE
+Pour les exportations vers les Pour les exportations
+Etats membres de l’UE
+vers les autres pays
 
 6010
 6021
@@ -502,10 +501,6 @@ les Etats membres de l’UE
 9033
 9034
 9038
-1703. 1010
-1090
-9010
-9099
 
 0
 0
@@ -519,13 +514,6 @@ les Etats membres de l’UE
 0
 0
 0
-0
-0
-0
-0
-
-Pour les exportations
-vers les autres pays
 
 18.89c
 53.55c
@@ -539,6 +527,17 @@ vers les autres pays
 0.00
 11.00c
 11.00c
+
+1703. 1010
+1090
+9010
+9099
+
+0
+0
+0
+0
+
 53.55c
 10.50c
 53.55c
