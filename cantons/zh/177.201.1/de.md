@@ -3,122 +3,117 @@ jurisdiction: "ZH"
 number: "177.201.1"
 title: "Gesetz über die Verselbstständigung der Versicherungskasse für das Staatspersonal"
 lang: "de"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/131732/de"
+version: "2009-12-01"
+source: "https://zh.odat.ch/cc/177.201.1-101.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23444"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verselbstständigung der Versicherungskasse – Gesetz
+Gesetz über die Verselbstständigung der Versicherungskasse für das Staatspersonal
 
-177.201.1
+(vom 10. Februar 2003)[^1]
 
-Gesetz
-über die Verselbstständigung der Versicherungskasse
-für das Staatspersonal
-(vom 10. Februar 2003)1
 Der Kantonsrat,
-nach Einsichtnahme in den Antrag des Regierungsrates vom 15. Mai
-20022,
+
+nach Einsichtnahme in den Antrag des Regierungsrates vom 15. Mai 2002[^2],
+
 beschliesst:
-I. Allgemeine Bestimmungen
-§ 1. Dieses Gesetz regelt:
-Gegenstand
-a. die Errichtung einer selbstständigen Einrichtung der beruflichen
-Vorsorge für das Personal des Staates und angeschlossener Organisationen (Vorsorgeeinrichtung),
-b. die Überführung der bisherigen Versicherungskasse für das Staatspersonal (Versicherungskasse) in die Vorsorgeeinrichtung.
-§ 2. 1 Die Vorsorgeeinrichtung wird als privatrechtliche Stiftung Rechtsform,
-Stifter
-errichtet.
-2 Der Staat ist Stifter der Vorsorgeeinrichtung.
 
-II. Gründung der Vorsorgeeinrichtung
-§ 3. Der Regierungsrat erlässt die Stiftungsurkunde. Sie unter- Stiftungsurkunde
-liegt der Genehmigung durch den Kantonsrat.
-§ 4. Der Regierungsrat führt die erstmalige Wahl der Mitglieder Erstmalige Wahl
-des Stiftungsdes Stiftungsrates durch. Die Verordnung regelt die Einzelheiten.
-rates
+# I. Allgemeine Bestimmungen
 
-§ 5. Der Regierungsrat gründet die Stiftung nach der Genehmi- Stiftungsgründung
-gung der Stiftungsurkunde durch den Kantonsrat.
+###### § 1 Gegenstand
 
-1. 7. 07 - 57
+Dieses Gesetz regelt:
 
-1
+- a. die Errichtung einer selbstständigen Einrichtung der beruflichen Vorsorge für das Personal des Staates und angeschlossener Organisationen (Vorsorgeeinrichtung),
+- b. die Überführung der bisherigen Versicherungskasse für das Staatspersonal (Versicherungskasse) in die Vorsorgeeinrichtung.
 
-177.201.1
+###### § 2 Rechtsform, Stifter
 
-Verselbstständigung der Versicherungskasse – Gesetz
+<sup>1</sup> Die Vorsorgeeinrichtung wird als privatrechtliche Stiftung errichtet.
 
-III. Beitritt zur Vorsorgeeinrichtung
-Kreis der
-Versicherten
+<sup>2</sup> Der Staat ist Stifter der Vorsorgeeinrichtung.
 
-§ 6. 1 Der Staat versichert sein Personal in der Vorsorgeeinrichtung.
-2 Die Verordnung regelt die berufliche Vorsorge der Mitglieder des
-Regierungsrates. Sie unterliegt der Genehmigung durch den Kantonsrat.
-3 Die Vorsorgeeinrichtung kann mit folgenden Organisationen Anschlussvereinbarungen abschliessen und deren Angestellte dadurch in
-die Vorsorgeeinrichtung aufnehmen:
-a. Zürcherische Gemeinden, andere öffentlichrechtliche Körperschaften und gemeinnützige Institutionen mit Sitz im Kanton sowie
-mit diesen wirtschaftlich oder finanziell eng verbundene Institutionen und Unternehmungen,
-b. Institutionen und Unternehmungen, die mit dem Staat wirtschaftlich oder finanziell eng verbunden sind.
+# II. Gründung der Vorsorgeeinrichtung
 
-IV. Überführung der Versicherungskasse in die Vorsorgeeinrichtung
-Grundsatz
+###### § 3[^3] Stiftungsurkunde
 
-§ 7. 1 Die Vorsorgeeinrichtung übernimmt die Aktiven und Passiven der Versicherungskasse gemäss Übernahmebilanz. Die Übertragung darf nur zu einem Zeitpunkt erfolgen, in welchem der Deckungsgrad der Versicherungskasse aus eigenen Mitteln mindestens 100%
-beträgt.
-2 Auf den Zeitpunkt der Übernahme werden die bestehenden Versicherungsverträge zwischen der Finanzdirektion und den angeschlossenen Organisationen auf die Vorsorgeeinrichtung übertragen.
-3 Der Regierungsrat veranlasst die Übertragung des Vermögens
-und der Rechtsverhältnisse der Versicherungskasse auf die Vorsorgeeinrichtung.
+Der Regierungsrat erlässt die Stiftungsurkunde. Sie unterliegt der Genehmigung durch den Kantonsrat.
 
-Übertragung
+###### § 4 Erstmalige Wahl des Stiftungsrates
 
-§ 8. Auf den Zeitpunkt der Übertragung trifft der Regierungsrat
-insbesondere folgende Vorkehrungen:
-a. Er genehmigt die Übernahmebilanz der Vorsorgeeinrichtung nach
-Einsichtnahme in den Bericht des Experten für berufliche Vorsorge und in den Bericht der Kontrollstelle.
-b. Er sorgt dafür, dass das Eigentum und die beschränkten dinglichen
-Rechte an Grundstücken, die auf die Vorsorgeeinrichtung übergehen, im Grundbuch auf den Namen der Vorsorgeeinrichtung eingetragen werden.
+Der Regierungsrat führt die erstmalige Wahl der Mitglieder des Stiftungsrates durch. Die Verordnung regelt die Einzelheiten.
 
-2
+###### § 5 Stiftungsgründung
 
-Verselbstständigung der Versicherungskasse – Gesetz
+Der Regierungsrat gründet die Stiftung nach der Genehmigung der Stiftungsurkunde durch den Kantonsrat.
 
-177.201.1
+# III. Beitritt zur Vorsorgeeinrichtung
 
-§ 9. 1 Die Übernahme der im Kanton gelegenen Liegenschaften Kostentragung
-erfolgt frei von Notariats- und Grundbuchgebühren.
-2 Die wegen der Übertragung der Rechtsverhältnisse und des Vermögens der Versicherungskasse in die Vorsorgeeinrichtung anfallenden Kosten und Abgaben werden von der Vorsorgeeinrichtung getragen.
-§ 10. Die von den Versicherten sowie von den Rentnerinnen und BesitzstandRentnern gegenüber der Versicherungskasse erworbenen individuel- wahrung
-len Ansprüche werden von der Vorsorgeeinrichtung unverändert
-übernommen.
-§ 11. Die Vorsorgeeinrichtung übernimmt auf den Zeitpunkt der Vorsorgeplan
-Übertragung der Aktiven, Passiven und Rechtsverhältnisse den Vorsorgeplan der Versicherungskasse.
-§ 12. 1 Treten Staatsangestellte in die Vorsorgeeinrichtung über, Arbeitswerden die bisherigen Arbeitsverhältnisse aufgelöst und durch privat- verhältnisse
-rechtliche Arbeitsverträge mit der Vorsorgeeinrichtung ersetzt.
-2 Die Stellung der Angestellten darf dadurch nicht verschlechtert
-werden.
-3 Abgangsentschädigungen wegen der Auflösung bisheriger Arbeitsverhältnisse werden von der Vorsorgeeinrichtung bezahlt.
+###### § 6[^4] Kreis der Versicherten
 
-V. Schlussbestimmungen
-§ 13. a. Die Begriffe «Versicherungskasse für das Staatspersonal» Änderung bisund «Beamtenversicherungskasse» werden in folgenden Bestimmun- herigen Rechts
-gen durch «Vorsorgeeinrichtung für das Staatspersonal» ersetzt: . . .3
-b. Das Personalgesetz vom 27. September 1998 wird wie folgt
-geändert: . . .3
-§ 14. 1 Der Regierungsrat bestimmt den Zeitpunkt der Gründung Vollzug und
-der Stiftung und den Zeitpunkt der Übertragung der Aktiven und Pas- Aufhebung bisherigen Rechts
-siven sowie der Rechtsverhältnisse auf die Vorsorgeeinrichtung.
-2 Auf den Zeitpunkt der Übertragung wird das Gesetz über die
-Versicherungskasse für das Staatspersonal vom 6. Juni 1993 aufgehoben.
+<sup>1</sup> Der Staat versichert sein Personal sowie die Mitglieder des Regierungsrates, die Mitglieder der obersten kantonalen Gerichte und die Ombudsperson in der Vorsorgeeinrichtung.
 
-1
+<sup>2</sup> Die Vorsorgeeinrichtung kann mit folgenden Organisationen Anschlussvereinbarungen abschliessen und deren Angestellte dadurch in die Vorsorgeeinrichtung aufnehmen:
 
-OS 58, 102. Inkrafttreten: 1. Mai 2007 (OS 62, 152).
-ABl 2002, 822.
-3 Text siehe OS 58, 102.
-2
+- a. Zürcherische Gemeinden, andere öffentlichrechtliche Körperschaften und gemeinnützige Institutionen mit Sitz im Kanton sowie mit diesen wirtschaftlich oder finanziell eng verbundene Institutionen und Unternehmungen,
+- b. Institutionen und Unternehmungen, die mit dem Staat wirtschaftlich oder finanziell eng verbunden sind.
 
-1. 7. 07 - 57
+# IV. Überführung der Versicherungskasse in die Vorsorgeeinrichtung
 
-3
+###### § 7 Grundsatz
+
+<sup>1</sup> Die Vorsorgeeinrichtung übernimmt die Aktiven und Passiven der Versicherungskasse gemäss Übernahmebilanz. Die Übertragung darf nur zu einem Zeitpunkt erfolgen, in welchem der Deckungsgrad der Versicherungskasse aus eigenen Mitteln mindestens 100% beträgt.
+
+<sup>2</sup> Auf den Zeitpunkt der Übernahme werden die bestehenden Versicherungsverträge zwischen der Finanzdirektion und den angeschlossenen Organisationen auf die Vorsorgeeinrichtung übertragen.
+
+<sup>3</sup> Der Regierungsrat veranlasst die Übertragung des Vermögens und der Rechtsverhältnisse der Versicherungskasse auf die Vorsorgeeinrichtung.
+
+###### § 8 Übertragung
+
+Auf den Zeitpunkt der Übertragung trifft der Regierungsrat insbesondere folgende Vorkehrungen:
+
+- a. Er genehmigt die Übernahmebilanz der Vorsorgeeinrichtung nach Einsichtnahme in den Bericht des Experten für berufliche Vorsorge und in den Bericht der Kontrollstelle.
+- b. Er sorgt dafür, dass das Eigentum und die beschränkten dinglichen Rechte an Grundstücken, die auf die Vorsorgeeinrichtung übergehen, im Grundbuch auf den Namen der Vorsorgeeinrichtung eingetragen werden.
+
+###### § 9 Kostentragung
+
+<sup>1</sup> Die Übernahme der im Kanton gelegenen Liegenschaften erfolgt frei von Notariats- und Grundbuchgebühren.
+
+<sup>2</sup> Die wegen der Übertragung der Rechtsverhältnisse und des Vermögens der Versicherungskasse in die Vorsorgeeinrichtung anfallenden Kosten und Abgaben werden von der Vorsorgeeinrichtung getragen.
+
+###### § 10 Besitzstandwahrung
+
+Die von den Versicherten sowie von den Rentnerinnen und Rentnern gegenüber der Versicherungskasse erworbenen individuellen Ansprüche werden von der Vorsorgeeinrichtung unverändert übernommen.
+
+###### § 11 Vorsorgeplan
+
+Die Vorsorgeeinrichtung übernimmt auf den Zeitpunkt der Übertragung der Aktiven, Passiven und Rechtsverhältnisse den Vorsorgeplan der Versicherungskasse.
+
+###### § 12 Arbeitsverhältnisse
+
+<sup>1</sup> Treten Staatsangestellte in die Vorsorgeeinrichtung über, werden die bisherigen Arbeitsverhältnisse aufgelöst und durch privatrechtliche Arbeitsverträge mit der Vorsorgeeinrichtung ersetzt.
+
+<sup>2</sup> Die Stellung der Angestellten darf dadurch nicht verschlechtert werden.
+
+<sup>3</sup> Abgangsentschädigungen wegen der Auflösung bisheriger Arbeitsverhältnisse werden von der Vorsorgeeinrichtung bezahlt.
+
+# V. Schlussbestimmungen
+
+###### § 13 Änderung bisherigen Rechts
+
+- a. Die Begriffe «Versicherungskasse für das Staatspersonal» und «Beamtenversicherungskasse» werden in folgenden Bestimmungen durch «Vorsorgeeinrichtung für das Staatspersonal» ersetzt: . . .[^5]
+- b. Das Personalgesetz vom 27. September 1998 wird wie folgt geändert: . . .[^5]
+
+###### § 14 Vollzug und Aufhebung bisherigen Rechts
+
+<sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt der Gründung der Stiftung und den Zeitpunkt der Übertragung der Aktiven und Passiven sowie der Rechtsverhältnisse auf die Vorsorgeeinrichtung.
+
+<sup>2</sup> Auf den Zeitpunkt der Übertragung wird das Gesetz über die Versicherungskasse für das Staatspersonal vom 6. Juni 1993 aufgehoben.
+
+[^1]: OS 58, 102. Inkrafttreten: 1. Mai 2007 (OS 62, 152).
+[^2]: ABl 2002, 822.
+[^3]: OS 62, 464. Mit Beschluss des Stiftungsrates der «BVK Personalvorsorge des Kantons Zürich» vom 27. September 2017 aufgehoben (OS 73, 167).
+[^4]: Fassung gemäss G über die Abgangsleistungen für die Mitglieder des Regierungsrates und der obersten kantonalen Gerichte vom 9. März 2009 (OS 64, 631; ABl 2009, 71). In Kraft seit 1. Dezember 2009.
+[^5]: Text siehe OS 58, 102.
