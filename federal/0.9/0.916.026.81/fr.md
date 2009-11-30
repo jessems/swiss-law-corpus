@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles (avec annexes et acte final)"
 lang: "fr"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20090601-fr-pdf-a.pdf"
+version: "2009-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20091201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20091201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 8 octobre 19991
 Instrument de ratification déposé par la Suisse le 16 octobre 2000
 Entré en vigueur le 1er juin 2002
 
-(Etat le 1er juin 2009)
+(Etat le 1er décembre 2009)
 
 La Confédération suisse,
 ci-après dénommée «la Suisse», et
@@ -246,7 +246,7 @@ une plus grande libéralisation des échanges agricoles entre elles.
 
 Nouvelle teneur selon l'art. 1 ch. 1 de l'ac. du 14 mai 2009 entre la Confédération suisse et
 la CE modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur depuis le
-1er juin 2009 (RS 0.916.026.814).
+1er juin 2009 (RO 2009 4925).
 
 Echanges de produits agricoles - Ac. avec la CE
 
@@ -2684,10 +2684,10 @@ d’autres documents requis en vertu des législations des Parties respectives, 
 
 Introduit par l'art. 1 ch. 2 de l'ac. du 14 mai 2009 entre la Confédération suisse et la CE
 modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur depuis le
-1er juin 2009 (RS 0.916.026.814).
+1er juin 2009 (RO 2009 4925).
 Nouvelle teneur selon l'art. 1 ch. 3 de l'ac. du 14 mai 2009 entre la Confédération suisse et
 la CE modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur depuis le
-1er juin 2009 (RS 0.916.026.814).
+1er juin 2009 (RO 2009 4925).
 
 Echanges de produits agricoles - Ac. avec la CE
 
@@ -3758,7 +3758,7 @@ D-38104 Braunschweig
 52
 
 Introduit par l’art. 1 de la D no 1/2004 du comité mixte de l’agriculture du 8 mars 2004
-(RO 2004 2227). Nouvelle teneur selon l'art. 1 ch. 4 de l'ac. du 14 mai 2009 entre la Confédération suisse et la CE modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur depuis le 1er juin 2009 (RS 0.916.026.814).
+(RO 2004 2227). Nouvelle teneur selon l'art. 1 ch. 4 de l'ac. du 14 mai 2009 entre la Confédération suisse et la CE modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur depuis le 1er juin 2009 (RO 2009 4925).
 JO L 169 du 10.7.2000, p. 1. Modifiée en dernier lieu par la Directive 2007/41/CE
 (JO L 169 du 29.6.2007 p. 51).
 
@@ -4076,7 +4076,7 @@ les différents types de produits,
 
 Introduit par l'art. 1 ch. 5 de l'ac. du 14 mai 2009 entre la Confédération suisse et la CE
 modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur depuis le 1er juin
-2009 (RS 0.916.026.814).
+2009 (RO 2009 4925).
 
 Echanges de produits agricoles - Ac. avec la CE
 
@@ -4443,10 +4443,10 @@ admises respectivement par la Suisse et par la Communauté dans le cadre des
 
 Nouvelle teneur selon l'art. 1 ch. 6 de l'ac. du 14 mai 2009 entre la Confédération suisse
 et la CE modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur depuis le
-1er juin 2009 (RS 0.916.026.814).
+1er juin 2009 (RO 2009 4925).
 Nouvelle teneur selon l'art. 1 ch. 6 de l'ac. du 14 mai 2009 entre la Confédération suisse
 et la CE modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur depuis le
-1er juin 2009 (RS 0.916.026.814).
+1er juin 2009 (RO 2009 4925).
 
 Echanges de produits agricoles - Ac. avec la CE
 
@@ -5459,7 +5459,7 @@ e)
 
 Nouvelle teneur selon l'art. 1 ch. 7 de l'ac. du 14 mai 2009 entre la Confédération suisse
 et la CE modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur depuis le
-1er juin 2009 (RS 0.916.026.814).
+1er juin 2009 (RO 2009 4925).
 RS 0.632.20 annexe 1.C
 
 Echanges de produits agricoles - Ac. avec la CE
@@ -5507,7 +5507,7 @@ annexe, pour assurer la protection réciproque des dénominations visées à l�
 
 Nouvelle teneur selon l'art. 1 ch. 8 de l'ac. du 14 mai 2009 entre la Confédération suisse
 et la CE modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur depuis le
-1er juin 2009 (RS 0.916.026.814).
+1er juin 2009 (RO 2009 4925).
 
 87
 
@@ -5624,10 +5624,10 @@ contient ou qui consiste en une indication géographique ou une mention traditio
 
 Nouvelle teneur selon l'art. 1 ch. 8 de l'ac. du 14 mai 2009 entre la Confédération suisse
 et la CE modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur depuis le
-1er juin 2009 (RS 0.916.026.814).
+1er juin 2009 (RO 2009 4925).
 Nouvelle teneur selon l'art. 1 ch. 8 de l'ac. du 14 mai 2009 entre la Confédération suisse
 et la CE modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur depuis le
-1er juin 2009 (RS 0.916.026.814).
+1er juin 2009 (RO 2009 4925).
 
 89
 
@@ -5917,7 +5917,7 @@ et
 
 Introduit par l'art. 1 ch. 9 de l'ac. du 14 mai 2009 entre la Confédération suisse
 et la CE modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur depuis le
-1er juin 2009 (RS 0.916.026.814).
+1er juin 2009 (RO 2009 4925).
 
 Echanges de produits agricoles - Ac. avec la CE
 
@@ -6205,7 +6205,7 @@ p. 32.
 
 Nouvelle teneur selon l'art. 1 ch. 10 de l'ac. du 14 mai 2009 entre la Confédération suisse
 et la CE modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur depuis le
-1er juin 2009 (RS 0.916.026.814).
+1er juin 2009 (RO 2009 4925).
 Pour la législation communautaire: situation au 5 sept. 2006;
 pour la législation suisse: situation au 31 déc. 2006.
 
@@ -6465,7 +6465,7 @@ no 1791/2006 du Conseil du 20 novembre 2006 (JO L 363 du 20.12.2006, p.
 
 Mise à jour selon l'art. 1 ch. 11 à 13 de l'ac. du 14 mai 2009 entre la Confédération suisse
 et la CE modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur depuis le
-1er juin 2009 (RS 0.916.026.814).
+1er juin 2009 (RO 2009 4925).
 
 Echanges de produits agricoles - Ac. avec la CE
 
@@ -19184,7 +19184,7 @@ font partie des provisions de bord des moyens de transport internationaux.
 
 Nouvelle teneur selon l'art. 1 ch. 14 de l'ac. du 14 mai 2009 entre la Confédération suisse
 et la CE modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur depuis le
-1er juin 2009 (RS 0.916.026.814).
+1er juin 2009 (RO 2009 4925).
 
 247
 
@@ -19211,7 +19211,7 @@ relevant des numéros du tarif douanier suisse 2009.60 et 2204.
 
 Introduit par l'art. 1 ch. 15 de l'ac. du 14 mai 2009 entre la Confédération suisse et la CE
 modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur depuis le
-1er juin 2009 (RS 0.916.026.814).
+1er juin 2009 (RO 2009 4925).
 
 Echanges de produits agricoles - Ac. avec la CE
 
@@ -19269,7 +19269,7 @@ f)
 récipients.
 Nouvelle teneur jour selon l'art. 1 ch. 16 de l'ac. du 14 mai 2009 entre la Confédération
 suisse et la CE modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur
-depuis le 1er juin 2009 (RS 0.916.026.814).
+depuis le 1er juin 2009 (RO 2009 4925).
 
 249
 
@@ -19340,7 +19340,7 @@ boissons spiritueuses ou des boissons aromatisées non originaires du lieu dési
 
 Nouvelle teneur jour selon l'art. 1 ch. 17 de l'ac. du 14 mai 2009 entre la Confédération
 suisse et la CE modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur
-depuis le 1er juin 2009 (RS 0.916.026.814).
+depuis le 1er juin 2009 (RO 2009 4925).
 RS 0.632.20
 
 Echanges de produits agricoles - Ac. avec la CE
@@ -19380,7 +19380,7 @@ une boisson spiritueuse ou une boisson aromatisée originaire de l’autre Parti
 
 Nouvelle teneur jour selon l'art. 1 ch. 18 de l'ac. du 14 mai 2009 entre la Confédération
 suisse et la CE modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur
-depuis le 1er juin 2009 (RS 0.916.026.814).
+depuis le 1er juin 2009 (RO 2009 4925).
 
 251
 
@@ -19561,7 +19561,7 @@ Cognac
 
 Nouvelle teneur selon l'art. 1 ch. 19 de l'ac. du 14 mai 2009 entre la Confédération suisse
 et la CE modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur depuis le
-1er juin 2009 (RS 0.916.026.814).
+1er juin 2009 (RO 2009 4925).
 
 255
 
@@ -19910,7 +19910,7 @@ Gravenstein du Valais
 
 Nouvelle teneur selon l'art. 1 ch. 20 de l'ac. du 14 mai 2009 entre la Confédération suisse
 et la CE modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur depuis le
-1er juin 2009 (RS 0.916.026.814).
+1er juin 2009 (RO 2009 4925).
 
 Echanges de produits agricoles - Ac. avec la CE
 
@@ -20052,7 +20052,7 @@ les boissons alcooliques, modifiée en dernier lieu le 15 novembre 2006
 
 Introduit par l'art. 1 ch. 21 de l'ac. du 14 mai 2009 entre la Confédération suisse et la CE
 modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur depuis le
-1er juin 2009 (RS 0.916.026.814).
+1er juin 2009 (RO 2009 4925).
 
 267
 
@@ -20107,7 +20107,7 @@ par. 1 ne nécessitent pas la présentation de certificats d’inspection.
 
 Introduit par l'art. 1 ch. 22 de l'ac. du 14 mai 2009 entre la Confédération suisse et
 la CE modifiant l'ac. relatif aux échanges de produits agricoles, en vigueur depuis le
-1er juin 2009 (RS 0.916.026.814).
+1er juin 2009 (RO 2009 4925).
 
 Echanges de produits agricoles - Ac. avec la CE
 
@@ -20476,22 +20476,24 @@ dans le même appendice.
 Art. 377
 Les Parties conviennent que les échanges d’animaux vivants, de leur sperme, ovules,
 embryons et les mouvements non commerciaux des animaux de compagnie
-s’effectuent conformément à la législation spécifiée à l’appendice 2. Cette législation s’applique selon les règles et procédures particulières prévues dans ledit appendice.
 75
 
 76
 
 77
 
-Tiret introduit par l'art. 1 ch. 1 de l'ac. du 23 déc. 2008 entre la Confédération suisse et la
-CE modifiant l'annexe 11 de l'ac. relatif aux échanges de produits agricoles, en vigueur
-depuis le 1er janv. 2009 (RS 0.916.026.813).
+Tiret introduit par l'art. 1 ch. 1 de l'ac. du 23 déc. 2008 entre la Confédération suisse
+et la CE modifiant l'annexe 11 de l'ac. relatif aux échanges de produits agricoles, appliqué
+provisoirement depuis le 1er janv. 2009 et en vigueur depuis le 1er déc. 2009
+(RO 2009 4919, 2010 65).
 Nouvelle teneur selon l'art. 1 ch. 2 de l'ac. du 23 déc. 2008 entre la Confédération suisse
-et la CE modifiant l'annexe 11 de l'ac. relatif aux échanges de produits agricoles, en
-vigueur depuis le 1er janv. 2009 (RS 0.916.026.813).
+et la CE modifiant l'annexe 11 de l'ac. relatif aux échanges de produits agricoles, appliqué
+provisoirement depuis le 1er janv. 2009 et en vigueur depuis le 1er déc. 2009 (RO 2009
+4919, 2010 65).
 Nouvelle teneur selon l'art. 1 ch. 3 de l'ac. du 23 déc. 2008 entre la Confédération suisse
-et la CE modifiant l'annexe 11 de l'ac. relatif aux échanges de produits agricoles, en
-vigueur depuis le 1er janv. 2009 (RS 0.916.026.813).
+et la CE modifiant l'annexe 11 de l'ac. relatif aux échanges de produits agricoles, appliqué
+provisoirement depuis le 1er janv. 2009 et en vigueur depuis le 1er déc. 2009 (RO 2009
+4919, 2010 65).
 
 277
 
@@ -20499,6 +20501,7 @@ vigueur depuis le 1er janv. 2009 (RS 0.916.026.813).
 
 Agriculture
 
+s’effectuent conformément à la législation spécifiée à l’appendice 2. Cette législation s’applique selon les règles et procédures particulières prévues dans ledit appendice.
 Art. 4
 1. Les Parties constatent qu’elles disposent de législations similaires conduisant à
 des résultats identiques en matière d’importation des pays tiers des animaux vivants,
@@ -20530,11 +20533,6 @@ Le présent titre ne restreint en aucune façon les droits ou obligations des Pa
 prévus par l’accord instituant l’Organisation mondiale du commerce et ses annexes,
 et en particulier l’accord sur l’application des mesures sanitaires et phytosanitaires78
 (SPS).
-Art. 9
-
-Champ d’application
-
-1. Le champ d’application du présent titre est limité initialement aux mesures sanitaires appliquées par chacune des Parties aux produits animaux énumérés à l’appendice 6.
 
 78
 
@@ -20544,8 +20542,13 @@ RS 0.632.20 annexe 1A.4
 
 Echanges de produits agricoles - Ac. avec la CE
 
+Art. 9
+
 0.916.026.81
 
+Champ d’application
+
+1. Le champ d’application du présent titre est limité initialement aux mesures sanitaires appliquées par chacune des Parties aux produits animaux énumérés à l’appendice 6.
 2. Sauf disposition contraire établie dans les appendices du présent titre et sans
 préjudice des dispositions de l’art. 20 de la présente annexe, le présent titre ne
 s’applique pas aux mesures sanitaires relatives aux additifs alimentaires (ensemble
@@ -20587,6 +20590,13 @@ Equivalence
 
 1. La reconnaissance de l’équivalence requiert une évaluation et une acceptation des
 éléments suivants:
+
+279
+
+0.916.026.81
+
+Agriculture
+
 –
 
 la législation, les normes et les procédures, ainsi que les programmes en vigueur pour permettre le contrôle et pour garantir le respect des exigences nationales et celles du pays importateur;
@@ -20594,13 +20604,8 @@ la législation, les normes et les procédures, ainsi que les programmes en vigu
 –
 
 la structure documentée de l’autorité/des autorités compétentes, leurs pouvoirs, leur ligne hiérarchique, leurs systèmes opérationnels et leurs ressources disponibles;
-279
-
-0.916.026.81
 
 –
-
-Agriculture
 
 la performance de l’autorité compétente en matière de mise en œuvre du
 programme de contrôle et du niveau de garantie réalisé.
@@ -20646,18 +20651,17 @@ Reconnaissance des mesures sanitaires
 
 1. L’appendice 6 énumère les secteurs ou sous-secteurs, pour lesquels, à la date de
 l’entrée en vigueur de la présente annexe, les mesures sanitaires respectives sont
-reconnues comme équivalentes à des fins commerciales. Pour ces secteurs et soussecteurs, les échanges de produits animaux s’effectuent conformément aux législations faisant l’objet de l’appendice 6. L’application de ces législations est soumise
-aux modalités particulières prévues dans ledit appendice.
-2. L’appendice 6 énumère également les secteurs ou sous-secteurs pour lesquels les
-Parties appliquent des mesures sanitaires différentes.
-
-280
+reconnues comme équivalentes à des fins commerciales. Pour ces secteurs et sous280
 
 Echanges de produits agricoles - Ac. avec la CE
 
-Art. 1579
-
 0.916.026.81
+
+secteurs, les échanges de produits animaux s’effectuent conformément aux législations faisant l’objet de l’appendice 6. L’application de ces législations est soumise
+aux modalités particulières prévues dans ledit appendice.
+2. L’appendice 6 énumère également les secteurs ou sous-secteurs pour lesquels les
+Parties appliquent des mesures sanitaires différentes.
+Art. 1579
 
 Produits animaux: contrôles aux frontières et redevances
 
@@ -20694,6 +20698,9 @@ les Etats membres effectuent les contrôles aux frontières prévus à l’art. 
 3. En ce qui concerne la Suisse, les autorités suisses mettent en œuvre les procédures d’audit et de vérification prévues au par. 1 et les contrôles aux frontières prévus à
 l’art. 15.
 4. Chacune des Parties est habilitée, moyennant le consentement de l’autre Partie, à:
+
+79
+
 a)
 
 échanger les résultats et conclusions de ses procédures d’audit et de vérification et de ses contrôles aux frontières avec des pays qui ne sont pas signataires de la présente annexe;
@@ -20703,16 +20710,24 @@ b)
 utiliser les résultats et conclusions de ses procédures d’audit et de vérification et des contrôles aux frontières de pays qui ne sont pas signataires de la
 présente annexe.
 
+Nouvelle teneur selon l'art. 1 ch. 4 de l'ac. du 23 déc. 2008 entre la Confédération suisse
+et la CE modifiant l'annexe 11 de l'ac. relatif aux échanges de produits agricoles, appliqué
+provisoirement depuis le 1er janv. 2009 et en vigueur depuis le 1er déc. 2009 (RO 2009
+4919, 2010 65).
+
+281
+
+0.916.026.81
+
 Art. 17
+
+Agriculture
 
 Notification
 
 1. Dans la mesure où elles ne relèvent pas des mesures pertinentes des art. 2 et 20
 de la présente annexe, les dispositions prévues au présent article sont applicables.
 2. Les Parties se notifient:
-
-79
-
 –
 
 dans un délai de 24 heures, les changements significatifs du statut sanitaire;
@@ -20721,16 +20736,7 @@ dans un délai de 24 heures, les changements significatifs du statut sanitaire;
 
 aussi rapidement que possible, les constatations épidémiologiques concernant les maladies ne relevant pas du par. 1 ou de nouvelles maladies;
 
-Nouvelle teneur selon l'art. 1 ch. 4 de l'ac. du 23 déc. 2008 entre la Confédération suisse
-et la CE modifiant l'annexe 11 de l'ac. relatif aux échanges de produits agricoles, en vigueur depuis le 1er janv. 2009 (RS 0.916.026.813).
-
-281
-
-0.916.026.81
-
 –
-
-Agriculture
 
 toute mesure supplémentaire dépassant le cadre des exigences fondamentales de leurs mesures sanitaires respectives, prises pour lutter contre ou éradiquer une maladie des animaux ou pour protéger la santé publique, et toute
 modification des règles de prévention, y compris des règles de vaccination.
@@ -20772,16 +20778,17 @@ la fourniture d’informations sur les résultats des procédures de vérificati
 prévues à l’art. 16.
 3. Les Parties veillent à ce que les documents ou données scientifiques
 à l’appui de leurs vues/réclamations soient présentés aux instances
-scientifiques compétentes. Celles-ci évaluent les données en temps
-utile et transmettent les résultats de leur examen aux deux Parties.
-4. Les points de contact pour ledit échange d’informations sont établis
-à l’appendice 11.
 
 282
 
 Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
+
+scientifiques compétentes. Celles-ci évaluent les données en temps
+utile et transmettent les résultats de leur examen aux deux Parties.
+4. Les points de contact pour ledit échange d’informations sont établis
+à l’appendice 11.
 
 Titre III
 Dispositions générales
@@ -20825,16 +20832,15 @@ mettre en œuvre des mesures provisoires de sauvegarde à l’égard de la Suiss
 informe au préalable cette dernière.
 3. Dans le cas où la Communauté prend une décision de sauvegarde à l’égard d’une
 des parties du territoire de la Communauté européenne ou d’un pays tiers, le service
-compétent en informe les autorités compétentes suisses dans les délais les plus brefs.
-Après examen de la situation, la Suisse adopte les mesures résultant de cette décision sauf si elle estime que ces mesures ne sont pas justifiées. Dans cette dernière
-hypothèse, les dispositions prévues au par. 1 sont applicables.
-
 283
 
 0.916.026.81
 
 Agriculture
 
+compétent en informe les autorités compétentes suisses dans les délais les plus brefs.
+Après examen de la situation, la Suisse adopte les mesures résultant de cette décision sauf si elle estime que ces mesures ne sont pas justifiées. Dans cette dernière
+hypothèse, les dispositions prévues au par. 1 sont applicables.
 4. Dans le cas où la Suisse prend une décision de sauvegarde à l’égard d’un pays
 tiers, elle en informe les services compétents de la Commission dans les délais les
 plus brefs. Sans préjudice de la possibilité pour la Suisse de mettre en vigueur immédiatement les mesures envisagées, des consultations entre les services compétents
@@ -22008,7 +22014,8 @@ et l’exportation d’animaux et de produits animaux (OITE), [RO 1988
 
 Nouvelle teneur selon l’art. 1 de la D no 1/2006 du Comité mixte vétérinaire du
 1er déc. 2006 (RO 2007 4221). Mise à jour selon l’art. 1 de la D no 1/2008 du Comité
-mixte vétérinaire du 23 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2009 4875).
+mixte vétérinaire du 23 déc. 2008, appliqué provisoirement depuis le 1er janv. 2009 et en
+vigueur depuis le 1er déc. 2009 (RO 2009 4875, 2010 65).
 
 Echanges de produits agricoles - Ac. avec la CE
 
@@ -22923,7 +22930,8 @@ lutte contre ces maladies (JO L 328 du 24.11.2006, p. 14).
 84
 
 Nouvelle teneur selon l’art. 2 de la D no 1/2008 du Comité mixte vétérinaire du
-23 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2009 4875).
+23 déc. 2008, appliqué provisoirement depuis le 1er janv. 2009 et en vigueur depuis le
+1er déc. 2009 (RO 2009 4875, 2010 65).
 
 323
 
@@ -23060,7 +23068,8 @@ des espèces ovine et caprine reproducteurs de race pure (JO L 153 du
 326
 
 Nouvelle teneur selon l’art. 2 de la D no 1/2008 du Comité mixte vétérinaire du
-23 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2009 4875).
+23 déc. 2008, appliqué provisoirement depuis le 1er janv. 2009 et en vigueur depuis le
+1er déc. 2009 (RO 2009 4875, 2010 65).
 
 0.916.026.81
 
@@ -23175,7 +23184,8 @@ compagnie (OIAC) (RS 916.443.14)
 86
 
 Nouvelle teneur selon l’art. 2 de la D no 1/2008 du Comité mixte vétérinaire du
-23 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2009 4875).
+23 déc. 2008, appliqué provisoirement depuis le 1er janv. 2009 et en vigueur depuis le
+1er déc. 2009 (RO 2009 4875, 2010 65).
 
 329
 
@@ -24019,18 +24029,17 @@ relatif aux contrôles officiels effectués pour s’assurer de la conformité a
 
 Normes suisses
 
-Directive 2002/99/CE
-
-Solipèdes domestiques
-
 343
 
 87
 
-0.916.026.81
+Directive 2002/99/CE
 
-Nouvelle teneur selon l’art. 1 de la D no 1/2006 du Comité mixte vétérinaire du 1er déc. 2006 (RO 2007 4221). Mise à jour selon l’art. 2 de la D no 1/2008 du
-Comité mixte vétérinaire du 23 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2009 4875).
+Solipèdes domestiques
+
+Ordonnance du 27 juin 1995 sur les épizooties (OFE) (RS 916.401)1
+
+Loi du 1er juillet 1966 sur les épizooties (LFE) (RS 916.40)
 
 Oui1
 
@@ -24038,11 +24047,10 @@ Equivalence
 
 Appendice 687
 
-Ordonnance du 27 juin 1995 sur les épizooties (OFE) (RS 916.401)1
+0.916.026.81
 
-Loi du 1er juillet 1966 sur les épizooties (LFE) (RS 916.40)
-
-2. Viandes de gibier d’élevage, préparations de viandes, produits à base de viandes
+Nouvelle teneur selon l’art. 1 de la D no 1/2006 du Comité mixte vétérinaire du 1er déc. 2006 (RO 2007 4221). Mise à jour selon l’art. 2 de la D no 1/2008 du
+Comité mixte vétérinaire du 23 déc. 2008, appliqué provisoirement depuis le 1er janv. 2009 et en vigueur depuis le 1er déc. 2009 (RO 2009 4875, 2010 65).
 
 Règlement (CE) no 999/20011
 
@@ -24072,24 +24080,18 @@ Produits animaux
 
 Echanges de produits agricoles - Ac. avec la CE
 
-Ordonnance du 27 juin 1995 sur les épizooties (OFE) (RS 916.401)
+Normes CE
 
-Directive 92/118/CEE
+Conditions commerciales
+Normes suisses
+
+Exportations de la Communauté européenne vers la Suisse et exportations de la Suisse vers la Communauté européenne
 
 Directive 2002/99/CE
 
 Lagomorphes
 
-Loi du 1er juillet 1966 sur les épizooties (LFE) (RS 916.40)
-Ordonnance du 27 juin 1995 sur les épizooties (OFE) (RS 916.401)
-
-Directive 2002/99/CE
-
-Règlement (CE) no 999/2001
-
 344
-
-4. Viandes fraîches de volaille, préparations de viandes, produits à base de viandes, graisses et graisses fondues
 
 Gibier sauvage à plumes
 
@@ -24099,31 +24101,30 @@ terrestres
 Ongulés sauvages
 Lagomorphes
 
+Loi du 1er juillet 1966 sur les épizooties (LFE) (RS 916.40)
+Ordonnance du 27 juin 1995 sur les épizooties (OFE) (RS 916.401)
+
+Directive 2002/99/CE
+
+Règlement (CE) no 999/2001
+
 3. Viandes de gibier sauvage, préparations de viandes, produits à base de viandes
 
 Directive 92/118/CEE
 
-Règlement (CE) no 999/2001
-
-Directive 2002/99/CE
-
-Loi du 1er juillet 1966 sur les épizooties (LFE) (RS 916.40)
-
-Normes suisses
-
-Directive 64/432/CEE
-
-Normes CE
-
-Conditions commerciales
-
-Exportations de la Communauté européenne vers la Suisse et exportations de la Suisse vers la Communauté européenne
-
 Ratites d’élevage
 
+Règlement (CE) no 999/2001
+
+2. Viandes de gibier d’élevage, préparations de viandes, produits à base de viandes
 Mammifères terrestres
+Directive 64/432/CEE
+Loi du 1er juillet 1966 sur les épizooties (LFE) (RS 916.40)
 d’élevage autres que
+Directive 92/118/CEE
+Ordonnance du 27 juin 1995 sur les épizooties (OFE) (RS 916.401)
 ceux cités ci-dessus
+Directive 2002/99/CE
 
 0.916.026.81
 
@@ -24137,6 +24138,8 @@ Equivalence
 
 Agriculture
 
+Normes suisses
+
 Ordonnance du 27 juin 1995 sur les épizooties (OFE) (RS 916.401)
 
 Directive 2002/99/CE
@@ -24145,15 +24148,13 @@ Directive 2002/99/CE
 
 Porcins
 
+345
+
 Directive 2002/99/CE
 
 Autres mammifères
 terrestres d’élevage
 ou sauvages
-
-345
-
-7. Protéines animales transformées, sang et produits sanguins
 
 Volailles, ratites et gibier
 sauvage à plumes
@@ -24190,13 +24191,13 @@ Loi du 1er juillet 1966 sur les épizooties (LFE) (RS 916.40)
 
 Loi du 1er juillet 1966 sur les épizooties (LFE) (RS 916.40)
 
-Normes suisses
-
 Directive 92/118/CEE
 
 5. Estomacs, vessies et boyaux
 
 Volailles
+
+4. Viandes fraîches de volaille, préparations de viandes, produits à base de viandes, graisses et graisses fondues
 
 Normes CE
 
@@ -24216,21 +24217,17 @@ Equivalence
 
 0.916.026.81
 
-Ordonnance du 27 juin 1995 sur les épizooties (OFE) (RS 916.401)1
+Normes CE
 
-Directive 92/118/CEE
+Conditions commerciales
 
 Directive 2002/99/CE
-
-Solipèdes domestiques
 
 Autres mammifères
 terrestres d’élevage
 ou sauvages
 
 346
-
-10. Œufs et ovoproduits
 
 9. Lait et produits laitiers
 
@@ -24239,11 +24236,9 @@ ou sauvages
 Volailles, ratites et gibier
 sauvage à plumes
 
-Loi du 1er juillet 1966 sur les épizooties (LFE) (RS 916.40)
+Directive 92/118/CEE
 
-Directive 64/432/CEE
-
-Ongulés domestiques
+Solipèdes domestiques
 
 Loi du 1er juillet 1966 sur les épizooties (LFE) (RS 916.40)
 Ordonnance du 27 juin 1995 sur les épizooties (OFE) (RS 916.401)
@@ -24258,17 +24253,23 @@ Directive 64/432/CEE
 
 Loi du 1er juillet 1966 sur les épizooties (LFE) (RS 916.40)
 
+Ordonnance du 27 juin 1995 sur les épizooties (OFE) (RS 916.401)1
+
+Loi du 1er juillet 1966 sur les épizooties (LFE) (RS 916.40)
+
 Directive 2002/99/CE
 
 Règlement (CE) no 999/20011
 
-Normes suisses
+Directive 64/432/CEE
 
-Conditions commerciales
+Ongulés domestiques
+
+Normes suisses
 
 Exportations de la Communauté européenne vers la Suisse et exportations de la Suisse vers la Communauté européenne
 
-Normes CE
+7. Protéines animales transformées, sang et produits sanguins
 
 0.916.026.81
 
@@ -24289,6 +24290,16 @@ Directive 90/539/CEE
 
 Directive 2002/99/CE
 
+Normes suisses
+
+347
+
+12. Miel
+
+Ordonnance du 27 juin 1995 sur les épizooties (OFE) (RS 916.401)
+
+Directive 93/53/CEE
+
 Loi du 1er juillet 1966 sur les épizooties (LFE) (RS 916.40)
 Ordonnance du 27 juin 1995 sur les épizooties (OFE) (RS 916.401)
 
@@ -24298,16 +24309,6 @@ Directive 2002/99/CE
 
 Directive 2002/99/CE
 
-347
-
-13. Escargots et cuisses de grenouilles
-
-12. Miel
-
-Ordonnance du 27 juin 1995 sur les épizooties (OFE) (RS 916.401)
-
-Directive 93/53/CEE
-
 Directive 95/70/CE
 
 Loi du 1er juillet 1966 sur les épizooties (LFE) (RS 916.40)
@@ -24316,7 +24317,7 @@ Directive 91/67/CEE
 
 11. Produits de la pêche, mollusques bivalves, échinodermes tuniciers et gastéropodes marins
 
-Normes suisses
+10. Œufs et ovoproduits
 
 Normes CE
 
@@ -24336,14 +24337,17 @@ Equivalence
 
 0.916.026.81
 
-Loi du 1er juillet 1966 sur les épizooties (LFE) (RS 916.40)
-Ordonnance du 27 juin 1995 sur les épizooties (OFE) (RS 916.401)
+Normes CE
 
-Directive 92/118/CEE
-
-Directive 2002/99/CE
+Conditions commerciales
 
 348
+
+1
+
+Ordonnance du 27 juin 1995 sur les épizooties (OFE) (RS 916.401)
+
+Directive 2002/99/CE
 
 Oui
 
@@ -24354,29 +24358,23 @@ Agriculture
 La reconnaissance de la similarité des législations en matière de surveillance des E.S.T. chez les ovins et les caprins sera reconsidérée au sein du Comité mixte
 vétérinaire.
 
+Loi du 1er juillet 1966 sur les épizooties (LFE) (RS 916.40)
+
+Directive 92/118/CEE
+
 Normes suisses
 
-Normes CE
-
-Conditions commerciales
-
 Exportations de la Communauté européenne vers la Suisse et exportations de la Suisse vers la Communauté européenne
 
-Exportations de la Communauté européenne vers la Suisse et exportations de la Suisse vers la Communauté européenne
-
-1
+13. Escargots et cuisses de grenouilles
 
 0.916.026.81
-
-Equivalence
 
 349
 
 Règlement (CE) no 854/2004 du Parlement européen et du
 Conseil du 29 avril 2004 fixant les règles spécifiques
 d’organisation des contrôles officiels concernant les produits
-d’origine animale destinés à la consommation humaine
-(JO L 139 du 30.4.2004, p. 206).
 
 Règlement CE) no 853/2004 du Parlement européen et du
 Conseil du 29 avril 2004 fixant des règles spécifiques d’hygiène
@@ -24399,7 +24397,13 @@ p. 10).
 
 Santé publique
 
-Ordonnance du 23 novembre 2005 du DFE concernant l’hygiène
+Normes CE
+
+Conditions commerciales
+
+Equivalence
+
+0.916.026.81
 
 Ordonnance du 23 novembre 2005 du DFI sur l’exécution de la
 législation sur les denrées alimentaires (RS 817.025.21)
@@ -24423,21 +24427,27 @@ en dernier lieu le 23 novembre 2005 [RO 1995 1744]
 Ordonnance du 27 mai 1981 sur la protection des animaux
 (OPAn), modifiée en dernier lieu le 12 avril 2006 [RO 1981 572]
 
-Loi fédérale du 9 octobre 1992 sur les denrées alimentaires et
 Oui avec
+Loi fédérale du 9 octobre 1992 sur les denrées alimentaires et
 les objets usuels (Loi sur les denrées alimentaires), modifiée en conditions
-dernier lieu le 16 décembre 2005 (RS 817.0)
 spéciales
+dernier lieu le 16 décembre 2005 (RS 817.0)
 
 Normes suisses
 
-Conditions commerciales
-
-Normes CE
-
-0.916.026.81
+Exportations de la Communauté européenne vers la Suisse et exportations de la Suisse vers la Communauté européenne
 
 Echanges de produits agricoles - Ac. avec la CE
+
+Ordonnance du 23 novembre 2005 du DFI sur l’hygiène
+(RS 817.024.1)
+
+Règlement (CE) no 882 du Parlement européen et du Conseil du
+29 avril 2004 relatif aux contrôles officiels effectués pour
+s’assurer de la conformité avec la législation sur les aliments
+pour animaux et les denrées alimentaires et avec les dispositions
+relatives à la santé animale et au bien-être des animaux
+(JO L 165 du 30.4.2004, p. 1)
 
 350
 
@@ -24456,22 +24466,16 @@ Règlement (CE) no 2073/2005 de la Commission du
 applicables aux denrées alimentaires (JO L 338 du 22.12.2005,
 p. 1).
 
+Ordonnance du 23 novembre 2005 du DFE concernant l’hygiène
 dans la production primaire (RS 916.020.1)
 
-Règlement (CE) no 882 du Parlement européen et du Conseil du
-29 avril 2004 relatif aux contrôles officiels effectués pour
-s’assurer de la conformité avec la législation sur les aliments
-pour animaux et les denrées alimentaires et avec les dispositions
-relatives à la santé animale et au bien-être des animaux
-(JO L 165 du 30.4.2004, p. 1)
+d’origine animale destinés à la consommation humaine
+(JO L 139 du 30.4.2004, p. 206).
 
 Ordonnance du 23 novembre 2005 du DFI sur les denrées alimentaires d’origine animale (RS 817.022.108)
 
 Ordonnance du 23 novembre 2005 du DFE concernant l’hygiène
 lors de l’abattage d’animaux (OHyAb) (RS 817.190.1)
-
-Ordonnance du 23 novembre 2005 du DFI sur l’hygiène
-(RS 817.024.1)
 
 Normes suisses
 
@@ -24816,6 +24820,8 @@ Equivalence
 
 0.916.026.81
 
+0.916.026.81
+
 Agriculture
 
 Conditions spéciales
@@ -25150,13 +25156,13 @@ B. Modalités d’application
 1. La Commission en collaboration avec l’Office vétérinaire fédéral, intègre la
 Suisse au système informatique TRACES, conformément à la décision 2004/292/CE
 de la Commission.
-
 88
 
 364
 
 Nouvelle teneur selon l’art. 2 de la D no 1/2008 du Comité mixte vétérinaire du
-23 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2009 4875).
+23 déc. 2008, appliqué provisoirement depuis le 1er janv. 2009 et en vigueur depuis le
+1er déc. 2009 (RO 2009 4875, 2010 65).
 
 0.916.026.81
 
@@ -25953,6 +25959,158 @@ nuisibles aux végétaux ou produits végétaux, les Parties s’engagent à men
 
 Agriculture
 
+Acte final de la modification du 23 décembre 200890
+
+Les plénipotentiaires de
+la Communauté européenne,
+d’une part,
+et de
+la Confédération suisse,
+d’autre part,
+réunis le 23 décembre deux mil huit à Paris pour la signature de l’accord entre la
+Communauté européenne et la Confédération suisse modifiant l’annexe 11 de
+l’accord entre la Communauté européenne et la Confédération suisse relatif aux
+échanges de produits agricoles ont adopté la déclaration de la Suisse figurant
+ci-après et jointe au présent acte final:
+–
+
+Déclaration de la Suisse relative à l’importation de viande ayant fait l’objet
+d’une utilisation d’hormones comme stimulateurs de performance des animaux.
+
+Fait à Paris, le 23 décembre deux mil huit.
+
+Pour la
+Confédération suisse:
+
+Pour la
+Communauté européenne:
+
+Hans Wyss
+
+Paul Van Geldorp
+
+90
+
+382
+
+Introduit par l'ac. du 23 déc. 2008 entre la Confédération suisse et la CE modifiant
+l'annexe 11 de l'ac. relatif aux échanges de produits agricoles et en vigueur depuis le
+1er déc. 2009 (RO 2009 4919, 2010 65).
+
+Echanges de produits agricoles - Ac. avec la CE
+
+0.916.026.81
+
+Déclaration de la suisse
+relative à l’importation de viande ayant fait l’objet d’une utilisation
+d’hormones comme stimulateurs de performance d’animaux
+La Suisse déclare qu’elle tiendra dûment compte de la décision définitive qui sera
+rendue par l’Organisation Mondiale du Commerce (OMC) en ce qui concerne
+la possibilité d’interdire l’importation de viande produite en utilisant des hormones
+comme stimulateurs de performance d’animaux et qu’elle réexaminera en conséquence ses règles d’importation de viande provenant de pays qui n’interdisent pas
+l’utilisation d’hormones comme stimulateurs de performance d’animaux, et les
+alignera le cas échéant sur les règles communautaires en la matière.
+
+383
+
+0.916.026.81
+
+Agriculture
+
+Acte final de la modification du 14 mai 200991
+
+Les représentants
+de la Confédération suisse,
+d’une part,
+et
+de la Communauté européenne,
+d’autre part,
+réunis à Bruxelles le quatorzième jour de mai de l’année deux mille neuf pour la
+signature de l’accord entre la Confédération suisse et la Communauté européenne
+modifiant l’accord entre la Confédération suisse et la Communauté européenne
+relatif aux échanges de produits agricoles,
+ont pris note des déclarations mentionnées ci-après et jointes au présent acte final:
+1.
+
+Déclaration commune sur la mise à jour des annexes 7 et 8 de l’accord entre
+la Confédération suisse et la Communauté européenne relatif aux échanges
+de produits agricoles;
+
+2.
+
+Déclaration de la Communauté sur les méthodes de gestion par la Suisse de
+ses contingents tarifaires.
+
+Pour la
+Confédération suisse:
+
+Pour la
+Communauté européenne:
+
+Jacques de Watteville
+
+Milena Vicenová
+
+91
+
+384
+
+Introduit par l'ac. du 14 mai 2009 entre la Confédération suisse et la CE modifiant l'ac.
+relatif aux échanges de produits agricoles, en vigueur depuis le 1er juin 2009
+(RO 2009 4925).
+
+Echanges de produits agricoles - Ac. avec la CE
+
+0.916.026.81
+
+Déclaration commune
+sur la mise à jour des annexes 7 et 8 de l’accord entre
+la Confédération suisse et la Communauté européenne
+relatif aux échanges de produits agricoles
+Compte tenu de l’évolution de la législation des Parties depuis la préparation et
+l’adoption de l’accord entre la Confédération suisse et la Communauté européenne
+modifiant l’accord entre la Confédération suisse et la Communauté européenne
+relatif aux échanges de produits agricoles, les Parties s’engagent, conformément aux
+procédures fixées par l’accord, à poursuivre rapidement la mise à jour de l’annexe 7
+relative au commerce de produits vitivinicoles, d’une part, et de l’annexe 8 concernant la reconnaissance mutuelle et la protection des dénominations dans le secteur
+des boissons spiritueuses et des boissons aromatisées à base de vin, d’autre part, ceci
+notamment pour tenir compte de l’évolution de l’acquis communautaire suite à
+l’adoption par le Parlement européen et le Conseil du règlement (CE) no 479/2008
+du 29 avril 2008 portant organisation commune du marché vitivinicole (JO L 148 du
+6.6.2008, p. 1) et du règlement (CE) no 110/2008 du 15 janvier 2008 concernant la
+définition, la désignation, la présentation, l’étiquetage et la protection des indications
+géographiques des boissons spiritueuses (JO L 39 du 13.2.2008, p. 16)
+
+385
+
+0.916.026.81
+
+Agriculture
+
+Déclaration de la Communauté
+sur les méthodes de gestion par la Suisse de ses contingents tarifaires
+L’accord entre la Confédération suisse et la Communauté européenne relatif aux
+échanges de produits agricoles (ci-après «l’accord»), entré en vigueur le 1er juin
+2002, ouvre, entre autres, des contingents tarifaires pour faciliter les échanges commerciaux de produits agricoles entre les Parties. Dans la «déclaration commune
+relative au mode de gestion par la Suisse de ses contingents tarifaires dans le secteur
+de la viande», annexée à l’accord, les Parties déclarent leur intention de revoir
+ensemble la méthode de gestion par la Suisse de ses contingents dans le secteur de la
+viande en vue d’aboutir à une méthode de gestion moins entravante pour le commerce. Une telle révision n’a cependant pas eu lieu depuis 2002.
+La question de la méthode de gestion par appel d’offres employée par la Suisse a été
+régulièrement évoquée lors des réunions du comité mixte de l’agriculture de
+l’accord. Dans ce cadre, la Communauté s’est plainte à plusieurs reprises que
+l’utilisation des appels d’offres entraîne une réduction de la préférence tarifaire
+bilatérale accordée, ce qui se traduit par un obstacle aux échanges.
+La Communauté se réjouit de l’ouverture de négociations bilatérales en vue de la
+libéralisation complète des échanges bilatéraux dans le secteur agroalimentaire. La
+libéralisation des échanges, à terme, va résoudre cette question. Compte tenu toutefois de la durée à escompter de ces négociations et leur mise en œuvre, la Communauté demande qu’entre-temps les méthodes de gestion des contingents tarifaires de
+la Suisse soient aménagées de façon à limiter les entraves aux échanges.
+
+386
+
+Echanges de produits agricoles - Ac. avec la CE
+
+0.916.026.81
 Appendice A
 
 Végétaux, produits végétaux et autres objets pour lesquels
@@ -25970,7 +26128,7 @@ Végétaux destinés à la plantation à l’exception des semences
 
 Beta vulgaris L.
 Humulus lupulus L.
-Prunus L.90
+Prunus L.92
 1.2
 
 Parties de végétaux autres que les fruits et les semences,
@@ -25998,15 +26156,15 @@ Végétaux, à l’exception des fruits et des semences
 
 Vitis L.
 
-90
-
-382
+92
 
 Sous réserve des dispositions particulières envisagées à l’encontre du virus de la Sharka.
 
-Echanges de produits agricoles - Ac. avec la CE
+387
 
 0.916.026.81
+
+Agriculture
 
 2
 
@@ -26057,12 +26215,13 @@ Végétaux destinés à la plantation autres que les semences
 
 Solanaceae, à l’exception des végétaux visés au point 1.3.
 
-383
+388
 
-0.916.026.81
+Echanges de produits agricoles - Ac. avec la CE
+
 2.3
 
-Agriculture
+0.916.026.81
 
 Végétaux racinés ou avec un milieu de culture adhérent ou associé
 
@@ -26106,11 +26265,11 @@ Scilla L.
 Tigridia Juss.
 Tulipa L.
 
-384
-
-Echanges de produits agricoles - Ac. avec la CE
+389
 
 0.916.026.81
+
+Agriculture
 
 B. Végétaux et produits végétaux originaires de territoires autres que
 ceux mentionnés sous lettre A
@@ -26168,17 +26327,17 @@ Triticum
 Secale
 X Triticosecale
 5
+Vitis L.
+
+390
 
 Végétaux, à l’exception des fruits et des semences
 
-Vitis L.
+Echanges de produits agricoles - Ac. avec la CE
 
-385
-
-0.916.026.81
 6
 
-Agriculture
+0.916.026.81
 
 Parties de végétaux, à l’exception des fruits et des semences
 
@@ -26228,13 +26387,10 @@ compris le bois qui n’a pas gardé sa surface ronde naturelle)
 ronde naturelle, originaire des pays d’Amérique du Nord)
 et
 
-386
-
-Echanges de produits agricoles - Ac. avec la CE
-
-b)
+391
 
 0.916.026.81
+b)
 
 lorsqu’il correspond à l’une des désignations suivantes:
 Code NC
@@ -26261,6 +26417,10 @@ ex 4407 99
 ex 4415 10
 ex 4415 20
 ex 4416 00
+
+392
+
+Agriculture
 
 Désignation des marchandises
 
@@ -26307,11 +26467,9 @@ Palettes simples, palettes-caisses et autres plateaux de chargement, en
 bois originaires de pays non européens
 Cuves en bois, y compris les merrains, de Quercus L.
 
-387
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 Les palettes simples en palettes-caisses (code NC ex 4415 20) bénéficient
 également de l’exemption si elles sont conformes aux normes applicables
@@ -26332,11 +26490,12 @@ Terre et milieu de culture adhérent ou associé à des végétaux, constitué e
 tout ou en partie de matières spécifiées au point a) ou constitué en tout ou en
 partie de tourbe ou de tout autre matière inorganique solide destinée à maintenir la vitalité des végétaux.
 
-388
-
-Echanges de produits agricoles - Ac. avec la CE
+393
 
 0.916.026.81
+
+Agriculture
+
 Appendice B
 
 Législations
@@ -26405,11 +26564,11 @@ membres à prévoir des dérogations à certaines dispositions de la directive
 77/93/CEE du Conseil en ce qui concerne le bois de Thuja L., originaire des
 Etats-Unis d’Amérique
 
-389
+394
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 –
 
@@ -26470,11 +26629,11 @@ L.) avec écorce, originaires du Canada ou des Etats-Unis d’Amérique, modifi�
 Directive 93/85/CEE du Conseil du 4 octobre 1993 concernant la lutte contre
 le flétrissement bactérien de la pomme de terre
 
-390
-
-Echanges de produits agricoles - Ac. avec la CE
+395
 
 0.916.026.81
+
+Agriculture
 
 –
 
@@ -26523,12 +26682,11 @@ Directive 98/22/CE de la Commission du 15 avril 1998 fixant les conditions
 minimales pour la réalisation des contrôles phytosanitaires dans la Communauté, à des postes d’inspection autres que ceux situés au lieu de destination,
 de végétaux, produits végétaux ou autres objets en provenance de pays tiers.
 
-391
+396
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
-
 Appendice C
 
 Organismes officiels charges d’établir le passeport phytosanitaire
@@ -26573,12 +26731,9 @@ FIN - 00501 Helsinki
 Tél.: +358-0-134-211
 Fax: +358-0-13421499
 
-392
-
-Echanges de produits agricoles - Ac. avec la CE
+397
 
 0.916.026.81
-
 Ministère de l’Agriculture, de la Pêche et de l’Alimentation
 Direction générale de l’Alimentation
 Sous-direction de la Protection des végétaux
@@ -26621,9 +26776,14 @@ L - 1019 Luxembourg
 Tél.: +352-457172-218
 Fax: +352-457172-340
 
-393
+398
+
+Agriculture
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
+
 Department of Agriculture, Food and Forestry
 Plant Protection Service
 Agriculture House (7 West), Kildare street
@@ -26638,13 +26798,12 @@ UK - York YO1 2PX
 Tél.: +44-1904-455161
 Fax: +44-1904-455163
 
-394
+399
+
+0.916.026.81
 
 Agriculture
 
-Echanges de produits agricoles - Ac. avec la CE
-
-0.916.026.81
 Appendice D
 
 Zones visées à l’art. 4 et exigences particulières y relatives
@@ -26703,11 +26862,11 @@ directive 92/76/CEE reconnaissant des zones protégées, exposées à des danger
 Directive 95/66/CE de la Commission du 14 décembre 1995 modifiant certaines annexes de la directive 77/93/CEE du Conseil concernant les mesures
 de protection contre l’introduction dans la Communauté d’organismes nuisibles aux végétaux et produits végétaux et contre leur propagation à l’intérieur de la Communauté
 
-395
+400
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 –
 
@@ -26758,11 +26917,11 @@ La Suisse s’engage à rendre sa législation équivalente à la législation c
 adapter, au plus tard trois ans après l’entrée en vigueur de l’accord, sa législation
 relative à la définition, à la désignation et à la présentation des boissons spiritueuses
 et boissons aromatisées à base de vin.
-396
-
-Echanges de produits agricoles - Ac. avec la CE
+401
 
 0.916.026.81
+
+Agriculture
 
 Dès l’établissement par la Suisse d’une législation jugée par les deux parties équivalente à la législation communautaire, la Communauté européenne et la Suisse entameront les procédures relatives à l’inclusion dans l’accord agricole d’une annexe
 visant la reconnaissance mutuelle de leur législation en matière de boissons spiritueuses et boissons aromatisées à base de vin.
@@ -26795,11 +26954,11 @@ par la Suisse, afin de trouver une solution appropriée. Dans ces circonstances,
 Suisse s’engage à ne pas entamer des procédures à l’encontre de la Communauté ou
 de ses Etats membres au sein de l’Organisation mondiale du commerce.
 
-397
+402
+
+Echanges de produits agricoles - Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 Déclaration commune relative à de futures négociations additionnelles
 La Communauté européenne et la Confédération suisse déclarent leur intention d’engager des négociations en vue de conclure des accords dans les domaines d’intérêt
@@ -26835,11 +26994,11 @@ Elle veille en particulier à empêcher l’utilisation d’indications inexacte
 produits, le mode d’élevage et la dénomination des volailles mises sur le marché
 suisse.
 
-398
-
-Echanges de produits agricoles - Ac. avec la CE
+403
 
 0.916.026.81
+
+Agriculture
 
 Déclaration relative à la participation de la Suisse aux Comités
 Le Conseil convient que les représentants de la Suisse participent en qualité d’observateurs et pour les points qui les concernent aux réunions des comités et groupe
@@ -26867,16 +27026,10 @@ Ces comités se réunissent sans la présence des représentants de la Suisse lo
 votes.
 En ce qui concerne les autres comités traitant des domaines couverts par les présents
 accords et pour lesquels la Suisse, soit a repris l’acquis communautaire, soit l’applique par équivalence, la Commission consultera les experts de la Suisse selon la
-formule de l’art. 100 de l’accord EEE91.
+formule de l’art. 100 de l’accord EEE93.
 
-91
+93
+
+404
 
 FF 1992 IV 655
-
-399
-
-0.916.026.81
-
-400
-
-Agriculture
