@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Verordnung vom 31. August 1983 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsverordnung, AVIV)"
 short: "AVIV"
 lang: "de"
-version: "2009-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20091101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20091101-de-pdf-a.pdf"
+version: "2009-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20091201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20091201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und die Insolvenzentschädigung
 837.02
 
 (Arbeitslosenversicherungsverordnung, AVIV)
-vom 31. August 1983 (Stand am 1. November 2009)
+vom 31. August 1983 (Stand am 1. Dezember 2009)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -5186,11 +5186,21 @@ MS 104
 1. September 2009–
 28. Februar 2010
 
+Kanton Waadt
+
+120
+
+1. Dezember 2009–
+31. Mai 2010
+
 356
 
+30 Jahre und älter
+
 Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Fassung gemäss
-Ziff. I der V vom 19. Aug. 2009 (AS 2009 4237). Bereinigt gemäss Ziff. I der V vom
-14. Okt. 2009, in Kraft seit 1. Nov. 2009 (AS 2009 5267).
+Ziff. I der V vom 19. Aug. 2009 (AS 2009 4237). Bereinigt gemäss Ziff. I der V
+vom 14. Okt. 2009 (AS 2009 5267) und vom 11. Nov. 2009, in Kraft seit 1. Dez. 2009
+(AS 2009 5859).
 
 77
 
