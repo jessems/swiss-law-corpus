@@ -4,8 +4,8 @@ sr: "0.747.363.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084"
 title: "Convenzione del 20 ottobre 1972 sul regolamento internazionale del 1972 per prevenire gli abbordi in mare (con R e All.)"
 lang: "it"
-version: "2008-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20080528/it/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20080528-it-xml.xml"
+version: "2009-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20091201/it/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20091201-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,19 @@ format: "akn"
 
 RU **1977** 1084; FF **1975** I 917
 
-Traduzione[^1]
+Traduzione
 
 Convenzione<br>sul regolamento internazionale del 1972<br>per prevenire gli abbordi in mare
 
-Conchiusa a Londra il 20 ottobre 1972<br>Approvata dall’Assemblea federale il 24 settembre 1975[^2]<br>Ratificata dalla Svizzera con strumento depositato il 30 dicembre 1975<br>Entrata in vigore per la Svizzera il 15 luglio 1977
+Conchiusa a Londra il 20 ottobre 1972<br>Approvata dall’Assemblea federale il 24 settembre 1975[^1]<br>Ratificata dalla Svizzera con strumento depositato il 30 dicembre 1975<br>Entrata in vigore per la Svizzera il 15 luglio 1977
 
-(Stato 28 maggio 2008)
+(Stato 1° dicembre 2009)
 
 Le Parti della presente Convenzione,
 
 *Desiderose* di mantenere un livello elevato di sicurezza in mare,
 
-*Consapevoli* della necessità di rivedere e di aggiornare le regole internazionali per prevenire gli abbordi in mare, allegate all’atto finale della Conferenza internazionale del 1960[^3] per la salvaguardia della vita umana in mare,
+*Consapevoli* della necessità di rivedere e di aggiornare le regole internazionali per prevenire gli abbordi in mare, allegate all’atto finale della Conferenza internazionale del 1960[^2] per la salvaguardia della vita umana in mare,
 
 *avendo esaminato* dette regole alla luce dei fatti accaduti dopo la loro approvazione,
 
@@ -70,7 +70,7 @@ Gli Stati membri dell’Organizzazione delle Nazioni Unite, di una qualsiasi del
 
 <sup>4.</sup> Dopo la data dell’entrata in vigore di un emendamento alla presente Convenzione, conformemente al paragrafo 4 dell’articolo VI, qualsiasi ratificazione, accettazione, approvazione o adesione s’applica al testo modificato della Convenzione.
 
-<sup>5.</sup> Alla data dell’entrata in vigore della presente Convenzione, il regolamento sostituisce e abroga le regole internazionali del 1960[^4] per prevenire gli abbordi in mare.
+<sup>5.</sup> Alla data dell’entrata in vigore della presente Convenzione, il regolamento sostituisce e abroga le regole internazionali del 1960[^3] per prevenire gli abbordi in mare.
 
 <sup>6.</sup> Il Segretario generale informa i governi degli Stati, che hanno firmato la presente Convenzione o vi hanno aderito, della data della sua entrata in vigore.
 
@@ -106,7 +106,7 @@ Gli Stati membri dell’Organizzazione delle Nazioni Unite, di una qualsiasi del
 
 <sup>1.</sup> La presente Convenzione e il Regolamento sono depositati presso l’Organizzazione; il Segretario generale ne trasmette copia certificata conforme a tutti i governi degli Stati che hanno firmato la presente Convenzione o vi hanno aderito.
 
-<sup>2.</sup> Al momento dell’entrata in vigore della presente Convenzione, il Segretario generale ne trasmette il testo alla Segretaria dell’Organizzazione delle Nazioni Unite per la registrazione e la pubblicazione, conformemente all’articolo 102 della Carta delle Nazioni Unite[^5].
+<sup>2.</sup> Al momento dell’entrata in vigore della presente Convenzione, il Segretario generale ne trasmette il testo alla Segretaria dell’Organizzazione delle Nazioni Unite per la registrazione e la pubblicazione, conformemente all’articolo 102 della Carta delle Nazioni Unite[^4].
 
 ###### Art. IX Lingue
 
@@ -128,9 +128,9 @@ per prevenire gli abbordi in mare
 
 - a) Le presenti regole s’applicano a tutte le navi in alto mare e in tutte le acque con esso comunicanti e accessibili alle navi di mare.
 - b) Nessuna disposizione delle presenti regole può ostacolare l’applicazione di disposizioni speciali, emanate dalle autorità competenti, riguardo alla navigazione nelle rade, nei porti, sui fiumi, sui laghi oppure sulle idrovie della navigazione interna, comunicanti con l’alto mare e accessibili alle navi di mare. Nondimeno, queste prescrizioni speciali devono essere conformi per quanto possibile alle presenti regole.
-- c)[^6] Nessuna disposizione delle presenti regole può ostacolare l’applicazione di disposizioni speciali emanate dal governo di uno Stato per aumentare il numero dei fanali di posizione, dei segnali luminosi, dei segnali o segnali acustici utilizzabili dalle navi da guerra e dalle navi in convoglio oppure per aumentare il numero dei fanali di posizione, segnali luminosi o segnali utilizzabili dalle navi intente alla pesca e costituenti una flottiglia da pesca. Questi fanali di posizione, segnali luminosi, segnali o segnali acustici supplementari devono, per quanto possibile, essere tali da non poterli confondere con qualsiasi altro fanale o segnale autorizzato per altro nelle presenti regole.
+- c)[^5] Nessuna disposizione delle presenti regole può ostacolare l’applicazione di disposizioni speciali emanate dal governo di uno Stato per aumentare il numero dei fanali di posizione, dei segnali luminosi, dei segnali o segnali acustici utilizzabili dalle navi da guerra e dalle navi in convoglio oppure per aumentare il numero dei fanali di posizione, segnali luminosi o segnali utilizzabili dalle navi intente alla pesca e costituenti una flottiglia da pesca. Questi fanali di posizione, segnali luminosi, segnali o segnali acustici supplementari devono, per quanto possibile, essere tali da non poterli confondere con qualsiasi altro fanale o segnale autorizzato per altro nelle presenti regole.
 - d) L’Organizzazione può adottare dispositivi di separazione del traffico ai fini delle presenti regole.
-- e)[^7] Ogni qualvolta un governo considera che una nave di costruzione speciale o adibita ad operazioni speciali non può conformarsi a tutte le disposizioni di una qualsiasi regola, per quanto concerne il numero, il luogo, la portata o il settore di visibilità dei fanali e dei segnali, come anche l’impianto e le caratteristiche dei dispositivi di segnalazione sonora, questa nave deve conformarsi a quelle altre disposizioni concernenti il numero, il luogo, la portata o il settore di visibilità dei fanali o dei segnali, come anche l’impianto e le caratteristiche dei dispositivi di segnalazione sonora, le quali, secondo il parere del governo interessato, permettono, in questi casi, di conformarsi per quanto possibile alle presenti regole.
+- e)[^6] Ogni qualvolta un governo considera che una nave di costruzione speciale o adibita ad operazioni speciali non può conformarsi a tutte le disposizioni di una qualsiasi regola, per quanto concerne il numero, il luogo, la portata o il settore di visibilità dei fanali e dei segnali, come anche l’impianto e le caratteristiche dei dispositivi di segnalazione sonora, questa nave deve conformarsi a quelle altre disposizioni concernenti il numero, il luogo, la portata o il settore di visibilità dei fanali o dei segnali, come anche l’impianto e le caratteristiche dei dispositivi di segnalazione sonora, le quali, secondo il parere del governo interessato, permettono, in questi casi, di conformarsi per quanto possibile alle presenti regole.
 
 ## Regola 2Responsabilità
 
@@ -141,26 +141,26 @@ per prevenire gli abbordi in mare
 
 Ai fini delle presenti regole, salvo disposizione contraria nel contesto:
 
-- a)[^8] Il termine «nave» designa qualsiasi natante o apparecchio di qualunque natura, compresi i natanti senza immersione, gli ekranoplani e gli idrovolanti, che sono utilizzati o possono essere utilizzati come mezzi di trasporto sull’acqua.
+- a)[^7] Il termine «nave» designa qualsiasi natante o apparecchio di qualunque natura, compresi i natanti senza immersione, gli ekranoplani e gli idrovolanti, che sono utilizzati o possono essere utilizzati come mezzi di trasporto sull’acqua.
 - b) L’espressione «nave a propulsione meccanica» designa qualsiasi nave mossa da macchine.
 - c) Il termine «nave a vela» designa qualsiasi nave mossa da vele, anche se possiede una macchina propulsiva, a condizione però che quest’ultima non sia utilizzata.
 - d) L’espressione «nave intenta a pescare» designa qualsiasi nave che pesca con reti, lenze o a strascico, oppure altre attrezzature di pesca che riducono la sua capacità di governo, ma non si applica alle navi che pescano con lenze trascinate o altre attrezzature da pesca che non riducono la sua capacità di governo.
 - e) L’espressione «idrovolante» designa qualsiasi aeromobile concepito per manovrare sull’acqua.
 - f) L’espressione «nave che non può governare» designa una nave che, a cagione di circostanze eccezionali, non è in grado di manovrare conformemente alle presenti regole e non può dunque scostarsi dalla rotta di un’altra nave.
 - g)
-  L’espressione «nave a capacità di governo limitata» designa qualsiasi nave la cui capacità di governo, conformemente alle presenti regole, è limitata a cagione dei lavori eseguiti, e che non può pertanto scostarsi dalla rotta di un’altra nave. Le «navi con limitata capacità di manovra» comprendono, senza che questa elencazione sia considerata limitativa:[^9]
+  L’espressione «nave a capacità di governo limitata» designa qualsiasi nave la cui capacità di governo, conformemente alle presenti regole, è limitata a cagione dei lavori eseguiti, e che non può pertanto scostarsi dalla rotta di un’altra nave. Le «navi con limitata capacità di manovra» comprendono, senza che questa elencazione sia considerata limitativa:[^8]
   - i) le navi intente a posare o a rimuovere un segnale per la navigazione, un cavo o una condotta subacquea, oppure ad assicurarne la manutenzione;
   - ii) le navi impegnate in operazioni di dragaggio, di idrografia o oceanografia, oppure in lavori subacquei;
   - iii) le navi in rotta intente ad eseguire rifornimenti o trasbordi di persone, di provviste o di un carico;
   - iv) le navi occupate in operazioni di lancio o di ricupero d’aeromobili;
-  - v)[^10] le navi occupate in operazione di sminamento;
+  - v)[^9] le navi occupate in operazione di sminamento;
   - vi) le navi intente ad eseguire un operazione di rimorchiatura, che permette difficilmente al rimorchiatore e al rimorchio di modificare la loro rotta.
-- h)[^11] L’espressione «nave ostacolata dalla sua immersione» designa qualsiasi nave a propulsione meccanica la quale, a cagione della sua immersione e della profondità d’acqua e della larghezza disponibili delle acque navigabili, può difficilmente modificare la sua rotta.
+- h)[^10] L’espressione «nave ostacolata dalla sua immersione» designa qualsiasi nave a propulsione meccanica la quale, a cagione della sua immersione e della profondità d’acqua e della larghezza disponibili delle acque navigabili, può difficilmente modificare la sua rotta.
 - i) L’espressione «facente rotta» s’applica a qualsiasi nave che non è ancorata, né ormeggiata a terra, né incagliata.
 - j) Le espressioni «lunghezza» e «larghezza» di una nave designano la sua lunghezza fuori tutto e la larghezza massima.
 - k) Due navi si devono intendere «in vista una dell’altra» soltanto quando una nave può essere osservata visualmente dall’altra.
 - l) L’espressione «visibilità ridotta» designa qualsiasi situazione in cui la visibilità è ridotta da nebbia, foschia, neve, forti piovaschi o tempeste di sabbia, o per qualsiasi altra causa analoga.
-- m)[^12] Il termine «ekranoplano» designa un natante multimodale il cui principale modo di funzionamento è il volo in prossimità della superficie, sfruttando l’effetto suolo.
+- m)[^11] Il termine «ekranoplano» designa un natante multimodale il cui principale modo di funzionamento è il volo in prossimità della superficie, sfruttando l’effetto suolo.
 
 # Parte B Regole di governo e manovra
 
@@ -212,7 +212,7 @@ d) La valutazione di un rischio d’abbordo deve segnatamente tener conto delle 
 
 ### Regola 8Manovra per evitare gli abbordi
 
-a)[^13] Qualsiasi manovra intrapresa per evitare un abbordo deve essere conforme alle regole stabilite nella presente parte e, se le circostanze lo consentono, essere eseguita decisamente, tempestivamente e conformemente ai buoni usi dell’arte marittima.
+a)[^12] Qualsiasi manovra intrapresa per evitare un abbordo deve essere conforme alle regole stabilite nella presente parte e, se le circostanze lo consentono, essere eseguita decisamente, tempestivamente e conformemente ai buoni usi dell’arte marittima.
 
 b) Qualsiasi mutamento di rotta e/o di velocità, inteso ad evitare un abbordo, deve, ove le circostanze lo permettano, essere sufficientemente importante per essere immediatamente riconosciuto da qualsiasi nave che lo osserva visualmente o al radar; deve essere evitata una successione di mutamenti poco importanti di rotta e/o di velocità.
 
@@ -222,7 +222,7 @@ d) Le manovre eseguite per evitare l’abbordo con un’altra nave devono essere
 
 e) Una nave, ove risulti necessario per evitare un abbordo o aumentare il tempo di valutazione della situazione, deve ridurre la sua velocità o spegnere l’abbrivo arrestando o invertendo il dispositivo di propulsione.
 
-- f)[^14] i) Una nave che, in virtù di una qualsiasi delle presenti regole, è tenuta a non ostacolare il passaggio di un’altra nave o a consentirne il libero passaggio deve, se lo esigono le circostanze, manovrare senza indugio onde lasciare sufficientemente posto all’altra nave per consentirne il libero passaggio.
+- f)[^13] i) Una nave che, in virtù di una qualsiasi delle presenti regole, è tenuta a non ostacolare il passaggio di un’altra nave o a consentirne il libero passaggio deve, se lo esigono le circostanze, manovrare senza indugio onde lasciare sufficientemente posto all’altra nave per consentirne il libero passaggio.
 - ii) Una nave che è tenuta a non ostacolare il passaggio di un’altra nave o a consentirne il libero passaggio non è esonerata da tale obbligo se si avvicina all’altra nave in modo tale che esista un rischio di abbordo e deve, quando esegue la manovra, tenere debitamente conto delle manovre che potrebbero esigere le regole della presente parte.
 - iii) Una nave il cui passaggio non dev’essere ostacolato è tenuta a conformarsi alle regole della presente parte quando le due navi si avvicinano in modo tale che esista un rischio di abbordo.
 
@@ -245,7 +245,7 @@ g) Qualsiasi nave deve, se le circostanze lo consentono, evitare di gettar l’a
 
 ### Regola 10Dispositivi di separazione del traffico
 
-a)[^15] La presente regola s’applica ai dispositivi di separazione del traffico adottati dall’Organizzazione e non esonera nessuna nave dagli obblighi imposti in virtù di una qualsiasi delle altre regole.
+a)[^14] La presente regola s’applica ai dispositivi di separazione del traffico adottati dall’Organizzazione e non esonera nessuna nave dagli obblighi imposti in virtù di una qualsiasi delle altre regole.
 
 b) Le navi che navigano all’interno di un dispositivo di separazione del traffico devono:
 
@@ -253,12 +253,12 @@ b) Le navi che navigano all’interno di un dispositivo di separazione del traff
 - ii) scostarsi in tutta la misura possibile dalla linea o dalla zona di separazione del traffico;
 - iii) normalmente, immettersi nel senso unico o uscirne soltanto alla fine del medesimo; nel caso in cui si immettono o ne escono lateralmente, le navi devono eseguire detta manovra in un angolo possibilmente assai ridotto rispetto alla direzione generale del traffico.
 
-c)[^16] Le navi devono evitare per quanto possibile l’attraversamento di vie a senso unico; nondimeno, ove vi siano obbligate, l’attraversamento deve possibilmente avvenire seguendo una rotta che sia per quanto possibile perpendicolare alla direzione generale del traffico.
+c)[^15] Le navi devono evitare per quanto possibile l’attraversamento di vie a senso unico; nondimeno, ove vi siano obbligate, l’attraversamento deve possibilmente avvenire seguendo una rotta che sia per quanto possibile perpendicolare alla direzione generale del traffico.
 
-- d)[^17] i) Le navi con devono utilizzare una zona di navigazione costiera quando possono, in tutta sicurezza, utilizzare la via di circolazione appropriata del dispositivo adiacente di separazione del traffico. Tuttavia, le navi di lunghezza inferiore a 20 metri, le navi a vela e le navi durante la pesca possono utilizzare la zona di navigazione costiera;
+- d)[^16] i) Le navi con devono utilizzare una zona di navigazione costiera quando possono, in tutta sicurezza, utilizzare la via di circolazione appropriata del dispositivo adiacente di separazione del traffico. Tuttavia, le navi di lunghezza inferiore a 20 metri, le navi a vela e le navi durante la pesca possono utilizzare la zona di navigazione costiera;
 - ii) nonostante le disposizioni del paragrafo d) i), le navi possono utilizzare una zona di navigazione costiera per entrare od uscire da un porto, un’installazione o una struttura al largo, una stazione di pilotaggio o qualsiasi altro posto che si trovi all’interno della zona di navigazione costiera o per evitare un pericolo immediato.
 
-e)[^18] Una nave, ad eccezione di quelle che attraversano un dispositivo o che si immettono o escono da un senso unico, non deve di norma penetrare in una zona di separazione o attraversare una linea di separazione salvo:
+e)[^17] Una nave, ad eccezione di quelle che attraversano un dispositivo o che si immettono o escono da un senso unico, non deve di norma penetrare in una zona di separazione o attraversare una linea di separazione salvo:
 
 - i) in caso d’urgenza, per evitare un pericolo immediato;
 - ii) per pescare in una zona di separazione.
@@ -273,9 +273,9 @@ i) Le navi intente a pescare non devono ostacolare il passaggio delle navi che s
 
 j) Le navi d’una lunghezza inferiore a 20 metri e le navi a vela non devono ostacolare il passaggio delle navi a propulsione meccanica che seguono una via a senso unico.
 
-k)[^19] Una nave con limitata capacità di manovra allorquando effettua una operazione destinata al mantenimento della sicurezza della navigazione in un dispositivo di separazione del traffico, è dispensata dall’osservanza della presente regola nella misura necessaria al compimento dell’operazione.
+k)[^18] Una nave con limitata capacità di manovra allorquando effettua una operazione destinata al mantenimento della sicurezza della navigazione in un dispositivo di separazione del traffico, è dispensata dall’osservanza della presente regola nella misura necessaria al compimento dell’operazione.
 
-l)[^20] Una nave con limitata capacità di manovra allorquando effettua operazioni di posa, riparazione o recupero di un cavo sottomarino all’interno di un dispositivo di separazione del traffico, è dispensata dall’osservanza della presente regola nella misura necessaria al compimento dell’operazione.
+l)[^19] Una nave con limitata capacità di manovra allorquando effettua operazioni di posa, riparazione o recupero di un cavo sottomarino all’interno di un dispositivo di separazione del traffico, è dispensata dall’osservanza della presente regola nella misura necessaria al compimento dell’operazione.
 
 ## Sezione II Comportamento delle navi in vista le une delle altre
 
@@ -295,7 +295,7 @@ b) Ai fini dell’applicazione della presente regola, per lato dal quale provien
 
 ### Regola 13Nave che raggiunge un’altra
 
-a)[^21] Nonostante le disposizioni delle regole delle sezioni e (I e II della parte B) e la nave che raggiunge l’altra che deve scostarsi dalla rotta di quest’ultima.
+a)[^20] Nonostante le disposizioni delle regole delle sezioni e (I e II della parte B) e la nave che raggiunge l’altra che deve scostarsi dalla rotta di quest’ultima.
 
 b) È considerata nave che raggiunge un’altra quella che si avvicina ad un’altra venendo da una direzione di più di 22,5 gradi a poppavia del traverso di quest’ultima, ossia che si trova in una posizione tale rispetto alla nave raggiunta che, di notte, potrebbe scorgerne soltanto il fanale di poppavia e nessuno dei fanali laterali.
 
@@ -356,7 +356,7 @@ c) Una nave intenta a pescare e facente rotta deve, nella misura del possibile, 
 
 e) Un idrovolante in acqua deve, di norma, tenersi ampiamente scostato da tutte le navi per evitare di ostacolare la loro navigazione. Nondimeno, se sussiste pericolo d’abbordo, l’idrovolante deve conformarsi alle regole della presente parte.
 
-- f)[^22]i) Un ekranoplano deve mantenere una distanza di sicurezza da tutte le altre navi ed evitare di interferire con la loro navigazione quando decolla, atterra o vola in prossimità della superficie.
+- f)[^21]i) Un ekranoplano deve mantenere una distanza di sicurezza da tutte le altre navi ed evitare di interferire con la loro navigazione quando decolla, atterra o vola in prossimità della superficie.
 - ii) Un ekranoplano operante sulla superficie dell’acqua deve essere conforme alle norme della presente parte in quanto nave a propulsione meccanica.
 
 ## Sezione III Comportamento delle navi nel caso di visibilità ridotta
@@ -432,7 +432,7 @@ c) per le navi di lunghezza inferiore a 12 metri:
 - – fanale di rimorchiatura: 2 miglia
 - – fanale bianco, rosso, verde o giallo visibile su tutto l’arco d’orizzonte: 2 miglia.
 
-d)[^23] per le navi od oggetti rimorchiati parzialmente sommersi e di difficile avvistamento:
+d)[^22] per le navi od oggetti rimorchiati parzialmente sommersi e di difficile avvistamento:
 
 - – fanale a luce bianca visibile a giro d’orizzonte: 3 miglia.
 
@@ -447,9 +447,9 @@ a) Una nave a propulsione meccanica facente rotta deve mostrare:
 
 b) Un natante a cuscino d’aria, esercitato senza immersione, deve mostrare, oltre ai fanali prescritti nel paragrafo a) della presente regola un fanale giallo a luce intermittente visibile su tutto l’arco d’orizzonte.
 
-c)[^24] Un ekranoplano, quando decolla, atterra o vola in prossimità della superficie, deve mostrare, oltre ai fanali prescritti nel paragrafo a) della presente regola, un fanale rosso intermittente di forte intensità, visibile su tutto l’orizzonte.
+c)[^23] Un ekranoplano, quando decolla, atterra o vola in prossimità della superficie, deve mostrare, oltre ai fanali prescritti nel paragrafo a) della presente regola, un fanale rosso intermittente di forte intensità, visibile su tutto l’orizzonte.
 
-- d)[^25] i) Una nave a propulsione meccanica di lunghezza inferiore ai 12 metri può, in luogo dei fanali prescritti al paragrafo a) della presente regola, mostrare un fanale a luce bianca visibile a giro d’orizzonte e fanali laterali.
+- d)[^24] i) Una nave a propulsione meccanica di lunghezza inferiore ai 12 metri può, in luogo dei fanali prescritti al paragrafo a) della presente regola, mostrare un fanale a luce bianca visibile a giro d’orizzonte e fanali laterali.
 - ii) una nave a propulsione meccanica di lunghezza inferiore ai 7 metri e con velocità massima non superiore ai 7 nodi può, in sostituzione dei fanali prescritti nel paragrafo a) della presente regola, mostrare un fanale a luce bianca visibile a giro d’orizzonte; ove possibile deve mostrare anche due fanali laterali;
 - iii) il fanale di testa d’albero o il fanale a luce bianca visibile a giro d’orizzonte a bordo di una nave a propulsione meccanica di lunghezza inferiore ai 12 metri può non essere situato sull’asse longitudinale della nave ove non fosse possibile collocarlo su quest’asse, alla condizione che i fanali laterali siano uniti in un solo fanale disposto sull’asse longitudinale della nave medesima o situato il più vicino possibile all’asse longitudinale sul quale si trova il fanale di testa d’albero o il fanale a luce bianca visibile a giro d’orizzonte.
 
@@ -457,7 +457,7 @@ c)[^24] Un ekranoplano, quando decolla, atterra o vola in prossimità della supe
 
 a) Una nave a propulsione meccanica che rimorchia deve mostrare:
 
-- i) invece del fanale prescritto nella regola 23 a) i) [o nella regola 23a) ii)][^26] a proravia due fanali di testa d’albero sovrapposti. Se la lunghezza del convoglio rimorchiato, misurata dalla poppa della nave rimorchiatrice all’estremita poppiera del rimorchio, supera 200 metri, essa deve mostrare 3 di questi fanali sovrapposti;
+- i) invece del fanale prescritto nella regola 23 a) i) [o nella regola 23a) ii)][^25] a proravia due fanali di testa d’albero sovrapposti. Se la lunghezza del convoglio rimorchiato, misurata dalla poppa della nave rimorchiatrice all’estremita poppiera del rimorchio, supera 200 metri, essa deve mostrare 3 di questi fanali sovrapposti;
 - ii) fanali laterali;
 - iii) un fanale poppiero;
 - iv) un fanale di rimorchiatura, collocato verticalmente al di sopra del fanale poppiero;
@@ -471,9 +471,9 @@ c) Una nave a propulsione meccanica che spinge in avanti o rimorchia lateralment
 - ii) due fanali laterali;
 - iii) un fanale poppiero.
 
-d) Una nave a propulsione meccanica, cui si applicano le disposizioni dei paragrafi a) o[^27] c) della presente regola, deve parimente conformarsi alle disposizioni della regola 23 a) ii).
+d) Una nave a propulsione meccanica, cui si applicano le disposizioni dei paragrafi a) o[^26] c) della presente regola, deve parimente conformarsi alle disposizioni della regola 23 a) ii).
 
-e) Una nave od oggetto rimorchiato ad eccezione di quelli indicati nel paragrafo g) della presente regola deve mostrare:[^28]
+e) Una nave od oggetto rimorchiato ad eccezione di quelli indicati nel paragrafo g) della presente regola deve mostrare:[^27]
 
 - i) fuochi laterali;
 - ii) un fuoco poppiero;
@@ -484,16 +484,16 @@ f) Restando inteso che i fanali d’un numero qualunque di navi rimorchiate o af
 - i) una nave spinta in avanti, che non fa parte di un’unità composta, deve mostrare alla sua estremità prodiera fanali laterali;
 - ii) una nave rimorchiata lateralmente deve mostrare un fanale poppiero e, nella sua estremità prodiera, fanali laterali.
 
-g)[^29] Una nave od oggetto rimorchiato parzialmente sommerso e di difficile avvistamento, o un insieme di queste navi od oggetti rimorchiati, devono mostrare:
+g)[^28] Una nave od oggetto rimorchiato parzialmente sommerso e di difficile avvistamento, o un insieme di queste navi od oggetti rimorchiati, devono mostrare:
 
 - i) quando la sua larghezza è inferiore ai 25 metri, un fanale a luce bianca visibile a giro d’orizzonte a prua o in prossimità di essa ed un altro all’estremità poppiera o in prossimità di essa fatta eccezione per i contenitori in gomma che non sono obbligati a mostrare un fanale alla loro estremità prodiera o in prossimità di essa;
 - ii) quando la sua larghezza è uguale o superiore ai 25 metri, due fanali supplementari a luce bianca visibili a giro d’orizzonte alle estremità della sua larghezza o in prossimità di esse;
 - iii) quando la sua larghezza supera i 100 metri, fanali supplementari a luce bianca visibili a giro d’orizzonte fra i fanali prescritti nei commi i) e ii) collocati in modo tale che la distanza fra i fanali non superi i 100 metri;
 - iv) un segnale biconico all’estremità poppiera o in prossimità dell’estremità poppiera dell’ultima nave od oggetto rimorchiato e quando la fila di rimorchi supera la lunghezza di 200 metri, un segnale biconico supplementare nel punto più avanzato e visibile.
 
-h)[^30] Ove, per un giustificato motivo, la nave o l’oggetto rimorchiato si trovi nell’impossibilità di mostrare i fanali o i segnali prescritti nei paragrafi e) o g) della presente regola, debbono essere usati tutti gli accorgimenti possibili per illuminare la nave o l’oggetto rimorchiato o almeno per segnalarne la presenza.
+h)[^29] Ove, per un giustificato motivo, la nave o l’oggetto rimorchiato si trovi nell’impossibilità di mostrare i fanali o i segnali prescritti nei paragrafi e) o g) della presente regola, debbono essere usati tutti gli accorgimenti possibili per illuminare la nave o l’oggetto rimorchiato o almeno per segnalarne la presenza.
 
-i)[^31] Ove, per un giustificato motivo, una nave non adibita normalmente ad operazioni di rimorchio sia nell’impossibilità di mostrare i fanali prescritti nei paragrafi a) o c) della presente regola, essa non è tenuta a mostrare questi fanali allorquando procede al rimorchio di un’altra nave in pericolo o che necessita di assistenza per altri motivi. Debbono essere prese tutte le misure atte a segnalare nel modo previsto dalla regola 36, il collegamento fra il rimorchiante e il rimorchiato, particolarmente illuminando il cavo di rimorchio.
+i)[^30] Ove, per un giustificato motivo, una nave non adibita normalmente ad operazioni di rimorchio sia nell’impossibilità di mostrare i fanali prescritti nei paragrafi a) o c) della presente regola, essa non è tenuta a mostrare questi fanali allorquando procede al rimorchio di un’altra nave in pericolo o che necessita di assistenza per altri motivi. Debbono essere prese tutte le misure atte a segnalare nel modo previsto dalla regola 36, il collegamento fra il rimorchiante e il rimorchiato, particolarmente illuminando il cavo di rimorchio.
 
 ## Regola 25Navi a vela in rotta e navi a remi
 
@@ -502,7 +502,7 @@ a) Una nave a vela in rotta deve mostrare:
 - i) fanali laterali;
 - ii) un fanale poppiero.
 
-b) A bordo di una nave a vela di lunghezza inferiore a 20[^32] metri, i fanali prescritti nel paragrafo a) della presente regola possono essere raggruppati in un solo fanale posto in cima o nella parte superiore dell’albero, nel luogo più cospicuo.
+b) A bordo di una nave a vela di lunghezza inferiore a 20[^31] metri, i fanali prescritti nel paragrafo a) della presente regola possono essere raggruppati in un solo fanale posto in cima o nella parte superiore dell’albero, nel luogo più cospicuo.
 
 c) Oltre ai fanali prescritti nel paragrafo a) della presente regola, una nave a vela in rotta può mostrare in cima o nella parte superiore dell’albero, nel luogo dove sono più apparenti, due fanali sovrapposti visibili su tutto l’arco d’orizzonte, tenuto conto che il fanale superiore deve essere rosso e quello inferiore verde. Nondimeno, i due fanali non devono essere mostrati simultaneamente al fanale autorizzato nel paragrafo b) della presente regola.
 
@@ -517,17 +517,17 @@ a) Una nave intenta a pescare, se fa rotta o se è all’ancora, deve mostrare s
 
 b) Una nave intenta alla pesca a strascico, ossia che rastrella il fondo con una rete dragante o un altro apparecchio di pesca, deve mostrare:
 
-- i) due fanali sovrapposti, visibili su tutto l’arco d’orizzonte, dei quali il superiore deve essere verde e quello inferiore bianco, oppure un segnale formato di due coni sovrapposti riuniti con la punta; ...[^33];
+- i) due fanali sovrapposti, visibili su tutto l’arco d’orizzonte, dei quali il superiore deve essere verde e quello inferiore bianco, oppure un segnale formato di due coni sovrapposti riuniti con la punta; ...[^32];
 - ii) un fanale di testa d’albero disposto ad altezza superiore a quella del fanale verde visibile su tutto l’arco d’orizzonte e posteriormente a quest’ultimo. Le navi di lunghezza inferiore a 50 metri non sono tenute a mostrare questo fanale ma possono farlo;
 - iii) se ha dell’abbrivo oltre ai fanali prescritti nel presente paragrafo, fanali laterali e un fanale poppiero.
 
 c) Una nave intenta a pescare, diversa da una nave intenta alla pesca a strascico deve mostrare:
 
-- i) due fanali sovrapposti visibili su tutto l’arco d’orizzonte, di cui quello superiore deve essere rosso e quello inferiore bianco, oppure un segnale formato di due coni sovrapposti riuniti con la punta; ...[^34];
+- i) due fanali sovrapposti visibili su tutto l’arco d’orizzonte, di cui quello superiore deve essere rosso e quello inferiore bianco, oppure un segnale formato di due coni sovrapposti riuniti con la punta; ...[^33];
 - ii) se il suo attrezzo di pesca risulta spiegato su una distanza orizzontale superiore a 150 metri a partire dalla nave, un fanale bianco visibile su tutto l’arco d’orizzonte oppure in cono, con la punta rivolta in alto, nell’allineamento dell’attrezzo;
 - iii) se è in abbrivo è spento, oltre ai fanali prescritti nel presente paragrafo, fanali laterali e un fanale poppiero.
 
-d)[^35] I segnali suppletivi descritti nell’allegato II del presente regolamento si applicano ad una nave intenta a pescare a breve distanza da altre navi intente a pescare.
+d)[^34] I segnali suppletivi descritti nell’allegato II del presente regolamento si applicano ad una nave intenta a pescare a breve distanza da altre navi intente a pescare.
 
 e) Una nave che non è intenta a pescare non deve mostrare i fanali o i segnali prescritti nella presente regola, ma solamente quelli per una nave della sua lunghezza.
 
@@ -539,29 +539,29 @@ a) Una nave che non può governare deve mostrare:
 - ii) nel luogo più cospicuo, due palloni o segnali analoghi sovrapposti;
 - iii) se è in abbrivo, oltre ai fanali prescritti nel presente paragrafo, i fanali laterali e un fanale poppiero.
 
-b) Una nave a capacità di governo limitata, diversa da una nave che esegue operazioni di sminamento[^36] deve mostrare:
+b) Una nave a capacità di governo limitata, diversa da una nave che esegue operazioni di sminamento[^35] deve mostrare:
 
 - i) nel luogo più cospicuo, tre fanali sovrapposti visibili su tutto l’arco d’orizzonte, tenuto conto che il fanale superiore e quello inferiore devono essere rossi e quello mediano bianco;
 - ii) nel luogo più cospicuo, tre segnali sovrapposti, tenuto conto che il segnale superiore e quello inferiore devono essere palloni e quello mediano un bicono;
-- iii) se è in abbrivo, oltre ai fanali prescritti nell’alinea i), un fanale oppure[^37] fanali di testa d’albero, fanali laterali e un fanale poppiero;
+- iii) se è in abbrivo, oltre ai fanali prescritti nell’alinea i), un fanale oppure[^36] fanali di testa d’albero, fanali laterali e un fanale poppiero;
 - iv) se è ancorata, oltre ai fanali o segnali prescritti negli alinea i) e ii), i fanali o segnali prescritti nella regola 30.
 
-c)[^38] Una nave a propulsione meccanica intenta ad eseguire un’operazione di rimorchio che rende difficile un mutamento di rotta sia alla nave che rimorchia sia al rimorchiato deve, oltre ai fanali e segnali prescritti dalla regola 24 a), mostrare i fanali o i segnali di cui ai paragrafi b) i) e b) ii) della presente regola.
+c)[^37] Una nave a propulsione meccanica intenta ad eseguire un’operazione di rimorchio che rende difficile un mutamento di rotta sia alla nave che rimorchia sia al rimorchiato deve, oltre ai fanali e segnali prescritti dalla regola 24 a), mostrare i fanali o i segnali di cui ai paragrafi b) i) e b) ii) della presente regola.
 
-d) Una nave a capacità di governo limitata, intenta a lavori di dragaggio o occupata in operazioni subacque, deve mostrare i fanali e i segnali prescritti nei commi i), ii) e iii) del paragrafo b)[^39] della presente regola e, se esiste un’ostruzione, deve mostrare inoltre:
+d) Una nave a capacità di governo limitata, intenta a lavori di dragaggio o occupata in operazioni subacque, deve mostrare i fanali e i segnali prescritti nei commi i), ii) e iii) del paragrafo b)[^38] della presente regola e, se esiste un’ostruzione, deve mostrare inoltre:
 
 - i) due fanali rossi visibili su tutto l’arco d’orizzonte o due palloni sovrapposti per indicare il lato in cui si trova l’ostruzione;
 - ii) due fanali verdi visibili su tutto l’arco d’orizzonte o due biconi sovrapposti per indicare il lato sul quale può passare un’altra nave;
-- [tab] iii)[^40] quando è alla fonda, invece dei fanali o del segnale prescritti dalla regola 30, i fanali o segnali previsti nel presente paragrafo.
+- [tab] iii)[^39] quando è alla fonda, invece dei fanali o del segnale prescritti dalla regola 30, i fanali o segnali previsti nel presente paragrafo.
 
-e)[^41] Una nave che partecipa ad operazioni di immersione e che non può per le sue dimensioni, mostrare tutti i fanali o segnali prescritti dal paragrafo d) della presente regola, deve mostrare:
+e)[^40] Una nave che partecipa ad operazioni di immersione e che non può per le sue dimensioni, mostrare tutti i fanali o segnali prescritti dal paragrafo d) della presente regola, deve mostrare:
 
 - i) nel sito più visibile, tre fanali sovrapposti visibili a giro d’orizzonte con i fanali superiore ed inferiore a luce rossa e quello centrale a luce bianca;
 - ii) una riproduzione rigida, di almeno un metro di altezza, della bandiera «A» del Codice internazionale dei segnali. È necessario fare in modo che questa riproduzione sia visibile a giro d’orizzonte.
 
-f)[^42] Una nave impegnata in un’operazione di sminamento deve mostrare, oltre ai fanali previsti per le navi a propulsione meccanica nella regola 23 o i fanali oppure il segnale prescritti per le navi alla fonda nella regola 30, secondo i casi, tre fanali a luce verde visibili a giro d’orizzonte oppure tre palloni. Deve mostrare uno di questi fanali o segnali in prossimità della testa d’albero di trinchetto ed uno di questi fanali o segnali a sciascuna estremità del pennone di trinchetto. Questi fanali o segnali indicano che è pericoloso per un’altra nave accostarsi a meno di 1000 metri da quella che effettua lo sminamento.
+f)[^41] Una nave impegnata in un’operazione di sminamento deve mostrare, oltre ai fanali previsti per le navi a propulsione meccanica nella regola 23 o i fanali oppure il segnale prescritti per le navi alla fonda nella regola 30, secondo i casi, tre fanali a luce verde visibili a giro d’orizzonte oppure tre palloni. Deve mostrare uno di questi fanali o segnali in prossimità della testa d’albero di trinchetto ed uno di questi fanali o segnali a sciascuna estremità del pennone di trinchetto. Questi fanali o segnali indicano che è pericoloso per un’altra nave accostarsi a meno di 1000 metri da quella che effettua lo sminamento.
 
-g)[^43] Le navi di lunghezza inferiore ai 12 metri, eccettuate quelle impegnate in operazioni di immersione, non sono tenute a mostrare i fanali e segnali prescritti dalla presente regola.
+g)[^42] Le navi di lunghezza inferiore ai 12 metri, eccettuate quelle impegnate in operazioni di immersione, non sono tenute a mostrare i fanali e segnali prescritti dalla presente regola.
 
 h) I segnali prescritti nella presente regola non sono segnali di navi in pericolo che chiedono assistenza. I segnali di quest’ultima categoria costituiscono l’oggetto dell’allegato IV del presente Regolamento.
 
@@ -575,7 +575,7 @@ a) Una nave pilota in servizio di pilotaggio deve mostrare:
 
 - i) in testa all’albero o in prossimità di quest’ultima, due fanali sovrapposti visibili su tutto l’arco d’orizzonte, di cui il fanale superiore deve essere bianco e il fanale inferiore rosso;
 - ii) inoltre, se fa rotta, due fanali laterali e un fanale poppiero;
-- iii)[^44] alla fonda, oltre ai fanali prescritti dal comma i), il fanale, i fanali od il segnale prescritti dalla regola 30 per le navi alla fonda.
+- iii)[^43] alla fonda, oltre ai fanali prescritti dal comma i), il fanale, i fanali od il segnale prescritti dalla regola 30 per le navi alla fonda.
 
 b) Una nave pilota, se non è in servizio di pilotaggio, deve mostrare i fanali o i segnali prescritti per una nave della sua lunghezza.
 
@@ -595,11 +595,11 @@ d) Una nave incagliata deve mostrare i fanali prescritti nei paragrafi a) o b) d
 - i) due fanali rossi sovrapposti visibili su tutto l’arco d’orizzonte;
 - ii) tre palloni sovrapposti.
 
-e)[^45] Le navi di lunghezza inferiore a 7 metri, se sono all’ancora non sono tenute a mostrare i fanali od il segnale prescritti nei paragrafi a) e b) della presente regola, salvo se sono all’ancora o incagliati in un canale stretto, in una via d’accesso o in una rada, in prossimità di questi luoghi ovvero su rotte abitualmente frequentate da altre navi.
+e)[^44] Le navi di lunghezza inferiore a 7 metri, se sono all’ancora non sono tenute a mostrare i fanali od il segnale prescritti nei paragrafi a) e b) della presente regola, salvo se sono all’ancora o incagliati in un canale stretto, in una via d’accesso o in una rada, in prossimità di questi luoghi ovvero su rotte abitualmente frequentate da altre navi.
 
-f)[^46] Le navi di lunghezza inferiore ai 12 metri, se incagliate, non sono tenute a mostrare i fanali o segnali prescritti nei commi i) e ii) del paragrafo d) della presente regola.
+f)[^45] Le navi di lunghezza inferiore ai 12 metri, se incagliate, non sono tenute a mostrare i fanali o segnali prescritti nei commi i) e ii) del paragrafo d) della presente regola.
 
-## Regola 31[^47]Idrovolanti
+## Regola 31[^46]Idrovolanti
 
 Un idrovolante o un ekranoplano che si trova nell’impossibilità di mostrare i fanali e i segnali presentanti le caratteristiche e situati nei luoghi prescritti dalle regole della presente parte deve mostrare fanali e segnali il più possibilmente simili a quelli prescritti dalle presenti regole.
 
@@ -615,7 +615,7 @@ c) L’espressione «suono prolungato» designa un suono di una durata di 4 a 6 
 
 ## Regola 33Materiale di segnalazione sonora
 
-a) Le navi di lunghezza uguale o superiore a 12 metri devono essere munite di un fischio, le navi di lunghezza uguale o superiore a 20 metri devono essere munite di una campana oltre al fischio e le navi di lunghezza uguale o superiore a 100 metri devono inoltre essere munite di un gong il cui suono e timbro non devono poter essere confusi con quelli della campana. Il fischio, la campana e il gong devono soddisfare le indicazioni dell’allegato III del presente regolamento. La campana o il gong, oppure ambedue, possono essere sostituiti da un altro oggetto avente rispettivamente le stesse caratteristiche sonore, a condizione che sia sempre possibile azionare manualmente i segnali prescritti.[^48]
+a) Le navi di lunghezza uguale o superiore a 12 metri devono essere munite di un fischio, le navi di lunghezza uguale o superiore a 20 metri devono essere munite di una campana oltre al fischio e le navi di lunghezza uguale o superiore a 100 metri devono inoltre essere munite di un gong il cui suono e timbro non devono poter essere confusi con quelli della campana. Il fischio, la campana e il gong devono soddisfare le indicazioni dell’allegato III del presente regolamento. La campana o il gong, oppure ambedue, possono essere sostituiti da un altro oggetto avente rispettivamente le stesse caratteristiche sonore, a condizione che sia sempre possibile azionare manualmente i segnali prescritti.[^47]
 
 b) Le navi di lunghezza inferiore a 12 metri non sono tenute ad avere a bordo gli apparecchi di segnalazione sonora prescritti nel paragrafo a) della presente regola, ma devono, se lo omettono, essere munite di un dispositivo capace di emettere un segnale sonoro efficace.
 
@@ -663,35 +663,35 @@ b) Una nave in rotta, a macchine ferme e con l’abbrivo spento, deve emettere, 
 
 c) Una nave che non può governare, una nave a capacità di governo limitata, una nave ostacolata dalla sua immersione, una nave a vela, una nave intenta a pescare e una nave che ne rimorchia o ne spinge un’altra, deve emettere, invece dei segnali prescritti nei paragrafi a) o b) della presente regola, tre suoni consecutivi, ossia un suono prolungato seguito da due suoni brevi, a intervalli non superiori a due minuti.
 
-d)[^49] Una nave intenta alla pesca quando è alla fonda, ed una nave con capacità di manovra limitata intenta ai suoi lavori alle fonda, devono emettere invece dei segnali prescritti nel paragrafo g) della presente regola, il segnale prescritto nel paragrafo c) della presente regola.
+d)[^48] Una nave intenta alla pesca quando è alla fonda, ed una nave con capacità di manovra limitata intenta ai suoi lavori alle fonda, devono emettere invece dei segnali prescritti nel paragrafo g) della presente regola, il segnale prescritto nel paragrafo c) della presente regola.
 
-e)[^50] Una nave rimorchiata oppure, se ne sono rimorchiate diverse, l’ultima nave del convoglio deve, se vi è equipaggio a bordo, emettere, ad intervalli non superiori a due minuti, quattro suoni consecutivi, ossia un suono prolungato seguito da tre suoni brevi. Se è possibile, detto segnale deve essere emesso immediatamente dopo il segnale del rimorchiatore
+e)[^49] Una nave rimorchiata oppure, se ne sono rimorchiate diverse, l’ultima nave del convoglio deve, se vi è equipaggio a bordo, emettere, ad intervalli non superiori a due minuti, quattro suoni consecutivi, ossia un suono prolungato seguito da tre suoni brevi. Se è possibile, detto segnale deve essere emesso immediatamente dopo il segnale del rimorchiatore
 
-f)[^51] Una nave intenta a spingere e una nave spinta in avanti, collegate da un raccordo rigido in modo da costituire un’unità composta, devono essere considerate una nave a propulsione meccanica e devono emettere i segnali prescritti nei paragrafi a) o b) della presente regola.
+f)[^50] Una nave intenta a spingere e una nave spinta in avanti, collegate da un raccordo rigido in modo da costituire un’unità composta, devono essere considerate una nave a propulsione meccanica e devono emettere i segnali prescritti nei paragrafi a) o b) della presente regola.
 
-g)[^52] Una nave all’ancora deve suonare la campana rapidamente durante cinque secondi circa, ad intervalli non superiori a un minuto. A bordo di una nave di lunghezza uguale o superiore a 100 metri, la campana deve essere suonata a proravia della nave e immediatamente dopo deve essere rapidamente suonato il gong durante cinque secondi circa a poppavia. Una nave all’ancora può inoltre emettere tre suoni consecutivi, ossia un suono breve seguito da un suono prolungato e da un suono breve, per segnalare la sua posizione e la possibilità di un abbordo con una nave che si avvicina.
+g)[^51] Una nave all’ancora deve suonare la campana rapidamente durante cinque secondi circa, ad intervalli non superiori a un minuto. A bordo di una nave di lunghezza uguale o superiore a 100 metri, la campana deve essere suonata a proravia della nave e immediatamente dopo deve essere rapidamente suonato il gong durante cinque secondi circa a poppavia. Una nave all’ancora può inoltre emettere tre suoni consecutivi, ossia un suono breve seguito da un suono prolungato e da un suono breve, per segnalare la sua posizione e la possibilità di un abbordo con una nave che si avvicina.
 
-h)[^53] Una nave incagliata deve suonare la campana e, in caso di bisogno, il gong, come è prescritto nel paragrafo g[^54] della presente regola. Inoltre, essa deve dare tre colpi di campana separati e distinti immediatamente prima e dopo il suono rapido della campana. In più, una nave incagliata può emettere con il fischio un segnale adeguato.
+h)[^52] Una nave incagliata deve suonare la campana e, in caso di bisogno, il gong, come è prescritto nel paragrafo g[^53] della presente regola. Inoltre, essa deve dare tre colpi di campana separati e distinti immediatamente prima e dopo il suono rapido della campana. In più, una nave incagliata può emettere con il fischio un segnale adeguato.
 
-i)[^55] Una nave di lunghezza uguale o superiore a 12 metri ma inferiore a 20 metri non è tenuta a suonare la campana come prescritto nei paragrafi g) e h) della presente regola. Tuttavia, se non lo fa, deve emettere un altro segnale sonoro efficace a intervalli non superiori a due minuti.
+i)[^54] Una nave di lunghezza uguale o superiore a 12 metri ma inferiore a 20 metri non è tenuta a suonare la campana come prescritto nei paragrafi g) e h) della presente regola. Tuttavia, se non lo fa, deve emettere un altro segnale sonoro efficace a intervalli non superiori a due minuti.
 
-j)[^56] La nave pilota in servizio di pilotaggio può, oltre ai segnali prescritti ai paragrafi a), b) o g)[^57] della presente regola, emettere un segnale d’identificazione consistente in quattro suoni brevi.
+j)[^55] La nave pilota in servizio di pilotaggio può, oltre ai segnali prescritti ai paragrafi a), b) o g)[^56] della presente regola, emettere un segnale d’identificazione consistente in quattro suoni brevi.
 
-k)[^58] La nave pilota in servizio di pilotaggio può, oltre ai segnali prescritti ai paragrafi a), b) o g)[^59] della presente regola, emettere un segnale d’identificazione consistente in quattro suoni brevi.
+k)[^57] La nave pilota in servizio di pilotaggio può, oltre ai segnali prescritti ai paragrafi a), b) o g)[^58] della presente regola, emettere un segnale d’identificazione consistente in quattro suoni brevi.
 
 ## Regola 36Segnali destinati ad attirare l’attenzione
 
-Qualsiasi nave può, se giudica necessario d’attirare l’attenzione di un’altra nave, emettere segnali luminosi o sonori che non possano essere confusi con qualunque altro segnale autorizzato in una qualsiasi delle presenti regole, oppure dirigere il fascio del suo proiettore in direzione del pericolo che minacchia la nave ma in modo tale da non disturbare altre navi. Ogni fanale destinato ad attirare l’attenzione di un’altra nave non deve poter essere confuso con un segnale di ausilio alla navigazione. Ai fini della presente regola dovrà essere evitato l’impiego di fanali a luci intermittenti o ruotanti ad alta intensità, quali i fari giroscopici.[^60]
+Qualsiasi nave può, se giudica necessario d’attirare l’attenzione di un’altra nave, emettere segnali luminosi o sonori che non possano essere confusi con qualunque altro segnale autorizzato in una qualsiasi delle presenti regole, oppure dirigere il fascio del suo proiettore in direzione del pericolo che minacchia la nave ma in modo tale da non disturbare altre navi. Ogni fanale destinato ad attirare l’attenzione di un’altra nave non deve poter essere confuso con un segnale di ausilio alla navigazione. Ai fini della presente regola dovrà essere evitato l’impiego di fanali a luci intermittenti o ruotanti ad alta intensità, quali i fari giroscopici.[^59]
 
 ## Regola 37Segnali di emergenza
 
-Una nave in pericolo che domanda assistenza deve utilizzare o mostrare i segnali descritti[^61] nell’allegato IV del presente Regolamento.
+Una nave in pericolo che domanda assistenza deve utilizzare o mostrare i segnali descritti[^60] nell’allegato IV del presente Regolamento.
 
 # Parte E Esenzioni
 
 ## Regola 38Esenzioni
 
-Qualsiasi nave (o categoria di navi) che soddisfa alle prescrizioni delle regole internazionali del 1960[^62] per prevenire gli abbordi in mare e che sia stata impostata oppure che si trova in uno stadio di costruzione equivalente, prima dell’entrata in vigore del presente regolamento, può beneficiare delle esenzioni seguenti che si applicano a detto regolamento:
+Qualsiasi nave (o categoria di navi) che soddisfa alle prescrizioni delle regole internazionali del 1960[^61] per prevenire gli abbordi in mare e che sia stata impostata oppure che si trova in uno stadio di costruzione equivalente, prima dell’entrata in vigore del presente regolamento, può beneficiare delle esenzioni seguenti che si applicano a detto regolamento:
 
 a) Impianto dei fanali la cui portata luminosa è prescritta nella regola 22: quattro anni a contare dalla data d’entrata in vigore del presente Regolamento.
 
@@ -699,16 +699,16 @@ b) Impianto dei fanali i cui colori sono prescritti nella sezione VII dell’all
 
 c) Cambiamento del luogo dei fanali risultante dal passaggio dalle misure britanniche al sistema metrico e dall’arrotondamento delle cifre delle misure: esenzione permanente.
 
-- d) i) Cambiamento del luogo dei fanali di testa d’albero a bordo delle navi di lunghezza inferiore a 150 metri, risultante dalle prescrizioni della sezione 3 a) dell’allegato I[^63] esenzione permanente.
+- d) i) Cambiamento del luogo dei fanali di testa d’albero a bordo delle navi di lunghezza inferiore a 150 metri, risultante dalle prescrizioni della sezione 3 a) dell’allegato I[^62] esenzione permanente.
 - ii) Cambiamento del luogo dei fanali di testa d’albero a bordo di navi di lunghezza uguale o superiore a 150 metri, risultante dalle prescrizioni della sezione 3 a) dell’allegato I del presente regolamento: nove anni a contare dalla data d’entrata in vigore del presente regolamento.
 
-e) Cambiamento del luogo dei fanali di testa d’albero risultante dalle prescrizioni della sezione 2 b) dell’allegato I[^64] nove anni a contare dalla data d’entrata in vigore del presente regolamento.
+e) Cambiamento del luogo dei fanali di testa d’albero risultante dalle prescrizioni della sezione 2 b) dell’allegato I[^63] nove anni a contare dalla data d’entrata in vigore del presente regolamento.
 
-f) Cambiamento del luogo dei fanali laterali risultante dalle prescrizioni delle sezioni 2 (g) e 3 (b) dell’allegato I[^65] nove anni a contare dalla data d’entrata in vigore del presente regolamento.
+f) Cambiamento del luogo dei fanali laterali risultante dalle prescrizioni delle sezioni 2 (g) e 3 (b) dell’allegato I[^64] nove anni a contare dalla data d’entrata in vigore del presente regolamento.
 
-g) Specificazione del materiale di segnalazione sonora prescritto nell’allegato III[^66] nove anni a contare dalla data d’entrata in vigore del presente regolamento.
+g) Specificazione del materiale di segnalazione sonora prescritto nell’allegato III[^65] nove anni a contare dalla data d’entrata in vigore del presente regolamento.
 
-h)[^67] Cambiamento di collocazione dei fanali visibili a giro d’orizzonte derivante dalle prescrizioni della sezione 9 b) dell’Allegato I al presente Regolamento: esenzione permanente.
+h)[^66] Cambiamento di collocazione dei fanali visibili a giro d’orizzonte derivante dalle prescrizioni della sezione 9 b) dell’Allegato I al presente Regolamento: esenzione permanente.
 
 Allegato I
 
@@ -859,7 +859,7 @@ I fanali non elettrici devono avere, per quanto possibile le intensità minime i
 
 Nonostante le disposizioni della sezione 2 f) del presente allegato, il fanale di manovra descritto nella regola 34 b) deve essere situato nello stesso piano assiale del fanale o dei fanali di testa d’albero e, per quanto è possibile, a una distanza verticale di 2 metri almeno al di sopra del fanale di testa d’albero anteriore, a condizione d’essere collocato a distanza verticale di almeno 2 metri al disopra o al disotto del fanale di testa d’albero posteriore. Ove vi sia un solo fanale di testa d’albero, il fanale di manovra, se esiste, deve essere collocato nel luogo più cospicuo, a una distanza verticale di almeno 2 metri dal fanale di testa d’albero.
 
-## 13. Mezzi navali ad alta velocità[^68]
+## 13. Mezzi navali ad alta velocità[^67]
 
 a) Il fanale di testa d’albero dei mezzi navali ad alta velocità può essere sistemato a un’altezza che, in relazione alla larghezza del mezzo navale, è inferiore a quella prescritta nella sezione 2 a) i) del presente allegato, a condizione che l’angolo alla base del triangolo isoscele formato dal fanale di testa d’albero e i fanali laterali, visti di fronte, non sia minore di 27 gradi.
 
@@ -976,29 +976,32 @@ Allegato IV
 
 # Segnali di pericolo
 
-1. I segnali seguenti, utilizzati o mostrati insieme o separatamente, annunciano il pericolo e il bisogno d’assistenza:
+1. I segnali seguenti, utilizzati o mostrati insieme o separatamente, indicano il pericolo e il bisogno d’assistenza:
 
 - a) colpi di cannone o altri segnali esplosivi, a intervalli di un minuto circa;
 - b) suono continuo emesso da un apparecchio qualsiasi per segnali da nebbia;
 - c) razzi o bombe proiettanti stelle rosse, lanciati singolarmente a brevi intervalli;
-- d) segnale emesso con radiotelegrafia o qualsiasi altro sistema di segnalazione, composto del gruppo <sub>···</sub><sub>--</sub><sub>-</sub><sub>··</sub><sub>·</sub>(SOS) dell’alfabeto Morse;
+- d) segnale emesso da qualsiasi sistema di segnalazione, composto dal gruppo **.** **.** **.** **<sup>_</sup>** **<sup>_</sup>** **<sup>_</sup>** **.** **.** **.** (SOS) del codice Morse;
 - e) segnale radiotelefonico consistente nella parola «Mayday»;
 - f) segnale di pericolo N. C. del Codice internazionale dei segnali;
 - g) segnale consistente in una bandiera quadrata avente, al di sopra o al di sotto, un pallone o un oggetto analogo;
-- h) fuochi accesi sulla nave (quali si possono produrre bruciando barili di catrame, di olio, ecc.);
-- i) razzo a paracadute o manipolazione di un fuoco producente una luce rossa;
-- j) segnale fumogeno che produce un fumo di color arancione;
+- h) fuochi accesi sulla nave (come quelli che si possono produrre bruciando barili di catrame, di olio ecc.);
+- i) razzo a paracadute o fuoco a mano che produce una luce rossa;
+- j) segnale fumogeno che produce un fumo di colore arancione;
 - k) movimenti lenti e ripetuti, dall’alto in basso, delle braccia allargate;
-- l) segnale d’allarme radiotelegrafico;
-- m) segnale d’allarme radiotelefonico;
-- n) segnali trasmessi da radioboe di localizzazione di sinistri;
-- o) segnali approvati trasmessi da sistemi di radiocomunicazione, compresi i risponditori radar dei mezzi di salvataggio.
+- l)
+  segnale di pericolo emesso tramite chiamata selettiva digitale (DSC) su:
+  - i) canale VHF 70, o
+  - ii) frequenze 2187,5 kHz, 8414,5 kHz, 4207,5 kHz, 6312 kHz, 12577 kHz o 16804,5 kHz in MF/HF;
+- m) segnale di pericolo nel senso nave–costa trasmesso dalla stazione terrestre di bordo Inmarsat o da un altro fornitore di servizi mobili via satellite;
+- n) segnali emessi da radioboe di localizzazione di sinistri;
+- o) segnali approvati emessi da sistemi di radiocomunicazione, compresi i risponditori radar dei mezzi di salvataggio.
 
 2. È vietato l’uso di uno qualsiasi dei segnali suddetti salvo allo scopo di indicare un caso di pericolo o un bisogno d’assistenza, come anche l’uso di altri segnali che possono essere confusi con uno dei segnali suddetti.
 
-3. Occorre badare ai capitoli pertinenti del Codice internazionale dei segnali, al manuale di ricerca e di salvataggio per uso delle navi commerciali e ai segnali seguenti:
+3. Occorre badare ai capitoli pertinenti del Codice internazionale dei segnali, al Manuale internazionale di ricerca e di salvataggio aeronautico e marittimo (volume III) e ai segnali seguenti:
 
-- a) pezzo di tela di color arancio, sia con un quadrato o un cerchio di color nero, sia con un altro simbolo adeguato (per il rilevamento aereo);
+- a) pezzo di tela di colore arancio, sia con un quadrato o un cerchio di colore nero, sia con un altro simbolo adeguato (per il rilevamento aereo);
 - b) colorante.
 
 Campo d’applicazione il 28 maggio 2008
@@ -1179,73 +1182,72 @@ Campo d’applicazione il 28 maggio 2008
 | Venezuela | 3 agosto | 1983 A | 3 agosto | 1983 |
 | Vietnam | 18 dicembre | 1990 A | 18 dicembre | 1990 |
 | Yemen | 6 marzo | 1979 A | 6 marzo | 1979 |
-| * Riserve e dichiarazioni.** ObiezioniLe riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi inglesi possono essere consultati sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): http://www.imo.org/Conventions/mainframe.asp?topic_id=248 oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dal 15 lug. 1977 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile dal 1° lug. 1997 anche alla RAS Hong Kong.<sup>b</sup> Dal 22 mar. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese dell’11 dic. 1999, la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao.<sup>c</sup> Il processo di retrocessione progressiva della Zona del Canale a Panama, convenuto nel 1977 tra gli Stati Uniti d’America e il Panama, è terminato il 31 dic. 1999. A partire da questa data il Panama esercita la piena sovranità sul territorio della Zona del Canale e sul Canale stesso.<sup>d</sup> argamento dell’applicazione conformemente all’art. III della Conv. |  |  |  |  |
+| * Riserve e dichiarazioni.** ObiezioniLe riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi inglesi possono essere consultati sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): http://www.imo.org/Conventions/mainframe.asp?topic_id=248 oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dal 15 lug. 1977 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile dal 1° lug. 1997 anche alla RAS Hong Kong.<sup>b</sup> Dal 22 mar. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese dell’11 dic. 1999, la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao.<sup>c</sup> Il processo di retrocessione progressiva della Zona del Canale a Panama, convenuto nel 1977 tra gli Stati Uniti d’America e il Panama, è terminato il 31 dic. 1999. A partire da questa data il Panama esercita la piena sovranità sul territorio della Zona del Canale e sul Canale stesso.<sup>d</sup> Allargamento dell’applicazione conformemente all’art. III della Conv. |  |  |  |  |
 
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: Art. 1 lett. a del DF del 24 set. 1975 (RU 1977 1074).
+[^1]: Art. 1 lett. a del DF del 24 set. 1975 (RU 1977 1074).
+[^2]: [RU 1965 693]
 [^3]: [RU 1965 693]
-[^4]: [RU 1965 693]
-[^5]: RS 0.120
-[^6]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^7]: Nuovo testo giusta l’emendamento del 19 nov. 1987, in vigore per la Svizzera dal 19 nov. 1989 (RU 1989 1763).
-[^8]: Nuovo testo giusta la Dec. dell’OMI del 29 nov. 2001, in vigore per la Svizzera dal 29 nov. 2003 (RU 2025 322).
+[^4]: RS 0.120
+[^5]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^6]: Nuovo testo giusta l’emendamento del 19 nov. 1987, in vigore per la Svizzera dal 19 nov. 1989 (RU 1989 1763).
+[^7]: Nuovo testo giusta la Dec. dell’OMI del 29 nov. 2001, in vigore per la Svizzera dal 29 nov. 2003 (RU 2025 322).
+[^8]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
 [^9]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^10]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^11]: Nuovo testo giusta l’emendamento del 19 nov. 1987, in vigore per la Svizzera dal 19 nov. 1989 (RU 1989 1763).
-[^12]: Introdotta dalla Dec. dell’OMI del 29 nov. 2001, in vigore per la Svizzera dal 29 nov. 2003 (RU 2025 322).
-[^13]: Nuovo testo giusta la Dec. dell’OMI del 29 nov. 2001, in vigore per la Svizzera dal 29 nov. 2003 (RU 2025 322).
-[^14]: Introdotta dall’emendamento del 19 nov. 1987, in vigore per la Svizzera dal 19 nov. 1989 (RU 1989 1763).
-[^15]: Nuovo testo giusta l’emendamento del 19 nov. 1987, in vigore per la Svizzera dal 19 nov. 1989 (RU 1989 1763).
-[^16]: Nuovo testo giusta l’emendamento del 19 nov. 1987, in vigore per la svizzera dal 19 nov. 1989 (RU 1989 1763).
-[^17]: Nuovo testo giusta l’emendamento del 19 ott. 1989, in vigore per la Svizzera dal 19 apr. 1991 (RU 1991 1346).
-[^18]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^10]: Nuovo testo giusta l’emendamento del 19 nov. 1987, in vigore per la Svizzera dal 19 nov. 1989 (RU 1989 1763).
+[^11]: Introdotta dalla Dec. dell’OMI del 29 nov. 2001, in vigore per la Svizzera dal 29 nov. 2003 (RU 2025 322).
+[^12]: Nuovo testo giusta la Dec. dell’OMI del 29 nov. 2001, in vigore per la Svizzera dal 29 nov. 2003 (RU 2025 322).
+[^13]: Introdotta dall’emendamento del 19 nov. 1987, in vigore per la Svizzera dal 19 nov. 1989 (RU 1989 1763).
+[^14]: Nuovo testo giusta l’emendamento del 19 nov. 1987, in vigore per la Svizzera dal 19 nov. 1989 (RU 1989 1763).
+[^15]: Nuovo testo giusta l’emendamento del 19 nov. 1987, in vigore per la svizzera dal 19 nov. 1989 (RU 1989 1763).
+[^16]: Nuovo testo giusta l’emendamento del 19 ott. 1989, in vigore per la Svizzera dal 19 apr. 1991 (RU 1991 1346).
+[^17]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^18]: Introdotta dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
 [^19]: Introdotta dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^20]: Introdotta dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^21]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^22]: Introdotta dalla Dec. dell’OMI del 29 nov. 2001, in vigore per la Svizzera dal 29 nov. 2003 (RU 2025 322).
-[^23]: Introdotta dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^24]: Introdotta dalla Dec. dell’OMI del 29 nov. 2001, in vigore per la Svizzera dal 29 nov. 2003 (RU 2025 322).
-[^25]: Originaria lett. c). Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^26]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^27]: Nuova espr. giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^28]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^29]: Introdotto dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^30]: Originaria lett. g. Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^31]: Introdotta dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1o giu. 1983 (RU 1983 876).
-[^32]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^20]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^21]: Introdotta dalla Dec. dell’OMI del 29 nov. 2001, in vigore per la Svizzera dal 29 nov. 2003 (RU 2025 322).
+[^22]: Introdotta dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^23]: Introdotta dalla Dec. dell’OMI del 29 nov. 2001, in vigore per la Svizzera dal 29 nov. 2003 (RU 2025 322).
+[^24]: Originaria lett. c). Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^25]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^26]: Nuova espr. giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^27]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^28]: Introdotto dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^29]: Originaria lett. g. Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^30]: Introdotta dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1o giu. 1983 (RU 1983 876).
+[^31]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^32]: Espr. stralciata dall’emendamento del 4 nov. 1993, con effetto per la Svizzera dal 4 nov. 1995 (RU 2012 6273).
 [^33]: Espr. stralciata dall’emendamento del 4 nov. 1993, con effetto per la Svizzera dal 4 nov. 1995 (RU 2012 6273).
-[^34]: Espr. stralciata dall’emendamento del 4 nov. 1993, con effetto per la Svizzera dal 4 nov. 1995 (RU 2012 6273).
-[^35]: Nuovo testo giusta l’emendamento del 4 nov. 1993, in vigore per la Svizzera dal 4 nov. 1995 (RU 2012 6273).
-[^36]: Nuova espr. giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^37]: Nuovo per. giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^38]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^39]: Nuova espr. giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^40]: Originario n. iv. Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^34]: Nuovo testo giusta l’emendamento del 4 nov. 1993, in vigore per la Svizzera dal 4 nov. 1995 (RU 2012 6273).
+[^35]: Nuova espr. giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^36]: Nuovo per. giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^37]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^38]: Nuova espr. giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^39]: Originario n. iv. Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^40]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
 [^41]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
 [^42]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^43]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^44]: Nuovo testo giusta l’emendamento dal 19 nov. 1981, in vigore dal 1° giu. 1983 (RU 1983 876).
-[^45]: Nuovo testo giusta l’emendamento dal 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^46]: Introdotto dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^43]: Nuovo testo giusta l’emendamento dal 19 nov. 1981, in vigore dal 1° giu. 1983 (RU 1983 876).
+[^44]: Nuovo testo giusta l’emendamento dal 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^45]: Introdotto dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^46]: Nuovo testo giusta la Dec. dell’OMI del 29 nov. 2001, in vigore per la Svizzera dal 29 nov. 2003 (RU 2025 322).
 [^47]: Nuovo testo giusta la Dec. dell’OMI del 29 nov. 2001, in vigore per la Svizzera dal 29 nov. 2003 (RU 2025 322).
-[^48]: Nuovo testo giusta la Dec. dell’OMI del 29 nov. 2001, in vigore per la Svizzera dal 29 nov. 2003 (RU 2025 322).
-[^49]: Introdotto dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^50]: Originaria lett. d.
-[^51]: Originaria lett. e.
-[^52]: Originaria lett. f.
-[^53]: Originaria lett. g.
-[^54]: Nuovo riferimento giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^55]: Nuovo testo giusta la Dec. dell’OMI del 29 nov. 2001, in vigore per la Svizzera dal 29 nov. 2003 (RU 2025 322).
-[^56]: Originaria lett. i indi j.
-[^57]: Nuovo riferimento giusto l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^58]: Originaria lett. i indi j.
-[^59]: Nuovo riferimento giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^60]: Per. 2 e 3 introdotti dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^61]: Nuova espr. giusta l’emendamento del 19. nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^62]: [RU 1965 693]
+[^48]: Introdotto dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^49]: Originaria lett. d.
+[^50]: Originaria lett. e.
+[^51]: Originaria lett. f.
+[^52]: Originaria lett. g.
+[^53]: Nuovo riferimento giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^54]: Nuovo testo giusta la Dec. dell’OMI del 29 nov. 2001, in vigore per la Svizzera dal 29 nov. 2003 (RU 2025 322).
+[^55]: Originaria lett. i indi j.
+[^56]: Nuovo riferimento giusto l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^57]: Originaria lett. i indi j.
+[^58]: Nuovo riferimento giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^59]: Per. 2 e 3 introdotti dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^60]: Nuova espr. giusta l’emendamento del 19. nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^61]: [RU 1965 693]
+[^62]: Introdotto dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
 [^63]: Introdotto dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
 [^64]: Introdotto dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
 [^65]: Introdotto dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^66]: Introdotto dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^67]: Introdotta dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^68]: Si rinvia al codice internazionale di sicurezza per le unità veloci del 1994 e al codice internazionale di sicurezza per le unità veloci del 2000.
+[^66]: Introdotta dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
+[^67]: Si rinvia al codice internazionale di sicurezza per le unità veloci del 1994 e al codice internazionale di sicurezza per le unità veloci del 2000.
