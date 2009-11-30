@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2009-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20091101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20091101-de-pdf-a.pdf"
+version: "2009-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20091201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20091201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. November 2009)
+vom 4. April 2007 (Stand am 1. Dezember 2009)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -719,22 +719,22 @@ brutto
 
 Bereinigt gemäss Ziff. I der V des EFD vom 29. Mai 2007 (AS 2007 2691), Ziff. I der V
 der OZD vom 6. Juni 2007 (AS 2007 2883), Ziff. 1 der V des EFD vom 29. Juni 2007
-(AS 2007 3413), Ziff. I der V der OZD vom 30. Juni 2007 (AS 2007 3415), vom
-24. Juli 2007 (AS 2007 3721), vom 31. Aug. 2007 (AS 2007 4311), der V des EFD vom
-27 Sept. 2007 (AS 2007 4643), der V der OZD vom 28. Sept. 2007 (AS 2007 4645), vom
-31. Okt. 2007 (AS 2007 5257), der V des EFD vom 17. Dez. 2007 (AS 2008 3), der V der
-OZD vom 27. Febr. 2008 (AS 2008 687), vom 29. Mai 2008 (AS 2008 2625), der V des
-EFD vom 30. Juni 2008 (AS 2008 3157), der V der OZD vom 30. Juni 2008
-(AS 2008 3219), vom 28. Juli 2008 (AS 2008 3677), vom 29. Aug. 2008
-(AS 2008 4147), vom 30. Sept. 2008 (AS 2008 4693), vom 29. Okt. 2008
-(AS 2008 5161), vom 26. Nov. 2008 (AS 2008 5991), der V des EFD vom 19. Dez. 2008
-(AS 2009 87), der V der OZD vom 23. Dez. 2008 (AS 2009 89), vom 30. Jan. 2009
-(AS 2009 579), vom 27. Febr. 2009 (AS 2009 1021), vom 25. März 2009
-(AS 2009 1507), vom 29. April 2009 (AS 2009 1837), vom 27. Mai 2009
-(AS 2009 2619), vom 28. Juni 2009 (AS 2009 3549) und Ziff. II der V des EFD vom
-17. Juli 2009 (AS 2009 3731), Ziff. I der V der OZD vom 29. Juli (AS 2009 3945), vom
-28. Aug. 2009 (AS 2009 4551), vom 30. Sept. 2009 (AS 2009 5175) und vom 29. Okt.
-2009, in Kraft seit 1. Nov. 2009 (AS 2009 5691).
+(AS 2007 3413), Ziff. I der V der OZD vom 30. Juni 2007 (AS 2007 3415), vom 24. Juli
+2007 (AS 2007 3721), vom 31. Aug. 2007 (AS 2007 4311), der V des EFD vom 27 Sept.
+2007 (AS 2007 4643), der V der OZD vom 28. Sept. 2007 (AS 2007 4645), vom 31. Okt.
+2007 (AS 2007 5257), der V des EFD vom 17. Dez. 2007 (AS 2008 3), der V der OZD
+vom 27. Febr. 2008 (AS 2008 687), vom 29. Mai 2008 (AS 2008 2625), der V des EFD
+vom 30. Juni 2008 (AS 2008 3157), der V der OZD vom 30. Juni 2008 (AS 2008 3219),
+vom 28. Juli 2008 (AS 2008 3677), vom 29. Aug. 2008 (AS 2008 4147), vom 30. Sept.
+2008 (AS 2008 4693), vom 29. Okt. 2008 (AS 2008 5161), vom 26. Nov. 2008 (AS 2008
+5991), der V des EFD vom 19. Dez. 2008 (AS 2009 87), der V der OZD vom 23. Dez.
+2008 (AS 2009 89), vom 30. Jan. 2009 (AS 2009 579), vom 27. Febr. 2009 (AS 2009
+1021), vom 25. März 2009 (AS 2009 1507), vom 29. April 2009 (AS 2009 1837), vom
+27. Mai 2009 (AS 2009 2619), vom 28. Juni 2009 (AS 2009 3549) und Ziff. II der V des
+EFD vom 17. Juli 2009 (AS 2009 3731), Ziff. I der V der OZD vom 29. Juli (AS 2009
+3945), vom 28. Aug. 2009 (AS 2009 4551), vom 30. Sept. 2009 (AS 2009 5175), vom 29.
+Okt. 2009 (AS 2009 5691) und vom 25. Nov. 2009, in Kraft seit 1. Dez. 2009 (AS 2009
+6509).
 SR 632.10 Anhang
 
 631.012
@@ -1265,7 +1265,7 @@ brutto
 frei
 4.––
 8.50
-8.––
+7.50
 20.—
 20.—
 20.—
@@ -1413,15 +1413,7 @@ brutto
 
 Tarifnummer
 
-Warenbezeichnung
-
 22 20
-
-– Anders bearbeitete Getreidekörner
-(z.B. geschält, gerollt, geschnitten
-oder geschrotet)
-– – von Hafer
-
 22 20
 
 – – von Hafer
@@ -1442,12 +1434,21 @@ ungeschälte Körner enthaltend
 und geschält
 – – Maiskörner geschrotet
 
-23 90
-
 29 13
 29 18
 
 16
+
+Warenbezeichnung
+
+– Anders bearbeitete Getreidekörner
+(z.B. geschält, gerollt, geschnitten
+oder geschrotet)
+– – von Hafer
+
+23 90
+
+.
 
 Zollordnung im Allgemeinen
 
@@ -1553,7 +1554,7 @@ zur Teilentfettung
 40.—
 1.—
 10.—
-15.60
+14.40
 10.—
 10.—
 10.—
