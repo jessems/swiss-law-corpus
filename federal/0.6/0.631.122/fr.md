@@ -4,13 +4,12 @@ sr: "0.631.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/764_764_764"
 title: "Convention internationale du 21 octobre 1982 sur l'harmonisation des contrôles des marchandises aux frontières (avec annexes)"
 lang: "fr"
-version: "2008-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20080520/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20080520-fr-pdf-a.pdf"
+version: "2009-12-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20091202/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20091202-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.631.122
-
 Texte original
 
 Convention internationale
@@ -21,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 17 septembre 19851
 Instrument de ratification déposé par la Suisse le 21 janvier 1986
 Entrée en vigueur pour la Suisse le 21 avril 1986
 
-(Etat le 20 mai 2008)
+(Etat le 2
+
+décembre 2009)
 
 Préambule
 Les parties contractantes,
@@ -55,11 +56,6 @@ b)
 Par «contrôle de la douane», l’ensemble des mesures prises en vue d’assurer
 l’observation des lois et règlements que la douane est chargée d’appliquer;
 
-c)
-
-Par «inspection médico-sanitaire», une inspection opérée pour la protection
-de la vie et de la santé des personnes, à l’exclusion de l’inspection vétérinaire,
-
 RO 1986 764; FF 1985 I 1193
 1
 RO 1986 763
@@ -69,6 +65,11 @@ RO 1986 763
 0.631.122
 
 Régime général
+
+c)
+
+Par «inspection médico-sanitaire», une inspection opérée pour la protection
+de la vie et de la santé des personnes, à l’exclusion de l’inspection vétérinaire,
 
 d)
 
@@ -575,7 +576,8 @@ donner lieu à contamination pendant leur transport.
 de réduire autant que possible les contrôles matériels des marchandises périssables
 en cours de route.
 4. Lorsque les marchandises doivent être stockées en l’attente des résultats de
-l’inspection médico-sanitaire, les services de contrôle compétents des Parties contractantes feront le nécessaire pour que ce dépôt soit effectué dans des conditions
+l’inspection médico-sanitaire, les services de contrôle compétents des Parties
+contractantes feront le nécessaire pour que ce dépôt soit effectué dans des conditions
 permettant la conservation des marchandises et avec le minimum de formalités
 douanières.
 Art. 4
@@ -667,7 +669,8 @@ lorsque l’arrivée des marchandises a été annoncée au préalable.
 
 2. L’inspection des produits animaux pourra aussi s’effectuer en des points situés à
 l’intérieur du pays pour autant que, en raison des justifications produites et des
-moyens de transport utilisés, les produits ne puissent s’altérer ni donner lieu à contamination pendant leur transport.
+moyens de transport utilisés, les produits ne puissent s’altérer ni donner lieu à
+contamination pendant leur transport.
 3. Dans le cadre des conventions en vigueur, les Parties contractantes s’efforceront
 de réduire autant que possible les contrôles matériels des marchandises périssables
 en cours de route.
@@ -974,7 +977,8 @@ Art. 1
 
 Membres
 
-Les membres du Comité de gestion sont les Parties contractantes à la présente Convention.
+Les membres du Comité de gestion sont les Parties contractantes à la présente
+Convention.
 Art. 2
 
 Observateurs
@@ -1043,7 +1047,8 @@ cas de vote que d’un nombre de voix égal au total des voix attribuables à
 leurs Etats membres également Parties à la Convention. Dans ce dernier cas
 ces Etats membres n’exercent pas leur droit de vote.
 iv) Sous réserve des dispositions de l’al. v) ci-dessous, les propositions sont
-adoptées à la majorité simple des membres présents et votants selon les conditions définies aux al. ii) et iii) ci-dessus.
+adoptées à la majorité simple des membres présents et votants selon les
+conditions définies aux al. ii) et iii) ci-dessus.
 v)
 
 Art. 8
@@ -1291,7 +1296,7 @@ Régime général
 Certificat international de contrôle technique
 1.
 
-Plaque d’immatriculation (no d’immatriculation)..............................................
+Plaque d’immatriculation (no d’immatriculation) ..............................................
 
 2.
 
@@ -1405,12 +1410,14 @@ b)
 
 Les stations et instruments de pesage doivent être bien entretenus. Les instruments doivent être régulièrement contrôlés et scellés par les autorités
 compétentes responsables des poids et mesures. Ces instruments de pesage,
-leur taux d’erreur maximum admissible et leur utilisation doivent être conformes aux Recommandations établies par l’Organisation internationale de
-métrologie légale (OIML).
+leur taux d’erreur maximum admissible et leur utilisation doivent être
+conformes aux Recommandations établies par l’Organisation internationale
+de métrologie légale (OIML).
 
 c)
 
-Les stations de pesage doivent être équipées d’instruments de pesage conformes:
+Les stations de pesage doivent être équipées d’instruments de pesage
+conformes:
 – soit à la Recommandation R 76 de l’OIML «Instruments de pesage à
 fonctionnement non automatique», avec une précision de classe III ou
 mieux;
@@ -1512,15 +1519,13 @@ ___ __ _____
 
 4
 
-
-
-Classe III ou mieux
-2
-
 Classe II
 et/ou
 < 0,5
 4.2 Date du dernier étalonnage
+
+Classe III ou mieux
+2
 
 1
 
@@ -1899,7 +1904,7 @@ AnSn
 
 Régime général
 
-Champ d’application le 9 février 200710
+Champ d’application le 2 décembre 200910
 Etats parties
 
 Ratification
@@ -1934,17 +1939,19 @@ Grèce
 Hongrie*
 Irlande
 Italie
+Jordanie
 Kazakhstan
 Kirghizistan
+Laos
 Lesotho
 Lettonie
 Libéria
 Lituanie
 Luxembourg
 Macédoine
+Moldova
+Mongolie
 Monténégro
-Norvège
-Ouzbékistan
 
 24 février
 1987 A
@@ -2003,17 +2010,19 @@ Ouzbékistan
 26 janvier
 12 juin
 12 juin
+13 novembre
 25 janvier
 2 avril
+29 septembre
 30 mars
 18 décembre
 16 septembre
 7 décembre
 12 juin
 20 décembre
+3 décembre
+2 novembre
 23 octobre
-10 juillet
-27 novembre
 
 12 septembre
 15 octobre
@@ -2028,17 +2037,19 @@ Ouzbékistan
 15 octobre
 12 septembre
 12 septembre
+13 février
 25 avril
 2 juillet
+29 décembre
 30 juin
 18 mars
 16 décembre
 7 mars
 12 septembre
 17 novembre
+3 mars
+2 février
 3 juin
-15 octobre
-27 février
 
 1987
 1985
@@ -2053,17 +2064,19 @@ Ouzbékistan
 1985
 1987
 1987
+2009
 2005
 1998
+2008
 1988
 2004
 2005
 1996
 1987
 1991
+2009
+2008
 2006
-1985
-1997
 
 10
 
@@ -2082,20 +2095,22 @@ Ouzbékistan
 1984
 1987
 1987
+2008 A
 2005 A
 1998 A
+2008 A
 1988 A
 2003 A
 2005 A
 1995 A
 1987
 1999 S
+2008 A
+2007 A
 2006 S
-1985 A
-1996 A
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 Harmonisation des contrôles des marchandises aux frontières
 
@@ -2108,7 +2123,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Pays-Bas
+Norvège
+Ouzbékistan
+Pays-Bas a
 Antilles néerlandaises
 Aruba
 Pologne
@@ -2124,15 +2141,18 @@ Montserrat
 Sainte-Hélène et dépendances
 (Ascension et Tristan da
 Cunha)
-Russie*
+Russie
 Serbie
 Slovaquie
 Slovénie
 Suède
 Suisse*
-Turquie
+Tunisie
+Turquie*
 Ukraine
 
+10 juillet
+27 novembre
 12 juin
 12 juin
 12 juin
@@ -2147,6 +2167,8 @@ Ukraine
 12 juin
 12 juin
 
+1985 A
+1996 A
 1987
 1987
 1987
@@ -2161,6 +2183,8 @@ Ukraine
 1987
 1987
 
+15 octobre
+27 février
 12 septembre
 12 septembre
 12 septembre
@@ -2175,6 +2199,8 @@ Ukraine
 12 septembre
 12 septembre
 
+1985
+1997
 1987
 1987
 1987
@@ -2196,6 +2222,7 @@ Ukraine
 6 juillet
 15 juillet
 21 janvier
+11 mars
 21 mars
 12 septembre
 
@@ -2206,6 +2233,7 @@ Ukraine
 1992 S
 1985 A
 1986
+2009 A
 2006 A
 2003 A
 
@@ -2216,6 +2244,7 @@ Ukraine
 25 juin
 15 octobre
 21 avril
+11 juin
 21 juin
 12 décembre
 
@@ -2226,23 +2255,26 @@ Ukraine
 1991
 1985
 1986
+2009
 2006
 2003
 
 *
+
+a
 
 Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international
+des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
+Pour le Royaume en Europe.
 
 Réserves et déclarations
 Suisse
 La convention s’applique également à la Principauté de Liechtenstein aussi longtemps que celle-ci reste liée à la Suisse par un traité d’union douanière11.
-
 11
 
 RS 0.631.112.514
