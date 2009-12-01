@@ -4,8 +4,8 @@ sr: "0.631.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/764_764_764"
 title: "Internationales Übereinkommen vom 21. Oktober 1982 zur Harmonisierung der Warenkontrollen an den Grenzen (mit Anlagen)"
 lang: "de"
-version: "2008-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20080520/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20080520-de-pdf-a.pdf"
+version: "2009-12-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20091202/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20091202-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 17. September 19852
 Schweizerische Ratifikationsurkunde hinterlegt am 21. Januar 1986
 in Kraft getreten für die Schweiz am 21. April 1986
 
-(Stand am 20. Mai 2008)
+(Stand am 2. Dezember 2009)
 
 Präambel
 Die Vertragsparteien,
@@ -44,8 +44,8 @@ Begriffsbestimmungen Im Sinne dieses Übereinkommens gelten als:
 a)
 
 «Zoll» die Verwaltungsdienststelle, die für die Anwendung der Zollgesetzgebung und die Erhebung der Eingangs- und Ausgangsabgaben zuständig
-und ausserdem mit der Anwendung sonstiger Rechts- und Verwaltungsvorschriften, zum Beispiel im Zusammenhang mit der Einfuhr, Durchfuhr und
-Ausfuhr von Waren, betraut ist;
+und ausserdem mit der Anwendung sonstiger Rechts- und Verwaltungsvorschriften, zum Beispiel im Zusammenhang mit der Einfuhr, Durchfuhr
+und Ausfuhr von Waren, betraut ist;
 
 b)
 
@@ -90,8 +90,8 @@ Rechts- und Verwaltungsvorschriften festgelegten internationalen oder innerstaat
 
 g)
 
-«Qualitätskontrolle» alle anderen vorstehend nicht genannten Kontrollmassnahmen, durch die geprüft werden soll, ob die Waren den in den einschlägigen Rechts- und Verwaltungsvorschriften festgelegten internationalen oder
-innerstaatlichen Mindestqualitätsbestimmungen entsprechen;
+«Qualitätskontrolle» alle anderen vorstehend nicht genannten Kontrollmassnahmen, durch die geprüft werden soll, ob die Waren den in den einschlägigen Rechts- und Verwaltungsvorschriften festgelegten internationalen
+oder innerstaatlichen Mindestqualitätsbestimmungen entsprechen;
 
 h)
 
@@ -199,8 +199,7 @@ fördern, die an das Rahmenmuster der Vereinten Nationen angepasst sind.
 2. Die Vertragsparteien erkennen alle durch ein geeignetes technisches Verfahren
 erstellten Dokumente an, sofern sie den amtlichen Vorschriften bezüglich ihrer
 Form, Echtheit und Bestätigung entsprechen sowie leserlich und verständlich sind.
-3. Die Vertragsparteien stellen sicher, dass die erforderlichen Dokumente in
-genauer Befolgung der einschlägigen Rechtsvorschriften erstellt und beglaubigt
+3. Die Vertragsparteien stellen sicher, dass die erforderlichen Dokumente in genauer Befolgung der einschlägigen Rechtsvorschriften erstellt und beglaubigt
 werden.
 
 Kapitel III
@@ -278,14 +277,15 @@ die Rechte ausüben und die Verpflichtungen erfüllen, die das Übereinkommen so
 ihren Mitgliedstaaten überträgt, die Vertragsparteien dieses Übereinkommens sind.
 In diesen Fällen sind die Mitgliedstaaten dieser Organisationen nicht berechtigt,
 diese Rechte einschliesslich des Stimmrechts individuell auszuüben.
-3. Staaten und die vorgenannten regionalen Organisationen zur wirtschaftlichen
-Integration können Vertragsparteien dieses Übereinkommens werden:
+
 5
 
 0.631.122
 
 Zollordnung im allgemeinen
 
+3. Staaten und die vorgenannten regionalen Organisationen zur wirtschaftlichen
+Integration können Vertragsparteien dieses Übereinkommens werden:
 a)
 
 indem sie eine Ratifikations-, Annahme- oder Genehmigungsurkunde hinterlegen, nachdem sie es unterzeichnet haben,
@@ -331,7 +331,6 @@ Beträgt die Zahl der Staaten, die Vertragsparteien sind, nach Inkrafttreten die
 Übereinkommens während zwölf aufeinanderfolgender Monate weniger als fünf, so
 tritt dieses Übereinkommen am Ende dieses Zeitraums von zwölf Monaten ausser
 Kraft.
-
 6
 
 Harmonisierung der Warenkontrollen an den Grenzen
@@ -426,13 +425,14 @@ sollten.
 
 (ii) Der Generalsekretär der Vereinten Nationen teilt ferner allen Vertragsparteien den Wortlaut etwaiger sonstiger Vorschläge mit und beruft eine Revisionskonferenz ein, wenn innerhalb von sechs Monaten nach dem Datum
 dieser Mitteilung mindestens ein Drittel der Vertragsparteien dem Generalsekretär der Vereinten Nationen ihr Einverständnis mit der Einberufung dieser Konferenz notifiziert.
-(iii) Der Generalsekretär der Vereinten Nationen kann jedoch, wenn er der Auffassung ist, dass ein Revisionsvorschlag als Vorschlag einer Änderung im
+
 8
 
 Harmonisierung der Warenkontrollen an den Grenzen
 
 0.631.122
 
+(iii) Der Generalsekretär der Vereinten Nationen kann jedoch, wenn er der Auffassung ist, dass ein Revisionsvorschlag als Vorschlag einer Änderung im
 Sinne des Artikels 22 Absatz 1 angesehen werden könnte, im Einvernehmen
 mit der Vertragspartei, die den Vorschlag unterbreitet hat, statt des Revisionsverfahrens das Änderungsverfahren nach Artikel 22 einleiten.
 Art. 25
@@ -1108,10 +1108,9 @@ Art. 4
 
 Fahrzeugkontrolle
 
-1. Die Vertragsparteien, die noch nicht Parteien des Übereinkommens über die
-Annahme einheitlicher Bedingungen für die regelmässige technische Überwachung
-von Radfahrzeugen und die gegenseitige Anerkennung der Überwachung (1997)
-sind, sollten bestrebt sein, in Einklang mit den einschlägigen nationalen und internationalen Rechtsvorschriften den Grenzübertritt von Strassenfahrzeugen zu erleichtern, indem die in diesem Übereinkommen vorgesehene Internationale Bescheinigung der Technischen Überwachung akzeptiert wird. Die Bescheinigung der
+1. Die Vertragsparteien, die noch nicht Parteien des Übereinkommens über die Annahme einheitlicher Bedingungen für die regelmässige technische Überwachung von
+Radfahrzeugen und die gegenseitige Anerkennung der Überwachung (1997) sind,
+sollten bestrebt sein, in Einklang mit den einschlägigen nationalen und internationalen Rechtsvorschriften den Grenzübertritt von Strassenfahrzeugen zu erleichtern, indem die in diesem Übereinkommen vorgesehene Internationale Bescheinigung der Technischen Überwachung akzeptiert wird. Die Bescheinigung der
 Technischen Überwachung, die seit dem 1. Januar 2004 Bestandteil des Übereinkommens ist, ist als Anhang 1 der Anlage beigefügt.
 2. Zur Erkennung von ATP-geprüften Fahrzeugen, die leicht verderbliche Lebensmittel befördern, können die Vertragsparteien die am jeweiligen Beförderungsmittel
 angebrachten Unterscheidungszeichen und die im Übereinkommen über internationale Beförderungen leicht verderblicher Lebensmittel und über die besonderen
@@ -1259,11 +1258,11 @@ Zollordnung im allgemeinen
 Internationale Bescheinigung der technischen Überwachung
 1.
 
-Kennzeichen (Zulassungsnummer)....................................................................
+Kennzeichen (Zulassungsnummer) ....................................................................
 
 2.
 
-Fahrzeug-Identifizierungsnummer.....................................................................
+Fahrzeug-Identifizierungsnummer .....................................................................
 
 3.
 
@@ -1289,7 +1288,7 @@ konform ist.
 
 Das Fahrzeug muss gemäss der/den Regelung(en) unter Nummer 6 der
 nächsten technischen Überwachung unterzogen werden bis spätestens:
-Datum (Monat/Jahr)...........................................................................................
+Datum (Monat/Jahr) ...........................................................................................
 
 8.
 
@@ -1322,7 +1321,7 @@ Weitere regelmässige technische Überwachung9
 
 12.1 Durchgeführt von (Technisches Überwachungszentrum)10
 12.2 (Stempel)
-12.3 Datum..............................................................................................................
+12.3 Datum ..............................................................................................................
 12.4 Unterschrift .....................................................................................................
 12.5 Nächste Überwachung spätestens (Monat/Jahr) .............................................
 
@@ -1457,8 +1456,10 @@ Vom Betreiber der zugelassenen Wiegestation auszufüllen
 
 4
 
-6. Datum der Erteilung (Tag/ Monat/ Jahr)
+4.1.
+
 Genauigkeitsklasse der Waage
+6. Datum der Erteilung (Tag/ Monat/ Jahr)
 Klasse II ……… Klasse III
 und/oder
 <0,5 ………………
@@ -1468,8 +1469,6 @@ und/oder
 beizufügen)
 5
 7.1 Straßengüterfahrzeugtyp
-4.1.
-
 7.2 Achslastmessung, in kg
 Angetrieben
 
@@ -1839,11 +1838,12 @@ AnSn
 
 Zollordnung im allgemeinen
 
-Geltungsbereich am 9. Februar 200711
+Geltungsbereich am 2. Dezember 200911
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -1865,28 +1865,27 @@ Georgien
 Griechenland
 Irland
 Italien
+Jordanien
 Kasachstan
 Kirgisistan
 Kroatien
 Kuba*
+Laos
 Lesotho
 Lettland
 Liberia
 Litauen
 Luxemburg
 Mazedonien
+Moldau
+Mongolei
 Montenegro
-Niederlande
+Niederlandea
 Aruba
 Niederländische Antillen
 Norwegen
 Österreich
 Polen
-Portugal
-Rumänien
-Russland
-Schweden
-Schweiz*
 
 28. Dezember 2004 B
 8. Dezember 1993 B
@@ -1938,6 +1937,7 @@ Schweiz*
 1987
 12. Juni
 1987
+13. November 2008 B
 25. Januar
 2005 B
 2. April
@@ -1946,6 +1946,7 @@ Schweiz*
 1994 N
 15. April
 1992 B
+29. September 2008 B
 30. März
 1988 B
 18. Dezember 2003 B
@@ -1954,6 +1955,8 @@ Schweiz*
 12. Juni
 1987
 20. Dezember 1999 N
+3. Dezember 2008 B
+2. November 2007 B
 23. Oktober
 2006 N
 12. Juni
@@ -1967,14 +1970,6 @@ Schweiz*
 22. Juli
 1987 B
 6. Dezember 1996 B
-10. November 1987 B
-10. November 2000 B
-28. Januar
-1986 B
-15. Juli
-1985 B
-21. Januar
-1986
 
 12. September 1987
 8. November 1985
@@ -1983,6 +1978,8 @@ Schweiz*
 12. September 1987
 12. September 1987
 12. September 1987
+13. Februar
+2009
 25. April
 2005
 2. Juli
@@ -1991,6 +1988,7 @@ Schweiz*
 1985
 15. Juli
 1992
+29. Dezember 2008
 30. Juni
 1988
 18. März
@@ -2000,6 +1998,10 @@ Schweiz*
 1996
 12. September 1987
 17. November 1991
+3. März
+2009
+2. Februar
+2008
 3. Juni
 2006
 12. September 1987
@@ -2011,23 +2013,13 @@ Schweiz*
 1987
 6. März
 1997
-10. Februar
-1988
-10. Februar
-2001
-28. April
-1986
-15. Oktober
-1985
-21. April
-1986
 
 11
 
 38
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (http://www.eda.admin.ch/vertraege).
 
 0.631.122
 
@@ -2037,16 +2029,23 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Portugal
+Rumänien
+Russland
+Schweden
+Schweiz*
 Serbien
 Slowakei
 Slowenien
 Spanien
 Südafrika*
 Tschechische Republik
-Türkei
+Tunesien
+Türkei*
 Ukraine
 Ungarn*
 Usbekistan
@@ -2061,6 +2060,14 @@ St. Helena und Nebengebiete
 Cunha)
 Zypern*
 
+10. November 1987 B
+10. November 2000 B
+28. Januar
+1986 N
+15. Juli
+1985 B
+21. Januar
+1986
 12. März
 2001 N
 28. Mai
@@ -2072,6 +2079,8 @@ Zypern*
 24. Februar
 1987 B
 30. September 1993 N
+11. März
+2009 B
 21. März
 2006 B
 12. September 2003 B
@@ -2091,6 +2100,16 @@ Zypern*
 12. Juni
 1987
 
+10. Februar
+1988
+10. Februar
+2001
+28. April
+1986
+15. Oktober
+1985
+21. April
+1986
 27. April
 1992
 1. Januar
@@ -2103,6 +2122,8 @@ Zypern*
 1987
 1. Januar
 1993
+11. Juni
+2009
 21. Juni
 2006
 12. Dezember 2003
@@ -2126,14 +2147,17 @@ Zypern*
 
 *
 
+a
+
 1987
 2002 B
 
 Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen (mit Ausnahme jener der Schweiz) werden in der AS
-nicht veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite
-der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
+der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Für das Königreich in Europa.
 
 Erklärungen
 Schweiz
