@@ -4,13 +4,12 @@ sr: "0.631.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/764_764_764"
 title: "Convenzione internazionale del 21 ottobre 1982 sull'armonizzazione dei controlli delle merci alle frontiere (con All.)"
 lang: "it"
-version: "2008-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20080520/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20080520-it-pdf-a.pdf"
+version: "2009-12-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20091202/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20091202-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.631.122
-
 Traduzione1
 
 Convenzione internazionale
@@ -21,7 +20,7 @@ Approvata dall’Assemblea federale il 17 settembre 19852
 Istrumento di ratificazione depositato dalla Svizzera il 21 gennaio 1986
 Entrata in vigore per la Svizzera il 21 aprile 1986
 
-(Stato 20 maggio 2008)
+(Stato 2 dicembre 2009)
 
 Preambolo
 Le Parti contraenti,
@@ -414,6 +413,9 @@ Conferenza a scopo di revisione
 
 Dopo che la presente Convenzione sarà stata in vigore per 5 anni, tutte le Parti contraenti potranno, mediante notifica trasmessa al Segretario generale dell’Organizzazione delle Nazioni Unite, chiedere la convocazione di una conferenza al fine di
 rivedere la presente Convenzione, indicando le proposte da esaminare in tale conferenza. In tal caso:
+
+8
+
 i)
 
 Il Segretario generale dell’Organizzazione delle Nazioni Unite notificherà la
@@ -428,14 +430,12 @@ convocherà la Conferenza di revisione qualora, entro un termine di 6 mesi a
 decorrere da tale comunicazione, almeno un terzo delle Parti contraenti gli
 notifichi il proprio accordo su tale convocazione.
 
-iii) Tuttavia, se il Segretario generale dell’Organizzazione delle Nazioni Unite
-ritenga che una proposta di revisione sia assimilabile ad una proposta di
-8
-
 Armonizzazione dei controlli delle merci alle frontiere
 
 0.631.122
 
+iii) Tuttavia, se il Segretario generale dell’Organizzazione delle Nazioni Unite
+ritenga che una proposta di revisione sia assimilabile ad una proposta di
 emendamento ai sensi del paragrafo 1 dell’articolo 22, potrà con l’accordo
 della Parte contraente che ha fatto la proposta avviare la procedura di emendamento prevista dall’articolo 22, al posto della procedura di revisione.
 Art. 25
@@ -1274,11 +1274,11 @@ Ordinamento generale
 Certificato internazionale di controllo tecnico
 1.
 
-Numero di targa (immatricolazione)..................................................................
+Numero di targa (immatricolazione) ..................................................................
 
 2.
 
-Numero di identificazione del veicolo...............................................................
+Numero di identificazione del veicolo ...............................................................
 
 3.
 
@@ -1308,11 +1308,11 @@ Data (mese/anno) ...............................................................
 
 8.
 
-Rilasciato da.......................................................................................................
+Rilasciato da .......................................................................................................
 
 9.
 
-A (luogo)............................................................................................................
+A (luogo) ............................................................................................................
 
 10. Data ....................................................................................................................
 
@@ -1479,8 +1479,6 @@ o3
 
 4. Stazione di pesatura autorizzata (nome e indirizzo, compreso il paese)
 4.1 Classe di precisione dello strumento di pesatura
-
-
 Classe II
 e/o
 < 0,5
@@ -1872,7 +1870,7 @@ AnSn
 
 Ordinamento generale
 
-Campo d’applicazione il 9 febbraio 200711
+Campo d'applicazione il 2 dicembre 200911
 Stati partecipanti
 
 Ratifica
@@ -1899,24 +1897,26 @@ Finlandia
 Francia
 Georgia
 Germania
+Giordania
 Grecia
 Irlanda
 Italia
 Kazakstan
 Kirghizistan
+Laos
 Lesotho
 Lettonia
 Liberia
 Lituania
 Lussemburgo
 Macedonia
+Moldova
+Mongolia
 Montenegro
 Norvegia
-Paesi Bassi*
+Paesi Bassia
 Antille olandesi
 Aruba
-Polonia
-Portogallo
 
 28 dicembre
 8 dicembre
@@ -1937,24 +1937,26 @@ Portogallo
 12 giugno
 2 giugno
 12 giugno
+13 novembre
 12 giugno
 12 giugno
 12 giugno
 25 gennaio
 2 aprile
+29 settembre
 30 marzo
 18 dicembre
 16 settembre
 7 dicembre
 12 giugno
 20 dicembre
+3 dicembre
+2 novembre
 23 ottobre
 10 luglio
 12 giugno
 12 giugno
 12 giugno
-6 dicembre
-10 novembre
 
 11
 
@@ -1981,24 +1983,26 @@ Entrata in vigore
 1987
 1999 A
 1987
+2008 A
 1987
 1987
 1987
 2005 A
 1998 A
+2008 A
 1988 A
 2003 A
 2005 A
 1995 A
 1987
 1999 S
+2008 A
+2007 A
 2006 S
 1985 A
 1987
 1987
 1987
-1996 A
-1987 A
 
 28 marzo
 8 marzo
@@ -2019,27 +2023,29 @@ Entrata in vigore
 12 settembre
 2 settembre
 12 settembre
+13 febbraio
 12 settembre
 12 settembre
 12 settembre
 25 aprile
 2 luglio
+29 dicembre
 30 giugno
 18 marzo
 16 dicembre
 7 marzo
 12 settembre
 17 novembre
+3 marzo
+2 febbraio
 3 giugno
 15 ottobre
 12 settembre
 12 settembre
 12 settembre
-6 marzo
-10 febbraio
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 2005
 1994
@@ -2060,24 +2066,26 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1987
 1999
 1987
+2009
 1987
 1987
 1987
 2005
 1998
+2008
 1988
 2004
 2005
 1996
 1987
 1991
+2009
+2008
 2006
 1985
 1987
 1987
 1987
-1997
-1988
 
 0.631.122
 
@@ -2090,6 +2098,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Polonia
+6 dicembre
+Portogallo
+10 novembre
 Regno Unito
 12 giugno
 Gibilterra
@@ -2102,7 +2114,7 @@ Jersey
 12 giugno
 Montserrat
 12 giugno
-Sant’Elena e dipendenze (Ascension e Tristan da Cunha)
+Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
 12 giugno
 Romania
 10 novembre
@@ -2122,18 +2134,21 @@ Svezia
 15 luglio
 Svizzera*
 21 gennaio
-Turchia
+Tunisia
+11 marzo
+Turchia*
 21 marzo
 Ucraina
 12 settembre
-Ungheria*
 26 gennaio
+Ungheria*
 Uzbekistan
 27 novembre
-*
 
 Entrata in vigore
 
+1996 A
+1987 A
 1987
 1987
 1987
@@ -2141,6 +2156,8 @@ Entrata in vigore
 1987
 1987
 
+6 marzo
+10 febbraio
 12 settembre
 12 settembre
 12 settembre
@@ -2148,6 +2165,8 @@ Entrata in vigore
 12 settembre
 12 settembre
 
+1997
+1988
 1987
 1987
 1987
@@ -2157,7 +2176,7 @@ Entrata in vigore
 
 1987
 2000 A
-1986 A
+1986 S
 2001 S
 1993 S
 1992 S
@@ -2165,6 +2184,7 @@ Entrata in vigore
 1987 A
 1985 A
 1986
+2009 A
 2006 A
 2003 A
 1984
@@ -2180,6 +2200,7 @@ Entrata in vigore
 24 maggio
 15 ottobre
 21 aprile
+11 giugno
 21 giugno
 12 dicembre
 15 ottobre
@@ -2195,17 +2216,20 @@ Entrata in vigore
 1987
 1985
 1986
+2009
 2006
 2003
 1985
 1997
 
-Riserve e dichiarazioni, vedi qui appresso.
-Le riserve e le dichiarazioni, ad eccezione della dichiarazione della Svizzera, non sono
-pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito Internet
-dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuti presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
-3003 Berna.
+*
+
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Al Regno in Europa.
 
 Dichiarazione
 Svizzera
