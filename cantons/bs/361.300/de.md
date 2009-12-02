@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "361.300"
 title: "Verordnung betreffend die Bekämpfung von Tierseuchen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/18469/de"
+version: "2009-12-03"
+source: "https://www.lexfind.ch/tolv/18471/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4321"
 format: "pdf"
 ---
@@ -60,7 +60,7 @@ Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdep
 2)
 
 1
-1. 1. 2009 81
+1. 1. 2010 83
 
 361.300
 
@@ -148,7 +148,7 @@ Taxen für Verkehrsscheine
 § 9: Siehe Fussnote 6.
 
 3
-1. 1. 2009 81
+1. 1. 2010 83
 
 361.300
 
@@ -239,7 +239,7 @@ Veterinäramt ausgeübt.
 15)
 
 5
-1. 1. 2009 81
+1. 1. 2010 83
 
 361.300
 
@@ -307,28 +307,27 @@ Entschädigungen für Tierverluste 70% des amtlichen Schatzungswertes.
 3
 Die Entschädigungen werden unter Vorbehalt der in Art. 34 des Tierseuchengesetzes genannten Einschränkungen geleistet.
 4
-An den Beiträgen kommt ein allfälliger Erlös aus der Verwertung der
-nutzbaren Teile der umgestandenen oder geschlachteten Tiere in
-Abzug. Über Rekurse betreffend die Festsetzung der Höhe der Beiträge durch den Kantonstierarzt entscheidet das Sanitätsdepartement
-endgültig.
+Gegen Verfügungen der Kantonstierärztin bzw. des Kantonstierarztes kann nach den allgemeinen Bestimmungen an das Gesundheitsdepartement rekurriert werden.20)
 Schatzung
 § 23. Die amtliche Schatzung der Tiere, für welche Beiträge beansprucht werden, erfolgt für die Tiereigentümer kostenfrei durch den
 Kantonstierarzt und einen für die jeweilige Tiergattung zuständigen,
 vom Kantonstierarzt beauftragten Experten.
 
 19)
+20)
 
 § 22 samt Titel: Siehe Fussnote 5.
+§ 22 Abs. 4 in der Fassung des RRB vom 20. 1. 2009 (wirksam seit 3. 12. 2009).
 
 7
-1. 1. 2009 81
+1. 1. 2010 83
 
 361.300
 
 Veterinäramt / Tierseuchenbekämpfung / Viehversicherung
 
 Impfungen
-§ 24.20) Vom Kantonstierarzt angeordnete diagnostische Massnahmen sowie Schutz- und Heilimpfungen bei Tieren der Pferde-, Rinder-,
+§ 24.21) Vom Kantonstierarzt angeordnete diagnostische Massnahmen sowie Schutz- und Heilimpfungen bei Tieren der Pferde-, Rinder-,
 Schaf-, Ziegen- und Schweinegattung sowie Behandlungen von Bienenvölkern gegen den Befall mit Varroa jacobsoni und Acarapis woodi
 werden auf Kosten des Kantons vorgenommen.
 § 25. Bei der Impfung gegen Lungenwurmseuche leistet der Kanton
@@ -340,30 +339,30 @@ vor ihrer Aufnahme in die Kantonale Viehversicherungskasse auf Tuberkulose und B
 2
 Das Kantonale Veterinäramt bestimmt im Einvernehmen mit den
 Tiereigentümern den Kontrolltierarzt für jeden Bestand. Die Ansätze
-für die Entschädigung der Kontrolltierärzte werden auf Antrag des Gesundheitsdepartements21) vom Regierungsrat festgesetzt.
+für die Entschädigung der Kontrolltierärzte werden auf Antrag des Gesundheitsdepartements22) vom Regierungsrat festgesetzt.
 Abschussprämien
 § 27. Der Regierungsrat setzt die Abschussprämien für Füchse fest,
 welche bei drohender Tollwutgefahr getötet werden müssen.
 Bundesbeiträge
-§ 28.22)
+§ 28.23)
 
 v. rekursrecht
-§ 29.23) Gegen Verfügungen des Kantonstierarztes kann beim Gesundheitsdepartement24) Rekurs erhoben werden.
+§ 29.24) Gegen Verfügungen des Kantonstierarztes kann beim Gesundheitsdepartement25) Rekurs erhoben werden.
 2
 Für das Verfahren ist das Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) vom 22. April 1976 massgebend. Vorbehalten bleibt § 22
 Abs. 4 dieser Verordnung.
 
-20)
+21)
 
 § 24 in der Fassung des RRB vom 10. 12. 1985 (wirksam seit 2. 3. 1986).
 § 26 Abs. 2: Siehe Fussnote 6.
 § 28 aufgehoben durch RRB vom 28. 10. 1997 (wirksam seit 6. 11. 1997).
-23)
-§ 29: Siehe Fussnote 5.
 24)
+§ 29: Siehe Fussnote 5.
+25)
 § 29 Abs. 1: Siehe Fussnote 6.
-21)
 22)
+23)
 
 8
 
@@ -372,19 +371,19 @@ Tierseuchenbekämpfung: V
 361.300
 
 vi. strafbestimmungen
-§ 30.25) Zuwiderhandlungen gegen die vorliegende Verordnung oder
+§ 30.26) Zuwiderhandlungen gegen die vorliegende Verordnung oder
 gegen die in deren Ausführung von den zuständigen Organen erlassenen Reglemente, Weisungen und Einzelverfügungen unterliegen den
 Strafbestimmungen der Art. 46–52 des Tierseuchengesetzes.
 
 vii. schlussbestimmungen
 Die Kantonale Verordnung betreffend die Bekämpfung von Tierseuchen vom 11. November 1969 wird aufgehoben.
-Diese Verordnung ist nach erfolgter Genehmigung durch den Bundesrat zu publizieren. Sie tritt auf das Datum ihrer Publikation in Wirksamkeit.26)
+Diese Verordnung ist nach erfolgter Genehmigung durch den Bundesrat zu publizieren. Sie tritt auf das Datum ihrer Publikation in Wirksamkeit.27)
 
-25)
 26)
+27)
 
 § 30: Siehe Fussnote 5.
 Publiziert am 7. 6. 1980.
 
 9
-1. 1. 2009 81
+1. 1. 2010 83
