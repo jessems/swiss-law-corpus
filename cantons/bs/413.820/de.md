@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.820"
 title: "Verordnung betreffend die Maturitätsprüfungen im Kanton Basel-Stadt"
 lang: "de"
-version: "2008-08-11"
-source: "https://www.lexfind.ch/tolv/15128/de"
+version: "2009-12-03"
+source: "https://www.lexfind.ch/tolv/15130/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3586"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ vom 13. 1. 2004 (wirksam seit 11. 8. 2003, publiziert am 21. 1. 2004).
 2)
 
 1
-1. 10. 2008 80
+1. 1. 2010 83
 
 413.820
 
@@ -136,7 +136,7 @@ Ausnahmen werden vom Erziehungsrat beschlossen und vom Regierungsrat genehmigt.
 2008).
 
 3
-1. 10. 2008 80
+1. 1. 2010 83
 
 413.820
 
@@ -215,7 +215,7 @@ geschrieben.
 Abs. 3–5 aufgehoben durch denselben RRB.
 
 5
-1. 10. 2008 80
+1. 1. 2010 83
 
 413.820
 
@@ -307,7 +307,7 @@ Schule den Ausschluss für immer verfügen.
 § 20 Abs. 1 geändert durch RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008).
 
 7
-1. 10. 2008 80
+1. 1. 2010 83
 
 413.820
 
@@ -384,7 +384,7 @@ Abschnittstitel C geändert durch RRB vom 13. 1. 2004 (wirksam seit 11. 8.
 § 26 Abs. 1 geändert durch RRB vom 13. 1. 2004 (wirksam seit 11. 8. 2003, publiziert am 21. 1. 2004).
 
 9
-1. 10. 2008 80
+1. 1. 2010 83
 
 413.820
 
@@ -456,7 +456,7 @@ ohne Benützung eines Wörterbuches (2 Stunden). Mündlich: Lesen und Übersetze
 Form.
 
 11
-1. 10. 2008 80
+1. 1. 2010 83
 
 413.820
 
@@ -503,14 +503,13 @@ Maturitätsprüfungsverordnung
 413.820
 
 iii. rekursverfahren
-§ 39. Gegen Verfügungen der in dieser Verordnung genannten
+§ 39.18) Gegen Verfügungen der in dieser Verordnung genannten
 Instanzen (Prüfungsleitung, Aufsichtsorgan und Prüfungskonferenz)
 kann nach den allgemeinen Bestimmungen an die Vorsteherin oder
-den Vorsteher des Erziehungsdepartementes rekurriert werden. Diese
-oder dieser entscheidet endgültig.
+den Vorsteher des Erziehungsdepartementes rekurriert werden.
 
 iv. schluss- und übergangsbestimmungen
-§ 40.18) Durch diese Verordnung wird die Verordnung betreffend die
+§ 40.19) Durch diese Verordnung wird die Verordnung betreffend die
 Maturitätsprüfungen im Kanton Basel-Stadt vom 27. August 1974 aufgehoben.
 2
 Für Schülerinnen und Schüler, welche die Maturität in regulärer
@@ -527,13 +526,15 @@ des Schuljahres 2002/2003 nach bisherigem Recht wiederholen. Die näheren Bestim
 erlassen.
 5
 Diese Verordnung ist zu publizieren; sie wird rückwirkend auf den
-Beginn des Schuljahres 1999/2000 wirksam.19)
+Beginn des Schuljahres 1999/2000 wirksam.20)
 
 18)
 
-§ 40: Abs. 4 eingefügt durch RRB vom 19. 3. 1002 (wirksam seit 24. 3. 2002); dadurch wurde der bisherige Abs. 4 zu Abs. 5.
-19)
+§ 39 Satz 2 aufgehoben durch RRB vom 20. 1. 2009 (wirksam seit 3. 12. 2009).
+§ 40: Abs. 4 eingefügt durch RRB vom 19. 3. 2002 (wirksam seit 24. 3. 2002); dadurch wurde der bisherige Abs. 4 zu Abs. 5.
+20)
 Wirksam seit 9. 8. 1999, publiziert am 1. 4. 2000.
+19)
 
 13
-1. 10. 2008 80
+1. 1. 2010 83
