@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.500"
 title: "Verordnung über die Aufnahmebedingungen der Verkehrsschule"
 lang: "de"
-version: "2005-08-15"
-source: "https://www.lexfind.ch/tolv/10841/de"
+version: "2009-12-03"
+source: "https://www.lexfind.ch/tolv/10843/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2886"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ mindestens 4 ergibt. An den Gymnasien ist das 9. Schuljahr mit der definitiven P
 SG 410.100.
 
 1
-1. 10. 2005 71
+1. 1. 2010 83
 
 413.500
 
@@ -112,10 +112,9 @@ Eintritt nach dem Beginn der 1. Klasse
 
 iii. rechtsmittel
 Rekurs
-§ 8. Gegen Verfügungen, die aufgrund dieser Verordnung durch das
+§ 8.2) Gegen Verfügungen, die aufgrund dieser Verordnung durch das
 Rektorat erlassen werden, kann nach den allgemeinen Bestimmungen
-an die zuständige Departementsvorsteherin bzw. den zuständigen Departementsvorsteher rekurriert werden; diese bzw. dieser entscheidet
-endgültig.
+an die zuständige Departementsvorsteherin bzw. den zuständigen Departementsvorsteher rekurriert werden.
 
 iv. schlussbestimmungen
 § 9. Durch diese Verordnung wird die Verordnung über die Aufnahmebedingungen der Verkehrsschule (Aufnahmeverordnung VS)
@@ -126,5 +125,9 @@ Regelung in der Fussnote zu § 6 weiterhin.
 3
 Diese Verordnung ist zu publizieren; sie wird auf Beginn des Schuljahres 2005/2006 am 15. August 2005 wirksam.
 
+2)
+
+§ 8 in der Fassung des RRB vom 20. 1. 2009 (wirksam seit 3. 12. 2009).
+
 3
-1. 10. 2005 71
+1. 1. 2010 83
