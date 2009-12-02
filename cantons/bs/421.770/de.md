@@ -3,240 +3,211 @@ jurisdiction: "BS"
 number: "421.770"
 title: "Verordnung betreffend den Ausbildungsgang Gestalter oder Gestalterin an der Schule für Gestaltung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/17672/de"
+version: "2009-12-03"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/421.770/versions/3577/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4079"
-format: "pdf"
+format: "lexwork"
 ---
 
-Schule für Gestaltung, Ausbildungsgang Gestalter/in: V
-
 421.770
 
-Verordnung betreffend den Ausbildungsgang Gestalter
-oder Gestalterin an der Schule für Gestaltung
-Vom 30. März 2004
-Der Regierungsrat des Kantons Basel-Stadt beschliesst, gestützt auf
-§ 74 Abs. 1 des Schulgesetzes vom 4. April 19291), auf Antrag des Erziehungsrates, folgende Verordnung:
+Verordnung betreffend den Ausbildungsgang Gestalter oder Gestalterin an der Schule für Gestaltung
 
-i. allgemeine bestimmungen
-Gegenstand
-§ 1. An der Schule für Gestaltung (SfG) wird ein Ausbildungsgang
-Gestalter oder Gestalterin geführt.
-2
-Der Ausbildungsgang führt zu einem eidgenössischen Fähigkeitszeugnis.
-3
-Zusätzlich kann die eidgenössische Berufsmaturität erworben werden.
-Ausbildungsgang
-§ 2. Der Ausbildungsgang Gestalter oder Gestalterin ist eine Vollzeitausbildung und dauert 6 Semester. Schuljahresbeginn und Ferien
-fallen mit jenen der Schulen des Kantons Basel-Stadt zusammen.
-Aufnahme
-§ 3. Vorausgesetzt werden der Besuch eines einjährigen Vorkurses an
-einer Schule für Gestaltung oder eine gleichwertige Vorbildung sowie
-die bestandene Aufnahmeprüfung.
-Wiedereintritt
-§ 4. Ist eine Schülerin oder ein Schüler nach erfolgter Aufnahme aus
-der Schule ausgetreten, so entscheidet die Direktion über die Bedingungen des Wiedereintritts.
-Aufsichtskommission
-§ 5. Die Aufsicht über den Ausbildungsgang Gestalter oder Gestalterin wird durch den Ausschuss SfG der Kommission der Allgemeinen
-Gewerbeschule AGS ausgeübt.
-2
-Der Ausschuss SfG besteht aus sechs Mitgliedern der Kommission
-der AGS.
+Vom 30. März 2004 (Stand 3. Dezember 2009)
 
-1)
+Der Regierungsrat des Kantons Basel-Stadt
 
-SG 410.100.
+beschliesst, gestützt auf § 74 Abs. 1 des Schulgesetzes vom 4. April 1929[^1], auf Antrag des Erziehungsrates, folgende Verordnung:
 
-1
-1. 5. 2008 79
+# I. Allgemeine Bestimmungen
 
-421.770
+###### § 1 Gegenstand
 
-Allgemeine Gewerbeschule und angegliederte Schulen
+<sup>1</sup> An der Schule für Gestaltung (SfG) wird ein Ausbildungsgang Gestalter oder Gestalterin geführt.
 
-Organisation
-§ 6. Der Ausbildungsgang Gestalter oder Gestalterin ist der Abteilung Grundausbildung und öffentliche Kurse angegliedert.
-Leitung
-§ 7. Für die Leitung des Ausbildungsganges Gestalter oder Gestalterin wird von der Direktion, auf Antrag des Abteilungsleiters oder der
-Abteilungsleiterin Grundausbildung und öffentliche Kurse der SfG,
-eine Leiterin oder ein Leiter Ausbildungsgang Gestalter oder Gestalterin eingesetzt.
+<sup>2</sup> Der Ausbildungsgang führt zu einem eidgenössischen Fähigkeitszeugnis.
 
-ii. zeugnisse
-Allgemeines
-§ 8. Die Zeugnisse werden jeweils auf Semesterende ausgestellt.
-Die Zeugnisse geben über die Leistungen der Schülerinnen und
-Schüler im berufskundlichen Fachunterricht sowie über die Regelmässigkeit des Schulbesuches Aufschluss und halten die Beschlüsse der
-Zeugniskonferenz fest.
-3
-Die Klassenlehrpersonen sind für die Ausstellung der Zeugnisse verantwortlich und unterzeichnen sie. Die mündigen Schülerinnen und
-Schüler oder die Inhaberinnen und Inhaber der elterlichen Sorge bestätigen mit ihrer Unterschrift, vom Zeugnis Kenntnis genommen zu
-haben.
-2
+<sup>3</sup> Zusätzlich kann die eidgenössische Berufsmaturität erworben werden.
 
-§ 9. Allfällige Ausführungsbestimmungen werden von der Direktion
-erlassen.
-Notengebung
-§ 10. Die Leistungen werden durch ganze Noten 6 bis 1 (6 = sehr gut,
-5 = gut, 4 = genügend, 3 = ungenügend, 2 = schlecht, 1 = sehr schlecht)
-und durch halbe Noten (5,5; 4,5; 3,5; 2,5; 1,5) bewertet. Noten unter 4
-stehen für ungenügende Leistungen.
-2
-Noten werden in jedem Zeugnis in allen promotionsrelevanten berufskundlichen Fächern erteilt, welche während der vorangehenden
-Zeugnisperiode unterrichtet worden sind. Ob und wann in den übrigen
-Fächern Noten erteilt werden, entscheidet die Direktion in Absprache
-mit den Fachkonferenzen.
+###### § 2 Ausbildungsgang
 
-2
+<sup>1</sup> Der Ausbildungsgang Gestalter oder Gestalterin ist eine Vollzeitausbildung und dauert 6 Semester. Schuljahresbeginn und Ferien fallen mit jenen der Schulen des Kantons Basel-Stadt zusammen.
 
-Schule für Gestaltung, Ausbildungsgang Gestalter/in: V
+###### § 3 Aufnahme
 
-421.770
+<sup>1</sup> Vorausgesetzt werden der Besuch eines einjährigen Vorkurses an einer Schule für Gestaltung oder eine gleichwertige Vorbildung sowie die bestandene Aufnahmeprüfung.
 
-§ 11. Für die Erteilung der Noten ist die in dem betreffenden Fach unterrichtende Lehrperson zuständig.
-2
-Die Fachlehrpersonen sind verpflichtet, in ihrem Fach allen Schülerinnen und Schülern eine Note zu erteilen.
-3
-Fehlen für die Erteilung der Noten die nötigen Unterlagen, so kann
-die Direktion auf Antrag der Fachlehrperson eine Semesterprüfung anordnen.
-4
-Für eine ohne triftigen Grund versäumte angekündigte Prüfung bzw.
-Semesterprüfung wird die Note 1 gesetzt.
-Promotionsrelevante berufskundliche Fächer (Promotionsfächer)
-§ 12. Die Direktion legt vor Beginn eines Ausbildungsjahres die promotionsrelevanten berufskundlichen Fächer fest.
-Schulbesuch und Teilnahme an obligatorischen Schulveranstaltungen
-§ 13. Die Schülerinnen und Schüler sind zum regelmässigen Schulbesuch verpflichtet.
-2
-Die Schülerinnen und Schüler sind verpflichtet, an allen von der Direktion obligatorisch erklärten Schulveranstaltungen teilzunehmen.
-3
-Die Direktion entscheidet in begründeten Fällen über Ausnahmen.
-Klassenkonferenz
-§ 14. An den Klassenkonferenzen besprechen die Klassenlehrpersonen mit den in derselben Klasse unterrichtenden Lehrpersonen die
-Noten und die Zeugnisse der Schülerinnen und Schüler, insbesondere
-derjenigen, deren Fortkommen in der Klasse als gefährdet erscheint.
-Sie beschliessen die in den §§ 19–24 geregelten Verfügungen2).
-Zeugniskonferenz
-§ 15.3)
+###### § 4 Wiedereintritt
 
-2)
+<sup>1</sup> Ist eine Schülerin oder ein Schüler nach erfolgter Aufnahme aus der Schule ausgetreten, so entscheidet die Direktion über die Bedingungen des Wiedereintritts.
 
-§ 14 geändert durch RRB vom 1. 7. 2008 (wirksam seit 1. 1. 2008; publiziert am
-5. 7. 2008).
-3)
-§ 15 aufgehoben durch RRB vom 1. 7. 2008 (wirksam seit 1. 1. 2008; publiziert
-am 5. 7. 2008).
+###### § 5 Aufsichtskommission
 
-3
-1. 5. 2008 79
+<sup>1</sup> Die Aufsicht über den Ausbildungsgang Gestalter oder Gestalterin wird durch den Ausschuss SfG der Kommission der Allgemeinen Gewerbeschule AGS ausgeübt.
 
-421.770
+<sup>2</sup> Der Ausschuss SfG besteht aus sechs Mitgliedern der Kommission der AGS.
 
-Allgemeine Gewerbeschule und angegliederte Schulen
+###### § 6 Organisation
 
-Beschlussfassung
-§ 16.4) Spätestens 4 Tage vor der Klassenkonferenz, deren Datum die
-Direktion festlegt, müssen die Noten der Direktion bekannt gegeben
-werden.
-2
-3
+<sup>1</sup> Der Ausbildungsgang Gestalter oder Gestalterin ist der Abteilung Grundausbildung und öffentliche Kurse angegliedert.
 
-Nach der Klassenkonferenz dürfen Noten und die übrigen Beschlüsse nur geändert werden, wenn der Fachlehrperson oder bei der
-Beschlussfassung der Klassenkonferenz nachweisbar ein Irrtum unterlaufen ist oder die Voraussetzungen einer Wiedererwägung gegeben
-sind. In diesem Falle bedarf die Änderung der Genehmigung durch die
-Klassenkonferenz.
-Zeugnisversand
-§ 17.5) Zeugnisse, welche keine Beförderung beinhalten, sind sogleich nach der Klassenkonferenz von den Klassenlehrpersonen den
-mündigen Schülerinnen und Schülern oder den Inhaberinnen und Inhabern der elterlichen Sorge schriftlich zu eröffnen.
-Zeugnis bei Austritt
-§ 18.6) Treten Schülerinnen und Schüler innerhalb von acht Tagen vor
-der Klassenkonferenz aus der Schule aus, so erhalten sie ein vollständiges Zeugnis.
-Definitive Beförderung
-§ 19. Definitiv befördert werden diejenigen Schülerinnen und Schüler, auf die §§ 20, 21 und 22 dieser Verordnung keine Anwendung
-finden.
-2
-Der Eintrag im Zeugnis lautet: befördert.
-Probeweise Beförderung
-§ 20. Probeweise befördert wird, wer im Semesterzeugnis mindestens
-eines der folgenden Kriterien erfüllt:
-– Der Durchschnitt der Noten in den Promotionsfächern liegt unter
-4,0.
-– Es sind in den Promotionsfächern mehr als zwei ungenügende Noten
-gesetzt.
-– Bei den Promotionsfächern ist die Summe aller Notenabweichungen
-von 4,0 nach unten grösser als 2,0.
-2
-Der Eintrag im Zeugnis lautet: probeweise befördert.
+###### § 7 Leitung
 
-4)
+<sup>1</sup> Für die Leitung des Ausbildungsganges Gestalter oder Gestalterin wird von der Direktion, auf Antrag des Abteilungsleiters oder der Abteilungsleiterin Grundausbildung und öffentliche Kurse der SfG, eine Leiterin oder ein Leiter Ausbildungsgang Gestalter oder Gestalterin eingesetzt.
 
-§ 16 Abs. 1 und 3 geändert durch RRB vom 1. 7. 2008 (wirksam seit 1. 1. 2008;
-publiziert am 5. 7. 2008); Abs. 2 aufgehoben durch denselben RRB.
-§§ 17, 18, 23 Abs. 1 und 24 Abs. 1 geändert durch RRB vom 1. 7. 2008 (wirksam
-seit 1. 1. 2008; publiziert am 5. 7. 2008).
-6)
-§ 18: Siehe Fussnote 5.
-5)
+# II. Zeugnisse
 
-4
+###### § 8 Allgemeines
 
-Schule für Gestaltung, Ausbildungsgang Gestalter/in: V
+<sup>1</sup> Die Zeugnisse werden jeweils auf Semesterende ausgestellt.
 
-421.770
+<sup>2</sup> Die Zeugnisse geben über die Leistungen der Schülerinnen und Schüler im berufskundlichen Fachunterricht sowie über die Regelmässigkeit des Schulbesuches Aufschluss und halten die Beschlüsse der Zeugniskonferenz fest.
 
-Nichtbeförderung
-§ 21. Nicht befördert wird nach vorausgehender probeweiser Beförderung, wer im Semesterzeugnis mindestens eines der in § 20 Abs. 1 dieser Verordnung genannten Kriterien erfüllt oder auf Antrag auf Probe
-gesetzt wird.
-2
-Der Eintrag im Zeugnis lautet: nicht befördert.
-§ 22. Schülerinnen und Schüler, die mehr als einmal nicht befördert
-werden, werden von der Schule gewiesen.
-2
-Die Direktion entscheidet in begründeten Fällen über Ausnahmen.
-Probe auf Antrag
-§ 23. Die Klassenkonferenz kann auf Antrag der Klassenkonferenz
-eine Schülerin oder einen Schüler auch dann probeweise befördern,
-wenn die in § 20 dieser Verordnung genannten Voraussetzungen nicht
-erfüllt sind, aber eine unzureichende Unterrichtspräsenz oder eine ungenügende Leistungsbereitschaft das erfolgreiche Weiterkommen in
-diesem Ausbildungsgang ungewiss erscheinen lassen.7)
-2
-Die auf Antrag erfolgte Beförderung auf Probe begründet die Klassenlehrperson gegenüber der mündigen Schülerin oder dem mündigen
-Schüler oder den Inhaberinnen und Inhabern der elterlichen Sorge in
-der Beilage zum Zeugnis schriftlich.
-3
-Der Eintrag im Zeugnis lautet: probeweise befördert nach § 23 Verordnung betreffend den Ausbildungsgang Gestalter oder Gestalterin
-an der SfG.
-Ausnahmen
-§ 24. Auch wenn die Voraussetzungen gemäss den §§ 20 und 21 dieser
-Verordnung für eine probeweise Beförderung bzw. eine Nichtbeförderung erfüllt sind, kann die Klassenkonferenz auf Antrag der Klassenkonferenz von einer solchen absehen, wenn die Leistungen von Schülerinnen und Schülern durch unregelmässige Vorbildung, längere Krankheit oder ungünstige häusliche Verhältnisse entscheidend beeinträchtigt worden sind.8)
-2
-Der Eintrag ins Zeugnis lautet: befördert bzw. probeweise befördert
-nach § 24 Verordnung betreffend den Ausbildungsgang Gestalter oder
-Gestalterin an der SfG.
+<sup>3</sup> Die Klassenlehrpersonen sind für die Ausstellung der Zeugnisse verantwortlich und unterzeichnen sie. Die mündigen Schülerinnen und Schüler oder die Inhaberinnen und Inhaber der elterlichen Sorge bestätigen mit ihrer Unterschrift, vom Zeugnis Kenntnis genommen zu haben.
 
-7)
-8)
+###### § 9
 
-§ 23 Abs. 1: Siehe Fussnote 5.
-§ 24 Abs. 1: Siehe Fussnote 5.
+<sup>1</sup> Allfällige Ausführungsbestimmungen werden von der Direktion erlassen.
 
-5
-1. 5. 2008 79
+###### § 10 Notengebung
 
-421.770
+<sup>1</sup> Die Leistungen werden durch ganze Noten 6 bis 1 (6 = sehr gut, 5 = gut, 4 = genügend, 3 = ungenügend, 2 = schlecht, 1 = sehr schlecht) und durch halbe Noten (5,5; 4,5; 3,5; 2,5; 1,5) bewertet. Noten unter 4 stehen für ungenügende Leistungen.
 
-Allgemeine Gewerbeschule und angegliederte Schulen
+<sup>2</sup> Noten werden in jedem Zeugnis in allen promotionsrelevanten berufskundlichen Fächern erteilt, welche während der vorangehenden Zeugnisperiode unterrichtet worden sind. Ob und wann in den übrigen Fächern Noten erteilt werden, entscheidet die Direktion in Absprache mit den Fachkonferenzen.
 
-iii. rechtsmittel
-§ 25. Gegen Zeugnisse und weitere Verfügungen der Direktion kann
-nach den allgemeinen Bestimmungen an die Vorsteherin bzw. den Vorsteher des Erziehungsdepartementes rekurriert werden. Diese bzw.
-dieser entscheidet endgültig.
+###### § 11
 
-iv. schlussbestimmungen
-§ 26. Diese Verordnung ist zu publizieren; sie wird rückwirkend auf
-Beginn des Schuljahres 2003/2004 am 11. August 2003 wirksam.9)
+<sup>1</sup> Für die Erteilung der Noten ist die in dem betreffenden Fach unterrichtende Lehrperson zuständig.
 
-9)
+<sup>2</sup> Die Fachlehrpersonen sind verpflichtet, in ihrem Fach allen Schülerinnen und Schülern eine Note zu erteilen.
 
-6
+<sup>3</sup> Fehlen für die Erteilung der Noten die nötigen Unterlagen, so kann die Direktion auf Antrag der Fachlehrperson eine Semesterprüfung anordnen.
 
-Publiziert am 3. 4. 2004.
+<sup>4</sup> Für eine ohne triftigen Grund versäumte angekündigte Prüfung bzw. Semesterprüfung wird die Note 1 gesetzt.
+
+###### § 12 Promotionsrelevante berufskundliche Fächer (Promotionsfächer)
+
+<sup>1</sup> Die Direktion legt vor Beginn eines Ausbildungsjahres die promotionsrelevanten berufskundlichen Fächer fest
+
+###### § 13 Schulbesuch und Teilnahme an obligatorischen Schulveranstaltungen
+
+<sup>1</sup> Die Schülerinnen und Schüler sind zum regelmässigen Schulbesuch verpflichtet.
+
+<sup>2</sup> Die Schülerinnen und Schüler sind verpflichtet, an allen von der Direktion obligatorisch erklärten Schulveranstaltungen teilzunehmen.
+
+<sup>3</sup> Die Direktion entscheidet in begründeten Fällen über Ausnahmen.
+
+###### § 14 \* Klassenkonferenz
+
+<sup>1</sup> An den Klassenkonferenzen besprechen die Klassenlehrpersonen mit den in derselben Klasse unterrichtenden Lehrpersonen die Noten und die Zeugnisse der Schülerinnen und Schüler, insbesondere derjenigen, deren Fortkommen in der Klasse als gefährdet erscheint. Sie beschliessen die in den §§ 19–24 geregelten Verfügungen
+
+###### § 15 \* …
+
+###### § 16 Beschlussfassung
+
+<sup>1</sup> Spätestens 4 Tage vor der Klassenkonferenz, deren Datum die Direktion festlegt, müssen die Noten der Direktion bekannt gegeben werden. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Nach der Klassenkonferenz dürfen Noten und die übrigen Beschlüsse nur geändert werden, wenn der Fachlehrperson oder bei der Beschlussfassung der Klassenkonferenz nachweisbar ein Irrtum unterlaufen ist oder die Voraussetzungen einer Wiedererwägung gegeben sind. In diesem Falle bedarf die Änderung der Genehmigung durch die Klassenkonferenz. \*
+
+###### § 17 \* Zeugnisversand
+
+<sup>1</sup> Zeugnisse, welche keine Beförderung beinhalten, sind sogleich nach der Klassenkonferenz von den Klassenlehrpersonen den mündigen Schülerinnen und Schülern oder den Inhaberinnen und Inhabern der elterlichen Sorge schriftlich zu eröffnen.
+
+###### § 18 \* Zeugnis bei Austritt
+
+<sup>1</sup> Treten Schülerinnen und Schüler innerhalb von acht Tagen vor der Klassenkonferenz aus der Schule aus, so erhalten sie ein vollständiges Zeugnis.
+
+###### § 19 Definitive Beförderung
+
+<sup>1</sup> Definitiv befördert werden diejenigen Schülerinnen und Schüler, auf die §§ 20, 21 und 22 dieser Verordnung keine Anwendung finden.
+
+<sup>2</sup> Der Eintrag im Zeugnis lautet: befördert.
+
+###### § 20 Probeweise Beförderung
+
+<sup>1</sup> Probeweise befördert wird, wer im Semesterzeugnis mindestens eines der folgenden Kriterien erfüllt:
+
+– Der Durchschnitt der Noten in den Promotionsfächern liegt unter 4,0.
+
+– Es sind in den Promotionsfächern mehr als zwei ungenügende Noten gesetzt.
+
+– Bei den Promotionsfächern ist die Summe aller Notenabweichungen von 4,0 nach unten grösser als 2,0.
+
+<sup>2</sup> Der Eintrag im Zeugnis lautet: probeweise befördert.
+
+###### § 21 Nichtbeförderung
+
+<sup>1</sup> Nicht befördert wird nach vorausgehender probeweiser Beförderung, wer im Semesterzeugnis mindestens eines der in § 20 Abs. 1 dieser Verordnung genannten Kriterien erfüllt oder auf Antrag auf Probe gesetzt wird.
+
+<sup>2</sup> Der Eintrag im Zeugnis lautet: nicht befördert.
+
+###### § 22
+
+<sup>1</sup> Schülerinnen und Schüler, die mehr als einmal nicht befördert werden, werden von der Schule gewiesen.
+
+<sup>2</sup> Die Direktion entscheidet in begründeten Fällen über Ausnahmen.
+
+###### § 23 Probe auf Antrag
+
+<sup>1</sup> Die Klassenkonferenz kann auf Antrag der Klassenkonferenz eine Schülerin oder einen Schüler auch dann probeweise befördern, wenn die in § 20 dieser Verordnung genannten Voraussetzungen nicht erfüllt sind, aber eine unzureichende Unterrichtspräsenz oder eine ungenügende Leistungsbereitschaft das erfolgreiche Weiterkommen in diesem Ausbildungsgang ungewiss erscheinen lassen. \*
+
+<sup>2</sup> Die auf Antrag erfolgte Beförderung auf Probe begründet die Klassenlehrperson gegenüber der mündigen Schülerin oder dem mündigen Schüler oder den Inhaberinnen und Inhabern der elterlichen Sorge in der Beilage zum Zeugnis schriftlich.
+
+<sup>3</sup> Der Eintrag im Zeugnis lautet: probeweise befördert nach § 23 Verordnung betreffend den Ausbildungsgang Gestalter oder Gestalterin an der SfG.
+
+###### § 24 Ausnahmen
+
+<sup>1</sup> Auch wenn die Voraussetzungen gemäss den §§ 20 und 21 dieser Verordnung für eine probeweise Beförderung bzw. eine Nichtbeförderung erfüllt sind, kann die Klassenkonferenz auf Antrag der Klassenkonferenz von einer solchen absehen, wenn die Leistungen von Schülerinnen und Schülern durch unregelmässige Vorbildung, längere Krankheit oder ungünstige häusliche Verhältnisse entscheidend beeinträchtigt worden sind. \*
+
+<sup>2</sup> Der Eintrag ins Zeugnis lautet: befördert bzw. probeweise befördert nach § 24 Verordnung betreffend den Ausbildungsgang Gestalter oder Gestalterin an der SfG.
+
+# III. Rechtsmittel
+
+###### § 25
+
+<sup>1</sup> Gegen Zeugnisse und weitere Verfügungen der Direktion kann nach den allgemeinen Bestimmungen an die Vorsteherin bzw. den Vorsteher des Erziehungsdepartementes rekurriert werden. \*
+
+# IV. Schlussbestimmungen
+
+###### § 26
+
+<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird rückwirkend auf Beginn des Schuljahres 2003/2004 am 11. August 2003 wirksam.[^2]
+
+KB 03.04.2004
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 30.03.2004 | 11.08.2003 | Erlass | Erstfassung | KB 03.04.2004 |
+| 01.07.2008 | 01.01.2008 | § 14 | totalrevidiert | - |
+| 01.07.2008 | 01.01.2008 | § 15 | aufgehoben | - |
+| 01.07.2008 | 01.01.2008 | § 16 Abs. 1 | geändert | - |
+| 01.07.2008 | 01.01.2008 | § 16 Abs. 2 | geändert | - |
+| 01.07.2008 | 01.01.2008 | § 16 Abs. 3 | geändert | - |
+| 01.07.2008 | 01.01.2008 | § 17 | totalrevidiert | - |
+| 01.07.2008 | 01.01.2008 | § 18 | totalrevidiert | - |
+| 01.07.2008 | 01.01.2008 | § 23 Abs. 1 | geändert | - |
+| 01.07.2008 | 01.01.2008 | § 24 Abs. 1 | geändert | - |
+| 20.01.2009 | 03.12.2009 | § 25 Abs. 1 | geändert | - |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.03.2004 | 11.08.2003 | Erstfassung | KB 03.04.2004 |
+| § 14 | 01.07.2008 | 01.01.2008 | totalrevidiert | - |
+| § 15 | 01.07.2008 | 01.01.2008 | aufgehoben | - |
+| § 16 Abs. 1 | 01.07.2008 | 01.01.2008 | geändert | - |
+| § 16 Abs. 2 | 01.07.2008 | 01.01.2008 | geändert | - |
+| § 16 Abs. 3 | 01.07.2008 | 01.01.2008 | geändert | - |
+| § 17 | 01.07.2008 | 01.01.2008 | totalrevidiert | - |
+| § 18 | 01.07.2008 | 01.01.2008 | totalrevidiert | - |
+| § 23 Abs. 1 | 01.07.2008 | 01.01.2008 | geändert | - |
+| § 24 Abs. 1 | 01.07.2008 | 01.01.2008 | geändert | - |
+| § 25 Abs. 1 | 20.01.2009 | 03.12.2009 | geändert | - |
+
+[^1]: SG 410.100.
+[^2]: Publiziert am 3. 4. 2004.
