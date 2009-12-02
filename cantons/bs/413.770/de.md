@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.770"
 title: "Verordnung über die Abschlussprüfungen an der Kaufmännischen Vorbereitungsschule"
 lang: "de"
-version: "2001-08-13"
-source: "https://www.lexfind.ch/tolv/19151/de"
+version: "2009-12-03"
+source: "https://www.lexfind.ch/tolv/19153/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4445"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ durch RRB vom 11. 12. 2001, wirksam seit 13. 8. 2001, publiziert am 15. 12.
 SG 410.100.
 
 1
-1. 10. 2001 59
+1. 1. 2010 83
 
 413.770
 
@@ -60,9 +60,8 @@ Mittelschulen
 
 Expertinnen und Experten
 § 5. Die Prüfungsleitung bestimmt geeignete Expertinnen und Experten.
-Expertinnen und Experten sind an den mündlichen Prüfungen anwesend.
 2
-
+Expertinnen und Experten sind an den mündlichen Prüfungen anwesend.
 Prüfungsvorbereitung und Notensetzung
 § 6. Examinatorinnen und Examinatoren der betreffenden Klassen
 bereinigen zusammen die Aufgabestellungen für die schriftlichen Prüfungen, korrigieren diese und legen sie zusammen mit ihren Notenanträgen den Expertinnen und Experten vor.
@@ -135,7 +134,7 @@ Bestehensnormen
 – höchstens eine Abschlusszeugnisnote unter 3 liegt.
 
 3
-1. 10. 2001 59
+1. 1. 2010 83
 
 413.770
 
@@ -188,16 +187,18 @@ iii. abschlusszeugnis
 – die Unterschriften der Rektorin oder des Rektors sowie der Klassenlehrkraft,
 
 iv. rechtsmittel
-§ 22. Gegen Verfügungen der Prüfungsleitung und der Diplomkonferenz kann nach den allgemeinen Bestimmungen an die zuständige Departementsvorsteherin bzw. den zuständigen Departementsvorsteher
-rekurriert werden. Diese bzw. dieser entscheidet endgültig.
+§ 22.3) Gegen Verfügungen der Prüfungsleitung und der Diplomkonferenz kann nach den allgemeinen Bestimmungen an die zuständige
+Departementsvorsteherin bzw. den zuständigen Departementsvorsteher rekurriert werden.
 
 v. schluss- und übergangsbestimmungen
 § 23. Diese Verordnung ist zu publizieren; sie wird rückwirkend auf
-den Beginn des Schuljahres 1999/2000 wirksam.3)
+den Beginn des Schuljahres 1999/2000 wirksam.4)
 
 3)
+4)
 
+§ 22 Satz 2 aufgehoben durch RRB vom 20. 1. 2009 (wirksam seit 3. 12. 2009).
 Wirksam seit 9. 8. 1999, publiziert am 13. 5. 2000.
 
 5
-1. 10. 2001 59
+1. 1. 2010 83
