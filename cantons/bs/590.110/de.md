@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "590.110"
 title: "Verordnung betreffend die Feuerwehr des Kantons Basel-Stadt"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/10091/de"
+version: "2009-12-03"
+source: "https://www.lexfind.ch/tolv/10093/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2770"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ sechsmonatige praktische Ausbildung zu bestehen.
 
 ii. bezirksfeuerwehr
 Feuerwehrbezirke
-§ 2.1a) Es bestehen folgende Feuerwehrbezirke:
+§ 2.2) Es bestehen folgende Feuerwehrbezirke:
 1. Kompanie Grossbasel
 2. Kompanie Kleinbasel
 3. Kompanie Riehen/Bettingen
@@ -44,14 +44,14 @@ vorgeschlagen werden, die die erforderlichen Weiterbildungskurse der
 kantonalen Feuerwehr mit Erfolg bestanden haben.
 
 1)
-1a)
+2)
 
 SG 590.100.
 § 2 in der Fassung des RRB vom 26. 10. 2004 (wirksam seit 1. 1. 2004, publiziert
 am 30. 10. 2004).
 
 1
-1. 1. 2009 81
+1. 1. 2010 83
 
 590.110
 
@@ -68,7 +68,7 @@ des Feuerwehrkommandanten durch den Departementsvorsteher vorgenommen. Die Komma
 Einvernehmen mit dem Gemeinderat ernannt. Sie sollen womöglich in
 der betreffenden Gemeinde wohnen.
 Besoldung
-§ 6.2) Die Angehörigen der Bezirksfeuerwehr werden für ihre Dienstleistungen gemäss nachstehenden Ansätzen besoldet:
+§ 6.3) Die Angehörigen der Bezirksfeuerwehr werden für ihre Dienstleistungen gemäss nachstehenden Ansätzen besoldet:
 a) bei Übungen und bei geplanten Einsätzen, pro Stunde CHF 20
 b) bei Ernstfalleinsätzen, pro Stunde . . . . . . . . . . . . . . . . CHF 35
 c) als Kursteilnehmerin oder Kursteilnehmer an kantonalen Kursen, pro Tag . . . . . . . . . . . . . . . . . . . . . . . . . . . CHF 200
@@ -76,7 +76,7 @@ c) als Kursteilnehmerin oder Kursteilnehmer an kantonalen Kursen, pro Tag . . . 
 Im Ernstfall wird pro Einsatz mindestens ein Sold von einer Stunde
 ausbezahlt; angebrochene Stunden sind auf eine ganze Stunde aufzurunden.
 Funktionsvergütungen
-§ 7.3) Pro Jahr werden folgende Funktionsvergütungen ausbezahlt:
+§ 7.4) Pro Jahr werden folgende Funktionsvergütungen ausbezahlt:
 Kommandant Bezirksfeuerwehr . . . . . . . . . . . . . . . . . . . CHF 3000.–
 Ausbildungsoffizier Bezirksfeuerwehr . . . . . . . . . . . . . . CHF 2500.–
 Technischer Offizier Bezirksfeuerwehr . . . . . . . . . . . . . . CHF 2500.–
@@ -90,11 +90,11 @@ Feldweibel und Fourier . . . . . . . . . . . . . . . . . . . . . . . . . . . CHF
 Gruppenführer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . CHF 400.–
 Gruppenführer Stellvertreter . . . . . . . . . . . . . . . . . . . . . . CHF 300.–
 
-2)
+3)
 
 § 6 in der Fassung des RRB vom 21. 4. 2009 (wirksam seit 1. 1. 2009, publiziert
 am 25. 4. 2009).
-3)
+4)
 § 7 in der Fassung des RRB vom 26. 10. 2004 (wirksam seit 1. 1. 2004, publiziert
 am 30. 10. 2004).
 
@@ -108,7 +108,7 @@ Versicherungen
 § 8. Die Angehörigen der Bezirksfeuerwehr sind gegen Unfälle und
 Erkrankungen, die sie sich im Feuerwehrdienst zuziehen, zu versichern.
 Verstösse gegen die Dienstordnung
-§ 9. Bei Verstössen gegen die Dienstordnung können gegen Angehörige der Bezirksfeuerwehr folgende Disziplinarmassnahmen verfügt
+§ 9.5) Bei Verstössen gegen die Dienstordnung können gegen Angehörige der Bezirksfeuerwehr folgende Disziplinarmassnahmen verfügt
 werden:
 – Verwarnung,
 – Verweis,
@@ -116,12 +116,12 @@ werden:
 2
 Die Aussprechung von Verwarnungen und Verweisen ist Sache der
 Kompaniekommandanten. Gegen eine solche Disziplinarmassnahme
-kann der Betroffene innert zehn Tagen an den Feuerwehrkommandanten rekurrieren. Dieser entscheidet endgültig.
+kann der Betroffene innert zehn Tagen an den Feuerwehrkommandanten rekurrieren.
 3
 Der Entscheid über den disziplinarischen Ausschluss für Feuerwehrmänner und Unteroffiziere steht dem Feuerwehrkommandanten zu.
 Der Betroffene kann innert zehn Tagen an den Departementsvorsteher
 rekurrieren. Der disziplinarische Ausschluss von Offizieren ist Sache
-des Departementsvorstehers. Der Entscheid des Departementsvorstehers ist in allen Fällen endgültig.
+des Departementsvorstehers.
 Disziplinarverfahren
 § 10. Der Angehörige der Bezirksfeuerwehr ist zu dem ihm zur Last
 gelegten Verhalten einzuvernehmen. Zu Beginn der Einvernahme ist
@@ -139,9 +139,13 @@ Werkangehörigen.
 Einführungskurs
 § 12. Die Aufnahme in die Werkfeuerwehr erfolgt nach Bestehen des
 mindestens vier Tage dauernden kantonalen Einführungskurses.
+5)
+
+§ 9: Abs. 2 Satz 2 und Abs. 3 Satz 4 aufgehoben durch RRB vom 20. 1. 2009
+(wirksam seit 3. 12. 2009).
 
 3
-1. 1. 2009 81
+1. 1. 2010 83
 
 590.110
 
@@ -174,16 +178,15 @@ Stammwerke ohne Aufgebot durch die Alarmzentrale der Berufsfeuerwehr. Vorbehalte
 Verhütung schwerer Sachschäden erfordern. In diesen Fällen ist ohne
 Verzug die Alarmzentrale der Berufsfeuerwehr zu informieren.
 
-iv. gebühren
-
 4
 
 Feuerwehrverordnung
 
 590.110
 
+iv. gebühren
 Kostenfreie Hilfe- und Dienstleistungen
-§ 17.4)
+§ 17.6)
 Gebührenpflichtige Hilfe- und Dienstleistungen
 § 18. Die gebührenpflichtigen Hilfe- und Dienstleistungen werden in
 einer separaten Gebührenverordnung festgelegt.
@@ -198,7 +201,7 @@ Personen an.
 Die Feuerwehr erstattet der Steuerverwaltung jeweils zu Beginn des
 Jahres die für die Erhebung der Ersatzabgabe erforderlichen Meldungen.
 Fälligkeit und Zinsausgleich
-§ 21.5) Für die Fälligkeit und den Zinsausgleich gelten die Bestimmungen des Gesetzes und der Verordnung über die direkten Steuern
+§ 21.7) Für die Fälligkeit und den Zinsausgleich gelten die Bestimmungen des Gesetzes und der Verordnung über die direkten Steuern
 sinngemäss.
 
 vi. schlussbestimmungen
@@ -211,12 +214,12 @@ b) das Reglement betreffend die Löschkommission vom 25. Oktober
 Diese Verordnung ist zu publizieren; sie tritt rückwirkend auf den
 1. Januar 1981 in Wirksamkeit.
 
-4)
+6)
 
 § 17 aufgehoben durch Ziff. II des RRB vom 20. 12. 2005 (wirksam seit 25. 12.
 2005).
-5)
+7)
 § 21 in der Fassung des RRB vom 19. 12. 2000 (wirksam seit 1. 1. 2001).
 
 5
-1. 1. 2009 81
+1. 1. 2010 83
