@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.160"
 title: "Verordnung über die Ausübung der nicht-ärztlichen Komplementärmedizin"
 lang: "de"
-version: "2004-05-09"
-source: "https://www.lexfind.ch/tolv/19744/de"
+version: "2009-12-03"
+source: "https://www.lexfind.ch/tolv/19745/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4563"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ SG 310.100.
 § 1 Abs. 4 beigefügt durch RRB vom 3. 7. 2001 (wirksam seit 8. 7. 2001).
 
 1
-1. 10. 2004 68
+1. 1. 2010 83
 
 310.160
 
@@ -133,7 +133,7 @@ empfohlenen Heilmittel ist in den Aufzeichnungen festzuhalten.
 § 5 Abs. 1 in der Fassung des RRB vom 3. 7. 2001 (wirksam seit 8. 7. 2001).
 
 3
-1. 10. 2004 68
+1. 1. 2010 83
 
 310.160
 
@@ -213,10 +213,10 @@ der Praxisinhaberin oder vom Praxisinhaber oder von der verantwortlichen Leitung
 § 10: Abs. 1 lit. a und g sowie Abs. 2 in der Fassung des RRB vom 3. 7. 2001
 (wirksam seit 8. 7. 2001); Abs. 3 beigefügt durch denselben RRB.
 6)
-§§ 10, 16 und 27: Bezeichnung «Gesundheitsamt» ersetzt durch «Gesundheitsdienste» durch RRB vom 3. 7. 2001 (wirksam seit 8. 7. 2001).
+§ 11 Abs. 1 lit. d in der Fassung des RRB vom 3. 7. 2001 (wirksam seit 8. 7. 2001).
 
 5
-1. 10. 2004 68
+1. 1. 2010 83
 
 310.160
 
@@ -254,8 +254,8 @@ Die oder der Ausübende des Ayurveda darf Heilmittel der IKS-Abgrenzungsliste E 
 
 6
 
-§ 11 Abs. 1 lit. d in der Fassung des RRB vom 3. 7. 2001 (wirksam seit 8. 7. 2001).
 §§ 12 und 21 in der Fassung des RRB vom 3. 7. 2001 (wirksam seit 8. 7. 2001).
+§ 16 Abs. 5 beigefügt durch RRB vom 3. 7. 2001 (wirksam seit 8. 7. 2001).
 
 Komplementärmedizin: V
 
@@ -292,13 +292,14 @@ Berufe der Medizinalpersonen und der Komplementärmedizin ist die
 Kantonsärztin oder der Kantonsarzt.
 
 9)
-10)
 
-§ 16: Siehe Fussnote 6.
-§ 16 Abs. 5 beigefügt durch RRB vom 3. 7. 2001 (wirksam seit 8. 7. 2001).
+§ 18 Abs. 2 und 3 in der Fassung des RRB vom 3. 7. 2001 (wirksam seit 8. 7.
+2001).
+10)
+SG 153.100.
 
 7
-1. 10. 2004 68
+1. 1. 2010 83
 
 310.160
 
@@ -339,8 +340,7 @@ Jährlich ist mindestens ein Prüfungstermin abzuhalten.
 
 8
 
-§ 18 Abs. 2 und 3 in der Fassung des RRB vom 3. 7. 2001 (wirksam seit 8. 7.
-2001).
+§§ 10, 16 und 27: Bezeichnung «Gesundheitsamt» ersetzt durch «Gesundheitsdienste» durch RRB vom 3. 7. 2001 (wirksam seit 8. 7. 2001).
 
 Komplementärmedizin: V
 
@@ -384,7 +384,7 @@ e) Entscheid über das Bestehen oder Nichtbestehen einer Prüfung.
 § 20 lit. c in der Fassung des RRB vom 3. 7. 2001 (wirksam seit 8. 7. 2001).
 
 9
-1. 10. 2004 68
+1. 1. 2010 83
 
 310.160
 
@@ -408,9 +408,8 @@ oder der Kandidat einen Ausweis über die bestandene Prüfung.
 2
 Der Ausweis wird vom Präsidenten oder der Präsidentin der Prüfungskommission unterzeichnet.
 Rechtsmittel
-§ 23. Gegen Entscheide der Prüfungskommission kann nach den Regeln des Gesetzes betreffend die Organisation des Regierungsrates und
-der Verwaltung des Kantons Basel-Stadt vom 22. April 197615) an das
-Sanitätsdepartement rekurriert werden. Dieses entscheidet endgültig.
+§ 23.15) Gegen Entscheide der Prüfungskommission kann nach den
+allgemeinen Bestimmungen an das Gesundheitsdepartement rekurriert werden.
 
 14)
 15)
@@ -418,7 +417,7 @@ Sanitätsdepartement rekurriert werden. Dieses entscheidet endgültig.
 10
 
 § 21 in der Fassung des RRB vom 9. 3. 2004 (wirksam seit 14. 3. 2004).
-SG 153.100.
+§ 23 in der Fassung des RRB vom 20. 1. 2009 (wirksam seit 3. 12. 2009).
 
 Komplementärmedizin: V
 
@@ -463,11 +462,10 @@ Verordnung betreffend Gebühren für Medizinalpersonen und für Bewilligungen f�
 17)
 
 § 24 in der Fassung des RRB vom 4. 5. 2004 (wirksam seit 9. 5. 2004).
-§ 25: Abs. 2 in der Fassung des RRB vom 9. 3. 2004 (wirksam seit 14. 3. 2004);
-Abs. 3 in der Fassung des RRB vom 3. 7. 2001 (wirksam seit 8. 7. 2001).
+§ 27: Siehe Fussnote 6.
 
 11
-1. 10. 2004 68
+1. 1. 2010 83
 
 310.160
 
