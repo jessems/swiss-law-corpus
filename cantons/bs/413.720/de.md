@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.720"
 title: "Verordnung über die Diplomprüfung an der Handelsmittelschule Basel"
 lang: "de"
-version: "1999-08-09"
-source: "https://www.lexfind.ch/tolv/18681/de"
+version: "2009-12-03"
+source: "https://www.lexfind.ch/tolv/18682/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4358"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ SG 410.100.
 2)
 
 1
-1. 7. 2009 82
+1. 1. 2010 83
 
 413.720
 
@@ -126,7 +126,7 @@ Die Erfahrungsnote eines geprüften Faches ist das ungerundete
 arithmetische Mittel aus den letzten beiden Zeugnisnoten des betreffenden Faches.
 
 3
-1. 7. 2009 82
+1. 1. 2010 83
 
 413.720
 
@@ -175,8 +175,8 @@ Prüfungsverordnung HMS
 413.720
 
 Rekurse
-§ 19. Gegen Verfügungen der Prüfungsleitung und der Diplomkonferenz kann nach den allgemeinen Bestimmungen an die zuständige Departementsvorsteherin bzw. den zuständigen Departementsvorsteher
-rekurriert werden. Diese bzw. dieser entscheidet endgültig.
+§ 19.3) Gegen Verfügungen der Prüfungsleitung und der Diplomkonferenz kann nach den allgemeinen Bestimmungen an die zuständige
+Departementsvorsteherin bzw. den zuständigen Departementsvorsteher rekurriert werden.
 Schluss- und Übergangsbestimmungen
 § 20. Durch diese Verordnung wird das Reglement über die Diplomprüfungen an der Kantonalen Handelsschule Basel vom 5. März 1986
 aufgehoben.
@@ -185,11 +185,14 @@ Für Schülerinnen und Schüler der früheren vierjährigen Diplomabteilung, die
 ablegen, gilt das Reglement über die Diplomprüfungen an der Kantonalen Handelsschule Basel vom 5. März 1986 weiterhin.
 3
 Diese Verordnung ist zu publizieren; sie wird rückwirkend auf den
-Beginn des Schuljahres 1999/2000 am 9. August 1999 wirksam.3)
+Beginn des Schuljahres 1999/2000 am 9. August 1999 wirksam.4)
 
 3)
 
+§ 19 zweiter Satz aufgehoben durch RRB vom 20. 1. 2009 (wirksam seit 3. 12.
+2009).
+4)
 Publiziert am 13. 2. 2002.
 
 5
-1. 7. 2009 82
+1. 1. 2010 83
