@@ -3,106 +3,113 @@ jurisdiction: "BS"
 number: "215.500"
 title: "Verordnung zum Bundesgesetz über die landwirtschaftliche Pacht"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/14410/de"
+version: "2009-12-03"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/215.500/versions/3317/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3450"
-format: "pdf"
+format: "lexwork"
 ---
 
-Landwirtschaftliche Pacht: V zum BG
-
 215.500
 
-Verordnung zum Bundesgesetz
-über die landwirtschaftliche Pacht
-Vom 16. Dezember 19861)
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf das Bundesgesetz über die landwirtschaftliche Pacht (LPG) vom 4. Oktober
-19852), beschliesst:
-Zweck
-§ 1. Diese Verordnung regelt den Vollzug des Bundesgesetzes über
-die landwirtschaftliche Pacht (LPG) vom 4. Oktober 1985.
-Zuständige Verwaltungsbehörde/Verfahren
-§ 2. Die Kantonale Pachtzinskommission ist Bewilligungsbehörde
-für
-a) die kürzere als die gesetzliche Pachtdauer (Art. 7 LPG);
-b) die Fortsetzung des Pachtverhältnisses auf eine kürzere Zeit als
-sechs Jahre (Art. 8 LPG);
-c) die parzellenweise Verpachtung (Art. 30ff. LPG);
-d) die Pachtzinsbewilligung für Gewerbe (Art. 42 und 44 LPG).
-2
-Die Kantonale Pachtzinskommission behandelt die Einsprachen
-a) gegen Zupacht (Art. 33ff. LPG);
-b) gegen Pachtzinse für Einzelgrundstücke (Art. 43 und 44 LPG).
-3
-Die Kantonale Pachtzinskommission erlässt die Feststellungsverfügung darüber, ob die Verkürzung der Pachtdauer, die parzellenweise
-Verpachtung, die Zupacht oder der Pachtzins genehmigt werden kann
-(Art. 42 und 49 LPG).
-4
-Die Kantonale Pachtzinskommission hat die Bewilligungs- und Einsprachentscheide schriftlich zu eröffnen und mit einer Begründung und
-Rechtsmittelbelehrung zu versehen.
-Kantonale Pachtzinskommission
-§ 3. Der Regierungsrat wählt die aus einem Vorsitzenden und zwei
-Beisitzern bestehende Kantonale Pachtzinskommission.
-2
-Die Kanzleiarbeiten der Kantonalen Pachtzinskommission sind vom
-Generalsekretariat des Departements für Wirtschaft, Soziales und Umwelt zu erledigen.3)
+Verordnung zum Bundesgesetz über die landwirtschaftliche Pacht[^1]
 
-1)
-2)
-3)
+Vom 16. Dezember 1986 (Stand 3. Dezember 2009)
 
-Vom BR genehmigt am 6. 2. 1987.
-SR 221.213.2.
-§ 3 Abs. 2 in der Fassung des RRB vom 6. 7. 2004 (wirksam seit 11. 7. 2004) und
-geändert durch § 3 Ziff. 27 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit
-1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+Der Regierungsrat des Kantons Basel-Stadt,
 
-1
-1. 1. 2009 81
+gestützt auf das Bundesgesetz über die landwirtschaftliche Pacht (LPG) vom 4. Oktober 1985 [^2]
 
-215.500
+beschliesst:
 
-Obligationenrecht
+###### § 1 Zweck
 
-Einspracheberechtigte Behörde
-§ 4.4) Die zuständige Behörde am Ort des Grundstückes ist berechtigt, Einsprache zu erheben
-a) gegen Zupacht (Art. 33 LPG);
-b) gegen Pachtzinse für Einzelgrundstücke (Art. 43 und 44 LPG).
-2
-Als zuständige Behörde gilt in den Gemeinden Bettingen und Riehen der Gemeinderat, in der Stadt Basel das Departement für Wirtschaft, Soziales und Umwelt.
-Beschwerdeverfahren
-§ 5. Gegen Verfügungen der Kantonalen Pachtzinskommission kann
-innert 30 Tagen schriftlich begründete Beschwerde bei der Staatlichen
-Schlichtungsstelle für Mietstreitigkeiten erhoben werden, welche kantonal letztinstanzlich entscheidet.
-2
-Die Staatliche Schlichtungsstelle für Mietstreitigkeiten hat die Entscheide schriftlich zu eröffnen und mit einer Begründung und Rechtsmittelbelehrung zu versehen.
-Gebühren
-§ 6. Die Kantonale Pachtzinskommission kann Gebühren bis Fr.
-200.– erheben und den Parteien die ergangenen Kosten auferlegen.
-2
-Die Staatliche Schlichtungsstelle für Mietstreitigkeiten kann Gebühren bis Fr. 500.– erheben und den Parteien die ergangenen Kosten auferlegen.
-3
-Die Behörden entscheiden über die Aufteilung der Gebühren und
-Kosten auf die Parteien.
-Schlussbestimmungen
-§ 7. Der Vorsitzende der Kantonalen Pachtzinskommission erstattet
-dem Regierungsrat jährlichen Bericht über die Anzahl der behandelten Geschäfte und die Art der Erledigung.
-Aufhebung bisherigen Rechts
-§ 8. Die Verordnung betreffend Vollzug des Bundesgesetzes über die
-Kontrolle der landwirtschaftlichen Pachtzinse vom 29. Mai 1962 wird
-aufgehoben.
-Inkrafttreten, Genehmigung
-2
+<sup>1</sup> Diese Verordnung regelt den Vollzug des Bundesgesetzes über die landwirtschaftliche Pacht (LPG) vom 4. Oktober 1985.
 
-4)
+###### § 2 Zuständige Verwaltungsbehörde/Verfahren
 
-§ 9. Diese Verordnung ist zu publizieren; sie wird sofort wirksam.
-Sie bedarf der Genehmigung durch den Bundesrat.5)
+<sup>1</sup> Die Kantonale Pachtzinskommission ist Bewilligungsbehörde für
 
-§ 4 Abs. 1 lit. a in der Fassung des RRB vom 21. 12. 2004 (wirksam seit 14. 11.
-2004, publiziert am 24. 12. 2004); Abs. 2 in der Fassung von § 3 Ziff. 27 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009,
-SG 153.110).
-5)
-Vom BR genehmigt am 6. 2. 1987. Wirksam seit 22. 3. 1987.
+- a) die kürzere als die gesetzliche Pachtdauer (Art. 7 LPG);
+- b) die Fortsetzung des Pachtverhältnisses auf eine kürzere Zeit als sechs Jahre (Art. 8 LPG);
+- c) die parzellenweise Verpachtung (Art. 30ff. LPG);
+- d) die Pachtzinsbewilligung für Gewerbe (Art. 42 und 44 LPG).
 
-2
+<sup>2</sup> Die Kantonale Pachtzinskommission behandelt die Einsprachen
+
+- a) gegen Zupacht (Art. 33ff. LPG);
+- b) gegen Pachtzinse für Einzelgrundstücke (Art. 43 und 44 LPG).
+
+<sup>3</sup> Die Kantonale Pachtzinskommission erlässt die Feststellungsverfügung darüber, ob die Verkürzung der Pachtdauer, die parzellenweise Verpachtung, die Zupacht oder der Pachtzins genehmigt werden kann (Art. 42 und 49 LPG).
+
+<sup>4</sup> Die Kantonale Pachtzinskommission hat die Bewilligungs- und Einsprachentscheide schriftlich zu eröffnen und mit einer Begründung und Rechtsmittelbelehrung zu versehen.
+
+###### § 3 Kantonale Pachtzinskommission
+
+<sup>1</sup> Der Regierungsrat wählt die aus einem Vorsitzenden und zwei Beisitzern bestehende Kantonale Pachtzinskommission.
+
+<sup>2</sup> Die Kanzleiarbeiten der Kantonalen Pachtzinskommission sind vom Generalsekretariat des Departements für Wirtschaft, Soziales und Umwelt zu erledigen. \*
+
+###### § 4 Einspracheberechtigte Behörde
+
+<sup>1</sup> Die zuständige Behörde am Ort des Grundstückes ist berechtigt, Einsprache zu erheben
+
+- a) \* gegen Zupacht (Art. 33 LPG);
+- b) gegen Pachtzinse für Einzelgrundstücke (Art. 43 und 44 LPG).
+
+<sup>2</sup> Als zuständige Behörde gilt in den Gemeinden Bettingen und Riehen der Gemeinderat, in der Stadt Basel das Departement für Wirtschaft, Soziales und Umwelt. \*
+
+###### § 5 \* Beschwerdeverfahren
+
+<sup>1</sup> Verfügungen der Kantonalen Pachtzinskommission können beim Regierungsrat angefochten werden. Der Rekurs ist innert 10 Tagen seit Eröffnung der Verfügung bei der Rekursinstanz anzumelden. Innert 30 Tagen, vom gleichen Zeitpunkt an gerechnet, ist die Rekursbegründung einzureichen, welche die Anträge der Rekurrentin oder des Rekurrenten und deren Begründung mit Angabe der Beweismittel zu enthalten hat.
+
+###### § 6 Gebühren
+
+<sup>1</sup> Die Kantonale Pachtzinskommission kann Gebühren bis CHF 200.– erheben und den Parteien die ergangenen Kosten auferlegen.
+
+<sup>2</sup> ... \*
+
+<sup>3</sup> Die Behörde entscheidet über die Aufteilung der Gebühren und Kosten auf die Parteien. \*
+
+###### § 7 Schlussbestimmungen
+
+<sup>1</sup> Der Vorsitzende der Kantonalen Pachtzinskommission erstattet dem Regierungsrat jährlichen Bericht über die Anzahl der behandelten Geschäfte und die Art der Erledigung.
+
+###### § 8 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung betreffend Vollzug des Bundesgesetzes über die Kontrolle der landwirtschaftlichen Pachtzinse vom 29. Mai 1962 wird aufgehoben.
+
+###### § 9 Inkrafttreten, Genehmigung
+
+<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird sofort wirksam.
+
+<sup>2</sup> Sie bedarf der Genehmigung durch den Bundesrat.[^3]
+
+KB 21.03.1987
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 16.12.1986 | 22.03.1987 | Erlass | Erstfassung | KB 21.03.1987 |
+| 21.12.2004 | 14.11.2004 | § 4 Abs. 1, lit. a) | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 3 Abs. 2 | geändert | - |
+| 09.12.2008 | 01.01.2009 | § 4 Abs. 2 | geändert | - |
+| 20.01.2009 | 03.12.2009 | § 5 | totalrevidiert | - |
+| 20.01.2009 | 02.12.2009 | § 6 Abs. 2 | aufgehoben | - |
+| 20.01.2009 | 02.12.2009 | § 6 Abs. 3 | geändert | - |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.12.1986 | 22.03.1987 | Erstfassung | KB 21.03.1987 |
+| § 3 Abs. 2 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 4 Abs. 1, lit. a) | 21.12.2004 | 14.11.2004 | geändert | - |
+| § 4 Abs. 2 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 5 | 20.01.2009 | 03.12.2009 | totalrevidiert | - |
+| § 6 Abs. 2 | 20.01.2009 | 02.12.2009 | aufgehoben | - |
+| § 6 Abs. 3 | 20.01.2009 | 02.12.2009 | geändert | - |
+
+[^1]: Vom Bundesrat genehmigt am 6. 2. 1987.
+[^2]: SR 221.213.2
+[^3]: Vom Bundesrat genehmigt am 6. 2. 1987. Wirksam seit 22. 3. 1987.
