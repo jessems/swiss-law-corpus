@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.900"
 title: "Verordnung betreffend Massnahmen gegen die Tuberkulose"
 lang: "de"
-version: "2006-01-19"
-source: "https://www.lexfind.ch/tolv/13974/de"
+version: "2009-12-03"
+source: "https://www.lexfind.ch/tolv/13975/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3377"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ Jugendgesundheitsdienst (KID)» durch RRB vom 20. 12. 2005 (wirksam seit
 3)
 
 1
-1. 5. 2006 73
+1. 1. 2010 83
 
 321.900
 
@@ -151,7 +151,7 @@ Es schliesst mit diesen Instituten Verträge ab. Die Kosten dieser Untersuchunge
 14)
 
 3
-1. 5. 2006 73
+1. 1. 2010 83
 
 321.900
 
@@ -253,7 +253,7 @@ aus anderen Gründen aus seiner Überwachung entlässt.
 22)
 
 5
-1. 5. 2006 73
+1. 1. 2010 83
 
 321.900
 
@@ -346,7 +346,7 @@ denselben RRB.
 39)
 
 7
-1. 5. 2006 73
+1. 1. 2010 83
 
 321.900
 
@@ -456,7 +456,7 @@ Siehe Fussnote 52.
 51)
 
 9
-1. 5. 2006 73
+1. 1. 2010 83
 
 321.900
 
@@ -467,9 +467,7 @@ viii. rekursverfahren
 2
 Gegen Verfügungen und Entscheide der kantonalen Behörden ist,
 nach Erschöpfung der kantonalen Rekursinstanzen, binnen 30 Tagen
-die Verwaltungsbeschwerde an den Bundesrat wegen Verletzung von
-Bundesrecht oder wegen unrichtiger oder unvollständiger Feststellung
-des Sachverhaltes zulässig (Art. 22–28 des Bundesgesetzes über die eidgenössische Verwaltungs- und Disziplinarrechtspflege).61)
+die Beschwerde in öffentlich-rechtlichen Angelegenheiten an das Bundesgericht zulässig.61)
 
 ix. strafbestimmungen und inkrafttreten
 Strafbestimmungen
@@ -482,7 +480,7 @@ den Bundesrat in Kraft und Wirksamkeit.63)
 60)
 
 § 32 Abs. 1: Jetzt Abschn. 4 des Organisationsgesetzes vom 22. 4. 1976.
-§ 32 Abs. 2: Siehe jetzt Art. 97ff. des BG über die Organisation der Bundesrechtspflege.
+§ 32 Abs. 2 in der Fassung des RRB vom 20. 1. 2009 (wirksam seit 3. 12. 2009).
 62)
 § 33: Siehe jetzt § 37 des Gerichtsorganisationsgesetzes.
 63)
