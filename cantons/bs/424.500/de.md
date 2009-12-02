@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "424.500"
 title: "Verordnung betreffend den Passerellen-Lehrgang und die Ergänzungsprüfungen für die Anerkennung von Berufsmaturitätsausweisen für die Zulassung zu den universitären Hochschulen"
 lang: "de"
-version: "2005-08-15"
-source: "https://www.lexfind.ch/tolv/13993/de"
+version: "2009-12-03"
+source: "https://www.lexfind.ch/tolv/13996/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3381"
 format: "pdf"
 ---
@@ -50,11 +50,11 @@ diese Verordnung keine anderen Zuständigkeiten vorsieht.
 1)
 2)
 
-EDK Sammlung der Rechtsgrundlagen 4.3.1.3 (http://www.edk.ch).
+EDK Sammlung der Rechtsgrundlagen 4.2.1.3. (http://www.edk.ch).
 SG 410.100.
 
 1
-1. 10. 2005 71
+1. 10. 2010 85
 
 424.500
 
@@ -62,6 +62,7 @@ Berufsmaturitäten
 
 Examinierende sowie Expertinnen und Experten
 § 4. Die Fachlehrpersonen nehmen als Examinierende die Ergänzungsprüfungen ab und legen die Noten fest.
+2
 Die Fachlehrpersonen sind Lehrkräfte, die an baselstädtischen oder
 basellandschaftlichen Gymnasien unterrichten.
 3
@@ -70,8 +71,6 @@ Expertinnen und Experten sind die von der Kantonalen Maturitätskommission Basel
 Die Expertinnen und Experten begutachten die im Rahmen der
 schriftlichen Prüfungen abgelegten Prüfungsarbeiten und überwachen
 den ordnungsgemässen Verlauf der mündlichen Prüfungen.
-2
-
 Prüfungskonferenz
 § 5. Die Prüfungskonferenz besteht aus allen Lehrpersonen, welche
 in Fächern der Ergänzungsprüfungen Noten erteilen, und der Leitung
@@ -121,21 +120,24 @@ iv. kosten und rechtsmittel
 Kosten
 § 15. Die Studien- und Prüfungsgebühren richten sich nach der Kursgeldverordnung für den Passerellen-Lehrgang des Kantons BaselStadt. Die Studierenden haben ausserdem für Lehrmittel und Schulmaterial aufzukommen.
 Rekurs
-§ 16. Gegen Verfügungen der in dieser Verordnung genannten Organe kann nach den allgemeinen Bestimmungen an die Vorsteherin
+§ 16.3) Gegen Verfügungen der in dieser Verordnung genannten Organe kann nach den allgemeinen Bestimmungen an die Vorsteherin
 oder den Vorsteher des Erziehungsdepartementes rekurriert werden.
-Diese oder dieser entscheidet endgültig.
+
+3)
+
+§ 16 Satz 2 aufgehoben durch RRB vom 20. 1. 2009 (wirksam seit 3. 12. 2009).
 
 3
-1. 10. 2005 71
+1. 10. 2010 85
 
 424.500
 
 Berufsmaturitäten
 
 v. schlussbestimmung
-Diese Verordnung ist zu publizieren; sie wird rückwirkend auf Beginn des Schuljahres 2005/2006 am 15. August 2005 wirksam.3)
+Diese Verordnung ist zu publizieren; sie wird rückwirkend auf Beginn des Schuljahres 2005/2006 am 15. August 2005 wirksam.4)
 
-3)
+4)
 
 4
 
