@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "427.100"
 title: "Verordnung über die Berufsschulen im Gesundheitswesen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/10631/de"
+version: "2009-12-03"
+source: "https://www.lexfind.ch/tolv/10633/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2856"
 format: "pdf"
 ---
@@ -50,14 +50,14 @@ bisherigen Bestimmungen und Vereinbarungen. Die Berechtigung zum Erlass
 von Entscheiden und Verfügungen sowie das Rekursverfahren richten sich
 nach dieser Verordnung.
 3)
-§§ 1 Abs. 2, 2 Abs. 2, 4 Abs. 1 und 3, 7 Abs. 3 sowie 9 Abs. 3: Zuständigkeit im
-Bereich Gesundheitsschulen per 1. 1. 2005 vom Sanitätsdepartement aufs Erziehungsdepartement übertragen durch RRB vom 31. 8. 2004.
+§§ 1 Abs. 2, 2 Abs. 2, 4 Abs. 1 und 3 sowie 7 Abs. 3: Zuständigkeit im Bereich
+Gesundheitsschulen per 1. 1. 2005 vom Sanitätsdepartement aufs Erziehungsdepartement übertragen durch RRB vom 31. 8. 2004.
 4)
 § 2 Abs. 2: Siehe Fussnote 3.
 2)
 
 1
-1. 1. 2005 69
+1. 1. 2010 83
 
 427.100
 
@@ -158,7 +158,7 @@ Siehe Fussnote 2.
 9)
 
 3
-1. 1. 2005 69
+1. 1. 2010 83
 
 427.100
 
@@ -182,9 +182,8 @@ die nötigen vorsorglichen Massnahmen an und entscheidet darüber, ob
 die rekurrierende Person anlässlich der Verhandlung vor der Schulkommission angehört oder ob ihr das rechtliche Gehör in anderer Form
 gewährt wird.
 3
-Gegen den Entscheid der Schulkommission kann innert 10 Tagen seit
-Erhalt Rekurs beim Sanitätsdepartement11) erhoben werden. Dieses
-entscheidet endgültig.
+Gegen den Entscheid der Rekurskommission kann innert 10 Tagen
+seit Erhalt Rekurs beim Erziehungsdepartement erhoben werden.11)
 4
 Rekursen gegen Entscheide der Schulorgane ist die aufschiebende
 Wirkung entzogen. Eine gegenteilige Anordnung der Verfahrensleitung bleibt vorbehalten.
@@ -196,7 +195,7 @@ Einschränkung der Geltung bisherigen Rechts
 
 4
 
-§ 9 Abs. 3: Siehe Fussnote 3.
+§ 9 Abs. 3 in der Fassung des RRB vom 20. 1. 2009 (wirksam seit 3. 12. 2009).
 § 10 aufgehoben durch RRB vom 21. 10. 1997 (wirksam seit 1. 1. 1998).
 
 Berufsschulen im Gesundheitswesen: V
@@ -215,11 +214,7 @@ welche Schülerinnen und Schüler gemäss Abs. 1 betreffen, sowie das
 Rekursverfahren richten sich nach dieser Verordnung.
 Inkrafttreten
 § 12. Diese Verordnung ist zu publizieren; sie wird rückwirkend per
-1. Januar 1996 wirksam.13)
-
-13)
-
-Publiziert am 17. 1. 1996.
+1. Januar 1996 wirksam.
 
 5
-1. 1. 2005 69
+1. 1. 2010 83
