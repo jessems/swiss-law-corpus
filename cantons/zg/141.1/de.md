@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "141.1"
 title: "Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrats"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/110424/de"
+version: "2009-12-05"
+source: "https://www.lexfind.ch/tolv/110428/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20641"
 format: "pdf"
 ---
@@ -31,18 +31,20 @@ konstituiert hat.
 §2
 Provisorisches Büro
 Der Kantonsrat wird bis zu seiner Konstituierung durch das älteste Mitglied geleitet. Dieses ernennt zwei Stimmenzähler, die mit ihm und dem
-Landschreiber das provisorische Büro bilden.
+Landschreiber, allenfalls dem stellvertretenden Landschreiber, das provisorische Büro bilden.5)
 GS 13, 49
 BGS 111.1
 3)
 Ingress in der Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
 4)
 Fassung gemäss Änderung vom 31. Okt. 1996 (GS 25, 621); in Kraft am 1. Jan. 1997.
+5)
+Fassung gemäss Änderung vom 24. Sept. 2009 (GS 30, 333); in Kraft am 5. Dez. 2009.
 1)
 2)
 
 1
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 141.1
 §3
@@ -97,8 +99,9 @@ II. Die Organisation des Kantonsrates
 § 61)
 Zusammensetzung und Aufgaben des Büros
 Das Büro des Rates besteht aus dem Präsidenten, dem Vizepräsidenten
-und zwei Stimmenzählern, die für zwei Jahre gewählt werden, sowie den Vorsitzenden der Fraktionen. Der Landschreiber nimmt an den Sitzungen des
-Büros mit beratender Stimme teil.2)
+und zwei Stimmenzählern, die für zwei Jahre gewählt werden, sowie den Vorsitzenden der Fraktionen. Der Landschreiber, allenfalls der stellvertretende
+Landschreiber, nimmt an den Sitzungen des Büros mit beratender Stimme
+teil.2)
 2
 Das Büro legt nach Fühlungnahme mit dem Regierungsrat die Sitzungsdaten und das Arbeitsprogramm des Rates fest. Es wacht darüber, dass die
 dem Regierungsrat und den Kommissionen überwiesenen Geschäfte ohne
@@ -116,23 +119,26 @@ Erledigung der Geschäfte.1)
 Er gibt dem Rat von allen Eingaben, die in dessen Zuständigkeit fallen,
 spätestens an der nächsten Sitzung Kenntnis.1)
 3
-Er zeichnet mit dem Landschreiber alle öffentlichen Akten des Kantonsrates, verkündet das Ergebnis der Wahlen und Abstimmungen, leitet das Büro
-und überwacht die Führung der Protokolle und der Register.2)
+Er zeichnet mit dem Landschreiber, allenfalls dem stellvertretenden
+Landschreiber, alle öffentlichen Akten des Kantonsrates, verkündet das Ergebnis der Wahlen und Abstimmungen, leitet das Büro und überwacht die
+Führung der Protokolle und der Register.2)
 4
 Am Schlusse der Amtsdauer zeigt er die unerledigt gebliebenen Geschäfte dem Rate an.1)
 §8
 Aufgaben des Vizepräsidenten
 Der Vizepräsident vertritt den Präsidenten, wenn dieser an der Ausübung
-seiner Funktionen verhindert ist. Sind Präsident und Vizepräsident an der Geschäftsleitung verhindert, so hat der abgetretene Präsident oder in dessen Verhinderung das amtsälteste Mitglied als stellvertretender Präsident zu amten.
-
+seiner Funktionen verhindert ist. Sind Präsident und Vizepräsident an der
+Geschäftsleitung verhindert, so hat der abgetretene Präsident oder in dessen
+Verhinderung das amtsälteste Mitglied als stellvertretender Präsident zu
+amten.
 1)
 2)
 
 Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
-Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
+Fassung gemäss Änderung vom 24. Sept. 2009 (GS 30, 333); in Kraft am 5. Dez. 2009.
 
 3
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 141.1
 §9
@@ -141,11 +147,11 @@ Die Stimmenzähler ermitteln das Ergebnis der Wahlen und Abstimmungen und unterb
 § 101)
 Aufgaben des Landschreibers
 1
-Der Landschreiber ist für das Protokoll verantwortlich. Er kann im
-Einvernehmen mit dem Präsidenten einen Mitarbeiter oder eine Drittperson
-mit der Führung des Protokolls beauftragen.2)
+Der Landschreiber, allenfalls der stellvertretende Landschreiber, ist für
+das Protokoll verantwortlich. Er kann im Einvernehmen mit dem Präsidenten
+einen Mitarbeiter oder eine Drittperson mit der Führung des Protokolls beauftragen.2)
 2
-Ist der Landschreiber verhindert, amtet an seiner Stelle der vom Regierungsrat bezeichnete Landschreiber-Stellvertreter.
+…3)
 § 11
 Inhalt des Protokolls
 Das Protokoll soll alle Verhandlungen der Sitzung erwähnen und die Beratungsgegenstände, sowie die Namen der Antragsteller, deren Anträge und
@@ -166,13 +172,14 @@ Auf Weisung des Rates prüft das Büro solche Begehren und stellt dem
 Rat Antrag.1)
 4
 Das letzte Protokoll einer Legislaturperiode wird vom Büro des abtretenden Kantonsrates genehmigt.
+Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
+Fassung gemäss Änderung vom 24. Sept. 2009 (GS 30, 333); in Kraft am 5. Dez. 2009.
+3)
+Aufgehoben durch Änderung vom 24. Sept. 2009 (GS 30, 333); in Kraft am 5. Dez. 2009.
 1)
 2)
 
 4
-
-Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
-Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004.
 
 141.1
 § 141)
@@ -222,7 +229,7 @@ Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004
 3)
 
 5
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 141.1
 2
@@ -314,7 +321,7 @@ Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004
 2)
 
 7
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 141.1
 § 20bis 1)
@@ -392,8 +399,8 @@ Kantons sowie Aussenstehende anzuhören.
 § 241)
 Auskunfts- und Akteneinsichtsrecht der Kommissionen
 1
-Die Kommissionen sind befugt, in sämtliche Akten des Beratungsgegenstandes Einsicht zu nehmen und von den zuständigen Direktionen beziehungsweise Gerichten alle zur Erfüllung ihrer Aufgaben notwendigen Auskünfte zu verlangen. Der Persönlichkeitsschutz und die Geheimnissphäre
-sind zu berücksichtigen.
+Die Kommissionen sind befugt, in sämtliche Akten des Beratungsgegenstandes Einsicht zu nehmen und von den zuständigen Direktionen beziehungsweise Gerichten alle zur Erfüllung ihrer Aufgaben notwendigen
+Auskünfte zu verlangen. Der Persönlichkeitsschutz und die Geheimnissphäre sind zu berücksichtigen.
 2
 Verweigert eine Direktion bzw. ein Gericht die verlangte Auskunft oder
 Akteneinsicht, entscheidet nach Anhörung eines Vertreters der Regierung
@@ -411,7 +418,7 @@ Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
 Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004.
 
 9
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 141.1
 2
@@ -492,7 +499,7 @@ Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
 Eingefügt durch Änderung vom 28. Juni 1990 (GS 23, 627).
 
 11
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 141.1
 § 31bis 1)
@@ -581,7 +588,7 @@ Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
 2)
 
 13
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 141.1
 2
@@ -596,7 +603,8 @@ Behandlung der Motionen und Postulate
 1
 Motionen und Postulate sind mindestens zehn Tage vor einer Sitzung der
 Staatskanzlei schriftlich einzureichen und von dieser umgehend den Mitgliedern des Kantonsrates und des Regierungsrates zuzustellen. An der Kantonsratssitzung werden sie an den Regierungsrat oder an eine Kommission des
-Kantonsrates zur Prüfung überwiesen, sofern sie der Rat nicht von vornherein ablehnt oder zwei Drittel der anwesenden Ratsmitglieder die sofortige Behandlung beschliesst.
+Kantonsrates zur Prüfung überwiesen, sofern sie der Rat nicht von vornherein
+ablehnt oder zwei Drittel der anwesenden Ratsmitglieder die sofortige Behandlung beschliesst.
 2
 Der Regierungsrat oder die Kommission des Kantonsrates haben binnen
 Jahresfrist seit der Überweisung dem Kantonsrat Bericht über die Annahme
@@ -628,8 +636,7 @@ Fassung gemäss Änderung vom 24. Febr. 2005 (GS 28, 313); in Kraft am 5. März 
 
 141.1
 2
-Liegen äussere Umstände vor, welche die fristgerechte Erledigung
-verunmöglichen, so kann der Kantonsrat die Frist aufgrund eines Zwischenberichtes des Regierungsrates oder der zuständigen Kommission erstrecken.
+Liegen äussere Umstände vor, welche die fristgerechte Erledigung verunmöglichen, so kann der Kantonsrat die Frist aufgrund eines Zwischenberichtes des Regierungsrates oder der zuständigen Kommission erstrecken.
 3
 Sofern bei der Erheblicherklärung von Motionen und Postulaten eine davon abweichende Frist beschlossen wird, geht diese vor.
 4
@@ -665,7 +672,7 @@ die Erledigung der Eingaben ist den Gesuchstellern Bericht zu geben.
 Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
 
 15
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 141.1
 3. Die Beratung
@@ -740,7 +747,7 @@ Sitzung verfügen.
 Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004.
 
 17
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 141.1
 § 491)
@@ -821,7 +828,7 @@ Fassung gemäss Änderung vom 29. März 1990 (GS 23, 499).
 2)
 
 19
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 141.1
 3
@@ -906,7 +913,7 @@ Präsident setzt den Wortlaut der Stimmabgabe fest.
 Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
 
 21
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 141.1
 2
@@ -987,7 +994,7 @@ Bestätigungswahl
 1
 Das dem Kantonsrate für Wahlen anderer Behörden zustehende Bestätigungsrecht wird in der Form ausgeübt, dass über die Bestätigung mit Stimmzettel durch einfaches Ja oder Nein abgestimmt wird.
 23
-2. A. – 1. 1. 2008 – 3
+2. A. – 1. 1. 2010 – 9
 
 141.1
 2
