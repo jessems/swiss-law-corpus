@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.1"
 title: "Gesetz über die Organisation der Staatsverwaltung"
 lang: "de"
-version: "2009-05-09"
-source: "https://www.lexfind.ch/tolv/103898/de"
+version: "2009-12-05"
+source: "https://www.lexfind.ch/tolv/103903/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19983"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ GS 26, 239
 BGS 111.1
 
 1
-2. A. – 1. 8. 2009 – 8
+2. A. – 1. 1. 2010 – 9
 
 153.1
 4
@@ -97,6 +97,27 @@ Die Vertretung von Geschäften aus dem Zuständigkeitsbereich der
 Staatskanzlei im Regierungsrat, im Kantonsrat sowie in den Kommissionen
 obliegt dem Landammann/der Frau Landammann.
 
+§ 4bis 1)
+Stellvertretung des Landschreibers / der Landschreiberin
+1
+Der Regierungsrat stellt im Einvernehmen mit dem Büro des Kantonsrates einen stellvertretenden Landschreiber / eine stellvertretende Landschreiberin an.
+2
+Der Stellvertreter / die Stellvertreterin ist fachlich dem Landschreiber /
+der Landschreiberin unterstellt und administrativ der Staatskanzlei zugeordnet.
+3
+Er bzw. sie
+a) berät – zusammen mit dem Landschreiber / der Landschreiberin – den
+Regierungsrat und den Kantonsrat, das Büro und das Kantonsratspräsidium in rechtlichen, organisatorischen und planerischen Belangen;
+b) führt Aufträge für den Regierungsrat oder den Landschreiber / die Landschreiberin aus, sofern die Geschäftslast gemäss Bst. a und b dies zeitlich
+ermöglicht.
+4
+Der Landschreiber / die Landschreiberin vertritt den Stellvertreter / die
+Stellvertreterin.
+5
+Die Mitarbeitenden der kantonalen Verwaltung sind verpflichtet, dem
+Landschreiber / der Landschreiberin und dem Stellvertreter / der Stellvertreterin Fachauskünfte zu erteilen, soweit dies zur Erfüllung seiner / ihrer Aufgaben gemäss Abs. 3 Bst. a notwendig ist.
+6
+Der Regierungsrat kann weitere Mitarbeitende der kantonalen Verwaltung mit der Stellvertretung des Landschreibers / der Landschreiberin beauftragen.
 §5
 Interne Organisation
 Die Direktionen und die Staatskanzlei regeln für ihre Ämter und Abteilungen die Zuständigkeiten, Unterstellungen und Stellvertretungen sowie die
@@ -106,6 +127,14 @@ Kompetenzdelegation
 1
 Der Regierungsrat ist ermächtigt, seine Entscheidungsbefugnisse in
 Verwaltungsangelegenheiten in einzelnen, genau bezeichneten Bereichen an
+1)
+
+Fassung gemäss Änderung vom 24. Sept. 2009 (GS 30, 333); in Kraft am 5. Dez. 2009.
+
+3
+2. A. – 1. 1. 2010 – 9
+
+153.1
 die Direktionen oder die Staatskanzlei zu delegieren. Die Delegation der
 verwaltungsinternen Rechtsprechung ist ausgeschlossen.
 2
@@ -126,6 +155,13 @@ a) vom Organisationsgesetz betreffend die Einführung von Leistungsaufträgen un
 b) vom Finanzhaushaltgesetz betreffend die Einführung von Globalbudgets,
 Kosten- und Leistungsrechnung sowie Controlling;
 c) von der Personalgesetzgebung betreffend die Einschränkung des Geltungsbereiches.4)
+3
+Der Kantonsrat beschliesst die Globalbudgets der Pilotämter oder der
+Pilotabteilungen für ein Jahr und nimmt deren Leistungsaufträge zur Kenntnis.4)
+§8
+Inkrafttreten
+Dieses Gesetz tritt unter Vorbehalt des Referendums gemäss § 34 der Kantonsverfassung am 1. Januar 1999 in Kraft.
+
 Fassung gemäss Änderung vom 26. Aug. 2004 (GS 28, 195); in Kraft am 6. Nov. 2004.
 Aufgehoben durch Änderung vom 28. Aug. 2008 (GS 29, 933); in Kraft am 1. Jan. 2009.
 3)
@@ -135,30 +171,21 @@ Fassung gemäss Änderung vom 27. Mai 2004 (GS 28, 161); in Kraft am 1. Jan. 200
 1)
 2)
 
-3
-2. A. – 1. 8. 2009 – 8
+4
 
 153.1
-3
-Der Kantonsrat beschliesst die Globalbudgets der Pilotämter oder der
-Pilotabteilungen für ein Jahr und nimmt deren Leistungsaufträge zur Kenntnis.1)
-
-§8
-Inkrafttreten
-Dieses Gesetz tritt unter Vorbehalt des Referendums gemäss § 34 der Kantonsverfassung am 1. Januar 1999 in Kraft.
 §9
 Aufhebung und Änderung bisherigen Rechts
 1
 Mit dem Inkrafttreten dieses Gesetzes werden alle widersprechenden
 Vorschriften aufgehoben, insbesondere das Gesetz über die Organisation der
-Staatsverwaltung vom 10. April 19672).
+Staatsverwaltung vom 10. April 19671).
 2
 Der Regierungsrat wird ermächtigt, diesem Gesetz widersprechende Organisations- und Zuständigkeitsvorschriften redaktionell anzupassen.
 
 1)
-2)
 
-4
-
-Fassung gemäss Änderung vom 27. Mai 2004 (GS 28, 161); in Kraft am 1. Jan. 2005.
 GS 19, 331
+
+5
+2. A. – 1. 1. 2010 – 9
