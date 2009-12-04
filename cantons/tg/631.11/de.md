@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "631.11"
 title: "Verordnung des Regierungsrates über die Gebühren der kantonalen Verwaltungsbehörden"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/88401/de"
+version: "2009-12-05"
+source: "https://www.lexfind.ch/tolv/88403/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17901"
 format: "pdf"
 ---
@@ -15,53 +15,66 @@ Verordnung des Regierungsrates über die Gebühren
 der kantonalen Verwaltungsbehörden
 vom 16. Dezember 1992
 
-§ 1
+§ 1 1)
+1
 Soweit Gebühren nicht in der Verordnung des Grossen Rates über die
-Gebühren der kantonalen Verwaltungsbehörden 1) abschliessend geregelt
+Gebühren der kantonalen Verwaltungsbehörden 2) abschliessend geregelt
 oder in Spezialerlassen festgehalten sind, erheben die Behörden der
 Zentralverwaltung und der dezentralen Verwaltung nach Massgabe dieser
 Verordnung Verfahrens- und Kanzleigebühren.
+2
+Für die Bemessung ausseramtlicher Kosten gemäss § 80 des Gesetzes
+über die Verwaltungsrechtspflege 3) sind die Bestimmungen der Verordnung des Verwaltungsgerichtes über den Anwaltstarif für Streitigkeiten
+vor dem Verwaltungsgericht, dem Versicherungsgericht, der Enteignungskommission und den Rekurskommissionen 4) sinngemäss anwendbar.
 § 2
 Die Bezirksämter erheben folgende Verfahrensgebühren:
 Fr.
 1. Überwachung der Auslosung und der Tilgung
-von Gülten (§ 9 Ziffer 2 EG ZGB 2))
+von Gülten (§ 9 Ziffer 2 EG ZGB 5))
 20.–
 2. Akteneinsichtnahme durch private Versicherungsgesellschaften und andere nicht
 beteiligte Dritte
 30.– bis00 500.–
-3. 3) ...
-4. 3) ...
-5. 3) ...
+3. 6) ...
+4. 6) ...
+5. 6) ...
 6. Leichenpass
 20.–
-7. Ausweisungs- und Vollstreckungsbefehle
-50.– bis 500.–
-8. 4) ...
 
 Grundsatz
 
 Bezirksämter
 
-1) 631.1
-2) 210
-3) Fassung
+1) Fassung gemäss RRV vom 1. Dezember 2009, in Kraft getreten am 5. Dezember
+
+2009.
+
+2) 631.1
+3) 170.1
+4) 176.6
+5) 210
+6) Fassung
 
 gemäss RRV über den Vollzug der eidgenössischen Waffengesetzgebung vom 15. Dezember 1998; 514.5.
-4) Fassung gemäss RRV vom 5. November 2002, in Kraft gesetzt auf den 1. Januar
-2003.
 
-1/2006
+1/2010
 
 1
 
 631.11
 
-Grundbuchämter
-
 Gebühren der kantonalen Verwaltungsbehörden - RRV
 
-§ 3 1)
+7. Ausweisungs- und Vollstreckungsbefehle
+8. 1) ...
+
+Grundbuchämter
+
+50.– bis
+
+500.–
+
+§ 3 2)
 Die Grundbuchämter erheben folgende Gebühren:
 Fr.
 1. Beglaubigung:
@@ -111,28 +124,31 @@ g. Rang- oder Vorgangsänderung, je Pfandrecht
 50.–
 h. Vormerk des Gläubigers, je Pfandrecht
 30.–
-7. Dienstbarkeiten:
-Durchleitungsrechte bei denselben Berechtigten
-– bis 5 Eintragungen, je Grundstück
-100.–
-– für jedes weitere Grundstück
-50.–
+1) Fassung gemäss RRV vom 5. November 2002, in Kraft gesetzt auf den 1. Januar
 
-1) Fassung gemäss RRV vom 10. Dezember 2002, in Kraft gesetzt auf den 1. Ja-
+2003.
+
+2) Fassung gemäss RRV vom 10. Dezember 2002, in Kraft gesetzt auf den 1. Ja-
 
 nuar 2003.
 
 2
 
-1/2006
+1/2010
 
 Gebühren der kantonalen Verwaltungsbehörden - RRV
 
 631.11
 
-8.
+7.
 
-Vormerkungen:
+Dienstbarkeiten:
+Durchleitungsrechte bei denselben Berechtigten
+– bis 5 Eintragungen, je Grundstück
+100.–
+– für jedes weitere Grundstück
+50.–
+8. Vormerkungen:
 Fr.
 a. Persönliche Rechte:
 Nachrückungsrecht, je Pfandrecht
@@ -188,7 +204,7 @@ b. andere Mitarbeitende
 Rechtsgeschäftes
 20.–
 
-1/2006
+1/2010
 
 3
 
@@ -256,7 +272,7 @@ nuar 2003.
 
 4
 
-1/2006
+1/2010
 
 Gebühren der kantonalen Verwaltungsbehörden - RRV
 
@@ -288,6 +304,6 @@ Inkraftsetzung
 
 2006.
 
-1/2006
+1/2010
 
 5
