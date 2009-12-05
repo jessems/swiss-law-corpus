@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "815.100"
 title: "Gesetz betreffend die Tagesbetreuung von Kindern"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/11015/de"
+version: "2009-12-06"
+source: "https://www.lexfind.ch/tolv/11016/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2915"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ Ratschlag Nr. 05.0699.01, Kommissionsbericht Nr. 05.0699.02).
 2)
 
 1
-1. 1. 2009 81
+1. 1. 2010 83
 
 815.100
 
@@ -68,7 +68,8 @@ Zum Angebot der Tagesbetreuung gehören insbesondere:
 – Tages- und Halbtagesheime,
 – Tagesfamilien,
 – Tagesschulen,
-– Mittagstische und Nachmittagshorte.
+– Mittagstische und Nachmittagshorte,
+– Spielgruppen.
 4
 Das Angebot verteilt sich auf die Quartiere der Stadt und der Landgemeinden. Die Öffnungszeiten sind bedürfnisgerecht ausgestaltet.
 5
@@ -93,7 +94,8 @@ Beiträge können ausnahmsweise bis maximal zum Ende der obligatorischen Schulze
 2
 
 § 4: Abs. 2 eingefügt durch GRB vom 15. 11. 2006 (wirksam seit 31. 12. 2006;
-Ratschlag Nr. 05.0699.01, Kommissionsbericht Nr. 05.0699.02); dadurch wurden die bisherigen Abs. 2–4 zu Abs. 3–5.
+Ratschlag Nr. 05.0699.01, Kommissionsbericht Nr. 05.0699.02); dadurch wurden die bisherigen Abs. 2–4 zu Abs. 3–5; Abs. 3 5. Lemma eingefügt durch GRB
+vom 21. 10. 2009 (wirksam seit 6. 12. 2009; Ratschlag Nr. 09.0409.01, Kommissionsbericht 09.0409.02).
 
 Tagesbetreuung: G
 
@@ -138,7 +140,7 @@ Elternbeiträgen maximal 75% der durchschnittlichen Tageskosten subventionierter
 Die ergänzenden Beiträge werden direkt der betreffenden Institution ausgerichtet.
 
 3
-1. 1. 2009 81
+1. 1. 2010 83
 
 815.100
 
@@ -228,7 +230,7 @@ an den Regierungsrat rekurriert werden.
 Nr. 07.1592.01, Kommissionsbericht Nr. 07.1592.02).
 
 5
-1. 1. 2009 81
+1. 1. 2010 83
 
 815.100
 
