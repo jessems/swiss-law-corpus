@@ -3,368 +3,257 @@ jurisdiction: "GR"
 number: "947.200"
 title: "Ausführungsbestimmungen zum Gesetz über das Berg- und Schneesportwesen"
 lang: "de"
-version: "2008-12-05"
-source: "https://www.lexfind.ch/tolv/39409/de"
+version: "2009-12-07"
+source: "https://www.lexfind.ch/tolv/39416/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7717"
 format: "pdf"
 ---
 
-947.200 Ausführungsbestimmungen zum Gesetz über das Berg- und Schneesportwesen
-Gestützt auf Art. 15 des Gesetzes über das Berg- und Schneesportwesen 1
-von der Regierung erlassen am 7. September 2004
-Art.
+947.200
 
+Ausführungsbestimmungen zum Gesetz über das
+Berg- und Schneesportwesen
+Gestützt auf Art. 15 des Gesetzes über das Berg- und Schneesportwesen 1)
+von der Regierung erlassen am 7. September 2004
+Art. 1
 1
+Als verwandte Tätigkeiten gemäss Artikel 2 des Gesetzes 2) gelten:
+a) Canyoning;
+b) Sportklettern;
+c) Schneeschuhwandern;
+d) Trekking.
+2
+Als Tätigkeiten der Schneesportlehrkräfte gelten:
+a) Skifahren;
+b) Snowboarden;
+c) Langlaufen;
+d) Monocarven (z.B. Skwal);
+e) Telemarkfahren.
 
 Verwandte Tätigkeiten
 
-1 Als verwandte Tätigkeiten gemäss Artikel 2 des Gesetzes 2 gelten:
-
+Art. 2
+Als nicht schwieriges Gelände gemäss Artikel 4 des Gesetzes 3) gelten ins- Nicht schwieriges
+Gelände
+besondere
+4)
 a)
+im Sommer weiss-rot-weiss markierte Wanderwege oder vergleichbares Gelände abseits dieser Wege;
+b) 5)im Winter
+– markierte und behördlich geöffnete Winterwanderwege oder Gelände entlang dieser Wege sowie zugefrorene und behördlich
+freigegebene Seen;
+– freies Gelände, sofern es flach ist (Neigung kleiner als 15 Grad),
+im Umkreis von 200 m keine Steilhänge (Neigung grösser als 30
+Grad) oder Lawinenzüge vorhanden sind und die Lawinengefahr
 
-Canyoning;
+1) BR 947.100
+2) BR 947.100
+3) BR 947.100
+4) Fassung gemäss RB vom 2. Dezember 2008; am 5. Dezember 2008 in Kraft ge-
 
-b)
+treten
+5) Fassung gemäss RB vom 1. Dezember 2009; am 7. Dezember 2009 in Kraft
 
-Sportklettern;
+getreten.
+1.01.2010
 
-c)
+1
 
-Schneeschuhwandern;
+947.200
 
-d)
+RAB zum Gesetz über das Berg- und Schneesportwesen
+gemäss Lawinenbulletin gering (Stufe 1) oder mässig (Stufe 2)
+ist.
 
-Trekking.
+Tätigkeiten,
+Ausbildung
 
-2 Als Tätigkeiten der Schneesportlehrkräfte gelten:
+Art. 3
+Für folgende Tätigkeiten ist eine anerkannte Ausbildung notwendig:
+a) Sommergebirgstouren im Bereich alpiner Gefahren (Absturz, Gletscher) erfordern eine Bergführerausbildung;
+b) Sommergebirgstouren auf weiss-blau-weiss markierten Wegen erfordern eine Bergführerausbildung oder eine für diese Tätigkeit gleichwertige Ausbildung;
+c) 1)Wintergebirgstouren und Abfahrten mit Schneesportgeräten ausserhalb der Tätigkeitsbereiche gemäss litera f und g erfordern eine Bergführerausbildung oder eine für diese Tätigkeit gleichwertige Ausbildung;
+d) Felsklettern, Begehen von Klettersteigen, Eisfall- und Steileisklettern
+sowie das Klettern in Klettergärten (ausgenommen Klettern an künstlich angelegten Kletterwänden) erfordern eine Bergführerausbildung
+oder eine für diese Tätigkeit gleichwertige Ausbildung;
+e) Begehen von Wasserläufen und Schluchten (Canyoning), wenn dabei
+abgeseilt werden muss oder eine Seilsicherung unerlässlich ist, erfordern eine Bergführerausbildung mit Canyoningzusatzausbildung oder
+eine für diese Tätigkeit gleichwertige Ausbildung;
+f) 2)Begehen und Befahren von Abfahrten und Touren mit Schneesportgeräten und Scheeschuhen
+– gemäss Varianteninventar oder
+– unterhalb der Baumgrenze im freien Gelände bis 25 Grad Neigung (SAC-Schwierigkeitsbewertung WT2)
+ausserhalb des Tätigkeitsbereichs gemäss litera g erfordern eine
+Bergführerausbildung, eine Schneesportlehrerausbildung mit Lawinenausbildung, eine Schneeschuhwanderleiterausbildung oder eine
+für diese Tätigkeit gleichwertige Ausbildung. Die Schneeschuhwanderleiterausbildung gilt nur für das Begehen von Schneeschuhtouren.
+g) 3)Unterrichten und Begleiten mit Schneesportgeräten im gesicherten
+Bereich der Schneesportabfahrten (Pisten und Abfahrtsrouten) und
+Loipen oder im pisten- und loipennahen Gebiet erfordern eine Bergführerausbildung, Schneesportlehrerausbildung oder eine für diese
+Tätigkeit gleichwertige Ausbildung. Für Schneesportlehrer und Personen mit einer für diese Tätigkeit gleichwertigen Ausbildung ist
+1
 
-a)
+1) Fassung gemäss RB vom 1. Dezember 2009; am 7. Dezember 2009 in Kraft ge-
 
-Skifahren;
+treten.
+2) Fassung gemäss RB vom 1. Dezember 2009; am 7. Dezember 2009 in Kraft ge-
 
-b)
+treten.
+3) Fassung gemäss RB vom 1. Dezember 2009; am 7. Dezember 2009 in Kraft ge-
 
-Snowboarden;
-
-c)
-
-Langlaufen;
-
-d)
-
-Monocarven (z.B. Skwal);
-
-e)
-
-Telemarkfahren.
-
-Art.
+treten.
 
 2
 
-Nicht schwieriges Gelände
+1.01.2010
 
-Als nicht schwieriges Gelände gemäss Artikel 4 des Gesetzes 3 gelten insbesondere
-a)
+RAB zum Gesetz über das Berg- und Schneesportwesen
 
-4 im Sommer weiss-rot-weiss markierte Wanderwege oder vergleichbares Gelände abseits dieser Wege;
+947.200
 
-b)
+Unterrichten und Begleiten im pisten- und loipennahen Gebiet nur
+unter folgenden Voraussetzungen erlaubt:
+– die Entfernung zur Piste beziehungsweise Loipe beträgt maximal
+60 Meter;
+– die Lawinengefahr gemäss Lawinenbulletin ist gering (Stufe 1)
+oder mässig (Stufe 2);
+– das Gelände ist von gleicher Neigung und Topographie wie das
+Pisten- oder Loipengebiet, oder es liegt zwischen zwei Pisten;
+– das Gelände ist vom Pisten- oder Loipengebiet her einsehbar und
+nicht abgesperrt.
+2
+Das Departement legt den Tätigkeitsbereich fest für Personen:
+a) mit einem anerkannten Teilabschluss;
+b) ohne anerkannte Ausbildung.
+Art. 4
+1
+Das Departement anerkennt auf Antrag der Kommission für das Berg- Fähigkeitsausund Schneesportwesen (Kommission) die Fähigkeitsausweise. Dabei sind weis
+die Sicherheit der Gäste sowie die Dauer und Inhalte der entsprechenden
+Ausbildungsgänge zu berücksichtigen.
+2
+Die anerkannten Fähigkeitsausweise sind den Kontrollorganen auf Verlangen vorzuweisen.
+Art. 5
+1
+Die Gemeinden, auf deren Territorium sich die Talstation des benützten Varianteninventar
+Transportmittels oder der Ausgangspunkt des Aufstiegs befindet, haben
+dem Departement die freigegebenen Abfahrten und Touren gemäss Artikel
+3 Absatz 1 litera f zu melden. Die betroffenen Gemeinden sind anzuhören.
+2
+Das Departement erstellt unter Berücksichtigung der Sicherheit der
+Gäste auf Antrag der Kommission ein Inventar.
+3
+Entspricht eine Abfahrt oder Tour nicht den Kriterien des Departements,
+wird sie nicht ins Inventar aufgenommen.
+Art. 6
+1
+In der Regel wird die Bewilligung gemäss Artikel 6 des Gesetzes 1) erst Bewilligung
+erteilt, wenn folgende Voraussetzungen erfüllt sind:
+a) eine verantwortliche Person im Besitze eines Fähigkeitsausweises für
+den entsprechenden Tätigkeitsbereich gemäss Artikel 3 ist;
+b) der Nachweis über die gesetzlich geforderte Haftpflichtversicherung
+erbracht ist;
+c) der Nachweis über die Anmeldung bei einer AHV-Ausgleichskasse
+erbracht ist.
 
-im Winter markierte und behördlich geöffnete Winterwanderwege oder entlang dieser Wege sowie zugefrorene und
-behördlich freigegebene Seen.
+1) BR 947.100
 
-Art.
+1.01.2010
 
 3
 
-Tätigkeiten, Ausbildung
+947.200
 
-1 Für folgende Tätigkeiten ist eine anerkannte Ausbildung notwendig:
-
-a)
-
-Sommergebirgstouren im Bereich alpiner Gefahren (Absturz, Gletscher) erfordern eine Bergführerausbildung;
-
-b)
-
-Sommergebirgstouren auf weiss-blau-weiss markierten Wegen erfordern eine Bergführerausbildung oder eine für
-diese Tätigkeit gleichwertige Ausbildung;
-
-c)
-
-5 Wintergebirgstouren und Abfahrten mit Schneesportgeräten abseits markierter Pisten (ausgenommen
-
-freigegebene Routen gemäss litera f und pisten- und loipennahes Gebiet gemäss litera g) erfordern eine
-Bergführerausbildung oder eine für diese Tätigkeit gleichwertige Ausbildung;
-d)
-
-Felsklettern, Begehen von Klettersteigen, Eisfall- und Steileisklettern sowie das Klettern in Klettergärten
-(ausgenommen Klettern an künstlich angelegten Kletterwänden) erfordern eine Bergführerausbildung oder eine
-für diese Tätigkeit gleichwertige Ausbildung;
-
-e)
-
-Begehen von Wasserläufen und Schluchten (Canyoning), wenn dabei abgeseilt werden muss oder eine
-Seilsicherung unerlässlich ist, erfordern eine Bergführerausbildung mit Canyoningzusatzausbildung oder eine für
-diese Tätigkeit gleichwertige Ausbildung;
-
-f)
-
-Begehen und Befahren der von den Gemeinden freigegebenen Abfahrten und Touren mit Schneesportgeräten
-ausserhalb des gesicherten Pistengebiets erfordern eine Bergführerausbildung, Schneesportlehrerausbildung mit
-Lawinenausbildung oder eine für diese Tätigkeit gleichwertige Ausbildung;
-
-g)
-
-6 Unterrichten und Begleiten mit Schneesportgeräten im gesicherten Pisten- und Loipengebiet oder im pisten- und
-
-loipennahen Gebiet erfordern eine Bergführerausbildung, Schneesportlehrerausbildung oder eine für diese
-Tätigkeit gleichwertige Ausbildung. Für Schneesportlehrer und Personen mit einer für diese Tätigkeit
-gleichwertigen Ausbildung ist Unterrichten und Begleiten im pisten- und loipennahen Gebiet nur unter folgenden
-Voraussetzungen erlaubt:
-
-–
-
-Die Entfernung zur Piste beziehungsweise Loipe beträgt maximal 60 Meter;
-
-–
-
-Die Lawinengefahr gemäss Lawinenbulletin ist gering (Stufe 1) oder mässig (Stufe 2);
-
-–
-
-Das Gelände ist von gleicher Neigung und Topographie wie das Pisten- oder Loipengebiet, oder es liegt
-zwischen zwei Pisten;
-
-–
-
-Das Gelände ist vom Pisten- oder Loipengebiet her einsehbar und nicht abgesperrt.
-
-2 Das Departement legt den Tätigkeitsbereich fest für Personen:
-
-a)
-
-mit einem anerkannten Teilabschluss;
-
-b)
-
-ohne anerkannte Ausbildung.
-
-Art.
-
+RAB zum Gesetz über das Berg- und Schneesportwesen
+Die Bewilligung wird grundsätzlich unbefristet erteilt. Die Bewilligungsgebühr beträgt 100 Franken.
+3
+Die Bewilligung wird durch das Amt für Wirtschaft und Tourismus ausgestellt. Dieses erstellt jährlich ein Verzeichnis der Bewilligungsinhaber
+und überwacht die Bewilligungsauflagen insbesondere gemäss Artikel 7.
+Werden Bewilligungsauflagen nicht eingehalten, so kann das Amt die Bewilligung entziehen.
 4
+Beim Wechsel der Rechtsform des Bewilligungsinhabers, des Firmennamens, der verantwortlichen Person oder der Haftpflichtversicherung ist
+eine neue Bewilligung einzuholen.
+2
 
-Fähigkeitsausweis
-
-1 Das Departement anerkennt auf Antrag der Kommission für das Berg- und Schneesportwesen (Kommission) die
-
-Fähigkeitsausweise. Dabei sind die Sicherheit der Gäste sowie die Dauer und Inhalte der entsprechenden
-Ausbildungsgänge zu berücksichtigen.
-2 Die anerkannten Fähigkeitsausweise sind den Kontrollorganen auf Verlangen vorzuweisen.
-
-Art.
-
-5
-
-Varianteninventar
-
-1 Die Gemeinden, auf deren Territorium sich die Talstation des benützten Transportmittels oder der Ausgangspunkt des
-
-Aufstiegs befindet, haben dem Departement die freigegebenen Abfahrten und Touren gemäss Artikel 3 Absatz 1 litera f
-zu melden. Die betroffenen Gemeinden sind anzuhören.
-2 Das Departement erstellt unter Berücksichtigung der Sicherheit der Gäste auf Antrag der Kommission ein Inventar.
-3 Entspricht eine Abfahrt oder Tour nicht den Kriterien des Departements, wird sie nicht ins Inventar aufgenommen.
-
-Art.
-
-6
-
-Bewilligung
-
-1 In der Regel wird die Bewilligung gemäss Artikel 6 des Gesetzes 7 erst erteilt, wenn folgende Voraussetzungen erfüllt
-
-sind:
-a)
-
-eine verantwortliche Person im Besitze eines Fähigkeitsausweises für den entsprechenden Tätigkeitsbereich
-gemäss Artikel 3 ist;
-
-b)
-
-der Nachweis über die gesetzlich geforderte Haftpflichtversicherung erbracht ist;
-
-c)
-
-der Nachweis über die Anmeldung bei einer AHV-Ausgleichskasse erbracht ist.
-
-2 Die Bewilligung wird grundsätzlich unbefristet erteilt. Die Bewilligungsgebühr beträgt 100 Franken.
-3 Die Bewilligung wird durch das Amt für Wirtschaft und Tourismus ausgestellt. Dieses erstellt jährlich ein Verzeichnis der
-
-Bewilligungsinhaber und überwacht die Bewilligungsauflagen insbesondere gemäss Artikel 7. Werden
-Bewilligungsauflagen nicht eingehalten, so kann das Amt die Bewilligung entziehen.
-4 Beim Wechsel der Rechtsform des Bewilligungsinhabers, des Firmennamens, der verantwortlichen Person oder der
-
-Haftpflichtversicherung ist eine neue Bewilligung einzuholen.
-Art.
-
-7
-
-Verantwortliche Person
-
-1 Die verantwortliche Person sorgt dafür, dass die Angestellten ohne anerkannte Ausbildung aus- und weitergebildet
-
-sowie ihrer Ausbildung entsprechend eingesetzt werden.
-2 Angestellte benötigen eine von der verantwortlichen Person ausgestellte Anstellungsbestätigung, welche sie den
-
-Kontrollorganen auf Verlangen vorlegen müssen. Das Departement legt Form und Inhalt der Anstellungsbestätigung fest.
-Art.
-
-8
+Verantwortliche
+Person
 
 Beiträge
 
-1 Das Departement legt die Beiträge gemäss Artikel 9 des Gesetzes 8 im Rahmen der bewilligten Kredite wie folgt fest:
-
-a)
-
-Institutionen, welche anerkannte Ausbildungskurse im Kanton Graubünden durchführen und dabei die vom
-Departement formulierten Auflagen erfüllen, erhalten einen Pauschalbeitrag je nach Anzahl Teilnehmer und
-Dauer der Kurse;
-
-b)
-
-für Projekte, die der Förderung von Qualität und Innovation im Berg- und Schneesportwesen dienen, können im
-
-Einzelfall Beiträge ausgerichtet werden.
-2 Wird eine Beitragsleistung innerhalb der vom Departement festgelegten Frist nicht ordnungsgemäss beantragt, verfällt
-
-der Anspruch auf den entsprechenden Beitrag.
-Art.
-
-9
-
 Kommission
 
-1 Die Kommission hat insbesondere folgende Aufgaben:
-
-a)
-
-sie beantragt dem Departement die Anerkennung der verschiedenen Ausbildungen gemäss Artikel 3 und 4;
-
-b)
-
-sie beantragt dem Departement die Aufnahme der von den Gemeinden freigegebenen Abfahrten und Touren ins
-kantonale Varianteninventar gemäss Artikel 5;
-
-c)
-
-sie beantragt dem Departement die Beiträge gemäss Artikel 8;
-
-d)
-
-sie fördert die Qualität und Innovationen von Angeboten im Berg- und Schneesportwesen;
-
-e)
-
-sie berät das Departement in allgemeinen Fragen des Berg- und Schneesportwesens.
-
-2 Die Kommission wird bei Bedarf, jedoch mindestens einmal im Jahr, einberufen. Einzelgeschäfte können auch auf dem
-
-Zirkulationsweg behandelt werden.
-3 In der Regel setzt sich die Kommission zusammen aus je einer Vertretung:
-
-a)
-
-des Departements, welche den Vorsitz übernimmt;
-
-b)
-
-9 der Schneesportlehrerausbildung;
-
-c)
-
-der Snowboardlehrerausbildung;
-
-d)
-
-der Schneesportanbieter;
-
-e)
-
-der Bergführerausbildung;
-
-f)
-
-der Bergsportanbieter;
-
-g)
-
-der touristischen Interessenz oder einer Trendbergsportart.
-
-4 Die Kommission ist beschlussfähig, wenn mindestens vier Mitglieder anwesend sind. Bei Stimmengleichheit
-
-entscheidet der Vorsitzende. Zur Beratung besonderer Fragen können Sachverständige zu den Sitzungen beigezogen
-werden.
-5 Die Entschädigung der Mitglieder richtet sich nach der Verordnung für die nebenamtlichen Mitarbeiter des Kantons
-
-Graubünden.
-Art.
-
-10
-
-Patentverlust
-
-Beim Verlust eines altrechtlichen Bündner Patentes stellt der Kanton ein Duplikat oder eine Bestätigung aus.
-Art.
-
-11
-
-In-Kraft-Treten
-
-Diese Ausführungsbestimmungen treten mit der Publikation in Kraft 10 und ersetzen die Ausführungsbestimmungen vom
-27. November 2000 11 .
-Endnoten
+Art. 7
+1
+Die verantwortliche Person sorgt dafür, dass die Angestellten ohne anerkannte Ausbildung aus- und weitergebildet sowie ihrer Ausbildung entsprechend eingesetzt werden.
+2
+Angestellte benötigen eine von der verantwortlichen Person ausgestellte
+Anstellungsbestätigung, welche sie den Kontrollorganen auf Verlangen
+vorlegen müssen. Das Departement legt Form und Inhalt der Anstellungsbestätigung fest.
+Art. 8
+1
+Das Departement legt die Beiträge gemäss Artikel 9 des Gesetzes 1) im
+Rahmen der bewilligten Kredite wie folgt fest:
+a) Institutionen, welche anerkannte Ausbildungskurse im Kanton Graubünden durchführen und dabei die vom Departement formulierten
+Auflagen erfüllen, erhalten einen Pauschalbeitrag je nach Anzahl
+Teilnehmer und Dauer der Kurse;
+b) für Projekte, die der Förderung von Qualität und Innovation im Bergund Schneesportwesen dienen, können im Einzelfall Beiträge ausgerichtet werden.
+2
+Wird eine Beitragsleistung innerhalb der vom Departement festgelegten
+Frist nicht ordnungsgemäss beantragt, verfällt der Anspruch auf den entsprechenden Beitrag.
+Art. 9
+Die Kommission hat insbesondere folgende Aufgaben:
+a) sie beantragt dem Departement die Anerkennung der verschiedenen
+Ausbildungen gemäss Artikel 3 und 4;
+b) sie beantragt dem Departement die Aufnahme der von den Gemeinden freigegebenen Abfahrten und Touren ins kantonale Varianteninventar gemäss Artikel 5;
 1
 
-BR 947.100
-
-2
-
-BR 947.100
-
-3
-
-BR 947.100
+1) BR 947.100
 
 4
 
-Fassung gemäss RB vom 2. Dezember 2008; am 5. Dezember 2008 in Kraft getreten
+1.01.2010
+
+RAB zum Gesetz über das Berg- und Schneesportwesen
+
+947.200
+
+c)
+d)
+
+sie beantragt dem Departement die Beiträge gemäss Artikel 8;
+sie fördert die Qualität und Innovationen von Angeboten im Bergund Schneesportwesen;
+e) sie berät das Departement in allgemeinen Fragen des Berg- und
+Schneesportwesens.
+2
+Die Kommission wird bei Bedarf, jedoch mindestens einmal im Jahr,
+einberufen. Einzelgeschäfte können auch auf dem Zirkulationsweg behandelt werden.
+3
+In der Regel setzt sich die Kommission zusammen aus je einer Vertretung:
+a) des Departements, welche den Vorsitz übernimmt;
+b) 1)der Schneesportlehrerausbildung;
+c) der Snowboardlehrerausbildung;
+d) der Schneesportanbieter;
+e) der Bergführerausbildung;
+f) der Bergsportanbieter;
+g) der touristischen Interessenz oder einer Trendbergsportart.
+4
+Die Kommission ist beschlussfähig, wenn mindestens vier Mitglieder
+anwesend sind. Bei Stimmengleichheit entscheidet der Vorsitzende. Zur
+Beratung besonderer Fragen können Sachverständige zu den Sitzungen
+beigezogen werden.
+5
+Die Entschädigung der Mitglieder richtet sich nach der Verordnung für
+die nebenamtlichen Mitarbeiter des Kantons Graubünden.
+Art. 10
+Beim Verlust eines altrechtlichen Bündner Patentes stellt der Kanton ein Patentverlust
+Duplikat oder eine Bestätigung aus.
+Art. 11
+Diese Ausführungsbestimmungen treten mit der Publikation in Kraft 2) In-Kraft-Treten
+und ersetzen die Ausführungsbestimmungen vom 27. November 2000 3).
+
+1) Fassung gemäss RB vom 2. Dezember 2008; am 5. Dezember 2008 in Kraft ge-
+
+treten
+2) Publikation im KA vom 9. September 2004
+3) AGS 2000, 4885
+
+1.01.2010
 
 5
-
-Fassung gemäss RB vom 2. Dezember 2008; am 5. Dezember 2008 in Kraft getreten
-
-6
-
-Fassung gemäss RB vom 2. Dezember 2008; am 5. Dezember 2008 in Kraft getreten
-
-7
-
-BR 947.100
-
-8
-
-BR 947.100
-
-9
-
-Fassung gemäss RB vom 2. Dezember 2008; am 5. Dezember 2008 in Kraft getreten
-
-10
-
-Publikation im KA vom 9. September 2004
-
-11
-
-AGS 2000, 4885
