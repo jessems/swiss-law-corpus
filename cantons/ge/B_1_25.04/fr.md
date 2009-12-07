@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 25.04"
 title: "Règlement concernant le protocole"
 lang: "fr"
-version: "2009-11-26"
-source: "https://www.lexfind.ch/tolv/172276/fr"
+version: "2009-12-08"
+source: "https://www.lexfind.ch/tolv/172277/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31128"
 format: "pdf"
 ---
@@ -102,10 +102,10 @@ parlent dans l’ordre prévu à l’alinéa 1.
 Chapitre IV Ecussons et drapeaux
 Art. 14 Drapeaux nationaux
 1 Les drapeaux suisse et genevois sont hissés sur l’Hôtel de Ville, le Palais de justice, la cathédrale Saint-Pierre et sur les principaux bâtiments administratifs :
-a) le 5 mai (journée de l’Europe),
-b) le 1 er juin,
-c) le 1 er août,
-d) les 11 et 12 décembre,
+a) le 5 mai (journée de l’Europe);
+b) le 1 er juin;
+c) le 1 er août;
+d) les 11 et 12 décembre;
 e) les 30 et 31 décembre.(1)
 2 Ils sont mis en berne le jour des obsèques : (1)
 a) sur les bâtiments mentionnés à l’alinéa 1 lors du décès d’un conseiller fédéral, d’un conseiller d’Etat, du président du Grand Conseil, du procureur général;
@@ -269,7 +269,7 @@ Le règlement concernant le protocole, du 12 novembre 1965, est abrogé.
 Art. 37 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 1971.
 
-Annexe I Liste de préséance
+Annexe I(9)
 Rang
 
 Autorités
@@ -277,13 +277,11 @@ Administration
 
 1.
 
-Président du
-Conseil d’Etat
+Président du Conseil d’Etat
 
 2.
 
-Président du
-Grand Conseil
+Président du Grand Conseil
 
 Corps diplomatique
 Organisations internationales
@@ -298,29 +296,20 @@ Armée
 
 3.
 
-Procureur
-général
-
-Directeur général de l’Office des Nations Unies à Genève et secrétaires et directeurs
-généraux des organisations intergouvernementales ayant leur siège à Genève. Chef de la
-Mission permanente de la Suisse auprès des organisations internationales à Genève.
-Représentants permanents auprès de ces organisations internationales (5)
+Procureur général
 
 4.
 
-Vice-président du
-Conseil d’Etat et
-conseillers d’Etat
+Vice-président du Conseil d’Etat et conseillers
+d’Etat
 
 5.
 
-Conseillers
-nationaux
+Conseillers nationaux
 
 6.
 
-Députés au
-Conseil des Etats
+Députés au Conseil des Etats
 
 7.
 
@@ -328,212 +317,135 @@ Juges fédéraux
 
 8.
 
-Membres du
-Chefs de poste consulaire :
-bureau du Grand a) consuls généraux
-Conseil
-b) consuls
+Présidents des juridictions :
+a) Cour de justice;
+b) Cour de cassation;
+c) Tribunal des conflits;
+d) Tribunal administratif;
+e) collège des juges d’instruction;
+f) Tribunal de 1 re instance et
 
-9.
-
-Présidents des
-juridictions :
-a) cour de justice,
-b) cour de
-cassation,
-c) tribunal des
-conflits,
-d) tribunal
-administratif,
-e) collège des
-juges
-d’instruction,(1)
-
-Secrétaire général du Conseil œcuménique des
-Eglises.
-Conseil de la fédération des Eglises nationales
-protestantes.
+Directeur général de l’Office des Nations Unies à Genève et secrétaires et
+directeurs généraux des organisations intergouvernementales ayant leur siège à
+Genève
+Chef de la Mission permanente de la Suisse auprès des organisations
+internationales à Genève
+Représentants permanents auprès de ces organisations internationales
+Secrétaire général du Conseil
+œcuménique des Eglises
+Conseil de la fédération des
+Eglises nationales
+protestantes
 Evêques
 
+Chefs de poste consulaire :
+a) consuls généraux;
+b) consuls
+
 Commandants de
-corps(2)
+corps
 
-f) tribunal de 1 re
-instance et de
-police,
-g) tribunal de la
-jeunesse,(1)
-h) justice de paix
-et tribunal
-tutélaire(4)
-10.
+de police;
+g) Tribunal de la jeunesse;
+h) Justice de paix et Tribunal tutélaire
+9.
 
-Anciens
-conseillers d’Etat.
-Anciens
-présidents du
-Grand Conseil.
-Anciens
-procureurs
-généraux
+Maire de la Ville de Genève
 
-11.
+Divisionnaires
 
-Maire de la Ville
-de Genève
-
-12.
-
-Chancelier d’Etat
-
-13.
-
-Députés au
-Grand Conseil
-
-14.
-
-Juges :
-a) cour de justice,
-b) cour de
-cassation,
-c) tribunal des
-conflits,
-d) tribunal
-administratif,
-e) tribunal de 1 re
-
-Divisionnaires(2)
-
-Recteur de l’université
-Brigadiers(2)
-
-instance et de
-police,
-f) juges
-d’instruction,
-g) tribunal de la
-jeunesse,(1)
-h) justice de paix
-et tribunal
-tutélaire,(4)
-i) substituts du
-procureur
-général,
-j) suppléants et
-assesseurs
-15.
-
-Magistrats de la
-Cour des
-comptes(8)
-
-16.
-
-Chef du protocole Gérants intérimaires d’un poste consulaire (8)
-
-17.
-
-Vice-président du
+10. Chancelier d’Etat
+11. Membres du bureau et députés au Grand
 Conseil
-administratif de la
-Ville de Genève.
-Conseillers
-administratifs de
-la Ville de
-Genève.
-Maires des
-communes
+12. Anciens conseillers d’Etat
+Anciens présidents du Grand Conseil
+Anciens procureurs généraux
+Anciens chanceliers d'Etat
+13. Juges :
+a) Cour de justice;
+b) Cour de cassation;
+c) Tribunal des conflits;
+d) Tribunal administratif;
+e) Tribunal de 1 re instance et
 
-Président du Consistoire. Président du Conseil
-exécutif de l’Eglise nationale protestante.
-Modérateur. Vicaire épiscopal.(1) Prélats.
+Brigadiers
 
-Président du
+de police;
+f) juges d’instruction;
+g) Tribunal de la jeunesse;
+h) Justice de paix
+et Tribunal tutélaire;
+i) substituts du procureur général;
+j) suppléants et assesseurs
+14. Magistrats de la Cour des comptes
+15. Vice-président du Conseil administratif de la
+Ville de Genève
+Conseillers administratifs de la Ville de
+Genève
+Président de l'Association des communes
+genevoises
+Maires des communes genevoises
+
+Gérants intérimaires d’un poste consulaire
+
+16. Président du Conseil municipal de la Ville de
+Genève
+
 Fonctionnaires consulaires
-Conseil municipal
-de la Ville de
+
+Recteur de l'Université
+Président du Consistoire
+Président du Conseil exécutif
+de l’Eglise nationale
+protestante
+Modérateur
+Vicaire épiscopal
+Prélats
+Président du synode
+catholique chrétien
+Grand Rabbin
+
+17. Conseillers administratifs et adjoints aux
+maires des communes genevoises
+18. Présidents des Conseils municipaux des
+communes genevoises
+19. Membres du bureau et conseillers municipaux
+de la Ville de Genève
+20. Conseillers municipaux des communes
+genevoises
+21. Secrétaires généraux
+Chef du protocole, respectivement chef du
+protocole adjoint et fonctionnaires de rang
+assimilé
+
+Membres du rectorat et
+doyens des facultés
+
+22. Directeurs des administrations fédérales à
 Genève
+Président des Services industriels de Genève
+Président des Transports publics genevois
 
-Membres du rectorat et doyens des facultés (8)
-
-18.
-
-Président du synode catholique chrétien. Grand
-Rabbin
-
-Colonels(8)
-
-19.
-
-Conseillers
-administratifs des
-communes et
-adjoints aux
-maires(8)
-
-20.
-
-Présidents des
-conseils
-municipaux des
-communes.
-Membres du
-bureau du
-Conseil municipal
-de la Ville de
-Genève
-
-21.
-
-Conseillers
-municipaux
-
-22.
-
-Directeurs des
-administrations
-fédérales à
-Genève.
-Président des
-Services
-industriels de
-Genève.
-Président des
-Transports
-publics
-genevois(8)
-
-23.
-
-Secrétaires
-généraux et
-fonctionnaires de
-rang assimilé
-
-Lieutenantscolonels (8)
-
-Professeurs à l’université (8)
-
-Majors(8)
+Officiers
+supérieurs
 
 N.B. Lorsqu’un conseiller fédéral, ou le président du Conseil national, ou le président du Conseil des Etats, ou le président du Tribunal fédéral, ou le président du Tribunal fédéral des
-assurances, ou le président du Tribunal militaire de cassation (2), est présent, on peut, à la rigueur, adopter l’ordre protocolaire fédéral. Mais, dans tous les cas, il faut lui donner la
+assurances, ou le président du Tribunal militaire de cassation, est présent, on peut, à la rigueur, adopter l’ordre protocolaire fédéral. Mais, dans tous les cas, il faut lui donner la
 préséance.
 
-Annexe II(8) Cortèges
+Annexe II(9)
 En principe, l’ordre du cortège, en ce qui concerne les autorités, est le suivant :
 Sautier avec la masse
 
 avec 2 huissiers
 
 Conseil d’Etat et chancelier
-Chef du protocole
+Chef du protocole, respectivement chef du protocole adjoint
 Bureau du Grand Conseil
+Députés au Grand Conseil
 
 avec huissier
 
-Députés au Grand Conseil
 Députés aux Chambres fédérales
 Pouvoir judiciaire
 
@@ -552,7 +464,7 @@ Autres autorités municipales
 Université
 Autorités ecclésiastiques
 Corps d’officiers
-Anciens membres des corps constitués.
+Anciens membres des corps constitués
 N.B. – Lorsque le corps consulaire est invité à une cérémonie précédée d’un cortège, un emplacement lui est réservé sur le lieu de la manifestation.
 
 RSG
@@ -591,6 +503,10 @@ R concernant le protocole
 14.10.2008
 26.11.2009
 
+30.11.2009
+
+08.12.2009
+
 Modifications :
 1. n. : 19/5;
 n.t. : 4/1, 8, 14/1, 14/2 phr. 1, 15/1, 16/1, 18/3, 18/9, 22/2-3, 32, annexe I : ch. 9e, ch. 9g, ch. 14g, ch. 16 4° appellation, ch. 21 3° appellation;
@@ -603,3 +519,4 @@ a. : 23
 7. n.t. : section 2 du chap. II, 3
 8. n. : (d. : annexe I (ch. 15-22) >> annexe I (ch. 16-23)) annexe I (ch. 15);
 n.t. : annexe II
+9. n.t. : annexe I, annexe II
