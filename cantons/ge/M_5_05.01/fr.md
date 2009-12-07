@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 05.01"
 title: "Règlement d’application de la loi sur la faune"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/178213/fr"
+version: "2009-12-08"
+source: "https://www.lexfind.ch/tolv/178214/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31683"
 format: "pdf"
 ---
@@ -156,9 +156,10 @@ Art. 24 Concours des agents de la direction générale (7)
 Pour la mise en place des mesures préventives visées à l’article 23, ainsi que pour la remise en état de cultures ayant fait l’objet de dommages importants causés par une espèce de
 gibier au sens de la loi fédérale sur la chasse et la protection des mammifères et oiseaux sauvages, du 20 juin 1986, par le castor et le lynx, le concours des agents de la direction
 générale(7) peut être sollicité.
-Art. 25(5) Subventions
-Les mesures préventives pour les dommages aux cultures, nécessaires et reconnues préalablement comme telles par la direction générale (7), mises en place par le propriétaire,
-l'usufruitier ou le locataire, font l'objet d'une subvention pour les frais d'acquisition de matériels et produits, compte tenu des moyens financiers du canton.
+Art. 25(8) Subventions
+Les mesures préventives pour les dommages aux cultures, nécessaires et reconnues préalablement comme telles par la direction générale, mises en place par le propriétaire,
+l'usufruitier ou le locataire, font l'objet d'une subvention pour les frais d'acquisition de matériels et produits, ainsi que pour les frais d'exploitation, compte tenu des moyens financiers du
+canton.
 Art. 26 Estimation des dégâts
 1 L’estimation est faite sur la base des normes utilisées dans l’agriculture, la viticulture, la sylviculture, l’arboriculture, l’horticulture et la floriculture. Elle tient compte de l’implantation
 des cultures, des mesures préventives qui auront été prises et des dommages précédemment subis.
@@ -340,6 +341,10 @@ R d’application de la loi sur la faune
 27.03.2008
 11.11.2008
 
+30.11.2009
+
+08.12.2009
+
 Modifications :
 1. n.t. : 2; a. : chap. VI, 29
 2. n.t. : 17/2
@@ -349,3 +354,4 @@ Modifications :
 6. n. : 30A
 7. n.t. : rectification selon 7C/1, B 2 05 (2, 3/2, 3/3, 6/1, 8/1, 8/2, 9/1, 9/3, 9/5, 13/1, 14/b, 14/c, 14/e, 17/3, 18/1, 19/1, 19/2, 19/4, 19/7, 20, 21/1, 22/1, 22/2, 22/3,
 24 (note), 24, 25, 28, 30, 30A, 31)
+8. n.t. : 25
