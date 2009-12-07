@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05.01"
 title: "Règlement d’application de la loi sur la nationalité genevoise"
 lang: "fr"
-version: "2009-02-12"
-source: "https://www.lexfind.ch/tolv/172797/fr"
+version: "2009-12-08"
+source: "https://www.lexfind.ch/tolv/172798/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31177"
 format: "pdf"
 ---
@@ -66,8 +66,7 @@ Art. 11 Introduction de la requête
 naturalisation suisse et genevoise, accompagnée des actes officiels suivants :(8)
 a) les documents établissant l’état civil du ou des candidats;
 b) une attestation de séjour établie depuis moins de 3 mois;
-c) un certificat de bonne vie et moeurs;
-d) une photographie.
+c) une photographie. (12)
 2 La procédure est engagée si :
 a) la durée du séjour répond aux normes fédérales et cantonales;
 b) tous les documents requis sont présentés;
@@ -237,9 +236,11 @@ Entrée en vigueur
 
 17.12.2007
 04.02.2009
+30.11.2009
 
 01.01.2008
 12.02.2009
+08.12.2009
 
 Modifications :
 1. n.t. : 33/c
@@ -256,3 +257,4 @@ n.t. : 1, 2, 3, 5 (note), 5/3, 12/1a, 12/1b, 33/d;
 a. : 7, 8, 9
 10. n.t. : 12
 11. a. : 21/3
+12. a. : 11/1c (d. : 11/1d >> 11/1c)
