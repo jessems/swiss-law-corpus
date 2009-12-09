@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "292.400"
 title: "Verordnung über den Notariatstarif"
 lang: "de"
-version: "2006-12-10"
-source: "https://www.lexfind.ch/tolv/15153/de"
+version: "2009-12-10"
+source: "https://www.lexfind.ch/tolv/15154/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3588"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ RRB vom 21. 9. 2004 (wirksam seit 1. 7. 2004, publiziert am 25. 9. 2004).
 2)
 
 1
-1. 1. 2007 75
+1. 1. 2010 83
 
 292.400
 
@@ -147,11 +147,12 @@ Wie Ziff. 3.
 
 6)
 
-§ 11: Titel sowie Ziff. 33 und 34 in der Fassung des RRB vom 21. 9. 2004 (wirksam seit 1. 7. 2004, publiziert am 25. 9. 2004); Ziff. 13, 17 und 28 lit. b und 31 geändert durch denselben RRB; Ziff. 2 in der Fassung des RRB vom 11. 7. 2006
-(wirksam seit 10. 12. 2006).
+§ 11: Titel sowie Ziff. 33 und 34 in der Fassung des RRB vom 21. 9. 2004 (wirksam seit 1. 7. 2004, publiziert am 25. 9. 2004); Ziff. 17 und 28 lit. b und 31 geändert durch denselben RRB; Ziff. 2 in der Fassung des RRB vom 11. 7. 2006
+(wirksam seit 10. 12. 2006); Ziff. 13, 14 und 15 aufgehoben durch RRB vom
+22. 12. 2009 (wirksam seit 10. 12. 2009).
 
 3
-1. 1. 2007 75
+1. 1. 2010 83
 
 292.400
 
@@ -166,14 +167,9 @@ für die übrigen inventarisierten Aktiven einschliesslich der Fahrnis
 vom Wert bis Fr. 200 000.– 0,3%, vom Mehrwert 0,2%.
 12. Erbgangsbeurkundung:
 Fr. 200.– bis Fr. 1000.–.
-13. Erbschaftsverwaltung:
-Vom Wert der Aktiven 0,2–0,3% für das Halbjahr. Ein angefangenes Halbjahr wird als voll gerechnet. Ist mit der Erbschaftsverwaltung eine Liegenschaftsverwaltung verbunden, so ist ausserdem
-eine spezielle Taxe von 5% der eingehenden Mietzinsen zu berechnen.
-14. Erbteilung (Bildung und Zuweisung von Losen gemäss ZGB
-Art. 611, einschliesslich Teilungsakte betreffend Liegenschaften):
-Vom Wert der betreffenden Aktiven 1–3%.
-15. Erbschaftsliquidation:
-Vom Wert der liquidierten Aktiven 1–3%.
+13.
+14.
+15.
 16. Teilungsakt betreffend Liegenschaften zuhanden des Grundbuches
 (soweit nicht in Ziff. 14 enthalten):
 Die Hälfte der Taxe gemäss Ziff. 17 hienach.
@@ -244,7 +240,7 @@ Bestellung, Änderung:
 Wie Ziff. 28 a) und b) hienach.
 
 5
-1. 1. 2007 75
+1. 1. 2010 83
 
 292.400
 
@@ -347,7 +343,7 @@ f) Andere Generalversammlungsprotokolle:
 Fr. 500.– bis Fr. 2000.–.
 
 7
-1. 1. 2007 75
+1. 1. 2010 83
 
 292.400
 
@@ -426,7 +422,7 @@ dgl.): gemäss Zeitaufwand und Bedeutung,
 mindestens Fr. 200.–;
 für Schiffs- und Luftfahrzeugverschreibungen gelten die Taxen gemäss Ziff. 17 und 28 als Richtgrössen.
 9
-1. 1. 2007 75
+1. 1. 2010 83
 
 292.400
 
