@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.23"
 title: "Règlement des études des personnes en formation au CIFOM-ET (admission, promotion, procédure de qualification)"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/63951/fr"
+version: "2009-12-10"
+source: "https://www.lexfind.ch/tolv/63952/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12224"
 format: "pdf"
 ---
@@ -18,7 +18,11 @@ Règlement
 des études des personnes en formation au CIFOM-ET
 (admission, promotion, procédure de qualification)
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
+Etat au
+10 décembre 2009
+
+Le Département de l'éducation, de la culture et des sports de la République et
+Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
 20021);
 vu la loi cantonale sur la formation professionnelle (LFP), du 22 février 20052);
@@ -412,13 +416,19 @@ fixées à l'article 28 du présent règlement. Elle ne peut, en revanche, se
 prévaloir d'aucune note finale acquise.
 Diplôme de l'école
 
-Art. 30 1L'ET peut délivrer un diplôme aux personnes en formation à plein
-temps ayant suivi l'enseignement avec assiduité et obtenu de très bons
-résultats au terme de leur formation.
+Art. 307) 1L'ET peut délivrer un diplôme aux personnes ayant suivi une
+formation à plein temps amenant au CFC. Le diplôme récompense l'élève
+ayant suivi l'enseignement avec assiduité et obtenu de très bons résultats au
+terme de sa formation. Pour l'obtention du diplôme d'école, l'élève doit
+satisfaire aux conditions cumulatives suivantes:
+a) ne pas avoir répété une année et obtenir son certificat fédéral de capacité;
+b) la moyenne des notes semestrielles des branches professionnelles à partir
+du premier semestre doit être de 5.0 au moins;
+c) la moyenne des notes semestrielles de pratique à partir du premier
+semestre doit être de 5.0 au moins.
 2
 
-Une directive de la direction générale du CIFOM fixe les conditions
-d'obtention du diplôme de l'ET.
+Abrogé
 
 TITRE VI
 Dispositions finales
@@ -436,7 +446,7 @@ des sports, Château, 2001 Neuchâtel.
 
 Le recours doit être adressé par écrit, dans les trente jours dès la réception de
 la décision, selon la loi sur la procédure et la juridiction administratives, du 27
-juin 19797).
+juin 19798).
 
 Abrogation
 
@@ -460,7 +470,9 @@ Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil systématique de la législation neuchâteloise.
 
 7)
+8)
 
 6
 
+Teneur selon A du 10 décembre 2009 (FO 2009 N°50)
 RSN 152.130
