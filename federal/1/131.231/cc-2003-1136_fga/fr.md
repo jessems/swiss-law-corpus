@@ -4,16 +4,17 @@ sr: "131.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/1136_fga"
 title: "Constitution du Canton de Vaud, du 14 avril 2003"
 lang: "fr"
-version: "2007-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1136_fga/20070618/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-1136_fga-20070618-fr-pdf-a.pdf"
+version: "2009-12-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1136_fga/20091210/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-1136_fga-20091210-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 131.231
-
 Constitution
 du canton de Vaud
-du 14 avril 2003 (Etat le 18 juin 2007)
+du 14 avril 2003 (Etat le 10
+
+décembre 2009)
 
 Pour favoriser l’épanouissement de chacun dans une société harmonieuse
 qui respecte la Création comme berceau des générations à venir,
@@ -44,6 +45,7 @@ directe ou indirecte, du pouvoir.
 
 Art. 2
 Armoiries
+
 1 Les armoiries du Canton consistent en un écusson blanc et vert avec
 
 la devise «Liberté et Patrie».
@@ -489,9 +491,6 @@ et enseignement
 
 Art. 36
 les écoles publiques, gratuit.
-2 Il a droit à une éducation et à un enseignement favorisant l’épanouis-
-
-sement de ses potentialités et son intégration sociale.
 
 7
 
@@ -499,6 +498,9 @@ Constitutions cantonales
 
 131.231
 
+2 Il a droit à une éducation et à un enseignement favorisant l’épanouis-
+
+sement de ses potentialités et son intégration sociale.
 3 La liberté de choix de l’enseignement est reconnue.
 
 Art. 37
@@ -701,6 +703,9 @@ rels.
 5 La loi définit les zones et régions protégées.
 
 Art. 52a1
+Protection de
+Lavaux
+
 1 La région de Lavaux, de la Lutrive à Corsier, est déclarée site proté-
 
 gé.
@@ -811,17 +816,18 @@ Art. 60
 Protection
 sociale
 
-L’Etat et les communes assurent à chaque personne habitant le Canton
-les conditions d’une vie digne:
-a.
-
 12
 
-par la prévention de l’exclusion professionnelle et sociale;
+L’Etat et les communes assurent à chaque personne habitant le Canton
+les conditions d’une vie digne:
 
 Vaud
 
 131.231
+a.
+
+par la prévention de l’exclusion professionnelle et sociale;
+
 b.
 
 par une aide sociale en principe non remboursable;
@@ -891,20 +897,56 @@ c.
 
 favorisent le maintien des patients à domicile;
 
-d.
-
-soutiennent les institutions publiques et privées actives dans la
-prévention et les soins.
-
 13
 
 Constitutions cantonales
 
 131.231
+d.
+
+soutiennent les institutions publiques et privées actives dans la
+prévention et les soins.
 
 3 L’Etat et les communes portent une attention particulière à toute per-
 
 sonne vulnérable, dépendante, handicapée ou en fin de vie.
+Art. 65a2
+Protection contre 1 Afin de protéger l’ensemble de la population, il est interdit de fumer
+la fumée passive
+
+dans les lieux publics intérieurs ou fermés.
+
+2 Sont notamment concernés:
+
+a.
+
+tous les bâtiments ou locaux publics dépendant de l’Etat et des
+communes ainsi que de toutes autres institutions de caractère
+public;
+
+b.
+
+tous les bâtiments ou locaux ouverts au public, notamment
+ceux affectés à des activités médicales, hospitalières, parahospitalières, culturelles, récréatives, sportives ainsi qu’à des
+activités de formation, de loisirs, de rencontres, d’exposition;
+
+c.
+
+tous les établissements au sens de la législation sur les auberges et débits de boissons sous réserve de l’aménagement de
+fumoirs fermés, sans service et disposant d’un système de ventilation adéquat;
+
+d.
+
+les transports publics et les autres transports professionnels de
+personnes;
+
+e.
+
+les autres lieux ouverts au public tels que définis par la loi.
+
+3 La loi fixe les sanctions en cas d’inobservation de l’interdiction de
+
+fumer et règle l’exécution du présent article.
 Art. 66
 Protection des
 consommateurs
@@ -919,6 +961,17 @@ Logement
 Art. 67
 la responsabilité individuelle et de l’initiative privée, veillent à ce que
 toute personne puisse disposer d’un logement approprié à des conditions supportables.
+
+2
+
+14
+
+Accepté en votation populaire du 30 nov. 2008. Garanti par l'Ass. féd. le 10 déc. 2009
+(FF 2009 8295 art. 1 ch. 3 5361
+
+Vaud
+
+131.231
 2 Ils encouragent la mise à disposition de logements à loyer modéré et
 
 la création d’un système d’aide personnalisée au logement.
@@ -959,11 +1012,6 @@ associative et reconnaissent son importance.
 peuvent accorder aux associations reconnues un soutien pour
 leurs activités d’intérêt général.
 
-14
-
-Vaud
-
-131.231
 3 Ils peuvent leur déléguer des tâches dans le cadre de contrats de
 
 partenariat.
@@ -975,6 +1023,13 @@ Art. 71
 1 L’Etat et les communes collaborent, avec les autres pouvoirs pu-
 
 blics, les organisations et les entreprises concernées, à l’aide humanitaire, à la coopération au développement et à la promotion d’un commerce équitable.
+
+15
+
+Constitutions cantonales
+
+131.231
+
 2 Ils s’engagent pour le respect des droits de la personne humaine et
 
 pour une politique de paix.
@@ -1007,13 +1062,6 @@ Corps électoral
 domiciliés dans le Canton qui sont âgés de dix-huit ans révolus et ne
 sont pas interdits pour cause de maladie mentale ou de faiblesse
 d’esprit.
-
-15
-
-Constitutions cantonales
-
-131.231
-
 2 La loi prévoit une procédure simple permettant à la personne inter-
 
 dite d’obtenir, en prouvant qu’elle est capable de discernement, son
@@ -1032,6 +1080,12 @@ droits politiques
 1 La loi règle l’exercice des droits politiques.
 
 Art. 76
+
+16
+
+Vaud
+
+131.231
 2 Elle prévoit que les votes blancs, qui font l’objet d’un décompte dis-
 
 tinct dans les élections et votations, sont pris en compte dans le calcul
@@ -1066,8 +1120,6 @@ A Initiative populaire
 Art. 78
 Objets
 
-16
-
 L’initiative populaire peut avoir pour objet:
 a.
 
@@ -1084,9 +1136,6 @@ révision ainsi que la dénonciation d’un traité international ou
 d’un concordat, lorsqu’il est sujet au référendum facultatif ou
 soumis au référendum obligatoire;
 
-Vaud
-
-131.231
 d.
 
 l’adoption, la modification ou l’abrogation d’un décret du
@@ -1104,6 +1153,12 @@ de la Constitution, sous la forme d’un projet rédigé de toutes pièces.
 2 Elle aboutit si elle a recueilli, dans un délai de quatre mois, 12 000
 
 signatures ou 18 000 si elle vise la révision totale de la Constitution.
+
+17
+
+Constitutions cantonales
+
+131.231
 Art. 80
 Validité de
 l’initiative
@@ -1162,11 +1217,7 @@ Constitution ou la complètent;
 c.
 
 les modifications du territoire cantonal;
-17
 
-Constitutions cantonales
-
-131.231
 d.
 
 tout préavis, loi ou disposition générale concernant l’utilisation, le transport et l’entreposage d’énergie ou de matière nucléaires.
@@ -1180,12 +1231,17 @@ Art. 84
 Référendum
 facultatif
 
+18
+
 1 Sont sujets au référendum facultatif:
 
 a.
 
 les lois et les décrets;
 
+Vaud
+
+131.231
 b.
 
 les traités internationaux et les concordats qui dérogent à la loi
@@ -1248,13 +1304,7 @@ concernent.
 3 Les partis veillent à la mise en œuvre du principe de la représenta-
 
 tion équilibrée entre femmes et hommes.
-18
-
-Vaud
-
-131.231
 Art. 87
-
 Information
 publique
 
@@ -1270,6 +1320,12 @@ droits politiques
 
 L’Etat et les communes encouragent et facilitent l’exercice des droits
 politiques.
+
+19
+
+Constitutions cantonales
+
+131.231
 
 Titre V
 Chapitre 1
@@ -1320,12 +1376,6 @@ par la loi.
 être membres du Grand Conseil.
 5 La loi peut prévoir d’autres incompatibilités.
 
-19
-
-Constitutions cantonales
-
-131.231
-
 Chapitre 2 Grand Conseil
 A Principe
 Art. 91
@@ -1337,8 +1387,14 @@ Art. 92
 Composition,
 législature
 
+20
+
 Le Grand Conseil est composé de cent cinquante députés, élus pour
 une durée de cinq ans.
+
+Vaud
+
+131.231
 Art. 93
 
 Mode d’élection,
@@ -1375,12 +1431,6 @@ Séances
 2 Il se réunit en séance extraordinaire à la demande d’un cinquième de
 
 ses membres ou du Conseil d’Etat.
-
-20
-
-Vaud
-
-131.231
 3 Il ne peut délibérer que si la majorité absolue de ses membres sont
 
 présents.
@@ -1404,14 +1454,17 @@ Grand Conseil
 
 Le Grand Conseil dispose de services qui lui sont propres. Il peut faire
 appel aux services de l’administration cantonale.
+21
 
+Constitutions cantonales
+
+131.231
+Art. 99
 Indépendance,
 publication des
 intérêts
 
 1 Les membres du Grand Conseil exercent librement leur mandat.
-
-Art. 99
 2 Ils rendent publics leurs liens avec des groupes d’intérêts.
 
 Art. 100
@@ -1436,12 +1489,6 @@ Rétribution
 des députés
 
 Les députés ont droit à une rétribution.
-
-21
-
-Constitutions cantonales
-
-131.231
 
 D Compétences
 Art. 103
@@ -1473,6 +1520,9 @@ Finances
 
 nancière à moyen terme et, simultanément, du rapport sur l’endettement. Dans le même temps, il adopte sur proposition du Conseil
 d’Etat:
+
+22
+
 a.
 
 les budgets de fonctionnement et d’investissement;
@@ -1481,6 +1531,9 @@ b.
 
 la quotité de l’impôt cantonal;
 
+Vaud
+
+131.231
 c.
 
 le montant limite des nouveaux emprunts.
@@ -1526,14 +1579,7 @@ la médiatrice ou le médiateur administratif.
 2 Il désigne les membres de la commission de présentation judiciaire
 
 prévue aux art. 131 et 166.
-
-22
-
-Vaud
-
-131.231
 Art. 107
-
 Haute
 surveillance
 
@@ -1552,13 +1598,25 @@ Participations
 1 Le Grand Conseil décide de la participation de l’Etat aux personnes
 
 morales.
-2 La loi prévoit des exceptions.2
+2 La loi prévoit des exceptions.3
 
 Art. 109
 Autres
 compétences
 
+3
+
 1 Le Grand Conseil accorde la grâce et l’amnistie.
+
+Accepté en votation populaire du 27 nov. 2005. Garanti par l'Ass. féd. le 18 juin 2007
+(FF 2007 4689 art. 1 ch. 5 581).
+
+23
+
+Constitutions cantonales
+
+131.231
+
 2 Il exerce les droits d’initiative et de référendum que le droit fédéral
 
 accorde aux cantons.
@@ -1592,18 +1650,6 @@ dispositions sur l’initiative populaire.
 2 Les actes destinés à être adoptés par le Grand Conseil peuvent être
 
 élaborés soit par le Conseil d’Etat, soit par le Grand Conseil lui-même.
-
-2
-
-Accepté en votation populaire du 27 nov. 2005. Garanti par l'Ass. féd. le 18 juin 2007
-(FF 2007 4689 art. 1 ch. 5 581).
-
-23
-
-Constitutions cantonales
-
-131.231
-
 3 Les membres du Grand Conseil et ceux du Conseil d’Etat peuvent
 
 faire des propositions relatives à un objet en délibération.
@@ -1631,6 +1677,11 @@ Mode d’élection
 1 Les membres du Conseil d’Etat sont élus par le corps électoral en
 
 même temps que les membres du Grand Conseil.
+24
+
+Vaud
+
+131.231
 2 L’élection se déroule selon le système majoritaire à deux tours.
 
 Art. 115
@@ -1656,17 +1707,10 @@ l’administration
 2 Il s’organise librement dans le cadre de la loi.
 
 Art. 117
-
-24
-
 2 La présidente ou le président du Conseil d’Etat dispose de l’adminis-
 
 tration générale, coordonne l’activité des départements et veille à leur
 bon fonctionnement.
-
-Vaud
-
-131.231
 Art. 118
 
 Conférence des
@@ -1693,6 +1737,12 @@ ture; il présente les modifications au Grand Conseil, qui en prend acte.
 4 Au début de chaque année, le Conseil d’Etat rapporte au Grand
 
 Conseil sur l’état de réalisation du programme de législature.
+
+25
+
+Constitutions cantonales
+
+131.231
 Art. 120
 Compétences
 en matière
@@ -1718,12 +1768,6 @@ Grand Conseil le prévoient.
 3 Il peut conclure des contrats administratifs avec la Confédération ou
 
 avec les autres cantons.
-
-25
-
-Constitutions cantonales
-
-131.231
 Art. 122
 Finances
 
@@ -1763,7 +1807,13 @@ Art. 126
 Indépendance
 et impartialité
 
+26
+
 1 L’indépendance des tribunaux est garantie.
+
+Vaud
+
+131.231
 2 Les juges exercent les fonctions judiciaires d’une manière indépen-
 
 dante et impartiale.
@@ -1785,23 +1835,16 @@ tribunaux.
 2 Il ne peut être instauré de tribunaux d’exception, sous quelque dé-
 
 nomination que ce soit.
-
-26
-
-Vaud
-
-131.231
 Art. 128
-
 Célérité et qualité de la justice
 
 Le Grand Conseil accorde aux autorités judiciaires des moyens suffisants pour garantir la célérité et la qualité de la justice.
-Art. 129
 
 Double instance
 
 1 Toute décision judiciaire en matière civile ou pénale peut être portée
 
+Art. 129
 devant une seconde instance au niveau cantonal.
 2 La loi veille à ce qu’il n’y ait pas plus de deux instances judiciaires
 
@@ -1822,32 +1865,13 @@ des juges
 
 le Grand Conseil pour une durée de cinq ans à compter du 1er janvier
 de l’année qui suit le renouvellement du Grand Conseil, sur préavis
-d’une commission de présentation.3
+d’une commission de présentation.4
 2 Cette commission est désignée par le Grand Conseil. Elle est compo-
 
 sée de députés et d’experts indépendants.
-3 Le choix des candidats au Tribunal cantonal se fonde essentiellement
 
-sur leur formation juridique et leur expérience. Le Grand Conseil
-veille en outre à une représentation équitable des différentes sensibilités politiques.
-4 La loi régit la désignation des juges assesseurs de la Cour de droit
-
-administratif et public du Tribunal cantonal.4
-Art. 132
-Organisation
-et autonomie
-
-3
 4
 
-1 Le
-
-Tribunal cantonal est autonome en matière d’organisation,
-d’administration et de finances dans le cadre du budget adopté par le
-Grand Conseil.
-
-Accepté en votation populaire du 27 nov. 2005. Garanti par l'Ass. féd. le 18 juin 2007
-(FF 2007 4689 art. 1 ch. 5 581).
 Accepté en votation populaire du 27 nov. 2005. Garanti par l'Ass. féd. le 18 juin 2007
 (FF 2007 4689 art. 1 ch. 5 581).
 
@@ -1856,6 +1880,23 @@ Accepté en votation populaire du 27 nov. 2005. Garanti par l'Ass. féd. le 18 j
 Constitutions cantonales
 
 131.231
+
+3 Le choix des candidats au Tribunal cantonal se fonde essentiellement
+
+sur leur formation juridique et leur expérience. Le Grand Conseil
+veille en outre à une représentation équitable des différentes sensibilités politiques.
+4 La loi régit la désignation des juges assesseurs de la Cour de droit
+
+administratif et public et de la Cour des assurances sociales du Tribunal cantonal. 5
+Art. 132
+Organisation
+et autonomie
+
+1 Le
+
+Tribunal cantonal est autonome en matière d’organisation,
+d’administration et de finances dans le cadre du budget adopté par le
+Grand Conseil.
 
 2 Chaque année, il soumet son budget, sa gestion et ses comptes au
 
@@ -1895,8 +1936,19 @@ Art. 135
 Haute
 surveillance
 
+5
+
+28
+
 Sauf l’indépendance des jugements, le Tribunal cantonal est placé
 sous la haute surveillance du Grand Conseil.
+
+Accepté en votation populaire du 30 nov. 2008. Garanti par l'Ass. féd. le 10 déc. 2009
+(FF 2009 8295 art. 1 ch. 3 5361
+
+Vaud
+
+131.231
 
 C Cour constitutionnelle
 Art. 136
@@ -1918,12 +1970,6 @@ c.
 tranche les conflits de compétence entre autorités.
 
 3 Ses décisions sont publiées.
-
-28
-
-Vaud
-
-131.231
 
 Titre VI
 Communes et districts
@@ -1967,6 +2013,11 @@ c.
 la fixation, le prélèvement et l’affectation des taxes et impôts
 communaux;
 
+29
+
+Constitutions cantonales
+
+131.231
 d.
 
 l’aménagement local du territoire;
@@ -1989,13 +2040,6 @@ que leurs activités soient conformes à la loi.
 B Organisation politique
 a. Généralités
 Art. 141
-
-29
-
-131.231
-
-Constitutions cantonales
-
 Autorités
 
 1 Chaque commune est dotée d’une autorité délibérante, le conseil
@@ -2039,6 +2083,11 @@ l’autorité exécutive d’une commune.
 2 Les employés supérieurs de l’administration communale ne peuvent
 
 pas siéger au conseil communal.
+30
+
+Vaud
+
+131.231
 3 Un règlement communal peut limiter le cumul d’un mandat exécutif
 
 communal avec des mandats cantonaux ou fédéraux.
@@ -2057,24 +2106,18 @@ pour une durée de cinq ans.
 prévu à l’art. 93 al. 4 s’applique.
 3 Le règlement communal peut prévoir le scrutin majoritaire.
 
-30
-
-Vaud
-
-131.231
 Art. 145
-
 Composition du
 conseil général
 
 Tous les membres du corps électoral peuvent faire partie du conseil
 général, sauf les membres de la municipalité.
-Art. 146
 
 Compétences
 
 1 Le conseil communal ou le conseil général:
 
+Art. 146
 a.
 
 édicte les règlements;
@@ -2115,6 +2158,12 @@ nes à conseil communal, d’un droit de référendum.
 2 La loi définit l’exercice de ces droits et les objets exclus du droit de
 
 référendum ou d’initiative.
+
+31
+
+Constitutions cantonales
+
+131.231
 c. Municipalité
 Art. 148
 Composition
@@ -2123,13 +2172,13 @@ législature
 
 La municipalité est composée de trois membres au moins, dont la syndique ou le syndic, qui la préside. Ils sont élus pour une durée de cinq
 ans.
+Art. 149
 
 Election
 et révocation
 
 1 Les membres de la municipalité sont élus directement par le corps
 
-Art. 149
 électoral selon le système majoritaire à deux tours.
 2 La syndique ou le syndic, choisi parmi les membres de la municipa-
 
@@ -2138,11 +2187,6 @@ un mois après l’élection de la municipalité. Son élection peut être tacit
 3 La loi prévoit les cas et la procédure de révocation des membres de
 
 la municipalité.
-31
-
-Constitutions cantonales
-
-131.231
 Art. 150
 Organisation
 
@@ -2169,7 +2213,14 @@ cières.
 
 électoral de chacune des communes concernées. Les scrutins ont lieu
 simultanément.
+
+32
+
+Vaud
+
+131.231
 Art. 152
+
 Droit d’initiative
 et procédure
 
@@ -2182,21 +2233,15 @@ agglomération
 
 Une fédération de communes ou une agglomération peut proposer une
 fusion des communes membres.
-
 Art. 154
+
 Fusion proposée
 par l’Etat
-
-32
 
 Si le besoin l’exige et aux conditions prévues par la loi, l’Etat peut
 soumettre le principe d’une fusion de deux ou plusieurs communes ou
 d’une modification de leur territoire au corps électoral de chacune des
 communes visées.
-
-Vaud
-
-131.231
 
 Chapitre 2
 Collaborations intercommunales, fédérations
@@ -2227,6 +2272,12 @@ posée de communes qui sont en principe contiguës. Elle a la personnalité juri
 2 La fédération est dotée d’une autorité délibérante et d’une autorité
 
 exécutive. L’autorité délibérante est élue par les législatifs des communes membres, l’autorité exécutive par l’autorité délibérante.
+
+33
+
+Constitutions cantonales
+
+131.231
 3 La
 
 fédération gère seule les tâches que les communes membres
@@ -2246,12 +2297,6 @@ la personnalité juridique.
 
 que de l’agglomération par analogie avec les règles applicables aux
 fédérations.
-
-33
-
-Constitutions cantonales
-
-131.231
 
 Chapitre 3
 
@@ -2286,6 +2331,12 @@ territoriales
 son rattachement à un autre district si elle en est limitrophe.
 2 La loi prévoit la procédure de rattachement.
 
+34
+
+Vaud
+
+131.231
+
 Titre VII
 Chapitre 1
 
@@ -2302,8 +2353,7 @@ Participations
 
 1 Pour atteindre leurs buts, l’Etat et les communes peuvent participer à
 
-des personnes morales ou en créer. La loi fixe les modalités de
-contrôle de ces personnes morales.
+des personnes morales ou en créer. La loi fixe les modalités de contrôle de ces personnes morales.
 2 Les établissements d’assurance créés par l’Etat sont gérés de manière
 
 autonome; leurs capitaux demeurent la propriété des assurés.
@@ -2317,14 +2367,8 @@ tend à atténuer les effets des cycles économiques.
 2 Avant de présenter tout projet de loi ou de décret entraînant des
 
 charges nouvelles, le Conseil d’Etat s’assure de leur financement et
-34
-
-Vaud
-
-131.231
 propose, le cas échéant, les mesures fiscales ou compensatoires nécessaires.
 Art. 164
-
 Procédure
 budgétaire
 
@@ -2351,6 +2395,12 @@ soumises au vote du corps électoral. Pour chacune de ces mesures, le
 vote oppose la modification législative proposée à une augmentation
 du coefficient de l’impôt cantonal direct d’effet équivalent.
 
+35
+
+Constitutions cantonales
+
+131.231
+
 Chapitre 2
 
 Cour des comptes
@@ -2371,12 +2421,6 @@ Grand Conseil peut lui confier des mandats.
 4 Elle publie les résultats de ses travaux, dans la mesure où aucun inté-
 
 rêt prépondérant, public ou privé, ne s’y oppose.
-
-35
-
-Constitutions cantonales
-
-131.231
 
 Chapitre 3
 
@@ -2417,6 +2461,12 @@ ne doit pas présenter des écarts excessifs entre les communes.
 
 consécutives aux différences de capacité contributive entre les communes.
 
+36
+
+Vaud
+
+131.231
+
 Titre VIII
 
 Eglises et communautés religieuses
@@ -2442,13 +2492,7 @@ qu’elles sont établies dans le Canton, sont reconnues comme institutions de d
 leur mission au service de tous dans le Canton.
 3 La loi fixe les prestations de l’Etat et des communes.
 
-36
-
-Vaud
-
-131.231
 Art. 171
-
 Communautés
 religieuses
 d’intérêt public
@@ -2458,13 +2502,13 @@ reconnue comme institution d’intérêt public. A leur demande, l’Etat
 peut reconnaître le même statut à d’autres communautés religieuses; il
 tient compte de la durée de leur établissement et de leur rôle dans le
 Canton.
-Art. 172
 
 Organisation
 et autonomie
 
 1 Chaque Eglise ou communauté reconnue fait l’objet d’une loi qui lui
 
+Art. 172
 est propre.
 2 Les Eglises et communautés reconnues jouissent de l’indépendance
 
@@ -2484,6 +2528,13 @@ Révision totale
 1 La révision totale peut être demandée par le Grand Conseil ou par
 
 voie d’initiative populaire.
+
+37
+
+Constitutions cantonales
+
+131.231
+
 2 La demande est soumise au corps électoral qui décide si la révision
 
 totale doit avoir lieu et, à titre subsidiaire, si elle est confiée au Grand
@@ -2511,12 +2562,6 @@ mandée par voie d’initiative populaire.
 2 Elle peut porter sur la révision d’une disposition constitutionnelle ou
 
 de plusieurs si elles sont intrinsèquement liées.
-
-37
-
-Constitutions cantonales
-
-131.231
 
 Titre X
 
@@ -2555,7 +2600,13 @@ en vigueur de la Constitution.
 2 A cette fin, le Conseil d’Etat soumet au Grand Conseil un pro-
 
 gramme législatif avant le 14 avril 2003.
+38
+
+Vaud
+
+131.231
 Art. 178
+
 Renouvellement
 des autorités
 cantonales et
@@ -2582,16 +2633,11 @@ de la législature qui suit l’entrée en vigueur de la présente Constitution.
 
 l’entrée en vigueur du nouveau découpage territorial du
 Canton (art. 179 ch. 5), les arrondissements électoraux sont ceux désignés par les art. 45 et 45a de la loi du 16 mai 1989 sur l’exercice des
-
-38
-
-Vaud
-
-131.231
 droits politiques, dans sa teneur du 8 juin 1997. Chaque district dispose de deux sièges au moins.
+
 4 Le mandat des juges et des juges suppléants du Tribunal cantonal et
 
-du Tribunal administratif est prolongé jusqu’au 31 décembre 2007.5
+du Tribunal administratif est prolongé jusqu’au 31 décembre 2007.6
 Art. 179
 1. ad art. 52 al. 5
 Dispositions
@@ -2609,20 +2655,8 @@ trois ans après l’entrée en vigueur de la présente Constitution.
 La législation d’application du titre VI Communes et districts devra
 être adoptée dans les deux ans dès l’entrée en vigueur de la présente
 Constitution.
-4. ad art. 151 al. 2
-Une prime sera octroyée aux communes qui fusionneront dans les dix
-ans à partir de la promulgation de la loi.
-5. ad art. 158
-Dans les dix ans dès l’entrée en vigueur de la présente Constitution, le
-Conseil d’Etat proposera un nouveau découpage administratif du
-Canton en vue de la réduction du nombre de districts, en tenant
-compte des besoins de la population et des facilités de communication.
-Le nombre de districts sera de huit à douze.
-6. ad art. 165
-Aussi longtemps que la nouvelle loi sur les finances n’est pas en vigueur les al. 2 à 4 de l’art. 48 de la Constitution du 1er mars 1885
-s’appliquent.
 
-5
+6
 
 Accepté en votation populaire du 27 nov. 2005. Garanti par l'Ass. féd. le 18 juin 2007
 (FF 2007 4689 art. 1 ch. 5 581).
@@ -2632,8 +2666,23 @@ Accepté en votation populaire du 27 nov. 2005. Garanti par l'Ass. féd. le 18 j
 Constitutions cantonales
 
 131.231
-7. ad art. 166
+3bis7
 
+La législation d’application requise par l’art. 129 Cst-VD doit être
+édictée au plus tard à l’échéance du délai prévu par l’art. 130 de la loi
+du 17 juin 2005 sur le Tribunal fédéral pour l’adaptation des dispositions cantonales en matière civile et pénale.
+4. ad art. 151 al. 2
+Une prime sera octroyée aux communes qui fusionneront dans les dix
+ans à partir de la promulgation de la loi.
+5. ad art. 158
+Dans les dix ans dès l’entrée en vigueur de la présente Constitution, le
+Conseil d’Etat proposera un nouveau découpage administratif du
+Canton en vue de la réduction du nombre de districts, en tenant compte des besoins de la population et des facilités de communication. Le
+nombre de districts sera de huit à douze.
+6. ad art. 165
+Aussi longtemps que la nouvelle loi sur les finances n’est pas en vigueur les al. 2 à 4 de l’art. 48 de la Constitution du 1er mars 1885
+s’appliquent.
+7. ad art. 166
 Parallèlement à la création de la Cour des comptes, le mandat et les
 compétences du Contrôle cantonal des finances (CCF) doivent être
 adaptés.
@@ -2643,11 +2692,23 @@ matière de culte de l’Eglise évangélique réformée et de l’Eglise cathol
 Villars-le-Terroir et Malapalud, de même que les droits et coutumes
 établis en faveur des catholiques dans les communes précitées, continuent d’être garantis, conformément à ce que prévoyait les art. 13 al. 5
 et 14 de la Constitution du 1er mars 1885, tant qu’ils ne sont pas modifiés par la loi.
+
+7
+
+40
+
+Accepté en votation populaire du 21 oct. 2007. Garanti par l'Ass. féd. le 10 déc. 2009
+(FF 2009 8295 art. 1 ch. 3 5361
+
+Vaud
+
+131.231
 9. ad art. 81 Constitution du 1er mars 1885
 Les droits coutumiers des bourgeoisies, fondées sur l’art. 81 de la
 Constitution du 1er mars 1885, sont réservés, sous l’arbitrage du
 Conseil d’Etat. Les personnes concernées par l’abrogation de cet article sont informées par publication officielle.
 Art. 180
+
 Initiatives
 et référendums
 
@@ -2660,11 +2721,11 @@ du 1er mars 1885 et qui aura été annoncée avant l’entrée en vigueur de
 la présente Constitution sera transformée par le Grand Conseil en
 projet de révision de cette dernière.
 
-40
-
-Vaud
+41
 
 131.231
+
+Constitutions cantonales
 
 Index des matières
 Les chiffres renvoient aux articles et divisions d’articles de la Constitution
@@ -2693,6 +2754,8 @@ Assemblée constituante 173
 Assistance publique
 – minimum vital 33
 – aide sociale 60 let. b
+Autorités
+cf. Pouvoirs
 Bourgeoisie
 – droits coutumiers 1799
 Budget
@@ -2701,8 +2764,8 @@ Budget
 – dépenses cf. dépenses
 – budget communal 1461b
 Canton
-– Principe 1
-– division en districts, communes 14,
+– principe 1
+– division en districts, communes 15,
 159
 – citoyen cf. citoyen
 – Tribunal cantonal cf. tribunaux
@@ -2715,9 +2778,11 @@ Citoyens
 – condition pour le droit de suffrage
 74
 – droit à l’accès à la justice 27
+
+42
+
 – droit de suffrage 75
 – naturalisation 69
-
 Communes
 – généralités 137 à 140
 – conseil communal ou conseil général
@@ -2729,7 +2794,7 @@ Communes
 – collaboration intercommunale
 – fédération 156
 – agglomération 157
-– Districts 158, 1795
+– districts 158, 1795
 – églises de droit public 1703
 Comptes, rapports
 – du Conseil d’Etat
@@ -2739,7 +2804,7 @@ Comptes, rapports
 – comptes et bilan, présentation au
 Grand Conseil 122
 – sur l’administration de la justice 107
-– du tribunal cantonal et du tribunal
+– du Tribunal cantonal et du Tribunal
 administratif
 – au Conseil d’Etat, au Grand Conseil
 132
@@ -2759,16 +2824,14 @@ Conseil d’Etat
 – incompatibilités 90
 – séance extraordinaire du grand conseil
 952
-– Budget 122
+– budget 122
 – présentation du programme de législature 119
 – droit d’initiative 111
 – projets de lois, décrets 1112
 Conseil des Etats
 – élection des membres 771c
 
-41
-
-131.231
+Vaud
 
 Constitution
 – cantonale
@@ -2776,6 +2839,8 @@ Constitution
 – fédérale
 – droit de référendum 109
 – droit d’initiative 109
+Cour des assurances sociales
+– élection des juges assesseurs 1314
 Cour des comptes
 – élection des membres 1061c, 1097
 – fonction 1662
@@ -2810,6 +2875,8 @@ Droits
 – fondamentaux
 – égalité devant la loi 10
 – liberté individuelle 16, 17
+– liberté de conscience, de croyance
+16
 – liberté de l’art 18
 – liberté de la science 19
 – liberté des médias 20
@@ -2818,19 +2885,20 @@ Droits
 – liberté syndicale 23
 – liberté d’établissement 24
 – liberté économique 26
-– liberté de conscience, de croyance
-16
-– garantie de la propriété 25
+– liberté politique 32
 – inviolabilité du domicile 15
+– garantie de la propriété 25
 – séparation des pouvoirs 89
+
+131.231
 – droit à l’accès à la justice 27
 – droit de pétition 31
+– droit à un logement d’urgence 33
+– droit aux soins médicaux et de
+mourir dans la dignité 34
+– droit à la sécurité matérielle avant et
+après l’accouchement 35
 – principe de la légalité 30, 381
-
-42
-
-Constitutions cantonales
-
 Ecoles
 – publiques 46, 51
 – établissements privés 50, 51
@@ -2843,10 +2911,10 @@ Elections, nominations
 – par le peuple
 – Grand Conseil 77
 – Conseil d’Etat 77
-– conseil des Etats 77
-– conseil général 144
-– conseil communal 144
-– municipaux 1491
+– Conseil des Etats 77
+– Conseil général 144
+– Conseil communal 144
+– municipalité 149
 – assemblée constituante 1733
 – par le Grand Conseil
 – président du Grand Conseil 94
@@ -2862,12 +2930,14 @@ Eligibilité
 – généralités 75
 – Grand Conseil 93
 – réélection impossible
-– grand conseil 94
+– présidente ou président du Grand
+Conseil 94
 Emprunts
 – autorisation du Grand Conseil 1051c
 – communes 1461b
 Energie nucléaire 564, 831d
 Enseignement
+– droit à un - de base 36
 – public 45
 – formation des adultes 49
 Etablissement
@@ -2877,23 +2947,25 @@ Etat
 – généralités
 – souveraineté 1
 – écoles publiques 46
+
+43
+
+131.231
+
 – églises 170
 – communes 39 à 41
-– autorités de l’Etat cf. pouvoirs
+– autorités cf. pouvoirs
 – territoire 55
 – division 1
 – circonscription pour l’élection du
 Grand Conseil 93
 – établissement 74
 – modification 831c
-– comptes de l’Etat
+– comptes
 – approbation 105
-
-Vaud
-
 – présentation 122
 – cour des comptes 166
-– impôts de l’Etat
+– impôts et taxes
 – principe 167
 – moyens pour objectifs 119
 Etrangers
@@ -2904,55 +2976,55 @@ Exécution
 – des lois et décrets par le Conseil d’Etat
 120
 – compétences du syndic 150
+Finances 161 à 165
 Fonction publique
 – éligibilité 75
 – durée
 – Grand Conseil 92
 – Conseil d’Etat 113
-– Tribunal cantonal et tribunal administratif 131
+– Tribunal cantonal et Tribunal
+administratif 131
 – conseil général, conseil communal
 144
 – municipalité, syndic 148
 – incompatibilités 90
-– districts 1
+Formation professionnelle initiale 37
+Fumée passive 65a
 Grand Conseil
 – généralités 91 à 111
 – éligibilité 75
 – incompatibilités 90
 – présence des membres du Conseil
 d’Etat aux séances 95
-– surveillance du tribunal cantonal 107
-– nomination du tribunal cantonal 131
+– surveillance du Tribunal cantonal 107
+– nomination du Tribunal cantonal 131
 – compétence lors d’une revision de la
 constitution 173, 174
 Immunité
 – membres du Grand Conseil 100
 Impôts
-– principes généraux 161 à 165
+– principe 167, 168
 – contributions 167
 – communes 168
 Incompatibilités
 – généralités 90
+
+44
+
+Constitutions cantonales
+
 – communes 143
 Indemnités
 – membres du Grand Conseil 102
 – pour expropriation 25
 Initiative
-– populaire
-– révision de la constitution
-– totale 173
-– partielle 174
-– législative 78
-– du Grand Conseil
+– populaire 78 à 82
+– du Grand Conseil 101, 109, 111
 – revision de la constitution
 – totale 173
-
-131.231
 – partielle 174
-– législative 111
-– cantonale 109
 Juge
-– généralités cf. tribunaux
+– généralités cf. Tribunaux
 – indépendance des juges 126
 – droit au juge naturel 28
 Lavaux 52a, 1791
@@ -2979,7 +3051,7 @@ Naturalisation
 – compétence de l’Etat et des communes
 69
 – non soumise au référendum 842e
-Paroisses cf. communes
+Paroisses cf. Communes
 Pénal
 – peine de mort 121
 – amnistie, grâce 1091
@@ -2993,6 +3065,9 @@ Peuple
 – droits politiques 74 à 76
 – acceptation par le peuple
 – généralités 78, 83, 84
+
+Vaud
+
 – revision de la constitution 173, 174
 Pouvoirs, autorités
 – souveraineté 12
@@ -3001,11 +3076,6 @@ Pouvoirs, autorités
 – Grand Conseil 91 à 111
 – Conseil d’Etat 112 à 125
 – autorités judiciaires 126 à 136
-
-43
-
-131.231
-
 – autorités communales 137 à 150
 – conflits de compétence 1362c
 – surveillance cf. surveillance
@@ -3024,9 +3094,7 @@ Référendum
 – acceptation par le peuple
 – facultatif 84 1
 – obligatoire 83
-– demande de référendum
-– contre des lois fédérales etc. 79,
-1092
+– du Grand Conseil 109
 – référendum communal 147
 – référendum financier 832
 Religion
@@ -3048,29 +3116,27 @@ Revision
 Ressources naturelles
 – énergie 56
 – énergie nucléaire 564, 831d
+
+131.231
+
 Séances
-– du grand conseil 95
+– du Grand Conseil 95
 – conditions de validité 953
 Sécurité et ordre public
 – en général 6
-– conseil d’Etat 124, 125
+– Conseil d’Etat 124, 125
 Séparation des pouvoirs
 – principe 89
 Site protégé 52a, 1791
 Surveillance
 – par le Grand Conseil
 – administration de l’Etat 1053, 107
-
-44
-
-Constitutions cantonales
-
 – corps de l’ordre judiciaire 107
 – par le Conseil d’Etat
 – direction de l’administration 123
 – par l’Etat
 – communes 140
-– pour les conseils généraux et communaux
+– par les conseils généraux et communaux
 – municipalités 146
 Syndics
 – généralités 148
@@ -3092,6 +3158,14 @@ Tribunaux
 – séparation des pouvoirs cf. séparation
 – incompatibilités 90
 Venoge 1791
-Vote droit de
+Vote, droit de
 – principe 32
 – contenu 75, 1422
+
+45
+
+131.231
+
+46
+
+Constitutions cantonales
