@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Pacte international du 16 décembre 1966 relatif aux droits civils et politiques"
 lang: "fr"
-version: "2008-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20080215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20080215-fr-pdf-a.pdf"
+version: "2009-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20091211/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20091211-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvé par l’Assemblée fédérale le 13 décembre 19911
 Instrument d’adhésion déposé par la Suisse le 18 juin 1992
 Entré en vigueur pour la Suisse le 18 septembre 1992
 
-(Etat le 15 février 2008)
+(Etat le 11
+
+décembre 2009)
 
 Les Etats parties au présent Pacte,
 considérant que, conformément aux principes énoncés dans la Charte des Nations
@@ -622,10 +624,8 @@ Si un Etat partie au présent Pacte estime qu’un autre Etat également partie 
 ce pacte n’en applique pas les dispositions, il peut appeler, par communication écrite, l’attention de cet Etat sur la question. Dans un délai de trois mois
 à compter de la réception de la communication, l’Etat destinataire fera tenir à
 l’Etat qui a adressé la communication des explications ou toutes autres
-déclarations écrites élucidant la question, qui devront comprendre, dans
-toute la mesure possible et utile, des indications sur ses règles de procédure
-et sur les moyens de recours soit déjà utilisés, soit en instance, soit encore
-ouverts.
+déclarations écrites élucidant la question, qui devront comprendre, dans toute la mesure possible et utile, des indications sur ses règles de procédure et
+sur les moyens de recours soit déjà utilisés, soit en instance, soit encore ouverts.
 
 b)
 
@@ -881,7 +881,7 @@ certifiée conforme du présent Pacte à tous les Etats visés à l’art. 48.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 15 février 20085
+Champ d’application le 11 décembre 20095
 Etats parties
 
 Ratification
@@ -901,6 +901,7 @@ Arménie
 Australie* **
 Autriche* **
 Azerbaïdjan
+Bahamas*
 Bahreïn
 Bangladesh*
 Barbade*
@@ -927,7 +928,6 @@ Chypre**
 Colombie
 Congo (Brazzaville)*
 Congo (Kinshasa)
-Corée (Nord)
 
 24 janvier
 10 décembre
@@ -941,6 +941,7 @@ Corée (Nord)
 13 août
 10 septembre
 13 août
+23 décembre
 20 septembre
 6 septembre
 5 janvier
@@ -973,6 +974,7 @@ Corée (Nord)
 1980
 1978
 1992 A
+2008
 2006 A
 2000 A
 1973 A
@@ -1005,6 +1007,7 @@ Corée (Nord)
 13 novembre
 10 décembre
 13 novembre
+23 mars
 20 décembre
 6 décembre
 23 mars
@@ -1037,6 +1040,7 @@ Corée (Nord)
 1980
 1978
 1992
+2009
 2006
 2000
 1976
@@ -1063,7 +1067,6 @@ Corée (Nord)
 29 octobre
 5 octobre
 1er novembre
-14 septembre
 
 1997
 1999
@@ -1071,7 +1074,6 @@ Corée (Nord)
 1969
 1983 A
 1976 A
-1981 A
 
 1er juillet
 20 décembre
@@ -1079,7 +1081,6 @@ Corée (Nord)
 23 mars
 5 janvier
 1er février
-14 décembre
 
 1997
 1999
@@ -1087,7 +1088,6 @@ Corée (Nord)
 1976
 1984
 1977
-1981
 
 5
 
@@ -1109,6 +1109,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Corée (Nord)
 Corée (Sud)*
 Costa Rica
 Côte d’Ivoire
@@ -1125,7 +1126,7 @@ Estonie**
 Etats-Unis*
 Ethiopie
 Finlande* **
-France***
+France* **
 Gabon
 Gambie*
 Géorgie
@@ -1152,8 +1153,8 @@ Japon*
 Jordanie
 Kazakhstan
 Kenya
-Kirghizistan
 
+14 septembre
 10 avril
 29 novembre
 26 mars
@@ -1197,10 +1198,10 @@ Kirghizistan
 28 mai
 24 janvier
 1er mai
-7 octobre
 
 Entrée en vigueur
 
+1981 A
 1990 A
 1968
 1992 A
@@ -1244,8 +1245,8 @@ Entrée en vigueur
 1975
 2006
 1972 A
-1994 A
 
+14 décembre
 10 juillet
 23 mars
 26 juin
@@ -1289,8 +1290,8 @@ Entrée en vigueur
 23 mars
 24 avril
 23 mars
-7 janvier
 
+1981
 1990
 1976
 1992
@@ -1334,7 +1335,6 @@ Entrée en vigueur
 1976
 2006
 1976
-1995
 21
 
 0.103.2
@@ -1348,7 +1348,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Kirghizistan
 Koweït*
+Laos*
 Lesotho
 Lettonie**
 Liban
@@ -1382,18 +1384,18 @@ Nouvelle-Zélande*
 Ouganda
 Ouzbékistan
 Panama
+Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas* **
-Antilles néerlandaises* **
+Antilles néerlandaises
 Aruba
 Pérou*
 Philippines*
 Pologne* **
-Portugal* **
-République centrafricaine
-République dominicaine
 
+7 octobre
 21 mai
+25 septembre
 9 septembre
 14 avril
 3 novembre
@@ -1427,6 +1429,7 @@ République dominicaine
 21 juin
 28 septembre
 8 mars
+21 juillet
 10 juin
 11 décembre
 11 décembre
@@ -1434,15 +1437,14 @@ République dominicaine
 28 avril
 23 octobre
 18 mars
-15 juin
-8 mai
-4 janvier
 
 22
 
 Entrée en vigueur
 
+1994 A
 1996 A
+2009
 1992 A
 1992 A
 1972 A
@@ -1476,6 +1478,7 @@ Entrée en vigueur
 1995 A
 1995 A
 1977
+2008 A
 1992 A
 1978
 1978
@@ -1483,11 +1486,10 @@ Entrée en vigueur
 1978
 1986
 1977
-1978
-1981 A
-1978 A
 
+7 janvier
 21 août
+25 décembre
 9 décembre
 14 juillet
 23 mars
@@ -1521,6 +1523,7 @@ Entrée en vigueur
 21 septembre
 28 décembre
 8 juin
+21 octobre
 10 septembre
 11 mars
 11 mars
@@ -1528,11 +1531,10 @@ Entrée en vigueur
 28 juillet
 23 janvier
 18 juin
-15 septembre
-8 août
-4 avril
 
+1995
 1996
+2009
 1992
 1992
 1976
@@ -1566,6 +1568,7 @@ Entrée en vigueur
 1995
 1995
 1977
+2008
 1992
 1979
 1979
@@ -1573,9 +1576,6 @@ Entrée en vigueur
 1978
 1987
 1977
-1978
-1981
-1978
 
 0.103.2
 
@@ -1590,28 +1590,32 @@ succession (S)
 
 Entrée en vigueur
 
+Portugal* **
+République centrafricaine
+République dominicaine
 République tchèque* **
 Roumanie*
 Royaume-Uni* **
-Bermudes*
-Gibraltar*
-Guernesey*
-Ile de Man*
-Iles Cayman*
-Iles Falkland*
+Bermudes
+Gibraltar
+Guernesey
+Ile de Man
+Iles Cayman
+Iles Falkland
 Iles Pitcairn (Ducie, Oeno,
-Henderson et Pitcairn)*
-Iles Turques et Caïques*
-Iles Vierges britanniques*
-Jersey*
-Montserrat*
+Henderson et Pitcairn)
+Iles Turques et Caïques
+Iles Vierges britanniques
+Jersey
+Montserrat
 Sainte-Hélène et dépendances
 (Ascension et Tristan da
-Cunha)*
+Cunha)
 Russie*
 Rwanda
 Saint-Marin
 Saint-Vincent-et-les Grenadines
+Samoa*
 Sénégal*
 Serbie
 Seychelles
@@ -1630,11 +1634,10 @@ Tadjikistan
 Tanzanie
 Tchad
 Thaïlande*
-Timor-Leste
-Togo
-Trinité-et-Tobago*
-Tunisie*
 
+15 juin
+8 mai
+4 janvier
 22 février
 9 décembre
 20 mai
@@ -1645,6 +1648,9 @@ Tunisie*
 20 mai
 20 mai
 
+1978
+1981 A
+1978 A
 1993 S
 1974
 1976
@@ -1655,6 +1661,9 @@ Tunisie*
 1976
 1976
 
+15 septembre
+8 août
+4 avril
 1er janvier
 23 mars
 20 août
@@ -1665,6 +1674,9 @@ Tunisie*
 20 août
 20 août
 
+1978
+1981
+1978
 1993
 1976
 1976
@@ -1704,6 +1716,7 @@ Tunisie*
 16 avril
 18 octobre
 9 novembre
+15 février
 13 février
 12 mars
 5 mai
@@ -1722,16 +1735,13 @@ Tunisie*
 11 juin
 9 juin
 29 octobre
-18 septembre
-24 mai
-21 décembre
-18 mars
 
 1976
 1973
 1975 A
 1985 A
 1981 A
+2008 A
 1978
 2001 S
 1992 A
@@ -1750,16 +1760,13 @@ Tunisie*
 1976 A
 1995 A
 1996 A
-2003 A
-1984 A
-1978 A
-1969
 
 20 août
 23 mars
 23 mars
 18 janvier
 9 février
+15 mai
 13 mai
 27 avril
 5 août
@@ -1778,16 +1785,13 @@ Tunisie*
 11 septembre
 9 septembre
 29 janvier
-18 décembre
-24 août
-21 mars
-23 mars
 
 1976
 1976
 1976
 1986
 1982
+2008
 1978
 1992
 1992
@@ -1806,10 +1810,6 @@ Tunisie*
 1976
 1995
 1997
-2003
-1984
-1979
-1976
 23
 
 0.103.2
@@ -1823,20 +1823,30 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Timor-Leste
+Togo
+Trinité-et-Tobago*
+Tunisie*
 Turkménistan
 Turquie*
 Ukraine*
 Uruguay
+Vanuatu
 Venezuela*
 Vietnam*
 Yémen*
 Zambie
 Zimbabwe*
 
+18 septembre
+24 mai
+21 décembre
+18 mars
 1er mai
 23 septembre
 12 novembre
 1er avril
+21 novembre
 10 mai
 24 septembre
 9 février
@@ -1848,30 +1858,45 @@ Zimbabwe*
 
 Entrée en vigueur
 
+2003 A
+1984 A
+1978 A
+1969
 1997 A
 2003
 1973
 1970
+2008
 1978
 1982 A
 1987 A
 1984 A
 1991 A
 
+18 décembre
+24 août
+21 mars
+23 mars
 1er août
 23 décembre
 23 mars
 23 mars
+21 février
 10 août
 24 décembre
 9 mai
 10 juillet
 13 août
 
+2003
+1984
+1979
+1976
 1997
 2003
 1976
 1976
+2009
 1978
 1982
 1987
@@ -1882,7 +1907,7 @@ Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
 publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
-site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit
+site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 Déclaration reconnaissant la compétence du Comité des droits
@@ -1897,10 +1922,7 @@ Autres réserves et déclarations
 Suisse7
 Art. 10, par. 2, let. b:
 ...8
-Art. 12, par. 1:
-Le droit de circuler et de choisir librement sa résidence est applicable sous réserve
-des dispositions de la législation fédérale sur les étrangers, selon lesquelles les autorisations de séjour et d’établissement ne sont valables que pour le canton qui les a
-délivrées.
+
 6
 7
 8
@@ -1915,6 +1937,10 @@ Droits civils et politiques
 
 0.103.2
 
+Art. 12, par. 1:
+Le droit de circuler et de choisir librement sa résidence est applicable sous réserve
+des dispositions de la législation fédérale sur les étrangers, selon lesquelles les autorisations de séjour et d’établissement ne sont valables que pour le canton qui les a
+délivrées.
 Art. 14, par. 1 et 5
 ...9
 Art. 14, par. 3, let. d et f:
