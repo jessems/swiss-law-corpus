@@ -4,14 +4,13 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Patto internazionale del 16 dicembre 1966 relativo ai diritti civili e politici"
 lang: "it"
-version: "2008-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20080215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20080215-it-pdf-a.pdf"
+version: "2009-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20091211/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20091211-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione 1
-
 0.103.2
+Traduzione 1
 
 Patto internazionale
 relativo ai diritti civili e politici
@@ -20,7 +19,7 @@ Approvato dall’Assemblea federale il 13 dicembre 19912
 Istrumento d’adesione depositato dalla Svizzera il 18 giugno 1992
 Entrato in vigore per la Svizzera il 18 settembre 1992
 
-(Stato 15 febbraio 2008)
+(Stato 11 dicembre 2009)
 
 Gli Stati parti del presente Patto,
 considerato che, in conformità ai principi enunciati nello Statuto delle Nazioni
@@ -44,8 +43,7 @@ Art. 1
 1. Tutti i popoli hanno il diritto di autodeterminazione. In virtù di questo diritto, essi
 decidono liberamente del loro statuto politico e perseguono liberamente il loro
 sviluppo economico, sociale e culturale.
-2. Per raggiungere i loro fini, tutti i popoli possono disporre liberamente delle
-proprie ricchezze e delle proprie risorse naturali, senza pregiudizio degli obblighi
+
 RU 1993 750; FF 1991 I 925
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -61,6 +59,8 @@ RS 0.120
 
 Diritti dell’uomo e libertà fondamentali
 
+2. Per raggiungere i loro fini, tutti i popoli possono disporre liberamente delle
+proprie ricchezze e delle proprie risorse naturali, senza pregiudizio degli obblighi
 derivanti dalla cooperazione economica internazionale, fondata sul principio del
 mutuo interesse, e dal diritto internazionale. In nessun caso un popolo può essere
 privato dei propri mezzi di sussistenza.
@@ -892,7 +892,7 @@ egualmente fede, sarà depositato negli archivi delle Nazioni Unite.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 15 febbraio 20086
+Campo d'applicazione l'11 dicembre 20096
 Stati partecipanti
 
 Ratifica
@@ -908,9 +908,10 @@ Angola
 Argentina*
 Armenia
 Australia* **
-Austria**
+Austria* **
 Azerbaigian
-Bahrein*
+Bahama*
+Bahrein
 Bangladesh*
 Barbados*
 Belarus*
@@ -936,9 +937,6 @@ Hong Kong
 Macao*
 Cipro**
 Colombia
-Congo (Brazzaville)*
-Congo (Kinshasa)
-Corea (Nord)
 
 24 gennaio
 4 ottobre
@@ -950,6 +948,7 @@ Corea (Nord)
 13 agosto
 10 settembre
 13 agosto
+23 dicembre
 20 settembre
 6 settembre
 5 gennaio
@@ -982,6 +981,7 @@ Corea (Nord)
 1980
 1978
 1992 A
+2008
 2006 A
 2000 A
 1973 A
@@ -1014,6 +1014,7 @@ Corea (Nord)
 13 novembre
 10 dicembre
 13 novembre
+23 marzo
 20 dicembre
 6 dicembre
 23 marzo
@@ -1046,6 +1047,7 @@ Corea (Nord)
 1980
 1978
 1992
+2009
 2006
 2000
 1976
@@ -1072,33 +1074,21 @@ Corea (Nord)
 3 dicembre
 2 aprile
 29 ottobre
-5 ottobre
-1° novembre
-14 settembre
 
 1997
 1999
 1969
 1969
-1983 A
-1976 A
-1981 A
 
 1° luglio
 20 dicembre
 23 marzo
 23 marzo
-5 gennaio
-1° febbraio
-14 dicembre
 
 1997
 1999
 1976
 1976
-1984
-1977
-1981
 
 6
 
@@ -1106,8 +1096,8 @@ Corea (Nord)
 
 Entrata in vigore
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 0.103.2
 
@@ -1120,15 +1110,20 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Congo (Brazzaville)*
+Congo (Kinshasa)
+Corea (Nord)
 Corea (Sud)*
 Costa Rica
-Côte d’Ivoire
+Côte d'Ivoire
 Croazia*
 Danimarca* **
 Dominica
 Dominicana, Repubblica
 Ecuador*
-Egitto*
+Egitto
 El Salvador
 Eritrea
 Estonia**
@@ -1159,104 +1154,85 @@ Iran
 Iraq
 Irlanda* **
 Islanda*
-Israele*
-Italia* **
-Kazakstan
-Kenya
-Kirghizistan
 
-10 aprile
-29 novembre
-26 marzo
-12 ottobre
-6 gennaio
-17 giugno
-4 gennaio
-6 marzo
-14 gennaio
-30 novembre
-22 gennaio
-21 ottobre
-11 giugno
-23 ottobre
-19 agosto
-4 novembre
-21 gennaio
-22 marzo
-3 maggio
-17 dicembre
-7 settembre
-3 ottobre
-21 giugno
-5 novembre
-28 maggio
-5 maggio
-6 settembre
-5 maggio
-24 gennaio
-25 settembre
-15 febbraio
-6 febbraio
-25 agosto
-10 aprile
-23 febbraio
-24 giugno
-25 gennaio
-8 dicembre
-22 agosto
-3 ottobre
-15 settembre
-24 gennaio
-1° maggio
-7 ottobre
-
-Entrata in vigore
-
-1990 A
-1968
-1992 A
-1992 S
-1972
-1993 A
-1978 A
-1969
-1982
-1979
-2002 A
-1991 A
-1993 A
-1986
-1975
-1980 A
+5 ottobre
 1983 A
-1979 A
-1994 A
-1973
-2000
-1975
-1979
-2002 A
-1975
-1997 A
-1991 A
+1° novembre 1976 A
+14 settembre 1981 A
+10 aprile
+1990 A
+29 novembre 1968
+26 marzo
 1992 A
-1978
-1987 A
-1977
+12 ottobre
+1992 S
+6 gennaio
+1972
+17 giugno
+1993 A
+4 gennaio
+1978 A
+6 marzo
+1969
+14 gennaio
+1982
+30 novembre 1979
+22 gennaio
+2002 A
+21 ottobre
 1991 A
-1997
-1979 A
-2006 A
+11 giugno
+1993 A
+23 ottobre
+1986
+19 agosto
 1975
-1971
-1989
-1979
-1991
-1978
-2006
-1972 A
+4 novembre 1980 A
+21 gennaio
+1983 A
+22 marzo
+1979 A
+3 maggio
 1994 A
+17 dicembre 1973
+7 settembre 2000
+3 ottobre
+1975
+21 giugno
+1979
+5 novembre 2002 A
+28 maggio
+1975
+5 maggio
+1997 A
+6 settembre 1991 A
+5 maggio
+1992 A
+24 gennaio
+1978
+25 settembre 1987 A
+15 febbraio
+1977
+6 febbraio
+1991 A
+25 agosto
+1997
+10 aprile
+1979 A
+23 febbraio
+2006 A
+24 giugno
+1975
+25 gennaio
+1971
+8 dicembre
+1989
+22 agosto
+1979
 
+5 gennaio
+1° febbraio
+14 dicembre
 10 luglio
 23 marzo
 26 giugno
@@ -1296,12 +1272,10 @@ Entrata in vigore
 23 marzo
 8 marzo
 22 novembre
-3 gennaio
-15 dicembre
-24 aprile
-23 marzo
-7 gennaio
 
+1984
+1977
+1981
 1990
 1976
 1992
@@ -1341,11 +1315,7 @@ Entrata in vigore
 1976
 1990
 1979
-1992
-1978
-2006
-1976
-1995
+
 21
 
 0.103.2
@@ -1359,7 +1329,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Israele*
+Italia* **
+Kazakstan
+Kenya
+Kirghizistan
 Kuwait*
+Laos*
 Lesotho
 Lettonia**
 Libano
@@ -1394,17 +1370,15 @@ Paesi Bassi* **
 Antille olandesi
 Aruba
 Panama
-Paraguay
-Perù*
-Polonia* **
-Portogallo* **
-Regno Unito* **
-Bermuda
-Gibilterra
-gruppo Pitcairn (Ducie, Oeno,
-Henderson e Pitcairn)*
+Papua Nuova Guinea
 
+3 ottobre
+15 settembre
+24 gennaio
+1° maggio
+7 ottobre
 21 maggio
+25 settembre
 9 settembre
 14 aprile
 3 novembre
@@ -1439,15 +1413,19 @@ Henderson e Pitcairn)*
 11 dicembre
 30 dicembre
 8 marzo
-10 giugno
-28 aprile
-18 marzo
-15 giugno
-20 maggio
-20 maggio
-20 maggio
+21 luglio
 
+22
+
+Entrata in vigore
+
+1991
+1978
+2006
+1972 A
+1994 A
 1996 A
+2009
 1992 A
 1992 A
 1972 A
@@ -1482,15 +1460,15 @@ Henderson e Pitcairn)*
 1978
 1985
 1977
-1992 A
-1978
-1977
-1978
-1976
-1976
-1976
+2008 A
 
+3 gennaio
+15 dicembre
+24 aprile
+23 marzo
+7 gennaio
 21 agosto
+25 dicembre
 9 dicembre
 14 luglio
 23 marzo
@@ -1525,15 +1503,15 @@ Henderson e Pitcairn)*
 11 marzo
 1° gennaio
 8 giugno
-10 settembre
-28 luglio
-18 giugno
-15 settembre
-20 agosto
-20 agosto
-20 agosto
+21 ottobre
 
+1992
+1978
+2006
+1976
+1995
 1996
+2009
 1992
 1992
 1976
@@ -1568,25 +1546,7 @@ Henderson e Pitcairn)*
 1979
 1986
 1977
-1992
-1978
-1977
-1978
-1976
-1976
-1976
-
-20 maggio
-
-1976
-
-20 agosto
-
-1976
-
-22
-
-Entrata in vigore
+2008
 
 0.103.2
 
@@ -1601,6 +1561,13 @@ successione (S)
 
 Entrata in vigore
 
+Paraguay
+Perù*
+Polonia* **
+Portogallo* **
+Regno Unito* **
+Bermuda
+Gibilterra
 Guernesey
 Isola di Man
 Isole Caimane
@@ -1612,11 +1579,14 @@ Montserrat
 Sant’Elena e dipendenze
 (Ascension e Tristan da
 Cunha)
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)
 Rep. Centrafricana
 Romania*
 Ruanda
 Russia*
 Saint Vincent e Grenadine
+Samoa*
 San Marino
 Seicelle
 Senegal*
@@ -1633,19 +1603,14 @@ Sudafrica*
 Sudan
 Suriname
 Svezia* **
-Svizzera*
-Swaziland
-Tagikistan
-Tanzania
-Timor-Leste
-Togo
-Trinidad e Tobago*
-Tunisia*
-Turchia*
-Turkmenistan
-Ucraina*
-Uganda
 
+10 giugno
+28 aprile
+18 marzo
+15 giugno
+20 maggio
+20 maggio
+20 maggio
 20 maggio
 20 maggio
 20 maggio
@@ -1655,6 +1620,13 @@ Uganda
 20 maggio
 20 maggio
 
+1992 A
+1978
+1977
+1978
+1976
+1976
+1976
 1976
 1976
 1976
@@ -1664,6 +1636,13 @@ Uganda
 1976
 1976
 
+10 settembre
+28 luglio
+18 giugno
+15 settembre
+20 agosto
+20 agosto
+20 agosto
 20 agosto
 20 agosto
 20 agosto
@@ -1673,6 +1652,10 @@ Uganda
 20 agosto
 20 agosto
 
+1992
+1978
+1977
+1978
 1976
 1976
 1976
@@ -1680,6 +1663,17 @@ Uganda
 1976
 1976
 1976
+1976
+1976
+1976
+1976
+
+20 maggio
+
+1976
+
+20 agosto
+
 1976
 
 20 maggio
@@ -1688,6 +1682,7 @@ Uganda
 16 aprile
 16 ottobre
 9 novembre
+15 febbraio
 18 ottobre
 5 maggio
 13 febbraio
@@ -1704,18 +1699,6 @@ Uganda
 18 marzo
 28 dicembre
 6 dicembre
-18 giugno
-26 marzo
-4 gennaio
-11 giugno
-18 settembre
-24 maggio
-21 dicembre
-18 marzo
-23 settembre
-1° maggio
-12 novembre
-21 giugno
 
 1976
 1981 A
@@ -1723,6 +1706,7 @@ Uganda
 1975 A
 1973
 1981 A
+2008 A
 1985 A
 1992 A
 1978
@@ -1739,18 +1723,6 @@ Uganda
 1986 A
 1976 A
 1971
-1992 A
-2004 A
-1999 A
-1976 A
-2003 A
-1984 A
-1978 A
-1969
-2003
-1997 A
-1973
-1995 A
 
 20 agosto
 8 agosto
@@ -1758,6 +1730,7 @@ Uganda
 23 marzo
 23 marzo
 9 febbraio
+15 maggio
 18 gennaio
 5 agosto
 13 maggio
@@ -1774,18 +1747,6 @@ Uganda
 18 giugno
 28 marzo
 23 marzo
-18 settembre
-26 giugno
-4 aprile
-11 settembre
-18 dicembre
-24 agosto
-21 marzo
-23 marzo
-23 dicembre
-1° agosto
-23 marzo
-21 settembre
 
 1976
 1981
@@ -1793,6 +1754,7 @@ Uganda
 1976
 1976
 1982
+2008
 1986
 1992
 1978
@@ -1809,18 +1771,7 @@ Uganda
 1986
 1977
 1976
-1992
-2004
-1999
-1976
-2003
-1984
-1979
-1976
-2003
-1997
-1976
-1995
+
 23
 
 0.103.2
@@ -1834,67 +1785,133 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Svizzera*
+Swaziland
+Tagikistan
+Tanzania
+Thailandia*
+Timor-Leste
+Togo
+Trinidad e Tobago*
+Tunisia*
+Turchia*
+Turkmenistan
+Ucraina*
+Uganda
 Ungheria* **
 Uruguay
 Uzbekistan
+Vanuatu
 Venezuela*
 Vietnam*
 Yemen*
 Zambia
 Zimbabwe*
-Thailandia*
 
+18 giugno
+26 marzo
+4 gennaio
+11 giugno
+29 ottobre
+18 settembre
+24 maggio
+21 dicembre
+18 marzo
+23 settembre
+1° maggio
+12 novembre
+21 giugno
 17 gennaio
 1° aprile
 28 settembre
+21 novembre
 10 maggio
 24 settembre
 9 febbraio
 10 aprile
 13 maggio
-29 ottobre
 
 *
 **
 
 Entrata in vigore
 
+1992 A
+2004 A
+1999 A
+1976 A
+1996 A
+2003 A
+1984 A
+1978 A
+1969
+2003
+1997 A
+1973
+1995 A
 1974
 1970
 1995 A
+2008
 1978
 1982 A
 1987 A
 1984 A
 1991 A
-1996 A
 
+18 settembre
+26 giugno
+4 aprile
+11 settembre
+29 gennaio
+18 dicembre
+24 agosto
+21 marzo
+23 marzo
+23 dicembre
+1° agosto
+23 marzo
+21 settembre
 23 marzo
 23 marzo
 28 dicembre
+21 febbraio
 10 agosto
 24 dicembre
 9 maggio
 10 luglio
 13 agosto
-29 gennaio
 
+1992
+2004
+1999
+1976
+1997
+2003
+1984
+1979
+1976
+2003
+1997
+1976
+1995
 1976
 1976
 1995
+2009
 1978
 1982
 1987
 1984
 1991
-1997
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU, eccetto quelle della
-Svizzera. I testi originali possono essere consultati sul sito Interent delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenuti presso il DDIP/DFAE, Sezione trattati
-internazionali, 3003 Berna.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della
+Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Dichiarazioni in merito al riconoscimento della competenza
 del Comitato dei diritti dell’uomo in virtù dell’articolo 41
@@ -1903,6 +1920,16 @@ La Svizzera dichiara, in virtù dell’articolo 41, di riconoscere, per una dura
 cinque anni (a decorrere dal 15 giugno 2005)7, la competenza del Comitato dei diritti
 dell’uomo di accogliere e esaminare comunicazioni nelle quali uno Stato parte
 afferma che un altro Stato parte non adempie i suoi obblighi derivantigli dal Patto.
+
+7
+
+24
+
+RU 2005 2615
+
+Diritti civili e politici
+
+0.103.2
 
 Altre riserve e dichiarazioni
 Svizzera 8
@@ -1913,20 +1940,6 @@ Il diritto di circolare e di scegliere liberamente la propria residenza è appli
 riserva delle disposizioni della legislazione federale sugli stranieri, secondo cui i
 permessi di soggiorno e di domicilio sono validi soltanto per il Cantone che li ha
 concessi.
-7
-8
-9
-
-24
-
-RU 2005 2615
-Art. 1 cpv. 1 del DF del 13 dic. 1991 (RU 1993 747).
-RU 2007 3837
-
-Diritti civili e politici
-
-0.103.2
-
 Articolo 14 paragrafo 110
 ...
 Articolo 14 paragrafo 3 lettere d e f11
@@ -1943,10 +1956,14 @@ Articolo 26
 L’uguaglianza di tutte le persone davanti alla legge ed il loro diritto, senza discriminazione, ad una eguale protezione da parte della stessa saranno garantiti soltanto in
 relazione ad altri diritti contenuti nel presente Patto.
 
+8
+9
 10
 11
 12
 
+Art. 1 cpv. 1 del DF del 13 dic. 1991 (RU 1993 747).
+RU 2007 3837
 RU 2007 3837
 RU 2003 4080, 2004 1375
 RU 2007 3837
