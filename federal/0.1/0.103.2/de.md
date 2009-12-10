@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Internationaler Pakt vom 16. Dezember 1966 über bürgerliche und politische Rechte"
 lang: "de"
-version: "2008-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20080215/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20080215-de-pdf-a.pdf"
+version: "2009-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20091211/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20091211-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19912
 Schweizerische Beitrittsurkunde hinterlegt am 18. Juni 1992
 In Kraft getreten für die Schweiz am 18. September 1992
 
-(Stand am 15. Februar 2008)
+(Stand am 11. Dezember 2009)
 
 Die Vertragsstaaten dieses Paktes,
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
@@ -635,18 +635,18 @@ Wird die Sache nicht innerhalb von sechs Monaten nach Eingang der einleitenden M
 die Sache dem Ausschuss zu unterbreiten, indem er diesem und dem anderen
 Staat eine entsprechende Mitteilung macht.
 
+Bürgerliche und politische Rechte
+
+0.103.2
+
 c)
 
 Der Ausschuss befasst sich mit einer ihm unterbreiteten Sache erst dann,
 wenn er sich Gewissheit verschafft hat, dass alle in der Sache zur Verfügung
 stehenden innerstaatlichen Rechtsbehelfe in Übereinstimmung mit den allgemein anerkannten Grundsätzen des Völkerrechts eingelegt und erschöpft
-
-Bürgerliche und politische Rechte
-
-0.103.2
-
 worden sind. Dies gilt nicht, wenn das Verfahren bei der Anwendung der
 Rechtsbehelfe unangemessen lange gedauert hat.
+
 d)
 
 Der Ausschuss berät über Mitteilungen auf Grund dieses Artikels in nichtöffentlicher Sitzung.
@@ -687,11 +687,6 @@ anderen Vertragsstaaten Abschriften davon übermittelt. Eine Erklärung kann jed
 werden. Eine solche Zurücknahme berührt nicht die Prüfung einer Sache, die Gegenstand einer auf Grund dieses Artikels bereits vorgenommenen Mitteilung ist;
 nach Eingang der Notifikation über die Zurücknahme der Erklärung beim Generalsekretär wird keine weitere Mitteilung eines Vertragsstaates entgegengenommen, es
 sei denn, dass der betroffene Vertragsstaat eine neue Erklärung abgegeben hat.
-Art. 42
-(1) a) Wird eine nach Artikel 41 dem Ausschuss unterbreitete Sache nicht zur
-Zufriedenheit der beteiligten Vertragsstaaten geregelt, so kann der Ausschuss mit vorheriger Zustimmung der beteiligten Vertragsstaaten eine ad
-hoc-Vergleichskommission (im folgenden als «Kommission» bezeichnet)
-einsetzen. Die Kommission stellt den beteiligten Vertragsstaaten ihre guten
 
 15
 
@@ -699,6 +694,11 @@ einsetzen. Die Kommission stellt den beteiligten Vertragsstaaten ihre guten
 
 Menschenrechte und Grundfreiheiten
 
+Art. 42
+(1) a) Wird eine nach Artikel 41 dem Ausschuss unterbreitete Sache nicht zur
+Zufriedenheit der beteiligten Vertragsstaaten geregelt, so kann der Ausschuss mit vorheriger Zustimmung der beteiligten Vertragsstaaten eine ad
+hoc-Vergleichskommission (im folgenden als «Kommission» bezeichnet)
+einsetzen. Die Kommission stellt den beteiligten Vertragsstaaten ihre guten
 Dienste zur Verfügung, um auf der Grundlage der Achtung dieses Paktes eine gütliche Regelung der Sache herbeizuführen.
 b)
 
@@ -735,6 +735,10 @@ b)
 wenn die Sache auf der Grundlage der Achtung der in diesem Pakt anerkannten Menschenrechte gütlich geregelt worden ist, beschränkt die Kommission ihren Bericht auf eine kurze Darstellung des Sachverhalts und der
 erzielten Regelung;
 
+Bürgerliche und politische Rechte
+
+0.103.2
+
 c)
 
 wenn eine Regelung im Sinne von Buchstabe b nicht erzielt worden ist,
@@ -742,11 +746,7 @@ nimmt die Kommission in ihren Bericht ihre Feststellungen zu allen für den
 Streit zwischen den beteiligten Vertragsstaaten erheblichen Sachfragen sowie ihre Ansichten über Möglichkeiten einer gütlichen Regelung auf. Der
 Bericht enthält auch die schriftlichen Stellungnahmen der beteiligten Vertragsstaaten und ein Protokoll über ihre mündlichen Stellungnahmen;
 
-Bürgerliche und politische Rechte
-
 d)
-
-0.103.2
 
 wenn der Bericht der Kommission gemäss Buchstabe c vorgelegt wird, teilen die beteiligten Vertragsstaaten dem Vorsitzenden des Ausschusses innerhalb von drei Monaten nach Erhalt des Berichts mit, ob sie mit dem Inhalt
 des Kommissionsberichts einverstanden sind.
@@ -771,19 +771,18 @@ Art. 45
 Der Ausschuss legt der Generalversammlung der Vereinten Nationen auf dem Wege
 über den Wirtschafts- und Sozialrat einen Jahresbericht über seine Tätigkeit vor.
 
-Teil V
-Art. 46
-Keine Bestimmung dieses Paktes ist so auszulegen, dass sie die Bestimmungen der
-Charta der Vereinten Nationen und der Satzungen der Sonderorganisationen beschränkt, in denen die jeweiligen Aufgaben der verschiedenen Organe der Vereinten
-Nationen und der Sonderorganisationen hinsichtlich der in diesem Pakt behandelten
-Fragen geregelt sind.
-
 17
 
 0.103.2
 
 Menschenrechte und Grundfreiheiten
 
+Teil V
+Art. 46
+Keine Bestimmung dieses Paktes ist so auszulegen, dass sie die Bestimmungen der
+Charta der Vereinten Nationen und der Satzungen der Sonderorganisationen beschränkt, in denen die jeweiligen Aufgaben der verschiedenen Organe der Vereinten
+Nationen und der Sonderorganisationen hinsichtlich der in diesem Pakt behandelten
+Fragen geregelt sind.
 Art. 47
 Keine Bestimmung dieses Paktes ist so auszulegen, dass sie das allen Völkern innewohnende Recht auf den Genuss und die volle und freie Nutzung ihrer natürlichen
 Reichtümer und Mittel beeinträchtigt.
@@ -804,12 +803,7 @@ Art. 49
 Kraft.
 (2) Für jeden Staat, der nach Hinterlegung der fünfunddreissigsten Ratifikationsoder Beitrittsurkunde diesen Pakt ratifiziert oder ihm beitritt, tritt er drei Monate
 nach Hinterlegung seiner eigenen Ratifikations- oder Beitrittsurkunde in Kraft.
-Art. 50
-Die Bestimmungen dieses Paktes gelten ohne Einschränkung oder Ausnahme für
-alle Teile eines Bundesstaates.
-Art. 51
-(1) Jeder Vertragsstaat kann eine Änderung des Paktes vorschlagen und ihren Wortlaut beim Generalsekretär der Vereinten Nationen einreichen. Der Generalsekretär
-übermittelt sodann alle Änderungsvorschläge den Vertragsstaaten mit der Aufforderung, ihm mitzuteilen, ob sie eine Konferenz der Vertragsstaaten zur Beratung und
+
 5
 
 18
@@ -820,6 +814,12 @@ Bürgerliche und politische Rechte
 
 0.103.2
 
+Art. 50
+Die Bestimmungen dieses Paktes gelten ohne Einschränkung oder Ausnahme für
+alle Teile eines Bundesstaates.
+Art. 51
+(1) Jeder Vertragsstaat kann eine Änderung des Paktes vorschlagen und ihren Wortlaut beim Generalsekretär der Vereinten Nationen einreichen. Der Generalsekretär
+übermittelt sodann alle Änderungsvorschläge den Vertragsstaaten mit der Aufforderung, ihm mitzuteilen, ob sie eine Konferenz der Vertragsstaaten zur Beratung und
 Abstimmung über die Vorschläge befürworten. Befürwortet wenigstens ein Drittel
 der Vertragsstaaten eine solche Konferenz, so beruft der Generalsekretär die Konferenz unter der Schirmherrschaft der Vereinten Nationen ein. Jede Änderung, die von
 der Mehrheit der auf der Konferenz anwesenden und abstimmenden Vertragsstaaten
@@ -857,13 +857,12 @@ bezeichneten Staaten beglaubigte Abschriften dieses Paktes.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 15. Februar 20086
+Geltungsbereich am 11. Dezember 20096
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -879,6 +878,7 @@ Armenien
 Aserbaidschan
 Äthiopien
 Australien* **
+Bahamas*
 Bahrain
 Bangladesch*
 Barbados*
@@ -904,8 +904,6 @@ Deutschland* **
 Dominica
 Dominikanische Republik
 Dschibuti
-Ecuador*
-El Salvador
 
 24. Januar
 1983 B
@@ -928,6 +926,7 @@ El Salvador
 1993 B
 13. August
 1980
+23. Dezember 2008
 20. September 2006 B
 6. September 2000 B
 5. Januar
@@ -969,6 +968,8 @@ El Salvador
 13. November 1992
 11. September 1993
 13. November 1980
+23. März
+2009
 20. Dezember 2006
 6. Dezember 2000
 23. März
@@ -1009,9 +1010,6 @@ El Salvador
 4. Januar
 1978 B
 5. November 2002 B
-6. März
-1969
-30. November 1979
 
 1. Juli
 1997
@@ -1029,10 +1027,6 @@ El Salvador
 1978
 5. Februar
 2003
-23. März
-1976
-29. Februar
-1980
 
 6
 
@@ -1049,11 +1043,12 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Ecuador*
+El Salvador
 Eritrea
 Estland**
 Finnland* **
@@ -1095,10 +1090,10 @@ Korea (Nord)
 Korea (Süd-)*
 Kroatien*
 Kuwait*
-Lesotho
-Lettland**
-Libanon
 
+6. März
+1969
+30. November 1979
 22. Januar
 2002 B
 21. Oktober
@@ -1174,11 +1169,11 @@ Libanon
 1992 N
 21. Mai
 1996 B
-9. September 1992 B
-14. April
-1992 B
-3. November 1972 B
 
+23. März
+1976
+29. Februar
+1980
 22. April
 2002
 21. Januar
@@ -1252,11 +1247,7 @@ Libanon
 1991
 21. August
 1996
-9. Dezember 1992
-14. Juli
-1992
-23. März
-1976
+
 21
 
 0.103.2
@@ -1267,11 +1258,14 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Laos*
+Lesotho
+Lettland**
+Libanon
 Liberia
 Libyen
 Liechtenstein*
@@ -1298,25 +1292,25 @@ Neuseeland*
 Nicaragua
 Niederlande* **
 Aruba
-Niederländische Antillen* **
+Niederländische Antillen
 Niger
 Nigeria
 Norwegen* **
 Österreich* **
 Panama
+Papua-Neuguinea
 Paraguay
 Peru*
 Philippinen*
 Polen* **
 Portugal* **
 Ruanda
-Rumänien*
-Russland*
-St. Vincent und die Grenadinen
-Sambia
-San Marino
-Schweden* **
 
+25. September 2009
+9. September 1992 B
+14. April
+1992 B
+3. November 1972 B
 22. September 2004
 15. Mai
 1970 B
@@ -1365,6 +1359,8 @@ Schweden* **
 10. September 1978
 8. März
 1977
+21. Juli
+2008 B
 10. Juni
 1992 B
 28. April
@@ -1377,16 +1373,13 @@ Schweden* **
 1978
 16. April
 1975 B
-9. Dezember 1974
-16. Oktober
-1973
-9. November 1981 B
-10. April
-1984 B
-18. Oktober
-1985 B
-6. Dezember 1971
 
+25. Dezember 2009
+9. Dezember 1992
+14. Juli
+1992
+23. März
+1976
 22. Dezember 2004
 23. März
 1976
@@ -1444,6 +1437,8 @@ Schweden* **
 10. Dezember 1978
 8. Juni
 1977
+21. Oktober
+2008
 10. September 1992
 28. Juli
 1978
@@ -1452,18 +1447,6 @@ Schweden* **
 18. Juni
 1977
 15. September 1978
-23. März
-1976
-23. März
-1976
-23. März
-1976
-9. Februar
-1982
-10. Juli
-1984
-18. Januar
-1986
 23. März
 1976
 
@@ -1477,11 +1460,17 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Rumänien*
+Russland*
+St. Vincent und die Grenadinen
+Sambia
+Samoa*
+San Marino
+Schweden* **
 Schweiz*
 Senegal*
 Serbien
@@ -1493,8 +1482,8 @@ Slowenien*
 Somalia
 Spanien* **
 Sri Lanka*
-Sudan
 Südafrika*
+Sudan
 Suriname
 Swasiland
 Syrien*
@@ -1514,19 +1503,21 @@ Ukraine*
 Ungarn* **
 Uruguay
 Usbekistan
+Vanuatu
 Venezuela*
 Vereinigte Staaten*
-Vereinigtes Königreich* **
-Bermudas*
-Britische Jungferninseln*
-Falklandinseln*
-Gibraltar*
-Guernsey*
-Insel Man*
-Jersey*
-Kaimaninseln*
-Montserrat*
 
+9. Dezember 1974
+16. Oktober
+1973
+9. November 1981 B
+10. April
+1984 B
+15. Februar
+2008 B
+18. Oktober
+1985 B
+6. Dezember 1971
 18. Juni
 1992 B
 13. Februar
@@ -1549,9 +1540,9 @@ Montserrat*
 1977
 11. Juni
 1980 B
+10. Dezember 1998
 18. März
 1986 B
-10. Dezember 1998
 28. Dezember 1976 B
 26. März
 2004 B
@@ -1584,31 +1575,26 @@ Montserrat*
 1. April
 1970
 28. September 1995 B
+21. November 2008
 10. Mai
 1978
 8. Juni
 1992
-20. Mai
-1976
-20. Mai
-1976
-20. Mai
-1976
-20. Mai
-1976
-20. Mai
-1976
-20. Mai
-1976
-20. Mai
-1976
-20. Mai
-1976
-20. Mai
-1976
-20. Mai
-1976
 
+23. März
+1976
+23. März
+1976
+9. Februar
+1982
+10. Juli
+1984
+15. Mai
+2008
+18. Januar
+1986
+23. März
+1976
 18. September 1992
 13. Mai
 1978
@@ -1628,10 +1614,10 @@ Montserrat*
 27. Juli
 1977
 11. September 1980
-18. Juni
-1986
 10. März
 1999
+18. Juni
+1986
 28. März
 1977
 26. Juni
@@ -1664,59 +1650,100 @@ Montserrat*
 23. März
 1976
 28. Dezember 1995
+21. Februar
+2009
 10. August
 1978
 8. September 1992
-20. August
-1976
-20. August
-1976
-20. August
-1976
-20. August
-1976
-20. August
-1976
-20. August
-1976
-20. August
-1976
-20. August
-1976
-20. August
-1976
-20. August
-1976
+
 23
 
 0.103.2
 
-Vertragsstaaten
-
-Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn)*
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)*
-Turks- und Caicosinseln*
-Vietnam*
-Zentralafrikanische Republik
-Zypern**
-*
-**
-
 Menschenrechte und Grundfreiheiten
+
+Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
+
+Vereinigtes Königreich* **
+Bermudas
+Britische Jungferninseln
+Falklandinseln
+Gibraltar
+Guernsey
+Insel Man
+Jersey
+Kaimaninseln
+Montserrat
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
+Turks- und Caicosinseln
+Vietnam*
+Zentralafrikanische Republik
+Zypern**
+
+20. Mai
+20. Mai
+20. Mai
+20. Mai
+20. Mai
+20. Mai
+20. Mai
+20. Mai
+20. Mai
+20. Mai
+
+1976
+1976
+1976
+1976
+1976
+1976
+1976
+1976
+1976
+1976
+
+20. August
+20. August
+20. August
+20. August
+20. August
+20. August
+20. August
+20. August
+20. August
+20. August
+
+1976
+1976
+1976
+1976
+1976
+1976
+1976
+1976
+1976
+1976
 
 20. Mai
 
-Inkrafttreten
+1976
+
+20. August
 
 1976
+
+*
+**
+
+Inkrafttreten
 
 20. Mai
 1976
@@ -1727,10 +1754,6 @@ Inkrafttreten
 1981 B
 2. April
 1969
-
-20. August
-
-1976
 
 20. August
 1976
@@ -1746,7 +1769,7 @@ Vorbehalte und Erklärungen.
 Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
 mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
-Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
+Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Erklärung betreffend Anerkennung der Zuständigkeit
@@ -1756,33 +1779,29 @@ Die Schweiz erklärt auf Grund des Artikels 41, dass sie für einen Zeitraum von
 Jahren (ab dem 15. Juni 2005)7 die Zuständigkeit des Ausschusses für Menschenrechte zur Entgegennahme und Prüfung von Mitteilungen anerkennt, in denen ein
 Vertragsstaat geltend macht, ein anderer Vertragsstaat komme seinen Verpflichtungen aus dem Pakt nicht nach.
 
-Andere Vorbehalte und Erklärungen
-Schweiz8
-Artikel 10 Absatz 2 Buchstabe b:
-...9
-Artikel 12 Absatz 1:
-Das Recht, sich frei zu bewegen und seinen Wohnsitz frei zu wählen, steht unter
-dem Vorbehalt der Bundesgesetzgebung über die Ausländer, wonach Aufenthaltsund Niederlassungsbewilligungen nur für den Kanton gelten, der sie ausgestellt hat.
 7
-8
-9
 
 24
 
 AS 2005 2615
-Art. 1 Abs. 1 des BB vom 13. Dez. 1991 (AS 1993 747).
-AS 2007 3837
 
 Bürgerliche und politische Rechte
 
 0.103.2
 
+Andere Vorbehalte und Erklärungen
+Schweiz8
+Artikel 10 Absatz 2 Buchstabe b:
+…9
+Artikel 12 Absatz 1:
+Das Recht, sich frei zu bewegen und seinen Wohnsitz frei zu wählen, steht unter
+dem Vorbehalt der Bundesgesetzgebung über die Ausländer, wonach Aufenthaltsund Niederlassungsbewilligungen nur für den Kanton gelten, der sie ausgestellt hat.
 Artikel 14 Absatz 1:
-...10
+…10
 Artikel 14 Absatz 3 Buchstaben d und f:
-...11
+…11
 Artikel 14 Absatz 5:
-...12
+…12
 Artikel 20:
 Die Schweiz behält sich vor, keine neuen Vorkehren zum Verbot der Kriegspropaganda zu ergreifen, wie es von Artikel 20 Paragraph 1 vorgeschrieben ist.
 Artikel 25 Buchstabe b:
@@ -1793,10 +1812,14 @@ Artikel 26:
 Die Gleichheit aller Menschen vor dem Gesetz und ihr Anspruch ohne Diskriminierung auf gleichen Schutz durch das Gesetz werden nur in Verbindung mit anderen in
 diesem Pakt enthaltenen Rechten gewährleistet.
 
+8
+9
 10
 11
 12
 
+Art. 1 Abs. 1 des BB vom 13. Dez. 1991 (AS 1993 747).
+AS 2007 3837
 AS 2007 3837
 AS 2003 4080, 2004 1375
 AS 2007 3837
