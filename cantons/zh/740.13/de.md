@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "740.13"
 title: "Verbundtarif des Zürcher Verkehrsverbunds (Auszug)"
 lang: "de"
-version: "2008-12-14"
-source: "https://www.lexfind.ch/tolv/120175/de"
+version: "2009-12-13"
+source: "https://www.lexfind.ch/tolv/120179/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21755"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ Der Verkehrsrat beschliesst:
 
 4.8
 4.80
-4.800
+4.8003
 4.801
 
 Gebühren
@@ -75,9 +75,9 @@ Mahnung/Verfügung
 Erstellen eines Strafantrags/einer Strafanzeige
 Rückzug eines Strafantrags auf Antrag des Richters
 
-1. 1. 09 - 63
+1. 1. 10 - 67
 
-Fr. 16.–
+Fr. 20.–
 
 5.–
 
@@ -126,14 +126,15 @@ vorbehalten.
 5 Bei Vorfällen gemäss Ziff. 4.831 wird eine strafrechtliche Verfolgung
 eingeleitet. Gefälschte Fahrausweise werden eingezogen.
 
-Der vollständige Verbundtarif des Zürcher Verkehrsverbunds ist publiziert im Amtsblatt 2008, 1973. Er kann eingesehen und bezogen werden
-beim Zürcher Verkehrsverbund, Hofwiesenstrasse 370, 8090 Zürich,
-oder unter www.zvv.ch.
+Der vollständige Verbundtarif des Zürcher Verkehrsverbunds ist publiziert im Amtsblatt 2008, 1973; 2009, 2412. Er kann eingesehen und bezogen werden beim Zürcher Verkehrsverbund, Hofwiesenstrasse 370,
+8090 Zürich, oder unter www.zvv.ch.
 
 1
-2
-
-2
 
 OS 63, 612. Inkrafttreten: 14. Dezember 2008.
 Vom Regierungsrat genehmigt am 25. Juni 2008.
+3 Fassung gemäss Vfg. vom 27. November 2009 (OS 64, 899; ABl 2009, 2412). In
+Kraft seit 13. Dezember 2009.
+2
+
+2
