@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "951.100"
 title: "Legge sull’avvocatura"
 lang: "it"
-version: "2008-05-02"
-source: "https://www.lexfind.ch/tolv/102350/it"
+version: "2009-12-15"
+source: "https://www.lexfind.ch/tolv/102355/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19843"
 format: "pdf"
 ---
+
+3.2.1.1: L sull'avvocatura - 16 settembre 2002
 
 3.2.1.1
 Legge
@@ -29,7 +31,8 @@ Definizione ed estensione
 Art. 1
 Il monopolio dell’avvocato consiste nel diritto di rappresentare e di assistere una parte davanti ai
 tribunali civili, penali e di applicazione della pena e davanti alle autorità inquirenti o di accusa, a meno che
-la legge non disponga altrimenti.1)
+[1]
+la legge non disponga altrimenti.
 2
 Possono svolgere attività soggetta al monopolio:
 a) gli avvocati che sono iscritti nel registro cantonale degli avvocati;
@@ -126,13 +129,15 @@ a)
 un’università svizzera, oppure di un diploma equivalente conferito da un’università di uno Stato cui la
 svizzera è vincolata da un accordo sul riconoscimento reciproco dei diplomi.
 È parimenti riconosciuto il diploma estero equivalente alla licenza o al master ottenuto dopo studi in
-giurisprudenza in lingua italiana;2)
+[2]
+giurisprudenza in lingua italiana;
 b) ha compiuto un periodo biennale di praticantato, di cui almeno uno in uno studio legale nel Cantone;
 egli può compiere la parte rimanente presso un’autorità giudiziaria cantonale, federale o di un altro
 Cantone o presso un’amministrazione pubblica del Cantone o della Confederazione, nel settore del
 contenzioso, sotto competente guida professionale o in uno studio legale in Svizzera; nel computo
 della pratica non sono considerati i periodi di pratica già considerati per l’ammissione all’esame di
-capacità in un altro Cantone;3)
+[3]
+capacità in un altro Cantone;
 c) ha l’esercizio dei diritti civili;
 d) gode di ottima reputazione e garantisce un’attività irreprensibile;
 e) non è gravato da attestati di carenza di beni.
@@ -155,9 +160,9 @@ verifica ai sensi degli art. 31 e 32 LLCA e ne determina le modalità.
 5
 La prova attitudinale verte sulle medesime materie dell’esame di capacità.
 Denominazione professionale
+
 Art. 10
 Nell’esercizio della professione l’avvocato deve menzionare la sua iscrizione nel registro degli
-
 avvocati del Cantone Ticino.
 Capitolo III
 Doveri dell’avvocato
@@ -169,7 +174,8 @@ dimostrarsi degno della considerazione che questa esige, tanto nell’esercizio 
 riservato il monopolio, quanto nell’ulteriore sua attività professionale e in genere nel suo comportamento.
 2
 Egli ossequia segnatamente la LLCA, la presente legge e il relativo regolamento, rispetta le norme
-deontologiche e lo statuto dell’Ordine degli avvocati.4)
+[4]
+deontologiche e lo statuto dell’Ordine degli avvocati.
 Lingua
 Art. 12
 Nella corrispondenza, negli allegati e nelle esposizioni orali davanti ad autorità ticinesi l’avvocato
@@ -181,8 +187,9 @@ Ogni avvocato iscritto nel registro cantonale degli avvocati è tenuto ad assume
 d’ufficio e accettare i mandati di gratuito patrocinio nel Cantone.
 2
 Il regolamento stabilisce le condizioni dell’affidamento di difese e patrocini d’ufficio a praticanti.
+[5]
 3
-La rimunerazione è stabilita dalla Legge sul patrocinio d’ufficio e sull’assistenza giudiziaria. 5)
+La rimunerazione è stabilita dalla Legge sul patrocinio d’ufficio e sull’assistenza giudiziaria.
 Valori e atti
 1
 Art. 14
@@ -206,9 +213,10 @@ A richiesta egli presenta in ogni momento al mandante la distinta delle spese, d
 3
 I giustificativi sono conservati per almeno dieci anni.
 Onorario
-1
-Art. 15a6) L’onorario dell’avvocato è retto dall’accordo tra l’avvocato e il cliente, con la riserva del rispetto
-delle regole professionali e deontologiche.
+[6] 1
+Art. 15a
+L’onorario dell’avvocato è retto dall’accordo tra l’avvocato e il cliente, con la riserva del
+rispetto delle regole professionali e deontologiche.
 2
 Per la determinazione dell’onorario l’avvocato ha riguardo alla complessità e all’importanza del caso, a
 valore e all’estensione della pratica, alla sua competenza professionale e alla sua responsabilità, al tempo e
@@ -220,15 +228,16 @@ L’avvocato è tenuto al segreto professionale ai sensi dell’art. 13 LLCA.
 Capitolo IV
 Organizzazione
 In generale
-Art. 177)
+[7]
+Art. 17
 L’Ordine degli avvocati, con i suoi organi, e il Tribunale di appello con la Camera per
 l’avvocatura e per il notariato garantiscono un corretto esercizio della professione, secondo le rispettive
 competenze fissate dalla presente legge.
 Autorità cantonale di sorveglianza
+
 Art. 18
 La sorveglianza ai sensi dell’art. 14 LLCA è esercitata dalla Camera per l’avvocatura e il
 notariato e dalla Commissione di disciplina dell’Ordine degli avvocati.
-
 I. Ordine degli avvocati
 Art. 19
 Gli avvocati iscritti al registro cantonale degli avvocati e che hanno domicilio o studio nel
@@ -243,15 +252,16 @@ collegialità fra gli avvocati e presta concorso all’autorità circa i problem
 2
 L’Ordine degli avvocati esercita il potere disciplinare non espressamente assegnato dalla presente legge
 ad altra autorità.
-3 8)
+3 [8]
 …
 Organi: in generale
-Art. 219)
+[9]
+Art. 21
 Gli organi dell’Ordine degli avvocati sono l’Assemblea dell’Ordine, il Consiglio dell’Ordine e la
 Commissione di disciplina.
 A. Assemblea
-1
-Art. 2210)
+[10] 1
+Art. 22
 L’Assemblea dell’Ordine è l’organo superiore dell’Ordine.
 2
 Essa si riunisce ordinariamente almeno una volta all’anno.
@@ -288,30 +298,37 @@ Art. 25
 Alla Commissione di disciplina vanno trasmessi tutti i reclami e le segnalazioni riguardanti le
 infrazioni commesse da avvocati.
 2
-Essa esercita quale istanza inferiore il potere disciplinare sugli avvocati e sui prati canti per tutte le
+Essa esercita quale istanza inferiore il potere disciplinare sugli avvocati e sui praticanti per tutte le
 violazioni da essi commesse alla LLCA, alla presente legge, e ad altre leggi cantonali e federali, al
-regolamento, alle norme deontologiche e allo statuto.11)
+[11]
+regolamento, alle norme deontologiche e allo statuto.
 3
 Le decisioni della Commissione di disciplina cresciute in giudicato sono equiparate a sentenze esecutive.
 D.
 Art. 26
+
+…
+
 Art. 27
 
-…12)
-…13)
+…
+
+[12]
+[13]
 
 E. Diritto suppletorio
 Art. 28
 Per tutto quanto non previsto dalla presente legge, l’Ordine degli avvocati si organizza
 liberamente e attribuisce liberamente le competenze nel proprio interno.
+
 II. Tribunale di appello
 Competenze
 1
 Art. 29
 Il Tribunale di appello emana il regolamento di cui all’art. 50 e rilascia i certificati di capacità.
+[14]
 2
-Esso approva gli statuti e le norme deontologiche e determina la copertura assicurativa minima. 14)
-
+Esso approva gli statuti e le norme deontologiche e determina la copertura assicurativa minima.
 III. Camera per l’avvocatura e il notariato
 Competenze
 1
@@ -332,16 +349,18 @@ conformemente all’art. 40;
 h)
 ammette all’uﬃcio di difensori dell’accusato e di patrocinatori della parte civile altri avvocati oppure
 professori di diritto delle università (art. 49 cpv. 5 e 71 cpv. 2 CPP).
-Competenza in materia disciplinare
-1
+IV. Commissione di ricorso
+[15]
+sulla magistratura
+[16]
 Art. 31
-La Camera per l’avvocatura e il notariato è l’autorità superiore in materia disciplinare.
-2
-Essa decide, quale ultima istanza cantonale, i ricorsi presentati contro le decisioni della Commissione di
-disciplina.
+Contro le decisioni della Camera per l’avvocatura e per il notariato è dato ricorso alla
+Commissione di ricorso sulla magistratura entro il termine di quindici giorni.
 Art. 32
 
-…15)
+…
+
+[17]
 Capitolo V
 Procedimento disciplinare
 
@@ -380,6 +399,7 @@ La Commissione di disciplina su richiesta o d’uﬃcio può ordinare la produzi
 documenti e sentire testimoni.
 2
 Di tutti gli atti di procedura deve essere tenuto verbale.
+
 Decisione
 1
 Art. 37
@@ -388,12 +408,9 @@ entro 30 giorni dalla chiusura dell’istruttoria.
 2
 Le tasse di giustizia e le spese sono devolute all’Ordine degli avvocati.
 Ricorso
-Art. 38
-
 1
-
+Art. 38
 Contro le decisioni della Commissione di disciplina è dato ricorso nel termine di 15 giorni
-
 dall’intimazione alla Camera per l’avvocatura e il notariato.
 2
 Il ricorso, debitamente motivato, va presentato in forma scritta.
@@ -409,7 +426,7 @@ il notariato.
 Questa riesamina d’uﬃcio le decisioni della Commissione di disciplina, indipendentemente dal diritto di
 ricorso di cui all’art. 38.
 3
-Accertati fondati motivi di modiﬁca della decisione, l a Camera per l’avvocatura e il notariato riapre il
+Accertati fondati motivi di modiﬁca della decisione, la Camera per l’avvocatura e il notariato riapre il
 procedimento disciplinare entro due mesi dal ricevimento della decisione; entro lo stesso termine ne dà
 comunicazione all’interessato e alla Commissione di disciplina. Quest’ultima deve essere sentita.
 4
@@ -440,7 +457,8 @@ Obbligo di notifica
 Art. 41
 Le autorità e i funzionari sono obbligati a notiﬁcare senza indugio alla Commissione di disciplina
 le violazioni della LLCA, delle disposizioni della presente legge, del relativo regolamento, delle norme
-deontologiche e dello statuto di cui hanno avuto conoscenza nell’esercizio delle loro funzioni.16)
+[18]
+deontologiche e dello statuto di cui hanno avuto conoscenza nell’esercizio delle loro funzioni.
 2
 Le sentenze penali contro avvocati vanno trasmesse dal magistrato che le ha prolate alla Commissione di
 disciplina e alla Camera per l’avvocatura e il notariato.
@@ -465,21 +483,28 @@ denuncia.
 3
 Se la Camera per l’avvocatura e il notariato avoca a sé la competenza della Commissione di disciplina,
 quest’ultima è tenuta a trasmetterle immediatamente l’incarto.
+
 Capitolo VI
 Procedimento di verifica delle note professionali
 Art. 44
+
+…
+
 Art. 45
 
-…17)
-…18)
-Capitolo VII
+…
 
+[19]
+[20]
+Capitolo VII
 Disposizioni penali
+
 Violazione del monopolio dell’avvocato
 1
 Art. 46
 Chi senza adempiere i requisiti della LLCA esercita la professione di avvocato nel Cantone
-Ticino è punito con la multa sino a fr. 20'000.--; in caso di recidiva la pena è la multa ﬁno a franchi 100'000.-.19)
+Ticino è punito con la multa sino a fr. 20'000.--; in caso di recidiva la pena è la multa ﬁno a franchi 100'000.[21]
+-.
 2
 Allegati scritti che recano la ﬁrma di un rappresentante non autorizzato a svolgere la professione di
 avvocato secondo i dettami della LLCA o di un praticante non iscritto all’elenco dei praticanti sono stralciati
@@ -489,9 +514,10 @@ Disposizioni varie
 Assenze, ricuse ed esclusione
 1
 Art. 47
-In mancanza di uno o più membri, l a Commissione di disciplina si completa a cura del
+In mancanza di uno o più membri, la Commissione di disciplina si completa a cura del
 presidente rispettivamente del vicepresidente in primo luogo con i supplenti e in caso di mancanza con altri
-membri dell’Ordine degli avvocati.20)
+[22]
+membri dell’Ordine degli avvocati.
 2
 I membri sono esclusi o possono essere ricusati per le cause previste dagli art. 26 e seguenti del Codice di
 procedura civile. La cognizione dei motivi di ricusazione spetta all’organo stesso, composto dei membri non
@@ -510,8 +536,9 @@ L’iscrizione al registro cantonale o all’albo pubblico, la rinuncia all’is
 sono pubblicate sul Foglio uﬃciale. La sospensione temporanea dell’esercizio della professione vi può
 essere pubblicata se le circostanze lo esigono.
 Regolamento
+[23]
 1
-Art. 5021)
+Art. 50
 Il Tribunale di appello emana il regolamento di applicazione della presente legge, che
 comprenderà segnatamente le disposizioni concernenti gli esami e l’autorità esaminatrice (art. 9 cpv. 4), le
 condizioni dell’aﬃdamento di difese e patrocini d’uﬃcio ai praticanti (art. 13 cpv. 2), ulteriori norme
@@ -532,6 +559,7 @@ del 15 marzo 1983 rimangono valide per sei mesi dall’entrata in vigore della p
 2
 L’avvocato che intende iscriversi nel registro cantonale degli avvocati deve inoltrare alla Camera per
 l’avvocatura e il notariato l’istanza corredata dai dati e dai documenti previsti dagli art. 5 lett. a-d e 8 LLCA
+
 entro sei mesi dall’entrata in vigore della presente legge. Decorso infruttuoso tale termine, l’iscrizione
 nell’attuale albo degli avvocati non ha più rilevanza giuridica.
 3
@@ -544,96 +572,57 @@ Entrata in vigore
 Art. 52
 Trascorsi i termini per l’esercizio del diritto di referendum la presente legge, unitamente al suo
 allegato, è pubblicata nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed entra immediatamente in
-
-vigore.22)
+[24]
+vigore.
 
 Pubblicata nel BU 2002, 365.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+[10]
+[11]
+[12]
+[13]
+[14]
+[15]
+[16]
+[17]
+[18]
+[19]
+[20]
+[21]
+[22]
+[23]
+[24]
 
 Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 18.
-
-2)
-
 Lett. modificata dalla L 10.3.2008; in vigore dal 2.5.2008 - BU 2008, 221.
-
-3)
-
 Lett. modificata dalla L 30.1.2007; in vigore dal 23.3.2007 - BU 2007, 111.
-
-4)
-
 Cpv. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-
-5)
-
 Cpv. modificato dalla L 3.11.2003; in vigore dal 30.12.2003 - BU 2003, 440.
-
-6)
-
 Art. introdotto dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-
-7)
-
 Art. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-
-8)
-
 Cpv. abrogato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-
-9)
-
 Art. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-
-10)
-
 Art. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-
-11)
-
 Cpv. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-
-12)
-
 Art. abrogato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-
-13)
-
 Art. abrogato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-
-14)
-
 Cpv. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-
-15)
-
+Nota marginale modificata dalla L 21.10.2009; in vigore dal 15.12.2009 - BU 2009, 545.
+Art. modificato dalla L 21.10.2009; in vigore dal 15.12.2009 - BU 2009, 545.
 Art. abrogato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-
-16)
-
 Cpv. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-
-17)
-
 Art. abrogato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-
-18)
-
 Art. abrogato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-
-19)
-
 Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 18.
-
-20)
-
 Cpv. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-
-21)
-
 Art. modificato dalla L 24.10.2007; in vigore dal 1.1.2008 - BU 2007, 754.
-
-22)
-
 Entrata in vigore: 8 novembre 2002 - BU 2002, 315.
