@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 5 10"
 title: "Loi sur la procédure administrative"
 lang: "fr"
-version: "2009-11-01"
-source: "https://www.lexfind.ch/tolv/174038/fr"
+version: "2009-12-15"
+source: "https://www.lexfind.ch/tolv/174039/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31296"
 format: "pdf"
 ---
@@ -152,6 +152,20 @@ Chapitre III Etablissement des faits
 Section 1 Principes
 Art. 18 Procédure écrite
 La procédure administrative est en principe écrite, toutefois si le règlement et la nature de l’affaire le requièrent, l’autorité peut procéder oralement.
+Art. 18A(17) Communication électronique
+1 La communication électronique entre les parties, les tiers et les autorités est admise.
+2 Elle respecte les principes suivants :
+a) la sécurité des communications;
+b) la coordination avec les normes édictées par la Confédération;
+c) la protection de la bonne foi.
+3 L'autorité ne peut imposer la communication électronique aux parties ou aux tiers. Une partie peut renoncer en tout temps à la communication électronique.
+4 Le Conseil d’Etat fixe, par voie réglementaire :
+a) les domaines dans lesquels la communication électronique est admise;
+b) le format de la communication électronique, qui peut être soumise à des exigences différentes selon les domaines;
+c) les modalités d'obtention de l'accord des parties ou des tiers pour adopter la communication électronique.
+5 Lorsque les parties et l’autorité utilisent la communication électronique, les exigences de la forme écrite et de la signature manuscrite posées par le droit cantonal ne s’appliquent pas.
+6 La communication électronique ne s’applique pas à la procédure de recours (articles 57 à 89), ni à la procédure devant le Tribunal cantonal des assurances sociales (articles 89A à
+89I).
 Art. 19 Maxime d’office
 L’autorité établit les faits d’office. Elle n’est pas limitée par les allégués et les offres de preuves des parties.
 Art. 20 Etablissement des faits
@@ -160,6 +174,7 @@ Art. 20 Etablissement des faits
 a) documents;
 b) interrogatoires et renseignements des parties;
 c) témoignages et renseignements de tiers;
+
 d) examen par l’autorité;
 e) expertise.
 3 Les mesures probatoires effectuées dans le cadre d’une procédure contentieuse font l’objet de procès-verbaux signés par la personne chargée d’instruire, le cas échéant par le
@@ -173,7 +188,6 @@ Section 2 Coopération des parties
 Art. 22 Coopération des parties
 Les parties sont tenues de collaborer à la constatation des faits dans les procédures qu’elles introduisent elles-mêmes, dans celles où elles y prennent des conclusions indépendantes
 ainsi que dans les autres cas prévus par la loi.
-
 Art. 23 Interrogatoire des parties
 Les parties dont l’interrogatoire a été ordonné comparaissent personnellement; les personnes morales désignent pour être interrogées une personne physique ayant la qualité d’organe
 et qui a personnellement connaissance des faits de la cause.
@@ -244,6 +258,7 @@ moins qu’elles ne puissent ou ne doivent s’en abstenir au regard d’un autr
 de déposer. Elles peuvent déposer si elles sont dûment déliées de leur secret. Elles sont dans l’obligation de témoigner sur les faits constatés par un acte authentique auquel elles ont
 été parties ou auquel elles ont participé comme notaire ou témoin instrumentaire si l’exactitude de ces faits est contestée.
 Art. 33(2)
+
 Art. 34 Exhortation
 Après avoir invité le témoin à déclarer :
 a) ses nom, prénoms, date de naissance, profession et demeure;
@@ -258,7 +273,6 @@ Art. 35 Audition
 3 Après chaque déposition, le témoin est invité à signer le procès-verbal.
 Art. 36 Indemnités
 Le témoin peut obtenir le remboursement de ses frais de déplacement ainsi qu’une indemnité équitable qui tient compte de l’état ou profession du témoin, de l’éloignement de son
-
 domicile et du temps qu’a duré l’enquête.
 
 Section 6 Examen par l’autorité
@@ -318,8 +332,10 @@ l’affaire et lui a donné en outre l’occasion de s’exprimer et de proposer
 
 Chapitre V Contenu et notification des décisions
 Art. 46 Contenu et notification des décisions
-1 Les décisions doivent être désignées comme telles, motivées et signées, et indiquer les voies ordinaires et délais de recours.
-2 Les décisions sont notifiées aux parties, le cas échéant à leur domicile élu auprès de leur mandataire, par écrit.
+1 Les décisions doivent être désignées comme telles, motivées et signées, et indiquer les voies et délais de recours. En cas de communication électronique au sens de l’article 18A,
+une signature manuscrite n’est pas exigée. (17)
+2 Les décisions sont notifiées aux parties, le cas échéant à leur domicile élu auprès de leur mandataire, par écrit. Elles peuvent être notifiées par voie électronique aux parties qui ont
+expressément accepté cette forme de communication. Le Conseil d’Etat règle les modalités de la notification électronique par voie réglementaire. (17)
 3 Si la nature de l’affaire l’exige, la décision est communiquée verbalement et confirmée par écrit si une partie le requiert dans les 5 jours. Le délai de recours ne court qu’à partir de
 cette confirmation.
 4 Lorsque l’adresse du destinataire est inconnue, la notification a lieu par publication; il en va de même lorsque l’affaire concerne un grand nombre de parties.
@@ -404,6 +420,7 @@ c) le Conseil d’Etat, s’agissant de décisions émanant des organes des comm
 d) les organes compétents des communes, établissements et corporations de droit public lorsqu’ils allèguent une violation de l’autonomie que leur garantit la loi et la constitution;
 e) les autorités, personnes et organisations auxquelles la loi reconnaît le droit de recourir.
 2 Lorsque la loi prévoit plus d'une instance cantonale de recours, l'autorité administrative a qualité pour recourir devant la juridiction administrative supérieure. (16)
+
 Art. 61 Motifs du recours
 1 Le recours peut être formé :
 a) pour violation du droit y compris l’excès et l’abus du pouvoir d’appréciation;
@@ -420,7 +437,6 @@ c) 6 jours en matière de votations et d’élections.
 2 Si la décision indique, par erreur, un délai supérieur au délai légal, le recours peut être formé jusqu’à l’expiration du délai indiqué.
 3 Le délai court dès le lendemain de la notification de la décision. (15)
 4 La décision qui n'est remise que contre la signature du destinataire ou d'un tiers habilité est réputée reçue au plus tard 7 jours après la première tentative infructueuse de
-
 distribution.(15)
 5 Lorsqu’une personne à qui une décision devait être notifiée ne l’a pas reçue, sans sa faute, le délai de recours court du jour où cette personne a eu connaissance de la décision. (15)
 6 Une partie peut recourir en tout temps pour déni de justice ou retard non justifié si l’autorité concernée ne donne pas suite rapidement à la mise en demeure prévue à l’article 4, alinéa
@@ -484,6 +500,7 @@ raisons avant l’expiration du premier délai.
 Chapitre III Suspension et reprise de la procédure
 Art. 78 Motif de la suspension
 L’instruction du recours est suspendue par :
+
 a) la requête simultanée de toutes les parties;
 b) le décès d’une partie;
 c) la faillite d’une partie;
@@ -501,7 +518,6 @@ Il y a lieu à révision lorsque, dans une affaire réglée par une décision d�
 a) qu’un crime ou un délit, établi par une procédure pénale ou d’une autre manière, a influencé la décision;
 b) que des faits ou des moyens de preuve nouveaux et importants existent, que le recourant ne pouvait connaître ou invoquer dans la procédure précédente;
 c) que, par inadvertance, la décision ne tient pas compte de faits invoqués et établis par pièce;
-
 d) que la juridiction n’a pas statué sur certaines conclusions des parties de manière à commettre un déni de justice formel;
 e) que la juridiction qui a statué n’était pas composée comme la loi l’ordonne ou que les dispositions sur la récusation ont été violées.
 Art. 81 Demande
@@ -527,8 +543,8 @@ La juridiction qui a statué peut rectifier, en tout temps, les fautes de rédac
 
 Chapitre V Dispositions diverses
 Art. 86(15) Avances et sûretés
-1 La juridiction invite le recourant à faire une avance ou à fournir des sûretés destinées à couvrir les frais de procédure et les émoluments présumables, et en fait dépendre l'examen du
-recours. Elle fixe à cet effet un délai suffisant.
+1 La juridiction invite le recourant à faire une avance ou à fournir des sûretés destinées à couvrir les frais de procédure et les émoluments présumables. Elle fixe à cet effet un délai
+suffisant.(17)
 2 Si l'avance n'est pas faite dans le délai imparti, la juridiction déclare le recours irrecevable.
 Art. 87 Frais et émoluments
 1 La juridiction administrative qui rend la décision statue sur les frais de procédure et émoluments.
@@ -565,6 +581,7 @@ a) du 7 e jour avant Pâques au 7 e jour après Pâques inclusivement;
 b) du 15 juillet au 15 août inclusivement;
 c) du 18 décembre au 2 janvier inclusivement. (15)
 Art. 89D(9) Huis clos
+
 Le Tribunal cantonal des assurances sociales peut ordonner le huis clos dans tous les cas où il l'estime opportun.
 Art. 89E (9) Pouvoir de décision
 Le Tribunal cantonal des assurances sociales peut réformer au détriment du recourant la décision attaquée ou accorder plus que le recourant n'avait demandé. Il doit préalablement
@@ -579,7 +596,6 @@ vieillesse, survivants et invalidité, du 25 juin 1982, ainsi que de la loi féd
 2 Dans les causes relevant de la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité, du 25 juin 1982, les jugements sont communiqués au Secrétariat
 d'Etat à l'économie.
 Art. 89H(9) Frais et indemnité de procédure
-
 1 Sous réserve de l'alinéa 4, la procédure est gratuite. (12) Toutefois, les débours et un émolument peuvent être mis à la charge de la partie qui agit de manière téméraire ou témoigne
 de légèreté. Le Tribunal cantonal des assurances sociales statue dans les limites établies par règlement du Conseil d'Etat.
 2 Les débours sont avancés par le greffe. Toutefois, l'avance des frais d'expertise peut être requise de la part de l'assureur lorsque l'état de son dossier rend une telle mesure
@@ -658,8 +674,10 @@ Entrée en vigueur
 01.01.2009
 
 26.06.2009
+09.10.2009
 
 01.11.2009
+15.12.2009
 
 Modifications :
 1. a. : 62 (ATF non publié)
@@ -682,3 +700,4 @@ n.t. : 9/1, 15/2b
 n.t. : 7, 15/2b, 57/c, 63/3, 63/4, 63/5, 86, 89C/c;
 a. : 58
 16. n. : 60/2
+17. n. : 18A; n.t. : 46/1, 46/2, 86/1
