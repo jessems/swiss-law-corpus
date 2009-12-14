@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "910.100"
 title: "Legge sull’agricoltura"
 lang: "it"
-version: "2009-04-10"
-source: "https://www.lexfind.ch/tolv/181273/it"
+version: "2009-12-15"
+source: "https://www.lexfind.ch/tolv/181277/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32135"
 format: "pdf"
 ---
+
+8.1.1.1: L sull'agricoltura - 3 dicembre 2002
 
 8.1.1.1
 Legge
@@ -106,7 +108,8 @@ r)
 la trasformazione o l’ampliamento moderato - se gli ediﬁci e gli impianti esistenti non oﬀrono lo spazio
 suﬃciente per l’insediamento di un’azienda accessoria non agricola - di ediﬁci di economia rurale per
 installare un’azienda accessoria agrituristica e la costruzione di nuovi ediﬁci in zona ediﬁcabile per
-l’agriturismo.1)
+[1]
+l’agriturismo.
 Beneficiari
 1
 Art. 7
@@ -136,7 +139,8 @@ o sotto altra forma giuridica che eseguono opere aventi anche interessi agricoli
 saranno commisurati all’interesse agricolo dell’opera.
 5
 Per le aziende accessorie agrituristiche l’operatore deve essere gestore di un’azienda ai sensi dell’articolo
-5 o 7 della legge federale del 4 ottobre 1991 sul diritto fondiario rurale.2)
+[2]
+5 o 7 della legge federale del 4 ottobre 1991 sul diritto fondiario rurale.
 Modalità
 1
 Art. 8
@@ -152,10 +156,13 @@ rivestire anche la forma di un contributo forfetario.
 Il Consiglio di Stato stabilisce un elenco delle opere che possono beneﬁciare degli aiuti agli investimenti
 nonché i criteri per determinare le aliquote del contributo e la quota parte del tasso d’interesse assunto.
 4
-Per gli investimenti giusta l’art. 6 lett. n) può essere concesso solo l’aiuto previsto nell’art. 8 cpv. 1 lett. b).
 
+4
+
+Per gli investimenti giusta l’art. 6 lett. n) può essere concesso solo l’aiuto previsto nell’art. 8 cpv. 1 lett. b).
 Capitolo IV
 Promozione dello smercio e della qualità dei prodotti agricoli
+
 Misure promozionali
 1
 Art. 9
@@ -227,8 +234,8 @@ Le decisioni di tassazione cresciute in giudicato sono pariﬁcate alle sentenze
 LEF.
 Capitolo V
 Provvedimenti complementari
-Avvicendamento generazionale generale
 
+Avvicendamento generazionale generale
 Art. 15
 Allo scopo di facilitare l’avvicendamento generazionale il Cantone può accordare contributi alle
 aziende agricole del Cantone.
@@ -292,6 +299,25 @@ per i quali vengono versati i contributi di declività generali federali.
 3
 Il Consiglio di Stato ﬁssa il contributo di superﬁcie per ettaro. Esso non può essere superiore a quello
 federale.
+Contributi per la qualità ecologica
+[3]
+1
+Art. 20a
+Al ﬁne di conservare e favorire la varietà naturale delle specie, il Cantone, con la
+Confederazione, promuove, mediante aiuti ﬁnanziari, superﬁci di compensazione ecologica di qualità
+biologica superiore e l’interconnessione di superﬁci di compensazione ecologica sulla superﬁcie agricola
+utile.
+2
+Ottengono i contributi i gestori che hanno diritto ai pagamenti diretti conformemente all’ordinanza del 7
+dicembre 1998 sui pagamenti diretti, per la gestione di fondi situati in Ticino.
+3
+Sono versati contributi per le superﬁci di compensazione ecologica che rispondono alle esigenze federali e
+cantonali in materia di qualità ecologica.
+4
+L’entità degli aiuti ﬁnanziari cantonali corrisponde al 20 per cento dei contributi computabili di cui all’art. 7
+cpv. 2 dell’ordinanza sul promovimento regionale della qualità e dell’interconnessione delle superﬁci di
+
+compensazione ecologica nell’agricoltura del 4 aprile 2001.
 Agricoltura biologica
 1
 Art. 21
@@ -311,9 +337,6 @@ Art. 22
 La vendita e l’aﬃtto di contingenti di produzione del latte da parte dei titolari sottostanno
 all’obbligo di notifica.
 2
-
-2
-
 La lista dei contingenti in vendita o in aﬃtto deve essere pubblicata sul Foglio uﬃciale del Cantone Ticino
 per il tramite della Sezione agricoltura.
 Fecondazione artificiale
@@ -360,13 +383,15 @@ del bestiame
 1
 Art. 27
 Il Cantone sostiene le casse di assicurazione del bestiame bovino, ovino e caprino con un
-contributo annuo forfetario, determinato annualmente dal Consiglio di Stato.3)
+[4]
+contributo annuo forfetario, determinato annualmente dal Consiglio di Stato.
 2
 Per beneﬁciare del contributo le casse devono avere almeno 10 proprietari di bestiame aﬃliati o 100 unità
 di bestiame grosso (UBG).
 Capitolo VII
 Aiuto in caso di calamità, protezione dei raccolti
 Azioni di aiuto in caso di calamità
+
 Art. 28
 Il Consiglio di Stato prende sollecitamente le misure necessarie per contenere i danni non
 assicurabili causati alla produzione agricola da calamità naturali.
@@ -385,7 +410,6 @@ Art. 30
 Nell’interesse della conservazione dell’agricoltura o se lo stato d’abbandono del terreno
 pregiudica particolarmente l’ambiente, il proprietario fondiario deve tollerare gratuitamente la gestione di
 terreni incolti.
-
 Capitolo VIII
 Organizzazioni agricole
 Unione contadini ticinesi
@@ -436,12 +460,14 @@ materia di agricoltura, con facoltà di delega delle proprie competenze alle ist
 2
 L’esecuzione può essere delegata alle organizzazioni dei produttori o di categoria.
 Prestazioni finanziarie
+[5]
 1
-Art. 374)
-Lo Stato garantisce le prestazioni ﬁnanziarie, quando l a Confederazione subordina alla
+Art. 37
+Lo Stato garantisce le prestazioni ﬁnanziarie, quando la Confederazione subordina alla
 partecipazione del Cantone la concessione di contributi e crediti federali.
 2
 Il Consiglio di Stato deﬁnisce l’ammontare del sussidio cantonale ﬁno a concorrenza dell’importo massimo
+
 sussidiabile secondo la legislazione federale in materia.
 3
 L’impegno ﬁnanziario per gli aiuti previsti dai capitoli IV a VIII della presente legge è determinato
@@ -462,9 +488,6 @@ Art. 39
 I beneﬁciari di contributi e crediti sono responsabili della corretta manutenzione e dell’uso
 razionale delle opere e attrezzature realizzate con l’aiuto dello Stato.
 2
-
-2
-
 I beneﬁciari di contributi sono tenuti al rispetto delle norme particolari relative all’ottenimento dei contributi
 federali o cantonali specifici.
 Tasse e spese
@@ -485,14 +508,16 @@ d) quando per motivi ingiustificati, si verifica un cambiamento di destinazione 
 2
 L’obbligo di restituzione si estingue dopo un periodo di venti anni per le costruzioni rurali e dopo dieci anni
 per le attrezzature.
-3 5)
+3 [6]
 …
 Ipoteca legale
 Art. 42
 A garanzia della restituzione di cui all’articolo 41 è riconosciuta allo Stato un’ipoteca legale,
 secondo l’articolo 836 CCS, con l’obbligo di iscrizione a Registro fondiario.
 Rimedi di diritto
-Art. 42a6) Contro le decisioni del Dipartimento in materia di miglioramenti strutturali sussidiati è dato
+[7]
+Art. 42a
+Contro le decisioni del Dipartimento in materia di miglioramenti strutturali sussidiati è dato
 ricorso al Consiglio di Stato, le cui decisioni sono impugnabili davanti al Tribunale cantonale amministrativo.
 Disposizioni penali
 1
@@ -516,6 +541,7 @@ la promozione ai sensi dell’art. 10.
 Organizzazioni accreditate
 Art. 46
 La misura relativa alle organizzazioni accreditate (art. 35 cpv. 1) è applicabile al più tardi 3 anni
+
 dopo l’entrata in vigore della presente legge.
 Abrogazione
 Art. 47
@@ -531,35 +557,28 @@ Entrata in vigore
 Art. 48
 La presente Legge, trascorsi i termini per l’esercizio del diritto di referendum, è pubblicata nel
 Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
+[8]
 2
-Il Consiglio di Stato ne fissa la data dell’entrata in vigore. 7)
+Il Consiglio di Stato ne fissa la data dell’entrata in vigore.
 
 Pubblicato nel BU 2003, 129.
 
-Note:
-1)
+[1]
+[2]
 
 Lett. introdotta dalla L 20.3.2007; in vigore dal 15.5.2007 - BU 2007, 271.
 
-2)
-Cpv. modiﬁcato dalla L 17.2.2009; in vigore dal 10.4.2009 - BU 2009, 177; precedente modiﬁca:
-BU 2007, 271.
-3)
-
+Cpv. modiﬁcato dalla L 17.2.2009; in vigore dal 10.4.2009 - BU 2009, 177; precedente modiﬁca: BU 2007,
+271.
+[3]
+Art. introdotto dalla L 20.10.2009; in vigore dal 15.12.2009 - BU 2009, 542.
+[4]
 Cpv. modificato dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 173.
-
-4)
-
+[5]
 Art. modificato dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 173.
-
-5)
-
+[6]
 Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
-
-6)
-
+[7]
 Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 37.
-
-7)
-
+[8]
 Entrata in vigore: 1° gennaio 2003 - BU 2003, 137.
