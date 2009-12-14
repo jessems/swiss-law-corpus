@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "701.100"
 title: "Legge cantonale di applicazione della legge federale sulla pianificazione del territorio"
 lang: "it"
-version: "2009-01-27"
-source: "https://www.lexfind.ch/tolv/120251/it"
+version: "2009-12-15"
+source: "https://www.lexfind.ch/tolv/120257/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21769"
 format: "pdf"
 ---
+
+7.1.1.1: L cantonale d’applicazione della legge federale sulla pianificazione del territorio - 23 maggio 1990
 
 7.1.1.1
 Legge
@@ -83,10 +85,12 @@ Art. 8
 possesso di qualifiche.
 2Il Consiglio di Stato stabilisce i requisiti minimi e le modalità per il riconoscimento della qualifica.
 3Le relative decisioni del Consiglio di Stato sono impugnabili al Tribunale cantonale amministrativo entro
-quindici giorni dall’intimazione.1)
+[1]
+quindici giorni dall’intimazione.
 Competenze
 a) del Consiglio di Stato
-Art. 92)
+[2]
+Art. 9
 Il Consiglio di Stato coordina le attività d’incidenza territoriale dello Stato, elabora gli studi
 necessari a tale scopo e assicura un’adeguata consulenza agli enti incaricati di compiti pianificatori.
 b) del Dipartimento
@@ -101,7 +105,8 @@ Art. 11
 pianificazione del territorio ai sensi della legge federale.
 2Essa assicura un’adeguata consulenza agli enti incaricati di compiti pianificatori.
 TITOLO II
-Disposizioni generali3)
+[3]
+Disposizioni generali
 CAPITOLO I
 Piano direttore cantonale
 Definizione e relazione con le altre pianificazioni
@@ -131,13 +136,15 @@ stabiliscono gli indirizzi cantonali delle singole politiche settoriali di incid
 d’incidenza territoriale e precisano se si tratta di dati acquisiti, risultati intermedi o informazioni preliminari. Il
 coordinamento è stabilito in considerazione degli obiettivi e dei principi pianiﬁcatori della legge federale,
 come pure degli obiettivi pianificatori cantonali di cui al capoverso 1.
-3...4)
+
+3...[4]
 
 Procedura di approvazione
 I. Allestimento del progetto,
 informazione, consultazione e partecipazione
+[5]
 1Il Consiglio di Stato allestisce il progetto di piano direttore. La popolazione viene
-Art. 155)
+Art. 15
 periodicamente informata sull’elaborazione dello stesso.
 2Nel corso dell’allestimento del progetto di piano direttore devono essere consultati i comuni e le regioni,
 assegnando loro un termine per presentare osservazioni o proposte pianificatorie.
@@ -150,56 +157,66 @@ osservazioni o proposte pianificatorie al Consiglio di Stato.
 state recepite nel progetto di piano direttore, vi è data risposta, globale o singola, in un rapporto scritto
 allegato al piano pubblicato.
 II. Adozione degli obiettivi pianificatori cantonali
-Art. 166)
+[6]
+Art. 16
 Il Consiglio di Stato sottopone gli obiettivi pianiﬁcatori cantonali al Gran Consiglio, il quale li
 adotta con decreto legislativo di carattere obbligatorio generale, sottoposto a referendum facoltativo.
 Art. 17
 
-...7)
+...
+
+[7]
 
 III. Adozione delle schede di coordinamento
 e delle rappresentazione grafiche
-1. Dati acquisiti8)
+[8]
+1. Dati acquisiti
 1Le schede di coordinamento e le rappresentazioni graﬁche di categoria dato acquisito sono
 Art. 18
-adottate dal Consiglio di Stato e pubblicate per un periodo di trenta giorni presso le cancellerie comunali.9)
+[9]
+adottate dal Consiglio di Stato e pubblicate per un periodo di trenta giorni presso le cancellerie comunali.
 2La pubblicazione è annunciata almeno dieci giorni prima agli albi comunali, nel Foglio Uﬃciale e attraverso
 gli organi di informazione pubblica del Cantone.
 3I Comuni, gli altri enti pubblici e le Regioni interessate possono presentare ricorso al Gran Consiglio contro
 il contenuto delle stesse entro trenta giorni dalla scadenza del termine di pubblicazione.
 4
 Il Consiglio di Stato trasmette i ricorsi con le relative osservazioni al Gran Consiglio, al più tardi entro tre
-mesi dalla scadenza del termine di ricorso.10)
+[10]
+mesi dalla scadenza del termine di ricorso.
 5
 Il Gran Consiglio li esamina e decide in via deﬁnitiva, al più tardi entro sei mesi dalla trasmissione delle
-osservazioni del Consiglio di Stato e, in ogni caso, entro un anno dalla scadenza del termine di ricorso.11)
+[11]
+osservazioni del Consiglio di Stato e, in ogni caso, entro un anno dalla scadenza del termine di ricorso.
 2. Risultati intermedi e informazioni preliminari
-Art. 1912) Le schede di coordinamento e le rappresentazioni di graﬁche di categoria risultato intermedio e
-informazione preliminare sono adottate dal Consiglio di Stato.
+[12]
+Art. 19
+Le schede di coordinamento e le rappresentazioni di graﬁche di categoria risultato intermedio
+e informazione preliminare sono adottate dal Consiglio di Stato.
 IV. Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum gli obiettivi pianiﬁcatori cantonali
 Art. 20
 entrano immediatamente in vigore.
 2Le schede di coordinamento e le rappresentazioni graﬁche di categoria dato acquisito entrano in vigore
 con la loro crescita in giudicato, quelle di categoria informazione preliminare e risultato intermedio con
-l’adozione del Consiglio di Stato.13)
-3...14)
+[13]
+l’adozione del Consiglio di Stato.
+3...[14]
 V. Approvazione del Consiglio federale
 Art. 21
 Gli obiettivi pianiﬁcatori cantonali, le schede di coordinamento e le rappresentazioni graﬁche
 sono in seguito sottoposti al Consiglio federale per approvazione.
 Effetti e misure di salvaguardia
+
 1Il piano direttore vincola le autorità e le Regioni.
 Art. 22
 2I piani regolatori e i programmi di sviluppo delle Regioni in contrasto con i disposti del piano direttore
 devono esservi uniformati entro il termine stabilito dal Consiglio di Stato.
 3Il Consiglio di Stato può stabilire zone di pianiﬁcazione in corrispondenza delle parti di piano regolatore che
 devono essere modificate, osservando la procedura stabilita dagli articoli 61 e seguenti.
-
 4Nel periodo che intercorre tra la pubblicazione dei documenti che costituiscono il piano direttore e la loro
-
 entrata in vigore non possono essere intrapresi atti pianiﬁcatori o opere pubbliche in evidente contrasto con
 le previsioni del piano.
+
 Durata, verifica, modifiche e adattamenti
 1Il piano direttore ha una durata indeterminata. Esso è sottoposto a veriﬁca globale, di regola,
 Art. 23
@@ -241,7 +258,7 @@ a) in generale
 1Il piano regolatore si compone di un rapporto di pianiﬁcazione, di rappresentazioni graﬁche, di
 Art. 26
 norme di attuazione e di un programma di realizzazione.
-2Il rapporto di pianificazione e il programma di realizzazione hanno valore indicativo. 15)
+2Il rapporto di pianificazione e il programma di realizzazione hanno valore indicativo. [15]
 b) rapporto di pianificazione
 Art. 27
 Il rapporto di pianiﬁcazione espone il riassunto delle analisi, l’elenco dei problemi e degli obiettivi
@@ -254,15 +271,17 @@ Art. 28
 – piano del traffico
 – piano delle attrezzature e costruzioni di interesse pubblico
 – piano indicativo dei servizi pubblici.
+
 2Esse fissano in particolare:
-a. le zone ediﬁcabili destinate all’abitazione e al lavoro. La destinazione di queste zone può ulteriormente
+
+a.
+
+le zone ediﬁcabili destinate all’abitazione e al lavoro. La destinazione di queste zone può ulteriormente
 essere precisata e limitata dal Comune; segnatamente possono essere previste zone per residenza
 esclusivamente o parzialmente primarie o secondarie, zone industriali o artigianali con adeguati servizi.
 All’interno delle zone possono essere previsti ulteriori vincoli o agevolazioni per particolari forme di
 utilizzazione quali quelle destinate al turismo o allo svago;
-
 b.
-
 i fondi destinati a zone ediﬁcabili d’interesse comunale, come pure i fondi riservati agli alloggi a
 carattere sociale e a pigioni moderate;
 c.
@@ -291,8 +310,7 @@ o.
 la rete dei servizi pubblici, in particolare degli acquedotti, fognature ed elettrodotti e per
 l’approvvigionamento in energia, ﬁssando la distinzione in opere di urbanizzazione generale e
 particolare;
-p.
-la rete delle vie di comunicazione per i mezzi di trasporto pubblici e privati con la precisazione delle
+p. la rete delle vie di comunicazione per i mezzi di trasporto pubblici e privati con la precisazione delle
 linee di arretramento, le vie ciclabili e pedonali, i sentieri e i posteggi pubblici;
 q.
 le misure di protezione dell’ambiente e l’attribuzione, alle singole zone di utilizzazione, dei gradi di
@@ -306,7 +324,8 @@ b.
 le regole particolari sull’utilizzazione e i parametri edilizi per ogni singola zona comprese quelle
 destinate ad edifici e attrezzature pubbliche;
 c. la regolamentazione dei posteggi privati, delle aree di svago e di ricreazione annesse agli ediﬁci e delle
-aree verdi e alberate; rimangono riservate le disposizioni cantonali sui posteggi privati.16)
+[16]
+aree verdi e alberate; rimangono riservate le disposizioni cantonali sui posteggi privati.
 d. l’obbligo di corrispondere un conveniente contributo quando la formazione di posteggi, di aree di svago
 o di aree a verde fosse oggettivamente impossibile o pianificatoriamente inopportuna;
 e. la distanza minima delle costruzioni dal bosco;
@@ -329,10 +348,14 @@ bellezza e la caratteristica del paesaggio;
 e. le distanze inferiori a quelle previste dalla legge cantonale di applicazione e complemento del codice
 civile svizzero per le piante fruttifere e d’alto fusto e le siepi vive limitatamente alle zone edificabili;
 f. la rimozione delle piantagioni in contrasto con le distanze previste, a richiesta del vicino, entro il termine
+
+g.
+h.
+
 di un anno dal loro collocamento a stabile dimora;
-g. le regole da osservare durante la costruzione per garantire la tutela della sicurezza, della salubrità e
+le regole da osservare durante la costruzione per garantire la tutela della sicurezza, della salubrità e
 della quiete pubblica;
-h. il disciplinamento dell’ediﬁcabilità dei centri d’acquisto-vendita con una superﬁcie di vendita inferiore a
+il disciplinamento dell’ediﬁcabilità dei centri d’acquisto-vendita con una superﬁcie di vendita inferiore a
 quella prevista dall’art. 69, se la situazione locale lo esige e se non vi è contrasto con gli obiettivi della
 pianificazione cantonale.
 
@@ -345,12 +368,14 @@ Vincoli per opere sovraccomunali
 Art. 31
 di speciali vincoli per l’esecuzione di opere di interesse regionale o cantonale come strade, scuole, case per
 anziani, zone a verde o di svago, impianti per la protezione dell’ambiente, come pure restrizioni per la
-protezione della natura, del paesaggio e dei monumenti.17)
+[17]
+
+protezione della natura, del paesaggio e dei monumenti.
 2Il piano regolatore deve menzionare esattamente le restrizioni legali della proprietà costituite a favore dello
 Stato o di altri enti.
-1
-
-Art. 31a18) Al ﬁne di migliorare le condizioni di mobilità e la qualità dell'ambiente, il Cantone emana
+[18] 1
+Art. 31a
+Al ﬁne di migliorare le condizioni di mobilità e la qualità dell'ambiente, il Cantone emana
 disposizioni che determinano il numero dei posteggi sui fondi privati.
 2
 Il Consiglio di Stato, sentita un'apposita commissione consultiva, adotta un regolamento cantonale, che
@@ -381,8 +406,9 @@ protezione possono presentare osservazioni o proposte pianiﬁcatorie entro un t
 giorni. Il Municipio esamina le osservazioni e le proposte pianiﬁcatorie nell’ambito dell’elaborazione del
 piano.
 b) esame preliminare
+[19]
 1Il Municipio sottopone al Dipartimento una proposta d’indirizzo del piano regolatore per una
-Art. 3319)
+Art. 33
 veriﬁca d’ordine generale. Il Dipartimento si esprime sulla congruenza con gli obiettivi della pianiﬁcazione
 del territorio e sul coordinamento con il piano direttore e con le pianificazioni dei comuni vicini.
 2Il regolamento ﬁssa la procedura ed indica quali documenti devono essere presentati per l’esame
@@ -393,22 +419,25 @@ c) adozione e pubblicazione
 1Il piano regolatore è adottato dall’Assemblea o dal Consiglio comunale.
 Art. 34
 2Il Municipio procede sollecitamente alla sua pubblicazione presso la cancelleria comunale per il periodo di
-trenta giorni.20)
+[20]
+trenta giorni.
+
 3La pubblicazione è annunciata almeno dieci giorni prima agli albi comunali, nel Foglio Uﬃciale e nei
+
 quotidiani del Cantone.
 d) ricorsi al Consiglio di Stato
 1Contro il contenuto del piano è dato ricorso al Consiglio di Stato entro quindici giorni dalla
 Art. 35
 scadenza del termine di pubblicazione.
 2Sono legittimati a ricorrere:
-
 a. ogni cittadino attivo nel Comune;
 b. ogni altra persona o ente che dimostri un interesse degno di protezione.
 3I ricorsi devono essere presentati per mezzo del Municipio.
 e) trasmissione degli atti
-1Contestualmente alla pubblicazione, il Municipio trasmette al Consiglio di Stato gli atti relativi
-Art. 3621)
-al piano regolatore.
+[21]
+1Contestualmente alla pubblicazione, il Municipio trasmette al Consiglio di Stato gli atti
+Art. 36
+relativi al piano regolatore.
 2Il regolamento indica quali documenti devono far parte dell’incarto da trasmettere.
 3Entro sei mesi dalla scadenza del termine di pubblicazione del piano, il Municipio trasmette al Consiglio di
 Stato i ricorsi con le relative osservazioni.
@@ -421,25 +450,32 @@ dagli articoli da 32 a 35.
 2La risoluzione del Consiglio di Stato è intimata al Comune, ai ricorrenti e ai proprietari dei fondi la cui
 situazione è stata modiﬁcata dalla risoluzione. Essa è pubblicata, nella sua parte dispositiva, all’albo
 comunale e nel Foglio Ufficiale.
-g) ricorsi al Tribunale cantonale amministrativo 22)
+[22]
+g) ricorsi al Tribunale cantonale amministrativo
 1
 Art. 38
 Contro le decisioni del Consiglio di Stato di cui all’articolo 37 è dato ricorso al Tribunale
-cantonale amministrativo entro trenta giorni dalla notificazione.23)
+[23]
+cantonale amministrativo entro trenta giorni dalla notificazione.
 2Il ricorso è proponibile contro la violazione del diritto. Costituisce in particolare violazione del diritto:
 a. l’errata o la mancata applicazione di una norma stabilita dalla legge o risultante implicitamente da essa;
 b. l’apprezzamento giuridico erroneo di un fatto;
 c. l’eccesso e l’abuso di potere;
-d. la violazione di una norma essenziale di procedura. 24)25)
+[24] [25]
+d. la violazione di una norma essenziale di procedura.
 3Con il ricorso in esame può essere impugnato ogni accertamento inesatto o incompleto dei fatti rilevanti
-per la decisione.26)27)
+[26] [27]
+per la decisione.
 4Sono legittimati a ricorrere:
 a. il Comune;
 b. i già ricorrenti, per gli stessi motivi;
 c. ogni altra persona o ente che dimostri un interesse degno di protezione a dipendenza delle modiﬁche
-decise dal Consiglio di Stato.28)
-5I ricorsi non hanno effetto sospensivo. 29)30)
-6La procedura di ricorso è retta dalla legge di procedura per le cause amministrative. 31)32)
+[28]
+decise dal Consiglio di Stato.
+[30]
+5I ricorsi non hanno effetto sospensivo. [29]
+[32]
+6La procedura di ricorso è retta dalla legge di procedura per le cause amministrative. [31]
 h) entrata in vigore
 1Il piano regolatore entra in vigore con l’approvazione del Consiglio di Stato.
 Art. 39
@@ -451,17 +487,18 @@ Art. 40
 2Il piano regolatore crea la presunzione di pubblica utilità per tutte le espropriazioni, le imposizioni e le
 opere pubbliche previste.
 Verifica e modifiche
+
 1Il piano regolatore è sottoposto a verifica, di regola, ogni dieci anni.
 Art. 41
 2Esso può essere modiﬁcato o integrato in ogni tempo se l’interesse pubblico lo esige, con la procedura
 prevista per l’adozione.
 3Il Consiglio di Stato fissa la procedura per modifiche di poco conto.
+
 Diritti dei proprietari
 Art. 42
 Per le limitazioni dei diritti previste dal piano regolatore non è dovuto indennizzo alcuno,
 eccettuato quando esse equivalgono ad un’espropriazione materiale. Si applica a questo riguardo la legge
 cantonale di espropriazione.
-
 Manutenzione normale
 Art. 43
 Sui fondi e fabbricati oggetto di futura espropriazione di piano regolatore, il proprietario potrà
@@ -482,36 +519,50 @@ Art. 45
 di norme di attuazione e di un programma di realizzazione.
 2Per il contenuto fanno stato le disposizioni degli articoli da 27 a 30.
 Procedura di approvazione
-a) informazione e partecipazione33)
-1Il piano di utilizzazione è allestito dal Dipartimento, previa informazione sugli obiettivi del Gran
-Art. 4634)
-Consiglio, degli enti pubblici e delle regioni interessati.
+[33]
+a) informazione e partecipazione
+[34]
+1Il piano di utilizzazione è allestito dal Dipartimento, previa informazione sugli obiettivi del
+Art. 46
+Gran Consiglio, degli enti pubblici e delle regioni interessati.
 2Il progetto di piano di utilizzazione è depositato presso le cancellerie dei comuni interessati per un periodo
 di trenta giorni.
 3Il deposito è annunciato con un preavviso nel Foglio ufficiale e nei quotidiani cantonali.
 4Ogni cittadino residente nei comuni interessati ed ogni persona o ente che dimostrino un interesse degno
 di protezione possono presentare al Dipartimento osservazioni sul progetto.
 5Il Dipartimento esamina le osservazioni nell’ambito dell’elaborazione del piano.
-b) adozione35)
-Art. 4736)
-Il Consiglio di Stato adotta il piano di utilizzazione e lo trasmette al Gran Consiglio per
+b) adozione
+
+[35]
+
+[36]
+Art. 47
 l’approvazione.
-c) approvazione e pubblicazione37)
+
+Il Consiglio di Stato adotta il piano di utilizzazione e lo trasmette al Gran Consiglio per
+
+[37]
+c) approvazione e pubblicazione
+[38]
 1Il piano di utilizzazione è approvato dal Gran Consiglio.
-Art. 4838)
+Art. 48
 2Il Dipartimento procede sollecitamente alla sua pubblicazione presso le cancellerie dei comuni interessati
 per il periodo di trenta giorni.
 3La pubblicazione è annunciata con un preavviso di almeno dieci giorni agli albi comunali, nel Foglio
 ufficiale e nei quotidiani cantonali.
 d) ricorsi
+Art. 49
+
+[39]
 
 1
 
-Art. 4939)
 Contro la decisione del Gran Consiglio è dato ricorso al Tribunale cantonale amministrativo
-entro quindici giorni dalla scadenza del termine di pubblicazione.40)
+[40]
+entro quindici giorni dalla scadenza del termine di pubblicazione.
 2Il ricorso è proponibile contro:
 a. la violazione del diritto, compreso l’eccesso e l’abuso del potere di apprezzamento;
+
 b. l’accertamento inesatto o incompleto di fatti rilevanti;
 c. l’inadeguatezza del provvedimento pianificatorio.
 3Sono legittimati a ricorrere:
@@ -520,14 +571,15 @@ b. ogni cittadino attivo nei comuni interessati;
 c. ogni altra persona o ente che dimostri un interesse degno di protezione.
 4
 Il Tribunale cantonale amministrativo informa immediatamente il Consiglio di Stato della presentazione del
-ricorso.41)
-e) entrata in vigore42)
+[41]
+ricorso.
+[42]
+e) entrata in vigore
+[43]
 1Il piano di utilizzazione cantonale entra in vigore con l’approvazione del Gran Consiglio.
-Art. 5043)
+Art. 50
 2I ricorsi non hanno effetto sospensivo.
-
 3Il Consiglio di Stato fa menzionare sommariamente a registro fondiario per ogni singolo fondo l’esistenza
-
 del piano di utilizzazione.
 Effetti
 1Il piano di utilizzazione ha una durata indeterminata ed è vincolante per ognuno.
@@ -565,16 +617,32 @@ Art. 55
 2Se gli obiettivi e gli scopi sono già deﬁniti nell’ambito del piano regolatore la procedura di informazione non
 deve essere ripetuta.
 Piano di quartiere
-1Il piano di quartiere è un progetto planovolumetrico per un insieme di ediﬁci, inteso a favorire la
+[44]
+a) definizione e scopo
+[45]
+1
 Art. 56
-promozione urbanistica quando sussiste un interesse generale derivante dalla realizzazione degli obiettivi
-urbanistici qualitativi fissati dal piano regolatore.
-2Il piano regolatore stabilisce se l’allestimento del piano di quartiere è obbligatorio o facoltativo. Esso ﬁssa
-inoltre:
-a. la superficie minima dei fondi;
-b. i requisiti qualitativi minimi;
-c. i parametri edilizi minimi e massimi.
-3Il piano di quartiere segue la procedura di una domanda di costruzione.
+Il piano di quartiere è un progetto planovolumetrico inteso a concretizzare gli obiettivi di
+qualità paesaggistica, architettonica ed urbanistica fissati dal piano regolatore.
+2
+Il piano di quartiere si compone di una relazione tecnica, di piani e di un modello del progetto.
+3
+Il piano regolatore stabilisce il perimetro del piano di quartiere, i requisiti qualitativi minimi ed i parametri
+edilizi minimi e massimi.
+
+b) procedura
+[46] 1
+Art. 56a
+Il piano di quartiere segue la procedura della domanda di costruzione. Questa può essere
+presentata dai proprietari che detengono i due terzi della superﬁcie soggetta a piano di quartiere; le
+modifiche minori possono essere presentate da un solo proprietario.
+2
+Il piano di quartiere approvato mantiene la sua validità ﬁno a quando il piano regolatore da cui dipende
+resta in vigore.
+3
+Per l’attuazione del piano di quartiere i detentori dei due terzi della superﬁcie possono chiedere al
+Consiglio di Stato il conferimento del diritto d’espropriazione giusta l’art. 3 cpv. 1 della Legge
+d’espropriazione.
 TITOLO III
 Misure di salvaguardia della pianificazione
 Misure
@@ -585,12 +653,10 @@ b. la decisione sospensiva;
 c. il blocco edilizio.
 Zona di pianificazione
 a) definizione e scopo
-
 1La zona di pianiﬁcazione può essere stabilita per comprensori esattamente delimitati se conﬂitti
 Art. 58
 con i principi pianificatori o problemi particolari relativi all’uso del territorio lo giustificano.
 2Essa può essere in particolare stabilita se i piani mancano o se devono essere modificati.
-
 b) componenti e contenuto
 Art. 59
 La zona di pianiﬁcazione si compone di una rappresentazione graﬁca che ne delimita il
@@ -601,42 +667,52 @@ Art. 60
 pianificatorie, dal Municipio sentito il Dipartimento oppure dal Consiglio di Stato sentiti i Municipi interessati.
 2Il Consiglio di Stato può stabilire zone di pianiﬁcazione a salvaguardia degli obiettivi della pianiﬁcazione del
 territorio e della protezione dell’ambiente, così come per garantire l’adeguamento delle pianiﬁcazioni
-locali.44)
+[47]
+locali.
 d) pubblicazione
 1La zona di pianiﬁcazione è pubblicata per il periodo di trenta giorni presso la cancelleria del
 Art. 61
 Comune interessato.
 2La pubblicazione è annunciata almeno dieci giorni prima all’albo comunale, nel Foglio Uﬃciale e nei
 quotidiani del Cantone.
-e) entrata in vigore45)
+[48]
+e) entrata in vigore
 1La zona di pianificazione entra in vigore con la pubblicazione.
 Art. 62
 2Essa resta in vigore ﬁno alla pubblicazione del piano sostitutivo e comunque non oltre i cinque anni,
-riservata la proroga di cui all’articolo seguente.46)
+[49]
+riservata la proroga di cui all’articolo seguente.
 3Il Consiglio di Stato, per fondati motivi, può concedere una proroga del termine di scadenza della zona di
 pianiﬁcazione. La proroga può essere concessa per ulteriori due anni al massimo; essa è intimata ai
 proprietari interessati, al Comune ed è annunciata all’albo comunale, nel Foglio Uﬃciale e nei quotidiani del
-Cantone.47) 48)
+[50] [51]
+Cantone.
 f) proroga
-Art. 62a49) 1Il Consiglio di Stato, per fondati motivi, può concedere una proroga del termine di validità della
-zona di pianificazione.
+[52] 1
+Art. 62a
+Il Consiglio di Stato, per fondati motivi, può concedere una proroga del termine di validità
+della zona di pianificazione.
 2La proroga può essere concessa per ulteriori due anni al massimo.
 3L’istanza di proroga deve essere presentata almeno sessanta giorni prima della scadenza della validità
 della zona di pianificazione.
+
 4E’ applicabile la procedura di pubblicazione di cui all’art. 61.
+
 g) effetti
 1La zona di pianificazione è vincolante per ognuno.
 Art. 63
 2All’interno della zona di pianiﬁcazione è vietato ogni intervento che possa rendere più ardua la
 pianificazione dell’utilizzazione.
 3Le domande di costruzione in contrasto con gli obiettivi del piano sono decise negativamente oppure sono
-sospese, al massimo fino alla scadenza della zona di pianificazione.50)
+[53]
+sospese, al massimo fino alla scadenza della zona di pianificazione.
 h) ricorsi
 1
 Art. 64
 Contro la zona di pianiﬁcazione stabilita dal comune, contro quella stabilita dal Consiglio di
 Stato e contro la proroga è dato ricorso al Tribunale cantonale amministrativo entro quindici giorni dalla
-scadenza del termine di pubblicazione.51)
+[54]
+scadenza del termine di pubblicazione.
 2È legittimato a ricorrere chi dimostra un interesse degno di protezione e, nel caso della zona di
 pianificazione stabilita dal Consiglio di Stato, anche il Comune.
 3Il ricorso non ha effetto sospensivo.
@@ -647,9 +723,7 @@ per due anni al massimo la sua decisione quando la domanda di costruzione appare
 studio pianificatorio in atto.
 2La decisione di sospensione dev’essere motivata.
 3Contro la decisione di sospensione è dato ricorso ai sensi della legge edilizia.
-
 4Trascorso il periodo di sospensione senza che il piano regolatore, il piano particolareggiato comunale o la
-
 zona di pianiﬁcazione siano stati pubblicati o che il piano di utilizzazione cantonale sia stato adottato,
 l’autorità è tenuta a emanare la decisione secondo il diritto in vigore al momento della decisione stessa,
 oppure a dare immediato avvio alla procedura di espropriazione per l’acquisto dei diritti necessari.
@@ -665,14 +739,22 @@ dato ricorso ai sensi della legge edilizia cantonale.
 Consiglio, non approvano il piano entro due anni dalla scadenza del termine di pubblicazione,
 rispettivamente di adozione.
 TITOLO IV
-Definizioni di zona e edificabilità dei fondi 52)
-Zone edificabili (art. 15 LPT) 53)
-Art. 6754) Le zone edificabili comprendono i terreni idonei all’edificazione:
+Definizioni di zona e edificabilità dei fondi
+
+[55]
+
+[56]
+Zone edificabili (art. 15 LPT)
+[57]
+Art. 67
+Le zone edificabili comprendono i terreni idonei all’edificazione:
 a. già edificati in larga misura o
 b. prevedibilmente necessari all’edificazione e urbanizzati entro quindici anni.
-Zone agricole (art. 16 LPT) 55)
+[58]
+Zone agricole (art. 16 LPT)
+[59]
 1
-Art. 6856)
+Art. 68
 Le zone agricole servono a garantire a lungo termine la base dell’approvvigionamento
 alimentare, a salvaguardare il paesaggio e lo spazio per lo svago o ad assicurare la compensazione
 ecologica; devono essere tenute per quanto possibile libere da costruzioni, in sintonia con le loro diﬀerenti
@@ -683,17 +765,24 @@ l’avvicendamento colturale (SAC) e gli ulteriori terreni idonei alla campicolt
 e seconda priorità,
 b) i terreni che, nell’interesse generale, devono essere coltivati dall’agricoltura.
 2
+
+2
+
 I Comuni possono istituire nel loro piano regolatore una zona agricola intensiva (art. 16a cpv. 3 LPT), da
 delimitare in base ai criteri vincolanti fissati dal piano direttore.
-Zone protette (art. 17 LPT) 57)
-Art. 6958) Le zone protette comprendono:
+[60]
+Zone protette (art. 17 LPT)
+[61]
+Art. 69
+Le zone protette comprendono:
 a) i ruscelli, i fiumi, i laghi e le loro rive;
 b) i paesaggi particolarmente belli e quelli con valore naturalistico o storico-culturale;
 c) i siti caratteristici, i luoghi storici e i monumenti naturali e culturali;
 d) i biotopi per gli animali e vegetali degni di protezione.
-Autorizzazione edilizia (art. 22 LPT) 59)
-1
-Art. 7060)
+[62]
+Autorizzazione edilizia (art. 22 LPT)
+[63] 1
+Art. 70
 Edifici o impianti possono essere costruiti o trasformati solo con l’autorizzazione dell’autorità.
 2
 L’autorizzazione è rilasciata solo se:
@@ -704,36 +793,37 @@ Sono riservate le altre condizioni previste dal diritto federale, cantonale e co
 4
 Competenza e procedura sono disciplinate dalla legge edilizia.
 Edifici e impianti con rilevante incidenza
-sull’organizzazione territoriale61)
-Art. 7162)
+[64]
+sull’organizzazione territoriale
+[65]
+Art. 71
 Per la costruzione, l’ampliamento o il cambiamento di destinazione di ediﬁci o impianti con
 rilevante incidenza sull’organizzazione territoriale non previsti esplicitamente dal piano direttore o da un
 piano di utilizzazione, l’autorizzazione è rilasciata solo se:
 a) non v’è contrasto con gli obiettivi delle pianificazioni cantonale, regionale e locale e
 b) il carico ambientale globale riscontrato nella regione consente gli ulteriori carichi attribuibili all’opera in
 oggetto e
-
 c)
-
-d)
-
 non viene sensibilmente turbata la funzionalità delle infrastrutture esistenti o previste e in caso di
 necessità il promotore dell’opera è disposto ad assumersi una congrua parte delle spese per il loro
 potenziamento e
-è garantita un’adeguata accessibilità con mezzi di trasporto pubblico o collettivi.
-
-Grandi superfici di vendita63)
-1
-Art. 71a64) La costruzione, l’ampliamento o i cambiamenti di destinazione intesi a realizzare centri di
+d) è garantita un’adeguata accessibilità con mezzi di trasporto pubblico o collettivi.
+[66]
+Grandi superfici di vendita
+[67] 1
+Art. 71a
+La costruzione, l’ampliamento o i cambiamenti di destinazione intesi a realizzare centri di
 acquisto-vendita con una superﬁcie utile lorda di almeno m² 1000 sono considerati interventi edilizi con
 rilevante incidenza sull’organizzazione territoriale.
 2
 L’autorizzazione è rilasciata se sono ottemperati i requisiti di cui all’articolo 68 e se non è pregiudicato
 l’approvvigionamento in beni di consumo della popolazione con particolare riguardo a quella degli
 insediamenti periferici.
-Eccezioni nelle zone edificabili 65)
+[68]
+Eccezioni nelle zone edificabili
+[69]
 1
-Art. 7266)
+Art. 72
 Ediﬁci o impianti la cui destinazione non è conforme alla funzione prevista per la zona di
 utilizzazione possono essere conservati. Sono autorizzati solo lavori di manutezione indispensabili.
 2
@@ -747,31 +837,44 @@ misure più restrittive.
 Qualora il contrasto con la destinazione della zona di utilizzazione sia grave e non diversamente sanabile
 può essere ordinata la cessazione dell’attività.
 Eccezioni di diritto federale fuori
-dalle zone edificabili 67)
-Art. 7368)
+[70]
+dalle zone edificabili
+[71]
+Art. 73
 Nei seguenti casi il rilascio di autorizzazioni per la costruzione, la trasformazione o il
 cambiamento di destinazione di edifici e impianti è disciplinato dal diritto federale:
 a) edifici e impianti ad ubicazione vincolata (art. 24 LPT)
-b) cambiamenti di destinazione senza lavori di trasformazione (art. 24a LPT)
-c) aziende accessorie non agricole (art. 24b LPT)
-d) edifici e impianti esistenti non conformi alla destinazione della zona (art. 24c LPT)
-e) edifici e impianti utilizzati a scopi commerciali non conformi alla destinazione della zona (art. 37a LPT).
+
+b)
+c)
+d)
+e)
+
+cambiamenti di destinazione senza lavori di trasformazione (art. 24a LPT)
+aziende accessorie non agricole (art. 24b LPT)
+edifici e impianti esistenti non conformi alla destinazione della zona (art. 24c LPT)
+edifici e impianti utilizzati a scopi commerciali non conformi alla destinazione della zona (art. 37a LPT).
+
 Eccezioni di diritto cantonale fuori dalle
 zone edificabili
 a) edifici abitativi agricoli ed edifici e impianti
-degni di protezione (art. 24 d LPT) 69)
+[72]
+degni di protezione (art. 24 d LPT)
+[73]
 1
-Art. 7470)
-In ediﬁci abitativi agricoli conservati nella loro sostanza può essere autorizzata un’utilizzazione
-a scopi abitativi extra-agricoli ai sensi dell’art. 24d cpv. 1 LPT.
+Art. 74
+In ediﬁci abitativi agricoli conservati nella loro sostanza può essere autorizzata
+un’utilizzazione a scopi abitativi extra-agricoli ai sensi dell’art. 24d cpv. 1 LPT.
 2Può essere autorizzato il cambiamento totale di destinazione di ediﬁci e impianti degni di protezione, la cui
 conservazione a lungo termine non può essere assicurata in altro modo, se per gli stessi è stata istituita una
 apposita protezione in via pianificatoria secondo l’art. 20 LBC (art. 24d cpv. 2 LPT).
 3In entrambi i casi devono essere adempiute le condizioni dell’art. 24d cpv. 3 LPT.
 b) edifici in comprensori con insediamenti sparsi
-ed edifici tipici del paesaggio (art. 39 OPT)71)
+[74]
+ed edifici tipici del paesaggio (art. 39 OPT)
+[75]
 1
-Art. 7572)
+Art. 75
 Il piano direttore designa i comprensori con abitati tradizionalmente sparsi nei quali
 l’insediamento duraturo dev’essere raﬀorzato in vista dello sviluppo auspicabile del territorio ai sensi dell’art.
 39 cpv. 1 OPT.
@@ -783,18 +886,16 @@ norma. Devono essere adempiute le condizioni dell’art. 39 cpv. 3 OPT.
 3
 All’interno dei paesaggi ai sensi dell’art. 39 cpv. 2 OPT il piano regolatore designa in particolare i rustici
 meritevoli di conservazione.
-Menzione a registro fondiario73)
-Art. 7674) L’ufficio domande di costruzione fa menzionare sul fondo interessato a registro fondiario:
+[76]
+Menzione a registro fondiario
+[77]
+Art. 76
+L’ufficio domande di costruzione fa menzionare sul fondo interessato a registro fondiario:
 a) l’esistenza di un’azienda accessoria non agricola (art. 24b LPT),
-
-b)
-c)
-
-le condizioni risolutive alle quali soggiacciono le autorizzazioni,
-gli obblighi di ripristino dello stato legale.
+b) le condizioni risolutive alle quali soggiacciono le autorizzazioni,
+c) gli obblighi di ripristino dello stato legale.
 TITOLO V
 Urbanizzazione
-
 Definizione
 1Un fondo è urbanizzato se, ai ﬁni della prevista utilizzazione, vi è accesso suﬃciente e le
 Art. 77
@@ -816,6 +917,7 @@ Art. 79
 termini fissati dal programma di realizzazione e secondo le modalità dei progetti generali.
 2I proprietari contribuiscono al finanziamento secondo le leggi speciali.
 Anticipazione
+
 a) delle opere
 1Il proprietario di un fondo incluso in una zona ediﬁcabile, ma non nel programma immediato di
 Art. 80
@@ -849,7 +951,6 @@ edificabile.
 2Essa consiste in un riordinamento dei fondi, in modo da dar loro conﬁgurazione e superﬁcie adatte o più
 idonee all’edificazione prevista dai piani e promuovere la realizzazione degli intenti pianificatori.
 3La ricomposizione particellare può concernere tutta la zona edificabile o sue parti.
-
 Legge applicabile
 Art. 84
 La ricomposizione particellare soggiace ai principi e alla procedura stabiliti dalla legge sul
@@ -878,6 +979,7 @@ Art. 87
 richiesta e adempiono cumulativamente le seguenti condizioni:
 a. sono state domiciliate nel Comune per almeno cinque anni o ne sono originarie;
 b. hanno intenzione di rimanere domiciliate nel Comune per un tempo indeterminato;
+
 c. si impegnano a realizzare, entro un periodo di tre anni, la propria abitazione;
 d. non hanno già in proprietà altra abitazione o terreno edificabile nel Comune stesso o in quelli vicini.
 2Nel caso di ediﬁci a più appartamenti, tutti gli appartamenti, compreso quello del proprietario, devono
@@ -912,7 +1014,6 @@ Diritto di recupera, di prelazione, prezzo
 1Il Comune ha un diritto di recupera sui fondi assegnati ai sensi delle norme precedenti in quanto
 Art. 91
 essi siano stati attribuiti sulla base di informazioni inveritiere o siano usati in modo non conforme alle
-
 condizioni di assegnazione.
 2Il Comune ha egualmente un diritto di prelazione sui fondi assegnati ai sensi delle norme precedenti.
 3L’esercizio del diritto di recupera e del diritto di prelazione avviene al prezzo di assegnazione del terreno,
@@ -932,13 +1033,17 @@ Art. 93
 Il Cantone e i Comuni promuovono e ﬁnanziano, nell’ambito delle rispettive competenze,
 l’allestimento e l’attuazione dei piani previsti dalla legge.
 Partecipazione alle spese di Gruppi di pianificazione
-Art. 93a75) 1Il Cantone può costituire Gruppi di pianiﬁcazione, chiamando uno o più comuni, associazioni
+[78] 1
+Art. 93a
+Il Cantone può costituire Gruppi di pianiﬁcazione, chiamando uno o più comuni, associazioni
 di comuni, regioni, ecc. a partecipare a studi pianificatori che rivestano per loro un interesse particolare.
 2In casi particolari possono partecipare anche persone fisiche o giuridiche.
 3I partecipanti contribuiscono al ﬁnanziamento degli studi in ragione del loro interesse e della loro capacità
 finanziaria.
 4Di regola, il contributo del Cantone è pari almeno al 50% della spesa totale.
+
 5La ripartizione del ﬁnanziamento è preventivata dal Cantone al momento della formazione del Gruppo di
+
 pianiﬁcazione ed è ﬁssata in modo deﬁnitivo da quest’ultimo. In mancanza di accordo fra i partecipanti,
 decide il Consiglio di Stato, con decisione impugnabile presso il Gran Consiglio.
 6Le medesime disposizioni sono applicabili anche a livello comunale, con l’attribuzione delle competenze al
@@ -946,7 +1051,9 @@ comune in luogo del Cantone. In tal caso, la decisione sul riparto delle spese �
 impugnabile presso il Consiglio di Stato.
 Art. 94
 
-…76)
+…
+
+[79]
 
 Beneficiari
 Art. 95
@@ -963,8 +1070,9 @@ Autorità competente
 Art. 97
 Il sussidio è accordato dal Consiglio di Stato quando non superi i franchi 200’000.--, negli altri
 casi dal Gran Consiglio.
+[80]
 2
-Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.77)
+Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 Contributo comunale
 1I Comuni possono essere tenuti a contribuire al ﬁnanziamento delle spese di attuazione dei
 Art. 98
@@ -972,14 +1080,14 @@ piani di utilizzazione cantonali in ragione del loro interesse e della loro capa
 2I contributi comunali, complessivamente, non possono, di regola, superare il 50% della spesa a carico del
 Cantone.
 3Il contributo è ﬁssato dal Consiglio di Stato, sentito il Comune interessato, nel programma di realizzazione.
-La decisione può essere impugnata dal Comune al Gran Consiglio.78)
+[81]
+La decisione può essere impugnata dal Comune al Gran Consiglio.
 TITOLO IX
 Norme transitorie e finali
 Zone edificabili provvisorie e zone di pianificazione
 1Le zone ediﬁcabili provvisorie, stabilite dal Dipartimento in applicazione dell’articolo 8 del
 Art. 99
 decreto esecutivo sull’ordinamento provvisorio in materia di pianiﬁcazione del territorio del 29 gennaio 1980,
-
 mantengono la loro validità fino all’entrata in vigore del piano regolatore.
 2Le zone di pianiﬁcazione, stabilite dal Dipartimento in applicazione dell’articolo 16 del decreto esecutivo
 sull’ordinamento provvisorio in materia di pianiﬁcazione del territorio del 29 gennaio 1980, mantengono la
@@ -1005,6 +1113,7 @@ dal Dipartimento
 Art. 103
 I piani regolatori esaminati preliminarmente dal Dipartimento al momento dell’entrata in vigore
 della legge sottostanno alla procedura di approvazione prevista dagli articoli 33 capoverso 2 e seguenti.
+
 Ricorsi di seconda istanza contro i piani regolatori
 1Entro due anni dall’entrata in vigore della presente legge il Consiglio di Stato propone al Gran
 Art. 104
@@ -1019,33 +1128,39 @@ Norme coattive
 Art. 105
 piani regolatori alla presente legge, al piano direttore e alle decisioni emanate dal Consiglio di Stato in sede
 di approvazione dei PR, stabilisce una zona di pianiﬁcazione, osservando la procedura degli articoli 61 e
-seguenti.79)
+[82]
+seguenti.
 2Il Consiglio di Stato ha inoltre la facoltà di far allestire un piano regolatore o una variante delle stesso a
-spese del Comune.80)
+[83]
+spese del Comune.
 3Il piano, allestito dal Dipartimento seguendo la procedura stabilita dall’articolo 32, viene sottoposto al
 Comune con l’invito a prendere le proprie conclusioni entro un congruo termine.
 4Il Dipartimento pubblica il piano, osservando la procedura prevista dall’articolo 34, quando il Comune non
 decide di provvedervi direttamente.
 5Le procedure di ricorso e di approvazione sono regolate dagli articoli da 35 a 38.
 Modifiche di leggi esistenti
-1
-Art. 10681) La legge concernente il sussidiamento dei piani regolatori del 19 dicembre 1960 è abrogata.
+[84] 1
+Art. 106
+La legge concernente il sussidiamento dei piani regolatori del 19 dicembre 1960 è abrogata.
 2
 La legge sulla protezione delle rive dei laghi del 20 novembre 1961 è così modificata:
-Art. 5 bis82)
+[85]
+Art. 5 bis
 3
 
 La legge sulle strade del 23 marzo 1983 è così modificata:
-Art. 8, 10, 5283)
+[86]
+Art. 8, 10, 52
 4
 
 La legge sulla pianificazione cantonale del 10 dicembre 1980 è così modificata:
-Art. 3, 484)
+[87]
+Art. 3, 4
 5
 
 La legge sulla conservazione del territorio agricolo del 19 dicembre 1989 è così modificata:
-
-Art. 3 b)85)
+[88]
+Art. 3 b)
 6
 
 La legge forestale cantonale del 26 giugno 1912 è così modificata:
@@ -1053,360 +1168,212 @@ Art. 18a (nuovo)
 Le norme d’attuazione di piano regolatore stabiliscono la distanza delle costruzioni
 dal bosco, ritenuta una distanza minima di 10m, con facoltà di deroga fino a 6m in casi eccezionali.
 Entrata in vigore
-1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
-Art. 107
+Art. 107 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore 86)della legge.
+2Il Consiglio di Stato fissa la data dell’entrata in vigore [89] della legge.
 
 N.B. NORMA TRANSITORIA
-- BU 1992, 210 (18 maggio 1992)
-1Con l’entrata in vigore della presente legge, i ricorsi già presentati al Gran Consiglio per i quali non è
-ancora stato fatto alcun atto istruttorio sono demandati al Tribunale della pianiﬁcazione del territorio; gli altri
-ricorsi saranno decisi dal Gran Consiglio.
-2Sono inoltre demandati al Tribunale della pianiﬁcazione del territorio tutti i ricorsi sulle residenze
-secondarie, indipendentemente dallo stadio in cui si trova la procedura.
+- BU 2009, 541 (15 dicembre 2009)
+1
+Le norme d’attuazione di piano regolatore in vigore o già adottate e pubblicate dal legislativo, che
+contemplano un piano di quartiere facoltativo ed enunciano chiari requisiti di qualità paesaggistica,
+architettonica ed urbanistica vanno uniformate al nuovo diritto entro il termine stabilito dal Consiglio di Stato.
+2
+Le domande di piano di quartiere facoltativo pubblicate prima dell’entrata in vigore di questa modiﬁca
+[90]
+legislativa sono decise in base al diritto previgente.
 
 Pubblicata nel BU 1990, 365.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+[10]
+[11]
+[12]
+[13]
+[14]
+[15]
+[16]
+[17]
+[18]
 
 Cpv. introdotto dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-2)
-
 Art. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-3)
-
 Titolo modificato dalla L 4.12.2000; in vigore dal 1.3.2001 - BU 2001, 54.
-
-4)
-
 Cpv. abrogato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-5)
-
 Art. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-6)
-Art. modiﬁcato dalla L 4.12.2000; in vigore dal 1.3.2001 - BU 2001, 54; precedente modiﬁca:
-BU 1995, 153.
-7)
-
+Art. modificato dalla L 4.12.2000; in vigore dal 1.3.2001 - BU 2001, 54; precedente modifica: BU 1995, 153.
 Art. abrogato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-8)
-
 Nota marginale modificata dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-9)
-
 Cpv. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-10)
-
 Cpv. modificato dalla L 4.12.2000; in vigore dal 1.3.2001 - BU 2001, 54.
-
-11)
-
 Cpv. introdotto dalla L 4.12.2000; in vigore dal 1.3.2001 - BU 2001, 54.
-
-12)
-Art. modiﬁcato dalla L 4.12.2000; in vigore dal 1.3.2001 - BU 2001, 54; precedente modiﬁca:
-BU 1995, 153.
-13)
-
+Art. modificato dalla L 4.12.2000; in vigore dal 1.3.2001 - BU 2001, 54; precedente modifica: BU 1995, 153.
 Cpv. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-14)
-
 Cpv. abrogato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-15)
-
 Cpv. introdotto dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-16)
-
 Lett. modificata dalla L 15.9.2003; in vigore dal 1.1.2004 - BU 2003, 311.
-
-17)
-
 Cpv. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-18)
 
 Art. introdotto dalla L 15.9.2003; in vigore dal 1.1.2004 - BU 2003, 311.
-
 Norma transitoria:
-Le norme di attuazione di piano regolatore, di piano particolareggiato e di regolamenti dei Comuni
-interessati devono essere uniformati all’ art. 31a entro 3 anni.
-19)
-
+Le norme di attuazione di piano regolatore, di piano particolareggiato e di regolamenti dei Comuni interessati
+devono essere uniformati all’art. 31a entro 3 anni.
+[19]
 Art. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-20)
-
+[20]
 Cpv. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-21)
-
+[21]
 Art. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-22)
-
+[22]
 Nota marginale modificata dalla L 10.5.2006; in vigore dal 14.7.2006 - BU 2006, 233.
-
-23)
-
+[23]
 Cpv. modificato dalla L 10.5.2006; in vigore dal 14.7.2006 - BU 2006, 233.
-
-24)
-
+[24]
 Cpv. modificato dalla L 18.5.1992; in vigore dal 1.10.1992 - BU 1992, 208.
-
-25)
-
+[25]
 Norma transitoria: v. BU 1992, 210; testo completo, nota a fine legge.
-
-26)
-
+[26]
 Cpv. modificato dalla L 18.5.1992; in vigore dal 1.10.1992 - BU 1992, 208.
-
-27)
-
+[27]
 Norma transitoria: v. BU 1992, 210; testo completo, nota a fine legge.
-
-28)
-Lett. modiﬁcata dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153; precedente modiﬁca:
-BU 1992, 208 e 210.
-29)
-
+[28]
+Lett. modiﬁcata dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153; precedente modiﬁca: BU 1992, 208
+e 210.
+[29]
 Cpv. modificato dalla L 18.5.1992; in vigore dal 1.10.1992 - BU 1992, 208.
-
-30)
-
+[30]
 Norma transitoria: v. BU 1992, 210; testo completo, nota a fine legge.
-
-31)
-
+[31]
 Cpv. modificato dalla L 18.5.1992; in vigore dal 1.10.1992 - BU 1992, 208.
-
-32)
-
+[32]
 Norma transitoria: v. BU 1992, 210; testo completo, nota a fine legge.
-
-33)
-
+[33]
+Nota marginale modificata dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
+[34]
+Art. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
+[35]
 Nota marginale modificata dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
 
-34)
+[36]
+[37]
+[38]
+[39]
+[40]
+[41]
+[42]
+[43]
+[44]
+[45]
+[46]
+[47]
+[48]
+[49]
+[50]
+[51]
+[52]
+[53]
+[54]
 
 Art. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-35)
-
 Nota marginale modificata dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-36)
-
 Art. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-37)
-
-Nota marginale modificata dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-38)
-
 Art. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-39)
-
-Art. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-40)
-
 Cpv. modificato dalla L 10.5.2006; in vigore dal 14.7.2006 - BU 2006, 233.
-
-41)
-
 Cpv. modificato dalla L 10.5.2006; in vigore dal 14.7.2006 - BU 2006, 233.
-
-42)
-
 Nota marginale modificata dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-43)
-
 Art. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-44)
-
+Nota marginale modificata dalla L 19.10.2009; in vigore dal 15.12.2009 - BU 2009, 541.
+Art. modificato dalla L 19.10.2009; in vigore dal 15.12.2009 - BU 2009, 541.
+Art. introdotto dalla L 19.10.2009; in vigore dal 15.12.2009 - BU 2009, 541.
 Cpv. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-45)
-
 Nota marginale modificata dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-46)
-
 Cpv. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-47)
-
 Cpv. modificato dalla L 18.5.1992; in vigore dal 1.10.1992 - BU 1992, 208.
-
-48)
-
 Norma transitoria: v. BU 1992, 210; testo completo, nota a fine legge.
-
-49)
-
 Art. introdotto dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-50)
-
 Cpv. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
 
-51)
-Cpv. modiﬁcato dalla L 10.5.2006; in vigore dal 14.7.2006 - BU 2006, 233; precedenti
-modifiche: BU 1992, 208; BU 1995, 153.
-52)
+Cpv. modiﬁcato dalla L 10.5.2006; in vigore dal 14.7.2006 - BU 2006, 233; precedenti modiﬁche: BU 1992,
+208; BU 1995, 153.
+[55]
+Titolo modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 180.
+[56]
+Nota marginale modificata dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 180.
+[57]
+Art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 180.
+[58]
+Nota marginale modificata dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 180.
+[59]
+Art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 180.
+[60]
+Nota marginale modificata dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 180.
+[61]
+Art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 180.
+[62]
+Nota marginale modificata dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 180.
+[63]
+Numero dell’ art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 180.
+[64]
+Nota marginale modificata dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 180.
+[65]
+Numero dell’ art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 180.
+[66]
+Nota marginale modificata dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 180.
+[67]
+Numero dell’ art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 180.
+[68]
+Nota marginale modificata dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 180.
+[69]
+Numero dell’ art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 180.
+[70]
+Nota marginale modificata dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 180.
+[71]
+Art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 180.
+[72]
+Nota marginale modificata dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 180.
+[73]
+Art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 180.
+[74]
+Nota marginale modificata dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 180.
 
-Titolo modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
+[75]
+[76]
+[77]
+[78]
+[79]
+[80]
+[81]
+[82]
+[83]
+[84]
+[85]
+[86]
+[87]
+[88]
+[89]
+[90]
 
-53)
-
-Nota marginale modificata dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-54)
-
-Art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-55)
-
-Nota marginale modificata dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-56)
-
-Art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-57)
-
-Nota marginale modificata dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-58)
-
-Art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-59)
-
-Nota marginale modificata dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-60)
-
-Numero dell’ art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-61)
-
-Nota marginale modificata dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-62)
-
-Numero dell’ art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-63)
-
-Nota marginale modificata dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-64)
-
-Numero dell’ art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-65)
-
-Nota marginale modificata dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-66)
-
-Numero dell’ art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-67)
-
-Nota marginale modificata dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-68)
-
-Art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-69)
-
-Nota marginale modificata dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-70)
-
-Art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-71)
-
-Nota marginale modificata dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-72)
-
-Art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-73)
-
-Nota marginale modificata dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-74)
-
-Art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-75)
-
+Art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 180.
+Nota marginale modificata dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 180.
+Art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 180.
 Art. introdotto dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-76)
-Art. abrogato dalla L 18.12.2003; in vigore dal 1.1.2006 - BU 2004, 64; precedente modiﬁca: BU
-2003, 183.
-77)
-
+Art. abrogato dalla L 18.12.2003; in vigore dal 1.1.2006 - BU 2004, 64; precedente modifica: BU 2003, 183.
 Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 33.
-
-78)
-
 Cpv. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-79)
-
 Cpv. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-80)
-
 Cpv. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-81)
-
 Art. modificato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153.
-
-82)
-
 Le modifiche qui appresse sono inserite nella L menzionata.
-
-83)
-
 Le modifiche qui appresse sono inserite nella L menzionata.
-
-84)
-
 Le modifiche qui appresse sono inserite nella L menzionata.
-
-85)
-
 Le modifiche qui appresse sono inserite nella L menzionata.
-
-86)
-
 Entrata in vigore: 13 novembre 1990 - BU 1990, 365.
+Norma transitoria modificata dalla L 19.10.2009; in vigore dal 15.12.2009 - BU 2009, 541.
