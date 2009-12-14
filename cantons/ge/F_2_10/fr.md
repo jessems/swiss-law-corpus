@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 10"
 title: "Loi d'application de la loi fédérale sur le séjour et l'établissement des étrangers"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/175506/fr"
+version: "2009-12-15"
+source: "https://www.lexfind.ch/tolv/175507/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31431"
 format: "pdf"
 ---
@@ -43,8 +43,6 @@ cantonale de recours en matière administrative.
 2 Les décisions du département de la solidarité et de l'emploi en matière de marché du travail, peuvent faire l'objet d'un recours auprès de la commission cantonale de recours en
 matière administrative pour contrôle de la légalité de la décision attaquée. Le Conseil d'Etat reçoit copie du recours et, le cas échéant, peut inviter l'autorité de première instance à
 reconsidérer la décision entreprise.
-3 Le recours au Tribunal administratif contre la décision de la commission cantonale de recours en matière administrative n'a pas d'effet suspensif. L’article 66, alinéa 2, de la loi sur la
-procédure administrative, du 12 septembre 1985, est réservé.
 Art. 4 (14) Autorité de recours
 Lorsqu’elle est compétente pour statuer en matière de police des étrangers, la commission cantonale de recours en matière administrative est composée d’un juge du Tribunal de
 première instance, qui la préside, et de deux juges assesseurs de formation juridique.
@@ -93,9 +91,9 @@ c) soumettre un étranger à la fouille et à la saisie de ses biens au dehors d
 d) demander au président de la commission d'ordonner la fouille, à son domicile, d'un étranger et la saisie de ses biens, (art. 70, al. 1, de la loi fédérale; art. 9 de la loi sur l'asile)
 ou la perquisition d'un appartement ou d'autres locaux (art. 70, al. 2, de la loi fédérale). (13)
 3 Le président de la commission est compétent pour ordonner la fouille, à son domicile, d'un étranger et la saisie de ses biens (art. 70, al. 1, de la loi fédérale; art. 9 de la loi sur l'asile)
-
 ou la perquisition d'un appartement ou d'autres locaux (art. 70, al. 2, de la loi fédérale). (13)
 4 La commission est compétente pour :
+
 a) examiner sur opposition la légalité et l'adéquation de l'interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée (art. 74 de la loi fédérale);
 b) prolonger à chaque fois de 6 mois au plus l'interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée;
 c) statuer sur les demandes de levée d'interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée déposées par l'étranger;
@@ -172,9 +170,9 @@ Chapitre IIA(11) Dispositions pénales
 Art. 12C(13)
 Art. 12D(11) Compétences
 1 Le département des institutions et le département de la solidarité et de l'emploi prononcent, dans leurs domaines de compétences respectifs, les sanctions pénales prévues par
-
 l'article 120 de la loi fédérale et ses ordonnances d'exécution. (13)
 2 (13)
+
 3 Ils peuvent déléguer ces compétences à l'un de leurs services.
 4 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 
@@ -250,8 +248,10 @@ vigueur
 24.06.2008
 
 18.09.2008
+09.10.2009
 
 01.01.2009
+15.12.2009
 
 Modifications :
 1. n.t. : 6/2
@@ -275,3 +275,4 @@ n.t. : intitulé de la loi, cons., 1/2, 1/3, 2/1, 3/3, 5, 6 (note), 6/1, 6/2, 6/
 12A/1, 12B, 12D/1;
 a. : 12C, 12D/2
 14. n.t. : 3, 4; a. : 7/5
+15. a. : 3/3
