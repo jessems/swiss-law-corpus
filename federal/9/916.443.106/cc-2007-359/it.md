@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2009-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20091120/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20091120-it-pdf-a.pdf"
+version: "2009-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20091215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20091215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 1° marzo 2010)
+del 16 maggio 2007 (Stato 15 dicembre 2009)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -138,7 +138,7 @@ Nuovo testo giusta il n. I dell’O del DFE del 31 ott. 2008, in vigore dal 1° 
 (RU 2008 5273).
 GU L 116 del 4.5.2007, pag. 9.
 
-Ordinanza sui controlli OITE
+O sui controlli OITE
 
 Art. 5a11
 
@@ -164,8 +164,16 @@ Art. 6
 Modifica del diritto vigente
 
 Le seguenti ordinanze sono modificate come segue.
-…13
-Art. 714
+1. Ordinanza del DFE del 22 settembre 199713 sull’agricoltura biologica
+Art. 16d cpv. 1
+…
+Allegato 9 n. 17
+…
+2. Ordinanza del DFE del 23 novembre 200514 concernente l’igiene
+nella macellazione
+Ingresso
+…
+Art. 715
 Art. 8
 
 Entrata in vigore
@@ -176,12 +184,14 @@ La presente ordinanza entra in vigore il 1° luglio 2007.
 12
 13
 14
+15
 
 Introdotto dal n. I dell’O del DFE del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4443).
 Introdotto dal n. I dell’O del DFE dell’8 apr. 2009, in vigore dal 1° mag. 2009
 (RU 2009 1619).
-Le modifiche possono essere consultate alla RU 2007 2717.
+RS 910.181. Le modifiche qui appresso sono inserite nell’O menzionata.
+RS 817.190.1. La modifica qui appresso è inserita nell’O menzionata.
 Abrogato dal n. I dell’O del DFE del 31 ott. 2008, con effetto dal 1° gen. 2009
 (RU 2008 5273).
 
@@ -191,7 +201,7 @@ Abrogato dal n. I dell’O del DFE del 31 ott. 2008, con effetto dal 1° gen. 20
 
 Agricoltura
 
-Allegato 115
+Allegato 116
 (art. 3 cpv. 1)
 
 Testi normativi della Comunità europea concernenti
@@ -237,7 +247,7 @@ sorveglianza dei residui presentati da paesi terzi
 conformemente alla direttiva 96/23/CE del Consiglio
 (GU L 154 del 30.4.2004, pag. 42)
 
-15
+16
 
 4
 
@@ -248,15 +258,14 @@ dai n. I delle O dell’UFV del 4 giu. 2008 (RU 2008 2639), del 30 giu. 2008
 del 3 ott. 2008 (RU 2008 4661), del 21 ott. 2008 (RU 2008 4795), del 13 gen. 2009
 (RU 2009 161), del 23 feb. 2009 (RU 2009 875), del 6 mar. 2009 (RU 2009 1031),
 del 31 mar. 2009 (RU 2009 1279), del 17 apr. 2009 (RU 2009 1615), del 26 mag. 2009
-(RU 2009 2521), del 6 lug. 2009 (RU 2009 3533), del 10 set. 2009 (RU 2009 4767),
-del 7 ott. 2009 (RU 2009 5193), del 20 ott. 2009 (RU 2009 5271), del 5 nov. 2009
-(RU 2009 5659), del 18 nov. 2009 (RU 2009 6095, 2010 797), dell’11 dic. 2009 (RU
-2009 6851), del 10 dic. 2009 (RU 2009 6853), del 21 dic. 2009 (RU 2009 7095) e del
-16 feb. 2010, in vigore dal 1° mar. 2010 (RU 2010 671).
+(RU 2009 2521), del 6 lug. 2009 (RU 2009 3533), del 3 set. 2009 (RU 2009 4565), del
+10 set. 2009 (RU 2009 4767), del 7 ott. 2009 (RU 2009 5193), del 20 ott. 2009 (RU 2009
+5271), del 5 nov. 2009 (RU 2009 5659), del 18 nov. 2009 (RU 2009 6095) e dell’11 dic.
+2009, in vigore dal 15 dic. 2009 (RU 2009 6851).
 
 916.443.106
 
-Ordinanza sui controlli OITE
+O sui controlli OITE
 
 Categoria
 
@@ -280,10 +289,10 @@ importazioni da Paesi terzi di prodotti a base di carne e
 stomaci, vesciche e intestini trattati destinati al consumo
 umano e abroga la decisione 2005/432/CE
 (GU L 312 del 30.11.2007, pag. 49)
-modificata in ultimo dalla decisione 2009/864/CE della Commissione, del 30 novembre 2009, che modifica la decisione
-2007/777/CE per quanto concerne le importazioni nella Comunità di carni essiccate (biltong) da talune parti del Sud Africa e
-dall’Uruguay
-(GU L 314 del 1.12.2009, pag. 97)
+modificata in ultimo dalla decisione 2008/817/CE della Commissione, del 22 ottobre 2008, che modifica la decisione
+2007/777/CE relativa alle importazioni nella Comunità di
+taluni prodotti a base di carne originari della Nuova Caledonia
+(GU L 283 del 28.10.2008, pag. 49)
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una delle
@@ -306,8 +315,7 @@ sorveglianza dei residui presentati da paesi terzi
 conformemente alla direttiva 96/23/CE del Consiglio
 (GU L 285 del 31.10.2009, pag. 43)
 
-3. equidi; sperma, ovuli ed
-embrioni della specie equina
+3. equidi
 
 Decisione 2004/211/CE della Commissione, del
 6 gennaio 2004, che stabilisce l’elenco dei paesi terzi e delle
@@ -373,29 +381,46 @@ conformemente alla direttiva 96/23/CE del Consiglio
 
 5. embrioni di bovini
 
+Decisione 2008/155/CE della Commissione, del
+14 febbraio 2008, che stabilisce un elenco dei gruppi di
+raccolta e produzione di embrioni di Paesi terzi riconosciuti ai
+fini dell’importazione di embrioni di bovini nella Comunità
+(GU L 50 del 23.2.2008, pag. 51)
+modificata in ultimo dalla decisione 2009/759/CE della
+Commissione, del 15 ottobre 2009, che modifica la decisione
+2008/155/CE per quanto riguarda il periodo di validità e alcuni
+gruppi di raccolta e produzione di embrioni in Australia,
+Canada, Nuova Zelanda e Stati Uniti
+(GU L 271 del 16.10.2009, pag. 18)
+
+6
+
+916.443.106
+
+O sui controlli OITE
+
+Categoria
+
+Testo normativo comunitario
+
 Decisione 2006/168/CE della Commissione, del 4 gennaio
 2006, che stabilisce le condizioni zoosanitarie e le disposizioni
 per la certificazione veterinaria relative all’importazione di
 embrioni di bovini nella Comunità e che abroga la decisione
 2005/217/CE
 (GU L 57 del 28.2.2006, pag. 19)
-
-6
-
-916.443.106
-
-Ordinanza sui controlli OITE
-
-Categoria
-
-Testo normativo comunitario
-
-modificata in ultimo dalla decisione 2009/873/CE della
-Commissione, del 30 novembre 2009, recante modifica della
-decisione 2006/168/CE per quanto concerne l’elenco dei
-gruppi di prelievo e di produzione di embrioni riconosciuti ai
-fini dell’importazione di embrioni di bovini nella Comunità
-(GU L 315 del 2.12.2009, pag. 22)
+modificata in ultimo dalla decisione 2007/240/CE della
+Commissione, del 16 aprile 2007, che istituisce nuovi
+certificati veterinari per l’introduzione nella Comunità di
+animali vivi, sperma, embrioni, ovuli e prodotti d’origine
+animale nell’ambito delle decisioni 79/542/CEE, 92/260/CEE,
+93/195/CEE, 93/196/CEE, 93/197/CEE, 95/328/CE,
+96/333/CE, 96/539/CE, 96/540/CE, 2000/572/CE,
+2000/585/CE, 2000/666/CE, 2002/613/CE, 2003/56/CE,
+2003/779/CE, 2003/804/CE, 2003/858/CE, 2003/863/CE,
+2003/881/CE, 2004/407/CE, 2004/438/CE, 2004/595/CE,
+2004/639/CE e 2006/168/CE
+(GU L 104 del 21.4.2007, pag. 37)
 6. sperma di animali domestici della specie bovina
 
 Decisione 2004/639/CE della Commissione, del
@@ -439,6 +464,16 @@ gli Stati membri autorizzano l’importazione di ovuli ed
 embrioni della specie suina
 (GU L 206 del 2.08.2008 pag. 32)
 
+7
+
+916.443.106
+
+Agricoltura
+
+Categoria
+
+Testo normativo comunitario
+
 9. volatili diversi dal
 pollame
 
@@ -447,22 +482,11 @@ del 23 marzo 2007, che stabilisce le condizioni di polizia
 sanitaria per le importazioni nella Comunità di determinati
 volatili e le relative condizioni di quarantena
 (GU L 84 del 24.3.2007, pag. 7)
-modificato in ultimo dal regolamento (CE) n. 1118/2009 della
-Commissione, del 20 novembre 2009, recante modifica del
+modificato in ultimo dal regolamento (CE) n. 555/2009 della
+Commissione, del 25 giugno 2009, recante modifica del
 regolamento (CE) n. 318/2007 che stabilisce le condizioni di
 polizia sanitaria per le importazioni nella Comunità di determinati volatili e le relative condizioni di quarantena
-(GU L 307 del 21.11.2009, pag. 3)
-
-7
-
-916.443.106
-
-Categoria
-
-Agricoltura
-
-Testo normativo comunitario
-
+(GU L 164 del 26.6.2009, pag. 37)
 Decisione 2007/25/CE della Commissione, del
 22 dicembre 2006, relativa a talune misure di protezione contro
 l’influenza aviaria ad alta patogenicità e ai movimenti di
@@ -475,6 +499,7 @@ Commissione, del 6 novembre 2009, che modifica le decisioni
 relative all’influenza aviaria per quanto riguarda il loro periodo
 di applicazione
 (GU L 291 del 7.11.2009, pag. 27)
+
 10. carni dei conigli
 d’allevamento, carni di
 leporidi selvatici, carni di
@@ -493,11 +518,12 @@ Decisione 2004/432/CE della Commissione, del
 sorveglianza dei residui presentati da paesi terzi
 conformemente alla direttiva 96/23/CE del Consiglio
 (GU L 154 del 30.4.2004, pag. 42)
-modificata in ultimo dalla Decisione 2009/800/CE della
-Commissione, del 30 ottobre 2009, che modifica la decisione
-2004/432/CE relativa all’approvazione dei piani di sorveglianza dei residui presentati da paesi terzi conformemente alla
-direttiva 96/23/CE del Consiglio
-(GU L 285 del 31.10.2009 pag. 43)
+modificato in ultimo dalla decisione 2008/772/CE della
+Commissione, del 1° ottobre 2008, che modifica la decisione
+2004/432/CE relativa all’approvazione dei piani di
+sorveglianza dei residui presentati da paesi terzi
+conformemente alla direttiva 96/23/CE del Consiglio
+(GU L 263 del 2.10.2008, pag. 20)
 
 11. lumache, cosce di rana,
 gelatina, miele e pappa reale
@@ -509,6 +535,17 @@ quali gli Stati membri autorizzano l’importazione di
 determinati prodotti destinati al consumo umano disciplinati
 dalla direttiva 92/118/CEE del Consiglio
 (GU L 305 del 22.11.2003 pag. 17)
+
+8
+
+916.443.106
+
+O sui controlli OITE
+
+Categoria
+
+Testo normativo comunitario
+
 modificata in ultimo dalla decisione 2006/696/CE della
 Commissione, del 28 agosto 2006, che istituisce un elenco di
 Paesi terzi da cui sono consentiti le importazioni e il transito
@@ -519,17 +556,6 @@ definisce le condizioni di certificazione veterinaria applicabili e
 modifica le decisioni 93/342/CEE, 2000/585/CE e
 2003/812/CE
 (GU L 295 del 25.10.2006, pag. 1)
-
-8
-
-916.443.106
-
-Ordinanza sui controlli OITE
-
-Categoria
-
-Testo normativo comunitario
-
 Decisione 2004/432/CE della Commissione, del
 29 aprile 2004, relativa all’approvazione dei piani di
 sorveglianza dei residui presentati da paesi terzi
@@ -550,25 +576,36 @@ Consiglio del 3 ottobre 2002 recante norme sanitarie relative ai
 sottoprodotti di origine animale non destinati al consumo
 umano
 (GU L 273 del 10.10.2002 pag. 1)
-modificato in ultimo dal Regolamento (CE) n. 596/2009 del
-Parlamento europeo e del Consiglio, del 18 giugno 2009, che
-adegua alla decisione 1999/468/CE del Consiglio determinati
-atti soggetti alla procedura di cui all’articolo 251 del trattato,
-per quanto riguarda la procedura di regolamentazione con
-controllo – Adeguamento alla procedura di regolamentazione
-con controllo – Quarta parte
-(GU L 188 del 18.7.2009 pag. 14)
+modificato in ultimo dal Regolamento (CE) n. 777/2008 della
+Commissione, del 4 agosto 2008, che modifica gli allegati I, V
+e VII del regolamento (CE) n. 1774/2002 del Parlamento
+europeo e del Consiglio recante norme sanitarie relative ai
+sottoprodotti di origine animale non destinati al consumo
+umano
+(GU L 207 del 5.8.2008, pag. 9)
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una delle
 loro regioni sulla base del loro rischio di BSE
 (GU L 172 del 30.6.2007, pag. 84)
-modificata in ultimo dalla decisione 2009/830/CE della Commissione, dell’11 novembre 2009, recante modifica dell’allegato della decisione 2007/453/CE per quanto concerne la
-qualifica sanitaria del Cile, della Colombia e del Giappone con
-riguardo alla BSE
+modificata in ultimo dalla decisione 2009/830/CE della Commissione, dell’11 novembre 2009, recante modifica
+dell’allegato della decisione 2007/453/CE per quanto concerne
+la qualifica sanitaria del Cile, della Colombia e del Giappone
+con riguardo alla BSE
 (GU L 295 del 12.11.2009, pag. 11)
 
 13. ...
+
+9
+
+916.443.106
+
+Agricoltura
+
+Categoria
+
+Testo normativo comunitario
+
 14. api e bombi
 
 Decisione 2003/881/CE della Commissione,
@@ -583,16 +620,6 @@ Commissione, del 20 gennaio 2005, che modifica la decisione
 Bombus spp.) in provenienza da paesi terzi per quanto riguarda
 gli Stati Uniti d’America
 (GU L 25 del 28.1.2005, pag. 64)
-
-9
-
-916.443.106
-
-Agricoltura
-
-Categoria
-
-Testo normativo comunitario
 
 15. latte
 
@@ -637,6 +664,17 @@ Commissione, del 6 agosto 2009, che modifica il regolamento
 territori da cui sono autorizzate le importazioni di crostacei e
 animali acquatici ornamentali nella Comunità
 (GU L 205 del 7.8.2009, pag. 10)
+
+10
+
+916.443.106
+
+O sui controlli OITE
+
+Categoria
+
+Testo normativo comunitario
+
 Decisione 2008/946/CE della Commissione, del
 12 dicembre 2008, recante modalità di applicazione della
 direttiva 2006/88/CE del Consiglio per quanto riguarda le
@@ -648,17 +686,6 @@ Decisione 2004/432/CE della Commissione, del
 sorveglianza dei residui presentati da paesi terzi
 conformemente alla direttiva 96/23/CE del Consiglio
 (GU L 154 del 30.4.2004, pag. 42)
-
-10
-
-916.443.106
-
-Ordinanza sui controlli OITE
-
-Categoria
-
-Testo normativo comunitario
-
 modificata in ultimo dalla decisione 2009/800/CE della
 Commissione, del 30 ottobre 2009, che modifica la decisione
 2004/432/CE relativa all’approvazione dei piani di
@@ -670,19 +697,55 @@ molluschi bivalvi, echinodermi, tunicati e gasteropodi
 marini destinati al consumo
 umano
 
+17
+
 Decisione 2006/766/CE della Commissione, del
 6 novembre 2006, che stabilisce gli elenchi dei paesi terzi e dei
 territori da cui sono autorizzate le importazioni di molluschi
 bivalvi, echinodermi, tunicati, gasteropodi marini e prodotti
 della pesca
 (GU L 320 del 18.11.2006 pag. 53)
-modificata in ultimo dalla decisione 2009/951/UE della
-Commissione, del 14 dicembre 2009, che modifica gli allegati I
-e II della decisione 2006/766/CE che stabilisce gli elenchi dei
-paesi terzi e dei territori da cui sono autorizzate le importazioni
-di molluschi bivalvi, echinodermi, tunicati, gasteropodi marini
-e prodotti della pesca
-(GU L 328 del 15.12.2009, pag. 70)
+modificata in ultimo dalla decisione 2008/156/CE della
+Commissione, del 18 febbraio 2008, che modifica la decisione
+2006/766/CE relativa all’elenco dei paesi terzi e dei territori da
+cui sono autorizzate le importazioni di prodotti della pesca,
+sotto qualsiasi forma, destinati al consumo umano
+(GU L 50 del 23.2.2008 pag. 65)
+Regolamento (CE) n. 2076/2005 della Commissione, del
+5 dicembre 2005, che fissa disposizioni transitorie per
+l’attuazione dei regolamenti del Parlamento europeo e del
+Consiglio (CE) n. 853/2004, (CE) n. 854/2004 e
+(CE) n. 882/2004 e che modifica i regolamenti (CE)
+n. 853/2004 e (CE) n. 854/2004
+(GU L 338 del 22.12.2005, pag. 83)
+modificato dal regolamento (CE) n. 1666/2006 della Commissione, del 6 novembre 2006, che modifica il regolamento
+(CE) n. 2076/2005 che fissa disposizioni transitorie per
+l’attuazione dei regolamenti del Parlamento europeo e del
+Consiglio (CE) n. 853/2004, (CE) n. 854/2004 e
+(CE) n. 882/200417
+(GU L 320 del 18.11.2006, pag. 47)
+
+Osservazione:
+Dal 1° giu. 2008 non è più consentita l’importazione in Svizzera di prodotti della pesca
+dai Paesi di cui all’all. II, eccezione fatta per il caviale proveniente dall’Azerbaigian.
+
+11
+
+916.443.106
+
+Categoria
+
+Agricoltura
+
+Testo normativo comunitario
+
+modificato in ultimo dal regolamento (CE) n. 1023/2008 della
+Commissione, del 17 ottobre 2008, recante modifica del
+regolamento (CE) n. 2076/2005 per quanto riguarda la proroga
+del periodo transitorio concessa agli operatori del settore
+alimentare che importano olio di pesce destinato al consumo
+umano
+(GU L 277 del 18.19.2008, pag. 21)
 
 2. Aziende di Paesi terzi autorizzate
 Categoria
@@ -691,18 +754,35 @@ Testo normativo comunitario
 
 1. embrioni di bovini
 
+Decisione 2008/155/CE della Commissione, del
+14 febbraio 2008, che stabilisce un elenco dei gruppi di
+raccolta e produzione di embrioni di Paesi terzi riconosciuti ai
+fini dell’importazione di embrioni di bovini nella Comunità
+(GU L 50 del 23.2.2008, pag. 51)
+modificata in ultimo dalla decisione 2009/759/CE della
+Commissione, del 15 ottobre 2009, che modifica la decisione
+2008/155/CE per quanto riguarda il periodo di validità e alcuni
+gruppi di raccolta e produzione di embrioni in Australia,
+Canada, Nuova Zelanda e Stati Uniti
+(GU L 271 del 16.10.2009, pag. 18)
 Decisione 2006/168/CE della Commissione, del 4 gennaio
 2006, che stabilisce le condizioni zoosanitarie e le disposizioni
 per la certificazione veterinaria relative all’importazione di
 embrioni di bovini nella Comunità e che abroga la decisione
 2005/217/CE
 (GU L 57 del 28.2.2006, pag. 19)
-modificata in ultimo dalla decisione 2009/873/CE della
-Commissione, del 30 novembre 2009, recante modifica della
-decisione 2006/168/CE per quanto concerne l’elenco dei
-gruppi di prelievo e di produzione di embrioni riconosciuti ai
-fini dell’importazione di embrioni di bovini nella Comunità
-(GU L 315 del 2.12.2009, pag. 22)
+modificata in ultimo dalla decisione 2007/240/CE della
+Commissione, del 16 aprile 2007, che istituisce nuovi
+certificati veterinari per l’introduzione nella Comunità di
+animali vivi, sperma, embrioni, ovuli e prodotti d’origine
+animale nell’ambito delle decisioni 79/542/CEE, 92/260/CEE,
+93/195/CEE, 93/196/CEE, 93/197/CEE, 95/328/CE,
+96/333/CE, 96/539/CE, 96/540/CE, 2000/572/CE,
+2000/585/CE, 2000/666/CE, 2002/613/CE, 2003/56/CE,
+2003/779/CE, 2003/804/CE, 2003/858/CE, 2003/863/CE,
+2003/881/CE, 2004/407/CE, 2004/438/CE, 2004/595/CE,
+2004/639/CE e 2006/168/CE
+(GU L 104 del 21.4.2007, pag. 37)
 
 2. sperma equino
 
@@ -712,13 +792,13 @@ dello sperma riconosciuti per l’importazione di sperma equino
 in provenienza da paesi terzi
 (GU L 278 del 27.08.2004, pag. 64)
 
-11
+12
 
 916.443.106
 
-Categoria
+O sui controlli OITE
 
-Agricoltura
+Categoria
 
 Testo normativo comunitario
 
@@ -773,13 +853,13 @@ per l’organizzazione di controlli ufficiali sui prodotti di origine
 animale destinati al consumo umano
 (GU L 139 del 30.4.2004, pag. 206)
 
-12
+13
 
 916.443.106
 
-Ordinanza sui controlli OITE
-
 Categoria
+
+Agricoltura
 
 Testo normativo comunitario
 
@@ -839,11 +919,11 @@ e occupazione, ambiente, unione doganale e relazioni esterne,
 a motivo dell’adesione della Bulgaria e della Romania
 (GU L 362 del 20.12.2006, pag. 1)
 
-13
+14
 
 916.443.106
 
-Agricoltura
+O sui controlli OITE
 
 Categoria
 
@@ -907,13 +987,13 @@ Decisione 2004/639/CE della Commissione, del
 di sperma di animali domestici della specie bovina
 (GU L 292 del 15.9.2004, pag. 21)
 
-14
+15
 
 916.443.106
 
-Ordinanza sui controlli OITE
-
 Categoria
+
+Agricoltura
 
 Testo normativo comunitario
 
@@ -982,13 +1062,13 @@ modifica le direttive 90/426/CEE e 92/65/CEE e che abroga la
 direttiva 72/462/CEE
 (GU L 139 del 30.4.2004, pag. 321)
 
-15
+16
 
 916.443.106
 
-Categoria
+O sui controlli OITE
 
-Agricoltura
+Categoria
 
 Testo normativo comunitario
 
@@ -1023,8 +1103,6 @@ competenze di esecuzione conferite alla Commissione
 (GU L 87 del 31.3.2009, pag. 155)
 2. equidi
 
-16
-
 Direttiva 90/426/CEE del Consiglio, del 26 giugno 1990,
 relativa alle condizioni di polizia sanitaria che disciplinano i
 movimenti di equidi e le importazioni di equidi in provenienza
@@ -1042,11 +1120,13 @@ veterinario e zootecnico e che modifica le direttive
 direttive 2001/89/CE, 2002/60/CE e 2005/94/CE
 (GU L 219 del 14.8.2008, pag. 40)
 
+17
+
 916.443.106
 
-Ordinanza sui controlli OITE
-
 Categoria
+
+Agricoltura
 
 Testo normativo comunitario
 
@@ -1106,13 +1186,13 @@ alla certificazione veterinaria cui sono subordinate le
 importazioni di equidi da macello
 (GU L 86 del 6.4.1993, pag. 7)
 
-17
+18
 
 916.443.106
 
-Categoria
+O sui controlli OITE
 
-Agricoltura
+Categoria
 
 Testo normativo comunitario
 
@@ -1150,10 +1230,6 @@ esenti da organismi patogeni
 specifici; carni, carni macinate e carni separate meccanicamente di pollame, ratiti e
 selvaggina da penna selvatica; uova e ovoprodotti
 
-9. a 12. ...
-
-18
-
 Regolamento (CE) n. 798/2008 della Commissione,
 dell’8 agosto 2008, che istituisce un elenco di paesi terzi,
 loro territori, zone o compartimenti da cui sono consentiti le
@@ -1174,9 +1250,13 @@ all’influenza aviaria ad alta patogenicità del sottotipo H5N1 in
 Croazia e Svizzera
 (GU L 166 del 27.6.2009, pag. 74)
 
+9. a 12. ...
+
+19
+
 916.443.106
 
-Ordinanza sui controlli OITE
+Agricoltura
 
 Categoria
 
@@ -1190,12 +1270,18 @@ disposizioni per la certificazione veterinaria relative
 all’importazione di embrioni di bovini nella Comunità e che
 abroga la decisione 2005/217/CE
 (GU L 57 del 28.02.2006, pag. 19)
-modificata in ultimo dalla decisione 2009/873/CE della
-Commissione, del 30 novembre 2009, recante modifica della
-decisione 2006/168/CE per quanto concerne l’elenco dei
-gruppi di prelievo e di produzione di embrioni riconosciuti ai
-fini dell’importazione di embrioni di bovini nella Comunità
-(GU L 315 del 2.12.2009, pag. 22)
+modificata in ultimo dalla Decisione 2007/240/CE della
+Commissione, del 16 aprile 2007, che istituisce nuovi
+certificati veterinari per l’introduzione nella Comunità di
+animali vivi, sperma, embrioni, ovuli e prodotti d’origine
+animale nell’ambito delle decisioni 79/542/CEE, 92/260/CEE,
+93/195/CEE, 93/196/CEE, 93/197/CEE, 95/328/CE,
+96/333/CE, 96/539/CE, 96/540/CE, 2000/572/CE,
+2000/585/CE, 2000/666/CE, 2002/613/CE, 2003/56/CE,
+2003/779/CE, 2003/804/CE, 2003/858/CE, 2003/863/CE,
+2003/881/CE, 2004/407/CE, 2004/438/CE, 2004/595/CE,
+2004/639/CE e 2006/168/CE
+(GU L 104 del 21.4.2007, pag. 37)
 
 14. sperma di animali
 domestici della specie
@@ -1234,6 +1320,17 @@ Commissione, del 16 aprile 2007, che istituisce nuovi
 certificati veterinari per l’introduzione nella Comunità di
 animali vivi, sperma, embrioni, ovuli e prodotti d’origine
 animale nell’ambito delle decisioni 79/542/CEE, 92/260/CEE,
+
+20
+
+916.443.106
+
+O sui controlli OITE
+
+Categoria
+
+Testo normativo comunitario
+
 93/195/CEE, 93/196/CEE, 93/197/CEE, 95/328/CE,
 96/333/CE, 96/539/CE, 96/540/CE, 2000/572/CE,
 2000/585/CE, 2000/666/CE, 2002/613/CE, 2003/56/CE,
@@ -1241,17 +1338,6 @@ animale nell’ambito delle decisioni 79/542/CEE, 92/260/CEE,
 2003/881/CE, 2004/407/CE, 2004/438/CE, 2004/595/CE,
 2004/639/CE e 2006/168/CE
 (GU L 104 del 21.4.2007, pag. 37)
-
-19
-
-916.443.106
-
-Agricoltura
-
-Categoria
-
-Testo normativo comunitario
-
 17. ovuli ed embrioni di
 animali della specie equina
 
@@ -1304,27 +1390,29 @@ del 23 marzo 2007, che stabilisce le condizioni di polizia
 sanitaria per le importazioni nella Comunità di determinati
 volatili e le relative condizioni di quarantena
 (GU L 84 del 24.3.2007, pag. 7)
-modificato in ultimo dal regolamento (CE) n. 1118/2009 della
-Commissione, del 20 novembre 2009, recante modifica del
-regolamento (CE) n. 318/2007 che stabilisce le condizioni di
-polizia sanitaria per le importazioni nella Comunità di determinati volatili e le relative condizioni di quarantena
-(GU L 307 del 21.11.2009, pag. 3)
-Decisione 2007/25/CE della Commissione, del 22 dicembre
-2006, relativa a talune misure di protezione contro l’influenza
-aviaria ad alta patogenicità e ai movimenti di volatili al seguito
-dei rispettivi proprietari all’interno della Comunità
-(GU L 8 del 13.1.2007, pag. 29)
 
-20
+21
 
 916.443.106
 
-Ordinanza sui controlli OITE
-
 Categoria
+
+Agricoltura
 
 Testo normativo comunitario
 
+modificato in ultimo dal regolamento (CE) n. 555/2009 della
+Commissione, del 25 giugno 2009, recante modifica del
+regolamento (CE) n. 318/2007 che stabilisce le condizioni di
+polizia sanitaria per le importazioni nella Comunità di
+determinati volatili e le relative condizioni di quarantena
+(GU L 164 del 26.6.2009, pag. 37)
+Decisione 2007/25/CE della Commissione, del
+22 dicembre 2006, relativa a talune misure di protezione contro
+l’influenza aviaria ad alta patogenicità e ai movimenti di
+volatili al seguito dei rispettivi proprietari all’interno della
+Comunità
+(GU L 8 del 13.1.2007, pag. 29)
 modificata in ultimo dalla decisione 2009/818/CE della
 Commissione, del 6 novembre 2009, che modifica le decisioni
 2005/692/CE, 2005/731/CE, 2005/734/CE e 2007/25/CE
@@ -1366,10 +1454,21 @@ importazioni da Paesi terzi di prodotti a base di carne e
 stomaci, vesciche e intestini trattati destinati al consumo
 umano e abroga la decisione 2005/432/CE
 (GU L 312 del 30.11.2007, pag. 49)
-modificata in ultimo dalla decisione 2009/864/CE della Commissione, del 30 novembre 2009, che modifica la decisione
-2007/777/CE per quanto concerne le importazioni nella Comunità di carni essiccate (biltong) da talune parti del Sud Africa e
-dall’Uruguay
-(GU L 314 del 1.12.2009, pag. 97)
+modificata in ultimo dalla decisione 2008/817/CE della
+Commissione, del 22 ottobre 2008, che modifica la decisione
+2007/777/CE relativa alle importazioni nella Comunità di
+taluni prodotti a base di carne originari della Nuova Caledonia
+(GU L 283 del 28.10.2008, pag. 49)
+
+22
+
+916.443.106
+
+O sui controlli OITE
+
+Categoria
+
+Testo normativo comunitario
 
 24. preparazioni di carni
 
@@ -1386,16 +1485,6 @@ di polizia sanitaria e la certificazione veterinaria per
 l’importazione nella Comunità di preparazioni di carni
 provenienti da paesi terzi
 (GU L 190 del 18.7.2008, pag. 27)
-
-21
-
-916.443.106
-
-Agricoltura
-
-Categoria
-
-Testo normativo comunitario
 
 24a. gelatina commestibile,
 collagene e materie prime
@@ -1444,6 +1533,17 @@ Decisione 2003/779/CE della Commissione, del
 certificazione veterinaria per l’importazione di involucri di
 origine animale da paesi terzi
 (GU L 285 dell’1.11.2003, pag. 38)
+
+23
+
+916.443.106
+
+Categoria
+
+Agricoltura
+
+Testo normativo comunitario
+
 modificata in ultimo dalla Decisione 2004/414/CE della
 Commissione del 28 aprile 2004 che modifica la decisione
 2003/779/CE per quanto riguarda le norme di polizia sanitaria
@@ -1451,7 +1551,6 @@ e di certificazione veterinaria relative agli involucri di origine
 animale in transito o temporaneamente immagazzinati nella
 Comunità
 (GU L 151 del 30.4.2004, pag. 64)
-
 27. sottoprodotti di origine
 animale
 
@@ -1459,37 +1558,15 @@ Regolamento (CE) n. 1774/2002 del Parlamento europeo e del
 Consiglio del 3 ottobre 2002 recante norme sanitarie relative ai
 sottoprodotti di origine animale non destinati al consumo
 umano
-(GU L 273 del 10.10.2002 pag. 1)
+(GU L 273 del 10.10.2002, pag. 1)
+modificato in ultimo dal Regolamento (CE) n. 777/2008 della
+Commissione, del 4 agosto 2008, che modifica gli allegati I, V
+e VII del regolamento (CE) n. 1774/2002 del Parlamento
+europeo e del Consiglio recante norme sanitarie relative ai
+sottoprodotti di origine animale non destinati al consumo
+umano
+(GU L 207 del 5.8.2008, pag. 9)
 
-22
-
-916.443.106
-
-Ordinanza sui controlli OITE
-
-Categoria
-
-Testo normativo comunitario
-
-modificato in ultimo dal Regolamento (CE) n. 596/2009 del
-Parlamento europeo e del Consiglio, del 18 giugno 2009, che
-adegua alla decisione 1999/468/CE del Consiglio determinati
-atti soggetti alla procedura di cui all’articolo 251 del trattato,
-per quanto riguarda la procedura di regolamentazione con
-controllo – Adeguamento alla procedura di regolamentazione
-con controllo – Quarta parte
-(GU L 188 del 18.7.2009 pag. 14)
-Decisione 2007/453/CE della Commissione, del
-29 giugno 2007, che fissa la qualifica sanitaria con riguardo
-alla BSE di uno Stato membro, di un paese terzo o di una delle
-loro regioni sulla base del loro rischio di BSE
-(GU L 172 del 30.6.2007, pag. 84)
-modificata in ultimo dalla decisione 2009/830/CE della
-Commissione, dell’11 novembre 2009, recante modifica
-dell’allegato della decisione 2007/453/CE per quanto concerne
-la qualifica sanitaria del Cile, della Colombia e del Giappone
-con riguardo alla BSE
-(GU L 295 del 12.11.2009, pag. 11)
 28. api e bombi
 
 Decisione 2003/881/CE della Commissione,
@@ -1524,13 +1601,13 @@ territori da cui sono autorizzate le importazioni di crostacei e
 animali acquatici ornamentali nella Comunità
 (GU L 205 del 7.8.2009, pag. 10)
 
-23
+24
 
 916.443.106
 
-Categoria
+O sui controlli OITE
 
-Agricoltura
+Categoria
 
 Testo normativo comunitario
 
@@ -1588,11 +1665,11 @@ pesca, molluschi bivalvi, echinodermi, tunicati e gasteropodi
 marini vivi destinati al consumo umano
 (GU L 337 del 16.12.2008, pag. 31)
 
-24
+25
 
 916.443.106
 
-Ordinanza sui controlli OITE
+Agricoltura
 
 Categoria
 
@@ -1631,8 +1708,7 @@ pesca, molluschi bivalvi, echinodermi, tunicati e gasteropodi
 marini vivi destinati al consumo umano
 (GU L 337 del 16.12.2008, pag. 31)
 
-3a. Paesi terzi che beneficiano di agevolazioni sui certificati veterinari
-ufficiali
+3a. Paesi terzi con agevolazioni
 Categoria
 
 Testo normativo comunitario
@@ -1642,17 +1718,17 @@ Nuova Zelanda
 Decisione 2003/56/CE della Commissione, del 24 gennaio
 2003, relativa ai certificati sanitari per l'importazione di animali vivi e di prodotti di origine animale dalla Nuova Zelanda
 (GU L 22 del 25.1.2003, pag. 38)
-modificata in ultimo dalla decisione 2006/855/CE della Commissione, del 24 agosto 2006, che modifica la decisione
+modificata in ultimo dalla decisione 2006/855/CE della Commissione, del 24 novembre 2006 , che modifica la decisione
 2003/56/CE relativa ai certificati sanitari per l’importazione di
 animali vivi e di prodotti di origine animale dalla Nuova
 Zelanda
 (GU L 338 del 5.12.2006, pag. 45)
 
-25
+26
 
 916.443.106
 
-Agricoltura
+O sui controlli OITE
 
 4. Misure protettive nei confronti della salute animale e
 della sicurezza delle derrate alimentari
@@ -1714,15 +1790,16 @@ Decisione 2008/866/CE della Commissione, del
 sospendono le importazioni dal Perù di determinati molluschi
 bivalvi destinati al consumo umano
 (GU L 307 del 18.11.2008, pag. 9)
-modificata in ultimo dalla decisione 2009/862/CE della
-Commissione, del 30 novembre 2009, che modifica la decisione 2008/866/CE per quanto riguarda il suo periodo di applicazione
-(GU L 314 del 1.12.2009, pag. 90)
+modificata in ultimo dalla decisione 2009/XXX/CE della
+Commissione, che modifica la decisione 2008/866/CE per
+quanto riguarda il suo periodo di applicazione
+(non ancora pubblicata nella GU, bozza SANCO/7029/2009Rev 1)
 
-26
+27
 
 916.443.106
 
-Ordinanza sui controlli OITE
+Agricoltura
 
 Categoria
 
@@ -1775,25 +1852,25 @@ n. 1251/2008 e sospende le importazioni dalla Malaysia nella
 Comunità delle partite di alcuni animali d’acquacoltura
 (GU L 337 del 16.12.2008, pag. 76)
 
-27
+28
+
+O sui controlli OITE
+
+916.443.106
+Allegato 218
+
+18
+
+Abrogato dal n. II dell’O del DFE del 31 ott. 2008, con effetto dal 1° gen. 2009
+(RU 2008 5273).
+
+29
 
 916.443.106
 
 Agricoltura
 
-Allegato 216
-
-16
-
-28
-
-Abrogato dal n. II dell’O del DFE del 31 ott. 2008, con effetto dal 1° gen. 2009
-(RU 2008 5273).
-
-Ordinanza sui controlli OITE
-
-916.443.106
-Allegato 317
+Allegato 319
 (art. 5a)
 
 Prodotti animali la cui importazione è soggetta a oneri
@@ -1801,14 +1878,16 @@ particolari
 I prodotti animali la cui importazione è soggetta a oneri particolari secondo l’articolo 8 capoversi 2–4 OITPA sono prodotti per i quali è indispensabile uno dei
 seguenti certificati:
 
-17
-18
+19
+20
+
+30
 
 1.
 
 certificato secondo il modello dell’allegato X capitolo 16 del Regolamento
 (CE) n. 1774/2002 del Parlamento europeo e del Consiglio del 3 ottobre
-200218 recante norme sanitarie relative ai sottoprodotti di origine animale
+200220 recante norme sanitarie relative ai sottoprodotti di origine animale
 non destinati al consumo umano [Regolamento (CE) n. 1774/2002] per
 l’importazione di ossa e prodotti a base di ossa (esclusa la farina d’ossa), di
 corna e prodotti a base di corna (esclusa la farina di corna) o di zoccoli e
@@ -1859,20 +1938,17 @@ del 28 giugno 2007, che modifica gli allegati I, II, VII, VIII, X e XI del regol
 n. 1774/2002 del Parlamento europeo e del Consiglio per quanto riguarda l’immissione
 sul mercato di taluni sottoprodotti di origine animale, GU L 191 del 21.7.2007, pag. 1.
 
-29
+O sui controlli OITE
 
-916.443.106
 8.
 
-19
+21
 
-30
-
-Agricoltura
+916.443.106
 
 certificato secondo il modello dell’allegato X capitolo 4C del Regolamento
 (CE) n. 1774/2002 per l’importazione di prodotti sanguigni destinati ad usi
-tecnici, ad eccezione del siero di equidi e dei prodotti intermedi di cui all’articolo 1 del Regolamento (CE) n. 2007/2006 della Commissione19.
+tecnici, ad eccezione del siero di equidi e dei prodotti intermedi di cui all’articolo 1 del Regolamento (CE) n. 2007/2006 della Commissione21.
 
 Regolamento (CE) n. 2007/2006 della Commissione, del 22 dic. 2006, recante attuazione
 e modifica del regolamento (CE) n. 1774/2002 del Parlamento europeo e del Consiglio
@@ -1881,11 +1957,13 @@ materiali di categoria 3 destinati ad usi tecnici per la fabbricazione di dispos
 prodotti per la diagnosi in vitro e reagenti di laboratorio, GU L 379 del 28.12.2006,
 pag. 98.
 
+31
+
 916.443.106
 
-Ordinanza sui controlli OITE
+Agricoltura
 
-Allegato 420
+Allegato 422
 (art. 5b)
 
 Importazione nel traffico turistico di prodotti animali
@@ -1979,10 +2057,12 @@ Tutti
 
 ex 1902
 
-20
+22
 
 Introdotto dal n. II dell’O del DFE dell’8 apr. 2009, in vigore dal 1° mag. 2009
 (RU 2009 1619).
+
+32
 
 Estratti di malto e preparazioni
 alimentari di farine, semole, semolini,
@@ -2006,11 +2086,9 @@ Soltanto preparazioni
 contenenti carne, latte o
 derivati del latte
 
-31
-
 916.443.106
 
-Agricoltura
+O sui controlli OITE
 
 Voce di tariffa
 
@@ -2083,8 +2161,6 @@ II. Possono essere importati senza restrizioni prodotti animali provenienti da A
 contengono carne:
 a.
 
-32
-
 biscotti e pasticcini simili;
 
 b.
@@ -2136,9 +2212,11 @@ l.
 pesce e prodotti a base di pesce provenienti dalle Isole Faeröer e
 dall’Islanda;
 
+33
+
 916.443.106
 
-Ordinanza sui controlli OITE
+Agricoltura
 
 m. prodotti composti che non contengono carne e sono composti per meno della
 metà da prodotti trasformati di origine animale, se:
@@ -2211,13 +2289,7 @@ di origine animale destinati
 all’alimentazione degli animali
 da compagnia.
 
-al massimo 2 kg per persona
-risp. per animale preso con sé
-
-33
-
-916.443.106
-
 34
 
-Agricoltura
+al massimo 2 kg per persona
+risp. per animale preso con sé
