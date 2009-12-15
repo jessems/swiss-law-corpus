@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "727.1"
 title: "Arrêté concernant les concessions sur les grèves des lacs et cours d'eau faisant partie du domaine de l'Etat"
 lang: "fr"
-version: "2008-11-12"
-source: "https://www.lexfind.ch/tolv/60968/fr"
+version: "2009-12-16"
+source: "https://www.lexfind.ch/tolv/60969/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11537"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les concessions sur les grèves des lacs
 et cours d'eau faisant partie du domaine de l'Etat
 
 Etat au
-12 novembre 2008
+16 décembre 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les eaux, du 24 mars 19531);
@@ -41,6 +41,7 @@ Le service de la faune, des forêts et de la nature (ci-après: le service) est
 habilité à renouveler les concessions existantes, pour autant que les conditions
 d'occupation du domaine public ne subissent aucune modification par rapport à
 l'acte de concession initial.
+
 3
 
 Les conditions d'installation et d'exploitation des ports, de débarcadères et
@@ -68,10 +69,12 @@ Taxe d'octroi, de
 transfert et de
 modification
 
-Art. 5 1Tout acte portant octroi ou transfert d'une concession donne lieu à la
+Art. 55) 1Tout acte portant octroi ou transfert d'une concession donne lieu à la
 perception d'une taxe unique égale au montant de la redevance annuelle
 perçue en application des articles 6 et 7.
-FO 2002 No 87
+o
+
+FO 2002 N 87
 1)
 RSN 731.101
 2)
@@ -87,70 +90,110 @@ Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 2
 
 En cas de modification d'un acte de concession, sans transfert, la taxe est
-fixée entre 60 et 150 francs.
+fixée entre 70 francs et 180 francs.
 Redevance
 annuelle:
 a) En général
 
-Art. 6 1La redevance annuelle à payer par le concessionnaire est fixée
-comme suit:
-a) Fr.
+Art. 66) 1La redevance annuelle à payer par le concessionnaire est fixée
+comme suit :
+a)
 
-4,20 le mètre carré de surface aménagée, cultivée ou clôturée;
+Fr.
 
-b) Fr.
+4.60
 
-6,30 le mètre carré de surface bâtie;
+le mètre carré de surface aménagée, cultivée ou clôturée;
 
-c) Fr.
+b)
 
-12,60 le mètre carré pour une jetée, un môle ou une digue, de
+Fr.
+
+6.90
+
+le mètre carré de surface bâtie;
+
+c)
+
+Fr.
+
+13.90
+
+le mètre carré pour une jetée, un môle ou une digue, de
 construction massive;
 
-d) Fr.
+d)
 
-8,40 le mètre carré pour un ponton ou un ouvrage de même genre,
-de construction en bois ou en métal, non massive;
+Fr.
 
-e) Fr.
+9.20
 
-1,50 le mètre surface en cas d'occupation sans modification de la
-nature du terrain (grève, plan d'eau, etc.);
+le mètre carré pour un ponton ou un ouvrage de même
+genre, de construction en bois ou en métal, non massive;
 
-f) Fr.
+e)
 
-2,80 le mètre linéaire en cas d'installation d'une conduite d'eau,
+Fr.
+
+1.65
+
+le mètre surface en cas d'occupation sans modification de
+la nature du terrain (grève, plan d'eau, etc.);
+
+f)
+
+Fr.
+
+3.10
+
+le mètre linéaire en cas d'installation d'une conduite d'eau,
 d'égout, de gaz, d'électricité ou autre;
 
-g) Fr.
+g)
 
-1.— le mètre carré de l'ensemble de la surface occupée par une
-exploitation de pêcheur professionnel (barque, port, étendage,
-etc.);
+Fr.
 
-h) Fr.
+1.10
 
-100.— pour support de planche à voile.
+le mètre carré de l'ensemble de la surface occupée par
+une exploitation de pêcheur professionnel (barque, port,
+étendage, etc.);
+
+h)
+
+Fr. 110.—
+
+pour support de planche à voile.
 
 2
 
 Pour les places d'amarrage, la redevance annuelle est fixée comme suit:
 
-a) Fr.
+a)
 
-13.— le mètre carré de surface du bateau;
+Fr.
 
-b) Fr.
+14.30
 
-40.— par objet indépendant tel que barres d'amarrage pour un
-bateau, coffre de pêcheur, escalier d'accès à un bateau, treuil
-de commande, vivier, ou tout autre objet du même genre.
+le mètre carré de surface du bateau;
+
+b)
+
+Fr.
+
+44.—
+
+par objet indépendant tel que barres d'amarrage pour un
+bateau, coffre de pêcheur, escalier d'accès à un bateau,
+treuil de commande, vivier, ou tout autre objet du même
+genre.
 
 3
 
 La redevance annuelle perçue pour les concessions octroyées aux
 corporations de droit public, dans un but d'utilité publique, est fixée entre 60 et
 100 francs.
+
 b) Constructions
 antérieures à
 1930 (grands
@@ -158,17 +201,25 @@ ports)
 
 c) Mode de calcul
 
-Art. 7 La redevance annuelle, à payer par les titulaires d'une concession
+Art. 77) La redevance annuelle, à payer par les titulaires d'une concession
 délivrée pour une construction érigée avant le 1er janvier 1930, est fixée
 comme suit:
-a) Fr.
+a)
 
-4,20 par mètre carré de surface modifiée par l'ouvrage;
+Fr.
 
-b) Fr.
+4.60
 
-–.70 par mètre carré de surface occupée sans modification de la
-nature du terrain.
+par mètre carré de surface modifiée par l'ouvrage;
+
+b)
+
+Fr.
+
+0.80
+
+par mètre carré de surface occupée sans modification de
+la nature du terrain.
 
 Art. 8 1Les redevances annuelles calculées conformément aux articles 6 et 7
 sont arrondies au franc supérieur.
@@ -180,18 +231,26 @@ Elles ne peuvent pas être inférieures à 60 francs.
 
 Les fractions de mètre carré ou linéaire comptent pour une unité.
 
-d) Exonération
+5)
+6)
+7)
 
 2
+
+Teneur selon A du 16 décembre 2009 (FO 2009 N° 50)
+Teneur selon A du 16 décembre 2009 (FO 2009 N° 50)
+Teneur selon A du 16 décembre 2009 (FO 2009 N° 50)
+
+727.1
+d) Exonération
 
 Art. 9 L'installation d'une simple planche mobile en bois, destinée à faciliter
 l'accès à un bateau, n'est pas considérée comme constitution d'une jetée, d'un
 môle, d'une digue ou d'un ponton, au sens du présent arrêté.
 
-727.1
 e) Emprise illicite
 
-Art. 105) Toute emprise constituée sans droit sur le domaine de l'Etat, en
+Art. 108) Toute emprise constituée sans droit sur le domaine de l'Etat, en
 dehors de la surface concédée, donne lieu à la perception d'une redevance
 supplémentaire de 10 francs par mètre carré et par année, sans préjudice du
 droit, pour le service, d'exiger la suppression de l'emprise illicite ou, pour le
@@ -206,7 +265,7 @@ fixée de cas en cas.
 
 Interdictions
 
-Art. 126) 1Le concessionnaire ne peut, sans l'autorisation du service, procéder
+Art. 129) 1Le concessionnaire ne peut, sans l'autorisation du service, procéder
 à une modification quelconque des lieux.
 2
 
@@ -215,8 +274,8 @@ Il ne doit en aucun cas entraver la circulation du public sur les grèves.
 Remise en état
 des lieux
 
-Art. 137) A la fin de la concession et sauf accord contraire du service, les lieux
-doivent être rétablis dans leur état primitif, aux frais du concessionnaire.
+Art. 1310) A la fin de la concession et sauf accord contraire du service, les
+lieux doivent être rétablis dans leur état primitif, aux frais du concessionnaire.
 
 Disposition
 transitoire
@@ -231,7 +290,7 @@ La taxe prévue à l'article 5 ne sera pas perçue à cette occasion.
 
 Exécution
 
-Art. 158) 1Le Département de la gestion du territoire est chargé de
+Art. 1511) 1Le Département de la gestion du territoire est chargé de
 l'application du présent arrêté.
 2
 
@@ -240,7 +299,7 @@ Le service est l'organe d'exécution du département.
 Abrogation
 
 Art. 16 L'arrêté concernant les concessions sur les grèves des lacs et cours
-d'eau faisant partie du domaine de l'Etat, du 22 décembre 19939), est abrogé.
+d'eau faisant partie du domaine de l'Etat, du 22 décembre 199312), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -256,16 +315,16 @@ Le présent arrêté entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
-6)
-7)
 8)
-9)
 
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+10)
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+11)
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+12)
 FO 1993 N° 101
+9)
 
 3
