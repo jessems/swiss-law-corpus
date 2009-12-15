@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "177.301"
 title: "Reglement über die Prüfungen für die Zulassung zum Anwaltsberuf"
 lang: "de"
-version: "2009-08-17"
-source: "https://www.lexfind.ch/tolv/3895/de"
+version: "2009-12-16"
+source: "https://www.lexfind.ch/tolv/3896/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1138"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Dezember 2009
 1
 
 177.301
@@ -43,28 +43,31 @@ II. Prüfungskommission
 Art. 33
 1
 
-Die Anwaltskammer bestellt eine Prüfungskommission, welche aus einem Präsidenten∗, zwei ordentlichen Mitgliedern und einem Ersatzmitglied besteht. Die Amtsdauer beträgt vier Jahre und ist identisch mit derjenigen des Grossen Rates.
+Die Anwaltskammer bestellt eine Prüfungskommission, welche aus einem Präsidenten∗ und mindestens zwei weiteren Mitgliedern besteht. Die Amtsdauer beträgt
+vier Jahre und ist identisch mit derjenigen des Grossen Rates.
 2
 
 Wählbar sind ausschliesslich Personen, die im Kanton Appenzell I.Rh. nach Art. 4
 BGFA zur Ausübung des Rechtsanwaltsberufes befugt sind oder diesbezüglich
-mindestens fünf Jahre Berufserfahrung aufweisen, sowie Professoren schweizerischer Rechtsfakultäten.
-1 Mit Revisionen vom 11. September 2007 und 17. August 2009.
+
+1 Mit Revisionen vom 11. September 2007, 17. August 2009 und 16. Dezember 2009.
 2 Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) vom
 23. Juni 2000 (SR 935.61).
-3 Abgeändert (Abs. 2) durch Beschluss der Anwaltskammer vom 11. September 2007.
+3 Abgeändert (Abs. 2) durch Beschluss der Anwaltskammer vom 11. September 2007. Abgeändert
+(Abs. 1) durch Beschluss der Anwaltskammer vom 16. Dezember 2009.
 ∗ Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Wahl,
 Zusammensetzung,
 Amtsdauer
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Dezember 2009
 
 177.301
 
 2
 
+mindestens fünf Jahre Berufserfahrung aufweisen, sowie Professoren schweizerischer Rechtsfakultäten.
 3
 
 Die Gerichtskanzlei besorgt das Sekretariat.
@@ -114,10 +117,9 @@ d) Strafregisterauszug;
 e) Betreibungsregisterauszug;
 f) Handlungsfähigkeitszeugnis;
 g) Erklärung des Kandidaten, dass Behörden und Private gegenüber der Kommission zur Überprüfung der Zulassungsvoraussetzungen vom Amts- und Berufsgeheimnis entbunden sind und entsprechende Akteneinsicht gewähren können.
-
 1 Angefügt (Abs. 2) durch Beschluss der Anwaltskammer vom 17. August 2009.
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Dezember 2009
 3
 
 177.301
@@ -141,12 +143,12 @@ d) Straf- und Strafprozessrecht.
 
 Prüfung
 
-Art. 9
+Art. 91
 1
 
 Der schriftliche Prüfungsteil umfasst zwei schriftliche Teilprüfungen. Eine Teilprüfung erfolgt auf dem Gebiet des öffentlichen Rechts, die andere auf dem Gebiet des
-Zivilrechts. Zur Lösung dieser Teilprüfungen stehen dem Kandidaten je fünf Stunden
-zur Verfügung.
+Zivilrechts. Zur Lösung dieser Teilprüfungen stehen dem Kandidaten je höchstens
+fünf Stunden zur Verfügung.
 
 Schriftlicher Prüfungsteil
 
@@ -158,15 +160,11 @@ Hilfsmittel, die dem Kandidaten zur Lösung der entsprechenden Aufgaben zur Verf
 
 Der schriftliche Prüfungsteil ist bestanden, wenn beide schriftlichen Teilprüfungen
 insgesamt als genügend bewertet werden.
-Art. 10
+Art. 102
 1
 
-Der mündliche Prüfungsteil dauert für einen Kandidaten insgesamt maximal drei
+Der mündliche Prüfungsteil wird durch mindestens zwei Mitglieder der Prüfungskommission abgenommen und dauert für einen Kandidaten insgesamt maximal drei
 Stunden.
-
-Mündlicher
-Prüfungsteil
-
 2
 
 Der mündliche Prüfungsteil ist öffentlich.
@@ -174,7 +172,24 @@ Der mündliche Prüfungsteil ist öffentlich.
 3
 
 Der mündliche Prüfungsteil ist bestanden, wenn er insgesamt als genügend bewertet wird.
+
+1 Abgeändert (Abs. 1) durch Beschluss der Anwaltskammer vom 16. Dezember 2009.
+2 Abgeändert (Abs. 1) durch Beschluss der Anwaltskammer vom 16. Dezember 2009.
+
+Mündlicher
+Prüfungsteil
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2009
+
+177.301
+
+4
+
 Art. 11
+Bestehen,
+Nichtbestehen,
+Wiederholung
+
 1
 
 Der Kandidat hat das Anwaltsexamen bestanden, wenn sowohl der schriftliche als
@@ -182,19 +197,7 @@ auch der mündliche Prüfungsteil bestanden wurde.
 2
 
 Wird nur ein Prüfungsteil bestanden, der andere Prüfungsteil hingegen nicht bestanden, so kann der Kandidat den nicht bestandenen Prüfungsteil beim nächsten
-Prüfungstermin wiederholen. In besonderen Fällen kann für die Wiederholungsprü-
-
-Bestehen,
-Nichtbestehen,
-Wiederholung
-
-Gesetzessammlung Appenzell I. Rh. – August 2009
-
-177.301
-
-4
-
-fung ein früherer Termin angesetzt werden. Wird der wiederholte Prüfungsteil wiederum als ungenügend bewertet, gilt das Anwaltsexamen als nicht bestanden.
+Prüfungstermin wiederholen. In besonderen Fällen kann für die Wiederholungsprüfung ein früherer Termin angesetzt werden. Wird der wiederholte Prüfungsteil wiederum als ungenügend bewertet, gilt das Anwaltsexamen als nicht bestanden.
 3
 
 Tritt der Kandidat einen Prüfungsteil ohne vorherige schriftliche Abmeldung nicht
@@ -251,13 +254,13 @@ zum 1. Februar beziehungsweise 1. August einzureichen.
 Dem Gesuch sind beizulegen:
 a) Darstellung des beruflichen Werdegangs und der erworbenen Berufskenntnisse;
 b) nach Art. 31 Abs. 1 BGFA erforderliche Bescheinigungen;
-c) Erklärung des Gesuchstellers, dass Behörden und Private gegenüber der Kommission zur Überprüfung der Zulassungsvoraussetzungen vom Amts- und Berufsgeheimnis entbunden sind und entsprechende Akteneinsicht gewähren können.
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Dezember 2009
 5
 
 177.301
 
+c) Erklärung des Gesuchstellers, dass Behörden und Private gegenüber der Kommission zur Überprüfung der Zulassungsvoraussetzungen vom Amts- und Berufsgeheimnis entbunden sind und entsprechende Akteneinsicht gewähren können.
 Art. 15
 1
 
@@ -308,21 +311,21 @@ Im Übrigen richten sich die Durchführung und der Gegenstand des Prüfungsgespr
 Durchführung
 und Wiederholung
 
-VI. Rechtspflege
-Art. 19
-Verfügungen der Prüfungskommission und ihres Präsidenten können gemäss Verwaltungsverfahrensgesetz mit Rekurs bei der Standeskommission angefochten
-werden.
-
-Rekurs
-
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Dezember 2009
 
 177.301
 
 6
 
+VI. Rechtspflege
+Art. 19
+Rekurs
+
+Verfügungen der Prüfungskommission und ihres Präsidenten können gemäss Verwaltungsverfahrensgesetz mit Rekurs bei der Standeskommission angefochten
+werden.
 VII. Schussbestimmung
 Art. 20
+
 Inkrafttreten
 
 Dieses Reglement tritt sofort in Kraft und findet auf hängige Verfahren Anwendung.
