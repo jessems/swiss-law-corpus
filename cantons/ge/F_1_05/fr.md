@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2009-10-31"
-source: "https://www.lexfind.ch/tolv/171175/fr"
+version: "2009-12-16"
+source: "https://www.lexfind.ch/tolv/171176/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -203,7 +203,7 @@ Chapitre IVA(51) Mesures d’éloignement
 Art. 22A(51) Motifs
 La police peut éloigner une personne d’un lieu ou d’un périmètre déterminé, si :
 a) elle-même ou un rassemblement de personnes auquel elle participe menace l'ordre ou la sécurité publics;
-b) elle-même ou un rassemblement de personnes auquel elle participe importune sérieusement des tiers ou empêche sans motif l’usage normal du domaine public;
+b) elle-même ou un rassemblement de personnes auquel elle participe importune sérieusement des tiers; (52)
 c) elle se livre à la mendicité;
 d) elle participe à des transactions portant sur des biens dont le commerce est prohibé, notamment des stupéfiants.
 Art. 22B(51) Décision
@@ -268,8 +268,8 @@ Art. 26B(44) Protection de la personnalité
 Art. 26C(44) Domicile
 1 Le Conseil d’Etat peut exiger des membres du personnel de la police l’obligation de résidence dans le canton de Genève si l'intérêt public le commande, notamment quand
 l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service.
-2 Le Conseil d’Etat peut déléguer cette compétence au département agissant d’entente avec l’office du personnel de l’Etat.
 
+2 Le Conseil d’Etat peut déléguer cette compétence au département agissant d’entente avec l’office du personnel de l’Etat.
 Art. 27(39) Promotions
 1 Les gendarmes qui possèdent les aptitudes et obtiennent les qualifications requises sont promus :
 – dès la 6 e année : appointé;
@@ -429,8 +429,8 @@ Art. 43B(39) Statut
 Art. 43C(39) Traitements et autres prestations
 1 Sous réserve des alinéas 2 et 3, les agents de la police de la sécurité internationale sont soumis à la loi concernant le traitement et les diverses prestations allouées aux membres du
 personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973.
-2 Les articles 49 à 53 de la présente loi s'appliquent par analogie aux agents de la police de la sécurité internationale.
 
+2 Les articles 49 à 53 de la présente loi s'appliquent par analogie aux agents de la police de la sécurité internationale.
 3 Les agents de la police de la sécurité internationale reçoivent une indemnité pour inconvénients de service dont le montant représente le 15% du traitement initial d'un agent, à
 l’exclusion du 13e salaire.(49)
 Art. 43D(39) Affiliation à la Caisse de pension
@@ -639,6 +639,7 @@ n.t. : 36/1, 36/2, 36/3, 37/1, 37/2 phr. 1, 37/5, 40/1, 40/2, 40/5, 42/1
 49. n.t. : 43C/3, 47
 50. n. : (d. : 4/6a 6°-9° >> 4/6a 7°-10°) 4/6a 6°
 51. n. : chap. IVA, 22A, 22B, 22C
+52. n.t. : 22A/b (ATF 1C_226/2009)
 
 Modifications et commentaires :
 
@@ -722,6 +723,7 @@ Modifications et commentaires :
 13.11.2008
 22.01.2009
 19.02.2009
+16.12.2009
 
 01.07.2008
 24.06.2008
@@ -730,3 +732,4 @@ Modifications et commentaires :
 01.01.2009
 31.10.2009
 28.04.2009
+16.12.2009
