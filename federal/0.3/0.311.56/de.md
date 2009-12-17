@@ -4,8 +4,8 @@ sr: "0.311.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/666"
 title: "Übereinkommen vom 31. Oktober 2003 der Vereinten Nationen gegen Korruption"
 lang: "de"
-version: "2009-10-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20091024/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20091024-de-pdf-a.pdf"
+version: "2009-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20091218/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20091218-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 20. März 20092
 Schweizerische Ratifikationsurkunde hinterlegt am 24. September 2009
 In Kraft getreten für die Schweiz am 24. Oktober 2009
 
-(Stand am 24. Oktober 2009)
+(Stand am 18. Dezember 2009)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens,
@@ -2594,7 +2594,7 @@ Deutschland, Österreich: Verwahrer
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 19. Oktober 200935
+Geltungsbereich am 18. Dezember 200935
 Vertragsstaaten
 
 Ratifikation
@@ -2820,10 +2820,8 @@ Liberia
 Libyen
 Litauen
 Luxemburg
-Macao
 Madagaskar
-Malaysia*
-Malediven
+Malawi
 
 1. Oktober
 2007
@@ -2888,12 +2886,8 @@ Malediven
 2005
 21. Dezember 2006
 6. November 2007
-13. Januar
-2006
 22. September 2004
-24. September 2008
-22. März
-2007 B
+4. Dezember 2007
 
 31. Oktober
 2007
@@ -2959,13 +2953,9 @@ Malediven
 20. Januar
 2007
 6. Dezember 2007
-12. Februar
-2006
 14. Dezember 2005
-24. Oktober
+3. Januar
 2008
-21. April
-2007
 
 53
 
@@ -2981,6 +2971,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Malaysia*
+Malediven
 Mali
 Malta*
 Marokko
@@ -3020,11 +3012,10 @@ Serbien
 Seychellen
 Sierra Leone
 Simbabwe
-Slowakei
-Slowenien
-Spanien*
-Sri Lanka
 
+24. September 2008
+22. März
+2007 B
 18. April
 2008
 11. April
@@ -3089,15 +3080,11 @@ Sri Lanka
 30. September 2004
 8. März
 2007
-1. Juni
-2006
-1. April
-2008 B
-19. Juni
-2006
-31. März
-2004
 
+24. Oktober
+2008
+21. April
+2007
 18. Mai
 2008
 11. Mai
@@ -3160,13 +3147,6 @@ Sri Lanka
 14. Dezember 2005
 7. April
 2007
-1. Juli
-2006
-1. Mai
-2008
-19. Juli
-2006
-14. Dezember 2005
 
 54
 
@@ -3182,6 +3162,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Singapur*
+Slowakei
+Slowenien
+Spanien*
+Sri Lanka
 Südafrika*
 Tadschikistan
 Tansania
@@ -3192,6 +3177,7 @@ Tunesien*
 Türkei
 Turkmenistan
 Uganda
+Ukraine
 Ungarn
 Uruguay
 Usbekistan*
@@ -3200,10 +3186,22 @@ Vereinigte Arabische Emirate*
 Vereinigte Staaten*
 Vereinigtes Königreich
 Britische Jungferninseln
+Guernsey
+Insel Man
+Jersey
 Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+6. November 2009
+1. Juni
+2006
+1. April
+2008 B
+19. Juni
+2006
+31. März
+2004
 22. November 2004
 25. September 2006 B
 25. Mai
@@ -3219,6 +3217,7 @@ Zypern
 28. März
 2005 B
 9. September 2004
+2. Dezember 2009
 19. April
 2005
 10. Januar
@@ -3235,6 +3234,9 @@ Zypern
 2006
 12. Oktober
 2006
+9. November 2009
+9. November 2009
+9. November 2009
 19. August
 2009
 6. Oktober
@@ -3242,6 +3244,14 @@ Zypern
 23. Februar
 2009
 
+6. Dezember 2009
+1. Juli
+2006
+1. Mai
+2008
+19. Juli
+2006
+14. Dezember 2005
 14. Dezember 2005
 25. Oktober
 2006
@@ -3256,6 +3266,8 @@ Zypern
 9. Dezember 2006
 14. Dezember 2005
 14. Dezember 2005
+1. Januar
+2010
 14. Dezember 2005
 9. Februar
 2007
@@ -3270,6 +3282,9 @@ Zypern
 2006
 12. Oktober
 2006
+9. November 2009
+9. November 2009
+9. November 2009
 18. September 2009
 5. November 2006
 25. März
@@ -3287,9 +3302,16 @@ mit * aufgeführt).
 Einwendungen
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
 mit Ausnahme jener der Schweiz. Die Originaltexte können unter: http://treaties.un.org
-eingesehen oder bei der DV/EDA, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern
+bezogen werden.
 Die Konvention gilt nicht für die Färöer und Grönland.
 Für das Königreich in Europa.
+
+55
+
+0.311.56
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Erklärungen der Schweiz
 Die Schweiz bestimmt folgende zentrale Behörde zur Entgegennahme der Rechtshilfeersuchen gemäss Artikel 46 Absatz 13 dieses Übereinkommens: Bundesamt für
@@ -3298,10 +3320,4 @@ In Anwendung von Artikel 46 Absatz 14 dieses Übereinkommens müssen die an die
 Schweiz gerichteten Rechtshilfeersuchen und die dazu gehörigen Dokumente von
 einer beglaubigten Übersetzung ins Deutsche, Französische oder Italienische begleitet sein, falls sie nicht in einer dieser Sprachen abgefasst sind.
 
-55
-
-0.311.56
-
 56
-
-Unterdrückung von bestimmten Verbrechen und Vergehen

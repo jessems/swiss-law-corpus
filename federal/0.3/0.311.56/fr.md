@@ -4,8 +4,8 @@ sr: "0.311.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/666"
 title: "Convention des Nations Unies du 31 octobre 2003 contre la corruption"
 lang: "fr"
-version: "2009-10-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20091024/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20091024-fr-pdf-a.pdf"
+version: "2009-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20091218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20091218-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 20 mars 20091
 Instrument de ratification déposé par la Suisse le 24 septembre 2009
 Entrée en vigueur pour la Suisse le 24 octobre 2009
 
-(Etat le 24 octobre 2009)
+(Etat le 18 décembre 2009)
 
 Préambule
 Les Etats Parties à la présente Convention,
@@ -2553,7 +2553,13 @@ En foi de quoi, les plénipotentiaires soussignés, à ce dûment autorisés par
 gouvernements respectifs, ont signé la présente Convention.
 (Suivent les signatures)
 
-Champ d’application le 19 octobre 2009
+46
+
+0.311.56
+
+Conv. des Nations Unies contre la corruption
+
+Champ d’application le 18 décembre 20098
 Etats parties
 
 Ratification
@@ -2589,6 +2595,16 @@ Cameroun
 Canada*
 Cap-Vert
 Chili
+Chine*
+Hong Kong
+Macao
+Chypre
+Colombie*
+Communauté européenne*
+Congo (Brazzaville)
+Corée (Sud)
+Costa Rica
+Croatie
 
 25 août
 22 novembre
@@ -2618,8 +2634,18 @@ Chili
 2 octobre
 23 avril
 13 septembre
+13 janvier
+13 janvier
+13 janvier
+23 février
+27 octobre
+12 novembre
+13 juillet
+27 mars
+21 mars
+24 avril
 
-46
+8
 
 Entrée en vigueur
 
@@ -2651,6 +2677,16 @@ Entrée en vigueur
 2007
 2008
 2006
+2006
+2006
+2006
+2009
+2006
+2008
+2006 A
+2008
+2007
+2005
 
 24 septembre
 14 décembre
@@ -2680,6 +2716,16 @@ Entrée en vigueur
 1er novembre
 23 mai
 13 octobre
+12 février
+12 février
+12 février
+25 mars
+26 novembre
+12 décembre
+12 août
+26 avril
+20 avril
+14 décembre
 
 2008
 2005
@@ -2709,10 +2755,25 @@ Entrée en vigueur
 2007
 2008
 2006
+2006
+2006
+2006
+2009
+2006
+2008
+2006
+2008
+2007
+2005
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+47
 
 0.311.56
 
-Conv. des Nations Unies contre la corruption
+Répression de certains délits
 
 Etats parties
 
@@ -2721,16 +2782,6 @@ Adhésion (A)
 Déclaration
 de succession (S)
 
-Chine*
-Hong Kong
-Macao
-Chypre
-Colombie*
-Communauté européenne*
-Congo (Brazzaville)
-Corée (Sud)
-Costa Rica
-Croatie
 Cuba*
 Danemarka
 Djibouti
@@ -2745,7 +2796,7 @@ Fidji
 Finlande
 France
 Gabon
-Géorgie
+Géorgie*
 Ghana
 Grèce*
 Guatemala
@@ -2764,17 +2815,17 @@ Jordanie
 Kazakhstan*
 Kenya
 Kirghizistan
+Koweït*
+Laos*
+Lesotho
+Lettonie
+Liban
+Libéria
+Libye
+Lituanie
+Luxembourg
+Macédoine
 
-13 janvier
-13 janvier
-13 janvier
-23 février
-27 octobre
-12 novembre
-13 juillet
-27 mars
-21 mars
-24 avril
 9 février
 26 décembre
 20 avril
@@ -2808,19 +2859,21 @@ Kirghizistan
 18 juin
 9 décembre
 16 septembre
+16 février
+25 septembre
+16 septembre
+4 janvier
+22 avril
+16 septembre
+7 juin
+21 décembre
+6 novembre
+13 avril
+
+48
 
 Entrée en vigueur
 
-2006
-2006
-2006
-2009
-2006
-2008
-2006 A
-2008
-2007
-2005
 2007
 2006
 2005
@@ -2854,17 +2907,17 @@ Entrée en vigueur
 2008 A
 2003
 2005
+2007
+2009
+2005
+2006
+2009 A
+2005 A
+2005
+2006
+2007
+2007
 
-12 février
-12 février
-12 février
-25 mars
-26 novembre
-12 décembre
-12 août
-26 avril
-20 avril
-14 décembre
 11 mars
 25 janvier
 14 décembre
@@ -2898,17 +2951,17 @@ Entrée en vigueur
 17 juillet
 14 décembre
 14 décembre
+18 mars
+25 octobre
+15 décembre
+3 février
+22 mai
+16 octobre
+14 décembre
+20 janvier
+6 décembre
+13 mai
 
-2006
-2006
-2006
-2009
-2006
-2008
-2006
-2008
-2007
-2005
 2007
 2007
 2005
@@ -2942,12 +2995,20 @@ Entrée en vigueur
 2008
 2005
 2005
-
-47
+2007
+2009
+2005
+2006
+2009
+2005
+2005
+2007
+2007
+2007
 
 0.311.56
 
-Répression de certains délits
+Conv. des Nations Unies contre la corruption
 
 Etats parties
 
@@ -2956,19 +3017,9 @@ Adhésion (A)
 Déclaration
 de succession (S)
 
-Koweït*
-Laos*
-Lesotho
-Lettonie
-Liban
-Libéria
-Libye
-Lituanie
-Luxembourg
-Macao
-Macédoine
 Madagascar
 Malaisie*
+Malawi
 Maldives
 Mali
 Malte*
@@ -2979,7 +3030,7 @@ Mexique
 Moldova*
 Mongolie
 Monténégro
-Mozambique
+Mozambique*
 Namibie
 Nicaragua
 Niger
@@ -2999,20 +3050,20 @@ Pologne
 Portugal
 Qatar*
 République centrafricaine
+République dominicaine
+Roumanie
+Royaume-Uni
+Guernesey
+Ile de Man
+Iles Vierges britanniques
+Jersey
+Russie*
+Rwanda
+Sao Tomé-et-Principe
 
-16 février
-25 septembre
-16 septembre
-4 janvier
-22 avril
-16 septembre
-7 juin
-21 décembre
-6 novembre
-13 janvier
-13 avril
 22 septembre
 24 septembre
+4 décembre
 22 mars
 18 avril
 11 avril
@@ -3043,24 +3094,22 @@ République centrafricaine
 28 septembre
 30 janvier
 6 octobre
-
-48
+26 octobre
+2 novembre
+9 février
+9 novembre
+9 novembre
+12 octobre
+9 novembre
+9 mai
+4 octobre
+12 avril
 
 Entrée en vigueur
 
-2007
-2009
-2005
-2006
-2009 A
-2005 A
-2005
-2006
-2007
-2006
-2007
 2004
 2008
+2007
 2007 A
 2008
 2008
@@ -3091,20 +3140,20 @@ Entrée en vigueur
 2007
 2007
 2006
+2006
+2004
+2006
+2009
+2009
+2006
+2009
+2006
+2006
+2006
 
-18 mars
-25 octobre
-15 décembre
-3 février
-22 mai
-16 octobre
-14 décembre
-20 janvier
-6 décembre
-12 février
-13 mai
 14 décembre
 24 octobre
+3 janvier
 21 avril
 18 mai
 11 mai
@@ -3135,19 +3184,19 @@ Entrée en vigueur
 28 octobre
 1er mars
 5 novembre
+25 novembre
+14 décembre
+11 mars
+9 novembre
+9 novembre
+12 octobre
+9 novembre
+8 juin
+3 novembre
+12 mai
 
-2007
-2009
 2005
-2006
-2009
-2005
-2005
-2007
-2007
-2006
-2007
-2005
+2008
 2008
 2007
 2008
@@ -3179,10 +3228,22 @@ Entrée en vigueur
 2007
 2007
 2006
+2006
+2005
+2006
+2009
+2009
+2006
+2009
+2006
+2006
+2006
+
+49
 
 0.311.56
 
-Conv. des Nations Unies contre la corruption
+Répression de certains délits
 
 Etats parties
 
@@ -3191,16 +3252,10 @@ Adhésion (A)
 Déclaration
 de succession (S)
 
-République dominicaine
-Roumanie
-Royaume-Uni
-Iles Vierges britanniques
-Russie*
-Rwanda
-Sao Tomé-et-Principe
 Sénégal
 Serbie
 Seychelles
+Singapour*
 Sierra Leone
 Slovaquie
 Slovénie
@@ -3215,6 +3270,7 @@ Trinité-et-Tobago
 Tunisie*
 Turkménistan
 Turquie
+Ukraine
 Uruguay
 Venezuela*
 Vietnam*
@@ -3222,16 +3278,10 @@ Yémen*
 Zambie
 Zimbabwe
 
-26 octobre
-2 novembre
-9 février
-12 octobre
-9 mai
-4 octobre
-12 avril
 16 novembre
 20 décembre
 16 mars
+6 novembre
 30 septembre
 1er juin
 1er avril
@@ -3246,6 +3296,7 @@ Zimbabwe
 23 septembre
 28 mars
 9 novembre
+2 décembre
 10 janvier
 2 février
 19 août
@@ -3253,18 +3304,14 @@ Zimbabwe
 7 décembre
 8 mars
 
+*
+
 Entrée en vigueur
 
-2006
-2004
-2006
-2006
-2006
-2006
-2006
 2005
 2005
 2006
+2009
 2004
 2006
 2008 A
@@ -3279,6 +3326,7 @@ Entrée en vigueur
 2008
 2005 A
 2006
+2009
 2007
 2009
 2009
@@ -3286,16 +3334,10 @@ Entrée en vigueur
 2007
 2007
 
-25 novembre
-14 décembre
-11 mars
-12 octobre
-8 juin
-3 novembre
-12 mai
 16 décembre
 19 janvier
 15 avril
+6 décembre
 14 décembre
 1er juillet
 1er mai
@@ -3310,6 +3352,7 @@ Entrée en vigueur
 23 octobre
 14 décembre
 9 décembre
+1er janvier
 9 février
 4 mars
 18 septembre
@@ -3317,16 +3360,10 @@ Entrée en vigueur
 6 janvier
 7 avril
 
-2006
 2005
 2006
 2006
-2006
-2006
-2006
-2005
-2006
-2006
+2009
 2005
 2006
 2008
@@ -3341,35 +3378,33 @@ Entrée en vigueur
 2008
 2005
 2006
+2010
 2007
 2009
 2009
 2005
 2008
 2007
-
-*
 
 Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas les
 déclarations des Etats parties concernant l’art. 6 par. 3, l’art. 44 par. 6 al. a) et l’art. 46
 par. 13 et 14).
 ** Objections
-Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception de
-celles de la Suisse. Les textes originaux peuvent être consultés sous: http://treaties.un.org
+Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
+publiées au RO. Les textes originaux peuvent être consultés sous: http://treaties.un.org
 ou obtenus à la DDIP/DFAE, Section des traités internationaux, 3003 Berne.
 a
 La Convention ne s’applique pas aux îles Féorés et au Groenland.
 b
 Pour le Royaume en Europe.
 
-Déclarations de la Suisse
+50
 
-49
+Conv. des Nations Unies contre la corruption
 
 0.311.56
 
-Répression de certains délits
-
+Déclarations de la Suisse
 L’autorité centrale désignée par la Suisse pour recevoir les demandes d’entraide
 judiciaire, en application de l’art. 46, par. 13, de cette convention est: Office fédéral
 de la justice, CH-3003 Berne.
@@ -3378,4 +3413,10 @@ judiciaire et les documents qui y sont joints doivent être adressés à la Suis
 même temps que leur traduction certifiée conforme en français, allemand ou italien,
 s’ils n’ont pas été établis dans l’une de ces langues.
 
-50
+51
+
+0.311.56
+
+52
+
+Répression de certains délits
