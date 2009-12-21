@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/123846/it"
+version: "2009-12-22"
+source: "https://www.lexfind.ch/tolv/123850/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -13,322 +13,387 @@ format: "pdf"
 Decreti esecutivi
 in materia tariffale non inseriti nella
 Raccolta leggi
-DE conc. la determinazione della tariﬀa di osteodensitometria mediante assorziometria a doppia energia ai
-raggi X (DEXA) per istituti di cura - 26 novembre 1997 (BU 1997, 526).
-DE conc. la determinazione della tariﬀa di osteodensitometria mediante assorziometria a doppia energia ai
-raggi X (DEXA) per studi medici - 26 novembre 1997 (BU 1997, 526).
-DE conc. la tariffa applicabile per le prestazioni dei fisioterapisti - 10 giugno 1998 (BU 1998, 194).
-DE conc. l’accordo cantonale sul lavoro del punto per le prestazioni delle infermiere e degli infermieri
-sottoscritto tra la Federazione ticinese degli assicuratori malattia (FTAM) e l’Associazione Svizzera
-infermiere e infermieri (ASI-SBK), Sezione Ticino - 10 giugno 1998 (BU 1998, 195).
-DE conc. la convenzione tra la federazione ticinese degli assicuratori malattia (FTAM) e i Servizi di
-assistenza e di cura a domicilio (SACD) aﬃliati all’Associazione ticinese di aiuto domiciliare (ATAD) - 1°
-dicembre 1998 (BU 1998, 417).
-DE conc. le convenzioni sottoscritte tra l a Federazione ticinese degli assicuratori malattia (FTAM),
-Bellinzona e gli istituti medicalizzati per anziani - 12 gennaio 1999 (BU 1999, 7).
-DE conc. le convenzioni sottoscritte tra la Federazione ticinese degli assicuratori malattia (FTAM),
-Bellinzona e ulteriori istituti medicalizzati per anziani - 23 febbraio 1999 (BU 1999, 62).
-DE conc. le convenzioni e i relativi allegati sottoscritti tra gli istituti ospedalieri privati e la Federazione
-ticinese degli assicuratori malattia (FTAM) - 16 giugno 1999 (BU 1999, 149).
-DE conc. la convenzione e l’accordo tariﬀale per la retribuzione delle prestazioni ambulatoriali eseguite presso gli
-istituti dell’Ente ospedaliero cantonale (EOC) - 1° settembre 1999 (BU
-1999 , 222).
-DE conc. le convenzioni e gli accordi tariﬀali per la retribuzione delle prestazioni ambulatoriali eseguite
-presso gli istituti di cura privati - 1° settembre 1999 (BU 1999, 222).
-DE conc. l’accordo particolare tra l’Ordine dei medici del Cantone Ticino e la federazione ticinese degli
-assicuratori malattia sulla vaccinazione generalizzata contro l’epatite B - 22 dicembre 1999 (BU 1999, 347).
-DE conc. l’accordo particolare tra l’Ordine dei medici del Cantone Ticino e la federazione ticinese degli
-assicuratori malattia sulla vaccinazione generalizzata contro l’epatite B - 23 maggio 2000 (BU 2000, 205).
-DE conc. la convenzione sottoscritta tra l’Ordine dei Medici del Cantone Ticino (OMCT) e la Federazione
-ticinese degli assicuratori malattia (FTAM) - 11 luglio 2001 (BU 2001, 206).
-DE conc. la determinazione del premio riconosciuto ai singoli assicuratori per l’applicazione dei sussidi
-nell’assicurazione sociale malattie per l’anno 2002 - 6 novembre 2001 (BU 2001, 363). Successive
-modifiche: BU 2002, 210; BU 2003, 288.
+DE conc. la determinazione della tariﬀa di osteodensitometria mediante assorziometria a
+doppia energia ai raggi X (DEXA) per istituti di cura - 26 novembre 1997 (BU 1997, 526).
+DE conc. la determinazione della tariﬀa di osteodensitometria mediante assorziometria a
+doppia energia ai raggi X (DEXA) per studi medici - 26 novembre 1997 (BU 1997, 526).
+DE conc. la tariﬀa applicabile per le prestazioni dei ﬁsioterapisti - 10 giugno 1998 (BU 1998,
+194).
+DE conc. l’accordo cantonale sul lavoro del punto per le prestazioni delle infermiere e degli
+infermieri sottoscritto tra la Federazione ticinese degli assicuratori malattia (FTAM) e
+l’Associazione Svizzera infermiere e infermieri (ASI-SBK), Sezione Ticino - 10 giugno 1998 (BU
+1998, 195).
+DE conc. la convenzione tra la federazione ticinese degli assicuratori malattia (FTAM) e i
+Servizi di assistenza e di cura a domicilio (SACD) aﬃliati all’Associazione ticinese di aiuto
+domiciliare (ATAD) - 1° dicembre 1998 (BU 1998, 417).
+DE conc. le convenzioni sottoscritte tra la Federazione ticinese degli assicuratori malattia
+(FTAM), Bellinzona e gli istituti medicalizzati per anziani - 12 gennaio 1999 (BU 1999, 7).
+DE conc. le convenzioni sottoscritte tra la Federazione ticinese degli assicuratori malattia
+(FTAM), Bellinzona e ulteriori istituti medicalizzati per anziani - 23 febbraio 1999 (BU 1999,
+62).
+DE conc. le convenzioni e i relativi allegati sottoscritti tra gli istituti ospedalieri privati e la
+Federazione ticinese degli assicuratori malattia (FTAM) - 16 giugno 1999 (BU 1999, 149).
+DE conc. la convenzione e l’accordo tariﬀale per la retribuzione delle prestazioni ambulatoriali
+eseguite presso gli istituti dell’Ente ospedaliero cantonale (EOC) - 1° settembre 1999 (BU
+222).
+
+1999 ,
+
+DE conc. le convenzioni e gli accordi tariﬀali per la retribuzione delle prestazioni ambulatoriali
+eseguite presso gli istituti di cura privati - 1° settembre 1999 (BU 1999, 222).
+DE conc. l’accordo particolare tra l’Ordine dei medici del Cantone Ticino e la Federazione
+ticinese degli assicuratori malattia sulla vaccinazione generalizzata contro l’epatite B - 22
+dicembre 1999 (BU 1999, 347).
+DE conc. l’accordo particolare tra l’Ordine dei medici del Cantone Ticino e la Federazione
+ticinese degli assicuratori malattia sulla vaccinazione generalizzata contro l’epatite B - 23
+maggio 2000 (BU 2000, 205).
+DE conc. la convenzione sottoscritta tra l’Ordine dei Medici del Cantone Ticino (OMCT) e la
+Federazione ticinese degli assicuratori malattia (FTAM) - 11 luglio 2001 (BU 2001, 206).
+DE conc. la determinazione del premio riconosciuto ai singoli assicuratori per l’applicazione dei
+sussidi nell’assicurazione sociale malattie per l’anno 2002 - 6 novembre 2001 (BU 2001, 363).
+Successive modifiche: BU 2002, 210; BU 2003, 288.
 DE conc. la tariffa LAMal applicabile ai chiropratici ticinesi - 18 dicembre 2001 (BU 2002, 48).
-DE conc. l’accordo sottoscritto tra l’Istituto Radiologico Collegiata, Bellinzona e la Federazione ticinese degli
-assicuratori malattia (FTAM), Bellinzona - 18 dicembre 2001 (BU 2002, 53).
-DE conc. la convenzione sottoscritta tra il NL Neolab SA, Novazzano e la Federazione ticinese degli
-assicuratori malattia (FTAM), Bellinzona - 22 gennaio 2002 (BU 2002, 72).
-DE conc. l’accordo tariﬀale sottoscritto tra l a Fondazione San Donato, Intragna e santésuisse Ticino,
-Bellinzona - 23 aprile 2002 (BU 2002, 138).
-DE conc. la convenzione sottoscritta tra la Conferenza cantonale dei servizi di assistenza e cura a domicilio
-(CCSACD) e santésuisse Ticino, Bellinzona - 25 giugno 2002 (BU 2002, 251).
+DE conc. l’accordo sottoscritto tra l’Istituto Radiologico Collegiata, Bellinzona e la Federazione
+ticinese degli assicuratori malattia (FTAM), Bellinzona - 18 dicembre 2001 (BU 2002, 53).
+DE conc. la convenzione sottoscritta tra il NL Neolab SA, Novazzano e la Federazione ticinese
+degli assicuratori malattia (FTAM), Bellinzona - 22 gennaio 2002 (BU 2002, 72).
 
-DE conc. l’accordo tariﬀale sottoscritto tra la Clinica al Parco SA, Lugano e santésuisse Ticino, Bellinzona 18 luglio 2002 (BU 2002, 319).
-DE conc. la tariﬀa provvisionale LAMal applicabile nell’assicurazione obbligatoria delle cure medicosanitarie (assicurazione di base) per degenze presso l’Ars Medica Clinic, Gravesano e la Clinica Sant’Anna,
-Sorengo - 23 luglio 2002 (BU 2002, 325).
-DE conc. la tariﬀa provvisionale per l’anno 2003 applicabile nell’assicurazione obbligatoria delle cure
-medico-sanitarie (assicurazione di base) per trasporti eﬀettuati da enti membri della Federazione Cantonale
-Ticinese Servizi Autoambulanze (FCTSA), Breganzona - 10 dicembre 2002 (BU 2002, 453).
-DE conc. l’accordo tariﬀale con le Organizzazioni di cure e di aiuto a domicilio sussidiate e non sussidiate
-operanti nel Cantone Ticino - 11 febbraio 2003 (BU 2003, 126).
-DE conc. la convenzione sottoscritta tra l’Associazione logopedisti della Svizzera italiana (ALOSI), Lumino e
-santésuisse Ticino, Bellinzona - 24 giugno 2003 (BU 2003, 251).
-DE conc. la Convenzione e i relativi allegati, così come l’accordo per il periodo 1° luglio 2000 - 31 dicembre
-2002, stipulati tra la Fondazione Cardiocentro Ticino (FCCT), Lugano e santésuisse Ticino, Bellinzona - 24
-giugno 2003 (BU 2003, 252).
-DE conc. la convenzione sottoscritta tra gli Istituti sociali comunali di Lugano e santésuisse Ticino,
-Bellinzona - 24 giugno 2003 (BU 2003, 261).
-DE conc. la convenzione per il conteggio e la retribuzione del programma di cardioriabilitazione
-ambulatoriale sottoscritta tra la Fondazione Cardiocentro Ticino, Lugano e santésuisse Ticino, Bellinzona 19 agosto 2003 (BU 2003, 301 e BU 2006, 139).
-DE conc. l’accordo tariffale sottoscritto tra l’Ospedale San Donato, Intragna e santésuisse Ticino, Bellinzona
-- 11 novembre 2003 (BU 2003, 455).
-DE conc. la convenzione e i relativi allegati riguardanti le degenze presso la Humaine Clinica Santa Chiara,
-Locarno - 11 novembre 2003 (BU 2003, 458).
-DE conc. l’accordo tariﬀale sottoscritto tra l a Clinica di riabilitazione Novaggio e santésuisse Ticino,
-Bellinzona - 11 novembre 2003 (BU 2003, 467).
-DE conc. le tariﬀe LAMal applicabili agli ospedali dell’Ente ospedaliero cantonale (EOC) per gli anni 2004 e
-2005 - 9 dicembre 2003 (BU 2004, 80).
-DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica psichiatrica di giorno Nautilus, Mendrisio
-e santésuisse Ticino, Bellinzona - 9 dicembre 2003 (BU 2004, 85).
-DE conc. il valore iniziale del punto TarMed per le prestazioni ambulatoriali presso le cliniche private facenti
-parte dell’Associazione cliniche private ticinesi (ACPT) - 23 dicembre 2003 (BU 2004, 2); modiﬁca: 3
-febbraio 2004 (BU 2004, 51).
-DE conc. l’accordo tariﬀale sottoscritto tra l a Conferenza cantonale dei servizi di assistenza e cura a
-domicilio (CCSACD) e santésuisse Ticino, Bellinzona - 23 dicembre 2003 (BU 2004, 87).
-DE conc. il valore iniziale del punto TarMed per le prestazioni ambulatoriali presso il Cardiocentro Ticino
-(CCT) - 26 maggio 2004 (BU 2004, 237).
-DE conc. la convenzione sottoscritta tra il LAS Laboratorio di analisi speciali chimico-cliniche SA,
-Breganzona e santésuisse Ticino, Bellinzona - 4 maggio 2004 (BU 2004, 265).
-DE conc. la convenzione e i relativi allegati sottoscritti tra il Consorzio Casa per persone anziane Santa
-Lucia, Arzo e santésuisse Ticino, Bellinzona - 26 maggio 2004 (BU 2004, 283).
-DE conc. la convenzione per le cure ambulatoriali prestate agli ospiti del Centro diurno terapeutico, e i
-relativi allegati, sottoscritti tra il Consorzio Casa per persone anziane di Riviera, Claro e santésuisse Ticino,
-Bellinzona - 6 luglio 2004 (BU 2004, 337).
+DE conc. l’accordo tariﬀale sottoscritto tra la Fondazione San Donato, Intragna e santésuisse
+Ticino, Bellinzona - 23 aprile 2002 (BU 2002, 138).
+DE conc. la convenzione sottoscritta tra la Conferenza cantonale dei servizi di assistenza e
+cura a domicilio (CCSACD) e santésuisse Ticino, Bellinzona - 25 giugno 2002 (BU 2002, 251).
+DE conc. l’accordo tariﬀale sottoscritto tra la Clinica al Parco SA, Lugano e santésuisse Ticino,
+Bellinzona - 18 luglio 2002 (BU 2002, 319).
+DE conc. la tariﬀa provvisionale LAMal applicabile nell’assicurazione obbligatoria delle cure
+medico-sanitarie (assicurazione di base) per degenze presso l’Ars Medica Clinic, Gravesano e
+la Clinica Sant’Anna, Sorengo - 23 luglio 2002 (BU 2002, 325).
+DE conc. la tariﬀa provvisionale per l’anno 2003 applicabile nell’assicurazione obbligatoria
+delle cure medico-sanitarie (assicurazione di base) per trasporti eﬀettuati da enti membri della
+Federazione Cantonale Ticinese Servizi Autoambulanze (FCTSA), Breganzona - 10 dicembre
+2002 (BU 2002, 453).
+DE conc. l’accordo tariﬀale con le Organizzazioni di cure e di aiuto a domicilio sussidiate e non
+sussidiate operanti nel Cantone Ticino - 11 febbraio 2003 (BU 2003, 126).
+DE conc. la convenzione sottoscritta tra l’Associazione logopedisti della Svizzera italiana
+(ALOSI), Lumino e santésuisse Ticino, Bellinzona - 24 giugno 2003 (BU 2003, 251).
+DE conc. la Convenzione e i relativi allegati, così come l’accordo per il periodo 1° luglio 2000 31 dicembre 2002, stipulati tra la Fondazione Cardiocentro Ticino (FCCT), Lugano e
+santésuisse Ticino, Bellinzona - 24 giugno 2003 (BU 2003, 252).
+DE conc. la convenzione sottoscritta tra gli Istituti sociali comunali di Lugano e santésuisse
+Ticino, Bellinzona - 24 giugno 2003 (BU 2003, 261).
+DE conc. la convenzione per il conteggio e la retribuzione del programma di
+cardioriabilitazione ambulatoriale sottoscritta tra la Fondazione Cardiocentro Ticino, Lugano e
+santésuisse Ticino, Bellinzona - 19 agosto 2003 (BU 2003, 301 e BU 2006, 139).
+DE conc. l’accordo tariﬀale sottoscritto tra l’Ospedale San Donato, Intragna e santésuisse
+Ticino, Bellinzona - 11 novembre 2003 (BU 2003, 455).
+DE conc. la convenzione e i relativi allegati riguardanti le degenze presso la Humaine Clinica
+Santa Chiara, Locarno - 11 novembre 2003 (BU 2003, 458).
+DE conc. l’accordo tariﬀale sottoscritto tra la Clinica di riabilitazione Novaggio e santésuisse
+Ticino, Bellinzona - 11 novembre 2003 (BU 2003, 467).
+DE conc. le tariﬀe LAMal applicabili agli ospedali dell’Ente ospedaliero cantonale (EOC) per gli
+anni 2004 e 2005 - 9 dicembre 2003 (BU 2004, 80).
+DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica psichiatrica di giorno
+Nautilus, Mendrisio e santésuisse Ticino, Bellinzona - 9 dicembre 2003 (BU 2004, 85).
+DE conc. il valore iniziale del punto TarMed per le prestazioni ambulatoriali presso le cliniche
+private facenti parte dell’Associazione cliniche private ticinesi (ACPT) - 23 dicembre 2003 (BU
+2004, 2); modifica: 3 febbraio 2004 (BU 2004, 51).
+DE conc. l’accordo tariﬀale sottoscritto tra la Conferenza cantonale dei servizi di assistenza e
+cura a domicilio (CCSACD) e santésuisse Ticino, Bellinzona - 23 dicembre 2003 (BU 2004, 87).
+DE conc. il valore iniziale del punto TarMed per le prestazioni ambulatoriali presso il
+Cardiocentro Ticino (CCT) - 26 maggio 2004 (BU 2004, 237).
+DE conc. la convenzione sottoscritta tra il LAS Laboratorio di analisi speciali chimico-cliniche
+SA, Breganzona e santésuisse Ticino, Bellinzona - 4 maggio 2004 (BU 2004, 265).
+DE conc. la convenzione e i relativi allegati sottoscritti tra il Consorzio Casa per persone
+anziane Santa Lucia, Arzo e santésuisse Ticino, Bellinzona - 26 maggio 2004 (BU 2004, 283).
 
-DE conc. la convenzione per le cure ambulatoriali prestate agli ospiti degli appartamenti protetti, e i relativi
-allegati, sottoscritti tra la Fondazione Casa per Anziani Giubiasco, Giubiasco e santésuisse Ticino,
-Bellinzona - 6 luglio 2004 (BU 2004, 340).
-DE conc. la convenzione per il conteggio e la retribuzione del programma di cardioriabilitazione
-ambulatoriale sottoscritta tra l’Ente ospedaliero cantonale, Bellinzona, per l’Ospedale regionale della Beata
-Vergine, Mendrisio, e santésuisse Ticino, Bellinzona - 6 luglio 2004 (BU 2004, 343).
-DE conc. la convenzione per le cure ambulatoriali prestate agli ospiti degli appartamenti protetti, sottoscritta
-tra il Centro degli Anziani del Comune di Balerna e santésuisse Ticino, Bellinzona - 11 gennaio 2005 (BU
-2005, 80).
-DE conc. la convenzione e i relativi allegati sottoscritti tra la Humaine Clinica Sementina SA, Sementina e
-santésuisse Ticino, Bellinzona - 11 gennaio 2005 (BU 2005, 87).
-DE conc. le convenzioni per la retribuzione delle prestazioni ambulatoriali eseguite presso gli istituti di cura
-privati ad eccezione di quanto previsto nell’accordo cantonale TarMed, sottoscritte tra gli istituti e
-santésuisse Ticino, Bellinzona - 11 gennaio 2005 (BU 2005, 97).
-DE conc. l’accordo per la fatturazione complementare relativa agli interventi eﬀettuati dal 1° gennaio 2003
-al 31 maggio 2004 e la convenzione con i relativi allegati, validi dal 1° giugno 2004, sottoscritti tra la
-Federazione ticinese servizi autoambulanze (FCTSA), Breganzona e santésuisse Ticino, Bellinzona - 14
-febbraio 2005 (BU 2005, 123).
-D E conc. la convenzione per la retribuzione delle prestazioni ambulatoriali eseguite presso gli istituti
-dell’Ente ospedaliero cantonale (EOC) ad eccezione di quanto previsto nell’accordo cantonale TarMed,
-sottoscritta tra l’EOC e santésuisse Ticino, Bellinzona - 5 luglio 2005 (BU 2005, 291).
-DE conc. l’accordo tariﬀale sottoscritto tra la Clinica Viarnetto SA, Pregassona e santésuisse Ticino,
-Bellinzona - 5 luglio 2005 (BU 2005, 300).
-DE conc. la convenzione stipulata tra l’Ente ospedaliero cantonale (EOC) e santésuisse per il sistema di
-fatturazione secondo APDRG - 25 ottobre 2005 (BU 2005, 428).
-DE conc. la convenzione e i relativi allegati per la retribuzione delle prestazioni eseguite presso il Centro
-abitativo ricreativo e di lavoro (CARL) dell’Organizzazione sociopsichiatrica cantonale, Mendrisio - 30
-maggio 2006 (BU 2006, 241).
-DE conc. la convenzione per le cure ambulatoriali prestate agli ospiti del Centro diurno terapeutico, e i
-relativi allegati, sottoscritti tra la Casa per anziani Greina, Bellinzona e santésuisse - 30 maggio 2006 (BU
-2006, 248).
-DE conc. l’accordo addizionale sottoscritto tra il Consorzio Casa per persone anziane Santa Lucia, Arzo e
-santésuisse, per il reparto denominato ad alto contenuto sanitario - 30 maggio 2006 (BU 2006, 253).
-DE conc. l’accordo sul valore del punto TarMed tra gli istituti dell’Ente ospedaliero cantonale (EOC),
-Bellinzona, l’Organizzazione sociopsichiatrica cantonale (OSC), Mendrisio e santésuisse - 22 agosto 2006
-(BU 2006, 408).
-DE conc. la modiﬁca dell’Allegato 2 alla convenzione stipulata tra l’Ente ospedaliero cantonale (EOC) e
-santésuisse, per il sistema di fatturazione secondo APDRG e per le tariﬀe di riabilitazione - 10 ottobre 2006
-(BU 2006, 484).
-DE conc. la convenzione sottoscritta tra il Servizio Unity Care, Ascona e santésuisse per la retribuzione
-delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 27 marzo 2007 (BU 2007,
-148).
-DE conc. la convenzione sottoscritta tra il Servizio di assistenza a domicilio per città e campagna SA,
-Savosa e santésuisse per la retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute
-secondo LAMal - 27 marzo 2007 (BU 2007, 172).
-DE conc. la convenzione sottoscritta tra il Servizio Sollievo Sagl, Odogno e santésuisse per la retribuzione
-delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 27 marzo 2007 (BU 2007,
-184).
+DE conc. la convenzione per le cure ambulatoriali prestate agli ospiti del Centro diurno
+terapeutico, e i relativi allegati, sottoscritti tra il Consorzio Casa per persone anziane di
+Riviera, Claro e santésuisse Ticino, Bellinzona - 6 luglio 2004 (BU 2004, 337).
+DE conc. la convenzione per le cure ambulatoriali prestate agli ospiti degli appartamenti
+protetti, e i relativi allegati, sottoscritti tra la Fondazione Casa per Anziani Giubiasco,
+Giubiasco e santésuisse Ticino, Bellinzona - 6 luglio 2004 (BU 2004, 340).
+DE conc. la convenzione per il conteggio e la retribuzione del programma di
+cardioriabilitazione ambulatoriale sottoscritta tra l’Ente ospedaliero cantonale, Bellinzona, per
+l’Ospedale regionale della Beata Vergine, Mendrisio, e santésuisse Ticino, Bellinzona - 6 luglio
+2004 (BU 2004, 343).
+DE conc. la convenzione per le cure ambulatoriali prestate agli ospiti degli appartamenti
+protetti, sottoscritta tra il Centro degli Anziani del Comune di Balerna e santésuisse Ticino,
+Bellinzona - 11 gennaio 2005 (BU 2005, 80).
+DE conc. la convenzione e i relativi allegati sottoscritti tra la Humaine Clinica Sementina SA,
+Sementina e santésuisse Ticino, Bellinzona - 11 gennaio 2005 (BU 2005, 87).
+DE conc. le convenzioni per la retribuzione delle prestazioni ambulatoriali eseguite presso gli
+istituti di cura privati ad eccezione di quanto previsto nell’accordo cantonale TarMed,
+sottoscritte tra gli istituti e santésuisse Ticino, Bellinzona - 11 gennaio 2005 (BU 2005, 97).
+DE conc. l’accordo per la fatturazione complementare relativa agli interventi eﬀettuati dal 1°
+gennaio 2003 al 31 maggio 2004 e la convenzione con i relativi allegati, validi dal 1° giugno
+2004, sottoscritti tra la Federazione ticinese servizi autoambulanze (FCTSA), Breganzona e
+santésuisse Ticino, Bellinzona - 14 febbraio 2005 (BU 2005, 123).
+DE conc. la convenzione per la retribuzione delle prestazioni ambulatoriali eseguite presso gli
+istituti dell’Ente ospedaliero cantonale (EOC) ad eccezione di quanto previsto nell’accordo
+cantonale TarMed, sottoscritta tra l’EOC e santésuisse Ticino, Bellinzona - 5 luglio 2005 (BU
+2005, 291).
+DE conc. l’accordo tariﬀale sottoscritto tra la Clinica Viarnetto SA, Pregassona e santésuisse
+Ticino, Bellinzona - 5 luglio 2005 (BU 2005, 300).
+DE conc. la convenzione stipulata tra l’Ente ospedaliero cantonale (EOC) e santésuisse per il
+sistema di fatturazione secondo APDRG - 25 ottobre 2005 (BU 2005, 428).
+DE conc. la convenzione e i relativi allegati per la retribuzione delle prestazioni eseguite
+presso il Centro abitativo ricreativo e di lavoro (CARL) dell’Organizzazione sociopsichiatrica
+cantonale, Mendrisio - 30 maggio 2006 (BU 2006, 241).
+DE conc. la convenzione per le cure ambulatoriali prestate agli ospiti del Centro diurno
+terapeutico, e i relativi allegati, sottoscritti tra la Casa per anziani Greina, Bellinzona e
+santésuisse - 30 maggio 2006 (BU 2006, 248).
+DE conc. l’accordo addizionale sottoscritto tra il Consorzio Casa per persone anziane Santa
+Lucia, Arzo e santésuisse, per il reparto denominato ad alto contenuto sanitario - 30 maggio
+2006 (BU 2006, 253).
+DE conc. l’accordo sul valore del punto TarMed tra gli istituti dell’Ente ospedaliero cantonale
+(EOC), Bellinzona, l’Organizzazione sociopsichiatrica cantonale (OSC), Mendrisio e santésuisse
+- 22 agosto 2006 (BU 2006, 408).
+DE conc. la modiﬁca dell’Allegato 2 alla convenzione stipulata tra l’Ente ospedaliero cantonale
+(EOC) e santésuisse, per il sistema di fatturazione secondo APDRG e per le tariﬀe di
+riabilitazione - 10 ottobre 2006 (BU 2006, 484).
+DE conc. la convenzione sottoscritta tra il Servizio Unity Care, Ascona e santésuisse per la
+retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 27
+marzo 2007 (BU 2007, 148).
 
-DE conc. la convenzione sottoscritta tra il Servizio tiCure Sagl, Massagno e santésuisse per la retribuzione
-delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 27 marzo 2007 (BU 2007,
-196).
-DE conc. la convenzione sottoscritta tra il Servizio TI-Homecare Nightingale Sagl, Lugano e santésuisse
-per la retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 27 marzo
-2007 (BU 2007, 209).
-DE conc. la convenzione sottoscritta tra il Servizio Abeca Infermiere Sagl, Muralto e santésuisse per la
-retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 27 marzo 2007
-(BU 2007, 221).
-DE conc. la convenzione sottoscritta tra il Servizio Accompagna Sagl, Stabio e santésuisse per la
-retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 27 marzo 2007
-(BU 2007, 233).
-DE conc. la convenzione sottoscritta tra il Servizio Aidomed SA, Lugano e santésuisse per la retribuzione
-delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 27 marzo 2007 (BU 2007,
-245).
-DE conc. la convenzione sottoscritta tra il Servizio Artemide Sagl, Arzo e santésuisse per la retribuzione
-delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 27 marzo 2007 (BU 2007,
-257).
-DE conc. la convenzione sottoscritta tra il Servizio Pieroni Hannelore Sagl, Melide e santésuisse per la
-retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 27 marzo 2007
-(BU 2007, 280).
-DE conc. la convenzione sottoscritta tra il Servizio Gruppo Salute Sagl, Vacallo e santésuisse per la
-retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 27 marzo 2007
-(BU 2007, 292).
-DE conc. la convenzione sottoscritta tra il Servizio CCI - Centro cure infermieristiche SA, Manno e
-santésuisse per la retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute secondo
-LAMal - 27 marzo 2007 (BU 2007, 304).
+DE conc. la convenzione sottoscritta tra il Servizio di assistenza a domicilio per città e
+campagna SA, Savosa e santésuisse per la retribuzione delle prestazioni di assistenza e cura a
+domicilio riconosciute secondo LAMal - 27 marzo 2007 (BU 2007, 172).
+DE conc. la convenzione sottoscritta tra il Servizio Sollievo Sagl, Odogno e santésuisse per la
+retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 27
+marzo 2007 (BU 2007, 184).
+DE conc. la convenzione sottoscritta tra il Servizio tiCure Sagl, Massagno e santésuisse per la
+retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 27
+marzo 2007 (BU 2007, 196).
+DE conc. la convenzione sottoscritta tra il Servizio TI-Homecare Nightingale Sagl, Lugano e
+santésuisse per la retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute
+secondo LAMal - 27 marzo 2007 (BU 2007, 209).
+DE conc. la convenzione sottoscritta tra il Servizio Abeca Infermiere Sagl, Muralto e
+santésuisse per la retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute
+secondo LAMal - 27 marzo 2007 (BU 2007, 221).
+DE conc. la convenzione sottoscritta tra il Servizio Accompagna Sagl, Stabio e santésuisse per
+la retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal 27 marzo 2007 (BU 2007, 233).
+DE conc. la convenzione sottoscritta tra il Servizio Aidomed SA, Lugano e santésuisse per la
+retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 27
+marzo 2007 (BU 2007, 245).
+DE conc. la convenzione sottoscritta tra il Servizio Artemide Sagl, Arzo e santésuisse per la
+retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 27
+marzo 2007 (BU 2007, 257).
+DE conc. la convenzione sottoscritta tra il Servizio Pieroni Hannelore Sagl, Melide e
+santésuisse per la retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute
+secondo LAMal - 27 marzo 2007 (BU 2007, 280).
+DE conc. la convenzione sottoscritta tra il Servizio Gruppo Salute Sagl, Vacallo e santésuisse
+per la retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute secondo
+LAMal - 27 marzo 2007 (BU 2007, 292).
+DE conc. la convenzione sottoscritta tra il Servizio CCI - Centro cure infermieristiche SA, Manno
+e santésuisse per la retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute
+secondo LAMal - 27 marzo 2007 (BU 2007, 304).
 DE conc. la convenzione sottoscritta tra l’Associazione per l’assistenza e la cura a domicilio del
-Mendrisiotto e Basso Ceresio, Mendrisio e santésuisse per la retribuzione delle prestazioni di assistenza e
-cura a domicilio riconosciute secondo LAMal - 27 marzo 2007 (BU 2007, 316).
-DE conc. la convenzione sottoscritta tra l’Associazione bellinzonese per l’assistenza e cura a domicilio
-(ABAD), Bellinzona e santésuisse per la retribuzione delle prestazioni di assistenza e cura a domicilio
-riconosciute secondo LAMal - 27 marzo 2007 (BU 2007, 331).
+Mendrisiotto e Basso Ceresio, Mendrisio e santésuisse per la retribuzione delle prestazioni di
+assistenza e cura a domicilio riconosciute secondo LAMal - 27 marzo 2007 (BU 2007, 316).
+DE conc. la convenzione sottoscritta tra l’Associazione bellinzonese per l’assistenza e cura a
+domicilio (ABAD), Bellinzona e santésuisse per la retribuzione delle prestazioni di assistenza e
+cura a domicilio riconosciute secondo LAMal - 27 marzo 2007 (BU 2007, 331).
 DE conc. la convenzione sottoscritta tra l’Associazione per l’assistenza e la cura a domicilio del
-comprensorio Malcantone Vedeggio MAGGIO, Agno e santésuisse per la retribuzione delle prestazioni di
-assistenza e cura a domicilio riconosciute secondo LAMal - 27 marzo 2007 (BU 2007, 343).
-DE conc. la convenzione sottoscritta tra il Servizio cure a domicilio del luganese SCuDO, Lugano e
-santésuisse per la retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute secondo
-LAMal - 27 marzo 2007 (BU 2007, 356).
-DE conc. la convenzione sottoscritta tra l’Associazione Locarnese e Valmaggese di assistenza e cura a
-domicilio (ALVAD), Locarno e santésuisse per la retribuzione delle prestazioni di assistenza e cura a
-domicilio riconosciute secondo LAMal - 27 marzo 2007 (BU 2007, 368).
-DE conc. la convenzione sottoscritta tra il Servizio d’assistenza e cura a domicilio della Regione Tre Valli,
-Biasca e santésuisse per la retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute
-secondo LAMal - 27 marzo 2007 (BU 2007, 380).
-DE conc. la modiﬁca dell’accordo tariﬀale per la retribuzione delle prestazioni ambulatoriali eseguite presso
-la Clinica Casa Alabardia, San Nazzaro ad eccezione di quanto previsto nell’accordo TarMed sottoscritto
-tra santésuisse e H+ il 13 maggio 2002 - 27 marzo 2007 (BU 2007, 393).
+comprensorio Malcantone Vedeggio MAGGIO, Agno e santésuisse per la retribuzione delle
+prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 27 marzo 2007 (BU
+2007, 343).
+DE conc. la convenzione sottoscritta tra il Servizio cure a domicilio del luganese SCuDO,
+Lugano e santésuisse per la retribuzione delle prestazioni di assistenza e cura a domicilio
+riconosciute secondo LAMal - 27 marzo 2007 (BU 2007, 356).
+DE conc. la convenzione sottoscritta tra l’Associazione Locarnese e Valmaggese di assistenza
+e cura a domicilio (ALVAD), Locarno e santésuisse per la retribuzione delle prestazioni di
+assistenza e cura a domicilio riconosciute secondo LAMal - 27 marzo 2007 (BU 2007, 368).
 
-DE conc. la modiﬁca dell’accordo tariﬀale per la retribuzione delle prestazioni ambulatoriali eseguite presso
-l a Clinica Hildebrand, Brissago ad eccezione di quanto previsto nell’accordo TarMed sottoscritto tra
-santésuisse e H+ il 13 maggio 2002 - 27 marzo 2007 (BU 2007, 395).
-DE conc. la modiﬁca dell’accordo tariﬀale per la retribuzione delle prestazioni ambulatoriali eseguite presso
-la Clinica Luganese SA, sede di Moncucco, Lugano ad eccezione di quanto previsto nell’accordo TarMed
-sottoscritto tra santésuisse e H+ il 13 maggio 2002 - 27 marzo 2007 (BU 2007, 397).
-DE conc. la modiﬁca dell’accordo tariﬀale per la retribuzione delle prestazioni ambulatoriali eseguite presso
-la Clinica Luganese SA, sede di San Rocco, Lugano ad eccezione di quanto previsto nell’accordo TarMed
-sottoscritto tra santésuisse e H+ il 13 maggio 2002 - 27 marzo 2007 (BU 2007, 400).
-DE conc. la modiﬁca dell’accordo tariﬀale per la retribuzione delle prestazioni ambulatoriali eseguite presso
-l a Clinica Sant’Anna, Sorengo ad eccezione di quanto previsto nell’accordo TarMed sottoscritto tra
-santésuisse e H+ il 13 maggio 2002 - 27 marzo 2007 (BU 2007, 402).
-DE conc. l’aggiunta all’Allegato 2 della convenzione per la retribuzione delle prestazioni ambulatoriali
-eseguite presso gli istituti dell’Ente ospedaliero cantonale (EOC) ad eccezione di quanto previsto
-nell’accordo cantonale TarMed, sottoscritta tra l’EOC e santésuisse Ticino, Bellinzona - 27 marzo 2007 (BU
-2007, 406).
-DE conc. la modiﬁca dell’accordo tariﬀale per la retribuzione delle prestazioni ambulatoriali eseguite presso
-l’Ars Medica Clinic ad eccezione di quanto previsto nell’accordo TarMed sottoscritto tra santésuisse e H+ il
-13 maggio 2002 - 24 aprile 2007 (BU 2007, 425).
-DE conc. la modiﬁca dell’accordo tariﬀale per la retribuzione delle prestazioni ambulatoriali eseguite presso
-la Clinica Fondazione Varini, Orselina ad eccezione di quanto previsto nell’accordo TarMed sottoscritto tra
-santésuisse e H+ il 13 maggio 2002 - 24 aprile 2007 (BU 2007, 427).
-DE conc. la modiﬁca dell’accordo tariﬀale per la retribuzione delle prestazioni ambulatoriali eseguite presso
-l’Ospedale Malcantonese, Castelrotto ad eccezione di quanto previsto nell’accordo TarMed sottoscritto tra
-santésuisse e H+ il 13 maggio 2002 - 24 aprile 2007 (BU 2007, 430).
-DE conc. la modiﬁca dell’accordo tariﬀale per la retribuzione delle prestazioni ambulatoriali eseguite presso
-la Clinica Santa Chiara SA, Locarno ad eccezione di quanto previsto nell’accordo TarMed sottoscritto tra
-santésuisse e H+ il 13 maggio 2002 - 24 aprile 2007 (BU 2007, 432).
-DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica Luganese SA, sede di San Rocco,
-Lugano e santésuisse - 24 aprile 2007 (BU 2007, 442).
+DE conc. la convenzione sottoscritta tra il Servizio d’assistenza e cura a domicilio della
+Regione Tre Valli, Biasca e santésuisse per la retribuzione delle prestazioni di assistenza e
+cura a domicilio riconosciute secondo LAMal - 27 marzo 2007 (BU 2007, 380).
+DE conc. la modiﬁca dell’accordo tariﬀale per la retribuzione delle prestazioni ambulatoriali
+eseguite presso la Clinica Casa Alabardia, San Nazzaro ad eccezione di quanto previsto
+nell’accordo TarMed sottoscritto tra santésuisse e H+ il 13 maggio 2002 - 27 marzo 2007 (BU
+2007, 393)
+DE conc. la modiﬁca dell’accordo tariﬀale per la retribuzione delle prestazioni ambulatoriali
+eseguite presso la Clinica Hildebrand, Brissago ad eccezione di quanto previsto nell’accordo
+TarMed sottoscritto tra santésuisse e H+ il 13 maggio 2002 - 27 marzo 2007 (BU 2007, 395).
+DE conc. la modiﬁca dell’accordo tariﬀale per la retribuzione delle prestazioni ambulatoriali
+eseguite presso la Clinica Luganese SA, sede di Moncucco, Lugano ad eccezione di quanto
+previsto nell’accordo TarMed sottoscritto tra santésuisse e H+ il 13 maggio 2002 - 27 marzo
+2007 (BU 2007, 397).
+DE conc. la modiﬁca dell’accordo tariﬀale per la retribuzione delle prestazioni ambulatoriali
+eseguite presso la Clinica Lugane se SA, sede di San Rocco, Lugano ad eccezione di quanto
+previsto nell’accordo TarMed sottoscritto tra santésuisse e H+ il 13 maggio 2002 - 27 marzo
+2007 (BU 2007, 400).
+DE conc. la modiﬁca dell’accordo tariﬀale per la retribuzione delle prestazioni ambulatoriali
+eseguite presso la Clinica Sant’Anna, Sorengo ad eccezione di quanto previsto nell’accordo
+TarMed sottoscritto tra santésuisse e H+ il 13 maggio 2002 - 27 marzo 2007 (BU 2007, 402).
+DE conc. l’aggiunta all’Allegato 2 della convenzione per la retribuzione delle prestazioni
+ambulatoriali eseguite presso gli istituti dell’Ente ospedaliero cantonale (EOC) ad eccezione di
+quanto previsto nell’accordo cantonale TarMed, sottoscritta tra l’EOC e santésuisse Ticino,
+Bellinzona - 27 marzo 2007 (BU 2007, 406).
+DE conc. la modiﬁca dell’accordo tariﬀale per la retribuzione delle prestazioni ambulatoriali
+eseguite presso l’Ars Medica Clinic ad eccezione di quanto previsto nell’accordo TarMed
+sottoscritto tra santésuisse e H+ il 13 maggio 2002 - 24 aprile 2007 (BU 2007, 425).
+DE conc. la modiﬁca dell’accordo tariﬀale per la retribuzione delle prestazioni ambulatoriali
+eseguite presso la Clinica Fondazione Varini, Orselina ad eccezione di quanto previsto
+nell’accordo TarMed sottoscritto tra santésuisse e H+ il 13 maggio 2002 - 24 aprile 2007 (BU
+2007, 427).
+DE conc. la modiﬁca dell’accordo tariﬀale per la retribuzione delle prestazioni ambulatoriali
+eseguite presso l’Ospedale Malcantonese, Castelrotto ad eccezione di quanto previsto
+nell’accordo TarMed sottoscritto tra santésuisse e H+ il 13 maggio 2002 - 24 aprile 2007 (BU
+2007, 430).
+DE conc. la modiﬁca dell’accordo tariﬀale per la retribuzione delle prestazioni ambulatoriali
+eseguite presso la Clinica Santa Chiara SA, Locarno ad eccezione di quanto previsto
+nell’accordo TarMed sottoscritto tra santésuisse e H+ il 13 maggio 2002 - 24 aprile 2007 (BU
+2007, 432).
+DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica Luganese SA, sede di San
+Rocco, Lugano e santésuisse - 24 aprile 2007 (BU 2007, 442).
 DE conc. la convenzione e i relativi allegati sottoscritti
-santésuisse - 24 aprile 2007 (BU 2007, 458).
+Orselina e santésuisse - 24 aprile 2007 (BU 2007, 458).
 
-t r a la Clinica Fondazione Varini, Orselina e
+tra la Clinica Fondazione Varini,
 
-DE conc. la convenzione e i relativi allegati sottoscritti tra l’Ospedale Malcantonese, Castelrotto e
-santésuisse - 24 aprile 2007 (BU 2007, 465).
-DE conc. le convenzioni e i relativi allegati sottoscritti tra gli istituti medicalizzati per persone anziane e
-santésuisse - 10 luglio 2007 (BU 2007, 529).
+DE conc. la convenzione e i relativi allegati sottoscritti tra l’Ospedale Malcantonese,
+Castelrotto e santésuisse - 24 aprile 2007 (BU 2007, 465).
+DE conc. le convenzioni e i relativi allegati sottoscritti tra gli istituti medicalizzati per persone
+anziane e santésuisse - 10 luglio 2007 (BU 2007, 529).
 DE conc. il valore del punto Tar-Med ambulatoriale con gli Istituti di cura privati facenti parte
 dell’Associazione cliniche private ticinesi (ACPT) - 19 dicembre 2007 (BU 2008, 42).
-DE conc. la convenzione sottoscritta tra Ticinomed di Fumagalli, Savosa e santésuisse per la retribuzione
-delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 19 dicembre 2007 (BU
-2008, 44).
-DE conc. la convenzione sottoscritta tra la Casa per anziani Casa Sant’Agnese, Muralto e santésuisse per il
-pagamento delle spese di trasporto - 19 dicembre 2007 (BU 2008, 57).
-DE conc. la tariﬀa applicabile per degenze di riabilitazione cardiologica stazionaria presso l’Ospedale
-regionale di Bellinzona e Valli, sede a Bellinzona, a complemento dell’Allegato 2 alla Convenzione stipulata
-tra l’Ente ospedaliero cantonale (EOC) e santésuisse, per il sistema di fatturazione secondo APDRG e per
-le tariffe di riabilitazione - 19 dicembre 2007 (BU 2008, 66).
 
-DE conc. la convenzione stipulata con l a Clinica Hildebrand, Centro di riabilitazione Brissago, Brissago,
-riguardante il progetto pilota elaborato dall’Uﬃcio nazionale di coordinamento e d’informazione per la
-garanzia della qualità (CIQ o KIQ) valevole dal 1° gennaio 2007 al 31 maggio 2009 - 19 dicembre 2007 (BU
-2008, 68).
-DE conc. la convenzione sottoscritta tra il Servizio Il Sole Sagl, Locarno e santésuisse per la retribuzione
-delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 19 dicembre 2007 (BU
-2008, 75).
-DE conc. la convenzione sottoscritta tra il laboratorio ortopedico Mahjoubi, Massagno e santésuisse - 19
-dicembre 2007 (BU 2008, 88).
-DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica Santa Chiara SA, Locarno e
-santésuisse - 21 maggio 2008 (BU 2008, 363).
-DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica Luganese SA, sede di Moncucco,
-Lugano e santésuisse - 21 maggio 2008 (BU 2008, 372).
-DE conc. la convenzione sottoscritta tra la Casa per anziani Fondazione Opera Charitas, Sonvico e
-santésuisse, per il reparto denominato «ad alto contenuto sanitario» - 21 maggio 2008 (BU 2008, 382).
-DE conc. la convenzione sottoscritta tra la Casa per anziani malcantonese, Fondazione G. e G. Rossi,
-Castelrotto e santésuisse, per il reparto denominato «ad alto contenuto sanitario» - 21 maggio 2008 (BU
-2008, 388).
-DE conc. la convenzione sottoscritta tra la Casa per persone anziane Santa Lucia, Arzo e santésuisse, per
-il reparto denominato «ad alto contenuto sanitario» - 21 maggio 2008 (BU 2008, 394).
-DE conc. la convenzione sottoscritta tra il Centro sociosanitario Casa Anziani, Cevio e santésuisse, per il
-reparto denominato «ad alto contenuto sanitario» - 21 maggio 2008 (BU 2008, 400).
-DE conc. la convenzione e i relativi allegati sottoscritti tra il Laboratorio ProCrea Lab SA, Lugano e
-santésuisse - 21 maggio 2008 (BU 2008, 406).
-DE conc. la convenzione e i relativi allegati sottoscritti tra il Laboratorio I.P.A.S. SA, Ligornetto e
-santésuisse - 21 maggio 2008 (BU 2008, 410).
-DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica Hildebrand, Centro di riabilitazione
-Brissago, Brissago e santésuisse - 21 maggio 2008 (BU 2008, 415).
-DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica Sant’Anna, Sorengo e santésuisse - 21
-maggio 2008 (BU 2008, 423).
-DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica oculistica Lugano SA, Lugano e
-santésuisse - 21 maggio 2008 (BU 2008, 433).
-DE conc. la convenzione sottoscritta tra il servizio Blumagnolia SA, Maroggia e santésuisse per la
-retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 21 maggio 2008
-(BU 2008, 437).
-DE conc. l’accordo sul valore del punto TarMed tra l’Ordine dei medici del Cantone Ticino e santésuisse 21 maggio 2008 (BU 2008, 450).
-DE conc. la modiﬁca dell’accordo tariﬀale per la retribuzione delle prestazioni ambulatoriali eseguite presso
-l a Fondazione Cardiocentro Ticino, Lugano ad eccezione di quanto previsto nell’accordo TarMed
-sottoscritto tra santésuisse e H+ il 13 maggio 2002 - 21 maggio 2008 (BU 2008, 452).
-DE conc. la convenzione e i relativi allegati stipulati tra l’ente ospedaliero cantonale (EOC) e santésuisse,
-per il sistema di fatturazione secondo APDRG e per le tariﬀe di riabilitazione - 21 maggio 2008 (BU 2008,
-455).
+DE conc. la convenzione sottoscritta tra Ticinomed di Fumagalli, Savosa e santésuisse per la
+retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 19
+dicembre 2007 (BU 2008, 44).
+DE conc. la convenzione sottoscritta tra la Casa per anziani Casa Sant’Agnese, Muralto e
+santésuisse per il pagamento delle spese di trasporto - 19 dicembre 2007 (BU 2008, 57).
+DE conc. la tariﬀa applicabile per degenze di riabilitazione cardiologica stazionaria presso
+l’Ospedale regionale di Bellinzona e Valli, sede a Bellinzona, a complemento dell’Allegato 2
+alla Convenzione stipulata tra l’Ente ospedaliero cantonale (EOC) e santésuisse, per il sistema
+di fatturazione secondo APDRG e per le tariﬀe di riabilitazione - 19 dicembre 2007 (BU 2008,
+66).
+DE conc. la convenzione stipulata con la Clinica Hildebrand, Centro di riabilitazione Brissago,
+Brissago, riguardante il progetto pilota elaborato dall’Uﬃcio nazionale di coordinamento e
+d’informazione per la garanzia della qualità (CIQ o KIQ) valevole dal 1° gennaio 2007 al 31
+maggio 2009 - 19 dicembre 2007 (BU 2008, 68).
+DE conc. la convenzione sottoscritta tra il Servizio Il Sole Sagl, Locarno e santésuisse per la
+retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 19
+dicembre 2007 (BU 2008, 75).
+DE conc. la convenzione sottoscritta tra il laboratorio ortopedico Mahjoubi, Massagno e
+santésuisse - 19 dicembre 2007 (BU 2008, 88).
+DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica Santa Chiara SA, Locarno
+e santésuisse - 21 maggio 2008 (BU 2008, 363).
+DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica Luganese SA, sede di
+Moncucco, Lugano e santésuisse - 21 maggio 2008 (BU 2008, 372).
+DE conc. la convenzione sottoscritta tra la Casa per anziani Fondazione Opera Charitas,
+Sonvico e santésuisse, per il reparto denominato «ad alto contenuto sanitario» - 21 maggio
+2008 (BU 2008, 382).
+DE conc. la convenzione sottoscritta tra la Casa per anziani malcantonese, Fondazione G. e G.
+Rossi, Castelrotto e santésuisse, per il reparto denominato «ad alto contenuto sanitario» - 21
+maggio 2008 (BU 2008, 388).
+DE conc. la convenzione sottoscritta tra la Casa per persone anziane Santa Lucia, Arzo e
+santésuisse, per il reparto denominato «ad alto contenuto sanitario» - 21 maggio 2008 (BU
+2008, 394).
+DE conc. la convenzione sottoscritta tra il Centro sociosanitario Casa Anziani, Cevio e
+santésuisse, per il reparto denominato «ad alto contenuto sanitario» - 21 maggio 2008 (BU
+2008, 400).
+DE conc. la convenzione e i relativi allegati sottoscritti tra il Laboratorio ProCrea Lab SA,
+Lugano e santésuisse - 21 maggio 2008 (BU 2008, 406).
+DE conc. la convenzione e i relativi allegati sottoscritti tra il Laboratorio I.P.A.S. SA, Ligornetto
+e santésuisse - 21 maggio 2008 (BU 2008, 410).
+DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica Hildebrand, Centro di
+riabilitazione Brissago, Brissago e santésuisse - 21 maggio 2008 (BU 2008, 415).
+DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica Sant’Anna, Sorengo e
+santésuisse - 21 maggio 2008 (BU 2008, 423).
+DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica oculistica Lugano SA,
+Lugano e santésuisse - 21 maggio 2008 (BU 2008, 433).
+DE conc. la convenzione sottoscritta tra il servizio Blumagnolia SA, Maroggia e santésuisse per
+la retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal -
+
+21 maggio 2008 (BU 2008, 437).
+DE conc. l’accordo sul valore del punto TarMed tra l’Ordine dei medici del Cantone Ticino e
+santésuisse - 21 maggio 2008 (BU 2008, 450).
+DE conc. la modiﬁca dell’accordo tariﬀale per la retribuzione delle prestazioni ambulatoriali
+eseguite presso la Fondazione Cardiocentro Ticino, Lugano ad eccezione di quanto previsto
+nell’accordo TarMed sottoscritto tra santésuisse e H+ il 13 maggio 2002 - 21 maggio 2008 (BU
+2008, 452).
+DE conc. la convenzione e i relativi allegati stipulati tra l’ente ospedaliero cantonale (EOC) e
+santésuisse, per il sistema di fatturazione secondo APDRG e per le tariﬀe di riabilitazione - 21
+maggio 2008 (BU 2008, 455).
 DE conc. la tariﬀa applicabile per trattamenti ambulatoriali di riabilitazione cardiocircolatoria presso
-l’Ospedale regionale di Bellinzona e Valli, sede di Bellinzona - 21 maggio 2008 (BU 2008, 464).
-
-DE conc. la modiﬁca dell’accordo tariﬀale stipulato tra la Fondazione Cardiocentro Ticino, Lugano e
-santésuisse - 17 settembre 2008 (BU 2008, 587).
-DE conc. le convenzioni sottoscritte tra gli Istituti per anziani medicalizzati e santésuisse per il pagamento
-delle spese di trasporto - 17 settembre 2008 (BU 2008, 590).
-DE conc. la convenzione e i relativi allegati per degenze presso la Clinica psichiatrica cantonale
-dell’Organizzazione sociopsichiatrica cantonale, Mendrisio - 29 aprile 2009 (BU 2009, 230).
+l’Ospedale regionale di Bellinzona e Valli, sede di Bellinzona - 21 maggio 2008 (BU 2008,
+464).
+DE conc. la modiﬁca dell’accordo tariﬀale stipulato tra la Fondazione Cardiocentro Ticino,
+Lugano e santésuisse - 17 settembre 2008 (BU 2008, 587).
+DE conc. le convenzioni sottoscritte tra gli Istituti per anziani medicalizzati e santésuisse per il
+pagamento delle spese di trasporto - 17 settembre 2008 (BU 2008, 590).
+DE conc. la convenzione e i relativi allegati per degenze presso la Clinica psichiatrica
+cantonale dell’Organizzazione sociopsichiatrica cantonale, Mendrisio - 29 aprile 2009 (BU
+2009, 230).
 DE conc. le tariﬀe per degenze presso la Clinica psichiatrica cantonale dell’Organizzazione
-sociopsichiatrica cantonale, Mendrisio, riguardanti pazienti domiciliati in altri Cantoni - 16 giugno 2009 (BU
-2009, 327).
-DE conc. la convenzione e i relativi allegati sottoscritti tra la Ars Medica Clinic, Gravesano e santésuisse 26 agosto 2009 (BU 2009, 383).
-DE conc. la convenzinoe e i relativi allegati sottoscritti tra la Clinica Santa Croce, Orselina e santésuisse 26 agosto 2009 (BU 2009, 397).
-DE conc. la convenzione e i relativi allegati sottoscritti tra la Fondazione Cardiocentro Ticino, Lugano e
-santésuisse - 26 agosto 2009 (BU 2009, 407).
-DE conc. la convenzione e i relativi allegati sottoscritti tra il Servizio Agorà Assistenza Anziani Sagl,
-Torricella-Taverne e santésuisse per la retribuzione delle prestazioni di assistenza e cura a domicilio
-riconosciute secondo LAMal - 26 agosto 2009 (BU 2009, 412).
-DE conc. la modiﬁca della convenzione sottoscrittra tra il servizio Internursing SA, Lugano e santésuisse
-per la retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute secondo LAMal - 26 agosto
-2009 (BU 2009, 425).
-DE conc. la modiﬁca dell’Allegato 2 alla convenzione sottoscrittra tra l’Ente Ospedaliero Cantonale (EOC) e
-santésuisse, per il sistema di fatturazione secondo APDRG - 26 agosto 2009 (BU 2009, 427).
-DE conc. l’elenco dei professionisti responsabili del servizio di riabilitazione dell’Ospedale regionale di
-Bellinzona e Valli, Bellinzona - 26 agosto 2009 (BU 2009, 428).
-DE conc. la modiﬁca della convenzione sottoscritta tra le Case per anziani rappresentate dall’Associazione
-delle Fondazioni in ambito socio-sanitario (AFAS) e santésuisse - 26 agosto 2009 (BU 2009, 430).
-DE conc. la modiﬁca della convenzione sottoscritta tra le Case per anziani rappresentate dall’Associazione
-dei Comuni in ambito socio-sanitario (ACAS) e santésuisse - 26 agosto 2009 (BU 2009, 432).
-DE conc. la modiﬁca della convenzione sottoscrittra tra le Case per anziani rappresentate dall’Associazione
-ticinese per case per anziani (ATCA) e santésuisse - 26 agosto 2009 (BU 2009, 434).
+sociopsichiatrica cantonale, Mendrisio, riguardanti pazienti domiciliati in altri Cantoni - 16
+giugno 2009 (BU 2009, 327).
+DE conc. la convenzione e i relativi allegati sottoscritti tra la Ars Medica Clinic, Gravesano e
+santésuisse - 26 agosto 2009 (BU 2009, 383).
+DE conc. la convenzinoe e i relativi allegati sottoscritti tra la Clinica Santa Croce, Orselina e
+santésuisse - 26 agosto 2009 (BU 2009, 397).
+DE conc. la convenzione e i relativi allegati sottoscritti tra la Fondazione Cardiocentro Ticino,
+Lugano e santésuisse - 26 agosto 2009 (BU 2009, 407).
+DE conc. la convenzione e i relativi allegati sottoscritti tra il Servizio Agorà Assistenza Anziani
+Sagl, Torricella-Taverne e santésuisse per la retribuzione delle prestazioni di assistenza e cura
+a domicilio riconosciute secondo LAMal - 26 agosto 2009 (BU 2009, 412).
+DE conc. la modiﬁca della convenzione sottoscrittra tra il servizio Internursing SA, Lugano e
+santésuisse per la retribuzione delle prestazioni di assistenza e cura a domicilio riconosciute
+secondo LAMal - 26 agosto 2009 (BU 2009, 425).
+DE conc. la modiﬁca dell’Allegato 2 alla convenzione sottoscrittra tra l’Ente Ospedaliero
+Cantonale (EOC) e santésuisse, per il sistema di fatturazione secondo APDRG - 26 agosto 2009
+(BU 2009, 427).
+DE conc. l’elenco dei professionisti responsabili del servizio di riabilitazione dell’Ospedale
+regionale di Bellinzona e Valli, Bellinzona - 26 agosto 2009 (BU 2009, 428).
+DE conc. la modiﬁca della convenzione sottoscritta tra le Case per anziani rappresentate
+dall’Associazione delle Fondazioni in ambito socio-sanitario (AFAS) e santésuisse - 26 agosto
+2009 (BU 2009, 430).
+DE conc. la modiﬁca della convenzione sottoscritta tra le Case per anziani rappresentate
+dall’Associazione dei Comuni in ambito socio-sanitario (ACAS) e santésuisse - 26 agosto 2009 (BU
+2009 , 432).
+DE conc. la modiﬁca della convenzione sottoscrittra tra le Case per anziani rappresentate
+
+dall’Asso ciazione ticinese per case per anziani (ATCA) e santésuisse - 26 agosto 2009 (BU
+2009, 434).
 DE conc. la modiﬁca della convenzione sottoscrittra tra il Centro sociosanitario Casa anziani di
 Vallemaggia, Cevio e santésuisse - 26 agosto 2009 (BU 2009, 436).
-DE conc. la convenzione e i relativi allegati sottoscritti tra la Casa per appartamenti protetti, Capriasca e
-santésuisse, per quanto attiene alla retribuzione delle prestazioni eseguite - su prescrizione medica - da
-personale infermierisitco diplomato - 26 agosto 2009 (BU 2009, 438).
-DE conc. l’accordo tariﬀale sottoscritto tra le Case per anziani contraenti e santésuisse - 26 agosto 2009
-(BU 2009, 441).
-DE conc. la modiﬁca dell’Allegato 2 alla convenzione sottoscritta tra l’Ente Ospedaliero Cantonale (EOC) e
-santésuisse, per la retribuzione delle prestazioni ambulatoriali eseguite presso gli Istituti dell’EOC ad
-eccezione di quanto previsto nell’accordo cantonale TarMed - 1° settembre 2009 (BU 2009, 443).
-
-NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto all’Uﬃcio
-della legislazione e delle pari opportunità a Bellinzona - tel. 091 814 30 10.
+DE conc. la convenzione e i relativi allegati sottoscritti tra la Casa per appartamenti protetti,
+Capriasca e santésuisse, per quanto attiene alla retribuzione delle prestazioni eseguite - su
+prescrizione medica - da personale infermierisitco diplomato - 26 agosto 2009 (BU 2009, 438).
+DE conc. l’accordo tariﬀale sottoscritto tra le Case per anziani contraenti e santésuisse - 26
+agosto 2009 (BU 2009, 441).
+DE conc. la modiﬁca dell’Allegato 2 alla convenzione sottoscritta tra l’Ente Ospedaliero
+Cantonale (EOC) e santésuisse, per la retribuzione delle prestazioni ambulatoriali eseguite
+presso gli Istituti dell’EOC ad eccezione di quanto previsto nell’accordo cantonale TarMed - 1°
+settembre 2009 (BU 2009, 443).
+DE conc. la modiﬁca dell’Allegato 4 alla convenzione con l’Ente ospedaliero cantonale, per
+quanto attiene alle prestazioni di riabilitazione cardiocircolatoria ambulatoriale erogate presso
+l’Ospedale regionale di Bellinzona e Valli, sede di Bellinzona - 20 ottobre 2009 (BU 2009, 501).
+DE conc. la modiﬁca degli Allegati 2 e 4 alla convenzione con l’Ente ospedaliero cantonale, per
+quanto attiene alle prestazioni di riabilitazione cardiocircolatoria ambulatoriale erogate presso
+l’Ospedale regionale della Beata Vergine, sede di Mendrisio - 20 ottobre 2009 (BU 2009, 503).
+DE conc. la modiﬁca dell’Allegato 2 alla convenzione per la retribuzione delle prestazioni
+ambulatoriali eseguite presso la Clinica Luganese SA, sede di Moncucco, Lugano ad eccezione
+di quanto previsto nell’accordo TarMed - 20 ottobre 2009 (BU 2009, 506).
+DE conc. la modiﬁca dell’Allegato 4 alla convenzione con la Fondazione Cardiocentro Ticino
+(CCT), Lugano, per quanto attiene alle prestazioni di riabilitazione cardiocircolatoria
+ambulatoriale - 10 novembre 2009 (BU 2009, 546).
+DE conc. la convenzione e i relativi allegati sottoscritti tra il Servizio Wilmore Sagl,
+AcomeASSISTENZA, Lugano e santésuisse per la retribuzione delle prestazioni di assistenza e
+cura a domicilio riconosciute secondo LAMal - 25 novembre 2009 (BU 2009, 569).
+DE conc. la modiﬁca dell’Allegato 2 alla convenzione per la retribuzione delle prestazioni
+ambulatoriali eseguite presso l’Ars Medica Clinic, Gravesano ad eccezione di quanto previsto
+nell’accordo TarMed - 22 dicembre 2009 (BU 2010, 33).
+DE conc. la modiﬁca dell’Allegato 2 alla convenzione per la retribuzione delle prestazioni
+ambulatoriali eseguite presso la Clinica Hildebrand, Centro di riabilitazione, Brissago ad
+eccezione di quanto previsto nell’accordo TarMed - 22 dicembre 2009 (BU 2010, 34).
+DE conc. la modiﬁca dell’Allegato 2 alla convenzione per la retribuzione delle prestazioni
+ambulatoriali eseguite presso l’Ospedale Malcantonese, Castelrotto ad eccezione di quanto
+previsto nell’accordo TarMed - 22 dicembre 2009 (BU 2010, 36).
+DE conc. la modiﬁca dell’Allegato 2 alla convenzione per la retribuzione delle prestazioni
+ambulatoriali eseguite presso la Clinica Sant’Anna, Sorengo ad eccezione di quanto previsto
+nell’accordo TarMed - 22 dicembre 2009 (BU 2010, 37).
+DE conc. la modiﬁca dell’Allegato 4 alla convenzione con l’Istituto E.A.H.A. di riabilitazione
+cardiocircolatoria ambulatoriale Locarno e Valli (IRCAm), Muralto, per quanto attiene alle
+prestazioni di riabilitazione cardiocircolatoria ambulatoriale - 22 dicembre 2009 (BU 2010, 39).
+NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto
+all’Ufficio della legislazione e delle pari opportunità a Bellinzona - tel. 091 814 30 10.
