@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.03"
 title: "Arrêté relatif au subventionnement de la formation des adultes dans le canton de Neuchâtel"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/63067/fr"
+version: "2009-12-22"
+source: "https://www.lexfind.ch/tolv/63068/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11996"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ juillet
 Arrêté
 relatif au subventionnement de la formation des adultes
 dans le canton de Neuchâtel
+
+Etat au
+22 décembre 2009
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la formation professionnelle, du 22 février 20051);
@@ -75,7 +78,9 @@ la région.
 
 La liste des cours reconnus est validée une fois par an par le SFPL.
 
-FO 2008 No 33
+o
+
+FO 2008 N 33
 1)
 RSN 414.10
 2)
@@ -100,6 +105,7 @@ autofinancée.
 Les établissements de la formation professionnelle sont chargés d'encaisser
 les finances d'inscription des participants et les contributions éventuelles des
 autres cantons ou des autres partenaires.
+
 2. Subventions
 fédérales
 
@@ -118,12 +124,35 @@ contribution publique n'est versée.
 
 Pour les établissements de la formation professionnelle, elle fait partie du
 budget annuel qui leur est accordé.
+
 3
 
 Pour les institutions privées cantonales et extra-cantonales reconnues, elle
 est liée au contrat de prestations et s'élève, en principe, au maximum à 50%
 du total des traitements de formateurs engagés.
-4. Cours de
+
+4. Subventions
+particulières
+
+Art. 7a3) 1Le Département de l'éducation, de la culture et des sports peut
+reconnaître une association ou une institution privée comme d'utilité publique
+aux conditions suivantes:
+– elle est implantée dans le canton;
+– elle collabore depuis plusieurs années aux activités du canton;
+– les prestations qu'elle propose concernent un public défavorisé et
+s'intègrent dans la volonté d'offrir une possibilité de formation en permettant
+d'acquérir certains prérequis nécessaires.
+2
+
+Compte tenu de ces éléments, le département peut octroyer une subvention
+forfaitaire.
+
+3
+
+Cette subvention peut se cumuler avec une subvention liée à un contrat de
+prestations.
+
+5. Cours de
 préparation aux
 brevets et
 diplômes
@@ -137,15 +166,25 @@ canton.
 Les dépenses déterminantes reconnues par le canton sont les traitements
 bruts AVS ainsi que les charges sociales employeurs usuelles, y compris les
 cotisations au 2e pilier de la prévoyance.
+
 3
 
 Le matériel d'enseignement, les locations et les dépenses de l'administration
 ne font pas partie des dépenses déterminantes.
+
+3)
+
+2
+
+Introduit par A du 22 décembre 2009 (FO 2009 N° 51)
+
+414.110.03
 4
 
 Le canton verse une subvention de 45% sur la base de ces dépenses
 déterminantes, au prorata des ressortissants neuchâtelois.
-5. Application de
+
+6. Application de
 l'AESS
 
 Art. 9 Dès lors que les offres sont tarifées dans l'Accord intercantonal sur les
@@ -165,9 +204,10 @@ anciennes conditions.
 
 Le service de la formation professionnelle et des lycées est chargé de
 l'application du présent arrêté.
+
 4
 
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-2
+3
