@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "620.311.1"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/83062/de"
+version: "2009-12-23"
+source: "https://www.lexfind.ch/tolv/83066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16819"
 format: "pdf"
 ---
@@ -31,7 +31,6 @@ Art. 2
 
 Geltungsbereich
 
-1
 Die Vereinbarung gilt für den Bereich der beruflichen Grundbildung gemäss
 Artikel 12 bis 25 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002 (Berufsbildungsgesetz, BBG).2
 2
@@ -41,6 +40,7 @@ Bundesgesetz über die Berufsbildung unterstellten Ausbildungsgänge.
 3
 Zwei oder mehrere Kantone können von dieser Vereinbarung abweichende
 Regelungen treffen.
+1
 
 Art. 3
 
@@ -66,7 +66,7 @@ zahlungspflichtig. Dieser entscheidet im Einvernehmen mit dem Schulortskan-
 
 1
 
-SRSZ 1.2.2008
+SRSZ 1.1.2015
 
 1
 
@@ -169,10 +169,11 @@ Beiträge,
 c) die Information der Vereinbarungskantone,
 d) Koordinationsaufgaben und
 e) die Regelung von Verfahrensfragen.
+
 1
 2
 
-SRSZ 1.2.2008
+SRSZ 1.1.2015
 
 3
 
@@ -241,94 +242,8 @@ Fürstentum Liechtenstein
 Dieser Vereinbarung kann das Fürstentum Liechtenstein auf der Grundlage
 seiner eigenen Gesetzgebung beitreten. Ihm stehen alle Rechte und Pflichten
 eines Vereinbarungskantons zu.
-Anhang
 
-1. Angebote und Tarife
-Angebotsbereich
-
-Umfang
-
-Brückenangebote
-
-Schulischer
-Anteil 1–2,5
-Tage pro Woche
-Schulischer
-Anteil 3–5 Tage
-pro Woche
-Einzeljahreslektion 6
-Teilzeit 7
-
-Berufsfachschule
-
-Vollzeit
-Berufsmaturität
-nach der Lehre
-
-überbetriebliche
-Kurse (üK)
-Interkantonale
-Fachkurse (IFK)
-Qualifikationsverfahren
-Nachholbildung
-Individuelle
-Begleitung zweijährige Grundbildung
-
-Hinweise
-
-Tarif 5 pro
-Schuljahr
-(Vorschlag)
-
-6’000
-
-12’000
-1–7 Jahreslektionen
-Duale Lehre (1–2
-Tage), mit oder
-ohne lehrbegleitende Berufsmaturität3
-Lehrwerkstätten,
-HMS, Basislehrjahr (inkl. üK)
-
-400 pro
-Jahreslektion
-6’000
-
-12’000
-
-Vollzeit 1 Jahr 8
-
-12’000
-
-berufsbegleitend,
-2 Jahre 9
-Lektionenpauschale
-
-6’000
-Klärung durch
-SBBK (Art. 6)
-Klärung durch
-SBBK (Art. 6)
-Klärung
-durch
-SBBK (Art. 6)
-Klärung
-durch
-SBBK (Art. 6)
-Klärung
-durch
-SBBK (Art. 6)
-
-In diesen Beiträgen ist ein pauschaler Infrastrukturaufwand in der Höhe von
-10% der Nettobetriebskosten enthalten (gemäss Artikel 5 Absatz 2 Bst. b).
-SRSZ 1.2.2008
-
-5
-
-620.311.1
-
-2. Stichdatum
-Stichdatum für die Ermittlung der Schülerzahl ist der 15. November.
+Anhang 5
 1
 
 GS 21-172.
@@ -339,18 +254,11 @@ SR 279.
 Durch die Schweizerische Konferenz der kantonalen Erziehungsdirektoren am 22. August 2007
 auf Beginn des Schuljahres 2007/2008 in Kraft gesetzt.
 5
-Die Basis für die Beiträge bilden die Ergebnisse der Erhebung des BBT für das Jahr 2004.
-Allerdings sind die vorliegenden Daten noch ungenügend differenziert und auf der Seite des Bundesamts für Statistik fehlen ebenfalls verlässliche Angaben betreffend Vollzeit- und TeilzeitAbsolventen.
-6
-Beim Besuch von weniger als 8 Lektionen pro Woche kommt der Einzellektionentarif zur Anwendung.
-7
-In Fällen, in denen der berufliche und der allgemeinbildende Unterricht an zwei verschiedenen
-ausserkantonalen Orten stattfinden, ist maximal der ordentliche Tarif fällig. Die Aufteilung wird
-zwischen den beteiligten Kantonen geregelt.
-8
-Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer 12'000.--).
-9
-Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer 12'000.--).
+Der Anhang wurde gemäss Mitteilung des Generalsekretariats der Schweizerischen Konferenz
+der kantonalen Erziehungsdirektoren vom 23. Dezember 2009 gestrichen und wird neu separat
+publiziert.
 2
 
-6
+SRSZ 1.1.2015
+
+5
