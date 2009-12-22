@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "620.311.1"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/83062/de"
+version: "2009-12-23"
+source: "https://www.lexfind.ch/tolv/83066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16819"
 format: "pdf-layout"
 ---
@@ -152,37 +152,10 @@ Kündigt ein Kanton die Vereinbarung, bleiben seine Verpflichtungen aus dieser V
 
 Dieser Vereinbarung kann das Fürstentum Liechtenstein auf der Grundlage seiner eigenen Gesetzgebung beitreten. Ihm stehen alle Rechte und Pflichten eines Vereinbarungskantons zu.
 
-# Anhang
-
-- 1. Angebote und Tarife
-
-| Angebotsbereich | Umfang | Hinweise | Tarif[^5] pro Schuljahr (Vorschlag) 6’000 12’000 12’000 6’000 |
-|---|---|---|---|
-| Brückenangebote | Schulischer Anteil 1–2,5 Tage pro Woche |  |  |
-|  | Anteil 3–5 Tage pro Woche | Schulischer |  |
-| Berufsfachschule | Einzeljahreslektion[^6] | 1–7 Jahreslektionen | 400 pro Jahreslektion |
-|  | [^7] | Teilzeit Duale Lehre (1–2 Tage), mit oder ohne lehrbegleitende Berufsmaturität3 | 6’000 |
-|  |  | Vollzeit Lehrwerkstätten, HMS, Basislehrjahr (inkl. üK) | 12’000 |
-| Berufsmaturität nach der Lehre | Vollzeit 1 Jahr[^8] |  |  |
-|  | 2 Jahre[^9] | berufsbegleitend, |  |
-| überbetriebliche Kurse (üK) | Lektionenpauschale | Klärung durch SBBK (Art. 6) |  |
-| Interkantonale Fachkurse (IFK) |  | durch SBBK (Art. 6) | Klärung |
-| Qualifikationsverfahren |  | durch SBBK (Art. 6) | Klärung |
-| Nachholbildung |  | Klärung SBBK (Art. 6) | durch |
-| Individuelle Begleitung zweijährige Grundbildung |  | durch SBBK (Art. 6) | Klärung |
-
-In diesen Beiträgen ist ein pauschaler Infrastrukturaufwand in der Höhe von 10% der Nettobetriebskosten enthalten (gemäss Artikel 5 Absatz 2 Bst. b).
-
-- 2. Stichdatum
-
-Stichdatum für die Ermittlung der Schülerzahl ist der 15. November.
+# Anhang[^5]
 
 [^1]: GS 21-172.
 [^2]: SR 412.10.
 [^3]: SR 279.
 [^4]: Durch die Schweizerische Konferenz der kantonalen Erziehungsdirektoren am 22. August 2007 auf Beginn des Schuljahres 2007/2008 in Kraft gesetzt.
-[^5]: Die Basis für die Beiträge bilden die Ergebnisse der Erhebung des BBT für das Jahr 2004. Allerdings sind die vorliegenden Daten noch ungenügend differenziert und auf der Seite des Bundesamts für Statistik fehlen ebenfalls verlässliche Angaben betreffend Vollzeit- und Teilzeit-Absolventen.
-[^6]: Beim Besuch von weniger als 8 Lektionen pro Woche kommt der Einzellektionentarif zur Anwendung.
-[^7]: In Fällen, in denen der berufliche und der allgemeinbildende Unterricht an zwei verschiedenen ausserkantonalen Orten stattfinden, ist maximal der ordentliche Tarif fällig. Die Aufteilung wird zwischen den beteiligten Kantonen geregelt.
-[^8]: Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer 12'000.--).
-[^9]: Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer 12'000.--).
+[^5]: Der Anhang wurde gemäss Mitteilung des Generalsekretariats der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 23. Dezember 2009 gestrichen und wird neu separat publiziert.
