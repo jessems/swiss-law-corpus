@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 29.01"
 title: "Règlement sur les structures d'accueil de la petite enfance et sur l'accueil familial à la journée"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/178564/fr"
+version: "2009-12-24"
+source: "https://www.lexfind.ch/tolv/178565/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31718"
 format: "pdf"
 ---
@@ -232,6 +232,9 @@ répondre à l’ensemble des exigences qui y sont énoncées.
 Modification du 18 décembre 2008
 
 3 Le délai fixé à l'alinéa 1 est prolongé jusqu'au 31 décembre 2009. (3)
+Modification du 16 décembre 2009
+
+4 Le délai fixé à l'alinéa 1 est prolongé jusqu'au 31 décembre 2010. (4)
 Art. 31 Entrée en vigueur
 Le présent règlement entre en vigueur dès le lendemain de sa parution dans la Feuille d'avis officielle.
 
@@ -259,8 +262,13 @@ Entrée en vigueur
 11.11.2008
 01.01.2009
 
+16.12.2009
+
+24.12.2009
+
 Modifications :
 1. n.t.: rectification selon 7C/1, B 2 05 (25/1a 2°)
 2. n.t. : rectification selon 7C/1, B 2 05 (25/1c 1°)
 3. n. : 30/3;
 a. : 1/b (d. : 1/c >> 1/b), chap. V, 18, 19, 20, 21, 22, 27/1d
+4. n. : 30/4
