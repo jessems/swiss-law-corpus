@@ -1,17 +1,17 @@
 ---
 jurisdiction: "GE"
 number: "I 1 05.01"
-title: "Règlement d'exécution de la loi sur les heures de fermeture des magasins"
+title: "Règlement d'exécution de la loi sur les heures d'ouverture des magasins"
 lang: "fr"
-version: "2007-12-01"
-source: "https://www.lexfind.ch/tolv/169932/fr"
+version: "2009-12-24"
+source: "https://www.lexfind.ch/tolv/169933/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30893"
 format: "pdf"
 ---
 
-Règlement d'exécution de la loi sur les heures de
-fermeture des magasins
-(RHFM)
+Règlement d'exécution de la loi sur les heures
+d'ouverture des magasins(14)
+(RHOM)
 
 I 1 05.01
 
@@ -23,15 +23,13 @@ Le CONSEIL D'ETAT de la République et canton de Genève
 arrête :
 
 Chapitre I Exceptions générales
-Art. 1 (4) Tabacs-journaux
-1 Sont considérés comme magasins de tabacs et journaux ceux qui remplissent les conditions de l'article 4, lettre b, de la loi sur les heures de fermeture des magasins, du 15
-novembre 1968 (ci-après : loi) et qui, réalisant la majeure partie de leur chiffre d'affaires avec la vente de tabacs, journaux et articles pour fumeurs, s'en tiennent pour le reste à la vente
-d'articles dont le prix ne dépasse pas 100 F la pièce.(5)
-2 L'exploitant du magasin est tenu de fournir au service du commerce (ci‑après : le service) tous les renseignements dont ce dernier a besoin pour effectuer ses contrôles. La
-production de la comptabilité du magasin peut être exigée, ainsi que la ventilation du chiffre d'affaires par secteurs de vente. A défaut, le régime d'exception peut être supprimé avec
-effet immédiat jusqu'à vérification des comptes.(13)
-3 Le régime d'exception est présumé applicable à tous les magasins de tabacs et journaux. La décision d'assujettissement ou de rétablissement du régime d'exception doit se fonder
-sur les résultats d'une année.
+Art. 1 (14) Fonction dirigeante élevée
+1 Les travailleurs exerçant une fonction dirigeante élevée sont tenus, en application de l'article 30, alinéa 2, de la loi sur les heures d'ouverture des magasins, du 15 novembre 1968 (ciaprès : la loi), de s'annoncer au département compétent, et remplissent à cet effet une déclaration ad hoc sur le formulaire édicté par le service du commerce (ci-après : service). Tout
+changement de situation susceptible de modifier l'une ou l'autre des informations ainsi transmises au service doit lui être immédiatement communiqué.
+2 Le service peut en tout temps exiger la production d'autres documents justifiant la fonction dirigeante élevée.
+3 A la demande du service, et en cas de doute de ce dernier concernant l'exercice réel d'une fonction dirigeante élevée au sens de la loi fédérale sur le travail dans l'industrie, l'artisanat
+et le commerce, du 13 mars 1964, l'office cantonal de l'inspection et des relations du travail donne son avis.
+4 Les magasins doivent indiquer, en permanence, leur demi-journée de fermeture, de manière que cette indication soit clairement visible de l'extérieur.
 Art. 2 (12) Magasins accessoires aux stations-service
 1 La vente d'articles qui ne sont pas en rapport direct avec les activités mentionnées à l'article 6, alinéa 1, de la loi doit satisfaire aux conditions stipulées aux alinéas suivants.
 2 La vente des articles visés par l'alinéa 1 n'est pas autorisée entre 22 h et 6 h.
@@ -98,9 +96,9 @@ b) le 14 février (Saint-Valentin) lorsque ce jour coïncide avec un dimanche;
 c) le premier dimanche de mars (journée des malades);
 d) le Vendredi-Saint;
 e) le dimanche de Pâques;
-
 f) le 1 er mai (fête du muguet) lorsque ce jour coïncide avec un dimanche;
 g) le deuxième dimanche de mai (fête des mères);
+
 h) le dimanche qui précède la Toussaint;
 i) le jour de la Toussaint, lorsque ce jour coïncide avec un dimanche;
 j) le dimanche qui précède Noël;
@@ -160,7 +158,7 @@ Intitulé
 
 I 1 05.01
 
-R d’exécution de la loi sur les heures de fermeture des magasins
+R d’exécution de la loi sur les heures d'ouverture des magasins
 
 Date d'adoption
 
@@ -200,6 +198,10 @@ Entrée en vigueur
 01.12.2002
 01.12.2007
 
+16.12.2009
+
+24.12.2009
+
 Modifications :
 1. n.t. : 8/2
 2. n.t. : dénomination du département (2/2)
@@ -216,3 +218,4 @@ a. : 2
 12. n. : 2, 13; a. : chap. IIA, 5B-5I
 13. n.t. : 1/2, 2/4b, 5/2, 5A/1, 5A/3, 5A/4, 6/1, 6/5, 7/c, 9/2, 9A, 9B/2, 9E/1 phr. 1, 10;
 a. : 2/5
+14. n.t. : intitulé du règlement, 1
