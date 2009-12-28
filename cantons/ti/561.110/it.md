@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "561.110"
 title: "Regolamento sulla polizia"
 lang: "it"
-version: "2009-06-26"
-source: "https://www.lexfind.ch/tolv/120120/it"
+version: "2009-12-29"
+source: "https://www.lexfind.ch/tolv/120127/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21747"
 format: "pdf"
 ---
+
+1.4.2.1.1: R sulla polizia - 6 marzo 1990
 
 1.4.2.1.1
 Regolamento
@@ -29,7 +31,8 @@ dell’intervento sollecita gli ordini dei superiori; il comandante o chi ne fa 
 delle legittime decisioni delle autorità competenti.
 II. Particolarità nell’uso delle armi
 1In tutti i casi di uso delle armi, nel valutare le circostanze, va particolarmente tenuta in
-Art. 2
+Art.
+2
 considerazione la messa in pericolo di terze persone.
 2Lo sparo di avvertimento è giustiﬁcato di regola soltanto quando appare dalle circostanze che
 l’avvertimento a voce non è stato o non può essere compreso.
@@ -65,7 +68,8 @@ dell’utente, segnatamente,
 - prestazioni per inchieste giudiziarie o per contravvenzioni
 - interventi per falsi allarmi
 - interventi per il recupero, il trattamento e la consegna a domicilio di minorenni che vengono trovati
-in stato alterato in luoghi pubblici o che hanno turbato l’ordine o la sicurezza pubblica;1)
+[1]
+in stato alterato in luoghi pubblici o che hanno turbato l’ordine o la sicurezza pubblica;
 c)
 tasse predeterminate, o un onorario corrispondente ai costi, per le prestazioni dipendenti da libero
 
@@ -80,9 +84,8 @@ decreto.
 Art. 5
 di 15 giorni per inoltrare reclamo al comando; in mancanza di reclamo, il conteggio costituisce decisione
 esecutiva per l’incasso.
-2In caso di reclamo, il comando rettiﬁca l’errore, oppure trasmette gli atti per decisione formale al
-Dipartimento; contro la decisione dipartimentale è dato ricorso al Consiglio di Stato secondo le norme della
-procedura amministrativa.
+2 [2]
+...
 3Le tasse e spese per prestazioni della polizia cantonale nell’ambito di procedure dirette da altri servizi dello
 Stato sono di regola conteggiate e riscosse nelle procedure applicate da questi servizi.
 3) prestazione ai Comuni
@@ -105,7 +108,8 @@ b)
 il comando può disporre per ricompense e indennizzi per gli inconvenienti, nei limiti autorizzati dal
 Dipartimento.
 VI.Informazioni al pubblico
-Art. 8
+Art.
+8
 Il comandante autorizza il rilascio di notizie sull’attività del corpo di polizia agli organi di
 informazione, disciplinando segnatamente:
 a) la tutela degli interessi superiori e il rispetto della competenza di ciascuna autorità, in particolare quella
@@ -116,8 +120,9 @@ Capitolo II
 Organizzazione della polizia cantonale
 I. Struttura organizzativa
 1) organi del Corpo
+[3]
 1
-Art. 92)
+Art. 9
 Il corpo di polizia è composto da organi operativi e di supporto; il comando è l’organo direttivo
 generale.
 2
@@ -132,8 +137,9 @@ Organi di supporto sono i servizi dello stato maggiore e dei servizi generali.
 L’organizzazione è determinata in particolare dall’organigramma della polizia cantonale e dalla pianta
 organica dei dipendenti dello Stato.
 2) composizione e coordinamento
+[4]
 1
-Art. 103)
+Art. 10
 Il corpo di polizia è composto da funzionari con o senza statuto di agente, a dipendenza delle
 responsabilità attribuite e delle esigenze imposte dalla funzione.
 2
@@ -144,8 +150,8 @@ Il coordinamento tra gli organi operativi e di supporto va promosso per quanto p
 cumulo di funzioni, segnatamente nel campo della formazione, della pianiﬁcazione e dello sviluppo di
 progetti.
 3) responsabilità e rango
-1
-Art. 114)
+[5] 1
+Art. 11
 Per ogni intervento di polizia vi è sempre un capo responsabile.
 2
 A parità di grado, la responsabilità è determinata dall’anzianità nel grado, subordinatamente dall’età; ciò
@@ -185,12 +191,14 @@ decisioni urgenti straordinarie (compiti di capo intervento e di picchetto).
 2La sostituzione reciproca tra gli uﬃciali è garantita per tutti i compiti. La rotazione nelle funzioni è da
 favorire.
 3) gradi e promozioni
-1Il comandante ha il grado di colonnello. 5)
+1Il comandante ha il grado di colonnello. [6]
 Art. 14
 2Gli uﬃciali direttamente subordinati al comandante possono essere promossi ﬁno al grado di tenente
-colonnello; alcuni fino al grado di maggiore gli altri fino al grado di capitano.6)
+[7]
+colonnello; alcuni fino al grado di maggiore gli altri fino al grado di capitano.
 3Il grado è attribuito dal Consiglio di Stato con la nomina, la promozione o l’avanzamento, in modo da
 corrispondere alle subordinazioni e all’importanza della funzione.
+
 III. Gendarmeria
 1) gradi e funzioni
 1Agli agenti di gendarmeria sono attribuiti i gradi di:
@@ -210,8 +218,8 @@ aiutante
 costituiscono i quadri della gendarmeria: ad essi incombe in primo luogo di vigilare sul disbrigo corretto e
 tempestivo dei compiti.
 4Gli altri sottuﬃciali costituiscono i quadri interni nei posti e servizi: essi conducono i singoli interventi o
-assumono compiti speciali permanenti.
 
+assumono compiti speciali permanenti.
 2) suddivisione
 1La gendarmeria è suddivisa in:
 Art. 16
@@ -273,6 +281,7 @@ attitudini.
 Art. 22
 2Funzioni di servizio interno sono svolte a turno oppure da agenti temporaneamente indonei al servizio
 esterno per motivi di salute.
+
 3La deﬁnitiva attribuzione a funzioni di servizio interno, chiesta dal dipendente o giustiﬁcata da ragioni di
 
 idoneità, comporta di regola la perdita dello statuto di agente di polizia, tranne quando sia dovuta ad
@@ -308,7 +317,8 @@ In assenza dell’uﬃciale e di disposizioni deroganti ai sensi dell’art. 11 
 elevato ha la responsabilità del primo intervento, della sicurezza delle persone e dei luoghi e della
 collaborazione con enti di soccorso pubblici e privati; l’agente di pubblica sicurezza di rango più elevato ha
 la responsabilità degli accertamenti, delle misure di polizia giudiziaria e della collaborazione con i magistrati
-e altri servizi inquirenti.7)
+[8]
+e altri servizi inquirenti.
 Capitolo III.
 Norme per i dipendenti
 I. Diritti e doveri degli agenti
@@ -329,13 +339,16 @@ e) a mantenere la discrezione sulla propria attività e sulle proprie conoscenze
 per quanto concerne funzionamento, mezzi, indagini e operazioni della polizia e informazioni sulle
 persone.
 2) via di servizio
-Art. 27
+Art.
+27
 La via di servizio tra superiori e subordinati di ogni rango va rispettata, in particolare per
 trasmettere rapporti, segnalazioni, ordini e proposte scritte.
 3) promozioni e avanzamenti
 1La pianta organica dei dipendenti dello Stato deﬁnisce le funzioni e il grado massimo
-Art. 28
+Art.
+28
 raggiungibile per ciascuna di esse.
+
 2Le condizioni di promozione ed avanzamento sono fissate con risoluzione del Consiglio di Stato.
 
 4) trasferimenti
@@ -345,9 +358,10 @@ Art. 29
 trasferimento.
 3Il comando dispone i trasferimenti secondo le necessità di servizio e quelle di formazione del personale,
 tenendo conto della situazione familiare e delle richieste degli agenti.
-4Nei casi controversi decide deﬁnitivamente il Dipartimento, per gli uﬃciali il Consiglio di Stato, ritenuto il
-diritto di essere sentito e assistito nella procedura; sono riservate le disposizioni relative al trasferimento
-come misura disciplinare.
+4
+Nei casi controversi decide il Consiglio di Stato, ritenuto il diritto di essere sentito e assistito nella
+[9]
+procedura.
 5) obblighi di residenza
 1Gli agenti risiedono nel Cantone; il Dipartimento autorizza eccezioni per la bassa Mesolcina.
 Art. 30
@@ -355,7 +369,8 @@ Art. 30
 picchetto in sede o sui luoghi d’intervento durante il riposo tra due turni di lavoro.
 6) colloqui e reclami
 1Ogni agente può chiedere ai propri superiori un colloquio personale, che dev’essere
-Art. 31
+Art.
+31
 tempestivamente concesso.
 2Quando stima che un superiore abbia leso i suoi diritti o gli abbia impartito un ordine illecito, senza che un
 colloquio abbia servito o possa servire a rimediare, ogni agente può presentare reclamo scritto per via di
@@ -396,8 +411,8 @@ dell’amministrazione, e da docenti e specialisti esterni alla pubblica amminis
 incaricati dal Dipartimento e retribuiti secondo risoluzione speciale.
 5Gli aspiranti-gendarmi sono assimilati a dipendenti dello Stato con incarico revocabile in ogni tempo in
 caso di inidoneità o per motivi gravi.
-2) giuramento o promessa
 
+2) giuramento o promessa
 Art. 35
 I nuovi agenti prestano il giuramento o la promessa davanti al Direttore del Dipartimento secondo
 la formula seguente:
@@ -433,7 +448,8 @@ lingua è requisito necessario.
 4Il candidato può prendere visione dei propri esami e relativi risultati.
 2) nomina
 1Il Consiglio di Stato nomina gli ispettori di pubblica sicurezza sentito il preavviso della
-Art. 38
+Art.
+38
 commissione d’esame.
 2I nuovi ispettori sono di regola trasferiti, almeno temporaneamente, in altra sede di servizio, e sono tenuti a
 periodi di pratica presso la procura pubblica e presso servizi di polizia fuori Cantone.
@@ -458,13 +474,13 @@ il comando regola le tenute e le particolarità.
 2) materiale del Corpo
 1Il materiale non costituito in equipaggiamento personale è aﬃdato ai singoli organi, oppure
 Art. 41
+
 gestito nei depositi centrali o regionali dai servizi logistici.
-
 2Il comando regola l’attribuzione e le responsabilità per gli inventari, la manutenzione ed i controlli.
-
 3) disposizioni comuni
 1Ogni agente è responsabile della manutenzione e custodia del proprio equipaggiamento
-Art. 42
+Art.
+42
 personale e del materiale di corpo che gli è temporaneamente affidato.
 2Ai danni per sostituzioni e riparazioni si applicano le disposizioni generali sulla responsabilità dei funzionari
 verso lo Stato.
@@ -482,15 +498,14 @@ sia subito trasmesso al Consiglio di Stato, o sia da esso avocato.
 Art. 44
 il comandante: l’ammonimento e la multa sino a fr. 500.--;
 il Dipartimento: l’ammonimento, la multa e il trasferimento all’interno del Corpo;
-il Consiglio di Stato: tutte le sanzioni. 8)
+[10]
+il Consiglio di Stato: tutte le sanzioni.
 2Sanzioni a carico di ufficiali sono di esclusiva competenza del Dipartimento o del Consiglio di Stato.
-3Può essere interposto ricorso:
-a)
-al Consiglio di Stato contro le decisioni del Dipartimento o del comandante, con istruzione da parte
-della Cancelleria dello Stato nel primo caso, e del Dipartimento nel secondo.
-b) …9)
+3 [11]
+...
 3) rapporti con l’autorità giudiziaria
-Art. 45
+Art.
+45
 Il comandante scambia direttamente le informazioni con le autorità giudiziarie per quanto
 concerne il comportamento di rilevanza penale o disciplinare del personale del corpo di polizia, quando sia
 di qualche rilievo per la funzione.
@@ -521,9 +536,9 @@ camere per gli agenti, con priorità per quelli temporaneamente trasferiti.
 3Gli agenti in missione nel Cantone o che operano fuori dai turni consueti sono tenuti possibilmente, se
 espongono indennità, a fare capo agli alloggi e alle mense di servizio.
 VIII. Rapporti con la Sezione del personale
-
 Art. 49
 Il Consiglio di Stato determina per il resto con speciale risoluzione le attribuzioni del Comando a
+
 quelle della Sezione del personale dello Stato per quanto concerne la gestione del personale del Corpo di
 polizia.
 Capitolo IV
@@ -567,8 +582,7 @@ Art. 53
 a) con il consorziamento tra Comuni per il servizio di polizia;
 b) con le convenzioni tra Comuni, che prevedono mansioni per gli agenti dell’uno sul territorio dell’altro;
 c) integrando organizzativamente gli agenti di Comuni vicini nel Corpo di polizia di un Comune principale.
-2Per
-i casi di collaborazione con la polizia cantonale indicati all’art. 27 della legge, entrano in
+2Per i casi di collaborazione con la polizia cantonale indicati all’art. 27 della legge, entrano in
 considerazione soltanto gli agenti di polizia comunali, esclusi gli ausiliari.
 3Nei Comuni privi di agenti di polizia, gli organi della polizia cantonale collaborano direttamente, per le
 incombenze di polizia necessarie, con il sindaco, i municipali o il segretario comunale.
@@ -583,8 +597,8 @@ c) promuove la collaborazione intercomunale in materia di polizia.
 3Sono riservate in ogni caso le competenze dei municipi.
 Capitolo V
 Disposizioni finali
-
 I. Disposizioni abrogative
+
 Art. 55
 È abrogato il regolamento di applicazione della legge 22 gennaio 1963 sulla polizia cantonale,
 del 7 maggio 1965.
@@ -595,42 +609,26 @@ entra in vigore con effetto retroattivo al 1° gennaio 1990.
 
 Pubblicato nel BU 1990, 63.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+[10]
+[11]
 
 Lett. modificata dal R 18.2.2009; in vigore dal 20.2.2009 - BU 2009, 130.
-
-2)
-
+Cpv. abrogato dal R 22.12.2009; in vigore dal 29.12.2009 - BU 2009, 582.
 Art. modificato dal R 19.8.2008; in vigore dal 22.8.2008 - BU 2008, 509.
-
-3)
-
 Art. modificato dal R 19.8.2008; in vigore dal 22.8.2008 - BU 2008, 509.
-
-4)
-
 Art. modificato dal R 23.6.2009; in vigore dal 26.6.2009 - BU 2009, 286.
-
-5)
-1993, 73.
-
-Cpv. modiﬁcato dal R 2.3.1999; in vigore dal 5.3.1999 - BU 1999, 87; precedente modiﬁca: BU
-
-6)
-1993, 73.
-
-Cpv. modiﬁcato dal R 2.3.1999; in vigore dal 5.3.1999 - BU 1999, 87; precedente modiﬁca: BU
-
-7)
-
+Cpv. modificato dal R 2.3.1999; in vigore dal 5.3.1999 - BU 1999, 87; precedente modifica: BU 1993, 73.
+Cpv. modificato dal R 2.3.1999; in vigore dal 5.3.1999 - BU 1999, 87; precedente modifica: BU 1993, 73.
 Cpv. modificato dal R 23.6.2009; in vigore dal 26.6.2009 - BU 2009, 286.
-
-8)
-1993, 73.
-
-Cpv. modiﬁcato dal R 2.3.1999; in vigore dal 5.3.1999 - BU 1999, 87; precedente modiﬁca: BU
-
-9)
-
-Lett. abrogata dal R 2.3.1999; in vigore dal 5.3.1999 - BU 1999, 87.
+Cpv. modificato dal R 22.12.2009; in vigore dal 29.12.2009 - BU 2009, 582.
+Cpv. modificato dal R 2.3.1999; in vigore dal 5.3.1999 - BU 1999, 87; precedente modifica: BU 1993, 73.
+Cpv. abrogato dal R 22.12.2009; in vigore dal 29.12.2009 - BU 2009, 582; precedente modifica: BU 1999, 87.
