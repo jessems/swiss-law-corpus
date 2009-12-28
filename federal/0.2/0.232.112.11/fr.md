@@ -4,8 +4,8 @@ sr: "0.232.112.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/150"
 title: "Traité de Singapour du 27 mars 2006 sur le droit des marques (avec R d'ex.)"
 lang: "fr"
-version: "2009-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20090316/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-150-20090316-fr-pdf-a.pdf"
+version: "2009-12-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20091229/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-150-20091229-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,9 +18,9 @@ Conclu à Singapour le 27 mars 2006
 Instrument de ratification déposé par la Suisse le 6 juillet 2007
 Entré en vigueur pour la Suisse le 16 mars 2009
 
-(Etat le 16
+(Etat le 29
 
-mars 2009)
+décembre 2009)
 
 Liste des articles
 Art.
@@ -5640,7 +5640,7 @@ Lorsqu’il y a plusieurs personnes qui signent ou dont le sceau est utilisé, t
 
 Propriété industrielle
 
-Champ d’application du traité le 5 février 2009
+Champ d’application le 29 décembre 200986
 Etats parties
 
 Ratification
@@ -5649,28 +5649,44 @@ Adhésion (A)
 Australie
 Bulgarie*
 Danemarka
+Espagne
+Estonie
 Etats-Unis
+France
 Kirghizistan
 Lettonie
+Liechtenstein
+Mali
 Moldova
+Pologne
 Roumanie
+Russie
 Singapour
 Suisse
 
 16 décembre
 21 janvier
 24 juin
+18 février
+14 mai
 1er octobre
+28 août
 12 septembre
 9 septembre
+3 décembre
+1er septembre
 16 décembre
+2 avril
 25 mars
+18 septembre
 26 mars
 6 juillet
 
 *
 
 a
+
+86
 
 88
 
@@ -5679,28 +5695,49 @@ Entrée en vigueur
 2008
 2008 A
 2008
+2009
+2009
+2008
+2009
 2008
 2008
+2009 A
+2009
 2008
+2009 A
 2008
-2008
+2009
 2007
 2007
 
 16 mars
 16 mars
 16 mars
+18 mai
+14 août
+16 mars
+28 novembre
 16 mars
 16 mars
+3 mars
+1er décembre
 16 mars
+2 juillet
 16 mars
-16 mars
+18 décembre
 16 mars
 16 mars
 
 2009
 2009
 2009
+2009
+2009
+2009
+2009
+2009
+2009
+2010
 2009
 2009
 2009
@@ -5715,3 +5752,6 @@ anglais pourront être consultés à l’adresse du site Internet de l’Organis
 la propriété intellectuelle : http://www.wipo.int/treaties/fr ou obtenus à la Direction du
 droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 Le traité ne s’applique ni aux Iles Féroé ni au Groënland.
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
