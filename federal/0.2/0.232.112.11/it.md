@@ -4,8 +4,8 @@ sr: "0.232.112.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/150"
 title: "Trattato di Singapore sul diritto dei marchi del 27 marzo 2006 (con RE)"
 lang: "it"
-version: "2009-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20090316/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-150-20090316-it-pdf-a.pdf"
+version: "2009-12-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20091229/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-150-20091229-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Concluso a Singapore il 27 marzo 2006
 Ratificato dalla Svizzera con strumento depositato il 6 luglio 2007
 Entrato in vigore per la Svizzera il 16 marzo 2009
 
-(Stato 16 marzo 2009)
+(Stato 29 dicembre 2009)
 
 Elenco degli articoli
 Art. 1
@@ -2041,16 +2041,6 @@ Cittadinanza (Stato):
 Domicilio (Stato):
 Stabilimento (Stato)7:
 
-7
-
-36
-
-Per «Stabilimento» s’intende uno stabilimento industriale o commerciale effettivo e serio.
-
-0.232.112.11
-
-Diritto dei marchi. Trattato di Singapore
-
 (Modulo n. 1, pag. 2)
 2.5
 
@@ -2100,6 +2090,22 @@ Indirizzo elettronico
 L’ufficio è già in possesso della procura.
 Numero d’ordine: __________ 9
 
+7
+8
+
+9
+
+36
+
+Per «Stabilimento» s’intende uno stabilimento industriale o commerciale effettivo e serio.
+Se sul foglio supplementare è indicato più di un depositante con indirizzi differenti ma
+nessun rappresentante, l’indirizzo da utilizzare per la corrispondenza dev’essere
+sottolineato su tale foglio.
+Non indicare nulla se non è stato o non è ancora stato attribuito un numero d’ordine alla
+procura o se il depositante o il rappresentante non ne sono ancora a conoscenza.
+
+Diritto dei marchi. Trattato di Singapore
+
 3.2.3
 
 La procura è allegata.
@@ -2114,18 +2120,12 @@ La procura non è necessaria.
 
 4.
 
-8
-
-9
 10
+
+0.232.112.11
 
 Domicilio eletto10
 
-Se sul foglio supplementare è indicato più di un depositante con indirizzi differenti ma
-nessun rappresentante, l’indirizzo da utilizzare per la corrispondenza dev’essere
-sottolineato su tale foglio.
-Non indicare nulla se non è stato o non è ancora stato attribuito un numero d’ordine alla
-procura o se il depositante o il rappresentante non ne sono ancora a conoscenza.
 Il domicilio eletto dev’essere indicato nella rubrica 4 se il depositante ,o nel caso di più
 depositanti, nessuno dei depositanti, non ha un domicilio o uno stabilimento industriale o
 commerciale effettivo e serio sul territorio della Parte contraente il cui ufficio è quello
@@ -5495,7 +5495,7 @@ nei punti 8.1 a 8.4 devono essere fornite su un foglio supplementare.
 
 Proprietà industriale
 
-Campo d’applicazione il 5 febbraio 2009
+Campo d'applicazione il 29 dicembre 201087
 Stati partecipanti
 
 Ratifica
@@ -5504,54 +5504,78 @@ Adesione (A)
 Australia
 Bulgaria*
 Danimarcaa
+Estonia
+Francia
 Kirghizistan
 Lettonia
+Liechtenstein
+Mali
 Moldova
+Polonia
 Romania
+Russia
 Singapore
+Spagna
 Stati Uniti
 Svizzera
 
 16 dicembre
 21 gennaio
 24 giugno
+14 maggio
+28 agosto
 12 settembre
 9 settembre
+3 dicembre
+1° settembre
 16 dicembre
+2 aprile
 25 marzo
+18 settembre
 26 marzo
+18 febbraio
 1° ottobre
 6 luglio
-
-*
-
-a
-
-88
 
 Entrata in vigore
 
 2008
 2008 A
 2008
+2009
+2009
 2008
 2008
+2009 A
+2009
 2008
+2009 A
+2008
+2009
+2007
+2009
 2008
 2007
-2008
-2007
 
 16 marzo
 16 marzo
 16 marzo
+14 agosto
+28 novembre
 16 marzo
 16 marzo
+3 marzo
+1° dicembre
+16 marzo
+2 luglio
+16 marzo
+18 dicembre
+16 marzo
+18 maggio
 16 marzo
 16 marzo
-16 marzo
-16 marzo
-16 marzo
+
+* Riserve e dichiarazioni.
 
 2009
 2009
@@ -5560,13 +5584,26 @@ Entrata in vigore
 2009
 2009
 2009
+2010
+2009
+2009
+2009
+2009
+2009
+2009
 2009
 2009
 2009
 
-Riserve e dichiarazioni
-Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi francese e inglese
-possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà
-intellettuale: http://www.wipo.int/treaties/fr/ oppure ottenuti presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Il Trattato non si applica né alle Isole Faeröer né alla Groenlandia.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
+essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale:
+http://www.wipo.int/treaties/fr/ oppure ottenuti presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Il trattato non si applica né alle isole Féroé né alla Groenlandia.
+
+87
+
+88
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).

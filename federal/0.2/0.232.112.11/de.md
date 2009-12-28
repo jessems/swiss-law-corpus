@@ -4,8 +4,8 @@ sr: "0.232.112.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/150"
 title: "Markenrechtsvertrag von Singapur vom 27. März 2006 (mit Ausführungsordnung)"
 lang: "de"
-version: "2009-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20090316/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-150-20090316-de-pdf-a.pdf"
+version: "2009-12-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20091229/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-150-20091229-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Abgeschlossen in Singapur am 27. März 2006
 Schweizerische Ratifikationsurkunde hinterlegt am 6. Juli 2007
 In Kraft getreten für die Schweiz am 16. März 2009
 
-(Stand am 16. März 2009)
+(Stand am 29. Dezember 2009)
 
 Verzeichnis der Artikel
 Artikel
@@ -1355,6 +1355,12 @@ Depositar
 Der Generaldirektor ist Depositar dieses Vertrags.
 (Es folgen die Unterschriften)
 
+25
+
+0.232.112.11
+
+Gewerblicher Rechtsschutz
+
 Ausführungsordnung
 Verzeichnis der Regeln
 Regel 1:
@@ -1387,6 +1393,14 @@ Formblatt Nr. 3:
 Formblatt Nr. 4:
 Formblatt Nr. 5:
 Formblatt Nr. 6:
+Formblatt Nr. 7:
+Formblatt Nr. 8:
+Formblatt Nr. 9:
+Formblatt Nr. 10:
+Formblatt Nr. 11:
+Formblatt Nr. 12:
+
+26
 
 Anmeldung zur Eintragung einer Marke
 Vollmacht
@@ -1396,22 +1410,7 @@ Antrag auf Eintragung einer Änderung der Inhaberschaft in
 Bezug auf die Eintragung(en) und/oder Anmeldung(en) zur
 Eintragung von Marken
 Bestätigung des Rechtsübergangs in Bezug auf die Eintragung(en) und/oder Anmeldung(en) zur Eintragung von Marken
-Dokument über den Rechtsübergang in Bezug auf die Eintra25
-
-0.232.112.11
-
-Gewerblicher Rechtsschutz
-
-Formblatt Nr. 7:
-Formblatt Nr. 8:
-Formblatt Nr. 9:
-Formblatt Nr. 10:
-Formblatt Nr. 11:
-Formblatt Nr. 12:
-
-Regel 1
-
-gung(en) und/oder Anmeldung(en) zur Eintragung von Marken
+Dokument über den Rechtsübergang in Bezug auf die Eintragung(en) und/oder Anmeldung(en) zur Eintragung von Marken
 Antrag auf Berichtigung von Fehlern in Eintragung(en) und/
 oder Anmeldung(en) zur Eintragung von Marken
 Antrag auf Verlängerung einer Eintragung
@@ -1419,6 +1418,12 @@ Antrag auf Eintragung einer Lizenz
 Lizenzerklärung
 Erklärung zur Änderung einer Lizenz
 Erklärung zur Löschung einer Lizenz
+
+Markenrechtsvertrag von Singapur
+
+Regel 1
+
+0.232.112.11
 
 Abkürzungen
 
@@ -1451,22 +1456,14 @@ Angabe von Namen und Anschriften
 (1) [Namen]
 a)
 
-26
-
 Ist der Name einer Person anzugeben, so kann jede Vertragspartei verlangen,
 i) dass bei einer natürlichen Person als Name der Familienname oder der
 Hauptname und der Vor- oder Beiname beziehungsweise die Vor- oder
 Beinamen der Person, oder, nach Wahl dieser Person, der Name oder
-
-Markenrechtsvertrag von Singapur
-
-ii)
-b)
-
-0.232.112.11
-
 die Namen, die von der betreffenden Person üblicherweise benutzt werden, anzugeben sind;
-dass bei einer juristischen Person als Name die volle amtliche Bezeichnung der juristischen Person anzugeben ist.
+ii) dass bei einer juristischen Person als Name die volle amtliche Bezeichnung der juristischen Person anzugeben ist.
+
+b)
 
 Ist der Name eines Vertreters anzugeben, bei dem es sich um eine Kanzlei
 oder Kanzleigemeinschaft handelt, so erkennt jede Vertragspartei als Namensangabe die Bezeichnung an, welche die Kanzlei oder Kanzleigemeinschaft üblicherweise benutzt.
@@ -1476,6 +1473,12 @@ a)
 
 Ist die Anschrift einer Person anzugeben, so kann jede Vertragspartei verlangen, dass die Anschrift in einer Weise angegeben wird, die den üblichen Erfordernissen für eine schnelle Postzustellung an die angegebene Anschrift
 entspricht, und in jedem Fall die massgeblichen Verwaltungseinheiten, gegebenenfalls einschliesslich der Haus- oder Gebäudenummer, enthält.
+
+27
+
+0.232.112.11
+
+Gewerblicher Rechtsschutz
 
 b)
 
@@ -1510,12 +1513,6 @@ Einzelheiten zur Anmeldung
 eine Erklärung dahin gehend, dass auf Wunsch des Anmelders die Marke in den von
 dem Amt benutzten üblichen Schriftzeichen eingetragen und veröffentlicht wird, so
 wird das Amt die Marke in diesen üblichen Schriftzeichen eintragen und veröffentlichen.
-27
-
-0.232.112.11
-
-Gewerblicher Rechtsschutz
-
 (2) [Marke mit Farbanspruch] Enthält die Anmeldung eine Erklärung dahin gehend,
 dass auf Wunsch des Anmelders Farbe als unterscheidendes Merkmal der Marke
 beansprucht wird, so kann das Amt verlangen, dass in der Anmeldung der Name
@@ -1524,6 +1521,8 @@ Farbe die Hauptbestandteile der Marke, die diese Farbe haben, angegeben werden.
 (3) [Anzahl der Wiedergaben]
 a)
 
+28
+
 Enthält die Anmeldung keine Erklärung dahin gehend, dass auf Wunsch des
 Anmelders Farbe als unterscheidendes Merkmal der Marke beansprucht
 wird, so darf eine Vertragspartei nicht mehr als Folgendes verlangen:
@@ -1531,9 +1530,13 @@ i) fünf Wiedergaben der Marke in Schwarzweiss, wenn nach dem Recht
 der Vertragspartei die Anmeldung keine Erklärung dahin gehend enthalten darf oder eine Erklärung dahin gehend nicht enthält, dass auf
 Wunsch des Anmelders die Marke in den von dem Amt der Vertragspartei benutzten üblichen Schriftzeichen einzutragen und zu veröffentlichen ist;
 
+Markenrechtsvertrag von Singapur
+
 ii)
 
 b)
+
+0.232.112.11
 
 eine Wiedergabe der Marke in Schwarzweiss, wenn die Anmeldung eine Erklärung dahin gehend enthält, dass auf Wunsch des Anmelders die
 Marke in den von dem Amt der Vertragspartei benutzten üblichen
@@ -1545,9 +1548,6 @@ wird, so darf eine Vertragspartei nicht mehr als fünf Wiedergaben der Marke
 in Schwarzweiss und fünf Wiedergaben der Marke in Farbe verlangen.
 
 (4) [Dreidimensionale Marke]
-
-28
-
 a)
 
 Enthält die Anmeldung eine Erklärung dahin gehend, dass es sich bei der
@@ -1572,13 +1572,9 @@ d)
 Ist das Amt der Auffassung, dass die unter Buchstabe c bezeichneten verschiedenen Ansichten und/oder die dort genannte Beschreibung der Marke
 in Worten die Einzelheiten der dreidimensionalen Marke immer noch nicht
 ausreichend wiedergeben, so kann es den Anmelder auffordern, innerhalb
-
-Markenrechtsvertrag von Singapur
-
-0.232.112.11
-
 einer angemessenen, in der Aufforderung festgesetzten Frist ein Muster der
 Marke vorzulegen.
+
 e)
 
 Absatz 3 Buchstabe a Ziffer i und Buchstabe b gilt sinngemäss.
@@ -1595,6 +1591,13 @@ Recht der Vertragspartei verlangen.
 (7) [Transliteration der Marke] Besteht die Marke ganz oder teilweise aus einer
 anderen als der von dem Amt benutzten Schrift oder aus anderen als den von dem
 Amt benutzten Ziffern, so kann für die Zwecke des Artikels 3 Absatz 1 Buchstabe a
+
+29
+
+0.232.112.11
+
+Gewerblicher Rechtsschutz
+
 Ziffer xiii eine Transliteration dieser Schrift und dieser Ziffern in die von dem Amt
 benutzte Schrift und in die von dem Amt benutzten Ziffern verlangt werden.
 (8) [Übersetzung der Marke] Besteht die Marke ganz oder teilweise aus einem Wort
@@ -1619,13 +1622,7 @@ hat der Anmelder, Inhaber oder die andere beteiligte Person als Anschrift eine A
 Anschrift als Zustellungsanschrift.
 (3) [Frist] Die in Artikel 4 Absatz 3 Buchstabe d genannte Frist wird ab dem Datum
 des Eingangs der in diesem Artikel genannten Mitteilung bei dem Amt der beteiligten Vertragspartei gerechnet und beträgt mindestens einen Monat, wenn sich die
-Anschrift der Person, in deren Namen die Mitteilung erfolgt, im Gebiet dieser Ver29
-
-0.232.112.11
-
-Gewerblicher Rechtsschutz
-
-tragspartei befindet, und mindestens zwei Monate, wenn sich die Anschrift ausserhalb des Gebiets dieser Vertragspartei befindet.
+Anschrift der Person, in deren Namen die Mitteilung erfolgt, im Gebiet dieser Vertragspartei befindet, und mindestens zwei Monate, wenn sich die Anschrift ausserhalb des Gebiets dieser Vertragspartei befindet.
 Regel 5
 
 Einzelheiten zum Anmeldedatum
@@ -1637,6 +1634,13 @@ dem Datum der Aufforderung beträgt, wenn sich die Anschrift des Anmelders im
 Gebiet der betreffenden Vertragspartei befindet, und mindestens zwei Monate, wenn
 sich die Anschrift des Anmelders ausserhalb des Gebiets der betreffenden Vertragspartei befindet. Die Befolgung der Aufforderung kann der Zahlung einer besonderen
 Gebühr unterworfen werden. Selbst wenn das Amt es unterlässt, die genannte Aufforderung zu übersenden, bleiben die fraglichen Erfordernisse unberührt.
+
+30
+
+Markenrechtsvertrag von Singapur
+
+0.232.112.11
+
 (2) [Anmeldedatum im Fall einer Berichtigung] Kommt der Anmelder innerhalb der
 in der Aufforderung angegebenen Frist der in Absatz 1 genannten Aufforderung
 nach und entrichtet er die verlangten besonderen Gebühren, so gilt als Anmeldedatum das Datum, an dem alle in Artikel 5 Absatz 1 Buchstabe a genannten erforderlichen Angaben und Bestandteile bei dem Amt eingegangen sind und gegebenenfalls
@@ -1668,15 +1672,10 @@ sofern die Vertragspartei dies gestattet.
 einer Vertragspartei auf Papier und wird eine Unterschrift verlangt, so gilt für die
 Vertragspartei, dass sie
 i)
-30
 
 vorbehaltlich der Ziffer iii eine handschriftliche Unterschrift zulässt;
 
-Markenrechtsvertrag von Singapur
-
 ii)
-
-0.232.112.11
 
 anstelle einer handschriftlichen Unterschrift die Verwendung anderer Unterschriftsformen wie einer gedruckten oder gestempelten Unterschrift oder die
 Verwendung eines Siegels oder eines Strichcodeaufklebers erlauben kann;
@@ -1690,6 +1689,12 @@ und entweder den Sitz oder eine tatsächliche und nicht nur zum Schein bestehend
 Eine Vertragspartei, die vorsieht, dass Mitteilungen auf Papier elektronisch übermittelt werden, erachtet solche Mitteilungen als unterschrieben, falls eine grafische
 Darstellung einer von der Vertragspartei nach Absatz 3 zugelassenen Unterschrift
 auf der erhaltenen Mitteilung erscheint.
+31
+
+0.232.112.11
+
+Gewerblicher Rechtsschutz
+
 (5) [Original von Mitteilungen auf Papier, die elektronisch übermittelt werden] Eine
 Vertragspartei, die vorsieht, dass Mitteilungen auf Papier elektronisch übermittelt
 werden, kann verlangen, dass die Originale solcher Mitteilungen
@@ -1729,12 +1734,6 @@ bei einer anderen Anschrift als die genannten Anschriften des Amtes.
 (8) [Elektronische Einreichung] Soweit eine Vertragspartei die Einreichung einer
 Mitteilung in elektronischer Form oder durch elektronische Übermittlung vorsieht
 und die Mitteilung auf diese Weise eingereicht wird, gilt vorbehaltlich des Absatzes
-31
-
-0.232.112.11
-
-Gewerblicher Rechtsschutz
-
 7 das Datum, an dem das Amt dieser Vertragspartei die Mitteilung in solcher Form
 oder auf diese Art erhält, als Eingangsdatum der Mitteilung.
 Regel 7
@@ -1743,6 +1742,9 @@ Bezeichnung einer Anmeldung bei fehlender Anmeldenummer
 
 (1) [Art der Bezeichnung] Wird verlangt, eine Anmeldung anhand ihrer Anmeldenummer zu bezeichnen, ist eine solche Nummer aber noch nicht erteilt oder dem
 Anmelder oder seinem Vertreter nicht bekannt, so gilt die Anmeldung als bezeichnet, wenn Folgendes vorgelegt wird:
+
+32
+
 i)
 
 die von dem Amt gegebenenfalls vergebene vorläufige Anmeldenummer,
@@ -1751,6 +1753,10 @@ oder
 ii)
 
 eine Kopie der Anmeldung oder
+
+Markenrechtsvertrag von Singapur
+
+0.232.112.11
 
 iii) eine Darstellung der Marke mit einer Angabe des Datums, an dem nach bestem Wissen des Anmelders oder des Vertreters die Anmeldung bei dem Amt
 eingegangen ist, und ein der Anmeldung vom Anmelder oder dem Vertreter
@@ -1778,15 +1784,9 @@ Fristverlängerung um einen angemessenen Zeitraum und kann verlangen, dass der
 Antrag
 i)
 
-32
-
 die Bezeichnung der antragstellenden Partei, die einschlägige Anmeldungsoder Eintragungsnummer und die betroffene Frist enthält und
 
-Markenrechtsvertrag von Singapur
-
 ii)
-
-0.232.112.11
 
 innerhalb einer Frist von mindestens zwei Monaten ab dem Tag des Verstreichens der betroffenen Frist eingereicht wird.
 
@@ -1807,8 +1807,17 @@ a)
 
 Eine Vertragspartei kann verlangen, dass der Antrag auf Wiedereinsetzung
 in die Rechte nach Artikel 14 Absatz 2 Ziffer iii
-i) die Bezeichnung der antragstellenden Partei, die einschlägige Anmeldungs- oder Eintragungsnummer und die betroffene Frist enthält und
-ii) die zur Begründung des Fristversäumnisses massgeblichen Tatsachen
+
+33
+
+0.232.112.11
+i)
+ii)
+
+Gewerblicher Rechtsschutz
+
+die Bezeichnung der antragstellenden Partei, die einschlägige Anmeldungs- oder Eintragungsnummer und die betroffene Frist enthält und
+die zur Begründung des Fristversäumnisses massgeblichen Tatsachen
 und Nachweise angibt.
 
 b)
@@ -1843,13 +1852,6 @@ für die Vornahme einer Handlung in einem Verfahren inter partes;
 vi) für die Einreichung der Erklärung gemäss Artikel 3 Absatz 1 Buchstabe a
 Ziffer vii oder der Erklärung gemäss Artikel 3 Absatz 1 Buchstabe a Ziffer
 viii;
-
-33
-
-0.232.112.11
-
-Gewerblicher Rechtsschutz
-
 vii) für die Einreichung einer Erklärung, die gemäss dem Recht der Vertragspartei ein neues Einreichungsdatum für eine anhängige Anmeldung begründen
 kann und
 viii) für die Berichtigung oder Ergänzung eines Prioritätsanspruchs.
@@ -1859,10 +1861,9 @@ Erfordernisse für den Antrag auf Eintragung einer Lizenz oder auf
 Änderung oder Löschung der Eintragung einer Lizenz
 
 (1) [Inhalt des Antrags]
+a)
 
 34
-
-a)
 
 Eine Vertragspartei kann verlangen, dass der Antrag auf Eintragung einer
 Lizenz nach Artikel 17 Absatz 1 einige oder alle der folgenden Angaben
@@ -1872,7 +1873,14 @@ ii) Name und Anschrift des Vertreters, wenn der Inhaber einen Vertreter
 bestellt hat;
 iii) Zustellungsanschrift des Inhabers, falls vorhanden;
 iv) Name und Anschrift des Lizenznehmers;
-v) Name und Anschrift des Vertreters des Lizenznehmers, wenn dieser einen Vertreter bestellt hat;
+
+Markenrechtsvertrag von Singapur
+
+0.232.112.11
+
+v)
+
+Name und Anschrift des Vertreters des Lizenznehmers, wenn dieser einen Vertreter bestellt hat;
 vi) Zustellungsanschrift des Lizenznehmers, falls vorhanden;
 vii) Name des Staates, dessen Angehöriger der Lizenznehmer ist, falls er
 Angehöriger eines Staates ist; gegebenenfalls Name des Staates, in dem
@@ -1888,20 +1896,11 @@ xi) ob es sich bei der Lizenz um eine ausschliessliche Lizenz, eine nicht
 ausschliessliche Lizenz oder eine Alleinlizenz handelt;
 xii) soweit anwendbar, dass die Lizenz nur einen Teil des von der Markeneintragung abgedeckten Gebiets betrifft, zusammen mit einer ausdrücklichen Angabe dieses Gebietsteils;
 xiii) die Laufzeit der Lizenz.
-
 b)
 
 Eine Vertragspartei kann verlangen, dass der Antrag auf Änderung oder Löschung der Eintragung einer Lizenz nach Artikel 18 Absatz 1 einige oder alle der folgenden Angaben oder Bestandteile enthält:
-
-Markenrechtsvertrag von Singapur
-
-i)
-ii)
-
-0.232.112.11
-
-die unter Buchstabe a Ziffern i bis ix aufgeführten Angaben;
-wenn die Änderung oder Löschung eine unter Buchstabe a aufgeführte
+i) die unter Buchstabe a Ziffern i bis ix aufgeführten Angaben;
+ii) wenn die Änderung oder Löschung eine unter Buchstabe a aufgeführte
 Angabe oder einen Bestandteil davon betrifft, die Art und den Umfang
 der einzutragenden Änderung oder Löschung.
 
@@ -1915,7 +1914,12 @@ Behörde als echter Auszug aus dem Vertrag beglaubigt ist, oder
 ii) eine nicht beglaubigte Lizenzerklärung, deren Inhalt dem Formblatt zur
 Erklärung betreffend die Lizenz in dieser Ausführungsordnung entspricht und die sowohl vom Inhaber als auch vom Lizenznehmer unterschrieben ist.
 
+35
+
+0.232.112.11
 b)
+
+Gewerblicher Rechtsschutz
 
 Jede Vertragspartei kann verlangen, dass ein Mitinhaber, der nicht Partei des
 Lizenzvertrags ist, in einem von ihm unterschriebenen Dokument seine ausdrückliche Zustimmung zur Lizenz erteilt.
@@ -1939,6 +1943,9 @@ Lizenzvertrags ist, in einem von ihm unterschriebenen Dokument seine ausdrückli
 (4) [Die Löschung der Eintragung einer Lizenz stützende Dokumente] Eine Vertragspartei kann verlangen, dass dem Antrag auf Löschung der Eintragung einer
 Lizenz, je nach Wahl der antragstellenden Partei, eines der folgenden Dokumente
 beigefügt wird:
+
+36
+
 i)
 
 Dokumente zur Begründung der beantragten Streichung der Eintragung der
@@ -1949,13 +1956,6 @@ ii)
 eine nicht beglaubigte Erklärung zur Löschung der Lizenz, deren Inhalt dem
 Formblatt zur Erklärung der Löschung der Lizenz in dieser Ausführungsordnung entspricht und die sowohl vom Inhaber als auch vom Lizenznehmer
 unterschrieben ist.
-35
-
-0.232.112.11
-
-36
-
-Gewerblicher Rechtsschutz
 
 0.232.112.11
 
@@ -5586,7 +5586,7 @@ die Gesamtzahl dieser Blätter ist anzugeben:
 
 Gewerblicher Rechtsschutz
 
-Geltungsbereich des Vertrags am 5. Februar 2009
+Geltungsbereich am 29. Dezember 200987
 Vertragsstaaten
 
 Ratifikation
@@ -5597,12 +5597,19 @@ Inkrafttreten
 Australien
 Bulgarien*
 Dänemarka
+Estland
+Frankreich
 Kirgisistan
 Lettland
+Liechtenstein
+Mali
 Moldau
+Polen
 Rumänien
+Russland
 Schweiz
 Singapur
+Spanien
 Vereinigte Staaten
 
 16. Dezember 2008
@@ -5610,48 +5617,74 @@ Vereinigte Staaten
 2008 B
 24. Juni
 2008
+14. Mai
+2009
+28. August
+2009
 12. September 2008
 9. September 2008
+3. Dezember 2009 B
+1. September 2009
 16. Dezember 2008
+2. April
+2009 B
 25. März
 2008
+18. September 2009
 6. Juli
 2007
 26. März
 2007
+18. Februar
+2009
 1. Oktober
 2008
 
 16. März
+2009
 16. März
+2009
 16. März
+2009
+14. August
+2009
+28. November 2009
 16. März
+2009
 16. März
+2009
+3. März
+2010
+1. Dezember 2009
 16. März
+2009
+2. Juli
+2009
 16. März
+2009
+18. Dezember 2009
 16. März
+2009
 16. März
+2009
+18. Mai
+2009
 16. März
+2009
 
 *
 
 a
 
-90
+87
 
-2009
-2009
-2009
-2009
-2009
-2009
-2009
-2009
-2009
-2009
+90
 
 Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Weltorganisation für geistiges
 Eigentum: http://www.wipo.int/treaties/fr eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Der Vertrag gilt nicht für die Färöer und Grönland.
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
