@@ -3,90 +3,112 @@ jurisdiction: "BS"
 number: "819.410"
 title: "Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven"
 lang: "de"
-version: "1989-01-01"
-source: "https://www.lexfind.ch/tolv/13663/de"
+version: "2009-12-29"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/819.410/versions/4146/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3308"
-format: "pdf"
+format: "lexwork"
 ---
 
-Steuerbegünstigte Arbeitsbeschaffungsreserven: G
-
 819.410
 
-Gesetz über
-die steuerbegünstigten Arbeitsbeschaffungsreserven
-Vom 9. Februar 1989
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates, beschliesst:
-1. Grundsatz
-§ 1. Kanton und Gemeinden gewähren den Unternehmen, die nach
-dem Bundesgesetz über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven vom 20. Dezember 19851) Reserven ausscheiden,
-Steuervergünstigungen.
-2
-Soweit dieses Gesetz nicht Abweichendes bestimmt, gelten die Bestimmungen des Bundesrechts.
-2. Berechtigte Unternehmen
-§ 2. Zur Bildung von Reserven sind Unternehmen mit mindestens
-zehn Arbeitnehmern berechtigt.
-3. Jährliche Einlagen und Höchstbestand
-§ 3. Die jährliche Einlage beträgt höchstens 15% der bundesrechtlichen Berechnungsgrundlage. Erreicht dieser Anteil nicht Fr. 10 000.–,
-darf das Unternehmen die Einlage nicht vornehmen.
-2
-Die Reserven dürfen 20% der massgebenden jährlichen Lohnsumme
-im Sinne der AHV-Gesetzgebung nicht übersteigen.
-4. Bemessung der Steuervergünstigung
-§ 4. Die jährlichen Einlagen in die Arbeitsbeschaffungsreserven gelten bei den direkten Steuern als geschäftsmässig begründete Aufwendungen.
-2
-Die Arbeitsbeschaffungsreserven sind steuerrechtlich den offenen
-Reserven gleichgestellt, die aus versteuertem Einkommen oder Reinertrag gebildet werden.
-5. Nachträgliche Besteuerung
-§ 5. Kanton und Gemeinden besteuern den aufgelösten Reservenbetrag, wenn das Unternehmen
-a) den Verwendungsnachweis nicht ordnungsgemäss erbringt;
-b) die Betriebstätigkeit einstellt;
-c) den Sitz oder eine Betriebsstätte ins Ausland verlegt.
-2
-Auf dem aufgelösten Reservenbetrag ist getrennt vom übrigen Einkommen oder Ertrag die Steuer zum Höchstsatz geschuldet. Die Verrechnung mit Verlusten aus dem laufenden oder aus früheren Geschäftsjahren ist ausgeschlossen.
-1)
+Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven
 
-SR 823.33.
+Vom 9. Februar 1989 (Stand 29. Dezember 2009)
 
-1
-1. 5. 1998
+Der Grosse Rat des Kantons Basel-Stadt,
 
-49
+auf Antrag des Regierungsrates,
 
-819.410
+beschliesst:
 
-Arbeitsmarkt und Arbeitsbeschaffung
+###### § 1 1. Grundsatz
 
-6. Anwendung des Steuergesetzes
-§ 6. Das Verfahren über die Festsetzung der Steuervergünstigung
-und die nachträgliche Besteuerung richten sich nach den Bestimmungen des Steuergesetzes.
-7. Strafbestimmungen
-§ 7. Die unrechtmässige Erlangung einer Steuervergünstigung unterliegt den Strafbestimmungen des Steuergesetzes.
-8. Vollzug
-§ 8. Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften.
-9. Verhältnis zum bisherigen Recht
-§ 9. Führt das Unternehmen Arbeitsbeschaffungsmassnahmen
-durch, muss es vorab die nach dem bisherigen Recht gebildeten Reserven verwenden.
-10. Änderung bisherigen Rechts
-§ 10. Das Gesetz betreffend die Gewährung von Steuervergütungen
-auf Arbeitsbeschaffungsreserven (Arbeitsbeschaffungsreservengesetz) vom 29. Mai 1952 wird wie folgt geändert und ergänzt:2)
-11. Aufhebung bisherigen Rechts
-§ 11. Der Regierungsrat hebt das bisherige Recht auf, sobald alle
-nach dem bisherigen Recht gebildeten Reserven aufgelöst oder verwendet sind.
-12. Erstmalige Anwendung
-§ 12. Dieses Gesetz findet erstmals Anwendung für die Steuern, die
-im Jahre 1989 fällig werden.
-2
-Reserven nach diesem Gesetz können erstmals für die in das Jahr
-1988 fallenden Geschäftsabschlüsse gebildet werden.
-13. Inkrafttreten
-Dieses Gesetz ist zu publizieren und unterliegt dem Referendum; es
-wird am 1. Januar 1989 wirksam.3)
+<sup>1</sup> Kanton und Gemeinden gewähren den Unternehmen, die nach dem Bundesgesetz über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven vom 20. Dezember 1985[^1] Reserven ausscheiden, Steuervergünstigungen.
 
-2)
-3)
+<sup>2</sup> Soweit dieses Gesetz nicht Abweichendes bestimmt, gelten die Bestimmungen des Bundesrechts.
 
-2
+###### § 2 2. Berechtigte Unternehmen
 
-§ 10: Diese Änderung wird hier nicht abgedruckt; siehe SG 819.400 § 1 Abs. 2.
-Publiziert am 11. 2. 1989.
+<sup>1</sup> Zur Bildung von Reserven sind Unternehmen mit mindestens zehn Arbeitnehmern berechtigt.
+
+###### § 3 3. Jährliche Einlagen und Höchstbestand
+
+<sup>1</sup> Die jährliche Einlage beträgt höchstens 15% der bundesrechtlichen Berechnungsgrundlage. Erreicht dieser Anteil nicht Fr. 10'000.-, darf das Unternehmen die Einlage nicht vornehmen.
+
+<sup>2</sup> Die Reserven dürfen 20% der massgebenden jährlichen Lohnsumme im Sinne der AHV-Gesetzgebung nicht übersteigen.
+
+###### § 4 4. Bemessung der Steuervergünstigung
+
+<sup>1</sup> Die jährlichen Einlagen in die Arbeitsbeschaffungsreserven gelten bei den direkten Steuern als geschäftsmässig begründete Aufwendungen.
+
+<sup>2</sup> Die Arbeitsbeschaffungsreserven sind steuerrechtlich den offenen Reserven gleichgestellt, die aus versteuertem Einkommen oder Reinertrag gebildet werden.
+
+###### § 5 5. Nachträgliche Besteuerung
+
+<sup>1</sup> Kanton und Gemeinden besteuern den aufgelösten Reservenbetrag, wenn das Unternehmen
+
+- a) den Verwendungsnachweis nicht ordnungsgemäss erbringt;
+- b) die Betriebstätigkeit einstellt;
+- c) den Sitz oder eine Betriebsstätte ins Ausland verlegt.
+
+<sup>2</sup> Auf dem aufgelösten Reservenbetrag ist getrennt vom übrigen Einkommen oder Ertrag die Steuer zum Höchstsatz geschuldet. Die Verrechnung mit Verlusten aus dem laufenden oder aus früheren Geschäftsjahren ist ausgeschlossen.
+
+###### § 6 6. Anwendung des Steuergesetzes
+
+<sup>1</sup> Das Verfahren über die Festsetzung der Steuervergünstigung und die nachträgliche Besteuerung richten sich nach den Bestimmungen des Steuergesetzes.
+
+###### § 7 7. Strafbestimmungen
+
+<sup>1</sup> Die unrechtmässige Erlangung einer Steuervergünstigung unterliegt den Strafbestimmungen des Steuergesetzes.
+
+###### § 8 8. Vollzug
+
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften.
+
+###### § 9 9. Verhältnis zum bisherigen Recht
+
+<sup>1</sup> Führt das Unternehmen Arbeitsbeschaffungsmassnahmen durch, muss es vorab die nach dem bisherigen Recht gebildeten Reserven verwenden.
+
+###### § 10 10. Änderung bisherigen Rechts
+
+<sup>1</sup> Das Gesetz betreffend die Gewährung von Steuervergütungen auf Arbeitsbeschaffungsreserven (Arbeitsbeschaffungsreservengesetz) vom 29. Mai 1952 wird wie folgt geändert und ergänzt:[^2]
+
+###### § 11 11. Aufhebung bisherigen Rechts
+
+<sup>1</sup> Der Regierungsrat hebt das bisherige Recht auf, sobald alle nach dem bisherigen Recht gebildeten Reserven aufgelöst oder verwendet sind.
+
+###### § 12 12. Erstmalige Anwendung
+
+<sup>1</sup> Dieses Gesetz findet erstmals Anwendung für die Steuern, die im Jahre 1989 fällig werden.
+
+<sup>2</sup> Reserven nach diesem Gesetz können erstmals für die in das Jahr 1988 fallenden Geschäftsabschlüsse gebildet werden.
+
+###### § 12 a \* 12a. Übergangsbestimmung
+
+<sup>1</sup> Die Auflösung der bestehenden Arbeitsbeschaffungsreserven richtet sich nach Bundesrecht.
+
+<sup>2</sup> Der Regierungsrat hebt dieses Gesetz auf, solbald alle nach diesem Gesetz gebildeten Reserven aufgelöst sind.
+
+*13. Inkraftreten*
+
+Dieses Gesetz ist zu publizieren und unterliegt dem Referendum; es wird am 1. Januar 1989 wirksam.[^3]
+
+KB 11.02.1989
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 09.02.1989 | 01.01.1989 | Erlass | Erstfassung | KB 11.02.1989 |
+| 11.11.2009 | 29.12.2009 | § 12 a | eingefügt | - |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 09.02.1989 | 01.01.1989 | Erstfassung | KB 11.02.1989 |
+| § 12 a | 11.11.2009 | 29.12.2009 | eingefügt | - |
+
+[^1]: SR 823.33.
+[^2]: § 10: Diese Änderung wird hier nicht abgedruckt; siehe SG 819.400 § 1 Abs. 2.
+[^3]: Publiziert am 11. 2. 1989.
