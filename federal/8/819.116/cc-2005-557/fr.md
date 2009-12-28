@@ -4,8 +4,8 @@ sr: "819.116"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/557"
 title: "Ordonnance du DFE du 23 août 2005 sur les compétences dans l'exécution de la législation sur la sécurité des installations et appareils techniques et sur son financement (Ordonnance sur les compétences dans l'exécution de la LSIT)"
 lang: "fr"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/557/20050901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-557-20050901-fr-pdf-a.pdf"
+version: "2009-12-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/557/20091229/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-557-20091229-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les compétences dans l’exécution de la législation
 sur la sécurité des installations et appareils techniques
 et sur son financement
 (Ordonnance sur les compétences dans l’exécution de la LSIT)
-du 23 août 2005 (Etat le 30 août 2005)
+du 23 août 2005 (Etat le 29 décembre 2009)
 
 Le Département fédéral de l’économie,
 vu les art. 11, al. 2, et 12, al. 3, de l’ordonnance du 12 juin 1995 sur la sécurité
@@ -49,7 +49,11 @@ ordonnance du 20 novembre 2002 sur les récipients à pression simples5;
 
 e.
 
-ordonnance sur les ascenseurs.
+ordonnance sur les ascenseurs;
+
+f.6
+
+ordonnance du 2 avril 2008 sur la sécurité des machines (OMach)7.
 
 2 Elle règle en outre le financement de l’exécution.
 
@@ -59,8 +63,7 @@ Art. 2
 
 Dans la présente ordonnance, le terme «entreprise» revêt le même sens que dans
 l’art. 1, al. 2, de l’ordonnance du 19 décembre 1983 sur la prévention des accidents
-et des maladies professionnelles (OPA)6, sous réserve de l’art. 3, al. 4.
-
+et des maladies professionnelles (OPA)8, sous réserve de l’art. 3, al. 4.
 RO 2005 4257
 1
 RS 819.11
@@ -73,6 +76,11 @@ RS 819.121
 5
 RS 819.122
 6
+Introduite par le ch. I de l’O du DFE du 20 avril 2009, en vigueur depuis le
+29 déc. 2009 (RO 2009 2573).
+7
+RS 819.14
+8
 RS 832.30
 
 1
@@ -82,15 +90,13 @@ Art. 3
 
 Lutte contre les accidents
 
-Compétences en matière de contrôle ultérieur à la mise
-en circulation, règles de compétence
+Compétences en matière de contrôle ultérieur à la mise en circulation
+(surveillance du marché), règles de compétence9
 
-1 Les
+1 Les compétences en matière de contrôle ultérieur à la mise en circulation (surveil-
 
-compétences en matière de contrôle ultérieur à la mise en circulation
-d’installations et appareils techniques (IAT) conformément à l’art. 11, al. 2, OSIT
-sont réglées en annexe.
-
+lance du marché) d’installations et appareils techniques (IAT), conformément à
+l’art. 11, al. 2, OSIT, sont réglées en annexe.10
 2 Pour les IAT composés de plusieurs parties entrant dans différentes catégories de
 l’annexe, l’organe compétent est celui qui est chargé de contrôler la partie source du
 danger principal.
@@ -101,7 +107,7 @@ a.
 
 en cas de soupçon fondé de l’existence d’un défaut, l’organe de contrôle
 compétent est le premier alerté. Il informe immédiatement les autres organes
-de contrôle concernés et le Secrétariat d’Etat à l’économie (seco) de son
+de contrôle concernés et le Secrétariat d’Etat à l’économie (SECO) de son
 intervention;
 
 b.
@@ -109,18 +115,18 @@ b.
 si un soupçon fondé au sens de la let. a est signalé en même temps à plusieurs organes de contrôle, et notamment via l’Information and Communication System for Market Surveillance (ICSMS), les organes de contrôle
 concernés conviennent entre eux de l’organe compétent en fonction de la
 fréquence prévisible du produit dans son domaine de contrôle. L’organe de
-contrôle désigné informe immédiatement le seco de son intervention;
+contrôle désigné informe immédiatement le SECO de son intervention;
 
 c.
 
 pour les contrôles par sondage, l’attribution de la compétence découle de
-l’annonce du contrôle au seco, même si les soupçons fondés sont apparus
-ultérieurement. Le seco transmet immédiatement l’information aux autres
+l’annonce du contrôle au SECO, même si les soupçons fondés sont apparus
+ultérieurement. Le SECO transmet immédiatement l’information aux autres
 organes de contrôle concernés;
 
 d.
 
-lorsqu’un défaut est signalé au seco par des tiers, celui-ci attribue la compétence au cas par cas en fonction de la spécialisation et de l’expérience de
+lorsqu’un défaut est signalé au SECO par des tiers, celui-ci attribue la compétence au cas par cas en fonction de la spécialisation et de l’expérience de
 l’organe de contrôle. Il en informe immédiatement les autres organes de
 contrôle concernés.
 
@@ -133,12 +139,20 @@ Art. 4
 
 Conflit de compétences
 
-En cas de conflit de compétences, le seco est habilité à désigner l’organe responsable après avoir entendu les divers organes de contrôle et en prenant en compte la
+En cas de conflit de compétences, le SECO est habilité à désigner l’organe responsable après avoir entendu les divers organes de contrôle et en prenant en compte la
 spécialisation et l’expérience de chacun d’entre eux.
+
+9
+10
 
 2
 
-Ordonnance sur les compétences dans l'exécution de la LSIT
+Nouvelle teneur selon le ch. I de l’O du DFE du 20 avril 2009, en vigueur depuis le
+29 déc. 2009 (RO 2009 2573).
+Nouvelle teneur selon le ch. I de l’O du DFE du 20 avril 2009, en vigueur depuis le
+29 déc. 2009 (RO 2009 2573).
+
+Ordonnance sur les compétences dans l’exécution de la LSIT
 
 Art. 5
 
@@ -166,33 +180,35 @@ Perception d’émoluments par les organes de contrôle
 
 Les organes de contrôle financent leurs dépenses en premier lieu par les émoluments
 qu’ils perçoivent en vertu de l’ordonnance du 30 avril 1999 relative aux émoluments
-perçus en matière d’installations et d’appareils techniques7.
-Art. 8
+perçus en matière d’installations et d’appareils techniques11.
+Art. 812
 
 Supplément de prime
 
-Les organes d’exécution de la loi fédérale du 20 mars 1981 sur l’assuranceaccidents8 qui, conformément aux art. 11 et 12 OSIT, effectuent le contrôle ultérieur
-dans les entreprises, financent leurs dépenses par le supplément de prime pour la
-prévention des accidents et maladies professionnels conformément à l’art. 91, let. f,
-OPA9, lorsque les émoluments perçus conformément à l’art. 7 ne suffisent pas à
-couvrir leurs frais.
+Les organes d’exécution de la loi fédérale du 20 mars 1981 sur l’assuranceaccidents13 qui, conformément aux art. 11 et 12 OSIT, effectuent le contrôle ultérieur (surveillance du marché) dans les entreprises, financent leurs dépenses par le
+supplément de prime pour la prévention des accidents et maladies professionnels
+conformément à l’art. 91, let. f, OPA14, lorsque les émoluments perçus conformément à l’art. 7 ne suffisent pas à couvrir leurs frais.
 Art. 9
 
 Autres frais d’exécution
 
 Les frais d’exécution qui ne peuvent être financés ni par les émoluments ni par le
-supplément de prime sont pris en charge par le seco sous réserve des réglementations contractuelles contraires au sens de l’art. 10.
+supplément de prime sont pris en charge par le SECO sous réserve des réglementations contractuelles contraires au sens de l’art. 10.
 Art. 10
 
 Réglementations contractuelles
 
 Les droits et les obligations des organes de contrôle ainsi que le détail du financement de l’exécution sont réglés par des contrats de droit public entre la Confédération et les institutions concernées.
 
-7
-8
-9
+11
+12
+13
+14
 
-RS 172.048.191
+[RO 1999 1803, 2000 187 art. 22 al. 1 ch. 1, 2002 853 ch. II 3. RO 2006 2681 art. 7].
+Voir actuellement l’O du DFE du 16 juin 2006 (RS 819.117).
+Nouvelle teneur selon le ch. I de l’O du DFE du 20 avril 2009, en vigueur depuis le
+29 déc. 2009 (RO 2009 2573).
 RS 832.20
 RS 832.30
 
@@ -206,7 +222,7 @@ Lutte contre les accidents
 Abrogation du droit en vigueur
 
 L’ordonnance du 17 décembre 1979 sur le contrôle d’installations et d’appareils
-techniques par des organisations spécialisées10 est abrogée.
+techniques par des organisations spécialisées15 est abrogée.
 Art. 12
 
 Disposition transitoire
@@ -219,24 +235,25 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er septembre 2005.
 
-10
+15
 
 4
 
 [RO 1995 1009 1011]
 
-Ordonnance sur les compétences dans l'exécution de la LSIT
-
 819.116
-Annexe
+
+Ordonnance sur les compétences dans l’exécution de la LSIT
+
+Annexe16
 (art. 3, al. 1)
 
 Compétences en matière de contrôle ultérieur
 à la mise en circulation
 Catégorie de produits
 
-a. machines, en particulier celles visées à
-l’art. 2, al. 1, OSIT:
+a. machines et quasi-machines, en particulier
+celles visées à l’art. 1, al. 3, OMach17:
 1. dans les entreprises, à l’exception des
 IAT visés par les ch. 3 et 4
 2. hors des entreprises, en particulier dans
@@ -269,11 +286,9 @@ combustibles et de carburants tels le gaz
 de ville, le gaz naturel, le gaz liquéfié, le
 gaz de digestion, le biogaz ou d’autres
 gaz similaires
-2. à la fabrication et à l’utilisation de gaz
-techniques et de gaz pour le domaine
-médical
-3. au soudage, au coupage et aux procédés
-apparentés utilisant le gaz
+
+16
+17
 
 Organe de contrôle compétent
 
@@ -293,16 +308,21 @@ câbles et skilifts (ICTT)
 Société suisse de l’industrie du
 gaz et des eaux (SSIGE)
 
-Association suisse pour la
-technique de soudage (ASS)
-Association suisse pour la
-technique de soudage (ASS)
+Mise à jour selon le ch. II de l’O du DFE du 20 avril 2009, en vigueur depuis le
+29 déc. 2009 (RO 2009 2573).
+RS 819.14
+
 5
 
 819.116
 
 Catégorie de produits
 
+2. à la fabrication et à l’utilisation de gaz
+techniques et de gaz pour le domaine
+médical
+3. au soudage, au coupage et aux procédés
+apparentés utilisant le gaz
 c. équipements de protection individuelle, en
 particulier ceux visés à l’art. 2, al. 3, OSIT:
 1. dans les entreprises, à l’exception des
@@ -312,39 +332,37 @@ cadre de la circulation routière, des sports
 et des ménages, à l’exception des IAT
 visés par le ch. 3
 3. dans l’agriculture et l’horticulture
+d. récipients à pression et appareils à pression,
+en particulier ceux visés par l’ordonnance
+du 20 novembre 2002 relative aux équipements sous pression18 et par l’ordonnance
+du 20 novembre 2002 sur les récipients à
+pression simples19
+e. ascenseurs visés à l’art. 1 de l’ordonnance
+sur les ascenseurs du 23 juin 1999:
+1. dans les entreprises
+2. hors des entreprises
 
 Lutte contre les accidents
 
 Organe de contrôle compétent
+
+Association suisse pour la
+technique de soudage (ASS)
+Association suisse pour la
+technique de soudage (ASS)
 
 Caisse nationale suisse d’assurance en cas d’accidents (CNA)
 Bureau suisse de prévention des
 accidents (bpa)
 agriss (fondation Agri-Sécurité
 suisse)
-
-d. récipients à pression et appareils à pression,
-en particulier ceux visés par l’ordonnance
-du 20 novembre 2002 relative aux équipements sous pression11 et par l’ordonnance
-du 20 novembre 2002 sur les récipients à
-pression simples12
-
 Association suisse d’inspection
 technique (ASIT)
 
-e. ascenseurs visés à l’art. 1 de l’ordonnance
-sur les ascenseurs du 23 juin 1999:
-
-Inspection fédérale des ascenseurs
-de l’Association suisse
-d’inspection technique (ASIT)
 Caisse nationale suisse d’assurance en cas d’accidents (CNA)
 Inspection fédérale des ascenseurs
 en dehors du domaine
 professionnel (IFA)
-
-1. dans les entreprises
-2. hors des entreprises
 
 f. IAT servant au soudage, au coupage et aux
 procédés apparentés n’utilisant pas le gaz
@@ -363,14 +381,9 @@ h. IAT qui n’entrent pas dans le cadre
 des let. a à g:
 1. dans les entreprises, à l’exception des
 IAT visés par le ch. 3
-2. hors des entreprises, en particulier dans
-le cadre de la circulation routière,
-des sports et des ménages, à l’exception
-des IAT visés par le ch. 3
-3. dans l’agriculture et l’horticulture
 
-11
-12
+18
+19
 
 6
 
@@ -378,7 +391,30 @@ RS 819.121
 RS 819.122
 
 Caisse nationale suisse d’assurance en cas d’accidents (CNA)
+
+Ordonnance sur les compétences dans l’exécution de la LSIT
+
+Catégorie de produits
+
+2. hors des entreprises, en particulier dans
+le cadre de la circulation routière,
+des sports et des ménages, à l’exception
+des IAT visés par le ch. 3
+3. dans l’agriculture et l’horticulture
+
+819.116
+
+Organe de contrôle compétent
+
 Bureau suisse de prévention des
 accidents (bpa)
 agriss (fondation Agri-Sécurité
 suisse)
+
+7
+
+819.116
+
+8
+
+Lutte contre les accidents

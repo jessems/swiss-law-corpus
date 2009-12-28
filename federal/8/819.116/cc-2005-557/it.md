@@ -4,8 +4,8 @@ sr: "819.116"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/557"
 title: "Ordinanza del DFE del 23 agosto 2005 concernente le competenze in materia di esecuzione della legislazione sulla sicurezza delle installazioni e degli apparecchi tecnici e il suo finanziamento (Ordinanza sulle competenze in materia di esecuzione della LSIT)"
 lang: "it"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/557/20050901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-557-20050901-it-pdf-a.pdf"
+version: "2009-12-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/557/20091229/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-557-20091229-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e degli apparecchi tecnici e il suo finanziamento
 819.116
 
 (Ordinanza sulle competenze in materia di esecuzione della LSIT)
-del 23 agosto 2005 (Stato 30 agosto 2005)
+del 23 agosto 2005 (Stato 29 dicembre 2009)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 11 capoverso 2 e 12 capoverso 3 dell’ordinanza del 12 giugno 19951
@@ -52,7 +52,11 @@ ordinanza del 20 novembre 20025 sui recipienti a pressione;
 
 e.
 
-ordinanza sugli ascensori.
+ordinanza sugli ascensori;
+
+f.6
+
+ordinanza del 2 aprile 20087 sulle macchine (OMacch).
 
 2 Essa disciplina inoltre il finanziamento dell’esecuzione.
 
@@ -60,9 +64,8 @@ Art. 2
 
 «Azienda»
 
-Nella presente ordinanza il termine «azienda» è inteso ai sensi dell’articolo 1 capoverso 2 dell’ordinanza del 19 dicembre 19836 sulla prevenzione degli infortuni e delle
+Nella presente ordinanza il termine «azienda» è inteso ai sensi dell’articolo 1 capoverso 2 dell’ordinanza del 19 dicembre 19838 sulla prevenzione degli infortuni e delle
 malattie professionali (OPI); è fatto salvo l’articolo 3 capoverso 4.
-
 RU 2005 4257
 1
 RS 819.11
@@ -75,6 +78,11 @@ RS 819.121
 5
 RS 819.122
 6
+Introdotta dal n. I dell’O del DFE del 20 apr. 2009, in vigore dal 29 dic. 2009
+(RU 2009 2573).
+7
+RS 819. 14
+8
 RS 832.30
 
 1
@@ -84,12 +92,12 @@ Art. 3
 
 Prevenzione degli infortuni
 
-Competenze in materia di controlli successivi, norme che regolano
-i conflitti di competenza
+Competenze in materia di controlli successivi (sorveglianza
+del mercato), norme che regolano i conflitti di competenza9
 
-1 Le competenze in materia di controlli successivi di installazioni e apparecchi tecnici
-
-(IAT) secondo l’articolo 11 capoverso 2 OSIT sono disciplinate nell’allegato.
+1 Le competenze in materia di controlli successivi (sorveglianza del mercato) di
+installazioni e apparecchi tecnici (IAT) secondo l’articolo 11 capoverso 2 OSIT sono
+disciplinate nell’allegato.10
 2 In caso di IAT composti da più parti che rientrano in varie categorie dell’allegato, la
 
 competenza spetta all’organo responsabile dei controlli della categoria cui appartiene
@@ -101,7 +109,7 @@ a.
 
 nel caso in cui sussistano indizi fondati dell’esistenza di carenze, la competenza spetta all’organo di controllo al quale la carenza è stata notificata per
 primo. Tale organo informa immediatamente gli altri organi di controllo
-interessati e il Segretariato di Stato dell’economia (Seco) in merito al suo
+interessati e la Segreteria di Stato dell’economia (SECO)11 in merito al suo
 intervento.
 
 b.
@@ -109,32 +117,54 @@ b.
 Se un indizio fondato conformemente alla lettera a è rilevato contemporaneamente presso più organi di controllo, in particolare attraverso il sistema
 «Information and Communication System for Market Surveillance»
 (ICSMS), gli organi di controllo competenti per i vari ambiti d’impiego
-decidono a quale di essi spetta la competenza in funzione della probabile frequenza del prodotto nel rispettivo ambito. L’organo di controllo dichiarato
-competente informa immediatamente il Seco in merito al suo intervento.
+decidono a quale di essi spetta la competenza in funzione della probabile
+frequenza del prodotto nel rispettivo ambito. L’organo di controllo dichiarato
+competente informa immediatamente la SECO in merito al suo intervento.
 
 c.
 
 Nel caso di controlli per campionatura, la competenza spetta all’organo che
-notifica al Seco il controllo, anche nel caso di indizi fondati successivi. Il Seco
-trasmette immediatamente l’informazione agli organi di controllo competenti
-per gli altri ambiti d’impiego.
+notifica alla SECO il controllo, anche nel caso di indizi fondati successivi. La
+SECO trasmette immediatamente l’informazione agli organi di controllo
+competenti per gli altri ambiti d’impiego.
 
 d.
 
-Se una carenza è segnalata al Seco da terzi, questi determina la competenza
-nel singolo caso in funzione della specializzazione e dell’esperienza di ciascun organo. Il Seco informa immediatamente gli organi di controllo competenti per gli altri ambiti d’impiego circa l’attribuzione della competenza.
+Se una carenza è segnalata alla SECO da terzi, questi determina la competenza nel singolo caso in funzione della specializzazione e dell’esperienza di
+ciascun organo. La SECO informa immediatamente gli organi di controllo
+competenti per gli altri ambiti d’impiego circa l’attribuzione della competenza.
 
 4 Qualora uno IAT sia impiegato in ambito aziendale conformemente alle lettere a, c,
 
 e ed h dell’allegato ma sia utilizzato in misura equivalente o prevalente da non
 dipendenti, come nel caso di ospedali o centri commerciali, la competenza dipende
 dall’uso previsto, professionale o meno, dello IAT controllato.
+
+9
+10
+11
+
+2
+
+Nuovo testo giusta il n. I dell’O del DFE del 20 apr. 2009, in vigore dal 29 dic. 2009
+(RU 2009 2573).
+Nuovo testo giusta il n. I dell’O del DFE del 20 apr. 2009, in vigore dal 29 dic. 2009
+(RU 2009 2573).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Di detta modifica è tenuto conto in tutto il presente testo.
+
+Ordinanza sulle competenze in materia di esecuzione della LSIT
+
 Art. 4
+
+819.116
 
 Conflitti di competenza
 
-In caso di conflitti di competenza, il Seco determina l’organo responsabile dopo aver
-sentito i vari organi di controllo, tenendo conto della specializzazione e dell’esperienza di ciascuno di loro.
+In caso di conflitti di competenza, la SECO determina l’organo responsabile dopo
+aver sentito i vari organi di controllo, tenendo conto della specializzazione e
+dell’esperienza di ciascuno di loro.
 Art. 5
 
 Responsabilità globale e ricorso ad altri organi di controllo
@@ -143,12 +173,6 @@ Responsabilità globale e ricorso ad altri organi di controllo
 
 verifica del rispetto dei requisiti di sicurezza formali e materiali dell’installazione o
 dell’apparecchio tecnico interessato.
-2
-
-Ordinanza sulle competenze in materia di esecuzione della LSIT
-
-819.116
-
 2 Per verificare alcuni aspetti della sicurezza può rivolgersi ad altri organi di controllo
 
 indicati nella presente ordinanza.
@@ -164,25 +188,44 @@ Art. 7
 Riscossione di tasse da parte degli organi di controllo
 
 Gli organi di controllo coprono le loro spese in primo luogo con i proventi delle tasse
-riscosse in virtù dell’ordinanza del 30 aprile 19997 sulle tasse per le installazioni e gli
+riscosse in virtù dell’ordinanza del 30 aprile 199912 sulle tasse per le installazioni e gli
 apparecchi tecnici.
-Art. 8
+Art. 813
 
 Premio supplementare
 
-Gli organi d’esecuzione della legge federale del 20 marzo 19818 sull’assicurazione
-contro gli infortuni che effettuano i controlli successivi nelle aziende conformemente
-agli articoli 11 e 12 OSIT coprono le loro spese con il premio supplementare per la
-prevenzione degli infortuni e delle malattie professionali di cui all’articolo 91 lettera f
-OPI9, nella misura in cui le tasse riscosse conformemente all’articolo 7 non siano
-sufficienti a coprire le loro spese.
+Gli organi d’esecuzione della legge federale del 20 marzo 198114 sull’assicurazione
+contro gli infortuni che effettuano i controlli successivi nelle aziende (sorveglianza
+del mercato) conformemente agli articoli 11 e 12 OSIT, coprono le loro spese con il
+premio supplementare per la prevenzione degli infortuni e delle malattie professionali
+di cui all’articolo 91 lettera f OPI15, nella misura in cui le tasse riscosse conformemente all’articolo 7 non siano sufficienti a coprire le spese.
 Art. 9
 
 Altre spese d’esecuzione
 
 Le spese d’esecuzione che non possono essere coperte né con le tasse né con il premio
-supplementare sono, fermo restando l’articolo 10, a carico del Seco.
+supplementare sono, fermo restando l’articolo 10, a carico della SECO.
+
+12
+
+13
+14
+15
+
+[RU 1999 1803, 2000 187 art. 22 cpv. 1 n. 1, 2002 853 n. II 3. RU 2006 2681 art. 7]. Vedi
+ora l’O del DFE del 16 giu. 2006 concernente gli emolumenti per le installazioni e gli
+apparecchi tecnici (RS 819.117).
+Nuovo testo giusta il n. I dell’O del DFE del 20 apr. 2009, in vigore dal 29 dic. 2009
+(RU 2009 2573).
+RS 832.20
+RS 832.30
+
+3
+
+819.116
 Art. 10
+
+Prevenzione degli infortuni
 
 Disposizioni contrattuali
 
@@ -192,25 +235,9 @@ Art. 11
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 17 dicembre 197910 sul riscontro d’impianti e d’apparecchi tecnici da
+L’ordinanza del 17 dicembre 197916 sul riscontro d’impianti e d’apparecchi tecnici da
 parte di enti specializzati è abrogata.
-
-7
-8
-9
-10
-
-RS 172.048.191
-RS 832.20
-RS 832.30
-[RU 1995 1009 1011]
-
-3
-
-819.116
 Art. 12
-
-Prevenzione degli infortuni
 
 Disposizioni transitorie
 
@@ -224,19 +251,25 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° settembre 2005.
 
+16
+
 4
+
+[RU 1995 1009 1011]
+
+819.116
 
 Ordinanza sulle competenze in materia di esecuzione della LSIT
 
-819.116
-Allegato
+Allegato17
 (art. 3 cpv. 1)
 
 Competenze in materia di controlli successivi
 Categorie di prodotti
 
-a. macchine, in particolare secondo
-l’articolo 2 capoverso 1 OSIT:
+a. macchine e quasi-macchine,
+in particolare secondo l’articolo 1
+capoverso 3 OMacch18:
 1. nelle aziende, ad eccezione di IAT di
 cui alla lettera a numeri 3 e 5
 2. al di fuori delle aziende, in particolare nell’ambito della circolazione
@@ -261,15 +294,15 @@ sicurezza non sia disciplinata in altro
 modo a livello federale
 b. apparecchi a gas, in particolare secondo
 l’articolo 2 capoverso 2 OSIT, nonché
-altre installazioni e altri apparecchi tecnici destinati:
+altre installazioni e altri apparecchi
+tecnici destinati:
 1. alla produzione e all’impiego di
 combustibili e carburanti gassosi
 come il gas urbano, il gas naturale, il
 gas liquido, il gas di depurazione, il
 biogas o altri gas simili
-2. alla produzione e all’impiego di gas
-tecnici e di gas per uso medico
-3. alla saldatura, al taglio e a procedimenti affini in cui si utilizza il gas
+17
+18
 
 Organo di controllo competente
 
@@ -287,10 +320,9 @@ Concordato intercantonale per teleferiche e sciovie (CITS)
 Società svizzera dell’industria del gas e
 delle acque (SSIGA)
 
-Associazione svizzera per la tecnica
-della saldatura (ASS)
-Associazione svizzera per la tecnica
-della saldatura (ASS)
+Aggiornato dal n. II dell'O del DFE del 20 apr. 2009, in vigore dal 29 dic. 2009
+(RU 2009 2573).
+RS 819.14
 
 5
 
@@ -298,6 +330,9 @@ della saldatura (ASS)
 
 Categorie di prodotti
 
+2. alla produzione e all’impiego di gas
+tecnici e di gas per uso medico
+3. alla saldatura, al taglio e a procedimenti affini in cui si utilizza il gas
 c. dispositivi di protezione individuale, in
 particolare secondo l’articolo 2 capoverso 3 OSIT:
 1. nelle aziende, ad eccezione di IAT
@@ -309,9 +344,9 @@ al numero 3
 3. nell’agricoltura e nell’orticoltura
 d. recipienti a pressione e attrezzature a
 pressione, in particolare secondo
-l’ordinanza del 20 novembre 200211
+l’ordinanza del 20 novembre 200219
 sulle attrezzature a pressione e
-l’ordinanza del 20 novembre 200212
+l’ordinanza del 20 novembre 200220
 sui recipienti a pressione
 e. ascensori secondo l’articolo 1
 dell’ordinanza:
@@ -322,13 +357,19 @@ Prevenzione degli infortuni
 
 Organo di controllo competente
 
+Associazione svizzera per la tecnica
+della saldatura (ASS)
+Associazione svizzera per la tecnica
+della saldatura (ASS)
+
 Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI)
 Ufficio svizzero per la prevenzione
 degli infortuni (upi)
 
 agriss (fondazione Agri-Sicurezza
 Svizzera)
-Associazione svizzera ispezioni tecniche (ASIT)
+Associazione svizzera ispezioni
+tecniche (ASIT)
 
 Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI)
 Ispettorato federale per gli ascensori
@@ -351,13 +392,9 @@ h. IAT che non sono contemplati alle
 lettere a–g:
 1. nelle aziende, ad eccezione di IAT di
 cui al numero 3
-2. al di fuori delle aziende, in particolare nell’ambito della circolazione
-stradale, dello sport e dell’economia
-domestica, ad eccezione di IAT di cui
-al numero 3
 
-11
-12
+19
+20
 
 6
 
@@ -365,18 +402,23 @@ RS 819.121
 RS 819.122
 
 Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI)
-Ufficio svizzero per la prevenzione
-degli infortuni (upi)
 
 Ordinanza sulle competenze in materia di esecuzione della LSIT
 
 Categorie di prodotti
 
+2. al di fuori delle aziende, in particolare nell’ambito della circolazione
+stradale, dello sport e dell’economia
+domestica, ad eccezione di IAT di cui
+al numero 3
 3. nell’agricoltura e nell’orticoltura
 
 819.116
 
 Organo di controllo competente
+
+Ufficio svizzero per la prevenzione
+degli infortuni (upi)
 
 agriss (fondazione Agri-Sicurezza
 Svizzera)
