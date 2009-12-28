@@ -4,8 +4,8 @@ sr: "819.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/7"
 title: "Ordonnance du 20 novembre 2002 sur la sécurité des équipements sous pression (Ordonnance relative aux équipements sous pression)"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/7/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-7-20030101-fr-pdf-a.pdf"
+version: "2009-12-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/7/20091229/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-7-20091229-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la sécurité des équipements sous pression
 819.121
 
 (Ordonnance relative aux équipements sous pression)
-du 20 novembre 2002 (Etat le 14 janvier 2003)
+du 20 novembre 2002 (Etat le 29 décembre 2009)
 
 Le Conseil fédéral suisse,
 vu les art. 4 et 16, al. 2, de la loi fédérale du 19 mars 1976 sur la sécurité
@@ -85,8 +85,8 @@ tant qu’ensembles;
 
 f.
 
-les autocuiseurs dont la pression de vapeur du fluide est supérieure de 0,5
-bar à la pression atmosphérique normale (1013 mbars);
+les autocuiseurs dont la pression de vapeur du fluide est supérieure de
+0,5 bar à la pression atmosphérique normale (1013 mbars);
 
 g.
 
@@ -95,13 +95,13 @@ pression de vapeur du fluide, à la température maximale admissible, est
 supérieure de 0,5 bar à la pression atmosphérique normale (1013 mbars).
 
 2 Elle est également applicable aux accessoires de sécurité et aux accessoires sous
-
 pression à monter sur des équipements sous pression ou sur des ensembles.
 3 Sont exclus du champ d’application de la présente ordonnance:
 
 5
 6
 7
+
 8
 9
 
@@ -140,12 +140,13 @@ dangereuses par route7,
 4. ordonnance du 3 décembre 1996 relative au transport des marchandises
 dangereuses par chemin de fer8,
 5. ordonnance du 10 janvier 1973 sur le transport de marchandises dangereuses par mer9,
-
 RS 0.748.0
 RS 514.51
-RS 741.621
+[RO 1985 620 , 1989 2482, 1994 3006 art. 36 ch. 3, 1995 4425 annexe 1 ch. II 11 4866,
+1997 422 ch. II, 1998 1796 art. 1 ch. 18 et art. 6, 1999 751 ch. II, 2002 419 1183.
+RO 2002 4212 art. 29 al. 1]. Voir actuellement l’O du 29 nov. 2002 (RS 741.621).
 RS 742.401.6
-RS 747.354.3
+[RO 1973 121. RO 2007 4477 ch. I 88]
 
 Equipements sous pression
 
@@ -161,6 +162,9 @@ Equipements sous pression
 16
 17
 18
+19
+20
+21
 
 819.121
 
@@ -179,13 +183,13 @@ g.
 
 les équipements qui relèveraient au plus de la catégorie I en application de
 l’art. 9 et qui sont visés par l’un des textes suivants:
-1. ordonnance du 9 avril 1997 sur les matériels électriques à basse
-tension14,
+1. ordonnance du 9 avril 1997 sur les matériels électriques à basse tension14,
 2. ordonnance du 2 mars 1998 sur les appareils et les systèmes de protection destinés à être utilisés en atmosphères explosibles15,
 3. ordonnance du 17 octobre 2001 sur les dispositifs médicaux16,
-4. art. 2, al. 1 et 2, de l’ordonnance du 12 juin 1995 sur la sécurité
-d’installations et d’appareils techniques (OSIT)17,
-5. ordonnance du 23 juin 1999 sur la sécurité des ascenseurs18;
+4.17 art. 2, al. 2, de l’ordonnance du 12 juin 1995 sur la sécurité
+d’installations et d’appareils techniques (OSIT)18,
+5. ordonnance du 23 juin 1999 sur la sécurité des ascenseurs19,
+6.20 ordonnance du 2 avril 2008 sur les machines (OMach)21;
 
 h.
 
@@ -205,19 +209,21 @@ j.
 
 les équipements comportant des carters ou des mécanismes dont le dimensionnement, le choix des matériaux et les règles de construction reposent
 essentiellement sur des critères de résistance, de rigidité et de stabilité à
-l’égard des sollicitations statiques et dynamiques en service ou sur d’autres
-caractéristiques liées à leur fonctionnement et pour lesquels la pression ne
-constitue pas un facteur significatif au niveau de la conception; En font partie en particulier:
-
-RS 817.045.1
-RS 819.14
+[RO 1995 3434, 2002 836, 2005 3389. RO 2005 6507 art. 19.] Voir actuellement l’O du
+23 nov. 2005 (RS 817.023.61).
+RS 819.122
 RS 741.01
 RS 741.51
 RS 734.26
 RS 734.6
 RS 812.213
+Nouvelle teneur selon le ch. 3 de l’annexe 2 à l’O du 2 avril 2008 sur les machines,
+en vigueur depuis le 29 déc. 2009 (RS 819.14).
 RS 819.11
 RS 819.13
+Introduit par le ch. 3 de l’annexe 2 à l’O du 2 avril 2008 sur les machines, en vigueur
+depuis le 29 déc. 2009 (RS 819.14).
+RS 819.14
 
 3
 
@@ -225,12 +231,11 @@ RS 819.13
 
 Lutte contre les accidents
 
-1.
-2.
-
-les moteurs, y compris les turbines et les moteurs à combustion interne,
-les machines à vapeur, les turbines à gaz ou à vapeur, les turbogénérateurs, les compresseurs, les pompes et les servocommandes;
-
+l’égard des sollicitations statiques et dynamiques en service ou sur d’autres
+caractéristiques liées à leur fonctionnement et pour lesquels la pression ne
+constitue pas un facteur significatif au niveau de la conception; En font partie en particulier:
+1. les moteurs, y compris les turbines et les moteurs à combustion interne,
+2. les machines à vapeur, les turbines à gaz ou à vapeur, les turbogénérateurs, les compresseurs, les pompes et les servocommandes;
 k.
 
 les hauts-fourneaux, y compris leurs systèmes de refroidissement, leurs
@@ -282,14 +287,19 @@ Art. 2
 Définitions
 
 On entend par:
+a.
 
 4
 
-a.
-
-Equipements sous pression: les récipients, tuyauteries, accessoires de sécurité et accessoires sous pression, ainsi que tous les éléments attachés aux
-parties sous pression, tels que brides, piquages, raccords, supports, pattes de
+Equipements sous pression: les récipients, tuyauteries, accessoires de sécurité et accessoires sous pression, ainsi que tous les éléments attachés aux parties sous pression, tels que brides, piquages, raccords, supports, pattes de
 levage;
+
+Equipements sous pression
+
+22
+23
+
+819.121
 
 b.
 
@@ -297,31 +307,23 @@ récipient: enveloppe conçue et construite pour contenir des fluides sous
 pression, y compris les éléments qui y sont directement attachés jusqu’au
 dispositif prévu pour le raccordement avec d’autres équipements; un récipient peut comporter un ou plusieurs compartiments;
 
-Equipements sous pression
-
-19
-20
-
-819.121
-
 c.
 
 tuyauteries: composants de canalisation, destinés au transport des fluides,
-lorsqu’ils sont raccordés en vue d’être intégrés dans un système; en font
-partie les tuyaux ou ensembles de tuyaux, le tubage, les accessoires de
-tuyauterie, les joints d’expansion, les flexibles et d’autres composants résistant à la pression; les échangeurs thermiques constitués de tuyaux et destinés
-au refroidissement ou au réchauffement de l’air sont assimilés aux tuyauteries;
+lorsqu’ils sont raccordés en vue d’être intégrés dans un système; en font partie les tuyaux ou ensembles de tuyaux, le tubage, les accessoires de tuyauterie, les joints d’expansion, les flexibles et d’autres composants résistant à la
+pression; les échangeurs thermiques constitués de tuyaux et destinés au
+refroidissement ou au réchauffement de l’air sont assimilés aux tuyauteries;
 
 d.
 
 accessoires de sécurité: dispositifs destinés à la protection des équipements
 sous pression en cas de dépassement des limites admissibles; en font partie:
-1. les dispositifs pour la limitation directe de la pression, tels que les soupapes de sûreté, les dispositifs à disques de rupture, les tiges de flambage, les dispositifs de sécurité pilotés (CSPRS19),
+1. les dispositifs pour la limitation directe de la pression, tels que les soupapes de sûreté, les dispositifs à disques de rupture, les tiges de flambage, les dispositifs de sécurité pilotés (CSPRS22),
 2. les dispositifs de limitation qui mettent en œuvre des moyens
 d’intervention ou entraînent la coupure et le verrouillage, tels que les
 commutateurs actionnés par la pression, la température ou le niveau du
 fluide, et les dispositifs de mesure, de contrôle et de régulation jouant
-un rôle en matière de sécurité (SRMCR20);
+un rôle en matière de sécurité (SRMCR23);
 
 e.
 
@@ -343,11 +345,9 @@ h.
 
 pression maximale admissible (PS): la pression maximale pour laquelle
 l’équipement est conçu, spécifiée par le fabricant pour:
-1. l’emplacement où sont connectés les organes de protection ou de
-sûreté,
+1. l’emplacement où sont connectés les organes de protection ou de sûreté,
 2. la partie supérieure de l’équipement ou,
-3.
-si les emplacement visés aux ch. 1 et 2 ne sont pas appropriés, tout
+3. si les emplacement visés aux ch. 1 et 2 ne sont pas appropriés, tout
 autre emplacement approprié;
 
 i.
@@ -361,12 +361,6 @@ volume (V): le volume interne de chaque compartiment, y compris le volume
 des raccordements jusqu’au premier assemblage et à l’exclusion du volume
 des éléments internes permanents;
 
-k.
-
-dimension nominale (DN): désignation numérique de la dimension commune à tous les éléments d’un système de tuyauteries autres que les éléments
-indiqués par leur diamètre extérieur ou par la taille du filet; il s’agit d’un
-nombre arrondi à des fins de référence et qui n’a pas de relation stricte avec
-
 Controlled Safety Pressure Relief Systems
 Safety Related Measurement Control and Regulation
 
@@ -376,8 +370,13 @@ Safety Related Measurement Control and Regulation
 
 Lutte contre les accidents
 
-les cotes de fabrication; la taille nominale est indiquée par DN suivi d’un
-nombre;
+k.
+
+dimension nominale (DN): désignation numérique de la dimension commune à tous les éléments d’un système de tuyauteries autres que les éléments indiqués par leur diamètre extérieur ou par la taille du filet; il s’agit
+d’un nombre arrondi à des fins de référence et qui n’a pas de relation stricte
+avec les cotes de fabrication; la taille nominale est indiquée par DN suivi
+d’un nombre;
+
 l.
 
 fluide: gaz, gaz liquéfié, gaz dissous sous pression, liquide ou vapeur en
@@ -470,7 +469,8 @@ b.
 
 les récipients prévus pour des gaz, des gaz liquéfiés, des gaz dissous sous pression, des vapeurs
 ainsi que les liquides dont la pression de vapeur,
-à la température maximale admissible, est supérieure de 0,5 bar à la pression atmosphérique
+à la température maximale admissible, est
+supérieure de 0,5 bar à la pression atmosphérique
 normale (1013 mbars), dans les limites suivantes:
 1. pour les fluides du groupe 1, lorsque le
 volume est supérieur à 1 litre et le produit
@@ -512,8 +512,10 @@ Annexe 2, Tableau 4
 
 c.
 
+Annexe 2, Tableau 5
 les équipements sous pression soumis à l’action
-de la flamme ou à un apport calorifique présentant un danger de surchauffe prévus pour la
+de la flamme ou à un apport calorifique présentant
+un danger de surchauffe prévus pour la
 production de vapeur ou d’eau surchauffée à une
 température supérieure à 110 °C lorsque le
 volume est supérieur à 2 litres;
@@ -536,6 +538,8 @@ e.
 
 8
 
+Lutte contre les accidents
+
 les tuyauteries prévues pour des liquides dont la
 pression de vapeur, à la température maximale
 admissible, est inférieure ou égale à 0,5 bar
@@ -545,18 +549,14 @@ au-dessus de la pression atmosphérique normale
 est supérieure à 25 et que le produit
 PS × DN est supérieur à 2000 bars,
 2. pour les fluides du groupe 2, lorsque le PS
-est supérieur à 10 bars et la DN est supérieure à 200 et le produit PS × DN est
+est supérieur à 10 bars et la DN est
+supérieure à 200 et le produit PS × DN est
 supérieur à 5000 bars;
-
-Lutte contre les accidents
-
-Annexe 2, Tableau 5
 
 Annexe 2, Tableau 6
 Annexe 2, Tableau 7
 
 Annexe 2, Tableau 8
-
 Annexe 2, Tableau 9
 
 f.
@@ -610,12 +610,16 @@ correspondant au moins
 catégorie III.
 
 3 Par dérogation à l’al. 2, les ensembles prévus pour la production d’eau chaude à
+
 une température égale ou inférieure à 110 ºC, alimentés manuellement par combustible solide, avec un PS × V supérieur à 50 bars × litres, ne peuvent être mis en circulation que s’ils satisfont aux exigences essentielles visées aux ch. 2.10, 2.11, 3.4,
 5.1.2, let. a et d, de l’annexe 1. Ils font l’objet soit d’un examen de la conception
 (module B1) afin de contrôler leur conformité aux exigences susmentionnées, soit
 d’un système d’assurance complète de la qualité (module H).
 4 Lorsqu’un récipient est constitué de plusieurs enceintes, le récipient est classé dans
-la plus élevée des catégories de chacune des enceintes individuelles. Lorsqu’une enceinte contient plusieurs fluides, la classification a lieu en fonction du fluide qui nécessite la catégorie la plus élevée.
+
+la plus élevée des catégories de chacune des enceintes individuelles. Lorsqu’une
+enceinte contient plusieurs fluides, la classification a lieu en fonction du fluide qui
+nécessite la catégorie la plus élevée.
 5 Les al. 1 à 4 s’appliquent par analogie aux accessoires de sécurité, accessoires sous
 
 pression et éléments attachés aux parties sous pression, tels que brides, piquages,
@@ -628,12 +632,12 @@ Art. 6
 
 Normes techniques
 
-1 Le Secrétariat d’Etat à l’économie (seco) spécifie les normes techniques appro-
+1 Le Secrétariat d’Etat à l’économie (SECO) spécifie les normes techniques appro-
 
 priées pour satisfaire aux exigences essentielles de sécurité.
-2 Il spécifie, dans la mesure du possible, des normes harmonisées au plan interna-
+2 Il spécifie, dans la mesure du possible, des normes harmonisées au plan inter-
 
-tional.
+national.
 3 Il
 
 peut charger des organismes normatifs suisses indépendants d’élaborer des
@@ -647,7 +651,7 @@ Lutte contre les accidents
 
 4 Les normes techniques spécifiées sont publiées dans la Feuille fédérale avec leur
 
-titre et leur référence21.
+titre et leur référence24.
 Art. 7
 
 Respect des exigences
@@ -669,7 +673,8 @@ Art. 8
 Expositions et démonstrations
 
 Les équipements sous pression et les ensembles qui ne satisfont pas aux exigences
-essentielles peuvent être présentés lors d’expositions ou de démonstrations pour autant:
+essentielles peuvent être présentés lors d’expositions ou de démonstrations pour
+autant:
 a.
 
 qu’un panneau indique clairement leur non-conformité et le fait qu’ils ne
@@ -695,10 +700,9 @@ d’ensembles doit soumettre chaque équipement et chaque ensemble à une procé
 d’évaluation de la conformité parmi celles décrites à l’annexe 3.
 
 2 Le fabricant peut choisir l’une des procédures suivantes en fonction de la catégorie
-
 dans laquelle est classé l’équipement ou l’ensemble dans les tableaux de l’annexe 2:
 
-21
+24
 
 10
 
@@ -739,8 +743,8 @@ catégorie IV:
 819.121
 
 3 Le fabricant peut également choisir d’appliquer une des procédures prévues pour
-une catégorie supérieure.
 
+une catégorie supérieure.
 Art. 10
 
 Procédure globale d’évaluation de la conformité des ensembles
@@ -777,7 +781,8 @@ tes:
 a.
 
 pour les équipements des catégories III et IV visés à l’art. 5, al. 2, let. a, b,
-ch. 1, et let. c, dans le cadre des procédures concernant l’assurance de qualité pour de tels équipements, l’organisme chargé de l’évaluation de la conformité effectue des visites à l’improviste dans les locaux de fabrication ou
+ch. 1, et let. c, dans le cadre des procédures concernant l’assurance de qualité
+pour de tels équipements, l’organisme chargé de l’évaluation de la conformité effectue des visites à l’improviste dans les locaux de fabrication ou
 de stockage afin de réaliser ou de faire réaliser la vérification finale visée au
 ch. 3.2.2 de l’annexe 1; l’organisme chargé de l’évaluation effectue au
 moins deux visites durant la première année de fabrication; la fréquence des
@@ -798,8 +803,9 @@ chargé de l’évaluation de la conformité réalise ou fait réaliser la véri
 visée au ch. 3.2.2 de l’annexe 1 pour chaque unité.
 
 2 A cet effet, le fabricant communique à l’organisme chargé de l’évaluation le projet
-de programme de production, pour que l’organisme puisse accomplir les tâches visées à l’al. 1.
 
+de programme de production, pour que l’organisme puisse accomplir les tâches
+visées à l’al. 1.
 Art. 12
 
 Dérogations aux fins d’essais
@@ -814,10 +820,9 @@ Déclaration de conformité
 
 sous pression et les ensembles répondent à toutes les prescriptions applicables à leur
 mise en circulation, notamment celles concernant les exigences essentielles de sécurité, et qu’ils ont subi avec succès les procédures requises d’évaluation de la conformité.
-2 La
-
-déclaration de conformité doit contenir les indications mentionnées dans
+2 La déclaration de conformité doit contenir les indications mentionnées dans
 l’annexe 5.
+
 Art. 14
 
 Matériaux
@@ -838,7 +843,8 @@ d’une évaluation particulière (annexe 1, ch. 4.2.2, let. c).
 
 2 Les matériaux satisfaisant aux normes techniques indiquées à l’art. 6 ou béné-
 
-ficiant d’une approbation de matériaux sont présumés conformes aux exigences essentielles en matière de sécurité visées à l’annexe 1.
+ficiant d’une approbation de matériaux sont présumés conformes aux exigences
+essentielles en matière de sécurité visées à l’annexe 1.
 Art. 15
 
 Approbation des matériaux
@@ -859,14 +865,17 @@ Equipements sous pression
 819.121
 
 3 L’organisme d’évaluation définit les examens et essais appropriés permettant de
+
 certifier la conformité des types de matériaux aux exigences correspondantes; il les
 effectue ou les fait effectuer; dans le cas de matériaux reconnus d’usage sûr avant
 l’entrée en vigueur de la présente ordonnance, l’organisme d’évaluation tient compte
 des données existantes pour certifier cette conformité.
 4 Avant de délivrer une approbation des matériaux, l’organisme d’évaluation de la
-conformité informe le seco en lui communiquant les éléments pertinents.
-5 L’organisme d’évaluation de la conformité qui a délivré l’approbation de matériaux retire cette approbation
 
+conformité informe le SECO en lui communiquant les éléments pertinents.
+5 L’organisme d’évaluation de la conformité qui a délivré l’approbation de maté-
+
+riaux retire cette approbation
 a.
 
 lorsqu’il constate que ladite approbation n’aurait pas dû être délivrée; ou
@@ -876,7 +885,7 @@ b.
 lorsque le type de matériau est couvert par une norme technique visée à
 l’art. 6.
 
-6 Il informe immédiatement le seco de tout retrait d’une approbation.
+6 Il informe immédiatement le SECO de tout retrait d’une approbation.
 
 Art. 16
 
@@ -888,7 +897,7 @@ domaine:
 a.
 
 être accrédités conformément à l’ordonnance du 17 juin 1996 sur
-l’accréditation et la désignation22;
+l’accréditation et la désignation25;
 
 b.
 
@@ -910,7 +919,9 @@ Services d’inspection des utilisateurs
 conformité que pour les équipements sous pression et ensembles utilisés dans leur
 propre entreprise. Concernant l’évaluation de la conformité, seules les procédures
 des modules A1, C1, F et G visées à l’annexe III sont autorisées.
-2 L’annexe 4 mentionne les critères régissant la désignation des services d’inspection des utilisateurs.
+2 L’annexe
+
+4 mentionne les critères régissant la désignation des services d’inspection des utilisateurs.
 
 Section 4
 
@@ -923,7 +934,7 @@ Dossier technique
 1 Afin de justifier que les exigences essentielles en matière de sécurité sont satis-
 
 faites, le fabricant ou le responsable de la mise en circulation d’un équipement sous
-22
+25
 
 RS 946.512
 
@@ -943,8 +954,10 @@ Art. 19
 Langue de rédaction de la documentation et de communication des
 renseignements
 
-Les documents et la correspondance relatifs à l’évaluation de la conformité, à la déclaration de conformité et à la documentation technique sont rédigés dans l’une des
-langues officielles ou en anglais. Il en va de même des renseignements fournis oralement par le fabricant sur la documentation.
+Les documents et la correspondance relatifs à l’évaluation de la conformité, à la
+déclaration de conformité et à la documentation technique sont rédigés dans l’une
+des langues officielles ou en anglais. Il en va de même des renseignements fournis
+oralement par le fabricant sur la documentation.
 Art. 20
 
 Notices
@@ -969,7 +982,7 @@ Compétence et participation d’autres autorités et organisations
 
 1 La compétence et la participation d’autres autorités et organisations en matière de
 
-contrôle ultérieur sont fondées sur les art. 11 et 12 OSIT23.
+contrôle ultérieur sont fondées sur les art. 11 et 12 OSIT26.
 2 Si des composants ou des installations électriques sont concernés, la compétence
 
 relève alors de la loi sur les installations électriques.
@@ -977,11 +990,11 @@ Art. 23
 
 Tâches, compétences et mesures prises par les organes de contrôle
 
-Les art. 13 et 13a OSIT24 régissent les tâches, les compétences et les mesures prises
+Les art. 13 et 13a OSIT27 régissent les tâches, les compétences et les mesures prises
 par les organes de contrôle.
 
-23
-24
+26
+27
 
 14
 
@@ -1003,24 +1016,29 @@ Disposition transitoire
 1 Les générateurs de vapeur et récipients de vapeur conformes à l’ordonnance du
 
 9 avril 1925 concernant l’installation et l’exploitation des générateurs de vapeur et
-des récipients de vapeur25 ainsi que les récipients sous pression conformes à
-l’ordonnance du 19 mars 1938 concernant l’installation et l’exploitation des récipients sous pression26 qui répondent au droit antérieur peuvent être mis en circulation jusqu’au 30 juin 2005.
-2 Pour l’installation et l’exploitation des équipement sous pression mis en circulation aux termes de cette ordonnance, les dispositions de l’ordonnance concernant
+des récipients de vapeur28 ainsi que les récipients sous pression conformes à
+l’ordonnance du 19 mars 1938 concernant l’installation et l’exploitation des récipients sous pression29 qui répondent au droit antérieur peuvent être mis en circulation jusqu’au 30 juin 2005.
+2 Pour l’installation et l’exploitation des équipement sous pression mis en circulation
+
+aux termes de cette ordonnance, les dispositions de l’ordonnance concernant
 l’installation et l’exploitation des générateurs de vapeur et des récipients de vapeur
 et de l’ordonnance concernant l’installation et l’exploitation des récipients sous
 pression sont applicables.
-
 Art. 25
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2003.
 
-25
-26
+28
 
-RS 832.312.11
-RS 832.312.12
+29
+
+[RS 8 383; RO 1974 1381, 1999 704, 2006 2437. RO 2007 2943 art. 17 al. 1 let. a]. Voir
+actuellement l’O du 15 juin 2007 relative à l’utilisation des équipements sous pression
+(RS 832.312.12).
+[RS 8 402; RO 2006 2437. RO 2007 2943 art. 17 al. 1 let. b]. Voir actuellement l’O du
+15 juin 2007 relative à l’utilisation des équipements sous pression (RS 832.312.12).
 
 15
 
@@ -1114,8 +1132,7 @@ Conception pour une résistance appropriée
 2.2.1
 
 Les équipements sous pression doivent être conçus pour supporter des charges correspondant à l’usage envisagé, ainsi que pour d’autres conditions de
-fonctionnement raisonnablement prévisibles. Sont notamment pris en
-compte les facteurs suivants:
+fonctionnement raisonnablement prévisibles. Sont notamment pris en compte les facteurs suivants:
 a. les pressions interne et externe;
 b. les températures ambiante et de service;
 c. la pression statique et la masse du contenu dans les conditions d’emploi
@@ -1136,8 +1153,9 @@ a. en règle générale, une méthode de calcul telle que décrite au ch. 2.2.3 
 complétée si nécessaire par une méthode expérimentale de conception
 telle que décrite au ch. 2.2.4; ou
 b. une méthode expérimentale de conception sans calcul, telle que décrite
-au ch. 2.2.4, lorsque le produit de la pression maximale admissible
-PS × V est inférieur à 6000 bars × litres ou le produit PS × DN inférieur à 3000 bars.
+au ch. 2.2.4, lorsque le produit de la pression maximale admissible PS ×
+V est inférieur à 6000 bars × litres ou le produit PS × DN inférieur à
+3000 bars.
 
 2.2.3
 
@@ -1145,7 +1163,7 @@ Méthode de calcul:
 a. pour le confinement de la pression et autres charges:
 Les contraintes admissibles des équipements sous pression doivent être
 limitées eu égard aux défaillances raisonnablement prévisibles dans les
-conditions de fonctionnement. À cet effet, il y a lieu d’appliquer des
+conditions de fonctionnement. A cet effet, il y a lieu d’appliquer des
 facteurs de sécurité permettant d’éliminer entièrement toutes les incertitudes découlant de la fabrication, des conditions réelles d’utilisation,
 des contraintes, des modèles de calcul ainsi que des propriétés et du
 comportement du matériau.
@@ -1156,14 +1174,14 @@ méthodes suivantes, comme approprié, si nécessaire à titre de complément ou
 – conception par formules
 – conception par analyse
 – conception par mécanique de la rupture
-
 17
 
 819.121
+b.
+
+18
 
 Lutte contre les accidents
-
-b.
 
 pour la résistance:
 La résistance de l’équipement sous pression considéré doit être établie
@@ -1181,10 +1199,8 @@ adéquates.
 dans des conditions de fonctionnement raisonnablement prévisibles de l’équipement.
 – Les contraintes maximales et les pointes de concentration de contraintes doivent être maintenues dans des limites sûres.
 – Les calculs de confinement de la pression doivent utiliser les
-valeurs adéquates des propriétés du matériau, fondées sur des
-données démontrées, compte tenu des dispositions énoncées au
-ch. 4 ainsi que des facteurs de sécurité adéquats. Selon le cas, les
-caractéristiques du matériau à prendre en compte comprennent:
+valeurs adéquates des propriétés du matériau, fondées sur des données démontrées, compte tenu des dispositions énoncées au ch. 4
+ainsi que des facteurs de sécurité adéquats. Selon le cas, les caractéristiques du matériau à prendre en compte comprennent:
 – la limite d’élasticité, à 0,2 % ou, selon le cas, à 1,0 %, à la
 température de calcul
 – la résistance à la traction
@@ -1203,9 +1219,8 @@ dégradation raisonnablement prévisibles (notamment la corrosion,
 le fluage, la fatigue) correspondant à l’usage auquel l’équipement
 est destiné. Les instructions visées au ch. 3.4 doivent attirer
 l’attention sur les caractéristiques de la conception qui sont déterminantes pour la durée de vie de l’équipement telles que:
-– pour le fluage: le nombre théorique d’heures de fonctionnement à des températures déterminées
-
-18
+– pour le fluage: le nombre théorique d’heures de
+fonctionnement à des températures déterminées
 
 Equipements sous pression
 
@@ -1221,16 +1236,15 @@ pour la fatigue: le nombre théorique de cycles à des niveaux
 de contrainte déterminés
 – pour la corrosion: la tolérance de corrosion théorique
 pour la stabilité:
-Lorsque l’épaisseur calculée ne permet pas d’obtenir une stabilité
-structurelle suffisante, il convient de prendre les mesures nécessaires
-pour y remédier, compte tenu des risques liés au transport et à la
-manutention.
+Lorsque l’épaisseur calculée ne permet pas d’obtenir une stabilité structurelle suffisante, il convient de prendre les mesures nécessaires pour y
+remédier, compte tenu des risques liés au transport et à la manutention.
 
 Méthode expérimentale de conception
 La conception de l’équipement peut être validée, en tout ou en partie, par un
 programme d’essais portant sur un échantillon représentatif de l’équipement
 ou de la famille d’équipements.
-Le programme d’essais doit être clairement défini avant les essais et être accepté par l’organisme d’évaluation de la conformité chargé du module
+Le programme d’essais doit être clairement défini avant les essais et être
+accepté par l’organisme d’évaluation de la conformité chargé du module
 d’évaluation de la conception, lorsqu’il existe.
 Ce programme doit définir les conditions d’essais et les critères
 d’acceptation et de refus. Les valeurs exactes des dimensions essentielles et
@@ -1249,12 +1263,6 @@ l’équipement, par exemple: durée de service à des températures spécifiée
 c. Lorsque c’est nécessaire, des essais complémentaires relatifs à d’autres
 facteurs d’environnement particuliers visés au ch. 2.2.1 tels que corrosion, agressions extérieures, etc.
 
-19
-
-819.121
-
-Lutte contre les accidents
-
 2.3
 
 Dispositions visant à assurer la sécurité de la manutention et
@@ -1265,11 +1273,22 @@ du fonctionnement
 Le mode de fonctionnement des équipements sous pression doit exclure tout
 risque raisonnablement prévisible du fait de leur utilisation. Une attention
 particulière doit être apportée selon le cas, si approprié:
-a. aux dispositifs de fermeture et d’ouverture;
-b. aux émissions dangereuses provenant des soupapes de sûreté;
-c. aux dispositifs d’interdiction d’accès physique tant que règne la pression ou le vide;
-d. à la température de surface, en tenant compte de l’utilisation envisagée;
-e. à la décomposition des fluides instables.
+19
+
+819.121
+a.
+b.
+c.
+d.
+e.
+
+Lutte contre les accidents
+
+aux dispositifs de fermeture et d’ouverture;
+aux émissions dangereuses provenant des soupapes de sûreté;
+aux dispositifs d’interdiction d’accès physique tant que règne la pression ou le vide;
+à la température de surface, en tenant compte de l’utilisation envisagée;
+à la décomposition des fluides instables.
 
 2.3.2
 
@@ -1313,19 +1332,20 @@ Tous les états de fonctionnement et d’essai, notamment des essais de
 pression, doivent être envisagés;
 b. pour permettre le nettoyage, le contrôle et l’entretien en sécurité.
 
+2.6
+
+Corrosion et autres attaques chimiques
+Au besoin, une surépaisseur ou une protection appropriée contre la corrosion
+ou contre d’autres attaques chimiques doivent être prévues, en tenant dûment
+compte de l’utilisation envisagée et raisonnablement prévisible.
+
 20
 
 Equipements sous pression
 
-2.6
+2.7
 
 819.121
-
-Corrosion et autres attaques chimiques
-Au besoin, une surépaisseur ou une protection appropriée contre la corrosion ou contre d’autres attaques chimiques doivent être prévues, en tenant
-dûment compte de l’utilisation envisagée et raisonnablement prévisible.
-
-2.7
 
 Usure
 Lorsque l’équipement risque d’être soumis à une érosion ou à une abrasion
@@ -1335,8 +1355,7 @@ prévoyant des surépaisseurs, ou par l’utilisation de chemises intérieures
 ou de revêtements;
 b. permettre le remplacement des pièces les plus touchées;
 c. attirer l’attention, dans les instructions visées au ch. 3.4, sur les mesures
-à mettre en œuvre pour que l’utilisation de l’équipement puisse se
-poursuivre sans danger.
+à mettre en œuvre pour que l’utilisation de l’équipement puisse se poursuivre sans danger.
 
 2.8
 
@@ -1364,21 +1383,14 @@ b. l’instabilité des équipements sous pression.
 2.9.2
 
 lors de la vidange:
+l’échappement incontrôlé du fluide sous pression;
 
 2.9.3
 
 tant lors du remplissage que de la vidange:
-
-l’échappement incontrôlé du fluide sous pression;
 les connexions et déconnexions présentant des risques.
 
-21
-
-819.121
-
 2.10
-
-Lutte contre les accidents
 
 Protection contre le dépassement des limites admissibles des équipements
 sous pression
@@ -1390,6 +1402,13 @@ intégrés dans l’ensemble.
 2.10.2 Le dispositif adéquat ou la combinaison des dispositifs adéquats doit être
 déterminée en fonction des particularités de l’équipement ou de l’ensemble
 et de ses conditions de fonctionnement.
+
+21
+
+819.121
+
+Lutte contre les accidents
+
 2.10.3 Les dispositifs de protection et leurs combinaisons comprennent:
 a. les accessoires de sécurité;
 b. selon le cas, des dispositifs de contrôle appropriés, tels que des indicateurs ou des alarmes, permettant que soient prises, automatiquement ou
@@ -1416,21 +1435,16 @@ de sécurité et compatible avec la fonction de mesure.
 
 Feu extérieur
 Au besoin, les équipements sous pression doivent être conçus et, le cas
-échéant, être équipés des accessoires appropriés ou prévus pour en être
-équipés, pour satisfaire aux exigences relatives à la limitation des dommages
-en cas de feu externe, compte tenu, notamment, de l’utilisation à laquelle ils
+échéant, être équipés des accessoires appropriés ou prévus pour en être équipés, pour satisfaire aux exigences relatives à la limitation des dommages en
+cas de feu externe, compte tenu, notamment, de l’utilisation à laquelle ils
 sont destinés.
 
-22
-
-Equipements sous pression
-
 3
-3.1
-
-819.121
 
 Fabrication
+
+3.1
+
 Processus de fabrication
 Le fabricant doit veiller à la bonne exécution des dispositions prises au stade
 de la conception en appliquant les techniques et les méthodes appropriées,
@@ -1443,7 +1457,13 @@ La préparation des composants (par exemple, le formage et le chanfreinage)
 ne doit pas engendrer de défauts, de fissures ou de modifications des propriétés mécaniques susceptibles de nuire à la sécurité de l’équipement sous
 pression.
 
+22
+
+Equipements sous pression
+
 3.1.2
+
+819.121
 
 Assemblages permanents
 Les assemblages permanents et les zones adjacentes doivent être exempts de
@@ -1476,13 +1496,7 @@ Traitement thermique
 Lorsqu’il existe un risque que le processus de fabrication modifie des propriétés du matériau dans une mesure qui compromettrait l’intégrité de
 l’équipement sous pression, un traitement thermique adapté doit être appliqué à l’étape appropriée de la fabrication.
 
-23
-
-819.121
-
 3.1.5
-
-Lutte contre les accidents
 
 Traçabilité
 Des procédures adéquates doivent être établies et maintenues pour
@@ -1497,7 +1511,12 @@ Vérification finale
 Les équipements sous pression doivent être soumis à la vérification finale
 telle que décrite ci-après:
 
+23
+
+819.121
 3.2.1
+
+Lutte contre les accidents
 
 Examen final
 Les équipements sous pression doivent être soumis à un examen final destiné à vérifier, visuellement et par contrôle des documents d’accompagnement, le respect des exigences de l’ordonnance. Il peut être tenu compte, en
@@ -1536,25 +1555,14 @@ fournies:
 
 3.3.1
 
-24
-
 pour tous les équipements sous pression:
 a. les nom et adresse du responsable de la mise en circulation ou toutes
 indications permettant de l’identifier;
 b. l’année de fabrication;
-
-Equipements sous pression
-
-c.
-
-d.
-
-819.121
-
-l’identification de l’équipement sous pression en fonction de sa nature,
+c. l’identification de l’équipement sous pression en fonction de sa nature,
 par exemple le type, l’identification de la série ou du lot, et le numéro
 de fabrication;
-les limites essentielles maximales/minimales admissibles.
+d. les limites essentielles maximales/minimales admissibles.
 
 3.3.2
 
@@ -1562,15 +1570,32 @@ Seront fournies, selon le type de l’équipement sous pression, des information
 périodique, telles que:
 a. le volume V de l’équipement sous pression, exprimé en I;
 b. la dimension nominale de la tuyauterie DN;
-c. la pression d’essai PT appliquée, exprimée en bar, et la date;
-d. la pression de début de déclenchement du dispositif de sécurité, exprimée en bar;
-e. la puissance de l’équipement sous pression, exprimée en kW;
-f. la tension d’alimentation, exprimée en V (volts);
-g. l’usage prévu;
-h. le taux de chargement, exprimé en kg/l;
-i. la masse de remplissage maximale, exprimée en kg;
-j. la tare, exprimée en kg;
-k. le groupe de produits.
+
+24
+
+Equipements sous pression
+
+c.
+d.
+e.
+f.
+g.
+h.
+i.
+j.
+k.
+
+819.121
+
+la pression d’essai PT appliquée, exprimée en bar, et la date;
+la pression de début de déclenchement du dispositif de sécurité, exprimée en bar;
+la puissance de l’équipement sous pression, exprimée en kW;
+la tension d’alimentation, exprimée en V (volts);
+l’usage prévu;
+le taux de chargement, exprimé en kg/l;
+la masse de remplissage maximale, exprimée en kg;
+la tare, exprimée en kg;
+le groupe de produits.
 
 3.3.3
 
@@ -1590,12 +1615,6 @@ accessoires, l’information visée au ch. 3.3.2 peut être indiquée sur une
 c. Une étiquette ou tout autre moyen adéquat peut être utilisé pour
 l’identification de la masse de remplissage et pour indiquer les avertissements visés au ch. 3.3.3, pour autant qu’elle reste lisible pendant le
 laps de temps approprié.
-
-25
-
-819.121
-
-Lutte contre les accidents
 
 3.4
 
@@ -1619,6 +1638,12 @@ l’équipement sous pression en application du ch. 3.3, à l’exception de
 l’identification de la série, et doit être accompagnée, le cas échéant, de la
 documentation technique ainsi que des plans et schémas nécessaires a une
 bonne compréhension de ces instructions.
+
+25
+
+819.121
+
+Lutte contre les accidents
 
 3.4.3
 
@@ -1666,12 +1691,6 @@ Ils doivent convenir aux méthodes de transformation prévues.
 Ils doivent être choisis de façon à éviter des effets négatifs significatifs
 quand des matériaux différents sont assemblés.
 
-26
-
-Equipements sous pression
-
-819.121
-
 4.2
 4.2.1
 
@@ -1698,6 +1717,12 @@ charge des procédures d’évaluation de la conformité de l’équipement sous
 pression.
 
 4.3
+26
+
+Equipements sous pression
+
+819.121
+
 4.3.1
 
 Le fabricant de l’équipement doit prendre les mesures appropriées pour
@@ -1709,8 +1734,7 @@ matériaux.
 4.3.2
 
 Pour les parties principales sous pression des équipements des catégories II,
-III et IV, l’attestation selon ch. 4.3.1 doit être un certificat avec contrôle
-spécifique sur produit.
+III et IV, l’attestation selon ch. 4.3.1 doit être un certificat avec contrôle spécifique sur produit.
 
 4.3.3
 
@@ -1736,17 +1760,10 @@ Font partie de cette catégorie d’équipements sous pression:
 a. de traitement de l’eau d’alimentation, d’alimentation en combustible;
 b. les appareils de chauffage à des fins industrielles utilisant d’autres fluides que la vapeur et l’eau surchauffée qui relèvent de l’art. 5, let. a et b,
 tels que les dispositifs de chauffage pour les industries chimiques et
-27
-
-819.121
-
-Lutte contre les accidents
-
 autres industries comparables, les équipements sous pression pour le
 traitement des denrées alimentaires.
-5.1.2
 
-5.2
+5.1.2
 
 Ces équipements sous pression sont calculés, conçus et construits de façon à
 éviter ou à réduire les risques d’une perte de confinement significative due à
@@ -1758,9 +1775,18 @@ b. des chiffres de prélèvement soient prévus lorsque nécessaire pour évalue
 la corrosion;
 c. des dispositions appropriées soient prises pour supprimer les risques de
 dommages dus aux dépôts;
-d. des moyens sûrs soient prévus pour l’évacuation de la chaleur résiduelle après l’arrêt;
+d. des moyens sûrs soient prévus pour l’évacuation de la chaleur résiduelle
+après l’arrêt;
 e. des dispositions soient prévues pour éviter une accumulation dangereuse de mélanges inflammables de combustibles et d’air ou un retour
 de flamme.
+27
+
+819.121
+
+5.2
+
+Lutte contre les accidents
+
 Tuyauterie au sens de l’art. 5, al. 2, let. d et e
 La conception et la construction doivent garantir:
 a. que le risque de surcharge dû à des jeux excessifs ou à des forces excessives, par exemple au niveau des brides, des raccordements, des soufflets et des tuyaux flexibles, est contrôlé de manière adéquate par des
@@ -1769,8 +1795,8 @@ b. que dans les cas où il existe un risque de condensation à l’intérieur de
 tuyaux pour fluides gazeux, le drainage et l’élimination des dépôts dans
 les chiffres bas sont prévus afin d’éviter les coups de bélier ou la corrosion;
 c. que les dégâts potentiels provoqués par la turbulence et les tourbillons
-sont dûment pris en compte. Les dispositions pertinentes du ch. 2.7
-sont applicables;
+sont dûment pris en compte. Les dispositions pertinentes du ch. 2.7 sont
+applicables;
 d. que le risque de fatigue dû aux vibrations dans les tuyaux est correctement pris en compte;
 e. que lorsque la tuyauterie contient des fluides du groupe 1, des moyens
 appropriés sont prévus pour isoler les tuyauteries d’expédition qui présentent des risques significatifs du fait de leur dimension;
@@ -1780,20 +1806,14 @@ du fluide contenu;
 g. que l’emplacement et le trajet des tuyauteries et des conduites souterraines sont au moins enregistrés dans la documentation technique afin
 de faciliter l’entretien, l’inspection ou la réparation en toute sécurité.
 
-28
-
-Equipements sous pression
-
 6
-
-819.121
 
 Exigences quantitatives particulières pour certains équipements
 sous pression
-Les dispositions ci-après sont applicables en règle générale. Toutefois, lorsqu’elles ne sont pas appliquées, y compris dans les cas où les matériaux ne
-sont pas spécifiquement visés et où les normes techniques à l’art. 6 ne sont
-pas appliquées, le fabricant doit justifier de la mise en œuvre de dispositions
-appropriées permettant d’obtenir un niveau de sécurité global équivalent.
+Les dispositions ci-après sont applicables en règle générale. Toutefois,
+lorsqu’elles ne sont pas appliquées, y compris dans les cas où les matériaux
+ne sont pas spécifiquement visés et où les normes techniques à l’art. 6 ne
+sont pas appliquées, le fabricant doit justifier de la mise en œuvre de dispositions appropriées permettant d’obtenir un niveau de sécurité global équivalent.
 
 6.1
 
@@ -1808,8 +1828,18 @@ selon le cas, de:
 limites inférieure et supérieure d’écoulement;
 – la limite conventionnelle d’élasticité à 1,0 % pour l’acier austénitique et l’aluminium non allié;
 – la limite conventionnelle d’élasticité à 0,2 % dans les autres cas
-b. Rm,20 désigne la valeur minimum de la résistance à la traction à 20 C;
-c. Rm,t désigne la résistance à la traction à la température de calcul.
+
+28
+
+Equipements sous pression
+
+b.
+c.
+
+819.121
+
+Rm,20 désigne la valeur minimum de la résistance à la traction à 20 C;
+Rm,t désigne la résistance à la traction à la température de calcul.
 
 6.1.2
 
@@ -1839,15 +1869,7 @@ a. pour les équipements faisant l’objet de contrôles destructifs et non dest
 de défauts significatifs: 1;
 b. pour les équipements faisant l’objet de contrôles non destructifs par
 sondage: 0,85;
-29
-
-819.121
-
-Lutte contre les accidents
-
-c.
-
-pour les équipements ne faisant pas l’objet de contrôles non destructifs
+c. pour les équipements ne faisant pas l’objet de contrôles non destructifs
 autres qu’une inspection visuelle: 0,7.
 
 6.2.2
@@ -1865,11 +1887,22 @@ pression maximale admissible.
 6.4
 
 Pression d’épreuve hydrostatique
-Pour les équipements sous pression, la pression d’épreuve hydrostatique visée au ch. 3.2.2 doit être égale à la plus élevée des valeurs suivantes:
-a. la pression correspondant au chargement maximal que peut supporter
-l’équipement en service compte tenu de sa pression maximale admissible et de sa température maximale admissible, multipliée par le coefficient 1,25; ou
-b. la pression maximale admissible multipliée par le coefficient 1,43.
+Pour les équipements sous pression, la pression d’épreuve hydrostatique
+visée au ch. 3.2.2 doit être égale à la plus élevée des valeurs suivantes:
 
+29
+
+819.121
+
+Lutte contre les accidents
+
+a.
+
+la pression correspondant au chargement maximal que peut supporter
+l’équipement en service compte tenu de sa pression maximale admissible et de sa température maximale admissible, multipliée par le coefficient 1,25; ou
+la pression maximale admissible multipliée par le coefficient 1,43.
+
+b.
 6.5
 
 Caractéristiques des matériaux
@@ -1886,7 +1919,6 @@ la plus basse température de fonctionnement prévue.
 Equipements sous pression
 
 819.121
-
 Annexe 2
 (art. 5, al. 2)
 
@@ -2015,6 +2047,7 @@ PS = 3000
 3000
 
 III
+
 PS = 1000
 
 V=1L
@@ -2035,22 +2068,19 @@ PS
 =
 
 V
+=
 
 00
 30
 
 x
-=
-
 PS
 
+00
 10
 
-V
-
-00
-
 x
+V
 
 IV
 
@@ -2135,11 +2165,13 @@ V
 20
 
 PS = 10 bar
+
 10
 
 I
 1
 PS = 0.5 bar
+
 0,5
 
 0,1
@@ -2198,10 +2230,12 @@ V
 00
 
 PS = 10 bar
+
 10
 
 1
 PS = 0.5 bar
+
 0,5
 
 0,1
@@ -2246,16 +2280,28 @@ IV
 
 100
 PS = 32 bar
+
 PS
 x
 V
 
+10
+
+=
+
+PS
+V
+
+x
+
 =
 
 V
-50
 
 0
+
+50
+
 20
 
 =
@@ -2267,25 +2313,15 @@ V = 1000 L
 00
 30
 
-V
-
 x
+
+PS
 
 II
 
 I
 
 1
-
-=
-
-x
-
-PS
-
-PS
-
-10
 
 PS = 0.5 bar
 
@@ -2336,12 +2372,11 @@ II
 
 =
 
-=
 35
 
 00
 
-N
+=
 
 10
 
@@ -2355,6 +2390,7 @@ DN = 100
 
 10
 
+N
 xD
 PS
 
@@ -2481,16 +2517,15 @@ II
 
 100
 
-PS
-
 PS = 10 bar
 
+PS
 x
-D
 
 10
 
 N
+D
 =
 00
 20
@@ -2499,6 +2534,7 @@ I
 
 1
 PS = 0,5 bar
+
 0,5
 
 0,1
@@ -2545,8 +2581,7 @@ PS
 PS = 10 bar
 
 x
-D
-N
+DN
 =
 
 10
@@ -2560,7 +2595,6 @@ PS = 0.5 bar
 0,5
 
 0,1
-DN
 0,1
 
 40
@@ -2575,23 +2609,24 @@ DN
 
 10000
 
+DN
+
 Equipements sous pression
 
 819.121
-
 Annexe 3
 (art. 9, al. 1)
 
 Procédures d’évaluation de conformité
-Les obligations découlant des dispositions énoncées dans la présente annexe pour
-les équipements sous pression s’appliquent également aux ensembles.
+Les obligations découlant des dispositions énoncées dans la présente annexe pour les
+équipements sous pression s’appliquent également aux ensembles.
 
 Module A (contrôle interne de la fabrication)
 1
 
-Le présent module décrit la procédure par laquelle le fabricant, assure et déclare que l’équipement sous pression satisfait aux exigences de l’ordonnance
-qui lui sont applicables. Le fabricant établit par écrit une déclaration de
-conformité.
+Le présent module décrit la procédure par laquelle le fabricant, assure et
+déclare que l’équipement sous pression satisfait aux exigences de l’ordonnance qui lui sont applicables. Le fabricant établit par écrit une déclaration
+de conformité.
 
 2
 
@@ -2623,7 +2658,8 @@ avec la documentation technique, une copie de la déclaration de conformité.
 
 5
 
-Le fabricant prend toutes les mesures nécessaires pour que le procédé de fabrication assure la conformité de l’équipement sous pression fabriqué avec
+Le fabricant prend toutes les mesures nécessaires pour que le procédé de
+fabrication assure la conformité de l’équipement sous pression fabriqué avec
 la documentation technique visée au ch. 2 et avec les exigences de l’ordonnance qui lui sont applicables.
 
 41
@@ -2672,7 +2708,8 @@ b. une déclaration écrite spécifiant que la même demande n’a pas été
 introduite auprès d’un autre organisme d’évaluation de la conformité;
 c. la documentation technique décrite au ch. 3.
 Le demandeur met à la disposition de l’organisme d’évaluation de la conformité un exemplaire représentatif de la production concernée, ci-après
-dénommé «type». L’organisme d’évaluation de la conformité peut en demander d’autres exemplaires si le programme d’essais le requiert.
+dénommé «type». L’organisme d’évaluation de la conformité peut en
+demander d’autres exemplaires si le programme d’essais le requiert.
 Un type peut couvrir plusieurs versions de l’équipement sous pression pour
 autant que les différences entre les versions n’affectent pas le niveau de
 sécurité.
@@ -2681,9 +2718,9 @@ sécurité.
 
 Equipements sous pression
 
-3
-
 819.121
+
+3
 
 La documentation technique doit permettre l’évaluation de la conformité de
 l’équipement sous pression avec les exigences de l’ordonnance qui lui sont
@@ -2717,7 +2754,8 @@ s’appuie pas sur les dispositions desdites normes.
 4.2
 
 Il est en particulier chargé des tâches suivantes:
-a. Il examine la documentation technique en ce qui concerne la conception ainsi que les procédés de fabrication.
+a. Il examine la documentation technique en ce qui concerne la conception
+ainsi que les procédés de fabrication.
 b. Il évalue les matériaux utilisés lorsque ceux-ci ne sont pas conformes
 aux normes techniques visée à l’art. 6 applicables ou à une approbation
 de matériaux pour équipements sous pression et vérifie le certificat par
@@ -2750,7 +2788,8 @@ pertinentes, celles-ci ont réellement été appliquées.
 
 4.5
 
-Il convient avec le demandeur de l’endroit où les contrôles et les essais nécessaires seront effectués.
+Il convient avec le demandeur de l’endroit où les contrôles et les essais
+nécessaires seront effectués.
 
 5
 
@@ -2776,7 +2815,7 @@ type.
 
 7
 
-Chaque organisme d’évaluation de la conformité communique au seco les
+Chaque organisme d’évaluation de la conformité communique au SECO les
 informations utiles concernant les attestations d’examen de type qu’il a retirées et, sur demande, celles qu’il a délivrées.
 Chaque organisme d’évaluation de la conformité doit communiquer également aux autres organismes d’évaluation de la conformité les informations
 utiles concernant les attestations d’examen de type qu’il a retirées ou refusées.
@@ -2785,8 +2824,7 @@ utiles concernant les attestations d’examen de type qu’il a retirées ou ref
 
 Les autres organismes d’évaluation de la conformité peuvent obtenir copie
 des attestations d’examen de type et/ou de leurs compléments. Les annexes
-des attestations sont tenues à la disposition des autres organismes
-d’évaluation de la conformité.
+des attestations sont tenues à la disposition des autres organismes d’évaluation de la conformité.
 
 9
 
@@ -2888,10 +2926,9 @@ réellement été appliquées.
 5
 
 Lorsque la conception est conforme aux dispositions applicables de
-l’ordonnance, l’organisme d’évaluation de la conformité délivre une attestation d’examen de la conception au demandeur. L’attestation contient les
-nom et adresse du demandeur, les conclusions de l’examen, les conditions
-de sa validité, les données nécessaires à l’identification de la conception
-approuvée.
+l’ordonnance, l’organisme d’évaluation de la conformité délivre une attestation d’examen de la conception au demandeur. L’attestation contient les nom
+et adresse du demandeur, les conclusions de l’examen, les conditions de sa
+validité, les données nécessaires à l’identification de la conception approuvée.
 Une liste des parties pertinentes de la documentation technique est annexée à
 l’attestation et une copie en est conservée par l’organisme d’évaluation de la
 conformité.
@@ -2906,10 +2943,8 @@ Le demandeur informe l’organisme d’évaluation de la conformité, qui
 détient la documentation technique relative à l’attestation d’examen de la
 conception de toutes les modifications apportées à la conception approuvée,
 qui doivent faire l’objet d’une nouvelle approbation lorsqu’elles peuvent
-remettre en cause la conformité de l’équipement sous pression avec les
-exigences essentielles ou les conditions d’utilisation prévues. Cette nouvelle
-approbation est délivrée sous la forme d’un complément à l’attestation
-initiale d’examen de la conception.
+remettre en cause la conformité de l’équipement sous pression avec les exigences essentielles ou les conditions d’utilisation prévues. Cette nouvelle
+approbation est délivrée sous la forme d’un complément à l’attestation initiale d’examen de la conception.
 
 Equipements sous pression
 
@@ -2917,7 +2952,7 @@ Equipements sous pression
 
 819.121
 
-Chaque organisme d’évaluation de la conformité communique au seco les
+Chaque organisme d’évaluation de la conformité communique au SECO les
 informations utiles concernant les attestations d’examen de la conception
 qu’il a retirées et, sur demande, celles qu’il a délivrées.
 Chaque organisme d’évaluation de la conformité doit communiquer également aux autres organismes d’évaluation de la conformité les informations
@@ -2948,12 +2983,12 @@ Module C1 (conformité au type)
 Le présent module décrit la partie de la procédure par laquelle le fabricant de
 l’équipement sous pression ou la personne responsable de la mise en circulation assure et déclare que l’équipement sous pression est conforme au type
 décrit dans l’attestation d’examen de type et satisfait aux exigences de
-l’ordonnance qui lui sont applicables. Le fabricant établit par écrit une
-déclaration de conformité.
+l’ordonnance qui lui sont applicables. Le fabricant établit par écrit une déclaration de conformité.
 
 2
 
-Le fabricant prend toutes les mesures nécessaires pour que le procédé de fabrication assure la conformité de l’équipement sous pression fabriqué avec
+Le fabricant prend toutes les mesures nécessaires pour que le procédé de
+fabrication assure la conformité de l’équipement sous pression fabriqué avec
 le type décrit dans l’attestation d’examen de type et avec les exigences de
 l’ordonnance qui lui sont applicables.
 
@@ -2969,7 +3004,6 @@ circulation.
 47
 
 819.121
-
 4
 
 Lutte contre les accidents
@@ -2991,7 +3025,8 @@ sous pression.
 Module D (assurance qualité production)
 1
 
-Le présent module décrit la procédure par laquelle le fabricant assure et déclare que les équipements sous pression concernés sont conformes au type
+Le présent module décrit la procédure par laquelle le fabricant assure et
+déclare que les équipements sous pression concernés sont conformes au type
 décrit dans l’attestation d’examen de type, ou dans le certificat d’examen de
 la conception, et satisfont aux exigences de l’ordonnance qui leur sont applicables.
 Le fabricant établit par écrit une déclaration de conformité.
@@ -3118,9 +3153,8 @@ d. les conditions spéciales liées à l’approbation du système, le cas éch�
 e. des modifications significatives dans l’organisation de la fabrication,
 les mesures ou les techniques.
 A l’occasion de telles visites, l’organisme d’évaluation de la conformité
-peut, si nécessaire, effectuer ou faire effectuer des essais destinés à vérifier le
-bon fonctionnement du système de qualité. Il fournit au fabricant un rapport
-de visite et, s’il y a eu un essai, un rapport d’essai.
+peut, si nécessaire, effectuer ou faire effectuer des essais destinés à vérifier
+le bon fonctionnement du système de qualité. Il fournit au fabricant un rapport de visite et, s’il y a eu un essai, un rapport d’essai.
 
 5
 
@@ -3141,7 +3175,7 @@ Equipements sous pression
 
 819.121
 
-Chaque organisme d’évaluation de la conformité communique au seco les
+Chaque organisme d’évaluation de la conformité communique au SECO les
 informations utiles concernant les agréments de systèmes de qualité qu’il a
 retirés et, sur demande, ceux qu’il a délivrés.
 Chaque organisme d’évaluation de la conformité doit communiquer également aux autres organismes d’évaluation de la conformité les informations
@@ -3150,11 +3184,13 @@ utiles concernant les agréments de systèmes de qualité qu’il a retirés ou 
 Module D1 (assurance qualité production)
 1
 
-2
-
-Le présent module décrit la procédure par laquelle le fabricant assure et déclare que les équipements sous pression concernés satisfont aux exigences
+Le présent module décrit la procédure par laquelle le fabricant assure et
+déclare que les équipements sous pression concernés satisfont aux exigences
 de l’ordonnance qui leur sont applicables. Le fabricant établit par écrit une
 déclaration de conformité.
+
+2
+
 Le fabricant établit la documentation technique décrite ci-après:
 La documentation technique doit permettre d’évaluer la conformité de
 l’équipement sous pression avec les exigences correspondantes de l’ordonnance. Elle devra, dans la mesure nécessaire à cette évaluation, couvrir la
@@ -3193,7 +3229,6 @@ b. la documentation relative au système de qualité.
 51
 
 819.121
-
 4.2
 
 Lutte contre les accidents
@@ -3289,9 +3324,8 @@ d. les conditions spéciales liées à l’approbation du système, le cas éch�
 e. des modifications significatives dans l’organisation de la fabrication,
 les mesures ou les techniques.
 A l’occasion de telles visites, l’organisme d’évaluation de la conformité
-peut, si nécessaire, effectuer ou faire effectuer des essais destinés à vérifier le
-bon fonctionnement du système de qualité. Il fournit au fabricant un rapport
-de visite et, s’il y a eu un essai, un rapport d’essai.
+peut, si nécessaire, effectuer ou faire effectuer des essais destinés à vérifier
+le bon fonctionnement du système de qualité. Il fournit au fabricant un rapport de visite et, s’il y a eu un essai, un rapport d’essai.
 
 6
 
@@ -3312,18 +3346,21 @@ ch. 5.3 et 5.4.
 
 Lutte contre les accidents
 
-Chaque organisme d’évaluation de la conformité communique au seco les
+Chaque organisme d’évaluation de la conformité communique au SECO les
 informations utiles concernant les agréments de systèmes de qualité qu’il a
 retirés et, sur demande, ceux qu’il a délivrés.
 Chaque organisme d’évaluation de la conformité doit communiquer également aux autres organismes d’évaluation de la conformité les informations
-utiles concernant les agréments de systèmes de qualité qu’il a retirés ou refusés.
+utiles concernant les agréments de systèmes de qualité qu’il a retirés ou
+refusés.
 
 Module E (assurance qualité produits)
 1
 
-Le présent module décrit la procédure par laquelle le fabricant assure et déclare que les équipements sous pression sont conformes au type décrit dans
-l’attestation d’examen type et satisfont aux exigences de l’ordonnance qui
-lui sont applicables. Le fabricant établit par écrit une déclaration de conformité.
+Le présent module décrit la procédure par laquelle le fabricant assure et
+déclare que les équipements sous pression sont conformes au type décrit
+dans l’attestation d’examen type et satisfont aux exigences de l’ordonnance
+qui lui sont applicables. Le fabricant établit par écrit une déclaration de
+conformité.
 
 2
 
@@ -3351,10 +3388,8 @@ l’attestation d’examen de type.
 Dans le cadre du système de qualité, chaque équipement sous pression est
 examiné et les essais appropriés définis dans la ou les normes pertinentes
 visées à l’art. 6 ou des essais équivalents et, en particulier, la vérification
-finale visée au ch. 3.2 de l’annexe 1 sont effectués afin de vérifier sa
-conformité avec les exigences correspondantes de l’ordonnance. Tous les
-éléments, exigences et dispositions adoptés par le fabricant doivent figurer
-dans une documentation tenue de manière systématique et rationnelle sous la
+finale visée au ch. 3.2 de l’annexe 1 sont effectués afin de vérifier sa conformité avec les exigences correspondantes de l’ordonnance. Tous les éléments, exigences et dispositions adoptés par le fabricant doivent figurer dans
+une documentation tenue de manière systématique et rationnelle sous la
 forme de mesures, de procédures et d’instructions écrites. Cette documentation sur le système de qualité doit permettre une interprétation uniforme des
 programmes, des plans, des manuels et des dossiers de qualité. Elle comprend en particulier une description adéquate:
 a. des objectifs de qualité, de l’organigramme et des responsabilités et
@@ -3428,7 +3463,6 @@ est telle qu’une réévaluation complète est menée tous les trois ans.
 55
 
 819.121
-
 4.4
 
 Lutte contre les accidents
@@ -3445,9 +3479,8 @@ d. les conditions spéciales liées à l’approbation du système, le cas éch�
 e. des modifications significatives dans l’organisation de la fabrication,
 les mesures ou les techniques.
 A l’occasion de telles visites, l’organisme d’évaluation de la conformité
-peut, si nécessaire, effectuer ou faire effectuer des essais destinés à vérifier le
-bon fonctionnement du système de qualité. Il fournit au fabricant un rapport
-de visite et, s’il y a eu un essai, un rapport d’essai.
+peut, si nécessaire, effectuer ou faire effectuer des essais destinés à vérifier
+le bon fonctionnement du système de qualité. Il fournit au fabricant un rapport de visite et, s’il y a eu un essai, un rapport d’essai.
 
 5
 
@@ -3462,7 +3495,7 @@ ch. 4.3 et 4.4.
 
 6
 
-Chaque organisme d’évaluation de la conformité communique au seco les
+Chaque organisme d’évaluation de la conformité communique au SECO les
 informations utiles concernant les agréments de systèmes de qualité qu’il a
 retirés et, sur demande, ceux qu’il a délivrés.
 Chaque organisme d’évaluation de la conformité doit communiquer également aux autres organismes d’évaluation de la conformité les informations
@@ -3471,10 +3504,13 @@ utiles concernant les agréments de systèmes de qualité qu’il a retirés ou 
 Module E1 (assurance qualité produits)
 1
 
+Le présent module décrit la procédure par laquelle le fabricant assure et
+déclare que les équipements sous pression satisfont aux exigences de
+l’ordonnance qui leur sont applicables. Le fabricant établit par écrit une
+déclaration de conformité.
+
 2
 
-Le présent module décrit la procédure par laquelle le fabricant assure et déclare que les équipements sous pression satisfont aux exigences de l’ordonnance qui leur sont applicables. Le fabricant établit par écrit une
-déclaration de conformité.
 Le fabricant établit la documentation technique décrite ci-après.
 La documentation technique doit permettre d’évaluer la conformité de
 l’équipement sous pression avec les exigences correspondantes de l’ordonnance. Elle devra, dans la mesure nécessaire à cette évaluation, couvrir la
@@ -3492,8 +3528,9 @@ composants, sous-ensembles, circuits, etc.;
 c. les descriptions et explications nécessaires à la compréhension desdits
 plans et schémas et du fonctionnement de l’équipement sous pression;
 d. une liste des normes visées à l’art. 6, appliquées en tout ou en partie, et
-les descriptions des solutions retenues pour satisfaire aux exigences essentielles de l’ordonnance lorsque les normes visées à l’art. 6 n’ont pas
-été appliquées;
+les descriptions des solutions retenues pour satisfaire aux exigences
+essentielles de l’ordonnance lorsque les normes visées à l’art. 6 n’ont
+pas été appliquées;
 e. les résultats des calculs de conception réalisés, des contrôles effectués,
 etc.;
 f. les rapports d’essais.
@@ -3521,10 +3558,8 @@ b. la documentation relative au système de qualité.
 Dans le cadre du système de qualité, chaque équipement sous pression est
 examiné et les essais appropriés définis dans la ou les normes pertinentes
 visées à l’art. 6 ou des essais équivalents et, en particulier, la vérification
-finale visée au ch. 3.2 de l’annexe 1 sont effectués afin de vérifier sa
-conformité avec les exigences correspondantes de l’ordonnance. Tous les
-éléments, exigences et dispositions adoptés par le fabricant doivent figurer
-dans une documentation tenue de manière systématique et rationnelle sous la
+finale visée au ch. 3.2 de l’annexe 1 sont effectués afin de vérifier sa conformité avec les exigences correspondantes de l’ordonnance. Tous les éléments, exigences et dispositions adoptés par le fabricant doivent figurer dans
+une documentation tenue de manière systématique et rationnelle sous la
 forme de mesures, de procédures et d’instructions écrites. Cette documentation sur le système de qualité doit permettre une interprétation uniforme des
 programmes, des plans, des manuels et des dossiers de qualité. Elle comprend en particulier une description adéquate:
 a. des objectifs de qualité, de l’organigramme et des responsabilités et
@@ -3616,9 +3651,8 @@ d. les conditions spéciales liées à l’approbation du système, le cas éch�
 e. des modifications significatives dans l’organisation de la fabrication,
 les mesures ou les techniques.
 A l’occasion de telles visites, l’organisme d’évaluation de la conformité
-peut, si nécessaire, effectuer ou faire effectuer des essais destinés à vérifier le
-bon fonctionnement du système de qualité. Il fournit au fabricant un rapport
-de visite et, s’il y a eu un essai, un rapport d’essai.
+peut, si nécessaire, effectuer ou faire effectuer des essais destinés à vérifier
+le bon fonctionnement du système de qualité. Il fournit au fabricant un rapport de visite et, s’il y a eu un essai, un rapport d’essai.
 
 6
 
@@ -3634,7 +3668,7 @@ ch. 5.3 et 5.4.
 
 7
 
-Chaque organisme d’évaluation de la conformité communique au seco les
+Chaque organisme d’évaluation de la conformité communique au SECO les
 informations utiles concernant les agréments de système de qualité qu’il a
 retirés et, sur demande, ceux qu’il a délivrés.
 Chaque organisme d’évaluation de la conformité doit communiquer également aux autres organismes d’évaluation de la conformité les informations
@@ -3643,7 +3677,8 @@ utiles concernant les agréments de système de qualité qu’il a retirés ou r
 Module F (vérification sur produits)
 1
 
-Le présent module décrit la procédure par laquelle le fabricant assure et déclare que l’équipement sous pression qui a été soumis aux dispositions du
+Le présent module décrit la procédure par laquelle le fabricant assure et
+déclare que l’équipement sous pression qui a été soumis aux dispositions du
 ch. 3 et satisfait aux exigences pertinentes de l’ordonnance est conforme au
 type décrit:
 a. dans l’attestation d’examen de type; ou
@@ -3652,12 +3687,13 @@ b. dans le certificat d’examen de la conception
 59
 
 819.121
-
 2
 
 Lutte contre les accidents
 
-Le fabricant prend toutes les mesures nécessaires pour que le procédé de fabrication assure la conformité de l’équipement sous pression fabriqué et satisfait aux exigences pertinentes de l’ordonnance avec le type décrit:
+Le fabricant prend toutes les mesures nécessaires pour que le procédé de
+fabrication assure la conformité de l’équipement sous pression fabriqué et
+satisfait aux exigences pertinentes de l’ordonnance avec le type décrit:
 a. dans l’attestation d’examen de type; ou
 b. dans le certificat d’examen de la conception.
 Le fabricant établit une déclaration de conformité.
@@ -3667,7 +3703,8 @@ Le fabricant établit une déclaration de conformité.
 L’organisme d’évaluation de la conformité effectue les examens et essais
 appropriés afin de vérifier la conformité des équipements sous pression avec
 les exigences correspondantes de l’ordonnance par contrôle et essai de chaque produit, conformément au ch. 4.
-Le fabricant de l’équipement sous pression ou la personne qui le met en circulation conserve une copie de la déclaration de conformité pendant une durée de dix ans à compter de la date de fabrication du dernier équipement
+Le fabricant de l’équipement sous pression ou la personne qui le met en circulation conserve une copie de la déclaration de conformité pendant une
+durée de dix ans à compter de la date de fabrication du dernier équipement
 sous pression.
 
 4
@@ -3703,7 +3740,8 @@ Module G (vérification à l’unité)
 
 60
 
-Le présent module décrit la procédure par laquelle le fabricant assure et déclare que l’équipement sous pression qui a obtenu l’attestation visée au
+Le présent module décrit la procédure par laquelle le fabricant assure et
+déclare que l’équipement sous pression qui a obtenu l’attestation visée au
 ch. 4.1 satisfait aux exigences correspondantes de l’ordonnance. Le fabricant
 établit une déclaration de conformité.
 
@@ -3763,18 +3801,16 @@ de l’annexe 1;
 61
 
 819.121
+d.
+e.
 
 Lutte contre les accidents
-
-d.
 
 vérifie les qualifications ou approbations requises par les ch. 3.1.2 et
 3.1.3 de l’annexe 1;
 procède à l’examen final visé au ch. 3.2.1 de l’annexe 1, effectue ou fait
 effectuer l’épreuve visée au ch. 3.2.2 de l’annexe 1 et examine, le cas
 échéant, les dispositifs de sécurité.
-
-e.
 
 4.1
 
@@ -3790,7 +3826,8 @@ d’évaluation de la conformité.
 Module H (assurance complète de qualité)
 1
 
-Le présent module décrit la procédure par laquelle le fabricant assure et déclare que les équipements sous pression considérés satisfont aux exigences
+Le présent module décrit la procédure par laquelle le fabricant assure et
+déclare que les équipements sous pression considérés satisfont aux exigences
 de l’ordonnance qui leur sont applicables. Le fabricant établit une déclaration écrite de conformité.
 
 2
@@ -3846,16 +3883,15 @@ g.
 
 des spécifications techniques de conception, y compris les normes qui
 seront appliquées et, lorsque les normes visées à l’art. 6 ne sont pas
-appliquées entièrement, des moyens qui seront utilisés pour que les
-exigences essentielles de l’ordonnance qui s’appliquent à l’équipement
+appliquées entièrement, des moyens qui seront utilisés pour que les exigences essentielles de l’ordonnance qui s’appliquent à l’équipement
 sous pression soient respectées;
 des techniques de contrôle et de vérification de la conception, des procédés et des actions systématiques qui seront utilisés lors de la conception de l’équipement sous pression, notamment en ce qui concerne les
 matériaux visés au ch. 4 de l’annexe 1;
 des techniques, procédures et mesures systématiques correspondantes
 qui seront mises en œuvre pour la fabrication, et notamment les modes
 opératoires d’assemblage permanent des pièces agréés conformément
-au ch. 3.2.2 de l’annexe 1, ainsi que pour le contrôle et l’assurance de
-la qualité;
+au ch. 3.2.2 de l’annexe 1, ainsi que pour le contrôle et l’assurance de la
+qualité;
 des contrôles et des essais qui seront effectués avant, pendant et après la
 fabrication, avec indication de la fréquence à laquelle ils auront lieu;
 des dossiers de qualité, tels que les rapports d’inspection et les données
@@ -3902,9 +3938,9 @@ Le but de la surveillance est de s’assurer que le fabricant remplit correcteme
 
 4.2
 
-Le fabricant autorise l’organisme d’évaluation de la conformité à accéder, à des
-fins d’inspection, aux lieux de conception, de fabrication, d’inspection, d’essai
-et de stockage et lui fournit toute information nécessaire, en particulier:
+Le fabricant autorise l’organisme d’évaluation de la conformité à accéder, à
+des fins d’inspection, aux lieux de conception, de fabrication, d’inspection,
+d’essai et de stockage et lui fournit toute information nécessaire, en particulier:
 a. la documentation relative au système de qualité;
 b. les dossiers de qualité prévus dans la partie du système de qualité consacrée à la conception, tels que des résultats d’analyses, des calculs, des
 essais, etc.;
@@ -3933,9 +3969,8 @@ d. le cas échéant, les conditions spéciales liées à l’approbation du syst
 e. des modifications significatives dans l’organisation de la fabrication,
 les mesures ou les techniques.
 A l’occasion de telles visites, l’organisme d’évaluation de la conformité
-peut, si nécessaire, effectuer ou faire effectuer des essais destinés à vérifier le
-bon fonctionnement du système de qualité. Il fournit au fabricant un rapport
-de visite et, s’il y a eu un essai, un rapport d’essai.
+peut, si nécessaire, effectuer ou faire effectuer des essais destinés à vérifier
+le bon fonctionnement du système de qualité. Il fournit au fabricant un rapport de visite et, s’il y a eu un essai, un rapport d’essai.
 
 5
 
@@ -3959,12 +3994,11 @@ les décisions et rapports de l’organisme d’évaluation de la conformité
 visés aux ch. 3.3, dernier alinéa, et 3.4, dernier alinéa, ainsi qu’aux
 ch. 4.3 et 4.4..
 
-Chaque organisme d’évaluation de la conformité communique au seco les
+Chaque organisme d’évaluation de la conformité communique au SECO les
 informations utiles concernant les agréments de systèmes de qualité qu’il a
 retirés et, sur demande, ceux qu’il a délivrés.
 Chaque organisme d’évaluation de la conformité doit communiquer également aux autres organismes d’évaluation de la conformité les informations
-utiles concernant les agréments de systèmes de qualité qu’il a retirés ou
-refusés.
+utiles concernant les agréments de systèmes de qualité qu’il a retirés ou refusés.
 
 Module H1 (assurance qualité complète avec contrôle de la conception
 et surveillance particulière de la vérification finale)
@@ -3986,7 +4020,8 @@ a. les spécifications techniques de conception, y compris les normes, qui
 ont été appliquées;
 b. les preuves nécessaires de leur adéquation, en particulier lorsque les
 normes visées à l’art. 6 n’ont pas été intégralement appliquées.
-Ces preuves doivent comprendre les résultats des essais effectués par le laboratoire approprié du fabricant ou pour son compte.
+Ces preuves doivent comprendre les résultats des essais effectués par le
+laboratoire approprié du fabricant ou pour son compte.
 
 1.3
 
@@ -4006,7 +4041,6 @@ d’examen de la conception lorsqu’elles peuvent remettre en cause la conformi
 l’ordonnance ou les conditions d’utilisation prévues. Ce nouvel agrément est
 délivré sous la forme d’un complément au certificat initial d’examen de la
 conception.
-
 65
 
 819.121
@@ -4031,7 +4065,6 @@ les équipements sous pression.
 Equipements sous pression
 
 819.121
-
 Annexe 4
 (art. 17, al. 2)
 
@@ -4130,16 +4163,16 @@ k. l’identification du signataire ayant reçu pouvoir pour engager le fabrican
 Equipements sous pression
 
 819.121
-
 Annexe 6
 (art. 4, al. 2)
 
 Fluides du groupe 1
 Les fluides du groupe 1 sont des substances ou préparations qui, conformément aux
-définitions au sens de l’art. 2, al. 2, let. a à g, de la Directive 67/548/CEE du Conseil, du 27 juin 1967, concernant le rapprochement des dispositions législatives, réglementaires et administratives relatives à la classification, l’emballage et
-l’étiquetage des substances dangereuses27:
+définitions au sens de l’art. 2, al. 2, let. a à g, de la Directive 67/548/CEE du Conseil, du 27 juin 1967, concernant le rapprochement des dispositions législatives,
+réglementaires et administratives relatives à la classification, l’emballage et
+l’étiquetage des substances dangereuses30:
 
-27
+30
 
 a.
 
@@ -4184,8 +4217,8 @@ g.
 toxiques: substances et préparations qui, en petite quantité, peuvent entraîner, par inhalation, ingestion ou pénétration cutanée, des risques graves,
 aigus ou chroniques et même la mort.
 
-JOCE Nº L 196 du 16.8.1967; la dernière modification remonte à la directive No 2001/59
-du 6.8.2001 (JOCE Nº L 225 du 21.8.2001)
+JOCE No L 196 du 16.8.1967; la dernière modification remonte à la directive No 2001/59
+du 6.8.2001 (JOCE No L 225 du 21.8.2001)
 
 69
 
