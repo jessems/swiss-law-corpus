@@ -4,8 +4,8 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Übereinkommen vom 17. Oktober 2003 zur Bewahrung des immateriellen Kulturerbes"
 lang: "de"
-version: "2008-10-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20081016/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20081016-de-pdf-a.pdf"
+version: "2009-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20091230/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20091230-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 20. März 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 2008
 In Kraft getreten für die Schweiz am 16. Oktober 2008
 
-(Stand am 16. Oktober 2008)
+(Stand am 30. Dezember 2009)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen für Bildung,
 Wissenschaft und Kultur,
@@ -854,13 +854,14 @@ SR 0.120
 
 Bewahrung des immateriellen Kulturerbes
 
-Geltungsbereich am 11. September 20087
+Geltungsbereich am 30. Dezember 20097
 Vertragsstaaten
 
 Ratifikation
 
 Inkrafttreten
 
+Afghanistan
 Ägypten
 Albanien
 Algerien
@@ -868,19 +869,24 @@ Argentinien*
 Armenien
 Aserbaidschan
 Äthiopien
+Bangladesch
+Barbados
 Belarus
 Belgien
 Belize
 Bhutan
 Bolivien
+Bosnien und Herzegowina
 Brasilien
 Bulgarien
 Burkina Faso
 Burundi
+Chile
 China
 Hongkong
 Costa Rica
 Côte d’Ivoire
+Dänemarka
 Dominica
 Dominikanische Republik
 Dschibuti
@@ -889,20 +895,16 @@ Estland
 Frankreich
 Gabun
 Georgien
+Grenada
 Griechenland
 Guatemala
 Guinea
+Haiti
 Honduras
 Indien
-Indonesien*
-Iran
-Island
-Italien
-Japan
-Jemen
-Jordanien
-Kambodscha
 
+30. März
+2009
 3. August
 2005
 4. Juni
@@ -917,6 +919,10 @@ Kambodscha
 2007
 24. Februar
 2006
+11. Juni
+2009
+2. Oktober
+2008
 3. Februar
 2005
 24. März
@@ -926,6 +932,8 @@ Kambodscha
 2005
 28. Februar
 2006
+23. Februar
+2009
 1. März
 2006
 10. März
@@ -934,6 +942,7 @@ Kambodscha
 2006
 25. August
 2006
+10. Dezember 2008
 2. Dezember 2004
 6. Januar
 2005
@@ -941,6 +950,8 @@ Kambodscha
 2007
 13. Juli
 2006
+30. Oktober
+2009
 5. September 2005
 2. Oktober
 2006
@@ -956,31 +967,20 @@ Kambodscha
 2004
 18. März
 2008
+15. Januar
+2009
 3. Januar
 2007
 25. Oktober
 2006
 20. Februar
 2008
+17. September 2009
 24. Juli
 2006
 9. September 2005
-15. Oktober
-2007
-23. März
-2006
-23. November 2005
-30. Oktober
-2007
-15. Juni
-2004
-8. Oktober
-2007
-24. März
-2006
-13. Juni
-2006
 
+30. September 2009
 20. April
 2006
 4. Juli
@@ -994,6 +994,9 @@ Kambodscha
 2007
 24. Mai
 2006
+11. September 2009
+2. Januar
+2009
 20. April
 2006
 24. Juni
@@ -1004,6 +1007,8 @@ Kambodscha
 2006
 28. Mai
 2006
+23. Mai
+2009
 1. Juni
 2006
 10. Juni
@@ -1011,6 +1016,8 @@ Kambodscha
 21. Oktober
 2006
 25. November 2006
+10. März
+2009
 20. April
 2006
 20. April
@@ -1019,6 +1026,8 @@ Kambodscha
 2007
 13. Oktober
 2006
+30. Januar
+2010
 20. April
 2006
 2. Januar
@@ -1034,31 +1043,19 @@ Kambodscha
 2006
 8. Juni
 2008
+15. April
+2009
 3. April
 2007
 25. Januar
 2007
 20. Mai
 2008
+17. Dezember 2009
 24. Oktober
 2006
 20. April
 2006
-15. Januar
-2008
-23. Juni
-2006
-20. April
-2006
-30. Januar
-2008
-20. April
-2006
-8. Januar
-2008
-24. Juni
-2006
-13. September 2006
 
 7
 
@@ -1077,9 +1074,19 @@ Ratifikation
 
 Inkrafttreten
 
+Indonesien*
+Iran
+Island
+Italien
+Japan
+Jemen
+Jordanien
+Kambodscha
+Katar
 Kenia
 Kirgisistan
 Kolumbien*
+Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuba
@@ -1098,6 +1105,7 @@ Mexiko
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Namibia
 Nicaragua
@@ -1105,29 +1113,35 @@ Niger
 Nigeria
 Norwegen
 Oman
+Österreich
 Pakistan
 Panama
+Papua-Neuguinea
 Paraguay
 Peru
-Philippinen
-Portugal
-Rumänien
-Sambia
-São Tomé und Príncipe
-Saudi-Arabien*
-Schweiz
-Senegal
-Seychellen
-Simbabwe
-Slowakei
-Spanien
-Sri Lanka
 
+15. Oktober
+2007
+23. März
+2006
+23. November 2005
+30. Oktober
+2007
+15. Juni
+2004
+8. Oktober
+2007
+24. März
+2006
+13. Juni
+2006
+1. September 2008
 24. Oktober
 2007
 6. November 2006
 19. März
 2008
+21. November 2008
 9. Februar
 2005
 28. Juli
@@ -1162,6 +1176,7 @@ Sri Lanka
 2007
 29. Juni
 2005
+14. September 2009
 18. Oktober
 2007
 19. September 2007
@@ -1175,45 +1190,40 @@ Sri Lanka
 2007
 4. August
 2005
+9. April
+2009
 7. Oktober
 2005
 20. August
 2004
+12. September 2008
 14. September 2006
 23. September 2005
-18. August
-2006
-21. Mai
-2008
-20. Januar
-2006
-10. Mai
-2006
-25. Juli
-2006
-10. Januar
-2008
-16. Juli
-2008
-5. Januar
-2006
-15. Februar
-2005
-30. Mai
-2006
-24. März
-2006
-25. Oktober
-2006
-21. April
-2008
 
+15. Januar
+2008
+23. Juni
+2006
+20. April
+2006
+30. Januar
+2008
+20. April
+2006
+8. Januar
+2008
+24. Juni
+2006
+13. September 2006
+1. Dezember 2008
 24. Januar
 2008
 6. Februar
 2007
 19. Juni
 2008
+21. Februar
+2009
 20. April
 2006
 20. April
@@ -1248,6 +1258,7 @@ Sri Lanka
 4. September 2007
 20. April
 2006
+14. Dezember 2009
 18. Januar
 2008
 19. Dezember 2007
@@ -1261,13 +1272,126 @@ Sri Lanka
 2007
 20. April
 2006
+9. Juli
+2009
 20. April
 2006
 20. April
 2006
+12. Dezember 2008
 14. Dezember 2006
 20. April
 2006
+
+18
+
+0.440.6
+
+Bewahrung des immateriellen Kulturerbes
+
+Vertragsstaaten
+
+Ratifikation
+
+Inkrafttreten
+
+Philippinen
+Portugal
+Rumänien
+Sambia
+São Tomé und Príncipe
+Saudi-Arabien*
+Schweiz
+Senegal
+Seychellen
+Simbabwe
+Slowakei
+Slowenien
+Spanien
+Sri Lanka
+St. Lucia
+St. Vincent und die Grenadinen
+Sudan
+Syrien*
+Togo
+Tschad
+Tschechische Republik
+Tunesien
+Türkei
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Venezuela
+Vereinigte Arabische Emirate
+Vietnam
+Zentralafrikanische Republik
+Zypern
+
+18. August
+2006
+21. Mai
+2008
+20. Januar
+2006
+10. Mai
+2006
+25. Juli
+2006
+10. Januar
+2008
+16. Juli
+2008
+5. Januar
+2006
+15. Februar
+2005
+30. Mai
+2006
+24. März
+2006
+18. September 2008
+25. Oktober
+2006
+21. April
+2008
+1. Februar
+2007
+25. September 2009
+19. Juni
+2008
+11. März
+2005
+5. Februar
+2009
+17. Juni
+2008
+18. Februar
+2009
+24. Juli
+2006
+27. März
+2006
+13. Mai
+2009
+27. Mai
+2008
+17. März
+2006
+18. Januar
+2007
+29. Januar
+2008
+12. April
+2007
+2. Mai
+2005
+20. September 2005
+7. Dezember 2004
+24. Februar
+2006
+
 18. November 2006
 21. August
 2008
@@ -1289,78 +1413,28 @@ Sri Lanka
 2006
 24. Juni
 2006
+18. Dezember 2008
 25. Januar
 2007
 21. Juli
 2008
-
-18
-
-0.440.6
-
-Bewahrung des immateriellen Kulturerbes
-
-Vertragsstaaten
-
-Ratifikation
-
-Inkrafttreten
-
-St. Lucia
-Sudan
-Syrien*
-Tschad
-Tunesien
-Türkei
-Ukraine
-Ungarn
-Uruguay
-Usbekistan
-Venezuela
-Vereinigte Arabische Emirate
-Vietnam
-Zentralafrikanische Republik
-Zypern
-
-1. Februar
-2007
-19. Juni
-2008
-11. März
-2005
-17. Juni
-2008
-24. Juli
-2006
-27. März
-2006
-27. Mai
-2008
-17. März
-2006
-18. Januar
-2007
-29. Januar
-2008
-12. April
-2007
-2. Mai
-2005
-20. September 2005
-7. Dezember 2004
-24. Februar
-2006
-
 1. Mai
 2007
+25. Dezember 2009
 19. September 2008
 20. April
 2006
+5. Mai
+2009
 17. September 2008
+18. Mai
+2009
 24. Oktober
 2006
 27. Juni
 2006
+13. August
+2009
 27. August
 2008
 17. Juni
@@ -1382,10 +1456,13 @@ Zypern
 
 *
 
+a
+
 Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): http://portal.unesco.org/fr/ev.phpURL_ID=12024&URL_DO=DO_TOPIC&URL_SECTION=201.html eingesehen oder
 bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Das Übereinkommen gilt nicht für die Färöer und Grönland.
 
 19
 
