@@ -4,8 +4,8 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Convenzione del 17 ottobre 2003 per la salvaguardia del patrimonio culturale immateriale"
 lang: "it"
-version: "2008-10-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20081016/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20081016-it-pdf-a.pdf"
+version: "2009-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20091230/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20091230-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall'Assemblea federale il 20 marzo 20082
 Strumento di ratifica depositato dalla Svizzera il 16 luglio 2008
 Entrata in vigore per la Svizzera il 16 ottobre 2008
 
-(Stato 16 ottobre 2008)
+(Stato 30 dicembre 2009)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione,
 la scienza e la cultura,
@@ -840,94 +840,94 @@ RS 0.120
 
 Arti. Cultura
 
-Campo d’applicazione l’11 settembre 20087
+Campo di applicazione il 30 dicembre 20097
 Stati partecipanti
 
 Ratifica
 
+Afghanistan
 Albania
 Algeria
 Arabia Saudita*
 Argentina*
 Armenia
+Austria
 Azerbaigian
-Bielorussia
+Bangladesh
+Barbados
+Belarus
 Belgio
 Belize
 Bhutan
 Bolivia
+Bosnia e Erzegovina
 Brasile
 Bulgaria
 Burkina Faso
 Burundi
 Cambogia
-Centrafricana, Repubblica
+Ceca, Repubblica
 Ciad
+Cile
 Cina
 Hong Kong
 Cipro
 Colombia*
-Corea del Sud
+Corea (Nord)
+Corea (Sud)
 Costa Rica
-Costa d’Avorio
+Côte d'Ivoire
 Croazia
 Cuba
+Danimarcaa
 Dominica
 Dominicana, Repubblica
 Ecuador
 Egitto
 Emirati Arabi Uniti
 Estonia
-Etiopia
-Filippine
-Francia
-Gabon
-Georgia
-Giappone
-Gibuti
-Giordania
 
+30 marzo
 4 giugno
 15 marzo
 10 gennaio
 9 agosto
 18 maggio
+9 aprile
 18 gennaio
+11 giugno
+2 ottobre
 3 febbraio
 24 marzo
 4 dicembre
 12 ottobre
 28 febbraio
+23 febbraio
 1° marzo
 10 marzo
 21 luglio
 25 agosto
 13 giugno
-7 dicembre
+18 febbraio
 17 giugno
+10 dicembre
 2 dicembre
 6 gennaio
 24 febbraio
 19 marzo
+21 novembre
 9 febbraio
 23 febbraio
 13 luglio
 28 luglio
 29 maggio
+30 ottobre
 5 settembre
 2 ottobre
 13 febbraio
 3 agosto
 2 maggio
 27 gennaio
-24 febbraio
-18 agosto
-11 luglio
-18 giugno
-18 marzo
-15 giugno
-30 agosto
-24 marzo
 
 7
 
@@ -935,133 +935,133 @@ Giordania
 
 Entrata in vigore
 
+2009
 2006
 2004
 2008
 2006
 2006
+2009
 2007
+2009
+2008
 2005
 2006
 2007
 2005
 2006
+2009
 2006
 2006
 2006
 2006
 2006
-2004
+2009
+2008
 2008
 2004
 2005
 2006
 2008
+2008
 2005
 2007
 2006
 2005
 2007
+2009
 2005
 2006
 2008
 2005
 2005
-2006
-2006
-2006
-2006
-2004
-2008
-2004
-2007
 2006
 
+30 settembre
 4 luglio
 20 aprile
 10 aprile
 9 novembre
 18 agosto
+9 luglio
 18 aprile
+11 settembre
+2 gennaio
 20 aprile
 24 giugno
 4 marzo
 20 aprile
 28 maggio
+23 maggio
 1° giugno
 10 giugno
 21 ottobre
 25 novembre
 13 settembre
-20 aprile
+18 maggio
 17 settembre
+10 marzo
 20 aprile
 20 aprile
 24 maggio
 19 giugno
+21 febbraio
 20 aprile
 23 maggio
 13 ottobre
 20 aprile
 29 agosto
+30 gennaio
 20 aprile
 2 gennaio
 13 maggio
 20 aprile
 20 aprile
 27 aprile
-24 maggio
-18 novembre
-11 ottobre
-20 aprile
-8 giugno
-20 aprile
-30 novembre
-24 giugno
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
+2009
 2006
 2006
 2008
 2006
+2006
+2009
+2007
+2009
+2009
+2006
+2006
+2008
+2006
+2006
+2009
+2006
+2006
+2006
+2006
+2006
+2009
+2008
+2009
+2006
+2006
+2006
+2008
+2009
 2006
 2007
 2006
 2006
-2008
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2008
-2006
-2006
-2006
-2008
-2006
 2007
-2006
-2006
-2007
+2010
 2006
 2007
 2008
 2006
 2006
-2006
-2006
-2006
-2006
-2006
-2008
-2006
-2007
 2006
 
 0.440.6
@@ -1072,9 +1072,19 @@ Stati partecipanti
 
 Ratifica
 
+Etiopia
+Filippine
+Francia
+Gabon
+Georgia
+Giappone
+Gibuti
+Giordania
 Grecia
+Grenada
 Guatemala
 Guinea
+Haiti
 Honduras
 India
 Indonesia*
@@ -1098,6 +1108,7 @@ Messico
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Namibia
 Nicaragua
@@ -1106,21 +1117,20 @@ Nigeria
 Norvegia
 Oman
 Pakistan
-Panama
-Paraguay
-Perù
-Portogallo
-Romania
-Santa Lucia
-São Tomé e Príncipe
-Seicelle
-Senegal
-Siria*
-Slovacchia
 
+24 febbraio
+18 agosto
+11 luglio
+18 giugno
+18 marzo
+15 giugno
+30 agosto
+24 marzo
 3 gennaio
+15 gennaio
 25 ottobre
 20 febbraio
+17 settembre
 24 luglio
 9 settembre
 15 ottobre
@@ -1144,6 +1154,7 @@ Slovacchia
 24 marzo
 4 giugno
 29 giugno
+14 settembre
 18 ottobre
 19 settembre
 14 febbraio
@@ -1152,23 +1163,22 @@ Slovacchia
 17 gennaio
 4 agosto
 7 ottobre
-20 agosto
-14 settembre
-23 settembre
-21 maggio
-20 gennaio
-1° febbraio
-25 luglio
-15 febbraio
-5 gennaio
-11 marzo
-24 marzo
 
 Entrata in vigore
 
+2006
+2006
+2006
+2004
+2008
+2004
 2007
 2006
+2007
+2009
+2006
 2008
+2009
 2006
 2005
 2007
@@ -1192,6 +1202,7 @@ Entrata in vigore
 2006
 2007
 2005
+2009
 2007
 2007
 2006
@@ -1200,21 +1211,20 @@ Entrata in vigore
 2007
 2005
 2005
-2004
-2006
-2005
-2008
-2006
-2007
-2006
-2005
-2006
-2005
-2006
 
+24 maggio
+18 novembre
+11 ottobre
+20 aprile
+8 giugno
+20 aprile
+30 novembre
+24 giugno
 3 aprile
+15 aprile
 25 gennaio
 20 maggio
+17 dicembre
 24 ottobre
 20 aprile
 15 gennaio
@@ -1238,6 +1248,7 @@ Entrata in vigore
 24 giugno
 4 settembre
 20 aprile
+14 dicembre
 18 gennaio
 19 dicembre
 14 maggio
@@ -1246,51 +1257,7 @@ Entrata in vigore
 17 aprile
 20 aprile
 20 aprile
-20 aprile
-14 dicembre
-20 aprile
-21 agosto
-20 aprile
-1° maggio
-25 ottobre
-20 aprile
-20 aprile
-20 aprile
-24 giugno
 
-2007
-2007
-2008
-2006
-2006
-2008
-2006
-2006
-2008
-2008
-2007
-2008
-2006
-2007
-2006
-2006
-2006
-2006
-2006
-2006
-2007
-2006
-2006
-2006
-2007
-2006
-2008
-2007
-2006
-2007
-2006
-2007
-2006
 2006
 2006
 2006
@@ -1299,8 +1266,41 @@ Entrata in vigore
 2006
 2007
 2006
+2007
+2009
+2007
+2008
+2009
 2006
 2006
+2008
+2006
+2006
+2008
+2008
+2007
+2008
+2006
+2007
+2006
+2006
+2006
+2006
+2006
+2006
+2007
+2006
+2006
+2006
+2007
+2006
+2009
+2008
+2007
+2006
+2007
+2006
+2007
 2006
 2006
 17
@@ -1313,13 +1313,31 @@ Stati partecipanti
 
 Ratifica
 
+Panama
+Papua Nuova Guinea
+Paraguay
+Perù
+Portogallo
+Qatar
+Rep. Centrafricana
+Romania
+Saint Lucia
+Saint Vincent e Grenadine
+São Tomé e Príncipe
+Seicelle
+Senegal
+Siria*
+Slovacchia
+Slovenia
 Spagna
 Sri Lanka
 Sudan
 Svizzera
+Togo
 Tunisia
 Turchia
 Ucraina
+Uganda
 Ungheria
 Uruguay
 Uzbekistan
@@ -1329,13 +1347,31 @@ Yemen
 Zambia
 Zimbabwe
 
+20 agosto
+12 settembre
+14 settembre
+23 settembre
+21 maggio
+1° settembre
+7 dicembre
+20 gennaio
+1° febbraio
+25 settembre
+25 luglio
+15 febbraio
+5 gennaio
+11 marzo
+24 marzo
+18 settembre
 25 ottobre
 21 aprile
 19 giugno
 16 luglio
+5 febbraio
 24 luglio
 27 marzo
 27 maggio
+13 maggio
 17 marzo
 18 gennaio
 29 gennaio
@@ -1345,19 +1381,33 @@ Zimbabwe
 10 maggio
 30 maggio
 
-*
-
-18
-
 Entrata in vigore
 
+2004
+2008
+2006
+2005
+2008
+2008
+2004
+2006
+2007
+2009
+2006
+2005
+2006
+2005
+2006
+2008
 2006
 2008
 2008
 2008
+2009
 2006
 2006
 2008
+2009
 2006
 2007
 2008
@@ -1367,13 +1417,31 @@ Entrata in vigore
 2006
 2006
 
+20 aprile
+12 dicembre
+14 dicembre
+20 aprile
+21 agosto
+1° dicembre
+20 aprile
+20 aprile
+1° maggio
+25 dicembre
+25 ottobre
+20 aprile
+20 aprile
+20 aprile
+24 giugno
+18 dicembre
 25 gennaio
 21 luglio
 19 settembre
 16 ottobre
+5 maggio
 24 ottobre
 27 giugno
 27 agosto
+13 agosto
 17 giugno
 18 aprile
 29 aprile
@@ -1383,13 +1451,31 @@ Entrata in vigore
 10 agosto
 30 agosto
 
+2006
+2008
+2006
+2006
+2008
+2008
+2006
+2006
+2007
+2009
+2006
+2006
+2006
+2006
+2006
+2008
 2007
 2008
 2008
 2008
+2009
 2006
 2006
 2008
+2009
 2006
 2007
 2008
@@ -1399,9 +1485,12 @@ Entrata in vigore
 2006
 2006
 
-Riserve e dichiarazioni.
+* Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese e inglese,
 può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per
 l’educazione, la scienza e la cultura (UNESCO): http://portal.unesco.org (vedi «textes
-normatifs») oppure ottenuto presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna.
+normatifs») oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP),
+Sezione trattati internazionali, 3003 Berna.
+a La Conv. non vale nè per le Isole Féroé nè per la Groenlandia.
+
+18
