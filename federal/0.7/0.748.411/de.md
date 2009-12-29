@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Übereinkommen vom 28. Mai 1999 zur Vereinheitlichung bestimmter Vorschriften über die Beförderung im internationalen Luftverkehr"
 lang: "de"
-version: "2009-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20090526/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20090526-de-pdf-a.pdf"
+version: "2009-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20091230/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20091230-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 17. Dezember 20042
 Schweizerische Ratifikationsurkunde hinterlegt am 7. Juli 2005
 Inkrafttreten für die Schweiz am 5. September 2005
 
-(Stand am 30. Juni 2009)
+(Stand am 30. Dezember 2009)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anerkennung des bedeutenden Beitrags, den das am 12. Oktober 19293 in Warschau unterzeichnete Abkommen zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr (im Folgenden als «Warschauer Abkommen»
@@ -101,7 +101,7 @@ rung von Postsendungen.
 2
 
 Vereinheitlichung bestimmter Vorschriften über die Beförderung
-im internationalen Luftverkehr – Übereink.
+im internationalen Luftverkehr. Übereink.
 
 0.748.411
 
@@ -221,7 +221,7 @@ dieses Übereinkommens einschliesslich derjenigen über die Haftungsbeschränkun
 4
 
 Vereinheitlichung bestimmter Vorschriften über die Beförderung
-im internationalen Luftverkehr – Übereink.
+im internationalen Luftverkehr. Übereink.
 
 Art. 10
 
@@ -339,7 +339,7 @@ Der Absender haftet dem Luftfrachtführer für den Schaden, der durch das Fehlen
 6
 
 Vereinheitlichung bestimmter Vorschriften über die Beförderung
-im internationalen Luftverkehr – Übereink.
+im internationalen Luftverkehr. Übereink.
 
 0.748.411
 
@@ -443,24 +443,24 @@ ganz oder teilweise von seiner Haftung insoweit befreit, als er nachweist, dass 
 unrechtmässige Handlung oder Unterlassung des Reisenden, sei es auch nur fahrlässig, den Schaden verursacht oder dazu beigetragen hat. Dieser Artikel gilt für
 alle Haftungsbestimmungen in diesem Übereinkommen einschliesslich Artikel 21
 Absatz 1.
-Art. 21
-
-Schadenersatz bei Tod oder Körperverletzung von Reisenden
-
-1 Für Schäden nach Artikel 17 Absatz 1, die 100 000 Sonderziehungsrechte je Rei-
-
-senden nicht übersteigen, kann die Haftung des Luftfrachtführers nicht ausgeschlossen oder beschränkt werden.
 
 8
 
 Vereinheitlichung bestimmter Vorschriften über die Beförderung
-im internationalen Luftverkehr – Übereink.
+im internationalen Luftverkehr. Übereink.
+
+Art. 21
 
 0.748.411
 
+Schadenersatz bei Tod oder Körperverletzung von Reisenden
+
+1 Für Schäden nach Artikel 17 Absatz 1, die 113 100 Sonderziehungsrechte je Rei-
+
+senden nicht übersteigen, kann die Haftung des Luftfrachtführers nicht ausgeschlossen oder beschränkt werden.5
 2 Der Luftfrachtführer haftet nicht für Schäden nach Artikel 17 Absatz 1, soweit sie
 
-100 000 Sonderziehungsrechte je Reisenden übersteigen, wenn er nachweist, dass
+113 100 Sonderziehungsrechte je Reisenden übersteigen, wenn er nachweist, dass6
 a)
 
 dieser Schaden nicht auf eine unrechtmässige Handlung oder Unterlassung
@@ -478,22 +478,41 @@ und Güter
 
 1 Für Verspätungsschäden im Sinne des Artikels 19 haftet der Luftfrachtführer bei
 
-der Beförderung von Personen nur bis zu einem Betrag von 4150 Sonderziehungsrechten je Reisenden.
+der Beförderung von Personen nur bis zu einem Betrag von 4 694 Sonderziehungsrechten je Reisenden.7
 2 Bei der Beförderung von Reisegepäck haftet der Luftfrachtführer für Zerstörung,
 
-Verlust, Beschädigung oder Verspätung nur bis zu einem Betrag von 1000 Sonderziehungsrechten je Reisenden; diese Beschränkung gilt nicht, wenn der Reisende bei
+Verlust, Beschädigung oder Verspätung nur bis zu einem Betrag von 1 131 Sonderziehungsrechten je Reisenden; diese Beschränkung gilt nicht, wenn der Reisende bei
 der Übergabe des aufgegebenen Reisegepäcks an den Luftfrachtführer das Interesse
 an der Ablieferung am Bestimmungsort betragsmässig angegeben und den verlangten Zuschlag entrichtet hat. In diesem Fall hat der Luftfrachtführer bis zur Höhe des
 angegebenen Betrags Ersatz zu leisten, sofern er nicht nachweist, dass dieser höher
-ist als das tatsächliche Interesse des Reisenden an der Ablieferung am Bestimmungsort.
+ist als das tatsächliche Interesse des Reisenden an der Ablieferung am Bestimmungsort.8
 3 Bei der Beförderung von Gütern haftet der Luftfrachtführer für Zerstörung, Ver-
 
-lust, Beschädigung oder Verspätung nur bis zu einem Betrag von 17 Sonderziehungsrechten für das Kilogramm; diese Beschränkung gilt nicht, wenn der Absender
+lust, Beschädigung oder Verspätung nur bis zu einem Betrag von 19 Sonderziehungsrechten für das Kilogramm; diese Beschränkung gilt nicht, wenn der Absender
 bei der Übergabe des Frachtstücks an den Luftfrachtführer das Interesse an der
 Ablieferung am Bestimmungsort betragsmässig angegeben und den verlangten
 Zuschlag entrichtet hat. In diesem Fall hat der Luftfrachtführer bis zur Höhe des
 angegebenen Betrags Ersatz zu leisten, sofern er nicht nachweist, dass dieser höher
-ist als das tatsächliche Interesse des Absenders an der Ablieferung am Bestimmungsort.
+ist als das tatsächliche Interesse des Absenders an der Ablieferung am Bestimmungsort.9
+
+5
+6
+7
+8
+9
+
+Höchstbetrag gemäss Änd. vom 4. Nov. 2009, in Kraft seit 30. Dez. 2009 (AS 2010 63).
+Höchstbetrag gemäss Änd. vom 4. Nov. 2009, in Kraft seit 30. Dez. 2009 (AS 2010 63).
+Höchstbetrag gemäss Änd. vom 4. Nov. 2009, in Kraft seit 30. Dez. 2009 (AS 2010 63).
+Höchstbetrag gemäss Änd. vom 4. Nov. 2009, in Kraft seit 30. Dez. 2009 (AS 2010 63).
+Höchstbetrag gemäss Änd. vom 4. Nov. 2009, in Kraft seit 30. Dez. 2009 (AS 2010 63).
+
+9
+
+0.748.411
+
+Luftfahrt
+
 4 Im Fall der Zerstörung, des Verlusts, der Beschädigung oder der Verspätung eines
 
 Teiles der Güter oder irgendeines darin enthaltenen Gegenstands ist für die Feststellung, bis zu welchem Betrag der Luftfrachtführer haftet, nur das Gesamtgewicht der
@@ -503,13 +522,6 @@ darin enthaltenen Gegenstands den Wert anderer Frachtstücke, die in demselben
 Luftfrachtbrief oder derselben Empfangsbestätigung oder, wenn diese nicht ausgestellt wurden, in den anderen Aufzeichnungen im Sinne des Artikels 4 Absatz 2
 aufgeführt sind, so ist das Gesamtgewicht dieser Frachtstücke für die Feststellung,
 bis zu welchem Betrag der Luftfrachtführer haftet, massgebend.
-
-9
-
-0.748.411
-
-Luftfahrt
-
 5 Die Absätze 1 und 2 finden keine Anwendung, wenn nachgewiesen wird, dass der
 
 Schaden durch eine Handlung oder Unterlassung des Luftfrachtführers oder seiner
@@ -542,6 +554,14 @@ errechnet.
 der Ratifikation oder dem Beitritt oder jederzeit danach erklären, dass die Haftung
 des Luftfrachtführers in gerichtlichen Verfahren in ihrem Hoheitsgebiet im Fall des
 Artikels 21 auf 1 500 000 Rechnungseinheiten je Reisenden begrenzt ist, im Fall des
+
+10
+
+Vereinheitlichung bestimmter Vorschriften über die Beförderung
+im internationalen Luftverkehr. Übereink.
+
+0.748.411
+
 Artikels 22 Absatz 1 auf 62 500 Rechnungseinheiten je Reisenden, im Fall des
 Artikels 22 Absatz 2 auf 15 000 Rechnungseinheiten je Reisenden und im Fall des
 Artikels 22 Absatz 3 auf 250 Rechnungseinheiten für das Kilogramm. Eine Rechnungseinheit entspricht 651/2 Milligramm Gold von 900/1000 Feingehalt. Diese
@@ -551,13 +571,6 @@ des betreffenden Staates.
 3 Die Berechnung nach Absatz 1 Satz 4 und die Umrechnung nach Absatz 2 ist so
 
 vorzunehmen, dass soweit wie möglich die Beträge in den Artikeln 21 und 22 demselben Realwert in der Landeswährung des Vertragsstaats entsprechen, wie er sich
-10
-
-Vereinheitlichung bestimmter Vorschriften über die Beförderung
-im internationalen Luftverkehr – Übereink.
-
-0.748.411
-
 aus der Anwendung des Absatzes 1 Sätze 1 bis 3 ergeben würde. Die Vertragsstaaten unterrichten den Depositar bei der Hinterlegung der Ratifikations-, Annahme-,
 Genehmigungs- oder Beitrittsurkunde von der Berechnungsweise nach Absatz 1
 oder dem Ergebnis der Umrechnung nach Absatz 2 sowie von jeder Änderung
@@ -592,7 +605,13 @@ nicht erfolgt ist, seit Inkrafttreten des Übereinkommens, 30 Prozent überstieg
 Weitere Überprüfungen nach dem in Absatz 1 beschriebenen Verfahren werden
 nach jeweils fünf Jahren vorgenommen, erstmals am Ende des fünften Jahres, das
 auf eine Überprüfung nach diesem Absatz folgt.
+
+11
+
+0.748.411
 Art. 25
+
+Luftfahrt
 
 Vereinbarungen über Haftungshöchstbeträge
 
@@ -602,13 +621,7 @@ Art. 26
 
 Unwirksamkeit von Vertragsbestimmungen
 
-Jede Bestimmung des Beförderungsvertrags, durch welche die Haftung des Luftfrachtführers ausgeschlossen oder der in diesem Übereinkommen festgesetzte Haf11
-
-0.748.411
-
-Luftfahrt
-
-tungshöchstbetrag herabgesetzt werden soll, ist nichtig; ihre Nichtigkeit hat nicht die
+Jede Bestimmung des Beförderungsvertrags, durch welche die Haftung des Luftfrachtführers ausgeschlossen oder der in diesem Übereinkommen festgesetzte Haftungshöchstbetrag herabgesetzt werden soll, ist nichtig; ihre Nichtigkeit hat nicht die
 Nichtigkeit des gesamten Vertrags zur Folge; dieser unterliegt gleichwohl diesem
 Übereinkommen.
 Art. 27
@@ -649,6 +662,14 @@ Leute des Luftfrachtführers – Mehrheit von Ansprüchen
 genommen, der unter dieses Übereinkommen fällt, so kann er sich auf die Haftungsvoraussetzungen und -beschränkungen berufen, die nach diesem Übereinkommen
 für den Luftfrachtführer gelten, sofern er nachweist, dass er in Ausführung seiner
 Verrichtungen gehandelt hat.
+
+12
+
+Vereinheitlichung bestimmter Vorschriften über die Beförderung
+im internationalen Luftverkehr. Übereink.
+
+0.748.411
+
 2 Der Betrag, der in diesem Fall von dem Luftfrachtführer und seinen Leuten als
 
 Ersatz insgesamt zu leisten ist, darf die genannten Haftungsgrenzen nicht übersteigen.
@@ -656,15 +677,7 @@ Ersatz insgesamt zu leisten ist, darf die genannten Haftungsgrenzen nicht übers
 
 dung, wenn nachgewiesen wird, dass der Schaden durch eine Handlung oder Unterlassung der Leute des Luftfrachtführers verursacht worden ist, die entweder in der
 Absicht, Schaden herbeizuführen, oder leichtfertig und in dem Bewusstsein begangen wurde, dass wahrscheinlich ein Schaden eintreten wird.
-
-12
-
-Vereinheitlichung bestimmter Vorschriften über die Beförderung
-im internationalen Luftverkehr – Übereink.
-
 Art. 31
-
-0.748.411
 
 Fristgerechte Schadensanzeige
 
@@ -709,7 +722,13 @@ oder bei dem Gericht des Bestimmungsorts.
 Reisenden entstanden ist, kann bei einem der in Absatz 1 genannten Gerichte oder
 im Hoheitsgebiet eines Vertragsstaats erhoben werden, in dem der Reisende im
 Zeitpunkt des Unfalls seinen ständigen Wohnsitz hatte und in das oder aus dem der
-Luftfrachtführer Reisende im Luftverkehr gewerbsmässig befördert, und zwar entweder mit seinen eigenen Luftfahrzeugen oder aufgrund einer geschäftlichen Vereinbarung mit Luftfahrzeugen eines anderen Luftfrachtführers, und in dem der
+Luftfrachtführer Reisende im Luftverkehr gewerbsmässig befördert, und zwar entweder mit seinen eigenen Luftfahrzeugen oder aufgrund einer geschäftlichen Ver13
+
+0.748.411
+
+Luftfahrt
+
+einbarung mit Luftfahrzeugen eines anderen Luftfrachtführers, und in dem der
 Luftfrachtführer sein Gewerbe von Geschäftsräumen aus betreibt, deren Mieter oder
 Eigentümer er selbst oder ein anderer Luftfrachtführer ist, mit dem er eine geschäftliche Vereinbarung geschlossen hat.
 3 Im Sinne des Absatzes 2 bedeutet
@@ -719,12 +738,7 @@ a)
 «geschäftliche Vereinbarung» einen Vertrag zwischen Luftfrachtführern
 über die Erbringung gemeinsamer Beförderungsdienstleistungen für Reisende im Luftverkehr mit Ausnahme eines Agenturvertrags,
 
-13
-
-0.748.411
 b)
-
-Luftfahrt
 
 «ständiger Wohnsitz» den Hauptwohnsitz und gewöhnlichen Aufenthalt des
 Reisenden im Zeitpunkt des Unfalls. Die Staatsangehörigkeit des Reisenden
@@ -773,6 +787,14 @@ Luftfrachtführer ausgeführt werden, den Vorschriften dieses Übereinkommens
 unterworfen; er gilt für den Teil der Beförderung, der unter seiner Leitung ausgeführt wird, als Partei des Beförderungsvertrags.
 2 Bei einer solchen Beförderung kann der Reisende oder die sonst anspruchsberechtigte Person nur den Luftfrachtführer in Anspruch nehmen, der die Beförderung
 ausgeführt hat, in deren Verlauf der Unfall oder die Verspätung eingetreten ist, es sei
+
+14
+
+Vereinheitlichung bestimmter Vorschriften über die Beförderung
+im internationalen Luftverkehr. Übereink.
+
+0.748.411
+
 denn, dass der erste Luftfrachtführer durch ausdrückliche Vereinbarung die Haftung
 für die ganze Reise übernommen hat.
 3 Bei Reisegepäck oder Gütern kann der Reisende oder der Absender den ersten, der
@@ -780,15 +802,7 @@ für die ganze Reise übernommen hat.
 Reisende oder der Empfänger, der die Auslieferung verlangen kann, den letzten, und
 jeder von ihnen denjenigen Luftfrachtführer in Anspruch nehmen, der die Beförderung ausgeführt hat, in deren Verlauf die Zerstörung, der Verlust oder die Beschädigung erfolgt oder die Verspätung eingetreten ist. Diese Luftfrachtführer haften dem
 Reisenden oder dem Absender oder Empfänger als Gesamtschuldner.
-
-14
-
-Vereinheitlichung bestimmter Vorschriften über die Beförderung
-im internationalen Luftverkehr – Übereink.
-
 Art. 37
-
-0.748.411
 
 Rückgriffsrecht gegenüber Dritten
 
@@ -824,7 +838,13 @@ Folgenden als «ausführender Luftfrachtführer» bezeichnet) aufgrund einer Ver
 oder zum Teil auszuführen, ohne dass es sich hinsichtlich dieses Teiles um eine
 aufeinander folgende Beförderung im Sinne dieses Übereinkommens handelt. Die
 Berechtigung wird bis zum Beweis des Gegenteils vermutet.
+
+15
+
+0.748.411
 Art. 40
+
+Luftfahrt
 
 Haftung des vertraglichen und des ausführenden Luftfrachtführers
 
@@ -833,13 +853,7 @@ zum Teil aus, so unterstehen, soweit dieses Kapitel nichts anderes bestimmt, sow
 der vertragliche Luftfrachtführer als auch der ausführende Luftfrachtführer den
 Vorschriften dieses Übereinkommens, der erstgenannte für die gesamte im Vertrag
 vorgesehene Beförderung, der zweitgenannte nur für die Beförderung, die er ausführt.
-
-15
-
-0.748.411
 Art. 41
-
-Luftfahrt
 
 Wechselseitige Zurechnung
 
@@ -877,7 +891,15 @@ Haftungsvoraussetzungen und -beschränkungen berufen, die nach diesem Übereinko
 nicht, wenn der Nachweis erbracht wird, dass sie in einer Weise gehandelt haben,
 welche die Berufung auf die Haftungsbeschränkungen nach diesem Übereinkommen
 ausschliesst.
+
+16
+
+Vereinheitlichung bestimmter Vorschriften über die Beförderung
+im internationalen Luftverkehr. Übereink.
+
 Art. 44
+
+0.748.411
 
 Betrag des gesamten Schadenersatzes
 
@@ -886,15 +908,7 @@ der Betrag, den dieser Luftfrachtführer, der vertragliche Luftfrachtführer und
 Leute, sofern diese in Ausführung ihrer Verrichtungen gehandelt haben, als Schadenersatz zu leisten haben, den höchsten Betrag nicht übersteigen, der nach diesem
 Übereinkommen von dem vertraglichen oder dem ausführenden Luftfrachtführer als
 Schadenersatz beansprucht werden kann; keine der genannten Personen haftet jedoch über den für sie geltenden Höchstbetrag hinaus.
-
-16
-
-Vereinheitlichung bestimmter Vorschriften über die Beförderung
-im internationalen Luftverkehr – Übereink.
-
 Art. 45
-
-0.748.411
 
 Beklagter
 
@@ -929,6 +943,12 @@ Luftfrachtführer
 Dieses Kapitel, mit Ausnahme des Artikels 45, berührt nicht die Rechte und Pflichten der Luftfrachtführer untereinander, einschliesslich der Rechte auf Rückgriff oder
 Schadenersatz.
 
+17
+
+0.748.411
+
+Luftfahrt
+
 Kapitel VI: Sonstige Bestimmungen
 Art. 49
 
@@ -942,12 +962,6 @@ Art. 50
 Versicherung
 
 Die Vertragsstaaten verpflichten ihre Luftfrachtführer, sich zur Deckung ihrer Haftung nach diesem Übereinkommen angemessen zu versichern. Der Vertragsstaat, in
-17
-
-0.748.411
-
-Luftfahrt
-
 den ein Luftfrachtführer eine Beförderung ausführt, kann einen Nachweis über einen
 angemessenen Versicherungsschutz zur Deckung der Haftung nach diesem Übereinkommen verlangen.
 Art. 51
@@ -985,9 +999,16 @@ genehmigen oder ihm beizutreten. Eine Bezugnahme auf einen «Vertragsstaat» ode
 «Vertragsstaaten» in diesem Übereinkommen mit Ausnahme des Artikels 1 Absatz
 2, Artikels 3 Absatz 1 Buchstabe b, Artikels 5 Buchstabe b, der Artikel 23, 33 und
 46 sowie des Artikels 57 Buchstabe b gilt gleichermassen für eine Organisation der
+
+18
+
+Vereinheitlichung bestimmter Vorschriften über die Beförderung
+im internationalen Luftverkehr. Übereink.
+
+0.748.411
+
 regionalen Wirtschaftsintegration. Die Bezugnahmen in Artikel 24 auf «eine Mehrheit der Vertragsstaaten» und «ein Drittel der Vertragsstaaten» gelten nicht für eine
 Organisation der regionalen Wirtschaftsintegration.
-
 3 Dieses Übereinkommen bedarf der Ratifikation durch die Staaten und Organisatio-
 
 nen der regionalen Wirtschaftsintegration, die es unterzeichnet haben.
@@ -999,13 +1020,6 @@ oder Organisationen der regionalen Wirtschaftsintegration, die dieses
 
 der Internationalen Zivilluftfahrt-Organisation hinterlegt; diese wird hiermit zum
 Depositar bestimmt.
-18
-
-Vereinheitlichung bestimmter Vorschriften über die Beförderung
-im internationalen Luftverkehr – Übereink.
-
-0.748.411
-
 6 Dieses Übereinkommen tritt am sechzigsten Tag nach Hinterlegung der dreissigs-
 
 ten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde beim Depositar
@@ -1059,38 +1073,37 @@ Dieses Übereinkommen geht allen Vorschriften vor, die für die Beförderung im
 internationalen Luftverkehr gelten
 1.
 
-5
-
 zwischen Vertragsstaaten dieses Übereinkommens aufgrund dessen, dass
 diese Staaten gemeinsam Vertragsparteien folgender Übereinkünfte sind:
-a) Abkommen zur Vereinheitlichung von Regeln über die Beförderung im
-internationalen Luftverkehr, unterzeichnet in Warschau am 12. Oktober
-1929 (im Folgenden als «Warschauer Abkommen» bezeichnet);
-b) Protokoll zur Änderung des Abkommens zur Vereinheitlichung von
-Regeln über die Beförderung im internationalen Luftverkehr, unterzeichnet in Warschau am 12. Oktober 1929, beschlossen in Den Haag
-am 28. September 19555 (im Folgenden als «Haager Protokoll» bezeichnet);
-
-SR 0.748.410.1
-
 19
 
 0.748.411
 
 Luftfahrt
 
-c)
+a)
 
+Abkommen zur Vereinheitlichung von Regeln über die Beförderung im
+internationalen Luftverkehr, unterzeichnet in Warschau am 12. Oktober
+1929 (im Folgenden als «Warschauer Abkommen» bezeichnet);
+Protokoll zur Änderung des Abkommens zur Vereinheitlichung von
+Regeln über die Beförderung im internationalen Luftverkehr, unterzeichnet in Warschau am 12. Oktober 1929, beschlossen in Den Haag
+am 28. September 195510 (im Folgenden als «Haager Protokoll» bezeichnet);
 Zusatzabkommen zum Warschauer Abkommen zur Vereinheitlichung
 von Regeln über die von einem anderen als dem vertraglichen Luftfrachtführer ausgeführte Beförderung im internationalen Luftverkehr,
-unterzeichnet in Guadalajara am 18. September 19616 (im Folgenden
+unterzeichnet in Guadalajara am 18. September 196111 (im Folgenden
 als «Abkommen von Guadalajara» bezeichnet);
 Protokoll zur Änderung des am 12. Oktober 1929 in Warschau unterzeichneten Abkommens zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr in der Fassung des Haager
 Protokolls vom 28. September 1955, unterzeichnet in Guatemala-Stadt
 am 8. März 1971 (im Folgenden als «Protokoll von Guatemala-Stadt»
 bezeichnet);
 Zusatzprotokolle Nr. 1 bis 3 und Protokoll von Montreal Nr. 4 zur Änderung des Warschauer Abkommens in der Fassung des Haager Protokolls oder des Warschauer Abkommens in der Fassung des Haager Protokolls und des Protokolls von Guatemala-Stadt, unterzeichnet in
-Montreal am 25. September 19757 (im Folgenden als «Protokolle von
+Montreal am 25. September 197512 (im Folgenden als «Protokolle von
 Montreal» bezeichnet) oder
+
+b)
+
+c)
 
 d)
 
@@ -1114,6 +1127,21 @@ kann seine Erklärung jederzeit durch eine neue Erklärung ersetzen.
 ben, auf welche Gebietseinheiten sich das Übereinkommen erstreckt.
 3 Hinsichtlich eines Vertragsstaats, der eine solche Erklärung abgegeben hat,
 
+10
+11
+12
+
+20
+
+SR 0.748.410.1
+SR 0.748.410.2
+SR 0.748.410.3, 0.748.410.4, 0.748.410.6
+
+Vereinheitlichung bestimmter Vorschriften über die Beförderung
+im internationalen Luftverkehr. Übereink.
+
+0.748.411
+
 a)
 
 sind Bezugnahmen auf die «Landeswährung» in Artikel 23 als Bezugnahmen auf die Währung der betreffenden Gebietseinheit dieses Staates zu verstehen und
@@ -1130,19 +1158,6 @@ Vorbehalte
 Zu diesem Übereinkommen dürfen keine Vorbehalte angebracht werden; allerdings
 kann ein Vertragsstaat jederzeit durch eine an den Depositar gerichtete Notifikation
 erklären, dass dieses Übereinkommen nicht gilt für
-6
-7
-
-20
-
-SR 0.748.410.2
-SR 0.748.410.3, 0.748.410.4, 0.748.410.6
-
-0.748.411
-
-Vereinheitlichung bestimmter Vorschriften über die Beförderung
-im internationalen Luftverkehr – Übereink.
-
 a)
 
 die Beförderung im internationalen Luftverkehr, die unmittelbar von diesem
@@ -1161,7 +1176,13 @@ Warschauer Abkommens, des Haager Protokolls, des Abkommens von Guadalajara,
 des Protokolls von Guatemala-Stadt und der Protokolle von Montreal übermittelt.
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 30. Juni 20098
+21
+
+0.748.411
+
+Luftfahrt
+
+Geltungsbereich am 2. Dezember 200913
 Vertragsstaaten
 
 Ratifikation
@@ -1183,6 +1204,32 @@ Brasilien
 Bulgarien
 Chile*
 Chinaa
+Macau
+Cook-Inseln
+Dänemarkb
+Deutschland*
+Dominikanische Republik
+Ecuador
+El Salvador
+Estland
+Europäische Gemeinschaft
+(EG/EU/EWG)*
+Finnland*
+Frankreich
+Gambia
+Griechenland
+Indien
+Irland
+Island
+Italien
+Jamaika
+Japan*
+Jordanien
+Kamerun
+Kanada*
+Kap Verde
+Katar*
+Kenia
 
 24. Februar
 2005 B
@@ -1210,6 +1257,20 @@ Chinaa
 2009
 1. Juni
 2005
+1. Juni
+2005
+22. Mai
+2007 B
+29. April
+2004
+29. April
+2004
+21. September 2007
+27. Juni
+2006 B
+7. November 2007 B
+10. April
+2003
 
 25. April
 2005
@@ -1234,86 +1295,6 @@ Chinaa
 2009
 31. Juli
 2005
-
-8
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
-
-21
-
-0.748.411
-
-Luftfahrt
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
-Macau
-Cook-Inseln
-Dänemarkb
-Deutschland*
-Dominikanische Republik
-Ecuador
-El Salvador
-Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)*
-Finnland*
-Frankreich
-Gambia
-Griechenland
-Indien
-Irland
-Island
-Italien
-Japan*
-Jordanien
-Kamerun
-Kanada*
-Kap Verde
-Katar*
-Kenia
-Kolumbien
-Korea (Süd-)
-Kroatien
-Kuba
-Kuwait
-Lettland
-Libanon
-Litauen*
-Luxemburg*
-Madagaskar
-Malaysia*
-Malediven
-Mali
-Malta
-Mazedonien
-Mexiko
-Moldau
-Monaco
-Mongolei
-Namibia
-
-1. Juni
-2005
-22. Mai
-2007 B
-29. April
-2004
-29. April
-2004
-21. September 2007
-27. Juni
-2006 B
-7. November 2007 B
-10. April
-2003
-
 31. Juli
 2005
 21. Juli
@@ -1347,6 +1328,8 @@ Namibia
 2004
 29. April
 2004
+7. Juli
+2009
 20. Juni
 2000 B
 12. April
@@ -1358,6 +1341,99 @@ Namibia
 15. November 2004 B
 7. Januar
 2002
+
+28. Juni
+2004
+28. Juni
+2004
+28. Juni
+2004
+9. Mai
+2004
+4. November 2003
+30. Juni
+2009
+28. Juni
+2004
+16. August
+2004
+28. Juni
+2004
+5. September 2009
+4. November 2003
+4. November 2003
+4. November 2003
+4. November 2003
+22. Oktober
+2004
+14. Januar
+2005
+4. November 2003
+
+13
+
+22
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
+0.748.411
+
+Vereinheitlichung bestimmter Vorschriften über die Beförderung
+im internationalen Luftverkehr. Übereink.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Kolumbien
+Korea (Süd-)
+Kroatien
+Kuba
+Kuwait
+Lettland
+Libanon
+Litauen*
+Luxemburg*
+Madagaskar
+Malaysia*
+Malediven
+Mali
+Malta
+Mazedonien
+Mexiko
+Moldau
+Monaco
+Mongolei
+Namibia
+Neuseeland
+Tokelau
+Niederlande*
+Nigeria
+Norwegen
+Oman
+Österreich*
+Pakistan
+Panama
+Paraguay
+Peru
+Polen
+Portugal
+Rumänien
+Saudi-Arabien
+Schweden
+Schweiz
+Singapur*
+Slowakei
+Slowenien
+Spanien*
+St. Vincent und die Grenadinen
+Südafrika
+Syrien
+
 28. März
 2003
 30. Oktober
@@ -1392,115 +1468,6 @@ Namibia
 5. Oktober
 2004 B
 27. September 2001
-
-28. Juni
-2004
-28. Juni
-2004
-28. Juni
-2004
-9. Mai
-2004
-4. November 2003
-30. Juni
-2009
-28. Juni
-2004
-16. August
-2004
-28. Juni
-2004
-4. November 2003
-4. November 2003
-4. November 2003
-4. November 2003
-22. Oktober
-2004
-14. Januar
-2005
-4. November 2003
-4. November 2003
-29. Dezember 2007
-23. März
-2008
-13. Dezember 2005
-4. November 2003
-15. Februar
-2005
-14. Mai
-2005
-29. Januar
-2005
-28. Juni
-2004
-26. Februar
-2007
-29. Februar
-2008
-30. Dezember 2005
-16. März
-2008
-4. Juli
-2004
-4. November 2003
-4. November 2003
-17. Mai
-2009
-17. Oktober
-2004
-4. Dezember 2004
-4. November 2003
-
-22
-
-0.748.411
-
-Vereinheitlichung bestimmter Vorschriften über die Beförderung
-im internationalen Luftverkehr – Übereink.
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
-Neuseeland
-Tokelau
-Niederlande*
-Nigeria
-Norwegen
-Oman
-Österreich*
-Pakistan
-Panama
-Paraguay
-Peru
-Polen
-Portugal
-Rumänien
-Saudi-Arabien
-Schweden
-Schweiz
-Singapur*
-Slowakei
-Slowenien
-Spanien*
-St. Vincent und die Grenadinen
-Südafrika
-Syrien
-Tansania
-Tonga
-Tschechische Republik*
-Ukraine
-Ungarn
-Uruguay
-Vanuatu
-Vereinigte Arabische Emirate
-Vereinigte Staaten*
-Vereinigtes Königreich
-Zypern
-
 18. November 2002
 18. November 2002
 29. April
@@ -1543,23 +1510,38 @@ Zypern
 22. November 2006
 18. Juli
 2002 B
-11. Februar
-2003 B
-20. November 2003 B
-16. November 2000
-6. März
-2009 B
-8. November 2004 B
-4. Februar
-2008
-9. November 2005 B
-7. Juli
-2000 B
-5. September 2003
-29. April
-2004
-20. November 2002 B
 
+4. November 2003
+29. Dezember 2007
+23. März
+2008
+13. Dezember 2005
+4. November 2003
+15. Februar
+2005
+14. Mai
+2005
+29. Januar
+2005
+28. Juni
+2004
+26. Februar
+2007
+29. Februar
+2008
+30. Dezember 2005
+16. März
+2008
+4. Juli
+2004
+4. November 2003
+4. November 2003
+17. Mai
+2009
+17. Oktober
+2004
+4. Dezember 2004
+4. November 2003
 4. November 2003
 4. November 2003
 28. Juni
@@ -1594,6 +1576,48 @@ Zypern
 21. Januar
 2007
 4. November 2003
+23
+
+0.748.411
+
+Luftfahrt
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Tansania
+Tonga
+Tschechische Republik*
+Ukraine
+Ungarn
+Uruguay
+Vanuatu
+Vereinigte Arabische Emirate
+Vereinigte Staaten*
+Vereinigtes Königreich
+Zypern
+
+11. Februar
+2003 B
+20. November 2003 B
+16. November 2000
+6. März
+2009 B
+8. November 2004 B
+4. Februar
+2008
+9. November 2005 B
+7. Juli
+2000 B
+5. September 2003
+29. April
+2004
+20. November 2002 B
+
 4. November 2003
 19. Januar
 2004
@@ -1617,6 +1641,8 @@ Zypern
 a
 b
 
+24
+
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
 Texte können auf der Internetseite der Internationalen Zivilluftfahrtsorganisation:
@@ -1624,11 +1650,3 @@ http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm eingesehen oder bei de
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereink. gilt nicht für die Besondere Verwaltungsregion (SAR) Hong Kong.
 Das Übereink. gilt nicht für die Färöer.
-
-23
-
-0.748.411
-
-24
-
-Luftfahrt
