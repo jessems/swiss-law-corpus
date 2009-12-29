@@ -4,8 +4,8 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Convention du 17 octobre 2003 pour la sauvegarde du patrimoine culturel immatériel"
 lang: "fr"
-version: "2008-10-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20081016/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20081016-fr-pdf-a.pdf"
+version: "2009-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20091230/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20091230-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvée par l'Assemblée fédérale le 20 mars 20081
 Instrument de ratification déposé par la Suisse le 16 juillet 2008
 Entrée en vigueur pour la Suisse le 16 octobre 2008
 
-(Etat le 16 octobre 2008)
+(Etat le 30
+
+décembre 2009)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation,
 la science et la culture,
@@ -155,9 +157,9 @@ e)
 
 les savoir-faire liés à l’artisanat traditionnel.
 
-3. On entend par «sauvegarde» les mesures visant à assurer la viabilité du patrimoine culturel immatériel, y compris l’identification, la documentation, la recherche, la préservation, la protection, la promotion, la mise en valeur, la transmission,
-essentiellement par l’éducation formelle et non formelle, ainsi que la revitalisation
-des différents aspects de ce patrimoine.
+3. On entend par «sauvegarde» les mesures visant à assurer la viabilité du patrimoine culturel immatériel, y compris l’identification, la documentation, la recherche, la
+préservation, la protection, la promotion, la mise en valeur, la transmission, essentiellement par l’éducation formelle et non formelle, ainsi que la revitalisation des
+différents aspects de ce patrimoine.
 4. On entend par «Etats parties» les Etats qui sont liés par la présente Convention et
 entre lesquels celle-ci est en vigueur.
 5. La présente Convention s’applique mutatis mutandis aux territoires visés à
@@ -202,9 +204,10 @@ Art. 5
 Comité intergouvernemental de sauvegarde du patrimoine
 culturel immatériel
 
-1. Il est institué auprès de l’UNESCO un Comité intergouvernemental de sauvegarde du patrimoine culturel immatériel, ci-après dénommé «le Comité». Il est
-composé de représentants de 18 Etats parties, élus par les Etats parties réunis en
-Assemblée générale dès que la présente Convention entrera en vigueur conformément à l’art. 34.
+1. Il est institué auprès de l’UNESCO un Comité intergouvernemental de sauvegarde du patrimoine culturel immatériel, ci-après dénommé «le Comité». Il est composé
+de représentants de 18 Etats parties, élus par les Etats parties réunis en Assemblée
+générale dès que la présente Convention entrera en vigueur conformément à l’art.
+34.
 2. Le nombre des Etats membres du Comité sera porté à 24 dès lors que le nombre
 d’Etats parties à la Convention atteindra 50.
 Art. 6
@@ -299,8 +302,8 @@ Arts. Culture
 Accréditation des organisations consultatives
 
 1. Le Comité propose à l’Assemblée générale l’accréditation d’organisations non
-gouvernementales possédant des compétences avérées dans le domaine du patrimoine culturel immatériel. Ces organisations auront des fonctions consultatives
-auprès du Comité.
+gouvernementales possédant des compétences avérées dans le domaine du patrimoine culturel immatériel. Ces organisations auront des fonctions consultatives auprès
+du Comité.
 2. Le Comité propose également à l’Assemblée générale les critères et modalités de
 cette accréditation.
 Art. 10
@@ -478,8 +481,8 @@ particulier l’échange d’informations et d’expériences, des initiatives c
 que la mise en place d’un mécanisme d’assistance aux Etats parties dans leurs efforts
 pour sauvegarder le patrimoine culturel immatériel.
 2. Sans préjudice des dispositions de leur législation nationale et de leurs droit et
-pratiques coutumiers, les Etats parties reconnaissent que la sauvegarde du patrimoine culturel immatériel est dans l’intérêt général de l’humanité et s’engagent, à
-cette fin, à coopérer aux niveaux bilatéral, sous-régional, régional et international.
+pratiques coutumiers, les Etats parties reconnaissent que la sauvegarde du patrimoine culturel immatériel est dans l’intérêt général de l’humanité et s’engagent, à cette
+fin, à coopérer aux niveaux bilatéral, sous-régional, régional et international.
 Art. 20
 
 Objectifs de l’assistance internationale
@@ -542,8 +545,7 @@ Art. 22
 
 Conditions de l’assistance internationale
 
-1. Le Comité établit la procédure d’examen des demandes d’assistance internationale et précise les éléments de la demande tels que les mesures envisagées, les
-interventions nécessaires et l’évaluation de leur coût.
+1. Le Comité établit la procédure d’examen des demandes d’assistance internationale et précise les éléments de la demande tels que les mesures envisagées, les interventions nécessaires et l’évaluation de leur coût.
 9
 
 0.440.6
@@ -850,36 +852,44 @@ RS 0.120
 
 Arts. Culture
 
-Champ d’application le 11 septembre 20086
+Champ d’application le 30 décembre 20096
 Etats parties
 
 Ratification
 
+Afghanistan
 Albanie
 Algérie
 Arabie Saoudite*
 Argentine*
 Arménie
+Autriche
 Azerbaïdjan
+Bangladesh
+Barbade
 Bélarus
 Belgique
 Belize
 Bhoutan
 Bolivie
+Bosnie et Herzégovine
 Brésil
 Bulgarie
 Burkina Faso
 Burundi
 Cambodge
+Chili
 Chine
 Hong Kong
 Chypre
 Colombie*
+Corée (Nord)
 Corée (Sud)
 Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba
+Danemarka
 Djibouti
 Dominique
 Egypte
@@ -888,40 +898,40 @@ Equateur
 Espagne
 Estonie
 Ethiopie
-France
-Gabon
-Géorgie
-Grèce
-Guatemala
-Guinée
-Honduras
-Hongrie
 
+30 mars
 4 juin
 15 mars
 10 janvier
 9 août
 18 mai
+9 avril
 18 janvier
+11 juin
+2 octobre
 3 février
 24 mars
 4 décembre
 12 octobre
 28 février
+23 février
 1er mars
 10 mars
 21 juillet
 25 août
 13 juin
+10 décembre
 2 décembre
 6 janvier
 24 février
 19 mars
+21 novembre
 9 février
 23 février
 13 juillet
 28 juillet
 29 mai
+30 octobre
 30 août
 5 septembre
 3 août
@@ -930,14 +940,6 @@ Hongrie
 25 octobre
 27 janvier
 24 février
-11 juillet
-18 juin
-18 mars
-3 janvier
-25 octobre
-20 février
-24 juillet
-17 mars
 
 6
 
@@ -945,73 +947,81 @@ Hongrie
 
 Entrée en vigueur
 
+2009
 2006
 2004
 2008
 2006
 2006
+2009
 2007
+2009
+2008
 2005
 2006
 2007
 2005
 2006
+2009
 2006
 2006
 2006
 2006
 2006
+2008
 2004
 2005
 2006
 2008
+2008
 2005
 2007
 2006
 2005
 2007
+2009
 2007
 2005
 2005
 2005
 2008
 2006
-2006
-2006
-2006
-2004
-2008
-2007
-2006
-2008
 2006
 2006
 
+30 septembre
 4 juillet
 20 avril
 10 avril
 9 novembre
 18 août
+9 juillet
 18 avril
+11 septembre
+2 janvier
 20 avril
 24 juin
 4 mars
 20 avril
 28 mai
+23 mai
 1er juin
 10 juin
 21 octobre
 25 novembre
 13 septembre
+10 mars
 20 avril
 20 avril
 24 mai
 19 juin
+21 février
 20 avril
 23 mai
 13 octobre
 20 avril
 29 août
+30 janvier
 30 novembre
 20 avril
 20 avril
@@ -1020,54 +1030,46 @@ Entrée en vigueur
 25 janvier
 27 avril
 24 mai
-11 octobre
-20 avril
-8 juin
-3 avril
-25 janvier
-20 mai
-24 octobre
-17 juin
 
+2009
 2006
 2006
 2008
 2006
 2006
+2009
 2007
+2009
+2009
 2006
 2006
 2008
 2006
 2006
+2009
 2006
 2006
 2006
 2006
 2006
-2006
-2006
-2006
-2008
-2006
-2007
-2006
-2006
-2007
-2007
+2009
 2006
 2006
 2006
 2008
+2009
+2006
 2007
 2006
+2006
+2007
+2010
+2007
 2006
 2006
 2006
 2008
 2007
-2007
-2008
 2006
 2006
 
@@ -1082,6 +1084,16 @@ Etats parties
 
 Ratification
 
+France
+Gabon
+Géorgie
+Grèce
+Grenade
+Guatemala
+Guinée
+Haïti
+Honduras
+Hongrie
 Inde
 Indonésie*
 Iran
@@ -1106,6 +1118,7 @@ Mexique
 Moldova
 Monaco
 Mongolie
+Monténégro
 Mozambique
 Namibie
 Nicaragua
@@ -1113,21 +1126,20 @@ Niger
 Nigéria
 Norvège
 Oman
+Ouganda
 Ouzbékistan
 Pakistan
-Panama
-Paraguay
-Pérou
-Philippines
-Portugal
-République centrafricaine
-République dominicaine
-Roumanie
-Sainte-Lucie
-Sao Tomé-et-Principe
-Sénégal
-Seychelles
 
+11 juillet
+18 juin
+18 mars
+3 janvier
+15 janvier
+25 octobre
+20 février
+17 septembre
+24 juillet
+17 mars
 9 septembre
 15 octobre
 23 mars
@@ -1152,6 +1164,7 @@ Seychelles
 24 mars
 4 juin
 29 juin
+14 septembre
 18 octobre
 19 septembre
 14 février
@@ -1159,23 +1172,22 @@ Seychelles
 21 octobre
 17 janvier
 4 août
+13 mai
 29 janvier
 7 octobre
-20 août
-14 septembre
-23 septembre
-18 août
-21 mai
-7 décembre
-2 octobre
-20 janvier
-1er février
-25 juillet
-5 janvier
-15 février
 
 Entrée en vigueur
 
+2006
+2004
+2008
+2007
+2009
+2006
+2008
+2009
+2006
+2006
 2005
 2007
 2006
@@ -1200,6 +1212,7 @@ Entrée en vigueur
 2006
 2007
 2005
+2009
 2007
 2007
 2006
@@ -1207,21 +1220,20 @@ Entrée en vigueur
 2005
 2007
 2005
+2009
 2008
-2005
-2004
-2006
-2005
-2006
-2008
-2004
-2006
-2006
-2007
-2006
-2006
 2005
 
+11 octobre
+20 avril
+8 juin
+3 avril
+15 avril
+25 janvier
+20 mai
+17 décembre
+24 octobre
+17 juin
 20 avril
 15 janvier
 23 juin
@@ -1246,6 +1258,7 @@ Entrée en vigueur
 24 juin
 4 septembre
 20 avril
+14 décembre
 18 janvier
 19 décembre
 14 mai
@@ -1253,22 +1266,21 @@ Entrée en vigueur
 20 avril
 17 avril
 20 avril
+13 août
 29 avril
-20 avril
-20 avril
-14 décembre
-20 avril
-18 novembre
-21 août
-20 avril
-2 janvier
-20 avril
-1er mai
-25 octobre
-20 avril
 20 avril
 
 2006
+2006
+2008
+2007
+2009
+2007
+2008
+2009
+2006
+2006
+2006
 2008
 2006
 2006
@@ -1292,6 +1304,7 @@ Entrée en vigueur
 2006
 2007
 2006
+2009
 2008
 2007
 2006
@@ -1299,74 +1312,116 @@ Entrée en vigueur
 2006
 2007
 2006
+2009
 2008
-2006
-2006
-2006
-2006
-2006
-2008
-2006
-2007
-2006
-2007
-2006
-2006
 2006
 17
 
 0.440.6
 
-Arts. Culture
-
 Etats parties
+
+Arts. Culture
 
 Ratification
 
+Panama
+20 août
+Papouasie-Nouvelle-Guinée
+12 septembre
+Paraguay
+14 septembre
+Pérou
+23 septembre
+Philippines
+18 août
+Portugal
+21 mai
+Qatar
+1er septembre
+République centrafricaine
+7 décembre
+République dominicaine
+2 octobre
+République tchèque
+18 février
+Roumanie
+20 janvier
+Sainte-Lucie
+1er février
+Saint-Vincent-et-les Grenadines 25 septembre
+Sao Tomé-et-Principe
+25 juillet
+Sénégal
+5 janvier
+Seychelles
+15 février
 Slovaquie
-Soudan
-Sri Lanka
-Suisse
-Syrie*
-Tchad
-Tunisie
-Turquie
-Ukraine
-Uruguay
-Venezuela
-Vietnam
-Yémen
-Zambie
-Zimbabwe
-
 24 mars
+Slovénie
+18 septembre
+Soudan
 19 juin
+Sri Lanka
 21 avril
+Suisse
 16 juillet
+Syrie*
 11 mars
+Tchad
 17 juin
+Togo
+5 février
+Tunisie
 24 juillet
+Turquie
 27 mars
+Ukraine
 27 mai
+Uruguay
 18 janvier
+Venezuela
 12 avril
+Vietnam
 20 septembre
+Yémen
 8 octobre
+Zambie
 10 mai
+Zimbabwe
 30 mai
-
 *
+
+a
 
 18
 
 Entrée en vigueur
 
+2004
+2008
 2006
+2005
+2006
+2008
+2008
+2004
+2006
+2009
+2006
+2007
+2009
+2006
+2006
+2005
+2006
+2008
 2008
 2008
 2008
 2005
 2008
+2009
 2006
 2006
 2008
@@ -1377,12 +1432,30 @@ Entrée en vigueur
 2006
 2006
 
+20 avril
+12 décembre
+14 décembre
+20 avril
+18 novembre
+21 août
+1er décembre
+20 avril
+2 janvier
+18 mai
+20 avril
+1er mai
+25 décembre
+25 octobre
+20 avril
+20 avril
 24 juin
+18 décembre
 19 septembre
 21 juillet
 16 octobre
 20 avril
 17 septembre
+5 mai
 24 octobre
 27 juin
 27 août
@@ -1395,10 +1468,28 @@ Entrée en vigueur
 
 2006
 2008
+2006
+2006
+2006
+2008
+2008
+2006
+2007
+2009
+2006
+2007
+2009
+2006
+2006
+2006
+2006
+2008
+2008
 2008
 2008
 2006
 2008
+2009
 2006
 2006
 2008
@@ -1414,3 +1505,4 @@ Les réserves et déclarations ne sont pas publiées au RO. Les textes en franç
 anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations
 Unies pour l’éducation, la science et la culture (UNESCO): http://portal.unesco.org (voir
 «textes normatifs») ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+La convention ne s'applique ni aux Iles Féroé ni au Groenland.
