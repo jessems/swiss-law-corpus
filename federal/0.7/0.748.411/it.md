@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convenzione del 28 maggio 1999 per l'unificazione di alcune norme sul trasporto aereo internazionale"
 lang: "it"
-version: "2009-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20090526/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20090526-it-pdf-a.pdf"
+version: "2009-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20091230/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20091230-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 17 dicembre 20042
 Ratificata tramite strumenti depositati dalla Svizzera il 7 luglio 2005
 Entrata in vigore per la Svizzera il 5 settembre 2005
 
-(Stato 30 giugno 2009)
+(Stato 30 dicembre 2009)
 
 Gli Stati parte alla presente Convenzione,
 riconoscendo il significativo contributo che la Convenzione per l’unificazione di
@@ -453,13 +453,15 @@ Art. 21
 
 Risarcimento in caso di morte o lesione del passeggero
 
-1 Per i danni di cui all’articolo 17 paragrafo 1, che non eccedono i 100 000 diritti
+1 Per i danni di cui all’articolo 17 paragrafo 1, che non eccedono i 113 1005
 
+diritti
 speciali di prelievo per passeggero, il vettore non può escludere né limitare la propria
 responsabilità.
+
 2 Il vettore non risponde dei danni di cui all’articolo 17 paragrafo 1 che eccedono i
 
-100 000 diritti speciali di prelievo per passeggero qualora dimostri che:
+113 1006 diritti speciali di prelievo per passeggero qualora dimostri che:
 a)
 
 il danno non è dovuto a negligenza, atto illecito o omissione propria o dei
@@ -478,12 +480,12 @@ e per le merci
 1 Nel
 
 trasporto di persone, in caso di danno da ritardo, così come specificato
-all’articolo 19, la responsabilità del vettore è limitata alla somma di 4150 diritti
+all’articolo 19, la responsabilità del vettore è limitata alla somma di 46947 diritti
 speciali di prelievo per passeggero.
 
 2 Nel trasporto di bagagli, la responsabilità del vettore in caso di distruzione, perdita,
 
-deterioramento o ritardo è limitata alla somma di 1000 diritti speciali di prelievo per
+deterioramento o ritardo è limitata alla somma di 11318 diritti speciali di prelievo per
 passeggero, salvo dichiarazione speciale di interesse alla consegna a destinazione
 effettuata dal passeggero al momento della consegna al vettore del bagaglio, dietro
 pagamento di un’eventuale tassa supplementare. In tal caso il vettore sarà tenuto al
@@ -491,10 +493,33 @@ risarcimento sino a concorrenza della somma dichiarata, a meno che egli non dimo
 che tale somma è superiore all’interesse reale del mittente alla consegna a destinazione.
 3 Nel trasporto di merci, la responsabilità del vettore in caso di distruzione, perdita,
 
-deterioramento o ritardo è limitata alla somma di 17 diritti speciali di prelievo per
+deterioramento o ritardo è limitata alla somma di 199 diritti speciali di prelievo per
 chilogrammo, salvo dichiarazione speciale di interesse alla consegna a destinazione,
 effettuata dal mittente al momento della consegna del collo al vettore, dietro pagamento di un’eventuale tassa supplementare. In tal caso il vettore sarà tenuto al
 risarcimento sino a concorrenza della somma dichiarata, a meno che egli non dimostri
+5
+6
+7
+8
+9
+
+8
+
+Nuovo limite di responsabilità giusta la modifica del 4 nov. 2009, in vigore dal 30 dic. 2009
+(RU 2010 63).
+Nuovo limite di responsabilità giusta la modifica del 4 nov. 2009, in vigore dal 30 dic. 2009
+(RU 2010 63).
+Nuovo limite di responsabilità giusta la modifica del 4 nov. 2009, in vigore dal 30 dic. 2009
+(RU 2010 63).
+Nuovo limite di responsabilità giusta la modifica del 4 nov. 2009, in vigore dal 30 dic. 2009
+(RU 2010 63).
+Nuovo limite di responsabilità giusta la modifica del 4 nov. 2009, in vigore dal 30 dic. 2009
+(RU 2010 63).
+
+Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
+
+0.748.411
+
 che tale somma è superiore all’interesse reale del mittente alla consegna a destinazione.
 4 In caso di distruzione, perdita, deterioramento o ritardo di una parte delle merci o di
 
@@ -503,12 +528,6 @@ vettore si tiene esclusivamente conto del peso totale del collo o dei colli inte
 Tuttavia, allorché la distruzione, la perdita, il deterioramento o il ritardo di una parte
 delle merci, o di un oggetto in esse contenuto, pregiudichi il valore di altri colli coperti
 dalla stessa lettera di trasporto aereo o dalla stessa ricevuta di carico o, qualora tali
-8
-
-Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
-
-0.748.411
-
 documenti non siano stati rilasciati, dalla stessa registrazione con altri mezzi di cui
 all’articolo 4 paragrafo 2, ai fini della determinazione del limite di responsabilità si
 deve altresì tener conto del peso totale di tali altri colli.
@@ -549,6 +568,12 @@ dichiarare che nei procedimenti giudiziari sul loro territorio il limite di resp
 del vettore di cui all’articolo 21 è fissato in 1 500 000 unità monetarie per passeggero;
 in 62 500 unità monetarie per passeggero in relazione all’articolo 22 paragrafo 1; in
 15 000 unità monetarie per passeggero in relazione all’articolo 22 paragrafo 2 e in 250
+9
+
+0.748.411
+
+Aviazione
+
 unità monetarie per chilogrammo in relazione all’articolo 22 paragrafo 3. Tale unità
 monetaria corrisponde a sessantacinque milligrammi e mezzo di oro puro al titolo di
 novecento millesimi. Tali somme possono essere convertite in cifra tonda nella
@@ -558,12 +583,6 @@ effettuata conformemente alla legislazione dello Stato interessato.
 
 versione illustrato nel paragrafo 2 saranno applicati in maniera tale da esprimere nella
 moneta nazionale dello Stato parte, nella misura del possibile, lo stesso valore reale,
-9
-
-0.748.411
-
-Aviazione
-
 per le somme di cui agli articoli 21 e 22, che risulterebbe dall’applicazione delle prime
 tre frasi del paragrafo 1. Gli Stati parte comunicheranno al depositario della presente
 Convenzione, a seconda dei casi, il metodo di calcolo adottato in applicazione del
@@ -604,7 +623,14 @@ revisione ovvero, in assenza di una precedente revisione, dalla data di entrata 
 vigore della presente Convenzione. Revisioni successive secondo la procedura
 descritta al paragrafo 1 verranno effettuate ad intervalli di cinque anni a partire dalla
 fine del quinto anno successivo alla data delle revisioni di cui al presente paragrafo.
+
+10
+
+Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
+
 Art. 25
+
+0.748.411
 
 Clausola sui limiti
 
@@ -616,13 +642,6 @@ Nullità delle clausole contrattuali
 
 È nulla ogni clausola contrattuale intesa ad escludere la responsabilità del vettore o a
 fissare un limite inferiore a quello previsto nella presente Convenzione. La nullità di
-
-10
-
-Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
-
-0.748.411
-
 detta clausola non determina tuttavia la nullità dell’intero contratto, il quale rimane
 soggetto alle disposizioni della presente Convenzione.
 Art. 27
@@ -668,6 +687,12 @@ incaricati non può superare i predetti limiti.
 3 Le disposizioni dei paragrafi 1 e 2 non si applicano al trasporto di merci qualora
 
 venga dimostrato che il danno deriva da un atto o da una omissione del dipendente o
+11
+
+0.748.411
+
+Aviazione
+
 dell’incaricato commessi o con l’intenzione di provocare un danno o temerariamente
 e con la consapevolezza che probabilmente ne deriverà un danno.
 Art. 31
@@ -678,13 +703,6 @@ Termini per la presentazione dei reclami
 
 persona avente diritto alla consegna costituisce, salvo prova contraria, presunzione
 che gli stessi sono stati consegnati in buono stato e conformemente al titolo di
-
-11
-
-0.748.411
-
-Aviazione
-
 trasporto o alle registrazioni con altri mezzi di cui all’articolo 3 paragrafo 2 e
 all’articolo 4 paragrafo 2.
 2 In caso di danno, la persona avente diritto alla consegna deve, appena constatato il
@@ -728,11 +746,17 @@ accordo commerciale.
 
 a)
 
+12
+
 «accordo commerciale» indica un accordo, diverso dall’accordo di agenzia,
 concluso tra vettori e relativo alla fornitura di servizi comuni per il trasporto
 aereo di passeggeri;
 
+Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
+
 b)
+
+0.748.411
 
 «residenza principale e permanente» indica il luogo in cui, al momento
 dell’incidente, il passeggero ha fissa e permanente dimora. La nazionalità del
@@ -740,13 +764,7 @@ passeggero non costituisce l’elemento determinante a tale scopo.
 
 4 Si applicano le norme procedurali del tribunale adito.
 
-12
-
-Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
-
 Art. 34
-
-0.748.411
 
 Arbitrato
 
@@ -797,18 +815,18 @@ confronti dell’ultimo vettore, e inoltre entrambi potranno agire contro il vet
 effettuato il trasporto nel corso del quale si sono verificati la distruzione, la perdita, il
 deterioramento o il ritardo. I vettori sono responsabili singolarmente e solidalmente
 nei confronti del passeggero o del mittente o del destinatario.
+
+13
+
+0.748.411
 Art. 37
+
+Aviazione
 
 Regresso nei confronti di terzi
 
 Nessuna disposizione della Convenzione impedisce alla persona responsabile del
 danno ai sensi della presente Convenzione di ricorrere contro qualsiasi altra persona.
-
-13
-
-0.748.411
-
-Aviazione
 
 Capitolo IV: Trasporto combinato
 Art. 38
@@ -860,15 +878,15 @@ sono parimenti considerati come atti e omissioni del vettore contrattuale.
 2 Gli atti e omissioni del vettore contrattuale e dei suoi dipendenti e incaricati com-
 
 piuti nell’esercizio delle loro funzioni, concernenti il trasporto effettuato dal vettore
-contrattuale, sono considerati come atti e omissioni del vettore contrattuale. Tuttavia,
-per tali atti e omissioni, il vettore contrattuale non potrà incorrere in una responsabilità
-superiore ai limiti fissati agli articoli 21, 22, 23 e 24. Nessun accordo speciale conferente al vettore contrattuale obblighi non previsti dalla presente Convenzione,
 14
 
 Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
 
 0.748.411
 
+contrattuale, sono considerati come atti e omissioni del vettore contrattuale. Tuttavia,
+per tali atti e omissioni, il vettore contrattuale non potrà incorrere in una responsabilità
+superiore ai limiti fissati agli articoli 21, 22, 23 e 24. Nessun accordo speciale conferente al vettore contrattuale obblighi non previsti dalla presente Convenzione,
 nessuna rinuncia a diritti o a mezzi di tutela derivanti dalla presente Convenzione,
 nessuna dichiarazione speciale d’interesse alla consegna a destinazione ai sensi
 dell’articolo 22 potranno essere fatti valere contro il vettore di fatto, salvo che questi
@@ -916,15 +934,15 @@ Giurisdizione addizionale
 L’azione per il risarcimento per danni di cui all’articolo 45 è promossa, a scelta
 dell’attore, nel territorio di uno degli Stati parte, o davanti ad uno dei tribunali presso
 i quali può essere promossa l’azione contro il vettore contrattuale ai sensi dell’articolo
-33 o davanti al tribunale competente del luogo in cui il vettore di fatto ha la sua
-residenza o la sede principale della sua attività.
-
 15
 
 0.748.411
-Art. 47
 
 Aviazione
+
+33 o davanti al tribunale competente del luogo in cui il vettore di fatto ha la sua
+residenza o la sede principale della sua attività.
+Art. 47
 
 Nullità di clausole contrattuali
 
@@ -1067,9 +1085,9 @@ La presente Convenzione prevale su ogni altra disposizione in materia di traspor
 aereo internazionale:
 1)
 
-5
-6
-7
+10
+11
+12
 
 18
 
@@ -1080,11 +1098,11 @@ internazionale firmata a Varsavia il 12 ottobre 1929 (qui appresso
 denominata Convenzione di Varsavia);
 b) il Protocollo che modifica la Convenzione per l’unificazione di alcune
 norme sul trasporto aereo internazionale firmata a Varsavia il 12 ottobre
-1929, adottato all’Aja il 28 settembre 19555 (qui appresso denominato
+1929, adottato all’Aja il 28 settembre 195510 (qui appresso denominato
 Protocollo dell’Aja);
 c) la Convenzione complementare alla Convenzione di Varsavia per
 l’unificazione di alcune norme sul trasporto aereo internazionale eseguito da persona diversa dal vettore contrattuale, firmata a Guadalajara il
-18 settembre 19616 (qui appresso denominata Convenzione di Guadalajara);
+18 settembre 196111 (qui appresso denominata Convenzione di Guadalajara);
 d) il Protocollo che modifica la Convenzione per l’unificazione di alcune
 norme sul trasporto aereo internazionale firmata a Varsavia il 12 ottobre
 1929 così come modificata dal Protocollo adottato all’Aja il 28 settembre
@@ -1092,7 +1110,7 @@ norme sul trasporto aereo internazionale firmata a Varsavia il 12 ottobre
 e) i Protocolli aggiuntivi dal n. 1 al n. 3 e il Protocollo n. 4 di Montreal che
 modificano la Convenzione di Varsavia così come modificata dal Protocollo dell’Aja o la Convenzione di Varsavia così come modificata sia
 dal Protocollo dell’Aja che dal Protocollo di Città del Guatemala firmati
-a Montreal il 25 settembre 19757 (qui appresso denominati Protocolli di
+a Montreal il 25 settembre 197512 (qui appresso denominati Protocolli di
 Montreal); oppure
 
 RS 0.748.410.1
@@ -1178,7 +1196,7 @@ Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
 
 0.748.411
 
-Campo d’applicazione il 30 giugno 20098
+Campo d’applicazione il 2 dicembre 200913
 Stati partecipanti
 
 Ratifica
@@ -1221,9 +1239,9 @@ Finlandia*
 Francia
 Gambia
 Germania*
+Giamaica
 Giappone*
 Giordania
-Grecia
 
 20 ottobre
 15 ottobre
@@ -1262,11 +1280,11 @@ Grecia
 29 aprile
 10 marzo
 29 aprile
+7 luglio
 20 giugno
 12 aprile
-22 luglio
 
-8
+13
 
 Entrata in vigore
 
@@ -1307,8 +1325,8 @@ Entrata in vigore
 2004
 2004 A
 2004
+2009
 2000 A
-2002
 2002
 
 19 dicembre
@@ -1348,7 +1366,7 @@ Entrata in vigore
 28 giugno
 9 maggio
 28 giugno
-4 novembre
+5 settembre
 4 novembre
 4 novembre
 
@@ -1389,12 +1407,12 @@ Entrata in vigore
 2004
 2004
 2004
-2003
+2009
 2003
 2003
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+Una versione aggiornata del campo d'applicazione è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/trattati).
 
 21
 
@@ -1407,6 +1425,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Grecia
 India
 Irlanda
 Islanda
@@ -1451,8 +1470,8 @@ Slovacchia
 Slovenia
 Spagna*
 Stati Uniti*
-Sudafrica
 
+22 luglio
 1° maggio
 29 aprile
 17 giugno
@@ -1497,12 +1516,12 @@ Sudafrica
 27 marzo
 29 aprile
 5 settembre
-22 novembre
 
 22
 
 Entrata in vigore
 
+2002
 2009 A
 2004
 2004
@@ -1547,8 +1566,8 @@ Entrata in vigore
 2002
 2004
 2003
-2006
 
+4 novembre
 30 giugno
 28 giugno
 16 agosto
@@ -1593,8 +1612,8 @@ Entrata in vigore
 4 novembre
 28 giugno
 4 novembre
-21 gennaio
 
+2003
 2009
 2004
 2004
@@ -1639,7 +1658,6 @@ Entrata in vigore
 2003
 2004
 2003
-2007
 
 Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
 
@@ -1648,6 +1666,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Sudafrica
 Svezia
 Svizzera
 Tanzania
@@ -1657,6 +1676,7 @@ Ungheria
 Uruguay
 Vanuatu
 
+22 novembre
 29 aprile
 7 luglio
 11 febbraio
@@ -1675,6 +1695,7 @@ b
 
 Entrata in vigore
 
+2006
 2004
 2005
 2003 A
@@ -1684,6 +1705,7 @@ Entrata in vigore
 2008
 2005 A
 
+21 gennaio
 28 giugno
 5 settembre
 4 novembre
@@ -1693,6 +1715,7 @@ Entrata in vigore
 4 aprile
 8 gennaio
 
+2007
 2004
 2005
 2003

@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convention du 28 mai 1999 pour l'unification de certaines règles relatives au transport aérien international"
 lang: "fr"
-version: "2009-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20090526/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20090526-fr-pdf-a.pdf"
+version: "2009-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20091230/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20091230-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 17 décembre 20041
 Instrument de ratification déposé par la Suisse le 7 juillet 2005
 Entrée en vigueur pour la Suisse le 5 septembre 2005
 
-(Etat le 30 juin 2009)
+(Etat le 30 décembre 2009)
 
 Les Etats parties à la présente Convention,
 reconnaissant l’importante contribution de la Convention pour l’unification de
@@ -460,49 +460,56 @@ Art. 21
 
 Indemnisation en cas de mort ou de lésion subie par le passager
 
-1 Pour les dommages visés au par. 1 de l’art. 17 et ne dépassant pas 100 000 droits
+1 Pour les dommages visés au par. 1 de l’art. 17 et ne dépassant pas 113 1004 droits
 
 de tirage spéciaux par passager, le transporteur ne peut exclure ou limiter sa responsabilité.
 2 Le transporteur n’est pas responsable des dommages visés au par. 1 de l’art. 17
 
-dans la mesure où ils dépassent 100 000 droits de tirage spéciaux par passager, s’il
+dans la mesure où ils dépassent 113 1005 droits de tirage spéciaux par passager, s’il
 prouve:
+a)
+
+4
+5
 
 8
 
-a)
-
 que le dommage n’est pas dû à la négligence ou à un autre acte ou omission
 préjudiciable du transporteur, de ses préposés ou de ses mandataires, ou
+
+Nouvelle limite de responsabilité selon la mod. du 4 nov. 2009, en vigueur depuis le
+30 déc. 2009 (RO 2010 63).
+Nouvelle limite de responsabilité selon la mod. du 4 nov. 2009, en vigueur depuis le
+30 déc. 2009 (RO 2010 63).
+
+Unification de certaines règles relatives au transport aérien international - Conv.
+
+0.748.411
 
 b)
 
 que ces dommages résultent uniquement de la négligence ou d’un autre acte
 ou omission préjudiciable d’un tiers.
 
-Unification de certaines règles relatives au transport aérien international - Conv.
-
 Art. 22
-
-0.748.411
 
 Limites de responsabilité relatives aux retards, aux bagages
 et aux marchandises
 
 1 En cas de dommage subi par des passagers résultant d’un retard, aux termes de
 
-l’art. 19, la responsabilité du transporteur est limitée à la somme de 4150 droits de
+l’art. 19, la responsabilité du transporteur est limitée à la somme de 46946 droits de
 tirage spéciaux par passager.
 2 Dans le transport de bagages, la responsabilité du transporteur en cas de destruc-
 
-tion, perte, avarie ou retard est limitée à la somme de 1000 droits de tirage spéciaux
+tion, perte, avarie ou retard est limitée à la somme de 11317 droits de tirage spéciaux
 par passager, sauf déclaration spéciale d’intérêt à la livraison faite par le passager au
 moment de la remise des bagages enregistrés au transporteur et moyennant le paiement éventuel d’une somme supplémentaire. Dans ce cas, le transporteur sera tenu
 de payer jusqu’à concurrence de la somme déclarée, à moins qu’il prouve qu’elle est
 supérieure à l’intérêt réel du passager à la livraison.
 3 Dans le transport de marchandises, la responsabilité du transporteur, en cas de
 
-destruction, de perte, d’avarie ou de retard, est limitée à la somme de 17 droits de
+destruction, de perte, d’avarie ou de retard, est limitée à la somme de 198 droits de
 tirage spéciaux par kilogramme, sauf déclaration spéciale d’intérêt à la livraison
 faite par l’expéditeur au moment de la remise du colis au transporteur et moyennant
 le paiement d’une somme supplémentaire éventuelle. Dans ce cas, le transporteur
@@ -522,6 +529,24 @@ que le dommage résulte d’un acte ou d’une omission du transporteur, de ses 
 témérairement et avec conscience qu’un dommage en résultera probablement, pour
 autant que, dans le cas d’un acte ou d’une omission de préposés ou de mandataires,
 la preuve soit également apportée que ceux-ci ont agi dans l’exercice de leurs fonctions.
+
+6
+7
+8
+
+Nouvelle limite de responsabilité selon la mod. du 4 nov. 2009, en vigueur depuis le
+30 déc. 2009 (RO 2010 63).
+Nouvelle limite de responsabilité selon la mod. du 4 nov. 2009, en vigueur depuis le
+30 déc. 2009 (RO 2010 63).
+Nouvelle limite de responsabilité selon la mod. du 4 nov. 2009, en vigueur depuis le
+30 déc. 2009 (RO 2010 63).
+
+9
+
+0.748.411
+
+Aviation
+
 6 Les
 
 limites fixées par l’art. 21 et par le présent article n’ont pas pour effet
@@ -531,13 +556,7 @@ montant de l’indemnité allouée, non compris les dépens et autres frais de p
 dépasse pas la somme que le transporteur a offerte par écrit au demandeur dans un
 délai de six mois à dater du fait qui a causé le dommage ou avant l’introduction de
 l’instance si celle-ci est postérieure à ce délai.
-
-9
-
-0.748.411
 Art. 23
-
-Aviation
 
 Conversion des unités monétaires
 
@@ -575,7 +594,14 @@ présent article ou les résultats de la conversion conformément au par. 2 du p
 article, selon le cas, lors du dépôt de leur instrument de ratification, d’acceptation ou
 d’approbation de la présente Convention ou d’adhésion à celle-ci et chaque fois
 qu’un changement se produit dans cette méthode de calcul ou dans ces résultats.
+
+10
+
+Unification de certaines règles relatives au transport aérien international - Conv.
+
 Art. 24
+
+0.748.411
 
 Révision des limites
 
@@ -587,12 +613,6 @@ réserve du par. 2 ci-dessous, les limites de responsabilité prescrites aux art
 Convention, ou si la convention n’entre pas en vigueur dans les cinq ans qui suivent
 la date à laquelle elle est pour la première fois ouverte à la signature, dans l’année de
 son entrée en vigueur, moyennant l’application d’un coefficient pour inflation correspondant au taux cumulatif de l’inflation depuis la révision précédente ou, dans le
-10
-
-Unification de certaines règles relatives au transport aérien international - Conv.
-
-0.748.411
-
 cas d’une première révision, depuis la date d’entrée en vigueur de la convention. La
 mesure du taux d’inflation à utiliser pour déterminer le coefficient pour inflation est
 la moyenne pondérée des taux annuels de la hausse ou de la baisse des indices de
@@ -629,7 +649,13 @@ Toute clause tendant à exonérer le transporteur de sa responsabilité ou à é
 limite inférieure à celle qui est fixée dans la présente Convention est nulle et de nul
 effet, mais la nullité de cette clause n’entraîne pas la nullité du contrat qui reste
 soumis aux dispositions de la présente Convention.
+
+11
+
+0.748.411
 Art. 27
+
+Aviation
 
 Liberté de contracter
 
@@ -637,13 +663,7 @@ Rien dans la présente Convention ne peut empêcher un transporteur de refuser l
 conclusion d’un contrat de transport, de renoncer aux moyens de défense qui lui sont
 donnés en vertu de la présente Convention ou d’établir des conditions qui ne sont
 pas en contradiction avec les dispositions de la présente Convention.
-
-11
-
-0.748.411
 Art. 28
-
-Aviation
 
 Paiements anticipés
 
@@ -690,13 +710,6 @@ Délais de protestation
 
 destinataire constituera présomption, sauf preuve du contraire, que les bagages et
 marchandises ont été livrés en bon état et conformément au titre de transport ou aux
-indications consignées par les autres moyens visés à l’art. 3, par. 2, et à l’art. 4,
-par. 2.
-2 En
-
-cas d’avarie, le destinataire doit adresser au transporteur une protestation
-immédiatement après la découverte de l’avarie et, au plus tard, dans un délai de sept
-jours pour les bagages enregistrés et de quatorze jours pour les marchandises à dater
 
 12
 
@@ -704,9 +717,17 @@ Unification de certaines règles relatives au transport aérien international - 
 
 0.748.411
 
+indications consignées par les autres moyens visés à l’art. 3, par. 2, et à l’art. 4,
+par. 2.
+2 En
+
+cas d’avarie, le destinataire doit adresser au transporteur une protestation
+immédiatement après la découverte de l’avarie et, au plus tard, dans un délai de sept
+jours pour les bagages enregistrés et de quatorze jours pour les marchandises à dater
 de leur réception. En cas de retard, la protestation devra être faite au plus tard dans
 les vingt et un jours à dater du jour où le bagage ou la marchandise auront été mis à
 sa disposition.
+
 3 Toute protestation doit être faite par réserve écrite et remise ou expédiée dans le
 délai prévu pour cette protestation.
 4 A défaut de protestation dans les délais prévus, toutes actions contre le transporteur
@@ -753,7 +774,12 @@ ne sera pas le facteur déterminant à cet égard.
 
 4 La procédure sera régie selon le droit du tribunal saisi de l’affaire.
 
+13
+
+0.748.411
 Art. 34
+
+Aviation
 
 Arbitrage
 
@@ -761,12 +787,6 @@ Arbitrage
 
 de fret peuvent stipuler que tout différend relatif à la responsabilité du transporteur
 en vertu de la présente Convention sera réglé par arbitrage. Cette entente sera consignée par écrit.
-13
-
-0.748.411
-
-Aviation
-
 2 La procédure d’arbitrage se déroulera, au choix du demandeur, dans l’un des lieux
 
 de compétence des tribunaux prévus à l’art. 33.
@@ -1080,17 +1100,17 @@ Relation avec les autres instruments de la Convention de Varsovie
 La présente Convention l’emporte sur toutes règles s’appliquant au transport international par voie aérienne:
 1.
 
-4
-5
+9
+10
 
 entre Etats parties à la présente Convention du fait que ces Etats sont communément parties aux instruments suivants:
 a) Convention pour l’unification de certaines règles relatives au transport
 aérien international, signée à Varsovie le 12 octobre 1929 (appelée ciaprès la Convention de Varsovie);
 b) Protocole portant modification de la Convention pour l’unification de
-certaines règles relatives au transport aérien international4 signée à Varsovie le 12 octobre 1929, fait à La Haye le 28 septembre 1955 (appelé
+certaines règles relatives au transport aérien international9 signée à Varsovie le 12 octobre 1929, fait à La Haye le 28 septembre 1955 (appelé
 ci-après le Protocole de La Haye);
 c) Convention complémentaire à la Convention de Varsovie, pour l’unification de certaines règles relatives au transport aérien international
-effectué par une personne autre que le transporteur contractuel5, signée
+effectué par une personne autre que le transporteur contractuel10, signée
 à Guadalajara le 18 septembre 1961 (appelée ci-après la Convention de
 Guadalajara);
 d) Protocole portant modification de la Convention pour l’unification de
@@ -1109,11 +1129,8 @@ Aviation
 
 e)
 
-Protocoles additionnels nos 1 à 36 et Protocole de Montréal n° 4 portant
-modification de la Convention de Varsovie amendée par le Protocole de
-La Haye ou par la Convention de Varsovie amendée par le Protocole de
-La Haye et par le Protocole de Guatemala, signés à Montréal le
-25 septembre 1975 (appelés ci-après les Protocoles de Montréal); ou
+Protocoles additionnels nos 1 à 311 et Protocole de Montréal n° 4 portant modification de la Convention de Varsovie amendée par le Protocole de La Haye ou par la Convention de Varsovie amendée par le Protocole de La Haye et par le Protocole de Guatemala, signés à Montréal
+le 25 septembre 1975 (appelés ci-après les Protocoles de Montréal); ou
 
 2.
 
@@ -1167,7 +1184,7 @@ le compte de celles-ci.
 
 En foi de quoi, les plénipotentiaires soussignés, dûment autorisés, ont signé la présente Convention.
 
-6
+11
 
 20
 
@@ -1185,7 +1202,7 @@ Protocole de La Haye, à la Convention de Guadalajara, au Protocole de Guatemala
 et aux Protocoles de Montréal.
 (Suivent les signatures)
 
-Champ d’application le 30 juin 20097
+Champ d’application le 2 décembre 200912
 Etats parties
 
 Ratification
@@ -1336,12 +1353,12 @@ Cuba
 2008
 2005
 
-7
+12
 
 Entrée en vigueur
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+Une version du champ d’application mise à jour est publiée
+sur le site web du DFAE (http://www.dfae.admin.ch/traites).
 
 21
 
@@ -1372,6 +1389,7 @@ Inde
 Irlande
 Islande
 Italie
+Jamaïque
 Japon*
 Jordanie
 Kenya
@@ -1398,7 +1416,6 @@ Tokelau
 Oman
 Pakistan
 Panama
-Paraguay
 
 29 avril
 24 février
@@ -1418,6 +1435,7 @@ Paraguay
 29 avril
 17 juin
 29 avril
+7 juillet
 20 juin
 12 avril
 7 janvier
@@ -1444,7 +1462,6 @@ Paraguay
 28 mai
 19 décembre
 13 septembre
-29 mars
 
 22
 
@@ -1468,6 +1485,7 @@ Entrée en vigueur
 2004
 2004
 2004
+2009
 2000 A
 2002
 2002
@@ -1494,7 +1512,6 @@ Entrée en vigueur
 2007 A
 2006
 2002
-2001
 
 28 juin
 25 avril
@@ -1514,6 +1531,7 @@ Entrée en vigueur
 28 juin
 16 août
 28 juin
+5 septembre
 4 novembre
 4 novembre
 4 novembre
@@ -1540,7 +1558,6 @@ Entrée en vigueur
 27 juillet
 17 février
 4 novembre
-4 novembre
 
 2004
 2005
@@ -1560,6 +1577,7 @@ Entrée en vigueur
 2004
 2004
 2004
+2009
 2003
 2003
 2003
@@ -1586,7 +1604,6 @@ Entrée en vigueur
 2007
 2007
 2003
-2003
 
 Unification de certaines règles relatives au transport aérien international - Conv.
 
@@ -1595,6 +1612,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Paraguay
 Pays-Bas*
 Pérou
 Pologne
@@ -1617,6 +1635,7 @@ Ukraine
 Uruguay
 Vanuatu
 
+29 mars
 29 avril
 11 avril
 17 janvier
@@ -1648,6 +1667,7 @@ b
 
 Entrée en vigueur
 
+2001
 2004
 2002
 2006
@@ -1670,6 +1690,7 @@ Entrée en vigueur
 2008
 2005 A
 
+4 novembre
 28 juin
 4 novembre
 18 mars
@@ -1692,6 +1713,7 @@ Entrée en vigueur
 4 avril
 8 janvier
 
+2003
 2004
 2003
 2006
