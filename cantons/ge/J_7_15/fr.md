@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 15"
 title: "Loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/170508/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/170509/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30952"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ Les personnes âgées, les conjoints ou partenaires enregistrés survivants, les
 versement de prestations cantonales complémentaires à l’assurance-vieillesse, survivants et invalidité (ci-après : prestations complémentaires cantonales).(44)
 Art. 1A (43) Droit applicable
 En cas de silence de la présente loi, les prestations complémentaires cantonales sont régies par :
-a) la loi fédérale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (loi sur les prestations complémentaires), du 6 octobre 2006 (ci-après : loi
+a) la loi fédérale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (loi sur les prestations complémentaires), du 6 octobre 2006 (ci-après : la loi
 fédérale), et ses dispositions d'exécution fédérales et cantonales;
 b) la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000 (ci-après : LPGA), et ses dispositions d'exécution.
 Art. 2 Bénéficiaires
@@ -93,9 +93,9 @@ montant destiné à garantir le revenu minimum cantonal d'aide sociale défini �
 Art. 7 (43) Fortune
 1 La fortune comprend la fortune mobilière et immobilière définie par la loi fédérale et ses dispositions d'exécution.
 
-2 La fortune est évaluée selon les règles de la loi sur l'imposition des personnes physiques – Impôt sur la fortune (LIPP III), du 22 septembre 2000, à l'exception des règles concernant
-les diminutions de la valeur des immeubles et les déductions sociales sur la fortune, prévues aux articles 7, lettre e, et 15 de ladite loi, qui ne sont pas applicables. Les règles
-d'évaluation prévues par la loi fédérale et ses dispositions d'exécution sont réservées.
+2 La fortune est évaluée selon les règles de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, à l'exception des règles concernant les diminutions de la valeur des
+immeubles et les déductions sociales sur la fortune, prévues aux articles 50, lettre e, et 58 de ladite loi, qui ne sont pas applicables. (46) Les règles d'évaluation prévues par la loi
+fédérale et ses dispositions d'exécution sont réservées.
 Art. 8 (43)
 Art. 9 Période et date de référence
 1 Pour la fixation de la prestation sont déterminantes :
@@ -169,8 +169,8 @@ légalement incessibles;
 b) soit à la condition que l’intéressé fasse valoir lui-même les droits visés à la lettre a.
 Art. 24(40) Restitution des prestations indues et remise
 1 Les prestations indûment touchées doivent être restituées. La restitution ne peut être exigée lorsque l'intéressé était de bonne foi et qu'elle le mettrait dans une situation difficile.
-2 Le règlement fixe la procédure de la demande de remise ainsi que les conditions de la situation difficile.
 
+2 Le règlement fixe la procédure de la demande de remise ainsi que les conditions de la situation difficile.
 3 Les héritiers sont solidairement responsables, à concurrence de l'actif net recueilli, avant calcul des droits de succession.
 Art. 25 Mainmise
 1 Le service (45) peut bloquer par écrit en main de toutes personnes, de tous établissements et de toutes administrations publics, les fonds, les valeurs et tous autres biens meubles,
@@ -242,8 +242,8 @@ l'exception des décisions d'ordonnancement de la procédure.
 Art. 43(38) Recours
 Les décisions sur opposition, et celles contre lesquelles la voie de l'opposition n'est pas ouverte, peuvent faire l'objet d'un recours auprès du Tribunal cantonal des assurances sociales,
 dans un délai de 30 jours à partir de leur notification.
-Art. 43A(40) Révision et reconsidération
 
+Art. 43A(40) Révision et reconsidération
 1 Les décisions et les décisions sur opposition formellement passées en force sont soumises à révision si le bénéficiaire ou le service (45) découvre subséquemment des faits nouveaux
 importants ou trouve des nouveaux moyens de preuve qui ne pouvaient être produits avant.
 2 Le service (45) peut revenir sur les décisions ou les décisions sur opposition formellement passées en force lorsqu'elles sont manifestement erronées et que leur rectification revêt une
@@ -420,6 +420,10 @@ vigueur
 01.07.2008
 11.11.2008
 
+27.09.2009
+
+01.01.2010
+
 Modifications :
 a. 81
 1. n.t. : 78/1, 79/1
@@ -495,3 +499,4 @@ a. : 3/6, 8, 9/2, 26, 35 phr. 2, 36 phr. 2
 44. n.t. : 1, 3/1, 3/2a, 3/2c, 22/4, 36
 45. n.t. : rectification selon 7C/1, B 2 05 (10/2, 10/4a, 10/4b, 11/1, 11/2, 11/3, 17/1, 17/3, 22/3, 23, 25/1, 25/2, 30, 32, 33, 34,
 37 (note), 37/1, 38 (note), 38/1, 38/2, 42/1, 43A/1, 43A/2, 43A/3, 43B, 43C/1)
+46. n.t. : 7/2 phr. 1
