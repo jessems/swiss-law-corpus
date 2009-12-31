@@ -3,134 +3,167 @@ jurisdiction: "BE"
 number: "669.811.1"
 title: "Verordnung betreffend die schweizerisch-französische Vereinbarung über die Besteuerung der Erwerbseinkünfte von Grenzgängerinnen und Grenzgängern"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/108856/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/108860/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20476"
 format: "pdf"
 ---
 
 669.811.1
-27 avril 1988
+28 octobre 2009
 
 Ordonnance
-concernant l'accord franco-suisse sur l'imposition des rémunérations
-des travailleurs frontaliers
+concernant l’accord franco-suisse sur l’imposition des rémunérations
+des travailleurs frontaliers (Ordonnance sur les frontaliers, OIF)
 Le Conseil-exécutif du canton de Berne,
-vu les arrêtés du Grand Conseil des 7 septembre 1983 et 10 septembre 1986 concernant l'accord entre le
-Conseil fédéral suisse et le Gouvernement de la République française relatif à l'imposition des
-rémunérations des travailleurs frontaliers du 11 avril 1983 et des 2/5 septembre 1985 [RSB 669.811],
+vu les arrêtés du Grand Conseil des 7 septembre 1983 et 10 septembre 1986 concernant l’accord entre le
+Conseil fédéral suisse et le Gouvernement de la République française relatif à l’imposition des
+rémunérations des travailleurs frontaliers du 11 avril 1983 et des 2/5 septembre 1985,
 sur proposition de la Direction des finances,
 arrête:
-I. Etablissement de la masse salariale brute
-Article premier
-1. Compétence
-a en général
-Les communes frontalières, sous la direction de l'Intendance cantonale des impôts, recueillent auprès des
-employeurs et des tiers qui ont alloué des prestations en rapport avec l'activité lucrative à des travailleurs
-frontaliers domiciliés en France, les indications indispensables à l'application de l'accord, notamment les
-masses salariales brutes.
+1. Objet
+Art. 1
+La présente ordonnance règle d’une part la procédure de recensement annuel de la masse salariale brute
+que totalisent les frontaliers et frontalières français travaillant dans le canton de Berne et, de l’autre, la
+distribution au canton et aux communes de l’indemnité versée en échange par la France.
+2. Recensement de la masse salariale brute
 Art. 2
-b locale
-La compétence locale revient à la commune à laquelle se réfère l'autorisation de travail du travailleur
-frontalier.
+Compétences en matière de recensement de la masse salariale brute
+1 L’Intendance cantonale des impôts tient le registre des frontaliers et frontalières français travaillant dans
+
+le canton de Berne sur la base des attestations de résidence que lui envoient les employeurs (art. 164, al.
+2 de la loi du 21 mai 2000 sur les impôts, [LI] [RSB 661.11]).
+2 Elle recense la masse salariale brute annuelle auprès des employeurs et autres organismes versant des
+
+rémunérations liées à l’activité salariale des frontaliers et frontalières français travaillant dans le canton de
+Berne et veille à la déclarer dans les délais à l’Administration fédérale des finances.
+3 La commune contrôle les informations que l’Intendance cantonale des impôts lui fournit par voie
+
+électronique sur les frontaliers et frontalières français travaillant sur son territoire; elle déclare à
+l’Intendance cantonale des impôts les personnes travaillant sur son territoire considérées comme des
+frontaliers ou frontalières français.
 Art. 3
-2. Masse salariale brute
-1 La masse salariale brute comprend la totalité des revenus en espèces ou en nature, périodiques ou
+Masse salariale brute
+1 La masse salariale brute est la somme de tous les revenus périodiques et uniques que perçoivent, en
 
-uniques, indépendamment du fait qu'ils proviennent d'une activité exercée à titre principal ou accessoire.
-Ces revenus comprennent notamment les participations aux bénéfices et autres prestations telles que
-cadeaux pour ancienneté de service, provisions, gratifications, tantièmes pourboires, etc.
-2 Font également partie de la masse salariale brute, les allocations familiales ou autres, ainsi que les
+espèces ou en nature, l’ensemble des frontaliers et frontalières français dans le cadre d’une activité
+professionnelle principale ou accessoire. Elle comprend les participations aux bénéfices et autres
+rétributions, telles que les primes d’ancienneté, les commissions, les gratifications et les pourboires.
+2 Elle recouvre aussi les allocations familiales ou autres et les revenus acquis en compensation, tels que
 
-prestations compensatoires, telles qu'allocations pour perte de gain, les prestations de chômage, les
-prestations d'assurance-maladie ou accidents, etc.
-3 Sont déterminants les montants bruts, sans aucune déduction.
-4 Les prestations de l'employeur au titre de remboursement des frais imposés par l'exécution du travail ne
+les indemnités de chômage, les indemnités journalières de l’assurance-maladie ou accidents.
+3 Elle se calcule sur la base des montants bruts, sans aucune déduction.
+4 Les remboursements de frais ne sont pas comptés dans la masse salariale brute.
 
-font pas partie de la masse salariale brute.
 Art. 4
-3. Obligation de renseigner
-Les employeurs et les tiers qui ont alloué des prestations en rapport avec l'activité lucrative à des
-travailleurs frontaliers domiciliés en France sont tenus de fournir les renseignements nécessaires. L'article
-96 de la loi sur les impôts directs de l'Etat et des communes (LI [Abrogée par L du 21. 5. 2000 sur les impôts;
-RSB 661.11]) est applicable par analogie.
+Attestation de résidence
+1 Toute personne employant un frontalier ou une frontalière française est tenue d’envoyer spontanément
+
+à l’Intendance cantonale des impôts l’exemplaire de l’attestation de résidence qui lui est destiné, selon les
+modalités suivantes:
+a
+
+dans les dix jours qui suivent le début de l’activité salariée dans le canton de Berne;
+
+b
+
+avant chaque fin d’année civile lorsque le frontalier ou la frontalière reste employée dans le
+canton de Berne l’année suivante;
+
+c
+
+dans les dix jours après qu’elle a eu connaissance d’un changement de domicile du frontalier ou
+de la frontalière.
+
+2 Toute attestation de résidence incomplète ou illisible sera retournée à l’employeur du frontalier ou de la
+
+frontalière à charge pour ce ou cette dernière de la faire rectifier.
 Art. 5
-4. Procédure
-L'Intendance cantonale des impôts fixe la procédure. Elle élabore les formules nécessaires.
-Art. 6
-
-5. Infractions
-L'article 178 LI [Abrogée par L du 21. 5. 2000 sur les impôts; RSB 661.11] est applicable.
-II. Répartition des compensations dues par la France au profit du canton de Berne
-Art. 7 [Teneur du 17. 10. 2007]
-Répartition entre le canton et les communes [Teneur du 17. 10. 2007]
-La compensation annuelle versée par la France au profit du canton de Berne revient à raison des deux
-tiers au canton et d’un tiers aux communes.
-Art. 8
-Répartition entre les communes [Teneur du 17. 10. 2007]
-1 La part du montant revenant aux communes sera partagée entre les communes concernées en fonction
-
-des masses salariales brutes allouées à des frontaliers domiciliés en France dans chacune des communes
-frontalières.
-2 Les masses salariales brutes seront considérées comme ayant été allouées dans la commune à laquelle
-
-se réfère l'autorisation de travail.
-3 ... [Abrogé le 17. 10. 2007]
-
-Art. 9
 Procédure
-1. Compétence et plan de répartition [Teneur du 17. 10. 2007]
-1 L'Intendance cantonale des impôts est compétente pour procéder à la répartition.
-2 Elle dresse un plan de répartition et le notifie à toutes les communes concernées. [Teneur du 17. 10.
+1 L’Intendance cantonale des impôts envoie les formulaires nécessaires à la déclaration de la masse
 
-2007]
+salariale brute aux employeurs qui lui ont envoyé, pour l’année civile considérée, des attestations de
+résidence de frontaliers et frontalières français travaillant dans le canton de Berne.
+2 Les employeurs peuvent également déclarer la masse salariale brute en ligne sur le portail de
 
-Art. 10 [Teneur du 17. 10. 2007]
-2. Réclamation et recours [Teneur du 17. 10. 2007]
-1 Les communes peuvent former réclamation contre le plan de répartition dans les 30 jours qui suivent sa
+l’Intendance cantonale des impôts.
+Art. 6
+Délai de déclaration de la masse salariale brute
+1 Les employeurs doivent déclarer la masse salariale brute que totalisent les frontaliers et frontalières
 
-notification.
-2 La décision sur réclamation de l'Intendance cantonale des impôts est susceptible de recours au Tribunal
+français travaillant dans le canton de Berne dans un délai de 30 jours après réception des formulaires
+envoyés par l’Intendance cantonale des impôts.
+2 Pour les employeurs qui déclarent la masse salariale brute en ligne sur le portail de l’Intendance
 
-administratif. La procédure est régie par les dispositions de la loi du 23 mai 1989 sur la procédure et la
-juridiction administratives (LPJA) [RSB 155.21].
-III. Répartition des compensations dues par le canton de Berne au profit de la France
+cantonale des impôts, le délai commence à courir avec l’invitation à le faire figurant sur le portail.
+3 Les alinéas 1 et 2 s’appliquent également à tout tiers versant des revenus acquis en compensation, tels
+
+que les indemnités journalières des assurances chômage, maladie ou accidents, à un frontalier ou une
+frontalière française.
+4 Tout manquement aux obligations de procédure est passible des sanctions prévues à l’article 216 LI.
+
+3. Répartition de l’indemnité versée par la France
+Art. 7
+Répartition entre le canton et les communes
+L’indemnité versée par la France est répartie entre le canton et les communes concernées à raison des
+deux tiers pour le canton et d’un tiers pour les communes, après déduction de l’indemnité due à la France
+(art. 10).
+Art. 8
+Répartition de la part communale
+1 La part communale est répartie entre les communes dans lesquelles travaillait un frontalier ou une
+
+frontalière française à la fin de l’année civile considérée ou au terme de son contrat de travail.
+2 Chacune de ces communes reçoit une indemnité proportionnelle à sa part dans la masse salariale
+
+brute.
+Art. 9
+Plan de répartition
+1 L’Intendance cantonale des impôts établit le plan de répartition, le notifie à toutes les communes
+
+concernées et leur verse leur part respective.
+2 Chaque commune concernée peut former réclamation contre le plan de répartition dans un délai de 30
+
+jours suivant sa notification.
+3 Toute décision sur réclamation rendue par l’Intendance cantonale des impôts peut faire l’objet d’un
+
+recours devant la Commission des recours en matière fiscale du canton de Berne.
+4. Répartition de l’indemnité due à la France par le canton de Berne
+Art. 10
+
+Principe
+L’indemnité due à la France pour les frontaliers et frontalières bernois travaillant en France est déduite de
+l’indemnité due par la France.
 Art. 11
-1. Principe
-1 La compensation due par le canton de Berne au profit de la France doit être imputée, par analogie aux
+Exception
+1 Si le nombre de frontaliers et frontalières bernois dépasse de 20 pour cent le nombre de frontaliers et
 
-articles 7 et 8 de la présente ordonnance, au canton et aux communes de domicile des travailleurs
-frontaliers domiciliés dans le canton de Berne. [Teneur du 17. 10. 2007]
-2 Les montants seront imputés en fonction des revenus nets de l'activité lucrative réalisés par les
+frontalières français, les deux tiers de l’indemnité à verser à la France sont dus par le canton et le tiers
+restant par les communes de domicile des frontaliers et frontalières bernois.
+2 La part mise à la charge de chaque commune de domicile concernée est proportionnelle aux revenus du
 
-travailleurs frontaliers domiciliés dans le canton de Berne.
+travail nets réalisés par les frontaliers et frontalières bernois domiciliés sur son territoire.
 Art. 12
-2. Exception
-1 Lorsque le nombre des travailleurs frontaliers domiciliés dans le canton de Berne n'est pas supérieur à
+Compétence et procédure
+1 Le montant des revenus du travail nets au sens de l’article 11, alinéa 2 est établi par l’Intendance
 
-20 pour cent par rapport au nombre des travailleurs frontaliers domiciliés en France, la procédure
-simplifiée selon le 2e alinéa est applicable.
-2 La compensation due par le canton de Berne au profit de la France sera déduite par des méthodes
+cantonale des impôts avec le concours des communes comptant des frontaliers et frontalières bernois.
+L’article 9 s’applique par analogie.
+2 A l’issue du délai de réclamation, l’Intendance cantonale des impôts perçoit auprès des communes
 
-comptables de la compensation due par la France. Seule la différence en plus fera l'objet de la répartition
-prévue aux articles 7 et 8.
+bernoises concernées leur participation respective à l’indemnité due à la France.
+5. Dispositions finales
 Art. 13
-3. Compétence et procédure
-
-Le total des revenus nets de l'activité lucrative selon l'article 11 de la présente ordonnance doit être établi
-par l'Intendance cantonale des impôts en collaboration avec les communes frontalières. En outre, les
-articles 9 et 10 de la présente ordonnance sont applicables par analogie.
-IV. Dispositions finales
+Abrogation d’un acte législatif
+L’ordonnance du 27 avril 1988 concernant l’accord franco-suisse sur l’imposition des rémunérations des
+travailleurs frontaliers (RSB 669.811.1) est abrogée.
 Art. 14
 Entrée en vigueur
-La présente ordonnance entre en vigueur avec effet rétroactif au 1er janvier 1985.
-Berne, 27 avril 1988
+La présente ordonnance entre en vigueur le 1er janvier 2010 et s’applique dès le recensement de la
+masse salariale brute de l’année civile 2009.
+Berne, le 28 octobre 2009
 Au nom du Conseil-exécutif,
-le président: Müller
+le président: Käser
 le chancelier: Nuspliger
 Appendice
-27.4.1988 O
-BL 1988/97; en vigueur dès le 1. 1. 1985
-Modification
-17.10.2007 O
-ROB 07–116; en vigueur dès le 1. 1. 2008
+28.10.2009 O
+ROB 09–134; en vigueur dès le 1. 1. 2010
