@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "701.51"
 title: "Décret concernant le permis de construire"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/50327/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/50331/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9513"
 format: "pdf"
 ---
@@ -32,7 +32,6 @@ et l’aménagement du territoire.
 
 La délivrance du permis de construire implique que les autorisations
 spéciales (art. 44) aient été préalablement accordées.
-
 2. Début des
 travaux
 
@@ -67,17 +66,17 @@ Art. 4 1 Sous réserve de l’article 6, un permis de construire est
 nécessaire pour la construction et l’agrandissement :
 a) de bâtiments et parties de bâtiments;
 b) d’autres installations, telles que :
-− citernes, installations de stockage et de distribution d’essence, de
+citernes, installations de stockage et de distribution d’essence, de
 lubrifiant et de gaz;
-− tours, cheminées, antennes, stations transformatrices;
-− clôtures fixes à la limite, palissades, murs;
-− rampes, parties saillantes de bâtiments, piscines, constructions
+tours, cheminées, antennes, stations transformatrices;
+clôtures fixes à la limite, palissades, murs;
+rampes, parties saillantes de bâtiments, piscines, constructions
 souterraines, serres, capteurs solaires;
-− fosses à purin, fosses à fumier, installations d’épuration, fosses de
+fosses à purin, fosses à fumier, installations d’épuration, fosses de
 décantation, puits perdus;
-− équipement privé (route, accès, place de stationnement, conduites,
+équipement privé (route, accès, place de stationnement, conduites,
 etc.);
-− places d’amarrage de bateaux, bouées d’amarrage;
+places d’amarrage de bateaux, bouées d’amarrage;
 c) de terrains de camping, de lieux de décharge et de lieux d’extraction
 de matériaux, à moins que toutes les conditions aient été définies
 précisément par le plan spécial;
@@ -92,7 +91,8 @@ l’établissement de résidences mobiles, caravanes habitables,
 tentes, etc., à l’extérieur d’un terrain de camping autorisé, pour
 autant qu’elles soient installées au même endroit pour plus de deux
 mois par année civile;
-b)6) les modifications apportées à un terrain par le fait de le combler ou
+6)
+b) les modifications apportées à un terrain par le fait de le combler ou
 de le creuser; cette exigence ne s'applique qu'aux modifications de
 plus de 1,20 m de la hauteur du terrain ou à celles de moins de
 1,20 m lorsque la surface concernée est supérieure à 500 m2.
@@ -118,11 +118,11 @@ d) la rénovation et la transformation intérieure de constructions et
 installations, lorsque pareilles modifications touchent à des éléments
 jouant un rôle important au point de vue de la construction; c’est le
 cas notamment dans les modifications :
-− apportées à des constructions dépassant l’alignement ou touchant
+apportées à des constructions dépassant l’alignement ou touchant
 les prescriptions concernant les distances;
-− entraînant une charge supplémentaire importante pour les
+entraînant une charge supplémentaire importante pour les
 installations d’équipement;
-− portant atteinte à l’environnement;
+portant atteinte à l’environnement;
 e) l’installation et la modification de foyers et de cheminées,
 l’introduction de réservoirs pour huile de chauffage, etc.;
 f) la démolition de bâtiments ou de parties de bâtiments.
@@ -140,10 +140,10 @@ c) les travaux ordinaires d’entretien des bâtiments et installations;
 d) les modifications de peu d’importance apportées à la construction à
 l’intérieur des bâtiments;
 e) les constructions et installations suivantes conformes à l’usage local :
-− petites installations annexes, telles que terrasses de jardin non
+petites installations annexes, telles que terrasses de jardin non
 couvertes, cheminées de jardin, bacs à sable, bassins pour enfants,
 clapiers ou enclos pour petits animaux, etc.;
-− installations et aménagements des espaces extérieurs ou de jardins
+installations et aménagements des espaces extérieurs ou de jardins
 tels que sentiers, escaliers, fontaines, pièces d’eau, sculptures, etc.;
 f) les terrains de camping autorisés en vertu d’un plan spécial;
 g) les installations de chantiers qui servent à la réalisation d’un projet
@@ -152,11 +152,11 @@ autorisé et situées à proximité immédiate de celui-ci.
 
 L’autorité communale peut autoriser les gens du voyage à stationner
 sans permis de construire pour une durée n’excédant pas six mois.
+
 3
 
 L’absence d’exigence d’un permis de construire ne libère pas de
 I’obligation de requérir les autorisations spéciales au sens de l’article 44.
-
 SECTION 3 : Genres d’autorisation, compétence
 1. Procédure
 ordinaire (grand
@@ -175,7 +175,6 @@ simplifiée du petit permis prévue à l’article 9.
 
 La Section des permis de construire est l’autorité ordinaire compétente
 pour l’octroi du permis de construire. L’article 8 est réservé.
-
 b) Compétence
 des communes
 
@@ -186,6 +185,7 @@ l’autorité compétente pour accorder le permis de construire.
 
 Le Département de l’Environnement et de I’Equipement (dénommé ciaprès : "Département") peut étendre cette compétence à d’autres
 communes disposant d’une administration bien organisée.
+
 3
 
 La compétence des communes n’est pas donnée quant aux projets :
@@ -226,6 +226,7 @@ zone;
 d) lorsque le projet touche à des intérêts publics importants, en
 particulier à ceux de la protection de la nature, des sites et du
 patrimoine, de la sécurité du trafic ou de l’aménagement local.
+
 4
 
 701.51
@@ -233,7 +234,6 @@ patrimoine, de la sécurité du trafic ou de l’aménagement local.
 
 La procédure du petit permis ne peut être répétée dans le but de
 réaliser un projet relevant de la procédure ordinaire.
-
 SECTION 4 : Présentation de la demande de permis de construire
 1. Demande
 a) Forme
@@ -246,7 +246,6 @@ nécessaires et la demande éventuelle de dérogations.
 Le requérant utilisera la formule officielle de demande, qui doit porter la
 signature du maître de l’ouvrage, de l’auteur du projet et, en outre, du
 propriétaire foncier ou du titulaire du droit de superficie.
-
 3
 
 Le plan de situation (art. 12 et 13), les plans du projet (art. 14) et les
@@ -304,7 +303,6 @@ inscriptions certifiées conformes par le géomètre d’arrondissement.
 L’organe communal compétent confirme sur le plan, par l’apposition de
 son sceau, l’exactitude et le caractère complet des indications relatives
 aux prescriptions sur les constructions.
-
 b) Contenu
 
 Art. 13 Le plan de situation indiquera notamment :
@@ -360,13 +358,11 @@ le projet implique la création d’espaces de détente (art. 13 LCAT).
 
 Sur les plans des coupes et des façades, on indiquera en pointillé le
 terrain existant et, par une ligne continue, le terrain aménagé.
-
 3
 
 Les plans doivent permettre de constater la structure prévue du terrain
 (raccordement des bâtiments, talus, murs de soutènement), ainsi que les
 clôtures fixes.
-
 4
 
 En cas de transformation, les plans feront ressortir, au moyen de
@@ -521,12 +517,6 @@ b) Qualité pour
 former opposition
 
 Art. 23 Sont légitimés à faire opposition :
-
-c) Forme
-
-Art. 24 1 L’opposition, écrite et motivée, est adressée durant le délai de
-dépôt à l’autorité communale compétente.
-
 a) les particuliers dont des intérêts dignes de protection seraient touchés
 par la construction projetée;
 b) les organisations privées qui, d’après leurs statuts, ont pour mission
@@ -538,6 +528,10 @@ c) les autorités communales, les associations de communes et I’Etat,
 dans le cadre de la sauvegarde des intérêts publics qui leur sont
 confiés.
 
+c) Forme
+
+Art. 24 1 L’opposition, écrite et motivée, est adressée durant le délai de
+dépôt à l’autorité communale compétente.
 2
 
 Les oppositions collectives doivent indiquer le nom de la personne
@@ -546,7 +540,6 @@ autorisée à représenter valablement les opposants.
 
 Si l’opposition émane de l’autorité communale, elle doit être adressée,
 dans le délai de dépôt, à la Section des permis de construire.
-
 2. Réserve de
 droit
 
@@ -567,7 +560,6 @@ présenter une réserve de droit.
 
 Demeurent réservées les dispositions concernant la compensation des
 charges (art. 32 et 33 LCAT).
-
 3. Pourparlers de
 conciliation
 
@@ -579,7 +571,6 @@ s'il apparaît manifestement qu'aucun arrangement ne pourra être trouvé.
 
 Lorsque l'organisation des pourparlers de conciliation incombe à la
 Section des permis de construire, l'autorité communale y est invitée.
-
 3
 
 Si, en raison d'un grand nombre d'oppositions du même genre, il n'est
@@ -619,7 +610,6 @@ de droit public. Elle peut à cet effet, et si les circonstances l’exigent, pa
 décision incidente, faire appel à des experts, procéder à des examens du
 sol et des matériaux, de même qu’ordonner des calculs statiques, des
 essais de charge, etc.
-
 b) Consultation
 
 Art. 28 1 L’autorité compétente pour l’octroi du permis de construire
@@ -645,6 +635,7 @@ s’assure que les autorisations spéciales et les préavis sont coordonnés.
 S’il apparaît que des autorisations ou des préavis divergent dans un
 domaine connexe, l’autorité compétente pour l’octroi du permis de
 construire provoque un réexamen des autorisations et préavis en cause.
+
 d) Opposition
 selon l’art. 21
 LCAT
@@ -675,7 +666,6 @@ d’aménagement d’une localité;
 b) lorsque six mois ne suffisent pas pour établir les exigences en
 matière d’urbanisme, d’équipement, de protection du site local, etc. et
 pour élaborer les nouveaux plans spéciaux.
-
 e) Demande de
 dérogation
 
@@ -729,11 +719,11 @@ I’opposition ou du recours (art. 35 et 36), ainsi que l’autorité à laquell
 I’opposition ou le recours doit être adressé;
 b) l’avis qu’il ne peut être fait usage du permis de construire qu’au
 moment où :
-− le délai d’opposition ou de recours aura expiré sans avoir été utilisé,
+le délai d’opposition ou de recours aura expiré sans avoir été utilisé,
 ou que
-− toutes les personnes légitimées à faire opposition ou à recourir
+toutes les personnes légitimées à faire opposition ou à recourir
 (art. 36, al. 2) auront renoncé à le faire, ou que
-− l’autorité compétente aura autorisé le début anticipé des travaux
+l’autorité compétente aura autorisé le début anticipé des travaux
 (art. 41).
 c) Notification
 
@@ -750,7 +740,6 @@ oppositions.
 Cette décision est notifiée par écrit au requérant, aux opposants
 éventuels, à l’autorité communale, ainsi que, en procédure ordinaire, à
 l'autorité de surveillance de la police des constructions.6)
-
 SECTION 9 : Voies de droit
 1. Opposition
 
@@ -791,7 +780,6 @@ participer à la procédure.
 Le juge administratif entend l’autorité dont l’autorisation spéciale est
 attaquée. La commune sera également entendue lorsque la décision en
 cause touche à l’autonomie communale.
-
 4. Recours à la
 Cour
 administrative
@@ -938,7 +926,6 @@ apporté à un projet admis les modifications qui se révèlent nécessaires
 au cours de l’exécution des travaux, à condition toutefois que ni des
 intérêts publics, ni des intérêts importants de voisins ne s’en trouvent
 touchés.
-
 4. Demande de
 dérogation faite
 après coup
@@ -981,8 +968,8 @@ Art. 49 1 L’autorité communale de police des constructions veille à ce
 que les prescriptions légales et les dispositions du permis de construire
 soient observées lors de l’exécution du projet. Son contrôle porte en
 particulier sur les points suivants :
-− observation des conditions et charges du permis de bâtir;
-− sécurité du point fixe choisi en vue du projet (art. 14, al. 1, lettre b).
+observation des conditions et charges du permis de bâtir;
+sécurité du point fixe choisi en vue du projet (art. 14, al. 1, lettre b).
 2
 
 L’autorité communale de police des constructions veille à ce que les
@@ -995,12 +982,10 @@ Elle veille à l’élimination des perturbations de l’ordre public dues à de
 constructions et installations inachevées, entretenues de manière
 négligente ou contraire de toute autre façon à la réglementation (art. 14,
 35 et 38 LCAT).
-
 4
 
 Les communes peuvent prendre des dispositions intercommunales afin
 d’assurer les tâches de surveillance de police des constructions.
-
 2. Attributions du
 Gouvernement,
 du Département
@@ -1068,27 +1053,38 @@ permis et de la
 procédure de
 recours
 
-Art. 54 1 Le requérant supporte les frais de la procédure d’octroi du
+Art. 548) 1 Le requérant supporte les frais de la procédure d’octroi du
 permis de construire. Ces frais se composent des émoluments en la
 matière et des débours, en particulier pour indemnités de déplacement,
 taxes de témoins, examens techniques, honoraires d’experts, frais de
-port et de téléphone, frais d’annonce.
+port et de téléphone, frais d’annonce. L'alinéa 2 est réservé.
 
 19
 
 701.51
 2
 
-En procédure d’opposition (art. 22 ss et 35), il n’est pas alloué de
-dépens aux parties. Les frais occasionnés par une opposition abusive
-sont mis à la charge de l’opposant.
+En procédure d’opposition (art. 22 ss), le requérant supporte les frais
+relatifs à la séance de conciliation. En cas d'échec de la conciliation, les
+frais subséquents sont mis à la charge de l’opposant qui succombe s'il
+les a occasionnés sans nécessité.
 
 3
+
+En procédure d’opposition (art. 22 ss), il n'est pas alloué de dépens aux
+parties.
+4
+
+Il n'est pas perçu de frais en cas d'annonce de prétention à titre de
+compensation des charges (art. 48).
+5
 
 Les dispositions du Code de procédure administrative s’appliquent aux
 frais et aux dépens de la procédure de recours.
 3. Avance de
 frais
+a) par le
+requérant
 
 Art. 55 1 L’autorité communale et les autorités cantonales compétentes
 en matière d’octroi du permis peuvent exiger du requérant une avance
@@ -1097,6 +1093,16 @@ convenable de frais.
 
 Si le requérant ne donne pas de suite à cette invitation, la procédure
 est, après une suspension de trois mois, rayée du rôle.
+
+b) par l'opposant
+
+3
+
+En cas d'échec de la conciliation, l'autorité peut également exiger une
+avance de frais de l'opposant en lui impartissant un délai convenable
+pour s'exécuter. L'opposant est averti qu'à défaut d'exécuter l'avance de
+frais, l'autorité ne donnera pas suite à son opposition.9)
+
 SECTION 14 : Dispositions finales
 1. Abrogation du
 droit en vigueur
@@ -1114,6 +1120,9 @@ AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Edmond Bourquard
 Le vice-chancelier : Jean-Claude Montavon
+20
+
+701.51
 
 1)
 2)
@@ -1121,7 +1130,11 @@ Le vice-chancelier : Jean-Claude Montavon
 4)
 5)
 6)
+
 7)
+8)
+
+9)
 
 RSJU 701.1
 RSJU 175.1
@@ -1131,5 +1144,13 @@ Introduite par le ch. l du décret du 16 mai 2001, en vigueur depuis le 1er janv
 Nouvelle teneur selon le ch. l du décret du 20 avril 2005, en vigueur depuis le
 1er janvier 2006
 Abrogé par le ch. l du décret du 20 avril 2005, en vigueur depuis le 1er janvier 2006
+Nouvelle teneur selon le ch. l du décret du 25 novembre 2009, en vigueur depuis le
+1er janvier 2010
+Introduit par le ch. l du décret du 25 novembre 2009, en vigueur depuis le 1er janvier
+2010
 
-20
+21
+
+701.51
+
+22
