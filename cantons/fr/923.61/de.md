@@ -3,34 +3,28 @@ jurisdiction: "FR"
 number: "923.61"
 title: "Ausführungsreglement zum Konkordat über die Fischerei im Murtensee"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/20857/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/20863/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4773"
 format: "pdf"
 ---
 
 923.61
 Ausführungsreglement
-vom 19. Mai 2003
+vom 24. April 2009
 
 zum Konkordat über die Fischerei im Murtensee
 
-Die Interkantonale
-Murtensee
-
-Kommission
-
-für
-
-die
-
-Fischerei
-
-im
-
-gestützt auf das Bundesgesetz vom 21. Juni 1991 über die Fischerei;
-gestützt auf Artikel 48 des Konkordats vom 19. Mai 2003 über die
-Fischerei im Murtensee;
+Die Interkantonale Kommission für die Fischerei im Murtensee
+gestützt auf das Bundesgesetz vom 21. Juni 1991 über die Fischerei (BGF);
+gestützt auf die Verordnung vom 24. November 1993 zum Bundesgesetz
+über die Fischerei (VBGF);
+gestützt auf die eidgenössische Tierschutzverordnung vom 23. April 2008
+(TSchV);
+gestützt auf das Konkordat vom 19. Mai 2003 über die Fischerei im
+Murtensee;
+gestützt auf das Reglement vom 24. April 2009 über die Ausübung der
+Fischerei im Murtensee in den Jahren 2010, 2011 und 2012;
 
 beschliesst:
 1. KAPITEL
@@ -42,72 +36,95 @@ a) das Fischen mit einer schwimmenden Angel, die mit einem
 festsitzenden Schwimmer und einem einfachen Angelhaken versehen
 ist, und zwar vom Ufer aus, im Wasser stehend oder von einem
 Wasserfahrzeug aus;
-b) für Kinder unter 14 Jahren das Fischen mit der Gambe oder mit der
-Wurfangel; wenn das Kind von einem Wasserfahrzeug aus fischt, muss
-es von einem Patentinhaber begleitet werden.
-2 Personen, die durch Entscheid einer schweizerischen Verwaltungs- oder
-Gerichtsbehörde vom Fischereirecht ausgeschlossen wurden, dürfen nicht
-ohne Patent fischen.
-Art. 2
-Patentkategorien
-Es gibt folgende Patente:
-a) Das Berufspatent (Patent A) berechtigt zur Fischerei mit den Geräten
-nach Artikel 12.
+b) für Kinder unter 14 Jahren das Fischen mit der Hegene (nachfolgend:
+Gambe) oder mit der Wurfangel von einem Wasserfahrzeug aus,
+vorausgesetzt das Kind steht unter der Aufsicht eines Patentinhabers,
+der über einen Sachkundenachweis (SaNa) (siehe Art. 4) verfügt;
+c) für Kinder unter 14 Jahren das Fischen mit der Gambe oder mit der
+Wurfangel, und zwar vom Ufer aus oder im Wasser stehend.
+
 1
 
-Fischerei im Murtensee - Interkantonales Reglement
+Fischerei im Murtensee – Interkantonales R
 
 923.61
 
+2
+
+Personen, die aufgrund der Gesetzgebung oder durch Entscheid einer
+schweizerischen Verwaltungs- oder Gerichtsbehörde vom Fischereirecht
+ausgeschlossen sind, dürfen nicht ohne Patent fischen.
+Art. 2
+
+Patentkategorien
+
+Es gibt folgende Patente:
+a) Das Berufspatent (Patent A) berechtigt zur Fischerei mit den Geräten
+nach Artikel 14.
 b) Das Spezialberufspatent (Patent B) berechtigt zur Fischerei mit den
-Geräten nach Artikel 12.
+Geräten nach Artikel 14.
 c) Das Sportfischereipatent mit Schleppangel (Patent C) berechtigt zur
-Fischerei mit den Geräten nach Artikel 12 Abs. 1 Bst. d–n.
+Fischerei mit den Geräten nach Artikel 14 Abs. 1 Bst. d–m.
 d) Das Sportfischereipatent (Patent D) berechtigt zur Fischerei mit den
-Geräten nach Artikel 12 Abs. 1 Bst. f–n.
+Geräten nach Artikel 14 Abs. 1 Bst. f–m.
 e) Das Zusatzpatent für Gastfischer berechtigt den Inhaber eines
 Sportfischereipatents, mit einem Gast zu fischen, der die Geräte nach
-Artikel 12 Abs. 1 Bst. f–n verwenden darf. Der Gast darf die
+Artikel 14 Abs. 1 Bst. f–m verwenden darf. Der Gast darf die
 Schleppangeln des Inhabers des Patents C, den er begleitet, benutzen.
-Art. 2a
+Art. 3
+
+Dauer und Gültigkeit des Patents
+
+1 Die Jahrespatente sind für das laufende Kalenderjahr gültig.
+2
+
+Bezieht ein Berufsfischer eine AHV- oder IV-Rente, so hat er die
+Möglichkeit, das Spezialberufspatent (Patent B) zu erwerben. Hat er zum
+Zeitpunkt des Patentbezugs jedoch sein 70. Lebensjahr vollendet, so kann
+er ausschliesslich das Patent B erwerben.
+3 Hat der Inhaber eines Patents B einen Unfall erlitten oder ist er krank, so
+darf er für die Fischerei weder auf einen Vertreter noch auf einen Gehilfen
+zurückgreifen.
+Art. 4
 Sachkundenachweis (SaNa)
-1 Alle Bezüger eines Sportfischereipatents müssen gemäss den
-Bestimmungen von Artikel 5a der Verordnung vom 24. November 1993
-zum Bundesgesetz über die Fischerei (VBGF) ausreichende Kenntnisse
-über Fische und Krebse und die tierschutzgerechte Ausübung der Fischerei
-haben.
+1
+Alle Bezüger eines Sportfischereipatents müssen gemäss den
+Bestimmungen von Artikel 5a VBGF ausreichende Kenntnisse über Fische
+und Krebse und die tierschutzgerechte Ausübung der Fischerei haben.
 2 Der Nachweis dieser Kenntnisse ist durch einen Sachkundenachweis
 (SaNa) zu erbringen, der nach dem Besuch eines Ausbildungskurses erteilt
 wird.
 3 Personen, die die Fischerei ohne Patent ausüben, sind nicht zum
-Sachkundenachweis verpflichtet. Der Besuch eines Ausbildungskurses
-wird dennoch empfohlen.
-Art. 3
+Sachkundenachweis verpflichtet. Der Besuch eines Ausbildungskurses wird
+dennoch empfohlen.
+
+2
+
+Fischerei im Murtensee – Interkantonales R
+
+Art. 5
+
+923.61
 
 Bedingungen für das Zusatzpatent für Gastfischer
 
 1 Das Mindestalter für ein Zusatzpatent für Gastfischer beträgt 18 Jahre.
+2
 
 Der Gast muss vom selben Wasserfahrzeug aus wie der Inhaber des
 Sportfischereipatents fischen. Er untersteht der Kontrolle und der
-Verantwortung des Patentinhabers. Inhaber eines Sportfischereipatents
-(Patent C und D) haben lediglich Anrecht auf ein einziges Zusatzpatent für
-Gastfischer pro Jahr.
-1bis Der Gastfischer ist nicht zum Sachkundenachweis verpflichtet. Dem
-Inhaber des Zusatzpatents «Gastfischer» wird jedoch ein Faltblatt über ein
+Verantwortung des Patentinhabers.
+3 Der Gastfischer ist nicht zum Sachkundenachweis verpflichtet. Dem
+Inhaber des Zusatzpatents für Gastfischer wird jedoch ein Faltblatt über ein
 tierschutzgerechtes Verhalten beim Fischen abgegeben.
-Art. 4
+4 Inhaber eines Sportfischereipatents (Patent C und D) haben lediglich
+Anrecht auf ein einziges Zusatzpatent für Gastfischer pro Jahr.
+Art. 6
 
 Fischereipatente
 a) Preise
 1 Die Fischereipatente können nur für ein Kalenderjahr ausgestellt werden.
 Der Patentpreis beträgt:
-
-2
-
-Fischerei im Murtensee - Interkantonales Reglement
-
-923.61
 Fr.
 
 a)
@@ -132,39 +149,41 @@ diese Preise verdoppelt.
 3 Für die Sportfischereipatente C und D wird Minderjährigen (die am 31.
 Dezember vor dem Gültigkeitsjahr des Patents das 18. Lebensjahr noch
 nicht vollendet haben) eine Reduktion von 50 % gewährt.
-4 Für den Inhaber eines Patents A wird eine zusätzliche Taxe von
-100 Franken und für den Inhaber eines Patents B eine zusätzliche Taxe von
-50 Franken erhoben. Diese Taxe wird ausschliesslich für Massnahmen zur
-Absatzförderung von einheimischem Fisch verwendet.
-Art. 5
+Art. 7
+
 b) Dokumente
+
+1
+
 Vom Kanton Waadt ausgestellte Patente müssen von ihrem Inhaber
 unterzeichnet werden. Mit Ausnahme des Zusatzpatents für Gastfischer
 müssen sie mit einem neueren Foto des Inhabers versehen sein.
 2 Der Inhaber eines vom Kanton Freiburg ausgestellten Fischereipatents
 muss nebst dem Fischereipatent einen amtlichen Identitätsausweis mit Foto
 auf sich tragen.
-1
 
-Art. 6
+3
+
+Fischerei im Murtensee – Interkantonales R
+
+Art. 8
+
+923.61
+
 c) Kollektivpatente
+
 Die Kollektivpatente werden von einer der für die Fischerei zuständigen
 Dienststellen der beiden Konkordatskantone ausgestellt. Für kommerzielle
 Veranstaltungen können keine Kollektivpatente ausgestellt werden. Die
 Modalitäten und der Preis werden in gegenseitigem Einverständnis der
 beiden Konkordatskantone von Fall zu Fall festgelegt.
-Art. 7
+Art. 9
+
 Anzahl Berufspatente
-Für den ganzen See dürfen höchstens 5 Berufspatente ausgestellt werden,
+
+Für den ganzen See dürfen höchstens 4 Berufspatente ausgestellt werden,
 wobei zwei Spezialberufspatente einem Berufspatent entsprechen.
-
-3
-
-Fischerei im Murtensee - Interkantonales Reglement
-
-923.61
-
-Art. 8
+Art. 10
 
 Berufsfischereiprüfung
 a) Organisation
@@ -181,15 +200,17 @@ andere Seen als den Murtensee gilt.
 3 Zur Prüfung wird zugelassen, wer die vom Vorsitzkanton festgesetzte
 Gebühr zur Deckung der Kosten bezahlt. Die Gebühr fällt diesem Kanton
 unabhängig vom Prüfungsergebnis zu.
-Art. 9
+Art. 11
+
 b) Fächer
+
 Die Prüfung umfasst folgende Fächer:
 a) Kenntnisse der wichtigsten Fische und Krebse des Sees;
 b) Fanggeräte und -methoden;
 c) Ausübung der Fischerei;
 d) Kantons- und Bundesgesetzgebung über die Fischerei;
 e) Kenntnisse über die tierschutzgerechte Ausübung der Fischerei.
-Art. 10
+Art. 12
 
 c) Bewertung
 
@@ -197,63 +218,75 @@ c) Bewertung
 
 erteilt ihnen für jedes Fach eine Note gemäss folgender Skala:
 5 Punkte = sehr gut
+4
+
+Fischerei im Murtensee – Interkantonales R
+
+923.61
+
 4 Punkte = gut
 3 Punkte = genügend
 2 Punkte = ungenügend
 1 Punkt = völlig ungenügend
 2 Für die Berechnung des Gesamtdurchschnitts zählt die im Fach
-«Ausübung der Fischerei» erzielte Note doppelt, die in den übrigen
-Fächern erzielten Noten zählen einfach.
+«Ausübung der Fischerei» erzielte Note doppelt, die in den übrigen Fächern
+erzielten Noten zählen einfach.
 3 Die Prüfung ist bestanden, wenn der Kandidat einen Gesamtdurchschnitt
 von 3 Punkten und in jedem Fach mindestens 2 Punkte erzielt.
-4
-
-Fischerei im Murtensee - Interkantonales Reglement
-
-923.61
-
-4
-
-Der Beschluss der Prüfungskommission ist endgültig. Er wird der
+4 Der Beschluss der Prüfungskommission ist endgültig. Er wird der
 Interkantonalen Kommission für die Fischerei im Murtensee
 (Interkantonale Kommission) mitgeteilt.
-Art. 11
+Art. 13
+
 d) Misserfolg
+
 Besteht der Kandidat die Prüfung nicht, so kann er sie frühestens nach
 einem Jahr wiederholen. Er kann jedoch insgesamt höchstens zweimal zur
 Prüfung antreten.
 2. KAPITEL
 Bewilligte Fischereigeräte und Methoden
-Art. 12
+Art. 14
 
 Fischereigeräte
 
 1 Nur die folgenden Fischereigeräte sind erlaubt:
 
-a) das einfache Netz oder Spiegelnetz;
-b) die Reuse;
-c) die Setzschnur;
-d) die Schwebschnur;
-e) die Schleppangel;
-f) die Wurfangel;
-g) die Schwebangel;
-h) die Setzangel;
-i) die Senkangel;
-j) die Gambe;
-k) die Köderflasche oder der Fliegenschnäpper;
-l) der Feumer oder Kescher;
-m) die Krebswaage;
-n) die Köderfischsenke.
-2 Die Anzahl der Geräte, ihre Beschaffenheit und Verwendungsart sind im
-Reglement über die Ausübung der Fischerei im Murtensee festgelegt.
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+j)
+k)
+l)
+
+das einfache Netz oder Spiegelnetz;
+die Reuse;
+die Setzschnur;
+die Schwebschnur;
+die Schleppangel;
+die Wurfangel;
+die Schwebangel;
+die Setzangel;
+die Senkangel;
+die Gambe;
+die Köderflasche oder der Fliegenschnäpper;
+der Feumer oder Kescher;
 
 5
 
-Fischerei im Murtensee - Interkantonales Reglement
+Fischerei im Murtensee – Interkantonales R
 
 923.61
 
-Art. 13
+m) die Köderfischsenke.
+2 Die Anzahl der Geräte, ihre Beschaffenheit und Verwendungsart sind im
+Reglement über die Ausübung der Fischerei im Murtensee festgelegt.
+Art. 15
 
 Begriffe
 a) Allgemeines
@@ -268,16 +301,16 @@ Heben des Geräts, bedient es aber während des eigentlichen Fangaktes
 nicht.
 5 Bei der aktiven Fischerei bedient der Fischer das Fischereigerät während
 des Fangaktes.
-6 Unter Wasserfahrzeug sind jegliche Boote, Flosse oder ähnliche Geräte
-zu verstehen, ob vertäut oder nicht.
-Art. 14
+6 Unter Wasserfahrzeug sind jegliche Boote, Flosse oder ähnliche Geräte zu
+verstehen, ob vertäut oder nicht.
+Art. 16
 
 b) Netz
 
 1 Als Netz wird jedes Fischereigerät bezeichnet, das aus einem weichen
 
 Maschengeflecht aus Natur- oder Kunstfasern besteht.
-2 Das einfache Netz besteht aus einem einzelnen viereckigen
+Das einfache Netz besteht aus einem einzelnen viereckigen
 Maschengeflecht.
 3 Das Spiegelnetz besteht aus einer Schicht mit kleiner Maschenweite und
 einer oder zwei darüber liegenden Schichten mit grosser Maschenweite.
@@ -291,16 +324,21 @@ Richtung eines Netzes.
 8 Die Länge eines Netzes wird durch die Länge der Oberleine bestimmt.
 9 Die Höhe eines Netzes wird ohne Berücksichtigung der Gabelmaschen
 und bei geöffneten Maschen bestimmt.
+2
 
 6
 
-Fischerei im Murtensee - Interkantonales Reglement
+Fischerei im Murtensee – Interkantonales R
+
+Art. 17
 
 923.61
 
-Art. 15
 c) Falle
-1 Unter Reuse versteht man jede Fisch- oder Krebsfalle aus einem
+
+1
+
+Unter Reuse versteht man jede Fisch- oder Krebsfalle aus einem
 Maschennetz aus natürlichen oder synthetischen Fasern oder Metalldraht,
 das starr auf ein Gerüst gespannt ist.
 2 Die Krebswaage ist eine auf dem Grund gesetzte Falle, die mit einer
@@ -310,15 +348,19 @@ einem Netz miteinander verbunden sind. Der untere Ring wird mit
 Maschendraht oder mit einem Netz verschlossen.
 3 Die Köderflasche besteht aus einer durchsichtigen Flasche, deren Boden
 durchbohrt ist.
-Art. 16
+Art. 18
+
 d) Angelhaken
-1 Ein oder mehrere an einer Schnur befestigte Angelhaken, die für die
+
+1
+
+Ein oder mehrere an einer Schnur befestigte Angelhaken, die für die
 passive Fischerei gebraucht werden, bilden eine Schnur im Sinne dieses
 Reglements.
 2 Ein oder mehrere an einer Schnur befestigte Angelhaken, die für die
 aktive Fischerei gebraucht werden, bilden eine Angel im Sinne dieses
 Reglements.
-Art. 17
+Art. 19
 
 e) Schnur
 
@@ -330,47 +372,42 @@ Schwimmer aufgerollte und herabhängende Schnur.
 
 2
 
-Art. 18
+Art. 20
+
 f) Angel
+
+1
+
 Die Schwebangel ist eine beschwerte Angel mit einem festsitzenden
 Schwimmer oder eine nicht beschwerte Angel ohne Schwimmer.
 2 Die Senkangel ist eine beschwerte Angel ohne Schwimmer oder mit
 einem Laufzapfen, die den Boden nicht berührt.
-3 Die Gambe (Hegene) ist eine Senkangel, die von Hand auf und ab bewegt
-wird.
+3 Die Gambe ist eine Senkangel, die von Hand auf und ab bewegt wird.
 4 Die Setzangel ist eine beschwerte Angel, deren Beschwerung auf dem
 Grund aufliegt.
 5 Die Wurfangel ist eine beschwerte Angel ohne Schwimmer, deren Köder
 ausgeworfen und dann vom Fischer zurückgezogen wird.
-1
+6
+Die Schleppangel ist eine durch ein absichtlich getriebenes
+Wasserfahrzeug gezogene Angel.
 
 7
 
+Fischerei im Murtensee – Interkantonales R
+
+Art. 21
+
 923.61
-
-Fischerei im Murtensee - Interkantonales Reglement
-6
-
-Die Schleppangel ist eine
-Wasserfahrzeug gezogene Angel.
-Art. 19
-
-durch
-
-ein
-
-absichtlich
-
-getriebenes
 
 Maschenweite der Netze
 
-1 Die Maschenweite entspricht dem Mittelwert von 10 Maschen, die in
+1 Die Maschenweite
 
-nassem Zustand mit dem von der Interkantonalen Kommission
-anerkannten Gerät gemessen werden.
-2 Dieses Gerät ist mit einem Stempel versehen, der ein «N» und den
-Umriss eines Fisches zeigt.
+entspricht dem Mittelwert von 10 Maschen, die in
+nassem Zustand mit dem von der Interkantonalen Kommission anerkannten
+Gerät gemessen werden.
+2 Dieses Gerät ist mit einem Stempel versehen, der ein «N» und den Umriss
+eines Fisches zeigt.
 3 Es wird wie folgt angewendet:
 a) das Gerät wird in der rechten Hand gehalten, so dass sich das Gewicht
 unten befindet und die Spitze nach links gerichtet ist;
@@ -382,14 +419,18 @@ des Dreiecks angebrachten Strichen übereinstimmt;
 d) die oberen und unteren Knoten müssen sich gegenüber der Markierung
 befinden, die einer Masche entspricht.
 4 Die Maschenweite entspricht dieser Markierung.
-Art. 20
+Art. 22
+
 Maschenweite der Reusen
-Die Maschenweite der Reusen entspricht dem Mittelwert von
-10 aufeinander folgenden Maschen, die mit einem Massstab gemäss der
+
+Die Maschenweite der Reusen entspricht dem Mittelwert von 10
+aufeinander folgenden Maschen, die mit einem Massstab gemäss der
 kürzesten Distanz zwischen zwei gegenüberliegenden Seiten und ohne
 Berücksichtigung der Schnurstärke gemessen werden.
-Art. 21
+Art. 23
+
 Verbotene Methoden
+
 Es ist verboten:
 a) Wasserorganismen mit elektrischem Strom oder Sprengstoff zu fangen,
 zu betäuben oder zu töten;
@@ -398,25 +439,24 @@ Lichtquellen anzulocken, mit Ausnahme des Wallerholzes und
 künstlichen Ködern;
 c) Wasserorganismen mit im Wasser verteilten Substanzen anzulocken;
 d) für die Ausübung der Fischerei mit oder ohne Tauchgerät zu tauchen;
+e) mit der Hand, mit Schlingen oder mit Geräten, die dazu dienen, die
+Fische zu harpunieren oder zu verletzen, zu fischen.
 
 8
 
-Fischerei im Murtensee - Interkantonales Reglement
+Fischerei im Murtensee – Interkantonales R
 
 923.61
 
-e) mit der Hand, mit Schlingen oder mit Geräten, die dazu dienen, die
-Fische zu harpunieren oder zu verletzen, zu fischen.
 3. KAPITEL
 Statistik und Kontrollheft
-Art. 22
+Art. 24
 Statistikbogen
-1 Die Inhaber des Berufspatents müssen ihren Statistikbogen innert fünf
-Tagen nach Ende jedes Monats der Dienststelle zurücksenden, die ihn
-ausgestellt hat.
+1 Die Inhaber des Berufspatents müssen ihren Statistikbogen innert 5 Tagen
+nach Ende jedes Monats der Dienststelle abgeben, die ihn ausgestellt hat.
 2 Neben den gefangenen Fischen und Krebsen müssen auch die irrtümlich
 gefangenen Vögel aufgeführt werden.
-Art. 23
+Art. 25
 
 Kontrollheft
 
@@ -435,27 +475,32 @@ entschieden ist.
 4 Ein Patentinhaber darf nicht mehr als ein Kontrollheft besitzen.
 4. KAPITEL
 Fischfang für die Fischzucht
-Art. 24
+Art. 26
+
 Organisation
-Die für die Fischerei zuständigen Dienststellen der beiden
-Konkordatskantone ernennen die Fischer, die berechtigt sind, während der
-Schonzeit Tiere für die Fischzucht zu fangen, und setzen die
-entsprechenden Bedingungen fest.
+
+Die für die Fischerei zuständigen Dienststellen der Konkordatskantone
+ernennen die Fischer, die berechtigt sind, während der Schonzeit Tiere für
+die Fischzucht zu fangen, und setzen die entsprechenden Bedingungen fest.
+5. KAPITEL
+Entzug des Fischereirechts und des Patents
+Art. 27
+
+Grundsatz
+
+1 Im Falle einer schweren Widerhandlung wird das Fischereipatent von der
+
+Dienststelle, die es ausgestellt hat, entzogen, sobald der strafrechtliche
+Entscheid vollstreckbar ist.
 
 9
 
-Fischerei im Murtensee - Interkantonales Reglement
+Fischerei im Murtensee – Interkantonales R
 
 923.61
 
-5. KAPITEL
-Entzug des Fischereirechts und des Patents
-Art. 25
-Grundsatz
-1 Im Falle einer schweren Widerhandlung wird das Fischereipatent von der
-Dienststelle, die es ausgestellt hat, entzogen, sobald der strafrechtliche
-Entscheid vollstreckbar ist.
 2 Das Patent wird insbesondere entzogen wenn:
+
 a) Fangmethoden oder -geräte verwendet werden, die gemäss dem
 Konkordat oder der Reglemente des Konkordats verboten sind;
 b) in den Schongebieten oder während der Schonzeiten, die in den
@@ -463,8 +508,8 @@ Reglementen zum Konkordat festgesetzt werden, gefischt wird;
 c) eine Widerhandlung festgestellt wird gegen die Bestimmungen der
 Reglemente zum Konkordat in Bezug auf die Grösse der Netze und
 Reusen oder ihre Maschenweite, die Anzahl erlaubter Geräte (ohne
-Köderflasche oder Fliegenschnäpper, Krebsreuse, Waage und
-Kescher), die zeitlichen Fischereiverbote oder –einschränkungen, die
+Köderflasche oder Fliegenschnäpper, Krebsreuse, Waage und Kescher),
+die zeitlichen Fischereiverbote oder –einschränkungen, die
 Fangmindestmasse der Fische und die Eintragung der Fänge in das
 Kontrollheft;
 d) eine Widerhandlung gegen die Bestimmungen von Artikel 31 Abs. 1
@@ -480,36 +525,40 @@ die Pflicht, die Fanggeräte zu heben, festgestellt wird.
 entzogen werden, beginnt ein Jahr nach Begehung der Widerhandlung. Sie
 wird um ein Jahr aufgeschoben, wenn der strafrechtliche Entscheid mehr
 als ein Jahr nach der Widerhandlung vollstreckbar wird.
-Art. 26
+Art. 28
+
 Dauer
-Die Entzugsdauer des Patents und des Fischereirechts beträgt bei
-Inhabern eines Sportfischereipatentes grundsätzlich ein Jahr.
-2 Die Entzugsdauer des Patents und des Fischereirechts beträgt bei
-Inhabern eines Berufspatentes im Falle einer ersten Widerhandlung 15
-1
 
-10
+1 Die Entzugsdauer des Patents und des Fischereirechts beträgt bei Inhabern
 
-Fischerei im Murtensee - Interkantonales Reglement
+eines Sportfischereipatentes grundsätzlich ein Jahr.
+2 Die Entzugsdauer des Patents und des Fischereirechts beträgt bei Inhabern
 
-923.61
-
-aufeinander folgende Tage. Sie beträgt 30 aufeinander folgende Tage bei
-einem ersten Rückfall und 60 aufeinander folgende Tage bei einem
-zweiten Rückfall im Zusammenhang mit Artikel 25 Abs. 2 Bst. a–e.
+eines Berufspatentes im Falle einer ersten Widerhandlung 15 aufeinander
+folgende Tage. Sie beträgt 30 aufeinander folgende Tage bei einem ersten
+Rückfall und 60 aufeinander folgende Tage bei einem zweiten Rückfall im
+Zusammenhang mit Artikel 27 Abs. 2 Bst. a–e.
 3 Eine Widerhandlung gilt als Rückfall, wenn sie auf eine gleichartige
 Straftat folgt. Sie gilt nicht als erster Rückfall, sofern seit der letzten
 Widerhandlung mehr als drei Jahre verstrichen sind; sie gilt nicht als
 zweiter Rückfall, sofern die letzte Widerhandlung mehr als fünf Jahre
 zurückliegt.
-4 Bei besonders schwer wiegenden oder wiederholten Widerhandlungen
+10
+
+Fischerei im Murtensee – Interkantonales R
+
+923.61
+
+4
+
+Bei besonders schwer wiegenden oder wiederholten Widerhandlungen
 kann die Entzugsdauer des Patentes verlängert werden. Bei geringfügigen
 Widerhandlungen kann sie ausnahmsweise gekürzt werden.
 6. KAPITEL
 Konsultativkommission
-Art. 27
+
+Art. 29
 Organisation
-1
 Die Mitglieder der Konsultativkommission werden von der
 Interkantonalen Kommission beim Vorsitzwechsel der Kantone bestimmt.
 2 Sie werden aus den verschiedenen Fischereiorganisationen ausgewählt,
@@ -519,9 +568,11 @@ Vorsitzkantons hat den Vorsitz der Konsultativkommission inne.
 4 Die Konsultativkommission tritt mindestens einmal jährlich zusammen;
 sie wird ausserdem immer dann einberufen, wenn mindestens 3 Mitglieder
 dies verlangen.
+1
+
 7. KAPITEL
 Schlussbestimmungen
-Art. 28
+Art. 30
 Vor Inkrafttreten dieses Reglements entstandene Tatbestände
 Die
 vor
@@ -531,38 +582,33 @@ dieses
 Reglements
 verfügten
 verwaltungsrechtlichen Massnahmen des Fischereirechts und entstandenen
-Straftatbestände, werden bei der Anwendung der Artikel 25 und 26
+Straftatbestände werden bei der Anwendung der Artikel 27 und 28
 berücksichtigt.
+Art. 31
 
-11
-
-Fischerei im Murtensee - Interkantonales Reglement
-
-923.61
-
-Art. 29
 Übergangsbestimmungen
-1 Wer zwischen 2004 und 2008 mindestens ein Jahrespatent erworben hat,
-gilt im Sinne einer Übergangslösung als Fischer mit ausreichenden
-Kenntnissen im Sinne von Artikel 5a VBGF.
-2 Allen übrigen Personen, die ein Patent erwerben möchten und die die
-erforderliche Ausbildung bis zum Tag, an dem sie das Patent erwerben
-möchten, aus einem triftigen Grund nicht besuchen konnten, müssen sich
-schriftlich verpflichten, den Sachkundenachweis im laufenden Jahr zu
-erwerben. Wird diese Verpflichtung nicht eingehalten, so kann die
-betreffende Person in den darauf folgenden Jahren kein Patent erwerben.
-Art. 30
+
+Wer zwischen 2004 und 2008 ein Jahrespatent erworben hat, gilt im Sinne
+einer Übergangslösung als Fischer mit ausreichenden Kenntnissen im Sinne
+von Artikel 5a VBGF.
+Art. 32
 
 Inkrafttreten und Aufhebung des bisherigen Rechts
 
-1 Dieses Reglement tritt am 1. Januar 2004 in Kraft.
-2 Das Ausführungsreglement vom 26. Oktober 2000 zum Konkordat vom
+1 Dieses Reglement tritt am 1. Januar 2010 in Kraft.
+2 Das Ausführungsreglement vom 19. Mai 2003 zum Konkordat über die
 
-14. Dezember 1979 über die Fischerei im Murtensee wird aufgehoben.
+Fischerei im Murtensee wird aufgehoben.
+
+11
+
+Fischerei im Murtensee – Interkantonales R
+
+923.61
 
 Genehmigung
-Die Artikel 1 bis 3, 9, 12 bis 21 und 29 Abs. 1 dieses Reglements sind vom
-Eidgenössischen Departement für Umwelt, Verkehr, Energie und
-Kommunikation am 20.11.2003 genehmigt worden.
+Die Artikel 4 und 14–23 dieses Reglements sind vom Eidgenössischen
+Departement für Umwelt, Verkehr, Energie und Kommunikation am
+28.12.2009 genehmigt worden.
 
 12
