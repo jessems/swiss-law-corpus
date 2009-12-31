@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/791"
 title: "Ordonnance du 26 novembre 2003 sur les marchés du bétail de boucherie et de la viande (Ordonnance sur le bétail de boucherie, OBB)"
 short: "OBB"
 lang: "fr"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20081001-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les marchés du bétail de boucherie et de la viande
 (Ordonnance sur le bétail de boucherie, OBB)
-du 26 novembre 2003 (Etat le 1er octobre 2008)
+du 26 novembre 2003 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 21, al. 2, 22, al. 4, 23, al. 1, 48, al. 2, 49, 51, al. 1, et 177 de la loi
@@ -810,9 +810,7 @@ a.
 en ce qui concerne les parts de contingent tarifaire attribuées pour la durée
 d’une période contingentaire et les parts des contingents 101 et 102 selon
 l’annexe 2 de l’ordonnance du 8 mars 2002 sur le libre-échange, de 90 jours
-pour le premier tiers du prix de l’adjudication, de 120 jours pour le
-deuxième tiers et de 150 jours pour le troisième tiers, à compter de la date à
-laquelle est rendue la décision;
+pour le premier tiers du prix de l’adjudication, de 120 jours pour le deuxième tiers et de 150 jours pour le troisième tiers, à compter de la date à laquelle est rendue la décision;
 
 b.
 
@@ -960,16 +958,37 @@ Nouvelle teneur de la phrase selon le ch. I de l’O du 14 nov. 2007, en vigueur
 Agriculture
 
 Section 535
-Contrôle de la viande bovine de premier choix lors de son importation
-par voie aérienne
-Art. 25a
-
 Viande bovine de premier choix
+Art. 25a
+1 La viande bovine de premier choix (High Quality Beef) peut être importée dans le
 
-Le Service vétérinaire de frontière contrôle les lots de viande bovine de premier
-choix selon les critères fixés dans les Obligations contractées par la Suisse le
-12 avril 1979 en matière d’importation de viande bovine36, conformément aux
-instructions de l’Office fédéral de l’agriculture.
+cadre du contingent tarifaire partiel no 5.711 lorsque la personne assujettie à
+l’obligation de déclarer conformément à l’art. 26 de la loi du 18 mars 2005 sur les
+douanes36 présente une attestation au bureau de douane lors de la procédure douanière.
+2 L’attestation doit:
+
+a.
+
+attester qu’il s’agit de High Quality Beef selon les critères du ch. 5 des Obligations du 12 avril 1979 contractées par la Suisse en matière d’importation
+de viande bovine37;
+
+b.
+
+correspondre au formulaire figurant à l’annexe 1 du Règlement (CE)
+no 810/2008 de la Commission du 11 août 2008 portant ouverture et mode
+de gestion des contingents tarifaires pour les viandes bovines de haute qualité, fraîches, réfrigérées ou congelées et pour la viande de buffle congelée38
+(nouvelle version);
+
+c.
+
+être établie en français, allemand, italien ou en anglais, et
+
+d.
+
+être signée par l’autorité désignée du pays fournisseur et munie d’un timbre
+officiel.
+
+3 Le bureau de douane contrôle l’attestation.
 
 Chapitre 6
 
@@ -980,6 +999,14 @@ Art. 26
 Appel d’offres
 
 1 L’office confie à une ou plusieurs organisations privées les tâches suivantes:
+
+35
+
+36
+37
+38
+
+14
 
 a.
 
@@ -994,6 +1021,17 @@ des espèces bovine et ovine, ainsi que dégagement des marchés publics surveil
 c.
 
 organisation de campagnes de stockage et de ventes à prix réduits.
+Introduite par le ch. 3 de l’annexe 3 à l’O du 18 avril 2007 concernant l’importation,
+le transit et l’exportation d’animaux et de produits animaux (RS 916.443.10).
+Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6369).
+RS 631.0
+RS 0.632.231.53
+JO L 219 du 14.8.2008, p. 3
+
+Bétail de boucherie
+
+916.341
 
 2 Il publie un appel d’offres dans la Feuille officielle suisse du commerce.
 
@@ -1014,19 +1052,6 @@ ventilation par poste de frais et par secteur d’activité de l’exploitation 
 une répartition des charges et produits par secteur de prestations.
 4 Les prestataires sont soumis à la surveillance de l’office.
 
-35
-
-36
-
-14
-
-Introduite par le ch. 3 de l’annexe 3 à l’O du 18 avril 2007 concernant l’importation,
-le transit et l’exportation d’animaux et de produits animaux, en vigueur depuis le
-1er juillet 2007 (RS 916.443.10).
-RS 0.632.231.53
-
-Bétail de boucherie
-
 Chapitre 7
 
 Dispositions finales
@@ -1035,8 +1060,6 @@ Art. 28
 
 Exécution
 
-916.341
-
 L’office est chargé de l’exécution de la présente ordonnance, dans la mesure où
 celle-ci n’en dispose pas autrement.
 Art. 29
@@ -1044,9 +1067,9 @@ Art. 29
 Abrogation du droit en vigueur
 
 L’ordonnance du 7 décembre 1998 sur les marchés du bétail de boucherie et de la
-viande37 est abrogée.
-Art. 30 à 3538
-Art. 35a39
+viande39 est abrogée.
+Art. 30 à 3540
+Art. 35a41
 
 Dispositions transitoires concernant la modification du 9 juin 2006
 
@@ -1060,19 +1083,10 @@ droit en vigueur.
 
 cables aux parts de contingent tarifaire attribuées pour la période contingentaire
 2006.
-Art. 36
 
-Entrée en vigueur
-
-1 Sous réserve des al. 2 et 3, la présente ordonnance entre en vigueur le 1er janvier
-
-2004.
-2 L’art. 7, al. 2, entre en vigueur le 1er juillet 2004.
-3 Les art. 8, 9 et 17, al. 3, entrent en vigueur le 1er janvier 2007.
-
-37
-38
 39
+40
+41
 
 [RO 1999 111, 2000 401, 2001 314 2091 annexe ch. 18 2880, 2002 3495]
 Abrogés par le ch. IV 72 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
@@ -1083,10 +1097,25 @@ Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2
 15
 
 916.341
+Art. 36
 
 Agriculture
 
-Annexe40
+Entrée en vigueur
+
+1 Sous réserve des al. 2 et 3, la présente ordonnance entre en vigueur le 1er janvier
+
+2004.
+2 L’art. 7, al. 2, entre en vigueur le 1er juillet 2004.
+3 Les art. 8, 9 et 17, al. 3, entrent en vigueur le 1er janvier 2007.
+
+16
+
+916.341
+
+Bétail de boucherie
+
+Annexe42
 (art. 1)
 Numéro du tarif douanier
 
@@ -1141,8 +1170,8 @@ viande et abats comestibles des animaux (sangliers
 exceptés) figurant sous les numéros 0101 à 0104 du tarif
 0210.2010, 2090
 douanier, salés ou en saumure, séchés ou fumés; farines et
-0210.9911, 9912, 9919
 poudres, comestibles, de viande ou d’abats
+0210.9911, 9912, 9919
 3. Autres préparations et conserves de viande, d’abats ou de sang des animaux (sangliers,
 produits diététiques et produits pour enfants exceptés) figurant sous les numéros 0101 à 0104
 du tarif douanier
@@ -1151,21 +1180,21 @@ préparations et conserves de foies, de viande ou d’abats des
 animaux (sangliers, produits diététiques et produits pour
 enfants exceptés) figurant sous les numéros 0101 à 0104 du
 tarif douanier
-1602.4111/4990
 préparations et conserves de porcs (sangliers exceptés)
+1602.4111/4990
 1602.5011/5099
 préparations et conserves d’animaux de l’espèce bovine
 
-40
-
-16
+42
 
 Mise à jour selon le ch. II de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4913).
 
+17
+
 916.341
 
-Bétail de boucherie
+Agriculture
 
 Numéro du tarif douanier
 
@@ -1204,10 +1233,4 @@ charcuterie à base de volaille
 préparations et conserves de volaille (produits diététiques et
 produits pour enfants exceptés)
 
-17
-
-916.341
-
 18
-
-Agriculture

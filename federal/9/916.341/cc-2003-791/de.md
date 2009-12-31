@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/791"
 title: "Verordnung vom 26. November 2003 über den Schlachtvieh- und Fleischmarkt (Schlachtviehverordnung, SV)"
 short: "SV"
 lang: "de"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20081001-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.341
 
 (Schlachtviehverordnung, SV)
-vom 26. November 2003 (Stand am 1. Oktober 2008)
+vom 26. November 2003 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 21 Absatz 2, 22 Absatz 4, 23 Absatz 1, 48 Absatz 2, 49,
@@ -80,8 +80,7 @@ als 1200 Schlachteinheiten pro Jahr; und
 d.
 
 geschlachtete Tiere der Rindvieh-, Pferde-, Schaf- und Ziegengattung in
-Schlachtbetrieben mit weniger als 1200 Schlachteinheiten pro Jahr, bei
-denen der Lieferant auf eine Qualitätseinstufung verzichtet.
+Schlachtbetrieben mit weniger als 1200 Schlachteinheiten pro Jahr, bei denen der Lieferant auf eine Qualitätseinstufung verzichtet.
 
 Art. 3
 
@@ -92,15 +91,15 @@ Neutrale Qualitätseinstufung
 tätseinstufung durch die beauftragte Organisation nach Artikel 26 Absatz 1 Buchstabe a vorgenommen werden:
 a.
 
-für geschlachtete Tiere der Rindvieh-, Schweine-, Schaf-, Ziegen- und Pferdegattung in Schlachtbetrieben, die jährlich mehr als 1200 Schlachteinheiten
-schlachten;
+für geschlachtete Tiere der Rindvieh-, Schweine-, Schaf-, Ziegen- und
+Pferdegattung in Schlachtbetrieben, die jährlich mehr als 1200 Schlachteinheiten schlachten;
 
 b.
 
-für geschlachtete Tiere der Rindvieh-, Schweine-, Schaf-, Ziegen- und Pferdegattung in Schlachtbetrieben, die:
+für geschlachtete Tiere der Rindvieh-, Schweine-, Schaf-, Ziegen- und
+Pferdegattung in Schlachtbetrieben, die:
 1. jährlich zwischen 800 und 1200 Schlachteinheiten schlachten, und
-2. einziger Schlachtbetrieb mit einer neutralen Qualitätseinstufung in
-einem Kanton oder einer grösseren Region sind;
+2. einziger Schlachtbetrieb mit einer neutralen Qualitätseinstufung in einem Kanton oder einer grösseren Region sind;
 
 c.
 
@@ -115,11 +114,13 @@ für geschlachtete Gitzi in Schlachtbetrieben, die:
 
 geschlachteten Tieren schriftlich auf dem Waagdokument fest und übermitteln die
 Ergebnisse an die zentrale Datenbank nach Artikel 15a Absatz 1 des Tierseuchengesetzes vom 1. Juli 19666. Nicht übermittelt werden müssen Ergebnisse der Qualitätseinstufung von Tieren der Pferdegattung.7
-4 Der Lieferant und der Abnehmer können das Ergebnis der neutralen Qualitätsein-
+4 Der Lieferant und der Abnehmer können das Ergebnis der neutralen Qualitäts-
 
-stufung von geschlachteten Tieren bei der beauftragten Organisation nach Artikel 26
-Absatz 1 Buchstabe a beanstanden. Die Beanstandung hat bei Tieren der Schweinegattung bis spätestens sechs, bei den übrigen Tiergattungen bis spätestens 24 Stunden nach der Schlachtung zu erfolgen. Die betreffenden Schlachtkörper müssen so
-lange im Schlachtbetrieb unzerlegt blockiert werden, bis das Verfahren der Beanstandung abgeschlossen ist.8
+einstufung von geschlachteten Tieren bei der beauftragten Organisation nach Artikel 26 Absatz 1 Buchstabe a beanstanden. Die Beanstandung hat bei Tieren der
+Schweinegattung bis spätestens sechs, bei den übrigen Tiergattungen bis spätestens
+24 Stunden nach der Schlachtung zu erfolgen. Die betreffenden Schlachtkörper
+müssen so lange im Schlachtbetrieb unzerlegt blockiert werden, bis das Verfahren
+der Beanstandung abgeschlossen ist.8
 5
 6
 7
@@ -151,10 +152,9 @@ Kriterien zur Qualitätseinstufung
 
 Ziegengattung bilden das Alter, die Fleischigkeit und das Fettgewebe. Es können
 auch wissenschaftlich anerkannte Kriterien der Fett- und Fleischqualität herangezogen werden.
-2 Kriterium für die Qualitätseinstufung von geschlachteten Tieren der Schweinegat-
+2 Kriterium für die Qualitätseinstufung von geschlachteten Tieren der Schweine-
 
-tung bildet die Fleischigkeit. Es können auch wissenschaftlich anerkannte Kriterien
-der Fett- und Fleischqualität herangezogen werden.
+gattung bildet die Fleischigkeit. Es können auch wissenschaftlich anerkannte Kriterien der Fett- und Fleischqualität herangezogen werden.
 Art. 5
 
 Einschätzungs- und Klassifizierungssysteme
@@ -264,8 +264,7 @@ Kosten der Projektierung und Bauleitung.
 
 a.
 
-Verwaltungskosten, Sitzungsgelder, Zinsen, Versicherungsprämien und
-Gebühren;
+Verwaltungskosten, Sitzungsgelder, Zinsen, Versicherungsprämien und Gebühren;
 
 b.
 
@@ -477,8 +476,7 @@ g.
 
 Art. 15
 
-F-K Nr. 5.77: Pâté, Fleischgranulat zur Suppen- und Saucenherstellung
-sowie genusstaugliche Schlachtnebenprodukte von Tieren der Rindvieh-,
+F-K Nr. 5.77: Pâté, Fleischgranulat zur Suppen- und Saucenherstellung sowie genusstaugliche Schlachtnebenprodukte von Tieren der Rindvieh-,
 Schweine-, Pferde-, Schaf- und Ziegengattung für die Tiernahrungskonservenindustrie und für die Herstellung von Gelatine.
 Zollkontingent Nr. 6 «weisses Fleisch»
 
@@ -572,12 +570,10 @@ eine kürzere oder eine längere Einfuhrperiode festlegen;
 
 b.
 
-eine zweite Einfuhrmenge für Fleisch und Schlachtnebenprodukte nach
-Absatz 3 Buchstabe b festlegen.
+eine zweite Einfuhrmenge für Fleisch und Schlachtnebenprodukte nach Absatz 3 Buchstabe b festlegen.
 
-4bis 20 Einfuhrperioden nach Absatz 3 und 4 dürfen sich nicht überschneiden und
-
-nicht über das Kalenderjahr hinausgehen.
+4bis Einfuhrperioden nach Absatz 3 und 4 dürfen sich nicht überschneiden und nicht
+über das Kalenderjahr hinausgehen.20
 5 Begründete
 
 Ausnahmefälle nach Absatz 4 liegen vor, wenn die interessierten
@@ -786,10 +782,9 @@ zugeteilten Zollkontingentsanteils.
 
 a.
 
-bei Zollkontingentsanteilen, die für die Dauer einer Kontingentsperiode
-zugeteilt werden, und bei Zollkontingentsanteilen der Zollkontingente 101
-und 102 nach Anhang 2 der Freihandelsverordnung vom 8. März 2002 für
-den ersten Drittel des Zuschlagspreises 90 Tage, für den zweiten Drittel
+bei Zollkontingentsanteilen, die für die Dauer einer Kontingentsperiode zugeteilt werden, und bei Zollkontingentsanteilen der Zollkontingente 101 und
+102 nach Anhang 2 der Freihandelsverordnung vom 8. März 2002 für den
+ersten Drittel des Zuschlagspreises 90 Tage, für den zweiten Drittel
 120 Tage und den dritten Drittel 150 Tage nach dem Ausstelldatum der Verfügung;
 
 b.
@@ -914,20 +909,20 @@ ex 0206.4991) des T-K Nr. 5.7 wird auf eine Regelung zur Verteilung verzichtet.
 Die Einfuhren unterliegen den Bestimmungen von Artikel 14 des Zollgesetzes vom
 18. März 200535.36
 
-5. Abschnitt:37
-Kontrolle von High Quality Beef bei der Einfuhr im Luftverkehr
+5. Abschnitt:37 Rindfleisch hoher Qualität
 Art. 25a
+1 Rindfleisch
 
-High Quality Beef
-
-Der grenztierärztliche Dienst kontrolliert die Sendungen von High Quality Beef
-nach den Kriterien der Verpflichtung der Schweiz vom 12. April 197938 betreffend
-Marktzutritt für Rindfleisch nach den Anweisungen des Bundesamtes für Landwirtschaft.
+hoher Qualität (High Quality Beef) kann im Teilzollkontingent
+Nr. 5.711 eingeführt werden, wenn die anmeldepflichtige Person nach Artikel 26 des
+Zollgesetzes vom 18. März 200538 der Zollstelle beim Zollveranlagungsverfahren
+eine Bescheinigung vorweist.
 
 34
 35
 36
 37
+
 38
 
 Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
@@ -936,14 +931,39 @@ SR 631.0
 Fassung des zweiten Satzes gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit
 1. Jan. 2008 (AS 2007 6427).
 Eingefügt durch Anhang 3 Ziff. 3 der V vom 18. April 2007 über die Ein-, Durch- und
-Ausfuhr von Tieren und Tierprodukten, in Kraft seit 1. Juli 2007 (SR 916.443.10).
-SR 0.632.231.53
+Ausfuhr von Tieren und Tierprodukten (SR 916.443.10). Fassung gemäss Ziff. I der V
+vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6369).
+SR 631.0
 
 13
 
 916.341
 
 Landwirtschaft
+
+2 Die Bescheinigung muss:
+
+a.
+
+bestätigen, dass es sich um High Quality Beef nach den Kriterien in Ziffer 5
+der Verpflichtung der Schweiz vom 12. April 197939 betreffend den Marktzutritt für Rindfleisch handelt;
+
+b.
+
+dem Formular in Anhang I der Verordnung (EG) Nr. 810/2008 der Kommission vom 11. August 200840 zur Eröffnung und Verwaltung von Zollkontingenten für hochwertiges frisches, gekühltes oder gefrorenes Rindfleisch und
+gefrorenes Büffelfleisch (Neufassung) entsprechen;
+
+c.
+
+in deutscher, französischer, italienischer oder englischer Sprache abgefasst
+sein; und
+
+d.
+
+von der zuständigen Behörde des Lieferlandes unterzeichnet und mit einem
+amtlichen Stempel versehen sein.
+
+3 Die Zollstelle kontrolliert die Bescheinigung.
 
 6. Kapitel: Übertragung von Aufgaben
 Art. 26
@@ -981,9 +1001,21 @@ einbarungen. Umfang, Verfahren, Bedingungen und Vergütung der verlangten Leistu
 
 Leistungserbringerinnen müssen rechtlich, organisatorisch und finanziell
 unabhängig von den einzelnen Organisationen und Unternehmungen der Fleischwirtschaft sein. Sie müssen eine Betriebsbuchhaltung mit einer Kostenstellen- und
+
+39
+40
+
+14
+
+SR 0.632.231.53
+ABl. L 219 vom 14.8.2008, S. 3
+
+Schlachtviehverordnung
+
+916.341
+
 Kostenträgerrechnung führen, die eine Zuteilung der Aufwände und Erträge auf die
 Leistungsvereinbarungen zulässt.
-
 4 Die Leistungserbringerinnen unterstehen der Aufsicht des Bundesamtes.
 
 7. Kapitel: Schlussbestimmungen
@@ -997,21 +1029,10 @@ Art. 29
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 199839 über den Schlachtvieh- und Fleischmarkt
+Die Verordnung vom 7. Dezember 199841 über den Schlachtvieh- und Fleischmarkt
 wird aufgehoben.
-
-39
-
-14
-
-[AS 1999 111, 2000 401, 2001 314 2091 Anhang Ziff. 18 2880, 2002 3495]
-
-Schlachtviehverordnung
-
-916.341
-
-Art. 30–3540
-Art. 35a41
+Art. 30–3542
+Art. 35a43
 
 Übergangsbestimmungen zur Änderung vom 9. Juni 2006
 
@@ -1033,9 +1054,11 @@ Kraft.
 2 Artikel 7 Absatz 2 tritt am 1. Juli 2004 in Kraft.
 3 Artikel 8, 9 und 17 Absatz 3 treten am 1. Januar 2007 in Kraft.
 
-40
 41
+42
+43
 
+[AS 1999 111, 2000 401, 2001 314 2091 Anhang Ziff. 18 2880, 2002 3495]
 Aufgehoben durch Ziff. IV 72 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
@@ -1047,7 +1070,7 @@ Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Aug. 2006
 
 Landwirtschaft
 
-Anhang42
+Anhang44
 (Art. 1)
 Tarifnummer
 
@@ -1091,8 +1114,8 @@ Geniessbare Schlachtnebenprodukte von den in den Tarif3099, 0206.4191, 4199
 nummern 0101–0104 genannten Tieren
 0206.4991, 4999,
 (ausgenommen von Wildschweinen), frisch, gekühlt oder
-0206.8010/9090
 gefroren
+0206.8010/9090
 0209.0011, 0019
 Schweinespeck ohne magere Teile, Schweinefett, weder
 ausgeschmolzen noch anders ausgezogen, frisch, gekühlt,
@@ -1121,7 +1144,7 @@ Zubereitungen und Konserven von Schweinen
 1602.5011/5099
 Zubereitungen und Konserven von Tieren der Rindergattung
 
-42
+44
 
 16
 
