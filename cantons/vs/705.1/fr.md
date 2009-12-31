@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.1"
 title: "Baugesetz"
 lang: "fr"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/95088/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/95092/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18823"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Loi
 sur les constructions
 du 8 février 1996
-
+______________________________________________________________
 Le Grand Conseil du canton du Valais
 vu les articles 6, 31 et 69 de la Constitution cantonale,
 sur la proposition du Conseil d'Etat,
@@ -285,7 +285,7 @@ l'environnement.
 705.1
 -6-
 
-Chapitre 4: Exigences relatives aux projets de construction
+Chapitre 4: Exigences relatives aux pr ojets de construction
 A. Protection et aménagement du paysage et de l'environnement
 Art. 17
 Protection du paysage et des sites
@@ -319,7 +319,7 @@ autres objets caractéristiques du paysage et des localités; ces objets doivent
 être conservés, voire rétablis, remplacés ou remaniés selon leur
 importance.
 2
-Les objets particulièrement dignes de protection ne doivent pas subir de
+Les objets particulièrement dignes de prot ection ne doivent pas subir de
 modifications préjudiciables, ni être détournés de leur but, ni être touchés par
 des modifications apportées à leurs alentours.
 3
@@ -585,7 +585,7 @@ e) seule une légère extension des équipements existants est nécessaire et to
 les coûts supplémentaires d'infrastructure et de services publics
 occasionnés par le changement total d'affectation sont pris en charge par le
 propriétaire;
-f) l'exploitation agricole des terrains environnants n'est p as menacée;
+f) l'exploitation agricole des terrains environnants n'est pas menacée;
 g) aucun intérêt prépondérant ne s'y oppose.
 Art. 32
 Dispositions accessoires; mention au registre foncier
@@ -717,10 +717,10 @@ Ont qualité pour faire opposition:
 a) les personnes qui se trouvent directement lésées dans leurs propres intérêts
 dignes de protection par le projet déposé;
 b) toute autre personne physique ou morale que la loi autorise à recourir.
-Art. 41
+Art. 412
 Délai et forme
 1
-Le délai d'opposition est de dix jours à partir de la date de la publication dans
+Le délai d'opposition est de 30 jours à partir de la date de la publication dans
 le Bulletin officiel.
 2
 Les oppositions doivent être formulées par écrit auprès de l'autorité
@@ -1033,10 +1033,48 @@ contre l'incendie et les éléments naturels ainsi que les articles 42, 43, 44,
 45 et 46 du règlement d'application du 4 octobre 1978 de la loi du 18
 novembre 1977 sur la protection contre l'incendie et les éléments naturels;
 e) les articles 52 et 53 de la loi du 21 novembre 1856 sur les mines et
-carrières;
+carrières.
 
 705.1
-- 19 Art. 58
+- 19 Art. 57bis2 Modification du droit en vigueur
+Sont modifiées comme suit dès l’entrée en vigueur de la présente loi:
+a) La loi sur la police du commerce du 8 février 2007:
+Art. 28 al. 1
+1
+Les oppositions à l’encontre d’une demande relative à un salon de jeux ou
+une installation similaire peuvent être déposées auprès de l’autorité
+compétente, dans les 30 jours dès la publication dans le Bulletin Officiel.
+b) La loi sur l’hébergement, la restauration et le commerce de détail de
+boissons alcoolisées du 8 avril 2004:
+Art. 30 al. 4
+4
+Les oppositions à l’encontre d’une demande peuvent être déposées auprès
+de l’autorité compétente, dans les 30 jours dès la publication dans le
+Bulletin Officiel.
+c) La loi concernant l’application de la loi fédérale sur l’aménagement du
+territoire du 23 janvier 1987:
+Art. 34 al. 4
+4
+En cas de modification partielle des plans d'affectation de zones et du
+règlement des constructions, ainsi que pour les plans d'affectation
+spéciaux, les délais d'enquête publique et d'opposition sont réduits à 20
+jours.
+d) La loi sur les expropriations du 8 mai 2008:
+Art. 25 al. 4
+4
+Le délai d’enquête publique et d’opposition est réduit à 20 jours si la
+demande de prise de possession anticipée est formulée après l’échéance du
+délai prévu à l’article 21.
+e) La loi sur les routes du 3 septembre 1965:
+Art. 44
+En cas d’urgence, les délais prévus par la présente loi peuvent être réduits à
+20 jours, à condition que les propriétaires concernés en aient été informés
+préalablement.
+f) La loi sur l’aménagement des cours d’eau du 15 mars 2007:
+Art. 41 al. 5
+5
+Le délai de l’enquête publique est de 20 jours.
+Art. 58
 Exécution
 1
 Le Conseil d'Etat édicte les prescriptions nécessaires à l'exécution de la
@@ -1055,7 +1093,10 @@ Les dispositions matérielles communales et cantonales doivent si nécessaire,
 être adaptées dans les cinq ans à partir de l'entrée en vigueur de la présente loi.
 Ces modifications sont celles imposées par le droit fédéral et cantonal eu
 égard au genre et au contenu des dispositions.
-2
+
+705.1
+- 20 2
+
 Les adaptations rédactionnelles font l'objet d'une décision du conseil
 municipal et d'une approbation du Conseil d'Etat.
 3
@@ -1082,6 +1123,10 @@ L sur les constructions du 8 février 1996
 modification du 4 septembre 2003: n.: art. 27bis,
 31bis; n.t.: art. 2, 11, 12, 16, 18, 30, 31, 33, 34, 37,
 46, 48, 49, 54
+2
+modification du 12 novembre 2009: n.: art. 57bis;
+n.t.: art. 41
+a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Publication
 
@@ -1089,8 +1134,10 @@ Entrée
 en vigueur
 RO/VS 1996, 82
 1.1.1997
-
-BO No 39/2003
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+RO/VS 2004, 2
 
 1.7.2004
+
+BO No 1/2010
+
+1.1.2010
