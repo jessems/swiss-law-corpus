@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.11"
 title: "Ausführungsreglement zum Gesetz über die Gemeinden"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/22161/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/22162/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5057"
 format: "pdf"
 ---
@@ -125,8 +125,11 @@ enthaltenen Traktandenliste.
 unmittelbar nach Bekanntgabe derselben zu stellen und unverzüglich zu
 behandeln.
 Art. 8
+
 Anträge und Fragen unter «Verschiedenem» (Art. 17 GG)
+
 1 Die Anträge zu anderen der Versammlung zustehenden Geschäften und
+
 die Fragen über einen Gegenstand der Gemeindeverwaltung können
 mündlich oder schriftlich gestellt werden.
 2 Anträge und Fragen, die vor der Versammlung schriftlich gestellt
@@ -161,7 +164,7 @@ bekanntgegeben wird.
 nächste Versammlung zu löschen.
 Art. 13
 b) Einsichtnahme
-1 Der Gemeinderat ist dafür besorgt, dass das Protokoll unter
+Der Gemeinderat ist dafür besorgt, dass das Protokoll unter
 Berücksichtigung der Ausfertigungsfrist vor Ablauf der Beschwerdefrist
 eingesehen werden kann.
 2 Das Protokoll ist zudem:
@@ -174,6 +177,8 @@ Einsichtnahme aufzulegen,
 b) oder der Einladung für die nächste Versammlung beizulegen,
 c) oder bei Beginn der nächsten Versammlung zu verlesen.
 3…
+1
+
 Art. 14
 
 Verfahren in der Versammlung (Art. 24 GG)
@@ -260,11 +265,8 @@ Laufenden Voranschlages gedeckt werden, so unterliegt jeder einzelne
 Investitionsentscheid dem fakultativen Referendum.
 3. Gemeinderat
 Art. 24
-
 Informationspflicht (Art. 60 Abs. 3 Bst. j GG)
-
 1 Der Gemeinderat ist verpflichtet, die Bevölkerung mindestens zweimal
-
 jährlich im gemeindeeigenen Informationsblatt, in Rundschreiben oder in
 der Lokalpresse über die Gemeindeangelegenheiten von allgemeinem
 Interesse zu informieren.
@@ -339,10 +341,14 @@ e) Entscheid über die Ausstandspflicht
 Ist die Ausstandspflicht streitig, so entscheidet darüber der
 Gesamtgemeinderat unter Ausschluss des Betroffenen.
 Art. 30
+
 f) Verlassen des Sitzungsraumes
+
 1 Eine Person, die in den Ausstand getreten ist, hat den Sitzungsraum vor
+
 jeglicher Beratung über das betreffende Geschäft zu verlassen.
 2…
+
 Art. 31
 g) Erwähnung im Protokoll
 Das Protokoll erwähnt die Namen der Personen, die in den Ausstand
@@ -388,7 +394,7 @@ werden.
 und im Gemeindearchiv untergebracht.
 Art. 36
 c) Kassaübergabe
-1 Von jeder Kassaübergabe ist ein Protokoll zu erstellen, welches
+Von jeder Kassaübergabe ist ein Protokoll zu erstellen, welches
 mindestens folgende Angaben enthält:
 a) die Namen der anwesenden Personen, den Ort und das Datum der
 Übergabe;
@@ -399,6 +405,8 @@ Das Inventar der Dokumente wird dem Protokoll beigelegt.
 2 Das unterzeichnete Protokoll wird dem ausscheidenden und dem neuen
 Kassier sowie dem Amt für Gemeinden (das Amt) und dem Oberamtmann
 zugestellt.
+1
+
 Art. 37
 d) Mitteilung des Amtsantrittes
 Die Gemeinde teilt dem Amt und dem Oberamtmann den Amtsantritt des
@@ -407,6 +415,7 @@ Art. 38
 Ausstand des Gemeindeschreibers (Art. 79 GG)
 Die Bestimmungen des vorliegenden Reglementes über den Ausstand im
 Gemeinderat sind auf den Gemeindeschreiber anwendbar.
+
 9
 
 Gemeinden – R
@@ -425,8 +434,11 @@ Gemeinde eröffnet wird.
 3 Der Gemeindekassier kann weder für den eigenen Gebrauch Geld der
 Gemeinde verwenden noch einen Vorschuss an Liquiditäten gewähren.
 Art. 40
+
 b) Abhebung von Bankguthaben
+
 1 Die Gemeinde legt in ihrem Organisationsreglement die Bedingungen für
+
 das Abheben von Bankguthaben und die Rückzahlung von Kapitalanlagen
 fest. In jedem Fall muss jedoch die Anweisung für das Abheben oder die
 Rückzahlung mit der Unterschrift eines Gemeinderatsmitglieds und eines
@@ -439,8 +451,11 @@ müssen die Gesuche um Abhebung von Bankguthaben oder um
 Rückzahlung von Kapitalanlagen vom Ammann oder dessen Stellvertreter
 und vom Gemeindekassier oder Gemeindeschreiber unterzeichnet werden.
 Art. 41
+
 c) Auskünfte
+
 1 Der Gemeindekassier gibt dem Gemeinderat, von Amtes wegen oder auf
+
 Gesuch hin, alle Auskünfte, welche einer gesunden Verwaltungsführung
 dienen.
 2 Er kann verlangen, vom Gemeinderat angehört zu werden.
@@ -538,6 +553,7 @@ Rechnung in der Planperiode, d.h. Zinsen, Schuldentilgungen sowie
 allfälliger Betriebsaufwand;
 d) die Bereinigungen in Bezug auf einmalige Aufwand- und
 Ertragsposten oder nicht strukturell relevante Posten.
+
 1
 
 12
@@ -546,6 +562,7 @@ Gemeinden – R
 
 140.11
 
+1bis Die weiteren mehrjährigen Planungen werden berücksichtigt.
 2 Der Finanzplan wird aufgrund der aktuellsten Informationen nachgeführt,
 
 mindestens jedoch einmal im Jahr.
@@ -583,23 +600,23 @@ die zur guten Funktionsweise der Verwaltung unentbehrlichen Ausgaben
 vornehmen.
 Art. 48
 b) Bericht zu Investitionsprojekten
-1 Jedes der Gemeindeversammlung oder dem Generalrat unterbreitete
+Jedes der Gemeindeversammlung oder dem Generalrat unterbreitete
 Investitionsprojekt bildet Gegenstand eines Berichtes, der angibt:
 a) den Zweck der Ausgabe;
 b) den Finanzierungsplan (finanzielle Deckung und jährliche
 Kreditausschöpfung);
-c) gegebenenfalls die Dauer und den Betrag der jährlichen Finanzkosten
-(Schuldtilgung und Zinsen) sowie eine Schätzung der verursachten
-jährlichen Betriebskosten.
+1
+
 13
 
 Gemeinden – R
 
 140.11
 
-2
-
-Diese von der Finanzkommission begutachteten Angaben sind im
+c) gegebenenfalls die Dauer und den Betrag der jährlichen Finanzkosten
+(Schuldtilgung und Zinsen) sowie eine Schätzung der verursachten
+jährlichen Betriebskosten.
+2 Diese von der Finanzkommission begutachteten Angaben sind im
 Protokollauszug der Gemeindeversammlung oder des Generalrates, welche
 oder welcher die Ausgabe beschlossen hat, festzuhalten.
 3 Bei Fehlen einer der oben angeführten Angaben ist der Entscheid der
@@ -630,7 +647,7 @@ Lasten der Gemeinde fallende Nettoausgabe nach Abzug allfälliger
 Beiträge Dritter und Subventionen berücksichtigt wird.
 Art. 53
 b) Jährliche Mindestsätze
-1 Die jährlichen Mindesttilgungssätze der Anleihen und der von der
+Die jährlichen Mindesttilgungssätze der Anleihen und der von der
 Gemeinde Dritten gewährten Bürgschaften sind die folgenden:
 1% Gebäude des Finanzvermögens;
 2%
@@ -645,14 +662,16 @@ Oberflächenwasser,
 Abwasserreinigungsanlagen,
 Schuttabladestellen, vollständiger Strassenausbau, Trottoirs,
 Fusswege, Orgeln;
-7% Erneuerung oder Verstärkung der Verschleissschicht einer Strasse;
-10% summarischer Strassenausbau;
+1
+
 14
 
 Gemeinden – R
 
 140.11
 
+7% Erneuerung oder Verstärkung der Verschleissschicht einer Strasse;
+10% summarischer Strassenausbau;
 15% Mobiliar, technische Ausrüstungsgegenstände und -anlagen,
 Maschinen, Fahrzeuge, Projektstudien, Beteiligungen (letztere unter
 Vorbehalt von Absatz 1ter).
@@ -674,8 +693,11 @@ Massnahmen zur regionalen Wirtschaftsförderung gewährt werden. Die
 Tilgungsdauer derartiger Darlehen wird von den eidgenössischen und
 kantonalen Organen festgelegt.
 Art. 54
+
 Periodische Kontrolle der Bilanzwerte (Art. 94 GG)
+
 1 Periodisch kontrolliert wird insbesondere:
+
 a) die regelmässige Nachführung der Buchhaltung;
 b) die physische und buchhalterische Übereinstimmung der Konten der
 flüssigen Mittel, der Geldmittelkonten und der Anleihen;
@@ -787,6 +809,7 @@ Art. 60c c) Rechnungsprüfung (Art. 98d GG)
 1 Die Revisionsstelle prüft bei ihrer Tätigkeit insbesondere die richtige
 Rechtsanwendung, die Korrektheit und die sachliche Richtigkeit der
 Buchungen.
+
 17
 
 Gemeinden – R
@@ -935,7 +958,7 @@ versucht er zwischen den betroffenen Parteien zu schlichten.
 2 Sind seine Vorkehrungen erfolgreich, so hält er deren Ergebnis in einem
 Bericht an die Direktion fest.
 Art. 73d b) Anordnung der Administrativuntersuchung
-1 Der Oberamtmann erlässt eine Anordnung über die Eröffnung der
+Der Oberamtmann erlässt eine Anordnung über die Eröffnung der
 Administrativuntersuchung. Diese Anordnung ist nicht beschwerdefähig.
 2 Die Anordnung über die Eröffnung der Untersuchung hat zum Zweck:
 a) die Administrativuntersuchung formell zu eröffnen;
@@ -945,10 +968,17 @@ c) die mit der Führung der Untersuchung beauftragte Person
 d) den Gegenstand der Untersuchung sowie mögliche Vorwürfe, auf die
 sie sich bezieht, zu formulieren;
 e) das Verhältnis mit einer möglichen Strafuntersuchung zu klären.
-Art. 73e c) Administrativuntersuchung
+1
+
+Art. 73e
+
+c) Administrativuntersuchung
+
 1 Die Administrativuntersuchung wird von der in der Anordnung über die
+
 Eröffnung der Untersuchung bezeichneten Person geleitet.
 2 Die Untersuchung hat zum Zweck:
+
 a) Unregelmässigkeiten, die die Gemeinde oder den Gemeindeverband
 betreffen, festzustellen;
 b) die Ursachen dieser Unregelmässigkeiten festzustellen;
