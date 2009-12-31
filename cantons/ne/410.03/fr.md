@@ -3,29 +3,29 @@ jurisdiction: "NE"
 number: "410.03"
 title: "Arrêté temporaire sur les structures d'accueil parascolaire"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/63452/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/63453/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12093"
 format: "pdf"
 ---
 
 410.03
-29
-octobre
-2008
+22
+décembre
+2009
 
-Arrêté temporaire
-sur les structures d'accueil parascolaire
+Arrêté
+temporaire sur les structures d'accueil parascolaire1)
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu l'ordonnance sur les aides financières à l'accueil extra-familial pour enfants,
-du 9 décembre 20021);
+vu l'ordonnance sur les aides financières à l'accueil extrafamilial pour enfants,
+du 9 décembre 20022);
 vu l'ordonnance réglant le placement d'enfants à des fins d'entretien et en vue
-d'adoption (OPEE), du 19 octobre 19772);
-vu la loi sur les structures d'accueil de la petite enfance, du 6 février 20013);
-vu la loi sur les subventions, du 1er février 19994);
-sur la proposition du conseiller d'Etat, chef du Département de la santé et des
-affaires sociales,
+d'adoption (OPEE), du 19 octobre 19773);
+vu la loi sur les structures d'accueil de la petite enfance, du 6 février 20014);
+vu la loi sur les subventions, du 1er février 19995);
+sur la proposition de la conseillère d'Etat, cheffe du Département de la santé et
+des affaires sociales,
 arrête:
 
 CHAPITRE PREMIER
@@ -51,7 +51,7 @@ Art. 3 1Le Département de la santé et des affaires sociales (ci-après: le
 département) veille à l'application du présent arrêté.
 2
 
-Le service des mineurs et des tutelles, par l'office de l'accueil extra-familial (ciaprès: l'office), est chargé de l'application des présentes dispositions.
+Le service des mineurs et des tutelles, par l'office de l'accueil extrafamilial (ciaprès: l'office), est chargé de l'application des présentes dispositions.
 
 CHAPITRE 2
 Subventionnement
@@ -59,33 +59,39 @@ Nature des
 subventions
 
 Art. 4 Les subventions résultant du présent arrêté sont des indemnités au
-sens de l'article 3, alinéa 1, lettre a, de la loi sur les subventions, du 1er février
+sens de l'article 3, alinéa 1, lettre a, de la loi sur les subventions du 1er février
 1999.
-
-FO 2008 No 50
 1)
-RS 861.1
+
+Cet A abroge l'A temporaire sur les structures d'accueil parascolaire du 29 octobre 2008 (FO
+2008 N° 50)
+o
+FO 2009 N 51
 2)
-RS 211.222.338
+RS 861.1
 3)
-RSN 400.1
+RS 211.222.338
 4)
+RSN 400.1
+5)
 RSN 601.8
 
 1
 
 410.03
-Subventionnement Art. 5 Pour être subventionnées, les structures d'accueil parascolaire doivent
+Subventionnement Art. 5
 1. Conditions
-répondre aux critères suivants:
 
+Pour être subventionnées, les structures d'accueil parascolaire doivent
+répondre aux critères suivants:
 a) elles sont constituées sous la forme de personnes morales ou gérées par
 des collectivités publiques;
 b) elles ne poursuivent aucun but lucratif;
 c) elles sont autorisées à exercer une activité, conformément à l'OPEE;
+
 d) pour les structures d'accueil parascolaire ouvertes après le 1er janvier 2005,
 elles ont sollicité les subventions fédérales au sens de l'ordonnance sur les
-aides financières à l'accueil extra-familial pour enfants;
+aides financières à l'accueil extrafamilial pour enfants;
 e) la commune où la structure d'accueil parascolaire déploie son activité a
 préavisé favorablement la demande de subventionnement forfaitaire;
 f) en cas de structure intercommunale, les communes dont l'institution dépend
@@ -94,28 +100,23 @@ g) elles facturent un prix de journée n'excédant pas le prix de référence de
 journée, toutes subventions forfaitaires déduites.
 2. Forfaits
 
-Art. 6 1Le forfait maximum applicable pour la période du 1er janvier au 31
-décembre 2009 s'élève à 1100 francs par place d'accueil autorisée.
+Art. 6 1Durant la période scolaire, le forfait maximum s'élève à 1100 francs
+par place d'accueil autorisée par année scolaire.
 2
 
-Le forfait maximum applicable à la période des vacances scolaires pour la
-période du 1er janvier au 31 décembre 2009 s'élève à 200 francs par place
-d'accueil autorisée.
+Durant la période des vacances scolaires, le forfait maximum s'élève à
+200 francs par place d'accueil autorisée par année scolaire.
+
 3. Octroi en
-Art. 7
-période scolaire
+Art. 7 1Durant la période scolaire, chaque place d'accueil parascolaire reçoit
+période scolaire un subventionnement forfaitaire annuel maximum, si elle remplit les conditions
 
-1
-
-Durant la période scolaire, chaque place d'accueil parascolaire reçoit
-un subventionnement forfaitaire annuel maximum, si elle remplit les conditions
 suivantes:
 a) elle est occupée à 100%;
 b) elle est mise à disposition deux heures avant l'école (bloc du matin), trois
 heures à midi avec le repas (bloc de midi), 2 heures et demie après l'école
-(bloc de l'après-midi), cela 5 jours par semaine et 16 semaines durant la
-période du 1er janvier au 31 décembre 2009.
-
+(bloc de l'après-midi), cela 5 jours par semaine et 39 semaines par année
+scolaire.
 2
 
 Dans les autres cas, le forfait est réduit proportionnellement.
@@ -124,6 +125,7 @@ Dans les autres cas, le forfait est réduit proportionnellement.
 
 Les principes relatifs aux calculs d'octroi du forfait figurent à l'annexe 1 du
 présent arrêté.
+
 4. Octroi en
 période de
 vacances
@@ -132,8 +134,8 @@ Art. 8 1Durant la période des vacances scolaires, chaque place d'accueil
 parascolaire reçoit un subventionnement forfaitaire annuel maximum, si elle
 remplit les conditions suivantes:
 a) elle est occupée à 100%;
-b) elle est mise à disposition 11 heures par jour, cela 5 jours par semaine et 3
-semaines durant la période du 1er janvier au 31 décembre 2009.
+b) elle est mise à disposition 11 heures par jour, cela 5 jours par semaine et
+6 semaines par année scolaire.
 2
 
 Dans les autres cas, le forfait est réduit proportionnellement.
@@ -143,17 +145,18 @@ Dans les autres cas, le forfait est réduit proportionnellement.
 Les principes relatifs aux calculs d'octroi du forfait figurent à l'annexe 2 du
 présent arrêté.
 
-2
-
-410.03
 5. Versement
 
-Art. 9 1Le versement des subventions forfaitaires se fait au cours du premiet
-et second semestre de l'année 2009.
 2
 
-Un décompte final par structure d'accueil parascolaire, arrêté valeur 31
-décembre 2009, est établi par l'office.
+Art. 9 1Le versement des subventions forfaitaires se fait au cours du premier
+et du second semestre de l'année scolaire.
+
+410.03
+2
+
+Un décompte final par structure d'accueil parascolaire, arrêté pour l'année
+scolaire est établi par l'office.
 
 CHAPITRE 3
 Rôle du département
@@ -169,9 +172,9 @@ Détermination du
 prix effectif de la
 journée
 
-Art. 11 Durant le premier semestre 2009, l'office détermine le prix effectif de
-la journée de chaque structure d'accueil parascolaire sur la base de son
-budget annuel.
+Art. 11 Durant le premier semestre de l'année scolaire, l'office détermine le
+prix effectif de la journée de chaque structure d'accueil parascolaire sur la base
+de son budget annuel.
 
 Contrôle des
 comptes
@@ -183,6 +186,7 @@ s'assurant qu'ils sont conformes au budget préalablement accepté.
 
 L'office contrôle également l'adéquation entre les comptes et le taux
 d'occupation déclaré de la structure d'accueil.
+
 Gestion
 raisonnable de la
 structure d'accueil
@@ -193,18 +197,24 @@ raisonnable de la structure d'accueil.
 Bénéfice
 d'exploitation
 
-Art. 14 1Un éventuel bénéfice d'exploitation réalisé par la structure d'accueil
-est provisionné au fonds de fluctuation de recettes; le montant du fonds ne doit
-pas excéder 10% des recettes de l'année de référence.
+Art. 14
+
+1
+
+L'office contrôle l'affectation du bénéfice.
+
 2
 
-Si le bénéfice de l'exploitation excède le montant prévu à l'alinéa 1, il doit être
+Un éventuel bénéfice d'exploitation réalisé par la structure d'accueil est
+provisionné au fonds de fluctuation de recettes; le montant du fonds ne doit
+pas excéder 10% des recettes de l'année de référence.
+
+3
+
+Si le bénéfice d'exploitation excède le montant prévu à l'alinéa 1, il doit être
 remboursé par la structure d'accueil à la commune où elle déploie son activité.
 En cas de structure intercommunale, le bénéfice d'exploitation est remboursé
 aux communes dont l'institution dépend.
-3
-
-L'office contrôle l'affectation du bénéfice.
 
 CHAPITRE 5
 Rôle des communes
@@ -219,71 +229,69 @@ de participation des responsables légaux au coût de l'accueil parascolaire.
 3
 
 410.03
+
 Participation des parents au coût de l'accueil et des repas pris en institution
 Prix pour Plafond Prix pour Plafond Prix pour Prix pour Prix pour Plafond
-er
-e
-e
-e
-e
-mensuel
-mensuel
-le 4
-le 5
-mensuel
-le 1
-le 2
-le 3
-enfant
-enfant
-enfant
-enfant
-enfant
-
+le 1er mensuel le 2me mensuel le 3me
+le 4me
+le 5me mensuel
 Revenu
-net selon
-A charge
-le chiffre 6.16 de
-des
-la déclaration
-parents
-fiscale
-en % du
-prix de
-référence
-
-pour 1
 enfant
-placé
-
-en Fr.
-
-A charge pour 2 A charge A charge A charge pour 3
+enfant
+enfant
+enfant
+enfant
+imposable selon
+A
+charge
+A
+charge
+A
+charge
+A
+charge pour 3
+A
+charge
+chiffre 6.16
+pour 1
+pour 2
+des
+des
+des
+des
+des
 enfants
+de la déclaration
+enfant
 enfants
-des
-des
-des
-des
-placés
 parents
 parents
 parents
 parents placés et
-plus
+parents
+fiscale
+placé
+placés
 en % du
 en % du en % du en % du
+plus
+en % du
 prix de
 prix de
 prix de
 prix de
-référence en Fr. référence référence référence en Fr.
-
-Inférieur à 20.000
+prix de
+en Fr.
+en Fr.
+en Fr.
+référence
+référence référence référence
+référence
+Inférieur à 20'000
 
 Prix étudié au cas par cas
 
-20.001 – 25.000
+20'001 - 25'000
 
 16
 
@@ -301,7 +309,7 @@ Prix étudié au cas par cas
 
 340.00
 
-25.001 – 30.000
+25'001 - 30'000
 
 17
 
@@ -319,7 +327,7 @@ Prix étudié au cas par cas
 
 361.00
 
-30.001 – 35.000
+30'001 - 35'000
 
 18
 
@@ -337,7 +345,7 @@ Prix étudié au cas par cas
 
 381.00
 
-35.001 – 40.000
+35'001 - 40'000
 
 19
 
@@ -355,7 +363,7 @@ Prix étudié au cas par cas
 
 402.00
 
-40.001 – 45.000
+40'001 - 45'000
 
 20
 
@@ -373,7 +381,7 @@ Prix étudié au cas par cas
 
 425.00
 
-45.001 – 50.000
+45'001 - 50'000
 
 22
 
@@ -391,7 +399,7 @@ Prix étudié au cas par cas
 
 466.00
 
-50.001 – 55.000
+50'001 - 55'000
 
 24
 
@@ -409,7 +417,7 @@ Prix étudié au cas par cas
 
 510.00
 
-55.001 – 60.000
+55'001- 60'000
 
 28
 
@@ -427,7 +435,7 @@ Prix étudié au cas par cas
 
 595.00
 
-60.001 – 65.000
+60'001 - 65'000
 
 31
 
@@ -445,7 +453,7 @@ Prix étudié au cas par cas
 
 657.00
 
-65.001 – 70.000
+65'001 - 70'000
 
 34
 
@@ -463,7 +471,7 @@ Prix étudié au cas par cas
 
 722.00
 
-70.001 – 75.000
+70'001 - 75'000
 
 38
 
@@ -481,7 +489,7 @@ Prix étudié au cas par cas
 
 807.00
 
-75.001 – 80.000
+75'001 - 80'000
 
 41
 
@@ -499,7 +507,7 @@ Prix étudié au cas par cas
 
 871.00
 
-80.001 – 85.000
+80'001 - 85'000
 
 45
 
@@ -517,7 +525,7 @@ Prix étudié au cas par cas
 
 956.00
 
-85.001 – 90.000
+85'001 - 90'000
 
 48
 
@@ -533,9 +541,9 @@ Prix étudié au cas par cas
 
 4.8
 
-1.048.00
+1'048.00
 
-90.001 – 95.000
+90'001 - 95'000
 
 52
 
@@ -551,9 +559,9 @@ Prix étudié au cas par cas
 
 5.2
 
-1.136.00
+1'136.00
 
-95.001 – 100.000
+95'001 - 100'000
 
 56
 
@@ -569,9 +577,9 @@ Prix étudié au cas par cas
 
 5.6
 
-1.223.00
+1'223.00
 
-100.001 – 105.000
+100'001 - 105'000
 
 60
 
@@ -579,7 +587,7 @@ Prix étudié au cas par cas
 
 48.0
 
-1.026.00
+1'026.00
 
 30.0
 
@@ -587,9 +595,9 @@ Prix étudié au cas par cas
 
 6.0
 
-1.311.00
+1'311.00
 
-105.001 – 110.000
+105'001 - 110'000
 
 65
 
@@ -597,7 +605,7 @@ Prix étudié au cas par cas
 
 52.0
 
-1.110.00
+1'110.00
 
 32.5
 
@@ -605,9 +613,9 @@ Prix étudié au cas par cas
 
 6.5
 
-1.419.00
+1'419.00
 
-110.001 – 115.000
+110'001 - 115'000
 
 70
 
@@ -615,7 +623,7 @@ Prix étudié au cas par cas
 
 56.0
 
-1.227.00
+1'227.00
 
 35.0
 
@@ -623,9 +631,9 @@ Prix étudié au cas par cas
 
 7.0
 
-1.568.00
+1'568.00
 
-115.001 – 120.000
+115'001 - 120'000
 
 75
 
@@ -633,7 +641,7 @@ Prix étudié au cas par cas
 
 60.0
 
-1.315.00
+1'315.00
 
 37.5
 
@@ -641,9 +649,9 @@ Prix étudié au cas par cas
 
 7.5
 
-1.681.00
+1'681.00
 
-120.001 – 125.000
+120'001 - 125'000
 
 79
 
@@ -651,7 +659,7 @@ Prix étudié au cas par cas
 
 63.2
 
-1.386.00
+1'386.00
 
 39.5
 
@@ -659,9 +667,9 @@ Prix étudié au cas par cas
 
 7.9
 
-1.771.00
+1'771.00
 
-125.001 – 130.000
+125'001 - 130'000
 
 84
 
@@ -669,7 +677,7 @@ Prix étudié au cas par cas
 
 67.2
 
-1.474.00
+1'474.00
 
 42.0
 
@@ -677,9 +685,9 @@ Prix étudié au cas par cas
 
 8.4
 
-1.883.00
+1'883.00
 
-130.001 – 135.000
+130'001 - 135'000
 
 88
 
@@ -687,7 +695,7 @@ Prix étudié au cas par cas
 
 70.4
 
-1.544.00
+1'544.00
 
 44.0
 
@@ -695,9 +703,9 @@ Prix étudié au cas par cas
 
 8.8
 
-1.973.00
+1'973.00
 
-dès 135.001
+dès 135'001
 
 92
 
@@ -705,7 +713,7 @@ dès 135.001
 
 73.6
 
-1.614.00
+1'614.00
 
 46.0
 
@@ -713,7 +721,7 @@ dès 135.001
 
 9.2
 
-2.063.00
+2'063.00
 
 2
 
@@ -741,14 +749,15 @@ L'office peut accorder une dérogation relative au mode de fréquentation.
 
 Le revenu net correspond à celui de la taxation fiscale la plus récente.
 
-4
-
-410.03
 6
 
 En cas d'autorité parentale conjointe et de garde commune ou alternée, le
 taux de participation est déterminé par les revenus cumulés des père et mère,
 selon le chiffre 6.16 de leur déclaration fiscale.
+
+4
+
+410.03
 Modification du
 taux de
 participation en
@@ -762,10 +771,12 @@ responsables légaux.
 
 En cas de modification du taux de participation des responsables légaux, le
 revenu déterminant se fonde sur les données financières les plus actuelles.
+
 3
 
 La modification du taux de participation des responsables légaux prend effet à
 la date du dépôt de la demande.
+
 Prise en charge
 des coûts de
 l'accueil
@@ -786,6 +797,7 @@ qui leur incombe.
 
 L'institution subventionnée facture à la commune de domicile de l'enfant la
 part non couverte par la participation des représentants légaux.
+
 3
 
 Aucune facturation supplémentaire au coût de l'accueil n'est admise.
@@ -806,20 +818,21 @@ département.
 
 Les décisions du département peuvent faire l'objet d'un recours auprès du
 Tribunal administratif.
+
 3
 
 La procédure de recours est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19795).
+administratives (LPJA), du 27 juin 19796).
 Entrée en vigueur
 et publication
 
-Art. 21 1Le présent règlement entre en vigueur le 1er janvier 2009.
+Art. 21 1Le présent règlement entre en vigueur le 1er janvier 2010.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
+6)
 
 RSN 152.130
 
@@ -828,35 +841,40 @@ RSN 152.130
 410.03
 ANNEXE 1
 CALCUL DE LA SUBVENTION FORFAITAIRE POUR LES STRUCTURES
-PARASCOLAIRES: PERIODE SCOLAIRE
-
+D'ACCUEIL PARASCOLAIRE: PERIODE SCOLAIRE
 Données de références
 1. La contribution forfaitaire pour une offre à plein temps s'élève à 1100 francs par
-place et par an.
-2. Une offre à plein temps correspond à une durée d'ouverture annuelle d'au moins
-1462.5 heures sur 195 jours. Pour les offres ayant des durées d'ouvertures plus
+place et par an;
+2. Une offre à plein temps correspond à une durée d'ouverture annuelle d’au moins
+1462.5 heures sur 195 jours. Pour les offres ayant des durées d'ouverture plus
 courtes, la contribution est réduite en proportion.
 3. Pour le calcul des contributions forfaitaires, sont déterminants les blocs horaires
 pendant lesquels les enfants sont accueillis. On distingue les blocs horaires
 suivants:
-Accueil du matin: avant le début de l'école;
-Accueil de midi: repas compris;
-Accueil de l'après-midi: après la fin de l'école.
-
+ Accueil du matin: avant le début de l'école
+ Accueil de midi: repas compris
+ Accueil de l'après-midi: après la fin de l'école
 Calcul de la subvention cantonale par place occupée
+
 1. Contribution forfaitaire par année (F):
-F = Nombre d'heures d'exploitation par année divisées par 1462.5 heures (offre à
-plein temps). Le résultat, plafonné à 1, est multiplié par 1100 francs.
+F = Nombre d'heures d'exploitation par année divisées par 1462.5 heures (offre à plein
+temps). Le résultat, plafonné à 1, est multiplié par 1100 francs.
+
 2. Nombre de places si occupation à 100% (N):
-N = Places autorisées multipliées par 195 jours (période scolaire).
+N = Places autorisées multipliées par le nombre de jours d'ouverture durant la période
+scolaire (max. 195 jours).
+
 3. Nombre de places effectivement occupées (P):
-P = Total des places occupées durant 195 jours (période scolaire) en fonction des
-taux de fréquentation (20% pour le bloc du matin, 50% pour le bloc de midi, 30%
-pour le bloc de l'après-midi, 100% pour les 3 blocs horaires et 7 francs par heure).
+P = Total des places facturées en fonction des taux de fréquentation (20% pour le bloc
+du matin, 50% pour le bloc de midi, 30% pour le bloc de l'après-midi, 100% pour
+les 3 blocs horaires et 7 francs par heure) multipliées par le nombre de jours
+d'ouverture durant la période scolaire (max. 195 jours).
+
 4. Taux d'occupation moyen sur une année (T):
 T = P/N.
-5. Montant de la subvention forfaitaire allouée à la structure d'accueil
-parascolaire (SF):
+
+5. Montant de la subvention forfaitaire allouée à la structure d'accueil parascolaire
+(SF):
 SF = (T * nombre de places autorisées) * F.
 
 6
@@ -864,39 +882,43 @@ SF = (T * nombre de places autorisées) * F.
 410.03
 ANNEXE 2
 CALCUL DE LA SUBVENTION FORFAITAIRE POUR LES STRUCTURES
-PARASCOLAIRES: VACANCES SCOLAIRES
+D'ACCUEIL PARASCOLAIRE: VACANCES SCOLAIRES
 
 Données de références
-A. La contribution forfaitaire pour une offre à plein temps s'élève à 200 francs par
+
+1. La contribution forfaitaire pour une offre à plein temps s'élève à 200 francs par
 place et par an.
-B. Une offre à plein temps correspond à une durée d'ouverture annuelle d'au moins
-330 heures sur 30 jours. Pour les offres ayant des durées d'ouvertures plus
-courtes, la contribution est réduite en proportion.
-C. Pour le calcul des contributions forfaitaires, sont déterminants les blocs horaires
+2. Une offre à plein temps correspond à une durée d'ouverture annuelle, d'au moins
+330 heures sur 30 jours. Pour les offres ayant des durées d'ouverture plus courtes,
+la contribution est réduite en proportion.
+3. Pour le calcul des contributions forfaitaires, sont déterminants les blocs horaires
 pendant lesquels les enfants sont accueillis. On distingue les blocs horaires
 suivants:
-•
-•
-•
-
-Accueil du matin: avant le début de l'école;
-Accueil de midi: repas compris;
-Accueil de l'après-midi: après la fin de l'école.
+ Accueil du matin: avant le début de l'école
+ Accueil de midi: repas compris
+ Accueil de l'après-midi: après la fin de l'école
 
 Calcul de la subvention cantonale par place occupée
-I. Contribution forfaitaire par année (F):
+
+1. Contribution forfaitaire par année (F):
 F = Nombre d'heures d'exploitation pour la période par année divisé par 330 heures
 (offre à plein temps). Le résultat, plafonné à 1, est multiplié par 200 francs.
-II. Nombre de places si occupation à 100% (N):
-N = Places autorisées multipliées par 30 jours (vacances scolaires).
-III. Nombre de places effectivement occupées (P):
-P = Total des places occupées durant 30 jours (vacances scolaires) en fonction des
-taux de fréquentation (20% pour le bloc du matin, 50% pour le bloc de midi, 30%
-pour le bloc de l'après-midi, 100% pour les 3 blocs horaires et 7 francs par heure).
-IV. Taux d'occupation moyen sur une année (T):
+
+2. Nombre de places si occupation à 100% (N):
+N = Places autorisées multipliées par le nombre de jours d'ouverture durant la période
+des vacances scolaires (max. 30 jours).
+
+3. Nombre de places effectivement occupées (P):
+P = Total des places facturées en fonction des taux de fréquentation (20% pour le bloc
+du matin, 50% pour le bloc de midi, 30% pour le bloc de l'après-midi, 100% pour
+les 3 blocs horaires et 7 francs par heure) multipliées par le nombre de jours
+d'ouverture durant la période des vacances scolaires (max. 30 jours).
+
+4. Taux d'occupation moyen sur une année (T):
 T = P/N
-V. Montant de la subvention forfaitaire allouée à la structure d'accueil
-parascolaire (SF):
+
+5. Montant de la subvention forfaitaire allouée à la structure d'accueil parascolaire
+(SF):
 SF = (T * nombre de places autorisées) * F.
 
 7
