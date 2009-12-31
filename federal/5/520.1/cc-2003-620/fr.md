@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/620"
 title: "Loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile (LPPCi)"
 short: "LPPCi"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20070101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Loi fédérale
 sur la protection de la population et sur la protection civile
 (LPPCi)
-du 4 octobre 2002 (Etat le 13 juin 2006)
+du 4 octobre 2002 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 61 de la Constitution1,
@@ -180,11 +180,9 @@ Instruction destinée aux membres des organes de conduite
 1 L’instruction de base et le perfectionnement (instruction) des membres des organes
 
 de conduite sont régis par les prescriptions cantonales.
-2 Le
+2 Le Conseil fédéral règle l’instruction destinée aux membres des organes de condui-
 
-Conseil fédéral règle l’instruction destinée aux membres des organes de
-conduite qui est nécessaire au renforcement de la protection de la population dans la
-perspective de conflits armés.
+te qui est nécessaire au renforcement de la protection de la population dans la perspective de conflits armés.
 Art. 10
 
 Soutien apporté par la Confédération
@@ -783,6 +781,27 @@ Gestion, contributions de remplacement
 1 Les cantons gèrent la construction d’abris conformément aux prescriptions de la
 
 Confédération afin d’assurer un nombre et une répartition adéquats de places protégées.
+
+7
+
+8
+
+[RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7,
+1980 1793, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2 ch. 2,
+1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1 art. 41,
+2004 4763 annexe ch. II 1, 2006 2197annexe ch. 50. RO 2007 1411 art. 131 al. 1].
+Actuellement à l’art. 8 al. 2 let. m de la loi du 18 mars 2005 sur les douanes (RS 631.0).
+[RS 6 517; RO 1957 1016, 1960 272, 1961 1200, 1965 923, 1972 160, 1973 650,
+1974 1949, 1976 2086, 1993 1054, 1995 1818, 1997 1630 2779 ch. II 35, 1999 704 ch. II
+15, 2001 267 art. 33 ch. 3, 2002 326 328 annexe 2 ch. 1. RO 2007 1469 annexe 3 ch. 1].
+Actuellement à l’art. 29 al. 2 de l’O du 1er nov. 2006 sur les douanes (RS 631.01).
+
+11
+
+520.1
+
+Protection de la population et protection civile
+
 2 Si un propriétaire d’immeuble ne réalise pas d’abri privé, il est tenu de payer une
 
 contribution de remplacement. Celle-ci sert en premier lieu à financer les abris
@@ -797,18 +816,6 @@ remplacement.
 4 Ils fixent le montant des contributions de remplacement conformément aux pres-
 
 criptions de la Confédération.
-7
-8
-
-RS 631.0
-RS 631.01
-
-11
-
-520.1
-
-Protection de la population et protection civile
-
 5 Les contributions de remplacement restent propriété des communes dans lesquelles
 
 elles sont perçues. Lorsque des structures d’organisation régionales ou cantonales
@@ -862,6 +869,13 @@ Confédération
 Afin de parvenir à un état de préparation adéquat des constructions protégées, la
 Confédération édicte des prescriptions régissant leur réalisation, leur équipement,
 leur entretien, leur modernisation et leur changement d’affectation.
+
+12
+
+520.1
+
+Loi fédérale
+
 Art. 52
 
 Cantons
@@ -880,12 +894,6 @@ Institutions dont relèvent les hôpitaux
 Les institutions dont relèvent les hôpitaux sont chargées de la réalisation, de
 l’équipement, de l’entretien et de la modernisation des unités d’hôpital protégées,
 conformément aux prescriptions de la Confédération.
-12
-
-520.1
-
-Loi fédérale
-
 Art. 54
 
 Propriétaires d’ouvrages d’accumulation
@@ -932,6 +940,11 @@ Exécution en cas de carence
 Si les mesures prescrites ne sont pas exécutées, l’autorité fédérale ou cantonale
 compétente en ordonne l’exécution aux frais du propriétaire ou du possesseur de
 l’ouvrage de protection.
+13
+
+520.1
+
+Protection de la population et protection civile
 
 Chapitre 6
 Signe distinctif international de la protection civile et carte d’identité
@@ -945,11 +958,6 @@ tion sont munis du signe distinctif international de la protection civile.
 a.
 
 les personnes qui répondent à l’appel des autorités compétentes pour accomplir, sous la conduite de ces dernières, des tâches de protection civile;
-13
-
-520.1
-
-Protection de la population et protection civile
 
 b.
 
@@ -993,14 +1001,6 @@ présent chapitre relatives à la responsabilité en cas de dommages ne sont pas
 6 Lorsqu’un état de fait entraîne une responsabilité régie par d’autres dispositions
 
 légales, ces dernières priment la présente loi.
-Art. 61
-
-Action récursoire
-
-Si la Confédération, les cantons et les communes ont versé des dommages-intérêts,
-ils peuvent intenter une action récursoire contre les instructeurs et les personnes
-astreintes qui ont causé le dommage intentionnellement ou par négligence grave.
-
 9
 
 14
@@ -1011,6 +1011,13 @@ RS 0.518.521
 
 Loi fédérale
 
+Art. 61
+
+Action récursoire
+
+Si la Confédération, les cantons et les communes ont versé des dommages-intérêts,
+ils peuvent intenter une action récursoire contre les instructeurs et les personnes
+astreintes qui ont causé le dommage intentionnellement ou par négligence grave.
 Art. 62
 
 Responsabilité en cas de dommage causé à la Confédération,
@@ -1042,9 +1049,9 @@ Fixation des indemnités
 
 tions10 sont applicables par analogie lors de la fixation des indemnités.
 2 Lorsque la responsabilité d’un instructeur ou d’une personne astreinte est engagée,
-
 il est tenu compte équitablement du comportement de la personne impliquée durant
 le service, de sa situation financière et du genre de service.
+
 Art. 64
 
 Perte ou détérioration d’objets personnels
@@ -1067,12 +1074,6 @@ Prescription
 cantons et les communes en vertu des art. 60 et 64 se prescrit par un an à compter du
 jour où la personne lésée a eu connaissance du dommage et, dans tous les cas, par
 cinq ans à compter du jour où le fait dommageable s’est produit.
-2 L’action récursoire de la Confédération, des cantons et des communes visée à
-
-l’art. 61 se prescrit par un an à compter de la connaissance du dommage et de
-l’identité du responsable et, dans tous les cas, par cinq ans à compter du jour où le
-fait dommageable s’est produit.
-
 10
 
 RS 220
@@ -1083,6 +1084,11 @@ RS 220
 
 Protection de la population et protection civile
 
+2 L’action récursoire de la Confédération, des cantons et des communes visée à
+
+l’art. 61 se prescrit par un an à compter de la connaissance du dommage et de
+l’identité du responsable et, dans tous les cas, par cinq ans à compter du jour où le
+fait dommageable s’est produit.
 3 Lorsque le droit à réparation ou l’action récursoire résultent d’un acte punissable
 
 auquel s’applique, en vertu du droit pénal, un délai de prescription plus long, celui-ci
@@ -1212,7 +1218,7 @@ récidive, des arrêts.
 14
 
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
 de la LF du 13 déc. 2002 (RO 2006 3459).
 
 17
@@ -1313,16 +1319,36 @@ Chapitre 2
 
 Traitement de données personnelles
 
-Art. 72
+Art. 7215
 
-Traitement de données
+Traitement des données
 
-1 Pour accomplir les tâches qui lui incombent aux termes de la présente loi, l’organe
+1 L’organe fédéral dont relève la protection civile peut traiter les données concernant
 
-fédéral dont relève la protection civile peut traiter les données personnelles concernant les personnes astreintes.
-2 Il a accès en ligne aux données du système d’information du personnel de l’armée
+les personnes astreintes dans le système d’information central de la protection civile
+(SICEP) pour accomplir les tâches qui lui incombent aux termes de la présente loi. Il
+peut traiter les données sensibles et les profils de la personnalité suivants:
+a.
 
-(LF du 3 fév. 1995 sur l’armée et l’administration militaire15, art. 146, al. 3).
+les données sur la santé;
+
+b.
+
+les profils de la personnalité:
+1. pour décider de l’affectation à une fonction de base,
+2. pour déterminer le potentiel de cadre.
+
+2 Les cantons peuvent traiter les données des personnes astreintes pour accomplir les
+
+tâches qui leur incombent aux termes de la présente loi. Ils peuvent notamment
+traiter les données sanitaires nécessaires pour apprécier l’aptitude à faire du service.
+3 Les données sont détruites au plus tard après la libération du service de protection
+
+civile.
+4 L’organe fédéral dont relève la protection civile a accès en ligne aux données des
+personnes astreintes enregistrées dans le système d’information sur le personnel de
+l’armée.
+
 Art. 73
 
 Communication de données
@@ -1335,11 +1361,32 @@ vertu de la présente loi.
 2 Ils communiquent à l’assurance militaire16 les données qui lui sont nécessaires
 
 pour exécuter les tâches qui lui incombent en vertu de la LAM17.
-3 Sur demande et dans des cas particuliers, l’organe fédéral chargé des questions de
+3 L’organe fédéral dont relève la protection civile peut communiquer les données du
 
-protection civile peut communiquer aux services de la Confédération, des cantons et
-des communes chargés de tâches liées à la protection de la population ou à la protection civile les données personnelles relatives aux personnes astreintes qui sont
-nécessaires à la tenue des contrôles.
+SICEP aux services fédéraux compétents ainsi qu’aux services et au personnel
+cantonaux chargés des tâches de protection civile, ou leur donner un accès en ligne à
+ces données.18
+
+15
+16
+
+17
+18
+
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 3 oct. 2008 sur les systèmes
+d’information de l’armée, en vigueur depuis le 1er janv 2010 (RS 510.91).
+Nouvelle expression selon le ch. II al. 1 let. c de la LF du 18 mars 2005 sur le transfert à
+la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juillet 2005
+(RO 2005 2881 2883; FF 2004 2659).
+RS 833.1
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 3 oct. 2008 sur les systèmes
+d’information de l’armée, en vigueur depuis le 1er janv 2010 (RS 510.91).
+
+19
+
+520.1
+
+Protection de la population et protection civile
 
 Chapitre 3
 
@@ -1360,23 +1407,6 @@ Dispositions d’exécution
 tection civile.
 3 L’exécution incombe pour le surplus aux cantons.
 
-15
-16
-
-17
-
-RS 510.10
-Nouvelle expression selon le ch. II al. 1 let. c de la LF du 18 mars 2005 sur le transfert à
-la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juillet 2005
-(RO 2005 2881 2883; FF 2004 2659).
-RS 833.1
-
-19
-
-520.1
-
-Protection de la population et protection civile
-
 Art. 76
 
 Abrogation du droit en vigueur
@@ -1384,11 +1414,11 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-la loi fédérale du 17 juin 1994 sur la protection civile18;
+la loi fédérale du 17 juin 1994 sur la protection civile19;
 
 2.
 
-la loi fédérale du 4 octobre 1963 sur les constructions de protection civile19.
+la loi fédérale du 4 octobre 1963 sur les constructions de protection civile20.
 
 Art. 77
 
@@ -1397,11 +1427,11 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200420
+Date de l’entrée en vigueur: 1er janvier 200421
 
-18
 19
 20
+21
 
 20
 

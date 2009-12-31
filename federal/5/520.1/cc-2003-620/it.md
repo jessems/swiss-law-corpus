@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/620"
 title: "Legge federale del 4 ottobre 2002 sulla protezione della popolazione e sulla protezione civile (LPPC)"
 short: "LPPC"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20070101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e sulla protezione civile
 520.1
 
 (LPPC)
-del 4 ottobre 2002 (Stato 13 giugno 2006)
+del 4 ottobre 2002 (Stato 1° gennaio 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 61 della Costituzione federale1;
@@ -704,6 +704,27 @@ Principio
 
 Ogni abitante deve disporre di un posto protetto raggiungibile in tempo utile dalla
 sua abitazione.
+
+7
+
+8
+
+10
+
+[CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644, 1974 1857 all. n. 7, 1980
+1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997
+2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763
+all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 al. 1]. Ora: l’art. 8 cpv. 2 lett. m
+della L dell’8 mar. 2005 sulle dogane (RS 631.0).
+[CS 6 523; RU 1957 1040, 1960 267, 1961 1226, 1965 917, 1972 160, 1973 651, 1974
+1949, 1975 1209, 1993 1054, 1995 1818, 1997 1630 2779 n. II 35, 1999 704 n. II 15,
+2001 267 art. 33 n. 3, 2002 326 328 all. 2 n. 1. RU 2007 1469 all. 3 n. 1]. Ora: l’art. 29
+cpv. 2 dell’O del 1° nov. 2006 sulle dogane (RS 631.01).
+
+520.1
+
+Legge federale
+
 Art. 46
 
 Obbligo di costruire
@@ -718,18 +739,6 @@ vi sono posti protetti a sufficienza.
 3 I Cantoni possono obbligare i proprietari e i possessori di beni culturali mobili e
 
 immobili ad adottare o tollerare misure edilizie per la protezione di tali beni.
-7
-8
-
-10
-
-RS 631.0
-RS 631.01
-
-520.1
-
-Legge federale
-
 Art. 47
 
 Gestione, contributi sostitutivi
@@ -769,6 +778,12 @@ Soppressione
 
 I Cantoni possono sopprimere i rifugi conformemente alle prescrizioni della Confederazione.
 
+11
+
+520.1
+
+Protezione della popolazione e protezione civile
+
 Sezione 2: Impianti
 Art. 50
 
@@ -797,12 +812,7 @@ Confederazione
 
 Per ottenere un’efficienza operativa uniforme, la Confederazione disciplina la
 realizzazione, l’equipaggiamento, la manutenzione, il rinnovamento e il cambiamento di utilizzazione degli impianti di protezione.
-11
-
-520.1
 Art. 52
-
-Protezione della popolazione e protezione civile
 
 Cantoni
 
@@ -841,6 +851,12 @@ dell’organo federale responsabile della protezione civile.
 
 zione di nuove strutture organizzative, i sussidi federali non devono essere rimborsati.
 
+12
+
+520.1
+
+Legge federale
+
 Sezione 3: Disposizioni comuni
 Art. 56
 
@@ -857,12 +873,6 @@ Art. 58
 Esecuzione sostitutiva
 
 Se le misure prescritte non vengono adottate, l’autorità federale o cantonale competente vi provvede a spese del proprietario o del possessore.
-
-12
-
-520.1
-
-Legge federale
 
 Capitolo 6:
 Distintivo internazionale e carta d’identità della protezione civile
@@ -897,6 +907,16 @@ Principi
 
 causato illecitamente a terzi durante i servizi d’istruzione o altre prestazioni di
 servizio da parte del personale insegnante o dei militi della protezione civile, per
+9
+
+RS 0.518.521
+
+13
+
+520.1
+
+Protezione della popolazione e protezione civile
+
 quanto non possano provare che il danno sia dovuto a forza maggiore o a colpa della
 parte lesa o di terzi.
 2 La Confederazione, i Cantoni e i Comuni rispondono solidalmente dei danni che
@@ -915,17 +935,7 @@ presente capitolo relative alla responsabilità per danni non sono applicabili.
 6 Se a una fattispecie sono applicabili altre disposizioni di responsabilità civile,
 
 queste ultime prevalgono sulla presente legge.
-
-9
-
-RS 0.518.521
-
-13
-
-520.1
 Art. 61
-
-Protezione della popolazione e protezione civile
 
 Regresso
 
@@ -958,6 +968,17 @@ Determinazione del risarcimento
 
 capoverso 1, 44 capoverso 1, 45 a 47, 49, 50 capoverso 1 e 51 a 53 del Codice delle
 obbligazioni10.
+
+10
+
+14
+
+RS 220
+
+520.1
+
+Legge federale
+
 2 In caso di responsabilità da parte del personale insegnante o di militi della prote-
 
 zione civile è inoltre tenuto debitamente conto del loro comportamento in servizio,
@@ -975,17 +996,6 @@ ordine.
 
 adeguata. In tal caso, se l’uso dell’oggetto personale in questione era necessario per
 ragioni di servizio, se ne terrà debitamente conto.
-
-10
-
-14
-
-RS 220
-
-520.1
-
-Legge federale
-
 Art. 65
 
 Prescrizione
@@ -1016,6 +1026,20 @@ Pretese non pecuniarie
 In caso di controversie di natura non pecuniaria, contro le decisioni dell’autorità
 cantonale di ultima istanza non considerate definitive ai sensi della presente legge è
 ammissibile il ricorso al Tribunale amministrativo federale.
+
+11
+12
+
+RS 220
+Nuovo testo giusta il n. 47 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+
+15
+
+520.1
+
+Protezione della popolazione e protezione civile
+
 Art. 67
 
 Pretese pecuniarie
@@ -1035,22 +1059,6 @@ natura pecuniaria della Confederazione o nei confronti di essa quando sono fonda
 sulla presente legge e non concernono la responsabilità per danni.
 
 4 ...13
-
-11
-12
-13
-
-RS 220
-Nuovo testo giusta il n. 47 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Abrogato dal n. 47 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
-
-15
-
-520.1
-
-Protezione della popolazione e protezione civile
 
 Capitolo 9:14 Disposizioni penali
 Art. 68
@@ -1081,6 +1089,11 @@ entità l’autorità cantonale o comunale competente può rinunciare, la prima 
 un’azione penale; può limitarsi ad ammonire il colpevole.
 3 È punito con l’arresto o con la multa chiunque:
 
+13
+14
+
+16
+
 a.
 
 in qualità di persona soggetta all’obbligo di servire nella protezione civile si
@@ -1093,6 +1106,16 @@ in qualità di persona in servizio nella protezione civile viene meno agli ordin
 c.
 
 disattende ordini o regole di comportamento relativi all’allarme;
+
+Abrogato dal n. 47 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RS 173.32).
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
+
+520.1
+
+Legge federale
 
 d.
 
@@ -1117,19 +1140,6 @@ con l’arresto.
 
 comunale competente può rinunciare a un’azione penale; può limitarsi ad ammonire
 il colpevole.
-
-14
-
-16
-
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
-
-520.1
-
-Legge federale
-
 Art. 70
 
 Perseguimento penale
@@ -1179,6 +1189,12 @@ h.
 
 dagli interventi in caso di conflitto armato.
 
+17
+
+520.1
+
+Protezione della popolazione e protezione civile
+
 2 Essa
 
 si assume inoltre i costi supplementari riconosciuti per la realizzazione,
@@ -1205,24 +1221,48 @@ c.
 
 i costi per la manutenzione ordinaria degli impianti di protezione.
 
-17
-
-520.1
-
-Protezione della popolazione e protezione civile
-
 Capitolo 2: Trattamento di dati personali
-Art. 72
+Art. 7215
 
 Trattamento di dati
 
 1 Per svolgere i compiti ad esso assegnati dalla presente legge, l’organo federale
 
-responsabile della protezione civile può trattare i dati personali riguardanti i militi
-della protezione civile.
-2 Esso ha accesso mediante procedura di richiamo ai dati del sistema di gestione del
+responsabile della protezione civile può trattare nel sistema informatico centralizzato
+della protezione civile (ZEZIS) dati personali riguardanti i militi della protezione
+civile. Al riguardo può trattare i seguenti dati personali degni di particolare protezione e profili della personalità:
+a.
 
-personale dell’esercito (L militare del 3 feb. 199515, art. 146 cpv. 3).
+dati concernenti la salute;
+
+b.
+
+profili della personalità:
+1. per decisioni concernenti l’attribuzione della funzione di base,
+2. per l’accertamento del potenziale per funzioni di quadro.
+
+2 I Cantoni possono trattare i dati riguardanti i militi della protezione civile se ciò è
+
+necessario per l’adempimento dei loro compiti secondo la presente legge. In particolare essi possono trattare i dati sanitari riguardanti i militi della protezione civile
+necessari per l’apprezzamento dell’idoneità a prestare servizio.
+3 I dati devono essere cancellati al più tardi dopo il proscioglimento dall’obbligo di
+
+prestare servizio di protezione civile.
+4 L’organo federale responsabile della protezione civile ha accesso mediante proce-
+
+dura di richiamo ai dati del Sistema di gestione del personale dell’esercito riguardanti i militi della protezione civile.
+
+15
+
+18
+
+Nuovo testo giusta il n. 3 dell'all. alla LF del 3 ott. 2008 sui sistemi d’informazione
+militari, in vigore dal 1° gen. 2010 (RS 510.91).
+
+520.1
+
+Legge federale
+
 Art. 73
 
 Comunicazione di dati
@@ -1232,13 +1272,12 @@ Comunicazione di dati
 le della protezione civile i dati relativi ai militi della protezione civile, per quanto
 questi siano necessari all’adempimento dei compiti secondo la presente legge.
 2 Essi comunicano inoltre i dati all’assicurazione militare16, il quale li utilizza nello
-
 svolgimento dei suoi compiti secondo la LAM17.
-3 Su richiesta e in casi particolari, l’organo federale responsabile della protezione
+3 L’organo federale responsabile della protezione civile può comunicare o rendere
 
-civile può comunicare i dati personali concernenti i militi della protezione civile
-necessari per la tenuta dei controlli ad altri organi federali nonché a organi cantonali
-e comunali incaricati di svolgere compiti nel campo della protezione della popolazione o della protezione civile.
+accessibili mediante procedura di richiamo i dati del ZEZIS agli organi federali
+competenti nonché agli organi e alle persone responsabili della protezione civile in
+seno ai Cantoni.18
 
 Capitolo 3: Disposizioni finali
 Art. 74
@@ -1256,55 +1295,52 @@ Disposizioni esecutive
 protezione civile.
 3 Per il resto, l’esecuzione spetta ai Cantoni.
 
-15
-16
-
-17
-
-18
-
-RS 510.10
-Nuova espr. giusta in n. II cpv. 1 lett. c della LF del 18 mar. 2005 sul trasferimento della
-gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005
-(RU 2005 2881 2883; FF 2004 2493).
-RS 833.1
-
-520.1
-
-Legge federale
-
 Art. 76
 
 Diritto previgente: abrogazione
 
 Le seguenti leggi federali sono abrogate:
+
+16
+
+17
+18
+19
+20
+
 1.
 
-Legge federale del 17 giugno 199418 sulla protezione civile;
+Legge federale del 17 giugno 199419 sulla protezione civile;
 
 2.
 
-Legge federale del 4 ottobre 196319 sull’edilizia di protezione civile.
+Legge federale del 4 ottobre 196320 sull’edilizia di protezione civile.
 
-Art. 77
-
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 1° gennaio 200420
-
-18
-19
-
+Nuova espr. giusta in n. II cpv. 1 lett. c della LF del 18 mar. 2005 sul trasferimento della
+gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005
+(RU 2005 2881 2883; FF 2004 2493).
+RS 833.1
+Nuovo testo giusta il n. 3 dell'all. alla LF del 3 ott. 2008 sui sistemi d’informazione
+militari, in vigore dal 1° gen. 2010 (RS 510.91).
 [RU 1994 2626, 1995 1227 allegato n. 9, 1996 1445 allegato n. 14]
 [RU 1964 486, 1978 50 n. II, 1980 1786, 1985 1649 n. II, 1994 2667]
 
 19
 
 520.1
+Art. 77
+
+Protezione della popolazione e protezione civile
+
+Referendum ed entrata in vigore
+
+1 La presente legge sottostà al referendum facoltativo.
+2 Il Consiglio federale ne determina l’entrata in vigore.
+
+Data dell’entrata in vigore: 1° gennaio 200421
+
+21
 
 20
 
-Protezione della popolazione e protezione civile
+DCF del 30 ott. 2003 (RU 2003 4205).

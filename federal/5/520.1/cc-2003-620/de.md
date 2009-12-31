@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/620"
 title: "Bundesgesetz vom 4. Oktober 2002 über den Bevölkerungsschutz und den Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG)"
 short: "BZG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20070101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/620/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-620-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 520.1
 
 (Bevölkerungs- und Zivilschutzgesetz, BZG)
-vom 4. Oktober 2002 (Stand am 13. Juni 2006)
+vom 4. Oktober 2002 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 61 der Bundesverfassung1,
@@ -702,6 +702,27 @@ nach Vorgaben des Bundes den Schutzraumbau.
 haben sie einen Ersatzbeitrag zu entrichten. Dieser dient in erster Linie der Finanzierung der öffentlichen Schutzräume der Gemeinden. Sind alle Schutzräume erstellt
 oder ist deren Finanzierung vollumfänglich mit Ersatzbeiträgen sichergestellt, so
 können die verbleibenden Ersatzbeiträge für weitere Zivilschutzmassnahmen verwendet werden.
+7
+
+8
+
+10
+
+[BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff.
+7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371
+Anhang 2 Ziff. 3, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002
+248 Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50. AS 2007
+1411 Art. 131 Abs. 1]. Heute: Art. 8 Abs. 2 Bst. m des Zollgesetzes vom 18. März 2005
+(SR 631.0).
+[BS 6 514; AS 1957 1002, 1960 261, 1961 1178, 1965 915, 1972 156, 1973 651, 1974
+1949, 1993 1054, 1995 1818, 1997 1630 2779 Ziff. II 35, 1999 704 Ziff. II 15, 2001 267
+Art. 33 Ziff. 3, 2002 326 328 Anhang 2 Ziff. 1. AS 2007 1411 Anhang 3 Ziff. 1]. Heute:
+Art. 29 Abs. 2 der Zollverordnung vom 1. November 2006 (SR 631.01).
+
+520.1
+
+Bundesgesetz
+
 3 Die Kantone bestimmen bei gedecktem Schutzplatzbedarf, inwieweit Schutzräume
 
 zu erstellen oder Ersatzbeiträge zu leisten sind.
@@ -710,18 +731,6 @@ zu erstellen oder Ersatzbeiträge zu leisten sind.
 
 den. Bei regionalen und kantonalen Organisationsstrukturen regelt der Kanton die
 Verwendung der Ersatzbeiträge.
-7
-8
-
-10
-
-SR 631.0
-SR 631.01
-
-520.1
-
-Bundesgesetz
-
 Art. 48
 
 Baubewilligungen
@@ -776,7 +785,13 @@ Kantone
 
 Unterhalt und die Erneuerung der Kommandoposten, Bereitstellungsanlagen und
 geschützten Sanitätsstellen.
+
+11
+
+520.1
 Art. 53
+
+Bevölkerungs- und Zivilschutz
 
 Spitalträgerschaften
 
@@ -788,13 +803,7 @@ Werkeigentümer von Stauanlagen
 
 Die Werkeigentümer von Stauanlagen sorgen nach Vorgaben des Bundes für die
 Erstellung, den Unterhalt und die Erneuerung der zum Wasseralarmsystem gehörenden baulichen Einrichtungen.
-
-11
-
-520.1
 Art. 55
-
-Bevölkerungs- und Zivilschutz
 
 Aufhebung
 
@@ -837,6 +846,12 @@ Art. 59
 mit dem internationalen Schutzzeichen des Zivilschutzes gekennzeichnet.
 2 Mit dem Schutzzeichen können auch gekennzeichnet werden:
 
+12
+
+520.1
+
+Bundesgesetz
+
 a.
 
 Einzelpersonen, die einem Aufruf der zuständigen Behörden Folge leisten
@@ -850,12 +865,6 @@ Kantone und der Gemeinden, die mit Zivilschutzaufgaben betraut sind.
 3 Die
 
 Schutzdienstpflichtigen erhalten den Ausweis für das Personal des Zivilschutzes.
-
-12
-
-520.1
-
-Bundesgesetz
 
 4 Die
 
@@ -902,11 +911,6 @@ und Gemeinden
 1 Das Lehrpersonal sowie die Schutzdienstpflichtigen haften für den Schaden, den
 
 sie Bund, Kantonen oder Gemeinden durch vorsätzliche oder grobfahrlässige Verletzung ihrer Pflichten unmittelbar zufügen.
-2 Sie sind für das ihnen übergebene Material verantwortlich und haften für vorsätzlich oder grobfahrlässig verursachte Schäden oder Verluste.
-3 Die Rechnungsführer und -führerinnen sind für die Rechnungsführung, die ihnen
-
-anvertrauten Gelder und Mittel sowie deren vorschriftsgemässe Verwendung verantwortlich. Sie haften für vorsätzlich oder grobfahrlässig verursachten Schaden.
-
 9
 
 SR 0.518.521
@@ -917,6 +921,10 @@ SR 0.518.521
 
 Bevölkerungs- und Zivilschutz
 
+2 Sie sind für das ihnen übergebene Material verantwortlich und haften für vorsätzlich oder grobfahrlässig verursachte Schäden oder Verluste.
+3 Die Rechnungsführer und -führerinnen sind für die Rechnungsführung, die ihnen
+
+anvertrauten Gelder und Mittel sowie deren vorschriftsgemässe Verwendung verantwortlich. Sie haften für vorsätzlich oder grobfahrlässig verursachten Schaden.
 4 In gleicher Weise haften die Kontrollorgane für das Rechnungswesen, wenn sie
 
 ihre Kontrollpflichten verletzen.
@@ -965,21 +973,20 @@ Schadenereignis eingetreten ist.
 
 Handlung hergeleitet, für die das Strafrecht eine längere Verjährung vorsieht, so gilt
 diese.
-4 Für
-
-die Unterbrechung und Geltendmachung der Verjährung gelten die Artikel 135–142 des Obligationenrechts11 sinngemäss. Als Klage gilt auch die schriftliche Geltendmachung des Schadenersatzanspruchs bei Bund, Kantonen und Gemeinden.
 
 10
-11
 
 14
 
-SR 220
 SR 220
 
 520.1
 
 Bundesgesetz
+
+4 Für
+
+die Unterbrechung und Geltendmachung der Verjährung gelten die Artikel 135–142 des Obligationenrechts11 sinngemäss. Als Klage gilt auch die schriftliche Geltendmachung des Schadenersatzanspruchs bei Bund, Kantonen und Gemeinden.
 
 8. Kapitel: Beschwerderecht und Verfahren
 Art. 6612
@@ -1006,7 +1013,7 @@ ersatzansprüche und Rückgriffsforderungen für Schäden, die während Schutzdi
 
 sich auf das Zivilschutzrecht stützen, jedoch nicht die Schadenhaftung betreffen,
 entscheidet die für den Zivilschutz zuständige Stelle des Bundes.
-4 ...13
+4 …13
 
 9. Kapitel: Strafbestimmungen14
 Art. 68
@@ -1015,9 +1022,25 @@ Widerhandlungen gegen das Gesetz
 
 1 Mit Gefängnis, Haft oder Busse wird bestraft, wer vorsätzlich:
 
+11
 12
 13
 14
+
+SR 220
+Fassung gemäss Anhang Ziff. 47 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Aufgehoben durch Anhang Ziff. 47 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+
+15
+
+520.1
+
+Bevölkerungs- und Zivilschutz
 
 a.
 
@@ -1033,20 +1056,6 @@ c.
 
 öffentlich dazu auffordert, Schutzdienstleistungen oder amtlich angeordnete
 Massnahmen zu verweigern.
-
-Fassung gemäss Anhang Ziff. 47 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-Aufgehoben durch Anhang Ziff. 47 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
-
-15
-
-520.1
-
-Bevölkerungs- und Zivilschutz
 
 2 Handelt der Täter oder die Täterin fahrlässig, so wird er oder sie mit Busse be-
 
@@ -1101,19 +1110,20 @@ gen obliegen den Kantonen.
 in vollständiger Ausfertigung unentgeltlich zuzustellen; diese unterrichtet die für den
 Zivilschutz zuständige Stelle des Bundes.
 
+16
+
+520.1
+
+Bundesgesetz
+
 4. Titel: Gemeinsame Bestimmungen
 1. Kapitel: Finanzierung
 Art. 71
 1 Der Bund trägt die Kosten für:
 
 a.
-16
 
 die Rekrutierung der Schutzdienstpflichtigen;
-
-520.1
-
-Bundesgesetz
 
 b.
 
@@ -1166,17 +1176,43 @@ c.
 Kosten für den ordentlichen Unterhalt der Schutzanlagen.
 
 2. Kapitel: Bearbeitung von Personendaten
-Art. 72
+Art. 7215
 
 Bearbeitung von Daten
 
 1 Die für den Zivilschutz zuständige Stelle des Bundes kann zur Erfüllung ihrer
 
-Aufgaben nach diesem Gesetz die Personendaten von Schutzdienstpflichtigen bearbeiten.
-2 Sie
+Aufgaben nach diesem Gesetz Personendaten von Schutzdienstpflichtigen im Zentralen Zivilschutz-Informations-System (ZEZIS) bearbeiten. Sie kann dabei folgende
+besonders schützenswerten Personendaten und Persönlichkeitsprofile bearbeiten:
 
-hat durch Abrufverfahren Zugriff auf Daten des Personal-InformationsSystems der Armee (Militärgesetz vom 3. Febr. 199515, Art. 146 Abs. 3).
+15
 
+Fassung gemäss Anhang Ziff. 3 des BG vom 3. Okt. 2008 über die militärischen Informationssysteme, in Kraft seit 1. Jan. 2010 (SR 510.91).
+
+17
+
+520.1
+a.
+b.
+
+Bevölkerungs- und Zivilschutz
+
+Daten über die Gesundheit;
+Persönlichkeitsprofile:
+1. für Entscheide über die Zuteilung der Grundfunktion,
+2. zur Abklärung des Kaderpotenzials.
+
+2 Die Kantone dürfen die Daten von Schutzdienstpflichtigen bearbeiten, soweit dies
+
+zur Erfüllung ihrer Aufgaben nach diesem Gesetz notwendig ist. Insbesondere
+dürfen sie die für die Beurteilung der Dienstfähigkeit notwendigen sanitätsdienstlichen Daten der Schutzdienstpflichtigen bearbeiten.
+3 Die Daten sind spätestens nach der Entlassung aus der Schutzdienstpflicht zu
+
+löschen.
+4 Die für den Zivilschutz zuständige Stelle des Bundes hat durch ein Abrufverfahren
+
+Zugriff auf die Daten der Schutzdienstpflichtigen im Personalinformationssystem
+der Armee.
 Art. 73
 
 Bekanntgabe von Daten
@@ -1185,25 +1221,13 @@ Bekanntgabe von Daten
 
 gen Stelle des Bundes die Daten über Schutzdienstpflichtige weiter, soweit sie zur
 Erfüllung von Aufgaben nach diesem Gesetz benötigt werden.
-
-15
-
-SR 510.10
-
-17
-
-520.1
-
-Bevölkerungs- und Zivilschutz
-
 2 Sie geben zudem die Daten der Militärversicherung16 weiter, welche diese für die
 
 Erledigung ihrer Aufgaben nach dem MVG17 benötigt.
-3 Auf Verlangen und in besonderen Fällen kann die für den Zivilschutz zuständige
+3 Die für den Zivilschutz zuständige Stelle des Bundes kann den zuständigen Stellen
 
-Stelle des Bundes andern Stellen des Bundes sowie den Stellen der Kantone und der
-Gemeinden, die mit Aufgaben des Bevölkerungsschutzes oder des Zivilschutzes
-betraut sind, die zur Kontrollführung erforderlichen Personendaten über die Schutzdienstpflichtigen bekannt geben.
+des Bundes und den für den Zivilschutz zuständigen Stellen und Personen der Kantone die Daten des ZEZIS bekannt geben oder durch ein Abrufverfahren zugänglich
+machen.18
 
 3. Kapitel: Schlussbestimmungen
 Art. 74
@@ -1216,6 +1240,24 @@ Art. 75
 Ausführungsbestimmungen
 
 1 Der Bundesrat erlässt die Ausführungsbestimmungen.
+
+16
+
+17
+18
+
+18
+
+Ausdruck gemäss Ziff. II Abs. 1 Bst. c des BG vom 18. März 2005 über die Übertragung
+der Führung der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005
+(AS 2005 2881 2883; BBl 2004 2851).
+SR 833.1
+Fassung gemäss Anhang Ziff. 3 des BG vom 3. Okt. 2008 über die militärischen Informationssysteme, in Kraft seit 1. Jan. 2010 (SR 510.91).
+
+520.1
+
+Bundesgesetz
+
 2 Er kann der für den Zivilschutz zuständigen Stelle des Bundes Rechtsetzungs-
 
 kompetenzen übertragen.
@@ -1228,11 +1270,11 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 1.
 
-Bundesgesetz vom 17. Juni 199418 über den Zivilschutz;
+Bundesgesetz vom 17. Juni 199419 über den Zivilschutz;
 
 2.
 
-Bundesgesetz vom 4. Oktober 196319 über bauliche Massnahmen im Zivilschutz.
+Bundesgesetz vom 4. Oktober 196320 über bauliche Massnahmen im Zivilschutz.
 
 Art. 77
 
@@ -1241,21 +1283,20 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200420
+Datum des Inkrafttretens: 1. Januar 200421
 
-16
-
-17
-18
 19
 20
+21
 
-18
-
-Ausdruck gemäss Ziff. II Abs. 1 Bst. c des BG vom 18. März 2005 über die Übertragung
-der Führung der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005
-(AS 2005 2881 2883; BBl 2004 2851).
-SR 833.1
 [AS 1994 2626, 1995 1227 Anhang Ziff. 9, 1996 1445 Anhang Ziff. 14]
 [AS 1964 487, 1978 50 Ziff. II, 1980 1786, 1985 1649 Ziff. II, 1994 2667]
-BB vom 30. Okt. 2003 (AS 2003 4205)
+BRB vom 30. Okt. 2003 (AS 2003 4205)
+
+19
+
+520.1
+
+20
+
+Bevölkerungs- und Zivilschutz
