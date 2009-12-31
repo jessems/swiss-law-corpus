@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/279"
 title: "Ordonnance du Conseil des EPF du 15 mars 2001 sur le personnel du domaine des écoles polytechniques fédérales (Ordonnance sur le personnel du domaine des EPF, OPers-EPF)"
 short: "OPers-EPF"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-279-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-279-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur le personnel du domaine des
 172.220.113
 
 (Ordonnance sur le personnel du domaine des EPF, OPers-EPF)1
-du 15 mars 2001 (Etat le 1er janvier 2009)
+du 15 mars 2001 (Etat le 1er janvier 2010)
 adoptée par le Conseil fédéral le 25 avril 2001
 
 Le Conseil des EPF,
@@ -1153,11 +1153,11 @@ suivants:
 
 a.
 
-4310 francs pour le premier enfant donnant droit aux allocations;
+4336 francs pour le premier enfant donnant droit aux allocations;
 
 b.
 
-2782 francs pour tout enfant supplémentaire donnant droit aux allocations;
+2799 francs pour tout enfant supplémentaire donnant droit aux allocations;
 
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par
 le CF le 18 fév. 2009 et en vigueur depuis le 1er janv. 2009 (RO 2009 809).
@@ -1173,13 +1173,13 @@ c.
 
 172.220.113
 
-3145 francs pour tout enfant supplémentaire donnant droit aux allocations
-qui a atteint l’âge de 16 ans et qui suit une formation ou présente une incapacité de gain.
+3164 francs pour tout enfant supplémentaire donnant droit aux allocations
+qui a atteint l’âge de 16 ans et qui suit une formation ou présente une incapacité de gain.47
 
 2 Le montant des allocations complétant l’allocation familiale correspond à la diffé-
 
 rence entre le montant déterminant indiqué à l’al. 1 et le montant minimum fixé dans
-la loi du 24 mars 2006 sur les allocations familiales (LAFam)47. Sont prises en
+la loi du 24 mars 2006 sur les allocations familiales (LAFam)48. Sont prises en
 considération en tant qu’allocations familiales:
 a.
 
@@ -1188,8 +1188,8 @@ les allocations familiales perçues pour le même enfant par d’autres personne
 b.
 
 les allocations familiales, allocations pour enfants, allocations de formation
-professionnelle ou allocations pour charge d’assistance perçues pour le
-même enfant par le collaborateur ou par d’autres personnes auprès d’un autre employeur ou d’un autre service compétent.
+professionnelle ou allocations pour charge d’assistance perçues pour le même enfant par le collaborateur ou par d’autres personnes auprès d’un autre
+employeur ou d’un autre service compétent.
 
 3 Les collaborateurs dont le taux d’activité est inférieur à 50 % ou qui ne perçoivent
 
@@ -1197,7 +1197,7 @@ pas le salaire minimum donnant droit à des allocations pour enfants (art. 13, a
 LAFam) ne reçoivent pas d’allocations complétant l’allocation familiale.
 4 Les allocations complétant l’allocation familiale sont adaptées au renchérissement.
 
-Art. 41b48
+Art. 41b49
 
 Allocation pour assistance aux proches parents
 (art. 31, al. 1 à 3, LPers)
@@ -1209,14 +1209,14 @@ partenaire enregistré est empêché durablement d’exercer une activité lucra
 cause de maladie grave.
 2 L’allocation pour assistance aux proches parents est adaptée au renchérissement.
 
-Art. 4249
+Art. 4250
 
 Prévoyance professionnelle
 (art. 32g, al. 5, LPers)
 
 1 Conformément aux dispositions de la LPers et de la loi du 20 décembre 2006
 
-relative à PUBLICA50 en matière de prévoyance professionnelle, les collaborateurs
+relative à PUBLICA51 en matière de prévoyance professionnelle, les collaborateurs
 du domaine des EPF sont assurés auprès de PUBLICA.
 2 Le salaire et les éléments de salaire visés aux art. 26, 27, 29, 31 et 35 constituent le
 
@@ -1226,7 +1226,10 @@ salaire déterminant et sont assurés auprès de PUBLICA dans le cadre des dispo
 48
 49
 50
+51
 
+Nouvelle teneur selon le ch. I de l'O du Conseil des EPF du 10 déc. 2009, approuvée par
+le CF le 17 fév. 2010 et en vigueur depuis le 1er janv. 2010 (RO 2010 801).
 RS 836.2
 Introduit par le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le
 18 fév. 2009 et en vigueur depuis le 1er janv. 2009 (RO 2009 809).
@@ -1244,16 +1247,16 @@ Personnel fédéral
 
 lors d’un nouvel engagement, la prévoyance semble inadéquate au regard de
 l’importance de la fonction et des qualifications de la personne à engager.
-4 Pour le reste, les dispositions du RP-EPF 151 sont applicables.
+4 Pour le reste, les dispositions du RP-EPF 152 sont applicables.
 
-Art. 42a52
+Art. 42a53
 
 Rente transitoire
 (art. 32k, al. 2, LPers)
 
 1 Si une personne perçoit une rente transitoire complète ou une demi-rente transitoire
 
-conformément au RP-EPF 153, l’employeur assume une partie des coûts de financement de la rente transitoire effectivement perçue. Le montant de la participation de
+conformément au RP-EPF 154, l’employeur assume une partie des coûts de financement de la rente transitoire effectivement perçue. Le montant de la participation de
 l’employeur est réglé à l’annexe 5.
 2
 Il n’existe aucun droit à la participation de l’employeur si la durée des rapports de
@@ -1292,9 +1295,9 @@ de repas, d’hébergement, de transport, de réception et autres.
 
 volonté d’économie, le temps investi et le respect de l’environnement.
 
-51
 52
 53
+54
 
 18
 
@@ -1323,7 +1326,7 @@ accordée.
 forme d’une semaine de vacances payées est offerte après la 5e année d’engagement.
 3 Ces vacances payées doivent être prises dans les cinq ans, après quoi le droit
 
-s’éteint. 54
+s’éteint. 55
 Art. 46
 
 Prestations particulières
@@ -1351,7 +1354,7 @@ Service médical
 
 Les deux EPF et les instituts de recherche garantissent les prestations d’un service
 médical pour des examens médicaux et des mesures relevant de la médecine du travail.
-Art. 47a55
+Art. 47a56
 
 Mesures de réadaptation
 (art. 4, al. 2, let. g, LPers)
@@ -1361,8 +1364,8 @@ l’autorité compétente en vertu de l’art. 2 met en œuvre tous les moyens p
 raisonnables pour le réintégrer dans le monde du travail (mesures de réadaptation).
 Elle fait appel à des services spécialisés pour mener ses examens.
 
-54
 55
+56
 
 Introduit par le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le
 18 fév. 2009 et en vigueur depuis le 1er janv. 2009 (RO 2009 809).
@@ -1412,7 +1415,7 @@ b.
 
 le collaborateur a 50 ans révolus;
 
-c.56 le collaborateur travaille dans une profession où la demande est faible ou
+c.57 le collaborateur travaille dans une profession où la demande est faible ou
 inexistante;
 d.
 
@@ -1420,7 +1423,7 @@ la résiliation du contrat de travail s’avère non valable.
 
 2 L’indemnité de départ s’élève au minimum à un mois et au maximum à un an de
 
-salaire.57
+salaire.58
 3 Aucune indemnité de départ n’est versée:
 
 a.
@@ -1431,7 +1434,7 @@ au sens de l’art. 3 LPers. L’art. 19, al. 4, LPers, est réservé;
 b.
 
 lorsque la personne concernée touche une rente d’invalidité ou de vieillesse
-conformément à la loi du 23 juin 2000 sur la CFP58;
+conformément à la loi du 23 juin 2000 sur la CFP59;
 
 c.
 
@@ -1442,9 +1445,9 @@ si les rapports de travail sont résiliés conformément à l’art. 29 LPers.
 collaborateurs réengagés par un employeur au sens de l’art. 3 LPers en
 l’espace de deux ans, doivent rembourser l’indemnité de départ au prorata.
 
-56
 57
 58
+59
 
 20
 
@@ -1494,7 +1497,7 @@ droit annuel aux vacances est réduit de 1/12 pour chaque mois d’absence compl
 supplémentaire. En cas d’absence prolongée pour cause de maladie ou d’accident, le
 droit annuel aux vacances est réduit, à partir de la deuxième année civile, de 1/12
 pour chaque mois d’absence complet supplémentaire. Dans le cas des congés non
-payés, le droit aux vacances est réduit dès le deuxième mois. 59
+payés, le droit aux vacances est réduit dès le deuxième mois. 60
 8 Pour les emplois à temps partiel, le droit aux vacances est réduit au prorata du
 
 degré d’occupation.
@@ -1509,7 +1512,7 @@ congé payé, partiellement payé ou non payé, à condition que cela ne comprom
 pas de manière intolérable le bon déroulement du travail. Le temps de travail rémunéré est fonction du degré d’occupation.
 2 Tout collaborateur peut compter comme temps de travail:
 
-59
+60
 
 a.
 
@@ -1530,18 +1533,18 @@ le CF le 18 fév. 2009 et en vigueur depuis le 1er janv. 2009 (RO 2009 809).
 
 172.220.113
 
-60
+c.61 pour la naissance de son enfant (congé de paternité)
+
 61
 62
 63
 64
 65
+66
 
 22
 
 Personnel fédéral
-
-c.60 pour la naissance de son enfant (congé de paternité)
 
 5 jours
 
@@ -1570,14 +1573,14 @@ pour son propre déménagement
 1 jour
 par année civile
 
-g.61 pour diriger des cours «Jeunesse et Sport» ou de sport
+g.62 pour diriger des cours «Jeunesse et Sport» ou de sport
 pour personnes handicapées et pour en assurer
 l’encadrement
 
 jusqu’à 5 jours par
 année civile
 
-h.62 pour le recrutement, l’inspection et la remise
+h.63 pour le recrutement, l’inspection et la remise
 de matériel militaire
 
 le temps nécessaire
@@ -1591,18 +1594,18 @@ le temps nécessaire
 pour des exercices et des interventions dans le cadre
 des sapeurs-pompiers
 
-j.63 en cas de décès d’un parent proche ou dans son propre
+j.64 en cas de décès d’un parent proche ou dans son propre
 ménage
 
 5 jours
 
-k.64 en cas de décès d’un membre de sa famille ou d’un
+k.65 en cas de décès d’un membre de sa famille ou d’un
 parent hors de son propre ménage
 
 1 à 3 jours selon
 le besoin
 
-l.65 pour assister aux obsèques d’un proche ou
+l.66 pour assister aux obsèques d’un proche ou
 d’un collègue de travail
 
 le temps nécessaire, ½ journée au
@@ -1631,7 +1634,7 @@ le CF le 18 fév. 2009 et en vigueur depuis le 1er janv. 2009 (RO 2009 809).
 
 Personnel du domaine des EPF
 
-n.66 pour des activités au sein des associations
+n.67 pour des activités au sein des associations
 du personnel
 
 jusqu’à 30 jours
@@ -1652,9 +1655,9 @@ activités en question ne peuvent se dérouler durant les loisirs ou dans le cad
 d’horaires flexibles. En font partie les visites chez le médecin, les thérapies et les
 convocations par un service administratif pour une affaire non privée.
 4 Aucun congé payé n’est accordé pour le règlement d’affaires privées.
-5 …67
+5 …68
 
-Art. 52a68
+Art. 52a69
 
 Congé non payé ou partiellement payé
 (art. 17 et 31, al. 5, LPers)
@@ -1682,9 +1685,9 @@ la couverture des risques de décès et d’invalidité.
 Les cotisations dues par le collaborateur durant son congé sont déduites de son
 salaire dès la reprise du travail.
 
-66
 67
 68
+69
 
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par
 le CF le 18 fév. 2009 et en vigueur depuis le 1er janv. 2009 (RO 2009 809).
@@ -1766,7 +1769,7 @@ que le nombre d’heures reportées sur l’année suivante n’excède pas 100.
 6 La non-rétribution des heures d’appoint et des heures supplémentaires peut être
 
 prévue dans le contrat de travail des cadres.
-Art. 5669
+Art. 5670
 
 Activités exercées en dehors des rapports de travail
 (art. 23 LPers)
@@ -1807,7 +1810,7 @@ s’il s’agit d’un siège dans un conseil d’administration.
 
 l’activité, à l’autorité compétente. Elle précise:
 
-69
+70
 
 a.
 
@@ -1832,7 +1835,7 @@ le CF le 18 fév. 2009 et en vigueur depuis le 1er janv. 2009 (RO 2009 809).
 25
 
 172.220.113
-Art. 56a70
+Art. 56a71
 
 Personnel fédéral
 
@@ -1860,8 +1863,8 @@ qu’ils auraient faites dans l’exercice de leur mandat ou de leurs fonctions 
 rapportent à leurs activités professionnelles, que lorsqu’ils y ont été autorisés par le
 service compétent.
 
-Chapitre 5a Manquement aux obligations professionnelles71
-Art. 5872
+Chapitre 5a Manquement aux obligations professionnelles72
+Art. 5873
 
 Enquête administrative
 (art. 25 LPers)
@@ -1869,8 +1872,8 @@ Enquête administrative
 Lorsqu’il y a lieu d’établir si un état de fait exige une intervention d’office pour
 sauvegarder l’intérêt public, le service compétent selon l’art. 2 ouvre une enquête
 administrative. Les art. 27a à 27j de l’ordonnance du 25 novembre 1998 sur
-l’organisation du gouvernement et de l’administration73 s’appliquent par analogie.
-Art. 58a74
+l’organisation du gouvernement et de l’administration74 s’appliquent par analogie.
+Art. 58a75
 
 Enquête disciplinaire
 (art. 25 LPers)
@@ -1881,11 +1884,11 @@ personne qui en sera chargée. Il peut confier l’enquête à des personnes ext
 au domaine des EPF.
 2 L’enquête disciplinaire cesse dès que les rapports de travail prennent fin.
 
-70
 71
 72
 73
 74
+75
 
 26
 
@@ -1907,7 +1910,7 @@ Personnel du domaine des EPF
 
 compétent selon l’art. 2 peut, sur la base des résultats de l’enquête, ordonner les
 mesures suivantes en cas de manquement aux obligations professionnelles:
-a.75 par négligence: blâme ou changement du domaine d’activité;
+a.76 par négligence: blâme ou changement du domaine d’activité;
 b.
 
 intentionnellement ou par négligence grave: outre les mesures prévues à la
@@ -1924,7 +1927,7 @@ du manquement aux obligations professionnelles, mais au plus tard trois ans apr�
 dernier manquement aux dites obligations. La prescription est suspendue pendant la
 durée de la procédure pénale engagée en raison du même fait ou jusqu’à droit connu
 sur les recours exercés dans la procédure d’enquête disciplinaire.
-Art. 58b76
+Art. 58b77
 
 Transmission du dossier au Ministère public de la Confédération
 (art. 25 LPers)
@@ -1945,14 +1948,14 @@ Compétences
 
 1 Les deux EPF et les instituts de recherche veillent au respect des dispositions pré-
 
-vues par la loi fédérale du 19 juin 1992 sur la protection des données (LPD)77 et
+vues par la loi fédérale du 19 juin 1992 sur la protection des données (LPD)78 et
 l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données
-(OLPD)78.
+(OLPD)79.
 
-75
 76
 77
 78
+79
 
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par
 le CF le 18 fév. 2009 et en vigueur depuis le 1er janv. 2009 (RO 2009 809).
@@ -1999,7 +2002,7 @@ ou les associations du personnel qui les représentent sont consultés.
 4 Les deux EPF et les instituts de recherche sont tenus de déclarer tous leurs fichiers,
 
 avant qu’ils soient rendus publics, au Préposé fédéral à la protection des données et
-à la transparence79 pour enregistrement (art. 11 LPD, art. 3 OLPD).
+à la transparence80 pour enregistrement (art. 11 LPD, art. 3 OLPD).
 Art. 60
 
 Principes de traitement
@@ -2019,7 +2022,7 @@ l’exige et si les personnes concernées y ont consenti par écrit.
 al. 2. Les fichiers manuels doivent être conservés sous clé.
 5 Les délais suivants sont applicables pour la conservation des données:
 
-79
+80
 
 28
 
@@ -2050,7 +2053,7 @@ Personnel du domaine des EPF
 
 172.220.113
 
-6 Après expiration du délai de conservation, les art. 21 et 22 LPD80 doivent être
+6 Après expiration du délai de conservation, les art. 21 et 22 LPD81 doivent être
 appliqués. Dans certains cas particuliers, le Conseil des EPF peut, à la demande du
 service compétent, proroger les délais prévus à l’al. 5.
 7 Les deux EPF et les instituts de recherche règlent les cas particuliers pour leur per-
@@ -2065,7 +2068,7 @@ nécessaires à la mise à jour des comptes individuels du personnel;
 
 b.
 
-... 81
+... 82
 
 c.
 
@@ -2098,8 +2101,8 @@ tiers que si l’employé a donné préalablement son consentement. Si l’emplo
 donne pas son consentement, l’autorisation de communiquer des données relatives à
 sa santé relève du Conseil des EPF.
 
-80
 81
+82
 
 RS 235.1
 Abrogée par le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le
@@ -2115,7 +2118,7 @@ Section 2
 
 Recours
 
-Art. 6282
+Art. 6283
 
 Organe interne de recours et procédure
 (art. 35, al. 1, LPers)
@@ -2126,14 +2129,14 @@ les EPF et les établissements de recherche est la Commission de recours interne
 EPF.
 2 Les décisions du Conseil des EPF et de la Commission de recours interne des EPF
 
-peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral. 83
+peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral. 84
 Art. 63
 
 Prescription
 (art. 34 LPers)
 
 Les délais de prescription pour des prétentions qui découlent des rapports de travail
-se fondent sur les art. 127 et 128 du code des obligations84.
+se fondent sur les art. 127 et 128 du code des obligations85.
 
 Section 3
 
@@ -2147,26 +2150,25 @@ Sont abrogés:
 1.
 
 l’ordonnance du 25 février 1987 sur des rapports de service spéciaux dans
-les écoles polytechniques fédérales et leurs établissements annexes85,
+les écoles polytechniques fédérales et leurs établissements annexes86,
 
 2.
 
-l’ordonnance du 23 janvier 1991 sur les assistants des EPF86,
+l’ordonnance du 23 janvier 1991 sur les assistants des EPF87,
 
 3.
 
 le règlement du 14 novembre 1969 concernant l’engagement d’assistants aux
-écoles polytechniques fédérales87,
+écoles polytechniques fédérales88,
 
 4.
 
 l’ordonnance du 31 mars 1993 sur la nomination des agents du domaine des
-EPF88.
+EPF89.
 
-5.89 l’ordonnance du 19 septembre 2002 relative à l’assurance des employés du
-domaine des EPF dans la Caisse fédérale de pensions PUBLICA90.
+5.90 l’ordonnance du 19 septembre 2002 relative à l’assurance des employés du
+domaine des EPF dans la Caisse fédérale de pensions PUBLICA91.
 
-82
 83
 84
 85
@@ -2175,6 +2177,7 @@ domaine des EPF dans la Caisse fédérale de pensions PUBLICA90.
 88
 89
 90
+91
 
 30
 
@@ -2200,48 +2203,9 @@ Art. 65
 Modification du droit en vigueur
 
 Les ordonnances ci-après sont modifiées comme suit:
-1. Ordonnance du 14 mai 1998 sur l’organisation de l’EPFZ91
-Art. 4, al. 2, let. f
-…
-2. Ordonnance du 23 septembre 1993 sur l’organisation de l’EPFL92
-Art. 4, al. 2, let. e
-…
-3. Ordonnance du 11 novembre 1999 sur l’organisation de IFAEPE93
-Art. 4, let. a
-…
-4. Ordonnance du 19 mars 1998 sur l’organisation du FNP94
-Art. 3, al. 3
-…
-5. Ordonnance du 23 septembre 1993 sur l’organisation du LFEM95
-Art. 3, al. 3
-…
-6. Ordonnance du 17 septembre 1998 sur l’organisation de l’IPS96
-Art. 3, al. 3
-…
-Art. 4, al. 2
-Abrogé
+...92
 
-91
-92
-93
-94
-95
-96
-
-[RO 1999 1178 2694 2473, 2001 2447, 2002 4001, 2003 275. RO 2004 825]
-[RO 1993 2957, 2000 1159 , 2001 1789 art. 65 ch. 2. RO 2002 60 art. 18]
-[RO 2001 2553. RO 2004 4245]
-[RO 1998 1786, 2001 1789 art. 65 ch. 4. RO 2006 2399]
-[RO 1993 2908, 2001 1789 art. 65 ch. 5. RO 2002 1355 art. 6]
-[RO 1999 863, 2001 1789 art. 65 ch. 6, 2002 2545. RO 2004 1797]
-
-31
-
-172.220.113
-
-Personnel fédéral
-
-Section 3a97
+Section 3a93
 Disposition transitoire de la modification du 29 juin 2005
 Art. 65a
 1 Les salaires en vigueur sont transférés à montant égal dans le nouveau système,
@@ -2270,12 +2234,14 @@ Entrée en vigueur
 Art. 66
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-97
+92
+93
 
-32
-
+Les modifications peuvent être consultées au RO 2001 1789.
 Introduite par le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le Conseil
 fédéral le 23 sept. 2005 et en vigueur depuis le 1er janv. 2006 (RO 2005 4795).
+
+31
 
 Types de Fonction
 
@@ -2301,7 +2267,7 @@ Profil d'exigence IV
 2043/3043/4043-09
 2044/3044/4044-10
 
-33
+32
 
 3
 
@@ -2355,10 +2321,10 @@ Echelon fonctionnel
 
 15
 
-Annexe 198
+Annexe 194
 (art. 25, al. 1)
 
-172.220.113
+Personnel fédéral
 
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le Conseil fédéral le 23 sept. 2005 et en vigueur depuis le 1er janv. 2006
 (RO 2005 4795).
@@ -2373,7 +2339,7 @@ Profil d'exigence III
 2022/3022/4022-04
 2023/3023/4023-05
 
-98
+94
 
 Collaborateurs soutien I
 Profil d'exigence I
@@ -2452,7 +2418,7 @@ Code
 
 Grille des fonctions EPF
 
-Personnel du domaine des EPF
+172.220.113
 
 Chef d'unité
 Profil d'exigence I
@@ -2500,7 +2466,7 @@ Profil d'exigence III
 6032-14
 6033-15
 
-34
+33
 
 Spécialiste de domaine (projets / conduite de personnel)
 Profil d'exigence I
@@ -2530,7 +2496,7 @@ Code
 5012-05
 5013-06
 
-172.220.113
+Personnel du domaine des EPF
 
 1
 
@@ -2594,11 +2560,11 @@ Echelon fonctionnel
 
 15
 
-Personnel fédéral
+172.220.113
 
-35
+34
 
-99
+95
 
 0
 1
@@ -2617,281 +2583,265 @@ Personnel fédéral
 14
 15
 
-64 247
-65 531
-66 816
-68 101
-69 386
-70 671
-71 635
-72 599
-73 562
-74 526
-75 490
-76 132
-76 775
-77 417
-78 060
-78 702
+64 632
+65 925
+67 217
+68 510
+69 803
+71 095
+72 065
+73 034
+74 004
+74 973
+75 943
+76 589
+77 235
+77 882
+78 528
+79 174
 
-69 580
-70 972
-72 363
-73 755
-75 147
-76 538
-77 582
-78 626
-79 669
-80 713
-81 757
-82 453
-83 148
-83 844
-84 540
-85 236
+69 998
+71 398
+72 798
+74 198
+75 597
+76 997
+78 047
+79 097
+80 147
+81 197
+82 247
+82 947
+83 647
+84 347
+85 047
+85 747
 
 3
 
-75 390
-76 897
-78 405
-79 913
-81 421
-82 929
-84 059
-85 190
-86 321
-87 452
-88 583
-89 337
-90 091
-90 844
-91 598
-92 352
+5
+
+75 842 82 212
+77 359 83 857
+78 876 85 501
+80 392 87 145
+81 909 88 789
+83 426 90 433
+84 564 91 667
+85 701 92 900
+86 839 94 133
+87 977 95 366
+89 114 96 599
+89 873 97 422
+90 631 98 244
+91 389 99 066
+92 148 99 888
+92 906 100 710
 
 4
 
-81 722
-83 356
-84 991
-86 625
-88 260
-89 894
-91 120
-92 346
-93 572
-94 797
-96 023
-96 840
-97 658
-98 475
-99 292
-100 109
-
-5
-
-88 792
-90 567
-92 343
-94 119
-95 895
-97 671
-99 003
-100 334
-101 666
-102 998
-104 330
-105 218
-106 106
-106 994
-107 882
-108 770
+89 324
+91 111
+92 897
+94 684
+96 470
+98 257
+99 597
+100 936
+102 276
+103 616
+104 956
+105 849
+106 743
+107 636
+108 529
+109 422
 
 6
 
-96 871
-98 808
-100 746
-102 683
-104 621
-106 558
-108 011
-109 464
-110 917
-112 370
-113 824
-114 792
-115 761
-116 730
-117 698
-118 667
+97 452
+99 401
+101 350
+103 299
+105 248
+107 198
+108 659
+110 121
+111 583
+113 045
+114 506
+115 481
+116 456
+117 430
+118 405
+119 379
 
 7
 
-106 317
-108 443
-110 569
-112 696
-114 822
-116 948
-118 543
-120 138
-121 733
-123 327
-124 922
-125 985
-127 048
-128 112
-129 175
-130 238
+106 955
+109 094
+111 233
+113 372
+115 511
+117 650
+119 254
+120 859
+122 463
+124 067
+125 672
+126 741
+127 811
+128 880
+129 950
+131 019
 
 8
 
-117 585
-119 937
-122 289
-124 641
-126 992
-129 344
-131 108
-132 872
-134 635
-136 399
-138 163
-139 339
-140 515
-141 691
-142 866
-144 042
+118 291
+120 657
+123 023
+125 388
+127 754
+130 120
+131 894
+133 669
+135 443
+137 218
+138 992
+140 175
+141 358
+142 541
+143 724
+144 906
 
 9
 
-131 638
-134 270
-136 903
-139 536
-142 169
-144 801
-146 776
-148 750
-150 725
-152 700
-154 674
-155 990
-157 307
-158 623
-159 940
-161 256
+132 427
+135 076
+137 724
+140 373
+143 022
+145 670
+147 656
+149 643
+151 629
+153 616
+155 602
+156 926
+158 251
+159 575
+160 899
+162 223
 
 10
 
-149 803
-152 799
-155 795
-158 791
-161 787
-164 783
-167 030
-169 277
-171 524
-173 771
-176 018
-177 516
-179 014
-180 512
-182 010
-183 508
+150 702
+153 716
+156 730
+159 744
+162 758
+165 772
+168 032
+170 293
+172 553
+174 814
+177 074
+178 581
+180 088
+181 595
+183 102
+184 609
 
 11
 
-173 997
-177 477
-180 956
-184 436
-187 916
-191 396
-194 006
-196 616
-199 226
-201 836
-204 446
-206 186
-207 926
-209 666
-211 406
-213 146
+175 041
+178 541
+182 042
+185 543
+189 044
+192 545
+195 170
+197 796
+200 421
+203 047
+205 673
+207 423
+209 173
+210 924
+212 674
+214 425
 
 12
 
-207 056
-211 197
-215 338
-219 479
-223 620
-227 761
-230 867
-233 973
-237 079
-240 185
-243 290
-245 361
-247 432
-249 502
-251 573
-253 643
+208 298
+212 464
+216 630
+220 796
+224 962
+229 128
+232 252
+235 377
+238 501
+241 626
+244 750
+246 833
+248 916
+250 999
+253 082
+255 165
 
 13
 
 15
 
-253 333
-258 399
-263 466
-268 532
-273 599
+254 853
+259 950
+265 047
+270 144
+275 241
 Ces
-278 666
+280 338
 salaires
-282 466
+284 161
 sont
-286 266 fixés
+fixés
+287 983
 par le
-290 066 Conseil
-293 866 fédéral
-297 666
-300 199
-302 732
-305 266
-307 799
-310 332
+291 806 Conseil
+295 629 fédéral
+299 452
+302 000
+304 549
+307 097
+309 646
+312 194
 
 14
 
-Annexe 299
+Annexe 295
 (art. 26, al. 1, 28, al. 1, et 30, al. 3)
 
-172.220.113
+Personnel fédéral
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009 et en vigueur depuis le 1er janv. 2009
-(RO 2009 809).
+Nouvelle teneur selon le ch. II de l'O du Conseil des EPF du 10 déc. 2009, approuvée par le CF le 17 fév. 2010 et en vigueur depuis le 1er janv. 2010
+(RO 2010 801).
 
-59 351
-60 538
-61 725
-62 912
-64 099
-65 286
-66 177
-67 067
-67 957
-68 847
-69 738
-70 331
-70 925
-71 518
-72 112
-72 705
+59 707
+60 902
+62 096
+63 290
+64 484
+65 678
+66 574
+67 469
+68 365
+69 261
+70 156
+70 753
+71 350
+71 947
+72 544
+73 142
 
 Nombre
 Echelon fonctionnel
@@ -2900,11 +2850,278 @@ d’expérience
 1
 2
 
-Salaires pour la note «A»
+Salaires pour la note «a.»
 
-Echelle salariale du domaine des EPF 2009
+Echelle salariale 2010 du domaine des EPF
+
+172.220.113
+
+35
+
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+
+55 813
+56 930
+58 046
+59 162
+60 278
+61 395
+62 232
+63 069
+63 906
+64 744
+65 581
+66 139
+66 697
+67 255
+67 813
+68 371
+
+60 417
+61 625
+62 834
+64 042
+65 250
+66 459
+67 365
+68 271
+69 177
+70 084
+70 990
+71 594
+72 198
+72 802
+73 407
+74 011
+
+Nombre
+Echelon fonctionnel
+d’années
+d’expérience
+1
+2
+
+Salaires pour la note «b.»
 
 Personnel du domaine des EPF
+
+3
+
+65 433
+66 741
+68 050
+69 359
+70 667
+71 976
+72 957
+73 939
+74 920
+75 902
+76 883
+77 538
+78 192
+78 846
+79 501
+80 155
+
+4
+
+70 896
+72 314
+73 732
+75 149
+76 567
+77 985
+79 049
+80 112
+81 176
+82 239
+83 302
+84 011
+84 720
+85 429
+86 138
+86 847
+
+5
+
+6
+
+7
+
+76 851 83 499 91 097
+78 388 85 169 92 919
+79 925 86 839 94 741
+81 462 88 509 96 563
+82 999 90 179 98 384
+84 536 91 849 100 206
+85 688 93 101 101 573
+86 841 94 354 102 939
+87 994 95 606 104 306
+89 147 96 859 105 672
+90 299 98 111 107 039
+91 068 98 946 107 950
+91 836 99 781 108 861
+92 605 100 616 109 772
+93 373 101 451 110 683
+94 142 102 286 111 593
+
+8
+
+99 979
+101 979
+103 978
+105 978
+107 978
+109 977
+111 477
+112 977
+114 476
+115 976
+117 476
+118 475
+119 475
+120 475
+121 475
+122 475
+
+9
+
+110 576
+112 788
+114 999
+117 211
+119 422
+121 634
+123 293
+124 951
+126 610
+128 269
+129 927
+131 033
+132 139
+133 245
+134 350
+135 456
+
+10
+
+123 791
+126 267
+128 742
+131 218
+133 694
+136 170
+138 027
+139 884
+141 740
+143 597
+145 454
+146 692
+147 930
+149 168
+150 406
+151 644
+
+11
+
+140 873
+143 691
+146 508
+149 326
+152 143
+154 961
+157 074
+159 187
+161 300
+163 413
+165 526
+166 935
+168 344
+169 752
+171 161
+172 570
+
+12
+
+163 625
+166 897
+170 170
+173 442
+176 715
+179 987
+182 442
+184 896
+187 350
+189 805
+192 259
+193 895
+195 532
+197 168
+198 804
+200 440
+
+13
+
+194 713
+198 608
+202 502
+206 396
+210 290
+214 185
+217 105
+220 026
+222 947
+225 868
+228 788
+230 735
+232 683
+234 630
+236 577
+238 524
+
+15
+
+238 232
+242 996
+247 761
+252 526
+257 290
+Ces
+262 055
+salaires
+265 628
+sont
+fixés
+269 202
+par le
+272 775 Conseil
+276 349 fédéral
+279 922
+282 305
+284 687
+287 069
+289 452
+291 834
+
+14
+
+172.220.113
 
 36
 
@@ -2925,39 +3142,39 @@ Personnel du domaine des EPF
 14
 15
 
-55 481
-56 590
-57 700
-58 809
-59 919
-61 029
-61 861
-62 693
-63 525
-64 357
-65 190
-65 744
-66 299
-66 854
-67 409
-67 964
+51 919
+52 958
+53 996
+55 035
+56 073
+57 111
+57 890
+58 669
+59 448
+60 227
+61 005
+61 525
+62 044
+62 563
+63 082
+63 601
 
-60 057
-61 258
-62 459
-63 660
-64 861
-66 062
-66 963
-67 864
-68 765
-69 666
-70 566
-71 167
-71 768
-72 368
-72 969
-73 569
+56 202
+57 326
+58 450
+59 574
+60 698
+61 822
+62 665
+63 508
+64 351
+65 194
+66 037
+66 599
+67 161
+67 723
+68 285
+68 847
 
 Nombre
 Echelon fonctionnel
@@ -2966,241 +3183,242 @@ d’expérience
 1
 2
 
-Salaires pour la note «B»
+Salaires pour la note «c.»
 
 172.220.113
 
 3
 
-65 042
-66 343
-67 644
-68 945
-70 246
-71 547
-72 522
-73 498
-74 474
-75 449
-76 425
-77 075
-77 726
-78 376
-79 026
-79 677
+60 868
+62 085
+63 302
+64 520
+65 737
+66 954
+67 867
+68 780
+69 693
+70 606
+71 519
+72 128
+72 737
+73 345
+73 954
+74 563
 
 4
 
-70 473
-71 882
-73 292
-74 701
-76 111
-77 520
-78 577
-79 634
-80 691
-81 748
-82 806
-83 510
-84 215
-84 920
-85 625
-86 329
+65 949
+67 268
+68 587
+69 906
+71 225
+72 544
+73 534
+74 523
+75 512
+76 501
+77 491
+78 150
+78 810
+79 469
+80 129
+80 788
 
 5
 
-76 392
-77 920
-79 448
-80 976
-82 504
-84 031
-85 177
-86 323
-87 469
-88 615
-89 761
-90 525
-91 289
-92 053
-92 817
-93 580
+71 489
+72 919
+74 348
+75 778
+77 208
+78 638
+79 710
+80 782
+81 855
+82 927
+83 999
+84 714
+85 429
+86 144
+86 859
+87 574
 
 6
 
-83 001
-84 661
-86 321
-87 981
-89 641
-91 301
-92 546
-93 791
-95 036
-96 281
-97 526
-98 356
-99 186
-100 016
-100 846
-101 676
+77 673
+79 227
+80 780
+82 334
+83 887
+85 441
+86 606
+87 771
+88 936
+90 101
+91 266
+92 043
+92 820
+93 596
+94 373
+95 150
 
 7
 
-90 553
-92 364
-94 176
-95 987
-97 798
-99 609
-100 967
-102 325
-103 684
-105 042
-106 400
-107 306
-108 211
-109 117
-110 022
-110 928
+84 741
+86 436
+88 131
+89 826
+91 520
+93 215
+94 486
+95 757
+97 029
+98 300
+99 571
+100 418
+101 266
+102 113
+102 960
+103 808
 
 8
 
-99 383
-101 371
-103 358
-105 346
-107 334
-109 321
-110 812
-112 303
-113 794
-115 284
-116 775
-117 769
-118 763
-119 757
-120 750
-121 744
+93 004
+94 864
+96 724
+98 584
+100 444
+102 304
+103 699
+105 095
+106 490
+107 885
+109 280
+110 210
+111 140
+112 070
+113 000
+113 930
 
 9
 
-109 917
-112 115
-114 314
-116 512
-118 710
-120 909
-122 557
-124 206
-125 855
-127 504
-129 152
-130 251
-131 351
-132 450
-133 549
-134 648
+102 862
+104 919
+106 976
+109 033
+111 091
+113 148
+114 691
+116 234
+117 777
+119 320
+120 863
+121 891
+122 920
+123 948
+124 977
+126 006
 
 10
 
-123 052
-125 514
-127 975
-130 436
-132 897
-135 358
-137 203
-139 049
-140 895
-142 741
-144 587
-145 817
-147 048
-148 278
-149 509
-150 739
+115 154
+117 457
+119 760
+122 063
+124 367
+126 670
+128 397
+130 124
+131 852
+133 579
+135 306
+136 458
+137 609
+138 761
+139 912
+141 064
 
 11
 
-140 033
-142 834
-145 634
-148 435
-151 236
-154 036
-156 137
-158 237
-160 338
-162 438
-164 539
-165 939
-167 339
-168 740
-170 140
-171 540
+131 045
+133 666
+136 287
+138 908
+141 528
+144 149
+146 115
+148 081
+150 046
+152 012
+153 978
+155 288
+156 599
+157 909
+159 220
+160 530
 
 12
 
-162 649
-165 902
-169 155
-172 408
-175 661
-178 914
-181 354
-183 793
-186 233
-188 673
-191 113
-192 739
-194 366
-195 992
-197 619
-199 245
+152 209
+155 253
+158 298
+161 342
+164 386
+167 430
+169 713
+171 996
+174 280
+176 563
+178 846
+180 368
+181 890
+183 412
+184 934
+186 456
 
 13
 
-193 552
-197 423
-201 294
-205 165
-209 036
-212 907
-215 811
-218 714
-221 617
-224 520
-227 424
-229 359
-231 295
-233 230
-235 166
-237 101
+181 129
+184 751
+188 374
+191 996
+195 619
+199 242
+201 959
+204 675
+207 392
+210 109
+212 826
+214 638
+216 449
+218 260
+220 071
+221 883
 
 15
 
-236 811
-241 547
-246 283
-251 019
-255 756
+221 611
+226 043
+230 475
+234 908
+239 340
 Ces
-260 492
+243 772
 salaires
-264 044
+247 096
 sont
-267 596 fixés
+fixés
+250 420
 par le
-271 148 Conseil
-274 701 fédéral
-278 253
-280 621
-282 989
-285 357
-287 725
-290 093
+253 744 Conseil
+257 069 fédéral
+260 393
+262 609
+264 825
+267 041
+269 257
+271 473
 
 14
 
@@ -3225,39 +3443,39 @@ Personnel fédéral
 14
 15
 
-51 610
-52 642
-53 674
-54 706
-55 739
-56 771
-57 545
-58 319
-59 093
-59 867
-60 642
-61 158
-61 674
-62 190
-62 706
-63 222
+48 025
+48 986
+49 947
+50 907
+51 868
+52 828
+53 548
+54 269
+54 989
+55 710
+56 430
+56 910
+57 390
+57 871
+58 351
+58 831
 
-55 867
-56 984
-58 101
-59 219
-60 336
-61 453
-62 291
-63 129
-63 967
-64 805
-65 643
-66 202
-66 761
-67 319
-67 878
-68 437
+51 987
+53 026
+54 066
+55 106
+56 146
+57 185
+57 965
+58 745
+59 525
+60 305
+61 084
+61 604
+62 124
+62 644
+63 164
+63 684
 
 Nombre
 Echelon fonctionnel
@@ -3266,241 +3484,242 @@ d’expérience
 1
 2
 
-Salaires pour la note «C»
+Salaires pour la note «d.»
 
 Personnel du domaine des EPF
 
 3
 
-60 505
-61 715
-62 925
-64 135
-65 345
-66 555
-67 463
-68 370
-69 278
-70 185
-71 093
-71 698
-72 303
-72 908
-73 513
-74 118
+56 302
+57 429
+58 555
+59 681
+60 807
+61 933
+62 777
+63 622
+64 466
+65 311
+66 155
+66 718
+67 281
+67 844
+68 408
+68 971
 
 4
 
-65 556
-66 867
-68 178
-69 490
-70 801
-72 112
-73 095
-74 078
-75 062
-76 045
-77 028
-77 684
-78 340
-78 995
-79 651
-80 306
+61 003
+62 223
+63 443
+64 663
+65 884
+67 104
+68 019
+68 934
+69 849
+70 764
+71 679
+72 289
+72 899
+73 509
+74 119
+74 729
 
 5
 
-71 063
-72 484
-73 905
-75 326
-76 748
-78 169
-79 235
-80 301
-81 367
-82 433
-83 498
-84 209
-84 920
-85 630
-86 341
-87 052
+66 127
+67 450
+68 772
+70 095
+71 417
+72 740
+73 732
+74 724
+75 716
+76 708
+77 700
+78 361
+79 022
+79 683
+80 345
+81 006
 
 6
 
-77 210
-78 754
-80 298
-81 843
-83 387
-84 931
-86 089
-87 247
-88 405
-89 564
-90 722
-91 494
-92 266
-93 038
-93 810
-94 582
+71 848
+73 285
+74 722
+76 159
+77 596
+79 033
+80 110
+81 188
+82 266
+83 343
+84 421
+85 140
+85 858
+86 577
+87 295
+88 014
 
 7
 
-84 236
-85 920
-87 605
-89 290
-90 975
-92 659
-93 923
-95 186
-96 450
-97 713
-98 977
-99 819
-100 662
-101 504
-102 346
-103 189
+78 386
+79 953
+81 521
+83 089
+84 656
+86 224
+87 400
+88 576
+89 751
+90 927
+92 103
+92 887
+93 671
+94 455
+95 238
+96 022
 
 8
 
-92 449
-94 298
-96 147
-97 996
-99 845
-101 694
-103 081
-104 468
-105 854
-107 241
-108 628
-109 552
-110 477
-111 401
-112 326
-113 250
+86 029
+87 749
+89 470
+91 190
+92 911
+94 632
+95 922
+97 212
+98 503
+99 793
+101 084
+101 944
+102 804
+103 665
+104 525
+105 385
 
 9
 
-102 248
-104 293
-106 338
-108 383
-110 428
-112 473
-114 007
-115 541
-117 074
-118 608
-120 142
-121 164
-122 187
-123 209
-124 232
-125 254
+95 147
+97 050
+98 953
+100 856
+102 759
+104 662
+106 089
+107 516
+108 943
+110 371
+111 798
+112 749
+113 701
+114 652
+115 604
+116 555
 
 10
 
-114 467
-116 757
-119 046
-121 335
-123 625
-125 914
-127 631
-129 348
-131 065
-132 782
-134 499
-135 644
-136 789
-137 933
-139 078
-140 223
+106 518
+108 648
+110 778
+112 909
+115 039
+117 169
+118 767
+120 365
+121 963
+123 560
+125 158
+126 223
+127 289
+128 354
+129 419
+130 484
 
 11
 
-130 263
-132 869
-135 474
-138 079
-140 684
-143 290
-145 244
-147 198
-149 151
-151 105
-153 059
-154 362
-155 665
-156 967
-158 270
-159 573
+121 217
+123 641
+126 065
+128 489
+130 914
+133 338
+135 156
+136 975
+138 793
+140 611
+142 429
+143 642
+144 854
+146 066
+147 278
+148 490
 
 12
 
-151 301
-154 327
-157 353
-160 379
-163 405
-166 432
-168 701
-170 971
-173 240
-175 510
-177 779
-179 292
-180 805
-182 318
-183 831
-185 344
+140 793
+143 609
+146 425
+149 241
+152 057
+154 873
+156 985
+159 097
+161 209
+163 320
+165 432
+166 840
+168 248
+169 656
+171 064
+172 472
 
 13
 
-180 048
-183 649
-187 250
-190 851
-194 452
-198 053
-200 754
-203 455
-206 155
-208 856
-211 557
-213 357
-215 158
-216 958
-218 759
-220 559
+167 544
+170 895
+174 246
+177 597
+180 948
+184 298
+186 812
+189 325
+191 838
+194 351
+196 864
+198 540
+200 215
+201 891
+203 566
+205 241
 
 15
 
-220 289
-224 695
-229 101
-233 506
-237 912
+204 990
+209 090
+213 190
+217 289
+221 389
 Ces
-242 318
+225 489
 salaires
-245 622
+228 564
 sont
-248 927 fixés
+fixés
+231 639
 par le
-252 231 Conseil
-255 535 fédéral
-258 840
-261 043
-263 246
-265 448
-267 651
-269 854
+234 714 Conseil
+237 788 fédéral
+240 863
+242 913
+244 963
+247 013
+249 063
+251 113
 
 14
 
@@ -3508,306 +3727,6 @@ par le
 
 38
 
-0
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-
-47 739
-48 694
-49 649
-50 603
-51 558
-52 513
-53 229
-53 945
-54 661
-55 377
-56 093
-56 571
-57 048
-57 526
-58 003
-58 480
-
-51 677
-52 710
-53 744
-54 777
-55 811
-56 844
-57 619
-58 395
-59 170
-59 945
-60 720
-61 237
-61 754
-62 270
-62 787
-63 304
-
-Nombre
-Echelon fonctionnel
-d’années
-d’expérience
-1
-2
-
-Salaires pour la note «D»
-
-172.220.113
-
-3
-
-55 967
-57 086
-58 205
-59 325
-60 444
-61 563
-62 403
-63 242
-64 082
-64 921
-65 761
-66 321
-66 880
-67 440
-68 000
-68 559
-
-4
-
-60 639
-61 852
-63 065
-64 278
-65 491
-66 703
-67 613
-68 523
-69 432
-70 342
-71 251
-71 858
-72 464
-73 071
-73 677
-74 283
-
-5
-
-65 733
-67 048
-68 362
-69 677
-70 991
-72 306
-73 292
-74 278
-75 264
-76 250
-77 236
-77 893
-78 551
-79 208
-79 865
-80 523
-
-6
-
-71 419
-72 848
-74 276
-75 704
-77 133
-78 561
-79 632
-80 704
-81 775
-82 846
-83 918
-84 632
-85 346
-86 060
-86 774
-87 489
-
-7
-
-77 918
-79 476
-81 035
-82 593
-84 151
-85 710
-86 879
-88 047
-89 216
-90 385
-91 554
-92 333
-93 112
-93 891
-94 670
-95 450
-
-8
-
-85 516
-87 226
-88 936
-90 647
-92 357
-94 067
-95 350
-96 633
-97 915
-99 198
-100 481
-101 336
-102 191
-103 046
-103 901
-104 757
-
-9
-
-94 580
-96 471
-98 363
-100 254
-102 146
-104 038
-105 456
-106 875
-108 294
-109 712
-111 131
-112 077
-113 023
-113 968
-114 914
-115 860
-
-10
-
-105 882
-108 000
-110 118
-112 235
-114 353
-116 471
-118 059
-119 647
-121 235
-122 824
-124 412
-125 471
-126 529
-127 588
-128 647
-129 706
-
-11
-
-120 494
-122 903
-125 313
-127 723
-130 133
-132 543
-134 350
-136 158
-137 965
-139 773
-141 580
-142 785
-143 990
-145 195
-146 400
-147 605
-
-12
-
-139 954
-142 753
-145 552
-148 351
-151 150
-153 949
-156 048
-158 148
-160 247
-162 346
-164 446
-165 845
-167 245
-168 644
-170 044
-171 443
-
-13
-
-166 545
-169 876
-173 207
-176 538
-179 868
-183 199
-185 697
-188 196
-190 694
-193 192
-195 690
-197 356
-199 021
-200 686
-202 352
-204 017
-
-15
-
-203 767
-207 843
-211 918
-215 994
-220 069
-Ces
-224 144
-salaires
-227 201
-sont
-230 257 fixés
-par le
-233 314 Conseil
-236 370 fédéral
-239 427
-241 464
-243 502
-245 540
-247 577
-249 615
-
-14
-
-Personnel fédéral
-
-39
-
 *
 
 0
@@ -3827,79 +3746,79 @@ Personnel fédéral
 14
 15
 
-47 487
-48 436
-49 386
-50 336
-51 286
-52 235
-52 948
-53 660
-54 372
-55 084
-55 797
-56 272
-56 746
-57 221
-57 696
-58 171
+47 772
+48 727
+49 682
+50 638
+51 593
+52 549
+53 265
+53 982
+54 698
+55 415
+56 132
+56 609
+57 087
+57 565
+58 042
+58 520
 
 3
 
-51 429
-52 457
-53 486
-54 515
-55 543
-56 572
-57 343
-58 115
-58 886
-59 657
-60 429
-60 943
-61 457
-61 972
-62 486
-63 000
+51 737
+52 772
+53 807
+54 842
+55 876
+56 911
+57 687
+58 463
+59 239
+60 015
+60 791
+61 309
+61 826
+62 344
+62 861
+63 378
 
 4
 
-55 723
-56 837
-57 952
-59 066
-60 181
-61 295
-62 131
-62 967
-63 803
-64 638
-65 474
-66 031
-66 589
-67 146
-67 703
-68 260
+56 057
+57 178
+58 299
+59 420
+60 542
+61 663
+62 504
+63 344
+64 185
+65 026
+65 867
+66 428
+66 988
+67 549
+68 109
+68 670
 
 Salaires inexistants dans le domaine des EPF.
 
 *
 *
 *
-46 500
-47 378
-48 255
-48 913
-49 571
-50 229
-50 887
-51 545
-51 984
-52 423
-52 861
-53 300
-53 739
+46 779
+47 662
+48 545
+49 207
+49 869
+50 531
+51 193
+51 855
+52 296
+52 737
+53 178
+53 620
+54 061
 
 Nombre
 Echelon fonctionnel
@@ -3908,213 +3827,214 @@ d’expérience
 1
 2
 
-Salaires pour la note «E»
+Salaires pour la note «e.»
 
-Personnel du domaine des EPF
+172.220.113
 
 5
 
-60 403
-61 611
-62 819
-64 027
-65 235
-66 443
-67 350
-68 256
-69 162
-70 068
-70 974
-71 578
-72 182
-72 786
-73 390
-73 994
+60 766
+61 981
+63 196
+64 412
+65 627
+66 842
+67 754
+68 665
+69 577
+70 488
+71 400
+72 007
+72 615
+73 223
+73 830
+74 438
 
 6
 
-65 629
-66 941
-68 254
-69 566
-70 879
-72 191
-73 176
-74 160
-75 145
-76 129
-77 114
-77 770
-78 426
-79 082
-79 739
-80 395
+66 022
+67 343
+68 663
+69 984
+71 304
+72 625
+73 615
+74 605
+75 596
+76 586
+77 576
+78 236
+78 897
+79 557
+80 217
+80 877
 
 7
 
-71 600
-73 032
-74 464
-75 896
-77 328
-78 760
-79 834
-80 908
-81 982
-83 056
-84 130
-84 846
-85 562
-86 278
-86 994
-87 710
+72 030
+73 471
+74 911
+76 352
+77 792
+79 233
+80 313
+81 394
+82 474
+83 555
+84 635
+85 356
+86 076
+86 796
+87 516
+88 237
 
 8
 
-78 582
-80 154
-81 725
-83 297
-84 868
-86 440
-87 619
-88 798
-89 976
-91 155
-92 334
-93 120
-93 905
-94 691
-95 477
-96 263
+79 053
+80 634
+82 216
+83 797
+85 378
+86 959
+88 145
+89 330
+90 516
+91 702
+92 888
+93 678
+94 469
+95 259
+96 050
+96 840
 
 9
 
-86 911
-88 649
-90 387
-92 126
-93 864
-95 602
-96 906
-98 209
-99 513
-100 817
-102 120
-102 990
-103 859
-104 728
-105 597
-106 466
+87 432
+89 181
+90 930
+92 678
+94 427
+96 176
+97 487
+98 799
+100 110
+101 422
+102 733
+103 607
+104 482
+105 356
+106 230
+107 105
 
 10
 
-97 297
-99 243
-101 189
-103 135
-105 081
-107 027
-108 486
-109 946
-111 405
-112 865
-114 324
-115 297
-116 270
-117 243
-118 216
-119 189
+97 881
+99 839
+101 796
+103 754
+105 712
+107 669
+109 137
+110 606
+112 074
+113 542
+115 010
+115 989
+116 968
+117 947
+118 926
+119 904
 
 11
 
-110 724
-112 938
-115 153
-117 367
-119 582
-121 796
-123 457
-125 118
-126 779
-128 440
-130 100
-131 208
-132 315
-133 422
-134 529
-135 637
+111 388
+113 616
+115 844
+118 071
+120 299
+122 527
+124 198
+125 869
+127 539
+129 210
+130 881
+131 995
+133 109
+134 223
+135 337
+136 450
 
 12
 
-128 606
-131 178
-133 750
-136 323
-138 895
-141 467
-143 396
-145 325
-147 254
-149 183
-151 112
-152 398
-153 684
-154 970
-156 256
-157 543
+129 378
+131 965
+134 553
+137 140
+139 728
+142 316
+144 256
+146 197
+148 138
+150 078
+152 019
+153 313
+154 606
+155 900
+157 194
+158 488
 
 13
 
-153 041
-156 102
-159 163
-162 224
-165 284
-168 345
-170 641
-172 937
-175 232
-177 528
-179 823
-181 354
-182 884
-184 415
-185 945
-187 475
+153 959
+157 039
+160 118
+163 197
+166 276
+169 355
+171 665
+173 974
+176 284
+178 593
+180 902
+182 442
+183 982
+185 521
+187 061
+188 600
 
 15
 
-187 246
-190 991
-194 736
-198 481
-202 225
+188 369
+192 137
+195 904
+199 671
+203 439
 Ces
-205 970
+207 206
 salaires
-208 779
+210 032
 sont
-211 588 fixés
+fixés
+212 857
 par le
-214 396 Conseil
-217 205 fédéral
-220 014
-221 886
-223 759
-225 631
-227 504
-229 376
+215 683 Conseil
+218 508 fédéral
+221 334
+223 218
+225 101
+226 985
+228 869
+230 752
 
 14
 
-172.220.113
-
-172.220.113
-
 Personnel fédéral
 
-Annexe 3100
+172.220.113
+
+Personnel du domaine des EPF
+
+Annexe 396
 (art. 65a, al. 2)
 
 Calcul de l’expérience utile
@@ -4199,9 +4119,7 @@ No de profil Désignation du profil
 6032-14
 6033-15
 
-100
-
-40
+96
 
 Assistant scientifique
 Coll. scientifique (y.c. profil expérimenté) ou coll. scientifique I profil I
@@ -4433,14 +4351,18 @@ Age minimum
 Introduite par le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le Conseil
 fédéral le 23 sept. 2005 et en vigueur depuis le 1er janv. 2006 (RO 2005 4795).
 
-Personnel du domaine des EPF
+39
 
 172.220.113
-Tableau 2
 
+Personnel fédéral
+
+Tableau 2
 Transformation en expérience utile
 
 *
+
+40
 
 Années
 prof.*
@@ -4515,28 +4437,25 @@ utile
 Calcul des «années professionnelles»:
 Age effectif ./. âge minimum
 
-41
+Personnel du domaine des EPF
 
 172.220.113
+Annexe 497
 
-Personnel fédéral
-
-Annexe 4101
-
-101
-
-42
+97
 
 Introduite par le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le Conseil
 fédéral le 23 sept. 2005 (RO 2005 4795). Abrogée par le ch. II al. 2 de l’O du Conseil des
 EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009 et avec effet au 1er janv. 2009
 (RO 2009 809).
 
+41
+
 172.220.113
 
-Personnel du domaine des EPF
+Personnel fédéral
 
-Annexe 5102
+Annexe 598
 (art. 42a)
 
 Participation de l’employeur au financement
@@ -4549,7 +4468,9 @@ Age de la retraite
 63
 64
 
-102
+98
+
+42
 
 Plan standard
 (échelons fonctionnels)
@@ -4604,11 +4525,3 @@ fonctionnels)
 
 Introduite par le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le CF le
 14 mai 2008 et en vigueur depuis le 1er juillet 2008 (RO 2008 2293).
-
-43
-
-172.220.113
-
-44
-
-Personnel fédéral
