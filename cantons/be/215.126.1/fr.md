@@ -3,387 +3,1028 @@ jurisdiction: "BE"
 number: "215.126.1"
 title: "Einführungsgesetz zum Bundesgesetz vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "fr"
-version: "2009-08-24"
-source: "https://www.lexfind.ch/tolv/121341/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/121374/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21937"
 format: "pdf"
 ---
 
+1
+
 215.126.1
-25 septembre 1988
 
 Loi
 portant introduction à la loi fédérale du 16 décembre 1983 sur
 l'acquisition d'immeubles par des personnes à l'étranger (Li LFAIE)
+du 25.09.1988 (état au 01.01.2010)
+
 Le Grand Conseil du canton de Berne,
-vu l'article 36 de la loi fédérale du 16 décembre 1983 sur l'acquisition d'immeubles par des personnes à
-l'étranger (LFAIE [RS 211.412.41]),
+vu l'article 36 de la loi fédérale du 16 décembre 1983 sur l'acquisition
+d'immeubles par des personnes à l'étranger (LFAIE1)),
 sur proposition du Conseil-exécutif,
 arrête:
-I. Autorités
+
+1 Autorités
 Art. 1
 Autorité de première instance
-1 Le préfet dont le district constitue le lieu de situation d'un immeuble ou de la majeure partie de plusieurs
+1
+Le préfet dont l’arrondissement administratif constitue le lieu de situation d'un
+immeuble ou de la majeure partie de plusieurs immeubles est l'autorité de
+première instance au sens de l'article 15, 1er alinéa, lettre a LFAIE2). *
+2
 
-immeubles est l'autorité de première instance au sens de l'article 15, 1er alinéa, lettre a LFAIE [RS
-211.412.41].
-2 La Direction de l'économie publique tranche les conflits de compétence qui opposent les préfets.
-
-[Teneur du 10. 4. 2008]
-
+La Direction de l'économie publique tranche les conflits de compétence qui
+opposent les préfets. *
 Art. 2
 Autorité habilitée à recourir
-Le service compétent de la Direction de l'économie publique [Teneur du 29. 10 1997] est l'autorité habilitée
-à recourir au sens de l'article 15, 1er alinéa, lettre b LFAIE [RS 211.412.41].
+1
+Le service compétent de la Direction de l'économie publique est l'autorité
+habilitée à recourir au sens de l'article 15, 1er alinéa, lettre b LFAIE 3). *
 Art. 3
 Autorité de recours
-1 Le Tribunal administratif [Teneur du 17. 9. 1992] est l'unique autorité de recours au sens de l'article 15,
+1
+Le Tribunal administratif est l'unique autorité de recours au sens de l'article
+15, 1er alinéa, lettre c LFAIE4). *
+2
 
-1er alinéa, lettre c LFAIE [RS 211.412.41].
-2 ... [Abrogé le 17. 9. 1992]
-3 La procédure de recours est régie par les dispositions de la loi sur la procédure et la juridiction
+1)
 
-administratives [RSB 155.21], pour autant que le droit fédéral n'en dispose pas autrement. [Teneur du 17. 9.
-1992]
+…*
 
+RS 211.412.41
+RS 211.412.41
+3)
+RS 211.412.41
+4)
+RS 211.412.41
+* Tableaux des modifications à la fin du document
+1988 d 226 | f 231
+2)
+
+215.126.1
+
+2
+
+3
+
+La procédure de recours est régie par les dispositions de la loi sur la
+procédure et la juridiction administratives 1), pour autant que le droit fédéral n'en
+dispose pas autrement. *
 Art. 4
 Surveillance
-Les communes surveillent le bon respect des prescriptions et signalent immédiatement toute irrégularité
-au préfet.
+1
+Les communes surveillent le bon respect des prescriptions et signalent
+immédiatement toute irrégularité au préfet.
 Art. 5
 Juge civil et juge pénal
-La compétence du juge civil pour connaître des actions au sens de l'article 26s LFAIE [RS 211.412.41] et
-celle du juge pénal pour connaître des infractions au sens de l'article 28ss LFAIE [RS 211.412.41]
-demeurent réservées.
-II. Motifs d'autorisation, restrictions
+1
+La compétence du juge civil pour connaître des actions au sens de l'article
+26s LFAIE2) et celle du juge pénal pour connaître des infractions au sens de
+l'article 28ss LFAIE3) demeurent réservées.
+
+2 Motifs d'autorisation, restrictions
 Art. 6
 Motifs d'autorisation
-1 L'autorisation est accordée lorsque toutes les conditions énumérées à l'article 8 LFAIE [RS 211.412.41]
+1
+L'autorisation est accordée lorsque toutes les conditions énumérées à l'article
+8 LFAIE4) sont remplies.
+2
 
-sont remplies.
-2 En outre, l'autorisation est accordée lorsque l'immeuble sert de résidence principale à une personne
+En outre, l'autorisation est accordée lorsque l'immeuble sert de résidence
+principale à une personne physique au lieu de son domicile légalement
+constitué et effectif, tant que celui-ci subsiste (art. 9, 1 er al. lettre b LFAIE5)).
+3
 
-physique au lieu de son domicile légalement constitué et effectif, tant que celui-ci subsiste (art. 9, 1er al.
-lettre b LFAIE [RS 211.412.41]).
-3 De plus, dans les communes à vocation touristique, l'acquisition d'un logement de vacances ou d'un
-
-appartement dans un apparthôtel peut être autorisée dans les limites du contingent cantonal (art. 9, 2e al.
-LFAIE).
+De plus, dans les communes à vocation touristique, l'acquisition d'un
+logement de vacances ou d'un appartement dans un apparthôtel peut être
+autorisée dans les limites du contingent cantonal (art. 9, 2e al. LFAIE).
 Art. 7
 Communes à vocation touristique
-1 La Direction de l'économie publique, sur la proposition du conseil communal, détermine en qualité de
+1
+La Direction de l'économie publique, sur la proposition du conseil communal,
+détermine en qualité de dernière instance cantonale quelles sont les
+communes à vocation touristique au sens de l'article 9, 3 e alinéa LFAIE. *
+2
 
-dernière instance cantonale [Teneur du 10. 4. 2008] quelles sont les communes à vocation touristique au
-sens de l'article 9, 3e alinéa LFAIE.
-2 Elle consulte le préfet ainsi que la Direction des travaux publics et demande l'approbation du Conseil
+Elle consulte la Direction des travaux publics, des transports et de l’énergie et
+demande l’approbation du Conseil fédéral. *
 
-fédéral.
+1)
+2)
+3)
+4)
+5)
+
+RSB 155.21
+RS 211.412.41
+RS 211.412.41
+RS 211.412.41
+RS 211.412.41
+
+3
+
+215.126.1
+
 Art. 8
 Publication
-1 La liste des communes à vocation touristique est publiée dans le bulletin des lois.
-2 Elle est en outre publiée une fois par an dans les Feuilles officielles cantonales.
-3 Les communes qui ont introduit le blocage des autorisations seront mentionnées de façon distincte.
+1
+La liste des communes à vocation touristique est publiée dans le bulletin des
+lois.
+2
 
+Elle est en outre publiée une fois par an dans les Feuilles officielles
+cantonales.
+3
+
+Les communes qui ont introduit le blocage des autorisations seront
+mentionnées de façon distincte.
 Art. 9
 Restrictions selon le droit communal
-1 Les communes à vocation touristique peuvent introduire par décision du corps électoral les restrictions
+1
+Les communes à vocation touristique peuvent introduire par décision du
+corps électoral les restrictions prévues à l'article 13, 1 er alinéa LFAIE1),
+notamment un blocage provisoire des autorisations d'acquisition de logements
+de vacances et d'appartements dans un apparthôtel.
+2
 
-prévues à l'article 13, 1er alinéa LFAIE [RS 211.412.41], notamment un blocage provisoire des
-autorisations d'acquisition de logements de vacances et d'appartements dans un apparthôtel.
-2 Les décisions du corps électoral doivent être communiquées au service compétent de la Direction de
+Les décisions du corps électoral doivent être communiquées au service
+compétent de la Direction de l'économie publique. *
+3
 
-l'économie publique [Teneur du 29. 10 1997] .
-3 L'acquisition de logements de vacances ainsi que d'appartements dans des apparthôtels reste soumise
-
-à titre préventif à un blocage des autorisations tant que
+L'acquisition de logements de vacances ainsi que d'appartements dans des
+apparthôtels reste soumise à titre préventif à un blocage des autorisations tant
+que
 a
+b
 
 il n'existe aucune décision entrée en force du corps électoral et
+l'inscription sur la liste des communes à vocation touristique n'est pas
+approuvée par le Conseil fédéral.
 
-b
-
-l'inscription sur la liste des communes à vocation touristique n'est pas approuvée par le Conseil
-fédéral.
-
-III. Contingents d'autorisations
+3 Contingents d'autorisations
 Art. 10
 Généralités
-1 L'autorisation de principe fixe le nombre de logements de vacances ou d'appartements dans un
+1
+L'autorisation de principe fixe le nombre de logements de vacances ou
+d'appartements dans un ensemble de constructions qui peuvent être vendus à
+des personnes à l'étranger.
+2
 
-ensemble de constructions qui peuvent être vendus à des personnes à l'étranger.
-2 Il n'existe aucun droit légal à l'obtention d'une autorisation imputable sur le contingent cantonal; les cas
-
-de rigueur prévus à l'article 8, 3e alinéa LFAIE [RS 211.412.41] sont réservés.
+Il n'existe aucun droit légal à l'obtention d'une autorisation imputable sur le
+contingent cantonal; les cas de rigueur prévus à l'article 8, 3 e alinéa LFAIE2)
+sont réservés.
 Art. 11
 Attribution du contingent
-1 L'attribution du contingent cantonal relève de la compétence du service compétent de la Direction de
+1
+L'attribution du contingent cantonal relève de la compétence du service
+compétent de la Direction de l'économie publique. *
+1)
+2)
 
-l'économie publique [Teneur du 29. 10 1997] .
-2 60 pour cent au maximum du contingent annuel peut être utilisé dans la première moitié de l'année en
+RS 211.412.41
+RS 211.412.41
 
-cours.
-3 L'attribution du contingent dans un cas d'espèce peut être contestée seulement
+215.126.1
 
+4
+
+2
+
+60 pour cent au maximum du contingent annuel peut être utilisé dans la
+première moitié de l'année en cours.
+3
+
+L'attribution du contingent dans un cas d'espèce peut être contestée
+seulement
 a
-
-dans le cadre de l'autorisation de principe ou
-
 b
 
-conjointement avec la décision du préfet, s'il s'agit d'une demande d'autorisation individuelle.
+dans le cadre de l'autorisation de principe ou
+conjointement avec la décision du préfet, s'il s'agit d'une demande
+d'autorisation individuelle.
 
 Art. 12
 Critères d'attribution
-1 Lors de l'attribution du nombre d'unités déterminé par le contingent cantonal, il convient d'observer les
-
-principes suivants:
+1
+Lors de l'attribution du nombre d'unités déterminé par le contingent cantonal,
+il convient d'observer les principes suivants:
 a
-
-le financement doit être garanti,
-
 b
 
-les projets les mieux adaptés au développement du tourisme régional sont prioritaires,
+le financement doit être garanti,
+les projets les mieux adaptés au développement du tourisme régional
+sont prioritaires,
+c
+les projets de construction, d'agrandissement ou de rénovation d'hôtels
+ont la préférence sur les projets de construction d'appartements de
+vacances,
+d
+les projets qui bénéficient d'un permis de construire valable ont la priorité,
+e
+la date de présentation de la requête est retenue comme déterminante
+seulement en dernier ressort et uniquement dans les limites de l'année
+civile correspondante.
+2
+Des autorisations de principe ne peuvent être délivrées qu'à des maîtres
+d'ouvrage suisses.
+Art. 13
+Echéance de l'autorisation de principe
+1
+Les autorisations de principe entrées en force ont une durée de validité de
+cinq ans au maximum.
+2
+
+Sur demande et pour des motifs importants, le préfet peut prolonger la durée
+de validité de deux années supplémentaires.
+
+4 Procédure
+Art. 14
+Examen de la requête
+1
+Dès réception d'une requête, le préfet doit prendre les mesures nécessaires
+pour l'examen du cas.
+2
+
+a
+
+Il doit demander un corapport ou une décision préalable auprès
+de l'autorité communale du lieu de situation de l'immeuble,
+
+5
+
+215.126.1
+
+b*
+
+du service compétent de la Direction de l'économie publique, dans la
+mesure où il doit être fait recours au contingent cantonal d'autorisations,
+c
+d'autres offices cantonaux et fédéraux, conformément aux dispositions de
+la LFAIE1) ou de l'ordonnance y relative, pour autant que celles-ci le
+prescrivent.
+3
+Il est habilité à demander des corapports à d'autres offices.
+Art. 15
+Statistique, communications
+1
+Le bureau du registre foncier transmet les formules au préfet à l'intention de
+l'Office fédéral de la justice, conformément à l'ordonnance sur l'acquisition
+d'immeubles par des personnes à l'étranger2). *
+2
+
+Le préfet communique au service compétent de la Direction de l'économie
+publique les données statistiques annuelles avant la fin du mois de janvier. *
+Art. 16
+Exécution
+1
+Le Conseil-exécutif peut arrêter les dispositions d'exécution nécessaires.
+
+5 Dispositions finales
+Art. 17
+Abrogation de textes législatifs
+1
+L'ordonnance cantonale du 13 novembre 1984 relative à la loi fédérale du 16
+décembre 1983 sur l'acquisition d'immeubles par des personnes à l'étranger
+est abrogée.
+Art. 18
+Entrée en vigueur
+1
+Le Conseil-exécutif fixe la date d'entrée en vigueur3) de la présente loi.
+
+A1 Annexe 1
+Art. A1-1
+1
+Sont réputées communes à vocation touristique au sens de l'article 7:
+a
+b
+
+1)
+2)
+3)
+
+District de Bienne
+1. Bienne¹
+District de Courtelary
+1. Renan¹
+2. Saint-Imier¹
+RS 211.412.41
+RS 211.412.411
+1. 12. 1988
+
+215.126.1
 
 c
-
-les projets de construction, d'agrandissement ou de rénovation d'hôtels ont la préférence sur les
-projets de construction d'appartements de vacances,
 
 d
 
-les projets qui bénéficient d'un permis de construire valable ont la priorité,
-
 e
+f
+g
+h
 
-la date de présentation de la requête est retenue comme déterminante seulement en dernier
-ressort et uniquement dans les limites de l'année civile correspondante.
+4. Sonceboz-Sombeval
+3. Tramelan¹
+District de Frutigen
+1. Adelboden
+2. Aeschi bei Spiez
+3. * Frutigen
+4. Kandergrund¹
+5. Kandersteg
+6. * Reichenbach
+District d'Interlaken
+1. Beatenberg
+2. * Bönigen
+3. * Brienz
+4. * Brienzwiler
+5. Därligen
+6. * Grindelwald
+7. * Gründlischwand
+8. * Habkern
+9. * Hofstetten bei Brienz
+10. Iseltwald
+11. Lauterbrunnen
+12. * Lütschental
+13 * Niederried
+14. * Oberried
+15. Ringgenberg
+16. * Schwanden
+17. * Saxeten
+18. * Unterseen
+19. * Wilderswil
+District de Konolfingen
+1. Bowil¹
+2. Linden¹
+District de Moutier
+1. Belprahon¹
+District de La Neuveville
+1. Prêles¹
+District du Bas-Simmental
+1. * Diemtigen
 
-2 Des autorisations de principe ne peuvent être délivrées qu'à des maîtres d'ouvrage suisses.
+6
 
-Art. 13
-Echéance de l'autorisation de principe
-1 Les autorisations de principe entrées en force ont une durée de validité de cinq ans au maximum.
-2 Sur demande et pour des motifs importants, le préfet peut prolonger la durée de validité de deux années
+7
+i
 
-supplémentaires.
-IV. Procédure
-Art. 14
-Examen de la requête
-1 Dès réception d'une requête, le préfet doit prendre les mesures nécessaires pour l'examen du cas.
-2 Il doit demander un corapport ou une décision préalable auprès
+k
 
-a
+l
 
-de l'autorité communale du lieu de situation de l'immeuble,
+m
+n
+o
 
-b
+215.126.1
+District de l'Oberhasli
+1. Gadmen
+2. Guttannen¹
+3. Hasliberg
+4. * Innertkirchen
+5. Meiringen
+6. Schattenhalb¹
+District du Haut-Simmental
+1. Boltigen
+2. La Lenk
+3. Zweisimmen
+4. * St.Stephan
+District de Gessenay
+1. Gsteig
+2. Lauenen
+3. Gessenay
+District de Schwarzenbourg
+1. Guggisberg
+2. Rüschegg
+District de Thoune
+1. Hilterfingen¹
+2. Horrenbach-Buchen¹
+District de Trachselwald
+1. Huttwil¹
+2. Lützelflüh
 
-du service compétent de la Direction de l'économie publique [Teneur du 29. 10 1997] , dans la
-mesure où il doit être fait recours au contingent cantonal d'autorisations,
+¹ Commune qui a introduit le blocage provisoire des autorisations
 
-c
+Berne, le 25 août 1987
 
-d'autres offices cantonaux et fédéraux, conformément aux dispositions de la LFAIE [RS
-211.412.41] ou de l'ordonnance y relative, pour autant que celles-ci le prescrivent.
-
-3 Il est habilité à demander des corapports à d'autres offices.
-
-Art. 15
-Statistique, communications
-1 Le conservateur du registre foncier transmet les formules au préfet à l'intention de l'Office fédéral de la
-
-justice, conformément à l'ordonnance sur l'acquisition d'immeubles par des personnes à l'étranger [RS
-211.412.411].
-2 Le préfet communique au service compétent de la Direction de l'économie publique [Teneur du 29. 10
-
-1997] les données statistiques annuelles avant la fin du mois de janvier.
-
-Art. 16
-Exécution
-Le Conseil-exécutif peut arrêter les dispositions d'exécution nécessaires.
-V. Dispositions finales
-Art. 17
-Abrogation de textes législatifs
-
-L'ordonnance cantonale du 13 novembre 1984 relative à la loi fédérale du 16 décembre 1983 sur
-l'acquisition d'immeubles par des personnes à l'étranger est abrogée.
-Art. 18
-Entrée en vigueur
-Le Conseil-exécutif fixe la date d'entrée en vigueur [1. 12. 1988] de la présente loi.
-Berne, 25 août 1987
 Au nom du Grand Conseil,
 le président: Schwab
 le chancelier: Nuspliger
-Annexe
-Sont réputées communes à vocation touristique au sens de l'article 7:
-District de Bienne
-Bienne*
-District de Courtelary
-Renan*
 
-Sonceboz-Sombeval*
+215.126.1
 
-Saint-Imier*
+8
 
-Tramelan*
+Tableau des modifications par date de décision
+Décision
+25.09.1988
+17.09.1992
+17.09.1992
+17.09.1992
+30.06.1993
+30.06.1993
+30.06.1993
+30.06.1993
+25.05.1994
 
-District de Frutigen
-Adelboden
+Entrée en
+vigueur
+01.12.1988
+15.12.1992
+15.12.1992
+15.12.1992
+01.01.1993
+01.01.1993
+01.01.1993
+01.01.1993
+25.07.1994
 
-Kandergrund*
+17.06.1996
 
-Aeschi bei Spiez
+26.08.1996
 
-Kandersteg*
+18.09.1996
 
-Frutigen [Introduit le 10. 11. 1998]
+24.02.1997
 
-Reichenbach [Introduit le 30. 4. 2001]
+27.01.1997
 
-District d'Interlaken
-Beatenberg
+28.04.1997
 
-Lauterbrunnen
+19.06.1997
 
-Bönigen [Introduit le 8. 2. 2002]
+25.08.1997
 
-Lütschental [Introduit le 23. 3. 2009]
+22.09.1997
 
-Brienz [Introduit le 17. 6. 1996]
+26.01.1998
 
-Niederried [Introduit le 19. 6. 1997]
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+29.10.1997
+10.11.1998
 
-Brienzwiler [Introduit le 12. 8. 2002]
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+22.02.1999
 
-Oberried [Introduit le 18. 9. 1996]
+15.02.1999
 
-Därligen
+26.07.1999
 
-Ringgenberg*
+07.11.2000
 
-Grindelwald [Introduit le 22. 9. 1997]
+25.12.2000
 
-Schwanden [Introduit le 7. 11. 2000]
+07.11.2000
 
-Gründlischwand [Introduit le 29. 4. 2005]
+25.12.2000
 
-Saxeten [Introduit le 28. 2. 2008]
+30.04.2001
 
-Habkern [Introduit le 7. 11. 2000]
+25.06.2001
 
-Unterseen [Introduit le 15. 2. 1999]
+08.02.2002
 
-Hofstetten bei Brienz [Introduit le 27. 1. 2003]
+22.04.2002
 
-Wilderswil [Introduit le 28. 2. 2002]
+28.02.2002
 
-Iseltwald*
-District de Konolfingen
-Bowil*
+22.04.2002
 
-Linden*
+12.08.2002
 
-District de Moutier
-Belprahon*
-District de La Neuveville
-Prêles*
-District de l'Oberhasli
-Gadmen*
+28.10.2002
 
-Innertkirchen [Introduit le 28. 3. 2008]
+Elément
 
-Guttannen*
+Modification
 
-Meiringen
+Référence ROB
 
-Hasliberg
+Texte législatif
+Art. 3 al. 1
+Art. 3 al. 2
+Art. 3 al. 3
+Art. 9 al. 2
+Art. 11 al. 1
+Art. 14 al. 2, b
+Art. 15 al. 2
+Art. A1-1 al. 1, h,
+1.
+Art. A1-1 al. 1, d,
+3.
+Art. A1-1 al. 1, d,
+14.
+Art. A1-1 al. 1, k,
+4.
+Art. A1-1 al. 1, d,
+13
+Art. A1-1 al. 1, d,
+6.
+Art. 2 al. 1
+Art. 9 al. 2
+Art. 11 al. 1
+Art. 14 al. 2, b
+Art. 15 al. 2
+Art. A1-1 al. 1, c,
+3.
+Art. A1-1 al. 1, d,
+18.
+Art. A1-1 al. 1, d,
+8.
+Art. A1-1 al. 1, d,
+17.
+Art. A1-1 al. 1, c,
+6.
+Art. A1-1 al. 1, d,
+2.
+Art. A1-1 al. 1, d,
+19.
+Art. A1-1 al. 1, d,
+4.
 
-Schattenhalb*
+première version
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
-District du Bas-Simmental
-Diemtigen [Teneur du 25. 5. 1994]
-District du Haut-Simmental
-Boltigen
+1988 d 226 | f 231
+1992 d 332 | f 346
+1992 d 332 | f 346
+1992 d 332 | f 346
+1993 d 472 | f 494
+1993 d 472 | f 494
+1993 d 472 | f 494
+1993 d 472 | f 494
+94-56
 
-St.Stephan [Introduit le 27. 1. 1997]
+introduit
 
-La Lenk*
+96-58
 
-Zweisimmen
+introduit
 
-District de Gessenay
-Gessenay*
+97-18
 
-Lauenen
+introduit
 
-Gsteig
-District de Schwarzenbourg
-Guggisberg*
+97-32
 
-Rüschegg
+introduit
 
-District de Signau
-Eggiwil*
-District de Thoune
-Hilterfingen *
+97-57
 
-Horrenbach-Buchen*
+introduit
 
-District de Trachselwald
-Huttwil *
-* = communes qui ont introduit le blocage
-provisoire des autorisations
-Appendice
-25.9.1988 L
-BL 1988/231; en vigueur dès le 1. 12. 1988
-Modifications
-17.9.1992 D
-BL 1992/346; en vigueur dès le 15. 12. 1992
-30.6.1993 O
-BL 1993/494; en vigueur dès le 1. 1. 1993
-25.5.1994 L
-ROB 94–56; en vigueur dès le 25. 7. 1994
-17.6.1996 L
-ROB 96–58; en vigueur dès le 26. 8. 1996
-18.9.1996 Li
-ROB 97–18; en vigueur dès le 24. 2. 1997
-27.1.1997 Li
-ROB 97–32; en vigueur dès le 28. 4. 1997
-19.6.1997 Li
-ROB 97–57; en vigueur dès le 25. 8. 1997
-22.9.1997 Li
-ROB 98–1; en vigueur dès le 26. 1. 1998
-29.10.1997 O
-ROB 97–94; en vigueur dès le 1. 1. 1998
-10.11.1998 Li
-ROB 99–9; en vigueur dès le 22. 2. 1999
-15.2.1999 Li
-ROB 99–45; en vigueur dès le 26. 7. 1999
+98-1
 
-Lützelflüh*
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 
-7.11.2000 Li
-ROB 00–132; en vigueur dès le 25. 12. 2000
-7.11.2000 Li
-ROB 00–133; en vigueur dès le 25. 12. 2000
-30.4.2001 Li
-ROB 01–33; en vigueur dès le 25. 6. 2001
-8.2.2002 Li
-ROB 02–17; en vigueur dès le 22. 4. 2002
-28.2.2002 Li
-ROB 02–21; en vigueur dès le 22. 4. 2002
-12.8.2002 Li
-ROB 02–56; en vigueur dès le 28. 10. 2002
-27.1.2003 Li
-ROB 03–22; en vigueur dès le 28. 4. 2003
-29.4.2005 Li
-ROB 05–53; en vigueur dès le 25. 7. 2005
-28.2.2008 Li
-ROB 08–31; en vigueur dès le 28. 4. 2008
-28.3.2008 Li
-ROB 08–35; en vigueur dès le 26. 5. 2008
-10.4.2008 L
-ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
-23.3.2009 Li
-ROB 09–74; en vigueur dès le 24. 8. 2009
+97-94
+97-94
+97-94
+97-94
+97-94
+99-9
+
+introduit
+
+99-45
+
+introduit
+
+00-132
+
+introduit
+
+00-133
+
+introduit
+
+01-33
+
+introduit
+
+02-17
+
+introduit
+
+02-21
+
+modifié
+
+02-56
+
+9
+Décision
+
+215.126.1
+
+27.01.2003
+
+Entrée en
+vigueur
+28.04.2003
+
+29.04.2005
+
+25.07.2005
+
+28.03.2006
+28.03.2006
+28.03.2006
+28.02.2008
+
+01.01.2010
+01.01.2010
+01.01.2010
+28.04.2008
+
+28.03.2008
+
+26.05.2008
+
+10.04.2008
+10.04.2008
+23.03.2009
+
+01.01.2009
+01.01.2009
+24.08.2009
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-1 al. 1, d,
+9.
+Art. A1-1 al. 1, d,
+7.
+Art. 1 al. 1
+Art. 7 al. 2
+Art. 15 al. 1
+Art. A1-1 al. 1, d,
+16.
+Art. A1-1 al. 1, i,
+4.
+Art. 1 al. 2
+Art. 7 al. 1
+Art. A1-1 al. 1, d,
+12.
+
+introduit
+
+03-22
+
+introduit
+
+05-53
+
+modifié
+modifié
+modifié
+introduit
+
+08-134
+08-134
+08-134
+08-31
+
+introduit
+
+08-35
+
+modifié
+modifié
+introduit
+
+08-109
+08-109
+09-74
+
+215.126.1
+
+10
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+25.09.1988
+28.03.2006
+10.04.2008
+29.10.1997
+17.09.1992
+17.09.1992
+17.09.1992
+10.04.2008
+28.03.2006
+30.06.1993
+29.10.1997
+30.06.1993
+29.10.1997
+30.06.1993
+29.10.1997
+28.03.2006
+30.06.1993
+29.10.1997
+10.11.1998
+
+Entrée en
+vigueur
+01.12.1988
+01.01.2010
+01.01.2009
+01.01.1998
+15.12.1992
+15.12.1992
+15.12.1992
+01.01.2009
+01.01.2010
+01.01.1993
+01.01.1998
+01.01.1993
+01.01.1998
+01.01.1993
+01.01.1998
+01.01.2010
+01.01.1993
+01.01.1998
+22.02.1999
+
+Texte législatif
+Art. 1 al. 1
+Art. 1 al. 2
+Art. 2 al. 1
+Art. 3 al. 1
+Art. 3 al. 2
+Art. 3 al. 3
+Art. 7 al. 1
+Art. 7 al. 2
+Art. 9 al. 2
+Art. 9 al. 2
+Art. 11 al. 1
+Art. 11 al. 1
+Art. 14 al. 2, b
+Art. 14 al. 2, b
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 15 al. 2
+Art. A1-1 al. 1, c,
+3.
+Art. A1-1 al. 1, c,
+6.
+Art. A1-1 al. 1, d,
+2.
+Art. A1-1 al. 1, d,
+3.
+Art. A1-1 al. 1, d,
+4.
+Art. A1-1 al. 1, d,
+6.
+Art. A1-1 al. 1, d,
+7.
+Art. A1-1 al. 1, d,
+8.
+Art. A1-1 al. 1, d,
+9.
+Art. A1-1 al. 1, d,
+12.
+Art. A1-1 al. 1, d,
+13
+
+première version
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+
+1988 d 226 | f 231
+08-134
+08-109
+97-94
+1992 d 332 | f 346
+1992 d 332 | f 346
+1992 d 332 | f 346
+08-109
+08-134
+1993 d 472 | f 494
+97-94
+1993 d 472 | f 494
+97-94
+1993 d 472 | f 494
+97-94
+08-134
+1993 d 472 | f 494
+97-94
+99-9
+
+30.04.2001
+
+25.06.2001
+
+introduit
+
+01-33
+
+08.02.2002
+
+22.04.2002
+
+introduit
+
+02-17
+
+17.06.1996
+
+26.08.1996
+
+introduit
+
+96-58
+
+12.08.2002
+
+28.10.2002
+
+modifié
+
+02-56
+
+22.09.1997
+
+26.01.1998
+
+introduit
+
+98-1
+
+29.04.2005
+
+25.07.2005
+
+introduit
+
+05-53
+
+07.11.2000
+
+25.12.2000
+
+introduit
+
+00-132
+
+27.01.2003
+
+28.04.2003
+
+introduit
+
+03-22
+
+23.03.2009
+
+24.08.2009
+
+introduit
+
+09-74
+
+19.06.1997
+
+25.08.1997
+
+introduit
+
+97-57
+
+11
+
+215.126.1
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+18.09.1996
+
+Entrée en
+vigueur
+24.02.1997
+
+Art. A1-1 al. 1, d,
+14.
+Art. A1-1 al. 1, d,
+16.
+Art. A1-1 al. 1, d,
+17.
+Art. A1-1 al. 1, d,
+18.
+Art. A1-1 al. 1, d,
+19.
+Art. A1-1 al. 1, h,
+1.
+Art. A1-1 al. 1, i,
+4.
+Art. A1-1 al. 1, k,
+4.
+
+introduit
+
+97-18
+
+28.02.2008
+
+28.04.2008
+
+introduit
+
+08-31
+
+07.11.2000
+
+25.12.2000
+
+introduit
+
+00-133
+
+15.02.1999
+
+26.07.1999
+
+introduit
+
+99-45
+
+28.02.2002
+
+22.04.2002
+
+introduit
+
+02-21
+
+25.05.1994
+
+25.07.1994
+
+modifié
+
+94-56
+
+28.03.2008
+
+26.05.2008
+
+introduit
+
+08-35
+
+27.01.1997
+
+28.04.1997
+
+introduit
+
+97-32
