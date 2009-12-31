@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.100"
 title: "Ausführungsreglement zum Jagdgesetz"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/94907/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/94909/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18797"
 format: "pdf"
 ---
@@ -203,8 +203,7 @@ Abrogé
 
 f) collaboration entre gardes
 
-Art. 153
-g) équipements
+Art. 153,6 g) équipements
 1
 A son entrée en fonction, le garde professionnel reçoit un équipement de
 service dont il est responsable.
@@ -219,17 +218,19 @@ reçoit l'indemnité minimale servie à un agent de la police cantonale pour un
 chien d'utilité. De plus, le détenteur d'un tel chien est exonéré de la taxe due
 pour la médaille.
 5
-Le surveillant est tenu de restituer l'équipement de service en cas de démission ou de renvoi, conformément aux instructions du Service.
+En général, le surveillant est tenu de restituer l'équipement de service en cas
+de démission ou de renvoi. Le Conseil d’Etat fixe les critères d’aliénation
+éventuelle du matériel dans une diréctive.
 Art. 163
 Gardiennage auxiliaire
 a) organisation
 1
 Le gardiennage auxiliaire est rattaché au gardiennage professionnel aussi
-bien territorialement qu'administrativement. Il comprend tous les gardes auxiliaires nommés par le Conseil d'Etat, assermentés par le préfet et dont l'engagement est confirmé annuellement par la remise des qualifications.
+bien territorialement qu'administrativement. Il comprend tous les gardes auxiliaires nommés par le Conseil d'Etat, assermentés par le préfet et dont l'enga-
 
 922.100
--52
-
+-5gement est confirmé annuellement par la remise des qualifications.
+2
 Le garde professionnel établit chaque année un rapport sur l'activité des gardes auxiliaires placés sous sa responsabilité.
 Art. 17
 b) domaine d'activité et compétences
@@ -270,15 +271,16 @@ Formation continue
 Le porteur du permis de chasse reçoit annuellement, à titre de formation
 continue, le journal de sa corporation. La taxe d'abonnement à ce journal est
 comprise dans le prix du permis de chasse.
-Art. 233
+
+922.100
+-63
+
+Art. 23
 Contrôle
 1
 Tout chasseur doit être porteur de son permis, de son carnet de contrôle ainsi
 que des bracelets de marquage.
-
-922.100
--62
-
+2
 Sur réquisition du surveillant de la faune, il est tenu de fournir tous les renseignements relatifs au tir d'un animal ou à son matériel de chasse, bracelets
 de marquage inclus.
 Art. 24
@@ -430,14 +432,13 @@ cultures, pour autant que la récolte du raisin soit terminée.
 2
 Dans les vergers et dans les cultures, la chasse est autorisée dès la fin des
 récoltes.
-Art. 38
+
+922.100
+-9Art. 38
 Appâts
 La pose de nourriture ou de toute substance destinée à attirer, localiser ou
 stabiliser le gibier est interdite à l'exception des appâts admis pour l'exercice
-
-922.100
--9de la chasse
-aux carnassiers.
+de la chasse aux carnassiers.
 Art. 393
 Gibier protégé
 En plus des animaux protégés par la loi fédérale, sont protégés en Valais le
@@ -475,13 +476,13 @@ correspondant aux cas susmentionnés.
 Art. 41
 Marmottes dans la vallée de Saas
 Le permis de chasse ne donne pas le droit de chasser la marmotte dans la vallée de Saas.
-Art. 423
+
+922.100
+- 10 Art. 423
 Gibier blessé
 La recherche du gibier blessé dans un district franc s'opère sans arme, après
 annonce au garde-chasse. S'il faut abattre le gibier, le concours d'un surveillant de la faune est obligatoire.
-
-922.100
-- 10 Art. 433
+Art. 433
 Gibier à présenter
 Le cerf, le chamois, le chevreuil et le sanglier doivent être présentés conformément aux dispositions de l’arrêté ou de l’avenant.
 Art. 443
@@ -526,16 +527,15 @@ dans les dix jours qui suivent la fermeture de la chasse concernée. Sans récep
 sanction.
 5
 Abrogé
-Art. 47
+
+922.100
+- 11 Art. 47
 Chats errants
 1
 Pendant la période de chasse, le porteur du permis est autorisé à abattre un
 chat errant à plus de 200 mètres des habitations.
 2
-Hors de la période de chasse, un tel animal pourra être abattu par les person-
-
-922.100
-- 11 nes habilitées à tuer les animaux causant des dégâts.
+Hors de la période de chasse, un tel animal pourra être abattu par les personnes habilitées à tuer les animaux causant des dégâts.
 Art. 48
 Arrêté et avenants
 Le Conseil d'Etat fixe pour le surplus, dans l'arrêté périodique et ses avenants,
@@ -584,14 +584,14 @@ effectif de ces mesures pour le lésé et l'ampleur du dommage qu'il s'agit de
 prévenir;
 c) néglige tout entretien des moyens de prévention;
 d) ne procède pas aux récoltes en temps voulu.
-Art. 52
+
+922.100
+- 12 Art. 52
 Administration de la preuve à futur
 1
 Dès la constatation du dommage, le lésé doit en informer sans délai le service pour permettre à celui-ci de procéder à toutes les constatations utiles en
 vue de prévenir la perte d'un moyen de preuve ou de trop grandes difficultés
-
-922.100
-- 12 dans l'administration de la preuve.
+dans l'administration de la preuve.
 2
 Le service est notamment compétent pour requérir ou faire requérir des informations de personnes entendues à titre de renseignement, procéder ou faire
 procéder à une inspection des lieux ou aménager une expertise; les frais occasionnés sont supportés par l'Etat.
@@ -633,14 +633,14 @@ cantonale d'application.
 Est réputée prohibée:
 a) en période de chasse, toute arme de tir non autorisée pour la chasse considérée;
 b) hors de la période de chasse, toute arme de tir.
-Art. 571
+
+922.100
+- 13 Art. 571
 Types de clôtures compatibles avec les animaux sauvages
 La pose de fil de fer barbelé n’est autorisée que durant la période effective de
 pâture du bétail dans le lieu considéré. Dès la fin de la pâture, ce fil doit être
 soit retiré soit posé sur le sol. Le service de la chasse est compétent pour interdire ou faire enlever d’autres types de clôture dangereux pour la faune sauvage.
-
-922.100
-- 13 Art. 583
+Art. 583
 Districts francs
 1
 Le périmètre des districts francs est fixé dans un arrêté quinquennal du
@@ -685,11 +685,11 @@ Le présent règlement abroge toutes les dispositions contraires, en particulier
 chasse et de la pêche;
 – le règlement du 9 janvier 1968 concernant la réparation des dommages
 causés par le gibier;
-– le règlement du 26 juin 1981 sur 1'examen de capacité pour chasseurs;
-– le règlement du 25 août 1982 concernant les gardes-chasse auxiliaires.
 
 922.100
-- 14 Art. 60
+- 14 – le règlement du 26 juin 1981 sur 1'examen de capacité pour chasseurs;
+– le règlement du 25 août 1982 concernant les gardes-chasse auxiliaires.
+Art. 60
 Entrée en vigueur
 Le présent règlement entre en vigueur dès sa publication au Bulletin officiel.
 Ainsi décidé en séance du Conseil d'Etat, à Sion, le 12 décembre 1991.
@@ -698,7 +698,7 @@ Le chancelier d'Etat: Henri v. Roten
 Intitulé et modifications
 R de la loi sur la chasse du 12 décembre 1991
 1
-modificat ion du 17 novembre 1999: n.t.: art. 4,
+modification du 17 novembre 1999: n.t.: art. 4,
 5, 25, 27, 57
 2
 modification du 13 juin 2002: n.t.: art. 34, 40
@@ -709,7 +709,9 @@ art. 26bis, 58bis; n.t.: art. 3, 10-13, 15, 16, 23,
 4
 modification du 13 juin 2007: n.t.: art. 35
 5
-modification du 18 juin 2008: n.t.: art. 35
+modificatio n du 18 juin 2008: n.t.: art. 35
+6
+modification du 23 décembre 2009: n.t.: art. 15
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Publication
@@ -725,10 +727,12 @@ RO/VS 2002, 196
 17.12.1999
 15.7.2002
 
-BO No 26/2006
-BO No 25/2007
-BO No 26/2008
+RO/VS 2006, 180
+RO/VS 2007, 387
+RO/VS 2008, 359
+BO No 1/2010
 
 1.7.2006
 1.7.2007
 1.7.2008
+1.1.2010
