@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Ordonnance du 25 juin 1997 sur l'exportation, l'importation et le transit des biens utilisables à des fins civiles et militaires et des biens militaires spécifiques (Ordonnance sur le contrôle des biens, OCB)"
 short: "OCB"
 lang: "fr"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20090701-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ et des biens militaires spécifiques
 946.202.1
 
 (Ordonnance sur le contrôle des biens, OCB)
-du 25 juin 1997 (Etat le 1er juillet 2009)
+du 25 juin 1997 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 2, 11 et 22, al. 1, de la loi du 13 décembre 1996 sur le contrôle
@@ -545,7 +545,8 @@ sur les demandes de licences générales extraordinaires d’exportation, le SEC
 décide en accord avec les services compétents du Département fédéral des affaires
 étrangères, du Département fédéral de la défense, de la protection de la population et
 des sports et du Département fédéral de l’environnement, des transports, de l’énergie
-et de la communication, après avoir consulté les services du renseignement civil.31
+et de la communication après avoir consulté le Service de renseignement de la
+Confédération (SRC).31
 2 S’il n’est pas possible de parvenir à une entente, le Conseil fédéral tranche, sur
 
 proposition du Département fédéral de l’économie32.
@@ -575,8 +576,8 @@ Nouvelle teneur selon le ch. I de l’O du 25 août 1999, en vigueur depuis le 1
 (RO 1999 2471).
 Nouvelle teneur selon le ch. 63 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.01).
-Nouvelle teneur selon le ch. 21 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6305).
+Nouvelle teneur selon le ch. II 22 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
@@ -792,7 +793,7 @@ Contrôle
 
 1 Le SECO effectue les contrôles.
 2 Le contrôle à la frontière incombe aux organes de douane.
-3 Le Service d’analyse et de prévention assure le service de renseignement.49
+3 Le SRC assure le service de renseignement.49
 
 Art. 27
 
@@ -852,9 +853,8 @@ e.
 l’ordonnance du DDPS du 28 juin 1993 concernant les agents biologiques
 soumis à autorisation55.
 
-Introduit par le ch. I de l’O du 21 nov. 2001 (RO 2002 349). Nouvelle teneur selon le
-ch. 21 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6305).
+Introduit par le ch. I de l’O du 21 nov. 2001 (RO 2002 349). Nouvelle teneur selon le ch.
+II 22 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
 [RO 1992 409, 1994 1328 art. 13 ch. 2, 1995 5654, 1997 506]
 [RO 1983 358, 1991 32]
 [RO 1983 361, 1994 1328 art. 13 ch. 1, 1995 5650]
@@ -898,32 +898,23 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1e
 
 Commerce extérieur
 
-Annexes 1 et 258
-(art. 3, al. 1)
-Annexe 359
+Annexes 1 à 358
 (art. 3, al. 1)
 
 58
 
-59
-
 14
 
-Le texte des annexes 1 et 2 n’est plus publié dans le RO. Les annexes sont disponibles sur
-Internet (www.seco.admin.ch [Rubrique: Politique économique extérieure/Contrôles
-à l’exportation/Produits industriels]). Des tirés à part des annexes peuvent être obtenus sur
-demande auprès du SECO, secteur contrôles à l’exportation/produits industriels.
-Le texte sur Internet fait foi (voir RO 2009 2647).
-Le texte de l'annexe 3 n’est plus publié dans le RO. L'annexe est disponible sur Internet
-(www.seco.admin.ch [Rubrique: Politique économique extérieure/Contrôles
-à l’exportation/Produits industriels]). Des tirés à part de l'annexe peuvent être obtenus sur
-demande auprès du SECO, secteur contrôles à l’exportation/produits industriels.
-Le texte sur Internet fait foi (voir RO 2008 569).
+Le texte des annexes 1 à 3 n’est pas publié dans le RO. Les annexes sont disponibles
+sur Internet (www.seco.admin.ch [Rubrique: Thèmes/Politique économique
+extérieure/Contrôles à l’exportation/Produits industriels]). Des tirés à part des annexes
+peuvent être obtenus au SECO, secteur contrôles à l’exportation/produits industriels.
+Le texte sur Internet fait foi. (voir RO 2009 6371).
 
 Ordonnance sur le contrôle des biens
 
 946.202.1
-Annexe 460
+Annexe 459
 (art. 8 et 13)
 
 Liste des pays selon les art. 8 et 13
@@ -957,7 +948,7 @@ Suède
 Turquie
 Ukraine
 
-60
+59
 
 Nouvelle teneur selon le ch. I de l’O du DFE du 1er juillet 2005, en vigueur depuis le
 1er août 2005 (RO 2005 3537).
@@ -968,16 +959,16 @@ Nouvelle teneur selon le ch. I de l’O du DFE du 1er juillet 2005, en vigueur d
 
 Commerce extérieur
 
-Annexe 561
+Annexe 560
 (art. 3, al. 1)
 
 Biens qui ne sont pas soumis aux régimes internationaux
 de contrôle à l’exportation
 
+60
 61
-62
 
-63
+62
 
 16
 
@@ -987,12 +978,12 @@ Les armes, éléments essentiels d’armes, accessoires d’armes, munitions et
 éléments de munitions mentionnés dans la loi du 20 juin 1997 sur les armes,
 qui ne sont pas soumis à la législation sur le matériel de guerre ni à
 l’annexe 3 de la présente ordonnance. Sont exemptés du trafic à titre non
-professionnel les poignards et les couteaux selon l’art. 7, al. 2, de l’ordonnance du 21 septembre 1998 sur les armes62.
+professionnel les poignards et les couteaux selon l’art. 7, al. 2, de l’ordonnance du 21 septembre 1998 sur les armes61.
 
 2.
 
 Les matières explosives et la poudre de guerre mentionnées dans la loi du
-25 mars 1977 sur les explosifs63, qui ne sont pas soumises à la législation sur
+25 mars 1977 sur les explosifs62, qui ne sont pas soumises à la législation sur
 le matériel de guerre ni aux annexes 2 et 3 de la présente ordonnance.
 
 3.
@@ -1011,30 +1002,30 @@ RS 941.41
 
 Ordonnance sur le contrôle des biens
 
-Annexe 664
+Annexe 663
 (art. 13, al. 4)
 
 Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
+63
 64
 65
 66
 67
 68
-69
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
 suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen65;
+Schengen64;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs66;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs65;
 
 c.
 
@@ -1042,26 +1033,26 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’État responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège67;
+d’asile introduite en Suisse, en Islande ou en Norvège66;
 
 d.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties
-de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne68;
+de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne67;
 
 e.
 
 Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur
 l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au
-développement de l’acquis de Schengen69.
+développement de l’acquis de Schengen68.
 
 Intoduite par le ch. II 3 de l’annexe 4 à l’O du 2 juillet 2008 sur les armes,
 en vigueur depuis le 12 déc. 2008 (RS 514.541).
-RS 0.360.268.1
-RS 0.360.268.10
-RS 0.360.598.1
-RS 0.360.314.1
-RS 0.360.514.1
+RS 0.362.31
+RS 0.362.1
+RS 0. 362.32
+RS 0. 362.33
+RS 0. 362.311, pas encore en vigueur.
 
 17
 
