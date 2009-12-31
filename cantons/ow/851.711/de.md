@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.711"
 title: "Regierungsratsbeschluss über den Tarif für die Behandlung von stationären Akutpatientinnen und -patienten auf der allgemeinen Abteilung des Kantonsspitals"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/66621/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/66625/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12947"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Regierungsratsbeschluss
 über den Tarif für die Behandlung von stationären
 Akutpatientinnen und -patienten auf der
 allgemeinen Abteilung des Kantonsspitals
-vom 12. Mai 20091
+vom 24. November 20091
 
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 46 Absatz 4 des Bundesgesetzes
@@ -33,8 +33,8 @@ Genehmigung des Tarifvertrags
 Der Tarifvertrag zwischen dem Kantonsspital Obwalden und santésuisse
 für die Behandlung von stationären Akutpatientinnen und -patienten
 (Kantonseinwohner) auf der allgemeinen Abteilung des Kantonsspitals
-Obwalden (AP-DRG Vertrag) vom 9. März 2009 samt Anhängen 1 bis 4 wird
-genehmigt.
+Obwalden (AP-DRG Vertrag) vom 23. September 2009 samt Anhängen 1
+bis 4 wird genehmigt.
 2
 
 Der Basispreis für die Behandlung von stationären Akutpatientinnen und
@@ -52,12 +52,12 @@ Aufhebung bisherigen Rechts
 
 Der Regierungsratsbeschluss über den Tarif für die Behandlung von
 stationären Akutpatientinnen und -patienten auf der allgemeinen Abteilung
-des Kantonsspitals vom 4. November 20083 wird aufgehoben.
+des Kantonsspitals vom 12. Mai 20093 wird aufgehoben.
 Art. 4
 
 Inkrafttreten
 
-Dieser Beschluss tritt rückwirkend auf den 1. Januar 2009 in Kraft.
+Dieser Beschluss tritt am 1. Januar 2010 in Kraft.
 Art. 5
 
 Rechtsmittelbelehrung
@@ -71,7 +71,7 @@ Beschwerde beim Bundesverwaltungsgericht erhoben werden.
 3
 4
 
-ABl 2009, 816
+ABl 2009, 2072
 SR 832.10
-ABl 2008, 1842
+ABl 2009, 816
 SR 173.32
