@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "331.547"
-title: "Regierungsbeschluss zum Vertrag über Vergütungen der Krankenversicherer für heroingestützte Behandlung drogenabhängiger Patienten"
+title: "Regierungsbeschluss über den Tarifvertrag zwischen der Stiftung Suchthilfe St.Gallen und santésuisse - Die Schweizer Krankenversicherer betreffend heroingestützte Behandlung drogenabhängiger Patienten"
 lang: "de"
-version: "2002-07-01"
-source: "https://www.lexfind.ch/tolv/75886/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/75887/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15145"
 format: "pdf"
 ---
@@ -12,9 +12,10 @@ format: "pdf"
 331.547
 
 Regierungsbeschluss
-zum Vertrag über Vergütungen der Krankenversicherer für
+über den Tarifvertrag zwischen der Stiftung Suchthilfe St.Gallen und
+santésuisse – Die Schweizer Krankenversicherer betreffend
 heroingestützte Behandlung drogenabhängiger Patienten
-vom 11. Februar 2003 1
+vom 2. Februar 2010 1
 Die Regierung des Kantons St.Gallen
 erlässt
 in Anwendung von Art. 46 Abs. 4 des Bundesgesetzes über die
@@ -22,23 +23,27 @@ Krankenversicherung vom 18. März 19942
 als Beschluss:
 
 Art. 1.
-1 Der zwischen der Stiftung Suchthilfe, St.Gallen, und santésuisse – Die
-Schweizer Krankenversicherer am 11./17. Dezember 2002 abgeschlossene
-Vertrag betreffend KVG-Pflichtleistungen für heroingestützte Behandlung
-drogenabhängiger Patienten3 wird genehmigt.
+1 Der zwischen der Stiftung Suchthilfe St.Gallen und santésuisse – Die
+Schweizer Krankenversicherer abgeschlossene Tarifvertrag vom
+17./21. Dezember 2009 betreffend heroingestützte Behandlung
+drogenabhängiger Patienten wird genehmigt.
 Art. 2.
-1 Dieser Beschluss wird ab 1. Juli 2002 angewendet.
+1 Der Regierungsbeschluss zum Vertrag über Vergütungen der
+Krankenversicherer für heroingestützte Behandlung drogenabhängiger
+Patienten vom 11. Februar 20033 wird aufgehoben.
 Art. 3.
-1 Gegen diesen Beschluss kann nach Art. 53 Abs. 1 des Bundesgesetzes über
-die Krankenversicherung vom 18. März 19944 Beschwerde an den Bundesrat
-erhoben werden.
+1 Dieser Beschluss wird ab 1. Januar 2010 angewendet.
+Art. 4.
+1 Gegen diesen Beschluss kann nach Art. 53 des Bundesgesetzes über die
+Krankenversicherung vom 18. März 19944 Beschwerde beim
+Bundesverwaltungsgericht geführt werden.
 Der Präsident der Regierung:
-lic. iur. Peter Schönenberger
+Josef Keller
 Der Staatssekretär:
-lic. iur. Martin Gehrer
+Canisius Braun
 
-1 Im Amtsblatt veröffentlicht am 24. Februar 2003, ABl 2003, 357; in
-Vollzug ab 1. Juli 2002.
+1 Im Amtsblatt veröffentlicht am 15. Februar 2010, ABl 2010, 511; in
+Vollzug ab 1. Januar 2010.
 2 SR 832.10.
-3 ABl 2003, 358 ff.
+3 nGS 38–48 (sGS 31.547).
 4 SR 832.10.
