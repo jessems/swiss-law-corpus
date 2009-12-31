@@ -3,279 +3,277 @@ jurisdiction: "ZH"
 number: "415.112"
 title: "Finanzreglement der Universität Zürich"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/130567/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/130569/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23202"
 format: "pdf"
 ---
 
-Finanzreglement
+Finanzreglement der Universität Zürich
 
 415.112
 
 Finanzreglement
 der Universität Zürich
-(vom 30. Oktober 2000)1, 2
-1. Teil: Allgemeine Bestimmungen
-§ 1. Für die Haushaltsführung der Universität gelten die Vor- Geltungsbereich
-schriften über den kantonalen Finanzhaushalt, soweit dieses Reglement keine Abweichungen vorsieht.
-Es gilt für die Universität und die Universitätsangestellten, die
-Fakultäten, Institute, Kliniken und andere Organisationseinheiten.
-Vorbehalten bleibt für die Medizinische Fakultät die Regelung
-gemäss § 6 Universitätsgesetz3.
+(vom 16. November 2009)1
+Der Universitätsrat beschliesst:
+
+1. Abschnitt: Allgemeine Bestimmungen
+§ 1. Für die Haushaltsführung der Universität gelten die Vorschrif- Geltungsbereich
+ten des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 20065 und seiner Ausführungserlasse, soweit dieses Reglement
+keine Abweichungen vorsieht.
 § 2. Universitätsrat und Universitätsleitung können im Rahmen Delegation von
 des Gesetzes ihre Zuständigkeiten ganz oder teilweise an ihnen nach- Zuständigkeiten
 geordnete Stellen delegieren.
 § 3. Der Universitätsrat genehmigt die durch die Universitäts- Genehmigung
-leitung im Rahmen dieses Reglements zu erlassenden generellen
-Regelungen.
+leitung erlassenden Regelungen, soweit das Finanzreglement nichts
+anderes vorsieht.
 
-2. Teil: Rechnungswesen
-1. Abschnitt: Allgemeines
-§ 4. Das Rechnungswesen steht unter der Aufsicht der Universi- Zuständigkeit
-tätsleitung.
-Die Universitätsleitung regelt die Buchführung und das Interne
-Kontrollsystem.
-§ 5. Die Universität führt eine Buchhaltung mit eigenem Konten- Buchführung
-plan und integrierter Kostenrechnung.
-§ 6. Das Verwaltungsvermögen wird vom Anschaffungswert ab- Verwaltungszüglich Investitionsbeiträge Dritter entsprechend der betriebswirt- vermögen
-schaftlichen Nutzungsdauer abgeschrieben.
-Investitionen bis Fr. 10 000 werden der Laufenden Rechnung belastet.
+2. Abschnitt: Rechnungswesen
+A. Allgemeines
+§ 4. 1 Die Universitätsleitung übt die Aufsicht über das Rech- Zuständigkeit
+nungswesen aus.
+2 Sie regelt die Buchführung und das interne Kontrollsystem.
+§ 5. Die Universität kann in ihrer Buchhaltung einen eigenen Buchführung
+Kontenplan bewirtschaften, der in den kantonalen Kontenplan überführbar sein muss.
+§ 6. 1 Die Universität führt für ihre Mobilien eine Anlagenbuch- Anlagevermögen
+haltung und eine Investitionsrechnung.
+2 Investitionen bis Fr. 10 000 werden der Erfolgsrechnung belastet.
 
-1.1.01 - 31
+1. 1. 10 - 67
 
 1
 
 415.112
 
-Finanzreglement
+Finanzreglement der Universität Zürich
 
-2. Abschnitt: Kostenrechnung
-Organisation
+B. Kostenrechnung
+Kostenrechnung
 
-§ 7. Der Verwaltungsdirektion obliegt die Organisation der Kostenrechnung.
-Sie regelt die Kostenerfassung in den Organisationseinheiten hinsichtlich der Kostenarten, Kostenstellen und Kostenträger.
+§ 7. 1 Der Universitätsleitung obliegt die Organisation der Kostenrechnung.
+2 Sie regelt die Erfassung von Erlösen und Kosten in den Organisationseinheiten hinsichtlich der Kostenarten, Kostenstellen sowie
+Kostenträger. Sie orientiert sich dabei an den geltenden gesamtschweizerischen Richtlinien für Kostenrechnungen an universitären Hochschulen.
+3 Sie regelt die Umlage von Kosten und Erlösen sowie die Verrechnung von Leistungen innerhalb der Universität.
 
-Kosten- und
-Erlösumlage
-
-§ 8. Die Universitätsleitung legt die Grundsätze der Umlage von
-Kosten und Erlösen innerhalb der Universität fest.
-
-Verrechnung
-interner
-Leistungen
-
-§ 9. Interne Leistungen zwischen verschiedenen Kostenstellen
-können verrechnet werden. Eine Verrechnung hat auf der Basis einer
-Leistungsvereinbarung zu erfolgen. Die Universitätsleitung erlässt die
-Richtlinien.
-
-3. Abschnitt: Revision
+C. Revision
 Finanzaufsicht
 
-§ 10. Die Universität untersteht der Finanzaufsicht der kantonalen Finanzkontrolle.
-Die Universitätsleitung bringt dem Universitätsrat die ihr eröffneten Ergebnisse der Finanzkontrolle und die Berichte der betroffenen
-Stellen zur Kenntnis.
+§ 8. Die Universität untersteht der Finanzaufsicht der kantonalen
+Finanzkontrolle.
 
-Finanzinspektorat
+Interne
+Revision
 
-§ 11. Der Universitätsrat setzt für die Kontrolle des Finanzgebarens der Universität ein Finanzinspektorat als Interne Revision ein
-und regelt dessen Aufgaben.
+§ 9. 1 Die Universität führt für die Kontrolle der universitären
+Finanzen sowie für die Prüfung des internen Steuerungs- und Kontrollsystems und des Risikomanagements eine Interne Revision.
+2 Die Interne Revision ist fachlich unabhängig. Sie untersteht dem
+Universitätsrat und ist administrativ der Universitätsleitung zugeordnet.
 
-3. Teil: Einnahmen
-1. Abschnitt: Einnahmen für Forschung und aus Dienstleistungen
-Geltungsbereich
+3. Abschnitt: Einnahmen
+A. Einnahmen der Universität
+Einnahmearten
 
-§ 12. Einnahmen für Forschung und aus Dienstleistungen sind
-geldwerte Leistungen aus Verträgen, durch die sich die Universität,
-ihre Organisationseinheiten oder Universitätsangestellte Dritten gegenüber verpflichten, Forschungen, Entwicklungen oder Untersuchungen
-auszuführen, wissenschaftliche Dienstleistungen zu erbringen oder
-Weiterbildungsveranstaltungen durchzuführen.
-
-Genehmigungsund Meldepflichten
-
-§ 13. Drittmittelverträge sind der Universitätsleitung vor deren
-Unterzeichnung zur Prüfung und Genehmigung zu unterbreiten. Bei
-Einnahmen von Fr. 1 000 000 oder mehr entscheidet der Universitätsrat.
+§ 10. Die Einnahmen der Universität setzen sich insbesondere
+zusammen aus:
+a. dem Staatsbeitrag des Kantons Zürich,
+b. den Grundbeiträgen des Bundes und den Beiträgen der übrigen
+Kantone,
+c. den Studien-, Prüfungs-, Benutzungs- sowie Verwaltungsgebühren,
+d. den Einnahmen aus Beteiligungen, Lizenzen und Verkäufen,
+e. den Einnahmen aus Dienstleistungen und Weiterbildung gemäss
+§ 12,
+f. den Forschungs- und Lehrbeiträgen, Zuwendungen und Erbschaften gemäss § 13.
 
 2
 
-Finanzreglement
+Finanzreglement der Universität Zürich
 
 415.112
 
-Ausgenommen ist die Entgegennahme von Forschungsbeiträgen
-des Schweizerischen Nationalfonds und anderer durch die Universitätsleitung anerkannter Institutionen der Forschungsförderung,
-solange sie keine Rechte des Zuwenders am Forschungsergebnis begründen. Sie ist der Universitätsleitung zur Kenntnis zu bringen.
-§ 14. Die von Dritten im Rahmen eines Auftragsverhältnisses zu Kalkulation
-leistende Entschädigung ist marktkonform, mindestens kostendeckend, anzusetzen.
-Es sind namentlich zu berücksichtigen:
-1. Anteil der Gehalts- und Sozialversicherungskosten des am Projekt
-beteiligten Personals,
-2. Kosten der benutzten Infrastruktur,
-3. Kosten für projektbedingte Sachanschaffungen,
-4. Kosten für Verbrauchsmaterial, Dienstreisen und Publikationen,
-5. Abgeltung besonderer Risiken,
-6. Gemeinkostenzuschlag auf den Kosten 1 bis 5.
-Sofern die Interessen von Forschung oder Lehre dies erfordern,
-sind Abweichungen möglich.
-§ 15. Einnahmen aus Dienstleistungen, die für Forschung und Einnahmen
-Lehre notwendige Voraussetzungen darstellen (ordentliche Dienst- aus ordentlichen
-leistungen), sind der Universitätsrechnung gutzuschreiben. Sie stehen Dienstleistungen
-zur Verfügung der erwirtschaftenden Organisationseinheiten oder der
-persönlich verpflichteten Universitätsangestellten.
-Soweit diese Dienstleistungen durch Drittmittel mit finanziert werden, sind die Einnahmen anteilmässig dem betreffenden Drittmittelkonto gutzuschreiben.
-Die Universitätsleitung regelt die Verwendung der Dienstleistungseinnahmen besonders dienstleistungsorientierter Institute und
-setzt die Drittmittelanteile fest.
-§ 16. Die übrigen Einnahmen für Forschung und aus Dienst- Zurechnung
-leistungen werden als Drittmittel durch die Universitätsleitung im und Verwaltung
-übrigen
-Rahmen einer selbstständigen Rechnung verwaltet. Die Universitäts- der
-Einnahmen
-leitung regelt die Ausnahmen.
-für Forschung
-Für jeden Drittmittelkredit wird eine eigene Rechnung geführt. und aus Dienstleistungen
-Die mit der Bewirtschaftung der Drittmittel verbundenen Verwaltungsaufwendungen werden den Drittmittelkrediten nicht belastet. Es
-werden keine Zinsen vergütet. Bei negativen Saldi werden Spesen und
-Zinsen belastet.
+§ 11. 1 Die konsolidierte Rechnung der Universität weist die Ein- Einnahmennahmen aller Geschäftsfälle aus. Sie umfasst die Universitätsrechnung ausweis
+und die separate Rechnung.
+2 Die Einnahmen der Universität gemäss § 10 lit. a–d werden in der
+Universitätsrechnung geführt. Einnahmen gemäss § 10 lit. e und f werden teilweise in der separaten Rechnung geführt. Hierzu gelten die in
+§ 12 und § 13 genannten Regelungen.
+3 Für Projekte, die in der separaten Rechnung enthalten sind, wird
+je eine eigene Projektrechnung geführt.
+§ 12. 1 Die Universität erbringt Dienstleistungen aufgrund von Dienstdirekten Gesetzesaufträgen und im Auftrag Dritter, wenn sie im Zu- leistungen und
+Weiterbildung
+sammenhang mit Forschung und Lehre der Universität stehen.
+2 Die Universität bietet im Rahmen ihres gesetzlichen Auftrags
+akademische Weiterbildung an.
+3 Die Einnahmen aus Weiterbildung und aus Dienstleistungen
+ohne direkten Gesetzesauftrag sowie aus entsprechenden Kooperationen können in der separaten Rechnung geführt werden, wenn die
+Entschädigung gemäss § 15 kostendeckend ist.
+4 Wenn Dienstleistungen, deren Einnahmen in der Universitätsrechnung geführt werden, mit Ressourcen zulasten der separaten
+Rechnung erbracht werden, können die entsprechenden Kosten der
+separaten Rechnung erstattet werden.
+5 Die Universitätsleitung regelt die Einzelheiten.
+§ 13. 1 Als Forschungs- und Lehrbeiträge gelten projektbezogene Forschungs- und
+Einnahmen zur Förderung der universitären Forschung beziehungs- Lehrbeiträge,
+Zuwendungen
+weise Lehre.
+und Erbschaften
+2 Als Zuwendungen gelten insbesondere Schenkungen und Vermächtnisse.
+3 Erbschaften können von der Universität als eingesetzter Erbin
+angenommen werden.
+4 Forschungs- und Lehrbeiträge, Zuwendungen und Erbschaften
+sowie Einnahmen aus Forschungskooperationen werden in der separaten Rechnung geführt. Eine allfällige Verzinsung erfolgt gemäss § 28
+der Finanzcontrollingverordnung vom 5. März 2008 (FCV)6 oder gestützt auf eine Vereinbarung zwischen Universität und Finanzdirektion des Kantons Zürich.
+5 Die Universitätsleitung regelt die Einzelheiten.
 
-1.1.01 - 31
+1. 1. 10 - 67
 
 3
 
 415.112
 
-Finanzreglement
+Finanzreglement der Universität Zürich
 
-Verwendung
-der übrigen
-Einnahmen für
-Forschung
-und aus Dienstleistungen
+B. Zuständigkeiten, Kalkulation und Eigentumsverhältnisse
+Genehmigungsund Meldepflicht
 
-§ 17. Die übrigen Einnahmen für Forschung und aus Dienstleistungen stehen zur Verfügung der erwirtschaftenden Organisationseinheiten oder der persönlich verpflichteten Universitätsangestellten
-und sind zweckentsprechend zu verwenden.
-Verbleibt nach Abzug der Aufwendungen ein Überschuss, ist
-dieser, vorbehältlich anders lautender Vereinbarungen mit dem Zuwender, im Einvernehmen mit der Universitätsleitung zur Deckung
-allfälliger Verluste aus anderen Forschungs- oder Dienstleistungsverhältnissen sowie für weitere Forschungs- oder Dienstleistungsvorhaben zu verwenden.
+§ 14. 1 Der Universitätsrat genehmigt die Rechtsgeschäfte, die
+jährliche Einnahmen von mehr als Fr. 1 000 000 zur Folge haben oder
+besondere Bedingungen oder Auflagen vorsehen.
+2 Die Universitätsleitung genehmigt die übrigen Rechtsgeschäfte,
+die den Einnahmen gemäss § 10 lit. d–f zugrunde liegen.
+3 Forschungsbeiträge von Institutionen der Forschungsförderung,
+die vom Universitätsrat anerkannt sind und keine Rechte an den Forschungsergebnissen beanspruchen, unterliegen nicht der Genehmigungspflicht. Sie sind bei Einnahmen von jährlich mehr als Fr. 1 000 000 dem
+Universitätsrat zur Kenntnisnahme zu unterbreiten.
+4 Betrifft die Zuwendung oder Erbschaft eine Liegenschaft, so holt
+die Universität vor deren Annahme eine Stellungnahme der Finanzdirektion ein.
+
+Kalkulation
+
+§ 15. 1 Die von Dritten im Rahmen von Dienstleistungen und
+Weiterbildung zu leistende Entschädigung ist marktkonform und mindestens kostendeckend anzusetzen. Dabei sind insbesondere zu berücksichtigen:
+a. alle direkten Kosten, wie
+1. Lohn- und Sozialversicherungskosten des beteiligten Personals,
+2. Sachkosten,
+3. Mehrwertsteuer,
+4. Abgeltung besonderer Risiken;
+b. indirekte Kosten (Overhead), wie
+1. Raum und Infrastrukturkosten,
+2. Administrationskosten.
+2 Sofern die Interessen von Forschung und Lehre dies erfordern,
+kann die Universitätsleitung Abweichungen genehmigen. Die Einnahmen sind in diesen Fällen in der Universitätsrechnung auszuweisen.
 
 Eigentumsverhältnisse
 
-§ 18. Wird nichts anderes vereinbart, sind die durch Einnahmen
-für Forschung und aus Dienstleistungen finanzierten Sachgüter Eigentum der Universität.
-Für Erfindungen und urheberrechtlich geschützte Werke gelten die
-Bestimmungen der Personalverordnung der Universität4.
-
-Versicherung
-
-§ 19. Besondere Risiken sind zu Lasten der entsprechenden Projekte separat zu versichern. Die Universitätsleitung regelt die Einzelheiten.
-
-2. Abschnitt: Zuwendungen
-Entgegennahme
-
-§ 20. Der Universitätsrat entscheidet über die Annahme oder
-Ablehnung von Erbschaften, Vermächtnissen und Schenkungen (Zuwendungen), die mit wesentlichen Bedingungen oder Auflagen verbunden sind oder Fr. 500 000 übersteigen.
-Über Zuwendungen, für die nicht der Universitätsrat zuständig ist,
-entscheidet die Universitätsleitung.
-
-Zurechnung,
-Verwaltung und
-Verwendung
-
-§ 21. Für die Zurechnung, Verwaltung und Verwendung der
-Zuwendungen gelten vorbehältlich Abs. 2 und 3 die entsprechenden
-Bestimmungen für die übrigen Einnahmen für Forschung und aus
-Dienstleistungen (§§ 15 bis 17).
-Zuwendungen werden in begründeten Fällen verzinst.
-Die Kompetenz zur Verwendung der Zuwendungen an die Universität richtet sich nach §§ 22 und 23.
+§ 16. 1 Güter, die durch Einnahmen gemäss § 10 lit. a–f finanziert
+werden, sind Eigentum der Universität, soweit gesetzlich oder vertraglich nichts anderes vorgesehen ist.
+2 Für Erfindungen und urheberrechtlich geschützte Werke gelten die
+Bestimmungen der Personalverordnung der Universität vom 5. November 19994.
 
 4
 
-Finanzreglement
+Finanzreglement der Universität Zürich
 
 415.112
 
-4. Teil: Ausgaben
-1. Abschnitt: Zuständigkeiten zur Verwendung rechtskräftig
-bewilligter Kredite
-§ 22. Der Universitätsrat verfügt vorbehältlich § 23 über die für Universitätsrat
-die Universität rechtskräftig bewilligten Kredite.
-§ 23. Die Ausgabenkompetenz der Universitätsleitung entspricht Universitätsleitung
-jener der Direktionen.
+4. Abschnitt: Ausgaben
+A. Ausgabenkompetenzen
+§ 17. 1 Die Ausgabenkompetenz des Universitätsrats entspricht Ausgabenjener des Regierungsrates, die der Universitätsleitung jener der Direk- kompetenzen
+tionen.
+2 Die Ausgabenkompetenz der Universitätsleitung richtet sich
+nach § 39 FCV6.
 
-2. Abschnitt: Rückstellungen
-§ 24. Der Universitätsrat entscheidet abschliessend über die Bil- Bildung
-und Auflösung
-dung von Rückstellungen.
-Die Auflösung der Rückstellungen für Drittmittelprojekte erfolgt
-spätestens mit deren Beendigung.
+B. Beteiligungen
+§ 18. Beteiligungen der Universität an juristischen Personen des Arten
+öffentlichen und privaten Rechts und an Gesellschaften gemäss § 6 a
+des Universitätsgesetzes vom 15. März 1998 (UniG)3 können unmittelbar am Eigenkapital oder mittelbar durch Optionsrechte auf Anteile
+am Eigenkapital erfolgen.
+§ 19. 1 Der Universitätsrat entscheidet über Beteiligungen, die Zuständigkeit
+bei Abschluss der entsprechenden Vereinbarung Fr. 500 000 übersteigen.
+2 Die Universitätsleitung entscheidet über alle anderen Beteiligungen und orientiert den Universitätsrat jährlich darüber.
 
-5. Teil: Zahlungsverkehr
-§ 25. Die Kompetenz zur Eröffnung von Bank- und Postkonti Konti
-liegt bei der Universitätsleitung.
+C. Versicherung
+§ 20. 1 Besondere Projektrisiken sind zulasten der entsprechen- Versicherung
+den Projekte separat zu versichern.
+2 Die Universitätsleitung regelt die Einzelheiten.
 
-6. Teil: Schlussbestimmungen
-1. Abschnitt: Übergangsbestimmungen
-§ 26. Bis zum Erlass neuer Regelungen gelten die bisherigen Wei- Bisherige
-sungen der Bildungsdirektion und der Universität, welche den Finanz- Weisungen
-haushalt der Universität betreffen, weiter.
-§ 27. Die Rücklagen für die Weiterbildung, auf welche die Rücklagen
-Schlussbestände der Rechnungen des Weiterbildungsfonds übertragen für die
-wurden, sind entsprechend dem bisherigen Zweck des Weiterbildungs- Weiterbildung
-fonds zu verwenden.
-Der Entscheid über die Auflösung der Rücklage für allgemeine
-Weiterbildung obliegt der Universitätsleitung, über die Auflösung der
-Rücklagen für besondere Weiterbildungsveranstaltungen entscheidet
-die entsprechende Organisationseinheit.
+5. Abschnitt: Gewinnverwendung und Verlustdeckung
+A. Zuständigkeit
+§ 21. 1 Der Universitätsrat legt dem Kantonsrat mit dem Geschäfts- Zuständigkeit
+bericht einen Antrag auf Verwendung des Gewinns oder zur Deckung
+des Verlustes der konsolidierten Rechnung vor.
+2 Der Gewinn oder Verlust beeinflusst zweckgebundene und freie
+Reserven der Universität.
 
-1.1.01 - 31
+1. 1. 10 - 67
 
 5
 
 415.112
 
-Finanzreglement
+Finanzreglement der Universität Zürich
 
-Rücklagen für
-Einrichtungskredite
+3 Als zweckgebundene Reserven gelten Mittel, die nur für bestimmte
+Projekte oder Ziele ausgegeben werden können.
+4 Als freie Reserven gelten Mittel, die für Ausgaben zu universitären Zwecken im Sinne von § 2 UniG3 oder zur Verlustdeckung eingesetzt werden können.
 
-§ 28. Die Rücklagen für Einrichtungskredite, auf welche der
-Schlussbestand der Rechnung des Fonds für die Universität übertragen wurde, sind entsprechend dem bisherigen Zweck des Fonds für
-die Universität zu verwenden.
-Über die Auflösung der Rücklagen entscheidet die Universitätsleitung.
+B. Gewinnverwendung und Verlustdeckung im Bereich der strategischen Forschungsförderung und der separaten Rechnung
+Strategische
+Forschungsförderung
 
-Verhältnis zu
-den allgemeinen
-Rücklagen
+§ 22. 1 Die Universität stellt zur Förderung der Forschung zweckgebundene Mittel zur Verfügung.
+2 Die Projektleitung entscheidet über die im Rechnungsjahr bewilligten Mittel. Diese sind zweckgebunden zu verwenden. Eine Übertragung auf das folgende Rechnungsjahr ist unter Einhaltung des Projektbudgets möglich. Sie erfolgt über zweckgebundene Reserven im
+Rahmen der Gewinnverwendung oder Verlustdeckung gemäss § 21.
+3 Ein darüber hinausgehender Budgetüberschuss wird von der
+Universität, vorbehaltlich eines entsprechenden Gewinns oder einer
+entsprechenden allgemeinen Reserve, als zweckgebundene Reserve
+zurückgestellt. Diese wird für künftige Forschungsförderungsvorhaben oder zur Deckung genehmigter Projektverluste verwendet.
+4 Die Projektrechnung darf nur in Ausnahmefällen zum Projektabschluss einen negativen Saldo aufweisen. Dieser bedarf der Genehmigung durch die Universitätsleitung.
 
-§ 29. Die Rücklagen nach § 27 und § 28 werden bei den allgemeinen Rücklagen der Universität nicht angerechnet.
+Separate
+Rechnung
 
-Überführung
-der Drittmittel
-von persönlich
-verpflichteten
-und begünstigten Universitätsangestellten
+§ 23. 1 Verbleibt bei Projekten der separaten Rechnung nach
+deren Beendigung ein Überschuss, wird dieser zur Deckung allfälliger
+Verluste anderer Vorhaben der Projektleitung verwendet. Vorbehalten bleiben anderslautende vertragliche Vereinbarungen.
+2 Ein darüber hinaus verbleibender Überschuss kann von der Projektleitung im Rahmen der Gewinnverwendung oder Verlustdeckung
+gemäss § 21 für universitäre Zwecke im Sinne von § 2 UniG3 verwendet oder als Reserve für zukünftige Projekte zugewiesen werden. Die
+Universitätsleitung legt fest, ab welcher Höhe die Verwendung des
+Überschusses ihrer Genehmigung bedarf.
+3 Die Projektrechnung darf zum Projektabschluss nur in Ausnahmefällen einen negativen Saldo aufweisen. Wenn dieser nicht von der
+Projektleitung gedeckt werden kann, unterbreitet sie der Universitätsleitung einen mit den zuständigen Organisationseinheiten ausgearbeiteten Antrag zur Verlustdeckung zur Genehmigung.
 
-§ 30. Die Universitätsangestellten melden der Universitätsleitung bis 28. Februar 2001 sämtliche ihr bisher nicht offiziell bekannten,
-laufenden Drittmittelprojekte sowie die Zuwendungen, deren Zweck
-noch nicht erfüllt ist, und stellen ihr die zum Vollzug des Finanzreglements notwendigen Unterlagen zur Verfügung.
-Die Überführung der Drittmittel in die Rechnung der Universität
-erfolgt bis spätestens zum Wintersemester 2001/02.
+6
 
-2. Abschnitt: Inkrafttreten
-Inkrafttreten
+Finanzreglement der Universität Zürich
 
-§ 31. Dieses Reglement tritt nach der Genehmigung5 durch den
-Regierungsrat auf den 1. Januar 2001 in Kraft.
+415.112
+
+6. Abschnitt: Zahlungsverkehr
+§ 24. Die Universitätsleitung entscheidet über die Eröffnung und Konti
+Schliessung von Bank- und Postkonti.
+
+7. Abschnitt: Schlussbestimmungen
+A. Übergangsbestimmungen
+§ 25. Bis zum Erlass neuer Regelungen gelten die bisherigen Wei- Bisherige
+Weisungen
+sungen für die Haushaltsführung der Universität weiter.
+§ 26. Einnahmen sowie allfällige Überschüsse und Verluste aus Nicht kostenlaufenden Dienstleistungen und Weiterbildungsangeboten, die in der deckende
+separaten Rechnung geführt, aber nicht kostendeckend entschädigt Dienstleistungen und Weiterwerden, können bis zum vertraglich festgelegten Projektende oder bis bildungsangeEnde 2011 von der Projektleitung analog zu den Regelungen gemäss bote in der
+§ 11 Abs. 3 und § 23 gehandhabt werden. Ab 2012 sind diese Einnah- separaten Rechnung
+men in der Universitätsrechnung abzubilden.
+
+B. Inkrafttreten
+§ 27. Dieses Reglement tritt nach der Genehmigung durch den Inkrafttreten
+Regierungsrat2 auf den 1. Januar 2010 in Kraft.
 
 1
 
-OS 56, 425.
-Vom Universitätsrat erlassen.
-3 415.11.
-4 415.21.
-5 Genehmigt am 15. November 2000.
+OS 64, 875.
+Vom Regierungsrat genehmigt am 9. Dezember 2009.
+3 LS 415.11.
+4 LS 415.21.
+5 LS 611.
+6 LS 611.2.
 2
 
-6
+1. 1. 10 - 67
+
+7
