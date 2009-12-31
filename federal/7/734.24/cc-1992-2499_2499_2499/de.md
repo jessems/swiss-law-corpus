@@ -4,8 +4,8 @@ sr: "734.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2499_2499_2499"
 title: "Verordnung vom 7. Dezember 1992 über das Eidgenössische Starkstrominspektorat (ESTI-Verordnung)"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2499_2499_2499/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2499_2499_2499-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2499_2499_2499/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2499_2499_2499-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 734.24
 
-vom 7. Dezember 1992 (Stand am 1. Januar 2009)
+vom 7. Dezember 1992 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 21 Ziffer 2 des Elektrizitätsgesetzes
@@ -107,12 +107,13 @@ i.
 
 Führung von technischen Statistiken über elektrische Anlagen;
 
-k.8 Vollzug der Verordnung vom 9. April 19979 über die elektromagnetische
-Verträglichkeit, unter Vorbehalt der Zuständigkeit des Bundesamtes für
-Kommunikation im Bereich der Fernmeldeanlagen.10
+k.
+
+…8.9
+
 2 Das Inspektorat unterstützt das Departement bei der Erfüllung weiterer Aufgaben
 
-im Zusammenhang mit elektrischen Anlagen.11
+im Zusammenhang mit elektrischen Anlagen.10
 3 Das Inspektorat verfolgt die internationale elektrotechnische Entwicklung. Es kann
 
 sich im Einverständnis mit dem Departement an internationalen Programmen beteiligen und die Schweiz in den internationalen elektrotechnischen Gremien vertreten. Es
@@ -135,19 +136,16 @@ Geheimhaltung
 Die Organe und Angestellten des SEV sind über dienstliche Angelegenheiten, von
 denen sie im Zusammenhang mit der Führung des Inspektorates Kenntnis erhalten,
 zur Verschwiegenheit verpflichtet.
-Art. 512
+Art. 511
 
 8
 9
 10
 11
-12
 
 2
 
-Fassung gemäss Art. 34 Abs. 4 der V vom 6. Okt. 1997 über Fernmeldeanlagen, in der
-Fassung der V vom 4. Dez. 2000 (AS 2000 3012).
-SR 734.5
+Aufgehoben durch Anhang 3 Ziff. II 3 der V vom 18. Nov. 2009 über die elektromagnetische Verträglichkeit, mit Wirkung seit 1. Jan. 2010 (SR 734.5).
 Fassung gemäss Anhang Ziff. 2 der V vom 8. Dez. 1997 (AS 1998 54).
 Fassung gemäss Anhang Ziff. 2 der V vom 8. Dez. 1997 (AS 1998 54).
 Aufgehoben durch Ziff. I 2 der V vom 2. Febr. 2000 (AS 2000 762).
@@ -163,7 +161,7 @@ Gebührenpflichtige Tätigkeiten
 
 1 Das Inspektorat erhebt Gebühren für die Tätigkeiten nach Artikel 2 Absatz 1 Buch-
 
-staben a–f und k.13
+staben a–f und k.12
 2 Auslagen werden gesondert berechnet.
 3 Als Auslagen gelten namentlich:
 
@@ -197,7 +195,7 @@ tes verursacht.
 2 Für Tätigkeiten des Inspektorates im Rahmen der Oberaufsicht über elektrische
 
 Anlagen ist der Inhaber der Anlage oder der Inverkehrbringer von elektrischen
-Erzeugnissen gebührenpflichtig.14
+Erzeugnissen gebührenpflichtig.13
 3 Die Gebührenpflicht für Tätigkeiten des Inspektorates im Zusammenhang mit Ent-
 
 eignungsverfahren wird im Enteignungsentscheid festgesetzt.
@@ -246,8 +244,8 @@ e.
 
 2 In dieser Gebühr ist die Abnahmekontrolle eingeschlossen.
 
+12
 13
-14
 
 Fassung gemäss Anhang Ziff. 2 der V vom 8. Dez. 1997 (AS 1998 54).
 Fassung gemäss Anhang Ziff. 2 der V vom 8. Dez. 1997 (AS 1998 54).
@@ -259,7 +257,7 @@ Fassung gemäss Anhang Ziff. 2 der V vom 8. Dez. 1997 (AS 1998 54).
 Energie
 
 2bis Das Inspektorat reduziert die Gebühr nach Absatz 1, wenn sich zeigt, dass die
-Gebühreneinnahmen den Aufwand für die Bearbeitung der Plangenehmigungsgesuche übersteigen.15
+Gebühreneinnahmen den Aufwand für die Bearbeitung der Plangenehmigungsgesuche übersteigen.14
 3 Für die allfällige Prüfung von Festigkeitsberechnungen sowie die Berechnung und
 
 Messung von elektromagnetischen Feldern werden gesonderte Gebühren nach Zeitaufwand erhoben.
@@ -286,10 +284,10 @@ Andere Verfügungen und Entscheide
 1 Für die Erteilung, Änderung oder Aufhebung von Zulassungen und Bewilligungen,
 
 den Erlass von Verboten und für andere Verfügungen und Entscheide erhebt das
-Inspektorat eine Gebühr von höchstens 1500 Franken. Massgebende Bemessungsgrundlage ist der für eine Verfügung benötigte tatsächliche Aufwand des Inspektorates.16
+Inspektorat eine Gebühr von höchstens 1500 Franken. Massgebende Bemessungsgrundlage ist der für eine Verfügung benötigte tatsächliche Aufwand des Inspektorates.15
 2 Ist das Inspektorat Beschwerdeinstanz, so richten sich die Kosten des Beschwerde-
 
-verfahrens nach der Verordnung vom 10. September 196917 über Kosten und Entschädigungen im Verwaltungsverfahren.
+verfahrens nach der Verordnung vom 10. September 196916 über Kosten und Entschädigungen im Verwaltungsverfahren.
 Art. 10
 
 Übrige Tätigkeiten
@@ -301,9 +299,9 @@ wand zuzüglich eines Zuschlags von höchstens 20 Prozent bemessen.
 
 artige Arbeiten.
 
+14
 15
 16
-17
 
 4
 
@@ -328,7 +326,7 @@ Inkasso
 
 1 Die rechtskräftigen Gebühren- und Auslagenverfügungen stehen vollstreckbaren
 
-Urteilen im Sinne von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes18
+Urteilen im Sinne von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes17
 gleich.
 2 Das Inspektorat besorgt das Inkasso der Gebühren und Auslagen und ist Partei
 
@@ -347,29 +345,29 @@ Art. 14
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. Oktober 196719 über das Eidgenössische Starkstrominspektorat wird aufgehoben.
+Die Verordnung vom 24. Oktober 196718 über das Eidgenössische Starkstrominspektorat wird aufgehoben.
 Art. 15
 
 Änderung bisherigen Rechts
 
-1. Die Verordnung vom 6. September 198920 über elektrische Niederspannungsinstallationen wird wie folgt geändert:
+1. Die Verordnung vom 6. September 198919 über elektrische Niederspannungsinstallationen wird wie folgt geändert:
 Art. 38
 …
-2. Die Verordnung vom 26. Juni 199121 über das Plangenehmigungsverfahren für
+2. Die Verordnung vom 26. Juni 199120 über das Plangenehmigungsverfahren für
 Starkstromanlagen wird wie folgt geändert:
 Art. 32 Bst. b
 …
 
+17
 18
 19
 20
-21
 
 SR 281.1
 [AS 1967 1543, 1977 1945, 1986 1062, 1989 1834 Art. 42 Ziff. 1 2126, 1991 2476
 Art. 34 Ziff. 1].
-[AS 1989 1834, 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54 Anhang
-Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4. AS 2002 128 Art. 43].
+[AS 1989 1834, 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54
+Anhang Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4. AS 2002 128 Art. 43].
 [AS 1991 1476, 1992 2499, 1997 1016, 1998 54, 1999 704 754].
 
 5
