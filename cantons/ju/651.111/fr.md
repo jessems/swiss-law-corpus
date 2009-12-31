@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "651.111"
-title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2009"
+title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2010"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/50660/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/50661/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9577"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 Arrêté
 fixant les paramètres applicables en matière de péréquation
-financière pour l'année 2009
-du 24 février 2009
+financière pour l'année 2010
+du 26 janvier 2010
 Le Gouvernement de la République et Canton du Jura,
 vu la loi du 20 octobre 2004 concernant la péréquation financière1),
 vu l'ordonnance du 23 mai 2006 concernant la péréquation financière2),
@@ -48,20 +48,17 @@ d) Indice des ressources
 
 :
 
-2'344.67 CHF/habitant
+2'494,58 CHF/habitant
 (arrondi)
 Selon liste par commune en
 annexe3)
 
 e) Indice des ressources de début de
 zone neutre (xn1 ou yn1, si xn1=yn1)
-:
 f) Indice des ressources donnant
 accès à la dotation minimale (xd1)
-:
 g) Indice des ressources après
 dotation minimale (yd1)
-:
 h) Coefficient progressif d'alimentation
 ya1
 ya2
@@ -75,8 +72,16 @@ yr1
 yr2
 Q générale moyenne
 
+:
+
 90
+
+:
+
 64
+
+:
+
 80
 
 :
@@ -84,9 +89,9 @@ Q générale moyenne
 :
 :
 
-0.075
-0.53
-400
+0.085
+0.615
+350
 100
 
 :
@@ -95,11 +100,11 @@ Q générale moyenne
 :
 :
 
-1.28 (arrondi)
-2.28 (arrondi)
+1.29 (arrondi)
+2.29 (arrondi)
 1
 0.75
-2.28 (arrondi)
+2.29 (arrondi)
 1
 
 651.111
@@ -227,18 +232,38 @@ Porrentruy, montant à compenser
 b) Utilisation par
 la population
 
-CHF 675'063
-CHF 144'990
+District de Delémont
+Bibliothèque de la Ville
+Ludothèque
+Piscines couverte et plein air
+District de Porrentruy
+Bibliothèque municipale
+Bibliothèque municipale des
+jeunes
+Centre de la jeunesse
+Ludothèque municipale
+Piscine de plein air
+c) Isochrones
+
+Valeurs des isochrones
+
+d) Répartition
+pour le district
+de Delémont
+
+District de Delémont
+
+e) Répartition
+pour le district
+de Porrentruy
+
+CHF 698'293
+CHF 223'987
 Communes
 de la couronne
 
 Autres communes
 du district
-
-District de Delémont
-Bibliothèque de la Ville
-Ludothèque
-Piscines couverte et plein air
 
 :
 :
@@ -252,38 +277,32 @@ Piscines couverte et plein air
 0%
 15 %
 
-District de Porrentruy
-Bibliothèque municipale
-Piscine de plein air
+:
 
+25 %
+
+15 %
+
+:
+:
 :
 :
 
 25 %
 25 %
+25 %
+25 %
 
 15 %
 15 %
-
-c) Isochrones
-
-Valeurs des isochrones
+15 %
+15 %
 
 :
 
 10 minutes
 15 minutes
 20 minutes
-
-d) Répartition
-pour le district
-de Delémont
-
-District de Delémont
-
-e) Répartition
-pour le district
-de Porrentruy
 
 Communes de la couronne
 
@@ -327,7 +346,6 @@ Courtedoux et Fontenais.
 La Baroche, Cornol, Damphreux,
 Haute-Ajoie, Lugnez et
 Vendlincourt.
-
 3
 
 651.111
@@ -355,34 +373,25 @@ Selon tableau en annexe3)
 Prestations du
 fonds de soutien
 stratégique
-a) Soutien
-financier
-conditionnel
 
 Art. 6 Les versements du fonds de soutien stratégique à titre de soutien
 financier conditionnel sont fixés dans le tableau annexé3).
 
-b) Aide de
-transition
-
-Art. 7 Les versements du fonds de soutien stratégique à titre d'aide de
-transition pour la période 2005-2009 sont fixés dans le tableau annexé3).
-
 Abrogation
 
-Art. 8 L'arrêté du Gouvernement du 11 mars 2008 fixant les paramètres
-applicables en matière de péréquation financière pour l'année 2008 est
+Art. 7 L'arrêté du Gouvernement du 24 février 2009 fixant les paramètres
+applicables en matière de péréquation financière pour l'année 2009 est
 abrogé.
 
 Entrée en
 vigueur
 
-Art. 9 Le présent arrêté prend effet le 1er janvier 2009.
-Delémont, le 24 février 2009
+Art. 8 Le présent arrêté prend effet le 1er janvier 2010.
+Delémont, le 26 janvier 2010
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le président : Michel Probst
+Le président : Charles Juillard
 Le chancelier : Sigismond Jacquod
 
 1)
@@ -392,6 +401,6 @@ Le chancelier : Sigismond Jacquod
 RSJU 651
 RSJU 651.11
 Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais elle
-se trouve dans le Journal officiel 2009, n° 11, p. 171-172
+se trouve dans le Journal officiel 2010, n° 6, p. 73-74
 
 4
