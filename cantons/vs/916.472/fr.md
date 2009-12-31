@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "916.472"
-title: "Reglement betreffend die Kosten und Entschädigungen im Veterinärwesen"
+title: "Reglement betreffend die Kosten und Entschädigungen im Bereich Veterinärwesen"
 lang: "fr"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/93654/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/93659/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18617"
 format: "pdf"
 ---
@@ -15,364 +15,264 @@ format: "pdf"
 Règlement
 fixant les frais et les indemnités dans le domaine
 vétérinaire
-du 13 avril 2005
-
-Le Conseil d’Etat du canton du Valais
-vu la loi fédérale sur la protection des animaux du 9 mars 1978 (LPA);
-vu la loi d’application de la loi fédérale sur la protection des animaux du
-14 novembre 1984;
-vu la loi fédérale sur les épizooties du 1er juillet 1966 (LFE);
-vu l’ordonnance cantonale d’exécution de la loi fédérale sur les épizooties et
-de son ordonnance du 11 juin 1969;
-vu la loi fédérale sur les denrées alimentaires et les objets usuels du 9 octobre
-1992 (LDAl);
-vu la loi d’application de la loi fédérale sur les denrées alimentaires et les objets usuels du 21 mai 1996;
-vu l’ordonnance cantonale sur la détention et l’abattage des animaux du
-11 décembre 1996;
-vu les articles 88 et suivants de la loi sur la procédure et la juridiction
-administratives du 6 octobre 1976;
-vu la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou
-administratives du 14 mai 1998;
-sur la proposition du département de la santé, des affaires sociales et de
-l’énergie,
+du 10 février 2010
+Le Conseil d'Etat du canton du Valais
+vu la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets
+usuels (Loisur les denrées alimentaires, LDAI);
+vu la loi cantonale concernant l'application de la loi fédérale sur les denrées
+alimentaires et les objets usuels du 21 mai 1996;
+vu la loi fédérale du 16 décembre 2005 sur la protection des animaux (LPA);
+vu la loi cantonale d'application de la loi fédérale sur la protection des
+animaux du 14 novembre 1984;
+vu la loi fédérale du 1er juillet 1966 sur les épizooties (LFE);
+vu la loi cantonale d'application de la loi fédérale sur les épizooties du 13
+novembre2008;
+vu l'ordonnance fédérale concernant la formation de base, la formation
+qualifiante et la formation continue des personnes travaillant dans le Service
+vétérinaire public du 24 janvier 2007;
+vu l'ordonnance cantonale sur la détention et l'abattage des animaux du 11
+décembre1996;
+vu les articles 88 et suivants de la loi cantonale sur la procédure et la
+juridiction administratives du 6 octobre 1976;
+vu la loi cantonale fixant le tarif des frais et dépens devant les autorités
+judiciaires ou administratives du 14 mai 1998;
+sur la proposition du Département des finances, des institutions et de la santé,
 arrête:
 Art. 1
+1
 Le présent règlement fixe les émoluments et les débours perçus ainsi que les
 indemnités versées par les différents organes chargés du domaine vétérinaire,
 notamment:
-a) le Conseil d’Etat par les départements et les services;
+a) le Conseil d'Etat par les départements et les services;
 b) les autorités communales;
-c) les vétérinaires officiels;
+c) les vétérinaires officiels et non officiels;
 d) les polices cantonale, communale et intercommunale;
-e) toute personne mandatée par le service vétérinaire.
-Art. 2
+e) toute personne mandatée par l'Office vétérinaire.
+2
+Le tarif des émoluments et des indemnités est déterminé en points sauf pour
+les tarifs déjà fixés en francs dans d'autres législations. La valeur indicative de
+1 point (tarif vétérinaire) est fixée à 1 franc au moment de l'entrée en vigueur
+du présent règlement. Ce tarif sera automatiquement indexé au 1er janvier de
+chaque année à l'indice des prix à la consommation (IPC).
+
+916.472
+-2Art. 2
 Emoluments perçus en matière de protection des animaux
-2.1 Autorisations
-a) examen d’un programme d’expérience sur
+Emoluments perçus pour toute prestation spéciale qui a occasionné un travail
+dépassant l'activité officielle ordinaire
+a) établissement d'autorisations /heure
+80 pts.
+b) contrôles /heure
+80 pts.
+c) établissement de rapport /heure
+80 pts.
+d) intervention /heure
+80 pts.
+Art. 3
 
-916.472
--2animaux
+Emoluments perçus en matière de denrées alimentaires
+
+3.1 Emoluments perçus et indemnités versées aux contrôleurs non
+vétérinaires en relation avec l'abattage des animaux (selon OAbCv Art.
+63 et 64)
+Contrôle du bétail avant et après l'abattage:
+a) taxe de base par visite de l'établissement d'abattage
+Fr. 20.-b) animal de l'espèce bovine âgé de plus de 6 semaines
+Fr. 12.-c) animal de l'espèce bovine âgé de moins de 6 semaines
 Fr.
-b) autorisation de détenir des animaux sauvages Fr.
-c) autorisation d’exploiter un commerce de petits
-animaux
-d) autorisation d’organiser une exposition
-d’animaux
+8.-d) mouton, chèvre
 Fr.
-e) autorisation de faire de la publicité au moyen
-d’animaux
-f) autorisation d’exploiter un jardin/ un parc
-zoologique
+8.-e) agneau, cabris
 Fr.
-g) autres autorisations
+3.--1
+f) porc
 Fr.
-2.2 Contrôles
-a) contrôle/renouvellement de l’autorisation
-de détention d’animaux sauvages
-b) contrôle de commerce de petits animaux
-c) contrôles divers
+8.-g) porcelet
 Fr.
-2.3 Etablissement de rapport: frais d’enquête et de
-rédaction: par heure
-2.4 Chiens trouvés et chiens saisis: frais administratifs
-
-200.– à Fr. 500.–
-50.– à Fr. 100.–
-Fr. 200.–
-50.–
-
-à Fr. 100.–
-Fr. 100.–
-
-300.– à Fr. 500.–
-100.– à Fr. 300.–
-
-50.–
-
-Fr. 50.–
-Fr. 70.–
-à Fr. 300.–
-
+3.-h) cheval
+Fr. 12.-i) autre bétail de boucherie
 Fr.
-
-Fr. 70.–
-30.–
-
-Art. 3 Emoluments perçus et indemnités versées en matière de denrées
-alimentaires
-3.1
-Emoluments perçus et indemnités versées en relation avec la détention et l’abattage des animaux
-I. Contrôle du bétail avant et après l'abattage:
-a) taxe de base par visite de l’établissement d’abattage
-Fr. 20.–
-b) bovin
-Fr. 12.–
-c) veau
-Fr. 8.–
-d) mouton, chèvre
-Fr. 8.–
-e) porc
-Fr. 8.–
-f) cheval
-Fr. 12.–
-g autre bétail de boucherie
-Fr. 8.–
-h) gibier d’élevage à onglons
-Fr. 8.–
-i) sanglier
-Fr. 8.–
-II. Contrôle vétérinaire d’un animal malade ou suspect:
-a) contrôle des viandes: voir sous chiffre I;
-b) frais de prélèvements pour l’analyse microbiologique
-des viandes
-Fr. 15.–
-(y compris les frais d’analyse à la charge du canton);
-c) contrôle de la carcasse après l’analyse microbiologique: voir sous
-chiffre I;
-3.1.1
-Frais de cours de formation continue
-Indemnités pour la participation des contrôleurs des viandes à des
-cours de formation continue:
-a) contrôleurs vétérinaires
-par journée
-Fr. 220.–
-par demi-journée
-Fr. 120.–
-b) contrôleurs non vétérinaires
-par journée
-Fr. 140.–
-par demi-journée
-Fr. 80.–
-
-916.472
--33.1.2
-
-3.2
-
-3.3
-3.4
+8.-j) gibier d'élevage à onglons
+Fr.
+8.-k) sanglier
+Fr.
+8.-3.2 Emoluments perçus pour prestations, contrôles et autorisations 120 pts. /heure
+particuliers visés à l'art. 45, al. 2, let. b à e, de la loi du 9
+octobre 1992 sur les denrées alimentaires
 Art. 4
 4.1
-4.2.
+4.2
 
-4.2.1.
+4.2.1
 
-4.2.2.
-
-Indemnisation des contrôleurs des viandes
-a) La commune facture et encaisse les émoluments selon chiffre 3.1
-et en remet l’intégralité au contrôleur.
-b) Dans les grands établissements, un émolument global calculé selon les coûts effectifs peut être perçu.
-c) Les contrôleurs des viandes engagés à plein temps par une commune ne sont pas indemnisés pour leur participation à des cours de
-formation continue.
-d) L'indemnisation pour la formation continue des autres contrôleurs
-de viande est à la charge du canton.
-Emoluments perçus pour les contrôles ayant donné lieu à contestation:
-a) frais d’enquête: par heure
-Fr. 70.–
-b) frais de prélèvement et de port
-Fr. 50.–
-Emoluments perçus pour prestations et contrôles spéciaux:
-frais de prélèvement et de port
-Fr. 50.–
-Autorisation: autorisation d’exploiter
-un abattoir
-Fr. 200.– à Fr. 800.–
-Emoluments perçus et indemnités versées en matière d’épizooties
-Taxe de base: par exploitation
-Fr. 26.–
+Emoluments perçus et indemnités versées en matière d'épizooties
+Taxe de base par exploitation
 Prestations particulières
-Les émoluments indiqués ci-dessous comprennent l'identification des
-animaux, la rédaction de rapports, l'emballage et l'envoi du rapport et
-du matériel prélevé.
-Lors d'interventions généralisées dans une région, un tarif spécial sera
-édicté.
+Les tarifs indiqués ci-dessous comprennent l'identification des
+animaux, la rédaction de rapports y compris électroniques,
+l'emballage et l'envoi du rapport et du matériel prélevé.
+Lors d'interventions généralisées dans une région, un tarif
+spécial peut être édicté.
 Prélèvement de sang
-a) Bovins (à l'exception des taureaux d’élevage, des taureaux à
-l’engrais et des vaches allaitantes)
-aa) animal unique
-Fr. 15.–
-ab) plusieurs animaux
-- 1 à 30 animaux.
-Fr. 8.–
-- par animal en plus
-Fr. 7.–
-b) Taureaux d’élevage (dès 18 mois)
-Fr. 15.–
-c) Vaches allaitantes et taureaux à l’engrais (en stabulation libre)
-ca) animal unique
-Fr. 15.–
-cb) plusieurs animaux
-- 1 à 30 animaux
-Fr. 10.–
-- par animal en plus
-Fr. 8.–
-d) Porcs: par animal
-Fr. 15.–
-e) Chèvres, moutons, buffles, cervidés, lamas
-ea) animal unique
-Fr. 15.–
-eb) plusieurs animaux
-- 1 à 30 animaux
-Fr. 8.–
-- par animal en plus
-Fr. 7.–
-f) Volailles: par animal
-Fr. 9.–
-Prélèvement de sang dans les abattoirs
-(toutes catégories d'animaux)
-Fr. 8.–
+a) Bovins (à l'exception des types cités en b) par animal
+b) Vaches allaitantes, taureaux à l'engrais (en stabulation
+libre), taureaux d'élevage et buffles (dès 12 mois) par animal
+c) Porcs par animal
+d) Chèvres, moutons, cervidés, camélidés par animal
+
+26 pts.
+
+8 pts.
+15 pts.
+15 pts.
+8 pts.
 
 916.472
--44.2.3.
-4.2.4.
-4.2.5.
-4.2.6.
-4.2.7.
-4.2.8.
-
-4.2.9.
-
-4.2.10
-4.3
-4.3.1.
-
-4.3.2
-
-4.4
-4.5
-
-Prélèvement de lait
-- prélèvement de lait (test de Schalm compris): par animal Fr. 6.–
-- prélèvement de lait du troupeau: par exploitation
-Fr. 16.–
-Prélèvement d'arrière-faix
-Fr. 17.–
-Prélèvement de matière fécale
-- par animal
-Fr. 7.–
-- matière fécale pour l'ensemble du troupeau
-Fr. 13.–
-Tuberculinisation, y compris contrôle: par animal
-- 1 à 10 animaux
-Fr. 10.–
-- par animal en plus
-Fr. 7.–
-Traitement contre le varron: par animal
-- injection sous-cutanée
-Fr. 4.–
-Vaccination (charbon symptomatique, etc.) et traitement par injection
-intramusculaire
-- 1 à 30 animaux
-Fr. 5.–
-- par animal en plus
-Fr. 3.–
-Prélèvement d'organes, d'échantillons de viande et de cervelle
-prélèvement d'organes et d'échantillons de viande dans les abattoirs:
-par animal
-Fr. 12.–
-prélèvement d'échantillons de cervelle à la cuillère (ESB – EST) dans
-les abattoirs: par animal
-a) ESB
-Fr. 12.–
-b) EST
-Fr. 8.–
-Autopsie, y compris prélèvement d’échantillons
-- petit bétail
-Fr. 40.–
-- gros bétail
-Fr. 80.–
-Activités officielles sur ordre du vétérinaire cantonal
-Cours de formation
-- par heure
-Fr. 120.–
-- par demi-journée (max.)
-Fr. 250.–
-- par journée entière (max.)
-Fr 390.–
-Activités spéciales (vacations pratiques)
-- par heure
-Fr. 148.–
-- par demi-journée (max.)
-Fr. 350.–
-- par journée entière (max.)
-Fr. 560.–
-Divers
-a) certificats ou rapports spéciaux
-Fr. 20.–
-b) frais de port
-selon quittance
-Autorisations
-a) autorisation pour l'affouragement de déchets de
-cuisine aux porcs
-Fr. 100.–
-b) autorisation de pratiquer l'insémination artificielle
-Fr. 100.–
-c) autorisation pour pareur d'onglons
-Fr. 60.–
-d) renouvellement d’autorisation
-Fr. 20.–
-e) autorisation d'organiser une exposition ou un
-marché de bétail
-Fr. 50.– à Fr. 150.–
-f) autres autorisations
-Fr. 50.– à Fr. 200.–
-
-916.472
--54.6
-
-4.7
-4.8
-
-Importation
-a) autorisation pour l'importation de poussins d'un jour
-Fr. 50.–
-b) autorisation pour l'importation d'autres oiseaux
-Fr. 10.–
-c) importation d'animaux vivants nécessitant des mesures de surveillance:
-ca) le premier animal
-Fr. 50.–
-cb) les animaux suivants
-Fr. 10.–
-Exportation
-a établissement d'un certificat pour l'exportation
-Fr. 30.–
-b) validation d'un certificat pour l'exportation
-Fr. 20.–
-Indemnités versées en matière de maladie des abeilles
-Jour
-DemiHeure isolée
-journée
-a) Inspecteurs cantonaux
-Fr. 220.– Fr. 140.– Fr. 35.–
-b) Inspecteurs régionaux et
-auxiliaires
-Fr. 185.– Fr. 110.– Fr. 30.–
-c) Experts taxateurs
-Fr. 185.– Fr. 110.– Fr. 30.–
+-3e) Volailles par animal
+Prélèvement de sang dans les abattoirs (toutes catégories
+d'animaux) par animal
+4.2.3 Prélèvement de lait
+4.2.4 Prélèvement d'arrière-faix
+4.2.5 Prélèvement de matière fécale
+4.2.6 Tuberculinisation, y compris contrôle par animal
+4.2.7 Injection sous-cutanée ou intramusculaire
+4.2.8 Prélèvement d'organes, d'échantillons de viande dans les
+abattoirs par animal
+4.2.9 Prélèvement d'échantillons de cervelle à la cuillère (ESB,
+EST) par animal
+4.2.10 Autopsie, y compris prélèvement d'échantillons
+petit bétail
+gros bétail
+4.2.11 Temps d'attente occasionné par un manque de préparation ou
+mise à disposition insuffisante de personnel et d'infrastructure
+par heure
+4.2.2
 
 Art. 5
-Disposition commune
-Frais de déplacement par km:
+5.1
+5.1.1
 
-Fr. 0,70
+5.1.2
 
+5.1.3
+
+5.2
+5.2.1
+
+5.2.2
+
+9 pts.
+8 pts.
+6 pts.
+18 pts.
+8 pts.
+10 pts.
+4 pts.
+12 pts.
+12 pts.
+40 pts.
+80 pts.
+148 pts.
+
+Indemnités versées dans le domaine vétérinaire
+Activités du vétérinaire officiel ou du vétérinaire
+délégué sur ordre du vétérinaire cantonal
+Activités spéciales (vacations pratiques)
+par heure
+148 pts.
+par demi-journée (< 4h15)
+350 pts.
+par journée entière (8h30)
+560 pts.
+Cours de formation
+par heure
+70 pts.
+par demi-journée (<4 h15.)
+210 pts.
+par journée entière (8h30)
+390 pts.
+Divers
+a) certificats, autorisations, rapports spéciaux
+80 pts. / heure
+b) temps de déplacement
+70 pts. / heure
+c) frais de port
+selon quittance
+Activités de la personne non vétérinaire mandatée sur
+ordre vétérinaire cantonal
+Activités spéciales (vacations pratiques)
+par heure
+40 pts.
+par demi-journée (< 4h15)
+140 pts.
+par journée entière (8h30)
+230 pts.
+Divers
+
+916.472
+-4a) rapports spéciaux
+b) temps de déplacement
+c) frais de port
 Art. 6
+
+30 pts. / heure
+30 pts. / heure
+selon quittance
+
+Indemnités versées en matière de maladie des abeilles
+
+a) Inspecteurs cantonaux:
+par heure
+par demi-journée (< 4h15)
+par journée entière (8h30)
+
+40 pts.
+140 pts.
+230 pts.
+
+b) Inspecteurs régionaux et suppléants, experts taxateurs
+par heure
+par demi-journée (< 4h15)
+par journée entière (8h30)
+
+30 pts.
+120 pts.
+200 pts.
+
+Art.7
+7.1
+
+7.2
+7.3
+
+Dispositions communes
+Emoluments perçus pour toute prestation spéciale qui a occasionné un
+travail dépassant l'activité ordinaire
+a) établissement d'autorisations /heure
+80 pts.
+b) contrôles /heure
+80 pts.
+c) établissement de rapport /heure
+80 pts.
+d) intervention /heure
+80 pts.
+Frais de déplacement
+par km
+0.70 ct
+Les indemnités se calculent sur une base horaire, mais au maximum
+jusqu'à concurrence de l'indemnité par demi-jour, le cas échéant par
+jour
+
+Art. 8
 Dispositions finales
 1
-Le présent règlement abroge:
-- l’arrêté fixant les tarifs pour vacations officielles des experts taxateurs et
-marqueurs, des inspecteurs cantonaux, régionaux et auxiliaires des ruchers,
-des conseillers apicoles et moniteurs éleveurs, des inspecteurs du bétail et
-des viandes du canton du Valais, du 18 mars 1992;
-- l’arrêté concernant les taxes pour l’exécution de la législation sur la protection des animaux, du 1er mai 1985;
-- l’arrêté fixant le tarif des indemnités versées aux vétérinaires pour la lutte
-contre les épizooties du 17 janvier 2001;
-- l’arrêté sur l’organisation du contrôle des viandes du 25 août 1971;
-- les articles 16, 17 et 18 de l’ordonnance sur la détention et l’abattage des
-animaux, du 11 décembre 1996.
+Le présent règlement abroge le règlement fixant les frais et indemnités dans
+le domaine vétérinaire du 13 avril 2005.
 2
-Le présent règlement entre en vigueur le 1er juin 2005.
-Ainsi décidé en Conseil d’Etat, à Sion le 13 avril 2005.
-Le président du Conseil d’Etat: Jean-René Fournier
+Le présent règlement, publié dans le Bulletin officiel, entre en vigueur le 1er
+janvier 2010.
+Ainsi décidé en Conseil d'Etat, à Sion le 10 février 2010.
+Le président du Conseil d'Etat: Claude Roch
 Le chancelier: Henri v. Roten
+
+Powered by TCPDF (www.tcpdf.org)
