@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/118549/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/118563/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
@@ -91,10 +91,9 @@ Bleienbach
 
 Bleienbach
 
-Langenthal
+Langenthal [Teneur du 13. 10. 2009]
 
 Langenthal
-Untersteckholz
 
 Lotzwil [Teneur du 8. 8. 2006]
 
@@ -376,95 +375,15 @@ Ville de Bienne et commune municipale d'Evilard; paroisse générale de Bienne, 
 suivantes:
 a
 
-Kirchgemeinde Biel-Stadt
-Cette paroisse comprend les fidèles de langue allemande domiciliés dans la partie de la
-commune municipale de Bienne dont la limite ouest est identique à celle de la commune
-municipale (montagne de Vigneules-lac-Thièle-rue d'Aarberg-Suze de Madretsch). A l'endroit où
-la limite de la commune municipale quitte la Suze de Madretsch, la limite de la paroisse suit la
-Suze de Madretsch jusqu'au point où la Suze se divise en trois bras; de là, elle continue à suivre
-la Suze en direction de l'est (en incluant l'île du Moulin) jusqu'à la rue du Moulin. Puis, se
-dirigeant au nord-ouest, la limite de la paroisse longe, dans leur milieu, les artères suivantes: rue
-du Moulin, chemin Vert, rue de Boujean, chemin Redern, rue Hermann-Lienhard, jusqu'à la route
-de Reuchenette. De là, elle va vers le nord, passant entre les nos 65 et 67 de la route de
-Reuchenette pour atteindre la voie ferrée qu'elle longe en direction nord-est (à l'exclusion de
-l'immeuble sis au no 119 de la route de Reuchenette, au nord de la voie ferrée et appartenant à
-la paroisse de Biel-Bözingen) jusqu'au point où la voie ferrée traverse la Suze. La limite de la
-paroisse suit alors la Suze vers le nord jusqu'à la limite de la commune municipale de Bienne. De
-là, elle suit la limite du district vers l'ouest en incluant également le territoire de la commune
-municipale d'Evilard.
+Deutschsprachige Kirchgemeinde Biel [Teneur du 11. 8. 2009]
+Cette paroisse comprend les fidèles de langue allemande domiciliés dans les communes
+municipales de Biel/Bienne et Evilard. [Teneur du 11. 8. 2009]
 
-b
-
-Kirchgemeinde Biel-Madretsch
-Cette paroisse comprend, sur le territoire de la commune municipale de Bienne, la partie qui,
-limitée au nord par la Suze de Madretsch, commence au no 37 de la rue Aebi et finit au no 53 de
-la rue des Cygnes (ces deux immeubles y étant inclus). La limite nord est identique à celle de la
-paroisse de Biel-Stadt. La limite à l'est (par rapport à la paroisse de Biel-Mett) se dirige vers le
-sud en ligne droite à travers la gare de triage: partant de la Suze de Madretsch, elle franchit le
-remblai de la ligne CFF Bienne-Soleure pour aboutir à la route de Mâche jusqu'aux nos 43 et 34
-inclusivement; de là, elle emprunte le chemin Marie-Louise-Bloesch jusqu'à l'école des Tilleuls
-(qui appartient à la paroisse de Biel-Madretsch), vire à l'est, traverse le Chräjenberg, atteint le
-chemin des Molasses, qu'elle suit en direction sud jusqu'à la limite de la commune municipale de
-Brügg. Au sud, la limite de la paroisse longe celle de la commune municipale de Brügg du
-Fröschenloch à la Thièle, en passant par la forêt de Brügg, au sud du cimetière municipal, par la
-route d'Aegerten, la route de Berne et le chemin des Païens. A l'ouest, la limite de la paroisse
-suit celle de la limite de la commune municipale de Nidau, formée par la Thièle, le chemin des
-Aulnes, la route de Berne, celle d'Aegerten, le chemin Ganguillet, la Grenzstrasse (qui fait partie
-de Nidau) et la rue Moser jusqu'au no 37 de la rue Aebi. Font partie de la paroisse les propriétés
-portant les nos suivants: 1 a et 8 du chemin des Aulnes, 2 et 7 du chemin Ganguillet, 1 et 2 de la
-route d'Aegerten, 1 et 8 de la rue Moser. Les nos 2 et 4 de la rue Moser font partie de Nidau.
-
-c
-
-Kirchgemeinde Biel-Mett
-Cette paroisse comprend, sur le territoire de la commune municipale de Bienne, la partie
-délimitée comme suit: Au nord, la limite part des écluses partielles (près des ateliers CFF),
-remonte le cours de la Suze jusqu'au tronçon nord du chemin du Lézard au sud du no 66 de la
-route de Büren, puis emprunte le chemin du Lézard, le Kirchenfeldweg en direction est, la
-Länggasse en direction nord, le Feldweg au sud de la patinoire; en direction est, elle traverse par
-le milieu le marais de Boujean (où l'on projette de construire la route de Granges), vire au sud en
-empruntant le chemin de l'Allmend jusqu'au tracé de la voie et longe, en direction est, la ligne
-CFF Bienne-Soleure jusqu'à la limite de la commune municipale de Perles. A l'est, elle longe la
-limite de la commune municipale de Safnern. Au sud, elle traverse la forêt du Büttenberg, longe
-les limites des communes municipales de Safnern, d'Orpund et de Brügg, franchit la crête de la
-forêt du Chräjenberg, atteint le chemin Seiler, emprunte le chemin Marie-Louise-Bloesch jusqu'à
-la route de Mâche, traverse la gare des marchandises en ligne droite jusqu'à la passerelle pour
-piétons qui se trouve au coude de la Suze de Madretsch à 150 m en aval des écluses partielles.
-A l'ouest, la limite remonte la Suze de Madretsch jusqu'aux dites écluses.
-
+b à ... [Abrogées le 11. 8. 2009]
 d
-
-Kirchgemeinde Biel-Bözingen
-Cette paroisse comprend, sur le territoire de la commune municipale de Bienne, la partie
-délimitée comme suit: A l'est, partant de l'intersection des limites des districts de Bienne et de
-Courtelary (ou des limites communales Bienne/Vauffelin) avec la limite communale
-Bienne/Perles, la limite de la paroisse suit celle de Perles en direction sud jusqu'au moment où
-elle rencontre la limite de la parcelle réservée à la voie CFF (ligne Bienne-Soleure). Au sud, de
-ce dernier point, la limite de la paroisse suit, en direction de l'ouest, la limite nord de la parcelle
-citée jusqu'au Längfeldweg (parcelle no 4162), puis traverse cette parcelle par son milieu en
-direction nord (chemin de l'Allmend sur 70 m environ) jusqu'à la parcelle no 59 (route projetée de
-Granges jusqu'à la rue Renfer), qu'elle traverse aussi par le milieu jusqu'à la limite commune des
-biens-fonds nos 4214 et 4215; elle suit cette limite, même lorsque, par la suite, celle-ci sépare les
-anciennes communes politiques de Boujean et de Mâche (Länggasse-Kirchenfeldweg jusqu'à la
-route de Büren et ensuite, en direction ouest, par le chemin du Lézard); elle atteint ainsi le milieu
-de la Suze qu'elle descend jusqu'à la rue du Moulin. A l'ouest, partant de la Suze, la limite se
-dirige vers le nord en suivant par le milieu les rues et parcelles suivantes: nos 4112 (rue du
-Moulin), 4056 (chemin Vert), 3648 (route de Boujean), 4055 (chemin Redern), 969 (rue H.Lienhard), 968 (route de Reuchenette) jusqu'à la limite qui, partant de cette dernière rue, sépare
-les biens-fonds nos 3979 (no 65 de la route de Reuchenette), d'une part, et 3981 (no 67 de la
-route de Reuchenette) et 3980, d'autre part; elle longe cette limite et son prolongement à travers
-la parcelle des CFF (ligne Bienne-La Chaux-de-Fonds) jusqu'à son intersection avec la limite de
-cette dernière parcelle; elle suit cette dernière limite vers l'est jusqu'à la Suze, puis longe la limite
-de la forêt de bourgeoisie de Bienne (parcelles nos 5560, 5559 et 6745) jusqu'à la limite qui
-sépare les districts de Bienne et de Courtelary ou jusqu'à la limite des communes de Bienne et
-de Vauffelin. Au nord, partant de ce point, elle longe cette limite vers l'est jusqu'à la limite qui
-sépare les communes municipales de Bienne et de Perles.
-
-e
-
-Paroisse française de Bienne [Teneur du 14. 10. 2008]
+e Paroisse française de Bienne [Teneur du 14. 10. 2008]
 Cette paroisse comprend les fidèles de langue française domiciliés dans les communes
 municipales de Biel/Bienne et Evilard.
-
 f
 
 ... [Abrogée le 14. 10. 2008]
@@ -579,7 +498,7 @@ Wynigen
 Rumendingen
 Wynigen
 
-7. District de Courtelary [Teneur du 16. 10. 2007]
+7. District de Courtelary [Teneur du 14. 10. 2008]
 Corgémont-Cortébert
 
 Corgémont
@@ -594,18 +513,18 @@ La Ferrière
 
 La Ferrière
 
-Orvin
-
-Orvin
-
-Péry-La Heutte
-
-La Heutte
-Péry
-
 Renan
 
 Renan (BE)
+
+Rondchâtel
+
+La Heutte
+Orvin
+Péry
+Plagne
+Romont (BE)
+Vauffelin
 
 Saint-Imier
 
@@ -623,12 +542,6 @@ Tramelan
 
 Mont-Tramelan
 Tramelan
-
-Vauffelin
-
-Plagne
-Romont (BE)
-Vauffelin
 
 Villeret
 
@@ -672,16 +585,15 @@ Grafenried-Fraubrunnen [Teneur du 16. 4. 2003]
 Fraubrunnen
 Grafenried
 
-Jegenstorf-Urtenen
+Jegenstorf-Urtenen [Teneur du 24. 2. 2009]
 
-Ballmoos
 Jegenstorf
 Iffwil
 Mattstetten
 Münchringen
 de Scheunen seulement le hameau
 d'Oberscheunen
-Urtenen
+Urtenen-Schönbühl
 Zauggenried
 Zuzwil (BE)
 
@@ -825,9 +737,8 @@ Rubigen
 Tägertschi
 Trimstein
 
-Oberdiessbach
+Oberdiessbach [Teneur du 5. 8. 2008]
 
-Aeschlen
 Bleiken bei Oberdiessbach
 Brenzikofen
 Freimettigen
@@ -959,7 +870,6 @@ Nods
 Nods
 
 16. District de Nidau
-
 Bürglen
 
 Aegerten
@@ -976,16 +886,17 @@ Orpund
 Safnern
 Scheuren
 
-Ligerz
-
-Ligerz
-
 Nidau
 
 Bellmund
 Ipsach
 Nidau
 Port
+
+Pilgerweg Bielersee [Teneur du 11. 8. 2009]
+
+Ligerz
+Twann-Tüscherz
 
 Sutz
 
@@ -999,8 +910,6 @@ Hermrigen
 Mörigen
 Täuffelen
 
-Twann, Tüscherz-Alfermée [Teneur du 16. 4. 2003] Tüscherz-Alfermée
-Twann
 Walperswil- Bühl [Teneur du 16. 4. 2003]
 
 Bühl
@@ -1074,7 +983,6 @@ Zweisimmen
 Zweisimmen
 
 20. District de Gessenay
-
 Gsteig bei Gstaad
 
 Gsteig bei Gstaad
@@ -1347,10 +1255,10 @@ Lützelflüh, sans le territoire de Lauterbach
 [Teneur du 16. 4. 2003]
 
 Rüegsau
+Sumiswald
 
 Rüegsau
 
-Sumiswald
 Cette paroisse comprend la commune municipale de Sumiswald, à l'exception des territoires rattachés à la
 paroisse de Wasen. La limite par rapport à la paroisse de Wasen part de la limite communale SumiswaldDürrenroth, à l'angle nord de l'immeuble feuillet Sumiswald 766; elle suit exclusivement les limites des
 immeubles jusqu'à la limite communale Sumiswald-Trachselwald. Les immeubles feuillets Sumiswald 766,
@@ -1378,7 +1286,6 @@ Wyssachen
 Wyssachen
 
 26. District de Wangen [Teneur du 29. 4. 2008]
-
 Herzogenbuchsee
 
 Berken
@@ -1435,6 +1342,7 @@ et d'administration.
 allemande dans la partie francophone du canton portent un nom dans leur propre langue. Les cures d'une
 minorité linguistique qui font partie d'une paroisse de la majorité peuvent utiliser dans leur correspondance
 officielle une traduction du nom de la paroisse.
+
 Art. 4
 Coïncidence des limites paroissiales avec les limites communales
 1 Les limites des paroisses correspondent à celles des communes, pour autant que le présent arrêté et
@@ -1492,11 +1400,33 @@ Herzogenbuchsee en une commune municipale du nom de Herzogenbuchsee; en vigueur 
 29.4.2008 AGC
 ROB 08–59 (ch. 3); AGC concernant la fusion des communes municipales de Heimenhausen et de
 Wanzwil ainsi que de la commune mixte de Röthenbach bei Herzogenbuchsee en une commune
+
 municipale du nom de Heimenhausen; en vigueur dès le 1. 1. 2009
 5.8.2008 AGC
 ROB 08–105 (ch. 3); AGC concernant la fusion des communes municipales de Riggisberg et de Rüti bei
 Riggisberg en une commune municipale du nom de Riggisberg; en vigueur dès le 1. 1. 2009
+5.8.2008 AGC
+ROB 08–104 (ch. 3); AGC concernant la fusion des communes municipales de Aeschlen et de
+Oberdiessbach en une commune municipale du nom de Oberdiessbach; en vigueur dès le 1. 1. 2010
 14.10.2008 AGC
 ROB 08–112 (ch. 2); AGC concernant la fusion des paroisses réformées évangéliques françaises de
 Bienne-Mâche-Boujean, Bienne-Madretsch et Bienne-Pasquart en une paroisse du nom de Paroisse
 réformée évangélique française de Bienne; en vigueur dès le 1. 1. 2009
+14.10.2008 AGC
+ROB 08–111 (ch. 2); AGC concernant la fusion des paroisses réformées évangéliques d'Orvin, Péry-La
+Heutte et Vauffelin en une paroisse du nom de Paroisse réformée évangélique de Rondchâtel; en vigueur
+dès le 1. 1. 2010
+24.2.2009 AGC
+ROB 09–27 (ch. 4); AGC concernant la fusion des communes municipales de Ballmoos et de Jegenstorf
+en une commune municipale du nom de Jegenstorf; en vigueur dès le 1. 1. 2010
+11.8.2009 AGC
+ROB 09–80 (ch. 2); AGC concernant la fusion des paroisses réformées évangéliques de Ligerz et de
+Twann et Tüscherz-Alfermée en une paroisse réformée évangélique du nom de Kirchgemeinde Pilgerweg
+Bielersee; en vigueur dès le 1. 1. 2010
+11.8.2009 AGC
+ROB 09–82 (ch. 2); AGC concernant la fusion des paroisses réformées évangéliques Kirchgemeinde BielBözingen, Kirchgemeinde Biel-Madretsch, Kirchgemeinde Biel-Mett et Kirchgemeinde Biel-Stadt en une
+paroisse du nom de Deutschsprachige evangelisch-reformierte Kirchgemeinde Biel; en vigueur dès le 1. 1.
+2010
+13.10.2009 AGC
+ROB 09–107 (ch. 3); AGC concernant la fusion des communes municipales d'Untersteckholz et de
+Langenthal en une commune municipale du nom de Langenthal; en vigueur dès le 1. 1. 2010
