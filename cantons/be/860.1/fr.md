@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/102736/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/102747/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19876"
 format: "pdf"
 ---
@@ -600,6 +600,7 @@ de l'aide matérielle.
 Art. 46
 
 Commune de domicile et commune de séjour
+1. Généralités [Teneur du 20. 1. 2009]
 1 L'octroi de l'aide sociale aux personnes séjournant dans le canton de Berne incombe à la commune
 
 dans laquelle la personne a son domicile civil.
@@ -608,9 +609,39 @@ dans laquelle la personne a son domicile civil.
 le canton de Berne ou qu'elle a besoin d'une aide immédiate en dehors de sa commune de domicile.
 3 Les conflits de compétence entre communes sont tranchés en procédure d'action par le préfet ou la
 
-préfète du district de la commune défenderesse.
+préfète de l’arrondissement administratif [Teneur du 28. 3. 2006] de la commune défenderesse.
 4 Les compétences accordées au canton en vertu de la législation spéciale sont réservées.
 
+Art. 46a [Introduit le 20. 1. 2009]
+2. Asile
+1 Les compétences définies à l’article 46, alinéas 1 et 2 s’appliquent également aux
+
+a
+
+réfugiés pour lesquels la Confédération ne verse plus de subvention à l’aide sociale;
+
+b
+
+personnes à protéger au bénéfice d’une autorisation de séjour pour lesquelles la Confédération
+ne verse plus de subvention à l’aide sociale;
+
+c
+
+personnes admises provisoirement séjournant en Suisse de manière conforme au droit depuis
+plus de sept ans.
+
+2 La Direction de la santé publique et de la prévoyance sociale est compétente pour ce qui concerne les
+
+réfugiés et les personnes à protéger au bénéfice d’une autorisation de séjour tant que la Confédération
+verse des subventions à l’aide sociale en faveur de ces personnes.
+3 La Direction de la santé publique et de la prévoyance sociale et les communes peuvent, dans leur
+
+domaine de compétence, déléguer l’octroi de l’aide sociale à des organismes responsables publics ou
+privés par le biais de contrats de prestations. Ces organismes peuvent rendre des décisions dans le cadre
+des compétences déléguées.
+4 Le Conseil-exécutif peut fixer par voie d’ordonnance des conditions minimales pour la conclusion d’un
+
+tel contrat de prestations.
 Art. 47
 Communes bourgeoises
 1. Aide sociale bourgeoise
@@ -640,6 +671,7 @@ biens de bourgeoisie, la procédure à suivre ainsi que la libération de l'obli
 contribution.
 6. Procédure
 Art. 49
+
 Demande
 1 Sauf cas exceptionnels où la procédure d'octroi de l'aide sociale est ouverte d'office, il est nécessaire de
 
@@ -663,7 +695,6 @@ recours.
 2 Les décisions favorables peuvent être rédigées et notifiées sous une autre forme. Sur demande, le
 
 service social est toutefois tenu de rendre une décision susceptible de recours.
-
 Art. 52
 Recours
 1 Le préfet ou la préfète connaît des recours formés contre les décisions rendues par un service social.
@@ -687,42 +718,17 @@ Art. 54
 admises à la compensation des charges conformément aux dispositions des articles 78 ss.
 2 Les dépenses des communes bourgeoises ne sont pas admises à la compensation des charges.
 
-8. Mesures dans le domaine de l'asile
-Art. 55
-Octroi de l'aide sociale
-1 L'octroi de l'aide sociale aux personnes à protéger possédant une autorisation de séjour et aux réfugiés
-
-est régi par les dispositions de la présente loi.
-2 L'octroi de l'aide sociale aux requérants d'asile, aux personnes à protéger sans autorisation de séjour et
-
-aux personnes admises à titre provisoire est régi par le droit fédéral et dépend des contributions allouées
-par la Confédération.
-3 L'exécution de l'aide sociale octroyée aux requérants d'asile, aux personnes à protéger, aux personnes
-
-admises à titre provisoire et aux réfugiés peut être déléguée à des organes responsables publics ou privés
-par un contrat de prestations.
-Art. 56
-Assignation aux communes
-1 Il incombe au canton de procéder à l'assignation des personnes dans une commune. L'assignation
-
-fonde la compétence des communes en matière d'aide sociale.
-2 Chaque commune est tenue d'accueillir les personnes relevant du droit d'asile qui lui sont assignées.
-3 Le Conseil-exécutif édicte les dispositions d'exécution nécessaires. Il fixe la répartition et la procédure
-
-d'assignation après avoir entendu les préfets et préfètes et les communes.
-Art. 57
-Prestations particulières
-La Direction de la police et des affaires militaires [Teneur du 26. 6. 2003] peut proposer aux requérants
-d'asile et aux personnes à protéger des prestations particulières destinées à préparer et faciliter le retour
-dans leur pays et à favoriser leur formation, leur occupation et leur insertion.
+8. ... [Abrogé le 20. 1. 2009]
+Art. 55 à 57
+... [Abrogés le 20. 1. 2009]
 IV. Aide sociale institutionnelle
 1. Dispositions générales
 Art. 58
 Prestations
-
 1 L'aide sociale institutionnelle désigne les prestations fournies en mode résidentiel ou ambulatoire,
 
 notamment dans les domaines de la prévention, des conseils et de l'encadrement, des soins et de la
+
 thérapie, de l'hébergement, de l'éducation et de la formation, de l'occupation et de l'insertion.
 2 Les prestations sont fournies par des organes publics ou privés (fournisseurs de prestations).
 3 Sous réserve de la preuve du besoin, les prestations de l'aide sociale institutionnelle sont accessibles à
@@ -783,9 +789,9 @@ nécessaires.
 4 Dans la mesure du possible, ils fixent des objectifs qualitatifs et quantitatifs susceptibles de permettre un
 
 contrôle ultérieur des résultats.
-
 Art. 64
 Contrôles de résultats
+
 1 L'efficacité des prestations de l'aide sociale institutionnelle et des prestations fournies fait l'objet de
 
 contrôles réguliers.
@@ -845,11 +851,11 @@ d'aide et de soins à domicile, les foyers pour personnes âgées, les foyers m�
 malades chroniques et les divisions de soins des hôpitaux.
 Art. 69
 Promotion de la santé et aide aux toxicomanes
-
 1. Prestations
 1 En collaboration avec les communes, la Direction de la santé publique et de la prévoyance sociale
 
 assure les prestations requises pour la promotion de la santé, la prévention de la toxicomanie et l'aide aux
+
 toxicomanes.
 2 Il s'agit notamment des prestations fournies par les institutions de prévention, de consultation et
 
@@ -917,9 +923,9 @@ des contributions à des organisations sociales.
 
 sur le développement et la mise en œuvre de nouveaux modèles de prévention et d'insertion, systèmes
 d'incitation et modes de rétribution.
-
 4. Rétribution des prestations
 Art. 74
+
 Octroi de contributions
 1 Les prestations des fournisseurs de prestations sont rétribuées par le canton ou les communes sous
 
@@ -986,6 +992,7 @@ les dépenses découlant de la législation spéciale.
 2 Le Conseil-exécutif règle les modalités de détail concernant les dépenses admissibles.
 
 Art. 80
+
 Charges des communes
 1 Les charges suivantes des communes sont admises à la compensation des charges:
 
@@ -1059,7 +1066,6 @@ d'avances aux communes ou au canton.
 VI. Dispositions transitoires et dispositions finales
 Art. 84
 Dispositions d'exécution
-
 1 Le Conseil-exécutif édicte les dispositions d'exécution nécessaires.
 2 Il peut déléguer tout ou partie de cette compétence à la Direction de la santé publique et de la
 
@@ -1117,8 +1123,8 @@ mesures de l'assistance personnelle (LPLA) [RSB 213.316]
 Art. 89
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
-
 1. loi du 3 décembre 1961 sur les œuvres sociales (LOS) (RSB 860.1),
+
 2. décret du 17 septembre 1968 concernant les dépenses de l'Etat et des communes pour les
 foyers, hospices et asiles (RSB 862.1),
 3. ordonnance du 29 juin 1962 concernant les prestations de l'Etat et des communes à des
@@ -1150,3 +1156,10 @@ ROB 05–106 (art. 109); L sur les soins hospitaliers (LSH); en vigueur dès le 
 8.9.2005 L
 ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
 personnes du même sexe; en vigueur dès le 1. 1. 2007
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+[ACE no 1248 du 1. 7. 2009]
+
+20.1.2009 Li
+ROB 09–78 (art. 15); L portant introduction de la loi fédérale sur l'asile et de la loi fédérale sur les
+étrangers (LiLFAE), en vigueur dès le 1. 1. 2010
