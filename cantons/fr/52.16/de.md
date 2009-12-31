@@ -1,20 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "52.16"
-title: "Tarif der Beiträge für den Ersatz und den Einkauf von Schutzplätzen für 2009"
+title: "Tarif der Beiträge für den Ersatz und den Einkauf von Schutzplätzen für 2010"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/21464/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/21467/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4900"
 format: "pdf"
 ---
 
 52.16
 Tarif
-vom 16. Dezember 2008
+vom 1. Dezember 2009
 
 der Beiträge für den Ersatz und den Einkauf von
-Schutzplätzen für 2009
+Schutzplätzen für 2010
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 4. Oktober 2002 über den
@@ -30,7 +30,7 @@ auf Antrag der Sicherheits- und Justizdirektion,
 beschliesst:
 Art. 1
 Die Ersatzbeiträge für Schutzplätze (Beiträge für die Erstellung von
-öffentlichen Schutzplätzen und deren Inneneinrichtungen) werden für 2009
+öffentlichen Schutzplätzen und deren Inneneinrichtungen) werden für 2010
 wie folgt festgelegt:
 Anzahl
 Plätze
@@ -485,10 +485,11 @@ Die Tabelle nach Artikel 1 gilt sinngemäss auch für die Einkäufe (Art. 16
 ZSG), die für die Erstellung von gemeinsamen privaten Schutzräumen und
 deren Inneneinrichtungen bestimmt sind.
 Art. 3
-1 Die Gemeinden, die Ersatzbeiträge für die Ausrüstung sowie den
-Unterhalt von öffentlichen Schutzräumen verwenden wollen (Art. 27
-ZSG), legen ihrem Gesuch einen Plan mit Kostenvoranschlag in 2
-Exemplaren bei.
+1 Die Gemeinden, die Ersatzbeiträge für die Ausrüstung und den Unterhalt
+von öffentlichen Schutzräumen verwenden wollen (Art. 27 ZSG), legen
+ihrem Gesuch einen Plan mit Kostenvoranschlag in 2 Exemplaren bei.
+2 Sie können die Einkaufsbeiträge für die Ausrüstung von gemeinsamen
+privaten Schutzräumen verwenden.
 
 2
 
@@ -496,15 +497,12 @@ Zivilschutz, Beiträge für den Ersatz von Schutzplätzen – T
 
 52.16
 
-2 Sie können die Einkaufsbeiträge für die Ausrüstung von gemeinsamen
-
-privaten Schutzräumen verwenden.
 Art. 4
 Die Einkaufs- und Ersatzbeiträge können nur mit Zustimmung des Amtes
 für Militär und Bevölkerungsschutz (Zivilschutz) verwendet werden.
 Art. 5
-Dieser Tarif tritt am 1. Januar 2009 in Kraft und gilt für alle Dossiers, die
-nach dem 31. Dezember 2008 bei der Gemeindeverwaltung eingereicht
+Dieser Tarif tritt am 1. Januar 2010 in Kraft und gilt für alle Dossiers, die
+nach dem 31. Dezember 2009 bei der Gemeindeverwaltung eingereicht
 werden.
 
 3

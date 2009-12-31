@@ -1,20 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "52.16"
-title: "Tarif der Beiträge für den Ersatz und den Einkauf von Schutzplätzen für 2009"
+title: "Tarif der Beiträge für den Ersatz und den Einkauf von Schutzplätzen für 2010"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/21464/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/21467/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4900"
 format: "pdf"
 ---
 
 52.16
 Tarif
-du 16 décembre 2008
+du 1er décembre 2009
 
 des contributions de remplacement et de rachat applicable
-en 2009 pour les abris de la protection civile
+en 2010 pour les abris de la protection civile
 
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi fédérale du 4 octobre 2002 sur la protection de la population et
@@ -31,7 +31,7 @@ Arrête :
 Art. 1
 Les contributions de remplacement pour les places protégées
 (contributions destinées à la réalisation de places publiques et à leur
-équipement) sont fixées, pour 2009, selon le barème suivant :
+équipement) sont fixées, pour 2010, selon le barème suivant :
 Places
 
 Fr.
@@ -164,7 +164,7 @@ Fr.
 
 52.16
 
-Protection civile, contributions pour les abris – T
+Abris de la protection civile – T
 
 Places
 
@@ -487,7 +487,7 @@ abris privés communs.
 
 2
 
-Protection civile, contributions pour les abris – T
+Abris de la protection civile – T
 
 52.16
 
@@ -496,7 +496,7 @@ Les contributions de remplacement et de rachat ne peuvent être utilisées
 qu’avec l’accord du Service des affaires militaires et de la protection de la
 population (Protection civile).
 Art. 5
-Ce tarif entre en vigueur le 1er janvier 2009 et s’applique à tous les
-dossiers enregistrés à la commune après le 31 décembre 2008.
+Ce tarif entre en vigueur le 1er janvier 2010 et s’applique à tous les
+dossiers enregistrés à la commune après le 31 décembre 2009.
 
 3
