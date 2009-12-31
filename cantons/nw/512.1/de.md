@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "512.1"
 title: "Gesetz über den direkten Finanzausgleich"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/181106/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/181108/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32124"
 format: "pdf"
 ---
@@ -289,7 +289,7 @@ entspricht.
 2 Dieser Beitrag wird mit dem gewichteten Steuerfuss der Gemeinden vervielfacht. 8
 3 Beträgt der Gesamtsteuerfuss einer Gemeinde weniger als die durchschnittliche Steuerbelastung aller Gemeinden
 des Vorjahres, richtet sich der Finanzkraftausgleich nach dem tatsächlichen Gesamtsteuerfuss der betreffenden
-Gemeinde. Der Gesamtsteuerfuss wird aufgrund der Steuerfüsse für natürliche Personen der Gemeinde. 8
+Gemeinde. Der Gesamtsteuerfuss wird aufgrund der Steuerfüsse für natürliche Personen der Gemeinde berechnet. 8
 
 Art. 15
 
@@ -314,14 +314,14 @@ Schulgemeinden anteilsmässig gekürzt.
 
 Art. 17
 
-Ist-Aufwand
+Ist-Aufwand 12
 
-1 Der Ist-Aufwand je Schülerin oder Schüler wird aufgrund der ordentlichen Aufwändungen der Laufenden Rechnung
-und der Investitionsrechnung aller Schulgemeinden ermittelt.
-2 Beim Aufwand werden die Abschreibungen im Umfang gemäss der Verordnung über das Rechnungswesen der
-Gemeinden 2 berücksichtigt. Rückstellungen sowie Beträge zur Deckung von Ausgaben, die in einer finanzstarken
-Schulgemeinde nicht durch Gemeindesteuern gedeckt werden, werden nicht berücksichtigt. Die Erträge werden vom
-Aufwand abgezogen.
+1 Der Ist-Aufwand je Schülerin oder Schüler wird aufgrund der ordentlichen Aufwendungen der Erfolgsrechnung und
+der Investitionsrechnung aller Schulgemeinden ermittelt.
+2 Beim Aufwand werden die Abschreibungen im Umfang gemäss der Vollzugsverordnung zum
+Gemeindefinanzhaushaltgesetz berücksichtigt. Rückstellungen sowie Beträge zur Deckung von Ausgaben, die in einer
+finanzstarken Schulgemeinde nicht durch Gemeindesteuern gedeckt werden, werden nicht berücksichtigt. Die Erträge
+werden vom Aufwand abgezogen.
 
 Art. 18
 
@@ -356,21 +356,39 @@ Der Belastungsausgleich Wildbachverbauungen und Naturkatastrophen wird an Gemein
 den durchschnittlichen Aufwand aller Gemeinden je Einwohnerin oder Einwohner übersteigt.
 Art. 20
 
-Aufwand
+Aufwand 12
 
 1 Der Aufwand der Gemeinden für Wildbachverbauungen und Naturkatastrophen wird wie folgt berechnet:
 
 1.
 
-Abschreibungen für Wildbachverbauungen und für Anlagen, die unmittelbar in Folge von Naturkatastrophen ersetzt
-oder errichtet werden mussten;
+Abschreibungen für Wildbachverbauungen;
 
 2.
 
-Aufwand für die Verzinsung der aktivierten Investitionen gemäss Ziffer 1.
-2 Die Abschreibungen werden gemäss der Verordnung über das Rechnungswesen der Gemeinden 2 vorgenommen.
+Abschreibungen für die aktivierten Räumungskosten sowie Wertberichtigungen auf Anlagen, die durch
+Naturkatastrophen beschädigt wurden;
 
-3 Für die Berechnung des Zinsaufwandes gemäss Abs. 1 Ziffer 2 werden vom Buchwert des Vorjahres die
+3.
+
+Aufwand für die Verzinsung der Buchwerte gemäss Ziffer 1 und 2.
+2 Die Abschreibungen werden gemäss der Vollzugsverordnung zum Gemeindefinanzhaushaltgesetz vorgenommen.
+
+Bis zur Einführung der neuen Rechnungslegung gemäss Art. 91 des Gemeindefinanzhaushaltgesetzes 13 gelten für
+Nettoinvestitionen ab 2010 und für Investitionen, welche vor dem Inkrafttreten dieses Gesetze getätigt wurden, folgende
+Abschreibungssätze:
+1.
+
+4 Prozent für Nettoinvestitionen gemäss Abs. 1 Ziff. 1;
+
+2.
+
+10 Prozent für Aufwendungen gemäss Abs. 1 Ziff. 2.
+
+Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden für bereits erfolgte Investitionen die
+Restabschreibungsdauer und die Abschreibung durch die einzelnen Gemeinden neu festgelegt. Diese Festlegung bedarf
+der Genehmigung durch die Finanzdirektion.
+3 Für die Berechnung des Zinsaufwandes gemäss Abs. 1 Ziffer 3 werden vom Buchwert des Vorjahres die
 zweckgebundenen zinslosen Darlehen abgezogen.
 4 Der Regierungsrat legt den für die Berechnung des Zinsaufwandes anwendbaren Zinssatz fest.
 
@@ -394,7 +412,6 @@ Orientierung
 
 Die zuständige Direktion teilt den Gemeinden rechtzeitig zuhanden der Erstellung des Voranschlages mit, welche
 Leistungen für den Finanzausgleich beziehungsweise welche Finanzausgleichsbeiträge zu erwarten sind.
-
 Art. 23
 
 Festsetzung
@@ -496,7 +513,6 @@ im Jahr 2005 um 25 Prozent.
 
 2 Diese Mittel werden gemäss Abs. 3 jenen Gemeinden (Politische Gemeinde und Schulgemeinde) entrichtet, die nach
 den neuen Bestimmungen über den direkten Finanzausgleich weniger Mittel erhalten, als sie für das Jahr 2002 erhalten
-
 haben.
 3 Die Gemeinden gemäss Abs. 2 erhalten im Rahmen der verfügbaren Mittel folgende zusätzliche
 Ausgleichsleistungen:
@@ -591,3 +607,11 @@ Fassung gemäss Landratsbeschluss vom 28. Mai 2008, A 2008, 1033, 1845; in Kraft
 11
 
 A 2008, 1033; NG 521.1
+
+12
+
+Fassung gemäss Landratsbeschluss vom 21. Oktober 2009, A 2009, 1853, A 2010, 71; in Kraft seit 1. Januar 2010
+
+13
+
+NG 171.2
