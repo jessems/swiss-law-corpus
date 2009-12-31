@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "814.041"
 title: "Verordnung des Regierungsrates zum Gesetz über die Abfallbewirtschaftung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/85990/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/85992/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17494"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ Zuständigkeiten
 6) SR 814.681
 7) SR 814.81
 
-2/2008
+1/2010
 
 1
 
@@ -111,7 +111,7 @@ Andere kontrollpflichtige Abfälle sind die in der Verordnung des Eidgenössisch
 Kommunikation über Listen zum Verkehr mit Abfällen mit "ak"
 klassierten Abfälle.
 
-2/2008
+1/2010
 
 Abfallbewirtschaftung - RRV
 
@@ -155,7 +155,7 @@ Abfälle;
 3. Angaben zu den Auswirkungen auf die Umwelt.
 1
 
-2/2008
+1/2010
 
 Befreiung von
 der Bewilligungspflicht
@@ -214,7 +214,7 @@ Der Verdachtsflächenplan wird den Gemeinden für ihr Gebiet zur Verfügung gest
 Wer ein besonderes Interesse glaubhaft macht, kann bei der Gemeinde in
 den Verdachtsflächenplan Einsicht nehmen.
 
-2/2008
+1/2010
 
 Abfallbewirtschaftung - RRV
 
@@ -253,17 +253,18 @@ Grundsatz
 Sammelstellen
 
 B. Sonderabfälle
-§ 14
+§ 14 1)
 1
 Sonderabfälle dürfen nicht mit anderen Abfällen vermischt werden. Sie
 sind einer gesonderten Bewirtschaftung zuzuführen.
-2
-Sonderabfälle in kleinen Mengen aus Haushalt und Kleingewerbe sind
-den Separatsammelstellen der Gemeinden oder bei den kantonalen Sammelstellen abzugeben.
-
-2/2008
 
 Grundsatz
+
+1) Fassung gemäss RRV vom 11. August 2009, in Kraft gesetzt auf den 1. Januar
+
+2010.
+
+1/2010
 
 5
 
@@ -271,37 +272,24 @@ Grundsatz
 
 Abfallbewirtschaftung - RRV
 
+Sonderabfälle in kleinen Mengen aus Haushalt und Kleingewerbe sind
+den Separatsammelstellen der Gemeinden abzugeben.
+3
+Direktanlieferungen von kleinen Mengen von Sonderabfällen übernehmen die Sammelstellen kostenlos.
+2
+
 Separatsammlungen
 
-§ 15
-Die Gemeinden führen mindestens alle zwei Jahre Separatsammlungen
-für Sonderabfälle in kleinen Mengen aus Haushalt und Kleingewerbe
-durch.
-
-Sammelstellen
-des Kantons
-
-§ 16
-Der Kanton führt Sammelstellen für Sonderabfälle in kleinen Mengen
-aus Haushalt und Kleingewerbe in den beiden Giftsammelstellen in
-Sulgen und Frauenfeld.
-2
-Direktanlieferungen von kleinen Mengen von Sonderabfällen sowie die
-von den Gemeinden im Rahmen von § 15 gesammelten Sonderabfälle
-übernimmt die Sammelstelle unter Vorbehalt von § 22 Absatz 1 des
-Gesetzes kostenlos.
-3
-Das kantonale Laboratorium führt die Sammelstellen und erlässt ein
-Betriebsreglement.
-1
+§ 15 1)
+Die Gemeinden können Separatsammlungen für Sonderabfälle in kleinen
+Mengen aus Haushaltungen und Kleingewerbe durchführen.
+§ 16 1)
 
 C. Bauabfälle
 
 Grundsatz
 
 Entsorgungskonzept
-
-6
 
 § 17
 1
@@ -326,15 +314,17 @@ m3.
 Die Gemeindebehörde unterbreitet das Entsorgungskonzept dem Amt für
 Umwelt zur Stellungnahme, sofern eine Pflicht zur Einreichung gemäss
 Absatz 2 besteht.
+4
+Die Konzepte sind, nötigenfalls mit Bedingungen und Auflagen, verbindlich zu erklären.
+1) Fassung gemäss RRV vom 11. August 2009, in Kraft gesetzt auf den 1. Januar
 
-2/2008
+2010.
+
+6
+
+1/2010
 
 Abfallbewirtschaftung - RRV
-
-814.041
-
-Die Konzepte sind, nötigenfalls mit Bedingungen und Auflagen, verbindlich zu erklären.
-4
 
 § 19
 1
@@ -346,22 +336,15 @@ Kanton auf Verlangen zur Verfügung zu stellen.
 § 20
 Das Amt für Umwelt kann Normen über die Verwendung von RecyclingBaustoffen verbindlich erklären.
 
+814.041
+
 Gewerbsmässiger
 Transport
 
 RecyclingBaustoffe
 
 V. Finanzierung
-§ 21
-1
-Die Beiträge der Gemeinden an die Kosten des Kantons für die
-Bewirtschaftung der Sonderabfälle gemäss § 22 Absatz 1 des Gesetzes
-haben zu decken:
-1. die effektiven Kosten der Entsorgung;
-2. eine Pauschale von Fr. 100 000.– pro Jahr an die Betriebskosten der
-kantonalen Sammelstellen für Sonderabfälle.
-2
-Der Kanton stellt den Gemeinden periodisch Rechnung.
+§ 21 1)
 § 22
 Schwierige Verhältnisse im Sinne von § 25 Absatz 2 des Gesetzes liegen
 insbesondere vor, wenn die Erstellung oder der Betrieb einer gemäss
@@ -372,33 +355,32 @@ ohne kantonale Beiträge finanziell nicht tragbar ist.
 Der Kanton leistet Beiträge bis zu 50 % an die vom Departement anerkannten Kosten von rechtlich nicht zwingenden Massnahmen zur Sanierung von mit Abfällen belasteten Standorten von Schiessanlagen,
 sofern mit diesen Massnahmen ein besseres Ergebnis für die Umwelt
 erreicht werden kann.
+3
+Beiträge, Darlehen oder Bürgschaften werden für private Anlagen
+ausnahmsweise und befristet gewährt, wenn sie Bestandteil der Abfallplanung sind und ihre Errichtung oder ihr Betrieb ohne kantonale
+Unterstützung nicht möglich ist.
 1
-
-2/2008
-
-Kosten des
-Kantons
 
 Beiträge,
 Darlehen,
 Bürgschaften
 
+1) Fassung gemäss RRV vom 11. August 2009, in Kraft gesetzt auf den 1. Januar
+
+2010.
+
+1/2010
+
 7
 
 814.041
 
-Abfallbewirtschaftung - RRV
-
-3
-Beiträge, Darlehen oder Bürgschaften werden für private Anlagen
-ausnahmsweise und befristet gewährt, wenn sie Bestandteil der Abfallplanung sind und ihre Errichtung oder ihr Betrieb ohne kantonale
-Unterstützung nicht möglich ist.
-
 Übernahme von
 Untersuchungskosten
 
+Abfallbewirtschaftung - RRV
+
 § 23
-1
 Der Kanton trägt die Kosten für die notwendigen Untersuchungen
 gemäss Artikel 32d Absatz 5 des Bundesgesetzes über den Umweltschutz 1), wenn sich erweist, dass sich ein im Kataster der mit Abfällen
 belasteten Standorte eingetragener oder für den Eintrag vorgesehener
@@ -406,6 +388,7 @@ Standort als nicht belastet erweist.
 2
 Das Amt für Umwelt kann Richtlinien über die Anerkennung von Kosten
 im Sinne von Absatz 1 erlassen.
+1
 
 VI. Strafbestimmungen
 Ordnungsbussen
@@ -436,8 +419,9 @@ Die Verordnung des Regierungsrates zum Gesetz über die Abfallbewirtschaftung vo
 § 26
 Das Gesetz über die Abfallbewirtschaftung vom 4. Juli 2007 sowie diese
 Verordnung treten am 1. Januar 2008 in Kraft.
+
 1) SR 814.01
 
 8
 
-2/2008
+1/2010
