@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "632.1"
 title: "Erbschafts- und Schenkungssteuergesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/120357/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/120361/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21785"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ dem Tode des Erblassers fällig werden, unterliegen der Erbschaftssteuer, soweit
 § 4. 1 Der Schenkungssteuer unterliegen Zuwendungen unter 2. SchenkungsLebenden, mit denen der Empfänger aus dem Vermögen eines andern steuer
 ohne entsprechende Gegenleistung bereichert wird.
 
-1. 1. 08 - 59
+1. 1. 10 - 67
 
 1
 
@@ -115,22 +115,22 @@ Erbschafts- und Schenkungssteuergesetz (ESchG)
 632.1
 
 D. Ausnahmen von der Steuerpflicht
-§ 10.12 1 Von der Steuerpflicht sind befreit:
+§ 10.12, 13 1 Von der Steuerpflicht sind befreit:
 I. Subjektive
 a. der Bund und seine Anstalten nach Massgabe des Bundesrechts, Steuerbefreiungen
 b. der Kanton sowie seine Gebietskörperschaften und Anstalten,
-1. Körperc. die von der Verfassung anerkannten kirchlichen Körperschaften schaften und
+1. Körperc. die von der Verfassung2 anerkannten kirchlichen Körperschaften schaften und
 mit
-sowie die von der Verfassung anerkannten jüdischen Gemeinden, Anstalten
+sowie die von der Verfassung2 anerkannten jüdischen Gemeinden, Anstalten
 besonderen
 Zwecken
 d. die Gemeinden sowie ihre Zweckverbände und Anstalten,
 e. Einrichtungen der beruflichen Vorsorge von Unternehmen mit Sitz
 oder Betriebsstätte in der Schweiz und von ihnen nahe stehenden
-Unternehmen, die gestützt auf § 61 lit. e des Steuergesetzes2 von
-der Steuerpflicht befreit sind;
+Unternehmen, die gestützt auf § 61 lit. e des Steuergesetzes3 von
+der Steuerpflicht befreit sind,
 f. andere juristische Personen mit Sitz im Kanton, die gestützt auf
-§ 61 lit. f–i des Steuergesetzes2 von der Steuerpflicht im Kanton
+§ 61 lit. f–i des Steuergesetzes3 von der Steuerpflicht im Kanton
 befreit sind.
 2 Ausserkantonale juristische Personen gemäss Abs. 1 lit. b–f sind
 steuerfrei, wenn Gegenrecht gehalten wird.
@@ -155,7 +155,7 @@ A. Bewertung des Steuerobjekts
 § 13. 1 Die Steuer wird vom Verkehrswert des übergegangenen I. Grundsatz
 Vermögens im Zeitpunkt der Entstehung des Steueranspruchs berechnet.
 
-1. 1. 08 - 59
+1. 1. 10 - 67
 
 3
 
@@ -214,7 +214,6 @@ a. zum Erwerb von ertragsmässig gleichwertigen Liegenschaften im
 Kanton,
 b. zur Erstellung von ertragsmässig gleichwertigen Gebäuden im
 Kanton,
-
 4
 
 Erbschafts- und Schenkungssteuergesetz (ESchG)
@@ -254,7 +253,7 @@ oder der während mindestens fünf Jahren mit dem Erblasser oder
 Schenker im gleichen Haushalt zusammengelebt hat, sofern kein
 weiterer Abzug im Sinn von lit. a–d geltend gemacht wird.
 
-1. 1. 08 - 59
+1. 1. 10 - 67
 
 5
 
@@ -295,7 +294,7 @@ für die folgenden steuerpflichtigen
 Fr. 660 000 7%
 2 Für steuerpflichtige Beträge über Fr. 1 500 000 beträgt die einfache Steuer sechs Prozent des Gesamtbetrages.7
 3 Für Vermögensübergänge an ausserkantonale juristische Personen im Sinne von § 10 Abs. 1 lit. b–f, für die nicht Gegenrecht gehalten
-wird, wird eine Steuer von 12% berechnet.12
+wird, wird eine Steuer von 12% berechnet.12, 13
 
 2. Zuschläge
 
@@ -361,7 +360,7 @@ c. die Beteiligung im Sinn von § 25 a Abs. 3 sich auf weniger als
 d. der Sitz der Unternehmung, Kapitalgesellschaft oder Genossenschaft im Sinn von § 25 a Abs. 1 lit. a und b an einen Ort ausserhalb
 der Schweiz verlegt wird.
 
-1. 1. 08 - 59
+1. 1. 10 - 67
 
 7
 
@@ -448,7 +447,7 @@ von der Verfügung durch einen sie betreffenden Auszug Kenntnis.
 zuwirken.
 1. Allgemeines
 
-1. 1. 08 - 59
+1. 1. 10 - 67
 
 9
 
@@ -490,7 +489,7 @@ II. Verweisung
 auf die Bestimmungen des
 Steuergesetzes
 
-§ 37. Die Bestimmungen des Steuergesetzes2 und der zugehörigen Ausführungsvorschriften3 über das Inventar gelten sinngemäss.
+§ 37. Die Bestimmungen des Steuergesetzes3 und der zugehörigen Ausführungsvorschriften4 über das Inventar gelten sinngemäss.
 
 4. Abschnitt: Veranlagungs- und Rechtsmittelverfahren
 A. Veranlagung
@@ -537,7 +536,7 @@ Ungunsten ändern.
 § 42. Hat der Steuerpflichtige schuldhaft durch Verletzung von II. Kosten
 Verfahrenspflichten oder verspätete Geltendmachung von Verfahrensrechten ein Einspracheverfahren veranlasst, werden ihm die Kosten dieses Verfahrens auferlegt.
 
-1. 1. 08 - 59
+1. 1. 10 - 67
 
 11
 
@@ -621,7 +620,7 @@ kräftige Veranlagung unvollständig oder zu Unrecht unterblieben ist, Verwirkun
 so wird die zu wenig veranlagte Steuer mit Einschluss des Zinses als
 Nachsteuer erhoben.
 
-1. 1. 08 - 59
+1. 1. 10 - 67
 
 13
 
@@ -713,7 +712,7 @@ oder, soweit dies nicht möglich ist, genau bezeichnet werden.
 4 Der Rekurs hat keine aufschiebende Wirkung, soweit nicht die
 Rekursinstanz etwas anderes verfügt.
 
-1. 1. 08 - 59
+1. 1. 10 - 67
 
 15
 
@@ -799,7 +798,7 @@ D. Steuerbetrug
 fälschte oder inhaltlich unwahre Urkunden zur Täuschung gebraucht,
 wird unabhängig von der Festsetzung einer Strafsteuer mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.9
 
-1. 1. 08 - 59
+1. 1. 10 - 67
 
 17
 
@@ -860,9 +859,9 @@ rungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 1
 
 OS 49, 810. Inkrafttreten: 1. Januar 1987 (OS 49, 827).
-LS 631.1.
-3 LS 631.11.
-4 SR 210.
+LS 101.
+3 LS 631.1.
+4 LS 631.11.
 5 SR 311.
 6 Eingefügt durch G vom 23. August 1999 (OS 56, 48). In Kraft seit 1. Januar
 2000 (OS 56, 57).
@@ -879,8 +878,10 @@ Kraft seit 1. Januar 2008.
 Kraft seit 1. Januar 2008.
 12 Fassung gemäss G über die anerkannten jüdischen Gemeinden vom 9. Juli
 2007 (OS 62, 476; ABl 2006, 634). In Kraft seit 1. Januar 2008.
+13 Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573).
+In Kraft seit 1. Januar 2010 (OS 63, 152).
 2
 
-1. 1. 08 - 59
+1. 1. 10 - 67
 
 19
