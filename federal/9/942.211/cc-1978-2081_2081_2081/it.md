@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081"
 title: "Ordinanza dell'11 dicembre 1978 sull'indicazione dei prezzi (OIP)"
 short: "OIP"
 lang: "it"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20070401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20070401-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’indicazione dei prezzi
 942.211
 
 (OIP)1
-dell’11 dicembre 1978 (Stato 1° aprile 2007)
+dell’11 dicembre 1978 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16, 17 e 20 della legge federale del 19 dicembre 19862 contro la
@@ -326,14 +326,9 @@ ramo fotografico (servizi standardizzati come sviluppo, copia, ingrandimento);
 m.15 offerta di corsi;
 n.16 viaggi «tutto compreso»;
 o.17 servizi inerenti alla prenotazione di un viaggio e fatturati separatamente (prenotazione, intermediazione);
-p.18 servizi di telecomunicazione secondo la legge del 30 aprile 1997 sulle
-telecomunicazioni, nella misura in cui, nel settore delle telecomunicazioni
-mobili, non si fa ricorso ai servizi di altri fornitori di servizi di telecomunicazione all’estero (roaming);
-q.19 prestazioni quali i servizi d’informazione, di consulenza, di commercializzazione, di ripartizione delle spese di comunicazione, fornite o offerte mediante
-servizi di telecomunicazione, fatturate o no da un fornitore di servizi di
-telecomunicazione; nel settore delle telecomunicazioni mobili è escluso il
-ricorso ai servizi di altri fornitori di servizi di telecomunicazione all’estero
-(roaming);
+p.18 servizi di telecomunicazione secondo la legge del 30 aprile 1997 sulle telecomunicazioni;
+q.19 prestazioni quali i servizi d’informazione, di consulenza, di commercializzazione, di ripartizione delle spese di comunicazione, fornite o offerte
+mediante servizi di telecomunicazione, fatturate o no da un fornitore di servizi di telecomunicazione;
 r.20 apertura, tenuta e chiusura di conti, traffico dei pagamenti nazionale e internazionale, mezzi di pagamento (carte di credito) nonché acquisto e vendita di
 valuta estera (cambio);
 s.21 diritti di godimento a tempo parziale di beni immobili;
@@ -346,7 +341,13 @@ cati.
 prezzo deve essere adattata entro i tre mesi successivi all’entrata in vigore di tale
 modifica. Durante questo periodo, i consumatori devono essere informati con una
 menzione ben visibile che la modifica dell’aliquota d’imposta non è ancora considerata nel prezzo indicato.23
+Art. 11
 
+Modo d’indicazione
+
+1 I prezzi esposti, le liste dei prezzi, i cataloghi, ecc. devono essere di facile consul-
+
+tazione e agevolmente leggibili.
 15
 16
 17
@@ -360,9 +361,10 @@ menzione ben visibile che la modifica dell’aliquota d’imposta non è ancora 
 Introdotta dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
 Introdotta dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
 Introdotta dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
-Introdotta dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
-Introdotta dal n. I dell’O del 28 apr. 1999 (RU 1999 1637). Nuovo testo giusta l’art. 107
-dell’O del 9 mar. 2007 sui servizi di telecomunicazioni (RS 784.101.1).
+Introdotta dal n. I dell’O del 28 apr. 1999 (RU 1999 1637). Nuovo testo giusta il n. II
+dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
+Introdotta dal n. I dell’O del 28 apr. 1999 (RU 1999 1637). Nuovo testo giusta il n. II
+dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
 Introdotta dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
 Introdotta dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
 Introdotta dal n. I dell’O del 21 gen. 2004, in vigore dal 1° giu. 2004 (RU 2004 827).
@@ -371,15 +373,9 @@ Introdotto dal n. I dell’O del 28 apr. 1999 (RU 1999 1637).
 5
 
 942.211
-Art. 11
 
 Commercio
 
-Modo d’indicazione
-
-1 I prezzi esposti, le liste dei prezzi, i cataloghi, ecc. devono essere di facile consul-
-
-tazione e agevolmente leggibili.
 1bis ...24
 2 L’indicazione deve evidenziare il genere e l’unità delle prestazioni di servizi oppu-
 
@@ -416,12 +412,13 @@ b.
 eventuali tasse di telefonia mobile.
 
 3 La tassa di base, le tasse fisse che diventano effettive nel corso della chiamata e la
-
 tariffa al minuto possono diventare effettive soltanto cinque secondi dopo la conclusione dell’annuncio tariffario.
 4 Se le tasse fisse superano dieci franchi o se il prezzo al minuto supera cinque fran-
 
 chi, la prestazione può essere fatturata al consumatore soltanto se quest’ultimo ha
 confermato espressamente di avere accettato l’offerta.28
+5 Le prestazioni offerte via Internet o mediante comunicazione di dati possono essere
+fatturate al consumatore soltanto se quest’ultimo è stato prima informato del loro
 
 24
 25
@@ -445,11 +442,8 @@ Indicazione dei prezzi
 
 942.211
 
-5 Le prestazioni offerte via Internet o mediante comunicazione di dati possono essere
-fatturate al consumatore soltanto se quest’ultimo è stato prima informato del loro
 prezzo in modo visibile e chiaramente leggibile e ha confermato espressamente di
 avere accettato l’offerta.29
-
 Art. 11b30
 
 Modalità d’indicazione dei prezzi per servizi a valore aggiunto
@@ -457,8 +451,10 @@ conteggiati per singola informazione
 
 1 Per le prestazioni ai sensi dell’articolo 10 capoverso 1 lettera q che richiedono la
 
-preventiva accettazione del consumatore e possono implicare la trasmissione di
-diverse singole informazioni (quali testi, immagini, sequenze audio o video, i cosiddetti push service), i consumatori devono essere informati gratuitamente e chiaramente prima di attivare il servizio:31
+preventiva iscrizione del consumatore e possono implicare la trasmissione di diverse
+unità d’informazione (quali testi, immagini, sequenze audio o video, i cosiddetti push
+services), i consumatori devono essere informati gratuitamente e chiaramente sul
+loro apparecchio terminale mobile prima di attivare il servizio:31
 a.
 
 sulla tassa di base che sarà eventualmente riscossa;
@@ -474,8 +470,7 @@ sulla procedura per disattivare il servizio;
 d.32 sul numero massimo di singole informazioni per minuto.
 2 Le relative tasse possono essere riscosse solo dopo che il consumatore ha ricevuto i
 
-dati di cui al capoverso 1 e ha confermato espressamente di avere accettato
-l’offerta.33
+dati di cui al capoverso 1 e ha confermato espressamente, tramite il proprio apparecchio terminale mobile, di avere accettato l’offerta.33
 Art. 12
 
 Mance
@@ -496,6 +491,7 @@ Indicazione dei prezzi nella pubblicità
 1 Se, nella pubblicità, sono menzionati prezzi, categorie o limiti di prezzi in cifre,
 
 devono essere indicati i prezzi pagabili effettivamente.
+
 29
 30
 31
@@ -505,12 +501,13 @@ devono essere indicati i prezzi pagabili effettivamente.
 Nuovo testo giusta l’art. 107 dell’O del 9 mar. 2007 sui servizi di telecomunicazioni
 (RS 784.101.1).
 Introdotto dal n. I dell’O del 21 gen. 2004, in vigore dal 1° giu. 2004 (RU 2004 827).
-Nuovo testo giusta l’art. 107 dell’O del 9 mar. 2007 sui servizi di telecomunicazioni
-(RS 784.101.1).
+Nuovo testo giusta il n. II dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5821).
 Introdotta dall’art. 107 dell’O del 9 mar. 2007 sui servizi di telecomunicazioni
 (RS 784.101.1).
 Introdotto dall’art. 107 dell’O del 9 mar. 2007 sui servizi di telecomunicazioni
-(RS 784.101.1).
+(RS 784.101.1). Nuovo testo giusta il n. II dell'O del 4 nov. 2009, in vigore dal
+1° gen. 2010 (RU 2009 5821).
 
 7
 
@@ -701,8 +698,8 @@ nizzazioni interessate negoziati concernenti l’indicazione dei prezzi.
 Abrogato dal n. I dell’O del 23 ago. 1995 (RU 1995 4186).
 Nuovo testo giusta il n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988
 (RU 1988 241).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic 1997. Di detta mod. è stato
-tenuto conto in tutto il presente testo.
+Nuova denominazione giusta il DCF non pubblicato del 19 dic 1997. Di detta modifica è
+stato tenuto conto in tutto il presente testo.
 
 Indicazione dei prezzi
 
