@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.211.1"
 title: "Tourismusentwicklungsverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/99739/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/99750/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19499"
 format: "pdf"
 ---
@@ -59,60 +59,55 @@ mit seinen Leistungen keine einzelnen Unternehmen bevorzugen.
 2 Die Finanzhilfen gemäss Artikel 5 TEG [BSG 935.211] sind für die Marktbearbeitung zu verwenden,
 
 wobei der Anteil der Organisationskosten nicht erhöht werden soll.
-Art. 2
+Art. 2 [Fassung vom 21. 10. 2009]
 Anerkannte Destinationen
-Als Destinationen im Sinne von Artikel 5 Absatz 3 TEG sind anerkannt:
+Als Destinationen im Sinne von Artikel 5 Absatz 3 TEG werden anerkannt:
 a
 
-Adelboden-Frutigen,
+Haslital,
 
 b
 
-Alpen Region Brienz–Meiringen–Hasliberg,
+Interlaken,
 
 c
 
-Bern Tourismus,
+Jungfrau Region,
 
 d
 
-Grindelwald,
+Adelboden-Frutigen,
 
 e
 
-Gstaad Saanenland,
+Lenk-Simmental,
 
 f
 
-Interlaken,
+Lötschberg,
 
 g
 
-Jura bernois Tourisme,
+Thunersee Tourismus,
 
 h
 
-Lenk–Simmental,
+Gstaad Saanenland,
 
 i
 
-Lötschberg,
+Bern,
 
 k
 
-Schweizer Mittelland Tourismus,
+Jura/Drei-Seen-Land.
 
-l
-
-Thunersee Tourismus,
-
-m Wengen–Mürren–Lauterbrunnental.
 Art. 3
 Gemeinden ausserhalb von Destinationen
 Ist eine Gemeinde keiner Destination angeschlossen, so geht der Ertrag der Beherbergungsabgabe aus
-
 ihrem Gebiet an den Kanton.
 Art. 4
+
 Gebiete mit geringem Aufenthaltstourismus
 1 Als Gebiete mit geringem Aufenthaltstourismus nach Artikel 8 TEG [BSG 935.211] gelten das Mittelland
 
@@ -204,11 +199,11 @@ Veranstaltungsprogramm.
 
 2. Beherbergungsabgabe
 Art. 8
-
 Gruppenunterkünfte
 1 Zu den Gruppenunterkünften gehören insbesondere Betriebe, die Schlafen im Stroh oder Ferien auf
 
 dem Bauernhof anbieten.
+
 2 Gegenstand der Abgabe sind alle Übernachtungen in diesen Betrieben.
 
 Art. 9
@@ -282,11 +277,11 @@ Wahl, Wählbarkeit
 1 Der Regierungsrat wählt die Mitglieder des Tourismusbeirats auf Antrag der Volkswirtschaftsdirektion für
 
 vier Jahre.
-
 2 Nicht wählbar sind Mitglieder des Grossen Rates sowie Mitarbeiterinnen und Mitarbeiter der
 
 Kantonsverwaltung.
 Art. 15
+
 Zusammensetzung
 1 Der Tourismusbeirat besteht aus fünf bis neun Mitgliedern.
 2 Er setzt sich zusammen aus Personen, die Fachwissen insbesondere aus folgenden Bereichen
@@ -340,7 +335,12 @@ Der Staatsschreiber: Nuspliger
 Anhang
 19.10.2005 V
 BAG 05–118, in Kraft am 1. 1. 2006
-Änderung
-
+Änderungen
 13.9.2006 V
 BAG 06–102, in Kraft am 1. 1. 2007
+21.10.2009 V
+BAG 09–126, in Kraft am 1. 1. 2010
+
+Übergangsbestimmungen
+Die in Bildung begriffenen Destinationen Bern und Jura/Drei-Seen-Land haben den Prozess ihrer Bildung
+bis zum 31. Dezember 2011 abzuschliessen.

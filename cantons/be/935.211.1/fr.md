@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.211.1"
 title: "Tourismusentwicklungsverordnung"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/99739/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/99750/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19499"
 format: "pdf"
 ---
@@ -60,59 +60,54 @@ ne favoriser aucune entreprise unilatéralement avec ses prestations.
 2 Les aides financières selon l’article 5 LDT [RSB 935.211] doivent être utilisées pour le conditionnement
 
 du marché sans toutefois augmenter la part des frais d’organisation.
-Art. 2
+Art. 2 [Teneur du 21. 10. 2009]
 Destinations reconnues
 Sont reconnues comme destinations au sens de l’article 5, alinéa 3 LDT [RSB 935.211]:
 a
 
-Adelboden-Frutigen,
+Haslital,
 
 b
 
-Alpen Region Brienz-Meiringen-Hasliberg,
+Interlaken,
 
 c
 
-Bern Tourismus,
+Jungfrau Region,
 
 d
 
-Grindelwald,
+Adelboden-Frutigen,
 
 e
 
-Gstaad Saanenland,
+Lenk-Simmental,
 
 f
 
-Interlaken,
+Lötschberg,
 
 g
 
-Jura bernois Tourisme,
+Thunersee Tourismus,
 
 h
 
-Lenk-Simmental,
+Gstaad Saanenland,
 
 i
 
-Lötschberg,
+Berne,
 
 k
 
-Schweizer Mittelland Tourismus,
+Jura/Pays des Trois-Lacs.
 
-l
-
-Thunersee Tourismus,
-
-m Wengen-Mürren-Lauterbrunnental.
 Art. 3
-
 Communes ne faisant pas partie d’une destination
 Lorsqu’une commune n’est rattachée à aucune destination, le produit de la taxe d’hébergement perçue
 sur son territoire est versée au canton.
+
 Art. 4
 Régions à faible tourisme de séjour
 1 Le Mittelland (sans la ville de Berne) et le Jura bernois sont considérés comme des régions à faible
@@ -204,9 +199,9 @@ c
 le programme de la manifestation.
 
 2. Taxes d'hébergement
-
 Art. 8
 Hébergement de groupes
+
 1 L’hébergement de groupe comprend notamment les établissements qui proposent les vacances à la
 
 ferme ou la formule «dormir sur la paille».
@@ -282,10 +277,10 @@ contrôle de gestion et des résultats.
 
 Art. 14 [Teneur du 13. 9. 2006]
 Nomination, éligibilité [Teneur du 13. 9. 2006]
-
 1 Le Conseil-exécutif nomme les membres du collège du tourisme pour une durée de quatre ans sur
 
 proposition de la Direction de l’économie publique.
+
 2 Les membres du Grand Conseil ne sont pas éligibles; il en va de même des agents et des agentes de
 
 l’administration cantonale.
@@ -342,7 +337,12 @@ le chancelier: Nuspliger
 Appendice
 19.10.2005 O
 ROB 05–118; en vigueur dès le 1. 1. 2006
+Modifications
 
-Modification
 13.9.2006 O
 ROB 06–102; en vigueur dès le 1. 1. 2007
+21.10.2009 O
+ROB 09–126; en vigueur dès le 1. 1. 2010
+Disposition transitoire
+Les destinations de Berne et de Jura/Pays des Trois-Lacs, en voie de création, ont jusqu’au 31 décembre
+2011 pour achever leur processus de création.
