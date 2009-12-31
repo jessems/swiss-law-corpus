@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "190.11"
 title: "Loi sur les communes"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/50087/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/50089/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9464"
 format: "pdf"
 ---
@@ -1798,6 +1798,7 @@ personne morale de droit privé.
 Le transfert de pouvoirs découlant de la souveraineté à des organisations de
 droit privé est soumis à l'approbation du Gouvernement.
 CHAPITRE II : Le syndicat de communes
+SECTION 1 : En général26)
 A. Notion
 
 Art. 123 Le syndicat de communes est une corporation de droit public formée
@@ -1810,8 +1811,8 @@ de services déterminés de caractère communal ou régional.
 
 B. Constitution
 
-Art. 124 1 Sous réserve de dispositions contraires d'autres lois, la constitution
-de syndicats est laissée à l'appréciation des communes.
+Art. 124 1 Sous réserve de dispositions légales contraires, la constitution de
+syndicats est laissée à l'appréciation des communes.27)
 2
 
 Elle exige qu'un règlement accepté au préalable par toutes les communes
@@ -1968,14 +1969,270 @@ position juridique de syndicats intercantonaux.
 Le droit applicable et la juridiction doivent être clairement précisés dans le
 règlement d'organisation du syndicat.
 
-J. Dispositions
+SECTION 2 : Le syndicat d'agglomération26)
+A. Notion
+
+Art. 13527) Le syndicat d'agglomération est un syndicat qui réunit des
+communes qui :
+a) ont en commun une commune-centre;
+b) sont liées entre elles du point de vue urbanistique, économique et culturel
+ou sont limitrophes;
+c) et réunissent ensemble 20 000 habitants au moins.
+
+B. Constitution
+1. Introduction
+de la procédure
+
+Art. 135a26) 1 La procédure de constitution d'un syndicat d'agglomération est
+engagée sur requête, adressée au Gouvernement, d'au moins deux conseils
+communaux, dont la commune-centre. La requête d'une commune peut
+également résulter d'une initiative communale acceptée par les citoyens.
+
+32
+
+190.11
+2
+
+Le Service des communes est chargé, en collaboration avec le Service de
+l'aménagement du territoire, de consulter les communes susceptibles de
+devenir membres du syndicat d'agglomération.
+3
+
+Sur la base du résultat de cette consultation, le département auquel est
+rattaché le Service des communes, en accord avec le Département de
+l'Environnement et de l'Equipement, propose au Gouvernement de fixer le
+périmètre provisoire de l'agglomération.
+2. Assemblée
+constitutive
+
+Art. 135b26) 1 Le département auquel est rattaché le Service des communes
+convoque une assemblée constitutive composée des membres des conseils
+communaux des communes incluses dans le périmètre provisoire de
+l'agglomération.
+2
+
+L'assemblée constitutive désigne son président et se dote d'un règlement,
+en particulier pour déterminer le mode de prise de décisions et la répartition
+des frais de fonctionnement de l'assemblée entre les communes membres.
+3
+
+Jusqu'à l'adoption du règlement précité, l'assemblée prend ses décisions à
+la majorité des communes membres, chaque commune disposant d'une voix.
+3. Statuts
+
+Art. 135c26) 1 L'assemblée constitutive élabore un projet de règlement
+d'organisation du syndicat d'agglomération dénommé statuts.
+2
+
+Les statuts de l'agglomération déterminent :
+
+a) le nom et le siège du syndicat d'agglomération;
+b) les communes membres (périmètre définitif);
+c) l'organisation, conformément à l'article 135g;
+d) les tâches attribuées au syndicat;
+e) la pondération des voix des membres de l'assemblée d'agglomération;
+f) les critères déterminant les contributions financières des communes;
+g) le montant des dépenses soumises à référendum obligatoire, ainsi que
+celles relevant de la compétence de l'assemblée et du conseil
+d'agglomération;
+h) la compétence des organes de créer d'autres organes que ceux prévus
+par la loi;
+i) la responsabilité interne quant aux dettes de l'agglomération ainsi que le
+sort d'un excédent d'actif ou de passif en cas de dissolution.
+3
+
+Les statuts sont soumis pour examen préalable au département auquel est
+rattaché le Service des communes. Le Département de l'Environnement et de
+l'Equipement est consulté.
+
+33
+
+190.11
+
+4. Scrutin
+populaire
+
+Art. 135d26) 1 Les statuts sont soumis au vote dans les communes incluses
+dans le périmètre définitif de l'agglomération tel qu'il est fixé dans les statuts,
+conformément à l'article 135h.
+2
+
+La double majorité des votants et des communes est nécessaire pour la
+constitution de l'agglomération.
+
+3
+
+Les statuts sont ensuite soumis à l'approbation du Gouvernement.
+
+4
+
+Lorsque la réalisation des buts du syndicat l'exige, le Gouvernement peut
+contraindre une commune à adhérer au syndicat d'agglomération.
+C. Tâches et
+compétences
+1. Tâches
+légales et
+statutaires
+
+Art. 135e26) 1 L'agglomération assume les tâches suivantes :
+a) l'élaboration d'un plan directeur régional et la réalisation des tâches qui lui
+sont liées, conformément à l'article 75a de la loi sur les constructions et
+l'aménagement du territoire28);
+b) la coordination et la collaboration dans les domaines de l'aménagement du
+territoire, de la mobilité et des transports, des équipements et des
+services, du patrimoine et du paysage, de l'énergie, de la communication,
+du développement économique ainsi que de la gestion administrative et
+technique.
+2
+
+Elle assume également les tâches qui lui sont attribuées par les communes
+et qui figurent dans les statuts.
+
+2. Compétences
+
+Art. 135f26) 1 Dans le cadre des ses attributions, l'agglomération se substitue
+aux communes et exerce les droits et obligations de celles-ci.
+2
+
+Elle peut prélever des émoluments, taxes et charges de préférence sur la
+base d'un règlement. Elle n'est pas compétente pour prélever des impôts.
+
+D. Organes
+1. En général
+
+Art. 135g26) 1 L'agglomération est constituée des organes suivants :
+a) le corps électoral de l'agglomération;
+b) les communes membres;
+c) l'assemblée d'agglomération;
+d) le conseil d'agglomération.
+2
+
+Les statuts peuvent prévoir d'autres organes.
+
+34
+
+190.11
+
+2. Corps
+électoral et
+communes
+a) Définition
+
+Art. 135h26) 1 L'ensemble des ayants droit au vote des communes membres
+de l'agglomération forme le corps électoral de l'agglomération.
+2
+
+Le corps électoral s'exprime simultanément dans toutes les communes par
+voie de scrutin.
+b) Initiative
+
+Art. 135i26) 1 Un dixième du corps électoral de l'agglomération ou une fraction
+inférieure à celui-ci, fixée dans les statuts, ou trois communes membres
+peuvent demander l'adoption, la modification ou l'abrogation de dispositions
+des statuts et règlements de l'agglomération.
+2
+
+L'initiative peut contenir une proposition générale ou un texte formulé. Elle
+doit être conforme au droit fédéral et cantonal, ne concerner qu'un seul
+domaine et ne pas être impossible, sous peine d'être écartée par l'assemblée
+d'agglomération pour cause de nullité.
+3
+
+Au surplus, l'article 104 de la loi sur les droits politiques4) s'applique par
+analogie.
+c) Référendum
+obligatoire
+
+Art. 135j26) Sont soumis au vote du corps électoral et des communes :
+a) l'adoption et la modification des statuts de l'agglomération;
+b) les dépenses nouvelles soumises au référendum obligatoire en vertu des
+statuts.
+
+d) Référendum
+facultatif
+
+Art. 135k26) 1 Les décisions de l'assemblée d'agglomération sont soumises
+au vote du corps électoral si un dixième des électeurs de l'agglomération ou
+une fraction inférieure à celui-ci fixée dans les statuts le demande.
+2
+
+La demande de référendum est remise au conseil d'agglomération dans les
+30 jours qui suivent la publication de la décision contestée.
+3
+
+Au surplus, les articles 105 et 107 de la loi sur les droits politiques4)
+s'appliquent par analogie.
+e) Majorités
+requises
+
+Art. 135l26) 1 Les actes soumis au référendum obligatoire sont acceptés
+lorsque la majorité des votants et des communes les approuvent.
+2
+
+Les actes soumis au référendum facultatif sont acceptés lorsque la majorité
+des votants les approuvent.
+
+35
+
+190.11
+3
+
+Lorsqu'elles sont soumises au vote, les initiatives contenant un texte formulé
+qui modifie les statuts sont acceptées lorsque la majorité des votants et des
+communes les approuvent. Les autres initiatives soumises au vote doivent
+être approuvées par la majorité des votants.
+
+3. Assemblée
+d'agglomération
+
+Art. 135m26) 1 L'assemblée d'agglomération est composée de l'ensemble des
+conseillers communaux des communes membres de l'agglomération.
+2
+
+Chaque membre dispose d'une voix, laquelle est pondérée conformément
+aux statuts.
+3
+
+L'assemblée d'agglomération est compétente pour :
+
+a) élaborer le programme d'activité de l'agglomération;
+b) adopter des règlements de portée générale;
+c) adopter le budget de l'agglomération;
+d) décider des dépenses qui relèvent de sa compétence, conformément aux
+statuts;
+e) approuver les comptes ainsi que le rapport d'activité du conseil
+d'agglomération;
+f) exercer toute autre compétence que lui attribuent les statuts.
+4. Conseil
+d'agglomération
+
+Art. 135n26) 1 Le conseil d'agglomération est composé de l'ensemble des
+maires des communes membres de l'agglomération.
+2
+
+Chaque membre y dispose d'une voix non pondérée.
+
+3
+
+Le conseil d'agglomération est compétent pour assumer toutes les tâches
+qui ne sont pas dévolues à l'assemblée par la loi ou les statuts.
+SECTION 3 : Dispositions complémentaires26)
+Dispositions
 complémentaires
 
-Art. 135 Sous réserve des articles 123 à 134 et des prescriptions des
-règlements de syndicats, les dispositions du titre deuxième s'appliquent
-également au syndicat de communes.
-TITRE SEPTIEME : Dispositions transitoires et finales
+Art. 135o26) 1 Sous réserve des articles 123 à 135n et des prescriptions des
+règlements et statuts de syndicats, les dispositions des titres premier et
+deuxième s'appliquent par analogie.
+2
 
+Les dispositions des articles 123 à 134 s'appliquent en outre à titre supplétif
+aux syndicats d'agglomération.
+
+36
+
+190.11
+
+TITRE SEPTIEME : Dispositions transitoires et finales
 A. Décrets du
 Parlement
 
@@ -1988,13 +2245,11 @@ b)
 le pouvoir répressif des communes;
 c)
 la police locale et sa collaboration avec la police cantonale;
-d)18) la fusion de communes et leur rattachement à d'autres communes;
+18)
+d)
+la fusion de communes et leur rattachement à d'autres communes;
 e)
 la protection des minorités.
-
-32
-
-190.11
 
 B. Ordonnances
 du
@@ -2022,6 +2277,9 @@ DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
 
+37
+
+190.11
 1)
 
 RSJU 101
@@ -2052,15 +2310,9 @@ RS 220
 11)
 Nouvelle teneur selon le ch. II de la loi du 5 juillet 1984, en vigueur depuis le 1er octobre
 1984
-2)
-
-33
-
-190.11
-
 12)
-
 RSJU 175.1
+13)
 RS 311.0
 14)
 Nouvelle teneur selon le ch. I de la loi du 18 novembre 1998, en vigueur depuis le 1er
@@ -2094,6 +2346,14 @@ Introduit par le ch. Vll de la loi du 22 novembre 2006 modifiant les actes légi
 réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
 25)
 Introduit par le ch. l de la loi du 17 septembre 2008, en vigueur depuis le 1er janvier 2009
-13)
+26)
+Introduit(e) par le ch. l de la loi du 23 septembre 2009, en vigueur depuis le 1er janvier
+2010
+27)
+Nouvelle teneur selon le ch. l de la loi du 23 septembre 2009, en vigueur depuis le
+1er janvier 2010
+28)
+RSJU 701.1
+2)
 
-34
+38
