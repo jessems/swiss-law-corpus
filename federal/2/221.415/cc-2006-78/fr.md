@@ -4,8 +4,8 @@ sr: "221.415"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/78"
 title: "Ordonnance du 15 février 2006 sur la Feuille officielle suisse du commerce (Ordonnance FOSC, OFOSC)"
 lang: "fr"
-version: "2006-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/78/20060301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-78-20060301-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/78/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-78-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la Feuille officielle suisse du commerce
 221.415
 
 (Ordonnance FOSC)
-du 15 février 2006 (Etat le 21 février 2006)
+du 15 février 2006 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 931, al. 2bis et 3 du code des obligations1,
@@ -64,7 +64,7 @@ titres disparus;
 
 g.
 
-marchés publics;
+…2
 
 h.
 
@@ -81,6 +81,9 @@ autres publications légales.
 RO 2006 573
 1
 RS 220
+2
+Abrogée par le ch. III 1 de l'O du 18 nov. 2009, avec effet au 1er janv. 2010
+(RO 2009 6149).
 
 1
 
@@ -110,7 +113,7 @@ Section 3
 Editeur
 
 Art. 5
-La FOSC est publiée par le Secrétariat d’Etat à l’économie (seco).
+La FOSC est publiée par le Secrétariat d’Etat à l’économie (SECO).
 
 Section 4
 
@@ -127,7 +130,7 @@ tion.
 
 jours de fêtes générales le Nouvel-An, le 2 janvier, le Vendredi-Saint, le lundi de
 Pâques, l’Ascension, le lundi de Pentecôte, le 1er Août, Noël et le 26 décembre.
-3 Le seco peut renoncer, pour de justes motifs, à faire paraître la FOSC certains
+3 Le SECO peut renoncer, pour de justes motifs, à faire paraître la FOSC certains
 
 jours.
 Art. 7
@@ -157,7 +160,7 @@ que.
 2 L’éditeur pourvoit les données de la FOSC d’une signature électronique. Cette
 
 signature doit être fondée sur un certificat qualifié émis par un fournisseur de services de certification reconnu au sens de la loi fédérale du 19 décembre 2003 sur les
-services de certification dans le domaine de la signature électronique2.
+services de certification dans le domaine de la signature électronique3.
 Art. 9
 
 Version faisant foi
@@ -169,10 +172,10 @@ Section 5
 Dépôt des avis destinés à être publiés dans la FOSC
 
 Art. 10
-1 Les avis destinés à être publiées dans la FOSC sont remis au seco par voie électro-
+1 Les avis destinés à être publiées dans la FOSC sont remis au SECO par voie élec-
 
-nique. Le seco établit à cet effet des formulaires interactifs.
-2 Le seco peut installer des interfaces directes entre ses systèmes et des services
+tronique. Le SECO établit à cet effet des formulaires interactifs.
+2 Le SECO peut installer des interfaces directes entre ses systèmes et des services
 
 d’annonces qui lui livrent régulièrement des quantités importantes de données.
 3 Un émolument majoré est perçu pour les avis déposés sous une autre forme.
@@ -185,7 +188,7 @@ Art. 11
 
 Publication sur Internet
 
-1 Le seco publie la FOSC sur Internet.
+1 Le SECO publie la FOSC sur Internet.
 2 Il tient des archives en ligne dotées d’une fonction de recherche limitée à trois ans
 
 au maximum. Les avis concernant les faillites de particuliers sont accessibles pendant un an au maximum.
@@ -196,16 +199,16 @@ Art. 12
 
 Abonnements aux données de la FOSC sous forme électronique
 
-1 Le seco propose des abonnements aux données de la FOSC sous forme électroni-
+1 Le SECO propose des abonnements aux données de la FOSC sous forme électro-
 
-que et structurée.
+nique et structurée.
 2 Il propose un choix de rubriques d’abonnement, de fréquences de livraisons et de
 
 formats de données.
-3 Le seco peut remettre les données à des rediffuseurs de données professionnels un
+3 Le SECO peut remettre les données à des rediffuseurs de données professionnels
 
-jour avant la date de parution.
-2
+un jour avant la date de parution.
+3
 
 RS 943.03
 
@@ -236,7 +239,8 @@ distinguent clairement des commentaires ou autres adjonctions analogues;
 
 d.
 
-les indications apportées par le seco au sujet de la qualité des données fournies doivent aussi être publiées.
+les indications apportées par le SECO au sujet de la qualité des données
+fournies doivent aussi être publiées.
 
 2 L’exploitation des données dépourvues d’une signature électronique qualifiée doit
 
@@ -244,8 +248,7 @@ répondre en outre aux exigences suivantes:
 a.
 
 les données doivent être assorties de la remarque suivante: «Ceci n’est pas
-une publication officielle. Seules font foi les données que le seco a pourvues
-d’une signature électronique»;
+une publication officielle. Seules font foi les données que le SECO a pourvues d’une signature électronique»;
 
 b.
 
@@ -283,9 +286,9 @@ Emoluments de publication
 1 Les émoluments de publication sont déterminés selon le barème annexé.
 2 Sauf disposition contraire de la présente ordonnance, les émoluments de publica-
 
-tion sont régis par l’ordonnance générale du 8 septembre 2004 sur les émoluments3.
+tion sont régis par l’ordonnance générale du 8 septembre 2004 sur les émoluments4.
 
-3
+4
 
 4
 
@@ -302,7 +305,7 @@ Taxes d’abonnement
 1 Les taxes pour les abonnements à la FOSC sous forme imprimée ou sous forme
 
 électronique sont déterminées conformément à l’ordonnance du 23 novembre 2005
-sur les émoluments applicables à la diffusion des publications de la Confédération4.
+sur les émoluments applicables à la diffusion des publications de la Confédération5.
 2 Les unités de l’administration fédérale décentralisée, les autorités intercantonales,
 
 les cantons et les communes bénéficient d’un abonnement gratuit à la FOSC.
@@ -315,15 +318,15 @@ Art. 17
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 7 juin 1937 sur la Feuille officielle suisse du commerce5 est abrogée.
+L’ordonnance du 7 juin 1937 sur la Feuille officielle suisse du commerce6 est abrogée.
 Art. 18
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2006.
 
-4
 5
+6
 
 RS 172.041.11
 [RS 2 714; RO 2000 187 art. 21 ch. 2]
@@ -400,9 +403,9 @@ Inscriptions provenant du registre du commerce
 
 Le régime des émoluments pour la publication dans la FOSC d’inscriptions au
 registre du commerce est déterminé par l’ordonnance du 3 décembre 1954 sur les
-émoluments en matière de registre du commerce6.
+émoluments en matière de registre du commerce7.
 
-6
+7
 
 6
 
