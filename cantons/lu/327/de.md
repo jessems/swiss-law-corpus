@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "327"
 title: "Verordnung über den Justizvollzug"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/54575/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/54576/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10258"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ G 2006 422
 
 Änderungen
 
-Tabelle (19KB)
+Tabelle (41KB)
 
 Rechtstext
 
@@ -40,12 +40,27 @@ HTML
 
 PDF (224KB)
 
-Tabelle der Änderungen der Verordnung über den Justizvollzug vom 12. Dezember 2006 (G 2006
-422)
+Tabelle der Änderungen der Verordnung über den Justizvollzug vom 12. Dezember 2006
+(G 2006 422)
 Nr. der
 Änderung
 
 Ändernder Erlass
+
+1.
+
+Verordnung über 16. 3. 07
+—
+G 2007 33
+die Aufgaben der Departemente und der Staatskanzlei
+sowie die Gliederung der Departemente in Dienststellen,
+Änderung
+Änderung
+10. 11. 09
+—
+G 2009 369
+
+2.
 
 Datum
 
@@ -57,17 +72,6 @@ Gesetzessammlung
 Jahrgang
 Seite
 
-1.
-
-Verordnung über 16. 3. 07
-—
-G 2007 33
-die Aufgaben der Departemente und der Staatskanzlei
-sowie die Gliederung der Departemente in Dienststellen,
-Änderung
-
-1
-
 Geänderte Stellen
 
 Art der
@@ -76,6 +80,10 @@ Art der
 § 3a
 
 eingefügt
+
+§ 10
+
+geändert
 
 SRL Nr. 327
 Verordnung
@@ -240,7 +248,7 @@ Aufnahme in das Haft- und Untersuchungsgefängnis Grosshof
 
 Die Aufnahme in das Haft- und Untersuchungsgefängnis Grosshof erfolgt aufgrund
 a. eines Haftbefehles nach § 81 StPO,
-b. eines Arrestationsrapportes der Kantons- oder der Stadtpolizei Luzern,
+b. eines Arrestationsrapportes der Luzerner Polizei,8
 c. einer Verfügung der Vollzugs- und Bewährungsdienste, einer Amtsstatthalterin oder
 eines Amtsstatthalters, einer Untersuchungsrichterin oder eines Untersuchungsrichters oder einer Regierungsstatthalterin oder eines Regierungsstatthalters,
 d. einer Verhaftungsverfügung einer militärischen Strafbehörde,
@@ -280,6 +288,10 @@ e. das Obergericht.
 Bussen, Geldstrafen und Ersatzforderungen, die im Auftrag einer Bundesbehörde oder
 einer anderen gerichtlichen Behörde einzuziehen sind, werden von den Vollzugs- und
 Bewährungsdiensten eingezogen.
+
+8
+
+Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
 
 Nr. 327
 
@@ -724,7 +736,7 @@ Fachkommission
 
 Die Vollzugs- und Bewährungsdienste vollziehen die strafrechtlichen Massnahmen
 nach den Artikeln 59 ff. und 63 ff. StGB sowie die Verwahrung nach den Artikeln 64 ff.
-StGB und nach Artikel 123a der Bundesverfassung vom 18. April 19998.
+StGB und nach Artikel 123a der Bundesverfassung vom 18. April 19999.
 2
 
 Sie erfüllen alle Aufgaben, die das Bundesrecht der Vollzugsbehörde überträgt und das
@@ -733,7 +745,7 @@ kantonale Recht nicht ausdrücklich einer anderen Dienststelle zuweist.
 
 Als zuständige Behörde im Sinn des Strafgesetzbuches gilt die Vollzugsbehörde.
 
-8
+9
 
 SR 101. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
 
@@ -1449,7 +1461,7 @@ Die Leitung der Vollzugseinrichtung darf die Disziplinarstrafe nur dann sofort v
 
 Aufsichtsbeschwerde
 
-Für Aufsichtsbeschwerden gelten die §§ 180–187 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19729.
+Für Aufsichtsbeschwerden gelten die §§ 180–187 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 197210.
 
 X. Aufsichtskommissionen
 § 100
@@ -1465,7 +1477,7 @@ die Strafanstalt Wauwilermoos je eine Aufsichtskommission.
 Die Aufsichtskommissionen sind Beratungsgremien für das Justiz- und Sicherheitsdepartement und die Direktionen der Vollzugseinrichtungen.
 3
 Die Mitglieder der Aufsichtskommissionen überwachen durch monatliche Besuche im
-Turnus den Betrieb und die Ordnung in der Vollzugseinrichtung und erstatten dem Justiz- und Sicherheitsdepartement an gemeinsamen Sitzungen Bericht. Über schwerwie9
+Turnus den Betrieb und die Ordnung in der Vollzugseinrichtung und erstatten dem Justiz- und Sicherheitsdepartement an gemeinsamen Sitzungen Bericht. Über schwerwie10
 
 SRL Nr. 40
 
@@ -1591,45 +1603,45 @@ an.
 Aufhebung von Erlassen
 
 Folgende Verordnungen werden aufgehoben:
-a. Kantonale Verordnung betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 24. August 200410,
-b. Verordnung betreffend die Anordnung von Untersuchungshaft und die Anklageerhebung in Strafverfahren vom 21. Dezember 200411,
+a. Kantonale Verordnung betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 24. August 200411,
+b. Verordnung betreffend die Anordnung von Untersuchungshaft und die Anklageerhebung in Strafverfahren vom 21. Dezember 200412,
 c. Kantonale Verordnung über die Verwendung von DNA-Profilen im Strafverfahren
 und zur Identifizierung von unbekannten oder vermissten Personen vom 21. Januar
-200512,
-d. Beschluss über die Bekanntgabe von Wirtshausverboten vom 19. Juli 197113,
-e. Verordnung über den Strafvollzug vom 6. September 196814,
-f. Verordnung über den Vollzug kurzfristiger Freiheitsstrafen vom 7. April 197515,
+200513,
+d. Beschluss über die Bekanntgabe von Wirtshausverboten vom 19. Juli 197114,
+e. Verordnung über den Strafvollzug vom 6. September 196815,
+f. Verordnung über den Vollzug kurzfristiger Freiheitsstrafen vom 7. April 197516,
 g. Verordnung über den Vollzug kurzer Freiheitsstrafen durch gemeinnützige Arbeit
-vom 24. September 199116,
-h. Verordnung über den Strafvollzug in Halbfreiheit vom 5. Februar 197917,
+vom 24. September 199117,
+h. Verordnung über den Strafvollzug in Halbfreiheit vom 5. Februar 197918,
 i. Reglement für das Haft- und Untersuchungsgefängnis Grosshof in Kriens vom 8.
-November 196818,
-j. Beschluss über die Aufsichtskommission Haft- und Untersuchungsgefängnis Grosshof vom 18. Juni 199919,
-k. Verordnung über die Schutzaufsicht für Erwachsene vom 7. April 197520.
+November 196819,
+j. Beschluss über die Aufsichtskommission Haft- und Untersuchungsgefängnis Grosshof vom 18. Juni 199920,
+k. Verordnung über die Schutzaufsicht für Erwachsene vom 7. April 197521.
 
-10
+11
 
 G 2004 373 (SRL Nr. 305b)
 G 2004 639 (SRL Nr. 305c)
-12
-G 2005 12 (SRL Nr. 305d)
 13
-V XVIII 179 (SRL Nr. 317)
+G 2005 12 (SRL Nr. 305d)
 14
-V XVII 560 (SRL Nr. 326)
+V XVIII 179 (SRL Nr. 317)
 15
-G 1975 87 (SRL Nr. 327)
+V XVII 560 (SRL Nr. 326)
 16
-G 1991 278 (SRL Nr. 327a)
+G 1975 87 (SRL Nr. 327)
 17
-G 1979 10 (SRL Nr. 328)
+G 1991 278 (SRL Nr. 327a)
 18
-V XVII 590 (SRL Nr. 330)
+G 1979 10 (SRL Nr. 328)
 19
-G 1999 203 (SRL Nr. 331)
+V XVII 590 (SRL Nr. 330)
 20
+G 1999 203 (SRL Nr. 331)
+21
 G 1975 91 (SRL Nr. 333)
-11
+12
 
 Nr. 327
 
