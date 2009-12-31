@@ -4,8 +4,8 @@ sr: "784.101.115"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/65_65_65"
 title: "Geschäftsreglement der ComCom vom 6. November 1997"
 lang: "de"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/65_65_65/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-65_65_65-20070401-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/65_65_65/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-65_65_65-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ der Kommunikationskommission
 
 784.101.115
 
-vom 6. November 1997 (Stand am 1. April 2007)
+vom 6. November 1997 (Stand am 1. Januar 2010)
 Vom Bundesrat genehmigt am 15. Dezember 1997
 
 Die Kommunikationskommission,
@@ -28,7 +28,7 @@ Art. 1
 Gegenstand
 
 Dieses Reglement regelt die Organisation und den Vollzug der Aufgaben der eidgenössischen Kommunikationskommission (Kommission) sowie das Verhältnis des
-Bundesamtes für Kommunikation (Bundesamt) zur Kommission im Zusammenhang
+Bundesamtes für Kommunikation (BAKOM2) zur Kommission im Zusammenhang
 mit deren Aufgaben.
 Art. 2
 
@@ -36,7 +36,7 @@ Die Kommission
 
 1 Die Kommission besteht aus den vom Bundesrat gewählten Mitgliedern. Sie hat
 
-ihren Sitz in Bern.2
+ihren Sitz in Bern.3
 2 Die Kommission kann zur Prüfung bestimmter Geschäfte Ausschüsse bilden.
 
 Art. 3
@@ -56,8 +56,12 @@ AS 1998 65
 1
 SR 784.10
 2
-Fassung gemäss Ziff. I der V der Kommunikationskommission vom 12. Dez. 2006,
-vom BR genehmigt am 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
+Ausdruck gemäss Ziff. I der V der Kommission vom 24. Sept. 2009, vom BR genehmigt
+am 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5835). Diese Änderung wurde im
+ganzen Erlass berücksichtigt.
+3
+Fassung gemäss Ziff. I der V der Kommission vom 12. Dez. 2006, vom BR genehmigt
+am 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
 
 1
 
@@ -66,7 +70,7 @@ vom BR genehmigt am 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
 Fernmeldeverkehr
 
 2. Abschnitt: Zuständigkeiten
-Art. 43
+Art. 44
 
 Kommission
 
@@ -129,16 +133,16 @@ Das Sekretariat
 1 Das Sekretariat ist die Ansprechstelle der Kommission und begleitet die Geschäfte
 
 fachlich und administrativ. Es koordiniert die Geschäfte zwischen der Kommission
-und dem Bundesamt.
+und dem BAKOM.
 2 Die Kommission wählt das Personal des Sekretariates. Das Dienstverhältnis richtet
 
 sich nach der Personalgesetzgebung des Bundes.
-3
+4
 
 2
 
-Fassung gemäss Ziff. I der V der Kommunikationskommission vom 12. Dez. 2006,
-vom BR genehmigt am 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
+Fassung gemäss Ziff. I der V der Kommission vom 12. Dez. 2006, vom BR genehmigt am
+9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
 
 Reglement der Kommunikationskommission
 
@@ -146,37 +150,38 @@ Art. 8
 
 784.101.115
 
-Bundesamt
+BAKOM
 
-1 Das Bundesamt bereitet die Geschäfte der Kommission vor, stellt ihr Anträge und
+1 Das BAKOM bereitet die Geschäfte der Kommission vor, stellt ihr Anträge und
 
 vollzieht ihre Entscheide. Es führt diese Aufgaben unter Vorbehalt der Kompetenzen
 und der Weisungsbefugnis der Kommission selbständig durch. Es hat insbesondere
 folgende Aufgabe:
-a.4 es erteilt Funkkonzessionen, wenn die Kommission ihm diese Aufgabe überträgt (Art. 24a Abs. 2 FMG);
-b.5 es ist zuständig für die Vorbereitung und Instruktion der Verfahren für die
-Konzessionserteilung durch die Kommission, namentlich der Ausschreibungsverfahren;
-c.6 es instruiert Zugangsgesuche (Art. 11a Abs. 1 FMG);
+a.5 es erteilt Funkkonzessionen, wenn die Kommission ihm diese Aufgabe
+überträgt (Art. 24a Abs. 2 FMG);
+b.6 es bereitet die Verfahren für die Konzessionserteilung durch die Kommission
+vor, namentlich die Ausschreibungsverfahren;
+c.7 es bereitet die Entscheide über Zugangsgesuche vor (Art. 11a Abs. 1 FMG);
 d.
 
 es stellt Antrag auf Erlass von vorsorglichen Massnahmen;
 
 e.
 
-... 7
+…8
 
-f.8
+f.9
 
 es konsultiert bei Fragen der Marktbeherrschung die Wettbewerbskommission (Art. 11a Abs. 2 FMG);
 
-g.9 es führt die Aufsichtsverfahren durch, für die die Kommission zuständig ist
+g.10 es führt die Aufsichtsverfahren durch, für die die Kommission zuständig ist
 (Art. 58 Abs. 4 und 60 Abs. 2 FMG), und setzt die von ihr angeordneten
 Massnahmen um;
 h.
 
 es legt andere Entscheidentwürfe mit einem begründeten Antrag der Kommission zum Entscheid vor;
 
-i.10 es veröffentlicht Informationen über die Grundversorgungs- und Funkkonzessionärinnen (Art. 19b und 24f FMG).
+i.11 es veröffentlicht Informationen über die Grundversorgungs- und Funkkonzessionärinnen (Art. 19b und 24f FMG).
 2 Es kann wichtige Fragen schon vor oder unabhängig von einer Antragstellung mit
 
 der Kommission oder dem Präsidium erörtern.
@@ -188,29 +193,29 @@ Berichterstattung
 
 Antrag des Präsidenten oder der Präsidentin genehmigt. Er befasst sich insbesondere
 mit den im Berichtsjahr behandelten wichtigen Fragen, der Politik der Kommission
-
-4
+und ihren Zielen. Die Kommission bestimmt über Form und Umfang der Veröffentlichung.
 5
 6
 7
 8
 9
 10
+11
 
-Fassung gemäss Ziff. I der V der Kommunikationskommission vom 12. Dez. 2006,
-vom BR genehmigt am 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
-Fassung gemäss Ziff. I der V der Kommunikationskommission vom 12. Dez. 2006,
-vom BR genehmigt am 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
-Fassung gemäss Ziff. I der V der Kommunikationskommission vom 12. Dez. 2006,
-vom BR genehmigt am 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
-Aufgehoben durch Ziff. I der V der Kommunikationskommission vom 12. Dez. 2006,
-vom BR genehmigt am 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 993).
-Fassung gemäss Ziff. I der V der Kommunikationskommission vom 12. Dez. 2006,
-vom BR genehmigt am 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
-Fassung gemäss Ziff. I der V der Kommunikationskommission vom 12. Dez. 2006,
-vom BR genehmigt am 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
-Fassung gemäss Ziff. I der V der Kommunikationskommission vom 12. Dez. 2006,
-vom BR genehmigt am 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
+Fassung gemäss Ziff. I der V der Kommission vom 12. Dez. 2006, vom BR genehmigt am
+9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
+Fassung gemäss Ziff. I der V der Kommission vom 24. Sept. 2009, vom BR genehmigt am
+4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5835).
+Fassung gemäss Ziff. I der V der Kommission vom 24. Sept. 2009, vom BR genehmigt am
+4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5835).
+Aufgehoben durch Ziff. I der V der Kommission vom 12. Dez. 2006, vom BR genehmigt
+am 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 993).
+Fassung gemäss Ziff. I der V der Kommission vom 12. Dez. 2006, vom BR genehmigt am
+9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
+Fassung gemäss Ziff. I der V der Kommission vom 12. Dez. 2006, vom BR genehmigt am
+9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
+Fassung gemäss Ziff. I der V der Kommission vom 12. Dez. 2006, vom BR genehmigt am
+9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
 
 3
 
@@ -218,8 +223,7 @@ vom BR genehmigt am 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
 
 Fernmeldeverkehr
 
-und ihren Zielen. Die Kommission bestimmt über Form und Umfang der Veröffentlichung.
-2 Das Bundesamt verfasst auf Verlangen der Kommission ausführliche Berichte über
+2 Das BAKOM verfasst auf Verlangen der Kommission ausführliche Berichte über
 
 die Geschäftstätigkeit oder Berichte über bestimmte wichtige Vorkommnisse.
 Art. 10
@@ -251,54 +255,64 @@ anwesend sind.
 Stimmengleichheit gibt der Präsident oder die Präsidentin den Stichentscheid.
 3 Sie kann ihre Beschlüsse auf dem Zirkulationsweg fällen, wenn kein Mitglied die
 
-Einberufung einer Sitzung verlangt.11
+Einberufung einer Sitzung verlangt.12
 4 Sie kann ein Mitglied im Einzelfall ermächtigen, dringliche Fälle oder Fälle untergeordneter Bedeutung direkt zu erledigen.
 
-Art. 1312
+Art. 1313
 
 Zwischenverfügungen
 
-1 Der Präsident oder die Präsidentin bzw. der Vizepräsident oder die Vizepräsidentin
+1 Zwischenverfügungen über den Ausstand von Mitgliedern der Kommission erlässt
 
-kann zusammen mit einem anderen Mitglied der Kommission Zwischenverfügungen
-erlassen.
-2 Das Bundesamt bereitet den entsprechenden Antrag vor.
-3 Zwischenverfügungen
+die Kommission unter Ausschluss des betreffenden Mitglieds (Art. 10 Abs. 2 des BG
+vom 20. Dez. 196814 über das Verwaltungsverfahren).
+2 Zwischenverfügungen
 
-sind umgehend zu erlassen. Die übrigen Mitglieder der
-Kommission sind über die erlassenen Verfügungen sofort zu informieren.
+über die Zuständigkeit und über einzelne Rechts- oder
+Tatsachenfragen, insbesondere Entscheide über die Marktbeherrschung, erlässt die
+Kommission gestützt auf Artikel 12.
 
-11
+3 Zwischenverfügungen über vorsorgliche Massnahmen erlässt der Präsident oder die
+
+Präsidentin zusammen mit einem anderen Mitglied der Kommission. Die übrigen
+Mitglieder der Kommission sind über die erlassenen Verfügungen sofort zu informieren.
 12
+13
+14
 
 4
 
-Fassung gemäss Ziff. I der V der Kommunikationskommission vom 9. Nov. 1998,
-vom BR genehmigt am 14. Dez. 1998, in Kraft seit 1. Febr. 1999 (AS 1999 599).
-Fassung gemäss Ziff. I der V der Kommunikationskommission vom 9. Nov. 1998,
-vom BR genehmigt am 14. Dez. 1998, in Kraft seit 1. Febr. 1999 (AS 1999 599).
+Fassung gemäss Ziff. I der V der Kommission vom 9. Nov. 1998, vom BR genehmigt am
+14. Dez. 1998, in Kraft seit 1. Febr. 1999 (AS 1999 599).
+Fassung gemäss Ziff. I der V der Kommission vom 24. Sept. 2009, vom BR genehmigt am
+4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5835).
+SR 172.021
 
 Reglement der Kommunikationskommission
 
-Art. 14
-
 784.101.115
 
-Teilnahme des Bundesamtes
+4 Alle übrigen Zwischenverfügungen, insbesondere solche über den Schriftenwech-
 
-Der Direktor oder die Direktorin des Bundesamtes nimmt in der Regel an den Sitzungen der Kommission mit beratender Stimme teil und zieht die verantwortlichen
-Mitarbeiterinnen und Mitarbeiter bei.
+sel, die Sistierung des Verfahrens, Beweismassnahmen, die Akteneinsicht oder die
+unentgeltliche Rechtspflege, erlässt das BAKOM. Die Weisungsbefugnis der Kommission bleibt vorbehalten.
+Art. 14
+
+Teilnahme des BAKOM
+
+Der Direktor oder die Direktorin des BAKOM nimmt in der Regel an den Sitzungen
+der Kommission mit beratender Stimme teil und zieht die verantwortlichen Mitarbeiterinnen und Mitarbeiter bei.
 Art. 15
 
 Vorbereitung
 
-1 Das Sekretariat stellt den Mitgliedern und dem Bundesamt für jede Sitzung eine
+1 Das Sekretariat stellt den Mitgliedern und dem BAKOM für jede Sitzung eine
 
 schriftliche Tagesordnung zu. In dringenden Fällen kann die Kommission auch über
 Geschäfte Beschluss fassen, die nicht auf der Tagesordnung stehen.
-2 Über jedes zu beratende Geschäft erstattet das Bundesamt oder das Sekretariat einen
-Bericht.
+2 Über jedes zu beratende Geschäft erstattet das BAKOM oder das Sekretariat einen
 
+Bericht.
 Art. 16
 
 Protokoll
@@ -314,42 +328,44 @@ Art. 17
 
 Ausstand von Kommissionsmitgliedern
 
-1 ... 13
+1 …15
 2 Ein persönliches Interesse oder ein anderer Grund der Befangenheit ist in der Regel
 
 nicht gegeben, wenn ein Mitglied der Kommission einem übergeordneten Verband
 angehört.
-3 ... 14
+3 …16
 
-Art. 1815
-Art. 19
+Art. 1817
 
-Entschädigung
-
-Die Kommissionenverordnung vom 3. Juni 199616 ist für die Taggeldentschädigung
-der Mitglieder der Kommission anwendbar.
-
-13
-14
 15
 16
+17
 
-Aufgehoben durch Ziff. I der V der Kommunikationskommission vom 12. Dez. 2006,
-vom BR genehmigt am 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 993).
-Aufgehoben durch Ziff. I der V der Kommunikationskommission vom 12. Dez. 2006,
-vom BR genehmigt am 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 993).
-Aufgehoben durch Ziff. I der V der Kommunikationskommission vom 12. Dez. 2006,
-vom BR genehmigt am 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 993).
-SR 172.31
+Aufgehoben durch Ziff. I der V der Kommission vom 12. Dez. 2006, vom BR genehmigt
+am 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 993).
+Aufgehoben durch Ziff. I der V der Kommission vom 12. Dez. 2006, vom BR genehmigt
+am 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 993).
+Aufgehoben durch Ziff. I der V der Kommission vom 12. Dez. 2006, vom BR genehmigt
+am 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 993).
 
 5
 
 784.101.115
+Art. 19
+
+Fernmeldeverkehr
+
+Entschädigung
+
+Die Kommissionenverordnung vom 3. Juni 199618 ist für die Taggeldentschädigung
+der Mitglieder der Kommission anwendbar.
 
 4. Abschnitt: Inkrafttreten
 Art. 20
 Dieses Reglement tritt am 15. Dezember 1997 in Kraft.
 
+18
+
 6
 
-Fernmeldeverkehr
+SR 172.31
