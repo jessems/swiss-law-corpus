@@ -1,155 +1,216 @@
 ---
 jurisdiction: "BE"
 number: "423.412"
-title: "Verordnung über die regionale Kulturkonferenz Bern"
+title: "Verordnung über die Teilkonferenz Kulturförderung Bern-Mittelland"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/117592/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/117596/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21385"
 format: "pdf"
 ---
 
 423.412
-28. Mai 1997
+28. Oktober 2009
 
 Verordnung
-über die regionale Kulturkonferenz Bern (RKKV Bern) [Titel Fassung vom 18. 9.
-2002]
-
+über die Teilkonferenz Kulturförderung Bern-Mittelland (TKKV BernMittelland)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 13c und Artikel 17 des Kulturförderungsgesetzes vom 11. Februar 1975 (KFG [BSG
-423.11]),
+gestützt auf Artikel 13c, Artikel 13g und Artikel 17 des Kulturförderungsgesetzes vom 11. Februar 1975
+(KFG [BSG 423.11])
 auf Antrag der Erziehungsdirektion,
 beschliesst:
-I. Allgemeines
+
 Art. 1
-Regionale Kulturkonferenz Bern
-1 Die regionale Kulturkonferenz Bern (RKK Bern) besteht aus
-
-a
-
-der Einwohnergemeinde der Stadt Bern, der Burgergemeinde Bern und den in dieser Verordnung
-bezeichneten beitragspflichtigen Gemeinden als Finanzierungsträgern,
-
-b
-
-den in dieser Verordnung bezeichneten Kulturinstituten.
-
-2 Der Kanton wirkt in der RKK Bern als Finanzierungsträger mit.
-
+Teilkonferenz Kulturförderung Bern-Mittelland
+Die in Anhang 1 bezeichneten Gemeinden bilden die Teilkonferenz Kulturförderung Bern-Mittelland (TKK
+BM).
 Art. 2
-Zentrumsgemeinde
-Die Einwohnergemeinde der Stadt Bern gilt als Zentrumsgemeinde im Sinne von Artikel 13c Absatz 1
-Buchstabe a des Kulturförderungsgesetzes [ BSG 423.11 ]
+Zentrumsgemeinde und umliegende Gemeinden
+1 Die Einwohnergemeinde Bern gilt als Zentrumsgemeinde.
+2 Die übrigen Gemeinden gemäss Anhang 1 gelten als umliegende Gemeinden.
+
 Art. 3
-Organisation und Mitgliedschaft
-1 Die RKK Bern beschliesst selbständig über die ihr zur Erfüllung ihrer Aufgaben zweckmässig
-
-scheinende Organisation.
-2 Die Finanzierungsträger und die Kulturinstitute gemäss Artikel 1 Absatz 1 sind verpflichtet, der
-
-beschlossenen Organisation als Mitglieder beizutreten und die für deren Betrieb erforderlichen Mittel
-bereitzustellen.
-Art. 4
 Aufgaben
-1 Die RKK Bern nimmt für die Region Bern die Aufgaben wahr, die ihr durch das Kulturförderungsgesetz
+1 Die TKK BM nimmt für die Region Bern-Mittelland die Aufgaben wahr, die ihr durch das KFG
 
-zugewiesen sind, insbesondere die Ausarbeitung der Subventionsverträge gemäss Artikel 13d des
-Kulturförderungsgesetzes [ BSG 423.11 ] .
-2 Sie kann weitere Aufgaben im Interesse der Kulturförderung und -pflege in der Region Bern
+zugewiesen sind.
+2 Sie kann weitere Aufgaben im Interesse der Kulturförderung und -pflege in der Region Bern-Mittelland
 
 übernehmen.
-II. Kulturinstitute und ihre Finanzierungsträger
+Art. 4
+Organisation
+1 Die TKK BM setzt zur Vorbereitung von Geschäften eine Kommission ein. Die Kulturinstitute und die
+
+übrigen Finanzierungsträger wirken insbesondere bei der Erarbeitung und dem Controlling der
+Subventionsverträge mit.
+2 Im Übrigen konstituiert und organisiert sich die TKK BM im Rahmen der gesetzlichen Vorgaben sowie
+
+des Geschäftsreglements der Regionalkonferenz Bern-Mittelland selbst.
 Art. 5
-Bedeutende Kulturinstitute
-In der Region Bern werden nach den Bestimmungen der Artikel 13b bis 13f KFG [ BSG 423.11 ] finanziert
+Projektbeiträge an die TKK BM
+1 Der Kanton kann auf Gesuch hin Beiträge an die Kosten von Projekten der TKK BM leisten, wenn die
+
+TKK BM eine angemessene Eigenleistung erbringt und die Projekte
 a
 
-die Theatergenossenschaft Bern als Betreiberin des Stadttheaters Bern,
+in einen engen Zusammenhang zu den Aufgaben stehen, die der TKK BM durch das KFG
+zugewiesen sind sowie
 
 b
 
-die Stiftung Berner Symphonieorchester als Betreiberin des Berner Symphonie- und
-Theaterorchesters,
+für die Kulturförderung des Kantons von Bedeutung sind.
+
+2 Die Beitragshöhe bemisst sich nach dem kantonalen Interesse.
+
+Art. 6
+Bedeutende Kulturinstitute
+
+In der TKK BM werden Subventionsverträge mit folgenden Kulturinstituten abgeschlossen:
+a
+
+Theatergenossenschaft Bern als Betreiberin des Stadttheaters Bern,
+
+b
+
+Stiftung Berner Symphonieorchester als Betreiberin des Berner Symphonieorchesters,
 
 c
 
-die Stiftung Kunstmuseum Bern als Betreiberin des Kunstmuseums Bern,
+Stiftung Kunstmuseum Bern als Betreiberin des Kunstmuseums Bern,
 
 d
 
-die Stiftung Bernisches Historisches Museum als Betreiberin des Bernischen Historischen
-Museums (ohne Filiale im Schloss Oberhofen),
+Stiftung Historisches Museum Bern als Betreiberin des Historischen Museums Bern,
 
 e
 
-die Stiftung Paul Klee-Zentrum Bern als Betreiberin des Paul Klee- Zentrums Bern. [Eingefügt am
-18. 9. 2002]
+Stiftung Zentrum Paul Klee Bern als Betreiberin des Zentrums Paul Klee Bern.
 
-Art. 6
+Art. 7
 Finanzierungsträger
 1 Verantwortliche Finanzierungsträger der Theatergenossenschaft Bern, der Stiftung Berner
 
-Symphonieorchester, der Stiftung Kunstmuseum Bern und der Stiftung Paul Klee-Zentrum Bern sind der
-Kanton, die Einwohnergemeinde Bern und die beitragspflichtigen umliegenden Gemeinden. [Fassung vom
-18. 9. 2002]
-2 Verantwortliche Finanzierungsträger der Stiftung Bernisches Historisches Museum sind der Kanton, die
+Symphonieorchester, der Stiftung Kunstmuseum Bern und der Stiftung Zentrum Paul Klee Bern sind der
+Kanton, die Einwohnergemeinde Bern sowie die umliegenden Gemeinden.
+2 Verantwortliche Finanzierungsträger der Stiftung Historisches Museum Bern sind der Kanton, die
 
-Einwohnergemeinde der Stadt Bern, die Burgergemeinde Bern und die beitragspflichtigen umliegenden
-Gemeinden.
-3 Die Anteile der einzelnen Finanzierungsträger an der Finanzierung der Kulturinstitute sind in den
-
-Subventionsverträgen zu regeln.
-III. Beitragspflichtige umliegende Gemeinden
-Art. 7
-Agglomerationsgemeinden
-1 Beitragspflichtige umliegende Gemeinden sind die nach der Volkszählung 1990 vom Bundesamt für
-
-Statistik ermittelten bernischen Gemeinden der Agglomeration Bern.
-2 Agglomerationsgemeinden im Sinne von Absatz 1 sind Allmendingen bei Bern, Bäriswil, Belp, Bolligen,
-
-Bremgarten bei Bern, Fraubrunnen, Frauenkappelen, Grafenried, Ittigen, Jegenstorf, Kaufdorf, Kehrsatz,
-Kirchlindach, Köniz, Mattstetten, Meikirch, Moosseedorf, Münchenbuchsee, Münsingen, Muri bei Bern,
-Neuenegg, Ostermundigen, Rubigen, Schalunen, Stettlen, Toffen, Trimstein, Urtenen, Vechigen,
-Wichtrach, Wohlen bei Bern, Worb und Zollikofen. [Fassung vom 24. 10. 2007]
+Burgergemeinde Bern, die Einwohnergemeinde Bern sowie die umliegenden Gemeinden.
 Art. 8
-Weitere Gemeinden
-1 Weitere beitragspflichtige umliegende Gemeinden sind Ballmoos, Bätterkinden, Belpberg, Biglen, Bowil,
-
-Büren zum Hof, Deisswil bei Münchenbuchsee, Diemerswil, Etzelkofen, Gelterfingen, Gerzensee,
-Grosshöchstetten, Hindelbank, Iffwil, Jaberg, Kiesen, Kirchdorf, Kirchenthurnen, Konolfingen, Krauchthal,
-Laupen, Limpach, Lohnstorf, Mühleberg, Mühledorf, Mühlethurnen, Münchringen, Niedermuhlern,
-Oberbalm, Oberdiessbach, Oppligen, Radelfingen, Rapperswil BE, Riggisberg, Rüeggisberg, Rümligen,
-Schlosswil, Schüpfen, Seedorf, Tägertschi, Wahlern, Wald (BE), Walkringen, Wiggiswil, Zäziwil und
-Zuzwil. [Fassung vom 24. 10. 2007]
-2 Die Gemeinden Aarberg, Grossaffoltern und Lyss sind in der Region Bern zur Hälfte beitragspflichtige
-
-umliegende Gemeinden.
-Art. 9
-Festlegung der Beiträge
-1 Die Beiträge der einzelnen Gemeinden sind in geeigneter Weise abzustufen und in den
+Beteiligung an der Finanzierung der Kulturinstitute
+1 Jede umliegende Gemeinde ist beitragspflichtig.
+2 Die Beiträge der einzelnen umliegenden Gemeinden sind in geeigneter Weise abzustufen und in den
 
 Subventionsverträgen festzulegen.
-2 Beitragspflichtige umliegende Gemeinden haben Anspruch auf eine angemessene Reduktion ihrer
+3 Eine umliegende Gemeinde hat Anspruch auf eine angemessene Reduktion ihres Beitrags, wenn sie
 
-Beiträge, wenn sie sich selber wesentlich an der Finanzierung wichtiger kultureller Institutionen von
-mindestens regionaler Bedeutung im Sinne von Artikel 11 Absatz 2 des Kulturförderungsgesetzes [BSG
-423.11] beteiligen, die auf ihrem Gemeindegebiet domiziliert sind.
-IV. Schlussbestimmung
+a
+
+gleichzeitig beitragspflichtige umliegende Gemeinde einer anderen regionalen Kulturkonferenz
+oder Regionalkonferenz ist oder
+
+b
+
+Standortgemeinde wichtiger kultureller Institutionen von mindestens regionaler Bedeutung ist und
+sich wesentlich an der Finanzierung dieser Institutionen beteiligt.
+
+Art. 9
+Aufhebung eines Erlasses
+Die Verordnung vom 28. Mai 1997 über die regionale Kulturkonferenz Bern (RKKV Bern) wird aufgehoben
+(BSG 423.412).
 Art. 10
 Inkrafttreten
-Diese Verordnung tritt am 1. August 1997 in Kraft.
-
-Bern, 28. Mai 1997
+Diese Verordnung tritt am 1. Januar 2010 in Kraft.
+Bern, 28. Oktober 2009
 Im Namen des Regierungsrates
-Der Präsident: Lauri
+Der Präsident: Käser
 Der Staatsschreiber: Nuspliger
-Anhang
-28.5.1997 V
-BAG 97–46, in Kraft am 1. 8. 1997
-Änderungen
-18.9.2002 V
-BAG 02–61, in Kraft am 1. 1. 2004
-24.10.2007 V
-über die Einteilung der Schuldbetreibungs- und Konkursregionen in Weibelkreise, BAG 07–131 (II.), in
-Kraft am 1. 1. 2008
+Anhang 1
+zu Artikel 1
+Der Teilkonferenz Kulturförderung Bern-Mittelland gehören die folgenden Gemeinden an:
+1. Bern (Zentrumsgemeinde)
+2. Aarberg
+3. Allmendingen
+4. Bäriswil
+5. Bätterkinden
+6. Belp
+
+7. Belpberg
+8. Biglen
+9. Bolligen
+10. Bowil
+11. Bremgarten bei Bern
+12. Büren zum Hof
+13. Deisswil bei Münchenbuchsee
+14. Diemerswil
+15. Etzelkofen
+16. Fraubrunnen
+17. Frauenkappelen
+18. Gelterfingen
+19. Gerzensee
+20. Grafenried
+21. Grossaffoltern
+22. Grosshöchstetten
+23. Hindelbank
+24. Iffwil
+25. Ittigen
+26. Jaberg
+27. Jegenstorf
+28. Kaufdorf
+29. Kehrsatz
+30. Kiesen
+31. Kirchdorf
+32. Kirchenthurnen
+33. Kirchlindach
+34. Köniz
+35. Konolfingen
+36. Krauchthal
+37. Laupen
+38. Limpach
+39. Lohnstorf
+40. Lyss
+41. Mattstetten
+42. Meikirch
+43. Moosseedorf
+44. Mühleberg
+45. Mühledorf (BE)
+46. Mühlethurnen
+47. Münchenbuchsee
+
+48. Münchringen
+49. Münsingen
+50. Muri bei Bern
+51. Neuenegg
+52. Niedermuhlern
+53. Oberbalm
+54. Oberdiessbach
+55. Oppligen
+56. Ostermundigen
+57. Radelfingen
+58. Rapperswil (BE)
+59. Riggisberg
+60. Rubigen
+61. Rüeggisberg
+62. Rümligen
+63. Schalunen
+64. Schlosswil
+65. Schüpfen
+66. Seedorf
+67. Stettlen
+68. Tägertschi
+69. Toffen
+70. Trimstein
+71. Urtenen-Schönbühl
+72. Vechigen
+73. Wahlern
+74. Wald (BE)
+75. Walkringen
+76. Wichtrach
+77. Wiggiswil
+78. Wohlen bei Bern
+79. Worb
+80. Zäziwil
+81. Zollikofen
+82. Zuzwil
+Anhang 2
+28.10.2009 V
+BAG 09–136, in Kraft am 1. 1. 2010
