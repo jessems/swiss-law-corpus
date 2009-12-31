@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.1"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/122685/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/122688/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22116"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Richtlinien der Regierungspolitik und bringt sie dem Kantonsrat zur RegierungsKe
 angestrebten Ziele.
 2 Die rollende Planung gemäss dem Gesetz über Controlling und
 Rechnungslegung wird auf die Richtlinien der Regierungspolitik ausgerichtet.
-1. 10. 07 - 58
+1. 1. 10 - 67
 
 1
 
@@ -110,9 +110,13 @@ Gemeinden.
 der Öffentlichkeit und für eine offene Kommunikation in der Verwaltung.
 
 III. Organisation
-§ 10. Die Mitglieder des Regierungsrates versammeln sich unmit- Konstituierung
-telbar nach Ablegung des Amtsgelübdes zur konstituierenden Sitzung. und Amtsantritt
-Sie treten damit ihr Amt an.
+§ 10. 1 Die Mitglieder des Regierungsrates versammeln sich un- Konstituierung
+mittelbar nach Ablegung des Amtsgelübdes zur konstituierenden Sit- und Amtsantritt
+zung. Sie treten damit ihr Amt an.
+2 Nach einer Erneuerungswahl konstituiert sich der Regierungsrat
+vorläufig, sobald vier Mitglieder rechtskräftig gewählt sind.10
+3 Sind alle Mitglieder rechtskräftig gewählt, konstituiert sich der
+Regierungsrat definitiv.10
 § 11. 1 Der Regierungsrat trifft seine Entscheide als Kollegium. Kollegium und
 Die Mitglieder des Regierungsrates vertreten die Entscheide des Kol- Direktionen
 legiums. Sie räumen der Vertretung des Kollegiums gegenüber ihrer
@@ -130,18 +134,20 @@ gang erfordert.
 2 Er wird im Auftrag der Regierungspräsidentin oder des Regierungspräsidenten durch die Staatsschreiberin oder den Staatsschreiber
 einberufen.
 3 Jedes Mitglied des Regierungsrates kann jederzeit die Durchführung einer Sitzung verlangen.
-§ 14. 1 Die Direktionen und die Staatskanzlei bereiten die Vorbereitung
-und Vorgaben
-Geschäfte des Regierungsrates vor und stellen Antrag.
-2 Bei Geschäften von wesentlicher Bedeutung kann der Regierungsrat der vorbereitenden Stelle die inhaltlichen Ziele und den
-Rahmen vorgeben.
-1. 10. 07 - 58
+
+1. 1. 10 - 67
 
 3
 
 172.1
 
 Organisationsgesetz des Regierungsrates (OG RR)
+
+Vorbereitung
+und Vorgaben
+
+§ 14. 1 Die Direktionen und die Staatskanzlei bereiten die Geschäfte des Regierungsrates vor und stellen Antrag.
+2 Bei Geschäften von wesentlicher Bedeutung kann der Regierungsrat der vorbereitenden Stelle die inhaltlichen Ziele und den Rahmen vorgeben.
 
 Vorsitz und
 Teilnahme
@@ -180,21 +186,17 @@ Direktionen, der Staatskanzlei oder von Gremien, in denen sie Einsitz
 haben, vor dem Regierungsrat angefochten werden.
 2 Im Übrigen gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes7.
 
-Ausschluss der
-Öffentlichkeit
-
-§ 19. Die Verhandlungen des Regierungsrates sind nicht öffentlich.
-
-Entschädigung
-
-§ 20. Die Entschädigung der Mitglieder des Regierungsrates wird
-durch den Kantonsrat festgesetzt.
-
 4
 
 Organisationsgesetz des Regierungsrates (OG RR)
 
 172.1
+
+§ 19. Die Verhandlungen des Regierungsrates sind nicht öffent- Ausschluss der
+Öffentlichkeit
+lich.
+§ 20. Die Entschädigung der Mitglieder des Regierungsrates wird Entschädigung
+durch den Kantonsrat festgesetzt.
 
 B. Das Regierungspräsidium
 § 21. 1 Der Regierungsrat wählt die Regierungspräsidentin oder Wahl
@@ -215,27 +217,28 @@ kantonale Verwaltung zweckmässig organisiert und ausgeübt wird.
 Präsident Abklärungen und Massnahmen beantragen.
 § 23. 1 Ist die rechtzeitige Behandlung dringender Angelegenhei- Präsidialten im Regierungsrat nicht möglich, entscheidet die Präsidentin oder entscheide
 der Präsident an dessen Stelle.
-2 Diese Entscheide werden dem Regierungsrat zur Kenntnis
-gebracht.
+2 Diese Entscheide werden dem Regierungsrat zur Kenntnis gebracht.
 3 Der Regierungsrat kann die Präsidentin oder den Präsidenten
 sowie die Vizepräsidentin oder den Vizepräsidenten ermächtigen, Angelegenheiten von geringer Bedeutung selbst zu entscheiden.
 
-C. Die Staatskanzlei
-§ 24. 1 Die Staatskanzlei ist die allgemeine Stabsstelle des Regie- Funktion und
-rungsrates und seines Präsidiums und dessen Verbindungsstelle zum Stellung
-Kantonsrat.
-2 Organisation und Führung der Staatskanzlei richten sich unter
-Vorbehalt besonderer Anordnungen des Regierungsrates nach den
-Bestimmungen dieses Gesetzes über die kantonale Verwaltung mit
-Ausnahme der Bestimmung über die Generalsekretariate.
-
-1. 10. 07 - 58
+1. 1. 10 - 67
 
 5
 
 172.1
 
 Organisationsgesetz des Regierungsrates (OG RR)
+
+C. Die Staatskanzlei
+Funktion und
+Stellung
+
+§ 24. 1 Die Staatskanzlei ist die allgemeine Stabsstelle des Regierungsrates und seines Präsidiums und dessen Verbindungsstelle zum
+Kantonsrat.
+2 Organisation und Führung der Staatskanzlei richten sich unter
+Vorbehalt besonderer Anordnungen des Regierungsrates nach den
+Bestimmungen dieses Gesetzes über die kantonale Verwaltung mit
+Ausnahme der Bestimmung über die Generalsekretariate.
 
 Staatsschreiberin oder Staatsschreiber
 
@@ -271,27 +274,21 @@ drei Mitgliedern.
 Regierungsrates vor oder führen für das Kollegium Verhandlungen
 mit andern Behörden oder mit Privaten.
 3 Die Ausschüsse werden durch die Staatskanzlei unterstützt.
-
-a. Beratende
-Kommissionen
-
-§ 28. Der Regierungsrat kann Kommissionen einsetzen, die
-a. ihn beraten,
-b. seine Geschäfte vorbereiten oder begutachten,
-c. selbstständige Verwaltungseinheiten sowie Organisationen und Personen gemäss § 8 Abs. 2 beaufsichtigen.
-
-b. Kommissionen mit
-Entscheidungsbefugnissen
-
-§ 29. Die Übertragung von Aufgaben des Regierungsrates auf
-Kommissionen mit Entscheidungsbefugnissen bedarf einer gesetzlichen
-Grundlage.
 6
 
 Organisationsgesetz des Regierungsrates (OG RR)
 
 172.1
 
+§ 28. Der Regierungsrat kann Kommissionen einsetzen, die
+a. Beratende
+Kommissionen
+a. ihn beraten,
+b. seine Geschäfte vorbereiten oder begutachten,
+c. selbstständige Verwaltungseinheiten sowie Organisationen und Personen gemäss § 8 Abs. 2 beaufsichtigen.
+§ 29. Die Übertragung von Aufgaben des Regierungsrates auf b. KommisKommissionen mit Entscheidungsbefugnissen bedarf einer gesetzlichen sionen mit
+EntscheidungsGrundlage.
+befugnissen
 § 30. 1 Der Regierungsrat setzt Kommissionen durch Beschluss c. Einsetzung
 ein.
 2 Er regelt durch Verordnung oder einzelfallweise die Grundzüge
@@ -316,14 +313,7 @@ passt die Organisation der Verwaltung veränderten Verhältnissen an.
 § 33. 1 Die Verwaltung handelt nach Verfassung und Gesetz. Sie Handlungsbeachtet dabei die Grundsätze der Wirtschaftlichkeit, der Bürgernähe grundsätze
 und der Nachhaltigkeit.
 2 Sie richtet ihr Handeln nach Zielen und Prioritäten des Regierungsrates.
-3 Sie verfolgt wichtige Entwicklungen, prüft frühzeitig den Handlungsbedarf, schlägt dem Regierungsrat entsprechende Ziele, Mittel
-und Massnahmen vor und erarbeitet Umsetzungsmöglichkeiten.
-
-B. Führungsinstrumente
-§ 34. 1 Mit der Aufgabenplanung und der Finanzplanung stellen Führung und
-Regierungsrat und Verwaltung die Verbindung von Leistungserbrin- Steuerung
-gung und Finanzierung sicher.
-1. 10. 07 - 58
+1. 1. 10 - 67
 
 7
 
@@ -331,6 +321,15 @@ gung und Finanzierung sicher.
 
 Organisationsgesetz des Regierungsrates (OG RR)
 
+3 Sie verfolgt wichtige Entwicklungen, prüft frühzeitig den Handlungsbedarf, schlägt dem Regierungsrat entsprechende Ziele, Mittel
+und Massnahmen vor und erarbeitet Umsetzungsmöglichkeiten.
+
+B. Führungsinstrumente
+Führung und
+Steuerung
+
+§ 34. 1 Mit der Aufgabenplanung und der Finanzplanung stellen
+Regierungsrat und Verwaltung die Verbindung von Leistungserbringung und Finanzierung sicher.
 2 Aufgabenplanung und Finanzplanung weisen eine mittelfristige
 Perspektive auf und dienen:
 a. der politischen Zielfestlegung und Führung auf Regierungs- und
@@ -365,21 +364,17 @@ a. Zusammenhang der Aufgaben,
 b. Zweckmässigkeit der Führung sowie Belastung der Direktionsvorsteherin oder des Direktionsvorstehers,
 c. sachliche und politische Ausgewogenheit unter den Direktionen.
 4 Der Regierungsrat legt fest, ob die nachgeordneten Verwaltungseinheiten im eigenen Namen oder im Namen der Direktion entscheiden.
-
-Direktionszuteilung
-
-§ 39. 1 Der Regierungsrat teilt jedem seiner Mitglieder eine
-Direktion zu.
-2 Die Mitglieder des Regierungsrates sind verpflichtet, die ihnen
-zugeteilte Direktion zu übernehmen.
-3 Kein Mitglied ist verpflichtet, länger als zwei aufeinander folgende Amtsdauern der gleichen Direktion vorzustehen.
-
 8
 
 Organisationsgesetz des Regierungsrates (OG RR)
 
 172.1
 
+§ 39. 1 Der Regierungsrat teilt jedem seiner Mitglieder eine Direk- Direktionszuteilung
+tion zu.
+2 Die Mitglieder des Regierungsrates sind verpflichtet, die ihnen
+zugeteilte Direktion zu übernehmen.
+3 Kein Mitglied ist verpflichtet, länger als zwei aufeinander folgende Amtsdauern der gleichen Direktion vorzustehen.
 § 40. 1 Die Direktionsvorsteherin oder der Direktionsvorsteher Organisation
 bestimmt den Aufbau der Verwaltungseinheiten und legt die Geschäfts- der Verwalabläufe fest. Vorbehalten bleiben besondere Bestimmungen für ein- tungseinheiten
 und Selbsteinzelne Verwaltungseinheiten und durch die Gesetzgebung besonders tritt
@@ -401,16 +396,9 @@ gen, in ihrem oder seinem Namen zu unterzeichnen.
 § 43. 1 Die Konferenz der Generalsekretärinnen und der Gene- Konferenz der
 ralsekretäre bearbeitet Aufgaben, welche die allgemeine Verwaltung Generalsekretärinnen und der
 betreffen.
-Generalsekre2 Sie sichert den Informationsfluss zwischen den Direktionen und täre
-unterstützt den Regierungsrat bei der Vorbereitung und Umsetzung
-von Beschlüssen.
-3 Die Staatsschreiberin oder der Staatsschreiber führt den Vorsitz.
-§ 44. 1 Zur Registrierung, Verwaltung, Indexierung und Über- Führung von
-wachung seines Geschäftsverkehrs und seiner Geschäfte sowie zu InformationsDokumenderen Kommunikation darf jedes Organ der kantonalen Verwaltung und
-tationssystemen
-nach Massgabe der kantonalen Gesetzgebung ein Informations- und
-Dokumentationssystem führen.
-1. 10. 07 - 58
+Generalsekretäre
+
+1. 1. 10 - 67
 
 9
 
@@ -418,6 +406,18 @@ Dokumentationssystem führen.
 
 Organisationsgesetz des Regierungsrates (OG RR)
 
+2 Sie sichert den Informationsfluss zwischen den Direktionen und
+unterstützt den Regierungsrat bei der Vorbereitung und Umsetzung
+von Beschlüssen.
+3 Die Staatsschreiberin oder der Staatsschreiber führt den Vorsitz.
+
+Führung von
+Informationsund Dokumentationssystemen
+
+§ 44. 1 Zur Registrierung, Verwaltung, Indexierung und Überwachung seines Geschäftsverkehrs und seiner Geschäfte sowie zu
+deren Kommunikation darf jedes Organ der kantonalen Verwaltung
+nach Massgabe der kantonalen Gesetzgebung ein Informations- und
+Dokumentationssystem führen.
 2 Dieses System darf besonders schützenswerte Daten und Persönlichkeitsprofile enthalten, soweit sich diese aus dem Geschäftsverkehr
 oder aus der Art des Geschäftes ergeben. Das betreffende Organ der
 kantonalen Verwaltung darf Personendaten nur speichern, wenn sie
@@ -442,14 +442,6 @@ Organisationsbestimmungen
 § 46. 1 Der Regierungsrat kann von Organisationsbestimmungen
 zur Verwaltung in anderen Gesetzen abweichen. Ausgenommen sind
 Bestimmungen, die seine Organisationskompetenz ausdrücklich einschränken.
-2 Weicht der Regierungsrat von einer Gesetzesbestimmung ab, beantragt er dem Kantonsrat innert vier Jahren nach Inkrafttreten dieses
-Gesetzes die Anpassung des betreffenden Erlasses.
-
-B. Schlussbestimmungen
-Aufhebung bisherigen Rechts
-
-§ 47. Mit Inkrafttreten dieses Gesetzes wird das Gesetz betreffend die Organisation und Geschäftsordnung des Regierungsrates und
-seiner Direktionen vom 26. Februar 1899 aufgehoben.
 
 10
 
@@ -457,6 +449,12 @@ Organisationsgesetz des Regierungsrates (OG RR)
 
 172.1
 
+2 Weicht der Regierungsrat von einer Gesetzesbestimmung ab, beantragt er dem Kantonsrat innert vier Jahren nach Inkrafttreten dieses
+Gesetzes die Anpassung des betreffenden Erlasses.
+
+B. Schlussbestimmungen
+§ 47. Mit Inkrafttreten dieses Gesetzes wird das Gesetz betref- Aufhebung bisfend die Organisation und Geschäftsordnung des Regierungsrates und herigen Rechts
+seiner Direktionen vom 26. Februar 1899 aufgehoben.
 § 48. Die nachstehenden Gesetze werden wie folgt geändert:
 a. Das Kantonsratsgesetz vom 5. April 19814: . . .9
 b. Das Planungs- und Baugesetz vom 7. September 19758: . . .9
@@ -471,12 +469,14 @@ ABl 2004, 41.
 2006 (OS 60, 344).
 4 LS 171.1.
 5 LS 172.11.
-6 LS 173.1.
+6 LS 173.1. Heute: Bezirksverwaltungsgesetz (BezVG).
 7 LS 175.2.
 8 LS 700.1.
 9 Text siehe OS 60, 334.
+10 Eingefügt durch G über die politischen Rechte vom 14. September 2009 (OS
+64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
 2
 
-1. 10. 07 - 58
+1. 1. 10 - 67
 
 11
