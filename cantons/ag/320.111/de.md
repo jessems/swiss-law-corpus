@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.111"
 title: "Verordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/8/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/9/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2"
 format: "pdf"
 ---
@@ -17,53 +17,50 @@ zum Bundesgesetz über die Bekämpfung
 Vom 2. Juni 1980
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 1 Abs. 2 der Vollziehungsverordnung vom 26. November 1)
-1946 zum Gesetz über das öffentliche Gesundheitswesen 2) und Art. 38
-Abs. 2 des Bundesgesetzes über die Bekämpfung übertragbarer
-Krankheiten des Menschen (Epidemiengesetz) vom 18. Dezember 1970 3),
+gestützt auf Art. 38 Abs. 2 des Bundesgesetzes über die Bekämpfung
+übertragbarer Krankheiten des Menschen (Epidemiengesetz) vom
+18. Dezember 1970 1), 2)
 beschliesst:
 
 A. Allgemeine Bestimmungen
 § 1
 Diese Verordnung regelt den Vollzug des Bundesgesetzgebung über die Geltungsbereich
 Bekämpfung übertragbarer Krankheiten des Menschen.
-§ 2 4)
-Das Departement Gesundheit und Soziales, der Kantonsarzt, die Bezirks- Zuständigkeit
+§ 2 3)
+Das Departement Gesundheit und Soziales, der Kantonsarzt, die Amts- Zuständigkeit
 ärzte und die Gemeinden sind mit dem Vollzug beauftragt.
+§ 3 4)
+Das Departement Gesundheit und Soziales übt die unmittelbare Aufsicht Departement
+und
+über den Vollzug der Bundesgesetzgebung aus und erfüllt alle Aufgaben, Gesundheit
+Soziales
+die nicht einer anderen Behörde oder Amtsstelle zugewiesen sind.
+1) SR 818.101
+2) Fassung gemäss Ziff. II./4. der Verordnung zum Gesundheitsgesetz (GesV) vom
 
-1) Richtig: Februar
-2) AGS
+11. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 414).
+3) Fassung gemäss Ziff. II./4. der Verordnung zum Gesundheitsgesetz (GesV) vom
 
-Bd. 3 S. 434; der genannten Bestimmung entspricht heute § 48 des
-Gesundheitsgesetzes vom 10. November 1987, in Kraft seit 1. Mai 1988 (SAR
-301.100).
-3) SR 818.101
-4) Fassung gemäss Ziff. 39 der Verordnung 1 über die Umsetzung der
+11. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 414).
+gemäss Ziff. 39 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 387).
+
+4) Fassung
 
 1
 
 320.111
 
-Departement
-Gesundheit und
-Soziales
-
 Krankheitsbekämpfung
 
-§ 3 1)
-Das Departement Gesundheit und Soziales übt die unmittelbare Aufsicht
-über den Vollzug der Bundesgesetzgebung aus und erfüllt alle Aufgaben,
-die nicht einer anderen Behörde oder Amtsstelle zugewiesen sind.
-
 Kantonsarzt,
-Bezirksärzte
+Amtsärzte
 
-§ 4
+§ 4 1)
 Mit der Leitung der Massnahmen gegen übertragbare Krankheiten ist der
-Kantonsarzt beauftragt. Er kann bestimmte Aufgaben den Bezirksärzten
-und ihren Stellvertretern delegieren.
+Kantonsarzt beauftragt. Er kann bestimmte Aufgaben den Amtsärzten und
+ihren Stellvertretern delegieren.
 
 Gemeinden
 
@@ -86,87 +83,86 @@ C. Mikrobiologische und serologische Untersuchungen
 Anerkennungsverfahren für
 Laboratorien
 
+Mikrobiologische
+und serologische
+Untersuchungen
+
 § 7
 Der Kantonsarzt nimmt Anerkennungsgesuche der Laboratorien für
 mikrobiologische und serologische Untersuchungen entgegen und leitet
 sie mit seinem Antrag an das Bundesamt für Gesundheitswesen weiter.
+§ 8
+Das Hygienisch-mikrobiologische Institut des Kantonsspitals Aarau
+führt bakteriologische und serologische Untersuchungen für Ärzte und
+Krankenhäuser durch.
+2
+Ärzte und Krankenhäuser sind jedoch in der Wahl unter den eidgenössisch anerkannten Laboratorien frei.
+3
+Die Laboratorien haben die jährlichen Aufstellungen über die Untersuchungen dem Kantonsarzt einzureichen.
+1
 
-1) Fassung
+1) Fassung gemäss Ziff. II./4. der Verordnung zum Gesundheitsgesetz (GesV) vom
 
+11. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 414).
 gemäss Ziff. 39 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 387).
-2) Fassung gemäss Ziff. 39 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 388).
+
+2) Fassung
 
 2
 
 Krankheitsbekämpfung
 
 320.111
-
-§ 8
-1
-Das Hygienisch-mikrobiologische Institut des Kantonsspitals Aarau Mikrobiologische
-serologische
-führt bakteriologische und serologische Untersuchungen für Ärzte und und
-Untersuchungen
-Krankenhäuser durch.
-2
-Ärzte und Krankenhäuser sind jedoch in der Wahl unter den eidgenössisch anerkannten Laboratorien frei.
-3
-Die Laboratorien haben die jährlichen Aufstellungen über die Untersuchungen dem Kantonsarzt einzureichen.
 
 D. Schutzimpfungen
 § 9
 Schutzimpfungen gegen ansteckende Krankheiten sind grundsätzlich Grundsatz
 freiwillig. Ausgenommen sind Impfungen gemäss den §§ 13 und 14 dieser
 Verordnung.
-§ 10
-1
-Die Kantonseinwohner haben im Rahmen des gemäss § 11 Abs. 1 fest- Unentgeltliche
-gelegten Impfplanes Anspruch auf unentgeltliche Impfungen gegen Impfungen
-Tuberkulose und Kinderlähmung.
-2
-Der Regierungsrat kann die Unentgeltlichkeit für weitere Impfungen
-anordnen.
-§ 11 1)
-1
-Das Departement Gesundheit und Soziales bezeichnet die zur Durchfüh- Organisation
-rung der Impfungen berechtigten Personen und bestimmt über Tarife, zu
-verwendende Impfstoffe sowie den Impfplan und die Organisation.
-2
-Für die Durchführung der Impfungen in den Schulen sind die Schulärzte
-und der Impfdienst der Aargauischen Frauenliga gegen Tuberkulose zuständig. Der Kantonsarzt erlässt im Einvernehmen mit dem Departement
-Bildung, Kultur und Sport den Impfplan für die Schulen.
-§ 12
-1
-Die Kosten für die unentgeltlichen Impfungen in Schulen tragen die Kostentragung
-Schulträger.
-2
-Die Kosten für die übrigen unentgeltlichen Impfungen trägt der Kanton.
-1) Fassung
+§ 10 1)
+§ 11 2)
+Für die Durchführung der Impfungen in den Schulen sind die Schulärzte Organisation
+und der Impfdienst der Lungenliga Aargau zuständig. Der Kantonsarzt
+erlässt im Einvernehmen mit dem Departement Bildung, Kultur und Sport
+den Impfplan für die Schulen.
+§ 12 3)
 
-gemäss Ziff. 39 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
-2005 S. 388).
+E. Anordnungen zur Epidemienbekämpfung
+§ 13
+1
+Der Kantonsarzt ist befugt, für Personen, die eine übertragbare Krank- Medizinische und
+heit verbreiten können, die ärztliche Überwachung, Untersuchungen, die prophylaktische
+Anordnungen
+Entnahme von Untersuchungsmaterial sowie prophylaktische Impfungen
+anzuordnen. 4)
+2
+Er kann die Absonderung oder die Hospitalisation verfügen, wo eine
+Ansteckungsgefahr nicht anders abzuwenden ist.
+3
+Er kann die Amtsärzte beauftragen, Massnahmen gemäss Absatz 1 und 2
+anzuordnen. Diese haben den Kantonsarzt über die getroffenen Massnahmen zu orientieren. 5)
+
+1) Aufgehoben durch Ziff. II./4. der Verordnung zum Gesundheitsgesetz (GesV)
+
+vom 11. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 414).
+2) Fassung gemäss Ziff. II./4. der Verordnung zum Gesundheitsgesetz (GesV) vom
+
+11. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 414).
+3) Aufgehoben durch Ziff. II./4. der Verordnung zum Gesundheitsgesetz (GesV)
+
+vom 11. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 414).
+4) Fassung gemäss Ziff. II./4. der Verordnung zum Gesundheitsgesetz (GesV) vom
+
+11. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 414).
+5) Fassung gemäss Ziff. II./4. der Verordnung zum Gesundheitsgesetz (GesV) vom
+
+11. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 414).
 
 3
 
 320.111
-
-Krankheitsbekämpfung
-
-3
-
-Vorbehalten bleibt die Leistungspflicht der Krankenversicherer. 1)
-
-E. Anordnungen zur Epidemienbekämpfung
-
-Medizinische und
-prophylaktische
-Anordnungen
 
 Berufliche Einschränkungen,
 Massnahmen
@@ -181,17 +177,10 @@ Gemeinden
 
 Kostentragung
 
-§ 13
-1
-Der Bezirksarzt ist befugt, für Personen, die eine übertragbare Krankheit
-verbreiten können, die ärztliche Überwachung, Untersuchungen, die
-Entnahme von Untersuchungsmaterial sowie prophylaktische Impfungen
-anzuordnen.
-2
-Er kann die Absonderung oder die Hospitalisation verfügen, wo eine
-Ansteckungsgefahr nicht anders abzuwenden ist.
-3
-Er orientiert den Kantonsarzt über die getroffenen Massnahmen.
+4
+
+Krankheitsbekämpfung
+
 § 14
 1
 Der Kantonsarzt kann gegenüber Personen, die im Rahmen ihrer
@@ -213,18 +202,6 @@ Die Gemeinderäte leisten bei der Durchführung der zur Epidemienbekämpfung ang
 Personen, die wegen amtsärztlichen oder behördlichen Anordnungen
 eine Erwerbseinbusse erleiden, sich aber als nicht ansteckend erweisen,
 haben Anspruch auf eine staatliche Entschädigung von maximal 80 % des
-1) Eingefügt
-
-durch § 17 Abs. 2 der Verordnung zum Einführungsgesetz zum
-Bundesgesetz über die Krankenversicherung (V EG KVG) vom 20. März 1996,
-in Kraft seit 1. Mai 1996 (AGS 1996 S. 74).
-
-4
-
-Krankheitsbekämpfung
-
-320.111
-
 letztbezogenen Lohnes, jedoch höchstens Fr. 120.– pro Tag. In Härtefällen kann diese Entschädigung auch ansteckenden Personen gewährt
 werden.
 2
@@ -234,26 +211,22 @@ vom Kanton getragen.
 Die Kosten der zur Verhütung einer unmittelbar drohenden Epidemie
 angeordneten Impfungen werden vom Kanton getragen.
 
+Krankheitsbekämpfung
+
+320.111
+
 F. Sondermassnahmen im Zusammenhang mit
 Lebensmittel- und Landwirtschaftsbetrieben sowie bei
 Tierseuchen
-§ 18
-1
-Für die Bekämpfung der durch Lebensmittel oder Tiere übertragenen Zuständigkeit
-Infektionskrankheiten sind der Kantonschemiker, der Kantonstierarzt, der
-Kantonsarzt sowie der Leiter des mikrobiologischen Institutes des
-Kantonsspitals Aarau zuständig.
-2
-Sie bilden unter dem Vorsitz des Kantonschemikers eine Konferenz, die
-nach Bedarf zusammentritt und die Massnahmen auf diesem Gebiet
-koordiniert.
+§ 18 1)
 
 G. Desinfektion und Entwesung
 § 19
 1
-Der Kantonsarzt oder Bezirksarzt ordnet die erforderlichen Desinfek- AnordnungsVollzugstionen und Entwesungen an, soweit sie nicht der behandelnde Arzt ver- und
+Der Kantonsarzt oder Amtsarzt ordnet die erforderlichen Desinfektionen AnordnungsVollzugsund Entwesungen an, wenn sie nicht bereits der behandelnde Arzt veran- und
 kompetenz
-anlasst hat.
+2)
+lasst hat.
 2
 Die Gemeinden sorgen dafür, dass ausgebildete Desinfektoren sowie
 zeitgemässes Desinfektionsmaterial zur Verfügung stehen.
@@ -265,61 +238,83 @@ Die Kosten der Ausbildung von Gemeindedesinfektoren tragen die
 Gemeinden.
 1
 
+H. Transport und Beisetzung ansteckungsgefährlicher
+Leichen
+§ 21
+1
+Der Amtsarzt erfüllt die in Art. 9 und 11 Abs. 1 der Verordnung über Zuständigkeit
+Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland vom 17. Juni 1974 3) bezeichneten
+Aufgaben. 4)
+
+1) Aufgehoben durch Ziff. II./4. der Verordnung zum Gesundheitsgesetz (GesV)
+
+vom 11. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 414).
+2) Fassung gemäss Ziff. II./4. der Verordnung zum Gesundheitsgesetz (GesV) vom
+
+11. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 414).
+3) SR 818.61
+4) Fassung gemäss Ziff. II./4. der Verordnung zum Gesundheitsgesetz (GesV) vom
+
+11. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 414).
+
 5
 
 320.111
 
 Krankheitsbekämpfung
 
-H. Transport und Beisetzung ansteckungsgefährlicher
-Leichen
-
-Zuständigkeit
-
-§ 21
-1
-Der in Art. 9 und Art. 11 Abs. 1 der Bundesverordnung über Transport
-und Beisetzung ansteckungsgefährlicher Leichen vom 17. Juni 1974 1)
-bezeichnete zuständige Amtsarzt ist der Bezirksarzt.
-2
-Die in Art. 16 Abs. 3 der Bundesverordnung 2) bezeichnete Amtsstelle ist
+Die in Art. 16 Abs. 3 der Bundesverordnung 1) bezeichnete Amtsstelle ist
 das Bezirksamt.
 3
 Der Transport einer ansteckungsgefährlichen Leiche sowie die
 Exhumation einer ansteckungsgefährlichen Leiche zum Zwecke des
 Transportes bedürfen der Bewilligung des Kantonsarztes.
+2
 
 I. Schlussbestimmungen
 
 Bundesbeiträge
 
-§ 22 3)
+§ 22 2)
 Das Departement Gesundheit und Soziales richtet die Gesuche um Bundesbeiträge an das Bundesamt für Gesundheitswesen.
 
 Berichterstattung
 
-§ 23 4)
+§ 23 3)
 Das Departement Gesundheit und Soziales erstattet alljährlich Bericht
 zuhanden des Bundesrates über den Vollzug des eidgenössischen Epidemiengesetzes.
 
 Strafbestimmung
 
-§ 24 5)
-Widerhandlungen gegen diese Verordnung werden nach den Bestimmungen des Art. 35 des Eidgenössischen Epidemiengesetzes vom 18. Dezember 1970 6) mit Busse bestraft.
+§ 24 4)
+Widerhandlungen gegen diese Verordnung werden nach den Bestimmungen des Art. 35 des Eidgenössischen Epidemiengesetzes vom 18. Dezember 1970 5) mit Busse bestraft.
+
+Inkrafttreten,
+aufgehobenes
+Recht
+
+§ 25
+Diese Verordnung tritt acht Tage nach der Veröffentlichung in der
+Gesetzessammlung in Kraft.
+2
+Die Verordnung über die Bekämpfung übertragbarer Krankheiten vom
+14. April 1951 6) ist aufgehoben.
+1
+
 1) SR 818.61
-2) SR 818.61
-3) Fassung
+2) Fassung
 
 gemäss Ziff. 39 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 388).
-4) Fassung gemäss Ziff. 39 der Verordnung 1 über die Umsetzung der
+3) Fassung gemäss Ziff. 39 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 388).
-5) Fassung gemäss Ziffer I./4. der Verordnung über die Umsetzung der neuen
+4) Fassung gemäss Ziffer I./4. der Verordnung über die Umsetzung der neuen
 Bundesgesetzgebung im Strafrecht und Strafprozessrecht vom 22. November
 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 353).
-6) SR 818.101
+5) SR 818.101
+6) AGS Bd. 3 S. 671
 
 6
 
@@ -327,19 +322,7 @@ Krankheitsbekämpfung
 
 320.111
 
-§ 25
-1
-Diese Verordnung tritt acht Tage nach der Veröffentlichung in der Inkrafttreten,
-aufgehobenes
-Gesetzessammlung in Kraft.
-Recht
-2
-Die Verordnung über die Bekämpfung übertragbarer Krankheiten vom
-14. April 1951 1) ist aufgehoben.
-
 Vom Bundesrat genehmigt am 15. August 1980.
 Veröffentlichung: 20. Dezember 1980
-
-1) AGS Bd. 3 S. 671
 
 7
