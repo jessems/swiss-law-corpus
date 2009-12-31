@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "641.1"
 title: "Staatsbeitragsgesetz"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/110477/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/110487/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20642"
 format: "pdf"
 ---
@@ -914,7 +914,7 @@ dans le cadre de l'aménagement du territoire
 Art. 1er ss (subventions aux frais de
 l'aménagement local et régional, de l'équipement,
 etc.)
-721
+721.0
 
 Loi du 9. 6. 85 sur les constructions
 
@@ -1097,11 +1097,11 @@ fédérale sur l'assurance-vieillesse et survivants
 
 Art. 8 (couverture du déficit des frais
 d'administration de la Caisse de compensation)
-841.31
+841.31 [Teneur du 27. 11. 2008]
 
-Loi du 16. 11. 89 sur les prestations
-complémentaires à l'assurance-vieillesse,
-survivants et invalidité
+Loi du 27 novembre 2008 portant introduction de
+la loi fédérale sur les prestations complémentaires
+à l’AVS et à l’AI
 
 Art. 1er ss (prestations complémentaires)
 842.11
@@ -1526,3 +1526,6 @@ ROB 06–94 (art. 47); L sur les avocats et les avocates (LA); en vigueur dès l
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 4.6.2008 L
 ROB 08–131 (art. 96); L sur les routes (LR); en vigueur dès le 1. 1. 2009
+27.11.2008 Li
+ROB 09–62 (art. 16); L portant introduction de la loi fédérale sur les prestations complémentaires à l'AVS
+et à l'AI (LiLPC); en vigueur dès le 1. 1. 2010
