@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.05"
 title: "Règlement d’organisation du Département de l’éducation, de la culture et des sports"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/58630/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/58633/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11085"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ d’organisation du Département de l’éducation,
 de la culture et des sports
 
 Etat au
-1er janvier 2008
+er
+1 janvier 2010
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
@@ -38,14 +39,14 @@ domaines de la formation, de la culture et du sport.
 
 Organisation
 
-Art. 2 Le département comprend les services suivants:
+Art. 23) Le département comprend les services suivants:
 a) le secrétariat général;
 b) le service de l'enseignement obligatoire;
-c) le service de la formation professionnelle et des lycées;
-d) le service des hautes écoles et de la recherche;
-e) le service de l’orientation scolaire et professionnelle
-f) le service des affaires culturelles;
-g) le service des sports.
+c) le service des formations postobligatoires;
+d) le service de l’orientation scolaire et professionnelle;
+e) le service des affaires culturelles;
+f) le service des sports;
+g) abrogée.
 
 Structures et
 compétences
@@ -56,14 +57,13 @@ autres entités sont fixées par le présent règlement.
 
 L'attribution de tâches ou de mandats spéciaux est réservée.
 
-Secrétariat général Art. 43)
+Secrétariat général Art. 44)
 
 1
 
 Le secrétariat général du département est chargé des tâches de
 coordination, de planification, de conseil et d'information, comme état-major du
 ou de la chef-fe du département.
-
 2
 
 Il assure le suivi de la politique de l'éducation en Suisse et à l'étranger; la
@@ -73,21 +73,27 @@ de l'information.
 
 Il coordonne la gestion du personnel administratif du département, le pilotage
 de l'élaboration du budget annuel et de la présentation des comptes.
-4
+o
 
-Abrogé
-
-FO 2006 No 80
+FO 2006 N 80
 1)
 RSN 152.100
 2)
 RSN 152.100.0
 3)
+er
+Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
+2010
+4)
 Teneur selon R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
 
 1
 
 152.100.05
+4
+
+Abrogé
+
 5
 
 Sont rattachés au secrétariat général:
@@ -95,19 +101,19 @@ Sont rattachés au secrétariat général:
 a) la caisse cantonale de remplacement du personnel des établissements
 d'enseignement public, dont les tâches et le fonctionnement sont régis par
 la loi sur la caisse de remplacement du personnel des établissements
-d’enseignement public, du 2 octobre 19684), et son règlement d’exécution,
-du 8 mai 19875);
+d’enseignement public, du 2 octobre 19685), et son règlement d’exécution,
+du 8 mai 19876);
 b) le centre d'accompagnement et de prévention pour les professionnels des
 établissements scolaires, au sens de l’article 12, alinéa 2, du règlement
 général d’application de la loi sur le statut de la fonction publique dans
-l’enseignement (RSten), du 21 décembre 20056).
+l’enseignement (RSten), du 21 décembre 20057).
 Service de
 l'enseignement
 obligatoire
 1. Champ
 d’activité
 
-Art. 57)
+Art. 58)
 
 1
 
@@ -150,11 +156,10 @@ Sont rattachés au service de l’enseignement obligatoire:
 
 a) le centre de psychomotricité;
 b) le bureau de l’informatique scolaire;
-c) l’office de l’enseignement spécialisé.
-4)
 5)
 6)
 7)
+8)
 
 2
 
@@ -164,27 +169,32 @@ RSN 152.513
 Teneur selon R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
 
 152.100.05
+c) l’office de l’enseignement spécialisé.
 2. Tâches des
 entités
 rattachées au
 service
 a) centre de
 psychomotricité
+
+Art. 6 1Le centre de psychomotricité offre des prestations de consultation,
+d'évaluation et de prise en charge des troubles psychomoteurs de l'enfant.
+
 b) bureau de
 l’informatique
 scolaire
 
-Art. 6 1Le centre de psychomotricité offre des prestations de consultation,
-d'évaluation et de prise en charge des troubles psychomoteurs de l'enfant.
-2
-
-Les interventions du centre sont de nature ambulatoire ou se déroulent dans
-des institutions d'éducation spécialisée reconnues par la loi.
 Art. 7 1Le bureau de l’informatique scolaire, dans le cadre des lignes
 stratégiques définies par le comité de pilotage, assure l'implantation, la gestion
 et le développement des technologies de l'information et de la communication
 dans les écoles neuchâteloises des degrés préscolaires, primaires et
 secondaires 1.
+
+2
+
+Les interventions du centre sont de nature ambulatoire ou se déroulent dans
+des institutions d'éducation spécialisée reconnues par la loi.
+
 2
 
 En collaboration avec la Haute école pédagogique BEJUNE, il est chargé de
@@ -201,20 +211,20 @@ c) office de
 l’enseignement
 spécialisé
 
-Art. 7a8) L’office de l’enseignement spécialisé assume les tâches qui lui sont
+Art. 7a9) L’office de l’enseignement spécialisé assume les tâches qui lui sont
 attribuées en particulier par les articles 4 et 5 du règlement transitoire
 d’exécution de la loi fédérale concernant l’adoption et la modification d’actes
 dans le cadre de la réforme de la péréquation financière et de la répartition des
 tâches entre la Confédération et les cantons (RPT) en matière de formation
-scolaire spéciale (REFOSCOS), du 19 décembre 20079).
+scolaire spéciale (REFOSCOS), du 19 décembre 200710).
 
 Service de la
 formation
 professionnelle et
 des lycées
 
-Art. 8 Le service de la formation professionnelle et des lycées a pour champ
-d'activité:
+Art. 811) Le service de la formation professionnelle et des lycées a pour
+champ d'activité:
 a) l'organisation et la surveillance des formations professionnelles initiales;
 b) l'organisation des procédures de qualification;
 c) l'organisation des formations des formateurs en entreprise;
@@ -229,8 +239,24 @@ degré secondaire 2, dans le cadre des lignes stratégiques définies par le
 comité de pilotage;
 f) la formation secondaire dans les écoles chargées des filières de maturité
 gymnasiale et du certificat de culture générale (degré secondaire 2),
-supervisée par le bureau des lycées académiques neuchâtelois.
+supervisée par le bureau des lycées académiques neuchâtelois;
+g) l'enseignement universitaire;
+9)
 
+Introduit par R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
+RSN 410.131.6
+11)
+er
+Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
+2010
+10)
+
+3
+
+152.100.05
+h) la recherche du niveau tertiaire;
+i) les hautes écoles spécialisées;
+j) la formation initiale et continue du corps enseignant en HEP.
 Service des
 hautes écoles et
 de la recherche
@@ -238,33 +264,18 @@ de la recherche
 Art. 9 Le service des hautes écoles et de la recherche a pour champ
 d’activité:
 a) l'enseignement universitaire;
-8)
-9)
-
-Introduit par R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
-RSN 410.131.6
-
-3
-
-152.100.05
 b) la recherche de niveau tertiaire;
 c) les hautes écoles spécialisées;
 d) la formation initiale et continue du corps enseignant en HEP.
+
 Service de
 l’orientation
 scolaire et
 professionnelle
-
-Art. 10 1Le service de l’orientation scolaire et professionnelle est chargé
-d'informer et de conseiller les jeunes et les adultes, dans le respect des
-dispositions fédérales et cantonales y relatives, notamment l'arrêté sur
-l'orientation scolaire et professionnelle, du 14 décembre 198110).
-2
-
-Le ou la chef-fe de service est compétent-e, en première instance, en matière
-d'assouplissement des principes qui régissent la scolarisation.
 Service des
 affaires culturelles
+
+Art. 1012)
 
 Art. 11
 
@@ -282,18 +293,18 @@ Sont rattachés au service des affaires culturelles:
 
 a) l’office de la protection des monuments et des sites, qui assume les tâches
 qui lui sont attribuées par la loi sur la protection des biens culturels, du 27
-mars 199511), et son règlement d’application, du 30 août 199512);
+mars 199513), et son règlement d’application, du 30 août 199514);
 b) l’office et musée d'archéologie, qui a pour champ d’activité la recherche, les
 fouilles, la conservation et la mise en valeur des sites et des objets
 archéologiques du canton, et qui comprend le secteur des fouilles, d’une
 part, et le musée et parc archéologique du Laténium dont il assume la
 gestion d’autre part;
 c) l’office des archives de l'Etat, qui assume les tâches qui lui sont attribuées
-par la loi sur les archives de l’Etat, du 9 octobre 198913), et son arrêté
-d’exécution, du 2 mai 199014);
+par la loi sur les archives de l’Etat, du 9 octobre 198915), et son arrêté
+d’exécution, du 2 mai 199016);
 d) le Conservatoire de musique neuchâtelois, qui assume les tâches qui lui
 sont attribuées par la loi sur le Conservatoire de musique neuchâtelois, du
-27 juin 200615).
+27 juin 200617).
 Service des sports
 
 Art. 12 Le service des sports a pour champ d’activité:
@@ -302,27 +313,26 @@ collaboration avec les autorités et organisations compétentes en la matière;
 b) la surveillance des projets de construction et du développement des
 installations sportives, en collaboration avec les communes, les écoles et
 les organisations sportives;
-c) la responsabilité du mouvement Jeunesse et Sport;
-
-10)
-
-Anciennement RSN 410.810; nouvelle numérotation, RSN 410.810.3, suite à l'entrée en
-vigueur de la L sur l'orientation scolaire et professionnelle (LOSP), du 4 novembre 2008 (FO
-2008 N° 52)
-11)
-RSN 461.30
 12)
-RSN 461.301
-13)
-RSN 442.20
+
+er
+
+Abrogé par A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier 2010
+RSN 461.30
 14)
-RSN 442.21
+RSN 461.301
 15)
+RSN 442.20
+16)
+RSN 442.21
+17)
 RSN 451.20
+13)
 
 4
 
 152.100.05
+c) la responsabilité du mouvement Jeunesse et Sport;
 d) l’administration des fonds provenant de la Confédération, du canton ou de
 toute autre source.
 Statistiques
@@ -350,7 +360,7 @@ tâches et l'organisation interne des services.
 Abrogation
 
 Art. 16 Le règlement d'organisation du Département de l'instruction publique
-et des affaires culturelles, du 17 décembre 200316), est abrogé.
+et des affaires culturelles, du 17 décembre 200318), est abrogé.
 
 Dispositions
 finales
@@ -366,7 +376,7 @@ Le présent règlement entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-16)
+18)
 
 FO 2003 N° 98
 
