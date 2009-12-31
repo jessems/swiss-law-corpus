@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.050"
 title: "Reglement über die Organisation der Kantonsverwaltung"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/94526/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/94528/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18749"
 format: "pdf"
 ---
@@ -15,14 +15,14 @@ format: "pdf"
 Règlement
 sur l'organisation de l'Administration cantonale
 du 15 janvier 1997
-
+______________________________________________________________
 Le Conseil d'Etat du canton du Valais
 vu l'article 55 de la Constitution cantonale;
 vu les articles 79, alinéa 1, 86, 94 et 141 de la loi du 28 mars 1996 sur l'organisation des conseils et les rapports entre les pouvoirs (LOCRP);
 vu l'ordonnance du 24 avril 1996 sur les attributions de la présidence et des
 départements (ordonnance sur les attributions);
-sur la proposition de la présidence,
-arrête
+sur la prop osition de la présidence,
+arrête:1
 
 Article premier Répartition et surveillance
 1
@@ -51,6 +51,10 @@ manière suivante:
 Service:
 unité d'organisation rattachée à un chef de département ayant
 un domaine d'activité global;
+
+1
+
+RO/VS 1997, 241
 
 172.050
 -2– office:
@@ -119,7 +123,7 @@ Art. 8
 Délégation
 Si la loi n'en dispose pas autrement, le chef du département peut déléguer ses
 compétences à un chef de service qui agit ainsi en son nom.
-Art. 91
+Art. 9
 Commissions
 1
 Lors de la désignation des membres de commissions prévues par la législation ou de commissions extraparlementaires chargées de rapporter sur un objet
@@ -127,7 +131,10 @@ particulier, le Conseil d'Etat veille à la meilleure représentativité possibl
 différents intérêts, notamment ceux des partenaires sociaux et de l'égalité entre
 femmes et hommes, tout en évitant d'alourdir inutilement la commission.
 2
-Une personne ne peut siéger durant plus de douze ans dans la même commission.
+Une personne ne peut en principe pas siéger durant plus de douze ans dans la
+même commission. En cas de circonstances particulières, telles que la mise en
+péril de l’activité d’une commission en raison du manque de membres remplaçants disposant des compétences requises, le Conseil d’Etat peut déroger à
+ce principe.2
 3
 Le Conseil d'Etat ou les chefs de département peuvent faire appel à des
 commissions administratives ou à des groupes de travail pour l'examen de
@@ -150,10 +157,14 @@ la consultation qu'il sollicite.
 Art. 11
 Actes législatifs
 Une directive du Conseil d'Etat précise les modalités de publication des actes
-législatifs cantonaux ainsi que la procédure et la méthode législative.
+2
+
+Nouvelle teneur selon ch. I du règlement du 30 sept. 2009, en vigueur depuis le
+1 er janv. 2010 (BO No 51/2009)
 
 172.050
--4Art. 12
+-4législatifs cantonaux ainsi que la procédure et la méthode législative.
+Art. 12
 Dispositions finales
 1
 Les attributions de compétences qui ressortent de l'ordonnance du 24 avril
@@ -165,18 +176,3 @@ le 1er mai 1997.
 Ainsi arrêté en Conseil d'Etat à Sion, le 15 janvier 1997.
 Le président du Conseil d'Etat: Serge Sierro
 Le chancelier d'Etat: Henri v. Roten
-Intitulé et modifications
-
-Publication
-
-R sur l’organisation de l’Administration
-cantonale du 15 janvier 1997
-RO/VS 1997, 241
-1
-Modification du 10 décembre 2003: n.t: art. 9 BO No 52/2003
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
-
-Entrée
-en vigueur
-1.5.1997
-1.1.2004
