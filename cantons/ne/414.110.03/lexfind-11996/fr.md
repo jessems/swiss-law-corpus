@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.03"
 title: "Arrêté relatif au subventionnement de la formation des adultes dans le canton de Neuchâtel"
 lang: "fr"
-version: "2009-12-22"
-source: "https://www.lexfind.ch/tolv/63068/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/63071/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11996"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ relatif au subventionnement de la formation des adultes
 dans le canton de Neuchâtel
 
 Etat au
-22 décembre 2009
+er
+1 janvier 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la formation professionnelle, du 22 février 20051);
@@ -39,14 +40,14 @@ Institutions de
 formation du
 canton
 
-Art. 2 1Les établissements scolaires de la formation professionnelle offrent
+Art. 23) 1Les établissements scolaires de la formation professionnelle offrent
 des prestations de formation continue, en fonction de leurs domaines de
 compétences.
 2
 
-Le service de la formation professionnelle et des lycées (ci-après SFPL) peut
-reconnaître d'autres institutions de formation actives dans le canton. Dans ces
-cas, un contrat de prestations est conclu.
+Le service des formations postobligatoires (ci-après SFPO) peut reconnaître
+d'autres institutions de formation actives dans le canton. Dans ces cas, un
+contrat de prestations est conclu.
 3
 
 Ce contrat mentionne:
@@ -74,10 +75,6 @@ ceux qui:
 – sont destinés à des personnes faiblement qualifiées;
 – visent au maintien ou à l'acquisition d'un savoir-faire utile aux industries de
 la région.
-2
-
-La liste des cours reconnus est validée une fois par an par le SFPL.
-
 o
 
 FO 2008 N 33
@@ -85,10 +82,18 @@ FO 2008 N 33
 RSN 414.10
 2)
 RSN 414.110
+3)
+er
+Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
+2010
 
 1
 
 414.110.03
+2
+
+La liste des cours reconnus est validée une fois par an par le SFPL.
+
 Certification
 Qualité
 
@@ -105,7 +110,6 @@ autofinancée.
 Les établissements de la formation professionnelle sont chargés d'encaisser
 les finances d'inscription des participants et les contributions éventuelles des
 autres cantons ou des autres partenaires.
-
 2. Subventions
 fédérales
 
@@ -124,17 +128,15 @@ contribution publique n'est versée.
 
 Pour les établissements de la formation professionnelle, elle fait partie du
 budget annuel qui leur est accordé.
-
 3
 
 Pour les institutions privées cantonales et extra-cantonales reconnues, elle
 est liée au contrat de prestations et s'élève, en principe, au maximum à 50%
 du total des traitements de formateurs engagés.
-
 4. Subventions
 particulières
 
-Art. 7a3) 1Le Département de l'éducation, de la culture et des sports peut
+Art. 7a4) 1Le Département de l'éducation, de la culture et des sports peut
 reconnaître une association ou une institution privée comme d'utilité publique
 aux conditions suivantes:
 – elle est implantée dans le canton;
@@ -146,12 +148,10 @@ d'acquérir certains prérequis nécessaires.
 
 Compte tenu de ces éléments, le département peut octroyer une subvention
 forfaitaire.
-
 3
 
 Cette subvention peut se cumuler avec une subvention liée à un contrat de
 prestations.
-
 5. Cours de
 préparation aux
 brevets et
@@ -166,13 +166,11 @@ canton.
 Les dépenses déterminantes reconnues par le canton sont les traitements
 bruts AVS ainsi que les charges sociales employeurs usuelles, y compris les
 cotisations au 2e pilier de la prévoyance.
-
 3
 
 Le matériel d'enseignement, les locations et les dépenses de l'administration
 ne font pas partie des dépenses déterminantes.
-
-3)
+4)
 
 2
 
@@ -183,7 +181,6 @@ Introduit par A du 22 décembre 2009 (FO 2009 N° 51)
 
 Le canton verse une subvention de 45% sur la base de ces dépenses
 déterminantes, au prorata des ressortissants neuchâtelois.
-
 6. Application de
 l'AESS
 
@@ -193,21 +190,28 @@ indiqués pour ses ressortissants.
 
 Entrée en vigueur
 
-Art. 10 1Le présent arrêté entre en vigueur rétroactivement au 1er janvier 2008
-pour les nouvelles offres de formation.
+Art. 105) 1Le présent arrêté entre en vigueur rétroactivement au 1er janvier
+2008 pour les nouvelles offres de formation.
 2
 
 Les formations ayant débuté avant le 1er janvier 2008 resteront soumises aux
 anciennes conditions.
-
 3
 
-Le service de la formation professionnelle et des lycées est chargé de
-l'application du présent arrêté.
-
+Le service des formations postobligatoires est chargé de l'application du
+présent arrêté.
 4
 
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
+
+5)
+
+Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1
+2010
+
+er
+
+janvier
 
 3
