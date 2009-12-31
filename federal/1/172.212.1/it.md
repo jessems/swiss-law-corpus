@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordinanza del 28 giugno 2000 sull'organizzazione del Dipartimento federale dell'interno (OOrg-DFI)"
 short: "OOrg-DFI"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20050701-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Dipartimento federale dell’interno
 (OOrg-DFI)
-del 28 giugno 2000 (Stato 12 luglio 2005)
+del 28 giugno 2000 (Stato 1° gennaio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge federale del
@@ -143,6 +143,7 @@ giuridica e dell’assistenza alla legislazione.
 2 Altri compiti particolari assunti dalla Segreteria generale sono:
 
 3
+4
 
 2
 
@@ -154,24 +155,26 @@ b.
 
 istruzione di ricorsi contro decisioni di uffici del Dipartimento;
 
-c.
+c.4
 
-gestione della segreteria della Commissione federale contro il razzismo.
+gestione del Servizio per la lotta al razzismo e della segreteria della Commissione federale contro il razzismo.
 
 Introdotto dal n. 2 dell’all. 2 all’O del 19 nov. 2003 sui disabili, in vigore dal 1° gen. 2004
 (RS 151.31).
+Nuovo testo giusta l'art. 13 cpv. 2 dell'O del 14 ott. 2009 sui progetti in favore dei diritti
+umani e contro il razzismo, in vigore dal 1° gen. 2010 (RS 151.21).
 
 Organizzazione del Dipartimento federale dell'interno
 
-Art. 3a4
+Art. 3a5
 
 172.212.1
 
 Ufficio federale per le pari opportunità dei disabili
 
 L’Ufficio federale per le pari opportunità dei disabili adempie i compiti che gli
-spettano in virtù della legge del 13 dicembre 20025 sui disabili e dell’ordinanza del
-19 novembre 20036 sui disabili.
+spettano in virtù della legge del 13 dicembre 20026 sui disabili e dell’ordinanza del
+19 novembre 20037 sui disabili.
 
 Sezione 2: Disposizioni comuni per gli uffici
 Art. 4
@@ -214,9 +217,9 @@ promuovere e garantire la parità tra i sessi in tutti gli ambiti.
 
 a.
 
-4
 5
 6
+7
 
 partecipa all’elaborazione di atti normativi federali, nella misura in cui sono
 significativi per la parità;
@@ -246,7 +249,7 @@ nazionale ed internazionale, organizzando conferenze, distribuendo pubblicazioni
 a.
 
 esamina le domande di aiuto finanziario ai sensi della legge federale del
-24 marzo 19957 sulla parità dei sessi e controlla l’esecuzione dei programmi
+24 marzo 19958 sulla parità dei sessi e controlla l’esecuzione dei programmi
 di promovimento;
 
 b.
@@ -294,11 +297,11 @@ c.
 controlla, coordina e collabora all’elaborazione ed all’esecuzione del diritto
 in ambito culturale,
 
-d.8 disciplina il trasferimento dei beni culturali e gestisce il Servizio specializzato,
+d.9 disciplina il trasferimento dei beni culturali e gestisce il Servizio specializzato,
 e.
 
-7
 8
+9
 
 4
 
@@ -315,7 +318,7 @@ Organizzazione del Dipartimento federale dell'interno
 
 a.
 
-...9
+…10
 
 b.
 
@@ -327,12 +330,12 @@ sostiene la minoranza culturale Jenisch.
 
 Art. 7
 
-Archivio federale
+Archivio federale svizzero
 
-1 L’Archivio federale (AF) è l’autorità competente in materia di archiviazione dei
+1 L’Archivio federale svizzero (AFS)11 è l’autorità competente in materia di archi-
 
-documenti della Confederazione.
-2 L’AF persegue soprattutto gli obiettivi seguenti:
+viazione dei documenti della Confederazione.
+2 L’AFS persegue soprattutto gli obiettivi seguenti:
 
 a.
 
@@ -349,7 +352,7 @@ c.
 
 promuovere l’archiviazione a livello nazionale ed internazionale.
 
-3 Al fine di raggiungere questi obiettivi, l’AF assume le funzioni seguenti:
+3 Al fine di raggiungere questi obiettivi, l’AFS assume le funzioni seguenti:
 
 a.
 
@@ -385,13 +388,16 @@ Ufficio federale di meteorologia e climatologia (MeteoSvizzera)
 
 a.
 
-9
+10
+11
 
 rilevare in territorio svizzero in modo continuo e capillare dati meteorologici
 e climatologici nonché informazioni sulla composizione dell’atmosfera
 significative per il clima;
 
 Abrogata dal n. I dell’O del 10 dic. 2004 (RU 2004 5255).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato tenuto conto in tutto il presente testo.
 
 5
 
@@ -437,7 +443,7 @@ Ufficio federale della sanità pubblica
 
 di salute umana, di politica nazionale della sanità, di collaborazione della Svizzera
 con la politica internazionale della sanità, di sicurezza sociale nei settori malattia e
-infortunio e nei settori della protezione del consumatore che gli sono stati affidati.10
+infortunio e nei settori della protezione del consumatore che gli sono stati affidati.12
 2 L’UFSP persegue in particolare gli obiettivi seguenti:
 
 a.
@@ -458,21 +464,21 @@ d.
 
 proteggere, nel proprio ambito di attività, il consumatore da frode;
 
-e.11 garantire e sviluppare in modo duraturo la sicurezza sociale contro le conseguenze di malattie e infortuni;
-f.12 assicurare l’accesso di tutta la popolazione ad un’assistenza medica completa e a cure di buona qualità mantenendo costi della salute sostenibili.
+e.13 garantire e sviluppare in modo duraturo la sicurezza sociale contro le conseguenze di malattie e infortuni;
+f.14 assicurare l’accesso di tutta la popolazione ad un’assistenza medica completa e a cure di buona qualità mantenendo costi della salute sostenibili.
 3 Al fine di raggiungere questi obiettivi, l’UFSP assume le funzioni seguenti:
 
 a.
 
-10
-11
 12
 13
+14
+15
 
 6
 
 prepara, controlla, coordina e partecipa all’elaborazione ed all’esecuzione di
-atti normativi sulla sanità pubblica e sulla sicurezza sociale contro le conseguenze di malattie e infortuni, in special modo nei settori seguenti:13
+atti normativi sulla sanità pubblica e sulla sicurezza sociale contro le conseguenze di malattie e infortuni, in special modo nei settori seguenti:15
 
 Nuovo testo giusta il n. I dell’O del 15 dic. 2003 (RU 2003 5009).
 Introdotta dal n. I dell’O del 15 dic. 2003 (RU 2003 5009).
@@ -493,11 +499,11 @@ federale di veterinaria (UFV), e con farmaci, sostanze stupefacenti,
 organismi, prodotti chimici ed oggetti che possono rappresentare una
 minaccia per la salute,
 5. formazione, perfezionamento ed aggiornamento nelle professioni mediche accademiche,
-6.14 assicurazione malattie, assicurazione infortuni e assicurazione militare;
-b.15 indirizza la ricerca in materia di sanità, di assicurazione malattie, assicurazione infortuni e assicurazione militare e di formazione, perfezionamento ed
+6.16 assicurazione malattie, assicurazione infortuni e assicurazione militare;
+b.17 indirizza la ricerca in materia di sanità, di assicurazione malattie, assicurazione infortuni e assicurazione militare e di formazione, perfezionamento ed
 aggiornamento nelle professioni mediche accademiche;
-c.16 collabora alla direzione di importanti processi di politica sanitaria e di politica sociale e all’elaborazione delle basi necessarie allo scopo;
-d.17 informa sulla protezione della salute, dei consumatori e degli assicurati;
+c.18 collabora alla direzione di importanti processi di politica sanitaria e di politica sociale e all’elaborazione delle basi necessarie allo scopo;
+d.19 informa sulla protezione della salute, dei consumatori e degli assicurati;
 e.
 
 controlla le ripercussioni di misure legislative o di altro genere sulla salute;
@@ -517,10 +523,10 @@ ciale in Svizzera.
 
 cipi scientifici soprattutto gli obiettivi seguenti:
 
-14
-15
 16
 17
+18
+19
 
 a.
 
@@ -538,8 +544,8 @@ coordinare ed adeguare tra loro le statistiche ufficiali della Confederazione,
 dei Cantoni e dei Comuni.
 
 Introdotta dal n. I dell’O del 15 dic. 2003 (RU 2003 5009). Nuovo testo giusta il n. 3
-dell'all. all'O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
-Nuovo testo giusta il n. 3 dell'all. all'O del 27 apr. 2005, in vigore dal 1° lug. 2005
+dell’all. all’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
+Nuovo testo giusta il n. 3 dell’all. all’O del 27 apr. 2005, in vigore dal 1° lug. 2005
 (RU 2005 2885).
 Nuovo testo giusta il n. I dell’O del 15 dic. 2003 (RU 2003 5009).
 Nuovo testo giusta il n. I dell’O del 15 dic. 2003 (RU 2003 5009).
@@ -586,7 +592,7 @@ Ufficio federale delle assicurazioni sociali
 materia di sicurezza sociale.
 2 L’UFAS persegue soprattutto gli obiettivi seguenti:
 
-a.18 garantire la sicurezza sociale contro le conseguenze di vecchiaia, invalidità e
+a.20 garantire la sicurezza sociale contro le conseguenze di vecchiaia, invalidità e
 perdita della persona che si assume il sostentamento e di perdita di guadagno
 delle persone che prestano il servizio militare, il servizio civile, il servizio di
 protezione civile;
@@ -602,7 +608,7 @@ bambini e della maternità;
 
 d.
 
-...19
+…21
 
 e.
 
@@ -611,8 +617,8 @@ grado di fornire prestazioni economiche differenti;
 
 3 Al fine di raggiungere questi obiettivi, l’UFAS assume le funzioni seguenti:
 
-18
-19
+20
+21
 
 8
 
@@ -642,10 +648,10 @@ Organizzazione del Dipartimento federale dell'interno
 
 172.212.1
 
-Art. 1220
+Art. 1222
 
-...21
-Art. 1322
+…23
+Art. 1324
 
 Segreteria di Stato per l’educazione e la ricerca (SER)
 
@@ -689,22 +695,17 @@ coordinare e promuovere l’esplorazione e l’utilizzazione dello spazio extraa
 
 5 Per perseguire questi obiettivi la SER svolge le funzioni seguenti:
 
-20
-21
-22
-
 a.
+
+22
+23
+24
 
 dirige il settore politico della scienza, della ricerca, delle scuole universitarie
 e della ricerca spaziale, coordina le relative attività in seno all’Amministrazione federale, assicura un’adeguata presa in considerazione delle
 posizioni della Confederazione negli organi di coordinamento e l’intrattenimento di rapporti di collaborazione stretti con i Cantoni;
 
-b.
-
-prepara e mette in atto la politica e le decisioni strategiche nei campi di sua
-competenza. In particolare prepara i mandati e gli accordi di prestazione per
-
-Abrogato dal n. 3 dell'all. all'O del 27 apr. 2005, con effetto dal 1° lug. 2005
+Abrogato dal n. 3 dell’all. all’O del 27 apr. 2005, con effetto dal 1° lug. 2005
 (RU 2005 2885).
 Abrogato dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4123).
 Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005
@@ -716,8 +717,13 @@ Nuovo testo giusta il n. I dell’O del 18 ago. 2004, in vigore dal 1° gen. 200
 
 Cancelleria federale e Dipartimenti federali
 
+b.
+
+prepara e mette in atto la politica e le decisioni strategiche nei campi di sua
+competenza. In particolare prepara i mandati e gli accordi di prestazione per
 gli istituti gestiti dalla Confederazione o che beneficiano di cospicui sussidi
 federali e ne verifica l’adempimento;
+
 c.
 
 cura gli aspetti legati alla cooperazione internazionale e promuove i contatti
@@ -749,17 +755,17 @@ g.
 si occupa del riconoscimento degli attestati di maturità cantonali ed esteri,
 organizza gli esami federali di maturità e accorda indennità di studio.
 
-Art. 14 e 1523
+Art. 14 e 1525
 
-Capitolo 3: Unità amministrative dell’amministrazione federale
-decentrata
-Art. 1624
+Capitolo 3:
+Unità amministrative dell’amministrazione federale decentrata
+Art. 1626
 
 Settore dei PF
 
 Il settore dei politecnici federali (settore dei PF) partecipa alla preparazione della
 politica della Confederazione in materia di scuole universitarie, ricerca e tecnologia.
-Art. 16a25
+Art. 16a27
 
 Swissmedic, Istituto svizzero per gli agenti terapeutici
 
@@ -767,13 +773,10 @@ Swissmedic, Istituto svizzero per gli agenti terapeutici
 
 competente per l’omologazione, la fabbricazione e il controllo della qualità nonché
 per la sorveglianza del mercato dei medicamenti. L’Istituto è subordinato al Dipartimento.
-2 I compiti, il mandato di prestazioni e l’accordo di prestazione, l’organizzazione e
 
-le competenze dell’Istituto sono disciplinati nella legge del 15 dicembre 200026
-23
-24
 25
 26
+27
 
 10
 
@@ -782,14 +785,15 @@ Nuovo testo giusta il n. II 3 dell’all. all’O del 19 nov. 2003 sul settore d
 federali, in vigore dal 1° gen. 2004 (RS 414.110.3).
 Introdotto dall’art. 13 n. 2 dell’O del 28 set. 2001 concernente l’organizzazione
 dell’Istituto svizzero per gli agenti terapeutici, in vigore dal 1° gen. 2002 (RS 812.216).
-RS 812.21
 
 Organizzazione del Dipartimento federale dell'interno
 
 172.212.1
 
-concernente gli agenti terapeutici e nell’ordinanza del 28 settembre 200127
-sull’organizzazione dell’Istituto svizzero per gli agenti terapeutici.
+2 I compiti, il mandato di prestazioni e l’accordo di prestazione, l’organizzazione e
+
+le competenze dell’Istituto sono disciplinati nella legge del 15 dicembre 200028
+concernente gli agenti terapeutici e nell’ordinanza del 28 settembre 200129 sull’organizzazione dell’Istituto svizzero per gli agenti terapeutici.
 
 Capitolo 4: Disposizioni finali
 Art. 17
@@ -801,32 +805,33 @@ Art. 18
 
 Abrogazione del diritto vigente
 
-L’ordinanza istitutiva del 24 febbraio 198828 dell’Ufficio per l’uguaglianza fra
+L’ordinanza istitutiva del 24 febbraio 198830 dell’Ufficio per l’uguaglianza fra
 donna e uomo è abrogata.
 Art. 19
 
 Modifica del diritto vigente
 
 Gli atti legislativi qui di seguito sono modificati come segue:
-1. Ordinanza del 9 maggio 197929 sui compiti dei dipartimenti,
+1. Ordinanza del 9 maggio 197931 sui compiti dei dipartimenti,
 dei gruppi e degli uffici
 Sezione 3 (art. 4 e 5)
 Abrogata
-2. Ordinanza del 28 marzo 199030 sulla delega di competenze
+2. Ordinanza del 28 marzo 199032 sulla delega di competenze
 Sezione 2 (art. 5–8)
 Abrogata
-3. Ordinanza del 25 novembre 199831 sull’organizzazione del Governo
+3. Ordinanza del 25 novembre 199833 sull’organizzazione del Governo
 e dell’Amministrazione
 Allegato
-...
-
-27
+…
 28
 29
-
 30
 31
 
+32
+33
+
+RS 812.21
 RS 812.216
 [RU 1988 408]
 [RU 1979 684, 1983 1051, 1990 606 art. 30 n. 1 1535 1611, 1992 2 art. 2 lett. b 366
@@ -835,7 +840,7 @@ all. n. II 2 330 art. 18 cpv. 2 1239 art. 12 n. 1 1837 art. 19 n. 1. RU 2001 267
 lett. a]
 [RU 1990 606, 1996 2239, 1998 660, 1999 913 2179 art. 17 cpv. 3, 2000 243 all. n. 4 291
 all. n. II 3 1239 art. 12 n. 2 1837 art. 19 n. 2. RU 2001 267 art. 32 lett.c]
-RS 172.010.1. La modificazione qui appresso è stata inserita nell’O menzionata.
+RS 172.010.1. La modificazione qui appresso è inserita nell’O menzionata.
 
 11
 
@@ -846,6 +851,6 @@ Cancelleria federale e Dipartimenti federali
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore il 1° agosto 2000.
+La presente ordinanza entra in vigore il 1° agosto 20
 
 12
