@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.124.1"
 title: "Gesetz über das bäuerliche Boden- und Pachtrecht"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/121422/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/121431/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21949"
 format: "pdf"
 ---
@@ -80,9 +80,10 @@ Steueraufschub.
 2. Vollzugsbehörden
 Art. 6
 Regierungsstatthalteramt
-1 Die Regierungsstatthalterin oder der Regierungsstatthalter des Amtsbezirkes, in welchem der
+1 Die Regierungsstatthalterin oder der Regierungsstatthalter des Verwaltungskreises [Fassung vom 28. 3.
 
-wertvollere Teil der Sache liegt,
+2006], in welchem der wertvollere Teil der Sache liegt,
+
 a
 
 erteilt Ausnahmen vom Realteilungs- und Zerstückelungsverbot gemäss Artikel 58 ff. BGBB [SR
@@ -196,8 +197,8 @@ liegt, sowie
 
 b
 
-die Regierungsstatthalterin oder der Regierungsstatthalter des Amtsbezirkes, in welchem die
-Pachtsache ganz oder teilweise liegt.
+die Regierungsstatthalterin oder der Regierungsstatthalter des Verwaltungskreises [Fassung vom
+28. 3. 2006], in welchem die Pachtsache ganz oder teilweise liegt.
 
 Art. 15
 Volkswirtschaftsdirektion
@@ -306,5 +307,8 @@ Kantonales Landwirtschaftsgesetz, BAG 97–126 (Art. 55), in Kraft am 1. 1. 1998
 über das Verfahren bei Boden- und Waldverbesserungen, BAG 97–128 (Art. 35), in Kraft am 1. 1. 1998
 8.9.2005 G
 BAG 06–39, in Kraft am 1. 1. 2007
+28.3.2006 G
+über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
+2010
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
