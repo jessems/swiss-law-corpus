@@ -1,399 +1,516 @@
 ---
 jurisdiction: "SG"
 number: "151.53"
-title: "Haushaltverordnung"
+title: "Verordnung über den Finanzhaushalt der Gemeinden"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/74770/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/74772/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14833"
 format: "pdf"
 ---
 
 151.53
 
-Haushaltverordnung
-vom 12. Oktober 1981 1
-Landammann und Regierungsrat des Kantons St.Gallen
-erlassen
-in Ausführung von Art. 191 des Gemeindegesetzes vom 23. August 1979 2
+Verordnung
+über den Finanzhaushalt der Gemeinden
+vom 10. November 2009 1
+Die Regierung des Kantons St.Gallen
+erlässt
+in Ausführung von Art. 106 Abs. 3 des Gemeindegesetzes vom 21. April
+20092
 als Verordnung:
 
 I. Allgemeine Bestimmungen
-1. Geltungsbereich und Grundsätze
-Geltungsbereich
+1. Grundlagen
+Rechnungslegung
 Art. 1.
-1 Diese Verordnung regelt Führung und Kontrolle des Haushaltes der
-Gemeinden3.
-Haushaltführung
+1 Für die Rechnungslegung sind als Grundsätze massgebend:
+a) Bruttodarstellung: Aufwendungen und Erträge, Aktiven und Passiven
+sowie Investitionsausgaben und Investitionseinnahmen werden getrennt
+voneinander, ohne gegenseitige Verrechnung, in voller Höhe ausgewiesen;
+b) Periodenabgrenzung: Aufwendungen und Erträge werden in der Periode
+erfasst, während welcher sie verursacht werden;
+c) Fortführung: Für die Rechnungslegung ist die Fortführung der Tätigkeit
+der Gemeinden wegleitend;
+d) Wesentlichkeit, Verständlichkeit und Zuverlässigkeit: Die für eine rasche
+und umfassende Beurteilung der Vermögens-, Finanz-und Ertragslage
+notwendigen Informationen werden klar und nachvollziehbar sowie richtig
+und glaubwürdig offengelegt;
+e) Vergleichbarkeit: Rechnungen von Gemeinde und Verwaltungsstellen sind
+untereinander und auf Dauer vergleichbar;
+f) Stetigkeit: Die Grundsätze der Rechnungslegung bleiben nach Möglichkeit
+während eines längeren Zeitraums unverändert.
+Buchführung
 Art. 2.
-1 Der Haushalt ist nach den Grundsätzen der Rechtmässigkeit und der
-Wirtschaftlichkeit zu führen.
-Angemessenheit der Ausgaben der Schulgemeinde
-Art. 2bis.4
-1 Der Schulrat hat die Beschlüsse über Anträge an die Bürgerschaft oder an
-das Parlament an den Gemeinderat zuzustellen, spätestens:
-a) für den Voranschlag, bei Beschlussfassung nach Art. 44 Abs. 1 des
-Gemeindegesetzes vom 23. August 19795 bis 31. Dezember des Vorjahres
-oder bei Beschlussfassung vor Jahresbeginn fünf Tage nach dem
-Beschluss des Schulrates;
-b) für den Finanzplan jährlich bis 30. September;
-c) für besondere Beschlüsse fünf Tage nach dem Beschluss des Schulrates.
-2 Innert 21 Tagen nach Zustellung gibt der Gemeinderat dem Schulrat von
-seinem Beschluss Kenntnis, bestimmte Ausgaben auf die Angemessenheit
-nach Art. 179quater des Gemeindegesetzes vom 23. August 19796 überprüfen
-zu wollen. Der Schulrat informiert die Bürgerschaft oder das Parlament über
-den Beschluss des Gemeinderates.
-3 Das Gesuch kann erst nach dem Zeitpunkt des Beschlusses der Bürgerschaft
-oder des Parlamentes der Schulgemeinde eingereicht werden.
+1 Die Buchführung erfasst chronologisch und systematisch die
+Geschäftsvorfälle.
+2 Sie richtet sich nach dem System der doppelten Buchhaltung.
+3 Für die Buchführung sind als Grundsätze massgebend:
+a) Vollständigkeit: Geschäftsvorfälle und Buchungstatbestände werden
+lückenlos erfasst;
+b) Richtigkeit: Buchungen entsprechen den Tatsachen und erfolgen nach
+Massgabe der haushaltrechtlichen Bestimmungen und ergänzenden
+Weisungen;
+c) Rechtzeitigkeit: Die Buchhaltung wird aktuell geführt und liefert die für
+die finanzielle Führung notwendigen Angaben;
+d) Nachprüfbarkeit: Die Buchungsvorgänge werden klar und verständlich
+erfasst und sind durch Belege nachweisbar. Korrekturen werden als solche
+gekennzeichnet.
 Jahresrechnung
-Art. 3.7
+Art. 3.
 1
-Die Jahresrechnung umfasst die Gemeinderechnung sowie die Verwaltungsund die Bestandesrechnungen der unselbständigen öffentlich-rechtlichen
-Unternehmen.
-2 In einem Anhang zur Jahresrechnung sind aufzunehmen:
-a) Ergänzungen zur Bestandesrechnung, wie Verzeichnisse über Grundstücke
-und Wertschriften;
-abis) Jahresbericht der Dienststellen mit wirkungsorientierter
-Verwaltungsführung;
-b) Bauabrechnungen oder Übersichten über den Stand besonderer
-Kreditbeschlüsse;
-c) ...
-d) Rechnungen von selbständigen öffentlich-rechtlichen Unternehmen und
-von Zweckverbänden, soweit Bürgerschaft oder Parlament nicht auf
-andere geeignete Weise informiert werden;
-e) Bürgschaften, Garantieverpflichtungen und Pfandbestellungen zugunsten
-Dritter mit deren Nennwert;
-f) Beteiligungen nach Art. 200 Abs. 2 des Gemeindegesetzes vom
-23. August 1979 8.
+Die Jahresrechnung umfasst die Gemeinderechnung, die Verwaltungs- und
+die Bestandesrechnungen der unselbständigen öffentlich-rechtlichen
+Unternehmen sowie den Anhang.
 Voranschlag
-Art. 4.9
-1
-Der Voranschlag umfasst:
-
+a) Inhalt
+Art. 4.
+1 Der Voranschlag umfasst:
 a) die Verwaltungsrechnung der Gemeinde;
-b) die Verwaltungsrechnungen der unselbständigen öffentlich-rechtlichen
+b) die Verwaltungsrechnung von unselbständigen öffentlich-rechtlichen
 Unternehmen;
-b bis) die Leistungsaufträge und Globalkredite der Dienststellen mit
-wirkungsorientierter Verwaltungsführung;
-c) die Entnahmen aus Sondervermögen sowie die Einlagen.
-2 In einen Anhang zum Voranschlag sind aufzunehmen:
-1. Abschreibungsplan und Steuerplan;
-2. Finanzplan, soweit Bürgerschaft oder Parlament nicht auf andere geeignete
+c) Leistungsaufträge und Globalkredite der Verwaltungsstellen mit
+wirkungsorientierter Verwaltungsführung.
+
+2 In den Anhang zum Voranschlag werden aufgenommen:
+
+1. Abschreibungsplan;
+2. Steuerplan;
+3. Finanzplan, soweit Bürgerschaft oder Parlament nicht auf andere geeignete
 Weise informiert werden.
 
+b) Ausgaben vor Erstellung
+Art. 5.
+1
+Wird der Voranschlag erst nach Beginn des Rechnungsjahres beschlossen,
+so kann der Rat bis zu diesem Zeitpunkt die für die Verwaltungstätigkeit
+unerlässlichen Ausgaben vornehmen.
+2 Der Rat kann Ausgaben der Investitionsrechnung vornehmen, soweit
+Kreditbeschlüsse vorliegen.
 Steuerplan
-Art. 5.10
-1 In den Steuerplan11 ist der mutmassliche Ertrag der Einkommens- und
-Vermögenssteuern sowie der Grundsteuer einzustellen.
-Finanzplan
 Art. 6.
-1 Der Finanzplan 12 enthält für mehrere Jahre:
-a) einen Überblick über die laufenden Ausgaben und Einnahmen;
-b) eine Zusammenstellung der Investitionsvorhaben;
-c) eine Schätzung des Finanzbedarfs;
-d) eine Übersicht über die Finanzierungsmöglichkeiten.
+1
+In den Steuerplan wird der mutmassliche Ertrag der Einkommens- und
+Vermögenssteuern sowie der Grundsteuer eingestellt.
 Kontenrahmen
-Art. 7.13
-1
-Rechnung und Voranschlag gliedern sich nach dem Kontenrahmen im
-Anhang zu dieser Verordnung.
-2
-Das Departement für Inneres und Militär kann für Gemeindeunternehmen
+Art. 7.
+1 Rechnung und Voranschlag werden nach dem Kontenrahmen im Anhang zu
+diesem Erlass gegliedert.
+2 Das Departement des Innern kann für öffentlich-rechtliche Unternehmen
 andere Kontenrahmen bewilligen.
-3 Departement für Inneres und Militär sowie Erziehungsdepartement erlassen
-ergänzende Weisungen.
+3
+Es erlässt ergänzende Weisungen.
 Kosten- und Leistungsrechnung
-Art. 7bis.14
+Art. 8.
 1
-Die Gemeinden führen für Dienststellen mit wirkungsorientierter
+Die Gemeinde führt für Verwaltungsstellen mit wirkungsorientierter
 Verwaltungsführung eine Kosten- und Leistungsrechnung.
 2
-Das zuständige Departement erlässt ergänzende Weisungen.
-Buchführung
-a) Grundsätze
-Art. 8.
-1 Die Buchführung richtet sich nach den Grundsätzen der Klarheit, der
-Vollständigkeit und der Wahrheit.
+Das Departement des Innern erlässt ergänzende Weisungen.
+Angemessenheit der Ausgaben der Schulgemeinde
+Art. 9.
+1 Der Schulrat stellt seine Beschlüsse über den Finanzbedarf der
+Schulgemeinde dem Gemeinderat zu:
+a) für den Voranschlag:
+1. bis spätestens 31. Dezember des Vorjahres, wenn dieser nach Jahresbeginn
+beschlossen wird;
+2. spätestens fünf Tage nach Beschlussfassung, wenn dieser vor Jahresbeginn
+beschlossen wird;
+b) für den Finanzplan jährlich bis spätestens 31. Juli;
+c) für besondere Beschlüsse spätestens fünf Tage nach Beschlussfassung.
 2
-Einnahmen und Ausgaben dürfen nicht verrechnet werden.
+
+Der Gemeinderat gibt dem Schulrat innert 21 Tagen nach Zustellung
+Kenntnis, wenn er bestimmte Ausgaben auf die Angemessenheit nach
+Art. 121 des Gemeindegesetzes vom 21. April 2009 3 überprüfen will. Der
+Schulrat informiert die Bürgerschaft oder das Parlament über den Beschluss
+des Gemeinderates.
 3
-Die einwandfreie Kontrolle muss jederzeit gewährleistet sein.
-b) System
-Art. 9.15
-1 Die Buchführung richtet sich nach dem System der doppelten Buchhaltung.
+Das Gesuch um Überprüfung der Angemessenheit kann dem Departement
+des Innern erst nach dem Zeitpunkt des Beschlusses der Bürgerschaft oder des
+Parlamentes der Schulgemeinde eingereicht werden.
 
-2. Verwaltungsrechnung16
-a) laufende Rechnung
-
-Inhalt
+2. Verwaltungsrechnung
+Laufende Rechnung
+a) Abschreibung des Verwaltungsvermögens
 Art. 10.
 1
-Die laufende Rechnung 17 weist Aufwand und Ertrag des Rechnungsjahres 18
-aus.
-Abschreibung des Verwaltungsvermögens
-Art. 11.19
-1 Die erste Abschreibungsquote einer Investition ist spätestens mit Beginn der
-Nutzung des Vermögenswertes einzusetzen.
-Interne Verrechnungen
-Art. 12.20
-1
-Interne Verrechnungen sind zu verbuchen, wenn sie erforderlich sind:
-a) zur Ermittlung einer kostendeckenden Rechnungsstellung gegenüber
-Dritten oder für Spezialfinanzierungen;
-b) zur Sicherstellung der wirtschaftlichen Aufgabenerfüllung.
+Die erste Abschreibungsquote einer Investition wird spätestens im Jahr, das
+dem Jahr mit Beginn der Nutzung folgt, in die Laufende Rechnung eingesetzt.
+b) Interne Verrechnungen
+Art. 11.
+1 Interne Verrechnungen werden verbucht, wenn erbrachte Leistungen oder
+ein Zinsaufwand oder -ertrag eine Spezialfinanzierung oder eine
+zweckbestimmte Zuwendung betreffen.
+2
+Andere interne Verrechnungen können verbucht werden, soweit sie für die
+Aufwand- und Ertragsermittlung oder für die Sicherstellung der
+wirtschaftlichen Aufgabenerfüllung wesentlich sind.
+c) Ertragsüberschuss
+Art. 12.
 
-Ertragsüberschuss
+1 Die Verwendung eines Ertragsüberschusses wird in der Jahresrechnung
+
+übersichtlich und detailliert dargestellt.
+
+Investitionsrechnung
+a) Inhalt
 Art. 13.
-1 Die Verwendung eines Ertragsüberschusses ist übersichtlich darzustellen.
-b) Investitionsrechnung
-
-Inhalt
-Art. 14.
-1
-Die Investitionsrechnung 21 weist Ausgaben und Einnahmen aus, die das
-Verwaltungsvermögen verändern. Die Nutzungsdauer der eigenen oder
-subventionierten Vermögenswerte muss mehrere Jahre betragen.
-2 Investitionsausgaben können im Einzelfall bis zu folgenden Beträgen der
-laufenden Rechnung belastet werden:
+1 Die Investitionsrechnung weist Ausgaben und Einnahmen aus, die das
+Verwaltungsvermögen verändern. Die Nutzungsdauer der eigenen oder von
+der Gemeinde subventionierten Vermögenswerte muss mehrere Jahre
+betragen.
+2
+Investitionsausgaben können im Einzelfall bis zu folgenden Beträgen der
+Laufenden Rechnung belastet werden:
 Fr.
 
-a) in Gemeinden mit weniger als 2000 Einwohnern
-b) in Gemeinden mit 2000 bis 5000 Einwohnern
-c) in Gemeinden mit mehr als 5000 Einwohnern
+a)
+b)
+c)
+d)
 
-20 000.50 000.100 000.-22
+in Gemeinden mit weniger als 2000 Einwohnern
+in Gemeinden mit 2000 bis 5000 Einwohnern
+in Gemeinden mit 5001 bis 10 000 Einwohnern
+in Gemeinden mit mehr als 10 000 Einwohnern
 
-Deckung der Ausgaben
-Art. 15.
-1
-Die Deckung der Investitionsausgaben richtet sich nach dem Voranschlag.
-Abschluss
-Art. 16.
+30 000.75 000.150 000.200 000.-
+
+b) Abschluss
+Art. 14.
 1
 Die Investitionsrechnung wird am Ende des Rechnungsjahres über die
 Bestandesrechnung abgeschlossen.
 
-3. Bestandesrechnung23
+3. Bestandesrechnung
 Bewertung
-a) Finanzvermögen 24
-Art. 17.
-1 Das Finanzvermögen wird wie folgt bewertet:
-a) Grundstücke, Bauten und Mobiliar höchstens mit den Anlagekosten
-(Erwerbspreis und wertvermehrende Aufwendungen) unter Abzug
-angemessener Abschreibungen;
-b) Vorräte und Viehbestand höchstens mit dem Nutzwert;
-c) Wertschriften mit Kurswert höchstens mit dem Durchschnittskurs des dem
-Bilanzstichtag vorangegangenen Monats;
-d) Wertschriften ohne Kurswert höchstens mit dem Anschaffungswert unter
-Berücksichtigung von Wertverminderungen;
-e) Guthaben nach deren Einbringlichkeit.
+a) Finanzvermögen
+Art. 15.
+1
+Anlagen im Finanzvermögen werden zu Anschaffungskosten in die
+Bestandesrechnung eingesetzt. Entsteht kein Aufwand, ist der Verkehrswert
+zum Zeitpunkt des Zugangs massgebend.
+2 Folgebewertungen erfolgen höchstens zum Verkehrswert am
+Bilanzierungsstichtag.
 b) Verwaltungsvermögen
-Art. 18.25
-1
-Darlehen und Beteiligungen des Verwaltungsvermögens werden nach
-kaufmännischen Grundsätzen, höchstens jedoch zu ihrem Nennwert,
-bewertet. Zusätzliche Abschreibungen sind möglich.
+Art. 16.
+1 Anlagen im Verwaltungsvermögen werden zu Anschaffungs- oder
+Herstellkosten in die Bestandesrechnung eingesetzt. Entsteht kein Aufwand,
+ist der Verkehrswert zum Zeitpunkt des Zugangs massgebend.
 2
-Vermögenswerte, die nicht mehr der Erfüllung öffentlicher Aufgaben
-dienen, werden zum Restbuchwert in das Finanzvermögen übertragen.
+Die Abschreibungen richten sich nach der Grösse der Ausgabe, der
+Wertbeständigkeit der Investition, der Finanzkraft der Gemeinde sowie den
+bestehenden und geplanten finanziellen Verpflichtungen der Gemeinde.
+3 Die Abschreibungssätze werden im Kreditbeschluss oder in einem
+Reglement festgehalten. Sie können nach dem für den Voranschlag
+vorgesehenen Verfahren geändert werden.
 c) Verpflichtungen
-Art. 19.26
-1 Verpflichtungen werden mit dem Nennbetrag eingesetzt.
-Rückstellungen
-Art. 20.27
+Art. 17.
 1
-Rückstellungen sind feststehende, in ihrer Höhe aber noch nicht genau
+Verpflichtungen werden mit dem Nennbetrag in die Bestandesrechnung
+eingesetzt.
+Rückstellungen
+Art. 18.
+1 Rückstellungen sind feststehende, in ihrer Höhe aber noch nicht genau
 bekannte Verpflichtungen, die zur Feststellung des Aufwands am Ende einer
 Rechnungsperiode berücksichtigt werden müssen.
 Spezialfinanzierung
-Art. 21.28
-1
-Eine Spezialfinanzierung entsteht durch die Bindung öffentlicher Mittel für
+Art. 19.
+1 Eine Spezialfinanzierung entsteht durch die Bindung öffentlicher Mittel für
 einen bestimmten Zweck. Sie bedarf eines rechtsetzenden Erlasses.
-2 Zuweisungen aus allgemeinen öffentlichen Mitteln erfolgen höchstens im
+2
+Zuweisungen aus allgemeinen öffentlichen Mitteln erfolgen höchstens im
 Umfang der im Voranschlag eingestellten Beträge.
 3
 Vorschüsse an Spezialfinanzierungen sind ausnahmsweise zulässig, wenn
 die zweckgebundenen Mittel den Aufwand vorübergehend nicht decken.
-
-Vorschüsse und Verpflichtungen sind zu verzinsen.
+Vorschüsse und Verpflichtungen werden verzinst.
 4
-Die Spezialfinanzierung ist aufzuheben, wenn ihr Zweck dahinfällt oder
+Die Spezialfinanzierung wird aufgehoben, wenn ihr Zweck dahinfällt oder
 nicht mehr erfüllt werden kann.
-
 Vorfinanzierung
-Art. 22.
+Art. 20.
 1
-Eine Vorfinanzierung entsteht durch die Bindung öffentlicher Mittel für eine
-bestimmte künftige Ausgabe, in der Regel für eine grössere Investition. Sie
-wird aus der laufenden Rechnung gebildet.
+Die Vorfinanzierung wird aus einem Ertragsüberschuss gebildet.
+
 2
-Sie ist aufzuheben, wenn ihr Zweck dahinfällt oder nicht mehr erfüllt
+
+Sie entsteht durch die Bindung öffentlicher Mittel für einen bestimmten
+künftigen Aufwand oder eine bestimmte künftige Ausgabe, in der Regel für
+eine grössere Investition.
+3
+Sie wird aufgehoben, wenn ihr Zweck dahinfällt oder nicht mehr erfüllt
 werden kann.
 
-II. Vollzug
-Organisation des Kassen- und Rechnungswesens
-a) Grundsatz 29
+Zuwendungen Privater
+Art. 21.
+1
+Zweckgebundene Zuwendungen Privater dürfen nur in sachgemässer
+Anwendung der zivilrechtlichen Vorschriften über die Stiftungen anders
+verwendet werden.
+
+4. Anhang zur Jahresrechnung
+Grundsatz
+Art. 22.
+1
+In den Anhang zur Jahresrechnung werden aufgenommen:
+a) Rechnungslegungsgrundsätze einschliesslich wesentliche Grundsätze zur
+Bilanzierung und Bewertung, insbesondere Abschreibungsmethoden und sätze;
+b) Geldflussrechnung;
+c) Eigenkapitalnachweis;
+d) Rückstellungsspiegel;
+e) Beteiligungsspiegel;
+f) Gewährleistungsspiegel;
+g) Anlagespiegel;
+h) zusätzliche Angaben, die für die Beurteilung der Vermögens- und
+Ertragslage, der Verpflichtungen und der finanziellen Risiken von
+Bedeutung sind.
+2
+In politischen Gemeinden, in denen der Aufwand gemäss Jahresrechnung
+zehn Millionen Franken in drei aufeinanderfolgenden Jahren nicht übersteigt,
+und in Spezialgemeinden kann auf die Angaben nach Abs. 1 Bst. b und c
+dieser Bestimmung verzichtet werden.
+Geldflussrechnung
 Art. 23.
 1
-. Kassen- und Buchführung sind so zu organisieren, dass grösstmögliche
-Sicherheit gegen Unregelmässigkeiten gewährleistet ist.
-2
-Der Rat legt den Aufgabenbereich der Verwaltungsstellen fest, die Gelder
-verwalten.
-b) Kollektivunterschrift
-Art. 23bis.30
+Die Geldflussrechnung gibt Auskunft über Herkunft und Verwendung der
+Geldmittel.
+2 Sie stellt den Geldfluss aus betrieblicher Tätigkeit, Investitionstätigkeit und
+Finanzierungstätigkeit dar.
+Eigenkapitalnachweis
+Art. 24.
 1
+Der Eigenkapitalnachweis zeigt die Ursachen der Veränderung des
+Eigenkapitals auf.
+Rückstellungsspiegel
+Art. 25.
+1
+Im Rückstellungsspiegel werden die bestehenden Rückstellungen
+aufgeführt.
+2
+Zu jeder Rückstellung werden angegeben:
+a) Bezeichnung;
+b) Stand am Ende des Vorjahres;
+c) Stand am Ende des laufenden Jahres;
+d) Kommentar zur Veränderung;
+e) Begründung für den Weiterbestand.
+Beteiligungsspiegel
+Art. 26.
+1
+Im Beteiligungsspiegel werden die kapitalmässigen Beteiligungen an
+privatrechtlichen Körperschaften oder Stiftungen aufgeführt, soweit die
+Gemeinde diese massgeblich beeinflussen kann.
+2
+Zu jeder Beteiligung werden angegeben:
+a) Name und Rechtsform der privatrechtlichen Körperschaft oder Name der
+Stiftung;
+b) Tätigkeiten und von der privatrechtlichen Körperschaft oder Stiftung
+wahrgenommene öffentliche Aufgaben;
+c) Gesamtkapital der privatrechtlichen Körperschaft oder Stiftungskapital
+und Anteil der Gemeinde;
+d) Buchwert der Beteiligung.
+Gewährleistungsspiegel
+
+Art. 27.
+1
+Im Gewährleistungsspiegel werden Tatbestände aufgeführt, die künftig eine
+wesentliche Verpflichtung der Gemeinde bewirken können.
+2
+Der Gewährleistungsspiegel umfasst insbesondere:
+a) die Eventualverbindlichkeiten, bei denen die Gemeinde zugunsten Dritter
+eine Verpflichtung eingeht, wie Bürgschaften, Garantieverpflichtungen
+oder Defizitgarantien;
+b) weitere Tatbestände mit Eventualcharakter, wenn sie noch nicht als
+Rückstellungen verbucht wurden, wie Konventionalstrafen oder
+Reuegelder.
+Anlagespiegel
+Art. 28.
+1
+Der Anlagespiegel enthält die Summe der Anlagebuchwerte zu Beginn und
+am Ende des Rechnungsjahres.
+2 Die Anlagebuchwerte werden abgestimmt auf:
+a) Zugänge und Abgänge;
+b) Zuwächse oder Abnahmen, die aus Neubewertungen, Wertsteigerungen
+oder Wertverlusten entstehen;
+c) Abschreibungen;
+d) andere Veränderungen.
+
+II. Führung des Haushalts
+1. Buchhaltung
+Führung
+Art. 29.
+1
+Für Sammelbuchungen müssen die Einzelbeträge nachgewiesen werden
+können.
+2
+Berichtigungen werden durch Korrekturbuchungen vorgenommen.
+3
+Kassadifferenzen sind zu verbuchen.
+Sollverbuchung
+Art. 30.
+1 Ausgaben werden verbucht, wenn sie geschuldet sind.
+2 Einnahmen werden verbucht, wenn sie in Rechnung gestellt sind, Bundesund Kantonsbeiträge mit der Entstehung des Anspruchs.
+
+2. Vermögensverwaltung
+Anlage von Kapitalien
+Art. 31.
+1
+Bei der Anlage von Kapitalien wird auf Sicherheit und angemessene
+Risikoverteilung geachtet.
+2
+Das Departement des Innern erlässt ergänzende Weisungen.
+
+3. Internes Kontrollsystem
+Grundsätze
+Art. 32.
+1
+Der Rat trifft Massnahmen:
+a) zum Schutz des Vermögens;
+b) zur Sicherstellung der zweckmässigen Verwendung der Mittel;
+c) zur Verhinderung und Aufdeckung von Fehlern und Unregelmässigkeiten
+bei der Rechnungsführung;
+d) zur Gewährleistung der Ordnungsmässigkeit der Rechnungslegung und
+der verlässlichen Berichterstattung.
+2
+Das interne Kontrollsystem umfasst regulatorische, organisatorische und
+technische Massnahmen.
+3
+Der Rat berücksichtigt bei der Festlegung der Massnahmen die Verhältnisse
+in der Gemeinde, die Risikolage und das Kosten-Nutzen-Verhältnis.
+Mindestvorschriften
+Art. 33.
+1
+Der Rat legt insbesondere fest:
+a) den Aufgabenbereich der Verwaltungsstellen, die Gelder verwalten;
+b) die Unterschriftsberechtigten;
+c) die Berechtigung zur Zahlungsanweisung;
+d) die Visumsregelung;
+e) die Zuständigkeiten für die Verwendung bewilligter Kredite.
+
+2
+
 Im Post- und Bankverkehr bedarf es der Kollektivunterschrift zu zweien, im
 elektronischen Zahlungsverkehr bedarf es einer sachgemässen Form der
 Kollektivzeichnung.
-2
-Der Rat bestimmt die Zeichnungsberechtigten.
-Art. 24.31
-Buchhaltung
-a) Führung
-Art. 25.32
-1 Die Buchhaltung ist so zu führen, dass sie jederzeit die für die finanzielle
-Führung notwendigen Angaben liefert.
-2
-Für Sammelbuchungen müssen die Einzelbeträge nachgewiesen werden
-können.
-3
-Berichtigungen sind durch Korrekturbuchungen vorzunehmen.
-4
-Kassadifferenzen sind zu verbuchen.
-b) Sollverbuchung
-Art. 26.33
-1 Ausgaben werden verbucht, wenn sie geschuldet sind.
-2
-Einnahmen werden verbucht, wenn sie in Rechnung gestellt sind, Bundesund Staatsbeiträge mit der Entstehung des Anspruchs.
-Vermögensverwaltung
-Art. 27.
-1
-Bei der Anlage von Kapitalien ist auf Sicherheit und angemessene
-Risikoverteilung zu achten.
 
-III. Kontrolle
-1. Prüfung durch den Rat
-Umfang und Übertragung
-Art. 28.34
+4. Prüfung durch den Rat
+Prüfung der Verwaltungsstellen
+Art. 34.
 1
-Der Rat führt Zwischenrevisionen durch.
-2
-Er kann die Durchführung Ratsmitgliedern, der Finanzkontrollstelle oder
-fachkundigen Dritten übertragen.
-Art. 29.35
-Zwischenrevision
-Art. 30.36
-1
-Zwischenrevisionen werden unangemeldet jährlich wenigstens einmal bei
-den Verwaltungsstellen durchgeführt, die Gelder verwalten.
+Der Rat prüft unangemeldet jährlich wenigstens einmal die
+Verwaltungsstellen, die Gelder verwalten.
 2
 Geprüft werden:
-a) Erfassung des Geldverkehrs (Kasse, Post, Bank) und Übereinstimmung
-
-von Einträgen und Belegen;
+a) Erfassung des Geldverkehrs sowie Übereinstimmung von Einträgen und
+Belegen;
 b) Übereinstimmung von Buchsaldi und Beständen;
-b bis) Nachführung der Buchhaltung;
-c) Einzug von Forderungen;
-d) Angemessenheit der Mittelbewirtschaftung;
-e) Wertschriften auf Vollständigkeit und Sicherheit.
-
-Protokolleintrag
-Art. 31.37
-1
-Wer die Zwischenrevision durchgeführt hat, meldet die Ergebnisse dem Rat.
-
-2. Prüfung durch die Geschäftsprüfungskommission38
-Vorbereitung
-Art. 32.
-1
-Der Rat stellt der Geschäftsprüfungskommission die Jahresrechnung sowie
-die Anträge über Voranschlag und Steuerfuss so rechtzeitig zu, dass eine
-sorgfältige Prüfung gewährleistet ist.
-2 39
-...
-Beginn
-Art. 33.40
-1
-Die Geschäftsprüfungskommission kann die Kontrolltätigkeit mit Beginn
-des folgenden Rechnungsjahres aufnehmen. Mit dem Rat kann ein früherer
-Zeitpunkt vereinbart werden.
+c) Nachführung der Buchhaltung;
+d) Einzug von Forderungen;
+e) Angemessenheit der Mittelbewirtschaftung;
+f) Wertschriften auf Vollständigkeit und Sicherheit;
+g) Einhaltung des internen Kontrollsystems.
+3 Er kann die Durchführung Ratsmitgliedern, der Finanzkontrolle oder
+fachkundigen Dritten übertragen.
+Bericht
+Art. 35.
+1 Wer die Kontrolle der Rechnungsführung durchgeführt hat, hält die
+Ergebnisse in einem schriftlichen Bericht fest.
 2
-Sie kann die Rechnungskontrolle über abgeschlossene Geschäfte im
-laufenden Rechnungsjahr aufnehmen.
+Der Rat nimmt vom Bericht Kenntnis.
+
+III. Kontrolle durch die Geschäftsprüfungskommission
+Vorbereitung
+Art. 36.
+1 Der Rat stellt der Geschäftsprüfungskommission Jahresrechnung, Anträge
+über Voranschlag und Steuerfuss sowie Geschäfte nach Art. 55 Abs. 2 Bst. b
+des Gemeindegesetzes vom 21. April 20094 so rechtzeitig zu, dass eine
+sorgfältige Prüfung gewährleistet ist und genügend Zeit für die Antragstellung
+verbleibt.
 Ergänzung der Prüfung der Jahresrechnung
-Art. 34.41
+Art. 37.
 1
-Die Geschäftsprüfungskommission prüft zusammen mit der Jahresrechnung:
-a) die Kontrolltätigkeit des Rates nach Art. 28 bis 31 dieser Verordnung;
+Die Geschäftsprüfungskommission prüft zusammen mit der Jahresrechnung
+insbesondere:
+a) die Kontrolltätigkeit des Rates nach Art. 34 f. dieses Erlasses;
 b) die Einhaltung der Vorschriften über die Sicherheitsleistung von
 Behördenmitgliedern, Beamten und Angestellten;
 c) den zentralen Steuerbezug;
 d) die Einhaltung der Vorschriften über die vormundschaftliche
-Vermögensverwaltung und die Vormundschaftsabrechnungen.
+Vermögensverwaltung und die Vormundschaftsabrechnungen;
+e) das Vorhandensein eines internen Kontrollsystems.
 Einschränkung
-Art. 35.
-1
-Bei Verwaltungsstellen, deren Amtsführung durch besondere
-Aufsichtsbehörden regelmässig geprüft wird42, beschränkt sich die Prüfung
-auf die Erhebung von Gebühren und Steuern.
+Art. 38.
+1 Bei Verwaltungsstellen, deren Amtsführung durch besondere
+Aufsichtsbehörden regelmässig geprüft wird, beschränkt sich die Prüfung auf
+die Erhebung von Gebühren und Steuern.
 
 IV. Besondere Bestimmungen
 Archivierung
-Art. 36.
+Art. 39.
 1
 Voranschlag, Jahresrechnung, Amtsbericht und Bericht der
-Geschäftsprüfungskommission sind im Original dauernd, die Bücher während
-dreissig Jahren und die Buchungsbelege während zehn Jahren aufzubewahren.
+Geschäftsprüfungskommission werden im Original dauernd, die
+Geschäftsbücher und die Buchungsbelege während zehn Jahren aufbewahrt.
 2
 Unterlagen zu Perimeterbeiträgen und anderen öffentlich-rechtlichen
-Abgaben sind so lange aufzubewahren, als es zur Feststellung von Leistungen
+Abgaben werden so lange aufbewahrt, als es zur Feststellung von Leistungen
 erforderlich ist.
 Aufzeichnung auf Bild- oder Datenträger
-Art. 37.43
+Art. 40.
 1
-Die Bücher können auf Bildträger, die Buchungsbelege auf Bild- oder
-Datenträger aufgezeichnet werden, wenn sie jederzeit lesbar gemacht werden
-können.
-2 Die Bücher sind wenigstens auf Ende des Rechnungsjahres auszudrucken.
-Die Ausdrucke sind während fünf Jahren aufzubewahren. Das zuständige
-Departement kann Ausnahmen bewilligen.
-3
-Für eine angekündigte Buchprüfung sind die vom Prüfenden bestimmten
-Bücher und Belege in lesbarer Form bereitzuhalten.
+Geschäftsbücher und Buchungsbelege können auf unveränderbare Bildoder Datenträger aufgezeichnet werden, wenn sie jederzeit lesbar gemacht
+
+werden können.
+2
+Für eine angekündigte Buchprüfung werden auf Verlangen der prüfenden
+Stelle die Geschäftsbücher und Belege in einer ohne Hilfsmittel lesbaren
+Form bereitgehalten.
+
 Einreichung von Unterlagen
-Art. 38.44
+Art. 41.
 1
-Dem zuständigen Departement sind einzureichen:
+Dem Departement des Innern werden eingereicht:
 a) Jahresrechnung und Voranschlag gegliedert nach Arten und Aufgaben im
 Doppel;
-
 b) Protokoll der Bürgerversammlung samt Gutachten und Anträgen;
 c) Finanzplan.
 
 V. Schlussbestimmungen
 Aufhebung bisherigen Rechts
-Art. 39.
-1 Die Verordnung über den Haushalt und das Rechnungswesen der
-Gemeinden vom 5. Mai 194845 wird aufgehoben.
-Vollzugsbeginn
-Art. 40.
+Art. 42.
+1 Die Haushaltverordnung vom 12. Oktober 1981 wird aufgehoben.
+Übergangsbestimmungen
+a) Jahresrechnungen 2009 und 2010
+Art. 43.
 1
-Diese Verordnung wird ab 1. Januar 1983 angewendet.
+Der Rat kann beschliessen, dass der Anhang der Jahresrechnungen 2009
+und 2010 nach Art. 3 Abs. 2 der Haushaltverordnung vom 12. Oktober 1981
+in der Fassung vor Aufhebung durch diesen Erlass erstellt wird.
+b) Darlehen und Beteiligungen des Verwaltungsvermögens
+Art. 44.
+1
+Für Darlehen und Beteiligungen des Verwaltungsvermögens, die bisher
+nach kaufmännischen Grundsätzen abgeschrieben und für die bisher keine
+Abschreibungssätze festgelegt wurden, werden bis spätestens 31. Dezember
+2011 Abschreibungssätze festgelegt.
+2
+Die Abschreibungsdauer nach Art. 111 Abs. 2 des Gemeindegesetzes vom
+21. April 20095 beginnt am 1. Januar 2010.
+c) Internes Kontrollsystem
+Art. 45.
+1
+Der Rat legt die Mindestvorschriften nach Art. 33 dieses Erlasses bis
+spätestens 31. Dezember 2012 fest.
+Vollzugsbeginn
+Art. 46.
+1 Dieser Erlass wird ab 1. Januar 2010 angewendet.
+Der Präsident der Regierung:
+Josef Keller
+Der Staatssekretär:
+Canisius Braun
 
-Schlussbestimmungen des III. Nachtrags vom 5. Dezember 200046
-II.47
-III.
-1. Der Voranschlag für das Jahr 2002 wird aufgrund des Anhangs zu diesem
-Nachtrag aufgestellt.
-2. Dieser Nachtrag wird wie folgt angewendet:
-a) Abschnitt I Ziff. 2 ab 1. Januar 2002;
-b) übrige Bestimmungen ab 1. Januar 2001.
-
-Anhang48, 49
-Kontenrahmen
-
+Anhang
 Bestandesrechnung
 1
 
@@ -410,7 +527,7 @@ Flüssige Mittel
 Guthaben
 Anlagen
 Guthaben bei Sonderrechnungen
-Transitorische Aktiven
+Aktive Rechnungsabgrenzungen
 
 11 Ordentliches Verwaltungsvermögen
 110 Sachgüter
@@ -421,22 +538,14 @@ Transitorische Aktiven
 121 Darlehen und Beteiligungen
 
 13 Verwaltungsvermögen von Spezialfinanzierungen
-130
-131
-132
-133
+130 Sachgüter
 
-Sachgüter
-Darlehen und Beteiligungen
-Investitionsbeiträge
-Übrige aktivierte Ausgaben
+131 Darlehen und Beteiligungen
+132 Investitionsbeiträge
+133 Übrige aktivierte Ausgaben
 
 18 Spezialfinanzierungen
 180 Vorschüsse für Spezialfinanzierungen
-
-19 Bilanzfehlbetrag
-190 Fehldeckung
-
 2
 
 Passiven
@@ -447,14 +556,14 @@ Passiven
 202
 203
 204
+208
 
 Laufende Verpflichtungen
 Kurzfristige Schulden
 Mittel- und langfristige Schulden
 Verpflichtungen für Sonderrechnungen
 Rückstellungen
-
-208 Transitorische Passiven
+Passive Rechnungsabgrenzungen
 
 22 Steuerbezug
 220
@@ -479,7 +588,9 @@ Verpflichtungen für Vorfinanzierungen
 Rücklagen für Investitionen von Spezialfinanzierungen
 
 29 Eigenkapital
-290 Eigenkapital
+296 Neubewertungsreserve Finanzvermögen
+298 Übriges Eigenkapital
+299 Bilanzüberschuss/-fehlbetrag
 
 Verwaltungsrechnung
 Laufende Rechnung
@@ -548,9 +659,6 @@ Passivierungen
 62
 63
 64
-66
-68
-69
 
 Einnahmen
 Abgang von Sachgütern
@@ -558,67 +666,25 @@ Nutzungsabgaben und Vorteilsentgelte
 Rückzahlung von Darlehen und Beteiligungen
 Rückerstattungen für Sachgüter
 Rückzahlungen von eigenen Beiträgen
+
+66
+
 Beiträge für eigene Rechnung
+
+68
+69
+
 Übernahme der Abschreibungen
 Aktivierungen
 
-1 nGS 16-72; nGS 36-49. In Vollzug ab 1.Januar 1983. Geändert durch Art.
-30 der VV zum FAG vom 8. Oktober 1985, nGS 20-83 (sGS 813.11);
-Nachtrag vom 5. Oktober 1993, nGS 28-82; II. Nachtrag vom 13. Dezember
-1994, nGS 30-6; III. Nachtrag vom 5. Dezember 2000, nGS 36-30;
-IV. Nachtrag vom 22. Mai / 4. Juni 2002, nGS 37-54; V. Nachtrag vom
-2. Dezember 2003, nGS 39-5; Art. 46 der VV zum Finanzausgleichsgesetz
+1
+2
+3
+4
+5
 
-vom 30. Oktober 2007, nGS 43-39 (sGS 813.11).
-2 sGS 151.2.
-3 Art. 1 Abs. 2, Art. 216 Abs. 2 und Art. 227 GG, sGS 151.2.
-4 Eingefügt durch VV zum Finanzausgleichsgesetz.
-5 sGS 151.2.
-6 sGS 151.2.
-7 Fassung gemäss V. Nachtrag.
-8 sGS 151.2.
-9 Fassung gemäss V. Nachtrag.
-10 Geändert durch VV zum FAG.
-11 Art. 180 Abs. 1 GG, sGS 151.2.
-12 Art. 181 GG, sGS 151.2.
-13 Fassung gemäss IV. Nachtrag.
-14 Eingefügt durch V. Nachtrag.
-15 Fassung gemäss III. Nachtrag.
-16 Art. 170 GG, sGS 151.2.
-17 Art. 170 Abs. 2 GG, sGS 151.2.
-18 Art. 170 Abs. 3 und Art. 216 Abs. 3 GG, sGS 151.2.
-19 Fassung gemäss III. Nachtrag.
-20 Fassung gemäss III. Nachtrag.
-21 Art. 170 Abs. 2 GG, sGS 151.2.
-22 Abs. 2 geändert durch VV zum FAG.
-23 Art. 171 GG, sGS 151.2.
-24 Art. 183 Abs. 3 GG, sGS 151.2.
-25 Fassung gemäss III. Nachtrag.
-26 Fassung gemäss III. Nachtrag.
-27 Geändert durch VV zum Finanzausgleichsgesetz.
-28 Fassung gemäss III. Nachtrag.
-29 Fassung gemäss Nachtrag.
-30 Eingefügt durch Nachtrag; Fassung gemäss III. Nachtrag.
-31 Aufgehoben durch III. Nachtrag.
-32 Fassung gemäss III. Nachtrag.
-33 Fassung gemäss III. Nachtrag.
-34 Fassung gemäss III. Nachtrag.
-35 Aufgehoben durch III. Nachtrag.
-36 Fassung gemäss III. Nachtrag.
-37 Fassung gemäss III. Nachtrag.
-38 Art. 74GG, sGS 151.2.
-39 Abs. 2 aufgehoben durch II. Nachtrag.
-40 Fassung gemäss III. Nachtrag.
-41 Fassung gemäss III. Nachtrag.
-42 Grundbuchamt siehe Art. 139 EV zum Schweizerischen Zivilgesetzbuch,
-sGS 911.11; Zivilstandsamt siehe Art. 8 und 9 ZStV, sGS 912.1; Vermittler
-siehe Art. 43 lit. a GerG, sGS 941.1; Betreibungsamt siehe Art. 12 EG zum
-BG über Schuldbetreibung und Konkurs, sGS 971.1.
-43 Fassung gemäss III. Nachtrag.
-44 Fassung gemäss III. Nachtrag.
-45 bGS 1 , 208 (sGS 151.53).
-46 nGS 36-30.
-47 Abschnitt II des III. Nachtrags zur Haushaltverordnung vom 5. Dezember
-2000 änderte 17 andere Erlasse.
-48 In Vollzug ab 1. Januar 2002.
-49 Fassung gemäss III. Nachtrag.
+In Vollzug ab 1. Januar 2010.
+sGS 151.2.
+sGS 151.2.
+sGS 151.2.
+sGS 151.2.
