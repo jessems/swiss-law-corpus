@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/14"
 title: "Verordnung vom 21. Dezember 2006 über Seilbahnen zur Personenbeförderung (Seilbahnverordnung, SebV)"
 short: "SebV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/14/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-14-20090101-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/14/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-14-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 743.011
 
 (Seilbahnverordnung, SebV)
-vom 21. Dezember 2006 (Stand am 1. Januar 2009)
+vom 21. Dezember 2006 (Stand am 1. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 26 des Bundesgesetzes vom 23. Juni 20061 über Seilbahnen
@@ -64,7 +64,8 @@ AS 2007 39
 1
 SR 743.01
 2
-SR 744.10
+[AS 1993 3128, 1997 2452, 1998 2859, 2000 2877. AS 2009 5631 Art. 64]. Siehe heute:
+das BG vom 20. März 2009 (SR 745.1).
 3
 SR 946.51
 
@@ -105,7 +106,7 @@ Art. 4
 
 Anlagen mit kantonaler Bewilligung
 
-1 Vom Personenbeförderungsregal ausgenommen sind Skilifte und Kleinseilbahnen.
+1 …5
 2 Für Skilifte und Kleinseilbahnen sowie für Anlagen, die nicht der regelmässigen
 
 und gewerbsmässigen Personenbeförderung dienen, ist eine kantonale Bewilligung
@@ -121,10 +122,9 @@ b.
 
 konzessionierte Transportunternehmen wesentlich konkurrenziert.
 
-4 Die
+4 Die Kantone können ergänzende und abweichende Bestimmungen erlassen, so-
 
-Kantone können ergänzende und abweichende Bestimmungen erlassen,
-soweit die Bestimmungen des Seilbahngesetzes und der EG-Seilbahnrichtlinie5 dies
+weit die Bestimmungen des Seilbahngesetzes und der EG-Seilbahnrichtlinie6 dies
 zulassen.
 Art. 5
 
@@ -132,15 +132,17 @@ Grundlegende Anforderungen
 
 1 Seilbahnen sowie ihre Infrastruktur, Sicherheitsbauteile und Teilsysteme müssen
 
-den grundlegenden Anforderungen entsprechen, die in Anhang II der EG-Seilbahnrichtlinie6 aufgestellt werden.
-
+den grundlegenden Anforderungen entsprechen, die in Anhang II der EG-Seilbahnrichtlinie7 aufgestellt werden.
 4
 5
 6
+7
 
 2
 
 ABl. L 106 vom 3.5.2000, S. 21–48.
+Aufgehoben durch Art. 83 der V vom 4. Nov. 2009 über die Personenbeförderung, mit
+Wirkung seit 1. Jan. 2010 (AS 2009 6027).
 ABl. L 106 vom 3.5.2000, S. 21–48.
 ABl. L 106 vom 3.5.2000, S. 21–48.
 
@@ -226,7 +228,7 @@ Statistik und Bekanntgabe von Daten
 
 1 Die Erhebung der Daten für die Statistik des öffentlichen Verkehrs richtet sich
 
-nach der Verordnung vom 30. Juni 19937 über die Durchführung von statistischen
+nach der Verordnung vom 30. Juni 19938 über die Durchführung von statistischen
 Erhebungen des Bundes.
 2 Die Betriebs- und Verkehrsleistungen sowie der Personalbestand der Seilbahn-
 
@@ -254,7 +256,7 @@ c.
 
 ein Bericht über die Auswirkungen auf die Umwelt; bei Vorhaben, die der
 Umweltverträglichkeitsprüfung unterliegen, ein Bericht nach Artikel 7 der
-Verordnung vom 19. Oktober 19888 über die Umweltverträglichkeitsprüfung;
+Verordnung vom 19. Oktober 19889 über die Umweltverträglichkeitsprüfung;
 
 d.
 
@@ -262,13 +264,11 @@ ein Bericht über die erfolgte Abstimmung mit der Raumplanung, insbesondere übe
 
 e.
 
-Nachweise darüber, dass die zum Bau und Betrieb erforderlichen Rechte
-erworben oder zugesichert wurden;
+Nachweise darüber, dass die zum Bau und Betrieb erforderlichen Rechte erworben oder zugesichert wurden;
 
 f.
 
-die Unterlagen, die erforderlich sind zur Beurteilung der Einhaltung der
-übrigen massgebenden Vorschriften;
+die Unterlagen, die erforderlich sind zur Beurteilung der Einhaltung der übrigen massgebenden Vorschriften;
 
 g.
 
@@ -288,8 +288,8 @@ Bahnart oder der Umstände des Einzelfalls nicht erforderlich sind.
 
 chenden Unterlagen fest.
 
-7
 8
+9
 
 4
 
@@ -300,24 +300,23 @@ Seilbahnverordnung
 
 743.011
 
-5 Sind
+5 Sind die Unterlagen unvollständig oder mangelhaft, so räumt das BAV dem Ge-
 
-die Unterlagen unvollständig oder mangelhaft, so räumt das BAV dem
-Gesuchsteller oder der Gesuchstellerin die Möglichkeit zur Ergänzung der Unterlagen ein.
+suchsteller oder der Gesuchstellerin die Möglichkeit zur Ergänzung der Unterlagen
+ein.
 Art. 12
 
 Sicherheitsbericht
 
 1 Der Sicherheitsbericht beruht auf einer Sicherheitsanalyse gemäss Artikel 4 und
 
-Anhang III der EG-Seilbahnrichtlinie9, in der die Risiken ermittelt werden, welche
+Anhang III der EG-Seilbahnrichtlinie10, in der die Risiken ermittelt werden, welche
 für Bau und Betrieb entstehen können; dabei sind alle sicherheitsrelevanten Aspekte
 der Seilbahn und ihrer Umgebung zu berücksichtigen.
-2 Im
+2 Im Sicherheitsbericht wird dargelegt, mit welchen Massnahmen den Risiken be-
 
-Sicherheitsbericht wird dargelegt, mit welchen Massnahmen den Risiken
-begegnet und sichergestellt werden kann, dass die geplante Seilbahn den Vorschriften entsprechen wird und der Sicherheitsnachweis (Art. 26) geführt werden kann.
-
+gegnet und sichergestellt werden kann, dass die geplante Seilbahn den Vorschriften
+entsprechen wird und der Sicherheitsnachweis (Art. 26) geführt werden kann.
 3 Der Sicherheitsbericht muss eine Liste aller in der Seilbahn enthaltenen Sicher-
 
 heitsbauteile und Teilsysteme sowie aller sicherheitsrelevanten Bauteile der Infrastruktur der Seilbahn enthalten.
@@ -359,7 +358,7 @@ Behandlungsfristen
 
 Regel innerhalb von:
 
-9
+10
 
 a.
 
@@ -435,8 +434,7 @@ Art. 19
 Zwischen- und Teilverfügungen
 
 Der Gesuchsteller oder die Gesuchstellerin kann beantragen, dass das BAV über
-Teilaspekte des Plangenehmigungsgesuchs vorab entscheidet, wenn daran ein
-berechtigtes Interesse besteht.
+Teilaspekte des Plangenehmigungsgesuchs vorab entscheidet, wenn daran ein berechtigtes Interesse besteht.
 
 2. Abschnitt: Konzession
 Art. 20
@@ -462,7 +460,7 @@ Seilbahnverordnung
 
 2 Bei Anlagen ohne Erschliessungsfunktion sind zusätzlich die Unterlagen einzurei-
 
-chen, die zur Prüfung der Voraussetzungen für die Konzessionserteilung nach Artikel 4a des Personenbeförderungsgesetzes erforderlich sind.
+chen, die zur Prüfung der Voraussetzungen für die Konzessionserteilung nach Artikel 4a des Personenbeförderungsgesetzes11 erforderlich sind.
 3 Artikel 11 Absätze 3 und 5 gelten sinngemäss.
 
 Art. 21
@@ -514,6 +512,8 @@ erfüllt sind. Sie kann widerrufen werden, wenn die Betriebsbewilligung widerruf
 worden ist.
 3 Sie erlischt mit:
 
+11
+
 a.
 
 ihrem Ablauf;
@@ -529,6 +529,8 @@ ihrem Widerruf;
 d.
 
 drei Jahre nach dem Erlöschen der Betriebsbewilligung.
+
+Siehe heute: das BG vom 20. März 2009 (SR 745.1).
 
 7
 
@@ -588,9 +590,9 @@ jedes Teilsystem.
 
 2 Eine Konformitätsbescheinigung für ein Teilsystem muss die technischen Unter-
 
-lagen gemäss Artikel 10 Absatz 3 und Anhang VII Ziffer 3 der EG-Seilbahnrichtlinie10 enthalten. Hierzu gehören:
+lagen gemäss Artikel 10 Absatz 3 und Anhang VII Ziffer 3 der EG-Seilbahnrichtlinie12 enthalten. Hierzu gehören:
 
-10
+12
 
 8
 
@@ -642,10 +644,9 @@ Art. 30
 Nachweis der vorschriftskonformen Ausführung
 und der Betriebstauglichkeit
 
-1 Der
+1 Der Gesuchsteller oder die Gesuchstellerin hat nachzuweisen und hierzu der Be-
 
-Gesuchsteller oder die Gesuchstellerin hat nachzuweisen und hierzu der
-Bewilligungsbehörde entsprechende Erklärungen der Ersteller einzureichen, dass die
+willigungsbehörde entsprechende Erklärungen der Ersteller einzureichen, dass die
 Seilbahn als Ganze:
 a.
 
@@ -660,7 +661,7 @@ sicher betrieben werden kann.
 erklärungen der Hersteller einzureichen, dass vorschriftskonform ausgeführt wurden:
 a.
 
-die Sicherheitsbauteile nach Anhang IV der EG-Seilbahnrichtlinie11;
+die Sicherheitsbauteile nach Anhang IV der EG-Seilbahnrichtlinie13;
 
 b.
 
@@ -691,7 +692,7 @@ Prüfung der Bewilligungsbehörde
 1 Die Bewilligungsbehörde überprüft, ob alle für den Sicherheitsnachweis erforder-
 
 lichen Dokumente eingereicht wurden.
-11
+13
 
 ABl. L 106 vom 3.5.2000, S. 21–48.
 
@@ -739,11 +740,9 @@ Umbauten und Änderungen nach Erteilung der Betriebsbewilligung
 1 Plant die Betreiberin Umbauten oder Änderungen der Seilbahn, so hat sie der
 
 Bewilligungsbehörde vorgängig ein Gesuch einzureichen.
-2 Die
+2 Die Bewilligungsbehörde entscheidet, ob eine neue Plangenehmigung oder Be-
 
-Bewilligungsbehörde entscheidet, ob eine neue Plangenehmigung oder
-Betriebsbewilligung erforderlich ist und wie das Verfahren durchzuführen ist.
-
+triebsbewilligung erforderlich ist und wie das Verfahren durchzuführen ist.
 3 Eine neue beziehungsweise erneuerte Plangenehmigung oder Betriebsbewilligung
 
 ist erforderlich, wenn die Umbauten oder Änderungen nicht von der bestehenden
@@ -966,11 +965,17 @@ Beförderung gefährlicher Güter
 
 1 Für die Beförderung gefährlicher Güter gelten die Bestimmungen der Verordnung
 
-vom 3. Dezember 199612 über die Beförderung gefährlicher Güter mit der Eisenbahn (RSD).
+vom 3. Dezember 199614 über die Beförderung gefährlicher Güter mit der Eisenbahn (RSD).
+2 Als zuständige Behörde im Sinne der Ordnung für die internationale Eisenbahn-
 
-12
+beförderung gefährlicher Güter (RID)15 gilt die Bewilligungsbehörde.
+
+14
+15
 
 SR 742.401.6
+Anlage I zum Übereink. vom 9. Mai 1980 über den internationalen Eisenbahnverkehr,
+COTIF (SR 0.742.403.1).
 
 13
 
@@ -978,12 +983,9 @@ SR 742.401.6
 
 Seilbahnen
 
-2 Als zuständige Behörde im Sinne der Ordnung für die internationale Eisenbahn-
-
-beförderung gefährlicher Güter (RID)13 gilt die Bewilligungsbehörde.
 3 Sie kann Beförderungen gefährlicher Güter mit Umschliessungen nach Anlage A
 
-Teil 6 des Europäischen Übereinkommens vom 30. September 195714 über die
+Teil 6 des Europäischen Übereinkommens vom 30. September 195716 über die
 internationale Beförderung gefährlicher Güter auf der Strasse (ADR) bewilligen.
 4 Das Eidgenössische Gefahrgutinspektorat ist zuständig für die Zulassungen sowie
 
@@ -995,8 +997,7 @@ Aufzeichnungspflicht
 Das Seilbahnunternehmen führt eine Dokumentation über:
 a.
 
-die Ergebnisse der durchgeführten Kontrollen, Wartungsarbeiten und
-Inspektionen sowie der durchgeführten Massnahmen einschliesslich Instandsetzungs- und Erneuerungsarbeiten (Instandhaltungsdokumentation);
+die Ergebnisse der durchgeführten Kontrollen, Wartungsarbeiten und Inspektionen sowie der durchgeführten Massnahmen einschliesslich Instandsetzungs- und Erneuerungsarbeiten (Instandhaltungsdokumentation);
 
 b.
 
@@ -1019,8 +1020,7 @@ die gesetzlichen und die betriebsinternen Vorschriften eingehalten werden;
 
 b.
 
-die Verantwortlichen den Zustand der Bauten, Anlagen und Fahrzeuge
-jederzeit überblicken.
+die Verantwortlichen den Zustand der Bauten, Anlagen und Fahrzeuge jederzeit überblicken.
 
 Art. 52
 
@@ -1029,11 +1029,9 @@ Planung der Instandhaltung und Erneuerung
 1 Das Seilbahnunternehmen plant, wie die Sicherheit der Anlage und ihrer Teile
 
 während der vorgesehenen Betriebsdauer gewährleistet wird.
-2 Die
+2 Die Beurteilung einzelner Teile der Anlage hat unter Berücksichtigung des Ge-
 
-Beurteilung einzelner Teile der Anlage hat unter Berücksichtigung des
-Gesamtsystems zu erfolgen.
-
+samtsystems zu erfolgen.
 3 Die Planungsergebnisse haben in die Betriebsvorschriften einzufliessen.
 
 Art. 53
@@ -1041,16 +1039,11 @@ Art. 53
 Prüfungen
 
 Das Seilbahnunternehmen sorgt dafür, dass die in den Betriebsvorschriften vorgeschriebenen Prüfungen termingerecht und fachmännisch durchgeführt werden.
-13
+
+16
 
 14
 
-14
-
-Anlage I zum Übereink. vom 9. Mai 1980 über den internationalen Eisenbahnverkehr
-(COTIF), SR 0.742.403.1. Das RID wird in der AS und in der SR nicht veröffentlicht.
-Separatdrucke mit Einschluss der Änderungen können beim Bundesamt für Bauten und
-Logistik, Verkauf Bundespublikationen, 3003 Bern, bezogen werden.
 SR 0.741.621
 
 Seilbahnverordnung
@@ -1107,9 +1100,9 @@ neue Erkenntnisse, die Einfluss auf die Sicherheit einer Seilbahn haben können,
 umgehend zu melden.
 4 Im Übrigen gilt für Seilbahnen mit Bundeskonzession die Unfalluntersuchungs-
 
-verordnung vom 28. Juni 200015.
+verordnung vom 28. Juni 200017.
 
-15
+17
 
 SR 742.161
 
@@ -1158,10 +1151,9 @@ Art. 58
 
 Rechnungswesen
 
-1 Das
+1 Das Seilbahnunternehmen muss der Aufsichtsbehörde nach Abschluss jedes Ge-
 
-Seilbahnunternehmen muss der Aufsichtsbehörde nach Abschluss jedes
-Geschäftsjahres einreichen:
+schäftsjahres einreichen:
 a.
 
 die Betriebsrechnung;
@@ -1179,9 +1171,9 @@ die Anlagen- und Abschreibungsrechnung oder den Sachanlagenspiegel.
 nach Absatz 1 Buchstaben b und c einreichen.
 3 Seilbahnunternehmen, die Abgeltungen nach Artikel 49 des Eisenbahngesetzes
 
-vom 20. Dezember 195716 (EBG) oder Beiträge nach Artikel 56 EBG erhalten,
+vom 20. Dezember 195718 (EBG) oder Beiträge nach Artikel 56 EBG erhalten,
 haben die Geschäftsbücher nach den Bestimmungen des neunten Abschnitts des
-EBG und nach der Verordnung des UVEK vom 18. Dezember 199517 über das
+EBG und nach der Verordnung des UVEK vom 18. Dezember 199519 über das
 Rechnungswesen der konzessionierten Transportunternehmungen zu führen.
 Art. 59
 
@@ -1192,8 +1184,8 @@ Aufsicht über Bau und Betrieb
 Bau, Betrieb und Instandhaltung der Seilbahnen im Rahmen der Plangenehmigung,
 der Betriebsbewilligung, der Anerkennung der technischen Leitung sowie der Auswertung der Meldungen.
 
-16
-17
+18
+19
 
 16
 
@@ -1207,7 +1199,7 @@ Seilbahnverordnung
 2 Sie kann bei den Seilbahnunternehmen Bau- und Betriebskontrollen sowie Audits
 
 durchführen, in begründeten Fällen Nachweise und Gutachten verlangen und selbst
-stichprobenartig Prüfungen vornehmen.18
+stichprobenartig Prüfungen vornehmen.20
 3 Sie
 
 kann die Einhaltung der Sicherheitsanforderungen an sicherheitsrelevante
@@ -1218,11 +1210,10 @@ Massnahmen
 
 1 Stellt die Aufsichtsbehörde fest, dass eine Seilbahn die Sicherheit von Personen
 
-oder die Sicherheit von Gütern gefährden kann, oder liegen hierfür konkrete
-Anhaltspunkte vor, so verlangt sie in der Regel vom Seilbahnunternehmen, dass
-dieses die zur Wiederherstellung der Sicherheit geeigneten Massnahmen vorschlägt.
-Sie kann die Weiterführung des Betriebs mit sofortiger Wirkung untersagen, sofern
-die Sicherheit dies gebietet.
+oder die Sicherheit von Gütern gefährden kann, oder liegen hierfür konkrete Anhaltspunkte vor, so verlangt sie in der Regel vom Seilbahnunternehmen, dass dieses
+die zur Wiederherstellung der Sicherheit geeigneten Massnahmen vorschlägt. Sie
+kann die Weiterführung des Betriebs mit sofortiger Wirkung untersagen, sofern die
+Sicherheit dies gebietet.
 2 Genügen die vom Seilbahnunternehmen vorgeschlagenen Massnahmen nicht, um
 
 die Sicherheit wiederherzustellen, so kann die Behörde verlangen, dass das Seilbahnunternehmen weitergehende Massnahmen vorschlägt, oder selbst die geeigneten Massnahmen treffen.
@@ -1255,7 +1246,7 @@ sie die erforderlichen Massnahmen. Ist es zur Gewährleistung der Sicherheit erf
 Aufsichtsbehörden unterrichten sich unverzüglich gegenseitig sowie das
 SECO.
 
-18
+20
 
 Fassung gemäss Ziff. I der V vom 26. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6001).
@@ -1269,7 +1260,7 @@ Seilbahnen
 2. Abschnitt: Gebühren
 Art. 62
 Die Gebühren richten sich nach der Gebührenverordnung BAV vom 25. November
-199819 beziehungsweise den entsprechenden kantonalen Bestimmungen.
+199821 beziehungsweise den entsprechenden kantonalen Bestimmungen.
 
 5. Kapitel:
 Konformitätsbewertungsstellen, Konformitätsbewertungsverfahren
@@ -1284,7 +1275,7 @@ Anforderungen
 a.
 
 nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
-199620 akkreditiert sein und gegen die Folgen der Haftpflicht eine genügende Versicherung, mindestens in der Höhe von fünf Millionen Franken,
+199622 akkreditiert sein und gegen die Folgen der Haftpflicht eine genügende Versicherung, mindestens in der Höhe von fünf Millionen Franken,
 nachweisen; oder
 
 b.
@@ -1302,7 +1293,7 @@ Art. 64
 Rechte und Pflichten
 
 Die Konformitätsbewertungsstellen haben sinngemäss die in den Anhängen V und
-VII der EG-Seilbahnrichtlinie21 vorgesehenen Rechte und Pflichten.
+VII der EG-Seilbahnrichtlinie23 vorgesehenen Rechte und Pflichten.
 
 2. Abschnitt: Konformitätsbewertungsverfahren
 Art. 65
@@ -1310,13 +1301,13 @@ Art. 65
 Sicherheitsbauteile
 
 Die Konformitätsbewertung von Sicherheitsbauteilen ist nach Wahl des Herstellers
-nach einem der folgenden Verfahren gemäss Anhang V der EG-Seilbahnrichtlinie22
+nach einem der folgenden Verfahren gemäss Anhang V der EG-Seilbahnrichtlinie24
 durchzuführen:
 
-19
-20
 21
 22
+23
+24
 
 18
 
@@ -1347,7 +1338,7 @@ Art. 66
 Teilsysteme
 
 Die Konformitätsbewertung von Teilsystemen richtet sich nach Anhang VII der
-EG-Seilbahnrichtlinie23.
+EG-Seilbahnrichtlinie25.
 
 3. Abschnitt: Anforderungen an Sachverständige
 Art. 67
@@ -1376,7 +1367,7 @@ Art. 69
 Nach Artikel 25 Absatz 1 Buchstabe d des Seilbahngesetzes wird bestraft, wer
 vorsätzlich oder fahrlässig verstösst gegen:
 
-23
+25
 
 a.
 
@@ -1411,24 +1402,24 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 a.
 
-Verordnung vom 10. März 198624 über den Bau und Betrieb der eidgenössisch konzessionierten Seilbahnen;
+Verordnung vom 10. März 198626 über den Bau und Betrieb der eidgenössisch konzessionierten Seilbahnen;
 
 b.
 
-Verordnung vom 8. November 197825 über die Konzessionierung von Luftseilbahnen;
+Verordnung vom 8. November 197827 über die Konzessionierung von Luftseilbahnen;
 
 c.
 
-Verordnung vom 22. März 197226 über die Luftseilbahnen mit Personenbeförderung ohne Bundeskonzession und über die Skilifte;
+Verordnung vom 22. März 197228 über die Luftseilbahnen mit Personenbeförderung ohne Bundeskonzession und über die Skilifte;
 
 d.
 
-Verordnung vom 24. Oktober 196127 über subventionierte Luftseilbahnen
+Verordnung vom 24. Oktober 196129 über subventionierte Luftseilbahnen
 mit Personenbeförderung ohne Bundeskonzession;
 
 e.
 
-Verordnung vom 15. Februar 195728 über die Unfallverhütung beim Erstellen und Betrieb von Luft- und Standseilbahnen mit Personenbeförderung auf
+Verordnung vom 15. Februar 195730 über die Unfallverhütung beim Erstellen und Betrieb von Luft- und Standseilbahnen mit Personenbeförderung auf
 Baustellen und in gewerblichen sowie industriellen Betrieben.
 
 Art. 71
@@ -1436,39 +1427,7 @@ Art. 71
 Änderung anderer Verordnungen
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-1. Gebührenverordnung BAV vom 25. November 199829
-Gliederungstitel vor Art. 35
-…
-Art. 35
-…
-2. Verordnung vom 19. Oktober 198830 über die Umweltverträglichkeitsprüfung
-Anhang Ziffer 6 Nr. 60.1
-…
-
-24
-25
-26
-27
-28
-29
-30
-
-20
-
-[AS 1986 632, 1991 1476 Art. 34 Ziff. 4, 1994 1233 Art. 145, 1997 1008 Anhang Ziff. 6,
-1999 754 Anhang Ziff. 5, 2000 2103 Anhang Ziff. II 3 2538, 2005 4957]
-[AS 1978 1806, 1987 1052 Art. 52 Bst. e, 1989 342, 1996 146 Ziff I 7, 1997 2779 Ziff. II
-50, 1999 704 Ziff. II 25 754 Anhang Ziff. 4]
-[AS 1972 664, 1974 1973, 1991 370 Anhang Ziff. 5, 1998 54 Anhang Ziff. 7, 1999 704
-Ziff. II 27]
-[AS 1961 921, 1972 2655]
-[AS 1957 143, 2002 3933]
-SR 742.102. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 814.011. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-
-Seilbahnverordnung
-
-743.011
+…31
 
 2. Abschnitt: Übergangsbestimmungen
 Art. 72
@@ -1482,7 +1441,30 @@ zum 31. Dezember 2027. Die Zuständigkeit der Aufsichtsbehörden gilt bis dahin
 fort.
 2 Für die Erneuerung der Betriebsbewilligung gilt Artikel 38.
 
+26
+27
+28
+29
+30
+31
+
+20
+
+[AS 1986 632, 1991 1476 Art. 34 Ziff. 4, 1994 1233 Art. 145, 1997 1008 Anhang Ziff. 6,
+1999 754 Anhang Ziff. 5, 2000 2103 Anhang Ziff. II 3 2538, 2005 4957]
+[AS 1978 1806, 1987 1052 Art. 52 Bst. e, 1989 342, 1996 146 Ziff. I 7, 1997 2779 Ziff. II
+50, 1999 704 Ziff. II 25 754 Anhang Ziff. 4]
+[AS 1972 664, 1974 1973, 1991 370 Anhang Ziff. 5, 1998 54 Anhang Ziff. 7, 1999 704
+Ziff. II 27]
+[AS 1961 921, 1972 2655]
+[AS 1957 143, 2002 3933]
+Die Änderungen können unter AS 2007 39 konsultiert werden.
+
+Seilbahnverordnung
+
 Art. 73
+
+743.011
 
 Periodische Prüfungen
 
@@ -1492,53 +1474,48 @@ gen anwendbar, die jeweils in Ziffer 94 und Anhang 2 der folgenden Verordnungen
 enthalten sind:
 a.
 
-Umlaufbahnverordnung vom 11. April 198631;
+Umlaufbahnverordnung vom 11. April 198632;
 
 b.
 
-Sesselbahnverordnung vom 12. Januar 198732;
+Sesselbahnverordnung vom 12. Januar 198733;
 
 c.
 
-Pendelbahnverordnung vom 18. Februar 198833;
+Pendelbahnverordnung vom 18. Februar 198834;
 
 d.
 
-Standseilbahnverordnung vom 17. Juni 199134.
+Standseilbahnverordnung vom 17. Juni 199135.
 
 2 Für kantonal bewilligte Anlagen gelten die kantonalen Vorgaben.
 
-Art. 74
+Art. 7436
 
-Neue Anlagen
+Konformität von Sicherheitsbauteilen und Teilsystemen
 
-Die Konformität von Sicherheitsbauteilen und Teilsystemen kann bis zum
-31. Dezember 2009 auch mit Sachverständigenberichten bescheinigt werden.
+Die Konformität von Sicherheitsbauteilen und Teilsystemen kann auch mit Sachverständigenberichten bescheinigt werden, bis ein Kapitel über Seilbahnen in Anhang 1 des Abkommens vom 21. Juni 199937 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die gegenseitige
+Anerkennung von Konformitätsbewertungen in Kraft getreten ist, längstens jedoch
+bis zum 31. Dezember 2010.
 
 3. Abschnitt: Inkrafttreten
 Art. 75
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-31
-
 32
-
 33
-
 34
+35
+36
+37
 
-SR 743.121.1. Diese V des UVEK wird in der AS und in der SR nicht veröffentlicht.
-Sie ist zu finden unter:
-http://www.bav.admin.ch/dokumentation/grundlagen/00869/index.html?lang=de
-SR 743.121.2. Diese V des UVEK wird in der AS und in der SR nicht veröffentlicht.
-Sie ist zu finden unter:
-http://www.bav.admin.ch/dokumentation/grundlagen/00869/index.html?lang=de
-SR 743.121.3. Diese V des UVEK wird in der AS und in der SR nicht veröffentlicht.
-Sie ist zu finden unter:
-http://www.bav.admin.ch/dokumentation/grundlagen/00869/index.html?lang=de
-SR 743.121.6. Diese V des UVEK wird in der AS und in der SR nicht veröffentlicht.
-Sie ist zu finden unter:
-http://www.bav.admin.ch/dokumentation/grundlagen/00869/index.html?lang=de
+SR 743.121.1
+SR 743.121.2
+SR 743.121.3
+SR 743.121.6
+Fassung gemäss Ziff. I der V vom 19. Mai 2010, in Kraft seit 1. Jan. 2010
+(AS 2010 2173).
+SR 0.946.526.81
 
 21
 
@@ -1561,13 +1538,9 @@ dem Plangenehmigungsgesuch hat das Seilbahnunternehmen der Bewilligungsbehörde 
 
 Situierung und Gesamtkonzeption sowie seilbahntechnische Ausgestaltung
 der Anlage, mit folgenden Angaben:
-a. Situationspläne mit Angaben zu den geplanten Bauwerken und den
-betroffenen Baugrundparzellen,
-b. Längenprofil sowie massgebliche Querprofile mit Beurteilung von
-Parallelführungen und Kreuzungen mit anderen Transportanlagen,
-Strassen und elektrischen Leitungen,
-c. Übersichtspläne der Stationen und Stützen mit den Angaben zu den
-relevanten Bauabmessungen und Raumnutzungen, zur Anordnung der
+a. Situationspläne mit Angaben zu den geplanten Bauwerken und den betroffenen Baugrundparzellen,
+b. Längenprofil sowie massgebliche Querprofile mit Beurteilung von Parallelführungen und Kreuzungen mit anderen Transportanlagen, Strassen und elektrischen Leitungen,
+c. Übersichtspläne der Stationen und Stützen mit den Angaben zu den relevanten Bauabmessungen und Raumnutzungen, zur Anordnung der
 Teilsysteme sowie zur Anordnung von Leitern und Podesten,
 d. Übersichtspläne der Stützen oder der Fahrbahn mit den betroffenen
 Parzellen und deren Grenzabständen,
@@ -1591,9 +1564,8 @@ Konzept und Übersichtsschema der bahntechnischen elektrischen Einrichtungen, in
 
 6.
 
-Aufzählung der Bestandteile der Seilbahn, deren Vorschriftskonformität
-anstatt mit Konformitätsbescheinigungen mit Sachverständigenberichten
-oder Zulassungen nachgewiesen werden soll;
+Aufzählung der Bestandteile der Seilbahn, deren Vorschriftskonformität anstatt mit Konformitätsbescheinigungen mit Sachverständigenberichten oder
+Zulassungen nachgewiesen werden soll;
 
 7.
 
@@ -1603,18 +1575,17 @@ Seilkräfte, Angaben über das Spannsystem, das Einhalten der vorgeschriebenen S
 8.
 
 Gutachten zu den Umwelteinflüssen, namentlich zu Baugrundverhältnissen,
-Wind- und Schneeverhältnissen, Vereisungsgefahr, Lawinensituation,
-Gefahr von Steinschlag, Rutschungen und Murgängen sowie zur Brandgefahr;
-
-Seilbahnverordnung
+Wind- und Schneeverhältnissen, Vereisungsgefahr, Lawinensituation, Gefahr von Steinschlag, Rutschungen und Murgängen sowie zur Brandgefahr;
 
 9.
-
-743.011
 
 Bauorganisation und Verantwortlichkeiten bei der Erstellung der Seilbahn,
 namentlich wer gegenüber dem Seilbahnunternehmen für welche Teile der
 Seilbahn als Planer, Ersteller oder sachverständige Person verantwortlich ist;
+
+Seilbahnverordnung
+
+743.011
 
 10. Dokumente zum Nachweis der Fachkenntnisse und Erfahrung sowie der
 Haftpflichtversicherung der Sachverständigen;
@@ -1666,13 +1637,12 @@ h. Witterungsschutz;
 
 Ferner prüft die Bewilligungsbehörde:
 a. die Abstände bei Parallelführungen und Kreuzungen mit anderen
-Transportanlagen bzw. Strassen und elektrischen Leitungen, die
-Abstände zum Boden und gegenüber bahnfremden festen Gegenständen
+Transportanlagen bzw. Strassen und elektrischen Leitungen, die Abstände zum Boden und gegenüber bahnfremden festen Gegenständen
 sowie die Freiheiten für die Längs- und die Querbewegung der Fahrzeuge auf der Strecke und in den Stationen;
 b. die Einhaltung der Maximalzeit beim Bergungskonzept;
-c. die Seilberechnung mit den Nachweisen über die minimalen und
-maximalen Seilkräfte, die Einhaltung der Seilsicherheiten, der Reibwerte an der Antriebsscheibe und der minimalen Seilauflagekräfte auf
-den Stützen und Seilrollen;
+c. die Seilberechnung mit den Nachweisen über die minimalen und maximalen Seilkräfte, die Einhaltung der Seilsicherheiten, der Reibwerte
+an der Antriebsscheibe und der minimalen Seilauflagekräfte auf den
+Stützen und Seilrollen;
 d. ob die Gutachten zu den Umwelteinflüssen in Nutzungsvereinbarung
 und Projektbasis berücksichtigt wurden;
 e. ob die Sachverständigen über ausreichende Fachkenntnisse und Erfahrung sowie eine ausreichende Haftpflichtversicherung verfügen;
@@ -1713,8 +1683,7 @@ die Dokumentation der Umsetzung der Auflagen aus der Plangenehmigungsverfügung 
 6.
 
 Ausführungspläne sowie Tragsicherheits-, Ermüdungssicherheits- und
-Gebrauchstauglichkeitsnachweise der sicherheitsrelevanten Bauteile der
-Infrastruktur;
+Gebrauchstauglichkeitsnachweise der sicherheitsrelevanten Bauteile der Infrastruktur;
 
 7.
 
