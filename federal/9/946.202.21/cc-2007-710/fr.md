@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/710"
 title: "Ordonnance du 17 octobre 2007 sur le contrôle des produits chimiques utilisables à des fins civiles et militaires (Ordonnance sur le contrôle des produits chimiques, OCPCh)"
 short: "OCPCh"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/710/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-710-20090101-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/710/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-710-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur le contrôle des produits chimiques utilisables
 946.202.21
 
 (Ordonnance sur le contrôle des produits chimiques, OCPCh)
-du 17 octobre 2007 (Etat le 1er janvier 2009)
+du 17 octobre 2007 (Etat le 1er janvier 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 4, 11 et 22 de la loi du 13 décembre 1996 sur le contrôle des biens1,
@@ -103,8 +103,7 @@ numéro CAS: le numéro d’enregistrement du produit chimique d’après le
 
 k.
 
-organisation: l’organisation instituée par l’art. VIII de la CAC3, dont le
-siège est à La Haye;
+organisation: l’organisation instituée par l’art. VIII de la CAC3, dont le siège est à La Haye;
 
 l.
 
@@ -700,8 +699,8 @@ Service habilité à délivrer les permis
 2 Pour les demandes d’importance majeure, en particulier celles qui ont une dimen-
 
 sion politique, le SECO décide en accord avec les services compétents du Département fédéral des affaires étrangères et du Département fédéral de la défense, la
-protection de la population et des sports (DDPS), après avoir consulté les services du
-renseignement civil.7
+protection de la population et des sports (DDPS), après avoir consulté le Service de
+renseignement de la Confédération. 7
 3 En cas de désaccord, le Conseil fédéral tranche, sur proposition du DFE.
 
 Art. 25
@@ -747,8 +746,8 @@ Le permis peut être assorti de conditions et de charges.
 
 10
 
-Nouvelle teneur selon le ch. 22 de l'annexe à l'O du 12 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6305).
+Nouvelle teneur selon le ch. II 23 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
 RS 311.0
 RS 0.515.08
 
@@ -1051,9 +1050,8 @@ conduite de l’inspection et qu’aucune considération de sécurité ne s’y 
 g.
 
 rassembler, sur demande de l’équipe d’accompagnement, lors d’inspections
-conduites dans le cadre de l’art. IX de la CAC16, les données concernant
-toute sortie de véhicule, que ce soit par voie terrestre, ou par la voie des eaux
-ou des airs, ou assister l’équipe d’accompagnement dans cette tâche;
+conduites dans le cadre de l’art. IX de la CAC16, les données concernant toute sortie de véhicule, que ce soit par voie terrestre, ou par la voie des eaux ou
+des airs, ou assister l’équipe d’accompagnement dans cette tâche;
 
 RS 0.515.08
 
