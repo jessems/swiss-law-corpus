@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "142.1"
 title: "Datenschutzgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/83337/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/83339/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16872"
 format: "pdf"
 ---
@@ -651,16 +651,16 @@ Andere Gesetze
 
 Art. 2.17
 1
-Die Zuständigkeit der Gerichte, die Verfahrensarten und
-ergänzende Vorschriften zu diesem Erlass sind Gegenstand des
-Bundesgesetzes über den Gerichtsstand in Zivilsachen vom
-24. März 200018 sowie der Gesetzgebung über die Zivil-, die
-Straf- und die Verwaltungsrechtspflege.
-2 Organisation, Zuständigkeit und Verfahren der Untersuchungs-
-
-und Anklagebehörden richten sich nach der Gesetzgebung über
+Die Zuständigkeit der Gerichte und die Verfahrensarten sind
+Gegenstand der Gesetzgebung über die Zivil-, die Straf- und die
+Verwaltungsrechtspflege.
+2
+Organisation, Zuständigkeit und Verfahren der Untersuchungsund Anklagebehörden richten sich nach der Gesetzgebung über
 die Strafrechtspflege.
-3 Das Datenschutzgesetz vom 20. Januar 2009 19 wird
+
+3
+
+Das Datenschutzgesetz vom 20. Januar 2009 18 wird
 sachgemäss angewendet auf:
 a)rechtskräftig abgeschlossene Verfahren der Zivil-, Straf- und
 Verwaltungsrechtspflege;
@@ -675,10 +675,10 @@ Thomas Ammann
 Der Vizestaatssekretär:
 Georg Wanner
 Die Regierung des Kantons St.Gallen
-erklärt:20
+erklärt:19
 Das Datenschutzgesetz wurde am 20. Januar 2009 rechtsgültig, nachdem
 innerhalb der Referendumsfrist vom 9. Dezember 2008 bis 19. Januar 2009
-kein Begehren um Anordnung einer Volksabstimmung gestellt worden ist.21
+kein Begehren um Anordnung einer Volksabstimmung gestellt worden ist.20
 Der Erlass wird wie folgt angewendet:
 - durch Kanton und selbständige öffentlich-rechtliche Anstalt des Kantons ab
 1. Januar 2009;
@@ -712,8 +712,7 @@ Gemeindeunternehmen sowie Gemeindeverband und Zweckverband.
 15 Überholt durch Art. 22 der V über Niederlassung und Aufenthalt, sGS
 453.10.
 16 sGS 941.1.
-17 Geändert durch Datenschutzgesetz.
-18 SR 272.
-19 sGS 142.1.
-20 Siehe ABl 2008, 231 f.
-21 Referendumsvorlage siehe ABl 2008, 3773 ff.
+17 Geändert durch EG-ZPO.
+18 sGS 142.1.
+19 Siehe ABl 2008, 231 f.
+20 Referendumsvorlage siehe ABl 2008, 3773 ff.
