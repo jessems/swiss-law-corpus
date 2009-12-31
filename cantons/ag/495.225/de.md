@@ -3,20 +3,30 @@ jurisdiction: "AG"
 number: "495.225"
 title: "Benutzungs- und Gebührenreglement Aargauer Kantonsbibliothek"
 lang: "de"
-version: "2009-10-23"
-source: "https://www.lexfind.ch/tolv/5318/de"
+version: "2010-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/495.225/versions/808/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1422"
-format: "pdf"
+format: "lexwork"
 ---
 
 495.225
 
-Benutzungs- und Gebührenreglement
-Aargauer Kantonsbibliothek
-Vom 23. Oktober 2009
+Benutzungs- und Gebührenreglement Aargauer Kantonsbibliothek
 
-Dieses Reglement wird durch Verweisung publiziert. Es kann bei der
-Staatskanzlei und bei der Aargauer Kantonsbibliothek eingesehen und
-bezogen werden.
+Vom 23.10.2009 (Stand 01.01.2010)
 
-1
+Dieses Reglement wird durch Verweisung publiziert. Es kann bei der Staatskanzlei und bei der Aargauer Kantonsbibliothek eingesehen und bezogen werden.
+
+2009 S. 356
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 23.10.2009 | 01.01.2010 | Erlass | Erstfassung | 2009 S. 356 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.10.2009 | 01.01.2010 | Erstfassung | 2009 S. 356 |
