@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "806a"
 title: "Psychotherapeutenverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/62023/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/62025/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11723"
 format: "pdf"
 ---
@@ -31,11 +31,49 @@ Fundstelle
 G 2008 458
 
 Änderungen
+
+Tabelle (33KB)
+
 Rechtstext
 
 HTML
 
-PDF (106KB)
+PDF (108KB)
+
+Tabelle der Änderungen der Psychotherapeutenverordnung vom 9. Dezember 2008 (G 2008 458)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+24. 11. 09
+
+—
+
+G 2009 417
+
+§5
+
+geändert
 
 SRL Nr. 806a
 Psychotherapeutenverordnung
@@ -107,6 +145,11 @@ Wer die fachlich kontrollierte psychotherapeutische Tätigkeit im Rahmen der spe
 des Kantonsarztes oder der Kantonsärztin.
 2
 
+Die Sonderbewilligung kann auch erteilt werden, wenn die Gesuchstellerin oder der
+Gesuchsteller die nach § 6 Unterabsatz b erforderliche praktische Weiterbildung nach
+Studienabschluss noch nicht absolviert hat.2
+3
+
 Die Sonderbewilligung wird für längstens fünf Jahre erteilt. Nach Ablauf dieser Frist
 bedarf es einer Bewilligung gemäss § 2.
 
@@ -114,17 +157,20 @@ II. Bewilligungsvoraussetzungen
 §6
 
 Fachliche Voraussetzungen
-
 Die Bewilligung zur psychotherapeutischen Tätigkeit wird erteilt, wenn sich der Gesuchsteller oder die Gesuchstellerin ausweist über:
-a. ein abgeschlossenes Studium an einer schweizerischen oder einer vergleichbaren
-ausländischen Universität in Psychologie, Heilpädagogik oder Sonderpädagogik als
-Hauptfach, unter Einschluss der Psychopathologie oder in einer entsprechenden Fächerverbindung; eine Grundausbildung, die von diesen Anforderungen abweicht,
-kann im Einzelfall anerkannt werden; der Kantonsarzt oder die Kantonsärztin befindet darüber aufgrund der eingereichten Unterlagen; diese müssen den Nachweis einer der Hochschulausbildung vergleichbaren wissenschaftlichen Ausbildung im
+
+2
+Eingefügt durch Änderung vom 24. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 417).
+Der bisherige Absatz 2 wurde zu Absatz 3.
 
 Nr. 806a
 
 3
 
+a. ein abgeschlossenes Studium an einer schweizerischen oder einer vergleichbaren
+ausländischen Universität in Psychologie, Heilpädagogik oder Sonderpädagogik als
+Hauptfach, unter Einschluss der Psychopathologie oder in einer entsprechenden Fächerverbindung; eine Grundausbildung, die von diesen Anforderungen abweicht,
+kann im Einzelfall anerkannt werden; der Kantonsarzt oder die Kantonsärztin befindet darüber aufgrund der eingereichten Unterlagen; diese müssen den Nachweis einer der Hochschulausbildung vergleichbaren wissenschaftlichen Ausbildung im
 psychologischen Fachbereich erbringen; der Kantonsarzt oder die Kantonsärztin entscheidet nach Anhören der Fachkommission,
 b. eine zusätzliche praktische Weiterbildung nach Studienabschluss von mindestens einem Jahr in direktem und fachlich kontrolliertem Kontakt mit seelisch leidenden
 Personen; diese praktische Tätigkeit soll den Gesamtbereich psychopathologischer
@@ -147,6 +193,7 @@ Dem Bewilligungsgesuch an die Kantonsärztlichen Dienste sind die Ausweise über
 geforderten Ausbildungen und ein Auszug aus dem Schweizerischen Zentralstrafregister
 beizulegen.
 2
+
 Hat der Gesuchsteller oder die Gesuchstellerin an ausländischen Institutionen studiert,
 sind die Lehrpläne und Beschreibungen dieser Institutionen beizubringen. Den Unterlagen, die nicht in einer schweizerischen Amtssprache abgefasst sind, ist eine beglaubigte
 Übersetzung beizufügen.
@@ -154,15 +201,16 @@ sind die Lehrpläne und Beschreibungen dieser Institutionen beizubringen. Den Un
 
 Besitzt der Gesuchsteller oder die Gesuchstellerin die Bewilligung eines anderen Kantons, so ist diese beizulegen.
 
-§8
-
-Entscheid
-Der Kantonsarzt oder die Kantonsärztin entscheidet über das Gesuch nach Anhören der
-Fachkommission.
-
 4
 
 Nr. 806a
+
+§8
+
+Entscheid
+
+Der Kantonsarzt oder die Kantonsärztin entscheidet über das Gesuch nach Anhören der
+Fachkommission.
 
 IV. Vorschriften über die Berufsausübung
 §9
@@ -211,15 +259,15 @@ Befugnis zu Bekanntmachungen
 Nichtärztinnen und Nichtärzte dürfen eine psychotherapeutische Tätigkeit nur bekannt
 machen, wenn sie eine Bewilligung nach dieser Verordnung oder, falls sie in einem anderen Kanton tätig sind, eine dieser Verordnung entsprechende Ausbildung haben.
 
-§ 13
-
-Inhalt der Bekanntmachungen
-Die Bekanntmachungen müssen den Namen des Psychotherapeuten oder der Psychotherapeutin enthalten. Sie dürfen nicht aufdringlich sein und zu keinen Täuschungen Anlass
-geben.
-
 Nr. 806a
 
+§ 13
+
 5
+Inhalt der Bekanntmachungen
+
+Die Bekanntmachungen müssen den Namen des Psychotherapeuten oder der Psychotherapeutin enthalten. Sie dürfen nicht aufdringlich sein und zu keinen Täuschungen Anlass
+geben.
 
 VI. Vollzugsvorschriften
 § 14
@@ -232,7 +280,8 @@ Der Regierungsrat ernennt eine mehrheitlich aus Ärztinnen und Ärzten und nicht
 sind gleich viele Ärztinnen und Ärzte und nichtärztliche Psychotherapeutinnen und therapeuten zu wählen.
 2
 
-Die Ärztinnen und Ärzte in dieser Kommission müssen Spezialärztinnen oder Spezialärzte für Psychiatrie und Psychotherapie sein. Die Psychotherapeutinnen und therapeuten müssen die Anforderungen gemäss § 6 erfüllen.
+Die Ärztinnen und Ärzte in dieser Kommission müssen Spezialärztinnen oder Spezialärzte für Psychiatrie und Psychotherapie sein. Die Psychotherapeutinnen und
+-therapeuten müssen die Anforderungen gemäss § 6 erfüllen.
 3
 
 Die Kommission erfüllt die ihr in dieser Verordnung und die ihr vom Kantonsarzt oder
@@ -241,33 +290,38 @@ der Kantonsärztin übertragenen Aufgaben.
 § 15
 
 Strafbestimmungen
+
+1
+
 Wer vorsätzlich oder fahrlässig die §§ 3, 4, 5 und 9–13 dieser Verordnung übertritt
 oder bei deren Übertretung Hilfe leistet, wird soweit nicht besondere Strafbestimmungen
 anwendbar sind, mit Busse bestraft.
-1
-
 2
 Die Verletzung von § 10 ist nur auf Antrag des oder der Geschädigten strafbar. Für den
-Strafantrag gelten sinngemäss die Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 19372.
+Strafantrag gelten sinngemäss die Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 19373.
 
 § 16
 
 Aufhebung eines Erlasses
 
-Die Psychotherapeutenverordnung vom 17. Dezember 19853 wird aufgehoben.
+Die Psychotherapeutenverordnung vom 17. Dezember 19854 wird aufgehoben.
+
+3
+4
+
+SR 311.0
+G 1985 215 (SRL Nr. 809)
+
+6
 
 § 17
 
+Nr. 806a
 Inkrafttreten
+
 Die Verordnung tritt am 1. Januar 2009 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 9. Dezember 2008
 Im Namen des Regierungsrates
 Der Präsident: Markus Dürr
 Der Staatsschreiber: Markus Hodel
-
-2
-3
-
-SR 311.0
-G 1985 215 (SRL Nr. 809)
