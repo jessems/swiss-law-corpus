@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "713"
 title: "Verordnung zum Schutze der Weiherlandschaft Ostergau in den Gemeinden Willisau-Land und Grosswangen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/60736/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/60738/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11494"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ V XVIII 22
 
 Änderungen
 
-Tabelle (20KB)
+Tabelle (39KB)
 
 Rechtstext
 
@@ -41,7 +41,8 @@ HTML
 
 PDF (110KB)
 
-Tabelle der Änderungen der Verordnung zum Schutze der Weiherlandschaft Ostergau in den Gemeinden Willisau und Grosswangen vom 29. Januar 1971 (V XVIII 22)
+Tabelle der Änderungen der Verordnung zum Schutze der Weiherlandschaft Ostergau in den
+Gemeinden Willisau und Grosswangen vom 29. Januar 1971 (V XVIII 22)
 Nr. der
 Änderung
 
@@ -102,8 +103,6 @@ Erlasstitel, § 2
 § 17
 §§ 2, 3
 
-1
-
 geändert
 geändert
 geändert
@@ -155,14 +154,14 @@ Verordnung ist.
 3
 
 Der Plan liegt in den Gemeinden Willisau und Grosswangen und in der Dienststelle
-Umwelt und Energie zur Einsicht auf.3
+Landwirtschaft und Wald3 zur Einsicht auf.4
 
-§ 34
+§ 35
 
 Anzeigepflicht
 Bauvorhaben ausserhalb des Schutzgebietes, die im Sichtbereich der Torfstichweiher
-liegen, hat die Gemeinde im Baubewilligungsverfahren der Dienststelle Umwelt und
-Energie zur Stellungnahme zu unterbreiten.
+liegen, hat die Gemeinde im Baubewilligungsverfahren der Dienststelle Landwirtschaft
+und Wald zur Stellungnahme zu unterbreiten.
 
 II. Zonenvorschriften
 §4
@@ -185,7 +184,7 @@ Jede Veränderung oder Schmälerung der Wasser-, Schilf- und Riedflächen durch 
 2
 Verbesserungen von bereits bestehendem Kulturland in der Naturschutzzone können
 bewilligt werden, wenn der Wasserhaushalt der angrenzenden Rieder nicht verändert
-wird.5
+wird.6
 
 §6
 
@@ -194,11 +193,13 @@ c. Verbot von baulichen Anlagen
 In der Naturschutzzone dürfen keine Hoch- und Tiefbauten, keine Masten, Freileitungen, festen Einfriedungen und Reklamevorrichtungen errichtet werden.
 
 3
+Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in
+den §§ 2, 3, 9 und 13 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
 4
+Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 5
-
 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+6
 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
 
 Nr. 713
@@ -216,7 +217,7 @@ In der Landschaftsschutzzone dürfen nur bauliche Anlagen für die ordentliche l
 Hochbauten haben gegenüber der Grenze der Naturschutzzone und gegenüber Bachufern einen Abstand von mindestens 20 m einzuhalten.
 3
 
-…6
+…7
 
 III. Gemeinsame Bestimmungen
 §8
@@ -237,7 +238,7 @@ Nutzung; Bäume und Gebüschgruppen
 Die landwirtschaftliche Nutzung, die Torfausbeutung sowie die Ausübung der Jagd
 und der Fischerei bleiben gewährleistet.
 2
-Das Schlagen und Entfernen von Bäumen und Gebüschgruppen – ausgenommen Obstbäume – bedürfen der Bewilligung der Dienststelle Umwelt und Energie7. Die Bewilligung wird erteilt, wenn das Landschaftsbild nicht wesentlich beeinträchtigt wird.
+Das Schlagen und Entfernen von Bäumen und Gebüschgruppen – ausgenommen Obstbäume – bedürfen der Bewilligung der Dienststelle Landwirtschaft und Wald. Die Bewilligung wird erteilt, wenn das Landschaftsbild nicht wesentlich beeinträchtigt wird.
 
 § 10
 
@@ -255,13 +256,12 @@ Ausnahmen von den Schutzvorschriften können bewilligt werden
 a. im Interesse der Schutzziele oder
 b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt
 werden.
-6
+
+7
+8
 
 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Amtsstelle für Natur- und Heimatschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
-8
 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
-7
 
 4
 
@@ -287,11 +287,11 @@ Zuständigkeit
 
 Zuständig ist
 a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation gemäss § 58 der Planungsund Bauverordnung vom 27. November 200113,
-b. für andere Ausnahmebewilligungen die Dienststelle Umwelt und Energie.
+b. für andere Ausnahmebewilligungen die Dienststelle Landwirtschaft und Wald.
 2
 
 Über ein Bewilligungsgesuch zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 196614 entscheidet die Dienststelle
-Umwelt und Energie.
+Landwirtschaft und Wald.
 
 §§ 14–1615
 
