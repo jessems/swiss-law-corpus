@@ -2,76 +2,58 @@
 jurisdiction: "CH"
 sr: "0.232.121.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/236"
-title: "Règlement d'exécution du 30 septembre 2003 de l’Acte de Genève (1999) de l’Arrangement de La Haye concernant l’enregistrement international des dessins et modèles industriels (avec barème)"
+title: "Règlement d'exécution commun du 30 septembre 2003 à l'Acte de 1999 et l'Acte de 1960 de l'Arrangement de La Haye (avec barème)"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20090101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-236-20090101-fr-xml-4.xml"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20100101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-236-20100101-fr-xml-1.xml"
 format: "akn"
 ---
 
 0.232.121.42
 
-<sup></sup>RO **2006** 1375
+RO **2006** 1375
 
 Texte original
 
 Règlement d’exécution commun <br>à l’Acte de 1999, l’Acte de 1960 et l’Acte de 1934 <br>de l’Arrangement de La Haye
 
-Adopté par l’Assemblée de l’Union de La Haye le 30 septembre 2003<br>Entré en vigueur le 1<sup>er</sup> avril 2004
+Adopté par l’Assemblée de l’Union de La Haye le 30 septembre 2003
 
-(État le 1<sup>er</sup> janvier 2009)
+Entré en vigueur le 1<sup>er</sup> avril 2004
+
+(État le 1<sup>er</sup> janvier 2010)
 
 # Chapitre premier Dispositions générales
 
-###### Règle 1 Définitions
+###### Règle 1[^1] Définitions
 
-1) [*Expressions abrégées*] Aux fins du présent règlement d’exécution, il faut entendre par:
+1) [*Expressions abrégées*] Aux fins du présent règlement d’exécution, il faut entendre par :
 
-- i) «Acte de 1999[^1]», l’Acte signé à Genève le 2 juillet 1999 de l’Arrangement de La Haye;
-- ii) «Acte de 1960[^2]», l’Acte signé à La Haye le 28 novembre 1960 de l’Arrangement de La Haye;
-- iii) «Acte de 1934[^3]», l’Acte signé à Londres le 2 juin 1934 de l’Arrangement de La Haye;
-- iv) une expression utilisée dans le présent règlement d’exécution et qui est définie à l’article premier de l’Acte de 1999 a le même sens que dans cet Acte;
-- v) «instructions administratives» s’entend des instructions administratives visées à la règle 34;
-- vi) «communication» s’entend de toute demande internationale ou de toute requête, déclaration, invitation, notification ou information relative ou jointe à une demande internationale ou à un enregistrement international qui est adressée à l’Office d’une Partie contractante, au Bureau international, au déposant ou au titulaire par tout moyen autorisé par le présent règlement d’exécution ou les instructions administratives;
-- vii) «formulaire officiel» s’entend d’un formulaire établi par le Bureau international ou de tout formulaire ayant le même contenu et la même présentation;
-- viii) «classification internationale» s’entend de la classification établie en vertu de l’Arrangement de Locarno instituant une classification internationale pour les dessins et modèles industriels;
-- ix) «taxe prescrite» s’entend de la taxe applicable indiquée dans le barème des taxes;
-- x) «bulletin» s’entend du bulletin périodique dans lequel le Bureau international effectue les publications prévues dans l’Acte de 1999, dans l’Acte de 1960, dans l’Acte de 1934 ou dans le présent règlement d’exécution, quel que soit le support utilisé;
-- xi) «Partie contractante désignée en vertu de l’Acte de 1999» s’entend d’une Partie contractante désignée à l’égard de laquelle l’Acte de 1999 est applicable, soit parce qu’il s’agit du seul Acte commun auquel cette Partie contractante désignée et la Partie contractante du déposant sont liées, soit par application de l’art. 31.1), première phrase, de l’Acte de 1999;
-- xii) «Partie contractante désignée en vertu de l’Acte de 1960» s’entend d’une Partie contractante désignée à l’égard de laquelle l’Acte de 1960 est applicable, soit parce qu’il s’agit du seul Acte commun auquel cette Partie contractante désignée et l’Etat d’origine visé à l’art. 2 de l’Acte de 1960 sont liés, soit par application de l’art. 31.1), première phrase, de l’Acte de 1960;
-- xiii) «Partie contractante désignée en vertu de l’Acte de 1934» s’entend d’une Partie contractante désignée à l’égard de laquelle l’Acte de 1934 est applicable, celui-ci étant le seul Acte commun auquel cette Partie contractante désignée et le pays contractant visé à l’art. 1 de l’Acte de 1934 sont liés;
-- xiv) «demande internationale régie exclusivement par l’Acte de 1999» s’entend d’une demande internationale à l’égard de laquelle toutes les Parties contractantes désignées sont des Parties contractantes désignées en vertu de l’Acte de 1999;
-- xv) «demande internationale régie exclusivement par l’Acte de 1960» s’entend d’une demande internationale à l’égard de laquelle toutes les Parties contractantes désignées sont des Parties contractantes désignées en vertu de l’Acte de 1960;
-- xvi) «demande internationale régie exclusivement par l’Acte de 1934» s’entend d’une demande internationale à l’égard de laquelle toutes les Parties contractantes désignées sont des Parties contractantes désignées en vertu de l’Acte de 1934;
-- [tab]
-  xvii) «demande internationale régie à la fois par l’Acte de 1999 et l’Acte de 1960» s’entend d’une demande internationale à l’égard de laquelle:
-  - – au moins une Partie contractante a été désignée en vertu de l’Acte de 1999,
-  - – au moins une Partie contractante a été désignée en vertu de l’Acte de 1960, et
-  - – aucune Partie contractante n’a été désignée en vertu de l’Acte de 1934;
-- [tab]
-  xviii) «demande internationale régie à la fois par l’Acte de 1999 et l’Acte de 1934» s’entend d’une demande internationale à l’égard de laquelle:
-  - – au moins une Partie contractante a été désignée en vertu de l’Acte de 1999,
-  - – au moins une Partie contractante a été désignée en vertu de l’Acte de 1934, et
-  - – aucune Partie contractante n’a été désignée en vertu de l’Acte de 1960;
-- xix)
-  «demande internationale régie à la fois par l’Acte de 1960 et l’Acte de 1934» s’entend d’une demande internationale à l’égard de laquelle:
-  - – au moins une Partie contractante a été désignée en vertu de l’Acte de 1960,
-  - – au moins une Partie contractante a été désignée en vertu de l’Acte de 1934, et
-  - – aucune Partie contractante n’a été désignée en vertu de l’Acte de 1999;
-- xx)
-  «demande internationale régie par l’Acte de 1999, l’Acte de 1960 et l’Acte de 1934» s’entend d’une demande internationale à l’égard de laquelle:
-  - – au moins une Partie contractante a été désignée en vertu de l’Acte de 1999,
-  - – au moins une Partie contractante a été désignée en vertu de l’Acte de 1960, et
-  - – au moins une Partie contractante a été désignée en vertu de l’Acte de 1934.
+- i) «Acte de 1999[^2]», l’Acte signé à Genève le 2 juillet 1999 de l’Arrangement de La Haye;
+- ii) «Acte de 1960[^3]», l’Acte signé à La Haye le 28 novembre 1960 de l’Arrangement de La Haye;
+- iii) une expression utilisée dans le présent règlement d’exécution et qui est définie à l’art. premier de l’Acte de 1999 a le même sens que dans cet Acte;
+- iv) «instructions administratives» s’entend des instructions administratives visées à la règle 34;
+- v) «communication» s’entend de toute demande internationale ou de toute requête, déclaration, invitation, notification ou information relative ou jointe à une demande internationale ou à un enregistrement international qui est adressée à l’Office d’une Partie contractante, au Bureau international, au déposant ou au titulaire par tout moyen autorisé par le présent règlement d’exécution ou les instructions administratives;
+- vi) «formulaire officiel» s’entend d’un formulaire établi par le Bureau international ou de tout formulaire ayant le même contenu et la même présentation;
+- vii) «classification internationale» s’entend de la classification établie en vertu de l’Arrangement de Locarno instituant une classification internationale pour les dessins et modèles industriels;
+- viii) «taxe prescrite» s’entend de la taxe applicable indiquée dans le barème des taxes;
+- ix) «bulletin» s’entend du bulletin périodique dans lequel le Bureau international effectue les publications prévues dans l’Acte de 1999, dans l’Acte de 1960 ou dans le présent règlement d’exécution, quel que soit le support utilisé;
+- x) «Partie contractante désignée en vertu de l’Acte de 1999» s’entend d’une Partie contractante désignée à l’égard de laquelle l’Acte de 1999 est applicable, soit parce qu’il s’agit du seul Acte commun auquel cette Partie contractante désignée et la Partie contractante du déposant sont liées, soit par application de l’art. 31.1), première phrase, de l’Acte de 1999;
+- xi) «Partie contractante désignée en vertu de l’Acte de 1960» s’entend d’une Partie contractante désignée à l’égard de laquelle l’Acte de 1960 est applicable, soit parce qu’il s’agit du seul Acte commun auquel cette Partie contractante désignée et l’Etat d’origine visé à l’art. 2 de l’Acte de 1960 sont liés, soit par application de l’art. 31.1), deuxième phrase, de l’Acte de 1999;
+- xii) «demande internationale régie exclusivement par l’Acte de 1999» s’entend d’une demande internationale à l’égard de laquelle toutes les Parties contractantes désignées sont des Parties contractantes désignées en vertu de l’Acte de 1999;
+- xiii) «demande internationale régie exclusivement par l’Acte de 1960» s’entend d’une demande internationale à l’égard de laquelle toutes les Parties contractantes désignées sont des Parties contractantes désignées en vertu de l’Acte de 1960;
+- xiv)
+  «demande internationale régie à la fois par l’Acte de 1999 et l’Acte de 1960» s’entend d’une demande internationale à l’égard de laquelle:
+  - – au moins une Partie contractante a été désignée en vertu de l’Acte de 1999, et
+  - – au moins une Partie contractante a été désignée en vertu de l’Acte de 1960;
 
-2) [*Correspondance entre certaines expressions utilisées dans l’Acte de 1999, l’Acte de 1960 et l’Acte de 1934*] Aux fins du présent règlement d’exécution:
+2) [*Correspondance entre certaines expressions utilisées dans l’Acte de 1999 et l’Acte de 1960*] Aux fins du présent règlement d’exécution:
 
-- i) une référence aux expressions «demande internationale» ou «enregistrement international» est réputée inclure, le cas échéant, une référence à l’expression «dépôt international» visée à l’Acte de 1960 et à l’Acte de 1934;
-- ii) une référence aux termes «déposant» et «titulaire» est réputée inclure, le cas échéant, une référence aux termes «déposant» et «titulaire» visés à l’Acte de 1960 et à l’Acte de 1934;[^4]
-- iii) une référence à l’expression «Partie contractante» est réputée inclure, le cas échéant, une référence à un état Partie à l’Acte de 1960 ou à un pays Partie à l’Acte de 1934;
-- iv) une référence à l’expression «Partie contractante dont l’Office est un Office procédant à un examen» est réputée inclure, le cas échéant, une référence à l’expression «état procédant à un examen de nouveauté» telle que définie à l’art. 2 de l’Acte de 1960;
-- v) une référence à l’expression «taxe de désignation individuelle» est réputée inclure, le cas échéant, une référence à la taxe mentionnée à l’art. 15.1)2°b) de l’Acte de 1960;
-- vi) une référence au terme «renouvellement» est réputée inclure, le cas échéant, une référence au terme «prolongation» visée à l’Acte de 1934.
+- i) une référence aux expressions «demande internationale» ou «enregistrement international» est réputée inclure, le cas échéant, une référence à l’expression «dépôt international» visée à l’Acte de 1960;
+- ii) une référence aux termes «déposant» et «titulaire» est réputée inclure, le cas échéant, une référence aux termes «déposant» et «titulaire» visés à l’Acte de 1960;
+- iii) une référence à l’expression «Partie contractante» est réputée inclure, le cas échéant, une référence à un Etat partie à l’Acte de 1960;
+- iv) une référence à l’expression «Partie contractante dont l’Office est un Office procédant à un examen» est réputée inclure, le cas échéant, une référence à l’expression «Etat procédant à un examen de nouveauté» telle que définie à l’art. 2 de l’Acte de 1960;
+- v) une référence à l’expression «taxe de désignation individuelle» est réputée inclure, le cas échéant, une référence à la taxe mentionnée à l’art. 15.1)2)b) de l’Acte de 1960.
 
 ###### Règle 2 Communications avec le Bureau international
 
@@ -133,19 +115,19 @@ Les communications adressées au Bureau international doivent être effectuées 
 
 3) [*Limites à l’excuse*] L’inobservation d’un délai n’est excusée en vertu de la présente règle que si la preuve visée à l’al. 1) ou 2) et la communication ou un double de celle‑ci sont reçus par le Bureau international au plus tard six mois après l’expiration du délai.
 
-###### Règle 6 Langues
+###### Règle 6[^4] Langues
 
-1) [*Demande internationale*] La demande internationale doit être rédigée en français ou en anglais.
+1) [*Demande internationale*] La demande internationale doit être rédigée en français, en anglais ou en espagnol.
 
-2) [*Inscription et publication*] L’inscription au registre international et la publication dans le bulletin de l’enregistrement international et de toutes données relatives à cet enregistrement international qui doivent faire l’objet à la fois d’une inscription et d’une publication en vertu du présent règlement d’exécution sont faites en français et en anglais. L’inscription et la publication de l’enregistrement international comportent l’indication de la langue dans laquelle le Bureau international a reçu la demande internationale.
+2) [*Inscription et publication*] L’inscription au registre international et la publication dans le bulletin de l’enregistrement international et de toutes données relatives à cet enregistrement international qui doivent faire l’objet à la fois d’une inscription et d’une publication en vertu du présent règlement d’exécution sont faites en français, en anglais et en espagnol. L’inscription et la publication de l’enregistrement international comportent l’indication de la langue dans laquelle le Bureau international a reçu la demande internationale.
 
-3) [*Communications*] Toute communication relative à une demande internationale ou à l’enregistrement international qui en est issu doit être rédigée:
+3) [*Communications*] Toute communication relative à une demande internationale ou un enregistrement international doit être rédigée:
 
-- i) en français ou en anglais lorsque cette communication est adressée au Bureau international par le déposant ou le titulaire ou par un Office;
-- ii) dans la langue de la demande internationale lorsque la communication est adressée par le Bureau international à un Office, à moins que cet Office n’ait notifié au Bureau international que toutes les communications de ce type doivent être rédigées en français ou qu’elles doivent l’être en anglais;
-- iii) dans la langue de la demande internationale lorsque la communication est adressée par le Bureau international au déposant ou au titulaire, à moins que le déposant ou le titulaire n’indique qu’il désire recevoir toutes ces communications en français bien que la langue de la demande internationale soit l’anglais, ou inversement.
+- i) en français, en anglais ou en espagnol lorsque cette communication est adressée au Bureau international par le déposant ou le titulaire ou par un Office;
+- ii) dans la langue de la demande internationale lorsque la communication est adressée par le Bureau international à un Office, à moins que cet Office n’ait notifié au Bureau international que toutes les communications de ce type doivent être rédigées en français, en anglais ou en espagnol;
+- iii) dans la langue de la demande internationale lorsque la communication est adressée par le Bureau international au déposant ou au titulaire, à moins que ce déposant ou ce titulaire n’ait indiqué qu’il désire que ces communications soient toutes rédigées en français, rédigées en anglais ou rédigées en espagnol.
 
-<sup>4.</sup> [*Traduction*] Les traductions qui sont nécessaires aux fins des inscriptions et publications effectuées en vertu de l’al. 2) sont établies par le Bureau international. Le déposant peut joindre à la demande internationale une proposition de traduction de tout texte contenu dans la demande internationale. Si le Bureau international considère que la traduction proposée n’est pas correcte, il la corrige après avoir invité le déposant à faire, dans un délai d’un mois à compter de l’invitation, des observations sur les corrections proposées.
+4) [*Traduction*] Les traductions qui sont nécessaires aux fins des inscriptions et publications effectuées en vertu de l’al. 2) sont établies par le Bureau international. Le déposant peut joindre à la demande internationale une proposition de traduction de tout texte contenu dans la demande internationale. Si le Bureau international considère que la traduction proposée n’est pas correcte, il la corrige après avoir invité le déposant à faire, dans un délai d’un mois à compter de l’invitation, des observations sur les corrections proposées.
 
 # Chapitre 2 Demande internationale et enregistrement international
 
@@ -155,7 +137,7 @@ Les communications adressées au Bureau international doivent être effectuées 
 
 2) [*Taxes*] Les taxes prescrites qui sont applicables à la demande internationale doivent être payées conformément aux règles 27 et 28.
 
-3) [*Contenu obligatoire de la demande internationale*] La demande internationale doit contenir ou indiquer:
+3) [*Contenu obligatoire de la demande internationale*] La demande internationale doit contenir ou indiquer
 
 - i) le nom du déposant, indiqué conformément aux instructions administratives;
 - ii) l’adresse du déposant, indiquée conformément aux instructions administratives;
@@ -181,7 +163,7 @@ Les communications adressées au Bureau international doivent être effectuées 
 - f) La demande internationale peut aussi contenir toute déclaration, tout document ou toute autre indication pertinente que les instructions administratives peuvent spécifier.
 - g) La demande internationale peut être accompagnée d’une déclaration indiquant les informations qui, à la connaissance du déposant, sont pertinentes pour établir que le dessin ou modèle concerné satisfait aux conditions de protection.
 
-6) [*Exclusion d’éléments supplémentaires*] Si la demande internationale contient des indications autres que celles qui sont requises ou autorisées par l’Acte de 1999, l’Acte de 1960, l’Acte de 1934, le présent règlement d’exécution ou les instructions administratives, le Bureau international les supprime d’office. Si la demande internationale est accompagnée de documents autres que ceux qui sont requis ou autorisés, le Bureau international peut s’en défaire.
+6) [^5] [*Exclusion d’éléments supplémentaires*] Si la demande internationale contient des indications autres que celles qui sont requises ou autorisées par l’Acte de 1999, l’Acte de 1960, le présent règlement d’exécution ou les instructions administratives, le Bureau international les supprime d’office. Si la demande internationale est accompagnée de documents autres que ceux qui sont requis ou autorisés, le Bureau international peut s’en défaire.
 
 7) [*Tous les produits doivent appartenir à la même class*e] Tous les produits qui constituent les dessins ou modèles industriels inclus dans la demande internationale, ou en relation avec lesquels ces dessins ou modèles doivent être utilisés, doivent appartenir à la même classe de la classification internationale.
 
@@ -192,7 +174,7 @@ Les communications adressées au Bureau international doivent être effectuées 
 - a) Lorsque la législation d’une Partie contractante liée par l’Acte de 1999 exige qu’une demande de protection d’un dessin ou modèle industriel soit déposée au nom du créateur du dessin ou modèle, cette Partie contractante peut notifier ce fait au Directeur général dans une déclaration.
 - b) La déclaration visée au sous-al. a) doit préciser la forme et le contenu obligatoire de toute déclaration ou document exigé aux fins de l’al. 2).
 
-2) [*Identité du créateur et cession de la demande internationale*] Lorsqu’une demande internationale contient la désignation d’une Partie contractante qui a fait la déclaration visée à l’al. 1):
+2) [*Identité du créateur et cession de la demande internationale*] Lorsqu’une demande internationale contient la désignation d’une Partie contractante qui a fait la déclaration visée à l’al. 1),
 
 - i) elle doit aussi contenir des indications concernant l’identité du créateur du dessin ou modèle industriel, ainsi qu’une déclaration, conforme aux exigences énoncées en vertu de l’al. 1) b), selon laquelle celui-ci croit être le créateur du dessin ou modèle industriel; la personne ainsi indiquée comme étant le créateur est réputée être le déposant aux fins de la désignation de cette Partie contractante, quelle que soit la personne indiquée comme étant le déposant en vertu de la règle 7.3) i);
 - ii) si la personne indiquée comme étant le créateur n’est pas celle indiquée comme étant le déposant en vertu de la règle 7.3) i), la demande internationale doit être accompagnée d’une déclaration ou d’un document, conforme aux exigences énoncées en vertu de l’al. 1) b), établissant qu’elle a été cédée par la personne indiquée comme étant le créateur à la personne indiquée comme étant le déposant. Cette dernière est inscrite comme titulaire de l’enregistrement international.
@@ -216,7 +198,7 @@ Les communications adressées au Bureau international doivent être effectuées 
 
 4) [*Refus pour des motifs relatifs aux reproductions du dessin ou modèle industriel*] Une Partie contractante ne peut pas refuser les effets de l’enregistrement international au motif que des conditions relatives à la forme des reproductions du dessin ou modèle industriel qui s’ajoutent aux conditions notifiées par cette Partie contractante conformément à l’al. 3) a) ou qui en diffèrent n’ont, selon sa législation, pas été remplies. Une Partie contractante peut toutefois refuser les effets de l’enregistrement international au motif que les reproductions figurant dans l’enregistrement international ne suffisent pas à divulguer pleinement le dessin ou modèle industriel.
 
-###### Règle 10 Spécimens du dessin industriel en cas de demande d’ajournement de la publication
+###### Règle 10 Spécimens du dessin industriel en cas de demande d’ajournement<br>de la publication
 
 1) [*Nombre de spécimens*] Lorsqu’une demande internationale régie exclusivement par l’Acte de 1999 contient une demande d’ajournement de la publication en ce qui concerne un dessin industriel (bidimensionnel) et que, au lieu d’être accompagnée des reproductions visées à la règle 9, elle est accompagnée de spécimens du dessin industriel, elle doit être accompagnée du nombre ci‑après de spécimens:
 
@@ -249,7 +231,7 @@ Les communications adressées au Bureau international doivent être effectuées 
   - ii) pour les parties contractantes dont l’Office effectue un examen quant au fond qui n’est pas un examen de nouveauté: niveau deux;
   - iii) pour les parties contractantes dont l’Office effectue un examen quant au fond, y compris un examen d’office quant à la nouveauté ou un examen de nouveauté à la suite d’une opposition formée par des tiers: niveau trois.
 - c) i) Toute partie contractante dont la législation l’habilite à appliquer les niveaux deux ou trois visés au sous-alinéa b) peut, dans une déclaration, notifier ce fait au Directeur général. Une partie contractante peut aussi préciser, dans sa déclaration, qu’elle opte pour l’application du niveau deux, même si sa législation l’habilite à appliquer le niveau trois.
-  - ii) Toute déclaration visée au point i) prend effet trois mois après sa réception par le Directeur général ou à toute date ultérieure indiquée dans la déclaration. Elle peut aussi être retirée en tout temps par notification adressée au Directeur général; dans ce cas, le retrait prend effet un mois après sa réception par le Directeur général ou à toute date ultérieure indiquée dans la notification. En l’absence d’une telle déclaration ou lorsque la déclaration a été retirée, le niveau un est réputé être le niveau applicable à la taxe de désignation standard pour ladite partie contractante.[^5]
+  - ii) Toute déclaration visée au point i) prend effet trois mois après sa réception par le Directeur général ou à toute date ultérieure indiquée dans la déclaration. Elle peut aussi être retirée en tout temps par notification adressée au Directeur général; dans ce cas, le retrait prend effet un mois après sa réception par le Directeur général ou à toute date ultérieure indiquée dans la notification. En l’absence d’une telle déclaration ou lorsque la déclaration a été retirée, le niveau un est réputé être le niveau applicable à la taxe de désignation standard pour ladite partie contractante.[^6]
 
 2) [*Date à laquelle les taxes doivent être payées*] Les taxes visées à l’al. 1) doivent, sous réserve de l’al. 3), être payées au moment du dépôt de la demande internationale, à l’exception de la taxe de publication qui, lorsque la demande internationale contient une demande d’ajournement de la publication, peut être payée postérieurement conformément à la règle 16.3) a).
 
@@ -266,7 +248,7 @@ Les communications adressées au Bureau international doivent être effectuées 
 
 2) [*Taxe de transmission*] Un Office qui exige une taxe de transmission, comme le prévoit l’art. 4.2) de l’Acte de 1999, notifie au Bureau international le montant de cette taxe, qui ne devrait pas dépasser les coûts administratifs correspondant à la réception et à la transmission de la demande internationale, ainsi que sa date d’exigibilité.
 
-3) [*Date de dépôt d’une demande internationale déposée indirectement*] Sous réserve de la règle 14.2), la date de dépôt d’une demande internationale déposée par l’intermédiaire d’un Office est:
+3) [*Date de dépôt d’une demande internationale déposée indirectement*] Sous réserve de la règle 14.2), la date de dépôt d’une demande internationale déposée par l’intermédiaire d’un Office est
 
 - i) lorsque la demande internationale est régie exclusivement par l’Acte de 1999, la date à laquelle cet Office a reçu la demande internationale, à condition que celle-ci soit reçue par le Bureau international dans un délai d’un mois à compter de cette date;
 - ii) dans tous les autres cas, la date à laquelle le Bureau international reçoit la demande internationale.
@@ -277,15 +259,15 @@ Les communications adressées au Bureau international doivent être effectuées 
 
 1) [*Délai pour corriger les irrégularités*] Si le Bureau international constate que la demande internationale ne remplit pas, au moment de sa réception par le Bureau international, les conditions requises, il invite le déposant à la régulariser dans un délai de trois mois à compter de la date de l’invitation adressée par le Bureau international.
 
-2) [*Irrégularités entraînant le report de la date de dépôt de la demande internatio**nale*] Lorsque, à la date à laquelle elle est reçue par le Bureau international, la demande internationale comporte une irrégularité qui est prescrite comme une irrégularité entraînant le report de la date de dépôt de la demande internationale, la date de dépôt est la date à laquelle la correction de cette irrégularité est reçue par le Bureau international. Les irrégularités qui sont prescrites comme des irrégularités entraînant le report de la date de dépôt de la demande internationale sont les suivantes:
+2) [^7] [*Irrégularités entraînant le report de la date de dépôt de la demande internatio**nale*] Lorsque, à la date à laquelle elle est reçue par le Bureau international, la demande internationale comporte une irrégularité qui est prescrite comme une irrégularité entraînant le report de la date de dépôt de la demande internationale, la date de dépôt est la date à laquelle la correction de cette irrégularité est reçue par le Bureau international. Les irrégularités qui sont prescrites comme des irrégularités entraînant le report de la date de dépôt de la demande internationale sont les suivantes:
 
-- a) la demande internationale n’est pas rédigée dans la langue prescrite ou dans l’une des langues prescrites;
+- a) la demande internationale n’est pas rédigée dans l’une des langues prescrites;
 - b)
   l’un des éléments suivants ne figure pas dans la demande internationale:
-  - i) l’indication expresse ou implicite selon laquelle il est demandé un enregistrement international en vertu de l’Acte de 1999, de l’Acte de 1960 ou de l’Acte de 1934;
-  - ii) des indications permettant d’établir l’identité du déposant;
-  - iii) des indications suffisantes pour permettre d’entrer en relations avec le déposant ou son mandataire éventuel;
-  - iv) une reproduction ou, conformément à l’art. 5.1) iii) de l’Acte de 1999, un spécimen de chaque dessin ou modèle industriel faisant l’objet de la demande internationale;
+  - i) l’indication expresse ou implicite selon laquelle il est demandé un enregistrement international en vertu de l’Acte de 1999 ou de l’Acte de 1960,
+  - ii) des indications permettant d’établir l’identité du déposant,
+  - iii) des indications suffisantes pour permettre d’entrer en relations avec le déposant ou son mandataire éventuel,
+  - iv) une reproduction ou, conformément à l’art. 5.1)iii) de l’Acte de 1999, un spécimen de chaque dessin ou modèle industriel faisant l’objet de la demande internationale,
   - v) la désignation d’au moins une Partie contractante.
 
 3) [*Demande internationale réputée abandonnée; remboursement des taxes*] Lorsqu’une irrégularité, autre qu’une irrégularité visée à l’art. 8.2) b) de l’Acte de 1999, n’est pas corrigée dans le délai visé à l’al. 1), la demande internationale est réputée abandonnée et le Bureau international rembourse les taxes payées pour cette demande, après déduction d’un montant correspondant à la taxe de base.
@@ -322,13 +304,13 @@ Les communications adressées au Bureau international doivent être effectuées 
 
 ###### Règle 17 Publication de l’enregistrement international
 
-1) [*Date de la publication*] L’enregistrement international est publié:
+1) [*Date de la publication*] L’enregistrement international est publié
 
 - i) lorsque le déposant le demande, immédiatement après l’enregistrement,
 - ii) lorsque l’ajournement de la publication a été demandé et que cette demande a été prise en compte, immédiatement après la date à laquelle la période d’ajournement a expiré ou est considérée comme ayant expiré,
 - iii) dans tous les autres cas, six mois après la date de l’enregistrement international ou dès que possible après cette date.
 
-2) [*Contenu de la publication*] La publication de l’enregistrement international dans le bulletin doit contenir:
+2) [*Contenu de la publication*] La publication de l’enregistrement international dans le bulletin doit contenir
 
 - i) les données inscrites au registre international;
 - ii) la ou les reproductions du dessin ou modèle industriel;
@@ -342,16 +324,14 @@ Les communications adressées au Bureau international doivent être effectuées 
 
 - a) Le délai prescrit pour la notification d’un refus des effets d’un enregistrement international conformément à l’art. 12.2) de l’Acte de 1999 ou à l’art. 8.1) de l’Acte de 1960 est de six mois à compter de la publication de l’enregistrement international telle que prévue à la règle 26.3).
 - b) Nonobstant le sous-al. a), toute Partie contractante dont l’Office est un Office procédant à un examen, ou dont la législation prévoit la possibilité de former opposition à l’octroi de la protection, peut, dans une déclaration, notifier au Directeur général que, lorsqu’elle est désignée en vertu de l’Acte de 1999, le délai de six mois mentionné dans ledit sous-alinéa est remplacé par un délai de 12 mois.
-- c)
-  Dans la déclaration visée au sous‑al. b), il peut aussi être indiqué que l’enregistrement international produira les effets mentionnés à l’art. 14.2) a) de l’Acte de 1999 au plus tard:
+- c) Dans la déclaration visée au sous‑al. b), il peut aussi être indiqué que l’enregistrement international produira les effets mentionnés à l’art. 14.2) a) de l’Acte de 1999 au plus tard
   - i) à un moment, précisé dans la déclaration, qui pourra être postérieur à la date visée audit article mais pas de plus de six mois, ou
   - ii) au moment où la protection est octroyée conformément à la législation de la Partie contractante, lorsque la communication, dans le délai applicable en vertu du sous‑al. a) ou b), d’une décision relative à l’octroi de la protection a été involontairement omise; dans ce cas, l’Office de la Partie contractante concernée notifie ce fait au Bureau international et s’efforce de communiquer sans délai la décision au titulaire de l’enregistrement international concerné.
 
 2) [*Notification de refus*]
 
 - a) La notification de tout refus doit se rapporter à un seul enregistrement international, être datée et être signée par l’Office qui la fait.
-- b)
-  La notification doit contenir ou indiquer:
+- b) La notification doit contenir ou indiquer
   - i) l’Office qui fait la notification,
   - ii) le numéro de l’enregistrement international,
   - iii) tous les motifs sur lesquels le refus est fondé, accompagnés d’un renvoi aux dispositions essentielles correspondantes de la loi,
@@ -365,8 +345,7 @@ Les communications adressées au Bureau international doivent être effectuées 
 4) [*Notification de retrait d’un refus*]
 
 - a) Toute notification de retrait d’un refus doit se rapporter à un seul enregistrement international, être datée et être signée par l’Office qui la fait.
-- b)
-  La notification doit contenir ou indiquer:
+- b) La notification doit contenir ou indiquer
   - i) l’Office qui fait la notification,
   - ii) le numéro de l’enregistrement international,
   - iii) si le retrait ne concerne pas tous les dessins ou modèles auxquels le refus s’appliquait, ceux qu’il concerne ou ne concerne pas, et
@@ -376,7 +355,7 @@ Les communications adressées au Bureau international doivent être effectuées 
 
 6) [*Transmission de copies des notifications*] Le Bureau international transmet au titulaire une copie des notifications reçues en vertu de l’al. 1) c) ii), 2) ou 4).
 
-###### Règle 18<sup>bis</sup>[^6] Déclaration d’octroi de la protection
+###### Règle 18<sup>bis</sup>[^8] Déclaration d’octroi de la protection
 
 1) [*Déclaration d’octroi de la protection lorsque aucune notification de refus provisoire n’a été communiquée*]
 
@@ -403,14 +382,13 @@ Les communications adressées au Bureau international doivent être effectuées 
 
 1) [*Notification non considérée comme telle*]
 
-- a)
-  Une notification de refus n’est pas considérée comme telle par le Bureau international et n’est pas inscrite au registre international:
+- a) Une notification de refus n’est pas considérée comme telle par le Bureau international et n’est pas inscrite au registre international
   - i) si elle n’indique pas le numéro de l’enregistrement international correspondant, à moins que d’autres indications figurant dans la notification permettent d’identifier cet enregistrement,
   - ii) si elle n’indique aucun motif de refus, ou
   - iii) si elle est adressée au Bureau international après l’expiration du délai applicable en vertu de la règle 18.1).
 - b) Lorsque le sous‑al. a) s’applique, le Bureau international, sauf s’il ne peut pas identifier l’enregistrement international concerné, transmet une copie de la notification au titulaire, informe en même temps le titulaire et l’Office qui a envoyé la notification de refus que celle‑ci n’est pas considérée comme telle par le Bureau international et n’a pas été inscrite au registre international, et en indique les raisons.
 
-2) [*Notification irrégulière*] Si la notification de refus:
+2) [*Notification irrégulière*] Si la notification de refus
 
 - i) n’est pas signée au nom de l’Office qui a communiqué le refus, ou ne remplit pas les conditions fixées en vertu de la règle 2,
 - ii) ne satisfait pas, le cas échéant, aux exigences de la règle 18.2) b) iv),
@@ -421,7 +399,7 @@ le Bureau international inscrit toutefois le refus au registre international et 
 
 ###### Règle 20 Invalidation dans des Parties contractantes désignées
 
-1) [*Contenu de la notification d’invalidation*] Lorsque les effets d’un enregistrement international sont invalidés dans une Partie contractante désignée et que l’invalidation ne peut plus faire l’objet d’un réexamen ou d’un recours, l’Office de la Partie contractante dont l’autorité compétente a prononcé l’invalidation notifie, lorsqu’il en a connaissance, ce fait au Bureau international. La notification doit indiquer:
+1) [*Contenu de la notification d’invalidation*] Lorsque les effets d’un enregistrement international sont invalidés dans une Partie contractante désignée et que l’invalidation ne peut plus faire l’objet d’un réexamen ou d’un recours, l’Office de la Partie contractante dont l’autorité compétente a prononcé l’invalidation notifie, lorsqu’il en a connaissance, ce fait au Bureau international. La notification doit indiquer
 
 - i) l’autorité qui a prononcé l’invalidation,
 - ii) le fait que l’invalidation ne peut plus faire l’objet d’un recours,
@@ -437,18 +415,16 @@ le Bureau international inscrit toutefois le refus au registre international et 
 
 1) [*Présentation de la demande*]
 
-- a)
-  Une demande d’inscription doit être présentée au Bureau international sur le formulaire officiel approprié lorsque cette demande se rapporte à:
+- a) Une demande d’inscription doit être présentée au Bureau international sur le formulaire officiel approprié lorsque cette demande se rapporte à
   - i) un changement de titulaire de l’enregistrement international pour tout ou partie des dessins ou modèles industriels qui font l’objet de l’enregistrement international;
   - ii) un changement de nom ou d’adresse du titulaire;
   - iii) une renonciation à l’enregistrement international à l’égard d’une, de plusieurs ou de la totalité des Parties contractantes désignées;
   - iv) une limitation, à l’égard d’une, de plusieurs ou de la totalité des Parties contractantes désignées, portant sur une partie des dessins ou modèles industriels qui font l’objet de l’enregistrement international.
-- b)
-  La demande doit être présentée par le titulaire et signée par celui‑ci; toutefois, une demande d’inscription de changement de titulaire peut être présentée par le nouveau propriétaire, à condition qu’elle soit:
+- b) La demande doit être présentée par le titulaire et signée par celui‑ci; toutefois, une demande d’inscription de changement de titulaire peut être présentée par le nouveau propriétaire, à condition qu’elle soit
   - i) signée par le titulaire, ou
   - ii) signée par le nouveau propriétaire et accompagnée d’une attestation établie par l’autorité compétente de la Partie contractante du titulaire selon laquelle le nouveau propriétaire semble être l’ayant cause du titulaire.
 
-2) [*Contenu de la demande*] La demande d’inscription d’une modification doit contenir ou indiquer, en sus de la modification demandée:
+2) [*Contenu de la demande*] La demande d’inscription d’une modification doit contenir ou indiquer, en sus de la modification demandée,
 
 - i) le numéro de l’enregistrement international concerné,
 - ii) le nom du titulaire, sauf lorsque la modification porte sur le nom ou l’adresse du mandataire,
@@ -476,7 +452,7 @@ le Bureau international inscrit toutefois le refus au registre international et 
 
 1) [*Rectification*] Si le Bureau international, agissant d’office ou sur demande du titulaire, considère que le registre international contient une erreur relative à un enregistrement international, il modifie le registre et informe le titulaire en conséquence.
 
-2) [*Refus des effets de la rectification*] L’Office de toute Partie contractante désignée a le droit de déclarer, dans une notification adressée au Bureau international, qu’il refuse de reconnaître les effets de la rectification. Les règles 18 à 19 s’appliquent *mu**tatis mutandis*.[^7]
+2) [^9] [*Refus des effets de la rectification*] L’Office de toute Partie contractante désignée a le droit de déclarer, dans une notification adressée au Bureau international, qu’il refuse de reconnaître les effets de la rectification. Les règles 18 à 19 s’appliquent *mu**tatis mutandis*.
 
 # Chapitre 5 Renouvellements
 
@@ -499,8 +475,7 @@ Six mois avant l’expiration d’une période de cinq ans, le Bureau internatio
 
 2) [*Précisions supplémentaires*]
 
-- a)
-  Lorsque le titulaire ne souhaite pas renouveler l’enregistrement international:
+- a) Lorsque le titulaire ne souhaite pas renouveler l’enregistrement international
   - i) à l’égard d’une Partie contractante désignée, ou
   - ii) à l’égard de l’un quelconque des dessins ou modèles industriels qui font l’objet de l’enregistrement international, le paiement des taxes requises doit être accompagné d’une déclaration indiquant la Partie contractante ou les numéros des dessins ou modèles industriels pour lesquels l’enregistrement international ne doit pas être renouvelé.
 - b) Lorsque le titulaire souhaite renouveler l’enregistrement international à l’égard d’une Partie contractante désignée nonobstant le fait que la durée maximale de protection des dessins ou modèles industriels dans cette Partie contractante a expiré, le paiement des taxes requises, y compris la taxe de désignation standard ou la taxe de désignation individuelle, selon le cas, pour cette Partie contractante, doit être accompagné d’une déclaration selon laquelle le renouvellement de l’enregistrement international doit être inscrit au registre international à l’égard de cette Partie contractante.
@@ -522,7 +497,7 @@ Six mois avant l’expiration d’une période de cinq ans, le Bureau internatio
 
 ###### Règle 26 Bulletin
 
-1) [*Informations concernant les enregistrements internationaux*] Le Bureau international publie dans le bulletin les données pertinentes relatives:
+1) [^10] [*Informations concernant les enregistrements internationaux*] Le Bureau international publie dans le bulletin les données pertinentes relatives:
 
 - i) aux enregistrements internationaux, conformément à la règle 17;
 - ii) aux refus, en indiquant s’il y a une possibilité de réexamen ou de recours, mais sans publier les motifs de refus, et aux autres communications inscrites en vertu des règles 18.5) et 18<sup>bis</sup>*.*3);
@@ -530,26 +505,26 @@ Six mois avant l’expiration d’une période de cinq ans, le Bureau internatio
 - iv) aux changements de titulaire, modifications du nom ou de l’adresse du titulaire, renonciations et limitations inscrits en vertu de la règle 21;
 - v) aux rectifications effectuées en vertu de la règle 22;
 - vi) aux renouvellements inscrits en vertu de la règle 25.1);
-- vii) aux enregistrements internationaux qui n’ont pas été renouvelés.[^8]
+- vii) aux enregistrements internationaux qui n’ont pas été renouvelés.
 
 2) [*Informations concernant les déclarations; autres informations*] Le Bureau international publie dans le bulletin toute déclaration faite par une Partie contractante en vertu de l’Acte de 1999, de l’Acte de 1960 ou du présent règlement d’exécution ainsi que la liste des jours où il est prévu que le Bureau international ne sera pas ouvert au public pendant l’année civile en cours et l’année suivante.
 
-3) [*Mode de publication du Bulletin*] Le Bulletin visé à la règle 1.1) x) est publié sur le site Internet de l’Organisation. La date à laquelle chaque numéro du Bulletin est publié sur ce site est communiquée électroniquement par le Bureau international à l’Office de chaque Partie contractante. Cette communication est réputée remplacer l’envoi du Bulletin visé à l’art. 10.3) b) de l’Acte de 1999 et à l’art. 6.3) b) de l’Acte de 1960, et, aux fins de l’art. 8.2) de l’Acte de 1960, le Bulletin est réputé être reçu par chaque Office concerné à la date de ladite communication.
+3) [^11] [*Mode de publication du bulletin*] Le bulletin est publié sur le site Internet de l’Organisation. La date à laquelle chaque numéro du bulletin est publié sur ce site est communiquée électroniquement par le Bureau international à l’Office de chaque Partie contractante. Cette communication est réputée remplacer l’envoi du bulletin visé à l’art. 10.3)b) de l’Acte de 1999 et à l’art. 6.3)b) de l’Acte de 1960, et, aux fins de l’art. 8.2) de l’Acte de 1960, le bulletin est réputé être reçu par chaque Office concerné à la date de ladite communication.
 
 # Chapitre 7 Taxes
 
 ###### Règle 27 Montants et paiement des taxes
 
-1) [*Montants des taxes*] Les montants des taxes dues en vertu de l’Acte de 1999, de l’Acte de 1960, de l’Acte de 1934 et du présent règlement d’exécution, autres que la taxe de désignation individuelle visée à la règle 12.1) a) iii), sont indiqués dans le barème des taxes qui est annexé au présent règlement d’exécution et en fait partie intégrante.
+1) [^12] [*Montants des taxes*] Les montants des taxes dues en vertu de l’Acte de 1999, de l’Acte de 1960 et du présent règlement d’exécution, autres que la taxe de désignation individuelle visée à la règle 12.1)a)iii), sont indiqués dans le barème des taxes qui est annexé au présent règlement d’exécution et en fait partie intégrante.
 
 2) [*Paiement*]
 
 - a) Sous réserve du sous‑al. b) et de la règle 12.3 c), les taxes sont payées directement au Bureau international.
-- b) Lorsque la demande internationale est déposée par l’intermédiaire de l’Office de la Partie contractante du déposant, les taxes qui doivent être payées en relation avec cette demande peuvent l’être par l’intermédiaire de cet Office si celui‑ci accepte de les percevoir et de les transférer et que le déposant ou le titulaire le souhaite. Tout Office qui accepte de percevoir et de transférer lesdites taxes notifie ce fait au Directeur général.
+- b) Lorsque la demande internationale est déposée par l’intermédiaire de l’Office de la Partie contractante du déposant, les taxes qui doivent être payées en relation avec cette demande peuvent l’être par l’intermédiaire de<br> cet Office si celui‑ci accepte de les percevoir et de les transférer et que le déposant ou le titulaire le souhaite. Tout Office qui accepte de percevoir et de transférer lesdites taxes notifie ce fait au Directeur général.
 
 3) [*Modes de paiement*] Les taxes sont payées au Bureau international conformément aux instructions administratives.
 
-4) [*Indications accompagnant le paiement*] Lors du paiement d’une taxe au Bureau international, il y a lieu d’indiquer:
+4) [*Indications accompagnant le paiement*] Lors du paiement d’une taxe au Bureau international, il y a lieu d’indiquer,
 
 - i) avant l’enregistrement international, le nom du déposant, le dessin ou modèle industriel concerné et l’objet du paiement;
 - ii) après l’enregistrement international, le nom du titulaire, le numéro de l’enregistrement international concerné et l’objet du paiement.
@@ -580,48 +555,9 @@ Six mois avant l’expiration d’une période de cinq ans, le Bureau internatio
 
 Toute taxe de désignation standard ou toute taxe de désignation individuelle payée au Bureau international à l’égard d’une Partie contractante est créditée sur le compte de cette Partie contractante auprès du Bureau international au cours du mois qui suit celui de l’inscription de l’enregistrement international ou du renouvellement pour lequel cette taxe a été payée ou, en ce qui concerne la seconde partie de la taxe de désignation individuelle, dès sa réception par le Bureau international.
 
-# Chapitre 8 Demandes internationales régies exclusivement ou partiellement<br>par l’acte de 1934 et enregistrements internationaux qui en sont issus
+# Chapitre 8 ...
 
-###### Règle 30 Applicabilité du présent règlement d’exécution aux demandes<br>internationales régies exclusivement par l’Acte de 1934 et<br>aux enregistrements internationaux qui en sont issus
-
-1) [*Principe général*] Sauf indication contraire et sous réserve du par. 2), le présent règlement d’exécution est applicable aux demandes internationales régies exclusivement par l’Acte de 1934 et aux enregistrements internationaux qui en sont issus.
-
-2) [*Exceptions*]
-
-- a) Nonobstant la règle 6, toute demande internationale régie exclusivement par l’Acte de 1934 doit être rédigée en français. Toute communication concernant cette demande internationale ou l’enregistrement international qui en est issu doit être rédigée en français.
-- b) Nonobstant la règle 7.5) a), une description de la reproduction ou des éléments caractéristiques des dessins ou modèles industriels et l’identité du créateur des dessins ou modèles industriels ne peuvent pas être incluses dans une demande internationale régie exclusivement par l’Acte de 1934.
-- c) Nonobstant la règle 7.5) e), l’ajournement de la publication ne peut pas être demandé à l’égard d’une demande internationale régie exclusivement par l’Acte de 1934.
-- d) Nonobstant la règle 7.7), les dessins ou modèles industriels contenus dans une demande internationale régie exclusivement par l’Acte de 1934 peuvent appartenir à différentes classes de la classification internationale.
-- e) Nonobstant la règle 9.1), une demande internationale régie exclusivement par l’Acte de 1934 peut, au lieu de contenir des reproductions, être accompagnée de spécimens.
-- f) Nonobstant la règle 12.1) a), une demande internationale régie exclusivement par l’Acte de 1934 donne seulement lieu au paiement de la taxe de base visée à la règle 12.1) a) i).
-- g) Nonobstant la règle 15.1), les reproductions des dessins ou modèles industriels contenues dans une demande internationale régie exclusivement par l’Acte de 1934 ne sont pas inscrites au registre international.
-- h) Nonobstant la règle 17.1), un enregistrement international issu d’une demande internationale régie exclusivement par l’Acte de 1934 est publié immédiatement après l’enregistrement.
-- i) Nonobstant la règle 17.2) ii), les reproductions des dessins et modèles industriels contenues dans un enregistrement international issu d’une demande internationale régie exclusivement par l’Acte de 1934 ne sont pas publiées dans le Bulletin.
-- j)[^9] Nonobstant la règle 18, les effets d’un enregistrement international issu d’une demande internationale régie exclusivement par l’Acte de 1934 ne peuvent pas faire l’objet d’une notification de refus de protection.
-- k) Nonobstant la règle 21.3), un changement de titulaire n’est pas inscrit à l’égard d’une Partie contractante désignée en vertu de l’Acte de 1934 si, sur la base des indications visées à la règle 21.2) iv), l’Acte de 1934 cessait d’être applicable à l’égard de cette Partie contractante.
-- l) Nonobstant la règle 24.1) a), un enregistrement international issu d’une demande internationale régie exclusivement par l’Acte de 1934 est renouvelé moyennant seulement le paiement de la taxe de base visée à la règle 24.1) a) i).
-- m) Nonobstant la règle 24.2) b), un enregistrement international issu d’une demande internationale régie exclusivement par l’Acte de 1934 ne peut pas être renouvelé lorsque la durée de protection internationale de 15 ans visée à l’art. 7 de l’Acte de 1934 a expiré.
-- n) Le renouvellement d’un enregistrement international issu d’une demande internationale régie exclusivement par l’Acte de 1934, pour la seconde période de protection de 10 ans visée à l’art. 7 de l’Acte de 1934, peut être demandé au moment du dépôt de la demande internationale concernée. Dans ce cas, la taxe visée à la règle 24.1 a) i) doit être payée au moment du dépôt de ladite demande. A défaut, le Bureau international ne tient pas compte de la demande de renouvellement.
-
-3) [*Demandes internationales sous pli cacheté*]
-
-- a) Une demande internationale régie exclusivement par l’Acte de 1934 doit contenir, en plus des indications visées à la règle 7.3), une indication selon laquelle cette demande est faite sous pli ouvert ou sous pli cacheté.
-- b) A l’expiration de la première période de cinq ans de la protection internationale visée à l’art. 7 de l’Acte de 1934, tout enregistrement international qui a été fait sous pli cacheté est ouvert par le Bureau international Bureau au moment du renouvellement dudit enregistrement.
-
-###### Règle 31 Applicabilité du présent règlement d’exécution aux demandes<br>internationales régies partiellement par l’Acte de 1934 et<br>aux enregistrements internationaux qui en sont issus
-
-1) [*Principe général*] Le présent règlement d’exécution est applicable aux demandes internationales visées à la règle 1.1) xviii) à xx), et aux enregistrements internationaux qui en sont issus, sous réserve de l’al. 2).
-
-2) [*Exceptions*]
-
-- a) Nonobstant la règle 7.5) e), l’ajournement de la publication ne peut pas être demandé à l’égard d’une demande internationale visée à l’al. 1). Lorsque l’ajournement de la publication a été demandé et qu’une des Parties contractantes désignées dans la demande internationale a été désignée en vertu de l’Acte de 1934, le Bureau international notifie ce fait au déposant; si, dans un délai d’un mois à compter de la date de la notification adressée par le Bureau international, le déposant n’avise pas, par écrit, le Bureau international du retrait de la désignation de ladite Partie contractante, le Bureau international ne tient pas compte de la demande d’ajournement de la publication.
-- b) Nonobstant la règle 21.3), un changement de titulaire n’est pas inscrit à l’égard d’une Partie contractante désignée dans le cas où, sur la base des indications visées à la règle 21.2) iv), l’Acte de 1934 cesserait d’être applicable, ou deviendrait applicable, à l’égard de cette Partie contractante.
-- c)
-  A l’égard des Parties contractantes désignées en vertu de l’Acte de 1934 dans une demande internationale visée à l’al. 1), ou dans un enregistrement international qui en est issu:
-  - i) les taxes visées à la règle 12.1) a) ii) à iv) ne sont pas exigibles;
-  - ii)[^10] les effets de l’enregistrement international concerné ne peuvent pas faire l’objet d’une notification de refus de protection visée à la règle 18 ou d’une déclaration d’octroi de la protection visée à la règle 18<sup>bis</sup>;
-  - iii) les taxes de renouvellement visées à la règle 24.1) a) ii) et iii) ne sont pas exigibles;
-  - iv) l’enregistrement international concerné ne peut pas être renouvelé lorsque la durée de la protection internationale de 15 ans visée à l’art. 7 de l’Acte de 1934 a expiré, nonobstant la règle 24.2) b).
+## Règles 30 et 31[^13]
 
 # Chapitre 9 Dispositions diverses
 
@@ -667,7 +603,7 @@ Toute taxe de désignation standard ou toute taxe de désignation individuelle p
 - a) Les instructions administratives et toute modification qui leur est apportée sont publiées dans le bulletin.
 - b) Chaque publication précise la date à laquelle les dispositions publiées entrent en vigueur. Les dates peuvent être différentes pour des dispositions différentes, étant entendu qu’aucune disposition ne peut entrer en vigueur avant sa publication dans le bulletin.
 
-4) [*Divergence entre les instructions administratives et l’Acte de 1999, l’Acte de 1960, l’Acte de 1934 ou le présent règlement d’exécution*] En cas de divergence entre une disposition des instructions administratives, d’une part, et une disposition de l’Acte de 1999, de l’Acte de 1960, de l’Acte de 1934 ou du présent règlement d’exécution, d’autre part, c’est cette dernière qui prime.
+4) [^14] [*Divergence entre les instructions administratives et l’Acte de 1999, l’Acte de 1960 ou le présent règlement d’exécution*] En cas de divergence entre une disposition des instructions administratives, d’une part, et une disposition de l’Acte de 1999, de l’Acte de 1960 ou du présent règlement d’exécution, d’autre part, c’est cette dernière qui prime.
 
 ###### Règle 35 Déclarations faites par les Parties contractantes à l’Acte de 1999
 
@@ -681,27 +617,40 @@ Toute taxe de désignation standard ou toute taxe de désignation individuelle p
 
 2) [*Durée maximum de protection*] Chaque Partie contractante à l’Acte de 1960 notifie au Directeur général, dans une déclaration, la durée maximale de protection prévue dans sa législation.
 
-3) [*Moment auquel les déclarations peuvent être faites*] Toute déclaration selon les al. 1) et 2) peut être faite:
+3) [*Moment auquel les déclarations peuvent être faites*] Toute déclaration selon les al. 1) et 2) peut être faite
 
 - i) au moment du dépôt d’un instrument visé à l’art. 26.2) de l’Acte de 1960, auquel cas elle prend effet à la date à laquelle l’Etat ayant fait la déclaration devient lié par le présent Acte, ou
 - ii) après le dépôt d’un instrument visé à l’art. 26.2) de l’Acte de 1960, auquel cas elle prend effet un mois après la date de sa réception par le Directeur général ou à toute date ultérieure qui y est indiquée mais ne s’applique qu’aux enregistrements internationaux dont la date est identique ou postérieure à la date à laquelle elle a pris effet.
 
+###### Règle 37[^15] Dispositions transitoires
+
+1) [*Disposition transitoire relative à l’Acte de 1934*]
+
+- a)
+  Aux fins de la présente disposition:
+  - i) «Acte de 1934» s’entend de l’acte signé à Londres le 2 juin 1934 de l’Arrangement de La Haye;
+  - ii) «Partie contractante désignée en vertu de l’Acte de 1934» s’entend d’une Partie contractante inscrite en tant que telle au registre international;
+  - iii) une référence aux expressions «demande internationale» ou «enregistrement international» est réputée inclure, le cas échéant, une référence à l’expression «dépôt international» visée à l’Acte de 1934.
+- b) Le Règlement d’exécution commun à l’Acte de 1999, l’Acte de 1960 et l’Acte de 1934 de l’Arrangement de La Haye tel qu’il était applicable avant le 1<sup>er</sup> janvier 2010 reste applicable à l’égard d’une demande internationale déposée avant cette date et encore en instance à cette date, et à l’égard de toute Partie contractante désignée en vertu de l’Acte de 1934 dans un enregistrement international issu d’une demande internationale déposée avant cette date.
+
+2) [*Disposition transitoire relative aux langues*] La règle 6 telle qu’elle était applicable avant le 1<sup>er</sup> avril 2010 reste applicable à l’égard d’une demande internationale déposée avant cette date et de l’enregistrement international qui en est issu.
+
 Barème des taxes
 
-(en vigueur le 1<sup>er</sup> janvier 2009)
+(en vigueur le 1<sup>er</sup> janvier 2010)
 
-I. Demandes internationales régies exclusivement ou partiellement par l’Acte de 1960 ou par l’Acte de 1999
+I. Demandes internationales
 
-|  |  |  | Francs suisses |  |  |
+|  | Francs suisses |  |  |  |  |
 |---|---|---|---|---|---|
-| 1. | Taxe de base[^11]* |  |  |  |  |
+| 1. | Taxe de base[^16]* |  |  |  |  |
 |  | 1.1 | Pour un dessin ou modèle |  | 397.– |  |
 |  | 1.2 | Pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale |  | 19.– |  |
 | 2. | Taxe de publication<sup>*</sup> |  |  |  |  |
 |  | 2.1 | Pour chaque reproduction à publier |  | 17.– |  |
 |  | 2.2 | Pour chaque page, en sus de la première, sur laquelle sont présentées une ou plusieurs reproductions (lorsque les reproductions sont présentées sur papier) |  | 150.– |  |
 | 3. | Taxe supplémentaire lorsque la description excède 100 mots <br>(par mot au-delà du 100<sup>e</sup>)<sup>*</sup> |  | 2.– |  |  |
-| 4. | Taxe de désignation standard[^12]** |  |  |  |  |
+| 4. | Taxe de désignation standard[^17]** |  |  |  |  |
 |  | 4.1 | Lorsque le niveau un s’applique: |  |  |  |
 |  |  | 4.1.1 | Pour un dessin ou modèle |  | 42.– |
 |  |  | 4.1.2 | Pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale |  | 2.– |
@@ -711,15 +660,12 @@ I. Demandes internationales régies exclusivement ou partiellement par l’Acte 
 |  | 4.3 | Lorsque le niveau trois s’applique: |  |  |  |
 |  |  | 4.3.1 | Pour un dessin ou modèle |  | 90.– |
 |  |  | 4.3.2 | Pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale |  | 50.– |
-| 5. | Taxe de désignation individuelle (le montant de la taxe de désignation individuelle est fixé par chaque Partie contractante concernée)[^13]*** |  |  |  |  |
+| 5. | Taxe de désignation individuelle (le montant de la taxe de désignation individuelle est fixé par chaque Partie contractante concernée)[^18]*** |  |  |  |  |
 
-II. Demandes internationales régies exclusivement par l’Acte de 1934
+II. ...
 
-| 6. | Taxe de base |  |  |  |
+| 6. ... |  |  |  |  |
 |---|---|---|---|---|
-|  | 6.1 | Pour un dessin ou modèle |  | 216.– |
-|  | 6.2 | Pour deux à 50 dessins ou modèles inclus dans la même demande internationale |  | 432.– |
-|  | 6.3 | Pour 51 à 100 dessins ou modèles inclus dans la même demande internationale |  | 638.– |
 
 III. Renouvellement d’un enregistrement international issu d’une demande internationale régie exclusivement ou partiellement par l’Acte de 1960 ou par l’Acte de 1999
 
@@ -731,16 +677,13 @@ III. Renouvellement d’un enregistrement international issu d’une demande int
 |  | 8.1 | Pour un dessin ou modèle |  | 21.– |
 |  | 8.2 | Pour chaque dessin ou modèle supplémentaire compris dans le même enregistrement<br>international |  | 1.– |
 | 9. | Taxe de désignation individuelle (le montant de la taxe de désignation individuelle est fixé par chaque Partie contractante concernée) |  |  |  |
-| 10. | Surtaxe (délai de grâce) |  | **[^14] |  |
+|  | Francs suisses |  |  |  |
+| 10. | Surtaxe (délai de grâce) |  | [^19]**** |  |
 
-IV. Renouvellement d’un enregistrement international issu d’une demande internationale régie exclusivement par l’Acte de 1934
+IV. ...
 
-| 11. | Taxe de base |  |  |  |
-|---|---|---|---|---|
-|  | 11.1 | Pour un dessin ou modèle |  | 422.– |
-|  | 11.2 | Pour deux à 50 dessins ou modèles compris dans le même enregistrement international |  | 844.– |
-|  | 11.3 | Pour 51 à 100 dessins ou modèles compris dans le même enregistrement international |  | 1236.– |
-| 12. | Surtaxe (délai de grâce) |  | **<sup>5</sup> |  |
+| 11. et 12. ... |  |  |  |
+|---|---|---|---|
 
 V. Inscriptions diverses
 
@@ -772,17 +715,22 @@ VI. Informations concernant les enregistrements internationaux publiés
 |  | 22.2 | Pour chaque enregistrement international trouvé en sus du premier |  | 10.– |
 | 23. | Surtaxe pour la communication d’extraits, de copies, de renseignements ou de rapports de recherche par télécopie (par page) |  | 4.– |  |
 
-[^1]: RS 0.232.121.4
-[^2]: RS 0.232.121.2
-[^3]: RS 0.232.121.1
-[^4]: Cette disposition se justifie par le fait que, dans la version anglaise des textes, la terminologie utilisée à l’égard des concepts concernés est différente selon l’Acte de 1999 d’une part, et les Actes de 1960 et de 1934 d’autre part (respectivement, «applicant» et «holder», et «depositor» et «owner»).
-[^5]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 3 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2025 422).
-[^6]: Introduit par la D de l’Ass. de l’Union de la Haye du 30 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2011 963).
-[^7]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 30 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2011 963).
-[^8]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 30 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2011 963).
+[^1]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 1er oct. 2009, en vigueur depuis le 1er janv. 2010 (RO 2011 969).
+[^2]: RS 0.232.121.4
+[^3]: RS 0.232.121.2
+[^4]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 1er oct. 2009, en vigueur depuis le 1er janv. 2010 (RO 2011 969).
+[^5]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 1er oct. 2009, en vigueur depuis le 1er janv. 2010 (RO 2011 969).
+[^6]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 3 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2025 422).
+[^7]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 1er oct. 2009, en vigueur depuis le 1er janv. 2010 (RO 2011 969).
+[^8]: Introduit par la D de l’Ass. de l’Union de la Haye du 30 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2011 963).
 [^9]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 30 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2011 963).
 [^10]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 30 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2011 963).
-[^11]: * Pour les demandes internationales déposées par des déposants dont le droit à cet égard découle exclusivement d’un rattachement à un pays de la catégorie des pays les moins avancés (PMA), conformément à la liste établie par l’Organisation des Nations Unies, ou à une organisation intergouvernementale dont la majorité des États membres sont des PMA, les taxes à l’intention du Bureau international sont ramenées à 10 % du montant prescrit (arrondi au nombre entier le plus proche). Cette réduction s’applique également à l’égard d’une demande internationale déposée par un déposant dont le droit à cet égard ne découle pas exclusivement d’un rattachement à une telle organisation intergouvernementale, pour autant que tout autre droit du déposant à cet égard découle d’un rattachement à une partie contractante qui appartient à la catégorie des PMA ou, à défaut, qui est un État membre de cette organisation intergouvernementale et que, dans ce cas, la demande internationale soit régie exclusivement par l’Acte de 1999. En cas de pluralité de déposants, chacun d’entre eux doit satisfaire à ces critères. – Lorsque cette réduction de taxe s’applique, la taxe de base s’établit à 40 francs suisses (pour un dessin ou modèle) et à 2 francs suisses (pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale), la taxe de publication s’établit à 2 francs suisses pour chaque reproduction et à 15 francs suisses pour chaque page, en sus de la première, sur laquelle sont présentées une ou plusieurs reproductions, et la taxe supplémentaire lorsque la description excède 100 mots s’établit à 1 franc suisse par groupe de cinq mots au‑delà du 100e.
-[^12]: ** Pour les demandes internationales déposées par des déposants dont le droit à cet égard découle exclusivement d’un rattachement à un pays de la catégorie des pays les moins avancés (PMA), conformément à la liste établie par l’Organisation des Nations Unies, ou à une organisation intergouvernementale dont la majorité des États membres sont des PMA, les taxes standard sont ramenées à 10 % du montant prescrit (arrondi au nombre entier le plus proche). Cette réduction s’applique également à l’égard d’une demande internationale déposée par un déposant dont le droit à cet égard ne découle pas exclusivement d’un rattachement à une telle organisation intergouvernementale, pour autant que tout autre droit du déposant à cet égard découle d’un rattachement à une partie contractante qui appartient à la catégorie des PMA ou, à défaut, qui est un État membre de cette organisation intergouvernementale et que, dans ce cas, la demande internationale soit régie exclusivement par l’Acte de 1999. En cas de pluralité de déposants, chacun d’entre eux doit satisfaire à ces critères. – Lorsque cette réduction de taxe s’applique, la taxe de désignation standard s’établit à 4 francs suisses (pour un dessin ou modèle) et à 1 franc suisse (pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale) pour le niveau un, à 6 francs suisses (pour un dessin ou modèle) et à 2 francs suisses (pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale) pour le niveau deux et à 9 francs suisses (pour un dessin ou modèle) et à 5 francs suisses (pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale) pour le niveau trois.
-[^13]: *** [Note de l’OMPI]: Recommandation adoptée par l’Assemblée de l’Union de La Haye: – «Les parties contractantes qui font, ou qui ont fait, la déclaration prévue à l’art. 7.2) de l’Acte de 1999 ou à la règle 36.1) du règlement d’exécution commun sont encouragées à indiquer, dans cette déclaration ou dans une nouvelle déclaration, que, pour les demandes internationales déposées par des déposants dont le droit à cet égard découle exclusivement d’un rattachement à un pays de la catégorie des pays les moins avancés, conformément à la liste établie par l’Organisation des Nations Unies, la taxe individuelle à payer pour leur désignation est ramenée à 10 % du montant normalement perçu (arrondi au nombre entier le plus proche). Ces parties contractantes sont en outre encouragées à indiquer que la réduction s’applique, pour autant que tout autre droit du déposant à cet égard découle d’un rattachement à une partie contractante qui appartient à la catégorie des pays les moins avancés ou, à défaut, qui est un État membre de cette organisation intergouvernementale et que, dans ce cas, la demande internationale soit régie exclusivement par l’Acte de 199».
-[^14]: 50 % de la taxe de base de renouvellement
+[^11]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 1er oct. 2009, en vigueur depuis le 1er janv. 2010 (RO 2011 969).
+[^12]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 1er oct. 2009, en vigueur depuis le 1er janv. 2010 (RO 2011 969).
+[^13]: Abrogées par la D de l’Ass. de l’Union de la Haye du 1er oct. 2009, avec effet au 1er janv. 2010 (RO 2011 969).
+[^14]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 1er oct. 2009, en vigueur depuis le 1er janv. 2010 (RO 2011 969).
+[^15]: Introduite par la D de l’Ass. de l’Union de la Haye du 1er oct. 2009, en vigueur depuis le 1er janv. 2010 (RO 2011 969).
+[^16]: * Pour les demandes internationales déposées par des déposants dont le droit à cet égard découle exclusivement d’un rattachement à un pays de la catégorie des pays les moins avancés (PMA), conformément à la liste établie par l’Organisation des Nations Unies, ou à une organisation intergouvernementale dont la majorité des États membres sont des PMA, les taxes à l’intention du Bureau international sont ramenées à 10 % du montant prescrit (arrondi au nombre entier le plus proche). Cette réduction s’applique également à l’égard d’une demande internationale déposée par un déposant dont le droit à cet égard ne découle pas exclusivement d’un rattachement à une telle organisation intergouvernementale, pour autant que tout autre droit du déposant à cet égard découle d’un rattachement à une partie contractante qui appartient à la catégorie des PMA ou, à défaut, qui est un État membre de cette organisation intergouvernementale et que, dans ce cas, la demande internationale soit régie exclusivement par l’Acte de 1999. En cas de pluralité de déposants, chacun d’entre eux doit satisfaire à ces critères. – Lorsque cette réduction de taxe s’applique, la taxe de base s’établit à 40 francs suisses (pour un dessin ou modèle) et à 2 francs suisses (pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale), la taxe de publication s’établit à 2 francs suisses pour chaque reproduction et à 15 francs suisses pour chaque page, en sus de la première, sur laquelle sont présentées une ou plusieurs reproductions, et la taxe supplémentaire lorsque la description excède 100 mots s’établit à 1 franc suisse par groupe de cinq mots au‑delà du 100e.
+[^17]: ** Pour les demandes internationales déposées par des déposants dont le droit à cet égard découle exclusivement d’un rattachement à un pays de la catégorie des pays les moins avancés (PMA), conformément à la liste établie par l’Organisation des Nations Unies, ou à une organisation intergouvernementale dont la majorité des États membres sont des PMA, les taxes standard sont ramenées à 10 % du montant prescrit (arrondi au nombre entier le plus proche). Cette réduction s’applique également à l’égard d’une demande internationale déposée par un déposant dont le droit à cet égard ne découle pas exclusivement d’un rattachement à une telle organisation intergouvernementale, pour autant que tout autre droit du déposant à cet égard découle d’un rattachement à une partie contractante qui appartient à la catégorie des PMA ou, à défaut, qui est un État membre de cette organisation intergouvernementale et que, dans ce cas, la demande internationale soit régie exclusivement par l’Acte de 1999. En cas de pluralité de déposants, chacun d’entre eux doit satisfaire à ces critères. – Lorsque cette réduction de taxe s’applique, la taxe de désignation standard s’établit à 4 francs suisses (pour un dessin ou modèle) et à 1 franc suisse (pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale) pour le niveau un, à 6 francs suisses (pour un dessin ou modèle) et à 2 francs suisses (pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale) pour le niveau deux et à 9 francs suisses (pour un dessin ou modèle) et à 5 francs suisses (pour chaque dessin ou modèle supplémentaire compris dans la même demande internationale) pour le niveau trois.
+[^18]: *** [Note de l’OMPI]: Recommandation adoptée par l’Assemblée de l’Union de La Haye: – «Les parties contractantes qui font, ou qui ont fait, la déclaration prévue à l’art. 7.2) de l’Acte de 1999 ou à la règle 36.1) du règlement d’exécution commun sont encouragées à indiquer, dans cette déclaration ou dans une nouvelle déclaration, que, pour les demandes internationales déposées par des déposants dont le droit à cet égard découle exclusivement d’un rattachement à un pays de la catégorie des pays les moins avancés, conformément à la liste établie par l’Organisation des Nations Unies, la taxe individuelle à payer pour leur désignation est ramenée à 10 % du montant normalement perçu (arrondi au nombre entier le plus proche). Ces parties contractantes sont en outre encouragées à indiquer que la réduction s’applique, pour autant que tout autre droit du déposant à cet égard découle d’un rattachement à une partie contractante qui appartient à la catégorie des pays les moins avancés ou, à défaut, qui est un État membre de cette organisation intergouvernementale et que, dans ce cas, la demande internationale soit régie exclusivement par l’Acte de 1999».
+[^19]: **** 50 % de la taxe de base de renouvellement.
