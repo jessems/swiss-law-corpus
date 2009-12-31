@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "713.11"
 title: "Verordnung zum Einführungsgesetz zum eidgenössischen Eisenbahngesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/80798/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/80800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16357"
 format: "pdf"
 ---
@@ -241,15 +241,15 @@ Linie Nr.
 
 Linie/Strecke
 
-80.135
+80.007
 (VBSG 7)
 80.151
 80.203
 VBSG 11
 
 St.Gallen-Bahnhof-Abtwil
-Gossau-Mettendorf-Bruggen-St.Gallen-Bahnhof
-St.Gallen-Kronbühl-Wittenbach
+Gossau-St.Gallen-Arena-St.Gallen-Bahnhof
+St.Gallen-Bahnhof-Kronbühl-Wittenbach
 St.Gallen-Bahnhof-Mörschwil
 
 2.Agglomeration Rorschach-Arbon
@@ -260,11 +260,9 @@ Linie/Strecke
 
 80.244
 80.247
-80.248/249
 
 Rorschach-Tübach-Obersteinach-Arbon
 Rorschach-Thal-Rheineck
-Rorschach-Rorschacherberg-Rorschach
 
 3.Agglomeration Heerbrugg-Altstätten
 
@@ -294,13 +292,13 @@ Linie Nr.
 
 Linie/Strecke
 
-80.702
+80.702/703
 80.721
 80.726
 80.733
 
-Wil-Wilen b. Wil
-Wil-Bildfeld-Himmelrich
+Wilen b. Wil-Wil-Neugruben
+Wil-Bronschofen Himmelrich
 Wil-Zuzwil-Henau-Uzwil
 Wil-Littenheid
 
@@ -316,8 +314,7 @@ Linie/Strecke
 730
 735
 740
-754
-830/835
+835
 841
 845
 850
@@ -338,8 +335,7 @@ Zürich-Pfäffikon SZ-Rapperswil
 Zürich-Meilen-Rapperswil
 Rapperswil-Ziegelbrücke
 Zürich-Uster-Wetzikon-Rapperswil-Pfäffikon SZ
-Winterthur-Bauma-Rüti ZH-Rapperswil(-Pfäffikon SZ)
-(Konstanz-Kreuzlingen-)Weinfelden-Wil
+Weinfelden-Wil
 Frauenfeld-Wil
 Romanshorn-Rorschach
 (Zürich-)Winterthur-Wil-St.Gallen
@@ -363,11 +359,14 @@ Linie/Strecke
 
 70.885
 80.120
+80.121
 80.132/133
 80.152
 80.153
 80.154
 80.156
+80.158
+80.159
 80.180
 80.182
 80.183
@@ -375,15 +374,15 @@ Linie/Strecke
 80.185
 80.200-202
 80.205
+80.206
 80.210/211
-80.221
 80.222
 80.223
 80.224/225
 80.226
 80.227
 80.240/241
-80.242/243
+80.242
 80.300
 80.303
 80.304
@@ -423,28 +422,29 @@ Linie/Strecke
 80.741
 80.751
 80.765/766
-80.767
+80.767/768
 80.770
 80.771
-80.772
-80.780
 
-Rapperswil-Rüti ZH-Wald ZH-Eglingen
-Heiden-Eggersriet-St.Gallen-Engelburg
-St.Gallen-Engelburg-Hohfirst/Bernhardzell-Waldkirch
+Rapperswil-Rüti ZH-Wald ZH-Goldingen-Atzmännig
+Engelburg-St.Gallen-Eggersriet-Heiden
+Engelburg-St.Gallen-Rehetobel-Heiden
+Waldkirch-Hohfirst/Bernhardzell-Engelburg-Abtwil
 Gossau-Herisau
-Gossau-Niederwil-Oberbüren
-Gossau-Arnegg-Niederbüren
-Gossau-Waldkirch
+Gossau-Niederwil-Oberbüren-Niederbüren
+St.Pelagiberg-Waldkirch-Arnegg(-Gossau)
+Gossau-Andwil
+Herisau-St.Gallen Arena-Abtwil
+Gossau-Arnegg-Andwil
 Herisau-Hundwil-Stein-St.Gallen
-Brunnadern-Schönengrund-Waldstatt-Herisau
-St.Peterzell-Schönengrund-Schwellbrunn-Herisau
+Herisau-Waldstatt-Schönengrund-Brunnadern
+Herisau-Schwellbrunn-Schönengrund-St.Peterzell
 Degersheim-Dicken-St.Peterzell
 St.Peterzell-Hemberg
 St.Gallen-(Wittenbach-)Arbon
 Häggenschwil-Winden-Lömmenschwil-Wittenbach
+Bernhardzell-Wittenbach
 St.Gallen-(Mörschwil-)Tübach-Steinach-Horn
-Heiden-Rehetobel-St.Gallen
 Heiden-Rheineck
 Heiden-Walzenhausen-Rheineck
 Heiden-Zelg/Lachen-Walzenhausen-St.Margrethen
@@ -453,7 +453,7 @@ Heiden-Altstätten
 Rorschach/Rorschacherberg-Goldach-St.Gallen
 Rorschach-Goldach-Untereggen-St.Gallen
 Altstätten-Buchs
-Heerbrugg-Diepoldsau-Hohenems (A)
+Heerbrugg-Diepoldsau-Hohenems
 Heerbrugg-St.Margrethen-Rheineck-Altenrhein-Rorschach
 Altstätten-Eichberg-Oberriet
 Altstätten-Kriessern-Montlingen-Oberriet
@@ -473,7 +473,7 @@ Bad Ragaz-Vättis-Gigerwald
 Bad Ragaz-Valens-Vasön
 Rapperswil-Eschenbach-Wattwil
 Uznach-Eschenbach-Goldingen-Atzmännig
-Uznach-Neuhaus
+Uznach-Neuhaus-Eschenbach-Rüti ZH
 Uznach-Gommiswald-Ricken
 Uznach-Ernetschwil-Rieden
 Gommiswald-Gebertingen(-Ricken)
@@ -488,26 +488,26 @@ Wil-Kirchberg-Gähwil
 Wil-Sirnach-Dussnang-Fischingen
 Wil-Sirnach-Eschlikon-Dussnang
 Uzwil-Oberbüren-Niederbüren-Bischofszell
-Niederuzwil-Uzwil-Oberuzwil-Bichwil
+Bichwil-Uzwil
 Degersheim-Flawil
 Bütschwil-Mosnang-Libingen/Mühlrüti
 Bütschwil-Ganterschwil-Lütisburg-Rindal-Flawil
 Lichtensteig-Wattwil-Ebnat-Kappel
 Lichtensteig-Dietfurt-Oberhelfenschwil-Brunnadern
-Lichtensteig-Krinau
-Wattwil-Hemberg
 
+80.772
+80.780
 80.790
+
+Krinau-Lichtensteig
+Wattwil-Hemberg
+(Wattwil-)Nesslau-Wildhaus-Buchs
+
 80.791
-
-Nesslau-Wildhaus-Buchs
-(Urnäsch-)Schwägalp-Nesslau-Neu St.Johann
-
 80.942
-80.950
 
+(Urnäsch-)Schwägalp-Nesslau-Neu St.Johann
 Amriswil-Muolen
-Bischofszell-St.Pelagiberg-Bernhardzell-Wittenbach
 
 C.Linien des Ortsverkehrs mit regionaler Bedeutung
 1.Strassentransportdienste
@@ -536,17 +536,15 @@ Walenstadt-Walenstadtberg
 Bad Ragaz-Altes Bad Pfäfers
 Pfäfers-St.Margrethenberg22
 
-Wilmobil 706
 VBSG 1
 VBSG 3
 VBSG 5
 VBSG 9
 
-Wil-Wilerwald
-Stephanshorn-Bahnhof-Winkeln
-Bahnhof-Heiligkreuz
-Riethüsli-Bahnhof-Rotmonten
-HB Nord-Rotmonten-Neudorf
+St.Gallen Winkeln-Bahnhof-Stephanshorn
+St.Gallen Bahnhof-Heiligkreuz
+St.Gallen Riethüsli-Bahnhof-Rotmonten
+St.Gallen Bahnhof Nord-Rotmonten-Neudorf
 
 2.Schiffsverkehr
 
@@ -566,7 +564,7 @@ Linie/Strecke
 
 2790
 
-Unterterzen-Oberterzen-Tannenbodenalp
+Unterterzen-Oberterzen-Tannenbodenalp (Flumserberg)
 
 Anhang 223
 Mindestzahl von Fahrgästen
@@ -703,10 +701,11 @@ Produkte mit dem Verkehrsmittelfaktor multipliziert.
 Nachtrag vom 23. Oktober 2001, nGS 36-88; II. Nachtrag vom 14. Dezember
 2004, nGS 40-15; III. Nachtrag vom 14. November 2006, nGS 42-21; IV.
 Nachtrag vom 11. Dezember 2007, nGS 43-31; V. Nachtrag vom
-11. Dezember 2007, nGS 43-32.
+11. Dezember 2007, nGS 43-32; VI. Nachtrag vom 15. Dezember 2009, nGS
+45-17.
 2 sGS 713.1.
-3 Art. 26 Abs. 3 der eidgV über Abgeltungen, Darlehen und Finanzhilfen
 
+3 Art. 26 Abs. 3 der eidgV über Abgeltungen, Darlehen und Finanzhilfen
 nach Eisenbahngesetz vom 18. Dezember 1995, SR 742.101.1.
 4 Fassung gemäss II. Nachtrag.
 5 Vgl. dazu die Medienmitteilung des Bundesamtes für Statistik vom
@@ -733,7 +732,7 @@ die Durchführung von statistischen Erhebungen des Bundes vom 30. Juni
 18 nGS 25-68 (sGS 710.55).
 19 Art. 13 lit. c des GöV, sGS 710.5.
 20 nGS 25-58 (sGS 710.503).
-21 Fassung gemäss V. Nachtrag.
+21 Fassung gemäss VI. Nachtrag.
 22 Ortsverkehr mit regionaler Bedeutung, solange die Linie vom Bundesamt
 für Verkehr als abgeltungsberechtigte Regionalverkehrslinie anerkannt wird.
 23 Fassung gemäss II. Nachtrag.
