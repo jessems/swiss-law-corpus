@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "871.11"
 title: "Feuerschutz- und Feuerwehrgesetz"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/101573/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/101581/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19780"
 format: "pdf"
 ---
@@ -492,7 +492,9 @@ techniques de la protection contre le feu.
 3. Nettoyage des installations de chauffage
 Art. 41
 Autorité de nomination et de surveillance des ramoneurs
-1 Le préfet ou la préfète est l'autorité de nomination et de surveillance des ramoneurs et ramoneuses.
+1 L’assurance immobilière du canton de Berne est l’autorité de nomination et de surveillance des
+
+ramoneurs et ramoneuses. [Teneur du 28. 3. 2006]
 2 L'autorité de surveillance peut donner un avertissement aux ramoneurs et ramoneuses, en cas de
 
 violations réitérées du devoir de fonction, ou reconduire leur nomination à titre provisoire. En cas de
@@ -548,7 +550,6 @@ compétente à raison de la matière. [Teneur du 25. 3. 2002]
 4 Au surplus, la procédure est régie par les dispositions de la loi sur la procédure et la juridiction
 
 administratives [RSB 155.21]. [Teneur du 29. 10. 2008]
-
 5. Dispositions d'exécution
 Art. 46
 1 Le Conseil-exécutif édicte les dispositions d'exécution nécessaires.
@@ -611,8 +612,8 @@ délai de deux ans à partir de son entrée en vigueur.
 Art. 52
 Modification d'actes législatifs
 Les actes législatifs ci-après sont modifiés:
-1. Loi du 6 juin 1971 sur l'assurance immobilière [RSB 873.11]:
 
+1. Loi du 6 juin 1971 sur l'assurance immobilière [RSB 873.11]:
 2. Loi du 23 mai 1989 sur la procédure et la juridiction administratives [RSB 155.21]:
 Art. 53
 Abrogation d'actes législatifs
@@ -643,6 +644,10 @@ ROB 04–100 (art. 82); L cantonale sur la protection de la population et sur la
 vigueur dès le 1. 1. 2005
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
+28.3.2006 L
+ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
+[ACE no 1248 du 1. 7. 2009]
+
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 29.10.2008 O
