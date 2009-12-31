@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "741.11.1"
 title: "RÈGLEMENT fixant la taxe des véhicules automobiles et des bateaux"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/99263/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/99270/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19420"
 format: "pdf"
 ---
 
-Adopté le 21.12.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2006 (en vigueur)
+Adopté le 21.12.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2014 (en vigueur)
 
 RÈGLEMENT
 fixant la taxe des véhicules automobiles et des bateaux
@@ -64,7 +64,7 @@ Chapitre II
 Véhicules automobiles de transport ou de travail
 
 Art. 5
-Barème pour les véhicules automobiles légers de transport
+Barème pour les véhicules automobiles légers de transport 1
 1
 Il est perçu une taxe de base de CHF 40.- puis
 – CHF 0.15 par kg jusqu'à 2000 kg et CHF 0.30 pour chaque kg supplémentaire puis
@@ -72,19 +72,30 @@ Il est perçu une taxe de base de CHF 40.- puis
 2
 
 La taxe est réduite de 50 % si les véhicules
-a. émettent moins de 120 g de CO² au km;
-b. sont équipés pour les véhicules diesel d'un filtre à particules selon la réception par type (champ n° 30) et qui
-démontre le niveau d'émissions des gaz d'échappement du code d'émissions pour le permis de circulation B04
-(champ n° 72);
-c. le montage après coup d'un filtre à particules ne sera reconnu que si cette variante d'équipement est prévue sur
+a.
+b.
+
+c.
+
+d.
+
+émettent moins de 120 g de CO² au km ;
+sont équipés pour les véhicules diesel d'un filtre à particules selon la réception par type (champ n° 30) et qui
+démontre le niveau d'émissions des gaz d'échappement du code d'émissions pour le permis de circulation
+B04 ou supérieur (champ n° 72) ;
+le montage après coup d'un filtre à particules ne sera reconnu que si cette variante d'équipement est prévue sur
 la réception par type ou que le détenteur apporte la preuve de la conformité du véhicule aux prescriptions CE
 ou de l'ECE concernant les niveaux des émissions de gaz d'échappement et que ce véhicule satisfait également
-au code d'émissions pour le permis de circulation B04;
-d. fonctionnent au gaz ou à un carburant naturel (colza, bioéthanol, etc.) et sont spécifiquement équipés pour
+au code d'émissions pour le permis de circulation B04 ou supérieur ;
+fonctionnent au gaz ou à un carburant naturel (colza, bioéthanol, etc.) et sont spécifiquement équipés pour
 l'usage de ce genre de carburant.
 
+741.11.1
+
+R.taxe véhicules et bateaux
+
 Art. 6
-Barème pour les véhicules automobiles lourds de transport
+Barème pour les véhicules automobiles lourds de transport 1
 1
 La taxe est de CHF 560.- jusqu'à 4000 kg et CHF 140.- pour chaque tranche ou fraction de 1000 kg de poids
 supplémentaire.
@@ -92,15 +103,14 @@ supplémentaire.
 
 La taxe des véhicules automobiles lourds de transport de personnes et de marchandises soumis à la redevance sur le trafic
 des poids lourds liée aux prestations peut être réduite de :
-a. 15 % pour la catégorie de redevance 2 (EURO 2) et
-b. 29 % pour la catégorie de redevance 3 (EURO 3, 4 et 5).
-
-741.11.1
+a.
+b.
 3
 
-R.taxe véhicules et bateaux
+20% pour la catégorie EURO 3 et
+35% pour la catégorie EURO 4 et suivants.
 
-Les catégories de redevance 1 (EURO 0 et 1) ne bénéficient d'aucune réduction.
+Les catégories EURO 0, 1 et 2 ne bénéficient d'aucune réduction.
 
 Art. 7
 Barème pour les véhicules automobiles de travail lourds et légers
@@ -159,20 +169,25 @@ CHF
 
 Chapitre VI
 
-124.74.59.74.-
-
 Remorques
 
 Art. 13
 Barème pour les remorques agricoles
 1
 La taxe est de CHF 51.-.
+
+124.74.59.74.-
+
+741.11.1
+
+Impôts et taxes de circulation
+
 Art. 14
 Barème pour les remorques de transport (en kg)
 1
 La taxe est de
 Dès
-Jusu'à
+Jusqu'à
 CHF
 250
 65.250
@@ -197,7 +212,7 @@ Barème pour les remorques de travail (en kg)
 1
 La taxe est de
 Dès
-Jusu'à
+Jusqu'à
 CHF
 2000
 56.2000
@@ -213,43 +228,46 @@ CHF
 95.64'000
 110.-
 
-741.11.1
-
-Impôts et taxes de circulation
-
 Chapitre VII
 
 Véhicules mus par des moteurs électriques
 
 Art. 16
-Barème pour les véhicules mus par des moteurs électriques
+Barème pour les véhicules mus par des moteurs électriques 1
 1
 La taxe est de
-a)
-Cyclomoteurs
-CHF
-19.b)
-Motocycles
-CHF
-26.c)
-Autres véhicules
-CHF
-51.-
+a.
+b.
+c.
+d.
+
+Cyclomoteurs : CHF 9.- ;
+Motocycles : CHF 13.- ;
+Autres véhicules : CHF 25.- ;
+Bateaux : CHF -50% du montant total de la taxe.
 
 Chapitre VIII
 
 Bateaux
 
 Art. 17
-Barème pour les bateaux
+Barème pour les bateaux 1
 1
 La taxe est de
-a. Bateaux à rames et pédalos : CHF 22.-;
-b. Pour tout autre bateau : CHF 30.- jusqu'à 5 mètres et CHF 2.- par décimètre supplémentaire;
-c. Pour tout moteur : CHF 30.- jusqu'à 6 kW, CHF 4.- par kW supplémentaire jusqu'à 200 kW et CHF 8.- pour
-chaque kW supplémentaire;
-d. Pour un chaland : CHF 56.- jusqu'à 10 tonnes et CHF 1.- par tonne de charge utile supplémentaire;
-e. Pour une embarcation de travail sans moteur : CHF 44.-.
+a.
+b.
+c.
+
+d.
+e.
+
+Bateaux à rames et pédalos : CHF 25.- ;
+Pour tout autre bateau : CHF 35.- jusqu'à 5 mètres et CHF 2.- par décimètre supplémentaire ;
+Pour tout moteur : CHF 30.- jusqu'à 6 kW, CHF 4.- par kW supplémentaire jusqu'à 200 kW et CHF 8.- pour
+chaque kW supplémentaire. Pour le moteurs couplés, la puissance est additionnée. Pour les bateaux avant
+plusieurs moteurs non couplés, c'est le plus puissant qui est taxé ;
+Pour un chaland : CHF 61.- jusqu'à 10 tonnes et CHF 1.- par tonne de charge utile supplémentaire ;
+Pour une embarcation de travail sans moteur : CHF 49.-.
 
 Chapitre IX
 
@@ -271,6 +289,10 @@ CHF
 
 218.655.205.364.146.-
 
+741.11.1
+
+R.taxe véhicules et bateaux
+
 Art. 19
 
 Technique d'adaptation du montant de la taxe annuelle à l'indice moyen des prix à la
@@ -286,15 +308,18 @@ Art. 20
 Le Département de la sécurité et de l'environnement est chargé de l'exécution du présent règlement qui entre en vigueur le
 1er janvier 2006.
 
+en vigueur
+Etat au 01.01.2014
+
 Tableau des modifications ( RTVB )
 
 741.11.1
 
-en vigueur
-Etat au 01.01.2006
-
 Règlement fixant la taxe des véhicules automobiles et des
 bateaux (RTVB)
+
+741.11.1-01
+
 du 21.12.2005
 
 (RA/FAO 13.01.2006)
@@ -302,6 +327,93 @@ du 21.12.2005
 ev le 01.01.2006
 
 (RA/FAO 13.01.2006)
+
+modif. en
+
+(RA/FAO 08.01.2010)
+
+ev le 01.01.2010
+
+(RA/FAO 08.01.2010)
+
+bloc le 16.12.2009
+Actes liés
+Art.
+5
+
+Alinéa(s)
+2 b-c
+
+6
+
+Etat
+Modification
+
+historique
+
+2-3
+
+Modification
+
+historique
+
+16
+
+1
+
+Modification
+
+historique
+
+17
+
+1
+
+Modification
+
+historique
+
+741.11.1-02
+
+En vigueur le
+
+modif. en
+
+(RA/FAO 04.10.2013)
+
+ev le 01.01.2014
+
+(RA/FAO 04.10.2013)
+
+bloc le 18.09.2013
+Actes liés
+Art.
+4
+
+Alinéa(s)
+1,2
+
+5
+5
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+2 b,c
+
+Abrogation
+
+historique
+
+3
+
+Introduction
+
+historique
 
 Tableau des commentaires (RTVB)
 
@@ -313,11 +425,18 @@ lien vers acte en vigueur
 
 Règlement fixant la taxe des véhicules automobiles et des bateaux (RTVB)
 du 21.12.2005
+
 Préambule
-Comm. A : Loi du 01.11.2005 sur la taxe des véhicules automobiles et bateaux ( RSV 741.11)
+Comm. A : Loi du 01.11.2005 sur la taxe des véhicules automobiles et bateaux (RSV 741.11)
 
 Art. 2
 
 lien vers article
 
-Comm. A : Loi du 01.11.2005 sur la taxe des véhicules automobiles et bateaux ( RSV 741.11)
+Comm. A : Loi du 01.11.2005 sur la taxe des véhicules automobiles et bateaux (RSV 741.11)
+
+Art. 4
+
+lien vers article
+
+Comm. A : Loi du 01.11.2005 sur la taxe des véhicules automobiles et bateaux (RSV 741.11)
