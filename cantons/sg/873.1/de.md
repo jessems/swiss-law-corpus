@@ -3,969 +3,2064 @@ jurisdiction: "SG"
 number: "873.1"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/76369/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/76376/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15279"
 format: "pdf"
 ---
+
+Gesetzessammlung des Kantons St.Gallen
 
 873.1
 
 Gesetz
 über die Gebäudeversicherung
-vom 26. Dezember 1960 1
+vom 26. Dezember 1960 (Stand 17. Mai 2009)
+
 Der Grosse Rat des Kantons St.Gallen
-hat von der Botschaft des Regierungsrates vom 10. November 1959 2 Kenntnis
-genommen und
+hat von der Botschaft des Regierungsrates vom 10. November 19591 Kenntnis genommen und
 erlässt
-in Revision der Gesetzgebung über die Gebäudeversicherung 3
-als Gesetz:
+in Revision der Gesetzgebung über die Gebäudeversicherung 2
+als Gesetz:3
 
 I. Gebäudeversicherungsanstalt
+Art. 1
+
+(1.)
+
 Rechtsstellung
-Art. 1.
-1 Die Gebäudeversicherungsanstalt des Kantons St.Gallen, im folgenden
-Anstalt genannt, ist eine öffentlich-rechtliche Anstalt mit eigener
-Rechtspersönlichkeit.
+
+Die Gebäudeversicherungsanstalt des Kantons St.Gallen, im folgenden Anstalt
+genannt, ist eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit.
+1
+
+Art. 1bis*
+1
+
 Aufgaben
-Art. 1bis. 4
-1 Die Anstalt versichert Gebäude gegen Feuer- und Elementarschäden.
-2 Sie fördert Massnahmen zur Verminderung der Feuer- und
-Elementarschadengefahr, zur Schadenverhütung und zur
-Schadenbekämpfung.
-3 Die Regierung kann ihr durch Verordnung Aufgaben des Feuerschutzes
-übertragen.5
+
+Die Anstalt versichert Gebäude gegen Feuer- und Elementarschäden.
+
+Sie fördert Massnahmen zur Verminderung der Feuer- und Elementarschadengefahr, zur Schadenverhütung und zur Schadenbekämpfung.
+2
+
+Die Regierung kann ihr durch Verordnung Aufgaben des Feuerschutzes übertragen.4
+3
+
+1
+2
+3
+4
+
+ABl 1959, 1016.
+G über die Gebäudeversicherung vom 22. Juni 1925, bGS 4, 589.
+Abgekürzt GVG. nGS 1, 467; nGS 12–27; nGS 13–118. Vom Grossen Rat erlassen am 24. November 1960, nach unbenützter Referendumsfrist rechtsgültig geworden am 26. Dezember
+1960, in Vollzug ab 1. Januar 1961.
+Vgl. Art. 8 Abs. 2 FSG, sGS 871.1.
+
+nGS 1, 467
+
+873.1
+Art. 2
+
 Mittel
-Art. 2.
-1 Die Anstalt beschafft sich die erforderlichen Mittel durch die Prämien der
-Versicherten.
-2 Die Mittel der Anstalt dürfen nur zur Erfüllung ihres Zweckes verwendet
-werden. Vorbehalten bleiben die Vorschriften über die Kantonshilfskasse für
-nichtversicherbare Elementarschäden6.7
-3 Für die Verbindlichkeiten der Anstalt haftet ausschliesslich ihr eigenes
-Vermögen.
-4 8
-...
+
+Die Anstalt beschafft sich die erforderlichen Mittel durch die Prämien der Versicherten.
+1
+
+Die Mittel der Anstalt dürfen nur zur Erfüllung ihres Zweckes verwendet werden.
+Vorbehalten bleiben die Vorschriften über die Kantonshilfskasse für nichtversicherbare Elementarschäden.5*
+2
+
+3
+
+Für die Verbindlichkeiten der Anstalt haftet ausschliesslich ihr eigenes Vermögen.
+
+4
+
+…*
+
+Art. 2bis*
+
 Rückversicherung
-Art. 2bis. 9
-1 Die Anstalt kann sich rückversichern, zusammen mit anderen Trägern als
-Rückversicherer auftreten sowie sich an einem Schadenpool und an einem
-Pool für aussergewöhnliche Risiken beteiligen.
+
+Die Anstalt kann sich rückversichern, zusammen mit anderen Trägern als Rückversicherer auftreten sowie sich an einem Schadenpool und an einem Pool für aussergewöhnliche Risiken beteiligen.
+1
+
+Art. 3
+
 Organisation
 a) Anstaltsorgane
-Art. 3.
-1
+
 Organe der Anstalt sind:
 1. die Verwaltung,
 2. die Verwaltungskommission,
 3. die Kontrollstelle,
-4. die Regierung10.
-2 Soweit die Befugnisse der Anstaltsorgane nicht durch Gesetz oder
-Verordnung festgelegt sind, werden sie im Geschäftsreglement geregelt.
+4.* die Regierung.
+1
+
+Soweit die Befugnisse der Anstaltsorgane nicht durch Gesetz oder Verordnung
+festgelegt sind, werden sie im Geschäftsreglement geregelt.
+2
+
+Art. 4*
+1
+
 b) Verwaltung
-Art. 4.11
-1 Der Verwaltung obliegt die Geschäftsführung der Anstalt.
-2 Die Verwaltung trifft im einzelnen Fall Verfügungen über
-Versicherungspflicht, Versicherungswerte, Prämien und
-Versicherungsleistungen.
+
+Der Verwaltung obliegt die Geschäftsführung der Anstalt.
+
+Die Verwaltung trifft im einzelnen Fall Verfügungen über Versicherungspflicht,
+Versicherungswerte, Prämien und Versicherungsleistungen.
+2
+
+5
+
+2
+
+G über die Kantonshilfskasse für nichtversicherbare Elementarschäden, sGS 383.1; VV dazu,
+sGS 383.11.
+
+873.1
+Art. 5
+
 c) Verwaltungskommission
 
-Art. 5.
-1 Die Verwaltungskommission besteht aus dem Vorsteher des zuständigen
-Departementes12 als Vorsitzendem und mindestens vier weiteren Mitgliedern,
-darunter je einem Sachverständigen für Schätzungen und für Feuerwehr sowie
-zwei Vertretern der Gebäudeeigentümer.
-2 Die Verwaltungskommission regelt und überwacht die Geschäftsführung der
-Anstalt. Insbesondere obliegen ihr der Erlass des Geschäftsreglementes, die
-Beschlussfassung über den Voranschlag und die Jahresrechnung, die
-Festsetzung der Prämienansätze sowie der Abschluss und die Kündigung von
-Rückversicherungsverträgen unter Vorbehalt der Genehmigung der
-Regierung13.14
+Die Verwaltungskommission besteht aus dem Vorsteher des zuständigen Departementes6 als Vorsitzendem und mindestens vier weiteren Mitgliedern, darunter je
+einem Sachverständigen für Schätzungen und für Feuerwehr sowie zwei Vertretern
+der Gebäudeeigentümer.
+1
+
+Die Verwaltungskommission regelt und überwacht die Geschäftsführung der Anstalt. Insbesondere obliegen ihr der Erlass des Geschäftsreglementes, die Beschlussfassung über den Voranschlag und die Jahresrechnung, die Festsetzung der
+Prämienansätze sowie der Abschluss und die Kündigung von Rückversicherungsverträgen unter Vorbehalt der Genehmigung der Regierung.*
+2
+
+Art. 6
+1
+
+Die Kontrollstelle7 prüft die Kassen- und Buchführung zuhanden der Regierung.*
+
+Art. 7
+1
+
 d) Kontrollstelle
-Art. 6.
-1 Die Kontrollstelle 15 prüft die Kassen- und Buchführung zuhanden der
-Regierung16.
-e) Regierung17
-Art. 7.
-1
-Die Regierung 18 übt die Aufsicht über die Anstalt aus.
-2 Sie wählt die Verwaltungskommission und die Kontrollstelle 19. Soweit
-nicht die Verwaltungskommission zuständig ist, wählt die Regierung20 auch
-das Personal und setzt Entschädigungen, Gehälter sowie Amtskautionen fest.
+
+e) Regierung*
+
+Die Regierung übt die Aufsicht über die Anstalt aus.*
+
+Sie wählt die Verwaltungskommission und die Kontrollstelle 8. Soweit nicht die
+Verwaltungskommission zuständig ist, wählt die Regierung auch das Personal und
+setzt Entschädigungen, Gehälter sowie Amtskautionen fest.*
+2
+
+Die Regierung genehmigt das Geschäftsreglement, die Jahresrechnung, die Prämienansätze und die Rückversicherungsverträge.9*
 3
-Die Regierung 21 genehmigt das Geschäftsreglement, die Jahresrechnung,
-die Prämienansätze und die Rückversicherungsverträge.22
-Oberaufsicht
-Art. 8.
+
+Art. 8
 1
+
+Oberaufsicht
+
 Der Grosse Rat übt die Oberaufsicht aus.
-2 Ihm ist jährlich über die Geschäftsführung und die Rechnung der Anstalt
-Bericht zu erstatten.
+
+Ihm ist jährlich über die Geschäftsführung und die Rechnung der Anstalt Bericht
+zu erstatten.
+2
 
 II. Versicherungspflicht
-Obligatorium23
-Art. 9.
-1 Die Gebäude auf dem Gebiete des Kantons St.Gallen müssen bei der Anstalt
-versichert sein.
+Art. 9
+
+(2.)
+
+Obligatorium*
+
+Die Gebäude auf dem Gebiete des Kantons St.Gallen müssen bei der Anstalt versichert sein.
+1
+
+6
+7
+8
+9
+
+Finanzdepartement; Art. 24 lit. f GeschR, sGS 141.3.
+Finanzkontrolle; vgl. Art. 2 der V über die Finanzkontrolle, sGS 831.3.
+Finanzkontrolle; vgl. Art. 2 der V über die Finanzkontrolle, sGS 831.3.
+Siehe ferner Art. 32 Abs. 2 und Art. 58 Abs. 2 dieses G.
+
+3
+
+873.1
 2
-Die Gebäude des Bundes sind von der Versicherungspflicht befreit. 24
+
+Die Gebäude des Bundes sind von der Versicherungspflicht befreit. 10*
+
+Art. 10*
+
 Ausschluss von der Versicherung
 a) Grundsatz
-Art. 10.25
-1
-Von der Versicherung können Gebäude ausgeschlossen werden, die:
-a) nach Konstruktion, Zustand oder Benützung einer ausserordentlichen
-Feuer- oder Explosionsgefahr oder einer ausserordentlichen Gefährdung
-durch Elementarereignisse ausgesetzt sind;
-b) nachweislich zum Abbruch bestimmt sind.
-b) Verfahren
-Art. 10bis.26
-1
-Ist die Behebung der ausserordentlichen Gefährdung möglich und zumutbar,
-so kann der Ausschluss von der Versicherung erst erfolgen, nachdem
-Gebäudeeigentümer und Grundpfandgläubiger fruchtlos gemahnt worden
-sind, die Gefährdung innert angemessener Frist zu beheben.
-2
-Ist die Behebung der ausserordentlichen Gefährdung nicht möglich oder
-nicht zumutbar, so kann die Anstalt das Gebäude auf Begehren des
-Eigentümers trotzdem versichern, jedoch zu höheren Prämienansätzen.
-c) Schutz der Grundpfandgläubiger
-Art. 10ter. 27
-1 Die Rechte der Grundpfandgläubiger sind gewahrt:
-a) bis zur Rückzahlung der Grundpfandschulden, längstens zwei Jahre ab
-Schadenereignis;
-b) bis zur Höhe des zuletzt versicherten Wertes, höchstens bis zum Betrag, zu
-dem die Grundpfandgläubiger die grundpfandversicherte Forderung
-erworben haben.
-2
-Sie sind nicht mehr gewahrt, wenn ein Gebäude von der Versicherung
-ausgeschlossen wird, weil es zum Abbruch bestimmt ist.
 
-Verbot anderweitiger Versicherung 28
-Art. 11.
+Von der Versicherung können Gebäude ausgeschlossen werden, die:
+a) nach Konstruktion, Zustand oder Benützung einer ausserordentlichen Feueroder Explosionsgefahr oder einer ausserordentlichen Gefährdung durch Elementarereignisse ausgesetzt sind;
+b) nachweislich zum Abbruch bestimmt sind.
 1
-Die bei der Anstalt versicherten Gebäude dürfen für die in diesem Gesetz
-vorgesehenen Leistungen nicht anderweitig versichert sein.
+
+Gebäude werden nicht ausgeschlossen, wenn:
+1. sie in ausgeschiedenen Notentlastungsräumen nach dem Wasserbaugesetz 11
+liegen;
+2. die möglichen und zumutbaren Massnahmen zum Schutz der Gebäude getroffen wurden;
+3. kein anderer Ausschlussgrund nach Art. 10 Abs. 1 dieses Erlasses vorliegt.
 2
-Bei Übertretung dieses Verbotes fällt die Leistungspflicht der Anstalt ohne
-Befreiung von den Prämien dahin. Vorbehalten bleiben die Ansprüche der
-Grundpfandgläubiger, soweit sie nicht aus der anderweitigen Versicherung
-gedeckt werden, jedoch nur bis zu dem Betrag, zu dem sie die
-grundpfandversicherte Forderung erworben haben.
+
+Art. 10bis*
+
+b) Verfahren
+
+Ist die Behebung der ausserordentlichen Gefährdung möglich und zumutbar, so
+kann der Ausschluss von der Versicherung erst erfolgen, nachdem Gebäudeeigentümer und Grundpfandgläubiger fruchtlos gemahnt worden sind, die Gefährdung
+innert angemessener Frist zu beheben.
+1
+
+Ist die Behebung der ausserordentlichen Gefährdung nicht möglich oder nicht
+zumutbar, so kann die Anstalt das Gebäude auf Begehren des Eigentümers trotzdem versichern, jedoch zu höheren Prämienansätzen.
+2
+
+Art. 10ter*
+
+c) Schutz der Grundpfandgläubiger
+
+Die Rechte der Grundpfandgläubiger sind gewahrt:
+a) bis zur Rückzahlung der Grundpfandschulden, längstens zwei Jahre ab Schadenereignis;
+b) bis zur Höhe des zuletzt versicherten Wertes, höchstens bis zum Betrag, zu
+dem die Grundpfandgläubiger die grundpfandversicherte Forderung erworben haben.
+1
+
+Sie sind nicht mehr gewahrt, wenn ein Gebäude von der Versicherung ausgeschlossen wird, weil es zum Abbruch bestimmt ist.
+2
+
+10
+11
+
+4
+
+Vgl. Art. 10 Abs. 2 des BG über die politischen und polizeilichen Garantien zugunsten der
+Eidgenossenschaft (Garantiegesetz) vom 26. März 1934, SR 170.21.
+sGS 734.1.
+
+873.1
+Art. 11*
+
+Verbot anderweitiger Versicherung
+
+Die bei der Anstalt versicherten Gebäude dürfen für die in diesem Gesetz vorgesehenen Leistungen nicht anderweitig versichert sein.
+1
+
+Bei Übertretung dieses Verbotes fällt die Leistungspflicht der Anstalt ohne Befreiung von den Prämien dahin. Vorbehalten bleiben die Ansprüche der Grundpfandgläubiger, soweit sie nicht aus der anderweitigen Versicherung gedeckt werden, jedoch nur bis zu dem Betrag, zu dem sie die grundpfandversicherte Forderung erworben haben.
+2
+
+Art. 12
+
 Bauzeitversicherung
-Art. 12.
-1 Neubauten sowie erhebliche bauliche Wertvermehrungen sind auf Beginn
-der Bauarbeiten zum steigenden Werte zu versichern.29
+
+Neubauten sowie erhebliche bauliche Wertvermehrungen sind auf Beginn der
+Bauarbeiten zum steigenden Werte zu versichern. 12
+1
+
+Als Versicherungssumme gelten die Baukosten, soweit sie bei der Einschätzung
+des vollendeten Gebäudes zu berücksichtigen sind. 13
 2
-Als Versicherungssumme gelten die Baukosten, soweit sie bei der
-Einschätzung des vollendeten Gebäudes zu berücksichtigen sind.30
+
+Art. 13*
+
 Gebäudeschätzung
-Art. 13.31
-1 Zuständigkeiten, Verfahren und Kostentragung der Gebäudeschätzung
-richten sich nach dem Gesetz über die Durchführung der
-Grundstückschätzung32.
+
+Zuständigkeiten, Verfahren und Kostentragung der Gebäudeschätzung richten
+sich nach dem Gesetz über die Durchführung der Grundstückschätzung. 14
+1
+
+Art. 14
+
 Versicherungswerte
 a) Arten
-Art. 14.
+
+Im Schätzungsverfahren sind der Neuwert, der Zeitwert und der Verkehrswert
+des versicherten Gebäudes festzustellen. Bei versicherten Abbruchobjekten ist zusätzlich der Abbruchwert zu ermitteln.*
 1
-Im Schätzungsverfahren sind der Neuwert, der Zeitwert und der
-Verkehrswert des versicherten Gebäudes festzustellen. Bei versicherten
-Abbruchobjekten ist zusätzlich der Abbruchwert zu ermitteln.33
-2 Als Neuwert gilt der Kostenaufwand, der für die Erstellung eines
-gleichartigen Gebäudes zur Zeit der Schätzung erforderlich wäre.
-3
-Als Zeitwert gilt der Neuwert unter Abzug der seit der Erstellung infolge
-Alters, Abnützung oder anderer Gründe eingetretenen Wertverminderung.
-4
-Als Verkehrswert gilt der mutmassliche Verkaufswert des Grundstückes
-unter Abzug des Bauplatzwertes und der mit dem Gebäude verbundenen
-Rechte und Vorteile, die in einem Schadenfall nicht untergehen können.
-5 Als Abbruchwert gilt der Verkaufswert des Baumaterials abzüglich der
-Abbruchkosten.34
-b) bei Teilabbruch oder Teilschaden
-Art. 15.
-1
-Hat sich der Wert eines Gebäudes nach der Schätzung infolge Teilabbruchs
-oder Teilschadens wesentlich vermindert, so tritt eine verhältnismässige
-Herabsetzung der Versicherungswerte ein.
-c) bei Änderung der Baukosten
-Art. 16.
-1 Ändern sich die Baukosten erheblich, so passt die Anstalt den Neuwert und
-den Zeitwert ohne neue Schätzung für alle Gebäude dem neuen Stand der
-Baukosten an.
+
+Als Neuwert gilt der Kostenaufwand, der für die Erstellung eines gleichartigen
+Gebäudes zur Zeit der Schätzung erforderlich wäre.
 2
-Der Versicherte kann innert Monatsfrist nach Eröffnung der neuen Werte
-eine neue Schätzung auf Kosten der Anstalt verlangen. Ist das Begehren
-offensichtlich unbegründet, so können die Schätzungskosten dem
-Versicherten auferlegt werden.
+
+Als Zeitwert gilt der Neuwert unter Abzug der seit der Erstellung infolge Alters,
+Abnützung oder anderer Gründe eingetretenen Wertverminderung.
+3
+
+Als Verkehrswert gilt der mutmassliche Verkaufswert des Grundstückes unter
+Abzug des Bauplatzwertes und der mit dem Gebäude verbundenen Rechte und
+Vorteile, die in einem Schadenfall nicht untergehen können.
+4
+
+Als Abbruchwert gilt der Verkaufswert des Baumaterials abzüglich der Abbruchkosten.*
+5
+
+12
+13
+14
+
+Art. 18 Abs. 2 dieses G.
+Art. 14 dieses G.
+sGS 814.1.
+
+5
+
+873.1
+Art. 15
+
+b) bei Teilabbruch oder Teilschaden
+
+Hat sich der Wert eines Gebäudes nach der Schätzung infolge Teilabbruchs oder
+Teilschadens wesentlich vermindert, so tritt eine verhältnismässige Herabsetzung
+der Versicherungswerte ein.
+1
+
+Art. 16
+
+c) bei Änderung der Baukosten
+
+Ändern sich die Baukosten erheblich, so passt die Anstalt den Neuwert und den
+Zeitwert ohne neue Schätzung für alle Gebäude dem neuen Stand der Baukosten
+an.
+1
+
+Der Versicherte kann innert Monatsfrist nach Eröffnung der neuen Werte eine
+neue Schätzung auf Kosten der Anstalt verlangen. Ist das Begehren offensichtlich
+unbegründet, so können die Schätzungskosten dem Versicherten auferlegt werden.
+2
+
+Art. 16bis*
+
 d) Eröffnung des Verkehrswertes
-Art. 16bis.35
+
+Der Verkehrswert des versicherten Gebäudes wird erst im Versicherungsfall eröffnet.15
 1
-Der Verkehrswert des versicherten Gebäudes wird erst im Versicherungsfall
-eröffnet.36
+
+Art. 17
+
 Neuwertversicherung
-Art. 17.
-1
-Die versicherten Gebäude unterliegen der Neuwertversicherung, sofern
-nicht:
-1. der Zeitwert bei der Einschätzung weniger als 50 Prozent des Neuwertes
-beträgt;
+
+Die versicherten Gebäude unterliegen der Neuwertversicherung, sofern nicht:
+1. der Zeitwert bei der Einschätzung weniger als 50 Prozent des Neuwertes beträgt;
 2. das Gebäude zum Abbruch bestimmt ist;
 3. der Versicherte andere wichtige Gründe geltend macht, die eine Ausnahme
 rechtfertigen.
-2 Die Anstalt kann ein Gebäude von der Neuwertversicherung ausschliessen
+1
 
-oder Vorbehalte anbringen, wenn:
-a) das Gebäude baupolizeilichen Vorschriften 37,
-Feuerschutzbestimmungen38, anderen Sicherheitsvorschriften oder
-allgemein anerkannten Regeln der Baukunde nicht entspricht;
+Die Anstalt kann ein Gebäude von der Neuwertversicherung ausschliessen oder
+Vorbehalte anbringen, wenn:*
+a) das Gebäude baupolizeilichen Vorschriften 16, Feuerschutzbestimmungen17, anderen Sicherheitsvorschriften oder allgemein anerkannten Regeln der Baukunde nicht entspricht;
 b) das Gebäude verwahrlost leersteht;
-c) wichtige Gründe beim Versicherten vorliegen. 39
+c) wichtige Gründe beim Versicherten vorliegen.
+2
+
+15
+16
+17
+
+6
+
+Vgl. Art. 37 und 49 dieses G.
+Vgl. insbesondere Art. 49 ff. BauG, sGS 731.1.
+Vgl. insbesondere Art. 15 ff. FSG, sGS 871.1; Art. 7 ff. der VV dazu, sGS 871.11.
+
+873.1
+Art. 18
 
 Beginn und Ende der Versicherung
-Art. 18.
+
+Die Versicherung beginnt:*
+1. bei Vorliegen einer Baubewilligung18 mit Baubeginn;
+2. für nicht bewilligte oder nicht bewilligungspflichtige 19 Bauten oder bauliche
+Änderungen mit der Anmeldung;
+3. mit der Einreichung eines Schätzungsbegehrens 20; vorbehalten bleibt das Bestehen einer Bauzeitversicherung; 21
+4. in den übrigen Fällen mit vollzogener Schätzung. 22
 1
-Die Versicherung beginnt:
-1. bei Vorliegen einer Baubewilligung 40 mit Baubeginn;
-2. für nicht bewilligte oder nicht bewilligungspflichtige 41 Bauten oder
-bauliche Änderungen mit der Anmeldung;
-3. mit der Einreichung eines Schätzungsbegehrens 42; vorbehalten bleibt das
-Bestehen einer Bauzeitversicherung 43;
-4. in den übrigen Fällen mit vollzogener Schätzung 44.45
+
+Wird der Versicherungsbeginn weder durch eine Baubewilligung noch durch
+eine Anmeldung oder ein Schätzungsbegehren ausgelöst, so kann die Anstalt die
+Versicherung anordnen. Sie beginnt mit der Übergabe der Anordnung an die
+Post.*
 2
-Wird der Versicherungsbeginn weder durch eine Baubewilligung noch
-durch eine Anmeldung oder ein Schätzungsbegehren ausgelöst, so kann die
-Anstalt die Versicherung anordnen. Sie beginnt mit der Übergabe der
-Anordnung an die Post.46
+
+Im Falle eines Ausschlusses endet die Versicherung um 18 Uhr des Tages, an dem
+die Ausschlussverfügung der Post übergeben worden ist. Die Ausschlussverfügung
+ist dem Versicherten und den Grundpfandgläubigern gleichzeitig mitzuteilen.
 3
-Im Falle eines Ausschlusses endet die Versicherung um 18 Uhr des Tages,
-an dem die Ausschlussverfügung der Post übergeben worden ist. Die
-Ausschlussverfügung ist dem Versicherten und den Grundpfandgläubigern
-gleichzeitig mitzuteilen.
+
+Art. 19
+
 Pflichten des Versicherten
 a) Anzeige von Gefahrerhöhungen
-Art. 19.
-1 Der Versicherte hat der Anstalt alle Gefahrerhöhungen, die für das
-Versicherungsverhältnis von Bedeutung sind, innert Monatsfrist anzuzeigen.
-b) Schadenverhütung
-Art. 20.
+
+Der Versicherte hat der Anstalt alle Gefahrerhöhungen, die für das Versicherungsverhältnis von Bedeutung sind, innert Monatsfrist anzuzeigen.
 1
-Der Versicherte hat zur Verhütung von Schäden alles Zumutbare
-vorzukehren.
+
+Art. 20
+1
+
+b) Schadenverhütung
+
+Der Versicherte hat zur Verhütung von Schäden alles Zumutbare vorzukehren.
+
+Insbesondere muss er das Gebäude ordnungsgemäss unterhalten und die Feuerschutzvorschriften, 23 beachten.*
 2
-Insbesondere muss er das Gebäude ordnungsgemäss unterhalten und die
-Feuerschutzvorschriften47,48 beachten.
 
 III. Prämien
+Art. 21
+1
+
+(3.)
+
 Prämienpflicht
-Art. 21.
-1
-Der Versicherte hat der Anstalt für jedes Kalenderjahr Prämien zu
-entrichten.
+
+Der Versicherte hat der Anstalt für jedes Kalenderjahr Prämien zu entrichten.
+
+18
+19
+20
+21
+22
+23
+
+Art. 87 BauG, sGS 731.1.
+Art. 78 BauG, sGS 731.1.
+Art. 13 dieses G.
+Art. 12 dieses G.
+Art. 13 dieses G.
+FSG, sGS 871.1, und VV dazu, sGS 871.11.
+
+7
+
+873.1
+Besteht die Versicherung nur während eines Teils des Jahres, so werden die Prämien nur für diese Zeit geschuldet. Angebrochene Monate werden voll berechnet.
 2
-Besteht die Versicherung nur während eines Teils des Jahres, so werden die
-Prämien nur für diese Zeit geschuldet. Angebrochene Monate werden voll
-berechnet.
+
 3
+
 Im Schadenfall wird die Prämie für das laufende Jahr voll geschuldet.
+
+Zahlungspflichtig ist, wer im Zeitpunkt der Rechnungstellung im Grundbuch als
+Eigentümer des Gebäudes eingetragen ist. Gehört das Gebäude mehreren Personen, so haften sie solidarisch.24*
 4
-Zahlungspflichtig ist, wer im Zeitpunkt der Rechnungstellung im
-Grundbuch als Eigentümer des Gebäudes eingetragen ist.49 Gehört das
-Gebäude mehreren Personen, so haften sie solidarisch50.
+
+Art. 21bis*
+
 Prämienverwendung
-Art. 21bis.51
-1
+
 Die Prämien dienen:
 1. zur Deckung der Schäden,
 2. zur angemessenen Äufnung der Reserven,
-3. zur Finanzierung von Schadenverhütungs- und
-Schadenbekämpfungsmassnahmen,
-4. zur Finanzierung der weiteren Kosten, die mit der Erfüllung des Zweckes
-der Anstalt verbunden sind.
-Gebäudeklassen
-Art. 22. 52
+3. zur Finanzierung von Schadenverhütungs- und Schadenbekämpfungsmassnahmen,
+4. zur Finanzierung der weiteren Kosten, die mit der Erfüllung des Zweckes der
+Anstalt verbunden sind.
 1
+
+Art. 22
+
+Gebäudeklassen
+
+1
+
 Die Anstalt teilt die Gebäude nach ihrer Bauart in Gebäudeklassen ein.
+
 2
-Die Regierung umschreibt die Gebäudeklassen durch Verordnung. 53
+
+Die Regierung umschreibt die Gebäudeklassen durch Verordnung. 25*
+
+Art. 23*
+1
+
 Prämienberechnung
 a) Grundprämie
 
-Art. 23. 54
-1
 Die Grundprämie wird vom versicherten Wert des Gebäudes erhoben.
-2
-Für die Festlegung der Grundprämie je Gebäudeklasse werden
-berücksichtigt:
+
+Für die Festlegung der Grundprämie je Gebäudeklasse werden berücksichtigt:
 a) die Schadenbelastung der Gebäudeklasse;
 b) die Festkosten;
 c) die Solidarität.
+2
+
+Die Solidarität misst sich am Verhältnis der Schadensätze einer Zehnjahresperiode. Die Abweichung des Schadensatzes einer Gebäudeklasse vom Durchschnitt
+aller Gebäudeklassen darf 25 Prozent nach oben oder unten nicht übersteigen.
 3
-Die Solidarität misst sich am Verhältnis der Schadensätze einer
-Zehnjahresperiode. Die Abweichung des Schadensatzes einer Gebäudeklasse
-vom Durchschnitt aller Gebäudeklassen darf 25 Prozent nach oben oder unten
-nicht übersteigen.
-b) Zuschlagsprämie55
-Art. 24. 56
-1
-Ist ein Gebäude erhöhter Schadengefahr ausgesetzt, so wird eine
-Zuschlagsprämie erhoben. Sie wird in Prozenten des Grundprämienansatzes
-festgelegt und soll für das erhöhte Risiko kostendeckend sein.
-2
-Werden geeignete Schutzmassnahmen getroffen, wird auf die Erhebung
-einer Zuschlagsprämie ganz oder teilweise verzichtet.
-c) Prämie für Bauzeitversicherung
-Art. 24bis.57
-1
-Der Grundprämienansatz für die Bauzeitversicherung beträgt zwei Drittel
-des Ansatzes der entsprechenden Gebäudeklasse. Die Bauzeitversicherung
-dauert bis zum Bezug, längstens bis zur Schätzung des Gebäudes.
-2
-Die Regierung bestimmt durch Verordnung 58, in welchen Fällen während
-der Dauer der Bauzeitversicherung eine Zuschlagsprämie zu erheben ist.
-d) Zuschlag für die Neuwertversicherung
-Art. 24ter. 59
-1 Für die Neuwertversicherung wird ein Zuschlag auf dem Differenzbetrag
-zwischen Zeitwert und Neuwert des Gebäudes erhoben.
-2
-Der Zuschlag beträgt mindestens 50 Prozent der Ansätze der Grundprämie
-und der Zuschlagsprämie zusammen.
-Art. 25. 60
+
+24
+25
+
+8
+
+Vgl. Art 143 ff. des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
+(Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
+sGS 873.11.
+
+873.1
+Art. 24*
+
+b) Zuschlagsprämie
+
+Ist ein Gebäude erhöhter Schadengefahr ausgesetzt, so wird eine Zuschlagsprämie
+erhoben. Sie wird in Prozenten des Grundprämienansatzes festgelegt und soll für
+das erhöhte Risiko kostendeckend sein.
 1
 
-Art. 26. 61
+Werden geeignete Schutzmassnahmen getroffen, wird auf die Erhebung einer Zuschlagsprämie ganz oder teilweise verzichtet.
+2
+
+Art. 24bis*
+
+c) Prämie für Bauzeitversicherung
+
+Der Grundprämienansatz für die Bauzeitversicherung beträgt zwei Drittel des
+Ansatzes der entsprechenden Gebäudeklasse. Die Bauzeitversicherung dauert bis
+zum Bezug, längstens bis zur Schätzung des Gebäudes.
 1
+
+Die Regierung bestimmt durch Verordnung 26, in welchen Fällen während der
+Dauer der Bauzeitversicherung eine Zuschlagsprämie zu erheben ist.
+2
+
+Art. 24ter*
+
+d) Zuschlag für die Neuwertversicherung
+
+Für die Neuwertversicherung wird ein Zuschlag auf dem Differenzbetrag zwischen Zeitwert und Neuwert des Gebäudes erhoben.
+1
+
+Der Zuschlag beträgt mindestens 50 Prozent der Ansätze der Grundprämie und
+der Zuschlagsprämie zusammen.
+2
+
+Art. 25*
+
+…
+
+Art. 26*
+
+…
+
+Art. 27*
 
 Prämienbezug
-a) Zuschlagsprämie62
-Art. 27. 63
-1 Ist die Pflicht zur Anzeige von Gefahrerhöhungen verletzt worden, so
-werden die der Anstalt entgangenen Prämien, höchstens aber fünf
-Jahresprämien, nachgefordert.
-2
-Bei Gefahrverminderung ist die bisherige Zuschlagsprämie bis zum
-Zeitpunkt zu entrichten, in dem der Versicherte der Anstalt die Änderung
-schriftlich anzeigt.
-Art. 28. 64
+a) Zuschlagsprämie
+
+Ist die Pflicht zur Anzeige von Gefahrerhöhungen verletzt worden, so werden die
+der Anstalt entgangenen Prämien, höchstens aber fünf Jahresprämien, nachgefordert.
 1
 
-b) Vollstreckung und vorläufiger Bezug 65
-Art. 29.
-1 Die rechtskräftigen Prämienrechnungen sind im Betreibungsverfahren
-vollstreckbaren Gerichtsurteilen gleichgestellt.66
+Bei Gefahrverminderung ist die bisherige Zuschlagsprämie bis zum Zeitpunkt zu
+entrichten, in dem der Versicherte der Anstalt die Änderung schriftlich anzeigt.
 2
-Ist im Zeitpunkt der Rechnungstellung ein Rechtsmittel gegen die
-Gebäudeschätzung anhängig oder wird ein Rechtsmittel gegen die
-Prämienrechnung ergriffen,67 so werden die Prämien vorläufig bezogen. Über
-Mehr- oder Minderprämien ist nach Erledigung der Streitsache
-abzurechnen. 68
-Prämienrabatte
-Art. 29bis.69
+
+Art. 28*
+
+26
+
+…
+
+sGS 873.11.
+
+9
+
+873.1
+Art. 29
+
+b) Vollstreckung und vorläufiger Bezug
+
+Die rechtskräftigen Prämienrechnungen sind im Betreibungsverfahren vollstreckbaren Gerichtsurteilen gleichgestellt.27*
 1
-Nach guten Geschäftsjahren können Prämienrabatte gewährt werden.
+
+Ist im Zeitpunkt der Rechnungstellung ein Rechtsmittel gegen die Gebäudeschätzung anhängig oder wird ein Rechtsmittel gegen die Prämienrechnung ergriffen, 28
+so werden die Prämien vorläufig bezogen. Über Mehr- oder Minderprämien ist
+nach Erledigung der Streitsache abzurechnen.*
 2
-Die Regierung regelt Voraussetzungen und Bemessung durch
-Verordnung70.
+
+Art. 29bis*
+
+Prämienrabatte
+
+1
+
+Nach guten Geschäftsjahren können Prämienrabatte gewährt werden.
+
+2
+
+Die Regierung regelt Voraussetzungen und Bemessung durch Verordnung. 29
+
+Art. 30*
+1
 
 Reserven
-Art. 30. 71
-1
-Die Reserven bestehen aus dem Reservefond und der
-Schadenausgleichsreserve.
-2 Der Reservefond dient der Katastrophenvorsorge und dem langfristigen
-Ausgleich der Prämienansätze. Die Schadenausgleichsreserve wird zur
-Erzielung möglichst ausgeglichener Betriebsergebnisse verwendet.
+
+Die Reserven bestehen aus dem Reservefond und der Schadenausgleichsreserve.
+
+Der Reservefond dient der Katastrophenvorsorge und dem langfristigen Ausgleich der Prämienansätze. Die Schadenausgleichsreserve wird zur Erzielung möglichst ausgeglichener Betriebsergebnisse verwendet.
+2
+
+Die Reserven werden durch Zuweisungen aus der Betriebsrechnung nach Massgabe des Zuwachses des Versicherungskapitals und durch die jährlichen Rechnungsüberschüsse geäufnet. Haben die Reserven 3 Promille des Versicherungskapitals erreicht, so ist der Prämiensatz entsprechend herabzusetzen.*
 3
-Die Reserven werden durch Zuweisungen aus der Betriebsrechnung nach
-Massgabe des Zuwachses des Versicherungskapitals und durch die jährlichen
-Rechnungsüberschüsse geäufnet. Haben die Reserven 3 Promille72 des
-Versicherungskapitals73 erreicht, so ist der Prämiensatz entsprechend
-herabzusetzen.
 
 IV. Versicherungsleistungen
 1. Voraussetzungen
-Versicherungsfälle
-Art. 31.
-1 Die Anstalt erbringt Versicherungsleistungen, wenn Gebäudeschäden
-entstanden sind durch:
-1. Feuer, Rauch, Hitze oder elektrischen Strom, sofern es sich nicht um
-bestimmungsgemässe Einwirkungen handelt;
-2. Blitzschlag oder Explosion;
-3. Sturmwind, Hagel, Hochwasser, Überschwemmungen, Schneedruck,
-Schneerutschungen, Lawinen, Steinschlag, Erd- oder Felsrutschungen;
-ausgenommen sind Schäden, die im wesentlichen auf andere Ursachen
-zurückgehen;74
-4.75 Luftfahrzeuge und Abwurf von Gegenständen aus der Luft, soweit nicht
-ein Dritter ersatzpflichtig ist und für den Schaden aufkommt;76
-5. Lösch-, Rettungs- oder Sicherungsvorkehren der Feuer- und
-Wasserwehren.
-Haftungsbeschränkung
-Art. 31bis.77
-1 Wird ein Gebäude durch ein versichertes Ereignis verseucht, so erbringt die
-Anstalt Versicherungsleistungen auch für den Verseuchungsschaden, soweit
-nicht ein Drittversicherer ersatzpflichtig ist.
-Ausschluss der Leistungspflicht
-Art. 32.
-1 Keine Leistungspflicht besteht für Schäden, welche die Folge von Erdbeben,
-Volksunruhen, kriegerischen Ereignissen, militärischen Massnahmen oder
-Übungen sind.
-2 Werden solche Schäden nicht anderweitig vergütet, 78 so kann die Anstalt
-nach Weisung der Regierung79 höchstens einen Viertel des Reservefondes für
-die Hilfeleistung verwenden. Sie kann ferner Gemeinschaften und
-Hilfsorganisationen, die sich zur Deckung solcher Schäden bilden,
-beitreten.80
-Verweigerung oder Kürzung bei Selbstverschulden
-Art. 33.
-1 Hat der Versicherte den Schadenfall als Täter, Anstifter oder Gehilfe
-vorsätzlich herbeigeführt, so fällt die Leistungspflicht der Anstalt dahin.
-2
-Die Anstalt kann die Versicherungsleistungen kürzen: 81
-1. um höchstens 50 Prozent, wenn der Versicherte den Schaden
-grobfahrlässig herbeigeführt hat oder wenn der Schaden auf
-offensichtliche Missachtung der Schadenverhütungspflicht zurückzuführen
-ist;
-2. um höchstens 30 Prozent, wenn der Schaden auf die Verletzung der Pflicht
-zur Anzeige schwerwiegender und für den Versicherten leicht
-wahrnehmbarer Gefahrenerhöhungen82 zurückzuführen ist und deshalb
-keine Verfügung zur Behebung oder Minderung der Gefahrenerhöhung
-getroffen werden konnte.
-3 Vorbehalten bleiben die Ansprüche der Grundpfandgläubiger, soweit das
-verbleibende Pfand zur Deckung ihrer Ansprüche nicht ausreicht, höchstens
-aber bis zu dem Betrag, zu dem sie die grundpfandversicherte Forderung
-erworben haben.
-Schadenermittlung
+Art. 31
 
+(4.)
+(4.1.)
+
+Versicherungsfälle
+
+Die Anstalt erbringt Versicherungsleistungen, wenn Gebäudeschäden entstanden
+sind durch:
+1. Feuer, Rauch, Hitze oder elektrischen Strom, sofern es sich nicht um bestim mungsgemässe Einwirkungen handelt;
+1
+
+27
+
+28
+29
+
+10
+
+Vgl. Art. 80 Abs. 2 des BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR
+281.1. Für die Prämien besteht ein gesetzliches Grundpfandrecht, das allen eingetragenen
+Pfandrechten vorgeht; Art. 167 Abs. 2 Ziff. 1 EG zum Schweizerischen Zivilgesetzbuch,
+sGS 911.1.
+Art. 54 ff. dieses G.
+sGS 873.11.
+
+873.1
+2. Blitzschlag oder Explosion;
+3.* Sturmwind, Hagel, Hochwasser, Überschwemmungen, Schneedruck, Schneerutschungen, Lawinen, Steinschlag, Erd- oder Felsrutschungen; ausgenommen
+sind Schäden, die im wesentlichen auf andere Ursachen zurückgehen;
+4.* Luftfahrzeuge und Abwurf von Gegenständen aus der Luft, soweit nicht ein
+Dritter ersatzpflichtig ist und für den Schaden aufkommt; 30
+5. Lösch-, Rettungs- oder Sicherungsvorkehren der Feuer- und Wasserwehren.
+Art. 31bis*
+
+Haftungsbeschränkung
+
+Wird ein Gebäude durch ein versichertes Ereignis verseucht, so erbringt die Anstalt Versicherungsleistungen auch für den Verseuchungsschaden, soweit nicht ein
+Drittversicherer ersatzpflichtig ist.
+1
+
+Art. 32
+
+Ausschluss der Leistungspflicht
+
+Keine Leistungspflicht besteht für Schäden, welche die Folge von Erdbeben,
+Volksunruhen, kriegerischen Ereignissen, militärischen Massnahmen oder Übungen sind.
+1
+
+Werden solche Schäden nicht anderweitig vergütet, 31 so kann die Anstalt nach
+Weisung der Regierung höchstens einen Viertel des Reservefondes für die Hilfeleistung verwenden. Sie kann ferner Gemeinschaften und Hilfsorganisationen, die
+sich zur Deckung solcher Schäden bilden, beitreten.*
+2
+
+Art. 33
+
+Verweigerung oder Kürzung bei Selbstverschulden
+
+Hat der Versicherte den Schadenfall als Täter, Anstifter oder Gehilfe vorsätzlich
+herbeigeführt, so fällt die Leistungspflicht der Anstalt dahin.
+1
+
+Die Anstalt kann die Versicherungsleistungen kürzen:*
+1. um höchstens 50 Prozent, wenn der Versicherte den Schaden grobfahrlässig
+herbeigeführt hat oder wenn der Schaden auf offensichtliche Missachtung der
+Schadenverhütungspflicht zurückzuführen ist;
+2. um höchstens 30 Prozent, wenn der Schaden auf die Verletzung der Pflicht zur
+Anzeige schwerwiegender und für den Versicherten leicht wahrnehmbarer
+Gefahrenerhöhungen32 zurückzuführen ist und deshalb keine Verfügung zur
+Behebung oder Minderung der Gefahrenerhöhung getroffen werden konnte.
+2
+
+30
+31
+
+32
+
+Vgl. Art. 125 der eidgV über die Luftfahrt (Luftfahrtverordnung) vom 14. November 1973,
+SR 748.01.
+Vgl. Art. 33 Abs. 2 der Militärorganisation der Schweizerischen Eidgenossenschaft, SR 510.10
+(aufgehoben), nunmehr BG über die Armee und die Militärverwaltung (Militärgesetz) vom
+3. Februar 1995, SR 510.10; Art. 86 ff. des Bundesbeschlusses über die Verwaltung der Armee
+vom 30. März 1949, SR 510.30.
+Art. 19 dieses G.
+
+11
+
+873.1
+Vorbehalten bleiben die Ansprüche der Grundpfandgläubiger, soweit das verbleibende Pfand zur Deckung ihrer Ansprüche nicht ausreicht, höchstens aber bis zu
+dem Betrag, zu dem sie die grundpfandversicherte Forderung erworben haben.
+3
+
+Art. 34
+1
+
+Schadenermittlung
 a) bei geschätzten Gebäuden
-Art. 34.
-1 Der Gebäudeschaden wird nach dem Neuwert ermittelt.
-2 Unterliegt das Gebäude nicht der Neuwertversicherung, so bemisst sich der
-Schaden nach dem Zeitwert. Wertverminderungen seit der Gebäudeschätzung
-sind zu berücksichtigen.
-3 Als Grundlage gelten die für die Prämienerhebung massgebenden Werte.
-4
+
+Der Gebäudeschaden wird nach dem Neuwert ermittelt.
+
+Unterliegt das Gebäude nicht der Neuwertversicherung, so bemisst sich der Schaden nach dem Zeitwert. Wertverminderungen seit der Gebäudeschätzung sind zu
+berücksichtigen.
+2
+
+3
+
+Als Grundlage gelten die für die Prämienerhebung massgebenden Werte.
+
 Bei Gebäuden, die zum Abbruch bestimmt waren, gilt der Abbruchwert als
 Grundlage der Schadenermittlung.
+4
+
+Art. 35
+
 b) vor der Einschätzung
-Art. 35.
-1
-Als Grundlage der Schadenermittlung gilt der vom Versicherten
-nachzuweisende Wert zur Zeit des Schadeneintrittes:
-1. wenn ein Gebäude, das zur Schätzung angemeldet ist, von einem
-Schadenereignis betroffen wird;
+
+Als Grundlage der Schadenermittlung gilt der vom Versicherten nachzuweisende
+Wert zur Zeit des Schadeneintrittes:
+1. wenn ein Gebäude, das zur Schätzung angemeldet ist, von einem Schadenereignis betroffen wird;
 2. soweit die Bauzeitversicherung Anwendung findet.
+1
+
+Art. 35bis*
+
 c) bleibender Minderwert
-Art. 35bis.83
-1 Bei Gebäudeschäden, die nicht behoben werden können oder deren
-Behebungskosten in einem offensichtlichen Missverhältnis zur Beschädigung
-oder zum Versicherungswert des Gebäudes stehen, wird anstelle des
-Schadens nach Versicherungswert84 ein angemessener bleibender Minderwert
-ermittelt.
+
+Bei Gebäudeschäden, die nicht behoben werden können oder deren Behebungskosten in einem offensichtlichen Missverhältnis zur Beschädigung oder zum Versicherungswert des Gebäudes stehen, wird anstelle des Schadens nach Versicherungswert33 ein angemessener bleibender Minderwert ermittelt.
+1
+
 2
-Die Regierung regelt die Einzelheiten durch Verordnung 85.
+
+Die Regierung regelt die Einzelheiten durch Verordnung. 34
 
 2. Bemessung der Leistungen
+Art. 36
+
+(4.2.)
+
 Grundsätze
-Art. 36.
+
+Soweit das Gesetz nichts anderes bestimmt, 35 vergütet die Anstalt den ermittelten
+Schaden.
 1
-Soweit das Gesetz nichts anderes bestimmt, 86 vergütet die Anstalt den
-ermittelten Schaden.
-2 ...87
-3
-Die Versicherungsleistung darf in keinem Fall die wirklichen Kosten der
-Wiederherstellung übersteigen.
-Selbstbehalt
-Art. 36bis.88
-1
-Der Versicherte trägt in jedem Versicherungsfall einen Selbstbehalt. Neben
-einem Pflichtselbstbehalt kann er je nach Versicherungswert zusätzlich
-individuelle Selbstbehalte wählen.
+
+33
+34
+35
+
+12
+
+Art. 34 dieses G.
+sGS 873.11.
+Art. 31 Ziff. 3 Abs. 2, Art. 32, 36 Abs. 2 und 3, Art. 37, 38, 39, 46 Abs. 2, Art. 47 Abs. 2 und
+Art. 48 Abs. 3 dieses G.
+
+873.1
 2
-Die Regierung legt durch Verordnung89 Höhe und Ausgestaltung der
-Selbstbehalte fest. Sie nimmt auf Versicherungswert und Schadengefahr
-gerichtete Abstufungen vor.
+
+…*
+
+Die Versicherungsleistung darf in keinem Fall die wirklichen Kosten der Wiederherstellung übersteigen.
+3
+
+Art. 36bis*
+
+Selbstbehalt
+
+Der Versicherte trägt in jedem Versicherungsfall einen Selbstbehalt. Neben einem
+Pflichtselbstbehalt kann er je nach Versicherungswert zusätzlich individuelle
+Selbstbehalte wählen.
+1
+
+Die Regierung legt durch Verordnung 36 Höhe und Ausgestaltung der Selbstbehalte fest. Sie nimmt auf Versicherungswert und Schadengefahr gerichtete Abstufungen vor.
+2
+
+Art. 37*
+
 Beschränkung auf den Verkehrswert
 a) Regel
-Art. 37. 90
-1 Die Versicherungsleistung entspricht höchstens dem Verkehrswert 91, wenn
-ein zerstörtes Gebäude nicht innert dreier Jahre vom Versicherten oder von
-ihm gleichgestellten Personen für den bisherigen Zweck wiederhergestellt
-wird.
-2 Dem Versicherten gleichgestellt sind Personen, die im Zeitpunkt des
-Schadenereignisses einen Rechtstitel auf den Erwerb des Gebäudes besassen
-oder die das Gebäude gemäss Erb- oder Familienrecht vom Versicherten
-erworben haben, sowie Personen, die im Zeitpunkt des Schadenereignisses
-Pfandgläubiger oder Bürgen waren und das Gebäude zur Wahrung ihrer
-Interessen erworben haben. Ausnahmsweise können auch andere Personen
-dem Versicherten gleichgestellt werden, wenn hiefür achtenswerte Gründe
-nachgewiesen werden.
-3 Ist das Gebäude nicht gänzlich zerstört worden, so wird der auf den
-zerstörten Teil entfallende Verkehrswert92 nach dem Verhältnis zwischen
-Schadensumme und Zeit-93 oder Neuwert 94 des ganzen Gebäudes berechnet.
-Er ist besonders zu schätzen, wenn diese Rechnungsweise zu einem
-unbilligen Ergebnis führt.
-b) Sonderfälle
-Art. 37bis.95
-1 Die Anstalt 96 kann ausnahmsweise die Frist zur Wiederherstellung
 
-erstrecken. In Härtefällen kann sie bei Nichtwiederaufbau die
-Versicherungsleistung bei einer wesentlichen Differenz zwischen
-geschätztem Verkehrswert97 und wirklichem Verkehrswert 98 im Zeitpunkt
-des Schadenereignisses oder bei einer erheblichen Differenz zwischen dem
-geschätzten Verkehrswert99 und dem Zeitwert 100 angemessen erhöhen.
+Die Versicherungsleistung entspricht höchstens dem Verkehrswert 37, wenn ein
+zerstörtes Gebäude nicht innert dreier Jahre vom Versicherten oder von ihm
+gleichgestellten Personen für den bisherigen Zweck wiederhergestellt wird.
+1
+
+Dem Versicherten gleichgestellt sind Personen, die im Zeitpunkt des Schadenereignisses einen Rechtstitel auf den Erwerb des Gebäudes besassen oder die das Gebäude gemäss Erb- oder Familienrecht vom Versicherten erworben haben, sowie
+Personen, die im Zeitpunkt des Schadenereignisses Pfandgläubiger oder Bürgen
+waren und das Gebäude zur Wahrung ihrer Interessen erworben haben. Ausnahmsweise können auch andere Personen dem Versicherten gleichgestellt werden, wenn hiefür achtenswerte Gründe nachgewiesen werden.
 2
-Wesentliche Wertverminderungen seit der Einschätzung sind zu
-berücksichtigen.
+
+Ist das Gebäude nicht gänzlich zerstört worden, so wird der auf den zerstörten
+Teil entfallende Verkehrswert38 nach dem Verhältnis zwischen Schadensumme und
+Zeit-39 oder Neuwert40 des ganzen Gebäudes berechnet. Er ist besonders zu schätzen, wenn diese Rechnungsweise zu einem unbilligen Ergebnis führt.
 3
-Übersteigt der Verkehrswert 101 den Neuwert 102, so wird bei
-Nichtwiederaufbau nur der Neuwert ausbezahlt.
+
+36
+37
+38
+39
+40
+
+sGS 873.11.
+Art. 14 Abs. 4 dieses G.
+Art. 14 Abs. 4 dieses G.
+Art. 14 Abs. 3 dieses G.
+Art. 14 Abs. 2 dieses G.
+
+13
+
+873.1
+Art. 37bis*
+
+b) Sonderfälle
+
+Die Anstalt kann ausnahmsweise die Frist zur Wiederherstellung erstrecken. In
+Härtefällen kann sie bei Nichtwiederaufbau die Versicherungsleistung bei einer
+wesentlichen Differenz zwischen geschätztem Verkehrswert 41 und wirklichem Verkehrswert42 im Zeitpunkt des Schadenereignisses oder bei einer erheblichen Differenz zwischen dem geschätzten Verkehrswert 43 und dem Zeitwert44 angemessen erhöhen.*
+1
+
+2
+
+Wesentliche Wertverminderungen seit der Einschätzung sind zu berücksichtigen.
+
+Übersteigt der Verkehrswert 45 den Neuwert46, so wird bei Nichtwiederaufbau nur
+der Neuwert ausbezahlt.
+3
+
+Art. 38
 
 Anrechnung von Vorteilen
-Art. 38.
-1 Wird das zerstörte Gebäude nicht auf der bisherigen Baustelle
-wiederaufgebaut und erwachsen dem Versicherten hieraus Vorteile, so ist die
-Versicherungsleistung entsprechend zu kürzen.
-2 Andere Vorteile der Wiederherstellung können angerechnet werden, sofern
-sie das übliche Mass wesentlich überschreiten.
+
+Wird das zerstörte Gebäude nicht auf der bisherigen Baustelle wiederaufgebaut
+und erwachsen dem Versicherten hieraus Vorteile, so ist die Versicherungsleistung
+entsprechend zu kürzen.
+1
+
+Andere Vorteile der Wiederherstellung können angerechnet werden, sofern sie
+das übliche Mass wesentlich überschreiten.
+2
+
+Vorteile dürfen nur soweit angerechnet werden, als die Versicherungsleistung
+nicht unter den Verkehrswert sinkt.
 3
-Vorteile dürfen nur soweit angerechnet werden, als die
-Versicherungsleistung nicht unter den Verkehrswert sinkt.
-Ersatzpflicht bei öffentlich-rechtlichen Beschränkungen der
-Wiederherstellung
-Art. 39. 103
-1 Die Anstalt vergütet dem Versicherten den Wert der nicht mehr
-verwendbaren Überreste, wenn öffentlich-rechtliche Vorschriften die
-Wiederherstellung des zerstörten Gebäudes auf den gleichen Grundmauern
-verhindern oder nur beschränkt gestatten. Die Anrechnung von Vorteilen
-gemäss Art. 38 dieses Gesetzes bleibt vorbehalten.
-2 Entschädigungsansprüche des Versicherten gegen das Gemeinwesen gehen
-im Ausmass der Versicherungsleistung auf die Anstalt über. Soweit ein
-Anspruch gegen politische Gemeinde oder Kanton besteht, ist für die
-Bemessung die Schadenschätzung gemäss diesem Gesetz104 verbindlich.
+
+Art. 39*
+
+Ersatzpflicht bei öffentlich-rechtlichen Beschränkungen der Wiederherstellung
+
+Die Anstalt vergütet dem Versicherten den Wert der nicht mehr verwendbaren
+Überreste, wenn öffentlich-rechtliche Vorschriften die Wiederherstellung des zerstörten Gebäudes auf den gleichen Grundmauern verhindern oder nur beschränkt
+gestatten. Die Anrechnung von Vorteilen gemäss Art. 38 dieses Gesetzes bleibt
+vorbehalten.
+1
+
+Entschädigungsansprüche des Versicherten gegen das Gemeinwesen gehen im
+Ausmass der Versicherungsleistung auf die Anstalt über. Soweit ein Anspruch gegen politische Gemeinde oder Kanton besteht, ist für die Bemessung die Schadenschätzung gemäss diesem Gesetz47 verbindlich.
+2
+
+41
+42
+43
+44
+45
+46
+47
+
+14
+
+Art. 14 Abs. 4 dieses G.
+Art. 14 Abs. 4 dieses G.
+Art. 14 Abs. 4 dieses G.
+Art. 14 Abs. 3 dieses G.
+Art. 14 Abs. 4 dieses G.
+Art. 14 Abs. 2 dieses G.
+Art. 46 f. dieses G.
+
+873.1
+Fällt eine Entschädigungspflicht des Gemeinwesens in Betracht, so kann es innert
+dreier Monate nach dem Schadenereignis verlangen, dass ihm die Schadenschätzung eröffnet wird. 48 Dem Versicherten darf aus einer allfälligen Neuschätzung
+kein Nachteil erwachsen.
 3
-Fällt eine Entschädigungspflicht des Gemeinwesens in Betracht, so kann es
-innert dreier Monate nach dem Schadenereignis verlangen, dass ihm die
-Schadenschätzung eröffnet wird.105 Dem Versicherten darf aus einer
-allfälligen Neuschätzung kein Nachteil erwachsen.
 
 3. Nebenleistungen
+Art. 40
+
+(4.3.)
+
 Schäden an Liegenschaftsbestandteilen
-Art. 40.
-1
-Schäden, die in einem Versicherungsfall nicht an Gebäuden, sondern an
-andern Liegenschaftsbestandteilen, wie Kulturen, Bäumen, Sträuchern und
-Einfriedungen, entstanden sind, werden ersetzt:
+
+Schäden, die in einem Versicherungsfall nicht an Gebäuden, sondern an andern
+Liegenschaftsbestandteilen, wie Kulturen, Bäumen, Sträuchern und Einfriedungen,
+entstanden sind, werden ersetzt:
 1. wenn sie auf ein Brandereignis zurückgehen;
-2. wenn sie durch Lösch-, Rettungs- oder Sicherungsvorkehren zum Schutz
-der Gebäude verursacht worden sind.
+2. wenn sie durch Lösch-, Rettungs- oder Sicherungsvorkehren zum Schutz der
+Gebäude verursacht worden sind.
+1
+
+Art. 41
+
 Schadenverhütungs-, Abbruch- und Aufräumungskosten
-Art. 41.
-1 Die Anstalt vergütet die vom Versicherten nachgewiesenen Kosten
-folgender Massnahmen, sofern sie im Zusammenhang mit einem
-Versicherungsfall stehen:
-1. Massnahmen zur Schadenverhütung und Schadenminderung, wie
-Errichtung von Notdächern, Stützvorrichtungen und
-Gebäudeaustrocknung, soweit sie dem Schutz von Gebäuden dienen;
+
+Die Anstalt vergütet die vom Versicherten nachgewiesenen Kosten folgender
+Massnahmen, sofern sie im Zusammenhang mit einem Versicherungsfall stehen:
+1. Massnahmen zur Schadenverhütung und Schadenminderung, wie Errichtung
+von Notdächern, Stützvorrichtungen und Gebäudeaustrocknung, soweit sie
+dem Schutz von Gebäuden dienen;
 2. notwendige Abbruch- und Aufräumungsarbeiten.
-2 An die Kosten von Vorkehren, die vom Versicherten bei unmittelbar
-drohender Gefahr zur Abwendung eines Schadens unternommen werden,
-kann die Anstalt eine angemessene Entschädigung leisten.
+1
+
+An die Kosten von Vorkehren, die vom Versicherten bei unmittelbar drohender
+Gefahr zur Abwendung eines Schadens unternommen werden, kann die Anstalt
+eine angemessene Entschädigung leisten.
+2
 
 4. Verfahren im Versicherungsfall
+Art. 42*
+
+(4.4.)
+
 Anzeige
-Art. 42. 106
+
+Der Versicherte meldet den Brand- oder Elementarschaden, für den er Versicherungsleistungen beansprucht, unverzüglich der Gebäudeversicherungsanstalt.
 1
-Der Versicherte meldet den Brand- oder Elementarschaden, für den er
-Versicherungsleistungen beansprucht, unverzüglich der
-Gebäudeversicherungsanstalt.
+
+Art. 42bis*
+
 Verwirkung
-Art. 42bis.107
 
-1 Wenn die Anzeige später als ein Jahr, nachdem der Versicherte vom
+Wenn die Anzeige später als ein Jahr, nachdem der Versicherte vom Schaden
+Kenntnis erhalten hat, oder mehr als zwei Jahre nach dem Schadenereignis eingeht, ist die Anstalt nicht mehr leistungspflichtig. Vorbehalten bleiben die Rechte
+der Grundpfandgläubiger gemäss Art. 33 Abs. 3 dieses Gesetzes.
+1
 
-Schaden Kenntnis erhalten hat, oder mehr als zwei Jahre nach dem
-Schadenereignis eingeht, ist die Anstalt nicht mehr leistungspflichtig.
-Vorbehalten bleiben die Rechte der Grundpfandgläubiger gemäss Art. 33
-Abs. 3 dieses Gesetzes.
+48
+
+Art. 47 dieses G.
+
+15
+
+873.1
+Art. 43
 
 Schadenminderungspflicht
-Art. 43.
-1 Der Versicherte hat nach Eintritt des Schadenereignisses alle zumutbaren
-Massnahmen zur Minderung des Schadens zu ergreifen und Weisungen der
-Verwaltung zu befolgen.
-Veränderungsverbot
-Art. 44.
-1 An der beschädigten Liegenschaft dürfen keine Veränderungen
-vorgenommen werden, durch welche die Abklärung der Schadenursache oder
-die Schätzung des Schadens verunmöglicht oder erschwert wird. Vorbehalten
-bleiben besondere Anordnungen sowie Abbruch- und Aufräumungsarbeiten,
-die zur Feststellung des Schadens notwendig sind.
-Untersuchung
-Art. 45. 108
+
+Der Versicherte hat nach Eintritt des Schadenereignisses alle zumutbaren Massnahmen zur Minderung des Schadens zu ergreifen und Weisungen der Verwaltung
+zu befolgen.
 1
-Die Staatsanwaltschaft führt eine Untersuchung zur Ermittlung der
-Schadenursache und einer allfälligen Mitschuld des Versicherten durch.
+
+Art. 44
+
+Veränderungsverbot
+
+An der beschädigten Liegenschaft dürfen keine Veränderungen vorgenommen
+werden, durch welche die Abklärung der Schadenursache oder die Schätzung des
+Schadens verunmöglicht oder erschwert wird. Vorbehalten bleiben besondere Anordnungen sowie Abbruch- und Aufräumungsarbeiten, die zur Feststellung des
+Schadens notwendig sind.
+1
+
+Art. 45*
+
+Untersuchung
+
+Die Staatsanwaltschaft führt eine Untersuchung zur Ermittlung der Schadenursache und einer allfälligen Mitschuld des Versicherten durch.
+1
+
+Die Kosten der Untersuchung werden von der Anstalt getragen. Ausgenommen
+bleiben die Kosten eines Strafverfahrens.
 2
-Die Kosten der Untersuchung werden von der Anstalt getragen.
-Ausgenommen bleiben die Kosten eines Strafverfahrens.
+
+Art. 46
+
 Schätzungsverfahren
-Art. 46.
-1 Die Gebäudeschäden und die Schäden an anderen
-Liegenschaftsbestandteilen sind auf Kosten der Anstalt zu schätzen.
-2 Hat der Versicherte nicht unverzüglich Anzeige erstattet oder das
-Veränderungsverbot übertreten, so wird der Schaden berücksichtigt, der sich
-noch zuverlässig feststellen lässt.
-Verfügung über die Versicherungsleistungen
-Art. 47. 109
-1 Die Verwaltung erlässt innert Monatsfrist nach erfolgter Schadenschätzung
-eine Verfügung über die Versicherungsleistungen.
+
+Die Gebäudeschäden und die Schäden an anderen Liegenschaftsbestandteilen
+sind auf Kosten der Anstalt zu schätzen.
+1
+
+Hat der Versicherte nicht unverzüglich Anzeige erstattet oder das Veränderungsverbot übertreten, so wird der Schaden berücksichtigt, der sich noch zuverlässig
+feststellen lässt.
 2
-Schäden, die bei der Schätzung nicht festgestellt wurden, können
-berücksichtigt werden, wenn der Versicherte sie nachweist.
+
+Art. 47*
+
+Verfügung über die Versicherungsleistungen
+
+Die Verwaltung erlässt innert Monatsfrist nach erfolgter Schadenschätzung eine
+Verfügung über die Versicherungsleistungen.
+1
+
+Schäden, die bei der Schätzung nicht festgestellt wurden, können berücksichtigt
+werden, wenn der Versicherte sie nachweist.
+2
+
+Art. 48
+
 Auszahlung
 a) allgemeine Voraussetzungen
-Art. 48.
+
+Die rechtskräftig festgesetzte Versicherungsleistung wird ausbezahlt, wenn die
+Wiederherstellung durchgeführt und allfällige Mängel, die zu Schäden führen können, behoben sind oder, sofern keine Wiederherstellung erfolgt, der Schadenplatz
+geräumt ist.*
 1
-Die rechtskräftig festgesetzte Versicherungsleistung wird ausbezahlt, wenn
-die Wiederherstellung durchgeführt und allfällige Mängel, die zu Schäden
-führen können, behoben sind oder, sofern keine Wiederherstellung erfolgt,
-der Schadenplatz geräumt ist.110
-2 Die Verwaltung kann einen Ausweis über die Kosten der Wiederherstellung
-verlangen.
-3
-Sind bei der Wiederherstellung abgeschätzte Gebäudeteile verwendet
-worden, so wird die Versicherungsleistung entsprechend gekürzt.
-abis) Kleinschäden
-Art. 48bis.111
-1
-Bei Kleinschäden können Versicherungsleistungen ausnahmsweise vorzeitig
-ausbezahlt werden.
-2 Die Regierung legt die Voraussetzungen durch Verordnung112 fest.
-b) grössere Schadenfälle
-Art. 49. 113
-1 Ist das Gebäude mehr als zur Hälfte zerstört oder liegt eine grosse
-Schadensumme vor, so wird in der Regel innert zweier Monate, nachdem die
-Schadenschätzung rechtskräftig geworden ist, der Betrag ausbezahlt, auf den
-der Versicherte auch bei Nichtwiederherstellung Anspruch hätte. Der Rest
-wird nach Baufortschritt ausbezahlt.
+
+16
+
+873.1
+Die Verwaltung kann einen Ausweis über die Kosten der Wiederherstellung verlangen.
 2
-Die Versicherungsleistungen werden vom Tag des Schadenereignisses bis
-zur Auszahlung, längstens für drei Jahre, zum Zinsfuss der St.Gallischen
-Kantonalbank für erstrangige Hypotheken für Wohnbauten ohne Zinseszins
-verzinst. Die Nebenleistungen werden nicht verzinst.
 
+Sind bei der Wiederherstellung abgeschätzte Gebäudeteile verwendet worden, so
+wird die Versicherungsleistung entsprechend gekürzt.
 3
 
-Die Verzinsung kann über die dreijährige Wiederaufbaufrist hinaus erstreckt
-werden, wenn der Verzögerungsgrund nicht beim Versicherten liegt.
+Art. 48bis*
+
+abis) Kleinschäden
+
+Bei Kleinschäden können Versicherungsleistungen ausnahmsweise vorzeitig ausbezahlt werden.
+1
+
+2
+
+Die Regierung legt die Voraussetzungen durch Verordnung49 fest.
+
+Art. 49*
+
+b) grössere Schadenfälle
+
+Ist das Gebäude mehr als zur Hälfte zerstört oder liegt eine grosse Schadensumme vor, so wird in der Regel innert zweier Monate, nachdem die Schadenschätzung rechtskräftig geworden ist, der Betrag ausbezahlt, auf den der Versicherte auch bei Nichtwiederherstellung Anspruch hätte. Der Rest wird nach Baufortschritt ausbezahlt.
+1
+
+Die Versicherungsleistungen werden vom Tag des Schadenereignisses bis zur
+Auszahlung, längstens für drei Jahre, zum Zinsfuss der St.Gallischen Kantonalbank
+für erstrangige Hypotheken für Wohnbauten ohne Zinseszins verzinst. Die Nebenleistungen werden nicht verzinst.
+2
+
+Die Verzinsung kann über die dreijährige Wiederaufbaufrist hinaus erstreckt werden, wenn der Verzögerungsgrund nicht beim Versicherten liegt.
+3
+
+Art. 50
+1
 
 c) Rechte der Grundpfandgläubiger
-Art. 50.
-1 Die Rechte der Grundpfandgläubiger werden nach Art. 822 ZGB 114
-gewahrt.
-2 Wird das Gebäude wiederhergestellt, so darf die Entschädigung dem
-Versicherten nach dem Baufortschritt ausbezahlt werden.
-3
-Unterbleibt die Wiederherstellung, so dient die Entschädigung in erster
-Linie zur Tilgung der auf dem Grundstück haftenden
-Grundpfandforderungen. Solche Kapitalrückzahlungen sind vom Gläubiger
-ohne Kündigung anzunehmen.
 
-5. Rückgriff und Rückforderung
-Rückgriff
-Art. 51.
-1 Ist der Schaden durch einen Dritten verschuldet worden, 115 so gehen die
-Schadenersatzansprüche des Versicherten auf die Anstalt über, soweit sie
-Entschädigung leistet.116
-2 Der Versicherte haftet für jede Handlung, durch die er das Rückgriffsrecht
-der Anstalt verkürzt.117
-3 Gegen Personen, die mit dem Versicherten in häuslicher Gemeinschaft leben
-oder für deren Handlungen er einstehen muss,118 besteht kein
-Rückgriffsrecht, wenn sie den Schaden nur leichtfahrlässig herbeigeführt
-haben.
-Rückforderung
-Art. 52.
-1
-Werden nachträglich Tatsachen bekannt, welche die Verweigerung oder die
-Kürzung der Versicherungsleistung begründet hätten,119 so kann die Anstalt
-eine entsprechende Rückforderung geltend machen.
+Die Rechte der Grundpfandgläubiger werden nach Art. 822 ZGB50 gewahrt.
+
+Wird das Gebäude wiederhergestellt, so darf die Entschädigung dem Versicherten
+nach dem Baufortschritt ausbezahlt werden.
 2
-Das Rückforderungsrecht erlischt mit dem Ablauf von zehn Jahren nach
-dem Schadenereignis.
+
+Unterbleibt die Wiederherstellung, so dient die Entschädigung in erster Linie zur
+Tilgung der auf dem Grundstück haftenden Grundpfandforderungen. Solche Kapitalrückzahlungen sind vom Gläubiger ohne Kündigung anzunehmen.
+3
+
+49
+50
+
+sGS 873.11.
+Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+
+17
+
+873.1
+5. Rückgriff und Rückforderung
+Art. 51
+
+(4.5.)
+
+Rückgriff
+
+Ist der Schaden durch einen Dritten verschuldet worden, 51 so gehen die Schadenersatzansprüche des Versicherten auf die Anstalt über, soweit sie Entschädigung
+leistet.52
+1
+
+Der Versicherte haftet für jede Handlung, durch die er das Rückgriffsrecht der
+Anstalt verkürzt.53
+2
+
+Gegen Personen, die mit dem Versicherten in häuslicher Gemeinschaft leben
+oder für deren Handlungen er einstehen muss, 54 besteht kein Rückgriffsrecht,
+wenn sie den Schaden nur leichtfahrlässig herbeigeführt haben.
+3
+
+Art. 52
+
+Rückforderung
+
+Werden nachträglich Tatsachen bekannt, welche die Verweigerung oder die Kürzung der Versicherungsleistung begründet hätten, 55 so kann die Anstalt eine entsprechende Rückforderung geltend machen.
+1
+
+Das Rückforderungsrecht erlischt mit dem Ablauf von zehn Jahren nach dem
+Schadenereignis.
+2
 
 V. Schadenverhütung und Brandbekämpfung
+Art. 53
+
+(5.)
+
 Beitragsfonde
-Art. 53.
-1 Die Anstalt unterhält:
-1. einen Feuerschutzfond, aus dem Beiträge für die Verminderung der
-Feuergefahr und die Brandbekämpfung ausgerichtet werden können;120
-2. einen Fond, aus dem Beiträge für die Verhütung von Elementarschäden
-ausgerichtet werden können.
-2 Die Fonde werden aus der Betriebsrechnung der Anstalt und den Fondzinsen
-geäufnet.
+
+Die Anstalt unterhält:
+1. einen Feuerschutzfond, aus dem Beiträge für die Verminderung der Feuergefahr und die Brandbekämpfung ausgerichtet werden können;56
+1
+
+51
+52
+53
+54
+
+55
+56
+
+18
+
+Vgl. Art. 41 ff. des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
+(Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
+Vgl. Art. 149 Abs. 1 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
+(Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
+Vgl. Art. 149 Abs. 2 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
+(Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
+Vgl. insbesondere Art. 333 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907,
+SR 210; Art. 55 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
+(Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220; Art. 1 ff. des BG über die Verantwortlichkeit des Bundes sowie seiner Behördemitglieder und Beamten (Verantwortlichkeitsgesetz) vom 14. März 1958, SR 170.32; Art. 1 ff. VG, sGS 161.1.
+Art. 33 Abs. 1 und 2 dieses G.
+V über die Beiträge aus dem Feuerschutzfond, sGS 872.3; Art. 45 Abs. 1 der VV zum FSG,
+sGS 871.11; Art. 5 der V über die Entschädigungen der Blitzschutzkontrolleure, sGS 871.13.
+
+873.1
+2.
+
+einen Fond, aus dem Beiträge für die Verhütung von Elementarschäden ausgerichtet werden können.
+
+Die Fonde werden aus der Betriebsrechnung der Anstalt und den Fondzinsen geäufnet.
+2
+
+Dem Feuerschutzfond werden auch die Beiträge der privaten Feuerversicherungsgesellschaften und der Rückversicherer57 zugewiesen.
 3
-Dem Feuerschutzfond werden auch die Beiträge der privaten
-Feuerversicherungsgesellschaften und der Rückversicherer121 zugewiesen.
 
 VI. Rechtspflege
-Einsprache bei der Verwaltung
-Art. 54.122
-1
-Gegen Verfügungen der Verwaltung über Versicherungspflicht,
-Versicherungswerte, Prämien und Versicherungsleistungen kann innert
-dreissig Tagen Einsprache erhoben werden.
-Rekurs bei der Verwaltungskommission
-Art. 55.123
-1
-Einspracheentscheide der Verwaltung über Versicherungspflicht,
-Versicherungswerte, Prämien und Versicherungsleistungen können innert
-vierzehn Tagen mit Rekurs bei der Verwaltungskommission angefochten
-werden.
-Beschwerde an das Verwaltungsgericht
-Art. 56.124
-1 Gegen Entscheide der Verwaltungskommission über Versicherungspflicht,
-Versicherungswerte, Prämien und Versicherungsleistungen kann Beschwerde
+Art. 54*
 
-beim Verwaltungsgericht erhoben werden.
+(6.)
+
+Einsprache bei der Verwaltung
+
+Gegen Verfügungen der Verwaltung über Versicherungspflicht, Versicherungswerte, Prämien und Versicherungsleistungen kann innert dreissig Tagen Einsprache erhoben werden.
+1
+
+Art. 55*
+
+Rekurs bei der Verwaltungskommission
+
+Einspracheentscheide der Verwaltung über Versicherungspflicht, Versicherungswerte, Prämien und Versicherungsleistungen können innert vierzehn Tagen mit
+Rekurs bei der Verwaltungskommission angefochten werden.
+1
+
+Art. 56*
+
+Beschwerde an das Verwaltungsgericht
+
+Gegen Entscheide der Verwaltungskommission über Versicherungspflicht, Versicherungswerte, Prämien und Versicherungsleistungen kann Beschwerde beim
+Verwaltungsgericht erhoben werden.
+1
+
+Art. 57*
 
 Weitere Vorschriften
-Art. 57.125
+
+Soweit dieses Gesetz nichts anderes bestimmt, findet das Gesetz über die Verwaltungsrechtspflege58 Anwendung.
 1
-Soweit dieses Gesetz nichts anderes bestimmt, findet das Gesetz über die
-Verwaltungsrechtspflege126 Anwendung.
+
+Vorbehalten bleiben die Vorschriften über das gerichtliche Verfahren und über
+die Gebäude- und die Schadenschätzungen.
 2
-Vorbehalten bleiben die Vorschriften über das gerichtliche Verfahren und
-über die Gebäude- und die Schadenschätzungen.
+
+57
+58
+
+G über Beitragsleistung von Feuerversicherungsgesellschaften zu Feuerlöschzwecken,
+sGS 872.1.
+sGS 951.1.
+
+19
+
+873.1
 
 VII. Schlussbestimmungen
+Art. 58*
+
+(7.)
+
 Vorschriften der Regierung
-Art. 58.127
-1 Die Regierung bestimmt auf dem Verordnungswege:
-1. welche Bauten und Gebäudebestandteile nicht unter die Versicherung
-fallen und welche Sachen und Einrichtungen, die nicht
-Gebäudebestandteile sind, in die Versicherung einbezogen werden;
+
+Die Regierung bestimmt auf dem Verordnungswege:
+1. welche Bauten und Gebäudebestandteile nicht unter die Versicherung fallen
+und welche Sachen und Einrichtungen, die nicht Gebäudebestandteile sind, in
+die Versicherung einbezogen werden;
 2. die Schätzungsregeln;
-3. die Beiträge aus dem Feuerschutzfond und aus dem Fond für die
-Verhütung von Elementarschäden.
-2
+3. die Beiträge aus dem Feuerschutzfond und aus dem Fond für die Verhütung
+von Elementarschäden.
+1
 
 Die Regierung bestimmt den Sitz der Anstalt und erlässt die übrigen zum
 Vollzuge dieses Gesetzes erforderlichen Vorschriften.
-3 Die politischen Gemeinden können zur Mitwirkung beim Vollzug
-herangezogen werden.
+2
 
-Art. 59. 128
+Die politischen Gemeinden können zur Mitwirkung beim Vollzug herangezogen
+werden.
+3
+
+Art. 59*
+
+…
+
+Art. 60
+
 Aufhebung bisherigen Rechtes
-Art. 60.
+
 1
-Das Gesetz über die Gebäudeversicherung vom 22. Juni 1925 129 wird
-aufgehoben.
-Übergangsbestimmungen
-Art. 61.130
-Art. 62.131
-Art. 63.132
+
+Das Gesetz über die Gebäudeversicherung vom 22. Juni 192559 wird aufgehoben.
+
+Art. 61
+
+Übergangsbestimmungen60
+
+Art. 62
+
+61
+
+Art. 63
+
+62
+
+Art. 64
+
 Vollzugsbeginn
-Art. 64.
-1 Die Regierung 133 bestimmt, wann dieses Gesetz in Vollzug tritt. 134
 
-Schlussbestimmungen des II. Nachtragsgesetzes vom 11. Januar 1996135
-II.
-Das Gesetz über den Feuerschutz vom 18. Juni 1968 136 wird wie folgt
-geändert:
+1
 
-Überschrift nach Art. 51quinquies (neu). IIIbis. Beiträge
-Feuerschutzabgabe
+Die Regierung bestimmt, wann dieses Gesetz in Vollzug tritt. 63*
 
-Art. 51sexies (neu).
-1 Die Gebäudeeigentümer entrichten eine zweckgebundene
-Abgabe zur Finanzierung der staatlichen Feuerschutzaufgaben.
-2 Die Abgabe beträgt höchstens 20 Rappen je tausend Franken
-des versicherten Gebäudewertes.
-3 Die Regierung legt durch Verordnung die Höhe der Abgabe
-fest. Sie kann Veranlagung und Bezug der
-Gebäudeversicherungsanstalt übertragen.
-III.
+59
+60
+61
+62
+63
 
-Im Gesetz über die Gebäudeversicherung vom 26. Dezember 1960 137 wird
-«Regierungsrat» unter Anpassung an den Text ersetzt durch «Regierung».
+20
 
-1 nGS 1, 467; nGS 12-27; nGS 13-118. Vom Grossen Rat erlassen am
-24. November 1960, nach unbenützter Referendumsfrist rechtsgültig
-geworden am 26. Dezember 1960, in Vollzug ab 1. Januar 1961. Geändert
-durch Art. 127 VRP vom 16. Mai 1965, nGS 3, 477 (sGS 951.1); Art. 60 FSG
-vom 18. Juni 1968, nGS 5, 511 (sGS 871.1); Art. 211 StG vom 23. Juni 1970,
-nGS 7, 171 (sGS 811.1); NG vom 3. Dezember 1976, nGS 11-137 (in
-Vollzug ab 1. März 1977; Art. 22 bis 24 und die Aufhebung von Art. 25 und
-26 in Vollzug ab 1. Januar 1979; siehe Abschnitt III der
-Schlussbestimmungen des VII. Nachtrags zur VV zum GVG, sGS 873.11; II.
-NG vom 11. Januar 1996, nGS 31-133; Abschnitt II Ziff. 5 des NG zum
-StVG vom 1. Juli 1999, nGS 35-15 (sGS 140.1); Art. 16 GGS vom
-9. November 2000, nGS 35-64 (sGS 814.1); Abschnitt II Ziff. 23 des
-V. Nachtrag zur VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1).
-2 ABl 1959, 1016.
-3 G über die Gebäudeversicherung vom 22. Juni 1925, bGS 4, 589.
-4 Eingefügt durch II. NG.
-5 Vgl. Art. 8 Abs. 2 FSG, sGS 871.1.
-6 G über die Kantonshilfskasse für nichtversicherbare Elementarschäden,
-sGS 383.1; VV dazu, sGS 383.11.
-7 Fassung gemäss NG.
-8 Abs. 4 aufgehoben durch NG.
-9 Fassung gemäss II. NG.
-10 Fassung gemäss II. NG.
-11 Geändert durch GGS.
-12 Finanzdepartement; Art. 24 lit. f GeschR, sGS 141.3.
-13 Fassung gemäss II. NG.
-14 Fassung gemäss NG.
-15 Finanzkontrolle; vgl. Art. 2 der V über die Finanzkontrolle, sGS 831.3.
-16 Fassung gemäss II. NG.
-17 Fassung gemäss II. NG.
-18 Fassung gemäss II. NG.
-19 Finanzkontrolle; vgl. Art. 2 der V über die Finanzkontrolle, sGS 831.3.
-20 Fassung gemäss II. NG.
-21 Fassung gemäss II. NG.
-22 Siehe ferner Art. 32 Abs. 2 und Art. 58 Abs. 2 dieses G.
-23 Fassung gemäss II. NG.
-24 Abs. 2 eingefügt durch II. NG; vgl. Art. 10 Abs. 2 des BG über die
-politischen und polizeilichen Garantien zugunsten der Eidgenossenschaft
-(Garantiegesetz) vom 26. März 1934, SR 170.21.
-25 Fassung gemäss II. NG.
-26 Eingefügt durch II. NG.
-27 Eingefügt durch II. NG.
-28 Fassung gemäss II. NG.
-29 Art. 18 Abs. 2 dieses G.
-30 Art. 14 dieses G.
-31 Geändert durch GGS.
-32 sGS 814.1.
-33 Zweiter Satz eingefügt durch II. NG.
-34 Eingefügt durch II. NG.
-35 Eingefügt durch GGS.
-36 Vgl. Art. 37 und 49 dieses G.
-37 Vgl. insbesondere Art. 49 ff. BauG, sGS 731.1.
-38 Vgl. insbesondere Art. 15 ff. FSG, sGS 871.1; Art. 7 ff. der VV dazu,
-sGS 871.11.
-39 Fassung gemäss NG.
-40 Art. 87 BauG, sGS 731.1.
-41 Art. 78 BauG, sGS 731.1.
-42 Art. 13 dieses G.
-43 Art. 12 dieses G.
-44 Art. 13 dieses G.
-45 Fassung gemäss NG.
-46 Fassung gemäss NG.
-47 Geändert durch FSG.
-48 FSG, sGS 871.1, und VV dazu, sGS 871.11.
-49 Fassung des ersten Satzes gemäss II. NG.
-50 Vgl. Art 143 ff. des BG betreffend die Ergänzung des Schweizerischen
-Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
-220.
-51 Eingefügt durch NG.
-52 Fassung gemäss II. NG
-53 sGS 873.11.
-54 Fassung gemäss II. NG.
+bGS 4, 589.
+Überholt durch Vollzug.
+Überholt durch Vollzug.
+Überholt durch Vollzug.
+In Vollzug ab 1. Januar 1961.
 
-55 Fassung gemäss II. NG.
-56 Fassung gemäss II. NG.
-57 Eingefügt durch II. NG.
-58 sGS 873.11.
-59 Eingefügt durch II. NG.
-60 Aufgehoben durch NG.
-61 Aufgehoben durch NG.
-62 Fassung gemäss II. NG.
-63 Fassung gemäss II. NG.
-64 Aufgehoben durch II. NG.
-65 Fassung gemäss II. NG.
-66 Vgl. Art. 80 Abs. 2 des BG über Schuldbetreibung und Konkurs vom 11.
-April 1889, SR 281.1. Für die Prämien besteht ein gesetzliches
-Grundpfandrecht, das allen eingetragenen Pfandrechten vorgeht; Art. 167
-Abs. 2 Ziff. 1 EG zum Schweizerischen Zivilgesetzbuch, sGS 911.1.
-67 Art. 54 ff. dieses G.
-68 Fassung gemäss NG.
-69 Eingefügt durch II. NG.
-70 sGS 873.11.
-71 Fassung gemäss NG.
-72 Fassung gemäss II. NG.
-73 Fassung gemäss II. NG.
-74 Fassung gemäss NG.
-75 Fassung gemäss II. NG.
-76 Vgl. Art. 125 der eidgV über die Luftfahrt (Luftfahrtverordnung) vom 14.
-November 1973, SR 748.01.
-77 Eingefügt durch II. NG.
-78 Vgl. Art. 33 Abs. 2 der Militärorganisation der Schweizerischen
-Eidgenossenschaft, SR 510.10 (aufgehoben), nunmehr BG über die Armee
-und die Militärverwaltung (Militärgesetz) vom 3. Februar 1995, SR 510.10;
-Art. 86 ff. des Bundesbeschlusses über die Verwaltung der Armee vom 30.
-März 1949, SR 510.30.
-79 Fassung gemäss II. NG.
-80 Fassung gemäss NG.
-81 Fassung von Abs. 2 gemäss NG.
-82 Art. 19 dieses G.
-83 Eingefügt durch II. NG.
-84 Art. 34 dieses G.
-85 sGS 873.11.
-86 Art. 31 Ziff. 3 Abs. 2, Art. 32, 36 Abs. 2 und 3, Art. 37, 38, 39, 46 Abs.
-2, Art. 47 Abs. 2 und Art. 48 Abs. 3 dieses G.
-87 Abs. 2 aufgehoben durch II. NG.
-88 Eingefügt durch II. NG.
-89 sGS 873.11.
-90 Fassung gemäss NG.
-91 Art. 14 Abs. 4 dieses G.
-92 Art. 14 Abs. 4 dieses G.
-93 Art. 14 Abs. 3 dieses G.
-94 Art. 14 Abs. 2 dieses G.
-95 Eingefügt durch NG.
-96 Fassung gemäss II. NG.
-97 Art. 14 Abs. 4 dieses G.
-98 Art. 14 Abs. 4 dieses G.
-99 Art. 14 Abs. 4 dieses G.
-100 Art. 14 Abs. 3 dieses G.
-101 Art. 14 Abs. 4 dieses G.
-102 Art. 14 Abs. 2 dieses G.
-103 Fassung gemäss NG.
-104 Art. 46 f. dieses G.
-105 Art. 47 dieses G.
-106 Geändert durch NG zum StVG.
-107 Eingefügt durch NG.
-108 Geändert durch NG zum StVG.
-109 Geändert durch NG zum StVG.
-110 Geändert durch FSG.
-111 Eingefügt durch II. NG.
-112 sGS 873.11.
-113 Fassung gemäss II. NG.
-114 Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-115 Vgl. Art. 41 ff. des BG betreffend die Ergänzung des Schweizerischen
-Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR
-220.
+873.1
 
-116 Vgl. Art. 149 Abs. 1 des BG betreffend die Ergänzung des
-Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom
-30. März 1911, SR 220.
-117 Vgl. Art. 149 Abs. 2 des BG betreffend die Ergänzung des
-Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom
-30. März 1911, SR 220.
-118 Vgl. insbesondere Art. 333 des Schweizerischen Zivilgesetzbuchs vom
-10. Dezember 1907, SR 210; Art. 55 des BG betreffend die Ergänzung des
-Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom
-30. März 1911, SR 220; Art. 1 ff. des BG über die Verantwortlichkeit des
-Bundes sowie seiner Behördemitglieder und Beamten
-(Verantwortlichkeitsgesetz) vom 14. März 1958, SR 170.32; Art. 1 ff. VG,
-sGS 161.1.
-119 Art. 33 Abs. 1 und 2 dieses G.
-120 V über die Beiträge aus dem Feuerschutzfond, sGS 872.3; Art. 45 Abs.
-1 der VV zum FSG, sGS 871.11; Art. 5 der V über die Entschädigungen der
-Blitzschutzkontrolleure, sGS 871.13.
-121 G über Beitragsleistung von Feuerversicherungsgesellschaften zu
-Feuerlöschzwecken, sGS 872.1.
-122 Geändert durch V. Nachtrag zur VRP.
-123 Geändert durch V. Nachtrag zur VRP.
-124 Geändert durch GGS.
-125 Geändert durch V. Nachtrag zur VRP.
-126 sGS 951.1.
-127 Geändert durch GGS.
-128 Aufgehoben durch StG.
-129 bGS 4, 589.
-130 Überholt durch Vollzug.
-131 Überholt durch Vollzug.
-132 Überholt durch Vollzug.
-133 Fassung gemäss II. NG.
-134 In Vollzug ab 1. Januar 1961.
-135 nGS 31-133.
-136 sGS 871.1.
-137 sGS 873.1.
+* Änderungstabelle - Nach Bestimmung
+Bestimmung
+Erlass
+Art. 1bis
+Art. 2, Abs. 2
+Art. 2, Abs. 4
+Art. 2bis
+Art. 3, Abs. 1, 4.
+Art. 4
+Art. 5, Abs. 2
+Art. 5, Abs. 2
+Art. 6, Abs. 1
+Art. 7
+Art. 7, Abs. 1
+Art. 7, Abs. 2
+Art. 7, Abs. 3
+Art. 9
+Art. 9, Abs. 2
+Art. 10
+Art. 10bis
+Art. 10ter
+Art. 11
+Art. 13
+Art. 14, Abs. 1
+Art. 14, Abs. 5
+Art. 16bis
+Art. 17, Abs. 2
+Art. 18, Abs. 1
+Art. 18, Abs. 2
+Art. 20, Abs. 2
+Art. 21, Abs. 4
+Art. 21bis
+Art. 22, Abs. 2
+Art. 23
+Art. 24
+Art. 24bis
+Art. 24bis
+Art. 24ter
+Art. 25
+
+Änderungstyp
+Grunderlass
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+
+nGS-Fundstelle
+1, 467
+31–133
+11–137
+11–137
+31–133
+31–133
+35–64
+11–137
+31–133
+31–133
+31–133
+
+Erlassdatum
+26.12.1960
+11.01.1996
+03.12.1976
+03.12.1976
+11.01.1996
+11.01.1996
+09.11.2000
+03.12.1976
+11.01.1996
+11.01.1996
+11.01.1996
+
+Vollzugsbeginn
+01.01.1961
+keine Angabe
+01.03.1977
+01.03.1977
+keine Angabe
+keine Angabe
+keine Angabe
+01.03.1977
+keine Angabe
+keine Angabe
+keine Angabe
+
+31–133
+31–133
+31–133
+31–133
+
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+31–133
+44–116
+31–133
+31–133
+31–133
+35–64
+31–133
+31–133
+35–64
+11–137
+11–137
+11–137
+5, 511
+31–133
+11–137
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+11–137
+
+11.01.1996
+17.05.2009
+11.01.1996
+11.01.1996
+11.01.1996
+09.11.2000
+11.01.1996
+11.01.1996
+09.11.2000
+03.12.1976
+03.12.1976
+03.12.1976
+18.06.1968
+11.01.1996
+03.12.1976
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+03.12.1976
+
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.03.1977
+01.03.1977
+01.03.1977
+keine Angabe
+keine Angabe
+01.03.1977
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.1979
+
+21
+
+873.1
+Bestimmung
+Art. 26
+Art. 27
+Art. 28
+Art. 29, Abs. 1
+Art. 29, Abs. 2
+Art. 29bis
+Art. 30
+Art. 30, Abs. 3
+Art. 31, Abs. 1, 3.
+Art. 31, Abs. 1, 4.
+Art. 31bis
+Art. 32, Abs. 2
+Art. 32, Abs. 2
+Art. 33, Abs. 2
+Art. 35bis
+Art. 36, Abs. 2
+Art. 36bis
+Art. 37
+Art. 37bis
+Art. 37bis, Abs. 1
+Art. 39
+Art. 42
+Art. 42bis
+Art. 45
+Art. 47
+Art. 48, Abs. 1
+Art. 48bis
+Art. 49
+Art. 54
+Art. 55
+Art. 56
+Art. 57
+Art. 58
+Art. 59
+Art. 64, Abs. 1
+
+Änderungstyp
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+
+nGS-Fundstelle
+11–137
+31–133
+31–133
+31–133
+11–137
+31–133
+11–137
+31–133
+11–137
+31–133
+31–133
+11–137
+31–133
+11–137
+31–133
+31–133
+31–133
+11–137
+11–137
+31–133
+11–137
+35–15
+11–137
+35–15
+35–15
+5, 511
+31–133
+31–133
+42–55
+42–55
+35–64
+42–55
+35–64
+7, 171
+31–133
+
+Erlassdatum
+03.12.1976
+11.01.1996
+11.01.1996
+11.01.1996
+03.12.1976
+11.01.1996
+03.12.1976
+11.01.1996
+03.12.1976
+11.01.1996
+11.01.1996
+03.12.1976
+11.01.1996
+03.12.1976
+11.01.1996
+11.01.1996
+11.01.1996
+03.12.1976
+03.12.1976
+11.01.1996
+03.12.1976
+01.07.1999
+03.12.1976
+01.07.1999
+01.07.1999
+18.06.1968
+11.01.1996
+11.01.1996
+23.01.2007
+23.01.2007
+09.11.2000
+23.01.2007
+09.11.2000
+23.06.1970
+11.01.1996
+
+Vollzugsbeginn
+01.01.1979
+keine Angabe
+keine Angabe
+keine Angabe
+01.03.1977
+keine Angabe
+01.03.1977
+keine Angabe
+01.03.1977
+keine Angabe
+keine Angabe
+01.03.1977
+keine Angabe
+01.03.1977
+keine Angabe
+keine Angabe
+keine Angabe
+01.03.1977
+01.03.1977
+keine Angabe
+01.03.1977
+keine Angabe
+01.03.1977
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+
+nGS-Fundstelle
+1, 467
+5, 511
+5, 511
+
+* Änderungstabelle - Nach Erlassdatum
+Erlassdatum
+26.12.1960
+18.06.1968
+18.06.1968
+
+22
+
+Vollzugsbeginn
+01.01.1961
+keine Angabe
+keine Angabe
+
+Bestimmung
+Erlass
+Art. 20, Abs. 2
+Art. 48, Abs. 1
+
+873.1
+Erlassdatum
+23.06.1970
+03.12.1976
+03.12.1976
+03.12.1976
+03.12.1976
+03.12.1976
+03.12.1976
+03.12.1976
+03.12.1976
+03.12.1976
+03.12.1976
+03.12.1976
+03.12.1976
+03.12.1976
+03.12.1976
+03.12.1976
+03.12.1976
+03.12.1976
+03.12.1976
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+
+Vollzugsbeginn
+keine Angabe
+01.03.1977
+01.03.1977
+01.03.1977
+01.03.1977
+01.03.1977
+01.03.1977
+01.03.1977
+01.01.1979
+01.01.1979
+01.03.1977
+01.03.1977
+01.03.1977
+01.03.1977
+01.03.1977
+01.03.1977
+01.03.1977
+01.03.1977
+01.03.1977
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Bestimmung
+Art. 59
+Art. 2, Abs. 2
+Art. 2, Abs. 4
+Art. 5, Abs. 2
+Art. 17, Abs. 2
+Art. 18, Abs. 1
+Art. 18, Abs. 2
+Art. 21bis
+Art. 25
+Art. 26
+Art. 29, Abs. 2
+Art. 30
+Art. 31, Abs. 1, 3.
+Art. 32, Abs. 2
+Art. 33, Abs. 2
+Art. 37
+Art. 37bis
+Art. 39
+Art. 42bis
+Art. 1bis
+Art. 2bis
+Art. 3, Abs. 1, 4.
+Art. 5, Abs. 2
+Art. 6, Abs. 1
+Art. 7
+
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Art. 7, Abs. 1
+Art. 7, Abs. 2
+Art. 7, Abs. 3
+Art. 9
+
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Art. 9, Abs. 2
+Art. 10bis
+Art. 10ter
+Art. 11
+Art. 14, Abs. 1
+Art. 14, Abs. 5
+Art. 21, Abs. 4
+Art. 22, Abs. 2
+Art. 23
+Art. 24
+Art. 24bis
+Art. 24bis
+
+Änderungstyp
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+7, 171
+11–137
+11–137
+11–137
+11–137
+11–137
+11–137
+11–137
+11–137
+11–137
+11–137
+11–137
+11–137
+11–137
+11–137
+11–137
+11–137
+11–137
+11–137
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+
+23
+
+873.1
+Erlassdatum
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+01.07.1999
+01.07.1999
+01.07.1999
+09.11.2000
+09.11.2000
+09.11.2000
+09.11.2000
+09.11.2000
+23.01.2007
+23.01.2007
+23.01.2007
+17.05.2009
+
+24
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Bestimmung
+Art. 24ter
+Art. 27
+Art. 28
+Art. 29, Abs. 1
+Art. 29bis
+Art. 30, Abs. 3
+Art. 31, Abs. 1, 4.
+Art. 31bis
+Art. 32, Abs. 2
+Art. 35bis
+Art. 36, Abs. 2
+Art. 36bis
+Art. 37bis, Abs. 1
+Art. 48bis
+Art. 49
+Art. 64, Abs. 1
+Art. 42
+Art. 45
+Art. 47
+Art. 4
+Art. 13
+Art. 16bis
+Art. 56
+Art. 58
+Art. 54
+Art. 55
+Art. 57
+Art. 10
+
+Änderungstyp
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+31–133
+35–15
+35–15
+35–15
+35–64
+35–64
+35–64
+35–64
+35–64
+42–55
+42–55
+42–55
+44–116
