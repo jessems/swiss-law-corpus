@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.261"
 title: "Verordnung über die Steuerbefreiung juristischer Personen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/109696/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/109702/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20579"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Verordnung
 über die Steuerbefreiung juristischer Personen (SBV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 111 Buchstabe a des Steuergesetzes vom 21. Mai 2000 (StG) [BSG 661.11],
+gestützt auf Artikel 111 Buchstabe a des Steuergesetzes vom 21. Mai 2000 (StG [BSG 661.11]),
 auf Antrag der Finanzdirektion,
 beschliesst:
 1. Geltungsbereich
@@ -209,14 +209,16 @@ Steuerbefreiungsgesuch
 
 Gesuch hin.
 2 Während des Gesuchsverfahrens wird das Veranlagungsverfahren sistiert.
-3 Vorsorgeeinrichtungen haben dem Gesuch einen Nachweis beizufügen, dass die Statuten und das
+3 Vorsorgeeinrichtungen haben dem Gesuch einen Nachweis beizufügen, dass die Statuten von der
 
-Reglement von der Aufsichtsbehörde genehmigt worden sind.
-Art. 18
+Aufsichtsbehörde genehmigt und das Reglement von der Aufsichtsbehörde geprüft worden sind. [Fassung
+vom 21. 10. 2009]
+
+Art. 18 [Fassung vom 21. 10. 2009]
 Änderung der Statuten und Reglemente; Auskunftspflicht
 Die steuerbefreiten juristischen Personen sowie das Amt für Sozialversicherung und Stiftungsaufsicht
-haben jede genehmigte Änderung der Statuten und Reglemente der kantonalen Steuerverwaltung
-mitzuteilen.
+haben jede genehmigte Änderung der Statuten und jedes Ergebnis der Prüfung von Änderungen von
+Reglementen der kantonalen Steuerverwaltung mitzuteilen.
 Art. 19
 Dauer der Steuerbefreiung
 1 Der Entscheid über eine Steuerbefreiung gilt unter Vorbehalt eines neuen, abweichenden Entscheides
@@ -251,3 +253,6 @@ BAG 00–93, in Kraft am 1. 1. 2001
 
 17.10.2007 V
 BAG 07–109, in Kraft am 1. 1. 2008
+21.10.2009 V
+über die Aufsicht über die Stiftungen und die Vorsorgeeinrichtungen, BAG 09–127 (Art. 21), in Kraft am 1.
+1. 2010
