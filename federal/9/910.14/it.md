@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/179"
 title: "Ordinanza del 4 aprile 2001 sul promovimento regionale della qualità e dell'interconnessione delle superfici di compensazione ecologica nell'agricoltura (Ordinanza sulla qualità ecologica, OQE)"
 short: "OQE"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/179/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-179-20080101-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/179/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-179-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -100,15 +100,13 @@ g.8
 pascoli boschivi (pascoli alberati, selve);
 
 h.9 vigneti con biodiversità naturale.
-2 Le esigenze che il Cantone stabilisce in materia di qualità biologica delle super-
-
-fici di compensazione ecologica devono corrispondere alle direttive secondo l’articolo 20 e alle esigenze minime secondo l’allegato 1 e devono essere approvate
+2 Le esigenze che il Cantone stabilisce in materia di qualità biologica delle superfici di compensazione ecologica devono corrispondere alle direttive secondo l’articolo 20 e alle esigenze minime secondo l’allegato 1 e devono essere approvate
 dall’Ufficio federale dell’agricoltura (UFAG).10
 3 Possono essere versati contributi per le paludi, i siti di riproduzione di anfibi, i
+
 prati e i pascoli secchi di importanza nazionale, conformemente all’articolo 18a
 LPN, se sono annunciati come superfici di compensazione ecologica conformemente
 all’articolo 40 OPD e ai numeri 3.1.2.1 e 3.1.2.2 dell’allegato OPD, se la loro protezione è garantita mediante accordi conclusi fra il Cantone e il gestore e se adempiono le corrispondenti esigenze.11
-
 Art. 4
 
 Interconnessione
@@ -121,7 +119,6 @@ mero 3.1 dell’allegato OPD12 considerate superficie agricola utile e che corri
 gica soltanto se le superfici sono disposte e gestite conformemente alle disposizioni
 di un progetto di interconnessione regionale approvato dal Cantone. Un progetto di
 interconnessione dura sei anni.13
-
 5
 6
 7
@@ -151,9 +148,10 @@ O sulla qualità ecologica
 
 910.14
 
-3 Le esigenze del Cantone in materia di interconnessione di superfici di compensazione ecologica devono corrispondere alle esigenze minime secondo l’allegato 2 e
-devono essere approvate dall’UFAG.14
+3 Le esigenze del Cantone in materia di interconnessione di superfici di compensa-
 
+zione ecologica devono corrispondere alle esigenze minime secondo l’allegato 2 e
+devono essere approvate dall’UFAG.14
 Art. 515
 
 Cumulo
@@ -170,6 +168,7 @@ Periodo obbligatorio
 durante almeno sei anni in modo conforme alle esigenze di cui all’articolo 3. Anche
 i successivi periodi obbligatori durano sei anni.16
 1bis I contributi per l’interconnessione sono versati se il gestore si impegna a gestire
+
 le superfici sino alla scadenza della durata del progetto in modo conforme alle
 esigenze di cui all’articolo 4. I successivi periodi obbligatori durano sei anni.17
 2 Una volta scaduto il periodo obbligatorio, le superfici al beneficio dei contributi di
@@ -209,7 +208,6 @@ Agricoltura
 2 Sono computabili i contributi versati ai gestori sino a concorrenza dei seguenti
 
 importi:
-
 Per la qualità biologica
 (fr. per ha e anno o per albero
 e anno)
@@ -288,9 +286,15 @@ naturale
 
 5.–
 
+Alberi indigeni isolati adatti
+al luogo e viali alberati
+
 5.–
 
 5.–
+
+Altre superfici di compensazione ecologica su superficie
+agricola utile
 
 1000.–
 
@@ -298,10 +302,6 @@ naturale
 
 Alberi da frutto ad alto fusto
 nei campi
-Alberi indigeni isolati adatti
-al luogo e viali alberati
-Altre superfici di compensazione ecologica su superficie
-agricola utile
 
 Sezione 4:
 Procedura per il versamento di contributi per la qualità ecologica,
@@ -331,7 +331,6 @@ O sulla qualità ecologica
 910.14
 
 2 Il giorno di riferimento è la data della rilevazione conformemente all’articolo 5
-
 dell’ordinanza del 7 dicembre 199819 sui dati agricoli.
 
 Art. 10
@@ -372,17 +371,16 @@ Coinvolgimento di organizzazioni
 1 Il Cantone può ricorrere a organizzazioni che garantiscano controlli obiettivi e im-
 
 parziali per l’attestazione della qualità e per controlli.
-
 2 Esso verifica, per campionatura, l’attività esercitata da tali organizzazioni.
 
 Sezione 5: Riduzione e diniego dei contributi
 Art. 14
 1 I Cantoni riducono o negano i contributi se il richiedente:
 
-a.
-
 19
 20
+
+a.
 
 ha fornito, intenzionalmente o per negligenza, indicazioni non veritiere;
 
@@ -414,6 +412,7 @@ Agricoltura
 non ha osservato le prescrizioni rilevanti per l’agricoltura previste dalla legge del 24 gennaio 199121 sulla protezione delle acque, dalla legge del 7 ottobre 198322 sulla protezione dell’ambiente o dalla LPN.
 
 2 L’inosservanza di prescrizioni giusta il capoverso 1 lettera e dev’essere constatata
+
 con una decisione cresciuta in giudicato.
 3 In caso di violazione intenzionale o ripetuta di prescrizioni, i Cantoni possono ne-
 
@@ -449,7 +448,6 @@ Esame della domanda
 2 Collabora con l’Ufficio federale dell’ambiente (UFAM)24 nell’esame delle doman-
 
 de.
-
 3 Per esaminare le domande può ricorrere a periti esterni.
 
 Art. 17
@@ -464,7 +462,6 @@ Versamento degli aiuti finanziari e inoltro dei conteggi
 1 L’UFAG controlla le distinte di pagamento del Cantone e versa a quest’ultimo
 
 l’importo totale.
-
 2 Il Cantone deve restituire i contributi che non possono essere versati entro cinque
 
 anni agli aventi diritto.
@@ -488,9 +485,9 @@ O sulla qualità ecologica
 910.14
 
 3 Il Cantone inoltra all’UFAG entro il 1° dicembre dell’anno di contribuzione il
-
 conteggio principale unitamente alla lista riassuntiva ed entro il 1° marzo dell’anno
 seguente il conteggio finale.
+
 Art. 19
 
 Notificazione di decisioni, rapporto
@@ -531,8 +528,8 @@ Esecuzione
 1 L’UFAG esegue la presente ordinanza, nella misura in cui non ne siano stati inca-
 
 ricati i Cantoni.
-
 2 A tal fine, si avvale della collaborazione dell’UFAM e, se necessario, di altri uffici
+
 federali interessati.
 3 In collaborazione con l’UFAM, vigila sull’esecuzione a livello cantonale.
 
@@ -572,7 +569,14 @@ Art. 22
 Modifica del diritto vigente
 
 I seguenti atti legislativi sono modificati come segue:
-...29
+1. Ordinanza del 7 dicembre 1998 29 sui pagamenti diretti
+Art. 41 cpv. 1
+...
+Art. 45 cpv. 2 frasi introduttive e 3bis
+...
+2. Ordinanza del 16 gennaio 199130 sulla protezione della natura e del paesaggio
+Art. 19
+...
 Art. 23
 
 Entrata in vigore
@@ -581,17 +585,19 @@ La presente ordinanza entra in vigore il 1° maggio 2001.
 
 28
 29
+30
 
 8
 
 Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6313).
-Le modifiche possono essere consultate alla RU 2001 1310.
+RS 910.13. Le modifiche qui appresso sono inserite nell’O menzionata.
+RS 451.1. La modifica qui appresso è inserita nell’O menzionata.
 
 910.14
 
 O sulla qualità ecologica
 
-Allegato 130
+Allegato 131
 (art. 3)
 
 Qualità biologica: Esigenze minime in materia di qualità,
@@ -645,7 +651,7 @@ Esigenze minime in materia di qualità
 Sulla particella sono presenti le piante indicatrici o le strutture necessarie per il
 raggiungimento della qualità minima.
 
-30
+31
 
 Nuovo testo giusta il n. II dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6157).
@@ -706,7 +712,7 @@ fusto a 1,5 m di altezza deve essere di almeno 170 cm.
 
 3.2
 
-31
+32
 
 10
 
@@ -721,7 +727,7 @@ b.
 
 La fascia inerbita può essere utilizzata al massimo una volta all’anno. La
 prima metà di tale fascia può essere utilizzata al più presto alle date stabilite
-nell’articolo 45 capoversi 2 o 3 OPD31. La seconda metà può essere utilizzata al più presto 6 settimane dopo l’utilizzazione della prima metà.
+nell’articolo 45 capoversi 2 o 3 OPD32. La seconda metà può essere utilizzata al più presto 6 settimane dopo l’utilizzazione della prima metà.
 
 RS 910.13
 
@@ -749,9 +755,9 @@ ettaro. La distanza fra gli alberi è al massimo di 30 m.
 c.
 
 Il frutteto ad alto fusto deve essere combinato localmente con un’altra superficie di compensazione ecologica (superficie computabile) situata nell’area
-sottostante oppure a una distanza di al massimo 50 m.32 Per quanto non sia
-stato concordato altrimenti con il servizio cantonale per la protezione della
-natura, sono considerate superfici computabili per i frutteti:
+sottostante oppure ad una distanza di almeno 50 m. Per quanto non sia stato
+concordato altrimenti con il servizio cantonale per la protezione della natura,
+sono considerate superfici computabili per i frutteti:
 – i prati sfruttati in modo estensivo;
 – i prati sfruttati in modo poco intensivo che beneficiano dei contributi
 per la qualità di cui all’articolo 3;
@@ -773,8 +779,6 @@ oltre 200
 
 4.2
 
-32
-
 Grandezza della superficie computabile
 di cui alla lettera c
 0,5 are per albero
@@ -795,8 +799,6 @@ c.
 
 Gli alberi che adempiono le esigenze minime per la qualità e quelli che non
 le adempiono, come pure le superfici computabili sono determinati in un piano corografico.
-
-RU 2010 4089
 
 11
 
