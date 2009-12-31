@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "556.1"
 title: "Dekret betreffend das Begräbniswesen"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/111457/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/111468/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20739"
 format: "pdf"
 ---
@@ -165,8 +165,8 @@ centimètres en tous sens; il ne sera jamais placé deux bières l'une sur l'aut
 cadavres d'un ancien cimetière dans un nouveau, ne peut avoir lieu qu'avec l'autorisation du préfet et sur
 la production du préavis d'un médecin.
 Art. 19
-Les cadavres trouvés seront soumis à une visite officielle; il ne sera cependant procédé d'office à
-l'autopsie d'un cadavre que dans les cas suivants:
+Les cadavres trouvés seront soumis à un examen externe; il ne sera procédé d’office à l’autopsie d’un
+cadavre que dans les cas suivants: [Teneur du 28. 3. 2006]
 a
 
 lorsqu'il y a eu mort violente ou lorsque la cause de la mort est inconnue ou suspecte; il est alors
@@ -181,16 +181,13 @@ c
 
 à la requête des parents du défunt.
 
-Art. 20
-1 Les frais de visite et de sépulture des défunts désignés à l'article précédent sont imputés sur leur
+Art. 20 [Teneur du 28. 3. 2006]
+Sous réserve des dispositions de l’article 389 du Code de procédure pénale du 15 mars 1995 (CPP) [RSB
+321.1], les frais d’examen externe et de sépulture des défunts désignés à l’article précédent sont imputés
+sur leur succession; lorsqu’il n’y a pas de fortune, les frais de sépulture sont à la charge de la commune
+dans laquelle le cadavre a été trouvé; dans les cas prévus à l’article 19, lettre c, les frais d’examen externe
+sont supportés par les parents du défunt.
 
-succession; lorsqu'il n'y a pas de fortune, les frais de sépulture sont à la charge de la commune dans
-laquelle le cadavre a été trouvé; les frais de visite, dans les cas indiqués à l'article 19, lettres a et b, sont
-supportés par l'Etat, et dans le cas prévu à la lettre c,par les parents du défunt.
-2 Les traités conclus avec les Etats étrangers, ainsi que la loi fédérale du 22 juin 1875 concernant les frais
-
-d'entretien et de sépulture de ressortissants pauvres d'autres cantons, sont applicables aux étrangers au
-canton.
 IV. Disposition pénale
 Art. 21 [Teneur du 14. 12. 2004]
 Les contraventions au présent décret, en l’absence d’autre infraction passible d’une peine plus sévère,
@@ -229,10 +226,13 @@ vigueur dès le 1. 1. 2004
 14.12.2004 D
 ROB 06–81 (II.); D fixant les émoluments en matière pénale (DEmoPén); en vigueur dès le 1. 1. 2007
 ACE no 1671 du 6 septembre 2006 (ROB 06–89):
-
 3. Les autres modifications du décret du 7 novembre 1996 fixant les émoluments en matière pénale
 adoptées par le Grand Conseil le 14 décembre 2004 qui comportent des modifications indirectes
 du décret du 25 novembre 1876 concernant les inhumations, du décret du 10 février 1970
 concernant le règlement-norme sur les constructions ainsi que du décret du 22 mars 1994
 concernant la procédure d’octroi du permis de construire (DPC) entrent en vigueur le 1er janvier
 2007
+28.3.2006 D
+
+ROB 08–135; D sur la réforme de l'administration cantonale décentralisée; en vigueur dès le 1. 1. 2010
+(ROB 09–90) [ACE no 1248 du 1. 7. 2009]
