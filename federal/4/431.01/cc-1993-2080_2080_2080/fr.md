@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080"
 title: "Loi du 9 octobre 1992 sur la statistique fédérale (LSF)"
 short: "LSF"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2080_2080_2080-20080801-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2080_2080_2080-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur la statistique fédérale
 431.01
 
 (LSF)
-du 9 octobre 1992 (Etat le 1er août 2008)
+du 9 octobre 1992 (Etat le 1er janvier 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 27sexies, 31quinquies, al. 5, et 85, ch. 1, de la constitution1,
@@ -39,8 +39,8 @@ accomplir ses tâches;
 b.
 
 mettre des résultats statistiques à la disposition des cantons, des communes,
-des milieux scientifiques, de l’économie privée, des partenaires sociaux et du
-public;
+des milieux scientifiques, de l’économie privée, des partenaires sociaux et
+du public;
 
 c.
 
@@ -69,6 +69,10 @@ b.3
 que les unités administratives de l’administration fédérale, à l’exception du
 domaine des EPF, exécutent ou font exécuter.
 
+2 Le Conseil fédéral définit les dispositions de la présente loi qui s’appliquent aux
+
+travaux statistiques du domaine des EPF, de La Poste Suisse et de l’entreprise de
+télécommunications appartenant à la Confédération.4
 RO 1993 2080
 1
 [RS 1 3; RO 1973 1051]. Aux dispositions mentionnées correspondent actuellement les
@@ -85,12 +89,9 @@ fédéraux, en vigueur depuis le 1er janv. 1999 (RS 742.31).
 
 Statistique
 
-2 Le Conseil fédéral définit les articles de la présente loi qui s’appliquent aux travaux
+3 Le Conseil fédéral peut déclarer certaines dispositions de la présente loi applica-
 
-statistiques des EPF, de La Poste Suisse, de l’Entreprise fédérale de télécommunications et des CFF.4
-3 Le Conseil fédéral peut déclarer certaines dispositions de la présente loi applicables
-
-à d’autres organismes, établissements ou particuliers qui:
+bles à d’autres organismes, établissements ou particuliers qui:
 a.
 
 sont soumis à la surveillance de la Confédération;
@@ -104,9 +105,9 @@ c.
 exercent une activité fondée sur une concession ou une autorisation de la
 Confédération.
 
-4 Le Conseil fédéral respecte la liberté de recherche, les tâches légales et l’autonomie
-des organisations auxquelles il applique les al. 2 et 3.
+4 Le Conseil fédéral respecte la liberté de recherche, les tâches légales et l’autono-
 
+mie des organisations auxquelles il applique les al. 2 et 3.
 Art. 3
 
 Tâches de la statistique fédérale
@@ -126,38 +127,21 @@ b.
 analyser les domaines qui font l’objet d’une étroite collaboration entre la
 Confédération et les cantons, notamment la formation, la science et la
 recherche, la culture, le sport, le droit, le tourisme, les finances publiques,
-l’utilisation du territoire, la construction et le logement, les transports, l’énergie, la santé publique et le domaine social;
+l’utilisation du territoire, la construction et le logement, les transports,
+l’énergie, la santé publique et le domaine social;
 
 c.
 
 faciliter la réalisation de projets de recherche d’importance nationale;
 
-d.5
-
-évaluer la mise en œuvre du mandat constitutionnel de l’égalité des sexes et
+d.5 évaluer la mise en œuvre du mandat constitutionnel de l’égalité des sexes et
 de l’égalité entre les personnes handicapées et les personnes non handicapées.
-
 3 Dans le cadre des travaux précités, la Confédération collabore avec les cantons, les
 
 communes, les milieux scientifiques, l’économie privée et les partenaires sociaux et
 les organisations internationales; dans la mesure du possible, elle tient compte de
 leurs besoins en information.
-
-4
-5
-
-2
-
-Nouvelle teneur selon le ch. 10 de l’appendice à la loi du 30 avril 1997 sur l’organisation
-de la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
-Nouvelle teneur selon le ch. 1 de l’annexe à la loi du 13 déc. 2002 sur l’égalité pour les
-handicapés, en vigueur depuis le 1er janv. 2004 (RS 151.3).
-
-Statistique fédérale
-
 Art. 4
-
-431.01
 
 Principes de la collecte des données
 
@@ -165,8 +149,24 @@ Principes de la collecte des données
 
 vés directs, relevés indirects et relevés fondés sur des observations ou sur des mesures) lorsqu’elle dispose des données requises ou qu’un organisme soumis à la présente loi les obtient en application du droit fédéral (données administratives de la
 Confédération).
-2 Si les données relatives à des tiers et servant à établir la statistique fédérale peuvent
 
+4
+
+5
+
+2
+
+Nouvelle teneur selon le ch. II 6 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+2007 2517).
+Nouvelle teneur selon le ch. 1 de l’annexe à la loi du 13 déc. 2002 sur l’égalité pour les
+handicapés, en vigueur depuis le 1er janv. 2004 (RS 151.3).
+
+Statistique fédérale
+
+431.01
+
+2 Si les données relatives à des tiers et servant à établir la statistique fédérale peuvent
 être fournies par les services des cantons ou des communes ou encore par d’autres
 personnes morales de droit public, on les relèvera dans ces services ou chez ces personnes (relevé indirect).
 3 Est réputé relevé direct (enquête) la collecte à la source de données nouvelles, col-
@@ -210,21 +210,12 @@ relevés uniques qui portent sur un petit nombre de personnes.
 
 3 Les institutions chargées d’encourager la recherche et les établissements de recher-
 
-che de la Confédération qui sont soumis à la présente loi peuvent ordonner des relevés à participation facultative, à condition qu’il s’agisse de relevés uniques ou limités
-dans le temps.
+che de la Confédération qui sont soumis à la présente loi peuvent ordonner des relevés à participation facultative, à condition qu’il s’agisse de relevés uniques ou limités dans le temps.
 4 D’autres organismes soumis à la présente loi selon l’art. 2, al. 2 ou 3, sont habilités
 
 à ordonner eux-mêmes:
+
 6
-
-Introduit par l’art. 17 ch. 2 de la loi du 22 juin 2007 sur le recensement, en vigueur depuis
-le 1er janv. 2008 (RS 431.112).
-
-3
-
-431.01
-
-Statistique
 
 a.
 
@@ -238,6 +229,15 @@ c.
 
 des relevés à participation obligatoire, si une autre loi les y autorise.
 
+Introduit par l’art. 17 ch. 2 de la loi du 22 juin 2007 sur le recensement, en vigueur depuis
+le 1er janv. 2008 (RS 431.112).
+
+3
+
+431.01
+
+Statistique
+
 5 Les relevés servant à tester des méthodes peuvent être exécutés sans ordre spécifi-
 
 que pour autant qu’il ne soit pas obligatoire d’y participer.
@@ -250,7 +250,9 @@ Obligations des personnes interrogées
 la représentativité, la comparabilité ou l’actualité d’une statistique l’exigent absolument, obliger des personnes physiques ou morales, de droit public ou de droit privé,
 à répondre. Ces personnes doivent fournir des informations véridiques, dans le délai
 imparti, gratuitement et sous la forme prescrite.
-2 Le relevé a lieu sous la forme qui occasionne le moins de complications administratives aux personnes qui y sont astreintes.
+2 Le relevé a lieu sous la forme qui occasionne le moins de complications adminis-
+
+tratives aux personnes qui y sont astreintes.
 3 Toute personne qui répond à titre volontaire aux questions posées lors d’un relevé,
 
 doit fournir des renseignements véridiques. Le Conseil fédéral peut prévoir une
@@ -275,7 +277,20 @@ entre les cantons et les communes.
 4 Le Conseil fédéral peut prévoir une indemnité en contrepartie des travaux excep-
 
 tionnels ou des prestations supplémentaires fournies à titre volontaire.
+Art. 8
 
+Participation d’autres services
+
+Des services de recherche et d’autres organismes compétents qui sont disposés à
+participer à l’exécution de relevés ou d’autres travaux statistiques peuvent être appelés à le faire, à condition que la protection des données soit garantie. Une indemnité
+peut leur être versée.
+Art. 9
+
+Programme pluriannuel
+
+1 Un programme pluriannuel est établi dans le cadre de chaque programme de légis-
+
+lature.
 7
 8
 
@@ -286,22 +301,8 @@ RS 235.1
 
 Statistique fédérale
 
-Art. 8
-
 431.01
 
-Participation d’autres services
-
-Des services de recherche et d’autres organismes compétents qui sont disposés à participer à l’exécution de relevés ou d’autres travaux statistiques peuvent être appelés à
-le faire, à condition que la protection des données soit garantie. Une indemnité peut
-leur être versée.
-Art. 9
-
-Programme pluriannuel
-
-1 Un programme pluriannuel est établi dans le cadre de chaque programme de légis-
-
-lature.
 2 Ce programme renseigne sur:
 
 a.
@@ -315,7 +316,8 @@ besoin;
 
 c.
 
-les conséquences pour les milieux participant aux relevés et les milieux interrogés;
+les conséquences pour les milieux participant aux relevés et les milieux
+interrogés;
 
 d.
 
@@ -334,7 +336,9 @@ Office fédéral de la statistique
 fédération. Il fournit des prestations de nature statistique aux unités administratives
 de la Confédération, ainsi qu’à d’autres utilisateurs de la statistique fédérale et au
 public.
-2 L’office coordonne la statistique fédérale et crée des bases homogènes qui en assurent la comparabilité nationale et internationale. Il établit le programme pluriannuel
+2 L’office coordonne la statistique fédérale et crée des bases homogènes qui en assu-
+
+rent la comparabilité nationale et internationale. Il établit le programme pluriannuel
 avec le concours d’autres services de statistique et après consultation des milieux
 intéressés. En principe, il effectue lui-même les relevés et élabore des aperçus et des
 statistiques de synthèse, à moins que le Conseil fédéral n’en charge un autre service,
@@ -345,8 +349,20 @@ et des établissements (REE) qui sert à l’exécution des relevés auprès des
 et des établissements. Le Conseil fédéral peut, dans l’intérêt public, prévoir que certaines informations tirées de ce registre soient également utilisées à des fins se rapportant à des personnes.
 3bis L’office, en étroite collaboration avec les cantons, tient un Registre fédéral des
 bâtiments et des logements (RegBL). Ont accès à ce registre la Confédération, à des
-fins statistiques, de recherche ou de planification, et chaque canton, pour la partie des
-données se rapportant à son territoire, afin qu’il puisse accomplir les tâches qui lui
+fins statistiques, de recherche ou de planification, et chaque canton, pour la partie
+des données se rapportant à son territoire, afin qu’il puisse accomplir les tâches qui
+lui sont assignées par la loi. Le Conseil fédéral règle la tenue du registre et édicte des
+dispositions plus détaillées sur la protection des données.9
+3ter L’office, en étroite collaboration avec les hautes écoles, tient un fichier suisse
+
+des étudiants, qui sert à l’établissement des statistiques. Les cantons et les hautes
+écoles sont en droit d’utiliser les informations du registre pour opérer les vérifications nécessaires à leur gestion financière et administrative et à la sauvegarde de
+leurs intérêts juridiques conformément à l’accord intercantonal universitaire du
+
+9
+
+Introduit par l’art. 10 de la loi du 26 juin 1998 sur le recensement fédéral de la population,
+en vigueur depuis le 1er mars 1999 [RO 1999 917].
 
 5
 
@@ -354,34 +370,26 @@ données se rapportant à son territoire, afin qu’il puisse accomplir les tâc
 
 Statistique
 
-sont assignées par la loi. Le Conseil fédéral règle la tenue du registre et édicte des
-dispositions plus détaillées sur la protection des données.9
-3ter L’office, en étroite collaboration avec les hautes écoles, tient un fichier suisse des
-
-étudiants, qui sert à l’établissement des statistiques. Les cantons et les hautes écoles
-sont en droit d’utiliser les informations du registre pour opérer les vérifications
-nécessaires à leur gestion financière et administrative et à la sauvegarde de leurs intérêts juridiques conformément à l’accord intercantonal universitaire du 20 février
-199710. Le Conseil fédéral détermine les caractéristiques qui peuvent être communiqués et les modalités de communication.11
+20 février 199710. Le Conseil fédéral détermine les caractéristiques qui peuvent être
+communiqués et les modalités de communication.11
 3quater L’office tient un registre d’échantillonnage servant à l’exécution des relevés
 auprès des ménages et des personnes. Les fournisseurs de services téléphoniques
-publics sont tenus de communiquer à l’office les données qui concernent leurs clients
-et sont nécessaires à ce registre dans la mesure où ils en disposent. Ils peuvent être
-indemnisés, partiellement ou totalement, de leurs frais. Les organismes associés à
-l’établissement des relevés ne peuvent pas utiliser ces données pour leurs propres
-besoins. Les données du registre d’échantillonnage ne peuvent être utilisées que pour
-des relevés effectués en exécution de la présente loi.12
+publics sont tenus de communiquer à l’office les données qui concernent leurs
+clients et sont nécessaires à ce registre dans la mesure où ils en disposent. Ils peuvent être indemnisés, partiellement ou totalement, de leurs frais. Les organismes
+associés à l’établissement des relevés ne peuvent pas utiliser ces données pour leurs
+propres besoins. Les données du registre d’échantillonnage ne peuvent être utilisées
+que pour des relevés effectués en exécution de la présente loi.12
 3quinquies Le Conseil fédéral règle les modalités.13
 4 Pour permettre à l’office d’accomplir ses tâches, les unités administratives et les
 
 autres organismes, pour autant qu’ils soient soumis à l’art. 2, al. 3, de la présente loi,
-lui communiquent les bases et les résultats de leurs travaux statistiques; au besoin, ils
-lui fournissent aussi des données provenant de leurs fichiers et de leurs relevés.
-5 L’obligation légale de maintien du secret ou le blocage des données ne peut justi-
-
-fier le refus de communiquer les informations requises à l’office que si une loi fédérale interdit expressément la communication ou l’utilisation des données à des fins
+lui communiquent les bases et les résultats de leurs travaux statistiques; au besoin,
+ils lui fournissent aussi des données provenant de leurs fichiers et de leurs relevés.
+5 L’obligation légale de maintien du secret ou le blocage des données ne peut justifier le refus de communiquer les informations requises à l’office que si une loi fédérale interdit expressément la communication ou l’utilisation des données à des fins
 statistiques. L’office n’est pas autorisé à communiquer ces données en vertu de
 l’art. 19 de la présente loi et de l’art. 2214 de la loi fédérale du 19 juin 199215 sur la
 protection des données.
+
 Art. 11
 
 Autres producteurs de statistiques de la Confédération
@@ -392,7 +400,13 @@ sente loi effectuent les relevés conformément aux al. 2 à 4 de l’art. 5 de 
 loi. Le Conseil fédéral peut en particulier charger une unité administrative ou, avec
 son accord, un organisme ou un établissement soumis à la loi, d’effectuer d’autres
 relevés.
-9
+2 Les organes de la Confédération qui effectuent des relevés sans s’occuper exclusi-
+
+vement de statistique ni de recherche désignent un ou plusieurs services de statistique qu’ils chargent d’effectuer leurs travaux statistiques.
+3 En règle générale, l’exploitation de données administratives de la Confédération à
+des fins statistiques est l’affaire de l’unité administrative, de l’organisme ou de l’établissement qui gère ces données. Le traitement peut toutefois être confié à l’office,
+après entente avec celui-ci ou en vertu d’un arrêté du Conseil fédéral.
+
 10
 11
 12
@@ -402,8 +416,6 @@ relevés.
 
 6
 
-Introduit par l’art. 10 de la loi du 26 juin 1998 sur le recensement fédéral de la population,
-en vigueur depuis le 1er mars 1999 [RO 1999 917].
 RO 1999 1503
 Introduit par l’art. 25 de la loi du 8 oct. 1999 sur l’aide aux universités, en vigueur du
 1er avril 2000 au 31 déc. 2007 (RS 414.20).
@@ -418,25 +430,18 @@ Statistique fédérale
 
 431.01
 
-2 Les organes de la Confédération qui effectuent des relevés sans s’occuper exclusi-
+4 L’office conseille les autres producteurs de statistiques de la Confédération et met
 
-vement de statistique ni de recherche désignent un ou plusieurs services de statistique qu’ils chargent d’effectuer leurs travaux statistiques.
-3 En règle générale, l’exploitation de données administratives de la Confédération à
-
-des fins statistiques est l’affaire de l’unité administrative, de l’organisme ou de l’établissement qui gère ces données. Le traitement peut toutefois être confié à l’office,
-après entente avec celui-ci ou en vertu d’un arrêté du Conseil fédéral.
-4 L’office conseille les autres producteurs de statistiques de la Confédération et met à
-
-leur disposition les données dont ils ont besoin, dans la mesure où la législation sur
+à leur disposition les données dont ils ont besoin, dans la mesure où la législation sur
 la protection des données le lui permet.
 Art. 12
 
 Coordination
 
-1 L’office doit être consulté à propos des méthodes et des questionnaires utilisés pour
+1 L’office doit être consulté à propos des méthodes et des questionnaires utilisés
 
-les relevés, au sujet des aperçus et des statistiques de synthèse et des autres sources
-de données de la statistique fédérale.
+pour les relevés, au sujet des aperçus et des statistiques de synthèse et des autres
+sources de données de la statistique fédérale.
 2 L’office s’emploie à coordonner les statistiques fédérales et les statistiques canto-
 
 nales, notamment à harmoniser les programmes des relevés, et, en vue de leur traitement, les registres ou autres fichiers.
@@ -448,14 +453,15 @@ Art. 13
 
 Commission de la statistique fédérale
 
-1 Le Conseil fédéral institue une Commission de la statistique fédérale. Elle conseille
+1 Le Conseil fédéral institue une Commission de la statistique fédérale. Elle con-
 
-le Conseil fédéral et les producteurs de statistiques de la Confédération sur toutes les
-questions qui ont trait à la statistique fédérale.
+seille le Conseil fédéral et les producteurs de statistiques de la Confédération sur
+toutes les questions qui ont trait à la statistique fédérale.
 2 La
 
 commission comprend des représentants des cantons, des communes, des
-milieux scientifiques, de l’économie privée, des partenaires sociaux, des unités administratives de la Confédération et des organismes soumis à la présente loi.
+milieux scientifiques, de l’économie privée, des partenaires sociaux, des unités
+administratives de la Confédération et des organismes soumis à la présente loi.
 
 Section 4
 
@@ -472,16 +478,15 @@ autre utilisation ou que la personne concernée n’y ait consenti par écrit.
 2 Les personnes chargées de travaux statistiques sont tenues de garder le secret sur
 
 les données concernant des personnes physiques ou morales dont elles ont eu connaissance dans l’exercice de leur fonction. Sont soumises à cette obligation notamment les personnes appelées à participer aux relevés effectués dans les cantons et
+dans les communes ou auprès d’autres services, et celles qui reçoivent des données
+conformément à l’art. 19.
 
 7
 
 431.01
+Art. 14a16
 
 Statistique
-
-dans les communes ou auprès d’autres services, et celles qui reçoivent des données
-conformément à l’art. 19.
-Art. 14a16
 
 Appariement de données
 
@@ -490,25 +495,23 @@ Appariement de données
 nées à condition de les rendre anonymes. Si des données sensibles sont appariées ou
 si l’appariement de données permet d’établir des profils de la personnalité, les données appariées doivent être effacées une fois les travaux statistiques d’exploitation
 terminés. Le Conseil fédéral règle les modalités.
-2 Les services cantonaux et communaux de statistique ne sont autorisés à apparier les
-données de l’office avec d’autres données pour exécuter leurs tâches en matière de
-statistiques qu’avec l’accord écrit de ce dernier et aux conditions qu’il aura fixées.
+2 Les services cantonaux et communaux de statistique ne sont autorisés à apparier
 
+les données de l’office avec d’autres données pour exécuter leurs tâches en matière
+de statistiques qu’avec l’accord écrit de ce dernier et aux conditions qu’il aura
+fixées.
 Art. 15
 
 Sécurité et conservation des données
 
-1 Tous
+1 Tous les services traitant des données personnelles provenant de la statistique
 
-les services traitant des données personnelles provenant de la statistique
 fédérale ou qui lui sont destinées ont l’obligation de les protéger contre tout traitement abusif en prenant les mesures techniques et les mesures d’organisation qui
 s’imposent.
-
 2 Les organes responsables de relevés n’ont le droit de conserver les listes des noms
 
-et adresses établies pour la préparation, l’exécution et la coordination des relevés que
-tant qu’ils en ont besoin pour ces travaux. Les dispositions concernant le Registre
-des entreprises et des établissements restent réservées.
+et adresses établies pour la préparation, l’exécution et la coordination des relevés
+que tant qu’ils en ont besoin pour ces travaux. Les dispositions concernant le Registre des entreprises et des établissements restent réservées.
 3 Les questionnaires ou autres documents d’enquête qui, outre les données requises,
 
 indiquent les noms des personnes concernées ou des codes permettant de les identifier ne peuvent être traités que par les organes responsables du relevé. Ces documents doivent être détruits dès que le dépouillement est achevé.
@@ -524,7 +527,11 @@ des données
 
 1 La protection des données de l’ensemble des travaux statistiques est régie par les
 dispositions de la présente loi et par celles de la loi fédérale du 19 juin 1992 sur la
-protection des données18 qui concernent les traitements aux fins de recherche, de planification et de statistique.
+protection des données18 qui concernent les traitements aux fins de recherche, de
+planification et de statistique.
+2 Le Conseil fédéral édicte, pour la collecte des données et pour leur traitement par
+des organes fédéraux, les dispositions complémentaires concernant la protection et la
+sécurité des données.
 
 16
 17
@@ -540,13 +547,9 @@ RS 235.1
 
 Statistique fédérale
 
-431.01
-
-2 Le Conseil fédéral édicte, pour la collecte des données et pour leur traitement par
-des organes fédéraux, les dispositions complémentaires concernant la protection et la
-sécurité des données.
-
 Art. 17
+
+431.01
 
 Protection des données dans les cantons
 
@@ -571,16 +574,16 @@ Publications
 
 cielles sous une forme adaptée aux besoins des utilisateurs. Les résultats non publiés
 leur sont rendus accessibles sous une forme appropriée.
-2 A cet effet, l’office met sur pied l’infrastructure nécessaire; il la met à la disposition
+2 A cet effet, l’office met sur pied l’infrastructure nécessaire; il la met à la disposi-
 
-des autres producteurs de statistiques, pour qu’ils puissent diffuser leurs résultats.
+tion des autres producteurs de statistiques, pour qu’ils puissent diffuser leurs résultats.
 3 Sous réserve des publications prescrites par la loi, les résultats doivent être présen-
 
 tés sous une forme qui rend impossible toute déduction sur la situation d’une personne physique ou morale, sauf si les données traitées ont été rendues publiques par
 la personne concernée.
-4 Le Conseil fédéral peut, pour d’autres raisons impérieuses, limiter l’accès à certains
-résultats.
+4 Le Conseil fédéral peut, pour d’autres raisons impérieuses, limiter l’accès à cer-
 
+tains résultats.
 Art. 19
 
 Autres prestations de services
@@ -607,15 +610,17 @@ c.
 
 la forme choisie par le destinataire pour communiquer les résultats ne permet
 pas d’identifier les personnes concernées et
-9
 
-431.01
 d.
-
-Statistique
 
 tout porte à croire que le destinataire respectera le secret statistique et les
 autres dispositions relatives à la protection des données.
+
+9
+
+431.01
+
+Statistique
 
 3 L’office peut exécuter des travaux de durée limitée (recherche, analyse, conseils)
 
@@ -636,8 +641,8 @@ Art. 21
 
 Emoluments
 
-Le Conseil fédéral fixe les émoluments des publications, des prestations de service et
-des autorisations.
+Le Conseil fédéral fixe les émoluments des publications, des prestations de service
+et des autorisations.
 
 Section 6
 
@@ -661,26 +666,27 @@ Poursuite pénale
 
 1 Les cantons poursuivent et jugent les violations de l’obligation de renseigner com-
 
-mises lors des relevés exécutés par leurs organes et les violations du secret statistique
-commises par eux.
+mises lors des relevés exécutés par leurs organes et les violations du secret statistique commises par eux.
+2 Le département compétent poursuit et juge les autres infractions en fonction des
+
+dispositions de procédure de la loi fédérale du 22 mars 1974 sur le droit pénal administratif20.
 
 19
+
+20
 
 10
 
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
 selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
 de la LF du 13 déc. 2002 (RO 2006 3459).
+RS 313.0
 
 Statistique fédérale
 
 431.01
 
-2 Le département compétent poursuit et juge les autres infractions en fonction des
-
-dispositions de procédure de la loi fédérale du 22 mars 1974 sur le droit pénal administratif20.
 3 Les dispositions générales du code pénal21 et les art. 6 et 7 de la loi fédérale du
-
 22 mars 1974 sur le droit pénal administratif sont applicables.
 
 Section 7
@@ -704,15 +710,13 @@ Référendum et entrée en vigueur
 
 Date de l’entrée en vigueur : 1er août 199323
 
-20
 21
 22
 23
 
-RS 313.0
 RS 311.0
-Abrogé par le ch. II 20 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+Abrogé par le ch. II 20 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 ACF du 30 juin 1993 (RO 1993 2089)
 
 11
@@ -728,9 +732,9 @@ Abrogation et modification d’actes législatifs
 statistiques en Suisse
 Abrogée
 
-2. Arrêté fédéral du 17 septembre 187525 concernant le relevé statistique
-des naissances, décès, mariages, divorces et déclarations de nullité
-de mariages
+2. Arrêté fédéral du 17 septembre 187525 concernant le relevé
+statistique des naissances, décès, mariages, divorces et déclarations de
+nullité de mariages
 Abrogé
 
 3. Loi fédérale du 27 juin 197326 concernant les relevés statistiques
@@ -790,8 +794,7 @@ Abrogé
 11. Loi du 3 octobre 1951 sur l’agriculture34
 Art. 32, note marginale
 …
-Art. 33
-…
+
 30
 31
 32
@@ -815,6 +818,8 @@ ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch.
 
 Statistique
 
+Art. 33
+…
 Art. 34 à 37
 Abrogés
 Art. 111, avant-dernier al.
@@ -835,17 +840,31 @@ Art. 3
 Art. 5 à 13
 Abrogés
 
-14. Loi fédérale du 6 octobre 198937 sur le service de l’emploi et
-la location de services
-Art. 36, al. 1 et 3
-…
-
 35
 36
-37
 
 14
 
 RS 923.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 951.95. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+
+Statistique fédérale
+
+431.01
+
+14. Loi fédérale du 6 octobre 198937 sur le service de l’emploi et
+la location de services
+Art. 36, al. 1 et 3
+…
+
+37
+
 RS 823.11. La modification mentionnée ci-dessous est insérée dans ladite loi.
+
+15
+
+431.01
+
+16
+
+Statistique

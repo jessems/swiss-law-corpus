@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080"
 title: "Bundesstatistikgesetz vom 9. Oktober 1992 (BStatG)"
 short: "BStatG"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2080_2080_2080-20080801-de-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2080_2080_2080-20100101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesstatistikgesetz
 431.01
 
 (BStatG)
-vom 9. Oktober 1992 (Stand am 1. August 2008)
+vom 9. Oktober 1992 (Stand am 1. Januar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 27sexies, 31quinquies Absatz 5 und 85 Ziffer 1
@@ -81,9 +81,9 @@ Bundesbahnen, in Kraft seit 1. Jan. 1999 (SR 742.31).
 
 Statistik
 
-2 Der Bundesrat legt fest, welche Artikel des Gesetzes für die statistischen Arbeiten
+2 Der Bundesrat legt fest, welche Bestimmungen des Gesetzes für die statistischen
 
-des ETH-Bereichs, der Schweizerischen Post, der Telekommunikationsunternehmung des Bundes und der SBB anwendbar sind.4
+Arbeiten des ETH-Bereichs, der Schweizerischen Post und der Telekommunikationsunternehmung des Bundes anwendbar sind.4
 3 Er kann Bestimmungen dieses Gesetzes für weitere Körperschaften, Anstalten oder
 
 Private anwendbar erklären, wenn diese:
@@ -147,8 +147,8 @@ Gesetz unterstellten Organisation durch den Vollzug von Bundesrecht anfallen (Ve
 
 2
 
-Fassung gemäss Anhang Ziff. 10 des Postorganisationsgesetzes vom 30. April 1997,
-in Kraft seit 1. Jan. 1998 (SR 783.1).
+Fassung gemäss Ziff. II 6 des Bundesgesetzes über die Bahnreform 2 vom 20. März 2009,
+in Kraft seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2002 2415, 2007 2681).
 Fassung gemäss Anhang Ziff. 1 des Behindertengleichstellungsgesetzes vom
 13. Dez. 2002, in Kraft seit 1. Jan. 2004 (SR 151.3).
 
@@ -339,19 +339,16 @@ verwendet werden.
 3bis Das Bundesamt führt in enger Zusammenarbeit mit den Kantonen ein eidgenössisches Gebäude- und Wohnungsregister (GWR). Zugriff auf das Register haben der
 Bund für Zwecke der Statistik, Forschung und Planung sowie jeder Kanton für die
 Erfüllung seiner gesetzlichen Aufgaben auf diejenigen Daten, die sein Gebiet betreffen. Der Bundesrat regelt die Führung des Registers und erlässt nähere Bestimmungen über den Datenschutz.9
-3ter Das
+3ter Das Bundesamt führt in enger Zusammenarbeit mit den Hochschulen ein Schwei-
 
-Bundesamt führt in enger Zusammenarbeit mit den Hochschulen ein
-Schweizerisches Register der Studierenden als Hilfsmittel für die Erstellung von
-Statistiken. Die Kantone und die Hochschulen dürfen Angaben aus diesem Register
-für Überprüfungen verwenden, die der Wahrnehmung ihrer finanzwirtschaftlichen,
-verwaltungstechnischen und rechtlichen Interessen nach Massgabe der Interkantonalen Universitätsvereinbarung vom 20. Februar 199710 dienen. Der Bundesrat
-
+zerisches Register der Studierenden als Hilfsmittel für die Erstellung von Statistiken.
+Die Kantone und die Hochschulen dürfen Angaben aus diesem Register für Überprüfungen verwenden, die der Wahrnehmung ihrer finanzwirtschaftlichen, verwaltungstechnischen und rechtlichen Interessen nach Massgabe der Interkantonalen
+Universitätsvereinbarung vom 20. Februar 199710 dienen. Der Bundesrat bestimmt
 9
 10
 
 Eingefügt durch Art. 10 des BG vom 26. Juni 1998 über die eidgenössische Volkszählung,
-in Kraft seit 1. März 1999 (AS 1999 917).
+in Kraft seit 1. März 1999 [AS 1999 917].
 AS 1999 1503
 
 5
@@ -360,13 +357,11 @@ AS 1999 1503
 
 Statistik
 
-bestimmt die für diesen Zweck bekannt zu gebenden Merkmale und die Modalitäten
-der Weitergabe.11
-3quater Das Bundesamt führt ein Stichprobenregister als Hilfsinstrument für Erhebungen bei Haushalten und Personen. Die Anbieterinnen von öffentlichen Telefondiensten sind verpflichtet, die dafür notwendigen Kundendaten dem Bundesamt zu liefern,
-soweit diese vorhanden sind. Sie können für ihren Aufwand teilweise oder ganz
-entschädigt werden. Die zur Mitwirkung an Erhebungen beigezogenen Stellen dürfen
-die Daten nicht für eigene Zwecke gebrauchen. Die Daten des Stichprobenregisters
-dürfen nur für Erhebungen gemäss diesem Gesetz verwendet werden.12
+die für diesen Zweck bekannt zu gebenden Merkmale und die Modalitäten der Weitergabe.11
+3quater Das Bundesamt führt ein Stichprobenregister als Hilfsinstrument für Erhebungen bei Haushalten und Personen. Die Anbieterinnen von öffentlichen Telefondiensten sind verpflichtet, die dafür notwendigen Kundendaten dem Bundesamt zu
+liefern, soweit diese vorhanden sind. Sie können für ihren Aufwand teilweise oder
+ganz entschädigt werden. Die zur Mitwirkung an Erhebungen beigezogenen Stellen
+dürfen die Daten nicht für eigene Zwecke gebrauchen. Die Daten des Stichprobenregisters dürfen nur für Erhebungen gemäss diesem Gesetz verwendet werden.12
 3quinquies Der Bundesrat regelt die Einzelheiten.13
 4 Die Verwaltungseinheiten sowie, nach Massgabe ihrer Unterstellung nach Artikel 2
 
@@ -376,7 +371,7 @@ Aufgaben die Ergebnisse und Grundlagen ihrer Statistiktätigkeit und, falls erfo
 
 an das Bundesamt nur entgegengehalten werden, wenn ein Bundesgesetz die Weitergabe oder Verwendung der Daten für statistische Zwecke ausdrücklich ausschliesst.
 Das Bundesamt darf diese Daten gemäss Artikel 19 des vorliegenden Gesetzes sowie
-Artikel 2214 des Datenschutzgesetzes vom 19. Juni 199215 nicht weitergeben.
+Artikel 2214 Datenschutzgesetzes vom 19. Juni 199215 nicht weitergeben.
 Art. 11
 
 Übrige Statistikproduzenten des Bundes
@@ -544,10 +539,11 @@ Art. 18
 
 Veröffentlichungen
 
-1 Die wichtigsten statistischen Ergebnisse und Grundlagen werden in benützerge-
+1 Die
 
-rechter Form in den Amtssprachen veröffentlicht. Nicht veröffentlichte Ergebnisse
+wichtigsten statistischen Ergebnisse und Grundlagen werden in benützergerechter Form in den Amtssprachen veröffentlicht. Nicht veröffentlichte Ergebnisse
 werden auf geeignete Weise zugänglich gemacht.
+
 2 Das Bundesamt stellt zu diesem Zweck die erforderlichen Einrichtungen bereit;
 diese stehen auch den übrigen Statistikproduzenten zur Verbreitung ihrer Ergebnisse
 offen.
@@ -636,10 +632,10 @@ Strafverfolgung
 kantonale Organe eine Erhebung durchführen, und Verletzungen des Statistikgeheimnisses durch kantonale Organe.
 2 Das zuständige Departement verfolgt und beurteilt die übrigen Widerhandlungen
 
-nach den Verfahrensvorschriften des Verwaltungsstrafrechtsgesetzes vom 22. März
-197420.
+nach den Verfahrensvorschriften des Bundesgesetzes über das Verwaltungsstrafrechts vom 22. März 197420.
 3 Es gelten im Übrigen die allgemeinen Bestimmungen des Strafgesetzbuches21 und
-die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974.
+die Artikel 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrechts vom
+22. März 1974.
 
 19
 
