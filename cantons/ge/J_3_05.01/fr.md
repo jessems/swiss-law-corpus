@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/176758/fr"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/176759/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31537"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 15 décembre 1997
 (Entrée en vigueur : 1 er janvier 1998)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
-vu l’article 48 de la loi d’application de la loi fédérale sur l’assurance-maladie (LAMal), du 29 mai 1997 (ci-après : loi),
+vu l’article 48 de la loi d’application de la loi fédérale sur l’assurance-maladie (LAMal), du 29 mai 1997 (ci-après : la loi),
 arrête :
 
 Chapitre I Dispositions générales
@@ -50,6 +50,9 @@ publique (ci-après : OFSP) et dont l'effectif, connu et établi par l'OFSP, est
 2 Cette répartition se fait proportionnellement à l'effectif des assurés connu et établi par l'OFSP.
 Art. 8 (14) Présentation des actes de défaut de biens par les assureurs
 Les actes de défaut de biens mentionnés à l'article 10, alinéa 4, de la loi doivent être présentés au service par les assureurs dans un délai de 180 jours dès leur délivrance.
+Art. 8A (17) Action récursoire
+1 Le service du contentieux de l'administration fiscale cantonale est chargé de l'action récursoire prévue par l'article 11, alinéa 1, de la loi.
+2 A cet effet, le service lui transmet mensuellement les actes de défaut de biens rachetés aux assureurs.
 Art. 9 Constatation de l’insolvabilité notoire
 La constatation, par le service, de l’insolvabilité notoire d’un assuré est faite pour une durée d’une année, à moins que l’assuré ne revienne à meilleure fortune pendant ce délai.
 
@@ -92,40 +95,35 @@ c) lorsque les parents de l’assuré précité sont domiciliés à l’étrange
 9 Lorsque le revenu calculé selon l'alinéa 7 est inférieur à la limite fixée par les alinéas 4 et 5, le subside est calculé en application de l'alinéa 6.
 Art. 10A(16) Délai pour les demandes de subsides présentées par les assurés visés par l'article 10
 Des subsides ne peuvent être octroyés que pour les demandes adressées au service avant le 31 décembre de l'année d'ouverture du droit aux subsides. Le service n'entre pas en
+
 matière sur des demandes présentées hors délai.
 Art. 10B(16) Limites de revenu
 1 En application de l'article 21, alinéa 1, de la loi, le revenu annuel déterminant ne doit pas dépasser les montants suivants :
 a) Groupe A
-
-assuré seul, sans charge légale
-
-18 000 F
-
+assuré seul, sans charge légale 18 000 F
 couple, sans charge légale
 
 29 000 F
 
 b) Groupe B
-assuré seul, sans charge légale
-
-29 000 F
-
+assuré seul, sans charge légale 29 000 F
 couple, sans charge légale
 
 47 000 F
 
 c) Groupe C
-assuré seul, sans charge légale
-
-38 000 F
-
+assuré seul, sans charge légale 38 000 F
 couple, sans charge légale
 
 61 000 F
 
 2 Ces limites sont majorées de 6 000 F par charge légale.
 3 En application de l'article 21, alinéa 4, de la loi, des subsides destinés à la réduction des primes des enfants mineurs à charge sont accordés si le revenu déterminant ne dépasse pas
-les montants suivants :
+les montants figurant à l'alinéa 5. (17)
+4 En application de l'article 21, alinéa 4, de la loi, des subsides destinés à la réduction des primes des enfants majeurs à charge jusqu’à 25 ans révolus sont accordés si le revenu
+déterminant ne dépasse pas les montants figurant à l’alinéa 5. Dans ce cas, le revenu déterminant est composé du revenu déterminant des parents, additionné à celui du jeune adulte.
+Est considéré comme étant à charge le jeune adulte qui vit avec ses parents ou celui dont le revenu déterminant est inférieur à 15 000 F.(17)
+5 Les montants à ne pas dépasser sont les suivant :
 a) Groupe D1
 assuré seul ou couple, avec une charge légale
 
@@ -137,27 +135,14 @@ assuré seul ou couple, avec une charge légale
 77 000 F
 
 c) Groupe D3
-assuré seul ou couple, avec une charge légale
-
-82 000 F
-
-4 Ces limites sont majorées de 6 000 F par charge légale supplémentaire.
-Art. 11(16) Montant des subsides
+assuré seul ou couple, avec une charge légale 82 000 F(17)
+6 Ces limites sont majorées de 6 000 F par charge légale supplémentaire. (17)
+Art. 11(17) Montant des subsides
 1 Le montant des subsides est de :
-– Groupe A
-
-80 F par mois
-
-– Groupe B
-
-60 F par mois
-
-– Groupe C
-
-30 F par mois
-
-2 Les bénéficiaires de prestations de l'Hospice général touchent un subside équivalent à celui du groupe A.
-3 Pour la réduction des primes de chaque enfant mineur à charge, le montant des subsides est le suivant :
+– Groupe A 90 F par mois
+– Groupe B 70 F par mois
+– Groupe C 40 F par mois
+2 Pour la réduction des primes de chaque enfant mineur à charge, le montant des subsides est le suivant :
 – Groupes A, B, C ou D1 :
 il couvre le montant de la prime mensuelle, mais s'élève au maximum à :
 
@@ -168,15 +153,32 @@ il couvre le montant de la prime mensuelle, mais s'élève au maximum à :
 75 F par mois
 
 – Groupe D3 :
-il est égal à la moitié de la prime moyenne cantonale fixée par le Département fédéral de l'intérieur, arrondie au franc supérieur, mais s'élève au
-minimum à :
+il est égal à la moitié de la prime moyenne cantonale fixée par le Département fédéral de l'intérieur, arrondie au franc supérieur, mais s'élève au minimum à :
 
 50 F par mois
 
-4 Pour les assurés visés par l'article 10, alinéa 7, du présent règlement, le montant des subsides est égal à la moitié de la prime moyenne cantonale fixée par le Département fédéral
-de l'intérieur, arrondie au franc supérieur.
-5 Le versement des subsides cesse le jour du départ de Suisse de l'assuré bénéficiaire.
-Art. 11A(15) Attribution des subsides
+3 Pour les jeunes assurés majeurs visés par l'article 20, alinéa 3, lettre b, de la loi, le montant des subsides est égal à la moitié de la prime moyenne cantonale fixée par le
+Département fédéral de l'intérieur, arrondie au franc supérieur.
+4 Le versement des subsides cesse le jour du départ de Suisse de l'assuré bénéficiaire.
+Art. 11A(17) Assurés au bénéfice de prestations de l'Etat
+1 Les bénéficiaires de prestations de l'Hospice général obtiennent le subside partiel maximum, tel que défini à l'article 11, alinéas 1 à 3, ainsi qu'un complément destiné à couvrir le
+solde de la prime d'assurance-maladie obligatoire des soins, défini par l'article 21, alinéa 2, lettre c, de la loi sur l'aide sociale individuelle, du 22 mars 2007, respectivement par
+l'article 6, alinéa 1, lettre b, de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994. Toutefois, ce complément ne peut dépasser le
+montant de la prestation d'aide sociale calculé par l'Hospice général en application des lois précitées.
+2 Le subside partiel défini à l'alinéa 1 est également accordé lorsqu'il permet d'éviter le recours aux prestations prévues par la loi sur l'aide sociale individuelle, du 22 mars 2007,
+respectivement par la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994.
+3 Au cas où un bénéficiaire cesse d'avoir droit aux prestations de l'Hospice général en cours d'année, son subside partiel, tel que défini à l'alinéa 1, est maintenu jusqu'à la fin de
+l'année en cours. En cas de justes motifs, le service peut, à la demande de l'Hospice général, ne pas maintenir ce subside.
+4 L'Hospice général et le service se communiquent par fichier électronique les données nécessaires à l'application des alinéas 1 à 3.
+5 Ont droit à un subside égal au montant de leur prime d'assurance obligatoire des soins, mais au maximum au montant correspondant à la prime moyenne cantonale fixée par le
+Département fédéral de l'intérieur :
+a) les personnes qui exercent un emploi de solidarité, en application de la loi en matière de chômage, du 11 novembre 1983, lorsque leurs revenus et leur fortune sont inférieurs
+aux barèmes de l'aide sociale;
+b) les personnes qui, en leur qualité de réfugiés statutaires, bénéficient des prestations d'aide sociale par l'intermédiaire de Caritas Genève.
+6 Lorsqu’un subside est octroyé en cours d’année à un bénéficiaire en vertu de l’alinéa 5, il peut exceptionnellement couvrir la prime effective facturée par l’assureur jusqu’au
+prochain terme de résiliation du contrat d’assurance. Passé ce délai, le subside est limité au montant correspondant à la prime moyenne cantonale fixée par le Département
+fédéral de l’intérieur.
+Art. 11B(17) Attribution des subsides
 1 Est considérée comme dernière taxation au sens de l'article 23, alinéa 1, de la loi, la taxation définie à l'article 2A du règlement d'exécution de la loi sur le revenu déterminant le droit
 aux prestations sociales cantonales, du 6 décembre 2006. Les situations visées par les articles 13A à 13D du présent règlement sont réservées.(16)
 2 Lorsque la taxation est notifiée après le 30 novembre de l'année d'ouverture du droit aux subsides, ceux-ci sont accordés, en application de l'article 4, lettre a, du règlement
@@ -184,6 +186,7 @@ d'exécution de la loi sur le revenu déterminant le droit aux prestations socia
 même année. La demande est accompagnée des pièces justificatives nécessaires pour établir le droit. Le service n'entre pas en matière sur les demandes présentées hors délai.
 3 Des subsides ne peuvent être octroyés que pour les demandes adressées au service avant le 31 décembre de l'année d'ouverture du droit aux subsides. Le service n'entre pas en
 matière sur les demandes présentées hors délai.
+
 Art. 12(15) Assuré imposé à la source domicilié en Suisse : revenu déterminant et attribution des subsides
 1 La demande prévue par l'article 24, alinéa 1, de la loi doit être adressée au service avant le 31 décembre de l'année d'ouverture du droit aux subsides. Ce droit porte sur toute
 l'année, avec effet rétroactif au 1er janvier au plus tôt. Le service n'entre pas en matière sur les demandes présentées hors délai.
@@ -223,7 +226,6 @@ a) pour les personnes visées par l'article 20, alinéa 2, de la loi, il est cal
 b) pour les assurés visés par l'article 20, alinéa 3, lettre a, de la loi, il est calculé sur la base de leur situation économique effective de l'année d'ouverture du droit aux subsides,
 en application du calcul figurant à l'article 13A, alinéa 4;
 c) pour les assurés visés par l'article 20, alinéa 3, lettre b, l'article 13A, alinéa 4, s'applique uniquement au revenu qui a subi une diminution durable et notable.
-
 Art. 13D(16) Amélioration de la situation
 1 Les assurés ayant obtenu des subsides en application des articles 13A ou 13C du présent règlement sont tenus d’informer le service sans délai lorsque leur situation s'améliore en
 cours d'année de manière à avoir une incidence sur l'attribution des subsides.
@@ -266,6 +268,7 @@ c) l'intéressé est dans le besoin.
 Chapitre V(7) Dispositions finales et transitoires(11)
 Art. 19(7) Clause abrogatoire
 Le règlement transitoire d’application de la loi fédérale sur l’assurance-maladie, du 22 novembre 1995, est abrogé.
+
 Art. 20(7) Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 1998.
 
@@ -323,6 +326,10 @@ Entrée en vigueur
 01.01.2008
 01.01.2009
 
+28.10.2009
+
+01.01.2010
+
 Modifications :
 1. n.t. : 11/2
 2. n.t. : 11/2
@@ -345,3 +352,6 @@ a. : 10A, 21
 15. n.t. : 10, 11/5, 11A, 12, 13
 16. n. : 10A, 13A, 13B, 13C, 13D;
 n.t. : 10, 10B, 11, 11A/1, 12/2, 13/2
+17. n. : 8A, (d.: 10B/4 >> 10B/6) 10B/4-5,
+(d.: 11A >> 11B) 11A;
+n.t. : 10B/3, 11
