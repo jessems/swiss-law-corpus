@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.16"
 title: "Steuerverordnung Nr. 16 - Unterhalts-, Betriebs- und Verwaltungskosten von Liegenschaften im Privatvermögen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/79927/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/79929/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16135"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Steuerverordnung Nr. 16
 Unterhalts-, Betriebs- und
 Verwaltungskosten von Liegenschaften
 im Privatvermögen
-RRB vom 28. Januar 1986 (Stand 1. Januar 2006)
+RRB vom 28. Januar 1986 (Stand 1. Januar 2010)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 39 Absätze 3-5, 118 Absatz 2 und 264 Absatz 2 des Geset1
@@ -69,13 +69,11 @@ b) Kosten und Abgaben, die mit dem Erwerb oder mit der Veräusserung
 der Liegenschaft verbunden sind, wie Planungs- und Vermessungskosten, Handänderungssteuer, Amtschreibereigebühren, Kosten für die
 Errichtung von Grundpfandschulden, Vermittlungsprovisionen.
 3
-Kosten im Sinne von Absatz 1 gelten als wertvermehrend und können
-nicht abgezogen werden, soweit sie in den ersten fünf Jahren seit dem
-Erwerb für die Instandstellung einer Liegenschaft aufgewendet werden,
-deren Unterhalt vom bisherigen Eigentümer vernachlässigt wurde. Sie sind
-jedoch abziehbar, wenn die Liegenschaft bei einer steueraufschiebenden
-Handänderung nach § 50 Absatz 1 Buchstaben a oder b des Gesetzes er3
-worben wurde. )
+Kosten im Sinne von Absatz 1 können auch dann abgezogen werden,
+wenn sie in den ersten fünf Jahren seit dem Erwerb für die Instandstellung
+einer Liegenschaft aufgewendet werden, deren Unterhalt der bisherige
+3
+Eigentümer vernachlässigt hat. )
 § 3.
 Versicherungsprämien
 1
@@ -113,7 +111,7 @@ ________________
 
 SR 210.
 § 2 Abs. 1 lit. f eingefügt am 18. Oktober 1994; GS 93, 283.
-§ 2 Absatz 3 Fassung vom 12. September 2000.
+§ 2 Absatz 3 Fassung vom 30. Juni 2009.
 
 614.159.16
 § 5.
@@ -160,25 +158,25 @@ die anteiligen Kosten für Projektierung, Honorare und Gerüste sind ebenfalls a
 4
 Werden die Massnahmen gemäss Absatz 1 - 3 durch öffentliche Gemeinwesen subventioniert, so kann der Abzug nur auf dem Teil geltend gemacht werden, der vom Steuerpflichtigen selbst getragen wird.
 5
-Die Kosten für Energiespar- und Umweltschutzmassnahmen können in
-den ersten fünf Jahren nach dem Erwerb, sofern die Liegenschaft nicht bei
-einer steueraufschiebenden Handänderung nach § 50 Absatz 1 Buchstaben
+3
+... )
 ________________
 1
 
 )
 )
+)
 
 2
+3
 
 § 5 Absatz 1 Buchstabe c Fassung vom 12. September 2000.
 § 6 Fassung vom 12. September 2000.
+§ 6 Absatz 5 aufgehoben am 24. August 2009.
 
 3
 
 614.159.16
-a oder b des Gesetzes erworben wurde, zu 50%, in den übrigen Fällen zu
-100% abgezogen werden.
 1
 
 § 7. ) Denkmalpflegerische Arbeiten
@@ -221,6 +219,7 @@ ode älter ist als 10 Jahre. )
 2
 Als Bruttoertrag gilt der Mietwert oder der Mietertrag, d.h. das gesamte
 Entgelt für die Überlassung der Liegenschaft unter Ausschluss der Nebenkosten.
+
 ________________
 1
 
@@ -249,9 +248,9 @@ ________________
 III. Schlussbestimmung
 § 12. Inkrafttreten
 1
-Diese Verordnung tritt am 1. Januar 1986 in Kraft. ) Die Steuerweisung Nr.
+Diese Verordnung tritt am 1. Januar 1986 in Kraft. ) Die Steuerweisung
 2
-18 vom 29. November 1970 ) wird auf diesen Zeitpunkt aufgehoben.
+Nr. 18 vom 29. November 1970 ) wird auf diesen Zeitpunkt aufgehoben.
 
 ________________
 1
@@ -267,7 +266,9 @@ Inkrafttreten der Änderungen vom:
 - 9. September 1991 am 1. Januar 1992;
 - 18. Oktober 1994 am 1. Januar 1995;
 - 12. September 2000 am 1. Januar 2001;
-- 20. September 2005 am 1. Januar 2006.
+- 20. September 2005 am 1. Januar 2006;
+- 30. Juni 2009 am 1. Januar 2010;
+- 24. August 2009 am 1. Januar 2010.
 GS 85, 347.
 
 5
