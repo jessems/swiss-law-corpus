@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Ordinanza del DDPS del 12 dicembre 1995 concernente l'amministrazione dell'esercito (OAE-DDPS)"
 short: "OAE-DDPS"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20070701-it-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20100101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’amministrazione dell’esercito
 510.301.1
 
 (OAE-DDPS)
-del 12 dicembre 1995 (Stato 1° luglio 2007)
+del 12 dicembre 1995 (Stato 1° gennaio 2010)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport,
@@ -25,7 +25,7 @@ l’amministrazione dell’esercito (OAE);
 con l’approvazione del Dipartimento federale delle finanze,
 ordina:
 
-Capitolo 1: ...
+Capitolo 1: …
 Art. 1 e 23
 
 Capitolo 2: Condizioni particolari
@@ -53,16 +53,16 @@ la truppa comandata ai funerali.4
 
 2 Il comandante certifica l’esattezza dei giustificativi.
 
-RU 1996 388
 1
+2
+3
+4
+
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 Di detta modifica è stato tenuto conto in tutto il presente testo.
-2
 RS 510.301
-3
 Abrogati dal n. I dell’O del DDPS del 28 ott. 2003, con effetto dal 1° gen. 2004
 (RU 2003 4059).
-4
 Nuovo testo giusta il n. I dell’O del DDPS del 6 dic. 1999 (RU 2000 67).
 
 1
@@ -130,7 +130,7 @@ Nuovo testo giusta il n. I dell’O del DDPS del 4 giu. 2007 (RU 2007 2825).
 Nuovo testo giusta il n. I dell’O del DDPS del 17 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4273).
 
-Amministrazione dell’esercito − O del DDPS
+Amministrazione dell’esercito. O del DDPS
 
 510.301.1
 
@@ -217,7 +217,7 @@ Sezione 1: Accantonamenti
 Art. 8
 
 Diritto alla paglia
-(art. 42 cpv. 2 dell’AF del 30 mar. 1949 sull’amministrazione dell’esercito - DAE18)
+(art. 42 cpv. 2 del DF del 30 mar. 1949 sull’amministrazione dell’esercito, DAE18)
 
 1 La truppa ha diritto al seguente quantitativo di paglia:
 
@@ -273,7 +273,7 @@ alla cassa di servizio.
 
 RS 510.30. Ora: O dell’AF (OAE-AF).
 
-Amministrazione dell’esercito − O del DDPS
+Amministrazione dell’esercito. O del DDPS
 
 510.301.1
 
@@ -327,7 +327,7 @@ per colpo
 
 2 La marcatura e il servizio di sicurezza sono assicurati dalla truppa stessa.
 
-Sezione 4:20...
+Sezione 4:20…
 Art. 13
 
 19
@@ -343,7 +343,7 @@ Abrogata dal n. I dell’O del DDPS dell’8 dic. 1998 (RU 1999 882).
 
 Organizzazione e amministrazione
 
-Capitolo 5:21...
+Capitolo 5:21…
 Art. 14
 
 Capitolo 6: Servizio sanitario
@@ -401,7 +401,7 @@ Nuovo testo giusta il n. I dell’O del DDPS del 28 ott. 2003, in vigore dal 1°
 Nuovo testo giusta il n. I dell’O del DDPS del 29 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2001 2708).
 
-Amministrazione dell’esercito − O del DDPS
+Amministrazione dell’esercito. O del DDPS
 
 Art. 18
 
@@ -447,22 +447,22 @@ Capitolo 8: Veicoli
 Art. 2324
 
 Indennità chilometrica
-(art. 145 OAE)
+(art. 146 OAE)
 
-Per l’uso di veicoli civili in servizio, per ogni chilometro percorso, indipendentemente dalla cilindrata del veicolo, le indennità sono di:
+Per l’uso di veicoli privati in servizio, l’indennità chilometrica è di:
 
 24
 
 a.
 
-60 centesimi per le autovetture;
+70 centesimi per le autovetture;
 
 b.
 
-25 centesimi per le motociclette e le motorette (compresi le motociclette leggere e i ciclomotori).
+30 centesimi per le motociclette e le motorette.
 
-Nuovo testo giusta il n. I dell’O del DDPS del 21 nov. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4203).
+Nuovo testo giusta il n. I dell’O del DDPS del 30 ott. 2009, in vigore dal 1° gen. 2009
+(RU 2009 5557).
 
 7
 

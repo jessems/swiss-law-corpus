@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Ordonnance du DDPS du 12 décembre 1995 sur l'administration de l'armée (OAA-DDPS)"
 short: "OAA-DDPS"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20070701-fr-pdf-a.pdf"
+version: "2010-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20100101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’administration de l’armée
 510.301.1
 
 (OAA–DDPS)
-du 12 décembre 1995 (Etat le 1er juillet 2007)
+du 12 décembre 1995 (Etat le 1er janvier 2010)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports,
@@ -27,7 +27,7 @@ arrête:
 
 Chapitre 1
 
-...
+…
 
 Art. 1 et 23
 
@@ -132,7 +132,7 @@ Nouvelle teneur selon le ch. I de l’O du DDPS du 4 juin 2007 (RO 2007 2825).
 Nouvelle teneur selon le ch. I de l’O du DDPS du 17 oct. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4273).
 
-Administration de l’armée - O du DDPS
+Administration de l’armée – O du DDPS
 
 510.301.1
 
@@ -227,7 +227,7 @@ Cantonnements
 Art. 8
 
 Droit à la paille
-(art. 42, al. 2, de l’AF du 30 mars 1949 concernant l’administration de l’armée (AFAA)18
+(art. 42, al. 2, de l’AF du 30 mars 1949 concernant l’administration de l’armée, AFAA)18
 
 1 La troupe a droit aux quantités de paille suivantes:
 
@@ -284,7 +284,7 @@ vend au meilleur prix possible. La recette est comptabilisée dans la caisse de 
 
 RS 510.30. Actuellement «O de l’Ass. féd. (OAdma)».
 
-Administration de l’armée - O du DDPS
+Administration de l’armée – O du DDPS
 
 Section 3
 Art. 11
@@ -348,7 +348,7 @@ par coup:
 
 Section 420
 
-...
+…
 
 Art. 13
 
@@ -365,7 +365,7 @@ Abrogée par le ch. I de l’O du DDPS du 8 déc. 1998 (RO 1999 882).
 
 Organisation et administration
 
-Chapitre 521 ...
+Chapitre 521 …
 Art. 14
 
 Chapitre 6
@@ -428,7 +428,7 @@ Nouvelle teneur selon le ch. I de l’O du DDPS du 28 oct. 2003, en vigueur depu
 Nouvelle teneur selon le ch. I de l’O du DDPS du 29 oct. 2001, en vigueur depuis
 le 1er janv. 2002 (RO 2001 2708).
 
-Administration de l’armée - O du DDPS
+Administration de l’armée – O du DDPS
 
 Art. 18
 
@@ -478,31 +478,31 @@ Véhicules
 Art. 2324
 
 Indemnité kilométrique
-(art. 145 OAA)
+(art. 146 OAA)
 
-Les indemnités pour l’usage de véhicules à moteur privés sont, par kilomètre de
-voyage de service et indépendamment de la cylindrée, de:
+L’indemnité kilométrique pour l’usage de véhicules privés pour les besoins du
+service est de:
 
 24
 
-a.
-
-60 centimes pour les voitures;
-
-b.
-
-25 centimes pour les motocycles et les scooters (y compris les motocycles
-légers et les cyclomoteurs).
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 21 nov. 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 4203).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 30 oct. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5557).
 
 7
 
 510.301.1
-Art. 24
 
 Organisation et administration
+
+a.
+
+70 centimes pour les voitures;
+
+b.
+
+30 centimes pour les motocycles et les scooters.
+
+Art. 24
 
 Installations de garage
 
@@ -583,11 +583,6 @@ Disposition transitoire de la modification du 4 juin 2007
 Les militaires qui accomplissent les services d’instruction de base pour cadres
 conformément à l’ancien modèle d’instruction, reçoivent les suppléments de solde
 selon l’ancien droit.
-Art. 27
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 1996.
 
 25
 26
@@ -600,3 +595,21 @@ Abrogé par le ch. I de l’O du DDPS du 22 nov. 2000 (RO 2000 2798).
 Nouvelle abréviation selon l’ACF du 19 déc. 1997 (non publié).
 [RO 1986 1774, 1989 2501, 1990 1745, 1991 2578, 1992 2207, 1993 2827, 1994 2438]
 Introduit par le ch. I de l’O du DDPS du 4 juin 2007 (RO 2007 2825).
+
+Administration de l’armée – O du DDPS
+
+Art. 27
+
+510.301.1
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 1996.
+
+9
+
+510.301.1
+
+10
+
+Organisation et administration
