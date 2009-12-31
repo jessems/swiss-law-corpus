@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.1"
 title: "Verordnung für die Wahl der Delegierten der Bernischen Lehrerversicherungskasse"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/116257/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/116279/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21230"
 format: "pdf"
 ---
@@ -424,7 +424,7 @@ Bern, 24. August 2005
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
-Anhang 1 [Fassung vom 15. 10. 2008]
+Anhang 1 [Fassung vom 11. 11. 2009]
 Gemeinde
 
 Wahlkreis
@@ -624,10 +624,6 @@ Berner Jura
 Villeret
 
 Berner Jura
-
-Ballmoos
-
-Bern–Nord
 
 Bätterkinden
 
@@ -958,10 +954,6 @@ Worb
 Bern–Süd
 
 Aefligen
-
-Emmental
-
-Aeschlen
 
 Emmental
 
@@ -1350,10 +1342,6 @@ Thörigen
 Oberaargau
 
 Thunstetten
-
-Oberaargau
-
-Untersteckholz
 
 Oberaargau
 
@@ -1973,11 +1961,7 @@ Tschugg
 
 Seeland
 
-Tüscherz-Alfermée
-
-Seeland
-
-Twann
+Twann-Tüscherz
 
 Seeland
 
@@ -2000,14 +1984,16 @@ Seeland
 Anhang 2
 24.8.2005 V
 BAG 05–105, in Kraft am 1. 6. 2005
-
 Änderungen
 1.11.2006 V
 über die Einteilung der Schuldbetreibungs- und Konkursregionen in Weibelkreise, BAG 06–127 (II.), in
+
 Kraft am 1. 1. 2007
 24.10.2007 V
 über die Einteilung der Schuldbetreibungs- und Konkursregionen in Weibelkreise, BAG 07–131 (II.), in
 Kraft am 1. 1. 2008
 15.10.2008 V
 über die Einteilung der Schuldbetreibungs– und Konkursregionen in Weibelkreise, BAG 08–115 (II.), in
-Kraft am 1. 1. 2009
+Kraft am 1. 1. 2009 bzw. 1. 1. 2010
+11.11.2009 V
+über die Regionalkonferenzen, BAG 09–142 (II.), in Kraft am 1. 1. 2010
