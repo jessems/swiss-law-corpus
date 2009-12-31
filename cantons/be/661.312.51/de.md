@@ -3,267 +3,486 @@ jurisdiction: "BE"
 number: "661.312.51"
 title: "Verordnung über die Unterhalts-, Betriebs- und Verwaltungskosten von Grundstücken"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/109651/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/109666/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20570"
 format: "pdf"
 ---
 
+1
+
 661.312.51
-12. November 1980
 
 Verordnung
-über die Unterhalts-, Betriebs- und Verwaltungskosten von
-Grundstücken (VUBV)
+über die Unterhalts-, Betriebs- und Verwaltungskosten von Grundstücken
+(VUBV)
+vom 12.11.1980 (Stand 01.01.2010)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 34 Absatz 2 des Gesetzes vom 29. Oktober 1944 über die direkten Staats- und
-Gemeindesteuern (StG [Aufgehoben durch Steuergesetz vom 21. 5. 2000; BSG 661.11] ),
-auf Antrag der Finanzdirektion, [Ingress Fassung vom 19. 10. 1994]
+gestützt auf Artikel 34 Absatz 2 des Gesetzes vom 29. Oktober 1944 über die
+direkten Staats- und Gemeindesteuern (StG1)),
+auf Antrag der Finanzdirektion, *
 beschliesst:
-I. Gegenstand des Abzuges
+
+1 Gegenstand des Abzuges
 Art. 1
 Unterhalt
-1 Zu den Kosten des Unterhalts gehören:
-
+1
+Zu den Kosten des Unterhalts gehören:
 a
-
-die Auslagen für die Behebung von Schäden (Reparaturen);
-
 b
-
-die Auslagen für jährlich oder periodisch wiederkehrende Erneuerungsarbeiten aller Art
-(Neutapezieren, Neuanstrich, Fassadenrenovation usw.);
-
 c
-
-die Auslagen für den Ersatz bereits vorhandener Anlagen (sanitäre Einrichtungen, Kochherde,
-Heizeinrichtungen usw.), soweit sie keinen Mehrwert bewirken;
-
 d
-
-die Einlagen in den Reparatur- und Erneuerungsfonds von Stockwerkeigentümergemeinschaften,
-sofern dessen Mittel nur zur Bestreitung von Unterhaltskosten für die Gemeinschaftsanlagen
-verwendet werden;
-
 e
 
-der Gartenunterhalt (Pflege und Ersatz der Pflanzen, die das Jahr überdauern, Zaunreparaturen,
-Wegausbesserungen usw.), soweit es sich nicht um Privataufwand (Rasenmähen,
-Schneeräumen, Gartenreinigungs- und -räumungsarbeiten, Aufwand für Blumen- und
-Gemüsekulturen) handelt oder bei Fremdnutzung den Mietern dafür nicht gesondert Rechnung
-gestellt wird.
+f*
 
-f
+1)
 
-Investitionen, die zur rationellen Energieverwendung oder zur Nutzung erneuerbarer Energien
-beitragen. Diese Massnahmen beziehen sich auf den Ersatz von veralteten und die erstmalige
-Anbringung von neuen Bauteilen oder Installationen in bestehenden Gebäuden. [Eingefügt am 19.
-10. 1994]
+die Auslagen für die Behebung von Schäden (Reparaturen);
+die Auslagen für jährlich oder periodisch wiederkehrende Erneuerungsarbeiten aller Art (Neutapezieren, Neuanstrich, Fassadenrenovation usw.);
+die Auslagen für den Ersatz bereits vorhandener Anlagen (sanitäre Einrichtungen, Kochherde, Heizeinrichtungen usw.), soweit sie keinen Mehrwert bewirken;
+die Einlagen in den Reparatur- und Erneuerungsfonds von Stockwerkeigentümergemeinschaften, sofern dessen Mittel nur zur Bestreitung von
+Unterhaltskosten für die Gemeinschaftsanlagen verwendet werden;
+der Gartenunterhalt (Pflege und Ersatz der Pflanzen, die das Jahr überdauern, Zaunreparaturen, Wegausbesserungen usw.), soweit es sich nicht
+um Privataufwand (Rasenmähen, Schneeräumen, Gartenreinigungs- und
+-räumungsarbeiten, Aufwand für Blumen- und Gemüsekulturen) handelt
+oder bei Fremdnutzung den Mietern dafür nicht gesondert Rechnung gestellt wird.
+Investitionen, die zur rationellen Energieverwendung oder zur Nutzung erneuerbarer Energien beitragen. Diese Massnahmen beziehen sich auf
+den Ersatz von veralteten und die erstmalige Anbringung von neuen Bauteilen oder Installationen in bestehenden Gebäuden.
 
-g
+Aufgehoben durch Steuergesetz vom 21. 5. 2000; BSG 661.11
+* Änderungstabellen am Schluss des Erlasses
+1980 d 270 | f 272
 
-die Kosten denkmalpflegerischer Arbeiten, die die steuerpflichtige Person aufgrund gesetzlicher
-Vorschriften im Einvernehmen mit den Behörden oder auf deren Anordnung hin vorgenommen
-hat, soweit diese Arbeiten nicht subventioniert sind. [Eingefügt am 18. 10. 2000]
+661.312.51
 
-2 Nicht abziehbar sind insbesondere:
+2
 
-a
+g*
 
-wertvermehrende Aufwendungen für Neueinrichtungen und Verbesserungen von Grundstücken;
-wertvermehrende Umbaukosten liegen vor, wenn sie entweder den Gebrauchswert der
-Liegenschaft erhöhen oder die jährlichen Betriebskosten senken. Die kantonale
-Steuerverwaltung erlässt Richtlinien für die Abgrenzung dieser Aufwendungen; [Fassung vom 18.
-10. 2000]
+die Kosten denkmalpflegerischer Arbeiten, die die steuerpflichtige Person
+aufgrund gesetzlicher Vorschriften im Einvernehmen mit den Behörden
+oder auf deren Anordnung hin vorgenommen hat, soweit diese Arbeiten
+nicht subventioniert sind.
+2
+Nicht abziehbar sind insbesondere:
+a*
 
+wertvermehrende Aufwendungen für Neueinrichtungen und Verbesserungen von Grundstücken; wertvermehrende Umbaukosten liegen vor, wenn
+sie entweder den Gebrauchswert der Liegenschaft erhöhen oder die jährlichen Betriebskosten senken. Die kantonale Steuerverwaltung erlässt
+Richtlinien für die Abgrenzung dieser Aufwendungen;
 b
-
-Planungs- und Vermessungskosten, Handänderungs- und Pfandrechtsabgaben,
-Notariatsgebühren, Kosten für die Errichtung von Grundpfandschulden, Vermittlungsprovisionen
-sowie weitere Kosten, die mit dem Erwerb oder der Veräusserung von Grundstücken verbunden
-sind.
-
-3 ... [Aufgehoben am 28. 1. 2009]
-
+Planungs- und Vermessungskosten, Handänderungs- und Pfandrechtsabgaben, Notariatsgebühren, Kosten für die Errichtung von Grundpfandschulden, Vermittlungsprovisionen sowie weitere Kosten, die mit dem Erwerb oder der Veräusserung von Grundstücken verbunden sind.
+3
+…*
 Art. 2
 Betrieb
-
-1 Zu den Kosten des Betriebs gehören, soweit nicht bei Fremdnutzung den Mietern dafür gesondert
-
-Rechnung gestellt wird: [Fassung vom 19. 10. 1994]
+1
+Zu den Kosten des Betriebs gehören, soweit nicht bei Fremdnutzung den
+Mietern dafür gesondert Rechnung gestellt wird:
 a
 
-die jährlichen Prämien für Versicherungen gegen Sachschaden (Gebäudeversicherung,
-Versicherung gegen Glas- und Wasserschaden, Hagelversicherung) und Haftpflicht des
-Grundeigentümers;
-
-b
-
-die mit dem Grundbesitz verbundenen, wiederkehrenden Grundgebühren für Abwasserreinigung,
-Strassenbeleuchtung und -reinigung, Strassen- und Schwellenunterhalt; [Fassung vom 19. 10.
-1994]
-
+die jährlichen Prämien für Versicherungen gegen Sachschaden (Gebäudeversicherung, Versicherung gegen Glas- und Wasserschaden, Hagelversicherung) und Haftpflicht des Grundeigentümers;
+b * die mit dem Grundbesitz verbundenen, wiederkehrenden Grundgebühren
+für Abwasserreinigung, Strassenbeleuchtung und -reinigung, Strassenund Schwellenunterhalt;
 c
-
-in Miethäusern die Ausgabe für Hauswart bzw. Reinigung, Beleuchtung und Heizung von
-Vorräumen, Treppenhaus, Kellerräumen und Estrich, die Kosten für den Betrieb von
-Personenaufzügen, Gemeinschaftsantennen und dergleichen. Bei Stockwerkeigentum können
-die entsprechenden Kostenanteile von den einzelnen Stockwerkeigentümern gleichermassen
+in Miethäusern die Ausgabe für Hauswart bzw. Reinigung, Beleuchtung
+und Heizung von Vorräumen, Treppenhaus, Kellerräumen und Estrich, die
+Kosten für den Betrieb von Personenaufzügen, Gemeinschaftsantennen
+und dergleichen. Bei Stockwerkeigentum können die entsprechenden
+Kostenanteile von den einzelnen Stockwerkeigentümern gleichermassen
 abgezogen werden, soweit sie auf Gemeinschaftsanlagen entfallen;
-
 d
-
-die Liegenschaftssteuer. [Eingefügt am 10. 10. 1990]
-
-2 Nicht abziehbar sind insbesondere:
-
+die Liegenschaftssteuer.
+2
+Nicht abziehbar sind insbesondere:
 a
 
 die Prämien für Mobiliarversicherung;
 
+3
+
+661.312.51
+
 b
 
-einmalige Grundeigentümerbeiträge, wie Strassen-, Trottoir-, Schwellen-, Werkleitungsbeiträge,
-Anschlussgebühren für Kanalisation, Abwasserreinigung (inkl. Abwasserfondsbeitrag), Wasser
-(inkl. Bereitstellungsgebühren und Löschbeiträge), Gas, Strom, Fernseh- und
-Gemeinschaftsantennen usw.;
+einmalige Grundeigentümerbeiträge, wie Strassen-, Trottoir-, Schwellen-,
+Werkleitungsbeiträge, Anschlussgebühren für Kanalisation, Abwasserreinigung (inkl. Abwasserfondsbeitrag), Wasser (inkl. Bereitstellungsgebühren und Löschbeiträge), Gas, Strom, Fernseh- und Gemeinschaftsantennen usw.;
+Heizungs- und Warmwasseraufbereitungskosten, die mit dem Betrieb der
+Heizanlage oder der zentralen Warmwasseraufbereitungsanlage direkt
+zusammenhängen, insbesondere Energiekosten;
+Kehrichtsackgebühren und Wasserzins.
 
-c
+c*
+d*
 
-Heizungs- und Warmwasseraufbereitungskosten. Als Heizungs- und
-Warmwasseraufbereitungskosten gelten Aufwendungen, die mit dem Betrieb der Heizungsanlage
-oder der zentralen Warmwasseraufbereitungsanlage direkt zusammenhängen. Darunter fallen
-insbesondere die Aufwendungen für:
-die Brennstoffe und die Energie, die verbraucht wurden;
-die Elektrizität zum Betrieb von Brennern und Pumpen;
-die Reinigung der Heizungsanlage und des Kamins, das Auskratzen, Ausbrennen und Einölen
-der Heizkessel, die Abfall- und Schlackenbeseitigung;
-die periodische Revision der Heizungsanlage einschliesslich des Öltanks, das Entkalken der
-Warmwasseranlage;
-den Service von Wärmezählern;
-die Wartung;
-die Versicherungsprämien, soweit sie sich ausschliesslich auf die Heizungsanlage beziehen;
-die Verwaltungsarbeit, die mit dem Betrieb der Heizungsanlage zusammenhängt.
-
-d
-
-Kehrichtsackgebühren und Wasserzins. [Eingefügt am 19. 10. 1994]
-
-Art. 3 [Fassung vom 10. 10. 1990]
+Art. 3 *
 Verwaltung
-1 Zu den Kosten der Verwaltung gehören:
-
+1
+Zu den Kosten der Verwaltung gehören:
 a
 
-die Entschädigung an die Liegenschaftsverwaltung, soweit bei Fremdnutzung den Mietern dafür
-nicht gesondert Rechnung gestellt wird;
-
+die Entschädigung an die Liegenschaftsverwaltung, soweit bei Fremdnutzung den Mietern dafür nicht gesondert Rechnung gestellt wird;
 b
+die Auslagen für Vermietung, Erhebung der Mietzinse, Betreibungen, Ausweisungen und Prozesse mit Mietern aus dem Mietverhältnis.
+2
+Nicht abziehbar sind insbesondere kalkulatorische Kosten der Eigenverwaltung. *
 
-die Auslagen für Vermietung, Erhebung der Mietzinse, Betreibungen, Ausweisungen und
-Prozesse mit Mietern aus dem Mietverhältnis.
-
-2 Nicht abziehbar sind insbesondere kalkulatorische Kosten der Eigenverwaltung. [Fassung vom 17. 10.
-
-2007]
-
-II. Bemessung des Abzuges
-Art. 4 [Fassung vom 10. 10. 1990]
+2 Bemessung des Abzuges
+Art. 4 *
 Allgemein
-1 Abziehbar sind die Unterhalts-, Betriebs- und Verwaltungskosten, für die in der Bemessungsperiode
+1
+Abziehbar sind die Unterhalts-, Betriebs- und Verwaltungskosten, für die in
+der Bemessungsperiode Rechnung gestellt worden ist und die von Grundeigentümer, Nutzniesser oder Wohnrechtsberechtigten auch tatsächlich getragen
+werden.
+2
 
-Rechnung gestellt worden ist und die von Grundeigentümer, Nutzniesser oder Wohnrechtsberechtigten
-auch tatsächlich getragen werden.
-2 Die Unterhalts-, Betriebs- und Verwaltungskosten der von der steuerpflichtigen Person selber
-
-landwirtschaftlich genutzten Grundstücke werden grundsätzlich in den Netto-Rohertragsansätzen
-
-berücksichtigt, wenn das landwirtschaftliche Einkommen nicht durch Buchhaltung ausgewiesen ist; ein
-zusätzlicher Abzug ist nur möglich, wenn die Kosten die in den Ansätzen enthaltene Pauschale in der
-Bemessungsperiode übersteigen.
-Art. 5 [Fassung vom 10. 10. 1990]
+Die Unterhalts-, Betriebs- und Verwaltungskosten der von der steuerpflichtigen Person selber landwirtschaftlich genutzten Grundstücke werden grundsätzlich in den Netto-Rohertragsansätzen berücksichtigt, wenn das landwirtschaftliche Einkommen nicht durch Buchhaltung ausgewiesen ist; ein zusätzlicher Abzug ist nur möglich, wenn die Kosten die in den Ansätzen enthaltene
+Pauschale in der Bemessungsperiode übersteigen.
+Art. 5 *
 Art des Abzuges
-1 Bei Grundstücken, die zum Geschäftsvermögen gehören, und bei Grundstücken des Privatvermögens
+1
+Bei Grundstücken, die zum Geschäftsvermögen gehören, und bei Grundstücken des Privatvermögens mit vorwiegend geschäftlicher oder gewerblicher
+Nutzung können nur die tatsächlichen Kosten gemäss Absatz 2 Buchstabe a
+abgezogen werden. *
 
-mit vorwiegend geschäftlicher oder gewerblicher Nutzung können nur die tatsächlichen Kosten gemäss
-Absatz 2 Buchstabe a abgezogen werden. [Fassung vom 19. 10. 1994]
-2 Bei den übrigen Grundstücken des Privatvermögens kann zwischen zwei Abzugsarten gewählt werden:
+661.312.51
 
+4
+
+2
+
+Bei den übrigen Grundstücken des Privatvermögens kann zwischen zwei
+Abzugsarten gewählt werden:
 a
 
-Abzug der tatsächlichen und durch Belege ausgewiesenen Kosten des Unterhalts, des Betriebes
-und der Verwaltung;
+Abzug der tatsächlichen und durch Belege ausgewiesenen Kosten des
+Unterhalts, des Betriebes und der Verwaltung;
+b * anstelle der tatsächlichen Kosten nach Buchstabe a ohne Berücksichtigung der Liegenschaftssteuer ein Pauschalabzug von: 10 Prozent des
+Brutto-Gebäudeertrages, wenn das Gebäude zu Beginn der Veranlagungsperiode bis zu zehn Jahre alt war, 20 Prozent des Brutto-Gebäudeertrages, wenn das Gebäude zu Beginn der Veranlagungsperiode über
+zehn Jahre alt war.
+3
+Das Wahlrecht ist für jedes einzelne Grundstück gegeben. *
+4
 
-b
-
-anstelle der tatsächlichen Kosten nach Buchstabe a ohne Berücksichtigung der
-Liegenschaftssteuer ein Pauschalabzug von:
-10 Prozent des Brutto-Gebäudeertrages, wenn das Gebäude zu Beginn der
-Veranlagungsperiode bis zu zehn Jahre alt war,
-20 Prozent des Brutto-Gebäudeertrages, wenn das Gebäude zu Beginn der
-Veranlagungsperiode über zehn Jahre alt war.
-
-3 Das Wahlrecht ist für jedes einzelne Grundstück gegeben. [Fassung vom 17. 10. 2007]
-4 Zieht ein Stockwerkeigentümer die Einlagen in den Reparatur- oder Erneuerungsfonds ab, so steht ihm
-
-für die Unterhalts-, Betriebs- und Verwaltungskosten kein Pauschalabzug mehr zu. [Entspricht dem
-bisherigen Absatz 3]
-
+Zieht ein Stockwerkeigentümer die Einlagen in den Reparatur- oder Erneuerungsfonds ab, so steht ihm für die Unterhalts-, Betriebs- und Verwaltungskosten kein Pauschalabzug mehr zu.1)
 Art. 5a
-... [Aufgehoben am 28. 1. 2009]
-Art. 6 [Fassung vom 17. 10. 2007]
+
+…
+
+Art. 6 *
 Brutto-Gebäudeertrag
-Als Brutto-Gebäudeertrag gilt der Mietwert oder der Mietzins unter Ausschluss der Heizungs-,
-Warmwasser- und übrigen Nebenkosten.
+1
+Als Brutto-Gebäudeertrag gilt der Mietwert oder der Mietzins unter Ausschluss
+der Heizungs-, Warmwasser- und übrigen Nebenkosten.
 Art. 7
 Ausserkantonale Liegenschaften
-Wenn bei der Berechnung des für die Satzbestimmung massgebenden Gesamteinkommens der Ertrag
-ausserkantonaler Grundstücke herangezogen werden muss, sind die aufgrund dieser Verordnung
-zulässigen Abzüge zu berücksichtigen.
-III. Schlussbestimmungen
+1
+Wenn bei der Berechnung des für die Satzbestimmung massgebenden Gesamteinkommens der Ertrag ausserkantonaler Grundstücke herangezogen
+werden muss, sind die aufgrund dieser Verordnung zulässigen Abzüge zu berücksichtigen.
+
+3 Schlussbestimmungen
 Art. 8
 Anwendbares Recht
-Auf die Veranlagungen bis und mit Veranlagungsperiode 1979/80 ist weiterhin die Verordnung vom 28.
-September 1956 betreffend den Abzug der Kosten des Unterhalts, der Sachversicherung und der
-Verwaltung von Grundstücken sowie der Liegenschaftssteuer bei der Veranlagung der direkten Staatsund Gemeindesteuern anwendbar.
+1
+Auf die Veranlagungen bis und mit Veranlagungsperiode 1979/80 ist weiterhin
+die Verordnung vom 28. September 1956 betreffend den Abzug der Kosten des
+Unterhalts, der Sachversicherung und der Verwaltung von Grundstücken sowie
+der Liegenschaftssteuer bei der Veranlagung der direkten Staats- und Gemeindesteuern anwendbar.
+
+1)
+
+Entspricht dem bisherigen Absatz 3
+
+5
+
+661.312.51
+
 Art. 9
 Aufhebung eines Erlasses
-Die Verordnung vom 28. September 1956 betreffend den Abzug der Kosten des Unterhalts, der
-Sachversicherung und der Verwaltung von Grundstücken sowie der Liegenschaftssteuer bei der
-Veranlagung der direkten Staats- und Gemeindesteuern wird aufgehoben.
+1
+Die Verordnung vom 28. September 1956 betreffend den Abzug der Kosten
+des Unterhalts, der Sachversicherung und der Verwaltung von Grundstücken
+sowie der Liegenschaftssteuer bei der Veranlagung der direkten Staats- und
+Gemeindesteuern wird aufgehoben.
 Art. 10
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. Januar 1981 in Kraft.
+
+T1 Übergangsbestimmung der Änderung vom 24.11.1982 *
+Art. T1-1 *
+1
+Auf die Veranlagungen bis und mit Veranlagungsperiode 1981/82 sind weiterhin die Verordnung vom 28. September 1956/25. Oktober 1972 betreffend den
+Abzug der Kosten des Unterhalts, der Sachversicherung und der Verwaltung
+von Grundstücken sowie der Liegenschaftssteuer bzw. die Verordnung vom 12.
+November 1980 über die Unterhalts-, Betriebs- und Verwaltungskosten von
+Grundstücken (VUBV) in der ursprünglichen Fassung anwendbar.
+
+T2 Übergangsbestimmungen der Änderung vom 10.10.1990 *
+Art. T2-1 *
+1
+Auf die Veranlagungen bis und mit Veranlagungsperiode 1989/90 ist weiterhin
+die Verordnung in der Fassung vom 12. November 1980 mit Änderungen vom
+24. November 1982 anwendbar.
+2
+
+Die Änderung tritt auf den 1. Januar 1991 in Kraft. Sie findet erstmals Anwen dung für die Veranlagung der Einkommensteuer der Veranlagungsperiode
+1991/1992 (Bemessungsjahre 1989 und 1990).
+
 Bern, 12. November 1980
 
 Im Namen des Regierungsrates
 Der Präsident: Favre
 Die Vizestaatsschreiberin: Etter
-Anhang
-12.11.1980 V
-GS 1980/270, in Kraft am 1. 1. 1981
-Änderungen
-24.11.1982 V
-GS 1982/334, in Kraft am 1. 1. 1983
-II. Übergangsbestimmungen:
-Auf die Veranlagungen bis und mit Veranlagungsperiode 1981/82 sind weiterhin die Verordnung vom 28.
-September 1956/25. Oktober 1972 betreffend den Abzug der Kosten des Unterhalts, der
-Sachversicherung und der Verwaltung von Grundstücken sowie der Liegenschaftssteuer bzw. die
-Verordnung vom 12. November 1980 über die Unterhalts-, Betriebs- und Verwaltungskosten von
-Grundstücken (VUBV) in der ursprünglichen Fassung anwendbar.
-10.10.1990 V
-GS 1990/444, in Kraft am 1. 1. 1991
-III. Schluss- und Übergangsbestimmungen:
-1. Auf die Veranlagungen bis und mit Veranlagungsperiode 1989/90 ist weiterhin die Verordnung in
-der Fassung vom 12. November 1980 mit Änderungen vom 24. November 1982 anwendbar.
-2. Die Änderung tritt auf den 1. Januar 1991 in Kraft. Sie findet erstmals Anwendung für die
-Veranlagung der Einkommensteuer der Veranlagungsperiode 1991/1992 (Bemessungsjahre
-1989 und 1990).
-19.10.1994 V
-BAG 94–110, in Kraft am 1. 1. 1995
-18.10.2000 V
-BAG 00–95, in Kraft am 1. 1. 2001
-17.10.2007 V
-BAG 07–110, in Kraft am 1. 1. 2008
-28.1.2009 V
-BAG 09–20, in Kraft am 1. 1. 2009
+
+661.312.51
+
+6
+
+Änderungstabelle - nach Beschluss
+Beschluss
+12.11.1980
+24.11.1982
+24.11.1982
+10.10.1990
+10.10.1990
+10.10.1990
+10.10.1990
+10.10.1990
+10.10.1990
+19.10.1994
+19.10.1994
+19.10.1994
+19.10.1994
+18.10.2000
+18.10.2000
+17.10.2007
+17.10.2007
+17.10.2007
+17.10.2007
+28.01.2009
+28.01.2009
+28.10.2009
+
+Inkrafttreten
+01.01.1981
+01.01.1983
+01.01.1983
+01.01.1991
+01.01.1991
+01.01.1991
+01.01.1991
+01.01.1991
+01.01.1991
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.2001
+01.01.2001
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2009
+01.01.2009
+01.01.2010
+
+Element
+Erlass
+Titel T1
+Art. T1-1
+Art. 2 Abs. 2, d
+Art. 3
+Art. 4
+Art. 5
+Titel T2
+Art. T2-1
+Ingress
+Art. 1 Abs. 1, f
+Art. 2 Abs. 1, b
+Art. 5 Abs. 1
+Art. 1 Abs. 1, g
+Art. 1 Abs. 2, a
+Art. 3 Abs. 2
+Art. 5 Abs. 2, b
+Art. 5 Abs. 3
+Art. 6
+Art. 1 Abs. 3
+Art. 5a Abs. 1
+Art. 2 Abs. 2, c
+
+Änderung
+Erstfassung
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+
+BAG-Fundstelle
+1980 d 270 | f 272
+1982 d 334 | 368
+1982 d 334 | 368
+1990 d 444 | f 460
+1990 d 444 | f 460
+1990 d 444 | f 460
+1990 d 444 | f 460
+1990 d 444 | f 460
+1990 d 444 | f 460
+94-110
+94-110
+94-110
+94-110
+00-95
+00-95
+07-110
+07-110
+07-110
+07-110
+09-20
+09-20
+09-130
+
+7
+
+661.312.51
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Ingress
+Art. 1 Abs. 1, f
+Art. 1 Abs. 1, g
+Art. 1 Abs. 2, a
+Art. 1 Abs. 3
+Art. 2 Abs. 1, b
+Art. 2 Abs. 2, c
+Art. 2 Abs. 2, d
+Art. 3
+Art. 3 Abs. 2
+Art. 4
+Art. 5
+Art. 5 Abs. 1
+Art. 5 Abs. 2, b
+Art. 5 Abs. 3
+Art. 5a Abs. 1
+Art. 6
+Titel T1
+Art. T1-1
+Titel T2
+Art. T2-1
+
+Beschluss
+12.11.1980
+19.10.1994
+19.10.1994
+18.10.2000
+18.10.2000
+28.01.2009
+19.10.1994
+28.10.2009
+10.10.1990
+10.10.1990
+17.10.2007
+10.10.1990
+10.10.1990
+19.10.1994
+17.10.2007
+17.10.2007
+28.01.2009
+17.10.2007
+24.11.1982
+24.11.1982
+10.10.1990
+10.10.1990
+
+Inkrafttreten
+01.01.1981
+01.01.1995
+01.01.1995
+01.01.2001
+01.01.2001
+01.01.2009
+01.01.1995
+01.01.2010
+01.01.1991
+01.01.1991
+01.01.2008
+01.01.1991
+01.01.1991
+01.01.1995
+01.01.2008
+01.01.2008
+01.01.2009
+01.01.2008
+01.01.1983
+01.01.1983
+01.01.1991
+01.01.1991
+
+Änderung
+Erstfassung
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+1980 d 270 | f 272
+94-110
+94-110
+00-95
+00-95
+09-20
+94-110
+09-130
+1990 d 444 | f 460
+1990 d 444 | f 460
+07-110
+1990 d 444 | f 460
+1990 d 444 | f 460
+94-110
+07-110
+07-110
+09-20
+07-110
+1982 d 334 | 368
+1982 d 334 | 368
+1990 d 444 | f 460
+1990 d 444 | f 460
