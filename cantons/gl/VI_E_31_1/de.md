@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI E/31/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Fischerei"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/36587/de"
+version: "2010-01-01"
+source: "https://www.lexfind.ch/tolv/36589/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7288"
 format: "pdf"
 ---
@@ -194,7 +194,7 @@ VI E/31/1
 
 sen anordnen oder bewilligen.
 3 Der Fang markierter Fische und Krebse ist der Fischereiverwaltung umgehend zu melden.
-Art. 18 *
+Art. 18*
 Fischzucht
 1
 
@@ -214,7 +214,7 @@ bleibt die Bewilligung des Bundes für das Einsetzen landes- oder standortfremde
 Standortfremde Fisch- und Krebsarten und -rassen dürfen nicht lebend
 mitgeführt oder in die Gewässer eingesetzt werden.
 
-Art. 20 *
+Art. 20*
 Sonderfänge
 1 Die kantonale Fischereibehörde ist ermächtigt, Sonderfänge in öffentlichen
 
@@ -224,13 +224,12 @@ künstlichen Fischzucht, zum Abfischen von Aufzuchtsgewässern, zum
 Abfischen vor technischen Eingriffen, zur Bestandesregulierung, zur
 Bekämpfung von Krankheiten, zur Grundlagenbeschaffung, für fischereibiologische Untersuchungen und Expertisen sowie für Ausbildungs- oder
 für wissenschaftliche Zwecke.
-2
-Sie bestimmt die im einzelnen Falle geeigneten Fanggeräte.
+2 Sie bestimmt die im einzelnen Falle geeigneten Fanggeräte.
 Art. 21*
 Technische Eingriffe
 1 Die Bewilligungspflicht für technische Eingriffe richtet sich nach den Artikeln 8, 9 und 10 des Bundesgesetzes.
 
-7. 5. 2006 – 30/31
+1. 7. 2010 – 35
 
 5
 
@@ -244,27 +243,20 @@ einer Bewilligung der kantonalen Fischereibehörde. Ihr Beginn ist der
 kantonalen Fischereibehörde mindestens 14 Tage im Voraus anzuzeigen.
 3
 Fischgewässer mit Lebensraumdefiziten sind nach Möglichkeit zu verbessern und wieder herzustellen (Revitalisierungspflicht).
-Art. 22 *
+Art. 22*
 Verfahrenskoordination
-1 Fischereirechtliche Bewilligungen nach Artikel 21 dieses Gesetzes sollen
-
-soweit möglich mit anderen notwendigen Bewilligungen koordiniert werden.
-2 Bedarf es im Zusammenhang mit einem Bauvorhaben einer fischereirechtlichen Bewilligung, so übermittelt die kantonale Fischereibehörde ihren Entscheid samt allfälligen Auflagen im Rahmen des Vorprüfungsverfahrens
-gemäss Artikel 37 Absatz 3 des Raumplanungs- und Baugesetzes1) der
-Baubewilligungsbehörde. Diese eröffnet mit ihrem Baubewilligungsentscheid auch den fischereirechtlichen Entscheid.
-3 Der Regierungsrat ist befugt, weitere für die Koordination der Verfahren
-notwendige Bestimmungen zu erlassen.
+Die Verfahrenskoordination beim Erlass raumwirksamer Verfügungen richtet
+sich nach den entsprechenden Bestimmungen der Raumentwicklungs- und
+Baugesetzgebung.
 
 IV. Vollzug
 Art. 23
 Behördliches Zutritts- und Untersuchungsrecht
-1
-
-Die Vollzugsorgane und die von ihnen beigezogenen Sachverständigen
+1 Die Vollzugsorgane und die von ihnen beigezogenen Sachverständigen
 verfügen über das für den Vollzug der Fischereigesetzgebung notwendige
 Zutrittsrecht zu allen Grundstücken und Anlagen.
-2
-Sie dürfen, soweit es zur Erfüllung ihrer Aufgabe notwendig ist, Untersuchungen in allen Gewässern vornehmen oder anordnen.
+2 Sie dürfen, soweit es zur Erfüllung ihrer Aufgabe notwendig ist, Untersuchungen in allen Gewässern vornehmen oder anordnen.
+
 Art. 24
 Auskunfts- und Vorzeigepflicht
 Den Aufsichtsorganen sind alle für die Fischereiaufsicht sachdienlichen
@@ -278,36 +270,31 @@ den Fisch-, Krebs- oder Fischnährtierbestand schädigt oder das
 Fischertragsvermögen eines Gewässers schmälert, hat Schadenersatz zu
 leisten. Zu ersetzen sind insbesondere:
 a. die Kosten des notwendigen neuen Besatzes;
-1)
+b. der Ausfall des Fischertrages;
+c. die aus der Feststellung und Bearbeitung des Schadens erwachsenden
+Kosten.
+2 Im Übrigen sind die haftpflichtrechtlichen Bestimmungen der Bundesgesetzgebung anwendbar.
 
 6
-
-GS VII B/1/1
 
 Kantonales Fischereigesetz
 
 VI E/31/1
 
-b. der Ausfall des Fischertrages;
-c. die aus der Feststellung und Bearbeitung des Schadens erwachsenden
-Kosten.
-2
-Im Übrigen sind die haftpflichtrechtlichen Bestimmungen der Bundesgesetzgebung anwendbar.
 Art. 26
 Strafbestimmungen
-1 Übertretungen
-
-dieses Gesetzes und der gestützt darauf erlassenen
+1 Übertretungen dieses Gesetzes und der gestützt darauf erlassenen
 Verordnung, Vorschriften, Beschlüsse und Verfügungen werden, soweit
 nicht die Strafbestimmungen des Bundes zur Anwendung kommen, mit Haft
 oder Busse bestraft.
 2 Jede Verurteilung wegen Verletzung fischereirechtlicher Vorschriften ist der
 Fischereiverwaltung zu melden.
-Art. 27 *
+
+Art. 27*
 Rechtsschutz
-1 Der Rechtsschutz richtet sich unter Vorbehalt der nachfolgenden Ausnahme nach dem Verwaltungsrechtspflegegesetz1).
-2 Bei Entscheiden der kantonalen Fischereibehörde gemäss Artikel 22
-Absatz 2 beträgt die Beschwerdefrist 14 Tage.
+Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine
+Ausführungsbestimmungen richtet sich nach dem Verwaltungsrechtspflegegesetz1) und bei Verfügungen, die in koordinierten Verfahren zu erlassen
+sind, nach dem Raumentwicklungs- und Baugesetz2).
 
 V. Schlussbestimmungen
 Art. 28
@@ -319,18 +306,26 @@ Art. 29
 Inkrafttreten
 Der Regierungsrat bestimmt nach der Genehmigung des Bundes das
 Inkrafttreten dieses Gesetzes.
-Datum des Inkrafttretens: 1. April 19982)
+Datum des Inkrafttretens: 1. April 19983)
 Änderung des Gesetzes:
 LG 7. Mai 2006
-(SBE 9. Bd. Heft 6 S. 000)
-Art. 2 Abs. 3, 4, 5, 6, 6a (n), 8, 10 Bst. a, 12, 13 Abs. 3, 17 Abs. 2, 18
-Abs. 2, 20 Abs. 1, 21 Abs. 2, 22 Abs. 2, 27 in Kraft ab sofort (RVO)
+(SBE 10. Bd. Heft 1 S. 51)
+Art. 2 Abs. 3, 4, 5, 6, 6a (n), 8, 10 Bst. a, 12, 13 Abs. 3, 17 Abs. 2,
+18 Abs. 2, 20 Abs. 1, 21 Abs. 2, (22 Abs. 2), (27) in Kraft ab sofort
+(RVO)
+(Art. 1, 12, 13 Abs. 3, 20 Abs. 1 genehm. Bundeskanzlei 3. November 2006)
+LG 2. Mai 2010
+(SBE 11. Bd. Heft 5 S. 379)
+Art. 22, 27 in Kraft ab 1. Januar 2010 (Raumentwicklungs- und Baugesetz)
 1)
-2)
 
 GS III G/1
+
+2) GS VII B/1/1
+3)
+
 B des RR vom 24. Februar 1998
 
-7. 5. 2006 – 30/31
+1. 7. 2010 – 35
 
 7
