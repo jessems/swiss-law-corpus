@@ -3,229 +3,192 @@ jurisdiction: "AG"
 number: "661.710"
 title: "Dekret über Gebühren für Amtshandlungen der Gemeinden"
 lang: "de"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/2870/de"
+version: "2010-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/661.710/versions/766/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/920"
-format: "pdf"
+format: "lexwork"
 ---
 
 661.710
 
-Dekret
-über Gebühren für Amtshandlungen der
-Gemeinden (Gemeindegebührendekret, GGebD) 1)
-Vom 28. Oktober 1975
+Dekret<br>über Gebühren für Amtshandlungen der Gemeinden \*
+
+(Gemeindegebührendekret, GGebD)
+
+Vom 28.10.1975 (Stand 01.01.2010)
 
 Der Grosse Rat des Kantons Aargau,
-gestützt auf Art. 33 Abs. 1 lit. m der Staatsverfassung 2) in Verbindung mit
-§ 128 der Kantonsverfassung, § 30 des Einführungsgesetzes zum
-Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. März 1911 3), § 11
-des Gesetzes über die Niederlassung und den Aufenthalt der Schweizer
-vom 8. März 1983 4) und § 4 Abs. 3 des Ausführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs (AGSchKG) vom 13. Oktober 1964 5), 6)
+
+gestützt auf § 30 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911[^1], § 118a Abs. 2 des Gesetzes über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958[^2] und § 128 der Kantonsverfassung, \*
+
 beschliesst:
 
-A. Allgemeines
-§ 1 7)
-Die in diesem Dekret festgelegten Gebühren fallen in die Einwohnerkasse, wenn die Gemeinden Besoldungen festsetzen, die der Arbeitslast
-und der Verantwortung des Personals angemessen sind.
+# 1. Allgemeines
 
-1) Fassung gemäss Dekret vom 16. November 1999, in Kraft seit 1. Januar 2000
+###### § 1 \*
 
-(AGS 1999 S. 374).
-2) AGS Bd. 1 S. 1
-3) SAR 210.100
-4) SAR 122.100
-5) SAR 231.100
-6) Fassung gemäss Dekret vom 16. November 1999, in Kraft seit 1. Januar 2000
+<sup>1</sup> Die in diesem Dekret festgelegten Gebühren fallen in die Einwohnerkasse, wenn die Gemeinden Besoldungen festsetzen, die der Arbeitslast und der Verantwortung des Personals angemessen sind.
 
-(AGS 1999 S. 374).
-7) Fassung gemäss Dekret vom 16. November 1999, in Kraft seit 1. Januar 2000
+###### § 2
 
-(AGS 1999 S. 374).
+<sup>1</sup> Für Inventarisationen, Ausfertigung von Erbsteuerausweisen, Anwesenheit bei Steigerungen, Augenscheinen, Hausdurchsuchungen sind die Gemeinden berechtigt, Entschädigungen pro Stunde von Fr. 20.– in Rechnung zu stellen.
 
-1
+# 2. Gemeinderat
 
-661.710
+###### § 3
 
-Gemeindegebührendekret
+<sup>1</sup> Für die Prüfung der Rechnungen in Vormundschafts-, Beistandschafts- und Beiratschaftssachen wird eine Gebühr von 0,5 ‰ des Reinvermögens erhoben, sofern dieses mehr als Fr. 100'000.– beträgt.
 
-§ 2
-Für Inventarisationen, Ausfertigung von Erbsteuerausweisen, Anwesenheit bei Steigerungen, Augenscheinen, Hausdurchsuchungen sind die
-Gemeinden berechtigt, Entschädigungen pro Stunde von Fr. 20.– in
-Rechnung zu stellen.
+###### § 4 \* …
 
-B. Gemeinderat
-§ 3
-Für die Prüfung der Rechnungen in Vormundschafts-, Beistandschaftsund Beiratschaftssachen wird eine Gebühr von 0,5 ‰ des Reinvermögens
-erhoben, sofern dieses mehr als Fr. 100'000.– beträgt.
-§ 4 1)
-§ 5 2)
-§ 6 3)
-Für die Entgegennahme, Prüfung und Aufbewahrung des Inventars über
-das Kindesvermögen (Art. 318 Abs. 2 des Zivilgesetzbuches 4)) sowie für
-andere Fälle, bei welchen nur Rechenschaft über einen Vermögensbestand, nicht aber über die Verwaltung gegeben werden muss, wird eine
-Gebühr von 0,5 ‰ des Reinvermögens erhoben, sofern dieses mehr als Fr.
-20'000.– beträgt.
-§ 7
-Für die Sicherung von Hinterlassenschaften wird eine Gebühr von 0,5 ‰
-des Reinvermögens, mindestens aber Fr. 20.–, im Maximum Fr. 500.–
-bezogen, sofern dieses mehr als Fr. 10'000.– (exkl. Frauengutsansprüche)
-beträgt.
+###### § 5 \* …
 
-1) Aufgehoben durch Ziff. I/7 des Dekrets I zur Aufgabenteilung zwischen Kanton
+###### § 6 \*
 
-und Gemeinden (DAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS
-2002 S. 398).
-2) Aufgehoben durch Dekret vom 6. Dezember 1988, in Kraft seit 1. Februar 1989
-(AGS Bd. 12 S. 733).
-3) Fassung gemäss Dekret vom 6. Dezember 1988, in Kraft seit 1. Februar 1989
-(AGS Bd. 12 S. 733).
-4) SR 210
+<sup>1</sup> Für die Entgegennahme, Prüfung und Aufbewahrung des Inventars über das Kindesvermögen (Art. 318 Abs. 2 des Zivilgesetzbuches[^3] sowie für andere Fälle, bei welchen nur Rechenschaft über einen Vermögensbestand, nicht aber über die Verwaltung gegeben werden muss, wird eine Gebühr von 0,5 ‰ des Reinvermögens erhoben, sofern dieses mehr als Fr. 20'000.– beträgt.
 
-2
+###### § 7
 
-Gemeindegebührendekret
+<sup>1</sup> Für die Sicherung von Hinterlassenschaften wird eine Gebühr von 0,5 ‰ des Reinvermögens, mindestens aber Fr. 20.–, im Maximum Fr. 500.– bezogen, sofern dieses mehr als Fr. 10'000.– (exkl. Frauengutsansprüche) beträgt.
 
-661.710
+###### § 8 \*
 
-§ 8
-Die Gebühren in Straffällen betragen:
-a) Fr. 20.– bis Fr. 200.– in Strafsachen gemäss Baugesetz;
-b) Fr. 5.– bis Fr. 20.– in den übrigen gemeinderätlichen Strafsachen.
+<sup>1</sup> Die Gebühren in Straffällen betragen Fr. 50.– bis Fr. 500.–.
 
-C. Gemeindeammann
-§ 9 1)
+# 3. Gemeindeammann
 
-D. Gemeindekanzlei
-§ 10
-An Gebühren werden erhoben: 2)
-a) ... 3)
-b) für Erbenverzeichnisse und Erbgangsurkunden Fr. 10.– bis Fr. 50.–.
-2
-Steht bei längerer Inanspruchnahme der Aufwand in einem offensichtlichen Missverhältnis zur Gebühr, so ist nach vorgängiger Anzeige an die
-gebührenpflichtige Person eine Stundenentschädigung gemäss § 2 in
-Rechnung zu stellen. 4)
-1
+###### § 9 \* …
 
-1) Aufgehoben durch Ziff. 5 des Dekrets über Massnahmen zur Erneuerung der
+# 4. Gemeindekanzlei
 
-Justiz vom 11. November 1997, in Kraft seit 1. März 1998 (AGS 1997 S. 374).
-2) Fassung gemäss Dekret vom 6. Dezember 1988, in Kraft seit 1. Februar 1989
+###### § 10
 
-(AGS Bd. 12 S. 733).
-durch § 18 lit. b des Gesetzes über das Kantons- und
-Gemeindebürgerrecht (KBüG) vom 22. Dezember 1992, in Kraft seit 1. Januar
-1994 (AGS Bd. 14 S. 508).
-4) Fassung gemäss Dekret vom 16. November 1999, in Kraft seit 1. Januar 2000
-(AGS 1999 S. 374).
-3) Aufgehoben
+<sup>1</sup> An Gebühren werden erhoben: \*
 
-3
+- a) \* …
+- b) für Erbenverzeichnisse und Erbgangsurkunden Fr. 10.– bis Fr. 50.–.
 
-661.710
+<sup>2</sup> Steht bei längerer Inanspruchnahme der Aufwand in einem offensichtlichen Missverhältnis zur Gebühr, so ist nach vorgängiger Anzeige an die gebührenpflichtige Person eine Stundenentschädigung gemäss § 2 in Rechnung zu stellen. \*
 
-Gemeindegebührendekret
+# 5. Zivilstandsamt \*
 
-E. Zivilstandsamt 1)
-§ 11 2)
-§ 12 3)
-§ 13 4)
+###### § 11 \* …
 
-F. Betreibungsamt
-§ 14
-1
-Die Betreibungsämter beziehen für ihre Verrichtungen bei rechtlichen
-Aufforderungen und Anzeigen, Kapital- und Mietkündigungen (§ 21 des
-Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 27. März
-1911 5) und § 8 Ziff. 2 des Einführungsgesetzes zum Schweizerischen
-Obligationenrecht vom 27. Dezember 1911 6)) folgende Gebühren:
-a) doppelte Ausfertigung der Aufforderung, Anzeige, Kapitaloder Mietkündigung
-Fr. 4.50 bis Fr. 9.–
-b) Eintragung in die Kontrolle
-Fr. 2.–
-c) Zustellung an die Gegenpartei mit Bescheinigung
-Fr. 4.50
-d) Zustellung des Doppels an den Gesuchsteller und allfällige
-Protokollierung einer Erklärung (Rechtsvorschlag) der
-Gegenpartei
-Fr. 3.–
-2
-Für Verrichtungen ausserhalb der gewöhnlichen Zeit, Ersatz der Portoauslagen und Reiseentschädigung finden die Art. 6, 12, 13 und 14 des
-eidgenössischen Gebührentarifs vom 7. Juli 1971 zum Bundesgesetz über
-Schuldbetreibung und Konkurs 7) sinngemäss Anwendung.
+###### § 12 \* …
 
-1) Fassung gemäss Dekret vom 6. Dezember 1988, in Kraft seit 1. Februar 1989
+###### § 13 \* …
 
-(AGS Bd. 12 S. 733).
-durch die Kantonale Zivilstandsverordnung (KZStV) vom
-23. Februar 20005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 113).
-3) Aufgehoben durch Dekret vom 16. November 1999, in Kraft seit 1. Januar 2000
-(AGS 1999 S. 374).
-4) Aufgehoben durch Dekret vom 6. Dezember 1988, in Kraft seit 1. Februar 1989
-(AGS Bd. 12 S. 733).
-5) SAR 210.100
-6) SAR 210.200
-7) SR 281.35
-2) Aufgehoben
+# 6. Betreibungsamt
 
-4
+###### § 14
 
-Gemeindegebührendekret
+<sup>1</sup> Die Betreibungsämter beziehen für ihre Verrichtungen bei rechtlichen Aufforderungen und Anzeigen, Kapital- und Mietkündigungen (§ 21 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 27. März 1911[^4] und § 8 Ziff. 2 des Einführungsgesetzes zum Schweizerischen Obligationenrecht vom 27. Dezember 1911[^5]) folgende Gebühren:
 
-661.710
+- a) doppelte Ausfertigung der Aufforderung, Anzeige, Kapital- oder Mietkündigung
+- b) Eintragung in die Kontrolle
+- c) Zustellung an die Gegenpartei mit Bescheinigung
+- d) Zustellung des Doppels an den Gesuchsteller und allfällige Protokollierung einer Erklärung (Rechtsvorschlag) der Gegenpartei
 
-G. Einwohnerkontrolle
-§ 15 1)
+<sup>2</sup> Für Verrichtungen ausserhalb der gewöhnlichen Zeit, Ersatz der Portoauslagen und Reiseentschädigung finden die Art. 6, 12, 13 und 14 des eidgenössischen Gebührentarifs vom 7. Juli 1971 zum Bundesgesetz über Schuldbetreibung und Konkurs[^6] sinngemäss Anwendung.
 
-H. Wahlbüro
-§ 16 2)
+# 7. Einwohnerkontrolle
 
-Hbis. Gebührenermässigung oder -erlass 3)
-§ 16a 4)
-Die Gebühren dieses Dekretes können aus wichtigen Gründen, namentlich
-bei Bedürftigkeit, ermässigt oder erlassen werden.
+###### § 15 \* …
 
-I. Rechtsmittel
-§ 17
-Die von den Gemeinden festgesetzten Gebühren können mit Beschwerde
-beim Regierungsrat angefochten werden. 5)
+# 8. Wahlbüro
 
-K. Schlussbestimmungen
-§ 18
-1
-Dieses Dekret tritt acht Tage nach der Veröffentlichung in der Gesetzessammlung in Kraft.
+###### § 16 \* …
 
-1) Aufgehoben durch Dekret vom 18. November 2008, in Kraft seit 1. Mai 2009
+# 8<sup>bis</sup>. Gebührenermässigung oder -erlass \*
 
-(AGS 2009 S. 60).
-2) Aufgehoben durch Dekret vom 16. November 1999, in Kraft seit 1. Januar 2000
+###### § 16a \*
 
-(AGS 1999 S. 374).
-3) Eingefügt durch Dekret vom 16. November 1999, in Kraft seit 1. Januar 2000
+<sup>1</sup> Die Gebühren dieses Dekretes können aus wichtigen Gründen, namentlich bei Bedürftigkeit, ermässigt oder erlassen werden.
 
-(AGS 1999 S. 374).
-4) Eingefügt durch Dekret vom 16. November 1999, in Kraft seit 1. Januar 2000
+# 9. Rechtsmittel
 
-(AGS 1999 S. 374).
-gemäss Ziff. 10. des Dekrets über die Anpassung der kantonalen
-Dekrete an das Verwaltungsrechtspflegegesetz vom 11. Dezember 2007, in
-Kraft seit 1. Januar 2009 (AGS 2008 S. 395).
+###### § 17 \*
 
-5) Fassung
+<sup>1</sup> Die von den Gemeinden festgesetzten Gebühren können mit Beschwerde beim Regierungsrat angefochten werden.
 
-5
+# 10. Schlussbestimmungen
 
-661.710
+###### § 18
 
-Gemeindegebührendekret
+<sup>1</sup> Dieses Dekret tritt acht Tage nach der Veröffentlichung in der Gesetzessammlung in Kraft.
 
-Der Gebührentarif für die Amtshandlungen der Gemeindebehörden, ihrer
-Beamten, Angestellten und Kommissionen vom 26. September 1967 1) ist
-aufgehoben.
-2
+<sup>2</sup> Der Gebührentarif für die Amtshandlungen der Gemeindebehörden, ihrer Beamten, Angestellten und Kommissionen vom 26. September 1967[^7] ist aufgehoben.
 
-Veröffentlichung: 20. Dezember 1975
+Aarau, den 28. Oktober 1975
 
-1) AGS Bd. 6 S. 685
+Der Präsident des Grossen Rates
 
-6
+Bürgi
+
+Der Staatsschreiber
+
+Suter
+
+*Veröffentlichung: 20. Dezember 1975*
+
+Bd. 9 S. 221
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 28.10.1975 | 30.12.1975 | Erlass | Erstfassung | Bd. 9 S. 221 |
+| 06.12.1988 | 01.02.1989 | § 5 | aufgehoben | Bd. 12 S. 733 |
+| 06.12.1988 | 01.02.1989 | § 6 | totalrevidiert | Bd. 12 S. 733 |
+| 06.12.1988 | 01.02.1989 | § 10 Abs. 1 | geändert | Bd. 12 S. 733 |
+| 06.12.1988 | 01.02.1989 | Titel 5. | geändert | Bd. 12 S. 733 |
+| 06.12.1988 | 01.02.1989 | § 13 | aufgehoben | Bd. 12 S. 733 |
+| 22.12.1992 | 01.01.1994 | § 10 Abs. 1, lit. a) | aufgehoben | Bd. 14 S. 508 |
+| 11.11.1997 | 01.03.1998 | § 9 | aufgehoben | 1997 S. 374 |
+| 16.11.1999 | 01.01.2000 | Erlasstitel | geändert | 1999 S. 374 |
+| 16.11.1999 | 01.01.2000 | § 1 | totalrevidiert | 1999 S. 374 |
+| 16.11.1999 | 01.01.2000 | § 10 Abs. 2 | geändert | 1999 S. 374 |
+| 16.11.1999 | 01.01.2000 | § 12 | aufgehoben | 1999 S. 374 |
+| 16.11.1999 | 01.01.2000 | § 16 | aufgehoben | 1999 S. 374 |
+| 16.11.1999 | 01.01.2000 | Titel 8<sup>bis</sup>. | eingefügt | 1999 S. 374 |
+| 16.11.1999 | 01.01.2000 | § 16a | eingefügt | 1999 S. 374 |
+| 02.07.2002 | 01.01.2003 | § 4 | aufgehoben | 2002 S. 398 |
+| 23.02.2005 | 01.05.2005 | § 11 | aufgehoben | 2005 S. 113 |
+| 11.12.2007 | 01.01.2009 | § 17 | totalrevidiert | 2008 S. 395 |
+| 18.11.2008 | 01.05.2009 | § 15 | aufgehoben | 2009 S. 60 |
+| 24.11.2009 | 01.01.2010 | Ingress | geändert | 2009 S. 501 |
+| 24.11.2009 | 01.01.2010 | § 8 | totalrevidiert | 2009 S. 501 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.10.1975 | 30.12.1975 | Erstfassung | Bd. 9 S. 221 |
+| Erlasstitel | 16.11.1999 | 01.01.2000 | geändert | 1999 S. 374 |
+| Ingress | 24.11.2009 | 01.01.2010 | geändert | 2009 S. 501 |
+| § 1 | 16.11.1999 | 01.01.2000 | totalrevidiert | 1999 S. 374 |
+| § 4 | 02.07.2002 | 01.01.2003 | aufgehoben | 2002 S. 398 |
+| § 5 | 06.12.1988 | 01.02.1989 | aufgehoben | Bd. 12 S. 733 |
+| § 6 | 06.12.1988 | 01.02.1989 | totalrevidiert | Bd. 12 S. 733 |
+| § 8 | 24.11.2009 | 01.01.2010 | totalrevidiert | 2009 S. 501 |
+| § 9 | 11.11.1997 | 01.03.1998 | aufgehoben | 1997 S. 374 |
+| § 10 Abs. 1 | 06.12.1988 | 01.02.1989 | geändert | Bd. 12 S. 733 |
+| § 10 Abs. 1, lit. a) | 22.12.1992 | 01.01.1994 | aufgehoben | Bd. 14 S. 508 |
+| § 10 Abs. 2 | 16.11.1999 | 01.01.2000 | geändert | 1999 S. 374 |
+| Titel 5. | 06.12.1988 | 01.02.1989 | geändert | Bd. 12 S. 733 |
+| § 11 | 23.02.2005 | 01.05.2005 | aufgehoben | 2005 S. 113 |
+| § 12 | 16.11.1999 | 01.01.2000 | aufgehoben | 1999 S. 374 |
+| § 13 | 06.12.1988 | 01.02.1989 | aufgehoben | Bd. 12 S. 733 |
+| § 15 | 18.11.2008 | 01.05.2009 | aufgehoben | 2009 S. 60 |
+| § 16 | 16.11.1999 | 01.01.2000 | aufgehoben | 1999 S. 374 |
+| Titel 8<sup>bis</sup>. | 16.11.1999 | 01.01.2000 | eingefügt | 1999 S. 374 |
+| § 16a | 16.11.1999 | 01.01.2000 | eingefügt | 1999 S. 374 |
+| § 17 | 11.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 395 |
+
+[^1]: SAR 210.100
+[^2]: SAR 251.100
+[^3]: SR 210
+[^4]: SAR 210.100
+[^5]: SAR 210.200
+[^6]: SR 281.35
+[^7]: AGS Bd. 6 S. 685
